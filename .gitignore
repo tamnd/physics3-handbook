@@ -1,4 +1,4 @@
-# Output of mhb build
+# Output of phb build
 build/
 figs/build/
 
@@ -12,7 +12,7 @@ __pycache__/
 *.swp
 *~
 
-# Caches of mhb (figures, builds, release files)
+# Caches of phb (figures, builds, release files)
 .cache/
 
 # Go test and build output

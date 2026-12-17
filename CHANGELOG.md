@@ -1,0 +1,13 @@
+# Changelog
+
+All notable changes to the handbook are recorded in this file. The versions follow the releases of the handbook: a patch release `v0.x.y` after some pull requests, a minor release `v0.x.0` at the end of a milestone. A change to a released label, a concept home, a quantity symbol or a volume code is marked "Breaking:".
+
+## Unreleased
+
+### Added
+
+- The plan of Physics 3.0 in `docs/plan/`, with the roadmap shelf files and the tools `catalogue.py`, `regen.py` and `relink.py` (#1).
+- `roadmap.yaml`, the catalogue of the 181 volumes of the roadmap, with `tools/roadmap_export.py` that exports and checks it, and `docs/roadmap.md` that explains it (#1).
+- The repository files: README, CONTRIBUTING, SECURITY, this changelog, the templates for pull requests and issues (chapter, doubt, fix, safety), and Dependabot for the GitHub Actions (#2).
+- `EDITION` with the pins of physics3-agent v0.0.1, Mathlib v4.36.0, Lean `leanprover/lean4:v4.36.0` and the commit of math3-handbook whose `roadmap.yaml` the Math 3.0 codes are checked against. The pins of physics3-lean and Physlib wait for the first release of physics3-lean (#2).
+- `scripts/ci.sh`, which runs the checks of the roadmap and the dash check, and `phb check` when the switch `PHB_CHECK` is on, and the workflow `.github/workflows/ci.yml` that runs it (#2).
