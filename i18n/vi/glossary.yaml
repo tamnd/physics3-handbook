@@ -275,6 +275,16 @@ entries:
     vi: khối tâm
     home: M1
     source: university textbooks
+  - en: isolated system
+    vi: hệ cô lập
+    home: M1
+    source: university textbooks
+    note: a system on which the external forces add to zero; the school books of GDPT 2018 also say hệ kín
+  - en: recoil
+    vi: sự giật lùi
+    home: M1
+    source: GDPT 2018
+    note: the motion of a gun back when it fires, as in "súng giật lùi"
   - en: work
     vi: công
     home: M1

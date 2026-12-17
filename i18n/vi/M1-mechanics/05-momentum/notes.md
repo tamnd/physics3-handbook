@@ -1,0 +1,37 @@
+---
+title: Ghi chú
+source: content/M1-mechanics/05-momentum/notes.md
+source_hash: "837579e0"
+translator: agent:m1ch05
+reviewed_by: ""
+---
+
+## Lịch sử
+
+Năm 1668, Hội Hoàng gia London đề nghị các nhà khoa học tìm ra các định luật va chạm của các vật. John Wallis và Christopher Wren gửi câu trả lời, và Hội in chúng vào đầu năm 1669 [@wallis1669]. Wallis đo chuyển động của một vật bằng tích của trọng lượng và tốc độ của nó. Tốc độ hướng về một phía được tính là dương, và tốc độ hướng về phía kia là âm. Wren và các đồng nghiệp kiểm tra các quy tắc bằng những quả cầu treo trên dây, trước mặt các thành viên của Hội.
+
+Newton đặt đại lượng này ở phần mở đầu của cuốn *Principia* năm 1687. Định nghĩa 2 của ông gọi tích của vận tốc và lượng vật chất là lượng chuyển động. Định luật 2 của ông nói rằng sự thay đổi của chuyển động tỉ lệ với lực và hướng theo đường tác dụng của lực [@newton1999, Definition 2 and Law 2]. Hệ quả 3 của các định luật phát biểu sự bảo toàn động lượng. Cộng các chuyển động theo một chiều và trừ các chuyển động theo chiều kia: tác dụng của các vật lên nhau không làm thay đổi tổng này [@newton1999, Corollary 3]. Dạng hiện đại $\mathbf{F} = \mathrm{d}\mathbf{p}/\mathrm{d}t$ ra đời muộn hơn, cùng với phép tính vi tích phân của thế kỉ mười tám.
+
+## Ứng dụng ngày nay
+
+Các phép thử va chạm dùng định lí xung lượng và động lượng. Trên @fig:crumple-zone, một ô tô đâm vào tường với tốc độ $13{,}9\ \mathrm{m/s}$, và phần đầu xe bị ép lại $0{,}6\ \mathrm{m}$. Nếu gia tốc hãm không đổi, khoang lái dừng lại trong $t = 2d/v = 0{,}086\ \mathrm{s}$, nên gia tốc trung bình của nó là $161\ \mathrm{m/s^2}$, khoảng 16 lần $g$. Một ô tô có đầu xe cứng chỉ bị ép $5\ \mathrm{cm}$ sẽ dừng trong $7\ \mathrm{ms}$, và gia tốc khoảng 200 lần $g$. Các kĩ sư thiết kế đầu xe để nó bị ép lại một cách có kiểm soát, còn khoang lái thì không bị ép.
+
+::: figure fig:crumple-zone {fig=m1-05-crumple-zone width=0.8}
+Một ô tô trong phép thử va chạm với một bức tường cứng ở tốc độ $50\ \mathrm{km/h}$. Đầu xe bị ép khoảng $0{,}6\ \mathrm{m}$ và khoang lái giữ nguyên hình dạng. Sự biến dạng kéo dài thời gian dừng và làm giảm lực trung bình.
+:::
+
+Các nhà khoa học thể thao dùng bàn đo lực. Bàn đo lực là một mặt phẳng cứng đặt trên các cảm biến lực, và nó ghi lực thẳng đứng của bàn chân hàng trăm lần mỗi giây. Diện tích dưới đường cong lực trừ đi trọng lượng, từ lúc bắt đầu nhảy đến lúc bàn chân rời bàn đo, là xung lượng tác dụng lên cơ thể. Chia nó cho khối lượng, bạn được tốc độ lúc giậm nhảy. Một vận động viên $70\ \mathrm{kg}$ nhận xung lượng tổng hợp $168\ \mathrm{N\,s}$ rời bàn đo với tốc độ $2{,}4\ \mathrm{m/s}$.
+
+## Sách khác
+
+- Kleppner và Kolenkow trình bày động lượng và khối tâm với nhiều toán học hơn, có cả các mục về tên lửa và về dòng khối lượng [@kleppner2014, Chapter 4].
+- Morin đưa ra nhiều bài toán khó về động lượng, có lời giải đầy đủ [@morin2008, Chapter 5].
+- Sách miễn phí của OpenStax trình bày chủ đề này ở mức nhập môn, với nhiều ví dụ có lời giải [@ling2016, Chapter 9].
+- Feynman suy ra định luật bảo toàn động lượng từ một lập luận đối xứng với hai vật giống nhau [@feynman1963, Chapter 10].
+
+## Thảo luận
+
+- Một cái cốc rơi xuống nền gạch và vỡ. Cũng cái cốc đó rơi xuống tấm thảm thì không vỡ. Hãy giải thích sự khác nhau cho một người bạn, dùng các từ xung lượng và thời gian.
+- Bạn đi tất trơn, đứng trên mặt hồ đóng băng không ma sát. Làm sao bạn vào được bờ? Hãy dùng định luật bảo toàn động lượng.
+- Một người trên thuyền ném một túi nặng lên bờ. Thuyền chuyển động ra xa bờ. Khối tâm của người, thuyền và túi có đứng yên không?
+- Làm cho một người bạn xem: đặt một ô tô đồ chơi trên một tấm ván nhẹ kê trên mấy chiếc bút chì tròn. Đẩy ô tô tiến lên dọc tấm ván và quan sát tấm ván lăn lùi lại.

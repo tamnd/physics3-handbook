@@ -1,0 +1,306 @@
+"""M1, Chapter 5: the data, the models and the shared drawings of the figures of Momentum.
+
+Each figure and the text use the numbers of this file, so that they agree. The asserts check the numbers that the
+text prints.
+"""
+
+import math
+import random
+
+from phb.figlib import style, tint
+
+G = 9.81  # m/s^2, the value of g in the worked examples and the drawn models
+
+# ---------------------------------------------------------------------------------------------- the two toy cars
+# The opening and the lab: car A (0.152 kg) runs at 0.80 m/s into car B (0.148 kg) at rest; clay makes them stick.
+# The record is a model record: positions at 240 frames per second with a tracking error of 1 mm, and a small
+# rolling friction (0.02 m/s^2). Velocities come from a straight-line fit over 12 frames (0.05 s); the fit gives an
+# uncertainty of 0.020 m/s. The masses come from a kitchen scale with an uncertainty of 1 g.
+CAR_MA, CAR_MB, CAR_SM = 0.152, 0.148, 0.001
+CAR_V0, CAR_TC, CAR_AF = 0.80, 0.30, 0.02
+FPS, SX = 240, 0.001
+WIN = 12
+
+
+def fit_sigma(n=WIN, dt=1 / FPS, sx=SX):
+    """The standard uncertainty of the slope of a line fit to n points spaced dt with errors sx."""
+    stt = n * (n * n - 1) / 12 * dt * dt
+    return sx / math.sqrt(stt)
+
+
+CAR_SV = fit_sigma()
+assert abs(CAR_SV - 0.0201) < 0.0005
+
+
+def car_true_v(t):
+    """The model velocities of A and B at time t (s)."""
+    if t < CAR_TC:
+        return CAR_V0 - CAR_AF * t, 0.0
+    v1 = CAR_MA * (CAR_V0 - CAR_AF * CAR_TC) / (CAR_MA + CAR_MB)
+    v = v1 - CAR_AF * (t - CAR_TC)
+    return v, v
+
+
+def car_record(seed=5):
+    """The windows of 0.05 s (12 frames) and the measured velocities: a list of (t, vA, vB). The window that holds
+    the collision is left out."""
+    rng = random.Random(seed)
+    out = []
+    for k in range(12):
+        t = 0.025 + 0.05 * k
+        if abs(t - CAR_TC) < 0.026:
+            continue
+        va, vb = car_true_v(t)
+        out.append((t, va + rng.gauss(0, CAR_SV), vb + rng.gauss(0, CAR_SV)))
+    return out
+
+
+def p_and_sigma(m, v):
+    """The momentum m v and its standard uncertainty from the mass and the velocity."""
+    return m * v, math.hypot(m * CAR_SV, v * CAR_SM)
+
+
+V_AFTER = CAR_MA * CAR_V0 / (CAR_MA + CAR_MB)
+assert abs(V_AFTER - 0.405) < 0.001 and abs(CAR_MA * CAR_V0 - 0.1216) < 1e-9
+
+# ---------------------------------------------------------------------------------------------- the kick
+# A ball of 0.43 kg goes from rest to 25 m/s in 8 ms. The model force is a half sine with the same impulse.
+BALL_M, BALL_V, KICK_T = 0.43, 25.0, 0.008
+KICK_J = BALL_M * BALL_V
+KICK_F = KICK_J / KICK_T
+KICK_FMAX = math.pi * KICK_J / (2 * KICK_T)
+assert abs(KICK_J - 10.75) < 1e-9 and abs(KICK_F - 1343.75) < 1e-9 and abs(KICK_FMAX - 2110.8) < 0.1
+
+KICK_DT, KICK_SF = 0.0005, 60.0  # the sample step of the force sensor (s) and its noise (N)
+
+
+def kick_force(t):
+    return KICK_FMAX * math.sin(math.pi * t / KICK_T) if 0 <= t <= KICK_T else 0.0
+
+
+def kick_record(seed=3):
+    """The sampled force record of the kick: a list of (t, F) every 0.5 ms from 0 to 8 ms."""
+    rng = random.Random(seed)
+    n = round(KICK_T / KICK_DT)
+    pts = []
+    for i in range(n + 1):
+        t = i * KICK_DT
+        f = kick_force(t) + (rng.gauss(0, KICK_SF) if 0 < i < n else 0.0)
+        pts.append((t, f))
+    return pts
+
+
+def trapezoid(pts):
+    return sum((b[0] - a[0]) * (a[1] + b[1]) / 2 for a, b in zip(pts, pts[1:]))
+
+
+KICK_JM = trapezoid(kick_record())
+KICK_SJ = KICK_DT * KICK_SF * math.sqrt(round(KICK_T / KICK_DT) - 1)
+assert abs(KICK_JM - KICK_J) < 2 * KICK_SJ and abs(KICK_SJ - 0.116) < 0.001
+
+# ---------------------------------------------------------------------------------------------- the crash
+# A person of 75 kg in a car at 50 km/h; the seat belt stops the body in 0.10 s (model pulse, a half sine).
+CRASH_M, CRASH_V, CRASH_T = 75.0, 50 / 3.6, 0.10
+CRASH_J = CRASH_M * CRASH_V
+assert abs(CRASH_J - 1041.7) < 0.1
+# The head of 5 kg at 50 km/h: stopped by the steering wheel in 6 ms, or by an airbag in 60 ms.
+HEAD_M, HEAD_T1, HEAD_T2 = 5.0, 0.006, 0.060
+HEAD_J = HEAD_M * CRASH_V
+assert abs(HEAD_J / HEAD_T1 - 11574) < 1 and abs(HEAD_J / HEAD_T2 - 1157.4) < 0.1
+
+
+def half_sine(J, tau):
+    """The half sine pulse of impulse J and length tau: F(t) = (pi J / 2 tau) sin(pi t / tau)."""
+    fm = math.pi * J / (2 * tau)
+    return lambda t: fm * math.sin(math.pi * t / tau) if 0 <= t <= tau else 0.0
+
+
+# ---------------------------------------------------------------------------------------------- the bat
+# A ball of 0.145 kg comes in at 40 m/s and leaves at 45 m/s, 30 degrees above the line back to the pitcher.
+BAT_M, BAT_V1, BAT_V2, BAT_A = 0.145, 40.0, 45.0, 30.0
+BAT_P1 = (-BAT_M * BAT_V1, 0.0)
+BAT_P2 = (BAT_M * BAT_V2 * math.cos(math.radians(BAT_A)), BAT_M * BAT_V2 * math.sin(math.radians(BAT_A)))
+BAT_J = (BAT_P2[0] - BAT_P1[0], BAT_P2[1] - BAT_P1[1])
+assert abs(math.hypot(*BAT_J) - 11.907) < 0.001
+
+# ---------------------------------------------------------------------------------------------- recoil
+RIFLE_M, BULLET_M, BULLET_V = 4.0, 0.010, 800.0
+RIFLE_V = BULLET_M * BULLET_V / RIFLE_M
+assert abs(RIFLE_V - 2.0) < 1e-12
+ICE_M, ICE_MB, ICE_VB = 60.0, 5.0, 8.0
+ICE_V = ICE_MB * ICE_VB / ICE_M
+assert abs(ICE_V - 0.6667) < 0.0001
+
+# ---------------------------------------------------------------------------------------------- centre of mass
+MOON_D = 384400.0      # km, the semi-major axis of the orbit of the Moon (NSSDCA Moon fact sheet, williams2024)
+MOON_RATIO = 1.23000371e-2  # the mass of the Moon over the mass of the Earth (IAU, pitjeva2009)
+RE_MEAN = 6371.0       # km, the mean radius of the Earth (NSSDCA Earth fact sheet, volumetric mean radius)
+EM_R = MOON_D * MOON_RATIO / (1 + MOON_RATIO)
+assert abs(EM_R - 4670.6) < 0.1
+
+# The shell: fired at 40 m/s at 60 degrees, it bursts at the top into two equal halves; one half falls from rest.
+SHELL_V, SHELL_A = 40.0, 60.0
+
+
+def shell_parts():
+    """The top of the path, the range R and the landing points of the two halves."""
+    vx = SHELL_V * math.cos(math.radians(SHELL_A))
+    vy = SHELL_V * math.sin(math.radians(SHELL_A))
+    t_top = vy / G
+    R = 2 * vx * t_top
+    return vx, vy, t_top, R
+
+
+_vx, _vy, _tt, SHELL_R = shell_parts()
+assert abs(SHELL_R - 141.2) < 0.1
+
+# ---------------------------------------------------------------------------------------------- drawings
+
+
+def errbar(c, p, q, color="ink", cap=2.0):
+    """An error bar from p to q (points of the drawing), with caps of cap points."""
+    c.segment(p, q, color=color, width=style.CTRL)
+    d = (q[0] - p[0], q[1] - p[1])
+    across = (1, 0) if abs(d[1]) >= abs(d[0]) else (0, 1)
+    c.tick(p, across, length=cap, color=color)
+    c.tick(q, across, length=cap, color=color)
+
+
+def num(v, nd=3):
+    s = f"{v:.{nd}f}".rstrip("0").rstrip(".")
+    return "0" if s in ("-0", "") else s
+
+
+class Frame:
+    """A graph box on a canvas of equal aspect: the data range xr x yr is drawn in the box (x0, y0, x1, y1) of the
+    drawing, so that the ticks and the arrows keep their shape whatever the units of the data."""
+
+    def __init__(self, c, xr, yr, box):
+        self.c, self.xr, self.yr, self.box = c, xr, yr, box
+        self.kx = (box[2] - box[0]) / (xr[1] - xr[0])
+        self.ky = (box[3] - box[1]) / (yr[1] - yr[0])
+
+    def __call__(self, x, y):
+        return (self.box[0] + (x - self.xr[0]) * self.kx, self.box[1] + (y - self.yr[0]) * self.ky)
+
+    def pts(self, xs, ys):
+        return [self(x, y) for x, y in zip(xs, ys)]
+
+    def fn(self, f, x0, x1, n=200):
+        return [self(x0 + (x1 - x0) * i / n, f(x0 + (x1 - x0) * i / n)) for i in range(n + 1)]
+
+    def axes(self, xlabel="t\\,(\\mathrm{s})", ylabel="", xticks=(), yticks=(), xticklabels=None,
+             yticklabels=None, grid=True, xat=0.0, yat=None, over=0.4, ticksize="footnotesize", xlabelpos="right",
+             ylabelpos="right"):
+        c = self.c
+        yat = self.xr[0] if yat is None else yat
+        x0, x1 = self.xr
+        y0, y1 = self.yr
+        if grid:
+            for x in xticks:
+                c.path([self(x, y0), self(x, y1)], color="light", width=style.GRID, layer=0)
+            for y in yticks:
+                c.path([self(x0, y), self(x1, y)], color="light", width=style.GRID, layer=0)
+        a, b = self(x0, xat), self(x1, xat)
+        c.path([a, (b[0] + over, b[1])], color="ink", width=style.AXIS, arrow="->", layer=0)
+        a, b = self(yat, y0), self(yat, y1)
+        c.path([a, (b[0], b[1] + over)], color="ink", width=style.AXIS, arrow="->", layer=0)
+        if xlabel:
+            p = self(x1, xat)
+            c.label((p[0] + over, p[1]), xlabel, pos=xlabelpos, gap=2)
+        if ylabel:
+            p = self(yat, y1)
+            c.label((p[0], p[1] + over), ylabel, pos=ylabelpos, gap=3)
+        for i, x in enumerate(xticks):
+            p = self(x, xat)
+            c.tick(p, (0, 1))
+            lab = xticklabels[i] if xticklabels else num(x)
+            if lab != "":
+                c.label(p, lab, pos="below", size=ticksize, gap=2.6)
+        for i, y in enumerate(yticks):
+            p = self(yat, y)
+            c.tick(p, (1, 0))
+            lab = yticklabels[i] if yticklabels else num(y)
+            if lab != "":
+                c.label(p, lab, pos="left", size=ticksize, gap=2.6)
+
+    def errbar(self, x, y, sy=0.0, sx=0.0, color="ink", cap=2.0):
+        if sy:
+            errbar(self.c, self(x, y - sy), self(x, y + sy), color=color, cap=cap)
+        if sx:
+            errbar(self.c, self(x - sx, y), self(x + sx, y), color=color, cap=cap)
+
+
+def cart(c, x, y, w=1.6, h=0.55, color="accent", k=0.75, label=None):
+    """A toy car seen from the side: the body from (x, y + wheel) with width w and height h, and two wheels."""
+    r = 0.16 * w / 1.6
+    c.rounded_rect(x, y + r, x + w, y + r + h, 0.12, color=color, width=style.VECTOR, fill=tint(color, k))
+    for wx in (x + 0.25 * w, x + 0.75 * w):
+        c.circle((wx, y + r), r, color="ink", width=style.CTRL, fill=tint("ink", 0.55))
+    if label:
+        c.label((x + w / 2, y + r + h / 2), label, pos="center")
+
+
+def ball(c, p, r, color="accent", k=0.6, label=None):
+    c.circle(p, r, color=color, width=style.VECTOR, fill=tint(color, k))
+    if label:
+        c.label(p, label, pos="center")
+
+
+def ground(c, x0, x1, y=0.0, hatch=0.25):
+    """A floor line with short hatch marks under it."""
+    c.segment((x0, y), (x1, y), color="ink", width=style.AXIS)
+    n = int((x1 - x0) / hatch)
+    for i in range(n):
+        a = x0 + (i + 0.5) * hatch
+        c.segment((a, y), (a - 0.12, y - 0.12), color="muted", width=style.CONSTR)
+
+
+def person(c, x, y, h=2.0, color="ink", arm=None, lean=0.0):
+    """A stick person with the feet at (x, y) and height h. arm is the angle in degrees of the arms (0 is
+    forward, to the right); lean moves the head forward."""
+    head_r = 0.11 * h
+    hip = (x, y + 0.48 * h)
+    neck = (x + lean, y + 0.78 * h)
+    c.circle((neck[0], neck[1] + head_r + 0.02 * h), head_r, color=color, width=style.VECTOR, fill="white")
+    c.segment(hip, neck, color=color, width=style.CURVE)
+    c.segment(hip, (x - 0.13 * h, y), color=color, width=style.CURVE)
+    c.segment(hip, (x + 0.13 * h, y), color=color, width=style.CURVE)
+    sh = (neck[0], neck[1] - 0.05 * h)
+    a = math.radians(0 if arm is None else arm)
+    hand = (sh[0] + 0.32 * h * math.cos(a), sh[1] + 0.32 * h * math.sin(a))
+    c.segment(sh, hand, color=color, width=style.CURVE)
+    c.segment(sh, (sh[0] - 0.12 * h, sh[1] - 0.26 * h), color=color, width=style.CURVE)
+    return hand
+
+
+def skateboard(c, x, y, w=1.0, color="ink"):
+    """A board of width w centred at x, with its wheels on the floor y."""
+    r = 0.07
+    c.segment((x - w / 2, y + 2 * r + 0.02), (x + w / 2, y + 2 * r + 0.02), color=color, width=2.0)
+    for wx in (x - 0.3 * w, x + 0.3 * w):
+        c.circle((wx, y + r), r, color=color, width=style.CTRL, fill=tint("ink", 0.55))
+    return y + 2 * r + 0.06
+
+
+def cm_mark(c, p, r=0.12, label=None, pos="above right"):
+    """The symbol of a centre of mass: a circle in four quarters, two of them filled."""
+    c.circle(p, r, color="ink", width=style.CTRL, fill="white")
+    for a0 in (0, 180):
+        pts = [p] + [(p[0] + r * math.cos(math.radians(a0 + 90 * i / 8)),
+                      p[1] + r * math.sin(math.radians(a0 + 90 * i / 8))) for i in range(9)]
+        c.path(pts, color=None, closed=True, fill=tint("ink", 0.0))
+    if label:
+        c.label(p, label, pos=pos, gap=3)
+
+
+def rocket(c, x, y, w=0.5, h=2.2, color="accent", k=0.75, flame=True):
+    """A rocket standing on (x, y) at its base centre, nose up."""
+    body = [(x - w / 2, y), (x + w / 2, y), (x + w / 2, y + 0.75 * h), (x, y + h), (x - w / 2, y + 0.75 * h)]
+    c.polygon(body, color=color, fill=tint(color, k))
+    for s in (-1, 1):
+        c.polygon([(x + s * w / 2, y), (x + s * (w / 2 + 0.22 * w), y - 0.08 * h), (x + s * w / 2, y + 0.2 * h)],
+                  color=color, fill=tint(color, 0.55))
+    if flame:
+        c.polygon([(x - 0.3 * w, y), (x, y - 0.35 * h), (x + 0.3 * w, y)], color="muted",
+                  fill=tint("muted", 0.6), width=style.CTRL)
