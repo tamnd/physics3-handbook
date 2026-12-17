@@ -1,0 +1,2014 @@
+# The catalogue of the volumes of Physics 3.0.
+# Generated from docs/plan/roadmap/tools/catalogue.py and the YAML blocks of docs/plan/roadmap/<shelf>.md
+# by tools/roadmap_export.py. Do not edit by hand: change the catalogue and the shelf file, then run
+#   uv run --with pyyaml python tools/roadmap_export.py export
+# docs/roadmap.md explains the fields.
+
+shelves:
+  S: School physics
+  F: Foundations and methods
+  M: Mechanics and dynamics
+  E: Electromagnetism, optics and plasma
+  T: Thermal and statistical physics
+  Q: Quantum physics and quantum information
+  R: Relativity and gravitation
+  C: Condensed matter and materials
+  H: Nuclear, particle and field theory
+  A: Astrophysics and cosmology
+  B: Physics of life, Earth and technology
+  X: Frontiers
+
+levels: [elementary, middle, high, undergraduate, graduate, research]
+
+volumes:
+  - code: S1
+    title: Pushes and Pulls
+    slug: pushes-and-pulls
+    shelf: S
+    level: elementary
+    grades: [1, 2]
+    budget: 130
+    prerequisites: []
+    math3: []
+    physh: [General Physics, Physics Education Research]
+    status: planned
+  - code: S2
+    title: Light and Sound
+    slug: light-and-sound
+    shelf: S
+    level: elementary
+    grades: [1, 2]
+    budget: 130
+    prerequisites: []
+    math3: []
+    physh: [General Physics, Physics Education Research]
+    status: planned
+  - code: S3
+    title: Hot and Cold
+    slug: hot-and-cold
+    shelf: S
+    level: elementary
+    grades: [2, 3]
+    budget: 140
+    prerequisites: [S1]
+    math3: []
+    physh: [General Physics, Physics Education Research]
+    status: planned
+  - code: S4
+    title: Magnets and Electricity
+    slug: magnets-and-electricity
+    shelf: S
+    level: elementary
+    grades: [3, 4]
+    budget: 150
+    prerequisites: [S1]
+    math3: []
+    physh: [General Physics, Physics Education Research]
+    status: planned
+  - code: S5
+    title: Earth, Moon and Sky
+    slug: earth-moon-and-sky
+    shelf: S
+    level: elementary
+    grades: [3, 4]
+    budget: 150
+    prerequisites: [S2]
+    math3: []
+    physh: [General Physics, Physics Education Research]
+    status: planned
+  - code: S6
+    title: Measuring the World
+    slug: measuring-the-world
+    shelf: S
+    level: elementary
+    grades: [4, 5]
+    budget: 160
+    prerequisites: [S1]
+    math3: [S6]
+    physh: [General Physics, Physics Education Research]
+    status: planned
+  - code: S7
+    title: Energy and Machines
+    slug: energy-and-machines
+    shelf: S
+    level: elementary
+    grades: [4, 5]
+    budget: 170
+    prerequisites: [S3, S4, S6]
+    math3: []
+    physh: [General Physics, Physics Education Research]
+    status: planned
+  - code: S8
+    title: Motion and Forces
+    slug: motion-and-forces
+    shelf: S
+    level: middle
+    grades: [6, 7]
+    budget: 240
+    prerequisites: [S7]
+    math3: [S9]
+    physh: [General Physics, Physics Education Research]
+    status: planned
+  - code: S9
+    title: Matter and Particles
+    slug: matter-and-particles
+    shelf: S
+    level: middle
+    grades: [6, 7]
+    budget: 220
+    prerequisites: [S3, S6]
+    math3: [S9]
+    physh: [General Physics, Physics Education Research]
+    status: planned
+  - code: S10
+    title: Sound and Light Waves
+    slug: sound-and-light-waves
+    shelf: S
+    level: middle
+    grades: [7, 8]
+    budget: 240
+    prerequisites: [S2, S8]
+    math3: []
+    physh: [General Physics, Physics Education Research]
+    status: planned
+  - code: S11
+    title: Electricity and Magnetism at School
+    slug: electricity-and-magnetism-at-school
+    shelf: S
+    level: middle
+    grades: [7, 8]
+    budget: 240
+    prerequisites: [S8]
+    math3: [S11]
+    physh: [General Physics, Physics Education Research]
+    status: planned
+  - code: S12
+    title: Energy, Resources and Climate
+    slug: energy-resources-and-climate
+    shelf: S
+    level: middle
+    grades: [8]
+    budget: 220
+    prerequisites: [S7, S9]
+    math3: [S14]
+    physh: [General Physics, Physics Education Research]
+    status: planned
+  - code: S13
+    title: Space and the Universe
+    slug: space-and-the-universe
+    shelf: S
+    level: middle
+    grades: [8]
+    budget: 240
+    prerequisites: [S5, S10]
+    math3: []
+    physh: [General Physics, Physics Education Research]
+    status: planned
+  - code: S14
+    title: Motion and Newton's Laws
+    slug: motion-and-newtons-laws
+    shelf: S
+    level: high
+    grades: [9, 10]
+    budget: 320
+    prerequisites: [S8]
+    math3: [S15]
+    physh: [General Physics, Physics Education Research]
+    status: planned
+  - code: S15
+    title: Energy, Momentum and Rotation
+    slug: energy-momentum-and-rotation
+    shelf: S
+    level: high
+    grades: [10]
+    budget: 320
+    prerequisites: [S14]
+    math3: [S19]
+    physh: [General Physics, Physics Education Research]
+    status: planned
+  - code: S16
+    title: Heat and Gases
+    slug: heat-and-gases
+    shelf: S
+    level: high
+    grades: [10]
+    budget: 260
+    prerequisites: [S12, S15]
+    math3: []
+    physh: [General Physics, Physics Education Research]
+    status: planned
+  - code: S17
+    title: Oscillations, Circular Motion and Gravitation
+    slug: oscillations-circular-motion-and-gravitation
+    shelf: S
+    level: high
+    grades: [11]
+    budget: 300
+    prerequisites: [S15]
+    math3: []
+    physh: [General Physics, Physics Education Research]
+    status: planned
+  - code: S18
+    title: Waves and Optics
+    slug: waves-and-optics
+    shelf: S
+    level: high
+    grades: [11]
+    budget: 320
+    prerequisites: [S10, S17]
+    math3: [S18]
+    physh: [General Physics, Physics Education Research]
+    status: planned
+  - code: S19
+    title: Electric Circuits
+    slug: electric-circuits
+    shelf: S
+    level: high
+    grades: [11]
+    budget: 280
+    prerequisites: [S11, S15]
+    math3: []
+    physh: [General Physics, Physics Education Research]
+    status: planned
+  - code: S20
+    title: Electric and Magnetic Fields
+    slug: electric-and-magnetic-fields
+    shelf: S
+    level: high
+    grades: [11, 12]
+    budget: 340
+    prerequisites: [S17, S19]
+    math3: [S23]
+    physh: [General Physics, Physics Education Research]
+    status: planned
+  - code: S21
+    title: Quanta, Atoms and Nuclei
+    slug: quanta-atoms-and-nuclei
+    shelf: S
+    level: high
+    grades: [12]
+    budget: 320
+    prerequisites: [S18, S20]
+    math3: [S21]
+    physh: [General Physics, Physics Education Research]
+    status: planned
+  - code: S22
+    title: Relativity and the Cosmos
+    slug: relativity-and-the-cosmos
+    shelf: S
+    level: high
+    grades: [12]
+    budget: 280
+    prerequisites: [S13, S21]
+    math3: []
+    physh: [General Physics, Physics Education Research]
+    status: planned
+  - code: S23
+    title: Experiments and Data
+    slug: experiments-and-data
+    shelf: S
+    level: high
+    grades: [9, 10, 11, 12]
+    budget: 260
+    prerequisites: [S14]
+    math3: [S14]
+    physh: [General Physics, Physics Education Research]
+    status: planned
+  - code: S24
+    title: "Olympiad Physics: Mechanics"
+    slug: olympiad-physics-mechanics
+    shelf: S
+    level: high
+    grades: [11, 12]
+    budget: 380
+    prerequisites: [S17]
+    math3: [S24]
+    physh: [General Physics, Physics Education Research]
+    status: planned
+  - code: S25
+    title: "Olympiad Physics: Fields, Waves, Heat and Modern Physics"
+    slug: olympiad-physics-fields-waves-heat-and-modern-physics
+    shelf: S
+    level: high
+    grades: [12]
+    budget: 400
+    prerequisites: [S16, S21, S24]
+    math3: []
+    physh: [General Physics, Physics Education Research]
+    status: planned
+  - code: F1
+    title: Estimation, Scaling and Dimensional Analysis
+    slug: estimation-scaling-and-dimensional-analysis
+    shelf: F
+    level: undergraduate
+    year: 1
+    budget: 260
+    prerequisites: [S15]
+    math3: [A1]
+    physh: [General Physics]
+    status: planned
+  - code: F2
+    title: Measurement and Uncertainty
+    slug: measurement-and-uncertainty
+    shelf: F
+    level: undergraduate
+    year: 1
+    budget: 300
+    prerequisites: [S23]
+    math3: [P1]
+    physh: [General Physics]
+    status: planned
+  - code: F3
+    title: Mathematical Methods for Physics I
+    slug: mathematical-methods-for-physics-i
+    shelf: F
+    level: undergraduate
+    year: 1
+    budget: 450
+    prerequisites: [S15]
+    math3: [N1, A1]
+    physh: [General Physics]
+    status: planned
+  - code: F4
+    title: Mathematical Methods for Physics II
+    slug: mathematical-methods-for-physics-ii
+    shelf: F
+    level: undergraduate
+    year: 2
+    budget: 500
+    prerequisites: [F3]
+    math3: [N2, N5]
+    physh: [General Physics]
+    status: planned
+  - code: F5
+    title: Computational Physics
+    slug: computational-physics
+    shelf: F
+    level: undergraduate
+    year: 2
+    budget: 400
+    prerequisites: [F3, M1]
+    math3: [C1]
+    physh: [General Physics]
+    status: planned
+  - code: F6
+    title: Data Analysis for Physicists
+    slug: data-analysis-for-physicists
+    shelf: F
+    level: undergraduate
+    year: 2
+    budget: 360
+    prerequisites: [F2, F5]
+    math3: [P2]
+    physh: [General Physics]
+    status: planned
+  - code: F7
+    title: History of Physics to 1945
+    slug: history-of-physics-to-1945
+    shelf: F
+    level: undergraduate
+    year: 2
+    budget: 400
+    prerequisites: [S22]
+    math3: []
+    physh: [General Physics]
+    status: planned
+  - code: F8
+    title: Experimental Methods and Instrumentation
+    slug: experimental-methods-and-instrumentation
+    shelf: F
+    level: undergraduate
+    year: 3
+    budget: 420
+    prerequisites: [F6, E2]
+    math3: []
+    physh: [General Physics]
+    status: planned
+  - code: F9
+    title: Symmetry and Geometry for Physicists
+    slug: symmetry-and-geometry-for-physicists
+    shelf: F
+    level: graduate
+    budget: 500
+    prerequisites: [F4]
+    math3: [A3, G4]
+    physh: [General Physics, "Particles & Fields", "Condensed Matter, Materials & Applied Physics"]
+    status: planned
+    state: "2026-12"
+  - code: F10
+    title: Asymptotics, Perturbation and Green's Functions
+    slug: asymptotics-perturbation-and-greens-functions
+    shelf: F
+    level: graduate
+    budget: 420
+    prerequisites: [F4]
+    math3: [N23]
+    physh: [General Physics]
+    status: planned
+    state: "2026-12"
+  - code: F11
+    title: Large-Scale Scientific Computing
+    slug: large-scale-scientific-computing
+    shelf: F
+    level: graduate
+    budget: 450
+    prerequisites: [F6]
+    math3: [C3, C10]
+    physh: [Interdisciplinary Physics, General Physics]
+    status: planned
+    state: "2026-12"
+  - code: F12
+    title: Machine Learning for Physics
+    slug: machine-learning-for-physics
+    shelf: F
+    level: graduate
+    budget: 420
+    prerequisites: [F6]
+    math3: [C12]
+    physh: [Interdisciplinary Physics, General Physics]
+    status: planned
+    state: "2026-12"
+  - code: F13
+    title: Philosophy of Physics
+    slug: philosophy-of-physics
+    shelf: F
+    level: graduate
+    budget: 380
+    prerequisites: [F7, Q3, R2]
+    math3: []
+    physh: [General Physics]
+    status: planned
+    state: "2026-12"
+  - code: F14
+    title: History of Physics since 1945
+    slug: history-of-physics-since-1945
+    shelf: F
+    level: graduate
+    budget: 420
+    prerequisites: [F7, H1]
+    math3: []
+    physh: [General Physics]
+    status: planned
+    state: "2026-12"
+  - code: F15
+    title: Doing Research in Physics
+    slug: doing-research-in-physics
+    shelf: F
+    level: graduate
+    budget: 300
+    prerequisites: [F6]
+    math3: []
+    physh: [General Physics, Interdisciplinary Physics]
+    status: planned
+    state: "2026-12"
+  - code: F16
+    title: How People Learn Physics
+    slug: how-people-learn-physics
+    shelf: F
+    level: graduate
+    budget: 350
+    prerequisites: [F6]
+    math3: []
+    physh: [Physics Education Research]
+    status: planned
+    state: "2026-12"
+  - code: F17
+    title: Research in Physics Education
+    slug: research-in-physics-education
+    shelf: F
+    level: research
+    budget: 350
+    prerequisites: [F16, F15]
+    math3: []
+    physh: [Physics Education Research, Interdisciplinary Physics]
+    status: planned
+    state: "2026-12"
+  - code: M1
+    title: Mechanics
+    slug: mechanics
+    shelf: M
+    level: undergraduate
+    year: 1
+    budget: 480
+    prerequisites: [S15]
+    math3: [N1]
+    physh: [General Physics]
+    status: planned
+  - code: M2
+    title: Oscillations and Waves
+    slug: oscillations-and-waves
+    shelf: M
+    level: undergraduate
+    year: 1
+    budget: 360
+    prerequisites: [M1]
+    math3: [A1]
+    physh: [General Physics]
+    status: planned
+  - code: M3
+    title: Analytical Mechanics
+    slug: analytical-mechanics
+    shelf: M
+    level: undergraduate
+    year: 2
+    budget: 460
+    prerequisites: [M2, F4]
+    math3: [N4, A2]
+    physh: [General Physics]
+    status: planned
+  - code: M4
+    title: Nonlinear Dynamics and Chaos
+    slug: nonlinear-dynamics-and-chaos
+    shelf: M
+    level: undergraduate
+    year: 3
+    budget: 400
+    prerequisites: [M3]
+    math3: [N4]
+    physh: [Nonlinear Dynamics]
+    status: planned
+  - code: M5
+    title: Fluid Mechanics
+    slug: fluid-mechanics
+    shelf: M
+    level: undergraduate
+    year: 3
+    budget: 450
+    prerequisites: [M3, F1]
+    math3: [N2, N5]
+    physh: [Fluid Dynamics]
+    status: planned
+  - code: M6
+    title: Acoustics
+    slug: acoustics
+    shelf: M
+    level: undergraduate
+    year: 4
+    budget: 360
+    prerequisites: [M5]
+    math3: []
+    physh: [Fluid Dynamics, Interdisciplinary Physics]
+    status: planned
+  - code: M7
+    title: Continuum Mechanics and Elasticity
+    slug: continuum-mechanics-and-elasticity
+    shelf: M
+    level: graduate
+    budget: 450
+    prerequisites: [M5]
+    math3: []
+    physh: ["Condensed Matter, Materials & Applied Physics", "Polymers & Soft Matter"]
+    status: planned
+    state: "2026-12"
+  - code: M8
+    title: Hamiltonian Dynamics and Integrable Systems
+    slug: hamiltonian-dynamics-and-integrable-systems
+    shelf: M
+    level: graduate
+    budget: 420
+    prerequisites: [M4]
+    math3: [G16]
+    physh: [Nonlinear Dynamics, General Physics]
+    status: planned
+    state: "2026-12"
+  - code: M9
+    title: Celestial Mechanics and Astrodynamics
+    slug: celestial-mechanics-and-astrodynamics
+    shelf: M
+    level: graduate
+    budget: 400
+    prerequisites: [M4]
+    math3: []
+    physh: ["Gravitation, Cosmology & Astrophysics", Nonlinear Dynamics]
+    status: planned
+    state: "2026-12"
+  - code: M10
+    title: Nonlinear Waves and Solitons
+    slug: nonlinear-waves-and-solitons
+    shelf: M
+    level: graduate
+    budget: 400
+    prerequisites: [M4, M5]
+    math3: []
+    physh: [Nonlinear Dynamics, Fluid Dynamics, "Atomic, Molecular & Optical"]
+    status: planned
+    state: "2026-12"
+  - code: M11
+    title: Turbulence
+    slug: turbulence
+    shelf: M
+    level: research
+    budget: 420
+    prerequisites: [M13, T4]
+    math3: [N30]
+    physh: [Fluid Dynamics, "Statistical Physics & Thermodynamics", Nonlinear Dynamics]
+    status: planned
+    state: "2026-12"
+  - code: M12
+    title: Pattern Formation and Self-Organization
+    slug: pattern-formation-and-self-organization
+    shelf: M
+    level: research
+    budget: 380
+    prerequisites: [M10, T5]
+    math3: []
+    physh: [Nonlinear Dynamics, Physics of Living Systems, "Polymers & Soft Matter"]
+    status: planned
+    state: "2026-12"
+  - code: M13
+    title: Hydrodynamic Stability and Advanced Fluid Dynamics
+    slug: hydrodynamic-stability-and-advanced-fluid-dynamics
+    shelf: M
+    level: graduate
+    budget: 420
+    prerequisites: [M5]
+    math3: [N9]
+    physh: [Fluid Dynamics, Nonlinear Dynamics]
+    status: planned
+    state: "2026-12"
+  - code: E1
+    title: Electricity and Magnetism
+    slug: electricity-and-magnetism
+    shelf: E
+    level: undergraduate
+    year: 1
+    budget: 460
+    prerequisites: [M1]
+    math3: [N2]
+    physh: [General Physics]
+    status: planned
+  - code: E2
+    title: Electronics
+    slug: electronics
+    shelf: E
+    level: undergraduate
+    year: 2
+    budget: 360
+    prerequisites: [E1]
+    math3: []
+    physh: [General Physics, "Condensed Matter, Materials & Applied Physics"]
+    status: planned
+  - code: E3
+    title: Optics
+    slug: optics
+    shelf: E
+    level: undergraduate
+    year: 2
+    budget: 420
+    prerequisites: [M2, E1]
+    math3: []
+    physh: ["Atomic, Molecular & Optical"]
+    status: planned
+  - code: E4
+    title: Electrodynamics
+    slug: electrodynamics
+    shelf: E
+    level: undergraduate
+    year: 3
+    budget: 480
+    prerequisites: [E3, F4, R1]
+    math3: []
+    physh: [General Physics, "Atomic, Molecular & Optical"]
+    status: planned
+  - code: E5
+    title: Classical Electrodynamics
+    slug: classical-electrodynamics
+    shelf: E
+    level: graduate
+    budget: 550
+    prerequisites: [E4]
+    math3: []
+    physh: [General Physics, "Atomic, Molecular & Optical", "Accelerators & Beams"]
+    status: planned
+    state: "2026-12"
+  - code: E6
+    title: Lasers and Photonics
+    slug: lasers-and-photonics
+    shelf: E
+    level: graduate
+    budget: 450
+    prerequisites: [E4, Q3]
+    math3: []
+    physh: ["Atomic, Molecular & Optical", "Condensed Matter, Materials & Applied Physics"]
+    status: planned
+    state: "2026-12"
+  - code: E7
+    title: Nonlinear Optics
+    slug: nonlinear-optics
+    shelf: E
+    level: graduate
+    budget: 400
+    prerequisites: [E6]
+    math3: []
+    physh: ["Atomic, Molecular & Optical", Nonlinear Dynamics]
+    status: planned
+    state: "2026-12"
+  - code: E8
+    title: Plasma Physics
+    slug: plasma-physics
+    shelf: E
+    level: graduate
+    budget: 460
+    prerequisites: [E5, T3]
+    math3: []
+    physh: [Plasma Physics]
+    status: planned
+    state: "2026-12"
+  - code: E9
+    title: Accelerator and Beam Physics
+    slug: accelerator-and-beam-physics
+    shelf: E
+    level: graduate
+    budget: 400
+    prerequisites: [E5]
+    math3: []
+    physh: ["Accelerators & Beams"]
+    status: planned
+    state: "2026-12"
+  - code: E10
+    title: Fusion Plasma Physics
+    slug: fusion-plasma-physics
+    shelf: E
+    level: research
+    budget: 420
+    prerequisites: [E8]
+    math3: []
+    physh: [Plasma Physics, "Energy Science & Technology"]
+    status: planned
+    state: "2026-12"
+  - code: E11
+    title: Space and Astrophysical Plasmas
+    slug: space-and-astrophysical-plasmas
+    shelf: E
+    level: research
+    budget: 400
+    prerequisites: [E8, A3]
+    math3: []
+    physh: [Plasma Physics, "Gravitation, Cosmology & Astrophysics"]
+    status: planned
+    state: "2026-12"
+  - code: E12
+    title: Nanophotonics and Metamaterials
+    slug: nanophotonics-and-metamaterials
+    shelf: E
+    level: research
+    budget: 400
+    prerequisites: [E7, C2]
+    math3: []
+    physh: ["Atomic, Molecular & Optical", "Condensed Matter, Materials & Applied Physics"]
+    status: planned
+    state: "2026-12"
+  - code: E13
+    title: Attosecond and Strong-Field Physics
+    slug: attosecond-and-strong-field-physics
+    shelf: E
+    level: research
+    budget: 380
+    prerequisites: [E7, Q4, F5]
+    math3: []
+    physh: ["Atomic, Molecular & Optical"]
+    status: planned
+    state: "2026-12"
+  - code: E14
+    title: Advanced Accelerators and Light Sources
+    slug: advanced-accelerators-and-light-sources
+    shelf: E
+    level: research
+    budget: 380
+    prerequisites: [E8, E9]
+    math3: []
+    physh: ["Accelerators & Beams", Plasma Physics]
+    status: planned
+    state: "2026-12"
+  - code: T1
+    title: Thermal Physics
+    slug: thermal-physics
+    shelf: T
+    level: undergraduate
+    year: 2
+    budget: 380
+    prerequisites: [M1]
+    math3: [N2, P1]
+    physh: ["Statistical Physics & Thermodynamics"]
+    status: planned
+  - code: T2
+    title: Statistical Mechanics
+    slug: statistical-mechanics
+    shelf: T
+    level: undergraduate
+    year: 3
+    budget: 450
+    prerequisites: [T1, Q2]
+    math3: []
+    physh: ["Statistical Physics & Thermodynamics"]
+    status: planned
+  - code: T3
+    title: Kinetic Theory and Transport
+    slug: kinetic-theory-and-transport
+    shelf: T
+    level: graduate
+    budget: 400
+    prerequisites: [T2, M5]
+    math3: []
+    physh: ["Statistical Physics & Thermodynamics", Fluid Dynamics]
+    status: planned
+    state: "2026-12"
+  - code: T4
+    title: Phase Transitions and the Renormalization Group
+    slug: phase-transitions-and-the-renormalization-group
+    shelf: T
+    level: graduate
+    budget: 480
+    prerequisites: [T2]
+    math3: [C19]
+    physh: ["Statistical Physics & Thermodynamics", "Condensed Matter, Materials & Applied Physics"]
+    status: planned
+    state: "2026-12"
+  - code: T5
+    title: Nonequilibrium Statistical Physics
+    slug: nonequilibrium-statistical-physics
+    shelf: T
+    level: graduate
+    budget: 450
+    prerequisites: [T2]
+    math3: [P4]
+    physh: ["Statistical Physics & Thermodynamics", Nonlinear Dynamics]
+    status: planned
+    state: "2026-12"
+  - code: T6
+    title: Complex Systems and Networks
+    slug: complex-systems-and-networks
+    shelf: T
+    level: graduate
+    budget: 400
+    prerequisites: [T5]
+    math3: [D3]
+    physh: [Networks, Interdisciplinary Physics, "Statistical Physics & Thermodynamics"]
+    status: planned
+    state: "2026-12"
+  - code: T7
+    title: Disordered Systems and Spin Glasses
+    slug: disordered-systems-and-spin-glasses
+    shelf: T
+    level: research
+    budget: 420
+    prerequisites: [T4]
+    math3: [P8]
+    physh: ["Statistical Physics & Thermodynamics", "Condensed Matter, Materials & Applied Physics"]
+    status: planned
+    state: "2026-12"
+  - code: T8
+    title: Exactly Solvable Models
+    slug: exactly-solvable-models
+    shelf: T
+    level: research
+    budget: 420
+    prerequisites: [T4]
+    math3: [P13]
+    physh: ["Statistical Physics & Thermodynamics", "Condensed Matter, Materials & Applied Physics"]
+    status: planned
+    state: "2026-12"
+  - code: T9
+    title: Stochastic Thermodynamics and the Physics of Information
+    slug: stochastic-thermodynamics-and-the-physics-of-information
+    shelf: T
+    level: research
+    budget: 380
+    prerequisites: [T5, Q5]
+    math3: [P5]
+    physh: ["Statistical Physics & Thermodynamics", "Quantum Information, Science & Technology"]
+    status: planned
+    state: "2026-12"
+  - code: T10
+    title: Active Matter
+    slug: active-matter
+    shelf: T
+    level: research
+    budget: 380
+    prerequisites: [T5, C4]
+    math3: []
+    physh: ["Polymers & Soft Matter", Physics of Living Systems, "Statistical Physics & Thermodynamics"]
+    status: planned
+    state: "2026-12"
+  - code: T11
+    title: Statistical Physics of Learning
+    slug: statistical-physics-of-learning
+    shelf: T
+    level: research
+    budget: 380
+    prerequisites: [T7, F12]
+    math3: [C12]
+    physh: [Interdisciplinary Physics, "Statistical Physics & Thermodynamics", Networks]
+    status: planned
+    state: "2026-12"
+  - code: Q1
+    title: Modern Physics
+    slug: modern-physics
+    shelf: Q
+    level: undergraduate
+    year: 1
+    budget: 380
+    prerequisites: [M2, E1]
+    math3: []
+    physh: ["Atomic, Molecular & Optical", General Physics]
+    status: planned
+  - code: Q2
+    title: Quantum Mechanics
+    slug: quantum-mechanics
+    shelf: Q
+    level: undergraduate
+    year: 2
+    budget: 500
+    prerequisites: [Q1]
+    math3: [A2]
+    physh: ["Atomic, Molecular & Optical", "Quantum Information, Science & Technology"]
+    status: planned
+  - code: Q3
+    title: Advanced Quantum Mechanics
+    slug: advanced-quantum-mechanics
+    shelf: Q
+    level: undergraduate
+    year: 3
+    budget: 500
+    prerequisites: [Q2, F4]
+    math3: []
+    physh: ["Atomic, Molecular & Optical", "Particles & Fields"]
+    status: planned
+  - code: Q4
+    title: Atomic and Molecular Physics
+    slug: atomic-and-molecular-physics
+    shelf: Q
+    level: undergraduate
+    year: 4
+    budget: 420
+    prerequisites: [Q3]
+    math3: []
+    physh: ["Atomic, Molecular & Optical"]
+    status: planned
+  - code: Q5
+    title: Quantum Information and Computation
+    slug: quantum-information-and-computation
+    shelf: Q
+    level: undergraduate
+    year: 4
+    budget: 450
+    prerequisites: [Q2]
+    math3: []
+    physh: ["Quantum Information, Science & Technology"]
+    status: planned
+  - code: Q6
+    title: Quantum Optics
+    slug: quantum-optics
+    shelf: Q
+    level: graduate
+    budget: 450
+    prerequisites: [Q4, E3]
+    math3: []
+    physh: ["Atomic, Molecular & Optical", "Quantum Information, Science & Technology"]
+    status: planned
+    state: "2026-12"
+  - code: Q7
+    title: Open Quantum Systems
+    slug: open-quantum-systems
+    shelf: Q
+    level: graduate
+    budget: 400
+    prerequisites: [Q3, Q5, T2]
+    math3: []
+    physh: ["Quantum Information, Science & Technology", "Statistical Physics & Thermodynamics"]
+    status: planned
+    state: "2026-12"
+  - code: Q8
+    title: Quantum Gases and Ultracold Atoms
+    slug: quantum-gases-and-ultracold-atoms
+    shelf: Q
+    level: graduate
+    budget: 420
+    prerequisites: [Q4, T2]
+    math3: []
+    physh: ["Atomic, Molecular & Optical", "Condensed Matter, Materials & Applied Physics"]
+    status: planned
+    state: "2026-12"
+  - code: Q9
+    title: Quantum Communication and Cryptography
+    slug: quantum-communication-and-cryptography
+    shelf: Q
+    level: graduate
+    budget: 360
+    prerequisites: [Q5]
+    math3: []
+    physh: ["Quantum Information, Science & Technology"]
+    status: planned
+    state: "2026-12"
+  - code: Q10
+    title: Quantum Error Correction and Fault Tolerance
+    slug: quantum-error-correction-and-fault-tolerance
+    shelf: Q
+    level: research
+    budget: 420
+    prerequisites: [Q7]
+    math3: []
+    physh: ["Quantum Information, Science & Technology"]
+    status: planned
+    state: "2026-12"
+  - code: Q11
+    title: Quantum Algorithms and Complexity
+    slug: quantum-algorithms-and-complexity
+    shelf: Q
+    level: research
+    budget: 400
+    prerequisites: [Q5]
+    math3: [D14]
+    physh: ["Quantum Information, Science & Technology"]
+    status: planned
+    state: "2026-12"
+  - code: Q12
+    title: Quantum Metrology, Sensing and Clocks
+    slug: quantum-metrology-sensing-and-clocks
+    shelf: Q
+    level: research
+    budget: 400
+    prerequisites: [Q6, Q7]
+    math3: []
+    physh: ["Atomic, Molecular & Optical", "Quantum Information, Science & Technology"]
+    status: planned
+    state: "2026-12"
+  - code: Q13
+    title: Quantum Computing Hardware
+    slug: quantum-computing-hardware
+    shelf: Q
+    level: research
+    budget: 420
+    prerequisites: [Q6, Q10]
+    math3: []
+    physh: ["Quantum Information, Science & Technology", "Condensed Matter, Materials & Applied Physics"]
+    status: planned
+    state: "2026-12"
+  - code: Q14
+    title: Quantum Simulation
+    slug: quantum-simulation
+    shelf: Q
+    level: research
+    budget: 380
+    prerequisites: [Q8, Q10]
+    math3: []
+    physh: ["Quantum Information, Science & Technology", "Atomic, Molecular & Optical", "Condensed Matter, Materials & Applied Physics"]
+    status: planned
+    state: "2026-12"
+  - code: Q15
+    title: Foundations of Quantum Mechanics
+    slug: foundations-of-quantum-mechanics
+    shelf: Q
+    level: research
+    budget: 380
+    prerequisites: [Q7]
+    math3: []
+    physh: ["Quantum Information, Science & Technology", General Physics]
+    status: planned
+    state: "2026-12"
+  - code: R1
+    title: Special Relativity
+    slug: special-relativity
+    shelf: R
+    level: undergraduate
+    year: 2
+    budget: 300
+    prerequisites: [E1]
+    math3: []
+    physh: [General Physics]
+    status: planned
+  - code: R2
+    title: "Gravitation: A First Course in General Relativity"
+    slug: gravitation-a-first-course-in-general-relativity
+    shelf: R
+    level: undergraduate
+    year: 4
+    budget: 450
+    prerequisites: [R1, M3]
+    math3: []
+    physh: ["Gravitation, Cosmology & Astrophysics"]
+    status: planned
+  - code: R3
+    title: General Relativity
+    slug: general-relativity
+    shelf: R
+    level: graduate
+    budget: 550
+    prerequisites: [R2, F9]
+    math3: [G8]
+    physh: ["Gravitation, Cosmology & Astrophysics"]
+    status: planned
+    state: "2026-12"
+  - code: R4
+    title: Black Holes
+    slug: black-holes
+    shelf: R
+    level: research
+    budget: 450
+    prerequisites: [R3]
+    math3: [C40]
+    physh: ["Gravitation, Cosmology & Astrophysics"]
+    status: planned
+    state: "2026-12"
+  - code: R5
+    title: Gravitational Waves
+    slug: gravitational-waves
+    shelf: R
+    level: research
+    budget: 450
+    prerequisites: [R3]
+    math3: [C6]
+    physh: ["Gravitation, Cosmology & Astrophysics"]
+    status: planned
+    state: "2026-12"
+  - code: R6
+    title: Quantum Fields in Curved Spacetime
+    slug: quantum-fields-in-curved-spacetime
+    shelf: R
+    level: research
+    budget: 420
+    prerequisites: [R3, H2]
+    math3: [C16]
+    physh: ["Gravitation, Cosmology & Astrophysics", "Particles & Fields"]
+    status: planned
+    state: "2026-12"
+  - code: R7
+    title: Numerical Relativity
+    slug: numerical-relativity
+    shelf: R
+    level: research
+    budget: 400
+    prerequisites: [R5, F11]
+    math3: [C10]
+    physh: ["Gravitation, Cosmology & Astrophysics"]
+    status: planned
+    state: "2026-12"
+  - code: R8
+    title: Testing Gravity
+    slug: testing-gravity
+    shelf: R
+    level: research
+    budget: 400
+    prerequisites: [R3]
+    math3: []
+    physh: ["Gravitation, Cosmology & Astrophysics", "Atomic, Molecular & Optical"]
+    status: planned
+    state: "2026-12"
+  - code: C1
+    title: Solid State Physics
+    slug: solid-state-physics
+    shelf: C
+    level: undergraduate
+    year: 4
+    budget: 480
+    prerequisites: [Q3, T2]
+    math3: []
+    physh: ["Condensed Matter, Materials & Applied Physics"]
+    status: planned
+  - code: C2
+    title: Condensed Matter Physics
+    slug: condensed-matter-physics
+    shelf: C
+    level: graduate
+    budget: 550
+    prerequisites: [C1]
+    math3: []
+    physh: ["Condensed Matter, Materials & Applied Physics"]
+    status: planned
+    state: "2026-12"
+  - code: C3
+    title: Quantum Many-Body Theory
+    slug: quantum-many-body-theory
+    shelf: C
+    level: graduate
+    budget: 550
+    prerequisites: [C2, F10]
+    math3: []
+    physh: ["Condensed Matter, Materials & Applied Physics", "Statistical Physics & Thermodynamics"]
+    status: planned
+    state: "2026-12"
+  - code: C4
+    title: Soft Matter Physics
+    slug: soft-matter-physics
+    shelf: C
+    level: graduate
+    budget: 450
+    prerequisites: [T2]
+    math3: []
+    physh: ["Polymers & Soft Matter"]
+    status: planned
+    state: "2026-12"
+  - code: C5
+    title: Semiconductor Physics and Devices
+    slug: semiconductor-physics-and-devices
+    shelf: C
+    level: undergraduate
+    year: 4
+    budget: 400
+    prerequisites: [C1]
+    math3: []
+    physh: ["Condensed Matter, Materials & Applied Physics", "Energy Science & Technology"]
+    status: planned
+  - code: C6
+    title: Magnetism
+    slug: magnetism
+    shelf: C
+    level: graduate
+    budget: 420
+    prerequisites: [C2]
+    math3: []
+    physh: ["Condensed Matter, Materials & Applied Physics"]
+    status: planned
+    state: "2026-12"
+  - code: C7
+    title: Superconductivity
+    slug: superconductivity
+    shelf: C
+    level: graduate
+    budget: 450
+    prerequisites: [C3]
+    math3: []
+    physh: ["Condensed Matter, Materials & Applied Physics"]
+    status: planned
+    state: "2026-12"
+  - code: C8
+    title: Mesoscopic Physics and Quantum Transport
+    slug: mesoscopic-physics-and-quantum-transport
+    shelf: C
+    level: graduate
+    budget: 420
+    prerequisites: [C2, Q7]
+    math3: []
+    physh: ["Condensed Matter, Materials & Applied Physics", "Quantum Information, Science & Technology"]
+    status: planned
+    state: "2026-12"
+  - code: C9
+    title: Computational Materials Science
+    slug: computational-materials-science
+    shelf: C
+    level: graduate
+    budget: 420
+    prerequisites: [C2, F11]
+    math3: []
+    physh: ["Condensed Matter, Materials & Applied Physics"]
+    status: planned
+    state: "2026-12"
+  - code: C10
+    title: Topological Phases of Matter
+    slug: topological-phases-of-matter
+    shelf: C
+    level: research
+    budget: 460
+    prerequisites: [C3]
+    math3: [G5]
+    physh: ["Condensed Matter, Materials & Applied Physics"]
+    status: planned
+    state: "2026-12"
+  - code: C11
+    title: Strongly Correlated Electrons
+    slug: strongly-correlated-electrons
+    shelf: C
+    level: research
+    budget: 460
+    prerequisites: [C6, C7]
+    math3: []
+    physh: ["Condensed Matter, Materials & Applied Physics"]
+    status: planned
+    state: "2026-12"
+  - code: C12
+    title: "Two-Dimensional and Moiré Materials"
+    slug: two-dimensional-and-moire-materials
+    shelf: C
+    level: research
+    budget: 400
+    prerequisites: [C10, C7]
+    math3: []
+    physh: ["Condensed Matter, Materials & Applied Physics"]
+    status: planned
+    state: "2026-12"
+  - code: C13
+    title: Frustrated Magnets and Quantum Spin Liquids
+    slug: frustrated-magnets-and-quantum-spin-liquids
+    shelf: C
+    level: research
+    budget: 400
+    prerequisites: [C6, C10]
+    math3: []
+    physh: ["Condensed Matter, Materials & Applied Physics"]
+    status: planned
+    state: "2026-12"
+  - code: C14
+    title: Tensor Networks and Many-Body Numerics
+    slug: tensor-networks-and-many-body-numerics
+    shelf: C
+    level: research
+    budget: 420
+    prerequisites: [C3, F11, Q5]
+    math3: []
+    physh: ["Condensed Matter, Materials & Applied Physics", "Quantum Information, Science & Technology"]
+    status: planned
+    state: "2026-12"
+  - code: C15
+    title: Quantum Dynamics out of Equilibrium
+    slug: quantum-dynamics-out-of-equilibrium
+    shelf: C
+    level: research
+    budget: 400
+    prerequisites: [C3, Q7]
+    math3: []
+    physh: ["Condensed Matter, Materials & Applied Physics", "Statistical Physics & Thermodynamics", "Quantum Information, Science & Technology"]
+    status: planned
+    state: "2026-12"
+  - code: C16
+    title: Glasses, Jamming and Granular Matter
+    slug: glasses-jamming-and-granular-matter
+    shelf: C
+    level: research
+    budget: 380
+    prerequisites: [C4, T7]
+    math3: []
+    physh: ["Polymers & Soft Matter", "Statistical Physics & Thermodynamics"]
+    status: planned
+    state: "2026-12"
+  - code: C17
+    title: Spintronics and Altermagnetism
+    slug: spintronics-and-altermagnetism
+    shelf: C
+    level: research
+    budget: 380
+    prerequisites: [C6, C8]
+    math3: []
+    physh: ["Condensed Matter, Materials & Applied Physics"]
+    status: planned
+    state: "2026-12"
+  - code: H1
+    title: Nuclear and Particle Physics
+    slug: nuclear-and-particle-physics
+    shelf: H
+    level: undergraduate
+    year: 3
+    budget: 450
+    prerequisites: [Q2, R1]
+    math3: []
+    physh: [Nuclear Physics, "Particles & Fields"]
+    status: planned
+  - code: H2
+    title: Quantum Field Theory
+    slug: quantum-field-theory
+    shelf: H
+    level: graduate
+    budget: 550
+    prerequisites: [Q3, E4]
+    math3: [A9, G12]
+    physh: ["Particles & Fields"]
+    status: planned
+    state: "2026-12"
+  - code: H3
+    title: Gauge Theories and Renormalization
+    slug: gauge-theories-and-renormalization
+    shelf: H
+    level: graduate
+    budget: 550
+    prerequisites: [H2, F9]
+    math3: [G12, G11]
+    physh: ["Particles & Fields", "Statistical Physics & Thermodynamics"]
+    status: planned
+    state: "2026-12"
+  - code: H4
+    title: The Standard Model
+    slug: the-standard-model
+    shelf: H
+    level: graduate
+    budget: 550
+    prerequisites: [H1, H3]
+    math3: []
+    physh: ["Particles & Fields"]
+    status: planned
+    state: "2026-12"
+  - code: H5
+    title: Nuclear Physics
+    slug: nuclear-physics
+    shelf: H
+    level: graduate
+    budget: 450
+    prerequisites: [H1, Q3]
+    math3: []
+    physh: [Nuclear Physics]
+    status: planned
+    state: "2026-12"
+  - code: H6
+    title: Experimental Particle Physics
+    slug: experimental-particle-physics
+    shelf: H
+    level: graduate
+    budget: 420
+    prerequisites: [H1, F8]
+    math3: []
+    physh: ["Particles & Fields", Nuclear Physics]
+    status: planned
+    state: "2026-12"
+  - code: H7
+    title: Effective Field Theory
+    slug: effective-field-theory
+    shelf: H
+    level: research
+    budget: 420
+    prerequisites: [H4]
+    math3: []
+    physh: ["Particles & Fields", Nuclear Physics]
+    status: planned
+    state: "2026-12"
+  - code: H8
+    title: Neutrino Physics
+    slug: neutrino-physics
+    shelf: H
+    level: research
+    budget: 400
+    prerequisites: [H4]
+    math3: []
+    physh: ["Particles & Fields", Nuclear Physics]
+    status: planned
+    state: "2026-12"
+  - code: H9
+    title: Flavour Physics and CP Violation
+    slug: flavour-physics-and-cp-violation
+    shelf: H
+    level: research
+    budget: 400
+    prerequisites: [H7]
+    math3: []
+    physh: ["Particles & Fields"]
+    status: planned
+    state: "2026-12"
+  - code: H10
+    title: QCD, Hadrons and Lattice Field Theory
+    slug: qcd-hadrons-and-lattice-field-theory
+    shelf: H
+    level: research
+    budget: 480
+    prerequisites: [H4, F11]
+    math3: []
+    physh: ["Particles & Fields", Nuclear Physics]
+    status: planned
+    state: "2026-12"
+  - code: H11
+    title: The Higgs Boson and Collider Physics
+    slug: the-higgs-boson-and-collider-physics
+    shelf: H
+    level: research
+    budget: 420
+    prerequisites: [H4, H6, E9]
+    math3: []
+    physh: ["Particles & Fields", "Accelerators & Beams"]
+    status: planned
+    state: "2026-12"
+  - code: H12
+    title: Beyond the Standard Model
+    slug: beyond-the-standard-model
+    shelf: H
+    level: research
+    budget: 450
+    prerequisites: [H7]
+    math3: []
+    physh: ["Particles & Fields", "Gravitation, Cosmology & Astrophysics"]
+    status: planned
+    state: "2026-12"
+  - code: H13
+    title: Heavy-Ion Collisions and the Quark-Gluon Plasma
+    slug: heavy-ion-collisions-and-the-quark-gluon-plasma
+    shelf: H
+    level: research
+    budget: 380
+    prerequisites: [H10, T3]
+    math3: []
+    physh: [Nuclear Physics, Fluid Dynamics, "Accelerators & Beams"]
+    status: planned
+    state: "2026-12"
+  - code: H14
+    title: Conformal Field Theory
+    slug: conformal-field-theory
+    shelf: H
+    level: research
+    budget: 450
+    prerequisites: [H3, T4]
+    math3: [X15]
+    physh: ["Particles & Fields", "Statistical Physics & Thermodynamics"]
+    status: planned
+    state: "2026-12"
+  - code: H15
+    title: Scattering Amplitudes
+    slug: scattering-amplitudes
+    shelf: H
+    level: research
+    budget: 400
+    prerequisites: [H3]
+    math3: [A30]
+    physh: ["Particles & Fields", "Gravitation, Cosmology & Astrophysics"]
+    status: planned
+    state: "2026-12"
+  - code: H16
+    title: Supersymmetry, Dualities and Generalized Symmetries
+    slug: supersymmetry-dualities-and-generalized-symmetries
+    shelf: H
+    level: research
+    budget: 450
+    prerequisites: [H3]
+    math3: [X7, F25]
+    physh: ["Particles & Fields", "Condensed Matter, Materials & Applied Physics"]
+    status: planned
+    state: "2026-12"
+  - code: H17
+    title: String Theory
+    slug: string-theory
+    shelf: H
+    level: research
+    budget: 500
+    prerequisites: [H16, R3]
+    math3: [X5]
+    physh: ["Particles & Fields", "Gravitation, Cosmology & Astrophysics"]
+    status: planned
+    state: "2026-12"
+  - code: H18
+    title: Nuclear Structure and Exotic Nuclei
+    slug: nuclear-structure-and-exotic-nuclei
+    shelf: H
+    level: research
+    budget: 380
+    prerequisites: [H5]
+    math3: []
+    physh: [Nuclear Physics]
+    status: planned
+    state: "2026-12"
+  - code: H19
+    title: Precision Tests of the Standard Model
+    slug: precision-tests-of-the-standard-model
+    shelf: H
+    level: research
+    budget: 380
+    prerequisites: [H9, Q12, H5]
+    math3: []
+    physh: ["Particles & Fields", "Atomic, Molecular & Optical", Nuclear Physics]
+    status: planned
+    state: "2026-12"
+  - code: A1
+    title: Astronomy
+    slug: astronomy
+    shelf: A
+    level: undergraduate
+    year: 1
+    budget: 400
+    prerequisites: [M1]
+    math3: [N1]
+    physh: ["Gravitation, Cosmology & Astrophysics"]
+    status: planned
+  - code: A2
+    title: Stars
+    slug: stars
+    shelf: A
+    level: undergraduate
+    year: 3
+    budget: 440
+    prerequisites: [A1, T1, Q1]
+    math3: []
+    physh: ["Gravitation, Cosmology & Astrophysics", Nuclear Physics]
+    status: planned
+  - code: A3
+    title: Galaxies and Cosmology
+    slug: galaxies-and-cosmology
+    shelf: A
+    level: undergraduate
+    year: 4
+    budget: 440
+    prerequisites: [A2, R1]
+    math3: []
+    physh: ["Gravitation, Cosmology & Astrophysics"]
+    status: planned
+  - code: A4
+    title: Observational Astronomy
+    slug: observational-astronomy
+    shelf: A
+    level: graduate
+    budget: 400
+    prerequisites: [A1, E3, F8]
+    math3: []
+    physh: ["Gravitation, Cosmology & Astrophysics", "Atomic, Molecular & Optical"]
+    status: planned
+    state: "2026-12"
+  - code: A5
+    title: Radiative Processes in Astrophysics
+    slug: radiative-processes-in-astrophysics
+    shelf: A
+    level: graduate
+    budget: 420
+    prerequisites: [A2, E4, Q3]
+    math3: []
+    physh: ["Gravitation, Cosmology & Astrophysics", "Atomic, Molecular & Optical", Plasma Physics]
+    status: planned
+    state: "2026-12"
+  - code: A6
+    title: Stellar Structure and Evolution
+    slug: stellar-structure-and-evolution
+    shelf: A
+    level: graduate
+    budget: 450
+    prerequisites: [A5]
+    math3: []
+    physh: ["Gravitation, Cosmology & Astrophysics", Nuclear Physics, Fluid Dynamics]
+    status: planned
+    state: "2026-12"
+  - code: A7
+    title: Galactic Dynamics
+    slug: galactic-dynamics
+    shelf: A
+    level: graduate
+    budget: 450
+    prerequisites: [A3, M3, F6]
+    math3: []
+    physh: ["Gravitation, Cosmology & Astrophysics", Nonlinear Dynamics, "Statistical Physics & Thermodynamics"]
+    status: planned
+    state: "2026-12"
+  - code: A8
+    title: Cosmology
+    slug: cosmology
+    shelf: A
+    level: graduate
+    budget: 500
+    prerequisites: [A3, R3, T2]
+    math3: [C15]
+    physh: ["Gravitation, Cosmology & Astrophysics", "Particles & Fields"]
+    status: planned
+    state: "2026-12"
+  - code: A9
+    title: Planetary Science and Exoplanets
+    slug: planetary-science-and-exoplanets
+    shelf: A
+    level: graduate
+    budget: 420
+    prerequisites: [A2, M5, F6]
+    math3: []
+    physh: ["Gravitation, Cosmology & Astrophysics", Fluid Dynamics]
+    status: planned
+    state: "2026-12"
+  - code: A10
+    title: The Early Universe
+    slug: the-early-universe
+    shelf: A
+    level: research
+    budget: 450
+    prerequisites: [A8, H4]
+    math3: []
+    physh: ["Gravitation, Cosmology & Astrophysics", "Particles & Fields"]
+    status: planned
+    state: "2026-12"
+  - code: A11
+    title: The Cosmic Microwave Background
+    slug: the-cosmic-microwave-background
+    shelf: A
+    level: research
+    budget: 400
+    prerequisites: [A8, F6]
+    math3: [N13]
+    physh: ["Gravitation, Cosmology & Astrophysics"]
+    status: planned
+    state: "2026-12"
+  - code: A12
+    title: Large-Scale Structure and Galaxy Surveys
+    slug: large-scale-structure-and-galaxy-surveys
+    shelf: A
+    level: research
+    budget: 420
+    prerequisites: [A8, F6]
+    math3: [P4]
+    physh: ["Gravitation, Cosmology & Astrophysics", "Statistical Physics & Thermodynamics"]
+    status: planned
+    state: "2026-12"
+  - code: A13
+    title: Dark Matter
+    slug: dark-matter
+    shelf: A
+    level: research
+    budget: 420
+    prerequisites: [A8, H4]
+    math3: []
+    physh: ["Gravitation, Cosmology & Astrophysics", "Particles & Fields"]
+    status: planned
+    state: "2026-12"
+  - code: A14
+    title: Dark Energy and the Expansion of the Universe
+    slug: dark-energy-and-the-expansion-of-the-universe
+    shelf: A
+    level: research
+    budget: 380
+    prerequisites: [A12]
+    math3: [P7]
+    physh: ["Gravitation, Cosmology & Astrophysics"]
+    status: planned
+    state: "2026-12"
+  - code: A15
+    title: Galaxy Formation
+    slug: galaxy-formation
+    shelf: A
+    level: research
+    budget: 420
+    prerequisites: [A7, A8]
+    math3: []
+    physh: ["Gravitation, Cosmology & Astrophysics", Fluid Dynamics]
+    status: planned
+    state: "2026-12"
+  - code: A16
+    title: Compact Objects and High-Energy Astrophysics
+    slug: compact-objects-and-high-energy-astrophysics
+    shelf: A
+    level: research
+    budget: 450
+    prerequisites: [A6, R3, H1]
+    math3: []
+    physh: ["Gravitation, Cosmology & Astrophysics", Nuclear Physics, Plasma Physics]
+    status: planned
+    state: "2026-12"
+  - code: A17
+    title: Exoplanet Atmospheres and Habitability
+    slug: exoplanet-atmospheres-and-habitability
+    shelf: A
+    level: research
+    budget: 380
+    prerequisites: [A5, A9]
+    math3: []
+    physh: ["Gravitation, Cosmology & Astrophysics", "Atomic, Molecular & Optical", Interdisciplinary Physics]
+    status: planned
+    state: "2026-12"
+  - code: A18
+    title: Nuclear Astrophysics
+    slug: nuclear-astrophysics
+    shelf: A
+    level: research
+    budget: 380
+    prerequisites: [A6, H5]
+    math3: []
+    physh: [Nuclear Physics, "Gravitation, Cosmology & Astrophysics"]
+    status: planned
+    state: "2026-12"
+  - code: A19
+    title: The Sun and Space Weather
+    slug: the-sun-and-space-weather
+    shelf: A
+    level: research
+    budget: 380
+    prerequisites: [A6, E11]
+    math3: []
+    physh: ["Gravitation, Cosmology & Astrophysics", Plasma Physics]
+    status: planned
+    state: "2026-12"
+  - code: B1
+    title: Physics of Everyday Things
+    slug: physics-of-everyday-things
+    shelf: B
+    level: undergraduate
+    year: 1
+    budget: 300
+    prerequisites: [M1]
+    math3: []
+    physh: [General Physics, Interdisciplinary Physics]
+    status: planned
+  - code: B2
+    title: Energy and Environmental Physics
+    slug: energy-and-environmental-physics
+    shelf: B
+    level: undergraduate
+    year: 2
+    budget: 380
+    prerequisites: [T1, E1]
+    math3: []
+    physh: ["Energy Science & Technology", Interdisciplinary Physics]
+    status: planned
+  - code: B3
+    title: Biological Physics
+    slug: biological-physics
+    shelf: B
+    level: undergraduate
+    year: 3
+    budget: 420
+    prerequisites: [T2]
+    math3: [P1]
+    physh: [Physics of Living Systems, "Polymers & Soft Matter"]
+    status: planned
+  - code: B4
+    title: Geophysics
+    slug: geophysics
+    shelf: B
+    level: undergraduate
+    year: 4
+    budget: 420
+    prerequisites: [M5, E4]
+    math3: [N9]
+    physh: [Interdisciplinary Physics, Fluid Dynamics]
+    status: planned
+  - code: B5
+    title: Medical Physics
+    slug: medical-physics
+    shelf: B
+    level: graduate
+    budget: 420
+    prerequisites: [H1, E3]
+    math3: [N8]
+    physh: [Interdisciplinary Physics, Physics of Living Systems, Nuclear Physics, "Accelerators & Beams"]
+    status: planned
+    state: "2026-12"
+  - code: B6
+    title: Atmosphere, Ocean and Climate Physics
+    slug: atmosphere-ocean-and-climate-physics
+    shelf: B
+    level: graduate
+    budget: 450
+    prerequisites: [M5, B2]
+    math3: []
+    physh: [Fluid Dynamics, Interdisciplinary Physics]
+    status: planned
+    state: "2026-12"
+  - code: B7
+    title: Chemical Physics
+    slug: chemical-physics
+    shelf: B
+    level: graduate
+    budget: 420
+    prerequisites: [Q4, T2]
+    math3: []
+    physh: ["Atomic, Molecular & Optical", "Statistical Physics & Thermodynamics", Interdisciplinary Physics]
+    status: planned
+    state: "2026-12"
+  - code: B8
+    title: Molecular and Cellular Biophysics
+    slug: molecular-and-cellular-biophysics
+    shelf: B
+    level: graduate
+    budget: 420
+    prerequisites: [B3, C4]
+    math3: []
+    physh: [Physics of Living Systems, "Polymers & Soft Matter", Interdisciplinary Physics]
+    status: planned
+    state: "2026-12"
+  - code: B9
+    title: Nuclear Energy and Radiation
+    slug: nuclear-energy-and-radiation
+    shelf: B
+    level: graduate
+    budget: 380
+    prerequisites: [H1, B2]
+    math3: []
+    physh: ["Energy Science & Technology", Nuclear Physics, Interdisciplinary Physics]
+    status: planned
+    state: "2026-12"
+  - code: B10
+    title: Seismology and the Deep Earth
+    slug: seismology-and-the-deep-earth
+    shelf: B
+    level: research
+    budget: 380
+    prerequisites: [B4, M7, F6]
+    math3: []
+    physh: [Interdisciplinary Physics, "Condensed Matter, Materials & Applied Physics"]
+    status: planned
+    state: "2026-12"
+  - code: B11
+    title: Climate Dynamics and Earth System Models
+    slug: climate-dynamics-and-earth-system-models
+    shelf: B
+    level: research
+    budget: 420
+    prerequisites: [B6, F11]
+    math3: [C10]
+    physh: [Fluid Dynamics, Interdisciplinary Physics, Nonlinear Dynamics]
+    status: planned
+    state: "2026-12"
+  - code: B12
+    title: Physics of the Brain
+    slug: physics-of-the-brain
+    shelf: B
+    level: research
+    budget: 380
+    prerequisites: [B8, T6]
+    math3: []
+    physh: [Physics of Living Systems, Networks, Interdisciplinary Physics]
+    status: planned
+    state: "2026-12"
+  - code: B13
+    title: Physics of Society and Economics
+    slug: physics-of-society-and-economics
+    shelf: B
+    level: research
+    budget: 360
+    prerequisites: [T6]
+    math3: [P4]
+    physh: [Networks, Interdisciplinary Physics, "Statistical Physics & Thermodynamics"]
+    status: planned
+    state: "2026-12"
+  - code: B14
+    title: The Physics of Computing
+    slug: the-physics-of-computing
+    shelf: B
+    level: graduate
+    budget: 380
+    prerequisites: [C5, Q5]
+    math3: [P5]
+    physh: ["Quantum Information, Science & Technology", "Condensed Matter, Materials & Applied Physics", "Statistical Physics & Thermodynamics", Interdisciplinary Physics]
+    status: planned
+    state: "2026-12"
+  - code: X1
+    title: Quantum Gravity
+    slug: quantum-gravity
+    shelf: X
+    level: research
+    budget: 450
+    prerequisites: [R6, H17]
+    math3: []
+    physh: ["Gravitation, Cosmology & Astrophysics", "Particles & Fields"]
+    status: planned
+    state: "2026-12"
+  - code: X2
+    title: Holography
+    slug: holography
+    shelf: X
+    level: research
+    budget: 450
+    prerequisites: [H14, H17]
+    math3: [N14]
+    physh: ["Particles & Fields", "Gravitation, Cosmology & Astrophysics", "Condensed Matter, Materials & Applied Physics", Nuclear Physics]
+    status: planned
+    state: "2026-12"
+  - code: X3
+    title: Quantum Information in Gravity and Many-Body Physics
+    slug: quantum-information-in-gravity-and-many-body-physics
+    shelf: X
+    level: research
+    budget: 420
+    prerequisites: [X2, Q10, C15]
+    math3: [N14, P9]
+    physh: ["Quantum Information, Science & Technology", "Gravitation, Cosmology & Astrophysics", "Condensed Matter, Materials & Applied Physics"]
+    status: planned
+    state: "2026-12"
+  - code: X4
+    title: Multi-Messenger Astrophysics
+    slug: multi-messenger-astrophysics
+    shelf: X
+    level: research
+    budget: 400
+    prerequisites: [R5, A16, H8]
+    math3: []
+    physh: ["Gravitation, Cosmology & Astrophysics", "Particles & Fields"]
+    status: planned
+    state: "2026-12"
+  - code: X5
+    title: The Dark Sector across Physics
+    slug: the-dark-sector-across-physics
+    shelf: X
+    level: research
+    budget: 420
+    prerequisites: [A13, H12, Q12]
+    math3: []
+    physh: ["Particles & Fields", "Gravitation, Cosmology & Astrophysics", "Atomic, Molecular & Optical"]
+    status: planned
+    state: "2026-12"
+  - code: X6
+    title: Machine Learning and Physics
+    slug: machine-learning-and-physics
+    shelf: X
+    level: research
+    budget: 380
+    prerequisites: [T11, C14]
+    math3: [C12]
+    physh: [Interdisciplinary Physics, "Statistical Physics & Thermodynamics", "Particles & Fields", "Condensed Matter, Materials & Applied Physics"]
+    status: planned
+    state: "2026-12"
+  - code: X7
+    title: Quantum Materials for Quantum Technology
+    slug: quantum-materials-for-quantum-technology
+    shelf: X
+    level: research
+    budget: 380
+    prerequisites: [Q13, C12]
+    math3: []
+    physh: ["Condensed Matter, Materials & Applied Physics", "Quantum Information, Science & Technology"]
+    status: planned
+    state: "2026-12"
+  - code: X8
+    title: Topology across Physics
+    slug: topology-across-physics
+    shelf: X
+    level: research
+    budget: 400
+    prerequisites: [C10, E12, H16]
+    math3: [G5]
+    physh: ["Condensed Matter, Materials & Applied Physics", "Atomic, Molecular & Optical", "Particles & Fields", Fluid Dynamics]
+    status: planned
+    state: "2026-12"
+  - code: X9
+    title: Open Problems of Physics in 2026
+    slug: open-problems-of-physics-in-2026
+    shelf: X
+    level: research
+    budget: 400
+    prerequisites: [A14, C11, H12, Q15]
+    math3: []
+    physh: [General Physics, "Particles & Fields", "Gravitation, Cosmology & Astrophysics", "Condensed Matter, Materials & Applied Physics", "Quantum Information, Science & Technology"]
+    status: planned
+    state: "2026-12"
