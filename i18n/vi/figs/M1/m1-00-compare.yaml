@@ -1,0 +1,10 @@
+# The labels of figs/M1/m1-00-compare.py in Vietnamese.
+'accepted value for Hanoi': 'giá trị được chấp nhận ở Hà Nội'
+'A: 9.79(2), within 1 u: agrees': 'A: 9,79(2), trong khoảng 1 u: phù hợp'
+'B: 9.812(4), 6 u away: look for an error': 'B: 9,812(4), cách 6 u: hãy tìm lỗi'
+'C: 9.7(2), agrees, but tells little': 'C: 9,7(2), phù hợp, nhưng nói lên ít điều'
+'9.5': '9,5'
+'9.6': '9,6'
+'9.7': '9,7'
+'9.8': '9,8'
+'9.9': '9,9'

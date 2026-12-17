@@ -1,0 +1,26 @@
+code: M1
+title: Mechanics
+description: >-
+  At school you used Newton's laws for constant forces on straight lines, with algebra. This volume writes the same laws with vectors, derivatives and integrals, and so it can follow a thrown ball through the air, a car in a crash, a rolling can, a spinning chair and a planet on its orbit. Each chapter has a lab that you do with a phone and things from home, and an analysis of published data: the Apollo 15 hammer and feather, the Saturn V of Apollo 11, the spin-down of the Crab pulsar, the length of the day, Cavendish's 29 values. The volume ends with Kepler's three laws, derived from F = ma and checked on the measured orbits of Mars and of the International Space Station, and with the frames that accelerate and turn, where Newtonian mechanics shows its limits.
+slug: mechanics
+level: undergraduate
+year: 1
+budget: 480
+prerequisites: [S15]
+math3: [N1]
+units: SI
+# lean_lib: M1 waits until physics3-lean exports lean/book.json (phb check gives L005 without it).
+chapters:
+  - 01-describing-motion
+  - 02-motion-in-space
+  - 03-newtons-laws
+  - 04-everyday-forces
+  - 05-momentum
+  - 06-work-and-energy
+  - 07-collisions
+  - 08-rotation
+  - 09-angular-momentum
+  - 10-statics
+  - 11-gravitation
+  - 12-orbits
+  - 13-accelerated-frames

@@ -160,6 +160,75 @@ entries:
     home: M1
     source: university textbooks
     note: GDPT 2018 uses tốc độ góc for the magnitude; vận tốc góc is the vector
+  - en: uniform circular motion
+    vi: chuyển động tròn đều
+    home: M1
+    source: GDPT 2018
+  - en: projectile motion
+    vi: chuyển động ném
+    home: M1
+    source: GDPT 2018
+  - en: relative velocity
+    vi: vận tốc tương đối
+    home: M1
+    source: GDPT 2018
+    note: the velocity of a body relative to a moving frame
+  - en: radius of curvature
+    vi: bán kính cong
+    home: M1
+    source: university textbooks
+    note: of a path
+  - en: Galilean transformation
+    vi: phép biến đổi Galilei
+    home: M1
+    source: university textbooks
+    note: Older textbooks write Galilê.
+  - en: net force
+    vi: hợp lực
+    home: M1
+    source: GDPT 2018
+    note: the vector sum of the forces on one body
+  - en: "Newton's first law"
+    vi: định luật 1 Newton
+    home: M1
+    source: GDPT 2018
+    note: Older textbooks write định luật I Niu-tơn.
+  - en: "Newton's second law"
+    vi: định luật 2 Newton
+    home: M1
+    source: GDPT 2018
+    note: Older textbooks write định luật II Niu-tơn.
+  - en: "Newton's third law"
+    vi: định luật 3 Newton
+    home: M1
+    source: GDPT 2018
+    note: Older textbooks write định luật III Niu-tơn.
+  - en: static friction
+    vi: lực ma sát nghỉ
+    home: M1
+    source: GDPT 2018
+  - en: kinetic friction
+    vi: lực ma sát trượt
+    home: M1
+    source: GDPT 2018
+  - en: coefficient of friction
+    vi: hệ số ma sát
+    home: M1
+    source: GDPT 2018
+  - en: spring constant
+    vi: độ cứng
+    home: M1
+    source: GDPT 2018
+    note: of a spring; độ cứng của lò xo in full
+  - en: "Hooke's law"
+    vi: định luật Hooke
+    home: M1
+    source: GDPT 2018
+  - en: drag force
+    vi: lực cản
+    home: M1
+    source: GDPT 2018
+    note: of a fluid on a moving body
   # M1, conservation laws
   - en: momentum
     vi: động lượng
@@ -215,6 +284,23 @@ entries:
     vi: va chạm đàn hồi
     home: M1
     source: GDPT 2018
+  - en: work-energy theorem
+    vi: định lí động năng
+    home: M1
+    source: university textbooks
+  - en: inelastic collision
+    vi: va chạm không đàn hồi
+    home: M1
+    source: university textbooks
+  - en: perfectly inelastic collision
+    vi: va chạm mềm
+    home: M1
+    source: GDPT 2018
+    note: the bodies move together after the collision
+  - en: reduced mass
+    vi: khối lượng rút gọn
+    home: M1
+    source: university textbooks
   # M1, rotation
   - en: torque
     vi: mômen lực
@@ -231,6 +317,36 @@ entries:
     home: M1
     source: university textbooks
     note: momen động lượng is also in use
+  - en: angular acceleration
+    vi: gia tốc góc
+    home: M1
+    source: university textbooks
+  - en: rigid body
+    vi: vật rắn
+    home: M1
+    source: university textbooks
+  - en: conservation of angular momentum
+    vi: bảo toàn mômen động lượng
+    home: M1
+    source: university textbooks
+    note: momen động lượng is also in use
+  - en: precession
+    vi: tuế sai
+    home: M1
+    source: university textbooks
+    note: of a top or of the axis of the Earth; chuyển động tuế sai in full
+  - en: gyroscope
+    vi: con quay hồi chuyển
+    home: M1
+    source: university textbooks
+  - en: static equilibrium
+    vi: cân bằng tĩnh
+    home: M1
+    source: university textbooks
+  - en: centre of gravity
+    vi: trọng tâm
+    home: M1
+    source: GDPT 2018
   # M1, gravitation and orbits (chapters 11 and 12)
   - en: gravitational force
     vi: lực hấp dẫn
@@ -293,6 +409,33 @@ entries:
     source: university textbooks
   - en: geostationary satellite
     vi: vệ tinh địa tĩnh
+    home: M1
+    source: university textbooks
+  # M1, accelerated frames (chapter 13)
+  - en: non-inertial frame
+    vi: hệ quy chiếu phi quán tính
+    home: M1
+    source: university textbooks
+    note: hệ quy chiếu không quán tính is also in use
+  - en: inertial force
+    vi: lực quán tính
+    home: M1
+    source: university textbooks
+  - en: centrifugal force
+    vi: lực quán tính li tâm
+    home: M1
+    source: university textbooks
+    note: lực li tâm is also in use
+  - en: Coriolis force
+    vi: lực Coriolis
+    home: M1
+    source: university textbooks
+  - en: Foucault pendulum
+    vi: con lắc Foucault
+    home: M1
+    source: university textbooks
+  - en: equivalence principle
+    vi: nguyên lí tương đương
     home: M1
     source: university textbooks
   # E1

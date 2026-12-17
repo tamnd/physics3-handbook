@@ -1,0 +1,344 @@
+# The notation of shelf M, Mechanics (docs/content-format.md, section 1, and docs/plan/40-the-chapter.md).
+#
+# Each symbol has these fields:
+#
+#   latex:   the symbol as the text writes it in math
+#   macro:   the macro of the math table of phb, or "" when the text writes the symbol with plain LaTeX
+#   meaning: the quantity that the symbol stands for
+#   concept: the id of the concept in concepts/<shelf>.yaml, or "" when the symbol has no concept
+#   volume:  the volume, and the chapter folder, where the symbol is first used
+#   local:   true when the meaning holds only in the chapter of `volume`; false when it holds in the whole shelf
+#
+# quantities.yaml gives the dimension and the SI unit of each symbol. This file gives the conventions and the meaning in the text. M1 fixes the symbols of the shelf; later volumes of shelf M add their own below the M1 block.
+
+conventions:
+  - Vectors are bold upright, as \mathbf{F}. A unit vector has a hat, as \hat{\mathbf{x}}. Components use indices, as v_x.
+  - The size of a vector is the same letter in italic, as v = \lvert\mathbf{v}\rvert.
+  - A dot over a symbol is a derivative with respect to time. M1 Chapter 1 brings the dot in at Section 1.3.
+  - In one dimension the axis is x. For vertical motion in a plane the axis y points up, so a_y = -g in free fall. In space the axis z points up.
+  - \Delta Q = Q_\text{final} - Q_\text{initial} for every quantity Q.
+  - Potential energy has its zero at a stated reference. For Newtonian gravity the zero is at infinity.
+  - The angular velocity vector follows the right-hand rule. Torque and angular momentum are about a stated point, or about a stated axis.
+  - S is an inertial frame and S' is a frame that moves or turns relative to S. A prime marks a quantity measured in S'.
+  - Numbers use SI units with a space between the number and the unit. A constant comes from constants.yaml.
+
+symbols:
+  # M1 Mechanics
+  - latex: t
+    macro: ""
+    meaning: time
+    concept: ""
+    volume: M1/01-describing-motion
+    local: false
+  - latex: \mathbf{r}
+    macro: ""
+    meaning: position vector, with the components x, y, z
+    concept: position-vector
+    volume: M1/01-describing-motion
+    local: false
+  - latex: \Delta\mathbf{r}
+    macro: ""
+    meaning: displacement
+    concept: ""
+    volume: M1/01-describing-motion
+    local: false
+  - latex: s
+    macro: ""
+    meaning: distance travelled along a path, never negative
+    concept: ""
+    volume: M1/01-describing-motion
+    local: false
+  - latex: \mathbf{v}
+    macro: ""
+    meaning: velocity; v is the speed
+    concept: velocity
+    volume: M1/01-describing-motion
+    local: false
+  - latex: \mathbf{a}
+    macro: ""
+    meaning: acceleration
+    concept: acceleration
+    volume: M1/01-describing-motion
+    local: false
+  - latex: \mathbf{g}
+    macro: ""
+    meaning: acceleration of free fall, and the gravitational field from M1 Chapter 11; g > 0 is its size
+    concept: ""
+    volume: M1/01-describing-motion
+    local: false
+  - latex: g_\mathrm{n}
+    macro: ""
+    meaning: standard acceleration of free fall, 9.80665 m/s² exactly (the entry g_n of constants.yaml)
+    concept: ""
+    volume: M1/00-front
+    local: false
+  - latex: \hat{\mathbf{x}}, \hat{\mathbf{y}}, \hat{\mathbf{z}}
+    macro: ""
+    meaning: Cartesian unit vectors
+    concept: ""
+    volume: M1/02-motion-in-space
+    local: false
+  - latex: \hat{\mathbf{r}}, \hat{\boldsymbol{\theta}}
+    macro: ""
+    meaning: plane polar unit vectors
+    concept: ""
+    volume: M1/02-motion-in-space
+    local: false
+  - latex: \theta
+    macro: ""
+    meaning: an angle; the launch angle, the rotation angle or the polar angle, as the chapter states
+    concept: ""
+    volume: M1/02-motion-in-space
+    local: false
+  - latex: \boldsymbol{\omega}
+    macro: ""
+    meaning: angular velocity of a body
+    concept: angular-velocity
+    volume: M1/02-motion-in-space
+    local: false
+  - latex: T
+    macro: ""
+    meaning: period
+    concept: ""
+    volume: M1/02-motion-in-space
+    local: false
+  - latex: \rho
+    macro: ""
+    meaning: radius of curvature of a path
+    concept: radius-of-curvature
+    volume: M1/02-motion-in-space
+    local: true
+  - latex: m, M
+    macro: ""
+    meaning: mass; M for a large body or a whole system
+    concept: ""
+    volume: M1/03-newtons-laws
+    local: false
+  - latex: \mathbf{F}
+    macro: ""
+    meaning: force
+    concept: force
+    volume: M1/03-newtons-laws
+    local: false
+  - latex: \mathbf{F}_\text{net}
+    macro: ""
+    meaning: net force, the vector sum of all forces on one body
+    concept: net-force
+    volume: M1/03-newtons-laws
+    local: false
+  - latex: \tau
+    macro: ""
+    meaning: time constant
+    concept: ""
+    volume: M1/03-newtons-laws
+    local: true
+  - latex: \mathbf{F}_g
+    macro: ""
+    meaning: weight, m\mathbf{g}; a force, never a mass
+    concept: weight
+    volume: M1/04-everyday-forces
+    local: false
+  - latex: \mathbf{F}_N
+    macro: ""
+    meaning: normal force; not N, which reads as the newton
+    concept: normal-force
+    volume: M1/04-everyday-forces
+    local: false
+  - latex: \mathbf{f}; f_s, f_k
+    macro: ""
+    meaning: friction force; static and kinetic
+    concept: ""
+    volume: M1/04-everyday-forces
+    local: false
+  - latex: \mu_s, \mu_k
+    macro: ""
+    meaning: coefficients of static and kinetic friction
+    concept: coefficient-of-friction
+    volume: M1/04-everyday-forces
+    local: false
+  - latex: F_T
+    macro: ""
+    meaning: tension; T stays the period
+    concept: tension
+    volume: M1/04-everyday-forces
+    local: false
+  - latex: k
+    macro: ""
+    meaning: spring constant
+    concept: hookes-law
+    volume: M1/04-everyday-forces
+    local: false
+  - latex: \mathbf{F}_D
+    macro: ""
+    meaning: drag force; linear b v, quadratic \tfrac12 C_\mathrm{D}\rho A v^2
+    concept: drag-force
+    volume: M1/04-everyday-forces
+    local: false
+  - latex: C_\mathrm{D}
+    macro: ""
+    meaning: drag coefficient
+    concept: drag-force
+    volume: M1/04-everyday-forces
+    local: false
+  - latex: \rho
+    macro: ""
+    meaning: density
+    concept: ""
+    volume: M1/04-everyday-forces
+    local: false
+  - latex: v_t
+    macro: ""
+    meaning: terminal speed
+    concept: terminal-speed
+    volume: M1/04-everyday-forces
+    local: false
+  - latex: \mathbf{p}
+    macro: ""
+    meaning: momentum, m\mathbf{v}; \mathbf{p}_\text{tot} is the total momentum of a system
+    concept: momentum
+    volume: M1/05-momentum
+    local: false
+  - latex: \mathbf{J}
+    macro: ""
+    meaning: impulse
+    concept: impulse
+    volume: M1/05-momentum
+    local: false
+  - latex: \mathbf{R}_\mathrm{cm}, \mathbf{v}_\mathrm{cm}
+    macro: ""
+    meaning: position and velocity of the centre of mass
+    concept: centre-of-mass
+    volume: M1/05-momentum
+    local: false
+  - latex: u
+    macro: ""
+    meaning: exhaust speed of a rocket, relative to the rocket
+    concept: rocket-equation
+    volume: M1/05-momentum
+    local: true
+  - latex: W
+    macro: ""
+    meaning: work
+    concept: work
+    volume: M1/06-work-and-energy
+    local: false
+  - latex: K
+    macro: ""
+    meaning: kinetic energy
+    concept: kinetic-energy
+    volume: M1/06-work-and-energy
+    local: false
+  - latex: U
+    macro: ""
+    meaning: potential energy, with its zero at a stated reference
+    concept: potential-energy
+    volume: M1/06-work-and-energy
+    local: false
+  - latex: E
+    macro: ""
+    meaning: mechanical energy, K + U
+    concept: mechanical-energy
+    volume: M1/06-work-and-energy
+    local: false
+  - latex: P
+    macro: ""
+    meaning: power
+    concept: power
+    volume: M1/06-work-and-energy
+    local: false
+  - latex: e
+    macro: ""
+    meaning: coefficient of restitution
+    concept: coefficient-of-restitution
+    volume: M1/07-collisions
+    local: false
+  - latex: \mu
+    macro: ""
+    meaning: reduced mass, always without an index
+    concept: reduced-mass
+    volume: M1/07-collisions
+    local: true
+  - latex: \boldsymbol{\alpha}
+    macro: ""
+    meaning: angular acceleration
+    concept: angular-acceleration
+    volume: M1/08-rotation
+    local: false
+  - latex: I
+    macro: ""
+    meaning: moment of inertia about a stated axis; I_\text{cm} about an axis through the centre of mass
+    concept: moment-of-inertia
+    volume: M1/08-rotation
+    local: false
+  - latex: \boldsymbol{\tau}
+    macro: ""
+    meaning: torque about a stated point; its unit is N m, never J
+    concept: torque
+    volume: M1/08-rotation
+    local: false
+  - latex: \mathbf{L}
+    macro: ""
+    meaning: angular momentum about a stated point
+    concept: angular-momentum
+    volume: M1/09-angular-momentum
+    local: false
+  - latex: \Omega
+    macro: ""
+    meaning: precession rate
+    concept: precession
+    volume: M1/09-angular-momentum
+    local: true
+  - latex: G
+    macro: ""
+    meaning: gravitational constant (the entry G of constants.yaml)
+    concept: universal-gravitation
+    volume: M1/11-gravitation
+    local: false
+  - latex: \Phi
+    macro: ""
+    meaning: gravitational potential
+    concept: gravitational-potential
+    volume: M1/11-gravitation
+    local: false
+  - latex: \lambda
+    macro: ""
+    meaning: latitude
+    concept: ""
+    volume: M1/11-gravitation
+    local: false
+  - latex: e
+    macro: ""
+    meaning: eccentricity of an orbit
+    concept: ""
+    volume: M1/12-orbits
+    local: true
+  - latex: a
+    macro: ""
+    meaning: semi-major axis of an orbit
+    concept: ""
+    volume: M1/12-orbits
+    local: true
+  - latex: p
+    macro: ""
+    meaning: semi-latus rectum of a conic
+    concept: ""
+    volume: M1/12-orbits
+    local: true
+  - latex: U_\text{eff}
+    macro: ""
+    meaning: effective potential of the radial motion
+    concept: ""
+    volume: M1/12-orbits
+    local: false
+  - latex: \boldsymbol{\Omega}
+    macro: ""
+    meaning: angular velocity of a rotating frame
+    concept: rotating-frame
+    volume: M1/13-accelerated-frames
+    local: false
+  - latex: \eta
+    macro: ""
+    meaning: relative difference of the free-fall accelerations of two bodies
+    concept: equivalence-principle
+    volume: M1/13-accelerated-frames
+    local: true
