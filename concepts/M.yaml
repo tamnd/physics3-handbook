@@ -83,6 +83,658 @@
     en: [masses]
   home: M1/03-newtons-laws
   prerequisites: [force]
+  # M1 chapters 2 to 11 and 13 (the plan in docs/plan/volumes/M1.md). The writers move each home to its section.
+- id: position-vector
+  term:
+    en: position vector
+  forms:
+    en: [position vectors]
+  home: M1/02-motion-in-space
+  prerequisites: [velocity]
+- id: projectile-motion
+  term:
+    en: projectile motion
+    vi: chuyển động ném
+  home: M1/02-motion-in-space
+  prerequisites: [acceleration]
+  first_met: S14
+- id: range-of-a-projectile
+  term:
+    en: range
+  home: M1/02-motion-in-space
+  prerequisites: [projectile-motion]
+- id: uniform-circular-motion
+  term:
+    en: uniform circular motion
+    vi: chuyển động tròn đều
+  home: M1/02-motion-in-space
+  prerequisites: [velocity, acceleration]
+  first_met: S17
+- id: angular-velocity
+  term:
+    en: angular velocity
+    vi: vận tốc góc
+  home: M1/02-motion-in-space
+  prerequisites: [uniform-circular-motion]
+  first_met: S17
+- id: centripetal-acceleration
+  term:
+    en: centripetal acceleration
+    vi: gia tốc hướng tâm
+  home: M1/02-motion-in-space
+  prerequisites: [uniform-circular-motion]
+  first_met: S17
+- id: radius-of-curvature
+  term:
+    en: radius of curvature
+    vi: bán kính cong
+  home: M1/02-motion-in-space
+  prerequisites: [acceleration]
+- id: relative-velocity
+  term:
+    en: relative velocity
+    vi: vận tốc tương đối
+  forms:
+    en: [relative velocities]
+  home: M1/02-motion-in-space
+  prerequisites: [velocity]
+- id: galilean-transformation
+  term:
+    en: Galilean transformation
+    vi: phép biến đổi Galilei
+  home: M1/02-motion-in-space
+  prerequisites: [relative-velocity]
+- id: inertia
+  term:
+    en: inertia
+    vi: quán tính
+  home: M1/03-newtons-laws
+  prerequisites: [mass]
+  first_met: S8
+- id: inertial-frame
+  term:
+    en: inertial frame
+    vi: hệ quy chiếu quán tính
+  forms:
+    en: [inertial frames]
+  home: M1/03-newtons-laws
+  prerequisites: [newtons-first-law]
+- id: newtons-first-law
+  term:
+    en: "Newton's first law"
+    vi: định luật 1 Newton
+  home: M1/03-newtons-laws
+  prerequisites: [force, velocity]
+  first_met: S14
+- id: net-force
+  term:
+    en: net force
+    vi: hợp lực
+  home: M1/03-newtons-laws
+  prerequisites: [force]
+- id: newtons-second-law
+  term:
+    en: "Newton's second law"
+    vi: định luật 2 Newton
+  home: M1/03-newtons-laws
+  prerequisites: [net-force, mass, acceleration]
+  first_met: S14
+- id: newtons-third-law
+  term:
+    en: "Newton's third law"
+    vi: định luật 3 Newton
+  home: M1/03-newtons-laws
+  prerequisites: [force]
+  first_met: S14
+- id: interaction-pair
+  term:
+    en: interaction pair
+  forms:
+    en: [interaction pairs]
+  home: M1/03-newtons-laws
+  prerequisites: [newtons-third-law]
+- id: free-body-diagram
+  term:
+    en: free-body diagram
+  forms:
+    en: [free-body diagrams]
+  home: M1/03-newtons-laws
+  prerequisites: [force]
+  first_met: S14
+- id: newton-unit
+  term:
+    en: newton
+  forms:
+    en: [newtons]
+  home: M1/03-newtons-laws
+  prerequisites: [newtons-second-law]
+- id: weight
+  term:
+    en: weight
+    vi: trọng lượng
+  home: M1/04-everyday-forces
+  prerequisites: [force, mass]
+  first_met: S8
+- id: normal-force
+  term:
+    en: normal force
+  forms:
+    en: [normal forces]
+  home: M1/04-everyday-forces
+  prerequisites: [force]
+- id: apparent-weight
+  term:
+    en: apparent weight
+  home: M1/04-everyday-forces
+  prerequisites: [weight, normal-force]
+- id: static-friction
+  term:
+    en: static friction
+    vi: lực ma sát nghỉ
+  home: M1/04-everyday-forces
+  prerequisites: [normal-force]
+  first_met: S14
+- id: kinetic-friction
+  term:
+    en: kinetic friction
+    vi: lực ma sát trượt
+  home: M1/04-everyday-forces
+  prerequisites: [normal-force]
+  first_met: S14
+- id: coefficient-of-friction
+  term:
+    en: coefficient of friction
+    vi: hệ số ma sát
+  forms:
+    en: [coefficients of friction]
+  home: M1/04-everyday-forces
+  prerequisites: [static-friction, kinetic-friction]
+- id: angle-of-repose
+  term:
+    en: angle of repose
+  home: M1/04-everyday-forces
+  prerequisites: [coefficient-of-friction]
+- id: hookes-law
+  term:
+    en: "Hooke's law"
+    vi: định luật Hooke
+  home: M1/04-everyday-forces
+  prerequisites: [force]
+  first_met: S14
+- id: spring-constant
+  term:
+    en: spring constant
+    vi: độ cứng
+  forms:
+    en: [spring constants]
+  home: M1/04-everyday-forces
+  prerequisites: [hookes-law]
+- id: tension
+  term:
+    en: tension
+    vi: lực căng
+  home: M1/04-everyday-forces
+  prerequisites: [force]
+  first_met: S14
+- id: capstan-equation
+  term:
+    en: capstan equation
+  home: M1/04-everyday-forces
+  prerequisites: [tension, coefficient-of-friction]
+- id: drag-force
+  term:
+    en: drag force
+    vi: lực cản
+  forms:
+    en: [drag]
+  home: M1/04-everyday-forces
+  prerequisites: [force, velocity]
+- id: terminal-speed
+  term:
+    en: terminal speed
+  home: M1/04-everyday-forces
+  prerequisites: [drag-force, weight]
+- id: centripetal-force
+  term:
+    en: centripetal force
+    vi: lực hướng tâm
+  home: M1/04-everyday-forces
+  prerequisites: [net-force, centripetal-acceleration]
+  first_met: S17
+- id: impulse
+  term:
+    en: impulse
+    vi: xung lượng
+  home: M1/05-momentum
+  prerequisites: [momentum, force]
+  first_met: S15
+- id: conservation-of-momentum
+  term:
+    en: conservation of momentum
+    vi: bảo toàn động lượng
+  home: M1/05-momentum
+  prerequisites: [momentum, newtons-third-law]
+  first_met: S15
+- id: isolated-system
+  term:
+    en: isolated system
+  forms:
+    en: [isolated systems]
+  home: M1/05-momentum
+  prerequisites: [net-force]
+- id: centre-of-mass
+  term:
+    en: centre of mass
+    vi: khối tâm
+  home: M1/05-momentum
+  prerequisites: [mass]
+  first_met: S15
+- id: recoil
+  term:
+    en: recoil
+  home: M1/05-momentum
+  prerequisites: [conservation-of-momentum]
+- id: variable-mass-system
+  term:
+    en: system with changing mass
+  forms:
+    en: [systems with changing mass]
+  home: M1/05-momentum
+  prerequisites: [momentum]
+- id: rocket-equation
+  term:
+    en: rocket equation
+  home: M1/05-momentum
+  prerequisites: [variable-mass-system]
+- id: thrust
+  term:
+    en: thrust
+  home: M1/05-momentum
+  prerequisites: [rocket-equation]
+- id: work-energy-theorem
+  term:
+    en: work-energy theorem
+    vi: định lí động năng
+  home: M1/06-work-and-energy
+  prerequisites: [work, kinetic-energy]
+- id: conservative-force
+  term:
+    en: conservative force
+    vi: lực thế
+  forms:
+    en: [conservative forces]
+  home: M1/06-work-and-energy
+  prerequisites: [work]
+- id: mechanical-energy
+  term:
+    en: mechanical energy
+    vi: cơ năng
+  home: M1/06-work-and-energy
+  prerequisites: [kinetic-energy, potential-energy]
+  first_met: S15
+- id: conservation-of-mechanical-energy
+  term:
+    en: conservation of mechanical energy
+  home: M1/06-work-and-energy
+  prerequisites: [mechanical-energy, conservative-force]
+  first_met: S15
+- id: energy-diagram
+  term:
+    en: energy diagram
+  forms:
+    en: [energy diagrams]
+  home: M1/06-work-and-energy
+  prerequisites: [potential-energy]
+- id: turning-point
+  term:
+    en: turning point
+  forms:
+    en: [turning points]
+  home: M1/06-work-and-energy
+  prerequisites: [energy-diagram]
+- id: stable-equilibrium
+  term:
+    en: stable equilibrium
+  home: M1/06-work-and-energy
+  prerequisites: [energy-diagram]
+- id: power
+  term:
+    en: power
+    vi: công suất
+  home: M1/06-work-and-energy
+  prerequisites: [work]
+  first_met: S15
+- id: internal-energy-of-a-system
+  term:
+    en: internal energy of a system
+  home: M1/06-work-and-energy
+  prerequisites: [energy, centre-of-mass]
+- id: elastic-collision
+  term:
+    en: elastic collision
+    vi: va chạm đàn hồi
+  forms:
+    en: [elastic collisions]
+  home: M1/07-collisions
+  prerequisites: [conservation-of-momentum, kinetic-energy]
+  first_met: S15
+- id: inelastic-collision
+  term:
+    en: inelastic collision
+    vi: va chạm không đàn hồi
+  forms:
+    en: [inelastic collisions]
+  home: M1/07-collisions
+  prerequisites: [conservation-of-momentum, kinetic-energy]
+  first_met: S15
+- id: perfectly-inelastic-collision
+  term:
+    en: perfectly inelastic collision
+    vi: va chạm mềm
+  forms:
+    en: [perfectly inelastic collisions]
+  home: M1/07-collisions
+  prerequisites: [inelastic-collision]
+- id: coefficient-of-restitution
+  term:
+    en: coefficient of restitution
+  home: M1/07-collisions
+  prerequisites: [inelastic-collision]
+- id: centre-of-mass-frame
+  term:
+    en: centre-of-mass frame
+  home: M1/07-collisions
+  prerequisites: [centre-of-mass, galilean-transformation]
+- id: reduced-mass
+  term:
+    en: reduced mass
+    vi: khối lượng rút gọn
+  home: M1/07-collisions
+  prerequisites: [centre-of-mass-frame]
+- id: impact-parameter
+  term:
+    en: impact parameter
+  home: M1/07-collisions
+  prerequisites: [elastic-collision]
+- id: scattering-angle
+  term:
+    en: scattering angle
+  home: M1/07-collisions
+  prerequisites: [elastic-collision]
+- id: gravity-assist
+  term:
+    en: gravity assist
+  home: M1/07-collisions
+  prerequisites: [elastic-collision, galilean-transformation]
+- id: angular-position
+  term:
+    en: angular position
+  home: M1/08-rotation
+  prerequisites: [angular-velocity]
+- id: angular-acceleration
+  term:
+    en: angular acceleration
+    vi: gia tốc góc
+  home: M1/08-rotation
+  prerequisites: [angular-velocity]
+- id: rigid-body
+  term:
+    en: rigid body
+    vi: vật rắn
+  forms:
+    en: [rigid bodies]
+  home: M1/08-rotation
+  prerequisites: [centre-of-mass]
+- id: moment-of-inertia
+  term:
+    en: moment of inertia
+    vi: mômen quán tính
+  forms:
+    en: [moments of inertia]
+  home: M1/08-rotation
+  prerequisites: [rigid-body, kinetic-energy]
+- id: rotational-kinetic-energy
+  term:
+    en: rotational kinetic energy
+  home: M1/08-rotation
+  prerequisites: [moment-of-inertia]
+- id: radius-of-gyration
+  term:
+    en: radius of gyration
+  home: M1/08-rotation
+  prerequisites: [moment-of-inertia]
+- id: parallel-axis-theorem
+  term:
+    en: parallel-axis theorem
+  home: M1/08-rotation
+  prerequisites: [moment-of-inertia, centre-of-mass]
+- id: perpendicular-axis-theorem
+  term:
+    en: perpendicular-axis theorem
+  home: M1/08-rotation
+  prerequisites: [moment-of-inertia]
+- id: torque
+  term:
+    en: torque
+    vi: mômen lực
+  forms:
+    en: [torques]
+  home: M1/08-rotation
+  prerequisites: [force, rigid-body]
+  first_met: S15
+- id: lever-arm
+  term:
+    en: lever arm
+  home: M1/08-rotation
+  prerequisites: [torque]
+  first_met: S15
+- id: rolling-without-slipping
+  term:
+    en: rolling without slipping
+  home: M1/08-rotation
+  prerequisites: [angular-velocity, static-friction]
+- id: torque-angular-momentum-theorem
+  term:
+    en: rate of change of angular momentum
+  home: M1/09-angular-momentum
+  prerequisites: [angular-momentum, torque]
+- id: conservation-of-angular-momentum
+  term:
+    en: conservation of angular momentum
+    vi: bảo toàn mômen động lượng
+  home: M1/09-angular-momentum
+  prerequisites: [angular-momentum]
+  first_met: S15
+- id: spin-angular-momentum
+  term:
+    en: spin angular momentum
+  home: M1/09-angular-momentum
+  prerequisites: [angular-momentum, centre-of-mass]
+- id: orbital-angular-momentum
+  term:
+    en: orbital angular momentum
+  home: M1/09-angular-momentum
+  prerequisites: [angular-momentum, centre-of-mass]
+- id: precession
+  term:
+    en: precession
+    vi: tuế sai
+  home: M1/09-angular-momentum
+  prerequisites: [torque-angular-momentum-theorem]
+- id: gyroscope
+  term:
+    en: gyroscope
+    vi: con quay hồi chuyển
+  forms:
+    en: [gyroscopes]
+  home: M1/09-angular-momentum
+  prerequisites: [precession]
+- id: nutation
+  term:
+    en: nutation
+  home: M1/09-angular-momentum
+  prerequisites: [precession]
+- id: length-of-day
+  term:
+    en: length of the day
+  home: M1/09-angular-momentum
+  prerequisites: [conservation-of-angular-momentum]
+- id: static-equilibrium
+  term:
+    en: static equilibrium
+    vi: cân bằng tĩnh
+  home: M1/10-statics
+  prerequisites: [net-force, torque]
+  first_met: S15
+- id: centre-of-gravity
+  term:
+    en: centre of gravity
+    vi: trọng tâm
+  home: M1/10-statics
+  prerequisites: [centre-of-mass, weight]
+  first_met: S15
+- id: law-of-the-lever
+  term:
+    en: law of the lever
+  home: M1/10-statics
+  prerequisites: [static-equilibrium]
+  first_met: S15
+- id: statically-indeterminate
+  term:
+    en: statically indeterminate
+  home: M1/10-statics
+  prerequisites: [static-equilibrium]
+- id: stability-of-equilibrium
+  term:
+    en: stability of an equilibrium
+  home: M1/10-statics
+  prerequisites: [static-equilibrium, stable-equilibrium]
+- id: tipping-angle
+  term:
+    en: tipping angle
+  home: M1/10-statics
+  prerequisites: [centre-of-gravity]
+- id: base-of-support
+  term:
+    en: base of support
+  home: M1/10-statics
+  prerequisites: [centre-of-gravity]
+- id: moon-test
+  term:
+    en: Moon test
+  home: M1/11-gravitation
+  prerequisites: [universal-gravitation, centripetal-acceleration]
+- id: gravitational-constant
+  term:
+    en: gravitational constant
+    vi: hằng số hấp dẫn
+  home: M1/11-gravitation
+  prerequisites: [universal-gravitation]
+- id: gravitational-field
+  term:
+    en: gravitational field
+    vi: trường hấp dẫn
+  forms:
+    en: [gravitational fields]
+  home: M1/11-gravitation
+  prerequisites: [universal-gravitation]
+- id: shell-theorem
+  term:
+    en: shell theorem
+  home: M1/11-gravitation
+  prerequisites: [gravitational-field]
+- id: gravitational-potential-energy
+  term:
+    en: gravitational potential energy
+    vi: thế năng hấp dẫn
+  home: M1/11-gravitation
+  prerequisites: [potential-energy, universal-gravitation]
+- id: gravitational-potential
+  term:
+    en: gravitational potential
+  home: M1/11-gravitation
+  prerequisites: [gravitational-potential-energy]
+- id: escape-speed
+  term:
+    en: escape speed
+  home: M1/11-gravitation
+  prerequisites: [gravitational-potential-energy]
+- id: torsion-balance
+  term:
+    en: torsion balance
+  forms:
+    en: [torsion balances]
+  home: M1/11-gravitation
+  prerequisites: [torque]
+- id: equivalence-of-masses
+  term:
+    en: equality of gravitational and inertial mass
+  home: M1/11-gravitation
+  prerequisites: [mass, universal-gravitation]
+- id: non-inertial-frame
+  term:
+    en: non-inertial frame
+    vi: hệ quy chiếu phi quán tính
+  forms:
+    en: [non-inertial frames]
+  home: M1/13-accelerated-frames
+  prerequisites: [inertial-frame]
+- id: inertial-force
+  term:
+    en: inertial force
+    vi: lực quán tính
+  forms:
+    en: [inertial forces]
+  home: M1/13-accelerated-frames
+  prerequisites: [non-inertial-frame]
+- id: equivalence-principle
+  term:
+    en: equivalence principle
+    vi: nguyên lí tương đương
+  home: M1/13-accelerated-frames
+  prerequisites: [inertial-force, equivalence-of-masses]
+- id: tidal-force
+  term:
+    en: tidal force
+  forms:
+    en: [tidal forces]
+  home: M1/13-accelerated-frames
+  prerequisites: [gravitational-field]
+- id: rotating-frame
+  term:
+    en: rotating frame
+  forms:
+    en: [rotating frames]
+  home: M1/13-accelerated-frames
+  prerequisites: [non-inertial-frame, angular-velocity]
+- id: centrifugal-force
+  term:
+    en: centrifugal force
+    vi: lực quán tính li tâm
+  home: M1/13-accelerated-frames
+  prerequisites: [rotating-frame]
+- id: coriolis-force
+  term:
+    en: Coriolis force
+    vi: lực Coriolis
+  home: M1/13-accelerated-frames
+  prerequisites: [rotating-frame]
+- id: euler-force
+  term:
+    en: Euler force
+  home: M1/13-accelerated-frames
+  prerequisites: [rotating-frame]
+- id: foucault-pendulum
+  term:
+    en: Foucault pendulum
+    vi: con lắc Foucault
+  home: M1/13-accelerated-frames
+  prerequisites: [coriolis-force]
+- id: proper-acceleration
+  term:
+    en: proper acceleration
+  home: M1/13-accelerated-frames
+  prerequisites: [inertial-force]
 - id: momentum
   term:
     en: momentum
@@ -125,7 +777,7 @@
   term:
     en: law of universal gravitation
     vi: định luật vạn vật hấp dẫn
-  home: M1/11-universal-gravitation
+  home: M1/11-gravitation
   prerequisites: [force, mass]
 - id: orbit
   term:

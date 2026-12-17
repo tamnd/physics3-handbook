@@ -232,6 +232,36 @@
   dim: M L^2 T^-1
   unit: kg m^2/s
   home: M1
+- symbol: \Phi
+  name: gravitational potential
+  dim: L^2 T^-2
+  unit: J/kg
+  home: M1
+- symbol: \lambda
+  name: latitude
+  dim: 1
+  unit: rad
+  home: M1
+- symbol: \rho
+  name: radius of curvature of a path
+  dim: L
+  unit: m
+  home: M1/02-motion-in-space
+- symbol: \tau
+  name: time constant
+  dim: T
+  unit: s
+  home: M1/03-newtons-laws
+- symbol: \tau
+  name: time constant
+  dim: T
+  unit: s
+  home: M1/04-everyday-forces
+- symbol: \mu
+  name: reduced mass
+  dim: M
+  unit: kg
+  home: M1/07-collisions
 - symbol: a
   name: semi-major axis of an orbit
   dim: L
@@ -247,3 +277,8 @@
   dim: T^-1
   unit: rad/s
   home: M1
+- symbol: \eta
+  name: relative difference of the free-fall accelerations of two bodies
+  dim: 1
+  unit: 1
+  home: M1/13-accelerated-frames

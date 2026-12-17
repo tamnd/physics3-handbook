@@ -1,0 +1,29 @@
+source: content/M1-mechanics/volume.yaml
+source_hash: "72f3b38c"
+translator: agent
+reviewed_by: ""
+code: M1
+title: Cơ học
+description: >-
+  Ở trường phổ thông, bạn đã dùng các định luật Newton cho những lực không đổi trên đường thẳng, bằng đại số. Cuốn sách này viết cùng các định luật đó bằng vectơ, đạo hàm và tích phân. Nhờ vậy nó theo được một quả bóng bay trong không khí, một chiếc ô tô trong một vụ va chạm, một cái lon lăn, một chiếc ghế xoay và một hành tinh trên quỹ đạo. Mỗi chương có một bài thí nghiệm làm bằng điện thoại và đồ dùng trong nhà, và một bài phân tích dữ liệu đã công bố: cái búa và chiếc lông chim của Apollo 15, tên lửa Saturn V của Apollo 11, sự quay chậm dần của sao xung Con Cua, độ dài của ngày, 29 giá trị của Cavendish. Cuốn sách kết thúc bằng ba định luật Kepler, suy ra từ F = ma và kiểm tra trên các quỹ đạo đo được của Sao Hỏa và của Trạm Vũ trụ Quốc tế. Phần cuối nói về các hệ quy chiếu có gia tốc và quay, nơi cơ học Newton cho thấy giới hạn của nó.
+slug: mechanics
+level: undergraduate
+year: 1
+budget: 480
+prerequisites: [S15]
+math3: [N1]
+units: SI
+chapters:
+  - 01-describing-motion
+  - 02-motion-in-space
+  - 03-newtons-laws
+  - 04-everyday-forces
+  - 05-momentum
+  - 06-work-and-energy
+  - 07-collisions
+  - 08-rotation
+  - 09-angular-momentum
+  - 10-statics
+  - 11-gravitation
+  - 12-orbits
+  - 13-accelerated-frames
