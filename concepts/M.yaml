@@ -72,7 +72,7 @@
     vi: lực
   forms:
     en: [forces]
-  home: M1/03-newtons-laws
+  home: M1/03-newtons-laws/02-force-and-mass
   prerequisites: [acceleration]
   first_met: S1
 - id: mass
@@ -81,7 +81,7 @@
     vi: khối lượng
   forms:
     en: [masses]
-  home: M1/03-newtons-laws
+  home: M1/03-newtons-laws/02-force-and-mass
   prerequisites: [force]
   # M1 chapters 2 to 11 and 13 (the plan in docs/plan/volumes/M1.md). The writers move each home to its section.
 - id: position-vector
@@ -148,8 +148,8 @@
   term:
     en: inertia
     vi: quán tính
-  home: M1/03-newtons-laws
-  prerequisites: [mass]
+  home: M1/03-newtons-laws/01-first-law
+  prerequisites: [velocity]
   first_met: S8
 - id: inertial-frame
   term:
@@ -157,26 +157,26 @@
     vi: hệ quy chiếu quán tính
   forms:
     en: [inertial frames]
-  home: M1/03-newtons-laws
+  home: M1/03-newtons-laws/01-first-law
   prerequisites: [newtons-first-law]
 - id: newtons-first-law
   term:
     en: "Newton's first law"
     vi: định luật 1 Newton
-  home: M1/03-newtons-laws
+  home: M1/03-newtons-laws/01-first-law
   prerequisites: [force, velocity]
   first_met: S14
 - id: net-force
   term:
     en: net force
     vi: hợp lực
-  home: M1/03-newtons-laws
+  home: M1/03-newtons-laws/02-force-and-mass
   prerequisites: [force]
 - id: newtons-second-law
   term:
     en: "Newton's second law"
     vi: định luật 2 Newton
-  home: M1/03-newtons-laws
+  home: M1/03-newtons-laws/03-second-law
   prerequisites: [net-force, mass, acceleration]
   first_met: S14
 - id: newtons-third-law
@@ -204,9 +204,10 @@
 - id: newton-unit
   term:
     en: newton
+    vi: niutơn
   forms:
     en: [newtons]
-  home: M1/03-newtons-laws
+  home: M1/03-newtons-laws/03-second-law
   prerequisites: [newtons-second-law]
 - id: weight
   term:

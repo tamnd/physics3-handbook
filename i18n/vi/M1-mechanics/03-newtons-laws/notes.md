@@ -1,0 +1,40 @@
+---
+title: Ghi chú
+source: content/M1-mechanics/03-newtons-laws/notes.md
+source_hash: "1ab9de13"
+translator: agent:m1ch03
+reviewed_by: ""
+---
+
+## Lịch sử
+
+Aristotle dạy rằng một vật chỉ chuyển động khi có một tác nhân đẩy nó, và hòn đá ném đi tiếp tục bay là do không khí đẩy nó. Vào thế kỷ XIV, Jean Buridan thay lực đẩy của không khí bằng một "đà" (impetus) mà người ném truyền vào hòn đá và đà này mất dần. Trong cuốn *Two New Sciences* năm 1638, Galileo nhận ra rằng một quả bóng trên mặt phẳng nằm ngang không có vật cản thì giữ nguyên tốc độ [@galilei1914, Fourth Day]. Năm 1644, Descartes phát biểu định luật quán tính cho chuyển động thẳng. Năm 1687, Newton đặt nó lên đầu ba định luật trong cuốn *Principia* [@newton1999]. @fig:newton-principia-laws trình bày các định luật theo lời văn của lần xuất bản đầu tiên.
+
+::: figure fig:newton-principia-laws {fig=m1-03-newton-principia-laws width=1 alt="The three laws of motion in the Latin of the Principia of 1687, Lex I, Lex II and Lex III, each with an English translation under it."}
+Ba định luật bằng tiếng Latinh trong cuốn *Principia* (1687), mỗi định luật kèm một bản dịch tiếng Anh sát nghĩa. "Sự thay đổi chuyển động" của Newton chính là sự thay đổi động lượng theo cách nói ngày nay, và "lực gây chuyển động" của ông tác dụng trong một khoảng thời gian. Vì vậy định luật 2 gần với $\Delta\mathbf{p} = \mathbf{F}\,\Delta t$.
+:::
+
+::: note {for=history}
+Newton không dùng phương trình $\mathbf{F} = m\mathbf{a}$. Ông viết bằng lời và bằng hình học. Năm 1750, Leonhard Euler viết định luật 2 thành các phương trình vi phân theo từng thành phần, và đó là dạng được dùng trong chương này.
+:::
+
+Kilôgam năm 1889 là một khối trụ bằng platin và iriđi, gọi là Kilôgam chuẩn quốc tế. Định nghĩa mới năm 2019 cố định giá trị của hằng số Planck. Ngày nay có hai phương pháp thực hiện kilôgam: cân Kibble và phép đếm nguyên tử trong một quả cầu silic 28 [@bipm2019; @robinson2016].
+
+## Ứng dụng ngày nay
+
+- Mọi chương trình làm một vật chuyển động trên màn hình, từ trò chơi điện tử đến mô phỏng va chạm ô tô, đều giải định luật 2 từng bước một. Mục 3.6 trình bày phương pháp đơn giản nhất thuộc loại này.
+- Điện thoại có một gia tốc kế, là một khối nhỏ gắn trên các lò xo. Nó đo lực mà vỏ máy phải tác dụng lên khối nhỏ, và định luật 2 đổi lực này thành gia tốc. Chương 13 giải thích vì sao cảm biến như vậy chỉ số không khi rơi tự do.
+- Kỹ sư tính toán phanh của ô tô, thang máy và tàu hỏa từ $\mathbf{F}_\text{net} = m\mathbf{a}$, như trong @ex:car-braking.
+
+## Sách tham khảo khác
+
+- Kleppner và Kolenkow trình bày cẩn thận các định luật và các hệ quy chiếu quán tính, ở mức cao hơn chương này một chút [@kleppner2014, Chapter 2].
+- Bài giảng của Feynman xem định luật 2 như một chương trình để dự đoán, và giải nó từng bước bằng một bảng số [@feynman1963, Chapter 9].
+- Morin có nhiều bài tập hay về giản đồ lực và các vật nối với nhau [@morin2008, Chapter 3].
+- French trình bày dài về lực, khối lượng và các hệ quy chiếu quán tính, cùng với lịch sử của chúng [@french1971].
+
+## Thảo luận
+
+1. Một hành khách nói: "Khi xe buýt phanh, có một lực đẩy tôi về phía trước." Vật nào tác dụng lực này? Hãy giải thích đúng hơn trong hệ quy chiếu gắn với mặt đất.
+2. Định luật 1 có phải là một trường hợp riêng của định luật 2 không? Nêu một lý do để trả lời có và một lý do để trả lời không.
+3. Trước năm 2019, làm sao một phòng thí nghiệm biết được rằng chính kilôgam chuẩn không thay đổi? Một định nghĩa dựa trên hằng số tự nhiên cho ta điều gì mà một khối trụ kim loại không cho được?

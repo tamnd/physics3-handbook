@@ -143,6 +143,25 @@ entries:
     home: M1
     source: GDPT 2018
     note: of a string or a rope; lực căng dây is also in use
+  - en: newton
+    vi: niutơn
+    home: M1
+    source: GDPT 2018
+    note: the unit of force, symbol N
+  - en: normal force
+    vi: phản lực pháp tuyến
+    home: M1
+    source: university textbooks
+    note: GDPT 2018 also writes phản lực of the surface
+  - en: free-body diagram
+    vi: giản đồ lực
+    home: M1
+    source: university textbooks
+    note: a drawing of one body alone with all the forces on it
+  - en: spring scale
+    vi: lực kế
+    home: M1
+    source: GDPT 2018
   - en: centripetal acceleration
     vi: gia tốc hướng tâm
     home: M1
