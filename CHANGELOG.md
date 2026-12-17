@@ -11,3 +11,4 @@ All notable changes to the handbook are recorded in this file. The versions foll
 - The repository files: README, CONTRIBUTING, SECURITY, this changelog, the templates for pull requests and issues (chapter, doubt, fix, safety), and Dependabot for the GitHub Actions (#2).
 - `EDITION` with the pins of physics3-agent v0.0.1, Mathlib v4.36.0, Lean `leanprover/lean4:v4.36.0` and the commit of math3-handbook whose `roadmap.yaml` the Math 3.0 codes are checked against. The pins of physics3-lean and Physlib wait for the first release of physics3-lean (#2).
 - `scripts/ci.sh`, which runs the checks of the roadmap and the dash check, and `phb check` when the switch `PHB_CHECK` is on, and the workflow `.github/workflows/ci.yml` that runs it (#2).
+- The docs for writers: `docs/writing.md`, `docs/content-format.md`, `docs/quality.md`, `docs/languages.md` and `docs/lean.md`, from those of Math 3.0 with the rules for units, constants, labs, safety, data and simulations (#3).
