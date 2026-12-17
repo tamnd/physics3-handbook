@@ -1,0 +1,11 @@
+title: Công và năng lượng
+budget: 38
+concepts: [work, kinetic-energy, potential-energy, work-energy-theorem, conservative-force, mechanical-energy, conservation-of-mechanical-energy]
+figures: [m1-06-opening-coaster-v-vs-h, m1-06-predict-two-tracks, m1-06-work-constant-force, m1-06-work-sign, m1-06-force-distance-area, m1-06-work-gravity-path, m1-06-work-friction-path, m1-06-work-energy-derivation, m1-06-braking-fbd, m1-06-braking-distance-vs-v, m1-06-conservative-loop-test, m1-06-gravity-u-zero, m1-06-spring-u, m1-06-u-from-f, m1-06-field-arrows-curl, m1-06-coaster-track-energy, m1-06-loop-least-height, m1-06-friction-energy-bars, m1-06-summary-energy-flow, m1-06-exr-force-at-angle, m1-06-exr-incline-work, m1-06-exr-block-spring-rough, m1-06-exr-pendulum-peg, m1-06-exr-coaster-friction-start, m1-06-joule-1845]
+sims: []
+data: []
+sources: [kleppner2014, morin2008, french1971, feynman1963, rcdb2026, joule1845, joule1850]
+source: content/M1-mechanics/06-work-and-energy/chapter.yaml
+source_hash: "5c07d3e0"
+translator: agent:m1ch06
+reviewed_by: ""
