@@ -1,0 +1,36 @@
+# The concept registry of shelf R, Relativity and gravitation (concepts/README.md, docs/content-format.md).
+# Each concept has one home: the section that defines it, with the term in bold.
+# A home with only a chapter folder is a promise; the writers move it to the section when they write the chapter.
+# A Vietnamese term is the term of i18n/vi/glossary.yaml. A concept with no sure Vietnamese term has none yet.
+# These are the first core concepts of the shelf. A volume adds the rest in a pull request before its chapters start.
+
+# R1 Special Relativity
+- id: time-dilation
+  term:
+    en: time dilation
+  home: R1/03-time-dilation-and-length-contraction
+  prerequisites: []
+- id: length-contraction
+  term:
+    en: length contraction
+  home: R1/03-time-dilation-and-length-contraction
+  prerequisites: [time-dilation]
+- id: lorentz-transformation
+  term:
+    en: Lorentz transformation
+  forms:
+    en: [Lorentz transformations]
+  home: R1/04-the-lorentz-transformation
+  prerequisites: [time-dilation, length-contraction]
+- id: proper-time
+  term:
+    en: proper time
+  home: R1/06-the-twin-paradox
+  prerequisites: [lorentz-transformation]
+- id: four-momentum
+  term:
+    en: four-momentum
+  forms:
+    en: [four-momenta]
+  home: R1/07-four-vectors
+  prerequisites: [lorentz-transformation, momentum, energy]

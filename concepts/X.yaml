@@ -1,0 +1,25 @@
+# The concept registry of shelf X, Frontiers (concepts/README.md, docs/content-format.md).
+# Each concept has one home: the section that defines it, with the term in bold.
+# A home with only a chapter folder is a promise; the writers move it to the section when they write the chapter.
+# A Vietnamese term is the term of i18n/vi/glossary.yaml. A concept with no sure Vietnamese term has none yet.
+# These are the first core concepts of the shelf. A volume adds the rest in a pull request before its chapters start.
+
+# X1 Quantum Gravity
+- id: graviton
+  term:
+    en: graviton
+  forms:
+    en: [gravitons]
+  home: X1/02-gravity-as-an-effective-field-theory
+  prerequisites: [universal-gravitation, planck-constant]
+# X2 Holography
+- id: holographic-principle
+  term:
+    en: holographic principle
+  home: X2/01-the-holographic-principle
+  prerequisites: [entropy]
+- id: ads-cft-correspondence
+  term:
+    en: AdS/CFT correspondence
+  home: X2/03-the-maldacena-conjecture
+  prerequisites: [holographic-principle]

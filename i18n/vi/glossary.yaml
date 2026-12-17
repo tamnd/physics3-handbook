@@ -1,0 +1,355 @@
+# The Vietnamese glossary of Physics 3.0 (docs/languages.md, section 4).
+# One Vietnamese term for each physics term, so that a term has the same name in every volume.
+# The term.vi of a concept in concepts/<shelf>.yaml is its term here.
+# A term that is not sure stays out until a source fixes it. Mathematical terms are in the registry of Math 3.0.
+#
+# Fields of an entry:
+#   en      the English term
+#   vi      the Vietnamese term
+#   home    the volume that defines the term
+#   source  the source of the Vietnamese term, in this order: GDPT 2018 (the physics and science textbooks
+#           of the 2018 school programme), university textbooks (the standard Vietnamese university
+#           textbooks of physics), TCVN (the Vietnamese standards, for quantities and units)
+#   note    optional: the sense of the term, or other terms in use and why this one was chosen
+#   kept    optional: true when the English word is kept
+
+entries:
+  # S1 and S2, the first school terms
+  - en: push
+    vi: lực đẩy
+    home: S1
+    source: GDPT 2018
+  - en: pull
+    vi: lực kéo
+    home: S1
+    source: GDPT 2018
+  - en: light source
+    vi: nguồn sáng
+    home: S2
+    source: GDPT 2018
+  - en: sound source
+    vi: nguồn âm
+    home: S2
+    source: GDPT 2018
+  # F1, units and dimensions
+  - en: dimension
+    vi: thứ nguyên
+    home: F1
+    source: university textbooks
+    note: of a physical quantity
+  - en: dimensional analysis
+    vi: phân tích thứ nguyên
+    home: F1
+    source: university textbooks
+  # M1, motion and its laws
+  - en: velocity
+    vi: vận tốc
+    home: M1
+    source: GDPT 2018
+  - en: speed
+    vi: tốc độ
+    home: M1
+    source: GDPT 2018
+  - en: acceleration
+    vi: gia tốc
+    home: M1
+    source: GDPT 2018
+  - en: free fall
+    vi: rơi tự do
+    home: M1
+    source: GDPT 2018
+  - en: acceleration of free fall
+    vi: gia tốc rơi tự do
+    home: M1
+    source: GDPT 2018
+  - en: force
+    vi: lực
+    home: M1
+    source: GDPT 2018
+  - en: mass
+    vi: khối lượng
+    home: M1
+    source: GDPT 2018
+  - en: weight
+    vi: trọng lượng
+    home: M1
+    source: GDPT 2018
+  - en: inertia
+    vi: quán tính
+    home: M1
+    source: GDPT 2018
+  - en: "Newton's laws"
+    vi: các định luật Newton
+    home: M1
+    source: GDPT 2018
+    note: Older textbooks write Niu-tơn.
+  - en: frame of reference
+    vi: hệ quy chiếu
+    home: M1
+    source: GDPT 2018
+  - en: inertial frame
+    vi: hệ quy chiếu quán tính
+    home: M1
+    source: university textbooks
+  - en: friction force
+    vi: lực ma sát
+    home: M1
+    source: GDPT 2018
+  - en: tension
+    vi: lực căng
+    home: M1
+    source: GDPT 2018
+    note: of a string or a rope; lực căng dây is also in use
+  - en: centripetal acceleration
+    vi: gia tốc hướng tâm
+    home: M1
+    source: GDPT 2018
+  - en: centripetal force
+    vi: lực hướng tâm
+    home: M1
+    source: GDPT 2018
+  - en: angular speed
+    vi: tốc độ góc
+    home: M1
+    source: GDPT 2018
+  - en: angular velocity
+    vi: vận tốc góc
+    home: M1
+    source: university textbooks
+    note: GDPT 2018 uses tốc độ góc for the magnitude; vận tốc góc is the vector
+  # M1, conservation laws
+  - en: momentum
+    vi: động lượng
+    home: M1
+    source: GDPT 2018
+  - en: conservation of momentum
+    vi: bảo toàn động lượng
+    home: M1
+    source: GDPT 2018
+  - en: impulse
+    vi: xung lượng
+    home: M1
+    source: university textbooks
+    note: of a force
+  - en: centre of mass
+    vi: khối tâm
+    home: M1
+    source: university textbooks
+  - en: work
+    vi: công
+    home: M1
+    source: GDPT 2018
+    note: of a force
+  - en: power
+    vi: công suất
+    home: M1
+    source: GDPT 2018
+  - en: energy
+    vi: năng lượng
+    home: M1
+    source: GDPT 2018
+  - en: kinetic energy
+    vi: động năng
+    home: M1
+    source: GDPT 2018
+  - en: potential energy
+    vi: thế năng
+    home: M1
+    source: GDPT 2018
+  - en: mechanical energy
+    vi: cơ năng
+    home: M1
+    source: GDPT 2018
+  - en: conservation of energy
+    vi: bảo toàn năng lượng
+    home: M1
+    source: GDPT 2018
+  - en: conservative force
+    vi: lực thế
+    home: M1
+    source: university textbooks
+  - en: elastic collision
+    vi: va chạm đàn hồi
+    home: M1
+    source: GDPT 2018
+  # M1, rotation
+  - en: torque
+    vi: mômen lực
+    home: M1
+    source: university textbooks
+    note: GDPT 2018 writes moment lực; momen lực is also in use
+  - en: moment of inertia
+    vi: mômen quán tính
+    home: M1
+    source: university textbooks
+    note: momen quán tính is also in use
+  - en: angular momentum
+    vi: mômen động lượng
+    home: M1
+    source: university textbooks
+    note: momen động lượng is also in use
+  # M1, gravitation and orbits (chapters 11 and 12)
+  - en: gravitational force
+    vi: lực hấp dẫn
+    home: M1
+    source: GDPT 2018
+  - en: law of universal gravitation
+    vi: định luật vạn vật hấp dẫn
+    home: M1
+    source: GDPT 2018
+  - en: gravitational constant
+    vi: hằng số hấp dẫn
+    home: M1
+    source: GDPT 2018
+  - en: gravitational field
+    vi: trường hấp dẫn
+    home: M1
+    source: university textbooks
+  - en: gravitational potential energy
+    vi: thế năng hấp dẫn
+    home: M1
+    source: university textbooks
+  - en: orbit
+    vi: quỹ đạo
+    home: M1
+    source: GDPT 2018
+  - en: "Kepler's laws"
+    vi: các định luật Kepler
+    home: M1
+    source: university textbooks
+    note: Older textbooks write Kê-ple.
+  - en: semi-major axis
+    vi: bán trục lớn
+    home: M1
+    source: university textbooks
+    note: of an ellipse
+  - en: period
+    vi: chu kì
+    home: M1
+    source: GDPT 2018
+    note: of a periodic motion; chu kỳ is also in use
+  - en: perihelion
+    vi: điểm cận nhật
+    home: M1
+    source: university textbooks
+  - en: aphelion
+    vi: điểm viễn nhật
+    home: M1
+    source: university textbooks
+  - en: perigee
+    vi: điểm cận địa
+    home: M1
+    source: university textbooks
+  - en: apogee
+    vi: điểm viễn địa
+    home: M1
+    source: university textbooks
+  - en: artificial satellite
+    vi: vệ tinh nhân tạo
+    home: M1
+    source: university textbooks
+  - en: geostationary satellite
+    vi: vệ tinh địa tĩnh
+    home: M1
+    source: university textbooks
+  # E1
+  - en: electric charge
+    vi: điện tích
+    home: E1
+    source: GDPT 2018
+  - en: electric field
+    vi: điện trường
+    home: E1
+    source: GDPT 2018
+  - en: electric potential
+    vi: điện thế
+    home: E1
+    source: GDPT 2018
+  - en: capacitance
+    vi: điện dung
+    home: E1
+    source: GDPT 2018
+  - en: electric current
+    vi: dòng điện
+    home: E1
+    source: GDPT 2018
+    note: The quantity is cường độ dòng điện.
+  - en: resistance
+    vi: điện trở
+    home: E1
+    source: GDPT 2018
+    note: of a conductor
+  # T1
+  - en: temperature
+    vi: nhiệt độ
+    home: T1
+    source: GDPT 2018
+  - en: ideal gas
+    vi: khí lí tưởng
+    home: T1
+    source: GDPT 2018
+  - en: internal energy
+    vi: nội năng
+    home: T1
+    source: GDPT 2018
+  - en: heat
+    vi: nhiệt lượng
+    home: T1
+    source: GDPT 2018
+    note: the energy transferred as heat
+  - en: heat capacity
+    vi: nhiệt dung
+    home: T1
+    source: university textbooks
+    note: Specific heat capacity is nhiệt dung riêng.
+  # Q1 and Q2
+  - en: Planck constant
+    vi: hằng số Planck
+    home: Q1
+    source: university textbooks
+  - en: photoelectric effect
+    vi: hiện tượng quang điện
+    home: Q1
+    source: university textbooks
+    note: hiệu ứng quang điện is also in use
+  - en: half-life
+    vi: chu kì bán rã
+    home: Q1
+    source: GDPT 2018
+  - en: wave function
+    vi: hàm sóng
+    home: Q2
+    source: university textbooks
+  # C1
+  - en: crystal lattice
+    vi: mạng tinh thể
+    home: C1
+    source: university textbooks
+  - en: semiconductor
+    vi: chất bán dẫn
+    home: C1
+    source: university textbooks
+  # H1
+  - en: binding energy
+    vi: năng lượng liên kết
+    home: H1
+    source: GDPT 2018
+    note: of a nucleus
+  - en: nuclear fission
+    vi: phản ứng phân hạch
+    home: H1
+    source: GDPT 2018
+  # A1
+  - en: celestial sphere
+    vi: thiên cầu
+    home: A1
+    source: university textbooks
+  - en: parallax
+    vi: thị sai
+    home: A1
+    source: university textbooks
+  # B2
+  - en: greenhouse effect
+    vi: hiệu ứng nhà kính
+    home: B2
+    source: GDPT 2018

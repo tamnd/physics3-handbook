@@ -7,14 +7,17 @@ volume also has a block in its shelf file (S-school.md, F-foundations.md, ...): 
 the catalogue, and writes the catalogue roadmap.yaml at the root of the handbook.
 
 usage:
-  uv run --with pyyaml python tools/roadmap_export.py export [ROADMAP_DIR] [-o roadmap.yaml]
-  uv run --with pyyaml python tools/roadmap_export.py check  [ROADMAP_DIR] [--yaml roadmap.yaml]
+  uv run --with pyyaml python tools/roadmap_export.py export [ROADMAP_DIR] [-o roadmap.yaml] [--series FILE]
+  uv run --with pyyaml python tools/roadmap_export.py check  [ROADMAP_DIR] [--yaml roadmap.yaml] [--series FILE]
 
 ROADMAP_DIR defaults to docs/plan/roadmap. `check` validates the blocks (fields, levels, disciplines, unique
 codes, the state of graduate and research volumes, prerequisites that exist and respect the level order, no
 cycles), checks that each block agrees with the catalogue (code, title, slug, level, year or grades, pages,
 prerequisites, Math 3.0 prerequisites), and, when the file given by --yaml exists, fails if it differs from what
 `export` would write.
+
+`export` also writes the `volumes` and `slugs` of content/series.yaml, in the order of roadmap.yaml, and keeps
+its title, author and licence. `check` fails when that file differs from what `export` would write.
 
 The other checks of the roadmap (redundant prerequisites, Math 3.0 codes, coverage, generated tables) run with
 `catalogue.py check`, `catalogue.py coverage` and `regen.py --check` in docs/plan/roadmap/tools, until
@@ -288,6 +291,40 @@ def verify(vols, text, key):
         assert v.get("year") == d.get("year") and v.get("grades") == (d.get("grades") or None), c
 
 
+SERIES_HEADER = """\
+# The series Physics 3.0 (docs/content-format.md, section 2).
+# title, author and license are written by hand. volumes and slugs are generated from roadmap.yaml by
+#   uv run --with pyyaml python tools/roadmap_export.py export
+# volumes lists the codes in the order of roadmap.yaml; slugs gives the folder slug of each code: content/<code>-<slug>/.
+"""
+SERIES_DEFAULTS = {"title": "Physics 3.0", "author": "Duc-Tam Nguyen", "license": "CC BY-NC-SA 4.0"}
+
+
+def render_series(vols, cat, current):
+    """content/series.yaml: the fields written by hand from the current file, then the volumes and their slugs."""
+    old = yaml.safe_load(current) if current else {}
+    old = old if isinstance(old, dict) else {}
+    codes = sorted(vols, key=order_key(cat))
+    out = [SERIES_HEADER]
+    for k, v in SERIES_DEFAULTS.items():
+        out.append(f"{k}: {scalar(str(old.get(k) or v))}")
+    out.append("volumes: " + flow(codes))
+    out.append("slugs:")
+    for c in codes:
+        out.append(f"  {c}: {vols[c]['slug']}")
+    text = "\n".join(out) + "\n"
+    data = yaml.safe_load(text)
+    assert data["volumes"] == codes and all(data["slugs"][c] == vols[c]["slug"] for c in codes)
+    return text
+
+
+def read(path):
+    if not os.path.exists(path):
+        return ""
+    with open(path, encoding="utf-8") as f:
+        return f.read()
+
+
 def summary(vols):
     edges = sum(len(d.get("prereqs") or []) for d in vols.values())
     math3 = sum(len(d.get("math3") or []) for d in vols.values())
@@ -300,6 +337,7 @@ def main():
     ap.add_argument("command", choices=["export", "check"])
     ap.add_argument("root", nargs="?", default=os.path.join("docs", "plan", "roadmap"))
     ap.add_argument("-o", "--yaml", default="roadmap.yaml", help="the catalogue to write or compare")
+    ap.add_argument("--series", default=os.path.join("content", "series.yaml"), help="the series file")
     a = ap.parse_args()
     cat = load_catalogue(a.root)
     vols, errs = parse(a.root)
@@ -310,11 +348,21 @@ def main():
         print(f"{summary(vols)}, {len(errs)} problems")
         return 1
     text = render(vols, cat)
+    series_now = read(a.series)
+    series = render_series(vols, cat, series_now)
     if a.command == "export":
         with open(a.yaml, "w", encoding="utf-8") as f:
             f.write(text)
+        os.makedirs(os.path.dirname(a.series) or ".", exist_ok=True)
+        with open(a.series, "w", encoding="utf-8") as f:
+            f.write(series)
         print(f"{a.yaml}: {summary(vols)}")
+        print(f"{a.series}: {len(vols)} volumes")
         return 0
+    if series_now != series:
+        print(f"{a.series}: {'not found' if not series_now else 'differs from the catalogue'}; run the export")
+        return 1
+    print(f"{a.series}: current")
     if os.path.exists(a.yaml):
         with open(a.yaml, encoding="utf-8") as f:
             current = f.read()

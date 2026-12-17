@@ -1,0 +1,37 @@
+# The concept registry of shelf H, Nuclear, particle and field theory (concepts/README.md, docs/content-format.md).
+# Each concept has one home: the section that defines it, with the term in bold.
+# A home with only a chapter folder is a promise; the writers move it to the section when they write the chapter.
+# A Vietnamese term is the term of i18n/vi/glossary.yaml. A concept with no sure Vietnamese term has none yet.
+# These are the first core concepts of the shelf. A volume adds the rest in a pull request before its chapters start.
+
+# H1 Nuclear and Particle Physics
+- id: cross-section
+  term:
+    en: cross-section
+  forms:
+    en: [cross-sections]
+  home: H1/01-inside-the-atom
+  prerequisites: []
+- id: binding-energy
+  term:
+    en: binding energy
+    vi: năng lượng liên kết
+  forms:
+    en: [binding energies]
+  home: H1/03-binding
+  prerequisites: [energy]
+- id: nuclear-fission
+  term:
+    en: nuclear fission
+    vi: phản ứng phân hạch
+  forms:
+    en: [fission]
+  home: H1/06-fission-and-fusion
+  prerequisites: [binding-energy]
+- id: nuclear-fusion
+  term:
+    en: nuclear fusion
+  forms:
+    en: [fusion]
+  home: H1/06-fission-and-fusion
+  prerequisites: [binding-energy]

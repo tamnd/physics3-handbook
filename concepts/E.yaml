@@ -1,0 +1,51 @@
+# The concept registry of shelf E, Electromagnetism, optics and plasma (concepts/README.md, docs/content-format.md).
+# Each concept has one home: the section that defines it, with the term in bold.
+# A home with only a chapter folder is a promise; the writers move it to the section when they write the chapter.
+# A Vietnamese term is the term of i18n/vi/glossary.yaml. A concept with no sure Vietnamese term has none yet.
+# These are the first core concepts of the shelf. A volume adds the rest in a pull request before its chapters start.
+
+# E1 Electricity and Magnetism
+- id: electric-charge
+  term:
+    en: electric charge
+    vi: điện tích
+  forms:
+    en: [electric charges]
+  home: E1/01-charge
+  prerequisites: []
+- id: electric-field
+  term:
+    en: electric field
+    vi: điện trường
+  forms:
+    en: [electric fields]
+  home: E1/02-the-electric-field
+  prerequisites: [electric-charge, force]
+- id: electric-potential
+  term:
+    en: electric potential
+    vi: điện thế
+  home: E1/04-potential-and-energy
+  prerequisites: [electric-field, potential-energy]
+- id: capacitance
+  term:
+    en: capacitance
+    vi: điện dung
+  home: E1/05-conductors-capacitors-and-dielectrics
+  prerequisites: [electric-potential]
+- id: electric-current
+  term:
+    en: electric current
+    vi: dòng điện
+  forms:
+    en: [electric currents]
+  home: E1/06-current-and-resistance
+  prerequisites: [electric-charge]
+- id: resistance
+  term:
+    en: resistance
+    vi: điện trở
+  forms:
+    en: [resistances]
+  home: E1/06-current-and-resistance
+  prerequisites: [electric-current, electric-potential]
