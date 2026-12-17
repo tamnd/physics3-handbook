@@ -126,6 +126,29 @@ A research chapter adds the state of the question with its date, the open proble
 
 ## 10. Figures
 
+Physics 3.0 has many figures in every volume. The bar below is a minimum, from [plan/roadmap/levels.md](plan/roadmap/levels.md). When in doubt, add a figure.
+
+| Level | Figures |
+| --- | --- |
+| elementary | A picture on every page, and most pages are more picture than text. A picture for each step of each activity |
+| middle | At least one figure on every page, and two on most pages |
+| high | At least one figure on every page, about one for each 300 words |
+| undergraduate | At least one figure on every page, about one for each 350 words |
+| graduate | At least one figure for each 450 words, and one for each main result |
+| research | At least one figure for each 600 words, and one for each main result and each data set |
+
+At every level:
+
+- **Each chapter opens with a large figure.**
+- **When a picture can explain an idea, the picture comes first.**
+- **Each main idea, worked example and derivation has a picture.**
+- **Each problem with forces has a free-body diagram.** Each experimental set-up has a drawing.
+- **Each data set has a plot with error bars.**
+- **At least one problem in three has a figure.**
+- **From the high level up, each chapter has at least three moving figures on the site.**
+
+The rules for each figure:
+
 - **Every figure is a program** in `figs/<code>/`, computed from the same numbers as the text. A figure never types a number that the text also states.
 - **A caption says what to see,** not only what the figure is.
 - **Each figure is referenced in the text before it appears.**

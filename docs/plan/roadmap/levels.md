@@ -38,7 +38,7 @@ The chapter standard (../40-the-chapter.md) holds for every level. This table ad
 | --- | --- | --- | --- | --- | --- | --- |
 | Voice | Very short sentences, about 10 words; "you" and "we"; one new word on a page | Short sentences; the reason for each rule | Plain English (ASD-STE100); derivations in words and symbols | Plain English | Plain English, with the terms of the field | Plain English, with the terms of the field and the literature |
 | Opening of a chapter | Something to see or do in daily life, with a large picture | A puzzle from daily life that a measurement answers | A question about the world that the chapter answers | A phenomenon or a measurement that the chapter explains | The question of the field that the chapter serves | The open question and why it matters now |
-| Figures | On almost every page; real photographs and drawings; colour with a pattern too | One for each page or two | One for each 800 words or more | One for each 1000 words | As the subject needs | As the subject needs |
+| Figures | A picture on every page, and most pages are more picture than text; a picture for each step of each activity | At least one figure on every page, and two on most pages | At least one figure on every page, about one for each 300 words | At least one figure on every page, about one for each 350 words | At least one figure for each 450 words, and one for each main result | At least one figure for each 600 words, and one for each main result and each data set |
 | Experiments | An activity on most spreads: a safe kitchen experiment with a "with an adult" mark where needed | One in each section, with a phone sensor app or simple materials; record, draw, explain | One in each chapter with a full analysis: uncertainty, a graph, a fit | A home lab in most chapters, and one real-data analysis in each chapter | Real data in most chapters: published data sets, open data of large experiments | Reproduction of a published result in most chapters |
 | Numbers | Counting and comparing; "about" and "more than" | Units, simple ratios, order of magnitude | Significant figures, uncertainties, scientific notation | Error propagation, fits, dimensional checks on every result | As undergraduate, plus the comparison with the world value and its uncertainty | As graduate, plus the state of the measurement and its tensions |
 | Worked examples | Many, step by step, with pictures | Many, with each step named | Several in each section | Several in each section | One or two in each section | Model calculations |
@@ -50,6 +50,20 @@ The chapter standard (../40-the-chapter.md) holds for every level. This table ad
 | Lean | Not shown | Not shown | "A computer checked this" boxes, rare | Lean boxes (../43-lean.md) | Lean boxes where they help | Lean statements of the main results where they exist |
 | Safety | Every activity marked; no heat, mains, lasers or chemicals without an adult | The same, with the reason for each rule | A safety box for each experiment | A safety box for each home lab | Lab safety by reference | Not needed |
 | For adults | A note for parents and teachers at the start of each chapter: the goal, the common ideas children bring, how to help | A note for teachers | A note for teachers | None | None | None |
+
+### Figures at every level
+
+The figure targets of the table are minimums. The author asked for many figures in every volume. These rules hold at every level:
+
+1. Each chapter opens with a large figure.
+2. When a picture can explain an idea, the picture comes first.
+3. Each main idea, each worked example and each derivation has a picture.
+4. Each problem with forces has a free-body diagram.
+5. Each experimental set-up has a drawing.
+6. Each data set has a plot with error bars.
+7. At least one problem in three has a figure.
+8. From the high level up, each chapter has at least three moving figures on the site.
+9. When in doubt, add a figure.
 
 ## What makes a volume good for self-study
 
