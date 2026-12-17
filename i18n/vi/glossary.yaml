@@ -138,6 +138,15 @@ entries:
     vi: lực ma sát
     home: M1
     source: GDPT 2018
+  - en: normal force
+    vi: phản lực pháp tuyến
+    home: M1
+    source: university textbooks
+    note: the force of a surface across the surface; phản lực vuông góc is also in use
+  - en: apparent weight
+    vi: trọng lượng biểu kiến
+    home: M1
+    source: university textbooks
   - en: tension
     vi: lực căng
     home: M1
