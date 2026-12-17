@@ -1,0 +1,83 @@
+---
+title: Vectơ cho chuyển động
+source: content/M1-mechanics/02-motion-in-space/01-vectors-for-motion.md
+source_hash: "f575483e"
+translator: agent:m1ch02
+reviewed_by: ""
+---
+
+Ở Chương 1, một vật chuyển động trên một đường thẳng, và một số $x$ cho biết chỗ của nó. Một drone trên cánh đồng, một quả bóng đang bay hay một ô tô trên đường đèo cần nhiều hơn thế. Để nói một vật ở đâu trong không gian, ta cố định một điểm $O$, gốc tọa độ, và ba trục đi qua nó, vuông góc với nhau từng đôi một. Khi đó ba số cho biết chỗ của vật, và một mũi tên từ $O$ đến vật chứa cả ba số đó.
+
+## Vectơ vị trí
+
+::: definition def:position-vector (Vectơ vị trí)
+Cố định một gốc tọa độ $O$ và ba trục $x$, $y$ và $z$ vuông góc với nhau. **Vectơ vị trí** $\mathbf{r}$ của một điểm $P$ là mũi tên từ $O$ đến $P$. Các thành phần $x$, $y$ và $z$ của nó là các tọa độ của $P$, và
+
+$$ \mathbf{r} = x\,\hat{\mathbf{x}} + y\,\hat{\mathbf{y}} + z\,\hat{\mathbf{z}}, $$ {#eq:position-components}
+
+trong đó $\hat{\mathbf{x}}$, $\hat{\mathbf{y}}$ và $\hat{\mathbf{z}}$ là các vectơ đơn vị dọc theo các trục. Độ lớn của nó là khoảng cách từ $O$ đến $P$, $r = \lvert\mathbf{r}\rvert = \sqrt{x^2 + y^2 + z^2}$. Đơn vị SI của nó là mét.
+:::
+
+@fig:position-vector cho thấy các phần này. Một vectơ đơn vị có độ dài 1 và không có đơn vị: nó chỉ cho một hướng. Thành phần $x$ mang đơn vị, nên $x\,\hat{\mathbf{x}}$ là một mũi tên dài $\lvert x\rvert$ mét dọc theo trục $x$, hướng về phía trước khi $x > 0$ và về phía sau khi $x < 0$. Ba trục tạo thành một hệ thuận: quay các ngón tay phải từ $x$ sang $y$, ngón cái chỉ theo $z$. Trong tập này, trục $z$ hướng lên khi ta làm việc trong không gian. Với chuyển động trong một mặt phẳng thẳng đứng, ta chỉ dùng $x$ và $y$, và $y$ hướng lên.
+
+::: figure fig:position-vector {fig=m1-02-position-vector width=0.6}
+Vectơ vị trí $\mathbf{r}$ của điểm $P$ là mũi tên từ gốc tọa độ $O$ đến $P$. Các đường đứt nét cho các thành phần $x$, $y$ và $z$ của nó. Các mũi tên ngắn tại $O$ là các vectơ đơn vị, mỗi vectơ dài 1.
+:::
+
+Vectơ $\mathbf{r}$ và bộ số $(x, y, z)$ là hai cách nhìn một vật. Bạn tính toán với bộ số và bạn nhìn vào mũi tên. Math 3.0 xây dựng cả hai cách nhìn với chứng minh đầy đủ (math3:A1, Chương 1, và math3:S23, Chương 1 và 2). Ở đây ta dùng các quy tắc về tổng, bội và độ dài, và không chứng minh lại chúng.
+
+## Độ dịch chuyển
+
+Khi một vật đi từ điểm có vị trí $\mathbf{r}_1$ đến điểm có vị trí $\mathbf{r}_2$, độ dịch chuyển của nó là
+
+$$ \Delta\mathbf{r} = \mathbf{r}_2 - \mathbf{r}_1 = \Delta x\,\hat{\mathbf{x}} + \Delta y\,\hat{\mathbf{y}} + \Delta z\,\hat{\mathbf{z}}. $$ {#eq:displacement-vector}
+
+Như ở Chương 1, $\Delta$ luôn có nghĩa là giá trị cuối trừ giá trị đầu. Độ dịch chuyển là mũi tên từ điểm đầu đến điểm cuối. Nó không phụ thuộc vào gốc tọa độ: dời $O$ đi, thì $\mathbf{r}_1$ và $\mathbf{r}_2$ cùng thay đổi một mũi tên như nhau, và mũi tên này triệt tiêu trong hiệu. Một chuyến đi gồm nhiều chặng có độ dịch chuyển bằng tổng các độ dịch chuyển của các chặng. Vẽ các chặng nối đuôi nhau, ngọn của chặng trước là gốc của chặng sau, thì tổng đi từ gốc của chặng đầu đến ngọn của chặng cuối. Quãng đường đi được $s$ là độ dài của đường đi. Nó không bao giờ nhỏ hơn $\lvert\Delta\mathbf{r}\rvert$, và chỉ bằng nhau với một đường thẳng không quay đầu.
+
+::: example ex:drone-displacement (Độ dịch chuyển của một drone)
+Một drone cất cánh từ một điểm trên cánh đồng. Nó bay 30 m về phía đông, rồi 40 m về phía bắc, rồi lên cao 12 m. Tìm độ dịch chuyển, độ lớn của nó và quãng đường đi được.
+
+Lấy $x$ hướng đông, $y$ hướng bắc và $z$ hướng lên, với gốc tọa độ tại điểm cất cánh. Ba chặng là $30\,\hat{\mathbf{x}}$ m, $40\,\hat{\mathbf{y}}$ m và $12\,\hat{\mathbf{z}}$ m, và tổng của chúng là $\Delta\mathbf{r} = (30\,\hat{\mathbf{x}} + 40\,\hat{\mathbf{y}} + 12\,\hat{\mathbf{z}})$ m. Độ lớn của nó là $\lvert\Delta\mathbf{r}\rvert = \sqrt{30^2 + 40^2 + 12^2}$ m $= \sqrt{2644}$ m $= 51{,}4$ m.
+
+Quãng đường đi được là $s = 30 + 40 + 12 = 82$ m. Một chuyến bay thẳng đến điểm cuối chỉ đi 51,4 m. @fig:displacement-sum cho thấy ba chặng và tổng của chúng.
+:::
+
+::: figure fig:displacement-sum {fig=m1-02-displacement-sum width=0.6}
+Ba chặng bay của drone, nối đuôi nhau, và tổng $\Delta\mathbf{r}$ của chúng. Tổng ngắn hơn đường đi: 51,4 m so với 82 m.
+:::
+
+## Vectơ không phụ thuộc vào các trục
+
+Các trục là do ta chọn; chuyển động thì không. Quay các trục đi, mũi tên $\Delta\mathbf{r}$ vẫn là mũi tên đó, nhưng các thành phần của nó thay đổi. @fig:components-two-axes cho thấy một độ dịch chuyển trong mặt phẳng trên hai hệ trục. Các trục $x'$ và $y'$ là các trục $x$ và $y$ quay một góc $\varphi$ ngược chiều kim đồng hồ. Các thành phần mới là hình chiếu của mũi tên lên các trục mới:
+
+$$ x' = x\cos\varphi + y\sin\varphi, \qquad y' = -x\sin\varphi + y\cos\varphi. $$ {#eq:rotate-components}
+
+Một phép tính ngắn cho $x'^2 + y'^2 = x^2 + y^2$, vì $\cos^2\varphi + \sin^2\varphi = 1$. Độ dài của mũi tên không đổi, và góc giữa hai mũi tên cũng không đổi. Đây là các tính chất của chính mũi tên.
+
+::: figure fig:components-two-axes {fig=m1-02-components-two-axes width=0.65}
+Một độ dịch chuyển $\Delta\mathbf{r}$ trên hai hệ trục. Trên các trục $x$, $y$, các thành phần của nó là $(4, 3)$ m. Trên các trục $x'$, $y'$, quay một góc $\varphi = 30^\circ$, chúng là $(4{,}96;\ 0{,}60)$ m. Độ dài là 5,00 m trong cả hai hệ.
+:::
+
+::: example ex:rotated-axes (Cùng một mũi tên trên các trục đã quay)
+Một độ dịch chuyển có các thành phần $(4{,}0;\ 3{,}0)$ m trên các trục $x$, $y$. Tìm các thành phần của nó trên các trục quay một góc $\varphi = 30^\circ$, và kiểm tra độ dài của nó.
+
+Với $\cos 30^\circ = 0{,}8660$ và $\sin 30^\circ = 0{,}5000$, @eq:rotate-components cho $x' = 4{,}0 \times 0{,}8660 + 3{,}0 \times 0{,}5000 = 4{,}96$ m và $y' = -4{,}0 \times 0{,}5000 + 3{,}0 \times 0{,}8660 = 0{,}60$ m.
+
+Độ dài là $\sqrt{4{,}96^2 + 0{,}60^2}$ m $= 5{,}00$ m trên các trục mới, và $\sqrt{4{,}0^2 + 3{,}0^2}$ m $= 5{,}0$ m trên các trục cũ.
+:::
+
+Đây là lý do vật lý viết các định luật của nó bằng vectơ. Một định luật có dạng "vectơ bằng vectơ" đúng trong mọi hệ trục cùng lúc, vì hai vế quay theo cùng một cách. Khi đó bạn có thể chọn các trục làm cho bài toán ngắn gọn. Với một quả bóng bị ném, trục $y$ thẳng đứng làm cho gia tốc chỉ có một thành phần, và @sec:projectiles dùng cách chọn này. Với một vật trên mặt dốc, Chương 4 lấy một trục dọc theo mặt dốc.
+
+::: pitfall
+Độ lớn không cộng với nhau; vectơ thì có. Drone ở @ex:drone-displacement bay các chặng 30 m, 40 m và 12 m, nhưng nó không dừng ở cách điểm xuất phát 82 m. Hãy cộng các thành phần, rồi lấy độ dài của tổng.
+:::
+
+::: pitfall
+Một thành phần có thể âm, còn một độ lớn thì không bao giờ âm. Một quả bóng chuyển động sang trái có $v_x < 0$ khi $x$ hướng sang phải. Tốc độ của nó vẫn dương. Hãy giữ dấu của mỗi thành phần, và nói rõ mỗi trục hướng về đâu.
+:::
+
+::: check chk:vectors-for-motion
+1. Một vật đi từ $(2{,}0;\ -1{,}0;\ 0)$ m đến $(5{,}0;\ 3{,}0;\ 0)$ m. Tìm $\Delta\mathbf{r}$ và $\lvert\Delta\mathbf{r}\rvert$.
+2. Một người chạy đi một vòng quanh đường chạy tròn dài 400 m và dừng tại điểm xuất phát. Tìm độ dịch chuyển của cô và quãng đường cô đã đi.
+3. Quay các trục một góc $\varphi = 90^\circ$. Các thành phần mới của mũi tên $(4{,}0;\ 3{,}0)$ m là gì?
+:::

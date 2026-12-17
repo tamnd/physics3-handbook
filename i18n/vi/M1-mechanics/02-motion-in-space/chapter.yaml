@@ -1,0 +1,11 @@
+title: Chuyển động trong hai và ba chiều
+budget: 36
+concepts: [position-vector, projectile-motion, range-of-a-projectile, radius-of-curvature]
+figures: [m1-02-opening-two-balls, m1-02-position-vector, m1-02-components-two-axes, m1-02-displacement-sum, m1-02-velocity-tangent, m1-02-acceleration-split, m1-02-curvature-circle, m1-02-helix-ramp, m1-02-projectile-components, m1-02-projectile-parabola, m1-02-range-vs-angle, m1-02-same-range-pairs, m1-02-target-two-angles, m1-02-launch-from-height, m1-02-safety-envelope, m1-02-galileo-folio-116v, m1-02-galileo-fit, m1-02-marble-track-setup, m1-02-exr-wall, m1-02-exr-cliff, m1-02-exr-curvature-top, m1-02-exr-fire-hose]
+sims: [trajectory]
+data: [galileo-folio-116v]
+sources: [kleppner2014, morin2008, french1971, feynman1963, drake1973, naylor1976, breiland2022]
+source: content/M1-mechanics/02-motion-in-space/chapter.yaml
+source_hash: "ecefdec6"
+translator: agent:m1ch02
+reviewed_by: ""

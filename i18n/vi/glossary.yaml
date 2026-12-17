@@ -196,6 +196,28 @@ entries:
     vi: chuyển động ném
     home: M1
     source: GDPT 2018
+  - en: position vector
+    vi: vectơ vị trí
+    home: M1
+    source: university textbooks
+  - en: range
+    vi: tầm xa
+    home: M1
+    source: GDPT 2018
+    note: of a projectile, the horizontal distance to the landing point at the height of the launch
+  - en: launch angle
+    vi: góc ném
+    home: M1
+    source: GDPT 2018
+  - en: time of flight
+    vi: thời gian bay
+    home: M1
+    source: university textbooks
+  - en: envelope
+    vi: đường bao
+    home: M1
+    source: university textbooks
+    note: of a family of paths; the parabola of safety is parabol an toàn
   - en: relative velocity
     vi: vận tốc tương đối
     home: M1

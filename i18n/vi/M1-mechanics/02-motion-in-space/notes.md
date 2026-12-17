@@ -1,0 +1,29 @@
+---
+title: Ghi chú
+source: content/M1-mechanics/02-motion-in-space/notes.md
+source_hash: "e94f14cf"
+translator: agent:m1ch02
+reviewed_by: ""
+---
+
+## Lịch sử
+
+Trước Galilei, sách hướng dẫn của các pháo thủ vẽ đường đi của một viên đạn thành ba đoạn: một đoạn thẳng theo hướng nòng pháo, một đoạn cong, và một đoạn rơi thẳng đứng. Thuyết xung lực đứng sau những hình vẽ này cho rằng cú đẩy của khẩu pháo bị dùng hết trước khi viên đạn bắt đầu rơi. Galilei thay ba đoạn đó bằng một đường cong. Ông ghi chép về chuyển động khi ở Padova. Tờ 116v của các ghi chép này ghi lại một quả cầu lăn xuống một mặt phẳng nghiêng từ năm độ cao và rời một mặt bàn theo phương ngang. Với mỗi độ cao, nó cho khoảng cách tại đó quả cầu chạm sàn. Drake công bố tờ này năm 1973 và xếp nó vào khoảng năm 1608 [@drake1973]. Naylor lần theo cuộc tìm kiếm parabol của Galilei qua các tờ khác, và ông làm lại các thí nghiệm [@naylor1976]. Galilei in kết quả ba mươi năm sau, trong Ngày thứ tư của cuốn *Hai khoa học mới* (1638). Một chuyển động theo phương ngang không thay đổi và một chuyển động rơi theo phương thẳng đứng với tốc độ tăng theo thời gian cùng cho một parabol. Ông cũng chứng tỏ rằng các góc $45^\circ + \alpha$ và $45^\circ - \alpha$ cho cùng một tầm xa.
+
+Các con số của Galilei thiếu 3 phần trăm so với mô hình một quả cầu lăn không hao hụt, và Breiland xét các lực cản giải thích khoảng chênh này [@breiland2022]. Các con số đủ tốt để ủng hộ parabol, và chúng cho thấy Galilei đo đạc cẩn thận: độ tản mát của các khoảng cách của ông vào khoảng 15 punti, gần 1,4 cm.
+
+## Đi tiếp đến đâu
+
+Mục 2.4 thêm không khí vào chuyển động ném và cho thấy khi nào parabol không còn đúng. Chương 3 giải thích vì sao $\mathbf{a} = \mathbf{g}$: lực duy nhất tác dụng lên vật là trọng lượng $m\mathbf{g}$ của nó. Chương 6 cho thấy vì sao tốc độ ở chân mặt phẳng nghiêng của Galilei tăng theo $\sqrt{h}$, và Chương 8 cho thấy vì sao một quả cầu lăn chậm hơn một quả cầu trượt. Chương 12 cho thấy parabol là một mẩu nhỏ của một elip quanh tâm Trái Đất. Chương 13 thêm độ lệch nhỏ mà sự quay của Trái Đất gây ra cho một phát bắn xa. Bán kính cong và việc tách gia tốc thành $a_\parallel$ và $a_\perp$ là điểm khởi đầu của hình học đường cong trong math3:N2, Chương 3. Ngày nay, cùng các phương trình đó, có thêm lực cản và chuyển động quay, chạy trong phần mềm theo dõi bóng trong quần vợt, bóng đá và bóng chày. Đường bao của @sec:envelope cho vùng an toàn quanh vòng ném của môn đẩy tạ hay quanh một màn bắn pháo hoa.
+
+## Sách khác
+
+Kleppner và Kolenkow [@kleppner2014, Chương 1] trình bày vectơ, đạo hàm của vectơ và chuyển động trong mặt phẳng ở trình độ của chương này, với các bài toán khó hơn. Feynman [@feynman1963, Chương 11] giải thích vì sao vật lý dùng vectơ, và vì sao một định luật viết bằng vectơ không phụ thuộc vào các trục. French [@french1971] đặt động học cạnh lịch sử và các phép đo của nó. Morin [@morin2008] có nhiều bài toán khó về chuyển động ném, phần lớn có lời giải đầy đủ.
+
+## Thảo luận
+
+1. Một cầu thủ bóng rổ ở đỉnh cú bật nhảy dường như lơ lửng trong không khí. Chứng tỏ rằng một vật ném thẳng lên dành 71 phần trăm thời gian bay ở nửa trên của độ cao. Điều này có giải thích được hiện tượng không?
+2. Mô hình của @sec:projectile-model bỏ qua không khí, và không quả bóng thật nào chuyển động trong chân không. Theo nghĩa nào thì mô hình đúng? Khi nào bạn gọi nó là sai?
+3. Galilei không cho độ bất định nào cho các khoảng cách của ông. Ngày nay bạn sẽ quyết định thế nào xem năm điểm của ông có ủng hộ $d \propto \sqrt{h}$ hay không?
+
+Làm cho một người bạn xem: đặt một cây thước trên bàn sao cho một đầu chìa ra ngoài mép bàn, và đặt một đồng xu lên đầu đó. Đặt một đồng xu thứ hai trên mép bàn, cạnh cây thước và gần cùng đầu đó. Dùng một ngón tay giữ cây thước ở giữa và gõ mạnh vào đầu kia của nó theo phương ngang. Cây thước quay quanh ngón tay bạn: đầu ngoài của nó quét ra khỏi chỗ dưới đồng xu thứ nhất, làm đồng xu này rơi xuống, và đập vào đồng xu thứ hai, làm đồng xu này bay ra theo phương ngang. Hãy lắng nghe: bạn nghe một tiếng cạch khi cả hai đồng xu chạm sàn, như @fig:opening-two-balls dự đoán.
