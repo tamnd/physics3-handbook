@@ -1,0 +1,196 @@
+# The notation of shelf E (docs/content-format.md). The entries have the fields of a phb notation registry
+# (latex, meaning, concept, volume, local), so that they can join notation/registry.yaml when the series has one.
+# A `local` scope is a chapter (CODE/NN-folder) where the symbol has another meaning. The source of the E1 entries is
+# the notation table of docs/plan/volumes/E1.md. U (potential energy) and P (power) keep their meaning from M1.
+shelf: E
+units: SI
+conventions:
+  - The direction of E at a point is the direction of the force on a small positive charge at that point.
+  - A current I flows in the direction in which positive charge would move.
+  - The normal of a closed surface points out. The normal of an open surface and the direction around its edge go together by the right-hand rule.
+  - Vectors are bold upright, unit vectors have a hat, and components have indices.
+  - Circuits use the passive sign convention. The current enters a resistor, a capacitor or an inductor at the end with the higher potential.
+  - AC circuits use complex amplitudes with exp(i omega t), and the physical quantity is the real part. The text writes i for the square root of -1.
+symbols:
+  - latex: 'q'
+    meaning: electric charge of a test charge or a particle
+    concept: electric-charge
+    volume: E1
+  - latex: 'Q'
+    meaning: electric charge of a body or a plate
+    concept: electric-charge
+    volume: E1
+    local:
+      - scope: E1/11-inductance-ac
+        meaning: the quality factor of a resonant circuit
+  - latex: 'e'
+    meaning: the elementary charge, exact in the SI
+    volume: E1
+  - latex: 'k'
+    meaning: the Coulomb constant, 1/(4 pi epsilon_0)
+    volume: E1
+  - latex: '\varepsilon_0'
+    meaning: the vacuum electric permittivity
+    volume: E1
+  - latex: '\mathbf{r}_{12}'
+    meaning: the vector from charge 2 to charge 1
+    volume: E1
+  - latex: '\hat{\mathbf{r}}_{12}'
+    meaning: the unit vector from charge 2 to charge 1
+    volume: E1
+  - latex: '\mathbf{F}_{12}'
+    meaning: the force on body 1 from body 2
+    volume: E1
+  - latex: '\lambda'
+    meaning: the charge per length
+    volume: E1
+    local:
+      - scope: E1/13-em-waves
+        meaning: the wavelength
+  - latex: '\sigma'
+    meaning: the charge per area
+    volume: E1
+    local:
+      - scope: E1/06-current
+        meaning: the conductivity
+      - scope: E1/10-faraday-law
+        meaning: the conductivity
+  - latex: '\rho'
+    meaning: the charge per volume
+    volume: E1
+    local:
+      - scope: E1/06-current
+        meaning: the resistivity
+      - scope: E1/10-faraday-law
+        meaning: the resistivity
+  - latex: '\mathbf{E}'
+    meaning: the electric field
+    concept: electric-field
+    volume: E1
+  - latex: '\mathbf{p}'
+    meaning: the electric dipole moment, from the negative to the positive charge
+    volume: E1
+  - latex: '\Phi_E'
+    meaning: the electric flux
+    volume: E1
+  - latex: '\mathrm{d}\mathbf{A}'
+    meaning: the vector area element, outward on a closed surface
+    volume: E1
+  - latex: '\hat{\mathbf{n}}'
+    meaning: the unit normal of a surface, outward on a closed surface
+    volume: E1
+  - latex: 'V'
+    meaning: the electric potential
+    concept: electric-potential
+    volume: E1
+  - latex: 'u_E'
+    meaning: the energy per volume of the electric field
+    volume: E1
+  - latex: 'u_B'
+    meaning: the energy per volume of the magnetic field
+    volume: E1
+  - latex: 'C'
+    meaning: the capacitance
+    concept: capacitance
+    volume: E1
+  - latex: '\kappa'
+    meaning: the dielectric constant (relative permittivity)
+    volume: E1
+  - latex: '\mathbf{P}'
+    meaning: the polarization
+    volume: E1
+  - latex: '\mathbf{D}'
+    meaning: the electric displacement
+    volume: E1
+  - latex: '\chi_e'
+    meaning: the electric susceptibility
+    volume: E1
+  - latex: 'I'
+    meaning: the electric current, positive in the direction in which positive charge moves
+    concept: electric-current
+    volume: E1
+    local:
+      - scope: E1/13-em-waves
+        meaning: the intensity of a wave, where the chapter writes it without the index w
+  - latex: '\mathbf{J}'
+    meaning: the current density
+    volume: E1
+  - latex: 'n'
+    meaning: the number of charge carriers per volume
+    volume: E1
+  - latex: '\mathbf{v}_d'
+    meaning: the drift velocity
+    volume: E1
+  - latex: 'R'
+    meaning: the resistance
+    concept: resistance
+    volume: E1
+  - latex: '\mathcal{E}'
+    meaning: the electromotive force (emf)
+    volume: E1
+  - latex: '\tau'
+    meaning: the time constant, RC or L/R
+    volume: E1
+  - latex: '\mathbf{B}'
+    meaning: the magnetic field
+    volume: E1
+  - latex: '\mu_0'
+    meaning: the vacuum magnetic permeability
+    volume: E1
+  - latex: '\mathrm{d}\boldsymbol{\ell}'
+    meaning: the line element along a wire or a loop, in the direction of the current or of the circulation
+    volume: E1
+  - latex: '\mathbf{m}'
+    meaning: the magnetic dipole moment
+    volume: E1
+  - latex: '\mathbf{M}'
+    meaning: the magnetization
+    volume: E1
+  - latex: '\mathbf{H}'
+    meaning: the magnetic field strength
+    volume: E1
+  - latex: '\chi_m'
+    meaning: the magnetic susceptibility
+    volume: E1
+  - latex: '\mu_r'
+    meaning: the relative permeability
+    volume: E1
+  - latex: '\Phi_B'
+    meaning: the magnetic flux
+    volume: E1
+  - latex: 'L'
+    meaning: the self inductance
+    volume: E1
+  - latex: 'M_{12}'
+    meaning: the mutual inductance of coils 1 and 2
+    volume: E1
+  - latex: '\omega'
+    meaning: the angular frequency
+    volume: E1
+  - latex: 'f'
+    meaning: the frequency
+    volume: E1
+  - latex: 'Z'
+    meaning: the impedance
+    volume: E1
+  - latex: 'X_L'
+    meaning: the reactance of an inductor
+    volume: E1
+  - latex: 'X_C'
+    meaning: the reactance of a capacitor
+    volume: E1
+  - latex: '\mathbf{J}_d'
+    meaning: the displacement current density
+    volume: E1
+  - latex: 'c'
+    meaning: the speed of light in vacuum, exact in the SI
+    volume: E1
+  - latex: '\mathbf{S}'
+    meaning: the Poynting vector
+    volume: E1
+  - latex: 'I_{\mathrm{w}}'
+    meaning: the intensity of a wave, the time average of the size of the Poynting vector
+    volume: E1
+  - latex: 'k_{\mathrm{w}}'
+    meaning: the wave number
+    volume: E1

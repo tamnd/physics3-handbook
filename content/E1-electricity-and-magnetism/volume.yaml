@@ -1,0 +1,25 @@
+code: E1
+title: Electricity and Magnetism
+description: >-
+  Every motor, phone and power line works by the laws of this volume, and the same laws predict light. You learn the four field equations of Maxwell from experiments that you do yourself with a balloon, a phone, a coil and a kitchen scale. At the end you compute the speed of light from two constants that you measured on a desk.
+slug: electricity-and-magnetism
+level: undergraduate
+year: 1
+budget: 460
+prerequisites: [M1]
+math3: [N2]
+units: SI
+chapters:
+  - 01-charge
+  - 02-electric-field
+  - 03-gauss-law
+  - 04-potential
+  - 05-capacitors
+  - 06-current
+  - 07-magnetic-field
+  - 08-sources-of-field
+  - 09-magnetism-in-matter
+  - 10-faraday-law
+  - 11-inductance-ac
+  - 12-maxwell-equations
+  - 13-em-waves
