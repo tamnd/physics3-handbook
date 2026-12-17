@@ -1,0 +1,85 @@
+---
+title: Động năng
+source: content/M1-mechanics/06-work-and-energy/02-kinetic-energy.md
+source_hash: "5e71cb86"
+translator: agent:m1ch06
+reviewed_by: ""
+---
+
+Trong @ex:sledge-work, công toàn phần lên xe trượt tuyết bằng không, và tốc độ của xe không đổi. Đó là một quy luật chung, và quy luật này còn một nửa thứ hai: khi công toàn phần khác không, nó cho bạn biết tốc độ thay đổi bao nhiêu. Để thấy vì sao, ta theo dõi một vật dọc theo đường đi của nó và áp dụng định luật 2 Newton trên từng đoạn ngắn.
+
+## Định lí động năng
+
+::: definition def:kinetic-energy (Động năng)
+Một vật khối lượng $m$ chuyển động với tốc độ $v$ có **động năng**
+$$ K = \tfrac12 m v^2 . $$ {#eq:kinetic-energy}
+Đơn vị SI của động năng là jun, giống đơn vị của công.
+:::
+
+::: derivation der:work-energy (Từ định luật 2 Newton đến định lí động năng)
+Một vật khối lượng $m$ chuyển động dọc theo một đường đi từ A đến B dưới tác dụng của hợp lực $\mathbf{F}_\text{net}$. Trong khoảng thời gian ngắn $\mathrm{d}t$, vật đi được độ dịch chuyển $\mathrm{d}\mathbf{r} = \mathbf{v}\,\mathrm{d}t$. Công toàn phần trên đoạn này là
+$$ \mathbf{F}_\text{net}\cdot\mathrm{d}\mathbf{r} = m\frac{\mathrm{d}\mathbf{v}}{\mathrm{d}t}\cdot\mathbf{v}\,\mathrm{d}t . $$
+Quy tắc đạo hàm của tích vô hướng (math3:N1, Chương 7) cho $\frac{\mathrm{d}}{\mathrm{d}t}(\mathbf{v}\cdot\mathbf{v}) = 2\,\mathbf{v}\cdot\frac{\mathrm{d}\mathbf{v}}{\mathrm{d}t}$. Vì $\mathbf{v}\cdot\mathbf{v} = v^2$,
+$$ \mathbf{F}_\text{net}\cdot\mathrm{d}\mathbf{r} = \frac{\mathrm{d}}{\mathrm{d}t}\left(\tfrac12 m v^2\right)\mathrm{d}t = \mathrm{d}K . $$
+Mỗi phần công toàn phần bằng độ biến thiên của $\tfrac12 mv^2$ trên đoạn tương ứng. Cộng các đoạn từ A đến B. Vế trái trở thành công toàn phần, còn vế phải trở thành $K_B - K_A$.
+:::
+
+::: theorem thm:work-energy (Định lí động năng)
+Công toàn phần thực hiện lên một vật giữa hai điểm trên đường đi của nó bằng độ biến thiên động năng của vật:
+$$ W_\text{net} = \Delta K = \tfrac12 m v_B^2 - \tfrac12 m v_A^2 . $$ {#eq:work-energy}
+:::
+
+Ta gọi @thm:work-energy là **định lí động năng**. @fig:work-energy-derivation cho thấy ý tưởng của chứng minh. Chỉ phần hợp lực dọc theo vận tốc thực hiện công, và chỉ phần đó làm thay đổi tốc độ. Phần vuông góc với vận tốc làm vật đổi hướng, như trong chuyển động tròn ở Chương 3, nhưng giữ nguyên $v$ và $K$. Định lí này không chứa vật lí mới. Nó chính là định luật 2 Newton, được lấy tích phân dọc theo đường đi.
+
+::: figure fig:work-energy-derivation {fig=m1-06-work-energy-derivation width=0.9}
+Hợp lực tác dụng lên một vật chuyển động theo đường cong, được tách thành một phần dọc theo vận tốc và một phần vuông góc với vận tốc. Phần dọc theo $\mathbf{v}$ làm thay đổi tốc độ và thực hiện công. Phần vuông góc làm cong đường đi và không thực hiện công.
+:::
+
+Định lí này hữu ích vì nó bỏ qua thời gian. Định luật II cho gia tốc, và bạn phải lấy tích phân hai lần mới biết vật ở đâu và đi nhanh bao nhiêu. Khi bạn biết các lực dưới dạng hàm của vị trí, định lí động năng cho tốc độ tại mỗi điểm chỉ trong một bước. Bạn mất thông tin về thời điểm vật đến đó, nhưng thường thì bạn không cần thông tin này.
+
+Động năng có ba tính chất cần ghi nhớ. Nó không bao giờ âm. Nó không phụ thuộc vào hướng chuyển động, chỉ phụ thuộc vào tốc độ. Và nó phụ thuộc vào hệ quy chiếu. Một cái cốc nằm yên trên bàn trong một toa tàu đang chạy có động năng bằng không trong hệ quy chiếu gắn với tàu, nhưng có động năng lớn đối với một người đứng trên sân ga. Công thực hiện lên cái cốc cũng phụ thuộc vào hệ quy chiếu theo cùng cách đó, nên định lí đúng trong mọi hệ quy chiếu quán tính.
+
+::: example ex:fall-speed (Tốc độ sau khi rơi)
+Một hòn đá rơi từ trạng thái nghỉ qua độ cao $h = 20\,\mathrm{m}$. Lực cản của không khí nhỏ. Hòn đá chạm đất với tốc độ bao nhiêu?
+
+*Ước lượng.* Với $g \approx 10\,\mathrm{m/s^2}$, $v^2 \approx 2 \times 10 \times 20 = 400$, nên $v \approx 20\,\mathrm{m/s}$.
+
+*Lời giải.* Chỉ có trọng lượng tác dụng. Theo @eq:work-gravity, công của trọng lượng là $W_g = -mg\,\Delta y = mgh$. Định lí động năng cho $mgh = \tfrac12 mv^2 - 0$, nên
+$$ v = \sqrt{2gh} = \sqrt{2 \times 9.81 \times 20}\,\mathrm{m/s} = 19.8\,\mathrm{m/s} . $$
+
+*Kiểm tra.* Khối lượng bị triệt tiêu, đúng như các thí nghiệm của Galileo đòi hỏi. Cùng kết quả này cũng suy ra từ phương trình của chuyển động có gia tốc không đổi $v^2 = v_0^2 + 2a\Delta x$ ở Chương 2, vốn chính là định lí động năng cho một lực không đổi.
+:::
+
+## Quãng đường phanh
+
+Một chiếc ô tô phanh gấp trên đường phẳng và khô. Các bánh xe bị bó cứng, hoặc hệ thống phanh chống bó cứng giữ chúng ở gần giới hạn, và mặt đường đẩy ngược lại lốp xe bằng một lực ma sát vào khoảng $\mu mg$. @fig:braking-fbd cho thấy giản đồ lực.
+
+::: figure fig:braking-fbd {fig=m1-06-braking-fbd width=0.9}
+(a) Một ô tô phanh trên đường phẳng. (b) Giản đồ lực của ô tô khi coi là chất điểm: trọng lượng $\mathbf{F}_g$, phản lực pháp tuyến $\mathbf{F}_N$ của mặt đường và lực ma sát $\mathbf{f}$ ngược chiều chuyển động. Chỉ lực ma sát thực hiện công.
+:::
+
+::: example ex:braking-distance (Ô tô trượt đi bao xa?)
+Một ô tô chạy với $v_0 = 30\,\mathrm{m/s}$ (108 km/h) trên đường khô, hệ số ma sát giữa lốp và mặt đường là $\mu = 0{,}7$. Người lái phanh gấp. Xe đi được bao xa trước khi dừng lại? Bỏ qua thời gian phản ứng của người lái.
+
+*Ước lượng.* Lực ma sát gây ra gia tốc hãm vào khoảng $7\,\mathrm{m/s^2}$. Từ 30 m/s, xe cần khoảng 4 s để dừng, với tốc độ trung bình 15 m/s: khoảng 60 m.
+
+*Lời giải.* Trọng lượng và phản lực pháp tuyến vuông góc với chuyển động và không thực hiện công. Lực ma sát thực hiện công $W_f = -\mu mg\,d$. Định lí động năng cho $-\mu mg\,d = 0 - \tfrac12 mv_0^2$, nên
+$$ d = \frac{v_0^2}{2\mu g} = \frac{30^2}{2 \times 0.7 \times 9.81}\,\mathrm{m} = 65.5\,\mathrm{m} . $$ {#eq:braking-distance}
+
+*Kiểm tra.* Đơn vị là $\mathrm{m^2/s^2}$ chia cho $\mathrm{m/s^2}$, tức là mét. Khối lượng bị triệt tiêu: một xe tải nặng có cùng loại lốp và cùng $\mu$ dừng lại sau cùng một quãng đường.
+:::
+
+@eq:braking-distance chứa bài học chính của an toàn giao thông. Quãng đường phanh tăng theo bình phương của tốc độ. @fig:braking-distance-vs-v vẽ đồ thị của nó. Tốc độ gấp đôi cần quãng đường gấp bốn. Ở 25 m/s thay vì 30 m/s, quãng đường giảm từ 65,5 m xuống 45,5 m. Giả sử một ô tô phanh từ 25 m/s và dừng lại ngay trước mặt một em nhỏ. Nếu cùng chiếc xe đó phanh tại cùng chỗ đó từ 30 m/s, thì khi đến chỗ em nhỏ, xe vẫn còn chạy với tốc độ $\sqrt{30^2 - 25^2} = 16{,}6\,\mathrm{m/s}$, khoảng 60 km/h.
+
+::: figure fig:braking-distance-vs-v {fig=m1-06-braking-distance-vs-v width=0.9}
+Quãng đường phanh $d = v_0^2/(2\mu g)$ theo tốc độ ban đầu, trên đường khô ($\mu = 0{,}7$) và trên đường ướt ($\mu = 0{,}4$), không tính thời gian phản ứng của người lái. Quãng đường tăng theo bình phương của tốc độ.
+:::
+
+Mô hình này có giới hạn. Hệ số ma sát không phải là hằng số: nó thay đổi theo tốc độ, theo nhiệt độ của lốp và theo mặt đường. Người lái cần khoảng một giây để phản ứng, và trong thời gian đó xe vẫn chạy với nguyên tốc độ ban đầu. @exr:stopping-distance cộng thêm quãng đường phản ứng.
+
+::: check chk:kinetic-energy
+1. Tốc độ của một ô tô tăng từ 10 m/s lên 20 m/s. Động năng của nó tăng lên bao nhiêu lần?
+2. Một quả bóng buộc vào sợi dây chuyển động tròn với tốc độ không đổi. Sợi dây thực hiện lên quả bóng một công bằng bao nhiêu trong một vòng?
+3. Một cái hộp 2,0 kg trượt trên sàn với $\mu_k = 0{,}25$ và dừng lại sau 3,0 m. Lúc đầu hộp chuyển động nhanh bao nhiêu?
+4. Hai vật có cùng động lượng, nhưng vật này có khối lượng gấp đôi vật kia. Vật nào có động năng lớn hơn, và lớn hơn bao nhiêu lần?
+:::
