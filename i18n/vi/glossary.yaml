@@ -42,6 +42,49 @@ entries:
     home: F1
     source: university textbooks
   # M1, motion and its laws
+  - en: particle
+    vi: chất điểm
+    home: M1
+    source: GDPT 2018
+    note: A body whose size does not matter in the motion. Not hạt, which is a particle of matter.
+  - en: position
+    vi: vị trí
+    home: M1
+    source: GDPT 2018
+  - en: displacement
+    vi: độ dịch chuyển
+    home: M1
+    source: GDPT 2018
+    note: Older textbooks write độ dời.
+  - en: distance travelled
+    vi: quãng đường đi được
+    home: M1
+    source: GDPT 2018
+  - en: trajectory
+    vi: quỹ đạo chuyển động
+    home: M1
+    source: university textbooks
+    note: Textbooks also write quỹ đạo alone; this book keeps quỹ đạo for an orbit.
+  - en: average velocity
+    vi: vận tốc trung bình
+    home: M1
+    source: GDPT 2018
+  - en: instantaneous velocity
+    vi: vận tốc tức thời
+    home: M1
+    source: GDPT 2018
+  - en: average speed
+    vi: tốc độ trung bình
+    home: M1
+    source: GDPT 2018
+  - en: average acceleration
+    vi: gia tốc trung bình
+    home: M1
+    source: university textbooks
+  - en: motion map
+    vi: sơ đồ chuyển động
+    home: M1
+    source: university textbooks
   - en: velocity
     vi: vận tốc
     home: M1

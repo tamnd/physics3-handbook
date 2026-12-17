@@ -5,22 +5,67 @@
 # These are the first core concepts of the shelf. A volume adds the rest in a pull request before its chapters start.
 
 # M1 Mechanics
+- id: frame-of-reference
+  term:
+    en: frame of reference
+    vi: hệ quy chiếu
+  forms:
+    en: [frames of reference]
+  home: M1/01-describing-motion/01-position-and-time
+  prerequisites: []
+- id: position
+  term:
+    en: position
+    vi: vị trí
+  forms:
+    en: [positions]
+  home: M1/01-describing-motion/01-position-and-time
+  prerequisites: [frame-of-reference]
+  first_met: S8
+- id: displacement
+  term:
+    en: displacement
+    vi: độ dịch chuyển
+  forms:
+    en: [displacements]
+  home: M1/01-describing-motion/01-position-and-time
+  prerequisites: [position]
+  first_met: S14
+- id: trajectory
+  term:
+    en: trajectory
+    vi: quỹ đạo chuyển động
+  forms:
+    en: [trajectories]
+  home: M1/01-describing-motion/01-position-and-time
+  prerequisites: [position]
 - id: velocity
   term:
     en: velocity
     vi: vận tốc
   forms:
     en: [velocities]
-  home: M1/01-describing-motion
-  prerequisites: []
+  home: M1/01-describing-motion/02-velocity
+  prerequisites: [displacement]
+  first_met: S14
+- id: speed
+  term:
+    en: speed
+    vi: tốc độ
+  forms:
+    en: [speeds]
+  home: M1/01-describing-motion/02-velocity
+  prerequisites: [velocity]
+  first_met: S8
 - id: acceleration
   term:
     en: acceleration
     vi: gia tốc
   forms:
     en: [accelerations]
-  home: M1/01-describing-motion
+  home: M1/01-describing-motion/03-acceleration
   prerequisites: [velocity]
+  first_met: S14
 - id: force
   term:
     en: force
