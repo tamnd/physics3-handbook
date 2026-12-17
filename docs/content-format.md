@@ -154,7 +154,7 @@ Two point masses $m_1$ and $m_2$ at a distance $r$ attract each other with a for
 
 The kinds of Math 3.0 work in `phb` from the start. The physics kinds and their checks arrive in phb v0.2.0 ([plan/45-architecture.md](plan/45-architecture.md)).
 
-Statements, laws, models, derivations, examples and estimates share one counter for each chapter: Law 12.1, Example 12.2. Figures, tables, equations and problems have their own counters.
+Statements, laws, models, derivations, examples, estimates, experiments, labs and simulations share one counter for each chapter: Law 12.1, Example 12.2, Lab 12.3. Figures, tables, equations and problems have their own counters.
 
 ### Labs and safety
 
@@ -207,7 +207,7 @@ The measured positions of Mars lie on an ellipse with the Sun at one focus.
 A statement that has no Lean tie on purpose carries the reason:
 
 ```markdown
-::: law law:hubble (Hubble law) {lean="none: an empirical law; the evidence is the data lab"}
+::: law law:hubble (Hubble law) {evidence=lab:hubble-diagram lean="none: an empirical law; the evidence is the data lab"}
 ```
 
 ## 6. Units, quantities and constants
