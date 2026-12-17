@@ -1,0 +1,25 @@
+---
+title: Notes
+---
+
+## History
+
+Before Galileo, the manuals of gunners drew the path of a shot in three pieces: a straight line in the direction of the barrel, a curved piece, and a vertical fall. The theory of impetus behind these drawings said that the push of the gun is used up before the shot starts to fall. Galileo replaced the three pieces by one curve. He kept notes on motion in Padua. Folio 116v of these notes records a ball that rolls down an inclined plane from five heights and leaves a table horizontally. For each height it gives the distance at which the ball lands. Drake published the folio in 1973 and dated it near 1608 [@drake1973]. Naylor followed Galileo's search for the parabola through the other folios, and he repeated the experiments [@naylor1976]. Galileo printed the result thirty years later, in the Fourth Day of his *Two New Sciences* (1638). A horizontal motion that does not change and a vertical fall with a speed that grows with time together give a parabola. He also showed that the angles $45^\circ + \alpha$ and $45^\circ - \alpha$ give the same range.
+
+Galileo's numbers are 3 percent short of the model of a ball that rolls without losses, and Breiland treats the resistance forces that explain the gap [@breiland2022]. The numbers are good enough to support the parabola, and they show that Galileo measured with care: the scatter of his distances is about 15 punti, near 1.4 cm.
+
+## Where it goes
+
+Section 2.4 adds the air to the projectile and shows when the parabola fails. Chapter 3 explains why $\mathbf{a} = \mathbf{g}$: the only force on the body is its weight $m\mathbf{g}$. Chapter 6 shows why the speed at the foot of Galileo's plane grows as $\sqrt{h}$, and Chapter 8 why a rolling ball is slower than a sliding one. Chapter 12 shows that the parabola is a small piece of an ellipse about the centre of the Earth. Chapter 13 adds the small deflection that the turning of the Earth gives to a long shot. The radius of curvature and the split of the acceleration into $a_\parallel$ and $a_\perp$ are the start of the geometry of curves in math3:N2, Chapter 3. Today the same equations, with drag and spin, run in the software that tracks balls in tennis, football and baseball. The envelope of @sec:envelope gives the safety zone around the throwing circle of a shot put or a firework display.
+
+## Other books
+
+Kleppner and Kolenkow [@kleppner2014, Chapter 1] treat vectors, the derivative of a vector and motion in a plane at the level of this chapter, with harder problems. Feynman [@feynman1963, Chapter 11] explains why physics uses vectors, and why a law written with vectors does not depend on the axes. French [@french1971] puts kinematics next to its history and its measurements. Morin [@morin2008] has many hard problems on projectiles, most with full solutions.
+
+## Talk about it
+
+1. A basketball player at the top of a jump seems to hang in the air. Show that a body thrown straight up spends 71 percent of its flight time in the top half of its height. Does this explain the effect?
+2. The model of @sec:projectile-model ignores the air, and no real ball moves in a vacuum. In what sense is the model right? When would you call it wrong?
+3. Galileo gave no uncertainty for his distances. How would you decide today whether his five points support $d \propto \sqrt{h}$?
+
+Show a friend: lay a ruler on a table so that one end sticks out over the edge, and put a coin on that end. Put a second coin on the edge of the table, beside the ruler and near the same end. Hold the ruler down with one finger at its middle and strike its other end sideways. The ruler turns about your finger: its outer end swings out from under the first coin, which drops, and hits the second coin, which flies off horizontally. Listen: you hear one click as both coins land, as @fig:opening-two-balls predicts.

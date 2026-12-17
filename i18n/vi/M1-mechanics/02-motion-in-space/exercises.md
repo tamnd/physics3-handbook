@@ -1,0 +1,91 @@
+---
+title: Bài tập
+source: content/M1-mechanics/02-motion-in-space/exercises.md
+source_hash: "93654410"
+translator: agent:m1ch02
+reviewed_by: ""
+---
+
+Dùng $g = 9{,}81$ m/s² và bỏ qua không khí, trừ khi bài toán nói khác.
+
+::: exercise exr:hiker-displacement {level=1 kind=computation}
+Một người đi bộ đi 4,0 km về phía đông trên mặt đất phẳng. Sau đó cô đi 3,0 km theo hướng tây lệch bắc 60°, đo trên bản đồ, và trên chặng này cô lên cao 0,50 km. Lấy $\hat{\mathbf{x}}$ hướng đông, $\hat{\mathbf{y}}$ hướng bắc và $\hat{\mathbf{z}}$ hướng lên.
+
+1. Tìm các thành phần của độ dịch chuyển $\Delta\mathbf{r}$ của cô, và độ lớn của nó.
+2. Mỗi chặng là một đường thẳng. Tìm quãng đường cô đi, và so sánh nó với $\lvert\Delta\mathbf{r}\rvert$.
+:::
+
+::: exercise exr:range-30-60 {level=1 kind=computation}
+Một hòn đá rời mặt đất phẳng với 20 m/s. Tìm thời gian bay, tầm xa và độ cao lớn nhất khi ném theo góc 30° và khi ném theo góc 60°. Những con số nào như nhau với hai góc, và những con số nào khác nhau?
+:::
+
+::: exercise exr:velocity-from-position {level=1 kind=computation}
+Một drone có vị trí $\mathbf{r}(t) = (1{,}5\,t^2)\,\hat{\mathbf{x}} + (4{,}0\,t)\,\hat{\mathbf{y}} - (0{,}20\,t^3)\,\hat{\mathbf{z}}$ tính bằng mét, với $t$ tính bằng giây.
+
+1. Tìm $\mathbf{v}(t)$ và $\mathbf{a}(t)$.
+2. Tìm tốc độ và độ lớn của gia tốc tại $t = 2{,}0$ s.
+3. Tại $t = 2{,}0$ s, drone đang nhanh dần hay chậm dần? Dùng dấu của $\mathbf{a} \cdot \mathbf{v}$.
+:::
+
+::: exercise exr:clear-the-wall {level=2 kind=computation}
+Một quả bóng được sút từ mặt đất với 18 m/s về phía một bức tường cao 4,0 m và cách 20 m, như trên @fig:exr-wall. Với những góc ném nào thì quả bóng bay qua tường? Coi quả bóng là một chất điểm.
+:::
+
+::: figure fig:exr-wall {fig=m1-02-exr-wall width=0.6}
+Quả bóng của @exr:clear-the-wall và bức tường, cách 20 m và cao 4,0 m. Đường đi được vẽ với một góc vượt qua được tường.
+:::
+
+::: exercise exr:stone-from-cliff {level=2 kind=computation}
+Một hòn đá được ném từ đỉnh một vách đá cao 25 m với 12 m/s theo góc 30° phía trên phương ngang, như trên @fig:exr-cliff. Mặt đất bên dưới phẳng.
+
+1. Hòn đá ở trong không khí bao lâu, và nó chạm đất cách chân vách đá bao xa?
+2. Tìm tốc độ và hướng vận tốc của nó khi chạm đất.
+3. Kiểm tra tốc độ bằng các sự kiện: $v_x$ không đổi và $v_y^2 = v_{0y}^2 + 2g \times 25$ m.
+:::
+
+::: figure fig:exr-cliff {fig=m1-02-exr-cliff width=0.55}
+Hòn đá của @exr:stone-from-cliff rời đỉnh vách đá cao 25 m với 12 m/s theo góc 30° phía trên phương ngang.
+:::
+
+::: exercise exr:curvature-top {level=2 kind=derivation}
+Một vật được ném với tốc độ $v_0$ theo góc $\theta$.
+
+1. Dùng @eq:acceleration-parts để chứng tỏ rằng bán kính cong ở đỉnh đường đi là $\rho = v_0^2\cos^2\theta/g$, như trên @fig:exr-curvature-top.
+2. Chứng tỏ rằng bán kính cong tại điểm ném là $v_0^2/(g\cos\theta)$.
+3. Tính cả hai với 20 m/s và 60°. Đường đi cong gấp hơn ở đâu?
+:::
+
+::: figure fig:exr-curvature-top {fig=m1-02-exr-curvature-top width=0.55}
+Một đường đi với 20 m/s và 60°, theo tỉ lệ, cùng đường tròn khớp nhất với nó ở đỉnh. Ở đỉnh, $\mathbf{v}$ nằm ngang và $\mathbf{g}$ hướng về tâm của đường tròn.
+:::
+
+::: exercise exr:galileo-folio {level=2 kind=data}
+Dùng các con số của Galilei ở @sec:galileo-folio.
+
+1. Galilei có thể kiểm tra quy luật của ông mà không cần khớp đường. Lấy cặp số đầu làm chuẩn: nếu $d \propto \sqrt{h}$, thì $d = 800\sqrt{h/300}$ punti. Tính giá trị này với bốn độ cao còn lại và so sánh với các khoảng cách đo được. Cho mỗi hiệu số theo phần trăm.
+2. Phép khớp cho $A = 47{,}09(26)$ punti$^{1/2}$. Nếu quả cầu lăn không trượt, $A = 2\sqrt{5H/7}$. Phép khớp suy ra chiều cao $H$ của bàn là bao nhiêu? So sánh nó với 828 punti.
+3. Là một phép thử của parabol, bạn tin cách nào hơn, phép so sánh ở phần 1 hay phép khớp? Nêu một lý do cho mỗi cách.
+:::
+
+::: exercise exr:fire-hose {level=2 kind=context}
+Một lính cứu hỏa phải đưa nước qua một cửa sổ đang mở. Cô cầm vòi phun cao 1,0 m so với mặt đất, cách tường 15 m, và bậu cửa sổ cao 10 m so với mặt đất (@fig:exr-fire-hose). Nước rời vòi phun với 18 m/s. Bỏ qua không khí. Cô phải hướng vòi theo những góc nào để nước đến được bậu cửa? Góc nào tốt hơn, và vì sao? Hãy xét thời gian nước đi và hướng chuyển động của nước tại cửa sổ.
+:::
+
+::: figure fig:exr-fire-hose {fig=m1-02-exr-fire-hose width=0.55}
+Bố trí của @exr:fire-hose, theo tỉ lệ: vòi phun cao 1,0 m và cách tường 15 m, và một cửa sổ có bậu cao 10 m.
+:::
+
+::: exercise exr:envelope {level=3 kind=derivation}
+Đường bao của các đường đi với một tốc độ, @eq:safety-envelope, là $y = v_0^2/(2g) - gx^2/(2v_0^2)$.
+
+1. Chứng tỏ rằng tiêu điểm của parabol này là điểm ném.
+2. Chứng tỏ rằng đường đi theo góc $\theta$ chạm đường bao tại một điểm, và tìm tọa độ $x$ của điểm đó.
+3. Chứng tỏ rằng tại điểm này, vận tốc của vật vuông góc với vận tốc lúc ném.
+:::
+
+::: exercise exr:best-angle-height {level=3 kind=derivation}
+Một vận động viên đẩy tạ thả quả tạ ở độ cao $h$ so với mặt đất phẳng với tốc độ $v_0$.
+
+1. Chứng tỏ rằng tầm xa lớn nhất khi $\tan\theta = v_0/\sqrt{v_0^2 + 2gh}$, và tầm xa lớn nhất là $(v_0/g)\sqrt{v_0^2 + 2gh}$.
+2. Với $v_0 = 13$ m/s và $h = 2{,}0$ m, tìm góc tốt nhất và tầm xa lớn nhất. Ném theo góc 45° thì mất bao nhiêu tầm xa?
+:::

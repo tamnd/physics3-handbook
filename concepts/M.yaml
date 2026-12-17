@@ -87,48 +87,50 @@
 - id: position-vector
   term:
     en: position vector
+    vi: vectơ vị trí
   forms:
     en: [position vectors]
-  home: M1/02-motion-in-space
+  home: M1/02-motion-in-space/01-vectors-for-motion
   prerequisites: [velocity]
 - id: projectile-motion
   term:
     en: projectile motion
     vi: chuyển động ném
-  home: M1/02-motion-in-space
+  home: M1/02-motion-in-space/03-projectiles
   prerequisites: [acceleration]
   first_met: S14
 - id: range-of-a-projectile
   term:
     en: range
-  home: M1/02-motion-in-space
+    vi: tầm xa
+  home: M1/02-motion-in-space/03-projectiles
   prerequisites: [projectile-motion]
 - id: uniform-circular-motion
   term:
     en: uniform circular motion
     vi: chuyển động tròn đều
-  home: M1/02-motion-in-space
+  home: M1/02-motion-in-space/05-circular-motion
   prerequisites: [velocity, acceleration]
   first_met: S17
 - id: angular-velocity
   term:
     en: angular velocity
     vi: vận tốc góc
-  home: M1/02-motion-in-space
+  home: M1/02-motion-in-space/05-circular-motion
   prerequisites: [uniform-circular-motion]
   first_met: S17
 - id: centripetal-acceleration
   term:
     en: centripetal acceleration
     vi: gia tốc hướng tâm
-  home: M1/02-motion-in-space
+  home: M1/02-motion-in-space/05-circular-motion
   prerequisites: [uniform-circular-motion]
   first_met: S17
 - id: radius-of-curvature
   term:
     en: radius of curvature
     vi: bán kính cong
-  home: M1/02-motion-in-space
+  home: M1/02-motion-in-space/02-velocity-and-acceleration-vectors
   prerequisites: [acceleration]
 - id: relative-velocity
   term:
@@ -136,13 +138,13 @@
     vi: vận tốc tương đối
   forms:
     en: [relative velocities]
-  home: M1/02-motion-in-space
+  home: M1/02-motion-in-space/06-relative-motion
   prerequisites: [velocity]
 - id: galilean-transformation
   term:
     en: Galilean transformation
     vi: phép biến đổi Galilei
-  home: M1/02-motion-in-space
+  home: M1/02-motion-in-space/06-relative-motion
   prerequisites: [relative-velocity]
 - id: inertia
   term:
