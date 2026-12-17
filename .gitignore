@@ -1,0 +1,20 @@
+# Output of mhb build
+build/
+figs/build/
+
+# Python environments
+.venv/
+__pycache__/
+*.pyc
+
+# Editor and system files
+.DS_Store
+*.swp
+*~
+
+# Caches of mhb (figures, builds, release files)
+.cache/
+
+# Go test and build output
+*.test
+*.wasm
