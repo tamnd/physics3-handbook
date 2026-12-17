@@ -87,6 +87,8 @@ The checks and the second reader look for these faults. Each fault found in a re
 
 | Measure | Target |
 | --- | --- |
+| Figures | the bar of [writing.md](writing.md), section 10, for the level of the volume |
+| Problems with a figure | at least one in three |
 | Laws with evidence | 100 percent |
 | Home labs tested by a second reader | 100 percent before release |
 | Data labs that run from the extract | 100 percent |
