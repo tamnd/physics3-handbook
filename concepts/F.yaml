@@ -1,0 +1,41 @@
+# The concept registry of shelf F, Foundations and methods (concepts/README.md, docs/content-format.md).
+# Each concept has one home: the section that defines it, with the term in bold.
+# A home with only a chapter folder is a promise; the writers move it to the section when they write the chapter.
+# A Vietnamese term is the term of i18n/vi/glossary.yaml. A concept with no sure Vietnamese term has none yet.
+# These are the first core concepts of the shelf. A volume adds the rest in a pull request before its chapters start.
+
+# F1 Estimation, Scaling and Dimensional Analysis
+- id: order-of-magnitude
+  term:
+    en: order of magnitude
+  forms:
+    en: [orders of magnitude]
+  home: F1/02-orders-of-magnitude-in-nature
+  prerequisites: []
+- id: dimension
+  term:
+    en: dimension
+    vi: thứ nguyên
+  forms:
+    en: [dimensions]
+  home: F1/03-units-and-dimensions
+  prerequisites: []
+- id: dimensional-analysis
+  term:
+    en: dimensional analysis
+    vi: phân tích thứ nguyên
+  home: F1/04-dimensional-analysis
+  prerequisites: [dimension]
+# F2 Measurement and Uncertainty
+- id: standard-uncertainty
+  term:
+    en: standard uncertainty
+  forms:
+    en: [standard uncertainties]
+  home: F2/02-reading-an-instrument
+  prerequisites: []
+- id: standard-error
+  term:
+    en: standard error
+  home: F2/03-repeated-measurements
+  prerequisites: [standard-uncertainty]

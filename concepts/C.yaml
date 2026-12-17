@@ -1,0 +1,44 @@
+# The concept registry of shelf C, Condensed matter and materials (concepts/README.md, docs/content-format.md).
+# Each concept has one home: the section that defines it, with the term in bold.
+# A home with only a chapter folder is a promise; the writers move it to the section when they write the chapter.
+# A Vietnamese term is the term of i18n/vi/glossary.yaml. A concept with no sure Vietnamese term has none yet.
+# These are the first core concepts of the shelf. A volume adds the rest in a pull request before its chapters start.
+
+# C1 Solid State Physics
+- id: crystal-lattice
+  term:
+    en: crystal lattice
+    vi: mạng tinh thể
+  forms:
+    en: [crystal lattices]
+  home: C1/01-crystals
+  prerequisites: []
+- id: reciprocal-lattice
+  term:
+    en: reciprocal lattice
+  forms:
+    en: [reciprocal lattices]
+  home: C1/02-the-reciprocal-lattice-and-diffraction
+  prerequisites: [crystal-lattice]
+- id: phonon
+  term:
+    en: phonon
+  forms:
+    en: [phonons]
+  home: C1/04-lattice-vibrations
+  prerequisites: [crystal-lattice, planck-constant]
+- id: band-gap
+  term:
+    en: band gap
+  forms:
+    en: [band gaps]
+  home: C1/08-nearly-free-electrons-and-band-gaps
+  prerequisites: [crystal-lattice, wave-function]
+- id: semiconductor
+  term:
+    en: semiconductor
+    vi: chất bán dẫn
+  forms:
+    en: [semiconductors]
+  home: C1/10-metals-semiconductors-and-insulators
+  prerequisites: [band-gap]

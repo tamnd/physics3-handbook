@@ -1,0 +1,39 @@
+# The concept registry of shelf A, Astrophysics and cosmology (concepts/README.md, docs/content-format.md).
+# Each concept has one home: the section that defines it, with the term in bold.
+# A home with only a chapter folder is a promise; the writers move it to the section when they write the chapter.
+# A Vietnamese term is the term of i18n/vi/glossary.yaml. A concept with no sure Vietnamese term has none yet.
+# These are the first core concepts of the shelf. A volume adds the rest in a pull request before its chapters start.
+
+# A1 Astronomy
+- id: celestial-sphere
+  term:
+    en: celestial sphere
+    vi: thiên cầu
+  home: A1/01-the-sky-from-your-window
+  prerequisites: []
+- id: parallax
+  term:
+    en: parallax
+    vi: thị sai
+  home: A1/06-distances-to-the-stars
+  prerequisites: []
+- id: parsec
+  term:
+    en: parsec
+  forms:
+    en: [parsecs]
+  home: A1/06-distances-to-the-stars
+  prerequisites: [parallax]
+- id: luminosity
+  term:
+    en: luminosity
+  forms:
+    en: [luminosities]
+  home: A1/07-the-sun-as-a-star
+  prerequisites: [energy]
+# A2 Stars
+- id: hydrostatic-equilibrium
+  term:
+    en: hydrostatic equilibrium
+  home: A2/04-hydrostatic-equilibrium
+  prerequisites: [force]

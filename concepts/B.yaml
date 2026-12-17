@@ -1,0 +1,36 @@
+# The concept registry of shelf B, Physics of life, Earth and technology (concepts/README.md, docs/content-format.md).
+# Each concept has one home: the section that defines it, with the term in bold.
+# A home with only a chapter folder is a promise; the writers move it to the section when they write the chapter.
+# A Vietnamese term is the term of i18n/vi/glossary.yaml. A concept with no sure Vietnamese term has none yet.
+# These are the first core concepts of the shelf. A volume adds the rest in a pull request before its chapters start.
+
+# B1 Physics of Everyday Things
+- id: magnus-force
+  term:
+    en: Magnus force
+  home: B1/01-kicks-and-throws
+  prerequisites: [force]
+# B2 Energy and Environmental Physics
+- id: albedo
+  term:
+    en: albedo
+  home: B2/02-the-earths-energy-balance
+  prerequisites: [energy]
+- id: greenhouse-effect
+  term:
+    en: greenhouse effect
+    vi: hiệu ứng nhà kính
+  home: B2/03-the-greenhouse-effect
+  prerequisites: [albedo, temperature]
+- id: coefficient-of-performance
+  term:
+    en: coefficient of performance
+  forms:
+    en: [coefficients of performance]
+  home: B2/05-heat-pumps-and-buildings
+  prerequisites: [heat, work]
+- id: betz-limit
+  term:
+    en: Betz limit
+  home: B2/07-wind-and-water
+  prerequisites: [kinetic-energy]

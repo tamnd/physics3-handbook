@@ -28,7 +28,7 @@ This file is the standard for the text of Physics 3.0. Each writer, human or age
 | Filler | basically, essentially, actually, really, very, quite, in order to, due to the fact that, at this point in time, a number of |
 | Vague time | currently, recently, nowadays (use a year) |
 | Audience | alone, without a teacher, no teacher (the reader learns with others) |
-| Physics hype | revolutionary, mysterious (as praise), spooky, mind-blowing, weird (of nature) |
+| Physics hype | revolutionary, mysterious (as praise), spooky (outside a quotation), mind-blowing, weird (of nature) |
 | Physics sense | heat content (use internal energy or enthalpy), proves (of an experiment or data) |
 | Forbidden marks | em dash, en dash, the ellipsis character |
 

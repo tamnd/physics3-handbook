@@ -1,0 +1,47 @@
+# The concept registry of shelf S, School physics (concepts/README.md, docs/content-format.md).
+# Each concept has one home: the section that defines it, with the term in bold.
+# A home with only a chapter folder is a promise; the writers move it to the section when they write the chapter.
+# A Vietnamese term is the term of i18n/vi/glossary.yaml. A concept with no sure Vietnamese term has none yet.
+# These are the first core concepts of the shelf. A volume adds the rest in a pull request before its chapters start.
+
+# S1 Pushes and Pulls
+- id: push
+  term:
+    en: push
+    vi: lực đẩy
+  forms:
+    en: [pushes]
+  home: S1/01-push-or-pull
+  prerequisites: []
+- id: pull
+  term:
+    en: pull
+    vi: lực kéo
+  forms:
+    en: [pulls]
+  home: S1/01-push-or-pull
+  prerequisites: []
+# S2 Light and Sound
+- id: light-source
+  term:
+    en: light source
+    vi: nguồn sáng
+  forms:
+    en: [light sources]
+  home: S2/02-where-light-comes-from
+  prerequisites: []
+- id: shadow
+  term:
+    en: shadow
+  forms:
+    en: [shadows]
+  home: S2/03-shadows
+  prerequisites: [light-source]
+- id: sound-source
+  term:
+    en: sound source
+    vi: nguồn âm
+  forms:
+    en: [sound sources]
+  home: S2/07-shaking-makes-sound
+  prerequisites: []

@@ -1,0 +1,98 @@
+# The concept registry of shelf M, Mechanics and dynamics (concepts/README.md, docs/content-format.md).
+# Each concept has one home: the section that defines it, with the term in bold.
+# A home with only a chapter folder is a promise; the writers move it to the section when they write the chapter.
+# A Vietnamese term is the term of i18n/vi/glossary.yaml. A concept with no sure Vietnamese term has none yet.
+# These are the first core concepts of the shelf. A volume adds the rest in a pull request before its chapters start.
+
+# M1 Mechanics
+- id: velocity
+  term:
+    en: velocity
+    vi: vận tốc
+  forms:
+    en: [velocities]
+  home: M1/01-describing-motion
+  prerequisites: []
+- id: acceleration
+  term:
+    en: acceleration
+    vi: gia tốc
+  forms:
+    en: [accelerations]
+  home: M1/01-describing-motion
+  prerequisites: [velocity]
+- id: force
+  term:
+    en: force
+    vi: lực
+  forms:
+    en: [forces]
+  home: M1/03-newtons-laws
+  prerequisites: [acceleration]
+  first_met: S1
+- id: mass
+  term:
+    en: mass
+    vi: khối lượng
+  forms:
+    en: [masses]
+  home: M1/03-newtons-laws
+  prerequisites: [force]
+- id: momentum
+  term:
+    en: momentum
+    vi: động lượng
+  forms:
+    en: [momenta]
+  home: M1/05-momentum
+  prerequisites: [mass, velocity]
+- id: work
+  term:
+    en: work
+    vi: công
+  home: M1/06-work-and-energy
+  prerequisites: [force]
+- id: kinetic-energy
+  term:
+    en: kinetic energy
+    vi: động năng
+  home: M1/06-work-and-energy
+  prerequisites: [work, mass, velocity]
+- id: potential-energy
+  term:
+    en: potential energy
+    vi: thế năng
+  home: M1/06-work-and-energy
+  prerequisites: [work]
+- id: energy
+  term:
+    en: energy
+    vi: năng lượng
+  home: M1/06-work-and-energy
+  prerequisites: [kinetic-energy, potential-energy]
+- id: angular-momentum
+  term:
+    en: angular momentum
+    vi: mômen động lượng
+  home: M1/09-angular-momentum
+  prerequisites: [momentum]
+- id: universal-gravitation
+  term:
+    en: law of universal gravitation
+    vi: định luật vạn vật hấp dẫn
+  home: M1/11-universal-gravitation
+  prerequisites: [force, mass]
+- id: orbit
+  term:
+    en: orbit
+    vi: quỹ đạo
+  forms:
+    en: [orbits]
+  home: M1/12-orbits
+  prerequisites: [universal-gravitation, energy, angular-momentum]
+- id: keplers-laws
+  term:
+    en: "Kepler's laws"
+    vi: các định luật Kepler
+  home: M1/12-orbits
+  prerequisites: [orbit]

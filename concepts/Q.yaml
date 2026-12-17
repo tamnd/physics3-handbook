@@ -1,0 +1,36 @@
+# The concept registry of shelf Q, Quantum physics and quantum information (concepts/README.md, docs/content-format.md).
+# Each concept has one home: the section that defines it, with the term in bold.
+# A home with only a chapter folder is a promise; the writers move it to the section when they write the chapter.
+# A Vietnamese term is the term of i18n/vi/glossary.yaml. A concept with no sure Vietnamese term has none yet.
+# These are the first core concepts of the shelf. A volume adds the rest in a pull request before its chapters start.
+
+# Q1 Modern Physics
+- id: planck-constant
+  term:
+    en: Planck constant
+    vi: hằng số Planck
+  home: Q1/03-heat-radiation-and-plancks-law
+  prerequisites: [energy]
+- id: photoelectric-effect
+  term:
+    en: photoelectric effect
+    vi: hiện tượng quang điện
+  home: Q1/04-the-photoelectric-effect
+  prerequisites: [planck-constant]
+- id: half-life
+  term:
+    en: half-life
+    vi: chu kì bán rã
+  forms:
+    en: [half-lives]
+  home: Q1/07-radioactivity-and-the-decay-law
+  prerequisites: []
+# Q2 Quantum Mechanics
+- id: wave-function
+  term:
+    en: wave function
+    vi: hàm sóng
+  forms:
+    en: [wave functions]
+  home: Q2/01-the-wave-function-and-its-meaning
+  prerequisites: [planck-constant]

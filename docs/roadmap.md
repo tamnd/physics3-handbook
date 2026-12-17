@@ -9,7 +9,7 @@ The roadmap has two sources in `docs/plan/roadmap/`, and they must agree:
 - The master catalogue: the `DATA` block of `tools/catalogue.py`, one line for each volume (code, title, level, year or grades, pages, prerequisites, Math 3.0 prerequisites).
 - The shelf files (`S-school.md`, `F-foundations.md`, ..., `X-frontiers.md`). Each volume in a shelf file is a level-3 heading with the code and the title, then one YAML block, then the plan of the volume in prose. The block adds the slug, the PhySH disciplines, the status and the state.
 
-`tools/roadmap_export.py` reads the shelf files, checks them against the catalogue, and writes `roadmap.yaml`. Do not edit `roadmap.yaml` by hand. Change the catalogue and the shelf file, then export again:
+`tools/roadmap_export.py` reads the shelf files, checks them against the catalogue, and writes `roadmap.yaml`. It also writes the `volumes` and `slugs` of `content/series.yaml`, in the same order, and keeps the title, the author and the licence of that file. Do not edit `roadmap.yaml` or the volumes of `content/series.yaml` by hand. Change the catalogue and the shelf file, then export again:
 
 ```sh
 uv run --with pyyaml python tools/roadmap_export.py export
@@ -29,7 +29,7 @@ Both commands read `docs/plan/roadmap/` by default; give another folder as an ar
 - a prerequisite that does not exist or that has a higher level (or, inside the undergraduate level, a later year);
 - a cycle;
 - a graduate or research volume past `planned` without `state: YYYY-MM`;
-- a `roadmap.yaml` that differs from the export.
+- a `roadmap.yaml` or a `content/series.yaml` that differs from the export.
 
 The other checks of the plan run from `docs/plan/roadmap/`:
 

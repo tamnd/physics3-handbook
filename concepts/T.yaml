@@ -1,0 +1,48 @@
+# The concept registry of shelf T, Thermal and statistical physics (concepts/README.md, docs/content-format.md).
+# Each concept has one home: the section that defines it, with the term in bold.
+# A home with only a chapter folder is a promise; the writers move it to the section when they write the chapter.
+# A Vietnamese term is the term of i18n/vi/glossary.yaml. A concept with no sure Vietnamese term has none yet.
+# These are the first core concepts of the shelf. A volume adds the rest in a pull request before its chapters start.
+
+# T1 Thermal Physics
+- id: temperature
+  term:
+    en: temperature
+    vi: nhiệt độ
+  forms:
+    en: [temperatures]
+  home: T1/01-temperature
+  prerequisites: []
+- id: ideal-gas
+  term:
+    en: ideal gas
+    vi: khí lí tưởng
+  forms:
+    en: [ideal gases]
+  home: T1/02-the-ideal-gas
+  prerequisites: [temperature]
+- id: internal-energy
+  term:
+    en: internal energy
+    vi: nội năng
+  home: T1/03-heat-and-work
+  prerequisites: [energy, temperature]
+- id: heat
+  term:
+    en: heat
+    vi: nhiệt lượng
+  home: T1/03-heat-and-work
+  prerequisites: [internal-energy, work]
+- id: heat-capacity
+  term:
+    en: heat capacity
+    vi: nhiệt dung
+  forms:
+    en: [heat capacities]
+  home: T1/04-heat-capacity-and-latent-heat
+  prerequisites: [heat, temperature]
+- id: entropy
+  term:
+    en: entropy
+  home: T1/08-entropy
+  prerequisites: [heat, temperature]
