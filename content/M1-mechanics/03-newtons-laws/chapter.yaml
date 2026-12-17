@@ -1,0 +1,7 @@
+title: Newton's laws
+budget: 34
+concepts: [inertia, inertial-frame, newtons-first-law, force, mass, net-force, newtons-second-law, newton-unit, newtons-third-law, interaction-pair, free-body-diagram]
+figures: [m1-03-opening-cart-tracks, m1-03-predict-cart, m1-03-ramps-thought-experiment, m1-03-air-track-coast, m1-03-inertial-and-not, m1-03-spring-scale-calibration, m1-03-force-sum, m1-03-mass-by-acceleration, m1-03-kibble-balance, m1-03-car-braking-fbd, m1-03-lift-scale-fbd, m1-03-relativity-error, m1-03-summary-three-laws, m1-03-newton-principia-laws, m1-03-exr-two-forces, m1-03-exr-block-angle, m1-03-exr-lift-rope]
+sims: []
+data: []
+sources: [galilei1914, newton1999, bipm2019, robinson2016, kleppner2014, feynman1963, morin2008, french1971]

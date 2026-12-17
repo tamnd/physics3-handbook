@@ -1,0 +1,83 @@
+---
+title: Lực và khối lượng
+source: content/M1-mechanics/03-newtons-laws/02-force-and-mass.md
+source_hash: "1f3ea667"
+translator: agent:m1ch03
+reviewed_by: ""
+---
+
+Định luật 1 cho biết một vật làm gì khi hợp lực tác dụng lên nó bằng không. Muốn nói một lực làm gì, trước hết ta phải đo được lực và khối lượng. Mục này đưa ra một cách đo cho mỗi đại lượng. Đó là cách đo theo thao tác: một danh sách các việc cần làm trong phòng thí nghiệm, và mỗi bước đều kiểm tra được.
+
+## Đo lực bằng lò xo
+
+Ở trường phổ thông, bạn đã gặp lực như một lực đẩy hay một lực kéo (S14, Chương 8). Một lực đẩy hay lực kéo luôn đến từ một vật thứ hai: bàn tay, sợi dây, mặt sàn, Trái Đất. Nó có độ lớn và có hướng. Ta đo nó bằng một lò xo, vì lò xo kéo càng mạnh thì giãn càng nhiều.
+
+Lấy một lò xo và đánh dấu chiều dài của nó khi không bị kéo. Khi độ giãn của lò xo có một giá trị định trước, chẳng hạn 5,0 cm, ta gọi lực kéo của nó là một đơn vị lực. Bây giờ treo một vòng nhỏ vào hai lò xo như thế đặt cạnh nhau, mỗi lò xo cùng giãn 5,0 cm. Lực kéo lên vòng là hai đơn vị. Với ba lò xo, lực kéo là ba đơn vị. Lực kế là một lò xo có độ giãn được khắc vạch theo các lực kéo như vậy, như trên @fig:spring-scale-calibration.
+
+::: figure fig:spring-scale-calibration {fig=m1-03-spring-scale-calibration width=0.9 alt="Left: a scale spring pulls a ring down against one, two and three reference springs. Right: points of stretch against force from 0 to 5 units lie on a straight line through the origin, with small error bars."}
+Hiệu chuẩn một lực kế. (a) Lò xo của lực kế giữ một vòng nhỏ, ngược với $n$ lò xo mẫu, mỗi lò xo mẫu giãn đúng độ dài đơn vị của nó. (b) Độ giãn của lò xo lực kế theo $n$. Các điểm được tính cho một lò xo giãn 2,0 cm cho mỗi đơn vị, với sai số 2 mm ở mỗi lần đọc. Đường thẳng qua gốc nằm trong các thanh sai số, nên lò xo này tuyến tính trong khoảng đo này.
+:::
+
+Phép hiệu chuẩn không dựa vào một định luật nào của lò xo. Nó chỉ dùng một sự kiện: các lò xo giống nhau, giãn như nhau, thì kéo như nhau. Một lò xo tuân theo định luật Hooke, với độ giãn tỉ lệ với lực kéo, thì dễ đọc, và Chương 4 sẽ nghiên cứu nó. Một lò xo không tuân theo định luật Hooke vẫn dùng được: bạn đọc độ giãn của nó trên đường cong hiệu chuẩn.
+
+::: definition def:force (Lực)
+Một **lực** tác dụng lên một vật là lực đẩy hay lực kéo của một vật thứ hai lên nó. Lực là một vectơ. Độ lớn của nó là số chỉ của một lực kế đã hiệu chuẩn, khi lực kế đặt vào chỗ của lực đó gây ra cùng một tác dụng lên vật. Hướng của nó là hướng kéo của lực kế đó.
+:::
+
+## Các lực cộng với nhau như vectơ
+
+Hai lực tác dụng lên một vật có cùng tác dụng như một lực duy nhất, là tổng vectơ của chúng. Đây là một sự kiện thực nghiệm, không phải một định nghĩa. Dùng hai lực kế kéo một vòng nhỏ theo hai hướng hợp với nhau một góc, rồi tìm một lực kế duy nhất giữ vòng đứng yên khi chống lại cả hai. Số chỉ và hướng của lực kế này là độ lớn và hướng của tổng vectơ hai lực kéo, trong phạm vi sai số của các lực kế. Tên cổ của quy tắc này là quy tắc hình bình hành lực, và Newton nêu nó như một hệ quả của các định luật của ông [@newton1999, Corollary 1].
+
+::: definition def:net-force (Hợp lực)
+**Hợp lực** tác dụng lên một vật là tổng vectơ của tất cả các lực mà các vật khác tác dụng lên nó:
+$$ \mathbf{F}_\text{net} = \mathbf{F}_1 + \mathbf{F}_2 + \cdots + \mathbf{F}_n = \sum_{i=1}^{n} \mathbf{F}_i. $$ {#eq:net-force}
+:::
+
+Bạn cộng các lực như cộng các độ dịch chuyển (Chương 2 của tập này): cộng các thành phần $x$, cộng các thành phần $y$, rồi dựng tổng từ hai kết quả đó. @fig:force-sum cho thấy ba lực tác dụng lên một vòng nhỏ và tổng của chúng. Một vật có hợp lực tác dụng lên nó bằng không thì ở trạng thái cân bằng, dù từng lực riêng có thể lớn. Chương 10 nghiên cứu các vật cân bằng.
+
+::: figure fig:force-sum {fig=m1-03-force-sum width=0.9 alt="Left: three arrows from one point, of 4.0 newtons along x, 3.0 newtons along y, and 2.0 newtons down and to the left. Right: the same arrows placed head to tail, with the sum drawn from the first tail to the last head, 3.0 newtons at 31.5 degrees above the x axis."}
+Tổng của ba lực tác dụng lên một vòng nhỏ. (a) Các lực $\mathbf{F}_1$ (4,0 N theo $x$), $\mathbf{F}_2$ (3,0 N theo $y$) và $\mathbf{F}_3$ (2,0 N ở góc 225°). (b) Đặt nối đuôi nhau, tổng là $\mathbf{F}_\text{net}$ = (2,59 N; 1,59 N), có độ lớn 3,03 N, ở góc 31,5° phía trên trục $x$.
+:::
+
+::: example ex:three-forces (Tổng của ba lực)
+Vòng nhỏ trên @fig:force-sum chịu ba lực ghi trong chú thích hình. Các thành phần của hợp lực là tổng các thành phần của các lực:
+$$ F_{\text{net},x} = F_{1x} + F_{2x} + F_{3x}, \qquad F_{\text{net},y} = F_{1y} + F_{2y} + F_{3y}. $$
+Vậy $F_{\text{net},x} = 4{,}0 + 0 + 2{,}0\cos 225^\circ = 4{,}0 - 1{,}41 = 2{,}59$ N, và $F_{\text{net},y} = 0 + 3{,}0 + 2{,}0\sin 225^\circ = 3{,}0 - 1{,}41 = 1{,}59$ N. Độ lớn là $\sqrt{2{,}59^2 + 1{,}59^2}$ N = 3,03 N, và hướng ở góc $\arctan(1{,}59/2{,}59) = 31{,}5^\circ$ phía trên trục $x$. Một lực thứ tư 3,03 N ở góc $211{,}5^\circ$ giữ vòng ở trạng thái cân bằng.
+:::
+
+## Đo khối lượng bằng gia tốc
+
+Sút một quả bóng đá và một quả bóng bowling với cùng một cú sút: quả bóng đá bay đi, còn quả bóng bowling gần như không nhúc nhích. Quả bóng bowling có quán tính lớn hơn. Khối lượng là số đo của quán tính này, và ta đo nó bằng một lực và hai gia tốc.
+
+Dùng một lò xo có độ giãn định trước để kéo một xe mẫu, sao cho lực mỗi lần đều như nhau. Đo gia tốc $a_0$ của xe. Bây giờ dùng cùng lò xo đó, với cùng độ giãn, kéo một xe thứ hai, và đo gia tốc $a$ của nó. @fig:mass-by-acceleration cho thấy hai lần chạy. Thí nghiệm cho thấy tỉ số $a_0/a$ không phụ thuộc vào độ lớn của lực: kéo bằng hai lò xo thì cả hai gia tốc đều tăng gấp đôi. Vậy tỉ số này là một tính chất của hai xe.
+
+::: figure fig:mass-by-acceleration {fig=m1-03-mass-by-acceleration width=1 alt="Two rows. In each row a hand pulls a cart with a spring of the same stretch. The top cart is the standard of 1.00 kilogram and has an acceleration arrow of 0.60 metres per second squared. The bottom cart is larger and has a shorter arrow of 0.40 metres per second squared."}
+Đo khối lượng bằng gia tốc. Cùng một lò xo, với cùng độ giãn, kéo một xe mẫu 1,00 kg và một xe chưa biết khối lượng. Xe mẫu tăng tốc với 0,60 m/s², xe kia với 0,40 m/s², nên khối lượng chưa biết là $1{,}00 \times 0{,}60/0{,}40 = 1{,}50$ kg.
+:::
+
+::: definition def:mass (Khối lượng)
+**Khối lượng** $m$ của một vật là số đo quán tính của vật. Khi cùng một lực gây cho một vật mẫu khối lượng $m_0$ gia tốc $a_0$, và gây cho vật đang xét gia tốc $a$, thì khối lượng của vật là
+$$ m = m_0\,\frac{a_0}{a}. $$ {#eq:mass-ratio}
+:::
+
+Hai sự kiện thực nghiệm nữa làm cho khối lượng thành một đại lượng hữu ích. Thứ nhất, khối lượng có tính cộng được: hai xe buộc vào nhau có khối lượng $m_1 + m_2$. Thứ hai, khối lượng của một vật không đổi khi vật chuyển động với các tốc độ trong tập này. Ở tốc độ gần tốc độ ánh sáng, quy tắc đơn giản @eq:mass-ratio không còn đúng, và nhóm tập R xét trường hợp đó.
+
+Khối lượng trong @eq:mass-ratio là khối lượng quán tính. Một cái cân so sánh một tính chất khác: lực hút của Trái Đất lên hai vật, tức là khối lượng hấp dẫn. Mọi thí nghiệm đều thấy hai khối lượng này bằng nhau, đến khoảng một phần $10^{15}$ trong các phép thử tốt nhất. Chương 11 so sánh hai khối lượng này, và Chương 13 nêu các phép thử và ý nghĩa của chúng đối với các hệ quy chiếu.
+
+## Kilôgam
+
+Vật mẫu trong @eq:mass-ratio cần có khối lượng bằng một đơn vị. Từ năm 1889 đến năm 2019, kilôgam là khối lượng của một khối trụ kim loại bằng bạch kim và iriđi, cất giữ gần Paris. Các bản sao của nó lệch dần so với nó khoảng 50 microgam trong một thế kỷ, và không ai nói được khối nào đã thay đổi. Từ ngày 20 tháng 5 năm 2019, kilôgam được định nghĩa bằng một giá trị cố định của hằng số Planck $h$ [@bipm2019]. Trong định nghĩa đó, mét và giây cũng được cố định, nên có thể đo khối lượng ở bất kỳ phòng thí nghiệm nào đo được độ dài, thời gian và các đại lượng điện với đủ độ cẩn thận.
+
+Cân Kibble biến $h$ thành một khối lượng, như @fig:kibble-balance cho thấy. Ở chế độ thứ nhất, một cuộn dây đặt trong từ trường của một nam châm có dòng điện $I$ chạy qua. Lực từ tác dụng lên cuộn dây giữ cân bằng trọng lượng $mg$ của quả cân ở phía bên kia. Ở chế độ thứ hai, cuộn dây chuyển động qua cùng từ trường đó với tốc độ $v$, và giữa hai đầu cuộn dây xuất hiện một hiệu điện thế $U$. Từ trường và chiều dài dây triệt tiêu khi ghép hai chế độ, và
+$$ mgv = UI. $$ {#eq:kibble}
+Hiệu điện thế và cường độ dòng điện được đo dựa vào hai hiệu ứng lượng tử, hiệu ứng Josephson và hiệu ứng Hall lượng tử, mà các hằng số của chúng chứa $h$. Các cân tốt nhất đạt khoảng 1 phần $10^8$ [@robinson2016]. Chương 7 của tập E1 giải thích lực từ tác dụng lên cuộn dây.
+
+::: figure fig:kibble-balance {fig=m1-03-kibble-balance width=0.8 alt="A beam balance. On one side hangs a test mass. On the other side hangs a coil of wire inside a ring magnet. Arrows show the weight mg down, the magnetic force up, and in a second drawing the coil moving at speed v with a voltage U across it."}
+Cân Kibble, không theo tỉ lệ. (a) Chế độ cân: lực từ tác dụng lên cuộn dây có dòng điện $I$ giữ cân bằng trọng lượng $mg$. (b) Chế độ chuyển động: cuộn dây chuyển động với tốc độ $v$, và hiệu điện thế $U$ xuất hiện. Ghép hai chế độ cho $mgv = UI$.
+:::
+
+::: check chk:force-and-mass
+1. Một lò xo giãn 3,0 cm dưới một đơn vị lực. Nếu lò xo tuyến tính, dưới 2,5 đơn vị lực nó giãn bao nhiêu?
+2. Một lò xo gây cho một xe 2,0 kg gia tốc 0,90 m/s². Cùng lò xo đó, với cùng độ giãn, gây cho một xe thứ hai gia tốc 0,30 m/s². Khối lượng của xe thứ hai là bao nhiêu?
+3. Hai lực 5,0 N tác dụng lên một vật, một lực theo chiều $+x$ và một lực hợp với nó góc 120°. Hợp lực có độ lớn và hướng thế nào?
+:::
