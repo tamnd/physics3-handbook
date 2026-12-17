@@ -10,7 +10,7 @@
 # Environment:
 #   PHB_SRC         a local checkout of physics3-agent; phb is installed from it in place of the tag in EDITION
 #   PHB_BUILD=1     the same as --build
-#   PHB_CHECK=0     the same as --no-phb; CI sets it until physics3-agent has the release that EDITION pins
+#   PHB_CHECK=0     the same as --no-phb; the switch in .github/workflows/ci.yml is "1"
 #   MATH3_ROADMAP   a local roadmap.yaml of math3-handbook; else the file is fetched at math3_commit of EDITION
 #
 # Steps: read the pins in EDITION, install phb at the pinned tag with uv, check the roadmap (roadmap.yaml is

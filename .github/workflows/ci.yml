@@ -16,8 +16,8 @@ concurrency:
 env:
   PANDOC_VERSION: "3.14"
   TECTONIC_VERSION: "0.17.0"
-  # The switch of the phb steps. It stays "0" until tamnd/physics3-agent has the release that EDITION pins.
-  PHB_CHECK: "0"
+  # The switch of the phb steps: "1" since tamnd/physics3-agent released the version that EDITION pins (v0.0.1).
+  PHB_CHECK: "1"
 
 jobs:
   check:
