@@ -1,0 +1,11 @@
+key: mohr2025
+type: article
+authors: [Peter J. Mohr, David B. Newell, Barry N. Taylor, Eite Tiesinga]
+title: "CODATA recommended values of the fundamental physical constants: 2022"
+journal: Reviews of Modern Physics
+volume: 97
+year: 2025
+pages: "025002"
+doi: 10.1103/RevModPhys.97.025002
+open: false
+note: The CODATA 2022 adjustment, the source of the values of constants.yaml. E1 takes the measured values of the vacuum permittivity and permeability from it.

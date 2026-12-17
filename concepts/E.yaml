@@ -19,19 +19,19 @@
     vi: điện trường
   forms:
     en: [electric fields]
-  home: E1/02-the-electric-field
+  home: E1/02-electric-field
   prerequisites: [electric-charge, force]
 - id: electric-potential
   term:
     en: electric potential
     vi: điện thế
-  home: E1/04-potential-and-energy
+  home: E1/04-potential
   prerequisites: [electric-field, potential-energy]
 - id: capacitance
   term:
     en: capacitance
     vi: điện dung
-  home: E1/05-conductors-capacitors-and-dielectrics
+  home: E1/05-capacitors
   prerequisites: [electric-potential]
 - id: electric-current
   term:
@@ -39,7 +39,7 @@
     vi: dòng điện
   forms:
     en: [electric currents]
-  home: E1/06-current-and-resistance
+  home: E1/06-current
   prerequisites: [electric-charge]
 - id: resistance
   term:
@@ -47,5 +47,5 @@
     vi: điện trở
   forms:
     en: [resistances]
-  home: E1/06-current-and-resistance
+  home: E1/06-current
   prerequisites: [electric-current, electric-potential]
