@@ -430,6 +430,91 @@ entries:
     vi: vệ tinh địa tĩnh
     home: M1
     source: university textbooks
+  - en: central force
+    vi: lực xuyên tâm
+    home: M1
+    source: university textbooks
+  - en: law of areas
+    vi: định luật diện tích
+    home: M1
+    source: university textbooks
+    note: "Kepler's second law; the rate of the area is tốc độ diện tích"
+  - en: two-body problem
+    vi: bài toán hai vật
+    home: M1
+    source: university textbooks
+  - en: effective potential
+    vi: thế năng hiệu dụng
+    home: M1
+    source: university textbooks
+    note: the effective potential energy U_eff of a radial motion
+  - en: turning point
+    vi: điểm quay lui
+    home: M1
+    source: university textbooks
+    note: where the radial speed is zero
+  - en: Binet equation
+    vi: phương trình Binet
+    home: M1
+    source: university textbooks
+  - en: conic orbit
+    vi: quỹ đạo conic
+    home: M1
+    source: university textbooks
+    note: an orbit that is an ellipse, a parabola or a hyperbola
+  - en: eccentricity
+    vi: tâm sai
+    home: M1
+    source: university textbooks
+    note: of a conic and of an orbit
+  - en: semi-latus rectum
+    vi: tham số tiêu
+    home: M1
+    source: university textbooks
+    note: the p of a conic r = p/(1 + e cos θ); nửa dây cung tiêu is also in use
+  - en: semi-minor axis
+    vi: bán trục nhỏ
+    home: M1
+    source: university textbooks
+    note: of an ellipse
+  - en: periapsis
+    vi: điểm cận tâm
+    home: M1
+    source: university textbooks
+    note: the point of an orbit nearest to the central body; cận nhật and cận địa for the Sun and the Earth
+  - en: apoapsis
+    vi: điểm viễn tâm
+    home: M1
+    source: university textbooks
+    note: the point of an orbit farthest from the central body
+  - en: circular speed
+    vi: tốc độ vũ trụ cấp I
+    home: M1
+    source: GDPT 2018
+    note: at the surface of the Earth; at another radius, tốc độ quỹ đạo tròn
+  - en: escape speed
+    vi: tốc độ vũ trụ cấp II
+    home: M1
+    source: GDPT 2018
+    note: at the surface of the Earth; in general, tốc độ thoát
+  - en: vis-viva equation
+    vi: phương trình vis-viva
+    home: M1
+    source: university textbooks
+    kept: true
+  - en: Hohmann transfer
+    vi: quỹ đạo chuyển Hohmann
+    home: M1
+    source: university textbooks
+  - en: geostationary orbit
+    vi: quỹ đạo địa tĩnh
+    home: M1
+    source: university textbooks
+  - en: orbital elements
+    vi: các yếu tố quỹ đạo
+    home: M1
+    source: university textbooks
+    note: các tham số quỹ đạo is also in use
   # M1, accelerated frames (chapter 13)
   - en: non-inertial frame
     vi: hệ quy chiếu phi quán tính

@@ -1,0 +1,7 @@
+title: Orbits
+budget: 38
+concepts: [orbit, keplers-laws, central-force, law-of-areas, effective-potential, binet-equation, conic-orbit, eccentricity, semi-major-axis]
+figures: [m1-12-opening-mars-ellipse, m1-12-kepler-three-laws, m1-12-ellipse-geometry, m1-12-t2-a3-planets, m1-12-central-force-plane, m1-12-polar-velocity, m1-12-law-of-areas-any-force, m1-12-kepler-ellipse, m1-12-apsides, m1-12-effective-potential, m1-12-radial-motion, m1-12-circular, m1-12-ueff-family, m1-12-binet-substitution, m1-12-conic-family, m1-12-conic-sections, m1-12-e-from-energy, m1-12-halley, m1-12-launch-family]
+sims: []
+data: []
+sources: [kepler1609, kepler1619, newton1687, park2021, horizons2026, prsa2016, sbdb2026]

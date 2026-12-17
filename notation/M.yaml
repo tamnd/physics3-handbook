@@ -309,13 +309,13 @@ symbols:
   - latex: e
     macro: ""
     meaning: eccentricity of an orbit
-    concept: ""
+    concept: eccentricity
     volume: M1/12-orbits
     local: true
   - latex: a
     macro: ""
     meaning: semi-major axis of an orbit
-    concept: ""
+    concept: semi-major-axis
     volume: M1/12-orbits
     local: true
   - latex: p
@@ -327,7 +327,7 @@ symbols:
   - latex: U_\text{eff}
     macro: ""
     meaning: effective potential of the radial motion
-    concept: ""
+    concept: effective-potential
     volume: M1/12-orbits
     local: false
   - latex: \boldsymbol{\Omega}
