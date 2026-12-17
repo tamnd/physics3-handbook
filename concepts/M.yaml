@@ -308,51 +308,53 @@
   term:
     en: impulse
     vi: xung lượng
-  home: M1/05-momentum
+  home: M1/05-momentum/01-impulse-and-momentum
   prerequisites: [momentum, force]
   first_met: S15
 - id: conservation-of-momentum
   term:
     en: conservation of momentum
     vi: bảo toàn động lượng
-  home: M1/05-momentum
+  home: M1/05-momentum/02-conservation-of-momentum
   prerequisites: [momentum, newtons-third-law]
   first_met: S15
 - id: isolated-system
   term:
     en: isolated system
+    vi: hệ cô lập
   forms:
     en: [isolated systems]
-  home: M1/05-momentum
+  home: M1/05-momentum/02-conservation-of-momentum
   prerequisites: [net-force]
 - id: centre-of-mass
   term:
     en: centre of mass
     vi: khối tâm
-  home: M1/05-momentum
+  home: M1/05-momentum/03-centre-of-mass
   prerequisites: [mass]
   first_met: S15
 - id: recoil
   term:
     en: recoil
-  home: M1/05-momentum
+    vi: sự giật lùi
+  home: M1/05-momentum/02-conservation-of-momentum
   prerequisites: [conservation-of-momentum]
 - id: variable-mass-system
   term:
     en: system with changing mass
   forms:
     en: [systems with changing mass]
-  home: M1/05-momentum
+  home: M1/05-momentum/04-changing-mass
   prerequisites: [momentum]
 - id: rocket-equation
   term:
     en: rocket equation
-  home: M1/05-momentum
+  home: M1/05-momentum/05-rocket-equation
   prerequisites: [variable-mass-system]
 - id: thrust
   term:
     en: thrust
-  home: M1/05-momentum
+  home: M1/05-momentum/05-rocket-equation
   prerequisites: [rocket-equation]
 - id: work-energy-theorem
   term:
@@ -744,7 +746,7 @@
     vi: động lượng
   forms:
     en: [momenta]
-  home: M1/05-momentum
+  home: M1/05-momentum/01-impulse-and-momentum
   prerequisites: [mass, velocity]
 - id: work
   term:
