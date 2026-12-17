@@ -1,0 +1,20 @@
+# The pins of this edition of the handbook (docs/plan/45-architecture.md, docs/lean.md).
+# A change of a pin is its own pull request, with the result of `phb check` against the new pin.
+
+# The formal source: the commit of physics3-lean that lean/book.json comes from.
+# The fields lean_commit, lean_tag and physlib_commit stay `pending` until physics3-lean has its first release.
+lean_repo: tamnd/physics3-lean
+lean_commit: pending             # a full commit hash of main of physics3-lean
+lean_tag: pending                # the tag of physics3-lean at that commit, when there is one
+mathlib_tag: v4.36.0
+physlib_commit: pending          # the commit of leanprover-community/physlib that physics3-lean pins
+lean_toolchain: leanprover/lean4:v4.36.0
+
+# The mathematics: the commit of math3-handbook whose roadmap.yaml has the Math 3.0 codes of the roadmap (decision P5).
+math3_repo: tamnd/math3-handbook
+math3_commit: a6c887e17bfde415366561b8dc0329c23d0a4a42
+
+# The tooling. phb warns when its version differs from agent_version.
+agent_repo: tamnd/physics3-agent
+agent_version: v0.0.1            # a release tag of physics3-agent
+python: "3.14"                   # the Python of the figure environment, from physics3-agent
