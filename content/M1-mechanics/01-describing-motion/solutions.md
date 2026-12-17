@@ -33,7 +33,7 @@ $+5.0\ \mathrm{m/s}$, $0$ and $-5.0\ \mathrm{m/s}$; displacement 900 m; distance
 Each velocity is the slope of a straight part of the graph. The first part is $1200\ \mathrm{m} / 240\ \mathrm{s} = 5.0\ \mathrm{m/s}$. During the wait the slope is zero. The third part is $-300\ \mathrm{m} / 60\ \mathrm{s} = -5.0\ \mathrm{m/s}$; the sign says that she rides back. The ride ends at 7 min at $x = 900\ \mathrm{m}$, so the displacement is 900 m. The distance is $1200\ \mathrm{m} + 300\ \mathrm{m} = 1500\ \mathrm{m}$. The average velocity is $900\ \mathrm{m} / 420\ \mathrm{s} = 2.1\ \mathrm{m/s}$, less than her riding speed because of the wait and the way back.
 :::
 
-::: solution exr:wet-road
+::: solution exr:stopping-distance-wet
 40.8 m on the wet road, against 30.4 m on the dry road.
 
 The speed is $50\ \mathrm{km/h} = 13.9\ \mathrm{m/s}$. During the reaction time the car goes $13.9\ \mathrm{m/s} \times 1.2\ \mathrm{s} = 16.7\ \mathrm{m}$. The braking distance follows from $v^2 = v_0^2 + 2a(x - x_0)$ with $v = 0$: $v_0^2 / (2 \times 4.0\ \mathrm{m/s^2}) = 24.1\ \mathrm{m}$. The total is 40.8 m. On the dry road the braking distance is $v_0^2 / (2 \times 7.0\ \mathrm{m/s^2}) = 13.8\ \mathrm{m}$, and the total is $16.7\ \mathrm{m} + 13.8\ \mathrm{m} = 30.4\ \mathrm{m}$. The reaction distance is the same; the braking distance grows as $1/\lvert a \rvert$.

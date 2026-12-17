@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/M1-mechanics/01-describing-motion/solutions.md
-source_hash: "7f9d299b"
+source_hash: "fb913d75"
 translator: agent:m1ch01
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ $+5{,}0\ \mathrm{m/s}$, $0$ và $-5{,}0\ \mathrm{m/s}$; độ dịch chuyển 90
 Mỗi vận tốc là độ dốc của một đoạn thẳng trên đồ thị. Đoạn đầu cho $1200\ \mathrm{m} / 240\ \mathrm{s} = 5{,}0\ \mathrm{m/s}$. Trong lúc chờ, độ dốc bằng không. Đoạn thứ ba cho $-300\ \mathrm{m} / 60\ \mathrm{s} = -5{,}0\ \mathrm{m/s}$; dấu trừ cho biết bạn ấy đạp xe quay lại. Chuyến đi kết thúc lúc 7 phút tại $x = 900\ \mathrm{m}$, nên độ dịch chuyển là 900 m. Quãng đường là $1200\ \mathrm{m} + 300\ \mathrm{m} = 1500\ \mathrm{m}$. Vận tốc trung bình là $900\ \mathrm{m} / 420\ \mathrm{s} = 2{,}1\ \mathrm{m/s}$, nhỏ hơn tốc độ đạp xe của bạn ấy vì có lúc chờ và đoạn quay lại.
 :::
 
-::: solution exr:wet-road
+::: solution exr:stopping-distance-wet
 40,8 m trên đường ướt, so với 30,4 m trên đường khô.
 
 Tốc độ là $50\ \mathrm{km/h} = 13{,}9\ \mathrm{m/s}$. Trong thời gian phản ứng, ô tô đi được $13{,}9\ \mathrm{m/s} \times 1{,}2\ \mathrm{s} = 16{,}7\ \mathrm{m}$. Quãng đường phanh suy ra từ $v^2 = v_0^2 + 2a(x - x_0)$ với $v = 0$: $v_0^2 / (2 \times 4{,}0\ \mathrm{m/s^2}) = 24{,}1\ \mathrm{m}$. Tổng cộng là 40,8 m. Trên đường khô, quãng đường phanh là $v_0^2 / (2 \times 7{,}0\ \mathrm{m/s^2}) = 13{,}8\ \mathrm{m}$, và tổng cộng là $16{,}7\ \mathrm{m} + 13{,}8\ \mathrm{m} = 30{,}4\ \mathrm{m}$. Quãng đường phản ứng không đổi; quãng đường phanh tăng theo $1/\lvert a \rvert$.

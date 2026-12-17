@@ -10,7 +10,7 @@ title: Problems
 The position of a cyclist against time. She rides 1200 m in 4 min, waits at a light for 2 min, rides back 300 m in 1 min to collect a book, and then stands still.
 :::
 
-::: exercise exr:wet-road (Stopping on a wet road) {level=1 kind=context}
+::: exercise exr:stopping-distance-wet (Stopping on a wet road) {level=1 kind=context}
 A car moves at 50 km/h on a wet road. The driver reacts after 1.2 s and then brakes at $-4.0\ \mathrm{m/s^2}$. Find the stopping distance. Compare it with a dry road, where the same car brakes at $-7.0\ \mathrm{m/s^2}$.
 :::
 

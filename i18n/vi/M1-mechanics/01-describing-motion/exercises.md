@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/M1-mechanics/01-describing-motion/exercises.md
-source_hash: "f8e4b5e1"
+source_hash: "9452bc14"
 translator: agent:m1ch01
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ reviewed_by: ""
 Vị trí của một bạn đạp xe theo thời gian. Bạn ấy đi 1200 m trong 4 phút, dừng chờ đèn đỏ 2 phút, quay lại 300 m trong 1 phút để lấy quyển sách, rồi đứng yên.
 :::
 
-::: exercise exr:wet-road (Dừng xe trên đường ướt) {level=1 kind=context}
+::: exercise exr:stopping-distance-wet (Dừng xe trên đường ướt) {level=1 kind=context}
 Một ô tô chạy với tốc độ 50 km/h trên đường ướt. Người lái phản ứng sau 1,2 s rồi phanh với gia tốc $-4{,}0\ \mathrm{m/s^2}$. Tìm quãng đường dừng xe. So sánh với đường khô, trên đó cùng chiếc xe phanh với gia tốc $-7{,}0\ \mathrm{m/s^2}$.
 :::
 
