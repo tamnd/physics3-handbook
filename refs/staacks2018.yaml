@@ -1,0 +1,13 @@
+key: staacks2018
+type: article
+authors: [S. Staacks, S. Hütz, H. Heinke, C. Stampfer]
+title: "Advanced tools for smartphone-based experiments: phyphox"
+journal: Physics Education
+volume: 53
+number: 4
+year: 2018
+pages: "045009"
+doi: 10.1088/1361-6552/aac05e
+url: https://iopscience.iop.org/article/10.1088/1361-6552/aac05e
+open: false
+note: The paper that describes phyphox, the free app of RWTH Aachen that reads the sensors of a phone (accelerometer, microphone, barometer) and exports the data. The labs of M1 use it; the app is at https://phyphox.org.

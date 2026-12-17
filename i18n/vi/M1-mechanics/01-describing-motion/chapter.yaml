@@ -1,11 +1,11 @@
 title: Mô tả chuyển động
 budget: 34
 concepts: [position, frame-of-reference, displacement, trajectory, velocity, speed, acceleration]
-figures: [m1-01-opening-strobe, m1-01-axis-and-origin, m1-01-bolt-positions, m1-01-displacement-vs-distance, m1-01-two-frames, m1-01-secant-slope, m1-01-bolt-velocity, m1-01-secant-to-tangent, m1-01-reading-xt, m1-01-speed-vs-velocity, m1-01-motion-maps, m1-01-sign-of-a, m1-01-xt-vt-at-stack, m1-01-cart-three-graphs, m1-01-bolt-acceleration]
+figures: [m1-01-opening-strobe, m1-01-axis-and-origin, m1-01-bolt-positions, m1-01-displacement-vs-distance, m1-01-two-frames, m1-01-secant-slope, m1-01-bolt-velocity, m1-01-secant-to-tangent, m1-01-reading-xt, m1-01-speed-vs-velocity, m1-01-motion-maps, m1-01-sign-of-a, m1-01-xt-vt-at-stack, m1-01-cart-three-graphs, m1-01-bolt-acceleration, m1-01-exr-cyclist-graph, m1-01-exr-balcony-throw, m1-01-exr-two-trains, m1-01-exr-lift-record, m1-01-exr-ruler-drop, m1-01-exr-window]
 sims: []
 data: []
-sources: [helene2010]
+sources: [helene2010, drake1978, clagett1968, galilei1638, staacks2018, kleppner2014, morin2008, french1971, feynman1963]
 source: content/M1-mechanics/01-describing-motion/chapter.yaml
-source_hash: "8464a782"
+source_hash: "2f1ba78a"
 translator: agent:m1ch01
 reviewed_by: ""
