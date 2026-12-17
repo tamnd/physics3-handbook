@@ -1,0 +1,249 @@
+# The quantities of Physics 3.0 (docs/content-format.md, section 6, and docs/plan/44-numbers-and-data.md).
+#
+# The units check of `phb check` reads this file. It finds the dimension of each symbol of a labelled display, and of each display of a law, a model, a definition, a derivation, an example and an estimate. Then it checks that both sides of each equation have the same dimension.
+#
+# Each entry has these fields:
+#
+#   symbol: the symbol as the text writes it in math, as v, E_\mathrm{k} or \omega
+#   name:   the name of the quantity
+#   dim:    the dimension in the seven base dimensions of ISO 80000, as M L^2 T^-2; 1 for a pure number
+#           L length, M mass, T time, I electric current, Θ temperature, N amount of substance, J luminous intensity
+#   unit:   the SI unit in the form of \qty{}{}, as m/s or J/(kg K); 1 or rad for a pure number
+#   home:   the volume that defines the quantity, as M1, or a chapter folder of it, as M1/12-orbits
+#
+# How phb finds a symbol:
+#
+# - Bold, an arrow, a bar, a tilde and a prime do not change the dimension: \mathbf{F} and \vec{F} are F. A dot is a time derivative: \dot{x} is a speed.
+# - A subscript that is not in this file takes the entry of its letter: v_0 and v_\mathrm{max} are speeds. Give a subscript its own entry when its dimension differs, as C_\mathrm{D}.
+# - A constant of constants.yaml needs no entry here: \varepsilon_0 and k_\mathrm{B} come from there.
+# - One symbol can have more than one entry with different homes, as E for energy (M1) and for the electric field (E1). A file takes the entry of its own chapter first, then of its volume, then of a prerequisite volume.
+#
+# Add the quantities of a chapter in the pull request of the chapter. Keep the order of the volumes and, in a volume, the order of the chapters.
+
+# M1 Mechanics
+
+- symbol: t
+  name: time
+  dim: T
+  unit: s
+  home: M1
+- symbol: x
+  name: position on an axis
+  dim: L
+  unit: m
+  home: M1
+- symbol: y
+  name: position on a second axis
+  dim: L
+  unit: m
+  home: M1
+- symbol: z
+  name: position on a third axis
+  dim: L
+  unit: m
+  home: M1
+- symbol: r
+  name: position vector; distance from a centre
+  dim: L
+  unit: m
+  home: M1
+- symbol: s
+  name: distance along a path
+  dim: L
+  unit: m
+  home: M1
+- symbol: d
+  name: distance
+  dim: L
+  unit: m
+  home: M1
+- symbol: h
+  name: height
+  dim: L
+  unit: m
+  home: M1
+- symbol: \ell
+  name: length
+  dim: L
+  unit: m
+  home: M1
+- symbol: v
+  name: velocity; speed
+  dim: L T^-1
+  unit: m/s
+  home: M1
+- symbol: u
+  name: velocity before an event
+  dim: L T^-1
+  unit: m/s
+  home: M1
+- symbol: a
+  name: acceleration
+  dim: L T^-2
+  unit: m/s^2
+  home: M1
+- symbol: g
+  name: acceleration of free fall
+  dim: L T^-2
+  unit: m/s^2
+  home: M1
+- symbol: \theta
+  name: angle
+  dim: 1
+  unit: rad
+  home: M1
+- symbol: \phi
+  name: angle
+  dim: 1
+  unit: rad
+  home: M1
+- symbol: \omega
+  name: angular velocity; angular frequency
+  dim: T^-1
+  unit: rad/s
+  home: M1
+- symbol: T
+  name: period
+  dim: T
+  unit: s
+  home: M1
+- symbol: f
+  name: frequency
+  dim: T^-1
+  unit: Hz
+  home: M1
+- symbol: m
+  name: mass
+  dim: M
+  unit: kg
+  home: M1
+- symbol: M
+  name: mass of a large body
+  dim: M
+  unit: kg
+  home: M1
+- symbol: F
+  name: force
+  dim: M L T^-2
+  unit: N
+  home: M1
+- symbol: N
+  name: normal force
+  dim: M L T^-2
+  unit: N
+  home: M1
+- symbol: \mu
+  name: coefficient of friction
+  dim: 1
+  unit: 1
+  home: M1
+- symbol: k
+  name: spring constant
+  dim: M T^-2
+  unit: N/m
+  home: M1
+- symbol: b
+  name: coefficient of linear drag
+  dim: M T^-1
+  unit: kg/s
+  home: M1
+- symbol: C_\mathrm{D}
+  name: drag coefficient
+  dim: 1
+  unit: 1
+  home: M1
+- symbol: A
+  name: area
+  dim: L^2
+  unit: m^2
+  home: M1
+- symbol: V
+  name: volume
+  dim: L^3
+  unit: m^3
+  home: M1
+- symbol: \rho
+  name: density
+  dim: M L^-3
+  unit: kg/m^3
+  home: M1
+- symbol: p
+  name: momentum
+  dim: M L T^-1
+  unit: kg m/s
+  home: M1
+- symbol: J
+  name: impulse
+  dim: M L T^-1
+  unit: N s
+  home: M1
+- symbol: W
+  name: work
+  dim: M L^2 T^-2
+  unit: J
+  home: M1
+- symbol: E
+  name: energy
+  dim: M L^2 T^-2
+  unit: J
+  home: M1
+- symbol: K
+  name: kinetic energy
+  dim: M L^2 T^-2
+  unit: J
+  home: M1
+- symbol: U
+  name: potential energy
+  dim: M L^2 T^-2
+  unit: J
+  home: M1
+- symbol: P
+  name: power
+  dim: M L^2 T^-3
+  unit: W
+  home: M1
+- symbol: e
+  name: coefficient of restitution
+  dim: 1
+  unit: 1
+  home: M1
+- symbol: \alpha
+  name: angular acceleration
+  dim: T^-2
+  unit: rad/s^2
+  home: M1
+- symbol: \tau
+  name: torque
+  dim: M L^2 T^-2
+  unit: N m
+  home: M1
+- symbol: I
+  name: moment of inertia
+  dim: M L^2
+  unit: kg m^2
+  home: M1
+- symbol: R
+  name: radius
+  dim: L
+  unit: m
+  home: M1
+- symbol: L
+  name: angular momentum
+  dim: M L^2 T^-1
+  unit: kg m^2/s
+  home: M1
+- symbol: a
+  name: semi-major axis of an orbit
+  dim: L
+  unit: m
+  home: M1/12-orbits
+- symbol: e
+  name: eccentricity of an orbit
+  dim: 1
+  unit: 1
+  home: M1/12-orbits
+- symbol: \Omega
+  name: angular velocity of a rotating frame
+  dim: T^-1
+  unit: rad/s
+  home: M1
