@@ -1,0 +1,27 @@
+---
+title: Ghi chú
+source: content/M1-mechanics/04-everyday-forces/notes.md
+source_hash: "840e4393"
+translator: agent:m1ch04
+reviewed_by: ""
+---
+
+## Lịch sử
+
+Các quy luật của ma sát khô đã được tìm ra hai lần. Khoảng năm 1500, Leonardo da Vinci thử nghiệm với những khối gỗ được kéo trên mặt bàn bằng một sợi dây vắt qua ròng rọc. Sổ tay của ông ghi rằng lực ma sát không phụ thuộc vào diện tích tiếp xúc, và với các bề mặt nhẵn thì nó bằng khoảng một phần tư trọng lượng. Những cuốn sổ tay này không được công bố, và các hình vẽ về ma sát trong đó chỉ được nghiên cứu kĩ trong vài thập kỉ gần đây [@hutchings2016]. Năm 1699, Guillaume Amontons trình bày đúng hai quy luật đó trước Viện Hàn lâm Khoa học Paris: lực ma sát tỉ lệ với tải trọng, và không phụ thuộc vào diện tích biểu kiến. Charles-Augustin de Coulomb, trong một công trình đoạt giải về các máy cơ đơn giản, đã tách lực ma sát lúc bắt đầu chuyển động khỏi lực ma sát trong lúc chuyển động. Ông cũng đo xem lực ma sát nghỉ tăng như thế nào theo thời gian tiếp xúc [@persson2000]. Mô hình ở @mod:dry-friction thường được gọi là định luật Amontons và Coulomb.
+
+Câu hỏi vì sao diện tích không ảnh hưởng phải đợi đến thế kỉ 20 mới có lời đáp. Frank Philip Bowden và David Tabor đo độ dẫn điện qua chỗ tiếp xúc giữa hai kim loại. Họ thấy rằng diện tích tiếp xúc thực chỉ là một phần nhỏ của diện tích biểu kiến, và nó tăng tỉ lệ với tải trọng [@bowden2001]. Cuốn sách năm 1950 của họ đưa ma sát vào vật lí và khoa học vật liệu, chứ không chỉ nằm trong các bảng tra kĩ thuật.
+
+## Đi tiếp đến đâu
+
+Chương 6 hỏi công thực hiện để thắng lực ma sát trượt đi đâu, và thấy nó nằm trong nội năng của các bề mặt: ma sát là lực đầu tiên trong tập sách này không phải là lực thế. Chương 10 lại dùng lực ma sát nghỉ để tìm góc mà tại đó một cái thang bị trượt, và bài thí nghiệm của chương đo góc đó. Các mục tiếp theo của chương này bổ sung những lực tiếp xúc khác: lò xo, dây và lực cản. Ở bậc sau đại học, ma sát trở thành một môn riêng, ngành ma sát học (tribology), gồm vật lí của các chỗ tiếp xúc ở thang nguyên tử và việc nghiên cứu động đất như hiện tượng dính-trượt trên các đứt gãy [@persson2000].
+
+## Sách khác
+
+[@feynman1963, Chapter 12] trình bày ma sát trong vài trang, và nói thẳng rằng định luật ma sát thô sơ đến mức nào. [@kleppner2014] và [@morin2008] có nhiều bài tập về ma sát trên mặt phẳng nghiêng và trong chuyển động tròn, ở trình độ của chương này và cao hơn. [@bowden2001] là cuốn sách kinh điển về sự tiếp xúc của các bề mặt nhám, còn [@persson2000] là sách nghiên cứu hiện đại.
+
+## Cùng thảo luận
+
+1. Một ô tô có khối lượng gấp đôi thì lực ma sát ở lốp cũng gấp đôi. Nó dừng lại trên quãng đường ngắn hơn, dài hơn hay bằng? Lời giải của @exr:wet-road đã bỏ qua điều gì?
+2. Ma sát thường được mô tả là lực cản trở chuyển động. Hãy tìm ba trường hợp mà ma sát làm một vật bắt đầu chuyển động. Một mô tả ngắn gọn tốt hơn sẽ là gì?
+3. Làm cho một người bạn xem: đặt một đồng xu lên quyển sách và nghiêng quyển sách từ từ. Dùng điện thoại đọc góc nghiêng đúng lúc đồng xu trượt, làm năm lần. Năm góc của bạn chênh nhau bao nhiêu, và điều đó nói gì về hệ số $\mu_s$ trong bảng tra của sách giáo khoa?

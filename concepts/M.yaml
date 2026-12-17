@@ -213,33 +213,35 @@
   term:
     en: weight
     vi: trọng lượng
-  home: M1/04-everyday-forces
+  home: M1/04-everyday-forces/01-weight-and-normal-force
   prerequisites: [force, mass]
   first_met: S8
 - id: normal-force
   term:
     en: normal force
+    vi: phản lực pháp tuyến
   forms:
     en: [normal forces]
-  home: M1/04-everyday-forces
+  home: M1/04-everyday-forces/01-weight-and-normal-force
   prerequisites: [force]
 - id: apparent-weight
   term:
     en: apparent weight
-  home: M1/04-everyday-forces
+    vi: trọng lượng biểu kiến
+  home: M1/04-everyday-forces/01-weight-and-normal-force
   prerequisites: [weight, normal-force]
 - id: static-friction
   term:
     en: static friction
     vi: lực ma sát nghỉ
-  home: M1/04-everyday-forces
+  home: M1/04-everyday-forces/02-friction
   prerequisites: [normal-force]
   first_met: S14
 - id: kinetic-friction
   term:
     en: kinetic friction
     vi: lực ma sát trượt
-  home: M1/04-everyday-forces
+  home: M1/04-everyday-forces/02-friction
   prerequisites: [normal-force]
   first_met: S14
 - id: coefficient-of-friction
@@ -248,18 +250,18 @@
     vi: hệ số ma sát
   forms:
     en: [coefficients of friction]
-  home: M1/04-everyday-forces
+  home: M1/04-everyday-forces/02-friction
   prerequisites: [static-friction, kinetic-friction]
 - id: angle-of-repose
   term:
     en: angle of repose
-  home: M1/04-everyday-forces
+  home: M1/04-everyday-forces/02-friction
   prerequisites: [coefficient-of-friction]
 - id: hookes-law
   term:
     en: "Hooke's law"
     vi: định luật Hooke
-  home: M1/04-everyday-forces
+  home: M1/04-everyday-forces/04-springs
   prerequisites: [force]
   first_met: S14
 - id: spring-constant
@@ -268,19 +270,19 @@
     vi: độ cứng
   forms:
     en: [spring constants]
-  home: M1/04-everyday-forces
+  home: M1/04-everyday-forces/04-springs
   prerequisites: [hookes-law]
 - id: tension
   term:
     en: tension
     vi: lực căng
-  home: M1/04-everyday-forces
+  home: M1/04-everyday-forces/05-tension
   prerequisites: [force]
   first_met: S14
 - id: capstan-equation
   term:
     en: capstan equation
-  home: M1/04-everyday-forces
+  home: M1/04-everyday-forces/05-tension
   prerequisites: [tension, coefficient-of-friction]
 - id: drag-force
   term:
@@ -288,18 +290,18 @@
     vi: lực cản
   forms:
     en: [drag]
-  home: M1/04-everyday-forces
+  home: M1/04-everyday-forces/06-drag
   prerequisites: [force, velocity]
 - id: terminal-speed
   term:
     en: terminal speed
-  home: M1/04-everyday-forces
+  home: M1/04-everyday-forces/06-drag
   prerequisites: [drag-force, weight]
 - id: centripetal-force
   term:
     en: centripetal force
     vi: lực hướng tâm
-  home: M1/04-everyday-forces
+  home: M1/04-everyday-forces/07-forces-in-circles
   prerequisites: [net-force, centripetal-acceleration]
   first_met: S17
 - id: impulse
