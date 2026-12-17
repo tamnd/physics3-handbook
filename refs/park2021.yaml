@@ -1,0 +1,11 @@
+key: park2021
+type: article
+authors: [Ryan S. Park, William M. Folkner, James G. Williams, Dale H. Boggs]
+title: The JPL Planetary and Lunar Ephemerides DE440 and DE441
+journal: The Astronomical Journal
+volume: 161
+year: 2021
+pages: "105"
+doi: 10.3847/1538-3881/abd414
+open: true
+note: The ephemerides behind the positions of JPL Horizons. Chapter 12 of M1 fits the orbits of the planets and of the Moon from positions computed with them.

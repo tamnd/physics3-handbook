@@ -1,0 +1,11 @@
+key: prsa2016
+type: article
+authors: [Andrej Prša, Petr Harmanec, Guillermo Torres, Eric Mamajek, Martin Asplund, Nicole Capitaine, Jørgen Christensen-Dalsgaard, Éric Depagne, Margit Haberreiter, Saskia Hekker, James Hilton, Greg Kopp, Veselin Kostov, Donald W. Kurtz, Jacques Laskar, Brian D. Mason, Eugene F. Milone, Michele Montgomery, Mercedes Richards, Werner Schmutz, Jesper Schou, Susan G. Stewart]
+title: "Nominal Values for Selected Solar and Planetary Quantities: IAU 2015 Resolution B3"
+journal: The Astronomical Journal
+volume: 152
+year: 2016
+pages: "41"
+doi: 10.3847/0004-6256/152/2/41
+open: true
+note: The nominal values of GM for the Sun and the Earth and of the radii of the Sun and the Earth that constants.yaml uses.

@@ -786,11 +786,63 @@
     vi: quỹ đạo
   forms:
     en: [orbits]
-  home: M1/12-orbits
+  home: M1/12-orbits/01-keplers-laws
   prerequisites: [universal-gravitation, energy, angular-momentum]
 - id: keplers-laws
   term:
     en: "Kepler's laws"
     vi: các định luật Kepler
-  home: M1/12-orbits
+  forms:
+    en: ["Kepler's law"]
+  home: M1/12-orbits/01-keplers-laws
   prerequisites: [orbit]
+- id: semi-major-axis
+  term:
+    en: semi-major axis
+    vi: bán trục lớn
+  forms:
+    en: [semi-major axes]
+  home: M1/12-orbits/01-keplers-laws
+  prerequisites: [orbit]
+- id: eccentricity
+  term:
+    en: eccentricity
+    vi: tâm sai
+  forms:
+    en: [eccentricities]
+  home: M1/12-orbits/01-keplers-laws
+  prerequisites: [orbit]
+- id: central-force
+  term:
+    en: central force
+    vi: lực xuyên tâm
+  forms:
+    en: [central forces]
+  home: M1/12-orbits/02-central-forces
+  prerequisites: [force, angular-momentum]
+- id: law-of-areas
+  term:
+    en: law of areas
+    vi: định luật diện tích
+  home: M1/12-orbits/02-central-forces
+  prerequisites: [central-force, angular-momentum]
+- id: effective-potential
+  term:
+    en: effective potential
+    vi: thế năng hiệu dụng
+  home: M1/12-orbits/03-effective-potential
+  prerequisites: [potential-energy, angular-momentum, central-force]
+- id: binet-equation
+  term:
+    en: Binet equation
+    vi: phương trình Binet
+  home: M1/12-orbits/04-orbit-shape
+  prerequisites: [central-force, angular-momentum]
+- id: conic-orbit
+  term:
+    en: conic orbit
+    vi: quỹ đạo conic
+  forms:
+    en: [conic orbits]
+  home: M1/12-orbits/04-orbit-shape
+  prerequisites: [binet-equation, eccentricity]

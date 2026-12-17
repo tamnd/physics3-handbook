@@ -272,6 +272,26 @@
   dim: 1
   unit: 1
   home: M1/12-orbits
+- symbol: b
+  name: semi-minor axis of an orbit
+  dim: L
+  unit: m
+  home: M1/12-orbits
+- symbol: p
+  name: semi-latus rectum of an orbit
+  dim: L
+  unit: m
+  home: M1/12-orbits
+- symbol: u
+  name: inverse distance 1/r in the Binet equation
+  dim: L^-1
+  unit: 1/m
+  home: M1/12-orbits
+- symbol: k
+  name: launch speed as a fraction of the circular speed
+  dim: 1
+  unit: 1
+  home: M1/12-orbits
 - symbol: \Omega
   name: angular velocity of a rotating frame
   dim: T^-1
