@@ -1,7 +1,7 @@
 ---
 title: Vận tốc
 source: content/M1-mechanics/01-describing-motion/02-velocity.md
-source_hash: "2a9a58f2"
+source_hash: "154d7160"
 translator: agent:m1ch01
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ Vận tốc trung bình của Bolt trên mỗi đoạn 10 m của cuộc đua, t
 
 Đồng hồ tốc độ của ô tô cho một con số tại mỗi thời điểm, không phải giá trị trung bình trên 10 m. Để có vận tốc tại một thời điểm, hãy lấy trung bình trên những khoảng thời gian ngày càng ngắn. Một danh sách số liệu dừng bạn lại ở bước thời gian của nó, nên ta dùng một mô hình. Các vị trí của quả bóng rơi trên @fig:opening-strobe tuân theo quy luật
 $$ d(t) = \tfrac12 g t^2, $$ {#eq:fall-distance}
-với $g = 9{,}81\ \mathrm{m/s^2}$. Bạn có thể kiểm tra quy luật trên thước: tại $t = 0{,}45\ \mathrm{s}$ nó cho $\tfrac12 \times 9{,}81 \times 0{,}45^2\ \mathrm{m} = 0{,}993\ \mathrm{m}$, đúng ảnh cuối cùng. Mục 1.4 cho thấy quy luật này từ đâu mà có.
+với $g = 9{,}81\ \mathrm{m/s^2}$. Bạn có thể kiểm tra quy luật trên thước: tại $t = 0{,}45\ \mathrm{s}$ nó cho $\tfrac12 \times 9{,}81 \times 0{,}45^2\ \mathrm{m} = 0{,}993\ \mathrm{m}$, đúng ảnh cuối cùng. @sec:constant-acceleration cho thấy quy luật này từ đâu mà có.
 
 Cố định thời điểm $t = 0{,}30\ \mathrm{s}$, ứng với điểm $P$. Lấy vận tốc trung bình từ $t$ đến $t + \Delta t$ với $\Delta t$ ngày càng nhỏ:
 
@@ -79,7 +79,7 @@ Các cát tuyến từ $P$, tại $t = 0{,}30\ \mathrm{s}$, đến các điểm 
 
 Với một danh sách số liệu, bạn không thể cho $\Delta t$ dần về không. Khoảng thời gian nhỏ nhất là bước thời gian của bản ghi, và một khoảng ngắn làm sai số lớn lên. Trong @ex:bolt-intervals, sai số 0,028 s trên khoảng 0,81 s cho 3,5 phần trăm. Trên một đoạn 1 m, khoảng 0,08 s với Bolt, cùng sai số đó sẽ cho khoảng 35 phần trăm. Có hai ý tưởng giúp ích. Ý tưởng thứ nhất là [sai phân trung tâm]{.idx}, giá trị trung bình trên khoảng từ $t - \Delta t$ đến $t + \Delta t$:
 $$ v(t) \approx \frac{x(t + \Delta t) - x(t - \Delta t)}{2\,\Delta t}. $$ {#eq:central-difference}
-Với quả bóng rơi, nó cho đúng $g t$ với mọi $\Delta t$, không có sai số nào, vì các số hạng chứa $\Delta t^2$ triệt tiêu nhau. Với các chuyển động khác, sai số của nó giảm theo $\Delta t^2$, nhanh hơn nhiều so với sai số của cát tuyến về phía trước. Ý tưởng thứ hai là khớp một mô hình trơn với nhiều điểm, và Mục 1.6 dùng ý tưởng đó.
+Với quả bóng rơi, nó cho đúng $g t$ với mọi $\Delta t$, không có sai số nào, vì các số hạng chứa $\Delta t^2$ triệt tiêu nhau. Với các chuyển động khác, sai số của nó giảm theo $\Delta t^2$, nhanh hơn nhiều so với sai số của cát tuyến về phía trước. Ý tưởng thứ hai là khớp một mô hình trơn với nhiều điểm, và @sec:measuring-g dùng ý tưởng đó.
 
 ## Tốc độ {#sec:speed}
 

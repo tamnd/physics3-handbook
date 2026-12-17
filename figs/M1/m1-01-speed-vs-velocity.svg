@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.37pt" height="124.21pt" viewBox="0 0 373.37 124.21">
 <!-- figure m1-01-speed-vs-velocity from figs/M1/m1-01-speed-vs-velocity.py, function speed; fig:speed-vs-velocity -->
-<metadata id="m3-figure">{"name": "m1-01-speed-vs-velocity", "source": "figs/M1/m1-01-speed-vs-velocity.py", "function": "speed", "labels": ["fig:speed-vs-velocity"], "sha256": "4a21321cf6eb1c7a024ef619c13746818923ae1bcda095180a568e2c5f125d88", "alt": "Two graphs against time from 0 to 8 seconds. Left: the velocity starts at 9 metres per second, goes down through zero at 2 seconds to minus 3 at 4 seconds, and back up through zero at 6 seconds to 9. Right: the speed is the same curve with the part below zero turned up, so it touches zero at 2 and 6 seconds."}</metadata>
+<metadata id="m3-figure">{"name": "m1-01-speed-vs-velocity", "source": "figs/M1/m1-01-speed-vs-velocity.py", "function": "speed", "labels": ["fig:speed-vs-velocity"], "sha256": "69f025ee15af24e6619f9a28530c1df9b73a82cfc11e7a1ccaac04668b4c3c83", "alt": "Two graphs against time from 0 to 8 seconds. Left: the velocity starts at 9 metres per second, goes down through zero at 2 seconds to minus 3 at 4 seconds, and back up through zero at 6 seconds to 9. Right: the speed is the same curve with the part below zero turned up, so it touches zero at 2 and 6 seconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

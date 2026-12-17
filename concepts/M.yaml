@@ -66,6 +66,12 @@
   home: M1/01-describing-motion/03-acceleration
   prerequisites: [velocity]
   first_met: S14
+- id: free-fall
+  term:
+    en: free fall
+    vi: rơi tự do
+  home: M1/01-describing-motion/05-free-fall
+  prerequisites: [acceleration]
 - id: force
   term:
     en: force

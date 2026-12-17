@@ -25,7 +25,7 @@ FALL_SD = [0.011, 0.005, 0.012, 0.002, 0.002]
 FALL_N = 3
 
 # Galileo, folio 107v (Ms. Gal. 72, Florence): the distances, in punti, that a ball rolled down an inclined plane
-# from rest at the ends of eight equal times. Source: Drake 1975 (refs/drake1975.yaml).
+# from rest at the ends of eight equal times. Source: Drake 1978 (refs/drake1978.yaml).
 GALILEO_D = [33, 130, 298, 526, 824, 1192, 1620, 2104]
 
 

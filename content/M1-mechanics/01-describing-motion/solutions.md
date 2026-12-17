@@ -25,6 +25,27 @@ title: Solutions
 4. $g\,\Delta t^2 = 9.81\ \mathrm{m/s^2} \times (0.10\ \mathrm{s})^2 = 0.098\ \mathrm{m}$, about 9.8 cm.
 :::
 
+::: answer chk:motion-from-acceleration
+1. $v = \int_0^t 6t'\,\mathrm{d}t' = 3t^2$ and $x = \int_0^t 3t'^2\,\mathrm{d}t' = t^3$, in m/s and m. At 2 s, $v = 12\ \mathrm{m/s}$ and $x = 8\ \mathrm{m}$.
+2. The train stops after $20\ \mathrm{m/s} / 0.50\ \mathrm{m/s^2} = 40\ \mathrm{s}$. With $v = 0$ in @eq:const-a-speed it goes $(20\ \mathrm{m/s})^2 / (2 \times 0.50\ \mathrm{m/s^2}) = 400\ \mathrm{m}$.
+3. The graph rises in a straight line from 0 to 6 m/s in 3 s, stays at 6 m/s until 7 s, and falls in a straight line to 0 at 9 s. The area under it is $\tfrac12 \times 3\ \mathrm{s} \times 6\ \mathrm{m/s} + 4\ \mathrm{s} \times 6\ \mathrm{m/s} + \tfrac12 \times 2\ \mathrm{s} \times 6\ \mathrm{m/s} = 9\ \mathrm{m} + 24\ \mathrm{m} + 6\ \mathrm{m} = 39\ \mathrm{m}$.
+4. Divide @eq:const-a-position by $t$: $(x - x_0)/t = v_0 + \tfrac12 a t$. With $a t = v - v_0$ from @eq:const-a-velocity, this is $v_0 + \tfrac12 (v - v_0) = \tfrac12 (v_0 + v)$.
+:::
+
+::: answer chk:free-fall
+1. $d = \tfrac12 g t^2 = \tfrac12 \times 9.81\ \mathrm{m/s^2} \times (2.0\ \mathrm{s})^2 = 19.6\ \mathrm{m}$, about 20 m. The true depth is smaller, because part of the 2.0 s is the time of the sound on its way up. With a speed of sound of 343 m/s the fall takes 1.95 s, and the depth is about 18.6 m.
+2. The ball reaches the top after $8.0/9.81\ \mathrm{s} = 0.82\ \mathrm{s}$. The top is $(8.0\ \mathrm{m/s})^2 / (2 \times 9.81\ \mathrm{m/s^2}) = 3.3\ \mathrm{m}$ above the hand.
+3. $g = 2H/t^2 = 1.200\ \mathrm{m} / (0.348\ \mathrm{s})^2 = 9.909\ \mathrm{m/s^2}$. The relative uncertainty is $2 \times 0.005/0.348 = 2.9$ percent, and the height adds almost nothing. So $\delta g = 0.28\ \mathrm{m/s^2}$, and $g = 9.9 \pm 0.3\ \mathrm{m/s^2}$.
+4. A speed has the dimension $\mathrm{L\,T^{-1}}$. The product $g h$ has the dimension $\mathrm{L^2\,T^{-2}}$, so $\sqrt{gh}$ is a speed, and no mass can appear. The third equation of @eq:free-fall-equations with $v_{0y} = 0$ gives $v_y^2 = 2gh$, so $C = \sqrt2$.
+:::
+
+::: answer chk:sensor-data
+1. $20\ \mathrm{ms} \times 400\ \mathrm{s^{-1}} = 8$ samples.
+2. $\sigma_v = \sqrt2 \times 1\ \mathrm{mm} \times 60\ \mathrm{s^{-1}} = 0.085\ \mathrm{m/s}$.
+3. The velocity is wrong by $0.02\ \mathrm{m/s^2} \times 30\ \mathrm{s} = 0.6\ \mathrm{m/s}$. The position is wrong by $\tfrac12 \times 0.02\ \mathrm{m/s^2} \times (30\ \mathrm{s})^2 = 9\ \mathrm{m}$.
+4. $\tfrac12 (0 + 1.0) \times 0.50 + \tfrac12 (1.0 + 2.0) \times 0.50 = 0.25 + 0.75 = 1.0\ \mathrm{m/s}$. The samples lie on a straight line, so the rule is exact here.
+:::
+
 ## Problems
 
 ::: solution exr:cyclist-graph

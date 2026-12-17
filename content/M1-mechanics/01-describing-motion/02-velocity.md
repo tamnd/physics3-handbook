@@ -42,7 +42,7 @@ Bolt's average velocity over each 10 m of the race, from the data of @fig:bolt-p
 
 A speedometer shows one number at each instant, not an average over 10 m. To get a velocity at one instant, take the average over a shorter and shorter interval. A data list stops you at its time step, so use a model. The positions of the falling ball in @fig:opening-strobe follow the rule
 $$ d(t) = \tfrac12 g t^2, $$ {#eq:fall-distance}
-with $g = 9.81\ \mathrm{m/s^2}$. You can test the rule on the ruler: at $t = 0.45\ \mathrm{s}$ it gives $\tfrac12 \times 9.81 \times 0.45^2\ \mathrm{m} = 0.993\ \mathrm{m}$, the last image. Section 1.4 shows where the rule comes from.
+with $g = 9.81\ \mathrm{m/s^2}$. You can test the rule on the ruler: at $t = 0.45\ \mathrm{s}$ it gives $\tfrac12 \times 9.81 \times 0.45^2\ \mathrm{m} = 0.993\ \mathrm{m}$, the last image. @sec:constant-acceleration shows where the rule comes from.
 
 Fix the instant $t = 0.30\ \mathrm{s}$, the point $P$. Take the average velocity from $t$ to $t + \Delta t$ for smaller and smaller $\Delta t$:
 
@@ -75,7 +75,7 @@ Secants from $P$, at $t = 0.30\ \mathrm{s}$, to points 0.15 s, 0.10 s and 0.05 s
 
 With a list of data you cannot let $\Delta t$ go to zero. The smallest interval is the time step of the record, and a short interval makes the errors large. In @ex:bolt-intervals an error of 0.028 s on an interval of 0.81 s gave 3.5 percent. On an interval of 1 m, about 0.08 s for Bolt, the same error would give about 35 percent. Two ideas help. The first is the [central difference]{.idx}, the average over the interval from $t - \Delta t$ to $t + \Delta t$:
 $$ v(t) \approx \frac{x(t + \Delta t) - x(t - \Delta t)}{2\,\Delta t}. $$ {#eq:central-difference}
-For the falling ball it gives $g t$ for each $\Delta t$, with no error at all, because the terms in $\Delta t^2$ cancel. For other motions its error shrinks as $\Delta t^2$, much faster than the error of the forward secant. The second idea is a smooth model fitted to many points, and Section 1.6 uses it.
+For the falling ball it gives $g t$ for each $\Delta t$, with no error at all, because the terms in $\Delta t^2$ cancel. For other motions its error shrinks as $\Delta t^2$, much faster than the error of the forward secant. The second idea is a smooth model fitted to many points, and @sec:measuring-g uses it.
 
 ## Speed {#sec:speed}
 

@@ -1,0 +1,80 @@
+---
+title: Chuyển động từ gia tốc
+source: content/M1-mechanics/01-describing-motion/04-motion-from-acceleration.md
+source_hash: "58ce110e"
+translator: agent:m1ch01
+reviewed_by: ""
+---
+
+@sec:velocity và @sec:acceleration đi từ vị trí đến vận tốc và từ vận tốc đến gia tốc, bằng đạo hàm. Điện thoại làm theo chiều ngược lại. Cảm biến của nó đo gia tốc, còn bạn cần vận tốc và vị trí. Mục này đi ngược lại, bằng tích phân. Đường đi ngược cần thêm hai số: vận tốc và vị trí lúc bắt đầu.
+
+## Vận tốc từ gia tốc {#sec:velocity-from-acceleration}
+
+Trong một khoảng thời gian ngắn $\Delta t$, vận tốc thay đổi một lượng khoảng $a\,\Delta t$. Chia khoảng từ $0$ đến $t$ thành $N$ bước ngắn có độ dài $\Delta t = t/N$, rồi cộng các thay đổi của mọi bước. Tổng $\sum_k a(t_k)\,\Delta t$ là một tổng Riemann, và khi $N$ tăng, nó tiến tới một tích phân (math3:N1, Chương 10):
+$$ v(t) = v(0) + \int_0^t a(t')\,\mathrm{d}t'. $$ {#eq:velocity-from-acceleration}
+Dấu phẩy trên $t'$ đánh dấu biến lấy tích phân, để nó không lẫn với cận trên $t$. Định lí cơ bản của giải tích (math3:N1, Chương 11) nói rằng đạo hàm của vế phải là $a(t)$, nên công thức này làm ngược lại @eq:acceleration. Đơn vị khớp nhau: $\mathrm{m/s^2}$ nhân $\mathrm{s}$ là $\mathrm{m/s}$.
+
+Tích phân là diện tích dưới đồ thị $a$-$t$ từ $0$ đến $t$, trong đó phần diện tích nằm dưới trục $t$ được tính là âm. Diện tích này là độ thay đổi của vận tốc, không phải vận tốc. Bản ghi gia tốc không cho được $v(0)$. Một ô tô đứng yên và một ô tô chạy đều 100 km/h đều có $a = 0$ tại mọi thời điểm, và hai bản ghi giống hệt nhau. Bạn phải biết vận tốc tại một thời điểm từ một nguồn khác.
+
+## Vị trí từ vận tốc {#sec:position-from-velocity}
+
+Bước tương tự đưa bạn từ vận tốc đến vị trí:
+$$ x(t) = x(0) + \int_0^t v(t')\,\mathrm{d}t'. $$ {#eq:position-from-velocity}
+Độ dịch chuyển từ $0$ đến $t$ là diện tích dưới đồ thị $v$-$t$. Khi $v < 0$ hạt đi lùi, và phần diện tích dưới trục được tính là âm. Quãng đường đi được là tích phân của tốc độ, $\int_0^t \lvert v \rvert\,\mathrm{d}t'$, trong đó mọi phần diện tích đều tính là dương. @fig:area-under-vt cho thấy các diện tích của chiếc xe ở @ex:cart.
+
+::: figure fig:area-under-vt {fig=m1-01-area-under-vt width=0.85}
+Vận tốc của chiếc xe ở @ex:cart. Ba diện tích giữa đồ thị và trục $t$ là $+8\ \mathrm{m}$, $-8\ \mathrm{m}$ và $+8\ \mathrm{m}$. Tổng của chúng, 8 m, là độ dịch chuyển trong 8 s. Tổng độ lớn của chúng, 24 m, là quãng đường đi được.
+:::
+
+Bạn có thể kiểm tra các diện tích bằng công thức của chiếc xe. Từ $v(t) = 0{,}75\,t^2 - 6\,t + 9$, tích phân từ 0 đến 2 s là $0{,}25 \times 8 - 3 \times 4 + 9 \times 2 = 8\ \mathrm{m}$. Đây là $x(2\ \mathrm{s}) - x(0)$, đúng như @eq:position-from-velocity.
+
+## Gia tốc không đổi {#sec:constant-acceleration}
+
+Khi gia tốc không đổi, hai tích phân trở nên dễ, và chúng cho ba phương trình mà bạn đã gặp ở trường phổ thông.
+
+::: derivation der:constant-acceleration (Các phương trình của chuyển động có gia tốc không đổi)
+Cho $a$ không đổi, và gọi $v_0$ và $x_0$ là vận tốc và vị trí tại $t = 0$. Từ @eq:velocity-from-acceleration, $v(t) = v_0 + \int_0^t a\,\mathrm{d}t' = v_0 + a t$. Thay kết quả này vào @eq:position-from-velocity: $x(t) = x_0 + \int_0^t (v_0 + a t')\,\mathrm{d}t' = x_0 + v_0 t + \tfrac12 a t^2$. Lấy $t = (v - v_0)/a$ từ kết quả thứ nhất và thay vào kết quả thứ hai; các số hạng chứa $v_0 v$ triệt tiêu, và phần còn lại là phương trình thứ ba:
+$$ v = v_0 + a t, $$ {#eq:const-a-velocity}
+$$ x = x_0 + v_0 t + \tfrac12 a t^2, $$ {#eq:const-a-position}
+$$ v^2 = v_0^2 + 2 a (x - x_0). $$ {#eq:const-a-speed}
+Mỗi số hạng của mỗi phương trình có đơn vị của vế trái: $\mathrm{m/s}$, $\mathrm{m}$ và $\mathrm{m^2/s^2}$.
+:::
+
+Đồ thị cho cùng kết quả mà không cần tích phân. Khi $a$ không đổi, đồ thị $v$-$t$ là một đường thẳng. Diện tích dưới nó từ $0$ đến $t$ gồm một hình chữ nhật có chiều cao $v_0$ và một tam giác có chiều cao $a t$, như trên @fig:constant-a-derivation. Diện tích của chúng là $v_0 t$ và $\tfrac12 a t^2$, và tổng của chúng là độ dịch chuyển trong @eq:const-a-position. Cùng hình đó cho thấy vận tốc trung bình là $\tfrac12 (v_0 + v)$, giá trị tại điểm giữa của khoảng thời gian. Điều này chỉ đúng khi $a$ không đổi.
+
+::: figure fig:constant-a-derivation {fig=m1-01-constant-a-derivation width=0.75}
+Đồ thị $v$-$t$ của chuyển động có gia tốc không đổi là một đường thẳng từ $v_0$ đến $v_0 + a t$. Diện tích dưới nó gồm hình chữ nhật $v_0 t$ và tam giác $\tfrac12 a t^2$, bằng độ dịch chuyển $x - x_0$.
+:::
+
+Các phương trình chỉ đúng khi $a$ không đổi. Gia tốc của Bolt giảm từ khoảng $6\ \mathrm{m/s^2}$ về không trong vài giây (@fig:bolt-acceleration), nên không có một cặp $v_0$ và $a$ nào mô tả được cả cuộc chạy của anh. Hãy dùng các phương trình cho từng phần của chuyển động mà trong đó $a$ không đổi, như trong ví dụ sau.
+
+::: example ex:braking (Quãng đường dừng của ô tô)
+Một ô tô chạy 50 km/h trên đường khô. Người lái thấy một em bé trên đường, phản ứng sau 1,0 s rồi phanh với gia tốc $-7{,}0\ \mathrm{m/s^2}$. Ô tô đi được bao xa trước khi dừng?
+
+Tốc độ là $50\ \mathrm{km/h} = 13{,}9\ \mathrm{m/s}$. Trong thời gian phản ứng, vận tốc không đổi, và ô tô đi được $13{,}9\ \mathrm{m/s} \times 1{,}0\ \mathrm{s} = 13{,}9\ \mathrm{m}$. Trong lúc phanh, gia tốc không đổi. Thay $v = 0$ vào @eq:const-a-speed: $x - x_0 = v_0^2 / (2 \times 7{,}0\ \mathrm{m/s^2}) = 13{,}8\ \mathrm{m}$. Thời gian phanh là $v_0 / (7{,}0\ \mathrm{m/s^2}) = 1{,}98\ \mathrm{s}$. Quãng đường dừng là $13{,}9\ \mathrm{m} + 13{,}8\ \mathrm{m} = 27{,}7\ \mathrm{m}$, và ô tô dừng 3,0 s sau khi người lái thấy em bé.
+
+Ở 60 km/h, tức 16,7 m/s, quãng đường phản ứng là 16,7 m và quãng đường phanh là 19,8 m, tổng cộng 36,5 m. Quãng đường phanh tăng theo bình phương của tốc độ. @fig:braking-vt cho thấy hai quãng đường dưới dạng diện tích.
+:::
+
+::: figure fig:braking-vt {fig=m1-01-braking-vt width=0.8}
+Vận tốc của ô tô ở @ex:braking. Hình chữ nhật là quãng đường trong thời gian phản ứng, 13,9 m, và tam giác là quãng đường phanh, 13,8 m. Đường nét đứt là cùng chiếc xe ở 60 km/h: cả hai diện tích đều tăng.
+:::
+
+## Gia tốc thay đổi {#sec:changing-acceleration}
+
+Các tích phân dùng được cho mọi $a(t)$, không chỉ cho gia tốc không đổi. Một điện thoại nằm trên một cái bàn rung qua lại. Gia tốc của nó là $a(t) = a_0 \cos \omega t$, với $a_0 = 2{,}0\ \mathrm{m/s^2}$ và $\omega = 2\pi\ \mathrm{rad/s}$, mỗi giây một lần rung. Điện thoại bắt đầu từ trạng thái nghỉ tại $x = 0$. Khi đó
+$$ v(t) = \int_0^t a_0 \cos \omega t'\,\mathrm{d}t' = \frac{a_0}{\omega} \sin \omega t, \qquad x(t) = \int_0^t \frac{a_0}{\omega} \sin \omega t'\,\mathrm{d}t' = \frac{a_0}{\omega^2} \left( 1 - \cos \omega t \right). $$
+Vận tốc dao động trong khoảng $\pm a_0/\omega = \pm 0{,}32\ \mathrm{m/s}$. Vị trí dao động giữa $0$ và $2a_0/\omega^2 = 10{,}1\ \mathrm{cm}$, và điện thoại không bao giờ đi xa. @fig:changing-acceleration cho thấy ba đồ thị. Kiểm tra đơn vị: $a_0/\omega$ có đơn vị $(\mathrm{m/s^2})/(\mathrm{1/s}) = \mathrm{m/s}$.
+
+::: figure fig:changing-acceleration {fig=m1-01-changing-acceleration width=0.85}
+Một điện thoại trên bàn rung, bắt đầu từ trạng thái nghỉ. Gia tốc là $a_0 \cos \omega t$, vận tốc là $(a_0/\omega) \sin \omega t$ và vị trí là $(a_0/\omega^2)(1 - \cos \omega t)$. Mỗi đồ thị là diện tích dưới đồ thị nằm dưới nó, đọc từ dưới lên. Đường nét đứt ở đồ thị trên cùng bắt đầu với $v(0) = 0{,}05\ \mathrm{m/s}$ thay vì không, và nó trôi dần ra xa.
+:::
+
+Các giá trị ban đầu ở đây cũng quan trọng. Giả sử bạn lấy nhầm $v(0) = 0{,}05\ \mathrm{m/s}$. Khi đó @eq:position-from-velocity cộng thêm $0{,}05\ \mathrm{m/s} \times t$ vào mỗi vị trí. Sau 10 s, điện thoại có vẻ cách vị trí thật của nó 50 cm, gấp năm lần biên độ dao động thật. Một sai số nhỏ ở đầu một tích phân không giữ nguyên là nhỏ. @sec:sensor-data gặp lại hiệu ứng này trong mọi bản ghi của điện thoại.
+
+::: check chk:motion-from-acceleration
+1. Một hạt bắt đầu từ trạng thái nghỉ tại $x = 0$ với gia tốc $a = 6t$, trong đó $a$ tính bằng $\mathrm{m/s^2}$ và $t$ tính bằng giây. Tìm $v(t)$ và $x(t)$, và giá trị của chúng tại 2 s.
+2. Một đoàn tàu đang chạy 20 m/s thì phanh với gia tốc $-0{,}50\ \mathrm{m/s^2}$. Tàu mất bao lâu để dừng, và đi được bao xa?
+3. Một thang máy bắt đầu từ trạng thái nghỉ, tăng tốc đến 6 m/s trong 3 s với gia tốc không đổi, chuyển động với 6 m/s trong 4 s rồi dừng lại trong 2 s với gia tốc không đổi. Vẽ đồ thị $v$-$t$ của nó và tìm quãng đường nó đi được.
+4. Từ @eq:const-a-position, chứng tỏ rằng vận tốc trung bình từ $0$ đến $t$ là $\tfrac12 (v_0 + v)$ khi $a$ không đổi.
+:::

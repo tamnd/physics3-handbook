@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="311.85pt" height="83.99pt" viewBox="0 0 311.85 83.99">
 <!-- figure m1-01-sign-of-a from figs/M1/m1-01-sign-of-a.py, function signs; fig:sign-of-a -->
-<metadata id="m3-figure">{"name": "m1-01-sign-of-a", "source": "figs/M1/m1-01-sign-of-a.py", "function": "signs", "labels": ["fig:sign-of-a"], "sha256": "3ff25ae4bc99da60cf97d0fa8e93210f878682fb8d93443fb5d8633933bcdb93", "alt": "Four small graphs of velocity against time, each a straight line. First: positive and rising. Second: positive and falling toward zero. Third: negative and falling further below zero. Fourth: negative and rising toward zero."}</metadata>
+<metadata id="m3-figure">{"name": "m1-01-sign-of-a", "source": "figs/M1/m1-01-sign-of-a.py", "function": "signs", "labels": ["fig:sign-of-a"], "sha256": "ff2413d8bb8873d6674809e14f109cc5ddc19f9f2ffbe9889a4f5b08247b3ed3", "alt": "Four small graphs of velocity against time, each a straight line. First: positive and rising. Second: positive and falling toward zero. Third: negative and falling further below zero. Fourth: negative and rising toward zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
