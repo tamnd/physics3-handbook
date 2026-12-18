@@ -674,6 +674,74 @@ entries:
     home: E1
     source: GDPT 2018
     note: of a conductor
+  - en: triboelectric effect
+    vi: hiệu ứng ma sát điện
+    home: E1
+    source: university textbooks
+    note: The school books name the process nhiễm điện do cọ xát.
+  - en: triboelectric series
+    vi: dãy ma sát điện
+    home: E1
+    source: university textbooks
+    note: The ordered list of materials by the sign of the charge they take on contact.
+  - en: charge conservation
+    vi: định luật bảo toàn điện tích
+    home: E1
+    source: GDPT 2018
+  - en: elementary charge
+    vi: điện tích nguyên tố
+    home: E1
+    source: GDPT 2018
+  - en: charge quantization
+    vi: sự lượng tử hoá điện tích
+    home: E1
+    source: university textbooks
+  - en: conductor
+    vi: vật dẫn điện
+    home: E1
+    source: GDPT 2018
+    note: chất dẫn điện for the material, vật dẫn for short
+  - en: insulator
+    vi: vật cách điện
+    home: E1
+    source: GDPT 2018
+    note: chất cách điện for the material
+  - en: charging by induction
+    vi: nhiễm điện do hưởng ứng
+    home: E1
+    source: GDPT 2018
+  - en: electrical ground
+    vi: nối đất
+    home: E1
+    source: GDPT 2018
+    note: the earth or a large conductor joined to it
+  - en: electroscope
+    vi: điện nghiệm
+    home: E1
+    source: GDPT 2018
+  - en: polarization
+    vi: sự phân cực
+    home: E1
+    source: university textbooks
+    note: of matter (sự phân cực điện môi)
+  - en: Coulomb's law
+    vi: định luật Coulomb
+    home: E1
+    source: GDPT 2018
+  - en: Coulomb constant
+    vi: hằng số Coulomb
+    home: E1
+    source: university textbooks
+    note: The school books name k the hệ số tỉ lệ.
+  - en: vacuum permittivity
+    vi: hằng số điện
+    home: E1
+    source: GDPT 2018
+    note: the constant epsilon_0; độ điện thẩm của chân không is also in use
+  - en: superposition principle
+    vi: nguyên lí chồng chất
+    home: E1
+    source: GDPT 2018
   # T1
   - en: temperature
     vi: nhiệt độ

@@ -8,23 +8,23 @@ If you get 12 or more right, start with Chapter 1. If you miss a question, read 
 
 ## Forces and motion
 
-1. A box of mass \qty{2.0}{kg} rests on a rough ramp at \qty{30}{\degree} to the horizontal. Draw the free-body diagram of the box. Find the normal force and the friction force on it. Use $g = \const{g_n}$.
-2. A puck of mass \qty{0.15}{kg} on a string of length \qty{0.80}{m} moves in a horizontal circle on a table without friction, at a speed of \qty{4.0}{m/s}. Find the tension in the string, and give its direction.
+1. A box of mass $2.0\ \mathrm{kg}$ rests on a rough ramp at $30^\circ$ to the horizontal. Draw the free-body diagram of the box. Find the normal force and the friction force on it. Use $g = 9.81\ \mathrm{m/s^2}$.
+2. A puck of mass $0.15\ \mathrm{kg}$ on a string of length $0.80\ \mathrm{m}$ moves in a horizontal circle on a table without friction, at a speed of $4.0\ \mathrm{m/s}$. Find the tension in the string, and give its direction.
 
 ## Work and energy
 
-3. A spring with spring constant \qty{200}{N/m} is pressed in by \qty{0.10}{m} and then pushes a ball of mass \qty{0.050}{kg} along a level surface without friction. Find the speed of the ball when it leaves the spring.
-4. A particle on the $x$ axis has the potential energy $U(x) = a/x$ for $x > 0$, with $a = \qty{2.0}{J.m}$. Find the force on the particle at $x = \qty{0.50}{m}$. Does it point towards larger or smaller $x$?
+3. A spring with spring constant $200\ \mathrm{N/m}$ is pressed in by $0.10\ \mathrm{m}$ and then pushes a ball of mass $0.050\ \mathrm{kg}$ along a level surface without friction. Find the speed of the ball when it leaves the spring.
+4. A particle on the $x$ axis has the potential energy $U(x) = a/x$ for $x > 0$, with $a = 2.0\ \mathrm{J\,m}$. Find the force on the particle at $x = 0.50\ \mathrm{m}$. Does it point towards larger or smaller $x$?
 
 ## Oscillations and rates
 
-5. A mass of \qty{0.20}{kg} on a spring with spring constant \qty{80}{N/m} oscillates on a level surface without friction. Check that $x(t) = A\cos(\omega t)$ solves $m\ddot{x} = -kx$, and find $\omega$ and the period.
+5. A mass of $0.20\ \mathrm{kg}$ on a spring with spring constant $80\ \mathrm{N/m}$ oscillates on a level surface without friction. Check that $x(t) = A\cos(\omega t)$ solves $m\ddot{x} = -kx$, and find $\omega$ and the period.
 6. The speed of a body slowed by a drag force proportional to its speed obeys $\mathrm{d}v/\mathrm{d}t = -v/\tau$, with $v(0) = v_0$. Solve the equation. After what time is the speed $v_0/2$?
 
 ## Torque and gravitation
 
 7. A force $\mathbf{F} = (0, 10, 0)\,\mathrm{N}$ acts at the point $\mathbf{r} = (3, 0, 0)\,\mathrm{m}$. Find the torque $\boldsymbol{\tau} = \mathbf{r} \times \mathbf{F}$ about the origin. Does the torque change if the force acts at $(3, 4, 0)\,\mathrm{m}$ instead?
-8. A satellite of mass \qty{500}{kg} moves at a distance of \qty{7000}{km} from the centre of the Earth. Find the gravitational force on it, with $GM_\mathrm{E} = \const{GM_E}$. By what factor does the force change when the distance doubles?
+8. A satellite of mass $500\ \mathrm{kg}$ moves at a distance of $7000\ \mathrm{km}$ from the centre of the Earth. Find the gravitational force on it, with $GM_\mathrm{E} = 3.986 \times 10^{14}\ \mathrm{m^3/s^2}$. By what factor does the force change when the distance doubles?
 
 ## Vectors and fields
 

@@ -1,0 +1,11 @@
+key: purcell2013
+type: book
+authors: [Edward M. Purcell, David J. Morin]
+title: Electricity and Magnetism
+edition: 3
+publisher: Cambridge University Press
+year: 2013
+isbn: 978-1-107-01402-2
+doi: 10.1017/CBO9781139012973
+open: false
+note: The first-year text of electromagnetism that E1 follows in level and order. It treats the fields with vector calculus from the start, and its Chapter 5 derives the magnetic field from the electric field and special relativity.

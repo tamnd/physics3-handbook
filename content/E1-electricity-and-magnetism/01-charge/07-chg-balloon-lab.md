@@ -1,0 +1,76 @@
+---
+title: "Lab: the charge on a balloon"
+---
+
+How much charge does a rubbed balloon carry? You can measure it at home with two balloons, a thread, a ruler and a kitchen scale. The idea is that of Coulomb's balance, with gravity in place of the twisted wire. @fig:chg-balloon-setup shows the set-up.
+
+::: figure fig:chg-balloon-setup {fig=e1-01-balloon-setup width=1 interactive=balloon-lab alt="Two equal balloons hang from one point on a shelf by threads of length L. After both are rubbed, they push each other apart, and each thread makes an angle theta with the vertical. The distance between the centres of the balloons is d. A ruler is held behind the balloons at the height of their centres, and a phone takes a photo from the front."}
+The set-up. Two equal balloons hang from one point. After rubbing, each thread makes an angle $\theta$ with the vertical, and the centres are a distance $d$ apart. A photo with a ruler in the plane of the balloons gives $d$.
+:::
+
+::: lab lab:chg-balloon (The charge on a balloon) {kind=home kit=kitchen}
+*Kit.* Two equal round balloons, about $25\ \mathrm{cm}$ across when blown up; strong thin thread; tape; a ruler or a tape measure; a kitchen scale that reads to $0.1\ \mathrm{g}$ or better. You also need a phone camera and a wool sweater or dry hair. Work on a dry day: humid air lets the charge leak away in seconds.
+
+*Steps.*
+
+1. Blow up the two balloons to the same size and tie them. Weigh each one on the scale. The scale reads the weight of the rubber less the buoyancy of the air; that is the downward force you need.
+2. Tie a thread to each balloon and tape the two free ends to one point under a shelf, so that the balloons hang side by side and touch. Measure $L$, the distance from the point of support to the centre of each balloon.
+3. Rub each balloon over its whole surface with the wool, the same number of strokes for both. Let them hang. They push each other apart and settle.
+4. Hold the ruler behind the balloons, in their plane, and take a photo from at least $2\ \mathrm{m}$ away, at the height of the centres. Read $d$, the distance between the centres, from the photo.
+5. Repeat steps 3 and 4 five times. Discharge the balloons between trials by touching them all over with a damp hand.
+
+::: safety
+Balloons and their pieces can choke a small child: keep them away from young children and pick up every piece of a burst balloon. Some people are allergic to latex; use balloons of another material if needed. Stand on the floor, not on a chair, to reach the shelf.
+:::
+:::
+
+## The analysis
+
+Each balloon is at rest, so the three forces on it add to zero, @fig:chg-balloon-fbd. The vertical part of the tension holds the weight, $T\cos\theta = mg$. The horizontal part balances the electric push, $T\sin\theta = F$. Divide the second equation by the first:
+
+::: figure fig:chg-balloon-fbd {fig=e1-01-balloon-fbd width=1 alt="Left: the free-body diagram of the right balloon, with the tension T along the thread at angle theta to the vertical, the weight mg straight down, and the electric force F horizontal to the right. Right: the three forces drawn tip to tail form a closed right triangle, with mg vertical, F horizontal and T as the hypotenuse, and the angle theta between T and the vertical."}
+(a) The forces on the right balloon: the tension $T$ of the thread, the weight $mg$ and the Coulomb push $F$ of the other balloon. (b) At rest the three forces add to zero, so they form a closed triangle, and $\tan\theta = F/(mg)$.
+:::
+
+$$
+F = mg \tan\theta.
+$$ {#eq:chg-balloon-force}
+
+The geometry gives the angle: the two threads of length $L$ and the distance $d$ make a triangle with $\sin\theta = d/(2L)$. Treat the two balloons as point charges $q$ at their centres. Then $F = k q^2 / d^2$ by @eq:chg-coulomb-magnitude, and
+
+$$
+q = d \sqrt{\frac{mg\tan\theta}{k}}.
+$$ {#eq:chg-balloon-charge}
+
+::: example ex:chg-balloon-data (Data: one trial)
+In one trial, each balloon has $m = 3.0\ \mathrm{g}$, the threads are $L = 1.00\ \mathrm{m}$, and the centres are $d = 0.40\ \mathrm{m}$ apart. Find $q$.
+
+First $\sin\theta = 0.40/2.00 = 0.20$, so $\theta = 11.5^\circ$ and $\tan\theta = 0.204$. The push is $F = mg\tan\theta = (3.0 \times 10^{-3}\ \mathrm{kg})(9.81\ \mathrm{m/s^2})(0.204) = 6.0 \times 10^{-3}\ \mathrm{N}$. Then
+
+$$
+q = 0.40\ \mathrm{m} \times \sqrt{\frac{6.0 \times 10^{-3}\ \mathrm{N}}{8.99 \times 10^{9}\ \mathrm{N\,m^2/C^2}}} = 3.3 \times 10^{-7}\ \mathrm{C},
+$$
+
+a third of a microcoulomb on each balloon, or about $2 \times 10^{12}$ extra electrons.
+:::
+
+## The uncertainty
+
+How good is this number? First the measured inputs. For a small angle, $\tan\theta \approx d/(2L)$, and @eq:chg-balloon-charge becomes $q \approx \sqrt{mg/(2kL)}\, d^{3/2}$. So a relative error in $d$ counts one and a half times, and the relative errors in $m$ and $L$ count half:
+
+$$
+\frac{\delta q}{q} = \sqrt{\left(\frac{3}{2}\frac{\delta d}{d}\right)^2 + \left(\frac{1}{2}\frac{\delta m}{m}\right)^2 + \left(\frac{1}{2}\frac{\delta L}{L}\right)^2}.
+$$ {#eq:chg-balloon-error}
+
+With $\delta d = 1\ \mathrm{cm}$, $\delta m = 0.1\ \mathrm{g}$ and $\delta L = 1\ \mathrm{cm}$, the three terms are 3.8, 1.7 and 0.5 percent, and $\delta q / q$ is about 4 percent.
+
+The model is a larger source of error. The charge is not at the centre of each balloon: it sits on the rubbed rubber. The two charges push each other to the far sides, so the real distance between the charges is larger than $d$. Each balloon also polarizes the other a little (@sec:chg-conductors), and charge leaks away during the trial. The scatter of your five trials shows how much the rubbing changes from one trial to the next. Together these limit the result to about 20 percent. Report $q$ as the mean of your trials, with the larger of the two uncertainties.
+
+## A check with air
+
+Is $0.33\ \mu\mathrm{C}$ reasonable? Air stops being an insulator when the charge on a surface is too dense: sparks jump. For dry air this happens near $2.7 \times 10^{-5}\ \mathrm{C/m^2}$ (Chapter 4 explains the number). A balloon of radius $12\ \mathrm{cm}$ has a surface of $4\pi r^2 = 0.18\ \mathrm{m^2}$, so it can hold at most about $4.9\ \mu\mathrm{C}$. The measured charge is 7 percent of that limit, and the rubbed part of the balloon holds it, so the charge on the rubbed side is denser than the mean but below the limit. The result passes the check.
+
+::: check chk:chg-balloon-lab
+1. In @ex:chg-balloon-data, the balloons get twice the charge. Does $d$ double? Use $q \approx \sqrt{mg/(2kL)}\, d^{3/2}$.
+2. Why does the scale reading of a blown-up balloon give the right downward force, although the air inside the balloon has weight?
+:::

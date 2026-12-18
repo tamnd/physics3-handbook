@@ -1,0 +1,7 @@
+# The labels of figs/E1/e1-01-right-angle.py in Vietnamese.
+'$\mathbf{F}_2 = 0.60\ \mathrm{N}$': '$\mathbf{F}_2 = 0{,}60\ \mathrm{N}$'
+'$\mathbf{F}_3 = 0.56\ \mathrm{N}$': '$\mathbf{F}_3 = 0{,}56\ \mathrm{N}$'
+'$\mathbf{F} = 0.82\ \mathrm{N}$': '$\mathbf{F} = 0{,}82\ \mathrm{N}$'
+'$0.30\ \mathrm{m}$': '$0{,}30\ \mathrm{m}$'
+'$0.40\ \mathrm{m}$': '$0{,}40\ \mathrm{m}$'
+'Axes with q1 at the origin, q2 negative on the x axis at 0.30 m and q3 positive on the y axis at 0.40 m. On q1, F2 of 0.60 N points along plus x and F3 of 0.56 N points along minus y. Their sum F of 0.82 N points 43 degrees below the x axis, with a dashed rectangle.': 'Hệ trục toạ độ với q1 ở gốc, q2 âm trên trục x tại 0,30 m và q3 dương trên trục y tại 0,40 m. Trên q1, lực F2 bằng 0,60 N hướng theo chiều dương trục x và F3 bằng 0,56 N hướng theo chiều âm trục y. Tổng F của chúng bằng 0,82 N, hướng xuống dưới trục x một góc 43 độ, kèm một hình chữ nhật nét đứt.'

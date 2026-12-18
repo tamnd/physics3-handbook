@@ -1,0 +1,6 @@
+# The labels of figs/E1/e1-01-drop-forces.py in Vietnamese.
+'plates off': 'hai bản không có điện áp'
+'plates on': 'hai bản có điện áp'
+'(a)~falling': '(a)~rơi xuống'
+'(b)~rising': '(b)~đi lên'
+'Two free-body diagrams of an oil drop. In the first, the drop falls at speed v1: the weight mg points down and the drag 6 pi eta a v1 points up, with equal lengths. In the second, the drop rises at speed v2: the electric force qV/d points up; the weight mg and the drag 6 pi eta a v2 both point down, and the up arrow equals the two down arrows together.': 'Hai giản đồ lực của một giọt dầu. Ở giản đồ thứ nhất, giọt dầu rơi với tốc độ v1: trọng lượng mg hướng xuống và lực cản 6 pi eta a v1 hướng lên, hai mũi tên dài bằng nhau. Ở giản đồ thứ hai, giọt dầu đi lên với tốc độ v2: lực điện qV/d hướng lên; trọng lượng mg và lực cản 6 pi eta a v2 đều hướng xuống, và mũi tên hướng lên bằng tổng hai mũi tên hướng xuống.'

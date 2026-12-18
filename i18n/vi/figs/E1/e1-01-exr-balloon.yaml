@@ -1,0 +1,8 @@
+# The labels of figs/E1/e1-01-exr-balloon.py in Vietnamese.
+'$0.30$': '$0{,}30$'
+'$0.35$': '$0{,}35$'
+'$0.40$': '$0{,}40$'
+'$0.45$': '$0{,}45$'
+'$0.50$': '$0{,}50$'
+'$\text{trial}$': '$\text{lần đo}$'
+'A plot of the five measured distances d between the centres of the balloons, one row for each trial, with error bars of 1 cm. The values are 0.36, 0.41, 0.38, 0.44 and 0.39 metres.': 'Đồ thị năm khoảng cách d đo được giữa tâm hai quả bóng, mỗi lần đo một hàng, với thanh sai số 1 cm. Các giá trị là 0,36; 0,41; 0,38; 0,44 và 0,39 mét.'

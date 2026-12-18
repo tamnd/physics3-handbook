@@ -1,0 +1,9 @@
+# The labels of figs/E1/e1-01-drop46.py in Vietnamese.
+'$7.165$': '$7{,}165$'
+'$0.05$': '$0{,}05$'
+'$0.10$': '$0{,}10$'
+'$0.15$': '$0{,}15$'
+'$7.10$': '$7{,}10$'
+'$7.15$': '$7{,}15$'
+'$7.20$': '$7{,}20$'
+'Two plots from drop 46 of Millikan. On the left, the sum 1/tg plus 1/tF in inverse seconds is plotted against the whole number n from 5 to 20. The 19 points lie on a straight line through the origin. On the right, the same sum divided by n is plotted against n, with error bars. Fifteen of the 19 points lie within one error bar of a horizontal line at 0.00717 per second.': 'Hai đồ thị của giọt số 46 của Millikan. Bên trái là tổng 1/tg cộng 1/tF, tính bằng đơn vị trên giây, theo số nguyên n từ 5 đến 20; 19 điểm nằm trên một đường thẳng đi qua gốc toạ độ. Bên phải là tổng đó chia cho n, theo n, có thanh sai số; 15 trong 19 điểm cách đường nằm ngang ở mức 0,00717 trên giây không quá một thanh sai số.'

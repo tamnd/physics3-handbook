@@ -1,0 +1,9 @@
+# The labels of figs/E1/e1-01-exponent-bounds.py in Vietnamese.
+'year': 'năm'
+'upper bound on $|\epsilon|$': 'cận trên của $|\epsilon|$'
+'Cavendish': 'Cavendish'
+'Maxwell': 'Maxwell'
+'Plimpton and Lawton': 'Plimpton và Lawton'
+'Bartlett and others': 'Bartlett và cộng sự'
+'Williams and others': 'Williams và cộng sự'
+'A plot of the upper bound on the absolute value of epsilon, on a log scale from 1 down to 10 to the minus 17, against the year from 1760 to 1980. Points: Cavendish 1773 at 0.02, Maxwell 1879 at 4.6 times 10 to the minus 5, Plimpton and Lawton 1936 at 2 times 10 to the minus 9, Bartlett and others 1970 at 1.3 times 10 to the minus 13, and Williams and others 1971 at 6 times 10 to the minus 16. The bounds fall by fourteen powers of ten in two hundred years.': 'Đồ thị cận trên của giá trị tuyệt đối của epsilon, trên thang logarit từ 1 xuống 10 mũ trừ 17, theo năm từ 1760 đến 1980. Các điểm: Cavendish năm 1773 ở 0,02; Maxwell năm 1879 ở 4,6 nhân 10 mũ trừ 5; Plimpton và Lawton năm 1936 ở 2 nhân 10 mũ trừ 9; Bartlett và cộng sự năm 1970 ở 1,3 nhân 10 mũ trừ 13; Williams và cộng sự năm 1971 ở 6 nhân 10 mũ trừ 16. Trong hai trăm năm, cận trên giảm đi 10 mũ 14 lần.'

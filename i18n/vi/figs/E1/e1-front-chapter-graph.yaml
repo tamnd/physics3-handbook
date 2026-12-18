@@ -1,7 +1,10 @@
 # The labels of figs/E1/e1-front-chapter-graph.py in Vietnamese.
-'Part I Electrostatics': 'Phần I Tĩnh điện học'
-'Part II Currents, magnetism': 'Phần II Dòng điện, từ học'
-'Part III Induction, waves': 'Phần III Cảm ứng, sóng'
+'Part I': 'Phần I'
+'Electrostatics': 'Tĩnh điện học'
+'Part II': 'Phần II'
+'Currents, magnetism': 'Dòng điện, từ học'
+'Part III': 'Phần III'
+'Induction, waves': 'Cảm ứng, sóng'
 '1 Charge': '1 Điện tích'
 '2 The electric field': '2 Điện trường'
 "3 Gauss's law": '3 Định luật Gauss'
@@ -15,3 +18,4 @@
 '11 Inductance and AC': '11 Độ tự cảm, mạch AC'
 "12 Maxwell's equations": '12 Các phương trình Maxwell'
 '13 Electromagnetic waves': '13 Sóng điện từ'
+'Three rounded boxes in a row, one for each part of the book, with the numbers and titles of its chapters. Part I Electrostatics is on the left, Part II Currents and magnetism in the middle, Part III Induction and waves on the right. Arrows go from Part I to Part II, from Part II to Part III, and over the top from Part I to Part III.': 'Ba ô góc tròn xếp thành một hàng, mỗi ô ứng với một phần của cuốn sách, ghi số và tên các chương của phần đó. Phần I Tĩnh điện học ở bên trái, Phần II Dòng điện và từ học ở giữa, Phần III Cảm ứng và sóng ở bên phải. Các mũi tên đi từ Phần I sang Phần II, từ Phần II sang Phần III, và vòng phía trên từ Phần I sang Phần III.'

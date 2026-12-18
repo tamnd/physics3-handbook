@@ -1,0 +1,7 @@
+# The labels of figs/E1/e1-01-shell-test.py in Vietnamese.
+'wire': 'dây nối'
+'no charge': 'không mang điện'
+'(a)~connected': '(a)~nối với nhau'
+'(b)~wire removed': '(b)~bỏ dây nối'
+'(c)~opened': '(c)~mở ra'
+'Three panels. Panel a: a small metal sphere on an insulating support inside a larger hollow sphere made of two hemispheres; a wire connects them, and the outer sphere carries positive charge on its outer surface. Panel b: the wire is removed. Panel c: the hemispheres are opened and taken away, and an electroscope touched to the inner sphere shows no charge.': 'Ba hình. Hình a: một quả cầu kim loại nhỏ trên giá cách điện nằm trong một quả cầu rỗng lớn hơn ghép từ hai bán cầu; một sợi dây nối hai quả cầu, và quả cầu ngoài mang điện tích dương ở mặt ngoài. Hình b: bỏ sợi dây. Hình c: mở hai bán cầu ra và đưa đi; chạm một điện nghiệm vào quả cầu trong thì thấy nó không mang điện.'
