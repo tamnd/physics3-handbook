@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/M1-mechanics/01-describing-motion/notes.md
-source_hash: "f0dc36a5"
+source_hash: "b3d29482"
 translator: agent:m1ch01
 reviewed_by: ""
 ---
@@ -19,6 +19,10 @@ reviewed_by: ""
 ::: note {for=history}
 **Tháp Pisa.** Câu chuyện Galileo thả những quả cầu có trọng lượng khác nhau từ tháp nghiêng Pisa bắt nguồn từ Vincenzo Viviani, học trò cuối cùng của ông. Viviani viết lại nó vào năm 1654, hơn mười năm sau khi Galileo qua đời. Chính các tác phẩm của Galileo không mô tả thí nghiệm như vậy, và các nhà sử học không thống nhất về việc nó có diễn ra hay không [@drake1978]. Kết quả thì không còn nghi ngờ: khi không khí không đáng kể, các vật có khối lượng khác nhau rơi cùng nhau.
 :::
+
+## Đi tiếp đến đâu
+
+Chương 2 biến vị trí, vận tốc và gia tốc thành các vectơ, và khi đó các phương trình của gia tốc không đổi đúng cho mỗi thành phần của một vật bị ném. Chương 3 hỏi điều gì làm một vật có gia tốc và trả lời bằng định luật thứ hai của Newton. Chương này cũng giải thích vì sao mọi vật rơi với cùng một $g$ khi bỏ qua không khí. Chương 4 cho lực của không khí, và tìm tốc độ ổn định của tờ giấy ở @sec:where-air-matters. Chương 6 cho thấy @eq:const-a-speed là định lý động năng cho một lực không đổi. Chương 13 giải thích vì sao gia tốc kế của một điện thoại nằm yên đọc $g$, còn gia tốc kế của một điện thoại rơi tự do đọc số không (@mis:sensor-reads-acceleration).
 
 ## Ứng dụng ngày nay
 

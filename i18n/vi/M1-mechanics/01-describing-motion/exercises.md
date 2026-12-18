@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/M1-mechanics/01-describing-motion/exercises.md
-source_hash: "9452bc14"
+source_hash: "724820fb"
 translator: agent:m1ch01
 reviewed_by: ""
 ---
@@ -80,6 +80,16 @@ Viết một chương trình Go tạo các mẫu của $a(t) = 2\cos(2\pi t)$, t
 
 ::: exercise exr:throw-in-the-hand (Cú ném, khi bóng còn trong tay) {level=2 kind=estimation}
 Khi bạn ném mạnh một quả bóng, tay bạn đưa bóng đi khoảng 1 m và bóng rời tay với tốc độ khoảng 20 m/s. Hãy ước lượng gia tốc trung bình của quả bóng trong tay bạn, theo $\mathrm{m/s^2}$ và theo bội số của $g$. Nêu rõ mô hình mà bạn dùng.
+:::
+
+::: exercise exr:phone-on-the-floor (Một kết quả lệch xa) {level=2 kind=context}
+Một bạn đọc làm @lab:free-fall-g ở Hà Nội, nơi $g = 9{,}787\ \mathrm{m/s^2}$, nhưng đặt điện thoại trên sàn cạnh tấm ván. Bảng cho thời gian trung bình của năm lần thả ở mỗi độ cao. Các thời gian này là số liệu mô phỏng.
+
+| $H$ (m) | 0,400 | 0,700 | 1,000 | 1,250 | 1,500 |
+| --- | --- | --- | --- | --- | --- |
+| $t$ (s) | 0,291 | 0,380 | 0,454 | 0,508 | 0,553 |
+
+(a) Khớp đường thẳng $t = \beta\sqrt{H} + \tau$ của @lab:free-fall-g với số liệu, và tìm $g$ cùng độ bất định chuẩn của nó. (b) Kết quả có khớp với giá trị tại chỗ không? (c) Tìm nguyên nhân của độ chênh lệch. Hiệu chỉnh từng thời gian theo nguyên nhân đó, rồi khớp lại.
 :::
 
 ::: exercise exr:mean-speed-of-a-fall (Hai giá trị trung bình của một lần rơi) {level=3 kind=derivation}

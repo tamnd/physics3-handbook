@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/M1-mechanics/01-describing-motion/solutions.md
-source_hash: "48499b61"
+source_hash: "6255266e"
 translator: agent:m1ch01
 reviewed_by: ""
 ---
@@ -162,6 +162,18 @@ Khoảng $200\ \mathrm{m/s^2}$, tức khoảng $20g$.
 
 ::: solution exr:throw-in-the-hand
 Mô hình: bàn tay cho quả bóng một gia tốc không đổi từ trạng thái nghỉ trên quãng $d = 1\ \mathrm{m}$. Khi đó $v^2 = 2 a d$, nên $a = v^2/2d = (20\ \mathrm{m/s})^2 / 2\ \mathrm{m} = 200\ \mathrm{m/s^2}$, gấp $200/9{,}81 \approx 20$ lần $g$. Gia tốc thật không phải là hằng số, nên giá trị đỉnh của nó lớn hơn giá trị trung bình này. Cú ném kéo dài $2d/v = 0{,}1\ \mathrm{s}$.
+:::
+
+::: answer exr:phone-on-the-floor
+(a) $g = 10{,}11 \pm 0{,}13\ \mathrm{m/s^2}$. (b) Không: nó cao hơn $0{,}32\ \mathrm{m/s^2}$, bằng 2,5 lần độ bất định chuẩn. (c) Tiếng cách đến điện thoại muộn. Sau khi hiệu chỉnh, $g = 9{,}87 \pm 0{,}13\ \mathrm{m/s^2}$, khớp với giá trị tại chỗ.
+:::
+
+::: solution exr:phone-on-the-floor
+(a) Đặt $X = \sqrt{H}$: 0,6325, 0,8367, 1,0000, 1,1180 và 1,2247 tính bằng $\sqrt{\mathrm{m}}$. Phép khớp bình phương tối thiểu cho $\beta = 0{,}4448 \pm 0{,}0028\ \mathrm{s/\sqrt{m}}$ và $\tau = 0{,}009 \pm 0{,}003\ \mathrm{s}$, với độ bất định lấy từ độ phân tán của năm điểm quanh đường thẳng. Khi đó $g = 2/\beta^2 = 10{,}11\ \mathrm{m/s^2}$ và $\delta g = g \times 2\,\delta\beta/\beta = 0{,}13\ \mathrm{m/s^2}$.
+
+(b) Độ chênh lệch so với giá trị tại chỗ là $10{,}11 - 9{,}787 = 0{,}32\ \mathrm{m/s^2}$, bằng 2,5 lần độ bất định chuẩn. Một độ chênh lệch ngẫu nhiên lớn như vậy là hiếm gặp, nên nhiều khả năng có một sai số hệ thống.
+
+(c) Điện thoại nằm trên sàn. Tiếng cách của thước phát ra ở độ cao $H$, và cần thời gian $H/(343\ \mathrm{m/s})$ để đến điện thoại. Tiếng chạm ván phát ra ngay cạnh điện thoại. Vậy đồng hồ bắt đầu muộn, và mỗi thời gian bị ngắn đi $H/(343\ \mathrm{m/s})$: 1,2 ms ở 0,4 m và 4,4 ms ở 1,5 m. Sai số này tăng theo $H$, nên nó làm đổi hệ số góc chứ không chỉ đổi tung độ gốc. Cộng $H/(343\ \mathrm{m/s})$ vào mỗi thời gian: 0,2922, 0,3820, 0,4569, 0,5116 và 0,5574 s. Phép khớp mới cho $\beta = 0{,}4501 \pm 0{,}0029\ \mathrm{s/\sqrt{m}}$, $\tau = 0{,}007\ \mathrm{s}$ và $g = 9{,}87 \pm 0{,}13\ \mathrm{m/s^2}$. Nó chênh với $9{,}787\ \mathrm{m/s^2}$ một lượng $0{,}08\ \mathrm{m/s^2}$, nhỏ hơn một độ bất định chuẩn. Khi điện thoại ở nửa độ cao, như bài thực hành yêu cầu, hai độ trễ triệt tiêu nhau.
 :::
 
 ::: answer exr:mean-speed-of-a-fall
