@@ -42,4 +42,4 @@ A billiard ball rolls toward a second ball of the same mass at rest. It does not
 A moving billiard ball hits a ball of the same mass at rest, a little off centre. The two balls leave along two paths. What is the angle between them?
 :::
 
-Before you read on, write down your answer. Is the angle between the two paths smaller than $90^\circ$, equal to it, or larger? Does it depend on how far off centre the first ball hits? Section 7.4 answers both questions with a short argument about energy and momentum.
+Before you read on, write down your answer. Is the angle between the two paths smaller than $90^\circ$, equal to it, or larger? Does it depend on how far off centre the first ball hits? @sec:collisions-in-2d answers both questions with a short argument about energy and momentum.

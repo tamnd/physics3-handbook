@@ -522,16 +522,19 @@
 - id: impact-parameter
   term:
     en: impact parameter
+    vi: tham số va chạm
   home: M1/07-collisions/04-collisions-in-2d
   prerequisites: [elastic-collision]
 - id: scattering-angle
   term:
     en: scattering angle
+    vi: góc tán xạ
   home: M1/07-collisions/04-collisions-in-2d
   prerequisites: [elastic-collision]
 - id: gravity-assist
   term:
     en: gravity assist
+    vi: trợ lực hấp dẫn
   home: M1/07-collisions/05-real-collisions
   prerequisites: [elastic-collision, galilean-transformation]
 - id: angular-position

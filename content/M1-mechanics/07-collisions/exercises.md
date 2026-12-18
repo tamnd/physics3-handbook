@@ -73,3 +73,49 @@ The record of a phone: the sound of a bouncing ball against time, with the seven
 ::: exercise exr:deuterium-line {level=2 kind=context}
 The energies of the states of a hydrogen atom are proportional to the reduced mass of the electron and the nucleus (volume Q1). The nucleus of ordinary hydrogen is a proton, of mass $\const[6]{m_p}$. The nucleus of heavy hydrogen, deuterium, has the mass $3.34358 \times 10^{-27}\,\mathrm{kg}$. The electron has the mass $\const[6]{m_e}$. (a) Find the reduced mass of each atom as a fraction of the mass of the electron. (b) The red line of ordinary hydrogen has the wavelength 656.28 nm, and the wavelength is inversely proportional to the energy. Where is the red line of deuterium? (c) In 1932 Harold Urey and his colleagues found deuterium by a faint line next to the red line of hydrogen. Why did they need a spectrometer that could separate two lines 0.2 nm apart?
 :::
+
+## Collisions in a plane
+
+::: exercise exr:puck-wall-angle {level=2 kind=computation}
+An ice hockey puck of $\qty{0.17}{kg}$ slides at $\qty{8.0}{m/s}$ into the straight boards of the rink, at $40^\circ$ to the boards, as @fig:exr-puck-wall-angle shows. The boards are smooth, so they push the puck only at a right angle to themselves, and the coefficient of restitution for the component of the velocity at a right angle to the boards is 0.70. (a) Find the speed of the puck after the bounce and the angle between its path and the boards. (b) Find the impulse of the boards on the puck. (c) What fraction of its kinetic energy does the puck lose? Compare with @exr:puck-boards.
+:::
+
+::: figure fig:exr-puck-wall-angle {fig=m1-07-exr-puck-wall-angle width=1}
+A puck slides into the boards at $40^\circ$ and leaves at a smaller angle. The component of its velocity along the boards does not change, and the component at a right angle to them is reversed and multiplied by $e$ (@exr:puck-wall-angle).
+:::
+
+::: exercise exr:pucks-90 {level=2 kind=computation}
+On an air table a puck at $\qty{4.0}{m/s}$ hits a puck of the same mass at rest. After the collision the first puck moves at $30^\circ$ to its first path, and the second puck at $45^\circ$ on the other side, as @fig:exr-pucks-90 shows. (a) Find the speeds of both pucks. (b) Is the collision elastic? What fraction of the kinetic energy is lost? (c) Without any computation, how could you tell from the two angles alone?
+:::
+
+::: figure fig:exr-pucks-90 {fig=m1-07-exr-pucks-90 width=1}
+A puck hits a puck of the same mass at rest on an air table. After the collision the two paths make $30^\circ$ and $45^\circ$ with the first path, on opposite sides (@exr:pucks-90).
+:::
+
+::: exercise exr:alpha-on-proton {level=1 kind=computation}
+An alpha particle hits a proton at rest in an elastic collision. The alpha particle is 3.97 times heavier than the proton. (a) What is the largest angle by which the alpha particle can be turned? (b) Can the proton move off at a right angle to the path of the alpha particle?
+:::
+
+## Real collisions
+
+::: exercise exr:ballistic-pendulum-energy {level=1 kind=computation}
+A bullet of $\qty{5.0}{g}$ hits the block of a ballistic pendulum, of $\qty{1.50}{kg}$, and stays in it. The block swings up by $\qty{8.0}{cm}$. (a) How fast was the bullet? (b) How much kinetic energy is turned into other forms in the collision? (c) A student writes $\tfrac12 m v^2 = (m + M)\,g h$. What speed does she get, and what is wrong?
+:::
+
+::: exercise exr:phone-drop {level=1 kind=context}
+A phone of $\qty{0.20}{kg}$ slips out of a hand at $\qty{1.20}{m}$ above a tiled floor. It bounces with $e = 0.30$. (a) How fast does it hit the floor, and how high does it bounce? (b) Find the impulse of the floor on the phone. (c) Without a case the contact lasts about $\qty{1.0}{ms}$. A soft case makes it last $\qty{5.0}{ms}$. Find the mean force in each case and compare it with the weight of the phone. (d) Why does a soft case protect the phone, although the impulse is about the same?
+:::
+
+::: exercise exr:gravity-assist-head-on {level=3 kind=derivation}
+A probe moves at $v$ relative to the Sun, straight toward a planet that moves at $U$ the other way. (a) Use the frame of the planet to show that if the planet turns the probe straight back, the probe leaves at $v + 2U$. (b) For Jupiter, $U = \qty{13.06}{km/s}$, and a probe at $v = \qty{10.0}{km/s}$, find this speed. (c) In fact a planet cannot turn a probe straight back. On a hyperbola with the speed $u$ far from the planet, the path turns by the angle $\delta$ with $\sin(\delta/2) = 1/\varepsilon$, where the eccentricity is $\varepsilon = 1 + r_\mathrm{p}u^2/(GM)$ and $r_\mathrm{p}$ is the closest distance (Chapter 12). For Jupiter $GM = \qty{1.26687e17}{m^3/s^2}$ and the radius is $\qty{71492}{km}$. Find the largest turn, for a pass that grazes the clouds, and the speed of the probe relative to the Sun after it.
+:::
+
+## Labs
+
+::: exercise exr:golf-bounce-prediction {level=1 kind=data}
+In @lab:bounce-restitution the golf ball has $e = 0.873 \pm 0.003$ at the speed of impact $\qty{3.82}{m/s}$. (a) You drop the ball from $\qty{0.75}{m}$. At what speed does it hit the floor? Is the value of $e$ of the lab right for this drop? (b) Predict the height of the first bounce, with its uncertainty. (c) From what height must you drop the ball for it to bounce to $\qty{1.00}{m}$, if $e$ stays the same? Why will the real ball bounce a little lower?
+:::
+
+::: exercise exr:dart-density {level=2 kind=data}
+In @lab:dart the change of the orbital speed of Dimorphos is $\Delta v = \qty{2.71}{mm/s}$, and with no ejecta, for a density of $\qty{2400}{kg/m^3}$, it would be $\Delta v_0 = \qty{0.769}{mm/s}$. The density of Dimorphos was not measured. (a) Find $\beta$ in the simple model of the lab for the densities $\qty{1500}{kg/m^3}$ and $\qty{3300}{kg/m^3}$, and compare with the values 2.2 and 4.9 of @cheng2023. (b) For which density would $\beta$ be 1, with no push from the ejecta at all? Is that density reasonable for a body of rock?
+:::

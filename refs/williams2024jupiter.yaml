@@ -1,0 +1,10 @@
+key: williams2024jupiter
+type: web
+authors: [David R. Williams]
+title: Jupiter Fact Sheet
+publisher: NASA Goddard Space Flight Center, National Space Science Data Center
+year: 2024
+url: https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html
+accessed: 2026-12-18
+open: true
+note: The orbit and the bulk data of Jupiter, updated 2 October 2024. M1 takes from it the mean orbital speed, 13.06 km/s, the mass, 1898.13e24 kg, the equatorial radius, 71 492 km, and GM, 126.687e6 km3/s2.
