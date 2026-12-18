@@ -6,9 +6,9 @@ from __future__ import annotations
 import math
 
 import numpy as np
-from _m1_03 import DECEL, TRACK_LENGTH, V0_CART, cart, ground, ramp_profile, text_yticks
+from _m1_03 import DECEL, TRACK_LENGTH, V0_CART, Frame, cart, ground, ramp_profile
 
-from phb.figlib import FULL, WIDE, figure, mpl
+from phb.figlib import FULL, WIDE, figure, style
 
 ALT_OPENING_CART_TRACKS = ("Speed against time for one cart after one push to 1 metre per second, on carpet, on a smooth floor "
             "and on an air track.")
@@ -22,31 +22,29 @@ ALT_INERTIAL_AND_NOT = ("One puck seen from the ground moves on a straight line;
             "curve.")
 
 
-@figure("m1-03-opening-cart-tracks", size=(FULL, 2.5), backend="mpl", alt=ALT_OPENING_CART_TRACKS)
-def opening_cart_tracks(fig):
+@figure("m1-03-opening-cart-tracks", size=(FULL, 2.5), alt=ALT_OPENING_CART_TRACKS)
+def opening_cart_tracks(c):
     """M1, Chapter 3, fig:opening-cart-tracks. v(t) = v0 - a t until the cart stops or leaves the track."""
-    ax = fig.add_subplot()
+    f = Frame(c, (0, 7.2), (0, 1.1), (0, 0, 11.0, 4.4))
+    f.axes(xlabel=r"t\,(\mathrm{s})", ylabel=r"v\,(\mathrm{m/s})", xticks=range(1, 8),
+           yticks=[0.2 * i for i in range(1, 6)], zero="0")
     stops = {}
-    for (name, a), dash in zip(DECEL.items(), ("solid", "dashed", "dotted")):
+    for k, (name, a) in enumerate(DECEL.items()):
         t_stop = V0_CART / a
         x_stop = V0_CART**2 / (2 * a)
         if name == "air track":  # the glider reaches the end of the 2 m track first
             t_stop = (V0_CART - math.sqrt(V0_CART**2 - 2 * a * TRACK_LENGTH)) / a
         stops[name] = (t_stop, x_stop)
         t = np.linspace(0, t_stop, 200)
-        v = V0_CART - a * t
-        line, = ax.plot(t, v, linestyle=dash)
-        xt, yt = {"carpet": (1.3, 0.12), "smooth floor": (3.5, 0.55), "air track": (2.15, 0.98)}[name]
-        ax.text(xt, yt, name, color=line.get_color(), fontsize=9, va="center")
+        color = f"series{k + 1}"
+        f.curve(t, V0_CART - a * t, color=color, dash=style.SERIES_DASH[k])
+        f.mark(t_stop, V0_CART - a * t_stop, color=color)
+        xt, yt, pos = {"carpet": (0.95, 0.3, "right"), "smooth floor": (3.6, 0.46, "above right"),
+                       "air track": (1.0, 1.0, "above")}[name]
+        c.text(f(xt, yt), name, pos=pos, color=color)
     assert abs(stops["carpet"][0] - 1.25) < 1e-12 and abs(stops["carpet"][1] - 0.625) < 1e-12
     assert abs(stops["smooth floor"][0] - 6.6667) < 1e-3
     assert abs((V0_CART - DECEL["air track"] * stops["air track"][0]) - 0.99) < 1e-3  # 1 percent lost on 2 m
-    ax.set_xlim(0, 7.2)
-    ax.set_ylim(0, 1.1)
-    text_yticks(ax, [0.2 * i for i in range(6)], "{:.1f}")
-    ax.set_xlabel("time $t$ (s)")
-    ax.set_ylabel("speed $v$ (m/s)")
-    ax.grid(True)
 
 
 @figure("m1-03-predict-cart", size=(WIDE, 1.9), panels=2, alt=ALT_PREDICT_CART)
@@ -81,8 +79,8 @@ def ramps(c):
     c.label((-run1, h), r"\text{start}", pos="left")
 
 
-@figure("m1-03-air-track-coast", size=(WIDE, 2.2), backend="mpl", alt=ALT_AIR_TRACK_COAST)
-def air_track_coast(fig):
+@figure("m1-03-air-track-coast", size=(WIDE, 2.2), alt=ALT_AIR_TRACK_COAST)
+def air_track_coast(c):
     """M1, Chapter 3, fig:air-track-coast. A simulated record: positions at 30 frames per second with a 1 mm
     error, a true speed of 0.50 m/s, speeds from positions 6 frames (0.2 s) apart."""
     rng = np.random.default_rng(2)
@@ -95,16 +93,14 @@ def air_track_coast(fig):
     u = math.sqrt(2) * sx / (k / fps)
     chi2 = float(np.sum(((v - v_true) / u) ** 2))
     assert abs(u - 0.00707) < 1e-4 and np.all(np.abs(v - v_true) < 2 * u) and chi2 < 2 * v.size
-    ax = fig.add_subplot()
-    ax.axhline(v_true, color=mpl.accent(), linewidth=1.0)
-    ax.errorbar(t, v, yerr=u, fmt="o", color="#1F2328", markersize=3.5, capsize=2, linewidth=0.8)
-    ax.set_xlim(0, 3.0)
-    ax.set_ylim(0.45, 0.55)
-    text_yticks(ax, [0.46 + 0.02 * i for i in range(5)], "{:.2f}")
-    ax.set_xticks(range(4))
-    ax.set_xlabel("time $t$ (s)")
-    ax.set_ylabel("speed $v$ (m/s)")
-    ax.text(0.1, 0.538, "simulated record", fontsize=8, color="#6B7280")
+    f = Frame(c, (0, 3.1), (0.45, 0.55), (0, 0, 8.4, 4.0))
+    f.axes(xlabel=r"t\,(\mathrm{s})", ylabel=r"v\,(\mathrm{m/s})", xticks=range(1, 4),
+           yticks=[0.46 + 0.02 * i for i in range(5)], yticklabels=[f"{0.46 + 0.02 * i:.2f}" for i in range(5)])
+    f.curve([0, 3.1], [v_true, v_true], color="accent")
+    for ti, vi in zip(t, v):
+        f.errbar(ti, vi, sy=u)
+        f.mark(ti, vi)
+    c.text(f(0.1, 0.542), "simulated record", pos="right", color="muted")
 
 
 @figure("m1-03-inertial-and-not", size=(FULL, 2.5), panels=2, alt=ALT_INERTIAL_AND_NOT)

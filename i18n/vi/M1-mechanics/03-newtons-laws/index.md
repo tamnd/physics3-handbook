@@ -1,7 +1,7 @@
 ---
 title: Các định luật Newton
 source: content/M1-mechanics/03-newtons-laws/index.md
-source_hash: "0271cbbf"
+source_hash: "6b72e2e3"
 translator: agent:m1ch03
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Một cú đẩy, ba mặt sàn. Cùng một xe đồ chơi rời tay với tố
 
 Kinh nghiệm hằng ngày nói rằng một vật đang chuyển động sẽ tự dừng lại, và phải đẩy thì vật mới tiếp tục chuyển động. Ba đường cong nói điều khác. Xe chậm lại nhanh hơn ở nơi sàn cọ xát nhiều hơn, và chậm lại ít hơn ở nơi sàn cọ xát ít hơn. Vậy xe làm gì khi không có gì cọ xát cả? Nếu câu trả lời là "xe đi mãi với cùng một tốc độ", thì chuyển động không cần nguyên nhân. Chỉ sự thay đổi chuyển động mới cần nguyên nhân. Nguyên nhân đó là lực.
 
-Chương này biến ý tưởng đó thành ba định luật, các định luật mà Isaac Newton công bố năm 1687. Định luật 1 cho biết một vật làm gì khi không có lực nào tác dụng lên nó, và chỉ ra những hệ quy chiếu trong đó các định luật đúng. Định luật 2 cho biết lực làm thay đổi vận tốc của vật như thế nào: $\mathbf{F}_\text{net} = m\mathbf{a}$. **Định luật 3 Newton** nói rằng lực luôn xuất hiện thành từng cặp, mỗi lực tác dụng lên một trong hai vật. Hai lực như vậy tạo thành một **cặp lực tương tác**. Với ba định luật và một **giản đồ lực**, bạn dự đoán được chuyển động của vật từ các lực tác dụng lên nó, và kiểm tra dự đoán bằng một điện thoại đặt trên xe.
+Chương này biến ý tưởng đó thành ba định luật, các định luật mà Isaac Newton công bố năm 1687. Định luật 1 cho biết một vật làm gì khi không có lực nào tác dụng lên nó, và chỉ ra những hệ quy chiếu trong đó các định luật đúng. Định luật 2 cho biết lực làm thay đổi vận tốc của vật như thế nào: $\mathbf{F}_\text{net} = m\mathbf{a}$. Định luật 3 Newton nói rằng lực luôn xuất hiện thành từng cặp, mỗi lực tác dụng lên một trong hai vật. Hai lực như vậy tạo thành một cặp lực tương tác. Với ba định luật và một giản đồ lực, bạn dự đoán được chuyển động của vật từ các lực tác dụng lên nó, và kiểm tra dự đoán bằng một điện thoại đặt trên xe.
 
 ## Mục tiêu
 

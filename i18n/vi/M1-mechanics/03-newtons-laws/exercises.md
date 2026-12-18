@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/M1-mechanics/03-newtons-laws/exercises.md
-source_hash: "82380b59"
+source_hash: "4896cf17"
 translator: agent:m1ch03
 reviewed_by: ""
 ---
@@ -60,4 +60,58 @@ Thang máy của @exr:lift-scale-rope.
 
 ::: exercise exr:jump-force {level=2 kind=estimation}
 Đứng thẳng, khuỵu gối, rồi bật nhảy thẳng lên. Hãy ước lượng lực trung bình của sàn lên chân bạn trong lúc bạn đạp sàn. Dùng khối lượng của chính bạn, độ hạ thấp người khi khuỵu và độ cao của cú nhảy, và nêu rõ mỗi con số bạn giả định. So sánh lực này với trọng lượng của bạn.
+:::
+
+## Định luật 3
+
+::: exercise exr:book-pairs {level=1 kind=computation}
+Một quyển sách 1,2 kg nằm trên bàn, và một bàn tay ấn xuống nó với lực 5,0 N. (a) Vẽ giản đồ lực của quyển sách và tìm phản lực pháp tuyến của mặt bàn. (b) Với mỗi lực tác dụng lên quyển sách, hãy nêu cặp lực tương tác của nó: vật tác dụng lực, vật chịu lực, độ lớn và hướng của lực.
+:::
+
+## Giản đồ lực và hệ vật
+
+::: exercise exr:three-blocks {level=2 kind=computation}
+Ba khối 1,0 kg, 2,0 kg và 3,0 kg nằm thành một hàng trên một mặt bàn nằm ngang không ma sát. Hai sợi dây nhẹ nối chúng với nhau, như trong @fig:exr-three-blocks. Một bàn tay kéo khối 3,0 kg bằng một lực nằm ngang 12 N. (a) Tìm gia tốc và lực căng của mỗi sợi dây. (b) Bây giờ bàn tay kéo khối 1,0 kg với cùng lực đó theo chiều ngược lại. Tìm lại hai lực căng. Vẽ giản đồ lực của từng khối.
+:::
+
+::: figure fig:exr-three-blocks {fig=m1-03-exr-three-blocks width=0.8 alt="Three blocks of 1, 2 and 3 kilograms in a row on a table, joined by two strings. A force of 12 newtons pulls the 3 kilogram block to the right."}
+Ba khối của @exr:three-blocks.
+:::
+
+::: exercise exr:atwood-rider {level=2 kind=computation}
+Một máy Atwood có hai vật 1,0 kg. Một gia trọng nhỏ 0,10 kg đặt trên vật bên phải, như trong @fig:exr-atwood-rider. Hệ bắt đầu chuyển động từ trạng thái nghỉ. (a) Tìm gia tốc và lực căng của dây. (b) Tìm lực của vật tác dụng lên gia trọng. (c) Sau khi vật bên phải đi xuống 0,40 m, một vòng chặn nhấc gia trọng ra. Tìm tốc độ của các vật tại thời điểm này, và mô tả chuyển động của chúng sau đó.
+:::
+
+::: figure fig:exr-atwood-rider {fig=m1-03-exr-atwood-rider width=0.5 alt="An Atwood machine with two masses of 1.0 kilogram. A small rider of 0.10 kilogram sits on the right mass. A ring is fixed 0.40 metres below the rider."}
+Máy Atwood có gia trọng của @exr:atwood-rider. Vòng chặn cho vật bên phải đi qua và giữ gia trọng lại.
+:::
+
+::: exercise exr:atwood-table {level=2 kind=derivation}
+Một khối khối lượng $m_1$ nằm trên một mặt bàn nằm ngang không ma sát. Một sợi dây nhẹ vắt qua một ròng rọc nhẹ không ma sát ở mép bàn, nối khối này với một vật $m_2$ treo thẳng đứng. (a) Vẽ giản đồ lực của mỗi vật và viết liên kết. (b) Suy ra gia tốc và lực căng. (c) Kiểm tra kết quả với $m_1 = 0$, với $m_2 = 0$ và với $m_1 \gg m_2$. (d) Tìm cả hai đại lượng với $m_1 = 2{,}0$ kg và $m_2 = 0{,}50$ kg.
+:::
+
+::: exercise exr:chain-table {level=3 kind=computation}
+Một sợi xích đồng chất dài 1,0 m nằm trên một mặt bàn nằm ngang không ma sát, với 0,20 m buông qua một mép bàn nhẵn, như trong @fig:exr-chain-table. Xích bắt đầu chuyển động từ trạng thái nghỉ. (a) Chứng minh rằng phần dài $y$ buông qua mép bàn thoả mãn $\ddot{y} = (g/L)y$. (b) Giải phương trình này với các điều kiện ban đầu của bài toán. (c) Tìm thời điểm xích rời khỏi bàn, và tốc độ của nó lúc đó.
+:::
+
+::: figure fig:exr-chain-table {fig=m1-03-exr-chain-table width=0.6 alt="A chain lies on a table with a length y hanging over the edge. The total length is L."}
+Sợi xích của @exr:chain-table. Phần dài buông qua mép bàn là $y$, và chiều dài toàn bộ là $L$.
+:::
+
+::: exercise exr:quadratic-drag {level=3 kind=derivation}
+Một người đi xe đạp cùng chiếc xe có tổng khối lượng 80 kg chạy theo quán tính trên một con đường nằm ngang với tốc độ 10 m/s. Bỏ qua mọi lực dọc theo mặt đường trừ lực cản của không khí, $F = -bv^2$ với $b = 0{,}20$ kg/m. (a) Giải phương trình chuyển động để tìm $v(t)$ và $x(t)$. (b) Khi nào tốc độ bằng một nửa giá trị ban đầu, và lúc đó người đi xe đã đi được bao xa? (c) Người đi xe có bao giờ dừng lại không? Quãng đường có giới hạn không?
+:::
+
+## Giải phương trình chuyển động
+
+::: exercise exr:euler-midpoint {level=2 kind=computation}
+Dùng chương trình `examples/M1/newton1d`, hoặc một bảng tính, cho mô hình chạy nước rút đã làm tròn $F/m = 10\ \text{m/s}^2 - v/(1{,}0\ \text{s})$ từ trạng thái nghỉ. (a) Với $h = 0{,}1$ s, tìm giá trị Euler của $v$ tại $t = 1{,}0$ s và so sánh với giá trị chính xác. (b) Bắt đầu với $h = 0{,}1$ s và giảm bước một nửa mỗi lần cho đến khi sai số của $v$ tại $t = 2{,}0$ s nhỏ hơn 0,01 m/s. Làm việc này với cả hai phương pháp. (c) Mỗi phương pháp phải tính lực bao nhiêu lần để đạt sai số này?
+:::
+
+::: exercise exr:tow-rope {level=2 kind=context}
+Chiếc ô tô 1,5 t của bạn bị hết ắc quy trên một con đường dốc lên 10° so với phương ngang. Một người bạn muốn kéo nó lên dốc bằng một dây kéo chịu được 5,0 kN, như trong @fig:exr-tow-rope. Ma sát lăn của ô tô bằng khoảng 1,5 phần trăm trọng lượng của nó. Bạn muốn đạt tốc độ đi bộ 1,4 m/s trong khoảng 3 s. Dây có đủ bền không? Người lái xe kéo cần tránh điều gì?
+:::
+
+::: figure fig:exr-tow-rope {fig=m1-03-exr-tow-rope width=0.8 alt="Two cars on a road that climbs at 10 degrees. A tow rope joins the front car to the car behind it."}
+Việc kéo xe của @exr:tow-rope.
 :::

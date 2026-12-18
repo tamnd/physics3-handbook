@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="175.67pt" height="129.85pt" viewBox="0 0 175.67 129.85">
 <!-- figure m1-03-exr-two-forces from figs/M1/m1-03-problems.py, function two_forces; fig:exr-two-forces -->
-<metadata id="m3-figure">{"name": "m1-03-exr-two-forces", "source": "figs/M1/m1-03-problems.py", "function": "two_forces", "labels": ["fig:exr-two-forces"], "sha256": "4a70bd68b9ccca2851ea09b78adea9db54258abb8483beeb470c804ae09e0dde", "alt": "Top view of a body on a table with two forces: 6.0 newtons along x and 8.0 newtons at 60 degrees to x."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-exr-two-forces", "source": "figs/M1/m1-03-problems.py", "function": "two_forces", "labels": ["fig:exr-two-forces"], "sha256": "b24ea878370851b0aa66147bdf52c77c404e6a2e1890dfa5cbcef4f2ff4fb3ff", "alt": "Top view of a body on a table with two forces: 6.0 newtons along x and 8.0 newtons at 60 degrees to x."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -66,7 +66,7 @@
 <use xlink:href="#glyph-1-0" x="74.516" y="95.132"/>
 </g>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 94.76 -113.64 L 94.73 -112.37 L 94.65 -111.12 L 94.48 -109.84 L 94.28 -108.6 L 94.02 -107.35 L 93.72 -106.13 L 93.35 -104.91 L 92.92 -103.72 L 92.44 -102.53 L 91.9 -101.37 L 91.33 -100.26 L 90.68 -99.16 L 90 -98.08 L 89.27 -97.03 L 88.5 -96.04 L 87.68 -95.08 L 86.8 -94.14 L 85.89 -93.26 L 84.95 -92.41 L 83.96 -91.62 L 82.94 -90.85 L 81.89 -90.14 L 80.82 -89.49 " transform="matrix(0.998, 0, 0, -0.998, -27.407, 1.176)"/>
-<path fill="#d5e7ea" d="M 51.7 125.75 L 52.52 125.64 L 53.26 125.33 L 53.91 124.85 L 54.39 124.2 L 54.7 123.46 L 54.81 122.67 L 54.81 106.57 L 54.7 105.75 L 54.39 105.02 L 53.91 104.36 L 53.26 103.88 L 52.52 103.57 L 51.7 103.46 L 26.95 103.46 L 26.15 103.57 L 25.39 103.88 L 24.77 104.36 L 24.26 105.02 L 23.95 105.75 L 23.83 106.57 L 23.83 122.67 L 23.95 123.46 L 24.26 124.2 L 24.77 124.85 L 25.39 125.33 L 26.15 125.64 L 26.95 125.75 Z M 51.7 125.75 "/>
+<path fill="#ecd7d1" d="M 51.7 125.75 L 52.52 125.64 L 53.26 125.33 L 53.91 124.85 L 54.39 124.2 L 54.7 123.46 L 54.81 122.67 L 54.81 106.57 L 54.7 105.75 L 54.39 105.02 L 53.91 104.36 L 53.26 103.88 L 52.52 103.57 L 51.7 103.46 L 26.95 103.46 L 26.15 103.57 L 25.39 103.88 L 24.77 104.36 L 24.26 105.02 L 23.95 105.75 L 23.83 106.57 L 23.83 122.67 L 23.95 123.46 L 24.26 124.2 L 24.77 124.85 L 25.39 125.33 L 26.15 125.64 L 26.95 125.75 Z M 51.7 125.75 "/>
 <g clip-path="url(#clip-2)">
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 79.26 -124.81 L 80.08 -124.7 L 80.82 -124.38 L 81.47 -123.9 L 81.95 -123.25 L 82.26 -122.51 L 82.37 -121.72 L 82.37 -105.59 L 82.26 -104.77 L 81.95 -104.03 L 81.47 -103.38 L 80.82 -102.9 L 80.08 -102.59 L 79.26 -102.47 L 54.45 -102.47 L 53.66 -102.59 L 52.89 -102.9 L 52.27 -103.38 L 51.76 -104.03 L 51.45 -104.77 L 51.34 -105.59 L 51.34 -121.72 L 51.45 -122.51 L 51.76 -123.25 L 52.27 -123.9 L 52.89 -124.38 L 53.66 -124.7 L 54.45 -124.81 Z M 79.26 -124.81 " transform="matrix(0.998, 0, 0, -0.998, -27.407, 1.176)"/>
 </g>

@@ -14,12 +14,15 @@ The three laws in the Latin of the *Principia* (1687), with a plain English tran
 Newton did not use the equation $\mathbf{F} = m\mathbf{a}$. He wrote in words and in geometry. Leonhard Euler wrote the second law as differential equations in components in 1750, and that is the form of this chapter.
 :::
 
+Newton tested the third law himself. In the Scholium after the laws he describes collisions of balls that hang on strings 10 feet long, and a lodestone and a piece of iron that float together on water and do not move off [@newton1999, Scholium to the laws]. In 1927 Furusawa, Hill and Parkinson timed sprinters with coils of wire along the track and a magnet on the runner. They found that the speed rises as $V(1 - e^{-t/k})$, the model that @sec:equations-of-motion fits to the race of 2009 [@furusawa1927].
+
 The kilogram of 1889 was a cylinder of platinum and iridium, the International Prototype. The redefinition of 2019 fixed the Planck constant, and two methods now realise the kilogram: the Kibble balance and the count of atoms in a sphere of silicon 28 [@bipm2019; @robinson2016].
 
 ## Uses today
 
-- Every program that moves a body on a screen, from a video game to the simulation of a crash, solves the second law step by step. Section 3.6 shows the simplest such method.
+- Every program that moves a body on a screen, from a video game to the simulation of a crash, solves the second law step by step. @sec:equations-of-motion shows the simplest such method.
 - A phone has an accelerometer, a small mass on springs. It measures the force that the case must exert on the mass, and the second law turns this force into an acceleration. Chapter 13 explains why such a sensor reads zero in free fall.
+- Coaches and sports scientists fit models like @mod:sprinter to the split times of races, to compare the start and the top speed of runners [@graubner2011].
 - Engineers size the brakes of cars, lifts and trains from $\mathbf{F}_\text{net} = m\mathbf{a}$, as in @ex:car-braking.
 
 ## Other books

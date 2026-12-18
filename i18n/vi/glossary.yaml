@@ -167,6 +167,21 @@ entries:
     home: M1
     source: university textbooks
     note: a drawing of one body alone with all the forces on it
+  - en: internal force
+    vi: nội lực
+    home: M1
+    source: university textbooks
+    note: a force between two parts of the system
+  - en: external force
+    vi: ngoại lực
+    home: M1
+    source: university textbooks
+    note: a force on the system from a body outside it
+  - en: constraint
+    vi: liên kết
+    home: M1
+    source: university textbooks
+    note: a string, a rod or a surface that links or limits the motion of bodies
   - en: spring scale
     vi: lực kế
     home: M1

@@ -1,0 +1,99 @@
+---
+title: Giản đồ lực và hệ vật
+source: content/M1-mechanics/03-newtons-laws/05-free-body-diagrams.md
+source_hash: "96372657"
+translator: agent:m1ch03
+reviewed_by: ""
+---
+
+Định luật 2 cần hợp lực tác dụng lên một vật, còn định luật 3 cho các lực thành từng cặp trên hai vật. Phần lớn các lỗi trong bài toán về lực đến từ một lực đặt nhầm vật, một lực bị bỏ sót, hoặc một lực không hề có. Một **giản đồ lực** ngăn những lỗi này. Đó là hình vẽ của riêng một vật, dưới dạng một chấm hay một hình hộp, với một mũi tên cho mỗi lực mà một vật khác tác dụng lên nó. Mục này trình bày phương pháp theo năm bước và áp dụng nó cho các hệ vật liên kết với nhau.
+
+## Phương pháp năm bước
+
+@fig:fbd-method cho thấy năm bước với một khối hộp được một sợi dây kéo trên mặt bàn.
+
+::: figure fig:fbd-method {fig=m1-03-fbd-method width=1 alt="A strip of five panels. One: a block on a table pulled by a string, with a dashed outline around the block. Two: only the block, with the string and the table marked as its contacts. Three: the block as a dot with four arrows for the weight, the normal force, the tension and the friction. Four: the same dot with x and y axes. Five: two equations for the x and y components."}
+Năm bước cho một khối hộp được một sợi dây kéo trên mặt bàn nhám. (a) Chọn vật. (b) Tìm các chỗ tiếp xúc của nó: sợi dây và mặt bàn. (c) Vẽ một mũi tên cho mỗi lực: trọng lượng, phản lực pháp tuyến, lực căng và lực ma sát. (d) Chọn các trục. (e) Viết định luật 2 cho từng thành phần. Các mũi tên nằm ngang được vẽ lớn gấp 1,6 lần các mũi tên thẳng đứng.
+:::
+
+1. **Chọn vật.** Vẽ một đường khép kín bao quanh vật trên hình phác của bạn. Mọi thứ bên trong đường đó là vật, và mọi thứ bên ngoài tác dụng lên nó.
+2. **Tìm các chỗ tiếp xúc.** Đi một vòng theo đường khép kín. Mỗi chỗ một vật khác chạm vào vật cho một lực tiếp xúc: phản lực pháp tuyến, lực ma sát, lực căng của dây, hoặc một lực đẩy. Sau đó thêm các lực tác dụng từ xa. Trong tập này, đó là trọng lượng và, hiếm khi, một lực từ hay một lực điện.
+3. **Vẽ các lực.** Vẽ vật thành một chấm hay một hình hộp, và vẽ mỗi lực thành một mũi tên xuất phát từ nó. Đặt cho mỗi lực một tên cho biết vật nào gây ra nó. Mỗi mũi tên phải có một vật gây ra nó. Một mũi tên không có vật nào như vậy là sai.
+4. **Chọn các trục.** Nếu bạn biết hướng của gia tốc, hãy đặt một trục theo hướng đó. Khi đó thành phần kia của gia tốc bằng không.
+5. **Viết định luật 2 cho từng thành phần.** Thêm các liên kết giữa các vật, đếm số ẩn và số phương trình, rồi giải. Kiểm tra đơn vị và các trường hợp giới hạn.
+
+Có hai mũi tên không bao giờ được có trên giản đồ lực. Mũi tên thứ nhất là mũi tên cho $m\mathbf{a}$. Tích $m\mathbf{a}$ là kết quả của các lực, không phải một trong các lực, và nó nằm ở vế bên kia của phương trình. Mũi tên thứ hai là một "lực chuyển động" dọc theo vận tốc. Một vật đang chuyển động không cần lực nào để tiếp tục chuyển động (@sec:first-law), và không có vật nào gây ra một lực như vậy. @fig:fbd-block-on-table cho thấy một giản đồ đúng và hai lỗi đó.
+
+::: figure fig:fbd-block-on-table {fig=m1-03-fbd-block-on-table width=0.9 alt="Two free-body diagrams of a block pulled along a table. Left, correct: the weight down, the normal force up, the tension to the right and the friction to the left. Right, wrong: the same four forces plus an arrow labelled m a and an arrow labelled force of motion, both crossed out in red."}
+Một khối hộp 2,0 kg được một sợi dây kéo trên mặt bàn với lực 10 N, chịu lực ma sát 4,0 N. (a) Giản đồ lực đúng. Hợp lực là 6,0 N hướng sang phải, nên $a = 3{,}0$ m/s². Các mũi tên nằm ngang được vẽ lớn gấp 1,6 lần các mũi tên thẳng đứng. (b) Hai lỗi thường gặp. Không có vật nào gây ra "lực chuyển động", và $m\mathbf{a}$ không phải là một lực tác dụng lên khối hộp. Phải bỏ cả hai mũi tên này.
+:::
+
+## Nội lực và ngoại lực
+
+Hệ vật là một tập hợp các vật mà bạn chọn xét chung với nhau. Ví dụ, một đoàn tàu ba toa, hoặc hai vật nặng và sợi dây của một cỗ máy. Lực giữa hai vật của hệ là một **nội lực**. Lực do một vật ở ngoài hệ tác dụng lên một vật của hệ là một **ngoại lực**.
+
+Cộng định luật 2 viết cho tất cả các vật của hệ. Mỗi nội lực có lực cùng cặp với nó ở bên trong hệ, và theo định luật 3 hai lực của cặp cộng lại bằng không. Chỉ còn lại các ngoại lực:
+$$ \mathbf{F}_\text{ext} = m_1\mathbf{a}_1 + m_2\mathbf{a}_2 + \dots + m_N\mathbf{a}_N. $$ {#eq:system-force}
+Khi mọi vật có cùng gia tốc $\mathbf{a}$, vế phải là $M\mathbf{a}$ với tổng khối lượng $M$. Khi đó hệ tuân theo định luật 2 như một vật duy nhất. Đây là lý do động cơ của ô tô không thể tự làm ô tô tăng tốc: các lực của động cơ lên các bộ phận khác của xe là nội lực. Chương 5 cho thấy vế trái của @eq:system-force làm khối tâm của hệ chuyển động trong mọi trường hợp.
+
+::: example ex:two-blocks (Hai khối hộp được đẩy cùng nhau)
+Hai khối hộp chạm nhau trên một mặt bàn nằm ngang không có ma sát. Khối 1 có khối lượng 3,0 kg và khối 2 có khối lượng 1,0 kg. Một bàn tay đẩy khối 1 về phía khối 2 với một lực nằm ngang 8,0 N. Tìm gia tốc của các khối và lực của khối 1 lên khối 2. Sau đó bàn tay đẩy khối 2 về phía khối 1 với cùng lực đó. Điều gì thay đổi?
+
+Xét hai khối như một hệ. Các trọng lượng và các phản lực pháp tuyến triệt tiêu nhau theo phương $y$. Ngoại lực nằm ngang duy nhất là lực đẩy $F$ của bàn tay, nên $a = F/(m_1 + m_2) = 8{,}0\ \text{N}/4{,}0\ \text{kg} = 2{,}0$ m/s².
+
+Bây giờ vẽ giản đồ lực của riêng khối 2, như trên @fig:connected-blocks. Lực nằm ngang duy nhất lên nó là lực đẩy $P$ của khối 1. Vậy $P = m_2 a = 1{,}0\ \text{kg} \times 2{,}0\ \text{m/s}^2 = 2{,}0$ N. Kiểm tra với khối 1: nó chịu $F$ hướng về phía trước và $P$ hướng về phía sau, và $F - P = 6{,}0\ \text{N} = m_1 a$.
+
+Khi bàn tay đẩy khối 2, lực tiếp xúc phải làm khối 1, khối có khối lượng lớn hơn, tăng tốc. Khi đó $P = m_1 a = 6{,}0$ N. Gia tốc vẫn như cũ, nhưng lực tiếp xúc lớn gấp ba lần. Lực giữa hai khối phụ thuộc vào khối lượng ở phía sau chỗ tiếp xúc, không phụ thuộc vào khối lượng ở phía trước bàn tay.
+:::
+
+::: figure fig:connected-blocks {fig=m1-03-connected-blocks width=1 alt="Top: a hand pushes a block of 3 kilograms to the right against a block of 1 kilogram on a table. Below: the free-body diagram of each block. Block 1 has the push of 8 newtons to the right and the contact force of 2 newtons to the left. Block 2 has the contact force of 2 newtons to the right. Both have the weight and the normal force."}
+Hai khối hộp được đẩy cùng nhau với lực 8,0 N. (a) Bố trí. (b) Khối 1: bàn tay đẩy nó với 8,0 N và khối 2 đẩy ngược lại nó với 2,0 N. (c) Khối 2: khối 1 đẩy nó với 2,0 N. Hai lực tiếp xúc là một cặp lực tương tác và có cùng màu. Hợp lực là 6,0 N lên khối 1 và 2,0 N lên khối 2, khối lượng gấp ba thì lực gấp ba. Các mũi tên nằm ngang được vẽ lớn gấp sáu lần các mũi tên thẳng đứng, và (c) được vẽ với tỉ lệ gấp đôi (b).
+:::
+
+## Liên kết
+
+Các vật liên kết với nhau không chuyển động tự do. Một sợi dây, một thanh cứng hay một bề mặt ràng buộc chuyển động của chúng, và các ràng buộc đó là các **liên kết**. Mỗi liên kết cho một phương trình giữa các gia tốc, và riêng các phương trình của định luật 2 thì không đủ nếu thiếu chúng. Ba liên kết hay gặp là:
+
+- một vật trên mặt bàn nằm ngang cố định có $a_y = 0$;
+- hai vật chạm nhau và chuyển động cùng nhau có cùng gia tốc;
+- hai vật nối với nhau bằng một sợi dây không dãn vắt qua ròng rọc có gia tốc cùng độ lớn, một vật đi lên và một vật đi xuống.
+
+Với một sợi dây lý tưởng, tổng chiều dài không đổi. Nếu một đầu đi xuống 1 cm, đầu kia đi lên 1 cm. Với một trục $y$ hướng lên cho mỗi vật, $y_1 + y_2$ không đổi, nên $v_1 = -v_2$ và $a_1 = -a_2$. Một sợi dây không có khối lượng có cùng lực căng dọc theo chiều dài của nó, và một ròng rọc không có khối lượng và không có ma sát giữ lực căng như nhau ở hai bên.
+
+## Máy Atwood
+
+Máy Atwood gồm hai vật nặng ở hai đầu một sợi dây vắt qua ròng rọc, như trên @fig:atwood-machine. George Atwood chế tạo nó vào những năm 1780 để làm chậm sự rơi tự do, sao cho một chiếc đồng hồ có thể đo được thời gian. Khi hai vật nặng gần bằng nhau, gia tốc chỉ là một phần nhỏ của $g$.
+
+::: figure fig:atwood-machine {fig=m1-03-atwood-machine interactive=atwood-machine width=1 alt="Left: a pulley with a string over it and two hanging masses of 1.0 and 1.2 kilograms, with acceleration arrows. Centre: the free-body diagrams of the two masses, each with the tension up and the weight down. Right: for three pairs of masses, the tension as a mark between the two weights."}
+Máy Atwood. (a) Các vật nặng 1,0 kg và 1,2 kg trên một sợi dây vắt qua ròng rọc. (b) Các giản đồ lực: lực căng $T$ = 10,70 N hướng lên trên mỗi vật, các trọng lượng 9,81 N và 11,77 N hướng xuống. (c) Với ba cặp vật nặng (1,0 kg đi với 1,2 kg, 2,0 kg và 4,0 kg), lực căng luôn nằm giữa hai trọng lượng. Trong hình động, bạn chọn hai khối lượng.
+:::
+
+::: derivation der:atwood (Gia tốc của máy Atwood)
+Xét một sợi dây không có khối lượng và không dãn, và một ròng rọc không có khối lượng và không có ma sát. Khi đó lực căng $T$ như nhau ở hai bên. Chọn một trục $y$ hướng lên cho mỗi vật và cho $m_2 > m_1$, sao cho vật 1 đi lên với gia tốc $a$ và vật 2 đi xuống với gia tốc $a$. Định luật 2 cho mỗi vật là
+$$ T - m_1 g = m_1 a, \qquad m_2 g - T = m_2 a. $$
+Cộng hai phương trình. Lực căng triệt tiêu, và $(m_2 - m_1)g = (m_1 + m_2)a$, nên
+$$ a = \frac{m_2 - m_1}{m_1 + m_2}\,g. $$ {#eq:atwood-a}
+Thay $a$ vào phương trình thứ nhất:
+$$ T = m_1(g + a) = \frac{2m_1m_2}{m_1 + m_2}\,g. $$ {#eq:atwood-t}
+Cả hai kết quả đều có đơn vị đúng: $a$ là một số nhân với $g$, và $T$ là một khối lượng nhân với $g$.
+:::
+
+Các kết quả này vượt qua ba phép kiểm tra. Khi $m_1 = m_2$, $a = 0$ và $T = m_1 g$: các vật nặng cân bằng. Khi $m_2 \gg m_1$, $a \to g$ và vật 2 rơi tự do, còn $T \to 2m_1g$ làm vật 1 tăng tốc với $g$. Lực căng luôn nằm giữa hai trọng lượng, $m_1g < T < m_2g$: nó phải lớn hơn $m_1 g$ để nâng vật 1, và nhỏ hơn $m_2 g$ để vật 2 rơi xuống. @fig:atwood-a-vs-mass-ratio cho thấy gia tốc và lực căng theo tỉ số các khối lượng.
+
+::: example ex:atwood (Máy Atwood với 1,0 kg và 1,2 kg)
+Các vật nặng 1,0 kg và 1,2 kg treo trên một sợi dây nhẹ vắt qua một ròng rọc nhẹ không có ma sát. Tìm gia tốc, lực căng, và thời gian để các vật đi được 1,0 m từ trạng thái đứng yên.
+
+Các giản đồ lực ở trên @fig:atwood-machine. Từ @eq:atwood-a, $a = (0{,}2/2{,}2) \times 9{,}81\ \text{m/s}^2 = 0{,}892$ m/s². Từ @eq:atwood-t, $T = (2 \times 1{,}0 \times 1{,}2 / 2{,}2) \times 9{,}81\ \text{N} = 10{,}70$ N. Giá trị này nằm giữa hai trọng lượng 9,81 N và 11,77 N. Từ $d = \tfrac{1}{2}at^2$, các vật đi được 1,0 m trong $t = \sqrt{2 \times 1{,}0\ \text{m} / 0{,}892\ \text{m/s}^2} = 1{,}50$ s. Một lần rơi tự do 1,0 m mất 0,45 s. Cỗ máy làm chuyển động chậm đi hơn ba lần, và một chiếc đồng hồ bấm giây cầm tay có thể đo được thời gian.
+:::
+
+::: figure fig:atwood-a-vs-mass-ratio {fig=m1-03-atwood-a-vs-mass-ratio width=0.85 alt="Two curves against the mass ratio m2 over m1 from 1 to 10. The acceleration over g rises from 0 toward 1. The tension over m1 g rises from 1 toward 2. Dots mark the ratios 1.2, 2 and 4."}
+Gia tốc $a/g$ và lực căng $T/(m_1g)$ của máy Atwood theo tỉ số khối lượng $m_2/m_1$. Tại tỉ số 1 các vật nặng cân bằng. Với tỉ số lớn, $a$ tiến tới $g$ và $T$ tiến tới $2m_1g$. Các chấm là ba cặp vật của @fig:atwood-machine.
+:::
+
+Một ròng rọc thật có khối lượng và có ma sát, và sợi dây cũng có khối lượng. Mỗi hiệu ứng đó làm gia tốc nhỏ hơn giá trị của @eq:atwood-a. Chương 8 tính thêm khối lượng của ròng rọc.
+
+::: check chk:free-body-diagrams
+1. Một quả bóng bay trong không khí sau một cú đá. Bỏ qua không khí. Vẽ giản đồ lực của nó. Có lực nào dọc theo vận tốc của nó không?
+2. Trong @ex:two-blocks, lực của khối 2 lên khối 1 bằng bao nhiêu khi bàn tay đẩy khối 1?
+3. Một máy Atwood có các vật nặng 2,0 kg và 3,0 kg. Tìm gia tốc của nó và lực căng của sợi dây.
+:::

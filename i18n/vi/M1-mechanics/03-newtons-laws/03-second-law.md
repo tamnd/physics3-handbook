@@ -1,7 +1,7 @@
 ---
 title: Định luật 2
 source: content/M1-mechanics/03-newtons-laws/03-second-law.md
-source_hash: "a3629ac5"
+source_hash: "9e0fde0e"
 translator: agent:m1ch03
 reviewed_by: ""
 ---
@@ -36,12 +36,12 @@ Lực này là trọng lượng của vật. Nó tác dụng lên vật dù vậ
 
 ## Hai ví dụ có lời giải
 
-Mỗi bài toán về lực bắt đầu bằng một giản đồ lực của vật tự do: một vật, vẽ thành một chấm hay một hình hộp, với một mũi tên cho mỗi lực mà một vật khác tác dụng lên nó. Mục 3.5 trình bày phương pháp này theo năm bước. Hai ví dụ dưới đây dùng nó ở dạng rút gọn.
+Mỗi bài toán về lực bắt đầu bằng một giản đồ lực: một vật, vẽ thành một chấm hay một hình hộp, với một mũi tên cho mỗi lực mà một vật khác tác dụng lên nó. Mục 3.5 trình bày phương pháp này theo năm bước. Hai ví dụ dưới đây dùng nó ở dạng rút gọn.
 
 ::: example ex:car-braking (Một ô tô hãm phanh)
 Một ô tô khối lượng 1200 kg hãm phanh trên đường nằm ngang, từ 20 m/s đến dừng hẳn sau 40 m, với gia tốc hãm không đổi. Tìm hợp lực tác dụng lên ô tô.
 
-Giản đồ lực của vật tự do ở @fig:car-braking-fbd. Chọn trục $x$ theo chiều chuyển động và trục $y$ hướng lên. Các lực tác dụng lên ô tô là trọng lượng $\mathbf{F}_g$ (do Trái Đất), phản lực pháp tuyến $\mathbf{F}_N$ của mặt đường (hướng lên), và lực ma sát $\mathbf{f}$ của mặt đường lên lốp xe (hướng về phía sau). Ở các tốc độ này lực cản của không khí nhỏ, và ta bỏ qua nó.
+Giản đồ lực ở @fig:car-braking-fbd. Chọn trục $x$ theo chiều chuyển động và trục $y$ hướng lên. Các lực tác dụng lên ô tô là trọng lượng $\mathbf{F}_g$ (do Trái Đất), phản lực pháp tuyến $\mathbf{F}_N$ của mặt đường (hướng lên), và lực ma sát $\mathbf{f}$ của mặt đường lên lốp xe (hướng về phía sau). Ở các tốc độ này lực cản của không khí nhỏ, và ta bỏ qua nó.
 
 Từ chuyển động có gia tốc không đổi (Chương 1), $v^2 = v_0^2 + 2a_x\Delta x$, nên
 $$ a_x = \frac{v^2 - v_0^2}{2\Delta x} = \frac{0 - (20\ \text{m/s})^2}{2 \times 40\ \text{m}}. $$
@@ -50,8 +50,8 @@ Vậy $a_x = -5{,}0\ \text{m/s}^2$. Thành phần $x$ của định luật 2 cho
 Kiểm tra: lực ma sát bằng một nửa trọng lượng. Một lốp xe tốt trên mặt nhựa đường khô có thể cho lực ma sát khoảng 0,8 lần trọng lượng (Chương 4), nên lần hãm phanh này mạnh nhưng chưa phải là phanh khẩn cấp.
 :::
 
-::: figure fig:car-braking-fbd {fig=m1-03-car-braking-fbd width=0.9 alt="Left: a car on a road moves to the right with velocity arrow v and acceleration arrow a to the left. Right: a dot for the car with three force arrows: the weight down, the normal force of the road up with the same length, and the friction of the road to the left."}
-Một ô tô hãm phanh. (a) Ô tô chuyển động sang phải và gia tốc của nó hướng sang trái. (b) Giản đồ lực của vật tự do: trọng lượng $\mathbf{F}_g$ = 11,8 kN, phản lực pháp tuyến $\mathbf{F}_N$ = 11,8 kN và lực ma sát $\mathbf{f}$ = 6,0 kN. Hợp lực là lực ma sát, và nó cùng hướng với $\mathbf{a}$, không cùng hướng với $\mathbf{v}$.
+::: figure fig:car-braking-fbd {fig=m1-03-car-braking-fbd width=1 alt="Left: a car on a road moves to the right with velocity arrow v and acceleration arrow a to the left. Right: a dot for the car with three force arrows: the weight down, the normal force of the road up with the same length, and the friction of the road to the left."}
+Một ô tô hãm phanh. (a) Ô tô chuyển động sang phải và gia tốc của nó hướng sang trái. (b) Giản đồ lực: trọng lượng $\mathbf{F}_g$ = 11,8 kN, phản lực pháp tuyến $\mathbf{F}_N$ = 11,8 kN và lực ma sát $\mathbf{f}$ = 6,0 kN. Hợp lực là lực ma sát, và nó cùng hướng với $\mathbf{a}$, không cùng hướng với $\mathbf{v}$.
 :::
 
 ::: example ex:lift-scale (Cân trong thang máy)
