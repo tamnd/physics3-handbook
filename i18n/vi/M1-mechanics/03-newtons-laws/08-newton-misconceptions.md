@@ -15,7 +15,7 @@ Trước khi học vật lí, phần lớn học sinh và sinh viên có những
 :::
 
 ::: figure fig:misconception-motion-needs-force {fig=m1-03-misconception-motion-needs-force width=1}
-(a) Hình ảnh sai: một "lực của cú đẩy" hướng về phía trước mà thùng hàng mang theo. (b) Các lực tác dụng lên thùng sau cú đẩy. Chỉ có lực ma sát $\mathbf{f}$ nằm ngang, và nó hướng về phía sau, nên tốc độ giảm từ 3 xuống 2 rồi 1 m/s.
+(a) Hình ảnh sai: một "lực của cú đẩy" hướng về phía trước mà thùng hàng mang theo. (b) Các lực tác dụng lên thùng sau cú đẩy. Chỉ có lực ma sát $\mathbf{f}$ nằm ngang, và nó hướng về phía sau, nên tốc độ giảm từ 3 xuống 2 rồi \qty{1}{m/s}.
 :::
 
 ::: misconception mis:constant-force-constant-speed (Lực không đổi cho tốc độ không đổi)
@@ -49,5 +49,5 @@ Trước khi học vật lí, phần lớn học sinh và sinh viên có những
 :::
 
 ::: figure fig:fci-items {fig=m1-03-fci-items width=1}
-Bốn tình huống từ các bài kiểm tra về lực và chuyển động. (a) Một xe tải và một ô tô va chạm: hai lực của cặp bằng nhau và ngược chiều. (b) Một quyển sách nằm yên trên bàn: $\mathbf{F}_g$ và $\mathbf{F}_N$ tác dụng lên cùng một vật, nên chúng không phải một cặp. (c) Một người 60 kg trong thang máy tăng tốc đi lên với 2,0 m/s²: $F_N = 709$ N lớn hơn $F_g = 589$ N. (d) Một quả bóng ở đỉnh của một cú ném thẳng đứng: $v = 0$, và trọng lượng là lực duy nhất.
+Bốn tình huống từ các bài kiểm tra về lực và chuyển động. (a) Một xe tải và một ô tô va chạm: hai lực của cặp bằng nhau và ngược chiều. (b) Một quyển sách nằm yên trên bàn: $\mathbf{F}_g$ và $\mathbf{F}_N$ tác dụng lên cùng một vật, nên chúng không phải một cặp. (c) Một người \qty{60}{kg} trong thang máy tăng tốc đi lên với \qty{2.0}{m/s^2}: $F_N = \qty{709}{N}$ lớn hơn $F_g = \qty{589}{N}$. (d) Một quả bóng ở đỉnh của một cú ném thẳng đứng: $v = 0$, và trọng lượng là lực duy nhất.
 :::

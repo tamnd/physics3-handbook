@@ -16,7 +16,7 @@ Lực là sự đẩy hay sự kéo của một vật thứ hai. Ta đo lực b�
 
 Giản đồ lực vẽ riêng một vật, với một mũi tên cho mỗi lực mà một vật khác tác dụng lên nó. Với các vật nối với nhau, ta vẽ một giản đồ cho mỗi vật, viết định luật 2 cho từng thành phần, và thêm các liên kết của dây và của bề mặt. Với cả một hệ vật, các nội lực triệt tiêu nhau theo từng cặp, và chỉ các ngoại lực làm thay đổi chuyển động của hệ.
 
-Phương trình chuyển động $m\ddot{x} = F(t, x, v)$ giải được bằng tay khi lực chỉ phụ thuộc thời gian, chỉ phụ thuộc vận tốc, hoặc chỉ phụ thuộc vị trí. Một lực đẩy không đổi cùng một lực cản tuyến tính cho $v = v_t(1 - e^{-t/\tau})$, và mô hình này khớp với thời gian từng chặng của một cuộc chạy 100 m trong phạm vi 0,02 s. Với các lực khác, máy tính đi từng bước nhỏ theo thời gian. Sai số của phương pháp Euler giảm theo bước $h$, và sai số của phương pháp điểm giữa giảm theo $h^2$.
+Phương trình chuyển động $m\ddot{x} = F(t, x, v)$ giải được bằng tay khi lực chỉ phụ thuộc thời gian, chỉ phụ thuộc vận tốc, hoặc chỉ phụ thuộc vị trí. Một lực đẩy không đổi cùng một lực cản tuyến tính cho $v = v_t(1 - e^{-t/\tau})$, và mô hình này khớp với thời gian từng chặng của một cuộc chạy \qty{100}{m} trong phạm vi \qty{0.02}{s}. Với các lực khác, máy tính đi từng bước nhỏ theo thời gian. Sai số của phương pháp Euler giảm theo bước $h$, và sai số của phương pháp điểm giữa giảm theo $h^2$.
 
 @fig:summary-three-laws đặt các định luật cạnh nhau.
 
@@ -33,7 +33,7 @@ Ba định luật trong một hình. (a) Định luật 1: khi hợp lực bằn
 | $\mathbf{F}_N$ | phản lực pháp tuyến của một bề mặt | N | @sec:second-law |
 | $\mathbf{f}$ | lực ma sát của một bề mặt | N | @sec:second-law |
 | $\mathbf{a}$ | gia tốc | m/s² | @sec:second-law |
-| N | niutơn, 1 kg m/s² | | @sec:second-law |
+| N | niutơn, \qty{1}{kg m/s^2} | | @sec:second-law |
 | $\mathbf{F}_{\text{A lên B}}$ | lực của vật A tác dụng lên vật B | N | @sec:third-law |
 | $T$ | lực căng của một sợi dây | N | @sec:free-body-diagrams |
 | $\tau$ | hằng số thời gian của lực cản tuyến tính, $m/b$ | s | @sec:equations-of-motion |

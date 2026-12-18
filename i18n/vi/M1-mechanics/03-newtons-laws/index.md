@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: figure fig:opening-cart-tracks {fig=m1-03-opening-cart-tracks width=1 alt="Three curves of speed against time for one toy cart after one push to 1 metre per second. On carpet the speed falls to zero in a little more than one second. On a smooth floor it falls to zero after about seven seconds. On an air track the curve is almost flat."}
-Một cú đẩy, ba mặt sàn. Cùng một xe đồ chơi rời tay với tốc độ 1,0 m/s. Trên thảm, xe dừng sau 1,25 s, còn trên sàn nhẵn, xe dừng sau 6,7 s. Trên đệm khí, xe mất khoảng 1 phần trăm tốc độ khi đi hết đường ray dài 2 m. Các đường cong được tính, không phải đo. Mỗi đường có một gia tốc hãm không đổi (0,80, 0,15 và 0,005 m/s²), cỡ bằng gia tốc mà video quay bằng điện thoại của một xe như vậy cho thấy. Sàn càng nhẵn, tốc độ giảm càng chậm.
+Một cú đẩy, ba mặt sàn. Cùng một xe đồ chơi rời tay với tốc độ \qty{1.0}{m/s}. Trên thảm, xe dừng sau \qty{1.25}{s}, còn trên sàn nhẵn, xe dừng sau \qty{6.7}{s}. Trên đệm khí, xe mất khoảng 1 phần trăm tốc độ khi đi hết đường ray dài \qty{2}{m}. Các đường cong được tính, không phải đo. Mỗi đường có một gia tốc hãm không đổi (0,80, 0,15 và \qty{0.005}{m/s^2}), cỡ bằng gia tốc mà video quay bằng điện thoại của một xe như vậy cho thấy. Sàn càng nhẵn, tốc độ giảm càng chậm.
 :::
 
 Đẩy một xe đồ chơi một lần trên thảm, xe dừng lại sau một hai gang tay. Đẩy nó y như thế trên sàn nhẵn, xe lăn qua cả căn phòng. Đặt một xe trượt lên đệm khí, nơi một lớp không khí mỏng nâng xe khỏi thanh kim loại, xe đến đầu kia với tốc độ gần bằng tốc độ ban đầu. @fig:opening-cart-tracks vẽ tốc độ theo thời gian trong ba trường hợp.
@@ -32,8 +32,8 @@ Hãy trả lời các câu hỏi sau trước khi bắt đầu. Nếu chưa tr�
 
 ::: check chk:ready-newtons-laws
 1. Một quyển sách nằm trên bàn. Vẽ các lực tác dụng lên quyển sách bằng mũi tên, và cho biết vật nào tác dụng mỗi lực. (S14, Chương 8: giản đồ lực ở trường phổ thông.)
-2. Hai lực 3 N và 4 N tác dụng lên một vật và vuông góc với nhau. Tổng của chúng có độ lớn bao nhiêu? (Chương 2 của tập này: tổng các vectơ.)
-3. Một vật chuyển động theo $x(t) = 2t^2 - t$, với $x$ tính bằng mét và $t$ tính bằng giây. Vận tốc và gia tốc của vật tại $t = 1$ s bằng bao nhiêu? (Chương 1 của tập này.)
+2. Hai lực \qty{3}{N} và \qty{4}{N} tác dụng lên một vật và vuông góc với nhau. Tổng của chúng có độ lớn bao nhiêu? (Chương 2 của tập này: tổng các vectơ.)
+3. Một vật chuyển động theo $x(t) = 2t^2 - t$, với $x$ tính bằng mét và $t$ tính bằng giây. Vận tốc và gia tốc của vật tại $t = \qty{1}{s}$ bằng bao nhiêu? (Chương 1 của tập này.)
 4. Giải $\mathrm{d}v/\mathrm{d}t = -v/\tau$ với $v(0) = v_0$, trong đó $\tau$ là một hằng số. (math3:N1, Chương 17: phương trình tách biến.)
 :::
 

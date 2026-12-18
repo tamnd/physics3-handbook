@@ -11,7 +11,7 @@ Before a physics course, most students hold ideas about force that are close to 
 :::
 
 ::: figure fig:misconception-motion-needs-force {fig=m1-03-misconception-motion-needs-force width=1}
-(a) The wrong picture: a forward "force of the push" that the crate carries. (b) The forces on the crate after the push. Only the friction $\mathbf{f}$ is horizontal, and it points back, so the speed falls from 3 to 2 to 1 m/s.
+(a) The wrong picture: a forward "force of the push" that the crate carries. (b) The forces on the crate after the push. Only the friction $\mathbf{f}$ is horizontal, and it points back, so the speed falls from 3 to 2 to \qty{1}{m/s}.
 :::
 
 ::: misconception mis:constant-force-constant-speed (A constant force gives a constant speed)
@@ -45,5 +45,5 @@ Before a physics course, most students hold ideas about force that are close to 
 :::
 
 ::: figure fig:fci-items {fig=m1-03-fci-items width=1}
-Four situations from the tests of force and motion. (a) A truck and a car in a collision: the forces of the pair are equal and opposite. (b) A book at rest on a table: $\mathbf{F}_g$ and $\mathbf{F}_N$ act on the same body, so they are not a pair. (c) A person of 60 kg in a lift that speeds up going up at 2.0 m/s²: $F_N = 709$ N is larger than $F_g = 589$ N. (d) A ball at the top of a vertical throw: $v = 0$, and its weight is the only force.
+Four situations from the tests of force and motion. (a) A truck and a car in a collision: the forces of the pair are equal and opposite. (b) A book at rest on a table: $\mathbf{F}_g$ and $\mathbf{F}_N$ act on the same body, so they are not a pair. (c) A person of \qty{60}{kg} in a lift that speeds up going up at \qty{2.0}{m/s^2}: $F_N = \qty{709}{N}$ is larger than $F_g = \qty{589}{N}$. (d) A ball at the top of a vertical throw: $v = 0$, and its weight is the only force.
 :::
