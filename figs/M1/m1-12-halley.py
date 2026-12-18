@@ -17,7 +17,7 @@ A, E = H["a_au"], H["e"]
 assert abs(A * (1 - E) - H["q_au"]) < 1e-6 and abs(A * (1 + E) - H["Q_au"]) < 1e-6
 PL = DATA["planets"]
 
-ALT = ("A very long, thin ellipse that reaches from just inside the orbit of the Earth, on the right, to beyond the "
+ALT = ("A long, thin ellipse that reaches from a little inside the orbit of the Earth, on the right, to beyond the "
        "orbit of Neptune, on the left. Circles for the orbits of the Earth, Mars, Jupiter, Saturn, Uranus and Neptune "
        "are centred on the Sun near the right end of the ellipse.")
 

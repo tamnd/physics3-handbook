@@ -1,3 +1,4 @@
 # The labels of figs/M1/m1-12-kepler-ellipse.py in Vietnamese.
 'fast near the focus': 'nhanh khi gần tiêu điểm'
 'slow far away': 'chậm khi ở xa'
+'An ellipse with the attracting body at the right-hand focus. Three shaded slices start at the focus: a short wide one at the near end, one on the upper side, and a long thin one at the far end. Each slice is swept in the same time and has the same area. Dots on the ellipse at equal steps of time are far apart near the focus and close together at the far end.': 'Một elip có vật hút ở tiêu điểm bên phải. Ba hình quạt tô màu xuất phát từ tiêu điểm: một hình ngắn rộng ở đầu gần, một hình ở phía trên, và một hình dài hẹp ở đầu xa. Mỗi hình quạt được quét trong cùng một thời gian và có cùng diện tích. Các chấm trên elip cách nhau những khoảng thời gian bằng nhau thì thưa ở gần tiêu điểm và dày ở đầu xa.'

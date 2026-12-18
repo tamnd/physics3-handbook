@@ -1,7 +1,7 @@
 ---
 title: Lực xuyên tâm
 source: content/M1-mechanics/12-orbits/02-central-forces.md
-source_hash: "7c13da99"
+source_hash: "2d5d85c4"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ và $\mathbf{L}$ giữ nguyên độ lớn và hướng của nó mãi mãi.
 
 Hướng của $\mathbf{L}$ cho mặt phẳng. Vectơ $\mathbf{L} = \mathbf{r} \times m\mathbf{v}$ vuông góc với $\mathbf{r}$, nên $\mathbf{r} \cdot \mathbf{L} = 0$ ở mọi thời điểm. Khi $\mathbf{L}$ cố định, điều này nói rằng $\mathbf{r}$ luôn nằm trong một mặt phẳng: mặt phẳng đi qua $O$ và vuông góc với $\mathbf{L}$. Vận tốc cũng nằm trong mặt phẳng đó. @fig:central-force-plane vẽ mặt phẳng này. Nếu $\mathbf{L} = \mathbf{0}$, vận tốc hướng dọc theo $\mathbf{r}$, và vật chuyển động trên một đường thẳng qua $O$. Đó là một chuyển động rơi hay đi lên, không phải một quỹ đạo, và ta gác nó sang một bên.
 
-::: figure fig:central-force-plane {fig=m1-12-central-force-plane width=0.7}
+::: figure fig:central-force-plane {fig=m1-12-central-force-plane width=0.7 alt="A tilted plane seen in perspective, with the centre O on it. An arrow r goes from O to the body, an arrow v starts at the body along the plane, and a short arrow F points from the body back toward O. An arrow L stands up from O at right angles to the plane."}
 Động lượng góc $\mathbf{L}$ đối với tâm $O$ cố định, nên vị trí $\mathbf{r}$ và vận tốc $\mathbf{v}$ luôn nằm trong mặt phẳng đi qua $O$ và vuông góc với $\mathbf{L}$. Lực $\mathbf{F}$ hướng ngược dọc theo $\mathbf{r}$ và không có mômen đối với $O$.
 :::
 
@@ -53,7 +53,7 @@ $$ \mathbf{v} = \dot r\,\hat{\mathbf{r}} + r\dot\theta\,\hat{\boldsymbol\theta},
 $$ \mathbf{a} = \left( \ddot r - r\dot\theta^2 \right) \hat{\mathbf{r}} + \left( 2\dot r\dot\theta + r\ddot\theta \right) \hat{\boldsymbol\theta}. $$ {#eq:polar-acceleration}
 Thành phần xuyên tâm của vận tốc, $\dot r$, cho biết vật ra xa $O$ nhanh đến mức nào. Thành phần ngang, $r\dot\theta$, cho biết vật đi vòng quanh $O$ nhanh đến mức nào. Trong gia tốc, số hạng $-r\dot\theta^2$ là gia tốc hướng tâm của Chương 2, và thành phần ngang bằng $(1/r)\,\mathrm{d}(r^2\dot\theta)/\mathrm{d}t$, như bạn có thể kiểm tra bằng quy tắc đạo hàm của tích. @fig:polar-velocity (a) vẽ hai thành phần của $\mathbf{v}$.
 
-::: figure fig:polar-velocity {fig=m1-12-polar-velocity width=0.9}
+::: figure fig:polar-velocity {fig=m1-12-polar-velocity width=0.9 alt="Two panels. Left: an arrow r from the centre O to the body at angle theta, two short unit arrows at the body, one outward and one at right angles to it, and the velocity v split into a radial part and a transverse part drawn as a dashed rectangle; a force arrow F points back to O. Right: a thin shaded triangle with its tip at O, sides of length r, and a small angle d theta; the far side has length r d theta."}
 (a) Vận tốc của vật trong tọa độ cực: thành phần xuyên tâm $\dot r\,\hat{\mathbf{r}}$ và thành phần ngang $r\dot\theta\,\hat{\boldsymbol\theta}$ cộng lại thành $\mathbf{v}$. Lực $\mathbf{F}$ hướng về $O$. (b) Trong một khoảng thời gian ngắn $\mathrm{d}t$, bán kính quay một góc $\mathrm{d}\theta$ và quét một tam giác hẹp có đáy $r$ và chiều cao $r\,\mathrm{d}\theta$, diện tích $\mathrm{d}A = \tfrac12 r^2\,\mathrm{d}\theta$.
 :::
 
@@ -75,7 +75,7 @@ Diện tích quét được chỉ phụ thuộc vào độ dài của khoảng t
 
 Đây là định luật II Kepler, và nó đúng với mọi lực xuyên tâm, không chỉ với lực hấp dẫn. Ta gọi nó là **định luật diện tích**. @fig:law-of-areas-any-force kiểm tra nó với hai lực. Lực thứ nhất là lực hấp dẫn, với tâm lực ở một tiêu điểm của elip. Lực thứ hai là lực đàn hồi $-k\mathbf{r}$. Quỹ đạo của nó cũng là elip, nhưng tâm lực ở tâm của elip. Trong cả hai trường hợp, các hình quạt quét trong những khoảng thời gian bằng nhau có diện tích bằng nhau.
 
-::: figure fig:law-of-areas-any-force {fig=m1-12-law-of-areas-any-force width=1.0}
+::: figure fig:law-of-areas-any-force {fig=m1-12-law-of-areas-any-force width=1.0 alt="Two orbits with dots at equal steps of time. Left: an ellipse with the centre of force at a focus near the right end; two shaded slices from the focus have the same area. Right: an ellipse with the centre of force at its centre, the orbit of a body on a spring; two shaded slices from the centre also have the same area."}
 Định luật diện tích với hai lực xuyên tâm. Các chấm cách nhau những bước thời gian bằng nhau, mỗi bước bằng một phần mười sáu chu kì, và mỗi hình quạt tô màu ứng với hai bước. (a) Lực hấp dẫn, $F \propto 1/r^2$: tâm lực ở một tiêu điểm. (b) Một lò xo, $F \propto r$: quỹ đạo là một elip có tâm lực ở tâm của nó. Trong mỗi hình, hai hình quạt có diện tích bằng nhau.
 :::
 
@@ -87,7 +87,7 @@ Lean kiểm tra định luật diện tích cho một đơn vị khối lượng
 
 Định luật diện tích cho tốc độ dọc theo quỹ đạo. Gần điểm cận tâm, $r$ nhỏ, nên $\dot\theta = L/(mr^2)$ lớn: vật chuyển động nhanh. Gần điểm viễn tâm, nó chuyển động chậm. @fig:kepler-ellipse vẽ các hình quạt ứng với những khoảng thời gian bằng nhau ở ba chỗ.
 
-::: figure fig:kepler-ellipse {fig=m1-12-kepler-ellipse width=0.8 interactive=kepler-ellipse}
+::: figure fig:kepler-ellipse {fig=m1-12-kepler-ellipse width=0.8 interactive=kepler-ellipse alt="An ellipse with the attracting body at the right-hand focus. Three shaded slices start at the focus: a short wide one at the near end, one on the upper side, and a long thin one at the far end. Each slice is swept in the same time and has the same area. Dots on the ellipse at equal steps of time are far apart near the focus and close together at the far end."}
 Một quỹ đạo với $e = 0{,}6$ và tiêu điểm $F$. Các chấm cách nhau một phần hai mươi chu kì. Ba hình quạt $A_1$, $A_2$ và $A_3$, mỗi hình được quét trong một phần mười chu kì, và diện tích của chúng bằng nhau: ngắn và rộng ở gần tiêu điểm, dài và hẹp ở xa. Trên trang web, vật chuyển động trên elip với tốc độ theo định luật diện tích, và diện tích quét được lớn dần phía sau nó.
 :::
 
@@ -95,7 +95,7 @@ Tại hai đầu của trục lớn, điểm cận tâm và điểm viễn tâm,
 $$ r_p v_p = r_a v_a. $$ {#eq:apsides}
 Ở điểm cận tâm, vật nhanh hơn $r_a/r_p = (1 + e)/(1 - e)$ lần.
 
-::: figure fig:apsides {fig=m1-12-apsides width=0.75}
+::: figure fig:apsides {fig=m1-12-apsides width=0.75 alt="An ellipse with the attracting body at the right focus. At the nearest point, on the right, a long arrow v_p points straight up; at the farthest point, on the left, a short arrow v_a points straight down. Dashed lines from the focus mark the distances r_p and r_a, at right angles to the arrows."}
 Một quỹ đạo với $e = 0{,}4$. Tại điểm cận tâm và tại điểm viễn tâm, vận tốc vuông góc với bán kính kẻ từ tiêu điểm $F$, nên $L = m r_p v_p = m r_a v_a$. Độ dài của các mũi tên bằng các tốc độ.
 :::
 

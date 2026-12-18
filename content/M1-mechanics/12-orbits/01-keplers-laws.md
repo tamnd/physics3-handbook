@@ -22,7 +22,7 @@ For an elliptical orbit, the semi-major axis $a$ takes the place of $r$.
 
 Kepler wrote the third law in 1619 as a proportion [@kepler1619]. The square of the period of a planet is proportional to the cube of the size of its orbit, with the same constant for all the planets. Newton's gravitation gives the constant. For a circular orbit you can find it as in Chapter 11. The force $GMm/r^2$ supplies the centripetal force $m(2\pi/T)^2 r$, and $m$ cancels. @fig:kepler-three-laws shows one picture for each law.
 
-::: figure fig:kepler-three-laws {fig=m1-12-kepler-three-laws width=1.0}
+::: figure fig:kepler-three-laws {fig=m1-12-kepler-three-laws width=1.0 alt="Three panels. Left: an ellipse with the Sun at one focus, away from the centre; the other focus is empty. Middle: the same ellipse with two shaded slices from the Sun, a short wide one and a long thin one, swept in the same time and with the same area. Right: a graph of the period squared against the semi-major axis cubed for Mercury, Venus, the Earth and Mars; the four points lie on a straight line through the origin."}
 Kepler's three laws. (a) An orbit is an ellipse with the Sun at one focus $S$; the other focus $F'$ is empty, and $C$ is the centre. (b) The two shaded sectors are swept in the same time and have the same area. (c) $T^2$ in years squared against $a^3$ in astronomical units cubed for Mercury, Venus, the Earth and Mars: the points lie on one line through the origin.
 :::
 
@@ -42,7 +42,7 @@ An ellipse is the set of points whose distances to two fixed points, the foci, a
 $$ e = \frac{c}{a} $$ {#eq:eccentricity-def}
 is the **eccentricity**. A circle has $e = 0$, and a long, thin ellipse has $e$ close to 1. @fig:ellipse-geometry names the parts.
 
-::: figure fig:ellipse-geometry {fig=m1-12-ellipse-geometry width=0.8}
+::: figure fig:ellipse-geometry {fig=m1-12-ellipse-geometry width=0.8 alt="An ellipse with its long axis across. The focus F is to the right of the centre C and the other focus F' to the left. Braces and dashed lines mark the semi-major axis a, the semi-minor axis b, the distance a e from C to F, the nearest distance r_p and the farthest distance r_a, and the half-width p straight above F. A line r from F to a point on the ellipse makes the angle theta with the axis."}
 The parts of an elliptical orbit, here with $e = 0.6$. The attracting body is at the focus $F$, and $F'$ is the empty focus. $C$ is the centre, $a$ the semi-major axis, $b$ the semi-minor axis, and $ae$ the distance from the centre to a focus. The nearest point is at $r_p = a(1 - e)$ from $F$ and the farthest at $r_a = a(1 + e)$. The semi-latus rectum $p$ is the distance from $F$ to the orbit at right angles to the major axis. A point of the orbit is at the distance $r$ and the angle $\theta$ from $F$.
 :::
 
@@ -53,13 +53,13 @@ For orbits we measure from the focus, not from the centre. Put the attracting bo
 $$ r = \frac{p}{1 + e\cos\theta}, \qquad p = a(1 - e^2). $$ {#eq:ellipse-polar}
 At $\theta = 0$ this gives $r_p = p/(1 + e)$, at $\theta = \pi$ it gives $r_a = p/(1 - e)$, and at $\theta = \pm\pi/2$ it gives $r = p$. math3:S24, Chapters 5 and 7, derives @eq:ellipse-polar from the definition with two foci. In Section 12.4 the same equation comes out of Newton's second law.
 
-Mars shows how hard it was to see the ellipse. Horizons gives $r_p = 1.381\ \mathrm{au}$ and $r_a = 1.665\ \mathrm{au}$ for its last full orbit. So $a = (r_p + r_a)/2 = 1.523\ \mathrm{au}$ and $e = (r_a - r_p)/(r_a + r_p) = 0.0933$. The ellipse is flattened by $1 - b/a = 1 - \sqrt{1 - e^2} = 0.0044$, less than half a percent, which the eye cannot see in @fig:opening-mars-ellipse. But the Sun is off the centre by $ae = 0.142\ \mathrm{au}$, 9 percent of $a$. The offset of the focus is of first order in $e$ and the flattening is of second order. This is why a circle with the Sun moved off its centre came so close to Tycho's data, and why it still missed by 8 minutes of arc.
+Mars shows how hard it was to see the ellipse. For its orbit on 1 January 2025, Horizons gives $r_p = 1.3814\ \mathrm{au}$ and $r_a = 1.6661\ \mathrm{au}$. So $a = (r_p + r_a)/2 = 1.5237\ \mathrm{au}$ and $e = (r_a - r_p)/(r_a + r_p) = 0.0934$. The ellipse is flattened by $1 - b/a = 1 - \sqrt{1 - e^2} = 0.0044$, less than half a percent, which the eye cannot see in @fig:opening-mars-ellipse. But the Sun is off the centre by $ae = 0.142\ \mathrm{au}$, 9 percent of $a$. The offset of the focus is of first order in $e$ and the flattening is of second order. This is why a circle with the Sun moved off its centre came so close to Tycho's data, and why it still missed by 8 minutes of arc.
 
 ## The third law in the data {#sec:third-law-data}
 
 The planets span a factor of 78 in $a$ and of 680 in $T$. To see a power law over such a range, plot $\log T$ against $\log a$. If $T^2 = K a^3$, then $\log T = \tfrac32 \log a + \tfrac12 \log K$, a straight line with the slope $3/2$. @fig:t2-a3-planets (a) shows the eight planets on such a line.
 
-::: figure fig:t2-a3-planets {fig=m1-12-t2-a3-planets width=1.0}
+::: figure fig:t2-a3-planets {fig=m1-12-t2-a3-planets width=1.0 alt="Two graphs against the logarithm of the semi-major axis. Left: the logarithm of the period; the eight planets lie on a straight line of slope three halves. Right: the small departure of a cubed over T squared from the value for the Sun with no planet mass, in thousandths, with error bars. The four inner planets sit on zero. The four giant planets sit about one to two thousandths above zero, near hollow marks that give the masses of the planets as a fraction of the mass of the Sun."}
 Kepler's third law for the eight planets, from the orbital elements of JPL Horizons [@park2021; @horizons2026]. (a) The period against the semi-major axis on logarithmic scales; the dashed line has the slope 3/2. (b) What is left over: the quantity $4\pi^2a^3/(T^2 \cdot GM_\odot) - 1$, in thousandths. The error bars are one standard error of the mean over the span of the data. The inner planets sit on zero. The giant planets sit 0.6 to 1.7 thousandths above zero, near the hollow marks. Each hollow mark gives the mass of the planet and of the planets inside its orbit, as a fraction of the mass of the Sun.
 :::
 

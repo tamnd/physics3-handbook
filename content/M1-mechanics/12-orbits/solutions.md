@@ -31,3 +31,123 @@ title: Solutions
 3. $e = \lvert 0.81 - 1 \rvert = 0.19$. The launch point is the apoapsis, and the least distance is $r_p = a(1 - e) = r_0(1 - e)/(2 - k^2) = 0.81\,r_0/1.19 = 0.681\,r_0$. For $r_0 = 6678\ \mathrm{km}$ this is 4546 km, less than the radius of the Earth: the body hits the ground.
 4. At that speed $E = \tfrac12 mv^2 - GMm/r = 0$, so @eq:eccentricity-energy gives $e = 1$: a parabola. The energy depends on the speed and on $r$, not on the direction of the velocity, so every direction gives a parabola. The only exception is a launch straight up or down, with $L = 0$, where the body moves on a line.
 :::
+
+## Problems
+
+::: answer exr:venus-period
+$T = 224.69\ \mathrm{d}$, which agrees with the measured 224.70 d to 0.01 d.
+:::
+
+::: solution exr:venus-period
+As in @ex:mars-period, $T = T_\oplus (a/a_\oplus)^{3/2}$. Here $0.7233^{3/2} = 0.615\,15$, so $T = 365.256\ \mathrm{d} \times 0.615\,15 = 224.69\ \mathrm{d}$.
+:::
+
+::: answer exr:ganymede-jupiter
+(a) $GM = 1.266 \times 10^{17}\ \mathrm{m^3/s^2}$. (b) $M = 1.896 \times 10^{27}\ \mathrm{kg}$. (c) About 318 times the mass of the Earth.
+:::
+
+::: solution exr:ganymede-jupiter
+(a) In SI units $r = 1.070 \times 10^9\ \mathrm{m}$ and $T = 7.155 \times 86\,400\ \mathrm{s} = 6.182 \times 10^5\ \mathrm{s}$. Then $GM = \frac{4\pi^2 r^3}{T^2} = \frac{39.48 \times 1.225 \times 10^{27}}{3.822 \times 10^{11}} = 1.266 \times 10^{17}\ \mathrm{m^3/s^2}$. (b) $M = GM/G = 1.896 \times 10^{27}\ \mathrm{kg}$. The value from the tracking of spacecraft is $1.898 \times 10^{27}\ \mathrm{kg}$ [@horizons2026]. The gap of 0.1 percent is inside the rounding of $r$ to four digits, which enters as $r^3$. (c) $1.896 \times 10^{27}/5.972 \times 10^{24} = 317.5$.
+:::
+
+::: answer exr:mercury-apsides
+(a) $a = 0.3871\ \mathrm{au}$ and $e = 0.2056$. (b) $b = 0.3788\ \mathrm{au}$ and $p = 0.3707\ \mathrm{au}$. (c) $v_p/v_a = 1.518$. (d) $T = 87.97\ \mathrm{d}$.
+:::
+
+::: solution exr:mercury-apsides
+(a) $a = (r_p + r_a)/2 = 0.7742/2 = 0.3871\ \mathrm{au}$ and $e = (r_a - r_p)/(r_a + r_p) = 0.1592/0.7742 = 0.2056$. (b) @eq:semi-minor-axis gives $b = 0.3871\sqrt{1 - 0.04228} = 0.3788\ \mathrm{au}$, and @eq:ellipse-polar gives $p = a(1 - e^2) = 0.3707\ \mathrm{au}$. The minor axis is only 2 percent shorter than the major axis, although the Sun is $ae = 0.080\ \mathrm{au}$ from the centre. (c) By @eq:apsides, $v_p/v_a = r_a/r_p = 0.4667/0.3075 = 1.518$. (d) $T = 365.256\ \mathrm{d} \times 0.3871^{3/2} = 87.97\ \mathrm{d}$. The measured period is 87.97 d.
+:::
+
+::: answer exr:free-body-areas
+Each triangle has the area $\tfrac12 d\,v\,\Delta t$, so the line from $O$ sweeps $\tfrac12 dv$ per second. This is $L/(2m)$, because $L = mvd$.
+:::
+
+::: solution exr:free-body-areas
+The body moves the same distance $v\,\Delta t$ in each step, so each triangle has a base of length $v\,\Delta t$ on the line. All the triangles have their third corner at $O$, so all have the same height $d$. The area of each is $\tfrac12 \times v\,\Delta t \times d$. The angular momentum about $O$ is $\lvert \mathbf{r} \times m\mathbf{v} \rvert = mvd$, because $d$ is the lever arm of the momentum. So $L/(2m) = \tfrac12 vd$, as @eq:areal-velocity says. A zero force is a central force with $f(r) = 0$, so the law of areas must hold. Newton started his proof of the law from this case (@fig:newton-prop1).
+:::
+
+::: answer exr:earth-areal-rate
+(a) $2.23 \times 10^{15}\ \mathrm{m^2/s}$. (b) $\tfrac12 rv = 2.23 \times 10^{15}\ \mathrm{m^2/s}$, the same to 0.02 percent. (c) $L = 2.66 \times 10^{40}\ \mathrm{kg\,m^2/s}$.
+:::
+
+::: solution exr:earth-areal-rate
+(a) In one year the line sweeps the whole circle, of area $\pi r^2 = 7.031 \times 10^{22}\ \mathrm{m^2}$. The year has $365.26 \times 86\,400 = 3.156 \times 10^7\ \mathrm{s}$, so the rate is $2.228 \times 10^{15}\ \mathrm{m^2/s}$. (b) $\tfrac12 \times 1.496 \times 10^{11} \times 2.978 \times 10^4 = 2.228 \times 10^{15}\ \mathrm{m^2/s}$. (c) By @eq:areal-velocity, $L = 2m\,\mathrm{d}A/\mathrm{d}t = 2 \times 5.97 \times 10^{24} \times 2.228 \times 10^{15} = 2.66 \times 10^{40}\ \mathrm{kg\,m^2/s}$.
+:::
+
+::: answer exr:comet-bound
+(a) $E/m = -1.34 \times 10^7\ \mathrm{J/kg}$, so the comet is bound. (b) $1.12\ \mathrm{au}$ and $65\ \mathrm{au}$. (c) $a = 33.2\ \mathrm{au}$, $e = 0.966$ and $T = 191$ years.
+:::
+
+::: solution exr:comet-bound
+(a) $r = 2.244 \times 10^{11}\ \mathrm{m}$. The kinetic term is $\tfrac12 v^2 = 5.780 \times 10^8\ \mathrm{J/kg}$ and the potential term is $-GM_\odot/r = -5.914 \times 10^8\ \mathrm{J/kg}$. Their sum is $E/m = -1.34 \times 10^7\ \mathrm{J/kg}$. It is negative, so by @der:bound-orbit the comet does not escape. The sum is a small difference of two large terms: a speed only 1.1 percent higher makes it positive.
+
+(b) Only the part of $\mathbf{v}$ across the radius counts for $L$: $L/m = rv\sin 60° = 6.607 \times 10^{15}\ \mathrm{m^2/s}$. Divide @eq:turning-points by $m$ and solve the quadratic in $r$. The roots are $1.674 \times 10^{11}\ \mathrm{m} = 1.12\ \mathrm{au}$ and $9.77 \times 10^{12}\ \mathrm{m} = 65.3\ \mathrm{au}$. Because $E$ is a small difference of large terms, the greatest distance carries only about two good digits.
+
+(c) $a = (r_p + r_a)/2 = 33.2\ \mathrm{au}$ and $e = (r_a - r_p)/(r_a + r_p) = 0.966$. The third law with $a$ gives $T = 33.2^{3/2} = 191$ years. The comet goes out past the orbit of Neptune, like a comet of the family of Halley (@fig:halley).
+:::
+
+::: answer exr:conic-force-law
+$f(r) = -L^2/(mpr^2)$: an attraction toward the focus that falls as $1/r^2$, for every value of $e$.
+:::
+
+::: solution exr:conic-force-law
+On the orbit $u = 1/r = (1 + e\cos\theta)/p$, so $u'' = -e\cos\theta/p$ and $u'' + u = 1/p$. The Binet equation then says $-m f/(L^2u^2) = 1/p$, so
+$$ f = -\frac{L^2u^2}{mp} = -\frac{L^2}{mp\,r^2}. $$
+The eccentricity drops out. Every conic about a focus, the circle, the ellipse, the parabola and the hyperbola, needs the same inverse square law. With $p = L^2/(GMm^2)$ from @eq:orbit, $f = -GMm/r^2$, which is gravity. Newton's Proposition 11 is this result for the ellipse [@newton1687].
+:::
+
+::: answer exr:eccentricity-vector-satellite
+(a) $\mathbf{e} = (0.0684, -0.1370)$, so $e = 0.153$, and the periapsis is at $-63.5°$ from the $x$ axis. (b) $p = 7479\ \mathrm{km}$, $r_p = 6486\ \mathrm{km}$ and $r_a = 8831\ \mathrm{km}$. (c) No: the periapsis is only 115 km above the ground.
+:::
+
+::: solution exr:eccentricity-vector-satellite
+(a) The orbit is in the $xy$ plane, so $\mathbf{L} = m\,h\,\hat{\mathbf{z}}$ with $h = xv_y - yv_x = 7.0 \times 10^6 \times 7800 = 5.46 \times 10^{10}\ \mathrm{m^2/s}$. Then $\mathbf{v} \times \mathbf{L}/m = h\,(v_y, -v_x, 0)$, and $\mathbf{e} = \frac{h}{GM_\oplus}(v_y, -v_x) - (1, 0) = (1.0684 - 1, -0.1370) = (0.0684, -0.1370)$. Its size is $e = 0.153$, and it points at $\arctan(-0.1370/0.0684) = -63.5°$. The eccentricity vector points at the periapsis, so the satellite is 63.5° past its periapsis. Its radial speed $v_x = +1.00\ \mathrm{km/s}$ is outward, which agrees: after the periapsis, $r$ grows.
+
+(b) $p = h^2/GM_\oplus = 7479\ \mathrm{km}$. Then $r_p = p/(1 + e) = 6486\ \mathrm{km}$ and $r_a = p/(1 - e) = 8831\ \mathrm{km}$.
+
+(c) $r_p - R_\oplus = 115\ \mathrm{km}$. The satellite dips into the thick air once per orbit and loses energy there each time. Its orbit decays fast, and it comes down soon.
+:::
+
+::: answer exr:hyperbola-turn
+(a) $\theta_\infty = \pm 131.8°$. (b) $\delta = 83.6°$. (c) $e = \sqrt2$.
+:::
+
+::: solution exr:hyperbola-turn
+(a) $r$ goes to infinity where $1 + e\cos\theta = 0$, so $\cos\theta_\infty = -1/e = -0.667$ and $\theta_\infty = \pm 131.8°$. The body comes in along one asymptote and leaves along the other.
+
+(b) Far away, the incoming body is at the angle $-\theta_\infty$ and moves toward the planet, along $-\hat{\mathbf{r}}$ there. The outgoing body is at $+\theta_\infty$ and moves away, along $+\hat{\mathbf{r}}$. The two radial directions are $360° - 2\theta_\infty$ apart, so the velocity turns by $\delta = 180° - (360° - 2\theta_\infty) = 2\theta_\infty - 180°$. Now write $\theta_\infty = 90° + \beta$. Then $\cos\theta_\infty = -\sin\beta = -1/e$, so $\beta = \arcsin(1/e)$ and $\delta = 2\beta = 2\arcsin(1/e)$. For $e = 1.5$, $\delta = 2 \times 41.8° = 83.6°$.
+
+(c) $\delta = 90°$ needs $\arcsin(1/e) = 45°$, so $e = \sqrt2 = 1.414$. A smaller $e$, a slower or a closer flyby, turns the path more.
+:::
+
+::: answer exr:spring-orbit
+(a) $U_\text{eff} = L^2/(2mr^2) + \tfrac12 kr^2$, which grows without limit at both ends, so each orbit stays between two turning points. (b) $r_c^4 = L^2/(mk)$. (c) $\omega_r = 2\sqrt{k/m}$, twice the angular speed $\sqrt{k/m}$ on the circle. The orbit is a closed ellipse with its centre at $O$.
+:::
+
+::: hint exr:spring-orbit
+The force $-kr$ has the potential energy $\tfrac12 kr^2$. Add the barrier $L^2/(2mr^2)$ of @eq:effective-potential. For (c), near a minimum the radial motion is that of a mass on a spring with the stiffness $U_\text{eff}''(r_c)$, so $\omega_r^2 = U_\text{eff}''(r_c)/m$. For the shape, write the equation of motion in $x$ and $y$.
+:::
+
+::: solution exr:spring-orbit
+(a) For each value of $E$ the line $E$ meets the well at two points, as in @fig:exr-spring-orbit, and no energy lets the body go to infinity.
+
+(b) $U_\text{eff}'(r) = -L^2/(mr^3) + kr = 0$ gives $r_c^4 = L^2/(mk)$.
+
+(c) $U_\text{eff}'' = 3L^2/(mr^4) + k$, which is $3k + k = 4k$ at $r_c$. So $\omega_r = \sqrt{4k/m} = 2\sqrt{k/m}$. On the circle, $\dot\theta = L/(mr_c^2) = \sqrt{k/m}$. The radius makes two full oscillations in each turn, so $r$ is least twice and greatest twice per turn. The least values are half a turn apart, as on an ellipse with its centre at $O$, not at a focus. The equations $m\ddot x = -kx$ and $m\ddot y = -ky$ confirm it: $x$ and $y$ oscillate at the same frequency, and the path that they trace together is an ellipse centred at $O$. The force $-k\mathbf{r}$ and the inverse square law are the only central forces for which every bound orbit closes (Bertrand's theorem, 1873).
+:::
+
+::: answer exr:circle-through-centre
+(a) $r = 2R\cos\theta$. (b) $f(r) = -8L^2R^2/(mr^5)$, an attraction that falls as $1/r^5$. (c) $v = 2LR/(mr^2)$, which grows without limit as $r$ goes to zero.
+:::
+
+::: hint exr:circle-through-centre
+The angle in a half circle is a right angle (Thales). With $u = \sec\theta/(2R)$ you need $(\sec\theta)'' = 2\sec^3\theta - \sec\theta$. For the speed, use $v^2 = \dot r^2 + r^2\dot\theta^2 = (L/m)^2 (u'^2 + u^2)$.
+:::
+
+::: solution exr:circle-through-centre
+(a) $OD$ is a diameter of length $2R$, so the angle $OPD$ is a right angle. In the right triangle $OPD$, $OP = OD\cos\theta$, so $r = 2R\cos\theta$.
+
+(b) $u = \sec\theta/(2R)$ and $u'' = (2\sec^3\theta - \sec\theta)/(2R)$. So $u'' + u = \sec^3\theta/R = 8R^2u^3$. The Binet equation for a general force gives $-mf/(L^2u^2) = 8R^2u^3$, so $f = -8L^2R^2u^5/m = -8L^2R^2/(mr^5)$.
+
+(c) $u' = \sec\theta\tan\theta/(2R)$, and $u'^2 + u^2 = \sec^4\theta/(4R^2) = 4R^2u^4$. So $v = (L/m) \times 2Ru^2 = 2LR/(mr^2)$. Near $O$ the speed and the force both grow without limit. No real force does this, so the model fails before the body comes to $O$.
+:::

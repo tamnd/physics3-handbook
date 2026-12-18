@@ -1,7 +1,7 @@
 ---
 title: Thế năng hiệu dụng
 source: content/M1-mechanics/12-orbits/03-effective-potential.md
-source_hash: "86367e45"
+source_hash: "1c6d4560"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Góc $\theta$ đã biến mất. Còn lại các hằng số $E$ và $L$, và bi
 $$ U_\text{eff}(r) = \frac{L^2}{2mr^2} - \frac{GMm}{r}. $$ {#eq:effective-potential}
 Đây là **thế năng hiệu dụng** của quỹ đạo. Nó có hai số hạng. Số hạng thứ hai là lực hút của hấp dẫn. Số hạng thứ nhất là động năng của chuyển động quanh tâm, viết thành hàm của $r$ khi $L$ cố định. Nó tăng không giới hạn khi $r \to 0$. Một vật có $L \ne 0$ không thể đến được tâm, vì ở gần tâm nó sẽ cần một động năng theo phương ngang lớn hơn năng lượng mà nó có. Ta gọi số hạng này là hàng rào động lượng góc. @fig:effective-potential vẽ hai số hạng và tổng của chúng.
 
-::: figure fig:effective-potential {fig=m1-12-effective-potential width=0.85 interactive=effective-potential}
+::: figure fig:effective-potential {fig=m1-12-effective-potential width=0.85 interactive=effective-potential alt="A graph of energy against distance r. A solid curve, the effective potential, falls steeply from the top, reaches a minimum at r0 and rises slowly toward zero. Two dashed curves show its parts: a positive one that grows near r = 0 and a negative one. Four horizontal lines show energies: a positive one that meets the curve once, the zero line that meets it once, a negative one that meets it twice at r_p and r_a, and the line through the minimum."}
 Thế năng hiệu dụng $U_\text{eff}$ (nét liền) là tổng của hàng rào $L^2/(2mr^2)$ và lực hút $-GMm/r$ (nét đứt). Bốn mức năng lượng cho bốn loại quỹ đạo. Với $E > 0$ và $E = 0$, vật có một điểm quay lui và đi ra xa vô cùng. Với $E_\text{min} < E < 0$, nó chuyển động giữa hai điểm quay lui $r_p$ và $r_a$. Với $E = E_\text{min}$, nó luôn ở $r_0$, trên một đường tròn. Trên trang web, bạn kéo đường năng lượng và chọn $L$; các điểm quay lui di chuyển, và một hình thứ hai vẽ quỹ đạo.
 :::
 
@@ -57,7 +57,7 @@ Một vật có năng lượng âm không bao giờ đi xa tâm hơn khoảng c�
 
 Với một quỹ đạo có $L \ne 0$, giới hạn trong @eq:bound-orbit không đạt được, vì số hạng hàng rào cộng thêm vào năng lượng. Nó đạt được khi $L = 0$: một vật rơi thẳng xuống từ trạng thái nghỉ tại $r$ có $E = -GMm/r$. @fig:radial-motion vẽ một quỹ đạo liên kết dưới dạng một chuyển động theo $r$: nó dao động giữa $r_p$ và $r_a$ một lần trong mỗi vòng quanh tâm, nhanh ở gần $r_p$ và chậm ở gần $r_a$.
 
-::: figure fig:radial-motion {fig=m1-12-radial-motion width=0.9}
+::: figure fig:radial-motion {fig=m1-12-radial-motion width=0.9 alt="Two panels. Left: a graph of r against t, a wave that stays between two dashed lines r_p and r_a; its dips are sharp and its tops are broad. Right: an ellipse between two dashed circles centred on the attracting body, touching the inner circle at one point and the outer circle at the opposite point."}
 Một quỹ đạo liên kết với $e = 0{,}5$. (a) Khoảng cách $r$ theo thời gian $t$ trong hai chu kì $T$. Nó dao động giữa hai điểm quay lui $r_p$ và $r_a$, với những chỗ trũng nhọn tại $r_p$, nơi vật chuyển động nhanh, và những đỉnh rộng tại $r_a$. (b) Cũng quỹ đạo đó trong mặt phẳng. Nó nằm trong vành khăn giữa hai đường tròn bán kính $r_p$ và $r_a$, và chạm mỗi đường tròn một lần trong mỗi vòng.
 :::
 
@@ -81,7 +81,7 @@ Căn bậc hai bằng $7{,}939 \times 10^{13}\ \mathrm{m^3/s^2}$, và hai nghi�
 $$ -\frac{L^2}{mr^3} + \frac{GMm}{r^2} = 0, \qquad r_0 = \frac{L^2}{GMm^2}. $$ {#eq:circular-radius}
 Với mỗi $L$ có một quỹ đạo tròn. Bạn cũng có thể tìm nó từ các lực, như trong @fig:circular. Trên một đường tròn bán kính $R$ với tốc độ góc $\omega = \dot\theta$, @eq:polar-acceleration cho gia tốc $-R\omega^2\,\hat{\mathbf{r}}$, hướng về tâm.
 
-::: figure fig:circular {fig=m1-12-circular width=0.55}
+::: figure fig:circular {fig=m1-12-circular width=0.55 alt="A circle around a central dot. A body on the circle has an arrow F pointing to the centre and an arrow v_c along the circle. The radius r0 is marked from the centre to the body."}
 Giản đồ lực của một vật khối lượng $m$ trên quỹ đạo tròn bán kính $r_0$ quanh tâm có $GM$. Lực duy nhất là lực hấp dẫn, độ lớn $GMm/r_0^2$, hướng về tâm. Vận tốc $v_c$ hướng theo tiếp tuyến.
 :::
 
@@ -106,7 +106,7 @@ Một vật khối lượng $m$ trong một giếng có độ cong $U''$ dao đ�
 
 @fig:ueff-family cho thấy giếng thế phụ thuộc vào $L$ như thế nào. Với động lượng góc lớn hơn, hàng rào đẩy cực tiểu ra một $r_0$ lớn hơn và làm giếng nông hơn. Với $L = 0$ không có hàng rào và không có giếng: vật rơi vào tâm.
 
-::: figure fig:ueff-family {fig=m1-12-ueff-family width=0.75}
+::: figure fig:ueff-family {fig=m1-12-ueff-family width=0.75 alt="A graph of the effective potential against r for four values of L. For L = 0 the curve falls without limit toward r = 0. For the other three it has a minimum and then rises steeply near r = 0; the larger L, the farther out and the higher the minimum."}
 Thế năng hiệu dụng với bốn giá trị của $L$, trong hệ đơn vị có $GMm = 1$ và $m = 1$. Với $L = 0$, chỉ có lực hút, và không có gì ngăn vật rơi. Với $L = 0{,}7$, 1 và 1,3, hàng rào tạo ra một giếng, mà cực tiểu của nó dời ra $r_0 = L^2$ và nâng lên $-1/(2L^2)$ khi $L$ tăng.
 :::
 

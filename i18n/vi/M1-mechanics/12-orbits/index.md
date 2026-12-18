@@ -1,16 +1,16 @@
 ---
 title: Quỹ đạo
 source: content/M1-mechanics/12-orbits/index.md
-source_hash: "33785513"
+source_hash: "56779b00"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
 
-::: figure fig:opening-mars-ellipse {fig=m1-12-opening-mars-ellipse width=1.0}
+::: figure fig:opening-mars-ellipse {fig=m1-12-opening-mars-ellipse width=1.0 alt="Two panels. Left: four nested closed paths around the Sun, the orbits of Mercury, Venus, the Earth and Mars, drawn from measured positions. Right: the orbit of Mars, larger, with twelve dots at equal steps of time; the dots are farther apart near the Sun. The Sun sits at a focus, away from the centre of the ellipse, and two shaded slices of one time step each, a long thin one and a short wide one, have the same area."}
 Quỹ đạo của các hành tinh vòng trong, vẽ từ các vị trí của JPL Horizons [@park2021; @horizons2026]. (a) Sao Thủy, Sao Kim, Trái Đất và Sao Hỏa, mỗi hành tinh trong một vòng quỹ đạo, nhìn từ phía trên mặt phẳng quỹ đạo của Trái Đất, Mặt Trời ở $S$. (b) Riêng Sao Hỏa, phóng to gấp đôi, tại mười hai thời điểm cách đều nhau. Mặt Trời nằm ở một tiêu điểm của elip, không nằm ở tâm $C$ của nó. Hai hình quạt tô màu được quét trong những khoảng thời gian bằng nhau và có diện tích bằng nhau.
 :::
 
-Hãy nhìn quỹ đạo của Sao Hỏa trong @fig:opening-mars-ellipse. Nó gần như là một đường tròn: đường kính ngắn nhất chỉ ngắn hơn đường kính dài nhất 0,4 phần trăm. Nhưng Mặt Trời không nằm ở tâm của đường gần tròn này. Nó lệch sang một bên 0,142 au, tại một điểm gọi là tiêu điểm. Lúc gần nhất, Sao Hỏa cách Mặt Trời 1,381 au, và lúc xa nhất là 1,665 au. Gần Mặt Trời nó chuyển động nhanh, xa Mặt Trời nó chuyển động chậm. Trong những khoảng thời gian bằng nhau, đoạn thẳng nối Mặt Trời với Sao Hỏa quét được những diện tích bằng nhau.
+Hãy nhìn quỹ đạo của Sao Hỏa trong @fig:opening-mars-ellipse. Nó gần như là một đường tròn: đường kính ngắn nhất chỉ ngắn hơn đường kính dài nhất 0,4 phần trăm. Nhưng Mặt Trời không nằm ở tâm của đường gần tròn này. Nó lệch sang một bên 0,142 au, tại một điểm gọi là tiêu điểm. Lúc gần nhất, Sao Hỏa cách Mặt Trời 1,381 au, và lúc xa nhất là 1,666 au. Gần Mặt Trời nó chuyển động nhanh, xa Mặt Trời nó chuyển động chậm. Trong những khoảng thời gian bằng nhau, đoạn thẳng nối Mặt Trời với Sao Hỏa quét được những diện tích bằng nhau.
 
 Johannes Kepler tìm ra các quy luật này từ các quan sát của Tycho Brahe, vào khoảng năm 1605, mà không có lí thuyết nào giải thích vì sao chúng đúng. Vì sao là một elip, mà không phải một đường tròn hay một hình quả trứng? Vì sao Mặt Trời ở một tiêu điểm, mà không ở tâm? Vì sao các diện tích bằng nhau? Năm 1687, Isaac Newton trả lời cả ba câu hỏi [@newton1687] bằng một định luật lực, định luật vạn vật hấp dẫn của Chương 11, cùng với định luật II của ông. Chương này đi theo con đường của ông với các công cụ của tập sách này. Định luật bảo toàn động lượng góc cho các diện tích bằng nhau, định luật bảo toàn năng lượng cho các điểm quay lui, và một phương trình chuyển động cho đường elip.
 

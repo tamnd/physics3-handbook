@@ -26,7 +26,7 @@ The angle $\theta$ has gone. The constants $E$ and $L$ remain, and the only vari
 $$ U_\text{eff}(r) = \frac{L^2}{2mr^2} - \frac{GMm}{r}. $$ {#eq:effective-potential}
 This is the **effective potential** of the orbit. It has two terms. The second is the pull of gravity. The first is the kinetic energy of the motion around the centre, written as a function of $r$ with $L$ fixed. It grows without limit as $r \to 0$. A body with $L \ne 0$ cannot reach the centre, because near the centre it would need more transverse kinetic energy than it has energy. We call this term the barrier of angular momentum. @fig:effective-potential draws the two terms and their sum.
 
-::: figure fig:effective-potential {fig=m1-12-effective-potential width=0.85 interactive=effective-potential}
+::: figure fig:effective-potential {fig=m1-12-effective-potential width=0.85 interactive=effective-potential alt="A graph of energy against distance r. A solid curve, the effective potential, falls steeply from the top, reaches a minimum at r0 and rises slowly toward zero. Two dashed curves show its parts: a positive one that grows near r = 0 and a negative one. Four horizontal lines show energies: a positive one that meets the curve once, the zero line that meets it once, a negative one that meets it twice at r_p and r_a, and the line through the minimum."}
 The effective potential $U_\text{eff}$ (solid) is the sum of the barrier $L^2/(2mr^2)$ and the pull $-GMm/r$ (dashed). Four levels of energy give four kinds of orbit. For $E > 0$ and $E = 0$ the body has one turning point and goes out to infinity. For $E_\text{min} < E < 0$ it moves between the turning points $r_p$ and $r_a$. For $E = E_\text{min}$ it stays at $r_0$, on a circle. On the web page you drag the energy line and set $L$; the turning points move, and a second panel draws the orbit.
 :::
 
@@ -53,7 +53,7 @@ A body with negative energy never goes farther from the centre than this distanc
 
 For an orbit with $L \ne 0$ the bound in @eq:bound-orbit is not reached, because the barrier term adds to the energy. It is reached when $L = 0$: a body that falls straight down from rest at $r$ has $E = -GMm/r$. @fig:radial-motion shows a bound orbit as a motion in $r$: it swings between $r_p$ and $r_a$ once in each turn around the centre, fast near $r_p$ and slowly near $r_a$.
 
-::: figure fig:radial-motion {fig=m1-12-radial-motion width=0.9}
+::: figure fig:radial-motion {fig=m1-12-radial-motion width=0.9 alt="Two panels. Left: a graph of r against t, a wave that stays between two dashed lines r_p and r_a; its dips are sharp and its tops are broad. Right: an ellipse between two dashed circles centred on the attracting body, touching the inner circle at one point and the outer circle at the opposite point."}
 A bound orbit with $e = 0.5$. (a) The distance $r$ against the time $t$ over two periods $T$. It swings between the turning points $r_p$ and $r_a$, with sharp dips at $r_p$, where the body is fast, and broad tops at $r_a$. (b) The same orbit in the plane. It stays in the ring between the circles of radius $r_p$ and $r_a$, and touches each circle once in each turn.
 :::
 
@@ -77,7 +77,7 @@ At the bottom of the well, $r$ does not change. Set $\mathrm{d}U_\text{eff}/\mat
 $$ -\frac{L^2}{mr^3} + \frac{GMm}{r^2} = 0, \qquad r_0 = \frac{L^2}{GMm^2}. $$ {#eq:circular-radius}
 For each $L$ there is one circular orbit. You can also find it from the forces, as in @fig:circular. On a circle of radius $R$ with the angular speed $\omega = \dot\theta$, @eq:polar-acceleration gives the acceleration $-R\omega^2\,\hat{\mathbf{r}}$, toward the centre.
 
-::: figure fig:circular {fig=m1-12-circular width=0.55}
+::: figure fig:circular {fig=m1-12-circular width=0.55 alt="A circle around a central dot. A body on the circle has an arrow F pointing to the centre and an arrow v_c along the circle. The radius r0 is marked from the centre to the body."}
 The free-body diagram of a body of mass $m$ on a circular orbit of radius $r_0$ around the centre with $GM$. The only force is gravity, of size $GMm/r_0^2$, toward the centre. The velocity $v_c$ is along the tangent.
 :::
 
@@ -102,7 +102,7 @@ A mass $m$ in a well of curvature $U''$ oscillates with $\kappa^2 = U''/m$ (Chap
 
 @fig:ueff-family shows how the well depends on $L$. With more angular momentum, the barrier pushes the minimum out to a larger $r_0$ and makes it shallower. With $L = 0$ there is no barrier and no well: the body falls into the centre.
 
-::: figure fig:ueff-family {fig=m1-12-ueff-family width=0.75}
+::: figure fig:ueff-family {fig=m1-12-ueff-family width=0.75 alt="A graph of the effective potential against r for four values of L. For L = 0 the curve falls without limit toward r = 0. For the other three it has a minimum and then rises steeply near r = 0; the larger L, the farther out and the higher the minimum."}
 The effective potential for four values of $L$, in units with $GMm = 1$ and $m = 1$. For $L = 0$ there is only the pull, and nothing stops a fall. For $L = 0.7$, 1 and 1.3 the barrier makes a well, whose minimum moves out to $r_0 = L^2$ and rises to $-1/(2L^2)$ as $L$ grows.
 :::
 

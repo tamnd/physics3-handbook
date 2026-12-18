@@ -50,14 +50,15 @@ def opening(pa, pb):
         o = np.vstack([o, o[:1]])
         pa.path(o, color="accent" if name == "Mars" else "ink", width=style.CURVE if name == "Mars" else style.VECTOR)
     pa.point((0, 0), r=2.6, color="accent")
-    pa.label((0, 0), "S", pos="above right", size="footnotesize")
+    pa.label((0, 0), "S", pos="left", size="footnotesize")
     places = {"Mercury": 100, "Venus": 120, "Earth": 135, "Mars": 150}
     for name, deg in places.items():
         o = np.array(P[name]["orbit"])
         ang = np.degrees(np.arctan2(o[:, 1], o[:, 0]))
         j = int(np.argmin(np.abs((ang - deg + 180) % 360 - 180)))
-        pa.point(o[j], r=1.6, color="accent" if name == "Mars" else "ink")
-    pa.text((0.0, -0.13), "Mercury", size="scriptsize")
+        assert abs(ang[j] - deg) < 3   # the dot is a measured point of the drawn path, so it sits on the orbit
+        pa.point(o[j], r=2.2)
+    pa.text((0.0, -0.2), "Mercury", size="scriptsize")
     pa.text((0.0, -0.58), "Venus", size="scriptsize")
     pa.text((0.0, -0.87), "Earth", size="scriptsize")
     pa.text((0.0, -1.27), "Mars", size="scriptsize", color="accent")
