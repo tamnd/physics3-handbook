@@ -2,7 +2,7 @@
 title: "Labs: a bouncing ball and the DART impact"
 ---
 
-Two labs measure collisions. The first is a home lab: a phone listens to a ball that bounces, and the times between the clicks give the coefficient of restitution at each speed of impact. The second is a data lab: from the orbit of a small asteroid before and after the DART spacecraft hit it, you find how hard the impact pushed it and how much of the push came from the debris.
+Two labs measure collisions. The first is a home lab: a phone listens to a ball that bounces, and the times between the clicks give the coefficient of restitution at each speed of impact. The second is a data lab. From the orbit of a small asteroid before and after the DART spacecraft hit it, you find how hard the impact pushed it and how much of the push came from the debris.
 
 ::: lab lab:bounce-restitution (The bounce of a ball, by ear) {kind=home kit=phone}
 *Goal.* Measure the coefficient of restitution $e$ of three balls on a hard floor, and find how $e$ changes with the speed of impact.
@@ -24,6 +24,7 @@ $$ e_n = \frac{\tau_{n+1}}{\tau_n} , \qquad \text{at the speed of impact} \qquad
 The sound takes the same time from the floor to the phone for each click, so the delay cancels in the differences. Air drag is small for these slow balls, and you may neglect it.
 
 The uncertainty of $e_n$ needs care. Each $e_n$ uses three click times, $t_n$, $t_{n+1}$ and $t_{n+2}$, with $\tau_n = t_{n+1} - t_n$ and $\tau_{n+1} = t_{n+2} - t_{n+1}$. The middle time appears in both intervals, with opposite signs, so the errors of $\tau_n$ and $\tau_{n+1}$ are not independent. If each click time has the uncertainty $\sigma$, the partial derivatives of $e_n$ with respect to the three times give
+<!-- phb:allow U003 sigma is the uncertainty of a click time, in seconds; sigma_{e_n} is the uncertainty of the pure number e_n -->
 $$ \sigma_{e_n} = \frac{\sigma}{\tau_n}\,\sqrt{1 + (1 + e_n)^2 + e_n^2} . $$ {#eq:e-uncertainty}
 Neighbouring values $e_n$ and $e_{n+1}$ share the interval $\tau_{n+1}$, so their errors are correlated too. Do not average them as if they were independent. Over $N$ bounces the product of the $e_n$ is $\tau_{N+1}/\tau_1$, so a safer mean is $(\tau_{N+1}/\tau_1)^{1/N}$, which uses only the first and the last interval.
 
@@ -39,12 +40,12 @@ A simulated record of the bounce lab. (a) The click times of the tennis ball. Th
 :::
 
 ::: lab lab:dart (How hard did DART push?) {kind=data data=dart-dimorphos}
-*Goal.* From the measured orbit periods of Dimorphos before and after the DART impact, find the change of its orbital speed. Compare it with the change that DART alone would cause, and find the momentum enhancement factor $\beta$.
+*Goal.* From the measured orbit periods of Dimorphos before and after the DART impact, find the change of its orbital speed. Compare it with the change that DART would cause without ejecta, and find the momentum enhancement factor $\beta$.
 
 *Data.* The file `data/M1/dart-dimorphos/extract/dart.csv` gives the numbers of two papers, each with its source [@thomas2023; @cheng2023]. Before the impact Dimorphos orbited Didymos in $P = 11.92148$ h. After it the period was $11.372$ h, with an uncertainty of 0.017 h at three standard deviations. The pre-impact distance between the centres of the two asteroids was $a = 1.206 \pm 0.035$ km. DART had a mass of 579.4 kg, and the component of its velocity along the orbit of Dimorphos, against the motion, was 5.961 km/s. @fig:dart-period-change shows the periods.
 
 ::: figure fig:dart-period-change {fig=m1-07-dart-period-change width=1}
-The orbit period of Dimorphos around Didymos before and after the DART impact [@thomas2023]. The period fell from 11.921 h to 11.372 h, by 33.0 min. The error bars are three standard deviations. The bar before the impact is too short to see. The dashed level is the period that DART alone, with no push from the ejecta, would have given.
+The orbit period of Dimorphos around Didymos before and after the DART impact [@thomas2023]. The period fell from 11.921 h to 11.372 h, by 33.0 min. The error bars are three standard deviations. The bar before the impact is too short to see. The dashed level is the period that DART, with no push from the ejecta, would have given.
 :::
 
 *Method.* (1) Find the change of the period $\Delta P$ in minutes. (2) Find the orbital speed $v = 2\pi a/P$, if the orbit is a circle. (3) For a small push $\Delta v$ along the orbit, the period changes by
@@ -53,10 +54,10 @@ This follows from two results of Chapter 12. The energy of an orbit depends only
 
 *Analysis.* The period fell by $\Delta P = 32.97$ min, out of 715.3 min. The orbital speed was $v = 0.1766$ m/s, less than 18 cm in each second. By @eq:period-change-push, $\Delta v = v\,\Delta P/(3P) = 2.71$ mm/s. Its uncertainty comes mostly from $a$: the relative uncertainty of $a$ is 2.9 percent, and that of $\Delta P$ is 1.0 percent at one standard deviation. Together they give $\Delta v = 2.71 \pm 0.08$ mm/s. The full analysis of @cheng2023, which takes the shapes of the two asteroids into account, gives $2.70 \pm 0.10$ mm/s.
 
-With $M = \qty{4.49e9}{kg}$, DART alone would have changed the speed by $\Delta v_0 = 0.769$ mm/s, and the period by about 9 min, as the dashed level of @fig:dart-period-change shows. The measured change is $\beta = 2.71/0.769 = 3.5$ times larger. @fig:dart-beta shows the budget of momentum: DART brought one part, and the ejecta added about two and a half parts more.
+With $M = \qty{4.49e9}{kg}$, DART without ejecta would have changed the speed by $\Delta v_0 = 0.769$ mm/s, and the period by about 9 min, as the dashed level of @fig:dart-period-change shows. The measured change is $\beta = 2.71/0.769 = 3.5$ times larger. @fig:dart-beta shows the budget of momentum: DART brought one part, and the ejecta added about two and a half parts more.
 
 ::: figure fig:dart-beta {fig=m1-07-dart-beta width=1}
-The momentum budget of the DART impact. (a) The momentum along the orbit that Dimorphos gained, in units of the momentum of DART: one part from DART itself and $\beta - 1$ parts from the recoil of the ejecta, for a density of 2400 kg/m³. (b) $\beta$ against the unknown density of Dimorphos. The line is the simple model of this lab, and the points are the mean values of the full analysis of @cheng2023.
+The momentum budget of the DART impact. (a) The momentum along the orbit that Dimorphos gained, in units of the momentum of DART, for a density of \qty{2400}{kg/m^3}. One part comes from DART itself and $\beta - 1$ parts from the recoil of the ejecta. (b) $\beta$ against the unknown density of Dimorphos. The line is the simple model of this lab, and the points are the mean values of the full analysis of @cheng2023.
 :::
 
 *Comparison.* Cheng and coworkers find $\beta = 3.61$, with an uncertainty of about $0.2$, for the same density [@cheng2023]. Your simple value is close, but it depends on two things that the simple model cannot fix. The ejecta did not fly straight back along the path of DART, and the density of Dimorphos was not measured. How does $\beta$ change if the density is 1500 kg/m³ or 3300 kg/m³? Why does a larger density give a larger $\beta$, although the measured $\Delta v$ is the same?

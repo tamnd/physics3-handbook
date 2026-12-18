@@ -2,10 +2,10 @@
 title: Misconceptions about collisions
 ---
 
-A collision problem needs two laws, momentum and energy, and the right one for each stage. A test of energy and momentum, given to more than 3000 students in first courses of physics, found that many mixed them up, and that a problem that needs both, the ballistic pendulum, was the only one on which the students did not improve [@singh2003]. Each box names an idea, says why it fails and points to the place where the text settles it.
+A collision problem needs two laws, momentum and energy, and the right one for each stage. A test of energy and momentum was given to more than 3000 students in first courses of physics. Many of them mixed the two laws up. The ballistic pendulum, a problem that needs both, was the only one on which the students did not improve [@singh2003]. Each box names an idea, says why it fails and points to the place where the text settles it.
 
 ::: misconception mis:elastic-means-stretchy (Elastic means stretchy)
-"A rubber ball has an elastic collision, because rubber is elastic." In daily speech an elastic body is one that stretches and springs back. In physics an elastic collision is one in which the total kinetic energy is the same before and after. The two meanings often go together but need not. A soft rubber ball bends a lot and loses a fair part of its energy to internal friction, with $e$ near 0.8. Two hard steel balls bend very little and come close to $e = 1$, as @fig:misconception-elastic-means-stretchy shows. What matters is whether the body gives back the work of the deformation, not how far it deforms. See @sec:restitution.
+"A rubber ball has an elastic collision, because rubber is elastic." In daily speech an elastic body is one that stretches and springs back. In physics an elastic collision is one in which the total kinetic energy is the same before and after. The two meanings often go together but need not. A soft rubber ball deforms a large amount and loses a fair part of its energy to internal friction, with $e$ near 0.8. Two hard steel balls bend only a little and come close to $e = 1$, as @fig:misconception-elastic-means-stretchy shows. What matters is whether the body gives back the work of the deformation, not how far it deforms. See @sec:restitution.
 :::
 
 ::: figure fig:misconception-elastic-means-stretchy {fig=m1-07-misconception-elastic-means-stretchy width=1}
@@ -25,7 +25,7 @@ A soft ball and a hard ball dropped from the same height onto a hard floor. (a) 
 :::
 
 ::: misconception mis:bounce-same-force (A ball that bounces pushes as hard as one that sticks)
-"Both balls have the same mass and hit at the same speed, so they push the floor equally hard." A ball that bounces back has its momentum reversed, not just stopped. Its change of momentum is $(1 + e)mv$, up to twice that of a ball of putty that sticks. Over the same contact time the mean force is up to twice as large, as @fig:misconception-bounce-vs-stick shows. So of two equal blocks, the one off which a bullet bounces moves away faster than the one in which a bullet sticks. See @sec:real-collisions.
+"Both balls have the same mass and hit at the same speed, so they push the floor equally hard." A ball that bounces back has its momentum reversed, not only stopped. Its change of momentum is $(1 + e)mv$, up to twice that of a ball of putty that sticks. Over the same contact time the mean force is up to twice as large, as @fig:misconception-bounce-vs-stick shows. So of two equal blocks, the one off which a bullet bounces moves away faster than the one in which a bullet sticks. See @sec:real-collisions.
 :::
 
 ::: figure fig:misconception-bounce-vs-stick {fig=m1-07-misconception-bounce-vs-stick width=1}
@@ -33,5 +33,5 @@ A rubber ball and a putty ball of the same mass hit the floor at the same speed 
 :::
 
 ::: misconception mis:assist-from-nowhere (A gravity assist makes energy from nothing)
-"The probe comes back out of the gravity of the planet at the speed it went in, so how can it gain energy?" It leaves at the same speed relative to the planet, but the planet moves. In the frame of the Sun the probe gains kinetic energy, and the planet loses exactly as much. The planet is so heavy that its change of speed, about $10^{-20}$ m/s, can never be measured, but its change of energy is not small. See @ex:jupiter-assist.
+"The probe comes back out of the gravity of the planet at the speed it went in, so how can it gain energy?" It leaves at the same speed relative to the planet, but the planet moves. In the frame of the Sun the probe gains kinetic energy, and the planet loses exactly as much. The planet is so heavy that its change of speed, about \qty{1e-20}{m/s}, can never be measured. But its change of energy is not small. See @sec:real-collisions and @ex:jupiter-assist.
 :::

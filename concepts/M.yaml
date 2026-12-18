@@ -537,6 +537,12 @@
     vi: trợ lực hấp dẫn
   home: M1/07-collisions/05-real-collisions
   prerequisites: [elastic-collision, galilean-transformation]
+- id: momentum-enhancement
+  term:
+    en: momentum enhancement factor
+    vi: hệ số khuếch đại động lượng
+  home: M1/07-collisions/05-real-collisions
+  prerequisites: [perfectly-inelastic-collision]
 - id: angular-position
   term:
     en: angular position

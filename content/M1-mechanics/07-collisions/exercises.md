@@ -77,7 +77,7 @@ The energies of the states of a hydrogen atom are proportional to the reduced ma
 ## Collisions in a plane
 
 ::: exercise exr:puck-wall-angle {level=2 kind=computation}
-An ice hockey puck of $\qty{0.17}{kg}$ slides at $\qty{8.0}{m/s}$ into the straight boards of the rink, at $40^\circ$ to the boards, as @fig:exr-puck-wall-angle shows. The boards are smooth, so they push the puck only at a right angle to themselves, and the coefficient of restitution for the component of the velocity at a right angle to the boards is 0.70. (a) Find the speed of the puck after the bounce and the angle between its path and the boards. (b) Find the impulse of the boards on the puck. (c) What fraction of its kinetic energy does the puck lose? Compare with @exr:puck-boards.
+An ice hockey puck of $\qty{0.17}{kg}$ slides at $\qty{8.0}{m/s}$ into the straight boards of the rink, at $40^\circ$ to the boards, as @fig:exr-puck-wall-angle shows. The boards are smooth, so they push the puck only at a right angle to themselves. The coefficient of restitution for the component of the velocity at a right angle to the boards is 0.70. (a) Find the speed of the puck after the bounce and the angle between its path and the boards. (b) Find the impulse of the boards on the puck. (c) What fraction of its kinetic energy does the puck lose? Compare with @exr:puck-boards.
 :::
 
 ::: figure fig:exr-puck-wall-angle {fig=m1-07-exr-puck-wall-angle width=1}
@@ -85,7 +85,7 @@ A puck slides into the boards at $40^\circ$ and leaves at a smaller angle. The c
 :::
 
 ::: exercise exr:pucks-90 {level=2 kind=computation}
-On an air table a puck at $\qty{4.0}{m/s}$ hits a puck of the same mass at rest. After the collision the first puck moves at $30^\circ$ to its first path, and the second puck at $45^\circ$ on the other side, as @fig:exr-pucks-90 shows. (a) Find the speeds of both pucks. (b) Is the collision elastic? What fraction of the kinetic energy is lost? (c) Without any computation, how could you tell from the two angles alone?
+On an air table a puck at $\qty{4.0}{m/s}$ hits a puck of the same mass at rest. After the collision the first puck moves at $30^\circ$ to its first path, and the second puck at $45^\circ$ on the other side, as @fig:exr-pucks-90 shows. (a) Find the speeds of both pucks. (b) Is the collision elastic? What fraction of the kinetic energy is lost? (c) Without any computation, how could you tell from only the two angles?
 :::
 
 ::: figure fig:exr-pucks-90 {fig=m1-07-exr-pucks-90 width=1}

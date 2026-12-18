@@ -12,7 +12,7 @@ title: Summary
 - The velocity diagram. In the centre-of-mass frame an elastic collision only turns the velocities, by the scattering angle $\theta'$. In the lab the final velocity of body 1 ends on a circle of radius $m_2 v/M$ around the tip of $\mathbf{v}_\mathrm{cm}$ (@eq:velocity-diagram). A heavy body that hits a light one turns by at most $\theta_\text{max}$, with $\sin\theta_\text{max} = m_2/m_1$ (@eq:max-scattering-angle). For smooth hard discs the impact parameter $b$ fixes the angle: $\cos(\theta'/2) = b/d$ (@eq:hard-disc-angle).
 - Real collisions. The forces of contact are hundreds of times larger than the weight, so external forces can be neglected during a short collision. The mean force is the impulse divided by the contact time (@eq:mean-contact-force). The ballistic pendulum keeps momentum in the collision and mechanical energy in the swing (@eq:ballistic-pendulum).
 - The gravity assist. A pass of a probe by a planet is an elastic collision in the frame of the planet. In the frame of the Sun the probe can gain up to twice the speed of the planet (@eq:gravity-assist-head-on), and the planet loses the same energy.
-- The DART impact. The recoil of the ejecta pushed the asteroid Dimorphos about 3.5 times harder than the momentum of DART alone (@eq:momentum-enhancement). The push follows from the measured change of the orbit period, $\Delta P/P = 3\Delta v/v$ (@eq:period-change-push).
+- The DART impact. With the recoil of the ejecta, the asteroid Dimorphos got about 3.5 times the momentum of DART (@eq:momentum-enhancement). The push follows from the measured change of the orbit period, $\Delta P/P = 3\Delta v/v$ (@eq:period-change-push).
 
 @fig:summary-collisions puts the main results on one page.
 

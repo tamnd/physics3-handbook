@@ -25,17 +25,17 @@ so the mean force and the peak force are
 $$ \bar{F} = \frac{J}{\Delta t} = \qty{141}{N} , \qquad F_\text{max} = \frac{\pi \bar{F}}{2} = \qty{221}{N} . $$
 The weight of the ball is $mg = \qty{0.559}{N}$. The peak force is about 400 times larger.
 
-*Check.* During the contact the weight gives the impulse $mg\,\Delta t = 0.0028\,\mathrm{N\,s}$, only 0.4 percent of $J$. So it was right to treat the bounce as a collision with no external force, and to use the velocities just before and just after it.
+*Check.* During the contact the weight gives the impulse $mg\,\Delta t = 0.0028\,\mathrm{N\,s}$, only 0.4 percent of $J$. So it was right to treat the bounce as a collision with no external force, and to use the velocities immediately before and immediately after it.
 :::
 
-This is the reason why the laws of collisions work so well. The forces between the bodies are hundreds of times larger than gravity, friction or the push of a hand. Over the short contact time the impulse of these external forces is small, so the total momentum of the bodies is nearly the same just before and just after the collision. The external forces matter again before and after.
+This is the reason why the laws of collisions work so well. The forces between the bodies are hundreds of times larger than gravity, friction or the push of a hand. Over the short contact time the impulse of these external forces is small, so the total momentum of the bodies is nearly the same immediately before and immediately after the collision. The external forces matter again before and after.
 
 ## The ballistic pendulum
 
 How fast does a bullet fly? In 1742 Benjamin Robins answered this question with a heavy wooden block that hung as a pendulum. The bullet hits the block and stays in it, and the block swings up to a height $h$ that is easy to measure. @fig:ballistic-pendulum shows the two stages.
 
 ::: figure fig:ballistic-pendulum {fig=m1-07-ballistic-pendulum width=1}
-The ballistic pendulum. (a) A bullet of mass $m$ at the speed $v$ hits a block of mass $M$ at rest, which hangs on two strings. (b) Just after the collision, before the block has moved, the block and the bullet move together at the speed $V$. (c) The block swings up until it stops at the height $h$. Momentum stays the same in the collision, from (a) to (b). Mechanical energy stays the same in the swing, from (b) to (c).
+The ballistic pendulum. (a) A bullet of mass $m$ at the speed $v$ hits a block of mass $M$ at rest, which hangs on two strings. (b) Immediately after the collision, before the block has moved, the block and the bullet move together at the speed $V$. (c) The block swings up until it stops at the height $h$. Momentum stays the same in the collision, from (a) to (b). Mechanical energy stays the same in the swing, from (b) to (c).
 :::
 
 Each stage keeps one quantity and loses the other. The collision is perfectly inelastic. It is so short that the block does not move during it, so the strings stay vertical, and no horizontal external force acts. So momentum stays the same, by @eq:sticky:
@@ -55,7 +55,7 @@ By @eq:sticky-energy-ratio the part of the kinetic energy that is left after the
 $$ \frac{m}{m + M} = 0.0050 . $$
 Only 0.50 percent of the kinetic energy of the bullet is left. The rest warms and deforms the bullet and the wood.
 
-*Check.* With the energy alone we would get $v = \sqrt{2(m + M)gh/m} = 14\,\mathrm{m/s}$, far too slow for a bullet. The answer of 199 m/s is the speed of a slow air gun pellet or a fast arrow: reasonable.
+*Check.* With only the conservation of energy we would get $v = \sqrt{2(m + M)gh/m} = 14\,\mathrm{m/s}$, far too slow for a bullet. The answer of 199 m/s is the speed of a slow air gun pellet or a fast arrow: reasonable.
 :::
 
 ## The gravity assist
@@ -63,7 +63,7 @@ Only 0.50 percent of the kinetic energy of the bullet is left. The rest warms an
 A space probe that passes close to a planet does not touch it, but it collides with it all the same. The probe comes in from far away, the planet pulls it into a curved path, and the probe leaves again. Before and after, the two bodies are far apart and do not act on each other. Only the start and the end matter for the laws of momentum and energy, so this is a collision.
 
 ::: definition def:gravity-assist (Gravity assist)
-A **gravity assist** is a pass of a space probe close to a planet that changes the speed and the direction of the probe in the frame of the Sun. The planet gives the probe energy, or takes energy from it, through gravity alone.
+A **gravity assist** is a pass of a space probe close to a planet that changes the speed and the direction of the probe in the frame of the Sun. The planet gives the probe energy, or takes energy from it, only through gravity.
 :::
 
 Look at the pass in the frame of the planet. Gravity is a conservative force, so the probe leaves with the same speed $u$ with which it came in. The collision is elastic, and the planet is so heavy that it does not move. Only the direction of the probe changes, by an angle that depends on how close the probe passes. This is the case $m_1 \ll m_2$ of @fig:velocity-diagram-cm: the centre of mass moves with the planet, and the velocity of the probe turns on a circle of radius $u$ around it.
@@ -88,10 +88,10 @@ $$ v_\mathrm{f} = U + u = \qty{23.06}{km/s} . $$
 The probe gains $\qty{6.61}{km/s}$. Its kinetic energy grows by
 $$ \Delta K = \tfrac12 m (v_\mathrm{f}^2 - v_\mathrm{i}^2) = \qty{1.306e11}{J} . $$
 
-*Check.* The energy comes from Jupiter. The momentum of the probe changes by $m\,\Delta\mathbf{u}$, of size $m u\sqrt{2}$, and Jupiter, of mass $\qty{1.898e27}{kg}$, takes the opposite change. Its speed changes by $1000 \times 14\,140/(1.898 \times 10^{27})\,\mathrm{m/s} = 7.5 \times 10^{-21}\,\mathrm{m/s}$. This is far too small to measure, but it carries the energy $\mathbf{U} \cdot M\,\Delta\mathbf{V} = -1.306 \times 10^{11}\,\mathrm{J}$, the energy that the probe gains. To turn by $90^\circ$ at this speed, the probe passes at about 7.3 times the radius of Jupiter from its centre, on a hyperbola (Chapter 12, @sec:conic-kinds).
+*Check.* The energy comes from Jupiter. The momentum of the probe changes by $m\,\Delta\mathbf{u}$, of size $m u\sqrt{2}$, and Jupiter, of mass $M = \qty{1.898e27}{kg}$, takes the opposite change. Its speed changes by $\Delta V = \sqrt{2}\,m u/M = \qty{7.5e-21}{m/s}$. This is far too small to measure, but the energy of Jupiter changes by $M\,\mathbf{U} \cdot \Delta\mathbf{V} = \qty{-1.306e11}{J}$, the energy that the probe gains. To turn by $90^\circ$ at this speed, the probe passes at about 7.3 times the radius of Jupiter from its centre, on a hyperbola (Chapter 12, @sec:conic-kinds).
 :::
 
-A probe can also lose speed in a gravity assist, if it passes behind the planet in the other sense. Probes to Mercury do this to fall closer to the Sun. The two Voyager probes, launched in 1977, used Jupiter and Saturn to reach the outer planets much sooner than their rockets alone could have taken them.
+A probe can also lose speed in a gravity assist, if it passes behind the planet in the other sense. Probes to Mercury do this to fall closer to the Sun. The two Voyager probes, launched in 1977, used Jupiter and Saturn to reach the outer planets much sooner than their rockets could have taken them without help.
 
 ## A spacecraft hits an asteroid
 
@@ -101,7 +101,7 @@ On 26 September 2022 at 23:14 UTC, the spacecraft of the Double Asteroid Redirec
 The DART impact, not to scale. Dimorphos orbits Didymos at a distance of 1.206 km, once in 11.92 hours. DART hit Dimorphos nearly head on against its orbital motion, at $14^\circ$ to the direction of the orbit. Debris, the ejecta, flew out from the crater, back along the path of DART. The push of the impact and of the ejecta slowed Dimorphos on its orbit.
 :::
 
-If DART had simply stuck in Dimorphos, the collision would have been perfectly inelastic, and @eq:sticky would give the change of velocity of Dimorphos. But the impact threw out a large cloud of rock and dust back toward the side from which DART came. By the third law the ejecta pushed Dimorphos the other way, in the direction in which DART moved. So Dimorphos got more momentum than DART brought.
+If DART had only stuck in Dimorphos, the collision would have been perfectly inelastic, and @eq:sticky would give the change of velocity of Dimorphos. But the impact threw out a large cloud of rock and dust back toward the side from which DART came. By the third law the ejecta pushed Dimorphos the other way, in the direction in which DART moved. So Dimorphos got more momentum than DART brought.
 
 ::: definition def:momentum-enhancement (Momentum enhancement factor)
 In a kinetic impact on an asteroid, the **momentum enhancement factor** $\beta$ is the momentum that the asteroid gains divided by the momentum of the impactor. With no ejecta, $\beta = 1$.
@@ -109,19 +109,19 @@ In a kinetic impact on an asteroid, the **momentum enhancement factor** $\beta$ 
 
 In the simplest model the ejecta fly straight back along the path of the impactor. Along the direction of the orbit,
 $$ M\,\Delta v_T = \beta\, m\, U_T , $$ {#eq:momentum-enhancement}
-where $M$ is the mass of the asteroid, $m$ is the mass of the impactor, $U_T$ is the component of its velocity along the orbit and $\Delta v_T$ is the change of the orbital speed of the asteroid.
+where $M$ is the mass of the asteroid and $m$ is the mass of the impactor. $U_T$ is the component of the velocity of the impactor along the orbit, and $\Delta v_T$ is the change of the orbital speed of the asteroid.
 
 ::: example ex:dart-beta (How much did the ejecta push?)
 DART, of mass $m = \qty{579.4}{kg}$, hit Dimorphos with the component $U_T = \qty{5.961}{km/s}$ of its velocity against the orbit of Dimorphos. The orbital speed of Dimorphos fell by $\Delta v_T = \qty{2.70}{mm/s}$ [@cheng2023]. Dimorphos is close to an ellipsoid with the axes 177 m, 174 m and 116 m. If its density is $\qty{2400}{kg/m^3}$, its volume is $\tfrac{\pi}{6} \times 177 \times 174 \times 116\,\mathrm{m^3} = 1.87 \times 10^6\,\mathrm{m^3}$ and its mass is $M = \qty{4.49e9}{kg}$. Find $\beta$.
 
-*Estimate.* Without ejecta, Dimorphos would slow by about $600 \times 6000/(4.5 \times 10^9)\,\mathrm{m/s} = 0.8\,\mathrm{mm/s}$. The measured change is three to four times larger.
+*Estimate.* Without ejecta, Dimorphos would slow by about $\qty{600}{kg} \times \qty{6000}{m/s} / \qty{4.5e9}{kg} = \qty{0.8}{mm/s}$. The measured change is three to four times larger.
 
 *Solution.* With no ejecta the change would be
 $$ \Delta v_0 = \frac{m U_T}{M} = \qty{0.769}{mm/s} . $$
 By @eq:momentum-enhancement,
 $$ \beta = \frac{M\,\Delta v_T}{m U_T} = 3.51 . $$
 
-*Check.* The full analysis of @cheng2023 takes the measured direction of the ejecta and the shapes of both asteroids into account. It finds $\beta = 3.61$, with an uncertainty of about 0.2, for the same density. The simple model is close. The ejecta carried about two and a half times as much momentum as DART itself. The density of Dimorphos is not known well, and $\beta$ grows with it: @lab:dart and @exr:dart-density explore this.
+*Check.* The full analysis of @cheng2023 takes the measured direction of the ejecta and the shapes of both asteroids into account. Its value of $\beta$ for the same density is 3.61, with an uncertainty of about 0.2. The simple model is close. The ejecta carried about two and a half times as much momentum as DART itself. The density of Dimorphos is not known well, and $\beta$ grows with it: @lab:dart and @exr:dart-density explore this.
 :::
 
 A $\beta$ much larger than 1 is good news for the defence of the Earth: a spacecraft can push a loose, rubble-like asteroid much harder than its own momentum suggests. The change of 2.7 mm/s looks tiny, but it changed the orbit of Dimorphos around Didymos by more than half an hour, and telescopes on the Earth measured the change [@thomas2023]. @lab:dart uses this measurement.
