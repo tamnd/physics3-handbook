@@ -214,6 +214,23 @@ The first chapters of M1 drew with helpers of their own in `figs/M1/_m1_*.py`. T
 
 A picture or a model that only one chapter needs (a car, a rocket, the data of a paper) stays in the helper of the chapter.
 
+## The output of a simulation
+
+A simulation in `sims/<code>/<name>/` writes CSV and JSON into its `out/` folder (`sims/README.md`). `ph.read_table(path)` reads a CSV file with a header row into a map from the name of each column to its numbers; lines that start with `#` are comments. Find the file from the folder of the program, and check the numbers that the text gives:
+
+```python
+OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "sims", "M1", "orbit", "out")
+
+drift = ph.read_table(os.path.join(OUT, "drift.csv"))
+lo, hi = 1e9 * drift["de_min"], 1e9 * drift["de_max"]
+ph.plot_frame(b, 0, 1000, -1, 11, x="", y=r"10^{9}\,\Delta E/|E_0|", xticks=[0, 250, 500, 750, 1000])
+b.region(list(zip(drift["orbit"], hi)) + list(zip(drift["orbit"][::-1], lo[::-1])), k=0.75)
+```
+
+![One orbit of the two bodies, and the energy error of velocity Verlet in each of 1000 orbits](../figs/Z0/z0-orbit-drift.svg)
+
+Program: `figs/Z0/z0-orbit-drift.py`, which reads the output of `sims/M1/orbit`. The cache of the figures follows the program and its helpers, not the data: after a new run of the simulation, draw the figure again with `phb figs --volume <code> --force` and commit the output and the picture together.
+
 ## The labels in Vietnamese
 
 A program keeps its English labels. The Vietnamese labels of `figs/<code>/<name>.py` are in `i18n/vi/figs/<code>/<name>.yaml`, which maps each English label to its translation. Take the terms from `i18n/vi/glossary.yaml`.

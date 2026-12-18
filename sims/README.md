@@ -1,0 +1,23 @@
+# Simulations
+
+The simulations of Physics 3.0 are Go programs in this module, `github.com/tamnd/physics3-handbook/sims` (docs/plan/42-figures-and-code.md and 45-architecture.md). Each one is in `sims/<code>/<name>/` and has:
+
+- `main.go`, a command that writes the data for the figures of the PDF (CSV and JSON) into an output folder;
+- the model and the integrator, in the same package;
+- a test file that checks the program against a known result: a conserved quantity to a stated tolerance, an exact solution, or a published number;
+- a short `README.md`: what the program models, how to run it, what it writes and what the tests check.
+
+The code uses the standard library and, when a program needs it, gonum. Run the checks from the root of the handbook:
+
+```sh
+cd sims
+gofmt -l .
+go vet ./...
+go test ./...
+```
+
+`scripts/ci.sh` runs the same steps. A chapter names a simulation in a `simulation` block with `sim=<name>` (docs/content-format.md), and `phb check` (K003) checks that `sims/<code>/<name>/` has `main.go`, a test and a `README.md`. A figure program reads the output with `ph.read_table(path)` of the physics kit of phb (docs/figures.md). Commit the output that a figure reads, and run the command again when the program changes, because the cache of the figures does not follow the data files.
+
+| Simulation | Chapter | Method | Tests |
+| --- | --- | --- | --- |
+| `M1/orbit` | M1, 12 | velocity Verlet | energy and angular momentum to 1 part in 10^8 over 1000 orbits; Kepler's third law |

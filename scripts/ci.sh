@@ -2,31 +2,36 @@
 # The checks of physics3-handbook. CI runs this script, and each pull request runs it on a server first, with the
 # host and the commit in the pull request body.
 #
-# Usage: scripts/ci.sh [--build] [--no-install] [--no-phb]
+# Usage: scripts/ci.sh [--build] [--no-install] [--no-phb] [--no-go]
 #   --build        also build a draft of every volume with `phb build --all --draft` (or PHB_BUILD=1)
 #   --no-install   use the `phb` on PATH as it is, and do not install the pinned release
 #   --no-phb       skip the phb steps: install, `phb check` and the build (or PHB_CHECK=0)
+#   --no-go        skip the Go steps of sims/ (or SIMS_CHECK=0)
 #
 # Environment:
 #   PHB_SRC         a local checkout of physics3-agent; phb is installed from it in place of the tag in EDITION
 #   PHB_BUILD=1     the same as --build
 #   PHB_CHECK=0     the same as --no-phb; the switch in .github/workflows/ci.yml is "1"
 #   MATH3_ROADMAP   a local roadmap.yaml of math3-handbook; else the file is fetched at math3_commit of EDITION
+#   SIMS_CHECK=0    the same as --no-go
+#   GO              the go command (default: go on PATH)
 #
 # Steps: read the pins in EDITION, install phb at the pinned tag with uv, check the roadmap (roadmap.yaml is
 # current, catalogue.py check and coverage, regen.py --check), check the text for em and en dashes, run
-# `phb check`, and on request `phb build --all --draft`.
+# gofmt, go vet and go test in sims/, run `phb check`, and on request `phb build --all --draft`.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
 build="${PHB_BUILD:-0}"
 phb="${PHB_CHECK:-1}"
+sims="${SIMS_CHECK:-1}"
 install=1
 for arg in "$@"; do
   case "$arg" in
     --build) build=1 ;;
     --no-install) install=0 ;;
     --no-phb) phb=0 ;;
+    --no-go) sims=0 ;;
     -h | --help)
       awk 'NR > 1 && /^#/ { sub(/^# ?/, ""); print; next } NR > 1 { exit }' "$0"
       exit 0
@@ -141,6 +146,23 @@ elif [ "$rc" != 1 ]; then
   exit 1
 fi
 echo "none"
+
+if [ "$sims" = 1 ]; then
+  # The simulations of sims/: the Go module github.com/tamnd/physics3-handbook/sims (sims/README.md).
+  go="${GO:-go}"
+  command -v "$go" >/dev/null || { echo "ci: Go is not installed; install it, set GO, or run with --no-go" >&2; exit 1; }
+  step "sims: gofmt, go vet, go test ($("$go" version))"
+  unformatted="$(cd sims && "$("$go" env GOROOT)/bin/gofmt" -l .)"
+  if [ -n "$unformatted" ]; then
+    echo "ci: run gofmt -w on these files of sims/:" >&2
+    echo "$unformatted" >&2
+    exit 1
+  fi
+  (cd sims && "$go" vet ./... && "$go" test ./...)
+else
+  step "sims"
+  echo "off: SIMS_CHECK=0 or --no-go"
+fi
 
 if [ "$phb" = 1 ]; then
   step "phb check"
