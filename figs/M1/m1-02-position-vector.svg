@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="158.04pt" height="174.96pt" viewBox="0 0 158.04 174.96">
 <!-- figure m1-02-position-vector from figs/M1/m1-02-position-vector.py, function position_vector; fig:position-vector -->
-<metadata id="m3-figure">{"name": "m1-02-position-vector", "source": "figs/M1/m1-02-position-vector.py", "function": "position_vector", "labels": ["fig:position-vector"], "sha256": "73f50c664e9e608f8a94d8981bd4fa2a8c29efcbfe3f22817d4c4deb036bf424"}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-position-vector", "source": "figs/M1/m1-02-position-vector.py", "function": "position_vector", "labels": ["fig:position-vector"], "sha256": "73f50c664e9e608f8a94d8981bd4fa2a8c29efcbfe3f22817d4c4deb036bf424", "alt": "Three axes x, y and z meet at the origin O. An arrow r goes from O to a point P. Dashed lines drop from P to the floor plane and then to the x and y axes, which shows the components x, y and z. Three short arrows of length 1 along the axes are the unit vectors."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -57,9 +57,9 @@
 <path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 44.39 -133.17 L 44.39 -17.8 " transform="matrix(0.994, 0, 0, -0.994, -30.789, -3.883)"/>
 <path fill="#6b7280" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 3.4 0 L 0.83 0.94 L 1.68 0 L 0.83 -0.93 Z M 3.4 0 " transform="matrix(0, -0.994, -0.994, 0, 13.333, 15.357)"/>
 <g clip-path="url(#clip-0)">
-<path fill="none" stroke-width="1.196" stroke="#2c8996" stroke-miterlimit="10" d="M 44.39 -133.17 L 173.28 -60.24 " transform="matrix(0.994, 0, 0, -0.994, -30.789, -3.883)"/>
+<path fill="none" stroke-width="1.196" stroke="#a1381b" stroke-miterlimit="10" d="M 44.39 -133.17 L 173.28 -60.24 " transform="matrix(0.994, 0, 0, -0.994, -30.789, -3.883)"/>
 </g>
-<path fill="#2c8996" stroke-width="0.921" stroke="#2c8996" stroke-miterlimit="10" d="M 4.1 0 L 1.53 0.94 L 2.4 0 L 1.52 -0.94 Z M 4.1 0 " transform="matrix(0.865, -0.489, -0.489, -0.865, 139.571, 57.056)"/>
+<path fill="#a1381b" stroke-width="0.921" stroke="#a1381b" stroke-miterlimit="10" d="M 4.1 0 L 1.53 0.94 L 2.4 0 L 1.52 -0.94 Z M 4.1 0 " transform="matrix(0.865, -0.489, -0.489, -0.865, 139.571, 57.056)"/>
 <g clip-path="url(#clip-1)">
 <path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 44.39 -133.17 L 132.08 -176.01 " transform="matrix(0.994, 0, 0, -0.994, -30.789, -3.883)"/>
 </g>
@@ -71,16 +71,16 @@
 <path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 111.89 -166.14 L 176.15 -150.75 " transform="matrix(0.994, 0, 0, -0.994, -30.789, -3.883)"/>
 <path fill="#1f2328" d="M 145.98 54.38 C 145.98 53.45 145.22 52.7 144.29 52.7 C 143.36 52.7 142.61 53.45 142.61 54.38 C 142.61 55.31 143.36 56.07 144.29 56.07 C 145.22 56.07 145.98 55.31 145.98 54.38 Z M 145.98 54.38 "/>
 <path fill="#1f2328" d="M 15.02 128.48 C 15.02 127.55 14.26 126.8 13.33 126.8 C 12.4 126.8 11.65 127.55 11.65 128.48 C 11.65 129.41 12.4 130.17 13.33 130.17 C 14.26 130.17 15.02 129.41 15.02 128.48 Z M 15.02 128.48 "/>
-<g fill="#6b7280">
+<g fill="#4b5563">
 <use xlink:href="#glyph-0-0" x="105.996" y="168.864"/>
 </g>
-<g fill="#6b7280">
+<g fill="#4b5563">
 <use xlink:href="#glyph-0-1" x="118.76" y="98.711"/>
 </g>
-<g fill="#6b7280">
+<g fill="#4b5563">
 <use xlink:href="#glyph-0-2" x="16.567" y="7.935"/>
 </g>
-<g fill="#2c8996">
+<g fill="#a1381b">
 <use xlink:href="#glyph-1-0" x="71.766" y="88.184"/>
 </g>
 <g fill="#1f2328">

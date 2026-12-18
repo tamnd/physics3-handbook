@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="219.98pt" height="152.91pt" viewBox="0 0 219.98 152.91">
 <!-- figure m1-02-target-two-angles from figs/M1/m1-02-target-two-angles.py, function target; fig:target-two-angles -->
-<metadata id="m3-figure">{"name": "m1-02-target-two-angles", "source": "figs/M1/m1-02-target-two-angles.py", "function": "target", "labels": ["fig:target-two-angles"], "sha256": "228de9798051c7e88460425271abb29f5115a37a0bd22b58a33fb9e0bf2b78b9"}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-target-two-angles", "source": "figs/M1/m1-02-target-two-angles.py", "function": "target", "labels": ["fig:target-two-angles"], "sha256": "228de9798051c7e88460425271abb29f5115a37a0bd22b58a33fb9e0bf2b78b9", "alt": "Two paths start at the origin at 15 m/s and pass through a target 12 m away and 5 m up: a low path at 41 degrees that reaches it just after its highest point, and a high path at 71 degrees that comes down steeply onto it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="295.86pt" height="149.96pt" viewBox="0 0 295.86 149.96">
 <!-- figure m1-02-same-range-pairs from figs/M1/m1-02-same-range-pairs.py, function pairs; fig:same-range-pairs -->
-<metadata id="m3-figure">{"name": "m1-02-same-range-pairs", "source": "figs/M1/m1-02-same-range-pairs.py", "function": "pairs", "labels": ["fig:same-range-pairs"], "sha256": "8b92460bb82c96d85749e596c137b15e2e44019fedf4354086c0bc119271e9cd"}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-same-range-pairs", "source": "figs/M1/m1-02-same-range-pairs.py", "function": "pairs", "labels": ["fig:same-range-pairs"], "sha256": "8b92460bb82c96d85749e596c137b15e2e44019fedf4354086c0bc119271e9cd", "alt": "Four parabolic paths at 15 m/s. The paths at 20 and 70 degrees meet the ground at the same point, near 15 m; the paths at 35 and 55 degrees meet it at another common point, near 22 m. In each pair the steeper path goes much higher."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

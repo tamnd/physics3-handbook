@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="183.36pt" height="95.13pt" viewBox="0 0 183.36 95.13">
 <!-- figure m1-02-helix-ramp from figs/M1/m1-02-helix-ramp.py, function helix; fig:helix-ramp -->
-<metadata id="m3-figure">{"name": "m1-02-helix-ramp", "source": "figs/M1/m1-02-helix-ramp.py", "function": "helix", "labels": ["fig:helix-ramp"], "sha256": "bed06e356ec49534206f91e5efc555b1a23320906b8bd51f1bef79b535139935"}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-helix-ramp", "source": "figs/M1/m1-02-helix-ramp.py", "function": "helix", "labels": ["fig:helix-ramp"], "sha256": "bed06e356ec49534206f91e5efc555b1a23320906b8bd51f1bef79b535139935", "alt": "A helix winds up around a vertical axis for two turns. At one point on it the velocity arrow is along the helix, and the acceleration arrow is horizontal and points to the axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -616,9 +616,9 @@
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 177.34 -36.54 L 176.32 -35.6 " transform="matrix(0.991, 0, 0, -0.991, -1.386, -3.184)"/>
 </g>
 <g clip-path="url(#clip-18)">
-<path fill="none" stroke-width="1.196" stroke="#2c8996" stroke-miterlimit="10" d="M 170.93 -31.72 L 128.37 -39.33 " transform="matrix(0.991, 0, 0, -0.991, -1.386, -3.184)"/>
+<path fill="none" stroke-width="1.196" stroke="#a1381b" stroke-miterlimit="10" d="M 170.93 -31.72 L 128.37 -39.33 " transform="matrix(0.991, 0, 0, -0.991, -1.386, -3.184)"/>
 </g>
-<path fill="#2c8996" stroke-width="0.921" stroke="#2c8996" stroke-miterlimit="10" d="M 4.1 0 L 1.52 0.94 L 2.39 0 L 1.53 -0.94 Z M 4.1 0 " transform="matrix(-0.975, 0.174, 0.174, 0.975, 127.928, 35.414)"/>
+<path fill="#a1381b" stroke-width="0.921" stroke="#a1381b" stroke-miterlimit="10" d="M 4.1 0 L 1.52 0.94 L 2.39 0 L 1.53 -0.94 Z M 4.1 0 " transform="matrix(-0.975, 0.174, 0.174, 0.975, 127.928, 35.414)"/>
 <g clip-path="url(#clip-19)">
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 8.7 -50.43 L 7.88 -51.14 " transform="matrix(0.991, 0, 0, -0.991, -1.386, -3.184)"/>
 </g>
@@ -1099,7 +1099,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="137.837" y="7.334"/>
 </g>
-<g fill="#2c8996">
+<g fill="#a1381b">
 <use xlink:href="#glyph-0-1" x="120.355" y="32.408"/>
 </g>
 <g fill="#1f2328">
