@@ -26,5 +26,5 @@ def area(c):
         c.region(pts, color=col, k=0.8)
     c.curve(f.fn(cart_v, 0, 8), color="series1")
     c.label(f(0.62, 2.0), "+8\\,\\mathrm{m}", pos="center", size="footnotesize")
-    c.label(f(4, -1.45), "-8\\,\\mathrm{m}", pos="center", size="footnotesize")
+    c.label(f(4, -1.95), "-8\\,\\mathrm{m}", pos="center", size="footnotesize")
     c.label(f(7.38, 2.0), "+8\\,\\mathrm{m}", pos="center", size="footnotesize")

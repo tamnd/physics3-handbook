@@ -6,10 +6,10 @@ translator: agent:m1ch01
 reviewed_by: ""
 ---
 
-- **Vị trí và độ dịch chuyển.** Vị trí $x(t)$ của một chất điểm là tọa độ của nó trên một trục có gốc và chiều dương, trong một hệ quy chiếu. Độ dời $\Delta x = x_2 - x_1$ không phụ thuộc vào gốc tọa độ. Quãng đường đi được là tổng độ lớn của mọi độ dịch chuyển, và nó không bao giờ nhỏ hơn $\lvert \Delta x \rvert$. Đơn vị: m.
+- **Vị trí và độ dịch chuyển.** Vị trí $x(t)$ của một chất điểm là tọa độ của nó trên một trục có gốc và chiều dương, trong một hệ quy chiếu. Độ dịch chuyển $\Delta x = x_2 - x_1$ không phụ thuộc vào gốc tọa độ. Quãng đường đi được là tổng độ lớn của mọi độ dịch chuyển, và nó không bao giờ nhỏ hơn $\lvert \Delta x \rvert$. Đơn vị: m.
 - **Vận tốc.** Vận tốc trung bình là $\bar v = \Delta x / \Delta t$, hệ số góc của một cát tuyến của đồ thị $x$-$t$. Vận tốc tức thời là giới hạn $v = \mathrm{d}x/\mathrm{d}t$, hệ số góc của tiếp tuyến. Dấu của nó cho biết chiều chuyển động; tốc độ là $\lvert v \rvert$. Đơn vị: m/s.
 - **Gia tốc.** Gia tốc là $a = \mathrm{d}v/\mathrm{d}t = \mathrm{d}^2x/\mathrm{d}t^2$, hệ số góc của đồ thị $v$-$t$. Khi $v$ và $a$ cùng dấu, tốc độ tăng; khi chúng trái dấu, tốc độ giảm. Đơn vị: $\mathrm{m/s^2}$.
-- **Chuyển động suy ra từ gia tốc.** $v(t) = v(0) + \int_0^t a\,\mathrm{d}t'$ và $x(t) = x(0) + \int_0^t v\,\mathrm{d}t'$. Độ dời là diện tích dưới đồ thị $v$-$t$, trong đó phần diện tích nằm dưới trục được lấy dấu âm. Hai giá trị ban đầu phải lấy từ ngoài bản ghi.
+- **Chuyển động suy ra từ gia tốc.** $v(t) = v(0) + \int_0^t a\,\mathrm{d}t'$ và $x(t) = x(0) + \int_0^t v\,\mathrm{d}t'$. Độ dịch chuyển là diện tích dưới đồ thị $v$-$t$, trong đó phần diện tích nằm dưới trục được lấy dấu âm. Hai giá trị ban đầu phải lấy từ ngoài bản ghi.
 - **Gia tốc không đổi.** $v = v_0 + a t$, $x = x_0 + v_0 t + \tfrac12 a t^2$ và $v^2 = v_0^2 + 2a(x - x_0)$. Các công thức này chỉ đúng khi $a$ không đổi.
 - **Rơi tự do.** Với trục $y$ hướng lên, $a_y = -g$ đối với mọi vật, miễn là lực cản của không khí nhỏ so với trọng lượng. Gần mặt đất, $g$ nằm trong khoảng từ $9{,}78$ đến $9{,}83\ \mathrm{m/s^2}$. Một vật rơi từ trạng thái nghỉ qua độ cao $h$ mất thời gian $\sqrt{2h/g}$ và đạt tốc độ $\sqrt{2gh}$ ở cuối. Tại điểm cao nhất của một cú ném, $v = 0$ và $a = -g$.
 - **Quy luật ở phần mở đầu.** Các khoảng cách trên @fig:opening-strobe dài thêm $g\,\Delta t^2 = 2{,}45\ \mathrm{cm}$ sau mỗi lần đèn chớp, vì sai phân bậc hai của $d = \tfrac12 g t^2$ bằng $g$ (@sec:rate-of-change-of-velocity). Các khoảng cách dài thêm đều nhau nghĩa là gia tốc không đổi.

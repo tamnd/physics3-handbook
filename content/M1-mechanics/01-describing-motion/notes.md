@@ -18,7 +18,7 @@ title: Notes
 
 ## Where it goes
 
-Chapter 2 makes the position, the velocity and the acceleration into vectors, and the equations of constant acceleration then hold for each component of a projectile. Chapter 3 asks what makes a body accelerate and answers with Newton's second law. It also explains why all bodies fall with the same $g$ when the air is left out. Chapter 4 gives the force of the air, and it finds the steady speed of the sheet of paper in @sec:where-air-matters. Chapter 6 shows that @eq:const-a-speed is the work-energy theorem for a constant force. Chapter 13 explains why the accelerometer of a phone at rest reads $g$ and a phone in free fall reads zero (@mis:sensor-reads-acceleration).
+Chapter 2 makes the position, the velocity and the acceleration into vectors, and the equations of constant acceleration then hold for each component of a projectile. Chapter 3 asks what makes a body accelerate and answers with Newton's second law. With the same $g$ for all bodies, the law gives the weight of a body, $mg$. Chapter 11 says why $g$ is the same for every body. Chapter 4 gives the force of the air, and it finds the steady speed of the sheet of paper in @sec:where-air-matters. Chapter 6 shows that @eq:const-a-speed is the work-energy theorem for a constant force. Chapter 4 explains with the normal force why the accelerometer of a phone at rest reads $g$ and a phone in free fall reads zero (@mis:sensor-reads-acceleration), and Chapter 13 comes back to it.
 
 ## Uses today
 

@@ -2,7 +2,7 @@
 
 The model d = g t^2 / 2 with g = 9.81 m/s^2, drawn in cm: 0, 4.9, 19.6, 44.1, 78.5 and 122.6 cm. The velocity arrows
 (left column) have the length 5 cm of the drawing for each 1 m/s, so that they grow by 4.9 cm in each step; the
-acceleration arrows (right column) all have the same length.
+acceleration arrows (right, in two columns so that the first two do not overlap) all have the same length.
 """
 
 from _m1_01 import G_MODEL, ball
@@ -34,10 +34,11 @@ def strobe(c):
         if big:
             c.label((x0, -k), str(k), pos="left", size="scriptsize", gap=1.5)
     c.label((x0, 6), r"\mathrm{cm}", pos="center", size="scriptsize")
-    for d, v in zip(D, V):
+    for k, (d, v) in enumerate(zip(D, V)):
         ball(c, (0, -d), 1.8, color="muted")
         if v > 0:
             c.arrow((-8, -d), (-8, -d - KV * v), color="series1", width=style.VECTOR)
-        c.arrow((8, -d), (8, -d - LA), color="series2", width=style.VECTOR)
+        xa = 8 if k % 2 == 0 else 12   # two columns, so that the arrows of the first two balls do not overlap
+        c.arrow((xa, -d), (xa, -d - LA), color="series2", width=style.VECTOR)
     c.label((-8, 6), r"\vec v", pos="center", color="series1")
-    c.label((8, 6), r"\vec a", pos="center", color="series2")
+    c.label((10, 6), r"\vec a", pos="center", color="series2")

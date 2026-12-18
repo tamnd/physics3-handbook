@@ -61,7 +61,7 @@ Each velocity is the slope of a straight part of the graph. The first part is $1
 :::
 
 ::: solution exr:stopping-distance-wet
-The speed is $50\ \mathrm{km/h} = 13.9\ \mathrm{m/s}$. During the reaction time the car goes $13.9\ \mathrm{m/s} \times 1.2\ \mathrm{s} = 16.7\ \mathrm{m}$. The braking distance follows from $v^2 = v_0^2 + 2a(x - x_0)$ with $v = 0$: $v_0^2 / (2 \times 4.0\ \mathrm{m/s^2}) = 24.1\ \mathrm{m}$. The total is 40.8 m. On the dry road the braking distance is $v_0^2 / (2 \times 7.0\ \mathrm{m/s^2}) = 13.8\ \mathrm{m}$, and the total is $16.7\ \mathrm{m} + 13.8\ \mathrm{m} = 30.4\ \mathrm{m}$. The reaction distance is the same; the braking distance grows as $1/\lvert a \rvert$.
+The speed is $50\ \mathrm{km/h} = 13.9\ \mathrm{m/s}$. During the reaction time the car goes $13.9\ \mathrm{m/s} \times 1.2\ \mathrm{s} = 16.7\ \mathrm{m}$. The braking distance follows from $v^2 = v_0^2 + 2a(x - x_0)$ with $v = 0$: $v_0^2 / (2 \times 4.0\ \mathrm{m/s^2}) = 24.1\ \mathrm{m}$. The total is 40.8 m. On the dry road the braking distance is $v_0^2 / (2 \times 7.0\ \mathrm{m/s^2}) = 13.8\ \mathrm{m}$, and the total is $16.67\ \mathrm{m} + 13.78\ \mathrm{m} = 30.4\ \mathrm{m}$. The reaction distance is the same; the braking distance grows as $1/\lvert a \rvert$.
 :::
 
 ::: answer exr:integrate-6t
@@ -81,11 +81,11 @@ Write L for length and T for time. (a) $v t^2$ has the dimension $\mathrm{L\,T^{
 :::
 
 ::: answer exr:eyes-off-the-road
-About 50 m for 2 s with the eyes off the road; 30 m to 110 m for 1 s to 4 s.
+About 60 m for 2 s with the eyes off the road; 30 m to 110 m for 1 s to 4 s.
 :::
 
 ::: solution exr:eyes-off-the-road
-The inputs: 100 km/h is 28 m/s, and a short message takes about 2 s to read, between 1 s and 4 s. The car moves at a constant velocity, so the distance is $28\ \mathrm{m/s} \times 2\ \mathrm{s} \approx 56\ \mathrm{m}$, or about 50 m to one significant figure. That is the length of half a football field, driven blind.
+The inputs: 100 km/h is 28 m/s, and a short message takes about 2 s to read, between 1 s and 4 s. The car moves at a constant velocity, so the distance is $28\ \mathrm{m/s} \times 2\ \mathrm{s} \approx 56\ \mathrm{m}$, or about 60 m to one significant figure. That is the length of half a football field, driven blind.
 :::
 
 ::: answer exr:bolt-ends
