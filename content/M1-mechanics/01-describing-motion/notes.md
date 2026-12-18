@@ -16,6 +16,10 @@ title: Notes
 **The tower of Pisa.** The story that Galileo dropped balls of different weights from the Leaning Tower of Pisa comes from Vincenzo Viviani, his last pupil. Viviani wrote it in 1654, more than ten years after the death of Galileo. Galileo's own writings do not describe such a test, and historians do not agree on whether it took place [@drake1978]. The result is not in doubt: when the air does not matter, bodies of different mass fall together.
 :::
 
+## Where it goes
+
+Chapter 2 makes the position, the velocity and the acceleration into vectors, and the equations of constant acceleration then hold for each component of a projectile. Chapter 3 asks what makes a body accelerate and answers with Newton's second law. It also explains why all bodies fall with the same $g$ when the air is left out. Chapter 4 gives the force of the air, and it finds the steady speed of the sheet of paper in @sec:where-air-matters. Chapter 6 shows that @eq:const-a-speed is the work-energy theorem for a constant force. Chapter 13 explains why the accelerometer of a phone at rest reads $g$ and a phone in free fall reads zero (@mis:sensor-reads-acceleration).
+
 ## Uses today
 
 - **The phone in your pocket.** Its accelerometer is a tiny mass on springs, cut from silicon. When the phone accelerates, the mass moves a little and changes a capacitance. The app phyphox reads it, with the microphone and the barometer, and exports the numbers [@staacks2018].

@@ -1,11 +1,11 @@
 title: Mô tả chuyển động
 budget: 34
-concepts: [position, frame-of-reference, displacement, trajectory, velocity, speed, acceleration, free-fall]
+concepts: [position, frame-of-reference, displacement, trajectory, velocity, speed, acceleration, free-fall, constant-acceleration, sample-rate, drift]
 figures: [m1-01-opening-strobe, m1-01-axis-and-origin, m1-01-bolt-positions, m1-01-displacement-vs-distance, m1-01-two-frames, m1-01-secant-slope, m1-01-bolt-velocity, m1-01-secant-to-tangent, m1-01-reading-xt, m1-01-speed-vs-velocity, m1-01-motion-maps, m1-01-sign-of-a, m1-01-xt-vt-at-stack, m1-01-cart-three-graphs, m1-01-bolt-acceleration, m1-01-area-under-vt, m1-01-constant-a-derivation, m1-01-braking-vt, m1-01-changing-acceleration, m1-01-free-fall-strobe, m1-01-ball-up-down-graphs, m1-01-fall-time-vs-height, m1-01-air-drag-falls, m1-01-fall-g-per-height, m1-01-fall-data-fit, m1-01-timing-error, m1-01-sampling-grid, m1-01-numeric-derivative-noise, m1-01-trapezoid-rule, m1-01-offset-drift, m1-01-lift-height-two-ways, m1-01-lab-lift-reading, m1-01-lab-fall-setup, m1-01-lab-sound-record, m1-01-mis-graph-is-a-picture, m1-01-mis-same-place, m1-01-exr-cyclist-graph, m1-01-exr-balcony-throw, m1-01-exr-two-trains, m1-01-exr-lift-record, m1-01-exr-ruler-drop, m1-01-exr-window]
 sims: []
-data: []
+data: [bolt-berlin-2009]
 sources: [helene2010, moritz2000, harnsoongnoen2024, drake1978, clagett1968, galilei1638, staacks2018, kleppner2014, morin2008, french1971, feynman1963, trowbridge1980, trowbridge1981, mcdermott1987, beichner1994]
 source: content/M1-mechanics/01-describing-motion/chapter.yaml
-source_hash: "e24b7901"
+source_hash: "a0fb6e91"
 translator: agent:m1ch01
 reviewed_by: ""

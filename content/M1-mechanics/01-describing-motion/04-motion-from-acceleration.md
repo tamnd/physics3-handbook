@@ -26,7 +26,7 @@ You can check the areas with the formula of the cart. From $v(t) = 0.75\,t^2 - 6
 
 ## Constant acceleration {#sec:constant-acceleration}
 
-When the acceleration is constant, the two integrals are easy, and they give the three equations that you met at school.
+Motion with **constant acceleration** has the same $a$ at each instant. Then the two integrals are easy, and they give the three equations that you met at school.
 
 ::: derivation der:constant-acceleration (The equations of constant acceleration)
 Let $a$ be constant, and let $v_0$ and $x_0$ be the velocity and the position at $t = 0$. From @eq:velocity-from-acceleration, $v(t) = v_0 + \int_0^t a\,\mathrm{d}t' = v_0 + a t$. Put this into @eq:position-from-velocity: $x(t) = x_0 + \int_0^t (v_0 + a t')\,\mathrm{d}t' = x_0 + v_0 t + \tfrac12 a t^2$. Take $t = (v - v_0)/a$ from the first result and put it into the second; the terms in $v_0 v$ cancel, and what remains is the third equation:

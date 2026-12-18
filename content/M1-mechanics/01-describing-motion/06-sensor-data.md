@@ -6,7 +6,7 @@ A phone does not give you the function $a(t)$. Its sensor gives a list of number
 
 ## Sampling {#sec:sampling}
 
-A sensor measures at equal steps of time. The step $\Delta t$ is the [sample interval]{.idx}, and $f = 1/\Delta t$ is the [sample rate]{.idx}. Many phones read the accelerometer at about 400 Hz, so $\Delta t = 2.5\ \mathrm{ms}$. A video at 30 frames per second has $\Delta t = 33\ \mathrm{ms}$, and a slow-motion video at 240 frames per second has $\Delta t = 4.2\ \mathrm{ms}$. The record of the sensor is the list of pairs $(t_k, a_k)$ with $t_k = k\,\Delta t$.
+A sensor measures at equal steps of time. The step $\Delta t$ is the [sample interval]{.idx}, and $f = 1/\Delta t$ is the **sample rate**. Many phones read the accelerometer at about 400 Hz, so $\Delta t = 2.5\ \mathrm{ms}$. A video at 30 frames per second has $\Delta t = 33\ \mathrm{ms}$, and a slow-motion video at 240 frames per second has $\Delta t = 4.2\ \mathrm{ms}$. The record of the sensor is the list of pairs $(t_k, a_k)$ with $t_k = k\,\Delta t$.
 
 The sample rate limits what the record can show. The landing of a dropped phone on a cushion lasts about 20 ms. At 400 Hz the sensor reads 8 samples during the landing and draws the shape of the peak. At 50 Hz it reads one sample during the landing, often far from the top of the peak, and the record shows a small bump instead of a tall peak. @fig:sampling-grid shows the two cases. As a rule, the sample interval must be several times shorter than the fastest change that you want to see.
 
@@ -44,7 +44,7 @@ An integral treats noise in the opposite way to a derivative. Random errors of t
 
 Suppose the sensor reads $a + \delta a$ instead of $a$, with the same small [offset]{.idx} $\delta a$ at each sample. A phone at rest on a table that is tilted by 0.3 degrees gives such an offset: its horizontal axis reads $g \sin 0.3^\circ = 0.05\ \mathrm{m/s^2}$, and it is not moving. The offset is constant, so the integrals of @sec:constant-acceleration apply to it. After a time $t$ the velocity is wrong by $\delta a\,t$ and the position by
 $$ \delta x = \tfrac12\,\delta a\,t^2. $$ {#eq:drift}
-The error grows as the square of the time. This effect is called [drift]{.idx}. @ex:drift-ten-seconds puts in the numbers for a tilted phone. An error of 2.6 m after 10 s grows to 92 m after a minute. @fig:offset-drift shows the error for three offsets.
+The error grows as the square of the time. This effect is called **drift**. @ex:drift-ten-seconds puts in the numbers for a tilted phone. An error of 2.6 m after 10 s grows to 92 m after a minute. @fig:offset-drift shows the error for three offsets.
 
 ::: example ex:drift-ten-seconds (The drift of a tilted phone)
 A phone lies on a table that is tilted by 0.3 degrees. You integrate the record of its horizontal axis twice for 10 s, and the phone does not move. What velocity and what position does the integral give? How small must the tilt be for an error of the position below 1 cm after 10 s?

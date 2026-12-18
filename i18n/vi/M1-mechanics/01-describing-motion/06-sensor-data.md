@@ -1,7 +1,7 @@
 ---
 title: Số liệu từ cảm biến
 source: content/M1-mechanics/01-describing-motion/06-sensor-data.md
-source_hash: "6551a14c"
+source_hash: "9aab4f00"
 translator: agent:m1ch01
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Lấy mẫu {#sec:sampling}
 
-Một cảm biến đo sau những bước thời gian bằng nhau. Bước $\Delta t$ là [khoảng lấy mẫu]{.idx}, và $f = 1/\Delta t$ là [tần số lấy mẫu]{.idx}. Nhiều điện thoại đọc gia tốc kế với tần số khoảng 400 Hz, nên $\Delta t = 2{,}5\ \mathrm{ms}$. Một video 30 khung hình mỗi giây có $\Delta t = 33\ \mathrm{ms}$, và một video quay chậm 240 khung hình mỗi giây có $\Delta t = 4{,}2\ \mathrm{ms}$. Bản ghi của cảm biến là danh sách các cặp $(t_k, a_k)$ với $t_k = k\,\Delta t$.
+Một cảm biến đo sau những bước thời gian bằng nhau. Bước $\Delta t$ là [khoảng lấy mẫu]{.idx}, và $f = 1/\Delta t$ là **tần số lấy mẫu**. Nhiều điện thoại đọc gia tốc kế với tần số khoảng 400 Hz, nên $\Delta t = 2{,}5\ \mathrm{ms}$. Một video 30 khung hình mỗi giây có $\Delta t = 33\ \mathrm{ms}$, và một video quay chậm 240 khung hình mỗi giây có $\Delta t = 4{,}2\ \mathrm{ms}$. Bản ghi của cảm biến là danh sách các cặp $(t_k, a_k)$ với $t_k = k\,\Delta t$.
 
 Tần số lấy mẫu giới hạn những gì bản ghi có thể cho thấy. Khi một chiếc điện thoại rơi xuống một tấm đệm, cú chạm kéo dài khoảng 20 ms. Ở 400 Hz, cảm biến đọc 8 mẫu trong cú chạm và vẽ được hình dạng của đỉnh. Ở 50 Hz, nó đọc một mẫu trong cú chạm, thường ở xa đỉnh, và bản ghi cho thấy một gợn nhỏ thay cho một đỉnh cao. @fig:sampling-grid cho thấy hai trường hợp. Theo quy tắc, khoảng lấy mẫu phải ngắn hơn vài lần so với thay đổi nhanh nhất mà bạn muốn thấy.
 
@@ -48,7 +48,7 @@ Tích phân tác động lên nhiễu theo cách ngược với đạo hàm. Cá
 
 Giả sử cảm biến đọc $a + \delta a$ thay cho $a$, với cùng một [độ lệch không]{.idx} nhỏ $\delta a$ ở mỗi mẫu. Một chiếc điện thoại nằm yên trên một mặt bàn nghiêng 0,3 độ cho một độ lệch như vậy: trục nằm ngang của nó đọc $g \sin 0{,}3^\circ = 0{,}05\ \mathrm{m/s^2}$, trong khi nó không chuyển động. Độ lệch là hằng số, nên các tích phân ở @sec:constant-acceleration áp dụng được cho nó. Sau thời gian $t$, vận tốc sai một lượng $\delta a\,t$ và vị trí sai một lượng
 $$ \delta x = \tfrac12\,\delta a\,t^2. $$ {#eq:drift}
-Sai số tăng theo bình phương thời gian. Hiệu ứng này gọi là [sự trôi]{.idx}. @ex:drift-ten-seconds tính các con số cho một điện thoại nằm nghiêng. Sai số 2,6 m sau 10 s tăng lên 92 m sau một phút. @fig:offset-drift cho thấy sai số với ba độ lệch.
+Sai số tăng theo bình phương thời gian. Hiệu ứng này gọi là **sự trôi**. @ex:drift-ten-seconds tính các con số cho một điện thoại nằm nghiêng. Sai số 2,6 m sau 10 s tăng lên 92 m sau một phút. @fig:offset-drift cho thấy sai số với ba độ lệch.
 
 ::: example ex:drift-ten-seconds (Sự trôi của một điện thoại nằm nghiêng)
 Một điện thoại nằm trên một mặt bàn nghiêng 0,3 độ. Bạn tích phân hai lần bản ghi của trục nằm ngang của nó trong 10 s, và điện thoại không chuyển động. Tích phân cho vận tốc và vị trí bằng bao nhiêu? Độ nghiêng phải nhỏ đến mức nào để sai số của vị trí dưới 1 cm sau 10 s?

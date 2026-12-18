@@ -78,6 +78,16 @@ Write a Go program that makes the samples of $a(t) = 2\cos(2\pi t)$, in $\mathrm
 When you throw a ball hard, your hand moves it over about 1 m and it leaves at about 20 m/s. Estimate the average acceleration of the ball in your hand, in $\mathrm{m/s^2}$ and as a multiple of $g$. State the model that you use.
 :::
 
+::: exercise exr:phone-on-the-floor (A result that is far off) {level=2 kind=context}
+A reader does @lab:free-fall-g in Hanoi, where $g = 9.787\ \mathrm{m/s^2}$, but puts the phone on the floor beside the board. The table gives the mean time of five drops from each height. The times are simulated.
+
+| $H$ (m) | 0.400 | 0.700 | 1.000 | 1.250 | 1.500 |
+| --- | --- | --- | --- | --- | --- |
+| $t$ (s) | 0.291 | 0.380 | 0.454 | 0.508 | 0.553 |
+
+(a) Fit the line $t = \beta\sqrt{H} + \tau$ of @lab:free-fall-g to the data, and find $g$ with its standard uncertainty. (b) Does it agree with the local value? (c) Find the cause of the difference. Correct each time for it, and fit again.
+:::
+
 ::: exercise exr:mean-speed-of-a-fall (Two averages of one fall) {level=3 kind=derivation}
 A stone falls from rest through a height $h$ and reaches the speed $v_\mathrm{f}$. (a) Show that the average of its speed over the time of the fall is $\tfrac12 v_\mathrm{f}$. (b) Find the average of its speed over the height, $\frac1h \int_0^h v\,\mathrm{d}y$. (c) Why do the two averages differ? Which of them is the average velocity of @eq:average-velocity?
 :::

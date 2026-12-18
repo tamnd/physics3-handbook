@@ -160,6 +160,18 @@ About $200\ \mathrm{m/s^2}$, or about $20g$.
 Model: the hand gives the ball a constant acceleration from rest over $d = 1\ \mathrm{m}$. Then $v^2 = 2 a d$, so $a = v^2/2d = (20\ \mathrm{m/s})^2 / 2\ \mathrm{m} = 200\ \mathrm{m/s^2}$, which is $200/9.81 \approx 20$ times $g$. The real acceleration is not constant, so its peak is larger than this average. The throw takes $2d/v = 0.1\ \mathrm{s}$.
 :::
 
+::: answer exr:phone-on-the-floor
+(a) $g = 10.11 \pm 0.13\ \mathrm{m/s^2}$. (b) No: it is $0.32\ \mathrm{m/s^2}$ too high, 2.5 standard uncertainties. (c) The click reaches the phone late. After the correction, $g = 9.87 \pm 0.13\ \mathrm{m/s^2}$, which agrees.
+:::
+
+::: solution exr:phone-on-the-floor
+(a) Take $X = \sqrt{H}$: 0.6325, 0.8367, 1.0000, 1.1180 and 1.2247 in $\sqrt{\mathrm{m}}$. A least-squares fit gives $\beta = 0.4448 \pm 0.0028\ \mathrm{s/\sqrt{m}}$ and $\tau = 0.009 \pm 0.003\ \mathrm{s}$, with the uncertainties from the scatter of the five points about the line. Then $g = 2/\beta^2 = 10.11\ \mathrm{m/s^2}$ and $\delta g = g \times 2\,\delta\beta/\beta = 0.13\ \mathrm{m/s^2}$.
+
+(b) The difference from the local value is $10.11 - 9.787 = 0.32\ \mathrm{m/s^2}$, which is 2.5 times the standard uncertainty. A chance difference this large is rare, so a systematic error is likely.
+
+(c) The phone is on the floor. The click of the ruler starts at the height $H$, and it needs the time $H/(343\ \mathrm{m/s})$ to reach the phone. The landing is next to the phone. So the clock starts late, and each time is short by $H/(343\ \mathrm{m/s})$: 1.2 ms at 0.4 m and 4.4 ms at 1.5 m. This error grows with $H$, so it changes the slope and not only the intercept. Add $H/(343\ \mathrm{m/s})$ to each time: 0.2922, 0.3820, 0.4569, 0.5116 and 0.5574 s. The new fit gives $\beta = 0.4501 \pm 0.0029\ \mathrm{s/\sqrt{m}}$, $\tau = 0.007\ \mathrm{s}$ and $g = 9.87 \pm 0.13\ \mathrm{m/s^2}$. It differs from $9.787\ \mathrm{m/s^2}$ by $0.08\ \mathrm{m/s^2}$, less than one standard uncertainty. With the phone at half height, as the lab asks, the two delays cancel.
+:::
+
 ::: answer exr:mean-speed-of-a-fall
 (a) $\tfrac12 v_\mathrm{f}$. (b) $\tfrac23 v_\mathrm{f}$. (c) The average over the time is the average velocity of @eq:average-velocity.
 :::

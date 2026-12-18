@@ -1,0 +1,10 @@
+{
+ "athlete": "Usain Bolt",
+ "event": "100 m final, IAAF World Championships, Berlin, 16 August 2009",
+ "time_origin": "the start gun",
+ "reaction_time_s": 0.146,
+ "sigma_t_s": 0.02,
+ "source": "Helene and Yamashita 2010, Table I, arXiv:0911.1952v2",
+ "doi": "10.1119/1.3274162",
+ "original": "biomechanics report of the IAAF (Graubner and Nixdorf)"
+}

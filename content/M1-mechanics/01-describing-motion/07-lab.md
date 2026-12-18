@@ -57,7 +57,7 @@ Do these steps:
 The setup of the free-fall lab. A ruler lies on the table and sticks out over the edge, with the ball on its end. A quick hit moves the ruler out from under the ball, and the ball falls a height $H$ onto a board. The phone lies beside the line of the fall, at about half the height, so that the two sounds travel the same distance to it.
 :::
 
-Why half the height? Sound moves at about $343\ \mathrm{m/s}$. With the phone on the floor, the click needs $H/(343\ \mathrm{m/s})$ more time to reach the phone than the landing, and each $t$ is short by 2.9 ms for each metre of $H$. For $H = 1\ \mathrm{m}$ that makes $g$ about 1.3 percent too high. At half the height the two sounds travel about the same distance, and the delays cancel. @fig:lab-sound-record shows the sound of one drop from 1.00 m.
+Why half the height? Sound moves at about $343\ \mathrm{m/s}$. With the phone on the floor, the click needs $H/(343\ \mathrm{m/s})$ more time to reach the phone than the landing, and each $t$ is short by 2.9 ms for each metre of $H$. For $H = 1\ \mathrm{m}$ that makes $g$ about 1.3 percent too high. At half the height the two sounds travel about the same distance, and the delays cancel. @fig:lab-sound-record shows the sound of one drop from 1.00 m. @exr:phone-on-the-floor shows what the error does to a set of data.
 
 ::: figure fig:lab-sound-record {fig=m1-01-lab-sound-record width=0.8}
 What the microphone hears in one drop from 1.00 m, simulated. The hit of the ruler and the landing of the ball make two short loud bursts. The clock starts when the sound first rises above the threshold (dashed) and stops at the next burst, 0.452 s later.

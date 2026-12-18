@@ -1,7 +1,7 @@
 ---
 title: "Thí nghiệm: thang máy và quả bóng rơi"
 source: content/M1-mechanics/01-describing-motion/07-lab.md
-source_hash: "4d13080e"
+source_hash: "a6f30c68"
 translator: agent:m1ch01
 reviewed_by: ""
 ---
@@ -61,7 +61,7 @@ Hãy làm theo các bước sau:
 Cách bố trí thí nghiệm rơi tự do. Một cây thước nằm trên bàn và thò ra ngoài mép bàn, quả bóng đặt ở đầu thước. Một cú đánh nhanh đẩy thước ra khỏi chỗ dưới quả bóng, và quả bóng rơi một độ cao $H$ xuống một tấm ván. Điện thoại đặt cạnh đường rơi, ở khoảng nửa độ cao, để hai âm thanh đi cùng một quãng đường đến nó.
 :::
 
-Vì sao lại đặt ở nửa độ cao? Âm thanh truyền với tốc độ khoảng $343\ \mathrm{m/s}$. Nếu điện thoại nằm trên sàn, tiếng cách cần thêm $H/(343\ \mathrm{m/s})$ để đến điện thoại so với tiếng chạm ván, nên mỗi $t$ ngắn đi 2,9 ms cho mỗi mét của $H$. Với $H = 1\ \mathrm{m}$, điều này làm $g$ lớn hơn khoảng 1,3 phần trăm. Ở nửa độ cao, hai âm thanh đi gần cùng một quãng đường, và hai độ trễ triệt tiêu nhau. @fig:lab-sound-record cho thấy âm thanh của một lần thả từ độ cao 1,00 m.
+Vì sao lại đặt ở nửa độ cao? Âm thanh truyền với tốc độ khoảng $343\ \mathrm{m/s}$. Nếu điện thoại nằm trên sàn, tiếng cách cần thêm $H/(343\ \mathrm{m/s})$ để đến điện thoại so với tiếng chạm ván, nên mỗi $t$ ngắn đi 2,9 ms cho mỗi mét của $H$. Với $H = 1\ \mathrm{m}$, điều này làm $g$ lớn hơn khoảng 1,3 phần trăm. Ở nửa độ cao, hai âm thanh đi gần cùng một quãng đường, và hai độ trễ triệt tiêu nhau. @fig:lab-sound-record cho thấy âm thanh của một lần thả từ độ cao 1,00 m. @exr:phone-on-the-floor cho thấy sai số này làm gì với một bộ số liệu.
 
 ::: figure fig:lab-sound-record {fig=m1-01-lab-sound-record width=0.8}
 Âm thanh mà micrô nghe được trong một lần thả từ 1,00 m, mô phỏng. Cú đánh vào thước và lúc bóng chạm ván tạo ra hai đợt âm ngắn và to. Đồng hồ bắt đầu chạy khi âm thanh lần đầu vượt ngưỡng (đứt nét) và dừng ở đợt âm tiếp theo, 0,452 s sau đó.

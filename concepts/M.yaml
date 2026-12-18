@@ -72,6 +72,27 @@
     vi: rơi tự do
   home: M1/01-describing-motion/05-free-fall
   prerequisites: [acceleration]
+- id: constant-acceleration
+  term:
+    en: constant acceleration
+    vi: gia tốc không đổi
+  home: M1/01-describing-motion/04-motion-from-acceleration
+  prerequisites: [acceleration]
+  first_met: S14
+- id: sample-rate
+  term:
+    en: sample rate
+    vi: tần số lấy mẫu
+  forms:
+    en: [sample rates]
+  home: M1/01-describing-motion/06-sensor-data
+  prerequisites: []
+- id: drift
+  term:
+    en: drift
+    vi: sự trôi
+  home: M1/01-describing-motion/06-sensor-data
+  prerequisites: [acceleration]
 - id: force
   term:
     en: force
