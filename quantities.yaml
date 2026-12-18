@@ -425,11 +425,36 @@
   dim: T I
   unit: C
   home: E1
+- symbol: e
+  name: elementary charge
+  dim: T I
+  unit: C
+  home: E1
 - symbol: k
   name: Coulomb constant
   dim: M L^3 T^-4 I^-2
   unit: N m^2/C^2
   home: E1
+- symbol: N
+  name: number of elementary charges
+  dim: 1
+  unit: 1
+  home: E1/01-charge
+- symbol: \eta
+  name: viscosity of a fluid
+  dim: M L^-1 T^-1
+  unit: Pa s
+  home: E1/01-charge
+- symbol: e_1
+  name: apparent charge of a drop
+  dim: T I
+  unit: C
+  home: E1/01-charge
+- symbol: \epsilon
+  name: change of the exponent of the force law
+  dim: 1
+  unit: 1
+  home: E1/01-charge
 - symbol: E
   name: electric field
   dim: M L T^-3 I^-1

@@ -1,9 +1,20 @@
-# The notation of shelf E (docs/content-format.md). The entries have the fields of a phb notation registry
-# (latex, meaning, concept, volume, local), so that they can join notation/registry.yaml when the series has one.
-# A `local` scope is a chapter (CODE/NN-folder) where the symbol has another meaning. The source of the E1 entries is
-# the notation table of docs/plan/volumes/E1.md. U (potential energy) and P (power) keep their meaning from M1.
-shelf: E
-units: SI
+# The notation of shelf E, Electricity and Magnetism (docs/content-format.md, section 1, and docs/plan/40-the-chapter.md).
+#
+# Each symbol has these fields, as in notation/M.yaml:
+#
+#   latex:   the symbol as the text writes it in math
+#   macro:   the macro of the math table of phb, or "" when the text writes the symbol with plain LaTeX
+#   meaning: the quantity that the symbol stands for, in the words of the name of its entry in quantities.yaml
+#   concept: the id of the concept in concepts/<shelf>.yaml, or "" when the symbol has no concept
+#   volume:  the volume, or the volume and the chapter folder where the symbol is first used
+#   local:   true when the meaning holds only in the chapter of `volume`; false when it holds in the whole shelf
+#
+# quantities.yaml gives the dimension and the SI unit of each symbol. The source of the E1 entries is the notation
+# table of docs/plan/volumes/E1.md; a chapter that is written gives its symbols the folder of the chapter. U (potential
+# energy) and P (power) keep their meaning from shelf M.
+# The units check reads this file. The check of the tables of symbols reads notation/registry.yaml, which keeps the
+# symbols of the tables of the chapters that are written.
+
 conventions:
   - The direction of E at a point is the direction of the force on a small positive charge at that point.
   - A current I flows in the direction in which positive charge would move.
@@ -11,186 +22,386 @@ conventions:
   - Vectors are bold upright, unit vectors have a hat, and components have indices.
   - Circuits use the passive sign convention. The current enters a resistor, a capacitor or an inductor at the end with the higher potential.
   - AC circuits use complex amplitudes with exp(i omega t), and the physical quantity is the real part. The text writes i for the square root of -1.
+  - Numbers use SI units with a space between the number and the unit. A constant comes from constants.yaml.
+
 symbols:
+  # E1 Electricity and Magnetism
   - latex: 'q'
-    meaning: electric charge of a test charge or a particle
+    macro: ""
+    meaning: electric charge
     concept: electric-charge
-    volume: E1
+    volume: E1/01-charge
+    local: false
   - latex: 'Q'
-    meaning: electric charge of a body or a plate
+    macro: ""
+    meaning: electric charge
     concept: electric-charge
-    volume: E1
-    local:
-      - scope: E1/11-inductance-ac
-        meaning: the quality factor of a resonant circuit
+    volume: E1/01-charge
+    local: false
   - latex: 'e'
-    meaning: the elementary charge, exact in the SI
-    volume: E1
+    macro: ""
+    meaning: elementary charge
+    concept: elementary-charge
+    volume: E1/01-charge
+    local: false
   - latex: 'k'
-    meaning: the Coulomb constant, 1/(4 pi epsilon_0)
-    volume: E1
+    macro: ""
+    meaning: Coulomb constant, 1/(4 pi epsilon_0)
+    concept: coulomb-constant
+    volume: E1/01-charge
+    local: false
   - latex: '\varepsilon_0'
-    meaning: the vacuum electric permittivity
-    volume: E1
+    macro: ""
+    meaning: vacuum electric permittivity
+    concept: vacuum-permittivity
+    volume: E1/01-charge
+    local: false
   - latex: '\mathbf{r}_{12}'
-    meaning: the vector from charge 2 to charge 1
-    volume: E1
+    macro: ""
+    meaning: vector from charge 2 to charge 1
+    concept: ""
+    volume: E1/01-charge
+    local: false
   - latex: '\hat{\mathbf{r}}_{12}'
-    meaning: the unit vector from charge 2 to charge 1
-    volume: E1
+    macro: ""
+    meaning: unit vector from charge 2 to charge 1
+    concept: ""
+    volume: E1/01-charge
+    local: false
   - latex: '\mathbf{F}_{12}'
-    meaning: the force on body 1 from body 2
-    volume: E1
+    macro: ""
+    meaning: force on charge 1 from charge 2
+    concept: ""
+    volume: E1/01-charge
+    local: false
+  - latex: 'N'
+    macro: ""
+    meaning: number of elementary charges, a whole number
+    concept: ""
+    volume: E1/01-charge
+    local: true
+  - latex: '\eta'
+    macro: ""
+    meaning: viscosity of a fluid
+    concept: ""
+    volume: E1/01-charge
+    local: true
+  - latex: 'e_1'
+    macro: ""
+    meaning: apparent charge of a drop from Stokes's law
+    concept: ""
+    volume: E1/01-charge
+    local: true
+  - latex: '\epsilon'
+    macro: ""
+    meaning: change of the exponent in 1/r^(2+epsilon)
+    concept: ""
+    volume: E1/01-charge
+    local: true
   - latex: '\lambda'
-    meaning: the charge per length
+    macro: ""
+    meaning: charge per length
+    concept: ""
     volume: E1
-    local:
-      - scope: E1/13-em-waves
-        meaning: the wavelength
+    local: false
   - latex: '\sigma'
-    meaning: the charge per area
+    macro: ""
+    meaning: charge per area
+    concept: ""
     volume: E1
-    local:
-      - scope: E1/06-current
-        meaning: the conductivity
-      - scope: E1/10-faraday-law
-        meaning: the conductivity
+    local: false
   - latex: '\rho'
-    meaning: the charge per volume
+    macro: ""
+    meaning: charge per volume
+    concept: ""
     volume: E1
-    local:
-      - scope: E1/06-current
-        meaning: the resistivity
-      - scope: E1/10-faraday-law
-        meaning: the resistivity
+    local: false
   - latex: '\mathbf{E}'
-    meaning: the electric field
+    macro: ""
+    meaning: electric field
     concept: electric-field
     volume: E1
+    local: false
   - latex: '\mathbf{p}'
-    meaning: the electric dipole moment, from the negative to the positive charge
+    macro: ""
+    meaning: electric dipole moment, from the negative to the positive charge
+    concept: ""
     volume: E1
+    local: false
   - latex: '\Phi_E'
-    meaning: the electric flux
+    macro: ""
+    meaning: electric flux
+    concept: ""
     volume: E1
+    local: false
   - latex: '\mathrm{d}\mathbf{A}'
-    meaning: the vector area element, outward on a closed surface
+    macro: ""
+    meaning: vector area element, outward on a closed surface
+    concept: ""
     volume: E1
+    local: false
   - latex: '\hat{\mathbf{n}}'
-    meaning: the unit normal of a surface, outward on a closed surface
+    macro: ""
+    meaning: unit normal of a surface, outward on a closed surface
+    concept: ""
     volume: E1
+    local: false
   - latex: 'V'
-    meaning: the electric potential
+    macro: ""
+    meaning: electric potential
     concept: electric-potential
     volume: E1
+    local: false
   - latex: 'u_E'
-    meaning: the energy per volume of the electric field
+    macro: ""
+    meaning: energy per volume of the electric field
+    concept: ""
     volume: E1
+    local: false
   - latex: 'u_B'
-    meaning: the energy per volume of the magnetic field
+    macro: ""
+    meaning: energy per volume of the magnetic field
+    concept: ""
     volume: E1
+    local: false
   - latex: 'C'
-    meaning: the capacitance
+    macro: ""
+    meaning: capacitance
     concept: capacitance
     volume: E1
+    local: false
   - latex: '\kappa'
-    meaning: the dielectric constant (relative permittivity)
+    macro: ""
+    meaning: dielectric constant (relative permittivity)
+    concept: ""
     volume: E1
+    local: false
   - latex: '\mathbf{P}'
-    meaning: the polarization
+    macro: ""
+    meaning: polarization
+    concept: ""
     volume: E1
+    local: false
   - latex: '\mathbf{D}'
-    meaning: the electric displacement
+    macro: ""
+    meaning: electric displacement
+    concept: ""
     volume: E1
+    local: false
   - latex: '\chi_e'
-    meaning: the electric susceptibility
+    macro: ""
+    meaning: electric susceptibility
+    concept: ""
     volume: E1
+    local: false
   - latex: 'I'
-    meaning: the electric current, positive in the direction in which positive charge moves
+    macro: ""
+    meaning: electric current, positive in the direction in which positive charge moves
     concept: electric-current
     volume: E1
-    local:
-      - scope: E1/13-em-waves
-        meaning: the intensity of a wave, where the chapter writes it without the index w
+    local: false
   - latex: '\mathbf{J}'
-    meaning: the current density
+    macro: ""
+    meaning: current density
+    concept: ""
     volume: E1
+    local: false
   - latex: 'n'
-    meaning: the number of charge carriers per volume
+    macro: ""
+    meaning: number of charge carriers per volume
+    concept: ""
     volume: E1
+    local: false
   - latex: '\mathbf{v}_d'
-    meaning: the drift velocity
+    macro: ""
+    meaning: drift velocity
+    concept: ""
     volume: E1
+    local: false
   - latex: 'R'
-    meaning: the resistance
+    macro: ""
+    meaning: resistance
     concept: resistance
     volume: E1
+    local: false
   - latex: '\mathcal{E}'
-    meaning: the electromotive force (emf)
+    macro: ""
+    meaning: electromotive force (emf)
+    concept: ""
     volume: E1
+    local: false
   - latex: '\tau'
-    meaning: the time constant, RC or L/R
+    macro: ""
+    meaning: time constant, RC or L/R
+    concept: ""
     volume: E1
+    local: false
   - latex: '\mathbf{B}'
-    meaning: the magnetic field
+    macro: ""
+    meaning: magnetic field
+    concept: ""
     volume: E1
+    local: false
   - latex: '\mu_0'
-    meaning: the vacuum magnetic permeability
+    macro: ""
+    meaning: vacuum magnetic permeability
+    concept: ""
     volume: E1
+    local: false
   - latex: '\mathrm{d}\boldsymbol{\ell}'
-    meaning: the line element along a wire or a loop, in the direction of the current or of the circulation
+    macro: ""
+    meaning: line element along a wire or a loop, in the direction of the current or of the circulation
+    concept: ""
     volume: E1
+    local: false
   - latex: '\mathbf{m}'
-    meaning: the magnetic dipole moment
+    macro: ""
+    meaning: magnetic dipole moment
+    concept: ""
     volume: E1
+    local: false
   - latex: '\mathbf{M}'
-    meaning: the magnetization
+    macro: ""
+    meaning: magnetization
+    concept: ""
     volume: E1
+    local: false
   - latex: '\mathbf{H}'
-    meaning: the magnetic field strength
+    macro: ""
+    meaning: magnetic field strength
+    concept: ""
     volume: E1
+    local: false
   - latex: '\chi_m'
-    meaning: the magnetic susceptibility
+    macro: ""
+    meaning: magnetic susceptibility
+    concept: ""
     volume: E1
+    local: false
   - latex: '\mu_r'
-    meaning: the relative permeability
+    macro: ""
+    meaning: relative permeability
+    concept: ""
     volume: E1
+    local: false
   - latex: '\Phi_B'
-    meaning: the magnetic flux
+    macro: ""
+    meaning: magnetic flux
+    concept: ""
     volume: E1
+    local: false
   - latex: 'L'
-    meaning: the self inductance
+    macro: ""
+    meaning: self inductance
+    concept: ""
     volume: E1
+    local: false
   - latex: 'M_{12}'
-    meaning: the mutual inductance of coils 1 and 2
+    macro: ""
+    meaning: mutual inductance of coils 1 and 2
+    concept: ""
     volume: E1
+    local: false
   - latex: '\omega'
-    meaning: the angular frequency
+    macro: ""
+    meaning: angular frequency
+    concept: ""
     volume: E1
+    local: false
   - latex: 'f'
-    meaning: the frequency
+    macro: ""
+    meaning: frequency
+    concept: ""
     volume: E1
+    local: false
   - latex: 'Z'
-    meaning: the impedance
+    macro: ""
+    meaning: impedance
+    concept: ""
     volume: E1
+    local: false
   - latex: 'X_L'
-    meaning: the reactance of an inductor
+    macro: ""
+    meaning: reactance of an inductor
+    concept: ""
     volume: E1
+    local: false
   - latex: 'X_C'
-    meaning: the reactance of a capacitor
+    macro: ""
+    meaning: reactance of a capacitor
+    concept: ""
     volume: E1
+    local: false
   - latex: '\mathbf{J}_d'
-    meaning: the displacement current density
+    macro: ""
+    meaning: displacement current density
+    concept: ""
     volume: E1
+    local: false
   - latex: 'c'
-    meaning: the speed of light in vacuum, exact in the SI
+    macro: ""
+    meaning: speed of light in vacuum, exact in the SI
+    concept: ""
     volume: E1
+    local: false
   - latex: '\mathbf{S}'
-    meaning: the Poynting vector
+    macro: ""
+    meaning: Poynting vector
+    concept: ""
     volume: E1
+    local: false
   - latex: 'I_{\mathrm{w}}'
-    meaning: the intensity of a wave, the time average of the size of the Poynting vector
+    macro: ""
+    meaning: intensity of a wave, the time average of the size of the Poynting vector
+    concept: ""
     volume: E1
+    local: false
   - latex: 'k_{\mathrm{w}}'
-    meaning: the wave number
+    macro: ""
+    meaning: wave number
+    concept: ""
     volume: E1
+    local: false
+  # meanings that hold in one chapter only
+  - latex: '\sigma'
+    macro: ""
+    meaning: conductivity
+    concept: ""
+    volume: E1/06-current
+    local: true
+  - latex: '\rho'
+    macro: ""
+    meaning: resistivity
+    concept: ""
+    volume: E1/06-current
+    local: true
+  - latex: '\sigma'
+    macro: ""
+    meaning: conductivity
+    concept: ""
+    volume: E1/10-faraday-law
+    local: true
+  - latex: '\rho'
+    macro: ""
+    meaning: resistivity
+    concept: ""
+    volume: E1/10-faraday-law
+    local: true
+  - latex: 'Q'
+    macro: ""
+    meaning: quality factor of a resonant circuit
+    concept: ""
+    volume: E1/11-inductance-ac
+    local: true
+  - latex: '\lambda'
+    macro: ""
+    meaning: wavelength
+    concept: ""
+    volume: E1/13-em-waves
+    local: true
+  - latex: 'I'
+    macro: ""
+    meaning: intensity of a wave, where the chapter writes it without the index w
+    concept: ""
+    volume: E1/13-em-waves
+    local: true
