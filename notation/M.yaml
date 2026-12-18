@@ -216,6 +216,18 @@ symbols:
     concept: rocket-equation
     volume: M1/05-momentum
     local: true
+  - latex: L
+    macro: ""
+    meaning: length of a rod
+    concept: ""
+    volume: M1/05-momentum
+    local: true
+  - latex: \lambda
+    macro: ""
+    meaning: mass per unit length
+    concept: ""
+    volume: M1/05-momentum
+    local: true
   - latex: W
     macro: ""
     meaning: work

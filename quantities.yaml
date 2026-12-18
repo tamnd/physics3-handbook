@@ -97,6 +97,11 @@
   dim: 1
   unit: rad
   home: M1
+- symbol: \psi
+  name: angle; the direction of a tangent, or an angle of an orbit
+  dim: 1
+  unit: rad
+  home: M1
 - symbol: \omega
   name: angular velocity; angular frequency
   dim: T^-1
@@ -242,6 +247,11 @@
   dim: 1
   unit: rad
   home: M1
+- symbol: H
+  name: height of a drop
+  dim: L
+  unit: m
+  home: M1/01-describing-motion
 - symbol: \rho
   name: radius of curvature of a path
   dim: L
@@ -257,6 +267,56 @@
   dim: T
   unit: s
   home: M1/04-everyday-forces
+- symbol: B
+  name: coefficient of quadratic drag, \tfrac12 C_\mathrm{D}\rho A
+  dim: M L^-1
+  unit: kg/m
+  home: M1/04-everyday-forces
+- symbol: X
+  name: x coordinate of the centre of mass
+  dim: L
+  unit: m
+  home: M1/05-momentum
+- symbol: Y
+  name: y coordinate of the centre of mass
+  dim: L
+  unit: m
+  home: M1/05-momentum
+- symbol: L
+  name: length of a rod
+  dim: L
+  unit: m
+  home: M1/05-momentum
+- symbol: \lambda
+  name: mass per unit length
+  dim: M L^-1
+  unit: kg/m
+  home: M1/05-momentum
+- symbol: \sigma
+  name: mass per unit area
+  dim: M L^-2
+  unit: kg/m^2
+  home: M1/05-momentum
+- symbol: w
+  name: velocity of the mass that joins or leaves a body
+  dim: L T^-1
+  unit: m/s
+  home: M1/05-momentum
+- symbol: \varepsilon
+  name: depth of a potential well
+  dim: M L^2 T^-2
+  unit: J
+  home: M1/06-work-and-energy
+- symbol: \sigma
+  name: size of a molecule in the Lennard-Jones potential
+  dim: L
+  unit: m
+  home: M1/06-work-and-energy
+- symbol: C_\mathrm{rr}
+  name: coefficient of rolling resistance
+  dim: 1
+  unit: 1
+  home: M1/06-work-and-energy
 - symbol: \mu
   name: reduced mass
   dim: M
@@ -326,6 +386,11 @@
   name: launch speed as a fraction of the circular speed
   dim: 1
   unit: 1
+  home: M1/12-orbits
+- symbol: \varpi
+  name: angle of the periapsis from the axis
+  dim: 1
+  unit: rad
   home: M1/12-orbits
 - symbol: \Omega
   name: angular velocity of a rotating frame
