@@ -1,7 +1,7 @@
 ---
 title: Rơi tự do
 source: content/M1-mechanics/01-describing-motion/05-free-fall.md
-source_hash: "62c8c2f7"
+source_hash: "6051a36f"
 translator: agent:m1ch01
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ Bạn ném một quả bóng thẳng lên với tốc độ 12 m/s. Nó lên cao
 Chọn $y_0 = 0$ tại bàn tay. Ở điểm cao nhất, vận tốc bằng không trong một khoảnh khắc. Phương trình thứ nhất của @eq:free-fall-equations cho $0 = 12\ \mathrm{m/s} - g t$, nên $t = 12/9{,}81\ \mathrm{s} = 1{,}22\ \mathrm{s}$. Phương trình thứ ba cho độ cao, $y = v_{0y}^2 / 2g = 144/19{,}62\ \mathrm{m} = 7{,}34\ \mathrm{m}$. Quả bóng trở về tay khi $y = 0$, nên $12 t - \tfrac12 g t^2 = 0$, và $t = 2 \times 12/9{,}81\ \mathrm{s} = 2{,}45\ \mathrm{s}$. Khi đó $v_y = 12 - 9{,}81 \times 2{,}45 = -12\ \mathrm{m/s}$. Quả bóng trở về với tốc độ bằng tốc độ lúc rời tay, và thời gian đi lên bằng thời gian đi xuống.
 :::
 
-@fig:ball-up-down-graphs vẽ cú ném này. Đây là câu trả lời đầy đủ cho câu hỏi ở phần mở đầu. Ở điểm cao nhất, $v_y = 0$ và $a_y = -9{,}81\ \mathrm{m/s^2}$. Gia tốc như nhau tại mọi điểm của chuyển động: khi đi lên, ở điểm cao nhất và khi đi xuống. Đồ thị $v$-$t$ là một đường thẳng. Nó đi qua không ở điểm cao nhất mà không bị gãy, và độ dốc của nó ở đó là $-g$, như ở mọi chỗ khác.
+@fig:ball-up-down-graphs vẽ cú ném này. Đây là câu trả lời đầy đủ cho câu hỏi ở phần mở đầu. Ở điểm cao nhất, $v_y = 0$ và $a_y = -9{,}81\ \mathrm{m/s^2}$. Gia tốc như nhau tại mọi điểm của chuyển động: khi đi lên, ở điểm cao nhất và khi đi xuống. Đồ thị $v$-$t$ là một đường thẳng. Nó đi qua không ở điểm cao nhất mà không bị gãy, và độ dốc của nó ở đó là $-g$, như ở mọi chỗ khác. @mis:zero-at-the-top bàn về lỗi thường gặp này.
 
 ::: figure fig:ball-up-down-graphs {fig=m1-01-ball-up-down-graphs width=0.85}
 Quả bóng ở @ex:throw-up. Độ cao là một parabol có đỉnh tại 7,34 m và 1,22 s. Vận tốc là một đường thẳng đi qua không ở điểm cao nhất. Gia tốc bằng $-9{,}81\ \mathrm{m/s^2}$ trong suốt chuyển động, kể cả ở điểm cao nhất, nơi đường nét đứt cắt cả ba đồ thị.
@@ -111,7 +111,7 @@ Máy tính cho kết quả khớp $g = 9{,}8135 \pm 0{,}3747\ \mathrm{m/s^2}$. P
 $$ g = 9.8 \pm 0.4\ \mathrm{m/s^2}. $$
 Cùng quy tắc đó cho $10{,}0 \pm 0{,}3$ trong bảng, và $10{,}33 \pm 0{,}05$ cho độ cao 1,20 m. Một kết quả không có độ bất định không phải là một phép đo. Một kết quả có quá nhiều chữ số khẳng định một độ chính xác mà số liệu không có. Một cách viết gọn đặt độ bất định của các chữ số cuối trong ngoặc: $9{,}8(4)\ \mathrm{m/s^2}$ nghĩa là $9{,}8 \pm 0{,}4\ \mathrm{m/s^2}$, và $9{,}807(3)$ nghĩa là $9{,}807 \pm 0{,}003$.
 
-Bình phương trong @eq:uncertainty-of-g cũng cho bạn biết cách lên kế hoạch cho một phép đo. Thời gian quan trọng gấp đôi độ cao. Một đồng hồ bấm giờ bằng tay có sai số khoảng 0,05 s, tức 11 phần trăm của một lần rơi 1 m và 22 phần trăm của $g$. Âm thanh ghi bằng điện thoại giảm sai số xuống còn vài mili giây. @fig:timing-error cho thấy độ bất định của $g$ với hai cách đo thời gian. Bài thí nghiệm của chương này dùng âm thanh ghi bằng điện thoại.
+Bình phương trong @eq:uncertainty-of-g cũng cho bạn biết cách lên kế hoạch cho một phép đo. Thời gian quan trọng gấp đôi độ cao. Một đồng hồ bấm giờ bằng tay có sai số khoảng 0,05 s, tức 11 phần trăm của một lần rơi 1 m và 22 phần trăm của $g$. Âm thanh ghi bằng điện thoại giảm sai số xuống còn vài mili giây. @fig:timing-error cho thấy độ bất định của $g$ với hai cách đo thời gian. @lab:free-fall-g dùng âm thanh ghi bằng điện thoại.
 
 ::: figure fig:timing-error {fig=m1-01-timing-error width=0.8}
 Độ bất định tương đối của $g$ từ một lần rơi được đo thời gian, $2\,\delta t/t$, theo độ cao. Với đồng hồ bấm giờ bằng tay ($\delta t = 0{,}05\ \mathrm{s}$), nó giảm từ 31 phần trăm ở 0,5 m xuống 13 phần trăm ở 3 m. Với âm thanh ghi bằng điện thoại ($\delta t = 0{,}005\ \mathrm{s}$), nó nhỏ hơn 10 lần. Thả từ cao hơn có lợi, nhưng chỉ theo $1/\sqrt h$.

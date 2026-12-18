@@ -3,3 +3,4 @@
 '$1.5$': '$1{,}5$'
 '$\text{Moon}$': '$\text{Mặt Trăng}$'
 '$\text{Earth}$': '$\text{Trái Đất}$'
+'A graph of the time of a fall in seconds against the height in metres, from 0 to 1.6 metres. The curve for the Moon rises to 1.4 seconds; the curve for the Earth, below it, rises to 0.57 seconds. Five measured points lie on the Earth curve between 0.6 and 1.4 metres.': 'Đồ thị thời gian rơi tính bằng giây theo độ cao tính bằng mét, từ 0 đến 1,6 mét. Đường của Mặt Trăng tăng đến 1,4 giây; đường của Trái Đất, nằm dưới, tăng đến 0,57 giây. Năm điểm đo nằm trên đường của Trái Đất trong khoảng 0,6 đến 1,4 mét.'

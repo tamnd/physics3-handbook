@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/M1-mechanics/01-describing-motion/summary.md
-source_hash: "27f017af"
+source_hash: "977838f0"
 translator: agent:m1ch01
 reviewed_by: ""
 ---
@@ -12,9 +12,12 @@ reviewed_by: ""
 - **Chuyển động suy ra từ gia tốc.** $v(t) = v(0) + \int_0^t a\,\mathrm{d}t'$ và $x(t) = x(0) + \int_0^t v\,\mathrm{d}t'$. Độ dời là diện tích dưới đồ thị $v$-$t$, trong đó phần diện tích nằm dưới trục được lấy dấu âm. Hai giá trị ban đầu phải lấy từ ngoài bản ghi.
 - **Gia tốc không đổi.** $v = v_0 + a t$, $x = x_0 + v_0 t + \tfrac12 a t^2$ và $v^2 = v_0^2 + 2a(x - x_0)$. Các công thức này chỉ đúng khi $a$ không đổi.
 - **Rơi tự do.** Với trục $y$ hướng lên, $a_y = -g$ đối với mọi vật, miễn là lực cản của không khí nhỏ so với trọng lượng. Gần mặt đất, $g$ nằm trong khoảng từ $9{,}78$ đến $9{,}83\ \mathrm{m/s^2}$. Một vật rơi từ trạng thái nghỉ qua độ cao $h$ mất thời gian $\sqrt{2h/g}$ và đạt tốc độ $\sqrt{2gh}$ ở cuối. Tại điểm cao nhất của một cú ném, $v = 0$ và $a = -g$.
+- **Quy luật ở phần mở đầu.** Các khoảng cách trên @fig:opening-strobe dài thêm $g\,\Delta t^2 = 2{,}45\ \mathrm{cm}$ sau mỗi lần đèn chớp, vì sai phân bậc hai của $d = \tfrac12 g t^2$ bằng $g$ (@sec:rate-of-change-of-velocity). Các khoảng cách dài thêm đều nhau nghĩa là gia tốc không đổi.
 - **Thứ nguyên và ước lượng.** Mọi số hạng của một phương trình có cùng thứ nguyên. Thứ nguyên cho dạng của một kết quả, chẳng hạn $t = C\sqrt{h/g}$, nhưng không cho con số $C$. Một phép ước lượng dùng các số liệu đầu vào tròn và nêu rõ chúng, và cho kết quả với một hoặc hai chữ số có nghĩa.
 - **Độ bất định.** Một giá trị đo có một độ bất định chuẩn, viết với một hoặc hai chữ số có nghĩa, như $g = 9{,}8 \pm 0{,}4\ \mathrm{m/s^2}$. Với một tích các lũy thừa, các độ bất định tương đối cộng theo bình phương, mỗi độ bất định nhân với số mũ của nó: với $g = 2H/t^2$, $\delta g/g = \sqrt{(\delta H/H)^2 + (2\,\delta t/t)^2}$.
 - **Số liệu từ cảm biến.** Đạo hàm của số liệu lấy mẫu làm nhiễu lớn lên, theo $1/\Delta t$ đối với vận tốc và theo $1/\Delta t^2$ đối với gia tốc. Quy tắc hình thang lấy tích phân các mẫu, và nhiễu ngẫu nhiên triệt tiêu một phần trong tổng. Một độ lệch không đổi $\delta a$ gây ra sai số vị trí $\tfrac12\,\delta a\,t^2$, tăng lên không giới hạn.
+- **Điện thoại đo gì.** Gia tốc kế đọc $R = g + a$ theo một trục hướng lên: $9{,}8\ \mathrm{m/s^2}$ khi đứng yên và bằng không khi rơi tự do. Gia tốc là $a = R - R_0$, với $R_0$ là số đọc khi đứng yên. Trong thang máy, gia tốc kế và khí áp kế cho cùng một độ cao khi bạn đặt vận tốc bằng không ở mỗi lần dừng.
+- **Những sai lầm thường gặp.** Gia tốc có thể ngược chiều chuyển động. Vận tốc bằng không không có nghĩa là gia tốc bằng không. Gia tốc âm không có nghĩa là chậm dần. Đồ thị $x$-$t$ không phải là hình vẽ của đường đi. Hai vật ở cùng một chỗ có thể có tốc độ khác nhau.
 
 ## Kí hiệu
 
@@ -36,3 +39,4 @@ reviewed_by: ""
 | $\delta g$ | độ bất định chuẩn của $g$ | $\mathrm{m/s^2}$ |
 | $\delta a$ | độ lệch của một cảm biến gia tốc | $\mathrm{m/s^2}$ |
 | $f$ | tần số lấy mẫu | Hz |
+| $R$, $R_0$ | số đọc của gia tốc kế điện thoại; giá trị khi đứng yên | $\mathrm{m/s^2}$ |

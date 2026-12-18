@@ -1,3 +1,4 @@
 # The labels of figs/M1/m1-01-axis-and-origin.py in Vietnamese.
 '(a)~origin at the lamp post': '(a)~gốc tọa độ ở cột đèn'
 '(b)~origin at the bus stop': '(b)~gốc tọa độ ở trạm xe buýt'
+'Two copies of a road with a lamp post, a car and a bus stop. Under each road is an x axis in metres. In the top copy the zero of the axis is at the lamp post and the car is at 30 m. In the bottom copy the zero is at the bus stop and the car is at minus 20 m.': 'Hai bản vẽ của cùng một con đường có cột đèn, ô tô và trạm xe buýt. Dưới mỗi con đường là một trục x tính bằng mét. Ở bản vẽ trên, gốc của trục đặt ở cột đèn và ô tô ở 30 m. Ở bản vẽ dưới, gốc đặt ở trạm xe buýt và ô tô ở âm 20 m.'

@@ -2,3 +2,4 @@
 '$\delta a = 0.01\,\mathrm{m/s^2}$': '$\delta a = 0{,}01\,\mathrm{m/s^2}$'
 '$\delta a = 0.05\,\mathrm{m/s^2}$': '$\delta a = 0{,}05\,\mathrm{m/s^2}$'
 '$\delta a = 0.10\,\mathrm{m/s^2}$': '$\delta a = 0{,}10\,\mathrm{m/s^2}$'
+'A graph of the position error in metres against time from 0 to 10 seconds. Three parabolas start at zero. For an offset of 0.01 metres per second squared the error reaches 0.5 metres at 10 seconds, for 0.05 it reaches 2.5 metres and for 0.10 it reaches 5 metres.': 'Đồ thị sai số vị trí tính bằng mét theo thời gian từ 0 đến 10 giây. Ba parabol bắt đầu ở không. Với độ lệch 0,01 mét trên giây bình phương, sai số đạt 0,5 mét lúc 10 giây; với 0,05 nó đạt 2,5 mét và với 0,10 nó đạt 5 mét.'

@@ -1,0 +1,13 @@
+# The labels of figs/M1/m1-01-lab-sound-record.py in Vietnamese.
+'$0.1$': '$0{,}1$'
+'$0.2$': '$0{,}2$'
+'$0.3$': '$0{,}3$'
+'$0.4$': '$0{,}4$'
+'$0.5$': '$0{,}5$'
+'$0.6$': '$0{,}6$'
+'$\Delta t = 0.452\,\mathrm{s}$': '$\Delta t = 0{,}452\,\mathrm{s}$'
+'$\text{signal}$': '$\text{tín hiệu}$'
+'$\text{hit}$': '$\text{cú đánh}$'
+'$\text{landing}$': '$\text{chạm ván}$'
+'$\text{threshold}$': '$\text{ngưỡng}$'
+'A graph of the sound signal against time from 0 to 0.6 seconds. The signal is flat and small except for two short bursts, one at 0.05 seconds, the hit of the ruler, and one at 0.50 seconds, the landing of the ball. A dashed horizontal line marks the threshold. An arrow between the two bursts is marked 0.452 seconds.': 'Đồ thị tín hiệu âm thanh theo thời gian từ 0 đến 0,6 giây. Tín hiệu phẳng và nhỏ, trừ hai đợt âm ngắn: một đợt lúc 0,05 giây, là cú đánh vào thước, và một đợt lúc 0,50 giây, là lúc quả bóng chạm ván. Một đường nằm ngang đứt nét chỉ ngưỡng. Một mũi tên giữa hai đợt âm ghi 0,452 giây.'

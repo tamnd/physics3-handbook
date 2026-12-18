@@ -58,6 +58,12 @@ A walk there and back. The walker goes from $x = 2\ \mathrm{m}$ to $x = 8\ \math
 
 In @fig:displacement-vs-distance the walker turns at $x = 8\ \mathrm{m}$. The displacement is 3 m and the distance travelled is 9 m. A runner who runs one lap of a 400 m track has a displacement of zero and a distance travelled of 400 m.
 
+::: example ex:pool (Displacement and distance in a pool)
+A swimmer starts at the wall $x = 0$ of a 25 m pool, swims to the far wall, turns, and stops at $x = 10\ \mathrm{m}$. Find the displacement and the distance travelled. Then put the origin at the far wall, with the positive direction toward the start, and find them again.
+
+With the first axis, $x_1 = 0$ and $x_2 = 10\ \mathrm{m}$, so $\Delta x = 10\ \mathrm{m} - 0 = 10\ \mathrm{m}$. The path is 25 m out and 15 m back, so $s = 25\ \mathrm{m} + 15\ \mathrm{m} = 40\ \mathrm{m}$. With the second axis, $x_1' = 25\ \mathrm{m}$ and $x_2' = 15\ \mathrm{m}$, so $\Delta x' = -10\ \mathrm{m}$. The size of the displacement stays the same, and its sign changes because the positive direction changed. The distance travelled is 40 m again, because it does not depend on the axis. Check: $s = 40\ \mathrm{m}$ is not less than $\lvert \Delta x \rvert = 10\ \mathrm{m}$.
+:::
+
 The set of points that a particle passes through is its **trajectory**. On a line the trajectory is a piece of the axis. The walker of @fig:displacement-vs-distance has the trajectory from 2 m to 8 m, and part of it twice. The trajectory has no time in it. The flash picture of @fig:opening-strobe (a) is a trajectory with a mark at each flash, and the marks add a little time to it. The graph of $x$ against $t$ adds all of it. Chapter 2 treats trajectories that are curves in a plane or in space.
 
 ## Frames that move {#sec:frames-that-move}

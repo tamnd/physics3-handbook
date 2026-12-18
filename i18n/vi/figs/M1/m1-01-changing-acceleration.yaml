@@ -2,3 +2,4 @@
 '$10.1$': '$10{,}1$'
 '$-0.32$': '$-0{,}32$'
 '$0.32$': '$0{,}32$'
+'Three graphs on one time axis from 0 to 3 seconds. Bottom: the acceleration, a cosine between plus and minus 2 metres per second squared. Middle: the velocity, a sine between plus and minus 0.32 metres per second. Top: the position in centimetres, which swings between 0 and 10.1; a dashed curve that starts with a small velocity rises away from it to about 25 centimetres.': 'Ba đồ thị trên cùng một trục thời gian từ 0 đến 3 giây. Dưới: gia tốc, một đường cosin giữa cộng và trừ 2 mét trên giây bình phương. Giữa: vận tốc, một đường sin giữa cộng và trừ 0,32 mét trên giây. Trên: vị trí tính bằng xentimét, dao động giữa 0 và 10,1; một đường đứt nét có vận tốc ban đầu nhỏ đi lên tách khỏi nó, đến khoảng 25 xentimét.'

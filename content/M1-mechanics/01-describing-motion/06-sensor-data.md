@@ -44,7 +44,13 @@ An integral treats noise in the opposite way to a derivative. Random errors of t
 
 Suppose the sensor reads $a + \delta a$ instead of $a$, with the same small [offset]{.idx} $\delta a$ at each sample. A phone at rest on a table that is tilted by 0.3 degrees gives such an offset: its horizontal axis reads $g \sin 0.3^\circ = 0.05\ \mathrm{m/s^2}$, and it is not moving. The offset is constant, so the integrals of @sec:constant-acceleration apply to it. After a time $t$ the velocity is wrong by $\delta a\,t$ and the position by
 $$ \delta x = \tfrac12\,\delta a\,t^2. $$ {#eq:drift}
-The error grows as the square of the time. This effect is called [drift]{.idx}. With $\delta a = 0.05\ \mathrm{m/s^2}$, after 10 s the velocity is wrong by 0.5 m/s and the position by 2.5 m. After a minute the position is wrong by 90 m. @fig:offset-drift shows the error for three offsets.
+The error grows as the square of the time. This effect is called [drift]{.idx}. @ex:drift-ten-seconds puts in the numbers for a tilted phone. An error of 2.6 m after 10 s grows to 92 m after a minute. @fig:offset-drift shows the error for three offsets.
+
+::: example ex:drift-ten-seconds (The drift of a tilted phone)
+A phone lies on a table that is tilted by 0.3 degrees. You integrate the record of its horizontal axis twice for 10 s, and the phone does not move. What velocity and what position does the integral give? How small must the tilt be for an error of the position below 1 cm after 10 s?
+
+The axis reads the offset $\delta a = g \sin 0.3^\circ = 9.81\ \mathrm{m/s^2} \times 0.00524 = 0.051\ \mathrm{m/s^2}$. After 10 s the velocity is wrong by $\delta a\,t = 0.51\ \mathrm{m/s}$, and @eq:drift gives $\delta x = \tfrac12 \times 0.051\ \mathrm{m/s^2} \times (10\ \mathrm{s})^2 = 2.6\ \mathrm{m}$. For $\delta x < 0.01\ \mathrm{m}$, @eq:drift asks for $\delta a < 2\,\delta x / t^2 = 2 \times 10^{-4}\ \mathrm{m/s^2}$. That is a tilt of $\delta a / g = 2 \times 10^{-5}$ rad, about 0.001 degrees. No table is that level, so you must measure the offset and subtract it.
+:::
 
 ::: figure fig:offset-drift {fig=m1-01-offset-drift interactive=offset-drift width=0.8}
 The error of the position from a twice-integrated record, for a constant offset of 0.01, 0.05 and $0.10\ \mathrm{m/s^2}$ and no other error. Each curve is a parabola $\tfrac12\,\delta a\,t^2$. In the moving version you set the offset and the noise and watch the integrated path leave the true path.
@@ -56,7 +62,7 @@ The drift is why a phone cannot find its way with its accelerometer for long. Th
 
 The pressure of the air falls as you go up. Near the ground it falls by $\rho g$ for each metre of height, where $\rho = 1.2\ \mathrm{kg/m^3}$ is the density of the air. That is about 12 Pa for each metre, out of about $101\,000\ \mathrm{Pa}$. Many phones have a barometer with a noise of about 1 Pa, so it gives a change of height to about 10 cm. Its error is noisy, but it does not grow with time in the way that the drift of @eq:drift does. The weather changes the pressure too, but only by a few pascals in ten minutes.
 
-The two sensors are good at different things. The accelerometer is precise over a few seconds, and it shows each start and stop. The barometer is rough at each instant, but it stays right over minutes. @fig:lift-height-two-ways compares them for a simulated ride in a lift. In the lab of this chapter you record a real ride.
+The two sensors are good at different things. The accelerometer is precise over a few seconds, and it shows each start and stop. The barometer is rough at each instant, but it stays right over minutes. @fig:lift-height-two-ways compares them for a simulated ride in a lift. In @lab:lift-height you record a real ride.
 
 ::: figure fig:lift-height-two-ways {fig=m1-01-lift-height-two-ways width=0.85}
 A simulated ride in a lift that goes up 30 m in 17 s. Top: the acceleration that the phone records, with an offset of $0.02\ \mathrm{m/s^2}$. Bottom: the true height (solid), the height from the twice-integrated record (dashed), which drifts away, and the height from the barometer with noise of 10 cm (points), which does not.

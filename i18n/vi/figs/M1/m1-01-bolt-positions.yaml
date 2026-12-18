@@ -1,2 +1,3 @@
 # The labels of figs/M1/m1-01-bolt-positions.py in Vietnamese.
 'start of motion': 'bắt đầu chuyển động'
+'A graph of position from 0 to 100 metres against time from 0 to 10 seconds. Eleven points: the first gaps in time are long, then the points fall on a nearly straight line from about 4 seconds on.': 'Đồ thị vị trí từ 0 đến 100 mét theo thời gian từ 0 đến 10 giây. Mười một điểm: các khoảng thời gian đầu dài, rồi từ khoảng 4 giây trở đi các điểm nằm trên một đường gần thẳng.'
