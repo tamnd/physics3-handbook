@@ -1,0 +1,13 @@
+# The labels of figs/E1/e1-02-dipole-error.py in Vietnamese.
+'$E/E_\text{far}$': '$E/E_\text{xa}$'
+'axis': 'trục'
+'bisector': 'đường trung trực'
+'$0.6$': '$0{,}6$'
+'$0.8$': '$0{,}8$'
+'$0.985$': '$0{,}985$'
+'$1.020$': '$1{,}020$'
+'$1.2$': '$1{,}2$'
+'$1.4$': '$1{,}4$'
+'$1.6$': '$1{,}6$'
+'$1.8$': '$1{,}8$'
+'A graph of the ratio of the exact dipole field to the far-field formula, against the distance in units of d, from 1 to 10. On the axis the ratio starts at 1.78 and falls toward 1; on the bisector it starts at 0.72 and rises toward 1. At 5d the ratios are 1.020 and 0.985, both marked.': 'Đồ thị tỉ số giữa điện trường chính xác của lưỡng cực và công thức ở xa, theo khoảng cách tính bằng đơn vị d, từ 1 đến 10. Trên trục, tỉ số bắt đầu ở 1,78 và giảm dần về 1; trên đường trung trực, nó bắt đầu ở 0,72 và tăng dần về 1. Tại 5d, các tỉ số là 1,020 và 0,985, cả hai đều được đánh dấu.'

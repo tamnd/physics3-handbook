@@ -109,8 +109,54 @@
     vi: điện trường
   forms:
     en: [electric fields]
-  home: E1/02-electric-field
+  home: E1/02-electric-field/01-efl-field
   prerequisites: [electric-charge, force]
+- id: test-charge
+  term:
+    en: test charge
+    vi: điện tích thử
+  forms:
+    en: [test charges]
+  home: E1/02-electric-field/01-efl-field
+  prerequisites: [electric-field]
+- id: dielectric-breakdown
+  term:
+    en: dielectric breakdown
+    vi: đánh thủng điện môi
+  home: E1/02-electric-field/01-efl-field
+  prerequisites: [electric-field]
+- id: field-line
+  term:
+    en: field line
+    vi: đường sức điện
+  forms:
+    en: [field lines]
+  home: E1/02-electric-field/02-efl-field-lines
+  prerequisites: [electric-field]
+- id: electric-dipole
+  term:
+    en: electric dipole
+    vi: lưỡng cực điện
+  forms:
+    en: [electric dipoles]
+  home: E1/02-electric-field/03-efl-dipole
+  prerequisites: [electric-field]
+- id: dipole-moment
+  term:
+    en: dipole moment
+    vi: mômen lưỡng cực điện
+  forms:
+    en: [dipole moments]
+  home: E1/02-electric-field/03-efl-dipole
+  prerequisites: [electric-dipole]
+- id: charge-density
+  term:
+    en: charge density
+    vi: mật độ điện tích
+  forms:
+    en: [charge densities]
+  home: E1/02-electric-field/04-efl-continuous
+  prerequisites: [electric-charge]
 - id: electric-potential
   term:
     en: electric potential

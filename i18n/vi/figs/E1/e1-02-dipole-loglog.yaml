@@ -1,0 +1,5 @@
+# The labels of figs/E1/e1-02-dipole-loglog.py in Vietnamese.
+'slope -2': 'hệ số góc -2'
+'slope -3': 'hệ số góc -3'
+'dipole': 'lưỡng cực'
+'A log-log graph of field strength against distance along the axis of a dipole, from 0.6 to 30 times the separation d. The exact dipole field is a solid curve that falls steeply. A dashed straight line of slope -3, the far field, meets the curve from about z = 3d on. A second straight line of slope -2, the field of one charge q, lies above the dipole curve at large distance.': 'Đồ thị log-log của độ lớn điện trường theo khoảng cách dọc theo trục của một lưỡng cực, từ 0,6 đến 30 lần khoảng cách d. Điện trường chính xác của lưỡng cực là một đường liền giảm nhanh. Một đường thẳng nét đứt có hệ số góc -3, điện trường ở xa, trùng với đường cong từ khoảng z = 3d trở đi. Một đường thẳng thứ hai có hệ số góc -2, điện trường của một điện tích q, nằm phía trên đường của lưỡng cực ở khoảng cách lớn.'

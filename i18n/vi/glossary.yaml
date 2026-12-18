@@ -685,6 +685,30 @@ entries:
     vi: điện trường
     home: E1
     source: GDPT 2018
+  - en: test charge
+    vi: điện tích thử
+    home: E1
+    source: university textbooks
+  - en: field line
+    vi: đường sức điện
+    home: E1
+    source: university textbooks
+  - en: electric dipole
+    vi: lưỡng cực điện
+    home: E1
+    source: university textbooks
+  - en: dipole moment
+    vi: mômen lưỡng cực điện
+    home: E1
+    source: university textbooks
+  - en: charge density
+    vi: mật độ điện tích
+    home: E1
+    source: university textbooks
+  - en: dielectric breakdown
+    vi: đánh thủng điện môi
+    home: E1
+    source: university textbooks
   - en: electric potential
     vi: điện thế
     home: E1

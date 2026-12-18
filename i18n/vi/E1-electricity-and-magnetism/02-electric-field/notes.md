@@ -1,0 +1,31 @@
+---
+title: Ghi chú
+source: content/E1-electricity-and-magnetism/02-electric-field/notes.md
+source_hash: "3b2eac43"
+translator: agent:e1ch02
+reviewed_by: ""
+---
+
+## Lịch sử
+
+Định luật hấp dẫn của Newton và định luật Coulomb năm 1785 là các định luật tác dụng từ xa: một vật ở đây kéo một vật ở kia, ngay lập tức, mà không có gì ở giữa. Nhiều nhà vật lí thời đó không thích điều này, nhưng các định luật cho kết quả đúng, và họ dùng chúng. Michael Faraday, người không được học toán, lại nghĩ về khoảng không gian giữa các vật. Trong những năm 1830 và 1840, ông rắc mạt sắt quanh các nam châm và nghiên cứu cách các điện tích tác dụng qua các chất cách điện, và ông mô tả các lực bằng các đường sức lấp đầy không gian quanh một điện tích hay một nam châm. Với Faraday, các đường sức là những vật có thật, có sức căng dọc theo chúng và lực đẩy ngang giữa chúng.
+
+James Clerk Maxwell, một người trẻ vừa tốt nghiệp Cambridge, đã đưa các đường sức của Faraday vào toán học. Trong bài báo *On Faraday's Lines of Force* (Về các đường sức của Faraday), đọc năm 1855 và 1856, ông so sánh các đường sức với dòng chảy của một chất lưu không có khối lượng, mà tốc độ tại mỗi điểm cho biết hướng và độ mạnh của lực. Mười năm sau, các phương trình của ông cho thấy rằng một điện trường biến đổi truyền đi trong không gian như một sóng với tốc độ ánh sáng, như tin tức trên @fig:efl-news. Từ đó, điện trường không chỉ là một cách để tính lực. Nó mang năng lượng và động lượng, như Chương 13 sẽ cho thấy.
+
+## Ứng dụng ngày nay
+
+Máy đo điện trường kiểu cối xoay (field mill) đo điện trường của không khí gần mặt đất. Các bãi phóng tàu vũ trụ dùng cả một mạng lưới các máy này: điện trường khi trời quang khoảng 100 N/C, khi nó tăng lên hàng nghìn niutơn trên culông, hoặc đổi dấu, thì đó là dấu hiệu có mây dông, và vụ phóng phải chờ. Máy photocopy và máy in laser dùng điện trường của một bề mặt tích điện: một trống tích điện hút mực vào những chỗ mà ánh sáng không làm mất điện tích. Lò vi sóng làm nóng thức ăn bằng một điện trường đổi hướng 2,45 tỉ lần mỗi giây, và các lưỡng cực nước của @sec:efl-dipole quay qua quay lại theo nó và làm ấm thức ăn. Các chương trình vẽ đường sức điện, như các hình của chương này, giúp kĩ sư thấy chỗ nào gần một đường dây cao thế hay một bảng mạch có điện trường đủ mạnh để gây ra tia lửa điện.
+
+## Sách khác
+
+Purcell và Morin giới thiệu điện trường và điện trường của điện tích phân bố liên tục trong chương đầu tiên, cùng với định luật Gauss, và đưa ra nhiều bài toán khó [@purcell2013, Chapter 1]. Griffiths trình bày điện trường của điện tích phân bố liên tục với nhiều giải tích vectơ hơn, rồi đi thẳng đến định luật Gauss [@griffiths2017, Chapter 2]. Bộ bài giảng Feynman bắt đầu tĩnh điện học từ điện trường và thông lượng của điện trường, và một chương sau về điện của khí quyển giải thích điện trường khi trời quang và mây dông [@feynman1964, Chapters 4 and 9].
+
+## Thảo luận
+
+- Nếu điện trường của một điện tích chỉ là một cách để tính lực lên một điện tích khác, thì nó có thật không? Tin tức trên @fig:efl-news thêm gì vào lập luận này?
+- Một điện tích thử phải nhỏ để nó không làm dịch chuyển các điện tích khác. Bạn có thể đo điện trường gần một quả cầu kim loại bằng một điện tích thử có độ lớn bằng điện tích trên quả cầu không? Điều gì sai đi?
+- Đường sức điện là một hình vẽ. Những phát biểu nào của chương này về các đường sức là phát biểu về điện trường, và những phát biểu nào chỉ nói về cách ta vẽ nó?
+
+## Đi tiếp đến đâu
+
+Chương 3 biến việc đếm đường sức điện thành định luật Gauss, và nhờ đó tìm điện trường của quả cầu, đường thẳng và mặt phẳng chỉ trong vài dòng, không cần các tích phân của @sec:efl-continuous. Chương 4 gán cho mỗi điểm một điện thế, và từ đó suy ra điện trường ở xa của lưỡng cực. Chương 5 ghép hai bản tích điện thành một tụ điện, với điện trường $\sigma/\varepsilon_0$ giữa chúng. Chương 13 cho thấy rằng một biến đổi của điện trường truyền đi trong không gian trống như một sóng với tốc độ ánh sáng, như chỗ gấp khúc trên @fig:efl-news, và ánh sáng chính là một sóng như vậy.

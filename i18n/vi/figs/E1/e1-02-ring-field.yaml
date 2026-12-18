@@ -1,0 +1,9 @@
+# The labels of figs/E1/e1-02-ring-field.py in Vietnamese.
+'Example': 'Ví dụ'
+'$0.1$': '$0{,}1$'
+'$0.2$': '$0{,}2$'
+'$0.3$': '$0{,}3$'
+'$0.385$': '$0{,}385$'
+'$0.4$': '$0{,}4$'
+'$0.5$': '$0{,}5$'
+'A graph of the field on the axis of a ring against the distance z in units of the radius R, from 0 to 4. The curve starts at zero at the centre, rises to a peak of 0.385 at z = 0.71 R, and falls. A dashed curve, the field of a point charge, comes down from above and joins it far from the ring.': 'Đồ thị điện trường trên trục của một vòng theo khoảng cách z tính bằng đơn vị bán kính R, từ 0 đến 4. Đường cong bắt đầu từ không ở tâm, tăng đến cực đại 0,385 tại z = 0,71 R, rồi giảm. Một đường nét đứt, điện trường của một điện tích điểm, đi xuống từ phía trên và nhập vào nó ở xa vòng.'

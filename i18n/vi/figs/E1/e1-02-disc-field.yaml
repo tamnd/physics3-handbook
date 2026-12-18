@@ -1,0 +1,13 @@
+# The labels of figs/E1/e1-02-disc-field.py in Vietnamese.
+'plane': 'mặt phẳng'
+'disc': 'đĩa'
+'$0.2$': '$0{,}2$'
+'$0.4$': '$0{,}4$'
+'$0.5$': '$0{,}5$'
+'$0.6$': '$0{,}6$'
+'$0.8$': '$0{,}8$'
+'$0.900$': '$0{,}900$'
+'$1.2$': '$1{,}2$'
+'$1.5$': '$1{,}5$'
+'$2.5$': '$2{,}5$'
+'A graph of the field on the axis of a charged disc against the distance in units of its radius, from 0 to 3. The curve starts at 1, the field of an infinite plane, drawn as a dashed line, and falls; at z = R/10 it is 0.900. A dotted curve, the field of a point charge with the same charge, comes down from above and joins the disc curve far away.': 'Đồ thị điện trường trên trục của một đĩa tích điện theo khoảng cách tính bằng đơn vị bán kính của đĩa, từ 0 đến 3. Đường cong bắt đầu ở 1, điện trường của một mặt phẳng vô hạn, vẽ bằng một đường nét đứt, rồi giảm; tại z = R/10 nó bằng 0,900. Một đường chấm chấm, điện trường của một điện tích điểm có cùng điện tích, đi xuống từ phía trên và nhập vào đường của đĩa ở xa.'
