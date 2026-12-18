@@ -157,6 +157,14 @@
     en: [charge densities]
   home: E1/02-electric-field/04-efl-continuous
   prerequisites: [electric-charge]
+- id: uniform-field
+  term:
+    en: uniform field
+    vi: điện trường đều
+  forms:
+    en: [uniform fields]
+  home: E1/02-electric-field/05-efl-motion
+  prerequisites: [electric-field]
 - id: electric-potential
   term:
     en: electric potential

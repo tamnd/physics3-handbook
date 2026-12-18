@@ -73,3 +73,53 @@ A straight rod with the line density $\lambda$ lies on the $y$ axis from $y_1$ t
 $$ E_x = \frac{k\lambda}{x}\left(\sin\theta_2 - \sin\theta_1\right) , \qquad E_y = \frac{k\lambda}{x}\left(\cos\theta_2 - \cos\theta_1\right) . $$
 Check that the result gives @eq:efl-rod on the bisector, and $2k\lambda/x$ for an infinite line.
 :::
+
+## Charges in a field
+
+::: exercise exr:efl-electron-proton {level=1 kind=computation}
+An electron and a proton start at rest in a uniform field of $1.0 \times 10^3\ \mathrm{N/C}$. (a) Find the acceleration of each. (b) How long does each take to move 1.0 cm? (c) Show that the ratio of the two times is $\sqrt{m_p/m_e}$.
+:::
+
+::: exercise exr:efl-crt-design {level=1 kind=computation}
+In the tube of @ex:efl-crt, what field between the plates puts the spot 3.0 cm from the axis? Which other change to the tube would give the same result with the old field?
+:::
+
+::: exercise exr:efl-inkjet {level=2 kind=context}
+A continuous ink-jet printer makes drops of ink 60 µm across, with the density of water, that fly at 20 m/s. A drop gets the charge $1.5 \times 10^{-13}\ \mathrm{C}$ and passes between plates 1.0 cm long with the field $1.0 \times 10^6\ \mathrm{N/C}$ between them. The paper is 1.0 cm beyond the plates (@fig:efl-exr-inkjet). (a) How many extra electrons, or missing electrons, does the drop carry? (b) How far from its straight path does the drop land? (c) How far does the drop fall under gravity on its way to the paper? Does gravity matter?
+:::
+
+::: figure fig:efl-exr-inkjet {fig=e1-02-exr-inkjet width=0.8}
+Charged ink drops bend between two plates and land on the paper (@exr:efl-inkjet). Not to scale.
+:::
+
+::: exercise exr:efl-thomson {level=2 kind=data}
+The file `data/E1/thomson1897/extract/electric.csv` holds Thomson's table for the electric method [@thomson1897]. The plates were $l = 5\ \mathrm{cm}$ long. For each run the table gives the angle $\theta$ in radians, the magnetic field $H$ in gauss and the electric field $F$ in his units:
+
+| Gas | air | air | air | hydrogen | carbon dioxide | air | air |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| $\theta$ | 8/110 | 9.5/110 | 13/110 | 9/110 | 11/110 | 6/110 | 7/110 |
+| $H$ (gauss) | 5.5 | 5.4 | 6.6 | 6.3 | 6.9 | 5.0 | 3.6 |
+| $F$ ($10^{10}$ units) | 1.5 | 1.5 | 1.5 | 1.5 | 1.5 | 1.8 | 1.0 |
+
+One gauss gives $B = 10^{-4}\ \mathrm{T}$, and one unit of $F$ is $10^{-6}\ \mathrm{N/C}$. (a) Find $v$ and $m/e$ in SI units for each run with $v = E/B$ and @eq:efl-thomson. (b) Find the mean of $m/e$, the standard deviation and the standard error of the mean. (c) Compare the mean with the modern value $5.686 \times 10^{-12}\ \mathrm{kg/C}$. Is the difference explained by the scatter, or is it a systematic error?
+:::
+
+## A dipole in a field
+
+::: exercise exr:efl-dipole-flip {level=1 kind=computation}
+A molecule has the dipole moment $p = 5.0 \times 10^{-30}\ \mathrm{C\,m}$. (a) Find the torque on it and its energy when it is at $45^\circ$ to a field of $2.0 \times 10^6\ \mathrm{N/C}$. (b) What work turns it from along the field to against it? (c) In what field is this work equal to $k_B T = 4.1 \times 10^{-21}\ \mathrm{J}$? Can a field in air reach this value?
+:::
+
+::: exercise exr:efl-dipole-oscillation {level=3 kind=derivation}
+Two small balls of mass $m$, with the charges $+q$ and $-q$, sit at the ends of a light rod of length $d$. The rod lies on a smooth horizontal table and turns about a pin through its middle, in a uniform horizontal field $\mathbf{E}$ (@fig:efl-exr-dipole-oscillation). (a) Show that after a small turn from the line of $\mathbf{E}$, the angle obeys $\ddot\theta = -\omega^2\theta$, with $\omega^2 = pE/I$, and find $I$. (b) Find the period for $m = 1.0\ \mathrm{g}$, $q = 10\ \mathrm{nC}$, $d = 10\ \mathrm{cm}$ and $E = 1.0 \times 10^5\ \mathrm{N/C}$. (c) How could you use the period to measure an unknown field?
+:::
+
+::: figure fig:efl-exr-dipole-oscillation {fig=e1-02-exr-dipole-oscillation width=0.5}
+A dumbbell with the charges $\pm q$ turns about its middle in a uniform field (@exr:efl-dipole-oscillation).
+:::
+
+## The lab
+
+::: exercise exr:efl-can-result {level=2 kind=data}
+Use the result of @lab:efl-can-meter: your own readings, or the simulated ones of @sec:efl-field-meter-lab. (a) From the reading $\theta = 20^\circ$ at $r = 20\ \mathrm{cm}$ and @eq:efl-can-meter, find the field at the can. (b) The fit showed that the field falls as $1/r^2$, as the field of a point charge does. Find the charge on the balloon, and the number of extra electrons on it. (c) Compare the charge with the charge of $0.33\ \mu\mathrm{C}$ that the balloon lab of Chapter 1 found.
+:::

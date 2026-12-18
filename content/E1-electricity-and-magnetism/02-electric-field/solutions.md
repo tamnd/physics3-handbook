@@ -39,6 +39,25 @@ title: Solutions
 4. For the large sheet, the field does not change. For the long wire, it falls by a factor of 2. For the point charge, it falls by a factor of 4.
 :::
 
+::: answer chk:efl-motion
+1. The forces have the same size $eE$, so the electron, 1836 times lighter, has 1836 times the acceleration of the proton. The proton accelerates along $\mathbf{E}$, the electron against it.
+2. By 2. The offset at the end of the plates and $\tan\theta$ are both in proportion to $E$, so the spot moves to 32.8 mm.
+3. By $1/2$. Both parts of the deflection have $mv_0^2$, twice the kinetic energy, in the denominator, so the spot moves to 8.2 mm.
+4. The deflection in the electric field gives only the combination $(e/m)/v^2$. One measurement cannot give two unknowns. The magnetic field gives a second equation, $v = E/B$.
+:::
+
+::: answer chk:efl-dipole-in-field
+1. Zero, since the forces on $+q$ and $-q$ cancel. The torque is zero too, since $\sin 0 = 0$.
+2. $\tau = pE\sin 30^\circ = 2.0 \times 10^{-12} \times 5.0 \times 10^4 \times 0.50\ \mathrm{N\,m} = 5.0 \times 10^{-8}\ \mathrm{N\,m}$, and $U = -pE\cos 30^\circ = -8.7 \times 10^{-8}\ \mathrm{J}$.
+3. The paper becomes a dipole in both fields, but a dipole feels a net force only where the field changes from point to point (@eq:efl-dipole-force). Near the middle of a large plate the field is uniform, so the net force is zero. The field of the balloon gets stronger toward the balloon.
+:::
+
+::: answer chk:efl-can-meter
+1. $\sin\theta$ is in proportion to $E^2$, so to $Q^2$. It becomes $4 \times 0.174 = 0.69$, and $\theta = 44^\circ$.
+2. $2n = -2$.
+3. The model gives $\sin\theta$ in proportion to $E^2$. The angle $\theta$ itself is in proportion to $E^2$ only for small angles, where $\sin\theta \approx \theta$. At $57^\circ$ the two differ by 19 %.
+:::
+
 ## Problems
 
 ::: answer exr:efl-triangle
@@ -155,4 +174,87 @@ The two formulas follow from $\int \mathrm{d}y/(x^2 + y^2)^{3/2} = y/(x^2\sqrt{x
 
 ::: hint exr:efl-rod-off-bisector
 The piece at $y$ gives the parts $k\lambda x\,\mathrm{d}y/r^3$ along $x$ and $-k\lambda y\,\mathrm{d}y/r^3$ along $y$, with $r = \sqrt{x^2 + y^2}$. Integrate from $y_1$ to $y_2$ with the two integrals of the answer, and write $y/r = \sin\theta$ and $x/r = \cos\theta$ at each end, so that $1/r = \cos\theta/x$. On the bisector, $\theta_2 = -\theta_1$, so $E_y = 0$ and $E_x = (2k\lambda/x)\sin\theta_2$ with $\sin\theta_2 = (L/2)/\sqrt{x^2 + L^2/4}$. For an infinite line, $\theta_2 \to 90^\circ$ and $\theta_1 \to -90^\circ$.
+:::
+
+::: answer exr:efl-electron-proton
+(a) $1.76 \times 10^{14}\ \mathrm{m/s^2}$ and $9.58 \times 10^{10}\ \mathrm{m/s^2}$. (b) $1.07 \times 10^{-8}\ \mathrm{s}$ and $4.57 \times 10^{-7}\ \mathrm{s}$. (c) The ratio is 42.8.
+:::
+
+::: solution exr:efl-electron-proton
+(a) $a = eE/m$: for the electron $1.60 \times 10^{-19} \times 1.0 \times 10^3/(9.11 \times 10^{-31})\ \mathrm{m/s^2} = 1.76 \times 10^{14}\ \mathrm{m/s^2}$, against $\mathbf{E}$; for the proton $9.58 \times 10^{10}\ \mathrm{m/s^2}$, along $\mathbf{E}$.
+
+(b) From rest, $s = \tfrac12 at^2$, so $t = \sqrt{2s/a}$. For the electron $t = \sqrt{0.020/(1.76 \times 10^{14})}\ \mathrm{s} = 1.07 \times 10^{-8}\ \mathrm{s}$, and for the proton $4.57 \times 10^{-7}\ \mathrm{s}$.
+
+(c) $t = \sqrt{2sm/(eE)}$ is in proportion to $\sqrt{m}$, so $t_p/t_e = \sqrt{m_p/m_e} = \sqrt{1836} = 42.8$.
+:::
+
+::: answer exr:efl-crt-design
+$3.7 \times 10^4\ \mathrm{N/C}$.
+:::
+
+::: solution exr:efl-crt-design
+The offset on the screen is $(eEl/m_e v_0^2)(l/2 + D)$, in proportion to $E$. To move the spot from 16.4 mm to 30 mm, multiply the field by $30/16.4$: $E = 2.0 \times 10^4 \times 30/16.4\ \mathrm{N/C} = 3.7 \times 10^4\ \mathrm{N/C}$. With the old field, a longer tube gives the same result: $l/2 + D$ must grow by the same factor, from 21 cm to 38 cm, so $D = 37\ \mathrm{cm}$. Slower electrons also work: $v_0^2$ must fall by the factor $16.4/30$.
+:::
+
+::: answer exr:efl-inkjet
+(a) $9.4 \times 10^5$ electrons. (b) 0.50 mm. (c) $4.9\ \mu\mathrm{m}$, 1 % of the deflection: gravity hardly matters.
+:::
+
+::: solution exr:efl-inkjet
+(a) $1.5 \times 10^{-13}/(1.60 \times 10^{-19}) = 9.4 \times 10^5$.
+
+(b) The mass of the drop is $\rho\,\tfrac43\pi r^3 = 1000 \times \tfrac43\pi (30 \times 10^{-6})^3\ \mathrm{kg} = 1.13 \times 10^{-10}\ \mathrm{kg}$, and its acceleration is $a = qE/m = 1.5 \times 10^{-13} \times 1.0 \times 10^6/(1.13 \times 10^{-10})\ \mathrm{m/s^2} = 1.33 \times 10^3\ \mathrm{m/s^2}$. It spends $t = 0.010/20\ \mathrm{s} = 5.0 \times 10^{-4}\ \mathrm{s}$ between the plates and leaves them $\tfrac12 at^2 = 0.17\ \mathrm{mm}$ off its path, with $\tan\theta = at/v_0 = 0.033$. On the next 1.0 cm it moves $0.33\ \mathrm{mm}$ more, so it lands $0.50\ \mathrm{mm}$ from its straight path.
+
+(c) The flight to the paper takes $0.020/20\ \mathrm{s} = 1.0\ \mathrm{ms}$, and the drop falls $\tfrac12 g t^2 = 4.9\ \mu\mathrm{m}$, 1 % of the deflection. The ratio $g/a = 0.0074$ says the same: the electric force is 135 times the weight. The printer can ignore gravity, or correct for it once for all drops.
+:::
+
+::: answer exr:efl-thomson
+(a) $v$ from $2.2 \times 10^7$ to $3.6 \times 10^7\ \mathrm{m/s}$; $m/e$ = 1.39, 1.13, 1.23, 1.62, 1.59, 1.27 and $1.02 \times 10^{-11}\ \mathrm{kg/C}$. (b) Mean $1.32 \times 10^{-11}\ \mathrm{kg/C}$, standard deviation $0.22 \times 10^{-11}$, standard error $0.085 \times 10^{-11}$. (c) The mean is 2.3 times the modern value, 9 standard errors away: a systematic error.
+:::
+
+::: solution exr:efl-thomson
+(a) For the first run, $B = 5.5 \times 10^{-4}\ \mathrm{T}$, $E = 1.5 \times 10^4\ \mathrm{N/C}$ and $\theta = 8/110 = 0.0727$. Then $v = E/B = 2.73 \times 10^7\ \mathrm{m/s}$ and
+$$ \frac{m}{e} = \frac{B^2 l}{E\theta} = \frac{(5.5 \times 10^{-4})^2 \times 0.05}{1.5 \times 10^4 \times 0.0727}\ \mathrm{kg/C} = 1.39 \times 10^{-11}\ \mathrm{kg/C} . $$
+The other runs give the speeds 2.78, 2.27, 2.38, 2.17, 3.6 and $2.78 \times 10^7\ \mathrm{m/s}$ and the values of the answer. Thomson printed 1.3, 1.1, 1.2, 1.5, 1.5, 1.3 and $1.1 \times 10^{-11}\ \mathrm{kg/C}$. For four of the runs his printed value differs from the formula by 6 to 8 %, perhaps because he rounded the inputs of the table.
+
+(b) The mean is $1.32 \times 10^{-11}\ \mathrm{kg/C}$. The standard deviation of the seven values is $0.22 \times 10^{-11}\ \mathrm{kg/C}$, 17 %, and the standard error of the mean is $0.22 \times 10^{-11}/\sqrt7 = 0.085 \times 10^{-11}\ \mathrm{kg/C}$.
+
+(c) The mean is $2.3$ times $5.686 \times 10^{-12}\ \mathrm{kg/C}$, and the difference is $(1.32 - 0.57) \times 10^{-11}/(0.085 \times 10^{-11}) = 9$ standard errors. Scatter cannot explain this. All the runs share an error of the method: for example, Thomson took the magnetic and the electric field to act over the same length $l$, and he measured the magnetic field at one place. Such an error moves all the runs the same way. His result still settled the main question: $m/e$ is about a thousand times smaller than for the hydrogen ion, and it does not depend on the gas.
+:::
+
+::: answer exr:efl-dipole-flip
+(a) $7.1 \times 10^{-24}\ \mathrm{N\,m}$ and $-7.1 \times 10^{-24}\ \mathrm{J}$. (b) $2.0 \times 10^{-23}\ \mathrm{J}$. (c) $4.1 \times 10^8\ \mathrm{N/C}$. No: air breaks down at $3 \times 10^6\ \mathrm{N/C}$.
+:::
+
+::: solution exr:efl-dipole-flip
+(a) $\tau = pE\sin 45^\circ = 5.0 \times 10^{-30} \times 2.0 \times 10^6 \times 0.707\ \mathrm{N\,m} = 7.1 \times 10^{-24}\ \mathrm{N\,m}$, and $U = -pE\cos 45^\circ = -7.1 \times 10^{-24}\ \mathrm{J}$.
+
+(b) $2pE = 2.0 \times 10^{-23}\ \mathrm{J}$.
+
+(c) $2pE = k_B T$ gives $E = k_B T/(2p) = 4.1 \times 10^{-21}/(1.0 \times 10^{-29})\ \mathrm{N/C} = 4.1 \times 10^8\ \mathrm{N/C}$. This is more than a hundred times the breakdown field of air, so a field in air never lines up such molecules against the random motion at room temperature. Near an ion, the field is this strong.
+:::
+
+::: answer exr:efl-dipole-oscillation
+(a) $I = md^2/2$, so $\omega^2 = 2qE/(md)$. (b) $T = 1.4\ \mathrm{s}$. (c) $E = 2\pi^2 md/(qT^2)$.
+:::
+
+::: hint exr:efl-dipole-oscillation
+(a) Each ball is at the distance $d/2$ from the pin, so $I = 2m(d/2)^2 = md^2/2$. The torque @eq:efl-dipole-torque turns the rod back toward $\mathbf{E}$, so with the angle $\theta$ measured from $\mathbf{E}$ it is $-pE\sin\theta \approx -pE\theta$ for a small $\theta$. Newton's law for rotation (M1, Chapter 8), $I\ddot\theta = \tau$, gives $\ddot\theta = -(pE/I)\theta$. This is the equation of simple harmonic motion (math3:N1, Chapter 17), and $\omega^2 = pE/I = qdE/(md^2/2) = 2qE/(md)$.
+
+(b) $\omega^2 = 2 \times 1.0 \times 10^{-8} \times 1.0 \times 10^5/(1.0 \times 10^{-3} \times 0.10)\ \mathrm{s^{-2}} = 20\ \mathrm{s^{-2}}$, so $\omega = 4.5\ \mathrm{s^{-1}}$ and $T = 2\pi/\omega = 1.4\ \mathrm{s}$.
+
+(c) Measure the period with a stopwatch and solve $T = 2\pi\sqrt{md/(2qE)}$ for $E$. The period falls as $1/\sqrt{E}$, so a strong field gives fast swings.
+:::
+
+::: answer exr:efl-can-result
+(a) $9.0 \times 10^4\ \mathrm{N/C}$. (b) $4.0 \times 10^{-7}\ \mathrm{C}$, about $2.5 \times 10^{12}$ electrons. (c) It is 20 % more than $0.33\ \mu\mathrm{C}$, the same size.
+:::
+
+::: solution exr:efl-can-result
+(a) Solve @eq:efl-can-meter for $E$:
+$$ E = \sqrt{\frac{\rho_A g \sin\theta}{2\varepsilon_0}} = \sqrt{\frac{0.424 \times 0.342}{2 \times 8.85 \times 10^{-12}}}\ \mathrm{N/C} = 9.0 \times 10^4\ \mathrm{N/C} . $$
+
+(b) For a point charge, $E = kQ/r^2$, so $Q = Er^2/k = 9.0 \times 10^4 \times 0.20^2/(8.99 \times 10^9)\ \mathrm{C} = 4.0 \times 10^{-7}\ \mathrm{C}$. This is $4.0 \times 10^{-7}/(1.60 \times 10^{-19}) = 2.5 \times 10^{12}$ extra electrons. The other readings give values from 3.8 to $4.4 \times 10^{-7}\ \mathrm{C}$.
+
+(c) Two different methods give a charge of a few tenths of a microcoulomb on a rubbed balloon. The model of the meter is rough, perhaps by tens of percent, and a balloon takes a different charge each time you rub it, so the two results agree as well as you can expect.
 :::

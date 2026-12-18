@@ -1,0 +1,55 @@
+---
+title: Lưỡng cực trong điện trường
+source: content/E1-electricity-and-magnetism/02-electric-field/06-efl-dipole-in-field.md
+source_hash: "a2f113f3"
+translator: agent:e1ch02
+reviewed_by: ""
+---
+
+Một lưỡng cực có tổng điện tích bằng không, nên điện trường đều không tác dụng lên nó một lực tổng hợp nào: lực $q\mathbf{E}$ lên $+q$ và lực $-q\mathbf{E}$ lên $-q$ triệt tiêu nhau. Nhưng hai lực đặt tại hai điểm khác nhau, và chúng làm lưỡng cực quay.
+
+## Mômen lực
+
+::: derivation der:efl-dipole-torque (Mômen lực lên lưỡng cực)
+Cho $\mathbf{p}$ hợp góc $\theta$ với điện trường đều $\mathbf{E}$ (@fig:efl-dipole-torque, a). Lấy mômen lực đối với tâm của lưỡng cực. Mỗi điện tích ở cách tâm $d/2$, và mỗi lực có độ lớn $qE$ và cánh tay đòn $(d/2)\sin\theta$. Hai mômen lực làm lưỡng cực quay cùng một chiều, nên mômen lực tổng có độ lớn
+$$ \tau = 2\,qE\,\frac{d}{2}\sin\theta = pE\sin\theta . $$
+Dưới dạng vectơ, với tích có hướng của M1, Chương 8,
+$$ \boldsymbol{\tau} = \mathbf{p} \times \mathbf{E} . $$ {#eq:efl-dipole-torque}
+:::
+
+Mômen lực quay $\mathbf{p}$ về phía $\mathbf{E}$. Nó bằng không khi $\mathbf{p}$ cùng chiều $\mathbf{E}$ ($\theta = 0$) và khi $\mathbf{p}$ ngược chiều $\mathbf{E}$ ($\theta = 180^\circ$), và lớn nhất, bằng $pE$, khi chúng vuông góc.
+
+## Năng lượng
+
+Để quay lưỡng cực ngược với mômen lực từ $\theta_1$ đến $\theta_2$, bạn thực hiện công $\int_{\theta_1}^{\theta_2} pE\sin\theta\,\mathrm{d}\theta = pE(\cos\theta_1 - \cos\theta_2)$. Công này được tích trữ dưới dạng thế năng. Chọn $U = 0$ tại $\theta = 90^\circ$. Khi đó
+$$ U = -pE\cos\theta = -\mathbf{p}\cdot\mathbf{E} . $$ {#eq:efl-dipole-energy}
+Năng lượng thấp nhất, bằng $-pE$, khi $\mathbf{p}$ cùng chiều $\mathbf{E}$: vị trí này bền. Nó cao nhất, bằng $+pE$, khi $\mathbf{p}$ ngược chiều $\mathbf{E}$: vị trí này không bền, như một cây bút chì dựng trên đầu nhọn (@fig:efl-dipole-torque, b). Để quay lưỡng cực từ vị trí bền sang vị trí không bền cần công $2pE$.
+
+::: figure fig:efl-dipole-torque {fig=e1-02-dipole-torque width=0.8}
+(a) Một lưỡng cực hợp góc $\theta$ với điện trường đều. Các lực $q\mathbf{E}$ và $-q\mathbf{E}$ triệt tiêu nhau, nhưng chúng tạo ra một mômen lực quay $\mathbf{p}$ về phía $\mathbf{E}$. (b) Năng lượng $U = -pE\cos\theta$, theo đơn vị $pE$. Nó thấp nhất khi $\mathbf{p}$ cùng chiều $\mathbf{E}$ và cao nhất khi $\mathbf{p}$ ngược chiều $\mathbf{E}$, cao hơn $2pE$.
+:::
+
+::: example ex:efl-water-torque (Phân tử nước trong điện trường 100 000 N/C)
+Một phân tử nước, $p = 6{,}19 \times 10^{-30}\ \mathrm{C\,m}$, ở trong điện trường $1{,}0 \times 10^5\ \mathrm{N/C}$. Tìm mômen lực lớn nhất lên nó và công để quay nó từ cùng chiều điện trường sang ngược chiều. So sánh công này với năng lượng $k_B T = 4{,}1 \times 10^{-21}\ \mathrm{J}$ của chuyển động hỗn loạn của một phân tử ở nhiệt độ phòng.
+
+Mômen lực lớn nhất là $pE = 6{,}19 \times 10^{-30} \times 1{,}0 \times 10^5\ \mathrm{N\,m} = 6{,}2 \times 10^{-25}\ \mathrm{N\,m}$. Công là $2pE = 1{,}2 \times 10^{-24}\ \mathrm{J}$, bằng $3{,}0 \times 10^{-4}\,k_B T$. Các va chạm làm các phân tử quay mạnh hơn điện trường hàng nghìn lần. Vì vậy điện trường chỉ sắp xếp các phân tử trong một cốc nước một chút: tính trung bình, một phần nhỏ của mỗi lưỡng cực hướng theo điện trường. Ngay cả ở điện trường đánh thủng của không khí, $3 \times 10^6\ \mathrm{N/C}$, công $2pE$ nhỏ hơn 1 % của $k_B T$. Chương 5 cho thấy sự sắp xếp nhỏ này làm thay đổi điện trường bên trong vật chất như thế nào.
+:::
+
+## Lực trong điện trường không đều
+
+Trong điện trường không đều, hai lực lên lưỡng cực không triệt tiêu nhau. Xét một lưỡng cực nằm dọc theo một điện trường mạnh dần theo một hướng, như gần điện tích $Q$ của @fig:efl-dipole-nonuniform. Đầu của lưỡng cực gần $Q$ hơn ở trong điện trường mạnh hơn, nên lực lên nó lớn hơn. Nếu $\mathbf{p}$ cùng chiều $\mathbf{E}$, lực tổng hợp hướng về phía điện trường mạnh hơn. Với một lưỡng cực dọc theo trục $z$, hai điện tích tại $z$ và $z + d$ chịu các lực $-qE(z)$ và $qE(z + d)$, và với $d$ nhỏ
+$$ F_z = q\left[E(z + d) - E(z)\right] \approx p\,\frac{\mathrm{d}E}{\mathrm{d}z} . $$ {#eq:efl-dipole-force}
+
+::: figure fig:efl-dipole-nonuniform {fig=e1-02-dipole-nonuniform width=0.8}
+Một lưỡng cực trong điện trường của một điện tích dương $Q$, với $\mathbf{p}$ cùng chiều $\mathbf{E}$. Lực hút $F_-$ lên điện tích gần hơn lớn hơn lực đẩy $F_+$ lên điện tích xa hơn, nên lực tổng hợp hướng về phía điện trường mạnh hơn.
+:::
+
+Điện trường quay lưỡng cực theo phương của nó rồi kéo lưỡng cực về phía điện trường mạnh hơn. Đây là lí do một chiếc lược tích điện hút được các mẩu giấy và làm cong một dòng nước nhỏ: điện trường trước hết sắp xếp hoặc tạo ra các lưỡng cực, rồi kéo chúng. Gần một ion, điện trường mạnh và thay đổi nhanh. Một ion natri $\mathrm{Na}^+$ cách một phân tử nước 0,50 nm tạo ra ở đó điện trường $ke/r^2 = 5{,}8 \times 10^9\ \mathrm{N/C}$, và năng lượng $pE = 3{,}6 \times 10^{-20}\ \mathrm{J}$ bằng 8,6 lần $k_B T$. Ở đây điện trường thắng các va chạm: trong nước, mỗi ion giữ quanh nó một lớp vỏ gồm các phân tử quay về phía nó. Lớp vỏ này là lí do muối tan được.
+
+Lò vi sóng dùng mômen lực này. Điện trường của nó đổi chiều qua lại $2{,}45 \times 10^9$ lần mỗi giây, và các lưỡng cực nước trong thức ăn cố quay theo. Chúng va vào các phân tử bên cạnh khi quay, và năng lượng của điện trường biến thành nhiệt. Chương 13 mô tả sóng trong lò.
+
+::: check chk:efl-dipole-in-field
+1. Lực tổng hợp lên một lưỡng cực trong điện trường đều bằng bao nhiêu? Mômen lực bằng bao nhiêu khi $\mathbf{p}$ cùng chiều $\mathbf{E}$?
+2. Một lưỡng cực có $p = 2{,}0 \times 10^{-12}\ \mathrm{C\,m}$ hợp góc $30^\circ$ với điện trường $5{,}0 \times 10^4\ \mathrm{N/C}$. Tìm mômen lực và năng lượng.
+3. Một mẩu giấy trung hòa bị hút về phía một quả bóng bay tích điện, nhưng không bị hút về phía giữa một bản phẳng rộng tích điện. Tại sao?
+:::
