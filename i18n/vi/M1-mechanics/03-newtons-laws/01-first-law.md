@@ -1,7 +1,7 @@
 ---
 title: Định luật 1
 source: content/M1-mechanics/03-newtons-laws/01-first-law.md
-source_hash: "21b03fda"
+source_hash: "8f2123de"
 translator: agent:m1ch03
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Một vật giữ nguyên vận tốc của nó nếu không có gì tác dụng
 
 Ta gọi tác dụng làm thay đổi vận tốc của vật là lực. @sec:force-and-mass trình bày cách đo lực. Ở đây ta chỉ cần ý tưởng rằng mỗi lực đều do một vật khác gây ra: sàn, không khí, sợi dây, Trái Đất. Một vật ở xa mọi vật khác thì không có lực nào tác dụng lên nó. Một vật cũng có thể chịu nhiều lực triệt tiêu nhau, như quyển sách nằm trên bàn.
 
-::: law law:newton-first (Định luật 1 Newton)
+::: law law:newton-first (Định luật 1 Newton) {evidence=lab:cart-second-law}
 Trong một hệ quy chiếu quán tính, một vật có hợp lực tác dụng bằng không thì chuyển động với vận tốc không đổi: nó tiếp tục đứng yên, hoặc chuyển động thẳng với tốc độ không đổi.
 :::
 
@@ -58,7 +58,11 @@ $$ a = \omega^2 R. $$
 Vậy $a = (7{,}292 \times 10^{-5}\ \text{rad/s})^2 \times 6{,}378 \times 10^6\ \text{m} = 0{,}0339\ \text{m/s}^2$. Gia tốc này bằng 0,35 phần trăm của $g = 9{,}81$ m/s². Tâm Trái Đất chuyển động quanh Mặt Trời trên một đường gần tròn bán kính $1{,}496 \times 10^{11}$ m trong một năm, tức $3{,}156 \times 10^7$ s. Gia tốc của nó là $4\pi^2 r / T^2 = 5{,}93 \times 10^{-3}$ m/s², bằng 0,06 phần trăm của $g$. Kiểm tra đơn vị: $(\text{rad/s})^2 \cdot \text{m} = \text{m/s}^2$, vì radian là một số thuần túy.
 :::
 
-Vậy hệ quy chiếu mặt đất là quán tính với sai số khoảng 3 phần nghìn của $g$. Với một xe đẩy, một quả bóng hay một ô tô, sai số này nhỏ hơn sai số của phép đo, và trong các Chương 3 đến 12, ta coi mặt đất là một hệ quy chiếu quán tính. Với một con lắc dao động trong nhiều giờ, với gió và với đạn pháo bắn xa, sai số này có ảnh hưởng. Chương 13 đo nó bằng con lắc Foucault. Hệ quy chiếu trong đó Mặt Trời đứng yên và các trục hướng về các ngôi sao xa còn tốt hơn nữa. Mặt Trời chuyển động quanh tâm Thiên Hà với gia tốc khoảng $2 \times 10^{-10}$ m/s², nhỏ hơn rất nhiều so với mọi thứ mà tập này đo.
+Vậy hệ quy chiếu mặt đất là quán tính với sai số khoảng 3 phần nghìn của $g$. Với một xe đẩy, một quả bóng hay một ô tô, sai số này nhỏ hơn sai số của phép đo, và trong các Chương 3 đến 12, ta coi mặt đất là một hệ quy chiếu quán tính. Với một con lắc dao động trong nhiều giờ, với gió và với đạn pháo bắn xa, sai số này có ảnh hưởng. Chương 13 đo nó bằng con lắc Foucault. Hệ quy chiếu trong đó Mặt Trời đứng yên và các trục hướng về các ngôi sao xa còn tốt hơn nữa. Mặt Trời chuyển động quanh tâm Thiên Hà với gia tốc khoảng $2 \times 10^{-10}$ m/s², nhỏ hơn rất nhiều so với mọi thứ mà tập này đo. @fig:frame-accelerations so sánh bốn gia tốc này trên thang lũy thừa của mười.
+
+::: figure fig:frame-accelerations {fig=m1-03-frame-accelerations width=1}
+Gia tốc của ba hệ quy chiếu và gia tốc rơi tự do $g$, trên thang lũy thừa của mười. Ba hệ quy chiếu là một điểm trên xích đạo ($0{,}0339$ m/s²), tâm Trái Đất trên quỹ đạo của nó ($5{,}93 \times 10^{-3}$ m/s²) và Mặt Trời trên đường đi quanh tâm Thiên Hà (khoảng $2 \times 10^{-10}$ m/s²).
+:::
 
 Bây giờ hãy xem lại dự đoán của bạn cho @fig:predict-cart. Trên đường ray không có ma sát, tốc độ sau cú đẩy là một đường nằm ngang: nó giữ nguyên giá trị mà cú đẩy đã cho. Trên đường ray thật, tốc độ giảm, chậm trên đường ray nhẵn và nhanh trên đường ray nhám, như trên @fig:opening-cart-tracks. Nếu bạn vẽ một đường giảm về không cho đường ray không ma sát, bạn đã dùng ý tưởng rằng chuyển động cần có lực. Ý tưởng này đã cũ và rất phổ biến, và phần các quan niệm sai ở cuối chương này sẽ quay lại với nó.
 

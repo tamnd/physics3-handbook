@@ -25,6 +25,10 @@ The kilogram of 1889 was a cylinder of platinum and iridium, the International P
 - Coaches and sports scientists fit models like @mod:sprinter to the split times of races, to compare the start and the top speed of runners [@graubner2011].
 - Engineers size the brakes of cars, lifts and trains from $\mathbf{F}_\text{net} = m\mathbf{a}$, as in @ex:car-braking.
 
+## Where it goes
+
+Each later chapter of this volume starts from the three laws. Chapter 4 finds the forces that go into $\mathbf{F}_\text{net}$: weight, the normal force, friction, springs, tension and drag. Chapter 5 adds the second law over time and the third law over a pair, and finds that momentum is conserved. Chapter 6 adds it over distance, as @eq:force-of-x began to do, and finds the work and the kinetic energy. Chapters 8 and 9 write the laws for a body that turns. Chapter 11 adds the law of gravitation, and Chapter 12 solves the equation of motion of a planet. Chapter 13 returns to the frames that are not inertial, and measures the turning of the Earth. The Euler method of @sec:equations-of-motion comes back in each chapter that solves an equation of motion by computer.
+
 ## Other books
 
 - Kleppner and Kolenkow treat the laws and the inertial frames with care, at a level a little above this chapter [@kleppner2014, Chapter 2].

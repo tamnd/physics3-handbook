@@ -1,7 +1,7 @@
 ---
 title: Định luật 2
 source: content/M1-mechanics/03-newtons-laws/03-second-law.md
-source_hash: "9e0fde0e"
+source_hash: "52c17b5e"
 translator: agent:m1ch03
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Bây giờ ta đã đo được lực bằng lò xo và đo được khối lư�
 
 ## Định luật
 
-::: law law:newton-second (Định luật 2 Newton)
+::: law law:newton-second (Định luật 2 Newton) {evidence=lab:cart-second-law,lab:sprinter-splits}
 Trong một hệ quy chiếu quán tính, hợp lực tác dụng lên một vật bằng khối lượng của vật nhân với gia tốc của nó:
 $$ \mathbf{F}_\text{net} = m\mathbf{a}. $$ {#eq:second-law}
 :::
@@ -70,7 +70,11 @@ Cái cân trong một thang máy đang đi lên nhanh dần. (a) Người, cái 
 
 Gia tốc là đạo hàm cấp hai của vị trí. Với một vật chuyển động dọc trục $x$, định luật 2 là
 $$ m\frac{\mathrm{d}^2x}{\mathrm{d}t^2} = F(t, x, v), \qquad v = \frac{\mathrm{d}x}{\mathrm{d}t}, $$ {#eq:equation-of-motion}
-trong đó $F$ là hợp lực. Lực có thể phụ thuộc vào thời gian (một cú đẩy yếu dần), vào vị trí (một lò xo) và vào vận tốc (lực cản của không khí). @eq:equation-of-motion là một phương trình vi phân cấp hai cho $x(t)$, gọi là phương trình chuyển động. Muốn giải nó cần thêm hai số: vị trí $x_0$ và vận tốc $v_0$ tại một thời điểm $t_0$. Với các lực trong tập này, mỗi cặp $(x_0, v_0)$ cho một và chỉ một chuyển động (math3:N1, Chương 17). Đó là ý nghĩa của việc cơ học Newton dự đoán: biết các lực và trạng thái lúc này, bạn biết chuyển động ở mọi thời điểm sau đó. Mục 3.6 giải phương trình này cho từng loại lực.
+trong đó $F$ là hợp lực. Lực có thể phụ thuộc vào thời gian (một cú đẩy yếu dần), vào vị trí (một lò xo) và vào vận tốc (lực cản của không khí). @eq:equation-of-motion là một phương trình vi phân cấp hai cho $x(t)$, gọi là phương trình chuyển động. Muốn giải nó cần thêm hai số: vị trí $x_0$ và vận tốc $v_0$ tại một thời điểm $t_0$. Với các lực trong tập này, mỗi cặp $(x_0, v_0)$ cho một và chỉ một chuyển động (math3:N1, Chương 17). Đó là ý nghĩa của việc cơ học Newton dự đoán: biết các lực và trạng thái lúc này, bạn biết chuyển động ở mọi thời điểm sau đó. Mục 3.6 giải phương trình này cho từng loại lực. @fig:initial-state cho thấy ba chuyển động dưới tác dụng của cùng một lực, trọng lượng của một quả bóng, từ cùng một $x_0$. Chỉ $v_0$ khác nhau, và ba chuyển động khác nhau.
+
+::: figure fig:initial-state {fig=m1-03-initial-state width=0.9}
+Độ cao $x$ của một quả bóng theo thời gian trong ba lần ném lên từ $x_0 = 1{,}5$ m, với $v_0 = 0$, 4 và 8 m/s, và $g = 9{,}81$ m/s². Các đường nét đứt là các tiếp tuyến tại $t = 0$: hệ số góc của chúng là ba giá trị của $v_0$. Các quả bóng chạm đất sau 0,55 s, 1,09 s và 1,80 s. Quả nhanh nhất lên tới 4,76 m.
+:::
 
 Trường hợp đơn giản nhất là không có hợp lực nào. Khi đó định luật 2 cho lại chuyển động của định luật 1.
 
@@ -86,7 +90,7 @@ Mệnh đề này không biến định luật 1 thành một trường hợp ri
 
 ## Làm sao ta biết định luật đúng
 
-Phép thử định luật là một loạt phép đo $a$ theo $F$ với một khối lượng, và $a$ theo $m$ với một lực. Bài thí nghiệm của chương này là một phép thử như vậy: một vật nặng treo kéo một xe qua một sợi dây, và một điện thoại đặt trên xe ghi lại gia tốc của xe. Đồ thị của $a$ theo lực kéo là một đường thẳng, và hệ số góc của nó là $1/m$, với $m$ là tổng khối lượng chuyển động. Bài thí nghiệm đạt độ chính xác khoảng 3 phần trăm với một xe đồ chơi và một điện thoại. Đệm không khí trong phòng thí nghiệm dạy học đạt 1 phần trăm. Chuyển động của các hành tinh và của tàu vũ trụ kiểm tra định luật này, cùng với định luật hấp dẫn, đến nhiều chữ số hơn nhiều (Chương 11 và 12).
+Phép thử định luật là một loạt phép đo $a$ theo $F$ với một khối lượng, và $a$ theo $m$ với một lực. @lab:cart-second-law là một phép thử như vậy: một vật nặng treo kéo một xe qua một sợi dây, và một điện thoại đặt trên xe ghi lại gia tốc của xe. Đồ thị của $a$ theo lực kéo là một đường thẳng, và hệ số góc của nó là $1/m$, với $m$ là tổng khối lượng chuyển động. Bài thí nghiệm đạt độ chính xác khoảng 2 phần trăm với một xe đồ chơi và một điện thoại, như @fig:cart-a-vs-force cho thấy. Đệm không khí trong phòng thí nghiệm dạy học đạt 1 phần trăm. Chuyển động của các hành tinh và của tàu vũ trụ kiểm tra định luật này, cùng với định luật hấp dẫn, đến nhiều chữ số hơn nhiều (Chương 11 và 12).
 
 ## Định luật không còn đúng ở đâu
 

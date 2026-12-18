@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="294.16pt" height="213.76pt" viewBox="0 0 294.16 213.76">
 <!-- figure m1-03-sprinter-model from figs/M1/m1-03-equations-of-motion.py, function sprinter_model; fig:sprinter-model -->
-<metadata id="m3-figure">{"name": "m1-03-sprinter-model", "source": "figs/M1/m1-03-equations-of-motion.py", "function": "sprinter_model", "labels": ["fig:sprinter-model"], "sha256": "3e7b002d3384c93ada89ab5e199fbd74e543fce12abccd460b61c4c1c8f4337a", "alt": "Bolt's position at each 10 metre mark against time with error bars and the fitted sprinter model; below, the residuals with error bars."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-sprinter-model", "source": "figs/M1/m1-03-equations-of-motion.py", "function": "sprinter_model", "labels": ["fig:sprinter-model"], "sha256": "b44a416e6b51e7206aef965c07371b9190f947d1ba3a65cbd043248398819afe", "alt": "Bolt's position at each 10 metre mark against time with error bars and the fitted sprinter model; below, the residuals with error bars."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.2pt" height="97.36pt" viewBox="0 0 298.2 97.36">
 <!-- figure m1-03-kibble-balance from figs/M1/m1-03-force-and-mass.py, function kibble_balance; fig:kibble-balance -->
-<metadata id="m3-figure">{"name": "m1-03-kibble-balance", "source": "figs/M1/m1-03-force-and-mass.py", "function": "kibble_balance", "labels": ["fig:kibble-balance"], "sha256": "2bbdfa9e56b4021bb7a388073b333095d53bcbd4e0c24c0520d3e5f8b921c9f6", "alt": "A Kibble balance: a test mass on one side of a beam and a coil in a magnet on the other, in the weighing mode and in the moving mode."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-kibble-balance", "source": "figs/M1/m1-03-force-and-mass.py", "function": "kibble_balance", "labels": ["fig:kibble-balance"], "sha256": "9045f27e1a161875649af8f5cc108bcf5e0c9bbb3d93b22ab57ee88070d6f49f", "alt": "A Kibble balance: a test mass on one side of a beam and a coil in a magnet on the other, in the weighing mode and in the moving mode."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

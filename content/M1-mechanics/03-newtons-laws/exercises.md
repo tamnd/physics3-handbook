@@ -104,10 +104,20 @@ A cyclist and a bicycle of total mass 80 kg coast on a level road at 10 m/s. Neg
 Use the program `examples/M1/newton1d`, or a spreadsheet, for the rounded sprinter model $F/m = 10\ \text{m/s}^2 - v/(1.0\ \text{s})$ from rest. (a) With $h = 0.1$ s, find the Euler value of $v$ at $t = 1.0$ s and compare it with the exact value. (b) Start at $h = 0.1$ s and halve the step until the error of $v$ at $t = 2.0$ s is less than 0.01 m/s. Do this for both methods. (c) How many times does each method compute the force to reach this error?
 :::
 
+::: exercise exr:bolt-splits {level=2 kind=data}
+The data set `berlin-2009-100m` gives the time of Bolt at each 10 m mark of the 100 m final of Berlin 2009, from the gun [@graubner2011]. He passed 10 m at 1.88 s, 20 m at 2.88 s and 30 m at 3.78 s, and his reaction time was 0.146 s. Each time has an uncertainty of 0.02 s. (a) Find his mean speed from 10 to 20 m and from 20 to 30 m. (b) Take each mean speed as the speed at the middle time of its interval, from the start of his motion. Find his mean acceleration between the two middle times, and the net force per kilogram. (c) The model of @sec:equations-of-motion gives $F_\text{net}/m = (v_\text{max}/\tau)e^{-t/\tau}$ with $v_\text{max} = 12.21$ m/s and $\tau = 1.24$ s. Compare it with (b) at the time halfway between the two middle times. (d) Find the uncertainty of the result of (b). Why is a fit of the model to all ten times a better way to find the force?
+:::
+
 ::: exercise exr:tow-rope {level=2 kind=context}
 Your car of 1.5 t has a flat battery on a road that climbs at 10° to the horizontal. A friend wants to tow it up the road with a tow rope that is rated for 5.0 kN, as in @fig:exr-tow-rope. The rolling friction of the car is about 1.5 percent of its weight. You want to reach a walking speed of 1.4 m/s in about 3 s. Is the rope strong enough? What should the driver of the tow car avoid?
 :::
 
 ::: figure fig:exr-tow-rope {fig=m1-03-exr-tow-rope width=0.8 alt="Two cars on a road that climbs at 10 degrees. A tow rope joins the front car to the car behind it."}
 The tow of @exr:tow-rope.
+:::
+
+## The labs
+
+::: exercise exr:cart-lab-predict {level=1 kind=data}
+In @lab:cart-second-law the fit of @fig:cart-a-vs-force gave $M = 1.207 \pm 0.021$ kg and $f = 0.09 \pm 0.03$ N. (a) Predict the acceleration of the cart with 0.400 kg in the bag and the same total mass. (b) Which of the two uncertainties adds more to the uncertainty of the prediction? (c) Find the tension in the string while the bag falls. Is it equal to the weight of the bag?
 :::

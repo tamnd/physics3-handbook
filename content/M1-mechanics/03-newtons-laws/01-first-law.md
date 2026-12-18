@@ -24,7 +24,7 @@ A body keeps its velocity unless something acts on it. This property of matter i
 
 We call the action that changes the velocity of a body a force. @sec:force-and-mass shows how to measure a force. Here we need only the idea that each force comes from another body: the floor, the air, the string, the Earth. A body that is far from all other bodies has no force on it. A body may also have several forces on it that cancel, as a book on a table has.
 
-::: law law:newton-first (Newton's first law)
+::: law law:newton-first (Newton's first law) {evidence=lab:cart-second-law}
 In an inertial frame of reference, a body on which the net force is zero moves with a constant velocity: it stays at rest, or it moves in a straight line at a constant speed.
 :::
 
@@ -54,7 +54,11 @@ $$ a = \omega^2 R. $$
 So $a = (7.292 \times 10^{-5}\ \text{rad/s})^2 \times 6.378 \times 10^6\ \text{m} = 0.0339\ \text{m/s}^2$. This is 0.35 percent of $g = 9.81$ m/s². The centre of the Earth moves round the Sun on a near circle of radius $1.496 \times 10^{11}$ m in one year, $3.156 \times 10^7$ s. Its acceleration is $4\pi^2 r / T^2 = 5.93 \times 10^{-3}$ m/s², which is 0.06 percent of $g$. Check of units: $(\text{rad/s})^2 \cdot \text{m} = \text{m/s}^2$, since the radian is a pure number.
 :::
 
-So the frame of the ground is inertial to about 3 parts in 1000 of $g$. For a cart, a ball or a car this error is smaller than the errors of the measurement, and in Chapters 3 to 12 we treat the ground as an inertial frame. For a pendulum that swings for hours, for the winds and for long-range shells the error matters. Chapter 13 measures it with the Foucault pendulum. The frame in which the Sun is at rest and the axes point at distant stars is better still. The Sun moves round the centre of the Galaxy with an acceleration of about $2 \times 10^{-10}$ m/s², far below anything this volume measures.
+So the frame of the ground is inertial to about 3 parts in 1000 of $g$. For a cart, a ball or a car this error is smaller than the errors of the measurement, and in Chapters 3 to 12 we treat the ground as an inertial frame. For a pendulum that swings for hours, for the winds and for long-range shells the error matters. Chapter 13 measures it with the Foucault pendulum. The frame in which the Sun is at rest and the axes point at distant stars is better still. The Sun moves round the centre of the Galaxy with an acceleration of about $2 \times 10^{-10}$ m/s², far below anything this volume measures. @fig:frame-accelerations compares the four accelerations on a scale of powers of ten.
+
+::: figure fig:frame-accelerations {fig=m1-03-frame-accelerations width=1}
+The accelerations of three frames and the acceleration $g$ of free fall, on a scale of powers of ten. The three frames are a point on the equator ($0.0339$ m/s²), the centre of the Earth on its orbit ($5.93 \times 10^{-3}$ m/s²) and the Sun on its path round the centre of the Galaxy (about $2 \times 10^{-10}$ m/s²).
+:::
 
 Now look at your prediction for @fig:predict-cart. On a track with no friction the speed after the push is a horizontal line: it stays at the value that the push gave. On a real track it falls, slowly on a smooth track and fast on a rough one, as in @fig:opening-cart-tracks. If you drew a line that falls to zero on the track with no friction, you used the idea that motion needs a force. This idea is old and common, and the misconceptions at the end of this chapter come back to it.
 

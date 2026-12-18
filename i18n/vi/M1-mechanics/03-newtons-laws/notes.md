@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/M1-mechanics/03-newtons-laws/notes.md
-source_hash: "62e5ebe5"
+source_hash: "9ea366a8"
 translator: agent:m1ch03
 reviewed_by: ""
 ---
@@ -28,6 +28,10 @@ Kilôgam năm 1889 là một khối trụ bằng platin và iriđi, gọi là Ki
 - Điện thoại có một gia tốc kế, là một khối nhỏ gắn trên các lò xo. Nó đo lực mà vỏ máy phải tác dụng lên khối nhỏ, và định luật 2 đổi lực này thành gia tốc. Chương 13 giải thích vì sao cảm biến như vậy chỉ số không khi rơi tự do.
 - Huấn luyện viên và các nhà khoa học thể thao khớp những mô hình như @mod:sprinter với thời gian từng chặng của các cuộc đua, để so sánh phần xuất phát và tốc độ cực đại của các vận động viên [@graubner2011].
 - Kỹ sư tính toán phanh của ô tô, thang máy và tàu hỏa từ $\mathbf{F}_\text{net} = m\mathbf{a}$, như trong @ex:car-braking.
+
+## Phát triển tiếp theo
+
+Mỗi chương sau của tập này đều bắt đầu từ ba định luật. Chương 4 tìm các lực đi vào $\mathbf{F}_\text{net}$: trọng lượng, phản lực pháp tuyến, lực ma sát, lực đàn hồi của lò xo, lực căng và lực cản. Chương 5 lấy định luật 2 theo thời gian và định luật 3 cho một cặp lực, và tìm ra rằng động lượng được bảo toàn. Chương 6 lấy định luật 2 theo quãng đường, như @eq:force-of-x đã bắt đầu làm, và tìm ra công và động năng. Chương 8 và 9 viết các định luật cho một vật quay. Chương 11 thêm định luật hấp dẫn, và Chương 12 giải phương trình chuyển động của một hành tinh. Chương 13 trở lại các hệ quy chiếu không quán tính, và đo sự quay của Trái Đất. Phương pháp Euler của @sec:equations-of-motion trở lại trong mỗi chương giải một phương trình chuyển động bằng máy tính.
 
 ## Sách tham khảo khác
 

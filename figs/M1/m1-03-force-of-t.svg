@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="384.25pt" height="100.07pt" viewBox="0 0 384.25 100.07">
 <!-- figure m1-03-force-of-t from figs/M1/m1-03-equations-of-motion.py, function force_of_t; fig:force-of-t -->
-<metadata id="m3-figure">{"name": "m1-03-force-of-t", "source": "figs/M1/m1-03-equations-of-motion.py", "function": "force_of_t", "labels": ["fig:force-of-t"], "sha256": "3e7b002d3384c93ada89ab5e199fbd74e543fce12abccd460b61c4c1c8f4337a", "alt": "The free-body diagram of a kicked ball, the force of the foot against time, and the velocity of the ball against time."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-force-of-t", "source": "figs/M1/m1-03-equations-of-motion.py", "function": "force_of_t", "labels": ["fig:force-of-t"], "sha256": "b44a416e6b51e7206aef965c07371b9190f947d1ba3a65cbd043248398819afe", "alt": "The free-body diagram of a kicked ball, the force of the foot against time, and the velocity of the ball against time."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

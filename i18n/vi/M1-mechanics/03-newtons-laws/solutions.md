@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/M1-mechanics/03-newtons-laws/solutions.md
-source_hash: "85fd679c"
+source_hash: "748c80d0"
 translator: agent:m1ch03
 reviewed_by: ""
 ---
@@ -191,10 +191,36 @@ Tách biến: $\mathrm{d}v/v^2 = -(b/m)\,\mathrm{d}t$. Đặt hằng số thời
 (a) Mỗi bước Euler nhân $10 - v$ với $0{,}9$, nên $v_{10} = 10(1 - 0{,}9^{10}) = 6{,}51$ m/s. Giá trị chính xác là $10(1 - e^{-1}) = 6{,}32$ m/s, nên Euler cao hơn 3 phần trăm. (b) Các sai số Euler tại 2,0 s là 0,138, 0,068, 0,034, 0,017 và 0,0085 m/s với $h$ = 0,1, 0,05, 0,025, 0,0125 và 0,00625 s. Sai số điểm giữa là 0,0049 m/s tại $h = 0{,}1$ s, và 0,021 m/s tại 0,2 s. (c) Euler thực hiện 320 bước, mỗi bước tính lực một lần. Phương pháp điểm giữa thực hiện 20 bước, mỗi bước tính lực hai lần. Với sai số nhỏ hơn, khoảng cách này còn tăng, vì sai số Euler giảm theo $h$ còn sai số điểm giữa giảm theo $h^2$.
 :::
 
+::: answer exr:bolt-splits
+(a) 10,0 m/s và 11,1 m/s. (b) 1,17 m/s², nên 1,17 N/kg. (c) Mô hình cho 1,1 N/kg, nhỏ hơn khoảng 6 phần trăm. (d) Khoảng 0,6 m/s², bằng một nửa giá trị.
+:::
+
+::: solution exr:bolt-splits
+(a) Hai đoạn mất $2{,}88 - 1{,}88 = 1{,}00$ s và $3{,}78 - 2{,}88 = 0{,}90$ s. Tốc độ trung bình là $10\ \text{m}/1{,}00\ \text{s} = 10{,}0$ m/s và $10\ \text{m}/0{,}90\ \text{s} = 11{,}1$ m/s.
+
+(b) Tính từ lúc bắt đầu chuyển động, các thời điểm giữa là $(1{,}88 + 2{,}88)/2 - 0{,}146 = 2{,}234$ s và $(2{,}88 + 3{,}78)/2 - 0{,}146 = 3{,}184$ s, cách nhau 0,95 s. Gia tốc trung bình là $(11{,}11 - 10{,}00)\ \text{m/s} / 0{,}95\ \text{s} = 1{,}17$ m/s². Theo định luật thứ hai, hợp lực trên mỗi kilôgam là 1,17 N/kg.
+
+(c) Tại thời điểm nằm giữa hai thời điểm giữa, $t = 2{,}71$ s, mô hình cho $(12{,}21/1{,}24)\ \text{m/s}^2 \times e^{-2{,}71/1{,}24} = 1{,}1$ N/kg. Giá trị của (b) lớn hơn khoảng 6 phần trăm.
+
+(d) Kết quả của (b) là $a = [10/(t_{30} - t_{20}) - 10/(t_{20} - t_{10})] / [(t_{30} - t_{10})/2]$, với quãng đường tính bằng mét. Một thay đổi 0,02 s của $t_{10}$, $t_{20}$ hoặc $t_{30}$ làm $a$ thay đổi 0,20, 0,47 hoặc 0,27 m/s². Ba sai số này độc lập, nên chúng cộng theo bình phương thành 0,58 m/s². Vậy $a = 1{,}2 \pm 0{,}6$ m/s², và độ bất định bằng một nửa giá trị. Gia tốc tính từ thời gian từng đoạn là hiệu của các hiệu, và điều này làm các sai số nhỏ của thời gian trở nên lớn. Phép khớp của @ex:sprinter dùng cả mười thời gian cùng lúc, và cho lực lúc xuất phát với độ chính xác 1,4 phần trăm.
+:::
+
 ::: answer exr:tow-rope
 Lực kéo khoảng 3,5 kN, nên dây chịu được nếu khởi động êm. Một cú giật trên dây chùng có thể cho một lực lớn hơn 5 kN nhiều lần.
 :::
 
 ::: solution exr:tow-rope
 Giản đồ lực của ô tô có trọng lực, phản lực pháp tuyến của mặt đường, ma sát lăn (hướng xuống dốc) và lực kéo của dây (hướng lên dốc). Chọn trục $x$ hướng lên dốc. Gia tốc là $1{,}4/3 = 0{,}47$ m/s². Theo trục $x$: $T - mg\sin 10^\circ - 0{,}015\,mg\cos 10^\circ = ma$. Ba số hạng là 2,56 kN, 0,22 kN và 0,70 kN, nên $T = 3{,}5$ kN, khoảng 70 phần trăm giới hạn chịu lực của dây. Người lái xe kéo phải khởi động khi dây đã căng. Nếu dây chùng và xe kéo đang chạy 1 m/s lúc dây căng ra, dây phải truyền cho ô tô tốc độ này trong vài xentimét mà nó giãn ra. Với 5 cm, gia tốc trung bình là $v^2/(2d) = 10$ m/s², và cần một lực khoảng 15 kN.
+:::
+
+::: answer exr:cart-lab-predict
+(a) $3{,}18 \pm 0{,}06$ m/s². (b) Độ bất định của $M$: 0,055 m/s², so với 0,025 m/s² từ $f$. (c) 2,65 N, nhỏ hơn trọng lượng 3,92 N.
+:::
+
+::: solution exr:cart-lab-predict
+(a) Theo @eq:lab-cart, $a = (m_h g - f)/M = (0{,}400 \times 9{,}81 - 0{,}09)\ \text{N} / 1{,}207\ \text{kg} = 3{,}834\ \text{N} / 1{,}207\ \text{kg} = 3{,}18$ m/s².
+
+(b) Độ bất định của $M$ bằng 1,7 phần trăm của $M$, và nó cho $3{,}18 \times 0{,}017 = 0{,}055$ m/s². Độ bất định của $f$ cho $0{,}03\ \text{N} / 1{,}207\ \text{kg} = 0{,}025$ m/s². Cộng theo bình phương, hai độ bất định cho 0,06 m/s², và phần lớn đến từ $M$. Hai kết quả của phép khớp không độc lập: một phép khớp có đường thẳng dốc hơn cũng có tung độ gốc thấp hơn. Khi tính đến tương quan này, phép khớp cho 0,035 m/s². Dự đoán cũng nằm ngoài khoảng số liệu, vốn dừng ở 0,300 kg, nên nó kiểm tra đường thẳng.
+
+(c) Định luật 2 cho túi, với trục hướng xuống, là $m_h g - T = m_h a$. Vậy $T = m_h (g - a) = 0{,}400\ \text{kg} \times (9{,}81 - 3{,}18)\ \text{m/s}^2 = 2{,}65$ N. Trọng lượng của túi là 3,92 N. Lực căng nhỏ hơn, vì túi có gia tốc hướng xuống: nếu $T$ bằng trọng lượng của nó, hợp lực lên túi sẽ bằng không.
 :::

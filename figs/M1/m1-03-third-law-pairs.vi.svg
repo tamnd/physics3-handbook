@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="178.57pt" viewBox="0 0 302.5 178.57">
 <!-- figure m1-03-third-law-pairs from figs/M1/m1-03-third-law.py, function third_law_pairs; fig:third-law-pairs -->
-<metadata id="m3-figure">{"name": "m1-03-third-law-pairs", "source": "figs/M1/m1-03-third-law.py", "function": "third_law_pairs", "labels": ["fig:third-law-pairs"], "sha256": "fe697a4945aa4afc7edda3bf479a9bb5defffbe509771ab3105a32fbdfcb2673", "alt": "A book on a table and the Earth with four force arrows in two colours: the two interaction pairs of the book on the table."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-third-law-pairs", "source": "figs/M1/m1-03-third-law.py", "function": "third_law_pairs", "labels": ["fig:third-law-pairs"], "sha256": "09d16b9b80c21b26869a363b40eb7e4d1083a57736c252d0fa79ec3904e517c5", "alt": "A book on a table and the Earth with four force arrows in two colours: the two interaction pairs of the book on the table."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -187,10 +187,36 @@ Separate the variables: $\mathrm{d}v/v^2 = -(b/m)\,\mathrm{d}t$. Write the time 
 (a) Each Euler step multiplies $10 - v$ by $0.9$, so $v_{10} = 10(1 - 0.9^{10}) = 6.51$ m/s. The exact value is $10(1 - e^{-1}) = 6.32$ m/s, so Euler is 3 percent high. (b) The Euler errors at 2.0 s are 0.138, 0.068, 0.034, 0.017 and 0.0085 m/s for $h$ = 0.1, 0.05, 0.025, 0.0125 and 0.00625 s. The midpoint error is 0.0049 m/s at $h = 0.1$ s, and 0.021 m/s at 0.2 s. (c) Euler makes 320 steps with one force each. The midpoint method makes 20 steps with two forces each. For a smaller error the gap grows, because the Euler error falls as $h$ and the midpoint error as $h^2$.
 :::
 
+::: answer exr:bolt-splits
+(a) 10.0 m/s and 11.1 m/s. (b) 1.17 m/s², so 1.17 N/kg. (c) The model gives 1.1 N/kg, about 6 percent less. (d) About 0.6 m/s², half the value.
+:::
+
+::: solution exr:bolt-splits
+(a) The two intervals take $2.88 - 1.88 = 1.00$ s and $3.78 - 2.88 = 0.90$ s. The mean speeds are $10\ \text{m}/1.00\ \text{s} = 10.0$ m/s and $10\ \text{m}/0.90\ \text{s} = 11.1$ m/s.
+
+(b) From the start of the motion, the middle times are $(1.88 + 2.88)/2 - 0.146 = 2.234$ s and $(2.88 + 3.78)/2 - 0.146 = 3.184$ s, 0.95 s apart. The mean acceleration is $(11.11 - 10.00)\ \text{m/s} / 0.95\ \text{s} = 1.17$ m/s². By the second law the net force per kilogram is 1.17 N/kg.
+
+(c) Halfway between the middle times, at $t = 2.71$ s, the model gives $(12.21/1.24)\ \text{m/s}^2 \times e^{-2.71/1.24} = 1.1$ N/kg. The value of (b) is about 6 percent more.
+
+(d) The result of (b) is $a = [10/(t_{30} - t_{20}) - 10/(t_{20} - t_{10})] / [(t_{30} - t_{10})/2]$, with the distances in metres. A change of 0.02 s in $t_{10}$, $t_{20}$ or $t_{30}$ changes $a$ by 0.20, 0.47 or 0.27 m/s². The three errors are independent, so they add in quadrature to 0.58 m/s². Thus $a = 1.2 \pm 0.6$ m/s², and the uncertainty is half the value. An acceleration from split times is a difference of differences, and this makes small errors of the times large. The fit of @ex:sprinter uses all ten times at once, and gives the force at the start to 1.4 percent.
+:::
+
 ::: answer exr:tow-rope
 The pull is about 3.5 kN, so the rope holds if the start is smooth. A jerk on a slack rope can give a force several times larger than 5 kN.
 :::
 
 ::: solution exr:tow-rope
 The free-body diagram of the car has the weight, the normal force of the road, the rolling friction (down the road) and the pull of the rope (up the road). Take $x$ up the road. The acceleration is $1.4/3 = 0.47$ m/s². Along $x$: $T - mg\sin 10^\circ - 0.015\,mg\cos 10^\circ = ma$. The three terms are 2.56 kN, 0.22 kN and 0.70 kN, so $T = 3.5$ kN, about 70 percent of the rating. The driver must start with the rope already tight. If the rope is slack and the tow car moves at 1 m/s when it goes tight, the rope must give the car this speed in the few centimetres that it stretches. For 5 cm the mean acceleration is $v^2/(2d) = 10$ m/s², which needs about 15 kN.
+:::
+
+::: answer exr:cart-lab-predict
+(a) $3.18 \pm 0.06$ m/s². (b) The uncertainty of $M$: 0.055 m/s², against 0.025 m/s² from $f$. (c) 2.65 N, less than the weight of 3.92 N.
+:::
+
+::: solution exr:cart-lab-predict
+(a) By @eq:lab-cart, $a = (m_h g - f)/M = (0.400 \times 9.81 - 0.09)\ \text{N} / 1.207\ \text{kg} = 3.834\ \text{N} / 1.207\ \text{kg} = 3.18$ m/s².
+
+(b) The uncertainty of $M$ is 1.7 percent of $M$, and it gives $3.18 \times 0.017 = 0.055$ m/s². The uncertainty of $f$ gives $0.03\ \text{N} / 1.207\ \text{kg} = 0.025$ m/s². Added in quadrature, the two give 0.06 m/s², and most of it comes from $M$. The two results of the fit are not independent: a fit with a steeper line also has a lower intercept. With this correlation the fit gives 0.035 m/s². The prediction is also outside the range of the data, which ends at 0.300 kg, so it tests the straight line.
+
+(c) The second law for the bag, with the axis down, is $m_h g - T = m_h a$. So $T = m_h (g - a) = 0.400\ \text{kg} \times (9.81 - 3.18)\ \text{m/s}^2 = 2.65$ N. The weight of the bag is 3.92 N. The tension is smaller, because the bag accelerates down: if $T$ were equal to its weight, the net force on the bag would be zero.
 :::

@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/M1-mechanics/03-newtons-laws/exercises.md
-source_hash: "4896cf17"
+source_hash: "9a658650"
 translator: agent:m1ch03
 reviewed_by: ""
 ---
@@ -108,10 +108,20 @@ Một người đi xe đạp cùng chiếc xe có tổng khối lượng 80 kg c
 Dùng chương trình `examples/M1/newton1d`, hoặc một bảng tính, cho mô hình chạy nước rút đã làm tròn $F/m = 10\ \text{m/s}^2 - v/(1{,}0\ \text{s})$ từ trạng thái nghỉ. (a) Với $h = 0{,}1$ s, tìm giá trị Euler của $v$ tại $t = 1{,}0$ s và so sánh với giá trị chính xác. (b) Bắt đầu với $h = 0{,}1$ s và giảm bước một nửa mỗi lần cho đến khi sai số của $v$ tại $t = 2{,}0$ s nhỏ hơn 0,01 m/s. Làm việc này với cả hai phương pháp. (c) Mỗi phương pháp phải tính lực bao nhiêu lần để đạt sai số này?
 :::
 
+::: exercise exr:bolt-splits {level=2 kind=data}
+Bộ dữ liệu `berlin-2009-100m` cho thời gian của Bolt tại mỗi mốc 10 m của trận chung kết 100 m ở Berlin năm 2009, tính từ tiếng súng [@graubner2011]. Anh qua mốc 10 m lúc 1,88 s, mốc 20 m lúc 2,88 s và mốc 30 m lúc 3,78 s, và thời gian phản xạ của anh là 0,146 s. Mỗi thời gian có độ bất định 0,02 s. (a) Tìm tốc độ trung bình của anh từ 10 đến 20 m và từ 20 đến 30 m. (b) Lấy mỗi tốc độ trung bình làm tốc độ tại thời điểm giữa của đoạn đó, tính từ lúc anh bắt đầu chuyển động. Tìm gia tốc trung bình giữa hai thời điểm giữa, và hợp lực trên mỗi kilôgam. (c) Mô hình của @sec:equations-of-motion cho $F_\text{net}/m = (v_\text{max}/\tau)e^{-t/\tau}$ với $v_\text{max} = 12{,}21$ m/s và $\tau = 1{,}24$ s. So sánh nó với (b) tại thời điểm nằm giữa hai thời điểm giữa. (d) Tìm độ bất định của kết quả (b). Vì sao khớp mô hình với cả mười thời gian là cách tốt hơn để tìm lực?
+:::
+
 ::: exercise exr:tow-rope {level=2 kind=context}
 Chiếc ô tô 1,5 t của bạn bị hết ắc quy trên một con đường dốc lên 10° so với phương ngang. Một người bạn muốn kéo nó lên dốc bằng một dây kéo chịu được 5,0 kN, như trong @fig:exr-tow-rope. Ma sát lăn của ô tô bằng khoảng 1,5 phần trăm trọng lượng của nó. Bạn muốn đạt tốc độ đi bộ 1,4 m/s trong khoảng 3 s. Dây có đủ bền không? Người lái xe kéo cần tránh điều gì?
 :::
 
 ::: figure fig:exr-tow-rope {fig=m1-03-exr-tow-rope width=0.8 alt="Two cars on a road that climbs at 10 degrees. A tow rope joins the front car to the car behind it."}
 Việc kéo xe của @exr:tow-rope.
+:::
+
+## Các thí nghiệm
+
+::: exercise exr:cart-lab-predict {level=1 kind=data}
+Trong @lab:cart-second-law, phép khớp của @fig:cart-a-vs-force cho $M = 1{,}207 \pm 0{,}021$ kg và $f = 0{,}09 \pm 0{,}03$ N. (a) Dự đoán gia tốc của xe khi trong túi có 0,400 kg và tổng khối lượng không đổi. (b) Độ bất định nào trong hai độ bất định góp phần nhiều hơn vào độ bất định của dự đoán? (c) Tìm lực căng của dây trong khi túi rơi. Nó có bằng trọng lượng của túi không?
 :::

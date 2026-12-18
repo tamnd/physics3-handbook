@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.52pt" height="159.04pt" viewBox="0 0 296.52 159.04">
 <!-- figure m1-03-relativity-error from figs/M1/m1-03-second-law.py, function relativity_error; fig:relativity-error -->
-<metadata id="m3-figure">{"name": "m1-03-relativity-error", "source": "figs/M1/m1-03-second-law.py", "function": "relativity_error", "labels": ["fig:relativity-error"], "sha256": "63dd182da4933df0c6135b8a84b4ae98601c572e0a4a5b74eb5fa25ed3350211", "alt": "Log-log plot of the relative error of F = ma against v/c, for a force across the motion and along it, with marks for a car, a satellite and the Earth."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-relativity-error", "source": "figs/M1/m1-03-second-law.py", "function": "relativity_error", "labels": ["fig:relativity-error"], "sha256": "8d421e8c4130eff0c403ac835bf2bf0e382343d31bb8f603e25d1d3e94123b5b", "alt": "Log-log plot of the relative error of F = ma against v/c, for a force across the motion and along it, with marks for a car, a satellite and the Earth."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

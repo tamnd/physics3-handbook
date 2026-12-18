@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="349.98pt" height="173.42pt" viewBox="0 0 349.98 173.42">
 <!-- figure m1-03-inertial-and-not from figs/M1/m1-03-first-law.py, function inertial_and_not; fig:inertial-and-not -->
-<metadata id="m3-figure">{"name": "m1-03-inertial-and-not", "source": "figs/M1/m1-03-first-law.py", "function": "inertial_and_not", "labels": ["fig:inertial-and-not"], "sha256": "0f37f701826a846599f2d46464aaae4cf6384532020882ccf78cdf08d6a56be4", "alt": "One puck seen from the ground moves on a straight line; seen from a turning table it moves on a curve."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-inertial-and-not", "source": "figs/M1/m1-03-first-law.py", "function": "inertial_and_not", "labels": ["fig:inertial-and-not"], "sha256": "3b510691a3e748cc1291ff51c3e36addcf2366a1f48773402bb99845df9266ed", "alt": "One puck seen from the ground moves on a straight line; seen from a turning table it moves on a curve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

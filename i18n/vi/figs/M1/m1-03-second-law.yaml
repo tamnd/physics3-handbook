@@ -10,7 +10,10 @@
 '$\text{relative error of}\ F = ma$': '$\text{sai số tương đối của}\ F = ma$'
 'along the motion': 'dọc theo chuyển động'
 'across the motion': 'vuông góc với chuyển động'
+'$0.5$': '$0{,}5$'
+'$1.5$': '$1{,}5$'
 # The alt texts.
 'A car that brakes moves to the right with its acceleration to the left; its free-body diagram has the weight, the normal force and the friction of the road.': 'Một ô tô hãm phanh chuyển động sang phải, gia tốc hướng sang trái; giản đồ lực của nó có trọng lượng, phản lực pháp tuyến và lực ma sát của mặt đường.'
 'A person on a scale in a lift that speeds up going up; the free-body diagram has the weight of 589 newtons down and the normal force of 679 newtons up.': 'Một người đứng trên cân trong thang máy đang tăng tốc đi lên; giản đồ lực có trọng lượng 589 niutơn hướng xuống và phản lực pháp tuyến 679 niutơn hướng lên.'
 'Log-log plot of the relative error of F = ma against v/c, for a force across the motion and along it, with marks for a car, a satellite and the Earth.': 'Đồ thị log-log của sai số tương đối của F = ma theo v/c, với lực vuông góc và lực dọc theo chuyển động, có đánh dấu một ô tô, một vệ tinh và Trái Đất.'
+'Height against time for three balls thrown up from 1.5 metres with speeds of 0, 4 and 8 metres per second; the three curves start at the same point with different slopes, shown by dashed tangents.': 'Độ cao theo thời gian của ba quả bóng ném lên từ độ cao 1,5 mét với tốc độ 0, 4 và 8 mét trên giây; ba đường cong bắt đầu từ cùng một điểm với độ dốc khác nhau, thể hiện bằng các tiếp tuyến nét đứt.'

@@ -6,7 +6,7 @@ We can now measure a force with a spring and a mass with a ratio of acceleration
 
 ## The law
 
-::: law law:newton-second (Newton's second law)
+::: law law:newton-second (Newton's second law) {evidence=lab:cart-second-law,lab:sprinter-splits}
 In an inertial frame of reference, the net force on a body is equal to its mass times its acceleration:
 $$ \mathbf{F}_\text{net} = m\mathbf{a}. $$ {#eq:second-law}
 :::
@@ -66,7 +66,11 @@ A scale in a lift that speeds up going up. (a) The person, the scale and the lif
 
 The acceleration is the second derivative of the position. For a body that moves along the $x$ axis, the second law is
 $$ m\frac{\mathrm{d}^2x}{\mathrm{d}t^2} = F(t, x, v), \qquad v = \frac{\mathrm{d}x}{\mathrm{d}t}, $$ {#eq:equation-of-motion}
-where $F$ is the net force. The force may depend on the time (a push that dies away), on the position (a spring) and on the velocity (the drag of the air). @eq:equation-of-motion is a differential equation of the second order for $x(t)$, the equation of motion. Its solution needs two more numbers: the position $x_0$ and the velocity $v_0$ at one time $t_0$. For the forces of this volume, one pair $(x_0, v_0)$ gives one and only one motion (math3:N1, Chapter 17). This is the sense in which Newton's mechanics predicts: know the forces and the state now, and you know the motion at all later times. Section 3.6 solves the equation for each kind of force.
+where $F$ is the net force. The force may depend on the time (a push that dies away), on the position (a spring) and on the velocity (the drag of the air). @eq:equation-of-motion is a differential equation of the second order for $x(t)$, the equation of motion. Its solution needs two more numbers: the position $x_0$ and the velocity $v_0$ at one time $t_0$. For the forces of this volume, one pair $(x_0, v_0)$ gives one and only one motion (math3:N1, Chapter 17). This is the sense in which Newton's mechanics predicts: know the forces and the state now, and you know the motion at all later times. Section 3.6 solves the equation for each kind of force. @fig:initial-state shows three motions under the same force, the weight of a ball, from the same $x_0$. Only $v_0$ differs, and the three motions are different.
+
+::: figure fig:initial-state {fig=m1-03-initial-state width=0.9}
+The height $x$ of a ball against the time for three throws up from $x_0 = 1.5$ m, with $v_0 = 0$, 4 and 8 m/s, and $g = 9.81$ m/s². The dashed lines are the tangents at $t = 0$: their slopes are the three values of $v_0$. The balls reach the ground after 0.55 s, 1.09 s and 1.80 s. The fastest one rises to 4.76 m.
+:::
 
 The simplest case is no net force at all. Here the second law gives back the motion of the first law.
 
@@ -82,7 +86,7 @@ The proposition does not make the first law a special case of the second. The se
 
 ## How we know that the law holds
 
-The test of the law is a set of measurements of $a$ against $F$ for one mass, and of $a$ against $m$ for one force. The lab of this chapter is such a test: a hanging mass pulls a cart through a string, and a phone on the cart records its acceleration. A plot of $a$ against the pulling force is a straight line, and its slope is $1/m$ for the total mass that moves. The lab reaches about 3 percent with a toy cart and a phone. Air tracks in teaching labs reach 1 percent. The motion of the planets and of spacecraft tests the law, with the law of gravitation, to many more digits (Chapters 11 and 12).
+The test of the law is a set of measurements of $a$ against $F$ for one mass, and of $a$ against $m$ for one force. @lab:cart-second-law is such a test: a hanging mass pulls a cart through a string, and a phone on the cart records its acceleration. A plot of $a$ against the pulling force is a straight line, and its slope is $1/m$ for the total mass that moves. The lab reaches about 2 percent with a toy cart and a phone, as @fig:cart-a-vs-force shows. Air tracks in teaching labs reach 1 percent. The motion of the planets and of spacecraft tests the law, with the law of gravitation, to many more digits (Chapters 11 and 12).
 
 ## Where the law fails
 

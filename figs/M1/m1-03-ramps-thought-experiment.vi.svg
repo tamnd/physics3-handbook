@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="393pt" height="57.96pt" viewBox="0 0 393 57.96">
 <!-- figure m1-03-ramps-thought-experiment from figs/M1/m1-03-first-law.py, function ramps; fig:ramps-thought-experiment -->
-<metadata id="m3-figure">{"name": "m1-03-ramps-thought-experiment", "source": "figs/M1/m1-03-first-law.py", "function": "ramps", "labels": ["fig:ramps-thought-experiment"], "sha256": "0f37f701826a846599f2d46464aaae4cf6384532020882ccf78cdf08d6a56be4", "alt": "Galileo's ramps: a ball from height h climbs second ramps of 40, 20 and 10 degrees to the same height, farther each time, and on the level track it does not stop."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-ramps-thought-experiment", "source": "figs/M1/m1-03-first-law.py", "function": "ramps", "labels": ["fig:ramps-thought-experiment"], "sha256": "3b510691a3e748cc1291ff51c3e36addcf2366a1f48773402bb99845df9266ed", "alt": "Galileo's ramps: a ball from height h climbs second ramps of 40, 20 and 10 degrees to the same height, farther each time, and on the level track it does not stop."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

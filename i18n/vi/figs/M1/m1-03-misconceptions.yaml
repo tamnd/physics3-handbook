@@ -1,0 +1,15 @@
+# The labels of figs/M1/m1-03-misconceptions.py in Vietnamese.
+'$\text{force of the push}$': '$\text{lực của cú đẩy}$'
+'wrong': 'sai'
+'(a)~the belief': '(a)~quan niệm sai'
+'(b)~the forces after the push': '(b)~các lực sau cú đẩy'
+'truck': 'xe tải'
+'car': 'ô tô'
+'not a pair': 'không phải một cặp'
+'(a)~a collision': '(a)~va chạm'
+'(b)~a book at rest': '(b)~quyển sách đứng yên'
+'(c)~a lift speeds up': '(c)~thang máy tăng tốc'
+'(d)~top of a throw': '(d)~đỉnh của cú ném'
+# The alt texts.
+'Left: a crate that slides to the right after a push, drawn with a wrong forward arrow for the push that it carries. Right: the same crate with its true forces, weight down, normal force up and friction back, and its velocity arrows that get shorter.': 'Bên trái: một thùng hàng trượt sang phải sau một cú đẩy, được vẽ với một mũi tên sai hướng về phía trước cho cú đẩy mà nó mang theo. Bên phải: cùng thùng hàng đó với các lực thật, trọng lượng hướng xuống, phản lực pháp tuyến hướng lên và lực ma sát hướng về phía sau, và các mũi tên vận tốc ngắn dần.'
+'Four small pictures: a truck and a car that collide with equal and opposite forces; a book on a table with its weight and the normal force, which are not a pair; a person in a lift that speeds up, with the normal force longer than the weight; a ball at the top of its flight with its weight only.': 'Bốn hình nhỏ: một xe tải và một ô tô va chạm với các lực bằng nhau và ngược chiều; một quyển sách trên bàn với trọng lượng và phản lực pháp tuyến, hai lực này không phải một cặp; một người trong thang máy đang tăng tốc, với phản lực pháp tuyến dài hơn trọng lượng; một quả bóng ở đỉnh quỹ đạo chỉ có trọng lượng.'
