@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.62pt" height="209.46pt" viewBox="0 0 361.62 209.46">
 <!-- figure m1-05-staging from figs/M1/m1-05-staging.py, function staging; fig:staging -->
-<metadata id="m3-figure">{"name": "m1-05-staging", "source": "figs/M1/m1-05-staging.py", "function": "staging", "labels": ["fig:staging"], "sha256": "28160d961bfe54b4784eb996d1fc1a0ed9de6872f5d729eb3c63b4d79cdb881b", "alt": "Two rows of mass columns, the height of each in proportion to its mass. Top: one stage burns from 21 t to 3 t and reaches 5.06 km/s. Bottom: two stages; the first burns from 21 t to 7.5 t and drops 1.5 t of empty tanks, then the second burns from 6 t to 1.5 t. The two stages reach 6.28 km/s."}</metadata>
+<metadata id="m3-figure">{"name": "m1-05-staging", "source": "figs/M1/m1-05-staging.py", "function": "staging", "labels": ["fig:staging"], "sha256": "84d49967307a3f7345efe6aab8b21a8e5545fe7612a5b27b78ad75716f4d46af", "alt": "Two rows of mass columns, the height of each in proportion to its mass. Top: one stage burns from 21 t to 3 t and reaches 5.06 km/s. Bottom: two stages; the first burns from 21 t to 7.5 t and drops 1.5 t of empty tanks, then the second burns from 6 t to 1.5 t. The two stages reach 6.28 km/s."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

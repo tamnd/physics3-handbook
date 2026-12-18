@@ -1,0 +1,4 @@
+event,range_time_s,total_mass_kg,space_fixed_speed_m_s,nominal_speed_m_s,altitude_km,path_angle_deg,heading_deg
+liftoff,0.3,2899008,,,0.0,,
+centre engine cutoff (CECO),135.2,1110189,1979.0,1989.8,44.0,22.957,76.315
+outboard engines cutoff (OECO),161.6,827292,2764.1,2755.6,66.1,19.114,75.439

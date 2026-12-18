@@ -6,7 +6,7 @@ from phb.figlib import WIDE, figure, style, tint
 
 from _m1_05 import AS_EVENTS, AS_ISP, AS_V0, G, Frame
 
-ALT = ("Horizontal bars of speed in km/s. The rocket equation gives 3.26 km/s. Below it, one bar splits into the "
+ALT = ("Horizontal bars of speed in km/s. The rocket equation gives 3.25 km/s. Below it, one bar splits into the "
        "2.36 km/s that the stage added and the 0.90 km/s lost to gravity and drag. A grey bar shows the 1.58 km/s "
        "that a vertical climb would lose to gravity.")
 
@@ -18,7 +18,7 @@ def budget(c):
     gain = (v1 - AS_V0) / 1e3
     loss = ideal - gain
     gt = G * (t1 - t0) / 1e3
-    assert abs(ideal - 3.258) < 0.001 and abs(gain - 2.356) < 0.001 and abs(gt - 1.582) < 0.001
+    assert abs(ideal - 3.2533) < 0.0001 and abs(gain - 2.356) < 0.001 and abs(gt - 1.582) < 0.001
     f = Frame(c, (0, 3.6), (0, 3.2), (0, 0, 7.0, 3.0))
     f.axes(xlabel="\\Delta v\\,(\\mathrm{km/s})", ylabel="", xticks=[0.5, 1.0, 1.5, 2.0, 2.5, 3.0, 3.5],
            xticklabels=["", "1", "", "2", "", "3", ""], grid=False)

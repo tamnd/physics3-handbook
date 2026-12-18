@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="382.7pt" height="140.88pt" viewBox="0 0 382.7 140.88">
 <!-- figure m1-05-cm-two-masses from figs/M1/m1-05-cm-two-masses.py, function two_masses; fig:cm-two-masses -->
-<metadata id="m3-figure">{"name": "m1-05-cm-two-masses", "source": "figs/M1/m1-05-cm-two-masses.py", "function": "two_masses", "labels": ["fig:cm-two-masses"], "sha256": "e5fac83ba3e2ac83c4632d908ad32769aeefb832a8e2d0700f1575fd3676fc95", "alt": "Left: two balls of mass m1 and m2 = 3 m1 on an x axis at x1 and x2. The centre of mass X sits between them, three quarters of the way from x1 to x2. Right: the Earth drawn to scale with an arrow toward the Moon, 384 400 km away. The centre of mass of the Earth and the Moon is inside the Earth, 4671 km from its centre and 1700 km below the surface."}</metadata>
+<metadata id="m3-figure">{"name": "m1-05-cm-two-masses", "source": "figs/M1/m1-05-cm-two-masses.py", "function": "two_masses", "labels": ["fig:cm-two-masses"], "sha256": "0fae02f7484fe1414e3cbfccbd48b8c1186266e76977b59cfcc14c903c9348f0", "alt": "Left: two balls of mass m1 and m2 = 3 m1 on an x axis at x1 and x2. The centre of mass X sits between them, three quarters of the way from x1 to x2. Right: the Earth drawn to scale with an arrow toward the Moon, 384 400 km away. The centre of mass of the Earth and the Moon is inside the Earth, 4671 km from its centre and 1700 km below the surface."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.31pt" height="168.94pt" viewBox="0 0 301.31 168.94">
 <!-- figure m1-05-high-jumper-cm from figs/M1/m1-05-high-jumper-cm.py, function jumper; fig:high-jumper-cm -->
-<metadata id="m3-figure">{"name": "m1-05-high-jumper-cm", "source": "figs/M1/m1-05-high-jumper-cm.py", "function": "jumper", "labels": ["fig:high-jumper-cm"], "sha256": "47b0f20adc17ebb2dd32b53abd60d6b7c1ed4b14753d8c099378784c993d998b", "alt": "A high jumper in a flop, drawn as a curved band arched over a bar. The centre of mass, found from the shape of the arch, lies about 6 cm below the bar. A dashed parabola shows the path of the centre of mass from take-off to landing."}</metadata>
+<metadata id="m3-figure">{"name": "m1-05-high-jumper-cm", "source": "figs/M1/m1-05-high-jumper-cm.py", "function": "jumper", "labels": ["fig:high-jumper-cm"], "sha256": "945e3decd270fb64114529954f956a2083b9af83fa13daaf50ab7ab6c003c1bf", "alt": "A high jumper in a flop, drawn as a curved band arched over a bar. The centre of mass, found from the shape of the arch, lies about 6 cm below the bar. A dashed parabola shows the path of the centre of mass from take-off to landing."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

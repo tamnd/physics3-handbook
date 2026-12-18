@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/M1-mechanics/05-momentum/solutions.md
-source_hash: "75cc2dd3"
+source_hash: "f953eb5e"
 translator: agent:m1ch05
 reviewed_by: ""
 ---
@@ -166,6 +166,18 @@ Lấy tích phân trong suốt thời gian đốt. Số hạng thứ nhất cho 
 (a) Trên mỗi đoạn, $\gamma$ là hàm bậc nhất của $t$, và $\gamma$ giảm một lượng $\lvert\Delta\gamma\rvert$ trong thời gian $\Delta t$. Khi đó $\int\sin\gamma\,\mathrm{d}t = (\Delta t/\lvert\Delta\gamma\rvert)(\cos\gamma_\text{end} - \cos\gamma_\text{start})$, với góc tính bằng radian. Đoạn thứ nhất kéo dài $134{,}9\ \mathrm{s}$ và quay được $1{,}170\ \mathrm{rad}$; nó cho $106{,}2\ \mathrm{s}$. Đoạn thứ hai kéo dài $26{,}4\ \mathrm{s}$ và quay được $0{,}0671\ \mathrm{rad}$; nó cho $9{,}5\ \mathrm{s}$. Tổn hao là $(9{,}81\ \mathrm{m/s^2})(115{,}6\ \mathrm{s}) = 1{,}13\ \mathrm{km/s}$, nhỏ hơn cận $g t = 1{,}58\ \mathrm{km/s}$.
 
 (b) Độ tăng tốc độ đo được là $2764{,}1\ \mathrm{m/s} - 408\ \mathrm{m/s} = 2356\ \mathrm{m/s}$. Tính cả tổn hao do trọng lực, phương trình tên lửa phải cho $2356 + 1134 = 3490\ \mathrm{m/s}$. Lôgarit của tỉ số khối lượng là 1,254, nên $u = 3490\ \mathrm{m/s}/1{,}254 = 2{,}78\ \mathrm{km/s}$. Giá trị này lớn hơn 7 phần trăm so với ở mực nước biển: động cơ F-1 phụt khí nhanh hơn trong không khí loãng. Lực cản, mà ta đã bỏ qua, sẽ làm giá trị $u$ cần thiết còn lớn hơn một chút.
+:::
+
+::: answer exr:lab-run-one
+(a) $-0{,}050\ \mathrm{kg\,m/s}$ với xe A và $+0{,}043\ \mathrm{kg\,m/s}$ với xe B; chúng triệt tiêu nhau trong phạm vi một độ bất định tổng hợp. (b) Khoảng $4\ \mathrm{N}$. (c) Khoảng 52 phần trăm.
+:::
+
+::: solution exr:lab-run-one
+(a) $\Delta p_A = (0{,}152\ \mathrm{kg})(0{,}32 - 0{,}65)\ \mathrm{m/s} = -0{,}050\ \mathrm{kg\,m/s}$ và $\Delta p_B = (0{,}148\ \mathrm{kg})(0{,}32 - 0{,}03)\ \mathrm{m/s} = +0{,}043\ \mathrm{kg\,m/s}$. Tổng của chúng, $-0{,}007\ \mathrm{kg\,m/s}$, chính là tổng động lượng sau trừ tổng động lượng trước, $0{,}096 - 0{,}103$ trong bảng của bài thực hành. Độ bất định của hiệu này là $\sqrt{0{,}004^2 + 0{,}006^2} = 0{,}007\ \mathrm{kg\,m/s}$. Vậy hai độ biến thiên bằng nhau và ngược chiều trong phạm vi một độ bất định tổng hợp, đúng như định luật thứ ba.
+
+(b) Lực trung bình lên mỗi xe là độ biến thiên động lượng của nó chia cho thời gian. Lấy trung bình của hai độ lớn, $F \approx (0{,}046\ \mathrm{kg\,m/s})/(0{,}012\ \mathrm{s}) = 3{,}9\ \mathrm{N}$, khoảng $4\ \mathrm{N}$. Đó là trọng lượng của $0{,}4\ \mathrm{kg}$, lớn hơn trọng lượng của cả hai xe cộng lại.
+
+(c) Trước: $\tfrac12(0{,}152\ \mathrm{kg})(0{,}65\ \mathrm{m/s})^2 + \tfrac12(0{,}148\ \mathrm{kg})(0{,}03\ \mathrm{m/s})^2 = 0{,}0322\ \mathrm{J}$. Sau: $\tfrac12(0{,}300\ \mathrm{kg})(0{,}32\ \mathrm{m/s})^2 = 0{,}0154\ \mathrm{J}$. Hai xe mất $0{,}0168\ \mathrm{J}$, tức 52 phần trăm động năng. Phần này đi vào đất nặn, vốn bị biến dạng luôn, và thành nhiệt.
 :::
 
 ::: answer exr:best-burn-rate

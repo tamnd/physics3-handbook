@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.14pt" height="127.85pt" viewBox="0 0 298.14 127.85">
 <!-- figure m1-05-prob-force-graph from figs/M1/m1-05-prob-force-graph.py, function graph; fig:prob-force-graph -->
-<metadata id="m3-figure">{"name": "m1-05-prob-force-graph", "source": "figs/M1/m1-05-prob-force-graph.py", "function": "graph", "labels": ["fig:prob-force-graph"], "sha256": "dc43ddc05d400c3ee7f60224f0b341a5a35cf7c46ee72659ac98951825d8cfa9", "alt": "A graph of force against time. The force rises in a straight line from 0 to 400 N in the first 2 ms, stays at 400 N until 6 ms, and falls in a straight line to 0 at 8 ms."}</metadata>
+<metadata id="m3-figure">{"name": "m1-05-prob-force-graph", "source": "figs/M1/m1-05-prob-force-graph.py", "function": "graph", "labels": ["fig:prob-force-graph"], "sha256": "1169979da60d642c946d9dc403bdd8711699142d096c25d8b1503fba5c460b8b", "alt": "A graph of force against time. The force rises in a straight line from 0 to 400 N in the first 2 ms, stays at 400 N until 6 ms, and falls in a straight line to 0 at 8 ms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

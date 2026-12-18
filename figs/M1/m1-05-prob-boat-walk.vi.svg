@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="251.59pt" height="108pt" viewBox="0 0 251.59 108">
 <!-- figure m1-05-prob-boat-walk from figs/M1/m1-05-prob-boat-walk.py, function boat; fig:prob-boat-walk -->
-<metadata id="m3-figure">{"name": "m1-05-prob-boat-walk", "source": "figs/M1/m1-05-prob-boat-walk.py", "function": "boat", "labels": ["fig:prob-boat-walk"], "sha256": "c6ce66eeb01e2a2e6751e7524bf71c474e3e1ea69befb989c0334b5a1e6d1a99", "alt": "A boat 4 m long floats on still water. A person stands at its left end and walks to its right end, drawn dashed. The question is how far the boat moves."}</metadata>
+<metadata id="m3-figure">{"name": "m1-05-prob-boat-walk", "source": "figs/M1/m1-05-prob-boat-walk.py", "function": "boat", "labels": ["fig:prob-boat-walk"], "sha256": "2f834026d7ec96363b428fe48db8b9a261ac3c6dc8f2f355c1743515467821b8", "alt": "A boat 4 m long floats on still water. A person stands at its left end and walks to its right end, drawn dashed. The question is how far the boat moves."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

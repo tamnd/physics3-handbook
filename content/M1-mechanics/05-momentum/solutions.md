@@ -164,6 +164,18 @@ Integrate over the burn. The first term gives $u\ln(m_0/m_1)$, as in free space,
 (b) The measured gain is $2764.1\ \mathrm{m/s} - 408\ \mathrm{m/s} = 2356\ \mathrm{m/s}$. With the gravity loss, the rocket equation must give $2356 + 1134 = 3490\ \mathrm{m/s}$. The logarithm of the mass ratio is 1.254, so $u = 3490\ \mathrm{m/s}/1.254 = 2.78\ \mathrm{km/s}$. This is 7 percent more than at sea level: the F-1 throws its gas faster in thin air. The drag, which we left out, would make the needed $u$ a little larger still.
 :::
 
+::: answer exr:lab-run-one
+(a) $-0.050\ \mathrm{kg\,m/s}$ for car A and $+0.043\ \mathrm{kg\,m/s}$ for car B; they cancel within one combined uncertainty. (b) About $4\ \mathrm{N}$. (c) About 52 percent.
+:::
+
+::: solution exr:lab-run-one
+(a) $\Delta p_A = (0.152\ \mathrm{kg})(0.32 - 0.65)\ \mathrm{m/s} = -0.050\ \mathrm{kg\,m/s}$ and $\Delta p_B = (0.148\ \mathrm{kg})(0.32 - 0.03)\ \mathrm{m/s} = +0.043\ \mathrm{kg\,m/s}$. Their sum, $-0.007\ \mathrm{kg\,m/s}$, is the total momentum after minus the total before, $0.096 - 0.103$ in the table of the lab. The uncertainty of that difference is $\sqrt{0.004^2 + 0.006^2} = 0.007\ \mathrm{kg\,m/s}$. So the two changes are equal and opposite within one combined uncertainty, as the third law says.
+
+(b) The mean force on each car is its change of momentum divided by the time. With the mean of the two sizes, $F \approx (0.046\ \mathrm{kg\,m/s})/(0.012\ \mathrm{s}) = 3.9\ \mathrm{N}$, about $4\ \mathrm{N}$. That is the weight of $0.4\ \mathrm{kg}$, more than the weight of both cars together.
+
+(c) Before: $\tfrac12(0.152\ \mathrm{kg})(0.65\ \mathrm{m/s})^2 + \tfrac12(0.148\ \mathrm{kg})(0.03\ \mathrm{m/s})^2 = 0.0322\ \mathrm{J}$. After: $\tfrac12(0.300\ \mathrm{kg})(0.32\ \mathrm{m/s})^2 = 0.0154\ \mathrm{J}$. The cars lose $0.0168\ \mathrm{J}$, 52 percent of their energy of motion. It goes into the clay, which stays bent, and into heat.
+:::
+
 ::: answer exr:best-burn-rate
 (c) About $660\ \mathrm{km}$ in this model.
 :::

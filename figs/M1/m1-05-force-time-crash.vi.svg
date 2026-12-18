@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="292.22pt" height="164.98pt" viewBox="0 0 292.22 164.98">
 <!-- figure m1-05-force-time-crash from figs/M1/m1-05-force-time-crash.py, function crash; fig:force-time-crash -->
-<metadata id="m3-figure">{"name": "m1-05-force-time-crash", "source": "figs/M1/m1-05-force-time-crash.py", "function": "crash", "labels": ["fig:force-time-crash"], "sha256": "8258ef5ca4a83c03a37f941f24355aba517b64e9cdc792f6c8d69c57e977fff2", "alt": "A force-time graph of a crash. The force of the seat belt rises from zero to about 16 kN and falls back to zero in 0.10 s. The shaded area under the curve is the impulse, 1040 N s. A dashed rectangle of height 10.4 kN, the average force, over the same 0.10 s has the same area."}</metadata>
+<metadata id="m3-figure">{"name": "m1-05-force-time-crash", "source": "figs/M1/m1-05-force-time-crash.py", "function": "crash", "labels": ["fig:force-time-crash"], "sha256": "cf4b90d926b90c2e1b18621ee4be0a469ef13b63047747944f66dec070702b19", "alt": "A force-time graph of a crash. The force of the seat belt rises from zero to about 16 kN and falls back to zero in 0.10 s. The shaded area under the curve is the impulse, 1040 N s. A dashed rectangle of height 10.4 kN, the average force, over the same 0.10 s has the same area."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

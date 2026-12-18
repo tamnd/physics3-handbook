@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.87pt" height="102.24pt" viewBox="0 0 301.87 102.24">
 <!-- figure m1-05-hose-push from figs/M1/m1-05-hose-push.py, function hose; fig:hose-push -->
-<metadata id="m3-figure">{"name": "m1-05-hose-push", "source": "figs/M1/m1-05-hose-push.py", "function": "hose", "labels": ["fig:hose-push"], "sha256": "deb6aaed41b066f0a03591acf2ff500eb22c4ea55f3807d579f19559dcc1c1dd", "alt": "Two firefighters hold the nozzle of a fire hose and lean forward. The water leaves the nozzle to the right at 30 m/s, and the water pushes the nozzle back to the left with about 500 N."}</metadata>
+<metadata id="m3-figure">{"name": "m1-05-hose-push", "source": "figs/M1/m1-05-hose-push.py", "function": "hose", "labels": ["fig:hose-push"], "sha256": "82d07d065c0d3368b0a0c1385a866d45e8d66867d266da13a4fdef37d8524df7", "alt": "Two firefighters hold the nozzle of a fire hose and lean forward. The water leaves the nozzle to the right at 30 m/s, and the water pushes the nozzle back to the left with about 500 N."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

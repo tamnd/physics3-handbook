@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="179.22pt" height="131.39pt" viewBox="0 0 179.22 131.39">
 <!-- figure m1-05-cm-triangle from figs/M1/m1-05-cm-triangle.py, function tri; fig:cm-triangle -->
-<metadata id="m3-figure">{"name": "m1-05-cm-triangle", "source": "figs/M1/m1-05-cm-triangle.py", "function": "tri", "labels": ["fig:cm-triangle"], "sha256": "a0b2ec526982cdb88df0bb98a27d670ba0e0f42497e60a59cb3c190f2dbdf6c7", "alt": "A triangle with its base of length b on the x axis and its height h. A thin horizontal strip at height y has width b(1 - y/h) and thickness dy. The centre of mass is at height h/3, where the three medians meet."}</metadata>
+<metadata id="m3-figure">{"name": "m1-05-cm-triangle", "source": "figs/M1/m1-05-cm-triangle.py", "function": "tri", "labels": ["fig:cm-triangle"], "sha256": "e9bdc4aebbad63cc150555498849b000d0f8f26b7847a34215e1ea20184fa4d2", "alt": "A triangle with its base of length b on the x axis and its height h. A thin horizontal strip at height y has width b(1 - y/h) and thickness dy. The centre of mass is at height h/3, where the three medians meet."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
