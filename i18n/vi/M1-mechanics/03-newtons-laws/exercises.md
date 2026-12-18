@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/M1-mechanics/03-newtons-laws/exercises.md
-source_hash: "9a658650"
+source_hash: "cfef7d5d"
 translator: agent:m1ch03
 reviewed_by: ""
 ---

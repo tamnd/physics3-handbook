@@ -7,7 +7,7 @@ This section has two labs. In the first, a bag of small bottles hangs from a str
 ::: lab lab:cart-second-law (A cart pulled by a hanging bag) {kind=home kit=phone}
 The goal is to measure the mass of a cart from its acceleration, with @eq:second-law, and to compare it with the mass on a kitchen scale.
 
-You need a phone with phyphox and a toy cart or a skateboard with free wheels that can carry the phone. You also need a smooth level table, a board of about 1 m, a string of about 1.5 m, a cotton reel on a pencil as a pulley, six small bottles of water of 50 g each, a light bag to hang them from, tape, a cushion, a kitchen scale and a ruler.
+You need a phone with phyphox and a toy cart or a skateboard with free wheels that can carry the phone. You also need a smooth level table, a board of about 1 m, a string of about 1.5 m and a cotton reel on a pencil as a pulley. For the load and the measurements you need six small bottles of water of 50 g each, a light bag to hang them from, tape, a cushion, a kitchen scale and a ruler.
 
 ::: safety
 Close each bottle well, and keep water away from the phone. Tape the phone to the cart so that it cannot slide off. Put a soft stop on the table, such as a folded towel, 0.30 m in front of the edge, so that the cart stops before it reaches the edge. Put the cushion on the floor under the bag, and keep your feet away from it. Do not stand on a chair to make a longer drop.
@@ -36,9 +36,7 @@ Then test the second law (part B), on the level table without the board. Weigh t
 A simulated record of the acceleration $a_x$ of the cart for 3 bottles (150 g) in the bag. The reading is near 0.05 m/s² at rest, the offset of the sensor. It is near 1.24 m/s² while the bag falls, and it is small and negative after the bag lands. The shaded window gives the mean. The dip at 1.9 s is the stop.
 :::
 
-@fig:cart-a-vs-force shows the six results of a simulated set of runs. A fit of a straight line by weighted least squares gives the slope $0.828 \pm 0.015\ \mathrm{kg^{-1}}$ and the intercept $-0.075 \pm 0.028\ \mathrm{m/s^2}$. So
-$$ M = 1.207 \pm 0.021\ \text{kg}, \qquad f = 0.09 \pm 0.03\ \text{N}. $$
-The scale gave 1.200 kg. The difference is 0.007 kg, a third of the uncertainty. The sum of the squared residuals, each divided by 0.03 m/s², is 5.8 for 4 degrees of freedom. The residuals of (b) scatter on both sides of zero with no pattern, so a straight line describes the data. The second law holds for this cart to within 2 percent.
+@fig:cart-a-vs-force shows the six results of a simulated set of runs. A fit of a straight line by weighted least squares gives the slope $0.828 \pm 0.015\ \mathrm{kg^{-1}}$ and the intercept $-0.075 \pm 0.028\ \mathrm{m/s^2}$. So the total mass is $M = 1.207 \pm 0.021\ \mathrm{kg}$ and the friction is $f = 0.09 \pm 0.03\ \mathrm{N}$. The scale gave 1.200 kg. The difference is 0.007 kg, a third of the uncertainty. The sum of the squared residuals, each divided by 0.03 m/s², is 5.8 for 4 degrees of freedom. The residuals of (b) scatter on both sides of zero with no pattern, so a straight line describes the data. The second law holds for this cart to within 2 percent.
 
 ::: figure fig:cart-a-vs-force {fig=m1-03-cart-a-vs-force width=1}
 (a) The acceleration of the cart against the pulling force $m_h g$ for 1 to 6 bottles in the bag, a simulated data set with error bars of 0.03 m/s², and the fitted line. (b) The residuals, the data minus the line.

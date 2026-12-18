@@ -1,7 +1,7 @@
 ---
 title: Thí nghiệm
-source: content/M1-mechanics/03-newtons-laws/07-lab.md
-source_hash: "4e1390de"
+source: content/M1-mechanics/03-newtons-laws/07-newton-lab.md
+source_hash: "c7e3932d"
 translator: agent:m1ch03
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ Mục này có hai thí nghiệm. Trong thí nghiệm thứ nhất, một túi �
 ::: lab lab:cart-second-law (Xe được kéo bởi một túi treo) {kind=home kit=phone}
 Mục tiêu là đo khối lượng của một xe từ gia tốc của nó, bằng @eq:second-law, rồi so sánh với khối lượng đo bằng cân nhà bếp.
 
-Bạn cần một điện thoại có phyphox và một xe đồ chơi hoặc một ván trượt có bánh quay trơn chở được điện thoại. Bạn cũng cần một mặt bàn nhẵn nằm ngang, một tấm ván dài khoảng 1 m, một sợi dây dài khoảng 1,5 m, một ống chỉ lồng vào cây bút chì làm ròng rọc, sáu chai nước nhỏ mỗi chai 50 g, một túi nhẹ để treo chúng, băng dính, một cái gối, một cân nhà bếp và một thước.
+Bạn cần một điện thoại có phyphox và một xe đồ chơi hoặc một ván trượt có bánh quay trơn chở được điện thoại. Bạn cũng cần một mặt bàn nhẵn nằm ngang, một tấm ván dài khoảng 1 m, một sợi dây dài khoảng 1,5 m và một ống chỉ lồng vào cây bút chì làm ròng rọc. Để làm vật nặng và để đo, bạn cần sáu chai nước nhỏ mỗi chai 50 g, một túi nhẹ để treo chúng, băng dính, một cái gối, một cân nhà bếp và một thước.
 
 ::: safety
 Vặn chặt nắp mỗi chai, và giữ nước xa điện thoại. Dán điện thoại vào xe để nó không trượt ra. Đặt một vật chắn mềm trên bàn, ví dụ một khăn gấp, cách mép bàn 0,30 m, để xe dừng trước khi tới mép. Đặt gối trên sàn dưới túi, và để chân xa chỗ đó. Không đứng lên ghế để có quãng rơi dài hơn.
@@ -40,9 +40,7 @@ Sau đó kiểm tra định luật 2 (phần B), trên mặt bàn nằm ngang, k
 Một bản ghi mô phỏng của gia tốc $a_x$ của xe khi có 3 chai (150 g) trong túi. Khi đứng yên, số đọc gần 0,05 m/s², là độ lệch của cảm biến. Trong khi túi rơi, nó gần 1,24 m/s², và sau khi túi chạm gối, nó nhỏ và âm. Khoảng được tô màu cho giá trị trung bình. Chỗ trũng ở 1,9 s là lúc xe chạm vật chắn.
 :::
 
-@fig:cart-a-vs-force cho thấy sáu kết quả của một bộ số liệu mô phỏng. Khớp một đường thẳng bằng phương pháp bình phương tối thiểu có trọng số cho hệ số góc $0{,}828 \pm 0{,}015\ \mathrm{kg^{-1}}$ và tung độ gốc $-0{,}075 \pm 0{,}028\ \mathrm{m/s^2}$. Vậy
-$$ M = 1{,}207 \pm 0{,}021\ \text{kg}, \qquad f = 0{,}09 \pm 0{,}03\ \text{N}. $$
-Cân cho 1,200 kg. Hiệu là 0,007 kg, bằng một phần ba độ bất định. Tổng bình phương các phần dư, mỗi phần dư chia cho 0,03 m/s², là 5,8 với 4 bậc tự do. Các phần dư ở (b) phân tán ở cả hai phía của số không và không có quy luật nào, nên một đường thẳng mô tả được số liệu. Định luật 2 đúng cho xe này trong phạm vi 2 phần trăm.
+@fig:cart-a-vs-force cho thấy sáu kết quả của một bộ số liệu mô phỏng. Khớp một đường thẳng bằng phương pháp bình phương tối thiểu có trọng số cho hệ số góc $0{,}828 \pm 0{,}015\ \mathrm{kg^{-1}}$ và tung độ gốc $-0{,}075 \pm 0{,}028\ \mathrm{m/s^2}$. Vậy tổng khối lượng là $M = 1{,}207 \pm 0{,}021\ \mathrm{kg}$ và lực ma sát là $f = 0{,}09 \pm 0{,}03\ \mathrm{N}$. Cân cho 1,200 kg. Hiệu là 0,007 kg, bằng một phần ba độ bất định. Tổng bình phương các phần dư, mỗi phần dư chia cho 0,03 m/s², là 5,8 với 4 bậc tự do. Các phần dư ở (b) phân tán ở cả hai phía của số không và không có quy luật nào, nên một đường thẳng mô tả được số liệu. Định luật 2 đúng cho xe này trong phạm vi 2 phần trăm.
 
 ::: figure fig:cart-a-vs-force {fig=m1-03-cart-a-vs-force width=1}
 (a) Gia tốc của xe theo lực kéo $m_h g$ với 1 đến 6 chai trong túi, một bộ số liệu mô phỏng có thanh sai số 0,03 m/s², và đường thẳng khớp. (b) Các phần dư, tức số liệu trừ đường thẳng.

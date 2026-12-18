@@ -1,7 +1,7 @@
 ---
 title: Định luật 1
 source: content/M1-mechanics/03-newtons-laws/01-first-law.md
-source_hash: "8f2123de"
+source_hash: "f6135f29"
 translator: agent:m1ch03
 reviewed_by: ""
 ---
@@ -61,7 +61,7 @@ Vậy $a = (7{,}292 \times 10^{-5}\ \text{rad/s})^2 \times 6{,}378 \times 10^6\ 
 Vậy hệ quy chiếu mặt đất là quán tính với sai số khoảng 3 phần nghìn của $g$. Với một xe đẩy, một quả bóng hay một ô tô, sai số này nhỏ hơn sai số của phép đo, và trong các Chương 3 đến 12, ta coi mặt đất là một hệ quy chiếu quán tính. Với một con lắc dao động trong nhiều giờ, với gió và với đạn pháo bắn xa, sai số này có ảnh hưởng. Chương 13 đo nó bằng con lắc Foucault. Hệ quy chiếu trong đó Mặt Trời đứng yên và các trục hướng về các ngôi sao xa còn tốt hơn nữa. Mặt Trời chuyển động quanh tâm Thiên Hà với gia tốc khoảng $2 \times 10^{-10}$ m/s², nhỏ hơn rất nhiều so với mọi thứ mà tập này đo. @fig:frame-accelerations so sánh bốn gia tốc này trên thang lũy thừa của mười.
 
 ::: figure fig:frame-accelerations {fig=m1-03-frame-accelerations width=1}
-Gia tốc của ba hệ quy chiếu và gia tốc rơi tự do $g$, trên thang lũy thừa của mười. Ba hệ quy chiếu là một điểm trên xích đạo ($0{,}0339$ m/s²), tâm Trái Đất trên quỹ đạo của nó ($5{,}93 \times 10^{-3}$ m/s²) và Mặt Trời trên đường đi quanh tâm Thiên Hà (khoảng $2 \times 10^{-10}$ m/s²).
+Gia tốc của ba hệ quy chiếu và gia tốc rơi tự do $g$, trên thang lũy thừa của mười. Một điểm trên xích đạo có $0{,}0339$ m/s². Tâm Trái Đất trên quỹ đạo của nó có $5{,}93 \times 10^{-3}$ m/s². Mặt Trời trên đường đi quanh tâm Thiên Hà có khoảng $2 \times 10^{-10}$ m/s².
 :::
 
 Bây giờ hãy xem lại dự đoán của bạn cho @fig:predict-cart. Trên đường ray không có ma sát, tốc độ sau cú đẩy là một đường nằm ngang: nó giữ nguyên giá trị mà cú đẩy đã cho. Trên đường ray thật, tốc độ giảm, chậm trên đường ray nhẵn và nhanh trên đường ray nhám, như trên @fig:opening-cart-tracks. Nếu bạn vẽ một đường giảm về không cho đường ray không ma sát, bạn đã dùng ý tưởng rằng chuyển động cần có lực. Ý tưởng này đã cũ và rất phổ biến, và phần các quan niệm sai ở cuối chương này sẽ quay lại với nó.

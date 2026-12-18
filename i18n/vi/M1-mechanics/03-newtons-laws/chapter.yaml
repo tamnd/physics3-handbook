@@ -6,6 +6,6 @@ sims: []
 data: [berlin-2009-100m]
 sources: [galilei1914, newton1999, bipm2019, robinson2016, kleppner2014, feynman1963, morin2008, french1971, graubner2011, furusawa1927, halloun1985, hestenes1992, thornton1998]
 source: content/M1-mechanics/03-newtons-laws/chapter.yaml
-source_hash: "8966a75b"
+source_hash: "9a9f6065"
 translator: agent:m1ch03
 reviewed_by: ""
