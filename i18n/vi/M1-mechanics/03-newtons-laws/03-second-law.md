@@ -36,7 +36,7 @@ Trong văn bản năm 1687, Newton phát biểu định luật cho "sự biến 
 
 Mọi vật ở gần mặt đất đều rơi với cùng gia tốc $\mathbf{g}$ khi có thể bỏ qua không khí (Chương 1 của tập này). Khi đó định luật 2 cho biết hợp lực tác dụng lên một vật đang rơi là $m\mathbf{g}$. Trong rơi tự do, lực duy nhất là lực hút của Trái Đất, nên lực hút của Trái Đất lên một vật khối lượng $m$ là
 $$ \mathbf{F}_g = m\mathbf{g}. $$ {#eq:weight}
-Lực này là trọng lượng của vật. Nó tác dụng lên vật dù vật đang rơi, nằm yên trên bàn hay treo vào một sợi dây. Trong chương này $g = \const[3]{g_n}$, và Chương 11 cho thấy $g$ thay đổi thế nào trên Trái Đất.
+Lực này là trọng lượng của vật. Nó tác dụng lên vật dù vật đang rơi, nằm yên trên bàn hay treo vào một sợi dây. Trong chương này $g = \const{g}$, và Chương 11 cho thấy $g$ thay đổi thế nào trên Trái Đất.
 
 ## Hai ví dụ có lời giải
 
@@ -49,7 +49,7 @@ Giản đồ lực ở @fig:car-braking-fbd. Chọn trục $x$ theo chiều chuy
 
 Từ chuyển động có gia tốc không đổi (Chương 1), $v^2 = v_0^2 + 2a_x\Delta x$, nên
 $$ a_x = \frac{v^2 - v_0^2}{2\Delta x} = \frac{0 - (\qty{20}{m/s})^2}{2 \times \qty{40}{m}}. $$
-Vậy $a_x = \qty{-5.0}{m/s^2}$. Thành phần $x$ của định luật 2 cho $-F_f = ma_x$, nên $F_f = \qty{1200}{kg} \times \qty{5.0}{m/s^2} = \qty{6.0}{kN}$. Thành phần $y$ cho $F_N - mg = 0$, nên $F_N = mg = \qty{11.8}{kN}$ với $g = \const[3]{g_n}$. Ô tô dừng lại sau $t = v_0/|a_x| = \qty{4.0}{s}$.
+Vậy $a_x = \qty{-5.0}{m/s^2}$. Thành phần $x$ của định luật 2 cho $-F_f = ma_x$, nên $F_f = \qty{1200}{kg} \times \qty{5.0}{m/s^2} = \qty{6.0}{kN}$. Thành phần $y$ cho $F_N - mg = 0$, nên $F_N = mg = \qty{11.8}{kN}$ với $g = \const{g}$. Ô tô dừng lại sau $t = v_0/|a_x| = \qty{4.0}{s}$.
 
 Kiểm tra: lực ma sát bằng một nửa trọng lượng. Một lốp xe tốt trên mặt nhựa đường khô có thể cho lực ma sát khoảng 0,8 lần trọng lượng (Chương 4), nên lần hãm phanh này mạnh nhưng chưa phải là phanh khẩn cấp.
 :::
@@ -61,9 +61,9 @@ Một ô tô hãm phanh. (a) Ô tô chuyển động sang phải và gia tốc c
 ::: example ex:lift-scale (Cân trong thang máy)
 Một người khối lượng \qty{60}{kg} đứng trên một cái cân sức khỏe trong thang máy. Thang máy bắt đầu đi lên với gia tốc \qty{1.5}{m/s^2}. Cân chỉ bao nhiêu?
 
-Cân sức khỏe đo lực mà nó đẩy lên bàn chân, tức là phản lực pháp tuyến $\mathbf{F}_N$. Nó hiển thị lực này chia cho \const[3]{g_n}, dưới dạng một khối lượng tính bằng kilôgam. Giản đồ lực của người ở @fig:lift-scale-fbd. Chọn trục $y$ hướng lên. Thành phần $y$ của định luật 2 là
+Cân sức khỏe đo lực mà nó đẩy lên bàn chân, tức là phản lực pháp tuyến $\mathbf{F}_N$. Nó hiển thị lực này chia cho \const{g}, dưới dạng một khối lượng tính bằng kilôgam. Giản đồ lực của người ở @fig:lift-scale-fbd. Chọn trục $y$ hướng lên. Thành phần $y$ của định luật 2 là
 $$ F_N - mg = ma_y, \qquad F_N = m(g + a_y). $$
-Với $a_y = \qty{1.5}{m/s^2}$, $F_N = \qty{60}{kg} \times (\const[3]{g_n} + \qty{1.5}{m/s^2}) = \qty{679}{N}$. Cân chỉ $\qty{679}{N}/\const[3]{g_n} = \qty{69.2}{kg}$, nhiều hơn 15 phần trăm so với khi đứng yên. Khi thang máy chậm dần ở gần đỉnh, $a_y$ âm và cân chỉ ít hơn \qty{60}{kg}. Trong một thang máy rơi tự do, $a_y = -g$ và cân chỉ số không. Ở trường phổ thông bạn đã gặp kết quả này như một quy tắc (S14); ở đây nó suy ra từ giản đồ lực.
+Với $a_y = \qty{1.5}{m/s^2}$, $F_N = \qty{60}{kg} \times (\const{g} + \qty{1.5}{m/s^2}) = \qty{679}{N}$. Cân chỉ $\qty{679}{N}/\const{g} = \qty{69.2}{kg}$, nhiều hơn 15 phần trăm so với khi đứng yên. Khi thang máy chậm dần ở gần đỉnh, $a_y$ âm và cân chỉ ít hơn \qty{60}{kg}. Trong một thang máy rơi tự do, $a_y = -g$ và cân chỉ số không. Ở trường phổ thông bạn đã gặp kết quả này như một quy tắc (S14); ở đây nó suy ra từ giản đồ lực.
 :::
 
 ::: figure fig:lift-scale-fbd {fig=m1-03-lift-scale-fbd width=0.8 alt="Left: a person on a scale in a lift, with an acceleration arrow up. Right: the free-body diagram of the person: the weight of 589 newtons down and a longer normal force of 679 newtons up."}
@@ -77,7 +77,7 @@ $$ m\frac{\mathrm{d}^2x}{\mathrm{d}t^2} = F(t, x, v), \qquad v = \frac{\mathrm{d
 trong đó $F$ là hợp lực. Lực có thể phụ thuộc vào thời gian (một cú đẩy yếu dần), vào vị trí (một lò xo) và vào vận tốc (lực cản của không khí). @eq:equation-of-motion là một phương trình vi phân cấp hai cho $x(t)$, gọi là phương trình chuyển động. Muốn giải nó cần thêm hai số: vị trí $x_0$ và vận tốc $v_0$ tại một thời điểm $t_0$. Với các lực trong tập này, mỗi cặp $(x_0, v_0)$ cho một và chỉ một chuyển động (math3:N1, Chương 17). Đó là ý nghĩa của việc cơ học Newton dự đoán: biết các lực và trạng thái lúc này, bạn biết chuyển động ở mọi thời điểm sau đó. Mục 3.6 giải phương trình này cho từng loại lực. @fig:initial-state cho thấy ba chuyển động dưới tác dụng của cùng một lực, trọng lượng của một quả bóng, từ cùng một $x_0$. Chỉ $v_0$ khác nhau, và ba chuyển động khác nhau.
 
 ::: figure fig:initial-state {fig=m1-03-initial-state width=0.9}
-Độ cao $x$ của một quả bóng theo thời gian trong ba lần ném lên từ $x_0 = \qty{1.5}{m}$, với $v_0 = 0$, 4 và \qty{8}{m/s}, và $g = \const[3]{g_n}$. Các đường nét đứt là các tiếp tuyến tại $t = 0$: hệ số góc của chúng là ba giá trị của $v_0$. Các quả bóng chạm đất sau \qty{0.55}{s}, \qty{1.09}{s} và \qty{1.80}{s}. Quả nhanh nhất lên tới \qty{4.76}{m}.
+Độ cao $x$ của một quả bóng theo thời gian trong ba lần ném lên từ $x_0 = \qty{1.5}{m}$, với $v_0 = 0$, 4 và \qty{8}{m/s}, và $g = \const{g}$. Các đường nét đứt là các tiếp tuyến tại $t = 0$: hệ số góc của chúng là ba giá trị của $v_0$. Các quả bóng chạm đất sau \qty{0.55}{s}, \qty{1.09}{s} và \qty{1.80}{s}. Quả nhanh nhất lên tới \qty{4.76}{m}.
 :::
 
 Trường hợp đơn giản nhất là không có hợp lực nào. Khi đó định luật 2 cho lại chuyển động của định luật 1.

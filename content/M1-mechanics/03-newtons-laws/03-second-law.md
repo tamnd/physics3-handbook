@@ -32,7 +32,7 @@ In the 1687 text, Newton stated the law for the "change of motion", which we now
 
 All bodies near the ground fall with the same acceleration $\mathbf{g}$ when the air is not important (Chapter 1 of this volume). The second law then says that the net force on a falling body is $m\mathbf{g}$. In free fall the only force is the pull of the Earth, so the pull of the Earth on a body of mass $m$ is
 $$ \mathbf{F}_g = m\mathbf{g}. $$ {#eq:weight}
-This force is the weight of the body. It acts on the body whether the body falls, rests on a table or hangs from a string. In this chapter $g = \const[3]{g_n}$, and Chapter 11 shows how $g$ changes over the Earth.
+This force is the weight of the body. It acts on the body whether the body falls, rests on a table or hangs from a string. In this chapter $g = \const{g}$, and Chapter 11 shows how $g$ changes over the Earth.
 
 ## Two worked examples
 
@@ -45,7 +45,7 @@ The free-body diagram is in @fig:car-braking-fbd. Take $x$ in the direction of m
 
 From the motion with a constant acceleration (Chapter 1), $v^2 = v_0^2 + 2a_x\Delta x$, so
 $$ a_x = \frac{v^2 - v_0^2}{2\Delta x} = \frac{0 - (\qty{20}{m/s})^2}{2 \times \qty{40}{m}}. $$
-So $a_x = \qty{-5.0}{m/s^2}$. The $x$ component of the second law gives $-F_f = ma_x$, so $F_f = \qty{1200}{kg} \times \qty{5.0}{m/s^2} = \qty{6.0}{kN}$. The $y$ component gives $F_N - mg = 0$, so $F_N = mg = \qty{11.8}{kN}$ with $g = \const[3]{g_n}$. The car stops after $t = v_0/|a_x| = \qty{4.0}{s}$.
+So $a_x = \qty{-5.0}{m/s^2}$. The $x$ component of the second law gives $-F_f = ma_x$, so $F_f = \qty{1200}{kg} \times \qty{5.0}{m/s^2} = \qty{6.0}{kN}$. The $y$ component gives $F_N - mg = 0$, so $F_N = mg = \qty{11.8}{kN}$ with $g = \const{g}$. The car stops after $t = v_0/|a_x| = \qty{4.0}{s}$.
 
 Check: the friction is half the weight. A good tyre on dry asphalt can give a friction of about 0.8 times the weight (Chapter 4), so this braking is firm but not an emergency stop.
 :::
@@ -57,9 +57,9 @@ A car that brakes. (a) The car moves to the right and its acceleration points to
 ::: example ex:lift-scale (A scale in a lift)
 A person of mass \qty{60}{kg} stands on a bathroom scale in a lift. The lift starts to go up with an acceleration of \qty{1.5}{m/s^2}. What does the scale read?
 
-A bathroom scale measures the force with which it pushes up on the feet, the normal force $\mathbf{F}_N$. It shows this force divided by \const[3]{g_n}, as a mass in kilograms. The free-body diagram of the person is in @fig:lift-scale-fbd. Take $y$ up. The $y$ component of the second law is
+A bathroom scale measures the force with which it pushes up on the feet, the normal force $\mathbf{F}_N$. It shows this force divided by \const{g}, as a mass in kilograms. The free-body diagram of the person is in @fig:lift-scale-fbd. Take $y$ up. The $y$ component of the second law is
 $$ F_N - mg = ma_y, \qquad F_N = m(g + a_y). $$
-With $a_y = \qty{1.5}{m/s^2}$, $F_N = \qty{60}{kg} \times (\const[3]{g_n} + \qty{1.5}{m/s^2}) = \qty{679}{N}$. The scale reads $\qty{679}{N}/\const[3]{g_n} = \qty{69.2}{kg}$, which is 15 percent more than at rest. When the lift slows down at the top, $a_y$ is negative and the scale reads less than \qty{60}{kg}. In a lift that falls freely, $a_y = -g$ and the scale reads zero. At school you met this result as a rule (S14); here it follows from the diagram.
+With $a_y = \qty{1.5}{m/s^2}$, $F_N = \qty{60}{kg} \times (\const{g} + \qty{1.5}{m/s^2}) = \qty{679}{N}$. The scale reads $\qty{679}{N}/\const{g} = \qty{69.2}{kg}$, which is 15 percent more than at rest. When the lift slows down at the top, $a_y$ is negative and the scale reads less than \qty{60}{kg}. In a lift that falls freely, $a_y = -g$ and the scale reads zero. At school you met this result as a rule (S14); here it follows from the diagram.
 :::
 
 ::: figure fig:lift-scale-fbd {fig=m1-03-lift-scale-fbd width=0.8 alt="Left: a person on a scale in a lift, with an acceleration arrow up. Right: the free-body diagram of the person: the weight of 589 newtons down and a longer normal force of 679 newtons up."}
@@ -73,7 +73,7 @@ $$ m\frac{\mathrm{d}^2x}{\mathrm{d}t^2} = F(t, x, v), \qquad v = \frac{\mathrm{d
 where $F$ is the net force. The force may depend on the time (a push that dies away), on the position (a spring) and on the velocity (the drag of the air). @eq:equation-of-motion is a differential equation of the second order for $x(t)$, the equation of motion. Its solution needs two more numbers: the position $x_0$ and the velocity $v_0$ at one time $t_0$. For the forces of this volume, one pair $(x_0, v_0)$ gives one and only one motion (math3:N1, Chapter 17). This is the sense in which Newton's mechanics predicts: know the forces and the state now, and you know the motion at all later times. Section 3.6 solves the equation for each kind of force. @fig:initial-state shows three motions under the same force, the weight of a ball, from the same $x_0$. Only $v_0$ differs, and the three motions are different.
 
 ::: figure fig:initial-state {fig=m1-03-initial-state width=0.9}
-The height $x$ of a ball against the time for three throws up from $x_0 = \qty{1.5}{m}$, with $v_0 = 0$, 4 and \qty{8}{m/s}, and $g = \const[3]{g_n}$. The dashed lines are the tangents at $t = 0$: their slopes are the three values of $v_0$. The balls reach the ground after \qty{0.55}{s}, \qty{1.09}{s} and \qty{1.80}{s}. The fastest one rises to \qty{4.76}{m}.
+The height $x$ of a ball against the time for three throws up from $x_0 = \qty{1.5}{m}$, with $v_0 = 0$, 4 and \qty{8}{m/s}, and $g = \const{g}$. The dashed lines are the tangents at $t = 0$: their slopes are the three values of $v_0$. The balls reach the ground after \qty{0.55}{s}, \qty{1.09}{s} and \qty{1.80}{s}. The fastest one rises to \qty{4.76}{m}.
 :::
 
 The simplest case is no net force at all. Here the second law gives back the motion of the first law.

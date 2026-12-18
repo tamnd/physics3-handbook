@@ -38,7 +38,7 @@ The sum of three forces on a ring. (a) The forces $\mathbf{F}_1$ (\qty{4.0}{N} a
 ::: example ex:three-forces (The sum of three forces)
 The ring of @fig:force-sum has the three forces of the caption on it. The components of the net force are the sums of the components of the forces:
 $$ F_{\text{net},x} = F_{1x} + F_{2x} + F_{3x}, \qquad F_{\text{net},y} = F_{1y} + F_{2y} + F_{3y}. $$
-So $F_{\text{net},x} = 4.0 + 0 + 2.0\cos 225^\circ = 4.0 - 1.41 = \qty{2.59}{N}$, and $F_{\text{net},y} = 0 + 3.0 + 2.0\sin 225^\circ = 3.0 - 1.41 = \qty{1.59}{N}$. The size is $\sqrt{2.59^2 + 1.59^2}\ \mathrm{N} = \qty{3.03}{N}$, and the direction is $\arctan(1.59/2.59) = 31.5^\circ$ above the $x$ axis. A fourth force of \qty{3.03}{N} at $211.5^\circ$ holds the ring in equilibrium.
+So $F_{\text{net},x} = \qty{4.0}{N} + 0 + \qty{2.0}{N}\cos 225^\circ = \qty{4.0}{N} - \qty{1.41}{N} = \qty{2.59}{N}$, and $F_{\text{net},y} = 0 + \qty{3.0}{N} + \qty{2.0}{N}\sin 225^\circ = \qty{3.0}{N} - \qty{1.41}{N} = \qty{1.59}{N}$. With the components before rounding, the size is $\sqrt{(\qty{2.586}{N})^2 + (\qty{1.586}{N})^2} = \qty{3.03}{N}$, and the direction is $\arctan(1.586/2.586) = 31.5^\circ$ above the $x$ axis. A fourth force of \qty{3.03}{N} at $211.5^\circ$ holds the ring in equilibrium.
 :::
 
 ## Mass measured by acceleration

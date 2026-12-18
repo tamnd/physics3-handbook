@@ -42,7 +42,7 @@ Tổng của ba lực tác dụng lên một vòng nhỏ. (a) Các lực $\mathb
 ::: example ex:three-forces (Tổng của ba lực)
 Vòng nhỏ trên @fig:force-sum chịu ba lực ghi trong chú thích hình. Các thành phần của hợp lực là tổng các thành phần của các lực:
 $$ F_{\text{net},x} = F_{1x} + F_{2x} + F_{3x}, \qquad F_{\text{net},y} = F_{1y} + F_{2y} + F_{3y}. $$
-Vậy $F_{\text{net},x} = 4{,}0 + 0 + 2{,}0\cos 225^\circ = 4{,}0 - 1{,}41 = \qty{2.59}{N}$, và $F_{\text{net},y} = 0 + 3{,}0 + 2{,}0\sin 225^\circ = 3{,}0 - 1{,}41 = \qty{1.59}{N}$. Độ lớn là $\sqrt{2{,}59^2 + 1{,}59^2}\ \mathrm{N} = \qty{3.03}{N}$, và hướng ở góc $\arctan(1{,}59/2{,}59) = 31{,}5^\circ$ phía trên trục $x$. Một lực thứ tư \qty{3.03}{N} ở góc $211{,}5^\circ$ giữ vòng ở trạng thái cân bằng.
+Vậy $F_{\text{net},x} = \qty{4.0}{N} + 0 + \qty{2.0}{N}\cos 225^\circ = \qty{4.0}{N} - \qty{1.41}{N} = \qty{2.59}{N}$, và $F_{\text{net},y} = 0 + \qty{3.0}{N} + \qty{2.0}{N}\sin 225^\circ = \qty{3.0}{N} - \qty{1.41}{N} = \qty{1.59}{N}$. Với các thành phần trước khi làm tròn, độ lớn là $\sqrt{(\qty{2.586}{N})^2 + (\qty{1.586}{N})^2} = \qty{3.03}{N}$, và hướng ở góc $\arctan(1{,}586/2{,}586) = 31{,}5^\circ$ phía trên trục $x$. Một lực thứ tư \qty{3.03}{N} ở góc $211{,}5^\circ$ giữ vòng ở trạng thái cân bằng.
 :::
 
 ## Đo khối lượng bằng gia tốc

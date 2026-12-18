@@ -2,7 +2,7 @@
 title: Problems
 ---
 
-Take $g = \const[3]{g_n}$ and neglect the air unless a problem says otherwise. Draw a free-body diagram for each force problem before you write an equation.
+Take $g = \const{g}$ and neglect the air unless a problem says otherwise. Draw a free-body diagram for each force problem before you write an equation.
 
 ## The first law and inertial frames
 

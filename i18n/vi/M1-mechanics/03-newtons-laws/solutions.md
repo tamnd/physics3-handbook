@@ -31,7 +31,7 @@ reviewed_by: ""
 
 ::: answer chk:second-law
 1. $a = 12/4{,}0 = \qty{3.0}{m/s^2}$. Lực bằng $4{,}0 \times 0{,}50 = \qty{2.0}{N}$.
-2. Gia tốc là $\mathbf{g}$, \const[3]{g_n} hướng xuống, và hợp lực là trọng lực $m\mathbf{g}$. Vận tốc bằng không trong một khoảnh khắc, nhưng gia tốc thì không.
+2. Gia tốc là $\mathbf{g}$, \const{g} hướng xuống, và hợp lực là trọng lực $m\mathbf{g}$. Vận tốc bằng không trong một khoảnh khắc, nhưng gia tốc thì không.
 3. Khi tốc độ không đổi, $a_y = 0$, nên $F_N = mg$ và cân chỉ \qty{60}{kg}.
 :::
 
@@ -44,7 +44,7 @@ reviewed_by: ""
 ::: answer chk:free-body-diagrams
 1. Chỉ có trọng lực $m\mathbf{g}$, hướng xuống. Không có lực nào tác dụng theo hướng vận tốc: quả bóng giữ vận tốc nằm ngang vì không có lực nào làm thay đổi nó.
 2. \qty{2.0}{N}, hướng về phía bàn tay. Đây là lực cặp với lực đẩy của khối 1 lên khối 2.
-3. $a = (1{,}0/5{,}0) \times \const[3]{g_n} = \qty{1.96}{m/s^2}$, và $F_T = (2 \times \qty{2.0}{kg} \times \qty{3.0}{kg}/\qty{5.0}{kg}) \times \const[3]{g_n} = \qty{23.5}{N}$.
+3. $a = (1{,}0/5{,}0) \times \const{g} = \qty{1.96}{m/s^2}$, và $F_T = (2 \times \qty{2.0}{kg} \times \qty{3.0}{kg}/\qty{5.0}{kg}) \times \const{g} = \qty{23.5}{N}$.
 :::
 
 ::: answer chk:equations-of-motion
@@ -92,7 +92,7 @@ Các thành phần: $F_{\text{net},x} = 6{,}0 + 8{,}0\cos 60^\circ = \qty{10.0}{
 :::
 
 ::: solution exr:kibble-power
-(a) $UI = mgv = \qty{1}{kg} \times \const[3]{g_n} \times \qty{0.002}{m/s} = \qty{0.0196}{W}$. (b) $I = 0{,}0196/1 = 0{,}0196$ A, khoảng 20 mA. (c) Từ $m = UI/(gv)$, một sai số tỉ đối của $v$ cho cùng sai số tỉ đối đó của $m$. Vậy phải biết $v$, và cả $g$, với độ chính xác khoảng 1 phần $10^8$. Cân đo $v$ bằng một giao thoa kế laser và đo $g$ bằng một trọng lực kế tuyệt đối.
+(a) $UI = mgv = \qty{1}{kg} \times \const{g} \times \qty{0.002}{m/s} = \qty{0.0196}{W}$. (b) $I = 0{,}0196/1 = 0{,}0196$ A, khoảng 20 mA. (c) Từ $m = UI/(gv)$, một sai số tỉ đối của $v$ cho cùng sai số tỉ đối đó của $m$. Vậy phải biết $v$, và cả $g$, với độ chính xác khoảng 1 phần $10^8$. Cân đo $v$ bằng một giao thoa kế laser và đo $g$ bằng một trọng lực kế tuyệt đối.
 :::
 
 ::: answer exr:stop-car
@@ -116,7 +116,7 @@ Các lực tác dụng lên khối là trọng lực $mg = \qty{49.1}{N}$ hướ
 :::
 
 ::: solution exr:lift-scale-rope
-(a) Buồng và người, tổng cộng \qty{500}{kg}, chịu hai lực: lực căng của cáp, \qty{5500}{N} hướng lên, và trọng lực, $\qty{500}{kg} \times \const[3]{g_n} = \qty{4905}{N}$ hướng xuống. Vậy $a_y = (5500 - 4905)/500 = \qty{1.19}{m/s^2}$. (b) Người chịu trọng lực \qty{589}{N} hướng xuống và phản lực pháp tuyến của cân hướng lên. Khi đó $F_N = \qty{60}{kg} \times (\const[3]{g_n} + \qty{1.19}{m/s^2}) = \qty{660}{N}$, và cân chỉ $\qty{660}{N}/\const[3]{g_n} = \qty{67.3}{kg}$. (c) Cân chỉ \qty{60}{kg} khi $a_y = 0$, tức là khi lực căng bằng tổng trọng lượng, \qty{4905}{N}.
+(a) Buồng và người, tổng cộng \qty{500}{kg}, chịu hai lực: lực căng của cáp, \qty{5500}{N} hướng lên, và trọng lực, $\qty{500}{kg} \times \const{g} = \qty{4905}{N}$ hướng xuống. Vậy $a_y = (5500 - 4905)/500 = \qty{1.19}{m/s^2}$. (b) Người chịu trọng lực \qty{589}{N} hướng xuống và phản lực pháp tuyến của cân hướng lên. Khi đó $F_N = \qty{60}{kg} \times (\const{g} + \qty{1.19}{m/s^2}) = \qty{660}{N}$, và cân chỉ $\qty{660}{N}/\const{g} = \qty{67.3}{kg}$. (c) Cân chỉ \qty{60}{kg} khi $a_y = 0$, tức là khi lực căng bằng tổng trọng lượng, \qty{4905}{N}.
 :::
 
 ::: answer exr:jump-force
@@ -124,7 +124,7 @@ Khoảng hai lần trọng lượng: với người \qty{70}{kg}, độ hạ ng�
 :::
 
 ::: solution exr:jump-force
-Giả sử khối lượng là \qty{70}{kg}, độ hạ người khi khuỵu là \qty{0.40}{m}, và khối tâm lên cao thêm \qty{0.40}{m} sau khi chân rời sàn. Lúc rời sàn, tốc độ là $v = \sqrt{2gh} = \sqrt{2 \times \const[3]{g_n} \times \qty{0.40}{m}} = \qty{2.8}{m/s}$. Trong lúc đạp sàn, khối tâm tăng tốc từ 0 lên \qty{2.8}{m/s} trên quãng đường \qty{0.40}{m}, nên gia tốc trung bình của nó là $v^2/(2d) = \qty{9.8}{m/s^2}$ hướng lên. Định luật 2 Newton cho cơ thể, với trọng lực hướng xuống và lực của sàn hướng lên, cho $F = m(g + a) = 70 \times 19{,}6 = \qty{1.4}{kN}$, bằng hai lần trọng lượng. Khuỵu nông hơn thì lực lớn hơn với cùng độ cao nhảy.
+Giả sử khối lượng là \qty{70}{kg}, độ hạ người khi khuỵu là \qty{0.40}{m}, và khối tâm lên cao thêm \qty{0.40}{m} sau khi chân rời sàn. Lúc rời sàn, tốc độ là $v = \sqrt{2gh} = \sqrt{2 \times \const{g} \times \qty{0.40}{m}} = \qty{2.8}{m/s}$. Trong lúc đạp sàn, khối tâm tăng tốc từ 0 lên \qty{2.8}{m/s} trên quãng đường \qty{0.40}{m}, nên gia tốc trung bình của nó là $v^2/(2d) = \qty{9.8}{m/s^2}$ hướng lên. Định luật 2 Newton cho cơ thể, với trọng lực hướng xuống và lực của sàn hướng lên, cho $F = m(g + a) = 70 \times 19{,}6 = \qty{1.4}{kN}$, bằng hai lần trọng lượng. Khuỵu nông hơn thì lực lớn hơn với cùng độ cao nhảy.
 :::
 
 ::: answer exr:book-pairs
@@ -132,7 +132,7 @@ Giả sử khối lượng là \qty{70}{kg}, độ hạ người khi khuỵu là
 :::
 
 ::: solution exr:book-pairs
-(a) Ba vật tác dụng lên quyển sách: Trái Đất (trọng lực, $\qty{1.2}{kg} \times \const[3]{g_n} = \qty{11.8}{N}$ hướng xuống), bàn tay (\qty{5.0}{N} hướng xuống) và mặt bàn (phản lực pháp tuyến $F_N$ hướng lên). Quyển sách không có gia tốc, nên $F_N = 11{,}8 + 5{,}0 = \qty{16.8}{N}$. (b) Lực cặp với mỗi lực tác dụng lên vật đã tác dụng lực đó. Trọng lực cặp với lực hút của quyển sách lên Trái Đất, \qty{11.8}{N} hướng lên. Lực ấn của bàn tay cặp với lực đẩy của quyển sách lên bàn tay, \qty{5.0}{N} hướng lên. Phản lực pháp tuyến cặp với lực ép của quyển sách lên mặt bàn, \qty{16.8}{N} hướng xuống.
+(a) Ba vật tác dụng lên quyển sách: Trái Đất (trọng lực, $\qty{1.2}{kg} \times \const{g} = \qty{11.8}{N}$ hướng xuống), bàn tay (\qty{5.0}{N} hướng xuống) và mặt bàn (phản lực pháp tuyến $F_N$ hướng lên). Quyển sách không có gia tốc, nên $F_N = 11{,}8 + 5{,}0 = \qty{16.8}{N}$. (b) Lực cặp với mỗi lực tác dụng lên vật đã tác dụng lực đó. Trọng lực cặp với lực hút của quyển sách lên Trái Đất, \qty{11.8}{N} hướng lên. Lực ấn của bàn tay cặp với lực đẩy của quyển sách lên bàn tay, \qty{5.0}{N} hướng lên. Phản lực pháp tuyến cặp với lực ép của quyển sách lên mặt bàn, \qty{16.8}{N} hướng xuống.
 :::
 
 ::: answer exr:three-blocks
@@ -148,7 +148,7 @@ Giả sử khối lượng là \qty{70}{kg}, độ hạ người khi khuỵu là
 :::
 
 ::: solution exr:atwood-rider
-(a) Theo @eq:atwood-a với $m_1 = \qty{1.0}{kg}$ và $m_2 = \qty{1.10}{kg}$, $a = (0.10/2.10) \times \const[3]{g_n} = \qty{0.467}{m/s^2}$. Vật bên trái cho $F_T = m_1(g + a) = 1{,}0 \times 10{,}28 = \qty{10.28}{N}$. (b) Gia trọng chịu trọng lực \qty{0.981}{N} hướng xuống và lực đẩy $N$ của vật hướng lên, và nó đi xuống với gia tốc $a$: $0{,}981 - N = 0{,}10 \times 0{,}467$, nên $N = \qty{0.934}{N}$. (c) $v = \sqrt{2ad} = \sqrt{2 \times 0{,}467 \times 0{,}40} = \qty{0.61}{m/s}$. Sau đó hai vật có khối lượng bằng nhau, hợp lực lên mỗi vật bằng không, và theo định luật 1 chúng tiếp tục chuyển động với \qty{0.61}{m/s}. Atwood đã dùng cách này để kiểm tra định luật 1 và để đo tốc độ.
+(a) Theo @eq:atwood-a với $m_1 = \qty{1.0}{kg}$ và $m_2 = \qty{1.10}{kg}$, $a = (0.10/2.10) \times \const{g} = \qty{0.467}{m/s^2}$. Vật bên trái cho $F_T = m_1(g + a) = 1{,}0 \times 10{,}28 = \qty{10.28}{N}$. (b) Gia trọng chịu trọng lực \qty{0.981}{N} hướng xuống và lực đẩy $N$ của vật hướng lên, và nó đi xuống với gia tốc $a$: $0{,}981 - N = 0{,}10 \times 0{,}467$, nên $N = \qty{0.934}{N}$. (c) $v = \sqrt{2ad} = \sqrt{2 \times 0{,}467 \times 0{,}40} = \qty{0.61}{m/s}$. Sau đó hai vật có khối lượng bằng nhau, hợp lực lên mỗi vật bằng không, và theo định luật 1 chúng tiếp tục chuyển động với \qty{0.61}{m/s}. Atwood đã dùng cách này để kiểm tra định luật 1 và để đo tốc độ.
 :::
 
 ::: answer exr:atwood-table
@@ -156,7 +156,7 @@ $a = m_2g/(m_1 + m_2)$ và $F_T = m_1m_2g/(m_1 + m_2)$; với câu (d), \qty{1.9
 :::
 
 ::: solution exr:atwood-table
-(a) Với $m_1$: trọng lực và phản lực pháp tuyến triệt tiêu nhau, và lực căng $F_T$ kéo nó về phía ròng rọc. Với $m_2$: $F_T$ hướng lên và $m_2g$ hướng xuống. Dây không giãn, nên hai gia tốc có cùng độ lớn $a$: $m_1$ hướng về phía mép bàn và $m_2$ hướng xuống. (b) $F_T = m_1a$ và $m_2g - F_T = m_2a$. Cộng hai phương trình: $m_2 g = (m_1 + m_2)a$. Sau đó $F_T = m_1a$. (c) Với $m_1 = 0$, $a = g$ và $F_T = 0$: $m_2$ rơi tự do. Với $m_2 = 0$, $a = 0$: không có gì kéo. Với $m_1 \gg m_2$, $a \approx (m_2/m_1)g$ nhỏ và $F_T \approx m_2g$: vật treo gần như không chuyển động và dây giữ trọng lượng của nó. (d) $a = 0.50 \times \const[3]{g_n}/2.50 = \qty{1.96}{m/s^2}$ và $F_T = 2{,}0 \times 1{,}96 = \qty{3.92}{N}$.
+(a) Với $m_1$: trọng lực và phản lực pháp tuyến triệt tiêu nhau, và lực căng $F_T$ kéo nó về phía ròng rọc. Với $m_2$: $F_T$ hướng lên và $m_2g$ hướng xuống. Dây không giãn, nên hai gia tốc có cùng độ lớn $a$: $m_1$ hướng về phía mép bàn và $m_2$ hướng xuống. (b) $F_T = m_1a$ và $m_2g - F_T = m_2a$. Cộng hai phương trình: $m_2 g = (m_1 + m_2)a$. Sau đó $F_T = m_1a$. (c) Với $m_1 = 0$, $a = g$ và $F_T = 0$: $m_2$ rơi tự do. Với $m_2 = 0$, $a = 0$: không có gì kéo. Với $m_1 \gg m_2$, $a \approx (m_2/m_1)g$ nhỏ và $F_T \approx m_2g$: vật treo gần như không chuyển động và dây giữ trọng lượng của nó. (d) $a = 0.50 \times \const{g}/2.50 = \qty{1.96}{m/s^2}$ và $F_T = 2{,}0 \times 1{,}96 = \qty{3.92}{N}$.
 :::
 
 ::: answer exr:chain-table
@@ -218,9 +218,9 @@ Giản đồ lực của ô tô có trọng lực, phản lực pháp tuyến c�
 :::
 
 ::: solution exr:cart-lab-predict
-(a) Theo @eq:lab-cart, $a = (m_h g - F_f)/M = (\qty{0.400}{kg} \times \const[3]{g_n} - \qty{0.09}{N}) / \qty{1.207}{kg} = \qty{3.834}{N} / \qty{1.207}{kg} = \qty{3.18}{m/s^2}$.
+(a) Theo @eq:lab-cart, $a = (m_h g - F_f)/M = (\qty{0.400}{kg} \times \const{g} - \qty{0.09}{N}) / \qty{1.207}{kg} = \qty{3.834}{N} / \qty{1.207}{kg} = \qty{3.18}{m/s^2}$.
 
 (b) Độ bất định của $M$ bằng 1,7 phần trăm của $M$, và nó cho $3{,}18 \times 0{,}017 = \qty{0.055}{m/s^2}$. Độ bất định của $F_f$ cho $\qty{0.03}{N} / \qty{1.207}{kg} = \qty{0.025}{m/s^2}$. Cộng theo bình phương, hai độ bất định cho \qty{0.06}{m/s^2}, và phần lớn đến từ $M$. Hai kết quả của phép khớp không độc lập: một phép khớp có đường thẳng dốc hơn cũng có tung độ gốc thấp hơn. Khi tính đến tương quan này, phép khớp cho \qty{0.035}{m/s^2}. Dự đoán cũng nằm ngoài khoảng số liệu, vốn dừng ở \qty{0.300}{kg}, nên nó kiểm tra đường thẳng.
 
-(c) Định luật 2 cho túi, với trục hướng xuống, là $m_h g - F_T = m_h a$. Vậy $F_T = m_h (g - a) = \qty{0.400}{kg} \times (\const[3]{g_n} - \qty{3.18}{m/s^2}) = \qty{2.65}{N}$. Trọng lượng của túi là \qty{3.92}{N}. Lực căng nhỏ hơn, vì túi có gia tốc hướng xuống: nếu $F_T$ bằng trọng lượng của nó, hợp lực lên túi sẽ bằng không.
+(c) Định luật 2 cho túi, với trục hướng xuống, là $m_h g - F_T = m_h a$. Vậy $F_T = m_h (g - a) = \qty{0.400}{kg} \times (\const{g} - \qty{3.18}{m/s^2}) = \qty{2.65}{N}$. Trọng lượng của túi là \qty{3.92}{N}. Lực căng nhỏ hơn, vì túi có gia tốc hướng xuống: nếu $F_T$ bằng trọng lượng của nó, hợp lực lên túi sẽ bằng không.
 :::

@@ -27,7 +27,7 @@ title: Solutions
 
 ::: answer chk:second-law
 1. $a = 12/4.0 = \qty{3.0}{m/s^2}$. The force is $4.0 \times 0.50 = \qty{2.0}{N}$.
-2. The acceleration is $\mathbf{g}$, \const[3]{g_n} down, and the net force is the weight $m\mathbf{g}$. The velocity is zero for an instant, but the acceleration is not.
+2. The acceleration is $\mathbf{g}$, \const{g} down, and the net force is the weight $m\mathbf{g}$. The velocity is zero for an instant, but the acceleration is not.
 3. At a constant speed $a_y = 0$, so $F_N = mg$ and the scale reads \qty{60}{kg}.
 :::
 
@@ -40,7 +40,7 @@ title: Solutions
 ::: answer chk:free-body-diagrams
 1. Only the weight $m\mathbf{g}$, down. No force acts along the velocity: the ball keeps its horizontal velocity because no force changes it.
 2. \qty{2.0}{N}, toward the hand. It is the pair of the push of block 1 on block 2.
-3. $a = (1.0/5.0) \times \const[3]{g_n} = \qty{1.96}{m/s^2}$, and $F_T = (2 \times \qty{2.0}{kg} \times \qty{3.0}{kg}/\qty{5.0}{kg}) \times \const[3]{g_n} = \qty{23.5}{N}$.
+3. $a = (1.0/5.0) \times \const{g} = \qty{1.96}{m/s^2}$, and $F_T = (2 \times \qty{2.0}{kg} \times \qty{3.0}{kg}/\qty{5.0}{kg}) \times \const{g} = \qty{23.5}{N}$.
 :::
 
 ::: answer chk:equations-of-motion
@@ -88,7 +88,7 @@ Components: $F_{\text{net},x} = 6.0 + 8.0\cos 60^\circ = \qty{10.0}{N}$ and $F_{
 :::
 
 ::: solution exr:kibble-power
-(a) $UI = mgv = \qty{1}{kg} \times \const[3]{g_n} \times \qty{0.002}{m/s} = \qty{0.0196}{W}$. (b) $I = 0.0196/1 = 0.0196$ A, about 20 mA. (c) From $m = UI/(gv)$, a relative error in $v$ gives the same relative error in $m$. So $v$, and $g$ too, must be known to about 1 part in $10^8$. The balance measures $v$ with a laser interferometer and $g$ with an absolute gravimeter.
+(a) $UI = mgv = \qty{1}{kg} \times \const{g} \times \qty{0.002}{m/s} = \qty{0.0196}{W}$. (b) $I = 0.0196/1 = 0.0196$ A, about 20 mA. (c) From $m = UI/(gv)$, a relative error in $v$ gives the same relative error in $m$. So $v$, and $g$ too, must be known to about 1 part in $10^8$. The balance measures $v$ with a laser interferometer and $g$ with an absolute gravimeter.
 :::
 
 ::: answer exr:stop-car
@@ -112,7 +112,7 @@ The forces on the block are the weight $mg = \qty{49.1}{N}$ down, the normal for
 :::
 
 ::: solution exr:lift-scale-rope
-(a) The car and the person, \qty{500}{kg}, have two forces on them: the cable, \qty{5500}{N} up, and the weight, $\qty{500}{kg} \times \const[3]{g_n} = \qty{4905}{N}$ down. So $a_y = (5500 - 4905)/500 = \qty{1.19}{m/s^2}$. (b) On the person act the weight, \qty{589}{N} down, and the normal force of the scale up. Then $F_N = \qty{60}{kg} \times (\const[3]{g_n} + \qty{1.19}{m/s^2}) = \qty{660}{N}$, and the scale reads $\qty{660}{N}/\const[3]{g_n} = \qty{67.3}{kg}$. (c) The scale reads \qty{60}{kg} when $a_y = 0$, so when the tension equals the total weight, \qty{4905}{N}.
+(a) The car and the person, \qty{500}{kg}, have two forces on them: the cable, \qty{5500}{N} up, and the weight, $\qty{500}{kg} \times \const{g} = \qty{4905}{N}$ down. So $a_y = (5500 - 4905)/500 = \qty{1.19}{m/s^2}$. (b) On the person act the weight, \qty{589}{N} down, and the normal force of the scale up. Then $F_N = \qty{60}{kg} \times (\const{g} + \qty{1.19}{m/s^2}) = \qty{660}{N}$, and the scale reads $\qty{660}{N}/\const{g} = \qty{67.3}{kg}$. (c) The scale reads \qty{60}{kg} when $a_y = 0$, so when the tension equals the total weight, \qty{4905}{N}.
 :::
 
 ::: answer exr:jump-force
@@ -120,7 +120,7 @@ About twice the weight: for \qty{70}{kg}, a crouch of \qty{0.4}{m} and a jump of
 :::
 
 ::: solution exr:jump-force
-Assume a mass of \qty{70}{kg}, a crouch of \qty{0.40}{m}, and a rise of the centre of mass of \qty{0.40}{m} after the feet leave the floor. At take-off the speed is $v = \sqrt{2gh} = \sqrt{2 \times \const[3]{g_n} \times \qty{0.40}{m}} = \qty{2.8}{m/s}$. During the push the centre of mass speeds up from 0 to \qty{2.8}{m/s} over \qty{0.40}{m}, so its mean acceleration is $v^2/(2d) = \qty{9.8}{m/s^2}$ up. The second law for the body, with the weight down and the floor force up, gives $F = m(g + a) = 70 \times 19.6 = \qty{1.4}{kN}$, twice the weight. A shallow crouch gives a larger force for the same jump.
+Assume a mass of \qty{70}{kg}, a crouch of \qty{0.40}{m}, and a rise of the centre of mass of \qty{0.40}{m} after the feet leave the floor. At take-off the speed is $v = \sqrt{2gh} = \sqrt{2 \times \const{g} \times \qty{0.40}{m}} = \qty{2.8}{m/s}$. During the push the centre of mass speeds up from 0 to \qty{2.8}{m/s} over \qty{0.40}{m}, so its mean acceleration is $v^2/(2d) = \qty{9.8}{m/s^2}$ up. The second law for the body, with the weight down and the floor force up, gives $F = m(g + a) = 70 \times 19.6 = \qty{1.4}{kN}$, twice the weight. A shallow crouch gives a larger force for the same jump.
 :::
 
 ::: answer exr:book-pairs
@@ -128,7 +128,7 @@ Assume a mass of \qty{70}{kg}, a crouch of \qty{0.40}{m}, and a rise of the cent
 :::
 
 ::: solution exr:book-pairs
-(a) Three bodies act on the book: the Earth (the weight, $\qty{1.2}{kg} \times \const[3]{g_n} = \qty{11.8}{N}$ down), the hand (\qty{5.0}{N} down) and the table (the normal force $F_N$ up). The book does not accelerate, so $F_N = 11.8 + 5.0 = \qty{16.8}{N}$. (b) The pair of each force acts on the body that exerts it. The weight pairs with the pull of the book on the Earth, \qty{11.8}{N} up. The push of the hand pairs with the push of the book on the hand, \qty{5.0}{N} up. The normal force pairs with the push of the book on the table, \qty{16.8}{N} down.
+(a) Three bodies act on the book: the Earth (the weight, $\qty{1.2}{kg} \times \const{g} = \qty{11.8}{N}$ down), the hand (\qty{5.0}{N} down) and the table (the normal force $F_N$ up). The book does not accelerate, so $F_N = 11.8 + 5.0 = \qty{16.8}{N}$. (b) The pair of each force acts on the body that exerts it. The weight pairs with the pull of the book on the Earth, \qty{11.8}{N} up. The push of the hand pairs with the push of the book on the hand, \qty{5.0}{N} up. The normal force pairs with the push of the book on the table, \qty{16.8}{N} down.
 :::
 
 ::: answer exr:three-blocks
@@ -144,7 +144,7 @@ Assume a mass of \qty{70}{kg}, a crouch of \qty{0.40}{m}, and a rise of the cent
 :::
 
 ::: solution exr:atwood-rider
-(a) By @eq:atwood-a with $m_1 = \qty{1.0}{kg}$ and $m_2 = \qty{1.10}{kg}$, $a = (0.10/2.10) \times \const[3]{g_n} = \qty{0.467}{m/s^2}$. The left mass gives $F_T = m_1(g + a) = 1.0 \times 10.28 = \qty{10.28}{N}$. (b) The rider has its weight \qty{0.981}{N} down and the push $N$ of the mass up, and it goes down with $a$: $0.981 - N = 0.10 \times 0.467$, so $N = \qty{0.934}{N}$. (c) $v = \sqrt{2ad} = \sqrt{2 \times 0.467 \times 0.40} = \qty{0.61}{m/s}$. Then the two masses are equal, the net force on each is zero, and they move on at \qty{0.61}{m/s} by the first law. Atwood used this to test the first law and to measure the speed.
+(a) By @eq:atwood-a with $m_1 = \qty{1.0}{kg}$ and $m_2 = \qty{1.10}{kg}$, $a = (0.10/2.10) \times \const{g} = \qty{0.467}{m/s^2}$. The left mass gives $F_T = m_1(g + a) = 1.0 \times 10.28 = \qty{10.28}{N}$. (b) The rider has its weight \qty{0.981}{N} down and the push $N$ of the mass up, and it goes down with $a$: $0.981 - N = 0.10 \times 0.467$, so $N = \qty{0.934}{N}$. (c) $v = \sqrt{2ad} = \sqrt{2 \times 0.467 \times 0.40} = \qty{0.61}{m/s}$. Then the two masses are equal, the net force on each is zero, and they move on at \qty{0.61}{m/s} by the first law. Atwood used this to test the first law and to measure the speed.
 :::
 
 ::: answer exr:atwood-table
@@ -152,7 +152,7 @@ $a = m_2g/(m_1 + m_2)$ and $F_T = m_1m_2g/(m_1 + m_2)$; for (d), \qty{1.96}{m/s^
 :::
 
 ::: solution exr:atwood-table
-(a) On $m_1$: the weight and the normal force cancel, and the tension $F_T$ pulls it toward the pulley. On $m_2$: $F_T$ up and $m_2g$ down. The string does not stretch, so the two accelerations have the same size $a$: $m_1$ toward the edge and $m_2$ down. (b) $F_T = m_1a$ and $m_2g - F_T = m_2a$. Add them: $m_2 g = (m_1 + m_2)a$. Then $F_T = m_1a$. (c) For $m_1 = 0$, $a = g$ and $F_T = 0$: $m_2$ falls freely. For $m_2 = 0$, $a = 0$: nothing pulls. For $m_1 \gg m_2$, $a \approx (m_2/m_1)g$ is small and $F_T \approx m_2g$: the hanging mass hardly moves and the string holds its weight. (d) $a = 0.50 \times \const[3]{g_n}/2.50 = \qty{1.96}{m/s^2}$ and $F_T = 2.0 \times 1.96 = \qty{3.92}{N}$.
+(a) On $m_1$: the weight and the normal force cancel, and the tension $F_T$ pulls it toward the pulley. On $m_2$: $F_T$ up and $m_2g$ down. The string does not stretch, so the two accelerations have the same size $a$: $m_1$ toward the edge and $m_2$ down. (b) $F_T = m_1a$ and $m_2g - F_T = m_2a$. Add them: $m_2 g = (m_1 + m_2)a$. Then $F_T = m_1a$. (c) For $m_1 = 0$, $a = g$ and $F_T = 0$: $m_2$ falls freely. For $m_2 = 0$, $a = 0$: nothing pulls. For $m_1 \gg m_2$, $a \approx (m_2/m_1)g$ is small and $F_T \approx m_2g$: the hanging mass hardly moves and the string holds its weight. (d) $a = 0.50 \times \const{g}/2.50 = \qty{1.96}{m/s^2}$ and $F_T = 2.0 \times 1.96 = \qty{3.92}{N}$.
 :::
 
 ::: answer exr:chain-table
@@ -214,9 +214,9 @@ The free-body diagram of the car has the weight, the normal force of the road, t
 :::
 
 ::: solution exr:cart-lab-predict
-(a) By @eq:lab-cart, $a = (m_h g - F_f)/M = (\qty{0.400}{kg} \times \const[3]{g_n} - \qty{0.09}{N}) / \qty{1.207}{kg} = \qty{3.834}{N} / \qty{1.207}{kg} = \qty{3.18}{m/s^2}$.
+(a) By @eq:lab-cart, $a = (m_h g - F_f)/M = (\qty{0.400}{kg} \times \const{g} - \qty{0.09}{N}) / \qty{1.207}{kg} = \qty{3.834}{N} / \qty{1.207}{kg} = \qty{3.18}{m/s^2}$.
 
 (b) The uncertainty of $M$ is 1.7 percent of $M$, and it gives $3.18 \times 0.017 = \qty{0.055}{m/s^2}$. The uncertainty of $F_f$ gives $\qty{0.03}{N} / \qty{1.207}{kg} = \qty{0.025}{m/s^2}$. Added in quadrature, the two give \qty{0.06}{m/s^2}, and most of it comes from $M$. The two results of the fit are not independent: a fit with a steeper line also has a lower intercept. With this correlation the fit gives \qty{0.035}{m/s^2}. The prediction is also outside the range of the data, which ends at \qty{0.300}{kg}, so it tests the straight line.
 
-(c) The second law for the bag, with the axis down, is $m_h g - F_T = m_h a$. So $F_T = m_h (g - a) = \qty{0.400}{kg} \times (\const[3]{g_n} - \qty{3.18}{m/s^2}) = \qty{2.65}{N}$. The weight of the bag is \qty{3.92}{N}. The tension is smaller, because the bag accelerates down: if $F_T$ were equal to its weight, the net force on the bag would be zero.
+(c) The second law for the bag, with the axis down, is $m_h g - F_T = m_h a$. So $F_T = m_h (g - a) = \qty{0.400}{kg} \times (\const{g} - \qty{3.18}{m/s^2}) = \qty{2.65}{N}$. The weight of the bag is \qty{3.92}{N}. The tension is smaller, because the bag accelerates down: if $F_T$ were equal to its weight, the net force on the bag would be zero.
 :::

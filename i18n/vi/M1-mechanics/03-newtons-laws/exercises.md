@@ -6,7 +6,7 @@ translator: agent:m1ch03
 reviewed_by: ""
 ---
 
-Lấy $g = \const[3]{g_n}$ và bỏ qua không khí, trừ khi bài cho khác. Với mỗi bài về lực, hãy vẽ giản đồ lực trước khi viết phương trình.
+Lấy $g = \const{g}$ và bỏ qua không khí, trừ khi bài cho khác. Với mỗi bài về lực, hãy vẽ giản đồ lực trước khi viết phương trình.
 
 ## Định luật 1 và hệ quy chiếu quán tính
 
