@@ -4,6 +4,83 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+## [0.1.4] - 2026-12-19
+
+### Added
+
+- E1 Electricity and magnetism has its first text: chapter 1, Charge, in English and Vietnamese, with two fixes to the front matter (#265), and chapter 2, The electric field: the field, the field lines, the dipole, continuous charge, motion in a field, a dipole in a field, the can-meter lab and the misconceptions (#270, #290).
+- M1 chapter 2, Motion in space, has projectiles in air, circular motion, the answers, the Lean boxes and the Vietnamese alt text (#288).
+- M1 chapter 4, Everyday forces, has forces in circles, the two labs, the misconceptions, the end figures and the raindrop data set (#263).
+- M1 chapter 7, Collisions, has its first part: collisions in one dimension, restitution and the centre-of-mass frame (#268).
+- M1 chapter 8, Rotation, has its first part: angular quantities, the moment of inertia, the axis theorems and torque (#266).
+- M1 chapter 9, Angular momentum, has its first part: the angular momentum of a particle and of a system, the energy, and the swivel chair lab (#277).
+- M1 chapter 10, Statics, has its first part: equilibrium, the centre of gravity, levers and beams (#275).
+- M1 chapter 11, Gravitation, has its first part: the Moon test, the law of gravitation and the shell theorem (#289).
+- The notation of shelf E in the form of `notation/M.yaml`, and the quantities of E1 chapter 1 (#281) and the symbols of E1 chapter 2 (#291).
+- `lean/book.json` from physics3-lean v0.0.3, with 39 ties of M1: the new ties of chapters 1, 2, 3, 5 and 6 (constant acceleration, the projectile, the laws of Newton, momentum and energy) and the ties of v0.0.2. `EDITION` pins physics3-lean v0.0.3 (commit 952e766) (#269).
+- `docs/figures.md`, the guide to the figure programs and the physics helpers of `phb.figlib.physics` (physics3-agent), with an example and a picture of each helper; the samples in `figs/Z0/`, six of them with Vietnamese labels from sidecars in `i18n/vi/figs/Z0/` (#8).
+- `sims/`, the Go module `github.com/tamnd/physics3-handbook/sims` of the simulations, one folder for each simulation with its program, its test and a README. The first simulation is `sims/M1/orbit`, the two-body problem by velocity Verlet: its test keeps the energy and the angular momentum to 1 part in 10^8 over 1000 orbits, and its CSV and JSON output is drawn in `figs/Z0/z0-orbit-drift.py`. `scripts/ci.sh` runs gofmt, go vet and go test on `sims/` (`--no-go` skips them), and CI installs Go from `sims/go.mod` (#7).
+- The Go step of `scripts/ci.sh` checks `examples/` (the code of the worked examples) as well as `sims/`: gofmt, go vet and go test in each module.
+- `docs/releasing.md`: when to cut a patch release and a minor release, the files of a release, and the commands.
+
+### Changed
+
+- `EDITION` pins physics3-agent v0.1.1 (#292): the books have the rust accent of the site, the EPUB passes epubcheck, the units and the computed examples are checked, and `phb release --remote` builds the books on a server.
+- The content format has units, constants and computed examples: `\qty{}{}`, `\const{}` and the checks of phb v0.1.1 (#273).
+- The constant g of the handbook, and the symbols of M1 that `quantities.yaml` did not have (#272). The friction force of shelf M is F_f in the notation (#278).
+
+### Fixed
+
+- The review of M1 chapter 1: the error bars of the Bolt data, the rounding, the pointers, the labels of the figures and the Vietnamese terms (#264).
+- The review of M1 chapter 5: rounded sums, the durations of the labs, the high jumper, the force of a jet, the labels of the figures and the Vietnamese terms (#274).
+- M1 chapter 4 says plainly that the two lab records are simulated (#271).
+
+## [0.1.3] - 2026-12-18
+
+### Added
+
+- The PDF and EPUB books of M1 Mechanics, in English and Vietnamese, as files of the release, built by physics3-agent 1d5f2e9. The Vietnamese books are a draft translation.
+- M1 chapter 1, Describing motion, has the Bolt data set, a lab problem, the concepts and where the chapter goes (#245).
+- M1 chapter 5, Momentum, has the AS-506 data set, the frame of the Saturn V speeds, a lab problem and where the chapter goes (#253).
+- M1 chapter 12, Orbits, has its problems, the solutions with answers, the summary, the notes and the Vietnamese alt text (#262).
+- The content format has the answers of the problems and the alt text of the figures (#246).
+
+### Changed
+
+- The figures have the rust accent of the site (#261).
+- The normal force is F_N in `quantities.yaml` (#229).
+
+### Fixed
+
+- The review of M1 chapter 6: physics, figures and Vietnamese (#251).
+
+## [0.1.2] - 2026-12-18
+
+### Added
+
+- M1 chapter 1, Describing motion, is complete: motion from acceleration, free fall, sensor data, an answer block for each problem, two phone labs, the misconceptions and the Vietnamese alt text (#230, #233, #238).
+- M1 chapter 3, Newton's laws, has sections 3.4 to 3.6 (#235). M1 chapter 4, Everyday forces, has springs, tension and drag (#236).
+- M1 chapter 5, Momentum, is complete: changing mass, the rocket equation, jets and streams, a home lab and a data lab (#237).
+- M1 chapter 6, Work and energy, is complete: energy diagrams, power, the energy of systems, two labs and the misconceptions (#234).
+- `lean/book.json`, the asset `book.json` of physics3-lean v0.0.2, with the 16 ties of M1: the harmonic oscillator of chapter 4 and Kepler's laws of chapter 12. `EDITION` pins physics3-lean v0.0.2 (commit 0b429e6) (#231).
+
+### Changed
+
+- `EDITION` pins physics3-agent v0.1.0 (#232).
+
+## [0.1.1] - 2026-12-18
+
+### Added
+
+- M1 chapter 1 has its first part and its end files (#218, #225, #226). The first parts of chapters 2 to 6 are in (#228, #222, #224, #227, #221).
+- M1 chapter 12, Orbits, the sample chapter, has its first part: Kepler's laws, central forces, the effective potential and the shape of the orbit (#223).
+
+### Changed
+
+- The content format names the shared counter of experiments, labs and simulations (#220).
+
+## [0.1.0] - 2026-12-17
+
 ### Added
 
 - The plan of Physics 3.0 in `docs/plan/`, with the roadmap shelf files and the tools `catalogue.py`, `regen.py` and `relink.py` (#1).
@@ -16,12 +93,3 @@ All notable changes to the handbook are recorded in this file. The versions foll
 - The registries: `content/series.yaml` with the 181 volumes and their slugs, generated and checked by `tools/roadmap_export.py`; `concepts/<shelf>.yaml` with the first core concepts of the 12 shelves; `refs/` with the main sources of M1; `style/banned.yaml` from Math 3.0 with the physics groups; `i18n/languages.yaml` with English and Vietnamese; and `i18n/vi/glossary.yaml` with the Vietnamese terms of mechanics, of M1 chapter 12 Orbits and of the registered concepts (#4).
 - The phb step of CI is on: `scripts/ci.sh` installs physics3-agent v0.0.1 and runs `phb check`. `EDITION` pins physics3-lean v0.0.1 (commit 3198479), Physlib 7d98388 (tag v4.36.0) and Mathlib v4.36.0 (#2).
 - `constants.yaml`, with the seven defining constants of the SI, the CODATA 2022 values from the NIST table, two adopted values and the nominal values of the IAU, each with its source and version; and `quantities.yaml`, with the first quantities of M1, each with its dimension, SI unit and home. The header of each file gives its fields (tamnd/physics3-agent#5, tamnd/physics3-agent#6).
-- `lean/book.json`, the asset `book.json` of physics3-lean v0.0.2, with the 16 ties of M1: the harmonic oscillator of chapter 4 and Kepler's laws of chapter 12. `EDITION` pins physics3-lean v0.0.2 (commit 0b429e6).
-- `lean/book.json` from physics3-lean v0.0.3, with 39 ties of M1: the new ties of chapters 1, 2, 3, 5 and 6 (constant acceleration, the projectile, the laws of Newton, momentum and energy) and the ties of v0.0.2. `EDITION` pins physics3-lean v0.0.3 (commit 952e766).
-- `docs/figures.md`, the guide to the figure programs and the physics helpers of `phb.figlib.physics` (physics3-agent), with an example and a picture of each helper; the samples in `figs/Z0/`, six of them with Vietnamese labels from sidecars in `i18n/vi/figs/Z0/` (#8).
-- `sims/`, the Go module `github.com/tamnd/physics3-handbook/sims` of the simulations, one folder for each simulation with its program, its test and a README. The first simulation is `sims/M1/orbit`, the two-body problem by velocity Verlet: its test keeps the energy and the angular momentum to 1 part in 10^8 over 1000 orbits, and its CSV and JSON output is drawn in `figs/Z0/z0-orbit-drift.py`. `scripts/ci.sh` runs gofmt, go vet and go test on `sims/` (`--no-go` skips them), and CI installs Go from `sims/go.mod` (#7).
-- The Go step of `scripts/ci.sh` checks `examples/` (the code of the worked examples) as well as `sims/`: gofmt, go vet and go test in each module.
-
-### Changed
-
-- `EDITION` pins physics3-agent v0.1.1: the books have the rust accent of the site, the EPUB passes epubcheck, the units and the computed examples are checked, and `phb release --remote` builds the books on a server.
