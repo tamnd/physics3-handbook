@@ -24,7 +24,7 @@ assert ARROWS == sorted([("I", "II"), ("I", "III"), ("II", "III")])
 ORDER = ["I", "II", "III"]
 assert all(ORDER.index(a) < ORDER.index(b) for a, b in ARROWS)   # no cycle: every arrow goes forward
 
-W, LINE, TOP, GAP = 5.9, 0.5, 1.25, 0.7   # the title of a part takes two lines
+W, LINE, TOP, GAP = 5.9, 0.62, 1.5, 0.7   # the title of a part takes two lines
 X = {p: i * (W + GAP) for i, p in enumerate(ORDER)}
 
 
