@@ -4,6 +4,10 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+### Added
+
+- `sims/M1/precession`, an orbit under the force -k/r^2 - c/r^3 by velocity Verlet: its tests check the path against the exact orbit of the Binet equation and the turn of the perihelion, 2 pi (1/gamma - 1) in each orbit. The figure `m1-12-precession` (en, vi) draws its output: the rosette of 12 orbits and the angle of each perihelion.
+
 ## [0.1.4] - 2026-12-19
 
 ### Added

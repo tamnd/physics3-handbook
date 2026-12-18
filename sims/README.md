@@ -21,3 +21,4 @@ go test ./...
 | Simulation | Chapter | Method | Tests |
 | --- | --- | --- | --- |
 | `M1/orbit` | M1, 12 | velocity Verlet | energy and angular momentum to 1 part in 10^8 over 1000 orbits; Kepler's third law |
+| `M1/precession` | M1, 12 | velocity Verlet | the exact orbit of the force -k/r^2 - c/r^3 to 1 part in 10^5; the turn of the perihelion, 2 pi (1/gamma - 1) in each orbit |
