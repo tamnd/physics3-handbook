@@ -1,6 +1,6 @@
 # Contributing to Physics 3.0
 
-Thank you for helping. The repository is public, and the smallest contribution counts: an issue that points out a wrong sign, a wrong unit or an unclear sentence helps every later reader. This file gives the rules in short. The full rules are in `docs/writing.md` (the writing standard), `docs/content-format.md` (the source format), `docs/quality.md` (the checks and the review), `docs/languages.md` (English and Vietnamese) and `docs/lean.md` (the ties to Lean). The plan behind them is in `docs/plan/`.
+Thank you for helping. The repository is public, and the smallest contribution counts: an issue that points out a wrong sign, a wrong unit or an unclear sentence helps every later reader. This file gives the rules in short. The full rules are in `docs/writing.md` (the writing standard), `docs/content-format.md` (the source format), `docs/quality.md` (the checks and the review), `docs/languages.md` (English and Vietnamese), `docs/figures.md` (the figure programs and the physics helpers) and `docs/lean.md` (the ties to Lean). The plan behind them is in `docs/plan/`.
 
 ## The writing rules in short
 
