@@ -32,7 +32,7 @@ def joule(c):
         c.label((wx, 1.12), "m", pos="center", size="footnotesize")
         c.arrow((wx + sx * 0.3, 1.25), (wx + sx * 0.3, 0.45), color="accent", width=style.VECTOR, label="h",
                 pos="right" if sx > 0 else "left", at=0.5)
-    c.segment((0.5, 0.5), (0.5, 1.8), color="ink", width=style.VECTOR)
-    c.circle((0.5, 0.45), 0.06, color="ink", width=style.CTRL, fill=tint("accent", 0.3))
-    c.text((0.55, 1.8), "thermometer", pos="right", size="scriptsize")
+    c.segment((0.35, 0.5), (0.35, 1.8), color="ink", width=style.VECTOR)
+    c.circle((0.35, 0.45), 0.06, color="ink", width=style.CTRL, fill=tint("accent", 0.3))
+    c.text((0.4, 1.8), "thermometer", pos="right", size="scriptsize")
     c.text((-0.5, 1.28), "water", pos="center", size="scriptsize")

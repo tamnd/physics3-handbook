@@ -37,7 +37,7 @@ title: Solutions
 1. $h = v^2/(2g) = 2.0^2/(2 \times 9.81)\,\mathrm{m} = 0.20\,\mathrm{m}$.
 2. $mgh - \tfrac12 mv^2 = (60 \times 9.81 \times 30 - \tfrac12 \times 60 \times 20^2)\,\mathrm{J} = 5.7\,\mathrm{kJ}$.
 3. At the bottom, $v^2 = 2gh = 5gR$. The net force up is $F_N - mg = mv^2/R = 5mg$, so $F_N = 6mg$.
-4. Yes. A box that you drop onto a moving conveyor belt speeds up: the friction of the belt does positive work on it. The tyres of a car that speeds up are another case.
+4. Yes. A box that you drop onto a moving conveyor belt speeds up: the friction of the belt does positive work on it. A car that speeds up is not such a case. The road pushes on the tyres where they do not slide, so its friction does no work, and the energy comes from the fuel (@sec:energy-of-systems).
 :::
 
 ::: answer chk:energy-diagrams

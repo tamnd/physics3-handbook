@@ -34,7 +34,7 @@ def zero(c):
         y0 = 0.0 if x == 4.0 else YT
         c.segment((x, -0.05), (x, 2.2), color="ink", width=style.AXIS)
         c.segment((x - 0.08, y0), (x + 0.08, y0), color="ink", width=style.VECTOR)
-        c.label((x, y0), r"U_g = 0", pos="right", size="footnotesize")
+        c.label((x + 0.08, y0), r"U_g = 0", pos="right", size="footnotesize")
         for y, u in ((YS, u1), (YT, u2)):
             if u > 0:
                 c.point((x, y), color="accent")

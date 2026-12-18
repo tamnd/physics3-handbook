@@ -21,11 +21,11 @@ Each piece of net work equals the change of $\tfrac12 mv^2$ on that piece. Add t
 :::
 
 ::: theorem thm:work-energy (Work-energy theorem)
-The net work on a body between two points of its path equals the change of its kinetic energy:
+The net work on a particle, that is a body that moves as a point, between two points of its path equals the change of its kinetic energy:
 $$ W_\text{net} = \Delta K = \tfrac12 m v_B^2 - \tfrac12 m v_A^2 . $$ {#eq:work-energy}
 :::
 
-We call @thm:work-energy the **work-energy theorem**. @fig:work-energy-derivation shows the idea of the proof. Only the part of the net force along the velocity does work, and only that part changes the speed. The part at a right angle to the velocity turns the body, as in the circular motion of Chapter 3, but it leaves $v$ and $K$ the same. The theorem contains no new physics. It is the second law, integrated along the path.
+We call @thm:work-energy the **work-energy theorem**. The derivation uses one velocity $\mathbf{v}$ for the whole body, so the theorem holds for a particle. A car or a person whose parts move in different ways needs the form of @sec:energy-of-systems. @fig:work-energy-derivation shows the idea of the proof. Only the part of the net force along the velocity does work, and only that part changes the speed. The part at a right angle to the velocity turns the body, as in the circular motion of Chapter 2, but it leaves $v$ and $K$ the same. The theorem contains no new physics. It is the second law, integrated along the path.
 
 ::: figure fig:work-energy-derivation {fig=m1-06-work-energy-derivation width=0.9}
 The net force on a body that moves along a curved path, split into a part along the velocity and a part at a right angle to it. The part along $\mathbf{v}$ changes the speed and does the work. The part at a right angle bends the path and does no work.
@@ -43,7 +43,7 @@ A stone falls from rest through $h = 20\,\mathrm{m}$. Air drag is small. How fas
 *Solution.* Only the weight acts. By @eq:work-gravity its work is $W_g = -mg\,\Delta y = mgh$. The work-energy theorem gives $mgh = \tfrac12 mv^2 - 0$, so
 $$ v = \sqrt{2gh} = \sqrt{2 \times 9.81 \times 20}\,\mathrm{m/s} = 19.8\,\mathrm{m/s} . $$
 
-*Check.* The mass cancels, as Galileo's experiments demand. The same result comes from the constant-acceleration equation $v^2 = v_0^2 + 2a\Delta x$ of Chapter 2, which is the work-energy theorem for a constant force.
+*Check.* The mass cancels, as Galileo's experiments demand. The same result comes from the constant-acceleration equation $v^2 = v_0^2 + 2a\Delta x$ of Chapter 1, which is the work-energy theorem for a constant force.
 :::
 
 ## Braking distance

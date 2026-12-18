@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="182.55pt" height="99.43pt" viewBox="0 0 182.55 99.43">
 <!-- figure m1-06-joule-1845 from figs/M1/m1-06-joule-1845.py, function joule; fig:joule-1845 -->
-<metadata id="m3-figure">{"name": "m1-06-joule-1845", "source": "figs/M1/m1-06-joule-1845.py", "function": "joule", "labels": ["fig:joule-1845"], "sha256": "ea4e104f7a428f9c4a82f587510166714e85c57b4f65aba4d27c69780ac80b27", "alt": "A closed vessel of water with a vertical axle in its middle. Paddles on the axle sit in the water. A drum at the top of the axle carries two cords that run over two pulleys, one on each side, to two hanging weights m. Arrows show that the weights fall through the height h. A thermometer goes into the water through the lid."}</metadata>
+<metadata id="m3-figure">{"name": "m1-06-joule-1845", "source": "figs/M1/m1-06-joule-1845.py", "function": "joule", "labels": ["fig:joule-1845"], "sha256": "b5ea00da557c9452da03093e494ece055a3679e407c2730642a7791c6b731848", "alt": "A closed vessel of water with a vertical axle in its middle. Paddles on the axle sit in the water. A drum at the top of the axle carries two cords that run over two pulleys, one on each side, to two hanging weights m. Arrows show that the weights fall through the height h. A thermometer goes into the water through the lid."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -206,8 +206,8 @@
 <g clip-path="url(#clip-23)">
 <path fill="none" stroke-width="0.794" stroke="#a1381b" stroke-miterlimit="10" d="M 3.53 0 L 1.32 0.81 L 2.06 0 L 1.32 -0.81 Z M 3.53 0 " transform="matrix(0, 0.994, 0.994, 0, 170.055, 69.602)"/>
 </g>
-<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 111.49 -70.5 L 111.49 -23.98 " transform="matrix(0.994, 0, 0, -0.994, -2.015, 2.378)"/>
-<path fill="#bd745f" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 113.64 -72.31 C 113.64 -71.12 112.68 -70.16 111.49 -70.16 C 110.3 -70.16 109.33 -71.12 109.33 -72.31 C 109.33 -73.5 110.3 -74.47 111.49 -74.47 C 112.68 -74.47 113.64 -73.5 113.64 -72.31 Z M 113.64 -72.31 " transform="matrix(0.994, 0, 0, -0.994, -2.015, 2.378)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 106.13 -70.5 L 106.13 -23.98 " transform="matrix(0.994, 0, 0, -0.994, -2.015, 2.378)"/>
+<path fill="#bd745f" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 108.29 -72.31 C 108.29 -71.12 107.32 -70.16 106.13 -70.16 C 104.94 -70.16 103.98 -71.12 103.98 -72.31 C 103.98 -73.5 104.94 -74.47 106.13 -74.47 C 107.32 -74.47 108.29 -73.5 108.29 -72.31 Z M 108.29 -72.31 " transform="matrix(0.994, 0, 0, -0.994, -2.015, 2.378)"/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="19.549" y="52.345"/>
 </g>
@@ -221,15 +221,15 @@
 <use xlink:href="#glyph-0-1" x="173.91" y="63.102"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="114.495" y="28.482"/>
-<use xlink:href="#glyph-1-1" x="119.327" y="28.482"/>
-<use xlink:href="#glyph-1-2" x="124.124" y="28.482"/>
-<use xlink:href="#glyph-1-3" x="126.54" y="28.482"/>
-<use xlink:href="#glyph-1-4" x="130.525" y="28.482"/>
+<use xlink:href="#glyph-1-0" x="109.14" y="28.482"/>
+<use xlink:href="#glyph-1-1" x="113.972" y="28.482"/>
+<use xlink:href="#glyph-1-2" x="118.769" y="28.482"/>
+<use xlink:href="#glyph-1-3" x="121.185" y="28.482"/>
+<use xlink:href="#glyph-1-4" x="125.17" y="28.482"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-5" x="135.571" y="28.482"/>
-<use xlink:href="#glyph-1-6" x="140.136" y="28.482"/>
+<use xlink:href="#glyph-1-5" x="130.216" y="28.482"/>
+<use xlink:href="#glyph-1-6" x="134.78" y="28.482"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="64.343" y="47.682"/>

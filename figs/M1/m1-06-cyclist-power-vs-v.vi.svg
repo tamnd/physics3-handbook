@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.77pt" height="147.44pt" viewBox="0 0 377.77 147.44">
 <!-- figure m1-06-cyclist-power-vs-v from figs/M1/m1-06-cyclist-power-vs-v.py, function cyclist; fig:cyclist-power-vs-v -->
-<metadata id="m3-figure">{"name": "m1-06-cyclist-power-vs-v", "source": "figs/M1/m1-06-cyclist-power-vs-v.py", "function": "cyclist", "labels": ["fig:cyclist-power-vs-v"], "sha256": "66fd40403830e1a6a139d78fc7f3da50663ad3058194a5d6dafe379a359f4bf1", "alt": "(a) A bicycle with a rider seen from the side, moving to the right. Arrows show the weight down from the centre of mass, a normal force up at each wheel, the forward force f of the road at the rear wheel, the rolling resistance back at the front wheel and the drag back from the back of the rider. (b) A graph of power in watts against speed in metres per second up to 13. The total power curve bends up like a cube: about 280 W at 10 m/s. A dashed curve, the drag part, lies close below it at high speed; a dotted straight line, the rolling part, stays below 60 W. Helper lines mark 200 W at 8.8 m/s."}</metadata>
+<metadata id="m3-figure">{"name": "m1-06-cyclist-power-vs-v", "source": "figs/M1/m1-06-cyclist-power-vs-v.py", "function": "cyclist", "labels": ["fig:cyclist-power-vs-v"], "sha256": "82b93a0e03fed7842f5d5c69c01d87020b797f547b13aa9edbd760c4c11e254d", "alt": "(a) A bicycle with a rider seen from the side, moving to the right. Arrows show the weight down from the centre of mass, a normal force up at each wheel, the forward force f of the road at the rear wheel, the rolling resistance back at the front wheel and the drag back from the back of the rider. (b) A graph of power in watts against speed in metres per second up to 13. The total power curve bends up like a cube: about 280 W at 10 m/s. A dashed curve, the drag part, lies close below it at high speed; a dotted straight line, the rolling part, stays below 60 W. Helper lines mark 200 W at 8.8 m/s."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -193,11 +193,12 @@
 <g fill="#4b5563">
 <use xlink:href="#glyph-0-0" x="68.152" y="40.095"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 55.79 97.88 L 46.16 97.88 C 45.61 97.88 45.17 98.32 45.17 98.88 L 45.17 108.96 C 45.17 109.5 45.61 109.95 46.16 109.95 L 55.79 109.95 C 56.33 109.95 56.78 109.5 56.78 108.96 L 56.78 98.88 C 56.78 98.32 56.33 97.88 55.79 97.88 Z M 55.79 97.88 "/>
 <g fill="#a1381b">
-<use xlink:href="#glyph-0-1" x="46.655" y="115.361"/>
+<use xlink:href="#glyph-0-1" x="46.655" y="105.167"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-1-0" x="51.523" y="117.237"/>
+<use xlink:href="#glyph-1-0" x="51.523" y="107.043"/>
 </g>
 <g fill="#a1381b">
 <use xlink:href="#glyph-0-1" x="83.458" y="116.718"/>

@@ -1,7 +1,7 @@
 ---
 title: Định luật bảo toàn cơ năng
 source: content/M1-mechanics/06-work-and-energy/04-conservation-of-energy.md
-source_hash: "dee41b8e"
+source_hash: "940aaf74"
 translator: agent:m1ch06
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ Ta gọi @thm:conservation-of-mechanical-energy là **định luật bảo toàn
 Một toa trên đường ray tàu lượn siêu tốc, tại năm điểm. Các cột cho thấy động năng $K$, thế năng $U$ và nội năng do ma sát sinh ra, mỗi đại lượng tính theo tỉ lệ so với cơ năng lúc xuất phát. Ở đây một lực ma sát yếu lấy đi 12 phần trăm năng lượng trên cả đường ray. Khi không có ma sát, tổng của $K$ và $U$ như nhau tại mọi điểm. Trên trang web, bạn di chuyển toa dọc theo đường ray và đặt độ lớn của ma sát.
 :::
 
-Định luật này trả lời câu hỏi thứ hai của mục “Dự đoán”. Hai vật xuất phát với cùng $K$ và cùng $U$, và kết thúc ở cùng một độ cao, nên chúng có cùng tốc độ tại B. Câu hỏi thứ nhất cần nhiều hơn năng lượng. Trên máng cong, vật xuống thấp hơn ngay từ đầu, nên nó nhanh hơn tại mọi điểm trên đường đi. Vật này đi một quãng đường dài hơn, nhưng với tốc độ lớn hơn, và với một máng võng sâu xuống dưới đường thẳng, nó đến nơi trước. Năng lượng cho bạn biết tốc độ tại mỗi điểm. Năng lượng không cho bạn biết thời gian, trừ khi bạn cộng thời gian trên từng đoạn của đường đi, như @sec:energy-diagrams sẽ làm.
+Định luật này trả lời câu hỏi thứ hai của mục “Dự đoán”. Hai vật xuất phát với cùng $K$ và cùng $U$, và kết thúc ở cùng một độ cao, nên chúng có cùng tốc độ tại B. Câu hỏi thứ nhất cần nhiều hơn năng lượng. Trên máng cong, vật xuống thấp hơn ngay từ đầu, nên nó nhanh hơn tại mọi điểm trên đường đi. Vật này đi một quãng đường dài hơn, nhưng với tốc độ lớn hơn. Với hai máng của @fig:predict-two-tracks, máng cong thắng. Một máng võng xuống thấp hơn nhiều làm đường đi dài đến mức vật của nó lại đến sau. Năng lượng cho bạn biết tốc độ tại mỗi điểm. Năng lượng không cho bạn biết thời gian, trừ khi bạn cộng thời gian trên từng đoạn của đường đi, như @sec:energy-diagrams sẽ làm.
 
 ::: example ex:frictionless-track (Tốc độ ở điểm thấp nhất của đường ray)
 Một toa tàu lượn đi qua đỉnh đồi kéo ở độ cao 45 m so với mặt đất với tốc độ 3,0 m/s. Toa chạy xuống điểm thấp nhất của đường ray, ở độ cao 2,0 m so với mặt đất. Bỏ qua ma sát và không khí. Tại đó toa chạy nhanh bao nhiêu?
@@ -48,7 +48,7 @@ $$ v_B = \sqrt{v_A^2 + 2g(y_A - y_B)} = \sqrt{3.0^2 + 2 \times 9.81 \times 43}\,
 
 ## Vòng nhào lộn
 
-Một toa tàu lượn hay một vật nhỏ trượt quanh một vòng nhào lộn thẳng đứng bán kính $R$, như trên @fig:loop-least-height. Ở đỉnh vòng, toa bị lộn ngược. Cả trọng lượng và phản lực pháp tuyến của đường ray đều hướng xuống, về phía tâm. Toa chuyển động tròn, nên hợp lực hướng vào tâm phải bằng $mv^2/R$ (Chương 3):
+Một toa tàu lượn hay một vật nhỏ trượt quanh một vòng nhào lộn thẳng đứng bán kính $R$, như trên @fig:loop-least-height. Ở đỉnh vòng, toa bị lộn ngược. Cả trọng lượng và phản lực pháp tuyến của đường ray đều hướng xuống, về phía tâm. Toa chuyển động tròn, nên hợp lực hướng vào tâm phải bằng $mv^2/R$ (Chương 4):
 $$ F_N + mg = \frac{mv^2}{R} . $$
 Đường ray có thể đẩy nhưng không thể kéo, nên $F_N \ge 0$. Toa chỉ bám được đường ray khi $v^2 \ge gR$ ở đỉnh. Năng lượng cho bạn biết điểm xuất phát phải cao bao nhiêu để có tốc độ đó.
 
@@ -82,9 +82,9 @@ Trên @fig:coaster-opening, tàu lượn Fury 325 có đoạn đổ dốc cao 97
 
 *Lời giải.* Khi không có ma sát, @eq:energy-conservation với vật xuất phát từ trạng thái nghỉ cho $v = \sqrt{2gh} = \sqrt{2 \times 9{,}81 \times 97{,}5}\,\mathrm{m/s} = 43{,}7\,\mathrm{m/s}$. Tỉ số giữa động năng ở chân dốc và độ giảm thế năng là
 $$ \frac{\tfrac12 mv^2}{mgh} = \frac{42.47^2}{2 \times 9.81 \times 97.5} = 0.94 . $$
-Vậy lực ma sát và không khí lấy đi khoảng 6% năng lượng của đoạn đổ dốc. Mỗi kilôgam của đoàn tàu mất $gh - \tfrac12 v^2 \approx 55\,\mathrm{J}$.
+Vậy lực ma sát và không khí lấy đi khoảng 6 phần trăm năng lượng của đoạn đổ dốc. Mỗi kilôgam của đoàn tàu mất $gh - \tfrac12 v^2 \approx 55\,\mathrm{J}$.
 
-*Kiểm tra.* Với 14 tàu lượn trên @fig:coaster-opening, tỉ số này nằm trong khoảng từ 0,89 đến 1,00. Đoàn tàu qua đỉnh với tốc độ vài mét trên giây, điều này làm tỉ số tăng lên một chút, và các tốc độ đã được làm tròn. Hao hụt vào cỡ 5% đến 10% với mọi tàu lượn.
+*Kiểm tra.* Với 14 tàu lượn trên @fig:coaster-opening, tỉ số này nằm trong khoảng từ 0,89 đến 1,00. Đoàn tàu qua đỉnh với tốc độ vài mét trên giây, điều này làm tỉ số tăng lên một chút, và các tốc độ đã được làm tròn. Hao hụt vào cỡ 5 đến 10 phần trăm với mọi tàu lượn.
 :::
 
 Quy tắc $\Delta E = W_\text{nc}$ cũng áp dụng cho các lực cung cấp thêm năng lượng. Khi một bàn tay đẩy một chiếc xe đẩy, hay một động cơ phóng đưa tàu lượn lên ngọn đồi đầu tiên, $W_\text{nc}$ dương và cơ năng tăng.

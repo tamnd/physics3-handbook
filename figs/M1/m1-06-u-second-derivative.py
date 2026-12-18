@@ -46,6 +46,6 @@ def eq(c):
                 p = (p[0], p[1] + 0.16)
                 d = -side * sgn * 0.38
                 c.arrow(p, (p[0] + d, p[1]), color="accent", width=style.CURVE)
-        c.text((x0 - 0.1, 2.7), tag, pos="right")
-        c.label((x0 + 1.4, 2.7), cond, pos="right", size="footnotesize")
+        c.text((x0 - 0.1, 2.95), tag, pos="right")
+        c.label((x0 + 1.4, 2.95), cond, pos="right", size="footnotesize")
         c.text((x0 + 1.3, 0.05), word, pos="below", size="footnotesize")

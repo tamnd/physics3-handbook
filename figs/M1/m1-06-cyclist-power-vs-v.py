@@ -65,7 +65,8 @@ def cyclist(c):
     c.point(q["cm"], r=2.0)
     c.arrow((0.3, 2.75), (1.2, 2.75), color="muted", width=style.VECTOR, label=r"\mathbf{v}", pos="right")
     cm = q["cm"]
-    c.arrow(cm, (cm[0], cm[1] - 0.6), color="accent", width=style.CURVE, label=r"\mathbf{F}_g", pos="left")
+    c.arrow(cm, (cm[0], cm[1] - 0.6), color="accent", width=style.CURVE)
+    c.label((cm[0], cm[1] - 0.3), r"\mathbf{F}_g", pos="left", color="accent", halo=True)
     for k in ("rear", "front"):
         c.arrow(q[k], (q[k][0], q[k][1] + 0.5), color="accent", width=style.CURVE)
     c.label((q["front"][0], q["front"][1] + 0.5), r"\mathbf{F}_N", pos="right", color="accent")
