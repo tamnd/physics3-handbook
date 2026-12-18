@@ -1,0 +1,8 @@
+# The labels of figs/M1/m1-11-field-inside-earth.py in Vietnamese.
+'inner core': 'lõi trong'
+'mantle': 'lớp phủ'
+'surface': 'bề mặt'
+'PREM': 'PREM'
+'uniform': 'đồng nhất'
+'$10.7$': '$10{,}7$'
+'A graph of the field of gravity against the distance from the centre of the Earth, from 0 to 12 000 kilometres. For a uniform Earth the field grows in a straight line from zero at the centre to 9.82 metres per second squared at the surface, then falls as the inverse square. For the measured Earth model PREM the field grows faster, to a peak of 10.7 at the boundary of the core, 3480 kilometres from the centre, stays near 10 through the mantle, and joins the other curve at the surface.': 'Đồ thị của trường hấp dẫn theo khoảng cách đến tâm Trái Đất, từ 0 đến 12 000 kilômét. Với Trái Đất đồng nhất, trường tăng theo đường thẳng từ không ở tâm đến 9,82 mét trên giây bình phương ở bề mặt, rồi giảm theo nghịch đảo bình phương. Với mô hình Trái Đất đo được PREM, trường tăng nhanh hơn, đến đỉnh 10,7 ở biên của lõi, cách tâm 3480 kilômét, giữ gần 10 trong suốt lớp phủ, và gặp đường kia ở bề mặt.'

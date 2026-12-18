@@ -1,0 +1,10 @@
+# The labels of figs/M1/m1-11-inverse-square-check.py in Vietnamese.
+'apple': 'quả táo'
+'Moon': 'Mặt Trăng'
+'Io': 'Io'
+'Europa': 'Europa'
+'Ganymede': 'Ganymede'
+'Callisto': 'Callisto'
+'$\text{Earth: slope } {-2} \text{ through the apple}$': '$\text{Trái Đất: hệ số góc } {-2} \text{ qua quả táo}$'
+'$\text{Jupiter: fitted slope } {-2.000}$': '$\text{Sao Mộc: hệ số góc khớp } {-2{,}000}$'
+'A log-log graph of the acceleration toward the centre against the distance from the centre, from one million to ten billion metres. For the Earth, a line of slope minus 2 starts at the apple at the ground, 9.81 metres per second squared, and passes through the point of the Moon. For Jupiter, the four large moons lie on a second straight line; its fitted slope is minus 2.000.': 'Đồ thị log-log của gia tốc hướng tâm theo khoảng cách đến tâm, từ một triệu đến mười tỉ mét. Với Trái Đất, một đường hệ số góc trừ 2 bắt đầu từ quả táo ở mặt đất, 9,81 mét trên giây bình phương, và đi qua điểm của Mặt Trăng. Với Sao Mộc, bốn vệ tinh lớn nằm trên một đường thẳng thứ hai; hệ số góc khớp của nó là trừ 2,000.'

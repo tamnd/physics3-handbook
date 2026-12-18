@@ -1,0 +1,7 @@
+# The labels of figs/M1/m1-11-newtons-cannon.py in Vietnamese.
+'mountain': 'ngọn núi'
+'$0.6\,v_\text{c}$': '$0{,}6\,v_\text{c}$'
+'$0.8\,v_\text{c}$': '$0{,}8\,v_\text{c}$'
+'$1.1\,v_\text{c}$': '$1{,}1\,v_\text{c}$'
+'$1.5\,v_\text{c}$': '$1{,}5\,v_\text{c}$'
+'The Earth with a very tall mountain on top, and a cannon on its peak that fires horizontally. Five paths start at the peak. At 0.6 and 0.8 times the circular speed the ball curves down and hits the ground. At the circular speed the path is a circle around the Earth. At 1.1 times it is an ellipse that goes far out and comes back. At 1.5 times the ball does not come back.': 'Trái Đất với một ngọn núi rất cao ở trên, và một khẩu pháo trên đỉnh núi bắn theo phương ngang. Năm quỹ đạo bắt đầu từ đỉnh núi. Ở 0,6 và 0,8 lần tốc độ tròn, viên đạn cong xuống và chạm đất. Ở tốc độ tròn, quỹ đạo là một đường tròn quanh Trái Đất. Ở 1,1 lần, nó là một elip đi ra xa rồi quay lại. Ở 1,5 lần, viên đạn không quay lại.'

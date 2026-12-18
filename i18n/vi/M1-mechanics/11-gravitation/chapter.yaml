@@ -1,0 +1,11 @@
+title: Vạn vật hấp dẫn
+budget: 34
+concepts: [moon-test, universal-gravitation, gravitational-constant, gravitational-field, equivalence-of-masses, shell-theorem]
+figures: [m1-11-opening-moon-falls, m1-11-predict-tunnel, m1-11-moon-test-numbers, m1-11-inverse-square-check, m1-11-force-pair-gravity, m1-11-superposition-three-masses, m1-11-field-arrows-earth, m1-11-field-lines-two-bodies, m1-11-equivalence-teaser, m1-11-newtons-cannon, m1-11-shell-ring-slicing, m1-11-shell-field-vs-r, m1-11-inside-shell-cones, m1-11-field-inside-earth, m1-11-tunnel-through-earth]
+sims: []
+data: []
+sources: [kleppner2014, morin2008, feynman1963, newton1999, westfall1973, mohr2025, williams2024, horizons2026, touboul2022, dziewonski1981]
+source: content/M1-mechanics/11-gravitation/chapter.yaml
+source_hash: "ee32c323"
+translator: agent:m1ch11
+reviewed_by: ""

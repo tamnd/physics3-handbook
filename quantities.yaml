@@ -362,6 +362,11 @@
   dim: M L T^-2
   unit: N
   home: M1/10-statics
+- symbol: \alpha
+  name: angle at the field point in the shell theorem
+  dim: 1
+  unit: rad
+  home: M1/11-gravitation
 - symbol: a
   name: semi-major axis of an orbit
   dim: L
