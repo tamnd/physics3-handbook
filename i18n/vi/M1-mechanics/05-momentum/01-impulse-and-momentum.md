@@ -1,7 +1,7 @@
 ---
 title: Xung lượng và động lượng
 source: content/M1-mechanics/05-momentum/01-impulse-and-momentum.md
-source_hash: "cec716dd"
+source_hash: "2fbc7087"
 translator: agent:m1ch05
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ Một xe tải và một xe đạp lăn về phía bạn với cùng một tốc
 ::: definition def:momentum (Động lượng)
 **Động lượng** của một vật có khối lượng $m$ chuyển động với vận tốc $\mathbf{v}$ là vectơ
 $$ \mathbf{p} = m\mathbf{v}. $$ {#eq:momentum}
-Đơn vị SI của động lượng là kilôgam mét trên giây, kg m/s. Tổng động lượng của một hệ vật là tổng vectơ $\mathbf{P} = \sum_i m_i\mathbf{v}_i$ của động lượng các vật trong hệ.
+Đơn vị SI của động lượng là kilôgam mét trên giây, kg m/s. Tổng động lượng của một hệ vật là tổng vectơ $\mathbf{p}_\text{tot} = \sum_i m_i\mathbf{v}_i$ của động lượng các vật trong hệ.
 :::
 
 Động lượng là một vectơ, cùng hướng với vận tốc. Một ô tô $1200\ \mathrm{kg}$ chạy về phía đông với tốc độ $20\ \mathrm{m/s}$ có động lượng $24\,000\ \mathrm{kg\,m/s}$ hướng về phía đông. Cũng ô tô đó, cùng tốc độ nhưng chạy về phía tây, có động lượng ngược lại, và tổng của hai động lượng bằng không. Trong chuyển động một chiều ta viết $p = mv$, và dấu của $p$ cho biết chiều chuyển động.
@@ -43,7 +43,7 @@ Theo @eq:second-law-momentum, $\mathbf{p}(t)$ là một hàm có đạo hàm b�
 
 Trong chuyển động một chiều, xung lượng là diện tích dưới đồ thị của $F_x$ theo $t$, trong đó phần diện tích nằm dưới trục được tính là âm. Lực trong một va chạm tăng lên rồi giảm đi trong vài mili giây, và ta ít khi biết dạng của nó. Kết quả trên nói rằng dạng của lực không ảnh hưởng đến động lượng: chỉ diện tích là quan trọng. Một xung cao và hẹp và một xung thấp và rộng có cùng diện tích thì cho cùng một độ biến thiên động lượng. @fig:force-time-crash cho xung lực của dây an toàn trong một vụ đâm xe.
 
-::: figure fig:force-time-crash {fig=m1-05-force-time-crash width=0.8}
+::: figure fig:force-time-crash {fig=m1-05-force-time-crash width=1}
 Lực của dây an toàn lên một người $75\ \mathrm{kg}$ trong một vụ đâm xe ở tốc độ $50\ \mathrm{km/h}$, mô tả bằng một xung trơn dài $0{,}10\ \mathrm{s}$. Phần diện tích tô màu là xung lượng, $1042\ \mathrm{N\,s}$. Hình chữ nhật nét đứt có cùng diện tích và cùng đáy; chiều cao của nó là lực trung bình, $10{,}4\ \mathrm{kN}$.
 :::
 
@@ -61,7 +61,7 @@ Một bàn đo lực ghi đường cong lực theo thời gian dưới dạng m�
 $$ J \approx \sum_k \frac{F_k + F_{k+1}}{2}\,\Delta t. $$ {#eq:trapezoid-impulse}
 Mỗi mẫu có độ bất định chuẩn $60\ \mathrm{N}$. Mỗi mẫu trong số 15 mẫu bên trong vào tổng với trọng số $\Delta t$, và sai số của chúng độc lập với nhau, nên độ bất định của $J$ là $\Delta t \cdot 60\ \mathrm{N} \cdot \sqrt{15} = 0{,}12\ \mathrm{N\,s}$. Bản ghi cho $J = (10{,}8 \pm 0{,}1)\,\mathrm{N\,s}$, phù hợp với $m v = 10{,}75\ \mathrm{N\,s}$.
 
-::: figure fig:impulse-area {fig=m1-05-impulse-area width=0.8}
+::: figure fig:impulse-area {fig=m1-05-impulse-area width=1}
 Bản ghi lực theo thời gian của cú sút trong @ex:kick-impulse, cứ $0{,}5\ \mathrm{ms}$ một mẫu, với thanh sai số bằng một độ bất định chuẩn. Các hình thang dưới các mẫu cộng lại thành xung lượng, $(10{,}8 \pm 0{,}1)\,\mathrm{N\,s}$. Đường cong nét đứt là mô hình dùng để tính ra bản ghi; đường thẳng nét đứt là lực trung bình. Bàn đo lực trong các phòng thí nghiệm thể thao ghi được những đường cong có dạng này.
 :::
 
@@ -89,7 +89,7 @@ Một ô tô chạy ở $50\ \mathrm{km/h}$, tức $13{,}9\ \mathrm{m/s}$, đâm
 
 Dây an toàn không giữ đầu. Đầu có khối lượng khoảng $5\ \mathrm{kg}$, nên nó phải mất $69\ \mathrm{kg\,m/s}$. Nếu đầu đập vào vô lăng, nó dừng lại trong khoảng $6\ \mathrm{ms}$, và lực trung bình là $11{,}6\ \mathrm{kN}$. Túi khí làm đầu dừng lại trong khoảng $60\ \mathrm{ms}$, và lực trung bình giảm còn $1{,}16\ \mathrm{kN}$. @fig:airbag-curves cho hai xung này. Chúng có diện tích bằng nhau, và xung của túi khí thấp hơn mười lần và dài hơn mười lần. Cũng vì lí do đó mà bạn co gối khi tiếp đất sau một cú nhảy.
 
-::: figure fig:airbag-curves {fig=m1-05-airbag-curves width=0.8}
+::: figure fig:airbag-curves {fig=m1-05-airbag-curves width=1}
 Lực lên đầu của một người trong vụ đâm xe ở $50\ \mathrm{km/h}$: khi đập vào vô lăng (nét liền) và vào túi khí (nét đứt). Hai xung có cùng diện tích, $69\ \mathrm{N\,s}$, nên chúng cho đầu cùng một độ biến thiên động lượng. Túi khí kéo dài thời gian gấp 10 lần và chia lực cho 10.
 :::
 

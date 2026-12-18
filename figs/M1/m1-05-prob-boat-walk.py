@@ -18,5 +18,5 @@ def boat(c):
     person(c, 0.6, 0.85, h=1.6)
     person(c, 5.0, 0.85, h=1.6, color="muted")
     c.arrow((1.4, 2.25), (4.2, 2.25), color="ink", width=0.9)
-    c.text((2.8, 2.3), "walks", pos="above", size="footnotesize")
+    c.text((2.8, 2.3), "walks", pos="above")
     c.brace((5.6, -0.05), (0.0, -0.05), "4\\,\\mathrm{m}")

@@ -375,6 +375,7 @@
 - id: variable-mass-system
   term:
     en: system with changing mass
+    vi: hệ có khối lượng thay đổi
   forms:
     en: [systems with changing mass]
   home: M1/05-momentum/04-changing-mass
@@ -382,11 +383,13 @@
 - id: rocket-equation
   term:
     en: rocket equation
+    vi: phương trình tên lửa
   home: M1/05-momentum/05-rocket-equation
   prerequisites: [variable-mass-system]
 - id: thrust
   term:
     en: thrust
+    vi: lực đẩy phản lực
   home: M1/05-momentum/05-rocket-equation
   prerequisites: [rocket-equation]
 - id: work-energy-theorem

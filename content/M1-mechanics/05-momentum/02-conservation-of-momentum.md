@@ -11,7 +11,7 @@ $$ \frac{\mathrm{d}\mathbf{p}_A}{\mathrm{d}t} = \mathbf{F}_{BA}, \qquad \frac{\m
 
 @fig:two-body-forces shows the two forces during a collision of two cars.
 
-::: figure fig:two-body-forces {fig=m1-05-two-body-forces width=0.8}
+::: figure fig:two-body-forces {fig=m1-05-two-body-forces width=1}
 Top: during the collision, car A pushes car B forward and car B pushes car A back. Bottom: the $x$ components of the two forces against time. At each instant they are equal and opposite, so the two shaded areas, the impulses on A and on B, are equal and opposite too.
 :::
 
@@ -31,7 +31,7 @@ For the cars of the opening, car A of $0.152\ \mathrm{kg}$ moves at $0.80\ \math
 
 The argument works for any number of bodies. First we choose a *system*: a set of bodies that we draw inside a boundary, as in @fig:isolated-system-boundary. A force between two bodies of the system is an internal force. A force from a body outside the boundary on a body inside is an external force. The choice is ours, and a good choice makes the problem easy.
 
-::: figure fig:isolated-system-boundary {fig=m1-05-isolated-system-boundary width=0.8}
+::: figure fig:isolated-system-boundary {fig=m1-05-isolated-system-boundary width=1}
 The system of two cars inside a dashed boundary. The forces of the cars on each other are internal, and they cancel in pairs. The weights and the normal forces of the floor are external; on a level floor they add to zero.
 :::
 
@@ -41,29 +41,29 @@ A system of bodies is an **isolated system** when the external forces on it add 
 
 ::: derivation der:momentum-conservation (Conservation of momentum)
 For a system of $N$ particles whose internal forces obey the third law,
-$$ \frac{\mathrm{d}\mathbf{P}}{\mathrm{d}t} = \mathbf{F}_\text{ext}, $$ {#eq:system-momentum}
-where $\mathbf{P}$ is the total momentum and $\mathbf{F}_\text{ext}$ is the sum of the external forces. In particular, the total momentum of an isolated system is constant.
+$$ \frac{\mathrm{d}\mathbf{p}_\text{tot}}{\mathrm{d}t} = \mathbf{F}_\text{ext}, $$ {#eq:system-momentum}
+where $\mathbf{p}_\text{tot}$ is the total momentum and $\mathbf{F}_\text{ext}$ is the sum of the external forces. In particular, the total momentum of an isolated system is constant.
 :::
 
 ::: proof
-Let $\mathbf{F}_{ji}$ be the force of particle $j$ on particle $i$, and $\mathbf{F}^\text{ext}_i$ the external force on particle $i$. The second law for particle $i$ is $\mathrm{d}\mathbf{p}_i/\mathrm{d}t = \mathbf{F}^\text{ext}_i + \sum_{j \neq i} \mathbf{F}_{ji}$. Add these $N$ equations. The left sides add to $\mathrm{d}\mathbf{P}/\mathrm{d}t$. On the right, the external forces add to $\mathbf{F}_\text{ext}$. The internal forces come in pairs $\mathbf{F}_{ji} + \mathbf{F}_{ij}$, and each pair is zero by the third law. This gives @eq:system-momentum. If $\mathbf{F}_\text{ext} = \mathbf{0}$ at each instant, then $\mathbf{P}$ has zero derivative and is constant.
+Let $\mathbf{F}_{ji}$ be the force of particle $j$ on particle $i$, and $\mathbf{F}^\text{ext}_i$ the external force on particle $i$. The second law for particle $i$ is $\mathrm{d}\mathbf{p}_i/\mathrm{d}t = \mathbf{F}^\text{ext}_i + \sum_{j \neq i} \mathbf{F}_{ji}$. Add these $N$ equations. The left sides add to $\mathrm{d}\mathbf{p}_\text{tot}/\mathrm{d}t$. On the right, the external forces add to $\mathbf{F}_\text{ext}$. The internal forces come in pairs $\mathbf{F}_{ji} + \mathbf{F}_{ij}$, and each pair is zero by the third law. This gives @eq:system-momentum. If $\mathbf{F}_\text{ext} = \mathbf{0}$ at each instant, then $\mathbf{p}_\text{tot}$ has zero derivative and is constant.
 :::
 
-This is the **conservation of momentum**. It holds for each component on its own. When only the vertical external forces fail to cancel, as for bodies on a level track or in free fall, the horizontal component of $\mathbf{P}$ still stays the same.
+This is the **conservation of momentum**. It holds for each component on its own. When only the vertical external forces fail to cancel, as for bodies on a level track or in free fall, the horizontal component of $\mathbf{p}_\text{tot}$ still stays the same.
 
 The law does not care what the internal forces are. Springs, clay, glue, friction between the bodies and explosions all cancel in pairs. In a collision where the bodies stick and get warm, the energy of motion is lost, but the momentum is not. The chapter on collisions uses both facts together.
 
 ## Short events
 
-No real system is isolated. The cars of the opening roll with a little friction, and a football in a kick feels its weight. Still, @eq:system-momentum gives the change of $\mathbf{P}$ in a time $\Delta t$ as the external impulse $\mathbf{F}_\text{ext}\,\Delta t$, at most. In a short event the internal forces are large and the time is small. The external forces stay at their usual size, so their impulse in the short time is small.
+No real system is isolated. The cars of the opening roll with a little friction, and a football in a kick feels its weight. Still, @eq:system-momentum gives the change of $\mathbf{p}_\text{tot}$ in a time $\Delta t$ as the external impulse $\mathbf{F}_\text{ext}\,\Delta t$, at most. In a short event the internal forces are large and the time is small. The external forces stay at their usual size, so their impulse in the short time is small.
 
-For the kick, @ex:kick-impulse found the impulse of the weight to be 0.3 percent of the impulse of the foot. For the cars, the rolling friction of the floor slows them by about $0.02\ \mathrm{m/s^2}$. In the $0.6\ \mathrm{s}$ of the record it changes $P$ by $(0.300\ \mathrm{kg})(0.02\ \mathrm{m/s^2})(0.6\ \mathrm{s}) = 0.0036\ \mathrm{kg\,m/s}$, which is 3 percent and about one error bar of the sum. During the collision itself, which lasts a few milliseconds, the change is a hundred times smaller. So we use the conservation of momentum across a short event, from the instant before it to the instant after it, even when outside forces act.
+For the kick, @ex:kick-impulse found the impulse of the weight to be 0.3 percent of the impulse of the foot. For the cars, the rolling friction of the floor slows them by about $0.02\ \mathrm{m/s^2}$. In the $0.6\ \mathrm{s}$ of the record it changes $p_\text{tot}$ by $(0.300\ \mathrm{kg})(0.02\ \mathrm{m/s^2})(0.6\ \mathrm{s}) = 0.0036\ \mathrm{kg\,m/s}$, which is 3 percent and about one error bar of the sum. During the collision itself, which lasts a few milliseconds, the change is a hundred times smaller. So we use the conservation of momentum across a short event, from the instant before it to the instant after it, even when outside forces act.
 
 ## Recoil
 
 Before a gun fires, the gun and the bullet are at rest, and the total momentum is zero. The powder gas pushes the bullet forward and the gun back, with internal forces. The instant after the shot the total momentum is still zero, so the gun moves back. This is **recoil**. @fig:recoil-gun shows the momenta of a rifle and its bullet.
 
-::: figure fig:recoil-gun {fig=m1-05-recoil-gun width=0.8}
+::: figure fig:recoil-gun {fig=m1-05-recoil-gun width=1}
 A rifle and its bullet before and after the shot. Before, the total momentum is zero. After, the momentum of the bullet to the right and the momentum of the rifle to the left have the same size, $8\ \mathrm{kg\,m/s}$, and they still add to zero.
 :::
 

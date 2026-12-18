@@ -1,0 +1,9 @@
+# The labels of figs/M1/m1-05-rain-cart.py in Vietnamese.
+'(a)~the cart in the rain': '(a)~chiếc xe dưới mưa'
+'(b)~the speed against time': '(b)~tốc độ theo thời gian'
+'$0.1$': '$0{,}1$'
+'$0.2$': '$0{,}2$'
+'$0.3$': '$0{,}3$'
+'$0.4$': '$0{,}4$'
+'$0.5$': '$0{,}5$'
+'Left: an open cart of 2.0 kg rolls to the right at 0.50 m/s through rain that falls straight down. Right: its speed against time over 600 s. The speed falls along a smooth curve and reaches half, 0.25 m/s, after 200 s, when the cart holds 2.0 kg of water.': 'Bên trái: một xe hở 2,0 kg lăn sang phải với tốc độ 0,50 m/s trong mưa rơi thẳng đứng. Bên phải: tốc độ của nó theo thời gian trong 600 s. Tốc độ giảm theo một đường cong trơn và còn một nửa, 0,25 m/s, sau 200 s, khi xe chứa 2,0 kg nước.'

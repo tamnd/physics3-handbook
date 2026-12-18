@@ -21,5 +21,5 @@ def airbag(c):
         pts = f.fn(lambda t: F(t / 1000) / 1000, 0, tau * 1000)
         c.path(pts + [f(0, 0)], color=None, closed=True, fill=tint(col, 0.8))
         c.curve(pts, color=col, dash=dash)
-    c.text(f(5, 17), "steering wheel", pos="right", color="series2", size="footnotesize")
-    c.text(f(30, 2.6), "airbag", pos="above", color="series1", size="footnotesize")
+    c.text(f(5, 17), "steering wheel", pos="right", color="series2")
+    c.text(f(30, 2.6), "airbag", pos="above", color="series1")

@@ -5,7 +5,7 @@ from phb.figlib import FULL, figure, tint
 
 from _m1_05 import EM_R, MOON_D, RE_MEAN, ball, cm_mark
 
-ALT = ("Left: two balls of mass m1 and m2 = 3 m1 on an x axis at x1 and x2. The centre of mass R sits between "
+ALT = ("Left: two balls of mass m1 and m2 = 3 m1 on an x axis at x1 and x2. The centre of mass X sits between "
        "them, three quarters of the way from x1 to x2. Right: the Earth drawn to scale with an arrow toward the "
        "Moon, 384 400 km away. The centre of mass of the Earth and the Moon is inside the Earth, 4671 km from "
        "its centre and 1700 km below the surface.")
@@ -34,6 +34,6 @@ def two_masses(a, b):
     b.tick((0, -0.9), (1, 0)), b.tick((EM_R * s, -0.9), (1, 0))
     b.label((EM_R * s / 2, -0.9), "4671\\,\\mathrm{km}", pos="below")
     b.arrow((7.0, 0), (9.6, 0), color="muted", dash="dashed")
-    b.text((8.3, 0), "Moon", pos="above", size="footnotesize")
+    b.text((8.3, 0), "Moon", pos="above")
     assert abs(MOON_D / RE_MEAN - 60.34) < 0.01
     b.caption = "the Earth and the Moon"

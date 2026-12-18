@@ -3,5 +3,7 @@
 'before': 'trước'
 'after': 'sau'
 '(b)~conservation': '(b)~bảo toàn'
-'$M\ddot{\mathbf{R}} = \mathbf{F}_\text{ext}$': '$M\ddot{\mathbf{R}} = \mathbf{F}_\text{ext}$'
+'$M\ddot{\mathbf{R}}_\mathrm{cm} = \mathbf{F}_\text{ext}$': '$M\ddot{\mathbf{R}}_\mathrm{cm} = \mathbf{F}_\text{ext}$'
 '(c)~centre of mass': '(c)~khối tâm'
+'$\mathbf{p}_\text{tot}$': '$\mathbf{p}_\text{tot}$'
+'Three panels. Left: a force pulse against time; its shaded area is the impulse J, equal to the change of momentum. Middle: the momentum arrows of two bodies before and after a collision; head to tail they give the same total momentum p_tot. Right: a shell bursts in flight; the pieces fly apart but their centre of mass stays on the dashed parabola.': 'Ba ô. Bên trái: một xung lực theo thời gian; diện tích tô màu của nó là xung lượng J, bằng độ biến thiên động lượng. Ở giữa: các mũi tên động lượng của hai vật trước và sau một va chạm; nối đuôi nhau, chúng cho cùng một tổng động lượng p_tot. Bên phải: một quả pháo nổ khi đang bay; các mảnh bay tách ra nhưng khối tâm của chúng vẫn ở trên parabol nét đứt.'

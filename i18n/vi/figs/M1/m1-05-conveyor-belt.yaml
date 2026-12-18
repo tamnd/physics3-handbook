@@ -1,0 +1,4 @@
+# The labels of figs/M1/m1-05-conveyor-belt.py in Vietnamese.
+'sand': 'cát'
+'motor': 'động cơ'
+'Sand falls straight down from a hopper onto a moving belt. The belt runs to the right at the speed v over two rollers, and the motor pushes it with the force F. The sand on the belt moves with the belt.': 'Cát rơi thẳng xuống từ một cái phễu lên một băng tải đang chạy. Băng chạy sang phải với tốc độ v trên hai con lăn, và động cơ đẩy nó bằng lực F. Cát trên băng chuyển động cùng với băng.'

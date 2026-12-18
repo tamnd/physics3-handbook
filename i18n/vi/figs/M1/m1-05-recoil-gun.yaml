@@ -1,3 +1,5 @@
 # The labels of figs/M1/m1-05-recoil-gun.py in Vietnamese.
 'before': 'trước'
 'after': 'sau'
+'$\mathbf{p}_\text{tot} = 0$': '$\mathbf{p}_\text{tot} = 0$'
+'Top: a rifle and its bullet at rest, total momentum zero. Bottom: after the shot the bullet moves right at 800 m/s and the rifle moves left at 2 m/s. Their momentum arrows have the same length, 8 kg m/s, and point in opposite directions.': 'Phía trên: một khẩu súng trường và viên đạn đứng yên, tổng động lượng bằng không. Phía dưới: sau phát bắn, viên đạn bay sang phải với tốc độ 800 m/s và khẩu súng lùi sang trái với tốc độ 2 m/s. Hai mũi tên động lượng dài bằng nhau, 8 kg m/s, và ngược chiều.'

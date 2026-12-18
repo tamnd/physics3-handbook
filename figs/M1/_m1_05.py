@@ -154,6 +154,125 @@ def shell_parts():
 _vx, _vy, _tt, SHELL_R = shell_parts()
 assert abs(SHELL_R - 141.2) < 0.1
 
+# ---------------------------------------------------------------------------------------------- the lab
+# A model record of five runs of the lab, made as the record of the opening: the velocities come from fits of
+# 12 frames, with the uncertainty LAB_SV, and the masses from a kitchen scale, with LAB_SM. In the runs that stick,
+# one fit gives the common velocity after. Columns: kind, mA (kg), mB (kg), vA, vB before, vA, vB after (m/s).
+LAB_SV, LAB_SM = 0.020, 0.001
+LAB_RUNS = [
+    ("stick", 0.152, 0.148, 0.65, 0.03, 0.32, 0.32),
+    ("stick", 0.152, 0.148, 0.78, -0.02, 0.41, 0.41),
+    ("stick", 0.152, 0.248, 0.93, -0.03, 0.36, 0.36),
+    ("bounce", 0.152, 0.148, 0.70, 0.01, 0.09, 0.60),
+    ("bounce", 0.152, 0.248, 0.90, -0.03, -0.04, 0.59),
+]
+
+
+def lab_p(run):
+    """The total momentum before and after one run, and their standard uncertainties."""
+    kind, ma, mb, a0, b0, a1, b1 = run
+    pb = ma * a0 + mb * b0
+    sb = math.sqrt((ma * LAB_SV) ** 2 + (a0 * LAB_SM) ** 2 + (mb * LAB_SV) ** 2 + (b0 * LAB_SM) ** 2)
+    pa = ma * a1 + mb * b1
+    if kind == "stick":
+        sa = math.sqrt(((ma + mb) * LAB_SV) ** 2 + 2 * (a1 * LAB_SM) ** 2)
+    else:
+        sa = math.sqrt((ma * LAB_SV) ** 2 + (a1 * LAB_SM) ** 2 + (mb * LAB_SV) ** 2 + (b1 * LAB_SM) ** 2)
+    return pb, sb, pa, sa
+
+
+LAB_TABLE = [(0.103, 0.004, 0.096, 0.006), (0.116, 0.004, 0.123, 0.006), (0.134, 0.006, 0.144, 0.008),
+             (0.108, 0.004, 0.102, 0.004), (0.129, 0.006, 0.140, 0.006)]
+for _run, _row in zip(LAB_RUNS, LAB_TABLE):
+    assert all(abs(a - b) < 0.0006 for a, b in zip(lab_p(_run), _row))
+    _pb, _sb, _pa, _sa = lab_p(_run)
+    assert abs(_pa - _pb) < 1.5 * math.hypot(_sa, _sb)
+
+# ---------------------------------------------------------------------------------------------- changing mass
+# Sand falls at 20 kg/s onto a belt that runs at 1.5 m/s. The motor pushes with mu v; half its power warms the sand.
+SAND_MU, SAND_V = 20.0, 1.5
+SAND_F = SAND_MU * SAND_V
+assert abs(SAND_F - 30.0) < 1e-12 and abs(SAND_F * SAND_V - 45.0) < 1e-12
+assert abs(0.5 * SAND_MU * SAND_V ** 2 - 22.5) < 1e-12
+# Rain falls into an open cart of 2.0 kg that rolls at 0.50 m/s; the cart gains 10 g of water each second.
+RAIN_M0, RAIN_V0, RAIN_MU = 2.0, 0.50, 0.010
+
+
+def rain_v(t):
+    """The speed of the rain cart at time t: m v = m0 v0, since the rain brings no horizontal momentum."""
+    return RAIN_M0 * RAIN_V0 / (RAIN_M0 + RAIN_MU * t)
+
+
+assert abs(rain_v(200.0) - 0.25) < 1e-12
+
+# ---------------------------------------------------------------------------------------------- rockets
+U_EX = 2.6  # km/s, the exhaust speed of a kerosene and oxygen engine at sea level (F-1: 2598 N s/kg, msfc1969)
+DV4 = U_EX * math.log(4)
+assert abs(DV4 - 3.604) < 0.001
+
+
+def staged_dv(u, x, n, eps=0.1):
+    """The final speed of n equal stages: x is the start mass over the payload, eps the share of structure in
+    each stage. Each stage multiplies the mass of the stack by k = x**(1/n) and burns to the ratio r."""
+    k = x ** (1.0 / n)
+    r = 1.0 / (eps + (1 - eps) / k)
+    return n * u * math.log(r)
+
+
+assert abs(staged_dv(U_EX, 100, 1) - 5.763) < 0.001
+assert abs(staged_dv(U_EX, 100, 2) - 8.636) < 0.001
+assert abs(staged_dv(U_EX, 100, 3) - 9.551) < 0.001
+
+# One stage against two: a payload of 1.0 t on 20 t of rocket, a tenth of each stage is structure.
+# One stage: 21 t -> 3 t. Two stages of 15 t and 5 t: 21 t -> 7.5 t, drop 1.5 t, 6 t -> 1.5 t.
+STAGE1 = U_EX * math.log(21 / 3)
+STAGE2 = U_EX * (math.log(21 / 7.5) + math.log(6 / 1.5))
+assert abs(STAGE1 - 5.059) < 0.001 and abs(STAGE2 - 6.281) < 0.001
+
+# The first stage (S-IC) of AS-506, Apollo 11, from the flight evaluation report (msfc1969).
+# Range time (s), total vehicle mass (kg, Table 20-1), space-fixed speed (m/s, Table 4-2) and its nominal value.
+# The speed at liftoff is the speed of the pad in the rotation of the Earth (latitude 28.6 degrees).
+AS_EVENTS = [
+    ("liftoff", 0.3, 2899008.0, None, None),
+    ("CECO", 135.2, 1110189.0, 1979.0, 1989.8),
+    ("OECO", 161.6, 827292.0, 2764.1, 2755.6),
+]
+AS_V0 = 2 * math.pi * 6378.137e3 / 86164.1 * math.cos(math.radians(28.6))
+assert abs(AS_V0 - 408.4) < 0.1
+AS_ISP = 2598.0  # N s/kg, the mean specific impulse of the five F-1 engines at sea level (Table 5-1)
+AS_F1 = 6727e3   # N, the thrust of one F-1 engine at sea level (Table 5-1)
+AS_RATE = AS_F1 / AS_ISP
+assert abs(AS_RATE - 2589) < 1 and abs(5 * AS_F1 - 33.6e6) < 0.05e6
+AS_BURN1 = (AS_EVENTS[0][2] - AS_EVENTS[1][2]) / (AS_EVENTS[1][1] - AS_EVENTS[0][1])
+AS_BURN2 = (AS_EVENTS[1][2] - AS_EVENTS[2][2]) / (AS_EVENTS[2][1] - AS_EVENTS[1][1])
+assert abs(AS_BURN1 - 13260) < 1 and abs(AS_BURN2 - 10716) < 1
+
+
+def as_mass(t):
+    """The model mass of AS-506 at range time t: straight lines between the three events of the table."""
+    (_, t0, m0, _, _), (_, t1, m1, _, _), (_, t2, m2, _, _) = AS_EVENTS
+    if t <= t1:
+        return m0 - AS_BURN1 * (t - t0)
+    return m1 - AS_BURN2 * (t - t1)
+
+
+def as_ideal(t, u=AS_ISP):
+    """The speed of the rocket equation with no gravity and no drag, from the speed of the pad."""
+    return AS_V0 + u * math.log(AS_EVENTS[0][2] / as_mass(t))
+
+
+AS_IDEAL_CECO, AS_IDEAL_OECO = as_ideal(135.2), as_ideal(161.6)
+assert abs(AS_IDEAL_CECO - 2902) < 1 and abs(AS_IDEAL_OECO - 3666) < 1
+assert abs(math.log(AS_EVENTS[0][2] / AS_EVENTS[2][2]) - 1.2540) < 0.0001
+assert abs(AS_IDEAL_OECO - 2764.1 - 902) < 1
+
+# ---------------------------------------------------------------------------------------------- jets
+JET_MU, JET_V = 2.0, 10.0
+assert abs(JET_MU * JET_V - 20.0) < 1e-12
+# A fire hose: 1000 litres a minute leave the nozzle at 30 m/s.
+HOSE_MU, HOSE_V = 1000 / 60, 30.0
+assert abs(HOSE_MU * HOSE_V - 500.0) < 1e-9
+
 # ---------------------------------------------------------------------------------------------- drawings
 
 

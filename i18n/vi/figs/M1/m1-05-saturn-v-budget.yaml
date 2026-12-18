@@ -1,0 +1,6 @@
+# The labels of figs/M1/m1-05-saturn-v-budget.py in Vietnamese.
+'rocket equation, 3.26': 'phương trình tên lửa, 3,26'
+'gain, 2.36': 'tăng thêm, 2,36'
+'loss, 0.90': 'tổn hao, 0,90'
+'vertical climb, 1.58': 'bay thẳng đứng, 1,58'
+'Horizontal bars of speed in km/s. The rocket equation gives 3.26 km/s. Below it, one bar splits into the 2.36 km/s that the stage added and the 0.90 km/s lost to gravity and drag. A grey bar shows the 1.58 km/s that a vertical climb would lose to gravity.': 'Các thanh ngang của tốc độ tính bằng km/s. Phương trình tên lửa cho 3,26 km/s. Bên dưới, một thanh chia thành 2,36 km/s mà tầng tên lửa thêm vào và 0,90 km/s mất đi do trọng lực và lực cản. Một thanh xám cho 1,58 km/s mà một chuyến bay thẳng đứng sẽ mất đi do trọng lực.'

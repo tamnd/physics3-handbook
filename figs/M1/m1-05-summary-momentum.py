@@ -10,7 +10,7 @@ from _m1_05 import ball, cm_mark
 
 ALT = ("Three panels. Left: a force pulse against time; its shaded area is the impulse J, equal to the change of "
        "momentum. Middle: the momentum arrows of two bodies before and after a collision; head to tail they "
-       "give the same total P. Right: a shell bursts in flight; the pieces fly apart but their centre of mass "
+       "give the same total momentum p_tot. Right: a shell bursts in flight; the pieces fly apart but their centre of mass "
        "stays on the dashed parabola.")
 
 
@@ -35,10 +35,10 @@ def summary(a, b, c):
         e = (m[0] + w[0], m[1] + w[1])
         b.arrow(o, m, color="accent", width=1.1)
         b.arrow(m, e, color="accent", width=1.1, dash="dashed")
-        b.arrow(o, e, color="ink", width=1.3, label="\\mathbf{P}", pos="above left")
+        b.arrow(o, e, color="ink", width=1.3, label="\\mathbf{p}_\\text{tot}", pos="above left")
     assert abs(a1[0] + a2[0] - b1[0] - b2[0]) < 1e-12 and abs(a1[1] + a2[1] - b1[1] - b2[1]) < 1e-12
-    b.text((2.4, 3.0), "before", pos="right", size="footnotesize")
-    b.text((2.4, 1.0), "after", pos="right", size="footnotesize")
+    b.text((2.4, 3.0), "before", pos="right")
+    b.text((2.4, 1.0), "after", pos="right")
     b.caption = "conservation"
     # (c) the centre of mass of a shell that bursts
     xs = [4.0 * i / 40 for i in range(41)]
@@ -52,5 +52,5 @@ def summary(a, b, c):
         ball(c, p, 0.08, color="accent")
         c.segment((2.0, 2.4), p, color="light", width=0.4)
     cm_mark(c, cm, r=0.1)
-    c.label((3.4, 1.2), "M\\ddot{\\mathbf{R}} = \\mathbf{F}_\\text{ext}", pos="right", size="footnotesize")
+    c.label((3.4, 1.2), "M\\ddot{\\mathbf{R}}_\\mathrm{cm} = \\mathbf{F}_\\text{ext}", pos="right")
     c.caption = "centre of mass"

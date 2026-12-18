@@ -6,3 +6,4 @@
 '$0.08$': '$0{,}08$'
 '$0.1$': '$0{,}1$'
 '$0.12$': '$0{,}12$'
+'A force-time graph of a crash. The force of the seat belt rises from zero to about 16 kN and falls back to zero in 0.10 s. The shaded area under the curve is the impulse, 1040 N s. A dashed rectangle of height 10.4 kN, the average force, over the same 0.10 s has the same area.': 'Đồ thị lực theo thời gian của một vụ va chạm. Lực của dây an toàn tăng từ không lên khoảng 16 kN rồi giảm về không trong 0,10 s. Diện tích tô màu dưới đường cong là xung lượng, 1040 N s. Một hình chữ nhật nét đứt cao 10,4 kN, bằng lực trung bình, trong cùng 0,10 s có cùng diện tích.'

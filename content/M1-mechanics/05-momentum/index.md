@@ -29,7 +29,7 @@ After this chapter you can:
 
 ## Predict
 
-::: figure fig:predict-skateboard {fig=m1-05-predict-skateboard width=0.5}
+::: figure fig:predict-skateboard {fig=m1-05-predict-skateboard width=1}
 A person stands at rest on a skateboard and throws a heavy ball forward. What happens to the person?
 :::
 

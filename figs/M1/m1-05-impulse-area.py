@@ -6,7 +6,7 @@ from _m1_05 import KICK_F, KICK_JM, KICK_SF, KICK_SJ, KICK_T, Frame, kick_force,
 
 ALT = ("Seventeen samples of the force of a foot on a ball, one every 0.5 ms over 8 ms, each with an error bar "
        "of 60 N. The force rises to about 2.1 kN and falls back to zero. Trapezoids under the samples are shaded; "
-       "their total area is the impulse, 10.7 N s. A dashed line marks the average force, 1.34 kN.")
+       "their total area is the impulse, 10.8 N s. A dashed line marks the average force, 1.34 kN.")
 
 
 @figure("m1-05-impulse-area", size=(WIDE, 2.5), alt=ALT)

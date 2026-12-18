@@ -1,0 +1,9 @@
+# The labels of figs/M1/m1-05-saturn-v-stage1.py in Vietnamese.
+'(a)~mass': '(a)~khối lượng'
+'$\text{ideal}$': '$\text{lý tưởng}$'
+'$\text{ideal} - g t$': '$\text{lý tưởng} - g t$'
+'(b)~speed': '(b)~tốc độ'
+'$0.5$': '$0{,}5$'
+'$1.5$': '$1{,}5$'
+'$2.5$': '$2{,}5$'
+'Left: the mass of the Saturn V of Apollo 11 against time in the first 162 s, falling from 2.9 to 0.83 million kg along two straight lines. Right: its speed against time. The upper curve is the rocket equation, the lower curve subtracts g t, and the two measured points at the engine cutoffs lie between the curves.': 'Bên trái: khối lượng của tên lửa Saturn V của Apollo 11 theo thời gian trong 162 s đầu, giảm từ 2,9 xuống 0,83 triệu kg theo hai đoạn thẳng. Bên phải: tốc độ của nó theo thời gian. Đường cong trên là phương trình tên lửa, đường cong dưới trừ đi g t, và hai điểm đo lúc tắt động cơ nằm giữa hai đường cong.'

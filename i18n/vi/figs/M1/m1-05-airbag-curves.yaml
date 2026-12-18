@@ -1,3 +1,4 @@
 # The labels of figs/M1/m1-05-airbag-curves.py in Vietnamese.
 'steering wheel': 'vô lăng'
 'airbag': 'túi khí'
+'Two force-time curves that stop the same head. The steering wheel gives a tall narrow pulse, up to about 18 kN in 6 ms. The airbag gives a low wide pulse, up to about 1.8 kN over 60 ms. The two shaded areas are equal: both are the same impulse, 69 N s.': 'Hai đường cong lực theo thời gian cùng làm dừng một cái đầu. Vô lăng cho một xung cao và hẹp, lên tới khoảng 18 kN trong 6 ms. Túi khí cho một xung thấp và rộng, lên tới khoảng 1,8 kN trong 60 ms. Hai diện tích tô màu bằng nhau: cả hai là cùng một xung lượng, 69 N s.'

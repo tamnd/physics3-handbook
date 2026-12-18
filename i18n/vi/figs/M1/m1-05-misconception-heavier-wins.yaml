@@ -1,0 +1,8 @@
+# The labels of figs/M1/m1-05-misconception-heavier-wins.py in Vietnamese.
+'10 000 kg': '10 000 kg'
+'1000 kg': '1000 kg'
+'truck': 'xe tải'
+'car': 'xe con'
+'$\Delta\mathbf{v}_\text{truck}$': '$\Delta\mathbf{v}_\text{xe tải}$'
+'$\Delta\mathbf{v}_\text{car}$': '$\Delta\mathbf{v}_\text{xe con}$'
+'Top: a truck of 10 000 kg and a car of 1000 kg touch in a head-on collision; the force of the car on the truck and the force of the truck on the car have the same size and opposite directions. Bottom: their changes of momentum are equal and opposite, but the arrow of the change of velocity of the car is ten times as long as that of the truck.': 'Phía trên: một xe tải 10 000 kg và một xe con 1000 kg chạm nhau trong một va chạm trực diện; lực của xe con lên xe tải và lực của xe tải lên xe con có cùng độ lớn và ngược chiều. Phía dưới: độ biến thiên động lượng của chúng bằng nhau và ngược chiều, nhưng mũi tên của độ biến thiên vận tốc của xe con dài gấp mười lần mũi tên của xe tải.'

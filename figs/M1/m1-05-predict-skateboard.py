@@ -15,6 +15,6 @@ def predict(c):
     hand = person(c, 0.0, top, h=2.0, arm=10)
     ball(c, (hand[0] + 0.22, hand[1] + 0.04), 0.22, label="")
     c.arrow((hand[0] + 0.6, hand[1] + 0.04), (hand[0] + 1.9, hand[1] + 0.04), color="accent")
-    c.text((hand[0] + 1.25, hand[1] + 0.04), "throw", pos="above", size="footnotesize")
+    c.text((hand[0] + 1.25, hand[1] + 0.04), "throw", pos="above")
     c.arrow((-0.4, 0.55), (-1.4, 0.55), color="muted", dash="dashed", label="?", pos="above")
     c.arrow((0.4, 0.55), (1.4, 0.55), color="muted", dash="dashed", label="?", pos="above")

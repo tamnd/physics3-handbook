@@ -2,3 +2,4 @@
 'system': 'hệ'
 'inside forces cancel in pairs': 'nội lực triệt tiêu nhau từng cặp'
 'outside forces sum to zero': 'tổng ngoại lực bằng không'
+'Two cars on a floor inside a dashed boundary. The forces of the cars on each other are inside the boundary. The weights point down and the normal forces of the floor point up; they cross the boundary. Each weight is cancelled by a normal force, so the net outside force is zero.': 'Hai xe trên sàn, bên trong một đường biên nét đứt. Lực của hai xe tác dụng lên nhau nằm bên trong đường biên. Trọng lực hướng xuống và phản lực pháp tuyến của sàn hướng lên; chúng cắt qua đường biên. Mỗi trọng lực bị một phản lực pháp tuyến triệt tiêu, nên tổng ngoại lực bằng không.'
