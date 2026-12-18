@@ -143,7 +143,7 @@ A car is parked on a street that slopes at 15°, as in @fig:exr-ice-slope. Its p
 
 
 ::: exercise exr:lab-mu {level=2 kind=data}
-In @lab:friction-tilt a phone in its case slips on a board ten times. The angles, in degrees, are 24.2, 23.7, 24.3, 25.6, 22.5, 24.0, 25.4, 26.2, 26.3, 23.9. The video of the slide gives $\mu_k = 0.355 \pm 0.016$.
+In a simulated run of @lab:friction-tilt, a phone in its case slips on a board ten times. The angles, in degrees, are 24.2, 23.7, 24.3, 25.6, 22.5, 24.0, 25.4, 26.2, 26.3, 23.9. The video of the slide gives $\mu_k = 0.355 \pm 0.016$.
 
 1. Find the mean slip angle, the standard deviation and the standard error of the mean. Find $\mu_s$ with its uncertainty.
 2. You put the phone gently on the same board at 22°. Does it stay at rest? You then push it once down the board. Does it stop, or does it speed up?

@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/M1-mechanics/04-everyday-forces/exercises.md
-source_hash: "945a0ed5"
+source_hash: "02c411e7"
 translator: agent:m1ch04
 reviewed_by: ""
 ---
@@ -147,7 +147,7 @@ Một ô tô đỗ trên một con phố dốc 15°, như trên @fig:exr-ice-slo
 
 
 ::: exercise exr:lab-mu {level=2 kind=data}
-Trong @lab:friction-tilt, một điện thoại có vỏ trượt trên tấm ván mười lần. Các góc, tính bằng độ, là 24,2; 23,7; 24,3; 25,6; 22,5; 24,0; 25,4; 26,2; 26,3; 23,9. Video cú trượt cho $\mu_k = 0{,}355 \pm 0{,}016$.
+Trong một lần chạy mô phỏng của @lab:friction-tilt, một điện thoại có vỏ trượt trên tấm ván mười lần. Các góc, tính bằng độ, là 24,2; 23,7; 24,3; 25,6; 22,5; 24,0; 25,4; 26,2; 26,3; 23,9. Video cú trượt cho $\mu_k = 0{,}355 \pm 0{,}016$.
 
 1. Tìm góc trượt trung bình, độ lệch chuẩn và sai số chuẩn của giá trị trung bình. Tìm $\mu_s$ cùng độ bất định của nó.
 2. Bạn đặt nhẹ điện thoại lên cùng tấm ván ở góc 22°. Nó có đứng yên không? Sau đó bạn đẩy nó một lần xuống dọc tấm ván. Nó dừng lại hay tăng tốc?
