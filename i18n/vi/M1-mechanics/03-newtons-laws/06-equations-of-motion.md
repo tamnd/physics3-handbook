@@ -1,7 +1,7 @@
 ---
 title: Giải phương trình chuyển động
 source: content/M1-mechanics/03-newtons-laws/06-equations-of-motion.md
-source_hash: "dca58ecc"
+source_hash: "2e2a77dc"
 translator: agent:m1ch03
 reviewed_by: ""
 ---
@@ -80,7 +80,7 @@ Mô hình vận động viên chạy nước rút khớp với thời gian tại
 ::: example ex:sprinter (Tốc độ cực đại và lực của một vận động viên chạy nước rút)
 Từ phép khớp, tìm tốc độ cực đại của Bolt theo mô hình, gia tốc của anh lúc xuất phát, và lực hướng về phía trước tác dụng lên một người chạy \qty{90}{kg} lúc xuất phát, sau \qty{1}{s} và tại \qty{3}{s}.
 
-Tốc độ cực đại của mô hình là $v_\text{max} = \qty{12.21}{m/s}$, tức \qty{44.0}{km/h}. Tại $t = 0$ tốc độ bằng không, nên lực là $F_0$ và gia tốc là $F_0/m = v_\text{max}/\tau = \qty{12.21}{m/s} / \qty{1.24}{s} = \qty{9.9}{m/s^2} \pm \qty{0.1}{m/s^2}$. Giá trị này xấp xỉ $g$. Với người chạy \qty{90}{kg}, $F_0 = \qty{90}{kg} \times \qty{9.9}{m/s^2} = \qty{890}{N}$, xấp xỉ trọng lượng của người chạy. Hợp lực là $m\,\mathrm{d}v/\mathrm{d}t = F_0 e^{-t/\tau}$, như @fig:sprinter-force cho thấy. Sau \qty{1}{s} nó bằng $\qty{890}{N} \times e^{-1/1{,}24} = \qty{400}{N}$, và tại \qty{3}{s} nó bằng \qty{79}{N}. Mô hình đạt 95 phần trăm tốc độ cực đại tại $t = \tau\ln 20 = \qty{3.7}{s}$, sau khoảng \qty{31}{m}.
+Phép khớp cho $\tau = \qty{1.24}{s}$, và tốc độ cực đại của mô hình là $v_\text{max} = \qty{12.21}{m/s}$, tức \qty{44.0}{km/h}. Tại $t = 0$ tốc độ bằng không, nên lực là $F_0$ và gia tốc là $F_0/m = v_\text{max}/\tau$. Với các giá trị của phép khớp trước khi làm tròn, gia tốc này bằng $\qty{9.9}{m/s^2} \pm \qty{0.1}{m/s^2}$. Giá trị này xấp xỉ $g$. Với người chạy có khối lượng $m = \qty{90}{kg}$, $F_0 = \qty{90}{kg} \times \qty{9.9}{m/s^2} = \qty{890}{N}$, xấp xỉ trọng lượng của người chạy. Hợp lực là $m\,\mathrm{d}v/\mathrm{d}t = F_0 e^{-t/\tau}$, như @fig:sprinter-force cho thấy. Sau \qty{1}{s} nó bằng $\qty{890}{N} \times e^{-1/1{,}24} = \qty{400}{N}$, và tại \qty{3}{s} nó bằng \qty{79}{N}. Mô hình đạt 95 phần trăm tốc độ cực đại tại $t = \tau\ln 20 = \qty{3.7}{s}$, sau khoảng \qty{31}{m}.
 
 Bản ghi laser của cùng cuộc đua cho tốc độ cực đại \qty{12.34}{m/s} tại mốc \qty{68}{m} [@graubner2011]. Mô hình thấp hơn 1 phần trăm. Mô hình không thể có đỉnh, vì nó không có sự chậm lại ở cuối đường chạy.
 :::
@@ -97,12 +97,12 @@ Lực cản của không khí là $\tfrac{1}{2}C_\mathrm{D}\rho Av^2$ (Chương 
 
 ## Phương pháp Euler
 
-Phần lớn các lực phụ thuộc đồng thời vào $t$, $x$ và $v$, và khi đó không có công thức nào giải được phương trình. Khi đó máy tính đi từng bước nhỏ theo thời gian. Kí hiệu $x_n$ và $v_n$ là vị trí và vận tốc tại $t_n = nh$, với bước $h$. Trong một bước ngắn, coi gia tốc và vận tốc là không đổi và bằng giá trị của chúng ở đầu bước:
-$$ v_{n+1} = v_n + a_n h, \qquad x_{n+1} = x_n + v_n h, \qquad a_n = \frac{F(t_n, x_n, v_n)}{m}. $$ {#eq:euler}
+Phần lớn các lực phụ thuộc đồng thời vào $t$, $x$ và $v$, và khi đó không có công thức nào giải được phương trình. Khi đó máy tính đi từng bước nhỏ theo thời gian. Kí hiệu $x_n$ và $v_n$ là vị trí và vận tốc tại $t_n = n\,\Delta t$, với bước $\Delta t$. Trong một bước ngắn, coi gia tốc và vận tốc là không đổi và bằng giá trị của chúng ở đầu bước:
+$$ v_{n+1} = v_n + a_n\,\Delta t, \qquad x_{n+1} = x_n + v_n\,\Delta t, \qquad a_n = \frac{F(t_n, x_n, v_n)}{m}. $$ {#eq:euler}
 Đây là phương pháp Euler (math3:N1, Chương 17). Mỗi bước chỉ dùng những gì ta biết ở đầu bước.
 
 ::: example ex:euler-step (Một bước Euler bằng tay)
-Lấy một mô hình chạy nước rút đã làm tròn với $F/m = (\qty{10}{m/s^2}) - v/(\qty{1.0}{s})$, từ trạng thái nghỉ, và bước $h = \qty{0.1}{s}$. Thực hiện ba bước Euler và so sánh với @eq:linear-drag-v.
+Lấy một mô hình chạy nước rút đã làm tròn với $F/m = (\qty{10}{m/s^2}) - v/(\qty{1.0}{s})$, từ trạng thái nghỉ, và bước $\Delta t = \qty{0.1}{s}$. Thực hiện ba bước Euler và so sánh với @eq:linear-drag-v.
 
 Tại $t_0 = 0$: $v_0 = 0$, nên $a_0 = \qty{10}{m/s^2}$. Bước thứ nhất cho $v_1 = 0 + \qty{10}{m/s^2} \times \qty{0.1}{s} = \qty{1.0}{m/s}$ và $x_1 = 0 + 0 \times \qty{0.1}{s} = 0$. Sau đó $a_1 = 10 - 1{,}0 = \qty{9.0}{m/s^2}$, nên $v_2 = 1{,}0 + 0{,}90 = \qty{1.9}{m/s}$ và $x_2 = 0 + 1{,}0 \times 0{,}1 = \qty{0.10}{m}$. Bước thứ ba cho $a_2 = \qty{8.1}{m/s^2}$, $v_3 = \qty{2.71}{m/s}$ và $x_3 = \qty{0.29}{m}$. Các giá trị chính xác tại $t = \qty{0.3}{s}$ là $v = 10(1 - e^{-0{,}3})\ \text{m/s} = \qty{2.59}{m/s}$ và $x = \qty{0.41}{m}$. Tốc độ theo Euler cao hơn 5 phần trăm, vì nó dùng gia tốc lớn nhất của mỗi bước cho cả bước. Vị trí theo Euler thấp hơn 29 phần trăm, vì nó dùng tốc độ nhỏ nhất của mỗi bước cho cả bước.
 :::
@@ -133,20 +133,20 @@ return State{
 }
 ```
 
-Các phép thử của chương trình so sánh cả hai phương pháp với nghiệm chính xác cho một lực không đổi và cho lực cản tuyến tính. Với lực không đổi, phương pháp điểm giữa cho kết quả chính xác, còn vị trí theo Euler nhỏ hơn một lượng $F_0 t h/(2m)$.
+Các phép thử của chương trình so sánh cả hai phương pháp với nghiệm chính xác cho một lực không đổi và cho lực cản tuyến tính. Với lực không đổi, phương pháp điểm giữa cho kết quả chính xác, còn vị trí theo Euler nhỏ hơn một lượng $F_0 t\,\Delta t/(2m)$.
 
-@fig:euler-steps cho thấy các bước Euler so với nghiệm chính xác, và @fig:euler-error cho thấy sai số phụ thuộc vào bước như thế nào. Khi giảm bước một nửa, sai số của phương pháp Euler tại một thời điểm cố định giảm 2 lần, còn sai số của phương pháp điểm giữa giảm 4 lần. Phương pháp Euler là phương pháp bậc một và phương pháp điểm giữa là phương pháp bậc hai (math3:N1, Chương 13). Với $h = \qty{0.1}{s}$, sai số của tốc độ tại $t = \qty{2}{s}$ là \qty{0.14}{m/s} với Euler và \qty{0.0049}{m/s} với phương pháp điểm giữa. Phương pháp điểm giữa cần tính lực hai lần cho mỗi bước thay vì một lần, nhưng với cùng sai số nó cần ít bước hơn nhiều.
+@fig:euler-steps cho thấy các bước Euler so với nghiệm chính xác, và @fig:euler-error cho thấy sai số phụ thuộc vào bước như thế nào. Khi giảm bước một nửa, sai số của phương pháp Euler tại một thời điểm cố định giảm 2 lần, còn sai số của phương pháp điểm giữa giảm 4 lần. Phương pháp Euler là phương pháp bậc một và phương pháp điểm giữa là phương pháp bậc hai (math3:N1, Chương 13). Với $\Delta t = \qty{0.1}{s}$, sai số của tốc độ tại $t = \qty{2}{s}$ là \qty{0.14}{m/s} với Euler và \qty{0.0049}{m/s} với phương pháp điểm giữa. Phương pháp điểm giữa cần tính lực hai lần cho mỗi bước thay vì một lần, nhưng với cùng sai số nó cần ít bước hơn nhiều.
 
 ::: figure fig:euler-steps {fig=m1-03-euler-steps width=0.9 alt="Speed against time from 0 to 3 seconds for the rounded sprinter model. The exact curve rises toward 10 metres per second. Euler points with a step of 0.5 seconds lie above the curve, and points with a step of 0.1 seconds lie close to it. Midpoint points with a step of 0.5 seconds lie almost on the curve."}
-Phương pháp Euler cho mô hình chạy nước rút đã làm tròn, $F/m = \qty{10}{m/s^2} - v/(\qty{1.0}{s})$, từ trạng thái nghỉ. Đường liền là tốc độ chính xác. Các bước Euler với $h$ = \qty{0.5}{s} vượt lên trên đường cong, và các bước \qty{0.1}{s} nằm gần nó. Các bước điểm giữa \qty{0.5}{s} nằm gần đường cong xấp xỉ như các bước Euler \qty{0.1}{s}, với số lần tính lực ít hơn một nửa.
+Phương pháp Euler cho mô hình chạy nước rút đã làm tròn, $F/m = \qty{10}{m/s^2} - v/(\qty{1.0}{s})$, từ trạng thái nghỉ. Đường liền là tốc độ chính xác. Các bước Euler với $\Delta t$ = \qty{0.5}{s} vượt lên trên đường cong, và các bước \qty{0.1}{s} nằm gần nó. Các bước điểm giữa \qty{0.5}{s} nằm gần đường cong xấp xỉ như các bước Euler \qty{0.1}{s}, với số lần tính lực ít hơn một nửa.
 :::
 
 ::: figure fig:euler-error {fig=m1-03-euler-error width=0.8 alt="Log-log plot of the error of the speed at 2 seconds against the step from 0.0125 to 0.4 seconds. The Euler points lie on a line of slope 1 and the midpoint points on a steeper line of slope 2, below the Euler line."}
-Sai số của tốc độ tại $t$ = \qty{2}{s} theo bước $h$, với mô hình của @fig:euler-steps, tính bằng `newton1d`. Sai số Euler giảm theo $h$ (hệ số góc 1) và sai số điểm giữa giảm theo $h^2$ (hệ số góc 2). Tại $h$ = \qty{0.1}{s} hai sai số là \qty{0.14}{m/s} và \qty{0.0049}{m/s}.
+Sai số của tốc độ tại $t$ = \qty{2}{s} theo bước $\Delta t$, với mô hình của @fig:euler-steps, tính bằng `newton1d`. Sai số Euler giảm theo $\Delta t$ (hệ số góc 1) và sai số điểm giữa giảm theo $(\Delta t)^2$ (hệ số góc 2). Tại $\Delta t$ = \qty{0.1}{s} hai sai số là \qty{0.14}{m/s} và \qty{0.0049}{m/s}.
 :::
 
 ::: check chk:equations-of-motion
 1. Một lực không đổi \qty{6.0}{N} tác dụng lên một vật \qty{2.0}{kg} đứng yên, bắt đầu từ $t = 0$. Tìm vận tốc và vị trí của vật tại $t = \qty{3.0}{s}$.
 2. Trong mô hình vận động viên chạy nước rút, tốc độ tại $t = \tau$ bằng bao nhiêu phần của $v_\text{max}$?
-3. Một bước Euler với $h = \qty{0.2}{s}$ bắt đầu với $x = \qty{1.0}{m}$, $v = \qty{2.0}{m/s}$ và $a = \qty{-3.0}{m/s^2}$. Sau bước đó $x$ và $v$ bằng bao nhiêu?
+3. Một bước Euler với $\Delta t = \qty{0.2}{s}$ bắt đầu với $x = \qty{1.0}{m}$, $v = \qty{2.0}{m/s}$ và $a = \qty{-3.0}{m/s^2}$. Sau bước đó $x$ và $v$ bằng bao nhiêu?
 :::

@@ -40,7 +40,7 @@ title: Solutions
 ::: answer chk:free-body-diagrams
 1. Only the weight $m\mathbf{g}$, down. No force acts along the velocity: the ball keeps its horizontal velocity because no force changes it.
 2. \qty{2.0}{N}, toward the hand. It is the pair of the push of block 1 on block 2.
-3. $a = (1.0/5.0) \times \const[3]{g_n} = \qty{1.96}{m/s^2}$, and $T = (2 \times 2.0 \times 3.0/5.0) \times 9.81\ \mathrm{N} = \qty{23.5}{N}$.
+3. $a = (1.0/5.0) \times \const[3]{g_n} = \qty{1.96}{m/s^2}$, and $F_T = (2 \times \qty{2.0}{kg} \times \qty{3.0}{kg}/\qty{5.0}{kg}) \times \const[3]{g_n} = \qty{23.5}{N}$.
 :::
 
 ::: answer chk:equations-of-motion
@@ -96,7 +96,7 @@ Components: $F_{\text{net},x} = 6.0 + 8.0\cos 60^\circ = \qty{10.0}{N}$ and $F_{
 :::
 
 ::: solution exr:stop-car
-From $v^2 = v_0^2 + 2a_x\Delta x$ with $v = 0$: $a_x = -25^2/(2 \times 50) = \qty{-6.25}{m/s^2}$. The time is $t = 25/6.25 = \qty{4.0}{s}$. The free-body diagram is that of @fig:car-braking-fbd: the friction is the net force, $f = 1500 \times 6.25 = \qty{9375}{N}$, or \qty{9.4}{kN}.
+From $v^2 = v_0^2 + 2a_x\Delta x$ with $v = 0$: $a_x = -25^2/(2 \times 50) = \qty{-6.25}{m/s^2}$. The time is $t = 25/6.25 = \qty{4.0}{s}$. The free-body diagram is that of @fig:car-braking-fbd: the friction is the net force, $F_f = 1500 \times 6.25 = \qty{9375}{N}$, or \qty{9.4}{kN}.
 :::
 
 ::: answer exr:block-pulled-angle
@@ -112,7 +112,7 @@ The forces on the block are the weight $mg = \qty{49.1}{N}$ down, the normal for
 :::
 
 ::: solution exr:lift-scale-rope
-(a) The car and the person, \qty{500}{kg}, have two forces on them: the cable, \qty{5500}{N} up, and the weight, $\qty{500}{kg} \times \const[3]{g_n} = \qty{4905}{N}$ down. So $a_y = (5500 - 4905)/500 = \qty{1.19}{m/s^2}$. (b) On the person act the weight, \qty{589}{N} down, and the normal force of the scale up. Then $F_N = \qty{60}{kg} \times (\const[3]{g_n} + \qty{1.19}{m/s^2}) = \qty{660}{N}$, and the scale reads $660/9.81 = \qty{67.3}{kg}$. (c) The scale reads \qty{60}{kg} when $a_y = 0$, so when the tension equals the total weight, \qty{4905}{N}.
+(a) The car and the person, \qty{500}{kg}, have two forces on them: the cable, \qty{5500}{N} up, and the weight, $\qty{500}{kg} \times \const[3]{g_n} = \qty{4905}{N}$ down. So $a_y = (5500 - 4905)/500 = \qty{1.19}{m/s^2}$. (b) On the person act the weight, \qty{589}{N} down, and the normal force of the scale up. Then $F_N = \qty{60}{kg} \times (\const[3]{g_n} + \qty{1.19}{m/s^2}) = \qty{660}{N}$, and the scale reads $\qty{660}{N}/\const[3]{g_n} = \qty{67.3}{kg}$. (c) The scale reads \qty{60}{kg} when $a_y = 0$, so when the tension equals the total weight, \qty{4905}{N}.
 :::
 
 ::: answer exr:jump-force
@@ -136,7 +136,7 @@ Assume a mass of \qty{70}{kg}, a crouch of \qty{0.40}{m}, and a rise of the cent
 :::
 
 ::: solution exr:three-blocks
-(a) The whole system has \qty{6.0}{kg} and one horizontal external force, so $a = 12/6.0 = \qty{2.0}{m/s^2}$. The free-body diagram of the \qty{1.0}{kg} block has one horizontal force, the first string, so $T_1 = 1.0 \times 2.0 = \qty{2.0}{N}$. The second string pulls the \qty{1.0}{kg} and the \qty{2.0}{kg} blocks, so $T_2 = 3.0 \times 2.0 = \qty{6.0}{N}$. Check with the \qty{3.0}{kg} block: $12 - 6.0 = 3.0 \times 2.0$. (b) The acceleration is the same. Now the first string pulls the \qty{2.0}{kg} and the \qty{3.0}{kg} blocks: $T_1 = 5.0 \times 2.0 = \qty{10}{N}$. The second string pulls the \qty{3.0}{kg} block: $T_2 = \qty{6.0}{N}$. A string near the hand pulls more mass, so it has more tension.
+(a) The whole system has \qty{6.0}{kg} and one horizontal external force, so $a = 12/6.0 = \qty{2.0}{m/s^2}$. The free-body diagram of the \qty{1.0}{kg} block has one horizontal force, the first string, so $F_{T1} = 1.0 \times 2.0 = \qty{2.0}{N}$. The second string pulls the \qty{1.0}{kg} and the \qty{2.0}{kg} blocks, so $F_{T2} = 3.0 \times 2.0 = \qty{6.0}{N}$. Check with the \qty{3.0}{kg} block: $12 - 6.0 = 3.0 \times 2.0$. (b) The acceleration is the same. Now the first string pulls the \qty{2.0}{kg} and the \qty{3.0}{kg} blocks: $F_{T1} = 5.0 \times 2.0 = \qty{10}{N}$. The second string pulls the \qty{3.0}{kg} block: $F_{T2} = \qty{6.0}{N}$. A string near the hand pulls more mass, so it has more tension.
 :::
 
 ::: answer exr:atwood-rider
@@ -144,15 +144,15 @@ Assume a mass of \qty{70}{kg}, a crouch of \qty{0.40}{m}, and a rise of the cent
 :::
 
 ::: solution exr:atwood-rider
-(a) By @eq:atwood-a with $m_1 = \qty{1.0}{kg}$ and $m_2 = \qty{1.10}{kg}$, $a = (0.10/2.10) \times \const[3]{g_n} = \qty{0.467}{m/s^2}$. The left mass gives $T = m_1(g + a) = 1.0 \times 10.28 = \qty{10.28}{N}$. (b) The rider has its weight \qty{0.981}{N} down and the push $N$ of the mass up, and it goes down with $a$: $0.981 - N = 0.10 \times 0.467$, so $N = \qty{0.934}{N}$. (c) $v = \sqrt{2ad} = \sqrt{2 \times 0.467 \times 0.40} = \qty{0.61}{m/s}$. Then the two masses are equal, the net force on each is zero, and they move on at \qty{0.61}{m/s} by the first law. Atwood used this to test the first law and to measure the speed.
+(a) By @eq:atwood-a with $m_1 = \qty{1.0}{kg}$ and $m_2 = \qty{1.10}{kg}$, $a = (0.10/2.10) \times \const[3]{g_n} = \qty{0.467}{m/s^2}$. The left mass gives $F_T = m_1(g + a) = 1.0 \times 10.28 = \qty{10.28}{N}$. (b) The rider has its weight \qty{0.981}{N} down and the push $N$ of the mass up, and it goes down with $a$: $0.981 - N = 0.10 \times 0.467$, so $N = \qty{0.934}{N}$. (c) $v = \sqrt{2ad} = \sqrt{2 \times 0.467 \times 0.40} = \qty{0.61}{m/s}$. Then the two masses are equal, the net force on each is zero, and they move on at \qty{0.61}{m/s} by the first law. Atwood used this to test the first law and to measure the speed.
 :::
 
 ::: answer exr:atwood-table
-$a = m_2g/(m_1 + m_2)$ and $T = m_1m_2g/(m_1 + m_2)$; for (d), \qty{1.96}{m/s^2} and \qty{3.92}{N}.
+$a = m_2g/(m_1 + m_2)$ and $F_T = m_1m_2g/(m_1 + m_2)$; for (d), \qty{1.96}{m/s^2} and \qty{3.92}{N}.
 :::
 
 ::: solution exr:atwood-table
-(a) On $m_1$: the weight and the normal force cancel, and the tension $T$ pulls it toward the pulley. On $m_2$: $T$ up and $m_2g$ down. The string does not stretch, so the two accelerations have the same size $a$: $m_1$ toward the edge and $m_2$ down. (b) $T = m_1a$ and $m_2g - T = m_2a$. Add them: $m_2 g = (m_1 + m_2)a$. Then $T = m_1a$. (c) For $m_1 = 0$, $a = g$ and $T = 0$: $m_2$ falls freely. For $m_2 = 0$, $a = 0$: nothing pulls. For $m_1 \gg m_2$, $a \approx (m_2/m_1)g$ is small and $T \approx m_2g$: the hanging mass hardly moves and the string holds its weight. (d) $a = 0.50 \times \const[3]{g_n}/2.50 = \qty{1.96}{m/s^2}$ and $T = 2.0 \times 1.96 = \qty{3.92}{N}$.
+(a) On $m_1$: the weight and the normal force cancel, and the tension $F_T$ pulls it toward the pulley. On $m_2$: $F_T$ up and $m_2g$ down. The string does not stretch, so the two accelerations have the same size $a$: $m_1$ toward the edge and $m_2$ down. (b) $F_T = m_1a$ and $m_2g - F_T = m_2a$. Add them: $m_2 g = (m_1 + m_2)a$. Then $F_T = m_1a$. (c) For $m_1 = 0$, $a = g$ and $F_T = 0$: $m_2$ falls freely. For $m_2 = 0$, $a = 0$: nothing pulls. For $m_1 \gg m_2$, $a \approx (m_2/m_1)g$ is small and $F_T \approx m_2g$: the hanging mass hardly moves and the string holds its weight. (d) $a = 0.50 \times \const[3]{g_n}/2.50 = \qty{1.96}{m/s^2}$ and $F_T = 2.0 \times 1.96 = \qty{3.92}{N}$.
 :::
 
 ::: answer exr:chain-table
@@ -180,11 +180,11 @@ Separate the variables: $\mathrm{d}v/v^2 = -(b/m)\,\mathrm{d}t$. Write the time 
 :::
 
 ::: answer exr:euler-midpoint
-(a) \qty{6.51}{m/s} against \qty{6.32}{m/s}. (b) Euler needs $h = \qty{0.00625}{s}$, and the midpoint method $h = \qty{0.1}{s}$. (c) Euler 320 times, the midpoint method 40 times.
+(a) \qty{6.51}{m/s} against \qty{6.32}{m/s}. (b) Euler needs $\Delta t = \qty{0.00625}{s}$, and the midpoint method $\Delta t = \qty{0.1}{s}$. (c) Euler 320 times, the midpoint method 40 times.
 :::
 
 ::: solution exr:euler-midpoint
-(a) Each Euler step multiplies $10 - v$ by $0.9$, so $v_{10} = 10(1 - 0.9^{10}) = \qty{6.51}{m/s}$. The exact value is $10(1 - e^{-1}) = \qty{6.32}{m/s}$, so Euler is 3 percent high. (b) The Euler errors at \qty{2.0}{s} are 0.138, 0.068, 0.034, 0.017 and \qty{0.0085}{m/s} for $h$ = 0.1, 0.05, 0.025, 0.0125 and \qty{0.00625}{s}. The midpoint error is \qty{0.0049}{m/s} at $h = \qty{0.1}{s}$, and \qty{0.021}{m/s} at \qty{0.2}{s}. (c) Euler makes 320 steps with one force each. The midpoint method makes 20 steps with two forces each. For a smaller error the gap grows, because the Euler error falls as $h$ and the midpoint error as $h^2$.
+(a) Each Euler step multiplies $10 - v$ by $0.9$, so $v_{10} = 10(1 - 0.9^{10}) = \qty{6.51}{m/s}$. The exact value is $10(1 - e^{-1}) = \qty{6.32}{m/s}$, so Euler is 3 percent high. (b) The Euler errors at \qty{2.0}{s} are 0.138, 0.068, 0.034, 0.017 and \qty{0.0085}{m/s} for $\Delta t$ = 0.1, 0.05, 0.025, 0.0125 and \qty{0.00625}{s}. The midpoint error is \qty{0.0049}{m/s} at $\Delta t = \qty{0.1}{s}$, and \qty{0.021}{m/s} at \qty{0.2}{s}. (c) Euler makes 320 steps with one force each. The midpoint method makes 20 steps with two forces each. For a smaller error the gap grows, because the Euler error falls as $\Delta t$ and the midpoint error as $(\Delta t)^2$.
 :::
 
 ::: answer exr:bolt-splits
@@ -206,17 +206,17 @@ The pull is about \qty{3.5}{kN}, so the rope holds if the start is smooth. A jer
 :::
 
 ::: solution exr:tow-rope
-The free-body diagram of the car has the weight, the normal force of the road, the rolling friction (down the road) and the pull of the rope (up the road). Take $x$ up the road. The acceleration is $1.4/3 = \qty{0.47}{m/s^2}$. Along $x$: $T - mg\sin 10^\circ - 0.015\,mg\cos 10^\circ = ma$. The three terms are \qty{2.56}{kN}, \qty{0.22}{kN} and \qty{0.70}{kN}, so $T = \qty{3.5}{kN}$, about 70 percent of the rating. The driver must start with the rope already tight. If the rope is slack and the tow car moves at \qty{1}{m/s} when it goes tight, the rope must give the car this speed in the few centimetres that it stretches. For \qty{5}{cm} the mean acceleration is $v^2/(2d) = \qty{10}{m/s^2}$, which needs about \qty{15}{kN}.
+The free-body diagram of the car has the weight, the normal force of the road, the rolling friction (down the road) and the pull of the rope (up the road). Take $x$ up the road. The acceleration is $1.4/3 = \qty{0.47}{m/s^2}$. Along $x$: $F_T - mg\sin 10^\circ - 0.015\,mg\cos 10^\circ = ma$. The three terms are \qty{2.56}{kN}, \qty{0.22}{kN} and \qty{0.70}{kN}, so $F_T = \qty{3.5}{kN}$, about 70 percent of the rating. The driver must start with the rope already tight. If the rope is slack and the tow car moves at \qty{1}{m/s} when it goes tight, the rope must give the car this speed in the few centimetres that it stretches. For \qty{5}{cm} the mean acceleration is $v^2/(2d) = \qty{10}{m/s^2}$, which needs about \qty{15}{kN}.
 :::
 
 ::: answer exr:cart-lab-predict
-(a) $\qty{3.18}{m/s^2} \pm \qty{0.06}{m/s^2}$. (b) The uncertainty of $M$: \qty{0.055}{m/s^2}, against \qty{0.025}{m/s^2} from $f$. (c) \qty{2.65}{N}, less than the weight of \qty{3.92}{N}.
+(a) $\qty{3.18}{m/s^2} \pm \qty{0.06}{m/s^2}$. (b) The uncertainty of $M$: \qty{0.055}{m/s^2}, against \qty{0.025}{m/s^2} from $F_f$. (c) \qty{2.65}{N}, less than the weight of \qty{3.92}{N}.
 :::
 
 ::: solution exr:cart-lab-predict
-(a) By @eq:lab-cart, $a = (m_h g - f)/M = (\qty{0.400}{kg} \times \const[3]{g_n} - \qty{0.09}{N}) / \qty{1.207}{kg} = \qty{3.834}{N} / \qty{1.207}{kg} = \qty{3.18}{m/s^2}$.
+(a) By @eq:lab-cart, $a = (m_h g - F_f)/M = (\qty{0.400}{kg} \times \const[3]{g_n} - \qty{0.09}{N}) / \qty{1.207}{kg} = \qty{3.834}{N} / \qty{1.207}{kg} = \qty{3.18}{m/s^2}$.
 
-(b) The uncertainty of $M$ is 1.7 percent of $M$, and it gives $3.18 \times 0.017 = \qty{0.055}{m/s^2}$. The uncertainty of $f$ gives $\qty{0.03}{N} / \qty{1.207}{kg} = \qty{0.025}{m/s^2}$. Added in quadrature, the two give \qty{0.06}{m/s^2}, and most of it comes from $M$. The two results of the fit are not independent: a fit with a steeper line also has a lower intercept. With this correlation the fit gives \qty{0.035}{m/s^2}. The prediction is also outside the range of the data, which ends at \qty{0.300}{kg}, so it tests the straight line.
+(b) The uncertainty of $M$ is 1.7 percent of $M$, and it gives $3.18 \times 0.017 = \qty{0.055}{m/s^2}$. The uncertainty of $F_f$ gives $\qty{0.03}{N} / \qty{1.207}{kg} = \qty{0.025}{m/s^2}$. Added in quadrature, the two give \qty{0.06}{m/s^2}, and most of it comes from $M$. The two results of the fit are not independent: a fit with a steeper line also has a lower intercept. With this correlation the fit gives \qty{0.035}{m/s^2}. The prediction is also outside the range of the data, which ends at \qty{0.300}{kg}, so it tests the straight line.
 
-(c) The second law for the bag, with the axis down, is $m_h g - T = m_h a$. So $T = m_h (g - a) = \qty{0.400}{kg} \times (\const[3]{g_n} - \qty{3.18}{m/s^2}) = \qty{2.65}{N}$. The weight of the bag is \qty{3.92}{N}. The tension is smaller, because the bag accelerates down: if $T$ were equal to its weight, the net force on the bag would be zero.
+(c) The second law for the bag, with the axis down, is $m_h g - F_T = m_h a$. So $F_T = m_h (g - a) = \qty{0.400}{kg} \times (\const[3]{g_n} - \qty{3.18}{m/s^2}) = \qty{2.65}{N}$. The weight of the bag is \qty{3.92}{N}. The tension is smaller, because the bag accelerates down: if $F_T$ were equal to its weight, the net force on the bag would be zero.
 :::

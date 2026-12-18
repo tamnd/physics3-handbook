@@ -36,7 +36,7 @@ def motion_needs_force(a, b):
                 label=rf"{v:.0f}\ \mathrm{{m/s}}", pos="above", at=0.5)
     c = (3.45, 0.3)
     fbd(b, c, [((0, -0.75), r"\mathbf{F}_g", "right"), ((0, 0.75), r"\mathbf{F}_N", "left"),
-               ((-0.6, 0), r"\mathbf{f}", "below")])
+               ((-0.6, 0), r"\mathbf{F}_f", "below")])
     b.view(-0.3, 4.6, -0.7, 1.8)
     b.caption = "the forces after the push"
 

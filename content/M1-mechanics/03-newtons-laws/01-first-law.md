@@ -30,6 +30,10 @@ In an inertial frame of reference, a body on which the net force is zero moves w
 
 The statement above is **Newton's first law**. It uses the words "inertial frame", which we define next, and "net force", the sum of all the forces on the body, which @sec:force-and-mass defines.
 
+::: lean law:newton-first
+Lean states the first law for a body whose position $\mathbf{r}(t)$ has the velocity $\mathbf{v}(t)$ as its derivative at each time: if the net force is zero at all times, then $\mathbf{v}(t) = \mathbf{v}(0)$. The positions are vectors of any real normed space, so the statement holds in one, two or three dimensions. Lean also proves that the second law of @sec:second-law with a mass $m > 0$ gives the first law. The inertial frame is not a part of the statement. Lean takes the position and the velocity that an inertial frame measures, and experiments, not Lean, show that such frames exist.
+:::
+
 ## Inertial frames
 
 A velocity is always measured relative to a frame of reference: a set of axes and clocks fixed to some body, such as the ground or a car (Chapter 2 of this volume). The first law cannot hold in every frame. @fig:inertial-and-not shows why. A puck slides on smooth ice with nothing that pushes it sideways. Seen from the ground, it moves in a straight line at a constant speed, as the first law says. Seen from a turntable that turns above the ice, the same puck moves on a curve. In the frame of the turntable the velocity of the puck changes, but no body pushes the puck. The change comes from the turning of the frame, not from a force.

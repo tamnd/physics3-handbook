@@ -35,7 +35,7 @@ def _block_scene(c):
 def _block_forces(scale: float = 0.05):
     fg = M_BLOCK * G
     return [((0, -scale * fg), r"\mathbf{F}_g", "right"), ((0, scale * fg), r"\mathbf{F}_N", "right"),
-            ((scale * T_BLOCK * 1.6, 0), r"\mathbf{T}", "above"), ((-scale * F_BLOCK * 1.6, 0), r"\mathbf{f}",
+            ((scale * T_BLOCK * 1.6, 0), r"\mathbf{F}_T", "above"), ((-scale * F_BLOCK * 1.6, 0), r"\mathbf{F}_f",
                                                                   "above")]
 
 
@@ -63,7 +63,7 @@ def fbd_method(p1, p2, p3, p4, p5):
     fbd(p4, (0, 0), _block_forces())
     p4.view(-1.2, 1.2, -1.1, 1.1)
     p4.caption = "the axes"
-    p5.label((0, 0.35), r"x:\ T - f = ma", pos="center")
+    p5.label((0, 0.35), r"x:\ F_T - F_f = ma", pos="center")
     p5.label((0, -0.35), r"y:\ F_N - F_g = 0", pos="center")
     p5.view(-1.2, 1.2, -1.1, 1.1)
     p5.caption = "the law"
@@ -143,8 +143,8 @@ def atwood_machine(a, b, c):
     a.caption = "the machine"
     # (b) the two free-body diagrams, 0.08 drawing units per newton
     s = 0.08
-    fbd(b, (-0.7, 1.4), [((0, s * ten), r"\mathbf{T}", "left"), ((0, -s * m1 * G), r"m_1\mathbf{g}", "left")])
-    fbd(b, (0.7, 1.4), [((0, s * ten), r"\mathbf{T}", "left"), ((0, -s * m2 * G), r"m_2\mathbf{g}", "left")])
+    fbd(b, (-0.7, 1.4), [((0, s * ten), r"\mathbf{F}_T", "left"), ((0, -s * m1 * G), r"m_1\mathbf{g}", "left")])
+    fbd(b, (0.7, 1.4), [((0, s * ten), r"\mathbf{F}_T", "left"), ((0, -s * m2 * G), r"m_2\mathbf{g}", "left")])
     b.label((-0.7, 1.4 + s * ten), r"10.70\ \text{N}", pos="above", size="footnotesize")
     b.label((0.7, 1.4 + s * ten), r"10.70\ \text{N}", pos="above", size="footnotesize")
     b.label((-0.7, 1.4 - s * m1 * G), r"9.81\ \text{N}", pos="below", size="footnotesize")

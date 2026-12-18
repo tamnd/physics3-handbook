@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/M1-mechanics/03-newtons-laws/solutions.md
-source_hash: "748c80d0"
+source_hash: "bbd481ab"
 translator: agent:m1ch03
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ reviewed_by: ""
 ::: answer chk:free-body-diagrams
 1. Chỉ có trọng lực $m\mathbf{g}$, hướng xuống. Không có lực nào tác dụng theo hướng vận tốc: quả bóng giữ vận tốc nằm ngang vì không có lực nào làm thay đổi nó.
 2. \qty{2.0}{N}, hướng về phía bàn tay. Đây là lực cặp với lực đẩy của khối 1 lên khối 2.
-3. $a = (1{,}0/5{,}0) \times \const[3]{g_n} = \qty{1.96}{m/s^2}$, và $T = (2 \times 2{,}0 \times 3{,}0/5{,}0) \times 9{,}81\ \mathrm{N} = \qty{23.5}{N}$.
+3. $a = (1{,}0/5{,}0) \times \const[3]{g_n} = \qty{1.96}{m/s^2}$, và $F_T = (2 \times \qty{2.0}{kg} \times \qty{3.0}{kg}/\qty{5.0}{kg}) \times \const[3]{g_n} = \qty{23.5}{N}$.
 :::
 
 ::: answer chk:equations-of-motion
@@ -100,7 +100,7 @@ Các thành phần: $F_{\text{net},x} = 6{,}0 + 8{,}0\cos 60^\circ = \qty{10.0}{
 :::
 
 ::: solution exr:stop-car
-Từ $v^2 = v_0^2 + 2a_x\Delta x$ với $v = 0$: $a_x = -25^2/(2 \times 50) = \qty{-6.25}{m/s^2}$. Thời gian hãm là $t = 25/6{,}25 = \qty{4.0}{s}$. Giản đồ lực giống như trên @fig:car-braking-fbd: lực ma sát chính là hợp lực, $f = 1500 \times 6{,}25 = \qty{9375}{N}$, tức \qty{9.4}{kN}.
+Từ $v^2 = v_0^2 + 2a_x\Delta x$ với $v = 0$: $a_x = -25^2/(2 \times 50) = \qty{-6.25}{m/s^2}$. Thời gian hãm là $t = 25/6{,}25 = \qty{4.0}{s}$. Giản đồ lực giống như trên @fig:car-braking-fbd: lực ma sát chính là hợp lực, $F_f = 1500 \times 6{,}25 = \qty{9375}{N}$, tức \qty{9.4}{kN}.
 :::
 
 ::: answer exr:block-pulled-angle
@@ -116,7 +116,7 @@ Các lực tác dụng lên khối là trọng lực $mg = \qty{49.1}{N}$ hướ
 :::
 
 ::: solution exr:lift-scale-rope
-(a) Buồng và người, tổng cộng \qty{500}{kg}, chịu hai lực: lực căng của cáp, \qty{5500}{N} hướng lên, và trọng lực, $\qty{500}{kg} \times \const[3]{g_n} = \qty{4905}{N}$ hướng xuống. Vậy $a_y = (5500 - 4905)/500 = \qty{1.19}{m/s^2}$. (b) Người chịu trọng lực \qty{589}{N} hướng xuống và phản lực pháp tuyến của cân hướng lên. Khi đó $F_N = \qty{60}{kg} \times (\const[3]{g_n} + \qty{1.19}{m/s^2}) = \qty{660}{N}$, và cân chỉ $660/9{,}81 = \qty{67.3}{kg}$. (c) Cân chỉ \qty{60}{kg} khi $a_y = 0$, tức là khi lực căng bằng tổng trọng lượng, \qty{4905}{N}.
+(a) Buồng và người, tổng cộng \qty{500}{kg}, chịu hai lực: lực căng của cáp, \qty{5500}{N} hướng lên, và trọng lực, $\qty{500}{kg} \times \const[3]{g_n} = \qty{4905}{N}$ hướng xuống. Vậy $a_y = (5500 - 4905)/500 = \qty{1.19}{m/s^2}$. (b) Người chịu trọng lực \qty{589}{N} hướng xuống và phản lực pháp tuyến của cân hướng lên. Khi đó $F_N = \qty{60}{kg} \times (\const[3]{g_n} + \qty{1.19}{m/s^2}) = \qty{660}{N}$, và cân chỉ $\qty{660}{N}/\const[3]{g_n} = \qty{67.3}{kg}$. (c) Cân chỉ \qty{60}{kg} khi $a_y = 0$, tức là khi lực căng bằng tổng trọng lượng, \qty{4905}{N}.
 :::
 
 ::: answer exr:jump-force
@@ -140,7 +140,7 @@ Giả sử khối lượng là \qty{70}{kg}, độ hạ người khi khuỵu là
 :::
 
 ::: solution exr:three-blocks
-(a) Cả hệ có khối lượng \qty{6.0}{kg} và một ngoại lực nằm ngang, nên $a = 12/6{,}0 = \qty{2.0}{m/s^2}$. Giản đồ lực của khối \qty{1.0}{kg} có một lực nằm ngang là lực của sợi dây thứ nhất, nên $T_1 = 1{,}0 \times 2{,}0 = \qty{2.0}{N}$. Sợi dây thứ hai kéo khối \qty{1.0}{kg} và khối \qty{2.0}{kg}, nên $T_2 = 3{,}0 \times 2{,}0 = \qty{6.0}{N}$. Kiểm tra với khối \qty{3.0}{kg}: $12 - 6{,}0 = 3{,}0 \times 2{,}0$. (b) Gia tốc vẫn như cũ. Bây giờ sợi dây thứ nhất kéo khối \qty{2.0}{kg} và khối \qty{3.0}{kg}: $T_1 = 5{,}0 \times 2{,}0 = \qty{10}{N}$. Sợi dây thứ hai kéo khối \qty{3.0}{kg}: $T_2 = \qty{6.0}{N}$. Sợi dây gần bàn tay kéo nhiều khối lượng hơn, nên lực căng của nó lớn hơn.
+(a) Cả hệ có khối lượng \qty{6.0}{kg} và một ngoại lực nằm ngang, nên $a = 12/6{,}0 = \qty{2.0}{m/s^2}$. Giản đồ lực của khối \qty{1.0}{kg} có một lực nằm ngang là lực của sợi dây thứ nhất, nên $F_{T1} = 1{,}0 \times 2{,}0 = \qty{2.0}{N}$. Sợi dây thứ hai kéo khối \qty{1.0}{kg} và khối \qty{2.0}{kg}, nên $F_{T2} = 3{,}0 \times 2{,}0 = \qty{6.0}{N}$. Kiểm tra với khối \qty{3.0}{kg}: $12 - 6{,}0 = 3{,}0 \times 2{,}0$. (b) Gia tốc vẫn như cũ. Bây giờ sợi dây thứ nhất kéo khối \qty{2.0}{kg} và khối \qty{3.0}{kg}: $F_{T1} = 5{,}0 \times 2{,}0 = \qty{10}{N}$. Sợi dây thứ hai kéo khối \qty{3.0}{kg}: $F_{T2} = \qty{6.0}{N}$. Sợi dây gần bàn tay kéo nhiều khối lượng hơn, nên lực căng của nó lớn hơn.
 :::
 
 ::: answer exr:atwood-rider
@@ -148,15 +148,15 @@ Giả sử khối lượng là \qty{70}{kg}, độ hạ người khi khuỵu là
 :::
 
 ::: solution exr:atwood-rider
-(a) Theo @eq:atwood-a với $m_1 = \qty{1.0}{kg}$ và $m_2 = \qty{1.10}{kg}$, $a = (0.10/2.10) \times \const[3]{g_n} = \qty{0.467}{m/s^2}$. Vật bên trái cho $T = m_1(g + a) = 1{,}0 \times 10{,}28 = \qty{10.28}{N}$. (b) Gia trọng chịu trọng lực \qty{0.981}{N} hướng xuống và lực đẩy $N$ của vật hướng lên, và nó đi xuống với gia tốc $a$: $0{,}981 - N = 0{,}10 \times 0{,}467$, nên $N = \qty{0.934}{N}$. (c) $v = \sqrt{2ad} = \sqrt{2 \times 0{,}467 \times 0{,}40} = \qty{0.61}{m/s}$. Sau đó hai vật có khối lượng bằng nhau, hợp lực lên mỗi vật bằng không, và theo định luật 1 chúng tiếp tục chuyển động với \qty{0.61}{m/s}. Atwood đã dùng cách này để kiểm tra định luật 1 và để đo tốc độ.
+(a) Theo @eq:atwood-a với $m_1 = \qty{1.0}{kg}$ và $m_2 = \qty{1.10}{kg}$, $a = (0.10/2.10) \times \const[3]{g_n} = \qty{0.467}{m/s^2}$. Vật bên trái cho $F_T = m_1(g + a) = 1{,}0 \times 10{,}28 = \qty{10.28}{N}$. (b) Gia trọng chịu trọng lực \qty{0.981}{N} hướng xuống và lực đẩy $N$ của vật hướng lên, và nó đi xuống với gia tốc $a$: $0{,}981 - N = 0{,}10 \times 0{,}467$, nên $N = \qty{0.934}{N}$. (c) $v = \sqrt{2ad} = \sqrt{2 \times 0{,}467 \times 0{,}40} = \qty{0.61}{m/s}$. Sau đó hai vật có khối lượng bằng nhau, hợp lực lên mỗi vật bằng không, và theo định luật 1 chúng tiếp tục chuyển động với \qty{0.61}{m/s}. Atwood đã dùng cách này để kiểm tra định luật 1 và để đo tốc độ.
 :::
 
 ::: answer exr:atwood-table
-$a = m_2g/(m_1 + m_2)$ và $T = m_1m_2g/(m_1 + m_2)$; với câu (d), \qty{1.96}{m/s^2} và \qty{3.92}{N}.
+$a = m_2g/(m_1 + m_2)$ và $F_T = m_1m_2g/(m_1 + m_2)$; với câu (d), \qty{1.96}{m/s^2} và \qty{3.92}{N}.
 :::
 
 ::: solution exr:atwood-table
-(a) Với $m_1$: trọng lực và phản lực pháp tuyến triệt tiêu nhau, và lực căng $T$ kéo nó về phía ròng rọc. Với $m_2$: $T$ hướng lên và $m_2g$ hướng xuống. Dây không giãn, nên hai gia tốc có cùng độ lớn $a$: $m_1$ hướng về phía mép bàn và $m_2$ hướng xuống. (b) $T = m_1a$ và $m_2g - T = m_2a$. Cộng hai phương trình: $m_2 g = (m_1 + m_2)a$. Sau đó $T = m_1a$. (c) Với $m_1 = 0$, $a = g$ và $T = 0$: $m_2$ rơi tự do. Với $m_2 = 0$, $a = 0$: không có gì kéo. Với $m_1 \gg m_2$, $a \approx (m_2/m_1)g$ nhỏ và $T \approx m_2g$: vật treo gần như không chuyển động và dây giữ trọng lượng của nó. (d) $a = 0.50 \times \const[3]{g_n}/2.50 = \qty{1.96}{m/s^2}$ và $T = 2{,}0 \times 1{,}96 = \qty{3.92}{N}$.
+(a) Với $m_1$: trọng lực và phản lực pháp tuyến triệt tiêu nhau, và lực căng $F_T$ kéo nó về phía ròng rọc. Với $m_2$: $F_T$ hướng lên và $m_2g$ hướng xuống. Dây không giãn, nên hai gia tốc có cùng độ lớn $a$: $m_1$ hướng về phía mép bàn và $m_2$ hướng xuống. (b) $F_T = m_1a$ và $m_2g - F_T = m_2a$. Cộng hai phương trình: $m_2 g = (m_1 + m_2)a$. Sau đó $F_T = m_1a$. (c) Với $m_1 = 0$, $a = g$ và $F_T = 0$: $m_2$ rơi tự do. Với $m_2 = 0$, $a = 0$: không có gì kéo. Với $m_1 \gg m_2$, $a \approx (m_2/m_1)g$ nhỏ và $F_T \approx m_2g$: vật treo gần như không chuyển động và dây giữ trọng lượng của nó. (d) $a = 0.50 \times \const[3]{g_n}/2.50 = \qty{1.96}{m/s^2}$ và $F_T = 2{,}0 \times 1{,}96 = \qty{3.92}{N}$.
 :::
 
 ::: answer exr:chain-table
@@ -184,11 +184,11 @@ Tách biến: $\mathrm{d}v/v^2 = -(b/m)\,\mathrm{d}t$. Đặt hằng số thời
 :::
 
 ::: answer exr:euler-midpoint
-(a) \qty{6.51}{m/s} so với \qty{6.32}{m/s}. (b) Euler cần $h = \qty{0.00625}{s}$, và phương pháp điểm giữa cần $h = \qty{0.1}{s}$. (c) Euler 320 lần, phương pháp điểm giữa 40 lần.
+(a) \qty{6.51}{m/s} so với \qty{6.32}{m/s}. (b) Euler cần $\Delta t = \qty{0.00625}{s}$, và phương pháp điểm giữa cần $\Delta t = \qty{0.1}{s}$. (c) Euler 320 lần, phương pháp điểm giữa 40 lần.
 :::
 
 ::: solution exr:euler-midpoint
-(a) Mỗi bước Euler nhân $10 - v$ với $0{,}9$, nên $v_{10} = 10(1 - 0{,}9^{10}) = \qty{6.51}{m/s}$. Giá trị chính xác là $10(1 - e^{-1}) = \qty{6.32}{m/s}$, nên Euler cao hơn 3 phần trăm. (b) Các sai số Euler tại \qty{2.0}{s} là 0,138, 0,068, 0,034, 0,017 và \qty{0.0085}{m/s} với $h$ = 0,1, 0,05, 0,025, 0,0125 và \qty{0.00625}{s}. Sai số điểm giữa là \qty{0.0049}{m/s} tại $h = \qty{0.1}{s}$, và \qty{0.021}{m/s} tại \qty{0.2}{s}. (c) Euler thực hiện 320 bước, mỗi bước tính lực một lần. Phương pháp điểm giữa thực hiện 20 bước, mỗi bước tính lực hai lần. Với sai số nhỏ hơn, khoảng cách này còn tăng, vì sai số Euler giảm theo $h$ còn sai số điểm giữa giảm theo $h^2$.
+(a) Mỗi bước Euler nhân $10 - v$ với $0{,}9$, nên $v_{10} = 10(1 - 0{,}9^{10}) = \qty{6.51}{m/s}$. Giá trị chính xác là $10(1 - e^{-1}) = \qty{6.32}{m/s}$, nên Euler cao hơn 3 phần trăm. (b) Các sai số Euler tại \qty{2.0}{s} là 0,138, 0,068, 0,034, 0,017 và \qty{0.0085}{m/s} với $\Delta t$ = 0,1, 0,05, 0,025, 0,0125 và \qty{0.00625}{s}. Sai số điểm giữa là \qty{0.0049}{m/s} tại $\Delta t = \qty{0.1}{s}$, và \qty{0.021}{m/s} tại \qty{0.2}{s}. (c) Euler thực hiện 320 bước, mỗi bước tính lực một lần. Phương pháp điểm giữa thực hiện 20 bước, mỗi bước tính lực hai lần. Với sai số nhỏ hơn, khoảng cách này còn tăng, vì sai số Euler giảm theo $\Delta t$ còn sai số điểm giữa giảm theo $(\Delta t)^2$.
 :::
 
 ::: answer exr:bolt-splits
@@ -210,17 +210,17 @@ Lực kéo khoảng \qty{3.5}{kN}, nên dây chịu được nếu khởi độn
 :::
 
 ::: solution exr:tow-rope
-Giản đồ lực của ô tô có trọng lực, phản lực pháp tuyến của mặt đường, ma sát lăn (hướng xuống dốc) và lực kéo của dây (hướng lên dốc). Chọn trục $x$ hướng lên dốc. Gia tốc là $1{,}4/3 = \qty{0.47}{m/s^2}$. Theo trục $x$: $T - mg\sin 10^\circ - 0{,}015\,mg\cos 10^\circ = ma$. Ba số hạng là \qty{2.56}{kN}, \qty{0.22}{kN} và \qty{0.70}{kN}, nên $T = \qty{3.5}{kN}$, khoảng 70 phần trăm giới hạn chịu lực của dây. Người lái xe kéo phải khởi động khi dây đã căng. Nếu dây chùng và xe kéo đang chạy \qty{1}{m/s} lúc dây căng ra, dây phải truyền cho ô tô tốc độ này trong vài xentimét mà nó giãn ra. Với \qty{5}{cm}, gia tốc trung bình là $v^2/(2d) = \qty{10}{m/s^2}$, và cần một lực khoảng \qty{15}{kN}.
+Giản đồ lực của ô tô có trọng lực, phản lực pháp tuyến của mặt đường, ma sát lăn (hướng xuống dốc) và lực kéo của dây (hướng lên dốc). Chọn trục $x$ hướng lên dốc. Gia tốc là $1{,}4/3 = \qty{0.47}{m/s^2}$. Theo trục $x$: $F_T - mg\sin 10^\circ - 0{,}015\,mg\cos 10^\circ = ma$. Ba số hạng là \qty{2.56}{kN}, \qty{0.22}{kN} và \qty{0.70}{kN}, nên $F_T = \qty{3.5}{kN}$, khoảng 70 phần trăm giới hạn chịu lực của dây. Người lái xe kéo phải khởi động khi dây đã căng. Nếu dây chùng và xe kéo đang chạy \qty{1}{m/s} lúc dây căng ra, dây phải truyền cho ô tô tốc độ này trong vài xentimét mà nó giãn ra. Với \qty{5}{cm}, gia tốc trung bình là $v^2/(2d) = \qty{10}{m/s^2}$, và cần một lực khoảng \qty{15}{kN}.
 :::
 
 ::: answer exr:cart-lab-predict
-(a) $\qty{3.18}{m/s^2} \pm \qty{0.06}{m/s^2}$. (b) Độ bất định của $M$: \qty{0.055}{m/s^2}, so với \qty{0.025}{m/s^2} từ $f$. (c) \qty{2.65}{N}, nhỏ hơn trọng lượng \qty{3.92}{N}.
+(a) $\qty{3.18}{m/s^2} \pm \qty{0.06}{m/s^2}$. (b) Độ bất định của $M$: \qty{0.055}{m/s^2}, so với \qty{0.025}{m/s^2} từ $F_f$. (c) \qty{2.65}{N}, nhỏ hơn trọng lượng \qty{3.92}{N}.
 :::
 
 ::: solution exr:cart-lab-predict
-(a) Theo @eq:lab-cart, $a = (m_h g - f)/M = (\qty{0.400}{kg} \times \const[3]{g_n} - \qty{0.09}{N}) / \qty{1.207}{kg} = \qty{3.834}{N} / \qty{1.207}{kg} = \qty{3.18}{m/s^2}$.
+(a) Theo @eq:lab-cart, $a = (m_h g - F_f)/M = (\qty{0.400}{kg} \times \const[3]{g_n} - \qty{0.09}{N}) / \qty{1.207}{kg} = \qty{3.834}{N} / \qty{1.207}{kg} = \qty{3.18}{m/s^2}$.
 
-(b) Độ bất định của $M$ bằng 1,7 phần trăm của $M$, và nó cho $3{,}18 \times 0{,}017 = \qty{0.055}{m/s^2}$. Độ bất định của $f$ cho $\qty{0.03}{N} / \qty{1.207}{kg} = \qty{0.025}{m/s^2}$. Cộng theo bình phương, hai độ bất định cho \qty{0.06}{m/s^2}, và phần lớn đến từ $M$. Hai kết quả của phép khớp không độc lập: một phép khớp có đường thẳng dốc hơn cũng có tung độ gốc thấp hơn. Khi tính đến tương quan này, phép khớp cho \qty{0.035}{m/s^2}. Dự đoán cũng nằm ngoài khoảng số liệu, vốn dừng ở \qty{0.300}{kg}, nên nó kiểm tra đường thẳng.
+(b) Độ bất định của $M$ bằng 1,7 phần trăm của $M$, và nó cho $3{,}18 \times 0{,}017 = \qty{0.055}{m/s^2}$. Độ bất định của $F_f$ cho $\qty{0.03}{N} / \qty{1.207}{kg} = \qty{0.025}{m/s^2}$. Cộng theo bình phương, hai độ bất định cho \qty{0.06}{m/s^2}, và phần lớn đến từ $M$. Hai kết quả của phép khớp không độc lập: một phép khớp có đường thẳng dốc hơn cũng có tung độ gốc thấp hơn. Khi tính đến tương quan này, phép khớp cho \qty{0.035}{m/s^2}. Dự đoán cũng nằm ngoài khoảng số liệu, vốn dừng ở \qty{0.300}{kg}, nên nó kiểm tra đường thẳng.
 
-(c) Định luật 2 cho túi, với trục hướng xuống, là $m_h g - T = m_h a$. Vậy $T = m_h (g - a) = \qty{0.400}{kg} \times (\const[3]{g_n} - \qty{3.18}{m/s^2}) = \qty{2.65}{N}$. Trọng lượng của túi là \qty{3.92}{N}. Lực căng nhỏ hơn, vì túi có gia tốc hướng xuống: nếu $T$ bằng trọng lượng của nó, hợp lực lên túi sẽ bằng không.
+(c) Định luật 2 cho túi, với trục hướng xuống, là $m_h g - F_T = m_h a$. Vậy $F_T = m_h (g - a) = \qty{0.400}{kg} \times (\const[3]{g_n} - \qty{3.18}{m/s^2}) = \qty{2.65}{N}$. Trọng lượng của túi là \qty{3.92}{N}. Lực căng nhỏ hơn, vì túi có gia tốc hướng xuống: nếu $F_T$ bằng trọng lượng của nó, hợp lực lên túi sẽ bằng không.
 :::

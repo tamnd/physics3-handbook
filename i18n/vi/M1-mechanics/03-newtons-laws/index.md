@@ -1,7 +1,7 @@
 ---
 title: Các định luật Newton
 source: content/M1-mechanics/03-newtons-laws/index.md
-source_hash: "6b72e2e3"
+source_hash: "c79d6773"
 translator: agent:m1ch03
 reviewed_by: ""
 ---

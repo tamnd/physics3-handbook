@@ -11,7 +11,7 @@ Before a physics course, most students hold ideas about force that are close to 
 :::
 
 ::: figure fig:misconception-motion-needs-force {fig=m1-03-misconception-motion-needs-force width=1}
-(a) The wrong picture: a forward "force of the push" that the crate carries. (b) The forces on the crate after the push. Only the friction $\mathbf{f}$ is horizontal, and it points back, so the speed falls from 3 to 2 to \qty{1}{m/s}.
+(a) The wrong picture: a forward "force of the push" that the crate carries. (b) The forces on the crate after the push. Only the friction $\mathbf{F}_f$ is horizontal, and it points back, so the speed falls from 3 to 2 to \qty{1}{m/s}.
 :::
 
 ::: misconception mis:constant-force-constant-speed (A constant force gives a constant speed)
@@ -32,10 +32,10 @@ Before a physics course, most students hold ideas about force that are close to 
 *The physics.* The two forces of a pair act on two different bodies, and forces cancel only when they act on the same body. To find the motion of the cart, add the forces on the cart only. The forward pull of the rope can be larger than the friction on the cart, and then the cart speeds up, as in @fig:horse-and-cart. Test: for each force in a free-body diagram, name the body that exerts it. Its partner acts on that body, so it is not in the diagram. @sec:free-body-diagrams shows how to keep the two bodies apart.
 :::
 
-::: misconception mis:normal-equals-weight (The normal force always equals the weight)
-*The idea.* The normal force is the weight of the body pushed back up, so it is always $mg$.
+::: misconception mis:normal-force-weight-pair (The normal force is the partner of the weight)
+*The idea.* The table pushes up on the book because the book pushes down with its weight. So the normal force and the weight are an interaction pair of the third law, and they are always equal.
 
-*The physics.* The normal force is a contact force that takes whatever value stops the body from moving into the surface. A book at rest on a table has $F_N = mg$, but the two forces are not a pair. They both act on the book, and they cancel because the book does not accelerate, as in @fig:fci-items (b). In a lift that speeds up going up, $F_N = m(g + a)$, larger than $mg$, as in @ex:lift-scale and @fig:fci-items (c). If you push down on the book, $F_N$ grows. Test: stand on a bathroom scale in a lift and read it while the lift starts and stops. @sec:free-body-diagrams finds $F_N$ from the second law.
+*The physics.* The two forces both act on the book, so they are not a pair. The partner of the weight is the pull of the book on the Earth. The partner of the normal force is the push of the book on the table. A book at rest has $F_N = mg$ because it does not accelerate, as in @fig:fci-items (b), and not because of the third law. In a lift that speeds up going up, $F_N = m(g + a)$ is larger than $mg$, as in @ex:lift-scale and @fig:fci-items (c). @sec:weight-and-normal-force gives more cases. Test: stand on a bathroom scale in a lift and read it while the lift starts and stops. @sec:third-law names the pairs, and @sec:free-body-diagrams finds $F_N$ from the second law.
 :::
 
 ::: misconception mis:rest-means-no-force (A body at rest has no force on it)

@@ -1,7 +1,7 @@
 ---
 title: Định luật 1
 source: content/M1-mechanics/03-newtons-laws/01-first-law.md
-source_hash: "f6135f29"
+source_hash: "940c52f1"
 translator: agent:m1ch03
 reviewed_by: ""
 ---
@@ -33,6 +33,10 @@ Trong một hệ quy chiếu quán tính, một vật có hợp lực tác dụn
 :::
 
 Phát biểu trên là **định luật 1 Newton**. Nó dùng cụm từ "hệ quy chiếu quán tính", mà ta định nghĩa ngay sau đây, và "hợp lực", tức tổng của mọi lực tác dụng lên vật, mà @sec:force-and-mass định nghĩa.
+
+::: lean law:newton-first
+Lean phát biểu định luật 1 cho một vật có vị trí $\mathbf{r}(t)$ với đạo hàm là vận tốc $\mathbf{v}(t)$ tại mỗi thời điểm: nếu hợp lực bằng không tại mọi thời điểm, thì $\mathbf{v}(t) = \mathbf{v}(0)$. Các vị trí là vectơ của một không gian định chuẩn thực bất kì, nên phát biểu đúng trong một, hai hay ba chiều. Lean cũng chứng minh rằng định luật 2 của @sec:second-law với khối lượng $m > 0$ cho định luật 1. Hệ quy chiếu quán tính không nằm trong phát biểu. Lean lấy vị trí và vận tốc mà một hệ quy chiếu quán tính đo được, và thí nghiệm, không phải Lean, cho thấy các hệ như vậy tồn tại.
+:::
 
 ## Hệ quy chiếu quán tính
 

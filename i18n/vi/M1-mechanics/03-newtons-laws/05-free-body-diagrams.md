@@ -1,7 +1,7 @@
 ---
 title: Giản đồ lực và hệ vật
 source: content/M1-mechanics/03-newtons-laws/05-free-body-diagrams.md
-source_hash: "96372657"
+source_hash: "eb1a8495"
 translator: agent:m1ch03
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ $$ \mathbf{F}_\text{ext} = m_1\mathbf{a}_1 + m_2\mathbf{a}_2 + \dots + m_N\mathb
 Khi mọi vật có cùng gia tốc $\mathbf{a}$, vế phải là $M\mathbf{a}$ với tổng khối lượng $M$. Khi đó hệ tuân theo định luật 2 như một vật duy nhất. Đây là lý do động cơ của ô tô không thể tự làm ô tô tăng tốc: các lực của động cơ lên các bộ phận khác của xe là nội lực. Chương 5 cho thấy vế trái của @eq:system-force làm khối tâm của hệ chuyển động trong mọi trường hợp.
 
 ::: example ex:two-blocks (Hai khối hộp được đẩy cùng nhau)
-Hai khối hộp chạm nhau trên một mặt bàn nằm ngang không có ma sát. Khối 1 có khối lượng \qty{3.0}{kg} và khối 2 có khối lượng \qty{1.0}{kg}. Một bàn tay đẩy khối 1 về phía khối 2 với một lực nằm ngang \qty{8.0}{N}. Tìm gia tốc của các khối và lực của khối 1 lên khối 2. Sau đó bàn tay đẩy khối 2 về phía khối 1 với cùng lực đó. Điều gì thay đổi?
+Hai khối hộp chạm nhau trên một mặt bàn nằm ngang không có ma sát. Khối 1 có khối lượng $m_1 = \qty{3.0}{kg}$ và khối 2 có khối lượng $m_2 = \qty{1.0}{kg}$. Một bàn tay đẩy khối 1 về phía khối 2 với một lực nằm ngang $F = \qty{8.0}{N}$. Tìm gia tốc của các khối và lực của khối 1 lên khối 2. Sau đó bàn tay đẩy khối 2 về phía khối 1 với cùng lực đó. Điều gì thay đổi?
 
 Xét hai khối như một hệ. Các trọng lượng và các phản lực pháp tuyến triệt tiêu nhau theo phương $y$. Ngoại lực nằm ngang duy nhất là lực đẩy $F$ của bàn tay, nên $a = F/(m_1 + m_2) = \qty{8.0}{N}/\qty{4.0}{kg} = \qty{2.0}{m/s^2}$.
 
@@ -65,29 +65,29 @@ Với một sợi dây lý tưởng, tổng chiều dài không đổi. Nếu m�
 Máy Atwood gồm hai vật nặng ở hai đầu một sợi dây vắt qua ròng rọc, như trên @fig:atwood-machine. George Atwood chế tạo nó vào những năm 1780 để làm chậm sự rơi tự do, sao cho một chiếc đồng hồ có thể đo được thời gian. Khi hai vật nặng gần bằng nhau, gia tốc chỉ là một phần nhỏ của $g$.
 
 ::: figure fig:atwood-machine {fig=m1-03-atwood-machine interactive=atwood-machine width=1 alt="Left: a pulley with a string over it and two hanging masses of 1.0 and 1.2 kilograms, with acceleration arrows. Centre: the free-body diagrams of the two masses, each with the tension up and the weight down. Right: for three pairs of masses, the tension as a mark between the two weights."}
-Máy Atwood. (a) Các vật nặng \qty{1.0}{kg} và \qty{1.2}{kg} trên một sợi dây vắt qua ròng rọc. (b) Các giản đồ lực: lực căng $T$ = \qty{10.70}{N} hướng lên trên mỗi vật, các trọng lượng \qty{9.81}{N} và \qty{11.77}{N} hướng xuống. (c) Với ba cặp vật nặng (\qty{1.0}{kg} đi với \qty{1.2}{kg}, \qty{2.0}{kg} và \qty{4.0}{kg}), lực căng luôn nằm giữa hai trọng lượng. Trong hình động, bạn chọn hai khối lượng.
+Máy Atwood. (a) Các vật nặng \qty{1.0}{kg} và \qty{1.2}{kg} trên một sợi dây vắt qua ròng rọc. (b) Các giản đồ lực: lực căng $F_T$ = \qty{10.70}{N} hướng lên trên mỗi vật, các trọng lượng \qty{9.81}{N} và \qty{11.77}{N} hướng xuống. (c) Với ba cặp vật nặng (\qty{1.0}{kg} đi với \qty{1.2}{kg}, \qty{2.0}{kg} và \qty{4.0}{kg}), lực căng luôn nằm giữa hai trọng lượng. Trong hình động, bạn chọn hai khối lượng.
 :::
 
 ::: derivation der:atwood (Gia tốc của máy Atwood)
-Xét một sợi dây không có khối lượng và không dãn, và một ròng rọc không có khối lượng và không có ma sát. Khi đó lực căng $T$ như nhau ở hai bên. Chọn một trục $y$ hướng lên cho mỗi vật và cho $m_2 > m_1$, sao cho vật 1 đi lên với gia tốc $a$ và vật 2 đi xuống với gia tốc $a$. Định luật 2 cho mỗi vật là
-$$ T - m_1 g = m_1 a, \qquad m_2 g - T = m_2 a. $$
+Xét một sợi dây không có khối lượng và không dãn, và một ròng rọc không có khối lượng và không có ma sát. Khi đó lực căng $F_T$ như nhau ở hai bên. Chọn một trục $y$ hướng lên cho mỗi vật và cho $m_2 > m_1$, sao cho vật 1 đi lên với gia tốc $a$ và vật 2 đi xuống với gia tốc $a$. Định luật 2 cho mỗi vật là
+$$ F_T - m_1 g = m_1 a, \qquad m_2 g - F_T = m_2 a. $$
 Cộng hai phương trình. Lực căng triệt tiêu, và $(m_2 - m_1)g = (m_1 + m_2)a$, nên
 $$ a = \frac{m_2 - m_1}{m_1 + m_2}\,g. $$ {#eq:atwood-a}
 Thay $a$ vào phương trình thứ nhất:
-$$ T = m_1(g + a) = \frac{2m_1m_2}{m_1 + m_2}\,g. $$ {#eq:atwood-t}
-Cả hai kết quả đều có đơn vị đúng: $a$ là một số nhân với $g$, và $T$ là một khối lượng nhân với $g$.
+$$ F_T = m_1(g + a) = \frac{2m_1m_2}{m_1 + m_2}\,g. $$ {#eq:atwood-t}
+Cả hai kết quả đều có đơn vị đúng: $a$ là một số nhân với $g$, và $F_T$ là một khối lượng nhân với $g$.
 :::
 
-Các kết quả này vượt qua ba phép kiểm tra. Khi $m_1 = m_2$, $a = 0$ và $T = m_1 g$: các vật nặng cân bằng. Khi $m_2 \gg m_1$, $a \to g$ và vật 2 rơi tự do, còn $T \to 2m_1g$ làm vật 1 tăng tốc với $g$. Lực căng luôn nằm giữa hai trọng lượng, $m_1g < T < m_2g$: nó phải lớn hơn $m_1 g$ để nâng vật 1, và nhỏ hơn $m_2 g$ để vật 2 rơi xuống. @fig:atwood-a-vs-mass-ratio cho thấy gia tốc và lực căng theo tỉ số các khối lượng.
+Các kết quả này vượt qua ba phép kiểm tra. Khi $m_1 = m_2$, $a = 0$ và $F_T = m_1 g$: các vật nặng cân bằng. Khi $m_2 \gg m_1$, $a \to g$ và vật 2 rơi tự do, còn $F_T \to 2m_1g$ làm vật 1 tăng tốc với $g$. Lực căng luôn nằm giữa hai trọng lượng, $m_1g < F_T < m_2g$: nó phải lớn hơn $m_1 g$ để nâng vật 1, và nhỏ hơn $m_2 g$ để vật 2 rơi xuống. @fig:atwood-a-vs-mass-ratio cho thấy gia tốc và lực căng theo tỉ số các khối lượng.
 
 ::: example ex:atwood (Máy Atwood với 1,0 kg và 1,2 kg)
 Các vật nặng \qty{1.0}{kg} và \qty{1.2}{kg} treo trên một sợi dây nhẹ vắt qua một ròng rọc nhẹ không có ma sát. Tìm gia tốc, lực căng, và thời gian để các vật đi được \qty{1.0}{m} từ trạng thái đứng yên.
 
-Các giản đồ lực ở trên @fig:atwood-machine. Từ @eq:atwood-a, $a = (0{,}2/2{,}2) \times \const[3]{g_n} = \qty{0.892}{m/s^2}$. Từ @eq:atwood-t, $T = (2 \times 1{,}0 \times 1{,}2 / 2{,}2) \times \qty{9.81}{N} = \qty{10.70}{N}$. Giá trị này nằm giữa hai trọng lượng \qty{9.81}{N} và \qty{11.77}{N}. Từ $d = \tfrac{1}{2}at^2$, các vật đi được \qty{1.0}{m} trong $t = \sqrt{2 \times \qty{1.0}{m} / \qty{0.892}{m/s^2} = \qty{1.50}{s}$. Một lần rơi tự do \qty{1.0}{m} mất \qty{0.45}{s}. Cỗ máy làm chuyển động chậm đi hơn ba lần, và một chiếc đồng hồ bấm giây cầm tay có thể đo được thời gian.
+Các giản đồ lực ở trên @fig:atwood-machine. Từ @eq:atwood-a, $a = (0{,}2/2{,}2) \times \const[3]{g_n} = \qty{0.892}{m/s^2}$. Từ @eq:atwood-t, $F_T = (2 \times \qty{1.0}{kg} \times \qty{1.2}{kg} / \qty{2.2}{kg}) \times \const[3]{g_n} = \qty{10.70}{N}$. Giá trị này nằm giữa hai trọng lượng \qty{9.81}{N} và \qty{11.77}{N}. Từ $d = \tfrac{1}{2}at^2$, các vật đi được \qty{1.0}{m} trong $t = \sqrt{2 \times \qty{1.0}{m} / \qty{0.892}{m/s^2} = \qty{1.50}{s}$. Một lần rơi tự do \qty{1.0}{m} mất \qty{0.45}{s}. Cỗ máy làm chuyển động chậm đi hơn ba lần, và một chiếc đồng hồ bấm giây cầm tay có thể đo được thời gian.
 :::
 
 ::: figure fig:atwood-a-vs-mass-ratio {fig=m1-03-atwood-a-vs-mass-ratio width=0.85 alt="Two curves against the mass ratio m2 over m1 from 1 to 10. The acceleration over g rises from 0 toward 1. The tension over m1 g rises from 1 toward 2. Dots mark the ratios 1.2, 2 and 4."}
-Gia tốc $a/g$ và lực căng $T/(m_1g)$ của máy Atwood theo tỉ số khối lượng $m_2/m_1$. Tại tỉ số 1 các vật nặng cân bằng. Với tỉ số lớn, $a$ tiến tới $g$ và $T$ tiến tới $2m_1g$. Các chấm là ba cặp vật của @fig:atwood-machine.
+Gia tốc $a/g$ và lực căng $F_T/(m_1g)$ của máy Atwood theo tỉ số khối lượng $m_2/m_1$. Tại tỉ số 1 các vật nặng cân bằng. Với tỉ số lớn, $a$ tiến tới $g$ và $F_T$ tiến tới $2m_1g$. Các chấm là ba cặp vật của @fig:atwood-machine.
 :::
 
 Một ròng rọc thật có khối lượng và có ma sát, và sợi dây cũng có khối lượng. Mỗi hiệu ứng đó làm gia tốc nhỏ hơn giá trị của @eq:atwood-a. Chương 8 tính thêm khối lượng của ròng rọc.

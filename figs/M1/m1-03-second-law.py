@@ -36,7 +36,7 @@ def car_braking(a, b):
     # (b) the free-body diagram, 0.1 drawing units per kN
     k = 0.1
     fbd(b, (0, 0), [((0, -k * fg), r"\mathbf{F}_g", "right"), ((0, k * fg), r"\mathbf{F}_N", "right"),
-                    ((-k * f, 0), r"\mathbf{f}", "above", "accent")])
+                    ((-k * f, 0), r"\mathbf{F}_f", "above", "accent")])
     b.label((0, -k * fg), r"11.8\ \text{kN}", pos="left", size="footnotesize")
     b.label((0, k * fg), r"11.8\ \text{kN}", pos="left", size="footnotesize")
     b.label((-k * f, 0), r"6.0\ \text{kN}", pos="below", size="footnotesize")

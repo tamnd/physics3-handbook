@@ -1,7 +1,7 @@
 ---
 title: Định luật 2
 source: content/M1-mechanics/03-newtons-laws/03-second-law.md
-source_hash: "52c17b5e"
+source_hash: "eacc2888"
 translator: agent:m1ch03
 reviewed_by: ""
 ---
@@ -16,6 +16,10 @@ $$ \mathbf{F}_\text{net} = m\mathbf{a}. $$ {#eq:second-law}
 :::
 
 Phát biểu trên là **định luật 2 Newton**. Đây là một phương trình vectơ, nên nó đúng cho từng thành phần: $F_{\text{net},x} = ma_x$, $F_{\text{net},y} = ma_y$ và $F_{\text{net},z} = ma_z$. Gia tốc cùng hướng với hợp lực, không phải cùng hướng với vận tốc. Một quả bóng ném lên có vận tốc hướng lên và hợp lực hướng xuống, nên tốc độ của nó giảm.
+
+::: lean law:newton-second
+Lean phát biểu định luật 2 như một định nghĩa: một vật khối lượng $m$ tuân theo định luật này dưới hợp lực $\mathbf{F}_\text{net}(t)$ khi $\mathbf{F}_\text{net}(t) = m\mathbf{a}(t)$ tại mỗi thời điểm. Ở đây $\mathbf{a}$ là đạo hàm của vận tốc, và $\mathbf{v}$ là đạo hàm của vị trí. Một định luật không phải một định lý, nên Lean không có gì để chứng minh ở đây. Lean dùng phát biểu này làm giả thiết của định luật 1 và của @prop:zero-force-motion. Các thí nghiệm, như @lab:cart-second-law, kiểm tra xem tự nhiên có tuân theo định luật này không.
+:::
 
 Định luật này xác định đơn vị lực từ các đơn vị khối lượng, độ dài và thời gian.
 
@@ -39,19 +43,19 @@ Lực này là trọng lượng của vật. Nó tác dụng lên vật dù vậ
 Mỗi bài toán về lực bắt đầu bằng một giản đồ lực: một vật, vẽ thành một chấm hay một hình hộp, với một mũi tên cho mỗi lực mà một vật khác tác dụng lên nó. Mục 3.5 trình bày phương pháp này theo năm bước. Hai ví dụ dưới đây dùng nó ở dạng rút gọn.
 
 ::: example ex:car-braking (Một ô tô hãm phanh)
-Một ô tô khối lượng \qty{1200}{kg} hãm phanh trên đường nằm ngang, từ \qty{20}{m/s} đến dừng hẳn sau \qty{40}{m}, với gia tốc hãm không đổi. Tìm hợp lực tác dụng lên ô tô.
+Một ô tô khối lượng $m = \qty{1200}{kg}$ hãm phanh trên đường nằm ngang, từ $v_0 = \qty{20}{m/s}$ đến dừng hẳn sau $\Delta x = \qty{40}{m}$, với gia tốc hãm không đổi. Tìm hợp lực tác dụng lên ô tô.
 
-Giản đồ lực ở @fig:car-braking-fbd. Chọn trục $x$ theo chiều chuyển động và trục $y$ hướng lên. Các lực tác dụng lên ô tô là trọng lượng $\mathbf{F}_g$ (do Trái Đất), phản lực pháp tuyến $\mathbf{F}_N$ của mặt đường (hướng lên), và lực ma sát $\mathbf{f}$ của mặt đường lên lốp xe (hướng về phía sau). Ở các tốc độ này lực cản của không khí nhỏ, và ta bỏ qua nó.
+Giản đồ lực ở @fig:car-braking-fbd. Chọn trục $x$ theo chiều chuyển động và trục $y$ hướng lên. Các lực tác dụng lên ô tô là trọng lượng $\mathbf{F}_g$ (do Trái Đất), phản lực pháp tuyến $\mathbf{F}_N$ của mặt đường (hướng lên), và lực ma sát $\mathbf{F}_f$ của mặt đường lên lốp xe (hướng về phía sau). Ở các tốc độ này lực cản của không khí nhỏ, và ta bỏ qua nó.
 
 Từ chuyển động có gia tốc không đổi (Chương 1), $v^2 = v_0^2 + 2a_x\Delta x$, nên
 $$ a_x = \frac{v^2 - v_0^2}{2\Delta x} = \frac{0 - (\qty{20}{m/s})^2}{2 \times \qty{40}{m}}. $$
-Vậy $a_x = \qty{-5.0}{m/s^2}$. Thành phần $x$ của định luật 2 cho $-f = ma_x$, nên $f = \qty{1200}{kg} \times \qty{5.0}{m/s^2} = \qty{6000}{N}$ = \qty{6.0}{kN}. Thành phần $y$ cho $F_N - mg = 0$, nên $F_N = mg = \qty{11.8}{kN}$. Ô tô dừng lại sau $t = v_0/|a_x| = \qty{4.0}{s}$.
+Vậy $a_x = \qty{-5.0}{m/s^2}$. Thành phần $x$ của định luật 2 cho $-F_f = ma_x$, nên $F_f = \qty{1200}{kg} \times \qty{5.0}{m/s^2} = \qty{6.0}{kN}$. Thành phần $y$ cho $F_N - mg = 0$, nên $F_N = mg = \qty{11.8}{kN}$ với $g = \const[3]{g_n}$. Ô tô dừng lại sau $t = v_0/|a_x| = \qty{4.0}{s}$.
 
 Kiểm tra: lực ma sát bằng một nửa trọng lượng. Một lốp xe tốt trên mặt nhựa đường khô có thể cho lực ma sát khoảng 0,8 lần trọng lượng (Chương 4), nên lần hãm phanh này mạnh nhưng chưa phải là phanh khẩn cấp.
 :::
 
 ::: figure fig:car-braking-fbd {fig=m1-03-car-braking-fbd width=1 alt="Left: a car on a road moves to the right with velocity arrow v and acceleration arrow a to the left. Right: a dot for the car with three force arrows: the weight down, the normal force of the road up with the same length, and the friction of the road to the left."}
-Một ô tô hãm phanh. (a) Ô tô chuyển động sang phải và gia tốc của nó hướng sang trái. (b) Giản đồ lực: trọng lượng $\mathbf{F}_g$ = \qty{11.8}{kN}, phản lực pháp tuyến $\mathbf{F}_N$ = \qty{11.8}{kN} và lực ma sát $\mathbf{f}$ = \qty{6.0}{kN}. Hợp lực là lực ma sát, và nó cùng hướng với $\mathbf{a}$, không cùng hướng với $\mathbf{v}$.
+Một ô tô hãm phanh. (a) Ô tô chuyển động sang phải và gia tốc của nó hướng sang trái. (b) Giản đồ lực: trọng lượng $\mathbf{F}_g$ = \qty{11.8}{kN}, phản lực pháp tuyến $\mathbf{F}_N$ = \qty{11.8}{kN} và lực ma sát $\mathbf{F}_f$ = \qty{6.0}{kN}. Hợp lực là lực ma sát, và nó cùng hướng với $\mathbf{a}$, không cùng hướng với $\mathbf{v}$.
 :::
 
 ::: example ex:lift-scale (Cân trong thang máy)
@@ -59,7 +63,7 @@ Một người khối lượng \qty{60}{kg} đứng trên một cái cân sức 
 
 Cân sức khỏe đo lực mà nó đẩy lên bàn chân, tức là phản lực pháp tuyến $\mathbf{F}_N$. Nó hiển thị lực này chia cho \const[3]{g_n}, dưới dạng một khối lượng tính bằng kilôgam. Giản đồ lực của người ở @fig:lift-scale-fbd. Chọn trục $y$ hướng lên. Thành phần $y$ của định luật 2 là
 $$ F_N - mg = ma_y, \qquad F_N = m(g + a_y). $$
-Với $a_y = \qty{1.5}{m/s^2}$, $F_N = \qty{60}{kg} \times (\const[3]{g_n} + \qty{1.5}{m/s^2}) = \qty{679}{N}$. Cân chỉ $679/9{,}81 = \qty{69.2}{kg}$, nhiều hơn 15 phần trăm so với khi đứng yên. Khi thang máy chậm dần ở gần đỉnh, $a_y$ âm và cân chỉ ít hơn \qty{60}{kg}. Trong một thang máy rơi tự do, $a_y = -g$ và cân chỉ số không. Ở trường phổ thông bạn đã gặp kết quả này như một quy tắc (S14); ở đây nó suy ra từ giản đồ lực.
+Với $a_y = \qty{1.5}{m/s^2}$, $F_N = \qty{60}{kg} \times (\const[3]{g_n} + \qty{1.5}{m/s^2}) = \qty{679}{N}$. Cân chỉ $\qty{679}{N}/\const[3]{g_n} = \qty{69.2}{kg}$, nhiều hơn 15 phần trăm so với khi đứng yên. Khi thang máy chậm dần ở gần đỉnh, $a_y$ âm và cân chỉ ít hơn \qty{60}{kg}. Trong một thang máy rơi tự do, $a_y = -g$ và cân chỉ số không. Ở trường phổ thông bạn đã gặp kết quả này như một quy tắc (S14); ở đây nó suy ra từ giản đồ lực.
 :::
 
 ::: figure fig:lift-scale-fbd {fig=m1-03-lift-scale-fbd width=0.8 alt="Left: a person on a scale in a lift, with an acceleration arrow up. Right: the free-body diagram of the person: the weight of 589 newtons down and a longer normal force of 679 newtons up."}
@@ -84,6 +88,10 @@ Nếu $\mathbf{F}_\text{net} = \mathbf{0}$ tại mọi thời điểm, thì $\ma
 
 ::: proof
 Từ @eq:second-law, $m\,\mathrm{d}\mathbf{v}/\mathrm{d}t = \mathbf{0}$ với $m > 0$, nên mỗi thành phần của $\mathbf{v}$ có đạo hàm bằng không và là hằng số: $\mathbf{v}(t) = \mathbf{v}_0$. Khi đó mỗi thành phần của $\mathbf{r}$ có đạo hàm không đổi $\mathbf{v}_0$, và định lý giá trị trung bình cho $\mathbf{r}(t) - \mathbf{r}_0 = \mathbf{v}_0 t$.
+:::
+
+::: lean prop:zero-force-motion
+Lean chứng minh mệnh đề này cho một vật khối lượng $m > 0$ tuân theo định luật 2 với hợp lực bằng không tại mọi thời điểm. Chứng minh đi theo chứng minh ở trên: gia tốc bằng không, nên vận tốc không đổi, và khi đó $\mathbf{r}(t) = \mathbf{r}_0 + \mathbf{v}_0 t$. Lean không tách các vectơ thành các thành phần. Nó dùng định lý của Mathlib rằng một hàm có đạo hàm bằng không là hằng số, một dạng của định lý giá trị trung bình. Trên một đường thẳng, Lean cũng chứng tỏ rằng một chuyển động như vậy là một hạt tự do của Physlib (ClassicalMechanics.FreeParticle), tuân theo định luật 2 của Physlib khi không có lực.
 :::
 
 Mệnh đề này không biến định luật 1 thành một trường hợp riêng của định luật 2. Định luật 2 chỉ đúng trong các hệ quy chiếu quán tính, và chính định luật 1 cho ta biết đó là những hệ nào.

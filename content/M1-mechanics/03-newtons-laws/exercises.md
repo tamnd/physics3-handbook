@@ -101,7 +101,7 @@ A cyclist and a bicycle of total mass \qty{80}{kg} coast on a level road at \qty
 ## Solving the equation of motion
 
 ::: exercise exr:euler-midpoint {level=2 kind=computation}
-Use the program `examples/M1/newton1d`, or a spreadsheet, for the rounded sprinter model $F/m = \qty{10}{m/s^2} - v/(\qty{1.0}{s})$ from rest. (a) With $h = \qty{0.1}{s}$, find the Euler value of $v$ at $t = \qty{1.0}{s}$ and compare it with the exact value. (b) Start at $h = \qty{0.1}{s}$ and halve the step until the error of $v$ at $t = \qty{2.0}{s}$ is less than \qty{0.01}{m/s}. Do this for both methods. (c) How many times does each method compute the force to reach this error?
+Use the program `examples/M1/newton1d`, or a spreadsheet, for the rounded sprinter model $F/m = \qty{10}{m/s^2} - v/(\qty{1.0}{s})$ from rest. (a) With $\Delta t = \qty{0.1}{s}$, find the Euler value of $v$ at $t = \qty{1.0}{s}$ and compare it with the exact value. (b) Start at $\Delta t = \qty{0.1}{s}$ and halve the step until the error of $v$ at $t = \qty{2.0}{s}$ is less than \qty{0.01}{m/s}. Do this for both methods. (c) How many times does each method compute the force to reach this error?
 :::
 
 ::: exercise exr:bolt-splits {level=2 kind=data}
@@ -119,5 +119,5 @@ The tow of @exr:tow-rope.
 ## The labs
 
 ::: exercise exr:cart-lab-predict {level=1 kind=data}
-In @lab:cart-second-law the fit of @fig:cart-a-vs-force gave $M = \qty{1.207}{kg} \pm \qty{0.021}{kg}$ and $f = \qty{0.09}{N} \pm \qty{0.03}{N}$. (a) Predict the acceleration of the cart with \qty{0.400}{kg} in the bag and the same total mass. (b) Which of the two uncertainties adds more to the uncertainty of the prediction? (c) Find the tension in the string while the bag falls. Is it equal to the weight of the bag?
+In @lab:cart-second-law the fit of @fig:cart-a-vs-force gave $M = \qty{1.207}{kg} \pm \qty{0.021}{kg}$ and $F_f = \qty{0.09}{N} \pm \qty{0.03}{N}$. (a) Predict the acceleration of the cart with \qty{0.400}{kg} in the bag and the same total mass. (b) Which of the two uncertainties adds more to the uncertainty of the prediction? (c) Find the tension in the string while the bag falls. Is it equal to the weight of the bag?
 :::

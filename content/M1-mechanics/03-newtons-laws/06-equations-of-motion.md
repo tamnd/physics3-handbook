@@ -76,7 +76,7 @@ The sprinter model fitted to the \qty{10}{m} split times of Bolt, Berlin 2009 [@
 ::: example ex:sprinter (The top speed and the force of a sprinter)
 From the fit, find the top speed of Bolt in the model, his acceleration at the start, and the forward force on a runner of \qty{90}{kg} at the start, after \qty{1}{s} and at \qty{3}{s}.
 
-The top speed of the model is $v_\text{max} = \qty{12.21}{m/s}$, or \qty{44.0}{km/h}. At $t = 0$ the speed is zero, so the force is $F_0$ and the acceleration is $F_0/m = v_\text{max}/\tau = \qty{12.21}{m/s} / \qty{1.24}{s} = \qty{9.9}{m/s^2} \pm \qty{0.1}{m/s^2}$. This is about $g$. For a runner of \qty{90}{kg}, $F_0 = \qty{90}{kg} \times \qty{9.9}{m/s^2} = \qty{890}{N}$, about the weight of the runner. The net force is $m\,\mathrm{d}v/\mathrm{d}t = F_0 e^{-t/\tau}$, as @fig:sprinter-force shows. After \qty{1}{s} it is $\qty{890}{N} \times e^{-1/1.24} = \qty{400}{N}$, and at \qty{3}{s} it is \qty{79}{N}. The model reaches 95 percent of the top speed at $t = \tau\ln 20 = \qty{3.7}{s}$, after about \qty{31}{m}.
+The fit gives $\tau = \qty{1.24}{s}$, and the top speed of the model is $v_\text{max} = \qty{12.21}{m/s}$, or \qty{44.0}{km/h}. At $t = 0$ the speed is zero, so the force is $F_0$ and the acceleration is $F_0/m = v_\text{max}/\tau$. With the values of the fit before rounding, this is $\qty{9.9}{m/s^2} \pm \qty{0.1}{m/s^2}$. This is about $g$. For a runner of mass $m = \qty{90}{kg}$, $F_0 = \qty{90}{kg} \times \qty{9.9}{m/s^2} = \qty{890}{N}$, about the weight of the runner. The net force is $m\,\mathrm{d}v/\mathrm{d}t = F_0 e^{-t/\tau}$, as @fig:sprinter-force shows. After \qty{1}{s} it is $\qty{890}{N} \times e^{-1/1.24} = \qty{400}{N}$, and at \qty{3}{s} it is \qty{79}{N}. The model reaches 95 percent of the top speed at $t = \tau\ln 20 = \qty{3.7}{s}$, after about \qty{31}{m}.
 
 The laser record of the same race gives a top speed of \qty{12.34}{m/s} at \qty{68}{m} [@graubner2011]. The model is 1 percent lower. It cannot have a peak, because it has no slowing down at the end.
 :::
@@ -93,12 +93,12 @@ The drag of the air is $\tfrac{1}{2}C_\mathrm{D}\rho Av^2$ (Chapter 4). Take the
 
 ## The Euler method
 
-Most forces depend on $t$, $x$ and $v$ together, and then no formula solves the equation. A computer then takes small steps in time. Write $x_n$ and $v_n$ for the position and the velocity at $t_n = nh$, with a step $h$. Over one short step, take the acceleration and the velocity as constant at their values at the start of the step:
-$$ v_{n+1} = v_n + a_n h, \qquad x_{n+1} = x_n + v_n h, \qquad a_n = \frac{F(t_n, x_n, v_n)}{m}. $$ {#eq:euler}
+Most forces depend on $t$, $x$ and $v$ together, and then no formula solves the equation. A computer then takes small steps in time. Write $x_n$ and $v_n$ for the position and the velocity at $t_n = n\,\Delta t$, with a step $\Delta t$. Over one short step, take the acceleration and the velocity as constant at their values at the start of the step:
+$$ v_{n+1} = v_n + a_n\,\Delta t, \qquad x_{n+1} = x_n + v_n\,\Delta t, \qquad a_n = \frac{F(t_n, x_n, v_n)}{m}. $$ {#eq:euler}
 This is the Euler method (math3:N1, Chapter 17). Each step uses only what we know at the start of the step.
 
 ::: example ex:euler-step (One Euler step by hand)
-Take a rounded sprinter model with $F/m = (\qty{10}{m/s^2}) - v/(\qty{1.0}{s})$, from rest, and a step $h = \qty{0.1}{s}$. Make three Euler steps and compare with @eq:linear-drag-v.
+Take a rounded sprinter model with $F/m = (\qty{10}{m/s^2}) - v/(\qty{1.0}{s})$, from rest, and a step $\Delta t = \qty{0.1}{s}$. Make three Euler steps and compare with @eq:linear-drag-v.
 
 At $t_0 = 0$: $v_0 = 0$, so $a_0 = \qty{10}{m/s^2}$. The first step gives $v_1 = 0 + \qty{10}{m/s^2} \times \qty{0.1}{s} = \qty{1.0}{m/s}$ and $x_1 = 0 + 0 \times \qty{0.1}{s} = 0$. Then $a_1 = 10 - 1.0 = \qty{9.0}{m/s^2}$, so $v_2 = 1.0 + 0.90 = \qty{1.9}{m/s}$ and $x_2 = 0 + 1.0 \times 0.1 = \qty{0.10}{m}$. The third step gives $a_2 = \qty{8.1}{m/s^2}$, $v_3 = \qty{2.71}{m/s}$ and $x_3 = \qty{0.29}{m}$. The exact values at $t = \qty{0.3}{s}$ are $v = 10(1 - e^{-0.3})\ \text{m/s} = \qty{2.59}{m/s}$ and $x = \qty{0.41}{m}$. Euler's speed is 5 percent too high, because it uses the largest acceleration of each step for the whole step. Its position is 29 percent too low, because it uses the smallest speed of each step for the whole step.
 :::
@@ -129,20 +129,20 @@ return State{
 }
 ```
 
-The tests of the program compare both methods with the exact solutions for a constant force and for the linear drag. For a constant force the midpoint method is exact, and Euler's position is too small by $F_0 t h/(2m)$.
+The tests of the program compare both methods with the exact solutions for a constant force and for the linear drag. For a constant force the midpoint method is exact, and Euler's position is too small by $F_0 t\,\Delta t/(2m)$.
 
-@fig:euler-steps shows the Euler steps against the exact solution, and @fig:euler-error shows how the error depends on the step. When the step is halved, the error of the Euler method at a fixed time falls by a factor 2, and that of the midpoint method by a factor 4. The Euler method is of the first order and the midpoint method of the second order (math3:N1, Chapter 13). With $h = \qty{0.1}{s}$, the error of the speed at $t = \qty{2}{s}$ is \qty{0.14}{m/s} for Euler and \qty{0.0049}{m/s} for the midpoint method. The midpoint method needs two forces for each step instead of one, but for the same error it needs far fewer steps.
+@fig:euler-steps shows the Euler steps against the exact solution, and @fig:euler-error shows how the error depends on the step. When the step is halved, the error of the Euler method at a fixed time falls by a factor 2, and that of the midpoint method by a factor 4. The Euler method is of the first order and the midpoint method of the second order (math3:N1, Chapter 13). With $\Delta t = \qty{0.1}{s}$, the error of the speed at $t = \qty{2}{s}$ is \qty{0.14}{m/s} for Euler and \qty{0.0049}{m/s} for the midpoint method. The midpoint method needs two forces for each step instead of one, but for the same error it needs far fewer steps.
 
 ::: figure fig:euler-steps {fig=m1-03-euler-steps width=0.9 alt="Speed against time from 0 to 3 seconds for the rounded sprinter model. The exact curve rises toward 10 metres per second. Euler points with a step of 0.5 seconds lie above the curve, and points with a step of 0.1 seconds lie close to it. Midpoint points with a step of 0.5 seconds lie almost on the curve."}
-The Euler method for the rounded sprinter model, $F/m = \qty{10}{m/s^2} - v/(\qty{1.0}{s})$, from rest. The line is the exact speed. Euler steps of $h$ = \qty{0.5}{s} overshoot the curve, and steps of \qty{0.1}{s} lie near it. Midpoint steps of \qty{0.5}{s} lie about as close as Euler steps of \qty{0.1}{s}, with less than half the computations of the force.
+The Euler method for the rounded sprinter model, $F/m = \qty{10}{m/s^2} - v/(\qty{1.0}{s})$, from rest. The line is the exact speed. Euler steps of $\Delta t$ = \qty{0.5}{s} overshoot the curve, and steps of \qty{0.1}{s} lie near it. Midpoint steps of \qty{0.5}{s} lie about as close as Euler steps of \qty{0.1}{s}, with less than half the computations of the force.
 :::
 
 ::: figure fig:euler-error {fig=m1-03-euler-error width=0.8 alt="Log-log plot of the error of the speed at 2 seconds against the step from 0.0125 to 0.4 seconds. The Euler points lie on a line of slope 1 and the midpoint points on a steeper line of slope 2, below the Euler line."}
-The error of the speed at $t$ = \qty{2}{s} against the step $h$, for the model of @fig:euler-steps, from `newton1d`. The Euler error falls as $h$ (slope 1) and the midpoint error as $h^2$ (slope 2). At $h$ = \qty{0.1}{s} the two errors are \qty{0.14}{m/s} and \qty{0.0049}{m/s}.
+The error of the speed at $t$ = \qty{2}{s} against the step $\Delta t$, for the model of @fig:euler-steps, from `newton1d`. The Euler error falls as $\Delta t$ (slope 1) and the midpoint error as $(\Delta t)^2$ (slope 2). At $\Delta t$ = \qty{0.1}{s} the two errors are \qty{0.14}{m/s} and \qty{0.0049}{m/s}.
 :::
 
 ::: check chk:equations-of-motion
 1. A constant force of \qty{6.0}{N} acts on a body of \qty{2.0}{kg} at rest from $t = 0$. Find its velocity and its position at $t = \qty{3.0}{s}$.
 2. In the sprinter model, what is the speed at $t = \tau$, as a fraction of $v_\text{max}$?
-3. One Euler step with $h = \qty{0.2}{s}$ starts with $x = \qty{1.0}{m}$, $v = \qty{2.0}{m/s}$ and $a = \qty{-3.0}{m/s^2}$. What are $x$ and $v$ after the step?
+3. One Euler step with $\Delta t = \qty{0.2}{s}$ starts with $x = \qty{1.0}{m}$, $v = \qty{2.0}{m/s}$ and $a = \qty{-3.0}{m/s^2}$. What are $x$ and $v$ after the step?
 :::

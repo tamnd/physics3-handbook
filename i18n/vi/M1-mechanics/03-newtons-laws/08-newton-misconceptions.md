@@ -1,7 +1,7 @@
 ---
 title: Quan niệm sai
 source: content/M1-mechanics/03-newtons-laws/08-newton-misconceptions.md
-source_hash: "e7ed019f"
+source_hash: "a6c46b81"
 translator: agent:m1ch03
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ Trước khi học vật lí, phần lớn học sinh và sinh viên có những
 :::
 
 ::: figure fig:misconception-motion-needs-force {fig=m1-03-misconception-motion-needs-force width=1}
-(a) Hình ảnh sai: một "lực của cú đẩy" hướng về phía trước mà thùng hàng mang theo. (b) Các lực tác dụng lên thùng sau cú đẩy. Chỉ có lực ma sát $\mathbf{f}$ nằm ngang, và nó hướng về phía sau, nên tốc độ giảm từ 3 xuống 2 rồi \qty{1}{m/s}.
+(a) Hình ảnh sai: một "lực của cú đẩy" hướng về phía trước mà thùng hàng mang theo. (b) Các lực tác dụng lên thùng sau cú đẩy. Chỉ có lực ma sát $\mathbf{F}_f$ nằm ngang, và nó hướng về phía sau, nên tốc độ giảm từ 3 xuống 2 rồi \qty{1}{m/s}.
 :::
 
 ::: misconception mis:constant-force-constant-speed (Lực không đổi cho tốc độ không đổi)
@@ -36,10 +36,10 @@ Trước khi học vật lí, phần lớn học sinh và sinh viên có những
 *Vật lí.* Hai lực của một cặp tác dụng lên hai vật khác nhau, và các lực chỉ triệt tiêu nhau khi chúng tác dụng lên cùng một vật. Để tìm chuyển động của cỗ xe, chỉ cộng các lực tác dụng lên cỗ xe. Lực kéo về phía trước của dây có thể lớn hơn lực ma sát lên cỗ xe, và khi đó cỗ xe tăng tốc, như ở @fig:horse-and-cart. Phép thử: với mỗi lực trong một giản đồ lực, hãy nêu tên vật tác dụng lực đó. Lực cùng cặp với nó tác dụng lên vật kia, nên không có mặt trong giản đồ. @sec:free-body-diagrams cho thấy cách tách hai vật ra.
 :::
 
-::: misconception mis:normal-equals-weight (Phản lực pháp tuyến luôn bằng trọng lượng)
-*Quan niệm.* Phản lực pháp tuyến là trọng lượng của vật bị đẩy ngược lên, nên nó luôn bằng $mg$.
+::: misconception mis:normal-force-weight-pair (Phản lực pháp tuyến cùng cặp với trọng lượng)
+*Quan niệm.* Mặt bàn đẩy quyển sách lên vì quyển sách đè xuống bằng trọng lượng của nó. Vậy phản lực pháp tuyến và trọng lượng là một cặp lực tương tác của định luật 3, và chúng luôn bằng nhau.
 
-*Vật lí.* Phản lực pháp tuyến là một lực tiếp xúc, nó nhận bất cứ giá trị nào cần để vật không đi vào bề mặt. Một quyển sách nằm yên trên bàn có $F_N = mg$, nhưng hai lực này không phải một cặp. Cả hai cùng tác dụng lên quyển sách, và chúng triệt tiêu nhau vì quyển sách không có gia tốc, như ở @fig:fci-items (b). Trong thang máy đang tăng tốc đi lên, $F_N = m(g + a)$, lớn hơn $mg$, như ở @ex:lift-scale và @fig:fci-items (c). Nếu bạn ấn quyển sách xuống, $F_N$ tăng. Phép thử: đứng trên một cân sức khỏe trong thang máy và đọc số khi thang máy bắt đầu chạy và khi dừng. @sec:free-body-diagrams tìm $F_N$ từ định luật 2.
+*Vật lí.* Cả hai lực cùng tác dụng lên quyển sách, nên chúng không phải một cặp. Lực cùng cặp với trọng lượng là lực hút của quyển sách lên Trái Đất. Lực cùng cặp với phản lực pháp tuyến là lực đẩy của quyển sách lên mặt bàn. Một quyển sách nằm yên có $F_N = mg$ vì nó không có gia tốc, như ở @fig:fci-items (b), chứ không phải vì định luật 3. Trong thang máy đang tăng tốc đi lên, $F_N = m(g + a)$ lớn hơn $mg$, như ở @ex:lift-scale và @fig:fci-items (c). @sec:weight-and-normal-force cho thêm các trường hợp khác. Phép thử: đứng trên một cân sức khỏe trong thang máy và đọc số khi thang máy bắt đầu chạy và khi dừng. @sec:third-law nêu các cặp lực, và @sec:free-body-diagrams tìm $F_N$ từ định luật 2.
 :::
 
 ::: misconception mis:rest-means-no-force (Vật đứng yên không chịu lực nào)

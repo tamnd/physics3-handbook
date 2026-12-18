@@ -1,7 +1,7 @@
 ---
 title: Lực và khối lượng
 source: content/M1-mechanics/03-newtons-laws/02-force-and-mass.md
-source_hash: "7cfc7f3b"
+source_hash: "db4e0865"
 translator: agent:m1ch03
 reviewed_by: ""
 ---

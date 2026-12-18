@@ -1,4 +1,4 @@
-"""M1, Chapter 3, fig:cart-lab-setup, fig:cart-acceleration-record, fig:cart-a-vs-force, fig:medallists-fit.
+"""M1, Chapter 3, fig:newton-cart-setup, fig:cart-acceleration-record, fig:cart-a-vs-force, fig:medallists-fit.
 The figures of the labs of section 3.7: the cart pulled by a hanging bottle, and the split times of Berlin 2009."""
 
 from __future__ import annotations
@@ -27,7 +27,7 @@ DATA = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "dat
 
 @figure("m1-03-cart-lab-setup", size=(FULL, 2.3), panels=2, ratios=(1.9, 1), share=False, alt=ALT_SETUP)
 def cart_lab_setup(a, b):
-    """M1, Chapter 3, fig:cart-lab-setup. Not to scale. The table top is the line y = 0, the spool sits at its
+    """M1, Chapter 3, fig:newton-cart-setup. Not to scale. The table top is the line y = 0, the spool sits at its
     right edge, and the bottle hangs 0.7 m above the cushion."""
     ground(a, -0.2, 5.0, 0.0)
     a.segment((5.0, 0.0), (5.0, -2.2), color="ink", width=0.8)               # the edge and the leg of the table
@@ -60,9 +60,9 @@ def cart_lab_setup(a, b):
     tension = CART_MH[2] * (G - CART_A[2])
     assert abs(m_cart - 1.05) < 1e-12 and abs(tension - 1.293) < 0.001
     fbd(b, (0, 0.5), [((0, -0.9), r"\mathbf{F}_g", "right"), ((0, 0.9), r"\mathbf{F}_N", "right"),
-                      ((0.7, 0), r"\mathbf{T}", "right"), ((-0.25, 0), r"\mathbf{f}", "left")])
+                      ((0.7, 0), r"\mathbf{F}_T", "right"), ((-0.25, 0), r"\mathbf{F}_f", "left")])
     b.text((0, -0.8), "cart", pos="below")
-    fbd(b, (2.2, 0.2), [((0, tension / (CART_MH[2] * G)), r"\mathbf{T}", "right"),
+    fbd(b, (2.2, 0.2), [((0, tension / (CART_MH[2] * G)), r"\mathbf{F}_T", "right"),
                         ((0, -1.0), r"m_h\mathbf{g}", "right")])
     b.text((2.2, -1.1), "bag", pos="below")
     b.view(-0.9, 3.3, -1.5, 1.6)

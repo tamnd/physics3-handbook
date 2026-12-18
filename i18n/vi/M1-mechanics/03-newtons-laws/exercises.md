@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/M1-mechanics/03-newtons-laws/exercises.md
-source_hash: "cfef7d5d"
+source_hash: "4b5ff0b2"
 translator: agent:m1ch03
 reviewed_by: ""
 ---
@@ -105,7 +105,7 @@ Một người đi xe đạp cùng chiếc xe có tổng khối lượng \qty{80
 ## Giải phương trình chuyển động
 
 ::: exercise exr:euler-midpoint {level=2 kind=computation}
-Dùng chương trình `examples/M1/newton1d`, hoặc một bảng tính, cho mô hình chạy nước rút đã làm tròn $F/m = \qty{10}{m/s^2} - v/(\qty{1.0}{s})$ từ trạng thái nghỉ. (a) Với $h = \qty{0.1}{s}$, tìm giá trị Euler của $v$ tại $t = \qty{1.0}{s}$ và so sánh với giá trị chính xác. (b) Bắt đầu với $h = \qty{0.1}{s}$ và giảm bước một nửa mỗi lần cho đến khi sai số của $v$ tại $t = \qty{2.0}{s}$ nhỏ hơn \qty{0.01}{m/s}. Làm việc này với cả hai phương pháp. (c) Mỗi phương pháp phải tính lực bao nhiêu lần để đạt sai số này?
+Dùng chương trình `examples/M1/newton1d`, hoặc một bảng tính, cho mô hình chạy nước rút đã làm tròn $F/m = \qty{10}{m/s^2} - v/(\qty{1.0}{s})$ từ trạng thái nghỉ. (a) Với $\Delta t = \qty{0.1}{s}$, tìm giá trị Euler của $v$ tại $t = \qty{1.0}{s}$ và so sánh với giá trị chính xác. (b) Bắt đầu với $\Delta t = \qty{0.1}{s}$ và giảm bước một nửa mỗi lần cho đến khi sai số của $v$ tại $t = \qty{2.0}{s}$ nhỏ hơn \qty{0.01}{m/s}. Làm việc này với cả hai phương pháp. (c) Mỗi phương pháp phải tính lực bao nhiêu lần để đạt sai số này?
 :::
 
 ::: exercise exr:bolt-splits {level=2 kind=data}
@@ -123,5 +123,5 @@ Việc kéo xe của @exr:tow-rope.
 ## Các thí nghiệm
 
 ::: exercise exr:cart-lab-predict {level=1 kind=data}
-Trong @lab:cart-second-law, phép khớp của @fig:cart-a-vs-force cho $M = \qty{1.207}{kg} \pm \qty{0.021}{kg}$ và $f = \qty{0.09}{N} \pm \qty{0.03}{N}$. (a) Dự đoán gia tốc của xe khi trong túi có \qty{0.400}{kg} và tổng khối lượng không đổi. (b) Độ bất định nào trong hai độ bất định góp phần nhiều hơn vào độ bất định của dự đoán? (c) Tìm lực căng của dây trong khi túi rơi. Nó có bằng trọng lượng của túi không?
+Trong @lab:cart-second-law, phép khớp của @fig:cart-a-vs-force cho $M = \qty{1.207}{kg} \pm \qty{0.021}{kg}$ và $F_f = \qty{0.09}{N} \pm \qty{0.03}{N}$. (a) Dự đoán gia tốc của xe khi trong túi có \qty{0.400}{kg} và tổng khối lượng không đổi. (b) Độ bất định nào trong hai độ bất định góp phần nhiều hơn vào độ bất định của dự đoán? (c) Tìm lực căng của dây trong khi túi rơi. Nó có bằng trọng lượng của túi không?
 :::

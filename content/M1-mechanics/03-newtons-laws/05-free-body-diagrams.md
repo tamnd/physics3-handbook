@@ -33,7 +33,7 @@ $$ \mathbf{F}_\text{ext} = m_1\mathbf{a}_1 + m_2\mathbf{a}_2 + \dots + m_N\mathb
 When all the bodies have the same acceleration $\mathbf{a}$, the right side is $M\mathbf{a}$ with the total mass $M$. Then the system obeys the second law as one body. This is why the engine of a car cannot speed up the car: the forces of the engine on the other parts of the car are internal. Chapter 5 shows that the left side of @eq:system-force moves the centre of mass of the system in all cases.
 
 ::: example ex:two-blocks (Two blocks pushed together)
-Two blocks touch each other on a level table with no friction. Block 1 has a mass of \qty{3.0}{kg} and block 2 a mass of \qty{1.0}{kg}. A hand pushes block 1 toward block 2 with a horizontal force of \qty{8.0}{N}. Find the acceleration of the blocks and the force of block 1 on block 2. Then the hand pushes block 2 toward block 1 with the same force. What changes?
+Two blocks touch each other on a level table with no friction. Block 1 has a mass $m_1 = \qty{3.0}{kg}$ and block 2 a mass $m_2 = \qty{1.0}{kg}$. A hand pushes block 1 toward block 2 with a horizontal force $F = \qty{8.0}{N}$. Find the acceleration of the blocks and the force of block 1 on block 2. Then the hand pushes block 2 toward block 1 with the same force. What changes?
 
 Take the two blocks as one system. The weights and the normal forces cancel in the $y$ direction. The only horizontal external force is the push $F$ of the hand, so $a = F/(m_1 + m_2) = \qty{8.0}{N}/\qty{4.0}{kg} = \qty{2.0}{m/s^2}$.
 
@@ -61,29 +61,29 @@ For an ideal string, the total length is constant. If one end goes down by \qty{
 The Atwood machine is two masses on the ends of a string over a pulley, as in @fig:atwood-machine. George Atwood built it in the 1780s to slow down free fall, so that a clock could time it. When the two masses are nearly equal, the acceleration is a small part of $g$.
 
 ::: figure fig:atwood-machine {fig=m1-03-atwood-machine interactive=atwood-machine width=1 alt="Left: a pulley with a string over it and two hanging masses of 1.0 and 1.2 kilograms, with acceleration arrows. Centre: the free-body diagrams of the two masses, each with the tension up and the weight down. Right: for three pairs of masses, the tension as a mark between the two weights."}
-The Atwood machine. (a) Masses of \qty{1.0}{kg} and \qty{1.2}{kg} on a string over a pulley. (b) The free-body diagrams: the tension $T$ = \qty{10.70}{N} up on each mass, the weights \qty{9.81}{N} and \qty{11.77}{N} down. (c) For three pairs of masses (\qty{1.0}{kg} with 1.2, 2.0 and \qty{4.0}{kg}), the tension always lies between the two weights. In the moving figure, you set the two masses.
+The Atwood machine. (a) Masses of \qty{1.0}{kg} and \qty{1.2}{kg} on a string over a pulley. (b) The free-body diagrams: the tension $F_T$ = \qty{10.70}{N} up on each mass, the weights \qty{9.81}{N} and \qty{11.77}{N} down. (c) For three pairs of masses (\qty{1.0}{kg} with 1.2, 2.0 and \qty{4.0}{kg}), the tension always lies between the two weights. In the moving figure, you set the two masses.
 :::
 
 ::: derivation der:atwood (The acceleration of the Atwood machine)
-Take a string with no mass that does not stretch, and a pulley with no mass and no friction. Then the tension $T$ is the same on both sides. Take a $y$ axis up for each mass and let $m_2 > m_1$, so that mass 1 goes up with $a$ and mass 2 goes down with $a$. The second law for each mass is
-$$ T - m_1 g = m_1 a, \qquad m_2 g - T = m_2 a. $$
+Take a string with no mass that does not stretch, and a pulley with no mass and no friction. Then the tension $F_T$ is the same on both sides. Take a $y$ axis up for each mass and let $m_2 > m_1$, so that mass 1 goes up with $a$ and mass 2 goes down with $a$. The second law for each mass is
+$$ F_T - m_1 g = m_1 a, \qquad m_2 g - F_T = m_2 a. $$
 Add the two equations. The tension cancels, and $(m_2 - m_1)g = (m_1 + m_2)a$, so
 $$ a = \frac{m_2 - m_1}{m_1 + m_2}\,g. $$ {#eq:atwood-a}
 Put $a$ back into the first equation:
-$$ T = m_1(g + a) = \frac{2m_1m_2}{m_1 + m_2}\,g. $$ {#eq:atwood-t}
-Both results have the right units: $a$ is a number times $g$, and $T$ is a mass times $g$.
+$$ F_T = m_1(g + a) = \frac{2m_1m_2}{m_1 + m_2}\,g. $$ {#eq:atwood-t}
+Both results have the right units: $a$ is a number times $g$, and $F_T$ is a mass times $g$.
 :::
 
-The results pass three checks. When $m_1 = m_2$, $a = 0$ and $T = m_1 g$: the masses balance. When $m_2 \gg m_1$, $a \to g$ and mass 2 falls freely, while $T \to 2m_1g$ speeds mass 1 up at $g$. The tension is always between the two weights, $m_1g < T < m_2g$: it must be larger than $m_1 g$ to lift mass 1, and smaller than $m_2 g$ to let mass 2 fall. @fig:atwood-a-vs-mass-ratio shows the acceleration and the tension against the ratio of the masses.
+The results pass three checks. When $m_1 = m_2$, $a = 0$ and $F_T = m_1 g$: the masses balance. When $m_2 \gg m_1$, $a \to g$ and mass 2 falls freely, while $F_T \to 2m_1g$ speeds mass 1 up at $g$. The tension is always between the two weights, $m_1g < F_T < m_2g$: it must be larger than $m_1 g$ to lift mass 1, and smaller than $m_2 g$ to let mass 2 fall. @fig:atwood-a-vs-mass-ratio shows the acceleration and the tension against the ratio of the masses.
 
 ::: example ex:atwood (An Atwood machine with 1.0 kg and 1.2 kg)
 Masses of \qty{1.0}{kg} and \qty{1.2}{kg} hang on a light string over a light pulley with no friction. Find the acceleration, the tension, and the time for the masses to move \qty{1.0}{m} from rest.
 
-The free-body diagrams are in @fig:atwood-machine. From @eq:atwood-a, $a = (0.2/2.2) \times \const[3]{g_n} = \qty{0.892}{m/s^2}$. From @eq:atwood-t, $T = (2 \times 1.0 \times 1.2 / 2.2) \times \qty{9.81}{N} = \qty{10.70}{N}$. This value lies between the weights \qty{9.81}{N} and \qty{11.77}{N}. From $d = \tfrac{1}{2}at^2$, the masses move \qty{1.0}{m} in $t = \sqrt{2 \times \qty{1.0}{m} / \qty{0.892}{m/s^2} = \qty{1.50}{s}$. A free fall of \qty{1.0}{m} takes \qty{0.45}{s}. The machine makes the motion more than three times slower, and a hand stopwatch can time it.
+The free-body diagrams are in @fig:atwood-machine. From @eq:atwood-a, $a = (0.2/2.2) \times \const[3]{g_n} = \qty{0.892}{m/s^2}$. From @eq:atwood-t, $F_T = (2 \times \qty{1.0}{kg} \times \qty{1.2}{kg} / \qty{2.2}{kg}) \times \const[3]{g_n} = \qty{10.70}{N}$. This value lies between the weights \qty{9.81}{N} and \qty{11.77}{N}. From $d = \tfrac{1}{2}at^2$, the masses move \qty{1.0}{m} in $t = \sqrt{2 \times \qty{1.0}{m} / \qty{0.892}{m/s^2} = \qty{1.50}{s}$. A free fall of \qty{1.0}{m} takes \qty{0.45}{s}. The machine makes the motion more than three times slower, and a hand stopwatch can time it.
 :::
 
 ::: figure fig:atwood-a-vs-mass-ratio {fig=m1-03-atwood-a-vs-mass-ratio width=0.85 alt="Two curves against the mass ratio m2 over m1 from 1 to 10. The acceleration over g rises from 0 toward 1. The tension over m1 g rises from 1 toward 2. Dots mark the ratios 1.2, 2 and 4."}
-The acceleration $a/g$ and the tension $T/(m_1g)$ of the Atwood machine against the mass ratio $m_2/m_1$. At the ratio 1 the masses balance. For a large ratio, $a$ goes to $g$ and $T$ goes to $2m_1g$. The dots are the three pairs of @fig:atwood-machine.
+The acceleration $a/g$ and the tension $F_T/(m_1g)$ of the Atwood machine against the mass ratio $m_2/m_1$. At the ratio 1 the masses balance. For a large ratio, $a$ goes to $g$ and $F_T$ goes to $2m_1g$. The dots are the three pairs of @fig:atwood-machine.
 :::
 
 A real pulley has a mass and some friction, and the string has a mass. Each effect makes the acceleration smaller than @eq:atwood-a. Chapter 8 adds the mass of the pulley.

@@ -13,6 +13,10 @@ $$ \mathbf{F}_\text{net} = m\mathbf{a}. $$ {#eq:second-law}
 
 The statement above is **Newton's second law**. It is a vector equation, so it holds for each component: $F_{\text{net},x} = ma_x$, $F_{\text{net},y} = ma_y$ and $F_{\text{net},z} = ma_z$. The acceleration has the direction of the net force, not the direction of the velocity. A ball thrown up has a velocity up and a net force down, and its speed falls.
 
+::: lean law:newton-second
+Lean states the second law as a definition: a body of mass $m$ obeys it under a net force $\mathbf{F}_\text{net}(t)$ when $\mathbf{F}_\text{net}(t) = m\mathbf{a}(t)$ at each time. Here $\mathbf{a}$ is the derivative of the velocity, and $\mathbf{v}$ is the derivative of the position. A law is not a theorem, so Lean has nothing to prove here. It uses this statement as the assumption of the first law and of @prop:zero-force-motion. Experiments, such as @lab:cart-second-law, test whether nature obeys the law.
+:::
+
 The law fixes the unit of force from the units of mass, length and time.
 
 ::: definition def:newton-unit (The newton)
@@ -35,19 +39,19 @@ This force is the weight of the body. It acts on the body whether the body falls
 Each force problem starts with a free-body diagram: one body, drawn as a dot or a box, with an arrow for each force that another body exerts on it. Section 3.5 gives the method in five steps. The two examples below use it in its short form.
 
 ::: example ex:car-braking (A car that brakes)
-A car of mass \qty{1200}{kg} brakes on a level road from \qty{20}{m/s} to rest in \qty{40}{m}, with a constant deceleration. Find the net force on the car.
+A car of mass $m = \qty{1200}{kg}$ brakes on a level road from $v_0 = \qty{20}{m/s}$ to rest in $\Delta x = \qty{40}{m}$, with a constant deceleration. Find the net force on the car.
 
-The free-body diagram is in @fig:car-braking-fbd. Take $x$ in the direction of motion and $y$ up. The forces on the car are its weight $\mathbf{F}_g$ (from the Earth), the normal force $\mathbf{F}_N$ of the road (up), and the friction $\mathbf{f}$ of the road on the tyres (back). The air drag is small at these speeds and we neglect it.
+The free-body diagram is in @fig:car-braking-fbd. Take $x$ in the direction of motion and $y$ up. The forces on the car are its weight $\mathbf{F}_g$ (from the Earth), the normal force $\mathbf{F}_N$ of the road (up), and the friction $\mathbf{F}_f$ of the road on the tyres (back). The air drag is small at these speeds and we neglect it.
 
 From the motion with a constant acceleration (Chapter 1), $v^2 = v_0^2 + 2a_x\Delta x$, so
 $$ a_x = \frac{v^2 - v_0^2}{2\Delta x} = \frac{0 - (\qty{20}{m/s})^2}{2 \times \qty{40}{m}}. $$
-So $a_x = \qty{-5.0}{m/s^2}$. The $x$ component of the second law gives $-f = ma_x$, so $f = \qty{1200}{kg} \times \qty{5.0}{m/s^2} = \qty{6000}{N}$ = \qty{6.0}{kN}. The $y$ component gives $F_N - mg = 0$, so $F_N = mg = \qty{11.8}{kN}$. The car stops after $t = v_0/|a_x| = \qty{4.0}{s}$.
+So $a_x = \qty{-5.0}{m/s^2}$. The $x$ component of the second law gives $-F_f = ma_x$, so $F_f = \qty{1200}{kg} \times \qty{5.0}{m/s^2} = \qty{6.0}{kN}$. The $y$ component gives $F_N - mg = 0$, so $F_N = mg = \qty{11.8}{kN}$ with $g = \const[3]{g_n}$. The car stops after $t = v_0/|a_x| = \qty{4.0}{s}$.
 
 Check: the friction is half the weight. A good tyre on dry asphalt can give a friction of about 0.8 times the weight (Chapter 4), so this braking is firm but not an emergency stop.
 :::
 
 ::: figure fig:car-braking-fbd {fig=m1-03-car-braking-fbd width=1 alt="Left: a car on a road moves to the right with velocity arrow v and acceleration arrow a to the left. Right: a dot for the car with three force arrows: the weight down, the normal force of the road up with the same length, and the friction of the road to the left."}
-A car that brakes. (a) The car moves to the right and its acceleration points to the left. (b) Its free-body diagram: the weight $\mathbf{F}_g$ = \qty{11.8}{kN}, the normal force $\mathbf{F}_N$ = \qty{11.8}{kN} and the friction $\mathbf{f}$ = \qty{6.0}{kN}. The net force is the friction, and it points along $\mathbf{a}$, not along $\mathbf{v}$.
+A car that brakes. (a) The car moves to the right and its acceleration points to the left. (b) Its free-body diagram: the weight $\mathbf{F}_g$ = \qty{11.8}{kN}, the normal force $\mathbf{F}_N$ = \qty{11.8}{kN} and the friction $\mathbf{F}_f$ = \qty{6.0}{kN}. The net force is the friction, and it points along $\mathbf{a}$, not along $\mathbf{v}$.
 :::
 
 ::: example ex:lift-scale (A scale in a lift)
@@ -55,7 +59,7 @@ A person of mass \qty{60}{kg} stands on a bathroom scale in a lift. The lift sta
 
 A bathroom scale measures the force with which it pushes up on the feet, the normal force $\mathbf{F}_N$. It shows this force divided by \const[3]{g_n}, as a mass in kilograms. The free-body diagram of the person is in @fig:lift-scale-fbd. Take $y$ up. The $y$ component of the second law is
 $$ F_N - mg = ma_y, \qquad F_N = m(g + a_y). $$
-With $a_y = \qty{1.5}{m/s^2}$, $F_N = \qty{60}{kg} \times (\const[3]{g_n} + \qty{1.5}{m/s^2}) = \qty{679}{N}$. The scale reads $679/9.81 = \qty{69.2}{kg}$, which is 15 percent more than at rest. When the lift slows down at the top, $a_y$ is negative and the scale reads less than \qty{60}{kg}. In a lift that falls freely, $a_y = -g$ and the scale reads zero. At school you met this result as a rule (S14); here it follows from the diagram.
+With $a_y = \qty{1.5}{m/s^2}$, $F_N = \qty{60}{kg} \times (\const[3]{g_n} + \qty{1.5}{m/s^2}) = \qty{679}{N}$. The scale reads $\qty{679}{N}/\const[3]{g_n} = \qty{69.2}{kg}$, which is 15 percent more than at rest. When the lift slows down at the top, $a_y$ is negative and the scale reads less than \qty{60}{kg}. In a lift that falls freely, $a_y = -g$ and the scale reads zero. At school you met this result as a rule (S14); here it follows from the diagram.
 :::
 
 ::: figure fig:lift-scale-fbd {fig=m1-03-lift-scale-fbd width=0.8 alt="Left: a person on a scale in a lift, with an acceleration arrow up. Right: the free-body diagram of the person: the weight of 589 newtons down and a longer normal force of 679 newtons up."}
@@ -80,6 +84,10 @@ If $\mathbf{F}_\text{net} = \mathbf{0}$ at all times, then $\mathbf{r}(t) = \mat
 
 ::: proof
 From @eq:second-law, $m\,\mathrm{d}\mathbf{v}/\mathrm{d}t = \mathbf{0}$ with $m > 0$, so each component of $\mathbf{v}$ has a zero derivative and is constant: $\mathbf{v}(t) = \mathbf{v}_0$. Then each component of $\mathbf{r}$ has the constant derivative $\mathbf{v}_0$, and the mean value theorem gives $\mathbf{r}(t) - \mathbf{r}_0 = \mathbf{v}_0 t$.
+:::
+
+::: lean prop:zero-force-motion
+Lean proves this proposition for a body of mass $m > 0$ that obeys the second law with a net force that is zero at all times. The proof follows the one above: the acceleration is zero, so the velocity is constant, and then $\mathbf{r}(t) = \mathbf{r}_0 + \mathbf{v}_0 t$. Lean does not split the vectors into components. It uses the theorem of Mathlib that a function with a zero derivative is constant, a form of the mean value theorem. On a line, Lean also shows that such a motion is a free particle of Physlib (ClassicalMechanics.FreeParticle), which obeys the second law of Physlib with no force.
 :::
 
 The proposition does not make the first law a special case of the second. The second law holds only in inertial frames, and the first law is what tells us which frames these are.
