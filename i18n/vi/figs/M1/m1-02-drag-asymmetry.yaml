@@ -1,0 +1,5 @@
+# The labels of figs/M1/m1-02-drag-asymmetry.py in Vietnamese.
+'$\text{rise } 0.75\ \mathrm{s}$': '$\text{lên } 0{,}75\ \mathrm{s}$'
+'$\text{fall } 1.00\ \mathrm{s}$': '$\text{rơi } 1{,}00\ \mathrm{s}$'
+'$9.59\ \mathrm{m}$': '$9{,}59\ \mathrm{m}$'
+'Dots show a table tennis ball every 0.1 s. They start far apart near the origin and climb to a top near x = 6 m and y = 3.9 m. After the top they come closer together and fall steeply to land near 9.6 m. A dotted vertical line marks the top; the rise to its left lasts 0.75 s and the fall to its right lasts 1.00 s.': 'Các chấm cho vị trí của một quả bóng bàn sau mỗi 0,1 s. Chúng bắt đầu cách xa nhau gần gốc tọa độ và đi lên đến một đỉnh gần x = 6 m và y = 3,9 m. Sau đỉnh, chúng sát nhau hơn và rơi dốc xuống, chạm đất gần 9,6 m. Một đường thẳng đứng chấm chấm đánh dấu đỉnh; đoạn đi lên bên trái nó kéo dài 0,75 s và đoạn rơi bên phải nó kéo dài 1,00 s.'

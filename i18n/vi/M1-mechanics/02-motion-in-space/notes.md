@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/M1-mechanics/02-motion-in-space/notes.md
-source_hash: "e94f14cf"
+source_hash: "2f7d8308"
 translator: agent:m1ch02
 reviewed_by: ""
 ---
@@ -12,13 +12,15 @@ Trước Galilei, sách hướng dẫn của các pháo thủ vẽ đường đi
 
 Các con số của Galilei thiếu 3 phần trăm so với mô hình một quả cầu lăn không hao hụt, và Breiland xét các lực cản giải thích khoảng chênh này [@breiland2022]. Các con số đủ tốt để ủng hộ parabol, và chúng cho thấy Galilei đo đạc cẩn thận: độ tản mát của các khoảng cách của ông vào khoảng 15 punti, gần 1,4 cm.
 
+Gia tốc của chuyển động tròn đều có lịch sử riêng của nó. Trong cuốn *Principia* (Quyển 1, Mệnh đề 4 và các hệ quả), Newton chỉ ra rằng một vật chuyển động trên một đường tròn với tốc độ không đổi cần một lực hướng về tâm. Lực này tỉ lệ với $v^2/r$. Một lời chú giải thêm rằng Huygens đã so sánh lực hấp dẫn với "lực li tâm" của một vật trên đường tròn trong cuốn *Horologium oscillatorium* năm 1673 [@newton1999]. Về sau Newton so sánh sự rơi của Mặt Trăng về phía Trái Đất với sự rơi của một hòn đá, như @ex:moon-acceleration làm với các con số.
+
 ## Đi tiếp đến đâu
 
-Mục 2.4 thêm không khí vào chuyển động ném và cho thấy khi nào parabol không còn đúng. Chương 3 giải thích vì sao $\mathbf{a} = \mathbf{g}$: lực duy nhất tác dụng lên vật là trọng lượng $m\mathbf{g}$ của nó. Chương 6 cho thấy vì sao tốc độ ở chân mặt phẳng nghiêng của Galilei tăng theo $\sqrt{h}$, và Chương 8 cho thấy vì sao một quả cầu lăn chậm hơn một quả cầu trượt. Chương 12 cho thấy parabol là một mẩu nhỏ của một elip quanh tâm Trái Đất. Chương 13 thêm độ lệch nhỏ mà sự quay của Trái Đất gây ra cho một phát bắn xa. Bán kính cong và việc tách gia tốc thành $a_\parallel$ và $a_\perp$ là điểm khởi đầu của hình học đường cong trong math3:N2, Chương 3. Ngày nay, cùng các phương trình đó, có thêm lực cản và chuyển động quay, chạy trong phần mềm theo dõi bóng trong quần vợt, bóng đá và bóng chày. Đường bao của @sec:envelope cho vùng an toàn quanh vòng ném của môn đẩy tạ hay quanh một màn bắn pháo hoa.
+Chương 4 suy ra các định luật lực cản của @mod:air-drag và tốc độ giới hạn từ các lực của không khí, và đo chúng bằng những tờ giấy lọc cà phê. Chương 3 cho thấy gia tốc hướng tâm cần một hợp lực hướng về tâm, và Chương 11 so sánh gia tốc của Mặt Trăng với $g$. Chương 3 giải thích vì sao $\mathbf{a} = \mathbf{g}$: lực duy nhất tác dụng lên vật là trọng lượng $m\mathbf{g}$ của nó. Chương 6 cho thấy vì sao tốc độ ở chân mặt phẳng nghiêng của Galilei tăng theo $\sqrt{h}$, và Chương 8 cho thấy vì sao một quả cầu lăn chậm hơn một quả cầu trượt. Chương 12 cho thấy parabol là một mẩu nhỏ của một elip quanh tâm Trái Đất. Chương 13 thêm độ lệch nhỏ mà sự quay của Trái Đất gây ra cho một phát bắn xa. Bán kính cong và việc tách gia tốc thành $a_\parallel$ và $a_\perp$ là điểm khởi đầu của hình học đường cong trong math3:N2, Chương 3. Ngày nay, cùng các phương trình đó, có thêm lực cản và chuyển động quay, chạy trong phần mềm theo dõi bóng trong quần vợt, bóng đá và bóng chày. Đường bao của @sec:envelope cho vùng an toàn quanh vòng ném của môn đẩy tạ hay quanh một màn bắn pháo hoa.
 
 ## Sách khác
 
-Kleppner và Kolenkow [@kleppner2014, Chương 1] trình bày vectơ, đạo hàm của vectơ và chuyển động trong mặt phẳng ở trình độ của chương này, với các bài toán khó hơn. Feynman [@feynman1963, Chương 11] giải thích vì sao vật lý dùng vectơ, và vì sao một định luật viết bằng vectơ không phụ thuộc vào các trục. French [@french1971] đặt động học cạnh lịch sử và các phép đo của nó. Morin [@morin2008] có nhiều bài toán khó về chuyển động ném, phần lớn có lời giải đầy đủ.
+Kleppner và Kolenkow [@kleppner2014, Chương 1] trình bày vectơ, đạo hàm của vectơ và chuyển động trong mặt phẳng ở trình độ của chương này, với các bài toán khó hơn. Feynman [@feynman1963, Chương 11] giải thích vì sao vật lý dùng vectơ, và vì sao một định luật viết bằng vectơ không phụ thuộc vào các trục. French [@french1971] đặt động học cạnh lịch sử và các phép đo của nó. Morin [@morin2008] có nhiều bài toán khó về chuyển động ném, phần lớn có lời giải đầy đủ. Achenbach [@achenbach1972] đo lực cản của những quả cầu nhẵn qua sự giảm mạnh của $C_\mathrm{D}$ và xa hơn nữa, và Bearman cùng Harvey [@bearman1976] đo lực cản và lực nâng của những quả bóng golf đang quay.
 
 ## Thảo luận
 

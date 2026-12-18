@@ -123,3 +123,41 @@ def galileo_rolling(h: float) -> float:
     """The landing distance of a sphere that rolls without slipping from height h and leaves the table horizontally:
     v^2 = (10/7) g h and d = v sqrt(2H/g) = 2 sqrt((5/7) h H)."""
     return 2 * math.sqrt(5 / 7 * h * GALILEO_TABLE)
+
+
+def flight(v0: float, theta_deg: float, vt: float, law: str = "quadratic", dt: float = 1e-3):
+    """The range and the time of flight of a path in air from level ground."""
+    pts, tf = drag_path(v0, theta_deg, vt, law, dt=dt, every=10 ** 9)
+    return float(pts[-1, 0]), tf
+
+
+def best_angle(v0: float, vt: float, law: str = "quadratic", lo: float = 10.0, hi: float = 46.0,
+               tol: float = 0.01, dt: float = 1e-3) -> float:
+    """The launch angle in degrees that gives the largest range in air, by golden-section search."""
+    k = (math.sqrt(5) - 1) / 2
+    a, b = lo, hi
+    c, d = b - k * (b - a), a + k * (b - a)
+    fc, fd = flight(v0, c, vt, law, dt)[0], flight(v0, d, vt, law, dt)[0]
+    while b - a > tol:
+        if fc > fd:
+            b, d, fd = d, c, fc
+            c = b - k * (b - a)
+            fc = flight(v0, c, vt, law, dt)[0]
+        else:
+            a, c, fc = c, d, fd
+            d = a + k * (b - a)
+            fd = flight(v0, d, vt, law, dt)[0]
+    return (a + b) / 2
+
+
+# The two balls of Section 2.4, with C_D = 0.5 and an air density of 1.2 kg/m^3: a table tennis ball (2.7 g, 40 mm,
+# ITTF Handbook 2022, Law 2.3) and a golf ball at the limits of the Rules of Equipment (45.93 g, 42.67 mm).
+CD, RHO_AIR = 0.5, 1.2
+
+
+def terminal_speed(m: float, d: float) -> float:
+    return math.sqrt(2 * m * G / (CD * RHO_AIR * math.pi * d * d / 4))
+
+
+VT_TT = terminal_speed(2.7e-3, 0.040)       # 8.38 m/s
+VT_GOLF = terminal_speed(45.93e-3, 0.04267)  # 32.4 m/s

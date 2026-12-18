@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.59pt" height="149.95pt" viewBox="0 0 358.59 149.95">
 <!-- figure m1-02-projectile-parabola from figs/M1/m1-02-projectile-parabola.py, function parabola; fig:projectile-parabola -->
-<metadata id="m3-figure">{"name": "m1-02-projectile-parabola", "source": "figs/M1/m1-02-projectile-parabola.py", "function": "parabola", "labels": ["fig:projectile-parabola"], "sha256": "c453b3453f8e7223d138d1e71bdd55378e9e7a4e169ab09c4bcc702b40a81a0b", "alt": "Three parabolic paths start from the origin at 20 m/s. The path at 45 degrees lands furthest, near 41 m. The paths at 30 and 60 degrees land at the same point, near 35 m; the 60 degree path goes three times as high."}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-projectile-parabola", "source": "figs/M1/m1-02-projectile-parabola.py", "function": "parabola", "labels": ["fig:projectile-parabola"], "sha256": "772f0cda2ddb9f771be9a237baf87299c6fd712e036927d744f109061746dba3", "alt": "Three parabolic paths start from the origin at 20 m/s. The path at 45 degrees lands furthest, near 41 m. The paths at 30 and 60 degrees land at the same point, near 35 m; the 60 degree path goes three times as high."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

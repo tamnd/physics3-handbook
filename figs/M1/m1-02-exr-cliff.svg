@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="208.44pt" height="132.68pt" viewBox="0 0 208.44 132.68">
 <!-- figure m1-02-exr-cliff from figs/M1/m1-02-exr-cliff.py, function cliff; fig:exr-cliff -->
-<metadata id="m3-figure">{"name": "m1-02-exr-cliff", "source": "figs/M1/m1-02-exr-cliff.py", "function": "cliff", "labels": ["fig:exr-cliff"], "sha256": "ea1146c1d9d7f9f6ad1852150a7126578c9181ba87a6a2084a3c62c092771bef", "alt": "A cliff 25 m high at the left. A stone leaves its top edge at 12 m/s, 30 degrees above the horizontal, rises a little and falls on a dashed curve to the flat ground at the right."}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-exr-cliff", "source": "figs/M1/m1-02-exr-cliff.py", "function": "cliff", "labels": ["fig:exr-cliff"], "sha256": "e1512690a1d959323fd02f7738f2c41700a3d5bc2096c982f08abe811ca3a421", "alt": "A cliff 25 m high at the left. A stone leaves its top edge at 12 m/s, 30 degrees above the horizontal, rises a little and falls on a dashed curve to the flat ground at the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

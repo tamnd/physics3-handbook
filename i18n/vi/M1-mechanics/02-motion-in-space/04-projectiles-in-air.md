@@ -1,0 +1,121 @@
+---
+title: Chuyển động ném trong không khí
+source: content/M1-mechanics/02-motion-in-space/04-projectiles-in-air.md
+source_hash: "891ede75"
+translator: agent:m1ch02
+reviewed_by: ""
+---
+
+Ném một quả bóng bàn với 20 m/s theo góc 45°. Công thức của @der:projectile-range nói rằng nó chạm đất cách 40,8 m, nhưng nó chạm đất cách chưa đến 10 m. Không khí đẩy lên mọi vật chuyển động trong nó, và với một quả bóng nhẹ, lực đẩy này lớn hơn trọng lượng của bóng. Mục này thêm không khí vào mô hình của @sec:projectiles. Ta giải chính xác một định luật của không khí và giải một định luật thứ hai bằng máy tính. Sau đó ta xem không khí làm gì với hình dạng của đường đi và với góc tốt nhất.
+
+## Một mô hình của không khí {#sec:drag-model}
+
+Không khí đẩy lên một vật đang chuyển động theo hướng ngược với vận tốc của nó. Chương 3 gọi một lực đẩy như vậy là một lực, và Chương 4 nghiên cứu kĩ lực cản. Ở đây ta chỉ cần gia tốc mà không khí truyền cho vật. Hai định luật đơn giản mô tả tốt gia tốc này trong hai miền khác nhau của kích thước và tốc độ.
+
+::: model mod:air-drag (Lực cản tuyến tính và lực cản bậc hai)
+Một vật chuyển động trong không khí đứng yên với vận tốc $\mathbf{v}$ và tốc độ $v$. Gia tốc của nó là $\mathbf{g}$ cộng với một phần do không khí, hướng ngược với $\mathbf{v}$. Độ lớn của phần này tăng theo tốc độ, theo một trong hai cách:
+
+$$ \mathbf{a} = \mathbf{g} - \frac{g}{v_t}\,\mathbf{v} \quad \text{(linear drag)}, \qquad \mathbf{a} = \mathbf{g} - \frac{g}{v_t^2}\,v\,\mathbf{v} \quad \text{(quadratic drag)}. $$ {#eq:drag-laws}
+
+Hằng số $v_t$ là tốc độ giới hạn của vật (Chương 4). Một vật rơi thẳng xuống với tốc độ $v_t$ có $\mathbf{a} = 0$, vì không khí triệt tiêu $\mathbf{g}$, và nó giữ nguyên tốc độ này.
+
+Lực cản tuyến tính đúng với những vật nhỏ ở tốc độ thấp, như một giọt sương mù hay một hạt phấn hoa, khi không khí chảy êm quanh vật. Lực cản bậc hai đúng với một quả bóng trong không khí ở tốc độ của một trận đấu. Không định luật nào tính đến sự quay của vật hay gió.
+:::
+
+Chương 4 tìm tốc độ giới hạn của một quả bóng khối lượng $m$ và đường kính $d$ dưới lực cản bậc hai. Với diện tích tiết diện $A = \pi d^2/4$, khối lượng riêng $\rho_\text{air}$ của không khí và hệ số cản $C_\mathrm{D}$,
+
+$$ v_t = \sqrt{\frac{2mg}{C_\mathrm{D}\,\rho_\text{air}\,A}}. $$ {#eq:terminal-speed-ball}
+
+Với một quả bóng nhẵn, $C_\mathrm{D}$ gần bằng $0{,}5$ trong một miền tốc độ rộng, và nó giảm mạnh khi tốc độ vượt quá một tốc độ tới hạn [@achenbach1972]. Các vết lõm của một quả bóng golf dời sự giảm này xuống một tốc độ thấp hơn, và một quả bóng đang quay còn chịu một lực đẩy theo phương ngang qua đường đi của nó [@bearman1976]. Ta dùng $C_\mathrm{D} = 0{,}5$ và $\rho_\text{air} = 1{,}2$ kg/m³ cho mọi quả bóng trong mục này.
+
+::: estimate est:when-air-matters (Khi nào không khí đáng kể?)
+Dưới lực cản bậc hai, không khí truyền cho một quả bóng có tốc độ $v$ gia tốc $g\,(v/v_t)^2$, nên tỉ số giữa phần do không khí và $g$ là $(v/v_t)^2$. Không khí làm thay đổi tầm xa một phần có cỡ chừng ấy.
+
+Một viên bi thủy tinh đường kính 16 mm có khối lượng gần 5,4 g. Khi đó @eq:terminal-speed-ball cho $v_t \approx 30$ m/s. Ở 2 m/s, như trong @lab:galileo-ramp, tỉ số là $(2/30)^2 \approx 0{,}004$, và mô hình chân không đúng. Một quả bóng bàn có $m = 2{,}7$ g và $d = 40$ mm [@ittf2022], nên $v_t = 8{,}4$ m/s. Ở 20 m/s, phần do không khí bằng $(20/8{,}4)^2 \approx 6$ lần $g$ lúc ném, và mô hình chân không không còn đúng.
+
+Một quả bóng đá có khối lượng từ 410 g đến 450 g và chu vi từ 68 cm đến 70 cm [@ifab2026]. Với $m = 0{,}43$ kg và $d = 0{,}22$ m, @eq:terminal-speed-ball cho $v_t \approx 19$ m/s. Với cú sút ở 25 m/s của @ex:football-range, phần do không khí bằng $(25/19)^2 \approx 1{,}7$ lần $g$ lúc sút.
+:::
+
+## Lực cản tuyến tính: một nghiệm chính xác {#sec:linear-drag}
+
+Dưới lực cản tuyến tính, hai thành phần của @eq:drag-laws là $a_x = -(g/v_t)\,v_x$ và $a_y = -g - (g/v_t)\,v_y$. Mỗi thành phần chỉ chứa thành phần vận tốc của chính nó, nên các thành phần vẫn không ảnh hưởng đến nhau, như trong @sec:independent-components.
+
+::: derivation der:linear-drag-path (Đường đi dưới lực cản tuyến tính)
+Vật rời gốc tọa độ lúc $t = 0$ với các thành phần vận tốc $v_{0x} = v_0\cos\theta$ và $v_{0y} = v_0\sin\theta$. Phương trình $\dot{v}_x = -(g/v_t)\,v_x$ nói rằng $v_x$ thay đổi với tốc độ tỉ lệ với chính nó. Nghiệm của nó là $v_x = v_{0x}\,e^{-gt/v_t}$ (math3:N1, Chương 17). Với phần thẳng đứng, đặt $u = v_y + v_t$. Khi đó $\dot{u} = \dot{v}_y = -g - (g/v_t)\,v_y = -(g/v_t)\,u$, nên $u = (v_{0y} + v_t)\,e^{-gt/v_t}$. Lấy tích phân thêm một lần từ $x = y = 0$:
+
+$$ x(t) = \frac{v_{0x}v_t}{g}\left(1 - e^{-gt/v_t}\right), \qquad y(t) = \frac{v_t}{g}\left(v_{0y} + v_t\right)\left(1 - e^{-gt/v_t}\right) - v_t\,t. $$ {#eq:linear-drag-position}
+
+Vật không thể vượt qua đường thẳng đứng $x = v_{0x}v_t/g$. Về sau, $v_x \to 0$ và $v_y \to -v_t$, nên vật rơi thẳng xuống với tốc độ giới hạn của nó. Đỉnh của đường đi là nơi $v_y = 0$, vào thời điểm $t_\text{top} = (v_t/g)\ln(1 + v_{0y}/v_t)$. Vì $\ln(1 + u) < u$ với $u > 0$, thời gian này nhỏ hơn giá trị trong chân không $v_{0y}/g$.
+:::
+
+Đường đi nhận được khi bạn rút $t$ từ $x(t)$ rồi thay vào $y(t)$:
+
+$$ y = \frac{v_{0y} + v_t}{v_{0x}}\,x + \frac{v_t^2}{g}\ln\!\left(1 - \frac{g x}{v_{0x}v_t}\right). $$ {#eq:linear-drag-path}
+
+Với lực cản yếu, khai triển lôgarit thành $\ln(1 - w) = -w - w^2/2 - w^3/3 - \dotsb$. Hai số hạng đầu lại cho parabol @eq:projectile-path. Số hạng thứ ba thêm $-g^2x^3/(3v_{0x}^3 v_t)$, kéo đường đi xuống ngày càng nhiều khi $x$ tăng. Nếu bạn đưa số hạng này vào điều kiện $y(R) = 0$, tầm xa trở thành
+
+$$ R \approx \frac{v_0^2\sin 2\theta}{g}\left(1 - \frac{4 v_0\sin\theta}{3 v_t}\right). $$ {#eq:linear-drag-range}
+
+Với $v_0 = 20$ m/s, $\theta = 45°$ và $v_t = 100$ m/s, công thức này cho $R \approx 33{,}1$ m. Đường đi chính xác cho 34,2 m, và số hạng tiếp theo theo $v_0/v_t$ bù phần chênh lệch. @fig:linear-drag-paths cho các đường đi chính xác với lực cản mạnh hơn.
+
+::: figure fig:linear-drag-paths {fig=m1-02-linear-drag-paths width=0.9}
+Các đường đi dưới lực cản tuyến tính ở 20 m/s và 45°, với các tốc độ giới hạn 40 m/s, 20 m/s và 10 m/s, và trong chân không (nét đứt). Tầm xa là 27,2 m, 20,0 m và 12,7 m. Mỗi đường đi cong xuống về phía đường thẳng đứng $x = v_{0x}v_t/g$ của nó, được vẽ với $v_t = 10$ m/s và 20 m/s.
+:::
+
+## Lực cản bậc hai: một nghiệm số {#sec:quadratic-drag}
+
+Dưới lực cản bậc hai, các thành phần của @eq:drag-laws là
+
+$$ a_x = -\frac{g}{v_t^2}\,v\,v_x, \qquad a_y = -g - \frac{g}{v_t^2}\,v\,v_y, \qquad v = \sqrt{v_x^2 + v_y^2}. $$ {#eq:quadratic-drag-components}
+
+Giờ mỗi thành phần chứa tốc độ $v$, và $v$ chứa cả hai thành phần. Chuyển động ngang phụ thuộc vào chuyển động thẳng đứng, và kết quả của @sec:independent-components không còn đúng. Các phương trình này không có nghiệm biểu diễn bằng các hàm thông thường, nên ta giải chúng bằng máy tính.
+
+Trạng thái của quả bóng là bốn số $(x, y, v_x, v_y)$, và @eq:quadratic-drag-components cho tốc độ thay đổi của chúng. Một phương pháp số đưa trạng thái tiến lên theo những bước thời gian nhỏ $\Delta t$. Các hình của ta dùng phương pháp Runge-Kutta bậc bốn với $\Delta t = 1$ ms (math3:N1, Chương 13). Ta kiểm tra nó theo hai cách. Khi không có lực cản, nó cho parabol của @eq:projectile-path chính xác đến $10^{-6}$ m. Khi ta chia đôi bước, tầm xa của quả bóng bàn thay đổi chưa đến $10^{-7}$ m. @fig:quadratic-drag-paths cho thấy các đường đi với ba tốc độ giới hạn.
+
+::: figure fig:quadratic-drag-paths {fig=m1-02-quadratic-drag-paths interactive=quadratic-drag-paths width=0.9}
+Các đường đi dưới lực cản bậc hai ở 20 m/s và 45°, và trong chân không (nét đứt). Các tốc độ giới hạn là 32,4 m/s (một quả bóng golf), 16 m/s và 8,4 m/s (một quả bóng bàn). Một chấm đánh dấu đỉnh của mỗi đường đi. Khi lực cản tăng, đỉnh dời về phía trước và đoạn rơi dốc hơn.
+:::
+
+::: example ex:table-tennis-golf (Một quả bóng bàn và một quả bóng golf)
+Hai quả bóng có kích thước gần như nhau được ném với 20 m/s theo góc 45°. Quả bóng bàn có $m = 2{,}7$ g và $d = 40$ mm [@ittf2022]. Quả bóng golf có $m = 45{,}93$ g và $d = 42{,}67$ mm, các giới hạn của luật [@randa2019]. Tìm tốc độ giới hạn và tầm xa của chúng.
+
+Với quả bóng bàn, diện tích là $A = \pi (\qty{0.040}{m})^2/4 = \qty{1.257e-3}{m^2}$, và @eq:terminal-speed-ball cho $v_t = \sqrt{2 \times 0{,}0027 \times 9{,}81/(0{,}5 \times 1{,}2 \times 1{,}257 \times 10^{-3})}\ \mathrm{m/s} = \qty{8.38}{m/s}$. Với quả bóng golf, $A = \pi (\qty{0.04267}{m})^2/4 = \qty{1.430e-3}{m^2}$ và $v_t = \sqrt{2 \times 0{,}04593 \times 9{,}81/(0{,}5 \times 1{,}2 \times 1{,}430 \times 10^{-3})}\ \mathrm{m/s} = \qty{32.4}{m/s}$. Quả bóng golf nặng gấp 17 lần và có diện tích gần như bằng, nên tốc độ giới hạn của nó lớn hơn khoảng $\sqrt{17} \approx 4$ lần.
+
+Nghiệm số cho quả bóng bàn tầm xa 9,59 m và thời gian bay 1,75 s. Với quả bóng golf, nó cho 31,8 m và 2,69 s. Trong chân không, cả hai sẽ bay 40,8 m trong 2,88 s. Quả bóng bàn mất 76 phần trăm tầm xa trong chân không, và quả bóng golf mất 22 phần trăm.
+:::
+
+## Đường đi không đối xứng {#sec:drag-asymmetry}
+
+Trong chân không, đường đi là một parabol có trục thẳng đứng, và đoạn đi xuống là ảnh qua gương của đoạn đi lên. Trong không khí, sự đối xứng này mất đi, như @fig:drag-asymmetry cho thấy. Quả bóng đi xuống lâu hơn đi lên, và đoạn rơi của nó dốc hơn đoạn lên.
+
+Ta chứng tỏ điều thứ nhất với một quả bóng ném thẳng lên đến độ cao $H$. Cho đoạn đi lên chạy ngược thời gian. Nó trở thành một chuyển động từ trạng thái nghỉ ở đỉnh xuống mặt đất. Trên đường đi lên, không khí và trọng lực đều hướng xuống, nên độ lớn của gia tốc ít nhất là $g$. Trên đường đi xuống, không khí hướng lên, nên độ lớn này nhiều nhất là $g$. Từ trạng thái nghỉ, vật có gia tốc lớn hơn đi hết $H$ trong thời gian ngắn hơn. Vậy đoạn đi lên mất ít thời gian hơn đoạn rơi.
+
+Điều thứ hai đến từ chuyển động ngang. Không khí luôn làm giảm $v_x$, nên quả bóng tiến về phía trước chậm hơn trong nửa sau của chuyến bay so với nửa đầu. Đỉnh của đường đi nằm quá điểm giữa của tầm xa, và quả bóng đi xuống theo một góc dốc hơn góc lúc đi lên.
+
+::: figure fig:drag-asymmetry {fig=m1-02-drag-asymmetry width=0.9}
+Quả bóng bàn của @ex:table-tennis-golf, sau mỗi khoảng 0,1 s. Nó đi lên trong 0,75 s và rơi trong 1,00 s. Đỉnh ở $x = 5{,}9$ m, bằng 62 phần trăm tầm xa. Các chấm sát nhau ở gần cuối, nơi quả bóng đi xuống theo góc 71° dưới phương ngang với 7,0 m/s, không thấp hơn $v_t$ nhiều.
+:::
+
+## Góc tốt nhất nhỏ hơn 45° {#sec:best-angle}
+
+Trong chân không, góc 45° cho tầm xa lớn nhất. Trong không khí, một góc thấp hơn thì tốt hơn. Một đường đi cao ở trong không khí lâu, và trong suốt thời gian đó không khí lấy đi tốc độ ngang. Một đường đi thấp hơn ở trong không khí ít thời gian hơn và giữ được nhiều tốc độ ngang hơn.
+
+Với lực cản tuyến tính và $v_0 \ll v_t$, đưa @eq:linear-drag-range vào điều kiện $\mathrm{d}R/\mathrm{d}\theta = 0$ và đặt $\theta = 45° + \delta$ với $\delta$ nhỏ. Đến bậc một, $\delta = -v_0/(3\sqrt{2}\,v_t)$ radian. Vậy góc tốt nhất là
+
+$$ \theta_\text{best} \approx 45° - 13.5° \times \frac{v_0}{v_t} \quad \text{(linear drag)}. $$ {#eq:best-angle-linear}
+
+Với lực cản bậc hai, nghiệm số cho @fig:best-angle-vs-drag. Góc tốt nhất của quả bóng golf ở 20 m/s là 43,1°, và của quả bóng bàn là 34,8°. Một quả bóng golf thật còn quay ngược, điều này cho nó một lực nâng [@bearman1976] và lại làm thay đổi góc tốt nhất.
+
+::: figure fig:best-angle-vs-drag {fig=m1-02-best-angle-vs-drag width=0.7}
+Góc ném cho tầm xa lớn nhất, theo $v_0/v_t$, với lực cản tuyến tính và với lực cản bậc hai. Đường chấm chấm là @eq:best-angle-linear. Hai dấu là quả bóng golf và quả bóng bàn của @ex:table-tennis-golf ở 20 m/s.
+:::
+
+::: pitfall
+Không khí không chỉ làm ngắn đường đi. Nó làm thay đổi hình dạng của đường đi. Đừng thu nhỏ parabol trong chân không cho khớp với một tầm xa đo được, vì đường đi trong không khí thấp hơn ở đầu đoạn rơi và dốc hơn ở cuối.
+:::
+
+::: check chk:projectiles-in-air
+1. Một quả bóng có $v_t = 40$ m/s. Dưới lực cản bậc hai, gia tốc do không khí bằng bao nhiêu phần của $g$ ở các tốc độ 4 m/s và 40 m/s?
+2. Dưới lực cản tuyến tính, một vật ném với 10 m/s theo góc 60° có thể đi xa nhất bao nhiêu theo phương ngang, nếu $v_t = 5$ m/s?
+3. Vì sao quả bóng của @fig:drag-asymmetry rơi lâu hơn thời gian nó đi lên?
+:::

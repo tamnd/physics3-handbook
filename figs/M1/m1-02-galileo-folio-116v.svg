@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.38pt" height="133.82pt" viewBox="0 0 298.38 133.82">
 <!-- figure m1-02-galileo-folio-116v from figs/M1/m1-02-galileo-folio-116v.py, function folio; fig:galileo-folio-116v -->
-<metadata id="m3-figure">{"name": "m1-02-galileo-folio-116v", "source": "figs/M1/m1-02-galileo-folio-116v.py", "function": "folio", "labels": ["fig:galileo-folio-116v"], "sha256": "f97520106d802594d48c0baf67e619b8fd75e8558982978880402555398c3904", "alt": "A table 828 punti high stands at the left. Five half parabolas start at its top edge and land on the floor at 800, 1172, 1328, 1340 and 1500 punti from its foot. Each landing point is labelled with its distance d; the shortest and longest paths carry their release heights, h = 300 and h = 1000."}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-galileo-folio-116v", "source": "figs/M1/m1-02-galileo-folio-116v.py", "function": "folio", "labels": ["fig:galileo-folio-116v"], "sha256": "c9a9141218cf092a6625c573e082780704dff937c755bd7aa78277dcf8456524", "alt": "A table 828 punti high stands at the left. Five half parabolas start at its top edge and land on the floor at 800, 1172, 1328, 1340 and 1500 punti from its foot. Each landing point is labelled with its distance d; the shortest and longest paths carry their release heights, h = 300 and h = 1000."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

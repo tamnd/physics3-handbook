@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.84pt" height="132.1pt" viewBox="0 0 301.84 132.1">
 <!-- figure m1-02-projectile-components from figs/M1/m1-02-projectile-components.py, function components; fig:projectile-components -->
-<metadata id="m3-figure">{"name": "m1-02-projectile-components", "source": "figs/M1/m1-02-projectile-components.py", "function": "components", "labels": ["fig:projectile-components"], "sha256": "d724ac678401034ae15140b293dc9503ae33162209d2a77a947f43110521a4a7", "alt": "A parabolic path with dots at equal time steps. Dashed lines carry each dot down to the x axis, where the dots are equally spaced. The dots on the y axis mark the heights; they are close together near the top and far apart near the ground."}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-projectile-components", "source": "figs/M1/m1-02-projectile-components.py", "function": "components", "labels": ["fig:projectile-components"], "sha256": "886dadbc01d951ed2ea1038852f51505ce26591c573ea7b315c7899762fb0038", "alt": "A parabolic path with dots at equal time steps. Dashed lines carry each dot down to the x axis, where the dots are equally spaced. The dots on the y axis mark the heights; they are close together near the top and far apart near the ground."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -76,7 +76,7 @@ A football leaves the ground at 25 m/s at 35° above the horizontal. Ignore the 
 
 First estimate. The largest range is $v_0^2/g \approx 625/10$ m $\approx 60$ m, and 35° is not far from 45°, so expect a little less than 60 m. Now @eq:projectile-range gives the range $R = (25\ \mathrm{m/s})^2 \sin 70^\circ/(9.81\ \mathrm{m/s^2}) = 59.9$ m and the time of flight $t_\text{f} = 2 \times 25\ \mathrm{m/s} \times \sin 35^\circ/(9.81\ \mathrm{m/s^2}) = 2.92$ s. The greatest height is $y_\text{max} = (25\ \mathrm{m/s} \times \sin 35^\circ)^2/(2 \times 9.81\ \mathrm{m/s^2}) = 10.5$ m.
 
-Is the model good here? The terminal speed of a football is about 27 m/s (@sec:projectiles-in-air), close to the launch speed. At 25 m/s the drag of the air is about $(25/27)^2 \approx 0.86$ of the weight of the ball. So the air is far from negligible, and a real kick at this speed lands well short of 60 m. The model gives an upper bound, not a prediction to 1 percent.
+Is the model good here? The model of @sec:projectiles-in-air gives a football a terminal speed of about 19 m/s, below the launch speed. At 25 m/s the drag of the air is then about $(25/19)^2 \approx 1.7$ times the weight of the ball. So the air is far from negligible, and a real kick at this speed lands well short of 60 m. The model gives an upper bound, not a prediction to 1 percent.
 :::
 
 ## Hitting a target {#sec:hitting-a-target}
@@ -92,7 +92,7 @@ You throw a ball at 15 m/s at a target 12 m away and 5.0 m up. At what angle mus
 
 The coefficient is $gx^2/(2v_0^2) = 9.81 \times 144/(2 \times 225)$ m $= 3.139$ m. With lengths in metres, @eq:aim-quadratic is $3.139\tan^2\theta - 12\tan\theta + 8.139 = 0$. The quadratic formula gives $\tan\theta = (12 \pm \sqrt{144 - 4 \times 3.139 \times 8.139})/(2 \times 3.139) = (12 \pm 6.465)/6.278$.
 
-The roots are $\tan\theta = 2.941$ and $\tan\theta = 0.8816$, so $\theta = 71.2^\circ$ or $\theta = 41.4^\circ$. @fig:target-two-angles shows the two paths. The low path takes $t = x/(v_0\cos\theta) = 1.07$ s and arrives a little after its highest point. The high path takes 2.49 s and comes down steeply onto the target. A player who must beat a defender chooses the low path; a player who must clear a wall chooses the high one.
+The roots are $\tan\theta = 2.941$ and $\tan\theta = 0.8816$, so $\theta = 71.2^\circ$ or $\theta = 41.4^\circ$. @fig:target-two-angles shows the two paths. The low path takes $t = x/(v_0\cos\theta) = \qty{12}{m}/(\qty{15}{m/s} \times \cos 41.4^\circ) = \qty{1.07}{s}$ and arrives a little after its highest point. The high path takes 2.49 s and comes down steeply onto the target. A player who must beat a defender chooses the low path; a player who must clear a wall chooses the high one.
 :::
 
 ::: figure fig:target-two-angles {fig=m1-02-target-two-angles width=0.6}
@@ -108,7 +108,7 @@ A ball rolls off a table 0.90 m high at 1.6 m/s. Where does it land, and with wh
 
 Put the origin at the edge of the table. The ball leaves horizontally, so $\theta = 0$, and it lands at $y = -0.90$ m. From $-0.90\ \mathrm{m} = -\tfrac12 g t^2$, the time of the fall is $t = \sqrt{2 \times 0.90\ \mathrm{m}/(9.81\ \mathrm{m/s^2})} = 0.428$ s, and the ball lands at $x = 1.6\ \mathrm{m/s} \times 0.428\ \mathrm{s} = 0.685$ m.
 
-At the floor $v_x = 1.6$ m/s and $v_y = -gt = -4.20$ m/s. The speed is $\sqrt{1.6^2 + 4.20^2}$ m/s $= 4.50$ m/s, and the velocity points $\arctan(4.20/1.6) = 69^\circ$ below the horizontal, as in @fig:launch-from-height. The velocity is tangent to the path, as @sec:velocity-and-acceleration-vectors says, and the path is steep at the floor.
+At the floor $v_x = 1.6$ m/s and $v_y = -gt = -\qty{9.81}{m/s^2} \times \qty{0.428}{s} = \qty{-4.20}{m/s}$. The speed is $\sqrt{1.6^2 + 4.20^2}$ m/s $= 4.50$ m/s, and the velocity points $\arctan(4.20/1.6) = 69^\circ$ below the horizontal, as in @fig:launch-from-height. The velocity is tangent to the path, as @sec:velocity-and-acceleration-vectors says, and the path is steep at the floor.
 :::
 
 ::: figure fig:launch-from-height {fig=m1-02-launch-from-height width=0.55}
@@ -145,8 +145,8 @@ Galileo's folio 116v redrawn from its numbers, to scale in punti. The ball leave
 
 A test needs an uncertainty, and Galileo gave none. We estimate it from the scatter of the points. The least-squares line through the origin has $A = \sum d_i\sqrt{h_i}/\sum h_i = 47.09$ punti$^{1/2}$. The residuals $d_i - A\sqrt{h_i}$ are $-16$, $+19$, $-4$, $-15$ and $+11$ punti, and their standard deviation, with 4 degrees of freedom, is 15 punti, about 1.2 percent of $d$. Then the uncertainty of $A$ is $15/\sqrt{\sum h_i} = 0.26$ punti$^{1/2}$, so $A = 47.09(26)$ punti$^{1/2}$. @fig:galileo-fit shows the fit with error bars of 15 punti and the residuals. The residuals have no trend, so the $\sqrt{h}$ law describes the data to 1 or 2 percent.
 
-::: figure fig:galileo-fit {fig=m1-02-galileo-fit width=0.85}
-Galileo's distances against $\sqrt{h}$ with the fit $d = A\sqrt{h}$ (solid), and the line of a sphere that rolls without slipping, $d = 2\sqrt{5hH/7}$ (dashed). The error bars, 15 punti, are the scatter of the residuals; Galileo recorded no uncertainty. Below: the residuals.
+::: figure fig:galileo-fit {fig=m1-02-galileo-fit width=1}
+Galileo's distances against $\sqrt{h}$ with the fit $d = A\sqrt{h}$ (solid), and the line of a sphere that rolls without slipping, $d = 2\sqrt{5hH/7}$ (dashed). The error bars, 15 punti, are the scatter of the residuals; Galileo recorded no uncertainty. (b) The residuals.
 :::
 
 The size of $A$ tells us more. A ball that slides with no friction leaves the table at $v = \sqrt{2gh}$, so $d = 2\sqrt{hH}$ and $A = 2\sqrt{828} = 57.5$ punti$^{1/2}$, 22 percent above the fit. A sphere that rolls without slipping puts part of its energy into its spin (Chapter 8). It leaves at $v = \sqrt{10gh/7}$, so $d = 2\sqrt{5hH/7}$ and $A = 48.6$ punti$^{1/2}$. This is 3.3 percent above the fit, six times the uncertainty of $A$. The data show a real shortfall of about 3 percent. Possible causes are the friction of the groove and the losses where the plane meets the table. Also, a ball in a groove rolls on a radius smaller than its own, and this puts more of its energy into spin. Breiland studies the size of these resistance forces in Galileo's experiments [@breiland2022]. Galileo's numbers support the parabola, and the small gap points to the next model.

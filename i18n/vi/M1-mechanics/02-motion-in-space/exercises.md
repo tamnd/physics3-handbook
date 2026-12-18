@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/M1-mechanics/02-motion-in-space/exercises.md
-source_hash: "93654410"
+source_hash: "4c8808bc"
 translator: agent:m1ch02
 reviewed_by: ""
 ---
@@ -25,6 +25,14 @@ Một drone có vị trí $\mathbf{r}(t) = (1{,}5\,t^2)\,\hat{\mathbf{x}} + (4{,
 1. Tìm $\mathbf{v}(t)$ và $\mathbf{a}(t)$.
 2. Tìm tốc độ và độ lớn của gia tốc tại $t = 2{,}0$ s.
 3. Tại $t = 2{,}0$ s, drone đang nhanh dần hay chậm dần? Dùng dấu của $\mathbf{a} \cdot \mathbf{v}$.
+:::
+
+::: exercise exr:air-one-percent {level=1 kind=computation}
+Một quả bóng có tốc độ giới hạn 20 m/s. Dưới lực cản bậc hai, đến tốc độ nào thì gia tốc do không khí nhỏ hơn 1 phần trăm của $g$? Nhỏ hơn 10 phần trăm?
+:::
+
+::: exercise exr:washing-machine {level=1 kind=computation}
+Lồng của một máy giặt có bán kính 0,25 m và quay 1400 vòng mỗi phút khi vắt. Tìm $\omega$ và $T$, tốc độ của quần áo ở thành lồng, và gia tốc của chúng tính theo đơn vị $g$.
 :::
 
 ::: exercise exr:clear-the-wall {level=2 kind=computation}
@@ -75,6 +83,34 @@ Một lính cứu hỏa phải đưa nước qua một cửa sổ đang mở. C�
 Bố trí của @exr:fire-hose, theo tỉ lệ: vòi phun cao 1,0 m và cách tường 15 m, và một cửa sổ có bậu cao 10 m.
 :::
 
+::: exercise exr:hammer-release {level=2 kind=computation}
+Trong vòng quay cuối cùng trước khi buông, quả tạ xích chuyển động trên một đường tròn bán kính 2,0 m với 2,2 vòng mỗi giây. Coi đường tròn là nằm ngang. @fig:exr-hammer cho thấy nó nhìn từ trên xuống.
+
+1. Nhìn từ trên xuống, quả tạ đi theo đường nào, A, B hay C, sau khi được buông? Nêu lí do.
+2. Tìm tốc độ và gia tốc của quả tạ ngay trước khi buông.
+3. Gia tốc của quả tạ ngay sau khi buông là bao nhiêu? Bỏ qua không khí.
+:::
+
+::: figure fig:exr-hammer {fig=m1-02-exr-hammer width=0.5}
+Đường tròn của quả tạ trong @exr:hammer-release, nhìn từ trên xuống, và ba đường đi bắt đầu từ điểm buông R.
+:::
+
+::: exercise exr:roundabout {level=2 kind=computation}
+Một ô tô đi quanh một vòng xuyến ngược chiều kim đồng hồ với 12 m/s. Gia tốc của nó có độ lớn 4,0 m/s² và hợp với đường thẳng từ ô tô đến tâm một góc 40°, lệch về phía sau ô tô, như trong @fig:exr-roundabout. Tìm bán kính của vòng xuyến và tốc độ $\mathrm{d}v/\mathrm{d}t$ mà tốc độ thay đổi. Ô tô đang nhanh dần hay chậm dần?
+:::
+
+::: figure fig:exr-roundabout {fig=m1-02-exr-roundabout width=0.5}
+Ô tô của @exr:roundabout, với vận tốc và gia tốc của nó. Đường nét đứt đi đến tâm của vòng xuyến.
+:::
+
+::: exercise exr:linear-drag-top {level=2 kind=derivation}
+Dùng @eq:linear-drag-position cho một vật chịu lực cản tuyến tính.
+
+1. Chứng tỏ rằng độ cao lớn nhất là $y_\text{max} = (v_t/g)\,\bigl(v_{0y} - v_t\ln(1 + v_{0y}/v_t)\bigr)$.
+2. Chứng tỏ rằng $y_\text{max} \to v_{0y}^2/(2g)$ khi $v_t \to \infty$, kết quả trong chân không.
+3. Với $v_{0y} = 10$ m/s và $v_t = 10$ m/s, tìm thời gian lên đến đỉnh và $y_\text{max}$, rồi so sánh chúng với các giá trị trong chân không.
+:::
+
 ::: exercise exr:envelope {level=3 kind=derivation}
 Đường bao của các đường đi với một tốc độ, @eq:safety-envelope, là $y = v_0^2/(2g) - gx^2/(2v_0^2)$.
 
@@ -88,4 +124,12 @@ Một vận động viên đẩy tạ thả quả tạ ở độ cao $h$ so vớ
 
 1. Chứng tỏ rằng tầm xa lớn nhất khi $\tan\theta = v_0/\sqrt{v_0^2 + 2gh}$, và tầm xa lớn nhất là $(v_0/g)\sqrt{v_0^2 + 2gh}$.
 2. Với $v_0 = 13$ m/s và $h = 2{,}0$ m, tìm góc tốt nhất và tầm xa lớn nhất. Ném theo góc 45° thì mất bao nhiêu tầm xa?
+:::
+
+::: exercise exr:polar-acceleration {level=2 kind=derivation}
+Một vật chuyển động trong một mặt phẳng, và $r(t)$, $\theta(t)$ là các tọa độ cực của nó.
+
+1. Lấy đạo hàm @eq:velocity-polar để chứng tỏ rằng $\mathbf{a} = (\ddot{r} - r\dot{\theta}^2)\,\hat{\mathbf{r}} + (r\ddot{\theta} + 2\dot{r}\dot{\theta})\,\hat{\boldsymbol{\theta}}$.
+2. Kiểm tra rằng kết quả này cho @eq:circular-acceleration khi $r$ không đổi.
+3. Một hạt cườm trượt ra ngoài dọc theo một thanh thẳng với tốc độ không đổi $\dot{r} = u$, và thanh quay trong một mặt phẳng ngang với vận tốc góc không đổi $\omega$. Tìm gia tốc của hạt cườm. Giải thích vì sao nó có một phần dọc theo $\hat{\boldsymbol{\theta}}$, dù $\omega$ không đổi.
 :::

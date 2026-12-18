@@ -1,7 +1,7 @@
 """M1, Chapter 2, fig:exr-wall (Problem exr:clear-the-wall).
 
 A ball is kicked from the ground at 18 m/s toward a wall 4.0 m high, 20 m away. The paths at 31.7 and 69.6 degrees
-just touch the top of the wall; the angles between them clear it. Drawn to scale.
+touch the top of the wall; the angles between them clear it. Drawn to scale.
 """
 
 import math

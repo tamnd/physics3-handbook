@@ -1,7 +1,7 @@
 ---
 title: Chuyển động ném
 source: content/M1-mechanics/02-motion-in-space/03-projectiles.md
-source_hash: "9ba1e70f"
+source_hash: "e35925b4"
 translator: agent:m1ch02
 reviewed_by: ""
 ---
@@ -80,7 +80,7 @@ Một quả bóng đá rời mặt đất với 25 m/s theo góc 35° phía trê
 
 Ước lượng trước. Tầm xa lớn nhất là $v_0^2/g \approx 625/10$ m $\approx 60$ m, và 35° không xa 45°, nên hãy chờ một kết quả nhỏ hơn 60 m một chút. Bây giờ @eq:projectile-range cho tầm xa $R = (25\ \mathrm{m/s})^2 \sin 70^\circ/(9{,}81\ \mathrm{m/s^2}) = 59{,}9$ m và thời gian bay $t_\text{f} = 2 \times 25\ \mathrm{m/s} \times \sin 35^\circ/(9{,}81\ \mathrm{m/s^2}) = 2{,}92$ s. Độ cao lớn nhất là $y_\text{max} = (25\ \mathrm{m/s} \times \sin 35^\circ)^2/(2 \times 9{,}81\ \mathrm{m/s^2}) = 10{,}5$ m.
 
-Mô hình có tốt ở đây không? Tốc độ giới hạn của một quả bóng đá vào khoảng 27 m/s (@sec:projectiles-in-air), gần với tốc độ ném. Ở 25 m/s, lực cản của không khí vào khoảng $(25/27)^2 \approx 0{,}86$ lần trọng lượng của quả bóng. Vậy không khí còn xa mới không đáng kể, và một cú sút thật với tốc độ này chạm đất ngắn hơn 60 m khá nhiều. Mô hình cho một cận trên, không phải một dự đoán chính xác đến 1 phần trăm.
+Mô hình có tốt ở đây không? Mô hình của @sec:projectiles-in-air cho một quả bóng đá tốc độ giới hạn vào khoảng 19 m/s, nhỏ hơn tốc độ ném. Khi đó, ở 25 m/s, lực cản của không khí vào khoảng $(25/19)^2 \approx 1{,}7$ lần trọng lượng của quả bóng. Vậy không khí còn xa mới không đáng kể, và một cú sút thật với tốc độ này chạm đất ngắn hơn 60 m khá nhiều. Mô hình cho một cận trên, không phải một dự đoán chính xác đến 1 phần trăm.
 :::
 
 ## Ném trúng mục tiêu {#sec:hitting-a-target}
@@ -96,7 +96,7 @@ Bạn ném một quả bóng với 15 m/s vào một mục tiêu cách 12 m và 
 
 Hệ số là $gx^2/(2v_0^2) = 9{,}81 \times 144/(2 \times 225)$ m $= 3{,}139$ m. Với các độ dài tính bằng mét, @eq:aim-quadratic trở thành $3{,}139\tan^2\theta - 12\tan\theta + 8{,}139 = 0$. Công thức nghiệm cho $\tan\theta = (12 \pm \sqrt{144 - 4 \times 3{,}139 \times 8{,}139})/(2 \times 3{,}139) = (12 \pm 6{,}465)/6{,}278$.
 
-Các nghiệm là $\tan\theta = 2{,}941$ và $\tan\theta = 0{,}8816$, nên $\theta = 71{,}2^\circ$ hoặc $\theta = 41{,}4^\circ$. @fig:target-two-angles cho thấy hai đường đi. Đường đi thấp mất $t = x/(v_0\cos\theta) = 1{,}07$ s và đến nơi ngay sau điểm cao nhất của nó. Đường đi cao mất 2,49 s và rơi dốc xuống mục tiêu. Một cầu thủ cần vượt qua hậu vệ chọn đường đi thấp; một cầu thủ cần vượt qua một bức tường chọn đường đi cao.
+Các nghiệm là $\tan\theta = 2{,}941$ và $\tan\theta = 0{,}8816$, nên $\theta = 71{,}2^\circ$ hoặc $\theta = 41{,}4^\circ$. @fig:target-two-angles cho thấy hai đường đi. Đường đi thấp mất $t = x/(v_0\cos\theta) = \qty{12}{m}/(\qty{15}{m/s} \times \cos 41.4^\circ) = \qty{1.07}{s}$ và đến nơi một chút sau điểm cao nhất của nó. Đường đi cao mất 2,49 s và rơi dốc xuống mục tiêu. Một cầu thủ cần vượt qua hậu vệ chọn đường đi thấp; một cầu thủ cần vượt qua một bức tường chọn đường đi cao.
 :::
 
 ::: figure fig:target-two-angles {fig=m1-02-target-two-angles width=0.6}
@@ -112,7 +112,7 @@ Một quả bóng lăn khỏi mặt bàn cao 0,90 m với 1,6 m/s. Nó chạm s�
 
 Đặt gốc tọa độ ở mép bàn. Quả bóng rời bàn theo phương ngang, nên $\theta = 0$, và nó chạm sàn tại $y = -0{,}90$ m. Từ $-0{,}90\ \mathrm{m} = -\tfrac12 g t^2$, thời gian rơi là $t = \sqrt{2 \times 0{,}90\ \mathrm{m}/(9{,}81\ \mathrm{m/s^2})} = 0{,}428$ s, và quả bóng chạm sàn tại $x = 1{,}6\ \mathrm{m/s} \times 0{,}428\ \mathrm{s} = 0{,}685$ m.
 
-Ở sàn, $v_x = 1{,}6$ m/s và $v_y = -gt = -4{,}20$ m/s. Tốc độ là $\sqrt{1{,}6^2 + 4{,}20^2}$ m/s $= 4{,}50$ m/s, và vận tốc hướng xuống dưới phương ngang một góc $\arctan(4{,}20/1{,}6) = 69^\circ$, như trên @fig:launch-from-height. Vận tốc tiếp tuyến với đường đi, như @sec:velocity-and-acceleration-vectors đã nói, và đường đi dốc ở chỗ gần sàn.
+Ở sàn, $v_x = 1{,}6$ m/s và $v_y = -gt = -\qty{9.81}{m/s^2} \times \qty{0.428}{s} = \qty{-4.20}{m/s}$. Tốc độ là $\sqrt{1{,}6^2 + 4{,}20^2}$ m/s $= 4{,}50$ m/s, và vận tốc hướng xuống dưới phương ngang một góc $\arctan(4{,}20/1{,}6) = 69^\circ$, như trên @fig:launch-from-height. Vận tốc tiếp tuyến với đường đi, như @sec:velocity-and-acceleration-vectors đã nói, và đường đi dốc ở chỗ gần sàn.
 :::
 
 ::: figure fig:launch-from-height {fig=m1-02-launch-from-height width=0.55}
@@ -149,8 +149,8 @@ Tờ 116v của Galilei vẽ lại từ các con số của nó, theo tỉ lệ 
 
 Một phép thử cần một độ bất định, và Galilei không cho độ bất định nào. Ta ước lượng nó từ độ tản mát của các điểm. Đường bình phương tối thiểu đi qua gốc tọa độ có $A = \sum d_i\sqrt{h_i}/\sum h_i = 47{,}09$ punti$^{1/2}$. Các phần dư $d_i - A\sqrt{h_i}$ là $-16$, $+19$, $-4$, $-15$ và $+11$ punti, và độ lệch chuẩn của chúng, với 4 bậc tự do, là 15 punti, khoảng 1,2 phần trăm của $d$. Khi đó độ bất định của $A$ là $15/\sqrt{\sum h_i} = 0{,}26$ punti$^{1/2}$, nên $A = 47{,}09(26)$ punti$^{1/2}$. @fig:galileo-fit cho thấy đường khớp với các vạch sai số 15 punti và các phần dư. Các phần dư không có xu hướng nào, nên quy luật $\sqrt{h}$ mô tả số liệu chính xác đến 1 hoặc 2 phần trăm.
 
-::: figure fig:galileo-fit {fig=m1-02-galileo-fit width=0.85}
-Các khoảng cách của Galilei theo $\sqrt{h}$ với đường khớp $d = A\sqrt{h}$ (liền nét), và đường của một quả cầu lăn không trượt, $d = 2\sqrt{5hH/7}$ (đứt nét). Các vạch sai số, 15 punti, là độ tản mát của các phần dư; Galilei không ghi độ bất định nào. Bên dưới: các phần dư.
+::: figure fig:galileo-fit {fig=m1-02-galileo-fit width=1}
+Các khoảng cách của Galilei theo $\sqrt{h}$ với đường khớp $d = A\sqrt{h}$ (liền nét), và đường của một quả cầu lăn không trượt, $d = 2\sqrt{5hH/7}$ (đứt nét). Các vạch sai số, 15 punti, là độ tản mát của các phần dư; Galilei không ghi độ bất định nào. (b) Các phần dư.
 :::
 
 Độ lớn của $A$ cho ta biết thêm. Một quả cầu trượt không ma sát rời mặt bàn với $v = \sqrt{2gh}$, nên $d = 2\sqrt{hH}$ và $A = 2\sqrt{828} = 57{,}5$ punti$^{1/2}$, lớn hơn đường khớp 22 phần trăm. Một quả cầu lăn không trượt dồn một phần năng lượng vào chuyển động quay (Chương 8). Nó rời bàn với $v = \sqrt{10gh/7}$, nên $d = 2\sqrt{5hH/7}$ và $A = 48{,}6$ punti$^{1/2}$. Giá trị này lớn hơn đường khớp 3,3 phần trăm, bằng sáu lần độ bất định của $A$. Số liệu cho thấy một sự thiếu hụt thật vào khoảng 3 phần trăm. Các nguyên nhân có thể là ma sát của rãnh và hao hụt ở chỗ mặt phẳng nghiêng nối với mặt bàn. Ngoài ra, một quả cầu trong rãnh lăn trên một bán kính nhỏ hơn bán kính của nó, và điều này dồn nhiều năng lượng hơn vào chuyển động quay. Breiland nghiên cứu độ lớn của các lực cản này trong các thí nghiệm của Galilei [@breiland2022]. Các con số của Galilei ủng hộ parabol, và khoảng chênh nhỏ chỉ về mô hình tiếp theo.
