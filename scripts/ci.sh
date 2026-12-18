@@ -6,7 +6,7 @@
 #   --build        also build a draft of every volume with `phb build --all --draft` (or PHB_BUILD=1)
 #   --no-install   use the `phb` on PATH as it is, and do not install the pinned release
 #   --no-phb       skip the phb steps: install, `phb check` and the build (or PHB_CHECK=0)
-#   --no-go        skip the Go steps of sims/ (or SIMS_CHECK=0)
+#   --no-go        skip the Go steps of sims/ and examples/ (or SIMS_CHECK=0)
 #
 # Environment:
 #   PHB_SRC         a local checkout of physics3-agent; phb is installed from it in place of the tag in EDITION
@@ -18,7 +18,7 @@
 #
 # Steps: read the pins in EDITION, install phb at the pinned tag with uv, check the roadmap (roadmap.yaml is
 # current, catalogue.py check and coverage, regen.py --check), check the text for em and en dashes, run
-# gofmt, go vet and go test in sims/, run `phb check`, and on request `phb build --all --draft`.
+# gofmt, go vet and go test in sims/ and examples/, run `phb check`, and on request `phb build --all --draft`.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
@@ -148,19 +148,24 @@ fi
 echo "none"
 
 if [ "$sims" = 1 ]; then
-  # The simulations of sims/: the Go module github.com/tamnd/physics3-handbook/sims (sims/README.md).
+  # The Go modules of the handbook: the simulations of sims/ (github.com/tamnd/physics3-handbook/sims, sims/README.md)
+  # and the code of the worked examples of examples/ (github.com/tamnd/physics3-handbook/examples).
   go="${GO:-go}"
   command -v "$go" >/dev/null || { echo "ci: Go is not installed; install it, set GO, or run with --no-go" >&2; exit 1; }
-  step "sims: gofmt, go vet, go test ($("$go" version))"
-  unformatted="$(cd sims && "$("$go" env GOROOT)/bin/gofmt" -l .)"
-  if [ -n "$unformatted" ]; then
-    echo "ci: run gofmt -w on these files of sims/:" >&2
-    echo "$unformatted" >&2
-    exit 1
-  fi
-  (cd sims && "$go" vet ./... && "$go" test ./...)
+  gofmt="$("$go" env GOROOT)/bin/gofmt"
+  for mod in sims examples; do
+    [ -f "$mod/go.mod" ] || continue
+    step "$mod: gofmt, go vet, go test ($("$go" version))"
+    unformatted="$(cd "$mod" && "$gofmt" -l .)"
+    if [ -n "$unformatted" ]; then
+      echo "ci: run gofmt -w on these files of $mod/:" >&2
+      echo "$unformatted" >&2
+      exit 1
+    fi
+    (cd "$mod" && "$go" vet ./... && "$go" test ./...)
+  done
 else
-  step "sims"
+  step "go"
   echo "off: SIMS_CHECK=0 or --no-go"
 fi
 

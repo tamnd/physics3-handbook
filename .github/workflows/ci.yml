@@ -21,7 +21,7 @@ env:
 
 jobs:
   check:
-    # The roadmap checks, the dash check, the Go tests of sims/ and phb check on every pull request and push; a draft build of every volume on main and by hand.
+    # The roadmap checks, the dash check, the Go tests of sims/ and examples/ and phb check on every pull request and push; a draft build of every volume on main and by hand.
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     env:
@@ -36,7 +36,7 @@ jobs:
           enable-cache: true
           cache-dependency-glob: EDITION
       - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
-        # the Go tests of sims/ (scripts/ci.sh); the module has no dependencies yet, so there is no go.sum to cache
+        # the Go tests of sims/ and examples/ (scripts/ci.sh); the modules have no dependencies yet, so there is no go.sum to cache
         with:
           go-version-file: sims/go.mod
           cache: false
