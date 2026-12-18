@@ -1,7 +1,7 @@
 ---
 title: Thực hành
 source: content/M1-mechanics/05-momentum/07-momentum-lab.md
-source_hash: "778db6a3"
+source_hash: "c2c4a492"
 translator: agent:m1ch05
 reviewed_by: ""
 ---
@@ -59,7 +59,7 @@ Vị trí các dấu của hai xe trong lần chạy 1, mỗi khung hình một 
 | 4 | nảy | 0,152 | 0,148 | $0{,}108 \pm 0{,}004$ | $0{,}102 \pm 0{,}004$ |
 | 5 | nảy | 0,152 | 0,248 | $0{,}129 \pm 0{,}006$ | $0{,}140 \pm 0{,}006$ |
 
-@fig:cart-lab-momentum-table vẽ bảng này. Trong mỗi lần đo, hiệu của hai tổng vào cỡ một độ bất định tổng hợp, đúng như sai số ngẫu nhiên. Vậy số liệu phù hợp với định luật bảo toàn động lượng, cả cho va chạm dính lẫn va chạm nảy. Trong các lần đo dính, động năng giảm một nửa hoặc hơn, nhưng động lượng thì không đổi.
+@fig:cart-lab-momentum-table vẽ bảng này. Trong mỗi lần đo, hiệu của hai tổng vào cỡ một độ bất định tổng hợp, đúng như sai số ngẫu nhiên. Vậy số liệu phù hợp với định luật bảo toàn động lượng, cả cho va chạm dính lẫn va chạm nảy. Trong các lần đo dính, động năng giảm khoảng một nửa hoặc hơn, nhưng động lượng thì không đổi.
 
 ::: figure fig:cart-lab-momentum-table {fig=m1-05-cart-lab-momentum-table width=1}
 Tổng động lượng trước (vòng tròn rỗng) và sau (vòng tròn đặc) của từng lần trong năm lần đo của bộ số liệu mẫu, với thanh sai số bằng một độ bất định chuẩn. Các lần 1 đến 3 dính, các lần 4 và 5 nảy. Trong mỗi lần đo, hai điểm phù hợp với nhau trong phạm vi thanh sai số.
@@ -96,10 +96,10 @@ Tốc độ lúc rời bệ là tốc độ của bệ phóng do Trái Đất qu
 *Kết quả.* Hai tốc độ đốt là $13\,260\ \mathrm{kg/s}$ và $10\,716\ \mathrm{kg/s}$. Tỉ số của chúng là 0,81, gần với $4/5$. Tốc độ thứ nhất phù hợp với năm động cơ F-1 ở @sec:rocket-equation, mỗi động cơ đốt $2{,}59\ \mathrm{t}$ mỗi giây. Lúc tắt động cơ giữa, tốc độ lí tưởng là $2{,}90\ \mathrm{km/s}$, tốc độ đo được là $1{,}98\ \mathrm{km/s}$, và tổn hao là $0{,}92\ \mathrm{km/s}$. Lúc tắt các động cơ ngoài, tốc độ lí tưởng là $3{,}66\ \mathrm{km/s}$, tốc độ đo được là $2{,}76\ \mathrm{km/s}$, và tổn hao là $0{,}90\ \mathrm{km/s}$. @fig:saturn-v-budget vẽ bảng cân đối thứ hai.
 
 ::: figure fig:saturn-v-budget {fig=m1-05-saturn-v-budget width=1}
-Bảng cân đối tốc độ của tầng thứ nhất AS-506 lúc tắt các động cơ ngoài. Phương trình tên lửa cho $3{,}25\ \mathrm{km/s}$. Tầng này thêm $2{,}36\ \mathrm{km/s}$ vào tốc độ của bệ phóng; $0{,}90\ \mathrm{km/s}$ còn lại mất do trọng lực và lực cản. Thanh màu xám là tổn hao $g t$ của một chuyến bay thẳng đứng, một cận trên của tổn hao do trọng lực khi quỹ đạo nghiêng dần.
+Bảng cân đối tốc độ của tầng thứ nhất AS-506 lúc tắt các động cơ ngoài. Phương trình tên lửa cho $3{,}25\ \mathrm{km/s}$. Tầng này thêm $2{,}36\ \mathrm{km/s}$ vào tốc độ của bệ phóng; $0{,}90\ \mathrm{km/s}$ còn lại mất do trọng lực và lực cản. Ba số này đã được làm tròn, nên tổng của chúng lệch $0{,}01\ \mathrm{km/s}$. Thanh màu xám là tổn hao $g t$ của một chuyến bay thẳng đứng, một cận trên của tổn hao do trọng lực khi quỹ đạo nghiêng dần.
 :::
 
-Tổn hao nhỏ hơn cận $g t$, vốn bằng $1{,}32\ \mathrm{km/s}$ ở lần tắt thứ nhất và $1{,}58\ \mathrm{km/s}$ ở lần thứ hai. Tên lửa chỉ bay thẳng đứng trong vài giây đầu, rồi nghiêng dần. Chỉ thành phần của trọng lượng dọc theo quỹ đạo làm nó chậm lại, và lúc tắt các động cơ ngoài quỹ đạo chỉ còn chếch $19^\circ$ so với phương ngang. Giữa hai lần tắt có một điều lạ. Tốc độ đo được tăng thêm $785\ \mathrm{m/s}$, nhiều hơn $763\ \mathrm{m/s}$ của phương trình tên lửa, dù trọng lực vẫn tác dụng. Nguyên nhân là tốc độ phụt khí. Trên độ cao $40\ \mathrm{km}$ không khí loãng, và động cơ F-1 phụt khí nhanh hơn ở mực nước biển.
+Tổn hao nhỏ hơn cận $g t$, vốn bằng $1{,}32\ \mathrm{km/s}$ ở lần tắt thứ nhất và $1{,}58\ \mathrm{km/s}$ ở lần thứ hai. Tên lửa chỉ bay thẳng đứng trong vài giây đầu, rồi nghiêng dần. Chỉ thành phần của trọng lượng dọc theo quỹ đạo làm nó chậm lại, và lúc tắt các động cơ ngoài quỹ đạo chỉ còn chếch $19^\circ$ so với phương ngang. Giữa hai lần tắt có một điều lạ. Tốc độ đo được tăng thêm $785\ \mathrm{m/s}$, nhiều hơn $763\ \mathrm{m/s}$ của phương trình tên lửa, dù trọng lực vẫn tác dụng. Nguyên nhân là tốc độ phụt khí. Trên độ cao $40\ \mathrm{km}$ không khí loãng và đẩy ít hơn vào luồng khí ở miệng loa phụt. Vì thế động cơ F-1 cho lực đẩy trên mỗi kilôgam khí lớn hơn ở mực nước biển, như thể nó phụt khí nhanh hơn.
 
 *Điều còn ngờ.* Mô hình dùng tốc độ phụt khí ở mực nước biển cho toàn bộ quá trình đốt. Tốc độ phụt khí thực tăng khi không khí loãng dần, nên tốc độ lí tưởng thực lớn hơn, và tổn hao thực cũng lớn hơn: tổn hao ta tìm được là một cận dưới. Mô hình cũng so sánh các tốc độ chứ không phải các vận tốc. Với các hướng trong Table 4-2, độ biến thiên vận tốc lúc tắt các động cơ ngoài có độ lớn $2{,}40\ \mathrm{km/s}$, và tổn hao là $0{,}86\ \mathrm{km/s}$ thay vì $0{,}90\ \mathrm{km/s}$. Khối lượng tính cả mọi khối lượng rời tên lửa, không chỉ nhiên liệu đã đốt. Bộ số liệu chỉ có ba điểm, nên nó không cho thấy hình dạng của đường cong giữa các điểm.
 :::

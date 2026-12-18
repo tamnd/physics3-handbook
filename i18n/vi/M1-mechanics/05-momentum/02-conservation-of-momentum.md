@@ -1,16 +1,16 @@
 ---
 title: Bảo toàn động lượng
 source: content/M1-mechanics/05-momentum/02-conservation-of-momentum.md
-source_hash: "f2c6c184"
+source_hash: "6c957fcd"
 translator: agent:m1ch05
 reviewed_by: ""
 ---
 
-Hãy nhìn lại hai xe trên @fig:opening-cart-momenta. Trong va chạm, xe A mất động lượng và xe B nhận thêm động lượng, và phần mất bằng phần nhận trong phạm vi thanh sai số. Nguyên nhân là định luật III. Trong lúc va chạm, A đẩy B và B đẩy A, và ở mỗi thời điểm hai lực này bằng nhau và ngược chiều.
+Hãy nhìn lại hai xe trên @fig:opening-cart-momenta. Trong va chạm, xe A mất động lượng và xe B nhận thêm động lượng, và phần mất bằng phần nhận trong phạm vi thanh sai số. Nguyên nhân là định luật 3 Newton. Trong lúc va chạm, A đẩy B và B đẩy A, và ở mỗi thời điểm hai lực này bằng nhau và ngược chiều.
 
 ## Hai vật
 
-Gọi $\mathbf{F}_{AB}$ là lực của A lên B, và $\mathbf{F}_{BA}$ là lực của B lên A. Giả sử đó là những lực duy nhất tác dụng lên hai vật, hoặc các lực còn lại triệt tiêu nhau trên từng vật. Khi đó định luật II @eq:second-law-momentum viết cho từng vật, cùng với định luật III, cho
+Gọi $\mathbf{F}_{AB}$ là lực của A lên B, và $\mathbf{F}_{BA}$ là lực của B lên A. Giả sử đó là những lực duy nhất tác dụng lên hai vật, hoặc các lực còn lại triệt tiêu nhau trên từng vật. Khi đó định luật 2 Newton @eq:second-law-momentum viết cho từng vật, cùng với định luật 3 Newton, cho
 $$ \frac{\mathrm{d}\mathbf{p}_A}{\mathrm{d}t} = \mathbf{F}_{BA}, \qquad \frac{\mathrm{d}\mathbf{p}_B}{\mathrm{d}t} = \mathbf{F}_{AB} = -\mathbf{F}_{BA}. $$
 
 @fig:two-body-forces cho hai lực này trong lúc hai xe va chạm.
@@ -20,7 +20,7 @@ Trên: trong lúc va chạm, xe A đẩy xe B về phía trước và xe B đẩ
 :::
 
 ::: derivation der:two-body-momentum (Động lượng của hai vật)
-Hai vật A và B tác dụng lên nhau những lực tuân theo định luật III, và không có hợp lực nào khác tác dụng lên vật nào. Khi đó tổng động lượng $\mathbf{p}_A + \mathbf{p}_B$ không đổi theo thời gian.
+Hai vật A và B tác dụng lên nhau những lực tuân theo định luật 3 Newton, và không có hợp lực nào khác tác dụng lên vật nào. Khi đó tổng động lượng $\mathbf{p}_A + \mathbf{p}_B$ không đổi theo thời gian.
 :::
 
 ::: proof
@@ -44,13 +44,13 @@ Một hệ vật là một **hệ cô lập** khi tổng các ngoại lực tác
 :::
 
 ::: derivation der:momentum-conservation (Bảo toàn động lượng)
-Với một hệ gồm $N$ chất điểm có các nội lực tuân theo định luật III,
+Với một hệ gồm $N$ chất điểm có các nội lực tuân theo định luật 3 Newton,
 $$ \frac{\mathrm{d}\mathbf{p}_\text{tot}}{\mathrm{d}t} = \mathbf{F}_\text{ext}, $$ {#eq:system-momentum}
 trong đó $\mathbf{p}_\text{tot}$ là tổng động lượng và $\mathbf{F}_\text{ext}$ là tổng các ngoại lực. Nói riêng, tổng động lượng của một hệ cô lập không đổi.
 :::
 
 ::: proof
-Gọi $\mathbf{F}_{ji}$ là lực của chất điểm $j$ lên chất điểm $i$, và $\mathbf{F}^\text{ext}_i$ là ngoại lực lên chất điểm $i$. Định luật II cho chất điểm $i$ là $\mathrm{d}\mathbf{p}_i/\mathrm{d}t = \mathbf{F}^\text{ext}_i + \sum_{j \neq i} \mathbf{F}_{ji}$. Cộng $N$ phương trình này. Các vế trái cộng lại thành $\mathrm{d}\mathbf{p}_\text{tot}/\mathrm{d}t$. Ở vế phải, các ngoại lực cộng lại thành $\mathbf{F}_\text{ext}$. Các nội lực đi thành từng cặp $\mathbf{F}_{ji} + \mathbf{F}_{ij}$, và theo định luật III mỗi cặp bằng không. Ta được @eq:system-momentum. Nếu $\mathbf{F}_\text{ext} = \mathbf{0}$ ở mọi thời điểm thì $\mathbf{p}_\text{tot}$ có đạo hàm bằng không, nên $\mathbf{p}_\text{tot}$ không đổi.
+Gọi $\mathbf{F}_{ji}$ là lực của chất điểm $j$ lên chất điểm $i$, và $\mathbf{F}^\text{ext}_i$ là ngoại lực lên chất điểm $i$. Định luật II cho chất điểm $i$ là $\mathrm{d}\mathbf{p}_i/\mathrm{d}t = \mathbf{F}^\text{ext}_i + \sum_{j \neq i} \mathbf{F}_{ji}$. Cộng $N$ phương trình này. Các vế trái cộng lại thành $\mathrm{d}\mathbf{p}_\text{tot}/\mathrm{d}t$. Ở vế phải, các ngoại lực cộng lại thành $\mathbf{F}_\text{ext}$. Các nội lực đi thành từng cặp $\mathbf{F}_{ji} + \mathbf{F}_{ij}$, và theo định luật 3 Newton mỗi cặp bằng không. Ta được @eq:system-momentum. Nếu $\mathbf{F}_\text{ext} = \mathbf{0}$ ở mọi thời điểm thì $\mathbf{p}_\text{tot}$ có đạo hàm bằng không, nên $\mathbf{p}_\text{tot}$ không đổi.
 :::
 
 Đây là định luật **bảo toàn động lượng**. Định luật đúng cho từng thành phần riêng rẽ. Khi chỉ các ngoại lực theo phương thẳng đứng không triệt tiêu nhau, như với các vật trên đường ray nằm ngang hay các vật rơi tự do, thành phần nằm ngang của $\mathbf{p}_\text{tot}$ vẫn giữ nguyên.
@@ -61,7 +61,7 @@ Gọi $\mathbf{F}_{ji}$ là lực của chất điểm $j$ lên chất điểm $
 
 Không hệ thật nào cô lập hoàn toàn. Hai xe ở đầu chương lăn với một chút ma sát, và quả bóng trong cú sút vẫn chịu trọng lực. Dù vậy, theo @eq:system-momentum, độ biến thiên của $\mathbf{p}_\text{tot}$ trong khoảng thời gian $\Delta t$ nhiều nhất bằng xung lượng của ngoại lực, $\mathbf{F}_\text{ext}\,\Delta t$. Trong một sự kiện ngắn, nội lực lớn còn thời gian thì nhỏ. Ngoại lực vẫn giữ độ lớn thông thường của chúng, nên xung lượng của chúng trong thời gian ngắn ấy là nhỏ.
 
-Với cú sút, @ex:kick-impulse cho thấy xung lượng của trọng lực bằng 0,3 phần trăm xung lượng của chân. Với hai xe, ma sát lăn của sàn làm chúng chậm lại khoảng $0{,}02\ \mathrm{m/s^2}$. Trong $0{,}6\ \mathrm{s}$ của bản ghi, ma sát làm $p_\text{tot}$ thay đổi $(0{,}300\ \mathrm{kg})(0{,}02\ \mathrm{m/s^2})(0{,}6\ \mathrm{s}) = 0{,}0036\ \mathrm{kg\,m/s}$, tức 3 phần trăm, cỡ một thanh sai số của tổng. Trong chính lúc va chạm, chỉ kéo dài vài mili giây, độ thay đổi còn nhỏ hơn cả trăm lần. Vì thế ta dùng định luật bảo toàn động lượng cho một sự kiện ngắn, từ ngay trước đến ngay sau sự kiện, kể cả khi có ngoại lực.
+Với cú sút, @ex:kick-impulse cho thấy xung lượng của trọng lực bằng 0,3 phần trăm xung lượng của chân. Với hai xe, ma sát lăn của sàn làm chúng chậm lại khoảng $0{,}02\ \mathrm{m/s^2}$. Trong $0{,}6\ \mathrm{s}$ của bản ghi, ma sát làm $p_\text{tot}$ thay đổi $(0{,}300\ \mathrm{kg})(0{,}02\ \mathrm{m/s^2})(0{,}6\ \mathrm{s}) = 0{,}0036\ \mathrm{kg\,m/s}$, tức 3 phần trăm, cỡ một thanh sai số của tổng. Trong chính lúc va chạm, chỉ kéo dài nhiều nhất khoảng $12\ \mathrm{ms}$ (@lab:toy-car-collisions), độ thay đổi còn nhỏ hơn ít nhất năm mươi lần. Vì thế ta dùng định luật bảo toàn động lượng cho một sự kiện ngắn, từ ngay trước đến ngay sau sự kiện, kể cả khi có ngoại lực.
 
 ## Sự giật lùi
 

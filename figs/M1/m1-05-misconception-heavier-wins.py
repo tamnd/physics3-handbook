@@ -31,8 +31,9 @@ def car(c, x, y):
 def heavier(c):
     truck(c, 0.0, 2.6)
     car(c, 3.4, 2.6)
-    c.arrow((3.4, 3.1), (2.2, 3.1), color="ink", width=1.2, label="\\mathbf{F}", pos="above")
-    c.arrow((3.4, 2.95), (4.6, 2.95), color="ink", width=1.2, label="-\\mathbf{F}", pos="above")
+    # equal lengths; the label of -F goes right of its tip, inside the body of the car
+    c.arrow((3.4, 3.1), (2.4, 3.1), color="ink", width=1.2, label="\\mathbf{F}", pos="above")
+    c.arrow((3.4, 2.95), (4.4, 2.95), color="ink", width=1.2, label="-\\mathbf{F}", pos="right")
     c.text((1.3, 4.0), "10 000 kg", pos="above")
     c.text((4.15, 3.5), "1000 kg", pos="above")
     # bottom: the changes of momentum and of velocity

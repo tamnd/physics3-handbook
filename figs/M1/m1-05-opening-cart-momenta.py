@@ -26,8 +26,8 @@ def opening(c):
 
     f = Frame(c, (0, 0.62), (-0.01, 0.14), (0.8, 0.3, 10.2, 5.2))
     f.axes(ylabel="p\\,(\\mathrm{kg\\,m/s})", xticks=[0.1 * i for i in range(7)],
-           yticks=[0, 0.02, 0.04, 0.06, 0.08, 0.10, 0.12], grid=True)
-    c.segment(f(CAR_TC, 0), f(CAR_TC, 0.14), color="muted", dash="dashed")
+           yticks=[0, 0.02, 0.04, 0.06, 0.08, 0.10, 0.12], grid=True, xat=-0.01)  # p_B goes below 0
+    c.segment(f(CAR_TC, -0.01), f(CAR_TC, 0.14), color="muted", dash="dashed")
     c.text(f(CAR_TC, 0.14), "collision", pos="above")
     for t, va, vb in car_record():
         pa, sa = p_and_sigma(CAR_MA, va)
