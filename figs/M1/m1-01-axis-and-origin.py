@@ -21,7 +21,7 @@ def car(c, x, y=0.0):
     c.point((x, y), color="accent", r=1.6)
 
 
-def road(c, origin, label):
+def road(c, origin, label, where="above right"):
     c.segment((-12, 0), (78, 0), color="muted", width=style.CONSTR)
     # the lamp post at 0 and the bus stop at 50
     c.segment((0, 0), (0, 14), color="ink", width=style.VECTOR)
@@ -39,7 +39,7 @@ def road(c, origin, label):
     c.point((origin, y), color="ink", r=2.0)
     c.label((origin, y), "O", pos="above right", size="footnotesize")
     c.helper((CAR, 0), (CAR, y))
-    c.label((CAR, y), label, pos="above right", color="accent", size="footnotesize")
+    c.label((CAR, y), label, pos=where, color="accent", size="footnotesize")
     c.text((78, y - 7), "m", pos="center", size="footnotesize")
 
 
@@ -52,5 +52,5 @@ ALT = ("Two copies of a road with a lamp post, a car and a bus stop. Under each 
 def axis_and_origin(a, b):
     road(a, 0.0, "x = 30\\,\\mathrm{m}")
     a.caption = "origin at the lamp post"
-    road(b, STOP, "x = -20\\,\\mathrm{m}")
+    road(b, STOP, "x = -20\\,\\mathrm{m}", "above left")
     b.caption = "origin at the bus stop"

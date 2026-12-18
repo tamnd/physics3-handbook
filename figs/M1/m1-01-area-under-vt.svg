@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.83pt" height="148.24pt" viewBox="0 0 297.83 148.24">
 <!-- figure m1-01-area-under-vt from figs/M1/m1-01-area-under-vt.py, function area; fig:area-under-vt -->
-<metadata id="m3-figure">{"name": "m1-01-area-under-vt", "source": "figs/M1/m1-01-area-under-vt.py", "function": "area", "labels": ["fig:area-under-vt"], "sha256": "049b0fa486ca009e451a7f5f6a845e45ff730e9e6518ccff250b2f71ace2a7a7", "alt": "A velocity graph from 0 to 8 seconds: a parabola that starts at 9 metres per second, falls to zero at 2 seconds, to minus 3 at 4 seconds, rises to zero at 6 seconds and to 9 at 8 seconds. The area above the axis from 0 to 2 seconds is marked plus 8 metres, the area below the axis from 2 to 6 seconds minus 8 metres, and the area above the axis from 6 to 8 seconds plus 8 metres."}</metadata>
+<metadata id="m3-figure">{"name": "m1-01-area-under-vt", "source": "figs/M1/m1-01-area-under-vt.py", "function": "area", "labels": ["fig:area-under-vt"], "sha256": "5b3ce78af24fa24dcdeabb438a1cfff100ad1fe2bef6bf3cdf53fcfd6e2688ca", "alt": "A velocity graph from 0 to 8 seconds: a parabola that starts at 9 metres per second, falls to zero at 2 seconds, to minus 3 at 4 seconds, rises to zero at 6 seconds and to 9 at 8 seconds. The area above the axis from 0 to 2 seconds is marked plus 8 metres, the area below the axis from 2 to 6 seconds minus 8 metres, and the area above the axis from 6 to 8 seconds plus 8 metres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -143,11 +143,11 @@
 <use xlink:href="#glyph-1-1" x="38.84" y="93.414"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-9" x="127.288" y="124.778"/>
-<use xlink:href="#glyph-0-8" x="133.069" y="124.778"/>
+<use xlink:href="#glyph-0-9" x="127.288" y="129.318"/>
+<use xlink:href="#glyph-0-8" x="133.069" y="129.318"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="138.704" y="124.778"/>
+<use xlink:href="#glyph-1-1" x="138.704" y="129.318"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-12" x="227.152" y="93.414"/>

@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/M1-mechanics/01-describing-motion/solutions.md
-source_hash: "6255266e"
+source_hash: "2feab2e0"
 translator: agent:m1ch01
 reviewed_by: ""
 ---
@@ -65,7 +65,7 @@ Mỗi vận tốc là độ dốc của một đoạn thẳng trên đồ thị.
 :::
 
 ::: solution exr:stopping-distance-wet
-Tốc độ là $50\ \mathrm{km/h} = 13{,}9\ \mathrm{m/s}$. Trong thời gian phản ứng, ô tô đi được $13{,}9\ \mathrm{m/s} \times 1{,}2\ \mathrm{s} = 16{,}7\ \mathrm{m}$. Quãng đường phanh suy ra từ $v^2 = v_0^2 + 2a(x - x_0)$ với $v = 0$: $v_0^2 / (2 \times 4{,}0\ \mathrm{m/s^2}) = 24{,}1\ \mathrm{m}$. Tổng cộng là 40,8 m. Trên đường khô, quãng đường phanh là $v_0^2 / (2 \times 7{,}0\ \mathrm{m/s^2}) = 13{,}8\ \mathrm{m}$, và tổng cộng là $16{,}7\ \mathrm{m} + 13{,}8\ \mathrm{m} = 30{,}4\ \mathrm{m}$. Quãng đường phản ứng không đổi; quãng đường phanh tăng theo $1/\lvert a \rvert$.
+Tốc độ là $50\ \mathrm{km/h} = 13{,}9\ \mathrm{m/s}$. Trong thời gian phản ứng, ô tô đi được $13{,}9\ \mathrm{m/s} \times 1{,}2\ \mathrm{s} = 16{,}7\ \mathrm{m}$. Quãng đường phanh suy ra từ $v^2 = v_0^2 + 2a(x - x_0)$ với $v = 0$: $v_0^2 / (2 \times 4{,}0\ \mathrm{m/s^2}) = 24{,}1\ \mathrm{m}$. Tổng cộng là 40,8 m. Trên đường khô, quãng đường phanh là $v_0^2 / (2 \times 7{,}0\ \mathrm{m/s^2}) = 13{,}8\ \mathrm{m}$, và tổng cộng là $16{,}67\ \mathrm{m} + 13{,}78\ \mathrm{m} = 30{,}4\ \mathrm{m}$. Quãng đường phản ứng không đổi; quãng đường phanh tăng theo $1/\lvert a \rvert$.
 :::
 
 ::: answer exr:integrate-6t
@@ -85,11 +85,11 @@ Kí hiệu L là độ dài và T là thời gian. (a) $v t^2$ có thứ nguyên
 :::
 
 ::: answer exr:eyes-off-the-road
-Khoảng 50 m nếu mắt rời mặt đường 2 s; từ 30 m đến 110 m nếu thời gian đó từ 1 s đến 4 s.
+Khoảng 60 m nếu mắt rời mặt đường 2 s; từ 30 m đến 110 m nếu thời gian đó từ 1 s đến 4 s.
 :::
 
 ::: solution exr:eyes-off-the-road
-Số liệu đầu vào: 100 km/h là 28 m/s, và đọc một tin nhắn ngắn mất khoảng 2 s, trong khoảng từ 1 s đến 4 s. Ô tô chuyển động với vận tốc không đổi, nên quãng đường là $28\ \mathrm{m/s} \times 2\ \mathrm{s} \approx 56\ \mathrm{m}$, tức khoảng 50 m với một chữ số có nghĩa. Đó là nửa chiều dài một sân bóng đá, đi qua mà không nhìn đường.
+Số liệu đầu vào: 100 km/h là 28 m/s, và đọc một tin nhắn ngắn mất khoảng 2 s, trong khoảng từ 1 s đến 4 s. Ô tô chuyển động với vận tốc không đổi, nên quãng đường là $28\ \mathrm{m/s} \times 2\ \mathrm{s} \approx 56\ \mathrm{m}$, tức khoảng 60 m với một chữ số có nghĩa. Đó là nửa chiều dài một sân bóng đá, đi qua mà không nhìn đường.
 :::
 
 ::: answer exr:bolt-ends

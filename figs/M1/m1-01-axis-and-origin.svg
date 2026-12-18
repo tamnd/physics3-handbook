@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="175.73pt" height="158.15pt" viewBox="0 0 175.73 158.15">
 <!-- figure m1-01-axis-and-origin from figs/M1/m1-01-axis-and-origin.py, function axis_and_origin; fig:axis-and-origin -->
-<metadata id="m3-figure">{"name": "m1-01-axis-and-origin", "source": "figs/M1/m1-01-axis-and-origin.py", "function": "axis_and_origin", "labels": ["fig:axis-and-origin"], "sha256": "8da6c4c2f082dbb2531ae126e6532efb2e845f20229bb125fbfa2afec0576977", "alt": "Two copies of a road with a lamp post, a car and a bus stop. Under each road is an x axis in metres. In the top copy the zero of the axis is at the lamp post and the car is at 30 m. In the bottom copy the zero is at the bus stop and the car is at minus 20 m."}</metadata>
+<metadata id="m3-figure">{"name": "m1-01-axis-and-origin", "source": "figs/M1/m1-01-axis-and-origin.py", "function": "axis_and_origin", "labels": ["fig:axis-and-origin"], "sha256": "5caf0d97f50796abbf1e05f9bd30dc4be4d741a25a8c32d6c10c889cab17c9bc", "alt": "Two copies of a road with a lamp post, a car and a bus stop. Under each road is an x axis in metres. In the top copy the zero of the axis is at the lamp post and the car is at 30 m. In the bottom copy the zero is at the bus stop and the car is at minus 20 m."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -291,18 +291,18 @@
 <use xlink:href="#glyph-0-10" x="121.304" y="115.024"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-0-0" x="85.552" y="115.024"/>
+<use xlink:href="#glyph-0-0" x="40.945" y="115.024"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-0-11" x="92.847" y="115.024"/>
+<use xlink:href="#glyph-0-11" x="48.24" y="115.024"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-0-1" x="101.106" y="115.024"/>
-<use xlink:href="#glyph-0-4" x="106.885" y="115.024"/>
-<use xlink:href="#glyph-0-3" x="111.032" y="115.024"/>
+<use xlink:href="#glyph-0-1" x="56.498" y="115.024"/>
+<use xlink:href="#glyph-0-4" x="62.278" y="115.024"/>
+<use xlink:href="#glyph-0-3" x="66.425" y="115.024"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-1-0" x="116.671" y="115.024"/>
+<use xlink:href="#glyph-1-0" x="72.064" y="115.024"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="164.62" y="132.801"/>

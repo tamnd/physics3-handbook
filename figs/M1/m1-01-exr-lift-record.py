@@ -19,9 +19,12 @@ ALT = ("An acceleration graph against time from 0 to 15 seconds: 0.8 metres per 
 def lift(c):
     f = Frame(c, (0, 16.5), (-1.0, 1.0), (0, 0, 9.0, 3.2))
     f.axes(ylabel="a\\,(\\mathrm{m/s^2})", xticks=[2.5, 12.5, 15], yticks=[-0.8, 0.8],
-           xticklabels=["2.5", "12.5", "15"], yticklabels=["-0.8", "0.8"], xat=0.0)
+           xticklabels=["2.5", "", ""], yticklabels=["-0.8", "0.8"], xat=0.0)
     pts = []
     for a, b, v in STEPS:
         pts += [f(a, v), f(b, v)]
     pts.append(f(16.0, 0))
     c.curve([f(-0.0, 0)] + pts[:-1] + [f(15.0, 0), f(16.0, 0)], color="accent")
+    # the step lines at 12.5 s and 15 s go below the axis, so their numbers go above it
+    for t, lab in ((12.5, "12.5"), (15.0, "15")):
+        c.label(f(t, 0), lab, pos="above", size="footnotesize", gap=2.6, tick=True)

@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/M1-mechanics/01-describing-motion/notes.md
-source_hash: "b3d29482"
+source_hash: "6547e91e"
 translator: agent:m1ch01
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ reviewed_by: ""
 
 ## Đi tiếp đến đâu
 
-Chương 2 biến vị trí, vận tốc và gia tốc thành các vectơ, và khi đó các phương trình của gia tốc không đổi đúng cho mỗi thành phần của một vật bị ném. Chương 3 hỏi điều gì làm một vật có gia tốc và trả lời bằng định luật thứ hai của Newton. Chương này cũng giải thích vì sao mọi vật rơi với cùng một $g$ khi bỏ qua không khí. Chương 4 cho lực của không khí, và tìm tốc độ ổn định của tờ giấy ở @sec:where-air-matters. Chương 6 cho thấy @eq:const-a-speed là định lý động năng cho một lực không đổi. Chương 13 giải thích vì sao gia tốc kế của một điện thoại nằm yên đọc $g$, còn gia tốc kế của một điện thoại rơi tự do đọc số không (@mis:sensor-reads-acceleration).
+Chương 2 biến vị trí, vận tốc và gia tốc thành các vectơ, và khi đó các phương trình của gia tốc không đổi đúng cho mỗi thành phần của một vật bị ném. Chương 3 hỏi điều gì làm một vật có gia tốc và trả lời bằng định luật 2 Newton. Với cùng một $g$ cho mọi vật, định luật này cho trọng lượng của một vật, $mg$. Chương 11 cho biết vì sao $g$ như nhau với mọi vật. Chương 4 cho lực của không khí, và tìm tốc độ ổn định của tờ giấy ở @sec:where-air-matters. Chương 6 cho thấy @eq:const-a-speed là định lí động năng cho một lực không đổi. Chương 4 dùng phản lực pháp tuyến để giải thích vì sao gia tốc kế của một điện thoại nằm yên đọc $g$, còn gia tốc kế của một điện thoại rơi tự do đọc số không (@mis:sensor-reads-acceleration), và Chương 13 trở lại vấn đề này.
 
 ## Ứng dụng ngày nay
 

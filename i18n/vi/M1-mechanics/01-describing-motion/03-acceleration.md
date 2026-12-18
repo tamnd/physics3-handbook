@@ -1,7 +1,7 @@
 ---
 title: Gia tốc
 source: content/M1-mechanics/01-describing-motion/03-acceleration.md
-source_hash: "b801606e"
+source_hash: "b16d43f3"
 translator: agent:m1ch01
 reviewed_by: ""
 ---
@@ -85,10 +85,10 @@ Từ các vận tốc của Bolt trên @fig:bolt-velocity, ta có thể tính gi
 Lúc xuất phát, gia tốc lớn hơn. Bolt xuất phát từ trạng thái nghỉ. Lấy vận tốc trung bình của anh trên 10 m đầu, 5,7 m/s, làm vận tốc tại thời điểm giữa, 0,87 s sau khi anh rời bàn đạp. Khi đó gia tốc trung bình của anh trong 0,87 s đầu vào khoảng $(5{,}7\ \mathrm{m/s}) / (0{,}87\ \mathrm{s}) = 6{,}6\ \mathrm{m/s^2}$. @fig:bolt-acceleration cho cả chín giá trị.
 
 ::: figure fig:bolt-acceleration {fig=m1-01-bolt-acceleration width=0.85}
-Gia tốc trung bình của Bolt giữa các thời điểm giữa của hai đoạn 10 m liền nhau, từ @fig:bolt-velocity. Các vạch sai số đến từ độ bất định của các thời điểm. Sau khoảng 5 s, các giá trị phân tán quanh không, và các vạch sai số của chúng, khoảng $0{,}7\ \mathrm{m/s^2}$, lớn hơn chính các giá trị.
+Gia tốc trung bình của Bolt giữa các thời điểm giữa của hai đoạn 10 m liền nhau, từ @fig:bolt-velocity. Các vạch sai số đến từ độ bất định của các thời điểm. Sau khoảng 5 s, các giá trị phân tán quanh không, và các vạch sai số của chúng, khoảng $0{,}9\ \mathrm{m/s^2}$, lớn hơn chính các giá trị.
 :::
 
-Giá trị thứ nhất là $3{,}2 \pm 0{,}2\ \mathrm{m/s^2}$ và giá trị thứ hai là $1{,}1 \pm 0{,}5\ \mathrm{m/s^2}$. Sau khoảng 5 s, các giá trị nằm giữa $-0{,}2$ và $0{,}2\ \mathrm{m/s^2}$, với vạch sai số khoảng $0{,}7\ \mathrm{m/s^2}$. Số liệu không cho biết Bolt nhanh lên hay chậm đi một chút ở cuối cuộc đua. Mỗi hiệu số chia cho một khoảng thời gian ngắn, và sai số tăng lên sau mỗi bước. Sai số 0,02 s trên một thời điểm cho khoảng 3 phần trăm trên một vận tốc, và một sai số lớn hơn nhiều trên một gia tốc. Đây là một quy tắc chung của số liệu. Mỗi lần lấy đạo hàm của một bản ghi có nhiễu, ta được một kết quả nhiễu hơn bản ghi. @sec:sensor-data đo hiệu ứng này. Mục đó cũng cho thấy bước ngược lại, từ gia tốc về vị trí, ở đó nhiễu ngẫu nhiên được trung bình hóa nhưng một sai số không đổi lại tăng dần.
+Giá trị thứ nhất là $3{,}2 \pm 0{,}3\ \mathrm{m/s^2}$ và giá trị thứ hai là $1{,}1 \pm 0{,}6\ \mathrm{m/s^2}$. Sau khoảng 5 s, các giá trị nằm giữa $-0{,}2$ và $0{,}2\ \mathrm{m/s^2}$, với vạch sai số khoảng $0{,}9\ \mathrm{m/s^2}$. Hai vận tốc trong một hiệu số có chung một thời điểm, nên sai số của chúng không độc lập. Nếu thời điểm đó bị trễ, vận tốc thứ nhất quá nhỏ và vận tốc thứ hai quá lớn, và sai số của hiệu số lớn hơn so với khi các sai số độc lập. Số liệu không cho biết Bolt nhanh lên hay chậm đi một chút ở cuối cuộc đua. Mỗi hiệu số chia cho một khoảng thời gian ngắn, và sai số tăng lên sau mỗi bước. Sai số 0,02 s trên một thời điểm cho khoảng 3 phần trăm trên một vận tốc, và một sai số lớn hơn nhiều trên một gia tốc. Đây là một quy tắc chung của số liệu. Mỗi lần lấy đạo hàm của một bản ghi có nhiễu, ta được một kết quả nhiễu hơn bản ghi. @sec:sensor-data đo hiệu ứng này. Mục đó cũng cho thấy bước ngược lại, từ gia tốc về vị trí, ở đó nhiễu ngẫu nhiên triệt tiêu một phần nhưng một sai số không đổi lại tăng dần.
 
 ::: check chk:acceleration
 1. Một đoàn tàu chậm dần từ 30 m/s xuống 18 m/s trong 40 s trên một đường ray thẳng. Tìm gia tốc trung bình của nó.

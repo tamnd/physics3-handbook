@@ -34,9 +34,10 @@ def opening(a, b):
     a.label((-9, 5), r"\mathrm{cm}", pos="center", size="scriptsize")
     for k, d in enumerate(D):
         ball(a, (2, -d), 2.0)
-        a.helper((5, -d), (9, -d))
-        if k != 1:
-            a.label((9, -d), str(k), pos="right", size="scriptsize", gap=1.0)
+        # the images 0 and 1 overlap, so their numbers fan out up and down
+        y = {0: 2.0, 1: -1.6}.get(k, -d)
+        a.helper((5, -d), (9, y))
+        a.label((9, y), str(k), pos="right", size="scriptsize", gap=1.0)
     a.caption = "the ball at each flash"
     b.axes(0, SX * 0.47, 0, 100, xlabel="t\\,(\\mathrm{s})", ylabel="d\\,(\\mathrm{cm})",
            xticks=[SX * t for t in (0.1, 0.2, 0.3, 0.4)], xticklabels=["0.1", "0.2", "0.3", "0.4"],
