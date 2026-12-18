@@ -62,7 +62,7 @@ phb check
 phb build --all --draft
 ```
 
-`phb check` must report 0 faults. `scripts/ci.sh` does all of it in one go: it installs `phb` at the tag in `EDITION` with `uv`, checks the roadmap and `roadmap.yaml`, checks that no em or en dash slipped in, runs gofmt, go vet and go test on the simulations in `sims/` (Go from `sims/go.mod`), and runs `phb check`; add `--build` for the draft build. To test against a local checkout of physics3-agent, run `PHB_SRC=../physics3-agent scripts/ci.sh`. CI runs the same script, and a pull request without the result of the checks is not merged.
+`phb check` must report 0 faults. `scripts/ci.sh` does all of it in one go: it installs `phb` at the tag in `EDITION` with `uv`, checks the roadmap and `roadmap.yaml`, checks that no em or en dash slipped in, runs gofmt, go vet and go test on the Go modules `sims/` (the simulations) and `examples/` (the code of the worked examples), with Go from `sims/go.mod`, and runs `phb check`; add `--build` for the draft build. To test against a local checkout of physics3-agent, run `PHB_SRC=../physics3-agent scripts/ci.sh`. CI runs the same script, and a pull request without the result of the checks is not merged.
 
 You do not need Lean to check the handbook: `phb check` reads the copy of the Lean export in `lean/book.json`.
 
