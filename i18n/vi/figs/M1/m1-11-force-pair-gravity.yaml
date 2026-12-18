@@ -1,0 +1,4 @@
+# The labels of figs/M1/m1-11-force-pair-gravity.py in Vietnamese.
+'$\mathbf{F}_{\text{2 on 1}}$': '$\mathbf{F}_{\text{2 lên 1}}$'
+'$\mathbf{F}_{\text{1 on 2}}$': '$\mathbf{F}_{\text{1 lên 2}}$'
+'Two balls, mass m1 on the left and the larger mass m2 on the right, a distance r apart. A unit vector r-hat points from 1 toward 2. The force of 1 on 2 acts on ball 2 and points to the left, toward ball 1. The force of 2 on 1 acts on ball 1 and points to the right, toward ball 2. The two arrows have the same length.': 'Hai quả cầu, khối lượng m1 ở bên trái và khối lượng lớn hơn m2 ở bên phải, cách nhau một khoảng r. Một vectơ đơn vị r mũ chỉ từ 1 sang 2. Lực của 1 lên 2 tác dụng lên quả cầu 2 và chỉ sang trái, về phía quả cầu 1. Lực của 2 lên 1 tác dụng lên quả cầu 1 và chỉ sang phải, về phía quả cầu 2. Hai mũi tên dài bằng nhau.'

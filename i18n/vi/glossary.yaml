@@ -548,6 +548,18 @@ entries:
     vi: thế năng hấp dẫn
     home: M1
     source: university textbooks
+  - en: Moon test
+    vi: phép thử Mặt Trăng
+    home: M1
+    source: university textbooks
+  - en: shell theorem
+    vi: định lý vỏ cầu
+    home: M1
+    source: university textbooks
+  - en: equality of gravitational and inertial mass
+    vi: sự bằng nhau của khối lượng hấp dẫn và khối lượng quán tính
+    home: M1
+    source: university textbooks
   - en: orbit
     vi: quỹ đạo
     home: M1

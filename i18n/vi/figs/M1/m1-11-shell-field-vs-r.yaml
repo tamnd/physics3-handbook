@@ -1,0 +1,9 @@
+# The labels of figs/M1/m1-11-shell-field-vs-r.py in Vietnamese.
+'inside: zero': 'trong vỏ: bằng 0'
+'dots: sum over 2000 rings': 'chấm: tổng trên 2000 vành'
+'$0.5$': '$0{,}5$'
+'$1.5$': '$1{,}5$'
+'$2.5$': '$2{,}5$'
+'$0.25$': '$0{,}25$'
+'$0.75$': '$0{,}75$'
+'A graph of the field of a thin shell against the distance from its centre, in units of the radius R. Inside the shell, for r less than R, the field is zero. At r equal to R it jumps to GM over R squared, and outside it falls as one over r squared. Nine dots from a numerical sum over 2000 rings lie on the curve.': 'Đồ thị trường của một vỏ cầu mỏng theo khoảng cách đến tâm của nó, tính theo đơn vị bán kính R. Bên trong vỏ, với r nhỏ hơn R, trường bằng không. Tại r bằng R, nó nhảy lên GM chia R bình phương, và bên ngoài nó giảm theo một chia r bình phương. Chín chấm từ một tổng số trên 2000 vành nằm trên đường cong.'

@@ -702,13 +702,14 @@
 - id: moon-test
   term:
     en: Moon test
-  home: M1/11-gravitation
-  prerequisites: [universal-gravitation, centripetal-acceleration]
+    vi: phép thử Mặt Trăng
+  home: M1/11-gravitation/01-moon-test
+  prerequisites: [centripetal-acceleration]
 - id: gravitational-constant
   term:
     en: gravitational constant
     vi: hằng số hấp dẫn
-  home: M1/11-gravitation
+  home: M1/11-gravitation/02-law-of-gravitation
   prerequisites: [universal-gravitation]
 - id: gravitational-field
   term:
@@ -716,40 +717,42 @@
     vi: trường hấp dẫn
   forms:
     en: [gravitational fields]
-  home: M1/11-gravitation
+  home: M1/11-gravitation/02-law-of-gravitation
   prerequisites: [universal-gravitation]
 - id: shell-theorem
   term:
     en: shell theorem
-  home: M1/11-gravitation
+    vi: định lý vỏ cầu
+  home: M1/11-gravitation/03-shell-theorem
   prerequisites: [gravitational-field]
 - id: gravitational-potential-energy
   term:
     en: gravitational potential energy
     vi: thế năng hấp dẫn
-  home: M1/11-gravitation
+  home: M1/11-gravitation/04-gravitational-potential-energy
   prerequisites: [potential-energy, universal-gravitation]
 - id: gravitational-potential
   term:
     en: gravitational potential
-  home: M1/11-gravitation
+  home: M1/11-gravitation/04-gravitational-potential-energy
   prerequisites: [gravitational-potential-energy]
 - id: escape-speed
   term:
     en: escape speed
-  home: M1/11-gravitation
+  home: M1/11-gravitation/04-gravitational-potential-energy
   prerequisites: [gravitational-potential-energy]
 - id: torsion-balance
   term:
     en: torsion balance
   forms:
     en: [torsion balances]
-  home: M1/11-gravitation
+  home: M1/11-gravitation/06-cavendish
   prerequisites: [torque]
 - id: equivalence-of-masses
   term:
     en: equality of gravitational and inertial mass
-  home: M1/11-gravitation
+    vi: sự bằng nhau của khối lượng hấp dẫn và khối lượng quán tính
+  home: M1/11-gravitation/02-law-of-gravitation
   prerequisites: [mass, universal-gravitation]
 - id: non-inertial-frame
   term:
@@ -857,7 +860,7 @@
   term:
     en: law of universal gravitation
     vi: định luật vạn vật hấp dẫn
-  home: M1/11-gravitation
+  home: M1/11-gravitation/02-law-of-gravitation
   prerequisites: [force, mass]
 - id: orbit
   term:

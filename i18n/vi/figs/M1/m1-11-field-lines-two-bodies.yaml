@@ -1,0 +1,9 @@
+# The labels of figs/M1/m1-11-field-lines-two-bodies.py in Vietnamese.
+'Earth': 'Trái Đất'
+'Moon': 'Mặt Trăng'
+'$0.900\,d$': '$0{,}900\,d$'
+'$0.6$': '$0{,}6$'
+'$0.7$': '$0{,}7$'
+'$0.8$': '$0{,}8$'
+'$0.9$': '$0{,}9$'
+'(a) The Earth on the left and the Moon on the right, with arrows of the gravitational field on a grid. Far from the Moon all arrows point toward the Earth; close to the Moon they turn toward the Moon. A point between them, at 0.900 of the distance from the Earth, has no field. (b) A graph of the field component along the line from the Earth to the Moon, in millimetres per second squared. It is negative, toward the Earth, and crosses zero at 0.900 of the distance, then rises steeply near the Moon.': '(a) Trái Đất ở bên trái và Mặt Trăng ở bên phải, với các mũi tên của trường hấp dẫn trên một lưới. Xa Mặt Trăng, mọi mũi tên chỉ về Trái Đất; gần Mặt Trăng, chúng quay về phía Mặt Trăng. Một điểm giữa hai vật, ở 0,900 khoảng cách tính từ Trái Đất, không có trường. (b) Đồ thị thành phần của trường dọc theo đường từ Trái Đất đến Mặt Trăng, tính bằng milimét trên giây bình phương. Nó âm, hướng về Trái Đất, qua không ở 0,900 khoảng cách, rồi tăng vọt gần Mặt Trăng.'
