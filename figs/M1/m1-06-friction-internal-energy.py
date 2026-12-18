@@ -1,5 +1,5 @@
 """M1, Chapter 6, fig:friction-internal-energy. (a) A block slides to the right on a rough floor and stops after the
-distance s. The kinetic friction f_k of the floor on the block points back; the block pushes the floor forward with
+distance s. The kinetic friction F_f,k of the floor on the block points back; the block pushes the floor forward with
 the equal and opposite force. (b) Energy bars before and after: K of the block becomes the internal energy of the
 block and the floor together; the dashed line marks a split that mechanics cannot find."""
 
@@ -8,7 +8,7 @@ from _m1_06 import bars, box, ground
 from phb.figlib import FULL, figure, style, tint
 
 ALT = ("(a) A block on a hatched rough floor, drawn at its start with a velocity arrow to the right and, dashed, at "
-       "the place where it stops, a distance s further on. At the contact an arrow f_k on the block points left, and "
+       "the place where it stops, a distance s further on. At the contact an arrow F_f,k on the block points left, and "
        "an equal arrow on the floor points right. (b) Two groups of energy bars. Before: a tall bar K and an empty "
        "place for the internal energy. After: no K, and a bar of internal energy of the same height, split by a "
        "dashed line into a part for the block and a part for the floor, with a question mark.")
@@ -23,8 +23,8 @@ def friction(c):
     c.polygon([(3.95, 0.0), (4.85, 0.0), (4.85, 0.6), (3.95, 0.6)], fill=None, color="muted", width=style.VECTOR,
               dash="dashed")
     c.arrow((0.6, 0.85), (1.5, 0.85), color="ink", width=style.CURVE, label=r"\mathbf{v}", pos="right")
-    c.arrow((0.6, 0.08), (-0.15, 0.08), color="accent", width=style.CURVE, label=r"\mathbf{f}_k", pos="above left")
-    c.arrow((1.2, -0.08), (1.95, -0.08), color="accent", width=style.CURVE, label=r"-\mathbf{f}_k", pos="below right")
+    c.arrow((0.6, 0.08), (-0.15, 0.08), color="accent", width=style.CURVE, label=r"\mathbf{F}_{f,k}", pos="above left")
+    c.arrow((1.2, -0.08), (1.95, -0.08), color="accent", width=style.CURVE, label=r"-\mathbf{F}_{f,k}", pos="below right")
     c.brace((4.4, 1.35), (0.9, 1.35), label=r"s")
     c.text((-0.2, 2.2), "(a)", pos="right")
     s = 1.5

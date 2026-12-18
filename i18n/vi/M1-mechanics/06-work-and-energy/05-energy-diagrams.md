@@ -1,7 +1,7 @@
 ---
 title: Giản đồ năng lượng
 source: content/M1-mechanics/06-work-and-energy/05-energy-diagrams.md
-source_hash: "ddb58d69"
+source_hash: "e55ab077"
 translator: agent:m1ch06
 reviewed_by: ""
 ---
@@ -47,11 +47,11 @@ Ba vị trí cân bằng, tại đó độ dốc của $U$ bằng không. (a) T�
 :::
 
 ::: example ex:cubic-equilibria (Các vị trí cân bằng của một thế năng bậc ba)
-Một vật khối lượng $m = 0{,}50\,\mathrm{kg}$ chuyển động dọc theo một đường thẳng với thế năng $U(x) = U_0\,(s^3 - 3s)$, trong đó $s = x/b$, $U_0 = 1{,}0\,\mathrm{J}$ và $b = 1{,}0\,\mathrm{m}$. Tìm các vị trí cân bằng và cho biết chúng bền hay không bền. Những năng lượng nào cho chuyển động bị giới hạn?
+Một vật khối lượng $m = \qty{0.50}{kg}$ chuyển động dọc theo một đường thẳng với thế năng $U(x) = U_0\,(s^3 - 3s)$, trong đó $s = x/b$, $U_0 = \qty{1.0}{J}$ và $b = \qty{1.0}{m}$. Tìm các vị trí cân bằng và cho biết chúng bền hay không bền. Những năng lượng nào cho chuyển động bị giới hạn?
 
-*Lời giải.* Độ dốc là $U'(x) = (3U_0/b)(s^2 - 1)$. Độ dốc bằng không tại $s = \pm 1$, tức là tại $x = -1{,}0\,\mathrm{m}$ và tại $x = +1{,}0\,\mathrm{m}$. Đạo hàm cấp hai là $U''(x) = 6U_0 s/b^2$. Tại $x = +1{,}0\,\mathrm{m}$, nó bằng $+6{,}0\,\mathrm{J/m^2}$, nên điểm đó là một vị trí cân bằng bền, với $U = -2{,}0\,\mathrm{J}$. Tại $x = -1{,}0\,\mathrm{m}$, nó bằng $-6{,}0\,\mathrm{J/m^2}$, nên điểm đó là cân bằng không bền, với $U = +2{,}0\,\mathrm{J}$. Một vật trong hố thế có chuyển động bị giới hạn nếu năng lượng của nó nằm giữa $-2{,}0\,\mathrm{J}$ và $+2{,}0\,\mathrm{J}$, thấp hơn đỉnh đồi thế ở bên trái. Với $E = 0$, các điểm quay lui là nghiệm của $s^3 - 3s = 0$ trong hố thế: $x = 0$ và $x = \sqrt3\,b = 1{,}7\,\mathrm{m}$.
+*Lời giải.* Độ dốc là $U'(x) = (3U_0/b)(s^2 - 1)$. Độ dốc bằng không tại $s = \pm 1$, tức là tại $x = -\qty{1.0}{m}$ và tại $x = +\qty{1.0}{m}$. Đạo hàm cấp hai là $U''(x) = 6U_0 s/b^2$. Tại $x = +\qty{1.0}{m}$, nó bằng $+\qty{6.0}{J/m^2}$, nên điểm đó là một vị trí cân bằng bền, với $U = -\qty{2.0}{J}$. Tại $x = -\qty{1.0}{m}$, nó bằng $-\qty{6.0}{J/m^2}$, nên điểm đó là cân bằng không bền, với $U = +\qty{2.0}{J}$. Một vật trong hố thế có chuyển động bị giới hạn nếu năng lượng của nó nằm giữa $-\qty{2.0}{J}$ và $+\qty{2.0}{J}$, thấp hơn đỉnh đồi thế ở bên trái. Với $E = 0$, các điểm quay lui là nghiệm của $s^3 - 3s = 0$ trong hố thế: $x = 0$ và $x = \sqrt3\,b = \qty{1.7}{m}$.
 
-*Kiểm tra.* Khi $x$ dương và lớn, số hạng $s^3$ trội hơn, và $U$ tăng không giới hạn. Khi $x$ âm và có độ lớn lớn, $U$ giảm không giới hạn. Vậy một vật có $E > 2{,}0\,\mathrm{J}$ vượt qua đồi thế và đi mãi về bên trái, đúng như giản đồ dự đoán.
+*Kiểm tra.* Khi $x$ dương và lớn, số hạng $s^3$ trội hơn, và $U$ tăng không giới hạn. Khi $x$ âm và có độ lớn lớn, $U$ giảm không giới hạn. Vậy một vật có $E > \qty{2.0}{J}$ vượt qua đồi thế và đi mãi về bên trái, đúng như giản đồ dự đoán.
 :::
 
 ## Dao động nhỏ
@@ -66,7 +66,7 @@ $$ \omega = \sqrt{\frac{U''(x_0)}{m}} $$ {#eq:small-oscillation}
 khi biên độ đủ nhỏ để các số hạng bậc cao không đáng kể.
 :::
 
-@fig:small-oscillation-parabola cho thấy một hố thế và parabol khớp với đáy của nó. Với năng lượng nhỏ, các điểm quay lui của hai đường cong trùng nhau, và chuyển động là chuyển động của lò xo. Với năng lượng lớn hơn, chúng khác nhau, và tần số thay đổi. Vật trong @ex:cubic-equilibria dao động quanh $x = 1{,}0\,\mathrm{m}$ với $\omega = \sqrt{(6{,}0\,\mathrm{J/m^2})/(0{,}50\,\mathrm{kg})} = 3{,}5\,\mathrm{rad/s}$, khi biên độ nhỏ.
+@fig:small-oscillation-parabola cho thấy một hố thế và parabol khớp với đáy của nó. Với năng lượng nhỏ, các điểm quay lui của hai đường cong trùng nhau, và chuyển động là chuyển động của lò xo. Với năng lượng lớn hơn, chúng khác nhau, và tần số thay đổi. Vật trong @ex:cubic-equilibria dao động quanh $x = \qty{1.0}{m}$ với $\omega = \sqrt{(\qty{6.0}{J/m^2})/(\qty{0.50}{kg})} = \qty{3.5}{rad/s}$, khi biên độ nhỏ.
 
 ::: figure fig:small-oscillation-parabola {fig=m1-06-small-oscillation-parabola width=1 interactive=small-oscillation-parabola}
 Hố thế $U(x)$ của @ex:cubic-equilibria (màu đen) và parabol $U(x_0) + \tfrac12 U''(x_0)(x - x_0)^2$ khớp với đáy của nó (có màu). Với năng lượng thấp $E_a$, các điểm quay lui của hố thế và của parabol gần như trùng nhau. Với năng lượng cao hơn $E_b$, hố thế rộng hơn ở bên trái và hẹp hơn ở bên phải, nên chuyển động không còn là chuyển động của lò xo. Trên trang web, bạn đặt biên độ và xem một vật chuyển động trong hố thế và trong parabol, cạnh nhau.
@@ -75,7 +75,7 @@ Hố thế $U(x)$ của @ex:cubic-equilibria (màu đen) và parabol $U(x_0) + \
 ::: model mod:lennard-jones (Thế Lennard-Jones)
 Hai nguyên tử của một khí hiếm ở khoảng cách $r$ có thế năng
 $$ U(r) = 4\varepsilon \left[ \left(\frac{\sigma}{r}\right)^{12} - \left(\frac{\sigma}{r}\right)^{6} \right] . $$ {#eq:lennard-jones}
-Số hạng chứa $r^{-12}$ là một bức tường dốc đứng: các nguyên tử đẩy nhau khi các đám mây electron của chúng chồng lên nhau. Số hạng chứa $r^{-6}$ là một lực hút yếu ở khoảng cách lớn hơn. Độ sâu $\varepsilon$ và kích thước $\sigma$ lấy từ các phép đo trên chất khí. Với argon, $\varepsilon = 1{,}66 \times 10^{-21}\,\mathrm{J}$, tức là $k_B \times 120\,\mathrm{K}$, và $\sigma = 0{,}34\,\mathrm{nm}$ [@rahman1964].
+Số hạng chứa $r^{-12}$ là một bức tường dốc đứng: các nguyên tử đẩy nhau khi các đám mây electron của chúng chồng lên nhau. Số hạng chứa $r^{-6}$ là một lực hút yếu ở khoảng cách lớn hơn. Độ sâu $\varepsilon$ và kích thước $\sigma$ lấy từ các phép đo trên chất khí. Với argon, $\varepsilon = \qty{1.66e-21}{J}$, tức là $k_B \times \qty{120}{K}$, và $\sigma = \qty{0.34}{nm}$ [@rahman1964].
 :::
 
 @fig:lennard-jones cho thấy thế năng này và lực tương ứng. Cực tiểu nằm ở nơi $U'(r) = 0$. Điều kiện này cho $r_0 = 2^{1/6}\sigma$, độ dài liên kết, với $U(r_0) = -\varepsilon$. Khi $r < r_0$, lực đẩy hai nguyên tử ra xa nhau. Khi $r > r_0$, lực kéo chúng lại gần nhau.
@@ -85,12 +85,12 @@ Số hạng chứa $r^{-12}$ là một bức tường dốc đứng: các nguyê
 :::
 
 ::: example ex:lennard-jones-frequency (Dao động của một phân tử argon)
-Hai nguyên tử argon, mỗi nguyên tử có khối lượng $m = 6{,}63 \times 10^{-26}\,\mathrm{kg}$, tạo thành một phân tử liên kết yếu trong thế năng của @mod:lennard-jones. Tìm độ dài liên kết, độ cứng $U''(r_0)$ của liên kết và tần số góc của các dao động nhỏ.
+Hai nguyên tử argon, mỗi nguyên tử có khối lượng $m = \qty{6.63e-26}{kg}$, tạo thành một phân tử liên kết yếu trong thế năng của @mod:lennard-jones. Tìm độ dài liên kết, độ cứng $U''(r_0)$ của liên kết và tần số góc của các dao động nhỏ.
 
-*Lời giải.* Độ dài liên kết là $r_0 = 2^{1/6} \times 0{,}34\,\mathrm{nm} = 0{,}38\,\mathrm{nm}$. Lấy đạo hàm @eq:lennard-jones hai lần: $U''(r) = 4\varepsilon\left(156\,\sigma^{12}/r^{14} - 42\,\sigma^6/r^8\right)$. Tại $r_0$, $(\sigma/r_0)^6 = \tfrac12$ và $(\sigma/r_0)^{12} = \tfrac14$, nên $U''(r_0) = (4\varepsilon/r_0^2)(39 - 21) = 72\,\varepsilon/r_0^2$. Với $r_0^2 = 2^{1/3}\sigma^2$,
-$$ U''(r_0) = \frac{72\,\varepsilon}{2^{1/3}\sigma^2} = 57.1\,\frac{\varepsilon}{\sigma^2} = 0.82\,\mathrm{N/m} . $$
-Cả hai nguyên tử đều chuyển động. Chương 7 chỉ ra rằng khi đó khoảng cách giữa chúng thay đổi như với một vật duy nhất có khối lượng bằng một nửa khối lượng nguyên tử, $m/2 = 3{,}32 \times 10^{-26}\,\mathrm{kg}$. @eq:small-oscillation cho
-$$ \omega = \sqrt{\frac{0.82\,\mathrm{N/m}}{3.32 \times 10^{-26}\,\mathrm{kg}}} = 5.0 \times 10^{12}\,\mathrm{rad/s} , $$
+*Lời giải.* Độ dài liên kết là $r_0 = 2^{1/6} \times \qty{0.34}{nm} = \qty{0.38}{nm}$. Lấy đạo hàm @eq:lennard-jones hai lần: $U''(r) = 4\varepsilon\left(156\,\sigma^{12}/r^{14} - 42\,\sigma^6/r^8\right)$. Tại $r_0$, $(\sigma/r_0)^6 = \tfrac12$ và $(\sigma/r_0)^{12} = \tfrac14$, nên $U''(r_0) = (4\varepsilon/r_0^2)(39 - 21) = 72\,\varepsilon/r_0^2$. Với $r_0^2 = 2^{1/3}\sigma^2$,
+$$ U''(r_0) = \frac{72\,\varepsilon}{2^{1/3}\sigma^2} = 57.1\,\frac{\varepsilon}{\sigma^2} = \qty{0.82}{N/m} . $$
+Cả hai nguyên tử đều chuyển động. Chương 7 chỉ ra rằng khi đó khoảng cách giữa chúng thay đổi như với một vật duy nhất có khối lượng bằng một nửa khối lượng nguyên tử, $m/2 = \qty{3.32e-26}{kg}$. @eq:small-oscillation cho
+$$ \omega = \sqrt{\frac{\qty{0.82}{N/m}}{\qty{3.32e-26}{kg}}} = \qty{5.0e12}{rad/s} , $$
 ứng với chu kì 1,3 ps.
 
 *Kiểm tra.* Liên kết này mềm hơn một lò xo trong phòng thí nghiệm, nhưng khối lượng rất nhỏ, nên tần số cao. Hố thế nông: ở nhiệt độ phòng, năng lượng của chuyển động hỗn loạn của một phân tử, $k_B T$, vào khoảng $2{,}4\,\varepsilon$. Vậy hai nguyên tử argon gặp nhau ở nhiệt độ phòng lại bay ra xa nhau, và argon là một chất khí.

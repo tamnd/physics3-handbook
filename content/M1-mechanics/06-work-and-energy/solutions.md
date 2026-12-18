@@ -8,34 +8,34 @@ title: Solutions
 1. $\mathbf{a}\cdot\mathbf{b} = 3 \times 2 + 4 \times (-1) = 2$. The lengths are $5$ and $\sqrt5$, so the cosine is $2/(5\sqrt5) = 0.18$.
 2. $\mathrm{d}(v^2)/\mathrm{d}t = 2v\,\mathrm{d}v/\mathrm{d}t$.
 3. On the path $y = x$, the integral is $\int_0^1 2x\,\mathrm{d}x = 1$. You can also see that $y\,\mathrm{d}x + x\,\mathrm{d}y = \mathrm{d}(xy)$, which goes from 0 to 1.
-4. $f_k = \mu_k mg = 0.25 \times 2.0 \times 9.81\,\mathrm{N} = 4.9\,\mathrm{N}$.
-5. $v = \sqrt{2gh} = \sqrt{2 \times 9.81 \times 5.0}\,\mathrm{m/s} = 9.9\,\mathrm{m/s}$.
+4. $F_{f,k} = \mu_k mg = 0.25 \times \qty{2.0}{kg} \times \const{g} = \qty{4.9}{N}$.
+5. $v = \sqrt{2gh} = \sqrt{2 \times \const{g} \times \qty{5.0}{m}} = \qty{9.9}{m/s}$.
 :::
 
 ::: answer chk:work
 1. Zero. Your arms push up on the box, and the box moves sideways, at a right angle to the force.
-2. $W = 3 \times 2 + 4 \times (-1) = 2\,\mathrm{J}$.
-3. $W_g = -mg\,\Delta y = -70 \times 9.81 \times 600\,\mathrm{J} = -4.1 \times 10^5\,\mathrm{J}$, or $-412\,\mathrm{kJ}$. The length of the path does not enter.
-4. The area under the graph is a rectangle and a triangle: $6 \times 2 + \tfrac12 \times 6 \times 2 = 18\,\mathrm{J}$.
+2. $W = 3 \times 2 + 4 \times (-1) = \qty{2}{J}$.
+3. $W_g = -mg\,\Delta y = -\qty{70}{kg} \times \const{g} \times \qty{600}{m} = -\qty{4.1e5}{J}$, or $-\qty{412}{kJ}$. The length of the path does not enter.
+4. The area under the graph is a rectangle and a triangle: $6 \times 2 + \tfrac12 \times 6 \times 2 = \qty{18}{J}$.
 :::
 
 ::: answer chk:kinetic-energy
 1. By a factor of 4, because $K$ grows as $v^2$.
 2. Zero. The string pulls toward the centre, at a right angle to the velocity, and the speed does not change.
-3. Friction does $-\mu_k mg\,d$, which equals $-\tfrac12 mv^2$. So $v = \sqrt{2\mu_k g d} = \sqrt{2 \times 0.25 \times 9.81 \times 3.0}\,\mathrm{m/s} = 3.8\,\mathrm{m/s}$.
+3. Friction does $-\mu_k mg\,d$, which equals $-\tfrac12 mv^2$. So $v = \sqrt{2\mu_k g d} = \sqrt{2 \times 0.25 \times \const{g} \times \qty{3.0}{m}} = \qty{3.8}{m/s}$.
 4. $K = p^2/(2m)$. With the same $p$, the lighter body has twice the kinetic energy of the heavier one.
 :::
 
 ::: answer chk:conservative
 1. No. The work of a conservative force is the same on every path between two points.
-2. $F_x = -\mathrm{d}U/\mathrm{d}x = -(12x^2 - 2)$, which is $-10\,\mathrm{N}$ at $x = 1\,\mathrm{m}$.
-3. With the zero at the floor, $U_g = 0.20 \times 9.81 \times 3.0\,\mathrm{J} = 5.9\,\mathrm{J}$; with the zero at the table, $U_g = 0.20 \times 9.81 \times 2.2\,\mathrm{J} = 4.3\,\mathrm{J}$. The ball falls 2.2 m, so the change is $-0.20 \times 9.81 \times 2.2\,\mathrm{J} = -4.3\,\mathrm{J}$ for both zeros: from 5.9 J to 1.6 J, or from 4.3 J to 0 J.
+2. $F_x = -\mathrm{d}U/\mathrm{d}x = -(12x^2 - 2)$, which is $-\qty{10}{N}$ at $x = \qty{1}{m}$.
+3. With the zero at the floor, $U_g = \qty{0.20}{kg} \times \const{g} \times \qty{3.0}{m} = \qty{5.9}{J}$; with the zero at the table, $U_g = \qty{0.20}{kg} \times \const{g} \times \qty{2.2}{m} = \qty{4.3}{J}$. The ball falls \qty{2.2}{m}, so the change is $-\qty{0.20}{kg} \times \const{g} \times \qty{2.2}{m} = -\qty{4.3}{J}$ for both zeros: from \qty{5.9}{J} to \qty{1.6}{J}, or from \qty{4.3}{J} to \qty{0}{J}.
 4. Yes. $U = -(x^2 + y^2)$, in joules for $x$ and $y$ in metres, gives $-\partial U/\partial x = 2x$ and $-\partial U/\partial y = 2y$. The curl is $0 - 0 = 0$.
 :::
 
 ::: answer chk:conservation
-1. $h = v^2/(2g) = 2.0^2/(2 \times 9.81)\,\mathrm{m} = 0.20\,\mathrm{m}$.
-2. $mgh - \tfrac12 mv^2 = (60 \times 9.81 \times 30 - \tfrac12 \times 60 \times 20^2)\,\mathrm{J} = 5.7\,\mathrm{kJ}$.
+1. $h = v^2/(2g) = (\qty{2.0}{m/s})^2/(2 \times \const{g}) = \qty{0.20}{m}$.
+2. $mgh - \tfrac12 mv^2 = \qty{60}{kg} \times \const{g} \times \qty{30}{m} - \tfrac12 \times \qty{60}{kg} \times (\qty{20}{m/s})^2 = \qty{5.7}{kJ}$.
 3. At the bottom, $v^2 = 2gh = 5gR$. The net force up is $F_N - mg = mv^2/R = 5mg$, so $F_N = 6mg$.
 4. Yes. A box that you drop onto a moving conveyor belt speeds up: the friction of the belt does positive work on it. A car that speeds up is not such a case. The road pushes on the tyres where they do not slide, so its friction does no work, and the energy comes from the fuel (@sec:energy-of-systems).
 :::
@@ -48,15 +48,15 @@ title: Solutions
 :::
 
 ::: answer chk:power
-1. $P = mgv = 500 \times 9.81 \times 0.40\,\mathrm{W} = 2.0\,\mathrm{kW}$.
+1. $P = mgv = \qty{500}{kg} \times \const{g} \times \qty{0.40}{m/s} = \qty{2.0}{kW}$.
 2. The power against the air grows as $v^3$, by a factor of 8. The power against the rolling resistance grows as $v$, by a factor of 2.
 3. Zero. The normal force is at a right angle to the velocity, so $\mathbf{F}_N\cdot\mathbf{v} = 0$.
-4. It takes $400\,\mathrm{W}/0.80 = 500\,\mathrm{W}$. The other 100 W becomes internal energy, and the motor warms up.
+4. It takes $\qty{400}{W}/0.80 = \qty{500}{W}$. The other \qty{100}{W} becomes internal energy, and the motor warms up.
 :::
 
 ::: answer chk:energy-of-systems
 1. No. Her hands push on the wall, and the wall does not move. Her kinetic energy comes from the chemical energy of her muscles.
-2. The centre of mass is at rest, so $K_\mathrm{cm} = 0$ and $K_\text{rel} = K = 2 \times \tfrac12 \times 2.0 \times 3.0^2\,\mathrm{J} = 18\,\mathrm{J}$. A collision can turn all 18 J into internal energy, if the balls stick together and stop.
+2. The centre of mass is at rest, so $K_\mathrm{cm} = 0$ and $K_\text{rel} = K = 2 \times \tfrac12 \times 2.0 \times 3.0^2\,\mathrm{J} = \qty{18}{J}$. A collision can turn all \qty{18}{J} into internal energy, if the balls stick together and stop.
 3. The weight, the force of the chair on the seat and the force of the floor on the feet. The points where the chair and the floor push do not move, so these forces do no work. The weight does negative work, $-mg\,\Delta y$, as the centre of mass rises.
 4. No outside force acts on that system, so $W_\text{ext} = 0$. The potential energy falls, and the kinetic energy of the block and the internal energy of the block and the ramp grow, with $\Delta K + \Delta U + \Delta E_\text{int} = 0$.
 :::
@@ -64,41 +64,41 @@ title: Solutions
 ## Problems
 
 ::: answer exr:force-at-angle
-(a) 2.0 kJ. (b) $-2.0\,\mathrm{kJ}$. (c) Zero for both.
+(a) \qty{2.0}{kJ}. (b) $-\qty{2.0}{kJ}$. (c) Zero for both.
 :::
 
 ::: solution exr:force-at-angle
-(a) $W_T = F_T\,d\cos\theta = 60 \times 40 \times \cos 35^\circ\,\mathrm{J} = 2.0\,\mathrm{kJ}$ (1966 J).
+(a) $W_T = F_T\,d\cos\theta = 60 \times 40 \times \cos 35^\circ\,\mathrm{J} = \qty{2.0}{kJ}$ (\qty{1966}{J}).
 
-(b) The velocity is constant, so $\Delta K = 0$ and the net work is zero. The weight and the normal force do no work, so $W_f = -W_T = -2.0\,\mathrm{kJ}$.
+(b) The velocity is constant, so $\Delta K = 0$ and the net work is zero. The weight and the normal force do no work, so $W_f = -W_T = -\qty{2.0}{kJ}$.
 
 (c) Zero for both. They are vertical, and the displacement is horizontal.
 :::
 
 ::: answer exr:bridge-throw
-20 m/s (20.4 m/s) in all three cases.
+\qty{20}{m/s} (\qty{20.4}{m/s}) in all three cases.
 :::
 
 ::: solution exr:bridge-throw
-Only the weight does work, so $\tfrac12 mv^2 = \tfrac12 mv_0^2 + mgh$ in all three cases, and $v = \sqrt{v_0^2 + 2gh} = \sqrt{5.0^2 + 2 \times 9.81 \times 20}\,\mathrm{m/s} = 20\,\mathrm{m/s}$ (20.4 m/s).
+Only the weight does work, so $\tfrac12 mv^2 = \tfrac12 mv_0^2 + mgh$ in all three cases, and $v = \sqrt{v_0^2 + 2gh} = \sqrt{(\qty{5.0}{m/s})^2 + 2 \times \const{g} \times \qty{20}{m}} = \qty{20}{m/s}$ (\qty{20.4}{m/s}).
 
-The answer is the same for (a), (b) and (c). The direction of the throw changes the time of the fall and the place where the stone lands, but not its speed. A stone thrown up comes back past your hand at 5.0 m/s, downward.
+The answer is the same for (a), (b) and (c). The direction of the throw changes the time of the fall and the place where the stone lands, but not its speed. A stone thrown up comes back past your hand at \qty{5.0}{m/s}, downward.
 :::
 
 ::: answer exr:spring-energy-ratio
-(a) 500 N/m. (b) 0.90 J. (c) 0.80 J.
+(a) 500 N/m. (b) \qty{0.90}{J}. (c) \qty{0.80}{J}.
 :::
 
 ::: solution exr:spring-energy-ratio
-(a) $k = 2U/x^2 = 2 \times 0.10/0.020^2\,\mathrm{N/m} = 500\,\mathrm{N/m}$.
+(a) $k = 2U/x^2 = 2 \times 0.10/0.020^2\,\mathrm{N/m} = \qty{500}{N/m}$.
 
-(b) $U$ grows as $x^2$, so three times the stretch stores nine times the energy: 0.90 J.
+(b) $U$ grows as $x^2$, so three times the stretch stores nine times the energy: \qty{0.90}{J}.
 
-(c) $W = 0.90\,\mathrm{J} - 0.10\,\mathrm{J} = 0.80\,\mathrm{J}$.
+(c) $W = \qty{0.90}{J} - \qty{0.10}{J} = \qty{0.80}{J}$.
 :::
 
 ::: answer exr:stopping-distance
-(a) 13 m, 28 m and 84 m. (b) At 30 km/h the car stops in 13 m, in time. At 50 km/h it reaches the child at about 10 m/s, or 38 km/h.
+(a) \qty{13}{m}, \qty{28}{m} and \qty{84}{m}. (b) At \qty{30}{km/h} the car stops in \qty{13}{m}, in time. At \qty{50}{km/h} it reaches the child at about \qty{10}{m/s}, or \qty{38}{km/h}.
 :::
 
 ::: solution exr:stopping-distance
@@ -110,40 +110,40 @@ The answer is the same for (a), (b) and (c). The direction of the throw changes 
 | 50 km/h (13.9 m/s) | 13.9 m | 14.0 m | 28 m |
 | 100 km/h (27.8 m/s) | 27.8 m | 56.2 m | 84 m |
 
-(b) At 30 km/h the car stops in 13 m, before the child. At 50 km/h it moves 13.9 m before the brakes act, which leaves 6.1 m of braking. Then $v^2 = v_0^2 - 2\mu g \times 6.1\,\mathrm{m} = (192.9 - 83.9)\,\mathrm{m^2/s^2}$, and $v = 10\,\mathrm{m/s}$, about 38 km/h.
+(b) At \qty{30}{km/h} the car stops in \qty{13}{m}, before the child. At \qty{50}{km/h} it moves \qty{13.9}{m} before the brakes act, which leaves \qty{6.1}{m} of braking. Then $v^2 = v_0^2 - 2\mu g \times \qty{6.1}{m} = (192.9 - 83.9)\,\mathrm{m^2/s^2}$, and $v = \qty{10}{m/s}$, about \qty{38}{km/h}.
 :::
 
 ::: answer exr:incline-work
-$W_F = 326\,\mathrm{J}$, $W_g = -187\,\mathrm{J}$, $W_N = 0$, $W_f = -110\,\mathrm{J}$. The net work is 29 J, and $v = 2.0\,\mathrm{m/s}$.
+$W_F = \qty{326}{J}$, $W_g = -\qty{187}{J}$, $W_N = 0$, $W_f = -\qty{110}{J}$. The net work is \qty{29}{J}, and $v = \qty{2.0}{m/s}$.
 :::
 
 ::: solution exr:incline-work
-Use the free-body diagram of @fig:exr-incline-work(b). The displacement is 3.0 m along the ramp.
+Use the free-body diagram of @fig:exr-incline-work(b). The displacement is \qty{3.0}{m} along the ramp.
 
-- The push: $W_F = F d\cos 25^\circ = 120 \times 3.0 \times 0.906\,\mathrm{J} = 326\,\mathrm{J}$.
-- The weight: $W_g = -mg\,\Delta y = -15 \times 9.81 \times 3.0 \sin 25^\circ\,\mathrm{J} = -187\,\mathrm{J}$.
-- The normal force does no work. Its size comes from the forces at a right angle to the ramp: $F_N = mg\cos 25^\circ + F\sin 25^\circ = (133.4 + 50.7)\,\mathrm{N} = 184\,\mathrm{N}$.
-- Friction: $W_f = -\mu_k F_N d = -0.20 \times 184 \times 3.0\,\mathrm{J} = -110\,\mathrm{J}$.
+- The push: $W_F = F d\cos 25^\circ = 120 \times 3.0 \times \qty{0.906}{J} = \qty{326}{J}$.
+- The weight: $W_g = -mg\,\Delta y = -\qty{15}{kg} \times \const{g} \times \qty{3.0}{m} \times \sin 25^\circ = -\qty{187}{J}$.
+- The normal force does no work. Its size comes from the forces at a right angle to the ramp: $F_N = mg\cos 25^\circ + F\sin 25^\circ = (133.4 + 50.7)\,\mathrm{N} = \qty{184}{N}$.
+- Friction: $W_f = -\mu_k F_N d = -0.20 \times 184 \times \qty{3.0}{J} = -\qty{110}{J}$.
 
-The net work is $326 - 187 - 110 = 29\,\mathrm{J}$, and $v = \sqrt{2W_\text{net}/m} = \sqrt{2 \times 29.3/15}\,\mathrm{m/s} = 2.0\,\mathrm{m/s}$. The push presses the crate onto the ramp, so it raises the friction too.
+The net work is $326 - 187 - 110 = \qty{29}{J}$, and $v = \sqrt{2W_\text{net}/m} = \sqrt{2 \times 29.3/15}\,\mathrm{m/s} = \qty{2.0}{m/s}$. The push presses the crate onto the ramp, so it raises the friction too.
 :::
 
 ::: answer exr:sprinter-energy
-$K \approx 6\,\mathrm{kJ}$ (5760 J), or 1.4 kcal. The muscles use about 5.5 kcal of food energy for it, about 5 percent of a banana.
+$K \approx \qty{6}{kJ}$ (\qty{5760}{J}), or \qty{1.4}{kcal}. The muscles use about \qty{5.5}{kcal} of food energy for it, about 5 percent of a banana.
 :::
 
 ::: solution exr:sprinter-energy
-$K = \tfrac12 \times 80 \times 12^2\,\mathrm{J} = 5760\,\mathrm{J}$, about 6 kJ, or 1.4 kcal. With one quarter of the food energy turned into work, the muscles use about 5.5 kcal. That is about 5 percent of a banana. Most of the food energy of a sprint goes into heat in the muscles, and into the work of each stride, which the legs do again and again.
+$K = \tfrac12 \times 80 \times 12^2\,\mathrm{J} = \qty{5760}{J}$, about \qty{6}{kJ}, or \qty{1.4}{kcal}. With one quarter of the food energy turned into work, the muscles use about \qty{5.5}{kcal}. That is about 5 percent of a banana. Most of the food energy of a sprint goes into heat in the muscles, and into the work of each stride, which the legs do again and again.
 :::
 
 ::: answer exr:block-spring-rough
-(a) 2.3 m/s. (b) 0.16 m beyond the natural length.
+(a) \qty{2.3}{m/s}. (b) \qty{0.16}{m} beyond the natural length.
 :::
 
 ::: solution exr:block-spring-rough
-(a) From $x = -0.20\,\mathrm{m}$ to $x = 0$, the spring gives up $\tfrac12 kx_0^2 = \tfrac12 \times 80 \times 0.20^2\,\mathrm{J} = 1.60\,\mathrm{J}$, and friction takes $\mu_k mg\,x_0 = 0.30 \times 0.50 \times 9.81 \times 0.20\,\mathrm{J} = 0.294\,\mathrm{J}$. So $K = 1.31\,\mathrm{J}$ and $v = \sqrt{2K/m} = 2.3\,\mathrm{m/s}$.
+(a) From $x = -\qty{0.20}{m}$ to $x = 0$, the spring gives up $\tfrac12 kx_0^2 = \tfrac12 \times 80 \times 0.20^2\,\mathrm{J} = \qty{1.60}{J}$, and friction takes $\mu_k mg\,x_0 = 0.30 \times \qty{0.50}{kg} \times \const{g} \times \qty{0.20}{m} = \qty{0.294}{J}$. So $K = \qty{1.31}{J}$ and $v = \sqrt{2K/m} = \qty{2.3}{m/s}$.
 
-(b) Let the block stop at $x_1$ beyond the natural length. Between the two stops, $\tfrac12 kx_0^2 - \tfrac12 kx_1^2 = \mu_k mg\,(x_0 + x_1)$. Divide by $x_0 + x_1$: $x_0 - x_1 = 2\mu_k mg/k = 0.037\,\mathrm{m}$, so $x_1 = 0.16\,\mathrm{m}$. Each half swing loses the same 3.7 cm of amplitude.
+(b) Let the block stop at $x_1$ beyond the natural length. Between the two stops, $\tfrac12 kx_0^2 - \tfrac12 kx_1^2 = \mu_k mg\,(x_0 + x_1)$. Divide by $x_0 + x_1$: $x_0 - x_1 = 2\mu_k mg/k = \qty{0.037}{m}$, so $x_1 = \qty{0.16}{m}$. Each half swing loses the same \qty{3.7}{cm} of amplitude.
 :::
 
 ::: answer exr:pendulum-peg
@@ -155,21 +155,21 @@ Take the zero of $U_g$ at the lowest point. The bob starts at rest at the height
 :::
 
 ::: answer exr:chain-off-table
-$v = \sqrt{g\,(L^2 - a^2)/L} = 3.1\,\mathrm{m/s}$, whatever the mass of the chain.
+$v = \sqrt{g\,(L^2 - a^2)/L} = \qty{3.1}{m/s}$, whatever the mass of the chain.
 :::
 
 ::: solution exr:chain-off-table
 Let the chain have mass $M$. At the start the hanging part has the mass $Ma/L$, and its centre is $a/2$ below the table top: $U_0 = -Mga^2/(2L)$. At the end the whole chain hangs, with its centre $L/2$ below the top: $U_1 = -MgL/2$. The table is smooth, so $\tfrac12 Mv^2 = U_0 - U_1 = Mg(L^2 - a^2)/(2L)$, and
-$$ v = \sqrt{\frac{g\,(L^2 - a^2)}{L}} = \sqrt{\frac{9.81 \times (1.0 - 0.04)}{1.0}}\,\mathrm{m/s} = 3.1\,\mathrm{m/s} . $$
+$$ v = \sqrt{\frac{g\,(L^2 - a^2)}{L}} = \sqrt{\frac{\const{g} \times (\qty{1.0}{m^2} - \qty{0.04}{m^2})}{\qty{1.0}{m}}} = \qty{3.1}{m/s} . $$
 The mass of the chain does not enter.
 :::
 
 ::: answer exr:coaster-friction-start
-$h = 13.9\,\mathrm{m}$, 1.4 m higher than without friction.
+$h = \qty{13.9}{m}$, \qty{1.4}{m} higher than without friction.
 :::
 
 ::: solution exr:coaster-friction-start
-At the top of the loop the train needs $v^2 \ge gR$. It has lost one tenth of $mgh$, so $0.90\,mgh = mg(2R) + \tfrac12 mgR$, and $h = 2.5R/0.90 = 13.9\,\mathrm{m}$. That is 1.4 m higher than the 12.5 m without friction. A real train is long, so not all its cars cross the top at the speed of its centre. Designers also want a margin: the riders must feel pushed into their seats at the top, not only held there.
+At the top of the loop the train needs $v^2 \ge gR$. It has lost one tenth of $mgh$, so $0.90\,mgh = mg(2R) + \tfrac12 mgR$, and $h = 2.5R/0.90 = \qty{13.9}{m}$. That is \qty{1.4}{m} higher than the \qty{12.5}{m} without friction. A real train is long, so not all its cars cross the top at the speed of its centre. Designers also want a margin: the riders must feel pushed into their seats at the top, not only held there.
 :::
 
 ::: answer exr:curl-free-potential
@@ -181,57 +181,57 @@ Differentiate $U$ with respect to $y$ first: only the second integral depends on
 :::
 
 ::: answer exr:lift-power
-(a) 490 W. (b) 700 W. (c) 12 s and 8.4 kJ, of which 5.9 kJ goes into the height of the load.
+(a) \qty{490}{W}. (b) \qty{700}{W}. (c) \qty{12}{s} and \qty{8.4}{kJ}, of which \qty{5.9}{kJ} goes into the height of the load.
 :::
 
 ::: solution exr:lift-power
-(a) $P = Fv = mgv = 50 \times 9.81 \times 1.0\,\mathrm{W} = 4.9 \times 10^{2}\,\mathrm{W}$ (490.5 W).
+(a) $P = Fv = mgv = \qty{50}{kg} \times \const{g} \times \qty{1.0}{m/s} = \qty{4.9e2}{W}$ (\qty{490.5}{W}).
 
-(b) $P_\text{in} = 490.5\,\mathrm{W}/0.70 = 7.0 \times 10^{2}\,\mathrm{W}$.
+(b) $P_\text{in} = \qty{490.5}{W}/0.70 = \qty{7.0e2}{W}$.
 
-(c) The lift needs $12\,\mathrm{m}/(1.0\,\mathrm{m/s}) = 12\,\mathrm{s}$. The motor uses $700.7\,\mathrm{W} \times 12\,\mathrm{s} = 8.4\,\mathrm{kJ}$, of which $mgh = 5.9\,\mathrm{kJ}$ goes into the height of the load.
+(c) The lift needs $\qty{12}{m}/(\qty{1.0}{m/s}) = \qty{12}{s}$. The motor uses $\qty{700.7}{W} \times \qty{12}{s} = \qty{8.4}{kJ}$, of which $mgh = \qty{5.9}{kJ}$ goes into the height of the load.
 :::
 
 ::: answer exr:read-energy-diagram
-(a) Stable at 1.5 m and 4.5 m, unstable at 3.0 m, neutral for $x \ge 6.5\,\mathrm{m}$. (b) Turning points at 3.6 m and 5.5 m; the largest speed is 1.4 m/s, at 4.5 m. (c) A little more than 4.0 J. (d) Bound, back and forth between 0.4 m and 6.0 m.
+(a) Stable at \qty{1.5}{m} and \qty{4.5}{m}, unstable at \qty{3.0}{m}, neutral for $x \ge \qty{6.5}{m}$. (b) Turning points at \qty{3.6}{m} and \qty{5.5}{m}; the largest speed is \qty{1.4}{m/s}, at \qty{4.5}{m}. (c) A little more than \qty{4.0}{J}. (d) Bound, back and forth between \qty{0.4}{m} and \qty{6.0}{m}.
 :::
 
 ::: solution exr:read-energy-diagram
-(a) The slope of $U$ is zero at $x = 1.5\,\mathrm{m}$ and $x = 4.5\,\mathrm{m}$, two minima and so stable equilibria. It is zero at $x = 3.0\,\mathrm{m}$, a maximum and so unstable. For $x \ge 6.5\,\mathrm{m}$ the curve is flat, and every point there is a neutral equilibrium.
+(a) The slope of $U$ is zero at $x = \qty{1.5}{m}$ and $x = \qty{4.5}{m}$, two minima and so stable equilibria. It is zero at $x = \qty{3.0}{m}$, a maximum and so unstable. For $x \ge \qty{6.5}{m}$ the curve is flat, and every point there is a neutral equilibrium.
 
-(b) The line $E = 2.0\,\mathrm{J}$ meets the curve at $x = 3.6\,\mathrm{m}$ and $x = 5.5\,\mathrm{m}$, the turning points. The speed is largest at the bottom, $x = 4.5\,\mathrm{m}$, where $U = 0$: $v = \sqrt{2(E - U)/m} = \sqrt{2 \times 2.0/2.0}\,\mathrm{m/s} = 1.4\,\mathrm{m/s}$.
+(b) The line $E = \qty{2.0}{J}$ meets the curve at $x = \qty{3.6}{m}$ and $x = \qty{5.5}{m}$, the turning points. The speed is largest at the bottom, $x = \qty{4.5}{m}$, where $U = 0$: $v = \sqrt{2(E - U)/m} = \sqrt{2 \times 2.0/2.0}\,\mathrm{m/s} = \qty{1.4}{m/s}$.
 
-(c) The body must climb to the flat part at $U = 4.0\,\mathrm{J}$. With $E = 4.0\,\mathrm{J}$ exactly it comes closer and closer to $x = 6.5\,\mathrm{m}$ but never arrives, so it needs a little more than 4.0 J.
+(c) The body must climb to the flat part at $U = \qty{4.0}{J}$. With $E = \qty{4.0}{J}$ exactly it comes closer and closer to $x = \qty{6.5}{m}$ but never arrives, so it needs a little more than \qty{4.0}{J}.
 
-(d) The hill at $x = 3.0\,\mathrm{m}$ has $U = 3.0\,\mathrm{J}$, less than 3.5 J, so the body crosses it. It turns back at $x = 6.0\,\mathrm{m}$, where $U = 3.5\,\mathrm{J}$ on the rise to the right, crosses the hill again, and turns back at $x = 0.4\,\mathrm{m}$ on the left wall. The motion is bound, back and forth between 0.4 m and 6.0 m, and the body slows down each time it crosses the hill.
+(d) The hill at $x = \qty{3.0}{m}$ has $U = \qty{3.0}{J}$, less than \qty{3.5}{J}, so the body crosses it. It turns back at $x = \qty{6.0}{m}$, where $U = \qty{3.5}{J}$ on the rise to the right, crosses the hill again, and turns back at $x = \qty{0.4}{m}$ on the left wall. The motion is bound, back and forth between \qty{0.4}{m} and \qty{6.0}{m}, and the body slows down each time it crosses the hill.
 :::
 
 ::: answer exr:quartic-well
-(a) $x = \pm 0.71\,\mathrm{m}$. (b) $T \propto 1/A$; here $T = 2.6\,\mathrm{s}$. (c) No, since $U''(0) = 0$. The period grows without end as the amplitude goes to zero.
+(a) $x = \pm 0.71\,\mathrm{m}$. (b) $T \propto 1/A$; here $T = \qty{2.6}{s}$. (c) No, since $U''(0) = 0$. The period grows without end as the amplitude goes to zero.
 :::
 
 ::: solution exr:quartic-well
-(a) The turning points have $cx^4 = E$, so $x = \pm(E/c)^{1/4} = \pm(0.25\,\mathrm{m^4})^{1/4} = \pm 0.71\,\mathrm{m}$.
+(a) The turning points have $cx^4 = E$, so $x = \pm(E/c)^{1/4} = \pm(\qty{0.25}{m^4})^{1/4} = \pm 0.71\,\mathrm{m}$.
 
 (b) With $E = cA^4$ and $x = Au$, the root in @eq:period-integral is $\sqrt{2c(A^4 - A^4u^4)/m} = A^2\sqrt{2c/m}\,\sqrt{1 - u^4}$, and $\mathrm{d}x = A\,\mathrm{d}u$. So
 $$ T = \frac{2}{A}\sqrt{\frac{m}{2c}}\int_{-1}^{1}\frac{\mathrm{d}u}{\sqrt{1 - u^4}} , $$
-and the integral is a pure number, 2.62. The period is proportional to $1/A$. Here $T = 2 \times 0.354 \times 2.62/0.707\,\mathrm{s} = 2.6\,\mathrm{s}$.
+and the integral is a pure number, 2.62. The period is proportional to $1/A$. Here $T = 2 \times 0.354 \times 2.62/0.707\,\mathrm{s} = \qty{2.6}{s}$.
 
 (c) No. $U''(0) = 0$, so @eq:small-oscillation gives $\omega = 0$. The bottom of the well is flatter than any parabola, and the force near it is weaker than that of any spring. As $A$ goes to zero the period grows without end, as $1/A$.
 :::
 
 ::: answer exr:car-power-100
-(a) $F_D = 301\,\mathrm{N}$, $F_r = 147\,\mathrm{N}$. (b) 12 kW. (c) 4.4 litres. (d) The power grows by a factor of 1.9, the fuel for each kilometre by a factor of 1.46.
+(a) $F_D = \qty{301}{N}$, $F_r = \qty{147}{N}$. (b) \qty{12}{kW}. (c) 4.4 litres. (d) The power grows by a factor of 1.9, the fuel for each kilometre by a factor of 1.46.
 :::
 
 ::: solution exr:car-power-100
-(a) At $v = 27.8\,\mathrm{m/s}$ the drag is $F_D = \tfrac12 \times 0.65 \times 1.2 \times 27.8^2\,\mathrm{N} = 301\,\mathrm{N}$. The rolling resistance is $F_r = 0.010 \times 1500 \times 9.81\,\mathrm{N} = 147\,\mathrm{N}$.
+(a) At $v = \qty{27.8}{m/s}$ the drag is $F_D = \tfrac12 \times 0.65 \times 1.2 \times 27.8^2\,\mathrm{N} = \qty{301}{N}$. The rolling resistance is $F_r = 0.010 \times \qty{1500}{kg} \times \const{g} = \qty{147}{N}$.
 
-(b) $P = (F_D + F_r)\,v = 448\,\mathrm{N} \times 27.8\,\mathrm{m/s} = 12\,\mathrm{kW}$ (12.4 kW).
+(b) $P = (F_D + F_r)\,v = \qty{448}{N} \times \qty{27.8}{m/s} = \qty{12}{kW}$ (\qty{12.4}{kW}).
 
-(c) Over 100 km the forces take $448\,\mathrm{N} \times 10^5\,\mathrm{m} = 44.8\,\mathrm{MJ}$. The fuel must give $44.8/0.30 = 149\,\mathrm{MJ}$, which is $149/34 = 4.4$ litres.
+(c) Over \qty{100}{km} the forces take $\qty{448}{N} \times 10^5\,\mathrm{m} = \qty{44.8}{MJ}$. The fuel must give $44.8/0.30 = \qty{149}{MJ}$, which is $149/34 = 4.4$ litres.
 
-(d) At 130 km/h the drag grows to 509 N and the power to 23.7 kW, a factor of 1.9. The fuel for each kilometre grows with the force, by a factor of 1.46.
+(d) At \qty{130}{km/h} the drag grows to \qty{509}{N} and the power to \qty{23.7}{kW}, a factor of 1.9. The fuel for each kilometre grows with the force, by a factor of 1.46.
 :::
 
 ::: answer exr:small-oscillation-derivation
@@ -247,17 +247,17 @@ and the integral is a pure number, 2.62. The period is proportional to $1/A$. He
 :::
 
 ::: answer exr:crash-pulse-data
-(a) 0.74 m, at 74 ms. (b) $22g$ over the time, $17g$ over the distance. (c) $134\,\mathrm{m/s^2}$, or $14g$. (d) About 580 kN, or $35g$.
+(a) \qty{0.74}{m}, at \qty{74}{ms}. (b) $22g$ over the time, $17g$ over the distance. (c) $\qty{134}{m/s^2}$, or $14g$. (d) About \qty{580}{kN}, or $35g$.
 :::
 
 ::: solution exr:crash-pulse-data
-(a) The speed is zero at 74 ms, and the cabin has then moved $x_\text{max} = 0.74\,\mathrm{m}$.
+(a) The speed is zero at \qty{74}{ms}, and the cabin has then moved $x_\text{max} = \qty{0.74}{m}$.
 
-(b) Over the time, $v_0/t = 15.86/0.074\,\mathrm{m/s^2} = 214\,\mathrm{m/s^2} = 22g$. Over the distance, $v_0^2/(2x_\text{max}) = 15.86^2/1.48\,\mathrm{m/s^2} = 170\,\mathrm{m/s^2} = 17g$. The force is not constant: it peaks late, when the car is slow. A slow car covers little distance, so the late, large force weighs less in the average over distance than in the average over time.
+(b) Over the time, $v_0/t = 15.86/0.074\,\mathrm{m/s^2} = \qty{214}{m/s^2} = 22g$. Over the distance, $v_0^2/(2x_\text{max}) = 15.86^2/1.48\,\mathrm{m/s^2} = \qty{170}{m/s^2} = 17g$. The force is not constant: it peaks late, when the car is slow. A slow car covers little distance, so the late, large force weighs less in the average over distance than in the average over time.
 
-(c) The driver stops from 15.86 m/s over $0.74 + 0.20 = 0.94\,\mathrm{m}$, so her average acceleration over that distance is $15.86^2/(2 \times 0.94)\,\mathrm{m/s^2} = 134\,\mathrm{m/s^2}$, or $14g$. The belt and the airbag add to the stopping distance and lower the force on her.
+(c) The driver stops from \qty{15.86}{m/s} over $0.74 + 0.20 = \qty{0.94}{m}$, so her average acceleration over that distance is $15.86^2/(2 \times 0.94)\,\mathrm{m/s^2} = \qty{134}{m/s^2}$, or $14g$. The belt and the airbag add to the stopping distance and lower the force on her.
 
-(d) The same energy, 216 kJ, must go into half the distance, so the average force doubles, to about 580 kN, or $35g$ for the cabin.
+(d) The same energy, \qty{216}{kJ}, must go into half the distance, so the average force doubles, to about \qty{580}{kN}, or $35g$ for the cabin.
 :::
 
 ::: answer exr:pendulum-period-amplitude

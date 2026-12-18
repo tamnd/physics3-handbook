@@ -31,8 +31,8 @@ This chapter uses the dot product, the chain rule and the line integral of Math 
 1. Compute the dot product of $\mathbf{a} = (3, 4)$ and $\mathbf{b} = (2, -1)$, and the cosine of the angle between them. (math3:S23, Chapter 3)
 2. The speed $v(t)$ of a body changes with time. Write the derivative of $v^2$ with respect to time. (math3:N1, Chapter 7, the chain rule)
 3. A path $C$ goes from $(0, 0)$ to $(1, 1)$ along the line $y = x$. Compute $\int_C (y\,\mathrm{d}x + x\,\mathrm{d}y)$. (math3:N2, Chapter 12)
-4. A block of mass 2.0 kg slides on a floor with $\mu_k = 0.25$. What is the size of the friction force on it? (Chapter 4, kinetic friction)
-5. A ball falls from rest through 5.0 m. At school you found its speed at the end from the energy. What is it, with $g = 9.81\,\mathrm{m/s^2}$? (S15, Chapter 3)
+4. A block of mass \qty{2.0}{kg} slides on a floor with $\mu_k = 0.25$. What is the size of the friction force on it? (Chapter 4, kinetic friction)
+5. A ball falls from rest through \qty{5.0}{m}. At school you found its speed at the end from the energy. What is it, with $g = \qty{9.81}{m/s^2}$? (S15, Chapter 3)
 :::
 
 ## Predict
