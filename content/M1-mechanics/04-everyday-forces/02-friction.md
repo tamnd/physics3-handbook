@@ -16,7 +16,7 @@ Take the axis $x$ along the floor, and push the box with a horizontal force $\ma
 
 Measurements on many pairs of dry surfaces show that the largest static friction and the kinetic friction are both close to proportional to the normal force. They depend on the two materials and on the state of their surfaces, but not on the area of contact or, to a first approximation, on the speed of sliding. These facts make a model.
 
-::: model mod:dry-friction (Dry friction) {lean="none: an empirical model of dry friction; the evidence is the tilt lab of Section 4.8"}
+::: model mod:dry-friction (Dry friction) {lean="none: an empirical model of dry friction; the evidence is the tilt lab lab:friction-tilt"}
 Assumptions: two dry, solid surfaces press on each other with the normal force $F_N$; the materials do not change while they slide.
 
 **Static friction** acts while the surfaces do not slide on each other. It points along the surface, against the slip that would start without it, and its size takes any value up to a limit:
@@ -30,7 +30,7 @@ Note the word "up to" in @eq:static-friction. The equation does not say that $f_
 
 Note also the direction. Friction opposes the slip between the two surfaces, not the motion of the body. When you walk, your foot pushes back on the floor, and static friction of the floor pushes your foot forward. When a truck speeds up, friction of the truck bed pushes a box in it forward, in the direction of its motion. The misconceptions of Section 4.9 come back to this.
 
-The coefficients depend on both surfaces and on their state. Dust, water, oil or a fresh polish can change them by a factor of 2 or more. So you cannot look up the $\mu_s$ of your shoes on your kitchen floor in a table. You measure it, as in the tilt lab of Section 4.8.
+The coefficients depend on both surfaces and on their state. Dust, water, oil or a fresh polish can change them by a factor of 2 or more. So you cannot look up the $\mu_s$ of your shoes on your kitchen floor in a table. You measure it, as in @lab:friction-tilt.
 
 ## Why the area does not matter
 

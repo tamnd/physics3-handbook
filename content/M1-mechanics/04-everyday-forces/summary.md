@@ -2,7 +2,7 @@
 title: Summary
 ---
 
-This summary covers Sections 4.1 to 4.6. The section on circular motion adds its results here.
+This summary covers the forces of Sections 4.1 to 4.6, their use in circular motion and the two labs.
 
 - The weight of a body is the pull of the Earth on it, $\mathbf{F}_g = m\mathbf{g}$ (@eq:weight). It is a force in newtons, not a mass in kilograms. Near the ground $g$ changes by less than 1 percent from place to place.
 - The normal force $\mathbf{F}_N$ of a surface is a constraint force. It points out of the surface, it is never negative, and it takes the size that the motion of the body needs. It equals the weight only for a body at rest on a level surface with no other vertical forces.
@@ -19,6 +19,9 @@ This summary covers Sections 4.1 to 4.6. The section on circular motion adds its
 - A rope around a post holds a load up to $F_{T,2}e^{\mu_s\theta}$, the capstan equation (@eq:capstan). Each turn multiplies the load by the same factor, and the radius of the post does not matter.
 - Drag points against the velocity relative to the fluid. It is linear, $F_D = bv$, for small slow bodies, and quadratic, $F_D = \tfrac12 C_\mathrm{D}\rho A v^2$, for large fast ones (@mod:drag). The Reynolds number $\rho v d/\eta$ tells which law applies.
 - A falling body approaches the terminal speed at which the drag equals the weight; with quadratic drag $v_t = \sqrt{2mg/(C_\mathrm{D}\rho A)}$ (@eq:terminal-speed). From rest, $v = v_t\tanh(gt/v_t)$ (@eq:fall-tanh), so after a few times $v_t/g$ the body falls at $v_t$.
+- A body that moves on a circle at constant speed needs the net force $mv^2/r$ toward the centre (@eq:centripetal-force). This centripetal force is not a new force: it is the sum of the forces of this chapter.
+- On a flat curve static friction gives the centripetal force, and $v_\text{max} = \sqrt{\mu_s g r}$ (@eq:flat-curve-vmax). A curve banked at $\theta$ needs no friction at the design speed, where $\tan\theta = v^2/(gr)$ (@eq:banked-curve). At the top of a loop the cart stays on the track while $v \ge \sqrt{gr}$ (@eq:loop-top).
+- The tilt lab (@lab:friction-tilt) gives $\mu_s = 0.46 \pm 0.01$ and $\mu_k = 0.355 \pm 0.016$ in its sample record, so $\mu_k < \mu_s$. The filter lab (@lab:coffee-filters) gives $v_t \propto m^p$ with $p = 0.495 \pm 0.009$, which agrees with quadratic drag and rules out linear drag.
 
 ## Symbols
 
@@ -40,3 +43,11 @@ This summary covers Sections 4.1 to 4.6. The section on circular motion adds its
 | $C_\mathrm{D}$ | drag coefficient | @sec:drag |
 | $\rho$ | density | @sec:drag |
 | $v_t$ | terminal speed | @sec:drag |
+| $r$ | radius of a circular path | @sec:forces-in-circles |
+| $v$ | speed | @sec:forces-in-circles |
+
+@fig:summary-forces-table shows the six forces of the chapter side by side, each with the colour of its arrow and its law.
+
+::: figure fig:summary-forces-table {fig=m1-04-summary-forces-table width=1.0}
+The six forces of this chapter. Each picture shows one force on a body, with the arrow in the colour that the book uses for that force, and its law under it. The weight, the spring force, kinetic friction and the drag have a formula that gives their size from the state of the body. The normal force, static friction and the tension take the size that the motion needs.
+:::

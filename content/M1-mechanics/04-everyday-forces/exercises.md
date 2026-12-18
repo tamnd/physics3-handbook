@@ -39,6 +39,14 @@ Two springs with $k_1 = 150\ \mathrm{N/m}$ and $k_2 = 250\ \mathrm{N/m}$ hang si
 A cyclist rides upright at 30 km/h on a level road with no wind. Estimate the drag force on the cyclist and the bicycle, and the power that the cyclist needs to overcome it. Take $C_\mathrm{D}A \approx 0.4\ \mathrm{m^2}$ and $\rho = 1.2\ \mathrm{kg/m^3}$. Why does a racing cyclist bend low?
 :::
 
+::: exercise exr:flat-curve {level=1 kind=computation}
+A car takes a flat curve of radius 50 m, as in @fig:exr-flat-curve. Find the largest speed at which it can take the curve without a slide on a dry road ($\mu_s = 0.70$) and on a wet road ($\mu_s = 0.50$). Give both in km/h. Does the answer depend on the mass of the car?
+:::
+
+::: figure fig:exr-flat-curve {fig=m1-04-exr-flat-curve width=0.8}
+@exr:flat-curve. A flat curve of radius 50 m, seen from above.
+:::
+
 ::: exercise exr:hold-on-slope {level=2 kind=computation}
 A block of 4.0 kg rests on a slope at 35°, with $\mu_s = 0.30$, as in @fig:exr-hold-on-slope. Without help the block slides. You push it with a force $F$ parallel to the slope, up the slope. Find the smallest and the largest value of $F$ for which the block stays at rest.
 :::
@@ -102,6 +110,46 @@ A body falls from rest with quadratic drag, so that $v = v_t\tanh(gt/v_t)$ by @e
 3. Show that for large $t$, $y \approx v_t t - (v_t^2/g)\ln 2$. How much distance does the body lose, compared with a body that falls at $v_t$ from the start?
 :::
 
+::: exercise exr:swing-ride {level=2 kind=computation}
+In a swing ride, chains of length 5.0 m hang from the rim of a top that turns about a vertical axis, 3.0 m from the axis, as in @fig:exr-swing-ride. When the top turns at a steady rate, each chain makes 35° with the vertical. A rider and a seat have the mass 70 kg together; the chain has no mass. Find the radius of the circle of the seat, the speed of the rider, the time of one turn and the tension in the chain.
+:::
+
+::: figure fig:exr-swing-ride {fig=m1-04-exr-swing-ride width=0.8}
+@exr:swing-ride. A swing ride seen from the side. The chain of 5.0 m hangs from the rim of the top, 3.0 m from the axis, at 35° from the vertical.
+:::
+
+
+::: exercise exr:filter-steps {level=2 kind=computation}
+One coffee filter has the terminal speed $v_t = 1.10\ \mathrm{m/s}$. Its fall from rest follows @eq:fall-drag, $\dot{v} = g(1 - v^2/v_t^2)$. You solve the equation in steps of $\Delta t = 0.05\ \mathrm{s}$: $v_{i+1} = v_i + g(1 - v_i^2/v_t^2)\,\Delta t$ and $y_{i+1} = y_i + v_i\,\Delta t$, with $y$ the distance fallen.
+
+1. Compute $v$ and $y$ at $t = 0.05$, $0.10$, $0.15$ and $0.20\ \mathrm{s}$.
+2. Compare with the exact values of @eq:fall-tanh and $y = (v_t^2/g)\ln\cosh(gt/v_t)$. Which of the two step values is too large, and which is too small? Why?
+3. In a spreadsheet, go on until $y = 2.0\ \mathrm{m}$, and find the time of the fall. Compare it with the exact 1.90 s. Then halve $\Delta t$. How does the error change?
+:::
+
+
+::: exercise exr:ice-slope {level=2 kind=context}
+A car is parked on a street that slopes at 15°, as in @fig:exr-ice-slope. Its parking brake locks the wheels. In the night a layer of ice forms on the street. Between a tyre and ice, $\mu_s$ is between about 0.05, for wet ice near 0 °C, and about 0.2, for cold dry ice and winter tyres.
+
+1. Draw the free-body diagram of the car. Find the smallest $\mu_s$ that holds the car on the slope.
+2. Does the car stay where it is on the ice?
+3. Find the steepest slope on which the car stays at rest when $\mu_s = 0.05$, $0.10$ and $0.20$.
+4. The car starts to slide on wet ice. Will it stop again by itself on the same slope? Explain with $\mu_k$ and $\mu_s$.
+:::
+
+::: figure fig:exr-ice-slope {fig=m1-04-exr-ice-slope width=0.45}
+@exr:ice-slope. A car parked on an icy street that slopes at 15°.
+:::
+
+
+::: exercise exr:lab-mu {level=2 kind=data}
+In @lab:friction-tilt a phone in its case slips on a board ten times. The angles, in degrees, are 24.2, 23.7, 24.3, 25.6, 22.5, 24.0, 25.4, 26.2, 26.3, 23.9. The video of the slide gives $\mu_k = 0.355 \pm 0.016$.
+
+1. Find the mean slip angle, the standard deviation and the standard error of the mean. Find $\mu_s$ with its uncertainty.
+2. You put the phone gently on the same board at 22°. Does it stay at rest? You then push it once down the board. Does it stop, or does it speed up?
+3. You do the same at 20°. Can the record tell you whether the pushed phone stops? Explain with the uncertainty of $\mu_k$.
+:::
+
 ::: exercise exr:sledge-up-slope {level=3 kind=derivation}
 You pull a sledge of mass $m$ up a slope at the angle $\theta$ at a constant speed, with a rope at the angle $\phi$ above the slope. The coefficient of kinetic friction is $\mu_k$.
 
@@ -116,4 +164,15 @@ You throw a ball straight up with the speed $v_0$. Its drag is quadratic, and it
 1. Show that on the way up $\dot{v} = -g(1 + v^2/v_t^2)$, and that the ball reaches the top after $t_\text{up} = (v_t/g)\arctan(v_0/v_t)$, at the height $h = (v_t^2/2g)\ln(1 + v_0^2/v_t^2)$.
 2. Show that the ball comes back down with the speed $v_0 v_t/\sqrt{v_0^2 + v_t^2}$, less than $v_0$.
 3. Evaluate $t_\text{up}$, $h$ and the final speed for $v_0 = 20\ \mathrm{m/s}$ and $v_t = 30\ \mathrm{m/s}$, and compare them with the values without drag.
+:::
+
+::: exercise exr:heavy-rope-capstan {level=3 kind=derivation}
+A rope of mass $\lambda$ per unit length lies over a fixed horizontal bar of radius $R$, over a half turn, and its two ends hang down. The left end hangs a length $L_1$ below the bar, and the right end a length $L_2 > L_1$. The coefficient of static friction between the rope and the bar is $\mu$. The capstan equation, @eq:capstan, leaves out the weight of the rope on the bar.
+
+1. Measure the angle $\phi$ on the bar from the top, from $-\pi/2$ at the left to $+\pi/2$ at the right. Take a piece of rope over $\mathrm{d}\phi$ at the point of slip toward the right. Show that
+$$ \frac{\mathrm{d}F_T}{\mathrm{d}\phi} = \mu\left(F_T + \lambda gR\cos\phi\right) - \lambda gR\sin\phi . $$
+2. Solve this equation with $F_T = \lambda g L_1$ at $\phi = -\pi/2$. Show that the longest end that the bar can hold is
+$$ L_2 = (L_1 + k)\,e^{\mu\pi} + k, \qquad k = \frac{2\mu R}{1 + \mu^2} . $$
+3. Check the result when $\mu = 0$ and when $R \to 0$.
+4. Take $\mu = 0.30$, $R = 5.0\ \mathrm{cm}$ and $L_1 = 1.00\ \mathrm{m}$. Find $L_2$, and compare it with the value that @eq:capstan gives when it leaves out the weight of the rope on the bar.
 :::

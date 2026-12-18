@@ -1,0 +1,15 @@
+{
+ "source": "Gunn and Kinzer 1949, J. Meteorol. 6, 243-248, doi:10.1175/1520-0469(1949)006<0243:TTVOFF>2.0.CO;2",
+ "medium": "still air",
+ "pressure_hPa": 1013.25,
+ "temperature_C": 20.0,
+ "relative_humidity_percent": 50,
+ "drops": "distilled water; the diameter is that of the sphere of the same volume",
+ "relative_uncertainty": 0.007,
+ "uncertainty_note": "the paper gives an over-all accuracy better than 0.7 per cent for mass and terminal speed",
+ "columns": {
+  "d_mm": "diameter in mm",
+  "v_t_m_s": "terminal speed in m/s"
+ },
+ "rows": 34
+}

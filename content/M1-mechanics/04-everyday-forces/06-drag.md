@@ -38,7 +38,7 @@ For quadratic drag, $mg = \tfrac12 C_\mathrm{D}\rho A v_t^2$ gives
 $$ v_t = \sqrt{\frac{2mg}{C_\mathrm{D}\rho A}}. $$ {#eq:terminal-speed}
 A heavy body with a small area falls fast. For linear drag, $mg = bv_t$ gives $v_t = mg/b$.
 
-This answers the Predict question. A stack of four coffee filters has four times the weight of one filter, and the same shape and area. With quadratic drag its terminal speed is $\sqrt{4} = 2$ times as large. The filters reach their terminal speed early in the fall, so the stack falls from 2 m in a little more than half the time: the model gives 1.07 s against 1.90 s. The lab of Section 4.8 tests this with 1 to 5 filters.
+This answers the Predict question. A stack of four coffee filters has four times the weight of one filter, and the same shape and area. With quadratic drag its terminal speed is $\sqrt{4} = 2$ times as large. The filters reach their terminal speed early in the fall, so the stack falls from 2 m in a little more than half the time: the model gives 1.07 s against 1.90 s. @lab:coffee-filters tests this with 1 to 5 filters.
 
 ## The fall with quadratic drag
 

@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/M1-mechanics/04-everyday-forces/solutions.md
-source_hash: 855c2b50
+source_hash: "82dc6148"
 translator: agent:m1ch04
 reviewed_by: ""
 ---
@@ -47,6 +47,13 @@ reviewed_by: ""
 2. Theo @eq:terminal-speed, $v_t$ tăng theo $\sqrt{m}$, nên nó lớn gấp $\sqrt{4} = 2$ lần.
 3. $\mathrm{Re} = \rho v d/\eta = 1{,}204 \times 10 \times 0{,}01 / (1{,}81 \times 10^{-5}) = 6{,}6 \times 10^3$. Số này lớn hơn 1 rất nhiều, nên lực cản là bậc hai.
 4. Theo @eq:terminal-speed, $v_t$ tăng theo $1/\sqrt{A}$, nên nó lớn gấp $\sqrt{2} = 1{,}41$ lần.
+:::
+
+::: answer chk:forces-in-circles
+1. Lực ma sát nghỉ của mặt đường lên lốp xe.
+2. Tăng 4 lần, vì lực đó bằng $mv^2/r$.
+3. $\sqrt{gr} = \sqrt{9{,}81 \times 0{,}90}\ \mathrm{m/s} = 2{,}97\ \mathrm{m/s}$.
+4. Hai chu kì bằng nhau, vì $T = 2\pi\sqrt{L\cos\alpha/g}$ không chứa khối lượng. Lực căng $mg/\cos\alpha$ của quả bóng nặng hơn lớn gấp đôi.
 :::
 
 ## Bài tập
@@ -100,6 +107,14 @@ Khoảng 17 N và 140 W.
 
 ::: solution exr:cyclist-drag
 Tốc độ là $30/3{,}6 = 8{,}3\ \mathrm{m/s}$. @eq:drag-quadratic cho $F_D = \tfrac12 \times 1{,}2 \times 0{,}4 \times 8{,}3^2\ \mathrm{N} \approx 17\ \mathrm{N}$. Công suất là $F_D v \approx 17 \times 8{,}3\ \mathrm{W} \approx 140\ \mathrm{W}$, cỡ mức mà một người khỏe có thể duy trì trong một giờ. Vận động viên đua cúi rạp người xuống làm $A$ nhỏ đi, và $C_\mathrm{D}A$ giảm còn khoảng 0,3 m². Ở cùng một tốc độ, lực cản giảm theo cùng tỉ lệ, và công suất cũng giảm theo.
+:::
+
+::: answer exr:flat-curve
+18,5 m/s (66,7 km/h) trên mặt đường khô và 15,7 m/s (56,4 km/h) trên mặt đường ướt; khối lượng triệt tiêu.
+:::
+
+::: solution exr:flat-curve
+Trên khúc cua phẳng, lực ma sát nghỉ là lực duy nhất hướng vào tâm, nên $mv^2/r \le \mu_s mg$, và @eq:flat-curve-vmax cho $v_\text{max} = \sqrt{\mu_s g r}$. Trên mặt đường khô, $v_\text{max} = \sqrt{0{,}70 \times 9{,}81 \times 50}\ \mathrm{m/s} = 18{,}5\ \mathrm{m/s}$, tức là 66,7 km/h. Trên mặt đường ướt, $v_\text{max} = \sqrt{0{,}50 \times 9{,}81 \times 50}\ \mathrm{m/s} = 15{,}7\ \mathrm{m/s}$, tức là 56,4 km/h. Khối lượng có mặt ở cả hai vế của bất đẳng thức và triệt tiêu, nên một xe tải nặng và một xe con nhẹ có cùng loại lốp có cùng tốc độ lớn nhất.
 :::
 
 ::: answer exr:hold-on-slope
@@ -175,6 +190,55 @@ $y = (v_t^2/g)\ln\cosh(gt/v_t)$; vật bị tụt lại một đoạn $(v_t^2/g)
 3. Khi $z$ lớn, $\cosh z \approx e^z/2$, nên $\ln\cosh z \approx z - \ln 2$ và $y \approx v_t t - (v_t^2/g)\ln 2$. Vật bị chậm lại một quãng $(v_t^2/g)\ln 2 = 0{,}69\,v_t^2/g$, là quãng đường mất đi trong lúc nó tăng tốc.
 :::
 
+::: answer exr:swing-ride
+$r = 5{,}87\ \mathrm{m}$, $v = 6{,}35\ \mathrm{m/s}$, một vòng quay mất 5,81 s, và lực căng 838 N.
+:::
+
+::: solution exr:swing-ride
+Ghế ở xa hơn mép đĩa một đoạn $5{,}0\ \mathrm{m} \times \sin 35° = 2{,}87\ \mathrm{m}$, nên $r = 3{,}0\ \mathrm{m} + 2{,}87\ \mathrm{m} = 5{,}87\ \mathrm{m}$. Các lực tác dụng lên người chơi và ghế là trọng lượng và lực căng dọc theo sợi xích, như với con lắc nón trên @fig:conical-pendulum. Theo phương thẳng đứng $F_T\cos 35° = mg$, và theo phương hướng vào trục $F_T\sin 35° = mv^2/r$. Tỉ số của chúng cho $\tan 35° = v^2/(gr)$, nên $v = \sqrt{gr\tan 35°} = \sqrt{9{,}81 \times 5{,}87 \times 0{,}700}\ \mathrm{m/s} = 6{,}35\ \mathrm{m/s}$. Một vòng quay mất $2\pi r/v = 5{,}81\ \mathrm{s}$, khoảng 10 vòng mỗi phút. Lực căng là $F_T = mg/\cos 35° = 70 \times 9{,}81 / 0{,}819\ \mathrm{N} = 838\ \mathrm{N}$, gấp 1,22 lần trọng lượng. Công thức $T = 2\pi\sqrt{L\cos\alpha/g}$ của @eq:conical-pendulum không đúng ở đây, vì sợi xích treo ở một điểm cách trục 3,0 m, chứ không treo trên trục.
+:::
+
+
+::: answer exr:filter-steps
+1. Các giá trị tính theo bước là $v = 0{,}490;\ 0{,}884;\ 1{,}058;\ 1{,}095\ \mathrm{m/s}$ và $y = 0;\ 0{,}025;\ 0{,}069;\ 0{,}122\ \mathrm{m}$.
+2. Các giá trị chính xác là $v = 0{,}460;\ 0{,}784;\ 0{,}958;\ 1{,}040\ \mathrm{m/s}$ và $y = 0{,}012;\ 0{,}044;\ 0{,}088;\ 0{,}138\ \mathrm{m}$. Giá trị $v$ tính theo bước quá lớn, còn giá trị $y$ tính theo bước quá nhỏ.
+3. Các bước cho 1,908 s so với giá trị chính xác 1,896 s, sai số 0,012 s. Với $\Delta t = 0{,}025\ \mathrm{s}$ các bước cho 1,901 s: sai số giảm một nửa.
+:::
+
+::: solution exr:filter-steps
+1. Mỗi bước dùng các giá trị ở đầu bước. Tại $t = 0$, $v = 0$, nên $v_1 = g\Delta t = 9{,}81 \times 0{,}05\ \mathrm{m/s} = 0{,}4905\ \mathrm{m/s}$ và $y_1 = 0$. Sau đó $v_2 = 0{,}4905 + 9{,}81 \times (1 - 0{,}4905^2/1{,}10^2) \times 0{,}05 = 0{,}8835\ \mathrm{m/s}$ và $y_2 = 0{,}4905 \times 0{,}05\ \mathrm{m} = 0{,}0245\ \mathrm{m}$. Tương tự, $v_3 = 1{,}0576\ \mathrm{m/s}$, $y_3 = 0{,}0687\ \mathrm{m}$, $v_4 = 1{,}0947\ \mathrm{m/s}$ và $y_4 = 0{,}1216\ \mathrm{m}$.
+2. Với $v_t/g = 0{,}1121\ \mathrm{s}$, @eq:fall-tanh cho $v = 0{,}4604$; $0{,}7835$; $0{,}9582$ và $1{,}0396\ \mathrm{m/s}$. Quãng đường là $y = 0{,}0119$; $0{,}0437$; $0{,}0877$ và $0{,}1379\ \mathrm{m}$. Giá trị $v$ tính theo bước quá lớn, vì mỗi bước dùng gia tốc ở đầu bước, mà gia tốc giảm trong suốt bước. Giá trị $y$ tính theo bước quá nhỏ, vì mỗi bước dùng tốc độ ở đầu bước, mà tốc độ tăng trong suốt bước.
+3. Các bước vượt qua 2,0 m trong khoảng từ 1,90 s đến 1,95 s. Nội suy tuyến tính giữa hai bước cho 1,908 s. Thời gian chính xác là $t = (v_t/g)\,\mathrm{arccosh}\,e^{gh/v_t^2} = 1{,}896\ \mathrm{s}$. Sai số là 0,012 s, dưới 1 phần trăm, vì tờ lọc rơi với $v_t$ trong phần lớn thời gian. Với $\Delta t = 0{,}025\ \mathrm{s}$, thời gian là 1,901 s, sai số 0,005 s. Với $\Delta t = 0{,}01\ \mathrm{s}$, thời gian là 1,898 s. Sai số gần như tỉ lệ với $\Delta t$, như với mọi phương pháp thuộc loại này.
+:::
+
+
+::: answer exr:ice-slope
+1. $\mu_s \ge \tan 15° = 0{,}27$.
+2. Không. Ngay cả giá trị $\mu_s$ cao nhất của băng, khoảng 0,2, cũng nhỏ hơn 0,27, nên xe trượt.
+3. 2,9° với $\mu_s = 0{,}05$; 5,7° với 0,10 và 11,3° với 0,20.
+4. Không. Trong lúc trượt, lực ma sát là $\mu_k F_N$ với $\mu_k < \mu_s < \tan 15°$, nên xe tăng tốc xuống dốc.
+:::
+
+::: solution exr:ice-slope
+1. Ba lực tác dụng lên xe: trọng lượng $\mathbf{F}_g$, phản lực pháp tuyến $\mathbf{F}_N$ của mặt đường, hướng ra khỏi mặt đường, và lực ma sát nghỉ hướng lên dọc dốc. Theo phương vuông góc với mặt dốc, $F_N = mg\cos 15°$. Dọc theo mặt dốc, xe đứng yên khi $mg\sin 15° = f_s \le \mu_s mg\cos 15°$. Khối lượng triệt tiêu, và $\mu_s \ge \tan 15° = 0{,}268$. Đây là góc nghỉ của @eq:repose.
+2. Giá trị cao nhất với băng là khoảng 0,2, dưới 0,268. Vì thế con phố không thể giữ xe trên bất kì loại băng nào, và xe trượt xuống dốc.
+3. Độ dốc lớn nhất là $\theta = \arctan\mu_s$: $\arctan 0{,}05 = 2{,}9°$, $\arctan 0{,}10 = 5{,}7°$ và $\arctan 0{,}20 = 11{,}3°$. Trên băng ướt, ngay cả một con dốc 3° cũng có thể quá dốc.
+4. Khi xe đã trượt, lực ma sát trượt tác dụng. Với lốp xe trên băng, $\mu_k$ nhỏ hơn $\mu_s$, mà $\mu_s$ nhỏ hơn 0,268. Hợp lực hướng xuống dốc là $mg(\sin 15° - \mu_k\cos 15°) > 0$, nên xe tăng tốc. Với $\mu_k = 0{,}10$, gia tốc là $9{,}81 \times (0{,}259 - 0{,}10 \times 0{,}966)\ \mathrm{m/s^2} = 1{,}6\ \mathrm{m/s^2}$. Xe chỉ dừng lại ở chỗ mặt dốc thoải hơn $\arctan\mu_k$.
+:::
+
+
+::: answer exr:lab-mu
+1. $\bar\theta_s = 24{,}6°$, $\sigma = 1{,}2°$, sai số chuẩn $0{,}4°$; $\mu_s = 0{,}458 \pm 0{,}008$, nên $\mu_s = 0{,}46 \pm 0{,}01$.
+2. Nó đứng yên, vì $\tan 22° = 0{,}40 < 0{,}46$. Sau cú đẩy nó tăng tốc, vì $0{,}40 > \mu_k$.
+3. Không. $\tan 20° = 0{,}364$ nằm trong phạm vi một độ bất định của $\mu_k = 0{,}355 \pm 0{,}016$.
+:::
+
+::: solution exr:lab-mu
+1. Tổng của mười góc là 246,1°, nên $\bar\theta_s = 24{,}61°$. Tổng bình phương các độ lệch khỏi giá trị trung bình là 13,41, nên $\sigma = \sqrt{13{,}41/9} = 1{,}22°$. Sai số chuẩn là $\sigma/\sqrt{10} = 0{,}39°$. Theo @eq:repose, $\mu_s = \tan 24{,}61° = 0{,}458$. Độ bất định là $0{,}39° \times (\pi/180)/\cos^2 24{,}61° = 0{,}0068/0{,}826 = 0{,}008$. Vậy $\mu_s = 0{,}46 \pm 0{,}01$.
+2. Khi đứng yên, điện thoại ở lại chỗ cũ nếu $\tan\theta \le \mu_s$. Ở đây $\tan 22° = 0{,}404$, thấp hơn hẳn $0{,}46$, nên nó đứng yên. Khi đã trượt, gia tốc xuống dọc tấm ván là $g(\sin 22° - \mu_k\cos 22°) = 9{,}81 \times (0{,}375 - 0{,}355 \times 0{,}927)\ \mathrm{m/s^2} = 0{,}45\ \mathrm{m/s^2}$. Giá trị này dương, nên điện thoại tăng tốc và trượt đến cuối tấm ván.
+3. Ở 20°, gia tốc là $9{,}81 \times (0{,}342 - \mu_k \times 0{,}940)$. Với $\mu_k = 0{,}355$, nó bằng $+0{,}08\ \mathrm{m/s^2}$, nên điện thoại tăng tốc chậm. Nhưng $\tan 20° = 0{,}364$ nằm trong độ bất định của $\mu_k$. Với $\mu_k = 0{,}371$, gia tốc là $-0{,}06\ \mathrm{m/s^2}$, và điện thoại dừng lại. Bản ghi không thể quyết định. Để quyết định, hãy đo $\mu_k$ chính xác hơn, hoặc làm phép thử trực tiếp ở 20°.
+:::
+
 ::: answer exr:sledge-up-slope
 Góc tốt nhất là góc của @eq:sledge-best; 80,1 N khi kéo dọc mặt dốc, 79,7 N khi kéo ở góc 5,7°.
 :::
@@ -189,4 +253,15 @@ $t_\text{up} = 1{,}80\ \mathrm{s}$, $h = 16{,}9\ \mathrm{m}$, tốc độ cuối
 
 ::: hint exr:throw-up-drag
 Khi đi lên, cả trọng lượng và lực cản đều hướng xuống, nên $m\dot{v} = -mg - Bv^2$ với $B = mg/v_t^2$. Tách biến và dùng $\int \mathrm{d}u/(1 + u^2) = \arctan u$. Để tìm độ cao, viết $\dot{v} = v\,\mathrm{d}v/\mathrm{d}y$ rồi lấy tích phân $v\,\mathrm{d}v/(1 + v^2/v_t^2) = -g\,\mathrm{d}y$. Khi đi xuống, dùng @eq:fall-drag theo cùng cách, và dùng độ cao $h$ của ý 1. Kết quả số: $t_\text{up} = 1{,}80\ \mathrm{s}$, $h = 16{,}9\ \mathrm{m}$ và tốc độ cuối 16,6 m/s, so với 2,04 s, 20,4 m và 20 m/s khi không có lực cản.
+:::
+
+::: answer exr:heavy-rope-capstan
+1. Cân bằng lực của một đoạn dây theo phương vuông góc với thanh và dọc theo thanh cho phương trình.
+2. $F_T = C e^{\mu\phi} + \lambda gR\,\big[(1 - \mu^2)\cos\phi + 2\mu\sin\phi\big]/(1 + \mu^2)$, và từ đó suy ra kết quả.
+3. Với $\mu = 0$, $L_2 = L_1$. Với $R \to 0$, $L_2 = L_1 e^{\mu\pi}$, tức là @eq:capstan.
+4. $k = 0{,}0275\ \mathrm{m}$ và $L_2 = 2{,}66\ \mathrm{m}$, so với $L_1 e^{0{,}30\pi} = 2{,}57\ \mathrm{m}$.
+:::
+
+::: hint exr:heavy-rope-capstan
+Đặt đoạn dây tại điểm $R(\sin\phi, \cos\phi)$. Trọng lượng của nó là $\lambda gR\,\mathrm{d}\phi$, hướng xuống. Theo phương hướng ra khỏi thanh, phản lực pháp tuyến $\mathrm{d}F_N$ cân bằng với lực kéo $F_T\,\mathrm{d}\phi$ của hai lực căng và với thành phần $\lambda gR\cos\phi\,\mathrm{d}\phi$ của trọng lượng ép vào thanh. Dọc theo sợi dây, $\mathrm{d}F_T$ và thành phần $\lambda gR\sin\phi\,\mathrm{d}\phi$ của trọng lượng hướng sang phải được cân bằng bởi lực ma sát lớn nhất, $\mu\,\mathrm{d}F_N$, hướng sang trái. Với ý 2, thử $F_T = A\cos\phi + B\sin\phi$ để tìm một nghiệm riêng. Bạn được $A = \lambda gR(1 - \mu^2)/(1 + \mu^2)$ và $B = \lambda g k$, và $C$ suy ra từ lực căng tại $\phi = -\pi/2$. Hãy kiểm tra thêm rằng $\mathrm{d}F_N/\mathrm{d}\phi = F_T + \lambda gR\cos\phi$ luôn dương, để sợi dây ép lên thanh ở mọi chỗ. Với ý 4, $e^{0{,}30\pi} = 2{,}566$, nên $L_2 = 1{,}0275 \times 2{,}566\ \mathrm{m} + 0{,}0275\ \mathrm{m} = 2{,}664\ \mathrm{m}$. Phần dây trên thanh thêm khoảng 0,10 m, tức là 4 phần trăm.
 :::

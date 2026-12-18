@@ -1,7 +1,7 @@
 ---
 title: Lực cản
 source: content/M1-mechanics/04-everyday-forces/06-drag.md
-source_hash: 0c59735e
+source_hash: "32d61a03"
 translator: agent:m1ch04
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ Với lực cản bậc hai, $mg = \tfrac12 C_\mathrm{D}\rho A v_t^2$ cho
 $$ v_t = \sqrt{\frac{2mg}{C_\mathrm{D}\rho A}}. $$ {#eq:terminal-speed}
 Vật nặng có diện tích nhỏ rơi nhanh. Với lực cản bậc nhất, $mg = bv_t$ cho $v_t = mg/b$.
 
-Đây là câu trả lời cho câu hỏi Dự đoán. Một chồng bốn tờ lọc cà phê có trọng lượng gấp bốn một tờ, mà hình dạng và diện tích như nhau. Với lực cản bậc hai, tốc độ giới hạn của chồng tờ lọc lớn gấp $\sqrt{4} = 2$ lần. Các tờ lọc đạt tốc độ giới hạn sớm trong lúc rơi, nên chồng tờ lọc rơi từ độ cao 2 m trong khoảng thời gian chỉ hơn một nửa: mô hình cho 1,07 s so với 1,90 s. Bài thực hành ở Mục 4.8 kiểm tra điều này với 1 đến 5 tờ lọc.
+Đây là câu trả lời cho câu hỏi Dự đoán. Một chồng bốn tờ lọc cà phê có trọng lượng gấp bốn một tờ, mà hình dạng và diện tích như nhau. Với lực cản bậc hai, tốc độ giới hạn của chồng tờ lọc lớn gấp $\sqrt{4} = 2$ lần. Các tờ lọc đạt tốc độ giới hạn sớm trong lúc rơi, nên chồng tờ lọc rơi từ độ cao 2 m trong khoảng thời gian chỉ hơn một nửa: mô hình cho 1,07 s so với 1,90 s. @lab:coffee-filters kiểm tra điều này với 1 đến 5 tờ lọc.
 
 ## Rơi với lực cản bậc hai
 

@@ -1,13 +1,13 @@
 ---
 title: Các lực trong đời sống hằng ngày
 source: content/M1-mechanics/04-everyday-forces/index.md
-source_hash: "1e746f93"
+source_hash: "d779a46a"
 translator: agent:m1ch04
 reviewed_by: ""
 ---
 
 ::: figure fig:opening-book-on-slope {fig=m1-04-opening-book-on-slope width=1.0}
-(a) Một quyển sách nằm trên một tấm ván, và tấm ván quay chậm quanh một bản lề ở đầu dưới. Một điện thoại đặt trên tấm ván ghi lại góc nghiêng. (b) Góc nghiêng theo thời gian. Ở 22° quyển sách bắt đầu trượt. Bản ghi này là một lần chạy mô phỏng theo mô hình, không phải số đo; bài thực hành ở Mục 4.8 chỉ cho bạn cách tạo một bản ghi thật.
+(a) Một quyển sách nằm trên một tấm ván, và tấm ván quay chậm quanh một bản lề ở đầu dưới. Một điện thoại đặt trên tấm ván ghi lại góc nghiêng. (b) Góc nghiêng theo thời gian. Ở 22° quyển sách bắt đầu trượt. Bản ghi này là một lần chạy mô phỏng theo mô hình, không phải số đo; @lab:friction-tilt chỉ cho bạn cách tạo một bản ghi thật.
 :::
 
 Đặt một quyển sách lên một tấm ván rồi nâng chậm một đầu ván lên. Một lúc lâu không có gì xảy ra. Tấm ván nghiêng 5°, rồi 10°, rồi 15°, và quyển sách vẫn nằm yên. Rồi đến khoảng 22°, quyển sách bắt đầu trượt, và khi đã chuyển động thì nó nhanh dần rất nhanh. Điện thoại trên tấm ván ở @fig:opening-book-on-slope ghi góc nghiêng tại mỗi thời điểm, nên bạn đọc được góc lúc sách trượt với sai số dưới một độ.
@@ -41,4 +41,4 @@ Sau chương này, bạn có thể:
 Một tờ lọc cà phê bằng giấy và một chồng bốn tờ lọc lồng vào nhau, giữ ở độ cao 2 m so với sàn. Bạn thả cả hai cùng một lúc.
 :::
 
-Một tờ lọc cà phê bằng giấy rơi chậm và đều. Một chồng bốn tờ lọc lồng vào nhau có cùng hình dạng và khối lượng gấp bốn. Bạn thả một tờ lọc và chồng bốn tờ từ độ cao 2 m cùng một lúc, như trên @fig:predict-filters. Hãy viết câu trả lời của bạn trước khi đọc tiếp. Chồng bốn tờ chạm sàn sau cùng khoảng thời gian như tờ lọc đơn, sau một phần tư thời gian đó, sau một nửa, hay sau một khoảng thời gian khác? Mục 4.6 trả lời câu hỏi này, và bài thực hành với tờ lọc cà phê ở Mục 4.8 kiểm tra câu trả lời.
+Một tờ lọc cà phê bằng giấy rơi chậm và đều. Một chồng bốn tờ lọc lồng vào nhau có cùng hình dạng và khối lượng gấp bốn. Bạn thả một tờ lọc và chồng bốn tờ từ độ cao 2 m cùng một lúc, như trên @fig:predict-filters. Hãy viết câu trả lời của bạn trước khi đọc tiếp. Chồng bốn tờ chạm sàn sau cùng khoảng thời gian như tờ lọc đơn, sau một phần tư thời gian đó, sau một nửa, hay sau một khoảng thời gian khác? Mục 4.6 trả lời câu hỏi này, và @lab:coffee-filters kiểm tra câu trả lời.

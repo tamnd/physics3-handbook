@@ -1,0 +1,7 @@
+"fit over the last metre": "khớp trên mét cuối"
+"simulated run": "lần chạy mô phỏng"
+"$0.5$": "$0{,}5$"
+"$1.0$": "$1{,}0$"
+"$1.5$": "$1{,}5$"
+"$2.0$": "$2{,}0$"
+"A graph of the distance fallen in metres, from 0 to 2, against time in seconds, from 0 to 2, for stacks of 1 to 5 nested coffee filters. Each stack is a line of dots, one dot for each frame of a video at 30 frames per second. Each line of dots bends at first and then becomes straight. A dashed line at 1 metre marks the last metre of the fall, where a straight line is fitted to the dots of each stack. The heavier the stack, the steeper its line: the stack of 5 filters reaches 2 metres in about 0.97 seconds, one filter in about 1.87 seconds. A note says that the run is simulated.": "Đồ thị quãng đường rơi, tính bằng mét, từ 0 đến 2, theo thời gian, tính bằng giây, từ 0 đến 2, cho các chồng từ 1 đến 5 tờ lọc cà phê lồng vào nhau. Mỗi chồng là một dãy chấm, mỗi chấm ứng với một khung hình của video 30 khung hình mỗi giây. Mỗi dãy chấm lúc đầu cong rồi trở thành thẳng. Một đường nét đứt ở 1 mét đánh dấu mét cuối của quãng rơi, nơi một đường thẳng được khớp với các chấm của mỗi chồng. Chồng càng nặng, đường của nó càng dốc: chồng 5 tờ lọc chạm mốc 2 mét sau khoảng 0,97 giây, một tờ lọc sau khoảng 1,87 giây. Một dòng ghi chú cho biết đây là lần chạy mô phỏng."
