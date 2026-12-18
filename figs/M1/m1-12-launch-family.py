@@ -49,5 +49,5 @@ def launch_family(c):
     for k in KS:
         a, e = launch(k)
         low = 1 - 2 * a if k < 1 else -a * (1 + e)
-        c.label((0, low), f"k={k:g}", pos="above" if k > 1.2 else "below", size="scriptsize")
+        c.label((0, low), f"k={k:g}", pos="above" if k > 1.2 or k < 0.8 else "below", size="scriptsize")
     c.label((-2.2, -0.35), r"k=\sqrt{2}", pos="below right", size="scriptsize", color="muted")

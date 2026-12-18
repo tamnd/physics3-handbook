@@ -31,10 +31,11 @@ def halley(c):
         c.path(np.column_stack([a * np.cos(th), a * np.sin(th)]), color="muted", width=style.CONSTR)
     c.path(ellipse(A, E, n=2001), color="accent", width=style.CURVE)
     c.point((0, 0), r=2.0)
-    for name, ang in (("Jupiter", 60), ("Saturn", 48), ("Uranus", 30), ("Neptune", 20)):
+    for name, ang, pos in (("Jupiter", 60, "above right"), ("Saturn", 48, "above right"), ("Uranus", 40, "left"),
+                          ("Neptune", 20, "above right")):
         a = PL[name]["a"]
-        c.text((a * np.cos(np.radians(ang)), a * np.sin(np.radians(ang))), name, pos="above right", size="scriptsize")
-    c.label((A * (1 - E), 0), r"q=0.57\ \mathrm{au}", pos="below right", size="scriptsize", color="accent")
+        c.text((a * np.cos(np.radians(ang)), a * np.sin(np.radians(ang))), name, pos=pos, size="scriptsize")
+    c.label((A * (1 - E), 0), r"q=0.575\ \mathrm{au}", pos="below right", size="scriptsize", color="accent")
     c.label((-A * (1 + E), 0), r"Q=35.3\ \mathrm{au}", pos="left", size="scriptsize", color="accent")
     c.segment((-35, -11), (-25, -11), width=style.AXIS)
     c.label((-30, -11), r"10\ \mathrm{au}", pos="above", size="scriptsize")

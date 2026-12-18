@@ -34,7 +34,7 @@ def ellipse_geometry(c):
     c.segment((-A - CC - 0.2, 0), (A - CC + 0.2, 0), color="muted", width=style.CONSTR)
     c.segment((cx, -B), (cx, B), color="muted", width=style.CONSTR, dash="dashed")
     c.point((0, 0), r=2.6)
-    c.label((0, 0), "F", pos="below right", size="footnotesize")
+    c.label((-0.07, 0.075), "F", pos="left", size="footnotesize")
     c.point((-2 * CC, 0), r=1.8, hollow=True)
     c.label((-2 * CC, 0), "F'", pos="below left", size="footnotesize")
     c.point((cx, 0), r=1.6)

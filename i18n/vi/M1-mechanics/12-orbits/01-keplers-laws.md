@@ -1,7 +1,7 @@
 ---
 title: Các định luật Kepler
 source: content/M1-mechanics/12-orbits/01-keplers-laws.md
-source_hash: "3dc92575"
+source_hash: "0ea7b9e9"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ Từ năm 1580 đến năm 1600, Tycho Brahe đo hướng của Sao Hỏa trong 
 :::
 
 ::: experiment xp:planet-periods (Chu kì và kích thước quỹ đạo của các hành tinh)
-Với mỗi hành tinh trong tám hành tinh, bán trục lớn $a$ và chu kì $T$ là trung bình của các yếu tố quỹ đạo mà JPL Horizons cho mỗi năm qua nhiều vòng quỹ đạo [@park2021; @horizons2026]. Tính theo đơn vị thiên văn và năm, tỉ số $T^2/a^3$ bằng 1 với bốn hành tinh vòng trong, sai khác không quá 2 phần $10^5$, và nằm giữa 0,9983 và 0,9994 với bốn hành tinh khổng lồ. @fig:t2-a3-planets vẽ các số liệu này.
+Với mỗi hành tinh trong tám hành tinh, $a$ và $T$ là các giá trị trung bình qua nhiều vòng quỹ đạo, đo từ các vị trí mà JPL Horizons cho [@park2021; @horizons2026]. $T$ là thời gian để hành tinh trở lại cùng một hướng nhìn từ Mặt Trời, và $a$ là nửa tổng của khoảng cách nhỏ nhất và lớn nhất của nó trong mỗi vòng. Tính theo đơn vị thiên văn và năm của Trái Đất, tỉ số $T^2/a^3$ bằng 1 với bốn hành tinh vòng trong, sai khác không quá 2 phần $10^5$, và nằm giữa 0,9983 và 0,9994 với bốn hành tinh khổng lồ. @fig:t2-a3-planets vẽ các số liệu này.
 :::
 
 ## Hình dạng của một elip {#sec:ellipse}
@@ -63,11 +63,11 @@ Sao Hỏa cho thấy việc nhận ra elip khó đến mức nào. Với quỹ �
 
 Giá trị $a$ của các hành tinh trải rộng 78 lần, và giá trị $T$ trải rộng 680 lần. Để thấy một quy luật lũy thừa trên một khoảng rộng như vậy, hãy vẽ $\log T$ theo $\log a$. Nếu $T^2 = K a^3$ thì $\log T = \tfrac32 \log a + \tfrac12 \log K$, một đường thẳng có hệ số góc $3/2$. @fig:t2-a3-planets (a) cho thấy tám hành tinh nằm trên một đường thẳng như vậy.
 
-::: figure fig:t2-a3-planets {fig=m1-12-t2-a3-planets width=1.0 alt="Two graphs against the logarithm of the semi-major axis. Left: the logarithm of the period; the eight planets lie on a straight line of slope three halves. Right: the small departure of a cubed over T squared from the value for the Sun with no planet mass, in thousandths, with error bars. The four inner planets sit on zero. The four giant planets sit about one to two thousandths above zero, near hollow marks that give the masses of the planets as a fraction of the mass of the Sun."}
-Định luật III Kepler cho tám hành tinh, từ các yếu tố quỹ đạo của JPL Horizons [@park2021; @horizons2026]. (a) Chu kì theo bán trục lớn trên các thang logarit; đường nét đứt có hệ số góc 3/2. (b) Phần còn dư: đại lượng $4\pi^2a^3/(T^2 \cdot GM_\odot) - 1$, tính bằng phần nghìn. Các thanh sai số là một sai số chuẩn của giá trị trung bình trên khoảng thời gian của số liệu. Các hành tinh vòng trong nằm trên giá trị không. Các hành tinh khổng lồ nằm trên giá trị không từ 0,6 đến 1,7 phần nghìn, gần các điểm rỗng. Mỗi điểm rỗng cho khối lượng của hành tinh và của các hành tinh nằm bên trong quỹ đạo của nó, tính theo khối lượng của Mặt Trời.
+::: figure fig:t2-a3-planets {fig=m1-12-t2-a3-planets width=1.0 alt="Two graphs against the logarithm of the semi-major axis. Left: the logarithm of the period; the eight planets lie on a straight line of slope three halves. Right: the small departure of a cubed over T squared from the value for the Sun with no planet mass, in thousandths, with error bars. The four inner planets sit on zero. The four giant planets sit about one half to two thousandths above zero. Saturn, Uranus and Neptune sit near hollow marks that give the mass of the planet and of the planets inside its orbit, as a fraction of the mass of the Sun. Jupiter sits below its mark."}
+Định luật III Kepler cho tám hành tinh, từ các vị trí của JPL Horizons [@park2021; @horizons2026]. (a) Chu kì theo bán trục lớn trên các thang logarit; đường nét đứt có hệ số góc 3/2. (b) Phần còn dư: đại lượng $4\pi^2a^3/(T^2 \cdot GM_\odot) - 1$, tính bằng phần nghìn. Các thanh sai số là một sai số chuẩn của giá trị trung bình trên khoảng thời gian của số liệu. Các hành tinh vòng trong nằm trên giá trị không. Các hành tinh khổng lồ nằm trên giá trị không từ 0,6 đến 1,7 phần nghìn. Mỗi điểm rỗng cho khối lượng của hành tinh và của các hành tinh nằm bên trong quỹ đạo của nó, tính theo khối lượng của Mặt Trời. Sao Thổ, Sao Thiên Vương và Sao Hải Vương nằm gần điểm rỗng của chúng, còn Sao Mộc nằm dưới điểm rỗng của nó.
 :::
 
-Hệ số góc của đường khớp là 1,5000. Hình (b) xem xét kĩ hơn. Với mỗi hành tinh, nó tính $4\pi^2 a^3/T^2$, mà theo @eq:kepler-third-circular chính là $GM$ của Mặt Trời, rồi chia cho giá trị $GM_\odot = 1{,}3271244 \times 10^{20}\ \mathrm{m^3/s^2}$ của IAU [@prsa2016]. Từ Sao Thủy đến Sao Hỏa, tỉ số này bằng 1, sai khác không quá $2 \times 10^{-5}$. Với Sao Mộc, nó bằng $1 + (0{,}60 \pm 0{,}06) \times 10^{-3}$, cách 1 mười lần sai số chuẩn. Định luật III đúng cho mọi hành tinh đến một phần nghìn, và số liệu thấy một sai lệch nhỏ với các hành tinh khổng lồ. Mục 12.5 tìm ra nguyên nhân: Sao Mộc có khối lượng khoảng một phần nghìn khối lượng Mặt Trời, và định luật chỉ có $M$ bỏ qua khối lượng này.
+Hệ số góc của đường khớp là 1,4998. Hình (b) xem xét kĩ hơn. Với mỗi hành tinh, nó tính $4\pi^2 a^3/T^2$, mà theo @eq:kepler-third-circular chính là $GM$ của Mặt Trời, rồi chia cho giá trị $GM_\odot = 1{,}3271244 \times 10^{20}\ \mathrm{m^3/s^2}$ của IAU [@prsa2016]. Từ Sao Thủy đến Sao Hỏa, tỉ số này bằng 1, sai khác không quá $2 \times 10^{-5}$. Với Sao Mộc, nó bằng $1 + (0{,}60 \pm 0{,}06) \times 10^{-3}$, cách 1 mười lần sai số chuẩn. Định luật III đúng cho mọi hành tinh đến hai phần nghìn, và số liệu thấy một sai lệch nhỏ với các hành tinh khổng lồ. Mục 12.5 tìm ra nguyên nhân: Sao Mộc có khối lượng khoảng một phần nghìn khối lượng Mặt Trời, và định luật chỉ có $M$ bỏ qua khối lượng này. Khối lượng của Sao Mộc dự đoán 0,96 phần nghìn, còn số liệu cho 0,60. Lực hút của các hành tinh khác, mà định luật cũng bỏ qua, có ảnh hưởng ở mức này.
 
 ::: example ex:mars-period (Chu kì của Sao Hỏa từ quỹ đạo của nó)
 Trái Đất có $a_\oplus = 1{,}000\,00\ \mathrm{au}$ và $T_\oplus = 365{,}256\ \mathrm{d}$. Sao Hỏa có $a = 1{,}523\,69\ \mathrm{au}$. Tìm chu kì của Sao Hỏa từ định luật III, và so sánh với giá trị đo được 686,98 ngày.
@@ -81,7 +81,7 @@ Giá trị dự đoán khớp với chu kì đo được đến 0,01 ngày. Cả
 
 Cũng định luật này áp dụng được cho các vệ tinh của một hành tinh, với khối lượng của hành tinh là $M$. Xét Mặt Trăng trên một đường tròn bán kính $r = 3{,}844 \times 10^8\ \mathrm{m}$ quanh Trái Đất, với $GM_\oplus = 3{,}986\,004 \times 10^{14}\ \mathrm{m^3/s^2}$ [@prsa2016]. @eq:kepler-third-circular cho
 $$ T = 2\pi \sqrt{\frac{r^3}{GM_\oplus}}, $$
-tức là $2{,}372 \times 10^6\ \mathrm{s} = 27{,}4\ \mathrm{d}$. Chu kì đo được của Mặt Trăng so với các ngôi sao là 27,3 ngày. Khoảng chênh 0,5 phần trăm là có thật, và không phải là sai số của số liệu. Nguyên nhân là khối lượng của chính Mặt Trăng, bằng 1,2 phần trăm khối lượng Trái Đất. @eq:kepler-third-circular coi Trái Đất đứng yên, nhưng cả Trái Đất và Mặt Trăng đều chuyển động quanh khối tâm chung của chúng. Mục 12.5 đưa khối lượng của Mặt Trăng vào và được 27,3 ngày.
+tức là $2{,}372 \times 10^6\ \mathrm{s} = 27{,}45\ \mathrm{d}$. Chu kì đo được của Mặt Trăng so với các ngôi sao là 27,32 ngày. Khoảng chênh 0,5 phần trăm là có thật, và không phải là sai số của số liệu. Nguyên nhân là khối lượng của chính Mặt Trăng, bằng 1,2 phần trăm khối lượng Trái Đất. @eq:kepler-third-circular coi Trái Đất đứng yên, nhưng cả Trái Đất và Mặt Trăng đều chuyển động quanh khối tâm chung của chúng. Mục 12.5 đưa khối lượng của Mặt Trăng vào và được 27,3 ngày.
 
 ::: check chk:keplers-laws
 1. Một quỹ đạo có $r_p = 7000\ \mathrm{km}$ và $r_a = 13\,000\ \mathrm{km}$. Tìm $a$, $e$, $b$ và $p$.

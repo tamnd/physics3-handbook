@@ -31,4 +31,5 @@ def ueff_family(c):
         r_lo = L * L / (1 + np.sqrt(1 + 2 * L * L * 0.8))
         c.function(f, r_lo, 4.2, color="accent", width=style.CURVE if L == 1.0 else style.VECTOR)
         c.point((L * L, -1 / (2 * L * L)), r=1.6, color="accent")
-        c.label((L * L, -1 / (2 * L * L)), f"L={L:g}", pos="below right" if L < 1.2 else "above right", size="footnotesize")
+        c.label((L * L, -1 / (2 * L * L)), f"L={L:g}", pos="below" if L < 0.9 else "below right" if L < 1.2 else "above right",
+                size="footnotesize")
