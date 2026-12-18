@@ -1,7 +1,7 @@
 ---
 title: Quan niệm sai
 source: content/M1-mechanics/05-momentum/08-momentum-misconceptions.md
-source_hash: "12437091"
+source_hash: "81d54f37"
 translator: agent:m1ch05
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Mỗi khối dưới đây nêu một quan niệm sai thường gặp, giải th
 
 *Vì sao có vẻ đúng.* Ô tô bị bẹp và bị hất lùi, còn xe tải gần như không chậm lại. Tác dụng rất khác nhau, nên lực có vẻ cũng khác nhau.
 
-*Vật lí.* Hai lực là một cặp lực của định luật 3 Newton, nên chúng bằng nhau và ngược chiều tại mọi thời điểm của va chạm. Xung lượng của chúng cũng bằng nhau và ngược chiều, và hai động lượng thay đổi cùng một lượng, như ở @sec:conservation-of-momentum. Tác dụng khác nhau vì khối lượng khác nhau. Cùng một độ biến thiên động lượng làm vận tốc của ô tô nhỏ thay đổi nhiều và vận tốc của xe tải thay đổi ít. @fig:misconception-heavier-wins vẽ các lực và các độ biến thiên vận tốc.
+*Vật lí.* Hai lực là một cặp lực của định luật 3 Newton, nên chúng bằng nhau và ngược chiều tại mọi thời điểm của va chạm. Xung lượng của chúng cũng bằng nhau và ngược chiều, và hai động lượng thay đổi những lượng bằng nhau và ngược chiều, như ở @sec:conservation-of-momentum. Tác dụng khác nhau vì khối lượng khác nhau. Cùng một độ biến thiên động lượng làm vận tốc của ô tô nhỏ thay đổi nhiều và vận tốc của xe tải thay đổi ít. @fig:misconception-heavier-wins vẽ các lực và các độ biến thiên vận tốc.
 :::
 
 ::: figure fig:misconception-heavier-wins {fig=m1-05-misconception-heavier-wins width=1}

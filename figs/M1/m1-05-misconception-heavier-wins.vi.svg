@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="382.83pt" height="194.06pt" viewBox="0 0 382.83 194.06">
 <!-- figure m1-05-misconception-heavier-wins from figs/M1/m1-05-misconception-heavier-wins.py, function heavier; fig:misconception-heavier-wins -->
-<metadata id="m3-figure">{"name": "m1-05-misconception-heavier-wins", "source": "figs/M1/m1-05-misconception-heavier-wins.py", "function": "heavier", "labels": ["fig:misconception-heavier-wins"], "sha256": "3c345fdd844eb77559b76b4d10cdae823bb815b21d45d9276692d40cf1a1a10e", "alt": "Top: a truck of 10 000 kg and a car of 1000 kg touch in a head-on collision; the force of the car on the truck and the force of the truck on the car have the same size and opposite directions. Bottom: their changes of momentum are equal and opposite, but the arrow of the change of velocity of the car is ten times as long as that of the truck."}</metadata>
+<metadata id="m3-figure">{"name": "m1-05-misconception-heavier-wins", "source": "figs/M1/m1-05-misconception-heavier-wins.py", "function": "heavier", "labels": ["fig:misconception-heavier-wins"], "sha256": "15153cb0988d62ac5639a8ff4f5900362a9e7f9493ee2f71f08faed1b0710df2", "alt": "Top: a truck of 10 000 kg and a car of 1000 kg touch in a head-on collision; the force of the car on the truck and the force of the truck on the car have the same size and opposite directions. Bottom: their changes of momentum are equal and opposite, but the arrow of the change of velocity of the car is ten times as long as that of the truck."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -96,10 +96,10 @@
 <path fill="#f4e5da" stroke-width="0.797" stroke="#b45309" stroke-miterlimit="10" d="M 223.23 -56.1 L 233.01 -41.44 L 262.29 -41.44 L 272.07 -56.1 Z M 223.23 -56.1 " transform="matrix(0.995, 0, 0, -0.995, -0.728, 1.175)"/>
 <path fill="#9a9c9e" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 232.02 -76.59 C 232.02 -73.09 229.18 -70.24 225.67 -70.24 C 222.16 -70.24 219.32 -73.09 219.32 -76.59 C 219.32 -80.1 222.16 -82.94 225.67 -82.94 C 229.18 -82.94 232.02 -80.1 232.02 -76.59 Z M 232.02 -76.59 " transform="matrix(0.995, 0, 0, -0.995, -0.728, 1.175)"/>
 <path fill="#9a9c9e" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 271.08 -76.59 C 271.08 -73.09 268.24 -70.24 264.73 -70.24 C 261.23 -70.24 258.38 -73.09 258.38 -76.59 C 258.38 -80.1 261.23 -82.94 264.73 -82.94 C 268.24 -82.94 271.08 -80.1 271.08 -76.59 Z M 271.08 -76.59 " transform="matrix(0.995, 0, 0, -0.995, -0.728, 1.175)"/>
-<path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 208.61 -58.54 L 153.31 -58.54 " transform="matrix(0.995, 0, 0, -0.995, -0.728, 1.175)"/>
-<path fill="#1f2328" stroke-width="0.921" stroke="#1f2328" stroke-miterlimit="10" d="M 4.1 0 L 1.52 0.94 L 2.4 0 L 1.52 -0.94 Z M 4.1 0 " transform="matrix(-0.995, 0, 0, 0.995, 153.993, 59.429)"/>
-<path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 208.61 -65.85 L 263.9 -65.85 " transform="matrix(0.995, 0, 0, -0.995, -0.728, 1.175)"/>
-<path fill="#1f2328" stroke-width="0.921" stroke="#1f2328" stroke-miterlimit="10" d="M 4.1 0 L 1.53 0.94 L 2.39 0 L 1.53 -0.94 Z M 4.1 0 " transform="matrix(0.995, 0, 0, -0.995, 259.747, 66.707)"/>
+<path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 208.61 -58.54 L 163.06 -58.54 " transform="matrix(0.995, 0, 0, -0.995, -0.728, 1.175)"/>
+<path fill="#1f2328" stroke-width="0.921" stroke="#1f2328" stroke-miterlimit="10" d="M 4.1 0 L 1.53 0.94 L 2.4 0 L 1.53 -0.94 Z M 4.1 0 " transform="matrix(-0.995, 0, 0, 0.995, 163.697, 59.429)"/>
+<path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 208.61 -65.85 L 254.12 -65.85 " transform="matrix(0.995, 0, 0, -0.995, -0.728, 1.175)"/>
+<path fill="#1f2328" stroke-width="0.921" stroke="#1f2328" stroke-miterlimit="10" d="M 4.1 0 L 1.53 0.94 L 2.4 0 L 1.53 -0.94 Z M 4.1 0 " transform="matrix(0.995, 0, 0, -0.995, 250.015, 66.707)"/>
 <path fill="none" stroke-width="1.196" stroke="#1d4ed8" stroke-miterlimit="10" d="M 101.17 -136.66 L 45.87 -136.66 " transform="matrix(0.995, 0, 0, -0.995, -0.728, 1.175)"/>
 <path fill="#1d4ed8" stroke-width="0.921" stroke="#1d4ed8" stroke-miterlimit="10" d="M 4.1 0 L 1.53 0.94 L 2.39 0 L 1.53 -0.94 Z M 4.1 0 " transform="matrix(-0.995, 0, 0, 0.995, 47.077, 137.176)"/>
 <path fill="none" stroke-width="1.196" stroke="#b45309" stroke-miterlimit="10" d="M 42.58 -185.47 L 97.88 -185.47 " transform="matrix(0.995, 0, 0, -0.995, -0.728, 1.175)"/>
@@ -115,13 +115,13 @@
 <path fill="none" stroke-width="0.921" stroke="#b45309" stroke-miterlimit="10" d="M 4.1 0 L 1.53 0.94 L 2.4 0 L 1.53 -0.94 Z M 4.1 0 " transform="matrix(0.995, 0, 0, -0.995, 342.347, 185.754)"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="146.128" y="55.525"/>
+<use xlink:href="#glyph-0-0" x="155.833" y="55.525"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="259.858" y="62.832"/>
+<use xlink:href="#glyph-1-0" x="259.306" y="69.594"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="265.64" y="62.832"/>
+<use xlink:href="#glyph-0-0" x="265.088" y="69.594"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="87.686" y="9.694"/>

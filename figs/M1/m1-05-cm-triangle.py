@@ -27,4 +27,4 @@ def tri(c):
     c.brace((b + 0.25, h / 3), (b + 0.25, 0), "h/3")
     c.label((b / 2, 0), "b", pos="below")
     c.segment((a, h), (a, 0), color="ink", width=0.4)
-    c.label((a, 0.22 * h), "h", pos="left")
+    c.label((a, 0.1 * h), "h", pos="left")  # below the median from A

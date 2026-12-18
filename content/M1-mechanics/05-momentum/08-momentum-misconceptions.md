@@ -9,7 +9,7 @@ Each block below states a common wrong idea, says why it seems right, and gives 
 
 *Why it seems right.* The car is crushed and thrown back, and the truck hardly slows down. The effects differ a great deal, so the forces seem different too.
 
-*The physics.* The two forces are a pair of the third law, so they are equal and opposite at each instant of the collision. Their impulses are equal and opposite too, and the two momenta change by the same amount, as in @sec:conservation-of-momentum. The effects differ because the masses differ. The same change of momentum gives the small car a large change of velocity and the truck a small one. @fig:misconception-heavier-wins shows the forces and the changes of velocity.
+*The physics.* The two forces are a pair of the third law, so they are equal and opposite at each instant of the collision. Their impulses are equal and opposite too, and the two momenta change by equal and opposite amounts, as in @sec:conservation-of-momentum. The effects differ because the masses differ. The same change of momentum gives the small car a large change of velocity and the truck a small one. @fig:misconception-heavier-wins shows the forces and the changes of velocity.
 :::
 
 ::: figure fig:misconception-heavier-wins {fig=m1-05-misconception-heavier-wins width=1}
