@@ -1,0 +1,8 @@
+# The labels of figs/M1/m1-05-rocket-dv-vs-mass-ratio.py in Vietnamese.
+'$m_0/m_\text{pay}$': '$m_0/m_\text{pay}$'
+'$u\ln(m_0/m_\text{pay})$': '$u\ln(m_0/m_\text{pay})$'
+'1 stage': '1 tầng'
+'2 stages': '2 tầng'
+'3 stages': '3 tầng'
+'low orbit': 'quỹ đạo thấp'
+'The final speed of a rocket against the ratio of its start mass to its payload, from 1 to 1000 on a log scale, for an exhaust speed of 2.6 km/s. The dashed straight line is the rocket equation with no tanks. One stage levels off near 6 km/s; two and three stages climb past the 7.8 km/s of a low orbit.': 'Tốc độ cuối của tên lửa theo tỉ số giữa khối lượng ban đầu và tải trọng, từ 1 đến 1000 trên thang lôgarit, với tốc độ khí phụt 2,6 km/s. Đường thẳng nét đứt là phương trình tên lửa khi không có thùng chứa. Một tầng chững lại gần 6 km/s; hai và ba tầng vượt qua 7,8 km/s của một quỹ đạo thấp.'

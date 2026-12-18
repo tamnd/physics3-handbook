@@ -8,8 +8,8 @@ Throw a hammer so that it spins. Each part of it moves on a complicated curve, b
 
 ::: definition def:centre-of-mass (Centre of mass)
 A system of particles has masses $m_i$ at positions $\mathbf{r}_i$, and its total mass is $M = \sum_i m_i$. Its **centre of mass** is the point with position
-$$ \mathbf{R} = \frac{1}{M} \sum_i m_i \mathbf{r}_i. $$ {#eq:centre-of-mass}
-For a body whose mass is spread out, the sum becomes an integral over the body, $\mathbf{R} = \frac{1}{M}\int \mathbf{r}\,\mathrm{d}m$.
+$$ \mathbf{R}_\mathrm{cm} = \frac{1}{M} \sum_i m_i \mathbf{r}_i. $$ {#eq:centre-of-mass}
+For a body whose mass is spread out, the sum becomes an integral over the body, $\mathbf{R}_\mathrm{cm} = \frac{1}{M}\int \mathbf{r}\,\mathrm{d}m$.
 :::
 
 The centre of mass is a weighted average of the positions, with the masses as weights. Each component is an average of its own: $X = \sum_i m_i x_i / M$, and the same for $Y$ and $Z$. For two particles on the $x$ axis,
@@ -38,7 +38,7 @@ $$ \int_0^L x\,\lambda_0\Bigl(1 + \frac{x}{L}\Bigr)\mathrm{d}x = \lambda_0\Bigl(
 So $X = \frac{5}{6}\lambda_0 L^2 \big/ \frac{3}{2}\lambda_0 L = 5L/9 \approx 0.556L$. The centre of mass moves from the middle toward the heavy end, by $L/18$. For a check, put $\lambda$ constant: the same steps give $X = L/2$.
 :::
 
-::: figure fig:cm-rod-density {fig=m1-05-cm-rod-density width=0.8}
+::: figure fig:cm-rod-density {fig=m1-05-cm-rod-density width=1}
 Top: the mass per unit length $\lambda$ of the rod grows from $\lambda_0$ to $2\lambda_0$. Bottom: the rod, darker where it is denser, with a small piece $\mathrm{d}x$. The centre of mass is at $X = 5L/9$, right of the middle.
 :::
 
@@ -46,7 +46,7 @@ A flat triangle of uniform $\sigma$ shows how to choose the pieces. Put its base
 $$ Y = \frac{\int_0^h y\,\sigma b(1 - y/h)\,\mathrm{d}y}{\int_0^h \sigma b(1 - y/h)\,\mathrm{d}y} = \frac{b h^2/6}{b h/2} = \frac{h}{3}. $$
 The centre of mass lies at one third of the height. The same argument with any side as the base puts it at one third of each height. It is the point where the three medians meet, because each median cuts every strip parallel to its side at the middle of the strip.
 
-::: figure fig:cm-triangle {fig=m1-05-cm-triangle width=0.5}
+::: figure fig:cm-triangle {fig=m1-05-cm-triangle width=1}
 A triangle cut into strips parallel to its base. Each strip has its mass at one height, so one integral over $y$ gives $Y = h/3$. The dashed lines are the medians; they meet at the centre of mass.
 :::
 
@@ -56,7 +56,7 @@ $$ \int y\,\mathrm{d}m = \sigma\int_0^\pi\int_0^R r\sin\theta\; r\,\mathrm{d}r\,
 So $Y = \frac{2}{3}\sigma R^3 \big/ \frac{1}{2}\sigma\pi R^2 = \frac{4R}{3\pi} \approx 0.424R$. The point is lower than $R/2$, because the half disc has more mass near its flat edge.
 :::
 
-::: figure fig:cm-half-disc {fig=m1-05-cm-half-disc width=0.5}
+::: figure fig:cm-half-disc {fig=m1-05-cm-half-disc width=1}
 A half disc in polar coordinates. A piece of area $r\,\mathrm{d}r\,\mathrm{d}\theta$ at the distance $r$ and the angle $\theta$ has the height $r\sin\theta$. The centre of mass lies on the axis of symmetry at $4R/(3\pi)$.
 :::
 
@@ -64,25 +64,25 @@ Symmetry saves work: a body with a plane, an axis or a centre of symmetry has it
 
 ## The motion of the centre of mass
 
-Differentiate @eq:centre-of-mass with respect to time. The masses are constant, so $M\dot{\mathbf{R}} = \sum_i m_i\mathbf{v}_i = \mathbf{P}$. The velocity of the centre of mass is $\mathbf{V} = \dot{\mathbf{R}}$, and
-$$ \mathbf{P} = M\mathbf{V}. $$ {#eq:p-equals-mv}
+Differentiate @eq:centre-of-mass with respect to time. The masses are constant, so $M\dot{\mathbf{R}}_\mathrm{cm} = \sum_i m_i\mathbf{v}_i = \mathbf{p}_\text{tot}$. The velocity of the centre of mass is $\mathbf{v}_\mathrm{cm} = \dot{\mathbf{R}}_\mathrm{cm}$, and
+$$ \mathbf{p}_\text{tot} = M\mathbf{v}_\mathrm{cm}. $$ {#eq:p-equals-mv}
 The total momentum of a system is the momentum of one particle with the whole mass, at the centre of mass. One more derivative and @eq:system-momentum give the motion of that point.
 
 ::: derivation der:cm-motion (Motion of the centre of mass)
 For a system of particles of fixed total mass $M$ whose internal forces obey the third law,
-$$ M\ddot{\mathbf{R}} = \mathbf{F}_\text{ext}. $$ {#eq:cm-motion}
+$$ M\ddot{\mathbf{R}}_\mathrm{cm} = \mathbf{F}_\text{ext}. $$ {#eq:cm-motion}
 The centre of mass moves as a particle of mass $M$ under the sum of the external forces. If the system is isolated, the centre of mass moves at a constant velocity.
 :::
 
 ::: proof
-By @eq:p-equals-mv, $M\dot{\mathbf{R}} = \mathbf{P}$. Differentiate once more: $M\ddot{\mathbf{R}} = \mathrm{d}\mathbf{P}/\mathrm{d}t$. By @der:momentum-conservation, $\mathrm{d}\mathbf{P}/\mathrm{d}t = \mathbf{F}_\text{ext}$. If $\mathbf{F}_\text{ext} = \mathbf{0}$, then $\ddot{\mathbf{R}} = \mathbf{0}$, and $\dot{\mathbf{R}}$ is constant.
+By @eq:p-equals-mv, $M\dot{\mathbf{R}}_\mathrm{cm} = \mathbf{p}_\text{tot}$. Differentiate once more: $M\ddot{\mathbf{R}}_\mathrm{cm} = \mathrm{d}\mathbf{p}_\text{tot}/\mathrm{d}t$. By @der:momentum-conservation, $\mathrm{d}\mathbf{p}_\text{tot}/\mathrm{d}t = \mathbf{F}_\text{ext}$. If $\mathbf{F}_\text{ext} = \mathbf{0}$, then $\ddot{\mathbf{R}}_\mathrm{cm} = \mathbf{0}$, and $\dot{\mathbf{R}}_\mathrm{cm}$ is constant.
 :::
 
 The internal forces can be as large and as complicated as they like: they do not move the centre of mass. The person on the skateboard of @fig:skater-throws-ball cannot move the centre of mass of the person and the ball by a throw. Once a diver leaves the board, no twist or tuck changes the parabola of the diver's centre of mass. Only the external forces, here gravity and a little air drag, decide it.
 
 A high jumper uses this. After take-off, the centre of mass follows a parabola that the jumper can no longer change. In the flop, the jumper arches the back over the bar, so that the head and the legs hang down on both sides. @fig:high-jumper-cm models the body as a uniform band bent into an arc of radius $0.5\ \mathrm{m}$ that turns through $170^\circ$. A uniform arc of radius $r$ and half angle $\alpha$ has its centre of mass on its axis at the distance $r\sin\alpha/\alpha$ from the centre of the arc (@exr:arc-cm asks for the proof). With $\alpha = 85^\circ$, the centre of mass lies $6.4\ \mathrm{cm}$ below the bar, while each part of the body passes above it. The jumper clears a bar higher than the top of the parabola.
 
-::: figure fig:high-jumper-cm {fig=m1-05-high-jumper-cm width=0.8}
+::: figure fig:high-jumper-cm {fig=m1-05-high-jumper-cm width=1}
 A model of a high jumper in a flop over a bar at $2.0\ \mathrm{m}$: the body as a band bent around the bar, seen from the side, with the bar end on. Every part of the body passes over the bar, but the centre of mass passes $6.4\ \mathrm{cm}$ below it, on the dashed parabola.
 :::
 

@@ -34,5 +34,5 @@ def crumple(c):
         car(c, x0, wall, crushed, dy)
     c.segment((wall - L, -0.1), (wall - L, 4.2), color="muted", dash="dashed", width=0.4)
     c.brace((wall - L + crush, -0.15), (wall - L, -0.15), "0.6\\,\\mathrm{m}")
-    c.text((-0.6, 4.1), "before", pos="right", size="footnotesize")
-    c.text((-0.6, 1.8), "after", pos="right", size="footnotesize")
+    c.text((-0.6, 4.1), "before", pos="right")
+    c.text((-0.6, 1.8), "after", pos="right")

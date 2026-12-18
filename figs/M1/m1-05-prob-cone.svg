@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="150.67pt" height="150.86pt" viewBox="0 0 150.67 150.86">
 <!-- figure m1-05-prob-cone from figs/M1/m1-05-prob-cone.py, function cone; fig:prob-cone -->
-<metadata id="m3-figure">{"name": "m1-05-prob-cone", "source": "figs/M1/m1-05-prob-cone.py", "function": "cone", "labels": ["fig:prob-cone"], "sha256": "7f63f0ffb26ff4c40c177f2dbafaa7fa2d33f81df50b1f43bc9d18aef7aae715", "alt": "A solid cone with its base on the floor, base radius R and height h. A thin disc at height y has radius R(1 - y/h) and thickness dy. The centre of mass lies on the axis at height h/4."}</metadata>
+<metadata id="m3-figure">{"name": "m1-05-prob-cone", "source": "figs/M1/m1-05-prob-cone.py", "function": "cone", "labels": ["fig:prob-cone"], "sha256": "b2045f837452745e644587554fcb0193aa122f3df3b825399eb6298aabf23891", "alt": "A solid cone with its base on the floor, base radius R and height h. A thin disc at height y has radius R(1 - y/h) and thickness dy. The centre of mass lies on the axis at height h/4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -30,12 +30,12 @@
 <path clip-rule="nonzero" d="M 127 0.09 L 148 0.09 L 148 134 L 127 134 Z M 127 0.09 "/>
 </clipPath>
 </defs>
-<path fill="#dfedef" d="M 2.39 125.4 L 125.29 125.4 L 63.85 2.48 Z M 2.39 125.4 "/>
+<path fill="#f1e1dd" d="M 2.39 125.4 L 125.29 125.4 L 63.85 2.48 Z M 2.39 125.4 "/>
 <g clip-path="url(#clip-0)">
-<path fill="none" stroke-width="0.797" stroke="#2c8996" stroke-miterlimit="10" d="M 18.82 -123.19 L 141.99 -123.19 L 80.42 0 Z M 18.82 -123.19 " transform="matrix(0.998, 0, 0, -0.998, -16.395, 2.477)"/>
+<path fill="none" stroke-width="0.797" stroke="#a1381b" stroke-miterlimit="10" d="M 18.82 -123.19 L 141.99 -123.19 L 80.42 0 Z M 18.82 -123.19 " transform="matrix(0.998, 0, 0, -0.998, -16.395, 2.477)"/>
 </g>
-<path fill="none" stroke-width="0.797" stroke="#2c8996" stroke-miterlimit="10" d="M 141.99 -123.19 L 141.82 -123.99 L 141.25 -124.78 L 140.29 -125.57 L 138.98 -126.37 L 137.31 -127.11 L 135.3 -127.85 L 132.92 -128.55 L 130.25 -129.2 L 127.25 -129.86 L 123.96 -130.45 L 120.42 -130.99 L 116.62 -131.5 L 112.59 -131.92 L 108.37 -132.32 L 103.98 -132.66 L 99.44 -132.95 L 94.79 -133.17 L 90.06 -133.31 L 85.24 -133.43 L 80.42 -133.46 L 75.57 -133.43 L 70.78 -133.31 L 66.02 -133.17 L 61.37 -132.95 L 56.84 -132.66 L 52.44 -132.32 L 48.22 -131.92 L 44.19 -131.5 L 40.39 -130.99 L 36.85 -130.45 L 33.56 -129.86 L 30.59 -129.2 L 27.89 -128.55 L 25.54 -127.85 L 23.5 -127.11 L 21.83 -126.37 L 20.52 -125.57 L 19.56 -124.78 L 18.99 -123.99 L 18.82 -123.19 " transform="matrix(0.998, 0, 0, -0.998, -16.395, 2.477)"/>
-<path fill="#a0cad0" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 51.34 -58.17 L 109.51 -58.17 L 106.07 -51.33 L 54.74 -51.33 Z M 51.34 -58.17 " transform="matrix(0.998, 0, 0, -0.998, -16.395, 2.477)"/>
+<path fill="none" stroke-width="0.797" stroke="#a1381b" stroke-miterlimit="10" d="M 141.99 -123.19 L 141.82 -123.99 L 141.25 -124.78 L 140.29 -125.57 L 138.98 -126.37 L 137.31 -127.11 L 135.3 -127.85 L 132.92 -128.55 L 130.25 -129.2 L 127.25 -129.86 L 123.96 -130.45 L 120.42 -130.99 L 116.62 -131.5 L 112.59 -131.92 L 108.37 -132.32 L 103.98 -132.66 L 99.44 -132.95 L 94.79 -133.17 L 90.06 -133.31 L 85.24 -133.43 L 80.42 -133.46 L 75.57 -133.43 L 70.78 -133.31 L 66.02 -133.17 L 61.37 -132.95 L 56.84 -132.66 L 52.44 -132.32 L 48.22 -131.92 L 44.19 -131.5 L 40.39 -130.99 L 36.85 -130.45 L 33.56 -129.86 L 30.59 -129.2 L 27.89 -128.55 L 25.54 -127.85 L 23.5 -127.11 L 21.83 -126.37 L 20.52 -125.57 L 19.56 -124.78 L 18.99 -123.99 L 18.82 -123.19 " transform="matrix(0.998, 0, 0, -0.998, -16.395, 2.477)"/>
+<path fill="#d5a598" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 51.34 -58.17 L 109.51 -58.17 L 106.07 -51.33 L 54.74 -51.33 Z M 51.34 -58.17 " transform="matrix(0.998, 0, 0, -0.998, -16.395, 2.477)"/>
 <path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 80.42 -123.19 L 80.42 0 " transform="matrix(0.998, 0, 0, -0.998, -16.395, 2.477)"/>
 <path fill="#ffffff" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 84.53 -92.38 C 84.53 -90.11 82.69 -88.27 80.42 -88.27 C 78.15 -88.27 76.31 -90.11 76.31 -92.38 C 76.31 -94.65 78.15 -96.49 80.42 -96.49 C 82.69 -96.49 84.53 -94.65 84.53 -92.38 Z M 84.53 -92.38 " transform="matrix(0.998, 0, 0, -0.998, -16.395, 2.477)"/>
 <path fill="#1f2328" d="M 63.85 94.66 L 67.92 94.66 L 67.87 93.87 L 67.61 93.1 L 67.24 92.39 L 66.73 91.77 L 66.11 91.26 L 65.41 90.87 L 64.64 90.64 L 63.85 90.55 Z M 63.85 94.66 "/>

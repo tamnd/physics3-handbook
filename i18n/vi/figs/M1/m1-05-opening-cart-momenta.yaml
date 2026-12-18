@@ -13,3 +13,5 @@
 '$0.06$': '$0{,}06$'
 '$0.08$': '$0{,}08$'
 '$0.12$': '$0{,}12$'
+'$p_\text{tot} = p_A + p_B$': '$p_\text{tot} = p_A + p_B$'
+'A graph of momentum against time for two toy cars. Car A starts with 0.12 kg m/s and car B with zero. At 0.3 s they collide and stick; after that each carries about 0.06 kg m/s. The sum of the two momenta stays near 0.12 kg m/s at all times, flat within its error bars.': 'Đồ thị động lượng theo thời gian của hai xe đồ chơi. Xe A bắt đầu với 0,12 kg m/s và xe B với không. Lúc 0,3 s chúng va chạm và dính vào nhau; sau đó mỗi xe mang khoảng 0,06 kg m/s. Tổng hai động lượng luôn ở gần 0,12 kg m/s, phẳng trong phạm vi thanh sai số.'

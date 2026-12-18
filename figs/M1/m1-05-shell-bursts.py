@@ -32,7 +32,7 @@ def shell(c):
         c.segment((s * p1[0], s * p1[1]), (s * p2[0], s * p2[1]), color="light", width=0.4)
         cm_mark(c, (s * (p1[0] + p2[0]) / 2, s * p1[1]), r=0.08)
     c.point((s * R / 2, s * H), color="ink", r=2.0)
-    c.text((s * R / 2, s * H), "burst", pos="above", size="footnotesize")
+    c.text((s * R / 2, s * H), "burst", pos="above")
     for x, lab in ((R / 2, "R/2"), (R, "R"), (1.5 * R, "3R/2")):
         c.tick((s * x, 0))
         c.label((s * x, 0), lab, pos="below")

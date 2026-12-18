@@ -1,7 +1,7 @@
 ---
 title: Động lượng
 source: content/M1-mechanics/05-momentum/index.md
-source_hash: "3ea9a5a0"
+source_hash: "86b8b0d2"
 translator: agent:m1ch05
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ Sau chương này, bạn có thể:
 
 ## Dự đoán
 
-::: figure fig:predict-skateboard {fig=m1-05-predict-skateboard width=0.5}
+::: figure fig:predict-skateboard {fig=m1-05-predict-skateboard width=1}
 Một người đứng yên trên ván trượt và ném một quả bóng nặng về phía trước. Người đó sẽ ra sao?
 :::
 

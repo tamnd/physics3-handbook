@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="181.93pt" height="94.24pt" viewBox="0 0 181.93 94.24">
 <!-- figure m1-05-prob-cannon from figs/M1/m1-05-prob-cannon.py, function cannon; fig:prob-cannon -->
-<metadata id="m3-figure">{"name": "m1-05-prob-cannon", "source": "figs/M1/m1-05-prob-cannon.py", "function": "cannon", "labels": ["fig:prob-cannon"], "sha256": "a7ff5ca68c2ad279fa5e97b9fce7d180d926984f6fb4aa51caf7c46af5647b5e", "alt": "A cannon on wheels stands on a level track. Its barrel points 30 degrees above the horizontal. The ball leaves the barrel with speed v along the barrel, and the cannon rolls back to the left with speed v_c."}</metadata>
+<metadata id="m3-figure">{"name": "m1-05-prob-cannon", "source": "figs/M1/m1-05-prob-cannon.py", "function": "cannon", "labels": ["fig:prob-cannon"], "sha256": "21dfdd45365d623f605e7f6743340d67d70b1c9b26160d3ddacc58448608b27d", "alt": "A cannon on wheels stands on a level track. Its barrel points 30 degrees above the horizontal. The ball leaves the barrel with speed v along the barrel, and the cannon rolls back to the left with speed v_c."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

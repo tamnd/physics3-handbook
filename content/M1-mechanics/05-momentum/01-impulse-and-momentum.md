@@ -7,7 +7,7 @@ A truck and a bicycle roll toward you at the same speed. Both are hard to stop, 
 ::: definition def:momentum (Momentum)
 The **momentum** of a body of mass $m$ that moves with velocity $\mathbf{v}$ is the vector
 $$ \mathbf{p} = m\mathbf{v}. $$ {#eq:momentum}
-Its SI unit is the kilogram metre per second, kg m/s. The total momentum of a system of bodies is the vector sum $\mathbf{P} = \sum_i m_i\mathbf{v}_i$ of the momenta of its bodies.
+Its SI unit is the kilogram metre per second, kg m/s. The total momentum of a system of bodies is the vector sum $\mathbf{p}_\text{tot} = \sum_i m_i\mathbf{v}_i$ of the momenta of its bodies.
 :::
 
 Momentum is a vector, with the direction of the velocity. A car of $1200\ \mathrm{kg}$ at $20\ \mathrm{m/s}$ due east has a momentum of $24\,000\ \mathrm{kg\,m/s}$ due east. The same car at the same speed due west has the opposite momentum, and the sum of the two is zero. In one dimension we write $p = mv$, and the sign of $p$ gives the direction.
@@ -39,7 +39,7 @@ By @eq:second-law-momentum, $\mathbf{p}(t)$ is a function whose derivative is $\
 
 In one dimension the impulse is the area under the graph of $F_x$ against $t$, with the area below the axis counted as negative. The force in a collision rises and falls in a few milliseconds, and we seldom know its shape. The theorem says that the shape does not matter for the momentum: only the area does. A tall narrow pulse and a low wide pulse with the same area give the same change of momentum. @fig:force-time-crash shows the pulse of a seat belt in a car crash.
 
-::: figure fig:force-time-crash {fig=m1-05-force-time-crash width=0.8}
+::: figure fig:force-time-crash {fig=m1-05-force-time-crash width=1}
 The force of a seat belt on a person of $75\ \mathrm{kg}$ in a crash at $50\ \mathrm{km/h}$, as a smooth pulse of $0.10\ \mathrm{s}$. The shaded area is the impulse, $1042\ \mathrm{N\,s}$. The dashed rectangle has the same area and the same base; its height is the average force, $10.4\ \mathrm{kN}$.
 :::
 
@@ -57,7 +57,7 @@ A force plate measures a force-time curve as a list of samples. @fig:impulse-are
 $$ J \approx \sum_k \frac{F_k + F_{k+1}}{2}\,\Delta t. $$ {#eq:trapezoid-impulse}
 Each sample has a standard uncertainty of $60\ \mathrm{N}$. The 15 inner samples each enter the sum with the weight $\Delta t$, and their errors are independent, so the uncertainty of $J$ is $\Delta t \cdot 60\ \mathrm{N} \cdot \sqrt{15} = 0.12\ \mathrm{N\,s}$. The record gives $J = (10.8 \pm 0.1)\,\mathrm{N\,s}$, in agreement with $m v = 10.75\ \mathrm{N\,s}$.
 
-::: figure fig:impulse-area {fig=m1-05-impulse-area width=0.8}
+::: figure fig:impulse-area {fig=m1-05-impulse-area width=1}
 A force-time record of the kick of @ex:kick-impulse, one sample each $0.5\ \mathrm{ms}$, with error bars of one standard uncertainty. The trapezoids under the samples add to the impulse, $(10.8 \pm 0.1)\,\mathrm{N\,s}$. The dashed curve is the model from which the record is computed; the dashed line is the average force. A force plate in a sports laboratory records curves of this shape.
 :::
 
@@ -85,7 +85,7 @@ The car is built to make that time long. Its front crushes by more than half a m
 
 The head is not held by the belt. Its mass is about $5\ \mathrm{kg}$, so it must lose $69\ \mathrm{kg\,m/s}$. If it hits the steering wheel, it stops in about $6\ \mathrm{ms}$, and the average force is $11.6\ \mathrm{kN}$. An airbag stops the head over about $60\ \mathrm{ms}$, and the average force falls to $1.16\ \mathrm{kN}$. @fig:airbag-curves shows the two pulses. They have equal areas, and the airbag pulse is ten times lower and ten times longer. The same idea makes you bend your knees when you land from a jump.
 
-::: figure fig:airbag-curves {fig=m1-05-airbag-curves width=0.8}
+::: figure fig:airbag-curves {fig=m1-05-airbag-curves width=1}
 The force on the head of a person in a crash at $50\ \mathrm{km/h}$: on a steering wheel (solid) and on an airbag (dashed). The two pulses have the same area, $69\ \mathrm{N\,s}$, so they give the head the same change of momentum. The airbag stretches the time by a factor of 10 and divides the force by 10.
 :::
 

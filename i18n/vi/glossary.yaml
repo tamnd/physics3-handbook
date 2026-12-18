@@ -322,6 +322,26 @@ entries:
     home: M1
     source: GDPT 2018
     note: the motion of a gun back when it fires, as in "súng giật lùi"
+  - en: system with changing mass
+    vi: hệ có khối lượng thay đổi
+    home: M1
+    source: university textbooks
+    note: a body that gains or loses mass while it moves, as a rocket
+  - en: rocket equation
+    vi: phương trình tên lửa
+    home: M1
+    source: university textbooks
+    note: also called phương trình Tsiolkovsky
+  - en: thrust
+    vi: lực đẩy phản lực
+    home: M1
+    source: university textbooks
+    note: the push of an engine that throws out mass; lực đẩy alone is the push of S1; short form lực đẩy when the engine is clear
+  - en: exhaust speed
+    vi: tốc độ phụt khí
+    home: M1
+    source: university textbooks
+    note: the speed of the gas relative to the rocket
   - en: work
     vi: công
     home: M1

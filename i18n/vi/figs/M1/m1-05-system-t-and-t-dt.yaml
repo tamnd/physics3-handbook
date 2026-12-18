@@ -1,0 +1,3 @@
+# The labels of figs/M1/m1-05-system-t-and-t-dt.py in Vietnamese.
+'$\mathbf{F}_\text{ext}$': '$\mathbf{F}_\text{ext}$'
+'Top, at time t: a body of mass m with velocity v, and a small mass dm with velocity w, both inside one dashed boundary. Bottom, at time t plus dt: the same particles form one body of mass m plus dm with velocity v plus dv, inside the same kind of boundary. An external force acts on the system.': 'Phía trên, tại thời điểm t: một vật khối lượng m với vận tốc v, và một khối lượng nhỏ dm với vận tốc w, cả hai ở trong cùng một đường biên nét đứt. Phía dưới, tại thời điểm t cộng dt: cũng những hạt ấy tạo thành một vật khối lượng m cộng dm với vận tốc v cộng dv, bên trong một đường biên tương tự. Một ngoại lực tác dụng lên hệ.'

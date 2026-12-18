@@ -1,7 +1,7 @@
 ---
 title: Khối tâm
 source: content/M1-mechanics/05-momentum/03-centre-of-mass.md
-source_hash: "c3e0207a"
+source_hash: "215a3663"
 translator: agent:m1ch05
 reviewed_by: ""
 ---
@@ -12,8 +12,8 @@ Hãy ném một cái búa sao cho nó vừa bay vừa quay. Mỗi phần của b
 
 ::: definition def:centre-of-mass (Khối tâm)
 Một hệ chất điểm có các khối lượng $m_i$ đặt tại các vị trí $\mathbf{r}_i$, và tổng khối lượng của hệ là $M = \sum_i m_i$. **Khối tâm** của hệ là điểm có vị trí
-$$ \mathbf{R} = \frac{1}{M} \sum_i m_i \mathbf{r}_i. $$ {#eq:centre-of-mass}
-Với một vật có khối lượng phân bố liên tục, tổng trở thành tích phân trên toàn vật, $\mathbf{R} = \frac{1}{M}\int \mathbf{r}\,\mathrm{d}m$.
+$$ \mathbf{R}_\mathrm{cm} = \frac{1}{M} \sum_i m_i \mathbf{r}_i. $$ {#eq:centre-of-mass}
+Với một vật có khối lượng phân bố liên tục, tổng trở thành tích phân trên toàn vật, $\mathbf{R}_\mathrm{cm} = \frac{1}{M}\int \mathbf{r}\,\mathrm{d}m$.
 :::
 
 Khối tâm là trung bình có trọng số của các vị trí, với trọng số là các khối lượng. Mỗi thành phần là một trung bình riêng: $X = \sum_i m_i x_i / M$, và tương tự cho $Y$ và $Z$. Với hai chất điểm trên trục $x$,
@@ -42,7 +42,7 @@ $$ \int_0^L x\,\lambda_0\Bigl(1 + \frac{x}{L}\Bigr)\mathrm{d}x = \lambda_0\Bigl(
 Vậy $X = \frac{5}{6}\lambda_0 L^2 \big/ \frac{3}{2}\lambda_0 L = 5L/9 \approx 0{,}556L$. Khối tâm dịch từ trung điểm về phía đầu nặng một đoạn $L/18$. Để kiểm tra, cho $\lambda$ không đổi: các bước như trên cho $X = L/2$.
 :::
 
-::: figure fig:cm-rod-density {fig=m1-05-cm-rod-density width=0.8}
+::: figure fig:cm-rod-density {fig=m1-05-cm-rod-density width=1}
 Trên: khối lượng trên một đơn vị dài $\lambda$ của thanh tăng từ $\lambda_0$ đến $2\lambda_0$. Dưới: thanh, đậm hơn ở chỗ đặc hơn, với một đoạn nhỏ $\mathrm{d}x$. Khối tâm ở $X = 5L/9$, lệch về bên phải trung điểm.
 :::
 
@@ -50,7 +50,7 @@ Một tấm tam giác có $\sigma$ đều cho thấy cách chọn các phần nh
 $$ Y = \frac{\int_0^h y\,\sigma b(1 - y/h)\,\mathrm{d}y}{\int_0^h \sigma b(1 - y/h)\,\mathrm{d}y} = \frac{b h^2/6}{b h/2} = \frac{h}{3}. $$
 Khối tâm nằm ở một phần ba chiều cao. Lập luận tương tự với cạnh nào làm đáy cũng đặt khối tâm ở một phần ba chiều cao ứng với cạnh đó. Đó là giao điểm của ba đường trung tuyến, vì mỗi đường trung tuyến cắt mọi dải song song với cạnh tương ứng tại trung điểm của dải.
 
-::: figure fig:cm-triangle {fig=m1-05-cm-triangle width=0.5}
+::: figure fig:cm-triangle {fig=m1-05-cm-triangle width=1}
 Một tam giác được cắt thành các dải song song với đáy. Khối lượng của mỗi dải nằm ở một độ cao, nên một tích phân theo $y$ cho $Y = h/3$. Các đường nét đứt là các đường trung tuyến; chúng gặp nhau tại khối tâm.
 :::
 
@@ -60,7 +60,7 @@ $$ \int y\,\mathrm{d}m = \sigma\int_0^\pi\int_0^R r\sin\theta\; r\,\mathrm{d}r\,
 Vậy $Y = \frac{2}{3}\sigma R^3 \big/ \frac{1}{2}\sigma\pi R^2 = \frac{4R}{3\pi} \approx 0{,}424R$. Điểm này thấp hơn $R/2$, vì nửa hình tròn có nhiều khối lượng hơn ở gần cạnh phẳng.
 :::
 
-::: figure fig:cm-half-disc {fig=m1-05-cm-half-disc width=0.5}
+::: figure fig:cm-half-disc {fig=m1-05-cm-half-disc width=1}
 Nửa hình tròn trong tọa độ cực. Một mảnh có diện tích $r\,\mathrm{d}r\,\mathrm{d}\theta$ ở khoảng cách $r$ và góc $\theta$ có độ cao $r\sin\theta$. Khối tâm nằm trên trục đối xứng, ở độ cao $4R/(3\pi)$.
 :::
 
@@ -68,25 +68,25 @@ Tính đối xứng giúp bớt việc: một vật có mặt phẳng, trục ha
 
 ## Chuyển động của khối tâm
 
-Lấy đạo hàm @eq:centre-of-mass theo thời gian. Các khối lượng không đổi, nên $M\dot{\mathbf{R}} = \sum_i m_i\mathbf{v}_i = \mathbf{P}$. Vận tốc của khối tâm là $\mathbf{V} = \dot{\mathbf{R}}$, và
-$$ \mathbf{P} = M\mathbf{V}. $$ {#eq:p-equals-mv}
+Lấy đạo hàm @eq:centre-of-mass theo thời gian. Các khối lượng không đổi, nên $M\dot{\mathbf{R}}_\mathrm{cm} = \sum_i m_i\mathbf{v}_i = \mathbf{p}_\text{tot}$. Vận tốc của khối tâm là $\mathbf{v}_\mathrm{cm} = \dot{\mathbf{R}}_\mathrm{cm}$, và
+$$ \mathbf{p}_\text{tot} = M\mathbf{v}_\mathrm{cm}. $$ {#eq:p-equals-mv}
 Tổng động lượng của một hệ bằng động lượng của một chất điểm mang toàn bộ khối lượng, đặt tại khối tâm. Lấy đạo hàm thêm một lần và dùng @eq:system-momentum, ta được chuyển động của điểm đó.
 
 ::: derivation der:cm-motion (Chuyển động của khối tâm)
 Với một hệ chất điểm có tổng khối lượng $M$ không đổi và có các nội lực tuân theo định luật III,
-$$ M\ddot{\mathbf{R}} = \mathbf{F}_\text{ext}. $$ {#eq:cm-motion}
+$$ M\ddot{\mathbf{R}}_\mathrm{cm} = \mathbf{F}_\text{ext}. $$ {#eq:cm-motion}
 Khối tâm chuyển động như một chất điểm khối lượng $M$ chịu tác dụng của tổng các ngoại lực. Nếu hệ cô lập thì khối tâm chuyển động với vận tốc không đổi.
 :::
 
 ::: proof
-Theo @eq:p-equals-mv, $M\dot{\mathbf{R}} = \mathbf{P}$. Lấy đạo hàm thêm một lần: $M\ddot{\mathbf{R}} = \mathrm{d}\mathbf{P}/\mathrm{d}t$. Theo @der:momentum-conservation, $\mathrm{d}\mathbf{P}/\mathrm{d}t = \mathbf{F}_\text{ext}$. Nếu $\mathbf{F}_\text{ext} = \mathbf{0}$ thì $\ddot{\mathbf{R}} = \mathbf{0}$, và $\dot{\mathbf{R}}$ không đổi.
+Theo @eq:p-equals-mv, $M\dot{\mathbf{R}}_\mathrm{cm} = \mathbf{p}_\text{tot}$. Lấy đạo hàm thêm một lần: $M\ddot{\mathbf{R}}_\mathrm{cm} = \mathrm{d}\mathbf{p}_\text{tot}/\mathrm{d}t$. Theo @der:momentum-conservation, $\mathrm{d}\mathbf{p}_\text{tot}/\mathrm{d}t = \mathbf{F}_\text{ext}$. Nếu $\mathbf{F}_\text{ext} = \mathbf{0}$ thì $\ddot{\mathbf{R}}_\mathrm{cm} = \mathbf{0}$, và $\dot{\mathbf{R}}_\mathrm{cm}$ không đổi.
 :::
 
 Nội lực có thể lớn và phức tạp tùy ý: chúng không làm khối tâm dịch chuyển. Người trên ván trượt ở @fig:skater-throws-ball không thể dùng cú ném để dời khối tâm của người và quả bóng. Khi người nhảy cầu đã rời ván, không động tác xoắn người hay co người nào thay đổi được parabol của khối tâm. Chỉ các ngoại lực, ở đây là trọng lực và một chút lực cản của không khí, quyết định parabol đó.
 
 Vận động viên nhảy cao tận dụng điều này. Sau khi giậm nhảy, khối tâm đi theo một parabol mà vận động viên không thay đổi được nữa. Trong kiểu nhảy úp lưng, vận động viên uốn cong lưng qua xà, để đầu và chân buông xuống hai bên. @fig:high-jumper-cm mô hình hóa thân người như một dải đều uốn thành cung tròn bán kính $0{,}5\ \mathrm{m}$, chắn một góc $170^\circ$. Một cung tròn đều bán kính $r$ và nửa góc $\alpha$ có khối tâm nằm trên trục đối xứng, cách tâm cung một khoảng $r\sin\alpha/\alpha$ (@exr:arc-cm yêu cầu chứng minh điều này). Với $\alpha = 85^\circ$, khối tâm nằm dưới xà $6{,}4\ \mathrm{cm}$, trong khi mọi phần của thân người đều đi qua phía trên xà. Vận động viên vượt qua được một mức xà cao hơn đỉnh của parabol.
 
-::: figure fig:high-jumper-cm {fig=m1-05-high-jumper-cm width=0.8}
+::: figure fig:high-jumper-cm {fig=m1-05-high-jumper-cm width=1}
 Mô hình một vận động viên nhảy cao kiểu úp lưng qua mức xà $2{,}0\ \mathrm{m}$: thân người là một dải uốn quanh xà, nhìn từ bên cạnh, xà nhìn theo chiều dọc. Mọi phần của thân người đi qua phía trên xà, nhưng khối tâm đi qua phía dưới xà $6{,}4\ \mathrm{cm}$, trên parabol nét đứt.
 :::
 

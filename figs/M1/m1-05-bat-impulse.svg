@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="303.46pt" height="116.37pt" viewBox="0 0 303.46 116.37">
 <!-- figure m1-05-bat-impulse from figs/M1/m1-05-bat-impulse.py, function bat; fig:bat-impulse -->
-<metadata id="m3-figure">{"name": "m1-05-bat-impulse", "source": "figs/M1/m1-05-bat-impulse.py", "function": "bat", "labels": ["fig:bat-impulse"], "sha256": "4cfebb0badd7217f8c0a0fd7b2201d6f96c98a8f1c48b8938bd7fb5a43738ff8", "alt": "Left: a ball comes in from the right at 40 m/s and leaves up and to the right at 45 m/s, 30 degrees above the horizontal. Right: the vector triangle. The momentum before points left, the momentum after points up and right, and the impulse of the bat goes from the tip of the first to the tip of the second."}</metadata>
+<metadata id="m3-figure">{"name": "m1-05-bat-impulse", "source": "figs/M1/m1-05-bat-impulse.py", "function": "bat", "labels": ["fig:bat-impulse"], "sha256": "021051dd35072c5b81959d10c1158e13a3830a4fc03ec7e4a198690a19f67514", "alt": "Left: a ball comes in from the right at 40 m/s and leaves up and to the right at 45 m/s, 30 degrees above the horizontal. Right: the vector triangle. The momentum before points left, the momentum after points up and right, and the impulse of the bat goes from the tip of the first to the tip of the second."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

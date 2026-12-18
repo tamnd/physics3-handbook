@@ -1,0 +1,2 @@
+# The labels of figs/M1/m1-05-prob-force-graph.py in Vietnamese.
+'A graph of force against time. The force rises in a straight line from 0 to 400 N in the first 2 ms, stays at 400 N until 6 ms, and falls in a straight line to 0 at 8 ms.': 'Đồ thị lực theo thời gian. Lực tăng theo đường thẳng từ 0 lên 400 N trong 2 ms đầu, giữ ở 400 N đến 6 ms, rồi giảm theo đường thẳng về 0 lúc 8 ms.'

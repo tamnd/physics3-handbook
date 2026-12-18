@@ -22,9 +22,9 @@ def recoil(c):
     assert abs(p - RIFLE_M * RIFLE_V) < 1e-12 and abs(p - 8.0) < 1e-12
     rifle(c, 1.0, 2.6)
     c.circle((4.55, 2.87), 0.07, color="series2", fill=tint("series2", 0.4))
-    c.text((5.6, 2.9), "before", pos="right", size="footnotesize")
-    c.label((6.6, 2.9), "\\mathbf{P} = 0", pos="right")
-    c.text((-1.6, 1.4), "after", pos="right", size="footnotesize")
+    c.text((5.6, 2.9), "before", pos="right")
+    c.label((6.6, 2.9), "\\mathbf{p}_\\text{tot} = 0", pos="right")
+    c.text((-1.6, 1.4), "after", pos="right")
     rifle(c, 0.6, 0.6)
     c.circle((6.6, 0.87), 0.07, color="series2", fill=tint("series2", 0.4))
     k = 0.25  # cm of arrow for 1 kg m/s
