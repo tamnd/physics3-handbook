@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.74pt" height="167.02pt" viewBox="0 0 296.74 167.02">
 <!-- figure m1-01-reading-xt from figs/M1/m1-01-reading-xt.py, function reading; fig:reading-xt -->
-<metadata id="m3-figure">{"name": "m1-01-reading-xt", "source": "figs/M1/m1-01-reading-xt.py", "function": "reading", "labels": ["fig:reading-xt"], "sha256": "d8aa54dd10224e318eec1fd4321c050e9490aa5bb0aa1e26eb3103df6ed05b34", "alt": "A smooth curve of position against time from 0 to 8 seconds. It rises to 8 metres at 2 seconds, falls to 0 at 6 seconds and rises to 8 metres again at 8 seconds. Five points A to E carry short coloured tangent lines: rising at A, flat at B, falling at C, flat at D and rising at E."}</metadata>
+<metadata id="m3-figure">{"name": "m1-01-reading-xt", "source": "figs/M1/m1-01-reading-xt.py", "function": "reading", "labels": ["fig:reading-xt"], "sha256": "af94b02e900ee3108b4e168632f6911d0323fe20e4b1d0a411d7b46aa9260da5", "alt": "A smooth curve of position against time from 0 to 8 seconds. It rises to 8 metres at 2 seconds, falls to 0 at 6 seconds and rises to 8 metres again at 8 seconds. Five points A to E carry short coloured tangent lines: rising at A, flat at B, falling at C, flat at D and rising at E."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.77pt" height="147.22pt" viewBox="0 0 297.77 147.22">
 <!-- figure m1-01-bolt-acceleration from figs/M1/m1-01-bolt-acceleration.py, function bolt_acc; fig:bolt-acceleration -->
-<metadata id="m3-figure">{"name": "m1-01-bolt-acceleration", "source": "figs/M1/m1-01-bolt-acceleration.py", "function": "bolt_acc", "labels": ["fig:bolt-acceleration"], "sha256": "bbe51acd86da3233f966cb6a499abac1fe50d8c18aa2eb220add7057f41ef6d4", "alt": "Nine points of acceleration against time with error bars. The first point, at about 1.6 seconds, is near 3.2 metres per second squared. The next ones fall toward zero, and from about 5 seconds on they scatter around zero with error bars about as large as the values."}</metadata>
+<metadata id="m3-figure">{"name": "m1-01-bolt-acceleration", "source": "figs/M1/m1-01-bolt-acceleration.py", "function": "bolt_acc", "labels": ["fig:bolt-acceleration"], "sha256": "23d371d887f5482123f7949af4341914ff3553bfd4500161e2d985605e488211", "alt": "Nine points of acceleration against time with error bars. The first point, at about 1.6 seconds, is near 3.2 metres per second squared. The next ones fall toward zero, and from about 5 seconds on they scatter around zero with error bars about as large as the values."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

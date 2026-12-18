@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/M1-mechanics/01-describing-motion/solutions.md
-source_hash: "fb913d75"
+source_hash: "4a890e1d"
 translator: agent:m1ch01
 reviewed_by: ""
 ---
@@ -27,6 +27,27 @@ reviewed_by: ""
 2. $v = 4 - 2t$ và $a = \mathrm{d}v/\mathrm{d}t = -2\ \mathrm{m/s^2}$ tại mọi thời điểm. Lúc 3 s, $v = -2\ \mathrm{m/s}$ cùng dấu với $a$, nên chất điểm nhanh dần khi chuyển động về phía $x$ âm.
 3. Đặt $t_n = t_0 + n\,\Delta t$. Khi đó $t_{n+1}^2 - 2t_n^2 + t_{n-1}^2 = (t_n + \Delta t)^2 - 2t_n^2 + (t_n - \Delta t)^2 = 2\,\Delta t^2$, vì các số hạng chứa $t_n \Delta t$ triệt tiêu nhau. Vậy $d_{n+1} - 2d_n + d_{n-1} = \tfrac12 g \times 2\,\Delta t^2 = g\,\Delta t^2$, và sai phân bậc hai chia cho $\Delta t^2$ bằng $g$.
 4. $g\,\Delta t^2 = 9{,}81\ \mathrm{m/s^2} \times (0{,}10\ \mathrm{s})^2 = 0{,}098\ \mathrm{m}$, khoảng 9,8 cm.
+:::
+
+::: answer chk:motion-from-acceleration
+1. $v = \int_0^t 6t'\,\mathrm{d}t' = 3t^2$ và $x = \int_0^t 3t'^2\,\mathrm{d}t' = t^3$, tính bằng m/s và m. Lúc 2 s, $v = 12\ \mathrm{m/s}$ và $x = 8\ \mathrm{m}$.
+2. Đoàn tàu dừng sau $20\ \mathrm{m/s} / 0{,}50\ \mathrm{m/s^2} = 40\ \mathrm{s}$. Với $v = 0$ trong @eq:const-a-speed, nó đi được $(20\ \mathrm{m/s})^2 / (2 \times 0{,}50\ \mathrm{m/s^2}) = 400\ \mathrm{m}$.
+3. Đồ thị đi lên theo một đường thẳng từ 0 đến 6 m/s trong 3 s, giữ ở 6 m/s đến 7 s, rồi đi xuống theo một đường thẳng về 0 lúc 9 s. Diện tích dưới đồ thị là $\tfrac12 \times 3\ \mathrm{s} \times 6\ \mathrm{m/s} + 4\ \mathrm{s} \times 6\ \mathrm{m/s} + \tfrac12 \times 2\ \mathrm{s} \times 6\ \mathrm{m/s} = 9\ \mathrm{m} + 24\ \mathrm{m} + 6\ \mathrm{m} = 39\ \mathrm{m}$.
+4. Chia @eq:const-a-position cho $t$: $(x - x_0)/t = v_0 + \tfrac12 a t$. Với $a t = v - v_0$ từ @eq:const-a-velocity, biểu thức này bằng $v_0 + \tfrac12 (v - v_0) = \tfrac12 (v_0 + v)$.
+:::
+
+::: answer chk:free-fall
+1. $d = \tfrac12 g t^2 = \tfrac12 \times 9{,}81\ \mathrm{m/s^2} \times (2{,}0\ \mathrm{s})^2 = 19{,}6\ \mathrm{m}$, khoảng 20 m. Độ sâu thật nhỏ hơn, vì một phần của 2,0 s là thời gian âm thanh đi lên. Với tốc độ âm thanh 343 m/s, hòn đá rơi trong 1,95 s, và độ sâu khoảng 18,6 m.
+2. Quả bóng lên đến điểm cao nhất sau $8{,}0/9{,}81\ \mathrm{s} = 0{,}82\ \mathrm{s}$. Điểm cao nhất ở trên bàn tay $(8{,}0\ \mathrm{m/s})^2 / (2 \times 9{,}81\ \mathrm{m/s^2}) = 3{,}3\ \mathrm{m}$.
+3. $g = 2H/t^2 = 1{,}200\ \mathrm{m} / (0{,}348\ \mathrm{s})^2 = 9{,}909\ \mathrm{m/s^2}$. Độ bất định tương đối là $2 \times 0{,}005/0{,}348 = 2{,}9$ phần trăm, và độ cao hầu như không thêm gì. Vậy $\delta g = 0{,}28\ \mathrm{m/s^2}$, và $g = 9{,}9 \pm 0{,}3\ \mathrm{m/s^2}$.
+4. Tốc độ có thứ nguyên $\mathrm{L\,T^{-1}}$. Tích $g h$ có thứ nguyên $\mathrm{L^2\,T^{-2}}$, nên $\sqrt{gh}$ là một tốc độ, và khối lượng không thể có mặt. Phương trình thứ ba của @eq:free-fall-equations với $v_{0y} = 0$ cho $v_y^2 = 2gh$, nên $C = \sqrt2$.
+:::
+
+::: answer chk:sensor-data
+1. $20\ \mathrm{ms} \times 400\ \mathrm{s^{-1}} = 8$ mẫu.
+2. $\sigma_v = \sqrt2 \times 1\ \mathrm{mm} \times 60\ \mathrm{s^{-1}} = 0{,}085\ \mathrm{m/s}$.
+3. Vận tốc sai $0{,}02\ \mathrm{m/s^2} \times 30\ \mathrm{s} = 0{,}6\ \mathrm{m/s}$. Vị trí sai $\tfrac12 \times 0{,}02\ \mathrm{m/s^2} \times (30\ \mathrm{s})^2 = 9\ \mathrm{m}$.
+4. $\tfrac12 (0 + 1{,}0) \times 0{,}50 + \tfrac12 (1{,}0 + 2{,}0) \times 0{,}50 = 0{,}25 + 0{,}75 = 1{,}0\ \mathrm{m/s}$. Các mẫu nằm trên một đường thẳng, nên ở đây quy tắc cho kết quả chính xác.
 :::
 
 ## Bài tập

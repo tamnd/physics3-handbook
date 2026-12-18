@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="295.88pt" height="173.24pt" viewBox="0 0 295.88 173.24">
 <!-- figure m1-01-bolt-positions from figs/M1/m1-01-bolt-positions.py, function bolt; fig:bolt-positions -->
-<metadata id="m3-figure">{"name": "m1-01-bolt-positions", "source": "figs/M1/m1-01-bolt-positions.py", "function": "bolt", "labels": ["fig:bolt-positions"], "sha256": "592f3f8b5300725bd8b80a7ecdee67b1af274a6cf71ca7ecbd1e0908d3bbb64a", "alt": "A graph of position from 0 to 100 metres against time from 0 to 10 seconds. Eleven points: the first gaps in time are long, then the points fall on a nearly straight line from about 4 seconds on."}</metadata>
+<metadata id="m3-figure">{"name": "m1-01-bolt-positions", "source": "figs/M1/m1-01-bolt-positions.py", "function": "bolt", "labels": ["fig:bolt-positions"], "sha256": "aa79a83322de0c5ce0208cc95df280276c05e1ad61fc680603a989a23f0f6c57", "alt": "A graph of position from 0 to 100 metres against time from 0 to 10 seconds. Eleven points: the first gaps in time are long, then the points fall on a nearly straight line from about 4 seconds on."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

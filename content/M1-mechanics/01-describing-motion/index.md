@@ -34,4 +34,4 @@ The answers are 3; 10 m/s and 25 m; $6t - 5$ and $\cos t$; 9.
 
 ## Predict
 
-You throw a ball straight up. It slows down, stops for an instant at the top and falls back. Write down your answer to this question before you read on. At the top, where the velocity of the ball is zero, is the acceleration of the ball zero, up or down? @sec:acceleration answers the question, and Section 1.5 measures the answer.
+You throw a ball straight up. It slows down, stops for an instant at the top and falls back. Write down your answer to this question before you read on. At the top, where the velocity of the ball is zero, is the acceleration of the ball zero, up or down? @sec:acceleration answers the question, and @sec:free-fall measures the answer.

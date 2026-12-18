@@ -1,7 +1,7 @@
 ---
 title: Mô tả chuyển động
 source: content/M1-mechanics/01-describing-motion/index.md
-source_hash: "5bca8693"
+source_hash: "7782f87f"
 translator: agent:m1ch01
 reviewed_by: ""
 ---
@@ -38,4 +38,4 @@ Sau chương này, bạn có thể:
 
 ## Dự đoán
 
-Bạn ném một quả bóng thẳng lên. Nó chậm dần, dừng lại trong một khoảnh khắc ở điểm cao nhất rồi rơi xuống. Hãy viết câu trả lời của bạn cho câu hỏi sau trước khi đọc tiếp. Ở điểm cao nhất, nơi vận tốc của quả bóng bằng không, gia tốc của quả bóng bằng không, hướng lên hay hướng xuống? @sec:acceleration trả lời câu hỏi này, và Mục 1.5 đo câu trả lời.
+Bạn ném một quả bóng thẳng lên. Nó chậm dần, dừng lại trong một khoảnh khắc ở điểm cao nhất rồi rơi xuống. Hãy viết câu trả lời của bạn cho câu hỏi sau trước khi đọc tiếp. Ở điểm cao nhất, nơi vận tốc của quả bóng bằng không, gia tốc của quả bóng bằng không, hướng lên hay hướng xuống? @sec:acceleration trả lời câu hỏi này, và @sec:free-fall đo câu trả lời.
