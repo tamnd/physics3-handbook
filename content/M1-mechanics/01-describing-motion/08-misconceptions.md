@@ -25,7 +25,7 @@ A cyclist rides over a hill on a straight road, and you plot the distance along 
 :::
 
 ::: misconception mis:same-place-same-speed (Two bodies at the same place have the same speed)
-Two cars pass each other. At that instant they are at the same position, but their speeds can differ by a lot. On an $x$-$t$ graph the two lines cross, and the slope of each line at the crossing is the speed of each car. The speeds are equal where the two slopes are equal, and that can be at another time, when the cars are far apart [@trowbridge1980]. @fig:mis-same-place shows a case. Test: find the instant of equal speed in @fig:mis-same-place with a ruler held parallel to the line of car B, as in @sec:velocity-at-an-instant.
+Two cars pass each other. At that instant they are at the same position, but their speeds can be far apart. On an $x$-$t$ graph the two lines cross, and the slope of each line at the crossing is the speed of each car. The speeds are equal where the two slopes are equal, and that can be at another time, when the cars are far apart [@trowbridge1980]. @fig:mis-same-place shows a case. Test: find the instant of equal speed in @fig:mis-same-place with a ruler held parallel to the line of car B, as in @sec:velocity-at-an-instant.
 :::
 
 ::: figure fig:mis-same-place {fig=m1-01-mis-same-place width=0.8}

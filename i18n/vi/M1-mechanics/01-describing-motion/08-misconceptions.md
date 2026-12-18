@@ -1,7 +1,7 @@
 ---
 title: Những sai lầm thường gặp
 source: content/M1-mechanics/01-describing-motion/08-misconceptions.md
-source_hash: "97266006"
+source_hash: "1b9927a6"
 translator: agent:m1ch01
 reviewed_by: ""
 ---
