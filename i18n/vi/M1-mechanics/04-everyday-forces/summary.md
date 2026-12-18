@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/M1-mechanics/04-everyday-forces/summary.md
-source_hash: "477e2a63"
+source_hash: "1eb9483b"
 translator: agent:m1ch04
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ Phần tóm tắt này bao gồm các lực của các Mục 4.1 đến 4.6, cá
 - Một vật đang rơi tiến dần tới tốc độ giới hạn, tại đó lực cản bằng trọng lượng; với lực cản bậc hai $v_t = \sqrt{2mg/(C_\mathrm{D}\rho A)}$ (@eq:terminal-speed). Khi rơi không vận tốc đầu, $v = v_t\tanh(gt/v_t)$ (@eq:fall-tanh), nên sau vài lần $v_t/g$ vật rơi với tốc độ $v_t$.
 - Một vật chuyển động trên đường tròn với tốc độ không đổi cần hợp lực $mv^2/r$ hướng vào tâm (@eq:centripetal-force). Lực hướng tâm này không phải một lực mới: nó là tổng các lực của chương này.
 - Trên khúc cua phẳng, lực ma sát nghỉ là lực hướng tâm, và $v_\text{max} = \sqrt{\mu_s g r}$ (@eq:flat-curve-vmax). Một khúc cua nghiêng góc $\theta$ không cần lực ma sát ở tốc độ thiết kế, tại đó $\tan\theta = v^2/(gr)$ (@eq:banked-curve). Ở đỉnh vòng nhào lộn, toa bám đường ray khi $v \ge \sqrt{gr}$ (@eq:loop-top).
-- Thí nghiệm tấm ván nghiêng (@lab:friction-tilt) cho $\mu_s = 0{,}46 \pm 0{,}01$ và $\mu_k = 0{,}355 \pm 0{,}016$ trong bản ghi mẫu, nên $\mu_k < \mu_s$. Thí nghiệm tờ lọc (@lab:coffee-filters) cho $v_t \propto m^p$ với $p = 0{,}495 \pm 0{,}009$, khớp với lực cản bậc hai và loại bỏ lực cản bậc nhất.
+- Thí nghiệm tấm ván nghiêng (@lab:friction-tilt) cho $\mu_s = 0{,}46 \pm 0{,}01$ và $\mu_k = 0{,}355 \pm 0{,}016$ trong bản ghi mẫu mô phỏng, nên $\mu_k < \mu_s$. Bản ghi mô phỏng của thí nghiệm tờ lọc (@lab:coffee-filters) cho $v_t \propto m^p$ với $p = 0{,}495 \pm 0{,}009$, khớp với lực cản bậc hai và loại bỏ lực cản bậc nhất.
 
 ## Kí hiệu
 
