@@ -127,7 +127,7 @@
   dim: M L T^-2
   unit: N
   home: M1
-- symbol: N
+- symbol: F_N
   name: normal force
   dim: M L T^-2
   unit: N
