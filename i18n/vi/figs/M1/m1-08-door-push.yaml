@@ -1,0 +1,8 @@
+# The labels of figs/M1/m1-08-door-push.py in Vietnamese.
+'$0.75\ \mathrm{m}$': '$0{,}75\ \mathrm{m}$'
+'$0.20\ \mathrm{m}$': '$0{,}20\ \mathrm{m}$'
+'$0.2$': '$0{,}2$'
+'$0.4$': '$0{,}4$'
+'$0.6$': '$0{,}6$'
+'$0.8$': '$0{,}8$'
+'(a) A door seen from above, a long thin rectangle hinged at O on a wall. Two arrows of the same length push on it at right angles: one near the free edge at 0.75 m, one near the hinge at 0.20 m. (b) A graph of torque against the distance from the hinge, from 0 to 0.8 m, for a push of 10 N. Three straight lines start at zero: for a push at 90 degrees the line reaches 8 N m at the edge, for 60 degrees about 6.9 N m, and for 30 degrees 4 N m.': '(a) Một cánh cửa nhìn từ trên xuống, một hình chữ nhật dài và mỏng gắn bản lề tại O trên tường. Hai mũi tên cùng độ dài đẩy vuông góc với cửa: một gần mép tự do ở 0,75 m, một gần bản lề ở 0,20 m. (b) Đồ thị mômen lực theo khoảng cách đến bản lề, từ 0 đến 0,8 m, cho một cú đẩy 10 N. Ba đường thẳng bắt đầu từ không: với cú đẩy ở 90 độ, đường đạt 8 N m ở mép cửa, với 60 độ khoảng 6,9 N m, và với 30 độ là 4 N m.'

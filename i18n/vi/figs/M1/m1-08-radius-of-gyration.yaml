@@ -1,0 +1,12 @@
+# The labels of figs/M1/m1-08-radius-of-gyration.py in Vietnamese.
+'ring': 'vành'
+'shell': 'vỏ cầu'
+'disc': 'đĩa'
+'ball': 'quả cầu'
+'Earth': 'Trái Đất'
+'$1.00$': '$1{,}00$'
+'$0.82$': '$0{,}82$'
+'$0.71$': '$0{,}71$'
+'$0.63$': '$0{,}63$'
+'$0.58$': '$0{,}58$'
+'(a) A disc of radius R and, inside the same outline, a dashed thin ring of radius k, about 0.71 R, with the same mass and the same moment of inertia. (b) Bars of k over R for five bodies: thin ring 1, thin spherical shell 0.82, disc 0.71, uniform ball 0.63, Earth 0.58. The Earth is the lowest, because its mass is concentrated toward its centre.': '(a) Một đĩa bán kính R và, trong cùng đường viền, một vành mỏng nét đứt bán kính k, khoảng 0,71 R, có cùng khối lượng và cùng mômen quán tính. (b) Các cột k trên R cho năm vật: vành mỏng 1, vỏ cầu mỏng 0,82, đĩa 0,71, quả cầu đồng chất 0,63, Trái Đất 0,58. Trái Đất thấp nhất, vì khối lượng của nó tập trung về phía tâm.'

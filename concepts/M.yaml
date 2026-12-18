@@ -535,13 +535,14 @@
 - id: angular-position
   term:
     en: angular position
-  home: M1/08-rotation
+    vi: tọa độ góc
+  home: M1/08-rotation/01-angular-quantities
   prerequisites: [angular-velocity]
 - id: angular-acceleration
   term:
     en: angular acceleration
     vi: gia tốc góc
-  home: M1/08-rotation
+  home: M1/08-rotation/01-angular-quantities
   prerequisites: [angular-velocity]
 - id: rigid-body
   term:
@@ -549,7 +550,7 @@
     vi: vật rắn
   forms:
     en: [rigid bodies]
-  home: M1/08-rotation
+  home: M1/08-rotation/01-angular-quantities
   prerequisites: [centre-of-mass]
 - id: moment-of-inertia
   term:
@@ -557,27 +558,31 @@
     vi: mômen quán tính
   forms:
     en: [moments of inertia]
-  home: M1/08-rotation
+  home: M1/08-rotation/02-moment-of-inertia
   prerequisites: [rigid-body, kinetic-energy]
 - id: rotational-kinetic-energy
   term:
     en: rotational kinetic energy
-  home: M1/08-rotation
+    vi: động năng quay
+  home: M1/08-rotation/02-moment-of-inertia
   prerequisites: [moment-of-inertia]
 - id: radius-of-gyration
   term:
     en: radius of gyration
-  home: M1/08-rotation
+    vi: bán kính quán tính
+  home: M1/08-rotation/02-moment-of-inertia
   prerequisites: [moment-of-inertia]
 - id: parallel-axis-theorem
   term:
     en: parallel-axis theorem
-  home: M1/08-rotation
+    vi: định lí trục song song
+  home: M1/08-rotation/03-axis-theorems
   prerequisites: [moment-of-inertia, centre-of-mass]
 - id: perpendicular-axis-theorem
   term:
     en: perpendicular-axis theorem
-  home: M1/08-rotation
+    vi: định lí trục vuông góc
+  home: M1/08-rotation/03-axis-theorems
   prerequisites: [moment-of-inertia]
 - id: torque
   term:
@@ -585,19 +590,21 @@
     vi: mômen lực
   forms:
     en: [torques]
-  home: M1/08-rotation
+  home: M1/08-rotation/04-torque
   prerequisites: [force, rigid-body]
   first_met: S15
 - id: lever-arm
   term:
     en: lever arm
-  home: M1/08-rotation
+    vi: cánh tay đòn
+  home: M1/08-rotation/04-torque
   prerequisites: [torque]
   first_met: S15
 - id: rolling-without-slipping
   term:
     en: rolling without slipping
-  home: M1/08-rotation
+    vi: lăn không trượt
+  home: M1/08-rotation/06-rolling
   prerequisites: [angular-velocity, static-friction]
 - id: torque-angular-momentum-theorem
   term:

@@ -1,0 +1,12 @@
+key: dziewonski1981
+type: article
+authors: [Adam M. Dziewonski, Don L. Anderson]
+title: Preliminary reference Earth model
+journal: Physics of the Earth and Planetary Interiors
+volume: 25
+number: 4
+pages: 297-356
+year: 1981
+doi: 10.1016/0031-9201(81)90046-7
+open: false
+note: PREM, the standard model of the density of the Earth against depth. Its density gives I = 0.3308 M R^2 for the Earth, the value that Chapter 8 uses.

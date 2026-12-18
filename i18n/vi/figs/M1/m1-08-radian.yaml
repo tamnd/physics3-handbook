@@ -1,0 +1,4 @@
+# The labels of figs/M1/m1-08-radian.py in Vietnamese.
+'$1\ \mathrm{rad}$': '$1\ \mathrm{rad}$'
+'$1\ \mathrm{rad} \approx 57.3^\circ$': '$1\ \mathrm{rad} \approx 57{,}3^\circ$'
+'(a) A circle with its centre O. Two radii of length r make an angle theta, and the arc between them, of length s, is drawn thick. (b) The same circle with an angle of one radian: the arc is as long as the radius, and a note under the circle says that one radian is about 57.3 degrees.': '(a) Một đường tròn tâm O. Hai bán kính độ dài r tạo thành góc theta, và cung giữa chúng, độ dài s, được vẽ đậm. (b) Cùng đường tròn với góc một radian: cung dài bằng bán kính, và một ghi chú dưới đường tròn nói rằng một radian khoảng 57,3 độ.'

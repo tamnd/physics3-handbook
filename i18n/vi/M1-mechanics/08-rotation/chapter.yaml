@@ -1,0 +1,11 @@
+title: Chuyển động quay quanh một trục cố định
+budget: 36
+concepts: [angular-position, angular-acceleration, rigid-body, moment-of-inertia, rotational-kinetic-energy, radius-of-gyration, parallel-axis-theorem, perpendicular-axis-theorem, torque, lever-arm]
+figures: [m1-08-opening-rolling-race, m1-08-predict-ball-ring, m1-08-radian, m1-08-rigid-body-axis, m1-08-angular-kinematics-graphs, m1-08-v-equals-omega-r, m1-08-tangential-radial-accel, m1-08-right-hand-rule, m1-08-i-sum-of-masses, m1-08-ring-vs-disc-energy, m1-08-i-rod-strips, m1-08-i-disc-rings, m1-08-i-sphere-shells, m1-08-i-table-shapes, m1-08-radius-of-gyration, m1-08-parallel-axis-proof, m1-08-rod-end-axis, m1-08-perpendicular-axis-plate, m1-08-i-depends-on-axis, m1-08-lever-arm, m1-08-torque-cross-product, m1-08-torque-derivation-particles, m1-08-door-push, m1-08-wrench-30, m1-08-atwood-heavy-pulley, m1-08-exr-three-masses-rod, m1-08-exr-bolt-torque, m1-08-exr-measure-wheel-inertia, m1-08-exr-cone-inertia]
+sims: []
+data: []
+sources: [kleppner2014, morin2008, french1971, feynman1963, dziewonski1981, huygens1986, euler1765]
+source: content/M1-mechanics/08-rotation/chapter.yaml
+source_hash: "26757dce"
+translator: agent:m1ch08
+reviewed_by: ""

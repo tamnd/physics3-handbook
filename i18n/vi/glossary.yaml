@@ -449,6 +449,35 @@ entries:
     vi: vật rắn
     home: M1
     source: university textbooks
+  - en: angular position
+    vi: tọa độ góc
+    home: M1
+    source: university textbooks
+  - en: rotational kinetic energy
+    vi: động năng quay
+    home: M1
+    source: university textbooks
+  - en: radius of gyration
+    vi: bán kính quán tính
+    home: M1
+    source: university textbooks
+  - en: parallel-axis theorem
+    vi: định lí trục song song
+    home: M1
+    source: university textbooks
+    note: also định lí Huygens Steiner
+  - en: perpendicular-axis theorem
+    vi: định lí trục vuông góc
+    home: M1
+    source: university textbooks
+  - en: lever arm
+    vi: cánh tay đòn
+    home: M1
+    source: GDPT 2018
+  - en: rolling without slipping
+    vi: lăn không trượt
+    home: M1
+    source: university textbooks
   - en: conservation of angular momentum
     vi: bảo toàn mômen động lượng
     home: M1
