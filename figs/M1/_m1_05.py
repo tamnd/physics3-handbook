@@ -206,7 +206,7 @@ def rain_v(t):
 assert abs(rain_v(200.0) - 0.25) < 1e-12
 
 # ---------------------------------------------------------------------------------------------- rockets
-U_EX = 2.6  # km/s, the exhaust speed of a kerosene and oxygen engine at sea level (F-1: 2598 N s/kg, msfc1969)
+U_EX = 2.6  # km/s, the exhaust speed of a kerosene and oxygen engine at sea level (F-1: 2594 N s/kg, msfc1969)
 DV4 = U_EX * math.log(4)
 assert abs(DV4 - 3.604) < 0.001
 
@@ -239,10 +239,14 @@ AS_EVENTS = [
 ]
 AS_V0 = 2 * math.pi * 6378.137e3 / 86164.1 * math.cos(math.radians(28.6))
 assert abs(AS_V0 - 408.4) < 0.1
-AS_ISP = 2598.0  # N s/kg, the mean specific impulse of the five F-1 engines at sea level (Table 5-1)
-AS_F1 = 6727e3   # N, the thrust of one F-1 engine at sea level (Table 5-1)
-AS_RATE = AS_F1 / AS_ISP
-assert abs(AS_RATE - 2589) < 1 and abs(5 * AS_F1 - 33.6e6) < 0.05e6
+# Table 5-1: the five F-1 engines reduced to standard sea-level conditions, reconstructed from the flight
+# (data/M1/saturn-v-as506/extract/engines.csv). The means of the five engines:
+AS_ISP = (2599 + 2598 + 2596 + 2595 + 2584) / 5        # N s/kg, the specific impulse, 2594.4
+AS_F1 = (6740 + 6674 + 6725 + 6783 + 6674) / 5 * 1e3   # N, the thrust of one engine, 6719.2 kN
+AS_RATE = (2594 + 2569 + 2590 + 2613 + 2582) / 5       # kg/s, the flowrate of one engine, 2589.6
+assert abs(AS_ISP - 2594.4) < 1e-9 and abs(AS_F1 / AS_ISP - AS_RATE) < 1 and abs(5 * AS_F1 - 33.6e6) < 0.01e6
+AS_FIRST_MOTION = 10.47  # m/s^2, the total inertial acceleration at first motion (Table 4-1)
+assert abs(AS_FIRST_MOTION * 2899008.0 - 30.35e6) < 0.01e6
 AS_BURN1 = (AS_EVENTS[0][2] - AS_EVENTS[1][2]) / (AS_EVENTS[1][1] - AS_EVENTS[0][1])
 AS_BURN2 = (AS_EVENTS[1][2] - AS_EVENTS[2][2]) / (AS_EVENTS[2][1] - AS_EVENTS[1][1])
 assert abs(AS_BURN1 - 13260) < 1 and abs(AS_BURN2 - 10716) < 1
@@ -262,9 +266,17 @@ def as_ideal(t, u=AS_ISP):
 
 
 AS_IDEAL_CECO, AS_IDEAL_OECO = as_ideal(135.2), as_ideal(161.6)
-assert abs(AS_IDEAL_CECO - 2902) < 1 and abs(AS_IDEAL_OECO - 3666) < 1
+assert abs(AS_IDEAL_CECO - 2898.6) < 0.1 and abs(AS_IDEAL_OECO - 3661.6) < 0.1
 assert abs(math.log(AS_EVENTS[0][2] / AS_EVENTS[2][2]) - 1.2540) < 0.0001
-assert abs(AS_IDEAL_OECO - 2764.1 - 902) < 1
+assert abs(AS_IDEAL_OECO - 2764.1 - 897.5) < 0.1
+
+# The velocity at the outboard cutoff as a vector (Table 4-2: path angle 19.114 deg, heading 75.439 deg from north),
+# against the velocity of the pad, east. The size of the change of velocity is a little more than the growth of the
+# speed, and the loss counted with vectors is 0.86 km/s in place of 0.90 km/s.
+_g, _h = math.radians(19.114), math.radians(75.439)
+_e, _n, _u = 2764.1 * math.cos(_g) * math.sin(_h), 2764.1 * math.cos(_g) * math.cos(_h), 2764.1 * math.sin(_g)
+AS_DV_VEC = math.sqrt((_e - AS_V0) ** 2 + _n ** 2 + _u ** 2)
+assert abs(AS_DV_VEC - 2396) < 1 and abs(AS_IDEAL_OECO - AS_V0 - AS_DV_VEC - 857) < 1
 
 # ---------------------------------------------------------------------------------------------- jets
 JET_MU, JET_V = 2.0, 10.0

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.11pt" height="164.98pt" viewBox="0 0 369.11 164.98">
 <!-- figure m1-05-cart-lab-tracks from figs/M1/m1-05-cart-lab-tracks.py, function tracks; fig:cart-lab-tracks -->
-<metadata id="m3-figure">{"name": "m1-05-cart-lab-tracks", "source": "figs/M1/m1-05-cart-lab-tracks.py", "function": "tracks", "labels": ["fig:cart-lab-tracks"], "sha256": "c1a09479fe483719dc50ccf8d199906a689ba6d41f63c3d5e0a2b73591abd010", "alt": "The positions of the marks of car A and car B against time in run 1 of the lab, one dot for each frame at 240 frames per second, from 0.25 s to 0.55 s. Car A moves at 0.65 m/s and car B is almost still until they meet at 0.40 s; after that both marks move together at 0.32 m/s. A grey band covers the frames of the collision, and straight lines show the fits over 12 frames on each side of it."}</metadata>
+<metadata id="m3-figure">{"name": "m1-05-cart-lab-tracks", "source": "figs/M1/m1-05-cart-lab-tracks.py", "function": "tracks", "labels": ["fig:cart-lab-tracks"], "sha256": "b85217637cd1ada9ce94bc8e722c3f08dccacae2907ccf2ad498dda364e758b1", "alt": "The positions of the marks of car A and car B against time in run 1 of the lab, one dot for each frame at 240 frames per second, from 0.25 s to 0.55 s. Car A moves at 0.65 m/s and car B is almost still until they meet at 0.40 s; after that both marks move together at 0.32 m/s. A grey band covers the frames of the collision, and straight lines show the fits over 12 frames on each side of it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

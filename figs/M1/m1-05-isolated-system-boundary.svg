@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="277.79pt" height="85.05pt" viewBox="0 0 277.79 85.05">
 <!-- figure m1-05-isolated-system-boundary from figs/M1/m1-05-isolated-system-boundary.py, function boundary; fig:isolated-system-boundary -->
-<metadata id="m3-figure">{"name": "m1-05-isolated-system-boundary", "source": "figs/M1/m1-05-isolated-system-boundary.py", "function": "boundary", "labels": ["fig:isolated-system-boundary"], "sha256": "0d84c6bc755a694fd91681e398d4ff313a4d1d050a107303f0da6f09190bebf9", "alt": "Two cars on a floor inside a dashed boundary. The forces of the cars on each other are inside the boundary. The weights point down and the normal forces of the floor point up; they cross the boundary. Each weight is cancelled by a normal force, so the net outside force is zero."}</metadata>
+<metadata id="m3-figure">{"name": "m1-05-isolated-system-boundary", "source": "figs/M1/m1-05-isolated-system-boundary.py", "function": "boundary", "labels": ["fig:isolated-system-boundary"], "sha256": "2488d4d29c6c99f40de43654cd281a088dc21b7c4c15eec33342b6083508eb77", "alt": "Two cars on a floor inside a dashed boundary. The forces of the cars on each other are inside the boundary. The weights point down and the normal forces of the floor point up; they cross the boundary. Each weight is cancelled by a normal force, so the net outside force is zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

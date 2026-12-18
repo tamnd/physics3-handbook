@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.78pt" height="206.11pt" viewBox="0 0 299.78 206.11">
 <!-- figure m1-05-two-body-forces from figs/M1/m1-05-two-body-forces.py, function two_body; fig:two-body-forces -->
-<metadata id="m3-figure">{"name": "m1-05-two-body-forces", "source": "figs/M1/m1-05-two-body-forces.py", "function": "two_body", "labels": ["fig:two-body-forces"], "sha256": "ca351eed9802519ac4dcf16bc5dede4c58f75aef803f16bcac3b5ed30e606607", "alt": "Top: two cars in contact. The force of B on A points left and the force of A on B points right; the arrows have the same length. Bottom: the two forces against time. One curve is a pulse above the axis, the other is its mirror image below the axis, so the two areas are equal and opposite."}</metadata>
+<metadata id="m3-figure">{"name": "m1-05-two-body-forces", "source": "figs/M1/m1-05-two-body-forces.py", "function": "two_body", "labels": ["fig:two-body-forces"], "sha256": "35a673d083ad626c4c6e8b366510a7fa04c704ff96dd0aca4c7b32c9529707e0", "alt": "Top: two cars in contact. The force of B on A points left and the force of A on B points right; the arrows have the same length. Bottom: the two forces against time. One curve is a pulse above the axis, the other is its mirror image below the axis, so the two areas are equal and opposite."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

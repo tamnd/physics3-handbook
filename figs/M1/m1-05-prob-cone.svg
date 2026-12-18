@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="150.67pt" height="150.86pt" viewBox="0 0 150.67 150.86">
 <!-- figure m1-05-prob-cone from figs/M1/m1-05-prob-cone.py, function cone; fig:prob-cone -->
-<metadata id="m3-figure">{"name": "m1-05-prob-cone", "source": "figs/M1/m1-05-prob-cone.py", "function": "cone", "labels": ["fig:prob-cone"], "sha256": "b2045f837452745e644587554fcb0193aa122f3df3b825399eb6298aabf23891", "alt": "A solid cone with its base on the floor, base radius R and height h. A thin disc at height y has radius R(1 - y/h) and thickness dy. The centre of mass lies on the axis at height h/4."}</metadata>
+<metadata id="m3-figure">{"name": "m1-05-prob-cone", "source": "figs/M1/m1-05-prob-cone.py", "function": "cone", "labels": ["fig:prob-cone"], "sha256": "2f0a2449d672ad1aa71bd085fb970f9da15831899c6a9049666ab29f3f85c9f3", "alt": "A solid cone with its base on the floor, base radius R and height h. A thin disc at height y has radius R(1 - y/h) and thickness dy. The centre of mass lies on the axis at height h/4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

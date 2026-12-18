@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/M1-mechanics/05-momentum/exercises.md
-source_hash: "83e9d3ab"
+source_hash: "3392b5e8"
 translator: agent:m1ch05
 reviewed_by: ""
 ---
@@ -92,6 +92,10 @@ Một tải trọng $1{,}0\ \mathrm{t}$ đặt trên $20\ \mathrm{t}$ tên lửa
 
 ::: exercise exr:saturn-v-stage {level=2 kind=data}
 Dùng bảng của @lab:saturn-v. Báo cáo còn cho góc của quỹ đạo so với phương ngang: $22{,}957^\circ$ lúc tắt động cơ giữa và $19{,}114^\circ$ lúc tắt các động cơ ngoài [@msfc1969, Table 4-2]. (a) Coi góc là hàm bậc nhất theo thời gian, từ $90^\circ$ lúc rời bệ đến giá trị thứ nhất, rồi đến giá trị thứ hai. Ước lượng tổn hao do trọng lực $\int g\sin\gamma\,\mathrm{d}t$ của tầng thứ nhất, với $\gamma$ là góc ấy. (b) Bỏ qua lực cản. Tốc độ phụt khí trung bình bằng bao nhiêu thì phương trình tên lửa khớp với độ tăng tốc độ đo được? So sánh nó với tốc độ phụt khí ở mực nước biển, $2{,}6\ \mathrm{km/s}$.
+:::
+
+::: exercise exr:lab-run-one {level=2 kind=data}
+Dùng lần chạy 1 trong bộ số liệu mẫu của @lab:toy-car-collisions. Trước va chạm, xe A ($0{,}152\ \mathrm{kg}$) chạy với $0{,}65\ \mathrm{m/s}$ và xe B ($0{,}148\ \mathrm{kg}$) chạy với $0{,}03\ \mathrm{m/s}$; sau va chạm hai xe cùng chạy với $0{,}32\ \mathrm{m/s}$. Mỗi vận tốc có độ bất định chuẩn $0{,}02\ \mathrm{m/s}$. (a) Tìm độ biến thiên động lượng của mỗi xe. Hai độ biến thiên này có bằng nhau và ngược chiều trong phạm vi độ bất định của bài thực hành không? (b) Va chạm kéo dài khoảng $12\ \mathrm{ms}$, như @fig:cart-lab-tracks cho thấy. Ước lượng lực trung bình giữa hai xe. (c) Bao nhiêu phần động năng bị mất?
 :::
 
 ::: exercise exr:best-burn-rate {level=3 kind=derivation}

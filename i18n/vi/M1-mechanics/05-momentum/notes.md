@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/M1-mechanics/05-momentum/notes.md
-source_hash: "8fa303a1"
+source_hash: "d0a3a747"
 translator: agent:m1ch05
 reviewed_by: ""
 ---
@@ -28,7 +28,11 @@ Một ô tô trong phép thử va chạm với một bức tường cứng ở t
 
 Các nhà khoa học thể thao dùng bàn đo lực. Bàn đo lực là một mặt phẳng cứng đặt trên các cảm biến lực, và nó ghi lực thẳng đứng của bàn chân hàng trăm lần mỗi giây. Diện tích dưới đường cong lực trừ đi trọng lượng, từ lúc bắt đầu nhảy đến lúc bàn chân rời bàn đo, là xung lượng tác dụng lên cơ thể. Chia nó cho khối lượng, bạn được tốc độ lúc giậm nhảy. Một vận động viên $70\ \mathrm{kg}$ nhận xung lượng tổng hợp $168\ \mathrm{N\,s}$ rời bàn đo với tốc độ $2{,}4\ \mathrm{m/s}$.
 
-Các kĩ sư đánh giá một động cơ tên lửa bằng xung lượng riêng của nó: xung lượng mà động cơ cho được với mỗi kilôgam nhiên liệu nó đốt. Theo @eq:rocket-motion, đó chính là tốc độ phụt khí $u$, đơn vị $\mathrm{N\,s/kg} = \mathrm{m/s}$. Nhiều sách chia nó cho $g_\mathrm{n}$ và cho nó theo giây. Động cơ F-1 của Saturn V có $2598\ \mathrm{N\,s/kg}$, tức $264{,}9\ \mathrm{s}$, ở mực nước biển [@msfc1969, Table 5-1]. Các động cơ đốt hydro đạt $4$ đến $4{,}5\ \mathrm{km/s}$ trong chân không, và động cơ ion của các tàu thăm dò đạt $30\ \mathrm{km/s}$ với một lực đẩy rất nhỏ.
+Các kĩ sư đánh giá một động cơ tên lửa bằng xung lượng riêng của nó: xung lượng mà động cơ cho được với mỗi kilôgam nhiên liệu nó đốt. Theo @eq:rocket-motion, đó chính là tốc độ phụt khí $u$, đơn vị $\mathrm{N\,s/kg} = \mathrm{m/s}$. Nhiều sách chia nó cho $g_\mathrm{n}$ và cho nó theo giây. Động cơ F-1 của Saturn V có $2594\ \mathrm{N\,s/kg}$, tức $264{,}6\ \mathrm{s}$, ở mực nước biển [@msfc1969, Table 5-1]. Các động cơ đốt hydro đạt $4$ đến $4{,}5\ \mathrm{km/s}$ trong chân không, và động cơ ion của các tàu thăm dò đạt $30\ \mathrm{km/s}$ với một lực đẩy rất nhỏ.
+
+## Đi tiếp đến đâu
+
+Chương 6 tách động năng của một hệ thành động năng của khối tâm và động năng của chuyển động quanh khối tâm. Chương 7 áp dụng định luật bảo toàn động lượng cho mọi loại va chạm. Chương này làm việc trong hệ quy chiếu khối tâm, nơi hai vật có động lượng bằng nhau và ngược chiều, và coi một tàu vũ trụ bay sượt qua một hành tinh để tăng tốc là một va chạm với hành tinh ấy. Chương 8 và 9 xây dựng chuyển động quay trên khối tâm: một vật rắn chuyển động như khối tâm của nó và quay quanh khối tâm, còn mômen động lượng là mômen của động lượng. Chương 10 giữ thăng bằng một vật trên trọng tâm của nó, và Chương 12 theo dõi hai vật chuyển động trên quỹ đạo quanh khối tâm chung. Các tập sau đưa ý tưởng này đi xa hơn. M5 theo dõi dòng động lượng trong chất lưu, còn E1 gán động lượng cho trường điện từ. Thuyết tương đối và cơ học lượng tử gán động lượng cho ánh sáng và cho các hạt.
 
 ## Sách khác
 

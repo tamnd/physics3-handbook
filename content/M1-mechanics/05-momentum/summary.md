@@ -18,7 +18,7 @@ The main ideas of the chapter. (a) The impulse of a force is the area under its 
 - The law $\mathrm{d}\mathbf{p}/\mathrm{d}t = \mathbf{F}$ holds for a fixed set of particles. For a system with changing mass, follow the body and the mass that joins or leaves it from $t$ to $t + \mathrm{d}t$. This gives $m\,\mathrm{d}\mathbf{v}/\mathrm{d}t = \mathbf{F}_\text{ext} + (\mathbf{w} - \mathbf{v})\,\mathrm{d}m/\mathrm{d}t$, where $\mathbf{w} - \mathbf{v}$ is the velocity of the new mass relative to the body. The formula $\mathbf{F} = \mathrm{d}(m\mathbf{v})/\mathrm{d}t$ is wrong in general.
 - Mass that joins at rest slows a body down, as rain slows an open cart. Mass that leaves with the velocity of the body does not change its speed. A belt that takes on sand at the rate $\dot{m}$ needs the extra force $\dot{m} v$.
 - A rocket pushes on its own exhaust. Its thrust is $u\,\lvert\mathrm{d}m/\mathrm{d}t\rvert$. In free space its speed grows by $\Delta v = u\ln(m_0/m_1)$, whatever the rate of the burn. Near the Earth, gravity takes up to $g t_b$ and drag takes a little more. Stages drop their empty tanks and reach speeds that one stage cannot.
-- The first stage of the Saturn V of Apollo 11 had an ideal $\Delta v$ of $3.26\ \mathrm{km/s}$ and added $2.36\ \mathrm{km/s}$; most of the difference went to gravity.
+- The first stage of the Saturn V of Apollo 11 had an ideal $\Delta v$ of $3.25\ \mathrm{km/s}$ and added $2.36\ \mathrm{km/s}$; most of the difference went to gravity.
 - A jet that brings the mass $\dot{m}$ each second at the speed $v$ and stops at a plate pushes it with $\dot{m} v$. A hose pushes back on the hand with the same force. A stream carries momentum at the rate $\rho v^2$ through each square metre.
 
 | Symbol | Meaning | SI unit |

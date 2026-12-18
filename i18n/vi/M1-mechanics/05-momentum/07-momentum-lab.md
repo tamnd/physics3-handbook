@@ -1,7 +1,7 @@
 ---
 title: Thực hành
-source: content/M1-mechanics/05-momentum/07-lab.md
-source_hash: "fdce53e1"
+source: content/M1-mechanics/05-momentum/07-momentum-lab.md
+source_hash: "778db6a3"
 translator: agent:m1ch05
 reviewed_by: ""
 ---
@@ -75,7 +75,7 @@ Dọn sạch sàn quanh đường chạy, và để đường chạy xa cầu th
 ::: lab lab:saturn-v (Tầng thứ nhất của Saturn V) {kind=data data=saturn-v-as506}
 *Mục tiêu.* Kiểm tra phương trình tên lửa trên tầng thứ nhất của AS-506, tên lửa Saturn V của Apollo 11, và tìm phần tốc độ bị mất do trọng lực và lực cản.
 
-*Số liệu.* Số liệu lấy từ báo cáo đánh giá chuyến bay AS-506 do Trung tâm Bay Vũ trụ Marshall của NASA viết năm 1969 [@msfc1969]. Báo cáo là một tác phẩm của chính phủ Hoa Kỳ và thuộc phạm vi công cộng. Bộ số liệu `saturn-v-as506` chứa các số trong bảng dưới đây, kèm bảng của báo cáo cho mỗi số. Tốc độ đo trong hệ quy chiếu không quay cùng Trái Đất, lấy từ Table 4-2 của báo cáo. Khối lượng là tổng khối lượng thực của tên lửa, lấy từ Table 20-1.
+*Số liệu.* Số liệu lấy từ báo cáo đánh giá chuyến bay AS-506 do Trung tâm Bay Vũ trụ Marshall của NASA viết năm 1969 [@msfc1969]. Báo cáo là một tác phẩm của chính phủ Hoa Kỳ và thuộc phạm vi công cộng. Bộ số liệu `saturn-v-as506` (trong `data/M1/saturn-v-as506/`) chứa các số trong bảng dưới đây và các góc của quỹ đạo. Bộ số liệu cũng chứa lực đẩy, xung lượng riêng và lưu lượng của từng động cơ, kèm bảng của báo cáo cho mỗi số. Tốc độ đo trong hệ quy chiếu gắn với không gian của @sec:rocket-equation, lấy từ Table 4-2 của báo cáo. Khối lượng là tổng khối lượng thực của tên lửa, lấy từ Table 20-1.
 
 | Sự kiện | Thời điểm (s) | Khối lượng (kg) | Tốc độ (m/s) | Tốc độ dự báo (m/s) | Độ cao (km) |
 | --- | --- | --- | --- | --- | --- |
@@ -89,17 +89,17 @@ Tốc độ lúc rời bệ là tốc độ của bệ phóng do Trái Đất qu
 
 1. Từ các khối lượng, tìm tốc độ trung bình mà tầng đốt khối lượng của nó, từ lúc rời bệ đến lúc tắt động cơ giữa. Sau đó tìm tốc độ ấy từ lúc tắt động cơ giữa đến lúc tắt các động cơ ngoài.
 2. So sánh tỉ số của hai tốc độ đốt với $4/5$. Sau lần tắt thứ nhất, bốn trong năm động cơ vẫn cháy.
-3. Tính tỉ số khối lượng và tốc độ theo phương trình tên lửa tại cả hai lần tắt, với $u = 2{,}598\ \mathrm{km/s}$ và tốc độ ban đầu bằng tốc độ của bệ phóng.
+3. Tính tỉ số khối lượng và tốc độ theo phương trình tên lửa tại cả hai lần tắt, với $u = 2{,}594\ \mathrm{km/s}$ và tốc độ ban đầu bằng tốc độ của bệ phóng.
 4. Tìm tổn hao tại mỗi lần tắt: tốc độ lí tưởng trừ tốc độ đo được.
 5. Tính tổn hao do trọng lực $g t$ của một chuyến bay thẳng đứng tại mỗi lần tắt. Tổn hao bạn tìm được lớn hơn hay nhỏ hơn? Vì sao?
 
-*Kết quả.* Hai tốc độ đốt là $13\,260\ \mathrm{kg/s}$ và $10\,716\ \mathrm{kg/s}$. Tỉ số của chúng là 0,81, gần với $4/5$. Tốc độ thứ nhất phù hợp với năm động cơ F-1 ở @sec:rocket-equation, mỗi động cơ đốt $2{,}59\ \mathrm{t}$ mỗi giây. Lúc tắt động cơ giữa, tốc độ lí tưởng là $2{,}90\ \mathrm{km/s}$, tốc độ đo được là $1{,}98\ \mathrm{km/s}$, và tổn hao là $0{,}92\ \mathrm{km/s}$. Lúc tắt các động cơ ngoài, tốc độ lí tưởng là $3{,}67\ \mathrm{km/s}$, tốc độ đo được là $2{,}76\ \mathrm{km/s}$, và tổn hao là $0{,}90\ \mathrm{km/s}$. @fig:saturn-v-budget vẽ bảng cân đối thứ hai.
+*Kết quả.* Hai tốc độ đốt là $13\,260\ \mathrm{kg/s}$ và $10\,716\ \mathrm{kg/s}$. Tỉ số của chúng là 0,81, gần với $4/5$. Tốc độ thứ nhất phù hợp với năm động cơ F-1 ở @sec:rocket-equation, mỗi động cơ đốt $2{,}59\ \mathrm{t}$ mỗi giây. Lúc tắt động cơ giữa, tốc độ lí tưởng là $2{,}90\ \mathrm{km/s}$, tốc độ đo được là $1{,}98\ \mathrm{km/s}$, và tổn hao là $0{,}92\ \mathrm{km/s}$. Lúc tắt các động cơ ngoài, tốc độ lí tưởng là $3{,}66\ \mathrm{km/s}$, tốc độ đo được là $2{,}76\ \mathrm{km/s}$, và tổn hao là $0{,}90\ \mathrm{km/s}$. @fig:saturn-v-budget vẽ bảng cân đối thứ hai.
 
 ::: figure fig:saturn-v-budget {fig=m1-05-saturn-v-budget width=1}
-Bảng cân đối tốc độ của tầng thứ nhất AS-506 lúc tắt các động cơ ngoài. Phương trình tên lửa cho $3{,}26\ \mathrm{km/s}$. Tầng này thêm $2{,}36\ \mathrm{km/s}$ vào tốc độ của bệ phóng; $0{,}90\ \mathrm{km/s}$ còn lại mất do trọng lực và lực cản. Thanh màu xám là tổn hao $g t$ của một chuyến bay thẳng đứng, một cận trên của tổn hao do trọng lực khi quỹ đạo nghiêng dần.
+Bảng cân đối tốc độ của tầng thứ nhất AS-506 lúc tắt các động cơ ngoài. Phương trình tên lửa cho $3{,}25\ \mathrm{km/s}$. Tầng này thêm $2{,}36\ \mathrm{km/s}$ vào tốc độ của bệ phóng; $0{,}90\ \mathrm{km/s}$ còn lại mất do trọng lực và lực cản. Thanh màu xám là tổn hao $g t$ của một chuyến bay thẳng đứng, một cận trên của tổn hao do trọng lực khi quỹ đạo nghiêng dần.
 :::
 
-Tổn hao nhỏ hơn cận $g t$, vốn bằng $1{,}32\ \mathrm{km/s}$ ở lần tắt thứ nhất và $1{,}58\ \mathrm{km/s}$ ở lần thứ hai. Tên lửa chỉ bay thẳng đứng trong vài giây đầu, rồi nghiêng dần. Chỉ thành phần của trọng lượng dọc theo quỹ đạo làm nó chậm lại, và lúc tắt các động cơ ngoài quỹ đạo chỉ còn chếch $19^\circ$ so với phương ngang. Giữa hai lần tắt có một điều lạ. Tốc độ đo được tăng thêm $785\ \mathrm{m/s}$, nhiều hơn $764\ \mathrm{m/s}$ của phương trình tên lửa, dù trọng lực vẫn tác dụng. Nguyên nhân là tốc độ phụt khí. Trên độ cao $40\ \mathrm{km}$ không khí loãng, và động cơ F-1 phụt khí nhanh hơn ở mực nước biển.
+Tổn hao nhỏ hơn cận $g t$, vốn bằng $1{,}32\ \mathrm{km/s}$ ở lần tắt thứ nhất và $1{,}58\ \mathrm{km/s}$ ở lần thứ hai. Tên lửa chỉ bay thẳng đứng trong vài giây đầu, rồi nghiêng dần. Chỉ thành phần của trọng lượng dọc theo quỹ đạo làm nó chậm lại, và lúc tắt các động cơ ngoài quỹ đạo chỉ còn chếch $19^\circ$ so với phương ngang. Giữa hai lần tắt có một điều lạ. Tốc độ đo được tăng thêm $785\ \mathrm{m/s}$, nhiều hơn $763\ \mathrm{m/s}$ của phương trình tên lửa, dù trọng lực vẫn tác dụng. Nguyên nhân là tốc độ phụt khí. Trên độ cao $40\ \mathrm{km}$ không khí loãng, và động cơ F-1 phụt khí nhanh hơn ở mực nước biển.
 
-*Điều còn ngờ.* Mô hình dùng tốc độ phụt khí ở mực nước biển cho toàn bộ quá trình đốt. Tốc độ phụt khí thực tăng khi không khí loãng dần, nên tốc độ lí tưởng thực lớn hơn, và tổn hao thực cũng lớn hơn. Tổn hao $0{,}9\ \mathrm{km/s}$ là một cận dưới. Khối lượng tính cả mọi khối lượng rời tên lửa, không chỉ nhiên liệu đã đốt. Bộ số liệu chỉ có ba điểm, nên nó không cho thấy hình dạng của đường cong giữa các điểm.
+*Điều còn ngờ.* Mô hình dùng tốc độ phụt khí ở mực nước biển cho toàn bộ quá trình đốt. Tốc độ phụt khí thực tăng khi không khí loãng dần, nên tốc độ lí tưởng thực lớn hơn, và tổn hao thực cũng lớn hơn: tổn hao ta tìm được là một cận dưới. Mô hình cũng so sánh các tốc độ chứ không phải các vận tốc. Với các hướng trong Table 4-2, độ biến thiên vận tốc lúc tắt các động cơ ngoài có độ lớn $2{,}40\ \mathrm{km/s}$, và tổn hao là $0{,}86\ \mathrm{km/s}$ thay vì $0{,}90\ \mathrm{km/s}$. Khối lượng tính cả mọi khối lượng rời tên lửa, không chỉ nhiên liệu đã đốt. Bộ số liệu chỉ có ba điểm, nên nó không cho thấy hình dạng của đường cong giữa các điểm.
 :::

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.47pt" height="128.75pt" viewBox="0 0 377.47 128.75">
 <!-- figure m1-05-shell-bursts from figs/M1/m1-05-shell-bursts.py, function shell; fig:shell-bursts -->
-<metadata id="m3-figure">{"name": "m1-05-shell-bursts", "source": "figs/M1/m1-05-shell-bursts.py", "function": "shell", "labels": ["fig:shell-bursts"], "sha256": "1a429c6dc88cec94ad512e10438c7c1ef9948a0891d00e7b588096fc092252cc", "alt": "The parabola of a shell fired at 40 m/s at 60 degrees. At the top, 61 m high and 71 m along, it bursts into two equal halves. One half falls straight down from rest. The other flies on with twice the speed and lands at 212 m. Their centre of mass, at the midpoint between them, follows the dashed rest of the parabola and lands at 141 m."}</metadata>
+<metadata id="m3-figure">{"name": "m1-05-shell-bursts", "source": "figs/M1/m1-05-shell-bursts.py", "function": "shell", "labels": ["fig:shell-bursts"], "sha256": "4f711593ca5126d512c39ee1d91a3d5ea33502e78b4de30f6b0f1bebd536ec51", "alt": "The parabola of a shell fired at 40 m/s at 60 degrees. At the top, 61 m high and 71 m along, it bursts into two equal halves. One half falls straight down from rest. The other flies on with twice the speed and lands at 212 m. Their centre of mass, at the midpoint between them, follows the dashed rest of the parabola and lands at 141 m."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

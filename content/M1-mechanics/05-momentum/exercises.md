@@ -90,6 +90,10 @@ A payload of $1.0\ \mathrm{t}$ rides on $20\ \mathrm{t}$ of rocket, with $u = 2.
 Use the table of @lab:saturn-v. The report also gives the angle of the path above the horizontal: $22.957^\circ$ at the centre engine cutoff and $19.114^\circ$ at the outboard cutoff [@msfc1969, Table 4-2]. (a) Model the angle as a straight line in time from $90^\circ$ at liftoff to the first value, and then to the second. Estimate the gravity loss $\int g\sin\gamma\,\mathrm{d}t$ of the first stage, where $\gamma$ is the angle. (b) Leave out the drag. What mean exhaust speed makes the rocket equation agree with the measured gain of speed? Compare it with the exhaust speed at sea level, $2.6\ \mathrm{km/s}$.
 :::
 
+::: exercise exr:lab-run-one {level=2 kind=data}
+Use run 1 of the sample record of @lab:toy-car-collisions. Before the collision car A ($0.152\ \mathrm{kg}$) moves at $0.65\ \mathrm{m/s}$ and car B ($0.148\ \mathrm{kg}$) at $0.03\ \mathrm{m/s}$; after it the cars move together at $0.32\ \mathrm{m/s}$. Each velocity has a standard uncertainty of $0.02\ \mathrm{m/s}$. (a) Find the change of momentum of each car. Are the two changes equal and opposite within the uncertainties of the lab? (b) The collision lasts about $12\ \mathrm{ms}$, as @fig:cart-lab-tracks shows. Estimate the mean force between the cars. (c) What fraction of the energy of motion is lost?
+:::
+
 ::: exercise exr:best-burn-rate {level=3 kind=derivation}
 A rocket of start mass $m_0$ and end mass $m_1$ rises straight up from rest. Its engine burns at a constant rate for a time $t_b$, with the exhaust speed $u$. Take $g$ constant, and leave out the drag. (a) Show that the height at the end of the burn is $h_b = u t_b\,[1 - \ln R/(R - 1)] - \tfrac12 g t_b^2$, where $R = m_0/m_1$. (b) The rocket then coasts up. Show that its greatest height falls as $t_b$ grows, so the best burn is as short as possible. (c) Find the greatest height for $u = 2.6\ \mathrm{km/s}$ and $R = 4$ in this model. Why does a real rocket not burn its fuel in a few seconds?
 :::

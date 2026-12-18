@@ -1,6 +1,6 @@
 ---
 title: Quan niệm sai
-source: content/M1-mechanics/05-momentum/08-misconceptions.md
+source: content/M1-mechanics/05-momentum/08-momentum-misconceptions.md
 source_hash: "fe16bfc5"
 translator: agent:m1ch05
 reviewed_by: ""

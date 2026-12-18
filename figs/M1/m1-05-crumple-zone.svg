@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="183.84pt" height="152.52pt" viewBox="0 0 183.84 152.52">
 <!-- figure m1-05-crumple-zone from figs/M1/m1-05-crumple-zone.py, function crumple; fig:crumple-zone -->
-<metadata id="m3-figure">{"name": "m1-05-crumple-zone", "source": "figs/M1/m1-05-crumple-zone.py", "function": "crumple", "labels": ["fig:crumple-zone"], "sha256": "acd07d9ad07ec45d3ce44015689175e19f0507432969a5934ecf3339a50d6537", "alt": "Two side views of a car that drives into a rigid wall at 50 km/h. Top: before the impact. Bottom: after the impact; the front of the car is crushed by about 0.6 m, and the cabin keeps its shape. A brace marks the crush distance."}</metadata>
+<metadata id="m3-figure">{"name": "m1-05-crumple-zone", "source": "figs/M1/m1-05-crumple-zone.py", "function": "crumple", "labels": ["fig:crumple-zone"], "sha256": "fa486047de5e71ea652393faef0694c03c58269571455de64909fb22b8060dd0", "alt": "Two side views of a car that drives into a rigid wall at 50 km/h. Top: before the impact. Bottom: after the impact; the front of the car is crushed by about 0.6 m, and the cabin keeps its shape. A brace marks the crush distance."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
