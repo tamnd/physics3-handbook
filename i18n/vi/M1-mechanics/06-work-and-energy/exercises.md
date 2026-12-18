@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/M1-mechanics/06-work-and-energy/exercises.md
-source_hash: "a47e8259"
+source_hash: "9ff75fa7"
 translator: agent:m1ch06
 reviewed_by: ""
 ---
@@ -76,4 +76,54 @@ Một đoàn tàu lượn xuất phát từ trạng thái nghỉ ở độ cao $
 Một lực $\mathbf{F} = (F_x, F_y)$ tác dụng trên toàn mặt phẳng, các thành phần của nó có đạo hàm liên tục, và $\partial F_y/\partial x = \partial F_x/\partial y$ ở mọi nơi. Chứng minh rằng hàm
 $$ U(x, y) = -\int_0^x F_x(s, 0)\,\mathrm{d}s - \int_0^y F_y(x, t)\,\mathrm{d}t $$
 là một thế năng của $\mathbf{F}$, tức là $F_x = -\partial U/\partial x$ và $F_y = -\partial U/\partial y$. Sau đó kiểm tra hàm $U$ của bạn với lực $\mathbf{F}_1 = c\,(y, x)$ của @ex:loop-test.
+:::
+
+## Giản đồ năng lượng, công suất và hệ
+
+::: exercise exr:lift-power {level=1 kind=computation}
+Một thang máy nâng một vật 50 kg lên với tốc độ không đổi 1,0 m/s. (a) Dây cáp cung cấp cho vật một công suất bằng bao nhiêu? (b) Động cơ có hiệu suất 70 phần trăm. Động cơ tiêu thụ một công suất điện bằng bao nhiêu? (c) Thang máy cần bao lâu để nâng vật lên 12 m, và nó dùng bao nhiêu năng lượng điện?
+:::
+
+::: exercise exr:read-energy-diagram {level=2 kind=computation}
+Một vật 2,0 kg chuyển động dọc theo trục $x$ với thế năng cho trên @fig:exr-read-energy-diagram. (a) Chỉ ra các vị trí cân bằng, và cho biết vị trí nào là cân bằng bền, cân bằng không bền hay cân bằng phiếm định. (b) Vật xuất phát tại $x = 4{,}5\,\mathrm{m}$ với $E = 2{,}0\,\mathrm{J}$. Vật chuyển động giữa hai vị trí nào, và tốc độ lớn nhất của nó bằng bao nhiêu? (c) Năng lượng nhỏ nhất để một vật ở $x = 4{,}5\,\mathrm{m}$ đến được $x = 7{,}5\,\mathrm{m}$ là bao nhiêu? (d) Một vật có $E = 3{,}5\,\mathrm{J}$ xuất phát tại $x = 1{,}5\,\mathrm{m}$ và chuyển động sang phải. Mô tả chuyển động của nó.
+:::
+
+::: figure fig:exr-read-energy-diagram {fig=m1-06-exr-read-energy-diagram width=0.8}
+Một thế năng $U(x)$ có hai hố thế, một ngọn đồi và một đoạn phẳng ở bên phải, cùng hai đường năng lượng (@exr:read-energy-diagram).
+:::
+
+::: exercise exr:quartic-well {level=2 kind=computation}
+Một vật khối lượng $m = 0{,}50\,\mathrm{kg}$ chuyển động trên một đường thẳng với $U(x) = cx^4$, trong đó $c = 2{,}0\,\mathrm{J/m^4}$. (a) Tìm các điểm quay lui khi $E = 0{,}50\,\mathrm{J}$. (b) Đặt $x = Au$ trong @eq:period-integral, với $A$ là biên độ, và chứng minh rằng chu kì tỉ lệ với $1/A$. (c) Có thể dùng @eq:small-oscillation tại $x = 0$ không? Chu kì thay đổi thế nào khi biên độ dần tới không?
+:::
+
+::: exercise exr:car-power-100 {level=2 kind=context}
+Một ô tô 1500 kg chạy với tốc độ không đổi 100 km/h trên đường phẳng, không có gió, như @fig:exr-car-power-100 cho thấy. Xe có $C_\mathrm{D}A = 0{,}65\,\mathrm{m^2}$, không khí có $\rho = 1{,}2\,\mathrm{kg/m^3}$, và lốp xe có $C_\text{rr} = 0{,}010$. (a) Tìm lực cản của không khí và lực cản lăn. (b) Các bánh xe phải cung cấp một công suất bằng bao nhiêu? (c) Động cơ biến 30 phần trăm năng lượng của nhiên liệu thành công ở các bánh xe, và mỗi lít xăng cháy cho khoảng 34 MJ. Xe dùng bao nhiêu lít xăng cho 100 km? (d) Ở 130 km/h, công suất tăng lên bao nhiêu lần?
+:::
+
+::: figure fig:exr-car-power-100 {fig=m1-06-exr-car-power-100 width=0.6}
+Giản đồ lực của một ô tô chuyển động với vận tốc không đổi trên đường phẳng (@exr:car-power-100).
+:::
+
+::: exercise exr:small-oscillation-derivation {level=2 kind=derivation}
+(a) Một vật chuyển động trên một đường thẳng, và thế năng của nó có cực tiểu tại $x_0$. Dùng định lí Taylor để viết phương trình chuyển động $m\ddot x = -U'(x)$ của vật ở gần $x_0$, và chứng minh rằng, đến bậc nhất theo $x - x_0$, đó là phương trình của một lò xo. (b) Tìm tần số góc của các dao động nhỏ khi $U(x) = -U_0/(1 + x^2/b^2)$. (c) Một con lắc có chiều dài $L$ có $K = \tfrac12 mL^2\dot\theta^2$ và $U = mgL(1 - \cos\theta)$. Lặp lại các bước của (a) với $\theta$ thay cho $x$, và chứng minh rằng $\omega = \sqrt{g/L}$.
+:::
+
+::: exercise exr:crash-pulse-data {level=2 kind=data}
+Dùng dữ liệu của @lab:crash-pulse. (a) Tìm thời điểm mà tốc độ của khoang xe bằng không, và quãng đường $x_\text{max}$ mà khoang xe đã đi được đến lúc đó. (b) Tìm gia tốc trung bình của khoang xe trong khoảng thời gian đó, và gia tốc trung bình trên quãng đường đó, $v_0^2/(2x_\text{max})$. Ghi cả hai theo đơn vị $g$, và giải thích vì sao chúng khác nhau. (c) Một người lái có thắt dây an toàn đi về phía trước 0,20 m so với khoang xe trước khi dây an toàn và túi khí giữ cô lại. Tìm gia tốc trung bình của cô trên quãng đường dừng của cô. (d) Một ô tô có vùng biến dạng ngắn bằng một nửa dừng lại từ cùng tốc độ. Lực trung bình thay đổi thế nào?
+:::
+
+::: exercise exr:pendulum-period-amplitude {level=2 kind=computation}
+Tích phân cho chu kì của con lắc trong @sec:energy-diagrams có mẫu số bằng không tại $\theta_0$. (a) Chứng minh rằng phép đổi biến $\sin(\theta/2) = \sin(\theta_0/2)\sin\varphi$ biến tích phân đó thành
+$$ T = 4\sqrt{\frac{L}{g}}\int_0^{\pi/2}\frac{\mathrm{d}\varphi}{\sqrt{1 - k^2\sin^2\varphi}} , \qquad k = \sin\frac{\theta_0}{2} , $$
+và tích phân này không có mẫu số bằng không khi $\theta_0 < 180^\circ$. (b) Viết một chương trình ngắn tính $T/(2\pi\sqrt{L/g})$ bằng quy tắc hình thang với $\theta_0 = 10^\circ, 30^\circ, 60^\circ, 90^\circ$ và $150^\circ$, rồi so sánh với @fig:quadrature-period. (c) Ở biên độ nào thì chu kì dài hơn 1 phần trăm so với chu kì của các dao động nhỏ? (d) So sánh kết quả của bạn với chuỗi $T \approx 2\pi\sqrt{L/g}\,(1 + \theta_0^2/16)$.
+:::
+
+::: exercise exr:bead-hoop {level=3 kind=derivation}
+Một hạt cườm khối lượng $m$ trượt không ma sát trên một vòng tròn bán kính $R$. Vòng quay quanh đường kính thẳng đứng của nó với vận tốc góc không đổi $\Omega$, như @fig:exr-bead-hoop cho thấy. Gọi $\theta$ là góc của hạt cườm tính từ điểm thấp nhất. Chương 13 chứng minh rằng khi đó góc này biến đổi như với một vật có động năng $\tfrac12 mR^2\dot\theta^2$ trong thế năng
+$$ U_\text{eff}(\theta) = mgR\,(1 - \cos\theta) - \tfrac12 m\Omega^2R^2\sin^2\theta . $$
+(a) Tìm các vị trí cân bằng. Chứng minh rằng điểm thấp nhất $\theta = 0$ là cân bằng bền chỉ khi $\Omega^2 < g/R$. (b) Khi $\Omega^2 > g/R$, chứng minh rằng hạt cườm nằm cân bằng bền tại $\cos\theta_0 = g/(\Omega^2 R)$. (c) Tìm tần số góc của các dao động nhỏ quanh điểm thấp nhất khi $\Omega^2 < g/R$, và quanh $\theta_0$ khi $\Omega^2 > g/R$. (d) Vẽ phác $U_\text{eff}$ với $\Omega^2 = g/(2R)$ và $\Omega^2 = 2g/R$, rồi dùng hình dạng của các đường cong để giải thích (a) và (b).
+:::
+
+::: figure fig:exr-bead-hoop {fig=m1-06-exr-bead-hoop width=0.8}
+(a) Một hạt cườm trên một vòng tròn quay quanh đường kính thẳng đứng của nó, cùng các lực tác dụng lên hạt cườm: trọng lượng $\mathbf{F}_g$ và phản lực pháp tuyến $\mathbf{F}_N$ của vòng. (b) Thế năng $U_\text{eff}(\theta)$ khi vòng quay chậm và khi vòng quay nhanh (@exr:bead-hoop).
 :::

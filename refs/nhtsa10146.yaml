@@ -1,0 +1,9 @@
+key: nhtsa10146
+type: web
+authors: [National Highway Traffic Safety Administration]
+title: "Vehicle Crash Test Database, test 10146: 2018 Toyota Camry LE, NCAP full frontal rigid barrier test at 57.09 km/h"
+url: https://nrd.api.nhtsa.dot.gov/nhtsa/vehicle/api/v1/vehicle-database-test-results/get-test-detail/10146
+accessed: 2026-12-17
+year: 2017
+open: true
+note: US government data, public information (data/M1/nhtsa-crash-pulse/LICENSE.md). Test performed by MGA Research on 3 October 2017; reference BT17100331. The data set of the crash-pulse lab.

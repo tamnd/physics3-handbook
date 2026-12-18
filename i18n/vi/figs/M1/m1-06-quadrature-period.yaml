@@ -1,0 +1,8 @@
+# The labels of figs/M1/m1-06-quadrature-period.py in Vietnamese.
+'spring': 'lò xo'
+'pendulum': 'con lắc'
+'$1.2$': '$1{,}2$'
+'$1.4$': '$1{,}4$'
+'$1.6$': '$1{,}6$'
+'$1.8$': '$1{,}8$'
+'A graph of the period of a pendulum, divided by its small-swing period, against the amplitude in degrees from 0 to 160. A horizontal line at 1 is the spring. The pendulum curve starts at 1, stays close to it up to about 20 degrees, is 1.017 at 30 degrees and 1.18 at 90 degrees, and then rises steeply to about 2 at 160 degrees.': 'Đồ thị chu kì của con lắc, chia cho chu kì dao động nhỏ của nó, theo biên độ tính bằng độ từ 0 đến 160. Một đường nằm ngang ở mức 1 ứng với lò xo. Đường cong của con lắc bắt đầu ở 1, nằm sát mức đó đến khoảng 20 độ, bằng 1,017 tại 30 độ và 1,18 tại 90 độ, rồi tăng dốc lên khoảng 2 tại 160 độ.'

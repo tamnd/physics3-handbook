@@ -1,0 +1,5 @@
+# The labels of figs/M1/m1-06-u-second-derivative.py in Vietnamese.
+'stable': 'bền'
+'unstable': 'không bền'
+'neutral': 'phiếm định'
+'Three small graphs of potential energy side by side, each with a dot at an equilibrium where the curve is level. (a) The bottom of a valley, with U double prime greater than zero: short arrows on each side point back toward the dot; stable. (b) The top of a hill, with U double prime less than zero: the arrows point away from the dot; unstable. (c) A level piece between two rises, with U double prime equal to zero: no arrows near the dot; neutral.': 'Ba đồ thị thế năng nhỏ đặt cạnh nhau, mỗi đồ thị có một chấm tại một vị trí cân bằng nơi đường cong nằm ngang. (a) Đáy của một thung lũng, với U hai phẩy lớn hơn không: các mũi tên ngắn ở hai bên hướng trở lại về phía chấm; cân bằng bền. (b) Đỉnh của một ngọn đồi, với U hai phẩy nhỏ hơn không: các mũi tên hướng ra xa chấm; cân bằng không bền. (c) Một đoạn nằm ngang giữa hai chỗ đi lên, với U hai phẩy bằng không: không có mũi tên nào gần chấm; cân bằng phiếm định.'

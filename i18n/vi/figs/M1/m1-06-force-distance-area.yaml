@@ -3,3 +3,4 @@
 '$0.2$': '$0{,}2$'
 '$0.3$': '$0{,}3$'
 '$8.0\ \mathrm{J}$': '$8{,}0\ \mathrm{J}$'
+'Left: a curve of force against position, with thin vertical strips under it from x_A to x_B; the strips fill the area under the curve. Right: a straight line of force against stretch for a spring, from 0 to 70 newtons over 0 to 0.35 metres, with the trapezoid between 0.10 and 0.30 metres shaded; its area is 8.0 joules.': 'Bên trái: một đường cong lực theo vị trí, với các dải mảnh thẳng đứng bên dưới từ x_A đến x_B; các dải lấp đầy diện tích dưới đường cong. Bên phải: một đường thẳng biểu diễn lực theo độ giãn của một lò xo, từ 0 đến 70 niutơn trong khoảng từ 0 đến 0,35 mét, với hình thang giữa 0,10 và 0,30 mét được tô bóng; diện tích của nó là 8,0 jun.'

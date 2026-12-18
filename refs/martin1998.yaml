@@ -1,0 +1,12 @@
+key: martin1998
+type: article
+authors: [James C. Martin, Douglas L. Milliken, John E. Cobb, Kevin L. McFadden, Andrew R. Coggan]
+title: Validation of a Mathematical Model for Road Cycling Power
+journal: Journal of Applied Biomechanics
+volume: 14
+number: 3
+pages: 276-291
+year: 1998
+doi: 10.1123/jab.14.3.276
+open: false
+note: A model of the power of a road cyclist (drag, rolling resistance, slope, kinetic energy) tested against power meters on a road; the model explains 97 percent of the variance of the measured power.
