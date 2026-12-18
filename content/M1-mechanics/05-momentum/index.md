@@ -3,7 +3,7 @@ title: Momentum
 ---
 
 ::: figure fig:opening-cart-momenta {fig=m1-05-opening-cart-momenta width=1}
-Two toy cars on a track, seen from above at 240 frames per second. Car A moves at $0.80\ \mathrm{m/s}$ toward car B, which is at rest. At $t = 0.30\ \mathrm{s}$ they collide, stick, and move on together. The graph shows the momentum $m v$ of each car and the sum of the two, each point from a fit to 12 frames. The momentum of each car changes, but the sum stays flat within its error bars. The record is computed from a model of such a run, with a position error of $1\ \mathrm{mm}$ in each frame; the lab of this chapter gives you a record of your own.
+Two toy cars on a track, seen from above at 240 frames per second. Car A moves at $\qty{0.80}{m/s}$ toward car B, which is at rest. At $t = \qty{0.30}{s}$ they collide, stick, and move on together. The graph shows the momentum $m v$ of each car and the sum of the two, each point from a fit to 12 frames. The momentum of each car changes, but the sum stays flat within its error bars. The record is computed from a model of such a run, with a position error of $\qty{1}{mm}$ in each frame; the lab of this chapter gives you a record of your own.
 :::
 
 Push a toy car along a smooth floor toward a second car that stands still. The cars hit, stick together, and roll on more slowly. What happens in the collision? The force between the cars rises and falls in a few milliseconds, and no camera shows its shape. Newton's second law needs that force at each instant to predict the motion. Yet the speed after the collision is easy to predict. The two cars have nearly equal masses, so they move on at nearly half the first speed. @fig:opening-cart-momenta shows why. The product $m v$ of each car changes, but the sum over the two cars does not change at all.
@@ -21,7 +21,7 @@ After this chapter you can:
 
 ## Are you ready?
 
-1. A force of $6.0\ \mathrm{N}$ acts on a body of mass $2.0\ \mathrm{kg}$. What is its acceleration? If you are not sure, read Chapter 3, Section 3.3 again.
+1. A force of $\qty{6.0}{N}$ acts on a body of mass $\qty{2.0}{kg}$. What is its acceleration? If you are not sure, read Chapter 3, Section 3.3 again.
 2. A book rests on a table. The Earth pulls the book down. What is the force that pairs with this pull in the third law, and on which body does it act? If you are not sure, read Chapter 3, Section 3.4 again.
 3. Find the area under the graph of $f(t) = 3t^2$ from $t = 0$ to $t = 2$. If you are not sure, read math3:N1, Chapter 10.
 4. What is the derivative of $\ln m$ with respect to $m$? What is $\ln 4 - \ln 1$? If you are not sure, read math3:N1, Chapter 16.

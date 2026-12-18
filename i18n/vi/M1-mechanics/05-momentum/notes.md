@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/M1-mechanics/05-momentum/notes.md
-source_hash: "852a28d5"
+source_hash: "c5d26773"
 translator: agent:m1ch05
 reviewed_by: ""
 ---
@@ -20,15 +20,15 @@ Phác họa một tên lửa theo kiểu Tsiolkovsky mô tả năm 1903: các b�
 
 ## Ứng dụng ngày nay
 
-Các phép thử va chạm dùng định lí xung lượng và động lượng. Trên @fig:crumple-zone, một ô tô đâm vào tường với tốc độ $13{,}9\ \mathrm{m/s}$, và phần đầu xe bị ép lại $0{,}6\ \mathrm{m}$. Nếu gia tốc hãm không đổi, khoang lái dừng lại trong $t = 2d/v = 0{,}086\ \mathrm{s}$, nên gia tốc trung bình của nó là $161\ \mathrm{m/s^2}$, khoảng 16 lần $g$. Một ô tô có đầu xe cứng chỉ bị ép $5\ \mathrm{cm}$ sẽ dừng trong $7\ \mathrm{ms}$, và gia tốc khoảng 200 lần $g$. Các kĩ sư thiết kế đầu xe để nó bị ép lại một cách có kiểm soát, còn khoang lái thì không bị ép.
+Các phép thử va chạm dùng định lí xung lượng và động lượng. Trên @fig:crumple-zone, một ô tô đâm vào tường với tốc độ $\qty{13.9}{m/s}$, và phần đầu xe bị ép lại $\qty{0.6}{m}$. Nếu gia tốc hãm không đổi, khoang lái dừng lại trong $t = 2d/v = \qty{0.086}{s}$, nên gia tốc trung bình của nó là $\qty{161}{m/s^2}$, khoảng 16 lần $g$. Một ô tô có đầu xe cứng chỉ bị ép $\qty{5}{cm}$ sẽ dừng trong $\qty{7}{ms}$, và gia tốc khoảng 200 lần $g$. Các kĩ sư thiết kế đầu xe để nó bị ép lại một cách có kiểm soát, còn khoang lái thì không bị ép.
 
 ::: figure fig:crumple-zone {fig=m1-05-crumple-zone width=1}
-Một ô tô trong phép thử va chạm với một bức tường cứng ở tốc độ $50\ \mathrm{km/h}$. Đầu xe bị ép khoảng $0{,}6\ \mathrm{m}$ và khoang lái giữ nguyên hình dạng. Sự biến dạng kéo dài thời gian dừng và làm giảm lực trung bình.
+Một ô tô trong phép thử va chạm với một bức tường cứng ở tốc độ $\qty{50}{km/h}$. Đầu xe bị ép khoảng $\qty{0.6}{m}$ và khoang lái giữ nguyên hình dạng. Sự biến dạng kéo dài thời gian dừng và làm giảm lực trung bình.
 :::
 
-Các nhà khoa học thể thao dùng bàn đo lực. Bàn đo lực là một mặt phẳng cứng đặt trên các cảm biến lực, và nó ghi lực thẳng đứng của bàn chân hàng trăm lần mỗi giây. Diện tích dưới đường cong lực trừ đi trọng lượng, từ lúc bắt đầu nhảy đến lúc bàn chân rời bàn đo, là xung lượng tác dụng lên cơ thể. Chia nó cho khối lượng, bạn được tốc độ lúc giậm nhảy. Một vận động viên $70\ \mathrm{kg}$ nhận xung lượng tổng hợp $168\ \mathrm{N\,s}$ rời bàn đo với tốc độ $2{,}4\ \mathrm{m/s}$.
+Các nhà khoa học thể thao dùng bàn đo lực. Bàn đo lực là một mặt phẳng cứng đặt trên các cảm biến lực, và nó ghi lực thẳng đứng của bàn chân hàng trăm lần mỗi giây. Diện tích dưới đường cong lực trừ đi trọng lượng, từ lúc bắt đầu nhảy đến lúc bàn chân rời bàn đo, là xung lượng tác dụng lên cơ thể. Chia nó cho khối lượng, bạn được tốc độ lúc giậm nhảy. Một vận động viên $\qty{70}{kg}$ nhận xung lượng tổng hợp $\qty{168}{N s}$ rời bàn đo với tốc độ $\qty{2.4}{m/s}$.
 
-Các kĩ sư đánh giá một động cơ tên lửa bằng xung lượng riêng của nó: xung lượng mà động cơ cho được với mỗi kilôgam nhiên liệu nó đốt. Theo @eq:rocket-motion, đó chính là tốc độ phụt khí $u$, đơn vị $\mathrm{N\,s/kg} = \mathrm{m/s}$. Nhiều sách chia nó cho $g_\mathrm{n}$ và cho nó theo giây. Động cơ F-1 của Saturn V có $2594{,}4\ \mathrm{N\,s/kg}$, tức $264{,}6\ \mathrm{s}$, ở mực nước biển [@msfc1969, Table 5-1]. Các động cơ đốt hydro đạt $4$ đến $4{,}5\ \mathrm{km/s}$ trong chân không, và động cơ ion của các tàu thăm dò đạt $30\ \mathrm{km/s}$ với một lực đẩy rất nhỏ.
+Các kĩ sư đánh giá một động cơ tên lửa bằng xung lượng riêng của nó: xung lượng mà động cơ cho được với mỗi kilôgam nhiên liệu nó đốt. Theo @eq:rocket-motion, đó chính là tốc độ phụt khí $u$, đơn vị $\mathrm{N\,s/kg} = \mathrm{m/s}$. Nhiều sách chia nó cho $g_\mathrm{n}$ và cho nó theo giây. Động cơ F-1 của Saturn V có $\qty{2594.4}{N s/kg}$, tức $\qty{264.6}{s}$, ở mực nước biển [@msfc1969, Table 5-1]. Các động cơ đốt hydro đạt $4$ đến $\qty{4.5}{km/s}$ trong chân không, và động cơ ion của các tàu thăm dò đạt $\qty{30}{km/s}$ với một lực đẩy rất nhỏ.
 
 ## Đi tiếp đến đâu
 
