@@ -1,7 +1,7 @@
 ---
 title: Giản đồ năng lượng
 source: content/M1-mechanics/06-work-and-energy/05-energy-diagrams.md
-source_hash: "79f327e2"
+source_hash: "ddb58d69"
 translator: agent:m1ch06
 reviewed_by: ""
 ---
@@ -87,7 +87,7 @@ Số hạng chứa $r^{-12}$ là một bức tường dốc đứng: các nguyê
 ::: example ex:lennard-jones-frequency (Dao động của một phân tử argon)
 Hai nguyên tử argon, mỗi nguyên tử có khối lượng $m = 6{,}63 \times 10^{-26}\,\mathrm{kg}$, tạo thành một phân tử liên kết yếu trong thế năng của @mod:lennard-jones. Tìm độ dài liên kết, độ cứng $U''(r_0)$ của liên kết và tần số góc của các dao động nhỏ.
 
-*Lời giải.* Độ dài liên kết là $r_0 = 2^{1/6} \times 0{,}34\,\mathrm{nm} = 0{,}38\,\mathrm{nm}$. Lấy đạo hàm @eq:lennard-jones hai lần và thay $r = r_0$:
+*Lời giải.* Độ dài liên kết là $r_0 = 2^{1/6} \times 0{,}34\,\mathrm{nm} = 0{,}38\,\mathrm{nm}$. Lấy đạo hàm @eq:lennard-jones hai lần: $U''(r) = 4\varepsilon\left(156\,\sigma^{12}/r^{14} - 42\,\sigma^6/r^8\right)$. Tại $r_0$, $(\sigma/r_0)^6 = \tfrac12$ và $(\sigma/r_0)^{12} = \tfrac14$, nên $U''(r_0) = (4\varepsilon/r_0^2)(39 - 21) = 72\,\varepsilon/r_0^2$. Với $r_0^2 = 2^{1/3}\sigma^2$,
 $$ U''(r_0) = \frac{72\,\varepsilon}{2^{1/3}\sigma^2} = 57.1\,\frac{\varepsilon}{\sigma^2} = 0.82\,\mathrm{N/m} . $$
 Cả hai nguyên tử đều chuyển động. Chương 7 chỉ ra rằng khi đó khoảng cách giữa chúng thay đổi như với một vật duy nhất có khối lượng bằng một nửa khối lượng nguyên tử, $m/2 = 3{,}32 \times 10^{-26}\,\mathrm{kg}$. @eq:small-oscillation cho
 $$ \omega = \sqrt{\frac{0.82\,\mathrm{N/m}}{3.32 \times 10^{-26}\,\mathrm{kg}}} = 5.0 \times 10^{12}\,\mathrm{rad/s} , $$
@@ -109,7 +109,7 @@ $$ T = 2\int_{x_1}^{x_2} \frac{\mathrm{d}x}{\sqrt{2\,(E - U(x))/m}} . $$ {#eq:pe
 
 Tại các điểm quay lui, mẫu số bằng không, nhưng tích phân vẫn hữu hạn. Gần một điểm quay lui, $E - U$ tăng tỉ lệ với khoảng cách đến điểm đó, và $\int \mathrm{d}u/\sqrt{u}$ hội tụ. Tuy vậy, một chương trình tính tích phân này vẫn phải xử lí cẩn thận hai đầu mút, chẳng hạn bằng một phép đổi biến để khử căn bậc hai. Với một lò xo, $U = \tfrac12 kx^2$ và $E = \tfrac12 kA^2$, và @eq:period-integral cho
 $$ T = 2\sqrt{\frac{m}{k}}\int_{-A}^{A}\frac{\mathrm{d}x}{\sqrt{A^2 - x^2}} = 2\pi\sqrt{\frac{m}{k}} , $$
-như nhau với mọi biên độ $A$. Trong mọi hố thế khác, chu kì phụ thuộc vào biên độ. Con lắc có chiều dài $L$ là một trường hợp như vậy, với góc $\theta$ thay cho $x$ và $U = mgL(1 - \cos\theta)$. Các bước tương tự cho
+như nhau với mọi biên độ $A$. Trong phần lớn các hố thế khác, chu kì phụ thuộc vào biên độ. Con lắc có chiều dài $L$ là một trường hợp như vậy. Động năng của nó là $\tfrac12 mL^2\dot\theta^2$, nên góc $\theta$ thay cho $x$, $mL^2$ thay cho $m$, và $U = mgL(1 - \cos\theta)$. Các bước tương tự cho
 $$ T = 4\sqrt{\frac{L}{2g}}\int_0^{\theta_0}\frac{\mathrm{d}\theta}{\sqrt{\cos\theta - \cos\theta_0}} , $$
 trong đó $\theta_0$ là biên độ. @fig:quadrature-period vẽ đồ thị của tích phân này. Ở $30^\circ$, chu kì dài hơn $2\pi\sqrt{L/g}$ 1,7 phần trăm, và ở $90^\circ$, chu kì dài hơn 18 phần trăm.
 
@@ -117,7 +117,7 @@ trong đó $\theta_0$ là biên độ. @fig:quadrature-period vẽ đồ thị c
 Chu kì của một con lắc, tính theo đơn vị chu kì dao động nhỏ $2\pi\sqrt{L/g}$, theo biên độ của nó, tính từ tích phân trong @eq:period-integral. Đường nằm ngang ứng với lò xo, có chu kì không phụ thuộc vào biên độ. Hố thế của con lắc rộng hơn parabol của nó, nên một dao động có biên độ lớn hơn mất nhiều thời gian hơn.
 :::
 
-Cũng tích phân đó, lấy dọc theo chiều dài của một máng, trả lời câu hỏi thứ nhất của mục “Dự đoán”. Ở độ cao $y$, cả hai vật đều có tốc độ $v = \sqrt{v_A^2 + 2g(y_A - y)}$, và thời gian là $\int \mathrm{d}s/v$ dọc theo mỗi máng. Máng cong dài hơn, nhưng vật trên máng đó đạt tốc độ lớn ngay từ sớm, và khi máng võng xuống đủ sâu, tích phân này nhỏ hơn.
+Cũng tích phân đó, lấy dọc theo chiều dài của một máng, trả lời câu hỏi thứ nhất của mục “Dự đoán”. Ở độ cao $y$, cả hai vật đều có tốc độ $v = \sqrt{v_A^2 + 2g(y_A - y)}$, và thời gian là $\int \mathrm{d}s/v$ dọc theo mỗi máng. Máng cong dài hơn, nhưng vật trên máng đó đạt tốc độ lớn ngay từ sớm, Với chỗ võng của @fig:predict-two-tracks, tích phân này nhỏ hơn, nên vật trên máng cong đến trước. Một chỗ võng sâu hơn nhiều làm đường đi dài đến mức tích phân lại tăng.
 
 ::: check chk:energy-diagrams
 1. Trên @fig:energy-diagram-general, một vật có năng lượng $E_1$. Tốc độ của vật lớn nhất ở đâu? Lực tác dụng lên vật lớn nhất ở đâu?

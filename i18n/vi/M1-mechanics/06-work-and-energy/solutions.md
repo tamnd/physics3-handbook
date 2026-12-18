@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/M1-mechanics/06-work-and-energy/solutions.md
-source_hash: "58bb9d50"
+source_hash: "302ca7e3"
 translator: agent:m1ch06
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ reviewed_by: ""
 1. $h = v^2/(2g) = 2{,}0^2/(2 \times 9{,}81)\,\mathrm{m} = 0{,}20\,\mathrm{m}$.
 2. $mgh - \tfrac12 mv^2 = (60 \times 9{,}81 \times 30 - \tfrac12 \times 60 \times 20^2)\,\mathrm{J} = 5{,}7\,\mathrm{kJ}$.
 3. Ở điểm thấp nhất, $v^2 = 2gh = 5gR$. Hợp lực hướng lên là $F_N - mg = mv^2/R = 5mg$, nên $F_N = 6mg$.
-4. Có. Một cái hộp mà bạn thả lên một băng chuyền đang chạy sẽ nhanh dần: lực ma sát của băng chuyền thực hiện công dương lên hộp. Lốp của một ô tô đang tăng tốc là một trường hợp khác.
+4. Có. Một cái hộp mà bạn thả lên một băng chuyền đang chạy sẽ nhanh dần: lực ma sát của băng chuyền thực hiện công dương lên hộp. Một ô tô đang tăng tốc thì khác. Mặt đường đẩy lốp tại chỗ lốp không trượt, nên lực ma sát này không thực hiện công, và năng lượng đến từ nhiên liệu (@sec:energy-of-systems).
 :::
 
 ::: answer chk:energy-diagrams
@@ -59,7 +59,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:energy-of-systems
-1. Không. Hai tay cô đẩy vào bức tường, và bức tường không dịch chuyển. Động năng của cô đến từ năng lượng hóa học trong các cơ của cô.
+1. Không. Hai tay cô đẩy vào bức tường, và bức tường không dịch chuyển. Động năng của cô đến từ năng lượng hoá học trong các cơ của cô.
 2. Khối tâm đứng yên, nên $K_\mathrm{cm} = 0$ và $K_\text{rel} = K = 2 \times \tfrac12 \times 2{,}0 \times 3{,}0^2\,\mathrm{J} = 18\,\mathrm{J}$. Một va chạm có thể biến cả 18 J thành nội năng, nếu hai quả bóng dính vào nhau và dừng lại.
 3. Trọng lượng, lực của ghế lên mông và lực của sàn lên bàn chân. Các điểm mà ghế và sàn đẩy lên không dịch chuyển, nên các lực này không thực hiện công. Trọng lượng thực hiện công âm, $-mg\,\Delta y$, khi khối tâm đi lên.
 4. Không có ngoại lực nào tác dụng lên hệ đó, nên $W_\text{ext} = 0$. Thế năng giảm, còn động năng của vật và nội năng của vật và mặt dốc tăng, với $\Delta K + \Delta U + \Delta E_\text{int} = 0$.

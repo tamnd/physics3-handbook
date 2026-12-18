@@ -40,6 +40,6 @@ def paths(c):
     c.helper((B[0] + 0.9, A[1]), (A[0] + 0.2, A[1]))
     c.helper((B[0] + 0.9, B[1]), (B[0] + 0.2, B[1]))
     c.brace((B[0] + 0.9, A[1]), (B[0] + 0.9, B[1]), r"y_A - y_B")
-    c.label(wavy(0.12), r"\text{path 2}", pos="above", size="footnotesize")
+    c.label(wavy(0.26), r"\text{path 2}", pos="above", size="footnotesize")
     c.label(((A[0] + B[0]) * 0.55, A[1] + (B[1] - A[1]) * 0.55), r"\text{path 1}", pos="above right",
             size="footnotesize")

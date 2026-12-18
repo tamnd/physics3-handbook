@@ -1,7 +1,7 @@
 ---
 title: Lực thế và thế năng
 source: content/M1-mechanics/06-work-and-energy/03-conservative-forces.md
-source_hash: "1a832e70"
+source_hash: "e2e5929f"
 translator: agent:m1ch06
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Hai cách phát biểu này nói cùng một điều. Lấy hai đường đi t�
 Phép thử đường đi kín. (a) Hai đường đi từ A đến B tạo thành một vòng kín. Khi lực là lực thế, công trên đường 1 bằng công trên đường 2, và công trên vòng kín bằng không. (b) Lực ma sát trên một vòng kín: mỗi đoạn của vòng cho một công âm, nên tổng không thể bằng không.
 :::
 
-Trọng lực gần mặt đất vượt qua phép thử: theo @eq:work-gravity, công của nó trên một vòng kín bằng $-mg$ nhân với tổng độ biến thiên độ cao, mà tổng này bằng không. Lực đàn hồi của lò xo $F_x = -kx$ cũng vượt qua: công của nó từ $x_A$ đến $x_B$ là $-\tfrac12 k(x_B^2 - x_A^2)$ và chỉ phụ thuộc vào hai điểm đầu và cuối. Lực ma sát trượt không vượt qua, vì nó luôn hướng ngược chiều chuyển động. Mọi lực phụ thuộc vào vận tốc, như lực cản của không khí, cũng không vượt qua. Phản lực pháp tuyến của một mặt cố định là một trường hợp đặc biệt. Nó vuông góc với chuyển động và hoàn toàn không thực hiện công, nên nó không có mặt trong bảng cân đối năng lượng.
+Trọng lực gần mặt đất vượt qua phép thử: theo @eq:work-gravity, công của nó trên một vòng kín bằng $-mg$ nhân với tổng độ biến thiên độ cao, mà tổng này bằng không. Lực đàn hồi của lò xo $F_x = -kx$ cũng vượt qua: công của nó từ $x_A$ đến $x_B$ là $-\tfrac12 k(x_B^2 - x_A^2)$ và chỉ phụ thuộc vào hai điểm đầu và cuối. Lực ma sát trượt không vượt qua, vì nó luôn hướng ngược chiều chuyển động. Lực cản của không khí cũng không vượt qua, vì cùng lí do đó. Phản lực pháp tuyến của một mặt cố định là một trường hợp đặc biệt. Nó vuông góc với chuyển động và hoàn toàn không thực hiện công, nên nó không có mặt trong bảng cân đối năng lượng.
 
 ::: example ex:loop-test (Hai trường lực trong mặt phẳng)
 Tìm công của lực $\mathbf{F}_1 = c\,(y, x)$ và của lực $\mathbf{F}_2 = c\,(-y, x)$, với $c = 1\,\mathrm{N/m}$, trên đường tròn bán kính $R = 1\,\mathrm{m}$ tâm tại gốc toạ độ, đi một vòng ngược chiều kim đồng hồ.
@@ -92,7 +92,7 @@ Bây giờ ta có thể hoàn tất @ex:loop-test. Lực $\mathbf{F}_1 = c\,(y, 
 
 ## Phép thử không cần vòng kín: rot (curl)
 
-Bạn không thể kiểm tra lần lượt từng vòng kín. Có một phép thử cục bộ. Lấy một vòng kín hình vuông nhỏ có các cạnh $\mathrm{d}x$ và $\mathrm{d}y$ trong mặt phẳng. Công của $\mathbf{F}$ trên vòng đó bằng $\left(\partial F_y/\partial x - \partial F_x/\partial y\right)\mathrm{d}x\,\mathrm{d}y$, điều mà bạn có thể chứng minh bằng cách cộng công trên bốn cạnh. Tổ hợp này là thành phần $z$ của rot của $\mathbf{F}$, kí hiệu $\nabla\times\mathbf{F}$. Với $\mathbf{F}_1$, nó bằng $c - c = 0$. Với $\mathbf{F}_2$, nó bằng $c - (-c) = 2c$. Nhân $2c$ với diện tích $\pi R^2$ của hình tròn, bạn được đúng $2\pi\,\mathrm{J}$ của @ex:loop-test. Định lí đứng sau điều này nằm trong math3:N2, Chương 15: trên một miền không có lỗ thủng, một lực có rot bằng không ở mọi nơi thì có thế năng, và do đó là lực thế. @fig:field-arrows-curl cho thấy hai trường lực. @exr:curl-free-potential yêu cầu bạn chứng minh định lí đó trong mặt phẳng.
+Bạn không thể kiểm tra lần lượt từng vòng kín. Có một phép thử cục bộ. Lấy một vòng kín hình vuông nhỏ có các cạnh $\mathrm{d}x$ và $\mathrm{d}y$ trong mặt phẳng. Đi quanh vòng đó ngược chiều kim đồng hồ và cộng công trên bốn cạnh. Cạnh dưới cho $F_x(x, y)\,\mathrm{d}x$, còn cạnh trên, đi theo chiều ngược lại, cho $-F_x(x, y + \mathrm{d}y)\,\mathrm{d}x$. Gộp lại, hai cạnh này cho $-(\partial F_x/\partial y)\,\mathrm{d}y\,\mathrm{d}x$. Tương tự, cạnh phải và cạnh trái cho $(\partial F_y/\partial x)\,\mathrm{d}x\,\mathrm{d}y$. Vậy công của $\mathbf{F}$ trên hình vuông là $\left(\partial F_y/\partial x - \partial F_x/\partial y\right)\mathrm{d}x\,\mathrm{d}y$. Tổ hợp này là thành phần $z$ của rot của $\mathbf{F}$, kí hiệu $\nabla\times\mathbf{F}$. Với $\mathbf{F}_1$, nó bằng $c - c = 0$. Với $\mathbf{F}_2$, nó bằng $c - (-c) = 2c$. Nhân $2c$ với diện tích $\pi R^2$ của hình tròn, bạn được đúng $2\pi\,\mathrm{J}$ của @ex:loop-test. Định lí đứng sau điều này nằm trong math3:N2, Chương 15: trên một miền không có lỗ thủng, một lực có rot bằng không ở mọi nơi thì có thế năng, và do đó là lực thế. @fig:field-arrows-curl cho thấy hai trường lực. @exr:curl-free-potential yêu cầu bạn chứng minh định lí đó trong mặt phẳng.
 
 ::: figure fig:field-arrows-curl {fig=m1-06-field-arrows-curl width=1}
 Hai trường lực trong mặt phẳng. (a) $\mathbf{F}_1 = c\,(y, x)$ có rot bằng không và là lực thế; các đường cong mảnh là các đường trên đó $U = -cxy$ không đổi, và các mũi tên cắt chúng theo góc vuông. (b) $\mathbf{F}_2 = c\,(-y, x)$ xoay quanh gốc toạ độ. Rot của nó bằng $2c$ ở mọi nơi, và công của nó trên đường tròn khác không.

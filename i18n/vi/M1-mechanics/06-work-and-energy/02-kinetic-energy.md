@@ -1,7 +1,7 @@
 ---
 title: Động năng
 source: content/M1-mechanics/06-work-and-energy/02-kinetic-energy.md
-source_hash: "5e71cb86"
+source_hash: "da4a9d73"
 translator: agent:m1ch06
 reviewed_by: ""
 ---
@@ -25,17 +25,17 @@ Mỗi phần công toàn phần bằng độ biến thiên của $\tfrac12 mv^2$
 :::
 
 ::: theorem thm:work-energy (Định lí động năng)
-Công toàn phần thực hiện lên một vật giữa hai điểm trên đường đi của nó bằng độ biến thiên động năng của vật:
+Công toàn phần thực hiện lên một chất điểm, tức là một vật chuyển động như một điểm, giữa hai điểm trên đường đi của nó bằng độ biến thiên động năng của vật:
 $$ W_\text{net} = \Delta K = \tfrac12 m v_B^2 - \tfrac12 m v_A^2 . $$ {#eq:work-energy}
 :::
 
-Ta gọi @thm:work-energy là **định lí động năng**. @fig:work-energy-derivation cho thấy ý tưởng của chứng minh. Chỉ phần hợp lực dọc theo vận tốc thực hiện công, và chỉ phần đó làm thay đổi tốc độ. Phần vuông góc với vận tốc làm vật đổi hướng, như trong chuyển động tròn ở Chương 3, nhưng giữ nguyên $v$ và $K$. Định lí này không chứa vật lí mới. Nó chính là định luật 2 Newton, được lấy tích phân dọc theo đường đi.
+Ta gọi @thm:work-energy là **định lí động năng**. Phép suy luận dùng một vận tốc $\mathbf{v}$ cho cả vật, nên định lí đúng cho một chất điểm. Một ô tô hay một người có các bộ phận chuyển động khác nhau cần dạng của @sec:energy-of-systems. @fig:work-energy-derivation cho thấy ý tưởng của chứng minh. Chỉ phần hợp lực dọc theo vận tốc thực hiện công, và chỉ phần đó làm thay đổi tốc độ. Phần vuông góc với vận tốc làm vật đổi hướng, như trong chuyển động tròn ở Chương 2, nhưng giữ nguyên $v$ và $K$. Định lí này không chứa vật lí mới. Nó chính là định luật 2 Newton, được lấy tích phân dọc theo đường đi.
 
 ::: figure fig:work-energy-derivation {fig=m1-06-work-energy-derivation width=0.9}
 Hợp lực tác dụng lên một vật chuyển động theo đường cong, được tách thành một phần dọc theo vận tốc và một phần vuông góc với vận tốc. Phần dọc theo $\mathbf{v}$ làm thay đổi tốc độ và thực hiện công. Phần vuông góc làm cong đường đi và không thực hiện công.
 :::
 
-Định lí này hữu ích vì nó bỏ qua thời gian. Định luật II cho gia tốc, và bạn phải lấy tích phân hai lần mới biết vật ở đâu và đi nhanh bao nhiêu. Khi bạn biết các lực dưới dạng hàm của vị trí, định lí động năng cho tốc độ tại mỗi điểm chỉ trong một bước. Bạn mất thông tin về thời điểm vật đến đó, nhưng thường thì bạn không cần thông tin này.
+Định lí này hữu ích vì nó bỏ qua thời gian. Định luật 2 Newton cho gia tốc, và bạn phải lấy tích phân hai lần mới biết vật ở đâu và đi nhanh bao nhiêu. Khi bạn biết các lực dưới dạng hàm của vị trí, định lí động năng cho tốc độ tại mỗi điểm chỉ trong một bước. Bạn mất thông tin về thời điểm vật đến đó, nhưng thường thì bạn không cần thông tin này.
 
 Động năng có ba tính chất cần ghi nhớ. Nó không bao giờ âm. Nó không phụ thuộc vào hướng chuyển động, chỉ phụ thuộc vào tốc độ. Và nó phụ thuộc vào hệ quy chiếu. Một cái cốc nằm yên trên bàn trong một toa tàu đang chạy có động năng bằng không trong hệ quy chiếu gắn với tàu, nhưng có động năng lớn đối với một người đứng trên sân ga. Công thực hiện lên cái cốc cũng phụ thuộc vào hệ quy chiếu theo cùng cách đó, nên định lí đúng trong mọi hệ quy chiếu quán tính.
 
@@ -47,7 +47,7 @@ Một hòn đá rơi từ trạng thái nghỉ qua độ cao $h = 20\,\mathrm{m}
 *Lời giải.* Chỉ có trọng lượng tác dụng. Theo @eq:work-gravity, công của trọng lượng là $W_g = -mg\,\Delta y = mgh$. Định lí động năng cho $mgh = \tfrac12 mv^2 - 0$, nên
 $$ v = \sqrt{2gh} = \sqrt{2 \times 9.81 \times 20}\,\mathrm{m/s} = 19.8\,\mathrm{m/s} . $$
 
-*Kiểm tra.* Khối lượng bị triệt tiêu, đúng như các thí nghiệm của Galileo đòi hỏi. Cùng kết quả này cũng suy ra từ phương trình của chuyển động có gia tốc không đổi $v^2 = v_0^2 + 2a\Delta x$ ở Chương 2, vốn chính là định lí động năng cho một lực không đổi.
+*Kiểm tra.* Khối lượng bị triệt tiêu, đúng như các thí nghiệm của Galileo đòi hỏi. Cùng kết quả này cũng suy ra từ phương trình của chuyển động có gia tốc không đổi $v^2 = v_0^2 + 2a\Delta x$ ở Chương 1, vốn chính là định lí động năng cho một lực không đổi.
 :::
 
 ## Quãng đường phanh

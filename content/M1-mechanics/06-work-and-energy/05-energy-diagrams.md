@@ -83,7 +83,7 @@ The term in $r^{-12}$ is a steep wall: the atoms repel when their electron cloud
 ::: example ex:lennard-jones-frequency (The vibration of an argon molecule)
 Two argon atoms, each of mass $m = 6.63 \times 10^{-26}\,\mathrm{kg}$, form a weak molecule in the potential of @mod:lennard-jones. Find the bond length, the spring constant $U''(r_0)$ of the bond and the angular frequency of small vibrations.
 
-*Solution.* The bond length is $r_0 = 2^{1/6} \times 0.34\,\mathrm{nm} = 0.38\,\mathrm{nm}$. Differentiate @eq:lennard-jones twice and put $r = r_0$:
+*Solution.* The bond length is $r_0 = 2^{1/6} \times 0.34\,\mathrm{nm} = 0.38\,\mathrm{nm}$. Differentiate @eq:lennard-jones twice: $U''(r) = 4\varepsilon\left(156\,\sigma^{12}/r^{14} - 42\,\sigma^6/r^8\right)$. At $r_0$, $(\sigma/r_0)^6 = \tfrac12$ and $(\sigma/r_0)^{12} = \tfrac14$, so $U''(r_0) = (4\varepsilon/r_0^2)(39 - 21) = 72\,\varepsilon/r_0^2$. With $r_0^2 = 2^{1/3}\sigma^2$,
 $$ U''(r_0) = \frac{72\,\varepsilon}{2^{1/3}\sigma^2} = 57.1\,\frac{\varepsilon}{\sigma^2} = 0.82\,\mathrm{N/m} . $$
 Both atoms move. Chapter 7 shows that their distance then changes as for one body with half the mass of an atom, $m/2 = 3.32 \times 10^{-26}\,\mathrm{kg}$. @eq:small-oscillation gives
 $$ \omega = \sqrt{\frac{0.82\,\mathrm{N/m}}{3.32 \times 10^{-26}\,\mathrm{kg}}} = 5.0 \times 10^{12}\,\mathrm{rad/s} , $$
@@ -105,7 +105,7 @@ $$ T = 2\int_{x_1}^{x_2} \frac{\mathrm{d}x}{\sqrt{2\,(E - U(x))/m}} . $$ {#eq:pe
 
 At the turning points the denominator is zero, but the integral is finite: near a turning point $E - U$ grows in proportion to the distance from it, and $\int \mathrm{d}u/\sqrt{u}$ converges. A program that computes the integral must still treat the ends with care, for example by a change of variable that removes the square root. For a spring, $U = \tfrac12 kx^2$ and $E = \tfrac12 kA^2$, and @eq:period-integral gives
 $$ T = 2\sqrt{\frac{m}{k}}\int_{-A}^{A}\frac{\mathrm{d}x}{\sqrt{A^2 - x^2}} = 2\pi\sqrt{\frac{m}{k}} , $$
-the same for every amplitude $A$. In any other well the period depends on the amplitude. A pendulum of length $L$ is such a case, with the angle $\theta$ in place of $x$ and $U = mgL(1 - \cos\theta)$. The same steps give
+the same for every amplitude $A$. In most other wells the period depends on the amplitude. A pendulum of length $L$ is such a case. Its kinetic energy is $\tfrac12 mL^2\dot\theta^2$, so the angle $\theta$ takes the place of $x$, $mL^2$ takes the place of $m$, and $U = mgL(1 - \cos\theta)$. The same steps give
 $$ T = 4\sqrt{\frac{L}{2g}}\int_0^{\theta_0}\frac{\mathrm{d}\theta}{\sqrt{\cos\theta - \cos\theta_0}} , $$
 where $\theta_0$ is the amplitude. @fig:quadrature-period plots this integral. At $30^\circ$ the period is 1.7 percent longer than $2\pi\sqrt{L/g}$, and at $90^\circ$ it is 18 percent longer.
 
@@ -113,7 +113,7 @@ where $\theta_0$ is the amplitude. @fig:quadrature-period plots this integral. A
 The period of a pendulum, in units of the small-amplitude period $2\pi\sqrt{L/g}$, against its amplitude, from the integral of @eq:period-integral. The horizontal line is the spring, whose period does not depend on the amplitude. The pendulum well is wider than its parabola, so a larger swing takes longer.
 :::
 
-The same integral, along the length of a track, answers the first question of "Predict". Both blocks have the speed $v = \sqrt{v_A^2 + 2g(y_A - y)}$ at the height $y$, and the time is $\int \mathrm{d}s/v$ along each track. The curved track is longer, but its block reaches a high speed early, and for a dip of enough depth the integral is smaller.
+The same integral, along the length of a track, answers the first question of "Predict". Both blocks have the speed $v = \sqrt{v_A^2 + 2g(y_A - y)}$ at the height $y$, and the time is $\int \mathrm{d}s/v$ along each track. The curved track is longer, but its block reaches a high speed early. For the dip of @fig:predict-two-tracks the integral is smaller, so its block arrives first. A much deeper dip makes the path so long that the integral grows again.
 
 ::: check chk:energy-diagrams
 1. In @fig:energy-diagram-general, a body has the energy $E_1$. Where is its speed largest? Where is the force on it largest?

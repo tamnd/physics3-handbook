@@ -1,7 +1,7 @@
 ---
 title: Công
 source: content/M1-mechanics/06-work-and-energy/01-work.md
-source_hash: "d7684f96"
+source_hash: "cb0d28a0"
 translator: agent:m1ch06
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ trong đó $\theta$ là góc giữa $\mathbf{F}$ và $\Delta\mathbf{r}$. Đơn v
 
 Hai dạng của @eq:work-constant nói cùng một điều. Tích vô hướng trong math3:S23, Chương 3, bằng độ dài của một vectơ nhân với độ dài cái bóng của vectơ kia trên nó. Vậy $W$ bằng độ lớn của độ dịch chuyển nhân với phần $F\cos\theta$ của lực dọc theo độ dịch chuyển, hoặc bằng độ lớn của lực nhân với phần của độ dịch chuyển dọc theo lực. Theo các thành phần, $W = F_x\Delta x + F_y\Delta y + F_z\Delta z$.
 
-Công là một số, không phải một vectơ, và công có dấu. @fig:work-sign cho thấy ba trường hợp. Khi lực có một phần dọc theo chuyển động ($\theta < 90^\circ$), công dương và lực làm vật nhanh lên. Khi lực vuông góc với chuyển động, công bằng không: lực có thể làm vật đổi hướng nhưng không làm thay đổi tốc độ của vật. Khi lực có một phần ngược chiều chuyển động ($\theta > 90^\circ$), công âm và lực làm vật chậm lại. @sec:kinetic-energy làm cho hai cụm từ “nhanh lên” và “chậm lại” trở nên chính xác.
+Công là một số, không phải một vectơ, và công có dấu. @fig:work-sign cho thấy ba trường hợp. Khi lực có một phần dọc theo chuyển động ($\theta < 90^\circ$), công dương: lực có xu hướng làm vật nhanh lên. Khi lực vuông góc với chuyển động, công bằng không: lực có thể làm vật đổi hướng nhưng không làm thay đổi tốc độ của vật. Khi lực có một phần ngược chiều chuyển động ($\theta > 90^\circ$), công âm: lực có xu hướng làm vật chậm lại. Vật có nhanh lên hay không còn tùy vào tất cả các lực cùng tác dụng. Trong @ex:sledge-work dưới đây, dây kéo thực hiện công dương, nhưng xe trượt vẫn giữ nguyên tốc độ. @sec:kinetic-energy làm cho điều này trở nên chính xác.
 
 ::: figure fig:work-sign {fig=m1-06-work-sign width=1}
 Dấu của công. (a) Một lực có một phần dọc theo độ dịch chuyển thực hiện công dương. (b) Một lực vuông góc với độ dịch chuyển không thực hiện công. (c) Một lực có một phần ngược chiều độ dịch chuyển thực hiện công âm.
@@ -56,7 +56,7 @@ $$ W = \int_{x_A}^{x_B} F_x(x)\,\mathrm{d}x , $$ {#eq:work-one-dimension}
 và công là diện tích có dấu dưới đồ thị của $F_x$ theo $x$, như @fig:force-distance-area cho thấy. Phần diện tích phía trên trục được tính là dương, phần phía dưới trục được tính là âm.
 
 ::: figure fig:force-distance-area {fig=m1-06-force-distance-area width=1}
-(a) Công của một lực thay đổi dọc theo trục $x$ là diện tích dưới đồ thị của $F_x(x)$. Các dải mảnh là các số hạng $F_x\,\Delta x$ của tổng. (b) Lực $kx$ của bàn tay kéo giãn một lò xo có $k = 200\,\mathrm{N/m}$ là một đường thẳng. Công mà bàn tay thực hiện từ 0,10 m đến 0,30 m là diện tích của hình thang được tô đậm, bằng 8,0 J.
+(a) Công của một lực thay đổi dọc theo trục $x$ là diện tích dưới đồ thị của $F_x(x)$. Các dải mảnh là các số hạng $F_x\,\Delta x$ của tổng. (b) Lực $kx$ của bàn tay kéo dãn một lò xo có $k = 200\,\mathrm{N/m}$ là một đường thẳng. Công mà bàn tay thực hiện từ 0,10 m đến 0,30 m là diện tích của hình thang được tô đậm, bằng 8,0 J.
 :::
 
 ::: example ex:spring-work (Công để kéo dãn một lò xo)

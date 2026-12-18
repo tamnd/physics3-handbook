@@ -40,7 +40,7 @@ def energy(c):
     force(c, ctr, (0, -1.0), r"\mathbf{F}_g", pos="right")
     for x in (0.9, 2.3):
         force(c, (x, 0.0), (0, 0.65))
-    c.label((0.9, 0.65), r"\mathbf{F}_N", pos="above", color="accent")
+    c.label((0.9, 0.4), r"\mathbf{F}_N", pos="right", color="accent")
     c.arrow((0.4, 1.4), (1.2, 1.4), color="muted", width=style.VECTOR, label=r"\mathbf{v}", pos="right")
     c.text((-0.2, 3.6), "(a)", pos="right")
     f = Frame(c, (0, 1.0), (-100, 800), (4.6, 0, 9.4, 3.3))

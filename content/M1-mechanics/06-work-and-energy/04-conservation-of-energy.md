@@ -29,7 +29,7 @@ We call @thm:conservation-of-mechanical-energy the law of **conservation of mech
 A car on a roller coaster track, at five points. The bars show the kinetic energy $K$, the potential energy $U$ and the internal energy that friction makes, each as a share of the mechanical energy at the start. Here a weak friction takes 12 percent of the energy over the whole track. Without friction the sum of $K$ and $U$ is the same at every point. On the site you move the car along the track and set the friction.
 :::
 
-The theorem answers the second question of "Predict". The two blocks start with the same $K$ and the same $U$, and they end at the same height, so they have the same speed at B. The first question needs more than the energy. On the curved track the block drops lower early, so it is faster at every point on the way. It covers a longer path, but at a higher speed, and for a track that dips well below the straight line it arrives first. Energy tells you the speed at each point. It does not tell you the time, unless you add up the time on each piece of the path, as @sec:energy-diagrams does.
+The theorem answers the second question of "Predict". The two blocks start with the same $K$ and the same $U$, and they end at the same height, so they have the same speed at B. The first question needs more than the energy. On the curved track the block drops lower early, so it is faster at every point on the way. It covers a longer path, but at a higher speed. For the tracks of @fig:predict-two-tracks the curved one wins. A dip that goes much lower makes the path so long that its block arrives later again. Energy tells you the speed at each point. It does not tell you the time, unless you add up the time on each piece of the path, as @sec:energy-diagrams does.
 
 ::: example ex:frictionless-track (The speed at the bottom of a track)
 A coaster car crosses the top of the lift hill at 45 m above the ground with a speed of 3.0 m/s. It runs down to the lowest point of the track, 2.0 m above the ground. Ignore friction and the air. How fast does it go there?
@@ -44,7 +44,7 @@ $$ v_B = \sqrt{v_A^2 + 2g(y_A - y_B)} = \sqrt{3.0^2 + 2 \times 9.81 \times 43}\,
 
 ## The loop
 
-A coaster car or a small block slides around a vertical loop of radius $R$, as in @fig:loop-least-height. At the top of the loop the car is upside down. Both the weight and the normal force of the track point down, toward the centre. The car moves in a circle, so the net force toward the centre must be $mv^2/R$ (Chapter 3):
+A coaster car or a small block slides around a vertical loop of radius $R$, as in @fig:loop-least-height. At the top of the loop the car is upside down. Both the weight and the normal force of the track point down, toward the centre. The car moves in a circle, so the net force toward the centre must be $mv^2/R$ (Chapter 4):
 $$ F_N + mg = \frac{mv^2}{R} . $$
 The track can push but not pull, so $F_N \ge 0$. The car stays on the track only if $v^2 \ge gR$ at the top. Energy tells you how high the start must be to give that speed.
 
