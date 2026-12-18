@@ -144,9 +144,9 @@ symbols:
     concept: normal-force
     volume: M1/04-everyday-forces
     local: false
-  - latex: \mathbf{f}; f_s, f_k
+  - latex: \mathbf{F}_f; F_{f,s}, F_{f,k}
     macro: ""
-    meaning: friction force; static and kinetic
+    meaning: friction force; static and kinetic. f stays the frequency
     concept: ""
     volume: M1/04-everyday-forces
     local: false
