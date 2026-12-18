@@ -1,0 +1,5 @@
+# The labels of figs/M1/m1-09-skater-energy.py in Vietnamese.
+'$\omega\ (\mathrm{rad/s})$': '$\omega\ (\mathrm{rad/s})$'
+'$9.4$': '$9{,}4$'
+'$27.5$': '$27{,}5$'
+'Two graphs against the moment of inertia, 0.5 to 4 kilogram square metres, at a fixed angular momentum. Left: the angular velocity L over I falls along a curve; the points at 3.5 and 1.2 are marked at 9.4 and 27.5 radians per second. Right: the kinetic energy L squared over 2 I falls along a similar curve; the points are marked at 155 and 453 joules, and a brace between them is labelled W = 298 J.': 'Hai đồ thị theo mômen quán tính, từ 0,5 đến 4 kilôgam mét vuông, ở mômen động lượng không đổi. Hình trái: vận tốc góc L chia I giảm theo một đường cong; các điểm tại 3,5 và 1,2 được đánh dấu ở 9,4 và 27,5 radian trên giây. Hình phải: động năng L bình phương chia 2 I giảm theo một đường cong tương tự; các điểm được đánh dấu ở 155 và 453 jun, và một dấu ngoặc giữa chúng được ghi W = 298 J.'

@@ -491,6 +491,20 @@ entries:
     home: M1
     source: university textbooks
     note: momen động lượng is also in use
+  - en: angular momentum theorem
+    vi: định lí mômen động lượng
+    home: M1
+    source: university textbooks
+    note: dL/dt = τ; định lí biến thiên mômen động lượng in full
+  - en: orbital angular momentum
+    vi: mômen động lượng quỹ đạo
+    home: M1
+    source: university textbooks
+  - en: spin angular momentum
+    vi: mômen động lượng riêng
+    home: M1
+    source: university textbooks
+    note: of a body about its centre of mass; mômen động lượng spin is used for particles in quantum mechanics
   - en: precession
     vi: tuế sai
     home: M1

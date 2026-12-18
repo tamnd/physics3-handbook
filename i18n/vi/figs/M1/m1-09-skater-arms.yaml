@@ -1,0 +1,9 @@
+# The labels of figs/M1/m1-09-skater-arms.py in Vietnamese.
+'(a)~arms out': '(a)~dang tay'
+'(b)~arms in': '(b)~thu tay'
+'$\omega\ (\mathrm{rad/s})$': '$\omega\ (\mathrm{rad/s})$'
+'(c)~the angular velocity': '(c)~vận tốc góc'
+'$0.5$': '$0{,}5$'
+'$1.5$': '$1{,}5$'
+'$2.5$': '$2{,}5$'
+'Three panels. Left and middle: a skater seen from above, a round body and head, first with the arms straight out to the sides and then with the arms folded in; a curved arrow round each shows the turn, thicker when the arms are in. Right: a graph against time, 0 to 2.5 seconds. The angular velocity is 9.4 radians per second until 1.0 second, rises during half a second and stays at 27.5 radians per second. A grey line at 33.0 for I omega stays flat all the time.': 'Ba hình. Hình trái và hình giữa: một vận động viên trượt băng nhìn từ trên xuống, thân và đầu hình tròn, lúc đầu hai tay dang thẳng sang hai bên rồi sau đó khoanh tay vào; một mũi tên cong quanh mỗi hình chỉ chuyển động quay, dày hơn khi thu tay. Hình phải: đồ thị theo thời gian, từ 0 đến 2,5 giây. Vận tốc góc là 9,4 radian trên giây cho đến 1,0 giây, tăng trong nửa giây rồi giữ ở 27,5 radian trên giây. Một đường xám ở mức 33,0 ứng với I omega nằm ngang suốt thời gian.'

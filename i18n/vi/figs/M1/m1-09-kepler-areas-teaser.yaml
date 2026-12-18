@@ -1,0 +1,5 @@
+# The labels of figs/M1/m1-09-kepler-areas-teaser.py in Vietnamese.
+'Sun': 'Mặt Trời'
+'$r_\mathrm{a} = 35.3\ \mathrm{au}$': '$r_\mathrm{a} = 35{,}3\ \mathrm{au}$'
+'$r_\mathrm{p} = 0.575\ \mathrm{au}$': '$r_\mathrm{p} = 0{,}575\ \mathrm{au}$'
+'A long thin ellipse, about four times longer than it is wide, with the Sun near its right end. Lines from the Sun to twelve points on the ellipse cut it into twelve sectors, shaded in turn. Far from the Sun, at the left end, the sectors are long and thin; near the Sun the points are far apart and the sectors are short and wide. The distances 0.575 au and 35.3 au are marked.': 'Một elip dài và mảnh, chiều dài khoảng bốn lần chiều rộng, Mặt Trời ở gần đầu phải. Các đoạn thẳng từ Mặt Trời đến mười hai điểm trên elip chia nó thành mười hai hình quạt, tô đậm xen kẽ. Xa Mặt Trời, ở đầu trái, các hình quạt dài và mảnh; gần Mặt Trời các điểm cách xa nhau và các hình quạt ngắn và rộng. Các khoảng cách 0,575 au và 35,3 au được ghi.'

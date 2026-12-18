@@ -610,31 +610,34 @@
   prerequisites: [angular-velocity, static-friction]
 - id: torque-angular-momentum-theorem
   term:
-    en: rate of change of angular momentum
-  home: M1/09-angular-momentum
+    en: angular momentum theorem
+    vi: định lí mômen động lượng
+  home: M1/09-angular-momentum/01-angular-momentum-of-a-particle
   prerequisites: [angular-momentum, torque]
 - id: conservation-of-angular-momentum
   term:
     en: conservation of angular momentum
     vi: bảo toàn mômen động lượng
-  home: M1/09-angular-momentum
+  home: M1/09-angular-momentum/02-conservation-of-angular-momentum
   prerequisites: [angular-momentum]
   first_met: S15
 - id: spin-angular-momentum
   term:
     en: spin angular momentum
-  home: M1/09-angular-momentum
+    vi: mômen động lượng riêng
+  home: M1/09-angular-momentum/02-conservation-of-angular-momentum
   prerequisites: [angular-momentum, centre-of-mass]
 - id: orbital-angular-momentum
   term:
     en: orbital angular momentum
-  home: M1/09-angular-momentum
+    vi: mômen động lượng quỹ đạo
+  home: M1/09-angular-momentum/02-conservation-of-angular-momentum
   prerequisites: [angular-momentum, centre-of-mass]
 - id: precession
   term:
     en: precession
     vi: tuế sai
-  home: M1/09-angular-momentum
+  home: M1/09-angular-momentum/04-precession
   prerequisites: [torque-angular-momentum-theorem]
 - id: gyroscope
   term:
@@ -642,17 +645,17 @@
     vi: con quay hồi chuyển
   forms:
     en: [gyroscopes]
-  home: M1/09-angular-momentum
+  home: M1/09-angular-momentum/04-precession
   prerequisites: [precession]
 - id: nutation
   term:
     en: nutation
-  home: M1/09-angular-momentum
+  home: M1/09-angular-momentum/04-precession
   prerequisites: [precession]
 - id: length-of-day
   term:
     en: length of the day
-  home: M1/09-angular-momentum
+  home: M1/09-angular-momentum/06-length-of-the-day
   prerequisites: [conservation-of-angular-momentum]
 - id: static-equilibrium
   term:
@@ -846,7 +849,7 @@
   term:
     en: angular momentum
     vi: mômen động lượng
-  home: M1/09-angular-momentum
+  home: M1/09-angular-momentum/01-angular-momentum-of-a-particle
   prerequisites: [momentum]
 - id: universal-gravitation
   term:

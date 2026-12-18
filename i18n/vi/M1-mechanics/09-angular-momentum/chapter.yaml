@@ -1,0 +1,11 @@
+title: Mômen động lượng
+budget: 32
+concepts: [angular-momentum, torque-angular-momentum-theorem, conservation-of-angular-momentum, orbital-angular-momentum, spin-angular-momentum]
+figures: [m1-09-opening-chair-gyro, m1-09-predict-wheel, m1-09-l-of-a-particle, m1-09-l-straight-line, m1-09-area-swept, m1-09-torque-changes-l, m1-09-kepler-areas-teaser, m1-09-internal-forces-central, m1-09-l-orbital-and-spin, m1-09-skater-arms, m1-09-diver-tuck, m1-09-skater-energy, m1-09-bullet-rod, m1-09-turntable-walker, m1-09-chair-lab-setup, m1-09-chair-lab-omega, m1-09-chair-lab-ratios, m1-09-exr-l-two-points, m1-09-exr-puck-hole, m1-09-exr-disc-drop, m1-09-exr-merry-go-round, m1-09-exr-rod-hit-end, m1-09-exr-helicopter-tail]
+sims: []
+data: []
+sources: [kleppner2014, morin2008, feynman1963, ling2016, kepler1609, newton1999, sbdb2026, yoder1995]
+source: content/M1-mechanics/09-angular-momentum/chapter.yaml
+source_hash: "ea146299"
+translator: agent:m1ch09
+reviewed_by: ""

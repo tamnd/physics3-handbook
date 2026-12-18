@@ -1,0 +1,8 @@
+# The labels of figs/M1/m1-09-opening-chair-gyro.py in Vietnamese.
+'(a)~arms out': '(a)~dang tay'
+'(b)~arms in': '(b)~thu tay'
+'$\omega_z\ (\mathrm{rad/s})$': '$\omega_z\ (\mathrm{rad/s})$'
+'(c)~the record of the gyroscope': '(c)~số liệu của con quay hồi chuyển'
+'$1.9$': '$1{,}9$'
+'$4.4$': '$4{,}4$'
+'Three panels. Left: a person on a swivel chair, seen from the front, holds a bottle of water in each hand with the arms straight out; a curved arrow shows the slow turn. Middle: the same person with the bottles pulled in to the chest; the curved arrow is drawn thicker for a fast turn. Right: a graph of the spin rate from the gyroscope against time, 0 to 7 seconds. The rate falls slowly from 2.0 to 1.9 radians per second, jumps to 4.4 radians per second between 4.0 and 4.4 seconds, and then falls slowly again.': 'Ba hình. Hình trái: một người trên ghế xoay, nhìn từ phía trước, mỗi tay cầm một chai nước, hai tay dang thẳng; một mũi tên cong chỉ chuyển động quay chậm. Hình giữa: cùng người đó kéo các chai sát vào ngực; mũi tên cong được vẽ dày hơn để chỉ chuyển động quay nhanh. Hình phải: đồ thị tốc độ quay đo bằng con quay hồi chuyển theo thời gian, từ 0 đến 7 giây. Tốc độ giảm chậm từ 2,0 xuống 1,9 radian trên giây, nhảy lên 4,4 radian trên giây trong khoảng từ 4,0 đến 4,4 giây, rồi lại giảm chậm.'

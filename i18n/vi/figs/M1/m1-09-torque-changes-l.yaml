@@ -1,0 +1,5 @@
+# The labels of figs/M1/m1-09-torque-changes-l.py in Vietnamese.
+'(a)~along L: L grows': '(a)~cùng chiều L: L tăng'
+'(b)~against L: L shrinks': '(b)~ngược chiều L: L giảm'
+'(c)~across L: L turns': '(c)~vuông góc với L: L quay'
+'Three vector drawings. Left: an arrow L points up, and a short arrow tau dt continues it upward; the new L is longer. Middle: the short arrow tau dt points down, beside the tip of L; the new L is shorter. Right: the short arrow tau dt points to the right at the tip of L; the new L, dashed, is tilted to the right and has the same length, its tip on a dashed arc.': 'Ba hình vectơ. Hình trái: một mũi tên L hướng lên, và một mũi tên ngắn tau dt nối tiếp nó lên trên; L mới dài hơn. Hình giữa: mũi tên ngắn tau dt hướng xuống, cạnh đầu mút của L; L mới ngắn hơn. Hình phải: mũi tên ngắn tau dt hướng sang phải ở đầu mút của L; L mới, nét đứt, nghiêng sang phải và có cùng độ dài, đầu mút nằm trên một cung nét đứt.'

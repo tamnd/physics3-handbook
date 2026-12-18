@@ -1,0 +1,10 @@
+# The labels of figs/M1/m1-09-diver-tuck.py in Vietnamese.
+'board': 'ván nhảy'
+'water': 'mặt nước'
+'(a)~the flight': '(a)~đường bay'
+'$\omega\ (\mathrm{rad/s})$': '$\omega\ (\mathrm{rad/s})$'
+'tuck': 'co người'
+'(b)~the angular velocity': '(b)~vận tốc góc'
+'$0.5$': '$0{,}5$'
+'$1.5$': '$1{,}5$'
+'Two panels. Left: a diver leaves a board at the left. Her centre of mass, a dot, rises and falls on a dashed parabola to the water. She is drawn at five times: straight at the start, then curled into a tight ball that turns fast, then straight again head first into the water. Right: a graph of her angular velocity against time: 2 radians per second, then about 8 in the tuck, then 2 again.': 'Hai hình. Hình trái: một vận động viên nhảy cầu rời ván nhảy ở bên trái. Khối tâm của cô, một chấm, lên rồi xuống theo một parabol nét đứt đến mặt nước. Cô được vẽ ở năm thời điểm: thẳng người lúc đầu, rồi co thành một khối tròn chặt quay nhanh, rồi lại thẳng người lao đầu xuống nước. Hình phải: đồ thị vận tốc góc của cô theo thời gian: 2 radian trên giây, rồi khoảng 8 khi co người, rồi lại 2.'
