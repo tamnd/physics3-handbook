@@ -1,0 +1,9 @@
+# The labels of figs/M1/m1-07-bounce-heights.py in Vietnamese.
+'$0.25$': '$0{,}25$'
+'$0.5$': '$0{,}5$'
+'$0.75$': '$0{,}75$'
+'$0.64\ \mathrm{m}$': '$0{,}64\ \mathrm{m}$'
+'$0.41\ \mathrm{m}$': '$0{,}41\ \mathrm{m}$'
+'$0.26\ \mathrm{m}$': '$0{,}26\ \mathrm{m}$'
+'$T = 4.06\ \mathrm{s}$': '$T = 4{,}06\ \mathrm{s}$'
+'A graph of the height of a ball in metres against time in seconds, from 0 to 4.5 seconds. The ball falls from 1.00 metre and bounces again and again. Each arc is a parabola, lower and shorter than the one before. The first bounce heights, 0.64, 0.41 and 0.26 metres, are written above the arcs. A vertical line at 4.06 seconds marks the time T at which the bounces stop.': 'Đồ thị độ cao của một quả bóng tính bằng mét theo thời gian tính bằng giây, từ 0 đến 4,5 giây. Quả bóng rơi từ 1,00 mét và nảy lên nhiều lần. Mỗi cung là một parabol, thấp hơn và ngắn hơn cung trước. Các độ cao nảy đầu tiên, 0,64, 0,41 và 0,26 mét, được ghi phía trên các cung. Một đường thẳng đứng tại 4,06 giây đánh dấu thời điểm T mà các lần nảy dừng lại.'

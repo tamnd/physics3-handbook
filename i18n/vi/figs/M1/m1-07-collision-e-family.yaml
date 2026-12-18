@@ -1,0 +1,9 @@
+# The labels of figs/M1/m1-07-collision-e-family.py in Vietnamese.
+'$0.25$': '$0{,}25$'
+'$0.5$': '$0{,}5$'
+'$0.75$': '$0{,}75$'
+'$1.5$': '$1{,}5$'
+'clay': 'đất sét'
+'rubber': 'cao su'
+'springs': 'lò xo'
+'A graph of the velocities after the collision, in metres per second, against the coefficient of restitution e from 0 to 1. The line for cart B rises from 1.0 to 2.0. The line for cart A falls from 1.0 to 0. A dashed horizontal line at 1.0 is the velocity of the centre of mass. Points mark e equal to 0, 0.5 and 1, labelled clay, rubber and springs.': 'Đồ thị các vận tốc sau va chạm, tính bằng mét trên giây, theo hệ số phục hồi e từ 0 đến 1. Đường của xe B đi lên từ 1,0 đến 2,0. Đường của xe A đi xuống từ 1,0 đến 0. Một đường nằm ngang nét đứt tại 1,0 là vận tốc của khối tâm. Các điểm đánh dấu e bằng 0, 0,5 và 1, ghi là đất sét, cao su và lò xo.'

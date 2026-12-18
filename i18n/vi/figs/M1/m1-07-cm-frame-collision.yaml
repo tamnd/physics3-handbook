@@ -1,0 +1,11 @@
+# The labels of figs/M1/m1-07-cm-frame-collision.py in Vietnamese.
+'$3.0\ \mathrm{J}$': '$3{,}0\ \mathrm{J}$'
+'$e = 0.5$': '$e = 0{,}5$'
+'$0.5$': '$0{,}5$'
+'$0.75\ \mathrm{J}$': '$0{,}75\ \mathrm{J}$'
+'at rest': 'đứng yên'
+'before': 'trước'
+'after': 'sau'
+'$K_\text{rel}\ \text{after}$': '$K_\text{rel}\ \text{sau}$'
+'v in m/s': 'v tính bằng m/s'
+'Three rows, for e equal to 1, 0.5 and 0. Left, before the collision, the same in each row: a large ball of 2.0 kilograms moves right at 1.0 metre per second and a small ball of 1.0 kilogram moves left at 2.0, toward it. Right, after: for e equal to 1 they move apart at 1.0 and 2.0; for e equal to 0.5 at 0.5 and 1.0; for e equal to 0 both are at rest. Bars on the far right give K rel after: 3.0, 0.75 and 0 joules.': 'Ba hàng, cho e bằng 1, 0,5 và 0. Bên trái, trước va chạm, giống nhau ở mọi hàng: một quả bóng lớn 2,0 kilôgam chạy sang phải với 1,0 mét trên giây và một quả bóng nhỏ 1,0 kilôgam chạy sang trái với 2,0, về phía nó. Bên phải, sau va chạm: với e bằng 1 chúng rời xa nhau với 1,0 và 2,0; với e bằng 0,5 là 0,5 và 1,0; với e bằng 0 cả hai đứng yên. Các cột ở ngoài cùng bên phải cho K rel sau va chạm: 3,0, 0,75 và 0 jun.'

@@ -1,0 +1,9 @@
+# The labels of figs/M1/m1-07-relative-velocity-reverses.py in Vietnamese.
+'$-0.5$': '$-0{,}5$'
+'$0.5$': '$0{,}5$'
+'$\text{cart }1$': '$\text{xe }1$'
+'$\text{cart }2$': '$\text{xe }2$'
+'$\text{CM}$': '$\text{KT}$'
+'gap closes at 3.0 m/s': 'lại gần với 3,0 m/s'
+'gap opens at 3.0 m/s': 'rời xa với 3,0 m/s'
+'A graph of position in metres against time in seconds, from minus 1 to 1 second. The collision is at the origin. Before it, cart 1 moves along a line of slope 3 and cart 2 stays at zero. After it, cart 1 moves along a line of slope 1 and cart 2 along a line of slope 4. A dashed straight line of slope 2 through the origin is the centre of mass. Vertical marks show the gap between the carts, which closes at 3.0 and opens at 3.0 metres per second.': 'Đồ thị vị trí tính bằng mét theo thời gian tính bằng giây, từ âm 1 đến 1 giây. Va chạm xảy ra tại gốc tọa độ. Trước va chạm, xe 1 đi theo một đường có hệ số góc 3 và xe 2 ở yên tại không. Sau va chạm, xe 1 đi theo một đường có hệ số góc 1 và xe 2 theo một đường có hệ số góc 4. Một đường thẳng nét đứt có hệ số góc 2 qua gốc tọa độ là khối tâm. Các vạch thẳng đứng cho khoảng cách giữa hai xe, giảm với 3,0 và tăng với 3,0 mét trên giây.'

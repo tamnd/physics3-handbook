@@ -262,6 +262,21 @@
   dim: M
   unit: kg
   home: M1/07-collisions
+- symbol: q
+  name: mass ratio m_2/m_1 of two colliding bodies
+  dim: 1
+  unit: 1
+  home: M1/07-collisions
+- symbol: n
+  name: number of a bounce
+  dim: 1
+  unit: 1
+  home: M1/07-collisions
+- symbol: \tau_n
+  name: time between two bounces
+  dim: T
+  unit: s
+  home: M1/07-collisions
 - symbol: L
   name: length of a rod
   dim: L

@@ -1,0 +1,5 @@
+# The labels of figs/M1/m1-07-restitution-definition.py in Vietnamese.
+'at rest': 'đứng yên'
+'before: the gap closes': 'trước: khoảng cách giảm'
+'after: the gap opens': 'sau: khoảng cách tăng'
+'Two rows of two balls on a line. Top row, before: ball 1 on the left moves right toward ball 2, and a double arrow between them is labelled closing speed, the absolute value of v2i minus v1i. Bottom row, after: both balls move right, ball 2 faster, and a double arrow between them is labelled opening speed, the absolute value of v2f minus v1f. The coefficient e is the opening speed over the closing speed.': 'Hai hàng, mỗi hàng hai quả bóng trên một đường thẳng. Hàng trên, trước va chạm: bóng 1 ở bên trái chạy sang phải về phía bóng 2, và một mũi tên hai đầu giữa chúng được ghi tốc độ lại gần, giá trị tuyệt đối của v2i trừ v1i. Hàng dưới, sau va chạm: cả hai bóng chạy sang phải, bóng 2 nhanh hơn, và một mũi tên hai đầu giữa chúng được ghi tốc độ rời xa, giá trị tuyệt đối của v2f trừ v1f. Hệ số e là tốc độ rời xa chia cho tốc độ lại gần.'

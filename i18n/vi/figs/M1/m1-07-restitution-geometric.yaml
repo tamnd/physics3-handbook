@@ -1,0 +1,6 @@
+# The labels of figs/M1/m1-07-restitution-geometric.py in Vietnamese.
+'$0.01$': '$0{,}01$'
+'$0.1$': '$0{,}1$'
+'$e = 0.80$': '$e = 0{,}80$'
+'$e = 0.60$': '$e = 0{,}60$'
+'A graph of the time between bounces, on a log scale with marks at 0.01, 0.1 and 1 second, against the number of the bounce from 1 to 10. The points for e equal to 0.80 lie on a straight line that falls slowly. The points for e equal to 0.60 lie on a steeper straight line. Each line has the slope ln e per bounce.': 'Đồ thị thời gian giữa các lần nảy, trên thang logarit với các vạch tại 0,01, 0,1 và 1 giây, theo số thứ tự của lần nảy từ 1 đến 10. Các điểm cho e bằng 0,80 nằm trên một đường thẳng giảm chậm. Các điểm cho e bằng 0,60 nằm trên một đường thẳng dốc hơn. Mỗi đường có hệ số góc ln e cho mỗi lần nảy.'

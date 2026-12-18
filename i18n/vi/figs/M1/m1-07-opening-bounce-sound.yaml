@@ -1,0 +1,8 @@
+# The labels of figs/M1/m1-07-opening-bounce-sound.py in Vietnamese.
+'sound': 'âm thanh'
+'$0.05$': '$0{,}05$'
+'$0.1$': '$0{,}1$'
+'$0.2$': '$0{,}2$'
+'$0.5$': '$0{,}5$'
+'$\tau_{n+1} = 0.85\,\tau_n$': '$\tau_{n+1} = 0{,}85\,\tau_n$'
+'(a) A sound record against time from 0 to 4 seconds: sharp clicks that come closer and closer together and get weaker, from the first click at 0.32 seconds to the end near 3.9 seconds. (b) The time between neighbouring clicks against the number of the bounce, on a log scale: the points fall on a straight line, from 0.54 seconds for the first time to below 0.05 seconds.': '(a) Một bản ghi âm thanh theo thời gian từ 0 đến 4 giây: các tiếng gõ sắc đến ngày càng gần nhau và yếu dần, từ tiếng gõ đầu tiên tại 0,32 giây đến lúc kết thúc gần 3,9 giây. (b) Thời gian giữa hai tiếng gõ liền nhau theo số thứ tự của lần nảy, trên thang logarit: các điểm nằm trên một đường thẳng, từ 0,54 giây cho khoảng đầu tiên xuống dưới 0,05 giây.'

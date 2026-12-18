@@ -481,7 +481,7 @@
     vi: va chạm đàn hồi
   forms:
     en: [elastic collisions]
-  home: M1/07-collisions
+  home: M1/07-collisions/01-collisions-in-1d
   prerequisites: [conservation-of-momentum, kinetic-energy]
   first_met: S15
 - id: inelastic-collision
@@ -490,7 +490,7 @@
     vi: va chạm không đàn hồi
   forms:
     en: [inelastic collisions]
-  home: M1/07-collisions
+  home: M1/07-collisions/01-collisions-in-1d
   prerequisites: [conservation-of-momentum, kinetic-energy]
   first_met: S15
 - id: perfectly-inelastic-collision
@@ -499,38 +499,40 @@
     vi: va chạm mềm
   forms:
     en: [perfectly inelastic collisions]
-  home: M1/07-collisions
+  home: M1/07-collisions/01-collisions-in-1d
   prerequisites: [inelastic-collision]
 - id: coefficient-of-restitution
   term:
     en: coefficient of restitution
-  home: M1/07-collisions
+    vi: hệ số phục hồi
+  home: M1/07-collisions/02-restitution
   prerequisites: [inelastic-collision]
 - id: centre-of-mass-frame
   term:
     en: centre-of-mass frame
-  home: M1/07-collisions
+    vi: hệ quy chiếu khối tâm
+  home: M1/07-collisions/03-centre-of-mass-frame
   prerequisites: [centre-of-mass, galilean-transformation]
 - id: reduced-mass
   term:
     en: reduced mass
     vi: khối lượng rút gọn
-  home: M1/07-collisions
+  home: M1/07-collisions/03-centre-of-mass-frame
   prerequisites: [centre-of-mass-frame]
 - id: impact-parameter
   term:
     en: impact parameter
-  home: M1/07-collisions
+  home: M1/07-collisions/04-collisions-in-2d
   prerequisites: [elastic-collision]
 - id: scattering-angle
   term:
     en: scattering angle
-  home: M1/07-collisions
+  home: M1/07-collisions/04-collisions-in-2d
   prerequisites: [elastic-collision]
 - id: gravity-assist
   term:
     en: gravity assist
-  home: M1/07-collisions
+  home: M1/07-collisions/05-real-collisions
   prerequisites: [elastic-collision, galilean-transformation]
 - id: angular-position
   term:

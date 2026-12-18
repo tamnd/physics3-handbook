@@ -1,0 +1,12 @@
+# The labels of figs/M1/m1-07-elastic-example-bars.py in Vietnamese.
+'$6.0$': '$6{,}0$'
+'$2.0$': '$2{,}0$'
+'$4.0$': '$4{,}0$'
+'before': 'trước'
+'after': 'sau'
+'$9.0$': '$9{,}0$'
+'$1.0$': '$1{,}0$'
+'$8.0$': '$8{,}0$'
+'$\text{cart }1$': '$\text{xe }1$'
+'$\text{cart }2$': '$\text{xe }2$'
+'Two pairs of stacked bars. Left, momentum in kilogram metres per second: before, 6.0 all from cart 1; after, 2.0 from cart 1 and 4.0 from cart 2, the same total. Right, kinetic energy in joules: before, 9.0 all from cart 1; after, 1.0 from cart 1 and 8.0 from cart 2, the same total. A dashed line marks each total.': 'Hai cặp cột chồng. Bên trái, động lượng tính bằng kilôgam mét trên giây: trước va chạm, 6,0 hoàn toàn của xe 1; sau va chạm, 2,0 của xe 1 và 4,0 của xe 2, cùng tổng. Bên phải, động năng tính bằng jun: trước va chạm, 9,0 hoàn toàn của xe 1; sau va chạm, 1,0 của xe 1 và 8,0 của xe 2, cùng tổng. Một đường nét đứt đánh dấu mỗi tổng.'
