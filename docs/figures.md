@@ -53,7 +53,7 @@ The text uses a figure with a figure block, as in `docs/content-format.md`: `:::
 
 ## Vectors and forces
 
-`force(c, p, v, label)` draws a force from `p` along `v` and gives back its tip. `components(c, p, v, labels, axis=0)` draws the two components along a tilted axis with dashed helper lines and gives back their sizes. `tip_to_tail(c, p, vs, labels, total=...)` draws vectors tip to tail and gives back the sum. `dimension(c, p, q, label)` marks a length. `coord_axes(c, origin, length, labels, angle)` draws small axes at any angle.
+`force(c, p, v, label)` draws a force from `p` along `v` and gives back its tip. `components(c, p, v, labels, axis=0)` draws the two components along a tilted axis with dashed helper lines and gives back their sizes. `tip_to_tail(c, p, vs, labels, total=...)` draws vectors tip to tail and gives back the sum. `dimension(c, p, q, label)` marks a length. `coord_axes(c, origin, length, labels, angle)` draws small axes at any angle. `force(..., kind="weight")` gives the force the colour of its kind, the same in every figure of a volume: weight `series1`, friction `series2`, normal `series3`, tension and spring `series4`, drag `series5`, a push in ink (`ph.FORCES`). These are series colours, so a figure that uses them has nothing in the accent; the library does not allow both in one figure.
 
 ```python
 ph.coord_axes(a, (0, 0), 2.4, labels=("x", "y"), color="muted")
@@ -154,9 +154,28 @@ ph.errorbars(a, load, ext, 0.3)
 
 Program: `figs/Z0/z0-data.py`. To plot the output of a simulation of `sims/`, read its CSV file with `ph.read_table(path)`, which gives a map from the name of each column to its numbers.
 
+## A set-up and a plot on one canvas
+
+`Frame(c, xr, yr, box=(x0, y0, x1, y1))` puts a plot of the data range `xr` by `yr` in a box of the drawing, so a set-up and its graph, or two plots with their own scales, share one canvas and one figure. Call the frame to map a data point into the drawing. `axes` draws the axes with units, ticks and a light grid, `curve` draws a function or a list of points, and `point`, `errorbars` and `fit_line` take data units. `cart` draws a body on two wheels at any angle and gives back its `Body`, `person` draws a stick person and gives back the hand, `cm_mark` draws the sign of a centre of mass, and `energy_bars` draws bars of energy (or momentum) with a dashed total.
+
+```python
+hand = ph.person(c, (0, 0), h=1.4, arm=-40, lean=0.1)
+cart = ph.cart(c, (hand[0] + 0.6, 0), w=1.2, h=0.7, r=0.12, label="m")
+ph.force(c, cart.corner("top left") + (0, 0.2), (0.8, 0), "F", kind="push")
+f = ph.Frame(c, (0, 4), (0, 2), box=(3.2, 0.1, 5.8, 1.6))
+f.axes("t", "v", "s", "m/s", xticks=range(5), yticks=(0, 1, 2))
+f.curve(lambda t: A * t, 0, 4, label="v = a t", at=0.9)
+f.errorbars(T, V, yerr=DV)
+ph.energy_bars(c, (7.0, 0.1), [0.5, 1.0], labels=["K", "U"], colors=["accent", "muted"], total=1.5, total_label="E")
+```
+
+![A push on a cart, its speed, and energy bars](../figs/Z0/z0-cart-graph.svg)
+
+Program: `figs/Z0/z0-cart-graph.py`.
+
 ## Orbits
 
-`orbit(c, a, e, focus=(0, 0), angle=0, sun="S", labels=)` draws a Kepler ellipse with the Sun at a focus and gives back an `Orbit` with `point(nu)` (the point at the true anomaly `nu`, in degrees), `at_time(frac)` (the point at a fraction of the period, from Kepler's equation), `b`, `p`, the foci and the apsides. `semi_axes` marks `a` and `b`, and `swept_area(c, orbit, nu0, nu1)` shades the area that the radius sweeps and gives it back. `ellipse` draws any ellipse.
+`orbit(c, a, e, focus=(0, 0), angle=0, sun="S", labels=)` draws a Kepler ellipse with the Sun at a focus and gives back an `Orbit` with `point(nu)` (the point at the true anomaly `nu`, in degrees), `at_time(frac)` (the point at a fraction of the period, from Kepler's equation), `b`, `p`, the foci and the apsides. `semi_axes` marks `a` and `b`, and `swept_area(c, orbit, nu0, nu1)` shades the area that the radius sweeps and gives it back. `ellipse` draws any ellipse. `conic(p, e)` gives the points of any orbit about a focus, a circle, an ellipse, a parabola or a hyperbola (an open orbit up to `rmax`), and `projectile(v0, angle, h0)` gives the path of a ball with no air down to the ground.
 
 ```python
 o = ph.orbit(a, a=1.5, e=0.6, sun="S", labels={"peri": "P", "apo": "A", "focus": "F'"})
@@ -166,6 +185,34 @@ ph.semi_axes(a, o)
 ![An ellipse, and equal areas in equal times](../figs/Z0/z0-orbits.svg)
 
 Program: `figs/Z0/z0-orbits.py`.
+
+```python
+pts = ph.conic(1.0, e, rmax=2.6)
+path = ph.projectile(10.0, 30)
+```
+
+![Conics about one focus, and the paths of a ball thrown at three angles](../figs/Z0/z0-conics.svg)
+
+Program: `figs/Z0/z0-conics.py`.
+
+## From the helpers of a chapter to the kit
+
+The first chapters of M1 drew with helpers of their own in `figs/M1/_m1_*.py`. The kit has each of them, so a new program can use the kit, and an old one can move to it when its chapter changes:
+
+| Helper of a chapter | In the kit |
+| --- | --- |
+| `Frame` with `axes`, `fn`, `pts`, `errbar`, `point` (`_m1_01`, `_m1_04`, `_m1_05`, `_m1_06`) | `ph.Frame` with `axes`, `fn`, `pts`, `errorbars`, `point`, `curve`, `fit_line` |
+| `ground`, `wall`, `ceiling`, `slope_line`, `slope_ground` | `ph.ground`, `ph.wall`, `ph.ceiling`, `ph.surface(c, p, q)` |
+| `block`, `box`, `block_on`, `wedge`, `slope_block` | `ph.block`, `ph.incline`, `ph.block_on` |
+| `cart`, `ball`, `body_dot`, `dot`, `person`, `cm_mark` | `ph.cart`, `ph.ball`, `ph.particle`, `ph.person`, `ph.cm_mark` |
+| `force` and the colours `WEIGHT`, `NORMAL`, `FRICTION`, `TENSION`, `DRAG`, `PUSH` (`_m1_04`) | `ph.force(..., kind="weight")` and `ph.FORCES` |
+| `spring`, `pulley`, `rope` | `ph.spring`, `ph.pulley`, `ph.rope`, `ph.rope_over` |
+| `bars` (`_m1_06`) | `ph.energy_bars` |
+| `wfit`, `lfit` | `ph.linear_fit(xs, ys, yerr)` (weighted with `yerr`, else not) |
+| `conic`, `ellipse`, `position`, `sector` (`_m1_12`) | `ph.conic`, `ph.orbit`, `Orbit.at_time`, `ph.swept_area` |
+| `vacuum_path` (`_m1_02`) | `ph.projectile` |
+
+A picture or a model that only one chapter needs (a car, a rocket, the data of a paper) stays in the helper of the chapter.
 
 ## The labels in Vietnamese
 
