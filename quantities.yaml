@@ -322,3 +322,61 @@
   dim: 1
   unit: 1
   home: M1/13-accelerated-frames
+
+# E1 Electricity and Magnetism
+
+- symbol: q
+  name: electric charge
+  dim: T I
+  unit: C
+  home: E1
+- symbol: Q
+  name: electric charge of a body
+  dim: T I
+  unit: C
+  home: E1
+- symbol: k
+  name: Coulomb constant
+  dim: M L^3 T^-4 I^-2
+  unit: N m^2/C^2
+  home: E1
+- symbol: E
+  name: electric field
+  dim: M L T^-3 I^-1
+  unit: N/C
+  home: E1
+- symbol: p
+  name: electric dipole moment
+  dim: L T I
+  unit: C m
+  home: E1
+- symbol: \lambda
+  name: linear charge density
+  dim: L^-1 T I
+  unit: C/m
+  home: E1
+- symbol: \sigma
+  name: surface charge density
+  dim: L^-2 T I
+  unit: C/m^2
+  home: E1
+- symbol: \rho
+  name: volume charge density
+  dim: L^-3 T I
+  unit: C/m^3
+  home: E1
+- symbol: \alpha
+  name: angle between a field line and an axis
+  dim: 1
+  unit: rad
+  home: E1/02-electric-field
+- symbol: L
+  name: length of a charged rod
+  dim: L
+  unit: m
+  home: E1/02-electric-field
+- symbol: l
+  name: length along a line of charge
+  dim: L
+  unit: m
+  home: E1/02-electric-field

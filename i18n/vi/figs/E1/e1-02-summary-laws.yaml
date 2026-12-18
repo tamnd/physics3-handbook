@@ -1,0 +1,6 @@
+# The labels of figs/E1/e1-02-summary-laws.py in Vietnamese.
+'$\text{plane},\ r^0$': '$\text{mặt phẳng},\ r^0$'
+'$\text{line},\ r^{-1}$': '$\text{đường thẳng},\ r^{-1}$'
+'$\text{point},\ r^{-2}$': '$\text{điểm},\ r^{-2}$'
+'$\text{dipole},\ r^{-3}$': '$\text{lưỡng cực},\ r^{-3}$'
+'A log-log graph of field strength against distance, from 0.1 to 10, with four straight lines through the point 1, 1: a flat line for a plane, a line of slope -1 for a long line of charge, a line of slope -2 for a point charge, and a line of slope -3 for a dipole far away.': 'Đồ thị log-log của độ lớn điện trường theo khoảng cách, từ 0,1 đến 10, với bốn đường thẳng đi qua điểm (1, 1): một đường nằm ngang cho mặt phẳng, một đường có hệ số góc -1 cho một đường thẳng dài tích điện, một đường có hệ số góc -2 cho một điện tích điểm, và một đường có hệ số góc -3 cho một lưỡng cực ở xa.'
