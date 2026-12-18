@@ -135,7 +135,7 @@ Two point masses $m_1$ and $m_2$ at a distance $r$ attract each other with a for
 | `derivation` | `der:` | yes | where one exists | Dimensions of each step |
 | `theorem`, `proposition`, `lemma`, `corollary` | `thm:`, `prop:`, `lem:`, `cor:` | yes | yes | As in Math 3.0 |
 | `proof` | none | no | no | As in Math 3.0 |
-| `example` | `ex:` | yes | no | Each result recomputed from its inputs; units on every number |
+| `example` | `ex:` | yes | no | Each result recomputed from its inputs at the printed precision; units on every number |
 | `estimate` | `est:` | yes | no | Arithmetic and units; within a factor of 3 of the stated value |
 | `experiment` | `xp:` | yes | no | Source cited; data source named when the reader uses it |
 | `lab` | `lab:` | yes | no | A `safety` block in each home lab; data, licence and citation in each data lab |
@@ -172,7 +172,23 @@ Hang the phone from a fixed point at most 1 m above a soft floor. Check the knot
 
 ### Examples and estimates
 
-An `example` or `estimate` block gives its inputs and its formula, so that `phb` can compute the result. The check fails when the printed result does not match the computed one at the printed precision. physics3-agent fixes the form of the inputs with this check in v0.2.0, and this file then shows it.
+An `example` or `estimate` block gives its inputs and its formula, so that `phb` can compute the result:
+
+```markdown
+::: example ex:drop (A stone falls from a bridge)
+A stone falls from rest through $h = \qty{20}{m}$, with $g = \const{g}$. It hits the water at
+$$ v = \sqrt{2 g h} = \qty{19.8}{m/s}, $$
+that is $v = \qty{71.3}{km/h}$, after $t = v / g = \qty{2.02}{s}$.
+:::
+```
+
+- **An input** is a relation whose left side is one symbol and whose right side is a `\qty{value}{unit}`, a `\const{key}` or a bare number: $h = \qty{20}{m}$, or $\Delta t = \qty{2.5}{s}$ for a change. The value holds to the end of the block, or to the next input of the same symbol. The text can give the formula first and its inputs after it: a result before the first input of a symbol uses that input.
+- **A result** is a relation with a formula and a printed value as its last side: $v = \sqrt{2 g h} = \qty{19.8}{m/s}$. `phb` computes it from the inputs of the block, the results before it and the constants of `constants.yaml`. A result whose left side is one symbol keeps its value in full precision for the next results. So round only at the end.
+- **In an example,** a value after `=`, `\approx` or `\simeq` is the computed one at the printed precision: the two differ by at most half of the last printed digit. A value after `\sim` is within a factor of 3.
+- **In an estimate,** each printed value is within a factor of 3 of the computed one.
+- **Significant digits.** The printed digits give the precision. An integer that ends in zeros has its zeros as places: 300 is 3 hundreds, so it agrees with 251 to 349. Write `\qty{3.00e2}{m}` for three digits.
+- **Not a result.** A relation with the value 0 whose left side is not one symbol is a condition, as $F_N - m g = 0$. A relation whose left side is not one symbol and that has no `\qty`, as $\tan\theta = 2.941$ or $s^3 - 3s = 0$, is an equation for an unknown. `phb` does not check them.
+- **The codes.** N001: `phb` cannot compute a printed result (a symbol has no value in the block, or the reader does not know the form). N002: a result of an example is not the computed one at the printed precision. N003: a result of an estimate is not within a factor of 3. A value in a unit of another dimension is a U003 of the units check, not an N code.
 
 ### Problems
 
@@ -226,11 +242,20 @@ A statement that has no Lean tie on purpose carries the reason:
 
 ## 6. Units, quantities and constants
 
-- **`\qty{value}{unit}`** writes a number with its unit: `\qty{9.81}{m/s^2}`. `phb` sets the space and the decimal mark of the language. Units use the SI symbols.
-- **`\const{symbol}`** writes a constant from `constants.yaml`, with the value, unit and uncertainty that the level asks for.
-- **A number typed by hand that matches a known constant is a fault.**
-- **`quantities.yaml`** gives each symbol its dimension in the seven base dimensions of ISO 80000. The units check uses it on each labelled display and each example.
-- **A volume in natural units** has `units: natural` in `volume.yaml` and a table in its front matter to put the units back.
+- **`\qty{value}{unit}`** writes a number with its unit: `\qty{9.81}{m/s^2}`. It works in the prose and in the mathematics. `phb` sets the space and the decimal mark of the language (a comma in Vietnamese). Write the value with a point in all languages.
+  - The value: `9.81`, `-1.5e-3`, `6.02e23`, `6.02\times10^{23}`, `1.523\,69` (groups of digits), or `9.807(3)` with the uncertainty in the last digits.
+  - The unit: SI symbols with SI prefixes. A space, `*`, `.` or `\cdot` multiplies; `/` divides by the unit or the bracket after it; an exponent is an integer or a fraction: `kg m^2 s^-2`, `N m`, `J/(kg K)`, `m^{1/2}`, `km/h`, `°`, `%`.
+  - A pure number has an empty unit: `\qty{0.25}{}`.
+  - Write a number with its unit in a `\qty`, not as `$F_0 = 2000$ N`. The units check does not read a unit word after the dollar.
+- **`\const{key}`** writes a constant of `constants.yaml` by its key, with the value and the unit, in the prose and in the mathematics. The level of the volume gives the significant digits: 2 in an elementary volume, 3 in a middle volume, 4 in a high school volume, and all the digits with the uncertainty above. `\const[4]{G}` asks for 4 digits, and `\const[full]{G}` for all of them. A constant with `digits` in `constants.yaml` prints these digits at every level.
+- **`g` and `g_n`.** `\const{g}` is the acceleration of free fall at the surface of the Earth, 9.81 m/s^2 at every level. Use it for a falling body or a weight. `\const{g_n}` is the standard acceleration of free fall, 9.80665 m/s^2 exactly. Use it only for the definition of a unit or a standard.
+- **A number typed by hand that is the value of a known constant** is U008: write `\const{key}`. 9.81 right after the symbol g, as $g = 9.81$ or $g = \qty{9.81}{m/s^2}$, is a local value of g and passes.
+- **`quantities.yaml`** gives each symbol its dimension in the seven base dimensions of ISO 80000. The units check uses it on each labelled display, each display and each inline relation. The shelf notation file (`notation/M.yaml` for M1) comes first: it gives the meaning of a symbol, and `quantities.yaml` gives the dimension of that meaning. The order is a meaning local to the chapter (`local: true`), then an entry of `quantities.yaml` whose home is the chapter, then a meaning of the whole shelf. A letter with a number as index, as $a_0$, is a value of the quantity of the letter. A clash is a clash only inside one shelf.
+- **The symbols follow ISO 80000.** In M: $\mathbf{F}_f$, $F_{f,s}$, $F_{f,k}$ for friction ($f$ is the frequency), $F_T$ for a tension, $\Delta t$ for a time step, $p_\text{tot}$ for a total momentum, $v_\text{cm}$ for the velocity of the centre of mass, $L$ for an angular momentum and $l$ for a length.
+- **The codes.** U001: an entry of `quantities.yaml` is not right. U002: a symbol is in neither `quantities.yaml` nor `constants.yaml` (add it, with its meaning in the notation of the shelf). U003: two sides or two terms have different dimensions. U004: the argument of a function, or an exponent, is not a pure number. U005: a `\qty` does not parse. U006: an entry of `constants.yaml` is not right. U007: a `\const` names no constant, or its option is not a number of digits or `full`. U008: a number typed by hand is the value of a constant.
+- **Warnings until v0.2.0.** U001 to U008 and N001 to N003 are warnings while the writers convert the text. They are faults from physics3-agent v0.2.0 on.
+- **An allowance.** When a check is wrong for a line, put `<!-- phb:allow U003 reason -->` on the line before it. The reason is required. It allows that code on the next line only, not in a whole block; for a display on several lines, put it before the line with the `$$`. Give more codes with commas: `<!-- phb:allow U003, U004 reason -->`. Use it, for example, for a polynomial whose coefficients have units that the sentence states. An allowance that allows nothing is an S004 warning. `phb check --allowed` lists the allowances.
+- **A volume in natural units** has `units: natural` in `volume.yaml` and a table in its front matter to put the units back. It has no units check.
 
 ## 7. Data, simulations and code
 
