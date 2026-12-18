@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/M1-mechanics/05-momentum/solutions.md
-source_hash: "f953eb5e"
+source_hash: "674a9cee"
 translator: agent:m1ch05
 reviewed_by: ""
 ---
@@ -73,7 +73,7 @@ $1{,}33\ \mathrm{m}$, ngược chiều đi của người; kết quả không ph
 :::
 
 ::: solution exr:boat-walk
-Người và thuyền tạo thành một hệ cô lập theo phương ngang, ban đầu đứng yên, nên khối tâm của chúng không dịch chuyển. Gọi $\Delta x$ là độ dời của thuyền trong khi người đi $4{,}0\ \mathrm{m}$ dọc theo thuyền, nên người dời một đoạn $4{,}0\ \mathrm{m} + \Delta x$ so với mặt nước. Khối tâm đứng yên: $(70\ \mathrm{kg})(4{,}0\ \mathrm{m} + \Delta x) + (140\ \mathrm{kg})\,\Delta x = 0$. Từ đó $\Delta x = -(280\ \mathrm{kg\,m})/210\ \mathrm{kg} = -1{,}33\ \mathrm{m}$. Thuyền lùi lại $1{,}33\ \mathrm{m}$, và người tiến $2{,}67\ \mathrm{m}$ so với mặt nước. Chỉ vị trí đầu và vị trí cuối có mặt trong phép tính, nên tốc độ đi không quan trọng. Nếu kể đến lực cản của nước, thuyền còn trôi thêm một chút sau khi người dừng lại.
+Người và thuyền tạo thành một hệ cô lập theo phương ngang, ban đầu đứng yên, nên khối tâm của chúng không dịch chuyển. Gọi $\Delta x$ là độ dịch chuyển của thuyền trong khi người đi $4{,}0\ \mathrm{m}$ dọc theo thuyền, nên người dời một đoạn $4{,}0\ \mathrm{m} + \Delta x$ so với mặt nước. Khối tâm đứng yên: $(70\ \mathrm{kg})(4{,}0\ \mathrm{m} + \Delta x) + (140\ \mathrm{kg})\,\Delta x = 0$. Từ đó $\Delta x = -(280\ \mathrm{kg\,m})/210\ \mathrm{kg} = -1{,}33\ \mathrm{m}$. Thuyền lùi lại $1{,}33\ \mathrm{m}$, và người tiến $2{,}67\ \mathrm{m}$ so với mặt nước. Chỉ vị trí đầu và vị trí cuối có mặt trong phép tính, nên tốc độ đi không quan trọng. Nếu kể đến lực cản của nước, thuyền còn trôi thêm một chút sau khi người dừng lại.
 :::
 
 ::: answer exr:bullet-block
@@ -163,9 +163,9 @@ Lấy tích phân trong suốt thời gian đốt. Số hạng thứ nhất cho 
 :::
 
 ::: solution exr:saturn-v-stage
-(a) Trên mỗi đoạn, $\gamma$ là hàm bậc nhất của $t$, và $\gamma$ giảm một lượng $\lvert\Delta\gamma\rvert$ trong thời gian $\Delta t$. Khi đó $\int\sin\gamma\,\mathrm{d}t = (\Delta t/\lvert\Delta\gamma\rvert)(\cos\gamma_\text{end} - \cos\gamma_\text{start})$, với góc tính bằng radian. Đoạn thứ nhất kéo dài $134{,}9\ \mathrm{s}$ và quay được $1{,}170\ \mathrm{rad}$; nó cho $106{,}2\ \mathrm{s}$. Đoạn thứ hai kéo dài $26{,}4\ \mathrm{s}$ và quay được $0{,}0671\ \mathrm{rad}$; nó cho $9{,}5\ \mathrm{s}$. Tổn hao là $(9{,}81\ \mathrm{m/s^2})(115{,}6\ \mathrm{s}) = 1{,}13\ \mathrm{km/s}$, nhỏ hơn cận $g t = 1{,}58\ \mathrm{km/s}$.
+(a) Trên mỗi đoạn, $\gamma$ là hàm bậc nhất của $t$, và $\gamma$ giảm một lượng $\lvert\Delta\gamma\rvert$ trong thời gian $\Delta t$. Khi đó $\int\sin\gamma\,\mathrm{d}t = (\Delta t/\lvert\Delta\gamma\rvert)(\cos\gamma_\text{end} - \cos\gamma_\text{start})$, với góc tính bằng radian. Đoạn thứ nhất kéo dài $134{,}9\ \mathrm{s}$ và quay được $1{,}170\ \mathrm{rad}$; nó cho $106{,}16\ \mathrm{s}$. Đoạn thứ hai kéo dài $26{,}4\ \mathrm{s}$ và quay được $0{,}0671\ \mathrm{rad}$; nó cho $9{,}47\ \mathrm{s}$. Tổn hao là $(9{,}81\ \mathrm{m/s^2})(115{,}6\ \mathrm{s}) = 1{,}13\ \mathrm{km/s}$, nhỏ hơn cận $g t = 1{,}58\ \mathrm{km/s}$.
 
-(b) Độ tăng tốc độ đo được là $2764{,}1\ \mathrm{m/s} - 408\ \mathrm{m/s} = 2356\ \mathrm{m/s}$. Tính cả tổn hao do trọng lực, phương trình tên lửa phải cho $2356 + 1134 = 3490\ \mathrm{m/s}$. Lôgarit của tỉ số khối lượng là 1,254, nên $u = 3490\ \mathrm{m/s}/1{,}254 = 2{,}78\ \mathrm{km/s}$. Giá trị này lớn hơn 7 phần trăm so với ở mực nước biển: động cơ F-1 phụt khí nhanh hơn trong không khí loãng. Lực cản, mà ta đã bỏ qua, sẽ làm giá trị $u$ cần thiết còn lớn hơn một chút.
+(b) Độ tăng tốc độ đo được là $2764{,}1\ \mathrm{m/s} - 408\ \mathrm{m/s} = 2356\ \mathrm{m/s}$. Tính cả tổn hao do trọng lực, phương trình tên lửa phải cho $2356 + 1134 = 3490\ \mathrm{m/s}$. Lôgarit của tỉ số khối lượng là 1,254, nên $u = 3490\ \mathrm{m/s}/1{,}254 = 2{,}78\ \mathrm{km/s}$. Giá trị này lớn hơn 7 phần trăm so với ở mực nước biển: trong không khí loãng, động cơ F-1 cho lực đẩy trên mỗi kilôgam khí lớn hơn, như thể nó phụt khí nhanh hơn. Lực cản, mà ta đã bỏ qua, sẽ làm giá trị $u$ cần thiết còn lớn hơn một chút.
 :::
 
 ::: answer exr:lab-run-one

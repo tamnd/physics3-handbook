@@ -37,7 +37,7 @@ Bây giờ mưa tạnh, và nước chảy ra qua một lỗ ở đáy xe. Mỗi
 
 ## Một công thức sai
 
-Nhiều người viết định luật II dưới dạng $\mathbf{F} = \mathrm{d}(m\mathbf{v})/\mathrm{d}t = m\,\mathrm{d}\mathbf{v}/\mathrm{d}t + \mathbf{v}\,\mathrm{d}m/\mathrm{d}t$, rồi dùng nó cho vật có khối lượng thay đổi. Hãy thử với chiếc xe đang chảy nước. Lực ngang bằng không và tốc độ không đổi, nhưng $v\,\mathrm{d}m/\mathrm{d}t$ lại khác không. Công thức cho kết quả sai.
+Nhiều người viết định luật 2 Newton dưới dạng $\mathbf{F} = \mathrm{d}(m\mathbf{v})/\mathrm{d}t = m\,\mathrm{d}\mathbf{v}/\mathrm{d}t + \mathbf{v}\,\mathrm{d}m/\mathrm{d}t$, rồi dùng nó cho vật có khối lượng thay đổi. Hãy thử với chiếc xe đang chảy nước. Lực ngang bằng không và tốc độ không đổi, nhưng $v\,\mathrm{d}m/\mathrm{d}t$ lại khác không. Công thức cho kết quả sai.
 
 Công thức này còn cho những kết quả khác nhau trong những hệ quy chiếu khác nhau. Trong hệ quy chiếu chuyển động cùng chiếc xe đang chảy nước, số hạng $\mathbf{v}\,\mathrm{d}m/\mathrm{d}t$ bằng không. Trong hệ quy chiếu gắn với đường ray thì không. Một định luật chuyển động phải cho cùng một lực trong mọi hệ quy chiếu quán tính, nên công thức trên không thể là một định luật. Lỗi nằm ở cách chọn hệ. Định luật $\mathrm{d}\mathbf{p}/\mathrm{d}t = \mathbf{F}$ là định luật cho một tập hợp hạt cố định, còn chiếc xe thì không phải là một tập hợp cố định.
 

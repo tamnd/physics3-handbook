@@ -159,9 +159,9 @@ Integrate over the burn. The first term gives $u\ln(m_0/m_1)$, as in free space,
 :::
 
 ::: solution exr:saturn-v-stage
-(a) On each part, $\gamma$ is a straight line in $t$, and $\gamma$ falls by $\lvert\Delta\gamma\rvert$ in the time $\Delta t$. Then $\int\sin\gamma\,\mathrm{d}t = (\Delta t/\lvert\Delta\gamma\rvert)(\cos\gamma_\text{end} - \cos\gamma_\text{start})$, with the angles in radians. The first part lasts $134.9\ \mathrm{s}$ and turns through $1.170\ \mathrm{rad}$; it gives $106.2\ \mathrm{s}$. The second lasts $26.4\ \mathrm{s}$ and turns through $0.0671\ \mathrm{rad}$; it gives $9.5\ \mathrm{s}$. The loss is $(9.81\ \mathrm{m/s^2})(115.6\ \mathrm{s}) = 1.13\ \mathrm{km/s}$, less than the bound $g t = 1.58\ \mathrm{km/s}$.
+(a) On each part, $\gamma$ is a straight line in $t$, and $\gamma$ falls by $\lvert\Delta\gamma\rvert$ in the time $\Delta t$. Then $\int\sin\gamma\,\mathrm{d}t = (\Delta t/\lvert\Delta\gamma\rvert)(\cos\gamma_\text{end} - \cos\gamma_\text{start})$, with the angles in radians. The first part lasts $134.9\ \mathrm{s}$ and turns through $1.170\ \mathrm{rad}$; it gives $106.16\ \mathrm{s}$. The second lasts $26.4\ \mathrm{s}$ and turns through $0.0671\ \mathrm{rad}$; it gives $9.47\ \mathrm{s}$. The loss is $(9.81\ \mathrm{m/s^2})(115.6\ \mathrm{s}) = 1.13\ \mathrm{km/s}$, less than the bound $g t = 1.58\ \mathrm{km/s}$.
 
-(b) The measured gain is $2764.1\ \mathrm{m/s} - 408\ \mathrm{m/s} = 2356\ \mathrm{m/s}$. With the gravity loss, the rocket equation must give $2356 + 1134 = 3490\ \mathrm{m/s}$. The logarithm of the mass ratio is 1.254, so $u = 3490\ \mathrm{m/s}/1.254 = 2.78\ \mathrm{km/s}$. This is 7 percent more than at sea level: the F-1 throws its gas faster in thin air. The drag, which we left out, would make the needed $u$ a little larger still.
+(b) The measured gain is $2764.1\ \mathrm{m/s} - 408\ \mathrm{m/s} = 2356\ \mathrm{m/s}$. With the gravity loss, the rocket equation must give $2356 + 1134 = 3490\ \mathrm{m/s}$. The logarithm of the mass ratio is 1.254, so $u = 3490\ \mathrm{m/s}/1.254 = 2.78\ \mathrm{km/s}$. This is 7 percent more than at sea level: in thin air the F-1 gives more thrust for each kilogram of gas, as if it threw its gas faster. The drag, which we left out, would make the needed $u$ a little larger still.
 :::
 
 ::: answer exr:lab-run-one

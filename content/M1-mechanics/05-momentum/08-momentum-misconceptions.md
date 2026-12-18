@@ -21,7 +21,7 @@ A truck of $10\,000\ \mathrm{kg}$ and a car of $1000\ \mathrm{kg}$ in a head-on 
 
 *Why it seems right.* In such a collision something is lost: the energy of motion falls, and the bodies get warm and bent.
 
-*The physics.* What is lost is energy of motion, not momentum. The total momentum of an isolated system stays the same whatever the internal forces do, as @sec:conservation-of-momentum shows. Clay, glue and crushed metal all give internal forces in pairs. In the runs of @lab:toy-car-collisions that stick, the total momentum after equals the total before within the error bars, while half or more of the energy of motion is gone.
+*The physics.* What is lost is energy of motion, not momentum. The total momentum of an isolated system stays the same whatever the internal forces do, as @sec:conservation-of-momentum shows. Clay, glue and crushed metal all give internal forces in pairs. In the runs of @lab:toy-car-collisions that stick, the total momentum after equals the total before within the error bars, while about half or more of the energy of motion is gone.
 :::
 
 ::: misconception mis:rocket-needs-air (A rocket needs air to push against)

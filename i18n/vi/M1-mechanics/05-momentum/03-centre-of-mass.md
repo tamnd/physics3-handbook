@@ -1,7 +1,7 @@
 ---
 title: Khối tâm
 source: content/M1-mechanics/05-momentum/03-centre-of-mass.md
-source_hash: "215a3663"
+source_hash: "5d8792c2"
 translator: agent:m1ch05
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ $$ X = \frac{m_1 x_1 + m_2 x_2}{m_1 + m_2}. $$
 ::: example ex:earth-moon-cm (Trái Đất và Mặt Trăng)
 Khoảng cách trung bình từ tâm Trái Đất đến tâm Mặt Trăng là $d = 384\,400\ \mathrm{km}$ [@williams2024]. Tỉ số khối lượng của Mặt Trăng và Trái Đất là $m_M/M_E = 0{,}0123000371$ [@pitjeva2009], trong đó $M_E$ là khối lượng Trái Đất. Đặt Trái Đất tại $x = 0$ và Mặt Trăng tại $x = d$. Khi đó
 $$ X = \frac{m_M d}{M_E + m_M} = \frac{(m_M/M_E)\,d}{1 + m_M/M_E}. $$
-Thay số, $X = 0{,}0123 \times 384\,400\ \mathrm{km}/1{,}0123 = 4671\ \mathrm{km}$. Bán kính Trái Đất khoảng $6400\ \mathrm{km}$, nên khối tâm của cặp này nằm bên trong Trái Đất, dưới mặt đất khoảng $1700\ \mathrm{km}$. Trái Đất và Mặt Trăng cùng quay quanh điểm này mỗi tháng một vòng, và Trái Đất lắc lư quanh nó trên một vòng tròn nhỏ. Khoảng cách $d$ thay đổi khoảng 5 phần trăm trong một tháng, nên $X$ dao động trong khoảng từ $4400\ \mathrm{km}$ đến $4900\ \mathrm{km}$.
+Thay số, $X = 0{,}0123 \times 384\,400\ \mathrm{km}/1{,}0123 = 4671\ \mathrm{km}$. Bán kính Trái Đất khoảng $6400\ \mathrm{km}$, nên khối tâm của cặp này nằm bên trong Trái Đất, dưới mặt đất khoảng $1700\ \mathrm{km}$. Trái Đất và Mặt Trăng cùng quay quanh điểm này mỗi tháng một vòng, và Trái Đất lắc lư quanh nó trên một vòng tròn nhỏ. Khoảng cách $d$ thay đổi khoảng 5 phần trăm về mỗi phía trong một tháng, nên $X$ dao động trong khoảng từ $4400\ \mathrm{km}$ đến $4900\ \mathrm{km}$.
 :::
 
 ## Vật có khối lượng phân bố liên tục
@@ -73,7 +73,7 @@ $$ \mathbf{p}_\text{tot} = M\mathbf{v}_\mathrm{cm}. $$ {#eq:p-equals-mv}
 Tổng động lượng của một hệ bằng động lượng của một chất điểm mang toàn bộ khối lượng, đặt tại khối tâm. Lấy đạo hàm thêm một lần và dùng @eq:system-momentum, ta được chuyển động của điểm đó.
 
 ::: derivation der:cm-motion (Chuyển động của khối tâm)
-Với một hệ chất điểm có tổng khối lượng $M$ không đổi và có các nội lực tuân theo định luật III,
+Với một hệ chất điểm có tổng khối lượng $M$ không đổi và có các nội lực tuân theo định luật 3 Newton,
 $$ M\ddot{\mathbf{R}}_\mathrm{cm} = \mathbf{F}_\text{ext}. $$ {#eq:cm-motion}
 Khối tâm chuyển động như một chất điểm khối lượng $M$ chịu tác dụng của tổng các ngoại lực. Nếu hệ cô lập thì khối tâm chuyển động với vận tốc không đổi.
 :::
@@ -84,7 +84,7 @@ Theo @eq:p-equals-mv, $M\dot{\mathbf{R}}_\mathrm{cm} = \mathbf{p}_\text{tot}$. L
 
 Nội lực có thể lớn và phức tạp tùy ý: chúng không làm khối tâm dịch chuyển. Người trên ván trượt ở @fig:skater-throws-ball không thể dùng cú ném để dời khối tâm của người và quả bóng. Khi người nhảy cầu đã rời ván, không động tác xoắn người hay co người nào thay đổi được parabol của khối tâm. Chỉ các ngoại lực, ở đây là trọng lực và một chút lực cản của không khí, quyết định parabol đó.
 
-Vận động viên nhảy cao tận dụng điều này. Sau khi giậm nhảy, khối tâm đi theo một parabol mà vận động viên không thay đổi được nữa. Trong kiểu nhảy úp lưng, vận động viên uốn cong lưng qua xà, để đầu và chân buông xuống hai bên. @fig:high-jumper-cm mô hình hóa thân người như một dải đều uốn thành cung tròn bán kính $0{,}5\ \mathrm{m}$, chắn một góc $170^\circ$. Một cung tròn đều bán kính $r$ và nửa góc $\alpha$ có khối tâm nằm trên trục đối xứng, cách tâm cung một khoảng $r\sin\alpha/\alpha$ (@exr:arc-cm yêu cầu chứng minh điều này). Với $\alpha = 85^\circ$, khối tâm nằm dưới xà $6{,}4\ \mathrm{cm}$, trong khi mọi phần của thân người đều đi qua phía trên xà. Vận động viên vượt qua được một mức xà cao hơn đỉnh của parabol.
+Vận động viên nhảy cao tận dụng điều này. Sau khi giậm nhảy, khối tâm đi theo một parabol mà vận động viên không thay đổi được nữa. Trong kiểu nhảy úp lưng, vận động viên uốn cong lưng qua xà, để đầu và chân buông xuống hai bên. @fig:high-jumper-cm mô hình hoá thân người như một dải đều uốn thành cung tròn bán kính $0{,}5\ \mathrm{m}$, chắn một góc $170^\circ$. Một cung tròn đều bán kính $r$ và nửa góc $\alpha$ có khối tâm nằm trên trục đối xứng, cách tâm cung một khoảng $r\sin\alpha/\alpha$ (@exr:arc-cm yêu cầu chứng minh điều này). Với $\alpha = 85^\circ$, khối tâm nằm dưới đỉnh cung $0{,}5\ \mathrm{m} - 0{,}336\ \mathrm{m} = 16{,}4\ \mathrm{cm}$. Khi đỉnh cung đi qua phía trên xà $10\ \mathrm{cm}$, khối tâm nằm dưới xà $6{,}4\ \mathrm{cm}$, trong khi lần lượt từng phần của thân người đều đi qua phía trên xà. Vận động viên vượt qua được một mức xà cao hơn đỉnh của parabol.
 
 ::: figure fig:high-jumper-cm {fig=m1-05-high-jumper-cm width=1}
 Mô hình một vận động viên nhảy cao kiểu úp lưng qua mức xà $2{,}0\ \mathrm{m}$: thân người là một dải uốn quanh xà, nhìn từ bên cạnh, xà nhìn theo chiều dọc. Mọi phần của thân người đi qua phía trên xà, nhưng khối tâm đi qua phía dưới xà $6{,}4\ \mathrm{cm}$, trên parabol nét đứt.

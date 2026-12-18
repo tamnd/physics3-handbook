@@ -24,7 +24,7 @@ A car in a crash test against a rigid wall at $50\ \mathrm{km/h}$. The front cru
 
 Sports scientists use force plates. A force plate is a stiff platform on load cells, and it records the vertical force of the feet many hundred times each second. The area under the force minus the weight, from the start of a jump to the instant the feet leave the plate, is the impulse on the body. Divide it by the mass and you get the speed at take-off. A jumper of $70\ \mathrm{kg}$ with a net impulse of $168\ \mathrm{N\,s}$ leaves the plate at $2.4\ \mathrm{m/s}$.
 
-Engineers rate a rocket engine by its specific impulse: the impulse that it gives for each kilogram of fuel that it burns. By @eq:rocket-motion this is the exhaust speed $u$, in $\mathrm{N\,s/kg} = \mathrm{m/s}$. Many books divide it by $g_\mathrm{n}$ and give it in seconds. The F-1 engines of the Saturn V had $2594\ \mathrm{N\,s/kg}$, or $264.6\ \mathrm{s}$, at sea level, the mean of the five engines [@msfc1969, Table 5-1]. Engines that burn hydrogen reach $4$ to $4.5\ \mathrm{km/s}$ in space, and the ion engines of space probes reach $30\ \mathrm{km/s}$ with a tiny thrust.
+Engineers rate a rocket engine by its specific impulse: the impulse that it gives for each kilogram of fuel that it burns. By @eq:rocket-motion this is the exhaust speed $u$, in $\mathrm{N\,s/kg} = \mathrm{m/s}$. Many books divide it by $g_\mathrm{n}$ and give it in seconds. The F-1 engines of the Saturn V had $2594.4\ \mathrm{N\,s/kg}$, or $264.6\ \mathrm{s}$, at sea level, the mean of the five engines [@msfc1969, Table 5-1]. Engines that burn hydrogen reach $4$ to $4.5\ \mathrm{km/s}$ in space, and the ion engines of space probes reach $30\ \mathrm{km/s}$ with a tiny thrust.
 
 ## Where it goes
 

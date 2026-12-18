@@ -1,7 +1,7 @@
 ---
 title: Quan niệm sai
 source: content/M1-mechanics/05-momentum/08-momentum-misconceptions.md
-source_hash: "fe16bfc5"
+source_hash: "12437091"
 translator: agent:m1ch05
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Mỗi khối dưới đây nêu một quan niệm sai thường gặp, giải th
 
 *Vì sao có vẻ đúng.* Ô tô bị bẹp và bị hất lùi, còn xe tải gần như không chậm lại. Tác dụng rất khác nhau, nên lực có vẻ cũng khác nhau.
 
-*Vật lí.* Hai lực là một cặp lực của định luật III, nên chúng bằng nhau và ngược chiều tại mọi thời điểm của va chạm. Xung lượng của chúng cũng bằng nhau và ngược chiều, và hai động lượng thay đổi cùng một lượng, như ở @sec:conservation-of-momentum. Tác dụng khác nhau vì khối lượng khác nhau. Cùng một độ biến thiên động lượng làm vận tốc của ô tô nhỏ thay đổi nhiều và vận tốc của xe tải thay đổi ít. @fig:misconception-heavier-wins vẽ các lực và các độ biến thiên vận tốc.
+*Vật lí.* Hai lực là một cặp lực của định luật 3 Newton, nên chúng bằng nhau và ngược chiều tại mọi thời điểm của va chạm. Xung lượng của chúng cũng bằng nhau và ngược chiều, và hai động lượng thay đổi cùng một lượng, như ở @sec:conservation-of-momentum. Tác dụng khác nhau vì khối lượng khác nhau. Cùng một độ biến thiên động lượng làm vận tốc của ô tô nhỏ thay đổi nhiều và vận tốc của xe tải thay đổi ít. @fig:misconception-heavier-wins vẽ các lực và các độ biến thiên vận tốc.
 :::
 
 ::: figure fig:misconception-heavier-wins {fig=m1-05-misconception-heavier-wins width=1}
@@ -25,7 +25,7 @@ Một xe tải $10\,000\ \mathrm{kg}$ và một ô tô $1000\ \mathrm{kg}$ va ch
 
 *Vì sao có vẻ đúng.* Trong va chạm như thế rõ ràng có thứ bị mất: động năng giảm, và các vật nóng lên và bị méo.
 
-*Vật lí.* Thứ bị mất là động năng, không phải động lượng. Tổng động lượng của một hệ cô lập không đổi bất kể nội lực làm gì, như @sec:conservation-of-momentum chỉ ra. Đất nặn, keo dính và kim loại bị bẹp đều cho nội lực theo từng cặp. Trong các lần đo dính của @lab:toy-car-collisions, tổng động lượng sau bằng tổng trước trong phạm vi thanh sai số, trong khi một nửa động năng hoặc hơn đã mất.
+*Vật lí.* Thứ bị mất là động năng, không phải động lượng. Tổng động lượng của một hệ cô lập không đổi bất kể nội lực làm gì, như @sec:conservation-of-momentum chỉ ra. Đất nặn, keo dính và kim loại bị bẹp đều cho nội lực theo từng cặp. Trong các lần đo dính của @lab:toy-car-collisions, tổng động lượng sau bằng tổng trước trong phạm vi thanh sai số, trong khi khoảng một nửa động năng hoặc hơn đã mất.
 :::
 
 ::: misconception mis:rocket-needs-air (Tên lửa cần không khí để đẩy vào)

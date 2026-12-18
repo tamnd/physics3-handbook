@@ -1,12 +1,12 @@
 ---
 title: Tia và dòng chảy
 source: content/M1-mechanics/05-momentum/06-jets-and-streams.md
-source_hash: "efe64a19"
+source_hash: "a99e5f09"
 translator: agent:m1ch05
 reviewed_by: ""
 ---
 
-Một dòng nước, dòng khí hay dòng cát mang theo động lượng. Khi dòng ấy đổi hướng hay dừng lại, động lượng của nó thay đổi, và phải có một vật nào đó đẩy lên nó. Theo định luật III, dòng chảy đẩy ngược lại vật đó. Phương pháp của @sec:changing-mass cho ngay lực này: chọn một tập hợp hạt cố định, rồi tìm tốc độ biến thiên động lượng của nó.
+Một dòng nước, dòng khí hay dòng cát mang theo động lượng. Khi dòng ấy đổi hướng hay dừng lại, động lượng của nó thay đổi, và phải có một vật nào đó đẩy lên nó. Theo định luật 3 Newton, dòng chảy đẩy ngược lại vật đó. Phương pháp của @sec:changing-mass cho ngay lực này: chọn một tập hợp hạt cố định, rồi tìm tốc độ biến thiên động lượng của nó.
 
 ## Tia nước đập vào tấm phẳng
 
@@ -16,7 +16,7 @@ Một tia nước đập thẳng vào một tấm phẳng và tỏa ra hai bên 
 Bên trái: một tia nước $\dot{m} = 2\ \mathrm{kg/s}$ với $v = 10\ \mathrm{m/s}$ đập vào một tấm phẳng rồi chảy ra hai bên. Mỗi giây tấm lấy đi động lượng $\dot{m} v = 20\ \mathrm{kg\,m/s}$ theo phương của tia, nên tia đẩy tấm với lực $20\ \mathrm{N}$. Bên phải: một cái gáo hắt nước quay ngược lại với cùng tốc độ. Độ biến thiên động lượng tăng gấp đôi, và lực cũng vậy.
 :::
 
-Ta chọn hệ gồm phần nước trong một hộp bao quanh tấm, cùng với phần nước sẽ đi vào hộp trong $\mathrm{d}t$ tiếp theo. Trong thời gian $\mathrm{d}t$, một khối lượng $\dot{m}\,\mathrm{d}t$ đi vào hộp với động lượng $\dot{m} v\,\mathrm{d}t$ theo phương của tia. Cũng khối lượng đó đi ra hai bên, không có động lượng theo phương của tia. Ở mỗi thời điểm, nước trong hộp vẫn chuyển động như cũ. Vậy động lượng của hệ theo phương của tia giảm đi $\dot{m} v\,\mathrm{d}t$, và tấm đẩy nước ngược lại với lực $\dot{m} v$. Theo định luật III, nước đẩy tấm về phía trước với lực
+Ta chọn hệ gồm phần nước trong một hộp bao quanh tấm, cùng với phần nước sẽ đi vào hộp trong $\mathrm{d}t$ tiếp theo. Trong thời gian $\mathrm{d}t$, một khối lượng $\dot{m}\,\mathrm{d}t$ đi vào hộp với động lượng $\dot{m} v\,\mathrm{d}t$ theo phương của tia. Cũng khối lượng đó đi ra hai bên, không có động lượng theo phương của tia. Ở mỗi thời điểm, nước trong hộp vẫn chuyển động như cũ. Vậy động lượng của hệ theo phương của tia giảm đi $\dot{m} v\,\mathrm{d}t$, và tấm đẩy nước ngược lại với lực $\dot{m} v$. Theo định luật 3 Newton, nước đẩy tấm về phía trước với lực
 $$ F = \dot{m} v. $$ {#eq:jet-force}
 
 ::: example ex:jet-plate (Tia nước đập vào tấm phẳng)
@@ -27,7 +27,7 @@ Lực phụ thuộc vào tích $\dot{m} v$. Một tia nhanh gấp đôi qua cùn
 
 ## Lực đẩy của vòi nước
 
-Nước vào vòi chậm từ vòi máy và ra khỏi đầu phun rất nhanh. Mỗi giây vòi truyền cho nước động lượng $\dot{m} v$, nên theo định luật III nước đẩy đầu phun lùi lại với lực $\dot{m} v$. Người lính cứu hỏa cảm nhận rõ lực đẩy này, như trên @fig:hose-push.
+Nước vào vòi chậm từ vòi máy và ra khỏi đầu phun rất nhanh. Mỗi giây vòi truyền cho nước động lượng $\dot{m} v$, nên theo định luật 3 Newton nước đẩy đầu phun lùi lại với lực $\dot{m} v$. Người lính cứu hỏa cảm nhận rõ lực đẩy này, như trên @fig:hose-push.
 
 ::: figure fig:hose-push {fig=m1-05-hose-push width=1}
 Một vòi chữa cháy phun $1000$ lít nước mỗi phút với tốc độ $30\ \mathrm{m/s}$. Nước nhận động lượng với tốc độ $\dot{m} v$, nên nó đẩy đầu phun lùi lại với lực khoảng $500\ \mathrm{N}$. Hai người lính cứu hỏa giữ đầu phun và chúi người về phía trước để chống lại lực đẩy.
@@ -37,4 +37,4 @@ Một vòi tưới vườn phun $0{,}25\ \mathrm{kg/s}$ với $10\ \mathrm{m/s}$
 
 ## Dòng động lượng
 
-Tia nước trên @fig:jet-on-plate cho ta một cách nhìn mới về động lượng. Một dòng có khối lượng riêng $\rho$ chuyển động với tốc độ $v$ qua diện tích $A$ mang theo khối lượng $\rho A v$ mỗi giây, và mỗi kilôgam mang động lượng $v$. Vậy mỗi giây dòng mang động lượng $\rho v^2 A$, tức $\rho v^2$ qua mỗi mét vuông. Dòng động lượng này có đơn vị của áp suất, $\mathrm{N/m^2}$. Khi dòng dừng lại ở một bức tường, bức tường chịu áp suất ấy, giống như mặt người đi xe đạp cảm nhận gió. Động lượng chảy qua không gian như khối lượng, và lực tác dụng lên một vật là tốc độ động lượng chảy vào vật đó. Tập M5, Cơ học chất lưu, viết định luật II cho chất lưu dưới dạng cân bằng giữa động lượng chảy vào và chảy ra khỏi một hộp cố định. Các tập về điện từ học, bắt đầu từ E1, cho thấy ánh sáng cũng mang động lượng, và ánh sáng Mặt Trời đẩy lên một tấm gương với một áp suất nhỏ.
+Tia nước trên @fig:jet-on-plate cho ta một cách nhìn mới về động lượng. Một dòng có khối lượng riêng $\rho$ chuyển động với tốc độ $v$ qua diện tích $A$ mang theo khối lượng $\rho A v$ mỗi giây, và mỗi kilôgam mang động lượng $v$. Vậy mỗi giây dòng mang động lượng $\rho v^2 A$, tức $\rho v^2$ qua mỗi mét vuông. Dòng động lượng này có đơn vị của áp suất, $\mathrm{N/m^2}$. Khi dòng dừng lại ở một bức tường và chảy đi dọc theo tường, bức tường chịu lực $\rho v^2 A$. Gió đẩy lên mặt người đi xe đạp với một áp suất cùng bậc độ lớn. Động lượng chảy qua không gian như khối lượng, và lực tác dụng lên một vật là tốc độ động lượng chảy vào vật đó. Tập M5, Cơ học chất lưu, viết định luật 2 Newton cho chất lưu dưới dạng cân bằng giữa động lượng chảy vào và chảy ra khỏi một hộp cố định. Các tập về điện từ học, bắt đầu từ E1, cho thấy ánh sáng cũng mang động lượng, và ánh sáng Mặt Trời đẩy lên một tấm gương với một áp suất nhỏ.
