@@ -12,6 +12,11 @@
 #   source:      SI (the SI Brochure), CODATA, IAU or PDG
 #   version:     the version of the source, as "2022" for CODATA 2022
 #
+# Two fields are optional:
+#
+#   digits:      the significant digits that \const{key} prints at every level, as 3 for g
+#   note:        a note on the value, as for g, a rounded value and not a measured one
+#
 # The values of CODATA are those of the NIST table of the 2022 adjustment (https://physics.nist.gov/cuu/Constants/Table/allascii.txt), copied with their digits. A new adjustment changes the values here, in one pull request, with a note in the CHANGELOG.
 #
 # To add a constant: copy an entry, keep the digits of the source, and give the source and the version.
@@ -219,6 +224,16 @@ g_n:
   unit: m/s^2
   source: CODATA
   version: "2022"
+g:
+  symbol: 'g'
+  name: acceleration of free fall, a typical value at the surface of the Earth
+  value: "9.81"
+  uncertainty: exact
+  unit: m/s^2
+  source: CODATA
+  version: "2022"
+  digits: 3
+  note: the rounding of g_n = 9.80665 m/s^2 to 3 digits. The local value of g is from 9.78 m/s^2 at the equator to 9.83 m/s^2 at the poles. \const{g} prints 9.81 at every level; \const{g_n} is the standard value.
 atm:
   symbol: 'p_\mathrm{atm}'
   name: standard atmosphere
