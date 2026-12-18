@@ -1,0 +1,8 @@
+# The labels of figs/E1/e1-01-coulomb-data.py in Vietnamese.
+'separation (degrees)': 'khoảng cách (độ)'
+'twist (degrees)': 'góc xoắn (độ)'
+'slope $-2$': 'hệ số góc $-2$'
+'$8.5^\circ,\ 575.5^\circ$': '$8{,}5^\circ;\ 575{,}5^\circ$'
+'$18^\circ,\ 144^\circ$': '$18^\circ;\ 144^\circ$'
+'$36^\circ,\ 36^\circ$': '$36^\circ;\ 36^\circ$'
+'A log-log plot of the twist angle in degrees against the separation in degrees for Coulomb''s three trials. The points at 36, 18 and 8.5 degrees have twists of 36, 144 and 575.5 degrees. A straight line of slope minus 2 passes through the first two points and a little above the third. Horizontal error bars of half a degree show an assumed reading uncertainty.': 'Đồ thị log-log của góc xoắn (độ) theo khoảng cách (độ) trong ba lần đo của Coulomb. Các điểm ở 36, 18 và 8,5 độ có góc xoắn 36, 144 và 575,5 độ. Một đường thẳng có hệ số góc trừ 2 đi qua hai điểm đầu và nằm hơi cao hơn điểm thứ ba. Thanh sai số nằm ngang nửa độ là độ bất định đọc số giả định.'

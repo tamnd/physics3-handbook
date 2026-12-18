@@ -1,0 +1,10 @@
+# The labels of figs/E1/e1-01-ring.py in Vietnamese.
+'(a)~a ring of charges': '(a)~một vòng điện tích'
+'(b)~the force on $Q$': '(b)~lực tác dụng lên $Q$'
+'point charge $Nq$': 'điện tích điểm $Nq$'
+'ring': 'vòng'
+'$0.1$': '$0{,}1$'
+'$0.2$': '$0{,}2$'
+'$0.3$': '$0{,}3$'
+'$0.4$': '$0{,}4$'
+'Left: a ring of eight positive charges seen at a slant, with a charge Q on the axis above the centre. The forces from two opposite ring charges are drawn, each split into an axial part and a sideways part; the sideways parts cancel. Right: the axial force on Q against z over R, from 0 to 4. It rises from zero, peaks at z equal R over the square root of 2, and falls; a dashed curve shows the point charge law, which it meets at large z.': 'Bên trái: một vòng gồm tám điện tích dương nhìn nghiêng, với điện tích Q trên trục, phía trên tâm. Lực do hai điện tích đối diện trên vòng tác dụng được vẽ ra, mỗi lực tách thành một phần dọc trục và một phần ngang; các phần ngang triệt tiêu nhau. Bên phải: lực dọc trục tác dụng lên Q theo z chia cho R, từ 0 đến 4. Lực tăng từ không, đạt cực đại tại z bằng R chia cho căn bậc hai của 2, rồi giảm; một đường nét đứt biểu diễn định luật của điện tích điểm, trùng với đường cong khi z lớn.'

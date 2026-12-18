@@ -1,0 +1,5 @@
+# The labels of figs/E1/e1-01-neutral-not-empty.py in Vietnamese.
+'(a)~neutral': '(a)~trung hoà'
+'(b)~negative': '(b)~nhiễm điện âm'
+'(c)~positive': '(c)~nhiễm điện dương'
+'Three boxes of the same size, each filled with many plus and minus signs. The first, labelled neutral, has 24 plus signs and 24 minus signs. The second, labelled negative, has 24 plus signs and 27 minus signs. The third, labelled positive, has 24 plus signs and 21 minus signs.': 'Ba hộp cùng kích thước, mỗi hộp chứa nhiều dấu cộng và dấu trừ. Hộp thứ nhất, ghi trung hoà, có 24 dấu cộng và 24 dấu trừ. Hộp thứ hai, ghi nhiễm điện âm, có 24 dấu cộng và 27 dấu trừ. Hộp thứ ba, ghi nhiễm điện dương, có 24 dấu cộng và 21 dấu trừ.'

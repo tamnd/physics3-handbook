@@ -1,0 +1,8 @@
+# The labels of figs/E1/e1-01-polarization.py in Vietnamese.
+'attraction': 'lực hút'
+'repulsion': 'lực đẩy'
+'balloon': 'quả bóng'
+'wall (insulator)': 'bức tường (vật cách điện)'
+'(a)~one molecule': '(a)~một phân tử'
+'(b)~a wall near a balloon': '(b)~bức tường gần quả bóng'
+'Two panels. In the first, one molecule near a negative charge: its electron cloud is shifted away from the charge and the nucleus is nearer; a short distance separates the two centres. The attraction on the near positive end is drawn as a longer arrow than the repulsion on the far negative end. In the second, a row of such molecules in an insulator near a negative balloon, all shifted the same way, with a layer of positive charge on the surface nearest the balloon and negative charge on the far surface.': 'Hai hình. Ở hình thứ nhất, một phân tử ở gần một điện tích âm: đám mây electron của nó bị đẩy lệch ra xa điện tích, còn hạt nhân ở gần hơn; tâm của hai phần cách nhau một đoạn ngắn. Lực hút lên đầu dương ở gần được vẽ bằng mũi tên dài hơn lực đẩy lên đầu âm ở xa. Ở hình thứ hai, một hàng phân tử như vậy trong một vật cách điện ở gần một quả bóng nhiễm điện âm, tất cả đều lệch theo cùng một hướng, tạo ra một lớp điện tích dương ở mặt gần quả bóng nhất và điện tích âm ở mặt xa.'

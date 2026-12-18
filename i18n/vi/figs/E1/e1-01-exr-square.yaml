@@ -1,0 +1,3 @@
+# The labels of figs/E1/e1-01-exr-square.py in Vietnamese.
+'$a = 0.10\ \mathrm{m}$': '$a = 0{,}10\ \mathrm{m}$'
+'A square with side 0.10 m. Its corners carry plus q, minus q, plus q and minus q in turn, so that each charge has neighbours of the opposite sign.': 'Một hình vuông cạnh 0,10 m. Lần lượt ở các đỉnh là các điện tích cộng q, trừ q, cộng q và trừ q, nên mỗi điện tích có hai điện tích kề bên trái dấu với nó.'

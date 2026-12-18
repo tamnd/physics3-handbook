@@ -11,8 +11,98 @@
     vi: điện tích
   forms:
     en: [electric charges]
-  home: E1/01-charge
-  prerequisites: []
+  home: E1/01-charge/01-chg-two-kinds
+  prerequisites: [force]
+- id: triboelectric-effect
+  term:
+    en: triboelectric effect
+    vi: hiệu ứng ma sát điện
+  home: E1/01-charge/01-chg-two-kinds
+  prerequisites: [electric-charge]
+- id: charge-conservation
+  term:
+    en: charge conservation
+    vi: định luật bảo toàn điện tích
+  home: E1/01-charge/02-chg-conservation
+  prerequisites: [electric-charge]
+- id: elementary-charge
+  term:
+    en: elementary charge
+    vi: điện tích nguyên tố
+  home: E1/01-charge/02-chg-conservation
+  prerequisites: [electric-charge]
+- id: charge-quantization
+  term:
+    en: charge quantization
+    vi: sự lượng tử hoá điện tích
+  home: E1/01-charge/02-chg-conservation
+  prerequisites: [elementary-charge]
+- id: conductor
+  term:
+    en: conductor
+    vi: vật dẫn điện
+  forms:
+    en: [conductors]
+  home: E1/01-charge/03-chg-conductors
+  prerequisites: [electric-charge]
+- id: insulator
+  term:
+    en: insulator
+    vi: vật cách điện
+  forms:
+    en: [insulators]
+  home: E1/01-charge/03-chg-conductors
+  prerequisites: [electric-charge]
+- id: charging-by-induction
+  term:
+    en: charging by induction
+    vi: nhiễm điện do hưởng ứng
+  home: E1/01-charge/03-chg-conductors
+  prerequisites: [conductor]
+- id: electrical-ground
+  term:
+    en: electrical ground
+    vi: nối đất
+  home: E1/01-charge/03-chg-conductors
+  prerequisites: [conductor]
+- id: electroscope
+  term:
+    en: electroscope
+    vi: điện nghiệm
+  forms:
+    en: [electroscopes]
+  home: E1/01-charge/03-chg-conductors
+  prerequisites: [conductor]
+- id: polarization-of-matter
+  term:
+    en: polarization
+    vi: sự phân cực
+  home: E1/01-charge/03-chg-conductors
+  prerequisites: [insulator]
+- id: coulombs-law
+  term:
+    en: Coulomb's law
+    vi: định luật Coulomb
+  home: E1/01-charge/04-chg-coulomb-law
+  prerequisites: [electric-charge, force]
+- id: coulomb-constant
+  term:
+    en: Coulomb constant
+    vi: hằng số Coulomb
+  home: E1/01-charge/04-chg-coulomb-law
+  prerequisites: [coulombs-law]
+- id: vacuum-permittivity
+  term:
+    en: vacuum permittivity
+    vi: hằng số điện
+  home: E1/01-charge/04-chg-coulomb-law
+  prerequisites: [coulomb-constant]
+- id: superposition-principle
+  term:
+    en: superposition principle
+    vi: nguyên lí chồng chất
+  home: E1/01-charge/05-chg-superposition
+  prerequisites: [coulombs-law]
 - id: electric-field
   term:
     en: electric field

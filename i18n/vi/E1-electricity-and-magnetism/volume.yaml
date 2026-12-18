@@ -1,0 +1,29 @@
+source: content/E1-electricity-and-magnetism/volume.yaml
+source_hash: "481fbde5"
+translator: agent
+reviewed_by: ""
+code: E1
+title: Điện và Từ
+description: >-
+  Mọi động cơ, điện thoại và đường dây tải điện đều hoạt động theo các định luật của cuốn sách này, và cũng chính các định luật đó tiên đoán ánh sáng. Bạn học bốn phương trình trường của Maxwell từ những thí nghiệm do chính bạn làm với một quả bóng bay, một chiếc điện thoại, một cuộn dây và một cái cân nhà bếp. Cuối sách, bạn tính tốc độ ánh sáng từ hai hằng số mà bạn đã đo trên bàn làm việc.
+slug: electricity-and-magnetism
+level: undergraduate
+year: 1
+budget: 460
+prerequisites: [M1]
+math3: [N2]
+units: SI
+chapters:
+  - 01-charge
+  - 02-electric-field
+  - 03-gauss-law
+  - 04-potential
+  - 05-capacitors
+  - 06-current
+  - 07-magnetic-field
+  - 08-sources-of-field
+  - 09-magnetism-in-matter
+  - 10-faraday-law
+  - 11-inductance-ac
+  - 12-maxwell-equations
+  - 13-em-waves

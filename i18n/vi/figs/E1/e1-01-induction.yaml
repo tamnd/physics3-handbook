@@ -1,0 +1,6 @@
+# The labels of figs/E1/e1-01-induction.py in Vietnamese.
+'(a)~rod near': '(a)~thanh ở gần'
+'(b)~grounded': '(b)~nối đất'
+'(c)~ground removed': '(c)~ngắt nối đất'
+'(d)~rod taken away': '(d)~đưa thanh ra xa'
+'Four panels of a metal sphere on an insulating stand and a negative rod. Panel a: the rod is near; the free electrons of the sphere gather on the far side, leaving the near side positive. Panel b: a wire connects the far side to the ground; electrons flow from the sphere to the ground. Panel c: the ground wire is removed while the rod stays; the sphere has a positive net charge on its near side. Panel d: the rod is removed; the positive charge spreads over the whole sphere.': 'Bốn hình của một quả cầu kim loại trên giá cách điện và một thanh nhiễm điện âm. Hình a: thanh ở gần; các electron tự do của quả cầu dồn về phía xa, để lại phía gần nhiễm điện dương. Hình b: một sợi dây nối phía xa với đất; electron chạy từ quả cầu xuống đất. Hình c: ngắt dây nối đất trong khi thanh vẫn ở đó; quả cầu mang điện tích dương ở phía gần thanh. Hình d: đưa thanh ra xa; điện tích dương phân bố trên toàn quả cầu.'

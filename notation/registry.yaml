@@ -1,0 +1,52 @@
+# The notation registry that phb reads (notation/registry.yaml): each symbol of the tables of symbols of the
+# chapters, once. The fields are latex, macro, args, meaning, concept, volume and local. A macro equal to the symbol
+# as the text writes it only names the symbol. The symbols and conventions of each shelf are in notation/<shelf>.yaml;
+# an entry joins this file when a chapter that is written lists it in its table.
+symbols:
+  # E1 Electricity and Magnetism, chapter 1
+  - latex: 'q'
+    meaning: electric charge
+    concept: electric-charge
+    volume: E1
+  - latex: 'Q'
+    meaning: electric charge
+    concept: electric-charge
+    volume: E1
+  - latex: 'e'
+    meaning: the elementary charge
+    concept: elementary-charge
+    volume: E1
+  - latex: 'N'
+    meaning: a whole number of elementary charges
+    volume: E1
+  - latex: '\eta'
+    meaning: the viscosity of a fluid
+    volume: E1
+  - latex: 'e_1'
+    macro: 'e_1'
+    meaning: the apparent charge of a drop from Stokes's law
+    volume: E1
+  - latex: 'k'
+    meaning: the Coulomb constant, 1/(4 pi epsilon_0)
+    concept: coulomb-constant
+    volume: E1
+  - latex: '\varepsilon_0'
+    macro: '\varepsilon_0'
+    meaning: the vacuum permittivity
+    concept: vacuum-permittivity
+    volume: E1
+  - latex: '\mathbf{r}_{12}'
+    macro: '\mathbf{r}_{12}'
+    meaning: the vector from charge 2 to charge 1
+    volume: E1
+  - latex: '\hat{\mathbf{r}}_{12}'
+    macro: '\hat{\mathbf{r}}_{12}'
+    meaning: the unit vector from charge 2 to charge 1
+    volume: E1
+  - latex: '\mathbf{F}_{12}'
+    macro: '\mathbf{F}_{12}'
+    meaning: the force on charge 1 from charge 2
+    volume: E1
+  - latex: '\epsilon'
+    meaning: the change of the exponent in 1/r^(2+epsilon)
+    volume: E1

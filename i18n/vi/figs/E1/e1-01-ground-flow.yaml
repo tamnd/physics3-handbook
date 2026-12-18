@@ -1,0 +1,6 @@
+# The labels of figs/E1/e1-01-ground-flow.py in Vietnamese.
+'electrons': 'electron'
+'ground': 'đất'
+'(a)~negative rod': '(a)~thanh nhiễm điện âm'
+'(b)~positive rod': '(b)~thanh nhiễm điện dương'
+'Two panels of a metal sphere connected to the ground by a wire. In the first, a negative rod is near the sphere, and the arrows show electrons flowing from the sphere down into the ground. In the second, a positive rod is near the sphere, and the arrows show electrons flowing from the ground up into the sphere.': 'Hai hình của một quả cầu kim loại nối đất bằng một sợi dây. Ở hình thứ nhất, một thanh nhiễm điện âm ở gần quả cầu, các mũi tên cho thấy electron chạy từ quả cầu xuống đất. Ở hình thứ hai, một thanh nhiễm điện dương ở gần quả cầu, các mũi tên cho thấy electron chạy từ đất lên quả cầu.'
