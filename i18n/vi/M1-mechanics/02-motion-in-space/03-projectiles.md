@@ -1,7 +1,7 @@
 ---
 title: Chuyển động ném
 source: content/M1-mechanics/02-motion-in-space/03-projectiles.md
-source_hash: "e35925b4"
+source_hash: "9fc78980"
 translator: agent:m1ch02
 reviewed_by: ""
 ---
@@ -25,6 +25,10 @@ Mô hình đưa ra bốn giả thiết.
 4. Không khí không tác dụng gì. Điều này đúng khi tốc độ nhỏ so với tốc độ giới hạn của vật (@sec:projectiles-in-air). Với một viên bi ném với vài mét trên giây, nó đúng đến khoảng 1 phần trăm. Với một quả bóng bàn, nó sai sau vài mét.
 
 Sự quay của Trái Đất thêm vào một gia tốc không quá $2\Omega v$, với $\Omega = 7{,}3 \times 10^{-5}$ rad/s. Với một quả bóng bay 10 m/s, gia tốc này là $1{,}5 \times 10^{-3}$ m/s², khoảng $1{,}5 \times 10^{-4}$ lần $g$ (Chương 13). Ta bỏ qua nó.
+:::
+
+::: lean mod:projectile
+Lean phát biểu mô hình này dưới dạng một cấu trúc. Một vật bị ném có độ lớn $g > 0$ của gia tốc trọng trường, một tốc độ ném $v_0$, một góc ném $\theta$, một vị trí $(x, y)$ và một vận tốc $(v_x, v_y)$. Nó xuất phát từ gốc tọa độ với $v_x = v_0\cos\theta$ và $v_y = v_0\sin\theta$, và tại mọi thời điểm $\dot v_x = 0$ và $\dot v_y = -g$. Vậy vật là một chất điểm, không có không khí, $\mathbf{g}$ không đổi và Trái Đất không quay. Từ các giả thiết này Lean suy ra $x(t)$, $y(t)$ và $v_y(t)$ của @eq:projectile-position và @eq:projectile-velocity.
 :::
 
 ## Hai thành phần không ảnh hưởng đến nhau {#sec:independent-components}
@@ -63,6 +67,10 @@ Một vật bị ném rời mặt đất phẳng với tốc độ $v_0$ theo g�
 $$ t_\text{f} = \frac{2v_0\sin\theta}{g}, \qquad R = \frac{v_0^2\sin 2\theta}{g}, \qquad y_\text{max} = \frac{v_0^2\sin^2\theta}{2g}. $$ {#eq:projectile-range}
 
 Với $0 < \theta < \pi/2$, $\sin 2\theta \leq 1$, và dấu bằng chỉ xảy ra khi $2\theta = \pi/2$. Vậy với một tốc độ cho trước, tầm xa lớn nhất khi $\theta = \pi/4$, và khi đó $R_\text{max} = v_0^2/g$. Ngoài ra $\sin(2(\pi/2 - \theta)) = \sin(\pi - 2\theta) = \sin 2\theta$, nên hai góc $\theta$ và $\pi/2 - \theta$ cho cùng một tầm xa.
+:::
+
+::: lean der:projectile-range
+Lean kiểm tra phép suy ra này trong mô hình của @mod:projectile, với $v_0 > 0$ và $0 < \theta < \pi/2$. Với $t > 0$, độ cao bằng không chỉ tại $t_\text{f}$, và ba kết quả của @eq:projectile-range đúng. Tại $t_\text{f}/2$ vận tốc theo phương thẳng đứng bằng không, và không lúc nào độ cao vượt quá $y_\text{max}$. Lean cũng chỉ ra $R \le v_0^2/g$, với dấu bằng chỉ tại $\theta = \pi/4$, và góc $\pi/2 - \theta$ cho cùng một tầm xa.
 :::
 
 @fig:range-vs-angle vẽ tầm xa theo góc ném. Gần 45°, đường cong bằng phẳng: ở 40° hoặc 50°, tầm xa bằng $\sin 80^\circ = 0{,}985$ lần giá trị lớn nhất. Một sai số nhỏ của góc gần 45° làm mất ít tầm xa. @fig:same-range-pairs cho thấy hai cặp góc chạm đất tại cùng một điểm. Đường đi dốc hơn trong mỗi cặp ở lâu hơn trong không khí và lên cao hơn.

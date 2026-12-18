@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/M1-mechanics/02-motion-in-space/summary.md
-source_hash: "8c04106a"
+source_hash: "eea08b30"
 translator: agent:m1ch02
 reviewed_by: ""
 ---
@@ -17,6 +17,7 @@ reviewed_by: ""
 - Lực cản tuyến tính giữ các thành phần tách rời và có một nghiệm chính xác; vật không thể vượt qua $x = v_{0x}v_t/g$ (@der:linear-drag-path). Lực cản bậc hai liên kết các thành phần và cần một nghiệm số. Trong không khí, đường đi không đối xứng, đoạn rơi lâu hơn đoạn lên, và góc tốt nhất nhỏ hơn 45° (@sec:best-angle).
 - Trong tọa độ cực của mặt phẳng, $\hat{\mathbf{r}}$ và $\hat{\boldsymbol{\theta}}$ quay cùng với vật: $\dot{\hat{\mathbf{r}}} = \dot{\theta}\,\hat{\boldsymbol{\theta}}$ và $\dot{\hat{\boldsymbol{\theta}}} = -\dot{\theta}\,\hat{\mathbf{r}}$ (@prop:polar-unit-derivatives), và $\mathbf{v} = \dot{r}\,\hat{\mathbf{r}} + r\dot{\theta}\,\hat{\boldsymbol{\theta}}$.
 - Trong chuyển động tròn đều (@def:uniform-circular-motion) với vận tốc góc $\omega$ (@def:angular-velocity), $v = \omega r$, $T = 2\pi/\omega$, và gia tốc hướng tâm là $\mathbf{a} = -\omega^2\mathbf{r}$, có độ lớn $v^2/r$ (@der:centripetal-acceleration). Khi tốc độ thay đổi, $\mathbf{a}$ có thêm phần $\mathrm{d}v/\mathrm{d}t$ dọc theo chuyển động (@eq:circular-acceleration).
+- Lean kiểm tra gì. physics3-lean kiểm tra @prop:vector-derivative, @prop:tangent-normal-acceleration và @der:projectile-range, và nó phát biểu mô hình của @mod:projectile. Nó coi sự quay của tiếp tuyến, $\dot{\hat{\mathbf{t}}} = (v/\rho)\,\hat{\mathbf{n}}$, là cho trước; chương này suy ra nó từ bán kính cong.
 
 ## Ký hiệu
 

@@ -22,6 +22,10 @@ $$ \dot{\mathbf{r}} = \dot{x}\,\hat{\mathbf{x}} + \dot{y}\,\hat{\mathbf{y}} + \d
 The fraction in @eq:velocity-vector has the components $(x(t + \Delta t) - x(t))/\Delta t$ and the same for $y$ and $z$, because the unit vectors do not change. A vector tends to a limit when each of its components does, since the length of the difference is at most the sum of the sizes of the component differences. Each component fraction tends to the derivative $\dot{x}$, $\dot{y}$ or $\dot{z}$.
 :::
 
+::: lean prop:vector-derivative
+Lean checks this proposition at one time $t$. If $x$, $y$ and $z$ have the derivatives $\dot x$, $\dot y$ and $\dot z$ at $t$, then $\mathbf{r}$ has the derivative of @eq:derivative-components at $t$. The three vectors need only be fixed. In Lean they can be any three fixed vectors of a real normed space, so they need not have length 1 or be at right angles.
+:::
+
 So $v_x = \dot{x}$, $v_y = \dot{y}$, $v_z = \dot{z}$, and in the same way $a_x = \dot{v}_x = \ddot{x}$ and so on. A motion in space is three motions on lines, one along each axis, and Chapter 1 handles each of them. The proposition needs fixed unit vectors. In @sec:circular-motion the unit vectors turn with the body, and their derivatives then add new terms.
 
 ## The velocity is tangent to the path
@@ -56,6 +60,10 @@ $$ \mathbf{a} = \frac{\mathrm{d}v}{\mathrm{d}t}\,\hat{\mathbf{t}} + \frac{v^2}{\
 
 ::: proof
 Take the derivative of $\mathbf{v} = v\,\hat{\mathbf{t}}$ with the product rule: $\mathbf{a} = \dot{v}\,\hat{\mathbf{t}} + v\,\dot{\hat{\mathbf{t}}}$. The vector $\hat{\mathbf{t}}$ has length 1 at all times, so $\hat{\mathbf{t}} \cdot \hat{\mathbf{t}} = 1$. The derivative of this equation is $2\,\hat{\mathbf{t}} \cdot \dot{\hat{\mathbf{t}}} = 0$, so $\dot{\hat{\mathbf{t}}}$ is at right angles to $\hat{\mathbf{t}}$. It points toward the inner side of the bend, along $\hat{\mathbf{n}}$, because the tangent turns that way. In the time $\mathrm{d}t$ the tangent turns by $\mathrm{d}\psi = \mathrm{d}s/\rho = v\,\mathrm{d}t/\rho$, and a unit vector that turns by a small angle $\mathrm{d}\psi$ changes by an arrow of length $\mathrm{d}\psi$. So $\lvert\dot{\hat{\mathbf{t}}}\rvert = v/\rho$ and $v\,\dot{\hat{\mathbf{t}}} = (v^2/\rho)\,\hat{\mathbf{n}}$.
+:::
+
+::: lean prop:tangent-normal-acceleration
+Lean checks the step of the product rule and the right angle. It takes a tangent $\hat{\mathbf{t}}$ of length 1 at all times, a speed $v$ with the derivative $\dot v$, and the turn of the tangent $\dot{\hat{\mathbf{t}}} = (v/\rho)\,\hat{\mathbf{n}}$. From these it shows @eq:acceleration-parts and $\hat{\mathbf{t}} \cdot \dot{\hat{\mathbf{t}}} = 0$. The turn of the tangent is an assumption in Lean; the proof above derives it from the radius of curvature.
 :::
 
 The part along the path, $a_\parallel$, changes the speed. It is positive when the body speeds up and negative when it slows down. The part across the path, $a_\perp$, turns the velocity. It is never negative, and it points toward the inner side of the bend. A body at constant speed on a curve has $a_\parallel = 0$ and $a_\perp = v^2/\rho > 0$: it accelerates. For a circle, $\rho$ is the radius, and @sec:circular-motion finds $a_\perp = v^2/r$ again in another way.

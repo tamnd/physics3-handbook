@@ -23,6 +23,10 @@ The model makes four assumptions.
 The turning of the Earth adds an acceleration of at most $2\Omega v$, with $\Omega = 7.3 \times 10^{-5}$ rad/s. For a ball at 10 m/s this is $1.5 \times 10^{-3}$ m/s², about $1.5 \times 10^{-4}$ of $g$ (Chapter 13). We ignore it.
 :::
 
+::: lean mod:projectile
+Lean states this model as a structure. A projectile has the size $g > 0$ of the acceleration of gravity, a launch speed $v_0$, a launch angle $\theta$, a position $(x, y)$ and a velocity $(v_x, v_y)$. It starts at the origin with $v_x = v_0\cos\theta$ and $v_y = v_0\sin\theta$, and at each time $\dot v_x = 0$ and $\dot v_y = -g$. So the body is a point with no air, a constant $\mathbf{g}$ and no turn of the Earth. From these assumptions Lean derives $x(t)$, $y(t)$ and $v_y(t)$ of @eq:projectile-position and @eq:projectile-velocity.
+:::
+
 ## The two components do not affect each other {#sec:independent-components}
 
 Put the $x$ axis horizontal and the $y$ axis up, with the origin at the launch point, so that $\mathbf{g} = -g\,\hat{\mathbf{y}}$. A projectile has $\mathbf{a} = \mathbf{g}$, so by @prop:vector-derivative its components are $a_x = 0$ and $a_y = -g$. Each component is a motion on a line with constant acceleration, and Chapter 1 gives its solution. The body leaves the origin at $t = 0$ with the speed $v_0$ at the angle $\theta$ above the horizontal, so $v_{0x} = v_0\cos\theta$ and $v_{0y} = v_0\sin\theta$. Then
@@ -59,6 +63,10 @@ A projectile leaves level ground at the speed $v_0$ and the angle $\theta$, with
 $$ t_\text{f} = \frac{2v_0\sin\theta}{g}, \qquad R = \frac{v_0^2\sin 2\theta}{g}, \qquad y_\text{max} = \frac{v_0^2\sin^2\theta}{2g}. $$ {#eq:projectile-range}
 
 For $0 < \theta < \pi/2$, $\sin 2\theta \leq 1$, with equality only at $2\theta = \pi/2$. So for a given speed the range is largest at $\theta = \pi/4$, where $R_\text{max} = v_0^2/g$. Also $\sin(2(\pi/2 - \theta)) = \sin(\pi - 2\theta) = \sin 2\theta$, so the angles $\theta$ and $\pi/2 - \theta$ give the same range.
+:::
+
+::: lean der:projectile-range
+Lean checks this derivation in the model of @mod:projectile, for $v_0 > 0$ and $0 < \theta < \pi/2$. For $t > 0$ the height is zero only at $t_\text{f}$, and the three results of @eq:projectile-range hold. At $t_\text{f}/2$ the vertical velocity is zero, and at no time is the height above $y_\text{max}$. Lean also shows $R \le v_0^2/g$, with equality only at $\theta = \pi/4$, and that the angle $\pi/2 - \theta$ gives the same range.
 :::
 
 @fig:range-vs-angle plots the range against the angle. Near 45° the curve is flat: at 40° or 50° the range is $\sin 80^\circ = 0.985$ of its largest value. A small error in the angle near 45° costs little range. @fig:same-range-pairs shows two pairs of angles that land at the same point. The steeper path of each pair stays longer in the air and rises higher.

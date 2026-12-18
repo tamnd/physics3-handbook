@@ -13,6 +13,7 @@ title: Summary
 - Linear drag keeps the components apart and has an exact solution; the body cannot pass $x = v_{0x}v_t/g$ (@der:linear-drag-path). Quadratic drag couples them and needs a numerical solution. In air the path is not symmetric, the fall takes longer than the rise, and the best angle is below 45° (@sec:best-angle).
 - In plane polar coordinates, $\hat{\mathbf{r}}$ and $\hat{\boldsymbol{\theta}}$ turn with the body: $\dot{\hat{\mathbf{r}}} = \dot{\theta}\,\hat{\boldsymbol{\theta}}$ and $\dot{\hat{\boldsymbol{\theta}}} = -\dot{\theta}\,\hat{\mathbf{r}}$ (@prop:polar-unit-derivatives), and $\mathbf{v} = \dot{r}\,\hat{\mathbf{r}} + r\dot{\theta}\,\hat{\boldsymbol{\theta}}$.
 - In uniform circular motion (@def:uniform-circular-motion) with the angular velocity $\omega$ (@def:angular-velocity), $v = \omega r$, $T = 2\pi/\omega$, and the centripetal acceleration is $\mathbf{a} = -\omega^2\mathbf{r}$, of size $v^2/r$ (@der:centripetal-acceleration). When the speed changes, $\mathbf{a}$ also has the part $\mathrm{d}v/\mathrm{d}t$ along the motion (@eq:circular-acceleration).
+- What Lean checks. physics3-lean checks @prop:vector-derivative, @prop:tangent-normal-acceleration and @der:projectile-range, and it states the model of @mod:projectile. It takes the turn of the tangent, $\dot{\hat{\mathbf{t}}} = (v/\rho)\,\hat{\mathbf{n}}$, as given; this chapter derives it from the radius of curvature.
 
 ## Symbols
 
