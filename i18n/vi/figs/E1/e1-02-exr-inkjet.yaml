@@ -1,0 +1,6 @@
+# The labels of figs/E1/e1-02-exr-inkjet.py in Vietnamese.
+'nozzle': 'vòi phun'
+'ring': 'vòng'
+'paper': 'giấy'
+'$1.0\ \mathrm{cm}$': '$1{,}0\ \mathrm{cm}$'
+'A nozzle on the left sends a row of ink drops to the right through a ring that charges them. The drops then pass between two horizontal plates of length 1.0 cm with a field E between them, bend down on a curve, and go on in a straight line to a vertical sheet of paper 1.0 cm beyond the plates.': 'Một vòi phun bên trái phát một dãy giọt mực sang phải qua một vòng tích điện cho chúng. Sau đó các giọt đi qua giữa hai bản nằm ngang dài 1,0 cm có điện trường E giữa chúng, cong xuống theo một đường cong, rồi đi tiếp theo đường thẳng tới một tờ giấy thẳng đứng cách hai bản 1,0 cm.'

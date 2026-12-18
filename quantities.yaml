@@ -500,3 +500,18 @@
   dim: L
   unit: m
   home: E1/02-electric-field
+- symbol: B
+  name: magnetic field
+  dim: M T^-2 I^-1
+  unit: T
+  home: E1
+- symbol: D
+  name: distance from the deflection plates to the screen
+  dim: L
+  unit: m
+  home: E1/02-electric-field
+- symbol: \rho_A
+  name: mass per unit area of a foil
+  dim: M L^-2
+  unit: kg/m^2
+  home: E1/02-electric-field

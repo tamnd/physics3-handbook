@@ -39,11 +39,11 @@ $$ \mathbf{E} = \frac{k q}{r^2}\,\hat{\mathbf{r}} = \frac{1}{4\pi\varepsilon_0}\
 :::
 
 ::: example ex:efl-proton (Điện trường của prôtôn tại bán kính Bohr)
-Trong nguyên tử hiđrô, êlectron cách prôtôn khoảng $a_0 = 5{,}29 \times 10^{-11}\ \mathrm{m}$. Prôtôn tạo ra điện trường bao nhiêu ở khoảng cách đó, và tác dụng lực bao nhiêu lên êlectron?
+Trong nguyên tử hiđrô, electron cách prôtôn khoảng $a_0 = 5{,}29 \times 10^{-11}\ \mathrm{m}$. Prôtôn tạo ra điện trường bao nhiêu ở khoảng cách đó, và tác dụng lực bao nhiêu lên electron?
 
 Prôtôn có điện tích $e = 1{,}602 \times 10^{-19}\ \mathrm{C}$. Theo @eq:efl-point,
 $$ E = \frac{k e}{a_0^2} = \frac{8.99 \times 10^9 \times 1.602 \times 10^{-19}}{(5.29 \times 10^{-11})^2}\ \mathrm{N/C} = 5.14 \times 10^{11}\ \mathrm{N/C} . $$
-Điện trường hướng ra xa prôtôn. Êlectron có điện tích $-e$, nên theo @eq:efl-force lực tác dụng lên nó hướng về phía prôtôn, với độ lớn $eE = 8{,}24 \times 10^{-8}\ \mathrm{N}$. Đây chính là lực của định luật Coulomb giữa hai hạt: điện trường cho cùng một câu trả lời qua hai bước.
+Điện trường hướng ra xa prôtôn. Electron có điện tích $-e$, nên theo @eq:efl-force lực tác dụng lên nó hướng về phía prôtôn, với độ lớn $eE = 8{,}24 \times 10^{-8}\ \mathrm{N}$. Đây chính là lực của định luật Coulomb giữa hai hạt: điện trường cho cùng một câu trả lời qua hai bước.
 :::
 
 ## Nguyên lí chồng chất
@@ -77,18 +77,18 @@ Trên: tại trung điểm của $+5{,}0\ \mathrm{nC}$ và $-5{,}0\ \mathrm{nC}$
 
 ## Điện trường mạnh đến đâu?
 
-@fig:efl-field-ladder đặt một số điện trường lên cùng một thang. Điện trường cách một điện tích 1 nC một khoảng 1 m là 9,0 N/C. Vào một ngày đẹp trời, không khí gần mặt đất có điện trường khoảng 100 N/C, hướng xuống dưới [@feynman1964, Chapter 9]. Điện trường của prôtôn tại chỗ êlectron trong nguyên tử hiđrô là $5 \times 10^{11}\ \mathrm{N/C}$, và tại bề mặt một hạt nhân urani điện trường vào khoảng $2 \times 10^{21}\ \mathrm{N/C}$. Các điện trường trải dài trên hơn hai mươi lũy thừa của mười.
+@fig:efl-field-ladder đặt một số điện trường lên cùng một thang. Điện trường cách một điện tích 1 nC một khoảng 1 m là 9,0 N/C. Vào một ngày đẹp trời, không khí gần mặt đất có điện trường khoảng 100 N/C, hướng xuống dưới [@feynman1964, Chapter 9]. Điện trường của prôtôn tại chỗ electron trong nguyên tử hiđrô là $5 \times 10^{11}\ \mathrm{N/C}$, và tại bề mặt một hạt nhân urani điện trường vào khoảng $2 \times 10^{21}\ \mathrm{N/C}$. Các điện trường trải dài trên hơn hai mươi lũy thừa của mười.
 
 ::: figure fig:efl-field-ladder {fig=e1-02-field-ladder width=1}
 Các điện trường trên một thang lũy thừa của mười. Điện trường cách 1 nC một khoảng 1 m, điện trường của prôtôn trong nguyên tử hiđrô và điện trường tại bề mặt hạt nhân urani được tính bằng @eq:efl-point; điện trường của khí quyển lúc trời quang và điện trường mà tại đó không khí bị đánh thủng là các giá trị đo được.
 :::
 
-Một giá trị trên thang giới hạn các điện trường mà bạn có thể tạo ra trong không khí. Không khí là một chất cách điện tốt vì nó hầu như không có điện tích tự do. Luôn có một vài êlectron tự do, do các tia vũ trụ và sự phóng xạ tự nhiên của mặt đất tạo ra. Điện trường làm một êlectron như vậy tăng tốc giữa các lần nó va chạm với các phân tử không khí. Trên khoảng $3 \times 10^6\ \mathrm{N/C}$ trong không khí khô ở mực nước biển [@purcell2013], một êlectron thu đủ năng lượng giữa hai lần va chạm để bứt một êlectron ra khỏi một phân tử. Bây giờ có hai êlectron tự do, rồi bốn, rồi tám. Không khí trở thành chất dẫn điện, và các điện tích chạy qua nó thành một tia lửa điện. Đây là hiện tượng **đánh thủng điện môi**: một chất cách điện dẫn điện vì điện trường trong nó quá mạnh. Ánh sáng của tia lửa điện phát ra từ các phân tử bị các êlectron va vào.
+Một giá trị trên thang giới hạn các điện trường mà bạn có thể tạo ra trong không khí. Không khí là một chất cách điện tốt vì nó hầu như không có điện tích tự do. Luôn có một vài electron tự do, do các tia vũ trụ và sự phóng xạ tự nhiên của mặt đất tạo ra. Điện trường làm một electron như vậy tăng tốc giữa các lần nó va chạm với các phân tử không khí. Trên khoảng $3 \times 10^6\ \mathrm{N/C}$ trong không khí khô ở mực nước biển [@purcell2013], một electron thu đủ năng lượng giữa hai lần va chạm để bứt một electron ra khỏi một phân tử. Bây giờ có hai electron tự do, rồi bốn, rồi tám. Không khí trở thành chất dẫn điện, và các điện tích chạy qua nó thành một tia lửa điện. Đây là hiện tượng **đánh thủng điện môi**: một chất cách điện dẫn điện vì điện trường trong nó quá mạnh. Ánh sáng của tia lửa điện phát ra từ các phân tử bị các electron va vào.
 
 ::: estimate est:efl-spark (Cần bao nhiêu điện tích để tạo ra tia lửa điện?)
 Vào một ngày khô, bạn đi qua một tấm thảm rồi chạm vào tay nắm cửa bằng kim loại. Một tia lửa điện phóng ra từ khớp ngón tay của bạn khi nó cách tay nắm vài milimét. Với một mô hình thô, hãy coi khớp ngón tay là một quả cầu bán kính $R = 1\ \mathrm{cm}$ mang điện tích $Q$. Chương 3 chỉ ra rằng ở bên ngoài một quả cầu nhiễm điện, điện trường là điện trường của một điện tích điểm đặt tại tâm quả cầu, nên tại bề mặt $E = kQ/R^2$. Không khí bị đánh thủng khi $E$ đạt $3 \times 10^6\ \mathrm{N/C}$, ứng với điện tích
 $$ Q = \frac{E R^2}{k} = \frac{3 \times 10^6 \times (0.01)^2}{8.99 \times 10^9}\ \mathrm{C} \approx 3 \times 10^{-8}\ \mathrm{C} , $$
-khoảng 30 nC, tức $2 \times 10^{11}$ êlectron thừa. Với cùng một điện tích, điện trường tại bề mặt tăng theo $1/R^2$: một mũi nhọn bán kính 1 mm chỉ cần một phần trăm điện tích này. Tay nắm cửa làm điện trường trong khe hở nhỏ còn mạnh hơn nữa, vì nó hút các điện tích trái dấu về phía gần của nó. Đó là lí do tia lửa điện phóng ra từ chỗ nhô của khớp ngón tay khi nó đến gần tay nắm, và lí do các cột thu lôi có đầu nhọn. Chương 4 hoàn thành ước lượng này với hiệu điện thế của cơ thể bạn.
+khoảng 30 nC, tức $2 \times 10^{11}$ electron thừa. Với cùng một điện tích, điện trường tại bề mặt tăng theo $1/R^2$: một mũi nhọn bán kính 1 mm chỉ cần một phần trăm điện tích này. Tay nắm cửa làm điện trường trong khe hở nhỏ còn mạnh hơn nữa, vì nó hút các điện tích trái dấu về phía gần của nó. Đó là lí do tia lửa điện phóng ra từ chỗ nhô của khớp ngón tay khi nó đến gần tay nắm, và lí do các cột thu lôi có đầu nhọn. Chương 4 hoàn thành ước lượng này với hiệu điện thế của cơ thể bạn.
 :::
 
 ## Điện trường mang tin tức

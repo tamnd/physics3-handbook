@@ -1,0 +1,7 @@
+# The labels of figs/E1/e1-02-crt.py in Vietnamese.
+'electron gun': 'súng electron'
+'screen': 'màn hình'
+'beam': 'chùm tia'
+'$16.4\ \mathrm{mm}$': '$16{,}4\ \mathrm{mm}$'
+'$l = 2.0\ \mathrm{cm}$': '$l = 2{,}0\ \mathrm{cm}$'
+'A side view to scale of the end of a cathode-ray tube. On the left an electron gun sends a beam to the right along the axis. The beam passes between two short horizontal plates, 2 cm long, the upper one positive. It bends up a little inside the plates and then goes on in a straight line to a vertical screen 20 cm away, where it hits a spot 16.4 mm above the axis. A dashed line continues the straight part of the beam back to the middle of the plates.': 'Hình nhìn từ bên cạnh, đúng tỉ lệ, của phần cuối một ống tia âm cực. Bên trái, một súng electron phát một chùm tia sang phải dọc theo trục. Chùm tia đi qua giữa hai bản ngắn nằm ngang dài 2 cm, bản trên mang điện dương. Nó cong lên một chút giữa hai bản rồi đi tiếp theo đường thẳng tới một màn hình thẳng đứng cách đó 20 cm, và đập vào một điểm cao hơn trục 16,4 mm. Một đường nét đứt kéo dài phần thẳng của chùm tia ngược về điểm giữa của hai bản.'

@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/E1-electricity-and-magnetism/02-electric-field/exercises.md
-source_hash: "c5d153a0"
+source_hash: "46105d07"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -76,4 +76,54 @@ Chứng tỏ rằng điện trường @eq:efl-ring trên trục của một vòn
 Một thanh thẳng có mật độ điện tích dài $\lambda$ nằm trên trục $y$, từ $y_1$ đến $y_2$. Điểm P ở $(x, 0)$ với $x > 0$, và $\theta_1$, $\theta_2$ là các góc từ P đến hai đầu thanh, đo từ trục $x$, dương khi hướng lên. Chứng tỏ rằng điện trường tại P có các thành phần
 $$ E_x = \frac{k\lambda}{x}\left(\sin\theta_2 - \sin\theta_1\right) , \qquad E_y = \frac{k\lambda}{x}\left(\cos\theta_2 - \cos\theta_1\right) . $$
 Kiểm tra rằng kết quả cho @eq:efl-rod trên đường trung trực, và cho $2k\lambda/x$ với một đường thẳng dài vô hạn.
+:::
+
+## Điện tích trong điện trường
+
+::: exercise exr:efl-electron-proton {level=1 kind=computation}
+Một electron và một proton bắt đầu từ trạng thái nghỉ trong một điện trường đều $1{,}0 \times 10^3\ \mathrm{N/C}$. (a) Tìm gia tốc của mỗi hạt. (b) Mỗi hạt cần bao lâu để đi được 1,0 cm? (c) Chứng tỏ rằng tỉ số của hai thời gian là $\sqrt{m_p/m_e}$.
+:::
+
+::: exercise exr:efl-crt-design {level=1 kind=computation}
+Trong ống của @ex:efl-crt, điện trường giữa hai bản bằng bao nhiêu thì vết sáng cách trục 3,0 cm? Thay đổi nào khác của ống cho cùng kết quả với điện trường cũ?
+:::
+
+::: exercise exr:efl-inkjet {level=2 kind=context}
+Một máy in phun liên tục tạo ra các giọt mực có đường kính 60 µm, khối lượng riêng bằng của nước, bay với tốc độ 20 m/s. Một giọt nhận điện tích $1{,}5 \times 10^{-13}\ \mathrm{C}$ và đi giữa hai bản dài 1,0 cm có điện trường $1{,}0 \times 10^6\ \mathrm{N/C}$ giữa chúng. Giấy ở cách hai bản 1,0 cm (@fig:efl-exr-inkjet). (a) Giọt mực mang bao nhiêu electron thừa, hoặc thiếu bao nhiêu electron? (b) Giọt mực đến giấy cách đường thẳng ban đầu của nó bao xa? (c) Giọt mực rơi bao nhiêu do trọng lực trên đường đến giấy? Trọng lực có quan trọng không?
+:::
+
+::: figure fig:efl-exr-inkjet {fig=e1-02-exr-inkjet width=0.8}
+Các giọt mực tích điện bị lệch giữa hai bản và đến giấy (@exr:efl-inkjet). Không đúng tỉ lệ.
+:::
+
+::: exercise exr:efl-thomson {level=2 kind=data}
+Tệp `data/E1/thomson1897/extract/electric.csv` chứa bảng của Thomson cho phương pháp điện [@thomson1897]. Hai bản dài $l = 5\ \mathrm{cm}$. Với mỗi lần đo, bảng cho góc $\theta$ tính bằng radian, từ trường $H$ tính bằng gauss và điện trường $F$ theo đơn vị của ông:
+
+| Khí | không khí | không khí | không khí | hiđrô | cacbon điôxit | không khí | không khí |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| $\theta$ | 8/110 | 9,5/110 | 13/110 | 9/110 | 11/110 | 6/110 | 7/110 |
+| $H$ (gauss) | 5,5 | 5,4 | 6,6 | 6,3 | 6,9 | 5,0 | 3,6 |
+| $F$ ($10^{10}$ đơn vị) | 1,5 | 1,5 | 1,5 | 1,5 | 1,5 | 1,8 | 1,0 |
+
+Một gauss cho $B = 10^{-4}\ \mathrm{T}$, và một đơn vị của $F$ bằng $10^{-6}\ \mathrm{N/C}$. (a) Tìm $v$ và $m/e$ theo đơn vị SI cho mỗi lần đo với $v = E/B$ và @eq:efl-thomson. (b) Tìm giá trị trung bình của $m/e$, độ lệch chuẩn và sai số chuẩn của giá trị trung bình. (c) So sánh giá trị trung bình với giá trị hiện nay $5{,}686 \times 10^{-12}\ \mathrm{kg/C}$. Sự chênh lệch có được giải thích bởi độ phân tán không, hay đó là một sai số hệ thống?
+:::
+
+## Lưỡng cực trong điện trường
+
+::: exercise exr:efl-dipole-flip {level=1 kind=computation}
+Một phân tử có mômen lưỡng cực $p = 5{,}0 \times 10^{-30}\ \mathrm{C\,m}$. (a) Tìm mômen lực lên nó và năng lượng của nó khi nó hợp góc $45^\circ$ với điện trường $2{,}0 \times 10^6\ \mathrm{N/C}$. (b) Công nào quay nó từ cùng chiều điện trường sang ngược chiều? (c) Trong điện trường nào công này bằng $k_B T = 4{,}1 \times 10^{-21}\ \mathrm{J}$? Điện trường trong không khí có thể đạt giá trị này không?
+:::
+
+::: exercise exr:efl-dipole-oscillation {level=3 kind=derivation}
+Hai quả cầu nhỏ khối lượng $m$, mang điện tích $+q$ và $-q$, gắn ở hai đầu một thanh nhẹ dài $d$. Thanh nằm trên một mặt bàn nằm ngang nhẵn và quay quanh một chốt qua điểm giữa của nó, trong một điện trường đều nằm ngang $\mathbf{E}$ (@fig:efl-exr-dipole-oscillation). (a) Chứng tỏ rằng sau khi quay một góc nhỏ khỏi phương của $\mathbf{E}$, góc tuân theo $\ddot\theta = -\omega^2\theta$, với $\omega^2 = pE/I$, và tìm $I$. (b) Tìm chu kì với $m = 1{,}0\ \mathrm{g}$, $q = 10\ \mathrm{nC}$, $d = 10\ \mathrm{cm}$ và $E = 1{,}0 \times 10^5\ \mathrm{N/C}$. (c) Bạn có thể dùng chu kì để đo một điện trường chưa biết như thế nào?
+:::
+
+::: figure fig:efl-exr-dipole-oscillation {fig=e1-02-exr-dipole-oscillation width=0.5}
+Một quả tạ đôi mang các điện tích $\pm q$ quay quanh điểm giữa của nó trong điện trường đều (@exr:efl-dipole-oscillation).
+:::
+
+## Thí nghiệm
+
+::: exercise exr:efl-can-result {level=2 kind=data}
+Dùng kết quả của @lab:efl-can-meter: số đo của chính bạn, hoặc các số đo mô phỏng của @sec:efl-field-meter-lab. (a) Từ số đo $\theta = 20^\circ$ tại $r = 20\ \mathrm{cm}$ và @eq:efl-can-meter, tìm điện trường tại lon. (b) Phép khớp cho thấy điện trường giảm theo $1/r^2$, như điện trường của một điện tích điểm. Tìm điện tích trên quả bóng, và số electron thừa trên nó. (c) So sánh điện tích này với điện tích $0{,}33\ \mu\mathrm{C}$ mà thí nghiệm quả bóng của Chương 1 tìm được.
 :::

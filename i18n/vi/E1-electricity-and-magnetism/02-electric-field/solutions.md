@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E1-electricity-and-magnetism/02-electric-field/solutions.md
-source_hash: "1fba2bba"
+source_hash: "8e0c7ee6"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -41,6 +41,25 @@ reviewed_by: ""
 2. $E = 2k\lambda/x = 2 \times 8{,}99 \times 10^9 \times 1{,}0 \times 10^{-9}/0{,}020\ \mathrm{N/C} = 9{,}0 \times 10^2\ \mathrm{N/C}$.
 3. Bằng không. Mỗi phần tử của vòng có một phần tử cùng điện tích ở phía đối diện, cách tâm cùng một khoảng, và điện trường của chúng tại tâm triệt tiêu nhau.
 4. Với tấm phẳng rộng, điện trường không đổi. Với dây dài, điện trường giảm 2 lần. Với điện tích điểm, điện trường giảm 4 lần.
+:::
+
+::: answer chk:efl-motion
+1. Các lực có cùng độ lớn $eE$, nên electron, nhẹ hơn 1836 lần, có gia tốc gấp 1836 lần gia tốc của proton. Proton tăng tốc theo chiều $\mathbf{E}$, electron ngược chiều $\mathbf{E}$.
+2. Gấp 2 lần. Độ lệch ở cuối hai bản và $\tan\theta$ đều tỉ lệ với $E$, nên vết sáng dịch đến 32,8 mm.
+3. Còn $1/2$. Cả hai phần của độ lệch đều có $mv_0^2$, gấp đôi động năng, ở mẫu số, nên vết sáng dịch đến 8,2 mm.
+4. Độ lệch trong điện trường chỉ cho tổ hợp $(e/m)/v^2$. Một phép đo không thể cho hai ẩn số. Từ trường cho một phương trình thứ hai, $v = E/B$.
+:::
+
+::: answer chk:efl-dipole-in-field
+1. Bằng không, vì các lực lên $+q$ và $-q$ triệt tiêu nhau. Mômen lực cũng bằng không, vì $\sin 0 = 0$.
+2. $\tau = pE\sin 30^\circ = 2{,}0 \times 10^{-12} \times 5{,}0 \times 10^4 \times 0{,}50\ \mathrm{N\,m} = 5{,}0 \times 10^{-8}\ \mathrm{N\,m}$, và $U = -pE\cos 30^\circ = -8{,}7 \times 10^{-8}\ \mathrm{J}$.
+3. Mẩu giấy trở thành lưỡng cực trong cả hai điện trường, nhưng lưỡng cực chỉ chịu lực tổng hợp ở nơi điện trường thay đổi từ điểm này sang điểm khác (@eq:efl-dipole-force). Gần giữa một bản phẳng rộng, điện trường đều, nên lực tổng hợp bằng không. Điện trường của quả bóng mạnh dần về phía quả bóng.
+:::
+
+::: answer chk:efl-can-meter
+1. $\sin\theta$ tỉ lệ với $E^2$, tức là với $Q^2$. Nó trở thành $4 \times 0{,}174 = 0{,}69$, và $\theta = 44^\circ$.
+2. $2n = -2$.
+3. Mô hình cho $\sin\theta$ tỉ lệ với $E^2$. Bản thân góc $\theta$ chỉ tỉ lệ với $E^2$ khi góc nhỏ, lúc $\sin\theta \approx \theta$. Tại $57^\circ$ hai đại lượng chênh nhau 19 %.
 :::
 
 ## Bài tập
@@ -159,4 +178,87 @@ Hai công thức suy ra từ $\int \mathrm{d}y/(x^2 + y^2)^{3/2} = y/(x^2\sqrt{x
 
 ::: hint exr:efl-rod-off-bisector
 Phần tử tại $y$ cho thành phần $k\lambda x\,\mathrm{d}y/r^3$ dọc theo $x$ và $-k\lambda y\,\mathrm{d}y/r^3$ dọc theo $y$, với $r = \sqrt{x^2 + y^2}$. Lấy tích phân từ $y_1$ đến $y_2$ bằng hai tích phân của đáp số, và viết $y/r = \sin\theta$ và $x/r = \cos\theta$ tại mỗi đầu, để $1/r = \cos\theta/x$. Trên đường trung trực, $\theta_2 = -\theta_1$, nên $E_y = 0$ và $E_x = (2k\lambda/x)\sin\theta_2$ với $\sin\theta_2 = (L/2)/\sqrt{x^2 + L^2/4}$. Với một đường thẳng dài vô hạn, $\theta_2 \to 90^\circ$ và $\theta_1 \to -90^\circ$.
+:::
+
+::: answer exr:efl-electron-proton
+(a) $1{,}76 \times 10^{14}\ \mathrm{m/s^2}$ và $9{,}58 \times 10^{10}\ \mathrm{m/s^2}$. (b) $1{,}07 \times 10^{-8}\ \mathrm{s}$ và $4{,}57 \times 10^{-7}\ \mathrm{s}$. (c) Tỉ số là 42,8.
+:::
+
+::: solution exr:efl-electron-proton
+(a) $a = eE/m$: với electron $1{,}60 \times 10^{-19} \times 1{,}0 \times 10^3/(9{,}11 \times 10^{-31})\ \mathrm{m/s^2} = 1{,}76 \times 10^{14}\ \mathrm{m/s^2}$, ngược chiều $\mathbf{E}$; với proton $9{,}58 \times 10^{10}\ \mathrm{m/s^2}$, theo chiều $\mathbf{E}$.
+
+(b) Từ trạng thái nghỉ, $s = \tfrac12 at^2$, nên $t = \sqrt{2s/a}$. Với electron $t = \sqrt{0{,}020/(1{,}76 \times 10^{14})}\ \mathrm{s} = 1{,}07 \times 10^{-8}\ \mathrm{s}$, và với proton $4{,}57 \times 10^{-7}\ \mathrm{s}$.
+
+(c) $t = \sqrt{2sm/(eE)}$ tỉ lệ với $\sqrt{m}$, nên $t_p/t_e = \sqrt{m_p/m_e} = \sqrt{1836} = 42{,}8$.
+:::
+
+::: answer exr:efl-crt-design
+$3{,}7 \times 10^4\ \mathrm{N/C}$.
+:::
+
+::: solution exr:efl-crt-design
+Độ lệch trên màn hình là $(eEl/m_e v_0^2)(l/2 + D)$, tỉ lệ với $E$. Để dịch vết sáng từ 16,4 mm đến 30 mm, nhân điện trường với $30/16{,}4$: $E = 2{,}0 \times 10^4 \times 30/16{,}4\ \mathrm{N/C} = 3{,}7 \times 10^4\ \mathrm{N/C}$. Với điện trường cũ, một ống dài hơn cho cùng kết quả: $l/2 + D$ phải tăng theo cùng hệ số, từ 21 cm đến 38 cm, nên $D = 37\ \mathrm{cm}$. Electron chậm hơn cũng được: $v_0^2$ phải giảm theo hệ số $16{,}4/30$.
+:::
+
+::: answer exr:efl-inkjet
+(a) $9{,}4 \times 10^5$ electron. (b) 0,50 mm. (c) $4{,}9\ \mu\mathrm{m}$, bằng 1 % của độ lệch: trọng lực hầu như không quan trọng.
+:::
+
+::: solution exr:efl-inkjet
+(a) $1{,}5 \times 10^{-13}/(1{,}60 \times 10^{-19}) = 9{,}4 \times 10^5$.
+
+(b) Khối lượng của giọt mực là $\rho\,\tfrac43\pi r^3 = 1000 \times \tfrac43\pi (30 \times 10^{-6})^3\ \mathrm{kg} = 1{,}13 \times 10^{-10}\ \mathrm{kg}$, và gia tốc của nó là $a = qE/m = 1{,}5 \times 10^{-13} \times 1{,}0 \times 10^6/(1{,}13 \times 10^{-10})\ \mathrm{m/s^2} = 1{,}33 \times 10^3\ \mathrm{m/s^2}$. Nó ở giữa hai bản trong thời gian $t = 0{,}010/20\ \mathrm{s} = 5{,}0 \times 10^{-4}\ \mathrm{s}$ và rời hai bản cách đường đi ban đầu $\tfrac12 at^2 = 0{,}17\ \mathrm{mm}$, với $\tan\theta = at/v_0 = 0{,}033$. Trên 1,0 cm tiếp theo nó dịch thêm $0{,}33\ \mathrm{mm}$, nên nó đến giấy cách đường thẳng ban đầu $0{,}50\ \mathrm{mm}$.
+
+(c) Quãng bay đến giấy mất $0{,}020/20\ \mathrm{s} = 1{,}0\ \mathrm{ms}$, và giọt mực rơi $\tfrac12 g t^2 = 4{,}9\ \mu\mathrm{m}$, bằng 1 % của độ lệch. Tỉ số $g/a = 0{,}0074$ cho cùng kết luận: lực điện lớn gấp 135 lần trọng lượng. Máy in có thể bỏ qua trọng lực, hoặc hiệu chỉnh nó một lần cho mọi giọt.
+:::
+
+::: answer exr:efl-thomson
+(a) $v$ từ $2{,}2 \times 10^7$ đến $3{,}6 \times 10^7\ \mathrm{m/s}$; $m/e$ = 1,39, 1,13, 1,23, 1,62, 1,59, 1,27 và $1{,}02 \times 10^{-11}\ \mathrm{kg/C}$. (b) Giá trị trung bình $1{,}32 \times 10^{-11}\ \mathrm{kg/C}$, độ lệch chuẩn $0{,}22 \times 10^{-11}$, sai số chuẩn $0{,}085 \times 10^{-11}$. (c) Giá trị trung bình bằng 2,3 lần giá trị hiện nay, cách 9 sai số chuẩn: đó là một sai số hệ thống.
+:::
+
+::: solution exr:efl-thomson
+(a) Với lần đo đầu tiên, $B = 5{,}5 \times 10^{-4}\ \mathrm{T}$, $E = 1{,}5 \times 10^4\ \mathrm{N/C}$ và $\theta = 8/110 = 0{,}0727$. Khi đó $v = E/B = 2{,}73 \times 10^7\ \mathrm{m/s}$ và
+$$ \frac{m}{e} = \frac{B^2 l}{E\theta} = \frac{(5.5 \times 10^{-4})^2 \times 0.05}{1.5 \times 10^4 \times 0.0727}\ \mathrm{kg/C} = 1.39 \times 10^{-11}\ \mathrm{kg/C} . $$
+Các lần đo khác cho tốc độ 2,78, 2,27, 2,38, 2,17, 3,6 và $2{,}78 \times 10^7\ \mathrm{m/s}$ và các giá trị của đáp số. Thomson đã in 1,3, 1,1, 1,2, 1,5, 1,5, 1,3 và $1{,}1 \times 10^{-11}\ \mathrm{kg/C}$. Với bốn lần đo, giá trị ông in khác giá trị tính theo công thức từ 6 đến 8 %, có lẽ vì ông đã làm tròn các số liệu đầu vào của bảng.
+
+(b) Giá trị trung bình là $1{,}32 \times 10^{-11}\ \mathrm{kg/C}$. Độ lệch chuẩn của bảy giá trị là $0{,}22 \times 10^{-11}\ \mathrm{kg/C}$, tức 17 %, và sai số chuẩn của giá trị trung bình là $0{,}22 \times 10^{-11}/\sqrt7 = 0{,}085 \times 10^{-11}\ \mathrm{kg/C}$.
+
+(c) Giá trị trung bình bằng $2{,}3$ lần $5{,}686 \times 10^{-12}\ \mathrm{kg/C}$, và độ chênh lệch là $(1{,}32 - 0{,}57) \times 10^{-11}/(0{,}085 \times 10^{-11}) = 9$ sai số chuẩn. Độ phân tán không thể giải thích điều này. Mọi lần đo có chung một sai số của phương pháp: chẳng hạn, Thomson coi từ trường và điện trường tác dụng trên cùng một chiều dài $l$, và ông đo từ trường tại một chỗ. Một sai số như vậy làm mọi lần đo lệch về cùng một phía. Kết quả của ông vẫn trả lời được câu hỏi chính: $m/e$ nhỏ hơn khoảng một nghìn lần so với ion hiđrô, và nó không phụ thuộc vào chất khí.
+:::
+
+::: answer exr:efl-dipole-flip
+(a) $7{,}1 \times 10^{-24}\ \mathrm{N\,m}$ và $-7{,}1 \times 10^{-24}\ \mathrm{J}$. (b) $2{,}0 \times 10^{-23}\ \mathrm{J}$. (c) $4{,}1 \times 10^8\ \mathrm{N/C}$. Không: không khí bị đánh thủng ở $3 \times 10^6\ \mathrm{N/C}$.
+:::
+
+::: solution exr:efl-dipole-flip
+(a) $\tau = pE\sin 45^\circ = 5{,}0 \times 10^{-30} \times 2{,}0 \times 10^6 \times 0{,}707\ \mathrm{N\,m} = 7{,}1 \times 10^{-24}\ \mathrm{N\,m}$, và $U = -pE\cos 45^\circ = -7{,}1 \times 10^{-24}\ \mathrm{J}$.
+
+(b) $2pE = 2{,}0 \times 10^{-23}\ \mathrm{J}$.
+
+(c) $2pE = k_B T$ cho $E = k_B T/(2p) = 4{,}1 \times 10^{-21}/(1{,}0 \times 10^{-29})\ \mathrm{N/C} = 4{,}1 \times 10^8\ \mathrm{N/C}$. Giá trị này lớn hơn một trăm lần điện trường đánh thủng của không khí, nên một điện trường trong không khí không bao giờ sắp xếp được các phân tử như vậy chống lại chuyển động hỗn loạn ở nhiệt độ phòng. Gần một ion, điện trường mạnh đến mức này.
+:::
+
+::: answer exr:efl-dipole-oscillation
+(a) $I = md^2/2$, nên $\omega^2 = 2qE/(md)$. (b) $T = 1{,}4\ \mathrm{s}$. (c) $E = 2\pi^2 md/(qT^2)$.
+:::
+
+::: hint exr:efl-dipole-oscillation
+(a) Mỗi quả cầu cách chốt $d/2$, nên $I = 2m(d/2)^2 = md^2/2$. Mômen lực @eq:efl-dipole-torque quay thanh trở lại về phía $\mathbf{E}$, nên với góc $\theta$ đo từ $\mathbf{E}$, nó bằng $-pE\sin\theta \approx -pE\theta$ khi $\theta$ nhỏ. Định luật Newton cho chuyển động quay (M1, Chương 8), $I\ddot\theta = \tau$, cho $\ddot\theta = -(pE/I)\theta$. Đây là phương trình của dao động điều hòa (math3:N1, Chương 17), và $\omega^2 = pE/I = qdE/(md^2/2) = 2qE/(md)$.
+
+(b) $\omega^2 = 2 \times 1{,}0 \times 10^{-8} \times 1{,}0 \times 10^5/(1{,}0 \times 10^{-3} \times 0{,}10)\ \mathrm{s^{-2}} = 20\ \mathrm{s^{-2}}$, nên $\omega = 4{,}5\ \mathrm{s^{-1}}$ và $T = 2\pi/\omega = 1{,}4\ \mathrm{s}$.
+
+(c) Đo chu kì bằng đồng hồ bấm giây và giải $T = 2\pi\sqrt{md/(2qE)}$ để tìm $E$. Chu kì giảm theo $1/\sqrt{E}$, nên điện trường mạnh cho dao động nhanh.
+:::
+
+::: answer exr:efl-can-result
+(a) $9{,}0 \times 10^4\ \mathrm{N/C}$. (b) $4{,}0 \times 10^{-7}\ \mathrm{C}$, khoảng $2{,}5 \times 10^{12}$ electron. (c) Nó lớn hơn $0{,}33\ \mu\mathrm{C}$ 20 %, cùng bậc độ lớn.
+:::
+
+::: solution exr:efl-can-result
+(a) Giải @eq:efl-can-meter để tìm $E$:
+$$ E = \sqrt{\frac{\rho_A g \sin\theta}{2\varepsilon_0}} = \sqrt{\frac{0.424 \times 0.342}{2 \times 8.85 \times 10^{-12}}}\ \mathrm{N/C} = 9.0 \times 10^4\ \mathrm{N/C} . $$
+
+(b) Với một điện tích điểm, $E = kQ/r^2$, nên $Q = Er^2/k = 9{,}0 \times 10^4 \times 0{,}20^2/(8{,}99 \times 10^9)\ \mathrm{C} = 4{,}0 \times 10^{-7}\ \mathrm{C}$. Đó là $4{,}0 \times 10^{-7}/(1{,}60 \times 10^{-19}) = 2{,}5 \times 10^{12}$ electron thừa. Các số đo khác cho giá trị từ 3,8 đến $4{,}4 \times 10^{-7}\ \mathrm{C}$.
+
+(c) Hai phương pháp khác nhau cho điện tích vài phần mười microculông trên một quả bóng đã cọ xát. Mô hình của máy đo là thô, có thể sai vài chục phần trăm, và mỗi lần cọ xát quả bóng nhận một điện tích khác, nên hai kết quả phù hợp với nhau tốt như bạn có thể mong đợi.
 :::
