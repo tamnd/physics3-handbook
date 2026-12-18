@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.8pt" height="183.45pt" viewBox="0 0 374.8 183.45">
 <!-- figure m1-12-t2-a3-planets from figs/M1/m1-12-t2-a3-planets.py, function t2_a3; fig:t2-a3-planets -->
-<metadata id="m3-figure">{"name": "m1-12-t2-a3-planets", "source": "figs/M1/m1-12-t2-a3-planets.py", "function": "t2_a3", "labels": ["fig:t2-a3-planets"], "sha256": "e187aed5f479fcbf5b292ea5808ab48eb331bf1cdd7daa9bd176f271646bf849", "alt": "Two graphs against the logarithm of the semi-major axis. Left: the logarithm of the period; the eight planets lie on a straight line of slope three halves. Right: the small departure of a cubed over T squared from the value for the Sun alone, in thousandths, with error bars. The four inner planets sit on zero. The four giant planets sit about one to two thousandths above zero, near hollow marks that give the masses of the planets as a fraction of the mass of the Sun."}</metadata>
+<metadata id="m3-figure">{"name": "m1-12-t2-a3-planets", "source": "figs/M1/m1-12-t2-a3-planets.py", "function": "t2_a3", "labels": ["fig:t2-a3-planets"], "sha256": "6118a2331f1257e2ad185180e1fea53c9ce15ab152d94b7c8f99d74f817fc250", "alt": "Two graphs against the logarithm of the semi-major axis. Left: the logarithm of the period; the eight planets lie on a straight line of slope three halves. Right: the small departure of a cubed over T squared from the value for the Sun with no planet mass, in thousandths, with error bars. The four inner planets sit on zero. The four giant planets sit about one to two thousandths above zero, near hollow marks that give the masses of the planets as a fraction of the mass of the Sun."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -336,24 +336,24 @@
 <use xlink:href="#glyph-1-25" x="192.856" y="33.495"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-1-8" x="18.018" y="66.413"/>
-<use xlink:href="#glyph-1-26" x="22.827" y="66.413"/>
+<use xlink:href="#glyph-1-8" x="28.941" y="54.063"/>
+<use xlink:href="#glyph-1-26" x="33.751" y="54.063"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-1-27" x="29.058" y="66.413"/>
-<use xlink:href="#glyph-1-28" x="32.545" y="66.413"/>
+<use xlink:href="#glyph-1-27" x="39.982" y="54.063"/>
+<use xlink:href="#glyph-1-28" x="43.468" y="54.063"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-1-25" x="39.285" y="66.413"/>
-<use xlink:href="#glyph-1-29" x="43.755" y="66.413"/>
+<use xlink:href="#glyph-1-25" x="50.209" y="54.063"/>
+<use xlink:href="#glyph-1-29" x="54.678" y="54.063"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-1-19" x="48.323" y="66.413"/>
+<use xlink:href="#glyph-1-19" x="59.246" y="54.063"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-4" x="54.384" y="66.413"/>
-<use xlink:href="#glyph-0-5" x="58.541" y="66.413"/>
-<use xlink:href="#glyph-0-6" x="63.234" y="66.413"/>
+<use xlink:href="#glyph-0-4" x="65.307" y="54.063"/>
+<use xlink:href="#glyph-0-5" x="69.464" y="54.063"/>
+<use xlink:href="#glyph-0-6" x="74.158" y="54.063"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-30" x="64.77" y="175.515"/>

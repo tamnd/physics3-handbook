@@ -1,7 +1,7 @@
 ---
 title: Các định luật Kepler
 source: content/M1-mechanics/12-orbits/01-keplers-laws.md
-source_hash: "4908d5ee"
+source_hash: "3dc92575"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Với quỹ đạo elip, bán trục lớn $a$ thay cho $r$.
 
 Kepler viết định luật III vào năm 1619 dưới dạng một tỉ lệ thức [@kepler1619]. Bình phương chu kì của một hành tinh tỉ lệ với lập phương kích thước quỹ đạo của nó, với cùng một hằng số cho mọi hành tinh. Định luật vạn vật hấp dẫn của Newton cho hằng số đó. Với quỹ đạo tròn, bạn có thể tìm nó như ở Chương 11. Lực $GMm/r^2$ đóng vai trò lực hướng tâm $m(2\pi/T)^2 r$, và $m$ triệt tiêu. @fig:kepler-three-laws vẽ một hình cho mỗi định luật.
 
-::: figure fig:kepler-three-laws {fig=m1-12-kepler-three-laws width=1.0}
+::: figure fig:kepler-three-laws {fig=m1-12-kepler-three-laws width=1.0 alt="Three panels. Left: an ellipse with the Sun at one focus, away from the centre; the other focus is empty. Middle: the same ellipse with two shaded slices from the Sun, a short wide one and a long thin one, swept in the same time and with the same area. Right: a graph of the period squared against the semi-major axis cubed for Mercury, Venus, the Earth and Mars; the four points lie on a straight line through the origin."}
 Ba định luật Kepler. (a) Quỹ đạo là một elip có Mặt Trời ở một tiêu điểm $S$; tiêu điểm kia $F'$ để trống, và $C$ là tâm. (b) Hai hình quạt tô màu được quét trong cùng một khoảng thời gian và có cùng diện tích. (c) $T^2$ tính bằng năm bình phương theo $a^3$ tính bằng đơn vị thiên văn lập phương, cho Sao Thủy, Sao Kim, Trái Đất và Sao Hỏa: các điểm nằm trên một đường thẳng qua gốc tọa độ.
 :::
 
@@ -46,7 +46,7 @@ Elip là tập hợp các điểm có tổng khoảng cách đến hai điểm c
 $$ e = \frac{c}{a} $$ {#eq:eccentricity-def}
 là **tâm sai**. Đường tròn có $e = 0$, còn một elip dài và hẹp có $e$ gần bằng 1. @fig:ellipse-geometry ghi tên các phần của elip.
 
-::: figure fig:ellipse-geometry {fig=m1-12-ellipse-geometry width=0.8}
+::: figure fig:ellipse-geometry {fig=m1-12-ellipse-geometry width=0.8 alt="An ellipse with its long axis across. The focus F is to the right of the centre C and the other focus F' to the left. Braces and dashed lines mark the semi-major axis a, the semi-minor axis b, the distance a e from C to F, the nearest distance r_p and the farthest distance r_a, and the half-width p straight above F. A line r from F to a point on the ellipse makes the angle theta with the axis."}
 Các phần của một quỹ đạo elip, ở đây với $e = 0{,}6$. Vật hút ở tiêu điểm $F$, và $F'$ là tiêu điểm để trống. $C$ là tâm, $a$ là bán trục lớn, $b$ là bán trục nhỏ, và $ae$ là khoảng cách từ tâm đến một tiêu điểm. Điểm gần nhất cách $F$ một khoảng $r_p = a(1 - e)$, và điểm xa nhất cách $F$ một khoảng $r_a = a(1 + e)$. Tham số tiêu $p$ là khoảng cách từ $F$ đến quỹ đạo theo phương vuông góc với trục lớn. Một điểm của quỹ đạo ở khoảng cách $r$ và góc $\theta$ tính từ $F$.
 :::
 
@@ -57,13 +57,13 @@ Với quỹ đạo, ta đo từ tiêu điểm, không đo từ tâm. Đặt vậ
 $$ r = \frac{p}{1 + e\cos\theta}, \qquad p = a(1 - e^2). $$ {#eq:ellipse-polar}
 Tại $\theta = 0$, phương trình cho $r_p = p/(1 + e)$, tại $\theta = \pi$ nó cho $r_a = p/(1 - e)$, và tại $\theta = \pm\pi/2$ nó cho $r = p$. math3:S24, Chương 5 và 7, suy ra @eq:ellipse-polar từ định nghĩa với hai tiêu điểm. Ở Mục 12.4, cũng phương trình này được rút ra từ định luật II Newton.
 
-Sao Hỏa cho thấy việc nhận ra elip khó đến mức nào. Horizons cho $r_p = 1{,}381\ \mathrm{au}$ và $r_a = 1{,}665\ \mathrm{au}$ trong vòng quỹ đạo đầy đủ gần nhất của nó. Vậy $a = (r_p + r_a)/2 = 1{,}523\ \mathrm{au}$ và $e = (r_a - r_p)/(r_a + r_p) = 0{,}0933$. Elip bị dẹt một lượng $1 - b/a = 1 - \sqrt{1 - e^2} = 0{,}0044$, chưa đến nửa phần trăm, mà mắt không thể thấy trong @fig:opening-mars-ellipse. Nhưng Mặt Trời lệch khỏi tâm một khoảng $ae = 0{,}142\ \mathrm{au}$, bằng 9 phần trăm của $a$. Độ lệch của tiêu điểm là bậc nhất theo $e$, còn độ dẹt là bậc hai. Vì thế một đường tròn có Mặt Trời dời khỏi tâm đã khớp rất gần với số liệu của Tycho, nhưng vẫn sai khác 8 phút góc.
+Sao Hỏa cho thấy việc nhận ra elip khó đến mức nào. Với quỹ đạo của nó ngày 1 tháng 1 năm 2025, Horizons cho $r_p = 1{,}3814\ \mathrm{au}$ và $r_a = 1{,}6661\ \mathrm{au}$. Vậy $a = (r_p + r_a)/2 = 1{,}5237\ \mathrm{au}$ và $e = (r_a - r_p)/(r_a + r_p) = 0{,}0934$. Elip bị dẹt một lượng $1 - b/a = 1 - \sqrt{1 - e^2} = 0{,}0044$, chưa đến nửa phần trăm, mà mắt không thể thấy trong @fig:opening-mars-ellipse. Nhưng Mặt Trời lệch khỏi tâm một khoảng $ae = 0{,}142\ \mathrm{au}$, bằng 9 phần trăm của $a$. Độ lệch của tiêu điểm là bậc nhất theo $e$, còn độ dẹt là bậc hai. Vì thế một đường tròn có Mặt Trời dời khỏi tâm đã khớp rất gần với số liệu của Tycho, nhưng vẫn sai khác 8 phút góc.
 
 ## Định luật III trong số liệu {#sec:third-law-data}
 
 Giá trị $a$ của các hành tinh trải rộng 78 lần, và giá trị $T$ trải rộng 680 lần. Để thấy một quy luật lũy thừa trên một khoảng rộng như vậy, hãy vẽ $\log T$ theo $\log a$. Nếu $T^2 = K a^3$ thì $\log T = \tfrac32 \log a + \tfrac12 \log K$, một đường thẳng có hệ số góc $3/2$. @fig:t2-a3-planets (a) cho thấy tám hành tinh nằm trên một đường thẳng như vậy.
 
-::: figure fig:t2-a3-planets {fig=m1-12-t2-a3-planets width=1.0}
+::: figure fig:t2-a3-planets {fig=m1-12-t2-a3-planets width=1.0 alt="Two graphs against the logarithm of the semi-major axis. Left: the logarithm of the period; the eight planets lie on a straight line of slope three halves. Right: the small departure of a cubed over T squared from the value for the Sun with no planet mass, in thousandths, with error bars. The four inner planets sit on zero. The four giant planets sit about one to two thousandths above zero, near hollow marks that give the masses of the planets as a fraction of the mass of the Sun."}
 Định luật III Kepler cho tám hành tinh, từ các yếu tố quỹ đạo của JPL Horizons [@park2021; @horizons2026]. (a) Chu kì theo bán trục lớn trên các thang logarit; đường nét đứt có hệ số góc 3/2. (b) Phần còn dư: đại lượng $4\pi^2a^3/(T^2 \cdot GM_\odot) - 1$, tính bằng phần nghìn. Các thanh sai số là một sai số chuẩn của giá trị trung bình trên khoảng thời gian của số liệu. Các hành tinh vòng trong nằm trên giá trị không. Các hành tinh khổng lồ nằm trên giá trị không từ 0,6 đến 1,7 phần nghìn, gần các điểm rỗng. Mỗi điểm rỗng cho khối lượng của hành tinh và của các hành tinh nằm bên trong quỹ đạo của nó, tính theo khối lượng của Mặt Trời.
 :::
 

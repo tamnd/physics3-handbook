@@ -1,2 +1,3 @@
 # The labels of figs/M1/m1-12-binet-substitution.py in Vietnamese.
 '(b)~the orbit': '(b)~quỹ đạo'
+'Two panels. Left: a graph of u against theta from 0 to 2 pi, a cosine wave about a dashed line at 1/p, highest at theta = 0 and 2 pi and lowest at pi. Right: the matching ellipse with its focus at the origin, the closest point on the right at theta = 0 and the farthest on the left at theta = pi.': 'Hai hình. Bên trái: đồ thị u theo theta từ 0 đến 2 pi, một sóng côsin quanh một đường nét đứt tại 1/p, cao nhất tại theta = 0 và 2 pi và thấp nhất tại pi. Bên phải: elip tương ứng có tiêu điểm tại gốc tọa độ, điểm gần nhất ở bên phải tại theta = 0 và điểm xa nhất ở bên trái tại theta = pi.'

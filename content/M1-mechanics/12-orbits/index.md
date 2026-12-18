@@ -2,11 +2,11 @@
 title: Orbits
 ---
 
-::: figure fig:opening-mars-ellipse {fig=m1-12-opening-mars-ellipse width=1.0}
+::: figure fig:opening-mars-ellipse {fig=m1-12-opening-mars-ellipse width=1.0 alt="Two panels. Left: four nested closed paths around the Sun, the orbits of Mercury, Venus, the Earth and Mars, drawn from measured positions. Right: the orbit of Mars, larger, with twelve dots at equal steps of time; the dots are farther apart near the Sun. The Sun sits at a focus, away from the centre of the ellipse, and two shaded slices of one time step each, a long thin one and a short wide one, have the same area."}
 The orbits of the inner planets from the positions of JPL Horizons [@park2021; @horizons2026]. (a) Mercury, Venus, the Earth and Mars over one orbit each, seen from above the plane of the Earth's orbit, with the Sun at $S$. (b) Only Mars, twice as large, at twelve equal steps of time. The Sun is at a focus of the ellipse, not at its centre $C$. The two shaded sectors are swept in equal times and have equal areas.
 :::
 
-Look at the orbit of Mars in @fig:opening-mars-ellipse. It is nearly a circle: the shortest diameter is only 0.4 percent shorter than the longest. But the Sun is not at the centre of this near circle. It sits 0.142 au to one side, at a point called a focus. Mars comes to 1.381 au from the Sun at its nearest and goes out to 1.665 au at its farthest. Near the Sun it moves fast, and far from the Sun it moves slowly. In equal times the line from the Sun to Mars sweeps out equal areas.
+Look at the orbit of Mars in @fig:opening-mars-ellipse. It is nearly a circle: the shortest diameter is only 0.4 percent shorter than the longest. But the Sun is not at the centre of this near circle. It sits 0.142 au to one side, at a point called a focus. Mars comes to 1.381 au from the Sun at its nearest and goes out to 1.666 au at its farthest. Near the Sun it moves fast, and far from the Sun it moves slowly. In equal times the line from the Sun to Mars sweeps out equal areas.
 
 Johannes Kepler found these rules in the observations of Tycho Brahe, around 1605, with no theory of why they hold. Why an ellipse, and not a circle or an egg shape? Why is the Sun at a focus, and not at the centre? Why equal areas? Isaac Newton answered all three questions in 1687 [@newton1687] with one law of force, the gravitation of Chapter 11, and his second law. This chapter follows his route with the tools of this volume. The conservation of angular momentum gives the equal areas, the conservation of energy gives the turning points, and one equation of motion gives the ellipse.
 

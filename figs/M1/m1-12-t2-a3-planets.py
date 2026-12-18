@@ -37,7 +37,7 @@ assert all(abs(r) < 0.02 for r in RES[:4])
 
 ALT = ("Two graphs against the logarithm of the semi-major axis. Left: the logarithm of the period; the eight planets "
        "lie on a straight line of slope three halves. Right: the small departure of a cubed over T squared from the "
-       "value for the Sun alone, in thousandths, with error bars. The four inner planets sit on zero. The four giant "
+       "value for the Sun with no planet mass, in thousandths, with error bars. The four inner planets sit on zero. The four giant "
        "planets sit about one to two thousandths above zero, near hollow marks that give the masses of the planets as "
        "a fraction of the mass of the Sun.")
 
@@ -57,7 +57,7 @@ def t2_a3(pa, pb):
     for i, n in enumerate(NAMES):
         if n in ("Mercury", "Earth", "Jupiter", "Neptune"):
             pa.label((LA[i], LT[i]), n, pos="right" if n == "Mercury" else "below right", size="scriptsize", math=False)
-    pa.label((0.3, 1.25), r"\text{slope } 3/2", pos="left", size="footnotesize", color="muted")
+    pa.label((-0.5, 1.55), r"\text{slope } 3/2", pos="right", size="footnotesize", color="muted")
     pa.caption = "the periods"
 
     pb.view(-0.75, 1.75, -0.75, 2.75)

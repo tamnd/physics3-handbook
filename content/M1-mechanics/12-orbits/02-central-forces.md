@@ -34,7 +34,7 @@ and $\mathbf{L}$ keeps its size and its direction for all time.
 
 The direction gives the plane. The vector $\mathbf{L} = \mathbf{r} \times m\mathbf{v}$ is at right angles to $\mathbf{r}$, so $\mathbf{r} \cdot \mathbf{L} = 0$ at each instant. With $\mathbf{L}$ fixed, this says that $\mathbf{r}$ lies at all times in one plane: the plane through $O$ at right angles to $\mathbf{L}$. The velocity lies in it too. @fig:central-force-plane shows the plane. If $\mathbf{L} = \mathbf{0}$, the velocity points along $\mathbf{r}$, and the body moves on a straight line through $O$. That is a fall or a climb, not an orbit, and we set it aside.
 
-::: figure fig:central-force-plane {fig=m1-12-central-force-plane width=0.7}
+::: figure fig:central-force-plane {fig=m1-12-central-force-plane width=0.7 alt="A tilted plane seen in perspective, with the centre O on it. An arrow r goes from O to the body, an arrow v starts at the body along the plane, and a short arrow F points from the body back toward O. An arrow L stands up from O at right angles to the plane."}
 The angular momentum $\mathbf{L}$ about the centre $O$ is fixed, so the position $\mathbf{r}$ and the velocity $\mathbf{v}$ stay in the plane through $O$ at right angles to $\mathbf{L}$. The force $\mathbf{F}$ points back along $\mathbf{r}$ and has no torque about $O$.
 :::
 
@@ -49,7 +49,7 @@ $$ \mathbf{v} = \dot r\,\hat{\mathbf{r}} + r\dot\theta\,\hat{\boldsymbol\theta},
 $$ \mathbf{a} = \left( \ddot r - r\dot\theta^2 \right) \hat{\mathbf{r}} + \left( 2\dot r\dot\theta + r\ddot\theta \right) \hat{\boldsymbol\theta}. $$ {#eq:polar-acceleration}
 The radial part of the velocity, $\dot r$, says how fast the body moves away from $O$. The transverse part, $r\dot\theta$, says how fast it moves around $O$. In the acceleration, the term $-r\dot\theta^2$ is the centripetal acceleration of Chapter 2, and the transverse part is $(1/r)\,\mathrm{d}(r^2\dot\theta)/\mathrm{d}t$, as you can check with the product rule. @fig:polar-velocity (a) draws the two parts of $\mathbf{v}$.
 
-::: figure fig:polar-velocity {fig=m1-12-polar-velocity width=0.9}
+::: figure fig:polar-velocity {fig=m1-12-polar-velocity width=0.9 alt="Two panels. Left: an arrow r from the centre O to the body at angle theta, two short unit arrows at the body, one outward and one at right angles to it, and the velocity v split into a radial part and a transverse part drawn as a dashed rectangle; a force arrow F points back to O. Right: a thin shaded triangle with its tip at O, sides of length r, and a small angle d theta; the far side has length r d theta."}
 (a) The velocity of the body in polar coordinates: the radial part $\dot r\,\hat{\mathbf{r}}$ and the transverse part $r\dot\theta\,\hat{\boldsymbol\theta}$ add up to $\mathbf{v}$. The force $\mathbf{F}$ points toward $O$. (b) In a short time $\mathrm{d}t$ the radius turns by $\mathrm{d}\theta$ and sweeps a thin triangle with the base $r$ and the height $r\,\mathrm{d}\theta$, of area $\mathrm{d}A = \tfrac12 r^2\,\mathrm{d}\theta$.
 :::
 
@@ -71,7 +71,7 @@ The area swept depends only on the length of the time interval, not on where the
 
 This is Kepler's second law, and it holds for each central force, not only for gravity. We call it the **law of areas**. @fig:law-of-areas-any-force tests it on two forces. The first is gravity, with the centre of force at a focus of an ellipse. The second is the spring force $-k\mathbf{r}$. Its orbits are ellipses too, but with the centre of force at the centre of the ellipse. In both, sectors swept in equal times have equal areas.
 
-::: figure fig:law-of-areas-any-force {fig=m1-12-law-of-areas-any-force width=1.0}
+::: figure fig:law-of-areas-any-force {fig=m1-12-law-of-areas-any-force width=1.0 alt="Two orbits with dots at equal steps of time. Left: an ellipse with the centre of force at a focus near the right end; two shaded slices from the focus have the same area. Right: an ellipse with the centre of force at its centre, the orbit of a body on a spring; two shaded slices from the centre also have the same area."}
 The law of areas for two central forces. The dots are at equal steps of time, one sixteenth of the period, and each shaded sector spans two steps. (a) Gravity, $F \propto 1/r^2$: the centre of force is at a focus. (b) A spring, $F \propto r$: the orbit is an ellipse with the centre of force at its centre. In each panel the two sectors have equal areas.
 :::
 
@@ -83,7 +83,7 @@ Lean checks the law of areas per unit mass: with $h = L/m = x v_y - y v_x$ and a
 
 The law of areas gives the speed along the orbit. Near the periapsis $r$ is small, so $\dot\theta = L/(mr^2)$ is large: the body moves fast. Near the apoapsis it moves slowly. @fig:kepler-ellipse shows sectors of equal time at three places.
 
-::: figure fig:kepler-ellipse {fig=m1-12-kepler-ellipse width=0.8 interactive=kepler-ellipse}
+::: figure fig:kepler-ellipse {fig=m1-12-kepler-ellipse width=0.8 interactive=kepler-ellipse alt="An ellipse with the attracting body at the right-hand focus. Three shaded slices start at the focus: a short wide one at the near end, one on the upper side, and a long thin one at the far end. Each slice is swept in the same time and has the same area. Dots on the ellipse at equal steps of time are far apart near the focus and close together at the far end."}
 An orbit with $e = 0.6$ and the focus $F$. The dots are at every twentieth of the period. The three sectors $A_1$, $A_2$ and $A_3$ are each swept in one tenth of the period, and their areas are equal: short and wide near the focus, long and thin far away. On the web page the body moves on the ellipse at the speed of the law of areas, and the swept area grows behind it.
 :::
 
@@ -91,7 +91,7 @@ At the two ends of the major axis, the periapsis and the apoapsis, the velocity 
 $$ r_p v_p = r_a v_a. $$ {#eq:apsides}
 The body is faster at the periapsis by the factor $r_a/r_p = (1 + e)/(1 - e)$.
 
-::: figure fig:apsides {fig=m1-12-apsides width=0.75}
+::: figure fig:apsides {fig=m1-12-apsides width=0.75 alt="An ellipse with the attracting body at the right focus. At the nearest point, on the right, a long arrow v_p points straight up; at the farthest point, on the left, a short arrow v_a points straight down. Dashed lines from the focus mark the distances r_p and r_a, at right angles to the arrows."}
 An orbit with $e = 0.4$. At the periapsis and at the apoapsis the velocity is at right angles to the radius from the focus $F$, so $L = m r_p v_p = m r_a v_a$. The arrows have the lengths of the speeds.
 :::
 

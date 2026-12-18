@@ -1,7 +1,7 @@
 ---
 title: Hình dạng của quỹ đạo
 source: content/M1-mechanics/12-orbits/04-orbit-shape.md
-source_hash: "d8a62530"
+source_hash: "34d7e027"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ $$ \frac{\mathrm{d}^2u}{\mathrm{d}\theta^2} + u = \frac{GMm^2}{L^2}. $$ {#eq:bin
 
 @eq:binet là **phương trình Binet** cho lực hấp dẫn. Nó tuyến tính, và vế phải của nó là một hằng số. Đó là phương trình của một vật gắn vào lò xo có thêm một lực không đổi, như ở Chương 4, với $\theta$ thay cho thời gian và tần số góc bằng 1. Lực không đổi dời tâm dao động từ $u = 0$ đến $u = GMm^2/L^2$. Với một lực xuyên tâm khác $f(r)$, cũng các bước ấy cho $u'' + u = -m f(1/u)/(L^2u^2)$. Chỉ với định luật nghịch đảo bình phương thì vế phải mới là một hằng số. @fig:binet-substitution vẽ nghiệm theo biến $u$ và trong mặt phẳng.
 
-::: figure fig:binet-substitution {fig=m1-12-binet-substitution width=0.9}
+::: figure fig:binet-substitution {fig=m1-12-binet-substitution width=0.9 alt="Two panels. Left: a graph of u against theta from 0 to 2 pi, a cosine wave about a dashed line at 1/p, highest at theta = 0 and 2 pi and lowest at pi. Right: the matching ellipse with its focus at the origin, the closest point on the right at theta = 0 and the farthest on the left at theta = pi."}
 Quỹ đạo theo biến $u = 1/r$. (a) $u$ theo $\theta$ với $e = 0{,}5$: một hàm côsin chu kì $2\pi$ quanh giá trị trung bình $1/p$, nghiệm của $u'' + u = 1/p$. (b) Cũng quỹ đạo đó trong mặt phẳng. Chỗ $u$ lớn nhất thì $r$ nhỏ nhất: điểm cận tâm ở $\theta = 0$ và điểm viễn tâm ở $\theta = \pi$.
 :::
 
@@ -60,13 +60,13 @@ Các sách khác dùng vectơ $GMm^2\,\mathbf{e}$ và gọi nó là vectơ Lapla
 
 @eq:orbit cho phép mọi $e \ge 0$. Với $e < 1$, mẫu số $1 + e\cos(\theta - \varpi)$ dương với mọi góc, và đường cong khép kín. Với $e \ge 1$, nó bằng không tại những góc có $\cos(\theta - \varpi) = -1/e$, và tại đó $r$ tiến ra vô cùng. Mỗi nghiệm của bài toán Kepler là một **quỹ đạo conic**: một đường tròn ($e = 0$), một elip ($0 < e < 1$), một parabol ($e = 1$) hoặc một nhánh của hypebol ($e > 1$), luôn có tâm lực ở một tiêu điểm. @fig:conic-family vẽ mỗi loại một đường với cùng $p$, tức là với cùng động lượng góc.
 
-::: figure fig:conic-family {fig=m1-12-conic-family width=0.85 interactive=conic-family}
+::: figure fig:conic-family {fig=m1-12-conic-family width=0.85 interactive=conic-family alt="Five curves around one dot, the focus: a circle, two ellipses that reach farther and farther to the left, an open parabola, and a more open hyperbola branch. All of them pass through the two points straight above and below the focus, at the distance p."}
 Các quỹ đạo $r = p/(1 + e\cos\theta)$ có cùng $p$ và tiêu điểm $F$: đường tròn $e = 0$, các elip $e = 0{,}5$ và $e = 0{,}8$, parabol $e = 1$ và hypebol $e = 1{,}5$. Tất cả đều đi qua hai điểm cách $F$ một khoảng $p$ ở phía trên và phía dưới. Trên trang web, bạn chọn $e$ bằng một thanh trượt và quan sát quỹ đạo chuyển qua cả bốn loại.
 :::
 
 Người Hi Lạp biết bốn đường cong này là giao tuyến của một mặt nón với một mặt phẳng, @fig:conic-sections, và đó là nguồn gốc của tên gọi conic. Apollonius viết một cuốn sách về chúng vào khoảng năm 200 trước Công nguyên. Mười tám thế kỉ sau, người ta thấy chúng chính là quỹ đạo của các hành tinh và sao chổi.
 
-::: figure fig:conic-sections {fig=m1-12-conic-sections width=1.0}
+::: figure fig:conic-sections {fig=m1-12-conic-sections width=1.0 alt="Four drawings of the same double cone, two cones joined tip to tip. In each a plane cuts the cone. A flat plane gives a circle, a tilted plane gives an ellipse, a plane as steep as the side of the cone gives a parabola, and an upright plane gives a hyperbola with one part on the upper cone and one on the lower cone."}
 Bốn đường conic là giao tuyến của một mặt nón kép với một mặt phẳng. (a) Một mặt phẳng vuông góc với trục cho một đường tròn. (b) Một mặt phẳng nghiêng ít hơn đường sinh của mặt nón cho một elip. (c) Một mặt phẳng song song với một đường sinh cho một parabol. (d) Một mặt phẳng dốc hơn cắt cả hai nửa của mặt nón và cho hai nhánh của một hypebol.
 :::
 
@@ -81,13 +81,13 @@ $$ e^2 = 1 + \frac{2EL^2}{G^2M^2m^3}. $$ {#eq:eccentricity-energy}
 
 Vậy $e < 1$ khi $E < 0$, $e = 1$ khi $E = 0$, và $e > 1$ khi $E > 0$, như @fig:e-from-energy cho thấy. Các quỹ đạo liên kết của Mục 12.3 là các elip, còn các quỹ đạo không liên kết là các parabol và hypebol. Năng lượng nhỏ nhất với một $L$ cho trước là $E_\text{min} = -G^2M^2m^3/(2L^2)$, ứng với $e = 0$: đường tròn của @eq:circular-radius.
 
-::: figure fig:e-from-energy {fig=m1-12-e-from-energy width=0.6}
+::: figure fig:e-from-energy {fig=m1-12-e-from-energy width=0.6 alt="A graph of the eccentricity against the energy. It starts at zero at the least energy, rises to one at zero energy and goes on rising above one. Below one the orbits are ellipses, at one a parabola, above one hyperbolas."}
 Tâm sai theo năng lượng với một giá trị của động lượng góc, $e = \sqrt{1 + E/\lvert E_\text{min}\rvert}$. Đường tròn ở $E = E_\text{min}$. Các elip lấp đầy khoảng $E_\text{min} < E < 0$, parabol ở $E = 0$, và các hypebol có $E > 0$.
 :::
 
 Các sao chổi cho thấy toàn bộ khoảng giá trị này. Sao chổi Halley có $e = 0{,}968$: nó vào gần Mặt Trời đến $q = 0{,}575\ \mathrm{au}$, bên trong quỹ đạo của Sao Kim, và ra xa đến $Q = 35{,}3\ \mathrm{au}$, bên ngoài Sao Hải Vương [@sbdb2026]. @fig:halley vẽ quỹ đạo của nó theo đúng tỉ lệ. Thiên thể 1I/'Oumuamua, được phát hiện năm 2017, có $e = 1{,}20$: nó đến từ một ngôi sao khác, đi qua Mặt Trời một lần trên một hypebol, rồi rời đi.
 
-::: figure fig:halley {fig=m1-12-halley width=0.85}
+::: figure fig:halley {fig=m1-12-halley width=0.85 alt="A long, thin ellipse that reaches from a little inside the orbit of the Earth, on the right, to beyond the orbit of Neptune, on the left. Circles for the orbits of the Earth, Mars, Jupiter, Saturn, Uranus and Neptune are centred on the Sun near the right end of the ellipse."}
 Quỹ đạo của sao chổi 1P/Halley, $e = 0{,}968$, từ các yếu tố quỹ đạo của Cơ sở dữ liệu Thiên thể nhỏ của JPL [@sbdb2026], cùng với quỹ đạo của các hành tinh từ Trái Đất đến Sao Hải Vương để so sánh kích thước. Khoảng cách cận nhật là $q = 0{,}57\ \mathrm{au}$ và khoảng cách viễn nhật là $Q = 35{,}3\ \mathrm{au}$. Quỹ đạo của Halley nghiêng $162^\circ$ so với mặt phẳng quỹ đạo của Trái Đất, nên hình vẽ thể hiện đúng kích thước, nhưng không thể hiện đúng các chỗ giao nhau.
 :::
 
@@ -97,7 +97,7 @@ Quỹ đạo của sao chổi 1P/Halley, $e = 0{,}968$, từ các yếu tố qu�
 $$ e = \lvert k^2 - 1 \rvert, \qquad a = \frac{p}{1 - e^2} = \frac{r_0}{2 - k^2}. $$ {#eq:launch-orbit}
 Với $k < 1$, điểm phóng là điểm viễn tâm, và vật rơi vào bên trong đường tròn. Với $k = 1$, quỹ đạo là đường tròn. Với $1 < k < \sqrt2$, điểm phóng là điểm cận tâm, và elip vươn ra xa ở phía bên kia. Tại $k = \sqrt2$, tức là với tốc độ phóng $\sqrt2\,v_c$, năng lượng bằng không và quỹ đạo là một parabol: đây là tốc độ thoát của Chương 11. @fig:launch-family vẽ năm lần phóng.
 
-::: figure fig:launch-family {fig=m1-12-launch-family width=0.75 interactive=orbit}
+::: figure fig:launch-family {fig=m1-12-launch-family width=0.75 interactive=orbit alt="Five orbits that all pass through one launch point above a central dot, where the velocity is horizontal. The slowest launch gives a small ellipse that dips close to the centre, the circular speed gives a circle, faster launches give larger ellipses that reach far below the centre, and a dashed open curve shows the parabola of escape at the square root of two times the circular speed."}
 Các quỹ đạo được phóng theo phương ngang từ khoảng cách $r_0$ phía trên tâm $GM$ với tốc độ $k v_c$, với $k = 0{,}7$, 0,85, 1, 1,15 và 1,25. Đường đậm là đường tròn, $k = 1$. Đường nét đứt là parabol $k = \sqrt2$, tốc độ thoát nhỏ nhất. Trên trang web, một thanh trượt chọn $k$ từ 0,5 đến 1,5, và các ô hiển thị cho $e = \lvert k^2 - 1\rvert$, $a = r_0/(2 - k^2)$ và chu kì $T$.
 :::
 

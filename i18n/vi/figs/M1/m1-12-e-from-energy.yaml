@@ -2,3 +2,4 @@
 'circle': 'đường tròn'
 'ellipses': 'các elip'
 'hyperbolas': 'các hypebol'
+'A graph of the eccentricity against the energy. It starts at zero at the least energy, rises to one at zero energy and goes on rising above one. Below one the orbits are ellipses, at one a parabola, above one hyperbolas.': 'Một đồ thị tâm sai theo năng lượng. Nó bắt đầu từ không ở năng lượng nhỏ nhất, tăng đến một ở năng lượng bằng không và tiếp tục tăng quá một. Dưới một, các quỹ đạo là elip; bằng một là parabol; trên một là hypebol.'

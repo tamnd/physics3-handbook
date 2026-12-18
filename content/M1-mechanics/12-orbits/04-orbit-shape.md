@@ -21,7 +21,7 @@ $$ \frac{\mathrm{d}^2u}{\mathrm{d}\theta^2} + u = \frac{GMm^2}{L^2}. $$ {#eq:bin
 
 @eq:binet is the **Binet equation** for gravity. It is linear, and its right side is a constant. It is the equation of a mass on a spring with a constant force added, as in Chapter 4, with $\theta$ in place of the time and with the angular frequency 1. The constant force shifts the centre of the oscillation from $u = 0$ to $u = GMm^2/L^2$. For another central force $f(r)$, the same steps give $u'' + u = -m f(1/u)/(L^2u^2)$. Only for the inverse square law is the right side a constant. @fig:binet-substitution shows the solution in the variable $u$ and in the plane.
 
-::: figure fig:binet-substitution {fig=m1-12-binet-substitution width=0.9}
+::: figure fig:binet-substitution {fig=m1-12-binet-substitution width=0.9 alt="Two panels. Left: a graph of u against theta from 0 to 2 pi, a cosine wave about a dashed line at 1/p, highest at theta = 0 and 2 pi and lowest at pi. Right: the matching ellipse with its focus at the origin, the closest point on the right at theta = 0 and the farthest on the left at theta = pi."}
 The orbit in the variable $u = 1/r$. (a) $u$ against $\theta$ for $e = 0.5$: a cosine of period $2\pi$ about the mean value $1/p$, the solution of $u'' + u = 1/p$. (b) The same orbit in the plane. Where $u$ is largest, $r$ is least: the periapsis is at $\theta = 0$ and the apoapsis at $\theta = \pi$.
 :::
 
@@ -56,13 +56,13 @@ Other books use the vector $GMm^2\,\mathbf{e}$ and call it the Laplace-Runge-Len
 
 @eq:orbit allows any $e \ge 0$. For $e < 1$ the denominator $1 + e\cos(\theta - \varpi)$ is positive for every angle, and the curve closes. For $e \ge 1$ it is zero at the angles where $\cos(\theta - \varpi) = -1/e$, and $r$ goes to infinity there. Each solution of the Kepler problem is a **conic orbit**: a circle ($e = 0$), an ellipse ($0 < e < 1$), a parabola ($e = 1$) or a branch of a hyperbola ($e > 1$), always with the centre of force at a focus. @fig:conic-family draws one of each kind with the same $p$, and so with the same angular momentum.
 
-::: figure fig:conic-family {fig=m1-12-conic-family width=0.85 interactive=conic-family}
+::: figure fig:conic-family {fig=m1-12-conic-family width=0.85 interactive=conic-family alt="Five curves around one dot, the focus: a circle, two ellipses that reach farther and farther to the left, an open parabola, and a more open hyperbola branch. All of them pass through the two points straight above and below the focus, at the distance p."}
 Orbits $r = p/(1 + e\cos\theta)$ with the same $p$ and the focus $F$: the circle $e = 0$, the ellipses $e = 0.5$ and $e = 0.8$, the parabola $e = 1$ and the hyperbola $e = 1.5$. All pass through the two points at the distance $p$ above and below $F$. On the web page you set $e$ with a slider and watch the orbit change through the four kinds.
 :::
 
 The Greeks knew these four curves as the cuts of a cone by a plane, @fig:conic-sections, which is where the name conic comes from. Apollonius wrote a book on them around 200 BCE. Eighteen centuries later they turned out to be the orbits of the planets and comets.
 
-::: figure fig:conic-sections {fig=m1-12-conic-sections width=1.0}
+::: figure fig:conic-sections {fig=m1-12-conic-sections width=1.0 alt="Four drawings of the same double cone, two cones joined tip to tip. In each a plane cuts the cone. A flat plane gives a circle, a tilted plane gives an ellipse, a plane as steep as the side of the cone gives a parabola, and an upright plane gives a hyperbola with one part on the upper cone and one on the lower cone."}
 The four conics as cuts of a double cone by a plane. (a) A plane at right angles to the axis gives a circle. (b) A plane tilted less than the side of the cone gives an ellipse. (c) A plane parallel to a side gives a parabola. (d) A steeper plane cuts both halves of the cone and gives the two branches of a hyperbola.
 :::
 
@@ -77,13 +77,13 @@ $$ e^2 = 1 + \frac{2EL^2}{G^2M^2m^3}. $$ {#eq:eccentricity-energy}
 
 So $e < 1$ when $E < 0$, $e = 1$ when $E = 0$, and $e > 1$ when $E > 0$, as @fig:e-from-energy shows. The bound orbits of Section 12.3 are the ellipses, and the unbound ones are the parabolas and the hyperbolas. The least energy for a given $L$ is $E_\text{min} = -G^2M^2m^3/(2L^2)$, where $e = 0$: the circle of @eq:circular-radius.
 
-::: figure fig:e-from-energy {fig=m1-12-e-from-energy width=0.6}
+::: figure fig:e-from-energy {fig=m1-12-e-from-energy width=0.6 alt="A graph of the eccentricity against the energy. It starts at zero at the least energy, rises to one at zero energy and goes on rising above one. Below one the orbits are ellipses, at one a parabola, above one hyperbolas."}
 The eccentricity against the energy for one value of the angular momentum, $e = \sqrt{1 + E/\lvert E_\text{min}\rvert}$. The circle is at $E = E_\text{min}$. The ellipses fill $E_\text{min} < E < 0$, the parabola is at $E = 0$, and the hyperbolas have $E > 0$.
 :::
 
 Comets show the whole range. Comet Halley has $e = 0.968$: it comes in to $q = 0.575\ \mathrm{au}$ from the Sun, inside the orbit of Venus, and goes out to $Q = 35.3\ \mathrm{au}$, beyond Neptune [@sbdb2026]. @fig:halley draws its orbit to scale. The object 1I/'Oumuamua, found in 2017, had $e = 1.20$: it came from another star, passed the Sun once on a hyperbola, and left.
 
-::: figure fig:halley {fig=m1-12-halley width=0.85}
+::: figure fig:halley {fig=m1-12-halley width=0.85 alt="A long, thin ellipse that reaches from a little inside the orbit of the Earth, on the right, to beyond the orbit of Neptune, on the left. Circles for the orbits of the Earth, Mars, Jupiter, Saturn, Uranus and Neptune are centred on the Sun near the right end of the ellipse."}
 The orbit of comet 1P/Halley, $e = 0.968$, from the elements of the JPL Small-Body Database [@sbdb2026], with the orbits of the planets from the Earth to Neptune for scale. The perihelion distance is $q = 0.57\ \mathrm{au}$ and the aphelion distance $Q = 35.3\ \mathrm{au}$. The orbit of Halley is tilted by $162^\circ$ to the plane of the Earth's orbit, so the drawing shows the sizes, not the true crossings.
 :::
 
@@ -93,7 +93,7 @@ Put a body at the distance $r_0$ from the centre and launch it sideways, at righ
 $$ e = \lvert k^2 - 1 \rvert, \qquad a = \frac{p}{1 - e^2} = \frac{r_0}{2 - k^2}. $$ {#eq:launch-orbit}
 For $k < 1$ the launch point is the apoapsis, and the body falls inside the circle. For $k = 1$ the orbit is the circle. For $1 < k < \sqrt2$ the launch point is the periapsis, and the ellipse reaches out on the far side. At $k = \sqrt2$, that is at the launch speed $\sqrt2\,v_c$, the energy is zero and the orbit is a parabola: this is the escape speed of Chapter 11. @fig:launch-family draws five launches.
 
-::: figure fig:launch-family {fig=m1-12-launch-family width=0.75 interactive=orbit}
+::: figure fig:launch-family {fig=m1-12-launch-family width=0.75 interactive=orbit alt="Five orbits that all pass through one launch point above a central dot, where the velocity is horizontal. The slowest launch gives a small ellipse that dips close to the centre, the circular speed gives a circle, faster launches give larger ellipses that reach far below the centre, and a dashed open curve shows the parabola of escape at the square root of two times the circular speed."}
 Orbits launched sideways from the distance $r_0$ above the centre $GM$ with the speed $k v_c$, for $k = 0.7$, 0.85, 1, 1.15 and 1.25. The thick curve is the circle, $k = 1$. The dashed curve is the parabola $k = \sqrt2$, the least speed of escape. On the web page a slider sets $k$ from 0.5 to 1.5, and readouts give $e = \lvert k^2 - 1\rvert$, $a = r_0/(2 - k^2)$ and the period $T$.
 :::
 

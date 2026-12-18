@@ -25,6 +25,8 @@ RH = (-1 + math.sqrt(1 + 2 * E_HYP)) / (2 * E_HYP)
 for r, e in ((RP, E_ELL), (RA, E_ELL), (RH, E_HYP), (0.5, 0.0)):
     assert abs(ueff(r) - e) < 1e-12
 X0, X1, Y0, Y1 = 0.0, 5.2, -0.75, 0.85
+R_BAR, R_PULL = 3.0, 2.6   # the dashed parts end here, clear of the labels E = 0 and E < 0
+assert -1 / R_PULL < E_ELL and 0.5 / R_BAR ** 2 > 0.05
 
 ALT = ("A graph of energy against distance r. A solid curve, the effective potential, falls steeply from the top, "
        "reaches a minimum at r0 and rises slowly toward zero. Two dashed curves show its parts: a positive one that "
@@ -37,22 +39,25 @@ ALT = ("A graph of energy against distance r. A solid curve, the effective poten
 def effective_potential(c):
     c.view(X0 - 0.3, X1 + 0.5, Y0 - 0.12, Y1 + 0.15)
     c.axes(X0, X1, Y0, Y1, xlabel="r", ylabel="U", xticks=(), yticks=(), over=0.2)
-    c.function(lambda r: 0.5 / r ** 2, 0.77, X1, color="muted", width=style.CTRL, dash="dashed")
-    c.function(lambda r: -1 / r, 1.34, X1, color="muted", width=style.CTRL, dash="dashed")
+    c.function(lambda r: 0.5 / r ** 2, 0.77, R_BAR, color="muted", width=style.CTRL, dash="dashed")
+    c.function(lambda r: -1 / r, 1.34, R_PULL, color="muted", width=style.CTRL, dash="dashed")
     c.function(ueff, 0.415, X1, color="accent", width=style.CURVE)
-    c.label((0.82, 0.78), r"\frac{L^2}{2m r^2}", pos="right", size="footnotesize", color="muted")
-    c.label((1.6, -0.62), r"-\frac{GMm}{r}", pos="right", size="footnotesize", color="muted")
+    c.label((0.82, 0.78), r"\dfrac{L^2}{2m r^2}", pos="right")
+    c.label((R_PULL, -1 / R_PULL), r"-\dfrac{GMm}{r}", pos="below right")
     c.label((4.0, ueff(4.0)), r"U_\mathrm{eff}", pos="above", color="accent")
+    # each energy level is labelled at the right end of its line, outside the curve
     c.segment((RH, E_HYP), (X1, E_HYP), width=style.VECTOR)
-    c.label((X1, E_HYP), r"E>0", pos="right", size="footnotesize")
-    c.label((3.0, 0.0), r"E=0", pos="below", size="footnotesize")
+    c.label((X1, E_HYP), r"E>0", pos="right")
+    c.label((X1, 0.0), r"E=0", pos="above left")
     c.segment((RP, E_ELL), (RA, E_ELL), width=style.VECTOR)
-    c.label((RA, E_ELL), r"E<0", pos="right", size="footnotesize")
+    c.segment((RA, E_ELL), (X1, E_ELL), width=style.CONSTR, dash="dotted")
+    c.label((X1, E_ELL), r"E<0", pos="right")
     c.segment((0.75, -0.5), (1.35, -0.5), width=style.VECTOR)
-    c.label((1.35, -0.5), r"E_\mathrm{min}", pos="right", size="footnotesize")
+    c.label((1.35, -0.5), r"E_\mathrm{min}", pos="right")
     for r, e in ((RH, E_HYP), (0.5, 0.0), (RP, E_ELL), (RA, E_ELL)):
         c.point((r, e), r=1.8)
     c.point((1.0, -0.5), r=1.8, color="accent")
+    # drop lines from the turning points of E < 0 and from the minimum to the r axis, labels below the axis
     for r, name in ((RP, "r_p"), (RA, "r_a"), (1.0, "r_0")):
         c.segment((r, ueff(r) if name == "r_0" else E_ELL), (r, 0), color="muted", width=style.CONSTR, dash="dotted")
-        c.label((r, 0), name, pos="above", size="footnotesize")
+        c.label((r, 0), name, pos="below right")

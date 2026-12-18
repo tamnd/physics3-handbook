@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="404.93pt" height="125.25pt" viewBox="0 0 404.93 125.25">
 <!-- figure m1-12-halley from figs/M1/m1-12-halley.py, function halley; fig:halley -->
-<metadata id="m3-figure">{"name": "m1-12-halley", "source": "figs/M1/m1-12-halley.py", "function": "halley", "labels": ["fig:halley"], "sha256": "c6c76bdaa5d8dedf02091c19063046634662f9dd46e21a5e690ada704c7071eb", "alt": "A very long, thin ellipse that reaches from just inside the orbit of the Earth, on the right, to beyond the orbit of Neptune, on the left. Circles for the orbits of the Earth, Mars, Jupiter, Saturn, Uranus and Neptune are centred on the Sun near the right end of the ellipse."}</metadata>
+<metadata id="m3-figure">{"name": "m1-12-halley", "source": "figs/M1/m1-12-halley.py", "function": "halley", "labels": ["fig:halley"], "sha256": "61c0c254e5868e08a07bae16d38bd6f1177786b6daff3f08ecdb1b40a05a189b", "alt": "A long, thin ellipse that reaches from a little inside the orbit of the Earth, on the right, to beyond the orbit of Neptune, on the left. Circles for the orbits of the Earth, Mars, Jupiter, Saturn, Uranus and Neptune are centred on the Sun near the right end of the ellipse."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
