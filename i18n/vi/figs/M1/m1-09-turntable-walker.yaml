@@ -1,0 +1,8 @@
+# The labels of figs/M1/m1-09-turntable-walker.py in Vietnamese.
+'(a)~seen from above': '(a)~nhìn từ trên xuống'
+'$\theta\ (\mathrm{turns})$': '$\theta\ (\mathrm{vòng})$'
+'walker': 'người đi'
+'table': 'bàn'
+'(b)~the angles relative to the ground': '(b)~các góc so với mặt đất'
+'$9.4\ \mathrm{s}$': '$9{,}4\ \mathrm{s}$'
+'Two panels. Left: a turntable seen from above, a disc with spokes. A person stands on its edge at the top and walks counterclockwise, with an arrow u. A curved arrow inside the disc shows that the table turns clockwise. Right: a graph of the angle turned against time for one lap of the walker relative to the table, 9.4 seconds. The angle of the walker rises to two thirds of a turn, and the angle of the table falls to minus one third of a turn.': 'Hai hình. Hình trái: một bàn xoay nhìn từ trên xuống, một đĩa có các nan. Một người đứng ở mép bàn phía trên và đi ngược chiều kim đồng hồ, có mũi tên u. Một mũi tên cong bên trong đĩa chỉ rằng bàn quay theo chiều kim đồng hồ. Hình phải: đồ thị góc quay theo thời gian trong một vòng đi của người so với bàn, 9,4 giây. Góc của người tăng đến hai phần ba vòng, và góc của bàn giảm đến âm một phần ba vòng.'

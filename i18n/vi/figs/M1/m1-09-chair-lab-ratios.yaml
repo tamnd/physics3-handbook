@@ -1,0 +1,7 @@
+# The labels of figs/M1/m1-09-chair-lab-ratios.py in Vietnamese.
+'prediction': 'dự đoán'
+'$1.6$': '$1{,}6$'
+'$1.8$': '$1{,}8$'
+'$2.2$': '$2{,}2$'
+'$2.4$': '$2{,}4$'
+'A graph of the ratio k for nine runs in three groups, A, B and C, on a scale from 1.6 to 2.4. The three dots of A lie near 1.71, those of B near 2.33, and those of C near 1.92. Beside each group a larger point with a short error bar gives the mean. A thin shaded band across group C, from 1.916 to 1.934, is the prediction made from runs A and B; the three dots of C lie in it.': 'Đồ thị tỉ số k của chín lần đo chia thành ba nhóm A, B và C, trên thang từ 1,6 đến 2,4. Ba chấm của nhóm A nằm gần 1,71, của nhóm B gần 2,33, và của nhóm C gần 1,92. Bên cạnh mỗi nhóm, một điểm lớn hơn có thanh sai số ngắn cho giá trị trung bình. Một dải mảnh được tô ngang qua nhóm C, từ 1,916 đến 1,934, là dự đoán tính từ các lần đo A và B; ba chấm của nhóm C nằm trong dải này.'

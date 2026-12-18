@@ -383,6 +383,11 @@
   unit: 1/m
   home: M1/12-orbits
 - symbol: k
+  name: ratio of the spin rates after and before a change of shape
+  dim: 1
+  unit: 1
+  home: M1/09-angular-momentum
+- symbol: k
   name: launch speed as a fraction of the circular speed
   dim: 1
   unit: 1
