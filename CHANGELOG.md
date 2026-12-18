@@ -21,3 +21,7 @@ All notable changes to the handbook are recorded in this file. The versions foll
 - `docs/figures.md`, the guide to the figure programs and the physics helpers of `phb.figlib.physics` (physics3-agent), with an example and a picture of each helper; the samples in `figs/Z0/`, six of them with Vietnamese labels from sidecars in `i18n/vi/figs/Z0/` (#8).
 - `sims/`, the Go module `github.com/tamnd/physics3-handbook/sims` of the simulations, one folder for each simulation with its program, its test and a README. The first simulation is `sims/M1/orbit`, the two-body problem by velocity Verlet: its test keeps the energy and the angular momentum to 1 part in 10^8 over 1000 orbits, and its CSV and JSON output is drawn in `figs/Z0/z0-orbit-drift.py`. `scripts/ci.sh` runs gofmt, go vet and go test on `sims/` (`--no-go` skips them), and CI installs Go from `sims/go.mod` (#7).
 - The Go step of `scripts/ci.sh` checks `examples/` (the code of the worked examples) as well as `sims/`: gofmt, go vet and go test in each module.
+
+### Changed
+
+- `EDITION` pins physics3-agent v0.1.1: the books have the rust accent of the site, the EPUB passes epubcheck, the units and the computed examples are checked, and `phb release --remote` builds the books on a server.
