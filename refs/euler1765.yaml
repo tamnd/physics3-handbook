@@ -1,0 +1,9 @@
+key: euler1765
+type: book
+authors: [Leonhard Euler]
+title: Theoria motus corporum solidorum seu rigidorum
+publisher: A. F. Röse, Rostock and Greifswald
+year: 1765
+url: https://scholarlycommons.pacific.edu/euler-works/289/
+open: true
+note: Euler's book on the motion of rigid bodies (E289 of the Euler Archive), in Latin. It names the moment of inertia and treats the rotation of a body about a fixed axis and about its centre of mass.

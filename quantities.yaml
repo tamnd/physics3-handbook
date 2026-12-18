@@ -262,6 +262,26 @@
   dim: M
   unit: kg
   home: M1/07-collisions
+- symbol: L
+  name: length of a rod
+  dim: L
+  unit: m
+  home: M1/08-rotation
+- symbol: k
+  name: radius of gyration
+  dim: L
+  unit: m
+  home: M1/08-rotation
+- symbol: \sigma
+  name: mass per unit area
+  dim: M L^-2
+  unit: kg/m^2
+  home: M1/08-rotation
+- symbol: w
+  name: width of a plate
+  dim: L
+  unit: m
+  home: M1/08-rotation
 - symbol: a
   name: semi-major axis of an orbit
   dim: L
