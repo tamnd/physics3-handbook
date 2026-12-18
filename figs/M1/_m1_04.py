@@ -22,7 +22,7 @@ BODY2 = tint("ink", 0.72)      # a second, darker grey
 GROUND = "muted"
 
 # Air at 20 degC and 1013.25 hPa: density from p/(R_s T) with R_s = 287.05 J/(kg K), and the dynamic viscosity from
-# the Sutherland formula of the US Standard Atmosphere 1976 (refs/nasa1976.yaml). Water at 20 degC: 998.2 kg/m^3.
+# the Sutherland formula of the US Standard Atmosphere 1976. Water at 20 degC: 998.2 kg/m^3.
 RHO_AIR = 1.204
 ETA_AIR = 1.813e-5
 RHO_WATER = 998.2

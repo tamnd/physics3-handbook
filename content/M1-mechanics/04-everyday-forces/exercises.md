@@ -27,6 +27,18 @@ A pile of dry sand on a beach is 0.30 m high, and its base has a diameter of 0.9
 A person of 55 kg stands on a bathroom scale in a lift. At the start of a ride the scale shows 61 kg. Find the acceleration of the lift. Can the lift be on its way down?
 :::
 
+::: exercise exr:parallel-springs {level=1 kind=computation}
+Two springs with $k_1 = 150\ \mathrm{N/m}$ and $k_2 = 250\ \mathrm{N/m}$ hang side by side and hold a level bar with a box of 3.0 kg, as in @fig:exr-parallel-springs. The bar has no mass. Find the stretch of the springs and the force in each spring.
+:::
+
+::: figure fig:exr-parallel-springs {fig=m1-04-exr-parallel-springs width=0.4}
+@exr:parallel-springs. Two springs side by side hold a level bar with a box.
+:::
+
+::: exercise exr:cyclist-drag {level=1 kind=estimation}
+A cyclist rides upright at 30 km/h on a level road with no wind. Estimate the drag force on the cyclist and the bicycle, and the power that the cyclist needs to overcome it. Take $C_\mathrm{D}A \approx 0.4\ \mathrm{m^2}$ and $\rho = 1.2\ \mathrm{kg/m^3}$. Why does a racing cyclist bend low?
+:::
+
 ::: exercise exr:hold-on-slope {level=2 kind=computation}
 A block of 4.0 kg rests on a slope at 35°, with $\mu_s = 0.30$, as in @fig:exr-hold-on-slope. Without help the block slides. You push it with a force $F$ parallel to the slope, up the slope. Find the smallest and the largest value of $F$ for which the block stays at rest.
 :::
@@ -51,10 +63,57 @@ You hold a book of mass $m$ against a vertical wall with a horizontal force $F$,
 @exr:book-on-wall. A horizontal push holds a book against a wall.
 :::
 
+::: exercise exr:spring-in-lift {level=2 kind=context}
+A mass of 2.0 kg hangs from a spring with $k = 250\ \mathrm{N/m}$ from the ceiling of a lift, as in @fig:exr-spring-in-lift.
+
+1. Find the stretch of the spring when the lift is at rest, and when it speeds up on its way up at $1.5\ \mathrm{m/s^2}$.
+2. At another time the stretch is 6.0 cm. Find the acceleration of the lift. Can you tell whether the lift moves up or down?
+:::
+
+::: figure fig:exr-spring-in-lift {fig=m1-04-exr-spring-in-lift width=0.4}
+@exr:spring-in-lift. A mass hangs from a spring in a lift.
+:::
+
+::: exercise exr:rope-over-bar {level=2 kind=computation}
+A rope goes over a fixed round bar that does not turn, and a bucket of sand of 20 kg hangs from one end, as in @fig:exr-rope-over-bar. The rope touches the bar over half a turn. Between the rope and the bar $\mu_s = \mu_k = 0.25$. Find the pull on the free end that lifts the bucket at a constant speed, and the pull that lowers it at a constant speed. Compare both with the weight of the bucket.
+:::
+
+::: figure fig:exr-rope-over-bar {fig=m1-04-exr-rope-over-bar width=0.4}
+@exr:rope-over-bar. A rope over a fixed bar holds a bucket.
+:::
+
+::: exercise exr:parachute {level=2 kind=computation}
+The skydiver of @ex:skydiver falls at her terminal speed of 56 m/s, and then she opens her parachute, which has $C_\mathrm{D}A = 40\ \mathrm{m^2}$.
+
+1. Find her new terminal speed.
+2. Suppose that the parachute opened fully at once. Show that the drag at that instant is $(v_\text{old}/v_\text{new})^2$ times her weight, and find her acceleration.
+3. Real parachutes take 2 to 3 s to open. Why?
+:::
+
+::: exercise exr:raindrops {level=2 kind=data}
+Gunn and Kinzer measured these terminal speeds of water drops in air [@gunn1949]. A drop of diameter 1.0 mm falls at 4.03 m/s. The speeds are 6.49 m/s for 2.0 mm, 8.06 m/s for 3.0 mm and 9.09 m/s for 5.0 mm. Treat each drop as a sphere with quadratic drag. Show that $C_\mathrm{D} = 4\rho_\text{water}gd/(3\rho v_t^2)$, and find $C_\mathrm{D}$ for each drop, with $\rho_\text{water} = 998\ \mathrm{kg/m^3}$ and $\rho = 1.204\ \mathrm{kg/m^3}$. Where is $C_\mathrm{D}$ nearly constant, and why does it grow for the largest drop?
+:::
+
+::: exercise exr:tanh-fall {level=2 kind=derivation}
+A body falls from rest with quadratic drag, so that $v = v_t\tanh(gt/v_t)$ by @eq:fall-tanh.
+
+1. Show by differentiation that this $v$ satisfies @eq:fall-drag.
+2. Show that the distance fallen is $y = (v_t^2/g)\ln\cosh(gt/v_t)$.
+3. Show that for large $t$, $y \approx v_t t - (v_t^2/g)\ln 2$. How much distance does the body lose, compared with a body that falls at $v_t$ from the start?
+:::
+
 ::: exercise exr:sledge-up-slope {level=3 kind=derivation}
 You pull a sledge of mass $m$ up a slope at the angle $\theta$ at a constant speed, with a rope at the angle $\phi$ above the slope. The coefficient of kinetic friction is $\mu_k$.
 
 1. Show that the tension in the rope is $F_T = mg(\sin\theta + \mu_k\cos\theta)/(\cos\phi + \mu_k\sin\phi)$.
 2. Show that the best rope angle is again $\tan\phi = \mu_k$, for every slope.
 3. Evaluate $F_T$ for $m = 30\ \mathrm{kg}$, $\theta = 10°$ and $\mu_k = 0.10$, with a rope along the slope and with the best rope angle.
+:::
+
+::: exercise exr:throw-up-drag {level=3 kind=derivation}
+You throw a ball straight up with the speed $v_0$. Its drag is quadratic, and its terminal speed is $v_t$.
+
+1. Show that on the way up $\dot{v} = -g(1 + v^2/v_t^2)$, and that the ball reaches the top after $t_\text{up} = (v_t/g)\arctan(v_0/v_t)$, at the height $h = (v_t^2/2g)\ln(1 + v_0^2/v_t^2)$.
+2. Show that the ball comes back down with the speed $v_0 v_t/\sqrt{v_0^2 + v_t^2}$, less than $v_0$.
+3. Evaluate $t_\text{up}$, $h$ and the final speed for $v_0 = 20\ \mathrm{m/s}$ and $v_t = 30\ \mathrm{m/s}$, and compare them with the values without drag.
 :::

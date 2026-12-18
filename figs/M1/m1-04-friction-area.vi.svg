@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.14pt" height="68.89pt" viewBox="0 0 374.14 68.89">
 <!-- figure m1-04-friction-area from figs/M1/m1-04-friction-area.py, function area; fig:friction-area -->
-<metadata id="m3-figure">{"name": "m1-04-friction-area", "source": "figs/M1/m1-04-friction-area.py", "function": "area", "labels": ["fig:friction-area"], "sha256": "a78b9fc49b5e8e5d6c7edce3c50a1ec623a694367e1c179912dfc410f85e8700", "alt": "Two panels. Left: a brick lying on its large face on a board, pulled to the right by a spring scale; the friction arrow to the left is labelled 7.0 newtons. Right: the same brick standing on its narrow face, pulled in the same way; the friction arrow is again 7.0 newtons."}</metadata>
+<metadata id="m3-figure">{"name": "m1-04-friction-area", "source": "figs/M1/m1-04-friction-area.py", "function": "area", "labels": ["fig:friction-area"], "sha256": "eb55984d13ea6a6a078a813526fec1a5d725d2249d09dc0de577e60cbcf608ac", "alt": "Two panels. Left: a brick lying on its large face on a board, pulled to the right by a spring scale; the friction arrow to the left is labelled 7.0 newtons. Right: the same brick standing on its narrow face, pulled in the same way; the friction arrow is again 7.0 newtons."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
