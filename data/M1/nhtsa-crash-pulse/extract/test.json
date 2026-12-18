@@ -1,0 +1,53 @@
+{
+ "test": 10146,
+ "vehicle": "2018 Toyota Camry LE, 4-door sedan",
+ "test_mass_kg": 1719,
+ "closing_speed_km_h": 57.09,
+ "barrier": "rigid load-cell barrier, 0 degrees, no offset",
+ "static_crush_m": 0.518,
+ "sensors": "rear seat cross member, X forward, curves 93, 94, 99, 100",
+ "filter": "CFC 60 (SAE J211)",
+ "source_detail": [
+  {
+   "testNo": 10146,
+   "contractorStudyTitle": "NCAP - 2018 TOYOTA CAMRY LE 4-DOOR SEDAN",
+   "testPerformer": "MGA RESEARCH",
+   "testReferenceNo": "BT17100331",
+   "testType": "NEW CAR ASSESSMENT TEST",
+   "impactAngle": "0",
+   "testConfiguration": "VEHICLE INTO BARRIER",
+   "closingSpeed": 57.09,
+   "offsetDistance": "0",
+   "versionNo": "V5",
+   "testObjectives": "VEHICLE CRASHWORTHINESS AND OCCUPANT RESTRAINT PERFORMANCE DATA",
+   "testDate": "2017-10-03 00:00:00",
+   "contractNo": "DTNH22-12-D-00258",
+   "testTrackSurface": "CONCRETE",
+   "testTrackCondition": "DRY",
+   "ambientTemperature": "22",
+   "typeofRecorder": "OTHER",
+   "totalNoofCurves": "634",
+   "testCommentary": "DTS TDAS PRO ON BOARD DAS",
+   "isTestPublishedViaPortal": null
+  }
+ ],
+ "source_vehicle": [
+  {
+   "testNo": 10146,
+   "vehicleNo": 1,
+   "multimediaFiles": "https://nrd.api.nhtsa.dot.gov/nhtsa/vehicle/api/v1/vehicle-database-test-results/get-multimedia-files/10146",
+   "vehicleMake": "TOYOTA",
+   "vehicleModel": "CAMRY",
+   "modelYear": 2018,
+   "engineType": "4 CYLINDER INLINE FRONT",
+   "vehicleTestWeight": "1719",
+   "vehicleLength": "4896",
+   "vehicleSpeed": "57.09",
+   "vehicleWidth": "1837",
+   "vaxCrushDistance": "518",
+   "instrumentationInformation": "https://nrd.api.nhtsa.dot.gov/nhtsa/vehicle/api/v1/vehicle-database-test-results/get-instrumentation-info/10146",
+   "occupantInformation": "https://nrd.api.nhtsa.dot.gov/nhtsa/vehicle/api/v1/vehicle-database-test-results/get-occupant-info/10146",
+   "barrierInformation": "https://nrd.api.nhtsa.dot.gov/nhtsa/vehicle/api/v1/vehicle-database-test-results/get-barrier-info/10146"
+  }
+ ]
+}

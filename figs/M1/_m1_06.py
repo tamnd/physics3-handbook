@@ -235,3 +235,22 @@ def bars(c, x0, y0, values, colors, labels, scale, w=0.22, gap=0.06, names_below
         c.segment((x0 - gap, y0 + scale * total), (x, y0 + scale * total), color="muted", width=style.CONSTR,
                   dash="dashed")
     return x
+
+
+def roots(f, a, b, n=2000):
+    """The zeros of f on [a, b], found by a scan for a change of sign and bisection."""
+    out = []
+    xs = [a + (b - a) * i / n for i in range(n + 1)]
+    for x0, x1 in zip(xs, xs[1:]):
+        f0, f1 = f(x0), f(x1)
+        if f0 == 0:
+            out.append(x0)
+        elif f0 * f1 < 0:
+            for _ in range(60):
+                xm = 0.5 * (x0 + x1)
+                if f(x0) * f(xm) <= 0:
+                    x1 = xm
+                else:
+                    x0 = xm
+            out.append(0.5 * (x0 + x1))
+    return out

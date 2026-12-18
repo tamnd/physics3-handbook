@@ -1,0 +1,12 @@
+# The labels of figs/M1/m1-06-km-and-krel.py in Vietnamese.
+'at rest': 'đứng yên'
+'in the lab': 'trong phòng thí nghiệm'
+'seen from the centre of mass': 'nhìn từ khối tâm'
+'$K_\text{rel}$': '$K_\text{rel}$'
+'$4.0\ \mathrm{m/s}$': '$4{,}0\ \mathrm{m/s}$'
+'$3.0\ \mathrm{m/s}$': '$3{,}0\ \mathrm{m/s}$'
+'$1.0\ \mathrm{m/s}$': '$1{,}0\ \mathrm{m/s}$'
+'$8.0\ \mathrm{J}$': '$8{,}0\ \mathrm{J}$'
+'$2.0\ \mathrm{J}$': '$2{,}0\ \mathrm{J}$'
+'$6.0\ \mathrm{J}$': '$6{,}0\ \mathrm{J}$'
+'(a) Two carts on a track: a small cart of 1.0 kg on the left with an arrow of 4.0 m/s to the right, and a large cart of 3.0 kg on the right at rest. A mark between them, nearer the large cart, is the centre of mass, with an arrow of 1.0 m/s. (b) The same carts seen from the centre of mass: the small cart moves right at 3.0 m/s and the large cart left at 1.0 m/s. (c) Three energy bars: K of 8.0 J equals K_cm of 2.0 J plus K_rel of 6.0 J.': '(a) Hai xe lăn trên một đường ray: một xe nhỏ 1,0 kg ở bên trái với mũi tên 4,0 m/s hướng sang phải, và một xe lớn 3,0 kg ở bên phải đang đứng yên. Một dấu giữa hai xe, gần xe lớn hơn, là khối tâm, với một mũi tên 1,0 m/s. (b) Cũng hai xe đó nhìn từ khối tâm: xe nhỏ chuyển động sang phải với tốc độ 3,0 m/s và xe lớn sang trái với tốc độ 1,0 m/s. (c) Ba cột năng lượng: K (8,0 J) bằng K_cm (2,0 J) cộng K_rel (6,0 J).'

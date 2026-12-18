@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/M1-mechanics/06-work-and-energy/solutions.md
-source_hash: "108865af"
+source_hash: "58bb9d50"
 translator: agent:m1ch06
 reviewed_by: ""
 ---
@@ -44,7 +44,32 @@ reviewed_by: ""
 4. Có. Một cái hộp mà bạn thả lên một băng chuyền đang chạy sẽ nhanh dần: lực ma sát của băng chuyền thực hiện công dương lên hộp. Lốp của một ô tô đang tăng tốc là một trường hợp khác.
 :::
 
+::: answer chk:energy-diagrams
+1. Tốc độ lớn nhất ở đáy hố thế, nơi $U$ nhỏ nhất và khoảng cách từ đường cong lên đến đường $E_1$ lớn nhất. Lực lớn nhất ở chỗ đường cong dốc nhất giữa $x_1$ và $x_2$, và lực bằng không ở đáy hố.
+2. $U'(x) = kx - cx^3 = 0$ tại $x = 0$ và $x = \pm\sqrt{k/c}$. $U''(x) = k - 3cx^2$ bằng $k > 0$ tại $x = 0$, nên đó là cân bằng bền, và bằng $-2k < 0$ tại $x = \pm\sqrt{k/c}$, nên đó là các cân bằng không bền.
+3. $\omega = \sqrt{U''(x_0)/m}$. Khối lượng gấp đôi thì $\omega$ giảm $\sqrt2$ lần. Độ cong $U''$ gấp đôi thì $\omega$ tăng $\sqrt2$ lần.
+4. Ở gần một điểm quay lui, $E - U$ tăng tỉ lệ với khoảng cách $u$ tính từ điểm đó, nên hàm dưới dấu tích phân biến đổi như $1/\sqrt u$, và $\int_0 \mathrm{d}u/\sqrt u$ hữu hạn.
+:::
+
+::: answer chk:power
+1. $P = mgv = 500 \times 9{,}81 \times 0{,}40\,\mathrm{W} = 2{,}0\,\mathrm{kW}$.
+2. Công suất chống lại không khí tăng theo $v^3$, tức tăng 8 lần. Công suất chống lại lực cản lăn tăng theo $v$, tức tăng 2 lần.
+3. Bằng không. Phản lực pháp tuyến vuông góc với vận tốc, nên $\mathbf{F}_N\cdot\mathbf{v} = 0$.
+4. Động cơ tiêu thụ $400\,\mathrm{W}/0{,}80 = 500\,\mathrm{W}$. 100 W còn lại biến thành nội năng, và động cơ nóng lên.
+:::
+
+::: answer chk:energy-of-systems
+1. Không. Hai tay cô đẩy vào bức tường, và bức tường không dịch chuyển. Động năng của cô đến từ năng lượng hóa học trong các cơ của cô.
+2. Khối tâm đứng yên, nên $K_\mathrm{cm} = 0$ và $K_\text{rel} = K = 2 \times \tfrac12 \times 2{,}0 \times 3{,}0^2\,\mathrm{J} = 18\,\mathrm{J}$. Một va chạm có thể biến cả 18 J thành nội năng, nếu hai quả bóng dính vào nhau và dừng lại.
+3. Trọng lượng, lực của ghế lên mông và lực của sàn lên bàn chân. Các điểm mà ghế và sàn đẩy lên không dịch chuyển, nên các lực này không thực hiện công. Trọng lượng thực hiện công âm, $-mg\,\Delta y$, khi khối tâm đi lên.
+4. Không có ngoại lực nào tác dụng lên hệ đó, nên $W_\text{ext} = 0$. Thế năng giảm, còn động năng của vật và nội năng của vật và mặt dốc tăng, với $\Delta K + \Delta U + \Delta E_\text{int} = 0$.
+:::
+
 ## Bài tập
+
+::: answer exr:force-at-angle
+(a) 2,0 kJ. (b) $-2{,}0\,\mathrm{kJ}$. (c) Cả hai đều bằng không.
+:::
 
 ::: solution exr:force-at-angle
 (a) $W_T = F_T\,d\cos\theta = 60 \times 40 \times \cos 35^\circ\,\mathrm{J} = 2{,}0\,\mathrm{kJ}$ (1966 J).
@@ -54,10 +79,18 @@ reviewed_by: ""
 (c) Cả hai đều bằng không. Hai lực này có phương thẳng đứng, còn độ dịch chuyển nằm ngang.
 :::
 
+::: answer exr:bridge-throw
+20 m/s (20,4 m/s) trong cả ba trường hợp.
+:::
+
 ::: solution exr:bridge-throw
 Chỉ có trọng lượng thực hiện công, nên $\tfrac12 mv^2 = \tfrac12 mv_0^2 + mgh$ trong cả ba trường hợp, và $v = \sqrt{v_0^2 + 2gh} = \sqrt{5{,}0^2 + 2 \times 9{,}81 \times 20}\,\mathrm{m/s} = 20\,\mathrm{m/s}$ (20,4 m/s).
 
 Đáp số như nhau cho (a), (b) và (c). Hướng ném làm thay đổi thời gian rơi và chỗ hòn đá rơi xuống, nhưng không làm thay đổi tốc độ của nó. Một hòn đá ném lên sẽ rơi trở lại qua tay bạn với tốc độ 5,0 m/s, hướng xuống.
+:::
+
+::: answer exr:spring-energy-ratio
+(a) 500 N/m. (b) 0,90 J. (c) 0,80 J.
 :::
 
 ::: solution exr:spring-energy-ratio
@@ -66,6 +99,10 @@ Chỉ có trọng lượng thực hiện công, nên $\tfrac12 mv^2 = \tfrac12 m
 (b) $U$ tăng theo $x^2$, nên độ dãn gấp ba thì năng lượng tích trữ gấp chín: 0,90 J.
 
 (c) $W = 0{,}90\,\mathrm{J} - 0{,}10\,\mathrm{J} = 0{,}80\,\mathrm{J}$.
+:::
+
+::: answer exr:stopping-distance
+(a) 13 m, 28 m và 84 m. (b) Ở 30 km/h, xe dừng lại sau 13 m, kịp lúc. Ở 50 km/h, xe đến chỗ em nhỏ với tốc độ khoảng 10 m/s, tức 38 km/h.
 :::
 
 ::: solution exr:stopping-distance
@@ -80,6 +117,10 @@ Chỉ có trọng lượng thực hiện công, nên $\tfrac12 mv^2 = \tfrac12 m
 (b) Ở 30 km/h, xe dừng lại sau 13 m, trước chỗ em nhỏ. Ở 50 km/h, xe đi được 13,9 m trước khi phanh tác dụng, nên chỉ còn 6,1 m để phanh. Khi đó $v^2 = v_0^2 - 2\mu g \times 6{,}1\,\mathrm{m} = (192{,}9 - 83{,}9)\,\mathrm{m^2/s^2}$, và $v = 10\,\mathrm{m/s}$, khoảng 38 km/h.
 :::
 
+::: answer exr:incline-work
+$W_F = 326\,\mathrm{J}$, $W_g = -187\,\mathrm{J}$, $W_N = 0$, $W_f = -110\,\mathrm{J}$. Công toàn phần bằng 29 J, và $v = 2{,}0\,\mathrm{m/s}$.
+:::
+
 ::: solution exr:incline-work
 Dùng giản đồ lực trên @fig:exr-incline-work(b). Độ dịch chuyển bằng 3,0 m dọc theo mặt dốc.
 
@@ -91,8 +132,16 @@ Dùng giản đồ lực trên @fig:exr-incline-work(b). Độ dịch chuyển b
 Công toàn phần là $326 - 187 - 110 = 29\,\mathrm{J}$, và $v = \sqrt{2W_\text{net}/m} = \sqrt{2 \times 29{,}3/15}\,\mathrm{m/s} = 2{,}0\,\mathrm{m/s}$. Lực đẩy ép thùng vào mặt dốc, nên nó cũng làm tăng lực ma sát.
 :::
 
+::: answer exr:sprinter-energy
+$K \approx 6\,\mathrm{kJ}$ (5760 J), tức 1,4 kcal. Các cơ dùng khoảng 5,5 kcal năng lượng thức ăn cho động năng đó, khoảng 5 phần trăm của một quả chuối.
+:::
+
 ::: solution exr:sprinter-energy
 $K = \tfrac12 \times 80 \times 12^2\,\mathrm{J} = 5760\,\mathrm{J}$, khoảng 6 kJ, tức 1,4 kcal. Vì chỉ một phần tư năng lượng thức ăn được biến thành công, các cơ dùng khoảng 5,5 kcal. Đó là khoảng 5 phần trăm của một quả chuối. Phần lớn năng lượng thức ăn của một lần chạy nước rút biến thành nhiệt trong các cơ, và thành công của từng sải chân, mà hai chân phải thực hiện lặp đi lặp lại.
+:::
+
+::: answer exr:block-spring-rough
+(a) 2,3 m/s. (b) 0,16 m quá chiều dài tự nhiên.
 :::
 
 ::: solution exr:block-spring-rough
@@ -101,8 +150,16 @@ $K = \tfrac12 \times 80 \times 12^2\,\mathrm{J} = 5760\,\mathrm{J}$, khoảng 6 
 (b) Giả sử vật dừng lại tại $x_1$, đã đi quá vị trí ứng với chiều dài tự nhiên. Giữa hai lần dừng, $\tfrac12 kx_0^2 - \tfrac12 kx_1^2 = \mu_k mg\,(x_0 + x_1)$. Chia cho $x_0 + x_1$: $x_0 - x_1 = 2\mu_k mg/k = 0{,}037\,\mathrm{m}$, nên $x_1 = 0{,}16\,\mathrm{m}$. Mỗi nửa dao động làm biên độ giảm cùng một lượng 3,7 cm.
 :::
 
+::: answer exr:pendulum-peg
+Dây vẫn căng ở đỉnh của đường tròn nhỏ khi $r \le \tfrac25 L$, tức là $d \ge \tfrac35 L$.
+:::
+
 ::: solution exr:pendulum-peg
 Chọn gốc của $U_g$ tại điểm thấp nhất. Quả nặng xuất phát từ trạng thái nghỉ ở độ cao $L$. Đỉnh của đường tròn nhỏ ở độ cao $2r$. Năng lượng cho $v^2 = 2g(L - 2r)$ tại đó. Dây vẫn căng ở đỉnh nếu chỉ một mình trọng lượng không vượt quá lực cần thiết cho chuyển động tròn, $mv^2/r \ge mg$, như với vòng nhào lộn của @ex:loop-least-height. Vậy $2g(L - 2r) \ge gr$, hay $r \le \tfrac25 L$. Với $r = L - d$, điều kiện này là $d \ge \tfrac35 L$.
+:::
+
+::: answer exr:chain-off-table
+$v = \sqrt{g\,(L^2 - a^2)/L} = 3{,}1\,\mathrm{m/s}$, dù khối lượng của sợi xích bằng bao nhiêu.
 :::
 
 ::: solution exr:chain-off-table
@@ -111,10 +168,120 @@ $$ v = \sqrt{\frac{g\,(L^2 - a^2)}{L}} = \sqrt{\frac{9.81 \times (1.0 - 0.04)}{1
 Khối lượng của sợi xích không có mặt trong kết quả.
 :::
 
+::: answer exr:coaster-friction-start
+$h = 13{,}9\,\mathrm{m}$, cao hơn 1,4 m so với khi không có ma sát.
+:::
+
 ::: solution exr:coaster-friction-start
 Ở đỉnh vòng, đoàn tàu cần $v^2 \ge gR$. Nó đã mất một phần mười của $mgh$, nên $0{,}90\,mgh = mg(2R) + \tfrac12 mgR$, và $h = 2{,}5R/0{,}90 = 13{,}9\,\mathrm{m}$. Độ cao này lớn hơn 1,4 m so với 12,5 m khi không có ma sát. Một đoàn tàu thật thì dài, nên không phải toa nào cũng qua đỉnh với tốc độ của khối tâm đoàn tàu. Các nhà thiết kế cũng muốn có một khoảng dự phòng: ở đỉnh vòng, người ngồi trên tàu phải cảm thấy bị ép vào ghế, chứ không chỉ được giữ ở đó.
 :::
 
+::: answer exr:curl-free-potential
+Cả hai đạo hàm đều cho kết quả đúng: $-\partial U/\partial x = F_x$ và $-\partial U/\partial y = F_y$. Với $\mathbf{F}_1$, $U = -cxy$.
+:::
+
 ::: hint exr:curl-free-potential
 Lấy đạo hàm của $U$ theo $y$ trước: chỉ tích phân thứ hai phụ thuộc vào $y$, và định lí cơ bản của giải tích cho $-\partial U/\partial y = F_y(x, y)$. Với $x$, lấy đạo hàm dưới dấu tích phân thứ hai, dùng $\partial F_y/\partial x = \partial F_x/\partial y$, rồi lấy tích phân theo $t$ từ 0 đến $y$. Các số hạng cộng lại thành $F_x(x, y)$. Với $\mathbf{F}_1$, bạn được $U = 0 - \int_0^y cx\,\mathrm{d}t = -cxy$, như trong chương.
+:::
+
+::: answer exr:lift-power
+(a) 490 W. (b) 700 W. (c) 12 s và 8,4 kJ, trong đó 5,9 kJ đi vào việc nâng vật lên cao.
+:::
+
+::: solution exr:lift-power
+(a) $P = Fv = mgv = 50 \times 9{,}81 \times 1{,}0\,\mathrm{W} = 4{,}9 \times 10^{2}\,\mathrm{W}$ (490,5 W).
+
+(b) $P_\text{in} = 490{,}5\,\mathrm{W}/0{,}70 = 7{,}0 \times 10^{2}\,\mathrm{W}$.
+
+(c) Thang máy cần $12\,\mathrm{m}/(1{,}0\,\mathrm{m/s}) = 12\,\mathrm{s}$. Động cơ dùng $700{,}7\,\mathrm{W} \times 12\,\mathrm{s} = 8{,}4\,\mathrm{kJ}$, trong đó $mgh = 5{,}9\,\mathrm{kJ}$ đi vào việc nâng vật lên cao.
+:::
+
+::: answer exr:read-energy-diagram
+(a) Cân bằng bền tại 1,5 m và 4,5 m, cân bằng không bền tại 3,0 m, cân bằng phiếm định với $x \ge 6{,}5\,\mathrm{m}$. (b) Các điểm quay lui ở 3,6 m và 5,5 m; tốc độ lớn nhất là 1,4 m/s, tại 4,5 m. (c) Nhiều hơn 4,0 J một chút. (d) Chuyển động bị giới hạn, qua lại giữa 0,4 m và 6,0 m.
+:::
+
+::: solution exr:read-energy-diagram
+(a) Độ dốc của $U$ bằng không tại $x = 1{,}5\,\mathrm{m}$ và $x = 4{,}5\,\mathrm{m}$. Đó là hai cực tiểu, nên là hai vị trí cân bằng bền. Độ dốc cũng bằng không tại $x = 3{,}0\,\mathrm{m}$. Đó là một cực đại, nên là vị trí cân bằng không bền. Với $x \ge 6{,}5\,\mathrm{m}$, đường cong nằm ngang, và mọi điểm ở đó là vị trí cân bằng phiếm định.
+
+(b) Đường $E = 2{,}0\,\mathrm{J}$ cắt đường cong tại $x = 3{,}6\,\mathrm{m}$ và $x = 5{,}5\,\mathrm{m}$. Đó là các điểm quay lui. Tốc độ lớn nhất ở đáy hố, tại $x = 4{,}5\,\mathrm{m}$, nơi $U = 0$: $v = \sqrt{2(E - U)/m} = \sqrt{2 \times 2{,}0/2{,}0}\,\mathrm{m/s} = 1{,}4\,\mathrm{m/s}$.
+
+(c) Vật phải leo lên đoạn phẳng, nơi $U = 4{,}0\,\mathrm{J}$. Với đúng $E = 4{,}0\,\mathrm{J}$, vật đến ngày càng gần $x = 6{,}5\,\mathrm{m}$ nhưng không bao giờ tới nơi. Vậy vật cần nhiều hơn 4,0 J một chút.
+
+(d) Ngọn đồi tại $x = 3{,}0\,\mathrm{m}$ có $U = 3{,}0\,\mathrm{J}$, nhỏ hơn 3,5 J, nên vật vượt qua nó. Vật quay lui tại $x = 6{,}0\,\mathrm{m}$, nơi $U = 3{,}5\,\mathrm{J}$ trên đoạn dốc lên ở bên phải. Sau đó vật lại vượt qua ngọn đồi, rồi quay lui tại $x = 0{,}4\,\mathrm{m}$ trên sườn dốc bên trái. Chuyển động bị giới hạn, qua lại giữa 0,4 m và 6,0 m, và vật chậm lại mỗi lần vượt qua ngọn đồi.
+:::
+
+::: answer exr:quartic-well
+(a) $x = \pm 0{,}71\,\mathrm{m}$. (b) $T \propto 1/A$; ở đây $T = 2{,}6\,\mathrm{s}$. (c) Không, vì $U''(0) = 0$. Chu kì tăng không giới hạn khi biên độ dần tới không.
+:::
+
+::: solution exr:quartic-well
+(a) Tại các điểm quay lui, $cx^4 = E$, nên $x = \pm(E/c)^{1/4} = \pm(0{,}25\,\mathrm{m^4})^{1/4} = \pm 0{,}71\,\mathrm{m}$.
+
+(b) Với $E = cA^4$ và $x = Au$, căn thức trong @eq:period-integral là $\sqrt{2c(A^4 - A^4u^4)/m} = A^2\sqrt{2c/m}\,\sqrt{1 - u^4}$, và $\mathrm{d}x = A\,\mathrm{d}u$. Vậy
+$$ T = \frac{2}{A}\sqrt{\frac{m}{2c}}\int_{-1}^{1}\frac{\mathrm{d}u}{\sqrt{1 - u^4}} , $$
+và tích phân là một số thuần túy, bằng 2,62. Chu kì tỉ lệ với $1/A$. Ở đây $T = 2 \times 0{,}354 \times 2{,}62/0{,}707\,\mathrm{s} = 2{,}6\,\mathrm{s}$.
+
+(c) Không. $U''(0) = 0$, nên @eq:small-oscillation cho $\omega = 0$. Đáy hố phẳng hơn mọi parabol, và lực ở gần đáy yếu hơn lực của mọi lò xo. Khi $A$ dần tới không, chu kì tăng không giới hạn, theo $1/A$.
+:::
+
+::: answer exr:car-power-100
+(a) $F_D = 301\,\mathrm{N}$, $F_r = 147\,\mathrm{N}$. (b) 12 kW. (c) 4,4 lít. (d) Công suất tăng 1,9 lần, lượng nhiên liệu cho mỗi kilômét tăng 1,46 lần.
+:::
+
+::: solution exr:car-power-100
+(a) Ở $v = 27{,}8\,\mathrm{m/s}$, lực cản của không khí là $F_D = \tfrac12 \times 0{,}65 \times 1{,}2 \times 27{,}8^2\,\mathrm{N} = 301\,\mathrm{N}$. Lực cản lăn là $F_r = 0{,}010 \times 1500 \times 9{,}81\,\mathrm{N} = 147\,\mathrm{N}$.
+
+(b) $P = (F_D + F_r)\,v = 448\,\mathrm{N} \times 27{,}8\,\mathrm{m/s} = 12\,\mathrm{kW}$ (12,4 kW).
+
+(c) Trên 100 km, các lực này lấy đi $448\,\mathrm{N} \times 10^5\,\mathrm{m} = 44{,}8\,\mathrm{MJ}$. Nhiên liệu phải cung cấp $44{,}8/0{,}30 = 149\,\mathrm{MJ}$, tức $149/34 = 4{,}4$ lít.
+
+(d) Ở 130 km/h, lực cản của không khí tăng lên 509 N và công suất tăng lên 23,7 kW, tức gấp 1,9 lần. Lượng nhiên liệu cho mỗi kilômét tăng theo lực, gấp 1,46 lần.
+:::
+
+::: answer exr:small-oscillation-derivation
+(a) $m\ddot x = -U''(x_0)(x - x_0)$ đến bậc nhất, nên $\omega = \sqrt{U''(x_0)/m}$. (b) $\omega = \sqrt{2U_0/(mb^2)}$. (c) $\omega = \sqrt{g/L}$.
+:::
+
+::: solution exr:small-oscillation-derivation
+(a) Định lí Taylor cho $U'$ quanh $x_0$ cho $U'(x) = U'(x_0) + U''(x_0)(x - x_0) + \tfrac12 U'''(\xi)(x - x_0)^2$ với một $\xi$ nào đó nằm giữa $x_0$ và $x$. Tại một cực tiểu, $U'(x_0) = 0$. Vậy $m\ddot x = -U''(x_0)(x - x_0)$ cộng với một số hạng bậc hai. Đó là phương trình của một lò xo với $k = U''(x_0)$, và $\omega = \sqrt{U''(x_0)/m}$.
+
+(b) Với $x$ nhỏ, $1/(1 + x^2/b^2) \approx 1 - x^2/b^2$, nên $U \approx -U_0 + U_0x^2/b^2$, và $U''(0) = 2U_0/b^2$. Khi đó $\omega = \sqrt{2U_0/(mb^2)}$.
+
+(c) Năng lượng $\tfrac12 mL^2\dot\theta^2 + mgL(1 - \cos\theta)$ không đổi. Đạo hàm của nó theo thời gian là $mL^2\dot\theta\ddot\theta + mgL\sin\theta\,\dot\theta = 0$, nên $mL^2\ddot\theta = -mgL\sin\theta \approx -mgL\,\theta$. Đây là phương trình lò xo với $mL^2$ thay cho $m$ và $U''(0) = mgL$ thay cho $k$, nên $\omega = \sqrt{mgL/(mL^2)} = \sqrt{g/L}$.
+:::
+
+::: answer exr:crash-pulse-data
+(a) 0,74 m, tại 74 ms. (b) $22g$ theo thời gian, $17g$ theo quãng đường. (c) $134\,\mathrm{m/s^2}$, tức $14g$. (d) Khoảng 580 kN, tức $35g$.
+:::
+
+::: solution exr:crash-pulse-data
+(a) Tốc độ bằng không tại 74 ms, và khi đó khoang xe đã đi được $x_\text{max} = 0{,}74\,\mathrm{m}$.
+
+(b) Theo thời gian, $v_0/t = 15{,}86/0{,}074\,\mathrm{m/s^2} = 214\,\mathrm{m/s^2} = 22g$. Theo quãng đường, $v_0^2/(2x_\text{max}) = 15{,}86^2/1{,}48\,\mathrm{m/s^2} = 170\,\mathrm{m/s^2} = 17g$. Lực không phải là không đổi: nó đạt đỉnh muộn, khi xe đã chậm. Một chiếc xe chậm đi được ít quãng đường. Vì thế lực lớn lúc cuối có trọng số nhỏ hơn trong trung bình theo quãng đường so với trong trung bình theo thời gian.
+
+(c) Người lái dừng lại từ 15,86 m/s trên quãng đường $0{,}74 + 0{,}20 = 0{,}94\,\mathrm{m}$. Vậy gia tốc trung bình của cô trên quãng đường đó là $15{,}86^2/(2 \times 0{,}94)\,\mathrm{m/s^2} = 134\,\mathrm{m/s^2}$, tức $14g$. Dây an toàn và túi khí làm dài thêm quãng đường dừng và làm giảm lực tác dụng lên cô.
+
+(d) Cùng một năng lượng, 216 kJ, phải được hấp thụ trên một nửa quãng đường, nên lực trung bình tăng gấp đôi, lên khoảng 580 kN, tức $35g$ đối với khoang xe.
+:::
+
+::: answer exr:pendulum-period-amplitude
+(b) 1,0019; 1,0174; 1,0732; 1,1803 và 1,7622. (c) Vào khoảng $23^\circ$. (d) Chuỗi chính xác đến 0,03 phần trăm ở $30^\circ$ và thấp hơn 2 phần trăm ở $90^\circ$.
+:::
+
+::: solution exr:pendulum-period-amplitude
+(a) Với $\sin(\theta/2) = k\sin\varphi$, ta có $\tfrac12\cos(\theta/2)\,\mathrm{d}\theta = k\cos\varphi\,\mathrm{d}\varphi$, và $\cos\theta - \cos\theta_0 = 2(k^2 - \sin^2(\theta/2)) = 2k^2\cos^2\varphi$. Khi đó $\mathrm{d}\theta/\sqrt{\cos\theta - \cos\theta_0} = \sqrt2\,\mathrm{d}\varphi/\cos(\theta/2) = \sqrt2\,\mathrm{d}\varphi/\sqrt{1 - k^2\sin^2\varphi}$. Thừa số $4\sqrt{L/(2g)} \times \sqrt2$ bằng $4\sqrt{L/g}$. Khi $\theta$ đi từ 0 đến $\theta_0$, $\varphi$ đi từ 0 đến $\pi/2$.
+
+(b) Tỉ số $T/(2\pi\sqrt{L/g})$ bằng 1,0019; 1,0174; 1,0732; 1,1803 và 1,7622. Đó là các điểm trên @fig:quadrature-period.
+
+(c) Vào khoảng $23^\circ$.
+
+(d) Chuỗi cho 1,0019; 1,0171; 1,0685; 1,1542 và 1,4284. Chuỗi chính xác đến 0,03 phần trăm ở $30^\circ$, và thấp hơn 2 phần trăm ở $90^\circ$.
+:::
+
+::: answer exr:bead-hoop
+(a) $\theta = 0$, $\theta = 180^\circ$, và $\cos\theta_0 = g/(\Omega^2R)$ khi $\Omega^2R > g$. (c) $\omega^2 = g/R - \Omega^2$ quanh điểm thấp nhất, $\omega^2 = \Omega^2\sin^2\theta_0$ quanh $\theta_0$.
+:::
+
+::: hint exr:bead-hoop
+$U_\text{eff}'(\theta) = mR\sin\theta\,(g - \Omega^2R\cos\theta)$, bằng không tại $\theta = 0$, tại $\theta = 180^\circ$ và, khi $\Omega^2R > g$, tại $\cos\theta_0 = g/(\Omega^2R)$. Khi đó $U_\text{eff}''(0) = mR(g - \Omega^2R)$ và $U_\text{eff}''(\theta_0) = m\Omega^2R^2\sin^2\theta_0$. "Khối lượng" của chuyển động theo $\theta$ là $mR^2$, nên @eq:small-oscillation cho $\omega^2 = g/R - \Omega^2$ quanh điểm thấp nhất và $\omega^2 = \Omega^2\sin^2\theta_0$ quanh $\theta_0$.
 :::

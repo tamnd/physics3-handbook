@@ -1,0 +1,7 @@
+# The labels of figs/M1/m1-06-jumper-forces.py in Vietnamese.
+'top': 'đỉnh'
+'take-off': 'rời sàn'
+'$0.2$': '$0{,}2$'
+'$0.4$': '$0{,}4$'
+'$0.6$': '$0{,}6$'
+'(a) A stick figure in a crouch on the floor, with a dot at its centre of mass. The weight F_g points down from the dot, and the normal force F_N points up from the feet. (b) Two graphs against time. Top: the normal force in units of m g is 1 before the push, a step at 2.25 for 0.26 s, and zero in flight; a dashed hump over the same time has the same area above the line at 1. Bottom: the speed of the centre of mass rises in a straight line to 3.1 m/s at take-off and falls in a straight line to zero at the top of the jump.': '(a) Một hình người que khuỵu gối trên sàn, với một chấm tại khối tâm. Trọng lượng F_g hướng xuống từ chấm, và phản lực pháp tuyến F_N hướng lên từ bàn chân. (b) Hai đồ thị theo thời gian. Trên: phản lực pháp tuyến tính theo đơn vị m g bằng 1 trước khi đạp, là một bậc ở mức 2,25 trong 0,26 s, và bằng không khi bay; một bướu nét đứt trong cùng khoảng thời gian đó có cùng diện tích phía trên đường mức 1. Dưới: tốc độ của khối tâm tăng theo đường thẳng tới 3,1 m/s lúc rời sàn và giảm theo đường thẳng về không tại đỉnh của cú nhảy.'

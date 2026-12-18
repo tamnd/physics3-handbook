@@ -1,0 +1,7 @@
+# The labels of figs/M1/m1-06-crash-v-and-x.py in Vietnamese.
+'$0.74\ \mathrm{m}$': '$0{,}74\ \mathrm{m}$'
+'$0.2$': '$0{,}2$'
+'$0.4$': '$0{,}4$'
+'$0.6$': '$0{,}6$'
+'$0.8$': '$0{,}8$'
+'Two graphs against time in milliseconds from 0 to 200. (a) The speed starts at 15.86 m/s, falls along a smooth S-shaped curve to zero at 74 ms, dips below zero to about -2.7 m/s and settles near -2.4 m/s. (b) The distance rises from zero, levels off at its peak of 0.74 m at 74 ms, and then falls slowly as the car moves back. Thin bands around both curves show the spread of the four accelerometers.': 'Hai đồ thị theo thời gian tính bằng mili giây từ 0 đến 200. (a) Tốc độ bắt đầu ở 15,86 m/s, giảm theo một đường cong trơn hình chữ S về không tại 74 ms, xuống dưới không đến khoảng -2,7 m/s và ổn định gần -2,4 m/s. (b) Khoảng cách tăng từ không, chững lại ở giá trị đỉnh 0,74 m tại 74 ms, rồi giảm chậm khi xe lùi lại. Các dải mảnh quanh cả hai đường cong cho thấy độ phân tán của bốn gia tốc kế.'

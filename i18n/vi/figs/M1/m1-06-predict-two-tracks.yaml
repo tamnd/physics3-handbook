@@ -1,3 +1,4 @@
 # The labels of figs/M1/m1-06-predict-two-tracks.py in Vietnamese.
 'straight': 'thẳng'
 'curved': 'cong'
+'Two tracks start at the point A on the left and end at the point B, lower on the right. The upper track is a straight slope. The lower track drops well below it and climbs back up to B. A small block sits at A on each.': 'Hai đường ray bắt đầu tại điểm A ở bên trái và kết thúc tại điểm B, thấp hơn, ở bên phải. Đường ray trên là một con dốc thẳng. Đường ray dưới đổ xuống thấp hơn hẳn đường trên rồi leo trở lại tới B. Một khối vật nhỏ nằm tại A trên mỗi đường ray.'

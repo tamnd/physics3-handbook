@@ -1,0 +1,4 @@
+# The labels of figs/M1/m1-06-exr-read-energy-diagram.py in Vietnamese.
+'$E = 2.0\ \mathrm{J}$': '$E = 2{,}0\ \mathrm{J}$'
+'$E = 3.5\ \mathrm{J}$': '$E = 3{,}5\ \mathrm{J}$'
+'A graph of potential energy in joules, 0 to 5, against x in metres, 0 to 8. The curve starts at 5 J at x = 0, falls to a well with its bottom at 1 J at x = 1.5 m, rises to a hill of 3 J at 3 m, falls to a deeper well at 0 J at 4.5 m, rises to 4 J at 6.5 m and stays flat at 4 J to the right. Two dashed horizontal lines mark 2.0 J and 3.5 J.': 'Đồ thị thế năng tính bằng jun, từ 0 đến 5, theo x tính bằng mét, từ 0 đến 8. Đường cong bắt đầu ở 5 J tại x = 0, giảm xuống một hố có đáy ở 1 J tại x = 1,5 m, tăng lên một đồi 3 J tại 3 m, giảm xuống một hố sâu hơn ở 0 J tại 4,5 m, tăng lên 4 J tại 6,5 m và giữ nằm ngang ở 4 J về bên phải. Hai đường nằm ngang nét đứt đánh dấu 2,0 J và 3,5 J.'

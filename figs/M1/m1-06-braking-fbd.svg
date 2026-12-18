@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="326.73pt" height="124.21pt" viewBox="0 0 326.73 124.21">
 <!-- figure m1-06-braking-fbd from figs/M1/m1-06-braking-fbd.py, function brake; fig:braking-fbd -->
-<metadata id="m3-figure">{"name": "m1-06-braking-fbd", "source": "figs/M1/m1-06-braking-fbd.py", "function": "brake", "labels": ["fig:braking-fbd"], "sha256": "3cfa1269ab0e5d7cb75cc31490e6c2eeaed82f33d6c3df71d2c6d218c8b7ce31", "alt": "Left: the side view of a car on a flat road with an arrow v to the right. Right: a dot with three forces: the normal force up, the weight down, of the same length, and the friction to the left, about two thirds as long."}</metadata>
+<metadata id="m3-figure">{"name": "m1-06-braking-fbd", "source": "figs/M1/m1-06-braking-fbd.py", "function": "brake", "labels": ["fig:braking-fbd"], "sha256": "135bbfd954b0ad861b67da401767848be95d8e21735d99e0e93391933c62c631", "alt": "Left: the side view of a car on a flat road with an arrow v to the right. Right: a dot with three forces: the normal force up, the weight down, of the same length, and the friction to the left, about two thirds as long."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -79,18 +79,18 @@
 <g clip-path="url(#clip-1)">
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 348.95 -64.63 C 348.95 -63.02 347.64 -61.71 346.03 -61.71 C 344.42 -61.71 343.11 -63.02 343.11 -64.63 C 343.11 -66.24 344.42 -67.55 346.03 -67.55 C 347.64 -67.55 348.95 -66.24 348.95 -64.63 Z M 348.95 -64.63 " transform="matrix(0.994, 0, 0, -0.994, -26.837, 1.357)"/>
 </g>
-<path fill="none" stroke-width="1.196" stroke="#2c8996" stroke-miterlimit="10" d="M 346.03 -64.63 L 346.03 -26.2 " transform="matrix(0.994, 0, 0, -0.994, -26.837, 1.357)"/>
-<path fill="#2c8996" d="M 317 25.47 L 316.07 28.03 L 317 27.16 L 317.94 28.03 Z M 317 25.47 "/>
+<path fill="none" stroke-width="1.196" stroke="#a1381b" stroke-miterlimit="10" d="M 346.03 -64.63 L 346.03 -26.2 " transform="matrix(0.994, 0, 0, -0.994, -26.837, 1.357)"/>
+<path fill="#a1381b" d="M 317 25.47 L 316.07 28.03 L 317 27.16 L 317.94 28.03 Z M 317 25.47 "/>
 <g clip-path="url(#clip-2)">
-<path fill="none" stroke-width="0.921" stroke="#2c8996" stroke-miterlimit="10" d="M 4.1 0 L 1.52 0.94 L 2.39 0 L 1.52 -0.94 Z M 4.1 0 " transform="matrix(0, -0.994, -0.994, 0, 317.005, 29.542)"/>
+<path fill="none" stroke-width="0.921" stroke="#a1381b" stroke-miterlimit="10" d="M 4.1 0 L 1.52 0.94 L 2.39 0 L 1.52 -0.94 Z M 4.1 0 " transform="matrix(0, -0.994, -0.994, 0, 317.005, 29.542)"/>
 </g>
-<path fill="none" stroke-width="1.196" stroke="#2c8996" stroke-miterlimit="10" d="M 346.03 -64.63 L 346.03 -103.06 " transform="matrix(0.994, 0, 0, -0.994, -26.837, 1.357)"/>
-<path fill="#2c8996" d="M 317 105.69 L 317.94 103.13 L 317 104 L 316.07 103.13 Z M 317 105.69 "/>
+<path fill="none" stroke-width="1.196" stroke="#a1381b" stroke-miterlimit="10" d="M 346.03 -64.63 L 346.03 -103.06 " transform="matrix(0.994, 0, 0, -0.994, -26.837, 1.357)"/>
+<path fill="#a1381b" d="M 317 105.69 L 317.94 103.13 L 317 104 L 316.07 103.13 Z M 317 105.69 "/>
 <g clip-path="url(#clip-3)">
-<path fill="none" stroke-width="0.921" stroke="#2c8996" stroke-miterlimit="10" d="M 4.1 0 L 1.53 0.94 L 2.39 0 L 1.53 -0.94 Z M 4.1 0 " transform="matrix(0, 0.994, 0.994, 0, 317.005, 101.617)"/>
+<path fill="none" stroke-width="0.921" stroke="#a1381b" stroke-miterlimit="10" d="M 4.1 0 L 1.53 0.94 L 2.39 0 L 1.53 -0.94 Z M 4.1 0 " transform="matrix(0, 0.994, 0.994, 0, 317.005, 101.617)"/>
 </g>
-<path fill="none" stroke-width="1.196" stroke="#2c8996" stroke-miterlimit="10" d="M 346.03 -64.63 L 320.13 -64.63 " transform="matrix(0.994, 0, 0, -0.994, -26.837, 1.357)"/>
-<path fill="#2c8996" stroke-width="0.921" stroke="#2c8996" stroke-miterlimit="10" d="M 4.1 0 L 1.53 0.94 L 2.39 0 L 1.53 -0.94 Z M 4.1 0 " transform="matrix(-0.994, 0, 0, 0.994, 293.418, 65.58)"/>
+<path fill="none" stroke-width="1.196" stroke="#a1381b" stroke-miterlimit="10" d="M 346.03 -64.63 L 320.13 -64.63 " transform="matrix(0.994, 0, 0, -0.994, -26.837, 1.357)"/>
+<path fill="#a1381b" stroke-width="0.921" stroke="#a1381b" stroke-miterlimit="10" d="M 4.1 0 L 1.53 0.94 L 2.39 0 L 1.53 -0.94 Z M 4.1 0 " transform="matrix(-0.994, 0, 0, 0.994, 293.418, 65.58)"/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="138.415" y="26.006"/>
 </g>
@@ -101,19 +101,19 @@
 <use xlink:href="#glyph-1-1" x="12.387" y="9.771"/>
 <use xlink:href="#glyph-1-2" x="16.459" y="9.771"/>
 </g>
-<g fill="#2c8996">
+<g fill="#a1381b">
 <use xlink:href="#glyph-0-1" x="311.906" y="18.306"/>
 </g>
-<g fill="#2c8996">
+<g fill="#a1381b">
 <use xlink:href="#glyph-2-0" x="316.762" y="20.177"/>
 </g>
-<g fill="#2c8996">
+<g fill="#a1381b">
 <use xlink:href="#glyph-0-1" x="312.699" y="116.677"/>
 </g>
-<g fill="#2c8996">
+<g fill="#a1381b">
 <use xlink:href="#glyph-2-1" x="317.555" y="118.548"/>
 </g>
-<g fill="#2c8996">
+<g fill="#a1381b">
 <use xlink:href="#glyph-0-2" x="280.629" y="68.68"/>
 </g>
 <g fill="#1f2328">

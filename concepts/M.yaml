@@ -394,6 +394,7 @@
 - id: energy-diagram
   term:
     en: energy diagram
+    vi: giản đồ năng lượng
   forms:
     en: [energy diagrams]
   home: M1/06-work-and-energy/05-energy-diagrams
@@ -401,6 +402,7 @@
 - id: turning-point
   term:
     en: turning point
+    vi: điểm quay lui
   forms:
     en: [turning points]
   home: M1/06-work-and-energy/05-energy-diagrams
@@ -408,6 +410,7 @@
 - id: stable-equilibrium
   term:
     en: stable equilibrium
+    vi: cân bằng bền
   home: M1/06-work-and-energy/05-energy-diagrams
   prerequisites: [energy-diagram]
 - id: power
@@ -420,6 +423,7 @@
 - id: internal-energy-of-a-system
   term:
     en: internal energy of a system
+    vi: nội năng của hệ
   home: M1/06-work-and-energy/07-energy-of-systems
   prerequisites: [energy, centre-of-mass]
 - id: elastic-collision

@@ -361,6 +361,35 @@ entries:
     vi: khối lượng rút gọn
     home: M1
     source: university textbooks
+  - en: energy diagram
+    vi: giản đồ năng lượng
+    home: M1
+    source: university textbooks
+    note: the graph of U(x) with a line at the height of the energy E
+  - en: turning point
+    vi: điểm quay lui
+    home: M1
+    source: university textbooks
+  - en: stable equilibrium
+    vi: cân bằng bền
+    home: M1
+    source: university textbooks
+  - en: unstable equilibrium
+    vi: cân bằng không bền
+    home: M1
+    source: university textbooks
+  - en: neutral equilibrium
+    vi: cân bằng phiếm định
+    home: M1
+    source: university textbooks
+  - en: efficiency
+    vi: hiệu suất
+    home: M1
+    source: GDPT 2018
+  - en: internal energy of a system
+    vi: nội năng của hệ
+    home: M1
+    source: university textbooks
   # M1, rotation
   - en: torque
     vi: mômen lực
