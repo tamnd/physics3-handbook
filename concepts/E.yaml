@@ -193,12 +193,48 @@
     en: [Gaussian surfaces]
   home: E1/03-gauss-law/03-gau-symmetry
   prerequisites: [gauss-law]
+- id: electric-potential-energy
+  term:
+    en: electric potential energy
+    vi: thế năng điện
+  home: E1/04-potential/01-pot-work
+  prerequisites: [electric-field, potential-energy]
 - id: electric-potential
   term:
     en: electric potential
     vi: điện thế
-  home: E1/04-potential
-  prerequisites: [electric-field, potential-energy]
+  home: E1/04-potential/02-pot-potential
+  prerequisites: [electric-potential-energy]
+- id: volt
+  term:
+    en: volt
+    vi: vôn
+  forms:
+    en: [volts]
+  home: E1/04-potential/02-pot-potential
+  prerequisites: [electric-potential]
+- id: electronvolt
+  term:
+    en: electronvolt
+    vi: electronvôn
+  forms:
+    en: [electronvolts]
+  home: E1/04-potential/02-pot-potential
+  prerequisites: [volt, elementary-charge]
+- id: equipotential
+  term:
+    en: equipotential
+    vi: mặt đẳng thế
+  forms:
+    en: [equipotentials]
+  home: E1/04-potential/03-pot-equipotentials
+  prerequisites: [electric-potential]
+- id: potential-gradient
+  term:
+    en: potential gradient
+    vi: gradient điện thế
+  home: E1/04-potential/03-pot-equipotentials
+  prerequisites: [electric-potential, electric-field]
 - id: capacitance
   term:
     en: capacitance
