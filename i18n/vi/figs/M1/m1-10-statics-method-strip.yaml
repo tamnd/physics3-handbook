@@ -1,0 +1,9 @@
+# The labels of figs/M1/m1-10-statics-method-strip.py in Vietnamese.
+'cut free': 'tách vật'
+'forces': 'các lực'
+'axes, point': 'trục, điểm'
+'$\textstyle\sum \tau_\text{hinge} = 0$': '$\textstyle\sum \tau_\text{bản lề} = 0$'
+'equations': 'phương trình'
+'$\textstyle\sum \tau_\text{end} = 0$': '$\textstyle\sum \tau_\text{đầu} = 0$'
+'check': 'kiểm tra'
+'Five small panels in a row, numbered 1 to 5. 1: the rod by itself, cut free from the wall and the cable. 2: the rod with its forces: the tension along the cable, two weights, and two parts of the hinge force. 3: the same, with x and y axes and a circle around the hinge, the point for the torques. 4: three equations, the sum of the x forces, the sum of the y forces and the sum of the torques about the hinge, each equal to zero. 5: the sum of the torques about the far end equals zero, with a dashed circle around the far end.': 'Năm ô nhỏ xếp thành hàng, đánh số từ 1 đến 5. 1: thanh tách riêng, cắt rời khỏi tường và dây cáp. 2: thanh với các lực của nó: lực căng dọc theo dây cáp, hai trọng lượng và hai thành phần của lực bản lề. 3: như ô 2, thêm các trục x và y và một vòng tròn quanh bản lề, điểm để lấy mômen. 4: ba phương trình, tổng các lực theo x, tổng các lực theo y và tổng các mômen đối với bản lề, mỗi tổng bằng không. 5: tổng các mômen đối với đầu xa bằng không, với một vòng tròn nét đứt quanh đầu xa.'

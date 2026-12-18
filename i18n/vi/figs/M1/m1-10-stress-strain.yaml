@@ -1,0 +1,8 @@
+# The labels of figs/M1/m1-10-stress-strain.py in Vietnamese.
+'breaks': 'đứt'
+'largest stress': 'ứng suất lớn nhất'
+'yield': 'chảy'
+'elastic': 'đàn hồi'
+'$0.2$': '$0{,}2$'
+'$0.4$': '$0{,}4$'
+'A graph of stress, in megapascals from 0 to 450, against strain, in percent from 0 to 25. The curve rises straight up at the left edge to 250 megapascals, the yield point, runs level to 2 percent, then rises in a smooth hump to 400 megapascals near 15 percent, falls a little and ends at a break near 25 percent. A small panel shows the first 0.4 percent of strain: a straight line of slope 200 gigapascals up to 250 megapascals at 0.125 percent, then level.': 'Đồ thị ứng suất, tính bằng megapascal từ 0 đến 450, theo biến dạng, tính bằng phần trăm từ 0 đến 25. Đường cong đi thẳng lên ở mép trái đến 250 megapascal, điểm chảy, đi ngang đến 2 phần trăm, rồi tăng thành một bướu trơn đến 400 megapascal gần 15 phần trăm, giảm một chút và kết thúc ở điểm đứt gần 25 phần trăm. Một ô nhỏ cho thấy 0,4 phần trăm biến dạng đầu tiên: một đường thẳng có độ dốc 200 gigapascal đi lên đến 250 megapascal tại 0,125 phần trăm, rồi nằm ngang.'
