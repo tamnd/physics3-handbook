@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/M1-mechanics/04-everyday-forces/exercises.md
-source_hash: "119ef432"
+source_hash: "945a0ed5"
 translator: agent:m1ch04
 reviewed_by: ""
 ---
@@ -41,6 +41,14 @@ Hai lò xo có $k_1 = 150\ \mathrm{N/m}$ và $k_2 = 250\ \mathrm{N/m}$ treo cạ
 
 ::: exercise exr:cyclist-drag {level=1 kind=estimation}
 Một người đi xe đạp ngồi thẳng lưng, chạy với tốc độ 30 km/h trên đường nằm ngang khi không có gió. Ước lượng lực cản tác dụng lên người và xe, và công suất mà người đó cần để thắng lực cản. Lấy $C_\mathrm{D}A \approx 0{,}4\ \mathrm{m^2}$ và $\rho = 1{,}2\ \mathrm{kg/m^3}$. Vì sao vận động viên đua xe đạp cúi rạp người xuống?
+:::
+
+::: exercise exr:flat-curve {level=1 kind=computation}
+Một ô tô đi qua một khúc cua phẳng bán kính 50 m, như trên @fig:exr-flat-curve. Tìm tốc độ lớn nhất mà xe có thể đi qua khúc cua mà không trượt, trên mặt đường khô ($\mu_s = 0{,}70$) và trên mặt đường ướt ($\mu_s = 0{,}50$). Cho cả hai kết quả theo km/h. Đáp số có phụ thuộc vào khối lượng của xe không?
+:::
+
+::: figure fig:exr-flat-curve {fig=m1-04-exr-flat-curve width=0.8}
+@exr:flat-curve. Một khúc cua phẳng bán kính 50 m, nhìn từ trên xuống.
 :::
 
 ::: exercise exr:hold-on-slope {level=2 kind=computation}
@@ -106,6 +114,46 @@ Một vật rơi không vận tốc đầu với lực cản bậc hai, nên $v 
 3. Chứng minh rằng khi $t$ lớn, $y \approx v_t t - (v_t^2/g)\ln 2$. So với một vật rơi với $v_t$ ngay từ đầu, vật này bị chậm mất một quãng đường bao nhiêu?
 :::
 
+::: exercise exr:swing-ride {level=2 kind=computation}
+Trong một trò đu quay dây xích, các sợi xích dài 5,0 m treo ở mép một đĩa quay quanh một trục thẳng đứng, cách trục 3,0 m, như trên @fig:exr-swing-ride. Khi đĩa quay đều, mỗi sợi xích lệch 35° so với phương thẳng đứng. Người chơi và ghế có tổng khối lượng 70 kg; sợi xích không có khối lượng. Tìm bán kính đường tròn của ghế, tốc độ của người chơi, thời gian của một vòng quay và lực căng của sợi xích.
+:::
+
+::: figure fig:exr-swing-ride {fig=m1-04-exr-swing-ride width=0.8}
+@exr:swing-ride. Trò đu quay dây xích nhìn từ bên cạnh. Sợi xích dài 5,0 m treo ở mép đĩa, cách trục 3,0 m, lệch 35° so với phương thẳng đứng.
+:::
+
+
+::: exercise exr:filter-steps {level=2 kind=computation}
+Một tờ lọc cà phê có tốc độ giới hạn $v_t = 1{,}10\ \mathrm{m/s}$. Chuyển động rơi không vận tốc đầu của nó tuân theo @eq:fall-drag, $\dot{v} = g(1 - v^2/v_t^2)$. Bạn giải phương trình theo từng bước $\Delta t = 0{,}05\ \mathrm{s}$: $v_{i+1} = v_i + g(1 - v_i^2/v_t^2)\,\Delta t$ và $y_{i+1} = y_i + v_i\,\Delta t$, với $y$ là quãng đường đã rơi.
+
+1. Tính $v$ và $y$ tại $t = 0{,}05$; $0{,}10$; $0{,}15$ và $0{,}20\ \mathrm{s}$.
+2. So sánh với các giá trị chính xác của @eq:fall-tanh và $y = (v_t^2/g)\ln\cosh(gt/v_t)$. Giá trị nào trong hai giá trị tính theo bước là quá lớn, giá trị nào là quá nhỏ? Vì sao?
+3. Trong một bảng tính, tiếp tục cho đến khi $y = 2{,}0\ \mathrm{m}$, và tìm thời gian rơi. So sánh nó với giá trị chính xác 1,90 s. Sau đó giảm $\Delta t$ đi một nửa. Sai số thay đổi thế nào?
+:::
+
+
+::: exercise exr:ice-slope {level=2 kind=context}
+Một ô tô đỗ trên một con phố dốc 15°, như trên @fig:exr-ice-slope. Phanh tay của nó khoá các bánh xe. Trong đêm, một lớp băng phủ lên mặt phố. Giữa lốp xe và băng, $\mu_s$ nằm trong khoảng từ 0,05, với băng ướt gần 0 °C, đến khoảng 0,2, với băng khô lạnh và lốp mùa đông.
+
+1. Vẽ giản đồ lực của ô tô. Tìm giá trị $\mu_s$ nhỏ nhất giữ được xe trên dốc.
+2. Trên mặt băng, xe có đứng yên tại chỗ không?
+3. Tìm độ dốc lớn nhất mà xe vẫn đứng yên khi $\mu_s = 0{,}05$; $0{,}10$ và $0{,}20$.
+4. Xe bắt đầu trượt trên băng ướt. Nó có tự dừng lại trên cùng con dốc đó không? Giải thích bằng $\mu_k$ và $\mu_s$.
+:::
+
+::: figure fig:exr-ice-slope {fig=m1-04-exr-ice-slope width=0.45}
+@exr:ice-slope. Một ô tô đỗ trên một con phố phủ băng, dốc 15°.
+:::
+
+
+::: exercise exr:lab-mu {level=2 kind=data}
+Trong @lab:friction-tilt, một điện thoại có vỏ trượt trên tấm ván mười lần. Các góc, tính bằng độ, là 24,2; 23,7; 24,3; 25,6; 22,5; 24,0; 25,4; 26,2; 26,3; 23,9. Video cú trượt cho $\mu_k = 0{,}355 \pm 0{,}016$.
+
+1. Tìm góc trượt trung bình, độ lệch chuẩn và sai số chuẩn của giá trị trung bình. Tìm $\mu_s$ cùng độ bất định của nó.
+2. Bạn đặt nhẹ điện thoại lên cùng tấm ván ở góc 22°. Nó có đứng yên không? Sau đó bạn đẩy nó một lần xuống dọc tấm ván. Nó dừng lại hay tăng tốc?
+3. Bạn làm như vậy ở góc 20°. Bản ghi có cho bạn biết điện thoại bị đẩy sẽ dừng lại hay không? Giải thích bằng độ bất định của $\mu_k$.
+:::
+
 ::: exercise exr:sledge-up-slope {level=3 kind=derivation}
 Bạn kéo một chiếc xe trượt tuyết khối lượng $m$ lên mặt phẳng nghiêng góc $\theta$ với tốc độ không đổi, bằng sợi dây chếch một góc $\phi$ so với mặt nghiêng. Hệ số ma sát trượt là $\mu_k$.
 
@@ -120,4 +168,15 @@ Bạn ném một quả bóng thẳng đứng lên trên với tốc độ $v_0$.
 1. Chứng minh rằng khi đi lên $\dot{v} = -g(1 + v^2/v_t^2)$, và quả bóng lên tới đỉnh sau $t_\text{up} = (v_t/g)\arctan(v_0/v_t)$, ở độ cao $h = (v_t^2/2g)\ln(1 + v_0^2/v_t^2)$.
 2. Chứng minh rằng quả bóng rơi trở lại với tốc độ $v_0 v_t/\sqrt{v_0^2 + v_t^2}$, nhỏ hơn $v_0$.
 3. Tính $t_\text{up}$, $h$ và tốc độ cuối với $v_0 = 20\ \mathrm{m/s}$ và $v_t = 30\ \mathrm{m/s}$, và so sánh chúng với các giá trị khi không có lực cản.
+:::
+
+::: exercise exr:heavy-rope-capstan {level=3 kind=derivation}
+Một sợi dây có khối lượng $\lambda$ trên một đơn vị chiều dài vắt qua một thanh ngang cố định bán kính $R$, ôm nửa vòng thanh, và hai đầu dây buông thõng xuống. Đầu bên trái treo dài $L_1$ bên dưới thanh, còn đầu bên phải dài $L_2 > L_1$. Hệ số ma sát nghỉ giữa dây và thanh là $\mu$. Phương trình tời, @eq:capstan, bỏ qua trọng lượng của phần dây nằm trên thanh.
+
+1. Đo góc $\phi$ trên thanh từ đỉnh, từ $-\pi/2$ ở bên trái đến $+\pi/2$ ở bên phải. Xét một đoạn dây ứng với $\mathrm{d}\phi$ ở thời điểm dây sắp trượt sang phải. Chứng minh rằng
+$$ \frac{\mathrm{d}F_T}{\mathrm{d}\phi} = \mu\left(F_T + \lambda gR\cos\phi\right) - \lambda gR\sin\phi . $$
+2. Giải phương trình này với $F_T = \lambda g L_1$ tại $\phi = -\pi/2$. Chứng minh rằng đầu dây dài nhất mà thanh có thể giữ là
+$$ L_2 = (L_1 + k)\,e^{\mu\pi} + k, \qquad k = \frac{2\mu R}{1 + \mu^2} . $$
+3. Kiểm tra kết quả khi $\mu = 0$ và khi $R \to 0$.
+4. Lấy $\mu = 0{,}30$, $R = 5{,}0\ \mathrm{cm}$ và $L_1 = 1{,}00\ \mathrm{m}$. Tìm $L_2$, và so sánh với giá trị mà @eq:capstan cho khi bỏ qua trọng lượng của phần dây trên thanh.
 :::

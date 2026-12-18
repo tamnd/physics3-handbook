@@ -1,7 +1,7 @@
 ---
 title: Lực ma sát
 source: content/M1-mechanics/04-everyday-forces/02-friction.md
-source_hash: "73c91765"
+source_hash: "62ca87e6"
 translator: agent:m1ch04
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Chọn trục $x$ dọc theo sàn, và đẩy thùng bằng một lực nằm ng
 
 Các phép đo trên nhiều cặp bề mặt khô cho thấy lực ma sát nghỉ lớn nhất và lực ma sát trượt đều gần như tỉ lệ với phản lực pháp tuyến. Chúng phụ thuộc vào hai vật liệu và tình trạng bề mặt của chúng, nhưng không phụ thuộc vào diện tích tiếp xúc, và ở gần đúng bậc nhất thì cũng không phụ thuộc vào tốc độ trượt. Từ các sự kiện này ta lập được một mô hình.
 
-::: model mod:dry-friction (Ma sát khô) {lean="none: an empirical model of dry friction; the evidence is the tilt lab of Section 4.8"}
+::: model mod:dry-friction (Ma sát khô) {lean="none: an empirical model of dry friction; the evidence is the tilt lab lab:friction-tilt"}
 Giả thiết: hai bề mặt rắn, khô ép lên nhau với phản lực pháp tuyến $F_N$; vật liệu không thay đổi khi trượt.
 
 **Lực ma sát nghỉ** xuất hiện khi hai bề mặt không trượt lên nhau. Nó có phương dọc theo bề mặt, ngược chiều với sự trượt sẽ xảy ra nếu không có nó, và độ lớn của nó có thể nhận mọi giá trị cho tới một giới hạn:
@@ -34,7 +34,7 @@ Hãy để ý chữ "cho tới" trong @eq:static-friction. Phương trình khôn
 
 Hãy để ý cả chiều của lực. Lực ma sát chống lại sự trượt giữa hai bề mặt, chứ không chống lại chuyển động của vật. Khi bạn đi bộ, bàn chân đẩy sàn về phía sau, và lực ma sát nghỉ của sàn đẩy bàn chân về phía trước. Khi một xe tải tăng tốc, lực ma sát của sàn thùng xe đẩy một cái hộp trên đó về phía trước, cùng chiều chuyển động của hộp. Các quan niệm sai ở Mục 4.9 quay lại điểm này.
 
-Các hệ số phụ thuộc vào cả hai bề mặt và tình trạng của chúng. Bụi, nước, dầu hay một lớp đánh bóng mới có thể làm chúng thay đổi gấp 2 lần hoặc hơn. Vì vậy bạn không thể tra $\mu_s$ giữa đôi giày của bạn và sàn bếp nhà bạn trong một bảng số liệu. Bạn phải đo nó, như trong bài thực hành nghiêng ván ở Mục 4.8.
+Các hệ số phụ thuộc vào cả hai bề mặt và tình trạng của chúng. Bụi, nước, dầu hay một lớp đánh bóng mới có thể làm chúng thay đổi gấp 2 lần hoặc hơn. Vì vậy bạn không thể tra $\mu_s$ giữa đôi giày của bạn và sàn bếp nhà bạn trong một bảng số liệu. Bạn phải đo nó, như trong @lab:friction-tilt.
 
 ## Vì sao diện tích không quan trọng
 

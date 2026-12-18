@@ -45,6 +45,13 @@ title: Solutions
 4. By @eq:terminal-speed, $v_t$ grows as $1/\sqrt{A}$, so it is $\sqrt{2} = 1.41$ times as large.
 :::
 
+::: answer chk:forces-in-circles
+1. Static friction of the road on the tyres.
+2. By a factor of 4, because the force is $mv^2/r$.
+3. $\sqrt{gr} = \sqrt{9.81 \times 0.90}\ \mathrm{m/s} = 2.97\ \mathrm{m/s}$.
+4. The periods are equal, because $T = 2\pi\sqrt{L\cos\alpha/g}$ has no mass in it. The tension $mg/\cos\alpha$ of the heavier ball is twice as large.
+:::
+
 ## Exercises
 
 ::: answer exr:box-at-rest
@@ -96,6 +103,14 @@ About 17 N and 140 W.
 
 ::: solution exr:cyclist-drag
 The speed is $30/3.6 = 8.3\ \mathrm{m/s}$. @eq:drag-quadratic gives $F_D = \tfrac12 \times 1.2 \times 0.4 \times 8.3^2\ \mathrm{N} \approx 17\ \mathrm{N}$. The power is $F_D v \approx 17 \times 8.3\ \mathrm{W} \approx 140\ \mathrm{W}$, about what a fit person can keep up for an hour. A racing cyclist who bends low makes $A$ smaller, and $C_\mathrm{D}A$ falls to about 0.3 m². The drag at a given speed falls in the same ratio, and the power at a given speed falls too.
+:::
+
+::: answer exr:flat-curve
+18.5 m/s (66.7 km/h) on the dry road and 15.7 m/s (56.4 km/h) on the wet road; the mass cancels.
+:::
+
+::: solution exr:flat-curve
+On a flat curve static friction is the only force toward the centre, so $mv^2/r \le \mu_s mg$, and @eq:flat-curve-vmax gives $v_\text{max} = \sqrt{\mu_s g r}$. On the dry road $v_\text{max} = \sqrt{0.70 \times 9.81 \times 50}\ \mathrm{m/s} = 18.5\ \mathrm{m/s}$, which is 66.7 km/h. On the wet road $v_\text{max} = \sqrt{0.50 \times 9.81 \times 50}\ \mathrm{m/s} = 15.7\ \mathrm{m/s}$, which is 56.4 km/h. The mass is on both sides of the inequality and cancels, so a heavy truck and a light car with the same tyres have the same top speed.
 :::
 
 ::: answer exr:hold-on-slope
@@ -171,6 +186,55 @@ $y = (v_t^2/g)\ln\cosh(gt/v_t)$; the body falls behind by $(v_t^2/g)\ln 2$.
 3. For large $z$, $\cosh z \approx e^z/2$, so $\ln\cosh z \approx z - \ln 2$ and $y \approx v_t t - (v_t^2/g)\ln 2$. The body is behind by $(v_t^2/g)\ln 2 = 0.69\,v_t^2/g$, the distance lost while it gained its speed.
 :::
 
+::: answer exr:swing-ride
+$r = 5.87\ \mathrm{m}$, $v = 6.35\ \mathrm{m/s}$, one turn in 5.81 s, and a tension of 838 N.
+:::
+
+::: solution exr:swing-ride
+The seat is $5.0\ \mathrm{m} \times \sin 35° = 2.87\ \mathrm{m}$ farther out than the rim, so $r = 3.0\ \mathrm{m} + 2.87\ \mathrm{m} = 5.87\ \mathrm{m}$. The forces on the rider and the seat are the weight and the tension along the chain, as for the conical pendulum of @fig:conical-pendulum. Vertically $F_T\cos 35° = mg$, and toward the axis $F_T\sin 35° = mv^2/r$. The ratio gives $\tan 35° = v^2/(gr)$, so $v = \sqrt{gr\tan 35°} = \sqrt{9.81 \times 5.87 \times 0.700}\ \mathrm{m/s} = 6.35\ \mathrm{m/s}$. One turn takes $2\pi r/v = 5.81\ \mathrm{s}$, about 10 turns a minute. The tension is $F_T = mg/\cos 35° = 70 \times 9.81 / 0.819\ \mathrm{N} = 838\ \mathrm{N}$, 1.22 times the weight. The formula $T = 2\pi\sqrt{L\cos\alpha/g}$ of @eq:conical-pendulum does not hold here, because the chain hangs from a point 3.0 m from the axis and not on it.
+:::
+
+
+::: answer exr:filter-steps
+1. The step values are $v = 0.490, 0.884, 1.058, 1.095\ \mathrm{m/s}$ and $y = 0, 0.025, 0.069, 0.122\ \mathrm{m}$.
+2. The exact values are $v = 0.460, 0.784, 0.958, 1.040\ \mathrm{m/s}$ and $y = 0.012, 0.044, 0.088, 0.138\ \mathrm{m}$. The step $v$ is too large and the step $y$ too small.
+3. The steps give 1.908 s against the exact 1.896 s, an error of 0.012 s. With $\Delta t = 0.025\ \mathrm{s}$ the steps give 1.901 s: the error halves.
+:::
+
+::: solution exr:filter-steps
+1. Each step uses the values at the start of the step. At $t = 0$, $v = 0$, so $v_1 = g\Delta t = 9.81 \times 0.05\ \mathrm{m/s} = 0.4905\ \mathrm{m/s}$ and $y_1 = 0$. Then $v_2 = 0.4905 + 9.81 \times (1 - 0.4905^2/1.10^2) \times 0.05 = 0.8835\ \mathrm{m/s}$ and $y_2 = 0.4905 \times 0.05\ \mathrm{m} = 0.0245\ \mathrm{m}$. In the same way $v_3 = 1.0576\ \mathrm{m/s}$, $y_3 = 0.0687\ \mathrm{m}$, $v_4 = 1.0947\ \mathrm{m/s}$ and $y_4 = 0.1216\ \mathrm{m}$.
+2. With $v_t/g = 0.1121\ \mathrm{s}$, @eq:fall-tanh gives $v = 0.4604$, $0.7835$, $0.9582$ and $1.0396\ \mathrm{m/s}$. The distance is $y = 0.0119$, $0.0437$, $0.0877$ and $0.1379\ \mathrm{m}$. The step $v$ is too large, because each step uses the acceleration at its start, and the acceleration falls during the step. The step $y$ is too small, because each step uses the speed at its start, and the speed rises during the step.
+3. The steps pass 2.0 m between 1.90 s and 1.95 s. A straight line between the two steps gives 1.908 s. The exact time is $t = (v_t/g)\,\mathrm{arccosh}\,e^{gh/v_t^2} = 1.896\ \mathrm{s}$. The error is 0.012 s, less than 1 percent, because the filter falls at $v_t$ for most of the time. With $\Delta t = 0.025\ \mathrm{s}$ the time is 1.901 s, an error of 0.005 s. With $\Delta t = 0.01\ \mathrm{s}$ it is 1.898 s. The error is close to proportional to $\Delta t$, as for any method of this kind.
+:::
+
+
+::: answer exr:ice-slope
+1. $\mu_s \ge \tan 15° = 0.27$.
+2. No. Even the highest $\mu_s$ of ice, about 0.2, is less than 0.27, so the car slides.
+3. 2.9° for $\mu_s = 0.05$, 5.7° for 0.10 and 11.3° for 0.20.
+4. No. While it slides, the friction is $\mu_k F_N$ with $\mu_k < \mu_s < \tan 15°$, so the car speeds up down the slope.
+:::
+
+::: solution exr:ice-slope
+1. Three forces act on the car: the weight $\mathbf{F}_g$, the normal force $\mathbf{F}_N$ of the road, out of the road, and static friction up the slope. Across the slope $F_N = mg\cos 15°$. Along the slope the car stays at rest when $mg\sin 15° = f_s \le \mu_s mg\cos 15°$. The mass cancels, and $\mu_s \ge \tan 15° = 0.268$. This is the angle of repose of @eq:repose.
+2. The highest value for ice is about 0.2, below 0.268. So the street cannot hold the car on any kind of ice, and the car slides down the slope.
+3. The steepest slope is $\theta = \arctan\mu_s$: $\arctan 0.05 = 2.9°$, $\arctan 0.10 = 5.7°$ and $\arctan 0.20 = 11.3°$. On wet ice even a slope of 3° can be too steep.
+4. Once the car slides, kinetic friction acts. For tyres on ice $\mu_k$ is less than $\mu_s$, which is less than 0.268. The net force down the slope is $mg(\sin 15° - \mu_k\cos 15°) > 0$, so the car speeds up. For $\mu_k = 0.10$ the acceleration is $9.81 \times (0.259 - 0.10 \times 0.966)\ \mathrm{m/s^2} = 1.6\ \mathrm{m/s^2}$. It stops only where the slope becomes flatter than $\arctan\mu_k$.
+:::
+
+
+::: answer exr:lab-mu
+1. $\bar\theta_s = 24.6°$, $\sigma = 1.2°$, standard error $0.4°$; $\mu_s = 0.458 \pm 0.008$, so $\mu_s = 0.46 \pm 0.01$.
+2. It stays at rest, because $\tan 22° = 0.40 < 0.46$. After the push it speeds up, because $0.40 > \mu_k$.
+3. No. $\tan 20° = 0.364$ is within one uncertainty of $\mu_k = 0.355 \pm 0.016$.
+:::
+
+::: solution exr:lab-mu
+1. The sum of the ten angles is 246.1°, so $\bar\theta_s = 24.61°$. The sum of the squares of the deviations from the mean is 13.41, so $\sigma = \sqrt{13.41/9} = 1.22°$. The standard error is $\sigma/\sqrt{10} = 0.39°$. By @eq:repose, $\mu_s = \tan 24.61° = 0.458$. The uncertainty is $0.39° \times (\pi/180)/\cos^2 24.61° = 0.0068/0.826 = 0.008$. So $\mu_s = 0.46 \pm 0.01$.
+2. At rest, the phone stays when $\tan\theta \le \mu_s$. Here $\tan 22° = 0.404$, well below $0.46$, so it stays. Once it slides, the acceleration down the board is $g(\sin 22° - \mu_k\cos 22°) = 9.81 \times (0.375 - 0.355 \times 0.927)\ \mathrm{m/s^2} = 0.45\ \mathrm{m/s^2}$. This is positive, so the phone speeds up and slides to the end of the board.
+3. At 20° the acceleration is $9.81 \times (0.342 - \mu_k \times 0.940)$. For $\mu_k = 0.355$ it is $+0.08\ \mathrm{m/s^2}$, so the phone slowly speeds up. But $\tan 20° = 0.364$ lies within the uncertainty of $\mu_k$. For $\mu_k = 0.371$ the acceleration is $-0.06\ \mathrm{m/s^2}$, and the phone stops. The record cannot decide. To decide, measure $\mu_k$ more precisely, or make the test at 20° directly.
+:::
+
 ::: answer exr:sledge-up-slope
 The best angle is the one of @eq:sledge-best; 80.1 N along the slope, 79.7 N at 5.7°.
 :::
@@ -185,4 +249,15 @@ $t_\text{up} = 1.80\ \mathrm{s}$, $h = 16.9\ \mathrm{m}$, final speed 16.6 m/s.
 
 ::: hint exr:throw-up-drag
 On the way up both the weight and the drag point down, so $m\dot{v} = -mg - Bv^2$ with $B = mg/v_t^2$. Separate the variables and use $\int \mathrm{d}u/(1 + u^2) = \arctan u$. For the height, write $\dot{v} = v\,\mathrm{d}v/\mathrm{d}y$ and integrate $v\,\mathrm{d}v/(1 + v^2/v_t^2) = -g\,\mathrm{d}y$. On the way down use @eq:fall-drag in the same way, and the height $h$ of part 1. For the numbers: $t_\text{up} = 1.80\ \mathrm{s}$, $h = 16.9\ \mathrm{m}$ and the final speed 16.6 m/s, against 2.04 s, 20.4 m and 20 m/s without drag.
+:::
+
+::: answer exr:heavy-rope-capstan
+1. The balance of a piece of rope across and along the bar gives the equation.
+2. $F_T = C e^{\mu\phi} + \lambda gR\,\big[(1 - \mu^2)\cos\phi + 2\mu\sin\phi\big]/(1 + \mu^2)$, which gives the result.
+3. For $\mu = 0$, $L_2 = L_1$. For $R \to 0$, $L_2 = L_1 e^{\mu\pi}$, @eq:capstan.
+4. $k = 0.0275\ \mathrm{m}$ and $L_2 = 2.66\ \mathrm{m}$, against $L_1 e^{0.30\pi} = 2.57\ \mathrm{m}$.
+:::
+
+::: hint exr:heavy-rope-capstan
+Put the piece of rope at the point $R(\sin\phi, \cos\phi)$. Its weight is $\lambda gR\,\mathrm{d}\phi$, down. Out of the bar, the normal force $\mathrm{d}F_N$ balances the pull $F_T\,\mathrm{d}\phi$ of the two tensions and the part $\lambda gR\cos\phi\,\mathrm{d}\phi$ of the weight into the bar. Along the rope, $\mathrm{d}F_T$ and the part $\lambda gR\sin\phi\,\mathrm{d}\phi$ of the weight toward the right are balanced by the largest friction, $\mu\,\mathrm{d}F_N$, toward the left. For part 2, try $F_T = A\cos\phi + B\sin\phi$ for a particular solution. You get $A = \lambda gR(1 - \mu^2)/(1 + \mu^2)$ and $B = \lambda g k$, and $C$ follows from the tension at $\phi = -\pi/2$. Also check that $\mathrm{d}F_N/\mathrm{d}\phi = F_T + \lambda gR\cos\phi$ stays positive, so that the rope presses on the bar everywhere. For part 4, $e^{0.30\pi} = 2.566$, so $L_2 = 1.0275 \times 2.566\ \mathrm{m} + 0.0275\ \mathrm{m} = 2.664\ \mathrm{m}$. The rope on the bar adds about 0.10 m, 4 percent.
 :::

@@ -3,7 +3,7 @@ title: Forces of the everyday world
 ---
 
 ::: figure fig:opening-book-on-slope {fig=m1-04-opening-book-on-slope width=1.0}
-(a) A book lies on a board, and the board turns slowly about a hinge at its lower end. A phone on the board records the angle. (b) The angle against time. At 22° the book starts to slide. The record is a simulated run of the model, not a measurement; the lab of Section 4.8 shows you how to make a real one.
+(a) A book lies on a board, and the board turns slowly about a hinge at its lower end. A phone on the board records the angle. (b) The angle against time. At 22° the book starts to slide. The record is a simulated run of the model, not a measurement; @lab:friction-tilt shows you how to make a real one.
 :::
 
 Put a book on a board and lift one end of the board slowly. For a while nothing happens. The board tilts by 5°, by 10°, by 15°, and the book stays where it is. Then, at about 22°, the book starts to slide, and once it moves it speeds up quickly. The phone on the board in @fig:opening-book-on-slope records the angle at each instant, so you can read the angle of the slip to a fraction of a degree.
@@ -37,4 +37,4 @@ The answers are 5.0 N along the slope and 8.7 N across it; 6.0 cm; 1.0 m/s² to 
 One paper coffee filter and a stack of four nested filters, held 2 m above the floor. You release both at the same instant.
 :::
 
-A paper coffee filter falls slowly and steadily. A stack of four nested filters has the same shape and four times the mass. You drop one filter and the stack of four from a height of 2 m at the same instant, as in @fig:predict-filters. Write down your answer before you read on. Does the stack land in the same time as the single filter, in a quarter of the time, in half the time, or at some other time? Section 4.6 answers the question, and the coffee-filter lab of Section 4.8 tests the answer.
+A paper coffee filter falls slowly and steadily. A stack of four nested filters has the same shape and four times the mass. You drop one filter and the stack of four from a height of 2 m at the same instant, as in @fig:predict-filters. Write down your answer before you read on. Does the stack land in the same time as the single filter, in a quarter of the time, in half the time, or at some other time? Section 4.6 answers the question, and @lab:coffee-filters tests the answer.

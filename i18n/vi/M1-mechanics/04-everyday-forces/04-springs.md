@@ -1,7 +1,7 @@
 ---
 title: Lò xo
 source: content/M1-mechanics/04-everyday-forces/04-springs.md
-source_hash: 9906e741
+source_hash: "9906e741"
 translator: agent:m1ch04
 reviewed_by: ""
 ---

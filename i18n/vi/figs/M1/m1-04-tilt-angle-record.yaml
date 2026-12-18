@@ -1,0 +1,6 @@
+"slip": "trượt"
+"sliding": "đang trượt"
+"simulated run": "lần chạy mô phỏng"
+"$\\bar\\theta_s = 24.6^\\circ$": "$\\bar\\theta_s = 24{,}6^\\circ$"
+"$\\text{run}$": "$\\text{lần đo}$"
+"Left: a graph of the angle that the phone reads, in degrees, against time from 0 to 22 seconds. The angle is 0 for 1 second, then rises steadily to 25.1 degrees at about 17 seconds, where the phone starts to slide. During the slide of 0.9 seconds the reading drops to about 19.5 degrees; then a short jolt at the catch, and the reading returns to 25.1 degrees. Right: the slip angles of ten runs, between about 22.5 and 26.3 degrees, each with an error bar of 0.3 degree, and a horizontal line at their mean of 24.6 degrees. A note says that the runs are simulated.": "Bên trái: đồ thị góc mà điện thoại đọc được, tính bằng độ, theo thời gian từ 0 đến 22 giây. Góc bằng 0 trong 1 giây, rồi tăng đều đến 25,1 độ vào khoảng giây thứ 17, lúc điện thoại bắt đầu trượt. Trong lúc trượt 0,9 giây, số đọc giảm xuống khoảng 19,5 độ; rồi có một cú giật ngắn ở chỗ đỡ, và số đọc trở về 25,1 độ. Bên phải: góc trượt của mười lần đo, từ khoảng 22,5 đến 26,3 độ, mỗi góc có thanh sai số 0,3 độ, và một đường nằm ngang ở giá trị trung bình 24,6 độ. Một dòng ghi chú cho biết các lần đo là mô phỏng."

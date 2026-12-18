@@ -1,12 +1,12 @@
 ---
 title: Tóm tắt
 source: content/M1-mechanics/04-everyday-forces/summary.md
-source_hash: 09d0049d
+source_hash: "477e2a63"
 translator: agent:m1ch04
 reviewed_by: ""
 ---
 
-Phần tóm tắt này bao gồm các Mục 4.1 đến 4.6. Mục về chuyển động tròn sẽ bổ sung kết quả của nó vào đây.
+Phần tóm tắt này bao gồm các lực của các Mục 4.1 đến 4.6, cách dùng chúng trong chuyển động tròn và hai bài thí nghiệm.
 
 - Trọng lượng của một vật là lực hút của Trái Đất lên vật đó, $\mathbf{F}_g = m\mathbf{g}$ (@eq:weight). Nó là một lực, đo bằng niutơn, không phải khối lượng đo bằng kilôgam. Gần mặt đất, $g$ thay đổi chưa đến 1 phần trăm từ nơi này sang nơi khác.
 - Phản lực pháp tuyến $\mathbf{F}_N$ của một bề mặt là một lực liên kết. Nó hướng ra khỏi bề mặt, không bao giờ âm, và có độ lớn đúng bằng mức mà chuyển động của vật đòi hỏi. Nó chỉ bằng trọng lượng khi vật nằm yên trên mặt nằm ngang và không có lực thẳng đứng nào khác.
@@ -23,6 +23,9 @@ Phần tóm tắt này bao gồm các Mục 4.1 đến 4.6. Mục về chuyển 
 - Một sợi dây quấn quanh cọc giữ được tải tới $F_{T,2}e^{\mu_s\theta}$, theo phương trình tời (@eq:capstan). Mỗi vòng nhân tải lên cùng một thừa số, và bán kính của cọc không ảnh hưởng.
 - Lực cản ngược chiều với vận tốc so với chất lưu. Nó là bậc nhất, $F_D = bv$, với vật nhỏ chuyển động chậm, và bậc hai, $F_D = \tfrac12 C_\mathrm{D}\rho A v^2$, với vật lớn chuyển động nhanh (@mod:drag). Số Reynolds $\rho v d/\eta$ cho biết định luật nào áp dụng.
 - Một vật đang rơi tiến dần tới tốc độ giới hạn, tại đó lực cản bằng trọng lượng; với lực cản bậc hai $v_t = \sqrt{2mg/(C_\mathrm{D}\rho A)}$ (@eq:terminal-speed). Khi rơi không vận tốc đầu, $v = v_t\tanh(gt/v_t)$ (@eq:fall-tanh), nên sau vài lần $v_t/g$ vật rơi với tốc độ $v_t$.
+- Một vật chuyển động trên đường tròn với tốc độ không đổi cần hợp lực $mv^2/r$ hướng vào tâm (@eq:centripetal-force). Lực hướng tâm này không phải một lực mới: nó là tổng các lực của chương này.
+- Trên khúc cua phẳng, lực ma sát nghỉ là lực hướng tâm, và $v_\text{max} = \sqrt{\mu_s g r}$ (@eq:flat-curve-vmax). Một khúc cua nghiêng góc $\theta$ không cần lực ma sát ở tốc độ thiết kế, tại đó $\tan\theta = v^2/(gr)$ (@eq:banked-curve). Ở đỉnh vòng nhào lộn, toa bám đường ray khi $v \ge \sqrt{gr}$ (@eq:loop-top).
+- Thí nghiệm tấm ván nghiêng (@lab:friction-tilt) cho $\mu_s = 0{,}46 \pm 0{,}01$ và $\mu_k = 0{,}355 \pm 0{,}016$ trong bản ghi mẫu, nên $\mu_k < \mu_s$. Thí nghiệm tờ lọc (@lab:coffee-filters) cho $v_t \propto m^p$ với $p = 0{,}495 \pm 0{,}009$, khớp với lực cản bậc hai và loại bỏ lực cản bậc nhất.
 
 ## Kí hiệu
 
@@ -44,3 +47,11 @@ Phần tóm tắt này bao gồm các Mục 4.1 đến 4.6. Mục về chuyển 
 | $C_\mathrm{D}$ | hệ số cản | @sec:drag |
 | $\rho$ | khối lượng riêng | @sec:drag |
 | $v_t$ | tốc độ giới hạn | @sec:drag |
+| $r$ | bán kính của quỹ đạo tròn | @sec:forces-in-circles |
+| $v$ | tốc độ | @sec:forces-in-circles |
+
+@fig:summary-forces-table vẽ sáu lực của chương cạnh nhau, mỗi lực với màu mũi tên và định luật của nó.
+
+::: figure fig:summary-forces-table {fig=m1-04-summary-forces-table width=1.0}
+Sáu lực của chương này. Mỗi hình vẽ một lực tác dụng lên một vật, với mũi tên có màu mà sách dùng cho lực đó, và định luật của lực bên dưới. Trọng lượng, lực lò xo, lực ma sát trượt và lực cản có công thức cho độ lớn của chúng từ trạng thái của vật. Phản lực pháp tuyến, lực ma sát nghỉ và lực căng nhận độ lớn mà chuyển động đòi hỏi.
+:::
