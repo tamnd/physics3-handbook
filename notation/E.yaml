@@ -100,33 +100,33 @@ symbols:
     local: true
   - latex: '\lambda'
     macro: ""
-    meaning: charge per length
+    meaning: linear charge density, the charge per length
     concept: ""
-    volume: E1
+    volume: E1/02-electric-field
     local: false
   - latex: '\sigma'
     macro: ""
-    meaning: charge per area
+    meaning: surface charge density, the charge per area
     concept: ""
-    volume: E1
+    volume: E1/02-electric-field
     local: false
   - latex: '\rho'
     macro: ""
-    meaning: charge per volume
+    meaning: volume charge density, the charge per volume
     concept: ""
-    volume: E1
+    volume: E1/02-electric-field
     local: false
   - latex: '\mathbf{E}'
     macro: ""
     meaning: electric field
     concept: electric-field
-    volume: E1
+    volume: E1/02-electric-field
     local: false
   - latex: '\mathbf{p}'
     macro: ""
     meaning: electric dipole moment, from the negative to the positive charge
     concept: ""
-    volume: E1
+    volume: E1/02-electric-field
     local: false
   - latex: '\Phi_E'
     macro: ""
