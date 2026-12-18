@@ -357,6 +357,11 @@
   dim: L
   unit: m
   home: M1/08-rotation
+- symbol: H
+  name: force of a hinge on a body
+  dim: M L T^-2
+  unit: N
+  home: M1/10-statics
 - symbol: a
   name: semi-major axis of an orbit
   dim: L

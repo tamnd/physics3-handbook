@@ -1,0 +1,5 @@
+# The labels of figs/M1/m1-10-exr-stool.py in Vietnamese.
+'$(0.60, 0)$': '$(0{,}60;\ 0)$'
+'$(0.30, 0.52)$': '$(0{,}30;\ 0{,}52)$'
+'$(0, 0)$': '$(0;\ 0)$'
+'The seat of a stool seen from above, with three feet at the corners of a triangle: (0, 0), (0.60, 0) and (0.30, 0.52) metres. A mark at (0.30, 0.20) metres, inside the triangle and nearer its base, shows the point below the centre of gravity of the person.': 'Mặt ghế đẩu nhìn từ trên xuống, với ba chân ở ba đỉnh của một tam giác: (0; 0), (0,60; 0) và (0,30; 0,52) mét. Một dấu tại (0,30; 0,20) mét, bên trong tam giác và gần cạnh đáy hơn, chỉ điểm nằm dưới trọng tâm của người.'

@@ -508,6 +508,16 @@ entries:
     vi: trọng tâm
     home: M1
     source: GDPT 2018
+  - en: law of the lever
+    vi: định luật đòn bẩy
+    home: M1
+    source: university textbooks
+    note: quy tắc đòn bẩy is also in use
+  - en: statically indeterminate
+    vi: siêu tĩnh
+    home: M1
+    source: university textbooks
+    note: the term of the Vietnamese textbooks of strength of materials (sức bền vật liệu); hệ siêu tĩnh for a structure
   # M1, gravitation and orbits (chapters 11 and 12)
   - en: gravitational force
     vi: lực hấp dẫn

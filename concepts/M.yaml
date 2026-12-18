@@ -658,41 +658,43 @@
   term:
     en: static equilibrium
     vi: cân bằng tĩnh
-  home: M1/10-statics
+  home: M1/10-statics/01-equilibrium
   prerequisites: [net-force, torque]
   first_met: S15
 - id: centre-of-gravity
   term:
     en: centre of gravity
     vi: trọng tâm
-  home: M1/10-statics
+  home: M1/10-statics/02-centre-of-gravity
   prerequisites: [centre-of-mass, weight]
   first_met: S15
 - id: law-of-the-lever
   term:
     en: law of the lever
-  home: M1/10-statics
+    vi: định luật đòn bẩy
+  home: M1/10-statics/03-levers-and-beams
   prerequisites: [static-equilibrium]
   first_met: S15
 - id: statically-indeterminate
   term:
     en: statically indeterminate
-  home: M1/10-statics
+    vi: siêu tĩnh
+  home: M1/10-statics/03-levers-and-beams
   prerequisites: [static-equilibrium]
 - id: stability-of-equilibrium
   term:
     en: stability of an equilibrium
-  home: M1/10-statics
+  home: M1/10-statics/05-stability
   prerequisites: [static-equilibrium, stable-equilibrium]
 - id: tipping-angle
   term:
     en: tipping angle
-  home: M1/10-statics
+  home: M1/10-statics/05-stability
   prerequisites: [centre-of-gravity]
 - id: base-of-support
   term:
     en: base of support
-  home: M1/10-statics
+  home: M1/10-statics/05-stability
   prerequisites: [centre-of-gravity]
 - id: moon-test
   term:
