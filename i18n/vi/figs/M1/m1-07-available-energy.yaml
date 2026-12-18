@@ -1,0 +1,4 @@
+# The labels of figs/M1/m1-07-available-energy.py in Vietnamese.
+'$m_2/m_1 = 0.25$': '$m_2/m_1 = 0{,}25$'
+'$K_\text{rel}$': '$K_\text{rel}$'
+'Three cases of body 1 hitting body 2 at rest, with mass ratios m2 over m1 of 0.25, 1 and 4; body 2 is drawn small, equal and large. Under each, a bar of the same total height K is split in two parts: the lower part, K cm, which no collision can change, and the upper shaded part, K rel, which a collision can use. The upper part is 20, 50 and 80 percent of the bar.': 'Ba trường hợp vật 1 va vào vật 2 đang đứng yên, với tỉ số khối lượng m2 trên m1 bằng 0,25, 1 và 4; vật 2 được vẽ nhỏ, bằng và lớn. Dưới mỗi trường hợp, một cột có cùng chiều cao tổng K được chia làm hai phần: phần dưới, K cm, mà không va chạm nào thay đổi được, và phần trên tô bóng, K rel, mà va chạm có thể dùng. Phần trên chiếm 20, 50 và 80 phần trăm của cột.'

@@ -1,0 +1,7 @@
+title: Collisions
+budget: 30
+concepts: [elastic-collision, inelastic-collision, perfectly-inelastic-collision, coefficient-of-restitution, centre-of-mass-frame, reduced-mass]
+figures: [m1-07-opening-bounce-sound, m1-07-predict-billiards, m1-07-collision-1d-cases, m1-07-sticky-loss-vs-mass-ratio, m1-07-car-crash-sticky, m1-07-elastic-energy-ellipse, m1-07-elastic-example-bars, m1-07-relative-velocity-reverses, m1-07-elastic-1d-solution, m1-07-restitution-definition, m1-07-collision-e-family, m1-07-bounce-heights, m1-07-tennis-ball-test, m1-07-restitution-geometric, m1-07-restitution-vs-speed, m1-07-lab-to-cm-frame, m1-07-cm-frame-collision, m1-07-available-energy, m1-07-head-on-vs-wall, m1-07-two-body-reduction, m1-07-exr-sticky-wagons, m1-07-exr-three-ball-cradle, m1-07-exr-stacked-balls, m1-07-exr-click-times]
+sims: []
+data: []
+sources: [kleppner2014, morin2008, french1971, feynman1963, itf2024, brilliantov1996, blackwell1977, newton1999, pitjeva2009, williams2024]

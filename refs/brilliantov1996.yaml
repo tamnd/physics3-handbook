@@ -1,0 +1,12 @@
+key: brilliantov1996
+type: article
+authors: [Nikolai V. Brilliantov, Frank Spahn, Jan-Martin Hertzsch, Thorsten Pöschel]
+title: Model for collisions in granular gases
+journal: Physical Review E
+volume: 53
+number: 5
+pages: 5382-5392
+year: 1996
+doi: 10.1103/PhysRevE.53.5382
+open: true
+note: A model of the collision of viscoelastic spheres; to leading order 1 - e grows as the fifth root of the speed of impact. The free preprint is arXiv cond-mat/0203598. Used for the shape of the curve of e against speed in M1 Chapter 7.

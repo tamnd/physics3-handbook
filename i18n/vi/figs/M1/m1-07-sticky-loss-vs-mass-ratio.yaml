@@ -1,0 +1,10 @@
+# The labels of figs/M1/m1-07-sticky-loss-vs-mass-ratio.py in Vietnamese.
+'$\text{fraction lost}$': '$\text{phần mất đi}$'
+'$0.01$': '$0{,}01$'
+'$0.1$': '$0{,}1$'
+'$0.25$': '$0{,}25$'
+'$0.5$': '$0{,}5$'
+'$0.75$': '$0{,}75$'
+'fly hits a car': 'ruồi đâm vào ô tô'
+'bullet hits a block': 'đạn găm vào khối gỗ'
+'A graph of the lost fraction of the kinetic energy against the mass ratio m2 over m1, on a log scale from 0.01 to 100. An S-shaped curve rises from near 0 on the left to near 1 on the right. It passes 0.5 at equal masses and 0.56 at the mass ratio 1.25 of the two cars of the example.': 'Đồ thị phần động năng mất đi theo tỉ số khối lượng m2 trên m1, trên thang logarit từ 0,01 đến 100. Một đường cong hình chữ S đi lên từ gần 0 ở bên trái đến gần 1 ở bên phải. Nó đi qua 0,5 khi hai khối lượng bằng nhau và 0,56 tại tỉ số khối lượng 1,25 của hai ô tô trong ví dụ.'

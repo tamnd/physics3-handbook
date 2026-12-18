@@ -396,6 +396,14 @@ entries:
     vi: khối lượng rút gọn
     home: M1
     source: university textbooks
+  - en: coefficient of restitution
+    vi: hệ số phục hồi
+    home: M1
+    source: university textbooks
+  - en: centre-of-mass frame
+    vi: hệ quy chiếu khối tâm
+    home: M1
+    source: university textbooks
   - en: energy diagram
     vi: giản đồ năng lượng
     home: M1

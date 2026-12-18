@@ -1,0 +1,12 @@
+# The labels of figs/M1/m1-07-elastic-1d-solution.py in Vietnamese.
+'$0.01$': '$0{,}01$'
+'$0.1$': '$0{,}1$'
+'$-0.5$': '$-0{,}5$'
+'$0.5$': '$0{,}5$'
+'$1.5$': '$1{,}5$'
+'$\text{body }2$': '$\text{vật }2$'
+'$\text{body }1$': '$\text{vật }1$'
+'body 1 goes on': 'vật 1 đi tiếp'
+'stops': 'dừng lại'
+'bounces back': 'bật ngược lại'
+'A graph of the velocities after an elastic collision, in units of the first velocity of body 1, against the mass ratio m2 over m1 on a log scale from 0.01 to 100. The curve for body 2 falls from 2 on the left to 0 on the right and passes 1 at equal masses. The curve for body 1 falls from 1 on the left to minus 1 on the right and crosses zero at equal masses. Words under the curve of body 1 say that it goes on, stops and bounces back.': 'Đồ thị các vận tốc sau một va chạm đàn hồi, tính theo vận tốc ban đầu của vật 1, theo tỉ số khối lượng m2 trên m1 trên thang logarit từ 0,01 đến 100. Đường của vật 2 giảm từ 2 ở bên trái đến 0 ở bên phải và đi qua 1 khi hai khối lượng bằng nhau. Đường của vật 1 giảm từ 1 ở bên trái đến âm 1 ở bên phải và cắt không khi hai khối lượng bằng nhau. Các chữ dưới đường của vật 1 nói rằng nó đi tiếp, dừng lại và bật ngược lại.'

@@ -1,0 +1,7 @@
+# The labels of figs/M1/m1-07-tennis-ball-test.py in Vietnamese.
+'concrete': 'bê tông'
+'drop from 254 cm': 'thả từ 254 cm'
+'$147.32$': '$147{,}32$'
+'$134.62$': '$134{,}62$'
+'$0.728 \le e \le 0.762$': '$0{,}728 \le e \le 0{,}762$'
+'A side view of the bounce test. A ball is held at 254 centimetres above a concrete floor, next to a scale in centimetres. A dashed path shows the ball fall to the floor and rise again. A shaded band on the scale from 134.62 to 147.32 centimetres marks the bounce heights that the rules allow. A label beside the band gives e from 0.728 to 0.762.': 'Hình nhìn ngang của phép thử nảy. Một quả bóng được giữ ở 254 xentimét phía trên một sàn bê tông, cạnh một thước đo bằng xentimét. Một đường nét đứt cho bóng rơi xuống sàn và nảy lên lại. Một dải tô bóng trên thước từ 134,62 đến 147,32 xentimét đánh dấu các độ cao nảy mà luật cho phép. Một nhãn cạnh dải cho e từ 0,728 đến 0,762.'

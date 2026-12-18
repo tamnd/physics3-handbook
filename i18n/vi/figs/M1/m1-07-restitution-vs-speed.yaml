@@ -1,0 +1,10 @@
+# The labels of figs/M1/m1-07-restitution-vs-speed.py in Vietnamese.
+'$0.01$': '$0{,}01$'
+'$0.1$': '$0{,}1$'
+'$0.5$': '$0{,}5$'
+'$0.6$': '$0{,}6$'
+'$0.7$': '$0{,}7$'
+'$0.8$': '$0{,}8$'
+'$0.9$': '$0{,}9$'
+'elastic': 'đàn hồi'
+'A graph of the coefficient of restitution against the impact speed in metres per second, on a log scale from 0.01 to 100. The curve starts near 0.92 at the left and falls slowly, then faster, to about 0.50 at the right. It passes 0.80 at 1 metre per second. A dashed line at e equal to 1 is labelled elastic.': 'Đồ thị hệ số phục hồi theo tốc độ va chạm tính bằng mét trên giây, trên thang logarit từ 0,01 đến 100. Đường cong bắt đầu gần 0,92 ở bên trái và giảm chậm, rồi nhanh hơn, đến khoảng 0,50 ở bên phải. Nó đi qua 0,80 tại 1 mét trên giây. Một đường nét đứt tại e bằng 1 được ghi là đàn hồi.'
