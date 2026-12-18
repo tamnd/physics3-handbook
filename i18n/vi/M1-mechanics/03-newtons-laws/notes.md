@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/M1-mechanics/03-newtons-laws/notes.md
-source_hash: "1ab9de13"
+source_hash: "62e5ebe5"
 translator: agent:m1ch03
 reviewed_by: ""
 ---
@@ -18,12 +18,15 @@ Ba định luật bằng tiếng Latinh trong cuốn *Principia* (1687), mỗi �
 Newton không dùng phương trình $\mathbf{F} = m\mathbf{a}$. Ông viết bằng lời và bằng hình học. Năm 1750, Leonhard Euler viết định luật 2 thành các phương trình vi phân theo từng thành phần, và đó là dạng được dùng trong chương này.
 :::
 
+Chính Newton đã kiểm tra định luật 3. Trong phần Chú giải sau các định luật, ông mô tả va chạm của những quả cầu treo trên các sợi dây dài 10 feet, và một viên nam châm với một miếng sắt cùng nổi trên mặt nước mà không chuyển động ra xa [@newton1999, Scholium to the laws]. Năm 1927, Furusawa, Hill và Parkinson đo thời gian của các vận động viên chạy nước rút bằng các cuộn dây dọc đường chạy và một nam châm gắn trên người chạy. Họ thấy rằng tốc độ tăng theo $V(1 - e^{-t/k})$, chính là mô hình mà @sec:equations-of-motion khớp với cuộc đua năm 2009 [@furusawa1927].
+
 Kilôgam năm 1889 là một khối trụ bằng platin và iriđi, gọi là Kilôgam chuẩn quốc tế. Định nghĩa mới năm 2019 cố định giá trị của hằng số Planck. Ngày nay có hai phương pháp thực hiện kilôgam: cân Kibble và phép đếm nguyên tử trong một quả cầu silic 28 [@bipm2019; @robinson2016].
 
 ## Ứng dụng ngày nay
 
-- Mọi chương trình làm một vật chuyển động trên màn hình, từ trò chơi điện tử đến mô phỏng va chạm ô tô, đều giải định luật 2 từng bước một. Mục 3.6 trình bày phương pháp đơn giản nhất thuộc loại này.
+- Mọi chương trình làm một vật chuyển động trên màn hình, từ trò chơi điện tử đến mô phỏng va chạm ô tô, đều giải định luật 2 từng bước một. @sec:equations-of-motion trình bày phương pháp đơn giản nhất thuộc loại này.
 - Điện thoại có một gia tốc kế, là một khối nhỏ gắn trên các lò xo. Nó đo lực mà vỏ máy phải tác dụng lên khối nhỏ, và định luật 2 đổi lực này thành gia tốc. Chương 13 giải thích vì sao cảm biến như vậy chỉ số không khi rơi tự do.
+- Huấn luyện viên và các nhà khoa học thể thao khớp những mô hình như @mod:sprinter với thời gian từng chặng của các cuộc đua, để so sánh phần xuất phát và tốc độ cực đại của các vận động viên [@graubner2011].
 - Kỹ sư tính toán phanh của ô tô, thang máy và tàu hỏa từ $\mathbf{F}_\text{net} = m\mathbf{a}$, như trong @ex:car-braking.
 
 ## Sách tham khảo khác

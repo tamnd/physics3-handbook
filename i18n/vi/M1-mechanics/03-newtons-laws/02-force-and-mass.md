@@ -1,7 +1,7 @@
 ---
 title: Lực và khối lượng
 source: content/M1-mechanics/03-newtons-laws/02-force-and-mass.md
-source_hash: "1f3ea667"
+source_hash: "7cfc7f3b"
 translator: agent:m1ch03
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ reviewed_by: ""
 
 Lấy một lò xo và đánh dấu chiều dài của nó khi không bị kéo. Khi độ giãn của lò xo có một giá trị định trước, chẳng hạn 5,0 cm, ta gọi lực kéo của nó là một đơn vị lực. Bây giờ treo một vòng nhỏ vào hai lò xo như thế đặt cạnh nhau, mỗi lò xo cùng giãn 5,0 cm. Lực kéo lên vòng là hai đơn vị. Với ba lò xo, lực kéo là ba đơn vị. Lực kế là một lò xo có độ giãn được khắc vạch theo các lực kéo như vậy, như trên @fig:spring-scale-calibration.
 
-::: figure fig:spring-scale-calibration {fig=m1-03-spring-scale-calibration width=0.9 alt="Left: a scale spring pulls a ring down against one, two and three reference springs. Right: points of stretch against force from 0 to 5 units lie on a straight line through the origin, with small error bars."}
+::: figure fig:spring-scale-calibration {fig=m1-03-spring-scale-calibration width=1 alt="Left: a scale spring pulls a ring down against one, two and three reference springs. Right: points of stretch against force from 0 to 5 units lie on a straight line through the origin, with small error bars."}
 Hiệu chuẩn một lực kế. (a) Lò xo của lực kế giữ một vòng nhỏ, ngược với $n$ lò xo mẫu, mỗi lò xo mẫu giãn đúng độ dài đơn vị của nó. (b) Độ giãn của lò xo lực kế theo $n$. Các điểm được tính cho một lò xo giãn 2,0 cm cho mỗi đơn vị, với sai số 2 mm ở mỗi lần đọc. Đường thẳng qua gốc nằm trong các thanh sai số, nên lò xo này tuyến tính trong khoảng đo này.
 :::
 
@@ -35,7 +35,7 @@ $$ \mathbf{F}_\text{net} = \mathbf{F}_1 + \mathbf{F}_2 + \cdots + \mathbf{F}_n =
 
 Bạn cộng các lực như cộng các độ dịch chuyển (Chương 2 của tập này): cộng các thành phần $x$, cộng các thành phần $y$, rồi dựng tổng từ hai kết quả đó. @fig:force-sum cho thấy ba lực tác dụng lên một vòng nhỏ và tổng của chúng. Một vật có hợp lực tác dụng lên nó bằng không thì ở trạng thái cân bằng, dù từng lực riêng có thể lớn. Chương 10 nghiên cứu các vật cân bằng.
 
-::: figure fig:force-sum {fig=m1-03-force-sum width=0.9 alt="Left: three arrows from one point, of 4.0 newtons along x, 3.0 newtons along y, and 2.0 newtons down and to the left. Right: the same arrows placed head to tail, with the sum drawn from the first tail to the last head, 3.0 newtons at 31.5 degrees above the x axis."}
+::: figure fig:force-sum {fig=m1-03-force-sum width=1 alt="Left: three arrows from one point, of 4.0 newtons along x, 3.0 newtons along y, and 2.0 newtons down and to the left. Right: the same arrows placed head to tail, with the sum drawn from the first tail to the last head, 3.0 newtons at 31.5 degrees above the x axis."}
 Tổng của ba lực tác dụng lên một vòng nhỏ. (a) Các lực $\mathbf{F}_1$ (4,0 N theo $x$), $\mathbf{F}_2$ (3,0 N theo $y$) và $\mathbf{F}_3$ (2,0 N ở góc 225°). (b) Đặt nối đuôi nhau, tổng là $\mathbf{F}_\text{net}$ = (2,59 N; 1,59 N), có độ lớn 3,03 N, ở góc 31,5° phía trên trục $x$.
 :::
 

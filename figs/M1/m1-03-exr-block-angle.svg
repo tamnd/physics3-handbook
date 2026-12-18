@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="239.65pt" height="101.77pt" viewBox="0 0 239.65 101.77">
 <!-- figure m1-03-exr-block-angle from figs/M1/m1-03-problems.py, function block_angle; fig:exr-block-angle -->
-<metadata id="m3-figure">{"name": "m1-03-exr-block-angle", "source": "figs/M1/m1-03-problems.py", "function": "block_angle", "labels": ["fig:exr-block-angle"], "sha256": "4a70bd68b9ccca2851ea09b78adea9db54258abb8483beeb470c804ae09e0dde", "alt": "A block on a level floor pulled by a rope at 30 degrees above the horizontal with a force of 20 newtons."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-exr-block-angle", "source": "figs/M1/m1-03-problems.py", "function": "block_angle", "labels": ["fig:exr-block-angle"], "sha256": "b24ea878370851b0aa66147bdf52c77c404e6a2e1890dfa5cbcef4f2ff4fb3ff", "alt": "A block on a level floor pulled by a rope at 30 degrees above the horizontal with a force of 20 newtons."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -148,7 +148,7 @@
 <g clip-path="url(#clip-18)">
 <path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 228.08 -90.14 L 218.87 -99.36 " transform="matrix(0.998, 0, 0, -0.998, -3.233, 0.223)"/>
 </g>
-<path fill="#d5e7ea" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 48.33 -90.14 L 107.58 -90.14 L 107.58 -50.63 L 48.33 -50.63 Z M 48.33 -90.14 " transform="matrix(0.998, 0, 0, -0.998, -3.233, 0.223)"/>
+<path fill="#ecd7d1" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 48.33 -90.14 L 107.58 -90.14 L 107.58 -50.63 L 48.33 -50.63 Z M 48.33 -90.14 " transform="matrix(0.998, 0, 0, -0.998, -3.233, 0.223)"/>
 <path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 107.58 -70.38 L 198.83 -17.72 " transform="matrix(0.998, 0, 0, -0.998, -3.233, 0.223)"/>
 <path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 198.83 -17.72 L 216.12 -7.74 " transform="matrix(0.998, 0, 0, -0.998, -3.233, 0.223)"/>
 <path fill="#1f2328" stroke-width="0.857" stroke="#1f2328" stroke-miterlimit="10" d="M 3.82 0 L 1.42 0.87 L 2.23 0 L 1.42 -0.87 Z M 3.82 0 " transform="matrix(0.864, -0.498, -0.498, -0.864, 210.663, 8.95)"/>

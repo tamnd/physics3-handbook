@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/M1-mechanics/03-newtons-laws/summary.md
-source_hash: "f5f30c0f"
+source_hash: "caa1b9d1"
 translator: agent:m1ch03
 reviewed_by: ""
 ---
@@ -11,6 +11,12 @@ Một vật giữ nguyên vận tốc nếu không có lực tác dụng lên n�
 Lực là sự đẩy hay sự kéo của một vật thứ hai. Ta đo lực bằng một lò xo đã chuẩn hóa, và các lực cộng với nhau như các vectơ. Khối lượng của vật là số đo quán tính của nó; ta so sánh nó với một khối lượng chuẩn qua tỉ số các gia tốc dưới cùng một lực. Từ năm 2019, kilôgam dựa trên một giá trị cố định của hằng số Planck, và một cân Kibble biến giá trị đó thành một khối lượng.
 
 Định luật 2, $\mathbf{F}_\text{net} = m\mathbf{a}$, cho biết lực làm thay đổi vận tốc như thế nào. Đó là một phương trình vi phân cho vị trí, và vị trí cùng vận tốc tại một thời điểm xác định toàn bộ chuyển động. Định luật không còn đúng ở tốc độ gần tốc độ ánh sáng và ở bên trong nguyên tử.
+
+Định luật 3 nói rằng các lực xuất hiện thành từng cặp lực tương tác. Nếu vật A tác dụng một lực lên vật B, thì B tác dụng lên A một lực có cùng độ lớn và ngược hướng, cùng loại và cùng lúc. Hai lực này tác dụng lên hai vật khác nhau, nên chúng không bao giờ triệt tiêu nhau trong hợp lực tác dụng lên một vật. Mỗi lực trong một giản đồ lực có lực cặp của nó trên một vật khác.
+
+Giản đồ lực vẽ riêng một vật, với một mũi tên cho mỗi lực mà một vật khác tác dụng lên nó. Với các vật nối với nhau, ta vẽ một giản đồ cho mỗi vật, viết định luật 2 cho từng thành phần, và thêm các liên kết của dây và của bề mặt. Với cả một hệ vật, các nội lực triệt tiêu nhau theo từng cặp, và chỉ các ngoại lực làm thay đổi chuyển động của hệ.
+
+Phương trình chuyển động $m\ddot{x} = F(t, x, v)$ giải được bằng tay khi lực chỉ phụ thuộc thời gian, chỉ phụ thuộc vận tốc, hoặc chỉ phụ thuộc vị trí. Một lực đẩy không đổi cùng một lực cản tuyến tính cho $v = v_t(1 - e^{-t/\tau})$, và mô hình này khớp với thời gian từng chặng của một cuộc chạy 100 m trong phạm vi 0,02 s. Với các lực khác, máy tính đi từng bước nhỏ theo thời gian. Sai số của phương pháp Euler giảm theo bước $h$, và sai số của phương pháp điểm giữa giảm theo $h^2$.
 
 @fig:summary-three-laws đặt các định luật cạnh nhau.
 
@@ -28,3 +34,8 @@ Ba định luật trong một hình. (a) Định luật 1: khi hợp lực bằn
 | $\mathbf{f}$ | lực ma sát của một bề mặt | N | @sec:second-law |
 | $\mathbf{a}$ | gia tốc | m/s² | @sec:second-law |
 | N | niutơn, 1 kg m/s² | | @sec:second-law |
+| $\mathbf{F}_{\text{A lên B}}$ | lực của vật A tác dụng lên vật B | N | @sec:third-law |
+| $T$ | lực căng của một sợi dây | N | @sec:free-body-diagrams |
+| $\tau$ | hằng số thời gian của lực cản tuyến tính, $m/b$ | s | @sec:equations-of-motion |
+| $v_t$ | tốc độ giới hạn, $F_0\tau/m$ | m/s | @sec:equations-of-motion |
+| $h$ | bước thời gian của một phương pháp số | s | @sec:equations-of-motion |

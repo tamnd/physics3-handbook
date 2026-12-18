@@ -1,0 +1,11 @@
+key: furusawa1927
+type: article
+authors: [K. Furusawa, Archibald Vivian Hill, J. L. Parkinson]
+title: The dynamics of "sprint" running
+journal: Proceedings of the Royal Society of London. Series B
+volume: 102
+number: 713
+year: 1927
+pages: 29-42
+doi: 10.1098/rspb.1927.0035
+note: Runners timed with coils along the track, as they passed with a magnet on the body. The speed fits v = V(1 - exp(-t/k)), the model of Section 3.6.

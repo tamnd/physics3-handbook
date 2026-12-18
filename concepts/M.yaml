@@ -191,7 +191,7 @@
   term:
     en: "Newton's third law"
     vi: định luật 3 Newton
-  home: M1/03-newtons-laws
+  home: M1/03-newtons-laws/04-third-law
   prerequisites: [force]
   first_met: S14
 - id: interaction-pair
@@ -199,16 +199,41 @@
     en: interaction pair
   forms:
     en: [interaction pairs]
-  home: M1/03-newtons-laws
+  home: M1/03-newtons-laws/04-third-law
   prerequisites: [newtons-third-law]
 - id: free-body-diagram
   term:
     en: free-body diagram
+    vi: giản đồ lực
   forms:
     en: [free-body diagrams]
-  home: M1/03-newtons-laws
+  home: M1/03-newtons-laws/05-free-body-diagrams
   prerequisites: [force]
   first_met: S14
+- id: internal-force
+  term:
+    en: internal force
+    vi: nội lực
+  forms:
+    en: [internal forces]
+  home: M1/03-newtons-laws/05-free-body-diagrams
+  prerequisites: [free-body-diagram, newtons-third-law]
+- id: external-force
+  term:
+    en: external force
+    vi: ngoại lực
+  forms:
+    en: [external forces]
+  home: M1/03-newtons-laws/05-free-body-diagrams
+  prerequisites: [free-body-diagram]
+- id: constraint
+  term:
+    en: constraint
+    vi: liên kết
+  forms:
+    en: [constraints]
+  home: M1/03-newtons-laws/05-free-body-diagrams
+  prerequisites: [free-body-diagram]
 - id: newton-unit
   term:
     en: newton

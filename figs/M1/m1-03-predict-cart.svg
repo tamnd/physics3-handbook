@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.43pt" height="125.87pt" viewBox="0 0 299.43 125.87">
 <!-- figure m1-03-predict-cart from figs/M1/m1-03-first-law.py, function predict_cart; fig:predict-cart -->
-<metadata id="m3-figure">{"name": "m1-03-predict-cart", "source": "figs/M1/m1-03-first-law.py", "function": "predict_cart", "labels": ["fig:predict-cart"], "sha256": "1c5499ab274c133a5636e70a4f8b369853e2bac4f7c81dbc06041889f3b5027d", "alt": "Two empty sets of axes, speed against time, each under a cart on a level track that a hand pushes at time zero."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-predict-cart", "source": "figs/M1/m1-03-first-law.py", "function": "predict_cart", "labels": ["fig:predict-cart"], "sha256": "0f37f701826a846599f2d46464aaae4cf6384532020882ccf78cdf08d6a56be4", "alt": "Two empty sets of axes, speed against time, each under a cart on a level track that a hand pushes at time zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -78,7 +78,7 @@
 <path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 85.69 -26.39 L 81.98 -30.1 " transform="matrix(0.998, 0, 0, -0.998, -2.501, 1.199)"/>
 <path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 93.06 -26.39 L 89.38 -30.1 " transform="matrix(0.998, 0, 0, -0.998, -2.501, 1.199)"/>
 <path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 100.46 -26.39 L 96.75 -30.1 " transform="matrix(0.998, 0, 0, -0.998, -2.501, 1.199)"/>
-<path fill="#d5e7ea" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 52.44 -21.23 L 78.29 -21.23 L 78.29 -11.99 L 52.44 -11.99 Z M 52.44 -21.23 " transform="matrix(0.998, 0, 0, -0.998, -2.501, 1.199)"/>
+<path fill="#ecd7d1" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 52.44 -21.23 L 78.29 -21.23 L 78.29 -11.99 L 52.44 -11.99 Z M 52.44 -21.23 " transform="matrix(0.998, 0, 0, -0.998, -2.501, 1.199)"/>
 <path fill="#ffffff" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 60.21 -23.81 C 60.21 -22.39 59.05 -21.23 57.63 -21.23 C 56.21 -21.23 55.05 -22.39 55.05 -23.81 C 55.05 -25.24 56.21 -26.39 57.63 -26.39 C 59.05 -26.39 60.21 -25.24 60.21 -23.81 Z M 60.21 -23.81 " transform="matrix(0.998, 0, 0, -0.998, -2.501, 1.199)"/>
 <path fill="#ffffff" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 75.72 -23.81 C 75.72 -22.39 74.56 -21.23 73.14 -21.23 C 71.71 -21.23 70.56 -22.39 70.56 -23.81 C 70.56 -25.24 71.71 -26.39 73.14 -26.39 C 74.56 -26.39 75.72 -25.24 75.72 -23.81 Z M 75.72 -23.81 " transform="matrix(0.998, 0, 0, -0.998, -2.501, 1.199)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 28.46 -14.57 L 46.66 -14.57 " transform="matrix(0.998, 0, 0, -0.998, -2.501, 1.199)"/>
@@ -131,7 +131,7 @@
 <path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 245.91 -26.39 L 242.2 -30.1 " transform="matrix(0.998, 0, 0, -0.998, -2.501, 1.199)"/>
 <path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 253.28 -26.39 L 249.59 -30.1 " transform="matrix(0.998, 0, 0, -0.998, -2.501, 1.199)"/>
 <path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 260.68 -26.39 L 256.96 -30.1 " transform="matrix(0.998, 0, 0, -0.998, -2.501, 1.199)"/>
-<path fill="#d5e7ea" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 212.66 -21.23 L 238.51 -21.23 L 238.51 -11.99 L 212.66 -11.99 Z M 212.66 -21.23 " transform="matrix(0.998, 0, 0, -0.998, -2.501, 1.199)"/>
+<path fill="#ecd7d1" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 212.66 -21.23 L 238.51 -21.23 L 238.51 -11.99 L 212.66 -11.99 Z M 212.66 -21.23 " transform="matrix(0.998, 0, 0, -0.998, -2.501, 1.199)"/>
 <path fill="#ffffff" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 220.42 -23.81 C 220.42 -22.39 219.27 -21.23 217.84 -21.23 C 216.42 -21.23 215.27 -22.39 215.27 -23.81 C 215.27 -25.24 216.42 -26.39 217.84 -26.39 C 219.27 -26.39 220.42 -25.24 220.42 -23.81 Z M 220.42 -23.81 " transform="matrix(0.998, 0, 0, -0.998, -2.501, 1.199)"/>
 <path fill="#ffffff" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 235.93 -23.81 C 235.93 -22.39 234.78 -21.23 233.35 -21.23 C 231.93 -21.23 230.77 -22.39 230.77 -23.81 C 230.77 -25.24 231.93 -26.39 233.35 -26.39 C 234.78 -26.39 235.93 -25.24 235.93 -23.81 Z M 235.93 -23.81 " transform="matrix(0.998, 0, 0, -0.998, -2.501, 1.199)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 188.68 -14.57 L 206.87 -14.57 " transform="matrix(0.998, 0, 0, -0.998, -2.501, 1.199)"/>

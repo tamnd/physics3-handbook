@@ -57,3 +57,57 @@ The lift of @exr:lift-scale-rope.
 ::: exercise exr:jump-force {level=2 kind=estimation}
 Stand, bend your knees, and jump straight up. Estimate the mean force of the floor on your feet while you push off. Use your own mass, the depth of the crouch and the height of the jump, and state each number that you assume. Compare the force with your weight.
 :::
+
+## The third law
+
+::: exercise exr:book-pairs {level=1 kind=computation}
+A book of 1.2 kg lies on a table, and a hand presses down on it with 5.0 N. (a) Draw the free-body diagram of the book and find the normal force of the table. (b) For each force on the book, name its interaction pair: the body that exerts it, the body on which it acts, its size and its direction.
+:::
+
+## Free-body diagrams and systems
+
+::: exercise exr:three-blocks {level=2 kind=computation}
+Three blocks of 1.0 kg, 2.0 kg and 3.0 kg lie in a row on a level table with no friction. Two light strings join them, as in @fig:exr-three-blocks. A hand pulls the 3.0 kg block with a horizontal force of 12 N. (a) Find the acceleration and the tension of each string. (b) Now the hand pulls the 1.0 kg block with the same force in the other direction. Find the two tensions again. Draw the free-body diagram of each block.
+:::
+
+::: figure fig:exr-three-blocks {fig=m1-03-exr-three-blocks width=0.8 alt="Three blocks of 1, 2 and 3 kilograms in a row on a table, joined by two strings. A force of 12 newtons pulls the 3 kilogram block to the right."}
+The three blocks of @exr:three-blocks.
+:::
+
+::: exercise exr:atwood-rider {level=2 kind=computation}
+An Atwood machine has two masses of 1.0 kg. A small rider of 0.10 kg sits on top of the mass on the right, as in @fig:exr-atwood-rider. The system starts from rest. (a) Find the acceleration and the tension of the string. (b) Find the force of the mass on the rider. (c) After the right mass falls 0.40 m, a ring lifts the rider off. Find the speed of the masses at this instant, and describe their motion after it.
+:::
+
+::: figure fig:exr-atwood-rider {fig=m1-03-exr-atwood-rider width=0.5 alt="An Atwood machine with two masses of 1.0 kilogram. A small rider of 0.10 kilogram sits on the right mass. A ring is fixed 0.40 metres below the rider."}
+The Atwood machine with a rider of @exr:atwood-rider. The ring lets the right mass pass and stops the rider.
+:::
+
+::: exercise exr:atwood-table {level=2 kind=derivation}
+A block of mass $m_1$ lies on a level table with no friction. A light string joins it over a light pulley with no friction at the edge of the table to a mass $m_2$ that hangs. (a) Draw the free-body diagram of each mass and write the constraint. (b) Derive the acceleration and the tension. (c) Check your results for $m_1 = 0$, for $m_2 = 0$ and for $m_1 \gg m_2$. (d) Find both for $m_1 = 2.0$ kg and $m_2 = 0.50$ kg.
+:::
+
+::: exercise exr:chain-table {level=3 kind=computation}
+A uniform chain of length 1.0 m lies on a level table with no friction, with 0.20 m of it over a smooth edge, as in @fig:exr-chain-table. It starts from rest. (a) Show that the length $y$ over the edge obeys $\ddot{y} = (g/L)y$. (b) Solve this equation for the initial values of the problem. (c) Find the time at which the chain leaves the table, and its speed then.
+:::
+
+::: figure fig:exr-chain-table {fig=m1-03-exr-chain-table width=0.6 alt="A chain lies on a table with a length y hanging over the edge. The total length is L."}
+The chain of @exr:chain-table. The length over the edge is $y$, and the total length is $L$.
+:::
+
+::: exercise exr:quadratic-drag {level=3 kind=derivation}
+A cyclist and a bicycle of total mass 80 kg coast on a level road at 10 m/s. Neglect all forces along the road except the drag of the air, $F = -bv^2$ with $b = 0.20$ kg/m. (a) Solve the equation of motion for $v(t)$ and $x(t)$. (b) When is the speed half its start value, and how far has the cyclist gone by then? (c) Does the cyclist ever stop? Does the distance have a limit?
+:::
+
+## Solving the equation of motion
+
+::: exercise exr:euler-midpoint {level=2 kind=computation}
+Use the program `examples/M1/newton1d`, or a spreadsheet, for the rounded sprinter model $F/m = 10\ \text{m/s}^2 - v/(1.0\ \text{s})$ from rest. (a) With $h = 0.1$ s, find the Euler value of $v$ at $t = 1.0$ s and compare it with the exact value. (b) Start at $h = 0.1$ s and halve the step until the error of $v$ at $t = 2.0$ s is less than 0.01 m/s. Do this for both methods. (c) How many times does each method compute the force to reach this error?
+:::
+
+::: exercise exr:tow-rope {level=2 kind=context}
+Your car of 1.5 t has a flat battery on a road that climbs at 10° to the horizontal. A friend wants to tow it up the road with a tow rope that is rated for 5.0 kN, as in @fig:exr-tow-rope. The rolling friction of the car is about 1.5 percent of its weight. You want to reach a walking speed of 1.4 m/s in about 3 s. Is the rope strong enough? What should the driver of the tow car avoid?
+:::
+
+::: figure fig:exr-tow-rope {fig=m1-03-exr-tow-rope width=0.8 alt="Two cars on a road that climbs at 10 degrees. A tow rope joins the front car to the car behind it."}
+The tow of @exr:tow-rope.
+:::

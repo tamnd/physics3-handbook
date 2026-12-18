@@ -46,7 +46,7 @@ So $a_x = -5.0\ \text{m/s}^2$. The $x$ component of the second law gives $-f = m
 Check: the friction is half the weight. A good tyre on dry asphalt can give a friction of about 0.8 times the weight (Chapter 4), so this braking is firm but not an emergency stop.
 :::
 
-::: figure fig:car-braking-fbd {fig=m1-03-car-braking-fbd width=0.9 alt="Left: a car on a road moves to the right with velocity arrow v and acceleration arrow a to the left. Right: a dot for the car with three force arrows: the weight down, the normal force of the road up with the same length, and the friction of the road to the left."}
+::: figure fig:car-braking-fbd {fig=m1-03-car-braking-fbd width=1 alt="Left: a car on a road moves to the right with velocity arrow v and acceleration arrow a to the left. Right: a dot for the car with three force arrows: the weight down, the normal force of the road up with the same length, and the friction of the road to the left."}
 A car that brakes. (a) The car moves to the right and its acceleration points to the left. (b) Its free-body diagram: the weight $\mathbf{F}_g$ = 11.8 kN, the normal force $\mathbf{F}_N$ = 11.8 kN and the friction $\mathbf{f}$ = 6.0 kN. The net force is the friction, and it points along $\mathbf{a}$, not along $\mathbf{v}$.
 :::
 

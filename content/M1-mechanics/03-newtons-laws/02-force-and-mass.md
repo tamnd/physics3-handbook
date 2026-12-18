@@ -10,7 +10,7 @@ You met force at school as a push or a pull (S14, Chapter 8). A push or a pull a
 
 Take one spring and mark its length at rest. Call the pull of this spring a unit of force when its stretch has a set value, for example 5.0 cm. Now hang a ring from two such springs side by side, each stretched by the same 5.0 cm. The pull on the ring is two units. With three springs it is three units. A spring scale is a spring whose stretch is marked against such pulls, as in @fig:spring-scale-calibration.
 
-::: figure fig:spring-scale-calibration {fig=m1-03-spring-scale-calibration width=0.9 alt="Left: a scale spring pulls a ring down against one, two and three reference springs. Right: points of stretch against force from 0 to 5 units lie on a straight line through the origin, with small error bars."}
+::: figure fig:spring-scale-calibration {fig=m1-03-spring-scale-calibration width=1 alt="Left: a scale spring pulls a ring down against one, two and three reference springs. Right: points of stretch against force from 0 to 5 units lie on a straight line through the origin, with small error bars."}
 Calibration of a spring scale. (a) The scale spring holds a ring against $n$ reference springs, each stretched by its unit length. (b) The stretch of the scale spring against $n$. The points are computed for a spring with a stretch of 2.0 cm per unit, with an error of 2 mm in each reading. The line through the origin fits within the bars, so this spring is linear over this range.
 :::
 
@@ -31,7 +31,7 @@ $$ \mathbf{F}_\text{net} = \mathbf{F}_1 + \mathbf{F}_2 + \cdots + \mathbf{F}_n =
 
 You add forces as you add displacements (Chapter 2 of this volume): add the $x$ components, add the $y$ components, and build the sum from them. @fig:force-sum shows three forces on one ring and their sum. A body on which the net force is zero is in equilibrium, even though each separate force may be large. Chapter 10 studies bodies in equilibrium.
 
-::: figure fig:force-sum {fig=m1-03-force-sum width=0.9 alt="Left: three arrows from one point, of 4.0 newtons along x, 3.0 newtons along y, and 2.0 newtons down and to the left. Right: the same arrows placed head to tail, with the sum drawn from the first tail to the last head, 3.0 newtons at 31.5 degrees above the x axis."}
+::: figure fig:force-sum {fig=m1-03-force-sum width=1 alt="Left: three arrows from one point, of 4.0 newtons along x, 3.0 newtons along y, and 2.0 newtons down and to the left. Right: the same arrows placed head to tail, with the sum drawn from the first tail to the last head, 3.0 newtons at 31.5 degrees above the x axis."}
 The sum of three forces on a ring. (a) The forces $\mathbf{F}_1$ (4.0 N along $x$), $\mathbf{F}_2$ (3.0 N along $y$) and $\mathbf{F}_3$ (2.0 N at 225°). (b) Head to tail, the sum is $\mathbf{F}_\text{net}$ = (2.59 N, 1.59 N), of size 3.03 N at 31.5° above the $x$ axis.
 :::
 

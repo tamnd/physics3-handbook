@@ -14,3 +14,8 @@
 '$1.00\ \text{kg}$': '$1{,}00\ \text{kg}$'
 '$a_0 = 0.60\ \text{m/s}^2$': '$a_0 = 0{,}60\ \text{m/s}^2$'
 '$a = 0.40\ \text{m/s}^2$': '$a = 0{,}40\ \text{m/s}^2$'
+# The alt texts.
+'Three forces on a ring drawn from one point, and the same forces head to tail with their sum of 3.03 newtons at 31.5 degrees.': 'Ba lực tác dụng lên một vòng, vẽ từ một điểm, và cũng các lực đó nối đuôi nhau với tổng 3,03 niutơn hợp góc 31,5 độ.'
+'A Kibble balance: a test mass on one side of a beam and a coil in a magnet on the other, in the weighing mode and in the moving mode.': 'Một cân Kibble: một khối lượng thử ở một bên đòn cân và một cuộn dây trong nam châm ở bên kia, ở chế độ cân và ở chế độ chuyển động.'
+'The same spring at the same stretch pulls a standard cart of 1.00 kilogram and an unknown cart; the accelerations are 0.60 and 0.40 metres per second squared.': 'Cùng một lò xo với cùng độ giãn kéo một xe chuẩn 1,00 kilôgam và một xe chưa biết khối lượng; các gia tốc là 0,60 và 0,40 mét trên giây bình phương.'
+'A scale spring pulls a ring against reference springs; the stretch of the scale spring against the number of reference springs is a straight line through the origin.': 'Một lò xo lực kế kéo một vòng ngược với các lò xo chuẩn; độ giãn của lò xo lực kế theo số lò xo chuẩn là một đường thẳng qua gốc tọa độ.'

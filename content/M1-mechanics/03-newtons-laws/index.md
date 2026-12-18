@@ -10,7 +10,7 @@ Give a toy cart one push on a carpet and it stops after a hand's breadth or two.
 
 Everyday life says that a moving body stops by itself, and that you must push to keep it going. The three curves say something else. The cart slows down more where the floor rubs more, and it slows down less where the floor rubs less. So what does the cart do when nothing rubs at all? If the answer is "it goes on for ever at the same speed", then motion needs no cause. Only a change of motion needs a cause. That cause is a force.
 
-This chapter turns that idea into three laws, the laws that Isaac Newton published in 1687. The first law says what a body does when no force acts on it, and it picks out the frames of reference in which the laws hold. The second law says how a force changes the velocity of a body: $\mathbf{F}_\text{net} = m\mathbf{a}$. **Newton's third law** says that forces come in pairs, one on each of two bodies. Such a pair of forces is an **interaction pair**. With the three laws and a **free-body diagram**, you can predict the motion of a body from the forces on it, and you test the prediction with a phone on a cart.
+This chapter turns that idea into three laws, the laws that Isaac Newton published in 1687. The first law says what a body does when no force acts on it, and it picks out the frames of reference in which the laws hold. The second law says how a force changes the velocity of a body: $\mathbf{F}_\text{net} = m\mathbf{a}$. Newton's third law says that forces come in pairs, one on each of two bodies. Such a pair of forces is an interaction pair. With the three laws and a free-body diagram, you can predict the motion of a body from the forces on it, and you test the prediction with a phone on a cart.
 
 ## Goals
 

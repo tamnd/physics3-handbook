@@ -4,9 +4,9 @@ worked examples of section 3.3, the second law, and the size of its error at hig
 from __future__ import annotations
 
 import numpy as np
-from _m1_03 import CAR_F, CAR_M, G, LIFT_FN, LIFT_M, block, fbd, ground
+from _m1_03 import CAR_F, CAR_M, G, LIFT_FN, LIFT_M, Frame, block, fbd, ground
 
-from phb.figlib import FULL, WIDE, figure, mpl, tint
+from phb.figlib import FULL, WIDE, figure, style, tint
 
 ALT_CAR = ("A car that brakes moves to the right with its acceleration to the left; its free-body diagram has "
            "the weight, the normal force and the friction of the road.")
@@ -66,28 +66,30 @@ def lift_scale(a, b):
     b.caption = "free-body diagram"
 
 
-@figure("m1-03-relativity-error", size=(WIDE, 2.4), backend="mpl", alt=ALT_REL)
-def relativity_error(fig):
+@figure("m1-03-relativity-error", size=(WIDE, 2.4), alt=ALT_REL)
+def relativity_error(c):
     """M1, Chapter 3, fig:relativity-error. F = dp/dt with p = gamma m v: the force is gamma m a across the motion
     and gamma^3 m a along it, so F = ma is off by gamma - 1 and gamma^3 - 1."""
-    c = 299792458.0
+    light = 299792458.0
     beta = np.logspace(-8, np.log10(0.9), 400)
     gam = 1 / np.sqrt(1 - beta**2)
     g01 = 1 / np.sqrt(1 - 0.01)
     assert abs(g01 - 1.005) < 1e-3 and abs(g01**3 - 1 - 0.0152) < 1e-3
-    ax = fig.add_subplot()
     # gamma - 1 by its series at small beta, to avoid the rounding of 1/sqrt(1 - b^2) - 1
     across = np.where(beta < 1e-3, beta**2 / 2, gam - 1)
     along = np.where(beta < 1e-3, 1.5 * beta**2, gam**3 - 1)
-    ax.loglog(beta, across, label="force across the motion")
-    ax.loglog(beta, along, linestyle="dashed", label="force along the motion")
+    f = Frame(c, (1e-8, 1), (1e-17, 100), (0, 0, 8.4, 4.4), logx=True, logy=True)
+    xt = [10.0**k for k in range(-8, 1, 2)]
+    yt = [10.0**k for k in range(-16, 1, 4)]
+    f.axes(xlabel="v/c", ylabel=r"\text{relative error of}\ F = ma", xticks=xt, yticks=yt,
+           xticklabels=[f"10^{{{k}}}" if k else "1" for k in range(-8, 1, 2)],
+           yticklabels=[f"10^{{{k}}}" if k else "1" for k in range(-16, 1, 4)])
+    f.vline(0.1, color="muted", width=style.CONSTR, dash="dashed")
+    f.curve(beta, across, color="series1")
+    f.curve(beta, along, color="series2", dash="dashed")
+    c.text(f(1.5e-8, 3e-9), "along the motion", pos="right", color="series2")
+    c.text(f(1e-5, 2e-13), "across the motion", pos="right", color="series1")
     for v, name in ((30.0, "car"), (7.7e3, "satellite"), (2.98e4, "Earth")):
-        b = v / c
-        ax.plot([b], [b**2 / 2], "o", color="#1F2328", markersize=3)
-        ax.annotate(name, (b, b**2 / 2), textcoords="offset points", xytext=(4, -10), fontsize=8)
-    ax.axvline(0.1, color="#C9CED6", linewidth=0.6)
-    ax.set_xlabel("speed $v/c$")
-    ax.set_ylabel("relative error of $F = ma$")
-    ax.set_xlim(1e-8, 1)
-    ax.set_ylim(1e-17, 10)
-    ax.legend(frameon=False, loc="upper left")
+        b = v / light
+        f.mark(b, b**2 / 2)
+        c.text(f(b, b**2 / 2), name, pos="below right")
