@@ -1,7 +1,7 @@
 ---
 title: Số liệu từ cảm biến
 source: content/M1-mechanics/01-describing-motion/06-sensor-data.md
-source_hash: "073a81f7"
+source_hash: "6551a14c"
 translator: agent:m1ch01
 reviewed_by: ""
 ---
@@ -48,7 +48,13 @@ Tích phân tác động lên nhiễu theo cách ngược với đạo hàm. Cá
 
 Giả sử cảm biến đọc $a + \delta a$ thay cho $a$, với cùng một [độ lệch không]{.idx} nhỏ $\delta a$ ở mỗi mẫu. Một chiếc điện thoại nằm yên trên một mặt bàn nghiêng 0,3 độ cho một độ lệch như vậy: trục nằm ngang của nó đọc $g \sin 0{,}3^\circ = 0{,}05\ \mathrm{m/s^2}$, trong khi nó không chuyển động. Độ lệch là hằng số, nên các tích phân ở @sec:constant-acceleration áp dụng được cho nó. Sau thời gian $t$, vận tốc sai một lượng $\delta a\,t$ và vị trí sai một lượng
 $$ \delta x = \tfrac12\,\delta a\,t^2. $$ {#eq:drift}
-Sai số tăng theo bình phương thời gian. Hiệu ứng này gọi là [sự trôi]{.idx}. Với $\delta a = 0{,}05\ \mathrm{m/s^2}$, sau 10 s vận tốc sai 0,5 m/s và vị trí sai 2,5 m. Sau một phút, vị trí sai 90 m. @fig:offset-drift cho thấy sai số với ba độ lệch.
+Sai số tăng theo bình phương thời gian. Hiệu ứng này gọi là [sự trôi]{.idx}. @ex:drift-ten-seconds tính các con số cho một điện thoại nằm nghiêng. Sai số 2,6 m sau 10 s tăng lên 92 m sau một phút. @fig:offset-drift cho thấy sai số với ba độ lệch.
+
+::: example ex:drift-ten-seconds (Sự trôi của một điện thoại nằm nghiêng)
+Một điện thoại nằm trên một mặt bàn nghiêng 0,3 độ. Bạn tích phân hai lần bản ghi của trục nằm ngang của nó trong 10 s, và điện thoại không chuyển động. Tích phân cho vận tốc và vị trí bằng bao nhiêu? Độ nghiêng phải nhỏ đến mức nào để sai số của vị trí dưới 1 cm sau 10 s?
+
+Trục này đọc độ lệch không $\delta a = g \sin 0{,}3^\circ = 9{,}81\ \mathrm{m/s^2} \times 0{,}00524 = 0{,}051\ \mathrm{m/s^2}$. Sau 10 s, vận tốc sai $\delta a\,t = 0{,}51\ \mathrm{m/s}$, và @eq:drift cho $\delta x = \tfrac12 \times 0{,}051\ \mathrm{m/s^2} \times (10\ \mathrm{s})^2 = 2{,}6\ \mathrm{m}$. Để $\delta x < 0{,}01\ \mathrm{m}$, @eq:drift đòi hỏi $\delta a < 2\,\delta x / t^2 = 2 \times 10^{-4}\ \mathrm{m/s^2}$. Đó là độ nghiêng $\delta a / g = 2 \times 10^{-5}$ rad, khoảng 0,001 độ. Không mặt bàn nào phẳng đến vậy, nên bạn phải đo độ lệch không và trừ nó đi.
+:::
 
 ::: figure fig:offset-drift {fig=m1-01-offset-drift interactive=offset-drift width=0.8}
 Sai số của vị trí từ một bản ghi được tích phân hai lần, với độ lệch không đổi 0,01; 0,05 và $0{,}10\ \mathrm{m/s^2}$ và không có sai số nào khác. Mỗi đường cong là một parabol $\tfrac12\,\delta a\,t^2$. Trong phiên bản động, bạn đặt độ lệch và nhiễu, rồi quan sát quỹ đạo tích phân rời xa quỹ đạo thật.
@@ -60,7 +66,7 @@ Sự trôi là lí do một chiếc điện thoại không thể tự định v�
 
 Áp suất không khí giảm khi bạn lên cao. Gần mặt đất, nó giảm $\rho g$ cho mỗi mét độ cao, trong đó $\rho = 1{,}2\ \mathrm{kg/m^3}$ là khối lượng riêng của không khí. Đó là khoảng 12 Pa cho mỗi mét, trên tổng khoảng $101\,000\ \mathrm{Pa}$. Nhiều điện thoại có khí áp kế với nhiễu khoảng 1 Pa, nên nó cho độ biến thiên độ cao chính xác đến khoảng 10 cm. Sai số của nó có nhiễu, nhưng nó không tăng theo thời gian như sự trôi ở @eq:drift. Thời tiết cũng làm thay đổi áp suất, nhưng chỉ vài pascal trong mười phút.
 
-Hai cảm biến mạnh ở những việc khác nhau. Gia tốc kế chính xác trong vài giây, và nó cho thấy từng lần khởi động và dừng. Khí áp kế thô ở mỗi thời điểm, nhưng nó vẫn đúng sau nhiều phút. @fig:lift-height-two-ways so sánh chúng cho một chuyến đi thang máy mô phỏng. Trong bài thí nghiệm của chương này, bạn ghi một chuyến đi thật.
+Hai cảm biến mạnh ở những việc khác nhau. Gia tốc kế chính xác trong vài giây, và nó cho thấy từng lần khởi động và dừng. Khí áp kế thô ở mỗi thời điểm, nhưng nó vẫn đúng sau nhiều phút. @fig:lift-height-two-ways so sánh chúng cho một chuyến đi thang máy mô phỏng. Ở @lab:lift-height, bạn ghi một chuyến đi thật.
 
 ::: figure fig:lift-height-two-ways {fig=m1-01-lift-height-two-ways width=0.85}
 Một chuyến đi mô phỏng trong một thang máy đi lên 30 m trong 17 s. Hình trên: gia tốc mà điện thoại ghi được, với độ lệch $0{,}02\ \mathrm{m/s^2}$. Hình dưới: độ cao thật (đường liền), độ cao từ bản ghi được tích phân hai lần (đường nét đứt), trôi dần ra xa, và độ cao từ khí áp kế với nhiễu 10 cm (các điểm), không bị trôi.

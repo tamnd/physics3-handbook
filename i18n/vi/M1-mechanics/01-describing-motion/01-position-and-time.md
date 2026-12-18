@@ -1,7 +1,7 @@
 ---
 title: Vị trí và thời gian
 source: content/M1-mechanics/01-describing-motion/01-position-and-time.md
-source_hash: "6942c8e9"
+source_hash: "649e6695"
 translator: agent:m1ch01
 reviewed_by: ""
 ---
@@ -61,6 +61,12 @@ Một lần đi rồi quay lại. Người đi bộ đi từ $x = 2\ \mathrm{m}$
 :::
 
 Trên @fig:displacement-vs-distance, người đi bộ quay lại tại $x = 8\ \mathrm{m}$. Độ dịch chuyển là 3 m, còn quãng đường đi được là 9 m. Một người chạy hết một vòng đường chạy 400 m có độ dịch chuyển bằng không và quãng đường đi được là 400 m.
+
+::: example ex:pool (Độ dịch chuyển và quãng đường trong bể bơi)
+Một người bơi xuất phát ở thành bể $x = 0$ của một bể bơi dài 25 m, bơi đến thành bên kia, quay lại, và dừng ở $x = 10\ \mathrm{m}$. Tìm độ dịch chuyển và quãng đường đi được. Sau đó đặt gốc ở thành bên kia, với chiều dương hướng về chỗ xuất phát, và tìm lại hai đại lượng đó.
+
+Với trục thứ nhất, $x_1 = 0$ và $x_2 = 10\ \mathrm{m}$, nên $\Delta x = 10\ \mathrm{m} - 0 = 10\ \mathrm{m}$. Đường đi gồm 25 m đi và 15 m về, nên $s = 25\ \mathrm{m} + 15\ \mathrm{m} = 40\ \mathrm{m}$. Với trục thứ hai, $x_1' = 25\ \mathrm{m}$ và $x_2' = 15\ \mathrm{m}$, nên $\Delta x' = -10\ \mathrm{m}$. Độ lớn của độ dịch chuyển giữ nguyên, còn dấu của nó đổi vì chiều dương đã đổi. Quãng đường đi được vẫn là 40 m, vì nó không phụ thuộc vào trục. Kiểm tra: $s = 40\ \mathrm{m}$ không nhỏ hơn $\lvert \Delta x \rvert = 10\ \mathrm{m}$.
+:::
 
 Tập hợp các điểm mà chất điểm đi qua là **quỹ đạo chuyển động** của nó. Trên một đường thẳng, quỹ đạo chuyển động là một đoạn của trục. Người đi bộ trên @fig:displacement-vs-distance có quỹ đạo chuyển động là đoạn từ 2 m đến 8 m, trong đó một phần được đi hai lần. Quỹ đạo chuyển động không chứa thời gian. Ảnh chớp sáng của @fig:opening-strobe (a) là một quỹ đạo chuyển động có đánh dấu ở mỗi lần chớp, và các dấu ấy thêm vào một ít thông tin về thời gian. Đồ thị $x$ theo $t$ thêm vào toàn bộ thông tin đó. Chương 2 xét các quỹ đạo chuyển động là đường cong trong mặt phẳng hay trong không gian.
 

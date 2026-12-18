@@ -3,3 +3,4 @@
 '$16.7$': '$16{,}7$'
 '$13.9\,\mathrm{m}$': '$13{,}9\,\mathrm{m}$'
 '$13.8\,\mathrm{m}$': '$13{,}8\,\mathrm{m}$'
+'A velocity graph from 0 to 3.5 seconds. A solid line stays at 13.9 metres per second for 1 second, then falls straight to zero at 2.98 seconds. The rectangle under the flat part is marked 13.9 metres, the triangle under the falling part 13.8 metres. A dashed line for 60 kilometres per hour stays at 16.7 for 1 second and reaches zero at 3.38 seconds.': 'Đồ thị vận tốc từ 0 đến 3,5 giây. Một đường liền nằm ở 13,9 mét trên giây trong 1 giây, rồi giảm thẳng về không lúc 2,98 giây. Hình chữ nhật dưới phần nằm ngang ghi 13,9 mét, tam giác dưới phần đi xuống ghi 13,8 mét. Một đường đứt nét ứng với 60 kilômét trên giờ nằm ở 16,7 trong 1 giây và về không lúc 3,38 giây.'

@@ -1,3 +1,4 @@
 # The labels of figs/M1/m1-01-two-frames.py in Vietnamese.
 '$\text{ground frame}$': '$\text{hệ quy chiếu mặt đất}$'
 '$\text{train frame}$': '$\text{hệ quy chiếu tàu}$'
+'A graph of position against time from 0 to 4 seconds with two straight lines from the origin. The steep line is the position in the frame of the ground and ends at 86 metres. The nearly flat line is the position in the frame of the train and ends at 6 metres.': 'Đồ thị vị trí theo thời gian từ 0 đến 4 giây có hai đường thẳng đi từ gốc tọa độ. Đường dốc là vị trí trong hệ quy chiếu gắn với mặt đất và kết thúc ở 86 mét. Đường gần nằm ngang là vị trí trong hệ quy chiếu gắn với tàu và kết thúc ở 6 mét.'

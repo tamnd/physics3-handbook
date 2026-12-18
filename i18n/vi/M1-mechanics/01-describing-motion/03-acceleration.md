@@ -1,7 +1,7 @@
 ---
 title: Gia tốc
 source: content/M1-mechanics/01-describing-motion/03-acceleration.md
-source_hash: "9aeede48"
+source_hash: "b801606e"
 translator: agent:m1ch01
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ Isaac Newton đã dùng dấu chấm với cùng ý nghĩa. Dấu chấm luôn l
 
 Dấu của $a$ cho biết vận tốc thay đổi theo chiều nào. Nó không cho biết chất điểm nhanh lên hay chậm đi. Một ô tô chuyển động về phía $x$ âm và nhanh dần có vận tốc ngày càng âm hơn, nên gia tốc của nó âm. Tốc độ tăng khi $v$ và $a$ cùng dấu, và giảm khi chúng trái dấu. Để thấy vì sao, hãy lấy đạo hàm của $v^2$, bình phương của tốc độ:
 $$ \frac{\mathrm{d}}{\mathrm{d}t}\,v^2 = 2 v \frac{\mathrm{d}v}{\mathrm{d}t} = 2 v a. $$
-Bình phương của tốc độ tăng khi $v a > 0$ và giảm khi $v a < 0$.
+Bình phương của tốc độ tăng khi $v a > 0$ và giảm khi $v a < 0$. Vậy gia tốc âm không phải lúc nào cũng có nghĩa là vật chậm lại (@mis:negative-means-slowing).
 
 Một [sơ đồ chuyển động]{.idx} cho thấy điều này mà không cần đồ thị. Vẽ chất điểm thành một chấm tại các bước thời gian bằng nhau, với một mũi tên chỉ vận tốc tại mỗi chấm và một mũi tên chỉ gia tốc. Khi các chấm giãn ra, chất điểm nhanh dần; khi chúng dồn lại, nó chậm dần. @fig:motion-maps cho bốn trường hợp, và @fig:sign-of-a vẽ cùng bốn chuyển động đó dưới dạng đồ thị $v$-$t$.
 

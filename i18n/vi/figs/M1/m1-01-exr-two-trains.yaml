@@ -1,2 +1,3 @@
 # The labels of figs/M1/m1-01-exr-two-trains.py in Vietnamese.
 '$10.0\,\mathrm{km}$': '$10{,}0\,\mathrm{km}$'
+'A straight track with station P on the left and station Q on the right, 10.0 kilometres apart. Train A at P has an arrow to the right marked 25 metres per second. Train B at Q has an arrow to the left marked 15 metres per second. An x axis below the track starts at P.': 'Một đường ray thẳng có ga P ở bên trái và ga Q ở bên phải, cách nhau 10,0 kilômét. Tàu A ở P có mũi tên sang phải ghi 25 mét trên giây. Tàu B ở Q có mũi tên sang trái ghi 15 mét trên giây. Một trục x dưới đường ray bắt đầu ở P.'

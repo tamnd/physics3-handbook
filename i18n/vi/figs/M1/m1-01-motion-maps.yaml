@@ -3,3 +3,4 @@
 '(b)~right, slowing down': '(b)~sang phải, chậm dần'
 '(c)~left, speeding up': '(c)~sang trái, nhanh dần'
 '(d)~left, slowing down': '(d)~sang trái, chậm dần'
+'Four rows of dots, each with arrows above the dots and one black arrow below. In the first row the dots move right with growing gaps; the coloured velocity arrows point right and grow, and the black acceleration arrow points right. In the second the dots move right with shrinking gaps and the acceleration points left. The third and fourth rows are the mirror images.': 'Bốn hàng chấm, mỗi hàng có các mũi tên phía trên các chấm và một mũi tên đen phía dưới. Ở hàng thứ nhất, các chấm đi sang phải với khoảng cách tăng dần; các mũi tên vận tốc màu hướng sang phải và dài dần, mũi tên gia tốc đen hướng sang phải. Ở hàng thứ hai, các chấm đi sang phải với khoảng cách giảm dần và gia tốc hướng sang trái. Hàng thứ ba và thứ tư là ảnh đối xứng của hai hàng đầu.'

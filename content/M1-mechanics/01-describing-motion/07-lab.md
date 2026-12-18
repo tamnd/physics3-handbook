@@ -1,0 +1,73 @@
+---
+title: "Lab: a lift and a falling ball"
+---
+
+This section has two home labs. In the first you ride a lift with your phone, and you find the height of the ride in two ways, from the accelerometer and from the barometer. It puts @sec:sensor-data to work. In the second you time falls from five heights by sound, and you find $g$ with its uncertainty, as in @sec:measuring-g. Each lab takes about an hour, with the analysis. Write the report of each lab as @sec:measuring-g does: a value, its uncertainty, a check of the pattern of the data, and a comparison with an independent value.
+
+::: lab lab:lift-height (The height of a lift ride) {kind=home kit=phone}
+The goal is to find the height of a lift ride from the acceleration and from the air pressure, and to compare the two with the height that you count from the storeys.
+
+You need a phone with phyphox, a lift that goes up at least five storeys, and a tape measure. Most phones have a barometer. If yours has none, record the acceleration only, and compare with the storeys.
+
+::: safety
+Use only a lift in normal service, in a building where you may ride it. Do not hold the doors open and do not touch the alarm or the stop button. Put the phone on the floor away from the doors, and keep your hands out of the gap at the door. Let other people use the lift first.
+:::
+
+First learn what the sensor reads. Put the phone flat on a table, screen up, and open the phyphox experiment "Acceleration with g". The $z$ axis points out of the screen. It reads about $9.8\ \mathrm{m/s^2}$, but the phone does not move. Now hold the phone loosely over a cushion and let it fall 20 cm. During the fall the reading is close to zero. The accelerometer measures the push of the table or of your hand on the phone, divided by its mass, and not the acceleration. Chapter 4 explains why. For a phone that lies flat on a floor that moves up and down, the reading is $R = g + a$, with $a$ the upward acceleration of the floor. So $a = R - R_0$, where $R_0$ is the reading at rest. The subtraction also removes the offset of the sensor.
+
+Do these steps:
+
+1. Open the phyphox experiment "Elevator". It records the acceleration along $z$ and the pressure of the air. Some versions show the acceleration without $g$, and then $R_0$ is close to zero instead of $9.8\ \mathrm{m/s^2}$. The analysis is the same, because you subtract $R_0$.
+2. In the lift, put the phone flat on the floor, screen up, away from the doors. Start the recording, and keep still.
+3. Wait 5 s with the doors closed. Then press the button of a floor at least five storeys up. Wait 5 s after the lift stops, and stop the recording.
+4. Repeat for the ride down, and do each ride twice.
+5. Count the storeys of the ride. On the stairs, measure the height of one step and count the steps of one storey.
+6. Export the data of each ride as a CSV file to your computer.
+
+@fig:lab-lift-reading shows a record of a ride of 24 m. The reading is above $R_0$ while the lift speeds up, and below $R_0$ while it slows down. Take $R_0$ as the mean of the first 3 s. Then find $v(t)$ from $a = R - R_0$ with the trapezoid rule of @eq:trapezoid, from $v = 0$ at the start. At the end of the ride $v$ must be zero again. Your $v_\text{end}$ is not zero, because $R_0$ is not exact. Treat the error as a constant offset $\delta a = v_\text{end}/T$, where $T$ is the time of the record, and subtract $\delta a\,t$ from each $v$. Integrate $v$ again to get the height. For the barometer, use the rule of @sec:barometer: a fall of the pressure by 1 hPa is a rise of $1/(\rho g) \times 100\ \mathrm{Pa} = 8.5\ \mathrm{m}$.
+
+::: figure fig:lab-lift-reading {fig=m1-01-lab-lift-reading width=0.85}
+A simulated record of a ride up 24 m. Top: the reading of the accelerometer along $z$. At rest it is $R_0 = 9.83\ \mathrm{m/s^2}$ (dashed). It is $1.0\ \mathrm{m/s^2}$ above $R_0$ for 1.5 s while the lift speeds up, and $1.0\ \mathrm{m/s^2}$ below $R_0$ while it slows down. Bottom: the pressure, which falls by 2.83 hPa during the ride.
+:::
+
+Give each height with its uncertainty, and answer these questions. Do the accelerometer and the barometer agree within their uncertainties? What was your $v_\text{end}$ before the correction, and what offset $\delta a$ does it give? Without the correction, how far would the height be wrong after the ride, by @eq:drift? What is the top speed of the lift? On the ride down, which part of the record is above $R_0$, and why?
+:::
+
+::: lab lab:free-fall-g (g from the sound of a fall) {kind=home kit=phone}
+The goal is to measure $g$ to about 1 percent, with its uncertainty, and to compare it with the value at your place.
+
+You need a phone with phyphox, a steel ball or a glass marble, a ruler, a tape measure, a wooden board for the ball to land on, and some books.
+
+::: safety
+Drop the ball only onto the board on the floor, and keep the floor around it clear. Do not climb on a chair or a table to make a high drop: use a shelf or a counter that you can reach from the floor. Pick up the ball after each drop, so that nobody steps on it, and keep marbles away from small children.
+:::
+
+The phyphox experiment "Acoustic stopwatch" starts its clock at the first loud sound and stops it at the next one. Set the threshold above the noise of the room and below the sound of a hit. Set the least delay to 0.1 s, so that the echo of the first sound does not stop the clock. Test it with two claps.
+
+Do these steps:
+
+1. Choose five heights between 0.4 m and 1.5 m, for example a table, a kitchen counter, a shelf, and a box under the line of the fall for the short drops.
+2. Build the release of @fig:lab-fall-setup. Lay the ruler flat with 5 cm of it over the edge, and hold it down on the table with one hand. Put the ball on the free end; a small ring of tape stops it from rolling.
+3. Put the board under the ball. Measure $H$ from the bottom of the ball to the board, to 2 mm.
+4. Put the phone on a pile of books beside the line of the fall, at about half of $H$ and less than 0.5 m from the line.
+5. Hit the free end of the ruler sideways with a quick, hard stroke of your other hand. The click of the hit starts the clock and the landing stops it. Write down $t$.
+6. Do five drops from each height. Do the drop again if the ball touches the ruler or the board slides.
+
+::: figure fig:lab-fall-setup {fig=m1-01-lab-fall-setup width=0.7}
+The setup of the free-fall lab. A ruler lies on the table and sticks out over the edge, with the ball on its end. A quick hit moves the ruler out from under the ball, and the ball falls a height $H$ onto a board. The phone lies beside the line of the fall, at about half the height, so that the two sounds travel the same distance to it.
+:::
+
+Why half the height? Sound moves at about $343\ \mathrm{m/s}$. With the phone on the floor, the click needs $H/(343\ \mathrm{m/s})$ more time to reach the phone than the landing, and each $t$ is short by 2.9 ms for each metre of $H$. For $H = 1\ \mathrm{m}$ that makes $g$ about 1.3 percent too high. At half the height the two sounds travel about the same distance, and the delays cancel. @fig:lab-sound-record shows the sound of one drop from 1.00 m.
+
+::: figure fig:lab-sound-record {fig=m1-01-lab-sound-record width=0.8}
+What the microphone hears in one drop from 1.00 m, simulated. The hit of the ruler and the landing of the ball make two short loud bursts. The clock starts when the sound first rises above the threshold (dashed) and stops at the next burst, 0.452 s later.
+:::
+
+A constant error of the time remains. The ruler takes a few milliseconds to leave the ball, and the clock starts at the click. Call this error $\tau$, the same in each drop. Then $H = \tfrac12 g (t - \tau)^2$, so that
+$$ t = \sqrt{\frac{2}{g}}\,\sqrt{H} + \tau. $$
+The mean time $t$ is a straight line in $\sqrt{H}$, with slope $\beta = \sqrt{2/g}$ and intercept $\tau$. A constant error of the time moves the line, but it does not change its slope. Plot the mean $t$ of each height against $\sqrt{H}$, with the standard uncertainty of each mean as an error bar. Fit a straight line, and find $g = 2/\beta^2$. The slope is squared, so $\delta g / g = 2\,\delta\beta / \beta$. Then fit $H$ against $t^2$, as in @sec:measuring-g, and compare the two values of $g$.
+
+For the value at your place, use the formula of @moritz2000. At a latitude $\varphi$ and a height $h$ in metres, it gives $g = 9.780327\,(1 + 0.0053024 \sin^2\varphi - 0.0000058 \sin^2 2\varphi) - 3.086 \times 10^{-6}\,h$ in $\mathrm{m/s^2}$. In Hanoi, at a latitude of 21.0 degrees and a height of 15 m, it gives $9.787\ \mathrm{m/s^2}$. There a drop from 1.00 m lasts 0.452 s.
+
+Give your $g$ with its uncertainty, and answer these questions. Does it agree with the local value? Is your $\tau$ larger than zero, and is it a few milliseconds? Do the residuals of the fit look random, or do they grow with $H$? Which height gives the largest spread of the five times, and why?
+:::

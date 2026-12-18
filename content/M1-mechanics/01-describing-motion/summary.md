@@ -8,9 +8,12 @@ title: Summary
 - **Motion from acceleration.** $v(t) = v(0) + \int_0^t a\,\mathrm{d}t'$ and $x(t) = x(0) + \int_0^t v\,\mathrm{d}t'$. The displacement is the area under the $v$-$t$ graph, with the area below the axis taken as negative. The two starting values come from outside the record.
 - **Constant acceleration.** $v = v_0 + a t$, $x = x_0 + v_0 t + \tfrac12 a t^2$ and $v^2 = v_0^2 + 2a(x - x_0)$. They hold only while $a$ is constant.
 - **Free fall.** With the $y$ axis up, $a_y = -g$ for every body, as long as the force of the air is small against the weight. Near the ground $g$ is between $9.78$ and $9.83\ \mathrm{m/s^2}$. A fall from rest through a height $h$ takes $\sqrt{2h/g}$ and ends at the speed $\sqrt{2gh}$. At the top of a throw, $v = 0$ and $a = -g$.
+- **The opening pattern.** The gaps of @fig:opening-strobe grow by $g\,\Delta t^2 = 2.45\ \mathrm{cm}$ in each flash interval, because the second difference of $d = \tfrac12 g t^2$ is $g$ (@sec:rate-of-change-of-velocity). Equal growth of the gaps means a constant acceleration.
 - **Dimensions and estimates.** Each term of an equation has the same dimensions. Dimensions give the form of a result, such as $t = C\sqrt{h/g}$, but not the number $C$. An estimate uses round inputs that it states, and gives one or two significant figures.
 - **Uncertainty.** A measured value has a standard uncertainty, given with one or two significant figures, as $g = 9.8 \pm 0.4\ \mathrm{m/s^2}$. For a product of powers the relative uncertainties add in squares, each multiplied by its power: for $g = 2H/t^2$, $\delta g/g = \sqrt{(\delta H/H)^2 + (2\,\delta t/t)^2}$.
 - **Numbers from a sensor.** A derivative of sampled data makes the noise larger, as $1/\Delta t$ for a velocity and $1/\Delta t^2$ for an acceleration. The trapezoid rule integrates samples, and random noise partly cancels in the sum. A constant offset $\delta a$ gives a position error $\tfrac12\,\delta a\,t^2$ that grows without limit.
+- **What a phone measures.** The accelerometer reads $R = g + a$ along an upward axis: $9.8\ \mathrm{m/s^2}$ at rest and zero in free fall. The acceleration is $a = R - R_0$, with $R_0$ the reading at rest. In a lift the accelerometer and the barometer give the same height when you set the velocity to zero at each stop.
+- **Common mistakes.** The acceleration can point against the motion. A velocity of zero does not mean an acceleration of zero. A negative acceleration does not mean slowing down. An $x$-$t$ graph is not a picture of the path. Two bodies at one place can have different speeds.
 
 ## Symbols
 
@@ -32,3 +35,4 @@ title: Summary
 | $\delta g$ | standard uncertainty of $g$ | $\mathrm{m/s^2}$ |
 | $\delta a$ | offset of an acceleration sensor | $\mathrm{m/s^2}$ |
 | $f$ | sample rate | Hz |
+| $R$, $R_0$ | reading of a phone accelerometer; its value at rest | $\mathrm{m/s^2}$ |

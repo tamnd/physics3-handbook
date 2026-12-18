@@ -38,7 +38,7 @@ Isaac Newton used a dot in the same sense. A dot always means a derivative with 
 
 The sign of $a$ says in which direction the velocity changes. It does not say whether the particle speeds up. A car that moves toward negative $x$ and speeds up has a velocity that becomes more negative, so its acceleration is negative. The speed grows when $v$ and $a$ have the same sign, and falls when they have opposite signs. To see why, take the derivative of $v^2$, the square of the speed:
 $$ \frac{\mathrm{d}}{\mathrm{d}t}\,v^2 = 2 v \frac{\mathrm{d}v}{\mathrm{d}t} = 2 v a. $$
-The square of the speed grows when $v a > 0$ and falls when $v a < 0$.
+The square of the speed grows when $v a > 0$ and falls when $v a < 0$. So a negative acceleration does not always mean slowing down (@mis:negative-means-slowing).
 
 A [motion map]{.idx} shows this without a graph. Draw the particle as a dot at equal time steps, with an arrow for the velocity at each dot and one arrow for the acceleration. When the dots spread out the particle speeds up, and when they crowd together it slows down. @fig:motion-maps shows four cases, and @fig:sign-of-a draws the same four motions as $v$-$t$ graphs.
 
