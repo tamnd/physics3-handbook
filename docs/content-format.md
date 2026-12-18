@@ -190,7 +190,19 @@ Attributes:
 - `sim`: the simulation that the problem uses;
 - `source`: a reference key.
 
-Each problem has an `answer` in `solutions.md`. Levels 1 and 2 have a `solution`, level 3 has a `hint`.
+Each problem has an `answer` in `solutions.md`. Levels 1 and 2 have a `solution`, level 3 has a `hint`:
+
+```markdown
+::: answer exr:mars-period
+About 1.88 years.
+:::
+
+::: solution exr:mars-period
+...
+:::
+```
+
+`phb check` gives S004 for a missing or wrong `level` or `kind`, E005 for a problem with no solution (levels 1 and 2) or no hint (level 3), E005 for a problem with no answer (a warning until phb v0.2.0 is released, then a fault), E002 for a second answer, solution or hint, and E006 for a `sim=` with no folder `sims/<code>/<name>/`.
 
 ### Figures
 
@@ -200,7 +212,9 @@ The measured positions of Mars lie on an ellipse with the Sun at one focus.
 :::
 ```
 
-`fig` names the figure program in `figs/<code>/`. The body is the caption. Each figure has alt text in `alt=`.
+`fig` names the figure program in `figs/<code>/`. The body is the caption.
+
+Each figure has alt text, for readers who cannot see the picture. `phb` takes it from `alt="..."` on the block when it is there, else from `ALT` in the figure program, `@figure(..., alt=ALT)`. Put `ALT` in each new figure program. In a translation, the file of labels of the program, `i18n/<lang>/figs/<code>/<name>.yaml`, translates `ALT` as it translates the other words of the figure: the English text is the key, the translation is the value. A translated page may also put its own `alt="..."` on the block; the structure check (I001) does not compare `alt=`. A figure with no alt text is F006. It is a warning in phb v0.2.0 and becomes a fault when M1 is released (v0.5.0).
 
 ### A statement without Lean
 
