@@ -2,7 +2,8 @@
 title: Acceleration
 ---
 
-The falling ball of @sec:velocity has the velocity $v = g t$. After 0.1 s it falls at 0.98 m/s, after 0.2 s at 1.96 m/s, and its velocity grows by 9.81 m/s in each second. Bolt's velocity grew fast in the first 2 s and then stayed near 12 m/s. A car at a red light has zero velocity, and a moment later it moves. In each case the velocity changes, and the rate of that change is the third quantity of motion.
+<!-- phb:allow U008 9.81 m/s is the growth of the velocity in one second, g times 1 s, not the value of g -->
+The falling ball of @sec:velocity has the velocity $v = g t$. After \qty{0.1}{s} it falls at \qty{0.98}{m/s}, after \qty{0.2}{s} at \qty{1.96}{m/s}, and its velocity grows by \qty{9.81}{m/s} in each second. Bolt's velocity grew fast in the first \qty{2}{s} and then stayed near \qty{12}{m/s}. A car at a red light has zero velocity, and a moment later it moves. In each case the velocity changes, and the rate of that change is the third quantity of motion.
 
 ## Average acceleration and acceleration {#sec:rate-of-change-of-velocity}
 
@@ -12,7 +13,7 @@ $$ \bar a = \frac{\Delta v}{\Delta t} = \frac{v_2 - v_1}{t_2 - t_1}. $$ {#eq:ave
 The SI unit is the metre per second per second, $(\mathrm{m/s})/\mathrm{s} = \mathrm{m/s^2}$.
 :::
 
-A car that goes from rest to 100 km/h in 8.0 s has $\Delta v = 100\ \mathrm{km/h} = 27.8\ \mathrm{m/s}$, and its [average acceleration]{.idx} is $27.8\ \mathrm{m/s} / 8.0\ \mathrm{s} = 3.5\ \mathrm{m/s^2}$. In each second of the run its velocity grows by 3.5 m/s on average. The unit says this in its own words: metres per second, per second.
+A car that goes from rest to \qty{100}{km/h} in \qty{8.0}{s} has $\Delta v = \qty{100}{km/h} = \qty{27.8}{m/s}$, and its [average acceleration]{.idx} is $\qty{27.8}{m/s} / \qty{8.0}{s} = \qty{3.5}{m/s^2}$. In each second of the run its velocity grows by \qty{3.5}{m/s} on average. The unit says this in its own words: metres per second, per second.
 
 At one instant we take the limit, as we did for the velocity.
 
@@ -22,11 +23,11 @@ $$ a(t) = \lim_{\Delta t \to 0} \frac{v(t + \Delta t) - v(t)}{\Delta t} = \frac{
 Its SI unit is $\mathrm{m/s^2}$.
 :::
 
-The acceleration is the slope of the tangent to the $v$-$t$ graph. It is also the second derivative of the position. For the falling ball, $v = g t$ and so $a = g = 9.81\ \mathrm{m/s^2}$ at each instant. Its acceleration is constant.
+The acceleration is the slope of the tangent to the $v$-$t$ graph. It is also the second derivative of the position. For the falling ball, $v = g t$ and so $a = g = \qty{9.81}{m/s^2}$ at each instant. Its acceleration is constant.
 
 Now look again at the gaps in @fig:opening-strobe. Let $d_{n-1}$, $d_n$ and $d_{n+1}$ be three neighbouring positions, a time step $\Delta t$ apart. The two gaps are $d_n - d_{n-1}$ and $d_{n+1} - d_n$. Each gap divided by $\Delta t$ is an average velocity, and the change of these two velocities divided by $\Delta t$ is an average acceleration:
 $$ a \approx \frac{(d_{n+1} - d_n) - (d_n - d_{n-1})}{\Delta t^2} = \frac{d_{n+1} - 2 d_n + d_{n-1}}{\Delta t^2}. $$ {#eq:second-difference}
-For the rule $d = \tfrac12 g t^2$ this [second difference]{.idx} is exactly $g$, for each $n$ and each $\Delta t$ (@chk:acceleration asks you to show it). So each gap is longer than the gap before it by $g\,\Delta t^2 = 9.81\ \mathrm{m/s^2} \times (0.05\ \mathrm{s})^2 = 2.45\ \mathrm{cm}$. This is the pattern of the opening. Equal growth of the gaps means a constant acceleration.
+For the rule $d = \tfrac12 g t^2$ this [second difference]{.idx} is exactly $g$, for each $n$ and each $\Delta t$ (@chk:acceleration asks you to show it). So each gap is longer than the gap before it by $g\,\Delta t^2 = \const{g} \times (\qty{0.05}{s})^2 = \qty{2.45}{cm}$. This is the pattern of the opening. Equal growth of the gaps means a constant acceleration.
 
 ## The dot notation {#sec:dot-notation}
 
@@ -57,38 +58,39 @@ The rule answers the question of the opening. A ball thrown straight up, with th
 Each motion has three graphs: $x$ against $t$, $v$ against $t$ and $a$ against $t$. The slope of the first is the value of the second, and the slope of the second is the value of the third. The acceleration also shows in the shape of the $x$-$t$ graph. Where $a > 0$ the slope of $x$ grows, and the graph bends upward. Where $a < 0$ the graph bends downward. Where $a = 0$ it is straight. @fig:xt-vt-at-stack shows the three graphs of a car on one time axis.
 
 ::: figure fig:xt-vt-at-stack {fig=m1-01-xt-vt-at-stack width=0.85 interactive=xt-vt-at-stack}
-The three graphs of one car on one time axis. The car speeds up from rest at $2.5\ \mathrm{m/s^2}$ for 4 s, runs at 10 m/s for 6 s, and brakes at $-2\ \mathrm{m/s^2}$ for 5 s to a stop. The dashed line is a time cursor at 12 s, where $x = 96\ \mathrm{m}$, $v = 6\ \mathrm{m/s}$ and $a = -2\ \mathrm{m/s^2}$. On the web page you drag the cursor and a car moves on a track above the graphs.
+The three graphs of one car on one time axis. The car speeds up from rest at $\qty{2.5}{m/s^2}$ for \qty{4}{s}, runs at \qty{10}{m/s} for \qty{6}{s}, and brakes at $-\qty{2}{m/s^2}$ for \qty{5}{s} to a stop. The dashed line is a time cursor at \qty{12}{s}, where $x = \qty{96}{m}$, $v = \qty{6}{m/s}$ and $a = -\qty{2}{m/s^2}$. On the web page you drag the cursor and a car moves on a track above the graphs.
 :::
 
-Read the figure from the bottom up. In the first 4 s the acceleration is a constant $2.5\ \mathrm{m/s^2}$. So the velocity rises along a straight line to 10 m/s, and the position curves upward to 20 m. From 4 s to 10 s the acceleration is zero, the velocity is constant and the position rises along a straight line to 80 m. From 10 s to 15 s the acceleration is $-2\ \mathrm{m/s^2}$. The velocity falls along a straight line to zero, and the position curves downward to 105 m and stops there. The $a$-$t$ graph jumps at 4 s and at 10 s. This is a model. A real car changes its acceleration in a fraction of a second, so its graph has steep slopes and no jumps.
+Read the figure from the bottom up. In the first \qty{4}{s} the acceleration is a constant $\qty{2.5}{m/s^2}$. So the velocity rises along a straight line to \qty{10}{m/s}, and the position curves upward to \qty{20}{m}. From \qty{4}{s} to \qty{10}{s} the acceleration is zero, the velocity is constant and the position rises along a straight line to \qty{80}{m}. From \qty{10}{s} to \qty{15}{s} the acceleration is $-\qty{2}{m/s^2}$. The velocity falls along a straight line to zero, and the position curves downward to \qty{105}{m} and stops there. The $a$-$t$ graph jumps at \qty{4}{s} and at \qty{10}{s}. This is a model. A real car changes its acceleration in a fraction of a second, so its graph has steep slopes and no jumps.
 
 ::: example ex:cart-acceleration (The acceleration of the cart)
 Find the acceleration of the cart of @ex:cart, the instant when it is zero, and say when the cart speeds up and when it slows down.
 
-From $v(t) = 0.75\,t^2 - 6\,t + 9$ the acceleration is $a(t) = 1.5\,t - 6$, in $\mathrm{m/s^2}$ with $t$ in seconds. It is zero at $t = 4\ \mathrm{s}$, negative before and positive after.
+<!-- phb:allow U003 the numbers of the model carry the units that the text gives: x in metres and t in seconds -->
+From $v(t) = 0.75\,t^2 - 6\,t + 9$ the acceleration is $a(t) = 1.5\,t - 6$, in $\mathrm{m/s^2}$ with $t$ in seconds. It is zero at $t = \qty{4}{s}$, negative before and positive after.
 
-Compare the signs. From 0 to 2 s, $v > 0$ and $a < 0$: the cart moves forward and slows down. From 2 s to 4 s, $v < 0$ and $a < 0$: it moves backward and speeds up. From 4 s to 6 s, $v < 0$ and $a > 0$: it moves backward and slows down. From 6 s to 8 s both are positive and it speeds up. At 4 s the cart moves backward fastest, at 3 m/s, and the $x$-$t$ graph changes from bending down to bending up. @fig:cart-three-graphs shows the three graphs.
+Compare the signs. From 0 to \qty{2}{s}, $v > 0$ and $a < 0$: the cart moves forward and slows down. From \qty{2}{s} to \qty{4}{s}, $v < 0$ and $a < 0$: it moves backward and speeds up. From \qty{4}{s} to \qty{6}{s}, $v < 0$ and $a > 0$: it moves backward and slows down. From \qty{6}{s} to \qty{8}{s} both are positive and it speeds up. At \qty{4}{s} the cart moves backward fastest, at \qty{3}{m/s}, and the $x$-$t$ graph changes from bending down to bending up. @fig:cart-three-graphs shows the three graphs.
 :::
 
 ::: figure fig:cart-three-graphs {fig=m1-01-cart-three-graphs width=0.85}
-Position, velocity and acceleration of the cart of @ex:cart. The dashed line at 4 s marks $a = 0$. There the velocity has its minimum, $-3\ \mathrm{m/s}$, and the $x$-$t$ graph changes from bending down to bending up.
+Position, velocity and acceleration of the cart of @ex:cart. The dashed line at \qty{4}{s} marks $a = 0$. There the velocity has its minimum, $-\qty{3}{m/s}$, and the $x$-$t$ graph changes from bending down to bending up.
 :::
 
 ## Acceleration from data {#sec:acceleration-from-data}
 
-From Bolt's velocities in @fig:bolt-velocity we can compute his acceleration. Give each average velocity to the middle time of its interval, and take the change of velocity between two neighbouring intervals over the change of their middle times. The first two intervals give $\bar a = (10.10\ \mathrm{m/s} - 5.73\ \mathrm{m/s}) / (2.24\ \mathrm{s} - 0.87\ \mathrm{s}) = 3.2\ \mathrm{m/s^2}$.
+From Bolt's velocities in @fig:bolt-velocity we can compute his acceleration. Give each average velocity to the middle time of its interval, and take the change of velocity between two neighbouring intervals over the change of their middle times. The first two intervals give $\bar a = (\qty{10.10}{m/s} - \qty{5.73}{m/s}) / (\qty{2.24}{s} - \qty{0.87}{s}) = \qty{3.2}{m/s^2}$.
 
-At the start the acceleration is larger. Bolt starts from rest. Take his average velocity over the first 10 m, 5.7 m/s, as his velocity at the middle time, 0.87 s after he leaves the blocks. Then his average acceleration over the first 0.87 s is about $(5.7\ \mathrm{m/s}) / (0.87\ \mathrm{s}) = 6.6\ \mathrm{m/s^2}$. @fig:bolt-acceleration shows all nine values.
+At the start the acceleration is larger. Bolt starts from rest. Take his average velocity over the first \qty{10}{m}, \qty{5.7}{m/s}, as his velocity at the middle time, \qty{0.87}{s} after he leaves the blocks. Then his average acceleration over the first \qty{0.87}{s} is about $(\qty{5.7}{m/s}) / (\qty{0.87}{s}) = \qty{6.6}{m/s^2}$. @fig:bolt-acceleration shows all nine values.
 
 ::: figure fig:bolt-acceleration {fig=m1-01-bolt-acceleration width=0.85}
-Bolt's average acceleration between the middle times of neighbouring 10 m intervals, from @fig:bolt-velocity. The error bars come from the uncertainty of the times. After about 5 s the values scatter about zero, and their error bars, about $0.9\ \mathrm{m/s^2}$, are larger than the values.
+Bolt's average acceleration between the middle times of neighbouring \qty{10}{m} intervals, from @fig:bolt-velocity. The error bars come from the uncertainty of the times. After about \qty{5}{s} the values scatter about zero, and their error bars, about $\qty{0.9}{m/s^2}$, are larger than the values.
 :::
 
-The first is $3.2 \pm 0.3\ \mathrm{m/s^2}$ and the second $1.1 \pm 0.6\ \mathrm{m/s^2}$. After about 5 s the values lie between $-0.2$ and $0.2\ \mathrm{m/s^2}$, with error bars of about $0.9\ \mathrm{m/s^2}$. The two velocities of a difference share one time, so their errors are not independent. If that time is late, the first velocity is too small and the second too large, and the error of the difference is larger than for independent errors. The data cannot tell whether Bolt sped up or slowed down a little near the end. Each difference divides by a short time, and the errors grow at each step. An error of 0.02 s on a time gives about 3 percent on a velocity, and a much larger error on an acceleration. This is a general rule of data. Each derivative of a noisy record is noisier than the record. @sec:sensor-data measures the effect. It also shows the step back, from acceleration to position, where the random noise partly cancels but a constant error grows.
+The first is $3.2 \pm 0.3\ \mathrm{m/s^2}$ and the second $1.1 \pm 0.6\ \mathrm{m/s^2}$. After about \qty{5}{s} the values lie between $-0.2$ and $\qty{0.2}{m/s^2}$, with error bars of about $\qty{0.9}{m/s^2}$. The two velocities of a difference share one time, so their errors are not independent. If that time is late, the first velocity is too small and the second too large, and the error of the difference is larger than for independent errors. The data cannot tell whether Bolt sped up or slowed down a little near the end. Each difference divides by a short time, and the errors grow at each step. An error of \qty{0.02}{s} on a time gives about 3 percent on a velocity, and a much larger error on an acceleration. This is a general rule of data. Each derivative of a noisy record is noisier than the record. @sec:sensor-data measures the effect. It also shows the step back, from acceleration to position, where the random noise partly cancels but a constant error grows.
 
 ::: check chk:acceleration
-1. A train slows from 30 m/s to 18 m/s in 40 s on a straight track. Find its average acceleration.
-2. A particle has $x(t) = 4t - t^2$, with $x$ in metres and $t$ in seconds. Find its acceleration. At $t = 3\ \mathrm{s}$, does it speed up or slow down?
+1. A train slows from \qty{30}{m/s} to \qty{18}{m/s} in \qty{40}{s} on a straight track. Find its average acceleration.
+2. A particle has $x(t) = 4t - t^2$, with $x$ in metres and $t$ in seconds. Find its acceleration. At $t = \qty{3}{s}$, does it speed up or slow down?
 3. Show that the second difference @eq:second-difference of $d = \tfrac12 g t^2$ is exactly $g$ for every $n$ and every $\Delta t$.
-4. A flash lamp fires every 0.10 s at a falling ball. By how much is each gap between images longer than the gap before it?
+4. A flash lamp fires every \qty{0.10}{s} at a falling ball. By how much is each gap between images longer than the gap before it?
 :::

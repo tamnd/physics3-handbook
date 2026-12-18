@@ -1,7 +1,7 @@
 ---
 title: Những sai lầm thường gặp
 source: content/M1-mechanics/01-describing-motion/08-misconceptions.md
-source_hash: "1b9927a6"
+source_hash: "ebeff5e2"
 translator: agent:m1ch01
 reviewed_by: ""
 ---
@@ -33,17 +33,17 @@ Hai ô tô vượt qua nhau. Ở khoảnh khắc đó chúng ở cùng một v�
 :::
 
 ::: figure fig:mis-same-place {fig=m1-01-mis-same-place width=0.8}
-Xe A chạy đều 10 m/s và đi trước 75 m khi xe B bắt đầu chạy từ trạng thái nghỉ với gia tốc $2{,}0\ \mathrm{m/s^2}$. Hai đường cắt nhau ở 15 s, khi B vượt A. Lúc đó B chạy 30 m/s, nhanh gấp ba lần A. Hai tốc độ bằng nhau ở 5 s, nơi tiếp tuyến với đường của B (đứt nét) song song với đường của A, và A đi trước 100 m.
+Xe A chạy đều \qty{10}{m/s} và đi trước \qty{75}{m} khi xe B bắt đầu chạy từ trạng thái nghỉ với gia tốc $\qty{2.0}{m/s^2}$. Hai đường cắt nhau ở \qty{15}{s}, khi B vượt A. Lúc đó B chạy \qty{30}{m/s}, nhanh gấp ba lần A. Hai tốc độ bằng nhau ở \qty{5}{s}, nơi tiếp tuyến với đường của B (đứt nét) song song với đường của A, và A đi trước \qty{100}{m}.
 :::
 
 ::: misconception mis:mean-of-two-speeds (Vận tốc trung bình là trung bình cộng của vận tốc đầu và vận tốc cuối)
-Điều này chỉ đúng khi gia tốc không đổi, lúc đồ thị $v$-$t$ là một đường thẳng. Nói chung, vận tốc trung bình là độ dịch chuyển chia cho thời gian, như ở @sec:average-velocity. Usain Bolt xuất phát từ không và kết thúc 100 m ở khoảng 12 m/s, nhưng vận tốc trung bình của anh là $100/9{,}58\ \mathrm{m/s} = 10{,}4\ \mathrm{m/s}$, không phải 6 m/s.
+Điều này chỉ đúng khi gia tốc không đổi, lúc đồ thị $v$-$t$ là một đường thẳng. Nói chung, vận tốc trung bình là độ dịch chuyển chia cho thời gian, như ở @sec:average-velocity. Usain Bolt xuất phát từ không và kết thúc \qty{100}{m} ở khoảng \qty{12}{m/s}, nhưng vận tốc trung bình của anh là $100/9{,}58\ \mathrm{m/s} = \qty{10.4}{m/s}$, không phải \qty{6}{m/s}.
 :::
 
 ::: misconception mis:heavy-falls-faster (Vật nặng rơi nhanh hơn vật nhẹ)
-Khi không có không khí, mọi vật rơi với cùng một gia tốc $g$, như ở @sec:model-of-free-fall. Một viên bi thép và một viên bi thủy tinh cùng cỡ, thả cùng lúc từ độ cao 1 m, chạm đất cách nhau không quá một mili giây. Khi có không khí, lực cản làm chậm một vật có diện tích lớn và khối lượng nhỏ, như một tờ giấy, như ở @sec:where-air-matters. Hình dạng cũng quan trọng như khối lượng: một tờ giấy và một tờ giấy giống hệt được vo tròn có cùng khối lượng, nhưng cục giấy vo rơi nhanh hơn nhiều. Phép thử: thả một tờ giấy phẳng và một tờ giấy vo tròn cạnh nhau.
+Khi không có không khí, mọi vật rơi với cùng một gia tốc $g$, như ở @sec:model-of-free-fall. Một viên bi thép và một viên bi thủy tinh cùng cỡ, thả cùng lúc từ độ cao \qty{1}{m}, chạm đất cách nhau không quá một mili giây. Khi có không khí, lực cản làm chậm một vật có diện tích lớn và khối lượng nhỏ, như một tờ giấy, như ở @sec:where-air-matters. Hình dạng cũng quan trọng như khối lượng: một tờ giấy và một tờ giấy giống hệt được vo tròn có cùng khối lượng, nhưng cục giấy vo rơi nhanh hơn nhiều. Phép thử: thả một tờ giấy phẳng và một tờ giấy vo tròn cạnh nhau.
 :::
 
 ::: misconception mis:sensor-reads-acceleration (Gia tốc kế của điện thoại đọc gia tốc)
-Một điện thoại nằm yên trên bàn đọc $9{,}8\ \mathrm{m/s^2}$, còn một điện thoại đang rơi tự do đọc không. Cảm biến đo lực đẩy lên điện thoại từ mọi thứ trừ trọng lực, chia cho khối lượng. Để có gia tốc của sàn thang máy, bạn trừ đi số đọc khi đứng yên, như ở @lab:lift-height. Chương 4 giải thích điều này bằng phản lực pháp tuyến.
+Một điện thoại nằm yên trên bàn đọc $\qty{9.8}{m/s^2}$, còn một điện thoại đang rơi tự do đọc không. Cảm biến đo lực đẩy lên điện thoại từ mọi thứ trừ trọng lực, chia cho khối lượng. Để có gia tốc của sàn thang máy, bạn trừ đi số đọc khi đứng yên, như ở @lab:lift-height. Chương 4 giải thích điều này bằng phản lực pháp tuyến.
 :::

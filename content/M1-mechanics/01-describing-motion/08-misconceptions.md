@@ -29,17 +29,17 @@ Two cars pass each other. At that instant they are at the same position, but the
 :::
 
 ::: figure fig:mis-same-place {fig=m1-01-mis-same-place width=0.8}
-Car A moves at a steady 10 m/s and is 75 m ahead when car B starts from rest with an acceleration of $2.0\ \mathrm{m/s^2}$. The lines cross at 15 s, where B passes A. There B moves at 30 m/s, three times as fast as A. The speeds are equal at 5 s, where the tangent to the curve of B (dashed) is parallel to the line of A, and A is 100 m ahead.
+Car A moves at a steady \qty{10}{m/s} and is \qty{75}{m} ahead when car B starts from rest with an acceleration of $\qty{2.0}{m/s^2}$. The lines cross at \qty{15}{s}, where B passes A. There B moves at \qty{30}{m/s}, three times as fast as A. The speeds are equal at \qty{5}{s}, where the tangent to the curve of B (dashed) is parallel to the line of A, and A is \qty{100}{m} ahead.
 :::
 
 ::: misconception mis:mean-of-two-speeds (The average velocity is the mean of the first and the last velocity)
-This is true only for a constant acceleration, where the $v$-$t$ graph is a straight line. In general the average velocity is the displacement divided by the time, as in @sec:average-velocity. Usain Bolt starts at zero and ends the 100 m at about 12 m/s, but his average velocity is $100/9.58\ \mathrm{m/s} = 10.4\ \mathrm{m/s}$, not 6 m/s.
+This is true only for a constant acceleration, where the $v$-$t$ graph is a straight line. In general the average velocity is the displacement divided by the time, as in @sec:average-velocity. Usain Bolt starts at zero and ends the \qty{100}{m} at about \qty{12}{m/s}, but his average velocity is $100/9.58\ \mathrm{m/s} = \qty{10.4}{m/s}$, not \qty{6}{m/s}.
 :::
 
 ::: misconception mis:heavy-falls-faster (A heavy body falls faster than a light one)
-Without air, all bodies fall with the same acceleration $g$, as in @sec:model-of-free-fall. A steel ball and a marble of the same size, dropped together from 1 m, land within a millisecond of each other. With air, the drag force slows a body with a large area and a small mass, such as a sheet of paper, as in @sec:where-air-matters. The shape matters as well as the mass: a sheet of paper and a ball of the same paper have the same mass, and the ball falls much faster. Test: drop a sheet of paper and a crumpled sheet side by side.
+Without air, all bodies fall with the same acceleration $g$, as in @sec:model-of-free-fall. A steel ball and a marble of the same size, dropped together from \qty{1}{m}, land within a millisecond of each other. With air, the drag force slows a body with a large area and a small mass, such as a sheet of paper, as in @sec:where-air-matters. The shape matters as well as the mass: a sheet of paper and a ball of the same paper have the same mass, and the ball falls much faster. Test: drop a sheet of paper and a crumpled sheet side by side.
 :::
 
 ::: misconception mis:sensor-reads-acceleration (The accelerometer of a phone reads the acceleration)
-A phone at rest on a table reads $9.8\ \mathrm{m/s^2}$, and a phone in free fall reads zero. The sensor measures the push on the phone from everything except gravity, divided by the mass. To get the acceleration of the floor of a lift, you subtract the reading at rest, as in @lab:lift-height. Chapter 4 explains this with the normal force.
+A phone at rest on a table reads $\qty{9.8}{m/s^2}$, and a phone in free fall reads zero. The sensor measures the push on the phone from everything except gravity, divided by the mass. To get the acceleration of the floor of a lift, you subtract the reading at rest, as in @lab:lift-height. Chapter 4 explains this with the normal force.
 :::
