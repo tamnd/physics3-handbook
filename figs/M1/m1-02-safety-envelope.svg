@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="305.54pt" height="150.37pt" viewBox="0 0 305.54 150.37">
 <!-- figure m1-02-safety-envelope from figs/M1/m1-02-safety-envelope.py, function envelope; fig:safety-envelope -->
-<metadata id="m3-figure">{"name": "m1-02-safety-envelope", "source": "figs/M1/m1-02-safety-envelope.py", "function": "envelope", "labels": ["fig:safety-envelope"], "sha256": "c91077570486dbc073835d1031cf327b0796ea424788f9d148c8a8ac11502844", "alt": "Many parabolic paths start from one point at the same speed and at angles from 10 to 85 degrees. A thicker dashed parabola lies over all of them and touches each one once: the envelope."}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-safety-envelope", "source": "figs/M1/m1-02-safety-envelope.py", "function": "envelope", "labels": ["fig:safety-envelope"], "sha256": "794870736cf2e5f8efae6b942fdf54207f753b7727e958adccfa9cc1b46222ff", "alt": "Many parabolic paths start from one point at the same speed and at angles from 10 to 85 degrees. A thicker dashed parabola lies over all of them and touches each one once: the envelope."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,3 +1,4 @@
 # The labels of figs/M1/m1-02-components-two-axes.py in Vietnamese.
 '$4.96$': '$4{,}96$'
 '$0.60$': '$0{,}60$'
+'An arrow from the origin to the point (4, 3) is drawn over two sets of axes. Grey dashed lines give its components 4 and 3 on the axes x and y, and its components 4.96 and 0.60 on the axes x'' and y'', which are turned by 30 degrees. The arrow is the same in both.': 'Một mũi tên từ gốc tọa độ đến điểm (4; 3) được vẽ trên hai hệ trục. Các đường nét đứt màu xám cho các thành phần 4 và 3 của nó trên các trục x và y, và các thành phần 4,96 và 0,60 trên các trục x'' và y'', vốn quay đi 30 độ. Mũi tên là như nhau trong cả hai hệ.'

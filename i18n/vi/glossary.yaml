@@ -238,6 +238,27 @@ entries:
     home: M1
     source: university textbooks
     note: of a path
+  - en: terminal speed
+    vi: tốc độ giới hạn
+    home: M1
+    source: university textbooks
+    note: of a body that falls through a fluid
+  - en: drag coefficient
+    vi: hệ số cản
+    home: M1
+    source: university textbooks
+  - en: polar coordinates
+    vi: tọa độ cực
+    home: M1
+    source: university textbooks
+  - en: unit vector
+    vi: vectơ đơn vị
+    home: M1
+    source: university textbooks
+  - en: frequency
+    vi: tần số
+    home: M1
+    source: GDPT 2018
   - en: Galilean transformation
     vi: phép biến đổi Galilei
     home: M1

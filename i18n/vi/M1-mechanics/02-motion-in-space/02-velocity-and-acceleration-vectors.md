@@ -1,7 +1,7 @@
 ---
 title: Vectơ vận tốc và vectơ gia tốc
 source: content/M1-mechanics/02-motion-in-space/02-velocity-and-acceleration-vectors.md
-source_hash: "7ec0928b"
+source_hash: "7c40c0aa"
 translator: agent:m1ch02
 reviewed_by: ""
 ---
@@ -24,6 +24,10 @@ $$ \dot{\mathbf{r}} = \dot{x}\,\hat{\mathbf{x}} + \dot{y}\,\hat{\mathbf{y}} + \d
 
 ::: proof
 Phân thức trong @eq:velocity-vector có các thành phần $(x(t + \Delta t) - x(t))/\Delta t$ và tương tự cho $y$ và $z$, vì các vectơ đơn vị không thay đổi. Một vectơ dần tới một giới hạn khi mỗi thành phần của nó dần tới giới hạn, vì độ dài của hiệu không lớn hơn tổng các độ lớn của hiệu các thành phần. Mỗi phân thức thành phần dần tới đạo hàm $\dot{x}$, $\dot{y}$ hoặc $\dot{z}$.
+:::
+
+::: lean prop:vector-derivative
+Lean kiểm tra mệnh đề này tại một thời điểm $t$. Nếu $x$, $y$ và $z$ có các đạo hàm $\dot x$, $\dot y$ và $\dot z$ tại $t$, thì $\mathbf{r}$ có đạo hàm @eq:derivative-components tại $t$. Ba vectơ chỉ cần cố định. Trong Lean, chúng có thể là ba vectơ cố định bất kỳ của một không gian định chuẩn thực, nên chúng không cần có độ dài 1 hay vuông góc với nhau.
 :::
 
 Vậy $v_x = \dot{x}$, $v_y = \dot{y}$, $v_z = \dot{z}$, và theo cùng cách đó $a_x = \dot{v}_x = \ddot{x}$, v.v. Một chuyển động trong không gian là ba chuyển động trên đường thẳng, mỗi chuyển động dọc theo một trục, và Chương 1 xử lý từng chuyển động đó. Mệnh đề này cần các vectơ đơn vị cố định. Ở @sec:circular-motion, các vectơ đơn vị quay cùng với vật, và khi đó đạo hàm của chúng thêm vào các số hạng mới.
@@ -60,6 +64,10 @@ $$ \mathbf{a} = \frac{\mathrm{d}v}{\mathrm{d}t}\,\hat{\mathbf{t}} + \frac{v^2}{\
 
 ::: proof
 Lấy đạo hàm của $\mathbf{v} = v\,\hat{\mathbf{t}}$ theo quy tắc đạo hàm của tích: $\mathbf{a} = \dot{v}\,\hat{\mathbf{t}} + v\,\dot{\hat{\mathbf{t}}}$. Vectơ $\hat{\mathbf{t}}$ luôn có độ dài 1, nên $\hat{\mathbf{t}} \cdot \hat{\mathbf{t}} = 1$. Đạo hàm của phương trình này là $2\,\hat{\mathbf{t}} \cdot \dot{\hat{\mathbf{t}}} = 0$, nên $\dot{\hat{\mathbf{t}}}$ vuông góc với $\hat{\mathbf{t}}$. Nó hướng về phía trong của khúc cong, dọc theo $\hat{\mathbf{n}}$, vì tiếp tuyến quay về phía đó. Trong thời gian $\mathrm{d}t$, tiếp tuyến quay một góc $\mathrm{d}\psi = \mathrm{d}s/\rho = v\,\mathrm{d}t/\rho$, và một vectơ đơn vị quay một góc nhỏ $\mathrm{d}\psi$ thì thay đổi một mũi tên có độ dài $\mathrm{d}\psi$. Vậy $\lvert\dot{\hat{\mathbf{t}}}\rvert = v/\rho$ và $v\,\dot{\hat{\mathbf{t}}} = (v^2/\rho)\,\hat{\mathbf{n}}$.
+:::
+
+::: lean prop:tangent-normal-acceleration
+Lean kiểm tra bước của quy tắc đạo hàm tích và góc vuông. Nó lấy một vectơ tiếp tuyến $\hat{\mathbf{t}}$ có độ dài 1 tại mọi thời điểm, một tốc độ $v$ có đạo hàm $\dot v$, và sự quay của tiếp tuyến $\dot{\hat{\mathbf{t}}} = (v/\rho)\,\hat{\mathbf{n}}$. Từ đó nó chỉ ra @eq:acceleration-parts và $\hat{\mathbf{t}} \cdot \dot{\hat{\mathbf{t}}} = 0$. Sự quay của tiếp tuyến là một giả thiết trong Lean; chứng minh ở trên suy ra nó từ bán kính cong.
 :::
 
 Phần dọc theo đường đi, $a_\parallel$, làm thay đổi tốc độ. Nó dương khi vật nhanh dần và âm khi vật chậm dần. Phần vuông góc với đường đi, $a_\perp$, làm quay vận tốc. Nó không bao giờ âm, và nó hướng về phía trong của khúc cong. Một vật chuyển động với tốc độ không đổi trên một đường cong có $a_\parallel = 0$ và $a_\perp = v^2/\rho > 0$: nó có gia tốc. Với một đường tròn, $\rho$ là bán kính, và @sec:circular-motion tìm lại $a_\perp = v^2/r$ theo một cách khác.

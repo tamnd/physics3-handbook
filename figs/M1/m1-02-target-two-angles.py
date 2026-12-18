@@ -20,7 +20,7 @@ ROOTS = sorted(math.degrees(math.atan((D + s * math.sqrt(DISC)) / (2 * K))) for 
 assert abs(ROOTS[0] - 41.40) < 0.01 and abs(ROOTS[1] - 71.22) < 0.01
 
 ALT = ("Two paths start at the origin at 15 m/s and pass through a target 12 m away and 5 m up: a low path at "
-       "41 degrees that reaches it just after its highest point, and a high path at 71 degrees that comes down "
+       "41 degrees that reaches it a little after its highest point, and a high path at 71 degrees that comes down "
        "steeply onto it.")
 
 

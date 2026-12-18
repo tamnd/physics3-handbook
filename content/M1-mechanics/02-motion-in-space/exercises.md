@@ -23,6 +23,14 @@ A drone has the position $\mathbf{r}(t) = (1.5\,t^2)\,\hat{\mathbf{x}} + (4.0\,t
 3. Is the drone speeding up or slowing down at $t = 2.0$ s? Use the sign of $\mathbf{a} \cdot \mathbf{v}$.
 :::
 
+::: exercise exr:air-one-percent {level=1 kind=computation}
+A ball has the terminal speed 20 m/s. Under quadratic drag, up to what speed is the acceleration from the air less than 1 percent of $g$? Less than 10 percent?
+:::
+
+::: exercise exr:washing-machine {level=1 kind=computation}
+The drum of a washing machine has a radius of 0.25 m and turns 1400 times per minute when it spins. Find $\omega$ and $T$, the speed of the clothes at the wall of the drum, and their acceleration in units of $g$.
+:::
+
 ::: exercise exr:clear-the-wall {level=2 kind=computation}
 A ball is kicked from the ground at 18 m/s toward a wall 4.0 m high and 20 m away, as in @fig:exr-wall. For which launch angles does the ball pass over the wall? Treat the ball as a point.
 :::
@@ -71,6 +79,34 @@ A firefighter must send water through an open window. She holds the nozzle 1.0 m
 The set-up of @exr:fire-hose, to scale: the nozzle 1.0 m up and 15 m from the wall, and a window whose sill is 10 m up.
 :::
 
+::: exercise exr:hammer-release {level=2 kind=computation}
+In the last turn before the release, the ball of a hammer moves on a circle of radius 2.0 m at 2.2 turns per second. Treat the circle as horizontal. @fig:exr-hammer shows it from above.
+
+1. Seen from above, which path, A, B or C, does the ball follow after the release? Give a reason.
+2. Find the speed and the acceleration of the ball an instant before the release.
+3. What is the acceleration of the ball an instant after the release? Ignore the air.
+:::
+
+::: figure fig:exr-hammer {fig=m1-02-exr-hammer width=0.5}
+The circle of the ball in @exr:hammer-release, seen from above, and three paths that start at the point of release R.
+:::
+
+::: exercise exr:roundabout {level=2 kind=computation}
+A car goes counterclockwise round a roundabout at 12 m/s. Its acceleration has the size 4.0 m/s² and makes the angle 40° with the line from the car to the centre, toward the back of the car, as in @fig:exr-roundabout. Find the radius of the roundabout and the rate $\mathrm{d}v/\mathrm{d}t$ at which the speed changes. Is the car speeding up or slowing down?
+:::
+
+::: figure fig:exr-roundabout {fig=m1-02-exr-roundabout width=0.5}
+The car of @exr:roundabout, with its velocity and its acceleration. The dashed line goes to the centre of the roundabout.
+:::
+
+::: exercise exr:linear-drag-top {level=2 kind=derivation}
+Use @eq:linear-drag-position for a body under linear drag.
+
+1. Show that the greatest height is $y_\text{max} = (v_t/g)\,\bigl(v_{0y} - v_t\ln(1 + v_{0y}/v_t)\bigr)$.
+2. Show that $y_\text{max} \to v_{0y}^2/(2g)$ as $v_t \to \infty$, the result in vacuum.
+3. For $v_{0y} = 10$ m/s and $v_t = 10$ m/s, find the time to the top and $y_\text{max}$, and compare them with the values in vacuum.
+:::
+
 ::: exercise exr:envelope {level=3 kind=derivation}
 The envelope of the paths at one speed, @eq:safety-envelope, is $y = v_0^2/(2g) - gx^2/(2v_0^2)$.
 
@@ -84,4 +120,12 @@ A shot putter releases the shot at the height $h$ above level ground at the spee
 
 1. Show that the range is largest when $\tan\theta = v_0/\sqrt{v_0^2 + 2gh}$, and that the largest range is $(v_0/g)\sqrt{v_0^2 + 2gh}$.
 2. For $v_0 = 13$ m/s and $h = 2.0$ m, find the best angle and the largest range. How much range does a launch at 45° lose?
+:::
+
+::: exercise exr:polar-acceleration {level=2 kind=derivation}
+A body moves in a plane, and $r(t)$ and $\theta(t)$ are its polar coordinates.
+
+1. Differentiate @eq:velocity-polar to show that $\mathbf{a} = (\ddot{r} - r\dot{\theta}^2)\,\hat{\mathbf{r}} + (r\ddot{\theta} + 2\dot{r}\dot{\theta})\,\hat{\boldsymbol{\theta}}$.
+2. Check that this gives @eq:circular-acceleration when $r$ is constant.
+3. A bead slides outward along a straight rod at the constant rate $\dot{r} = u$, and the rod turns in a horizontal plane at the constant angular velocity $\omega$. Find the acceleration of the bead. Explain why it has a part along $\hat{\boldsymbol{\theta}}$, although $\omega$ is constant.
 :::

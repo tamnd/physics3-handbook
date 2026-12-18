@@ -9,6 +9,11 @@ title: Summary
 - On level ground: $t_\text{f} = 2v_0\sin\theta/g$, $R = v_0^2\sin 2\theta/g$ and $y_\text{max} = v_0^2\sin^2\theta/(2g)$. The range is largest at 45°, and $\theta$ and $90^\circ - \theta$ give the same range (@der:projectile-range). From a height, set $y$ to the height of the landing point in @eq:projectile-position.
 - To hit a point, solve the quadratic in $\tan\theta$ (@eq:aim-quadratic): two angles, one, or none. The points that a projectile can reach at the speed $v_0$ lie under the envelope $y = v_0^2/(2g) - gx^2/(2v_0^2)$ (@eq:safety-envelope).
 - Galileo's folio 116v fits $d = A\sqrt{h}$ with a scatter of 1.2 percent, and $A$ is 3 percent below the value for a sphere that rolls without losses (@sec:galileo-folio).
+- Air adds an acceleration opposite to the velocity: $-(g/v_t)\,\mathbf{v}$ for linear drag and $-(g/v_t^2)\,v\,\mathbf{v}$ for quadratic drag, where $v_t$ is the terminal speed (@mod:air-drag). The ratio $(v/v_t)^2$ says when the air matters (@est:when-air-matters).
+- Linear drag keeps the components apart and has an exact solution; the body cannot pass $x = v_{0x}v_t/g$ (@der:linear-drag-path). Quadratic drag couples them and needs a numerical solution. In air the path is not symmetric, the fall takes longer than the rise, and the best angle is below 45° (@sec:best-angle).
+- In plane polar coordinates, $\hat{\mathbf{r}}$ and $\hat{\boldsymbol{\theta}}$ turn with the body: $\dot{\hat{\mathbf{r}}} = \dot{\theta}\,\hat{\boldsymbol{\theta}}$ and $\dot{\hat{\boldsymbol{\theta}}} = -\dot{\theta}\,\hat{\mathbf{r}}$ (@prop:polar-unit-derivatives), and $\mathbf{v} = \dot{r}\,\hat{\mathbf{r}} + r\dot{\theta}\,\hat{\boldsymbol{\theta}}$.
+- In uniform circular motion (@def:uniform-circular-motion) with the angular velocity $\omega$ (@def:angular-velocity), $v = \omega r$, $T = 2\pi/\omega$, and the centripetal acceleration is $\mathbf{a} = -\omega^2\mathbf{r}$, of size $v^2/r$ (@der:centripetal-acceleration). When the speed changes, $\mathbf{a}$ also has the part $\mathrm{d}v/\mathrm{d}t$ along the motion (@eq:circular-acceleration).
+- What Lean checks. physics3-lean checks @prop:vector-derivative, @prop:tangent-normal-acceleration and @der:projectile-range, and it states the model of @mod:projectile. It takes the turn of the tangent, $\dot{\hat{\mathbf{t}}} = (v/\rho)\,\hat{\mathbf{n}}$, as given; this chapter derives it from the radius of curvature.
 
 ## Symbols
 
@@ -26,3 +31,10 @@ title: Summary
 | $\mathbf{g}$, $g$ | acceleration of free fall, its size | m/s² | @sec:projectiles |
 | $v_0$, $\theta$ | launch speed, launch angle above the horizontal | m/s, rad | @sec:projectiles |
 | $t_\text{f}$, $R$, $y_\text{max}$ | time of flight, range, greatest height | s, m, m | @sec:projectiles |
+| $v_t$ | terminal speed | m/s | @sec:projectiles-in-air |
+| $m$, $d$ | mass and diameter of a ball (here $d$ is also Galileo's distance, @sec:galileo-folio) | kg, m | @sec:projectiles-in-air |
+| $C_\mathrm{D}$, $\rho_\text{air}$, $A$ | drag coefficient, density of air, cross-section ($A$ is also the constant of Galileo's fit, @sec:galileo-folio) | 1, kg/m³, m² | @sec:projectiles-in-air |
+| $r$, $\theta$ | plane polar coordinates (here $\theta$ is the polar angle) | m, rad | @sec:circular-motion |
+| $\hat{\mathbf{r}}$, $\hat{\boldsymbol{\theta}}$ | radial and angular unit vectors | 1 | @sec:circular-motion |
+| $\boldsymbol{\omega}$, $\omega$ | angular velocity | rad/s | @sec:circular-motion |
+| $T$, $f$ | period, frequency | s, Hz | @sec:circular-motion |

@@ -1,0 +1,5 @@
+# The labels of figs/M1/m1-02-quadratic-drag-paths.py in Vietnamese.
+'$\text{vacuum}$': '$\text{chân không}$'
+'$v_t = 32.4\ \mathrm{m/s}$': '$v_t = 32{,}4\ \mathrm{m/s}$'
+'$v_t = 8.4\ \mathrm{m/s}$': '$v_t = 8{,}4\ \mathrm{m/s}$'
+'A dashed parabola from the origin lands near 41 m. Three solid paths start in the same direction. The path for a golf ball lands near 32 m, a middle one near 20 m, and the path for a table tennis ball lands near 10 m. A dot marks the top of each; the stronger the drag, the further forward the top and the steeper the fall.': 'Một parabol nét đứt từ gốc tọa độ chạm đất gần 41 m. Ba đường đi nét liền bắt đầu theo cùng hướng. Đường đi của một quả bóng golf chạm đất gần 32 m, một đường ở giữa gần 20 m, và đường đi của một quả bóng bàn chạm đất gần 10 m. Một chấm đánh dấu đỉnh của mỗi đường; lực cản càng mạnh, đỉnh càng dời về phía trước và đoạn rơi càng dốc.'

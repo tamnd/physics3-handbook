@@ -1,0 +1,7 @@
+# The labels of figs/M1/m1-02-best-angle-vs-drag.py in Vietnamese.
+'$\text{quadratic}$': '$\text{bậc hai}$'
+'$\text{linear}$': '$\text{tuyến tính}$'
+'$\text{table tennis}$': '$\text{bóng bàn}$'
+'$\theta_\text{best}\ (^\circ)$': '$\theta_\text{best}\ (^\circ)$'
+'$\text{golf}$': '$\text{golf}$'
+'Two curves start at 45 degrees when there is no drag and fall as the ratio of the launch speed to the terminal speed grows from 0 to 3. The curve for linear drag falls faster, to about 27 degrees; the curve for quadratic drag falls to about 33 degrees. A dotted straight line is tangent to the linear curve at the start. Two dots on the quadratic curve mark a golf ball near 43 degrees and a table tennis ball near 35 degrees.': 'Hai đường cong bắt đầu ở 45 độ khi không có lực cản và đi xuống khi tỉ số giữa tốc độ ném và tốc độ giới hạn tăng từ 0 đến 3. Đường cong của lực cản tuyến tính đi xuống nhanh hơn, đến khoảng 27 độ; đường cong của lực cản bậc hai đi xuống đến khoảng 33 độ. Một đường thẳng chấm chấm tiếp xúc với đường cong tuyến tính ở điểm đầu. Hai chấm trên đường cong bậc hai đánh dấu một quả bóng golf gần 43 độ và một quả bóng bàn gần 35 độ.'

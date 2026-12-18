@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="219.36pt" height="83.77pt" viewBox="0 0 219.36 83.77">
 <!-- figure m1-02-exr-wall from figs/M1/m1-02-exr-wall.py, function wall; fig:exr-wall -->
-<metadata id="m3-figure">{"name": "m1-02-exr-wall", "source": "figs/M1/m1-02-exr-wall.py", "function": "wall", "labels": ["fig:exr-wall"], "sha256": "21c3637794e642d8fbc6e4a5f3d5d79f51219b7cd88004a81ac86151d5c3a89e", "alt": "A ball on the ground at the left, a wall 4.0 m high 20 m to the right, and a dashed path from the ball over the wall at an unknown angle theta."}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-exr-wall", "source": "figs/M1/m1-02-exr-wall.py", "function": "wall", "labels": ["fig:exr-wall"], "sha256": "dc3697d79e9fa696e82b4b801c96a68da0f14cf647e3b09db3b22b047a85c95c", "alt": "A ball on the ground at the left, a wall 4.0 m high 20 m to the right, and a dashed path from the ball over the wall at an unknown angle theta."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
