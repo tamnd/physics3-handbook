@@ -362,7 +362,37 @@ symbols:
     concept: ""
     volume: E1
     local: false
+  - latex: 'B'
+    macro: ""
+    meaning: magnetic field
+    concept: ""
+    volume: E1/02-electric-field
+    local: false
+  - latex: 'U'
+    macro: ""
+    meaning: potential energy
+    concept: ""
+    volume: E1/02-electric-field
+    local: false
   # meanings that hold in one chapter only
+  - latex: 'D'
+    macro: ""
+    meaning: distance from the deflection plates to the screen
+    concept: ""
+    volume: E1/02-electric-field
+    local: true
+  - latex: '\rho_A'
+    macro: ""
+    meaning: mass per unit area of a foil
+    concept: ""
+    volume: E1/02-electric-field
+    local: true
+  - latex: '\tau'
+    macro: ""
+    meaning: torque
+    concept: ""
+    volume: E1/02-electric-field
+    local: true
   - latex: '\sigma'
     macro: ""
     meaning: conductivity
