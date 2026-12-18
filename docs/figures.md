@@ -25,8 +25,8 @@ from phb.figlib import physics as ph
 def block_on_slope(c):
     s = ph.incline(c, base=3.6, angle=25)
     b = ph.block_on(c, s, 2.2)
-    ph.force(c, b.center, (0, -1.4), "m g")
-    ph.force(c, b.center, 1.4 * s.n, "N")
+    ph.force(c, b.center, (0, -1.4), "m g", kind="weight")
+    ph.force(c, b.center, 1.4 * s.n, "N", kind="normal")
 ```
 
 Each helper draws on a canvas in the units of the drawing and computes what it draws from its numbers: the tangent points of a rope on a pulley, the field lines by integration of the field, the fit by weighted least squares, the orbit from Kepler's equation. Use `assert` to check the numbers that the text gives, as the programs of `figs/Z0/` do.
