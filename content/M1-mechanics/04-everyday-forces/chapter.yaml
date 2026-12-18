@@ -1,7 +1,7 @@
 title: Forces of the everyday world
 budget: 38
-concepts: [weight, normal-force, apparent-weight, static-friction, kinetic-friction, coefficient-of-friction, angle-of-repose]
-figures: [m1-04-opening-book-on-slope, m1-04-predict-filters, m1-04-weight-and-normal, m1-04-normal-adjusts, m1-04-lift-scale, m1-04-ex-lift-fbd, m1-04-friction-vs-push, m1-04-friction-area, m1-04-rough-contact, m1-04-repose-angle, m1-04-ex-phone-on-book, m1-04-block-on-slope-fbd, m1-04-slope-components, m1-04-slope-a-vs-angle, m1-04-ex-push-up-slope, m1-04-sledge-angle, m1-04-car-on-hill, m1-04-exr-box-push, m1-04-exr-hold-on-slope, m1-04-exr-braking-car, m1-04-exr-book-on-wall]
+concepts: [weight, normal-force, apparent-weight, static-friction, kinetic-friction, coefficient-of-friction, angle-of-repose, hookes-law, spring-constant, tension, capstan-equation, drag-force, terminal-speed]
+figures: [m1-04-opening-book-on-slope, m1-04-predict-filters, m1-04-weight-and-normal, m1-04-normal-adjusts, m1-04-lift-scale, m1-04-ex-lift-fbd, m1-04-friction-vs-push, m1-04-friction-area, m1-04-rough-contact, m1-04-repose-angle, m1-04-ex-phone-on-book, m1-04-block-on-slope-fbd, m1-04-slope-components, m1-04-slope-a-vs-angle, m1-04-ex-push-up-slope, m1-04-sledge-angle, m1-04-car-on-hill, m1-04-exr-box-push, m1-04-exr-hold-on-slope, m1-04-exr-braking-car, m1-04-exr-book-on-wall, m1-04-hooke-data, m1-04-spring-scale, m1-04-springs-series-parallel, m1-04-ex-springs-series, m1-04-mass-on-spring, m1-04-ideal-rope, m1-04-pulley-systems, m1-04-rope-element, m1-04-capstan-curve, m1-04-ex-boat-post, m1-04-stokes-vs-quadratic, m1-04-reynolds-scale, m1-04-fall-with-drag, m1-04-ex-skydiver-fbd, m1-04-raindrop-vt, m1-04-exr-parallel-springs, m1-04-exr-spring-in-lift, m1-04-exr-rope-over-bar]
 sims: []
 data: []
-sources: [bowden2001, persson2000, hutchings2016, feynman1963, kleppner2014, morin2008]
+sources: [bowden2001, persson2000, hutchings2016, feynman1963, gunn1949, kleppner2014, morin2008]

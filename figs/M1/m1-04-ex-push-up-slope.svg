@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="274.75pt" height="109.06pt" viewBox="0 0 274.75 109.06">
 <!-- figure m1-04-ex-push-up-slope from figs/M1/m1-04-ex-push-up-slope.py, function push_up; fig:ex-push-up-slope -->
-<metadata id="m3-figure">{"name": "m1-04-ex-push-up-slope", "source": "figs/M1/m1-04-ex-push-up-slope.py", "function": "push_up", "labels": ["fig:ex-push-up-slope"], "sha256": "25b0e6594c373a847d31a4075e763921eaea6940076085ad21ff40207488159f", "alt": "Left: a block on a slope at 25 degrees, pushed up the slope by a force F; an arrow shows the velocity up the slope. Right: the free-body diagram with four forces: the push of 40 newtons up the slope, the kinetic friction of 13.3 newtons down the slope, the normal force of 44.5 newtons out of the slope, and the weight of 49.1 newtons straight down."}</metadata>
+<metadata id="m3-figure">{"name": "m1-04-ex-push-up-slope", "source": "figs/M1/m1-04-ex-push-up-slope.py", "function": "push_up", "labels": ["fig:ex-push-up-slope"], "sha256": "1f867f014aaef725a23cbba916559b395343dc2b5cc5b3b58cea8e702156226f", "alt": "Left: a block on a slope at 25 degrees, pushed up the slope by a force F; an arrow shows the velocity up the slope. Right: the free-body diagram with four forces: the push of 40 newtons up the slope, the kinetic friction of 13.3 newtons down the slope, the normal force of 44.5 newtons out of the slope, and the weight of 49.1 newtons straight down."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
-<path d="M 0.33 -2.72 C 0.22 -2.2 0.16 -1.77 0.16 -1.41 C 0.16 -0.28 0.67 0.09 1.14 0.09 C 1.72 0.09 2.8 -0.55 3.28 -2.72 C 3.41 -3.2 3.45 -3.62 3.45 -3.97 C 3.45 -5.11 2.94 -5.52 2.48 -5.52 C 1.75 -5.52 0.77 -4.62 0.33 -2.72 Z M 2.75 -2.84 L 0.94 -2.84 C 1.17 -3.86 1.75 -5.25 2.38 -5.25 C 2.73 -5.25 2.91 -4.75 2.91 -4.08 C 2.91 -3.7 2.84 -3.28 2.75 -2.84 Z M 2.69 -2.58 C 2.42 -1.44 1.81 -0.17 1.23 -0.17 C 0.88 -0.17 0.72 -0.69 0.72 -1.36 C 0.72 -1.73 0.78 -2.16 0.88 -2.58 Z M 2.69 -2.58 "/>
+<path d="M 0.38 -3.06 C 0.23 -2.47 0.17 -1.98 0.17 -1.58 C 0.17 -0.31 0.75 0.11 1.28 0.11 C 1.94 0.11 3.14 -0.62 3.7 -3.06 C 3.83 -3.61 3.88 -4.08 3.88 -4.47 C 3.88 -5.75 3.3 -6.2 2.8 -6.2 C 1.97 -6.2 0.86 -5.19 0.38 -3.06 Z M 3.09 -3.2 L 1.05 -3.2 C 1.31 -4.34 1.97 -5.91 2.67 -5.91 C 3.06 -5.91 3.27 -5.34 3.27 -4.58 C 3.27 -4.17 3.2 -3.69 3.09 -3.2 Z M 3.02 -2.89 C 2.72 -1.61 2.03 -0.2 1.39 -0.2 C 0.98 -0.2 0.81 -0.78 0.81 -1.52 C 0.81 -1.95 0.88 -2.42 0.98 -2.89 Z M 3.02 -2.89 "/>
 </g>
 <g id="glyph-1-0">
 <path d="M 2.16 -1.08 L 2.16 -2.66 L 2.88 -2.66 C 3.48 -2.66 3.66 -2.48 3.69 -2.09 C 3.73 -2.03 4.02 -2.03 4.06 -2.09 C 4.05 -2.41 4.05 -2.67 4.05 -2.88 C 4.05 -3.08 4.05 -3.38 4.06 -3.64 C 4.02 -3.69 3.73 -3.69 3.69 -3.64 C 3.66 -3.14 3.47 -3.06 2.88 -3.06 L 2.16 -3.06 L 2.16 -4.92 C 2.16 -5.14 2.3 -5.36 2.52 -5.36 L 3.31 -5.36 C 3.98 -5.36 4.22 -4.98 4.41 -4.36 C 4.52 -4.34 4.62 -4.36 4.72 -4.41 C 4.69 -4.8 4.62 -5.67 4.61 -5.75 C 4.61 -5.77 4.61 -5.77 4.58 -5.77 C 4.42 -5.75 4.36 -5.73 4.14 -5.73 L 1.5 -5.73 C 1.5 -5.73 0.58 -5.75 0.14 -5.75 C 0.08 -5.7 0.08 -5.5 0.14 -5.45 C 0.75 -5.42 0.91 -5.38 0.91 -4.64 L 0.91 -1.08 C 0.91 -0.34 0.66 -0.31 0.17 -0.28 C 0.08 -0.23 0.08 -0.03 0.17 0.02 C 0.53 0.02 1.19 0 1.53 0 C 1.89 0 2.62 0.02 2.98 0.02 C 3.06 -0.03 3.06 -0.23 2.98 -0.28 C 2.48 -0.31 2.16 -0.34 2.16 -1.08 Z M 2.16 -1.08 "/>
@@ -76,7 +76,7 @@
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 65 -24.63 L 83.91 -15.8 " transform="matrix(0.991, 0, 0, -0.991, -1.049, -3.192)"/>
 <path fill="#1f2328" stroke-width="0.794" stroke="#1f2328" stroke-miterlimit="10" d="M 3.53 0 L 1.32 0.81 L 2.06 0 L 1.31 -0.81 Z M 3.53 0 " transform="matrix(0.898, -0.42, -0.42, -0.898, 80.474, 13.255)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="46.722" y="78.717"/>
+<use xlink:href="#glyph-0-0" x="46.722" y="79.056"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="31.099" y="58.459"/>

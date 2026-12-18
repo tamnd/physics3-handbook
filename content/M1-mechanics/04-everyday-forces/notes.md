@@ -8,9 +8,11 @@ The rules of dry friction were found twice. Leonardo da Vinci tested blocks pull
 
 Why the area does not matter waited until the twentieth century. Frank Philip Bowden and David Tabor measured the electrical conductance across a contact of two metals. They found that the real area of contact is a small part of the apparent area, and that it grows in proportion to the load [@bowden2001]. Their book of 1950 made friction a part of physics and of materials science, not only of engineering tables.
 
+Robert Hooke stated his law in 1678, in a lecture on springs, as a Latin phrase: *ut tensio, sic vis*, "as the stretch, so the force". He had published it two years before as an anagram, so that he could claim it first without giving it away. George Gabriel Stokes found the linear drag on a slow sphere, $3\pi\eta dv$, in 1851, in a paper on the effect of the friction of air on the motion of pendulums. Ross Gunn and Gilbert Kinzer measured the terminal speeds of raindrops in 1949, and their table is still in use [@gunn1949].
+
 ## Where it goes
 
-Chapter 6 asks where the work done against kinetic friction goes, and finds it in the internal energy of the surfaces: friction is the first force of this volume that is not conservative. Chapter 10 uses static friction again, to find the angle at which a ladder slips, and its lab measures that angle. The sections that follow in this chapter add the other contact forces: springs, ropes and drag. At the graduate level, friction becomes a subject of its own, tribology, with the physics of contacts at the scale of atoms and the study of earthquakes as stick-slip on faults [@persson2000].
+Chapter 6 asks where the work done against kinetic friction goes, and finds it in the internal energy of the surfaces: friction is the first force of this volume that is not conservative. Chapter 10 uses static friction again, to find the angle at which a ladder slips, and its lab measures that angle. Chapter 6 finds the energy stored in a stretched spring, $\tfrac12 kx^2$. Volume M2 takes the mass on a spring further, to damped and driven oscillations and to waves. Volume M5, on fluids, is the home of the Reynolds number, and it explains the drag coefficient that this chapter takes from measurement. At the graduate level, friction becomes a subject of its own, tribology, with the physics of contacts at the scale of atoms and the study of earthquakes as stick-slip on faults [@persson2000].
 
 ## Other books
 
@@ -21,3 +23,4 @@ Chapter 6 asks where the work done against kinetic friction goes, and finds it i
 1. A car with a mass twice as large has twice the friction force at its tyres. Does it stop in a shorter distance, a longer one, or the same? What does the answer of @exr:wet-road leave out?
 2. Friction is often described as a force that opposes motion. Find three cases where friction makes a body start to move. What would a better short description be?
 3. Show a friend: put a coin on a book and tilt the book slowly. Read the angle with a phone at the instant the coin slides, five times. How large is the spread of your five angles, and what does it say about the coefficient $\mu_s$ in a table of a textbook?
+4. Wrap a string once around a smooth round pen, hang a small bag of coins from one end and hold the other end. Then wrap it two and three times. How does the force you need change? Does the thickness of the pen matter? Compare with @eq:capstan.

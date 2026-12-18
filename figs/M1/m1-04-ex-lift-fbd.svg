@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="264.56pt" height="158.1pt" viewBox="0 0 264.56 158.1">
 <!-- figure m1-04-ex-lift-fbd from figs/M1/m1-04-ex-lift-fbd.py, function lift; fig:ex-lift-fbd -->
-<metadata id="m3-figure">{"name": "m1-04-ex-lift-fbd", "source": "figs/M1/m1-04-ex-lift-fbd.py", "function": "lift", "labels": ["fig:ex-lift-fbd"], "sha256": "077bccdf05f7303064e95caf0dff35179e406ef02eb7d435a8c8845c5f8cfe3d", "alt": "Left: a lift cage hanging from a cable, with a person standing on a scale inside it. An arrow beside the cage shows the velocity up and a second arrow shows the acceleration down. Right: the free-body diagram of the person: a long arrow down for the weight, 686.7 newtons, and a shorter arrow up for the normal force, 581.7 newtons."}</metadata>
+<metadata id="m3-figure">{"name": "m1-04-ex-lift-fbd", "source": "figs/M1/m1-04-ex-lift-fbd.py", "function": "lift", "labels": ["fig:ex-lift-fbd"], "sha256": "7e0cc27590a2fbd6f6960becc5d5f1b057c15ff166fb8514444470cec1dc0895", "alt": "Left: a lift cage hanging from a cable, with a person standing on a scale inside it. An arrow beside the cage shows the velocity up and a second arrow shows the acceleration down. Right: the free-body diagram of the person: a long arrow down for the weight, 686.7 newtons, and a shorter arrow up for the normal force, 581.7 newtons."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

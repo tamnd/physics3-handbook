@@ -1,0 +1,6 @@
+"$\\text{turns}$": "$\\text{số vòng}$"
+"$\\mu_s = 0.20$": "$\\mu_s = 0{,}20$"
+"$\\mu_s = 0.30$": "$\\mu_s = 0{,}30$"
+"$\\mu_s = 0.50$": "$\\mu_s = 0{,}50$"
+"$6.6$": "$6{,}6$"
+"A graph of the largest ratio of the load to the holding pull, on a logarithmic scale from 1 to 10000, against the number of turns from 0 to 3. Three straight lines start at 1 with no turns: the steepest for a coefficient of 0.50 reaches about 12000 at three turns, the middle one for 0.30 passes 6.6 at one turn and 286 at three turns, and the lowest one for 0.20 reaches about 43 at three turns.": "Đồ thị tỉ số lớn nhất giữa lực của tải và lực giữ, trên thang logarit từ 1 đến 10000, theo số vòng quấn từ 0 đến 3. Ba đường thẳng cùng bắt đầu ở 1 khi chưa quấn vòng nào. Đường dốc nhất ứng với hệ số 0,50 đạt khoảng 12000 ở ba vòng. Đường giữa ứng với 0,30 đi qua 6,6 ở một vòng và 286 ở ba vòng. Đường thấp nhất ứng với 0,20 đạt khoảng 43 ở ba vòng."

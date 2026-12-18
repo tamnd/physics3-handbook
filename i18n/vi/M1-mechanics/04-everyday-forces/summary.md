@@ -1,12 +1,12 @@
 ---
 title: Tóm tắt
 source: content/M1-mechanics/04-everyday-forces/summary.md
-source_hash: "6cca88ed"
+source_hash: 09d0049d
 translator: agent:m1ch04
 reviewed_by: ""
 ---
 
-Phần tóm tắt này bao gồm các Mục 4.1 đến 4.3. Các mục về lò xo, dây, lực cản và chuyển động tròn sẽ bổ sung kết quả của chúng vào đây.
+Phần tóm tắt này bao gồm các Mục 4.1 đến 4.6. Mục về chuyển động tròn sẽ bổ sung kết quả của nó vào đây.
 
 - Trọng lượng của một vật là lực hút của Trái Đất lên vật đó, $\mathbf{F}_g = m\mathbf{g}$ (@eq:weight). Nó là một lực, đo bằng niutơn, không phải khối lượng đo bằng kilôgam. Gần mặt đất, $g$ thay đổi chưa đến 1 phần trăm từ nơi này sang nơi khác.
 - Phản lực pháp tuyến $\mathbf{F}_N$ của một bề mặt là một lực liên kết. Nó hướng ra khỏi bề mặt, không bao giờ âm, và có độ lớn đúng bằng mức mà chuyển động của vật đòi hỏi. Nó chỉ bằng trọng lượng khi vật nằm yên trên mặt nằm ngang và không có lực thẳng đứng nào khác.
@@ -16,6 +16,13 @@ Phần tóm tắt này bao gồm các Mục 4.1 đến 4.3. Các mục về lò 
 - Một vật trên mặt phẳng nghiêng đứng yên chừng nào $\tan\theta \le \mu_s$ (@eq:repose). Góc nghiêng lớn nhất như vậy là góc nghỉ.
 - Trên mặt phẳng nghiêng, chọn các trục dọc theo và vuông góc với mặt nghiêng. Trọng lượng có thành phần $mg\sin\theta$ dọc theo mặt nghiêng và $mg\cos\theta$ ép vào mặt nghiêng (@eq:slope-components). Không có ma sát, $a = g\sin\theta$; có ma sát trượt, $a = g(\sin\theta - \mu_k\cos\theta)$ (@eq:slope-friction). Trong cả hai trường hợp, khối lượng triệt tiêu.
 - Sợi dây kéo chếch lên một góc $\phi$ so với mặt đất nâng bớt một phần trọng lượng. Lực kéo để vật đi đều nhỏ nhất khi $\tan\phi = \mu_k$ (@eq:sledge-best).
+- Định luật Hooke (@mod:hooke): một lò xo bị dời đi một đoạn $x$ khỏi vị trí tự nhiên kéo ngược lại bằng lực $F_x = -kx$ (@eq:hooke), cho tới giới hạn đàn hồi. Khi đủ gần một vị trí cân bằng, mọi lực trơn đều là một lực Hooke.
+- Các lò xo mắc nối tiếp cùng chịu một lực, và $1/k = 1/k_1 + 1/k_2$ (@eq:springs-series). Các lò xo mắc song song có cùng độ giãn, và $k = k_1 + k_2$ (@eq:springs-parallel).
+- Vật gắn với lò xo tuân theo $m\ddot{x} = -kx$, và chuyển động theo $x = A\cos(\omega t - \varphi)$ với $\omega = \sqrt{k/m}$ (@der:oscillator-solution). Chu kì $2\pi\sqrt{m/k}$ không phụ thuộc vào biên độ.
+- Lực căng của dây là lực kéo của phần dây này lên phần dây kế tiếp. Dây lí tưởng (@mod:ideal-rope) có lực căng như nhau tại mọi điểm, và ròng rọc lí tưởng chỉ đổi hướng của nó. Với $n$ đoạn dây trên khối ròng rọc động, lực kéo bằng $W/n$.
+- Một sợi dây quấn quanh cọc giữ được tải tới $F_{T,2}e^{\mu_s\theta}$, theo phương trình tời (@eq:capstan). Mỗi vòng nhân tải lên cùng một thừa số, và bán kính của cọc không ảnh hưởng.
+- Lực cản ngược chiều với vận tốc so với chất lưu. Nó là bậc nhất, $F_D = bv$, với vật nhỏ chuyển động chậm, và bậc hai, $F_D = \tfrac12 C_\mathrm{D}\rho A v^2$, với vật lớn chuyển động nhanh (@mod:drag). Số Reynolds $\rho v d/\eta$ cho biết định luật nào áp dụng.
+- Một vật đang rơi tiến dần tới tốc độ giới hạn, tại đó lực cản bằng trọng lượng; với lực cản bậc hai $v_t = \sqrt{2mg/(C_\mathrm{D}\rho A)}$ (@eq:terminal-speed). Khi rơi không vận tốc đầu, $v = v_t\tanh(gt/v_t)$ (@eq:fall-tanh), nên sau vài lần $v_t/g$ vật rơi với tốc độ $v_t$.
 
 ## Kí hiệu
 
@@ -31,3 +38,9 @@ Phần tóm tắt này bao gồm các Mục 4.1 đến 4.3. Các mục về lò 
 | $\mu_s$ | hệ số ma sát nghỉ | @sec:friction |
 | $\mu_k$ | hệ số ma sát trượt | @sec:friction |
 | $\theta$ | một góc; ở đây là góc nghiêng của mặt phẳng nghiêng so với phương ngang | @sec:slopes |
+| $k$ | độ cứng của lò xo | @sec:springs |
+| $F_T$ | lực căng; $T$ vẫn dành cho chu kì | @sec:tension |
+| $\mathbf{F}_D$ | lực cản; bậc nhất $bv$, bậc hai $\tfrac12 C_\mathrm{D}\rho A v^2$ | @sec:drag |
+| $C_\mathrm{D}$ | hệ số cản | @sec:drag |
+| $\rho$ | khối lượng riêng | @sec:drag |
+| $v_t$ | tốc độ giới hạn | @sec:drag |
