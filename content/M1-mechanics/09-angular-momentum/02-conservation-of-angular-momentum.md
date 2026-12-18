@@ -47,13 +47,13 @@ The first term is the **orbital angular momentum**: the angular momentum of a si
 The angular momentum of the Earth about the Sun is the sum of two parts. The orbital part $\mathbf{R}_\mathrm{cm}\times M\mathbf{v}_\mathrm{cm}$ comes from the motion of the centre of the Earth round the Sun. The spin part $\mathbf{L}_{\text{cm}}$ comes from the turning of the Earth about its axis, which is tilted by $23.4^\circ$. The arrows are not to scale: the orbital part is $4.5\times10^{6}$ times larger.
 :::
 
-The spin part has its own theorem. Exercise @exr:cm-torque-derivation asks you to show that
+The spin part has its own theorem. @exr:cm-torque-derivation asks you to show that
 $$ \frac{\mathrm{d}\mathbf{L}_{\text{cm}}}{\mathrm{d}t} = \boldsymbol{\tau}_{\text{cm}}^{\text{ext}} , $$ {#eq:torque-l-cm}
 where the torque is taken about the centre of mass, even when the centre of mass accelerates. So a thrown body can be split into two easy problems. The centre of mass moves as one particle under the net external force (@der:cm-motion), and the spin changes only under the torque about the centre of mass. Gravity in a uniform field acts as if at the centre of mass and gives no torque about it. A diver, a cat or a thrown hammer keeps its spin angular momentum from the moment it leaves the ground to the moment it lands.
 
 ## A rigid body on a fixed axis
 
-Chapter 8 describes the turning of a rigid body about a fixed axis with the [[angular-velocity>]] $\omega$ and the [[moment-of-inertia>]] $I$. Take the axis as the $z$ axis. Particle $i$ is at the distance $d_i$ from the axis and moves on a circle with the speed $d_i\omega$, at right angles to the radius of the circle. Its angular momentum about the axis is $m_i d_i^2\omega$. Add over the particles:
+Chapter 8 describes the turning of a rigid body about a fixed axis with the [[angular-velocity>]] $\omega$ and the [[moment-of-inertia]] $I$. Take the axis as the $z$ axis. Particle $i$ is at the distance $d_i$ from the axis and moves on a circle with the speed $d_i\omega$, at right angles to the radius of the circle. Its angular momentum about the axis is $m_i d_i^2\omega$. Add over the particles:
 $$ L_z = \left(\sum_i m_i d_i^2\right)\omega = I\omega . $$ {#eq:l-i-omega}
 With @eq:torque-angular-momentum-system, $\tau_z^{\text{ext}} = \mathrm{d}L_z/\mathrm{d}t = I\,\mathrm{d}\omega/\mathrm{d}t$ when $I$ is constant. This is the law of turning of Chapter 8, now derived from the second law of the particles. @eq:l-i-omega gives only the $z$ part of $\mathbf{L}$. For a body that is symmetric about its axis, such as a wheel or a disc, the other parts are zero and $\mathbf{L} = I\boldsymbol{\omega}$. Section 9.5 shows a body for which they are not zero.
 

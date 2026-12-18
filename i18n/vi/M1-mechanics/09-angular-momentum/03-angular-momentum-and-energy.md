@@ -1,7 +1,7 @@
 ---
 title: Mômen động lượng và năng lượng
 source: content/M1-mechanics/09-angular-momentum/03-angular-momentum-and-energy.md
-source_hash: "3f272c4d"
+source_hash: "adb3cb5b"
 translator: agent:m1ch09
 reviewed_by: ""
 ---

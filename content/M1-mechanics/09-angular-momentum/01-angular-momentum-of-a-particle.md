@@ -20,7 +20,7 @@ Its SI unit is $\mathrm{kg\,m^2/s}$.
 
 The cross product (math3:A1, Chapter 1) gives $\mathbf{L}$ a size and a direction. Its size is
 $$ L = r p \sin\phi = r_\perp\, p , $$ {#eq:l-lever-arm}
-where $\phi$ is the angle between $\mathbf{r}$ and $\mathbf{p}$. The length $r_\perp = r\sin\phi$ is the [[lever-arm>]] of the momentum: the distance from $O$ to the line along which the particle moves. It is the same lever arm as that of a force in Chapter 8, with the momentum in the place of the force. Curl the fingers of your right hand from $\mathbf{r}$ to $\mathbf{p}$. Your thumb then points along $\mathbf{L}$, at right angles to both. A particle that goes round $O$ counterclockwise, seen from above, has $\mathbf{L}$ up.
+where $\phi$ is the angle between $\mathbf{r}$ and $\mathbf{p}$. The length $r_\perp = r\sin\phi$ is the [[lever-arm]] of the momentum: the distance from $O$ to the line along which the particle moves. It is the same lever arm as that of a force in Chapter 8, with the momentum in the place of the force. Curl the fingers of your right hand from $\mathbf{r}$ to $\mathbf{p}$. Your thumb then points along $\mathbf{L}$, at right angles to both. A particle that goes round $O$ counterclockwise, seen from above, has $\mathbf{L}$ up.
 
 The definition always names a point. The angular momentum about one point is not the same as the angular momentum about another point. When the particle moves in the $x$-$y$ plane, $\mathbf{r} = (x, y, 0)$ and $\mathbf{p} = (p_x, p_y, 0)$. Then $\mathbf{L}$ has only a $z$ part:
 $$ L_z = x\,p_y - y\,p_x . $$ {#eq:l-plane}
@@ -58,7 +58,7 @@ The Earth goes round counterclockwise when you look down on the plane of the orb
 
 ## Torque changes the angular momentum
 
-Chapter 5 showed that a force changes the momentum, $\mathrm{d}\mathbf{p}/\mathrm{d}t = \mathbf{F}$. Chapter 8 defined the [[torque>]] of a force $\mathbf{F}$ that acts at the point $\mathbf{r}$ about $O$: $\boldsymbol{\tau} = \mathbf{r}\times\mathbf{F}$. The torque changes the angular momentum in the same way.
+Chapter 5 showed that a force changes the momentum, $\mathrm{d}\mathbf{p}/\mathrm{d}t = \mathbf{F}$. Chapter 8 defined the [[torque]] of a force $\mathbf{F}$ that acts at the point $\mathbf{r}$ about $O$: $\boldsymbol{\tau} = \mathbf{r}\times\mathbf{F}$. The torque changes the angular momentum in the same way.
 
 ::: derivation der:torque-angular-momentum (The rate of change of angular momentum)
 A particle of mass $m$ moves in an inertial frame under the net force $\mathbf{F}$. Take its angular momentum about a point $O$ that is at rest in the frame, $\mathbf{L} = \mathbf{r}\times m\mathbf{v}$. Differentiate with the product rule for the cross product (math3:N2, Chapter 3). The rule keeps the order of the factors, because $\mathbf{a}\times\mathbf{b} = -\mathbf{b}\times\mathbf{a}$:

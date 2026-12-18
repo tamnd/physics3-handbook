@@ -1,7 +1,7 @@
 ---
 title: Mômen động lượng của một hạt
 source: content/M1-mechanics/09-angular-momentum/01-angular-momentum-of-a-particle.md
-source_hash: "e96c787d"
+source_hash: "f104680b"
 translator: agent:m1ch09
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ $$ \mathbf{L} = \mathbf{r}\times\mathbf{p} = m\,\mathbf{r}\times\mathbf{v} . $$ 
 
 Tích có hướng (math3:A1, Chương 1) cho $\mathbf{L}$ một độ lớn và một hướng. Độ lớn của nó là
 $$ L = r p \sin\phi = r_\perp\, p , $$ {#eq:l-lever-arm}
-trong đó $\phi$ là góc giữa $\mathbf{r}$ và $\mathbf{p}$. Độ dài $r_\perp = r\sin\phi$ là [[lever-arm>|cánh tay đòn]] của động lượng: khoảng cách từ $O$ đến đường thẳng mà hạt chuyển động trên đó. Đó cũng là cánh tay đòn của lực ở Chương 8, chỉ khác là động lượng thay cho lực. Khum các ngón tay phải từ $\mathbf{r}$ sang $\mathbf{p}$. Khi đó ngón cái chỉ hướng của $\mathbf{L}$, vuông góc với cả hai vectơ. Một hạt đi quanh $O$ ngược chiều kim đồng hồ khi nhìn từ trên xuống thì có $\mathbf{L}$ hướng lên.
+trong đó $\phi$ là góc giữa $\mathbf{r}$ và $\mathbf{p}$. Độ dài $r_\perp = r\sin\phi$ là [[lever-arm|cánh tay đòn]] của động lượng: khoảng cách từ $O$ đến đường thẳng mà hạt chuyển động trên đó. Đó cũng là cánh tay đòn của lực ở Chương 8, chỉ khác là động lượng thay cho lực. Khum các ngón tay phải từ $\mathbf{r}$ sang $\mathbf{p}$. Khi đó ngón cái chỉ hướng của $\mathbf{L}$, vuông góc với cả hai vectơ. Một hạt đi quanh $O$ ngược chiều kim đồng hồ khi nhìn từ trên xuống thì có $\mathbf{L}$ hướng lên.
 
 Định nghĩa luôn gắn với một điểm. Mômen động lượng đối với điểm này khác với mômen động lượng đối với điểm khác. Khi hạt chuyển động trong mặt phẳng $x$-$y$, $\mathbf{r} = (x, y, 0)$ và $\mathbf{p} = (p_x, p_y, 0)$. Khi đó $\mathbf{L}$ chỉ có thành phần $z$:
 $$ L_z = x\,p_y - y\,p_x . $$ {#eq:l-plane}
@@ -62,7 +62,7 @@ Nhìn xuống mặt phẳng quỹ đạo từ phía bắc, Trái Đất chuyển
 
 ## Mômen lực làm thay đổi mômen động lượng
 
-Chương 5 đã chỉ ra rằng lực làm thay đổi động lượng, $\mathrm{d}\mathbf{p}/\mathrm{d}t = \mathbf{F}$. Chương 8 đã định nghĩa [[torque>|mômen lực]] của một lực $\mathbf{F}$ tác dụng tại điểm $\mathbf{r}$ đối với $O$: $\boldsymbol{\tau} = \mathbf{r}\times\mathbf{F}$. Mômen lực làm thay đổi mômen động lượng theo cùng một cách.
+Chương 5 đã chỉ ra rằng lực làm thay đổi động lượng, $\mathrm{d}\mathbf{p}/\mathrm{d}t = \mathbf{F}$. Chương 8 đã định nghĩa [[torque|mômen lực]] của một lực $\mathbf{F}$ tác dụng tại điểm $\mathbf{r}$ đối với $O$: $\boldsymbol{\tau} = \mathbf{r}\times\mathbf{F}$. Mômen lực làm thay đổi mômen động lượng theo cùng một cách.
 
 ::: derivation der:torque-angular-momentum (Tốc độ biến thiên của mômen động lượng)
 Một hạt khối lượng $m$ chuyển động trong một hệ quy chiếu quán tính dưới tác dụng của hợp lực $\mathbf{F}$. Xét mômen động lượng của nó đối với một điểm $O$ đứng yên trong hệ quy chiếu, $\mathbf{L} = \mathbf{r}\times m\mathbf{v}$. Lấy đạo hàm theo quy tắc đạo hàm của tích có hướng (math3:N2, Chương 3). Quy tắc này giữ nguyên thứ tự các thừa số, vì $\mathbf{a}\times\mathbf{b} = -\mathbf{b}\times\mathbf{a}$:

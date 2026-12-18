@@ -50,7 +50,7 @@ The kinetic energy is $\tfrac12mv^2 = \qty{800}{J}$ before and $\tfrac12(I_{\tex
 *Check.* The momentum is not conserved: it is $mv = \qty{4.0}{kg m/s}$ before. After the hit the centre of mass of the door moves at $\tfrac12\ell\omega = \qty{0.27}{m/s}$, which gives $\qty{5.3}{kg m/s}$. The hinge gave the difference, an impulse of $\qty{1.3}{N s}$.
 :::
 
-The hit is a fully inelastic collision of the kind of Chapter 5, with the hinge in the place of a free body. The angular momentum about the hinge plays the part that the momentum played there. For a door that is free, on ice, both the momentum and the angular momentum about the centre of mass would be conserved; Exercise @exr:rod-hit-end uses both.
+The hit is a fully inelastic collision of the kind of Chapter 5, with the hinge in the place of a free body. The angular momentum about the hinge plays the part that the momentum played there. For a door that is free, on ice, both the momentum and the angular momentum about the centre of mass would be conserved; @exr:rod-hit-end uses both.
 
 ## Two bodies that push on each other
 

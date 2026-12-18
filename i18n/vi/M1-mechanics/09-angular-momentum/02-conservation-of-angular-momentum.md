@@ -1,7 +1,7 @@
 ---
 title: Bảo toàn mômen động lượng
 source: content/M1-mechanics/09-angular-momentum/02-conservation-of-angular-momentum.md
-source_hash: "e03d6c59"
+source_hash: "67e1bac0"
 translator: agent:m1ch09
 reviewed_by: ""
 ---
@@ -57,7 +57,7 @@ trong đó mômen lực được lấy đối với khối tâm, ngay cả khi k
 
 ## Vật rắn quay quanh một trục cố định
 
-Chương 8 mô tả chuyển động quay của một vật rắn quanh một trục cố định bằng [[angular-velocity>]] $\omega$ và [[moment-of-inertia>]] $I$. Chọn trục quay làm trục $z$. Hạt $i$ ở cách trục một khoảng $d_i$ và chuyển động trên một đường tròn với tốc độ $d_i\omega$, theo phương vuông góc với bán kính của đường tròn. Mômen động lượng của nó đối với trục là $m_i d_i^2\omega$. Cộng theo tất cả các hạt:
+Chương 8 mô tả chuyển động quay của một vật rắn quanh một trục cố định bằng [[angular-velocity>]] $\omega$ và [[moment-of-inertia]] $I$. Chọn trục quay làm trục $z$. Hạt $i$ ở cách trục một khoảng $d_i$ và chuyển động trên một đường tròn với tốc độ $d_i\omega$, theo phương vuông góc với bán kính của đường tròn. Mômen động lượng của nó đối với trục là $m_i d_i^2\omega$. Cộng theo tất cả các hạt:
 $$ L_z = \left(\sum_i m_i d_i^2\right)\omega = I\omega . $$ {#eq:l-i-omega}
 Kết hợp với @eq:torque-angular-momentum-system, $\tau_z^{\text{ext}} = \mathrm{d}L_z/\mathrm{d}t = I\,\mathrm{d}\omega/\mathrm{d}t$ khi $I$ không đổi. Đây là định luật của chuyển động quay ở Chương 8, giờ được suy ra từ định luật 2 Newton cho các hạt. @eq:l-i-omega chỉ cho thành phần $z$ của $\mathbf{L}$. Với một vật đối xứng quanh trục của nó, như một bánh xe hay một cái đĩa, các thành phần khác bằng không và $\mathbf{L} = I\boldsymbol{\omega}$. Mục 9.5 đưa ra một vật mà các thành phần đó khác không.
 
