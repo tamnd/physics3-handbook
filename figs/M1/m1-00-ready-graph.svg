@@ -82,7 +82,7 @@
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 24.38 -58.57 L 27.36 -58.57 " transform="matrix(0.994, 0, 0, -0.994, -5.087, 1.277)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 24.38 -30.73 L 27.36 -30.73 " transform="matrix(0.994, 0, 0, -0.994, -5.087, 1.277)"/>
 <g clip-path="url(#clip-0)">
-<path fill="none" stroke-width="1.096" stroke="#2c8996" stroke-miterlimit="10" d="M 25.85 -114.21 L 68.12 -30.73 L 131.47 -30.73 L 194.85 -114.21 " transform="matrix(0.994, 0, 0, -0.994, -5.087, 1.277)"/>
+<path fill="none" stroke-width="1.096" stroke="#a1381b" stroke-miterlimit="10" d="M 25.85 -114.21 L 68.12 -30.73 L 131.47 -30.73 L 194.85 -114.21 " transform="matrix(0.994, 0, 0, -0.994, -5.087, 1.277)"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="206.402" y="117.104"/>

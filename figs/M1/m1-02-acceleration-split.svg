@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="200.6pt" height="163.54pt" viewBox="0 0 200.6 163.54">
 <!-- figure m1-02-acceleration-split from figs/M1/m1-02-acceleration-split.py, function acceleration_split; fig:acceleration-split -->
-<metadata id="m3-figure">{"name": "m1-02-acceleration-split", "source": "figs/M1/m1-02-acceleration-split.py", "function": "acceleration_split", "labels": ["fig:acceleration-split"], "sha256": "ad894f4328968272ba6f3036eb317a8974265a8325fed0498133dc7b3849697a"}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-acceleration-split", "source": "figs/M1/m1-02-acceleration-split.py", "function": "acceleration_split", "labels": ["fig:acceleration-split"], "sha256": "ad894f4328968272ba6f3036eb317a8974265a8325fed0498133dc7b3849697a", "alt": "A car moves on a bend that curves to the left. At the car the velocity points along the road. The acceleration arrow points forward and toward the inside of the bend; dashed lines split it into a short part along the velocity and a longer part across it, toward the centre of the bend."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -43,9 +43,9 @@
 <path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 98.82 -149.56 L 98.82 -104.77 " transform="matrix(0.997, 0, 0, -0.997, -11.187, 0.313)"/>
 <path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 85.35 -104.77 L 98.82 -104.77 " transform="matrix(0.997, 0, 0, -0.997, -11.187, 0.313)"/>
 <g clip-path="url(#clip-1)">
-<path fill="none" stroke-width="1.196" stroke="#2c8996" stroke-miterlimit="10" d="M 85.35 -149.56 L 97.87 -107.92 " transform="matrix(0.997, 0, 0, -0.997, -11.187, 0.313)"/>
+<path fill="none" stroke-width="1.196" stroke="#a1381b" stroke-miterlimit="10" d="M 85.35 -149.56 L 97.87 -107.92 " transform="matrix(0.997, 0, 0, -0.997, -11.187, 0.313)"/>
 </g>
-<path fill="#2c8996" stroke-width="0.921" stroke="#2c8996" stroke-miterlimit="10" d="M 4.1 0 L 1.53 0.94 L 2.4 0 L 1.53 -0.94 Z M 4.1 0 " transform="matrix(0.287, -0.955, -0.955, -0.287, 85.785, 110.002)"/>
+<path fill="#a1381b" stroke-width="0.921" stroke="#a1381b" stroke-miterlimit="10" d="M 4.1 0 L 1.53 0.94 L 2.4 0 L 1.53 -0.94 Z M 4.1 0 " transform="matrix(0.287, -0.955, -0.955, -0.287, 85.785, 110.002)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 90.85 -149.56 L 90.85 -144.09 L 85.35 -144.09 " transform="matrix(0.997, 0, 0, -0.997, -11.187, 0.313)"/>
 <path fill="#1f2328" d="M 75.12 6.5 C 75.12 5.84 74.59 5.31 73.93 5.31 C 73.27 5.31 72.73 5.84 72.73 6.5 C 72.73 7.16 73.27 7.7 73.93 7.7 C 74.59 7.7 75.12 7.16 75.12 6.5 Z M 75.12 6.5 "/>
 <path fill="#1f2328" d="M 75.61 149.45 C 75.61 148.52 74.86 147.76 73.93 147.76 C 72.99 147.76 72.24 148.52 72.24 149.45 C 72.24 150.38 72.99 151.14 73.93 151.14 C 74.86 151.14 75.61 150.38 75.61 149.45 Z M 75.61 149.45 "/>
@@ -55,19 +55,19 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="118.032" y="157.215"/>
 </g>
-<g fill="#6b7280">
+<g fill="#4b5563">
 <use xlink:href="#glyph-0-1" x="90.568" y="156.62"/>
 </g>
-<g fill="#6b7280">
+<g fill="#4b5563">
 <use xlink:href="#glyph-2-0" x="94.395" y="158.497"/>
 </g>
-<g fill="#6b7280">
+<g fill="#4b5563">
 <use xlink:href="#glyph-0-1" x="61.988" y="105.812"/>
 </g>
-<g fill="#6b7280">
+<g fill="#4b5563">
 <use xlink:href="#glyph-2-1" x="65.815" y="107.69"/>
 </g>
-<g fill="#2c8996">
+<g fill="#a1381b">
 <use xlink:href="#glyph-1-1" x="91.219" y="106.729"/>
 </g>
 </svg>
