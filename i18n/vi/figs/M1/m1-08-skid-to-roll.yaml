@@ -1,0 +1,5 @@
+# The labels of figs/M1/m1-08-skid-to-roll.py in Vietnamese.
+'$\mathrm{speed}\ (\mathrm{m/s})$': '$\text{tốc độ}\ (\mathrm{m/s})$'
+'rolls': 'lăn'
+'skids': 'trượt'
+'A graph of speed in metres per second against time in seconds, from 0 to 4 s. The speed v of the centre of the ball starts at 8 and falls on a straight line. The speed omega R of the rim about the centre starts at zero and rises on a steeper straight line. The two lines meet at t 1, 2.33 s, at 5.7 metres per second. After that one flat line at 5.7 shows that the ball rolls without slipping.': 'Đồ thị tốc độ tính bằng mét trên giây theo thời gian tính bằng giây, từ 0 đến 4 s. Tốc độ v của tâm quả bóng bắt đầu ở 8 và giảm theo một đường thẳng. Tốc độ omega R của vành quanh tâm bắt đầu từ không và tăng theo một đường thẳng dốc hơn. Hai đường gặp nhau tại t 1, 2,33 s, ở 5,7 mét trên giây. Sau đó một đường nằm ngang ở 5,7 cho thấy quả bóng lăn không trượt.'

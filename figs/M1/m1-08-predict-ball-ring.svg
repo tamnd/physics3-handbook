@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="280.59pt" height="115.11pt" viewBox="0 0 280.59 115.11">
 <!-- figure m1-08-predict-ball-ring from figs/M1/m1-08-predict-ball-ring.py, function predict; fig:predict-ball-ring -->
-<metadata id="m3-figure">{"name": "m1-08-predict-ball-ring", "source": "figs/M1/m1-08-predict-ball-ring.py", "function": "predict", "labels": ["fig:predict-ball-ring"], "sha256": "50600ebefca8684d5ff37f11934cc4ec7f7e523f4bf235269d538073f5f188f3", "alt": "A slope that falls to the right. At its top a solid ball and a ring of the same size wait side by side, ready to roll down. A label says that both have the same mass M and the same radius R."}</metadata>
+<metadata id="m3-figure">{"name": "m1-08-predict-ball-ring", "source": "figs/M1/m1-08-predict-ball-ring.py", "function": "predict", "labels": ["fig:predict-ball-ring"], "sha256": "b6f7d6993128681cca6d516d763cbb890599efa843306f1bf12c89ac921de373", "alt": "A slope that falls to the right. At its top a solid ball and a ring of the same size wait side by side, ready to roll down. A label says that both have the same mass M and the same radius R."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

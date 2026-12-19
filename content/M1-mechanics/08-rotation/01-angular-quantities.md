@@ -24,17 +24,17 @@ The **angular position** $\theta$ of a body that turns about a fixed axis is the
 
 The radian is the natural unit of angle. On a circle of radius $r$, an angle $\theta$ at the centre cuts an arc of length
 $$ s = r\theta . $$ {#eq:arc-length}
-@eq:arc-length is the definition of the angle in radians: $\theta = s/r$. One radian is the angle whose arc is as long as the radius, about 57.3°, as @fig:radian shows. A full turn has the arc $2\pi r$, so it is $2\pi$ rad. The radian is a ratio of two lengths, so it has no dimension, and we may drop the unit "rad" in a product. An angle in degrees does not obey @eq:arc-length. All the formulas of this chapter need the angle in radians.
+@eq:arc-length is the definition of the angle in radians: $\theta = s/r$. One radian is the angle whose arc is as long as the radius, about $\qty{57.3}{°}$, as @fig:radian shows. A full turn has the arc $2\pi r$, so it is $2\pi$ rad. The radian is a ratio of two lengths, so it has no dimension, and we may drop the unit "rad" in a product. An angle in degrees does not obey @eq:arc-length. All the formulas of this chapter need the angle in radians.
 
 ::: figure fig:radian {fig=m1-08-radian width=0.75}
-(a) An angle $\theta$ at the centre of a circle of radius $r$ cuts the arc $s = r\theta$. (b) One radian is the angle whose arc is as long as the radius, about 57.3°.
+(a) An angle $\theta$ at the centre of a circle of radius $r$ cuts the arc $s = r\theta$. (b) One radian is the angle whose arc is as long as the radius, about $\qty{57.3}{°}$.
 :::
 
 ## Angular velocity and angular acceleration
 
 The body turns, and its angle changes with time. The angular velocity is the rate of change of the angle,
 $$ \omega = \frac{\mathrm{d}\theta}{\mathrm{d}t} , $$ {#eq:angular-velocity}
-in rad/s. It is positive when the body turns counterclockwise. Its size $\lvert\omega\rvert$ is the angular speed. Engineers often give the angular speed in turns per minute (rpm). One turn per minute is $2\pi\,\mathrm{rad}/(60\,\mathrm{s}) = 0.105\,\mathrm{rad/s}$.
+in rad/s. It is positive when the body turns counterclockwise. Its size $\lvert\omega\rvert$ is the angular speed. Engineers often give the angular speed in turns per minute (rpm). One turn per minute is $2\pi/\qty{60}{s} = \qty{0.105}{rad/s}$.
 
 ::: definition def:angular-acceleration (Angular acceleration)
 The **angular acceleration** of a body that turns about a fixed axis is the rate of change of its angular velocity,
@@ -46,21 +46,21 @@ The three quantities $\theta$, $\omega$ and $\alpha$ play the parts of the posit
 $$ \omega = \omega_0 + \alpha t, \qquad \theta = \theta_0 + \omega_0 t + \tfrac12\alpha t^2, \qquad \omega^2 = \omega_0^2 + 2\alpha(\theta - \theta_0) . $$ {#eq:constant-alpha}
 
 ::: example ex:fan-stops (A fan that stops)
-A fan turns at 1200 rpm. You switch it off, and it stops in 8.0 s at a constant angular acceleration. Find $\alpha$, and the number of turns that the fan makes before it stops.
+A fan turns at 1200 rpm. You switch it off, and it stops in $t = \qty{8.0}{s}$ at a constant angular acceleration. Find $\alpha$, and the number of turns that the fan makes before it stops.
 
-*Estimate.* 1200 rpm is 20 turns per second. At a mean of 10 turns per second for 8 s, the fan makes about 80 turns.
+*Estimate.* 1200 rpm is 20 turns per second. At a mean of 10 turns per second for $\qty{8}{s}$, the fan makes about 80 turns.
 
-*Solution.* The first angular velocity is $\omega_0 = 1200 \times 2\pi\,\mathrm{rad}/(60\,\mathrm{s}) = 125.7\,\mathrm{rad/s}$. The fan stops at $t = 8.0\,\mathrm{s}$, so @eq:constant-alpha gives
-$$ \alpha = \frac{0 - \omega_0}{t} = -\frac{125.7\,\mathrm{rad/s}}{8.0\,\mathrm{s}} = -15.7\,\mathrm{rad/s^2} . $$
+*Solution.* The first angular velocity is $\omega_0 = 1200 \times 2\pi/\qty{60}{s} = \qty{125.7}{rad/s}$. The fan stops at $t = \qty{8.0}{s}$, so @eq:constant-alpha gives
+$$ \alpha = \frac{0 - \omega_0}{t} = -\frac{\qty{125.7}{rad/s}}{\qty{8.0}{s}} = \qty{-15.7}{rad/s^2} . $$
 The angle in that time is
-$$ \theta - \theta_0 = \omega_0 t + \tfrac12\alpha t^2 = (1005.3 - 502.7)\,\mathrm{rad} = 502.7\,\mathrm{rad} , $$
+$$ \theta - \theta_0 = \omega_0 t + \tfrac12\alpha t^2 = \qty{1005.31}{rad} - \qty{502.65}{rad} = \qty{502.7}{rad} , $$
 which is $502.7/(2\pi) = 80.0$ turns. @fig:angular-kinematics-graphs shows $\alpha$, $\omega$ and $\theta$ against time.
 
-*Check.* The angle is the mean angular velocity times the time, $\tfrac12 \times 125.7 \times 8.0 \approx 503$ rad, as for a car that brakes at a constant rate. The sign of $\alpha$ is opposite to the sign of $\omega$, so the fan slows down.
+*Check.* The angle is the mean angular velocity times the time, $\tfrac12 \times \qty{125.7}{rad/s} \times \qty{8.0}{s} \approx \qty{503}{rad}$, as for a car that brakes at a constant rate. The sign of $\alpha$ is opposite to the sign of $\omega$, so the fan slows down.
 :::
 
 ::: figure fig:angular-kinematics-graphs {fig=m1-08-angular-kinematics-graphs width=1}
-The fan of @ex:fan-stops. (a) The angular acceleration is $-15.7\,\mathrm{rad/s^2}$ until the fan stops at 8 s. (b) The angular velocity falls on a straight line from 125.7 rad/s to zero. (c) The angle grows on a parabola and stops at 502.7 rad, 80 turns.
+The fan of @ex:fan-stops. (a) The angular acceleration is $\qty{-15.7}{rad/s^2}$ until the fan stops at $\qty{8}{s}$. (b) The angular velocity falls on a straight line from $\qty{125.7}{rad/s}$ to zero. (c) The angle grows on a parabola and stops at $\qty{502.7}{rad}$, 80 turns.
 :::
 
 ## The speed and the acceleration of a point
@@ -88,9 +88,10 @@ A point P on the rim of a wheel that turns counterclockwise and speeds up. Its a
 :::
 
 ::: example ex:fan-tip (The tip of the fan blade)
-The tips of the blades of the fan of @ex:fan-stops are at $r = 0.15\,\mathrm{m}$ from the axis. At the instant when you switch the fan off, find the speed of a tip and the two parts of its acceleration.
+The tips of the blades of the fan of @ex:fan-stops are at $r = \qty{0.15}{m}$ from the axis. At the instant when you switch the fan off, find the speed of a tip and the two parts of its acceleration.
 
-*Solution.* By @eq:v-omega-r, $v = \omega_0 r = 125.7 \times 0.15\,\mathrm{m/s} = 18.8\,\mathrm{m/s}$, about 68 km/h. The part toward the axis is $a_\perp = \omega_0^2 r = 125.7^2 \times 0.15\,\mathrm{m/s^2} = 2370\,\mathrm{m/s^2}$, about $240\,g$. The part along the circle is $a_\parallel = \alpha r = -15.7 \times 0.15\,\mathrm{m/s^2} = -2.36\,\mathrm{m/s^2}$.
+<!-- phb:allow N001 phb does not read the subscripts \parallel and \perp, and the results are checked by hand -->
+*Solution.* By @eq:v-omega-r, $v = \omega_0 r = \qty{125.66}{rad/s} \times \qty{0.15}{m} = \qty{18.85}{m/s}$, about $\qty{68}{km/h}$. The part toward the axis is $a_\perp = \omega_0^2 r = (\qty{125.7}{rad/s})^2 \times \qty{0.15}{m} = \qty{2370}{m/s^2}$, about $240\,g$. The part along the circle is $a_\parallel = \alpha r = \qty{-15.7}{rad/s^2} \times \qty{0.15}{m} = \qty{-2.36}{m/s^2}$.
 
 *Check.* The part toward the axis is 1000 times larger than the part along the circle. The material of the blade must pull each tip toward the axis with a force of about $240$ times its weight. A fan that breaks throws the pieces along the tangent, at the speed $v$.
 :::
@@ -106,9 +107,9 @@ The sense of the angular velocity. (a) Seen from above, the disc turns countercl
 With the vector, the velocity of a point at the position $\mathbf{r}$ from a point on the axis is $\mathbf{v} = \boldsymbol{\omega}\times\mathbf{r}$. Its size is $\omega r\sin\phi$, where $r\sin\phi$ is the distance of the point from the axis, so it agrees with @eq:v-omega-r. For a fixed axis, the angular acceleration $\boldsymbol{\alpha} = \mathrm{d}\boldsymbol{\omega}/\mathrm{d}t$ also points along the axis: up when the body speeds up in the sense of @fig:right-hand-rule (a), and down when it slows down. Chapter 9 uses the vectors when the axis itself turns.
 
 ::: check chk:angular-quantities
-1. A wheel turns through 3.0 turns. What is the angle in radians? A point on its rim is 0.30 m from the axis. How far does it move?
+1. A wheel turns through 3.0 turns. What is the angle in radians? A point on its rim is $\qty{0.30}{m}$ from the axis. How far does it move?
 2. A drill turns at 3000 rpm. What is its angular velocity in rad/s?
-3. Two points of a disc are at 5 cm and 10 cm from its axis. Compare their angular velocities, their speeds and their accelerations toward the axis.
+3. Two points of a disc are at $\qty{5}{cm}$ and $\qty{10}{cm}$ from its axis. Compare their angular velocities, their speeds and their accelerations toward the axis.
 4. A wheel turns at a constant angular velocity. Does a point of its rim have an acceleration? In which direction?
 5. Seen from above, a merry-go-round turns clockwise. In which direction does $\boldsymbol{\omega}$ point?
 :::

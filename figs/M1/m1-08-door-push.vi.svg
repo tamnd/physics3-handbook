@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.82pt" height="126.4pt" viewBox="0 0 300.82 126.4">
 <!-- figure m1-08-door-push from figs/M1/m1-08-door-push.py, function door; fig:door-push -->
-<metadata id="m3-figure">{"name": "m1-08-door-push", "source": "figs/M1/m1-08-door-push.py", "function": "door", "labels": ["fig:door-push"], "sha256": "6b027ff84f2a5df625790aeefdf48f8e61cad435c58baba4f957ec347e4aa1dc", "alt": "(a) A door seen from above, a long thin rectangle hinged at O on a wall. Two arrows of the same length push on it at right angles: one near the free edge at 0.75 m, one near the hinge at 0.20 m. (b) A graph of torque against the distance from the hinge, from 0 to 0.8 m, for a push of 10 N. Three straight lines start at zero: for a push at 90 degrees the line reaches 8 N m at the edge, for 60 degrees about 6.9 N m, and for 30 degrees 4 N m."}</metadata>
+<metadata id="m3-figure">{"name": "m1-08-door-push", "source": "figs/M1/m1-08-door-push.py", "function": "door", "labels": ["fig:door-push"], "sha256": "34f5107b608389a9ded356aa80ad8e6d10a67c3390ca9d407ec729905332f681", "alt": "(a) A door seen from above, a long thin rectangle hinged at O on a wall. Two arrows of the same length push on it at right angles: one near the free edge at 0.75 m, one near the hinge at 0.20 m. (b) A graph of torque against the distance from the hinge, from 0 to 0.8 m, for a push of 10 N. Three straight lines start at zero: for a push at 90 degrees the line reaches 8 N m at the edge, for 60 degrees about 6.9 N m, and for 30 degrees 4 N m."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

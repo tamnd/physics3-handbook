@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="246.7pt" height="167.71pt" viewBox="0 0 246.7 167.71">
 <!-- figure m1-08-torque-derivation-particles from figs/M1/m1-08-torque-derivation-particles.py, function parts; fig:torque-derivation-particles -->
-<metadata id="m3-figure">{"name": "m1-08-torque-derivation-particles", "source": "figs/M1/m1-08-torque-derivation-particles.py", "function": "parts", "labels": ["fig:torque-derivation-particles"], "sha256": "092e0892a8834dda58833752c85110edf495d562849cdb946a1cad76c6eeb655", "alt": "A flat body pivoted at O. Two particles i and j of the body are joined by a dashed line. On particle i an arrow points toward j, and on particle j an equal arrow points toward i. A short line from O meets the dashed line at a right angle: it is the common lever arm of the two forces. An external force acts on another point of the body."}</metadata>
+<metadata id="m3-figure">{"name": "m1-08-torque-derivation-particles", "source": "figs/M1/m1-08-torque-derivation-particles.py", "function": "parts", "labels": ["fig:torque-derivation-particles"], "sha256": "ce87a3de1d359b52f47ba252874ae07fa9d45259b0e652cc0e0af115e500ac93", "alt": "A flat body pivoted at O. Two particles i and j of the body are joined by a dashed line. On particle i an arrow points toward j, and on particle j an equal arrow points toward i. A short line from O meets the dashed line at a right angle: it is the common lever arm of the two forces. An external force acts on another point of the body."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 ---
 title: Mômen lực
 source: content/M1-mechanics/08-rotation/04-torque.md
-source_hash: "b5eecf94"
+source_hash: "ee76db86"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -30,22 +30,22 @@ Mômen lực là một vectơ. Theo quy tắc của tích có hướng, nó vuô
 Lực $\mathbf{F}$ tác dụng tại P, ở vị trí $\mathbf{r}$ tính từ O. Mômen lực $\boldsymbol{\tau} = \mathbf{r}\times\mathbf{F}$ vuông góc với mặt phẳng chứa $\mathbf{r}$ và $\mathbf{F}$.
 :::
 
-Đơn vị của mômen lực, niutơn mét, là cùng tích các đơn vị như jun. Nhưng mômen lực không phải là năng lượng. Mômen lực là một vectơ, và trong mômen lực, lực vuông góc với cánh tay đòn. Trong công, lực và độ dời nằm trên cùng một đường thẳng. Ta luôn viết đơn vị của mômen lực là N m, không bao giờ là J. Mục 8.5 cho thấy mômen lực và công liên hệ với nhau như thế nào.
+Đơn vị của mômen lực, niutơn mét, là cùng tích các đơn vị như jun. Nhưng mômen lực không phải là năng lượng. Mômen lực là một vectơ, và trong mômen lực, lực vuông góc với cánh tay đòn. Trong công, lực và độ dời nằm trên cùng một đường thẳng. Ta luôn viết đơn vị của mômen lực là N m, không bao giờ là J. @sec:work-in-rotation cho thấy mômen lực và công liên hệ với nhau như thế nào.
 
 ::: example ex:wrench (Cờ lê đặt nghiêng)
-Bạn kéo đầu một cờ lê dài 0,25 m với lực 50 N, hợp với tay cầm một góc $30^\circ$, như trong @fig:wrench-30. Tìm mômen lực đối với tâm của bulông. Lực vuông góc với tay cầm bằng bao nhiêu thì cho cùng mômen lực?
+Bạn kéo đầu một cờ lê dài $r = \qty{0.25}{m}$ với lực $F = \qty{50}{N}$, hợp với tay cầm một góc $\phi = \qty{30}{°}$, như trong @fig:wrench-30. Tìm mômen lực đối với tâm của bulông. Lực vuông góc với tay cầm bằng bao nhiêu thì cho cùng mômen lực?
 
 *Lời giải.* Điểm O là tâm của bulông, và $\mathbf{r}$ đi từ O đến đầu tay cầm.
 
 Độ lớn của mômen lực là
-$$ \tau = rF\sin\phi = (0.25 \times 50 \times \sin 30^\circ)\,\mathrm{N\,m} = 6.25\,\mathrm{N\,m} \approx 6.3\,\mathrm{N\,m} . $$
-Cánh tay đòn là $r\sin 30^\circ = 0{,}125\,\mathrm{m}$. Một lực vuông góc với tay cầm có cánh tay đòn 0,25 m, nên nó chỉ cần $(6{,}25/0{,}25)\,\mathrm{N} = 25\,\mathrm{N}$.
+$$ \tau = rF\sin\phi = \qty{0.25}{m} \times \qty{50}{N} \times \sin\qty{30}{°} = \qty{6.25}{N m} \approx \qty{6.3}{N m} . $$
+Cánh tay đòn là $r\sin\phi = \qty{0.125}{m}$. Một lực vuông góc với tay cầm có cánh tay đòn $\qty{0.25}{m}$, nên nó chỉ cần $\qty{6.25}{N m}/\qty{0.25}{m} = \qty{25}{N}$.
 
-*Kiểm tra.* Ở góc $30^\circ$, chỉ một nửa lực làm quay bulông. Phần còn lại kéo dọc theo tay cầm và ép cờ lê vào bulông.
+*Kiểm tra.* Ở góc $\qty{30}{°}$, chỉ một nửa lực làm quay bulông. Phần còn lại kéo dọc theo tay cầm và ép cờ lê vào bulông.
 :::
 
 ::: figure fig:wrench-30 {fig=m1-08-wrench-30 width=0.75}
-Một cờ lê dài 0,25 m trên bulông O. Một lực 50 N kéo hợp với tay cầm một góc $30^\circ$. Cánh tay đòn là khoảng cách từ O đến giá của lực, vẽ bằng nét đứt.
+Một cờ lê dài $\qty{0.25}{m}$ trên bulông O. Một lực $\qty{50}{N}$ kéo hợp với tay cầm một góc $\qty{30}{°}$. Cánh tay đòn là khoảng cách từ O đến giá của lực, vẽ bằng nét đứt.
 :::
 
 ## Mômen lực đối với một trục cố định
@@ -83,43 +83,43 @@ với @def:centre-of-mass. Vậy trọng lực của một vật có cùng môme
 ## Hai ví dụ
 
 ::: example ex:door (Đẩy cửa ở đâu)
-Một cánh cửa khối lượng 20 kg và rộng 0,80 m quay trên bản lề. Bạn đẩy vuông góc với cửa bằng lực 10 N, lần đầu ở 0,75 m tính từ bản lề và sau đó ở 0,20 m. Tìm gia tốc góc trong mỗi trường hợp. Bỏ qua ma sát của bản lề.
+Một cánh cửa khối lượng $M = \qty{20}{kg}$ và rộng $w = \qty{0.80}{m}$ quay trên bản lề. Bạn đẩy vuông góc với cửa bằng lực $F = \qty{10}{N}$, lần đầu ở $\qty{0.75}{m}$ tính từ bản lề và sau đó ở $\qty{0.20}{m}$. Tìm gia tốc góc trong mỗi trường hợp. Bỏ qua ma sát của bản lề.
 
 *Lời giải.* Cánh cửa là một tấm đồng chất rộng $w$ quay quanh một cạnh. Mỗi dải thẳng đứng của cửa ở cùng khoảng cách đến bản lề như mẩu tương ứng của một thanh dài $w$. Vậy cửa có mômen quán tính của một thanh đối với đầu của nó, từ @ex:rod-end: $I = \tfrac13Mw^2$. Chiều cao của cửa không có mặt trong kết quả.
 
-Mômen quán tính là $I = \tfrac13 \times 20 \times 0{,}80^2\,\mathrm{kg\,m^2} = 4{,}27\,\mathrm{kg\,m^2}$. Trọng lực và các lực của bản lề không có mômen đối với trục thẳng đứng. Ở 0,75 m, $\tau = 0{,}75 \times 10\,\mathrm{N\,m} = 7{,}5\,\mathrm{N\,m}$, và
-$$ \alpha = \frac{\tau}{I} = \frac{7.5}{4.27}\,\mathrm{rad/s^2} = 1.76\,\mathrm{rad/s^2} . $$
-Ở 0,20 m, $\tau = 2{,}0\,\mathrm{N\,m}$, và $\alpha = 0{,}47\,\mathrm{rad/s^2}$.
+Mômen quán tính là $I = \tfrac13 \times \qty{20}{kg} \times (\qty{0.80}{m})^2 = \qty{4.27}{kg m^2}$. Trọng lực và các lực của bản lề không có mômen đối với trục thẳng đứng. Ở $\qty{0.75}{m}$, $\tau = \qty{0.75}{m} \times \qty{10}{N} = \qty{7.5}{N m}$, và
+$$ \alpha = \frac{\tau}{I} = \frac{\qty{7.5}{N m}}{\qty{4.27}{kg m^2}} = \qty{1.76}{rad/s^2} . $$
+Ở $\qty{0.20}{m}$, $\tau = \qty{0.20}{m} \times \qty{10}{N} = \qty{2.0}{N m}$, và $\alpha = \tau/I = \qty{0.47}{rad/s^2}$.
 
 *Kiểm tra.* Cùng một cú đẩy cho gia tốc góc lớn gần gấp bốn lần ở mép cửa, bằng tỉ số $0{,}75/0{,}20$ của các cánh tay đòn. @fig:door-push cho thấy mômen lực tăng dọc theo cửa như thế nào và giảm như thế nào khi cú đẩy không vuông góc.
 :::
 
 ::: figure fig:door-push {fig=m1-08-door-push width=0.95}
-(a) Một cánh cửa nhìn từ trên xuống, với cùng một cú đẩy ở 0,75 m và ở 0,20 m tính từ bản lề O. (b) Mômen của một cú đẩy 10 N theo khoảng cách đến bản lề, ở ba góc với cửa. Ở mép cửa, nó là 8,0 N m ở $90^\circ$, 6,9 N m ở $60^\circ$ và 4,0 N m ở $30^\circ$.
+(a) Một cánh cửa nhìn từ trên xuống, với cùng một cú đẩy ở $\qty{0.75}{m}$ và ở $\qty{0.20}{m}$ tính từ bản lề O. (b) Mômen của một cú đẩy $\qty{10}{N}$ theo khoảng cách đến bản lề, ở ba góc với cửa. Ở mép cửa, nó là $\qty{8.0}{N m}$ ở $\qty{90}{°}$, $\qty{6.9}{N m}$ ở $\qty{60}{°}$ và $\qty{4.0}{N m}$ ở $\qty{30}{°}$.
 :::
 
 ::: example ex:atwood-heavy-pulley (Máy Atwood với ròng rọc nặng)
-Một sợi dây nhẹ vắt qua một ròng rọc là một đĩa đồng chất khối lượng $M = 0{,}50\,\mathrm{kg}$ trên một trục cố định không ma sát. Một vật $m_1 = 1{,}0\,\mathrm{kg}$ treo bên trái và một vật $m_2 = 1{,}2\,\mathrm{kg}$ treo bên phải, như trong @fig:atwood-heavy-pulley. Dây không trượt trên ròng rọc. Tìm gia tốc của các vật và lực căng trong hai đoạn dây.
+Một sợi dây nhẹ vắt qua một ròng rọc là một đĩa đồng chất khối lượng $M = \qty{0.50}{kg}$ trên một trục cố định không ma sát. Một vật $m_1 = \qty{1.0}{kg}$ treo bên trái và một vật $m_2 = \qty{1.2}{kg}$ treo bên phải, như trong @fig:atwood-heavy-pulley. Dây không trượt trên ròng rọc. Tìm gia tốc của các vật và lực căng trong hai đoạn dây.
 
 *Lời giải.* Ròng rọc quay, nên lực căng ở hai bên của nó không bằng nhau: hiệu của chúng cho mômen lực làm ròng rọc quay nhanh dần. Ta viết định luật II cho mỗi vật và @eq:tau-i-alpha cho ròng rọc. Dây không trượt, nên một điểm trên vành chuyển động cùng dây: $a = \alpha R$, theo @eq:v-omega-r.
 
 Lấy chiều chuyển động là chiều dương: $m_2$ đi xuống, $m_1$ đi lên, và ròng rọc quay theo chiều kim đồng hồ. Các giản đồ lực của @fig:atwood-heavy-pulley (b) cho
 $$ F_{T1} - m_1g = m_1a , \qquad m_2g - F_{T2} = m_2a , \qquad (F_{T2} - F_{T1})R = \tfrac12MR^2\,\frac{a}{R} . $$
 Phương trình cuối cho $F_{T2} - F_{T1} = \tfrac12Ma$. Cộng ba phương trình. Các lực căng triệt tiêu, và
-$$ a = \frac{(m_2 - m_1)g}{m_1 + m_2 + \tfrac12M} = \frac{0.2\,\mathrm{kg} \times \const[3]{g_n}}{2.45\,\mathrm{kg}} = 0.80\,\mathrm{m/s^2} . $$
-Khi đó $F_{T1} = m_1(g + a) = 10{,}6\,\mathrm{N}$ và $F_{T2} = m_2(g - a) = 10{,}8\,\mathrm{N}$.
+$$ a = \frac{(m_2 - m_1)g}{m_1 + m_2 + \tfrac12M} = \frac{\qty{0.20}{kg} \times \const{g}}{\qty{2.45}{kg}} = \qty{0.80}{m/s^2} . $$
+Khi đó $F_{T1} = m_1(\const{g} + a) = \qty{10.6}{N}$ và $F_{T2} = m_2(\const{g} - a) = \qty{10.8}{N}$.
 
-*Kiểm tra.* Bán kính của ròng rọc không có mặt trong kết quả: một ròng rọc cỡ bất kì với $I = \tfrac12MR^2$ tác dụng như một khối lượng thêm $\tfrac12M$ cần được kéo theo. Với ròng rọc nhẹ, $a = 0{,}2 \times \const[3]{g_n}/2{,}2 = 0{,}89\,\mathrm{m/s^2}$, nên ròng rọc nặng làm các vật chậm đi khoảng 10 phần trăm. Hiệu các lực căng, $\tfrac12Ma = 0{,}20\,\mathrm{N}$, nhỏ nhưng không bằng không.
+*Kiểm tra.* Bán kính của ròng rọc không có mặt trong kết quả: một ròng rọc cỡ bất kì với $I = \tfrac12MR^2$ tác dụng như một khối lượng thêm $\tfrac12M$ cần được kéo theo. Với ròng rọc nhẹ, $a_0 = \qty{0.20}{kg} \times \const{g}/\qty{2.2}{kg} = \qty{0.89}{m/s^2}$, nên ròng rọc nặng làm các vật chậm đi khoảng 10 phần trăm. Hiệu các lực căng, $\tfrac12Ma = \qty{0.20}{N}$, nhỏ nhưng không bằng không.
 :::
 
 ::: figure fig:atwood-heavy-pulley {fig=m1-08-atwood-heavy-pulley width=0.9}
-(a) Một máy Atwood với ròng rọc nặng: $m_1 = 1{,}0$ kg, $m_2 = 1{,}2$ kg và một đĩa 0,50 kg. (b) Các giản đồ lực. Lực căng $F_{T2}$ lớn hơn $F_{T1}$, và hiệu của chúng làm ròng rọc quay. Trục giữ ròng rọc ở trên.
+(a) Một máy Atwood với ròng rọc nặng: $m_1 = \qty{1.0}{kg}$, $m_2 = \qty{1.2}{kg}$ và một đĩa $\qty{0.50}{kg}$. (b) Các giản đồ lực. Lực căng $F_{T2}$ lớn hơn $F_{T1}$, và hiệu của chúng làm ròng rọc quay. Trục giữ ròng rọc ở trên.
 :::
 
 ::: check chk:torque
-1. Một lực 20 N tác dụng ở 0,50 m tính từ một trục, vuông góc với bán kính. Tìm mômen lực. Mômen lực bằng bao nhiêu nếu lực hướng thẳng vào trục?
-2. Lực $\mathbf{F} = (0, 3, 0)$ N tác dụng tại $\mathbf{r} = (2, 0, 0)$ m. Tìm $\boldsymbol{\tau} = \mathbf{r}\times\mathbf{F}$.
-3. Một bánh xe với $I = 0{,}40\,\mathrm{kg\,m^2}$ chịu tổng mômen lực 2,0 N m. Gia tốc góc của nó bằng bao nhiêu? Mất bao lâu để nó đạt 50 rad/s từ trạng thái nghỉ?
+1. Một lực $\qty{20}{N}$ tác dụng ở $\qty{0.50}{m}$ tính từ một trục, vuông góc với bán kính. Tìm mômen lực. Mômen lực bằng bao nhiêu nếu lực hướng thẳng vào trục?
+2. Lực $\mathbf{F} = (0, 3, 0)\,\mathrm{N}$ tác dụng tại $\mathbf{r} = (2, 0, 0)\,\mathrm{m}$. Tìm $\boldsymbol{\tau} = \mathbf{r}\times\mathbf{F}$.
+3. Một bánh xe với $I = \qty{0.40}{kg m^2}$ chịu tổng mômen lực $\qty{2.0}{N m}$. Gia tốc góc của nó bằng bao nhiêu? Mất bao lâu để nó đạt $\qty{50}{rad/s}$ từ trạng thái nghỉ?
 4. Một thanh được treo ở một đầu và giữ nằm ngang. Trọng lực của nó đặt ở đâu khi tính mômen đối với điểm treo?
 5. Trong @ex:atwood-heavy-pulley, vì sao hai lực căng không bằng nhau, trong khi chúng bằng nhau với ròng rọc nhẹ?
 :::
