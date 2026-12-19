@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="283.76pt" height="254.4pt" viewBox="0 0 283.76 254.4">
 <!-- figure m1-01-ball-up-down-graphs from figs/M1/m1-01-ball-up-down-graphs.py, function updown; fig:ball-up-down-graphs -->
-<metadata id="m3-figure">{"name": "m1-01-ball-up-down-graphs", "source": "figs/M1/m1-01-ball-up-down-graphs.py", "function": "updown", "labels": ["fig:ball-up-down-graphs"], "sha256": "2faab8ac0a8835095c23bc9aade71f3e454d64e2710c1cb547e4cb22c75e64c8", "alt": "Three graphs on one time axis from 0 to 2.45 seconds. Top: the height, a parabola from 0 up to 7.34 metres at 1.22 seconds and back to 0. Middle: the velocity, a straight line from 12 down to minus 12 metres per second that crosses zero at 1.22 seconds. Bottom: the acceleration, a flat line at minus 9.81 metres per second squared. A dashed vertical line at 1.22 seconds crosses the three graphs."}</metadata>
+<metadata id="m3-figure">{"name": "m1-01-ball-up-down-graphs", "source": "figs/M1/m1-01-ball-up-down-graphs.py", "function": "updown", "labels": ["fig:ball-up-down-graphs"], "sha256": "22955a4e75a4de541d1f382d702b5723b738979f226b91f8e876f061282b21d9", "alt": "Three graphs on one time axis from 0 to 2.45 seconds. Top: the height, a parabola from 0 up to 7.34 metres at 1.22 seconds and back to 0. Middle: the velocity, a straight line from 12 down to minus 12 metres per second that crosses zero at 1.22 seconds. Bottom: the acceleration, a flat line at minus 9.81 metres per second squared. A dashed vertical line at 1.22 seconds crosses the three graphs."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

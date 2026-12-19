@@ -27,7 +27,7 @@ A driver at \qty{100}{km/h} reads a message on a phone. Estimate how far the car
 :::
 
 ::: exercise exr:bolt-ends (The start and the end of a race) {level=1 kind=data}
-Use the times of Bolt in the 2009 final (@fig:bolt-positions), from the gun. They are \qty{1.89}{s} at \qty{10}{m}, \qty{2.88}{s} at \qty{20}{m}, \qty{7.92}{s} at \qty{80}{m} and \qty{9.58}{s} at \qty{100}{m}. His reaction time was \qty{0.146}{s}. Find his average velocity over the first \qty{20}{m} of his motion and over the last \qty{20}{m}. Why are the two so different?
+Use the times of Bolt in the 2009 final (@fig:bolt-positions), from the gun. They are \qty{1.88}{s} at \qty{10}{m}, \qty{2.88}{s} at \qty{20}{m}, \qty{7.92}{s} at \qty{80}{m} and \qty{9.58}{s} at \qty{100}{m}. His reaction time was \qty{0.146}{s}. Find his average velocity over the first \qty{20}{m} of his motion and over the last \qty{20}{m}. Why are the two so different?
 :::
 
 ::: exercise exr:balcony-throw (A throw from a balcony) {level=2 kind=context}

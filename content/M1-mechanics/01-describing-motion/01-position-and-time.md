@@ -24,19 +24,19 @@ The axis needs something to stand on. The road, the track or the floor of the ro
 
 A model gives the position as a function, as a formula $x(t)$ that you can evaluate at any time. A measurement gives a list. A camera records the position at each frame. A timing gate records the time at each mark. A phone records its sensor at each tick of its clock. The list has a time and a position in each row, $(t_i, x_i)$, and nothing between the rows.
 
-The \qty{100}{m} final of the World Championships in Berlin in 2009 is a well-measured motion. Usain Bolt won it in \qty{9.58}{s}. A team of biomechanists of the athletics federation filmed the race and found the time at which Bolt passed each \qty{10}{m} mark. The table gives these times, counted from the gun [@helene2010].
+The \qty{100}{m} final of the World Championships in Berlin in 2009 is a well-measured motion. Usain Bolt won it in \qty{9.58}{s}. A team of biomechanists of the athletics federation measured the race with video and laser systems and found the time at which Bolt passed each \qty{10}{m} mark. The table gives these times, counted from the gun [@graubner2011].
 
 | $x$ (m) | 0 | 10 | 20 | 30 | 40 | 50 | 60 | 70 | 80 | 90 | 100 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| $t$ (s) | 0 | 1.89 | 2.88 | 3.78 | 4.64 | 5.47 | 6.29 | 7.10 | 7.92 | 8.75 | 9.58 |
+| $t$ (s) | 0 | 1.88 | 2.88 | 3.78 | 4.64 | 5.47 | 6.29 | 7.10 | 7.92 | 8.74 | 9.58 |
 
 The source gives an uncertainty of \qty{0.02}{s} for each time. Bolt did not start at the gun. He reacted after \qty{0.146}{s}, a time that sensors in the starting blocks measure. @fig:bolt-positions plots the table.
 
 ::: figure fig:bolt-positions {fig=m1-01-bolt-positions width=0.85}
-The position of Usain Bolt at each \qty{10}{m} mark of the \qty{100}{m} final in Berlin, 2009, against the time from the gun [@helene2010]. The bars show the uncertainty of \qty{0.02}{s} on each time. The arrow marks the start of his motion, \qty{0.146}{s} after the gun.
+The position of Usain Bolt at each \qty{10}{m} mark of the \qty{100}{m} final in Berlin, 2009, against the time from the gun [@graubner2011]. The bars show the uncertainty of \qty{0.02}{s} on each time. The arrow marks the start of his motion, \qty{0.146}{s} after the gun.
 :::
 
-Read the graph before you compute anything. Near the start the points climb slowly, and then they climb faster. After about \qty{5}{s} the points lie close to a straight line. Bolt covers the first \qty{10}{m} in \qty{1.89}{s}, and each later \qty{10}{m} in less than \qty{1}{s}. The graph shows a body that speeds up and then runs at a steady rate. @sec:velocity puts numbers on this.
+Read the graph before you compute anything. Near the start the points climb slowly, and then they climb faster. After about \qty{5}{s} the points lie close to a straight line. Bolt covers the first \qty{10}{m} in \qty{1.88}{s}, and each later \qty{10}{m} in less than \qty{1}{s}. The graph shows a body that speeds up and then runs at a steady rate. @sec:velocity puts numbers on this.
 
 Do not join the points with a smooth curve and then trust the curve. The table says where Bolt was at eleven instants. Between them, a curve is a guess. The guess is good here because a runner cannot change his rate in a jerk, but you must know that it is a guess.
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.75pt" height="141.73pt" viewBox="0 0 296.75 141.73">
 <!-- figure m1-01-exr-cyclist-graph from figs/M1/m1-01-exr-cyclist-graph.py, function cyclist; fig:exr-cyclist-graph -->
-<metadata id="m3-figure">{"name": "m1-01-exr-cyclist-graph", "source": "figs/M1/m1-01-exr-cyclist-graph.py", "function": "cyclist", "labels": ["fig:exr-cyclist-graph"], "sha256": "473364ced837c12504c79d6f62ef001cd22fb2ee255332122f0b7d78dc33fa2f", "alt": "A position graph against time in minutes. A straight rise from 0 to 1200 metres in 4 minutes, a flat part to 6 minutes, a straight fall to 900 metres at 7 minutes, and a flat part to 8 minutes."}</metadata>
+<metadata id="m3-figure">{"name": "m1-01-exr-cyclist-graph", "source": "figs/M1/m1-01-exr-cyclist-graph.py", "function": "cyclist", "labels": ["fig:exr-cyclist-graph"], "sha256": "a00db89c0298ca17c202ec0ee06f5f1e4a6bbc78b23b5d3ea8bb89bfbebbfe10", "alt": "A position graph against time in minutes. A straight rise from 0 to 1200 metres in 4 minutes, a flat part to 6 minutes, a straight fall to 900 metres at 7 minutes, and a flat part to 8 minutes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

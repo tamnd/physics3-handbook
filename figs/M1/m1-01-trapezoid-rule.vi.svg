@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="287.5pt" height="163.19pt" viewBox="0 0 287.5 163.19">
 <!-- figure m1-01-trapezoid-rule from figs/M1/m1-01-trapezoid-rule.py, function trap; fig:trapezoid-rule -->
-<metadata id="m3-figure">{"name": "m1-01-trapezoid-rule", "source": "figs/M1/m1-01-trapezoid-rule.py", "function": "trap", "labels": ["fig:trapezoid-rule"], "sha256": "6e631fdb723d321690938620bb4224437f83524af7c7f67b7bf4bf5f3cb3b2f8", "alt": "A smooth curve of acceleration against time. Six points on the curve at equal steps are joined by straight lines, and the area under each line down to the time axis is a shaded trapezoid. The times are marked t nought to t five. The straight lines lie close to the curve."}</metadata>
+<metadata id="m3-figure">{"name": "m1-01-trapezoid-rule", "source": "figs/M1/m1-01-trapezoid-rule.py", "function": "trap", "labels": ["fig:trapezoid-rule"], "sha256": "d1b722c9a32cf4ca81233db07894aa9fd3dc515c8b15e9b448ca3ed2d9082eeb", "alt": "A smooth curve of acceleration against time. Six points on the curve at equal steps are joined by straight lines, and the area under each line down to the time axis is a shaded trapezoid. The times are marked t nought to t five. The straight lines lie close to the curve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

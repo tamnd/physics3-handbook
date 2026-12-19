@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.62pt" height="139.27pt" viewBox="0 0 298.62 139.27">
 <!-- figure m1-01-sampling-grid from figs/M1/m1-01-sampling-grid.py, function sampling; fig:sampling-grid -->
-<metadata id="m3-figure">{"name": "m1-01-sampling-grid", "source": "figs/M1/m1-01-sampling-grid.py", "function": "sampling", "labels": ["fig:sampling-grid"], "sha256": "9ad3dddb993b1d47028c73679f2fe7ceb7ba9de55f71226016c3f332c46c098c", "alt": "A graph of acceleration against time from 0 to 100 milliseconds. A grey pulse 20 milliseconds wide and 40 metres per second squared high. Filled points every 2.5 milliseconds follow the pulse, with eight points on it. Open points every 20 milliseconds lie at zero except one at 60 milliseconds, at less than half the height of the pulse."}</metadata>
+<metadata id="m3-figure">{"name": "m1-01-sampling-grid", "source": "figs/M1/m1-01-sampling-grid.py", "function": "sampling", "labels": ["fig:sampling-grid"], "sha256": "be88134ffbc7fa0d009982336c838fdc101880c5d729d53ee259f3927cd37c5c", "alt": "A graph of acceleration against time from 0 to 100 milliseconds. A grey pulse 20 milliseconds wide and 40 metres per second squared high. Filled points every 2.5 milliseconds follow the pulse, with eight points on it. Open points every 20 milliseconds lie at zero except one at 60 milliseconds, at less than half the height of the pulse."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

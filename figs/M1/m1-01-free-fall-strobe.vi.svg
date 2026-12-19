@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="77.13pt" height="253.75pt" viewBox="0 0 77.13 253.75">
 <!-- figure m1-01-free-fall-strobe from figs/M1/m1-01-free-fall-strobe.py, function strobe; fig:free-fall-strobe -->
-<metadata id="m3-figure">{"name": "m1-01-free-fall-strobe", "source": "figs/M1/m1-01-free-fall-strobe.py", "function": "strobe", "labels": ["fig:free-fall-strobe"], "sha256": "f7d07d964a6a3d829beafadc1fa280e2f21959c6e7739a367e4071b239e74a1f", "alt": "Six images of a falling ball, one above the other, with growing gaps between them. Beside a vertical scale in centimetres from 0 to 120. To the left of each ball a downward arrow for the velocity, longer at each step, and none at the start. To the right of each ball a downward arrow for the acceleration, the same at each step."}</metadata>
+<metadata id="m3-figure">{"name": "m1-01-free-fall-strobe", "source": "figs/M1/m1-01-free-fall-strobe.py", "function": "strobe", "labels": ["fig:free-fall-strobe"], "sha256": "6dc125c937510d15ed712a63eb88ff5a264e66302d8bb213328fce8498d31af2", "alt": "Six images of a falling ball, one above the other, with growing gaps between them. Beside a vertical scale in centimetres from 0 to 120. To the left of each ball a downward arrow for the velocity, longer at each step, and none at the start. To the right of each ball a downward arrow for the acceleration, the same at each step."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

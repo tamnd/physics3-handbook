@@ -1,7 +1,7 @@
 ---
 title: Vị trí và thời gian
 source: content/M1-mechanics/01-describing-motion/01-position-and-time.md
-source_hash: "a73f6036"
+source_hash: "b349a92c"
 translator: agent:m1ch01
 reviewed_by: ""
 ---
@@ -28,19 +28,19 @@ Trục cần được gắn vào một vật nào đó. Con đường, đường
 
 Một mô hình cho vị trí dưới dạng một hàm số, một công thức $x(t)$ mà bạn tính được tại mọi thời điểm. Một phép đo cho một danh sách. Máy quay ghi vị trí ở mỗi khung hình. Cổng quang ghi thời điểm vật đi qua mỗi mốc. Điện thoại ghi số đo cảm biến ở mỗi nhịp của đồng hồ bên trong nó. Mỗi dòng của danh sách có một thời điểm và một vị trí, $(t_i, x_i)$, và giữa hai dòng không có gì.
 
-Trận chung kết \qty{100}{m} của Giải vô địch thế giới năm 2009 ở Berlin là một chuyển động được đo rất kỹ. Usain Bolt thắng với thời gian \qty{9.58}{s}. Một nhóm chuyên gia cơ sinh học của liên đoàn điền kinh quay phim cuộc đua và tìm thời điểm Bolt đi qua mỗi mốc \qty{10}{m}. Bảng dưới đây cho các thời điểm đó, tính từ tiếng súng xuất phát [@helene2010].
+Trận chung kết \qty{100}{m} của Giải vô địch thế giới năm 2009 ở Berlin là một chuyển động được đo rất kỹ. Usain Bolt thắng với thời gian \qty{9.58}{s}. Một nhóm chuyên gia cơ sinh học của liên đoàn điền kinh đo cuộc đua bằng video và hệ thống laser, và tìm thời điểm Bolt đi qua mỗi mốc \qty{10}{m}. Bảng dưới đây cho các thời điểm đó, tính từ tiếng súng xuất phát [@graubner2011].
 
 | $x$ (m) | 0 | 10 | 20 | 30 | 40 | 50 | 60 | 70 | 80 | 90 | 100 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| $t$ (s) | 0 | 1,89 | 2,88 | 3,78 | 4,64 | 5,47 | 6,29 | 7,10 | 7,92 | 8,75 | 9,58 |
+| $t$ (s) | 0 | 1,88 | 2,88 | 3,78 | 4,64 | 5,47 | 6,29 | 7,10 | 7,92 | 8,74 | 9,58 |
 
 Nguồn số liệu cho độ bất định \qty{0.02}{s} với mỗi thời điểm. Bolt không xuất phát đúng lúc súng nổ. Anh phản ứng sau \qty{0.146}{s}, một khoảng thời gian do các cảm biến gắn ở bàn đạp xuất phát đo được. @fig:bolt-positions vẽ bảng số liệu này.
 
 ::: figure fig:bolt-positions {fig=m1-01-bolt-positions width=0.85}
-Vị trí của Usain Bolt tại mỗi mốc \qty{10}{m} trong trận chung kết \qty{100}{m} ở Berlin năm 2009, theo thời gian tính từ tiếng súng [@helene2010]. Các vạch sai số cho độ bất định \qty{0.02}{s} của mỗi thời điểm. Mũi tên đánh dấu lúc anh bắt đầu chuyển động, \qty{0.146}{s} sau tiếng súng.
+Vị trí của Usain Bolt tại mỗi mốc \qty{10}{m} trong trận chung kết \qty{100}{m} ở Berlin năm 2009, theo thời gian tính từ tiếng súng [@graubner2011]. Các vạch sai số cho độ bất định \qty{0.02}{s} của mỗi thời điểm. Mũi tên đánh dấu lúc anh bắt đầu chuyển động, \qty{0.146}{s} sau tiếng súng.
 :::
 
-Hãy đọc đồ thị trước khi tính bất cứ điều gì. Gần lúc xuất phát, các điểm đi lên chậm, sau đó đi lên nhanh hơn. Sau khoảng \qty{5}{s}, các điểm nằm gần một đường thẳng. Bolt chạy \qty{10}{m} đầu tiên trong \qty{1.89}{s}, và mỗi đoạn \qty{10}{m} sau đó trong chưa đến \qty{1}{s}. Đồ thị cho thấy một vật tăng tốc rồi chạy với nhịp đều. @sec:velocity gắn con số vào nhận xét này.
+Hãy đọc đồ thị trước khi tính bất cứ điều gì. Gần lúc xuất phát, các điểm đi lên chậm, sau đó đi lên nhanh hơn. Sau khoảng \qty{5}{s}, các điểm nằm gần một đường thẳng. Bolt chạy \qty{10}{m} đầu tiên trong \qty{1.88}{s}, và mỗi đoạn \qty{10}{m} sau đó trong chưa đến \qty{1}{s}. Đồ thị cho thấy một vật tăng tốc rồi chạy với nhịp đều. @sec:velocity gắn con số vào nhận xét này.
 
 Đừng nối các điểm bằng một đường cong trơn rồi tin vào đường cong đó. Bảng chỉ cho biết Bolt ở đâu tại mười một thời điểm. Giữa các thời điểm ấy, đường cong là một phỏng đoán. Ở đây phỏng đoán là tốt, vì người chạy không thể thay đổi độ nhanh của mình một cách đột ngột, nhưng bạn phải biết rằng đó là phỏng đoán.
 

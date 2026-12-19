@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="290.17pt" height="172.22pt" viewBox="0 0 290.17 172.22">
 <!-- figure m1-01-secant-slope from figs/M1/m1-01-secant-slope.py, function secant; fig:secant-slope -->
-<metadata id="m3-figure">{"name": "m1-01-secant-slope", "source": "figs/M1/m1-01-secant-slope.py", "function": "secant", "labels": ["fig:secant-slope"], "sha256": "848608f118605483dd4cbf5e6db9fa44d8fa5d9b2af552953d8a60e258a943db", "alt": "A curve of distance against time that bends upward. Two points on it at 0.1 and 0.4 seconds are joined by a straight coloured line. A horizontal leg marks the time interval and a vertical leg marks the change of distance."}</metadata>
+<metadata id="m3-figure">{"name": "m1-01-secant-slope", "source": "figs/M1/m1-01-secant-slope.py", "function": "secant", "labels": ["fig:secant-slope"], "sha256": "897f70065c5f9dd678157dcc36003d8160dbac009b1f9eff7f43ed5f857024dd", "alt": "A curve of distance against time that bends upward. Two points on it at 0.1 and 0.4 seconds are joined by a straight coloured line. A horizontal leg marks the time interval and a vertical leg marks the change of distance."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="209.92pt" height="192.7pt" viewBox="0 0 209.92 192.7">
 <!-- figure m1-01-lab-fall-setup from figs/M1/m1-01-lab-fall-setup.py, function setup; fig:lab-fall-setup -->
-<metadata id="m3-figure">{"name": "m1-01-lab-fall-setup", "source": "figs/M1/m1-01-lab-fall-setup.py", "function": "setup", "labels": ["fig:lab-fall-setup"], "sha256": "27cd7db9b80f7fcabefcf87346884c302f04508248588cf992278b282e969255", "alt": "A side view of a table 80 centimetres high. A ruler lies on the table and sticks out over the edge, with a ball on its end. An arrow marks the hit on the end of the ruler. A dotted line goes down from the ball to a board on the floor, and a brace marks the height H. Beside the line, a phone lies on a pile of books at about half the height."}</metadata>
+<metadata id="m3-figure">{"name": "m1-01-lab-fall-setup", "source": "figs/M1/m1-01-lab-fall-setup.py", "function": "setup", "labels": ["fig:lab-fall-setup"], "sha256": "8cbcf1ac80fa94b3eafee4adfab15644fe44c598afaccb502634538afe3af5be", "alt": "A side view of a table 80 centimetres high. A ruler lies on the table and sticks out over the edge, with a ball on its end. An arrow marks the hit on the end of the ruler. A dotted line goes down from the ball to a board on the floor, and a brace marks the height H. Beside the line, a phone lies on a pile of books at about half the height."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

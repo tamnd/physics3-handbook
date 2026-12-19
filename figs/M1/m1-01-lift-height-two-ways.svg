@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="263.47pt" height="236.22pt" viewBox="0 0 263.47 236.22">
 <!-- figure m1-01-lift-height-two-ways from figs/M1/m1-01-lift-height-two-ways.py, function lift; fig:lift-height-two-ways -->
-<metadata id="m3-figure">{"name": "m1-01-lift-height-two-ways", "source": "figs/M1/m1-01-lift-height-two-ways.py", "function": "lift", "labels": ["fig:lift-height-two-ways"], "sha256": "25b7e9583198e2bc3d8affe343bcd5ac5f6be1ed8eb16564bcfa70c6f3f3a2a7", "alt": "Two graphs on one time axis from 0 to 25 seconds. Top: the recorded acceleration, plus 1 metre per second squared from 2 to 4 seconds, minus 1 from 17 to 19 seconds, and a little above zero elsewhere. Bottom: the height. A solid line rises from 0 to 30 metres between 2 and 19 seconds and stays flat. A dashed line follows it at first and ends about 6 metres higher. Points from the barometer lie on the solid line."}</metadata>
+<metadata id="m3-figure">{"name": "m1-01-lift-height-two-ways", "source": "figs/M1/m1-01-lift-height-two-ways.py", "function": "lift", "labels": ["fig:lift-height-two-ways"], "sha256": "da85f497385a5044dd0cff15e1583249ec1f8e96009056699cdcf36b47744ca6", "alt": "Two graphs on one time axis from 0 to 25 seconds. Top: the recorded acceleration, plus 1 metre per second squared from 2 to 4 seconds, minus 1 from 17 to 19 seconds, and a little above zero elsewhere. Bottom: the height. A solid line rises from 0 to 30 metres between 2 and 19 seconds and stays flat. A dashed line follows it at first and ends about 6 metres higher. Points from the barometer lie on the solid line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

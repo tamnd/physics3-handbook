@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="150.29pt" height="148.99pt" viewBox="0 0 150.29 148.99">
 <!-- figure m1-01-exr-window from figs/M1/m1-01-exr-window.py, function window; fig:exr-window -->
-<metadata id="m3-figure">{"name": "m1-01-exr-window", "source": "figs/M1/m1-01-exr-window.py", "function": "window", "labels": ["fig:exr-window"], "sha256": "9ff4c173854bb28589114ca9d5b39b54b64c07d3cf8296a6c56e0848ab3e52cf", "alt": "A wall with a window 1.5 metres tall. A ball below the window moves up, with an arrow. A dotted line goes up past the window to the highest point of the ball, a height H above the top of the window, shown by a brace. The time to pass the window is 0.20 seconds."}</metadata>
+<metadata id="m3-figure">{"name": "m1-01-exr-window", "source": "figs/M1/m1-01-exr-window.py", "function": "window", "labels": ["fig:exr-window"], "sha256": "233297f8f07ed1c6d77e99c6091a60b64c4bb5e3c87ed23a72884509bb836f61", "alt": "A wall with a window 1.5 metres tall. A ball below the window moves up, with an arrow. A dotted line goes up past the window to the highest point of the ball, a height H above the top of the window, shown by a brace. The time to pass the window is 0.20 seconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
