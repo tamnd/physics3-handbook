@@ -2,7 +2,7 @@
 title: Continuous charge
 ---
 
-A plastic rod with a charge of $-10\ \mathrm{nC}$ carries $6 \times 10^{10}$ extra electrons. You cannot add their fields one by one. Seen from a distance much larger than the distance between the electrons, the charge looks smooth, and you describe it by how much charge each piece of the object carries.
+A plastic rod with a charge of $-\qty{10}{nC}$ carries $6 \times 10^{10}$ extra electrons. You cannot add their fields one by one. Seen from a distance much larger than the distance between the electrons, the charge looks smooth, and you describe it by how much charge each piece of the object carries.
 
 ## Charge densities
 
@@ -43,11 +43,11 @@ $$ E \approx \frac{2k\lambda}{x} . $$ {#eq:efl-line}
 This is the field of an infinite line of charge. It falls only as $1/x$: as you move away, the field of each piece falls, but more of the line is at a small angle to the bisector and adds to the field. Close to a long rod, the far ends hardly matter, and the rod acts as if it had no ends.
 
 ::: example ex:efl-rod (A charged rod)
-A plastic rod 20 cm long carries 10 nC, spread evenly. Find the field 5.0 cm from its middle, on its bisector, and compare it with the two limits.
+A plastic rod \qty{20}{cm} long carries 10 nC, spread evenly. Find the field \qty{5.0}{cm} from its middle, on its bisector, and compare it with the two limits.
 
-By @eq:efl-rod with $Q = 1.0 \times 10^{-8}\ \mathrm{C}$, $x = 0.050\ \mathrm{m}$ and $L/2 = 0.10\ \mathrm{m}$,
-$$ E = \frac{8.99 \times 10^9 \times 1.0 \times 10^{-8}}{0.050 \times \sqrt{0.050^2 + 0.10^2}}\ \mathrm{N/C} = 1.6 \times 10^4\ \mathrm{N/C} . $$
-The infinite line, with $\lambda = 5.0 \times 10^{-8}\ \mathrm{C/m}$, gives $2k\lambda/x = 1.8 \times 10^4\ \mathrm{N/C}$, 12 % too much. A point charge gives $kQ/x^2 = 3.6 \times 10^4\ \mathrm{N/C}$, more than twice too much. At this distance, a quarter of the length of the rod, the rod is closer to an infinite line than to a point. @fig:efl-rod-field compares the three formulas at all distances.
+By @eq:efl-rod with $Q = \qty{1.0e-8}{C}$, $x = \qty{0.050}{m}$ and $L/2 = \qty{0.10}{m}$,
+$$ E = \frac{8.99 \times 10^9 \times 1.0 \times 10^{-8}}{0.050 \times \sqrt{0.050^2 + 0.10^2}}\ \mathrm{N/C} = \qty{1.6e4}{N/C} . $$
+The infinite line, with $\lambda = \qty{5.0e-8}{C/m}$, gives $2k\lambda/x = \qty{1.8e4}{N/C}$, 12 % too much. A point charge gives $kQ/x^2 = \qty{3.6e4}{N/C}$, more than twice too much. At this distance, a quarter of the length of the rod, the rod is closer to an infinite line than to a point. @fig:efl-rod-field compares the three formulas at all distances.
 :::
 
 ::: figure fig:efl-rod-field {fig=e1-02-rod-field width=0.8}
@@ -74,11 +74,11 @@ The field on the axis of a ring, in units of $kQ/R^2$, against $z/R$. It is zero
 :::
 
 ::: example ex:efl-ring (The field of a ring)
-A ring of radius 5.0 cm carries 10 nC. Find the field on its axis 10 cm from its centre, and compare it with the field of a point charge of 10 nC at the centre.
+A ring of radius \qty{5.0}{cm} carries 10 nC. Find the field on its axis \qty{10}{cm} from its centre, and compare it with the field of a point charge of 10 nC at the centre.
 
-By @eq:efl-ring with $z = 0.10\ \mathrm{m}$ and $R = 0.050\ \mathrm{m}$,
-$$ E_z = \frac{8.99 \times 10^9 \times 1.0 \times 10^{-8} \times 0.10}{(0.10^2 + 0.050^2)^{3/2}}\ \mathrm{N/C} = 6.4 \times 10^3\ \mathrm{N/C} . $$
-The point charge gives $kQ/z^2 = 9.0 \times 10^3\ \mathrm{N/C}$. At $z = 2R$ the ring gives 0.72 of the field of the point charge: its charge is spread over a ring, and the pieces do not pull straight along the axis.
+By @eq:efl-ring with $z = \qty{0.10}{m}$ and $R = \qty{0.050}{m}$,
+$$ E_z = \frac{8.99 \times 10^9 \times 1.0 \times 10^{-8} \times 0.10}{(0.10^2 + 0.050^2)^{3/2}}\ \mathrm{N/C} = \qty{6.4e3}{N/C} . $$
+The point charge gives $kQ/z^2 = \qty{9.0e3}{N/C}$. At $z = 2R$ the ring gives 0.72 of the field of the point charge: its charge is spread over a ring, and the pieces do not pull straight along the axis.
 :::
 
 ## A disc and a plane
@@ -105,11 +105,11 @@ The field on the axis of a disc, in units of $\sigma/2\varepsilon_0$, against $z
 :::
 
 ::: example ex:efl-disc (A disc and its plane limit)
-A plastic disc of radius 10 cm carries 10 nC, spread evenly over one face. Find the field on its axis 1.0 cm from its centre, and the error of the plane formula there.
+A plastic disc of radius \qty{10}{cm} carries 10 nC, spread evenly over one face. Find the field on its axis \qty{1.0}{cm} from its centre, and the error of the plane formula there.
 
-The surface density is $\sigma = Q/(\pi R^2) = 1.0 \times 10^{-8}/(\pi \times 0.10^2)\ \mathrm{C/m^2} = 3.18 \times 10^{-7}\ \mathrm{C/m^2}$, and
-$$ \frac{\sigma}{2\varepsilon_0} = \frac{3.18 \times 10^{-7}}{2 \times 8.85 \times 10^{-12}}\ \mathrm{N/C} = 1.80 \times 10^4\ \mathrm{N/C} . $$
-At $z = 1.0\ \mathrm{cm} = R/10$, the bracket of @eq:efl-disc is $1 - 0.1/\sqrt{1.01} = 0.900$, so $E_z = 1.62 \times 10^4\ \mathrm{N/C}$. The plane formula gives 11 % too much. Even at a tenth of the radius, the edge of the disc matters: the part of the plane beyond the edge would give a tenth of the field of the plane.
+The surface density is $\sigma = Q/(\pi R^2) = 1.0 \times 10^{-8}/(\pi \times 0.10^2)\ \mathrm{C/m^2} = \qty{3.18e-7}{C/m^2}$, and
+$$ \frac{\sigma}{2\varepsilon_0} = \frac{3.18 \times 10^{-7}}{2 \times 8.85 \times 10^{-12}}\ \mathrm{N/C} = \qty{1.80e4}{N/C} . $$
+At $z = \qty{1.0}{cm} = R/10$, the bracket of @eq:efl-disc is $1 - 0.1/\sqrt{1.01} = 0.900$, so $E_z = \qty{1.62e4}{N/C}$. The plane formula gives 11 % too much. Even at a tenth of the radius, the edge of the disc matters: the part of the plane beyond the edge would give a tenth of the field of the plane.
 :::
 
 Put a second plane with the density $-\sigma$ parallel to the first (@fig:efl-plane, b). Between the planes the two fields point the same way, from the positive to the negative plane, and they add to $\sigma/\varepsilon_0$. Outside they point opposite ways and cancel. Two large parallel plates with opposite charges give a strong field between them, the same at every point, and almost no field outside. This is the capacitor of Chapter 5, and the deflection plates of a cathode-ray tube later in this chapter.
@@ -119,8 +119,8 @@ Put a second plane with the density $-\sigma$ parallel to the first (@fig:efl-pl
 :::
 
 ::: check chk:efl-continuous
-1. A wire 2.0 m long carries $-4.0\ \mathrm{nC}$, spread evenly. What is $\lambda$?
-2. Use @eq:efl-line to find the field 2.0 cm from a long straight wire with $\lambda = 1.0\ \mathrm{nC/m}$.
+1. A wire \qty{2.0}{m} long carries $-\qty{4.0}{nC}$, spread evenly. What is $\lambda$?
+2. Use @eq:efl-line to find the field \qty{2.0}{cm} from a long straight wire with $\lambda = \qty{1.0}{nC/m}$.
 3. What is the field at the centre of a ring of charge? Explain without the formula.
-4. You move from 1 cm to 2 cm away from the centre of a large charged sheet. By what factor does the field change? And for a long charged wire? And for a point charge?
+4. You move from \qty{1}{cm} to \qty{2}{cm} away from the centre of a large charged sheet. By what factor does the field change? And for a long charged wire? And for a point charge?
 :::

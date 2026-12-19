@@ -13,9 +13,9 @@ The set-up. An empty can stands on an upside-down plastic cup. A foil leaf hangs
 
 *Steps.*
 
-1. Turn the cup upside down on a table, at least 50 cm from walls and metal objects, and stand the can on it. The cup insulates the can from the table.
-2. Cut a strip of foil 1 cm wide and 5 cm long. Tape its top end to the side of the can near the top, so that the strip hangs down against the can. Tape the protractor to the can behind the strip, with its centre at the top of the strip.
-3. Hang the balloon on a thread from a shelf or a stick, with its centre at the height of the middle of the can, on the side opposite the strip. Mark the distances $r = 16, 18, \ldots, 28\ \mathrm{cm}$ from the axis of the can on the table.
+1. Turn the cup upside down on a table, at least \qty{50}{cm} from walls and metal objects, and stand the can on it. The cup insulates the can from the table.
+2. Cut a strip of foil \qty{1}{cm} wide and \qty{5}{cm} long. Tape its top end to the side of the can near the top, so that the strip hangs down against the can. Tape the protractor to the can behind the strip, with its centre at the top of the strip.
+3. Hang the balloon on a thread from a shelf or a stick, with its centre at the height of the middle of the can, on the side opposite the strip. Mark the distances $r = 16, 18, \ldots, \qty{28}{cm}$ from the axis of the can on the table.
 4. Touch the can with your hand to remove any charge from it. Rub the balloon all over with the wool, and hang it at the farthest mark.
 5. Wait until the leaf is still. Take a photo of the leaf and the protractor from the side, and read the angle $\theta$ of the leaf from the vertical.
 6. Move the balloon to each nearer mark in turn, and repeat step 5. Then go back out to the far marks, to see if the balloon lost charge. If the balloon touches the can, touch the can with your hand, rub the balloon again and start again.
@@ -31,7 +31,7 @@ Suppose that the balloon is negative. Its field pushes the free electrons of the
 
 For a numerical model we need two results of later chapters. A long metal cylinder in a uniform field at right angles to its axis carries the charge density $\sigma = 2\varepsilon_0 E$ on the line of its surface that faces away from the source of the field. We take this result without proof. A charged metal surface feels an outward pressure $\sigma^2/(2\varepsilon_0)$ (Chapter 5). This pressure acts at right angles to the leaf, at its middle on average, and the weight acts at the middle too. Take the torques about the top of the leaf: the push of the field balances the part $\sin\theta$ of the weight that turns the leaf. For foil with the mass $\rho_A$ for each unit of area,
 $$ \sin\theta = \frac{\sigma^2}{2\varepsilon_0\,\rho_A g} = \frac{2\varepsilon_0 E^2}{\rho_A g} . $$ {#eq:efl-can-meter}
-Kitchen foil is about $16\ \mu\mathrm{m}$ thick, so $\rho_A = 2700\ \mathrm{kg/m^3} \times 16 \times 10^{-6}\ \mathrm{m} = 0.043\ \mathrm{kg/m^2}$ and $\rho_A g = 0.42\ \mathrm{N/m^2}$. The leaf stands out at $20^\circ$ in a field of $9.0 \times 10^4\ \mathrm{N/C}$, far below the breakdown field of air.
+Kitchen foil is about $16\ \mu\mathrm{m}$ thick, so $\rho_A = \qty{2700}{kg/m^3} \times \qty{16e-6}{m} = \qty{0.043}{kg/m^2}$ and $\rho_A g = \qty{0.42}{N/m^2}$. The leaf stands out at $20^\circ$ in a field of $\qty{9.0e4}{N/C}$, far below the breakdown field of air.
 
 The model is rough: the can is short, the balloon is not small, and once the leaf lifts it is no longer part of the surface of the can. But we use it only for one thing: $\sin\theta$ is in proportion to $E^2$. If the field falls as $E \propto r^n$, then $\sin\theta \propto r^{2n}$, and a log-log plot of $\sin\theta$ against $r$ is a straight line of slope $2n$. Coulomb's law predicts $n = -2$, a slope of $-4$.
 
@@ -55,7 +55,7 @@ The simulated readings of the can meter, $\sin\theta$ against $r$ on log-log axe
 The error bars are not all the same. A reading error of $2^\circ$ is 2 % of $\sin\theta$ at $57^\circ$, but 33 % at $6^\circ$. So the far points tell you little, and a fit that gives each point a weight $1/\sigma^2$ (math3:P2, Chapter 10) relies on the near points. It gives a slope of $-4.10 \pm 0.23$, and the same conclusion. To improve the measurement, use a lighter leaf, such as a strip of the thin metal leaf that craft shops sell, so that the far points give larger angles.
 
 ::: check chk:efl-can-meter
-1. With the readings of the table, the balloon gets twice the charge. What angle do you expect at 24 cm?
+1. With the readings of the table, the balloon gets twice the charge. What angle do you expect at \qty{24}{cm}?
 2. What slope of the log-log plot would you expect if the field fell as $1/r$, as near a long charged line?
 3. Why does the analysis use $\sin\theta$ and not $\theta$?
 :::

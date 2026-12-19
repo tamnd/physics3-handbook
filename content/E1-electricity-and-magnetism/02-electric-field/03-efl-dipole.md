@@ -78,7 +78,7 @@ The exact field of a dipole divided by the far field, on the axis and on the bis
 
 ## Molecules as dipoles
 
-In a water molecule the oxygen atom pulls the shared electrons toward itself. The oxygen end carries a small negative charge, marked $\delta^-$, and the hydrogen ends small positive charges $\delta^+$ (@fig:efl-water). The dipole moment of water, measured from the shift of the lines of its spectrum in an applied field, is $p = 1.855$ debye [@clough1973]. One debye is $3.336 \times 10^{-30}\ \mathrm{C\,m}$, so $p = 6.19 \times 10^{-30}\ \mathrm{C\,m}$. The moment points from the oxygen toward the middle of the two hydrogen atoms. If the molecule were the charges $+e$ and $-e$, they would be only $p/e = 0.039\ \mathrm{nm}$ apart, less than half of the length of the O-H bond. The charges of a real molecule are spread out, and the model of two point charges gives only the far field.
+In a water molecule the oxygen atom pulls the shared electrons toward itself. The oxygen end carries a small negative charge, marked $\delta^-$, and the hydrogen ends small positive charges $\delta^+$ (@fig:efl-water). The dipole moment of water, measured from the shift of the lines of its spectrum in an applied field, is $p = 1.855$ debye [@clough1973]. One debye is $\qty{3.336e-30}{C m}$, so $p = \qty{6.19e-30}{C m}$. The moment points from the oxygen toward the middle of the two hydrogen atoms. If the molecule were the charges $+e$ and $-e$, they would be only $p/e = \qty{0.039}{nm}$ apart, less than half of the length of the O-H bond. The charges of a real molecule are spread out, and the model of two point charges gives only the far field.
 
 ::: figure fig:efl-water {fig=e1-02-water width=0.8}
 The water molecule to scale: O-H bonds of 95.8 pm at an angle of $104.5^\circ$ [@hoy1979]. The oxygen end is negative and the hydrogen ends positive. The dipole moment $\mathbf{p}$ points from the oxygen toward the middle of the hydrogen atoms.
@@ -88,13 +88,13 @@ The water molecule to scale: O-H bonds of 95.8 pm at an angle of $104.5^\circ$ [
 Find the field of a water molecule 1.0 nm away along its axis, and compare it with the field of one electron charge at the same distance.
 
 The distance is about 25 times $p/e$, so the far field @eq:efl-dipole-axis applies:
-$$ E = \frac{2kp}{z^3} = \frac{2 \times 8.99 \times 10^9 \times 6.19 \times 10^{-30}}{(1.0 \times 10^{-9})^3}\ \mathrm{N/C} = 1.1 \times 10^8\ \mathrm{N/C} . $$
-One electron charge at 1.0 nm gives $ke/z^2 = 1.4 \times 10^9\ \mathrm{N/C}$, thirteen times more. The neutral molecule still makes a strong field nearby: it is more than thirty times the field at which air breaks down. This field binds water molecules to each other and to ions, and it is why salt dissolves in water.
+$$ E = \frac{2kp}{z^3} = \frac{2 \times 8.99 \times 10^9 \times 6.19 \times 10^{-30}}{(1.0 \times 10^{-9})^3}\ \mathrm{N/C} = \qty{1.1e8}{N/C} . $$
+One electron charge at 1.0 nm gives $ke/z^2 = \qty{1.4e9}{N/C}$, thirteen times more. The neutral molecule still makes a strong field nearby: it is more than thirty times the field at which air breaks down. This field binds water molecules to each other and to ions, and it is why salt dissolves in water.
 :::
 
 ::: check chk:efl-dipole
-1. Two charges of $\pm 2.0\ \mathrm{nC}$ are 3.0 mm apart. What is their dipole moment?
-2. At 10 cm from this dipole, on its axis, what is the field? And on the bisector?
+1. Two charges of $\pm 2.0\ \mathrm{nC}$ are \qty{3.0}{mm} apart. What is their dipole moment?
+2. At \qty{10}{cm} from this dipole, on its axis, what is the field? And on the bisector?
 3. You move from $r$ to $3r$ along the axis of a dipole, far from it. By what factor does the field fall?
 4. A dipole lies along the $x$ axis with $\mathbf{p}$ along $+x$. Which way does its field point at a point far away on the $y$ axis?
 :::

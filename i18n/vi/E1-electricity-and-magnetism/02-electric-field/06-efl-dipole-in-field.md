@@ -30,9 +30,9 @@ Năng lượng thấp nhất, bằng $-pE$, khi $\mathbf{p}$ cùng chiều $\mat
 :::
 
 ::: example ex:efl-water-torque (Phân tử nước trong điện trường 100 000 N/C)
-Một phân tử nước, $p = 6{,}19 \times 10^{-30}\ \mathrm{C\,m}$, ở trong điện trường $1{,}0 \times 10^5\ \mathrm{N/C}$. Tìm mômen lực lớn nhất lên nó và công để quay nó từ cùng chiều điện trường sang ngược chiều. So sánh công này với năng lượng $k_B T = 4{,}1 \times 10^{-21}\ \mathrm{J}$ của chuyển động hỗn loạn của một phân tử ở nhiệt độ phòng.
+Một phân tử nước, $p = \qty{6.19e-30}{C m}$, ở trong điện trường $\qty{1.0e5}{N/C}$. Tìm mômen lực lớn nhất lên nó và công để quay nó từ cùng chiều điện trường sang ngược chiều. So sánh công này với năng lượng $k_B T = \qty{4.1e-21}{J}$ của chuyển động hỗn loạn của một phân tử ở nhiệt độ phòng.
 
-Mômen lực lớn nhất là $pE = 6{,}19 \times 10^{-30} \times 1{,}0 \times 10^5\ \mathrm{N\,m} = 6{,}2 \times 10^{-25}\ \mathrm{N\,m}$. Công là $2pE = 1{,}2 \times 10^{-24}\ \mathrm{J}$, bằng $3{,}0 \times 10^{-4}\,k_B T$. Các va chạm làm các phân tử quay mạnh hơn điện trường hàng nghìn lần. Vì vậy điện trường chỉ sắp xếp các phân tử trong một cốc nước một chút: tính trung bình, một phần nhỏ của mỗi lưỡng cực hướng theo điện trường. Ngay cả ở điện trường đánh thủng của không khí, $3 \times 10^6\ \mathrm{N/C}$, công $2pE$ nhỏ hơn 1 % của $k_B T$. Chương 5 cho thấy sự sắp xếp nhỏ này làm thay đổi điện trường bên trong vật chất như thế nào.
+Mômen lực lớn nhất là $pE = 6{,}19 \times 10^{-30} \times \qty{1.0e5}{N m} = \qty{6.2e-25}{N m}$. Công là $2pE = \qty{1.2e-24}{J}$, bằng $3{,}0 \times 10^{-4}\,k_B T$. Các va chạm làm các phân tử quay mạnh hơn điện trường hàng nghìn lần. Vì vậy điện trường chỉ sắp xếp các phân tử trong một cốc nước một chút: tính trung bình, một phần nhỏ của mỗi lưỡng cực hướng theo điện trường. Ngay cả ở điện trường đánh thủng của không khí, $\qty{3e6}{N/C}$, công $2pE$ nhỏ hơn 1 % của $k_B T$. Chương 5 cho thấy sự sắp xếp nhỏ này làm thay đổi điện trường bên trong vật chất như thế nào.
 :::
 
 ## Lực trong điện trường không đều
@@ -44,12 +44,12 @@ $$ F_z = q\left[E(z + d) - E(z)\right] \approx p\,\frac{\mathrm{d}E}{\mathrm{d}z
 Một lưỡng cực trong điện trường của một điện tích dương $Q$, với $\mathbf{p}$ cùng chiều $\mathbf{E}$. Lực hút $F_-$ lên điện tích gần hơn lớn hơn lực đẩy $F_+$ lên điện tích xa hơn, nên lực tổng hợp hướng về phía điện trường mạnh hơn.
 :::
 
-Điện trường quay lưỡng cực theo phương của nó rồi kéo lưỡng cực về phía điện trường mạnh hơn. Đây là lí do một chiếc lược tích điện hút được các mẩu giấy và làm cong một dòng nước nhỏ: điện trường trước hết sắp xếp hoặc tạo ra các lưỡng cực, rồi kéo chúng. Gần một ion, điện trường mạnh và thay đổi nhanh. Một ion natri $\mathrm{Na}^+$ cách một phân tử nước 0,50 nm tạo ra ở đó điện trường $ke/r^2 = 5{,}8 \times 10^9\ \mathrm{N/C}$, và năng lượng $pE = 3{,}6 \times 10^{-20}\ \mathrm{J}$ bằng 8,6 lần $k_B T$. Ở đây điện trường thắng các va chạm: trong nước, mỗi ion giữ quanh nó một lớp vỏ gồm các phân tử quay về phía nó. Lớp vỏ này là lí do muối tan được.
+Điện trường quay lưỡng cực theo phương của nó rồi kéo lưỡng cực về phía điện trường mạnh hơn. Đây là lí do một chiếc lược tích điện hút được các mẩu giấy và làm cong một dòng nước nhỏ: điện trường trước hết sắp xếp hoặc tạo ra các lưỡng cực, rồi kéo chúng. Gần một ion, điện trường mạnh và thay đổi nhanh. Một ion natri $\mathrm{Na}^+$ cách một phân tử nước 0,50 nm tạo ra ở đó điện trường $ke/r^2 = \qty{5.8e9}{N/C}$, và năng lượng $pE = \qty{3.6e-20}{J}$ bằng 8,6 lần $k_B T$. Ở đây điện trường thắng các va chạm: trong nước, mỗi ion giữ quanh nó một lớp vỏ gồm các phân tử quay về phía nó. Lớp vỏ này là lí do muối tan được.
 
 Lò vi sóng dùng mômen lực này. Điện trường của nó đổi chiều qua lại $2{,}45 \times 10^9$ lần mỗi giây, và các lưỡng cực nước trong thức ăn cố quay theo. Chúng va vào các phân tử bên cạnh khi quay, và năng lượng của điện trường biến thành nhiệt. Chương 13 mô tả sóng trong lò.
 
 ::: check chk:efl-dipole-in-field
 1. Lực tổng hợp lên một lưỡng cực trong điện trường đều bằng bao nhiêu? Mômen lực bằng bao nhiêu khi $\mathbf{p}$ cùng chiều $\mathbf{E}$?
-2. Một lưỡng cực có $p = 2{,}0 \times 10^{-12}\ \mathrm{C\,m}$ hợp góc $30^\circ$ với điện trường $5{,}0 \times 10^4\ \mathrm{N/C}$. Tìm mômen lực và năng lượng.
+2. Một lưỡng cực có $p = \qty{2.0e-12}{C m}$ hợp góc $30^\circ$ với điện trường $\qty{5.0e4}{N/C}$. Tìm mômen lực và năng lượng.
 3. Một mẩu giấy trung hòa bị hút về phía một quả bóng bay tích điện, nhưng không bị hút về phía giữa một bản phẳng rộng tích điện. Tại sao?
 :::

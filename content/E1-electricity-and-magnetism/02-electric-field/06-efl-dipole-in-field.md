@@ -26,9 +26,9 @@ The energy is lowest, $-pE$, with $\mathbf{p}$ along $\mathbf{E}$: this position
 :::
 
 ::: example ex:efl-water-torque (A water molecule in a field of 100 000 N/C)
-A water molecule, $p = 6.19 \times 10^{-30}\ \mathrm{C\,m}$, is in a field of $1.0 \times 10^5\ \mathrm{N/C}$. Find the largest torque on it and the work to turn it from along the field to against it. Compare the work with the energy $k_B T = 4.1 \times 10^{-21}\ \mathrm{J}$ of the random motion of a molecule at room temperature.
+A water molecule, $p = \qty{6.19e-30}{C m}$, is in a field of $\qty{1.0e5}{N/C}$. Find the largest torque on it and the work to turn it from along the field to against it. Compare the work with the energy $k_B T = \qty{4.1e-21}{J}$ of the random motion of a molecule at room temperature.
 
-The largest torque is $pE = 6.19 \times 10^{-30} \times 1.0 \times 10^5\ \mathrm{N\,m} = 6.2 \times 10^{-25}\ \mathrm{N\,m}$. The work is $2pE = 1.2 \times 10^{-24}\ \mathrm{J}$, which is $3.0 \times 10^{-4}\,k_B T$. Collisions turn the molecules about thousands of times more strongly than the field. So the field lines up the molecules of a glass of water only a little: on average, a small fraction of each dipole points along the field. Even at the breakdown field of air, $3 \times 10^6\ \mathrm{N/C}$, the work $2pE$ is less than 1 % of $k_B T$. Chapter 5 shows how this small alignment changes the field inside matter.
+The largest torque is $pE = 6.19 \times 10^{-30} \times \qty{1.0e5}{N m} = \qty{6.2e-25}{N m}$. The work is $2pE = \qty{1.2e-24}{J}$, which is $3.0 \times 10^{-4}\,k_B T$. Collisions turn the molecules about thousands of times more strongly than the field. So the field lines up the molecules of a glass of water only a little: on average, a small fraction of each dipole points along the field. Even at the breakdown field of air, $\qty{3e6}{N/C}$, the work $2pE$ is less than 1 % of $k_B T$. Chapter 5 shows how this small alignment changes the field inside matter.
 :::
 
 ## The force in a non-uniform field
@@ -40,12 +40,12 @@ $$ F_z = q\left[E(z + d) - E(z)\right] \approx p\,\frac{\mathrm{d}E}{\mathrm{d}z
 A dipole in the field of a positive charge $Q$, with $\mathbf{p}$ along $\mathbf{E}$. The pull $F_-$ on the nearer charge is larger than the push $F_+$ on the farther one, so the net force points toward the stronger field.
 :::
 
-A field turns a dipole along itself and then pulls it toward the stronger field. This is why a charged comb picks up bits of paper and bends a thin stream of water: the field first lines up or makes the dipoles, and then pulls them. Near an ion the field is strong and changes fast. A sodium ion $\mathrm{Na}^+$ at 0.50 nm from a water molecule makes the field $ke/r^2 = 5.8 \times 10^9\ \mathrm{N/C}$ there, and the energy $pE = 3.6 \times 10^{-20}\ \mathrm{J}$ is 8.6 times $k_B T$. Here the field wins over the collisions: in water, each ion holds a shell of molecules turned toward it. This shell is why salt dissolves.
+A field turns a dipole along itself and then pulls it toward the stronger field. This is why a charged comb picks up bits of paper and bends a thin stream of water: the field first lines up or makes the dipoles, and then pulls them. Near an ion the field is strong and changes fast. A sodium ion $\mathrm{Na}^+$ at 0.50 nm from a water molecule makes the field $ke/r^2 = \qty{5.8e9}{N/C}$ there, and the energy $pE = \qty{3.6e-20}{J}$ is 8.6 times $k_B T$. Here the field wins over the collisions: in water, each ion holds a shell of molecules turned toward it. This shell is why salt dissolves.
 
 A microwave oven uses the torque. Its field turns back and forth $2.45 \times 10^9$ times each second, and the water dipoles in the food try to follow it. They bump into their neighbours as they turn, and the energy of the field becomes heat. Chapter 13 describes the waves in the oven.
 
 ::: check chk:efl-dipole-in-field
 1. What is the net force on a dipole in a uniform field? What is the torque when $\mathbf{p}$ is along $\mathbf{E}$?
-2. A dipole with $p = 2.0 \times 10^{-12}\ \mathrm{C\,m}$ is at $30^\circ$ to a field of $5.0 \times 10^4\ \mathrm{N/C}$. Find the torque and the energy.
+2. A dipole with $p = \qty{2.0e-12}{C m}$ is at $30^\circ$ to a field of $\qty{5.0e4}{N/C}$. Find the torque and the energy.
 3. A neutral piece of paper is attracted to a charged balloon, but not to the middle of a large charged plate. Why?
 :::

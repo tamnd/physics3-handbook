@@ -82,7 +82,7 @@ Tại $z = 5d$, $d^2/(4z^2) = 1/100$, và tỉ số là $0{,}99^{-2} = 1{,}020$.
 
 ## Phân tử là lưỡng cực
 
-Trong một phân tử nước, nguyên tử oxy kéo các electron dùng chung về phía nó. Đầu oxy mang một điện tích âm nhỏ, kí hiệu $\delta^-$, còn các đầu hiđrô mang các điện tích dương nhỏ $\delta^+$ (@fig:efl-water). Mômen lưỡng cực của nước, đo từ độ dịch chuyển của các vạch phổ của nó trong một điện trường đặt vào, là $p = 1{,}855$ debye [@clough1973]. Một debye bằng $3{,}336 \times 10^{-30}\ \mathrm{C\,m}$, nên $p = 6{,}19 \times 10^{-30}\ \mathrm{C\,m}$. Mômen hướng từ oxy tới điểm giữa hai nguyên tử hiđrô. Nếu phân tử chỉ gồm các điện tích $+e$ và $-e$, chúng sẽ chỉ cách nhau $p/e = 0{,}039\ \mathrm{nm}$, chưa bằng một nửa độ dài của liên kết O-H. Các điện tích của một phân tử thật phân bố trải ra, và mô hình hai điện tích điểm chỉ cho điện trường ở xa.
+Trong một phân tử nước, nguyên tử oxy kéo các electron dùng chung về phía nó. Đầu oxy mang một điện tích âm nhỏ, kí hiệu $\delta^-$, còn các đầu hiđrô mang các điện tích dương nhỏ $\delta^+$ (@fig:efl-water). Mômen lưỡng cực của nước, đo từ độ dịch chuyển của các vạch phổ của nó trong một điện trường đặt vào, là $p = 1{,}855$ debye [@clough1973]. Một debye bằng $\qty{3.336e-30}{C m}$, nên $p = \qty{6.19e-30}{C m}$. Mômen hướng từ oxy tới điểm giữa hai nguyên tử hiđrô. Nếu phân tử chỉ gồm các điện tích $+e$ và $-e$, chúng sẽ chỉ cách nhau $p/e = \qty{0.039}{nm}$, chưa bằng một nửa độ dài của liên kết O-H. Các điện tích của một phân tử thật phân bố trải ra, và mô hình hai điện tích điểm chỉ cho điện trường ở xa.
 
 ::: figure fig:efl-water {fig=e1-02-water width=0.8}
 Phân tử nước vẽ theo tỉ lệ: các liên kết O-H dài 95,8 pm hợp với nhau một góc $104{,}5^\circ$ [@hoy1979]. Đầu oxy mang điện âm và các đầu hiđrô mang điện dương. Mômen lưỡng cực $\mathbf{p}$ hướng từ oxy tới điểm giữa hai nguyên tử hiđrô.
@@ -92,13 +92,13 @@ Phân tử nước vẽ theo tỉ lệ: các liên kết O-H dài 95,8 pm hợp 
 Tìm điện trường của một phân tử nước tại điểm cách nó 1,0 nm trên trục của nó, và so sánh với điện trường của một điện tích electron ở cùng khoảng cách.
 
 Khoảng cách này lớn gấp khoảng 25 lần $p/e$, nên ta dùng được điện trường xa @eq:efl-dipole-axis:
-$$ E = \frac{2kp}{z^3} = \frac{2 \times 8.99 \times 10^9 \times 6.19 \times 10^{-30}}{(1.0 \times 10^{-9})^3}\ \mathrm{N/C} = 1.1 \times 10^8\ \mathrm{N/C} . $$
-Một điện tích electron cách 1,0 nm cho $ke/z^2 = 1{,}4 \times 10^9\ \mathrm{N/C}$, lớn gấp mười ba lần. Phân tử trung hòa vẫn tạo ra một điện trường mạnh ở gần nó: điện trường này lớn hơn ba mươi lần điện trường làm không khí bị đánh thủng. Điện trường này liên kết các phân tử nước với nhau và với các ion, và vì nó mà muối tan trong nước.
+$$ E = \frac{2kp}{z^3} = \frac{2 \times 8.99 \times 10^9 \times 6.19 \times 10^{-30}}{(1.0 \times 10^{-9})^3}\ \mathrm{N/C} = \qty{1.1e8}{N/C} . $$
+Một điện tích electron cách 1,0 nm cho $ke/z^2 = \qty{1.4e9}{N/C}$, lớn gấp mười ba lần. Phân tử trung hòa vẫn tạo ra một điện trường mạnh ở gần nó: điện trường này lớn hơn ba mươi lần điện trường làm không khí bị đánh thủng. Điện trường này liên kết các phân tử nước với nhau và với các ion, và vì nó mà muối tan trong nước.
 :::
 
 ::: check chk:efl-dipole
-1. Hai điện tích $\pm 2{,}0\ \mathrm{nC}$ cách nhau 3,0 mm. Mômen lưỡng cực của chúng bằng bao nhiêu?
-2. Tại điểm cách lưỡng cực này 10 cm, trên trục của nó, điện trường bằng bao nhiêu? Còn trên đường trung trực thì sao?
+1. Hai điện tích $\pm 2{,}0\ \mathrm{nC}$ cách nhau \qty{3.0}{mm}. Mômen lưỡng cực của chúng bằng bao nhiêu?
+2. Tại điểm cách lưỡng cực này \qty{10}{cm}, trên trục của nó, điện trường bằng bao nhiêu? Còn trên đường trung trực thì sao?
 3. Bạn đi từ $r$ đến $3r$ dọc theo trục của một lưỡng cực, ở xa nó. Điện trường giảm bao nhiêu lần?
 4. Một lưỡng cực nằm dọc theo trục $x$ với $\mathbf{p}$ hướng theo $+x$. Tại một điểm ở xa trên trục $y$, điện trường của nó hướng theo chiều nào?
 :::
