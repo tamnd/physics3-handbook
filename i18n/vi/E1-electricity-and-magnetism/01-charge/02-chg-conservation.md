@@ -1,7 +1,7 @@
 ---
 title: Điện tích được bảo toàn và có đơn vị nhỏ nhất
 source: content/E1-electricity-and-magnetism/01-charge/02-chg-conservation.md
-source_hash: "93bb9c92"
+source_hash: "c4639fab"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ Một quả bóng bay nhận điện tích $q = -\qty{100}{nC}$ từ tóc của 
 Theo @eq:chg-quantization, quả bóng có $N$ electron thừa, với $q = -N e$:
 
 $$
-N = \frac{|q|}{e} = \frac{\qty{1.00e-7}{C}}{\const[full]{e}} = \qty{6.24e11}{}.
+N = \frac{|q|}{e} = \frac{\qty{1.00e-7}{C}}{\const[full]{e}} = 6.24 \times 10^{11}.
 $$
 
 Sáu trăm tỉ electron là một con số lớn, nhưng đó chỉ là một phần nhỏ của số electron trong quả bóng. Một quả bóng bay nặng vài gam có khoảng $10^{24}$ electron, nên chưa tới một electron trên $10^{12}$ đã di chuyển.
