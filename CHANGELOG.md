@@ -4,17 +4,17 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
-### Added
-
-- `sims/M1/precession`, an orbit under the force -k/r^2 - c/r^3 by velocity Verlet: its tests check the path against the exact orbit of the Binet equation and the turn of the perihelion, 2 pi (1/gamma - 1) in each orbit. The figure `m1-12-precession` (en, vi) draws its output: the rosette of 12 orbits and the angle of each perihelion.
-- `sims/M1/hohmann`, the Hohmann transfer from a circular orbit 300 km up to the geostationary orbit: the burns by vis-viva, then the flight by velocity Verlet, whose apogee, time and second burn agree with the plan. The figure `m1-12-hohmann-geo` (en, vi) draws the flight to scale.
-- `lean/book.json` from physics3-lean v0.0.4, with 41 ties of M1: the moment of inertia of a uniform solid ball and the parallel axis theorem of chapter 8, and the ties of v0.0.3. `EDITION` pins physics3-lean v0.0.4 (commit dae4bae).
-- `sims/M1/foucault`, the Foucault pendulum of the Pantheon by RK4: its tests check the path against the exact solution and the turn of the plane of the swing, Omega sin(phi), 11.33 degrees per hour in Paris. The figure `m1-13-foucault-path` (en, vi) draws its output: the path over 8 periods with the rotation 200 times larger, and the angle of the plane over 24 hours.
-
-## [0.1.4] - 2026-12-19
+## [0.1.4] - 2026-12-20
 
 ### Added
 
+- E1 chapter 3, Gauss's law, has its first part: flux, Gauss's law and the use of symmetry (#297).
+- M1 chapter 3, Newton's laws, has the labs, the misconceptions, the notation of shelf M, the computed examples and the Lean boxes (#301).
+- M1 chapter 13, Accelerated frames, has its first part: linear acceleration, the equivalence principle, tides and rotating frames (#300).
+- `sims/M1/precession`, an orbit under the force -k/r^2 - c/r^3 by velocity Verlet: its tests check the path against the exact orbit of the Binet equation and the turn of the perihelion, 2 pi (1/gamma - 1) in each orbit. The figure `m1-12-precession` (en, vi) draws its output: the rosette of 12 orbits and the angle of each perihelion (#295).
+- `sims/M1/hohmann`, the Hohmann transfer from a circular orbit 300 km up to the geostationary orbit: the burns by vis-viva, then the flight by velocity Verlet, whose apogee, time and second burn agree with the plan. The figure `m1-12-hohmann-geo` (en, vi) draws the flight to scale (#298).
+- `lean/book.json` from physics3-lean v0.0.4, with 41 ties of M1: the moment of inertia of a uniform solid ball and the parallel axis theorem of chapter 8, and the ties of v0.0.3. `EDITION` pins physics3-lean v0.0.4 (commit dae4bae) (#302).
+- `sims/M1/foucault`, the Foucault pendulum of the Pantheon by RK4: its tests check the path against the exact solution and the turn of the plane of the swing, Omega sin(phi), 11.33 degrees per hour in Paris. The figure `m1-13-foucault-path` (en, vi) draws its output: the path over 8 periods with the rotation 200 times larger, and the angle of the plane over 24 hours (#303).
 - E1 Electricity and magnetism has its first text: chapter 1, Charge, in English and Vietnamese, with two fixes to the front matter (#265), and chapter 2, The electric field: the field, the field lines, the dipole, continuous charge, motion in a field, a dipole in a field, the can-meter lab and the misconceptions (#270, #290).
 - M1 chapter 2, Motion in space, has projectiles in air, circular motion, the answers, the Lean boxes and the Vietnamese alt text (#288).
 - M1 chapter 4, Everyday forces, has forces in circles, the two labs, the misconceptions, the end figures and the raindrop data set (#263).
@@ -38,6 +38,9 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ### Fixed
 
+- The pictures of the ten figures of E1 chapter 2, part 2, in English and Vietnamese, which #290 did not commit (F003, P001).
+- The review of M1 chapter 12: the scale of Mars, the third law in the data, the period of the Moon and the labels of the figures (#294). The alt text of the Mars figure has no banned word (#296).
+- M1 chapter 4 has the units pass and the ISO symbols of friction, in English and Vietnamese (#299).
 - The review of M1 chapter 1: the error bars of the Bolt data, the rounding, the pointers, the labels of the figures and the Vietnamese terms (#264).
 - The review of M1 chapter 5: rounded sums, the durations of the labs, the high jumper, the force of a jet, the labels of the figures and the Vietnamese terms (#274).
 - M1 chapter 4 says plainly that the two lab records are simulated (#271).
