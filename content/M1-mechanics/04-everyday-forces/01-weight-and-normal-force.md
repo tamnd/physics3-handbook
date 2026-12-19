@@ -6,7 +6,7 @@ Every body near the Earth has a weight, and every body that rests on something h
 
 ## Weight
 
-Drop a stone, a book or a ball in still air, and each one falls with the same acceleration $\mathbf{g}$, of size about $9.81\ \mathrm{m/s^2}$, toward the ground. Chapter 1 measured this acceleration. By Newton's second law (Chapter 3), a body of mass $m$ that falls with acceleration $\mathbf{g}$ has a net force $m\mathbf{g}$ on it. In free fall the only force is the pull of the Earth, so this pull is $m\mathbf{g}$.
+Drop a stone, a book or a ball in still air, and each one falls with the same acceleration $\mathbf{g}$, of size about $\const{g}$, toward the ground. Chapter 1 measured this acceleration. By Newton's second law (Chapter 3), a body of mass $m$ that falls with acceleration $\mathbf{g}$ has a net force $m\mathbf{g}$ on it. In free fall the only force is the pull of the Earth, so this pull is $m\mathbf{g}$.
 
 ::: definition def:weight (Weight)
 The **weight** of a body is the gravitational force of the Earth on it:
@@ -14,11 +14,12 @@ $$ \mathbf{F}_g = m\mathbf{g}. $$
 It points down, toward the centre of the Earth, and its size is $F_g = mg$. Its unit is the newton.
 :::
 
-Weight is a force, and mass is not. A bag of sugar of mass 1.0 kg has a weight of $1.0\ \mathrm{kg} \times 9.81\ \mathrm{m/s^2} = 9.81\ \mathrm{N}$. On the Moon its mass is still 1.0 kg, but its weight is about one sixth as large, because the Moon pulls less than the Earth. In everyday speech "weight" often means mass, as on a label that says "weight 1 kg". In this book weight is always a force, in newtons.
+<!-- phb:allow U008 9.81 N is the weight of the bag of 1.0 kg, not the constant g -->
+Weight is a force, and mass is not. A bag of sugar of mass 1.0 kg has a weight of $\qty{1.0}{kg} \times \const{g} = \qty{9.81}{N}$. On the Moon its mass is still 1.0 kg, but its weight is about one sixth as large, because the Moon pulls less than the Earth. In everyday speech "weight" often means mass, as on a label that says "weight 1 kg". In this book weight is always a force, in newtons.
 
 The weight acts on every part of the body. In a free-body diagram we draw it as one arrow from the centre of the body. Chapter 5 shows that this is correct for the motion of the centre of mass. Chapter 8 shows that it is also correct for the torque, when $\mathbf{g}$ is the same at every point of the body.
 
-The value of $g$ changes a little from place to place on the Earth, by less than 1 percent. Chapter 11 explains the change with height, and Chapter 13 explains the part that comes from the rotation of the Earth. In this chapter we use $g = 9.81\ \mathrm{m/s^2}$.
+The value of $g$ changes a little from place to place on the Earth, by less than 1 percent. Chapter 11 explains the change with height, and Chapter 13 explains the part that comes from the rotation of the Earth. In this chapter we use $g = \qty{9.81}{m/s^2}$.
 
 ## The normal force
 
@@ -37,9 +38,11 @@ How does a table know how hard to push? The table is not rigid. Under the book i
 So the normal force has no formula of its own. It is a constraint force: it takes the value that keeps the body from moving into the surface. You find it from Newton's second law, after you know the motion. @fig:normal-adjusts shows three cases for a book of mass 1.0 kg. The book is at rest each time, so the net force is zero, and the normal force changes from case to case.
 
 ::: figure fig:normal-adjusts {fig=m1-04-normal-adjusts width=1.0}
-The normal force on a book of 1.0 kg at rest on a table, drawn to scale. (a) No other force: $F_N = F_g = 9.81\ \mathrm{N}$. (b) A hand presses down with 5.0 N: $F_N = 14.81\ \mathrm{N}$. (c) A string pulls up with 5.0 N: $F_N = 4.81\ \mathrm{N}$. The weight is the same each time.
+<!-- phb:allow U008 9.81 N is the weight of the book of 1.0 kg, not the constant g -->
+The normal force on a book of 1.0 kg at rest on a table, drawn to scale. (a) No other force: $F_N = F_g = \qty{9.81}{N}$. (b) A hand presses down with 5.0 N: $F_N = \qty{14.81}{N}$. (c) A string pulls up with 5.0 N: $F_N = \qty{4.81}{N}$. The weight is the same each time.
 :::
 
+<!-- phb:allow U008 9.81 N is the weight of the book of 1.0 kg, not the constant g -->
 If the string of @fig:normal-adjusts pulls up with more than 9.81 N, the equation gives a negative $F_N$. A surface cannot pull, so the book leaves the table instead. The same test tells you when a car leaves the road at the top of a hill, and when a cart leaves the track at the top of a loop (Section 4.7).
 
 ::: pitfall
@@ -59,17 +62,17 @@ $$ F_N = m\,(g + a_y). $$ {#eq:apparent-weight}
 When the lift speeds up on its way up, $a_y > 0$ and the scale reads more than your mass. When it slows down on its way up, $a_y < 0$ and the scale reads less. @fig:lift-scale shows the record of a ride.
 
 ::: figure fig:lift-scale {fig=m1-04-lift-scale width=1.0}
-The reading of a bathroom scale during a ride up, for a person of mass 70 kg. The lift speeds up at $1.2\ \mathrm{m/s^2}$, moves at a constant speed, and slows at $1.5\ \mathrm{m/s^2}$. The reading is $F_N/g$ from @eq:apparent-weight. This is a simulated run with a noise of 0.3 kg, not a measurement.
+The reading of a bathroom scale during a ride up, for a person of mass 70 kg. The lift speeds up at $\qty{1.2}{m/s^2}$, moves at a constant speed, and slows at $\qty{1.5}{m/s^2}$. The reading is $F_N/g$ from @eq:apparent-weight. This is a simulated run with a noise of 0.3 kg, not a measurement.
 :::
 
 ::: example ex:lift (A lift that slows down)
-A person of mass 70 kg stands on a bathroom scale in a lift. The lift moves up and slows down at $1.5\ \mathrm{m/s^2}$. What does the scale read? What does it read when the lift moves down and slows down at the same rate?
+A person of mass 70 kg stands on a bathroom scale in a lift. The lift moves up and slows down at $\qty{1.5}{m/s^2}$. What does the scale read? What does it read when the lift moves down and slows down at the same rate?
 
-@fig:ex-lift-fbd shows the free-body diagram. The lift moves up and slows down, so its acceleration points down: $a_y = -1.5\ \mathrm{m/s^2}$. From @eq:apparent-weight,
-$$ F_N = 70\ \mathrm{kg} \times (9.81 - 1.5)\ \mathrm{m/s^2} = 581.7\ \mathrm{N}. $$
-The scale shows $581.7\ \mathrm{N} / 9.81\ \mathrm{m/s^2} = 59.3\ \mathrm{kg}$. The person seems to be 10.7 kg lighter.
+@fig:ex-lift-fbd shows the free-body diagram. The lift moves up and slows down, so its acceleration points down: $a_y = \qty{-1.5}{m/s^2}$. From @eq:apparent-weight,
+$$ F_N = \qty{70}{kg} \times (\const{g} - \qty{1.5}{m/s^2}) = \qty{581.7}{N}. $$
+The scale shows $\qty{581.7}{N} / \const{g} = \qty{59.3}{kg}$. The person seems to be 10.7 kg lighter.
 
-When the lift moves down and slows down, the acceleration points up: $a_y = +1.5\ \mathrm{m/s^2}$. Then $F_N = 70\ \mathrm{kg} \times 11.31\ \mathrm{m/s^2} = 791.7\ \mathrm{N}$, and the scale shows 80.7 kg. Only the direction of the acceleration counts, not the direction of the motion.
+When the lift moves down and slows down, the acceleration points up: $a_y = \qty{+1.5}{m/s^2}$. Then $F_N = \qty{70}{kg} \times \qty{11.31}{m/s^2} = \qty{791.7}{N}$, and the scale shows 80.7 kg. Only the direction of the acceleration counts, not the direction of the motion.
 :::
 
 ::: figure fig:ex-lift-fbd {fig=m1-04-ex-lift-fbd width=0.8}
@@ -80,7 +83,7 @@ If the cable of the lift breaks, the lift and the person fall together with $a_y
 
 ::: check chk:weight-and-normal-force
 1. A box of 2.0 kg rests on the floor, and you push down on it with 15 N. What is the normal force of the floor on the box?
-2. A lift moves down and speeds up at $2.0\ \mathrm{m/s^2}$. What does a bathroom scale show for a person of 60 kg?
+2. A lift moves down and speeds up at $\qty{2.0}{m/s^2}$. What does a bathroom scale show for a person of 60 kg?
 3. A book rests on a table. Name the third-law partner of its weight, and the third-law partner of the normal force on it.
 4. A child of 30 kg stands on a scale in a lift. The scale shows 33 kg. Can you tell whether the lift moves up or down? What can you tell?
 :::

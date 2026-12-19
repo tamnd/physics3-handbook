@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/M1-mechanics/04-everyday-forces/summary.md
-source_hash: "1eb9483b"
+source_hash: "5e80af2b"
 translator: agent:m1ch04
 reviewed_by: ""
 ---
@@ -35,9 +35,9 @@ Phần tóm tắt này bao gồm các lực của các Mục 4.1 đến 4.6, cá
 | $\mathbf{g}$ | gia tốc rơi tự do; $g > 0$ là độ lớn của nó | @sec:weight-and-normal-force |
 | $\mathbf{F}_g$ | trọng lượng, $m\mathbf{g}$; là lực, không bao giờ là khối lượng | @sec:weight-and-normal-force |
 | $\mathbf{F}_N$ | phản lực pháp tuyến; không viết N, vì N được đọc là niutơn | @sec:weight-and-normal-force |
-| $\mathbf{f}$ | lực ma sát | @sec:friction |
-| $f_s$ | lực ma sát nghỉ | @sec:friction |
-| $f_k$ | lực ma sát trượt | @sec:friction |
+| $\mathbf{F}_f$ | lực ma sát | @sec:friction |
+| $F_{f,s}$ | lực ma sát nghỉ | @sec:friction |
+| $F_{f,k}$ | lực ma sát trượt | @sec:friction |
 | $\mu_s$ | hệ số ma sát nghỉ | @sec:friction |
 | $\mu_k$ | hệ số ma sát trượt | @sec:friction |
 | $\theta$ | một góc; ở đây là góc nghiêng của mặt phẳng nghiêng so với phương ngang | @sec:slopes |

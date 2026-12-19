@@ -37,4 +37,4 @@ def push_up(a, b):
     force(b, o, (0, -S * FG), "\\mathbf{F}_g", color=WEIGHT, pos="right")
     force(b, o, mul(S * FN, n), "\\mathbf{F}_N", color=NORMAL, pos="left")
     force(b, o, mul(S * F, u), "\\mathbf{F}", color=PUSH, pos="right")
-    force(b, o, mul(-S * FK, u), "\\mathbf{f}_k", color=FRICTION, pos="below")
+    force(b, o, mul(-S * FK, u), "\\mathbf{F}_{f,k}", color=FRICTION, pos="below")

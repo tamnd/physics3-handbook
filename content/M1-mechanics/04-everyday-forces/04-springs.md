@@ -31,10 +31,10 @@ Why does the law hold at all? A spring at its relaxed length is at equilibrium: 
 A spring scale is a spring with a pointer and a ruler, as in @fig:spring-scale. The scale hangs at rest, so the spring pulls on the load with a force equal to the pull of the load on the hook. Hooke's law makes the marks of the ruler equally spaced, so you can calibrate the scale with two loads and draw the other marks with a ruler.
 
 ::: figure fig:spring-scale {fig=m1-04-spring-scale width=0.6}
-(a) A spring scale with $k = 100\ \mathrm{N/m}$ and a load of 0.50 kg. The marks are 1 cm apart, one for each newton, and the pointer is at 4.9 N. (b) The free-body diagram of the load: the weight $\mathbf{F}_g$ and the pull of the spring $\mathbf{F}_\text{spring}$ are equal and opposite.
+(a) A spring scale with $k = \qty{100}{N/m}$ and a load of 0.50 kg. The marks are 1 cm apart, one for each newton, and the pointer is at 4.9 N. (b) The free-body diagram of the load: the weight $\mathbf{F}_g$ and the pull of the spring $\mathbf{F}_\text{spring}$ are equal and opposite.
 :::
 
-A scale measures the force on its hook, not a mass. A scale marked in kilograms divides that force by $g = 9.81\ \mathrm{m/s^2}$, as the bathroom scale of @sec:weight-and-normal-force does. In a lift that speeds up, or on the Moon, the same mass gives a different reading.
+A scale measures the force on its hook, not a mass. A scale marked in kilograms divides that force by $g = \qty{9.81}{m/s^2}$, as the bathroom scale of @sec:weight-and-normal-force does. In a lift that speeds up, or on the Moon, the same mass gives a different reading.
 
 ## Springs in series and in parallel
 
@@ -53,11 +53,13 @@ $$ k = k_1 + k_2. $$ {#eq:springs-parallel}
 The pair is stiffer than either spring. A car rests on four springs in parallel, one at each wheel.
 
 ::: example ex:springs-series (Two springs in series)
-A spring with $k_1 = 200\ \mathrm{N/m}$ hangs from a hook. A second spring with $k_2 = 300\ \mathrm{N/m}$ hangs from the first, and a mass of 2.0 kg hangs at rest from the second. Find the stretch of each spring and the constant of the pair.
+A spring with $k_1 = \qty{200}{N/m}$ hangs from a hook. A second spring with $k_2 = \qty{300}{N/m}$ hangs from the first, and a mass of 2.0 kg hangs at rest from the second. Find the stretch of each spring and the constant of the pair.
 
-@fig:ex-springs-series shows the free-body diagrams. The mass is at rest, so the lower spring pulls it up with $F = mg = 2.0 \times 9.81\ \mathrm{N} = 19.62\ \mathrm{N}$. The joint has no mass, so the upper spring also carries 19.62 N. The stretches are
-$$ x_1 = \frac{19.62\ \mathrm{N}}{200\ \mathrm{N/m}} = 9.81\ \mathrm{cm}, \qquad x_2 = \frac{19.62\ \mathrm{N}}{300\ \mathrm{N/m}} = 6.54\ \mathrm{cm}. $$
-The total stretch is 16.35 cm. @eq:springs-series gives $1/k = 1/200 + 1/300 = 1/120$, so $k = 120\ \mathrm{N/m}$, and $19.62\ \mathrm{N} / 120\ \mathrm{N/m} = 16.35\ \mathrm{cm}$ again. The softer spring stretches more, and the pair is softer than either spring.
+@fig:ex-springs-series shows the free-body diagrams. The mass is at rest, so the lower spring pulls it up with $F = mg = \qty{2.0}{kg} \times \const{g} = \qty{19.62}{N}$. The joint has no mass, so the upper spring also carries 19.62 N. The stretches are
+<!-- phb:allow U008 9.81 cm is a stretch, not the constant g -->
+$$ x_1 = \frac{\qty{19.62}{N}}{\qty{200}{N/m}} = \qty{9.81}{cm}, \qquad x_2 = \frac{\qty{19.62}{N}}{\qty{300}{N/m}} = \qty{6.54}{cm}. $$
+<!-- phb:allow U003 the spring constants 200, 300 and 120 are in N/m, so 1/k is in m/N -->
+The total stretch is 16.35 cm. @eq:springs-series gives $1/k = 1/200 + 1/300 = 1/120$, so $k = \qty{120}{N/m}$, and $\qty{19.62}{N} / \qty{120}{N/m} = \qty{16.35}{cm}$ again. The softer spring stretches more, and the pair is softer than either spring.
 :::
 
 ::: figure fig:ex-springs-series {fig=m1-04-ex-springs-series width=0.8}
@@ -71,8 +73,10 @@ $$ m\ddot{x} = -kx. $$ {#eq:oscillator}
 You met this equation in school as the equation of simple harmonic motion (S17). Its solution is a cosine.
 
 ::: derivation der:oscillator-solution (The motion of a mass on a spring)
+<!-- phb:allow U003 A is the amplitude, a length, not an area -->
 Try $x(t) = A\cos(\omega t - \varphi)$, with constants $A$, $\omega$ and $\varphi$. Its derivatives are $\dot{x} = -A\omega\sin(\omega t - \varphi)$ and $\ddot{x} = -A\omega^2\cos(\omega t - \varphi) = -\omega^2 x$. Put this into @eq:oscillator: $-m\omega^2 x = -kx$ for all $t$. This holds when
 $$ \omega = \sqrt{\frac{k}{m}}. $$ {#eq:oscillator-omega}
+<!-- phb:allow U003 A is the amplitude, a length, not an area -->
 So $x(t) = A\cos(\omega t - \varphi)$ solves $m\ddot{x} = -kx$ for every amplitude $A$ and every phase $\varphi$. The position and the velocity at $t = 0$ fix $A$ and $\varphi$. The motion repeats after the period $T = 2\pi/\omega = 2\pi\sqrt{m/k}$.
 :::
 
@@ -89,10 +93,10 @@ Lean checks the dimensions with the dimensions of Physlib: $k$ has the dimension
 :::
 
 ::: figure fig:mass-on-spring {fig=m1-04-mass-on-spring width=1.0}
-(a) A block on a table with no friction, fixed to a wall by a spring, with the free-body diagram at the stretch $x$: the weight, the normal force and the spring force $-kx$. (b) The position against time for $m = 0.50\ \mathrm{kg}$, $k = 20\ \mathrm{N/m}$, released from rest at $x = 5\ \mathrm{cm}$: $x = A\cos\omega t$ with $\omega = 6.32\ \mathrm{s^{-1}}$ and $T = 0.99\ \mathrm{s}$.
+(a) A block on a table with no friction, fixed to a wall by a spring, with the free-body diagram at the stretch $x$: the weight, the normal force and the spring force $-kx$. (b) The position against time for $m = \qty{0.50}{kg}$, $k = \qty{20}{N/m}$, released from rest at $x = \qty{5}{cm}$: $x = A\cos\omega t$ with $\omega = \qty{6.32}{s^-1}$ and $T = \qty{0.99}{s}$.
 :::
 
-The period does not depend on the amplitude. A heavy block swings slowly and a stiff spring swings fast, as $T = 2\pi\sqrt{m/k}$ says. For the block of @fig:mass-on-spring, $\omega = \sqrt{20/0.50}\ \mathrm{s^{-1}} = 6.32\ \mathrm{s^{-1}}$ and $T = 0.99\ \mathrm{s}$. A mass that hangs from a vertical spring swings with the same period about its new position of rest, which is lower by $mg/k$. Volume M2 studies oscillations in full: damping, driving, resonance and waves.
+The period does not depend on the amplitude. A heavy block swings slowly and a stiff spring swings fast, as $T = 2\pi\sqrt{m/k}$ says. For the block of @fig:mass-on-spring, $\omega = \sqrt{20/0.50}\ \mathrm{s^{-1}} = \qty{6.32}{s^-1}$ and $T = \qty{0.99}{s}$. A mass that hangs from a vertical spring swings with the same period about its new position of rest, which is lower by $mg/k$. Volume M2 studies oscillations in full: damping, driving, resonance and waves.
 
 ::: check chk:springs
 1. A spring stretches 4.0 cm under a load of 0.20 kg. Find its spring constant.

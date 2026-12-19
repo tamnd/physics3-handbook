@@ -7,7 +7,7 @@ Two home labs test the models of this chapter. In the first you tilt a board und
 ::: lab lab:friction-tilt (A phone on a tilted board) {kind=home kit=phone}
 *Goal.* Measure the coefficient of static friction $\mu_s$ of a phone in its case on a board, with its uncertainty, from the angle at which the phone starts to slide. Then measure the coefficient of kinetic friction $\mu_k$ from a video of the slide, and compare the two.
 
-*Kit.* A phone in its case, with the free app phyphox. A stiff, smooth board of about $60\ \mathrm{cm}$, such as a shelf, and a longer one of about $1\ \mathrm{m}$. A pile of books, a tape measure and masking tape. A cushion or a folded towel. A second phone that films at 60 frames per second.
+*Kit.* A phone in its case, with the free app phyphox. A stiff, smooth board of about $\qty{60}{cm}$, such as a shelf, and a longer one of about $\qty{1}{m}$. A pile of books, a tape measure and masking tape. A cushion or a folded towel. A second phone that films at 60 frames per second.
 
 ::: safety
 The phone slides off the lower end of the board. Put a cushion or a folded towel against that end, so that the phone stops on something soft, and work over a bed or a carpet. Lift the board slowly with both hands. Do not use a board that bends or has splinters.
@@ -34,14 +34,14 @@ The uncertainty of $\mu_s$ is $\sigma_\theta/\cos^2\bar\theta_s$, with $\sigma_\
 *Method, kinetic friction.*
 
 1. Put the long board on the pile of books at an angle steeper than $\bar\theta_s$, for example 30°. Measure the angle with phyphox, with the phone at rest on the board.
-2. Put two marks of tape on the board, $d = 0.80\ \mathrm{m}$ apart along the slope. Put the cushion below the lower mark.
+2. Put two marks of tape on the board, $d = \qty{0.80}{m}$ apart along the slope. Put the cushion below the lower mark.
 3. Set the second phone at the side of the board, so that its video shows both marks. Film at 60 frames per second.
 4. Hold the phone with its front edge at the upper mark, and release it without a push. Make five runs.
 5. In each video, count the frames from the release to the frame where the front edge passes the lower mark. This gives the time $t$ of the slide.
 
 *Analysis, kinetic friction.* The phone starts from rest and has a constant acceleration, so $d = \tfrac12 a t^2$ and $a = 2d/t^2$. Along the slope, as in Section 4.3, $ma = mg\sin\theta - \mu_k\,mg\cos\theta$. So
 $$ \mu_k = \tan\theta - \frac{a}{g\cos\theta} . $$
-In the simulated record, $\theta = 30.0°$ and $t = 0.92\ \mathrm{s}$. Then $a = 1.89\ \mathrm{m/s^2}$ and $\mu_k = 0.577 - 0.222 = 0.355$. An error of one frame at the start and at the end gives about $0.03\ \mathrm{s}$ in $t$, $0.12\ \mathrm{m/s^2}$ in $a$ and $0.015$ in $\mu_k$. An error of 0.3° in $\theta$ adds 0.006. The two add in squares, so $\mu_k = 0.355 \pm 0.016$.
+In the simulated record, $\theta = 30.0°$ and $t = \qty{0.92}{s}$. Then $a = \qty{1.89}{m/s^2}$ and $\mu_k = 0.577 - 0.222 = 0.355$. An error of one frame at the start and at the end gives about $\qty{0.03}{s}$ in $t$, $\qty{0.12}{m/s^2}$ in $a$ and $0.015$ in $\mu_k$. An error of 0.3° in $\theta$ adds 0.006. The two add in squares, so $\mu_k = 0.355 \pm 0.016$.
 
 The phone gives a second value of $\mu_k$ by itself. Its accelerometer measures the force of the board on the phone divided by its mass, and not gravity, as in @lab:lift-height. While the phone slides, this force per unit mass has the part $g\cos\theta$ out of the board and the part $\mu_k g\cos\theta$ of friction up the board. The app takes this force to point straight up, against gravity. So it reads the angle $\arctan\mu_k$ between the force and the normal of the board, and not $\theta$. In @fig:tilt-angle-record (a) the reading drops to 19.5° during the slide, and $\tan 19.5° = 0.354$. This value does not depend on the angle of the board.
 
@@ -59,8 +59,8 @@ You release the filters from a height of 2 m. Stand on a stable step stool or on
 
 *Method.*
 
-1. Put marks of tape on a wall every $0.5\ \mathrm{m}$, from the floor up to $2.0\ \mathrm{m}$. Close the windows and turn off fans, because a draught changes the speed.
-2. Put the phone on its stand about $3\ \mathrm{m}$ from the wall, with the camera at a height of about $1.5\ \mathrm{m}$. The camera then looks almost straight at the last metre of the fall, where the analysis takes its data.
+1. Put marks of tape on a wall every $\qty{0.5}{m}$, from the floor up to $\qty{2.0}{m}$. Close the windows and turn off fans, because a draught changes the speed.
+2. Put the phone on its stand about $\qty{3}{m}$ from the wall, with the camera at a height of about $\qty{1.5}{m}$. The camera then looks almost straight at the last metre of the fall, where the analysis takes its data.
 3. Hold one filter with the open side up and its bottom at the 2.0 m mark, about 10 cm in front of the wall. Start the video and release the filter without a push. Make five drops.
 4. Nest the filters into stacks of 2, 3, 4 and 5, and make five drops of each stack.
 
@@ -74,7 +74,7 @@ A simulated run of the lab, not a measurement. The tracks of the first drop of e
 
 1. In Tracker, set the scale with the marks on the wall. Put the origin at the point of release, with the $y$ axis down.
 2. Track the bottom of the stack in each frame, as in @fig:filter-fall-tracks.
-3. Fit a straight line to $y(t)$ over the last metre, $y > 1\ \mathrm{m}$. Its slope is the speed of the drop.
+3. Fit a straight line to $y(t)$ over the last metre, $y > \qty{1}{m}$. Its slope is the speed of the drop.
 4. For each stack, take the mean of the five speeds and its standard error, the standard deviation divided by $\sqrt{5}$.
 
 The fit over the last metre assumes that the stack is at its terminal speed there. By @eq:fall-tanh, the speed of one filter is within 0.1 percent of $v_t$ long before it falls 1 m. For 5 filters the speed at 1 m is 98 percent of $v_t$, so the fit gives a speed about half a percent low. That is less than the error bars, but it pulls the slope of the next fit down a little. To remove it, fit the whole track with $y = (v_t^2/g)\ln\cosh(gt/v_t)$, with $v_t$ as the free parameter.
@@ -96,7 +96,7 @@ $$ p = 0.495 \pm 0.009, \qquad \chi^2 = 2.1 \text{ for 3 degrees of freedom}. $$
 A simulated run of the lab, not a measurement. (a) The terminal speed against the mass of the stack on logarithmic axes, from the sample record. The error bars, the standard errors of the means, are about 1 percent and smaller than the dots. The solid line is the weighted fit, of slope $0.495 \pm 0.009$. The dashed line has slope 1, the prediction of linear drag, through the point of one filter. (b) The residuals: the percent by which each mean differs from the fitted line, with the same error bars.
 :::
 
-*Comparison.* The slope $0.495 \pm 0.009$ is 0.6 standard uncertainties from $\tfrac12$ and 57 from 1. The simulated record agrees with quadratic drag and rules out linear drag. The value $\chi^2 = 2.1$ for 3 degrees of freedom says that the points scatter about the line as much as their error bars predict, and no more. The Reynolds number of a filter at $1\ \mathrm{m/s}$ is about 9000, in the range of quadratic drag in @fig:reynolds-scale.
+*Comparison.* The slope $0.495 \pm 0.009$ is 0.6 standard uncertainties from $\tfrac12$ and 57 from 1. The simulated record agrees with quadratic drag and rules out linear drag. The value $\chi^2 = 2.1$ for 3 degrees of freedom says that the points scatter about the line as much as their error bars predict, and no more. The Reynolds number of a filter at $\qty{1}{m/s}$ is about 9000, in the range of quadratic drag in @fig:reynolds-scale.
 
-Now fix $p = \tfrac12$. By @eq:terminal-speed, $v_t = K\sqrt{m}$ with $K^2 = 2g/(C_\mathrm{D}\rho A)$. The weighted mean of $v_t/\sqrt{m}$, with $m$ in kilograms, gives $K = 34.5 \pm 0.2$. With $\rho = 1.20\ \mathrm{kg/m^3}$ this gives $C_\mathrm{D}A = 2g/(\rho K^2) = 0.0137 \pm 0.0001\ \mathrm{m^2}$. A filter of 12 cm across has the area $A = 0.0113\ \mathrm{m^2}$, so $C_\mathrm{D} \approx 1.2$, as for an open cup that falls with its open side up. Last, count the frames from the release to the floor for one filter and for four. Compare the times with the prediction of Section 4.6, 1.90 s and 1.07 s.
+Now fix $p = \tfrac12$. By @eq:terminal-speed, $v_t = K\sqrt{m}$ with $K^2 = 2g/(C_\mathrm{D}\rho A)$. The weighted mean of $v_t/\sqrt{m}$, with $m$ in kilograms, gives $K = 34.5 \pm 0.2$. With $\rho = \qty{1.20}{kg/m^3}$ this gives $C_\mathrm{D}A = 2g/(\rho K^2) = 0.0137 \pm 0.0001\ \mathrm{m^2}$. A filter of 12 cm across has the area $A = \qty{0.0113}{m^2}$, so $C_\mathrm{D} \approx 1.2$, as for an open cup that falls with its open side up. Last, count the frames from the release to the floor for one filter and for four. Compare the times with the prediction of Section 4.6, 1.90 s and 1.07 s.
 :::

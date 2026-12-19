@@ -3,9 +3,9 @@ behind with the centre of the curve to the left, at three speeds.
 
 The forces on the car are the weight, the normal force at right angles to the bank and the static friction along
 the bank. Along the horizontal toward the centre and the vertical, Newton's second law gives
-  F_N = m (g cos(theta) + (v^2/r) sin(theta)),   f = m ((v^2/r) cos(theta) - g sin(theta)),
-with f positive down the bank. The design speed is v_d = sqrt(g r tan(theta)) = 18.6 m/s, where f = 0.
-(a) v = 10 m/s: f = -1450 N, up the bank. (b) v = v_d: no friction. (c) v = 25 m/s: f = +1650 N, down the bank.
+  F_N = m (g cos(theta) + (v^2/r) sin(theta)),   F_f = m ((v^2/r) cos(theta) - g sin(theta)),
+with F_f positive down the bank. The design speed is v_d = sqrt(g r tan(theta)) = 18.6 m/s, where F_f = 0.
+(a) v = 10 m/s: F_f = -1450 N, up the bank. (b) v = v_d: no friction. (c) v = 25 m/s: F_f = +1650 N, down the bank.
 The weight and the normal force are to scale, 1 unit of the drawing for 6000 N; the friction is drawn at twice
 that scale, so that its small size can be seen.
 """
@@ -53,7 +53,7 @@ def banked(*panels):
         force(c, centre, (0, -M * G * S), "\\mathbf{F}_g", color=WEIGHT, pos="right")
         force(c, centre, mul(FN * S, n), "\\mathbf{F}_N", color=NORMAL, pos="right")
         if abs(f) > 1:
-            force(c, add(foot, mul(0.5 * math.copysign(1, -f), u)), mul(-f * S * 2, u), "\\mathbf{f}_s",
+            force(c, add(foot, mul(0.5 * math.copysign(1, -f), u)), mul(-f * S * 2, u), "\\mathbf{F}_{f,s}",
                   color=FRICTION, pos="below right" if f < 0 else "above left")
         c.label((0, 2.55), title, pos="center")
         c.arrow((-0.4, -2.0), (-1.4, -2.0), color="muted", width=style.CTRL)

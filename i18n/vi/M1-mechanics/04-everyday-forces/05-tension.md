@@ -1,7 +1,7 @@
 ---
 title: Lực căng, dây và ròng rọc
 source: content/M1-mechanics/04-everyday-forces/05-tension.md
-source_hash: "cbd67edd"
+source_hash: "e13b1db9"
 translator: agent:m1ch04
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ Thủy thủ buộc thuyền vào một cái cọc trên bến bằng vài vòng
 Xét một sợi dây quấn quanh một cái cọc tròn cố định, như trong @fig:rope-element. Tải kéo một đầu với lực căng $F_{T,1}$, còn bạn giữ đầu kia với lực căng nhỏ hơn $F_{T,2}$. Gọi $\theta$ là góc ôm của dây, tính bằng radian: một vòng đủ là $2\pi$. Xét một đoạn dây ngắn tiếp xúc với cọc, ứng với góc nhỏ $\mathrm{d}\theta$.
 
 ::: figure fig:rope-element {fig=m1-04-rope-element width=0.9}
-(a) Một sợi dây quấn quanh cọc, với góc ôm $\theta$, lực kéo của tải $F_{T,1}$ và lực giữ $F_{T,2}$. (b) Giản đồ lực của một đoạn dây ngắn ứng với góc $\mathrm{d}\theta$. Hình vẽ các lực căng $F_T$ và $F_T + \mathrm{d}F_T$ ở hai đầu đoạn dây, phản lực pháp tuyến $\mathrm{d}F_N$ của cọc hướng ra ngoài và lực ma sát $\mathrm{d}f$ dọc theo mặt cọc.
+(a) Một sợi dây quấn quanh cọc, với góc ôm $\theta$, lực kéo của tải $F_{T,1}$ và lực giữ $F_{T,2}$. (b) Giản đồ lực của một đoạn dây ngắn ứng với góc $\mathrm{d}\theta$. Hình vẽ các lực căng $F_T$ và $F_T + \mathrm{d}F_T$ ở hai đầu đoạn dây, phản lực pháp tuyến $\mathrm{d}F_N$ của cọc hướng ra ngoài và lực ma sát $\mathrm{d}F_f$ dọc theo mặt cọc.
 :::
 
 ::: derivation der:capstan (Phương trình tời)
@@ -63,9 +63,9 @@ Tỉ số lớn nhất $F_{T,1}/F_{T,2}$ giữa tải và lực giữ, theo số
 ::: example ex:boat-post (Số vòng dây trên cọc)
 Trong gió mạnh, một con thuyền kéo dây neo của nó với lực 4,0 kN. Dây vòng quanh một cái cọc gỗ trên bến, với $\mu_s = 0{,}30$ giữa dây và cọc. Bạn có thể giữ đầu tự do bằng 50 N. Bạn cần bao nhiêu vòng dây?
 
-@fig:ex-boat-post vẽ cái cọc nhìn từ trên xuống. Tỉ số của hai lực căng là $4000\ \mathrm{N} / 50\ \mathrm{N} = 80$. @eq:capstan cho
-$$ \theta = \frac{\ln 80}{\mu_s} = \frac{4.382}{0.30} = 14.6\ \mathrm{rad} = 2.32\ \text{turns}. $$
-Tức là 2,32 vòng. Vậy bạn cần ít nhất hai vòng rưỡi; ba vòng thì an toàn hơn. Với ba vòng, lực 50 N giữ được tới $50\ \mathrm{N} \times e^{0{,}30 \times 6\pi} = 14\ \mathrm{kN}$.
+@fig:ex-boat-post vẽ cái cọc nhìn từ trên xuống. Tỉ số của hai lực căng là $\qty{4000}{N} / \qty{50}{N} = 80$. @eq:capstan cho
+$$ \theta = \frac{\ln 80}{\mu_s} = \frac{4.382}{0.30} = \qty{14.6}{rad} = 2.32\ \text{turns}. $$
+Tức là 2,32 vòng. Vậy bạn cần ít nhất hai vòng rưỡi; ba vòng thì an toàn hơn. Với ba vòng, lực 50 N giữ được tới $\qty{50}{N} \times e^{0{,}30 \times 6\pi} = \qty{14}{kN}$.
 
 Kiểm tra: với $\mu_s = 0$, công thức cho $F_{T,1} = F_{T,2}$, tức là ròng rọc lí tưởng. Khi không có ma sát, cái cọc chỉ đổi hướng của dây.
 :::
@@ -77,7 +77,7 @@ Kiểm tra: với $\mu_s = 0$, công thức cho $F_{T,1} = F_{T,2}$, tức là r
 Phương trình này cũng dùng được theo chiều ngược lại. Khi bạn hạ một vật nặng bằng dây vắt qua một thanh cố định, vật kéo với lực $F_{T,1}$, và bạn chỉ cần $F_{T,1}e^{-\mu_k\theta}$ để thả nó xuống từ từ, lúc này với ma sát trượt. Người leo núi dùng điều này để thả nhau xuống bằng một lực kéo nhỏ, và thiết bị hãm dây (belay) là một cái cọc nhỏ có góc ôm lớn.
 
 ::: check chk:tension
-1. Một dây lí tưởng kéo một cái hộp 10 kg trên sàn không ma sát, với gia tốc $2{,}0\ \mathrm{m/s^2}$. Tìm lực căng. Lực căng có như nhau ở hai đầu dây không?
+1. Một dây lí tưởng kéo một cái hộp 10 kg trên sàn không ma sát, với gia tốc $\qty{2.0}{m/s^2}$. Tìm lực căng. Lực căng có như nhau ở hai đầu dây không?
 2. Một palăng có ba đoạn dây trên khối ròng rọc động. Lực kéo bao nhiêu thì nâng đều được một vật nặng 600 N?
 3. Với $\mu_s = 0{,}20$, cần bao nhiêu vòng dây đủ quanh một cái cọc để giữ một tải gấp 10 lần lực giữ?
 :::

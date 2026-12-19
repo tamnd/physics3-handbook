@@ -1,12 +1,12 @@
 ---
 title: Bài tập
 source: content/M1-mechanics/04-everyday-forces/exercises.md
-source_hash: "02c411e7"
+source_hash: "65256fba"
 translator: agent:m1ch04
 reviewed_by: ""
 ---
 
-Với mỗi bài có lực, hãy vẽ giản đồ lực trước khi viết phương trình. Lấy $g = 9{,}81\ \mathrm{m/s^2}$.
+Với mỗi bài có lực, hãy vẽ giản đồ lực trước khi viết phương trình. Lấy $g = \qty{9.81}{m/s^2}$.
 
 ::: exercise exr:box-at-rest {level=1 kind=computation}
 Một cái hộp 25 kg nằm yên trên sàn nằm ngang, như trên @fig:exr-box-push. Giữa hộp và sàn có $\mu_s = 0{,}45$ và $\mu_k = 0{,}30$.
@@ -32,7 +32,7 @@ Một người 55 kg đứng trên cân sức khỏe trong thang máy. Lúc than
 :::
 
 ::: exercise exr:parallel-springs {level=1 kind=computation}
-Hai lò xo có $k_1 = 150\ \mathrm{N/m}$ và $k_2 = 250\ \mathrm{N/m}$ treo cạnh nhau và giữ một thanh nằm ngang có đặt một cái hộp 3,0 kg, như trên @fig:exr-parallel-springs. Thanh không có khối lượng. Tìm độ giãn của các lò xo và lực trong mỗi lò xo.
+Hai lò xo có $k_1 = \qty{150}{N/m}$ và $k_2 = \qty{250}{N/m}$ treo cạnh nhau và giữ một thanh nằm ngang có đặt một cái hộp 3,0 kg, như trên @fig:exr-parallel-springs. Thanh không có khối lượng. Tìm độ giãn của các lò xo và lực trong mỗi lò xo.
 :::
 
 ::: figure fig:exr-parallel-springs {fig=m1-04-exr-parallel-springs width=0.4}
@@ -40,7 +40,7 @@ Hai lò xo có $k_1 = 150\ \mathrm{N/m}$ và $k_2 = 250\ \mathrm{N/m}$ treo cạ
 :::
 
 ::: exercise exr:cyclist-drag {level=1 kind=estimation}
-Một người đi xe đạp ngồi thẳng lưng, chạy với tốc độ 30 km/h trên đường nằm ngang khi không có gió. Ước lượng lực cản tác dụng lên người và xe, và công suất mà người đó cần để thắng lực cản. Lấy $C_\mathrm{D}A \approx 0{,}4\ \mathrm{m^2}$ và $\rho = 1{,}2\ \mathrm{kg/m^3}$. Vì sao vận động viên đua xe đạp cúi rạp người xuống?
+Một người đi xe đạp ngồi thẳng lưng, chạy với tốc độ 30 km/h trên đường nằm ngang khi không có gió. Ước lượng lực cản tác dụng lên người và xe, và công suất mà người đó cần để thắng lực cản. Lấy $C_\mathrm{D}A \approx \qty{0.4}{m^2}$ và $\rho = \qty{1.2}{kg/m^3}$. Vì sao vận động viên đua xe đạp cúi rạp người xuống?
 :::
 
 ::: exercise exr:flat-curve {level=1 kind=computation}
@@ -68,7 +68,7 @@ Một ô tô chạy với tốc độ 25 m/s (90 km/h) trên đường nằm nga
 :::
 
 ::: exercise exr:book-on-wall {level=2 kind=derivation}
-Bạn giữ một quyển sách khối lượng $m$ áp vào bức tường thẳng đứng bằng một lực nằm ngang $F$, như trên @fig:exr-book-on-wall. Hệ số ma sát giữa sách và tường là $\mu_s$. Chứng minh rằng quyển sách đứng yên khi $F \ge mg/\mu_s$. Tính lực nhỏ nhất với $m = 0{,}80\ \mathrm{kg}$ và $\mu_s = 0{,}40$. Khi quyển sách đã được giữ, vì sao đẩy mạnh hơn không làm lực ma sát lớn hơn?
+Bạn giữ một quyển sách khối lượng $m$ áp vào bức tường thẳng đứng bằng một lực nằm ngang $F$, như trên @fig:exr-book-on-wall. Hệ số ma sát giữa sách và tường là $\mu_s$. Chứng minh rằng quyển sách đứng yên khi $F \ge mg/\mu_s$. Tính lực nhỏ nhất với $m = \qty{0.80}{kg}$ và $\mu_s = 0{,}40$. Khi quyển sách đã được giữ, vì sao đẩy mạnh hơn không làm lực ma sát lớn hơn?
 :::
 
 ::: figure fig:exr-book-on-wall {fig=m1-04-exr-book-on-wall width=0.4}
@@ -76,9 +76,9 @@ Bạn giữ một quyển sách khối lượng $m$ áp vào bức tường th�
 :::
 
 ::: exercise exr:spring-in-lift {level=2 kind=context}
-Một vật 2,0 kg treo vào một lò xo có $k = 250\ \mathrm{N/m}$ gắn vào trần thang máy, như trên @fig:exr-spring-in-lift.
+Một vật 2,0 kg treo vào một lò xo có $k = \qty{250}{N/m}$ gắn vào trần thang máy, như trên @fig:exr-spring-in-lift.
 
-1. Tìm độ giãn của lò xo khi thang máy đứng yên, và khi thang máy đi lên nhanh dần với gia tốc $1{,}5\ \mathrm{m/s^2}$.
+1. Tìm độ giãn của lò xo khi thang máy đứng yên, và khi thang máy đi lên nhanh dần với gia tốc $\qty{1.5}{m/s^2}$.
 2. Vào một lúc khác, độ giãn là 6,0 cm. Tìm gia tốc của thang máy. Bạn có biết được thang máy đang đi lên hay đi xuống không?
 :::
 
@@ -95,7 +95,7 @@ Một sợi dây vắt qua một thanh tròn cố định không quay, và một
 :::
 
 ::: exercise exr:parachute {level=2 kind=computation}
-Người nhảy dù ở @ex:skydiver đang rơi với tốc độ giới hạn 56 m/s thì mở dù, chiếc dù có $C_\mathrm{D}A = 40\ \mathrm{m^2}$.
+Người nhảy dù ở @ex:skydiver đang rơi với tốc độ giới hạn 56 m/s thì mở dù, chiếc dù có $C_\mathrm{D}A = \qty{40}{m^2}$.
 
 1. Tìm tốc độ giới hạn mới của chị.
 2. Giả sử chiếc dù mở hết ngay lập tức. Chứng minh rằng lực cản ở thời điểm đó bằng $(v_\text{old}/v_\text{new})^2$ lần trọng lượng của chị, và tìm gia tốc của chị.
@@ -103,7 +103,7 @@ Người nhảy dù ở @ex:skydiver đang rơi với tốc độ giới hạn 5
 :::
 
 ::: exercise exr:raindrops {level=2 kind=data}
-Gunn và Kinzer đã đo các tốc độ giới hạn sau của giọt nước trong không khí [@gunn1949]. Một giọt đường kính 1,0 mm rơi với 4,03 m/s. Các tốc độ là 6,49 m/s với 2,0 mm, 8,06 m/s với 3,0 mm và 9,09 m/s với 5,0 mm. Coi mỗi giọt là một quả cầu chịu lực cản bậc hai. Chứng minh rằng $C_\mathrm{D} = 4\rho_\text{water}gd/(3\rho v_t^2)$, và tìm $C_\mathrm{D}$ cho từng giọt, với $\rho_\text{water} = 998\ \mathrm{kg/m^3}$ và $\rho = 1{,}204\ \mathrm{kg/m^3}$. Ở đâu $C_\mathrm{D}$ gần như không đổi, và vì sao nó tăng với giọt lớn nhất?
+Gunn và Kinzer đã đo các tốc độ giới hạn sau của giọt nước trong không khí [@gunn1949]. Một giọt đường kính 1,0 mm rơi với 4,03 m/s. Các tốc độ là 6,49 m/s với 2,0 mm, 8,06 m/s với 3,0 mm và 9,09 m/s với 5,0 mm. Coi mỗi giọt là một quả cầu chịu lực cản bậc hai. Chứng minh rằng $C_\mathrm{D} = 4\rho_\text{water}gd/(3\rho v_t^2)$, và tìm $C_\mathrm{D}$ cho từng giọt, với $\rho_\text{water} = \qty{998}{kg/m^3}$ và $\rho = \qty{1.204}{kg/m^3}$. Ở đâu $C_\mathrm{D}$ gần như không đổi, và vì sao nó tăng với giọt lớn nhất?
 :::
 
 ::: exercise exr:tanh-fall {level=2 kind=derivation}
@@ -124,11 +124,11 @@ Trong một trò đu quay dây xích, các sợi xích dài 5,0 m treo ở mép 
 
 
 ::: exercise exr:filter-steps {level=2 kind=computation}
-Một tờ lọc cà phê có tốc độ giới hạn $v_t = 1{,}10\ \mathrm{m/s}$. Chuyển động rơi không vận tốc đầu của nó tuân theo @eq:fall-drag, $\dot{v} = g(1 - v^2/v_t^2)$. Bạn giải phương trình theo từng bước $\Delta t = 0{,}05\ \mathrm{s}$: $v_{i+1} = v_i + g(1 - v_i^2/v_t^2)\,\Delta t$ và $y_{i+1} = y_i + v_i\,\Delta t$, với $y$ là quãng đường đã rơi.
+Một tờ lọc cà phê có tốc độ giới hạn $v_t = \qty{1.10}{m/s}$. Chuyển động rơi không vận tốc đầu của nó tuân theo @eq:fall-drag, $\dot{v} = g(1 - v^2/v_t^2)$. Bạn giải phương trình theo từng bước $\Delta t = \qty{0.05}{s}$: $v_{i+1} = v_i + g(1 - v_i^2/v_t^2)\,\Delta t$ và $y_{i+1} = y_i + v_i\,\Delta t$, với $y$ là quãng đường đã rơi.
 
-1. Tính $v$ và $y$ tại $t = 0{,}05$; $0{,}10$; $0{,}15$ và $0{,}20\ \mathrm{s}$.
+1. Tính $v$ và $y$ tại $t = 0{,}05$; $0{,}10$; $0{,}15$ và $\qty{0.20}{s}$.
 2. So sánh với các giá trị chính xác của @eq:fall-tanh và $y = (v_t^2/g)\ln\cosh(gt/v_t)$. Giá trị nào trong hai giá trị tính theo bước là quá lớn, giá trị nào là quá nhỏ? Vì sao?
-3. Trong một bảng tính, tiếp tục cho đến khi $y = 2{,}0\ \mathrm{m}$, và tìm thời gian rơi. So sánh nó với giá trị chính xác 1,90 s. Sau đó giảm $\Delta t$ đi một nửa. Sai số thay đổi thế nào?
+3. Trong một bảng tính, tiếp tục cho đến khi $y = \qty{2.0}{m}$, và tìm thời gian rơi. So sánh nó với giá trị chính xác 1,90 s. Sau đó giảm $\Delta t$ đi một nửa. Sai số thay đổi thế nào?
 :::
 
 
@@ -159,7 +159,7 @@ Bạn kéo một chiếc xe trượt tuyết khối lượng $m$ lên mặt ph�
 
 1. Chứng minh rằng lực căng của dây là $F_T = mg(\sin\theta + \mu_k\cos\theta)/(\cos\phi + \mu_k\sin\phi)$.
 2. Chứng minh rằng góc dây tốt nhất vẫn là $\tan\phi = \mu_k$, với mọi mặt nghiêng.
-3. Tính $F_T$ với $m = 30\ \mathrm{kg}$, $\theta = 10°$ và $\mu_k = 0{,}10$, khi dây dọc theo mặt nghiêng và khi dây ở góc tốt nhất.
+3. Tính $F_T$ với $m = \qty{30}{kg}$, $\theta = 10°$ và $\mu_k = 0{,}10$, khi dây dọc theo mặt nghiêng và khi dây ở góc tốt nhất.
 :::
 
 ::: exercise exr:throw-up-drag {level=3 kind=derivation}
@@ -167,7 +167,7 @@ Bạn ném một quả bóng thẳng đứng lên trên với tốc độ $v_0$.
 
 1. Chứng minh rằng khi đi lên $\dot{v} = -g(1 + v^2/v_t^2)$, và quả bóng lên tới đỉnh sau $t_\text{up} = (v_t/g)\arctan(v_0/v_t)$, ở độ cao $h = (v_t^2/2g)\ln(1 + v_0^2/v_t^2)$.
 2. Chứng minh rằng quả bóng rơi trở lại với tốc độ $v_0 v_t/\sqrt{v_0^2 + v_t^2}$, nhỏ hơn $v_0$.
-3. Tính $t_\text{up}$, $h$ và tốc độ cuối với $v_0 = 20\ \mathrm{m/s}$ và $v_t = 30\ \mathrm{m/s}$, và so sánh chúng với các giá trị khi không có lực cản.
+3. Tính $t_\text{up}$, $h$ và tốc độ cuối với $v_0 = \qty{20}{m/s}$ và $v_t = \qty{30}{m/s}$, và so sánh chúng với các giá trị khi không có lực cản.
 :::
 
 ::: exercise exr:heavy-rope-capstan {level=3 kind=derivation}
@@ -178,5 +178,5 @@ $$ \frac{\mathrm{d}F_T}{\mathrm{d}\phi} = \mu\left(F_T + \lambda gR\cos\phi\righ
 2. Giải phương trình này với $F_T = \lambda g L_1$ tại $\phi = -\pi/2$. Chứng minh rằng đầu dây dài nhất mà thanh có thể giữ là
 $$ L_2 = (L_1 + k)\,e^{\mu\pi} + k, \qquad k = \frac{2\mu R}{1 + \mu^2} . $$
 3. Kiểm tra kết quả khi $\mu = 0$ và khi $R \to 0$.
-4. Lấy $\mu = 0{,}30$, $R = 5{,}0\ \mathrm{cm}$ và $L_1 = 1{,}00\ \mathrm{m}$. Tìm $L_2$, và so sánh với giá trị mà @eq:capstan cho khi bỏ qua trọng lượng của phần dây trên thanh.
+4. Lấy $\mu = 0{,}30$, $R = \qty{5.0}{cm}$ và $L_1 = \qty{1.00}{m}$. Tìm $L_2$, và so sánh với giá trị mà @eq:capstan cho khi bỏ qua trọng lượng của phần dây trên thanh.
 :::

@@ -43,7 +43,7 @@ def sledge(a, b):
     force(a, add(start, polar(0.05, phi)), polar(1.3, phi), "\\mathbf{F}_T", color=TENSION, pos="above left")
     force(a, c0, (0, -1.3), "\\mathbf{F}_g", color=WEIGHT, pos="right")
     force(a, (-0.4, 0.05), (0, 1.0), "\\mathbf{F}_N", color=NORMAL, pos="left")
-    force(a, (-1.3, 0.12), (-0.5, 0), "\\mathbf{f}_k", color=FRICTION, pos="left")
+    force(a, (-1.3, 0.12), (-0.5, 0), "\\mathbf{F}_{f,k}", color=FRICTION, pos="left")
     a.arc(start, 0.7, 0, phi, color="ink", width=style.CTRL)
     a.label(add(start, polar(0.7, phi / 2)), "\\phi", pos="right", size="footnotesize")
 

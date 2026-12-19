@@ -51,4 +51,4 @@ def rope_element(a, b):
     force(b, Q, mul(1.5, polar(1, -d)), "\\mathbf{F}_T + \\mathrm{d}\\mathbf{F}_T", color=TENSION, pos="below")
     top = (0, R2 + 0.05)
     force(b, top, (0, 0.8), "\\mathrm{d}\\mathbf{F}_N", color=NORMAL, pos="right")
-    force(b, add(top, (0, 0.06)), (-0.55, 0), "\\mathrm{d}\\mathbf{f}", color=FRICTION, pos="above")
+    force(b, add(top, (0, 0.06)), (-0.55, 0), "\\mathrm{d}\\mathbf{F}_f", color=FRICTION, pos="above")

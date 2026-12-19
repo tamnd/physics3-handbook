@@ -51,7 +51,7 @@ def normal_not_weight(a, b, c):
     centre = block_on(b, p, 0.7, 0.45, TH)
     force(b, centre, (0, -S * M * G), "\\mathbf{F}_g", color=WEIGHT, pos="right", at=0.45)
     force(b, centre, mul(S * FN[1], n), "\\mathbf{F}_N", color=NORMAL, pos="left")
-    force(b, add(p, mul(0.0, u)), mul(S * F_S, u), "\\mathbf{f}_s", color=FRICTION, pos="below")
+    force(b, add(p, mul(0.35, u)), mul(S * F_S, u), "\\mathbf{F}_{f,s}", color=FRICTION, pos="above")
     b.label((0, -1.55), "F_N = 8.50\\,\\mathrm{N}", pos="center", size="footnotesize")
 
     # (c) the parcel in a lift that speeds up on its way up

@@ -1,7 +1,7 @@
 ---
 title: Trọng lượng và phản lực pháp tuyến
 source: content/M1-mechanics/04-everyday-forces/01-weight-and-normal-force.md
-source_hash: "83f1b8ac"
+source_hash: "edc179e2"
 translator: agent:m1ch04
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Mọi vật ở gần Trái Đất đều có trọng lượng, và mọi vật 
 
 ## Trọng lượng
 
-Thả một hòn đá, một quyển sách hay một quả bóng trong không khí lặng, và mỗi vật đều rơi về phía mặt đất với cùng một gia tốc $\mathbf{g}$, có độ lớn khoảng $9{,}81\ \mathrm{m/s^2}$. Chương 1 đã đo gia tốc này. Theo định luật 2 Newton (Chương 3), một vật khối lượng $m$ rơi với gia tốc $\mathbf{g}$ chịu một hợp lực $m\mathbf{g}$. Khi rơi tự do, lực duy nhất là lực hút của Trái Đất, nên lực hút này bằng $m\mathbf{g}$.
+Thả một hòn đá, một quyển sách hay một quả bóng trong không khí lặng, và mỗi vật đều rơi về phía mặt đất với cùng một gia tốc $\mathbf{g}$, có độ lớn khoảng $\const{g}$. Chương 1 đã đo gia tốc này. Theo định luật 2 Newton (Chương 3), một vật khối lượng $m$ rơi với gia tốc $\mathbf{g}$ chịu một hợp lực $m\mathbf{g}$. Khi rơi tự do, lực duy nhất là lực hút của Trái Đất, nên lực hút này bằng $m\mathbf{g}$.
 
 ::: definition def:weight (Trọng lượng)
 **Trọng lượng** của một vật là lực hấp dẫn của Trái Đất tác dụng lên vật:
@@ -18,11 +18,11 @@ $$ \mathbf{F}_g = m\mathbf{g}. $$
 Nó hướng xuống, về phía tâm Trái Đất, và có độ lớn $F_g = mg$. Đơn vị của nó là newton.
 :::
 
-Trọng lượng là một lực, còn khối lượng thì không. Một túi đường khối lượng 1,0 kg có trọng lượng $1{,}0\ \mathrm{kg} \times 9{,}81\ \mathrm{m/s^2} = 9{,}81\ \mathrm{N}$. Trên Mặt Trăng, khối lượng của nó vẫn là 1,0 kg, nhưng trọng lượng chỉ còn khoảng một phần sáu, vì Mặt Trăng hút yếu hơn Trái Đất. Trong lời nói hằng ngày, "trọng lượng" thường có nghĩa là khối lượng, như trên một nhãn hàng ghi "trọng lượng 1 kg". Trong sách này, trọng lượng luôn là một lực, đo bằng newton.
+Trọng lượng là một lực, còn khối lượng thì không. Một túi đường khối lượng 1,0 kg có trọng lượng $\qty{1.0}{kg} \times \const{g} = \qty{9.81}{N}$. Trên Mặt Trăng, khối lượng của nó vẫn là 1,0 kg, nhưng trọng lượng chỉ còn khoảng một phần sáu, vì Mặt Trăng hút yếu hơn Trái Đất. Trong lời nói hằng ngày, "trọng lượng" thường có nghĩa là khối lượng, như trên một nhãn hàng ghi "trọng lượng 1 kg". Trong sách này, trọng lượng luôn là một lực, đo bằng newton.
 
 Trọng lượng tác dụng lên mọi phần của vật. Trong giản đồ lực, ta vẽ nó bằng một mũi tên duy nhất đặt ở tâm của vật. Chương 5 cho thấy cách vẽ này đúng khi xét chuyển động của khối tâm. Chương 8 cho thấy nó cũng đúng khi xét mômen lực, nếu $\mathbf{g}$ như nhau tại mọi điểm của vật.
 
-Giá trị của $g$ thay đổi một chút từ nơi này sang nơi khác trên Trái Đất, không quá 1 phần trăm. Chương 11 giải thích sự thay đổi theo độ cao, và Chương 13 giải thích phần do Trái Đất tự quay. Trong chương này ta dùng $g = 9{,}81\ \mathrm{m/s^2}$.
+Giá trị của $g$ thay đổi một chút từ nơi này sang nơi khác trên Trái Đất, không quá 1 phần trăm. Chương 11 giải thích sự thay đổi theo độ cao, và Chương 13 giải thích phần do Trái Đất tự quay. Trong chương này ta dùng $g = \qty{9.81}{m/s^2}$.
 
 ## Phản lực pháp tuyến
 
@@ -41,7 +41,7 @@ Làm sao mặt bàn biết phải đẩy mạnh đến mức nào? Mặt bàn kh
 Vậy phản lực pháp tuyến không có công thức riêng. Nó là một lực liên kết: nó nhận giá trị vừa đủ để vật không lún vào bề mặt. Bạn tìm nó từ định luật 2 Newton, sau khi đã biết chuyển động. @fig:normal-adjusts cho ba trường hợp với một quyển sách 1,0 kg. Lần nào quyển sách cũng nằm yên, nên hợp lực bằng không, và phản lực pháp tuyến thay đổi theo từng trường hợp.
 
 ::: figure fig:normal-adjusts {fig=m1-04-normal-adjusts width=1.0}
-Phản lực pháp tuyến lên một quyển sách 1,0 kg nằm yên trên mặt bàn, vẽ theo tỉ lệ. (a) Không có lực nào khác: $F_N = F_g = 9{,}81\ \mathrm{N}$. (b) Một bàn tay ấn xuống với lực 5,0 N: $F_N = 14{,}81\ \mathrm{N}$. (c) Một sợi dây kéo lên với lực 5,0 N: $F_N = 4{,}81\ \mathrm{N}$. Trọng lượng không đổi trong cả ba trường hợp.
+Phản lực pháp tuyến lên một quyển sách 1,0 kg nằm yên trên mặt bàn, vẽ theo tỉ lệ. (a) Không có lực nào khác: $F_N = F_g = \qty{9.81}{N}$. (b) Một bàn tay ấn xuống với lực 5,0 N: $F_N = \qty{14.81}{N}$. (c) Một sợi dây kéo lên với lực 5,0 N: $F_N = \qty{4.81}{N}$. Trọng lượng không đổi trong cả ba trường hợp.
 :::
 
 Nếu sợi dây trên @fig:normal-adjusts kéo lên với lực lớn hơn 9,81 N, phương trình cho $F_N$ âm. Bề mặt không thể kéo, nên quyển sách rời khỏi mặt bàn. Cũng phép thử này cho bạn biết khi nào một ô tô rời mặt đường ở đỉnh một con dốc, và khi nào một xe goòng rời đường ray ở đỉnh một vòng lộn (Mục 4.7).
@@ -63,17 +63,17 @@ $$ F_N = m\,(g + a_y). $$ {#eq:apparent-weight}
 Khi thang máy đi lên nhanh dần, $a_y > 0$ và cân chỉ nhiều hơn khối lượng của bạn. Khi thang máy đi lên chậm dần, $a_y < 0$ và cân chỉ ít hơn. @fig:lift-scale cho bản ghi của một chuyến đi.
 
 ::: figure fig:lift-scale {fig=m1-04-lift-scale width=1.0}
-Số chỉ của một chiếc cân sức khỏe trong một chuyến thang máy đi lên, với một người khối lượng 70 kg. Thang máy đi lên nhanh dần với gia tốc $1{,}2\ \mathrm{m/s^2}$, rồi chuyển động đều, rồi chậm dần với gia tốc $1{,}5\ \mathrm{m/s^2}$. Số chỉ là $F_N/g$ theo @eq:apparent-weight. Đây là một lần chạy mô phỏng có nhiễu 0,3 kg, không phải số đo.
+Số chỉ của một chiếc cân sức khỏe trong một chuyến thang máy đi lên, với một người khối lượng 70 kg. Thang máy đi lên nhanh dần với gia tốc $\qty{1.2}{m/s^2}$, rồi chuyển động đều, rồi chậm dần với gia tốc $\qty{1.5}{m/s^2}$. Số chỉ là $F_N/g$ theo @eq:apparent-weight. Đây là một lần chạy mô phỏng có nhiễu 0,3 kg, không phải số đo.
 :::
 
 ::: example ex:lift (Thang máy chuyển động chậm dần)
-Một người khối lượng 70 kg đứng trên một chiếc cân sức khỏe trong thang máy. Thang máy đi lên và chậm dần với gia tốc $1{,}5\ \mathrm{m/s^2}$. Cân chỉ bao nhiêu? Cân chỉ bao nhiêu khi thang máy đi xuống và chậm dần với cùng gia tốc đó?
+Một người khối lượng 70 kg đứng trên một chiếc cân sức khỏe trong thang máy. Thang máy đi lên và chậm dần với gia tốc $\qty{1.5}{m/s^2}$. Cân chỉ bao nhiêu? Cân chỉ bao nhiêu khi thang máy đi xuống và chậm dần với cùng gia tốc đó?
 
-@fig:ex-lift-fbd cho giản đồ lực. Thang máy đi lên và chậm dần, nên gia tốc của nó hướng xuống: $a_y = -1{,}5\ \mathrm{m/s^2}$. Từ @eq:apparent-weight,
-$$ F_N = 70\ \mathrm{kg} \times (9.81 - 1.5)\ \mathrm{m/s^2} = 581.7\ \mathrm{N}. $$
-Cân chỉ $581{,}7\ \mathrm{N} / 9{,}81\ \mathrm{m/s^2} = 59{,}3\ \mathrm{kg}$. Người đó có vẻ nhẹ đi 10,7 kg.
+@fig:ex-lift-fbd cho giản đồ lực. Thang máy đi lên và chậm dần, nên gia tốc của nó hướng xuống: $a_y = \qty{-1.5}{m/s^2}$. Từ @eq:apparent-weight,
+$$ F_N = \qty{70}{kg} \times (\const{g} - \qty{1.5}{m/s^2}) = \qty{581.7}{N}. $$
+Cân chỉ $\qty{581.7}{N} / \const{g} = \qty{59.3}{kg}$. Người đó có vẻ nhẹ đi 10,7 kg.
 
-Khi thang máy đi xuống và chậm dần, gia tốc hướng lên: $a_y = +1{,}5\ \mathrm{m/s^2}$. Khi đó $F_N = 70\ \mathrm{kg} \times 11{,}31\ \mathrm{m/s^2} = 791{,}7\ \mathrm{N}$, và cân chỉ 80,7 kg. Chỉ hướng của gia tốc là quan trọng, không phải hướng của chuyển động.
+Khi thang máy đi xuống và chậm dần, gia tốc hướng lên: $a_y = \qty{+1.5}{m/s^2}$. Khi đó $F_N = \qty{70}{kg} \times \qty{11.31}{m/s^2} = \qty{791.7}{N}$, và cân chỉ 80,7 kg. Chỉ hướng của gia tốc là quan trọng, không phải hướng của chuyển động.
 :::
 
 ::: figure fig:ex-lift-fbd {fig=m1-04-ex-lift-fbd width=0.8}
@@ -84,7 +84,7 @@ Nếu cáp thang máy bị đứt, thang máy và người cùng rơi với $a_y
 
 ::: check chk:weight-and-normal-force
 1. Một cái hộp 2,0 kg nằm yên trên sàn, và bạn ấn xuống nó với lực 15 N. Phản lực pháp tuyến của sàn lên hộp bằng bao nhiêu?
-2. Một thang máy đi xuống và nhanh dần với gia tốc $2{,}0\ \mathrm{m/s^2}$. Cân sức khỏe chỉ bao nhiêu với một người 60 kg?
+2. Một thang máy đi xuống và nhanh dần với gia tốc $\qty{2.0}{m/s^2}$. Cân sức khỏe chỉ bao nhiêu với một người 60 kg?
 3. Một quyển sách nằm yên trên mặt bàn. Hãy chỉ ra lực đối theo định luật 3 Newton của trọng lượng của nó, và của phản lực pháp tuyến lên nó.
 4. Một em bé 30 kg đứng trên cân trong thang máy. Cân chỉ 33 kg. Bạn có biết thang máy đi lên hay đi xuống không? Bạn biết được điều gì?
 :::

@@ -1,7 +1,7 @@
 """M1, Chapter 4, fig:repose-angle. A pile of dry sand stands at its angle of repose.
 
 Left: the pile, with grains drawn on its slope; the slope makes the angle theta_r with the floor. Right: the free-body
-diagram of one grain on the surface, which is about to slide: friction f_s = mu_s F_N up the slope, so that tan
+diagram of one grain on the surface, which is about to slide: friction F_{f,s} = mu_s F_N up the slope, so that tan
 theta_r = mu_s. The pile is drawn at 34 degrees, a typical angle for dry sand.
 """
 
@@ -40,5 +40,5 @@ def repose(a, b):
     body_dot(b, o)
     force(b, o, (0, -S), "\\mathbf{F}_g", color=WEIGHT, pos="right")
     force(b, o, mul(S * math.cos(math.radians(TH)), n), "\\mathbf{F}_N", color=NORMAL, pos="left")
-    force(b, o, mul(S * math.sin(math.radians(TH)), u), "\\mathbf{f}_s", color=FRICTION, pos="right")
+    force(b, o, mul(S * math.sin(math.radians(TH)), u), "\\mathbf{F}_{f,s}", color=FRICTION, pos="right")
     b.segment(mul(-1.0, u), mul(1.0, u), color="muted", width=style.CONSTR, dash="dashed")

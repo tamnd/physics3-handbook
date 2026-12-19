@@ -1,7 +1,7 @@
 ---
 title: Những quan niệm sai về các lực trong đời sống
 source: content/M1-mechanics/04-everyday-forces/09-everyday-forces-misconceptions.md
-source_hash: "0ecf0653"
+source_hash: "57c55d69"
 translator: agent:m1ch04
 reviewed_by: ""
 ---
@@ -13,19 +13,19 @@ Các lực của chương này là các lực của đời sống hằng ngày, 
 :::
 
 ::: figure fig:misconception-normal-equals-weight {fig=m1-04-misconception-normal-equals-weight width=1.0}
-Ba vật 1,0 kg, mỗi vật có trọng lượng $F_g = 9{,}81\ \mathrm{N}$, vẽ theo cùng một tỉ lệ. (a) Một quyển sách nằm yên trên bàn, bị một bàn tay ấn xuống với lực 5,0 N: $F_N = 14{,}81\ \mathrm{N}$. (b) Một khối gỗ nằm yên trên mặt nghiêng 30°: $F_N = mg\cos 30° = 8{,}50\ \mathrm{N}$, và lực ma sát nghỉ giữ nó dọc theo mặt nghiêng. (c) Một gói hàng trên sàn thang máy đang tăng tốc đi lên với gia tốc $2{,}0\ \mathrm{m/s^2}$: $F_N = 11{,}81\ \mathrm{N}$.
+Ba vật 1,0 kg, mỗi vật có trọng lượng $F_g = \qty{9.81}{N}$, vẽ theo cùng một tỉ lệ. (a) Một quyển sách nằm yên trên bàn, bị một bàn tay ấn xuống với lực 5,0 N: $F_N = \qty{14.81}{N}$. (b) Một khối gỗ nằm yên trên mặt nghiêng 30°: $F_N = mg\cos 30° = \qty{8.50}{N}$, và lực ma sát nghỉ giữ nó dọc theo mặt nghiêng. (c) Một gói hàng trên sàn thang máy đang tăng tốc đi lên với gia tốc $\qty{2.0}{m/s^2}$: $F_N = \qty{11.81}{N}$.
 :::
 
 ::: misconception mis:friction-opposes-motion (Lực ma sát luôn ngược chiều chuyển động của vật)
-"Lực ma sát luôn hướng về phía sau, ngược với chuyển động." Lực ma sát chống lại sự trượt giữa hai bề mặt, chứ không chống lại chuyển động của vật. Hãy xét một thùng hàng 20 kg trên thùng xe tải đang tăng tốc với gia tốc $1{,}5\ \mathrm{m/s^2}$, trên @fig:misconception-friction-opposes-motion. Thùng hàng tăng tốc cùng xe tải, nên phải có một lực hướng về phía trước $20 \times 1{,}5\ \mathrm{N} = 30\ \mathrm{N}$ tác dụng lên nó. Lực nằm ngang duy nhất lên thùng hàng là lực ma sát nghỉ của sàn xe, nên lực ma sát hướng về phía trước, theo chiều chuyển động. Nếu không có nó, sàn xe sẽ trượt về phía trước bên dưới thùng hàng. Với $\mu_s = 0{,}40$, thùng hàng đứng yên trên sàn xe cho đến gia tốc $\mu_s g = 3{,}9\ \mathrm{m/s^2}$. Điều này cũng đúng với bàn chân của bạn khi bạn đi bộ và với lốp của một ô tô đang tăng tốc. Xem @sec:friction.
+"Lực ma sát luôn hướng về phía sau, ngược với chuyển động." Lực ma sát chống lại sự trượt giữa hai bề mặt, chứ không chống lại chuyển động của vật. Hãy xét một thùng hàng 20 kg trên thùng xe tải đang tăng tốc với gia tốc $\qty{1.5}{m/s^2}$, trên @fig:misconception-friction-opposes-motion. Thùng hàng tăng tốc cùng xe tải, nên phải có một lực hướng về phía trước $\qty{20}{kg} \times \qty{1.5}{m/s^2} = \qty{30}{N}$ tác dụng lên nó. Lực nằm ngang duy nhất lên thùng hàng là lực ma sát nghỉ của sàn xe, nên lực ma sát hướng về phía trước, theo chiều chuyển động. Nếu không có nó, sàn xe sẽ trượt về phía trước bên dưới thùng hàng. Với $\mu_s = 0{,}40$, thùng hàng đứng yên trên sàn xe cho đến gia tốc $\mu_s g = \qty{3.9}{m/s^2}$. Điều này cũng đúng với bàn chân của bạn khi bạn đi bộ và với lốp của một ô tô đang tăng tốc. Xem @sec:friction.
 :::
 
 ::: figure fig:misconception-friction-opposes-motion {fig=m1-04-misconception-friction-opposes-motion width=1.0}
-(a) Một thùng hàng 20 kg trên thùng một xe tải đang tăng tốc sang phải với gia tốc $1{,}5\ \mathrm{m/s^2}$; thùng hàng không trượt trên sàn xe. (b) Giản đồ lực của thùng hàng: trọng lượng, phản lực pháp tuyến của sàn xe, và lực ma sát nghỉ $f_s = 30\ \mathrm{N}$, hướng về phía trước, theo chiều chuyển động và chiều gia tốc.
+(a) Một thùng hàng 20 kg trên thùng một xe tải đang tăng tốc sang phải với gia tốc $\qty{1.5}{m/s^2}$; thùng hàng không trượt trên sàn xe. (b) Giản đồ lực của thùng hàng: trọng lượng, phản lực pháp tuyến của sàn xe, và lực ma sát nghỉ $F_{f,s} = \qty{30}{N}$, hướng về phía trước, theo chiều chuyển động và chiều gia tốc.
 :::
 
 ::: misconception mis:friction-area (Lực ma sát tăng theo diện tích tiếp xúc)
-"Một lốp xe rộng hay một viên gạch đặt trên mặt lớn bám tốt hơn, vì có nhiều bề mặt chạm nhau hơn." Lực ma sát khô, $f_k = \mu_k F_N$ hoặc tối đa $\mu_s F_N$, không phụ thuộc vào diện tích biểu kiến. Sự tiếp xúc thật xảy ra ở đỉnh của những chỗ gồ ghề nhỏ, và diện tích tiếp xúc thật tăng theo tải, chứ không theo diện tích biểu kiến. Một mặt lớn hơn chia cùng một tải cho nhiều chỗ gồ ghề hơn, và mỗi chỗ bị ép ít hơn. @fig:friction-area vẽ viên gạch trên hai mặt với cùng một lực ma sát. Lốp xe là một trường hợp khác: cao su không tuân theo mô hình ma sát khô, như @sec:friction giải thích.
+"Một lốp xe rộng hay một viên gạch đặt trên mặt lớn bám tốt hơn, vì có nhiều bề mặt chạm nhau hơn." Lực ma sát khô, $F_{f,k} = \mu_k F_N$ hoặc tối đa $\mu_s F_N$, không phụ thuộc vào diện tích biểu kiến. Sự tiếp xúc thật xảy ra ở đỉnh của những chỗ gồ ghề nhỏ, và diện tích tiếp xúc thật tăng theo tải, chứ không theo diện tích biểu kiến. Một mặt lớn hơn chia cùng một tải cho nhiều chỗ gồ ghề hơn, và mỗi chỗ bị ép ít hơn. @fig:friction-area vẽ viên gạch trên hai mặt với cùng một lực ma sát. Lốp xe là một trường hợp khác: cao su không tuân theo mô hình ma sát khô, như @sec:friction giải thích.
 :::
 
 ::: misconception mis:heavy-slides-faster (Vật nặng hơn trượt xuống dốc nhanh hơn)
