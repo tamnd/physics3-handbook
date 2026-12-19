@@ -85,7 +85,7 @@ Left: a body on a circle at two times, $\Delta t$ apart, with the velocities $\m
 ::: example ex:salad-spinner-rim (The rim of a salad spinner)
 The basket of a salad spinner has a radius of 0.11 m and turns 10 times per second. Find the speed and the acceleration of a lettuce leaf at the rim.
 
-The angular velocity is $\omega = 2\pi f = 2\pi \times 10$ rad/s $= 62.83$ rad/s. The speed is $v = \omega r = 62.83 \times 0.11$ m/s $= 6.91$ m/s. The acceleration is $a = \omega^2 r = 62.83^2 \times 0.11$ m/s² $= 434$ m/s², about 44 times $g$. It points to the axis of the basket. The water drops on the leaf need this acceleration to stay on their circle, and the leaf cannot give it to them, so they fly off. Chapter 3 says why. @lab:salad-spinner measures $a$ against $\omega$ with a phone in the basket.
+The angular velocity is $\omega = 2\pi f = 2\pi \times 10$ rad/s $= 62.83$ rad/s. The speed is $v = \omega r = 62.83 \times 0.11$ m/s $= 6.91$ m/s. The acceleration is $a = \omega^2 r = 62.83^2 \times 0.11$ m/s² $= 434$ m/s², about 44 times $g$. It points to the axis of the basket. The water drops on the leaf need this acceleration to stay on their circle, and the leaf cannot give it to them, so they fly off. Chapter 3 says why. A lab of this chapter measures $a$ against $\omega$ with a phone in the basket.
 :::
 
 ::: example ex:moon-acceleration (The acceleration of the Moon)

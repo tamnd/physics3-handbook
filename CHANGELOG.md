@@ -4,14 +4,13 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
-### Added
-
-- `sims/M1/slip-roll`, a solid ball that starts down a slope with no spin, slides, then rolls: its tests check the end of the slip against the formulas and the energy lost to friction over the sliding distance. The figure `m1-08-slip-then-roll` (en, vi) draws its output: v and omega R, and the energies.
-
 ## [0.1.4] - 2026-12-20
 
 ### Added
 
+- E1 chapter 4, Electric potential, has its first part: work, potential and equipotentials (#309).
+- M1 chapter 8, Rotation, has work in rotation, rolling, translation with rotation, the labs, the misconceptions and the end files (#312).
+- M1 chapter 11, Gravitation, has the potential energy, g on the Earth, the Cavendish experiment and the labs (#314).
 - E1 chapter 3, Gauss's law, has its first part: flux, Gauss's law and the use of symmetry (#297).
 - M1 chapter 3, Newton's laws, has the labs, the misconceptions, the notation of shelf M, the computed examples and the Lean boxes (#301).
 - M1 chapter 13, Accelerated frames, has its first part: linear acceleration, the equivalence principle, tides and rotating frames (#300).
@@ -19,6 +18,7 @@ All notable changes to the handbook are recorded in this file. The versions foll
 - `sims/M1/hohmann`, the Hohmann transfer from a circular orbit 300 km up to the geostationary orbit: the burns by vis-viva, then the flight by velocity Verlet, whose apogee, time and second burn agree with the plan. The figure `m1-12-hohmann-geo` (en, vi) draws the flight to scale (#298).
 - `lean/book.json` from physics3-lean v0.0.4, with 41 ties of M1: the moment of inertia of a uniform solid ball and the parallel axis theorem of chapter 8, and the ties of v0.0.3. `EDITION` pins physics3-lean v0.0.4 (commit dae4bae) (#302).
 - `sims/M1/foucault`, the Foucault pendulum of the Pantheon by RK4: its tests check the path against the exact solution and the turn of the plane of the swing, Omega sin(phi), 11.33 degrees per hour in Paris. The figure `m1-13-foucault-path` (en, vi) draws its output: the path over 8 periods with the rotation 200 times larger, and the angle of the plane over 24 hours (#303).
+- `sims/M1/slip-roll`, a solid ball that starts down a slope with no spin, slides, then rolls: its tests check the end of the slip against the formulas and the energy lost to friction over the sliding distance. The figure `m1-08-slip-then-roll` (en, vi) draws its output: v and omega R, and the energies (#305).
 - E1 Electricity and magnetism has its first text: chapter 1, Charge, in English and Vietnamese, with two fixes to the front matter (#265), and chapter 2, The electric field: the field, the field lines, the dipole, continuous charge, motion in a field, a dipole in a field, the can-meter lab and the misconceptions (#270, #290).
 - M1 chapter 2, Motion in space, has projectiles in air, circular motion, the answers, the Lean boxes and the Vietnamese alt text (#288).
 - M1 chapter 4, Everyday forces, has forces in circles, the two labs, the misconceptions, the end figures and the raindrop data set (#263).
@@ -36,12 +36,15 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ### Changed
 
+- M1 chapters 1, 5 and 6 write their units as `\qty{}{}` and g as `\const{g}`, with Lean boxes, and chapter 6 has the ISO symbols of friction (#306, #307, #308).
 - `EDITION` pins physics3-agent v0.1.1 (#292): the books have the rust accent of the site, the EPUB passes epubcheck, the units and the computed examples are checked, and `phb release --remote` builds the books on a server.
 - The content format has units, constants and computed examples: `\qty{}{}`, `\const{}` and the checks of phb v0.1.1 (#273).
 - The constant g of the handbook, and the symbols of M1 that `quantities.yaml` did not have (#272). The friction force of shelf M is F_f in the notation (#278).
 
 ### Fixed
 
+- The review of M1 chapter 4 (#313).
+- M1 chapter 2 names the salad spinner lab in words, not with `@lab:salad-spinner`: the lab is not written yet, and M1 has a folder for each chapter now, so the open reference is a fault (R002) and not a warning.
 - The pictures of the ten figures of E1 chapter 2, part 2, in English and Vietnamese, which #290 did not commit (F003, P001).
 - The review of M1 chapter 12: the scale of Mars, the third law in the data, the period of the Moon and the labels of the figures (#294). The alt text of the Mars figure has no banned word (#296).
 - M1 chapter 4 has the units pass and the ISO symbols of friction, in English and Vietnamese (#299).
