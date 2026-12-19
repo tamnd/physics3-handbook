@@ -33,5 +33,5 @@ A rubber ball and a putty ball of the same mass hit the floor at the same speed 
 :::
 
 ::: misconception mis:assist-from-nowhere (A gravity assist makes energy from nothing)
-"The probe comes back out of the gravity of the planet at the speed it went in, so how can it gain energy?" It leaves at the same speed relative to the planet, but the planet moves. In the frame of the Sun the probe gains kinetic energy, and the planet loses exactly as much. The planet is so heavy that its change of speed, about \qty{1e-20}{m/s}, can never be measured. But its change of energy is not small. See @sec:real-collisions and @ex:jupiter-assist.
+"The probe leaves the planet at the speed it came in with. How can it gain energy?" It leaves at the same speed relative to the planet, but the planet moves. In the frame of the Sun the probe gains kinetic energy, and the planet loses exactly as much. The planet is so heavy that its change of speed, about \qty{1e-20}{m/s}, can never be measured. But its change of energy is not small. See @sec:real-collisions and @ex:jupiter-assist.
 :::

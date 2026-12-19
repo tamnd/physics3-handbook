@@ -1,7 +1,7 @@
 ---
 title: Những quan niệm sai về va chạm
 source: content/M1-mechanics/07-collisions/07-collision-misconceptions.md
-source_hash: "6c2e1d09"
+source_hash: "ab4c2f71"
 translator: agent:m1ch07
 reviewed_by: ""
 ---
@@ -37,5 +37,5 @@ Một quả bóng cao su và một quả bóng đất nặn có cùng khối lư
 :::
 
 ::: misconception mis:assist-from-nowhere (Trợ lực hấp dẫn tạo ra năng lượng từ hư không)
-"Tàu thăm dò ra khỏi trường hấp dẫn của hành tinh với tốc độ bằng tốc độ lúc đi vào, vậy làm sao nó nhận thêm năng lượng được?" Nó rời đi với cùng tốc độ so với hành tinh, nhưng hành tinh chuyển động. Trong hệ quy chiếu của Mặt Trời, tàu thăm dò nhận thêm động năng, và hành tinh mất đúng bằng lượng đó. Hành tinh nặng đến mức độ thay đổi tốc độ của nó, khoảng \qty{1e-20}{m/s}, không bao giờ đo được. Nhưng độ thay đổi năng lượng của nó không nhỏ. Xem @sec:real-collisions và @ex:jupiter-assist.
+"Tàu thăm dò rời hành tinh với tốc độ bằng tốc độ lúc đi vào. Làm sao nó nhận thêm năng lượng được?" Nó rời đi với cùng tốc độ so với hành tinh, nhưng hành tinh chuyển động. Trong hệ quy chiếu của Mặt Trời, tàu thăm dò nhận thêm động năng, và hành tinh mất đúng bằng lượng đó. Hành tinh nặng đến mức độ thay đổi tốc độ của nó, khoảng \qty{1e-20}{m/s}, không bao giờ đo được. Nhưng độ thay đổi năng lượng của nó không nhỏ. Xem @sec:real-collisions và @ex:jupiter-assist.
 :::
