@@ -20,6 +20,10 @@ $$ \frac{\mathrm{d}\mathbf{L}}{\mathrm{d}t} = \sum_i \mathbf{r}_i\times\mathbf{F
 The rate of change of the total angular momentum about $O$ is the net external torque about $O$. If the net external torque is zero, $\mathbf{L}$ is constant.
 :::
 
+::: lean der:angular-momentum-conservation-system
+Lean checks the two parts for a system of a finite number of particles. Particle $i$ obeys the second law with the net force $\sum_j \mathbf{F}_{ij} + \mathbf{F}_i^{\text{ext}}$. The internal forces obey the third law, $\mathbf{F}_{ji} = -\mathbf{F}_{ij}$, and lie on the line that joins the two particles, $(\mathbf{r}_i - \mathbf{r}_j)\times\mathbf{F}_{ij} = \mathbf{0}$. Then the derivative of $\mathbf{L}$ at each time is $\sum_i \mathbf{r}_i\times\mathbf{F}_i^{\text{ext}}$. When all the external forces are zero, $\mathbf{L}$ at each time is equal to its value at $t = 0$.
+:::
+
 @fig:internal-forces-central shows the step that matters. The two internal forces of a pair have the same line, so they have the same lever arm about any point. Their torques are equal in size and opposite in direction, and they cancel. The forces of gravity, of a stretched rod and of contact between two small bodies lie on the line that joins the bodies, as Section 3.4 says. For all the forces of this volume, the internal torques cancel.
 
 ::: figure fig:internal-forces-central {fig=m1-09-internal-forces-central width=1}

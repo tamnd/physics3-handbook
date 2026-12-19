@@ -1,7 +1,7 @@
 ---
 title: Mômen động lượng của một hạt
 source: content/M1-mechanics/09-angular-momentum/01-angular-momentum-of-a-particle.md
-source_hash: "f104680b"
+source_hash: "ef6eafb5"
 translator: agent:m1ch09
 reviewed_by: ""
 ---
@@ -69,6 +69,10 @@ Một hạt khối lượng $m$ chuyển động trong một hệ quy chiếu qu
 $$ \frac{\mathrm{d}\mathbf{L}}{\mathrm{d}t} = \frac{\mathrm{d}\mathbf{r}}{\mathrm{d}t}\times m\mathbf{v} + \mathbf{r}\times m\frac{\mathrm{d}\mathbf{v}}{\mathrm{d}t} . $$
 $O$ đứng yên, nên $\mathrm{d}\mathbf{r}/\mathrm{d}t = \mathbf{v}$. Số hạng thứ nhất là $\mathbf{v}\times m\mathbf{v}$, tích có hướng của hai vectơ song song, nên bằng không. Trong số hạng thứ hai, $m\,\mathrm{d}\mathbf{v}/\mathrm{d}t = \mathbf{F}$ theo định luật 2 Newton. Vậy
 $$ \frac{\mathrm{d}\mathbf{L}}{\mathrm{d}t} = \mathbf{r}\times\mathbf{F} = \boldsymbol{\tau} . $$ {#eq:torque-angular-momentum}
+:::
+
+::: lean der:torque-angular-momentum
+Lean kiểm tra @eq:torque-angular-momentum cho một chất điểm có khối lượng $m$ chuyển động trên một đường $\mathbf{r}(t)$ khả vi hai lần trong không gian, với $O$ đứng yên trong một hệ quy chiếu quán tính. Tại mỗi thời điểm $t$, đạo hàm của $\mathbf{L} = \mathbf{r}\times m\mathbf{v}$ là $\mathbf{r}\times m\mathbf{a}$. Khi chất điểm tuân theo định luật 2 Newton, $m\mathbf{a} = \mathbf{F}$, đạo hàm này là mômen lực $\mathbf{r}\times\mathbf{F}$.
 :::
 
 Ta gọi @eq:torque-angular-momentum là **định lí mômen động lượng**: mômen lực đối với một điểm cố định bằng tốc độ biến thiên của mômen động lượng đối với chính điểm đó. Định lí không chứa vật lí mới. Nó là định luật 2 Newton, được nhân có hướng với $\mathbf{r}$ từ bên trái. Nhưng nó đưa định luật 2 về một dạng phù hợp với chuyển động quay, như @fig:torque-changes-l cho thấy. Trong một khoảng thời gian ngắn $\mathrm{d}t$, mômen lực cộng thêm vectơ nhỏ $\mathrm{d}\mathbf{L} = \boldsymbol{\tau}\,\mathrm{d}t$ vào $\mathbf{L}$. Mômen lực cùng phương với $\mathbf{L}$ làm $\mathbf{L}$ dài ra. Mômen lực vuông góc với $\mathbf{L}$ làm $\mathbf{L}$ quay mà không đổi độ lớn. Mục 9.4 dùng trường hợp thứ hai này để giải thích bánh xe ở @fig:predict-wheel.
