@@ -67,6 +67,10 @@ $O$ is at rest, so $\mathrm{d}\mathbf{r}/\mathrm{d}t = \mathbf{v}$. The first te
 $$ \frac{\mathrm{d}\mathbf{L}}{\mathrm{d}t} = \mathbf{r}\times\mathbf{F} = \boldsymbol{\tau} . $$ {#eq:torque-angular-momentum}
 :::
 
+::: lean der:torque-angular-momentum
+Lean checks @eq:torque-angular-momentum for a particle of mass $m$ on a twice differentiable path $\mathbf{r}(t)$ in space, with $O$ at rest in an inertial frame. At each time $t$ the derivative of $\mathbf{L} = \mathbf{r}\times m\mathbf{v}$ is $\mathbf{r}\times m\mathbf{a}$. When the particle obeys the second law, $m\mathbf{a} = \mathbf{F}$, this derivative is the torque $\mathbf{r}\times\mathbf{F}$.
+:::
+
 We call @eq:torque-angular-momentum the **angular momentum theorem**: the torque about a fixed point is the rate of change of the angular momentum about the same point. It contains no new physics. It is the second law, multiplied on the left by $\mathbf{r}$ with the cross product. But it puts the second law in a form that fits turning motion, as @fig:torque-changes-l shows. In a short time $\mathrm{d}t$ the torque adds the small vector $\mathrm{d}\mathbf{L} = \boldsymbol{\tau}\,\mathrm{d}t$ to $\mathbf{L}$. A torque along $\mathbf{L}$ makes $\mathbf{L}$ longer. A torque at right angles to $\mathbf{L}$ turns $\mathbf{L}$ and does not change its size. Section 9.4 uses that second case to explain the wheel of @fig:predict-wheel.
 
 ::: figure fig:torque-changes-l {fig=m1-09-torque-changes-l width=1}

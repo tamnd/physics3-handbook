@@ -1,7 +1,7 @@
 ---
 title: Bảo toàn mômen động lượng
 source: content/M1-mechanics/09-angular-momentum/02-conservation-of-angular-momentum.md
-source_hash: "67e1bac0"
+source_hash: "9c6f6faa"
 translator: agent:m1ch09
 reviewed_by: ""
 ---
@@ -22,6 +22,10 @@ $$ \mathbf{r}_i\times\mathbf{F}_{ij} + \mathbf{r}_j\times\mathbf{F}_{ji} = (\mat
 Bây giờ giả sử hai lực của mỗi cặp nằm trên đường thẳng nối hai hạt. Khi đó $\mathbf{F}_{ij}$ song song với $\mathbf{r}_i - \mathbf{r}_j$, và tích có hướng bằng không. Mỗi cặp cho kết quả bằng không, nên tổng kép bằng không:
 $$ \frac{\mathrm{d}\mathbf{L}}{\mathrm{d}t} = \sum_i \mathbf{r}_i\times\mathbf{F}_i^{\text{ext}} = \boldsymbol{\tau}^{\text{ext}} . $$ {#eq:torque-angular-momentum-system}
 Tốc độ biến thiên của mômen động lượng toàn phần đối với $O$ bằng tổng mômen ngoại lực đối với $O$. Nếu tổng mômen ngoại lực bằng không, $\mathbf{L}$ không đổi.
+:::
+
+::: lean der:angular-momentum-conservation-system
+Lean kiểm tra hai phần cho một hệ có hữu hạn chất điểm. Chất điểm $i$ tuân theo định luật 2 Newton với lực tổng hợp $\sum_j \mathbf{F}_{ij} + \mathbf{F}_i^{\text{ext}}$. Các nội lực tuân theo định luật 3 Newton, $\mathbf{F}_{ji} = -\mathbf{F}_{ij}$, và nằm trên đường thẳng nối hai chất điểm, $(\mathbf{r}_i - \mathbf{r}_j)\times\mathbf{F}_{ij} = \mathbf{0}$. Khi đó đạo hàm của $\mathbf{L}$ tại mỗi thời điểm bằng $\sum_i \mathbf{r}_i\times\mathbf{F}_i^{\text{ext}}$. Khi mọi ngoại lực bằng không, $\mathbf{L}$ tại mỗi thời điểm bằng giá trị của nó tại $t = 0$.
 :::
 
 @fig:internal-forces-central cho thấy bước then chốt. Hai nội lực của một cặp có cùng giá, nên chúng có cùng cánh tay đòn đối với mọi điểm. Mômen của chúng có độ lớn bằng nhau và ngược chiều, nên chúng triệt tiêu nhau. Lực hấp dẫn, lực của một thanh bị kéo căng và lực tiếp xúc giữa hai vật nhỏ đều nằm trên đường thẳng nối hai vật, như Mục 3.4 đã nói. Với mọi lực trong tập này, các mômen nội lực triệt tiêu nhau.
