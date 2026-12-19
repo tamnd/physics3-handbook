@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.97pt" height="63.44pt" viewBox="0 0 301.97 63.44">
 <!-- figure m1-03-exr-three-blocks from figs/M1/m1-03-problems.py, function three_blocks; fig:exr-three-blocks -->
-<metadata id="m3-figure">{"name": "m1-03-exr-three-blocks", "source": "figs/M1/m1-03-problems.py", "function": "three_blocks", "labels": ["fig:exr-three-blocks"], "sha256": "5aeda99f11bdfdcc6a756cc6276eacb4a270a45321ce62290cb35cab563aaab7", "alt": "Three blocks of 1, 2 and 3 kilograms in a row joined by two strings; 12 newtons pull the 3 kilogram block."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-exr-three-blocks", "source": "figs/M1/m1-03-problems.py", "function": "three_blocks", "labels": ["fig:exr-three-blocks"], "sha256": "3db1802a062c8a11d5cc770a31dbc41bcb74b4936b056243ef38e41857fc5371", "alt": "Three blocks of 1, 2 and 3 kilograms in a row joined by two strings; 12 newtons pull the 3 kilogram block."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

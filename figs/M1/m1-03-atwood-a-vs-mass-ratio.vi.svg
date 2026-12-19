@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.2pt" height="134.42pt" viewBox="0 0 301.2 134.42">
 <!-- figure m1-03-atwood-a-vs-mass-ratio from figs/M1/m1-03-free-body-diagrams.py, function atwood_ratio; fig:atwood-a-vs-mass-ratio -->
-<metadata id="m3-figure">{"name": "m1-03-atwood-a-vs-mass-ratio", "source": "figs/M1/m1-03-free-body-diagrams.py", "function": "atwood_ratio", "labels": ["fig:atwood-a-vs-mass-ratio"], "sha256": "1776784f4b35337d04618812b4c5b32056251b5528c0f9cc5108009b2da5b41a", "alt": "The acceleration over g and the tension over m1 g of an Atwood machine against the mass ratio, from 1 to 10."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-atwood-a-vs-mass-ratio", "source": "figs/M1/m1-03-free-body-diagrams.py", "function": "atwood_ratio", "labels": ["fig:atwood-a-vs-mass-ratio"], "sha256": "f2d75bbed681735e655eb0da6c608fc52148c3b97b4fda717d025aa7454a1506", "alt": "The acceleration over g and the tension over m1 g of an Atwood machine against the mass ratio, from 1 to 10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

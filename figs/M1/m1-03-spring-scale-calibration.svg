@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="319.13pt" height="169.48pt" viewBox="0 0 319.13 169.48">
 <!-- figure m1-03-spring-scale-calibration from figs/M1/m1-03-force-and-mass.py, function spring_scale_calibration; fig:spring-scale-calibration -->
-<metadata id="m3-figure">{"name": "m1-03-spring-scale-calibration", "source": "figs/M1/m1-03-force-and-mass.py", "function": "spring_scale_calibration", "labels": ["fig:spring-scale-calibration"], "sha256": "9045f27e1a161875649af8f5cc108bcf5e0c9bbb3d93b22ab57ee88070d6f49f", "alt": "A scale spring pulls a ring against reference springs; the stretch of the scale spring against the number of reference springs is a straight line through the origin."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-spring-scale-calibration", "source": "figs/M1/m1-03-force-and-mass.py", "function": "spring_scale_calibration", "labels": ["fig:spring-scale-calibration"], "sha256": "50270aded85ebee8db0b5f73b79c1c4deb978c1393e208bb7d1ea162ea04d3b3", "alt": "A scale spring pulls a ring against reference springs; the stretch of the scale spring against the number of reference springs is a straight line through the origin."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
