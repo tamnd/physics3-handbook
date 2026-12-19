@@ -93,13 +93,13 @@ def tilt_record(a, b):
     a.segment(f(T_STOP + 0.9, READ_SLIDE - 1.6), f(T_SLIP + 0.5, READ_SLIDE - 0.3), color="ink", width=style.CTRL)
     a.text(f(21.5, 2.0), "simulated run", pos="left", size="small", color="mutedtext")
 
-    g = Frame(b, (0, 11), (22, 27), (0, 0, 5.6, 4.2))
+    g = Frame(b, (0, 11), (22, 28), (0, 0, 5.6, 4.2))
     g.axes(xlabel="\\text{run}", ylabel="\\theta_s\\,(^\\circ)", xticks=list(range(1, 11)),
-           xticklabels=["1", "", "", "", "5", "", "", "", "", "10"], yticks=[22, 23, 24, 25, 26, 27],
+           xticklabels=["1", "", "", "", "5", "", "", "", "", "10"], yticks=[22, 23, 24, 25, 26, 27, 28],
            yat=0)
     b.segment(g(0, MEAN), g(11, MEAN), color="series2", width=style.CTRL, dash="dashed")
     for i, s in enumerate(SLIPS):
         g.errbar(i + 1, s, sy=0.3)
         g.point(i + 1, s)
-    b.label(g(6.3, MEAN - 0.1), "\\bar\\theta_s = 24.6^\\circ", pos="below right", size="small",
+    b.label(g(0.2, 27.3), "\\bar\\theta_s = 24.6^\\circ", pos="below right", size="small",
             color="series2")
