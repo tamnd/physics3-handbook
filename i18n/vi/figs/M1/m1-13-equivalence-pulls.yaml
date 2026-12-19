@@ -1,0 +1,6 @@
+# The labels of figs/M1/m1-13-equivalence-pulls.py in Vietnamese.
+'$\text{year}$': '$\text{năm}$'
+'$\text{bound on }|\eta|$': '$\text{cận trên của }|\eta|$'
+'(a)~the bound against the year': '(a)~cận trên theo năm'
+'(b)~the pulls': '(b)~độ lệch chuẩn hoá'
+'Two graphs. Left: the bound on the size of eta against the year from 1922 to 2022, on a logarithmic scale from ten to the minus 8 to ten to the minus 15, with seven points and a straight line fitted to them that falls by about half an order of magnitude each decade. The point of 1972 lies well below the line, and the points of 2008 and 2012 above it. Right: the pull, eta over sigma, of the five tests that measured eta, shown as points with the year; a shaded band runs from minus 2 to 2, and all five points lie in it, between minus 0.6 and 1.3.': 'Hai đồ thị. Bên trái: cận trên của độ lớn eta theo năm từ 1922 đến 2022, trên thang logarit từ mười mũ trừ 8 đến mười mũ trừ 15, với bảy điểm và một đường thẳng khớp với chúng, giảm khoảng nửa bậc độ lớn mỗi thập kỉ. Điểm năm 1972 nằm thấp hơn hẳn đường này, còn các điểm năm 2008 và 2012 nằm trên nó. Bên phải: độ lệch chuẩn hoá, eta chia sigma, của năm phép thử đã đo eta, vẽ thành các điểm theo năm; một dải tô màu chạy từ âm 2 đến 2, và cả năm điểm đều nằm trong đó, giữa âm 0,6 và 1,3.'

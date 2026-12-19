@@ -1,0 +1,10 @@
+# The labels of figs/M1/m1-13-marble-curvature-results.py in Vietnamese.
+'$\text{slope }1$': '$\text{hệ số góc }1$'
+'(a)~curvature of the path': '(a)~độ cong của đường đi'
+'(b)~centrifugal acceleration': '(b)~gia tốc li tâm'
+'$0.2$': '$0{,}2$'
+'$0.4$': '$0{,}4$'
+'$0.6$': '$0{,}6$'
+'$0.8$': '$0{,}8$'
+'$r = 0.122\ \mathrm{m}$': '$r = 0{,}122\ \mathrm{m}$'
+'Two graphs. Left: the curvature of the path in the frame of the turntable against two Omega over v, for five runs between 8 and 14 per metre. The points with their error bars lie close to the line of slope 1. Right: the acceleration read by the phone against Omega squared, for five rates of the turn; the five points rise from 0.07 to 0.70 metres per second squared and lie on a straight line through the origin with the slope 0.122 metres.': 'Hai đồ thị. Bên trái: độ cong của đường đi trong hệ quy chiếu bàn xoay theo hai Omega chia v, cho năm lần chạy từ 8 đến 14 trên mét. Các điểm cùng thanh sai số của chúng nằm gần đường có hệ số góc 1. Bên phải: gia tốc điện thoại đọc được theo Omega bình phương, cho năm tốc độ quay; năm điểm tăng từ 0,07 đến 0,70 mét trên giây bình phương và nằm trên một đường thẳng qua gốc toạ độ với hệ số góc 0,122 mét.'

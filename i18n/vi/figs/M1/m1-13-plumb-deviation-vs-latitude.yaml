@@ -1,0 +1,6 @@
+# The labels of figs/M1/m1-13-plumb-deviation-vs-latitude.py in Vietnamese.
+'GRS 80': 'GRS 80'
+'round model': 'mô hình tròn'
+'(a)~the tilt of the plumb line': '(a)~độ nghiêng của dây dọi'
+'(b)~the free fall at sea level': '(b)~gia tốc rơi tự do ở mực nước biển'
+'Two graphs against the latitude from 0 to 90 degrees. Left: the angle of the plumb line from the line to the centre, a hump that is zero at the equator and at the pole and largest, 0.099 degrees, at 45 degrees. Right: the free fall at sea level. A dashed line, the round model, rises from 9.776 metres per second squared at the equator to 9.810 at the pole. A solid line, the reference Earth GRS 80, rises from 9.780 to 9.832, more steeply, with the same shape.': 'Hai đồ thị theo vĩ độ từ 0 đến 90 độ. Bên trái: góc của dây dọi so với đường nối tới tâm, một cái bướu bằng không ở xích đạo và ở cực và lớn nhất, 0,099 độ, ở 45 độ. Bên phải: gia tốc rơi tự do ở mực nước biển. Một đường nét đứt, mô hình tròn, tăng từ 9,776 mét trên giây bình phương ở xích đạo lên 9,810 ở cực. Một đường liền, Trái Đất tham chiếu GRS 80, tăng từ 9,780 lên 9,832, dốc hơn, với cùng hình dạng.'

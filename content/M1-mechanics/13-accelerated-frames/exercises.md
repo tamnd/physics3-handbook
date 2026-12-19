@@ -87,3 +87,63 @@ A turntable starts from rest and speeds up at the steady rate $\dot\Omega = 2.0\
 ::: figure fig:exr-euler-turntable {fig=m1-13-exr-euler-turntable width=0.5 alt="A turntable seen from above with a coin on it at the distance r from the centre. A curved arrow shows the turn, anticlockwise, with the labels Omega of t and its rate of change."}
 The turntable and the coin of @exr:euler-turntable, seen from above.
 :::
+
+## The centrifugal force on the Earth
+
+::: exercise exr:scale-equator {level=1 kind=computation}
+A bathroom scale shows the force on it divided by $g = \const{g}$, in kilograms. A person of mass 70.0 kg stands on it. (a) In the round model of @sec:effective-gravity, by how much less does the scale read at the equator than at a pole, because of the turn of the Earth only? (b) The free fall of the reference Earth is $\qty{9.7803}{m/s^2}$ at the equator and $\qty{9.8322}{m/s^2}$ at the poles. What is the real difference of the two readings? (c) How short would the day have to be for the person to weigh nothing at the equator?
+:::
+
+::: exercise exr:bead-on-rod {level=2 kind=derivation}
+A straight rod lies flat and turns at the steady rate $\Omega$ about a vertical axis through one end, as in @fig:exr-bead-on-rod. A bead slides on the rod with no friction. It starts at rest relative to the rod, at the distance $r_0$ from the axis. (a) In the frame of the rod, show that the distance $r$ of the bead from the axis obeys $\ddot r = \Omega^2 r$, and check that $r = r_0\cosh(\Omega t)$. (b) Take $r_0 = \qty{0.10}{m}$, $\Omega = \qty{2.0}{rad/s}$ and a rod 0.50 m long. When does the bead reach the end, and how fast does it move along the rod then? (c) The bead has the mass 50 g. How hard does the rod push it sideways at the moment it leaves? Which inertial force does this push balance?
+:::
+
+::: figure fig:exr-bead-on-rod {fig=m1-13-exr-bead-on-rod width=0.5 alt="A rod seen from above turns anticlockwise about one end, marked by a dot. A bead sits on the rod at the distance r from the axis. A curved arrow marks the turn Omega, and an arrow along the rod shows that the bead slides outward."}
+The rod and the bead of @exr:bead-on-rod, seen from above.
+:::
+
+::: exercise exr:liquid-surface {level=2 kind=derivation}
+A round bucket of radius $\qty{0.15}{m}$ holds water to the height 0.10 m. It turns at the rate $\Omega$ about its axis. (a) Use the potential energy of @eq:centrifugal-potential to show that the surface of the water is the paraboloid of @eq:paraboloid. (b) Show that the mean height of the paraboloid over the bottom of the bucket is half its height at the wall, so that the centre falls by as much as the wall rises. (c) At what rate does the bottom of the bucket start to become dry at the centre? How tall must the bucket be?
+:::
+
+## The Coriolis force
+
+::: exercise exr:foucault-latitude {level=1 kind=computation}
+(a) At what rate does the plane of a Foucault pendulum turn in Hanoi, at the latitude $21.03^\circ$ north? How long does it take to turn once? (b) Find the rate at your own latitude. (c) At what latitude does the plane turn once in 48 hours? Take the sidereal day as 23.934 h.
+:::
+
+::: exercise exr:cannon-ball {level=2 kind=computation}
+A gun at the latitude $45^\circ$ north fires a shell due north, as in @fig:exr-cannon-ball. With no air and no rotation of the Earth, the shell would fly for 60 s and land 20 km away. (a) Find the horizontal speed and the vertical speed at the start. (b) The horizontal motion gives a Coriolis acceleration $2\Omega v'_y\sin\lambda$ to the east. Find the deflection that it gives. (c) The vertical motion gives the acceleration $-2\Omega v'_z\cos\lambda$ along $x$. Show that it moves the shell by $\Omega\cos\lambda\,(g T^3/6)$ to the west over the flight time $T$, and find it. (d) Where does the shell land?
+:::
+
+::: figure fig:exr-cannon-ball {fig=m1-13-exr-cannon-ball width=0.5 alt="A map seen from above with north up. A gun at the bottom fires a shell north along a dashed line 20 kilometres long to a target at the top. A small arrow near the target points east, to the right, marked with a question mark."}
+The shell of @exr:cannon-ball, seen from above. North is up and east is to the right.
+:::
+
+::: exercise exr:football-kick {level=2 kind=estimation}
+A player at the latitude $45^\circ$ north kicks a football due north at 25 m/s, at $45^\circ$ above the ground. Neglect the air. (a) Find the time of flight and the range. (b) Estimate the deflection to the east from the horizontal motion and to the west from the vertical motion, as in @exr:cannon-ball. (c) Is the Coriolis force of any use to the player? Compare the net deflection with the size of the ball, 22 cm.
+:::
+
+::: exercise exr:foucault-no-coriolis {level=2 kind=computation sim=foucault}
+The program `foucault` has only the vertical part $\Omega\sin\lambda$ of the rotation of the Earth, so a run with `-lat 0` is a run with no Coriolis term. (a) Run it with `-lat 48.85` and with `-lat 0`, and plot the angle of the plane of swing in `turn.csv` against the time for both. What is left when the Coriolis term is off? (b) In `path.csv` of the run for Paris, with the rotation 200 times larger, find the angle by which the plane turns in one period. Compare it with 200 times the true turn of one period. (c) Run with `-lat -33.9`, the latitude of Sydney. Which way does the plane turn, and how fast?
+:::
+
+::: exercise exr:foucault-equations {level=3 kind=derivation}
+Start from @eq:foucault-equations, and write $\Omega_z = \Omega\sin\lambda$. (a) Put $\zeta = x + \mathrm{i}y$ and show that $\ddot\zeta + 2\mathrm{i}\Omega_z\dot\zeta + \omega_0^2\zeta = 0$. (b) Put $\zeta = \mathrm{e}^{-\mathrm{i}\Omega_z t}w$ and show that $\ddot w + (\omega_0^2 + \Omega_z^2)w = 0$ exactly. (c) What does the motion of $w$ look like, and what does the factor $\mathrm{e}^{-\mathrm{i}\Omega_z t}$ do to it? In which sense does the plane turn in the northern half of the Earth? (d) The ball is let go from rest at $x = A$, $y = 0$. Find $w(t)$, and show that the path has a sharp point at each end of the swing.
+:::
+
+## The limits of Newtonian mechanics
+
+::: exercise exr:electron-tube {level=1 kind=computation}
+A voltage of 25 kV accelerates electrons from rest in a television tube, so each electron has the kinetic energy $K = \qty{25}{keV}$. The rest energy of an electron is $m c^2 = \qty{511.0}{keV}$. (a) Find the speed from Newton's $K = \tfrac12 m v^2$, as a part of $c$. (b) In relativity, $K = (\gamma - 1)m c^2$. Find $\gamma$ and the speed. (c) By what percent is Newton's speed too large?
+:::
+
+## The labs
+
+::: exercise exr:marble-lab {level=2 kind=computation}
+Use run 4 of the sample record of @lab:rotating-marble: $\Omega = \qty{1.92}{rad/s}$, $v = \qty{0.28}{m/s}$ and $\kappa = 14.4 \pm 0.7$ per metre. (a) Find the Coriolis acceleration $2\Omega v$ of the marble near the axis, and the radius of curvature $1/\kappa$ of its path. (b) Find the centrifugal acceleration at the edge of the window, 4 cm from the axis, as a part of the Coriolis acceleration. Use this to explain why the fit uses only a small window, and why the measured curvature is a little too large. (c) If the marble rolled twice as fast at the same rate of the turn, what curvature would you expect?
+:::
+
+::: exercise exr:equivalence-data {level=2 kind=data source=will2014}
+Use the table and the fit of @lab:equivalence-tests. (a) The bound fell by $0.51 \pm 0.07$ orders of magnitude each decade from 1922 to 2022. In which year would the trend reach $10^{-17}$, if it went on from the value $6.9 \times 10^{-15}$ of 2022? Give a range from the uncertainty of the slope. (b) A theory predicts $\eta = 1 \times 10^{-14}$ for titanium and platinum. By how many standard uncertainties does the final result of MICROSCOPE, $\eta = (-1.5 \pm 2.7) \times 10^{-15}$, differ from it? (c) Roll, Krotkov and Dicke found $\eta = (1.3 \pm 1.0) \times 10^{-11}$. Did they find a violation of the equivalence principle? Explain with the pull.
+:::

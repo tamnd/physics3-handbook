@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.79pt" height="149.46pt" viewBox="0 0 371.79 149.46">
 <!-- figure m1-13-phone-free-fall-record from figs/M1/m1-13-phone-free-fall-record.py, function record; fig:phone-free-fall-record -->
-<metadata id="m3-figure">{"name": "m1-13-phone-free-fall-record", "source": "figs/M1/m1-13-phone-free-fall-record.py", "function": "record", "labels": ["fig:phone-free-fall-record"], "sha256": "1ec164fe934dc1e638c52360509dbdc0d2f9bb6f3fc47cec828b8ea651a9ffc0", "alt": "The reading of a phone accelerometer against time. While the phone is held, it reads about 9.8. During the fall of 0.45 seconds it reads zero. When the phone lands on the cushion the reading jumps to a peak of about 77 and then settles back at 9.8 as the phone comes to rest."}</metadata>
+<metadata id="m3-figure">{"name": "m1-13-phone-free-fall-record", "source": "figs/M1/m1-13-phone-free-fall-record.py", "function": "record", "labels": ["fig:phone-free-fall-record"], "sha256": "c0d57ae6e3e9d367a884f9abadf9f0974f6a5574e7723485aa26d44bb2818400", "alt": "The reading of a phone accelerometer against time. While the phone is held, it reads about 9.8. During the fall of 0.45 seconds it reads zero. When the phone lands on the cushion the reading jumps to a peak of about 77 and then settles back at 9.8 as the phone comes to rest."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

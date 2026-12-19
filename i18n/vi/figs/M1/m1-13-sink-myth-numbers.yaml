@@ -1,0 +1,6 @@
+# The labels of figs/M1/m1-13-sink-myth-numbers.py in Vietnamese.
+'$\text{sink}$': '$\text{bồn rửa}$'
+'$\text{weather}$': '$\text{thời tiết}$'
+'$\text{Rossby number} \approx 3200$': '$\text{số Rossby} \approx 3200$'
+'$\text{Rossby number} \approx 0.1$': '$\text{số Rossby} \approx 0.1$'
+'A bar chart on a log scale from ten to the minus 6 to ten to the minus 1 metres per second squared. For a sink, the acceleration v squared over L that turns the flow is about 0.03, and the Coriolis acceleration is about ten to the minus 5, 3200 times smaller: the Rossby number is about 3200. For the weather, v squared over L is ten to the minus 4, and the Coriolis acceleration is about ten to the minus 3, ten times larger: the Rossby number is about 0.1.': 'Một biểu đồ cột trên thang logarit từ mười mũ trừ 6 đến mười mũ trừ 1 mét trên giây bình phương. Với một bồn rửa, gia tốc v bình phương chia L làm dòng chảy quay vào khoảng 0,03, còn gia tốc Coriolis vào khoảng mười mũ trừ 5, nhỏ hơn 3200 lần: số Rossby vào khoảng 3200. Với thời tiết, v bình phương chia L là mười mũ trừ 4, còn gia tốc Coriolis vào khoảng mười mũ trừ 3, lớn hơn mười lần: số Rossby vào khoảng 0,1.'
