@@ -39,13 +39,13 @@ def flat_curve(a, b):
     a.segment(o, polar(R - 0.45, th), color="muted", width=style.CTRL)
     a.label(polar(1.1, th), "r", pos="above left", size="footnotesize")
     force(a, add(p, mul(0.4, u)), mul(1.0, u), "\\mathbf{v}", color="ink", pos="above")
-    force(a, p, polar(-1.0, th), "\\mathbf{f}_s", color=FRICTION, pos="below right")
+    force(a, p, polar(-1.0, th), "\\mathbf{F}_{f,s}", color=FRICTION, pos="below right")
 
     W = 1.8
     q = (0, 0)
     body_dot(b, q)
     force(b, q, (0, -W), "\\mathbf{F}_g", color=WEIGHT, pos="right")
     force(b, q, (0, W), "\\mathbf{F}_N", color=NORMAL, pos="right")
-    force(b, q, (-RATIO * W * 1.6, 0), "\\mathbf{f}_s", color=FRICTION, pos="above")
+    force(b, q, (-RATIO * W * 1.6, 0), "\\mathbf{F}_{f,s}", color=FRICTION, pos="above")
     b.arrow((-0.2, -2.3), (-1.6, -2.3), color="muted", width=style.CTRL)
     b.text((-0.9, -2.3), "to the centre", pos="below", size="footnotesize", color="muted")

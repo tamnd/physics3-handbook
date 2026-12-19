@@ -37,7 +37,7 @@ def _setup(c, w, h, tag):
     c.polygon([(hang - 0.22, -1.0), (hang + 0.22, -1.0), (hang + 0.22, -1.4), (hang - 0.22, -1.4)],
               fill=tint(WEIGHT, 0.8), color="ink", width=style.VECTOR)
     force(c, (x + w / 2, y), (0.55, 0), "\\mathbf{F}_T", color=TENSION, pos="above")
-    force(c, (x - w / 2, top), (-0.55, 0), "\\mathbf{f}", color=FRICTION, pos="below")
+    force(c, (x - w / 2, top), (-0.55, 0), "\\mathbf{F}_f", color=FRICTION, pos="above", at=0.5)
     c.text((-0.6, -0.75), tag, pos="center", size="footnotesize")
 
 

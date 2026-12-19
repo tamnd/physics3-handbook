@@ -1,7 +1,7 @@
 ---
 title: Lực ma sát
 source: content/M1-mechanics/04-everyday-forces/02-friction.md
-source_hash: "62ca87e6"
+source_hash: "ad534642"
 translator: agent:m1ch04
 reviewed_by: ""
 ---
@@ -10,12 +10,12 @@ Hãy đẩy một cái thùng nặng trên sàn. Lúc đầu không có gì xả
 
 ## Ma sát nghỉ và ma sát trượt
 
-Chọn trục $x$ dọc theo sàn, và đẩy thùng bằng một lực nằm ngang $\mathbf{F}$. Khi thùng còn nằm yên, hợp lực tác dụng lên nó bằng không. Vậy sàn kéo ngược thùng lại bằng một lực $\mathbf{f}$ có cùng độ lớn với lực đẩy của bạn. Đây là lực ma sát nghỉ: nó xuất hiện giữa hai bề mặt không trượt lên nhau. Giống phản lực pháp tuyến, nó không có công thức riêng. Nó nhận giá trị vừa đủ để hai bề mặt không trượt, cho tới một giới hạn.
+Chọn trục $x$ dọc theo sàn, và đẩy thùng bằng một lực nằm ngang $\mathbf{F}$. Khi thùng còn nằm yên, hợp lực tác dụng lên nó bằng không. Vậy sàn kéo ngược thùng lại bằng một lực $\mathbf{F}_f$ có cùng độ lớn với lực đẩy của bạn. Đây là lực ma sát nghỉ: nó xuất hiện giữa hai bề mặt không trượt lên nhau. Giống phản lực pháp tuyến, nó không có công thức riêng. Nó nhận giá trị vừa đủ để hai bề mặt không trượt, cho tới một giới hạn.
 
-@fig:friction-vs-push cho lực ma sát lên một cái thùng trọng lượng 20 N theo lực đẩy. Lực ma sát đi theo đường $f = F$ cho tới 10 N. Khi lực đẩy vượt quá giá trị đó, thùng trượt, và lực ma sát giảm ngay xuống 7 N. Nó giữ ở 7 N dù lực đẩy bằng bao nhiêu: lực đẩy lớn hơn cho thùng gia tốc lớn hơn, chứ không cho lực ma sát lớn hơn.
+@fig:friction-vs-push cho lực ma sát lên một cái thùng trọng lượng 20 N theo lực đẩy. Lực ma sát đi theo đường $F_f = F$ cho tới 10 N. Khi lực đẩy vượt quá giá trị đó, thùng trượt, và lực ma sát giảm ngay xuống 7 N. Nó giữ ở 7 N dù lực đẩy bằng bao nhiêu: lực đẩy lớn hơn cho thùng gia tốc lớn hơn, chứ không cho lực ma sát lớn hơn.
 
 ::: figure fig:friction-vs-push {fig=m1-04-friction-vs-push width=1.0 interactive=friction-vs-push}
-(a) Bốn lực tác dụng lên một cái thùng trên sàn nằm ngang: lực đẩy $\mathbf{F}$, lực ma sát $\mathbf{f}$, trọng lượng và phản lực pháp tuyến. (b) Lực ma sát theo lực đẩy, với một cái thùng trọng lượng 20 N, $\mu_s = 0{,}50$ và $\mu_k = 0{,}35$. Khi thùng nằm yên, lực ma sát nghỉ bằng lực đẩy, cho tới $\mu_s F_N = 10\ \mathrm{N}$. Sau đó thùng trượt, và lực ma sát trượt giữ ở $\mu_k F_N = 7\ \mathrm{N}$. Trong hình động, bạn tăng lực đẩy và quan sát lực ma sát đi theo nó.
+(a) Bốn lực tác dụng lên một cái thùng trên sàn nằm ngang: lực đẩy $\mathbf{F}$, lực ma sát $\mathbf{F}_f$, trọng lượng và phản lực pháp tuyến. (b) Lực ma sát theo lực đẩy, với một cái thùng trọng lượng 20 N, $\mu_s = 0{,}50$ và $\mu_k = 0{,}35$. Khi thùng nằm yên, lực ma sát nghỉ bằng lực đẩy, cho tới $\mu_s F_N = \qty{10}{N}$. Sau đó thùng trượt, và lực ma sát trượt giữ ở $\mu_k F_N = \qty{7}{N}$. Trong hình động, bạn tăng lực đẩy và quan sát lực ma sát đi theo nó.
 :::
 
 Các phép đo trên nhiều cặp bề mặt khô cho thấy lực ma sát nghỉ lớn nhất và lực ma sát trượt đều gần như tỉ lệ với phản lực pháp tuyến. Chúng phụ thuộc vào hai vật liệu và tình trạng bề mặt của chúng, nhưng không phụ thuộc vào diện tích tiếp xúc, và ở gần đúng bậc nhất thì cũng không phụ thuộc vào tốc độ trượt. Từ các sự kiện này ta lập được một mô hình.
@@ -24,13 +24,13 @@ Các phép đo trên nhiều cặp bề mặt khô cho thấy lực ma sát ngh�
 Giả thiết: hai bề mặt rắn, khô ép lên nhau với phản lực pháp tuyến $F_N$; vật liệu không thay đổi khi trượt.
 
 **Lực ma sát nghỉ** xuất hiện khi hai bề mặt không trượt lên nhau. Nó có phương dọc theo bề mặt, ngược chiều với sự trượt sẽ xảy ra nếu không có nó, và độ lớn của nó có thể nhận mọi giá trị cho tới một giới hạn:
-$$ f_s \le \mu_s F_N. $$ {#eq:static-friction}
+$$ F_{f,s} \le \mu_s F_N. $$ {#eq:static-friction}
 **Lực ma sát trượt** xuất hiện khi hai bề mặt trượt lên nhau. Nó có phương dọc theo bề mặt, ngược chiều với vận tốc trượt, và có độ lớn
-$$ f_k = \mu_k F_N. $$ {#eq:kinetic-friction}
+$$ F_{f,k} = \mu_k F_N. $$ {#eq:kinetic-friction}
 Các **hệ số ma sát** $\mu_s$ (nghỉ) và $\mu_k$ (trượt) là các số không thứ nguyên, phụ thuộc vào cặp bề mặt. Thường thì $\mu_k < \mu_s$.
 :::
 
-Hãy để ý chữ "cho tới" trong @eq:static-friction. Phương trình không nói rằng $f_s = \mu_s F_N$. Điều đó chỉ đúng ở thời điểm ngay trước khi vật bắt đầu trượt. Một quyển sách nằm yên trên mặt bàn nằm ngang không chịu lực ma sát nào cả, dù $\mu_s$ bằng bao nhiêu, vì không có gì làm nó trượt.
+Hãy để ý chữ "cho tới" trong @eq:static-friction. Phương trình không nói rằng $F_{f,s} = \mu_s F_N$. Điều đó chỉ đúng ở thời điểm ngay trước khi vật bắt đầu trượt. Một quyển sách nằm yên trên mặt bàn nằm ngang không chịu lực ma sát nào cả, dù $\mu_s$ bằng bao nhiêu, vì không có gì làm nó trượt.
 
 Hãy để ý cả chiều của lực. Lực ma sát chống lại sự trượt giữa hai bề mặt, chứ không chống lại chuyển động của vật. Khi bạn đi bộ, bàn chân đẩy sàn về phía sau, và lực ma sát nghỉ của sàn đẩy bàn chân về phía trước. Khi một xe tải tăng tốc, lực ma sát của sàn thùng xe đẩy một cái hộp trên đó về phía trước, cùng chiều chuyển động của hộp. Các quan niệm sai ở Mục 4.9 quay lại điểm này.
 
@@ -73,8 +73,8 @@ Từ đây ta có một cách đo trực tiếp $\mu_s$: nghiêng một bề m�
 Một điện thoại nằm trên bìa một quyển sách, và $\mu_s = 0{,}35$ giữa điện thoại và bìa sách. Bạn nâng chậm một cạnh của quyển sách. Ở góc nào thì điện thoại bắt đầu trượt? Kết quả có thay đổi với một điện thoại có khối lượng gấp đôi không?
 
 @fig:ex-phone-on-book cho giản đồ lực. Chọn trục $x$ hướng xuống dọc theo bìa sách và trục $y$ vuông góc với bìa. Khi điện thoại còn nằm yên, các lực theo mỗi trục cân bằng nhau:
-$$ F_N = mg\cos\theta, \qquad f_s = mg\sin\theta. $$
-Lực ma sát nghỉ giữ được điện thoại khi $f_s \le \mu_s F_N$, tức là khi $\tan\theta \le \mu_s$. Vậy điện thoại bắt đầu trượt ở
+$$ F_N = mg\cos\theta, \qquad F_{f,s} = mg\sin\theta. $$
+Lực ma sát nghỉ giữ được điện thoại khi $F_{f,s} \le \mu_s F_N$, tức là khi $\tan\theta \le \mu_s$. Vậy điện thoại bắt đầu trượt ở
 $$ \theta = \arctan 0.35 = 19.3°. $$
 Khối lượng triệt tiêu. Một điện thoại có khối lượng gấp đôi thì có trọng lượng gấp đôi, nhưng phản lực pháp tuyến và lực ma sát lớn nhất cũng gấp đôi. Nó trượt ở cùng một góc.
 :::

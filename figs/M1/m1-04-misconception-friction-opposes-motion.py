@@ -44,5 +44,5 @@ def truck(a, b):
     body_dot(b, o)
     force(b, o, (0, -1.2), "\\mathbf{F}_g", color=WEIGHT, pos="below")
     force(b, o, (0, 1.2), "\\mathbf{F}_N", color=NORMAL, pos="above")
-    force(b, o, (0.8, 0), "\\mathbf{f}_s", color=FRICTION, pos="right")
+    force(b, o, (0.8, 0), "\\mathbf{F}_{f,s}", color=FRICTION, pos="right")
     b.label((0.85, -0.3), "30\\,\\mathrm{N}", pos="right", size="footnotesize", color=FRICTION)

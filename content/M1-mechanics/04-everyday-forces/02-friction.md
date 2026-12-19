@@ -6,12 +6,12 @@ Push a heavy box across the floor. At first nothing happens: you push harder and
 
 ## Static and kinetic friction
 
-Take the axis $x$ along the floor, and push the box with a horizontal force $\mathbf{F}$. While the box stays at rest, the net force on it is zero. So the floor pulls back on the box with a force $\mathbf{f}$ of the same size as your push. This is static friction: it acts between two surfaces that do not slide on each other. Like the normal force, it has no formula of its own. It takes the value that keeps the surfaces from sliding, up to a limit.
+Take the axis $x$ along the floor, and push the box with a horizontal force $\mathbf{F}$. While the box stays at rest, the net force on it is zero. So the floor pulls back on the box with a force $\mathbf{F}_f$ of the same size as your push. This is static friction: it acts between two surfaces that do not slide on each other. Like the normal force, it has no formula of its own. It takes the value that keeps the surfaces from sliding, up to a limit.
 
-@fig:friction-vs-push shows the friction on a box of weight 20 N against the push. The friction follows the push along the line $f = F$ up to 10 N. Past that push the box slips, and the friction drops at once to 7 N. It stays at 7 N whatever the push: a larger push gives the box a larger acceleration, not a larger friction.
+@fig:friction-vs-push shows the friction on a box of weight 20 N against the push. The friction follows the push along the line $F_f = F$ up to 10 N. Past that push the box slips, and the friction drops at once to 7 N. It stays at 7 N whatever the push: a larger push gives the box a larger acceleration, not a larger friction.
 
 ::: figure fig:friction-vs-push {fig=m1-04-friction-vs-push width=1.0 interactive=friction-vs-push}
-(a) The four forces on a box on a level floor: the push $\mathbf{F}$, the friction $\mathbf{f}$, the weight and the normal force. (b) The friction against the push, for a box of weight 20 N with $\mu_s = 0.50$ and $\mu_k = 0.35$. At rest, static friction equals the push, up to $\mu_s F_N = 10\ \mathrm{N}$. Then the box slides, and kinetic friction stays at $\mu_k F_N = 7\ \mathrm{N}$. In the moving figure you raise the push and watch the friction follow it.
+(a) The four forces on a box on a level floor: the push $\mathbf{F}$, the friction $\mathbf{F}_f$, the weight and the normal force. (b) The friction against the push, for a box of weight 20 N with $\mu_s = 0.50$ and $\mu_k = 0.35$. At rest, static friction equals the push, up to $\mu_s F_N = \qty{10}{N}$. Then the box slides, and kinetic friction stays at $\mu_k F_N = \qty{7}{N}$. In the moving figure you raise the push and watch the friction follow it.
 :::
 
 Measurements on many pairs of dry surfaces show that the largest static friction and the kinetic friction are both close to proportional to the normal force. They depend on the two materials and on the state of their surfaces, but not on the area of contact or, to a first approximation, on the speed of sliding. These facts make a model.
@@ -20,13 +20,13 @@ Measurements on many pairs of dry surfaces show that the largest static friction
 Assumptions: two dry, solid surfaces press on each other with the normal force $F_N$; the materials do not change while they slide.
 
 **Static friction** acts while the surfaces do not slide on each other. It points along the surface, against the slip that would start without it, and its size takes any value up to a limit:
-$$ f_s \le \mu_s F_N. $$ {#eq:static-friction}
+$$ F_{f,s} \le \mu_s F_N. $$ {#eq:static-friction}
 **Kinetic friction** acts while the surfaces slide. It points along the surface, against the velocity of the sliding, and its size is
-$$ f_k = \mu_k F_N. $$ {#eq:kinetic-friction}
+$$ F_{f,k} = \mu_k F_N. $$ {#eq:kinetic-friction}
 The **coefficients of friction** $\mu_s$ (static) and $\mu_k$ (kinetic) are pure numbers that depend on the pair of surfaces. Usually $\mu_k < \mu_s$.
 :::
 
-Note the word "up to" in @eq:static-friction. The equation does not say that $f_s = \mu_s F_N$. That is true only at the instant before the slip starts. A book at rest on a level table has no friction on it at all, whatever $\mu_s$ is, because nothing tries to make it slide.
+Note the word "up to" in @eq:static-friction. The equation does not say that $F_{f,s} = \mu_s F_N$. That is true only at the instant before the slip starts. A book at rest on a level table has no friction on it at all, whatever $\mu_s$ is, because nothing tries to make it slide.
 
 Note also the direction. Friction opposes the slip between the two surfaces, not the motion of the body. When you walk, your foot pushes back on the floor, and static friction of the floor pushes your foot forward. When a truck speeds up, friction of the truck bed pushes a box in it forward, in the direction of its motion. The misconceptions of Section 4.9 come back to this.
 
@@ -69,8 +69,8 @@ This gives a direct way to measure $\mu_s$: tilt a surface until the body slides
 A phone lies on the cover of a book, and $\mu_s = 0.35$ between the phone and the cover. You lift one edge of the book slowly. At what angle does the phone start to slide? Does the answer change for a phone of twice the mass?
 
 @fig:ex-phone-on-book shows the free-body diagram. Take the axis $x$ down the cover and the axis $y$ across it. While the phone stays at rest, the forces along each axis cancel:
-$$ F_N = mg\cos\theta, \qquad f_s = mg\sin\theta. $$
-Static friction can hold the phone while $f_s \le \mu_s F_N$, that is, while $\tan\theta \le \mu_s$. So the phone starts to slide at
+$$ F_N = mg\cos\theta, \qquad F_{f,s} = mg\sin\theta. $$
+Static friction can hold the phone while $F_{f,s} \le \mu_s F_N$, that is, while $\tan\theta \le \mu_s$. So the phone starts to slide at
 $$ \theta = \arctan 0.35 = 19.3°. $$
 The mass cancels. A phone of twice the mass has twice the weight, but also twice the normal force and twice the largest friction. It slides at the same angle.
 :::

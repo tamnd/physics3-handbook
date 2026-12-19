@@ -23,4 +23,4 @@ def area(a, b):
         spring(c, (x, h / 2), (x + 1.2, h / 2), coils=5, width=0.18, color="series4")
         c.segment((x + 1.2, h / 2), (x + 1.5, h / 2), color="ink", width=style.VECTOR)
         force(c, (x + 1.5, h / 2), (0.9, 0), "\\mathbf{F}_T", color=TENSION, pos="above")
-        force(c, (0, 0.1), (-1.5, 0), "f = 7.0\\,\\mathrm{N}", color=FRICTION, pos="left")
+        force(c, (0, 0.1), (-1.5, 0), "F_f = 7.0\\,\\mathrm{N}", color=FRICTION, pos="left")

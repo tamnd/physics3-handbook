@@ -2,7 +2,7 @@
 title: Exercises
 ---
 
-Draw a free-body diagram for each problem with forces before you write an equation. Use $g = 9.81\ \mathrm{m/s^2}$.
+Draw a free-body diagram for each problem with forces before you write an equation. Use $g = \qty{9.81}{m/s^2}$.
 
 ::: exercise exr:box-at-rest {level=1 kind=computation}
 A box of 25 kg rests on a level floor, as in @fig:exr-box-push. Between the box and the floor $\mu_s = 0.45$ and $\mu_k = 0.30$.
@@ -28,7 +28,7 @@ A person of 55 kg stands on a bathroom scale in a lift. At the start of a ride t
 :::
 
 ::: exercise exr:parallel-springs {level=1 kind=computation}
-Two springs with $k_1 = 150\ \mathrm{N/m}$ and $k_2 = 250\ \mathrm{N/m}$ hang side by side and hold a level bar with a box of 3.0 kg, as in @fig:exr-parallel-springs. The bar has no mass. Find the stretch of the springs and the force in each spring.
+Two springs with $k_1 = \qty{150}{N/m}$ and $k_2 = \qty{250}{N/m}$ hang side by side and hold a level bar with a box of 3.0 kg, as in @fig:exr-parallel-springs. The bar has no mass. Find the stretch of the springs and the force in each spring.
 :::
 
 ::: figure fig:exr-parallel-springs {fig=m1-04-exr-parallel-springs width=0.4}
@@ -36,7 +36,7 @@ Two springs with $k_1 = 150\ \mathrm{N/m}$ and $k_2 = 250\ \mathrm{N/m}$ hang si
 :::
 
 ::: exercise exr:cyclist-drag {level=1 kind=estimation}
-A cyclist rides upright at 30 km/h on a level road with no wind. Estimate the drag force on the cyclist and the bicycle, and the power that the cyclist needs to overcome it. Take $C_\mathrm{D}A \approx 0.4\ \mathrm{m^2}$ and $\rho = 1.2\ \mathrm{kg/m^3}$. Why does a racing cyclist bend low?
+A cyclist rides upright at 30 km/h on a level road with no wind. Estimate the drag force on the cyclist and the bicycle, and the power that the cyclist needs to overcome it. Take $C_\mathrm{D}A \approx \qty{0.4}{m^2}$ and $\rho = \qty{1.2}{kg/m^3}$. Why does a racing cyclist bend low?
 :::
 
 ::: exercise exr:flat-curve {level=1 kind=computation}
@@ -64,7 +64,7 @@ A car moves at 25 m/s (90 km/h) on a level road. The driver brakes hard, and the
 :::
 
 ::: exercise exr:book-on-wall {level=2 kind=derivation}
-You hold a book of mass $m$ against a vertical wall with a horizontal force $F$, as in @fig:exr-book-on-wall. Between the book and the wall the coefficient is $\mu_s$. Show that the book stays at rest when $F \ge mg/\mu_s$. Evaluate the smallest force for $m = 0.80\ \mathrm{kg}$ and $\mu_s = 0.40$. Why does a larger push not make the friction larger, once the book is held?
+You hold a book of mass $m$ against a vertical wall with a horizontal force $F$, as in @fig:exr-book-on-wall. Between the book and the wall the coefficient is $\mu_s$. Show that the book stays at rest when $F \ge mg/\mu_s$. Evaluate the smallest force for $m = \qty{0.80}{kg}$ and $\mu_s = 0.40$. Why does a larger push not make the friction larger, once the book is held?
 :::
 
 ::: figure fig:exr-book-on-wall {fig=m1-04-exr-book-on-wall width=0.4}
@@ -72,9 +72,9 @@ You hold a book of mass $m$ against a vertical wall with a horizontal force $F$,
 :::
 
 ::: exercise exr:spring-in-lift {level=2 kind=context}
-A mass of 2.0 kg hangs from a spring with $k = 250\ \mathrm{N/m}$ from the ceiling of a lift, as in @fig:exr-spring-in-lift.
+A mass of 2.0 kg hangs from a spring with $k = \qty{250}{N/m}$ from the ceiling of a lift, as in @fig:exr-spring-in-lift.
 
-1. Find the stretch of the spring when the lift is at rest, and when it speeds up on its way up at $1.5\ \mathrm{m/s^2}$.
+1. Find the stretch of the spring when the lift is at rest, and when it speeds up on its way up at $\qty{1.5}{m/s^2}$.
 2. At another time the stretch is 6.0 cm. Find the acceleration of the lift. Can you tell whether the lift moves up or down?
 :::
 
@@ -91,7 +91,7 @@ A rope goes over a fixed round bar that does not turn, and a bucket of sand of 2
 :::
 
 ::: exercise exr:parachute {level=2 kind=computation}
-The skydiver of @ex:skydiver falls at her terminal speed of 56 m/s, and then she opens her parachute, which has $C_\mathrm{D}A = 40\ \mathrm{m^2}$.
+The skydiver of @ex:skydiver falls at her terminal speed of 56 m/s, and then she opens her parachute, which has $C_\mathrm{D}A = \qty{40}{m^2}$.
 
 1. Find her new terminal speed.
 2. Suppose that the parachute opened fully at once. Show that the drag at that instant is $(v_\text{old}/v_\text{new})^2$ times her weight, and find her acceleration.
@@ -99,7 +99,7 @@ The skydiver of @ex:skydiver falls at her terminal speed of 56 m/s, and then she
 :::
 
 ::: exercise exr:raindrops {level=2 kind=data}
-Gunn and Kinzer measured these terminal speeds of water drops in air [@gunn1949]. A drop of diameter 1.0 mm falls at 4.03 m/s. The speeds are 6.49 m/s for 2.0 mm, 8.06 m/s for 3.0 mm and 9.09 m/s for 5.0 mm. Treat each drop as a sphere with quadratic drag. Show that $C_\mathrm{D} = 4\rho_\text{water}gd/(3\rho v_t^2)$, and find $C_\mathrm{D}$ for each drop, with $\rho_\text{water} = 998\ \mathrm{kg/m^3}$ and $\rho = 1.204\ \mathrm{kg/m^3}$. Where is $C_\mathrm{D}$ nearly constant, and why does it grow for the largest drop?
+Gunn and Kinzer measured these terminal speeds of water drops in air [@gunn1949]. A drop of diameter 1.0 mm falls at 4.03 m/s. The speeds are 6.49 m/s for 2.0 mm, 8.06 m/s for 3.0 mm and 9.09 m/s for 5.0 mm. Treat each drop as a sphere with quadratic drag. Show that $C_\mathrm{D} = 4\rho_\text{water}gd/(3\rho v_t^2)$, and find $C_\mathrm{D}$ for each drop, with $\rho_\text{water} = \qty{998}{kg/m^3}$ and $\rho = \qty{1.204}{kg/m^3}$. Where is $C_\mathrm{D}$ nearly constant, and why does it grow for the largest drop?
 :::
 
 ::: exercise exr:tanh-fall {level=2 kind=derivation}
@@ -120,11 +120,11 @@ In a swing ride, chains of length 5.0 m hang from the rim of a top that turns ab
 
 
 ::: exercise exr:filter-steps {level=2 kind=computation}
-One coffee filter has the terminal speed $v_t = 1.10\ \mathrm{m/s}$. Its fall from rest follows @eq:fall-drag, $\dot{v} = g(1 - v^2/v_t^2)$. You solve the equation in steps of $\Delta t = 0.05\ \mathrm{s}$: $v_{i+1} = v_i + g(1 - v_i^2/v_t^2)\,\Delta t$ and $y_{i+1} = y_i + v_i\,\Delta t$, with $y$ the distance fallen.
+One coffee filter has the terminal speed $v_t = \qty{1.10}{m/s}$. Its fall from rest follows @eq:fall-drag, $\dot{v} = g(1 - v^2/v_t^2)$. You solve the equation in steps of $\Delta t = \qty{0.05}{s}$: $v_{i+1} = v_i + g(1 - v_i^2/v_t^2)\,\Delta t$ and $y_{i+1} = y_i + v_i\,\Delta t$, with $y$ the distance fallen.
 
-1. Compute $v$ and $y$ at $t = 0.05$, $0.10$, $0.15$ and $0.20\ \mathrm{s}$.
+1. Compute $v$ and $y$ at $t = 0.05$, $0.10$, $0.15$ and $\qty{0.20}{s}$.
 2. Compare with the exact values of @eq:fall-tanh and $y = (v_t^2/g)\ln\cosh(gt/v_t)$. Which of the two step values is too large, and which is too small? Why?
-3. In a spreadsheet, go on until $y = 2.0\ \mathrm{m}$, and find the time of the fall. Compare it with the exact 1.90 s. Then halve $\Delta t$. How does the error change?
+3. In a spreadsheet, go on until $y = \qty{2.0}{m}$, and find the time of the fall. Compare it with the exact 1.90 s. Then halve $\Delta t$. How does the error change?
 :::
 
 
@@ -155,7 +155,7 @@ You pull a sledge of mass $m$ up a slope at the angle $\theta$ at a constant spe
 
 1. Show that the tension in the rope is $F_T = mg(\sin\theta + \mu_k\cos\theta)/(\cos\phi + \mu_k\sin\phi)$.
 2. Show that the best rope angle is again $\tan\phi = \mu_k$, for every slope.
-3. Evaluate $F_T$ for $m = 30\ \mathrm{kg}$, $\theta = 10°$ and $\mu_k = 0.10$, with a rope along the slope and with the best rope angle.
+3. Evaluate $F_T$ for $m = \qty{30}{kg}$, $\theta = 10°$ and $\mu_k = 0.10$, with a rope along the slope and with the best rope angle.
 :::
 
 ::: exercise exr:throw-up-drag {level=3 kind=derivation}
@@ -163,7 +163,7 @@ You throw a ball straight up with the speed $v_0$. Its drag is quadratic, and it
 
 1. Show that on the way up $\dot{v} = -g(1 + v^2/v_t^2)$, and that the ball reaches the top after $t_\text{up} = (v_t/g)\arctan(v_0/v_t)$, at the height $h = (v_t^2/2g)\ln(1 + v_0^2/v_t^2)$.
 2. Show that the ball comes back down with the speed $v_0 v_t/\sqrt{v_0^2 + v_t^2}$, less than $v_0$.
-3. Evaluate $t_\text{up}$, $h$ and the final speed for $v_0 = 20\ \mathrm{m/s}$ and $v_t = 30\ \mathrm{m/s}$, and compare them with the values without drag.
+3. Evaluate $t_\text{up}$, $h$ and the final speed for $v_0 = \qty{20}{m/s}$ and $v_t = \qty{30}{m/s}$, and compare them with the values without drag.
 :::
 
 ::: exercise exr:heavy-rope-capstan {level=3 kind=derivation}
@@ -174,5 +174,5 @@ $$ \frac{\mathrm{d}F_T}{\mathrm{d}\phi} = \mu\left(F_T + \lambda gR\cos\phi\righ
 2. Solve this equation with $F_T = \lambda g L_1$ at $\phi = -\pi/2$. Show that the longest end that the bar can hold is
 $$ L_2 = (L_1 + k)\,e^{\mu\pi} + k, \qquad k = \frac{2\mu R}{1 + \mu^2} . $$
 3. Check the result when $\mu = 0$ and when $R \to 0$.
-4. Take $\mu = 0.30$, $R = 5.0\ \mathrm{cm}$ and $L_1 = 1.00\ \mathrm{m}$. Find $L_2$, and compare it with the value that @eq:capstan gives when it leaves out the weight of the rope on the bar.
+4. Take $\mu = 0.30$, $R = \qty{5.0}{cm}$ and $L_1 = \qty{1.00}{m}$. Find $L_2$, and compare it with the value that @eq:capstan gives when it leaves out the weight of the rope on the bar.
 :::

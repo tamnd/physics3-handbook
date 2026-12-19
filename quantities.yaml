@@ -272,6 +272,21 @@
   dim: M L^-1
   unit: kg/m
   home: M1/04-everyday-forces
+- symbol: \eta
+  name: viscosity of a fluid
+  dim: M L^-1 T^-1
+  unit: Pa s
+  home: M1/04-everyday-forces
+- symbol: L
+  name: length of a string
+  dim: L
+  unit: m
+  home: M1/04-everyday-forces
+- symbol: \alpha
+  name: angle of a string to the vertical
+  dim: 1
+  unit: rad
+  home: M1/04-everyday-forces
 - symbol: X
   name: x coordinate of the centre of mass
   dim: L

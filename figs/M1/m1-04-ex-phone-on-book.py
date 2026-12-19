@@ -2,7 +2,7 @@
 
 Left: a phone on the cover of a book that one hand tilts; the angle is theta. Right: the free-body diagram of the phone
 with the axis x down the cover and the axis y across it, away from the cover: the weight F_g, the normal force F_N across the cover, and the static friction
-f_s up the cover. At the angle where the phone starts to slide, tan theta = mu_s; for mu_s = 0.35 that is 19.3 degrees.
+F_{f,s} up the cover. At the angle where the phone starts to slide, tan theta = mu_s; for mu_s = 0.35 that is 19.3 degrees.
 """
 
 import math
@@ -40,7 +40,7 @@ def phone(a, b):
     gs, gc = S * math.sin(math.radians(TH)), S * math.cos(math.radians(TH))
     force(b, o, (0, -S), "\\mathbf{F}_g", color=WEIGHT, pos="right")
     force(b, o, mul(gc, n), "\\mathbf{F}_N", color=NORMAL, pos="left")
-    force(b, o, mul(gs, u), "\\mathbf{f}_s", color=FRICTION, pos="right")
+    force(b, o, mul(gs, u), "\\mathbf{F}_{f,s}", color=FRICTION, pos="right")
     q = (-1.2, -1.2)
     b.arrow(q, add(q, mul(-0.7, u)), color="muted", width=style.CTRL, label="x", pos="below")
     b.arrow(q, add(q, mul(0.7, n)), color="muted", width=style.CTRL, label="y", pos="left")

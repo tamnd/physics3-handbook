@@ -31,9 +31,9 @@ This summary covers the forces of Sections 4.1 to 4.6, their use in circular mot
 | $\mathbf{g}$ | acceleration of free fall; $g > 0$ is its size | @sec:weight-and-normal-force |
 | $\mathbf{F}_g$ | weight, $m\mathbf{g}$; a force, never a mass | @sec:weight-and-normal-force |
 | $\mathbf{F}_N$ | normal force; not N, which reads as the newton | @sec:weight-and-normal-force |
-| $\mathbf{f}$ | friction force | @sec:friction |
-| $f_s$ | friction force, static | @sec:friction |
-| $f_k$ | friction force, kinetic | @sec:friction |
+| $\mathbf{F}_f$ | friction force | @sec:friction |
+| $F_{f,s}$ | friction force, static | @sec:friction |
+| $F_{f,k}$ | friction force, kinetic | @sec:friction |
 | $\mu_s$ | coefficient of static friction | @sec:friction |
 | $\mu_k$ | coefficient of kinetic friction | @sec:friction |
 | $\theta$ | an angle; here the angle of a slope above the level | @sec:slopes |

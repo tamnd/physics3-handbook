@@ -39,7 +39,7 @@ Sailors tie a boat to a post on the quay with a few turns of rope. A small pull 
 Take a rope wrapped around a fixed round post, as in @fig:rope-element. The load pulls one end with the tension $F_{T,1}$, and you hold the other end with the smaller tension $F_{T,2}$. Let $\theta$ be the angle of contact, in radians: one full turn is $2\pi$. Look at a short piece of the rope in contact with the post, over the small angle $\mathrm{d}\theta$.
 
 ::: figure fig:rope-element {fig=m1-04-rope-element width=0.9}
-(a) A rope around a post, with the angle of contact $\theta$, the pull of the load $F_{T,1}$ and the holding pull $F_{T,2}$. (b) The free-body diagram of a short piece of the rope over the angle $\mathrm{d}\theta$. It shows the tensions $F_T$ and $F_T + \mathrm{d}F_T$ at its two ends, the outward normal force $\mathrm{d}F_N$ of the post and the friction $\mathrm{d}f$ along the post.
+(a) A rope around a post, with the angle of contact $\theta$, the pull of the load $F_{T,1}$ and the holding pull $F_{T,2}$. (b) The free-body diagram of a short piece of the rope over the angle $\mathrm{d}\theta$. It shows the tensions $F_T$ and $F_T + \mathrm{d}F_T$ at its two ends, the outward normal force $\mathrm{d}F_N$ of the post and the friction $\mathrm{d}F_f$ along the post.
 :::
 
 ::: derivation der:capstan (The capstan equation)
@@ -59,9 +59,10 @@ The largest ratio $F_{T,1}/F_{T,2}$ of the load to the holding pull, against the
 ::: example ex:boat-post (Turns of rope on a post)
 A boat pulls on its mooring rope with 4.0 kN in a strong wind. The rope goes around a wooden post on the quay, with $\mu_s = 0.30$ between the rope and the post. You can hold the free end with 50 N. How many turns of rope do you need?
 
-@fig:ex-boat-post shows the post from above. The ratio of the two tensions is $4000\ \mathrm{N} / 50\ \mathrm{N} = 80$. @eq:capstan gives
-$$ \theta = \frac{\ln 80}{\mu_s} = \frac{4.382}{0.30} = 14.6\ \mathrm{rad} = 2.32\ \text{turns}. $$
-So you need at least two and a half turns; three turns are safer. With three turns, 50 N holds up to $50\ \mathrm{N} \times e^{0.30 \times 6\pi} = 14\ \mathrm{kN}$.
+@fig:ex-boat-post shows the post from above. The ratio of the two tensions is $\qty{4000}{N} / \qty{50}{N} = 80$. @eq:capstan gives
+<!-- phb:allow N001 a turn is 2 pi rad, and phb has no unit for a turn -->
+$$ \theta = \frac{\ln 80}{\mu_s} = \frac{4.382}{0.30} = \qty{14.6}{rad} = 2.32\ \text{turns}. $$
+So you need at least two and a half turns; three turns are safer. With three turns, 50 N holds up to $\qty{50}{N} \times e^{0.30 \times 6\pi} = \qty{14}{kN}$.
 
 A check: for $\mu_s = 0$ the formula gives $F_{T,1} = F_{T,2}$, which is the ideal pulley. With no friction, the post only changes the direction of the rope.
 :::
@@ -73,7 +74,7 @@ A check: for $\mu_s = 0$ the formula gives $F_{T,1} = F_{T,2}$, which is the ide
 The same equation works the other way. When you lower a heavy load with a rope over a fixed bar, the load pulls with $F_{T,1}$, and you need only $F_{T,1}e^{-\mu_k\theta}$ to let it down slowly, with kinetic friction now. Climbers use this to lower each other with a small pull, and a belay device is a small post with a large angle of contact.
 
 ::: check chk:tension
-1. An ideal rope pulls a box of 10 kg across a floor with no friction, with an acceleration of $2.0\ \mathrm{m/s^2}$. Find the tension. Is it the same at both ends of the rope?
+1. An ideal rope pulls a box of 10 kg across a floor with no friction, with an acceleration of $\qty{2.0}{m/s^2}$. Find the tension. Is it the same at both ends of the rope?
 2. A block and tackle has three parts of the rope on the moving block. What pull lifts a load of 600 N at a constant speed?
 3. With $\mu_s = 0.20$, how many full turns of rope around a post are needed to hold a load 10 times the holding pull?
 :::

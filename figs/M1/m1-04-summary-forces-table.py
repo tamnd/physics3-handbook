@@ -19,7 +19,7 @@ ALT = ("A table of six small pictures, one for each force of the chapter, with i
        "pulls up with F sub T. Drag: a falling ball with drag up, one half C D rho A v squared.")
 
 NAMES = ["weight", "normal force", "friction", "spring force", "tension", "drag"]
-LAWS = ["F_g = mg", "F_N\\ \\text{from the second law}", "f_s \\le \\mu_s F_N,\\quad f_k = \\mu_k F_N", "F_x = -kx",
+LAWS = ["F_g = mg", "F_N\\ \\text{from the second law}", "F_{f,s} \\le \\mu_s F_N,\\quad F_{f,k} = \\mu_k F_N", "F_x = -kx",
         "F_T\\ \\text{along the rope}", "F_D = \\tfrac12 C_\\mathrm{D}\\rho A v^2"]
 
 
@@ -44,7 +44,7 @@ def forces_table(*cs):
     ground(f, -1.1, 1.1, 0)
     block(f, (0, 0.225), 0.7, 0.45)
     force(f, (0.35, 0.3), (0.55, 0), "\\mathbf{F}", color=PUSH, pos="above")
-    force(f, (0, 0.0), (-0.75, 0), "\\mathbf{f}", color=FRICTION, pos="above")
+    force(f, (0, 0.0), (-0.75, 0), "\\mathbf{F}_f", color=FRICTION, pos="above")
     _caption(f, 2)
     # spring force
     wall(s, -1.1, -0.1, 0.8)

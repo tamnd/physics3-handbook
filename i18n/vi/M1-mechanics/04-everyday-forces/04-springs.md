@@ -1,7 +1,7 @@
 ---
 title: Lò xo
 source: content/M1-mechanics/04-everyday-forces/04-springs.md
-source_hash: "9906e741"
+source_hash: "40dece15"
 translator: agent:m1ch04
 reviewed_by: ""
 ---
@@ -35,10 +35,10 @@ Vì sao định luật này đúng? Ở chiều dài tự nhiên, lò xo ở tr�
 Lực kế là một lò xo gắn với một kim chỉ và một thước chia độ, như trong @fig:spring-scale. Lực kế treo đứng yên, nên lò xo kéo vật nặng bằng một lực bằng lực kéo của vật lên móc. Định luật Hooke làm các vạch chia trên thước cách đều nhau, nên bạn có thể chuẩn lực kế bằng hai vật nặng rồi kẻ các vạch còn lại bằng thước.
 
 ::: figure fig:spring-scale {fig=m1-04-spring-scale width=0.6}
-(a) Một lực kế có $k = 100\ \mathrm{N/m}$ và một vật nặng 0,50 kg. Các vạch cách nhau 1 cm, mỗi vạch ứng với một niutơn, và kim chỉ ở 4,9 N. (b) Giản đồ lực của vật nặng: trọng lượng $\mathbf{F}_g$ và lực kéo của lò xo $\mathbf{F}_\text{spring}$ bằng nhau và ngược chiều.
+(a) Một lực kế có $k = \qty{100}{N/m}$ và một vật nặng 0,50 kg. Các vạch cách nhau 1 cm, mỗi vạch ứng với một niutơn, và kim chỉ ở 4,9 N. (b) Giản đồ lực của vật nặng: trọng lượng $\mathbf{F}_g$ và lực kéo của lò xo $\mathbf{F}_\text{spring}$ bằng nhau và ngược chiều.
 :::
 
-Lực kế đo lực tác dụng lên móc của nó, không đo khối lượng. Một lực kế chia vạch theo kilôgam chia lực đó cho $g = 9{,}81\ \mathrm{m/s^2}$, như cái cân sức khỏe ở @sec:weight-and-normal-force. Trong một thang máy đang tăng tốc, hay trên Mặt Trăng, cùng một khối lượng cho số chỉ khác.
+Lực kế đo lực tác dụng lên móc của nó, không đo khối lượng. Một lực kế chia vạch theo kilôgam chia lực đó cho $g = \qty{9.81}{m/s^2}$, như cái cân sức khỏe ở @sec:weight-and-normal-force. Trong một thang máy đang tăng tốc, hay trên Mặt Trăng, cùng một khối lượng cho số chỉ khác.
 
 ## Lò xo mắc nối tiếp và mắc song song
 
@@ -57,11 +57,11 @@ $$ k = k_1 + k_2. $$ {#eq:springs-parallel}
 Cặp lò xo cứng hơn từng lò xo. Một chiếc ô tô tựa trên bốn lò xo mắc song song, mỗi bánh xe một lò xo.
 
 ::: example ex:springs-series (Hai lò xo mắc nối tiếp)
-Một lò xo có $k_1 = 200\ \mathrm{N/m}$ treo vào một cái móc. Lò xo thứ hai có $k_2 = 300\ \mathrm{N/m}$ treo vào lò xo thứ nhất, và một vật 2,0 kg treo đứng yên ở lò xo thứ hai. Tìm độ giãn của từng lò xo và độ cứng của cặp lò xo.
+Một lò xo có $k_1 = \qty{200}{N/m}$ treo vào một cái móc. Lò xo thứ hai có $k_2 = \qty{300}{N/m}$ treo vào lò xo thứ nhất, và một vật 2,0 kg treo đứng yên ở lò xo thứ hai. Tìm độ giãn của từng lò xo và độ cứng của cặp lò xo.
 
-@fig:ex-springs-series vẽ các giản đồ lực. Vật đứng yên, nên lò xo dưới kéo nó lên bằng lực $F = mg = 2{,}0 \times 9{,}81\ \mathrm{N} = 19{,}62\ \mathrm{N}$. Chỗ nối không có khối lượng, nên lò xo trên cũng chịu 19,62 N. Các độ giãn là
-$$ x_1 = \frac{19.62\ \mathrm{N}}{200\ \mathrm{N/m}} = 9.81\ \mathrm{cm}, \qquad x_2 = \frac{19.62\ \mathrm{N}}{300\ \mathrm{N/m}} = 6.54\ \mathrm{cm}. $$
-Độ giãn tổng là 16,35 cm. @eq:springs-series cho $1/k = 1/200 + 1/300 = 1/120$, nên $k = 120\ \mathrm{N/m}$, và ta lại có $19{,}62\ \mathrm{N} / 120\ \mathrm{N/m} = 16{,}35\ \mathrm{cm}$. Lò xo mềm hơn giãn nhiều hơn, và cặp lò xo mềm hơn từng lò xo.
+@fig:ex-springs-series vẽ các giản đồ lực. Vật đứng yên, nên lò xo dưới kéo nó lên bằng lực $F = mg = \qty{2.0}{kg} \times \const{g} = \qty{19.62}{N}$. Chỗ nối không có khối lượng, nên lò xo trên cũng chịu 19,62 N. Các độ giãn là
+$$ x_1 = \frac{\qty{19.62}{N}}{\qty{200}{N/m}} = \qty{9.81}{cm}, \qquad x_2 = \frac{\qty{19.62}{N}}{\qty{300}{N/m}} = \qty{6.54}{cm}. $$
+Độ giãn tổng là 16,35 cm. @eq:springs-series cho $1/k = 1/200 + 1/300 = 1/120$, nên $k = \qty{120}{N/m}$, và ta lại có $\qty{19.62}{N} / \qty{120}{N/m} = \qty{16.35}{cm}$. Lò xo mềm hơn giãn nhiều hơn, và cặp lò xo mềm hơn từng lò xo.
 :::
 
 ::: figure fig:ex-springs-series {fig=m1-04-ex-springs-series width=0.8}
@@ -93,10 +93,10 @@ Lean kiểm tra thứ nguyên bằng các thứ nguyên của Physlib: $k$ có t
 :::
 
 ::: figure fig:mass-on-spring {fig=m1-04-mass-on-spring width=1.0}
-(a) Một khối gỗ trên mặt bàn không ma sát, nối với tường bằng một lò xo, cùng giản đồ lực tại độ giãn $x$: trọng lượng, phản lực pháp tuyến và lực lò xo $-kx$. (b) Vị trí theo thời gian với $m = 0{,}50\ \mathrm{kg}$, $k = 20\ \mathrm{N/m}$, thả không vận tốc đầu tại $x = 5\ \mathrm{cm}$: $x = A\cos\omega t$ với $\omega = 6{,}32\ \mathrm{s^{-1}}$ và $T = 0{,}99\ \mathrm{s}$.
+(a) Một khối gỗ trên mặt bàn không ma sát, nối với tường bằng một lò xo, cùng giản đồ lực tại độ giãn $x$: trọng lượng, phản lực pháp tuyến và lực lò xo $-kx$. (b) Vị trí theo thời gian với $m = \qty{0.50}{kg}$, $k = \qty{20}{N/m}$, thả không vận tốc đầu tại $x = \qty{5}{cm}$: $x = A\cos\omega t$ với $\omega = \qty{6.32}{s^-1}$ và $T = \qty{0.99}{s}$.
 :::
 
-Chu kì không phụ thuộc vào biên độ. Khối gỗ nặng dao động chậm, lò xo cứng dao động nhanh, đúng như $T = 2\pi\sqrt{m/k}$ cho biết. Với khối gỗ trong @fig:mass-on-spring, $\omega = \sqrt{20/0{,}50}\ \mathrm{s^{-1}} = 6{,}32\ \mathrm{s^{-1}}$ và $T = 0{,}99\ \mathrm{s}$. Một vật treo vào lò xo thẳng đứng dao động với cùng chu kì quanh vị trí cân bằng mới của nó, thấp hơn một đoạn $mg/k$. Tập M2 nghiên cứu đầy đủ về dao động: dao động tắt dần, dao động cưỡng bức, cộng hưởng và sóng.
+Chu kì không phụ thuộc vào biên độ. Khối gỗ nặng dao động chậm, lò xo cứng dao động nhanh, đúng như $T = 2\pi\sqrt{m/k}$ cho biết. Với khối gỗ trong @fig:mass-on-spring, $\omega = \sqrt{20/0{,}50}\ \mathrm{s^{-1}} = \qty{6.32}{s^-1}$ và $T = \qty{0.99}{s}$. Một vật treo vào lò xo thẳng đứng dao động với cùng chu kì quanh vị trí cân bằng mới của nó, thấp hơn một đoạn $mg/k$. Tập M2 nghiên cứu đầy đủ về dao động: dao động tắt dần, dao động cưỡng bức, cộng hưởng và sóng.
 
 ::: check chk:springs
 1. Một lò xo giãn 4,0 cm dưới tải 0,20 kg. Tìm độ cứng của nó.
