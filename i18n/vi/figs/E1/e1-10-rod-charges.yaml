@@ -1,0 +1,10 @@
+# The labels of figs/E1/e1-10-rod-charges.py in Vietnamese.
+'$\mathbf{v}$': '$\mathbf{v}$'
+'$+$': '$+$'
+'$q$': '$q$'
+'$q\mathbf{v}\times\mathbf{B}$': '$q\mathbf{v}\times\mathbf{B}$'
+'$\mathbf{B}$': '$\mathbf{B}$'
+'$-$': '$-$'
+'$\mathbf{E}$': '$\mathbf{E}$'
+'$\ell$': '$\ell$'
+'Two panels. In the first, an upright rod moves to the right at the speed v through a field into the page, shown by crosses. A positive charge q in the rod feels a force q v cross B that points up along the rod. In the second, the upper end of the rod has plus signs and the lower end minus signs, and a field E inside the rod points down from the upper end to the lower end. The length of the rod is l.': 'Hai hình. Ở hình thứ nhất, một thanh kim loại thẳng đứng chuyển động sang phải với tốc độ v trong một từ trường hướng vào trang, được chỉ bằng các dấu chéo. Một điện tích dương q trong thanh chịu một lực q v nhân có hướng B hướng lên dọc theo thanh. Ở hình thứ hai, đầu trên của thanh có các dấu cộng và đầu dưới có các dấu trừ, và một điện trường E bên trong thanh hướng xuống từ đầu trên tới đầu dưới. Chiều dài của thanh là l.'

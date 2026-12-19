@@ -1,0 +1,6 @@
+# The labels of figs/E1/e1-10-solenoid-e.py in Vietnamese.
+'$\mathbf{E}$': '$\mathbf{E}$'
+'$R$': '$R$'
+'$\mathbf{B}$': '$\mathbf{B}$'
+'$\mathrm{d}B/\mathrm{d}t > 0$': '$\mathrm{d}B/\mathrm{d}t > 0$'
+'The end of a long solenoid seen along its axis: a circle of radius R with dots inside for a field out of the page that grows. Thin grey circles at 0.4, 0.8, 1.4 and 2 times R carry eight arrows each, all clockwise. The arrows grow from the centre out to the winding and get shorter outside it.': 'Đầu của một ống dây dài nhìn dọc theo trục của nó: một đường tròn bán kính R với các chấm bên trong cho một từ trường hướng ra khỏi trang và tăng dần. Các đường tròn mảnh màu xám ở 0,4, 0,8, 1,4 và 2 lần R, mỗi đường mang tám mũi tên, tất cả theo chiều kim đồng hồ. Các mũi tên dài dần từ tâm ra đến dây quấn và ngắn đi bên ngoài nó.'

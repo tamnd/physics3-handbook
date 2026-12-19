@@ -1412,6 +1412,37 @@ entries:
     vi: mạch từ
     home: E1
     source: university textbooks
+  - en: electromagnetic induction
+    vi: cảm ứng điện từ
+    home: E1
+    source: GDPT 2018
+  - en: magnetic flux
+    vi: từ thông
+    home: E1
+    source: GDPT 2018
+  - en: Faraday's law
+    vi: định luật Faraday
+    home: E1
+    source: GDPT 2018
+    note: in full, định luật Faraday về cảm ứng điện từ
+  - en: Lenz's law
+    vi: định luật Lenz
+    home: E1
+    source: GDPT 2018
+  - en: motional emf
+    vi: suất điện động chuyển động
+    home: E1
+    source: university textbooks
+    note: the emf of a conductor that moves in a magnetic field; suất điện động cảm ứng trong vật dẫn chuyển động in longer form
+  - en: generator
+    vi: máy phát điện
+    home: E1
+    source: GDPT 2018
+  - en: induced electric field
+    vi: điện trường xoáy
+    home: E1
+    source: GDPT 2018
+    note: điện trường cảm ứng is also in use; xoáy names the closed lines
   # T1
   - en: temperature
     vi: nhiệt độ
