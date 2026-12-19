@@ -1,0 +1,8 @@
+# The labels of figs/E1/e1-08-wire-compass.py in Vietnamese.
+'N': 'B'
+'S': 'N'
+'W': 'T'
+'compass': 'la bàn'
+'(a)~from the side': '(a)~nhìn từ bên cạnh'
+'(b)~from above': '(b)~nhìn từ trên xuống'
+'(a) A side view: a horizontal wire with an arrow toward the north, 5 centimetres above a flat compass on a table. (b) A top view with north up: an arrow north for the field of the Earth, 20 microtesla, an arrow west for the field of the wire, 40 microtesla, twice as long, and their sum pointing up and to the left. The compass needle lies along the sum, 63 degrees west of north.': '(a) Nhìn từ bên cạnh: một dây dẫn nằm ngang với mũi tên hướng về phía bắc, ở trên một la bàn phẳng đặt trên bàn 5 xentimét. (b) Nhìn từ trên xuống với hướng bắc ở phía trên: một mũi tên hướng bắc cho trường của Trái Đất, 20 micrôtesla, một mũi tên hướng tây cho trường của dây, 40 micrôtesla, dài gấp đôi, và tổng của chúng hướng lên và sang trái. Kim la bàn nằm dọc theo tổng, lệch 63 độ về phía tây so với hướng bắc.'

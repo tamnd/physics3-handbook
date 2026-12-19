@@ -1,0 +1,7 @@
+title: Sources of the magnetic field
+budget: 32
+concepts: [current-element, biot-savart-law, vacuum-permeability, circulation, amperes-law, amperian-loop, solenoid, toroid, curl-of-field, magnetic-monopole]
+figures: [e1-08-opening, e1-08-predict, e1-08-element, e1-08-finite-wire, e1-08-wire-circles, e1-08-wire-loglog, e1-08-wire-compass, e1-08-loop-axis, e1-08-loop-axis-plot, e1-08-loop-dipole, e1-08-parallel-forces, e1-08-current-balance, e1-08-amperian-wire, e1-08-enclosed, e1-08-thick-wire, e1-08-solenoid, e1-08-solenoid-axis, e1-08-toroid, e1-08-symmetry-fails, e1-08-curl-square, e1-08-curl-fields, e1-08-stokes-tiles, e1-08-magnet-cut, e1-08-exr-hairpin, e1-08-exr-square-loop, e1-08-exr-two-wires, e1-08-exr-coax, e1-08-exr-sheet]
+sims: []
+data: []
+sources: [ampere1826, biot1820, bipm2019, driscoll1958, feynman1964, griffiths2017, mohr2025, purcell2013]

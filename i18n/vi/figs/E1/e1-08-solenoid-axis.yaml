@@ -1,0 +1,3 @@
+# The labels of figs/E1/e1-08-solenoid-axis.py in Vietnamese.
+'end': 'đầu ống'
+'A graph of the field on the axis of a solenoid, in units of mu0 n I, against z over L from minus 1 to 1. Three curves: for L = R a low peak of 0.45; for L = 4R a wide hump with a top near 0.89; for L = 20R a nearly flat top at 1 that falls steeply at the ends. All three are near one half at the ends, z = plus or minus L/2.': 'Đồ thị của trường trên trục của một ống dây, theo đơn vị mu0 n I, theo z chia cho L từ trừ 1 đến 1. Ba đường cong: với L = R là một đỉnh thấp 0,45; với L = 4R là một bướu rộng có đỉnh gần 0,89; với L = 20R là một đỉnh gần như phẳng bằng 1 và giảm dốc ở hai đầu. Cả ba đều gần một nửa ở hai đầu, z = cộng hoặc trừ L/2.'
