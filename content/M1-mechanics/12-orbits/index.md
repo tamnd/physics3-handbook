@@ -2,7 +2,7 @@
 title: Orbits
 ---
 
-::: figure fig:opening-mars-ellipse {fig=m1-12-opening-mars-ellipse width=1.0 alt="Two panels. Left: four nested closed paths around the Sun, the orbits of Mercury, Venus, the Earth and Mars, drawn from measured positions. Right: the orbit of Mars alone, with twelve dots at equal steps of time; the dots are farther apart near the Sun. The Sun sits at a focus, away from the centre of the ellipse, and two shaded slices of one time step each, a long thin one and a short wide one, have the same area."}
+::: figure fig:opening-mars-ellipse {fig=m1-12-opening-mars-ellipse width=1.0 alt="Two panels. Left: four nested closed paths around the Sun, the orbits of Mercury, Venus, the Earth and Mars, drawn from measured positions. Right: only the orbit of Mars, with twelve dots at equal steps of time; the dots are farther apart near the Sun. The Sun sits at a focus, away from the centre of the ellipse, and two shaded slices of one time step each, a long thin one and a short wide one, have the same area."}
 The orbits of the inner planets from the positions of JPL Horizons [@park2021; @horizons2026]. (a) Mercury, Venus, the Earth and Mars over one orbit each, seen from above the plane of the Earth's orbit, with the Sun at $S$. (b) Only Mars, at twelve equal steps of time. The Sun is at a focus of the ellipse, not at its centre $C$. The two shaded sectors are swept in equal times and have equal areas.
 :::
 
