@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/M1-mechanics/03-newtons-laws/solutions.md
-source_hash: "634a2369"
+source_hash: "84d4e1e2"
 translator: agent:m1ch03
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Định luật 1
 source: content/M1-mechanics/03-newtons-laws/01-first-law.md
-source_hash: "7feb5b65"
+source_hash: "b2fb3154"
 translator: agent:m1ch03
 reviewed_by: ""
 ---

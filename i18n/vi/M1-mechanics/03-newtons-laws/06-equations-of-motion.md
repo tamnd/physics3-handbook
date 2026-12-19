@@ -1,7 +1,7 @@
 ---
 title: Giải phương trình chuyển động
 source: content/M1-mechanics/03-newtons-laws/06-equations-of-motion.md
-source_hash: "3aeb1512"
+source_hash: "c1763798"
 translator: agent:m1ch03
 reviewed_by: ""
 ---

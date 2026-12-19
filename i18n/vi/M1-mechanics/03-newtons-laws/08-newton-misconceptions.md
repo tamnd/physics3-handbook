@@ -1,7 +1,7 @@
 ---
 title: Quan niệm sai
 source: content/M1-mechanics/03-newtons-laws/08-newton-misconceptions.md
-source_hash: "a6c46b81"
+source_hash: "0c462369"
 translator: agent:m1ch03
 reviewed_by: ""
 ---

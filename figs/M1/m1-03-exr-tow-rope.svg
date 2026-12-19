@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="290.71pt" height="118.87pt" viewBox="0 0 290.71 118.87">
 <!-- figure m1-03-exr-tow-rope from figs/M1/m1-03-problems.py, function tow_rope; fig:exr-tow-rope -->
-<metadata id="m3-figure">{"name": "m1-03-exr-tow-rope", "source": "figs/M1/m1-03-problems.py", "function": "tow_rope", "labels": ["fig:exr-tow-rope"], "sha256": "5aeda99f11bdfdcc6a756cc6276eacb4a270a45321ce62290cb35cab563aaab7", "alt": "A car tows a second car up a road at 10 degrees with a rope."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-exr-tow-rope", "source": "figs/M1/m1-03-problems.py", "function": "tow_rope", "labels": ["fig:exr-tow-rope"], "sha256": "3db1802a062c8a11d5cc770a31dbc41bcb74b4936b056243ef38e41857fc5371", "alt": "A car tows a second car up a road at 10 degrees with a rope."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -46,7 +46,7 @@
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 24.72 -101.65 L 286.92 -55.42 " transform="matrix(0.999, 0, 0, -0.999, -7.623, 2.553)"/>
 </g>
 <path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 24.72 -101.65 L 286.92 -101.65 " transform="matrix(0.999, 0, 0, -0.999, -7.623, 2.553)"/>
-<path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 69.56 -101.65 L 69.56 -101.31 L 69.53 -100.97 L 69.53 -100.29 L 69.51 -99.95 L 69.51 -99.61 L 69.48 -99.27 L 69.48 -98.93 L 69.45 -98.59 L 69.37 -97.57 L 69.34 -97.23 L 69.31 -96.89 L 69.25 -96.55 L 69.22 -96.24 L 69.17 -95.9 L 69.14 -95.56 L 69.08 -95.22 L 69.02 -94.88 L 69 -94.54 L 68.94 -94.2 L 68.88 -93.86 " transform="matrix(0.999, 0, 0, -0.999, -7.623, 2.553)"/>
+<path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 54.6 -101.65 L 54.6 -100.52 L 54.57 -100.29 L 54.57 -100.06 L 54.54 -99.84 L 54.54 -99.61 L 54.51 -99.38 L 54.51 -99.16 L 54.46 -98.7 L 54.42 -98.48 L 54.42 -98.25 L 54.34 -97.57 L 54.28 -97.37 L 54.26 -97.14 L 54.23 -96.92 L 54.2 -96.69 L 54.14 -96.47 " transform="matrix(0.999, 0, 0, -0.999, -7.623, 2.553)"/>
 <path fill="#ecd7d1" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 52.47 -91.84 L 119.23 -80.08 L 115.43 -58.62 L 93.86 -47.68 L 60.49 -53.58 L 48.7 -70.39 Z M 52.47 -91.84 " transform="matrix(0.999, 0, 0, -0.999, -7.623, 2.553)"/>
 <path fill="#ffffff" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 71.63 -89.32 C 71.63 -86.64 69.46 -84.47 66.79 -84.47 C 64.11 -84.47 61.94 -86.64 61.94 -89.32 C 61.94 -92 64.11 -94.17 66.79 -94.17 C 69.46 -94.17 71.63 -92 71.63 -89.32 Z M 71.63 -89.32 " transform="matrix(0.999, 0, 0, -0.999, -7.623, 2.553)"/>
 <path fill="#ffffff" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 109.76 -82.6 C 109.76 -79.92 107.59 -77.75 104.91 -77.75 C 102.23 -77.75 100.06 -79.92 100.06 -82.6 C 100.06 -85.28 102.23 -87.45 104.91 -87.45 C 107.59 -87.45 109.76 -85.28 109.76 -82.6 Z M 109.76 -82.6 " transform="matrix(0.999, 0, 0, -0.999, -7.623, 2.553)"/>

@@ -1,7 +1,7 @@
 ---
 title: Định luật 3
 source: content/M1-mechanics/03-newtons-laws/04-third-law.md
-source_hash: "26904561"
+source_hash: "2598b49a"
 translator: agent:m1ch03
 reviewed_by: ""
 ---

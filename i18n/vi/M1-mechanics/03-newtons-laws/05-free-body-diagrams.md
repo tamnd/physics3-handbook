@@ -1,7 +1,7 @@
 ---
 title: Giản đồ lực và hệ vật
 source: content/M1-mechanics/03-newtons-laws/05-free-body-diagrams.md
-source_hash: "5c1d2795"
+source_hash: "418188c1"
 translator: agent:m1ch03
 reviewed_by: ""
 ---

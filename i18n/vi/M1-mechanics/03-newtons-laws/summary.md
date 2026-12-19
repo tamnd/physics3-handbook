@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/M1-mechanics/03-newtons-laws/summary.md
-source_hash: "dd18c5dd"
+source_hash: "00bedead"
 translator: agent:m1ch03
 reviewed_by: ""
 ---

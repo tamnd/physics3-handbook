@@ -1,7 +1,7 @@
 ---
 title: Thí nghiệm
 source: content/M1-mechanics/03-newtons-laws/07-newton-lab.md
-source_hash: "86abcb41"
+source_hash: "a9b132ba"
 translator: agent:m1ch03
 reviewed_by: ""
 ---
