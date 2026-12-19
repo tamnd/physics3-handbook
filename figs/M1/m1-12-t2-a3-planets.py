@@ -1,11 +1,12 @@
 """M1, Chapter 12, fig:t2-a3-planets. Kepler's third law for the eight planets, and what is left over.
 
-The periods T and the semi-major axes a are the means of the osculating elements of JPL Horizons (DE441) over the
-span of _m1_12_data.py, with their standard errors (the standard deviation over the square root of the number of
-samples). (a) log T against log a: the points lie on a line of slope 3/2. (b) The ratio K / k^2 - 1, in units of
-1e-3, where K = 4 pi^2 a^3 / T^2 in au^3/day^2 and k is the Gaussian constant, so that k^2 is GM of the Sun in these units.
+The periods T and the semi-major axes a are the means over the orbits in _m1_12_data.py, measured from the
+heliocentric positions of JPL Horizons (DE441), with their standard errors (the standard deviation over the square
+root of the number of orbits). (a) log T against log a: the points lie on a line of slope 3/2. (b) The ratio
+K / k^2 - 1, in units of 1e-3, where K = 4 pi^2 a^3 / T^2 in au^3/day^2 and k is the Gaussian constant, so that
+k^2 is GM of the Sun in these units.
 The bars are one standard error. The hollow marks are the mass of the planet and of all planets inside its orbit, as
-a fraction of the mass of the Sun (IAU 2009). The program fits the slope of (a) and checks it is 1.5 to 1e-5.
+a fraction of the mass of the Sun (IAU 2009). The program fits the slope of (a) and checks it is 1.5 to 1e-3.
 """
 
 import math
@@ -37,9 +38,10 @@ assert all(abs(r) < 0.02 for r in RES[:4])
 
 ALT = ("Two graphs against the logarithm of the semi-major axis. Left: the logarithm of the period; the eight planets "
        "lie on a straight line of slope three halves. Right: the small departure of a cubed over T squared from the "
-       "value for the Sun with no planet mass, in thousandths, with error bars. The four inner planets sit on zero. The four giant "
-       "planets sit about one to two thousandths above zero, near hollow marks that give the masses of the planets as "
-       "a fraction of the mass of the Sun.")
+       "value for the Sun with no planet mass, in thousandths, with error bars. The four inner planets sit on zero. "
+       "The four giant planets sit about one half to two thousandths above zero. Saturn, Uranus and Neptune sit near "
+       "hollow marks that give the mass of the planet and of the planets inside its orbit, as a fraction of the mass "
+       "of the Sun. Jupiter sits below its mark.")
 
 XT = [math.log10(v) for v in (0.5, 1, 2, 5, 10, 20)]
 XL = ["0.5", "1", "2", "5", "10", "20"]
@@ -61,7 +63,8 @@ def t2_a3(pa, pb):
     pa.caption = "the periods"
 
     pb.view(-0.75, 1.75, -0.75, 2.75)
-    pb.axes(-0.6, 1.5, -0.5, 2.5, xlabel=r"a\ (\mathrm{au})", ylabel=r"K/k^2-1\ (10^{-3})", xticks=XT,
+    pb.axes(-0.6, 1.5, -0.5, 2.5, xlabel=r"a\ (\mathrm{au})",
+            ylabel=r"4\pi^2a^3/(T^2GM_\odot)-1\ (10^{-3})", xticks=XT,
             xticklabels=XL, yticks=(0, 1, 2), origin=(-0.6, -0.5), over=0.12)
     pb.segment((-0.6, 0), (1.5, 0), color="muted", width=style.CONSTR, dash="dashed")
     for x, y, s, m in zip(LA, RES, ERR, INSIDE):
@@ -71,6 +74,6 @@ def t2_a3(pa, pb):
         for yy in (y - s, y + s):
             pb.segment((x - 0.02, yy), (x + 0.02, yy), color="accent", width=style.VECTOR)
         pb.point((x, y), r=1.8, color="accent")
-    pb.label((LA[0], 0), "inner planets", pos="above right", size="scriptsize", math=False)
+    pb.label((LA[0], -0.08), "inner planets", pos="below right", size="scriptsize", math=False)
     pb.label((LA[4], RES[4]), "Jupiter", pos="below", size="scriptsize", math=False)
     pb.caption = "what is left over"

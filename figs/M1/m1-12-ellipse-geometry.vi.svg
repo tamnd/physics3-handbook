@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="190.56pt" height="181.22pt" viewBox="0 0 190.56 181.22">
 <!-- figure m1-12-ellipse-geometry from figs/M1/m1-12-ellipse-geometry.py, function ellipse_geometry; fig:ellipse-geometry -->
-<metadata id="m3-figure">{"name": "m1-12-ellipse-geometry", "source": "figs/M1/m1-12-ellipse-geometry.py", "function": "ellipse_geometry", "labels": ["fig:ellipse-geometry"], "sha256": "5fe9678b3d8d7496480f14592e66606944acc78ef0728690e7decc3ea11fa7d5"}</metadata>
+<metadata id="m3-figure">{"name": "m1-12-ellipse-geometry", "source": "figs/M1/m1-12-ellipse-geometry.py", "function": "ellipse_geometry", "labels": ["fig:ellipse-geometry"], "sha256": "86ef05b1b020464ffc9bfb19d20e757ff3b6f82f0b83882da91ca71ec37272f7", "alt": "An ellipse with its long axis across. The focus F is to the right of the centre C and the other focus F' to the left. Braces and dashed lines mark the semi-major axis a, the semi-minor axis b, the distance a e from C to F, the nearest distance r_p and the farthest distance r_a, and the half-width p straight above F. A line r from F to a point on the ellipse makes the angle theta with the axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -63,7 +63,7 @@
 <path fill="#1f2328" d="M 96.65 89.3 C 96.65 88.43 95.94 87.71 95.07 87.71 C 94.19 87.71 93.48 88.43 93.48 89.3 C 93.48 90.18 94.19 90.89 95.07 90.89 C 95.94 90.89 96.65 90.18 96.65 89.3 Z M 96.65 89.3 "/>
 <path fill="#1f2328" d="M 108.9 22.58 C 108.9 21.59 108.1 20.79 107.12 20.79 C 106.13 20.79 105.33 21.59 105.33 22.58 C 105.33 23.56 106.13 24.36 107.12 24.36 C 108.1 24.36 108.9 23.56 108.9 22.58 Z M 108.9 22.58 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="148.855" y="98.335"/>
+<use xlink:href="#glyph-0-1" x="133.634" y="89.028"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="33.317" y="98.466"/>
