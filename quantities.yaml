@@ -13,7 +13,8 @@
 #
 # How phb finds a symbol:
 #
-# - Bold, an arrow, a bar, a tilde and a prime do not change the dimension: \mathbf{F} and \vec{F} are F. A dot is a time derivative: \dot{x} is a speed.
+# - A symbol with a mark (a dot, a bar, a hat, a tilde or a prime) takes its own entry first, as \dot{m} for a mass rate in kg/s. Give it an entry with the mark: \dot m, \bar v, \hat x, \tilde x or v'. With no entry of its own, it takes the entry of its letter, and a dot is a time derivative: \dot{x} is a speed.
+- Bold and an arrow do not change the dimension: \mathbf{F} and \vec{F} are F.
 # - A subscript that is not in this file takes the entry of its letter: v_0 and v_\mathrm{max} are speeds. Give a subscript its own entry when its dimension differs, as C_\mathrm{D}.
 # - A constant of constants.yaml needs no entry here: \varepsilon_0 and k_\mathrm{B} come from there.
 # - One symbol can have more than one entry with different homes, as E for energy (M1) and for the electric field (E1). A file takes the entry of its own chapter first, then of its volume, then of a prerequisite volume.
@@ -649,6 +650,11 @@
   name: mass per unit area of a foil
   dim: M L^-2
   unit: kg/m^2
+  home: E1/02-electric-field
+- symbol: T
+  name: temperature
+  dim: Θ
+  unit: K
   home: E1/02-electric-field
 - symbol: \Phi_E
   name: electric flux
