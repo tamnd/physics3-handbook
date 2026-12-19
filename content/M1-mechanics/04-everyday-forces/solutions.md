@@ -41,7 +41,7 @@ title: Solutions
 ::: answer chk:drag
 1. Zero. At the terminal speed the drag equals the weight. The ball moves at a constant velocity and does not accelerate.
 2. By @eq:terminal-speed, $v_t$ grows as $\sqrt{m}$, so it is $\sqrt{4} = 2$ times as large.
-3. $\mathrm{Re} = \rho v d/\eta = 1.204 \times 10 \times 0.01 / (1.81 \times 10^{-5}) = 6.6 \times 10^3$. This is far above 1, so the drag is quadratic.
+3. $\mathrm{Re} = \rho v d/\eta = 1.204 \times 10 \times 0.01 / (1.81 \times 10^{-5}) = 6.7 \times 10^3$. This is in the range from $10^3$ to $10^5$, so the drag is quadratic.
 4. By @eq:terminal-speed, $v_t$ grows as $1/\sqrt{A}$, so it is $\sqrt{2} = 1.41$ times as large.
 :::
 
@@ -164,7 +164,7 @@ The weight of the bucket is $\qty{20}{kg} \times \const{g} = \qty{196.2}{N}$, an
 
 ::: solution exr:parachute
 1. Her weight is $\qty{80}{kg} \times \const{g} = \qty{785}{N}$. @eq:terminal-speed gives $v_t = \sqrt{2 \times \qty{785}{N} / (\qty{1.20}{kg/m^3} \times \qty{40}{m^2})} = \qty{5.7}{m/s}$.
-2. The drag is $\tfrac12 C_\mathrm{D}\rho A v^2$, and at $v_\text{new}$ it equals the weight. So at the speed $v_\text{old}$ it is $(v_\text{old}/v_\text{new})^2 = (56/5.7)^2 \approx 95$ times the weight, about 75 kN. The net force is then $94\,mg$ up, and her acceleration is $94\,g \approx \qty{920}{m/s^2}$, up.
+2. The drag is $\tfrac12 C_\mathrm{D}\rho A v^2$, and at $v_\text{new}$ it equals the weight. So at the speed $v_\text{old}$ it is $(v_\text{old}/v_\text{new})^2 = (55.8/5.72)^2 \approx 95$ times the weight, about 75 kN. The net force is then $94\,mg$ up, and her acceleration is $94\,g \approx \qty{920}{m/s^2}$, up.
 3. An acceleration of 94 $g$ would injure her and could tear the canopy. A parachute that opens over 2 to 3 s lets her slow down while the drag grows, so that the largest acceleration stays at a few $g$.
 :::
 
@@ -219,7 +219,7 @@ The seat is $\qty{5.0}{m} \times \sin 35° = \qty{2.87}{m}$ farther out than the
 1. Three forces act on the car: the weight $\mathbf{F}_g$, the normal force $\mathbf{F}_N$ of the road, out of the road, and static friction up the slope. Across the slope $F_N = mg\cos 15°$. Along the slope the car stays at rest when $mg\sin 15° = F_{f,s} \le \mu_s mg\cos 15°$. The mass cancels, and $\mu_s \ge \tan 15° = 0.268$. This is the angle of repose of @eq:repose.
 2. The highest value for ice is about 0.2, below 0.268. So the street cannot hold the car on any kind of ice, and the car slides down the slope.
 3. The steepest slope is $\theta = \arctan\mu_s$: $\arctan 0.05 = 2.9°$, $\arctan 0.10 = 5.7°$ and $\arctan 0.20 = 11.3°$. On wet ice even a slope of 3° can be too steep.
-4. Once the car slides, kinetic friction acts. For tyres on ice $\mu_k$ is less than $\mu_s$, which is less than 0.268. The net force down the slope is $mg(\sin 15° - \mu_k\cos 15°) > 0$, so the car speeds up. For $\mu_k = 0.10$ the acceleration is $\const{g} \times (0.259 - 0.10 \times 0.966) = \qty{1.6}{m/s^2}$. It stops only where the slope becomes flatter than $\arctan\mu_k$.
+4. Once the car slides, kinetic friction acts. For tyres on ice $\mu_k$ is less than $\mu_s$, which is less than 0.268. The net force down the slope is $mg(\sin 15° - \mu_k\cos 15°) > 0$, so the car speeds up. For $\mu_k = 0.10$ the acceleration is $\const{g} \times (0.259 - 0.10 \times 0.966) = \qty{1.6}{m/s^2}$. It slows down only where the slope is flatter than $\arctan\mu_k$.
 :::
 
 

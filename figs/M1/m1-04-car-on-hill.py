@@ -41,6 +41,6 @@ def car_hill(a, b):
     force(b, o, (0, -S), "\\mathbf{F}_g", color=WEIGHT, pos="right")
     force(b, o, mul(S * cs, n), "\\mathbf{F}_N", color=NORMAL, pos="left")
     force(b, o, mul(S * sn, u), "\\mathbf{F}_{f,s}", color=FRICTION, pos="right")
-    q = (-0.9, -1.2)
+    q = (-1.4, -1.2)
     b.arrow(q, add(q, mul(0.6, u)), color="muted", width=style.CTRL, label="x", pos="right")
     b.arrow(q, add(q, mul(0.6, n)), color="muted", width=style.CTRL, label="y", pos="left")

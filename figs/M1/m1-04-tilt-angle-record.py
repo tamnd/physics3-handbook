@@ -101,5 +101,5 @@ def tilt_record(a, b):
     for i, s in enumerate(SLIPS):
         g.errbar(i + 1, s, sy=0.3)
         g.point(i + 1, s)
-    b.label(g(0.2, MEAN + 0.1), "\\bar\\theta_s = 24.6^\\circ", pos="above right", size="small",
+    b.label(g(0.2, 26.4), "\\bar\\theta_s = 24.6^\\circ", pos="above right", size="small",
             color="series2")

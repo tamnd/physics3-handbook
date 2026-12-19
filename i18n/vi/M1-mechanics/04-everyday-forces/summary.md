@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/M1-mechanics/04-everyday-forces/summary.md
-source_hash: "5e80af2b"
+source_hash: "16c5448a"
 translator: agent:m1ch04
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Phần tóm tắt này bao gồm các lực của các Mục 4.1 đến 4.6, cách dùng chúng trong chuyển động tròn và hai bài thí nghiệm.
 
 - Trọng lượng của một vật là lực hút của Trái Đất lên vật đó, $\mathbf{F}_g = m\mathbf{g}$ (@eq:weight). Nó là một lực, đo bằng niutơn, không phải khối lượng đo bằng kilôgam. Gần mặt đất, $g$ thay đổi chưa đến 1 phần trăm từ nơi này sang nơi khác.
-- Phản lực pháp tuyến $\mathbf{F}_N$ của một bề mặt là một lực liên kết. Nó hướng ra khỏi bề mặt, không bao giờ âm, và có độ lớn đúng bằng mức mà chuyển động của vật đòi hỏi. Nó chỉ bằng trọng lượng khi vật nằm yên trên mặt nằm ngang và không có lực thẳng đứng nào khác.
+- Phản lực pháp tuyến $\mathbf{F}_N$ của một bề mặt là một lực liên kết. Nó hướng ra khỏi bề mặt, không bao giờ âm, và có độ lớn đúng bằng mức mà chuyển động của vật đòi hỏi. Nó chỉ bằng trọng lượng khi vật nằm yên hoặc chuyển động với vận tốc không đổi trên mặt nằm ngang, và không có lực thẳng đứng nào khác.
 - Cân đo phản lực pháp tuyến, không đo trọng lượng. Trong thang máy có gia tốc theo phương thẳng đứng $a_y$, trọng lượng biểu kiến là $F_N = m(g + a_y)$ (@eq:apparent-weight), và nó bằng không khi rơi tự do.
 - Mô hình ma sát khô (@mod:dry-friction): lực ma sát nghỉ có thể có độ lớn bất kì, tối đa bằng $\mu_s F_N$ (@eq:static-friction), còn lực ma sát trượt có độ lớn $\mu_k F_N$ và ngược chiều trượt (@eq:kinetic-friction), với $\mu_k < \mu_s$ cho hầu hết các cặp vật liệu. Các hệ số ma sát được đo chứ không tính ra, và chúng không phụ thuộc vào diện tích tiếp xúc biểu kiến, vì diện tích tiếp xúc thực tăng theo $F_N$.
 - Mô hình không đúng với cao su, với hiện tượng dính-trượt (stick-slip), với bề mặt được bôi trơn và với kim loại sạch trong chân không. Các hệ số của nó thay đổi một lượng cỡ vài lần 0,01 theo tốc độ và theo thời gian tiếp xúc.

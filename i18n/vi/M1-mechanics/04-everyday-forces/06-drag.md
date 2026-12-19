@@ -1,7 +1,7 @@
 ---
 title: Lực cản
 source: content/M1-mechanics/04-everyday-forces/06-drag.md
-source_hash: "5a44752a"
+source_hash: "a2290982"
 translator: agent:m1ch04
 reviewed_by: ""
 ---
@@ -23,12 +23,12 @@ $$ F_D = \tfrac12 C_\mathrm{D}\rho A v^2. $$ {#eq:drag-quadratic}
 Hai định luật đến từ hai quá trình khác nhau. Lực cản bậc nhất đến từ độ nhớt của chất lưu: các lớp chất lưu gần vật trượt lên nhau, và chúng chống lại sự trượt đó, như mật ong. Lực cản bậc hai đến từ quán tính của chất lưu: mỗi giây vật đẩy một khối lượng chất lưu $\rho A v$ lên tới tốc độ cỡ $v$, và việc này cần một lực cỡ $\rho A v^2$. @fig:stokes-vs-quadratic so sánh hai định luật cho một quả bóng 1 cm trong không khí.
 
 ::: figure fig:stokes-vs-quadratic {fig=m1-04-stokes-vs-quadratic width=0.85}
-Lực cản tác dụng lên một quả bóng đường kính 1 cm trong không khí theo tốc độ, trên các trục logarit. Lực cản bậc nhất (Stokes) $3\pi\eta d v$ có hệ số góc 1, còn lực cản bậc hai $\tfrac12 C_\mathrm{D}\rho A v^2$ với $C_\mathrm{D} = 0{,}47$ có hệ số góc 2. Hai lực bằng nhau ở 7,7 cm/s. Trên tốc độ này lực cản bậc hai lớn hơn, và đó là định luật áp dụng được.
+Lực cản tác dụng lên một quả bóng đường kính 1 cm trong không khí theo tốc độ, trên các trục logarit. Lực cản bậc nhất (Stokes) $3\pi\eta d v$ có hệ số góc 1, còn lực cản bậc hai $\tfrac12 C_\mathrm{D}\rho A v^2$ với $C_\mathrm{D} = 0{,}47$ có hệ số góc 2. Hai lực bằng nhau ở 7,7 cm/s. Trên tốc độ này lực cản bậc hai là lực lớn hơn trong hai lực. Nó chỉ là định luật đúng khi tốc độ lớn hơn khoảng 1,5 m/s, nơi $\mathrm{Re}$ lớn hơn $10^3$.
 :::
 
 Định luật nào áp dụng? Với quả cầu, tỉ số giữa lực cản bậc hai và lực cản bậc nhất là
 $$ \frac{\tfrac12 C_\mathrm{D}\rho\,(\pi d^2/4)\,v^2}{3\pi\eta d v} = \frac{C_\mathrm{D}}{24}\,\frac{\rho v d}{\eta}. $$
-Số $\mathrm{Re} = \rho v d/\eta$ là số Reynolds. Nó không có đơn vị, và nó so sánh quán tính của chất lưu với độ nhớt của nó. Khi $\mathrm{Re}$ nhỏ hơn 1 nhiều, lực cản là bậc nhất. Khi $\mathrm{Re}$ trong khoảng $10^3$ đến $10^5$, lực cản là bậc hai với $C_\mathrm{D}$ gần như không đổi. Ở giữa, không định luật nào đúng hoàn toàn. @fig:reynolds-scale đặt một số vật chuyển động lên thang này. Một con vi khuẩn sống ở $\mathrm{Re} \approx 10^{-5}$, nơi quán tính không đáng kể, và nó dừng ngay lập tức khi ngừng bơi. Một người đi xe đạp, một quả bóng và một chiếc ô tô ở $\mathrm{Re}$ từ $10^5$ đến $10^6$, nơi lực cản là bậc hai. Tập M5, về chất lưu, là nơi trình bày đầy đủ số Reynolds và dòng chảy quanh các vật.
+Số $\mathrm{Re} = \rho v d/\eta$ là số Reynolds. Nó không có đơn vị, và nó so sánh quán tính của chất lưu với độ nhớt của nó. Khi $\mathrm{Re}$ nhỏ hơn 1 nhiều, lực cản là bậc nhất. Khi $\mathrm{Re}$ trong khoảng $10^3$ đến $10^5$, lực cản là bậc hai với $C_\mathrm{D}$ gần như không đổi. Ở giữa, không định luật nào đúng hoàn toàn. @fig:reynolds-scale đặt một số vật chuyển động lên thang này. Một con vi khuẩn sống ở $\mathrm{Re} \approx 3 \times 10^{-5}$, nơi quán tính không đáng kể, và nó dừng ngay lập tức khi ngừng bơi. Một người đi xe đạp, một quả bóng và một chiếc ô tô ở $\mathrm{Re}$ từ $10^5$ đến $10^6$, nơi lực cản là bậc hai. Tập M5, về chất lưu, là nơi trình bày đầy đủ số Reynolds và dòng chảy quanh các vật.
 
 ::: figure fig:reynolds-scale {fig=m1-04-reynolds-scale width=1.0}
 Các vật chuyển động trên thang logarit của số Reynolds $\mathrm{Re} = \rho v d/\eta$. Từ trái sang phải: một con vi khuẩn đang bơi ($3 \times 10^{-5}$), một giọt sương mù ($0{,}016$), một giọt mưa 0,1 mm (1,8), một giọt mưa 2 mm (860). Tiếp theo là một quả bóng quần vợt bay 30 m/s ($1{,}3 \times 10^5$), một người đi xe đạp ($3 \times 10^5$) và một máy bay đang bay ($7 \times 10^7$). Lực cản bậc nhất đúng ở bên trái, lực cản bậc hai ở giữa và bên phải.
@@ -84,14 +84,14 @@ Các giọt mưa cỡ này đo được rơi với tốc độ 6,5 m/s. Thang th
 Năm 1949, Ross Gunn và Gilbert Kinzer đo tốc độ giới hạn của các giọt nước trong không khí lặng, với đường kính từ 0,1 mm đến 5,8 mm [@gunn1949]. Họ tích điện cho từng giọt và đo thời gian nó rơi qua hai vòng cảm ứng điện tích, sau một quãng rơi đủ dài để đạt tốc độ giới hạn. Bảng số liệu của họ đến nay vẫn là số liệu chuẩn. @fig:raindrop-vt so sánh nó với hai định luật lực cản.
 
 ::: figure fig:raindrop-vt {fig=m1-04-raindrop-vt width=0.9}
-Tốc độ giới hạn của các giọt nước trong không khí lặng ở 20 °C và 1013 hPa theo đường kính: 34 giá trị của Gunn và Kinzer [@gunn1949]. Các thanh sai số 0,7 phần trăm thể hiện độ chính xác mà bài báo đưa ra, và phần lớn chúng nhỏ hơn các chấm. Các mô hình: lực cản bậc nhất (Stokes), chỉ khớp dưới 0,1 mm và vọt ra khỏi đồ thị, và lực cản bậc hai với $C_\mathrm{D} = 0{,}5$, khớp từ khoảng 1 mm đến 3 mm. Các giọt lớn hơn bị dẹt lại khi rơi, nên lực cản của chúng tăng nhanh hơn và tốc độ chững lại ở 9,2 m/s.
+Tốc độ giới hạn của các giọt nước trong không khí lặng ở 20 °C và 1013 hPa theo đường kính: 34 giá trị của Gunn và Kinzer [@gunn1949]. Các thanh sai số 0,7 phần trăm thể hiện độ chính xác mà bài báo đưa ra, và phần lớn chúng nhỏ hơn các chấm. Các mô hình: lực cản bậc nhất (Stokes), chỉ khớp dưới 0,1 mm và vọt ra khỏi đồ thị, và lực cản bậc hai với $C_\mathrm{D} = 0{,}5$, khớp trong phạm vi 2 phần trăm từ khoảng 2 mm đến 3 mm. Các giọt lớn hơn bị dẹt lại khi rơi, nên lực cản của chúng tăng nhanh hơn và tốc độ chững lại ở 9,2 m/s.
 :::
 
-Số liệu cho thấy cả hai định luật và giới hạn của chúng. Các giọt nhỏ nhất, ở $\mathrm{Re} \approx 2$, rơi chậm hơn một chút so với định luật Stokes, vì quán tính bắt đầu góp thêm vào lực cản. Một giọt 1 mm đã rơi với 4,0 m/s, trong khi định luật Stokes cho 30 m/s. Từ 1 mm đến 3 mm, định luật bậc hai với $C_\mathrm{D} = 0{,}5$ khớp tốt, và $v_t$ tăng theo $\sqrt{d}$, như @eq:terminal-speed cho biết với quả cầu. Trên 3 mm, các giọt dẹt lại thành hình chiếc bánh bao, diện tích của chúng tăng, và tốc độ chững lại gần 9 m/s. Các giọt lớn hơn 6 mm nhiều thì hiếm, vì chúng vỡ ra khi rơi. Giọt mưa không có hình giọt lệ như nhiều hình vẽ vẫn vẽ.
+Số liệu cho thấy cả hai định luật và giới hạn của chúng. Các giọt nhỏ nhất, ở $\mathrm{Re} \approx 2$, rơi chậm hơn một chút so với định luật Stokes, vì quán tính bắt đầu góp thêm vào lực cản. Một giọt 1 mm đã rơi với 4,0 m/s, trong khi định luật Stokes cho 30 m/s. Từ khoảng 2 mm đến 3 mm, định luật bậc hai với $C_\mathrm{D} = 0{,}5$ khớp trong phạm vi 2 phần trăm, và $v_t$ tăng theo $\sqrt{d}$, như @eq:terminal-speed cho biết với quả cầu. Các giọt nhỏ hơn có số Reynolds nhỏ hơn và hệ số cản lớn hơn. Ở 1 mm, $C_\mathrm{D}$ vào khoảng 0,67 (@exr:raindrops), và mô hình với $C_\mathrm{D} = 0{,}5$ cho tốc độ cao hơn thực tế 16 phần trăm. Trên 3 mm, các giọt dẹt lại thành hình chiếc bánh bao, diện tích của chúng tăng, và tốc độ chững lại gần 9 m/s. Các giọt lớn hơn 6 mm nhiều thì hiếm, vì chúng vỡ ra khi rơi. Giọt mưa không có hình giọt lệ như nhiều hình vẽ vẫn vẽ.
 
 ::: check chk:drag
 1. Một quả bóng rơi với tốc độ giới hạn. Hợp lực tác dụng lên nó bằng bao nhiêu? Nó còn có gia tốc không?
-2. Với lực cản bậc hai, tốc độ giới hạn thay đổi bao nhiêu lần khi khối lượng của vật tăng gấp bốn mà hình dạng vẫn giữ nguyên?
+2. Với lực cản bậc hai, tốc độ giới hạn thay đổi bao nhiêu lần khi khối lượng của vật tăng gấp bốn mà hình dạng và kích thước vẫn giữ nguyên?
 3. Một quả bóng 1 cm chuyển động trong không khí với tốc độ 10 m/s. Định luật lực cản nào áp dụng, và vì sao?
 4. Một người nhảy dù chuyển từ tư thế nằm sấp sang tư thế chúc đầu xuống và giảm diện tích của mình đi một nửa. Tốc độ giới hạn của chị thay đổi bao nhiêu lần, nếu $C_\mathrm{D}$ giữ nguyên?
 :::

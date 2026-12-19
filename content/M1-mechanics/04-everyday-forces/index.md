@@ -19,7 +19,7 @@ After this chapter you can:
 - draw the free-body diagram of a body with weight, normal force, friction, spring forces, tension and drag, and solve it for the acceleration or for an unknown force;
 - measure $\mu_s$ and $\mu_k$ for a phone on a board with a phone sensor, and give each with its standard uncertainty;
 - compute the holding force of a rope around a post, and the number of turns that a given pull needs;
-- find the terminal speed of a falling body from the drag law, and test the $v^2$ law with coffee filters to about 10 percent;
+- find the terminal speed of a falling body from the drag law, and test the $v^2$ law with coffee filters to about 2 percent;
 - say what force provides the centripetal acceleration of a car in a curve, a conical pendulum and a cart at the top of a loop.
 
 ## Are you ready?
