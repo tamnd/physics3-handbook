@@ -28,7 +28,7 @@ $$ x = R(\phi - \sin\phi) , \qquad y = R(1 - \cos\phi) . $$
 At the bottom the point stops for an instant, and it leaves the ground straight up. It does not slide along the ground at any time.
 
 ::: figure fig:cycloid {fig=m1-08-cycloid width=1}
-The path of a point on the rim of a rolling wheel, a cycloid. The wheel is drawn at five positions in one turn, with the point marked. The point stops at each contact with the ground and leaves it straight up. The highest point of the path is at the height $2R$.
+The path of a point on the rim of a rolling wheel, a cycloid. The wheel is drawn at five positions in one turn, with the point marked. The highest point of the path is at the height $2R$.
 :::
 
 ## The kinetic energy of a rolling body
@@ -42,7 +42,7 @@ $$ K = \tfrac12 Mv_\mathrm{cm}^2\left(1 + \frac{I_\mathrm{cm}}{MR^2}\right) . $$
 The ratio $I_\mathrm{cm}/MR^2$ depends only on the shape of the body, not on its mass or its size. It is $\tfrac25$ for a solid ball, $\tfrac12$ for a solid cylinder and 1 for a thin ring. The part of the energy in the turn is $(I_\mathrm{cm}/MR^2)/(1 + I_\mathrm{cm}/MR^2)$: $\tfrac27$ for a ball and $\tfrac12$ for a ring. @fig:rolling-energy-split shows the split for the four racers of the opening.
 
 ::: figure fig:rolling-energy-split {fig=m1-08-rolling-energy-split width=1}
-The kinetic energy of the four racers at the end of the board, split into the energy of the motion of the centre (dark) and the energy of the turn (light). All four bodies have the same total energy per unit of mass, $gh$. The turn of the full can takes 9 percent, that of the ball 29 percent, that of the empty can 47 percent and that of the ring 50 percent.
+The kinetic energy of the four racers at the end of the board, split into the energy of the motion of the centre (dark) and the energy of the turn (light). All four bodies have the same total energy per unit of mass, $gh$.
 :::
 
 ## Down a slope
@@ -50,7 +50,7 @@ The kinetic energy of the four racers at the end of the board, split into the en
 A body rolls without slipping from rest down a slope at the angle $\theta$. Three forces act on it: the weight $M\mathbf{g}$, the normal force $\mathbf{F}_N$ and the friction $\mathbf{F}_f$ of the slope, as @fig:rolling-slope-fbd shows. The normal force and the friction act at the contact point. This point does not move while the force acts on it, so neither force does work on the body. Only the weight does work. The body is rigid, so the mechanical energy does not change.
 
 ::: figure fig:rolling-slope-fbd {fig=m1-08-rolling-slope-fbd width=0.8}
-A body that rolls down a slope at the angle $\theta$, with the three forces on it. The weight $M\mathbf{g}$ acts at the centre. The normal force $\mathbf{F}_N$ and the friction $\mathbf{F}_f$ up the slope act at the contact point P. The friction has a torque about the centre, and this torque speeds up the turn.
+A body that rolls down a slope at the angle $\theta$, with the three forces on it. The weight $M\mathbf{g}$ acts at the centre. The normal force $\mathbf{F}_N$ and the friction $\mathbf{F}_f$ up the slope act at the contact point P.
 :::
 
 ::: derivation der:rolling-acceleration (The acceleration of a rolling body on a slope)
@@ -79,7 +79,7 @@ A solid ball and a thin ring roll from rest down a board of length $L = \qty{1.0
 $$ t_\text{ball} = \sqrt{\frac{2 \times \qty{1.0}{m}}{\qty{1.217}{m/s^2}}} = \qty{1.28}{s} , \qquad t_\text{ring} = \sqrt{\frac{2 \times \qty{1.0}{m}}{\qty{0.852}{m/s^2}}} = \qty{1.53}{s} . $$
 The speeds at the end are $v = at$: $\qty{1.56}{m/s}$ for the ball and $\qty{1.31}{m/s}$ for the ring. The block has the full acceleration of $\qty{1.70}{m/s^2}$ found above, so $t = \qty{1.08}{s}$ and $v = \qty{1.85}{m/s}$.
 
-*Check.* The answer to the Predict question of the opening: the ball wins by a quarter of a second, whatever the materials of the two bodies. The squares of the speeds are in the ratio $2 : 1.4 : 1$ for the block, the ball and the ring, the inverse of $1 + I_\mathrm{cm}/MR^2$. The ring has as much energy in its turn as in the motion of its centre, so its centre moves slowest.
+*Check.* The answer to the Predict question of the opening: the ball wins by a quarter of a second, whatever the materials of the two bodies. The squares of the speeds are in the ratio $2 : 1.4 : 1$ for the block, the ball and the ring, the inverse of $1 + I_\mathrm{cm}/MR^2$.
 :::
 
 ## The friction that rolling needs

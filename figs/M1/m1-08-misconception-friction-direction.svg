@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="337.11pt" height="109.9pt" viewBox="0 0 337.11 109.9">
 <!-- figure m1-08-misconception-friction-direction from figs/M1/m1-08-misconception-friction-direction.py, function friction; fig:misconception-friction-direction -->
-<metadata id="m3-figure">{"name": "m1-08-misconception-friction-direction", "source": "figs/M1/m1-08-misconception-friction-direction.py", "function": "friction", "labels": ["fig:misconception-friction-direction"], "sha256": "819ef50b2b487b82bcd8ceeb4ff529d335a03296f8df4349fd5e72dd048e3011", "alt": "Three drawings of round bodies with the friction of the ground drawn as an arrow at the contact point. (a) A ball on a slope that falls to the right rolls down; the friction points up the slope, back up the hill. (b) A car wheel with spokes on level ground, turned clockwise by the engine, speeds up to the right; the friction points forward, to the right. (c) A ball on level ground moves to the right fast and turns slowly; the friction points back, to the left."}</metadata>
+<metadata id="m3-figure">{"name": "m1-08-misconception-friction-direction", "source": "figs/M1/m1-08-misconception-friction-direction.py", "function": "friction", "labels": ["fig:misconception-friction-direction"], "sha256": "18b1c02c6d9f3273ae4f7407f8f74afa96038ab63c5205524869a3ad662cc475", "alt": "Three drawings of round bodies with the friction of the ground drawn as an arrow at the contact point. (a) A ball on a slope that falls to the right rolls down; the friction points up the slope, back up the hill. (b) A car wheel with spokes on level ground, turned clockwise by the engine, speeds up to the right; the friction points forward, to the right. (c) A ball on level ground moves to the right fast and turns slowly; the friction points back, to the left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -131,10 +131,10 @@
 <use xlink:href="#glyph-0-0" x="203.221" y="32.014"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-0-1" x="198.985" y="102.932"/>
+<use xlink:href="#glyph-0-1" x="185.527" y="102.932"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-1-0" x="203.859" y="104.81"/>
+<use xlink:href="#glyph-1-0" x="190.401" y="104.81"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="142.068" y="9.907"/>

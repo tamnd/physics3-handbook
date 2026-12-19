@@ -48,7 +48,7 @@ The tension is $F_T = M(g - a) = \qty{0.050}{kg} \times (\const{g} - \qty{0.516}
 :::
 
 ::: figure fig:yo-yo-fbd {fig=m1-08-yo-yo-fbd width=0.8}
-(a) A yo-yo falls as its string unwinds from the axle of radius $r$. (b) Its free-body diagram: the weight $M\mathbf{g}$ at the centre and the tension $\mathbf{F}_T$ at the distance $r$ from the centre. The tension slows the fall, and its torque about the centre speeds up the turn.
+(a) A yo-yo falls as its string unwinds from the axle of radius $r$. (b) Its free-body diagram: the weight $M\mathbf{g}$ at the centre and the tension $\mathbf{F}_T$ at the distance $r$ from the centre.
 :::
 
 A ball that skids is the next example. Here the contact point slides, so the friction is kinetic, and @eq:rolling-condition does not hold until the slide stops.
@@ -64,13 +64,13 @@ Then $v_1 = v_0 - \mu_kgt_1 = \tfrac57v_0 = \qty{5.7}{m/s}$. The ball has gone $
 :::
 
 ::: figure fig:skid-to-roll {fig=m1-08-skid-to-roll width=1}
-A bowling ball thrown at $\qty{8.0}{m/s}$ without spin, with $\mu_k = \qty{0.10}{}$. The speed $v$ of the centre falls, and the speed $\omega R$ of the rim about the centre grows, both linearly. They meet at $t_1 = \qty{2.33}{s}$, at $\tfrac57v_0 = \qty{5.7}{m/s}$. From then on the ball rolls without slipping at a constant speed.
+A bowling ball thrown at $\qty{8.0}{m/s}$ without spin, with $\mu_k = \qty{0.10}{}$. The speed $v$ of the centre falls, and the speed $\omega R$ of the rim about the centre grows, both linearly. They meet at $t_1$, at $\tfrac57v_0$. From then on the ball rolls without slipping at a constant speed.
 :::
 
 On a slope the friction has a second job. @fig:slip-then-roll shows the same ball put down at $\qty{3.0}{m/s}$ without spin on a slope of $\qty{10}{°}$, with $\mu_k = \qty{0.10}{}$. While the ball slides, the friction acts up the slope. The centre then speeds up only at $g(\sin\theta - \mu_k\cos\theta)$, and $\omega R$ grows at $\tfrac52\mu_kg\cos\theta$. The two meet at $t_1 = \qty{1.79}{s}$, at $\qty{4.32}{m/s}$. From then on the ball rolls with the acceleration $\tfrac57g\sin\theta$ of @eq:rolling-acceleration. The friction turns $\qty{2.59}{J}$ for each kilogram of the ball into heat, all of it before $t_1$. The program sims/M1/slip-roll computes this motion step by step.
 
 ::: figure fig:slip-then-roll {fig=m1-08-slip-then-roll width=1}
-A solid ball put down at $\qty{3.0}{m/s}$ without spin on a slope of $\qty{10}{°}$, with $\mu_k = \qty{0.10}{}$. (a) The speed $v$ of the centre and the speed $\omega R$ of the rim about the centre meet at $t^* = \qty{1.79}{s}$, and then the ball rolls. (b) The kinetic energy of translation and of rotation, and the energy that the friction turns into heat. The loss stops at $t^*$.
+A bowling ball of $\qty{7}{kg}$ put down without spin on a slope of $\qty{10}{°}$. (a) The speed $v$ of the centre and the speed $\omega R$ of the rim about the centre meet at $t_1$, and then the ball rolls. (b) The kinetic energy of translation and of rotation, and the energy that the friction turns into heat. The loss stops at $t_1$.
 :::
 
 The last example has a fixed axis, the hinge of a falling stick. The hinge pushes on the stick, and we find this force from the motion of the centre of mass.
@@ -84,7 +84,7 @@ A metre stick of mass $M = \qty{0.10}{kg}$ and length $L = \qty{1.00}{m}$ turns 
 :::
 
 ::: figure fig:falling-stick {fig=m1-08-falling-stick width=1}
-(a) A stick on a hinge, let go from rest at the angle $\varphi$ above the horizontal. (b) The downward acceleration of the free end at the first instant, $\tfrac32g\cos^2\varphi$, against $\varphi$. Below $\qty{35}{°}$ the end falls faster than $g$, so a coin on the end is left behind.
+(a) A stick on a hinge, let go from rest at the angle $\varphi$ above the horizontal. (b) The downward acceleration of the free end at the first instant, $\tfrac32g\cos^2\varphi$, against $\varphi$. Below $\qty{35}{°}$ the end falls faster than $g$.
 :::
 
 If the stick starts from rest at the angle $\varphi$ above the horizontal, the lever arm of the weight is $\tfrac12L\cos\varphi$, and the end moves at right angles to the stick with the acceleration $\tfrac32g\cos\varphi$. The downward part of it is $\tfrac32g\cos^2\varphi$. This is larger than $g$ if $\cos^2\varphi > \tfrac23$, that is for $\varphi < \qty{35.3}{°}$.

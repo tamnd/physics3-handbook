@@ -48,7 +48,7 @@ A spanner of length $\qty{0.25}{m}$ on a bolt O. A force of $\qty{50}{N}$ pulls 
 
 For a body on a fixed axis, only the part of the torque along the axis can turn the body. The other parts try to tilt the axis, and the bearings stop them. Let the axis be the $z$ axis, and take the point O on it. Then only the part of the force in the plane at right angles to the axis has a $z$ torque, and only the distance from the axis enters. We write $\tau_z$, or $\tau$ when the axis is clear. Its sign follows the sign of $\theta$: a torque that tries to turn the body counterclockwise is positive.
 
-Three kinds of force have no torque about the axis. The first is a force whose line of action passes through the axis, such as the force of the axle. The second is a force parallel to the axis, and the third is a force along the radius from the axis. Only the part of the force along the circle of its point of action, at right angles to the radius, turns the body.
+Two kinds of force have no torque about the axis. The first is a force whose line of action passes through the axis, such as the force of the axle or a force along the radius from the axis. The second is a force parallel to the axis. Only the part of the force along the circle of its point of action, at right angles to the radius, turns the body.
 
 ## Newton's second law for rotation
 
@@ -67,10 +67,10 @@ $$ \tau_{\text{ext},z} = I\alpha . $$ {#eq:tau-i-alpha}
 @eq:tau-i-alpha has the form of the second law. The net external torque takes the place of the net force, the moment of inertia takes the place of the mass, and the angular acceleration takes the place of the acceleration. A body with a large moment of inertia needs a large torque to change its angular velocity.
 
 ::: figure fig:torque-derivation-particles {fig=m1-08-torque-derivation-particles width=0.65}
-Two particles $i$ and $j$ of a body on the axis O pull on each other with equal and opposite forces along the line between them. The two forces have the same lever arm and opposite torques, so they cancel. Only the external forces change the turn of the body.
+Two particles $i$ and $j$ of a body on the axis O pull on each other with equal and opposite forces along the line between them.
 :::
 
-The assumption about the internal forces holds for the contact forces in a solid and for gravity. Chapter 9 states it again for the angular momentum of a system. The forces of the axle act on the axis, so they have no torque. The bearings must still hold the axis in place, and they give the forces that keep the centre of mass on its path.
+The assumption about the internal forces holds for the contact forces in a solid and for gravity. Chapter 9 states it again for the angular momentum of a system. The forces of the axle have no torque, but they hold the axis in place and keep the centre of mass on its path.
 
 **The torque of the weight.** Gravity acts on each particle of a body. In a uniform field $\mathbf{g}$, the sum of the torques of the weights about O is
 $$ \sum_i \mathbf{r}_i\times m_i\mathbf{g} = \Big(\sum_i m_i\mathbf{r}_i\Big)\times\mathbf{g} = \mathbf{R}_\mathrm{cm}\times M\mathbf{g} , $$
@@ -109,7 +109,7 @@ Then $F_{T1} = m_1(\const{g} + a) = \qty{10.6}{N}$ and $F_{T2} = m_2(\const{g} -
 :::
 
 ::: figure fig:atwood-heavy-pulley {fig=m1-08-atwood-heavy-pulley width=0.9}
-(a) An Atwood machine with a heavy pulley: $m_1 = \qty{1.0}{kg}$, $m_2 = \qty{1.2}{kg}$ and a disc of $\qty{0.50}{kg}$. (b) The free-body diagrams. The tension $F_{T2}$ is larger than $F_{T1}$, and the difference turns the pulley. The axle holds the pulley up.
+(a) An Atwood machine with a heavy pulley: $m_1 = \qty{1.0}{kg}$, $m_2 = \qty{1.2}{kg}$ and a disc of $\qty{0.50}{kg}$. (b) The free-body diagrams. The axle holds the pulley up.
 :::
 
 ::: check chk:torque

@@ -1,7 +1,7 @@
 ---
 title: Mômen lực
 source: content/M1-mechanics/08-rotation/04-torque.md
-source_hash: "ee76db86"
+source_hash: "285ba768"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -52,29 +52,29 @@ Một cờ lê dài $\qty{0.25}{m}$ trên bulông O. Một lực $\qty{50}{N}$ k
 
 Với một vật trên một trục cố định, chỉ phần mômen lực dọc theo trục mới làm vật quay được. Các phần khác có xu hướng làm nghiêng trục, và các ổ trục ngăn chúng lại. Cho trục là trục $z$, và lấy điểm O trên trục. Khi đó chỉ phần của lực trong mặt phẳng vuông góc với trục mới có mômen theo $z$, và chỉ khoảng cách đến trục có mặt trong đó. Ta viết $\tau_z$, hoặc $\tau$ khi trục đã rõ. Dấu của nó theo dấu của $\theta$: một mômen lực có xu hướng làm vật quay ngược chiều kim đồng hồ là dương.
 
-Ba loại lực không có mômen đối với trục. Loại thứ nhất là lực có giá đi qua trục, chẳng hạn lực của trục quay. Loại thứ hai là lực song song với trục, và loại thứ ba là lực dọc theo bán kính từ trục. Chỉ phần của lực tiếp tuyến với đường tròn của điểm đặt, vuông góc với bán kính, mới làm vật quay.
+Hai loại lực không có mômen đối với trục. Loại thứ nhất là lực có giá đi qua trục, chẳng hạn lực của trục quay hay một lực dọc theo bán kính từ trục. Loại thứ hai là lực song song với trục. Chỉ phần của lực tiếp tuyến với đường tròn của điểm đặt, vuông góc với bán kính, mới làm vật quay.
 
 ## Định luật II Newton cho chuyển động quay
 
 Bây giờ ta tìm cách mômen lực làm thay đổi vận tốc góc. Ta chỉ dùng các định luật Newton cho các hạt của vật.
 
 ::: derivation der:tau-i-alpha (Định luật quay quanh một trục cố định)
-Một vật rắn quay quanh trục cố định $z$ với gia tốc góc $\alpha$. Chia nó thành các hạt khối lượng $m_i$ ở khoảng cách $r_i$ đến trục, như trong @fig:torque-derivation-particles. Hạt $i$ chuyển động trên một đường tròn, và @eq:v-omega-r cho gia tốc của nó dọc theo đường tròn: $a_{\parallel,i} = r_i\alpha$. Theo định luật II, hợp lực lên hạt dọc theo đường tròn là
+Một vật rắn quay quanh trục cố định $z$ với gia tốc góc $\alpha$. Chia nó thành các hạt khối lượng $m_i$ ở khoảng cách $r_i$ đến trục, như trong @fig:torque-derivation-particles. Hạt $i$ chuyển động trên một đường tròn, và @eq:v-omega-r cho gia tốc của nó dọc theo đường tròn: $a_{\parallel,i} = r_i\alpha$. Theo định luật 2, hợp lực lên hạt dọc theo đường tròn là
 $$ F_{\parallel,i} = m_i r_i\alpha . $$
 Nhân với $r_i$. Vế trái, $r_iF_{\parallel,i}$, là mômen theo $z$ của tất cả các lực lên hạt $i$, vì các phần khác của lực không có mômen theo $z$. Vậy $\tau_{z,i} = m_i r_i^2\alpha$. Cộng trên mọi hạt:
 $$ \sum_i \tau_{z,i} = \Big(\sum_i m_i r_i^2\Big)\alpha = I\alpha . $$
-Vế trái chứa mômen của các ngoại lực và của các nội lực. Theo định luật III, hai hạt $i$ và $j$ đẩy hoặc kéo nhau bằng hai lực bằng nhau và ngược chiều. Ta giả thiết rằng các lực này tác dụng dọc theo đường nối hai hạt. Khi đó hai lực có cùng giá, cùng cánh tay đòn và ngược chiều, nên mômen của chúng triệt tiêu nhau. Chỉ còn lại các mômen ngoại lực.
+Vế trái chứa mômen của các ngoại lực và của các nội lực. Theo định luật 3, hai hạt $i$ và $j$ đẩy hoặc kéo nhau bằng hai lực bằng nhau và ngược chiều. Ta giả thiết rằng các lực này tác dụng dọc theo đường nối hai hạt. Khi đó hai lực có cùng giá, cùng cánh tay đòn và ngược chiều, nên mômen của chúng triệt tiêu nhau. Chỉ còn lại các mômen ngoại lực.
 :::
 
 Vậy với một vật rắn trên một trục cố định,
 $$ \tau_{\text{ext},z} = I\alpha . $$ {#eq:tau-i-alpha}
-@eq:tau-i-alpha có dạng của định luật II. Tổng mômen ngoại lực thay cho hợp lực, mômen quán tính thay cho khối lượng, và gia tốc góc thay cho gia tốc. Một vật có mômen quán tính lớn cần một mômen lực lớn để thay đổi vận tốc góc của nó.
+@eq:tau-i-alpha có dạng của định luật 2. Tổng mômen ngoại lực thay cho hợp lực, mômen quán tính thay cho khối lượng, và gia tốc góc thay cho gia tốc. Một vật có mômen quán tính lớn cần một mômen lực lớn để thay đổi vận tốc góc của nó.
 
 ::: figure fig:torque-derivation-particles {fig=m1-08-torque-derivation-particles width=0.65}
-Hai hạt $i$ và $j$ của một vật trên trục O kéo nhau bằng hai lực bằng nhau và ngược chiều dọc theo đường nối chúng. Hai lực có cùng cánh tay đòn và mômen ngược nhau, nên chúng triệt tiêu. Chỉ các ngoại lực làm thay đổi chuyển động quay của vật.
+Hai hạt $i$ và $j$ của một vật trên trục O kéo nhau bằng hai lực bằng nhau và ngược chiều dọc theo đường nối chúng.
 :::
 
-Giả thiết về nội lực đúng với các lực tiếp xúc trong chất rắn và với lực hấp dẫn. Chương 9 nêu lại giả thiết này cho mômen động lượng của một hệ. Các lực của trục quay tác dụng lên trục, nên chúng không có mômen. Các ổ trục vẫn phải giữ trục tại chỗ, và chúng cho các lực giữ khối tâm trên quỹ đạo của nó.
+Giả thiết về nội lực đúng với các lực tiếp xúc trong chất rắn và với lực hấp dẫn. Chương 9 nêu lại giả thiết này cho mômen động lượng của một hệ. Các lực của trục quay không có mômen, nhưng chúng giữ trục tại chỗ và giữ khối tâm trên quỹ đạo của nó.
 
 **Mômen của trọng lực.** Trọng lực tác dụng lên mỗi hạt của vật. Trong một trường đều $\mathbf{g}$, tổng mômen của các trọng lực đối với O là
 $$ \sum_i \mathbf{r}_i\times m_i\mathbf{g} = \Big(\sum_i m_i\mathbf{r}_i\Big)\times\mathbf{g} = \mathbf{R}_\mathrm{cm}\times M\mathbf{g} , $$
@@ -101,7 +101,7 @@ $$ \alpha = \frac{\tau}{I} = \frac{\qty{7.5}{N m}}{\qty{4.27}{kg m^2}} = \qty{1.
 ::: example ex:atwood-heavy-pulley (Máy Atwood với ròng rọc nặng)
 Một sợi dây nhẹ vắt qua một ròng rọc là một đĩa đồng chất khối lượng $M = \qty{0.50}{kg}$ trên một trục cố định không ma sát. Một vật $m_1 = \qty{1.0}{kg}$ treo bên trái và một vật $m_2 = \qty{1.2}{kg}$ treo bên phải, như trong @fig:atwood-heavy-pulley. Dây không trượt trên ròng rọc. Tìm gia tốc của các vật và lực căng trong hai đoạn dây.
 
-*Lời giải.* Ròng rọc quay, nên lực căng ở hai bên của nó không bằng nhau: hiệu của chúng cho mômen lực làm ròng rọc quay nhanh dần. Ta viết định luật II cho mỗi vật và @eq:tau-i-alpha cho ròng rọc. Dây không trượt, nên một điểm trên vành chuyển động cùng dây: $a = \alpha R$, theo @eq:v-omega-r.
+*Lời giải.* Ròng rọc quay, nên lực căng ở hai bên của nó không bằng nhau: hiệu của chúng cho mômen lực làm ròng rọc quay nhanh dần. Ta viết định luật 2 cho mỗi vật và @eq:tau-i-alpha cho ròng rọc. Dây không trượt, nên một điểm trên vành chuyển động cùng dây: $a = \alpha R$, theo @eq:v-omega-r.
 
 Lấy chiều chuyển động là chiều dương: $m_2$ đi xuống, $m_1$ đi lên, và ròng rọc quay theo chiều kim đồng hồ. Các giản đồ lực của @fig:atwood-heavy-pulley (b) cho
 $$ F_{T1} - m_1g = m_1a , \qquad m_2g - F_{T2} = m_2a , \qquad (F_{T2} - F_{T1})R = \tfrac12MR^2\,\frac{a}{R} . $$
@@ -113,7 +113,7 @@ Khi đó $F_{T1} = m_1(\const{g} + a) = \qty{10.6}{N}$ và $F_{T2} = m_2(\const{
 :::
 
 ::: figure fig:atwood-heavy-pulley {fig=m1-08-atwood-heavy-pulley width=0.9}
-(a) Một máy Atwood với ròng rọc nặng: $m_1 = \qty{1.0}{kg}$, $m_2 = \qty{1.2}{kg}$ và một đĩa $\qty{0.50}{kg}$. (b) Các giản đồ lực. Lực căng $F_{T2}$ lớn hơn $F_{T1}$, và hiệu của chúng làm ròng rọc quay. Trục giữ ròng rọc ở trên.
+(a) Một máy Atwood với ròng rọc nặng: $m_1 = \qty{1.0}{kg}$, $m_2 = \qty{1.2}{kg}$ và một đĩa $\qty{0.50}{kg}$. (b) Các giản đồ lực. Trục giữ ròng rọc ở trên.
 :::
 
 ::: check chk:torque

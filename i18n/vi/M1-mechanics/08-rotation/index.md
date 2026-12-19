@@ -1,13 +1,13 @@
 ---
 title: Chuyển động quay quanh một trục cố định
 source: content/M1-mechanics/08-rotation/index.md
-source_hash: "c1c7a1df"
+source_hash: "db5a0d09"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
 
 ::: figure fig:rolling-race-opening {fig=m1-08-opening-rolling-race width=1}
-Bốn vật có cùng bán kính lăn từ trạng thái nghỉ xuống bốn tấm ván giống nhau, dài $\qty{1.0}{m}$ và nghiêng $\qty{10}{°}$: một lon súp đầy, một quả cầu đặc, một lon rỗng và một vành mỏng. Các vòng tròn mờ cho biết vị trí của mỗi vật sau mỗi $\qty{0.2}{s}$, và vật đậm cho biết vị trí của nó khi lon đầy đến cuối ván. Thời gian ghi bên phải được tính từ lí thuyết của chương này. Lon đầy thắng, và vành về cuối.
+Bốn vật có cùng bán kính lăn từ trạng thái nghỉ xuống bốn tấm ván giống nhau, dài $\qty{1.0}{m}$ và nghiêng $\qty{10}{°}$: một lon súp đầy, một quả cầu đặc, một lon rỗng và một vành mỏng. Các vòng tròn mờ cho biết vị trí của mỗi vật sau mỗi $\qty{0.2}{s}$, và vật đậm cho biết vị trí của nó khi lon đầy đến cuối ván. Thời gian ghi bên phải được tính từ lí thuyết của chương này.
 :::
 
 Đặt một tấm ván nghiêng một góc nhỏ và cho bốn vật tròn lăn xuống cạnh nhau. Đó là một lon súp đầy, một quả cầu đặc, một lon rỗng và một vành cắt từ một đoạn ống. Các vật có bán kính gần bằng nhau. Trước khi thử, hãy đoán thứ tự về đích. Phần lớn mọi người nghĩ rằng vật nặng sẽ thắng, hoặc thứ tự là ngẫu nhiên. Không phải vậy. Mỗi lần chạy cuộc đua, thứ tự đều như nhau, như @fig:rolling-race-opening cho thấy. Lon đầy thắng, quả cầu về nhì, lon rỗng về ba và vành về cuối. Một lon đầy và một lon rỗng cùng kích thước không về đích cùng lúc. Vì sao lon đầy lăn nhanh hơn lon rỗng?

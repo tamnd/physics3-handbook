@@ -33,5 +33,5 @@ def rings(c):
     c.label((0.86 * R * math.cos(b), 0.86 * R * math.sin(b)), "R", pos="below left")
     q = ((r + dr) * math.cos(math.radians(60)), (r + dr) * math.sin(math.radians(60)))
     c.arrow((q[0] + 0.5, q[1] + 0.5), q, color="accent", width=style.CTRL)
-    c.label((q[0] + 0.5, q[1] + 0.5), "dr", pos="above right", color="accent")
+    c.label((q[0] + 0.5, q[1] + 0.5), r"\mathrm{d}r", pos="above right", color="accent")
     axis_dot(c, o)

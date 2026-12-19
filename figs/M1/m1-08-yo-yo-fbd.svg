@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="218.89pt" height="159.57pt" viewBox="0 0 218.89 159.57">
 <!-- figure m1-08-yo-yo-fbd from figs/M1/m1-08-yo-yo-fbd.py, function yoyo; fig:yo-yo-fbd -->
-<metadata id="m3-figure">{"name": "m1-08-yo-yo-fbd", "source": "figs/M1/m1-08-yo-yo-fbd.py", "function": "yoyo", "labels": ["fig:yo-yo-fbd"], "sha256": "028915ef848fdf832b7ef7af048ce1436e31c3c5aaaccf9981da1198b1b18473", "alt": "(a) A yo-yo hangs from a string tied to a hatched ceiling. The string comes down to the left side of the small axle at the centre of the yo-yo. An arrow a beside it points down. (b) The free-body diagram of the yo-yo: the outline of the disc with its centre. The weight M g points down from the centre. The tension F T points up from a point on the left of the centre, at the distance r, and is a little shorter than the weight. A curved arrow shows that the yo-yo turns clockwise."}</metadata>
+<metadata id="m3-figure">{"name": "m1-08-yo-yo-fbd", "source": "figs/M1/m1-08-yo-yo-fbd.py", "function": "yoyo", "labels": ["fig:yo-yo-fbd"], "sha256": "1b8237ee5ea0d6858e84b8b29fe2d54d3a91ed18bf8f02883c74ea460a45d463", "alt": "(a) A yo-yo hangs from a string tied to a hatched ceiling. The string comes down to the left side of the small axle at the centre of the yo-yo. An arrow a beside it points down. (b) The free-body diagram of the yo-yo: the outline of the disc with its centre. The weight M g points down from the centre. The tension F T points up from a point on the left of the centre, at the distance r, and is a little shorter than the weight. A curved arrow shows that the yo-yo turns clockwise."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -71,9 +71,9 @@
 <path fill="none" stroke-width="1.196" stroke="#a1381b" stroke-miterlimit="10" d="M 204.89 -93.6 L 204.89 -42.75 " transform="matrix(0.997, 0, 0, -0.997, -44.675, 1.365)"/>
 <path fill="#a1381b" stroke-width="0.921" stroke="#a1381b" stroke-miterlimit="10" d="M 4.1 0 L 1.53 0.94 L 2.4 0 L 1.53 -0.94 Z M 4.1 0 " transform="matrix(0, -0.997, -0.997, 0, 159.665, 46.163)"/>
 <g fill="#000000">
-<use xlink:href="#glyph-0-0" x="161.585" y="91.171"/>
+<use xlink:href="#glyph-0-0" x="161.585" y="107.89"/>
 </g>
-<path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 204.89 -96.52 C 205.16 -95.62 205.8 -95.03 206.71 -95.03 C 207.61 -95.03 208.25 -94.43 208.52 -93.53 C 208.79 -94.43 209.42 -95.03 210.33 -95.03 C 211.24 -95.03 211.88 -95.62 212.15 -96.52 " transform="matrix(0.997, 0, 0, -0.997, -44.675, 1.365)"/>
+<path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 212.15 -96.52 C 211.88 -97.42 211.24 -98.02 210.33 -98.02 C 209.42 -98.02 208.79 -98.61 208.52 -99.51 C 208.25 -98.61 207.61 -98.02 206.71 -98.02 C 205.8 -98.02 205.16 -97.42 204.89 -96.52 " transform="matrix(0.997, 0, 0, -0.997, -44.675, 1.365)"/>
 <g clip-path="url(#clip-1)">
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 233.1 -57.32 L 234.34 -58.08 L 235.59 -58.88 L 236.78 -59.73 L 237.94 -60.61 L 239.08 -61.51 L 240.18 -62.48 L 241.26 -63.47 L 242.28 -64.52 L 243.27 -65.56 L 244.24 -66.67 L 245.17 -67.81 L 246.05 -68.97 L 246.87 -70.19 L 247.66 -71.4 L 248.43 -72.65 L 249.14 -73.93 L 249.79 -75.23 L 250.41 -76.56 L 250.98 -77.9 L 251.52 -79.29 L 252 -80.65 L 252.43 -82.06 L 252.8 -83.45 L 253.14 -84.9 L 253.39 -86.32 L 253.62 -87.76 L 253.82 -89.21 L 253.93 -90.68 L 254.02 -92.13 L 254.04 -93.6 L 254.02 -95.05 L 253.93 -96.52 L 253.82 -97.97 L 253.62 -99.41 L 253.39 -100.86 L 253.14 -102.3 L 252.8 -103.72 L 252.43 -105.14 L 252 -106.53 L 252.45 -105.23 " transform="matrix(0.997, 0, 0, -0.997, -44.675, 1.365)"/>
 </g>

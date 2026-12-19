@@ -1,7 +1,7 @@
 ---
 title: Mômen quán tính
 source: content/M1-mechanics/08-rotation/02-moment-of-inertia.md
-source_hash: "fdc99a98"
+source_hash: "20dc5606"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Một vật đang quay có động năng, dù khối tâm của nó có thể đ
 Chia một vật rắn thành các phần nhỏ có khối lượng $m_1$, $m_2$, $m_3$, v.v., như trong @fig:i-sum-of-masses. Phần thứ $i$ ở khoảng cách $r_i$ đến trục. Mọi phần quay với cùng vận tốc góc $\omega$, nên @eq:v-omega-r cho tốc độ $v_i = r_i\omega$ của mỗi phần. Các phần ở xa trục chuyển động nhanh, còn các phần ở gần trục chuyển động chậm.
 
 ::: figure fig:i-sum-of-masses {fig=m1-08-i-sum-of-masses width=0.7}
-Một vật rắn nhìn dọc theo trục O, được chia thành các phần nhỏ. Phần $m_i$ chuyển động trên đường tròn bán kính $r_i$ với tốc độ $v_i = r_i\omega$. Các phần ở xa trục chuyển động nhanh hơn.
+Một vật rắn nhìn dọc theo trục O, được chia thành các phần nhỏ. Phần $m_i$ chuyển động trên đường tròn bán kính $r_i$ với tốc độ $v_i = r_i\omega$.
 :::
 
 Động năng của vật là tổng động năng của các phần của nó:
@@ -33,7 +33,7 @@ Ta gọi nó là **động năng quay**. Đây không phải là một dạng n�
 Mômen quán tính không chỉ phụ thuộc vào khối lượng. Nó phụ thuộc vào vị trí của khối lượng. Một phần ở xa trục gấp đôi đóng góp vào $I$ gấp bốn lần. @fig:ring-vs-disc-energy so sánh một vành mỏng và một đĩa phẳng có cùng khối lượng và cùng bán kính. Ở vành, toàn bộ khối lượng nằm trên chu vi, nên $I = MR^2$. Ở đĩa, phần lớn khối lượng ở gần trục, và dưới đây ta tìm được $I = \tfrac12 MR^2$. Với cùng $\omega$, vành có động năng gấp đôi đĩa.
 
 ::: figure fig:ring-vs-disc-energy {fig=m1-08-ring-vs-disc-energy width=0.85}
-Một vành mỏng và một đĩa có cùng khối lượng $M$ và bán kính $R$ quay với cùng vận tốc góc. Mọi điểm của vành chuyển động với tốc độ $\omega R$; các điểm của đĩa chuyển động chậm dần khi càng gần tâm. Các cột so sánh động năng quay của chúng: đĩa có năng lượng bằng một nửa của vành.
+Một vành mỏng và một đĩa có cùng khối lượng $M$ và bán kính $R$ quay với cùng vận tốc góc. Mọi điểm của vành chuyển động với tốc độ $\omega R$; các điểm của đĩa chuyển động chậm dần khi càng gần tâm. Các cột so sánh động năng quay của chúng.
 :::
 
 ::: example ex:bicycle-rim (Năng lượng của một bánh xe đạp)
@@ -41,10 +41,10 @@ Một chiếc xe đạp được dựng ngược, và bánh trước của nó q
 
 *Lời giải.* Coi vành và lốp là một vành mỏng: toàn bộ khối lượng ở khoảng cách $R = \qty{0.33}{m}$ đến trục.
 
-Mômen quán tính là $I = MR^2 = \qty{0.90}{kg} \times (\qty{0.33}{m})^2 = \qty{0.098}{kg m^2}$. Vận tốc góc là $\omega = v/R = \qty{10}{m/s}/\qty{0.33}{m} = \qty{30}{rad/s}$, khoảng 290 vòng mỗi phút. Khi đó
+Mômen quán tính là $I = MR^2 = \qty{0.90}{kg} \times (\qty{0.33}{m})^2 = \qty{0.098}{kg m^2}$. Vận tốc góc là $\omega = v/R = \qty{10}{m/s}/\qty{0.33}{m} = \qty{30.3}{rad/s}$, khoảng 290 vòng mỗi phút. Khi đó
 $$ K = \tfrac12 I\omega^2 = \tfrac12 \times \qty{0.098}{kg m^2} \times (\qty{30.3}{rad/s})^2 = \qty{45}{J} . $$
 
-*Kiểm tra.* Với một vành mỏng, $\tfrac12 I\omega^2 = \tfrac12 MR^2\omega^2 = \tfrac12 Mv^2$, vì mọi phần chuyển động với cùng tốc độ $v$. Vậy $K = \tfrac12 \times \qty{0.90}{kg} \times (\qty{10}{m/s})^2 = \qty{45}{J}$, cùng kết quả. Các nan hoa nhẹ làm $I$ tăng thêm một chút, nhưng ít hơn khối lượng của chúng gợi ý, vì phần lớn khối lượng của nan hoa ở gần trục.
+*Kiểm tra.* Với một vành mỏng, $\tfrac12 I\omega^2 = \tfrac12 MR^2\omega^2 = \tfrac12 Mv^2$, vì mọi phần chuyển động với cùng tốc độ $v$. Vậy $K = \tfrac12 \times \qty{0.90}{kg} \times (\qty{10}{m/s})^2 = \qty{45}{J}$, cùng kết quả. Các nan hoa nhẹ làm $I$ tăng thêm một chút, nhưng ít hơn cùng khối lượng đó đặt trên vành, vì khối lượng của nan hoa trải đều từ trục ra đến vành.
 :::
 
 ## Từ tổng đến tích phân

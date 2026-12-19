@@ -1,7 +1,7 @@
 ---
 title: Thí nghiệm
 source: content/M1-mechanics/08-rotation/08-rotation-labs.md
-source_hash: "423fdc77"
+source_hash: "6d687c79"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -84,7 +84,7 @@ Lon đầy là vật thú vị nhất. Thời gian của nó, $\qty{1.16}{s}$, g
 4. So sánh công suất đó với ánh sáng của tinh vân Con Cua, khoảng $\qty{1.3e31}{W}$ [@hester2008], và với ánh sáng của Mặt Trời, $\qty{3.8e26}{W}$.
 5. Với tốc độ hiện nay, sao xung sẽ mất toàn bộ năng lượng của nó trong bao lâu? So sánh với tuổi của nó.
 
-*Kết quả.* Chu kì tăng từ $\qty{33.2677}{ms}$ lên $\qty{33.8603}{ms}$ trong 44,7 năm, tức là tăng $\qty{1.33e-5}{s}$, hay 13,3 micrô giây, mỗi năm. Tốc độ trung bình là $\dot T = \qty{4.21e-13}{}$, một số thuần tuý: mỗi giây, chu kì tăng thêm $\qty{4.21e-13}{s}$. @fig:crab-spin-down cho thấy bản ghi. Chu kì tăng gần như theo một đường thẳng. Tốc độ $\dot f$ không hoàn toàn không đổi: độ lớn của nó giảm chậm, 4 phần trăm trong 44 năm.
+*Kết quả.* Chu kì tăng từ $\qty{33.2677}{ms}$ lên $\qty{33.8603}{ms}$ trong 44,7 năm, tức là tăng $\qty{1.33e-5}{s}$, hay 13,3 micrô giây, mỗi năm. Tốc độ trung bình là $\dot T = \qty{4.21e-13}{}$, một số thuần tuý: mỗi giây, chu kì tăng thêm $\qty{4.21e-13}{s}$. @fig:crab-spin-down cho thấy bản ghi. Tốc độ $\dot f$ không hoàn toàn không đổi: độ lớn của nó giảm chậm, 4 phần trăm trong 44 năm.
 
 ::: figure fig:crab-spin-down {fig=m1-08-crab-spin-down width=1}
 Sao xung Con Cua từ năm 1982 đến năm 2026, theo bảng lịch thiên văn hằng tháng của Jodrell Bank. (a) Chu kì $T = 1/f$ tăng từ \qty{33.27}{ms} lên \qty{33.86}{ms}, gần như theo một đường thẳng. (b) Độ lớn của tốc độ $\dot f$ giảm chậm, với những bậc nhỏ ở các lần đột biến năm 1989, 2004 và 2017. Các vạch sai số nhỏ hơn các chấm.
@@ -97,8 +97,8 @@ $$ -\frac{\mathrm{d}K}{\mathrm{d}t} = -4\pi^2If\dot f = 4\pi^2 \times \qty{1e38}
 Con số này khoảng $10^5$ lần ánh sáng của Mặt Trời. Ánh sáng của cả tinh vân, từ sóng vô tuyến đến tia gamma, khoảng $\qty{1.3e31}{W}$, bằng 30 phần trăm năng lượng mà sao xung mất. @fig:crab-power so sánh ba công suất này. Phần năng lượng còn lại đi vào chuyển động của khí trong tinh vân và vào các hạt nhanh. Sao xung là nhà máy điện của tinh vân: không có nó, tinh vân đã mờ đi từ lâu. Với tốc độ hiện nay, sao xung sẽ mất toàn bộ năng lượng của nó trong $K/(-\mathrm{d}K/\mathrm{d}t) = f/(2|\dot f|) = 1280$ năm. Tuổi thật là 972 năm. Hai con số gần nhau, điều này cho ta biết sao xung quay nhanh hơn khi mới sinh ra, nhưng không nhanh hơn nhiều lần.
 
 ::: figure fig:crab-power {fig=m1-08-crab-power width=1}
-Ba công suất trên một thang các luỹ thừa của mười: ánh sáng của Mặt Trời, ánh sáng của tinh vân Con Cua và phần động năng quay mà sao xung Con Cua mất, với $I = \qty{1e38}{kg m^2}$. Sao xung mất khoảng $10^5$ lần công suất của Mặt Trời, và tinh vân phát sáng với khoảng 30 phần trăm công suất đó.
+Ba công suất trên một thang các luỹ thừa của mười: ánh sáng của Mặt Trời, ánh sáng của tinh vân Con Cua và phần động năng quay mà sao xung Con Cua mất, với $I = \qty{1e38}{kg m^2}$.
 :::
 
-*Điều còn ngờ.* Mômen quán tính là độ bất định lớn nhất. Nó phụ thuộc vào khối lượng và bán kính của sao neutron và vào vật chất bên trong sao. Vì vậy công suất chỉ được biết trong khoảng một thừa số 2. Công suất của tinh vân cũng bất định, vì nó phụ thuộc vào khoảng cách đến tinh vân, khoảng 2000 parsec. Ở ba thời điểm, năm 1989, 2004 và 2017, tần số nhảy lên một lượng từ $\qty{3e-6}{Hz}$ đến $\qty{1.5e-5}{Hz}$. Đó là các đột biến, những thay đổi nhỏ và đột ngột của tốc độ quay của sao. Chúng làm $f$ thay đổi ít hơn một phần triệu, nên không làm thay đổi các kết quả trên. Tỉ số của hai con số ở bước 5 phụ thuộc vào cách mômen lực hãm thay đổi theo $f$, điều mà bài thí nghiệm này không đo.
+*Điều còn ngờ.* Mômen quán tính là độ bất định lớn nhất. Nó phụ thuộc vào khối lượng và bán kính của sao neutron và vào vật chất bên trong sao. Vì vậy công suất chỉ được biết trong khoảng một thừa số 2. Công suất của tinh vân cũng bất định, vì nó phụ thuộc vào khoảng cách đến tinh vân, khoảng 2000 parsec. Đôi khi tần số nhảy lên một chút. Những bước nhảy này là các đột biến, những thay đổi nhỏ và đột ngột của tốc độ quay của sao. Ba đột biến lớn nhất trong bản ghi xảy ra vào năm 1989, 2004 và 2017, với các bước nhảy từ $\qty{3e-6}{Hz}$ đến $\qty{1.5e-5}{Hz}$, và còn có những đột biến nhỏ hơn. Chúng làm $f$ thay đổi ít hơn một phần triệu, nên không làm thay đổi các kết quả trên. Tỉ số của hai con số ở bước 5 phụ thuộc vào cách mômen lực hãm thay đổi theo $f$, điều mà bài thí nghiệm này không đo.
 :::

@@ -42,6 +42,6 @@ def yoyo(c):
     force(c, o2, (0, -k * M * G), r"M\mathbf{g}", pos="right")
     p = (o2[0] - rd, o2[1])
     force(c, p, (0, k * FT), r"\mathbf{F}_T", pos="left")
-    c.brace((o2[0] - rd, o2[1] - 0.08), (o2[0], o2[1] - 0.08), "r", amplitude=3)
+    c.brace((o2[0], o2[1] - 0.08), (o2[0] - rd, o2[1] - 0.08), "r", amplitude=3)
     turn_arrow(c, o2, RD + 0.25, 60, -20, color="ink", width=style.VECTOR, label=r"\alpha", pos="right", at=1.0)
     c.text((2.0, 2.7), "(b)", pos="right")

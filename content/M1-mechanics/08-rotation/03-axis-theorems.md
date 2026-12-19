@@ -49,7 +49,7 @@ With the numbers, $I_A = \tfrac13 \times \qty{0.60}{kg} \times (\qty{1.20}{m})^2
 :::
 
 ::: figure fig:rod-end-axis {fig=m1-08-rod-end-axis width=0.75}
-A thin rod with an axis through its centre C and a parallel axis through its end A, at the distance $L/2$. The moment of inertia about A is four times the moment of inertia about C.
+A thin rod with an axis through its centre C and a parallel axis through its end A, at the distance $L/2$.
 :::
 
 ## The perpendicular-axis theorem
