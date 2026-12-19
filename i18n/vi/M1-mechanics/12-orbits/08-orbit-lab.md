@@ -1,7 +1,7 @@
 ---
 title: "Thí nghiệm: diện tích bằng nhau trên mặt bàn và quỹ đạo của Sao Hỏa"
 source: content/M1-mechanics/12-orbits/08-orbit-lab.md
-source_hash: "73471da4"
+source_hash: "334c3225"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -21,16 +21,16 @@ Hai thí nghiệm kiểm tra các ý tưởng của chương này. Thí nghiệm
 
 *Cách làm.* Buộc sợi dây vào giữa cán chổi và buộc chai vào dây ở nắp, sao cho nắp ở dưới cán chổi khoảng $0{,}7\ \mathrm{m}$. Đo $\ell$ từ nút buộc đến giữa chai. Đặt điện thoại trên cán chổi cạnh nút buộc, màn hình hướng lên, sao cho camera sau nhìn thẳng xuống nắp. Dán nó cố định ở đó. Giữ thước ở độ cao của nắp trong vài giây đầu của video, để lấy tỉ lệ. Kéo chai sang một bên khoảng 10 cm và thả nó với một cú đẩy nhỏ vuông góc, sao cho nó chuyển động quanh một vòng khoảng 10 cm nhân 4 cm. Quay phim 20 s. Sau đó quay phim một vòng khoảng 10 cm nhân 8 cm, một vòng hẹp và một vòng rộng.
 
-*Phân tích.* Trong Tracker, theo dõi nhãn dán và xuất $t$, $x$ và $y$ cho mỗi khung hình. (1) Tìm chu kì từ những thời điểm $x$ lớn nhất. (2) Khớp đường đi. Lấy tâm là trung bình của $x$ và của $y$ trên các vòng trọn, và các bán trục $A$ và $B$ từ khoảng cách lớn nhất và nhỏ nhất đến tâm đó. Tìm điểm nghỉ $O$ từ vài giây video của chai treo yên, trước khi bạn cho nó dao động. (3) Với mỗi cặp khung hình, sợi dây quét một tam giác mảnh có diện tích $\tfrac12 \lvert x_i y_{i+1} - x_{i+1} y_i \rvert$ quanh điểm nghỉ. Cộng các diện tích này trên mỗi phần mười chu kì. (4) Tìm hướng của trục dài trong mỗi vòng.
+*Phân tích.* Trong Tracker, theo dõi nhãn dán và xuất $t$, $x$ và $y$ cho mỗi khung hình. (1) Tìm chu kì từ những thời điểm $x$ lớn nhất. (2) Khớp đường đi. Lấy tâm là trung bình của $x$ và của $y$ trên các vòng trọn. Xoay các trục để $x$ nằm dọc theo trục dài của đường đi. Trên một vòng trọn, trung bình của $x^2$ là $A^2/2$ và trung bình của $y^2$ là $B^2/2$, và hai trung bình này cho các bán trục $A$ và $B$. Các trung bình dùng mọi khung hình, nên sai số của từng khung hình triệt tiêu nhau. Khoảng cách lớn nhất và nhỏ nhất đến tâm chỉ dùng vài khung hình, và nhiễu của các khung hình đó làm $A$ lớn quá và $B$ nhỏ quá. Tìm điểm nghỉ $O$ từ vài giây video của chai treo yên, trước khi bạn cho nó dao động. (3) Với mỗi cặp khung hình, sợi dây quét một tam giác mảnh có diện tích $\tfrac12 \lvert x_i y_{i+1} - x_{i+1} y_i \rvert$ quanh điểm nghỉ. Cộng các diện tích này trên mỗi phần mười chu kì. (4) Tìm hướng của trục dài trong mỗi vòng.
 
-Bảng cho một bản ghi mẫu. Nó không đến từ một lần chạy thật. Nó đến từ một mô hình máy tính của con lắc đầy đủ với $\ell = 0{,}700\ \mathrm{m}$, lấy mẫu 60 khung hình mỗi giây. Mỗi vị trí có sai số ngẫu nhiên 1 mm, cỡ sai số của một video điện thoại cẩn thận. Các lần chạy của bạn cho những con số loại này.
+Bảng cho một bản ghi mẫu. Nó không đến từ một lần chạy thật. Nó đến từ một mô hình máy tính của con lắc đầy đủ với $\ell = 0{,}700\ \mathrm{m}$, lấy mẫu 60 khung hình mỗi giây. Mỗi vị trí có sai số ngẫu nhiên 1 mm, cỡ sai số của một video điện thoại cẩn thận. Các lần chạy của bạn cho những con số loại này. Các vòng dự định là 10 cm nhân 4 cm, 10 cm nhân 8 cm, 15 cm nhân 3 cm và 15 cm nhân 10 cm. Thả bằng tay không cho đúng vòng dự định, nên bảng cho các bán trục mà bước 2 khớp với vòng đầu tiên của mỗi lần chạy.
 
-| Vòng, $A$ nhân $B$ | Chu kì | Tâm cách $O$ | Tiêu điểm cách tâm | Diện tích mỗi phần mười chu kì | Góc quay của trục mỗi chu kì |
+| Vòng, $A$ nhân $B$ đã khớp | Chu kì | Tâm cách $O$ | Tiêu điểm cách tâm | Diện tích mỗi phần mười chu kì | Góc quay của trục mỗi chu kì |
 | --- | --- | --- | --- | --- | --- |
-| 10 cm nhân 4 cm | $1{,}6680 \pm 0{,}0022\ \mathrm{s}$ | 0,6 mm | 9,2 cm | $12{,}38 \pm 0{,}57\ \mathrm{cm^2}$ | $1{,}09^\circ$ |
-| 10 cm nhân 8 cm | $1{,}6692 \pm 0{,}0010\ \mathrm{s}$ | 0,3 mm | 6,0 cm | $24{,}81 \pm 0{,}47\ \mathrm{cm^2}$ | $2{,}25^\circ$ |
-| 15 cm nhân 3 cm | $1{,}6620 \pm 0{,}0027\ \mathrm{s}$ | 1,6 mm | 14,7 cm | $13{,}99 \pm 0{,}57\ \mathrm{cm^2}$ | $1{,}23^\circ$ |
-| 15 cm nhân 10 cm | $1{,}6627 \pm 0{,}0016\ \mathrm{s}$ | 0,7 mm | 11,2 cm | $46{,}24 \pm 1{,}09\ \mathrm{cm^2}$ | $4{,}04^\circ$ |
+| 9,96 cm nhân 3,97 cm | $1{,}6680 \pm 0{,}0022\ \mathrm{s}$ | 0,6 mm | 9,1 cm | $12{,}38 \pm 0{,}57\ \mathrm{cm^2}$ | $1{,}09^\circ$ |
+| 9,99 cm nhân 7,91 cm | $1{,}6692 \pm 0{,}0010\ \mathrm{s}$ | 0,3 mm | 6,1 cm | $24{,}81 \pm 0{,}47\ \mathrm{cm^2}$ | $2{,}25^\circ$ |
+| 14,80 cm nhân 2,98 cm | $1{,}6620 \pm 0{,}0027\ \mathrm{s}$ | 1,6 mm | 14,5 cm | $13{,}99 \pm 0{,}57\ \mathrm{cm^2}$ | $1{,}23^\circ$ |
+| 14,94 cm nhân 9,81 cm | $1{,}6627 \pm 0{,}0016\ \mathrm{s}$ | 0,7 mm | 11,3 cm | $46{,}24 \pm 1{,}09\ \mathrm{cm^2}$ | $4{,}04^\circ$ |
 
 Dấu "$\pm$" của các diện tích là độ phân tán của mười diện tích trong một chu kì, một độ lệch chuẩn. @fig:spherical-pendulum cho thấy cách bố trí và đường đi của vòng thứ nhất.
 
@@ -38,9 +38,9 @@ Dấu "$\pm$" của các diện tích là độ phân tán của mười diện 
 Thí nghiệm ở nhà. (a) Cách bố trí nhìn từ bên cạnh: một cán chổi gác qua hai ghế, chai treo trên một sợi dây dài $\ell$, và điện thoại trên cán chổi, nhìn xuống. (b) Đường đi của chai mà điện thoại thấy, với một vòng 10 cm nhân 4 cm. Mười hình quạt tô bóng được quét quanh điểm nghỉ $O$ trong những khoảng thời gian bằng nhau, và chúng có diện tích bằng nhau. $O$ là tâm của elip. Các dấu rỗng là các tiêu điểm, nơi Mặt Trời sẽ ở với một quỹ đạo dưới trọng lực.
 :::
 
-*So sánh.* Tâm của mỗi đường đi đã khớp nằm cách điểm nghỉ không quá 2 mm, trong khi một tiêu điểm sẽ nằm cách 6 cm đến 15 cm. Vậy tâm lực ở tâm của elip, như lực $-k\mathbf{r}$ dự đoán, và không ở một tiêu điểm, như với trọng lực. Diện tích của mười lát trong một chu kì khớp nhau trong độ phân tán khoảng 2 đến 5 phần trăm của chúng, điều mà sai số 1 mm của các vị trí giải thích được. Mô hình dự đoán $\pi AB/10$: $12{,}57\ \mathrm{cm^2}$ với vòng thứ nhất. Bản ghi cho $12{,}38 \pm 0{,}57\ \mathrm{cm^2}$, phù hợp. Không phép kiểm tra nào trong số này cần tỉ lệ của video: các tỉ số diện tích và vị trí của tâm cho cùng kết quả khi tính bằng điểm ảnh.
+*So sánh.* Tâm của mỗi đường đi đã khớp nằm cách điểm nghỉ không quá 2 mm, trong khi một tiêu điểm sẽ nằm cách 6 cm đến 15 cm. Vậy tâm lực ở tâm của elip, như lực $-k\mathbf{r}$ dự đoán, và không ở một tiêu điểm, như với trọng lực. Diện tích của mười lát trong một chu kì khớp nhau trong độ phân tán khoảng 2 đến 5 phần trăm của chúng, điều mà sai số 1 mm của các vị trí giải thích được. Mô hình dự đoán $\pi AB/10$: $12{,}41\ \mathrm{cm^2}$ với vòng thứ nhất. Bản ghi cho $12{,}38 \pm 0{,}57\ \mathrm{cm^2}$, phù hợp. Không phép kiểm tra nào trong số này cần tỉ lệ của video: các tỉ số diện tích và vị trí của tâm cho cùng kết quả khi tính bằng điểm ảnh.
 
-Mô hình không chính xác hoàn toàn, và bản ghi cho thấy ở đâu. Chu kì ngắn hơn $2\pi\sqrt{\ell/g} = 1{,}678\ \mathrm{s}$ từ 0,5 đến 1 phần trăm. Một vòng tròn là một con lắc nón: với vòng 10 cm nhân 8 cm, sợi dây nghiêng khoảng $7{,}4^\circ$, và chu kì $2\pi\sqrt{\ell\cos 7{,}4^\circ/g} = 1{,}671\ \mathrm{s}$ đã đi được phần lớn quãng đường đến giá trị đo. Trục dài cũng quay chậm, theo chiều chai đi vòng. Lực không đúng bằng $-k\mathbf{r}$, và một lí thuyết bậc tiếp theo cho góc quay $(3\pi/4)AB/\ell^2$ trong mỗi chu kì, $1{,}10^\circ$ với vòng thứ nhất. Một quỹ đạo dưới một lực đúng bằng $-k\mathbf{r}$ hoặc đúng bằng $1/r^2$ thì khép kín, và một thay đổi nhỏ của bất kì lực nào trong hai lực đó làm trục quay, như @fig:precession cho thấy với một lực gần bằng $1/r^2$. Tập R2 trở lại điều này với quỹ đạo của Sao Thủy.
+Mô hình không chính xác hoàn toàn, và bản ghi cho thấy ở đâu. Chu kì ngắn hơn $2\pi\sqrt{\ell/g} = 1{,}678\ \mathrm{s}$ từ 0,5 đến 1 phần trăm. Một vòng tròn là một con lắc nón: với vòng 10 cm nhân 8 cm, sợi dây nghiêng khoảng $7{,}4^\circ$, và chu kì $2\pi\sqrt{\ell\cos 7{,}4^\circ/g} = 1{,}671\ \mathrm{s}$ đã đi được phần lớn quãng đường đến giá trị đo. Trục dài cũng quay chậm, theo chiều chai đi vòng. Lực không đúng bằng $-k\mathbf{r}$, và một lí thuyết bậc tiếp theo cho góc quay $(3\pi/4)AB/\ell^2$ trong mỗi chu kì [@olsson1981]. Với bốn vòng, góc này là $1{,}09^\circ$, $2{,}18^\circ$, $1{,}21^\circ$ và $4{,}04^\circ$, gần với bản ghi. Một quỹ đạo dưới một lực đúng bằng $-k\mathbf{r}$ hoặc đúng bằng $1/r^2$ thì khép kín, và một thay đổi nhỏ của bất kì lực nào trong hai lực đó làm trục quay, như @fig:precession cho thấy với một lực gần bằng $1/r^2$. Tập R2 trở lại điều này với quỹ đạo của Sao Thủy.
 :::
 
 ::: lab lab:mars-orbit (Quỹ đạo của Sao Hỏa từ JPL Horizons) {kind=data data=horizons-mars}
