@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.7pt" height="159.73pt" viewBox="0 0 372.7 159.73">
-<!-- figure m1-12-newton-prop1 from figs/M1/m1-12-newton-prop1.py, function newton_prop1; no label -->
-<metadata id="m3-figure">{"name": "m1-12-newton-prop1", "source": "figs/M1/m1-12-newton-prop1.py", "function": "newton_prop1", "labels": [], "sha256": "aebcdaaf8eac07d31a2535d53a0d35d4ef7bfb1b98a35b56bb84254c2264abc8", "alt": "A point S near the bottom. A broken path of three straight steps, A to B, B to C and C to D, bends toward S at B and at C. Dashed lines continue each step straight on to points c and d, and dotted lines from c to C and from d to D are parallel to the lines from B and from C to S. The three triangles SAB, SBC and SCD are shaded and have equal areas."}</metadata>
+<!-- figure m1-12-newton-prop1 from figs/M1/m1-12-newton-prop1.py, function newton_prop1; fig:newton-prop1 -->
+<metadata id="m3-figure">{"name": "m1-12-newton-prop1", "source": "figs/M1/m1-12-newton-prop1.py", "function": "newton_prop1", "labels": ["fig:newton-prop1"], "sha256": "aebcdaaf8eac07d31a2535d53a0d35d4ef7bfb1b98a35b56bb84254c2264abc8", "alt": "A point S near the bottom. A broken path of three straight steps, A to B, B to C and C to D, bends toward S at B and at C. Dashed lines continue each step straight on to points c and d, and dotted lines from c to C and from d to D are parallel to the lines from B and from C to S. The three triangles SAB, SBC and SCD are shaded and have equal areas."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -30,9 +30,9 @@
 <path clip-rule="nonzero" d="M 0.16 25 L 350 25 L 350 121 L 0.16 121 Z M 0.16 25 "/>
 </clipPath>
 </defs>
-<path fill="#c4dee2" d="M 170.59 146.13 L 13.84 74.88 L 113.59 42.81 Z M 170.59 146.13 "/>
-<path fill="#dfedef" d="M 170.59 146.13 L 113.59 42.81 L 237.29 54.13 Z M 170.59 146.13 "/>
-<path fill="#c4dee2" d="M 170.59 146.13 L 237.29 54.13 L 332.96 104.11 Z M 170.59 146.13 "/>
+<path fill="#e5c7bf" d="M 170.59 146.13 L 13.84 74.88 L 113.59 42.81 Z M 170.59 146.13 "/>
+<path fill="#f1e1dd" d="M 170.59 146.13 L 113.59 42.81 L 237.29 54.13 Z M 170.59 146.13 "/>
+<path fill="#e5c7bf" d="M 170.59 146.13 L 237.29 54.13 L 332.96 104.11 Z M 170.59 146.13 "/>
 <path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 174.28 -149.56 L 17.26 -78.18 " transform="matrix(0.998, 0, 0, -0.998, -3.397, -3.173)"/>
 <path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 174.28 -149.56 L 117.19 -46.06 " transform="matrix(0.998, 0, 0, -0.998, -3.397, -3.173)"/>
 <path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 174.28 -149.56 L 241.09 -57.4 " transform="matrix(0.998, 0, 0, -0.998, -3.397, -3.173)"/>
@@ -42,7 +42,7 @@
 <path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-dasharray="0.498 1.494" stroke-miterlimit="10" d="M 217.11 -13.95 L 241.09 -57.4 " transform="matrix(0.998, 0, 0, -0.998, -3.397, -3.173)"/>
 <path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-dasharray="0.498 1.494" stroke-miterlimit="10" d="M 364.99 -68.77 L 336.93 -107.46 " transform="matrix(0.998, 0, 0, -0.998, -3.397, -3.173)"/>
 <g clip-path="url(#clip-0)">
-<path fill="none" stroke-width="1.196" stroke="#2c8996" stroke-miterlimit="10" d="M 17.26 -78.18 L 117.19 -46.06 L 241.09 -57.4 L 336.93 -107.46 " transform="matrix(0.998, 0, 0, -0.998, -3.397, -3.173)"/>
+<path fill="none" stroke-width="1.196" stroke="#a1381b" stroke-miterlimit="10" d="M 17.26 -78.18 L 117.19 -46.06 L 241.09 -57.4 L 336.93 -107.46 " transform="matrix(0.998, 0, 0, -0.998, -3.397, -3.173)"/>
 </g>
 <path fill="#1f2328" d="M 173.17 146.13 C 173.17 144.7 172.01 143.55 170.59 143.55 C 169.16 143.55 168 144.7 168 146.13 C 168 147.56 169.16 148.72 170.59 148.72 C 172.01 148.72 173.17 147.56 173.17 146.13 Z M 173.17 146.13 "/>
 <path fill="#1f2328" d="M 15.82 74.88 C 15.82 73.78 14.93 72.89 13.84 72.89 C 12.74 72.89 11.85 73.78 11.85 74.88 C 11.85 75.97 12.74 76.86 13.84 76.86 C 14.93 76.86 15.82 75.97 15.82 74.88 Z M 15.82 74.88 "/>

@@ -1,0 +1,61 @@
+---
+title: Satellites of the Earth
+---
+
+Thousands of working satellites go around the Earth. Each one follows the laws of this chapter, with the Earth at the focus and $GM_\oplus = \const{GM_E}$ [@prsa2016]. This section looks at three kinds of orbit: the low orbit of the International Space Station, the geostationary orbit of the weather and television satellites, and the orbits of the navigation satellites. It ends with the six numbers that fix an orbit, and with a first case where Newton's mechanics is not enough.
+
+## The International Space Station {#sec:iss}
+
+The orbits of satellites are published as sets of elements, which the next part of this section explains. The data set `celestrak-iss` holds the elements of the station for 16 December 2026, from CelesTrak [@celestrak2026]. They give the number of turns in a day, not the size of the orbit. The third law turns one into the other.
+
+::: example ex:iss-orbit (The orbit of the ISS from its elements)
+The elements of the station give the mean motion of $15.498\,983$ turns a day and the eccentricity $e = 0.000\,692$. Find the period, the semi-major axis, the height above the equator, the speed, and the difference between the highest and the lowest points. Take the equatorial radius of the Earth as $R_\oplus = 6378\ \mathrm{km}$.
+
+The period is one day divided by the number of turns: $T = 86\,400\ \mathrm{s}/15.498\,983 = 5574.6\ \mathrm{s} = 92.91\ \mathrm{min}$. The mass of the station is nothing beside the mass of the Earth, so @eq:kepler-third-law gives
+$$ a = \left( \frac{GM_\oplus T^2}{4\pi^2} \right)^{1/3}, $$
+which is $6795\ \mathrm{km}$. The station is $417\ \mathrm{km}$ above the equator. Its speed is $\sqrt{GM_\oplus/a} = 7.66\ \mathrm{km/s}$. The highest and the lowest points are $r_a - r_p = 2ae = 9.4\ \mathrm{km}$ apart, so the orbit is a circle to within 0.07 percent.
+:::
+
+On the scale of the Earth the orbit is a thin ring close above the ground, as @fig:iss shows. At this height gravity is still $GM_\oplus/a^2 = 8.63\ \mathrm{m/s^2}$, 88 percent of its value on the ground. The crew float because the station and everything in it fall together, on the same orbit, with the same acceleration. Nothing in the station pushes on the crew, so they feel no weight.
+
+::: figure fig:iss {fig=m1-12-iss width=1.0 alt="Two panels. Left: a large circle for the Earth with a thin coloured ring a little outside it, the orbit of the station. Right: a small piece of the same drawing, enlarged, with the ground, the orbit 417 km above it, and a bar for 100 km."}
+The orbit of the International Space Station. (a) To scale with the Earth, the orbit (coloured) is a thin ring close above the ground. (b) A strip near the ground, $600\ \mathrm{km}$ long: the orbit is $417\ \mathrm{km}$ up.
+:::
+
+At $417\ \mathrm{km}$ there is still a little air, and it drags on the station. The drag takes away energy. By @eq:orbit-energy-axis the energy $-GMm/(2a)$ falls only if $a$ falls, so the orbit shrinks. On a smaller circle the speed $\sqrt{GM/a}$ is larger. So drag makes the station go faster, not slower. @exr:drag-speeds-up shows why: gravity does more work on the falling station than the drag takes away. From time to time an engine on the station or on a visiting craft fires forward and lifts the orbit again. By @eq:vis-viva, each $0.56\ \mathrm{m/s}$ of such a burn raises $a$ by $1\ \mathrm{km}$.
+
+## The geostationary orbit {#sec:geostationary}
+
+A satellite that turns with the Earth stays above one point of the ground. A dish on the ground can point at it and never move. Such an orbit is a **geostationary orbit**. It must meet three conditions. It is a circle, so that the satellite turns at a constant rate. Its period is the time in which the Earth turns once relative to the stars, the sidereal day of $86\,164.1\ \mathrm{s}$. And it lies in the plane of the equator, in the direction in which the Earth turns.
+
+The plane must be the equator, because the plane of every orbit passes through the centre of the Earth. An orbit in another plane goes north and south of the equator in each turn, and a satellite on it cannot stay above one point. With $T = 86\,164.1\ \mathrm{s}$, @eq:kepler-third-law gives $a = 42\,164\ \mathrm{km}$. That is $35\,786\ \mathrm{km}$ above the equator, 5.6 radii of the Earth, and the speed is $3.07\ \mathrm{km/s}$. A radio signal goes up and down again in $0.24\ \mathrm{s}$, a delay that you can hear in a call through such a satellite.
+
+## Orbital elements {#sec:orbital-elements}
+
+How many numbers fix an orbit? The motion follows from the position and the velocity at one instant, which are six numbers. So an orbit needs six numbers, and an instant at which they hold, the epoch. The six numbers that astronomers use are the **orbital elements**. Each says something that you can see.
+
+- The semi-major axis $a$ and the eccentricity $e$ give the size and the shape. By @eq:orbit-energy-axis and @eq:eccentricity-energy they come from the energy and the size of the angular momentum.
+- The inclination $i$ and the longitude of the ascending node $\Omega$ give the plane. The inclination is the angle between the plane of the orbit and a reference plane: the equator for a satellite, the plane of the Earth's orbit for a planet. The ascending node is where the orbit crosses that plane going north. Both come from the direction of $\mathbf{L}$.
+- The argument of the periapsis $\omega$ gives the direction of the periapsis in the plane of the orbit, measured from the ascending node. It comes from the direction of the eccentricity vector of @eq:eccentricity-vector.
+- The mean anomaly at the epoch gives where the body is on its orbit at that instant, as a fraction of a period after the periapsis.
+
+The elements of the ISS of @ex:iss-orbit are of this kind, with the mean motion in place of $a$. The United States Space Force fits such elements to the tracking data of thousands of objects and publishes them. Its fit uses a model with the flattening of the Earth and the drag of the air, so the elements are means over that model, not the exact elements of a Kepler orbit. The value of $a$ from the mean motion is good to about 10 km, the size of the swing that the flattening of the Earth gives $a$ in each orbit.
+
+@fig:iss-ground-track shows what the elements mean on the ground. The station moves between the latitudes $51.6^\circ$ north and south, the inclination of its orbit. In one turn of 92.9 min the Earth turns by $23.3^\circ$ under the orbit, so each pass crosses the equator $23.3^\circ$ farther west than the one before. The bulge of the Earth also turns the plane of the orbit slowly, by about $5^\circ$ a day for the station, so the passes do not repeat from day to day.
+
+::: figure fig:iss-ground-track {fig=m1-12-iss-ground-track width=1.0 interactive=iss-ground-track alt="A map of latitude against longitude, from minus 180 to 180 degrees and from minus 90 to 90 degrees. A coloured wavy line, the track of the station, goes three times between the dashed lines at 51.6 degrees north and south. Each wave starts on the equator a little to the west of the one before; numbers 1, 2 and 3 mark the three crossings of the equator going north, and a short arrow shows the shift of 23.3 degrees."}
+The ground track of the International Space Station over three turns, on a map of longitude against latitude. The figure uses the period and the inclination from the elements of 16 December 2026, and the first pass starts at an ascending node at longitude 0. The track stays between the latitudes $\pm 51.6^\circ$ (dashed). Each pass crosses the equator $23.3^\circ$ west of the one before. On the web page the station moves along the track, and you can set the inclination and the height to see how the track changes.
+:::
+
+## Navigation satellites and the step to relativity {#sec:gps}
+
+The satellites of the Global Positioning System go around the Earth twice in each sidereal day. With $T = 43\,082\ \mathrm{s}$, @eq:kepler-third-law gives $a = 26\,562\ \mathrm{km}$, a height of $20\,184\ \mathrm{km}$, and the speed $3.87\ \mathrm{km/s}$. Each satellite carries an atomic clock and sends the time. A receiver finds its distance from each satellite from the time the signal takes to arrive. Light goes $30\ \mathrm{cm}$ in a nanosecond, so an error of one microsecond in a clock is an error of 300 m in the position.
+
+Here Newton's mechanics is not enough. Two effects of relativity change the rate of the clocks on the satellites. Moving clocks run slow, by the fraction $v^2/(2c^2)$, which is about $7\ \mathrm{\mu s}$ a day at $3.87\ \mathrm{km/s}$. Clocks higher in the gravity of the Earth run fast, by the fraction $GM_\oplus(1/R_\oplus - 1/a)/c^2$, about $46\ \mathrm{\mu s}$ a day. The net effect is that a clock on a satellite gains about $38\ \mathrm{\mu s}$ a day on a clock on the ground. Without this correction, the error in the position would grow by about 11 km a day. The clocks are set to run slow by this amount before launch [@ashby2003]. Volume R1 derives both effects. The orbit itself, with its period and its height, is pure Newton.
+
+::: check chk:satellites
+1. A satellite makes exactly 16 turns a day on a circular orbit. Find its height above the equator.
+2. Why can a geostationary satellite not stay above London?
+3. Which elements change when the station of @sec:iss fires its engine forward for a reboost? Which stay the same?
+4. A satellite on an orbit with $i = 98^\circ$ moves partly against the turn of the Earth. Over which latitudes does it pass?
+:::

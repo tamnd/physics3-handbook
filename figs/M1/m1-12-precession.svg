@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.97pt" height="183.04pt" viewBox="0 0 376.97 183.04">
-<!-- figure m1-12-precession from figs/M1/m1-12-precession.py, function precession; no label -->
-<metadata id="m3-figure">{"name": "m1-12-precession", "source": "figs/M1/m1-12-precession.py", "function": "precession", "labels": [], "sha256": "a360bbfbf408b7ff9c58f6790031835da589f8a2eefec0da8b45ddef60788f40", "alt": "Two panels. Left: the path of a body around the Sun S over 12 orbits. Each loop is close to an ellipse, but each one is turned a little from the one before, so the path makes a rosette, and the dots of the 13 perihelia lie on an arc that turns through 112 degrees. Right: the angle of the perihelion against the number of the orbit. The dots from the simulation lie on a straight line from 0 to 112 degrees, the line of the exact orbit, which gives 9.35 degrees in each orbit."}</metadata>
+<!-- figure m1-12-precession from figs/M1/m1-12-precession.py, function precession; fig:precession -->
+<metadata id="m3-figure">{"name": "m1-12-precession", "source": "figs/M1/m1-12-precession.py", "function": "precession", "labels": ["fig:precession"], "sha256": "a360bbfbf408b7ff9c58f6790031835da589f8a2eefec0da8b45ddef60788f40", "alt": "Two panels. Left: the path of a body around the Sun S over 12 orbits. Each loop is close to an ellipse, but each one is turned a little from the one before, so the path makes a rosette, and the dots of the 13 perihelia lie on an arc that turns through 112 degrees. Right: the angle of the perihelion against the number of the orbit. The dots from the simulation lie on a straight line from 0 to 112 degrees, the line of the exact orbit, which gives 9.35 degrees in each orbit."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

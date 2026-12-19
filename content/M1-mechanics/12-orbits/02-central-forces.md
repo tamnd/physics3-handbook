@@ -18,16 +18,16 @@ The right side of @eq:kepler-force is the force $GMm/r^2$ in the direction $-\ma
 
 ::: definition def:central-force (Central force)
 A force on a body is a **central force** about the point $O$ if two conditions hold at each instant. It points along the line from the body to $O$, and its size depends only on the distance $r$ from $O$:
-$$ \mathbf{F} = f(r)\,\hat{\mathbf{r}}. $$ {#eq:central-force}
-Here $\hat{\mathbf{r}} = \mathbf{r}/r$, and $f(r) < 0$ for an attraction.
+$$ \mathbf{F} = F(r)\,\hat{\mathbf{r}}. $$ {#eq:central-force}
+Here $\hat{\mathbf{r}} = \mathbf{r}/r$. The radial component $F(r)$ is negative for an attraction.
 :::
 
-Gravity in the Kepler problem is central, with $f(r) = -GMm/r^2$. A mass on a spring whose other end is fixed at $O$ feels the central force $f(r) = -kr$ (with the natural length of the spring set to zero). A force that is central about $O$ has no torque about $O$, because $\mathbf{r} \times \hat{\mathbf{r}} = \mathbf{0}$. Chapter 9 showed that the torque is the rate of change of the angular momentum. So the angular momentum is constant.
+Gravity in the Kepler problem is central, with $F(r) = -GMm/r^2$. A mass on a spring whose other end is fixed at $O$ feels the central force $F(r) = -kr$ (with the natural length of the spring set to zero). A force that is central about $O$ has no torque about $O$, because $\mathbf{r} \times \hat{\mathbf{r}} = \mathbf{0}$. Chapter 9 showed that the torque is the rate of change of the angular momentum. So the angular momentum is constant.
 
 ::: derivation der:angular-momentum-conservation (The angular momentum of a body under a central force is constant)
 Take the angular momentum $\mathbf{L} = \mathbf{r} \times m\mathbf{v}$ about $O$ and differentiate it with the product rule:
 $$ \frac{\mathrm{d}\mathbf{L}}{\mathrm{d}t} = \mathbf{v} \times m\mathbf{v} + \mathbf{r} \times m\dot{\mathbf{v}}. $$
-The first term is zero, because the cross product of a vector with itself is zero. In the second term, $m\dot{\mathbf{v}} = f(r)\,\hat{\mathbf{r}}$ by Newton's second law and @eq:central-force, and $\mathbf{r} \times \hat{\mathbf{r}} = \mathbf{0}$. So
+The first term is zero, because the cross product of a vector with itself is zero. In the second term, $m\dot{\mathbf{v}} = F(r)\,\hat{\mathbf{r}}$ by Newton's second law and @eq:central-force, and $\mathbf{r} \times \hat{\mathbf{r}} = \mathbf{0}$. So
 $$ \frac{\mathrm{d}\mathbf{L}}{\mathrm{d}t} = \mathbf{0}, $$ {#eq:L-constant}
 and $\mathbf{L}$ keeps its size and its direction for all time.
 :::
@@ -56,7 +56,7 @@ The radial part of the velocity, $\dot r$, says how fast the body moves away fro
 The angular momentum has only the transverse part of $\mathbf{v}$, because $\hat{\mathbf{r}} \times \hat{\mathbf{r}} = \mathbf{0}$. Its size is
 $$ L = m r^2 \dot\theta. $$ {#eq:L-polar}
 With @eq:central-force, Newton's second law in polar coordinates reads
-$$ m\left( \ddot r - r\dot\theta^2 \right) = f(r), \qquad \frac{m}{r}\,\frac{\mathrm{d}}{\mathrm{d}t}\left( r^2\dot\theta \right) = 0. $$ {#eq:polar-newton}
+$$ m\left( \ddot r - r\dot\theta^2 \right) = F(r), \qquad \frac{m}{r}\,\frac{\mathrm{d}}{\mathrm{d}t}\left( r^2\dot\theta \right) = 0. $$ {#eq:polar-newton}
 The second equation says again that $L = m r^2\dot\theta$ is constant. The first equation is the one that knows the force law. Sections 12.3 and 12.4 solve it for gravity.
 
 ## The law of areas {#sec:law-of-areas}

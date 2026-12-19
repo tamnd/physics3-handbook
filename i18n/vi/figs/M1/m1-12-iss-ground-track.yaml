@@ -1,0 +1,4 @@
+# The labels of figs/M1/m1-12-iss-ground-track.py in Vietnamese.
+'$\text{longitude}\ (^\circ)$': '$\text{kinh độ}\ (^\circ)$'
+'$\text{latitude}\ (^\circ)$': '$\text{vĩ độ}\ (^\circ)$'
+'A map of latitude against longitude, from minus 180 to 180 degrees and from minus 90 to 90 degrees. A coloured wavy line, the track of the station, goes three times between the dashed lines at 51.6 degrees north and south. Each wave starts on the equator a little to the west of the one before; numbers 1, 2 and 3 mark the three crossings of the equator going north, and a short arrow shows the shift of 23.3 degrees.': 'Một bản đồ vĩ độ theo kinh độ, từ âm 180 đến 180 độ và từ âm 90 đến 90 độ. Một đường lượn sóng tô màu, vết của trạm, đi ba lần giữa hai đường nét đứt ở 51,6 độ bắc và nam. Mỗi sóng bắt đầu trên xích đạo, lệch về phía tây một chút so với sóng trước; các số 1, 2 và 3 đánh dấu ba lần cắt xích đạo đi lên phía bắc, và một mũi tên ngắn cho độ dời 23,3 độ.'

@@ -1,0 +1,7 @@
+# The labels of figs/M1/m1-12-mars-fit.py in Vietnamese.
+'$1/r\ (\mathrm{au}^{-1})$': '$1/r\ (\mathrm{au}^{-1})$'
+'(a)~the fit': '(a)~đường khớp'
+'$\text{year}$': '$\text{năm}$'
+'$r-r_\text{fit}\ (10^3\ \mathrm{km})$': '$r-r_\text{khớp}\ (10^3\ \mathrm{km})$'
+'(b)~what is left': '(b)~phần còn lại'
+'Two graphs. Left: one over r against the angle theta from 0 to 360 degrees. The dots of three orbits of Mars lie on one smooth wave, highest near 336 degrees, and a thin line through them is the fit. Right: what is left after the fit, in thousands of kilometres, against the year from 2019 to 2025. The dots follow smooth waves between about minus 18 and plus 19 thousand kilometres.': 'Hai đồ thị. Bên trái: một chia r theo góc theta từ 0 đến 360 độ. Các chấm của ba vòng quỹ đạo của Sao Hỏa nằm trên một sóng trơn, cao nhất gần 336 độ, và một đường mảnh qua chúng là đường khớp. Bên phải: phần còn lại sau khi khớp, tính bằng nghìn kilômét, theo năm từ 2019 đến 2025. Các chấm đi theo những sóng trơn trong khoảng từ âm 18 đến 19 nghìn kilômét.'
