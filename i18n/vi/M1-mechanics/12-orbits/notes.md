@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/M1-mechanics/12-orbits/notes.md
-source_hash: "c0a85270"
+source_hash: "a363096b"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Tycho Brahe đo vị trí các hành tinh trong hai mươi năm bằng những dụng cụ lớn và mắt thường, chính xác đến khoảng 2 phút góc. Johannes Kepler đến làm việc với ông ở Praha năm 1600 và nhận nghiên cứu quỹ đạo của Sao Hỏa. Mô hình đường tròn tốt nhất của Kepler lệch khỏi một số vị trí đến 8 phút góc. Kepler tin số liệu hơn tin các đường tròn và tiếp tục làm việc. Trong cuốn *Astronomia nova* năm 1609, ông đưa ra elip và định luật diện tích [@kepler1609]. Ông tìm ra định luật III ngày 15 tháng 5 năm 1618 và công bố nó trong cuốn *Harmonices mundi* năm 1619 [@kepler1619]. Kepler không có nguyên nhân đúng cho định luật nào trong ba định luật.
 
-Trong các lá thư tháng 11 năm 1679 và tháng 1 năm 1680, Robert Hooke hỏi Isaac Newton về chuyển động của một hành tinh, xem nó như một chuyển động thẳng bị lực hút về Mặt Trời bẻ cong. Trong lá thư thứ hai, ông đề xuất một lực hút giảm theo nghịch đảo bình phương khoảng cách, và hỏi quỹ đạo là gì. Newton không trả lời lá thư đó, nhưng về sau ông nói rằng ông đã làm phép tính ngay khi ấy. Tháng 8 năm 1684, Edmond Halley đến Cambridge gặp Newton với cùng câu hỏi, và Newton nói rằng quỹ đạo là một elip. Tháng 11 năm 1684, ông gửi cho Halley một bản viết ngắn, *De motu*, và từ đó hình thành cuốn *Principia*, ra đời tháng 7 năm 1687 bằng tiền của Halley [@newton1687].
+Trong các lá thư từ tháng 11 năm 1679 đến tháng 1 năm 1680, Robert Hooke hỏi Isaac Newton về chuyển động của một hành tinh, xem nó như một chuyển động thẳng bị lực hút về Mặt Trời bẻ cong. Trong một lá thư ngày 6 tháng 1 năm 1680, ông đề xuất một lực hút giảm theo nghịch đảo bình phương khoảng cách, và trong một lá thư sau đó ông hỏi quỹ đạo là gì. Newton không trả lời các lá thư tháng 1, nhưng về sau ông nói rằng ông đã làm phép tính ngay khi ấy. Tháng 8 năm 1684, Edmond Halley đến Cambridge gặp Newton với cùng câu hỏi, và Newton nói rằng quỹ đạo là một elip. Tháng 11 năm 1684, ông gửi cho Halley một bản viết ngắn, *De motu*, và từ đó hình thành cuốn *Principia*, ra đời tháng 7 năm 1687 bằng tiền của Halley [@newton1687].
 
 Mệnh đề đầu tiên của Quyển 1 là định luật diện tích, và @fig:newton-prop1 vẽ lại hình của Newton. Mệnh đề 11 chứng tỏ rằng một elip quanh một tiêu điểm cần một lực giảm theo $1/r^2$, như trong @exr:conic-force-law. Mệnh đề đảo, rằng mọi quỹ đạo dưới lực này là một đường conic, Newton chỉ phác qua. Jakob Hermann và Johann Bernoulli đưa ra chứng minh đầy đủ năm 1710, và chứng minh của Hermann dùng chính vectơ mà @der:eccentricity-vector dùng [@goldstein1976]. Laplace viết ra vectơ này năm 1799. Ngày nay nó mang tên Carl Runge, người đưa nó vào một cuốn sách về vectơ năm 1919, và Wilhelm Lenz, người dùng nó cho nguyên tử hiđrô năm 1924 [@goldstein1975].
 
@@ -33,6 +33,7 @@ Các mục 12.5 đến 12.7 dùng năng lượng của quỹ đạo cho định 
 - Kleppner và Kolenkow trình bày cẩn thận lực xuyên tâm, thế năng hiệu dụng và các quỹ đạo conic, ở mức cao hơn chương này một chút [@kleppner2014, Chapter 10].
 - Morin có nhiều bài tập về lực xuyên tâm và quỹ đạo, từ dễ đến khó [@morin2008, Chapter 7].
 - Feynman kể câu chuyện từ Tycho và Kepler đến Newton, và cho thấy lực hấp dẫn giải thích thủy triều và chuyển động của Mặt Trăng như thế nào [@feynman1963, Chapter 7].
+- Curtis trình bày các yếu tố quỹ đạo, việc chuyển giữa các quỹ đạo và các con số của những sứ mệnh thật, ở mức một khóa học kĩ thuật [@curtis2020].
 - French trình bày dài về chuyển động dưới lực xuyên tâm, cùng với lịch sử từ Kepler đến Newton [@french1971].
 
 ## Thảo luận

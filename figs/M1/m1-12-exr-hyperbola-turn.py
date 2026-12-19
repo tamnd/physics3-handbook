@@ -23,7 +23,7 @@ DELTA = math.degrees(math.acos(float(V_IN @ V_OUT)))
 assert abs(DELTA - 2 * math.degrees(math.asin(1 / E))) < 1e-9 and abs(DELTA - 83.62) < 0.01
 assert abs(C[0] - A * E) < 1e-12                                          # the focus is at a e from the centre
 
-ALT = ("One branch of a hyperbola that bends around a focus F on its right. Two dashed straight lines, the "
+ALT = ("One branch of a hyperbola that opens to the left and bends around a focus F inside it. Two dashed straight lines, the "
        "asymptotes, cross at a point to the right of F. The body comes in from the lower left along one asymptote "
        "and leaves toward the upper left along the other. An angle mark delta at the crossing shows how far the "
        "direction of motion turns.")

@@ -472,6 +472,11 @@
   dim: L^-1
   unit: 1/m
   home: M1/12-orbits
+- symbol: C
+  name: coefficient of the cosine term of u = 1/r, and the fit coefficients C_0, C_1, C_2 of the Mars lab
+  dim: L^-1
+  unit: 1/m
+  home: M1/12-orbits
 - symbol: k
   name: ratio of the spin rates after and before a change of shape
   dim: 1

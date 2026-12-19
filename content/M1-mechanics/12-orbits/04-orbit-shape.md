@@ -13,13 +13,13 @@ With $r = 1/u$ and $\dot\theta = Lu^2/m$, the radial speed is
 $$ \dot r = -\frac{1}{u^2}\,\frac{\mathrm{d}u}{\mathrm{d}\theta}\,\dot\theta = -\frac{L}{m}\,\frac{\mathrm{d}u}{\mathrm{d}\theta}. $$
 Differentiate once more with respect to time:
 $$ \ddot r = -\frac{L}{m}\,\frac{\mathrm{d}^2u}{\mathrm{d}\theta^2}\,\dot\theta = -\frac{L^2u^2}{m^2}\,\frac{\mathrm{d}^2u}{\mathrm{d}\theta^2}. $$
-The centripetal term is $r\dot\theta^2 = L^2u^3/m^2$. Put both into the radial equation $m(\ddot r - r\dot\theta^2) = f(r)$ of @eq:polar-newton, with $f = -GMm u^2$ for gravity:
+The centripetal term is $r\dot\theta^2 = L^2u^3/m^2$. Put both into the radial equation $m(\ddot r - r\dot\theta^2) = F(r)$ of @eq:polar-newton, with $F = -GMm u^2$ for gravity:
 $$ -\frac{L^2u^2}{m}\left( \frac{\mathrm{d}^2u}{\mathrm{d}\theta^2} + u \right) = -GMm\,u^2. $$
 Divide by $-L^2u^2/m$:
 $$ \frac{\mathrm{d}^2u}{\mathrm{d}\theta^2} + u = \frac{GMm^2}{L^2}. $$ {#eq:binet}
 :::
 
-@eq:binet is the **Binet equation** for gravity. It is linear, and its right side is a constant. It is the equation of a mass on a spring with a constant force added, as in Chapter 4, with $\theta$ in place of the time and with the angular frequency 1. The constant force shifts the centre of the oscillation from $u = 0$ to $u = GMm^2/L^2$. For another central force $f(r)$, the same steps give $u'' + u = -m f(1/u)/(L^2u^2)$. Only for the inverse square law is the right side a constant. @fig:binet-substitution shows the solution in the variable $u$ and in the plane.
+@eq:binet is the **Binet equation** for gravity. It is linear, and its right side is a constant. It is the equation of a mass on a spring with a constant force added, as in Chapter 4, with $\theta$ in place of the time and with the angular frequency 1. The constant force shifts the centre of the oscillation from $u = 0$ to $u = GMm^2/L^2$. For another central force $F(r)$, the same steps give $u'' + u = -m F(1/u)/(L^2u^2)$. Only for the inverse square law is the right side a constant. @fig:binet-substitution shows the solution in the variable $u$ and in the plane.
 
 ::: figure fig:binet-substitution {fig=m1-12-binet-substitution width=0.9 alt="Two panels. Left: a graph of u against theta from 0 to 2 pi, a cosine wave about a dashed line at 1/p, highest at theta = 0 and 2 pi and lowest at pi. Right: the matching ellipse with its focus at the origin, the closest point on the right at theta = 0 and the farthest on the left at theta = pi."}
 The orbit in the variable $u = 1/r$. (a) $u$ against $\theta$ for $e = 0.5$: a cosine of period $2\pi$ about the mean value $1/p$, the solution of $u'' + u = 1/p$. (b) The same orbit in the plane. Where $u$ is largest, $r$ is least: the periapsis is at $\theta = 0$ and the apoapsis at $\theta = \pi$.
@@ -28,7 +28,7 @@ The orbit in the variable $u = 1/r$. (a) $u$ against $\theta$ for $e = 0.5$: a c
 ## The orbit is a conic {#sec:conic}
 
 ::: derivation der:kepler-first-law (The orbit equation)
-Write $1/p = GMm^2/L^2$. The general solution of $u'' + u = 1/p$ is a particular solution, the constant $1/p$, plus the general solution of $u'' + u = 0$, which is $A\cos(\theta - \varpi)$ with two constants $A$ and $\varpi$ (math3:N4, Chapter 2). Choose the sign of $A$ so that $A \ge 0$, and write $A = e/p$. Then $u = (1 + e\cos(\theta - \varpi))/p$, or
+Write $1/p = GMm^2/L^2$. The general solution of $u'' + u = 1/p$ is a particular solution, the constant $1/p$, plus the general solution of $u'' + u = 0$, which is $C\cos(\theta - \varpi)$ with two constants $C$ and $\varpi$ (math3:N4, Chapter 2). Choose the sign of $C$ so that $C \ge 0$, and write $C = e/p$. Then $u = (1 + e\cos(\theta - \varpi))/p$, or
 $$ r\left( 1 + e\cos(\theta - \varpi) \right) = p, \qquad p = \frac{L^2}{GMm^2}. $$ {#eq:orbit}
 :::
 
@@ -50,7 +50,11 @@ $$ \dot{\mathbf{v}} \times \mathbf{L} = -\frac{GMm}{r^3}\,\mathbf{r} \times (\ma
 The bracket on the right is the derivative of $\hat{\mathbf{r}} = \mathbf{r}/r$. So $\mathrm{d}(\mathbf{v} \times \mathbf{L})/\mathrm{d}t = GMm\,\mathrm{d}\hat{\mathbf{r}}/\mathrm{d}t$, and $\mathrm{d}\mathbf{e}/\mathrm{d}t = \mathbf{0}$.
 :::
 
-Other books use the vector $GMm^2\,\mathbf{e}$ and call it the Laplace-Runge-Lenz vector. It lies in the plane of the orbit. Now take the dot product of $\mathbf{r}$ with @eq:eccentricity-vector. On the left, $\mathbf{r} \cdot \mathbf{e} = re\cos(\theta - \varpi)$, where $\varpi$ is the direction of $\mathbf{e}$. On the right, $\mathbf{r} \cdot (\mathbf{v} \times \mathbf{L}) = (\mathbf{r} \times \mathbf{v}) \cdot \mathbf{L} = L^2/m$, and $\mathbf{r} \cdot \hat{\mathbf{r}} = r$. So $re\cos(\theta - \varpi) = L^2/(GMm^2) - r$, which is @eq:orbit again. The size of $\mathbf{e}$ is the eccentricity, and its direction is the direction of the periapsis. A force that is not exactly $1/r^2$ leaves $\mathbf{L}$ constant but makes $\mathbf{e}$ turn slowly: the orbit precesses.
+Other books use the vector $GMm^2\,\mathbf{e}$ and call it the Laplace-Runge-Lenz vector. It lies in the plane of the orbit. Now take the dot product of $\mathbf{r}$ with @eq:eccentricity-vector. On the left, $\mathbf{r} \cdot \mathbf{e} = re\cos(\theta - \varpi)$, where $\varpi$ is the direction of $\mathbf{e}$. On the right, $\mathbf{r} \cdot (\mathbf{v} \times \mathbf{L}) = (\mathbf{r} \times \mathbf{v}) \cdot \mathbf{L} = L^2/m$, and $\mathbf{r} \cdot \hat{\mathbf{r}} = r$. So $re\cos(\theta - \varpi) = L^2/(GMm^2) - r$, which is @eq:orbit again. The size of $\mathbf{e}$ is the eccentricity, and its direction is the direction of the periapsis. A force that is not exactly $1/r^2$ leaves $\mathbf{L}$ constant but makes $\mathbf{e}$ turn slowly: the orbit precesses, as in @fig:precession.
+
+::: figure fig:precession {fig=m1-12-precession width=1 alt="Two panels. Left: the path of a body around the Sun S over 12 orbits. Each loop is close to an ellipse, but each one is turned a little from the one before, so the path makes a rosette, and the dots of the 13 perihelia lie on an arc that turns through 112 degrees. Right: the angle of the perihelion against the number of the orbit. The dots from the simulation lie on a straight line from 0 to 112 degrees, the line of the exact orbit, which gives 9.35 degrees in each orbit."}
+An orbit that does not close. The force is the inverse-square force plus a small extra force that falls off as $1/r^3$. The orbit has $e = 0.5$, and the extra force is 5 percent of the main force at the distance $L^2/(GMm^2)$ (the program sims/M1/precession). (a) Twelve orbits: each loop is close to an ellipse, but the perihelion turns, and the 13 perihelia lie on an arc of $112^\circ$. (b) The angle of the perihelion against the number $n$ of the orbit. The dots from the simulation lie on the exact line, which rises by $360^\circ(1/0.974\,68 - 1) = 9.35^\circ$ in each orbit.
+:::
 
 ## Ellipses, parabolas and hyperbolas {#sec:conic-kinds}
 
@@ -84,7 +88,7 @@ The eccentricity against the energy for one value of the angular momentum, $e = 
 Comets show the whole range. Comet Halley has $e = 0.968$: it comes in to $q = 0.575\ \mathrm{au}$ from the Sun, inside the orbit of Venus, and goes out to $Q = 35.3\ \mathrm{au}$, beyond Neptune [@sbdb2026]. @fig:halley draws its orbit to scale. The object 1I/'Oumuamua, found in 2017, had $e = 1.20$: it came from another star, passed the Sun once on a hyperbola, and left.
 
 ::: figure fig:halley {fig=m1-12-halley width=0.85 alt="A long, thin ellipse that reaches from a little inside the orbit of the Earth, on the right, to beyond the orbit of Neptune, on the left. Circles for the orbits of the Earth, Mars, Jupiter, Saturn, Uranus and Neptune are centred on the Sun near the right end of the ellipse."}
-The orbit of comet 1P/Halley, $e = 0.968$, from the elements of the JPL Small-Body Database [@sbdb2026], with the orbits of the planets from the Earth to Neptune for scale. The perihelion distance is $q = 0.57\ \mathrm{au}$ and the aphelion distance $Q = 35.3\ \mathrm{au}$. The orbit of Halley is tilted by $162^\circ$ to the plane of the Earth's orbit, so the drawing shows the sizes, not the true crossings.
+The orbit of comet 1P/Halley, $e = 0.968$, from the elements of the JPL Small-Body Database [@sbdb2026], with the orbits of the planets from the Earth to Neptune for scale. The perihelion distance is $q = 0.575\ \mathrm{au}$ and the aphelion distance $Q = 35.3\ \mathrm{au}$. The orbit of Halley is tilted by $162^\circ$ to the plane of the Earth's orbit, so the drawing shows the sizes, not the true crossings.
 :::
 
 ## Launching an orbit {#sec:launch}
@@ -94,11 +98,11 @@ $$ e = \lvert k^2 - 1 \rvert, \qquad a = \frac{p}{1 - e^2} = \frac{r_0}{2 - k^2}
 For $k < 1$ the launch point is the apoapsis, and the body falls inside the circle. For $k = 1$ the orbit is the circle. For $1 < k < \sqrt2$ the launch point is the periapsis, and the ellipse reaches out on the far side. At $k = \sqrt2$, that is at the launch speed $\sqrt2\,v_c$, the energy is zero and the orbit is a parabola: this is the escape speed of Chapter 11. @fig:launch-family draws five launches.
 
 ::: figure fig:launch-family {fig=m1-12-launch-family width=0.75 interactive=orbit alt="Five orbits that all pass through one launch point above a central dot, where the velocity is horizontal. The slowest launch gives a small ellipse that dips close to the centre, the circular speed gives a circle, faster launches give larger ellipses that reach far below the centre, and a dashed open curve shows the parabola of escape at the square root of two times the circular speed."}
-Orbits launched sideways from the distance $r_0$ above the centre $GM$ with the speed $k v_c$, for $k = 0.7$, 0.85, 1, 1.15 and 1.25. The thick curve is the circle, $k = 1$. The dashed curve is the parabola $k = \sqrt2$, the least speed of escape. On the web page a slider sets $k$ from 0.5 to 1.5, and readouts give $e = \lvert k^2 - 1\rvert$, $a = r_0/(2 - k^2)$ and the period $T$.
+Orbits launched sideways at the distance $r_0$ from the centre with the speed $k v_c$, for $k = 0.7$, 0.85, 1, 1.15 and 1.25. The thick curve is the circle, $k = 1$. The dashed curve is the parabola $k = \sqrt2$, the least speed of escape. On the web page a slider sets $k$ from 0.5 to 1.5, and readouts give $e = \lvert k^2 - 1\rvert$, $a = r_0/(2 - k^2)$ and the period $T$.
 :::
 
 ::: example ex:launch-orbit (A satellite launched too fast)
-The upper stage of a rocket puts a satellite at 300 km above the ground, moving horizontally at 8.5 km/s. Find the eccentricity of the orbit, the height of its apoapsis and its period. Use $GM_\oplus = 3.986\,004 \times 10^{14}\ \mathrm{m^3/s^2}$ and $R_\oplus = 6378.1\ \mathrm{km}$.
+The upper stage of a rocket puts a satellite at 300 km above the ground, moving horizontally at 8.5 km/s. Find the eccentricity of the orbit, the height of its apoapsis and its period. Use $GM_\oplus = \const{GM_E}$ and $R_\oplus = 6378.1\ \mathrm{km}$.
 
 The launch distance is $r_0 = 6678.1\ \mathrm{km}$, and the circular speed there is $v_c = \sqrt{GM_\oplus/r_0} = 7.7258\ \mathrm{km/s}$. So $k = 8.5/7.7258 = 1.1002$ and $k^2 = 1.2105$. By @eq:launch-orbit, $e = k^2 - 1 = 0.2105$ and $a = r_0/(2 - k^2) = 6678.1\ \mathrm{km}/0.789\,53 = 8458\ \mathrm{km}$. The launch point is the periapsis. The apoapsis is at $r_a = a(1 + e) = 10\,238\ \mathrm{km}$, which is 3860 km above the ground. With $a$ in place of $r$ in @law:kepler-third-circular, the period is $T = 2\pi\sqrt{a^3/GM_\oplus} = 7742\ \mathrm{s} = 129.0\ \mathrm{min}$, against 90.5 min for the circle at 300 km. Ten percent too much speed raises the far side of the orbit by more than 3500 km.
 :::
