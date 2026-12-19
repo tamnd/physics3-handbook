@@ -1,7 +1,7 @@
 ---
 title: Quỹ đạo
 source: content/M1-mechanics/12-orbits/index.md
-source_hash: "8f4050a8"
+source_hash: "f52cdbb3"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Sau chương này, bạn có thể:
 ## Bạn đã sẵn sàng chưa?
 
 1. Một hạt khối lượng 0,2 kg chuyển động với tốc độ 3 m/s dọc theo đường thẳng $y = 2\ \mathrm{m}$, theo chiều $+x$. Tìm động lượng góc của nó đối với gốc tọa độ. Định nghĩa ở Chương 9.
-2. Tìm thế năng hấp dẫn của một vệ tinh 1000 kg ở cách tâm Trái Đất 7000 km, chọn mốc thế năng ở vô cùng. Dùng $GM_\oplus = 3{,}986 \times 10^{14}\ \mathrm{m^3/s^2}$. Công thức ở Chương 11.
+2. Tìm thế năng hấp dẫn của một vệ tinh 1000 kg ở cách tâm Trái Đất 7000 km, chọn mốc thế năng ở vô cùng. Dùng $GM_\oplus = \const[4]{GM_E}$. Công thức ở Chương 11.
 3. Một viên bi lăn trong một cái bát có thế năng $U(x) = x^2$ (tính bằng jun, với $x$ tính bằng mét) và năng lượng toàn phần 4 J. Viên bi chuyển động giữa hai giá trị nào của $x$? Giản đồ năng lượng ở Chương 6.
 4. Elip $x^2/25 + y^2/9 = 1$ có các tiêu điểm trên trục $x$. Tìm chúng. Đọc math3:S24, Chương 4 và 5, về các đường conic và tiêu điểm của chúng, và Chương 7 về các đường cong trong tọa độ cực.
 

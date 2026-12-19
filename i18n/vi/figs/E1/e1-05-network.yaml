@@ -1,0 +1,7 @@
+# The labels of figs/E1/e1-05-network.py in Vietnamese.
+'$C_1 = 2.0\,\mu\mathrm{F}$': '$C_1 = 2{,}0\,\mu\mathrm{F}$'
+'$C_2 = 4.0\,\mu\mathrm{F}$': '$C_2 = 4{,}0\,\mu\mathrm{F}$'
+'$C_3 = 3.0\,\mu\mathrm{F}$': '$C_3 = 3{,}0\,\mu\mathrm{F}$'
+'$C_{12} = 6.0\,\mu\mathrm{F}$': '$C_{12} = 6{,}0\,\mu\mathrm{F}$'
+'$C_\mathrm{eq} = 2.0\,\mu\mathrm{F}$': '$C_\mathrm{eq} = 2{,}0\,\mu\mathrm{F}$'
+'Three circuits in a row, joined by arrows. First: a 12 volt battery; on the top wire two capacitors, C1 of 2.0 microfarads and C2 of 4.0 microfarads, side by side in parallel; then C3 of 3.0 microfarads down the right side. Second: the pair is replaced by one capacitor C12 of 6.0 microfarads, in series with C3. Third: a single capacitor C eq of 2.0 microfarads across the battery.': 'Ba mạch điện xếp thành hàng, nối bằng các mũi tên. Thứ nhất: một nguồn 12 vôn; trên dây phía trên có hai tụ điện, C1 bằng 2,0 micrôfara và C2 bằng 4,0 micrôfara, mắc song song; rồi C3 bằng 3,0 micrôfara ở cạnh bên phải. Thứ hai: cặp tụ được thay bằng một tụ C12 bằng 6,0 micrôfara, mắc nối tiếp với C3. Thứ ba: một tụ duy nhất C tương đương bằng 2,0 micrôfara mắc vào nguồn.'

@@ -1,0 +1,11 @@
+title: Vật dẫn, tụ điện và điện môi
+budget: 34
+concepts: [electrostatic-equilibrium, method-of-images, capacitor, capacitance, farad]
+figures: [e1-05-opening, e1-05-predict, e1-05-boundary, e1-05-two-spheres, e1-05-sharp-point, e1-05-lightning-rod, e1-05-image-lines, e1-05-induced, e1-05-shapes, e1-05-rolled, e1-05-capacitor-fringe, e1-05-fringe-ratio, e1-05-series-parallel, e1-05-network, e1-05-exr-two-spheres, e1-05-exr-image-ball, e1-05-exr-corner, e1-05-exr-network]
+sims: [laplace]
+data: []
+sources: [purcell2013, griffiths2017, feynman1964, michaelson1977]
+source: content/E1-electricity-and-magnetism/05-capacitors/chapter.yaml
+source_hash: "5a46ed0f"
+translator: agent:e1ch02
+reviewed_by: ""

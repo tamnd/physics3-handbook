@@ -249,12 +249,46 @@
     vi: gradient điện thế
   home: E1/04-potential/03-pot-equipotentials
   prerequisites: [electric-potential, electric-field]
+- id: electrostatic-equilibrium
+  term:
+    en: electrostatic equilibrium
+    vi: cân bằng tĩnh điện
+  home: E1/05-capacitors/01-cap-conductors
+  prerequisites: [conductor, electric-field]
+- id: method-of-images
+  term:
+    en: method of images
+    vi: phương pháp ảnh điện
+  home: E1/05-capacitors/02-cap-images
+  prerequisites: [electrostatic-equilibrium, electric-potential]
+- id: capacitor
+  term:
+    en: capacitor
+    vi: tụ điện
+  forms:
+    en: [capacitors]
+  home: E1/05-capacitors/03-cap-capacitance
+  prerequisites: [conductor, electric-potential]
+- id: field-energy-density
+  term:
+    en: energy density of the electric field
+    vi: mật độ năng lượng điện trường
+  home: E1/04-potential/05-pot-energy
+  prerequisites: [electric-potential-energy, electric-field]
 - id: capacitance
   term:
     en: capacitance
     vi: điện dung
-  home: E1/05-capacitors
-  prerequisites: [electric-potential]
+  home: E1/05-capacitors/03-cap-capacitance
+  prerequisites: [capacitor]
+- id: farad
+  term:
+    en: farad
+    vi: fara
+  forms:
+    en: [farads]
+  home: E1/05-capacitors/03-cap-capacitance
+  prerequisites: [capacitance]
 - id: electric-current
   term:
     en: electric current

@@ -472,6 +472,11 @@
   dim: L^-1
   unit: 1/m
   home: M1/12-orbits
+- symbol: C
+  name: coefficient of the cosine term of u = 1/r, and the fit coefficients C_0, C_1, C_2 of the Mars lab
+  dim: L^-1
+  unit: 1/m
+  home: M1/12-orbits
 - symbol: k
   name: ratio of the spin rates after and before a change of shape
   dim: 1
@@ -710,3 +715,13 @@
   dim: M L^-1 T^-2 I^-1
   unit: T/m
   home: E1/08-sources-of-field
+- symbol: C
+  name: capacitance
+  dim: M^-1 L^-2 T^4 I^2
+  unit: F
+  home: E1/05-capacitors
+- symbol: u_E
+  name: energy density of the electric field
+  dim: M L^-1 T^-2
+  unit: J/m^3
+  home: E1/04-potential

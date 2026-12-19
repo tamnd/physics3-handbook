@@ -28,7 +28,7 @@ After this chapter you can:
 ## Are you ready?
 
 1. A particle of mass 0.2 kg moves at 3 m/s along the line $y = 2\ \mathrm{m}$, in the direction of $+x$. Find its angular momentum about the origin. Chapter 9 has the definition.
-2. Give the gravitational potential energy of a 1000 kg satellite at 7000 km from the centre of the Earth, with the zero at infinity. Use $GM_\oplus = 3.986 \times 10^{14}\ \mathrm{m^3/s^2}$. Chapter 11 has the formula.
+2. Give the gravitational potential energy of a 1000 kg satellite at 7000 km from the centre of the Earth, with the zero at infinity. Use $GM_\oplus = \const[4]{GM_E}$. Chapter 11 has the formula.
 3. A ball rolls in a bowl with the potential energy $U(x) = x^2$ (in joules, with $x$ in metres) and the total energy 4 J. Between which two values of $x$ does it move? Chapter 6 has energy diagrams.
 4. The ellipse $x^2/25 + y^2/9 = 1$ has its foci on the $x$ axis. Find them. Read math3:S24, Chapters 4 and 5, on conics and their foci, and Chapter 7 on polar curves.
 

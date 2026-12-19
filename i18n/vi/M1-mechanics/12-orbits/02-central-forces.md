@@ -1,7 +1,7 @@
 ---
 title: Lực xuyên tâm
 source: content/M1-mechanics/12-orbits/02-central-forces.md
-source_hash: "2d5d85c4"
+source_hash: "850595ea"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -22,16 +22,16 @@ Vế phải của @eq:kepler-force là lực có độ lớn $GMm/r^2$ theo hư�
 
 ::: definition def:central-force (Lực xuyên tâm)
 Một lực tác dụng lên một vật là một **lực xuyên tâm** đối với điểm $O$ nếu hai điều kiện được thỏa mãn ở mọi thời điểm. Nó hướng dọc theo đường thẳng nối vật với $O$, và độ lớn của nó chỉ phụ thuộc vào khoảng cách $r$ từ vật đến $O$:
-$$ \mathbf{F} = f(r)\,\hat{\mathbf{r}}. $$ {#eq:central-force}
-Ở đây $\hat{\mathbf{r}} = \mathbf{r}/r$, và $f(r) < 0$ với một lực hút.
+$$ \mathbf{F} = F(r)\,\hat{\mathbf{r}}. $$ {#eq:central-force}
+Ở đây $\hat{\mathbf{r}} = \mathbf{r}/r$. Thành phần xuyên tâm $F(r)$ âm với một lực hút.
 :::
 
-Lực hấp dẫn trong bài toán Kepler là lực xuyên tâm, với $f(r) = -GMm/r^2$. Một vật gắn vào một lò xo có đầu kia cố định tại $O$ chịu lực xuyên tâm $f(r) = -kr$ (khi chiều dài tự nhiên của lò xo bằng không). Một lực xuyên tâm đối với $O$ không có mômen lực đối với $O$, vì $\mathbf{r} \times \hat{\mathbf{r}} = \mathbf{0}$. Chương 9 đã chứng tỏ rằng mômen lực bằng tốc độ biến thiên của động lượng góc. Vậy động lượng góc không đổi.
+Lực hấp dẫn trong bài toán Kepler là lực xuyên tâm, với $F(r) = -GMm/r^2$. Một vật gắn vào một lò xo có đầu kia cố định tại $O$ chịu lực xuyên tâm $F(r) = -kr$ (khi chiều dài tự nhiên của lò xo bằng không). Một lực xuyên tâm đối với $O$ không có mômen lực đối với $O$, vì $\mathbf{r} \times \hat{\mathbf{r}} = \mathbf{0}$. Chương 9 đã chứng tỏ rằng mômen lực bằng tốc độ biến thiên của động lượng góc. Vậy động lượng góc không đổi.
 
 ::: derivation der:angular-momentum-conservation (Động lượng góc của một vật chịu lực xuyên tâm không đổi)
 Xét động lượng góc $\mathbf{L} = \mathbf{r} \times m\mathbf{v}$ đối với $O$ và lấy đạo hàm theo quy tắc đạo hàm của tích:
 $$ \frac{\mathrm{d}\mathbf{L}}{\mathrm{d}t} = \mathbf{v} \times m\mathbf{v} + \mathbf{r} \times m\dot{\mathbf{v}}. $$
-Số hạng thứ nhất bằng không, vì tích có hướng của một vectơ với chính nó bằng không. Trong số hạng thứ hai, $m\dot{\mathbf{v}} = f(r)\,\hat{\mathbf{r}}$ theo định luật II Newton và @eq:central-force, và $\mathbf{r} \times \hat{\mathbf{r}} = \mathbf{0}$. Vậy
+Số hạng thứ nhất bằng không, vì tích có hướng của một vectơ với chính nó bằng không. Trong số hạng thứ hai, $m\dot{\mathbf{v}} = F(r)\,\hat{\mathbf{r}}$ theo định luật II Newton và @eq:central-force, và $\mathbf{r} \times \hat{\mathbf{r}} = \mathbf{0}$. Vậy
 $$ \frac{\mathrm{d}\mathbf{L}}{\mathrm{d}t} = \mathbf{0}, $$ {#eq:L-constant}
 và $\mathbf{L}$ giữ nguyên độ lớn và hướng của nó mãi mãi.
 :::
@@ -60,7 +60,7 @@ Thành phần xuyên tâm của vận tốc, $\dot r$, cho biết vật ra xa $O
 Động lượng góc chỉ chứa thành phần ngang của $\mathbf{v}$, vì $\hat{\mathbf{r}} \times \hat{\mathbf{r}} = \mathbf{0}$. Độ lớn của nó là
 $$ L = m r^2 \dot\theta. $$ {#eq:L-polar}
 Với @eq:central-force, định luật II Newton trong tọa độ cực có dạng
-$$ m\left( \ddot r - r\dot\theta^2 \right) = f(r), \qquad \frac{m}{r}\,\frac{\mathrm{d}}{\mathrm{d}t}\left( r^2\dot\theta \right) = 0. $$ {#eq:polar-newton}
+$$ m\left( \ddot r - r\dot\theta^2 \right) = F(r), \qquad \frac{m}{r}\,\frac{\mathrm{d}}{\mathrm{d}t}\left( r^2\dot\theta \right) = 0. $$ {#eq:polar-newton}
 Phương trình thứ hai lại nói rằng $L = m r^2\dot\theta$ không đổi. Phương trình thứ nhất là phương trình chứa định luật lực. Mục 12.3 và 12.4 giải nó cho lực hấp dẫn.
 
 ## Định luật diện tích {#sec:law-of-areas}
