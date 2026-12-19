@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/M1-mechanics/07-collisions/summary.md
-source_hash: "026f4ad0"
+source_hash: "3859b109"
 translator: agent:m1ch07
 reviewed_by: ""
 ---
@@ -12,6 +12,17 @@ reviewed_by: ""
 - Hệ số phục hồi. $e$ là tỉ số của các tốc độ tương đối sau và trước va chạm (@eq:restitution), từ 0 với một va chạm mềm đến 1 với một va chạm đàn hồi. Một quả bóng trên sàn rời sàn với tốc độ bằng $e$ lần tốc độ lúc chạm sàn và nảy lên đến độ cao bằng $e^2$ lần độ cao lúc rơi (@eq:e-from-heights). Các khoảng thời gian giữa các lần nảy của nó tạo thành một cấp số nhân với công bội $e$ (@eq:bounce-intervals), và các lần nảy kết thúc sau khoảng thời gian hữu hạn $t_0(1 + e)/(1 - e)$ (@eq:total-bounce-time). Giá trị của $e$ phụ thuộc vào cả hai vật, vào tốc độ và vào nhiệt độ.
 - Hệ quy chiếu khối tâm. Trong hệ quy chiếu khối tâm, hai vật có động lượng bằng nhau và ngược chiều, $\pm\mu v_\text{rel}$, với khối lượng rút gọn $\mu = m_1 m_2/(m_1 + m_2)$ (@eq:reduced-mass). Động năng bằng $\tfrac12 Mv_\mathrm{cm}^2 + \tfrac12 \mu v_\text{rel}^2$ (@eq:k-cm-mu). Một va chạm đàn hồi làm đổi chiều các vận tốc trong hệ quy chiếu này (@eq:elastic-cm). Một va chạm có hệ số $e$ biến $(1 - e^2)\,\tfrac12 \mu v_\text{rel}^2$ thành các dạng khác (@eq:energy-loss-e), và không va chạm nào có thể biến nhiều hơn $\tfrac12 \mu v_\text{rel}^2$.
 - Hai vật như một vật. Khoảng cách giữa hai vật chỉ tác dụng lên nhau biến đổi như chuyển động của một vật duy nhất có khối lượng $\mu$ dưới tác dụng của cùng lực đó (@eq:two-body). Điều này cho dao động của một phân tử và tháng của Mặt Trăng.
+- Va chạm trong mặt phẳng. Động lượng cho một phương trình cho mỗi thành phần (@eq:momentum-2d), và ba động lượng tạo thành một tam giác. Hai vật có khối lượng bằng nhau, một vật đứng yên, rời khỏi một va chạm đàn hồi theo hai hướng vuông góc, trừ khi va chạm là trực diện (@eq:right-angle).
+- Giản đồ vận tốc. Trong hệ quy chiếu khối tâm, một va chạm đàn hồi chỉ làm quay các vận tốc, một góc bằng góc tán xạ $\theta'$. Trong hệ phòng thí nghiệm, vận tốc cuối của vật 1 có đầu mút nằm trên một đường tròn bán kính $m_2 v/M$ quanh đầu mút của $\mathbf{v}_\mathrm{cm}$ (@eq:velocity-diagram). Một vật nặng va vào một vật nhẹ chỉ lệch hướng nhiều nhất một góc $\theta_\text{max}$, với $\sin\theta_\text{max} = m_2/m_1$ (@eq:max-scattering-angle). Với các đĩa cứng nhẵn, tham số va chạm $b$ xác định góc: $\cos(\theta'/2) = b/d$ (@eq:hard-disc-angle).
+- Va chạm thực. Lực tiếp xúc lớn hơn trọng lượng hàng trăm lần, nên có thể bỏ qua ngoại lực trong một va chạm ngắn. Lực trung bình bằng xung lượng chia cho thời gian tiếp xúc (@eq:mean-contact-force). Con lắc đạn đạo giữ động lượng trong va chạm và giữ cơ năng trong lúc lắc lên (@eq:ballistic-pendulum).
+- Trợ lực hấp dẫn. Một lần tàu thăm dò bay qua một hành tinh là một va chạm đàn hồi trong hệ quy chiếu của hành tinh. Trong hệ quy chiếu của Mặt Trời, tàu thăm dò có thể nhận thêm tốc độ lên tới hai lần tốc độ của hành tinh (@eq:gravity-assist-head-on), và hành tinh mất đi cùng lượng năng lượng đó.
+- Cú va chạm của DART. Nhờ lực giật lùi của vật chất bắn ra, tiểu hành tinh Dimorphos nhận được động lượng khoảng 3,5 lần động lượng của DART (@eq:momentum-enhancement). Cú đẩy được suy ra từ sự thay đổi đo được của chu kì quỹ đạo, $\Delta P/P = 3\Delta v/v$ (@eq:period-change-push).
+
+@fig:summary-collisions đặt các kết quả chính trên một trang.
+
+::: figure fig:summary-collisions {fig=m1-07-summary-collisions width=1}
+Cả chương trên một trang. (a) Hệ số phục hồi từ 0 đến 1: va chạm mềm, va chạm không đàn hồi và va chạm đàn hồi, cùng phần $(1 - e^2)$ của năng lượng $\tfrac12 \mu v_\text{rel}^2$ mà mỗi loại mất đi. (b) Giản đồ vận tốc của một va chạm đàn hồi với một vật đứng yên: đường tròn quanh đầu mút của $\mathbf{v}_\mathrm{cm}$. (c) Hai loại va chạm không có tiếp xúc hoặc có mảnh vỡ: một lần trợ lực hấp dẫn cộng thêm tới $2U$, và vật chất bắn ra của DART nhân cú đẩy của nó lên $\beta$ lần.
+:::
 
 | Đại lượng | Kí hiệu | Công thức | Đơn vị |
 | --- | --- | --- | --- |
@@ -23,3 +34,7 @@ reviewed_by: ""
 | khối lượng rút gọn | $\mu$ | $m_1 m_2/(m_1 + m_2)$ | kg |
 | động năng dành cho va chạm | $K_\text{rel}$ | $\tfrac12 \mu v_\text{rel}^2$ | J |
 | khoảng thời gian giữa lần nảy $n$ và lần nảy $n + 1$ | $\tau_n$ | $2e^n t_0$ | s |
+| tham số va chạm | $b$ | | m |
+| góc tán xạ trong hệ phòng thí nghiệm và trong hệ quy chiếu khối tâm | $\theta_1, \theta'$ | $\tan\theta_1 = \sin\theta'/(\cos\theta' + m_1/m_2)$ | rad |
+| lực trung bình của một lần tiếp xúc | $\bar{F}$ | $J/\Delta t$ | N |
+| hệ số khuếch đại động lượng | $\beta$ | $M\,\Delta v_T/(m U_T)$ | 1 |

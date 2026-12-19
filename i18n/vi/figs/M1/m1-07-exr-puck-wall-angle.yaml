@@ -1,0 +1,5 @@
+# The labels of figs/M1/m1-07-exr-puck-wall-angle.py in Vietnamese.
+'boards': 'thành sân'
+'$e = 0.70$': '$e = 0{,}70$'
+'$8.0\ \mathrm{m/s}$': '$8{,}0\ \mathrm{m/s}$'
+'A puck slides into straight boards at 8.0 metres per second, at 40 degrees to the boards, and bounces off at a smaller angle theta prime. Dashed arrows split each velocity into a component along the boards and a component at a right angle to them. The component along the boards is the same before and after. The component at a right angle is reversed and shorter by the factor e equal to 0.70.': 'Một quả bóng khúc côn cầu trượt vào thành sân thẳng với 8,0 mét trên giây, nghiêng 40 độ so với thành sân, và nảy ra theo một góc nhỏ hơn theta phẩy. Các mũi tên nét đứt tách mỗi vận tốc thành một thành phần dọc theo thành sân và một thành phần vuông góc với nó. Thành phần dọc theo thành sân như nhau trước và sau. Thành phần vuông góc đổi chiều và ngắn đi theo hệ số e bằng 0,70.'

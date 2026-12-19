@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/E1-electricity-and-magnetism/03-gauss-law/exercises.md
-source_hash: "b7dcc43d"
+source_hash: "b28d4e7d"
 translator: agent:e1ch03
 reviewed_by: ""
 ---
@@ -24,6 +24,26 @@ Một hình trụ kín bán kính \qty{0.10}{m} đặt trong một điện trư�
 
 ::: exercise exr:gau-off-centre {level=1 kind=context}
 Một điện tích điểm ở tâm một mặt cầu, rồi bạn dời nó đến một điểm ở nửa đường từ tâm ra mặt cầu. Thông lượng qua mặt cầu có thay đổi không? Điện trường trên mặt cầu có thay đổi không? Bạn còn tìm được điện trường trên mặt cầu chỉ từ định luật Gauss, không có thông tin nào khác, không?
+:::
+
+::: exercise exr:gau-metal-sphere {level=1 kind=computation}
+Một quả cầu kim loại bán kính \qty{0.15}{m} mang điện tích \qty{30}{nC}, và không có điện tích nào khác ở gần. Điện tích nằm ở đâu? Tìm điện tích trên một đơn vị diện tích của quả cầu, điện trường ngay bên ngoài mặt của nó và điện trường tại tâm của nó.
+:::
+
+::: exercise exr:gau-shell-cavity {level=1 kind=computation}
+Một vỏ cầu kim loại có điện tích tổng bằng không, có bán kính trong \qty{0.10}{m} và bán kính ngoài \qty{0.12}{m}. Một điện tích $q = \qty{5.0}{nC}$ treo trong phần rỗng, lệch khỏi tâm $O$, @fig:gau-exr-cavity. (a) Tìm điện tích trên mặt trong và trên mặt ngoài của vỏ. (b) Tìm điện trường tại điểm $P$, cách $O$ một khoảng \qty{0.50}{m}. (c) Điện trường tại $P$ có thay đổi không khi $q$ dời đến một chỗ khác trong phần rỗng?
+:::
+
+::: figure fig:gau-exr-cavity {fig=e1-03-exr-cavity width=0.6}
+Một điện tích lệch tâm trong một vỏ cầu kim loại rỗng, và một điểm $P$ bên ngoài.
+:::
+
+::: exercise exr:gau-div-plane {level=1 kind=computation}
+Trong một miền, điện trường là $\mathbf{E} = \alpha x\,\hat{\mathbf{x}} + \beta y\,\hat{\mathbf{y}}$, với $\alpha = \qty{3.0e3}{N/(C m)}$ và $\beta = \qty{-1.0e3}{N/(C m)}$, @fig:gau-exr-div-field. Tìm divergence của điện trường và điện tích trên một đơn vị thể tích. Tại gốc toạ độ điện trường bằng không. Ở đó có điện tích không?
+:::
+
+::: figure fig:gau-exr-div-field {fig=e1-03-exr-div-field width=0.5}
+Điện trường $\mathbf{E} = \alpha x\,\hat{\mathbf{x}} + \beta y\,\hat{\mathbf{y}}$ trong mặt phẳng $z = 0$.
 :::
 
 ::: exercise exr:gau-edge-charge {level=2 kind=derivation}
@@ -70,6 +90,18 @@ Một điện trường tăng dần theo $x$, và một hình lập phương.
 Đọc các giá trị trong Bảng 5 của đường cong Carnegie, @fig:gau-carnegie: giá trị trung bình theo giờ thấp nhất là \qty{111.4}{V/m}, gần 3 giờ UT, và cao nhất là \qty{156.1}{V/m}, gần 19 giờ UT. Tìm điện tích trên một đơn vị diện tích trên mặt biển và điện tích tổng của Trái Đất ở mỗi thời điểm, như ở @est:gau-earth-charge. Điện tích của Trái Đất thay đổi bao nhiêu trong một ngày? Đường cong đạt đỉnh vào cùng một giờ quốc tế ở mọi nơi trên các đại dương. Điều đó cho bạn biết gì về nguyên nhân của nó?
 :::
 
+::: exercise exr:gau-div-rho-r {level=2 kind=derivation}
+Trong một quả cầu bán kính $R$, điện trường hướng ra xa tâm và có độ lớn $E_r = E_R\,(r/R)^2$, với $r$ đến $R$. (a) Dùng @eq:gau-div-spherical để tìm điện tích trên một đơn vị thể tích $\rho(r)$. So sánh với @exr:gau-rho-r. (b) Lấy $E_R = \qty{1.0e4}{N/C}$ và $R = \qty{0.10}{m}$. Tìm $\rho$ tại mặt ngoài, và điện tích tổng của quả cầu từ định luật Gauss trên một mặt cầu bán kính $R$.
+:::
+
+::: exercise exr:gau-sphere-breakdown {level=2 kind=computation}
+Một quả cầu kim loại bán kính $R = \qty{0.20}{m}$ có điện tích tổng bằng không được đặt trong một điện trường đều $E_0$, như ở @ex:gau-sphere-in-field. (a) Không khí bị đánh thủng trong một điện trường khoảng \qty{3.0e6}{N/C}. Với $E_0$ lớn hơn giá trị nào thì tia lửa bắt đầu xuất hiện ở quả cầu? (b) Lấy $E_0 = \qty{5.0e5}{N/C}$. Tìm điện tích trên một đơn vị diện tích lớn nhất trên quả cầu, và điện tích trên nửa dương của nó.
+:::
+
+::: exercise exr:gau-pail-lab {level=2 kind=data}
+Dùng kết quả của bạn trong @lab:gau-ice-pail và dự đoán của @fig:gau-lab-pail (b). (a) Dùng dự đoán cho một quả cầu nhỏ tích điện và cho ống hút đã cọ xát. Ở độ sâu nào dưới miệng thì điện tích ở mặt ngoài hộp thiếc đạt 99 phần trăm điện tích bên trong? (b) So sánh độ sâu mà tại đó lá ngừng chuyển động trong các lần đo của bạn với các giá trị này. Vì sao ống hút phải xuống sâu hơn quả cầu? (c) Một bạn đọc thấy lá ngừng chuyển động khi đầu ống chỉ ở dưới miệng \qty{3}{cm}. Nêu một lí do trong phép đo có thể giải thích điều này.
+:::
+
 ::: exercise exr:gau-mine-gravity {level=3 kind=derivation}
 (a) Dùng mô hình Trái Đất đồng nhất của @eq:gau-gravity để tìm $g$ giảm bao nhiêu ở đáy một mỏ có độ sâu \qty{3.9}{km}. (b) Trong các mỏ thật, $g$ tăng một chút theo độ sâu. Viết $g(r) = GM(r)/r^2$, với $M(r)$ là khối lượng bên trong $r$, và chứng tỏ rằng $\mathrm{d}g/\mathrm{d}r = 4\pi G(\rho - \tfrac{2}{3}\bar\rho)$, với $\rho$ là khối lượng riêng tại $r$ và $\bar\rho$ là khối lượng riêng trung bình bên trong $r$. (c) Đất đá gần bề mặt có $\rho = \qty{2700}{kg/m^3}$, và khối lượng riêng trung bình của Trái Đất là \qty{5510}{kg/m^3}. Khi bạn đi xuống, $g$ tăng hay giảm? Nó thay đổi bao nhiêu trong \qty{3.9}{km}? So sánh với @fig:gau-earth-g.
 :::
@@ -80,6 +112,10 @@ Một điện tích điểm $q$ nằm trên trục của một đĩa bán kính 
 
 ::: figure fig:gau-exr-disc-cone {fig=e1-03-exr-disc-cone width=0.6}
 Một điện tích trên trục của một đĩa. Thông lượng qua đĩa bằng thông lượng qua chỏm cầu (nét đứt).
+:::
+
+::: exercise exr:gau-div-point-cart {level=3 kind=derivation}
+(a) Chứng tỏ trong toạ độ Descartes rằng điện trường của một điện tích điểm ở gốc toạ độ, $\mathbf{E} = kq\,(x, y, z)/r^3$ với $r = \sqrt{x^2 + y^2 + z^2}$, có divergence bằng không tại mọi điểm trừ gốc toạ độ. (b) Thông lượng của điện trường này qua một mặt cầu quanh gốc toạ độ là $q/\varepsilon_0$, không phải không. Vì sao định lí divergence không cho không? (c) Tìm thông lượng qua một mặt kín không bao gốc toạ độ.
 :::
 
 ## Thảo luận

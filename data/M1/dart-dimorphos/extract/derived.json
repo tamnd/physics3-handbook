@@ -1,0 +1,14 @@
+{
+ "dart_speed_km_s": 6.1448,
+ "angle_to_track_deg": 14.05,
+ "dart_speed_along_track_km_s": 5.961,
+ "dimorphos_volume_m3": 1871000.0,
+ "dimorphos_mass_kg_at_2400": 4489000000.0,
+ "orbital_speed_m_s": 0.17656,
+ "period_change_min": -32.97,
+ "delta_v_from_period_mm_s": -2.713,
+ "delta_v_no_ejecta_mm_s": 0.769,
+ "beta_simple_from_cheng_delta_v": 3.51,
+ "beta_simple_from_period": 3.53,
+ "note": "simple model: circular orbit, dP/P = 3 dv/v, ejecta straight back along the path of DART"
+}

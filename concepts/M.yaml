@@ -522,18 +522,27 @@
 - id: impact-parameter
   term:
     en: impact parameter
+    vi: tham số va chạm
   home: M1/07-collisions/04-collisions-in-2d
   prerequisites: [elastic-collision]
 - id: scattering-angle
   term:
     en: scattering angle
+    vi: góc tán xạ
   home: M1/07-collisions/04-collisions-in-2d
   prerequisites: [elastic-collision]
 - id: gravity-assist
   term:
     en: gravity assist
+    vi: trợ lực hấp dẫn
   home: M1/07-collisions/05-real-collisions
   prerequisites: [elastic-collision, galilean-transformation]
+- id: momentum-enhancement
+  term:
+    en: momentum enhancement factor
+    vi: hệ số khuếch đại động lượng
+  home: M1/07-collisions/05-real-collisions
+  prerequisites: [perfectly-inelastic-collision]
 - id: angular-position
   term:
     en: angular position
@@ -940,3 +949,33 @@
     en: [conic orbits]
   home: M1/12-orbits/04-orbit-shape
   prerequisites: [binet-equation, eccentricity]
+- id: vis-viva-equation
+  term:
+    en: vis-viva equation
+    vi: phương trình vis-viva
+  home: M1/12-orbits/06-orbital-energy
+  prerequisites: [energy, semi-major-axis]
+- id: hohmann-transfer
+  term:
+    en: Hohmann transfer
+    vi: quỹ đạo chuyển Hohmann
+  forms:
+    en: [Hohmann transfers, Hohmann transfer orbit]
+  home: M1/12-orbits/06-orbital-energy
+  prerequisites: [vis-viva-equation]
+- id: geostationary-orbit
+  term:
+    en: geostationary orbit
+    vi: quỹ đạo địa tĩnh
+  forms:
+    en: [geostationary orbits]
+  home: M1/12-orbits/07-satellites
+  prerequisites: [keplers-laws]
+- id: orbital-elements
+  term:
+    en: orbital elements
+    vi: các yếu tố quỹ đạo
+  forms:
+    en: [orbital element]
+  home: M1/12-orbits/07-satellites
+  prerequisites: [semi-major-axis, eccentricity]

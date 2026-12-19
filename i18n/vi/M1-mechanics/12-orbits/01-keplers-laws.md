@@ -1,7 +1,7 @@
 ---
 title: Các định luật Kepler
 source: content/M1-mechanics/12-orbits/01-keplers-laws.md
-source_hash: "0ea7b9e9"
+source_hash: "b46ee57b"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -67,7 +67,7 @@ Giá trị $a$ của các hành tinh trải rộng 78 lần, và giá trị $T$ 
 Định luật III Kepler cho tám hành tinh, từ các vị trí của JPL Horizons [@park2021; @horizons2026]. (a) Chu kì theo bán trục lớn trên các thang logarit; đường nét đứt có hệ số góc 3/2. (b) Phần còn dư: đại lượng $4\pi^2a^3/(T^2 \cdot GM_\odot) - 1$, tính bằng phần nghìn. Các thanh sai số là một sai số chuẩn của giá trị trung bình trên khoảng thời gian của số liệu. Các hành tinh vòng trong nằm trên giá trị không. Các hành tinh khổng lồ nằm trên giá trị không từ 0,6 đến 1,7 phần nghìn. Mỗi điểm rỗng cho khối lượng của hành tinh và của các hành tinh nằm bên trong quỹ đạo của nó, tính theo khối lượng của Mặt Trời. Sao Thổ, Sao Thiên Vương và Sao Hải Vương nằm gần điểm rỗng của chúng, còn Sao Mộc nằm dưới điểm rỗng của nó.
 :::
 
-Hệ số góc của đường khớp là 1,4998. Hình (b) xem xét kĩ hơn. Với mỗi hành tinh, nó tính $4\pi^2 a^3/T^2$, mà theo @eq:kepler-third-circular chính là $GM$ của Mặt Trời, rồi chia cho giá trị $GM_\odot = 1{,}3271244 \times 10^{20}\ \mathrm{m^3/s^2}$ của IAU [@prsa2016]. Từ Sao Thủy đến Sao Hỏa, tỉ số này bằng 1, sai khác không quá $2 \times 10^{-5}$. Với Sao Mộc, nó bằng $1 + (0{,}60 \pm 0{,}06) \times 10^{-3}$, cách 1 mười lần sai số chuẩn. Định luật III đúng cho mọi hành tinh đến hai phần nghìn, và số liệu thấy một sai lệch nhỏ với các hành tinh khổng lồ. Mục 12.5 tìm ra nguyên nhân: Sao Mộc có khối lượng khoảng một phần nghìn khối lượng Mặt Trời, và định luật chỉ có $M$ bỏ qua khối lượng này. Khối lượng của Sao Mộc dự đoán 0,96 phần nghìn, còn số liệu cho 0,60. Lực hút của các hành tinh khác, mà định luật cũng bỏ qua, có ảnh hưởng ở mức này.
+Hệ số góc của đường khớp là 1,4998. Hình (b) xem xét kĩ hơn. Với mỗi hành tinh, nó tính $4\pi^2 a^3/T^2$, mà theo @eq:kepler-third-circular chính là $GM$ của Mặt Trời, rồi chia cho giá trị $GM_\odot = \const{GM_sun}$ của IAU [@prsa2016]. Từ Sao Thủy đến Sao Hỏa, tỉ số này bằng 1, sai khác không quá $2 \times 10^{-5}$. Với Sao Mộc, nó bằng $1 + (0{,}60 \pm 0{,}06) \times 10^{-3}$, cách 1 mười lần sai số chuẩn. Định luật III đúng cho mọi hành tinh đến hai phần nghìn, và số liệu thấy một sai lệch nhỏ với các hành tinh khổng lồ. Mục 12.5 tìm ra nguyên nhân: Sao Mộc có khối lượng khoảng một phần nghìn khối lượng Mặt Trời, và định luật chỉ có $M$ bỏ qua khối lượng này. Khối lượng của Sao Mộc dự đoán 0,96 phần nghìn, còn số liệu cho 0,60. Lực hút của các hành tinh khác, mà định luật cũng bỏ qua, có ảnh hưởng ở mức này.
 
 ::: example ex:mars-period (Chu kì của Sao Hỏa từ quỹ đạo của nó)
 Trái Đất có $a_\oplus = 1{,}000\,00\ \mathrm{au}$ và $T_\oplus = 365{,}256\ \mathrm{d}$. Sao Hỏa có $a = 1{,}523\,69\ \mathrm{au}$. Tìm chu kì của Sao Hỏa từ định luật III, và so sánh với giá trị đo được 686,98 ngày.
@@ -79,7 +79,7 @@ Tỉ số của hai bán trục là 1,523 69, và $1{,}523\,69^{3/2} = 1{,}880\,
 Giá trị dự đoán khớp với chu kì đo được đến 0,01 ngày. Cả $GM_\odot$ lẫn $G$ đều không xuất hiện: dạng tỉ số của định luật chỉ cần quỹ đạo của Trái Đất. Đó là cách Kepler có thể dùng định luật này vào năm 1619, nhiều thập kỉ trước khi có người biết $G$.
 :::
 
-Cũng định luật này áp dụng được cho các vệ tinh của một hành tinh, với khối lượng của hành tinh là $M$. Xét Mặt Trăng trên một đường tròn bán kính $r = 3{,}844 \times 10^8\ \mathrm{m}$ quanh Trái Đất, với $GM_\oplus = 3{,}986\,004 \times 10^{14}\ \mathrm{m^3/s^2}$ [@prsa2016]. @eq:kepler-third-circular cho
+Cũng định luật này áp dụng được cho các vệ tinh của một hành tinh, với khối lượng của hành tinh là $M$. Xét Mặt Trăng trên một đường tròn bán kính $r = 3{,}844 \times 10^8\ \mathrm{m}$ quanh Trái Đất, với $GM_\oplus = \const{GM_E}$ [@prsa2016]. @eq:kepler-third-circular cho
 $$ T = 2\pi \sqrt{\frac{r^3}{GM_\oplus}}, $$
 tức là $2{,}372 \times 10^6\ \mathrm{s} = 27{,}45\ \mathrm{d}$. Chu kì đo được của Mặt Trăng so với các ngôi sao là 27,32 ngày. Khoảng chênh 0,5 phần trăm là có thật, và không phải là sai số của số liệu. Nguyên nhân là khối lượng của chính Mặt Trăng, bằng 1,2 phần trăm khối lượng Trái Đất. @eq:kepler-third-circular coi Trái Đất đứng yên, nhưng cả Trái Đất và Mặt Trăng đều chuyển động quanh khối tâm chung của chúng. Mục 12.5 đưa khối lượng của Mặt Trăng vào và được 27,3 ngày.
 

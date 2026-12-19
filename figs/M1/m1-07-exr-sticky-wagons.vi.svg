@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.23pt" height="88.33pt" viewBox="0 0 369.23 88.33">
 <!-- figure m1-07-exr-sticky-wagons from figs/M1/m1-07-exr-sticky-wagons.py, function wagons; fig:exr-sticky-wagons -->
-<metadata id="m3-figure">{"name": "m1-07-exr-sticky-wagons", "source": "figs/M1/m1-07-exr-sticky-wagons.py", "function": "wagons", "labels": ["fig:exr-sticky-wagons"], "sha256": "3dc35197adc7110f5f13072bd48c28dc8ca7289952b47014cd2226e3268e3ed0", "alt": "Two railway wagons on a track. The wagon of 20 tonnes on the left moves right at 2.0 metres per second toward the wagon of 30 tonnes at rest on the right. Their couplings face each other."}</metadata>
+<metadata id="m3-figure">{"name": "m1-07-exr-sticky-wagons", "source": "figs/M1/m1-07-exr-sticky-wagons.py", "function": "wagons", "labels": ["fig:exr-sticky-wagons"], "sha256": "5f124869e2e3813ff9ac81cd8159658c5fc4a71b6d4b86040166b9960e24f471", "alt": "Two railway wagons on a track. The wagon of 20 tonnes on the left moves right at 2.0 metres per second toward the wagon of 30 tonnes at rest on the right. Their couplings face each other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

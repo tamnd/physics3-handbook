@@ -257,6 +257,16 @@
   dim: L
   unit: m
   home: M1/02-motion-in-space
+- symbol: \rho_\text{air}
+  name: density of the air
+  dim: M L^-3
+  unit: kg/m^3
+  home: M1/02-motion-in-space
+- symbol: \beta
+  name: angle of the rain from the vertical
+  dim: 1
+  unit: rad
+  home: M1/02-motion-in-space
 - symbol: \tau
   name: time constant
   dim: T
@@ -352,6 +362,46 @@
   dim: T
   unit: s
   home: M1/07-collisions
+- symbol: \tau
+  name: time of flight between two bounces
+  dim: T
+  unit: s
+  home: M1/07-collisions
+- symbol: b
+  name: impact parameter, the distance of the first path from the centre of the target
+  dim: L
+  unit: m
+  home: M1/07-collisions
+- symbol: d
+  name: distance between the centres of two discs at contact
+  dim: L
+  unit: m
+  home: M1/07-collisions
+- symbol: \alpha
+  name: angle between the line of the centres and the first direction
+  dim: 1
+  unit: rad
+  home: M1/07-collisions
+- symbol: V
+  name: speed of the block of a ballistic pendulum after the collision
+  dim: L T^-1
+  unit: m/s
+  home: M1/07-collisions
+- symbol: U
+  name: speed of a planet or of an impactor in the frame of the Sun or of the target
+  dim: L T^-1
+  unit: m/s
+  home: M1/07-collisions
+- symbol: \beta
+  name: momentum enhancement factor of a kinetic impact
+  dim: 1
+  unit: 1
+  home: M1/07-collisions
+- symbol: P
+  name: orbit period of Dimorphos
+  dim: T
+  unit: s
+  home: M1/07-collisions
 - symbol: L
   name: length of a rod
   dim: L
@@ -434,6 +484,11 @@
   home: M1/12-orbits
 - symbol: u
   name: inverse distance 1/r in the Binet equation
+  dim: L^-1
+  unit: 1/m
+  home: M1/12-orbits
+- symbol: C
+  name: coefficient of the cosine term of u = 1/r, and the fit coefficients C_0, C_1, C_2 of the Mars lab
   dim: L^-1
   unit: 1/m
   home: M1/12-orbits
@@ -600,6 +655,11 @@
   dim: L
   unit: m
   home: E1/03-gauss-law
+- symbol: \gamma
+  name: rate at which a field grows with the distance
+  dim: M T^-3 I^-1
+  unit: N/(C m)
+  home: E1/03-gauss-law
 - symbol: V
   name: electric potential
   dim: M L^2 T^-3 I^-1
@@ -615,3 +675,8 @@
   dim: M L T^-3 I^-1
   unit: V/m
   home: E1/04-potential
+- symbol: C
+  name: capacitance
+  dim: M^-1 L^-2 T^4 I^2
+  unit: F
+  home: E1/05-capacitors

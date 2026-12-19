@@ -83,15 +83,15 @@ Left: a body on a circle at two times, $\Delta t$ apart, with the velocities $\m
 :::
 
 ::: example ex:salad-spinner-rim (The rim of a salad spinner)
-The basket of a salad spinner has a radius of 0.11 m and turns 10 times per second. Find the speed and the acceleration of a lettuce leaf at the rim.
+The basket of a salad spinner has a radius of $r = \qty{0.11}{m}$ and turns 10 times per second, $f = \qty{10}{Hz}$. Find the speed and the acceleration of a lettuce leaf at the rim.
 
-The angular velocity is $\omega = 2\pi f = 2\pi \times 10$ rad/s $= 62.83$ rad/s. The speed is $v = \omega r = 62.83 \times 0.11$ m/s $= 6.91$ m/s. The acceleration is $a = \omega^2 r = 62.83^2 \times 0.11$ m/s² $= 434$ m/s², about 44 times $g$. It points to the axis of the basket. The water drops on the leaf need this acceleration to stay on their circle, and the leaf cannot give it to them, so they fly off. Chapter 3 says why. A lab of this chapter measures $a$ against $\omega$ with a phone in the basket.
+The angular velocity is $\omega = 2\pi f = \qty{62.83}{rad/s}$. The speed is $v = \omega r = \qty{6.91}{m/s}$. The acceleration is $a = \omega^2 r = \qty{434}{m/s^2}$, about 44 times $g$. It points to the axis of the basket. The water drops on the leaf need this acceleration to stay on their circle, and the leaf cannot give it to them, so they fly off. Chapter 3 says why. @lab:salad-spinner measures $a$ against $\omega$ with a phone in the basket.
 :::
 
 ::: example ex:moon-acceleration (The acceleration of the Moon)
-The Moon moves round the Earth on a nearly circular orbit of radius $r = 3.844 \times 10^8$ m, and it goes round once in 27.3217 days [@williams2024]. Find its acceleration.
+The Moon moves round the Earth on a nearly circular orbit of radius $r = \qty{3.844e8}{m}$, and it goes round once in 27.3217 days [@williams2024]. Find its acceleration.
 
-The period is $T = 27.3217 \times 86\,400$ s $= 2.3606 \times 10^6$ s, so $\omega = 2\pi/T = 2.6617 \times 10^{-6}$ rad/s. Then $a = \omega^2 r = (2.6617 \times 10^{-6})^2 \times 3.844 \times 10^8$ m/s² $= 2.723 \times 10^{-3}$ m/s². This is $g/3602$. The Moon is about 60 Earth radii away, and $60^2 = 3600$. Chapter 11 shows that this is not a coincidence.
+The period is $T = 27.3217 \times \qty{86400}{s} = \qty{2.3606e6}{s}$, so $\omega = 2\pi/T = \qty{2.6617e-6}{rad/s}$. Then $a = \omega^2 r = \qty{2.723e-3}{m/s^2}$. This is $g/3602$. The Moon is about 60 Earth radii away, and $60^2 = 3600$. Chapter 11 shows that this is not a coincidence.
 :::
 
 ## Circular motion with changing speed {#sec:changing-speed}
@@ -103,7 +103,7 @@ $$ \mathbf{a} = r\ddot{\theta}\,\hat{\boldsymbol{\theta}} - r\dot{\theta}^2\,\ha
 The part along $\hat{\boldsymbol{\theta}}$, the direction of motion, changes the speed. The part along $-\hat{\mathbf{r}}$ turns the velocity. These are $a_\parallel$ and $a_\perp$ of @eq:acceleration-parts, with $\hat{\mathbf{t}} = \hat{\boldsymbol{\theta}}$, $\hat{\mathbf{n}} = -\hat{\mathbf{r}}$ and $\rho = r$. When the speed changes, the acceleration no longer points to the centre, as @fig:circular-changing-speed shows.
 
 ::: figure fig:circular-changing-speed {fig=m1-02-circular-changing-speed width=0.6}
-A body speeds up on a circle of radius 20 m. At 10 m/s, with $\mathrm{d}v/\mathrm{d}t = 3.0$ m/s², the acceleration has the part 5.0 m/s² toward the centre and the part 3.0 m/s² along the motion. Its size is 5.8 m/s², at 31° ahead of the radius. The arrows are to scale.
+A body speeds up on a circle of radius $\qty{20}{m}$. At $\qty{10}{m/s}$, with $\mathrm{d}v/\mathrm{d}t = \qty{3.0}{m/s^2}$, the acceleration has the part $\qty{5.0}{m/s^2}$ toward the centre and the part $\qty{3.0}{m/s^2}$ along the motion. Its size is $\qty{5.8}{m/s^2}$, at 31° ahead of the radius. The arrows are to scale.
 :::
 
 ::: pitfall
@@ -112,6 +112,6 @@ A body speeds up on a circle of radius 20 m. At 10 m/s, with $\mathrm{d}v/\mathr
 
 ::: check chk:circular-motion
 1. A wheel turns at 3.0 turns per second. Find $\omega$ and $T$.
-2. Two points of a turning disc are at 5 cm and 10 cm from its axis. Compare their speeds and their accelerations.
+2. Two points of a turning disc are at $\qty{5}{cm}$ and $\qty{10}{cm}$ from its axis. Compare their speeds and their accelerations.
 3. A car goes round a roundabout counterclockwise and slows down. Draw the directions of $\hat{\mathbf{r}}$, $\hat{\boldsymbol{\theta}}$, $\mathbf{v}$ and $\mathbf{a}$.
 :::

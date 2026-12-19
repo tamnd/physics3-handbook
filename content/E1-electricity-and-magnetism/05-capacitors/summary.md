@@ -1,0 +1,11 @@
+---
+title: Summary
+---
+
+- Conductors in equilibrium. When no charge moves (@def:cap-equilibrium), the field inside the metal is zero, any net charge is on the surface, and the whole conductor has one potential. Immediately outside, the field is at right angles to the surface and has the size $\sigma/\varepsilon_0$ (@eq:cap-surface-field).
+- Sharp points. Two spheres joined by a wire have $\sigma_1/\sigma_2 = R_2/R_1$ and $E = V/R$ at each surface (@eq:cap-two-spheres). The charge is densest and the field strongest where the surface is sharpest. A sphere of \qty{10}{cm} in air holds at most about \qty{3e5}{V}, and a point of \qty{1}{mm} only a few kilovolts. A lightning rod uses this: the air at its tip breaks down first.
+- One answer only. With the charges and the potential or charge of each conductor given, only one field satisfies the conditions. A guess that satisfies them is the answer.
+- Images. A charge $q$ at the height $a$ above a grounded plane has, above the plane, the field of $q$ and an image $-q$ at the depth $a$ (@eq:cap-image). The induced density is largest under the charge, and it adds up to $-q$ (@eq:cap-induced). The plane pulls on the charge with $kq^2/(2a)^2$ (@eq:cap-image-force). For an electron \qty{1}{nm} from a metal, the work against this force is \qty{0.36}{eV}.
+- Capacitance. Two conductors with $+Q$ and $-Q$ and the potential difference $V$ have the capacitance $C = Q/V$, in farads (@def:cap-capacitance). It depends only on the shapes, the sizes and the distance. Plates: $\varepsilon_0 A/d$ (@eq:cap-plates). A lone sphere: $4\pi\varepsilon_0 R$ (@eq:cap-sphere), \qty{710}{µF} for the Earth. A coaxial cable: $2\pi\varepsilon_0/\ln(b/a)$ for each metre (@eq:cap-coax), \qty{47}{pF/m} for a thin cable with air inside.
+- Edges. The field bulges out at the edges of real plates, and the capacitance is larger than $\varepsilon_0 A/d$: by 17 % for strips of width $10d$ and by 2 % for $100d$.
+- Combinations. In parallel each capacitor has the same voltage and $C_\text{eq} = C_1 + C_2 + \cdots$ (@eq:cap-parallel). In series each has the same charge and $1/C_\text{eq} = 1/C_1 + 1/C_2 + \cdots$ (@eq:cap-series); the smallest capacitor takes the largest voltage.

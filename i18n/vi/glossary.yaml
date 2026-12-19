@@ -416,6 +416,23 @@ entries:
     vi: hệ số phục hồi
     home: M1
     source: university textbooks
+  - en: impact parameter
+    vi: tham số va chạm
+    home: M1
+    source: university textbooks
+  - en: scattering angle
+    vi: góc tán xạ
+    home: M1
+    source: university textbooks
+  - en: gravity assist
+    vi: trợ lực hấp dẫn
+    home: M1
+    source: vi.wikipedia.org
+    note: also called súng cao su hấp dẫn (gravitational slingshot)
+  - en: momentum enhancement factor
+    vi: hệ số khuếch đại động lượng
+    home: M1
+    source: translation of the term of the DART papers
   - en: centre-of-mass frame
     vi: hệ quy chiếu khối tâm
     home: M1
@@ -886,6 +903,16 @@ entries:
     vi: mặt Gauss
     home: E1
     source: university textbooks
+  - en: Faraday cage
+    vi: lồng Faraday
+    home: E1
+    source: university textbooks
+  - en: divergence
+    vi: divergence
+    home: E1
+    source: university textbooks
+    note: The divergence of a vector field. Some textbooks write độ phân kỳ or only div; the English word is kept, as in the E1 front matter.
+    kept: true
   - en: electric potential
     vi: điện thế
     home: E1
@@ -912,6 +939,43 @@ entries:
     source: university textbooks
   - en: capacitance
     vi: điện dung
+    home: E1
+    source: GDPT 2018
+  - en: electrostatic equilibrium
+    vi: cân bằng tĩnh điện
+    home: E1
+    source: university textbooks
+  - en: method of images
+    vi: phương pháp ảnh điện
+    home: E1
+    source: university textbooks
+  - en: capacitor
+    vi: tụ điện
+    home: E1
+    source: GDPT 2018
+  - en: farad
+    vi: fara
+    home: E1
+    source: GDPT 2018
+    note: The unit, symbol F.
+  - en: induced charge
+    vi: điện tích hưởng ứng
+    home: E1
+    source: university textbooks
+  - en: image charge
+    vi: điện tích ảnh
+    home: E1
+    source: university textbooks
+  - en: lightning rod
+    vi: cột thu lôi
+    home: E1
+    source: GDPT 2018
+  - en: coaxial cable
+    vi: cáp đồng trục
+    home: E1
+    source: university textbooks
+  - en: equivalent capacitance
+    vi: điện dung tương đương
     home: E1
     source: GDPT 2018
   - en: electric current

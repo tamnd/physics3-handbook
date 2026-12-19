@@ -1,7 +1,7 @@
 ---
 title: Hình dạng của quỹ đạo
 source: content/M1-mechanics/12-orbits/04-orbit-shape.md
-source_hash: "34d7e027"
+source_hash: "601b75d4"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -17,13 +17,13 @@ Với $r = 1/u$ và $\dot\theta = Lu^2/m$, tốc độ xuyên tâm là
 $$ \dot r = -\frac{1}{u^2}\,\frac{\mathrm{d}u}{\mathrm{d}\theta}\,\dot\theta = -\frac{L}{m}\,\frac{\mathrm{d}u}{\mathrm{d}\theta}. $$
 Lấy đạo hàm theo thời gian một lần nữa:
 $$ \ddot r = -\frac{L}{m}\,\frac{\mathrm{d}^2u}{\mathrm{d}\theta^2}\,\dot\theta = -\frac{L^2u^2}{m^2}\,\frac{\mathrm{d}^2u}{\mathrm{d}\theta^2}. $$
-Số hạng hướng tâm là $r\dot\theta^2 = L^2u^3/m^2$. Thay cả hai vào phương trình xuyên tâm $m(\ddot r - r\dot\theta^2) = f(r)$ của @eq:polar-newton, với $f = -GMm u^2$ cho lực hấp dẫn:
+Số hạng hướng tâm là $r\dot\theta^2 = L^2u^3/m^2$. Thay cả hai vào phương trình xuyên tâm $m(\ddot r - r\dot\theta^2) = F(r)$ của @eq:polar-newton, với $F = -GMm u^2$ cho lực hấp dẫn:
 $$ -\frac{L^2u^2}{m}\left( \frac{\mathrm{d}^2u}{\mathrm{d}\theta^2} + u \right) = -GMm\,u^2. $$
 Chia cho $-L^2u^2/m$:
 $$ \frac{\mathrm{d}^2u}{\mathrm{d}\theta^2} + u = \frac{GMm^2}{L^2}. $$ {#eq:binet}
 :::
 
-@eq:binet là **phương trình Binet** cho lực hấp dẫn. Nó tuyến tính, và vế phải của nó là một hằng số. Đó là phương trình của một vật gắn vào lò xo có thêm một lực không đổi, như ở Chương 4, với $\theta$ thay cho thời gian và tần số góc bằng 1. Lực không đổi dời tâm dao động từ $u = 0$ đến $u = GMm^2/L^2$. Với một lực xuyên tâm khác $f(r)$, cũng các bước ấy cho $u'' + u = -m f(1/u)/(L^2u^2)$. Chỉ với định luật nghịch đảo bình phương thì vế phải mới là một hằng số. @fig:binet-substitution vẽ nghiệm theo biến $u$ và trong mặt phẳng.
+@eq:binet là **phương trình Binet** cho lực hấp dẫn. Nó tuyến tính, và vế phải của nó là một hằng số. Đó là phương trình của một vật gắn vào lò xo có thêm một lực không đổi, như ở Chương 4, với $\theta$ thay cho thời gian và tần số góc bằng 1. Lực không đổi dời tâm dao động từ $u = 0$ đến $u = GMm^2/L^2$. Với một lực xuyên tâm khác $F(r)$, cũng các bước ấy cho $u'' + u = -m F(1/u)/(L^2u^2)$. Chỉ với định luật nghịch đảo bình phương thì vế phải mới là một hằng số. @fig:binet-substitution vẽ nghiệm theo biến $u$ và trong mặt phẳng.
 
 ::: figure fig:binet-substitution {fig=m1-12-binet-substitution width=0.9 alt="Two panels. Left: a graph of u against theta from 0 to 2 pi, a cosine wave about a dashed line at 1/p, highest at theta = 0 and 2 pi and lowest at pi. Right: the matching ellipse with its focus at the origin, the closest point on the right at theta = 0 and the farthest on the left at theta = pi."}
 Quỹ đạo theo biến $u = 1/r$. (a) $u$ theo $\theta$ với $e = 0{,}5$: một hàm côsin chu kì $2\pi$ quanh giá trị trung bình $1/p$, nghiệm của $u'' + u = 1/p$. (b) Cũng quỹ đạo đó trong mặt phẳng. Chỗ $u$ lớn nhất thì $r$ nhỏ nhất: điểm cận tâm ở $\theta = 0$ và điểm viễn tâm ở $\theta = \pi$.
@@ -32,7 +32,7 @@ Quỹ đạo theo biến $u = 1/r$. (a) $u$ theo $\theta$ với $e = 0{,}5$: m�
 ## Quỹ đạo là một đường conic {#sec:conic}
 
 ::: derivation der:kepler-first-law (Phương trình quỹ đạo)
-Đặt $1/p = GMm^2/L^2$. Nghiệm tổng quát của $u'' + u = 1/p$ là một nghiệm riêng, hằng số $1/p$, cộng với nghiệm tổng quát của $u'' + u = 0$, là $A\cos(\theta - \varpi)$ với hai hằng số $A$ và $\varpi$ (math3:N4, Chương 2). Chọn dấu của $A$ sao cho $A \ge 0$, và viết $A = e/p$. Khi đó $u = (1 + e\cos(\theta - \varpi))/p$, hay
+Đặt $1/p = GMm^2/L^2$. Nghiệm tổng quát của $u'' + u = 1/p$ là một nghiệm riêng, hằng số $1/p$, cộng với nghiệm tổng quát của $u'' + u = 0$, là $C\cos(\theta - \varpi)$ với hai hằng số $C$ và $\varpi$ (math3:N4, Chương 2). Chọn dấu của $C$ sao cho $C \ge 0$, và viết $C = e/p$. Khi đó $u = (1 + e\cos(\theta - \varpi))/p$, hay
 $$ r\left( 1 + e\cos(\theta - \varpi) \right) = p, \qquad p = \frac{L^2}{GMm^2}. $$ {#eq:orbit}
 :::
 
@@ -54,7 +54,11 @@ $$ \dot{\mathbf{v}} \times \mathbf{L} = -\frac{GMm}{r^3}\,\mathbf{r} \times (\ma
 Biểu thức trong ngoặc ở vế phải là đạo hàm của $\hat{\mathbf{r}} = \mathbf{r}/r$. Vậy $\mathrm{d}(\mathbf{v} \times \mathbf{L})/\mathrm{d}t = GMm\,\mathrm{d}\hat{\mathbf{r}}/\mathrm{d}t$, và $\mathrm{d}\mathbf{e}/\mathrm{d}t = \mathbf{0}$.
 :::
 
-Các sách khác dùng vectơ $GMm^2\,\mathbf{e}$ và gọi nó là vectơ Laplace-Runge-Lenz. Nó nằm trong mặt phẳng quỹ đạo. Bây giờ lấy tích vô hướng của $\mathbf{r}$ với @eq:eccentricity-vector. Ở vế trái, $\mathbf{r} \cdot \mathbf{e} = re\cos(\theta - \varpi)$, trong đó $\varpi$ là hướng của $\mathbf{e}$. Ở vế phải, $\mathbf{r} \cdot (\mathbf{v} \times \mathbf{L}) = (\mathbf{r} \times \mathbf{v}) \cdot \mathbf{L} = L^2/m$, và $\mathbf{r} \cdot \hat{\mathbf{r}} = r$. Vậy $re\cos(\theta - \varpi) = L^2/(GMm^2) - r$, lại chính là @eq:orbit. Độ lớn của $\mathbf{e}$ là tâm sai, và hướng của nó là hướng của điểm cận tâm. Một lực không đúng bằng $1/r^2$ vẫn giữ $\mathbf{L}$ không đổi nhưng làm $\mathbf{e}$ quay chậm: quỹ đạo tuế sai.
+Các sách khác dùng vectơ $GMm^2\,\mathbf{e}$ và gọi nó là vectơ Laplace-Runge-Lenz. Nó nằm trong mặt phẳng quỹ đạo. Bây giờ lấy tích vô hướng của $\mathbf{r}$ với @eq:eccentricity-vector. Ở vế trái, $\mathbf{r} \cdot \mathbf{e} = re\cos(\theta - \varpi)$, trong đó $\varpi$ là hướng của $\mathbf{e}$. Ở vế phải, $\mathbf{r} \cdot (\mathbf{v} \times \mathbf{L}) = (\mathbf{r} \times \mathbf{v}) \cdot \mathbf{L} = L^2/m$, và $\mathbf{r} \cdot \hat{\mathbf{r}} = r$. Vậy $re\cos(\theta - \varpi) = L^2/(GMm^2) - r$, lại chính là @eq:orbit. Độ lớn của $\mathbf{e}$ là tâm sai, và hướng của nó là hướng của điểm cận tâm. Một lực không đúng bằng $1/r^2$ vẫn giữ $\mathbf{L}$ không đổi nhưng làm $\mathbf{e}$ quay chậm: quỹ đạo tuế sai, như trên @fig:precession.
+
+::: figure fig:precession {fig=m1-12-precession width=1 alt="Two panels. Left: the path of a body around the Sun S over 12 orbits. Each loop is close to an ellipse, but each one is turned a little from the one before, so the path makes a rosette, and the dots of the 13 perihelia lie on an arc that turns through 112 degrees. Right: the angle of the perihelion against the number of the orbit. The dots from the simulation lie on a straight line from 0 to 112 degrees, the line of the exact orbit, which gives 9.35 degrees in each orbit."}
+Một quỹ đạo không khép kín. Lực là lực tỉ lệ nghịch với bình phương khoảng cách cộng với một lực phụ nhỏ giảm theo $1/r^3$. Quỹ đạo có $e = 0{,}5$, và lực phụ bằng 5 phần trăm lực chính tại khoảng cách $L^2/(GMm^2)$ (chương trình sims/M1/precession). (a) Mười hai vòng: mỗi vòng gần như một elip, nhưng điểm cận nhật quay, và 13 điểm cận nhật nằm trên một cung $112^\circ$. (b) Góc của điểm cận nhật theo số thứ tự $n$ của vòng. Các chấm của mô phỏng nằm trên đường chính xác, tăng $360^\circ(1/0{,}974\,68 - 1) = 9{,}35^\circ$ mỗi vòng.
+:::
 
 ## Elip, parabol và hypebol {#sec:conic-kinds}
 
@@ -88,7 +92,7 @@ Tâm sai theo năng lượng với một giá trị của động lượng góc,
 Các sao chổi cho thấy toàn bộ khoảng giá trị này. Sao chổi Halley có $e = 0{,}968$: nó vào gần Mặt Trời đến $q = 0{,}575\ \mathrm{au}$, bên trong quỹ đạo của Sao Kim, và ra xa đến $Q = 35{,}3\ \mathrm{au}$, bên ngoài Sao Hải Vương [@sbdb2026]. @fig:halley vẽ quỹ đạo của nó theo đúng tỉ lệ. Thiên thể 1I/'Oumuamua, được phát hiện năm 2017, có $e = 1{,}20$: nó đến từ một ngôi sao khác, đi qua Mặt Trời một lần trên một hypebol, rồi rời đi.
 
 ::: figure fig:halley {fig=m1-12-halley width=0.85 alt="A long, thin ellipse that reaches from a little inside the orbit of the Earth, on the right, to beyond the orbit of Neptune, on the left. Circles for the orbits of the Earth, Mars, Jupiter, Saturn, Uranus and Neptune are centred on the Sun near the right end of the ellipse."}
-Quỹ đạo của sao chổi 1P/Halley, $e = 0{,}968$, từ các yếu tố quỹ đạo của Cơ sở dữ liệu Thiên thể nhỏ của JPL [@sbdb2026], cùng với quỹ đạo của các hành tinh từ Trái Đất đến Sao Hải Vương để so sánh kích thước. Khoảng cách cận nhật là $q = 0{,}57\ \mathrm{au}$ và khoảng cách viễn nhật là $Q = 35{,}3\ \mathrm{au}$. Quỹ đạo của Halley nghiêng $162^\circ$ so với mặt phẳng quỹ đạo của Trái Đất, nên hình vẽ thể hiện đúng kích thước, nhưng không thể hiện đúng các chỗ giao nhau.
+Quỹ đạo của sao chổi 1P/Halley, $e = 0{,}968$, từ các yếu tố quỹ đạo của Cơ sở dữ liệu Thiên thể nhỏ của JPL [@sbdb2026], cùng với quỹ đạo của các hành tinh từ Trái Đất đến Sao Hải Vương để so sánh kích thước. Khoảng cách cận nhật là $q = 0{,}575\ \mathrm{au}$ và khoảng cách viễn nhật là $Q = 35{,}3\ \mathrm{au}$. Quỹ đạo của Halley nghiêng $162^\circ$ so với mặt phẳng quỹ đạo của Trái Đất, nên hình vẽ thể hiện đúng kích thước, nhưng không thể hiện đúng các chỗ giao nhau.
 :::
 
 ## Phóng vào quỹ đạo {#sec:launch}
@@ -98,11 +102,11 @@ $$ e = \lvert k^2 - 1 \rvert, \qquad a = \frac{p}{1 - e^2} = \frac{r_0}{2 - k^2}
 Với $k < 1$, điểm phóng là điểm viễn tâm, và vật rơi vào bên trong đường tròn. Với $k = 1$, quỹ đạo là đường tròn. Với $1 < k < \sqrt2$, điểm phóng là điểm cận tâm, và elip vươn ra xa ở phía bên kia. Tại $k = \sqrt2$, tức là với tốc độ phóng $\sqrt2\,v_c$, năng lượng bằng không và quỹ đạo là một parabol: đây là tốc độ thoát của Chương 11. @fig:launch-family vẽ năm lần phóng.
 
 ::: figure fig:launch-family {fig=m1-12-launch-family width=0.75 interactive=orbit alt="Five orbits that all pass through one launch point above a central dot, where the velocity is horizontal. The slowest launch gives a small ellipse that dips close to the centre, the circular speed gives a circle, faster launches give larger ellipses that reach far below the centre, and a dashed open curve shows the parabola of escape at the square root of two times the circular speed."}
-Các quỹ đạo được phóng theo phương ngang từ khoảng cách $r_0$ phía trên tâm $GM$ với tốc độ $k v_c$, với $k = 0{,}7$, 0,85, 1, 1,15 và 1,25. Đường đậm là đường tròn, $k = 1$. Đường nét đứt là parabol $k = \sqrt2$, tốc độ thoát nhỏ nhất. Trên trang web, một thanh trượt chọn $k$ từ 0,5 đến 1,5, và các ô hiển thị cho $e = \lvert k^2 - 1\rvert$, $a = r_0/(2 - k^2)$ và chu kì $T$.
+Các quỹ đạo được phóng theo phương ngang tại khoảng cách $r_0$ tính từ tâm với tốc độ $k v_c$, với $k = 0{,}7$, 0,85, 1, 1,15 và 1,25. Đường đậm là đường tròn, $k = 1$. Đường nét đứt là parabol $k = \sqrt2$, tốc độ thoát nhỏ nhất. Trên trang web, một thanh trượt chọn $k$ từ 0,5 đến 1,5, và các ô hiển thị cho $e = \lvert k^2 - 1\rvert$, $a = r_0/(2 - k^2)$ và chu kì $T$.
 :::
 
 ::: example ex:launch-orbit (Một vệ tinh được phóng quá nhanh)
-Tầng trên của một tên lửa đưa một vệ tinh đến độ cao 300 km so với mặt đất, chuyển động theo phương ngang với tốc độ 8,5 km/s. Tìm tâm sai của quỹ đạo, độ cao của điểm viễn tâm và chu kì của nó. Dùng $GM_\oplus = 3{,}986\,004 \times 10^{14}\ \mathrm{m^3/s^2}$ và $R_\oplus = 6378{,}1\ \mathrm{km}$.
+Tầng trên của một tên lửa đưa một vệ tinh đến độ cao 300 km so với mặt đất, chuyển động theo phương ngang với tốc độ 8,5 km/s. Tìm tâm sai của quỹ đạo, độ cao của điểm viễn tâm và chu kì của nó. Dùng $GM_\oplus = \const{GM_E}$ và $R_\oplus = 6378{,}1\ \mathrm{km}$.
 
 Khoảng cách phóng là $r_0 = 6678{,}1\ \mathrm{km}$, và tốc độ quỹ đạo tròn ở đó là $v_c = \sqrt{GM_\oplus/r_0} = 7{,}7258\ \mathrm{km/s}$. Vậy $k = 8{,}5/7{,}7258 = 1{,}1002$ và $k^2 = 1{,}2105$. Theo @eq:launch-orbit, $e = k^2 - 1 = 0{,}2105$ và $a = r_0/(2 - k^2) = 6678{,}1\ \mathrm{km}/0{,}789\,53 = 8458\ \mathrm{km}$. Điểm phóng là điểm cận tâm. Điểm viễn tâm ở $r_a = a(1 + e) = 10\,238\ \mathrm{km}$, tức là ở độ cao 3860 km so với mặt đất. Thay $r$ bằng $a$ trong @law:kepler-third-circular, chu kì là $T = 2\pi\sqrt{a^3/GM_\oplus} = 7742\ \mathrm{s} = 129{,}0\ \mathrm{min}$, so với 90,5 phút của quỹ đạo tròn ở độ cao 300 km. Tốc độ thừa mười phần trăm nâng phía xa của quỹ đạo lên hơn 3500 km.
 :::

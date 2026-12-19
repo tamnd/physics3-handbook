@@ -58,7 +58,7 @@ A bound orbit with $e = 0.5$. (a) The distance $r$ against the time $t$ over two
 :::
 
 ::: example ex:turning-points (The turning points of a satellite)
-A satellite is at $r = 8000\ \mathrm{km}$ from the centre of the Earth, with the speed $v = 7.4\ \mathrm{km/s}$ at $10^\circ$ above the horizontal. Find the least and the largest distances of its orbit, and its heights above the ground. Use $GM_\oplus = 3.986\,004 \times 10^{14}\ \mathrm{m^3/s^2}$ and $R_\oplus = 6378\ \mathrm{km}$.
+A satellite is at $r = 8000\ \mathrm{km}$ from the centre of the Earth, with the speed $v = 7.4\ \mathrm{km/s}$ at $10^\circ$ above the horizontal. Find the least and the largest distances of its orbit, and its heights above the ground. Use $GM_\oplus = \const{GM_E}$ and $R_\oplus = 6378\ \mathrm{km}$.
 
 Work per unit mass. The energy per unit mass is
 $$ \frac{E}{m} = \frac{v^2}{2} - \frac{GM_\oplus}{r}, $$

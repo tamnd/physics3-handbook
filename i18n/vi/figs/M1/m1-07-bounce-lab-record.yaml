@@ -1,0 +1,10 @@
+# The labels of figs/M1/m1-07-bounce-lab-record.py in Vietnamese.
+'tennis': 'quần vợt'
+'golf': 'gôn'
+'rubber': 'cao su'
+'$0.75$': '$0{,}75$'
+'$0.8$': '$0{,}8$'
+'$0.85$': '$0{,}85$'
+'$0.9$': '$0{,}9$'
+'$0.95$': '$0{,}95$'
+'Two panels of a simulated record. (a) The click times of the tennis ball on a time axis in seconds: eleven clicks from 0 to about 3 seconds that come closer together, with the first interval tau 1 of 0.684 seconds and the second tau 2 of 0.526 seconds marked. (b) The coefficient of restitution e n against the speed of impact v n in metres per second, with error bars, for the tennis ball, the golf ball and the rubber ball. At the fastest bounce, e is 0.769 at 3.35 metres per second for the tennis ball, 0.873 for the golf ball and 0.904 for the rubber ball. For each ball e grows as the speed falls, and the error bars grow.': 'Hai hình của một bản ghi mô phỏng. (a) Các thời điểm của tiếng gõ của quả bóng quần vợt trên một trục thời gian tính bằng giây: mười một tiếng gõ từ 0 đến khoảng 3 giây, đến ngày càng gần nhau, với khoảng đầu tiên tau 1 bằng 0,684 giây và khoảng thứ hai tau 2 bằng 0,526 giây được đánh dấu. (b) Hệ số phục hồi e n theo tốc độ va chạm v n tính bằng mét trên giây, có thanh sai số, cho quả bóng quần vợt, quả bóng gôn và quả bóng cao su. Ở lần nảy nhanh nhất, e bằng 0,769 tại 3,35 mét trên giây cho quả bóng quần vợt, 0,873 cho quả bóng gôn và 0,904 cho quả bóng cao su. Với mỗi quả bóng, e tăng khi tốc độ giảm, và các thanh sai số dài ra.'

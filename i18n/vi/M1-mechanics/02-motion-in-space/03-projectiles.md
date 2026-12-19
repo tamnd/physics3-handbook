@@ -1,7 +1,7 @@
 ---
 title: Chuyển động ném
 source: content/M1-mechanics/02-motion-in-space/03-projectiles.md
-source_hash: "9fc78980"
+source_hash: "6922651d"
 translator: agent:m1ch02
 reviewed_by: ""
 ---
@@ -20,11 +20,11 @@ Một quả bóng bị ném không hoàn toàn là một vật bị ném theo ng
 Mô hình đưa ra bốn giả thiết.
 
 1. Vật là một chất điểm. Sự quay và kích thước của nó không làm thay đổi đường đi.
-2. Độ lớn của $\mathbf{g}$ không đổi. Khi lên cao $h = 10$ m, $g$ thay đổi một phần $2h/R_\oplus \approx 3 \times 10^{-6}$, trong đó $R_\oplus = 6371$ km là bán kính Trái Đất (Chương 11).
-3. Hướng của $\mathbf{g}$ không đổi. Nó hướng về tâm Trái Đất, nên nó quay 1° sau mỗi 111 km đi theo phương ngang.
+2. Độ lớn của $\mathbf{g}$ không đổi. Khi lên cao $h = \qty{10}{m}$, $g$ thay đổi một phần $2h/R_\oplus \approx 3 \times 10^{-6}$, trong đó $R_\oplus = \qty{6371}{km}$ là bán kính Trái Đất (Chương 11).
+3. Hướng của $\mathbf{g}$ không đổi. Nó hướng về tâm Trái Đất, nên nó quay 1° sau mỗi $\qty{111}{km}$ đi theo phương ngang.
 4. Không khí không tác dụng gì. Điều này đúng khi tốc độ nhỏ so với tốc độ giới hạn của vật (@sec:projectiles-in-air). Với một viên bi ném với vài mét trên giây, nó đúng đến khoảng 1 phần trăm. Với một quả bóng bàn, nó sai sau vài mét.
 
-Sự quay của Trái Đất thêm vào một gia tốc không quá $2\Omega v$, với $\Omega = 7{,}3 \times 10^{-5}$ rad/s. Với một quả bóng bay 10 m/s, gia tốc này là $1{,}5 \times 10^{-3}$ m/s², khoảng $1{,}5 \times 10^{-4}$ lần $g$ (Chương 13). Ta bỏ qua nó.
+Sự quay của Trái Đất thêm vào một gia tốc không quá $2\Omega v$, với $\Omega = \qty{7.3e-5}{rad/s}$. Với một quả bóng bay $\qty{10}{m/s}$, gia tốc này là $\qty{1.5e-3}{m/s^2}$, khoảng $1{,}5 \times 10^{-4}$ lần $g$ (Chương 13). Ta bỏ qua nó.
 :::
 
 ::: lean mod:projectile
@@ -42,10 +42,10 @@ $$ v_x(t) = v_0\cos\theta, \qquad v_y(t) = v_0\sin\theta - g t. $$ {#eq:projecti
 Ở dạng vectơ, $\mathbf{r}(t) = \mathbf{v}_0 t + \tfrac12\mathbf{g}t^2$. Chuyển động theo phương ngang không phụ thuộc vào chuyển động theo phương thẳng đứng: $x(t)$ không chứa $g$, và $y(t)$ không chứa $\cos\theta$. @fig:projectile-components cho thấy điều này bằng hai cái bóng của chuyển động. Bóng trên sàn chuyển động với tốc độ không đổi. Bóng trên tường chuyển động như một quả bóng ném thẳng lên.
 
 ::: figure fig:projectile-components {fig=m1-02-projectile-components width=0.9}
-Một quả bóng ném với 12 m/s theo góc 55°, cứ 0,2 s có một chấm. Bóng của quả bóng trên trục $x$ đi được cùng một đoạn trong mỗi bước. Bóng trên trục $y$ chậm dần, dừng lại ở đỉnh rồi quay về, như một quả bóng ném thẳng lên với $v_0\sin\theta$.
+Một quả bóng ném với $\qty{12}{m/s}$ theo góc 55°, cứ $\qty{0.2}{s}$ có một chấm. Bóng của quả bóng trên trục $x$ đi được cùng một đoạn trong mỗi bước. Bóng trên trục $y$ chậm dần, dừng lại ở đỉnh rồi quay về, như một quả bóng ném thẳng lên với $v_0\sin\theta$.
 :::
 
-Bây giờ ta có thể trả lời câu hỏi Dự đoán ở đầu chương. Một quả bóng ném ngang có $\theta = 0$, nên $y(t) = -\tfrac12 g t^2$, và biểu thức này không chứa $v_0$. Từ mặt bàn cao 0,80 m, quả bóng chạm sàn sau $t = \sqrt{2 \times 0{,}80\ \mathrm{m}/g} = 0{,}40$ s, với mọi tốc độ ngang. Với 4,0 m/s, nó đi được $x = 4{,}0\ \mathrm{m/s} \times 0{,}404\ \mathrm{s} = 1{,}6$ m, xa gấp đôi so với 2,0 m/s và trong cùng thời gian.
+Bây giờ ta có thể trả lời câu hỏi Dự đoán ở đầu chương. Một quả bóng ném ngang có $\theta = 0$, nên $y(t) = -\tfrac12 g t^2$, và biểu thức này không chứa $v_0$. Từ mặt bàn cao $\qty{0.80}{m}$, quả bóng chạm sàn sau $t = \sqrt{2 \times \qty{0.80}{m}/g} = \qty{0.40}{s}$, với mọi tốc độ ngang. Với $\qty{4.0}{m/s}$, nó đi được $x = \qty{4.0}{m/s} \times \qty{0.404}{s} = \qty{1.6}{m}$, xa gấp đôi so với $\qty{2.0}{m/s}$ và trong cùng thời gian.
 
 ## Đường đi là một parabol
 
@@ -53,10 +53,10 @@ Khử $t$ trong @eq:projectile-position. Với $\cos\theta \neq 0$, $t = x/(v_0\
 
 $$ y = x\tan\theta - \frac{g}{2v_0^2\cos^2\theta}\,x^2. $$ {#eq:projectile-path}
 
-Đây là một parabol quay bề lõm xuống dưới, có trục thẳng đứng. @fig:projectile-parabola cho thấy ba đường đi với 20 m/s. Trong sách trực tuyến, bạn có thể thay đổi góc ném và đọc tầm xa.
+Đây là một parabol quay bề lõm xuống dưới, có trục thẳng đứng. @fig:projectile-parabola cho thấy ba đường đi với $\qty{20}{m/s}$. Trong sách trực tuyến, bạn có thể thay đổi góc ném và đọc tầm xa.
 
 ::: figure fig:projectile-parabola {fig=m1-02-projectile-parabola interactive=projectile width=0.9}
-Các đường đi với 20 m/s trong chân không, theo các góc 30°, 45° và 60°. Đường đi theo góc 45° đi xa nhất, 40,8 m. Các đường đi theo góc 30° và 60° chạm đất tại cùng một điểm, cách 35,3 m, nhưng đường đi theo góc 60° lên cao gấp ba lần.
+Các đường đi với $\qty{20}{m/s}$ trong chân không, theo các góc 30°, 45° và 60°. Đường đi theo góc 45° đi xa nhất, $\qty{40.8}{m}$. Các đường đi theo góc 30° và 60° chạm đất tại cùng một điểm, cách $\qty{35.3}{m}$, nhưng đường đi theo góc 60° lên cao gấp ba lần.
 :::
 
 **Tầm xa** của một vật bị ném là khoảng cách theo phương ngang từ điểm ném đến điểm mà vật trở về độ cao của điểm ném. Cùng với độ cao và thời gian bay, nó suy ra từ @eq:projectile-position.
@@ -80,15 +80,15 @@ Tầm xa tính theo đơn vị $v_0^2/g$ theo góc ném: $R/(v_0^2/g) = \sin 2\t
 :::
 
 ::: figure fig:same-range-pairs {fig=m1-02-same-range-pairs width=0.85}
-Các đường đi với 15 m/s. Các đường đi theo góc 20° và 70° chạm đất tại cùng một điểm, cách 14,7 m; các đường đi theo góc 35° và 55° chạm đất ở 21,6 m. Tổng mỗi cặp góc bằng 90°.
+Các đường đi với $\qty{15}{m/s}$. Các đường đi theo góc 20° và 70° chạm đất tại cùng một điểm, cách $\qty{14.7}{m}$; các đường đi theo góc 35° và 55° chạm đất ở $\qty{21.6}{m}$. Tổng mỗi cặp góc bằng 90°.
 :::
 
 ::: example ex:football-range (Tầm xa của một quả bóng đá)
-Một quả bóng đá rời mặt đất với 25 m/s theo góc 35° phía trên phương ngang. Bỏ qua không khí. Quả bóng đi xa bao nhiêu, bay trong bao lâu, và lên cao bao nhiêu?
+Một quả bóng đá rời mặt đất với $\qty{25}{m/s}$ theo góc 35° phía trên phương ngang. Bỏ qua không khí. Quả bóng đi xa bao nhiêu, bay trong bao lâu, và lên cao bao nhiêu?
 
-Ước lượng trước. Tầm xa lớn nhất là $v_0^2/g \approx 625/10$ m $\approx 60$ m, và 35° không xa 45°, nên hãy chờ một kết quả nhỏ hơn 60 m một chút. Bây giờ @eq:projectile-range cho tầm xa $R = (25\ \mathrm{m/s})^2 \sin 70^\circ/(9{,}81\ \mathrm{m/s^2}) = 59{,}9$ m và thời gian bay $t_\text{f} = 2 \times 25\ \mathrm{m/s} \times \sin 35^\circ/(9{,}81\ \mathrm{m/s^2}) = 2{,}92$ s. Độ cao lớn nhất là $y_\text{max} = (25\ \mathrm{m/s} \times \sin 35^\circ)^2/(2 \times 9{,}81\ \mathrm{m/s^2}) = 10{,}5$ m.
+Ước lượng trước. Tầm xa lớn nhất là $v_0^2/g \approx (\qty{25}{m/s})^2/(\qty{10}{m/s^2}) \approx \qty{60}{m}$, và 35° không xa 45°, nên hãy chờ một kết quả nhỏ hơn $\qty{60}{m}$ một chút. Bây giờ @eq:projectile-range cho tầm xa $R = (\qty{25}{m/s})^2 \sin 70^\circ/(\const{g}) = \qty{59.9}{m}$ và thời gian bay $t_\text{f} = 2 \times \qty{25}{m/s} \times \sin 35^\circ/(\const{g}) = \qty{2.92}{s}$. Độ cao lớn nhất là $y_\text{max} = (\qty{25}{m/s} \times \sin 35^\circ)^2/(2 \times \const{g}) = \qty{10.5}{m}$.
 
-Mô hình có tốt ở đây không? Mô hình của @sec:projectiles-in-air cho một quả bóng đá tốc độ giới hạn vào khoảng 19 m/s, nhỏ hơn tốc độ ném. Khi đó, ở 25 m/s, lực cản của không khí vào khoảng $(25/19)^2 \approx 1{,}7$ lần trọng lượng của quả bóng. Vậy không khí còn xa mới không đáng kể, và một cú sút thật với tốc độ này chạm đất ngắn hơn 60 m khá nhiều. Mô hình cho một cận trên, không phải một dự đoán chính xác đến 1 phần trăm.
+Mô hình có tốt ở đây không? Mô hình của @sec:projectiles-in-air cho một quả bóng đá tốc độ giới hạn vào khoảng $\qty{19}{m/s}$, nhỏ hơn tốc độ ném. Khi đó, ở $\qty{25}{m/s}$, lực cản của không khí vào khoảng $(25/19)^2 \approx 1{,}7$ lần trọng lượng của quả bóng. Vậy không khí còn xa mới không đáng kể, và một cú sút thật với tốc độ này chạm đất ngắn hơn $\qty{60}{m}$ khá nhiều. Mô hình cho một cận trên, không phải một dự đoán chính xác đến 1 phần trăm.
 :::
 
 ## Ném trúng mục tiêu {#sec:hitting-a-target}
@@ -100,15 +100,15 @@ $$ \frac{gx^2}{2v_0^2}\tan^2\theta - x\tan\theta + \left(y + \frac{gx^2}{2v_0^2}
 Một phương trình bậc hai có hai nghiệm thực, một nghiệm kép, hoặc không có nghiệm thực. Vậy có hai góc ném trúng mục tiêu, hoặc một góc, hoặc không có góc nào.
 
 ::: example ex:target-angle (Góc để ném trúng mục tiêu)
-Bạn ném một quả bóng với 15 m/s vào một mục tiêu cách 12 m và cao 5,0 m. Bạn phải ném theo góc nào?
+Bạn ném một quả bóng với $\qty{15}{m/s}$ vào một mục tiêu cách $\qty{12}{m}$ và cao $\qty{5.0}{m}$. Bạn phải ném theo góc nào?
 
-Hệ số là $gx^2/(2v_0^2) = 9{,}81 \times 144/(2 \times 225)$ m $= 3{,}139$ m. Với các độ dài tính bằng mét, @eq:aim-quadratic trở thành $3{,}139\tan^2\theta - 12\tan\theta + 8{,}139 = 0$. Công thức nghiệm cho $\tan\theta = (12 \pm \sqrt{144 - 4 \times 3{,}139 \times 8{,}139})/(2 \times 3{,}139) = (12 \pm 6{,}465)/6{,}278$.
+Hệ số là $gx^2/(2v_0^2) = \const{g} \times (\qty{12}{m})^2/(2 \times (\qty{15}{m/s})^2) = \qty{3.139}{m}$. Với các độ dài tính bằng mét, @eq:aim-quadratic trở thành $3{,}139\tan^2\theta - 12\tan\theta + 8{,}139 = 0$. Công thức nghiệm cho $\tan\theta = (12 \pm \sqrt{144 - 4 \times 3{,}139 \times 8{,}139})/(2 \times 3{,}139) = (12 \pm 6{,}465)/6{,}278$.
 
-Các nghiệm là $\tan\theta = 2{,}941$ và $\tan\theta = 0{,}8816$, nên $\theta = 71{,}2^\circ$ hoặc $\theta = 41{,}4^\circ$. @fig:target-two-angles cho thấy hai đường đi. Đường đi thấp mất $t = x/(v_0\cos\theta) = \qty{12}{m}/(\qty{15}{m/s} \times \cos 41.4^\circ) = \qty{1.07}{s}$ và đến nơi một chút sau điểm cao nhất của nó. Đường đi cao mất 2,49 s và rơi dốc xuống mục tiêu. Một cầu thủ cần vượt qua hậu vệ chọn đường đi thấp; một cầu thủ cần vượt qua một bức tường chọn đường đi cao.
+Các nghiệm là $\tan\theta = 2{,}941$ và $\tan\theta = 0{,}8816$, nên $\theta = 71{,}2^\circ$ hoặc $\theta = 41{,}4^\circ$. @fig:target-two-angles cho thấy hai đường đi. Đường đi thấp mất $t = x/(v_0\cos\theta) = \qty{12}{m}/(\qty{15}{m/s} \times \cos 41.4^\circ) = \qty{1.07}{s}$ và đến nơi một chút sau điểm cao nhất của nó. Đường đi cao mất $\qty{2.49}{s}$ và rơi dốc xuống mục tiêu. Một cầu thủ cần vượt qua hậu vệ chọn đường đi thấp; một cầu thủ cần vượt qua một bức tường chọn đường đi cao.
 :::
 
 ::: figure fig:target-two-angles {fig=m1-02-target-two-angles width=0.6}
-Hai đường đi của @ex:target-angle, theo góc 41,4° và 71,2°, đến được mục tiêu $T$ cách 12 m và cao 5,0 m với 15 m/s.
+Hai đường đi của @ex:target-angle, theo góc 41,4° và 71,2°, đến được mục tiêu $T$ cách $\qty{12}{m}$ và cao $\qty{5.0}{m}$ với $\qty{15}{m/s}$.
 :::
 
 ## Ném từ một độ cao {#sec:launch-from-height}
@@ -116,15 +116,15 @@ Hai đường đi của @ex:target-angle, theo góc 41,4° và 71,2°, đến đ
 @eq:projectile-range chỉ đúng khi vật chạm đất ở độ cao của điểm ném. Một quả bóng rời mặt bàn chạm đất thấp hơn, và nó ở trong không khí lâu hơn. Khi đó ta quay lại @eq:projectile-position và cho $y$ bằng độ cao của điểm chạm đất.
 
 ::: example ex:ball-off-table (Một quả bóng lăn khỏi mặt bàn)
-Một quả bóng lăn khỏi mặt bàn cao 0,90 m với 1,6 m/s. Nó chạm sàn ở đâu, và với vận tốc nào?
+Một quả bóng lăn khỏi mặt bàn cao $\qty{0.90}{m}$ với $\qty{1.6}{m/s}$. Nó chạm sàn ở đâu, và với vận tốc nào?
 
-Đặt gốc tọa độ ở mép bàn. Quả bóng rời bàn theo phương ngang, nên $\theta = 0$, và nó chạm sàn tại $y = -0{,}90$ m. Từ $-0{,}90\ \mathrm{m} = -\tfrac12 g t^2$, thời gian rơi là $t = \sqrt{2 \times 0{,}90\ \mathrm{m}/(9{,}81\ \mathrm{m/s^2})} = 0{,}428$ s, và quả bóng chạm sàn tại $x = 1{,}6\ \mathrm{m/s} \times 0{,}428\ \mathrm{s} = 0{,}685$ m.
+Đặt gốc tọa độ ở mép bàn. Quả bóng rời bàn theo phương ngang, nên $\theta = 0$, và nó chạm sàn tại $y = \qty{-0.90}{m}$. Từ $\qty{-0.90}{m} = -\tfrac12 g t^2$, thời gian rơi là $t = \sqrt{2 \times \qty{0.90}{m}/(\const{g})} = \qty{0.428}{s}$, và quả bóng chạm sàn tại $x = \qty{1.6}{m/s} \times \qty{0.428}{s} = \qty{0.685}{m}$.
 
-Ở sàn, $v_x = 1{,}6$ m/s và $v_y = -gt = -\qty{9.81}{m/s^2} \times \qty{0.428}{s} = \qty{-4.20}{m/s}$. Tốc độ là $\sqrt{1{,}6^2 + 4{,}20^2}$ m/s $= 4{,}50$ m/s, và vận tốc hướng xuống dưới phương ngang một góc $\arctan(4{,}20/1{,}6) = 69^\circ$, như trên @fig:launch-from-height. Vận tốc tiếp tuyến với đường đi, như @sec:velocity-and-acceleration-vectors đã nói, và đường đi dốc ở chỗ gần sàn.
+Ở sàn, $v_x = \qty{1.6}{m/s}$ và $v_y = -gt = -\const{g} \times \qty{0.428}{s} = \qty{-4.20}{m/s}$. Tốc độ là $v = \sqrt{v_x^2 + v_y^2} = \qty{4.5}{m/s}$, và vận tốc hướng xuống dưới phương ngang một góc $\arctan(4{,}20/1{,}6) = 69^\circ$, như trên @fig:launch-from-height. Vận tốc tiếp tuyến với đường đi, như @sec:velocity-and-acceleration-vectors đã nói, và đường đi dốc ở chỗ gần sàn.
 :::
 
 ::: figure fig:launch-from-height {fig=m1-02-launch-from-height width=0.55}
-Quả bóng của @ex:ball-off-table, vẽ theo tỉ lệ. Nó chạm sàn cách bàn 0,685 m, 0,428 s sau khi rời mép bàn, với vận tốc hướng 69° dưới phương ngang.
+Quả bóng của @ex:ball-off-table, vẽ theo tỉ lệ. Nó chạm sàn cách bàn $\qty{0.685}{m}$, $\qty{0.428}{s}$ sau khi rời mép bàn, với vận tốc hướng 69° dưới phương ngang.
 :::
 
 ## Đường bao của mọi đường đi {#sec:envelope}
@@ -133,15 +133,15 @@ Giữ cố định tốc độ $v_0$ và thay đổi góc. Vật bị ném có t
 
 $$ x^2 - 4\,\frac{gx^2}{2v_0^2}\left(y + \frac{gx^2}{2v_0^2}\right) \geq 0 \quad\Longleftrightarrow\quad y \leq \frac{v_0^2}{2g} - \frac{g}{2v_0^2}\,x^2. $$ {#eq:safety-envelope}
 
-Đường cong ứng với dấu bằng là một parabol, đường bao của các đường đi, còn gọi là parabol an toàn. @fig:safety-envelope vẽ nó với 10 m/s. Mỗi đường đi chạm nó tại một điểm, nơi hai nghiệm của @eq:aim-quadratic trùng nhau. Đỉnh của nó ở độ cao $v_0^2/(2g) = 5{,}10$ m, độ cao của một quả bóng ném thẳng lên, và nó cắt mặt đất tại $v_0^2/g = 10{,}2$ m, tầm xa lớn nhất. Một khán giả đứng ngoài parabol này an toàn trước một quả bóng ném với 10 m/s, theo mọi góc. Cùng lập luận đó cho vùng mà các mảnh pháo hoa có thể đến, và @exr:envelope yêu cầu bạn tìm tiêu điểm của parabol.
+Đường cong ứng với dấu bằng là một parabol, đường bao của các đường đi, còn gọi là parabol an toàn. @fig:safety-envelope vẽ nó với $\qty{10}{m/s}$. Mỗi đường đi chạm nó tại một điểm, nơi hai nghiệm của @eq:aim-quadratic trùng nhau. Đỉnh của nó ở độ cao $v_0^2/(2g) = \qty{5.10}{m}$, độ cao của một quả bóng ném thẳng lên, và nó cắt mặt đất tại $v_0^2/g = \qty{10.2}{m}$, tầm xa lớn nhất. Một khán giả đứng ngoài parabol này an toàn trước một quả bóng ném với $\qty{10}{m/s}$, theo mọi góc. Cùng lập luận đó cho vùng mà các mảnh pháo hoa có thể đến, và @exr:envelope yêu cầu bạn tìm tiêu điểm của parabol.
 
 ::: figure fig:safety-envelope {fig=m1-02-safety-envelope width=0.85}
-Các đường đi với 10 m/s từ một điểm, theo các góc từ 10° đến 85° cách nhau 5°, cùng với đường bao của chúng (đứt nét), parabol an toàn. Không đường đi nào cắt qua nó.
+Các đường đi với $\qty{10}{m/s}$ từ một điểm, theo các góc từ 10° đến 85° cách nhau 5°, cùng với đường bao của chúng (đứt nét), parabol an toàn. Không đường đi nào cắt qua nó.
 :::
 
 ## Phép thử của Galilei {#sec:galileo-folio}
 
-Galilei không có đồng hồ nào đo được một lần rơi 0,4 s chính xác đến 1 phần trăm. Ông tìm ra parabol theo một con đường khác. Một trang trong các ghi chép của ông về chuyển động là tờ 116v của bản thảo Ms. Gal. 72 ở Firenze. Trên đó, ông cho một quả cầu lăn xuống một mặt phẳng nghiêng từ một độ cao đo được $h$ rồi chạy lên một mặt bàn. Sau đó ông đo khoảng cách $d$ từ chân bàn đến điểm quả cầu chạm sàn [@drake1973; @naylor1976]. Đơn vị của ông là punto, khoảng 0,94 mm. Drake đọc chiều cao của bàn là 828 punti, khoảng 0,78 m. Trang này không ghi ngày; Drake xếp nó vào khoảng năm 1608.
+Galilei không có đồng hồ nào đo được một lần rơi $\qty{0.4}{s}$ chính xác đến 1 phần trăm. Ông tìm ra parabol theo một con đường khác. Một trang trong các ghi chép của ông về chuyển động là tờ 116v của bản thảo Ms. Gal. 72 ở Firenze. Trên đó, ông cho một quả cầu lăn xuống một mặt phẳng nghiêng từ một độ cao đo được $h$ rồi chạy lên một mặt bàn. Sau đó ông đo khoảng cách $d$ từ chân bàn đến điểm quả cầu chạm sàn [@drake1973; @naylor1976]. Đơn vị của ông là punto, khoảng $\qty{0.94}{mm}$. Drake đọc chiều cao của bàn là 828 punti, khoảng $\qty{0.78}{m}$. Trang này không ghi ngày; Drake xếp nó vào khoảng năm 1608.
 
 | $h$ (punti) | 300 | 600 | 800 | 828 | 1000 |
 | --- | --- | --- | --- | --- | --- |
@@ -182,13 +182,13 @@ Bi trên sàn làm người ta trượt ngã: hãy đếm số bi trước và s
 
 Làm theo các bước sau:
 
-1. Dựng đường lăn như trên @fig:marble-track-setup. 5 cm cuối của cây thước phải nằm phẳng trên mặt bàn và kết thúc ở mép bàn, để viên bi rời bàn theo phương ngang. Đo chiều cao $H$ của bàn từ sàn đến mặt trên của đường lăn ở mép bàn.
+1. Dựng đường lăn như trên @fig:marble-track-setup. $\qty{5}{cm}$ cuối của cây thước phải nằm phẳng trên mặt bàn và kết thúc ở mép bàn, để viên bi rời bàn theo phương ngang. Đo chiều cao $H$ của bàn từ sàn đến mặt trên của đường lăn ở mép bàn.
 2. Treo dây dọi từ mép bàn, và đánh dấu điểm dưới nó trên tờ giấy.
-3. Thả viên bi không vận tốc đầu ở độ cao $h = 5$ cm so với mặt bàn. Đừng đẩy nó. Đánh dấu điểm chạm sàn. Lặp lại năm lần với cùng $h$.
-4. Lặp lại với $h = 10$, 15, 20 và 25 cm.
+3. Thả viên bi không vận tốc đầu ở độ cao $h = \qty{5}{cm}$ so với mặt bàn. Đừng đẩy nó. Đánh dấu điểm chạm sàn. Lặp lại năm lần với cùng $h$.
+4. Lặp lại với $h = 10$, 15, 20 và $\qty{25}{cm}$.
 5. Với một giá trị của $h$, quay phim mép bàn với tốc độ khung hình cao, có một cây thước trong khung hình, và tìm tốc độ rời bàn từ các khung hình. So sánh nó với $d/\sqrt{2H/g}$.
 
-Với mỗi $h$, lấy giá trị trung bình của năm giá trị $d$ và độ bất định chuẩn của nó, bằng độ lệch chuẩn chia cho $\sqrt{5}$. Vẽ $d$ theo $\sqrt{h}$ với các vạch sai số, như trên @fig:galileo-fit. Khớp một đường thẳng đi qua gốc tọa độ và tìm $A$ cùng độ bất định của nó. Với $H = 0{,}75$ m và $h = 10$ cm, mô hình lăn cho $d = 2\sqrt{5 \times 0{,}10 \times 0{,}75/7}$ m $= 0{,}46$ m. Hãy chờ đợi $A$ nhỏ hơn $2\sqrt{5H/7}$ vài phần trăm, như Galilei đã thấy.
+Với mỗi $h$, lấy giá trị trung bình của năm giá trị $d$ và độ bất định chuẩn của nó, bằng độ lệch chuẩn chia cho $\sqrt{5}$. Vẽ $d$ theo $\sqrt{h}$ với các vạch sai số, như trên @fig:galileo-fit. Khớp một đường thẳng đi qua gốc tọa độ và tìm $A$ cùng độ bất định của nó. Với $H = \qty{0.75}{m}$ và $h = \qty{10}{cm}$, mô hình lăn cho $d = 2\sqrt{5hH/7} = \qty{0.46}{m}$. Hãy chờ đợi $A$ nhỏ hơn $2\sqrt{5H/7}$ vài phần trăm, như Galilei đã thấy.
 
 Sau đó trả lời các câu hỏi sau. Các phần dư của bạn ngẫu nhiên, hay chúng tăng theo $h$? Độ thiếu hụt của bạn so với mô hình lăn lớn hơn hay nhỏ hơn 3 phần trăm của Galilei? Một viên bi thép cho kết quả gì so với một viên bi thủy tinh cùng cỡ?
 :::
@@ -198,7 +198,7 @@ Sau đó trả lời các câu hỏi sau. Các phần dư của bạn ngẫu nhi
 :::
 
 ::: check chk:projectiles
-1. Một hòn đá được ném với 20 m/s theo góc 30° phía trên phương ngang từ mặt đất phẳng. Tìm thời gian bay và tầm xa của nó. Với góc nào khác thì nó có cùng tầm xa?
-2. Hai quả bóng rời mặt bàn cùng lúc: một quả được thả rơi, một quả được ném ngang với 3,0 m/s. Quả nào chạm sàn trước?
-3. Ở đỉnh đường đi, vận tốc và gia tốc của một vật bị ném với 10 m/s theo góc 60° là gì?
+1. Một hòn đá được ném với $\qty{20}{m/s}$ theo góc 30° phía trên phương ngang từ mặt đất phẳng. Tìm thời gian bay và tầm xa của nó. Với góc nào khác thì nó có cùng tầm xa?
+2. Hai quả bóng rời mặt bàn cùng lúc: một quả được thả rơi, một quả được ném ngang với $\qty{3.0}{m/s}$. Quả nào chạm sàn trước?
+3. Ở đỉnh đường đi, vận tốc và gia tốc của một vật bị ném với $\qty{10}{m/s}$ theo góc 60° là gì?
 :::

@@ -1,0 +1,20 @@
+name,value,uncertainty,uncertainty_kind,unit,source
+impact_time_utc,2022-09-26T23:14:24.183,,,,"Cheng et al. 2023, Extended Data Table 1"
+period_pre,11.92148,0.00013,3 sigma,h,Thomas et al. 2023
+period_post,11.372,0.017,3 sigma,h,Thomas et al. 2023
+period_change,-33.0,1.0,3 sigma,min,Thomas et al. 2023
+dart_mass,579.4,0.7,1 sigma,kg,"Cheng et al. 2023, Extended Data Table 1"
+dart_velocity_x,3.57399,,,km/s,"Cheng et al. 2023, Extended Data Table 1"
+dart_velocity_y,-4.64106,,,km/s,"Cheng et al. 2023, Extended Data Table 1"
+dart_velocity_z,-1.85622,,,km/s,"Cheng et al. 2023, Extended Data Table 1"
+separation_pre,1.206,0.035,1 sigma,km,"Cheng et al. 2023, Extended Data Table 1"
+dimorphos_axis_x,177,2,uniform half range,m,"Cheng et al. 2023, Extended Data Table 1"
+dimorphos_axis_y,174,4,uniform half range,m,"Cheng et al. 2023, Extended Data Table 1"
+dimorphos_axis_z,116,2,uniform half range,m,"Cheng et al. 2023, Extended Data Table 1"
+dimorphos_density,2400,900,uniform half range,kg/m3,"Cheng et al. 2023, Extended Data Table 1"
+delta_v_along_track,-2.7,0.1,1 sigma,mm/s,"Cheng et al. 2023, main text"
+beta_at_2400,3.61,+0.19 -0.25,1 sigma,,"Cheng et al. 2023, main text"
+beta_at_1500,2.2,,mean,,"Cheng et al. 2023, main text"
+beta_at_3300,4.9,,mean,,"Cheng et al. 2023, main text"
+track_direction_ra,134,,,deg,"Cheng et al. 2023, Extended Data Fig. 1"
+track_direction_dec,5,,,deg,"Cheng et al. 2023, Extended Data Fig. 1"

@@ -10,15 +10,21 @@ In the same years Wallis, Wren and Huygens sent their laws to the Royal Society 
 
 ## Uses today
 
-Sports rules set the coefficient of restitution of the ball. The rules of tennis fix the bounce height of a ball dropped from 254 cm (@ex:tennis-ball-e). Golf limits the "spring-like effect" of the face of a club. The makers of other balls, such as squash balls and table tennis balls, test their bounce in the same way.
+Sports rules set the coefficient of restitution of the ball. The rules of tennis fix the bounce height of a ball dropped from \qty{254}{cm} (@ex:tennis-ball-e). Golf limits the "spring-like effect" of the face of a club. The makers of other balls, such as squash balls and table tennis balls, test their bounce in the same way.
 
 Crash engineers use the centre-of-mass frame. The energy that a crash must absorb is $\tfrac12 \mu v_\text{rel}^2$, and the change of velocity of each car, $\Delta v$, is the number that predicts the injuries in it. The tests against a rigid barrier at a fixed speed stand for the head-on collision of two equal cars (@ex:head-on-vs-wall).
+
+Newton's cradle, the desk toy of @fig:newtons-cradle, shows the elastic collisions of @sec:collisions-in-1d. Pull one ball out and let it go, and one ball leaves at the other end. Let two balls go, and two balls leave. The conservation of momentum would also allow one ball to leave at twice the speed, but then the kinetic energy would be twice as large as at the start. Only the answer with the same number of balls keeps both. The real toy is more subtle. The balls touch, so the push runs through the row as a wave. The result is close to that of separate collisions but not the same. The balls in the middle move a little, and after many swings the whole row swings together.
+
+::: figure fig:newtons-cradle {fig=m1-07-newtons-cradle width=1}
+Newton's cradle. (a) One ball swings in and one ball swings out at the other end. (b) Two balls in, two balls out. (c) What momentum would allow but energy forbids: one ball out at twice the speed. Its kinetic energy would be twice that of the two balls that came in.
+:::
 
 The reduced mass is everywhere in the physics of molecules and atoms. The vibration of a molecule of two atoms has the frequency $\sqrt{k/\mu}$ for the stiffness $k$ of its bond. So the same molecule with a heavier isotope vibrates more slowly, and its lines in the infrared move. The lines of deuterium in @exr:deuterium-line are another example.
 
 ## Where it goes
 
-The next sections of this chapter take collisions to two dimensions and to real bodies: the scattering angle, the gravity assist and the DART impact. Chapter 9 adds the angular momentum, the second quantity that a collision with no external torque keeps; a ball that hits a bat off centre also starts to spin. Chapter 12 uses the reduced mass again. Two bodies that attract each other move like one body of mass $\mu$ about a fixed centre, and Kepler's third law gets the sum of the masses. Volume M3, on analytical mechanics, reduces the problem of two bodies in the same way with a Lagrangian. Volume T3, on kinetic theory, treats a gas as a large number of elastic collisions between molecules, and finds its pressure, its viscosity and its conduction of heat from them. In particle physics the energy that a collision can use is the energy in the centre-of-mass frame, which is the reason why colliders send two beams against each other.
+The scattering angle of @sec:collisions-in-2d is the main tool of nuclear and particle physics. The way the angles of the outgoing particles depend on the impact parameter tells the force between them, as the alpha particles of Geiger and Marsden showed. The path of a probe in a gravity assist (@sec:real-collisions) is a hyperbola, one of the orbits of Chapter 12. Chapter 9 adds the angular momentum, the second quantity that a collision with no external torque keeps; a ball that hits a bat off centre also starts to spin. Chapter 12 uses the reduced mass again. Two bodies that attract each other move like one body of mass $\mu$ about a fixed centre, and Kepler's third law gets the sum of the masses. Volume M3, on analytical mechanics, reduces the problem of two bodies in the same way with a Lagrangian. Volume T3, on kinetic theory, treats a gas as a large number of elastic collisions between molecules, and finds its pressure, its viscosity and its conduction of heat from them. In particle physics the energy that a collision can use is the energy in the centre-of-mass frame, which is the reason why colliders send two beams against each other.
 
 ## Other books
 

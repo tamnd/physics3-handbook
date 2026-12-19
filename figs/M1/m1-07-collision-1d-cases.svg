@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.53pt" height="178.12pt" viewBox="0 0 371.53 178.12">
 <!-- figure m1-07-collision-1d-cases from figs/M1/m1-07-collision-1d-cases.py, function cases; fig:collision-1d-cases -->
-<metadata id="m3-figure">{"name": "m1-07-collision-1d-cases", "source": "figs/M1/m1-07-collision-1d-cases.py", "function": "cases", "labels": ["fig:collision-1d-cases"], "sha256": "9c07677f9cb7ab852690bb9264ad7a0d16a826ec5bae53b8a93621b366f1ef6a", "alt": "Three rows of two carts on a track, before and after a collision. Before, in each row, cart A moves right at 2.0 metres per second and cart B is at rest. After: (a) with springs, A stops and B moves at 2.0; (b) with rubber, A moves at 0.5 and B at 1.5; (c) with clay, both move together at 1.0. Bars on the right show the momentum after, the same in all three rows, and the kinetic energy after, 2.0, 1.25 and 1.0 joules."}</metadata>
+<metadata id="m3-figure">{"name": "m1-07-collision-1d-cases", "source": "figs/M1/m1-07-collision-1d-cases.py", "function": "cases", "labels": ["fig:collision-1d-cases"], "sha256": "bee43b20217e5b7ef6cb0d7d4e89f77e2d1c570d5d7b26a0791cd7e77954c041", "alt": "Three rows of two carts on a track, before and after a collision. Before, in each row, cart A moves right at 2.0 metres per second and cart B is at rest. After: (a) with springs, A stops and B moves at 2.0; (b) with rubber, A moves at 0.5 and B at 1.5; (c) with clay, both move together at 1.0. Bars on the right show the momentum after, the same in all three rows, and the kinetic energy after, 2.0, 1.25 and 1.0 joules."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -2,7 +2,7 @@
 title: Problems
 ---
 
-Take $G = 6.674 \times 10^{-11}\ \mathrm{N\,m^2/kg^2}$, $GM_\odot = 1.327 \times 10^{20}\ \mathrm{m^3/s^2}$, $GM_\oplus = 3.986 \times 10^{14}\ \mathrm{m^3/s^2}$, $R_\oplus = 6371\ \mathrm{km}$ and $1\ \mathrm{au} = 1.496 \times 10^{11}\ \mathrm{m}$, unless a problem says otherwise. Treat the central body as fixed, as in @mod:kepler-problem.
+Take $G = \const[4]{G}$, $GM_\odot = \const[4]{GM_sun}$, $GM_\oplus = \const[4]{GM_E}$, $R_\oplus = 6371\ \mathrm{km}$ and $1\ \mathrm{au} = \const[4]{au}$, unless a problem says otherwise. Treat the central body as fixed, as in @mod:kepler-problem.
 
 ## Kepler's laws
 
@@ -33,7 +33,7 @@ A free body and a point $O$ off its path, for @exr:free-body-areas. The dots are
 :::
 
 ::: exercise exr:earth-areal-rate {level=1 kind=estimation}
-Treat the orbit of the Earth as a circle of radius $1.496 \times 10^{11}\ \mathrm{m}$ that the Earth goes around in 365.26 d. (a) Estimate the area that the line from the Sun to the Earth sweeps each second. (b) Check your value with $\tfrac12 rv$ and the orbital speed $29.78\ \mathrm{km/s}$. (c) Find the angular momentum of the Earth about the Sun, with $m = 5.97 \times 10^{24}\ \mathrm{kg}$.
+Treat the orbit of the Earth as a circle of radius $\const[4]{au}$ that the Earth goes around in 365.26 d. (a) Estimate the area that the line from the Sun to the Earth sweeps each second. (b) Check your value with $\tfrac12 rv$ and the orbital speed $29.78\ \mathrm{km/s}$. (c) Find the angular momentum of the Earth about the Sun, with $m = 5.97 \times 10^{24}\ \mathrm{kg}$.
 :::
 
 ## The effective potential
@@ -53,7 +53,7 @@ The effective potential of a body on a spring, for @exr:spring-orbit. The dashed
 ## The shape of the orbit
 
 ::: exercise exr:conic-force-law {level=2 kind=derivation}
-This is the inverse problem that Newton solved. A body moves on the conic $r = p/(1 + e\cos\theta)$ under a central force from the focus, with the angular momentum $L$. Use the Binet equation for a general force from @sec:binet, $u'' + u = -m f(1/u)/(L^2u^2)$, to find $f(r)$. Does your answer depend on $e$?
+This is the inverse problem that Newton solved. A body moves on the conic $r = p/(1 + e\cos\theta)$ under a central force from the focus, with the angular momentum $L$. Use the Binet equation for a general force from @sec:binet, $u'' + u = -m F(1/u)/(L^2u^2)$, to find $F(r)$. Does your answer depend on $e$?
 :::
 
 ::: exercise exr:eccentricity-vector-satellite {level=2 kind=context}
@@ -64,14 +64,48 @@ A tracking station gives a satellite the position $\mathbf{r} = (7000, 0)\ \math
 A spacecraft passes a planet on a hyperbola with $e = 1.5$, as in @fig:exr-hyperbola-turn. (a) Far from the planet $r$ goes to infinity. Use @eq:orbit to find the angle $\theta_\infty$ of the asymptotes, measured from the periapsis. (b) Show that the planet turns the direction of motion by $\delta = 2\arcsin(1/e)$, and find $\delta$. (c) Which eccentricity gives a turn of 90°?
 :::
 
-::: figure fig:exr-hyperbola-turn {fig=m1-12-exr-hyperbola-turn width=0.5 alt="One branch of a hyperbola that bends around a focus F on its right. Two dashed straight lines, the asymptotes, cross at a point to the right of F. The body comes in from the lower left along one asymptote and leaves toward the upper left along the other. An angle mark delta at the crossing shows how far the direction of motion turns."}
+::: figure fig:exr-hyperbola-turn {fig=m1-12-exr-hyperbola-turn width=0.5 alt="One branch of a hyperbola that opens to the left and bends around a focus F inside it. Two dashed straight lines, the asymptotes, cross at a point to the right of F. The body comes in from the lower left along one asymptote and leaves toward the upper left along the other. An angle mark delta at the crossing shows how far the direction of motion turns."}
 A flyby on a hyperbola with $e = 1.5$, for @exr:hyperbola-turn. The planet is at the focus $F$. The direction of motion turns by the angle $\delta$ between the asymptotes.
 :::
 
 ::: exercise exr:circle-through-centre {level=3 kind=derivation}
-A body moves on a circle of radius $R$ that passes through the centre of force $O$, as in @fig:exr-circle-through-centre. This is Proposition 7 of Book 1 of the *Principia*. (a) Use the right angle at $P$ to show that $r = 2R\cos\theta$, with $\theta$ measured from the diameter $OD$. (b) Find the central force $f(r)$ with the Binet equation for a general force. (c) Find the speed as a function of $r$. What happens as the body comes near $O$?
+A body moves on a circle of radius $R$ that passes through the centre of force $O$, as in @fig:exr-circle-through-centre. This is Proposition 7 of Book 1 of the *Principia*. (a) Use the right angle at $P$ to show that $r = 2R\cos\theta$, with $\theta$ measured from the diameter $OD$. (b) Find the central force $F(r)$ with the Binet equation for a general force. (c) Find the speed as a function of $r$. What happens as the body comes near $O$?
 :::
 
 ::: figure fig:exr-circle-through-centre {fig=m1-12-exr-circle-through-centre width=0.5 alt="A circle that passes through the point O on its left. Its centre C and the far point D lie on the diameter through O. A body P on the upper part of the circle is joined to O by a line of length r, at the angle theta to the diameter; the line from P to D meets OP at a right angle."}
 A circular orbit through the centre of force, for @exr:circle-through-centre. The angle at $P$ in the triangle $OPD$ is a right angle, because $OD$ is a diameter.
+:::
+
+## Two bodies and the third law
+
+::: exercise exr:phobos-mars {level=1 kind=data source=horizons2026}
+Phobos, the inner moon of Mars, moves on a nearly circular orbit with $a = 9379\ \mathrm{km}$ and the period $27\,576\ \mathrm{s}$ [@horizons2026]. (a) Find $GM$ of Mars and the mass of Mars. The mass of Phobos is less than $10^{-7}$ of the mass of Mars, so leave it out. (b) Mars turns once in $88\,643\ \mathrm{s}$. Find the radius of the orbit on which a moon would stay above one point of the equator of Mars. (c) Is Phobos inside or outside that orbit? In which direction does it cross the sky of Mars?
+:::
+
+::: exercise exr:binary-speeds {level=2 kind=computation}
+The two stars of a double star move on circles around their centre of mass, as in @fig:exr-binary-star. We see the orbits edge on, and the Doppler shift of the light gives the speeds: $80\ \mathrm{km/s}$ for star 1 and $120\ \mathrm{km/s}$ for star 2. The period is $4.00\ \mathrm{d}$. (a) Find the radii of the two circles and the distance between the stars. (b) Find the total mass in units of the mass of the Sun. (c) Find the mass of each star. Which star is the heavier one?
+:::
+
+::: figure fig:exr-binary-star {fig=m1-12-exr-binary-star width=0.5 alt="Two circles around a common centre C, a smaller one and a larger one. A large dot, star 1, sits on the small circle and a smaller dot, star 2, on the large circle, on the opposite side of C along one straight line. Arrows at the stars show their velocities, in opposite directions, the one of star 2 longer."}
+The double star of @exr:binary-speeds, seen from above, to scale. The two stars stay on opposite sides of the centre of mass $C$, on one line through it, and go around in the same period.
+:::
+
+## Orbital energy and satellites
+
+::: exercise exr:reboost {level=2 kind=computation}
+The station of @ex:iss-orbit is on a nearly circular orbit with $a = 6795\ \mathrm{km}$. A Hohmann transfer raises it to a circle $2\ \mathrm{km}$ higher. (a) Find the two burns with @eq:hohmann, and their sum. (b) Show that for a small rise $\delta r$ each burn is about $v\,\delta r/(4r)$, where $v$ is the circular speed. Compare the sum with the rule of @sec:iss, $0.56\ \mathrm{m/s}$ for each kilometre.
+:::
+
+::: exercise exr:drag-speeds-up {level=3 kind=derivation}
+A satellite of mass $m$ moves on a nearly circular orbit of radius $r$. The air drags on it with a small force $F$ against its motion, so that $r$ falls slowly and the orbit stays nearly a circle. (a) Use $E = -GMm/(2r)$ and the power $-Fv$ of the drag to find $\mathrm{d}r/\mathrm{d}t$. (b) Show that the speed grows at the rate $\mathrm{d}v/\mathrm{d}t = F/m$, although the drag pushes against the motion. (c) Explain the gain: find the part of gravity along the motion on the slow inward spiral. (d) Suppose that the station of @ex:iss-orbit loses $60\ \mathrm{m}$ of height a day. Find $F/m$ and the gain of speed in a day.
+:::
+
+## The labs
+
+::: exercise exr:mars-lab-speeds {level=2 kind=data source=horizons2026}
+Take the result of @lab:mars-orbit, $a = 1.523\,69\ \mathrm{au}$ and $e = 0.093\,40 \pm 0.000\,04$. (a) Find the distances of the perihelion and the aphelion. (b) Find the speeds of Mars at these two points with @eq:vis-viva. (c) Check that the ratio of the two speeds is the one that the law of areas predicts. (d) How large is the uncertainty of the speed at the perihelion that comes from the uncertainty of $e$?
+:::
+
+::: exercise exr:pendulum-lab-areas {level=2 kind=data}
+The sample record of @lab:spherical-pendulum has four loops. (a) Show that the path $x = A\cos\omega t$, $y = B\sin\omega t$ sweeps area about $O$ at the constant rate $\tfrac12 AB\omega$, so that each tenth of a period sweeps $\pi AB/10$. (b) Compare this with the areas of the record, for all four loops. (c) If the force on the bottle fell as $1/r^2$, the rest point would be at a focus of the path. How far from the centre would it be for each loop?
 :::

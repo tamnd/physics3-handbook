@@ -16,11 +16,11 @@ A thrown ball is not exactly a projectile. The air pushes on it, the Earth turns
 The model makes four assumptions.
 
 1. The body is a point. Its spin and its size do not change its path.
-2. The size of $\mathbf{g}$ is constant. Over a rise of $h = 10$ m, $g$ changes by the fraction $2h/R_\oplus \approx 3 \times 10^{-6}$, where $R_\oplus = 6371$ km is the radius of the Earth (Chapter 11).
-3. The direction of $\mathbf{g}$ is constant. It points to the centre of the Earth, so it turns by 1° for each 111 km of horizontal travel.
+2. The size of $\mathbf{g}$ is constant. Over a rise of $h = \qty{10}{m}$, $g$ changes by the fraction $2h/R_\oplus \approx 3 \times 10^{-6}$, where $R_\oplus = \qty{6371}{km}$ is the radius of the Earth (Chapter 11).
+3. The direction of $\mathbf{g}$ is constant. It points to the centre of the Earth, so it turns by 1° for each $\qty{111}{km}$ of horizontal travel.
 4. The air does nothing. This holds when the speed is small next to the terminal speed of the body (@sec:projectiles-in-air). For a marble thrown at a few metres per second it holds to about 1 percent. For a table tennis ball it fails after a few metres.
 
-The turning of the Earth adds an acceleration of at most $2\Omega v$, with $\Omega = 7.3 \times 10^{-5}$ rad/s. For a ball at 10 m/s this is $1.5 \times 10^{-3}$ m/s², about $1.5 \times 10^{-4}$ of $g$ (Chapter 13). We ignore it.
+The turning of the Earth adds an acceleration of at most $2\Omega v$, with $\Omega = \qty{7.3e-5}{rad/s}$. For a ball at $\qty{10}{m/s}$ this is $\qty{1.5e-3}{m/s^2}$, about $1.5 \times 10^{-4}$ of $g$ (Chapter 13). We ignore it.
 :::
 
 ::: lean mod:projectile
@@ -38,10 +38,10 @@ $$ v_x(t) = v_0\cos\theta, \qquad v_y(t) = v_0\sin\theta - g t. $$ {#eq:projecti
 In vector form, $\mathbf{r}(t) = \mathbf{v}_0 t + \tfrac12\mathbf{g}t^2$. The horizontal motion does not depend on the vertical one: $x(t)$ has no $g$ in it, and $y(t)$ has no $\cos\theta$. @fig:projectile-components shows this with two shadows of the motion. The shadow on the floor moves at a constant speed. The shadow on a wall moves as a ball thrown straight up.
 
 ::: figure fig:projectile-components {fig=m1-02-projectile-components width=0.9}
-A ball thrown at 12 m/s at 55°, with a dot every 0.2 s. The shadow of the ball on the $x$ axis moves the same distance in each step. The shadow on the $y$ axis slows down, stops at the top and comes back, as a ball thrown straight up at $v_0\sin\theta$.
+A ball thrown at $\qty{12}{m/s}$ at 55°, with a dot every $\qty{0.2}{s}$. The shadow of the ball on the $x$ axis moves the same distance in each step. The shadow on the $y$ axis slows down, stops at the top and comes back, as a ball thrown straight up at $v_0\sin\theta$.
 :::
 
-Now we can answer the Predict question of the opening. A ball thrown horizontally has $\theta = 0$, so $y(t) = -\tfrac12 g t^2$, and this does not contain $v_0$. From a table 0.80 m high the ball reaches the floor after $t = \sqrt{2 \times 0.80\ \mathrm{m}/g} = 0.40$ s, at any horizontal speed. At 4.0 m/s it goes $x = 4.0\ \mathrm{m/s} \times 0.404\ \mathrm{s} = 1.6$ m, twice as far as at 2.0 m/s and in the same time.
+Now we can answer the Predict question of the opening. A ball thrown horizontally has $\theta = 0$, so $y(t) = -\tfrac12 g t^2$, and this does not contain $v_0$. From a table $\qty{0.80}{m}$ high the ball reaches the floor after $t = \sqrt{2 \times \qty{0.80}{m}/g} = \qty{0.40}{s}$, at any horizontal speed. At $\qty{4.0}{m/s}$ it goes $x = \qty{4.0}{m/s} \times \qty{0.404}{s} = \qty{1.6}{m}$, twice as far as at $\qty{2.0}{m/s}$ and in the same time.
 
 ## The path is a parabola
 
@@ -49,10 +49,10 @@ Eliminate $t$ from @eq:projectile-position. For $\cos\theta \neq 0$, $t = x/(v_0
 
 $$ y = x\tan\theta - \frac{g}{2v_0^2\cos^2\theta}\,x^2. $$ {#eq:projectile-path}
 
-This is a parabola that opens downward, with a vertical axis. @fig:projectile-parabola shows three paths at 20 m/s. In the online book you can move the launch angle and read the range.
+This is a parabola that opens downward, with a vertical axis. @fig:projectile-parabola shows three paths at $\qty{20}{m/s}$. In the online book you can move the launch angle and read the range.
 
 ::: figure fig:projectile-parabola {fig=m1-02-projectile-parabola interactive=projectile width=0.9}
-Paths at 20 m/s in vacuum at 30°, 45° and 60°. The path at 45° goes furthest, 40.8 m. The paths at 30° and 60° land at the same point, 35.3 m away, but the path at 60° rises three times as high.
+Paths at $\qty{20}{m/s}$ in vacuum at 30°, 45° and 60°. The path at 45° goes furthest, $\qty{40.8}{m}$. The paths at 30° and 60° land at the same point, $\qty{35.3}{m}$ away, but the path at 60° rises three times as high.
 :::
 
 The **range** of a projectile is the horizontal distance from its launch point to the point where it comes back to the level of the launch. With the height and the time of flight it follows from @eq:projectile-position.
@@ -76,15 +76,15 @@ The range in units of $v_0^2/g$ against the launch angle: $R/(v_0^2/g) = \sin 2\
 :::
 
 ::: figure fig:same-range-pairs {fig=m1-02-same-range-pairs width=0.85}
-Paths at 15 m/s. The paths at 20° and 70° land at the same point, 14.7 m away; the paths at 35° and 55° land at 21.6 m. The pairs add up to 90°.
+Paths at $\qty{15}{m/s}$. The paths at 20° and 70° land at the same point, $\qty{14.7}{m}$ away; the paths at 35° and 55° land at $\qty{21.6}{m}$. The pairs add up to 90°.
 :::
 
 ::: example ex:football-range (The range of a kicked football)
-A football leaves the ground at 25 m/s at 35° above the horizontal. Ignore the air. How far does it go, how long is it in the air, and how high does it rise?
+A football leaves the ground at $\qty{25}{m/s}$ at 35° above the horizontal. Ignore the air. How far does it go, how long is it in the air, and how high does it rise?
 
-First estimate. The largest range is $v_0^2/g \approx 625/10$ m $\approx 60$ m, and 35° is not far from 45°, so expect a little less than 60 m. Now @eq:projectile-range gives the range $R = (25\ \mathrm{m/s})^2 \sin 70^\circ/(9.81\ \mathrm{m/s^2}) = 59.9$ m and the time of flight $t_\text{f} = 2 \times 25\ \mathrm{m/s} \times \sin 35^\circ/(9.81\ \mathrm{m/s^2}) = 2.92$ s. The greatest height is $y_\text{max} = (25\ \mathrm{m/s} \times \sin 35^\circ)^2/(2 \times 9.81\ \mathrm{m/s^2}) = 10.5$ m.
+First estimate. The largest range is $v_0^2/g \approx (\qty{25}{m/s})^2/(\qty{10}{m/s^2}) \approx \qty{60}{m}$, and 35° is not far from 45°, so expect a little less than $\qty{60}{m}$. Now @eq:projectile-range gives the range $R = (\qty{25}{m/s})^2 \sin 70^\circ/(\const{g}) = \qty{59.9}{m}$ and the time of flight $t_\text{f} = 2 \times \qty{25}{m/s} \times \sin 35^\circ/(\const{g}) = \qty{2.92}{s}$. The greatest height is $y_\text{max} = (\qty{25}{m/s} \times \sin 35^\circ)^2/(2 \times \const{g}) = \qty{10.5}{m}$.
 
-Is the model good here? The model of @sec:projectiles-in-air gives a football a terminal speed of about 19 m/s, below the launch speed. At 25 m/s the drag of the air is then about $(25/19)^2 \approx 1.7$ times the weight of the ball. So the air is far from negligible, and a real kick at this speed lands well short of 60 m. The model gives an upper bound, not a prediction to 1 percent.
+Is the model good here? The model of @sec:projectiles-in-air gives a football a terminal speed of about $\qty{19}{m/s}$, below the launch speed. At $\qty{25}{m/s}$ the drag of the air is then about $(25/19)^2 \approx 1.7$ times the weight of the ball. So the air is far from negligible, and a real kick at this speed lands well short of $\qty{60}{m}$. The model gives an upper bound, not a prediction to 1 percent.
 :::
 
 ## Hitting a target {#sec:hitting-a-target}
@@ -96,15 +96,15 @@ $$ \frac{gx^2}{2v_0^2}\tan^2\theta - x\tan\theta + \left(y + \frac{gx^2}{2v_0^2}
 A quadratic has two real roots, one double root, or none. So there are two angles that hit the target, or one, or none.
 
 ::: example ex:target-angle (The angle to hit a target)
-You throw a ball at 15 m/s at a target 12 m away and 5.0 m up. At what angle must you throw?
+You throw a ball at $\qty{15}{m/s}$ at a target $\qty{12}{m}$ away and $\qty{5.0}{m}$ up. At what angle must you throw?
 
-The coefficient is $gx^2/(2v_0^2) = 9.81 \times 144/(2 \times 225)$ m $= 3.139$ m. With lengths in metres, @eq:aim-quadratic is $3.139\tan^2\theta - 12\tan\theta + 8.139 = 0$. The quadratic formula gives $\tan\theta = (12 \pm \sqrt{144 - 4 \times 3.139 \times 8.139})/(2 \times 3.139) = (12 \pm 6.465)/6.278$.
+The coefficient is $gx^2/(2v_0^2) = \const{g} \times (\qty{12}{m})^2/(2 \times (\qty{15}{m/s})^2) = \qty{3.139}{m}$. With lengths in metres, @eq:aim-quadratic is $3.139\tan^2\theta - 12\tan\theta + 8.139 = 0$. The quadratic formula gives $\tan\theta = (12 \pm \sqrt{144 - 4 \times 3.139 \times 8.139})/(2 \times 3.139) = (12 \pm 6.465)/6.278$.
 
-The roots are $\tan\theta = 2.941$ and $\tan\theta = 0.8816$, so $\theta = 71.2^\circ$ or $\theta = 41.4^\circ$. @fig:target-two-angles shows the two paths. The low path takes $t = x/(v_0\cos\theta) = \qty{12}{m}/(\qty{15}{m/s} \times \cos 41.4^\circ) = \qty{1.07}{s}$ and arrives a little after its highest point. The high path takes 2.49 s and comes down steeply onto the target. A player who must beat a defender chooses the low path; a player who must clear a wall chooses the high one.
+The roots are $\tan\theta = 2.941$ and $\tan\theta = 0.8816$, so $\theta = 71.2^\circ$ or $\theta = 41.4^\circ$. @fig:target-two-angles shows the two paths. The low path takes $t = x/(v_0\cos\theta) = \qty{12}{m}/(\qty{15}{m/s} \times \cos 41.4^\circ) = \qty{1.07}{s}$ and arrives a little after its highest point. The high path takes $\qty{2.49}{s}$ and comes down steeply onto the target. A player who must beat a defender chooses the low path; a player who must clear a wall chooses the high one.
 :::
 
 ::: figure fig:target-two-angles {fig=m1-02-target-two-angles width=0.6}
-The two paths of @ex:target-angle, at 41.4° and 71.2°, that reach the target $T$ 12 m away and 5.0 m up at 15 m/s.
+The two paths of @ex:target-angle, at 41.4° and 71.2°, that reach the target $T$ $\qty{12}{m}$ away and $\qty{5.0}{m}$ up at $\qty{15}{m/s}$.
 :::
 
 ## Launch from a height {#sec:launch-from-height}
@@ -112,15 +112,15 @@ The two paths of @ex:target-angle, at 41.4° and 71.2°, that reach the target $
 @eq:projectile-range holds only when the body lands at the height of the launch. A ball that leaves a table lands lower, and it stays in the air longer. We then go back to @eq:projectile-position and set $y$ equal to the height of the landing point.
 
 ::: example ex:ball-off-table (A ball that rolls off a table)
-A ball rolls off a table 0.90 m high at 1.6 m/s. Where does it land, and with what velocity?
+A ball rolls off a table $\qty{0.90}{m}$ high at $\qty{1.6}{m/s}$. Where does it land, and with what velocity?
 
-Put the origin at the edge of the table. The ball leaves horizontally, so $\theta = 0$, and it lands at $y = -0.90$ m. From $-0.90\ \mathrm{m} = -\tfrac12 g t^2$, the time of the fall is $t = \sqrt{2 \times 0.90\ \mathrm{m}/(9.81\ \mathrm{m/s^2})} = 0.428$ s, and the ball lands at $x = 1.6\ \mathrm{m/s} \times 0.428\ \mathrm{s} = 0.685$ m.
+Put the origin at the edge of the table. The ball leaves horizontally, so $\theta = 0$, and it lands at $y = \qty{-0.90}{m}$. From $\qty{-0.90}{m} = -\tfrac12 g t^2$, the time of the fall is $t = \sqrt{2 \times \qty{0.90}{m}/(\const{g})} = \qty{0.428}{s}$, and the ball lands at $x = \qty{1.6}{m/s} \times \qty{0.428}{s} = \qty{0.685}{m}$.
 
-At the floor $v_x = 1.6$ m/s and $v_y = -gt = -\qty{9.81}{m/s^2} \times \qty{0.428}{s} = \qty{-4.20}{m/s}$. The speed is $\sqrt{1.6^2 + 4.20^2}$ m/s $= 4.50$ m/s, and the velocity points $\arctan(4.20/1.6) = 69^\circ$ below the horizontal, as in @fig:launch-from-height. The velocity is tangent to the path, as @sec:velocity-and-acceleration-vectors says, and the path is steep at the floor.
+At the floor $v_x = \qty{1.6}{m/s}$ and $v_y = -gt = -\const{g} \times \qty{0.428}{s} = \qty{-4.20}{m/s}$. The speed is $v = \sqrt{v_x^2 + v_y^2} = \qty{4.5}{m/s}$, and the velocity points $\arctan(4.20/1.6) = 69^\circ$ below the horizontal, as in @fig:launch-from-height. The velocity is tangent to the path, as @sec:velocity-and-acceleration-vectors says, and the path is steep at the floor.
 :::
 
 ::: figure fig:launch-from-height {fig=m1-02-launch-from-height width=0.55}
-The ball of @ex:ball-off-table, to scale. It lands 0.685 m from the table, 0.428 s after it leaves the edge, with its velocity at 69° below the horizontal.
+The ball of @ex:ball-off-table, to scale. It lands $\qty{0.685}{m}$ from the table, $\qty{0.428}{s}$ after it leaves the edge, with its velocity at 69° below the horizontal.
 :::
 
 ## The envelope of all paths {#sec:envelope}
@@ -129,15 +129,15 @@ Fix the speed $v_0$ and change the angle. Which points can the projectile reach?
 
 $$ x^2 - 4\,\frac{gx^2}{2v_0^2}\left(y + \frac{gx^2}{2v_0^2}\right) \geq 0 \quad\Longleftrightarrow\quad y \leq \frac{v_0^2}{2g} - \frac{g}{2v_0^2}\,x^2. $$ {#eq:safety-envelope}
 
-The curve where equality holds is a parabola, the envelope of the paths, also called the parabola of safety. @fig:safety-envelope shows it for 10 m/s. Each path touches it at one point, where the two roots of @eq:aim-quadratic become one. Its top is at $v_0^2/(2g) = 5.10$ m, the height of a ball thrown straight up, and it meets the ground at $v_0^2/g = 10.2$ m, the largest range. A spectator outside this parabola is safe from a ball thrown at 10 m/s, at any angle. The same reasoning gives the zone that fragments of a firework can reach, and @exr:envelope asks you to find the focus of the parabola.
+The curve where equality holds is a parabola, the envelope of the paths, also called the parabola of safety. @fig:safety-envelope shows it for $\qty{10}{m/s}$. Each path touches it at one point, where the two roots of @eq:aim-quadratic become one. Its top is at $v_0^2/(2g) = \qty{5.10}{m}$, the height of a ball thrown straight up, and it meets the ground at $v_0^2/g = \qty{10.2}{m}$, the largest range. A spectator outside this parabola is safe from a ball thrown at $\qty{10}{m/s}$, at any angle. The same reasoning gives the zone that fragments of a firework can reach, and @exr:envelope asks you to find the focus of the parabola.
 
 ::: figure fig:safety-envelope {fig=m1-02-safety-envelope width=0.85}
-Paths at 10 m/s from one point, at angles from 10° to 85° in steps of 5°, with their envelope (dashed), the parabola of safety. No path crosses it.
+Paths at $\qty{10}{m/s}$ from one point, at angles from 10° to 85° in steps of 5°, with their envelope (dashed), the parabola of safety. No path crosses it.
 :::
 
 ## Galileo's test {#sec:galileo-folio}
 
-Galileo had no clock that could time a fall of 0.4 s to 1 percent. He found the parabola by another route. One page of his notes on motion is folio 116v of the manuscript Ms. Gal. 72 in Florence. On it he rolled a ball down an inclined plane from a measured height $h$ and let it run onto a table. He then measured the distance $d$ from the foot of the table to the point where the ball landed [@drake1973; @naylor1976]. His unit was the punto, about 0.94 mm. Drake reads the height of the table as 828 punti, about 0.78 m. The page has no date; Drake places it near 1608.
+Galileo had no clock that could time a fall of $\qty{0.4}{s}$ to 1 percent. He found the parabola by another route. One page of his notes on motion is folio 116v of the manuscript Ms. Gal. 72 in Florence. On it he rolled a ball down an inclined plane from a measured height $h$ and let it run onto a table. He then measured the distance $d$ from the foot of the table to the point where the ball landed [@drake1973; @naylor1976]. His unit was the punto, about $\qty{0.94}{mm}$. Drake reads the height of the table as 828 punti, about $\qty{0.78}{m}$. The page has no date; Drake places it near 1608.
 
 | $h$ (punti) | 300 | 600 | 800 | 828 | 1000 |
 | --- | --- | --- | --- | --- | --- |
@@ -145,6 +145,7 @@ Galileo had no clock that could time a fall of 0.4 s to 1 percent. He found the 
 
 @fig:galileo-folio-116v draws the five paths to scale from these numbers. Our model makes a prediction. A ball that starts from rest and descends the height $h$ leaves the table at a speed $v$ that grows as $\sqrt{h}$ (Chapter 6 shows why). By @ex:ball-off-table it falls the height $H$ of the table in the time $\sqrt{2H/g}$, the same for every $h$. So $d = v\sqrt{2H/g}$, and $d$ is proportional to $\sqrt{h}$:
 
+<!-- phb:allow U003 A is the constant of the fit here, in m^(1/2), not the area of the M1 notation -->
 $$ d = A\sqrt{h}. $$ {#eq:galileo-model}
 
 ::: figure fig:galileo-folio-116v {fig=m1-02-galileo-folio-116v width=0.9}
@@ -178,13 +179,13 @@ Marbles on a floor make people slip: count your marbles before and after, and pi
 
 Do these steps:
 
-1. Build the track as in @fig:marble-track-setup. The last 5 cm of the ruler must lie flat on the table and end at its edge, so that the marble leaves horizontally. Measure the table height $H$ from the floor to the top of the track at the edge.
+1. Build the track as in @fig:marble-track-setup. The last $\qty{5}{cm}$ of the ruler must lie flat on the table and end at its edge, so that the marble leaves horizontally. Measure the table height $H$ from the floor to the top of the track at the edge.
 2. Hang the plumb line from the edge, and mark the point under it on the paper.
-3. Release the marble from rest at $h = 5$ cm above the table. Do not push it. Mark the landing point. Repeat five times at the same $h$.
-4. Repeat for $h = 10$, 15, 20 and 25 cm.
+3. Release the marble from rest at $h = \qty{5}{cm}$ above the table. Do not push it. Mark the landing point. Repeat five times at the same $h$.
+4. Repeat for $h = 10$, 15, 20 and $\qty{25}{cm}$.
 5. For one value of $h$, film the edge at a high frame rate with a ruler in view, and find the launch speed from the frames. Compare it with $d/\sqrt{2H/g}$.
 
-For each $h$, take the mean of the five values of $d$ and its standard uncertainty, the standard deviation divided by $\sqrt{5}$. Plot $d$ against $\sqrt{h}$ with error bars, as in @fig:galileo-fit. Fit a line through the origin and find $A$ with its uncertainty. For $H = 0.75$ m and $h = 10$ cm the rolling model gives $d = 2\sqrt{5 \times 0.10 \times 0.75/7}$ m $= 0.46$ m. Expect $A$ a few percent below $2\sqrt{5H/7}$, as Galileo found.
+For each $h$, take the mean of the five values of $d$ and its standard uncertainty, the standard deviation divided by $\sqrt{5}$. Plot $d$ against $\sqrt{h}$ with error bars, as in @fig:galileo-fit. Fit a line through the origin and find $A$ with its uncertainty. For $H = \qty{0.75}{m}$ and $h = \qty{10}{cm}$ the rolling model gives $d = 2\sqrt{5hH/7} = \qty{0.46}{m}$. Expect $A$ a few percent below $2\sqrt{5H/7}$, as Galileo found.
 
 Then answer these questions. Are your residuals random, or do they grow with $h$? Is your shortfall from the rolling model larger or smaller than Galileo's 3 percent? What does a steel ball give against a glass marble of the same size?
 :::
@@ -194,7 +195,7 @@ Do not use $R = v_0^2\sin 2\theta/g$ for every projectile. It needs a launch and
 :::
 
 ::: check chk:projectiles
-1. A stone is thrown at 20 m/s at 30° above the horizontal from level ground. Find its time of flight and its range. At what other angle does it have the same range?
-2. Two balls leave a table at the same instant: one is dropped, one is thrown horizontally at 3.0 m/s. Which one reaches the floor first?
-3. At the top of its path, what are the velocity and the acceleration of a projectile launched at 10 m/s at 60°?
+1. A stone is thrown at $\qty{20}{m/s}$ at 30° above the horizontal from level ground. Find its time of flight and its range. At what other angle does it have the same range?
+2. Two balls leave a table at the same instant: one is dropped, one is thrown horizontally at $\qty{3.0}{m/s}$. Which one reaches the floor first?
+3. At the top of its path, what are the velocity and the acceleration of a projectile launched at $\qty{10}{m/s}$ at 60°?
 :::

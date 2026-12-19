@@ -1,13 +1,13 @@
 ---
 title: Chuyển động trong hai và ba chiều
 source: content/M1-mechanics/02-motion-in-space/index.md
-source_hash: "fe1c3af9"
+source_hash: "690e2473"
 translator: agent:m1ch02
 reviewed_by: ""
 ---
 
 ::: figure fig:opening-two-balls {fig=m1-02-opening-two-balls width=1}
-Hai quả bóng rời mặt bàn cao 0,80 m cùng một lúc, trong các khung hình cách nhau 0,05 s. Quả bóng bên phải được ném ngang với 2,0 m/s; quả bóng bên trái được thả rơi. Trong mọi khung hình, hai quả bóng ở cùng độ cao, và chúng chạm sàn cùng lúc sau 0,40 s.
+Hai quả bóng rời mặt bàn cao $\qty{0.80}{m}$ cùng một lúc, trong các khung hình cách nhau $\qty{0.05}{s}$. Quả bóng bên phải được ném ngang với $\qty{2.0}{m/s}$; quả bóng bên trái được thả rơi. Trong mọi khung hình, hai quả bóng ở cùng độ cao, và chúng chạm sàn cùng lúc sau $\qty{0.40}{s}$.
 :::
 
 Cho một quả bóng lăn khỏi mép bàn, nó chạm sàn cách chân bàn một khoảng. Đẩy nó mạnh hơn, nó chạm sàn xa hơn. Chính xác thì nó chạm sàn ở đâu? Một đoạn phim quay cú ném với 20 khung hình mỗi giây, có một lưới ô phía sau quả bóng, cho câu trả lời trên @fig:opening-two-balls. Hãy xem từng hàng một. Quả bóng được ném đi sang phải cùng một đoạn trong mỗi khung hình. Nó cũng rơi, và nó rơi đúng như một quả bóng mà ta thả rơi cùng lúc từ cùng độ cao. Hai chuyển động không ảnh hưởng đến nhau.
@@ -29,12 +29,12 @@ Sau chương này, bạn có thể:
 Các câu hỏi này kiểm tra những gì chương này dùng. Nếu một câu khó, hãy đọc chỗ được nêu tên trước khi đi tiếp.
 
 ::: check chk:ready-motion-in-space
-1. Một mũi tên dài 5,0 m hợp với trục $x$ một góc 37°. Tìm hai thành phần của nó với hai chữ số có nghĩa (S15, Chương 1).
-2. Điểm $A$ ở $(1;\ 2;\ 2)$ m và điểm $B$ ở $(4;\ 6;\ 2)$ m. Tìm vectơ từ $A$ đến $B$ và độ dài của nó (math3:S23, Chương 2).
+1. Một mũi tên dài $\qty{5.0}{m}$ hợp với trục $x$ một góc 37°. Tìm hai thành phần của nó với hai chữ số có nghĩa (S15, Chương 1).
+2. Điểm $A$ ở $(1;\ 2;\ 2)\ \mathrm{m}$ và điểm $B$ ở $(4;\ 6;\ 2)\ \mathrm{m}$. Tìm vectơ từ $A$ đến $B$ và độ dài của nó (math3:S23, Chương 2).
 3. Tìm đạo hàm của $\cos(\omega t)$ theo $t$, trong đó $\omega$ là một hằng số (math3:N1, Chương 7).
-4. Một bánh xe bán kính 0,30 m quay với 2,0 rad/s. Một điểm trên vành của nó chuyển động nhanh đến mức nào (S17, Chương 1)?
+4. Một bánh xe bán kính $\qty{0.30}{m}$ quay với $\qty{2.0}{rad/s}$. Một điểm trên vành của nó chuyển động nhanh đến mức nào (S17, Chương 1)?
 :::
 
 ## Dự đoán
 
-Hãy nhìn lại quả bóng bị ném trên @fig:opening-two-balls. Bây giờ ném nó từ cùng mặt bàn nhanh gấp đôi, với 4,0 m/s. Nó chạm sàn sớm hơn, muộn hơn hay cùng lúc với trước? Nó chạm sàn cách chân bàn bao xa: khoảng 0,8 m, 1,6 m hay 3,2 m? Hãy viết câu trả lời, mỗi câu kèm một câu nêu lý do, trước khi đọc tiếp. @sec:projectiles quay lại các câu hỏi này.
+Hãy nhìn lại quả bóng bị ném trên @fig:opening-two-balls. Bây giờ ném nó từ cùng mặt bàn nhanh gấp đôi, với $\qty{4.0}{m/s}$. Nó chạm sàn sớm hơn, muộn hơn hay cùng lúc với trước? Nó chạm sàn cách chân bàn bao xa: khoảng $\qty{0.8}{m}$, $\qty{1.6}{m}$ hay $\qty{3.2}{m}$? Hãy viết câu trả lời, mỗi câu kèm một câu nêu lý do, trước khi đọc tiếp. @sec:projectiles quay lại các câu hỏi này.

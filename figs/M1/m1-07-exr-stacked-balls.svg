@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="178.39pt" height="139.94pt" viewBox="0 0 178.39 139.94">
 <!-- figure m1-07-exr-stacked-balls from figs/M1/m1-07-exr-stacked-balls.py, function stacked; fig:exr-stacked-balls -->
-<metadata id="m3-figure">{"name": "m1-07-exr-stacked-balls", "source": "figs/M1/m1-07-exr-stacked-balls.py", "function": "stacked", "labels": ["fig:exr-stacked-balls"], "sha256": "a51bb28bc16fe19c653fc552e6f77b17b1015ad81a5a5134301052a28962e2f0", "alt": "A small tennis ball rests on top of a large basketball, held at the height h above a hard floor. A double arrow gives h from the floor to the bottom of the basketball, and an arrow points down for the drop. The masses are 58 grams for the tennis ball and 600 grams for the basketball."}</metadata>
+<metadata id="m3-figure">{"name": "m1-07-exr-stacked-balls", "source": "figs/M1/m1-07-exr-stacked-balls.py", "function": "stacked", "labels": ["fig:exr-stacked-balls"], "sha256": "d079da4cab40bc678955f735c5cc5af42aa1a48ccf674841d7fe78bc6b050ec0", "alt": "A small tennis ball rests on top of a large basketball, held at the height h above a hard floor. A double arrow gives h from the floor to the bottom of the basketball, and an arrow points down for the drop. The masses are 58 grams for the tennis ball and 600 grams for the basketball."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

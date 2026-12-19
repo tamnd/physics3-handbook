@@ -1,7 +1,7 @@
 ---
 title: Thế năng hiệu dụng
 source: content/M1-mechanics/12-orbits/03-effective-potential.md
-source_hash: "5f02a998"
+source_hash: "3c83ceb3"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -62,7 +62,7 @@ Một quỹ đạo liên kết với $e = 0{,}5$. (a) Khoảng cách $r$ theo th
 :::
 
 ::: example ex:turning-points (Các điểm quay lui của một vệ tinh)
-Một vệ tinh ở cách tâm Trái Đất $r = 8000\ \mathrm{km}$, có tốc độ $v = 7{,}4\ \mathrm{km/s}$ hướng lên trên phương ngang một góc $10^\circ$. Tìm khoảng cách nhỏ nhất và lớn nhất của quỹ đạo, và độ cao tương ứng của nó so với mặt đất. Dùng $GM_\oplus = 3{,}986\,004 \times 10^{14}\ \mathrm{m^3/s^2}$ và $R_\oplus = 6378\ \mathrm{km}$.
+Một vệ tinh ở cách tâm Trái Đất $r = 8000\ \mathrm{km}$, có tốc độ $v = 7{,}4\ \mathrm{km/s}$ hướng lên trên phương ngang một góc $10^\circ$. Tìm khoảng cách nhỏ nhất và lớn nhất của quỹ đạo, và độ cao tương ứng của nó so với mặt đất. Dùng $GM_\oplus = \const{GM_E}$ và $R_\oplus = 6378\ \mathrm{km}$.
 
 Tính cho một đơn vị khối lượng. Năng lượng trên một đơn vị khối lượng là
 $$ \frac{E}{m} = \frac{v^2}{2} - \frac{GM_\oplus}{r}, $$

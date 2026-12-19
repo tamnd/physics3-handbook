@@ -2,7 +2,7 @@
 title: Projectiles in air
 ---
 
-Throw a table tennis ball at 20 m/s and 45°. The formula of @der:projectile-range says that it lands 40.8 m away, but it lands less than 10 m away. The air pushes on every body that moves through it, and for a light ball this push is larger than its weight. This section adds the air to the model of @sec:projectiles. We solve one law of the air exactly and solve a second law with a computer. Then we see what the air does to the shape of the path and to the best angle.
+Throw a table tennis ball at $\qty{20}{m/s}$ and 45°. The formula of @der:projectile-range says that it lands $\qty{40.8}{m}$ away, but it lands less than $\qty{10}{m}$ away. The air pushes on every body that moves through it, and for a light ball this push is larger than its weight. This section adds the air to the model of @sec:projectiles. We solve one law of the air exactly and solve a second law with a computer. Then we see what the air does to the shape of the path and to the best angle.
 
 ## A model of the air {#sec:drag-model}
 
@@ -27,9 +27,9 @@ For a smooth ball, $C_\mathrm{D}$ is near $0.5$ over a wide range of speeds, and
 ::: estimate est:when-air-matters (When does the air matter?)
 Under quadratic drag the air gives a ball at the speed $v$ the acceleration $g\,(v/v_t)^2$, so the ratio of the air part to $g$ is $(v/v_t)^2$. The air changes the range by a fraction of about this size.
 
-A glass marble 16 mm across has a mass near 5.4 g. Then @eq:terminal-speed-ball gives $v_t \approx 30$ m/s. At 2 m/s, as in @lab:galileo-ramp, the ratio is $(2/30)^2 \approx 0.004$, and the vacuum model holds. A table tennis ball has $m = 2.7$ g and $d = 40$ mm [@ittf2022], so $v_t = 8.4$ m/s. At 20 m/s the air part is $(20/8.4)^2 \approx 6$ times $g$ at the launch, and the vacuum model fails.
+A glass marble $\qty{16}{mm}$ across has a mass near $\qty{5.4}{g}$. Then @eq:terminal-speed-ball gives $v_t \approx \qty{30}{m/s}$. At $\qty{2}{m/s}$, as in @lab:galileo-ramp, the ratio is $(2/30)^2 \approx 0.004$, and the vacuum model holds. A table tennis ball has $m = \qty{2.7}{g}$ and $d = \qty{40}{mm}$ [@ittf2022], so $v_t = \qty{8.4}{m/s}$. At $\qty{20}{m/s}$ the air part is $(20/8.4)^2 \approx 6$ times $g$ at the launch, and the vacuum model fails.
 
-A football has a mass of 410 g to 450 g and a circumference of 68 cm to 70 cm [@ifab2026]. With $m = 0.43$ kg and $d = 0.22$ m, @eq:terminal-speed-ball gives $v_t \approx 19$ m/s. For the kick of @ex:football-range at 25 m/s, the air part is $(25/19)^2 \approx 1.7$ times $g$ at the launch.
+A football has a mass of $\qty{410}{g}$ to $\qty{450}{g}$ and a circumference of $\qty{68}{cm}$ to $\qty{70}{cm}$ [@ifab2026]. With $m = \qty{0.43}{kg}$ and $d = \qty{0.22}{m}$, @eq:terminal-speed-ball gives $v_t \approx \qty{19}{m/s}$. For the kick of @ex:football-range at $\qty{25}{m/s}$, the air part is $(25/19)^2 \approx 1.7$ times $g$ at the launch.
 :::
 
 ## Linear drag: an exact solution {#sec:linear-drag}
@@ -41,7 +41,7 @@ The body leaves the origin at $t = 0$ with the velocity components $v_{0x} = v_0
 
 $$ x(t) = \frac{v_{0x}v_t}{g}\left(1 - e^{-gt/v_t}\right), \qquad y(t) = \frac{v_t}{g}\left(v_{0y} + v_t\right)\left(1 - e^{-gt/v_t}\right) - v_t\,t. $$ {#eq:linear-drag-position}
 
-The body cannot pass the vertical line $x = v_{0x}v_t/g$. At late times $v_x \to 0$ and $v_y \to -v_t$, so the body falls straight down at its terminal speed. The top of the path is where $v_y = 0$, at the time $t_\text{top} = (v_t/g)\ln(1 + v_{0y}/v_t)$. Since $\ln(1 + u) < u$ for $u > 0$, this time is less than the vacuum value $v_{0y}/g$.
+The body cannot pass the vertical line $x = v_{0x}v_t/g$. At late times $v_x \to 0$ and $v_y \to -v_t$, so the body falls straight down at its terminal speed. The top of the path is where $v_y = 0$, at the time $t_\text{top} = (v_t/g)\ln(1 + v_{0y}/v_t)$. Since $\ln(1 + v_{0y}/v_t) < v_{0y}/v_t$, this time is less than the vacuum value $v_{0y}/g$.
 :::
 
 The path follows when you take $t$ from $x(t)$ and put it into $y(t)$:
@@ -52,10 +52,10 @@ For weak drag, expand the logarithm as $\ln(1 - w) = -w - w^2/2 - w^3/3 - \dotsb
 
 $$ R \approx \frac{v_0^2\sin 2\theta}{g}\left(1 - \frac{4 v_0\sin\theta}{3 v_t}\right). $$ {#eq:linear-drag-range}
 
-For $v_0 = 20$ m/s, $\theta = 45°$ and $v_t = 100$ m/s, this gives $R \approx 33.1$ m. The exact path gives 34.2 m, and the next term in $v_0/v_t$ makes up the difference. @fig:linear-drag-paths shows the exact paths for stronger drag.
+For $v_0 = \qty{20}{m/s}$, $\theta = 45°$ and $v_t = \qty{100}{m/s}$, this gives $R \approx \qty{33.1}{m}$. The exact path gives $\qty{34.2}{m}$, and the next term in $v_0/v_t$ makes up the difference. @fig:linear-drag-paths shows the exact paths for stronger drag.
 
 ::: figure fig:linear-drag-paths {fig=m1-02-linear-drag-paths width=0.9}
-Paths under linear drag at 20 m/s and 45°, for the terminal speeds 40 m/s, 20 m/s and 10 m/s, and in vacuum (dashed). The ranges are 27.2 m, 20.0 m and 12.7 m. Each path bends down toward its vertical line $x = v_{0x}v_t/g$, shown for $v_t = 10$ m/s and 20 m/s.
+Paths under linear drag at $\qty{20}{m/s}$ and 45°, for the terminal speeds $\qty{40}{m/s}$, $\qty{20}{m/s}$ and $\qty{10}{m/s}$, and in vacuum (dashed). The ranges are $\qty{27.2}{m}$, $\qty{20.0}{m}$ and $\qty{12.7}{m}$. Each path bends down toward its vertical line $x = v_{0x}v_t/g$, shown for $v_t = \qty{10}{m/s}$ and $\qty{20}{m/s}$.
 :::
 
 ## Quadratic drag: a numerical solution {#sec:quadratic-drag}
@@ -66,18 +66,18 @@ $$ a_x = -\frac{g}{v_t^2}\,v\,v_x, \qquad a_y = -g - \frac{g}{v_t^2}\,v\,v_y, \q
 
 Each component now contains the speed $v$, and $v$ contains both components. The horizontal motion depends on the vertical motion, and the result of @sec:independent-components fails. These equations have no solution in terms of the usual functions, so we solve them with a computer.
 
-The state of the ball is the four numbers $(x, y, v_x, v_y)$, and @eq:quadratic-drag-components gives their rates of change. A numerical method moves the state forward in small time steps $\Delta t$. Our figures use the fourth-order Runge-Kutta method with $\Delta t = 1$ ms (math3:N1, Chapter 13). We test it in two ways. With no drag, it gives the parabola of @eq:projectile-path to $10^{-6}$ m. When we halve the step, the range of the table tennis ball changes by less than $10^{-7}$ m. @fig:quadratic-drag-paths shows the paths for three terminal speeds.
+The state of the ball is the four numbers $(x, y, v_x, v_y)$, and @eq:quadratic-drag-components gives their rates of change. A numerical method moves the state forward in small time steps $\Delta t$. Our figures use the fourth-order Runge-Kutta method with $\Delta t = \qty{1}{ms}$ (math3:N1, Chapter 13). We test it in two ways. With no drag, it gives the parabola of @eq:projectile-path to $10^{-6}$ m. When we halve the step, the range of the table tennis ball changes by less than $10^{-7}$ m. @fig:quadratic-drag-paths shows the paths for three terminal speeds.
 
 ::: figure fig:quadratic-drag-paths {fig=m1-02-quadratic-drag-paths interactive=quadratic-drag-paths width=0.9}
-Paths under quadratic drag at 20 m/s and 45°, and in vacuum (dashed). The terminal speeds are 32.4 m/s (a golf ball), 16 m/s and 8.4 m/s (a table tennis ball). A dot marks the top of each path. As the drag grows, the top moves forward and the fall becomes steeper.
+Paths under quadratic drag at $\qty{20}{m/s}$ and 45°, and in vacuum (dashed). The terminal speeds are $\qty{32.4}{m/s}$ (a golf ball), $\qty{16}{m/s}$ and $\qty{8.4}{m/s}$ (a table tennis ball). A dot marks the top of each path. As the drag grows, the top moves forward and the fall becomes steeper.
 :::
 
 ::: example ex:table-tennis-golf (A table tennis ball and a golf ball)
-Two balls of almost the same size are thrown at 20 m/s and 45°. The table tennis ball has $m = 2.7$ g and $d = 40$ mm [@ittf2022]. The golf ball has $m = 45.93$ g and $d = 42.67$ mm, the limits of the rules [@randa2019]. Find their terminal speeds and ranges.
+Two balls of almost the same size are thrown at $\qty{20}{m/s}$ and 45°. The table tennis ball has $m = \qty{2.7}{g}$ and $d = \qty{40}{mm}$ [@ittf2022]. The golf ball has $m = \qty{45.93}{g}$ and $d = \qty{42.67}{mm}$, the limits of the rules [@randa2019]. Find their terminal speeds and ranges.
 
-For the table tennis ball the area is $A = \pi (\qty{0.040}{m})^2/4 = \qty{1.257e-3}{m^2}$, and @eq:terminal-speed-ball gives $v_t = \sqrt{2 \times 0.0027 \times 9.81/(0.5 \times 1.2 \times 1.257 \times 10^{-3})}\ \mathrm{m/s} = \qty{8.38}{m/s}$. For the golf ball, $A = \pi (\qty{0.04267}{m})^2/4 = \qty{1.430e-3}{m^2}$ and $v_t = \sqrt{2 \times 0.04593 \times 9.81/(0.5 \times 1.2 \times 1.430 \times 10^{-3})}\ \mathrm{m/s} = \qty{32.4}{m/s}$. The golf ball is 17 times heavier and has nearly the same area, so its terminal speed is about $\sqrt{17} \approx 4$ times larger.
+For the table tennis ball the area is $A = \pi (\qty{0.040}{m})^2/4 = \qty{1.257e-3}{m^2}$, and @eq:terminal-speed-ball gives $v_t = \sqrt{2 \times \qty{0.0027}{kg} \times \const{g}/(0.5 \times \qty{1.2}{kg/m^3} \times \qty{1.257e-3}{m^2})} = \qty{8.38}{m/s}$. For the golf ball, $A = \pi (\qty{0.04267}{m})^2/4 = \qty{1.430e-3}{m^2}$ and $v_t = \sqrt{2 \times \qty{0.04593}{kg} \times \const{g}/(0.5 \times \qty{1.2}{kg/m^3} \times \qty{1.430e-3}{m^2})} = \qty{32.4}{m/s}$. The golf ball is 17 times heavier and has nearly the same area, so its terminal speed is about $\sqrt{17} \approx 4$ times larger.
 
-The numerical solution gives a range of 9.59 m and a time of flight of 1.75 s for the table tennis ball. For the golf ball it gives 31.8 m and 2.69 s. In vacuum, both would go 40.8 m in 2.88 s. The table tennis ball loses 76 percent of the vacuum range, and the golf ball loses 22 percent.
+The numerical solution gives a range of $\qty{9.59}{m}$ and a time of flight of $\qty{1.75}{s}$ for the table tennis ball. For the golf ball it gives $\qty{31.8}{m}$ and $\qty{2.69}{s}$. In vacuum, both would go $\qty{40.8}{m}$ in $\qty{2.88}{s}$. The table tennis ball loses 76 percent of the vacuum range, and the golf ball loses 22 percent.
 :::
 
 ## The path is not symmetric {#sec:drag-asymmetry}
@@ -89,7 +89,7 @@ We show the first fact for a ball thrown straight up to the height $H$. Run the 
 The second fact comes from the horizontal motion. The air slows $v_x$ at all times, so the ball moves forward more slowly in the second half of its flight than in the first. The top of the path lies beyond the middle of the range, and the ball comes down at a steeper angle than it went up.
 
 ::: figure fig:drag-asymmetry {fig=m1-02-drag-asymmetry width=0.9}
-The table tennis ball of @ex:table-tennis-golf, at intervals of 0.1 s. It rises for 0.75 s and falls for 1.00 s. The top is at $x = 5.9$ m, which is 62 percent of the range. The dots are close together near the end, where the ball comes down at 71° below the horizontal at 7.0 m/s, not far below $v_t$.
+The table tennis ball of @ex:table-tennis-golf, at intervals of $\qty{0.1}{s}$. It rises for $\qty{0.75}{s}$ and falls for $\qty{1.00}{s}$. The top is at $x = \qty{5.9}{m}$, which is 62 percent of the range. The dots are close together near the end, where the ball comes down at 71° below the horizontal at $\qty{7.0}{m/s}$, not far below $v_t$.
 :::
 
 ## The best angle is less than 45° {#sec:best-angle}
@@ -100,10 +100,10 @@ For linear drag with $v_0 \ll v_t$, put @eq:linear-drag-range into the condition
 
 $$ \theta_\text{best} \approx 45° - 13.5° \times \frac{v_0}{v_t} \quad \text{(linear drag)}. $$ {#eq:best-angle-linear}
 
-For quadratic drag the numerical solution gives @fig:best-angle-vs-drag. The best angle for the golf ball at 20 m/s is 43.1°, and for the table tennis ball it is 34.8°. A real golf ball also has backspin, which gives it a lift [@bearman1976] and changes the best angle again.
+For quadratic drag the numerical solution gives @fig:best-angle-vs-drag. The best angle for the golf ball at $\qty{20}{m/s}$ is 43.1°, and for the table tennis ball it is 34.8°. A real golf ball also has backspin, which gives it a lift [@bearman1976] and changes the best angle again.
 
 ::: figure fig:best-angle-vs-drag {fig=m1-02-best-angle-vs-drag width=0.7}
-The launch angle that gives the largest range, against $v_0/v_t$, for linear drag and for quadratic drag. The dotted line is @eq:best-angle-linear. The two marks are the golf ball and the table tennis ball of @ex:table-tennis-golf at 20 m/s.
+The launch angle that gives the largest range, against $v_0/v_t$, for linear drag and for quadratic drag. The dotted line is @eq:best-angle-linear. The two marks are the golf ball and the table tennis ball of @ex:table-tennis-golf at $\qty{20}{m/s}$.
 :::
 
 ::: pitfall
@@ -111,7 +111,7 @@ The air does not only shorten a path. It changes its shape. Do not scale the vac
 :::
 
 ::: check chk:projectiles-in-air
-1. A ball has $v_t = 40$ m/s. Under quadratic drag, what fraction of $g$ is the acceleration from the air at the speeds 4 m/s and 40 m/s?
-2. Under linear drag, how far can a body thrown at 10 m/s at 60° go horizontally, if $v_t = 5$ m/s?
+1. A ball has $v_t = \qty{40}{m/s}$. Under quadratic drag, what fraction of $g$ is the acceleration from the air at the speeds $\qty{4}{m/s}$ and $\qty{40}{m/s}$?
+2. Under linear drag, how far can a body thrown at $\qty{10}{m/s}$ at 60° go horizontally, if $v_t = \qty{5}{m/s}$?
 3. Why does the ball of @fig:drag-asymmetry fall for longer than it rises?
 :::

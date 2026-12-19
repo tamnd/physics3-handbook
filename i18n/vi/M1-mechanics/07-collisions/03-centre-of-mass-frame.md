@@ -1,12 +1,12 @@
 ---
 title: Hệ quy chiếu khối tâm
 source: content/M1-mechanics/07-collisions/03-centre-of-mass-frame.md
-source_hash: "5fbd0702"
+source_hash: "712f158a"
 translator: agent:m1ch07
 reviewed_by: ""
 ---
 
-Trong @ex:elastic-two-carts, một xe 2,0 kg chạy 3,0 m/s đâm vào một xe 1,0 kg đứng yên, và kết quả không dễ đoán. Va chạm trông đơn giản hơn đối với một người quan sát chuyển động cùng với khối tâm của hai xe. Mục này dùng người quan sát đó. Nó cho một cách ngắn gọn để giải mỗi va chạm trên một đường thẳng. Nó cho thấy một va chạm có thể biến bao nhiêu động năng thành các dạng khác. Và nó biến chuyển động của hai vật thành chuyển động của một vật.
+Trong @ex:elastic-two-carts, một xe \qty{2.0}{kg} chạy \qty{3.0}{m/s} đâm vào một xe \qty{1.0}{kg} đứng yên, và kết quả không dễ đoán. Va chạm trông đơn giản hơn đối với một người quan sát chuyển động cùng với khối tâm của hai xe. Mục này dùng người quan sát đó. Nó cho một cách ngắn gọn để giải mỗi va chạm trên một đường thẳng. Nó cho thấy một va chạm có thể biến bao nhiêu động năng thành các dạng khác. Và nó biến chuyển động của hai vật thành chuyển động của một vật.
 
 ## Hệ quy chiếu gắn với khối tâm
 
@@ -20,7 +20,7 @@ $$ m_1\mathbf{v}_1' + m_2\mathbf{v}_2' = \mathbf{0} . $$
 Vậy trong hệ quy chiếu khối tâm, hai vật luôn có động lượng bằng nhau và ngược chiều, trước, trong và sau va chạm. @fig:lab-to-cm-frame cho thấy các xe của @ex:elastic-two-carts trong cả hai hệ quy chiếu.
 
 ::: figure fig:lab-to-cm-frame {fig=m1-07-lab-to-cm-frame width=1 interactive=lab-to-cm-frame}
-Va chạm đàn hồi của @ex:elastic-two-carts trong hai hệ quy chiếu. Hình trên, trong hệ phòng thí nghiệm: xe 2,0 kg chuyển động với 3,0 m/s về phía xe 1,0 kg đứng yên. Sau va chạm, chúng chuyển động với 1,0 m/s và 4,0 m/s. Khối tâm luôn chuyển động với 2,0 m/s. Hình dưới, trong hệ quy chiếu khối tâm: trước va chạm, các xe chuyển động về phía khối tâm với 1,0 m/s và 2,0 m/s. Sau va chạm, chúng chuyển động ra xa với cùng các tốc độ đó. Động lượng của chúng là $\pm 2{,}0\,\mathrm{kg\,m/s}$.
+Va chạm đàn hồi của @ex:elastic-two-carts trong hai hệ quy chiếu. Hình trên, trong hệ phòng thí nghiệm: xe \qty{2.0}{kg} chuyển động với \qty{3.0}{m/s} về phía xe \qty{1.0}{kg} đứng yên. Sau va chạm, chúng chuyển động với \qty{1.0}{m/s} và \qty{4.0}{m/s}. Khối tâm luôn chuyển động với \qty{2.0}{m/s}. Hình dưới, trong hệ quy chiếu khối tâm: trước va chạm, các xe chuyển động về phía khối tâm với \qty{1.0}{m/s} và \qty{2.0}{m/s}. Sau va chạm, chúng chuyển động ra xa với cùng các tốc độ đó. Động lượng của chúng là $\pm \qty{2.0}{kg m/s}$.
 :::
 
 Các động lượng này lớn bao nhiêu? Hãy dùng vận tốc tương đối $\mathbf{v}_\text{rel} = \mathbf{v}_1 - \mathbf{v}_2$. Nó như nhau trong cả hai hệ quy chiếu, vì vận tốc của hệ quy chiếu triệt tiêu trong hiệu.
@@ -39,7 +39,7 @@ Tổ hợp các khối lượng trong @eq:cm-momenta xuất hiện lặp đi l�
 $$ \mu = \frac{m_1 m_2}{m_1 + m_2} , \qquad \text{hay} \qquad \frac{1}{\mu} = \frac{1}{m_1} + \frac{1}{m_2} . $$ {#eq:reduced-mass}
 :::
 
-Khối lượng rút gọn nhỏ hơn mỗi khối lượng trong hai khối lượng. Với hai khối lượng bằng nhau $m$, nó bằng $m/2$. Khi một khối lượng lớn hơn rất nhiều, $\mu$ gần bằng khối lượng nhỏ hơn. Với một quả bóng 0,1 kg và Trái Đất, $\mu$ bằng khối lượng của quả bóng với sai khác 2 phần trong $10^{26}$. Trong hệ quy chiếu khối tâm, mỗi vật có động lượng với độ lớn $\mu v_\text{rel}$.
+Khối lượng rút gọn nhỏ hơn mỗi khối lượng trong hai khối lượng. Với hai khối lượng bằng nhau $m$, nó bằng $m/2$. Khi một khối lượng lớn hơn rất nhiều, $\mu$ gần bằng khối lượng nhỏ hơn. Với một quả bóng \qty{0.1}{kg} và Trái Đất, $\mu$ bằng khối lượng của quả bóng với sai khác 2 phần trong $10^{26}$. Trong hệ quy chiếu khối tâm, mỗi vật có động lượng với độ lớn $\mu v_\text{rel}$.
 
 ## Động năng gồm hai phần
 
@@ -52,7 +52,7 @@ Kết hợp với @eq:k-cm-rel, động năng của hai vật trong hệ phòng 
 $$ K = \tfrac12 M v_\mathrm{cm}^2 + \tfrac12 \mu v_\text{rel}^2 . $$ {#eq:k-cm-mu}
 :::
 
-Với các xe của @ex:elastic-two-carts, $\mu = 2{,}0 \times 1{,}0/3{,}0\,\mathrm{kg} = 0{,}667\,\mathrm{kg}$ và $v_\text{rel} = 3{,}0\,\mathrm{m/s}$. Vậy $K_\text{rel} = \tfrac12 \times 0{,}667 \times 3{,}0^2\,\mathrm{J} = 3{,}0\,\mathrm{J}$, và $K_\mathrm{cm} = \tfrac12 \times 3{,}0 \times 2{,}0^2\,\mathrm{J} = 6{,}0\,\mathrm{J}$. Tổng của chúng là 9,0 J của ví dụ.
+Với các xe của @ex:elastic-two-carts, $\mu = 2{,}0 \times 1{,}0/3{,}0\,\mathrm{kg} = \qty{0.667}{kg}$ và $v_\text{rel} = \qty{3.0}{m/s}$. Vậy $K_\text{rel} = \tfrac12 \times 0{,}667 \times 3{,}0^2\,\mathrm{J} = \qty{3.0}{J}$, và $K_\mathrm{cm} = \tfrac12 \times 3{,}0 \times 2{,}0^2\,\mathrm{J} = \qty{6.0}{J}$. Tổng của chúng là \qty{9.0}{J} của ví dụ.
 
 ## Va chạm nhìn từ khối tâm
 
@@ -68,15 +68,15 @@ Cùng một va chạm trên một đường thẳng, nhìn từ khối tâm, v�
 
 Trường hợp đàn hồi cho một cách nhanh để giải @eq:elastic-1d. Chuyển sang hệ quy chiếu khối tâm, đảo chiều mỗi vận tốc, rồi chuyển trở lại. Với $v_1' = v_{1\mathrm{i}} - v_\mathrm{cm}$,
 $$ v_{1\mathrm{f}} = v_\mathrm{cm} - (v_{1\mathrm{i}} - v_\mathrm{cm}) = 2v_\mathrm{cm} - v_{1\mathrm{i}} , \qquad v_{2\mathrm{f}} = 2v_\mathrm{cm} - v_{2\mathrm{i}} . $$ {#eq:elastic-cm}
-Với các xe của @ex:elastic-two-carts, $v_\mathrm{cm} = 2{,}0\,\mathrm{m/s}$, nên $v_{1\mathrm{f}} = (4{,}0 - 3{,}0)\,\mathrm{m/s} = 1{,}0\,\mathrm{m/s}$ và $v_{2\mathrm{f}} = (4{,}0 - 0)\,\mathrm{m/s} = 4{,}0\,\mathrm{m/s}$, như trước.
+Với các xe của @ex:elastic-two-carts, $v_\mathrm{cm} = \qty{2.0}{m/s}$, nên $v_{1\mathrm{f}} = (4{,}0 - 3{,}0)\,\mathrm{m/s} = \qty{1.0}{m/s}$ và $v_{2\mathrm{f}} = (4{,}0 - 0)\,\mathrm{m/s} = \qty{4.0}{m/s}$, như trước.
 
 Với hệ số phục hồi, độ lớn của $v_\text{rel}$ trở thành $e$ lần giá trị ban đầu, và $K_\text{rel}$ trở thành $e^2$ lần giá trị ban đầu. Va chạm biến phần động năng
 $$ \Delta K_\text{lost} = (1 - e^2)\,\tfrac12 \mu v_\text{rel}^2 $$ {#eq:energy-loss-e}
-thành các dạng khác. Với các xe của @fig:collision-1d-cases và $e = 0{,}5$: $\mu = 0{,}50\,\mathrm{kg}$ và $v_\text{rel} = 2{,}0\,\mathrm{m/s}$, nên $\Delta K_\text{lost} = 0{,}75 \times \tfrac12 \times 0{,}50 \times 2{,}0^2\,\mathrm{J} = 0{,}75\,\mathrm{J}$. Kết quả này khớp với 2,0 J và 1,25 J của @sec:restitution.
+thành các dạng khác. Với các xe của @fig:collision-1d-cases và $e = 0{,}5$: $\mu = \qty{0.50}{kg}$ và $v_\text{rel} = \qty{2.0}{m/s}$, nên $\Delta K_\text{lost} = 0{,}75 \times \tfrac12 \times 0{,}50 \times 2{,}0^2\,\mathrm{J} = \qty{0.75}{J}$. Kết quả này khớp với \qty{2.0}{J} và \qty{1.25}{J} của @sec:restitution.
 
 ## Năng lượng mà một va chạm có thể sử dụng
 
-Mất mát lớn nhất xảy ra ở $e = 0$, va chạm dính: nó biến toàn bộ $K_\text{rel}$ thành các dạng khác. Phần $K_\mathrm{cm}$ phải còn lại dưới dạng động năng, vì động lượng phải được bảo toàn. Vậy $K_\text{rel} = \tfrac12 \mu v_\text{rel}^2$ là năng lượng có sẵn cho một va chạm: để làm cong kim loại, để phá vỡ một liên kết hoặc để tạo ra các hạt mới. Với các ô tô của @ex:sticky-cars, $\mu = 1200 \times 1500/2700\,\mathrm{kg} = 667\,\mathrm{kg}$ và $v_\text{rel} = 15{,}0\,\mathrm{m/s}$, nên $K_\text{rel} = \tfrac12 \times 667 \times 15{,}0^2\,\mathrm{J} = 75{,}0\,\mathrm{kJ}$. Đây là 75,0 kJ của ví dụ, mà không cần bước tính qua $v_\mathrm{f}$.
+Mất mát lớn nhất xảy ra ở $e = 0$, va chạm dính: nó biến toàn bộ $K_\text{rel}$ thành các dạng khác. Phần $K_\mathrm{cm}$ phải còn lại dưới dạng động năng, vì động lượng phải được bảo toàn. Vậy $K_\text{rel} = \tfrac12 \mu v_\text{rel}^2$ là năng lượng có sẵn cho một va chạm: để làm cong kim loại, để phá vỡ một liên kết hoặc để tạo ra các hạt mới. Với các ô tô của @ex:sticky-cars, $\mu = 1200 \times 1500/2700\,\mathrm{kg} = \qty{667}{kg}$ và $v_\text{rel} = \qty{15.0}{m/s}$, nên $K_\text{rel} = \tfrac12 \times 667 \times 15{,}0^2\,\mathrm{J} = \qty{75.0}{kJ}$. Đây là \qty{75.0}{kJ} của ví dụ, mà không cần bước tính qua $v_\mathrm{f}$.
 
 Khi vật 2 đứng yên, $v_\text{rel} = v_{1\mathrm{i}}$, và phần động năng có thể sử dụng là
 $$ \frac{K_\text{rel}}{K} = \frac{\mu}{m_1} = \frac{m_2}{m_1 + m_2} , $$
@@ -87,19 +87,19 @@ Vật 1 đâm vào vật 2 đứng yên. Động năng của vật 1 được ch
 :::
 
 ::: example ex:head-on-vs-wall (Đâm trực diện hay đâm vào tường?)
-Hai ô tô giống nhau, mỗi chiếc có khối lượng $m$, chạy về phía nhau với 50 km/h, va chạm trực diện và dừng lại. Va chạm này giống như một ô tô đâm vào một bức tường cứng ở 50 km/h, hay ở 100 km/h?
+Hai ô tô giống nhau, mỗi chiếc có khối lượng $m$, chạy về phía nhau với \qty{50}{km/h}, va chạm trực diện và dừng lại. Va chạm này giống như một ô tô đâm vào một bức tường cứng ở \qty{50}{km/h}, hay ở \qty{100}{km/h}?
 
-*Ước lượng.* Tốc độ tương đối là 100 km/h, và điều đó nghe có vẻ tệ. Nhưng mỗi xe chỉ phải mất động năng của chính nó.
+*Ước lượng.* Tốc độ tương đối là \qty{100}{km/h}, và điều đó nghe có vẻ tệ. Nhưng mỗi xe chỉ phải mất động năng của chính nó.
 
-*Lời giải.* Tổng động lượng bằng không, nên hệ phòng thí nghiệm chính là hệ quy chiếu khối tâm, và sau va chạm cả hai xe đều đứng yên. Với $\mu = m/2$ và $v_\text{rel} = 2v$, trong đó $v = 50\,\mathrm{km/h}$, va chạm biến
+*Lời giải.* Tổng động lượng bằng không, nên hệ phòng thí nghiệm chính là hệ quy chiếu khối tâm, và sau va chạm cả hai xe đều đứng yên. Với $\mu = m/2$ và $v_\text{rel} = 2v$, trong đó $v = \qty{50}{km/h}$, va chạm biến
 $$ K_\text{rel} = \tfrac12 \cdot \frac{m}{2} \cdot (2v)^2 = 2 \times \tfrac12 m v^2 $$
-thành các dạng khác. Đó là hai lần động năng của mỗi xe ở 50 km/h. Mỗi xe dừng lại từ 50 km/h trên một quãng đường ngắn, như khi đâm vào một bức tường cứng. Vậy va chạm trực diện giống như một cú đâm vào bức tường cứng ở 50 km/h, đối với mỗi xe.
+thành các dạng khác. Đó là hai lần động năng của mỗi xe ở \qty{50}{km/h}. Mỗi xe dừng lại từ \qty{50}{km/h} trên một quãng đường ngắn, như khi đâm vào một bức tường cứng. Vậy va chạm trực diện giống như một cú đâm vào bức tường cứng ở \qty{50}{km/h}, đối với mỗi xe.
 
-*Kiểm tra.* Một ô tô đâm vào tường ở 100 km/h phải mất $\tfrac12 m (2v)^2 = 4 \times \tfrac12 m v^2$, gấp bốn lần. Các phép thử va chạm ô tô với một rào chắn cứng ở 50 km/h mô phỏng va chạm trực diện của hai ô tô giống nhau, mỗi chiếc chạy 50 km/h. @fig:head-on-vs-wall cho thấy ba trường hợp.
+*Kiểm tra.* Một ô tô đâm vào tường ở \qty{100}{km/h} phải mất $\tfrac12 m (2v)^2 = 4 \times \tfrac12 m v^2$, gấp bốn lần. Các phép thử va chạm ô tô với một rào chắn cứng ở \qty{50}{km/h} mô phỏng va chạm trực diện của hai ô tô giống nhau, mỗi chiếc chạy \qty{50}{km/h}. @fig:head-on-vs-wall cho thấy ba trường hợp.
 :::
 
 ::: figure fig:head-on-vs-wall {fig=m1-07-head-on-vs-wall width=1}
-(a) Hai ô tô giống nhau, mỗi chiếc chạy 50 km/h, va chạm trực diện và dừng lại. (b) Một ô tô đâm vào một bức tường cứng ở 50 km/h. (c) Một ô tô đâm vào một bức tường cứng ở 100 km/h. Các cột cho biết động năng mà mỗi xe phải mất, tính theo đơn vị $\tfrac12 mv^2$ ở 50 km/h: 1, 1 và 4. Một bức tường không chuyển động tác dụng như ảnh qua gương của chiếc xe.
+(a) Hai ô tô giống nhau, mỗi chiếc chạy \qty{50}{km/h}, va chạm trực diện và dừng lại. (b) Một ô tô đâm vào một bức tường cứng ở \qty{50}{km/h}. (c) Một ô tô đâm vào một bức tường cứng ở \qty{100}{km/h}. Các cột cho biết động năng mà mỗi xe phải mất, tính theo đơn vị $\tfrac12 mv^2$ ở \qty{50}{km/h}: 1, 1 và 4. Một bức tường không chuyển động tác dụng như ảnh qua gương của chiếc xe.
 :::
 
 Bức tường trong @fig:head-on-vs-wall là một tấm gương. Trong va chạm trực diện của hai ô tô giống nhau, theo tính đối xứng, mặt phẳng ở giữa hai xe không chuyển động, và không phần nào của mỗi xe vượt qua mặt phẳng đó. Vậy mỗi xe gặp một thứ giống như một bức tường cứng tại mặt phẳng giữa. Lập luận này chỉ đúng chừng nào tính đối xứng còn đúng: khi các xe có khối lượng khác nhau hoặc độ cứng khác nhau, xe nhẹ hơn hoặc mềm hơn chịu nhiều hư hại hơn.
@@ -122,7 +122,7 @@ Vị trí tương đối biến đổi giống như một vật có khối lư�
 (a) Hai vật khối lượng $m_1$ và $m_2$ kéo nhau bằng các lực bằng nhau và ngược chiều, và chuyển động quanh khối tâm của chúng. (b) Cùng chuyển động đó, xem như chuyển động của một vật khối lượng $\mu$ quanh một tâm cố định, ở vị trí tương đối $\mathbf{r} = \mathbf{r}_1 - \mathbf{r}_2$. Đường đi của hai vật trong (a) là các bản sao của đường đi trong (b), thu nhỏ theo các thừa số $m_2/M$ và $m_1/M$.
 :::
 
-Với hai nguyên tử argon của @ex:lennard-jones-frequency, mỗi nguyên tử có khối lượng $m = 6{,}63 \times 10^{-26}\,\mathrm{kg}$, khối lượng rút gọn là $m/2 = 3{,}32 \times 10^{-26}\,\mathrm{kg}$. Đó là khối lượng mà Chương 6 đã dùng cho dao động của cặp nguyên tử. Lò xo của liên kết tác dụng lên khoảng cách giữa hai nguyên tử, và khoảng cách đó biến đổi giống như một vật khối lượng $m/2$ gắn trên lò xo ấy.
+Với hai nguyên tử argon của @ex:lennard-jones-frequency, mỗi nguyên tử có khối lượng $m = \qty{6.63e-26}{kg}$, khối lượng rút gọn là $m/2 = \qty{3.32e-26}{kg}$. Đó là khối lượng mà Chương 6 đã dùng cho dao động của cặp nguyên tử. Lò xo của liên kết tác dụng lên khoảng cách giữa hai nguyên tử, và khoảng cách đó biến đổi giống như một vật khối lượng $m/2$ gắn trên lò xo ấy.
 
 ::: example ex:earth-moon-reduced-mass (Trái Đất và Mặt Trăng như một vật)
 Khối lượng của Mặt Trăng bằng $m_M/M_E = 0{,}0123000371$ lần khối lượng của Trái Đất [@pitjeva2009], và khoảng cách trung bình giữa chúng là $r = \qty{384400}{km}$ [@williams2024], như trong @ex:earth-moon-cm. Với $GM_E = \const{GM_E}$ và $G = \const[4]{G}$, khối lượng của Trái Đất là $M_E = \qty{5.972e24}{kg}$. Tìm khối lượng rút gọn của cặp này. Với một quỹ đạo tròn, từ @eq:two-body suy ra chu kì nào của Mặt Trăng quanh Trái Đất?
@@ -134,12 +134,12 @@ $$ \mu = \frac{m_M}{1 + m_M/M_E} = \qty{7.256e22}{kg} , $$
 nhỏ hơn $m_M$ 1,2 phần trăm. Lực hấp dẫn cho $\mathbf{F} = -G M_E m_M\,\mathbf{r}/r^3$, và chia @eq:two-body cho $\mu$ ta được $\ddot{\mathbf{r}} = -G(M_E + m_M)\,\mathbf{r}/r^3$. Trên một đường tròn bán kính $r$, gia tốc bằng $4\pi^2 r/T^2$ và hướng vào tâm (Chương 3), nên
 $$ T = 2\pi\sqrt{\frac{r^3}{G M_E (1 + m_M/M_E)}} = \qty{2.357e6}{s} . $$
 
-*Kiểm tra.* Kết quả là 27,28 d. Chu kì đo được của Mặt Trăng so với các ngôi sao là 27,32 d. Một mô hình giữ Trái Đất cố định, chỉ với $GM_E$, cho 27,45 d. Chuyển động của Trái Đất quanh khối tâm đưa mô hình về sai khác không quá 0,15 phần trăm so với phép đo. Lực hút của Mặt Trời giải thích phần lớn sai khác còn lại. Chương 12 dùng cùng bước này cho các hành tinh.
+*Kiểm tra.* Kết quả là \qty{27.28}{d}. Chu kì đo được của Mặt Trăng so với các ngôi sao là \qty{27.32}{d}. Một mô hình giữ Trái Đất cố định, chỉ với $GM_E$, cho \qty{27.45}{d}. Chuyển động của Trái Đất quanh khối tâm đưa mô hình về sai khác không quá 0,15 phần trăm so với phép đo. Lực hút của Mặt Trời giải thích phần lớn sai khác còn lại. Chương 12 dùng cùng bước này cho các hành tinh.
 :::
 
 ::: check chk:centre-of-mass-frame
-1. Một quả bóng 3,0 kg chuyển động với 2,0 m/s về phía một quả bóng 1,0 kg đứng yên. Tìm $v_\mathrm{cm}$ và vận tốc của cả hai quả bóng trong hệ quy chiếu khối tâm.
+1. Một quả bóng \qty{3.0}{kg} chuyển động với \qty{2.0}{m/s} về phía một quả bóng \qty{1.0}{kg} đứng yên. Tìm $v_\mathrm{cm}$ và vận tốc của cả hai quả bóng trong hệ quy chiếu khối tâm.
 2. Tìm khối lượng rút gọn của một proton và một electron. Khối lượng của chúng là $\const[4]{m_p}$ và $\const[4]{m_e}$.
-3. Hai quả bóng 2,0 kg chuyển động về phía nhau, mỗi quả với tốc độ 3,0 m/s, và va chạm với $e = 0{,}60$. Va chạm biến bao nhiêu động năng thành các dạng khác?
-4. Dùng @eq:elastic-cm cho một va chạm đàn hồi giữa một quả bóng 1,0 kg chuyển động với 4,0 m/s và một quả bóng 3,0 kg đứng yên.
+3. Hai quả bóng \qty{2.0}{kg} chuyển động về phía nhau, mỗi quả với tốc độ \qty{3.0}{m/s}, và va chạm với $e = 0{,}60$. Va chạm biến bao nhiêu động năng thành các dạng khác?
+4. Dùng @eq:elastic-cm cho một va chạm đàn hồi giữa một quả bóng \qty{1.0}{kg} chuyển động với \qty{4.0}{m/s} và một quả bóng \qty{3.0}{kg} đứng yên.
 :::
