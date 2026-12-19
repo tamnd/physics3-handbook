@@ -1,7 +1,7 @@
 ---
 title: Quan niệm sai
 source: content/E1-electricity-and-magnetism/01-charge/08-chg-misconceptions.md
-source_hash: "9e179ea3"
+source_hash: "f620c8d1"
 translator: agent
 reviewed_by: ""
 ---

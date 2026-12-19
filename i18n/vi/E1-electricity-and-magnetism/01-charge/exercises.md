@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/E1-electricity-and-magnetism/01-charge/exercises.md
-source_hash: "afd78ea2"
+source_hash: "50a1c7cd"
 translator: agent
 reviewed_by: ""
 ---

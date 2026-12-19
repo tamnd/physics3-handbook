@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/E1-electricity-and-magnetism/01-charge/summary.md
-source_hash: "08d9c504"
+source_hash: "d788cf3f"
 translator: agent
 reviewed_by: ""
 ---

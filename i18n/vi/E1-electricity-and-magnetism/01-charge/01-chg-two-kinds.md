@@ -1,7 +1,7 @@
 ---
 title: Hai loại điện tích
 source: content/E1-electricity-and-magnetism/01-charge/01-chg-two-kinds.md
-source_hash: "b0712174"
+source_hash: "b2713b38"
 translator: agent
 reviewed_by: ""
 ---

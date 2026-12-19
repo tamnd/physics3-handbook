@@ -1,7 +1,7 @@
 ---
 title: Định luật Coulomb
 source: content/E1-electricity-and-magnetism/01-charge/04-chg-coulomb-law.md
-source_hash: "5a77a92c"
+source_hash: "06ced8d3"
 translator: agent
 reviewed_by: ""
 ---

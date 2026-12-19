@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E1-electricity-and-magnetism/01-charge/solutions.md
-source_hash: "faaa3cfb"
+source_hash: "b5df0a60"
 translator: agent
 reviewed_by: ""
 ---
