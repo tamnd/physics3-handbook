@@ -382,6 +382,16 @@
   dim: 1
   unit: rad
   home: M1/11-gravitation
+- symbol: \kappa
+  name: torsion constant of a wire
+  dim: M L^2 T^-2
+  unit: N m/rad
+  home: M1/11-gravitation
+- symbol: L
+  name: length of the rod of a torsion balance or of a pendulum
+  dim: L
+  unit: m
+  home: M1/11-gravitation
 - symbol: a
   name: semi-major axis of an orbit
   dim: L

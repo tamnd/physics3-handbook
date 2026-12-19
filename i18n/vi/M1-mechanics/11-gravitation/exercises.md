@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/M1-mechanics/11-gravitation/exercises.md
-source_hash: "5ed81e5e"
+source_hash: "23c4b0ab"
 translator: agent:m1ch11
 reviewed_by: ""
 ---
@@ -48,4 +48,40 @@ Một hành tinh bán kính $R$ có khối lượng riêng $\rho(r) = \rho_0 (1 
 
 ::: exercise exr:water-tunnel {level=3 kind=derivation}
 Một đường hầm thẳng đi qua tâm của một Trái Đất đồng nhất không quay, được bịt kín ở hai đầu và chứa nước. Nước chiếm đường hầm từ $x = -h$ đến $x = h$, trong đó $x$ là vị trí dọc theo đường hầm tính từ tâm, và khoảng không phía ngoài là chân không. (a) Vì sao nước nằm ở giữa, với hai mặt thoáng cách tâm như nhau? (b) Tìm áp suất của nước tại tâm. (c) Tìm áp suất đó cho một đường hầm đầy nước, $h = R_\oplus$, với các số liệu của @exr:tunnel-chord-speed.
+:::
+
+## Thế năng và sự thoát
+
+::: exercise exr:asteroid-escape {level=1 kind=computation}
+Một tiểu hành tinh nhỏ là một quả cầu bán kính \qty{5.0}{km} và khối lượng riêng \qty{2000}{kg/m^3}. (a) Tìm tốc độ thoát của nó. (b) Trên Trái Đất, bạn có thể nhảy cao khoảng \qty{0.5}{m}. Bạn rời mặt đất với tốc độ bao nhiêu? (c) Bạn có thể nhảy thoát khỏi tiểu hành tinh đó không?
+:::
+
+::: exercise exr:mgh-first-term {level=2 kind=derivation}
+(a) Từ @eq:gravitational-potential-energy, chứng tỏ rằng thế năng của một vật khối lượng $m$ ở độ cao $h$ trên bề mặt một hành tinh, so với bề mặt, là $mg_\text{s}h/(1 + h/R)$. (b) Chứng tỏ rằng $mg_\text{s}h$ là số hạng đầu tiên trong chuỗi của nó theo $h/R$, và tìm số hạng thứ hai. (c) Trên Trái Đất, với $R_\oplus = \qty{6371}{km}$, $mg_\text{s}h$ đúng đến 1 phần trăm cho tới độ cao nào?
+:::
+
+::: exercise exr:potential-inside-ball {level=3 kind=derivation}
+(a) Suy ra @eq:potential-uniform-ball cho thế bên trong một quả cầu đồng nhất khối lượng $M$ và bán kính $R$. (b) Một quả bóng được bắn từ tâm lên dọc theo đường hầm qua tâm của một Trái Đất đồng nhất. Nó cần tốc độ bao nhiêu để rời Trái Đất mãi mãi? So sánh tốc độ đó với tốc độ thoát từ bề mặt, và cho giá trị số với Trái Đất, lấy $GM = \const{GM_E}$ và $R = \qty{6.371e6}{m}$.
+:::
+
+## g trên Trái Đất thật và phép cân Trái Đất
+
+::: exercise exr:plane-weight {level=2 kind=context}
+Một hành khách \qty{70}{kg} đứng trên một cái cân sức khỏe trên mặt đất. Sau đó cô ấy đứng trên cùng cái cân đó trong một máy bay bay ngang với tốc độ không đổi ở độ cao \qty{10}{km} so với mặt đất. Bỏ qua sự quay của Trái Đất. (a) Trọng lượng của cô ấy trong máy bay nhỏ hơn bao nhiêu niutơn? (b) Số chỉ của cân giảm bao nhiêu kilôgam? (c) Cô ấy có thể thấy sự thay đổi này trên một cái cân sức khỏe đọc được đến \qty{0.1}{kg} không?
+:::
+
+::: exercise exr:pendulum-clock {level=2 kind=context}
+Một đồng hồ quả lắc chạy đúng giờ ở mực nước biển tại Hà Nội, ở vĩ độ $21{,}0^\circ$. Người ta chuyển nó đến mực nước biển tại Oslo, ở vĩ độ $59{,}9^\circ$. (a) Tìm $g$ tại hai nơi từ @eq:normal-gravity. (b) Ở Oslo đồng hồ chạy nhanh hay chậm, và lệch bao nhiêu giây trong một ngày? (c) Phải thay đổi chiều dài con lắc bao nhiêu để chỉnh lại nó?
+:::
+
+::: exercise exr:mountain-plumb {level=2 kind=estimation}
+Coi một ngọn đồi là một khối đá hình cầu bán kính \qty{1}{km} và khối lượng riêng \qty{2700}{kg/m^3}. Một dây dọi treo ở chân đồi, cách tâm khối cầu \qty{1}{km}, ngang mức với tâm đó. Ước lượng góc mà lực hút của ngọn đồi làm dây dọi lệch khỏi phương thẳng đứng, tính bằng giây cung. Các nhà thiên văn thế kỉ mười tám đã đo những góc cỡ này bằng cách so với các ngôi sao. Nếu biết thể tích và khối lượng riêng của ngọn đồi, một phép đo như vậy sẽ cho ta điều gì?
+:::
+
+::: exercise exr:cavendish-wires {level=2 kind=data}
+Dùng bộ dữ liệu `cavendish-1798` của @lab:cavendish. (a) Tìm giá trị trung bình và độ bất định chuẩn của giá trị trung bình cho sáu giá trị đầu, mà Cavendish đo với sợi dây thứ nhất của ông. Làm tương tự cho 23 giá trị cuối. (b) Hiệu của hai giá trị trung bình có lớn hơn hai lần độ bất định của nó không? (c) Bạn nên dùng cả 29 giá trị cho kết quả, hay chỉ 23 giá trị cuối? Hãy nêu một lí do cho mỗi lựa chọn.
+:::
+
+::: exercise exr:lab-g-result {level=2 kind=data}
+Một bạn đọc ở Hà Nội, tại vĩ độ $21{,}0^\circ$ và độ cao \qty{15}{m}, đã làm @lab:phone-pendulum-g. Phép khớp $T^2L$ theo $L^2$ cho hệ số góc $b = \qty{4.034}{s^2/m}$ với độ bất định chuẩn \qty{0.004}{s^2/m}. (a) Tìm $g$ và độ bất định chuẩn của nó. (b) So sánh nó với trọng lực chuẩn của @eq:normal-gravity tại nơi đó. (c) Bạn đọc giữ biên độ dưới $5^\circ$. Biên độ có thể làm thay đổi $g$ nhiều nhất bao nhiêu, và theo chiều nào? Điều đó có quan trọng so với độ bất định ở câu (a) không?
 :::

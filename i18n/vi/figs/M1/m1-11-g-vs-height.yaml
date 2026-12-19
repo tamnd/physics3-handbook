@@ -1,0 +1,5 @@
+# The labels of figs/M1/m1-11-g-vs-height.py in Vietnamese.
+'$\text{ISS: } 8.63$': '$\text{ISS: } 8{,}63$'
+'$\text{GPS: } 0.56$': '$\text{GPS: } 0{,}56$'
+'$\text{geostationary: } 0.22$': '$\text{địa tĩnh: } 0{,}22$'
+'A graph of the field of gravity against the height above the ground, from 0 to 40 000 kilometres. The curve falls from 9.81 metres per second squared at the ground: to 8.63 at the space station, 420 kilometres up, to 0.56 at the navigation satellites, 20 200 kilometres up, and to 0.22 at the geostationary orbit, 35 786 kilometres up. A dashed straight line follows the curve near the ground and falls to zero at 3186 kilometres.': 'Đồ thị trường hấp dẫn theo độ cao so với mặt đất, từ 0 đến 40 000 kilômét. Đường cong giảm từ 9,81 mét trên giây bình phương ở mặt đất: còn 8,63 ở trạm vũ trụ, cao 420 kilômét, còn 0,56 ở các vệ tinh định vị, cao 20 200 kilômét, và còn 0,22 ở quỹ đạo địa tĩnh, cao 35 786 kilômét. Một đường thẳng nét đứt đi theo đường cong gần mặt đất và giảm về không ở 3186 kilômét.'
