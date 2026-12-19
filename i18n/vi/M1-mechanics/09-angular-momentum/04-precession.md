@@ -1,7 +1,7 @@
 ---
 title: Tuế sai
 source: content/M1-mechanics/09-angular-momentum/04-precession.md
-source_hash: "118370d8"
+source_hash: "e1db6822"
 translator: agent:m1ch09
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ $$ \frac{\Omega}{\omega} = \frac{Mgd}{I\omega^2} \ll 1 . $$
 Nói cách khác, $I\omega^2$, hai lần động năng quay của bánh xe, phải lớn hơn nhiều so với $Mgd$, công mà trọng lực thực hiện nếu bánh xe rơi một đoạn $d$. @fig:precession-rate-vs-spin cho thấy $\Omega$ theo $\omega$ với bánh xe của ví dụ tiếp theo. Khi bánh xe quay nhanh, đường cong là một hyperbol. Khi bánh xe quay chậm, @eq:precession-rate không còn đúng: bánh xe rơi, lắc lư và đung đưa trên sợi dây.
 
 ::: figure fig:precession-rate-vs-spin {fig=m1-09-precession-rate-vs-spin width=0.9}
-Tốc độ tuế sai $\Omega = Mgd/(I\omega)$ theo tốc độ quay $\omega$ của bánh xe đạp ở @ex:bicycle-wheel-precession. Đường cong là một hyperbol: tốc độ quay gấp đôi cho tốc độ tuế sai bằng một nửa. Trong vùng tô màu, $\Omega$ nhỏ hơn $\omega/10$, và công thức đúng. Khi tốc độ quay thấp hơn, công thức không còn đúng, nên ở đó đường cong được vẽ nét đứt. Chấm tròn là bánh xe của ví dụ, ở 10 vòng mỗi giây.
+Tốc độ tuế sai $\Omega = Mgd/(I\omega)$ theo tốc độ quay $\omega$ của bánh xe đạp ở @ex:bicycle-wheel-precession. Đường cong là một hyperbol: tốc độ quay gấp đôi cho tốc độ tuế sai bằng một nửa. Trong vùng tô màu, $\Omega$ nhỏ hơn $\omega/10$, và công thức đúng. Khi tốc độ quay thấp hơn, công thức không còn đúng, nên ở đó đường cong được vẽ nét đứt. Chấm tròn là bánh xe của ví dụ, ở 10 vòng mỗi giây. Các chấm rỗng là tốc độ tuế sai trung bình từ một mô phỏng chuyển động đầy đủ, khi trục được buông ra nằm ngang và đứng yên. Tốc độ này bằng 0,69 lần $\Omega$ ở $\qty{5}{rad/s}$, 0,93 lần ở $\qty{10}{rad/s}$ và 0,98 lần ở mép vùng tô màu, $\qty{14.8}{rad/s}$. Từ $\qty{17.5}{rad/s}$ trở lên, nó sai khác $\Omega$ không quá 1 phần trăm.
 :::
 
 ::: example ex:bicycle-wheel-precession (Tuế sai của một bánh xe đạp)
@@ -56,10 +56,10 @@ và trục quay một vòng mất $2\pi/\Omega = \qty{18.1}{s}$.
 
 ## Chương động
 
-Phép suy ra cũng giả sử rằng trục bắt đầu tuế sai ngay lập tức. Thực tế không phải vậy. Khi bạn buông trục đang đứng yên, bánh xe lúc đầu rơi xuống một chút, và tâm của nó có được một tốc độ nhỏ theo phương ngang. Sau đó trục nhấp nhô lên xuống theo những vòng nhỏ hay những điểm nhọn nhỏ và nhanh, chồng lên chuyển động tuế sai chậm, như @fig:nutation-path cho thấy. Sự gật gù này của trục là **chương động**. Khi bánh xe quay nhanh, sự nhấp nhô nhỏ và nhanh. Với bánh xe ở @ex:bicycle-wheel-precession, tâm hạ xuống khoảng $\qty{2}{mm}$, và trục nhấp nhô khoảng mười lần mỗi giây. Ma sát ở sợi dây và trong không khí làm tắt sự nhấp nhô trong vài giây, và còn lại chuyển động tuế sai đều của @eq:precession-rate. Lí thuyết đầy đủ của con quay nằm ở Tập M3.
+Phép suy ra cũng giả sử rằng trục bắt đầu tuế sai ngay lập tức. Thực tế không phải vậy. Khi bạn buông trục đang đứng yên, bánh xe lúc đầu rơi xuống một chút, và tâm của nó có được một tốc độ nhỏ theo phương ngang. Sau đó trục nhấp nhô lên xuống theo những vòng nhỏ hay những điểm nhọn nhỏ và nhanh, chồng lên chuyển động tuế sai chậm, như @fig:nutation-path cho thấy. Sự gật gù này của trục là **chương động**. Khi bánh xe quay nhanh, sự nhấp nhô nhỏ và nhanh. Một mô phỏng chuyển động đầy đủ của bánh xe ở @ex:bicycle-wheel-precession cho các con số. Ở 10 vòng mỗi giây, trục chỉ hạ xuống $\qty{0.6}{\degree}$, nên tâm hạ xuống khoảng $\qty{2}{mm}$. Trục nhấp nhô với chu kỳ $2\pi I'/(I\omega) = \qty{0.094}{s}$, khoảng mười lần mỗi giây. Ở đây $I = \qty{0.18}{kg m^2}$ là mômen quán tính đối với trục bánh xe, và $I' = \qty{0.17}{kg m^2}$ là mômen quán tính đối với đường thẳng đứng đi qua $O$. Với tốc độ quay chậm hơn của @fig:nutation-path, $\qty{20}{rad/s}$, trục hạ xuống $\qty{5.85}{\degree}$ và nhấp nhô với chu kỳ $\qty{0.294}{s}$. Ma sát ở sợi dây và trong không khí làm tắt sự nhấp nhô trong vài giây, và còn lại chuyển động tuế sai đều của @eq:precession-rate. Lí thuyết đầy đủ của con quay nằm ở Tập M3.
 
 ::: figure fig:nutation-path {fig=m1-09-nutation-path width=0.9}
-Đường đi của đầu tự do của trục, không theo tỉ lệ: độ cao của đầu trục theo góc tuế sai $\phi$. (a) Trục được buông ra khi đứng yên: nó rơi xuống một chút, và đường đi của nó có các điểm nhọn. (b) Trục được đẩy ngược chiều tuế sai: đường đi của nó có các vòng nhỏ. Trong cả hai trường hợp, đường đi trung bình chuyển động với tốc độ $\Omega$, và ma sát làm tắt dần sự nhấp nhô.
+Đường đi của đầu tự do của trục với bánh xe ở @ex:bicycle-wheel-precession khi $\omega = \qty{20}{rad/s}$, từ một mô phỏng chuyển động đầy đủ. Các đồ thị cho thấy góc $\beta$ của trục so với phương ngang theo góc tuế sai $\phi$, trong $\qty{1.18}{s}$. (a) Trục được buông ra nằm ngang và đứng yên: nó hạ xuống $\qty{5.85}{\degree}$ rồi trở lên với chu kỳ $\qty{0.294}{s}$, và đường đi của nó có các điểm nhọn. (b) Trục được đẩy ngược chiều tuế sai: nó hạ xuống $\qty{11.6}{\degree}$, và đường đi của nó có các vòng. Các đường nét đứt chỉ mức trung bình. Trong cả hai trường hợp, đường đi trung bình chuyển động với tốc độ gần bằng $\Omega$. Mô phỏng không có ma sát, nên sự nhấp nhô không tắt dần.
 :::
 
 ## Tuế sai của trục Trái Đất
