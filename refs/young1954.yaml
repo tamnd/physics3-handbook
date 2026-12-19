@@ -1,0 +1,11 @@
+key: young1954
+type: article
+authors: [David Young]
+title: "Iterative Methods for Solving Partial Difference Equations of Elliptic Type"
+journal: Transactions of the American Mathematical Society
+volume: 76
+year: 1954
+pages: "92-111"
+doi: 10.1090/S0002-9947-1954-0059635-7
+open: false
+note: The paper of successive over-relaxation, with the best factor for a square grid, 2/(1 + sin(pi h)), that E1 Chapter 4 uses.

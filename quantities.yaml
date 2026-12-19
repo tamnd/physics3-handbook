@@ -801,3 +801,8 @@
   dim: L T^-1
   unit: m/s
   home: E1/07-magnetic-field
+- symbol: \omega
+  name: over-relaxation factor
+  dim: 1
+  unit: 1
+  home: E1/04-potential

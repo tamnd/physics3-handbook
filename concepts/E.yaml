@@ -275,6 +275,24 @@
     vi: mật độ năng lượng điện trường
   home: E1/04-potential/05-pot-energy
   prerequisites: [electric-potential-energy, electric-field]
+- id: poisson-equation
+  term:
+    en: Poisson's equation
+    vi: phương trình Poisson
+  home: E1/04-potential/06-pot-laplace
+  prerequisites: [electric-potential, potential-gradient, gauss-law]
+- id: laplace-equation
+  term:
+    en: Laplace's equation
+    vi: phương trình Laplace
+  home: E1/04-potential/06-pot-laplace
+  prerequisites: [poisson-equation]
+- id: corona-discharge
+  term:
+    en: corona discharge
+    vi: phóng điện vầng quang
+  home: E1/04-potential/06-pot-laplace
+  prerequisites: [dielectric-breakdown, conductor]
 - id: capacitance
   term:
     en: capacitance

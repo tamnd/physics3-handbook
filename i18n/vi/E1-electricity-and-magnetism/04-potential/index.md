@@ -1,7 +1,7 @@
 ---
 title: Điện thế và năng lượng
 source: content/E1-electricity-and-magnetism/04-potential/index.md
-source_hash: "bbdb2d42"
+source_hash: "241687c2"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Hãy nhìn một cục pin. Viên pin nhỏ trong cái điều khiển từ xa g
 
 Câu hỏi của chương này là: con số "1,5 V" trên một cục pin đo cái gì?
 
-Câu trả lời là một năng lượng trên một đơn vị điện tích. Trong @sec:pot-work, ta thấy rằng lực điện của các điện tích đứng yên là một lực thế, giống như trọng lực, nên nó có một thế năng. Trong @sec:pot-potential, ta chia năng lượng đó cho điện tích và được điện thế, đo bằng vôn. Khi đó con số "1,5 V" có một nghĩa rõ ràng, và từ nó ta có electronvôn, đơn vị năng lượng của nguyên tử và hạt nhân. Trong @sec:pot-equipotentials, ta vẽ bản đồ của điện thế, giống như bản đồ ở @fig:pot-opening, và đọc điện trường từ đó, như ta đọc độ dốc của một ngọn đồi trên bản đồ đường đồng mức. Trong @sec:pot-continuous, ta cộng điện thế của các phần nhỏ của một vòng, một đĩa, một quả cầu và một đường thẳng. Trong @sec:pot-energy, ta tìm năng lượng của một hệ điện tích, của một quả cầu tích điện và của một hạt nhân urani, và thấy rằng năng lượng đó có thể được tính trong điện trường.
+Câu trả lời là một năng lượng trên một đơn vị điện tích. Trong @sec:pot-work, ta thấy rằng lực điện của các điện tích đứng yên là một lực thế, giống như trọng lực, nên nó có một thế năng. Trong @sec:pot-potential, ta chia năng lượng đó cho điện tích và được điện thế, đo bằng vôn. Khi đó con số "1,5 V" có một nghĩa rõ ràng, và từ nó ta có electronvôn, đơn vị năng lượng của nguyên tử và hạt nhân. Trong @sec:pot-equipotentials, ta vẽ bản đồ của điện thế, giống như bản đồ ở @fig:pot-opening, và đọc điện trường từ đó, như ta đọc độ dốc của một ngọn đồi trên bản đồ đường đồng mức. Trong @sec:pot-continuous, ta cộng điện thế của các phần nhỏ của một vòng, một đĩa, một quả cầu và một đường thẳng. Trong @sec:pot-energy, ta tìm năng lượng của một hệ điện tích, của một quả cầu tích điện và của một hạt nhân urani, và thấy rằng năng lượng đó có thể được tính trong điện trường. Trong @sec:pot-laplace, ta biến định luật Gauss thành một phương trình cho chính điện thế và giải nó trên một lưới bằng phương pháp hồi phục. Bản đồ của @fig:pot-opening được tính theo cách đó, và phương pháp này cho điện trường tại một mũi nhọn. Trong @sec:pot-tray-lab, bạn đo một bản đồ như vậy bằng một khay nước muối, và @sec:pot-misconceptions bàn về sáu ý tưởng sai thường gặp về điện thế.
 
 ## Mục tiêu
 

@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/E1-electricity-and-magnetism/04-potential/summary.md
-source_hash: "bbe0f811"
+source_hash: "e1719bc1"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,11 @@ reviewed_by: ""
 - Một vỏ cầu có $V = kQ/R$ ở mọi điểm bên trong, nơi điện trường bằng không. Một quả cầu tích điện đều có $3kQ/2R$ ở tâm. Quanh một đường dài, $V_a - V_b = 2k\lambda\ln(b/a)$, và không thể đặt gốc điện thế ở rất xa. Các mặt đẳng thế của một thanh là những elip.
 - Một hệ điện tích điểm có năng lượng $U = \sum_\text{các cặp} kq_iq_j/r_{ij} = \tfrac12\sum_i q_iV_i$. Một vỏ cầu tích điện có $kQ^2/2R = \tfrac12 QV$, và một quả cầu tích điện đều có $\tfrac35 kQ^2/R$.
 - Cùng năng lượng đó có thể được tính trong điện trường, với mật độ năng lượng $u_E = \varepsilon_0E^2/2$. Năng lượng của một tia sét đã được tích trữ trong điện trường của đám mây.
+- Với $\mathbf{E} = -\nabla V$, định luật Gauss trở thành phương trình Poisson, $\nabla^2 V = -\rho/\varepsilon_0$. Nơi không có điện tích, nó là phương trình Laplace, $\nabla^2 V = 0$.
+- Trên một lưới vuông, phương trình Laplace nói rằng điện thế tại mỗi nút là trung bình của bốn điểm lân cận. Vậy trong khoảng không, $V$ không có cực đại hay cực tiểu, một điện tích không thể nằm yên ở đó ở cân bằng bền (định lí Earnshaw), và các giá trị trên biên của một vùng xác định $V$ bên trong.
+- Phương pháp hồi phục giải phương trình Laplace: thay mỗi giá trị tự do bằng trung bình của các điểm lân cận, hết lượt quét này tới lượt quét khác. Hồi phục quá mức, $V_\text{new} = V_\text{old} + \omega(\bar V - V_\text{old})$ với $1 < \omega < 2$, giảm số lượt quét: 90 thay cho 1269 trên một lưới $39 \times 39$ nút tự do.
+- Điện trường mạnh nhất ở các mũi nhọn của một vật dẫn. Ở đó không khí bị đánh thủng ở một điện áp thấp và phát sáng trong một phóng điện vầng quang, làm điện tích rò đi.
+- Trong một lớp nước muối mỏng, điện thế cũng tuân theo phương trình Laplace. Một pin 9 V và một đồng hồ vạn năng vẽ được bản đồ của nó. Khi đã đổi thang để loại bỏ độ sụt áp tại các điện cực, các số đọc có thể được so sánh với bản đồ tính được, bản đồ này cho khoảng \qty{0.73}{V/cm} ở tâm khay.
 
 ## Kí hiệu
 
@@ -30,3 +35,5 @@ reviewed_by: ""
 | $E_\mathrm{b}$ | điện trường đánh thủng của không khí | @sec:pot-potential |
 | $\nabla V$ | gradient của điện thế | @sec:pot-equipotentials |
 | $u_E$ | mật độ năng lượng điện trường | @sec:pot-energy |
+| $\nabla^2 V$ | toán tử Laplace của điện thế | @sec:pot-laplace |
+| $\omega$ | hệ số hồi phục quá mức | @sec:pot-laplace |

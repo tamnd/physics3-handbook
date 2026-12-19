@@ -1,0 +1,11 @@
+key: richardson1911
+type: article
+authors: [Lewis Fry Richardson]
+title: "The Approximate Arithmetical Solution by Finite Differences of Physical Problems Involving Differential Equations, with an Application to the Stresses in a Masonry Dam"
+journal: Philosophical Transactions of the Royal Society of London, Series A
+volume: 210
+year: 1911
+pages: "307-357"
+doi: 10.1098/rsta.1911.0009
+open: false
+note: The paper that solved Laplace's equation and other equations on a grid by repeated sweeps, done by hand. E1 Chapter 4 uses the same rule of the mean.
