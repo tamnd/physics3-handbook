@@ -25,3 +25,4 @@ go test ./...
 | `M1/hohmann` | M1, 12 | velocity Verlet | the burns and the time of the transfer from 300 km to the geostationary orbit by vis-viva; the flight reaches r_2 at the time pi sqrt(a^3/GM) to 1 part in 10^6 |
 | `M1/foucault` | M1, 13 | RK4 | the exact solution of the pendulum in the turning frame; the plane of the swing turns at Omega sin(phi) in Paris, at the pole, at the equator and in the south; cusps at the turning points |
 | `M1/slip-roll` | M1, 8 | exact steps of constant acceleration | the end of the slip, t* = v0 / (g (3.5 mu_k cos(theta) - sin(theta))), to 1 part in 10^9; rolling after t*; the energy lost over the sliding distance |
+| `E1/laplace` | E1, 4 and 5 | SOR (red-black) on a square grid; method of moments | the exact potential of coaxial cylinders, error of order h^2; C d/(eps0 w) of two strips in free space by the grid and by the method of moments, within 0.5 per cent; Gauss's law for the charges |

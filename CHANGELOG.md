@@ -7,6 +7,7 @@ All notable changes to the handbook are recorded in this file. The versions foll
 ### Added
 
 - `lean/book.json` from physics3-lean v0.0.5, with 43 ties of M1: the torque law and the conservation of angular momentum of a system of particles of chapter 9, the shell theorem of chapter 11, and the ties of v0.0.4. The tie of `orbit_dimensions` to `der:orbit-units`, which is no label of the text, is gone. `EDITION` pins physics3-lean v0.0.5 (commit d7a2901).
+- `sims/E1/laplace`, an SOR solver of Laplace's equation on a grid with fixed electrodes: its tests check it against the exact coaxial cylinders (error of order h^2) and the capacitance of two thin strips in free space against a method-of-moments solve. The figures `e1-04-sharp-point` (the field is strongest at a sharp point) and `e1-05-capacitor-fringe` (the fringe field and the charge on the two faces of a plate) draw its output (en, vi).
 
 ## [0.1.4] - 2026-12-20
 
