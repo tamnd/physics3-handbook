@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.79pt" height="105.99pt" viewBox="0 0 373.79 105.99">
 <!-- figure m1-07-bounce-lab-setup from figs/M1/m1-07-bounce-lab-setup.py, function setup; fig:bounce-lab-setup -->
-<metadata id="m3-figure">{"name": "m1-07-bounce-lab-setup", "source": "figs/M1/m1-07-bounce-lab-setup.py", "function": "setup", "labels": ["fig:bounce-lab-setup"], "sha256": "c4229648507c44415094c2b2d7a64b1ed213388400575481a409439b5dbd9620", "alt": "At the left, a ball is held at the height h0 above a hard floor, and a dashed line shows its fall. A phone lies on the floor beside the drop point, and short arcs show the sound of the bounce that reaches it. At the right, a graph of the height of the ball against the time t in seconds: the ball falls from 1 metre and bounces lower and lower. A click marks each landing, and the time between two clicks is marked tau n."}</metadata>
+<metadata id="m3-figure">{"name": "m1-07-bounce-lab-setup", "source": "figs/M1/m1-07-bounce-lab-setup.py", "function": "setup", "labels": ["fig:bounce-lab-setup"], "sha256": "dcac8d85684c685202282da9036f3a1f4a5cc4da2ea6c72a382674ad4bc018be", "alt": "At the left, a ball is held at the height h0 above a hard floor, and a dashed line shows its fall. A phone lies on the floor beside the drop point, and short arcs show the sound of the bounce that reaches it. At the right, a graph of the height of the ball against the time t in seconds: the ball falls from 1 metre and bounces lower and lower. A click marks each landing, and the time between two clicks is marked tau n."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

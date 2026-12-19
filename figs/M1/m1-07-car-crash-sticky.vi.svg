@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.84pt" height="144.94pt" viewBox="0 0 374.84 144.94">
 <!-- figure m1-07-car-crash-sticky from figs/M1/m1-07-car-crash-sticky.py, function crash; fig:car-crash-sticky -->
-<metadata id="m3-figure">{"name": "m1-07-car-crash-sticky", "source": "figs/M1/m1-07-car-crash-sticky.py", "function": "crash", "labels": ["fig:car-crash-sticky"], "sha256": "8b915a5db11239271ae11467f138ef53fcbaa19fccd2980f2331a12f8902a0a5", "alt": "Left: a car of 1200 kilograms moves right at 15.0 metres per second toward a parked car of 1500 kilograms. Below, after the collision, the two cars are locked together and move right at 6.67 metres per second. Right: two pairs of bars. The momentum bars before and after have the same height, 18 000 kilogram metres per second. The kinetic energy bar falls from 135 kilojoules before to 60 kilojoules after; the missing 75 kilojoules are shaded."}</metadata>
+<metadata id="m3-figure">{"name": "m1-07-car-crash-sticky", "source": "figs/M1/m1-07-car-crash-sticky.py", "function": "crash", "labels": ["fig:car-crash-sticky"], "sha256": "210efd890c24639449e3c52c594acee536f504f412a5e198e25c13babd0d0bcd", "alt": "Left: a car of 1200 kilograms moves right at 15.0 metres per second toward a parked car of 1500 kilograms. Below, after the collision, the two cars are locked together and move right at 6.67 metres per second. Right: two pairs of bars. The momentum bars before and after have the same height, 18 000 kilogram metres per second. The kinetic energy bar falls from 135 kilojoules before to 60 kilojoules after; the missing 75 kilojoules are shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

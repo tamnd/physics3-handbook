@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="343.33pt" height="155.67pt" viewBox="0 0 343.33 155.67">
 <!-- figure m1-07-restitution-vs-speed from figs/M1/m1-07-restitution-vs-speed.py, function vs_speed; fig:restitution-vs-speed -->
-<metadata id="m3-figure">{"name": "m1-07-restitution-vs-speed", "source": "figs/M1/m1-07-restitution-vs-speed.py", "function": "vs_speed", "labels": ["fig:restitution-vs-speed"], "sha256": "190c90862465904f7af5a8f2418b1deaa0f25a941ada298fa6ebc92c64ff262b", "alt": "A graph of the coefficient of restitution against the impact speed in metres per second, on a log scale from 0.01 to 100. The curve starts near 0.92 at the left and falls slowly, then faster, to about 0.50 at the right. It passes 0.80 at 1 metre per second. A dashed line at e equal to 1 is labelled elastic."}</metadata>
+<metadata id="m3-figure">{"name": "m1-07-restitution-vs-speed", "source": "figs/M1/m1-07-restitution-vs-speed.py", "function": "vs_speed", "labels": ["fig:restitution-vs-speed"], "sha256": "3cf6e06a2b28c0ca8cf81df494d1f8c28452e07efd85eb38aa9643af1b3fa303", "alt": "A graph of the coefficient of restitution against the impact speed in metres per second, on a log scale from 0.01 to 100. The curve starts near 0.92 at the left and falls slowly, then faster, to about 0.50 at the right. It passes 0.80 at 1 metre per second. A dashed line at e equal to 1 is labelled elastic."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

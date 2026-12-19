@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="329.39pt" height="189.22pt" viewBox="0 0 329.39 189.22">
 <!-- figure m1-07-available-energy from figs/M1/m1-07-available-energy.py, function available; fig:available-energy -->
-<metadata id="m3-figure">{"name": "m1-07-available-energy", "source": "figs/M1/m1-07-available-energy.py", "function": "available", "labels": ["fig:available-energy"], "sha256": "ac68c78a2a8984c1489746ca44f2038b71dc932f94eeb0e303eccbae2e30a25e", "alt": "Three cases of body 1 hitting body 2 at rest, with mass ratios m2 over m1 of 0.25, 1 and 4; body 2 is drawn small, equal and large. Under each, a bar of the same total height K is split in two parts: the lower part, K cm, which no collision can change, and the upper shaded part, K rel, which a collision can use. The upper part is 20, 50 and 80 percent of the bar."}</metadata>
+<metadata id="m3-figure">{"name": "m1-07-available-energy", "source": "figs/M1/m1-07-available-energy.py", "function": "available", "labels": ["fig:available-energy"], "sha256": "3da027b35b1a6cf09c034a6973f3751358dde14b9e16b2ab36e0cba74462b72f", "alt": "Three cases of body 1 hitting body 2 at rest, with mass ratios m2 over m1 of 0.25, 1 and 4; body 2 is drawn small, equal and large. Under each, a bar of the same total height K is split in two parts: the lower part, K cm, which no collision can change, and the upper shaded part, K rel, which a collision can use. The upper part is 20, 50 and 80 percent of the bar."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
