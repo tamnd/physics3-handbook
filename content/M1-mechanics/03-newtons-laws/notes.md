@@ -14,7 +14,7 @@ The three laws in the Latin of the *Principia* (1687), with a plain English tran
 Newton did not use the equation $\mathbf{F} = m\mathbf{a}$. He wrote in words and in geometry. Leonhard Euler wrote the second law as differential equations in components in 1750, and that is the form of this chapter.
 :::
 
-Newton tested the third law himself. In the Scholium after the laws he describes collisions of balls that hang on strings 10 feet long, and a lodestone and a piece of iron that float together on water and do not move off [@newton1999, Scholium to the laws]. In 1927 Furusawa, Hill and Parkinson timed sprinters with coils of wire along the track and a magnet on the runner. They found that the speed rises as $V(1 - e^{-t/k})$, the model that @sec:equations-of-motion fits to the race of 2009 [@furusawa1927].
+Newton tested the third law himself. In the Scholium after the laws he describes collisions of balls that hang on strings 10 feet long. He also describes a lodestone and a piece of iron that float together on water and do not move off [@newton1999, Scholium to the laws]. In 1927 Furusawa, Hill and Parkinson timed sprinters with coils of wire along the track and a magnet on the runner. They found that the speed rises as $V(1 - e^{-t/k})$, the model that @sec:equations-of-motion fits to the race of 2009 [@furusawa1927].
 
 The kilogram of 1889 was a cylinder of platinum and iridium, the International Prototype. The redefinition of 2019 fixed the Planck constant, and two methods now realise the kilogram: the Kibble balance and the count of atoms in a sphere of silicon 28 [@bipm2019; @robinson2016].
 
@@ -24,6 +24,10 @@ The kilogram of 1889 was a cylinder of platinum and iridium, the International P
 - A phone has an accelerometer, a small mass on springs. It measures the force that the case must exert on the mass, and the second law turns this force into an acceleration. Chapter 13 explains why such a sensor reads zero in free fall.
 - Coaches and sports scientists fit models like @mod:sprinter to the split times of races, to compare the start and the top speed of runners [@graubner2011].
 - Engineers size the brakes of cars, lifts and trains from $\mathbf{F}_\text{net} = m\mathbf{a}$, as in @ex:car-braking.
+
+## Where it goes
+
+Each later chapter of this volume starts from the three laws. Chapter 4 finds the forces that go into $\mathbf{F}_\text{net}$: weight, the normal force, friction, springs, tension and drag. Chapter 5 adds the second law over time and the third law over a pair, and finds that momentum is conserved. Chapter 6 adds it over distance, as @eq:force-of-x began to do, and finds the work and the kinetic energy. Chapters 8 and 9 write the laws for a body that turns. Chapter 11 adds the law of gravitation, and Chapter 12 solves the equation of motion of a planet. Chapter 13 returns to the frames that are not inertial, and measures the turning of the Earth. The Euler method of @sec:equations-of-motion comes back in each chapter that solves an equation of motion by computer.
 
 ## Other books
 

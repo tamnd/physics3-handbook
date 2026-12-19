@@ -155,8 +155,8 @@ def euler_steps(c):
         f.mark(ti, vi, "s", color="series2", s=0.06)
     for ti, vi in zip(tm5, vm5):
         f.mark(ti, vi, "^", color="series3")
-    _key(c, 4.6, 2.2, [(None, "ink", "solid", "exact"), ("o", "series1", "solid", r"Euler, $h = 0.5$ s"),
-                       ("s", "series2", "", r"Euler, $h = 0.1$ s"), ("^", "series3", "", r"midpoint, $h = 0.5$ s")])
+    _key(c, 4.6, 2.2, [(None, "ink", "solid", "exact"), ("o", "series1", "solid", r"Euler, $\Delta t = 0.5$ s"),
+                       ("s", "series2", "", r"Euler, $\Delta t = 0.1$ s"), ("^", "series3", "", r"midpoint, $\Delta t = 0.5$ s")])
 
 
 @figure("m1-03-euler-error", size=(WIDE, 2.4), alt=ALT_EERR)
@@ -175,7 +175,7 @@ def euler_error(c):
     assert ee.max() < 1 and em.min() > 1e-5
     ms = 1000 * hs
     f = Frame(c, (8, 600), (1e-5, 1), (0, 0, 7.6, 4.4), logx=True, logy=True)
-    f.axes(xlabel=r"h\,(\mathrm{ms})", ylabel=r"\text{error of}\ v\ \text{at}\ 2\ \mathrm{s}\,(\mathrm{m/s})",
+    f.axes(xlabel=r"\Delta t\,(\mathrm{ms})", ylabel=r"\text{error of}\ v\ \text{at}\ 2\ \mathrm{s}\,(\mathrm{m/s})",
            xticks=[10, 30, 100, 300], xticklabels=["10", "30", "100", "300"],
            yticks=[10.0**k for k in range(-5, 1)], yticklabels=[f"10^{{{k}}}" if k else "1" for k in range(-5, 1)])
     gh = hs[2:]  # the guides of slope 1 and 2, from 12.5 ms to 100 ms

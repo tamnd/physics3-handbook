@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="192.36pt" height="120.92pt" viewBox="0 0 192.36 120.92">
 <!-- figure m1-03-exr-chain-table from figs/M1/m1-03-problems.py, function chain_table; fig:exr-chain-table -->
-<metadata id="m3-figure">{"name": "m1-03-exr-chain-table", "source": "figs/M1/m1-03-problems.py", "function": "chain_table", "labels": ["fig:exr-chain-table"], "sha256": "b24ea878370851b0aa66147bdf52c77c404e6a2e1890dfa5cbcef4f2ff4fb3ff", "alt": "A chain on a table with a length y over the edge, of total length L."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-exr-chain-table", "source": "figs/M1/m1-03-problems.py", "function": "chain_table", "labels": ["fig:exr-chain-table"], "sha256": "5aeda99f11bdfdcc6a756cc6276eacb4a270a45321ce62290cb35cab563aaab7", "alt": "A chain on a table with a length y over the edge, of total length L."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

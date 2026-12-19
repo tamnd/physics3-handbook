@@ -1,0 +1,11 @@
+title: Hệ quy chiếu có gia tốc
+budget: 36
+concepts: [non-inertial-frame, inertial-force, proper-acceleration, equivalence-principle, tidal-force, rotating-frame, centrifugal-force, coriolis-force, euler-force]
+figures: [m1-13-opening-bus-pendulum, m1-13-predict-tower-drop, m1-13-bus-two-frames, m1-13-inertial-force-vector, m1-13-lift-frames, m1-13-accelerometer-model, m1-13-phone-free-fall-record, m1-13-einstein-elevator, m1-13-falling-frame-inertial, m1-13-equivalence-tests, m1-13-microscope-satellite, m1-13-tidal-field, m1-13-two-bulges, m1-13-spring-neap, m1-13-tide-gauge-record, m1-13-rotating-vector-derivative, m1-13-rotating-frame-terms, m1-13-turntable-paths, m1-13-fixed-point-rotating, m1-13-exr-car-curve, m1-13-exr-merry-go-round-aim, m1-13-exr-black-hole, m1-13-exr-euler-turntable]
+sims: []
+data: [equivalence-tests, boston-tide-2025]
+sources: [kleppner2014, morin2008, french1971, feynman1963, newton1687, will2014, eotvos1922, roll1964, braginsky1972, schlamminger2008, williams2012, touboul2017, touboul2022, noaa2026, usno2026, williams2024, pitjeva2009]
+source: content/M1-mechanics/13-accelerated-frames/chapter.yaml
+source_hash: "708dfa08"
+translator: agent:m1ch13
+reviewed_by: ""

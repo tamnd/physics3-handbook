@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="276.44pt" height="184.25pt" viewBox="0 0 276.44 184.25">
 <!-- figure m1-03-lift-scale-fbd from figs/M1/m1-03-second-law.py, function lift_scale; fig:lift-scale-fbd -->
-<metadata id="m3-figure">{"name": "m1-03-lift-scale-fbd", "source": "figs/M1/m1-03-second-law.py", "function": "lift_scale", "labels": ["fig:lift-scale-fbd"], "sha256": "63dd182da4933df0c6135b8a84b4ae98601c572e0a4a5b74eb5fa25ed3350211", "alt": "A person on a scale in a lift that speeds up going up; the free-body diagram has the weight of 589 newtons down and the normal force of 679 newtons up."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-lift-scale-fbd", "source": "figs/M1/m1-03-second-law.py", "function": "lift_scale", "labels": ["fig:lift-scale-fbd"], "sha256": "02d6ca62a6a137b73f3c63a32f64c51926547bd5e8c66f3af50fb987ebd6c98f", "alt": "A person on a scale in a lift that speeds up going up; the free-body diagram has the weight of 589 newtons down and the normal force of 679 newtons up."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

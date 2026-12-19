@@ -1,7 +1,7 @@
 ---
 title: Lực cản
 source: content/M1-mechanics/04-everyday-forces/06-drag.md
-source_hash: "32d61a03"
+source_hash: "5a44752a"
 translator: agent:m1ch04
 reviewed_by: ""
 ---
@@ -58,25 +58,25 @@ $$ v(t) = v_t \tanh\frac{gt}{v_t}. $$ {#eq:fall-tanh}
 Thời gian $v_t/g$ đặt thang đo cho chuyển động rơi. Sau $2v_t/g$, tốc độ bằng $\tanh 2 = 96$ phần trăm của $v_t$, và sau $3v_t/g$ nó bằng 99,5 phần trăm. Lấy tích phân thêm một lần, quãng đường rơi được là $y = (v_t^2/g)\ln\cosh(gt/v_t)$. @fig:fall-with-drag vẽ tốc độ của ba chồng tờ lọc lọc cà phê.
 
 ::: figure fig:fall-with-drag {fig=m1-04-fall-with-drag width=0.85 interactive=fall-with-drag}
-Tốc độ theo thời gian khi rơi không vận tốc đầu với lực cản bậc hai, @eq:fall-tanh, cho các chồng 1, 2 và 4 tờ lọc cà phê với $C_\mathrm{D}A = 0{,}0135\ \mathrm{m^2}$ và 1,0 g cho mỗi tờ. Các tốc độ giới hạn là 1,10, 1,55 và 2,20 m/s. Đường nét đứt là rơi tự do, $v = gt$. Trong hình động, bạn chọn khối lượng và diện tích, và đường cong cùng tốc độ giới hạn của nó thay đổi theo.
+Tốc độ theo thời gian khi rơi không vận tốc đầu với lực cản bậc hai, @eq:fall-tanh, cho các chồng 1, 2 và 4 tờ lọc cà phê với $C_\mathrm{D}A = \qty{0.0135}{m^2}$ và 1,0 g cho mỗi tờ. Các tốc độ giới hạn là 1,10, 1,55 và 2,20 m/s. Đường nét đứt là rơi tự do, $v = gt$. Trong hình động, bạn chọn khối lượng và diện tích, và đường cong cùng tốc độ giới hạn của nó thay đổi theo.
 :::
 
 Với lực cản bậc nhất, cùng phương trình đó với $bv$ thay cho $Bv^2$ cho $v = v_t\,(1 - e^{-t/\tau})$ với $\tau = m/b$ và $v_t = g\tau$. Chương 3 đã giải phương trình này cho một lực không đổi có lực cản bậc nhất.
 
 ::: example ex:skydiver (Người nhảy dù và giọt mưa)
-Tìm tốc độ giới hạn của một người nhảy dù 80 kg, kể cả đồ nghề, rơi ở tư thế nằm sấp với $C_\mathrm{D} = 0{,}60$ và $A = 0{,}70\ \mathrm{m^2}$, trong không khí có khối lượng riêng $1{,}20\ \mathrm{kg/m^3}$. Sau đó tìm tốc độ giới hạn của một giọt mưa đường kính 2,0 mm, với $C_\mathrm{D} = 0{,}50$.
+Tìm tốc độ giới hạn của một người nhảy dù 80 kg, kể cả đồ nghề, rơi ở tư thế nằm sấp với $C_\mathrm{D} = 0{,}60$ và $A = \qty{0.70}{m^2}$, trong không khí có khối lượng riêng $\qty{1.20}{kg/m^3}$. Sau đó tìm tốc độ giới hạn của một giọt mưa có đường kính $d = \qty{2.0}{mm}$, với hệ số cản 0,50. Lấy $g = \const{g}$.
 
-@fig:ex-skydiver-fbd vẽ hai lực khi vật rơi với tốc độ giới hạn: trọng lượng hướng xuống và lực cản hướng lên, có độ lớn bằng nhau. Với người nhảy dù, $C_\mathrm{D}A = 0{,}42\ \mathrm{m^2}$, và @eq:terminal-speed cho
-$$ v_t = \sqrt{\frac{2 \times 80 \times 9.81}{0.60 \times 1.20 \times 0.70}}\ \mathrm{m/s} = 56\ \mathrm{m/s}, $$
-khoảng 200 km/h. Thang thời gian là $v_t/g = 5{,}7\ \mathrm{s}$, nên chị đạt 96 phần trăm của $v_t$ sau 11 s, và lúc đó chị đã rơi khoảng 420 m.
+@fig:ex-skydiver-fbd vẽ hai lực khi vật rơi với tốc độ giới hạn: trọng lượng hướng xuống và lực cản hướng lên, có độ lớn bằng nhau. Với người nhảy dù, $C_\mathrm{D}A = 0{,}60 \times \qty{0.70}{m^2} = \qty{0.42}{m^2}$, và @eq:terminal-speed cho
+$$ v_t = \sqrt{\frac{2 \times \qty{80}{kg} \times \const{g}}{0.60 \times \qty{1.20}{kg/m^3} \times \qty{0.70}{m^2}}} = \qty{56}{m/s}, $$
+khoảng 200 km/h. Thang thời gian là $v_t/g = \qty{5.7}{s}$, nên chị đạt 96 phần trăm của $v_t$ sau 11 s, và lúc đó chị đã rơi khoảng 420 m.
 
-Giọt mưa có khối lượng $m = \rho_\text{water}\pi d^3/6 = 998 \times \pi \times (2{,}0 \times 10^{-3})^3/6\ \mathrm{kg} = 4{,}2 \times 10^{-6}\ \mathrm{kg}$ và diện tích $A = \pi d^2/4 = 3{,}1 \times 10^{-6}\ \mathrm{m^2}$. Khi đó
-$$ v_t = \sqrt{\frac{2 \times 4.2 \times 10^{-6} \times 9.81}{0.50 \times 1.20 \times 3.1 \times 10^{-6}}}\ \mathrm{m/s} = 6.6\ \mathrm{m/s}. $$
-Các giọt mưa cỡ này đo được rơi với tốc độ 6,5 m/s. Thang thời gian là $v_t/g = 0{,}67\ \mathrm{s}$, nên một giọt mưa rơi từ đám mây cao 1 km gần như rơi suốt quãng đường với tốc độ giới hạn. Nếu không có lực cản, nó sẽ chạm đất với tốc độ $\sqrt{2gh} = 140\ \mathrm{m/s}$.
+Giọt mưa có khối lượng $m = \rho_\text{water}\pi d^3/6 = \qty{998}{kg/m^3} \times \pi \times (\qty{2.0e-3}{m})^3/6 = \qty{4.18e-6}{kg}$ và diện tích $A = \pi d^2/4 = \qty{3.14e-6}{m^2}$. Khi đó
+$$ v_t = \sqrt{\frac{2 \times \qty{4.18e-6}{kg} \times \const{g}}{0.50 \times \qty{1.20}{kg/m^3} \times \qty{3.14e-6}{m^2}}} = \qty{6.6}{m/s}. $$
+Các giọt mưa cỡ này đo được rơi với tốc độ 6,5 m/s. Thang thời gian là $v_t/g = \qty{0.67}{s}$, nên một giọt mưa rơi từ đám mây ở độ cao $h = \qty{1}{km}$ gần như rơi suốt quãng đường với tốc độ giới hạn. Nếu không có lực cản, nó sẽ chạm đất với tốc độ $\sqrt{2gh} = \qty{140}{m/s}$.
 :::
 
 ::: figure fig:ex-skydiver-fbd {fig=m1-04-ex-skydiver-fbd width=0.7}
-@ex:skydiver. Các giản đồ lực khi rơi với tốc độ giới hạn, không cùng tỉ lệ. (a) Người nhảy dù nằm sấp, với trọng lượng 785 N và một lực cản bằng nó hướng lên. (b) Giọt mưa 2 mm, với trọng lượng $4{,}1 \times 10^{-5}\ \mathrm{N}$ và một lực cản bằng nó hướng lên.
+@ex:skydiver. Các giản đồ lực khi rơi với tốc độ giới hạn, không cùng tỉ lệ. (a) Người nhảy dù nằm sấp, với trọng lượng 785 N và một lực cản bằng nó hướng lên. (b) Giọt mưa 2 mm, với trọng lượng $\qty{4.1e-5}{N}$ và một lực cản bằng nó hướng lên.
 :::
 
 ## Giọt mưa

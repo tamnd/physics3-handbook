@@ -272,6 +272,21 @@
   dim: M L^-1
   unit: kg/m
   home: M1/04-everyday-forces
+- symbol: \eta
+  name: viscosity of a fluid
+  dim: M L^-1 T^-1
+  unit: Pa s
+  home: M1/04-everyday-forces
+- symbol: L
+  name: length of a string
+  dim: L
+  unit: m
+  home: M1/04-everyday-forces
+- symbol: \alpha
+  name: angle of a string to the vertical
+  dim: 1
+  unit: rad
+  home: M1/04-everyday-forces
 - symbol: X
   name: x coordinate of the centre of mass
   dim: L
@@ -417,6 +432,26 @@
   dim: 1
   unit: 1
   home: M1/13-accelerated-frames
+- symbol: A
+  name: acceleration of a frame
+  dim: L T^-2
+  unit: m/s^2
+  home: M1/13-accelerated-frames
+- symbol: \rho
+  name: distance from the axis of rotation
+  dim: L
+  unit: m
+  home: M1/13-accelerated-frames
+- symbol: H
+  name: height of the equilibrium tide
+  dim: L
+  unit: m
+  home: M1/13-accelerated-frames
+- symbol: L
+  name: length of a pendulum or a strap
+  dim: L
+  unit: m
+  home: M1/13-accelerated-frames
 
 # E1 Electricity and Magnetism
 
@@ -515,3 +550,23 @@
   dim: M L^-2
   unit: kg/m^2
   home: E1/02-electric-field
+- symbol: \Phi_E
+  name: electric flux
+  dim: M L^3 T^-3 I^-1
+  unit: N m^2/C
+  home: E1/03-gauss-law
+- symbol: \Omega
+  name: solid angle
+  dim: 1
+  unit: sr
+  home: E1/03-gauss-law
+- symbol: a
+  name: side of a cube; inner radius; radius of a disc
+  dim: L
+  unit: m
+  home: E1/03-gauss-law
+- symbol: b
+  name: outer radius of a shell or a tube
+  dim: L
+  unit: m
+  home: E1/03-gauss-law

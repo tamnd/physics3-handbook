@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="205.04pt" height="174.21pt" viewBox="0 0 205.04 174.21">
 <!-- figure m1-03-walking-forces from figs/M1/m1-03-third-law.py, function walking_forces; fig:walking-forces -->
-<metadata id="m3-figure">{"name": "m1-03-walking-forces", "source": "figs/M1/m1-03-third-law.py", "function": "walking_forces", "labels": ["fig:walking-forces"], "sha256": "fe697a4945aa4afc7edda3bf479a9bb5defffbe509771ab3105a32fbdfcb2673", "alt": "A walker with the force of the floor on the rear foot forward and up, and the force of the foot on the floor back and down."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-walking-forces", "source": "figs/M1/m1-03-third-law.py", "function": "walking_forces", "labels": ["fig:walking-forces"], "sha256": "304407fda09eee5a38ba24752f2af7007aab17b07a38e77a9e97c2356a5940f4", "alt": "A walker with the force of the floor on the rear foot forward and up, and the force of the foot on the floor back and down."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -9,19 +9,20 @@ The forces of this chapter are the forces of daily life, and daily life gives ea
 :::
 
 ::: figure fig:misconception-normal-equals-weight {fig=m1-04-misconception-normal-equals-weight width=1.0}
-Three bodies of 1.0 kg, each with the weight $F_g = 9.81\ \mathrm{N}$, drawn to one scale. (a) A book at rest on a table, pressed down by a hand with 5.0 N: $F_N = 14.81\ \mathrm{N}$. (b) A block at rest on a slope of 30°: $F_N = mg\cos 30° = 8.50\ \mathrm{N}$, and static friction holds it along the slope. (c) A parcel on the floor of a lift that accelerates upward at $2.0\ \mathrm{m/s^2}$: $F_N = 11.81\ \mathrm{N}$.
+<!-- phb:allow U008 9.81 N is the weight of a body of 1.0 kg, not the constant g -->
+Three bodies of 1.0 kg, each with the weight $F_g = \qty{9.81}{N}$, drawn to one scale. (a) A book at rest on a table, pressed down by a hand with 5.0 N: $F_N = \qty{14.81}{N}$. (b) A block at rest on a slope of 30°: $F_N = mg\cos 30° = \qty{8.50}{N}$, and static friction holds it along the slope. (c) A parcel on the floor of a lift that accelerates upward at $\qty{2.0}{m/s^2}$: $F_N = \qty{11.81}{N}$.
 :::
 
 ::: misconception mis:friction-opposes-motion (Friction always opposes the motion of the body)
-"Friction always acts backward, against the motion." Friction opposes the slip between two surfaces, not the motion of the body. Look at a box of 20 kg on the bed of a truck that speeds up at $1.5\ \mathrm{m/s^2}$, in @fig:misconception-friction-opposes-motion. The box speeds up with the truck, so a forward force of $20 \times 1.5\ \mathrm{N} = 30\ \mathrm{N}$ must act on it. The only horizontal force on the box is static friction from the bed, so friction points forward, in the direction of the motion. Without it the bed would slide forward under the box. With $\mu_s = 0.40$ the box stays in place up to an acceleration of $\mu_s g = 3.9\ \mathrm{m/s^2}$. The same holds for your foot when you walk and for the tyres of a car that speeds up. See @sec:friction.
+"Friction always acts backward, against the motion." Friction opposes the slip between two surfaces, not the motion of the body. Look at a box of 20 kg on the bed of a truck that speeds up at $\qty{1.5}{m/s^2}$, in @fig:misconception-friction-opposes-motion. The box speeds up with the truck, so a forward force of $\qty{20}{kg} \times \qty{1.5}{m/s^2} = \qty{30}{N}$ must act on it. The only horizontal force on the box is static friction from the bed, so friction points forward, in the direction of the motion. Without it the bed would slide forward under the box. With $\mu_s = 0.40$ the box stays in place up to an acceleration of $\mu_s g = \qty{3.9}{m/s^2}$. The same holds for your foot when you walk and for the tyres of a car that speeds up. See @sec:friction.
 :::
 
 ::: figure fig:misconception-friction-opposes-motion {fig=m1-04-misconception-friction-opposes-motion width=1.0}
-(a) A box of 20 kg on the bed of a truck that speeds up to the right at $1.5\ \mathrm{m/s^2}$; the box does not slide on the bed. (b) The free-body diagram of the box: the weight, the normal force of the bed, and the static friction $f_s = 30\ \mathrm{N}$, which points forward, in the direction of the motion and of the acceleration.
+(a) A box of 20 kg on the bed of a truck that speeds up to the right at $\qty{1.5}{m/s^2}$; the box does not slide on the bed. (b) The free-body diagram of the box: the weight, the normal force of the bed, and the static friction $F_{f,s} = \qty{30}{N}$, which points forward, in the direction of the motion and of the acceleration.
 :::
 
 ::: misconception mis:friction-area (Friction grows with the area of contact)
-"A wide tyre or a brick on its large face grips better, because more surface touches." Dry friction, $f_k = \mu_k F_N$ or at most $\mu_s F_N$, does not depend on the apparent area. The real contact is made at the tips of small bumps, and the real area of contact grows with the load, not with the apparent area. A larger face spreads the same load over more bumps, and each bump presses less. @fig:friction-area shows the brick on two faces with the same friction. A tyre is a different case: rubber does not follow the model of dry friction, as @sec:friction explains.
+"A wide tyre or a brick on its large face grips better, because more surface touches." Dry friction, $F_{f,k} = \mu_k F_N$ or at most $\mu_s F_N$, does not depend on the apparent area. The real contact is made at the tips of small bumps, and the real area of contact grows with the load, not with the apparent area. A larger face spreads the same load over more bumps, and each bump presses less. @fig:friction-area shows the brick on two faces with the same friction. A tyre is a different case: rubber does not follow the model of dry friction, as @sec:friction explains.
 :::
 
 ::: misconception mis:heavy-slides-faster (A heavier body slides down a slope faster)

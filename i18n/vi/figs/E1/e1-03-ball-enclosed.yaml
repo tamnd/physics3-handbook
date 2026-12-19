@@ -1,0 +1,6 @@
+# The labels of figs/E1/e1-03-ball-enclosed.py in Vietnamese.
+'(a)~a sphere inside the ball': '(a)~một mặt cầu bên trong quả cầu'
+'(b)~charge, area and field': '(b)~điện tích, diện tích và điện trường'
+'(a) A disc in light colour, the cross-section of a uniform ball of radius R, with a dashed circle of radius r inside it; the region inside the dashed circle is darker. (b) A graph against r over R from 0 to 1: the enclosed charge rises as the cube, the area as the square, and the field, their ratio, as a straight line.': '(a) Một hình tròn màu nhạt, mặt cắt của một quả cầu đều bán kính R, với một đường tròn nét đứt bán kính r bên trong; miền trong đường tròn nét đứt có màu đậm hơn. (b) Đồ thị theo r chia R từ 0 đến 1: điện tích bao trong tăng theo lập phương, diện tích theo bình phương, và điện trường, tỉ số của chúng, theo một đường thẳng.'
+'$q_\text{enc}$': '$q_\text{enc}$'
+'$q_\text{enc}/Q$': '$q_\text{enc}/Q$'

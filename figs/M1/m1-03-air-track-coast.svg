@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="293pt" height="146.48pt" viewBox="0 0 293 146.48">
 <!-- figure m1-03-air-track-coast from figs/M1/m1-03-first-law.py, function air_track_coast; fig:air-track-coast -->
-<metadata id="m3-figure">{"name": "m1-03-air-track-coast", "source": "figs/M1/m1-03-first-law.py", "function": "air_track_coast", "labels": ["fig:air-track-coast"], "sha256": "0f37f701826a846599f2d46464aaae4cf6384532020882ccf78cdf08d6a56be4", "alt": "Speed of a glider on a level air track against time, with error bars, all near 0.50 metres per second, and a horizontal line."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-air-track-coast", "source": "figs/M1/m1-03-first-law.py", "function": "air_track_coast", "labels": ["fig:air-track-coast"], "sha256": "3b510691a3e748cc1291ff51c3e36addcf2366a1f48773402bb99845df9266ed", "alt": "Speed of a glider on a level air track against time, with error bars, all near 0.50 metres per second, and a horizontal line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="209.64pt" height="234.07pt" viewBox="0 0 209.64 234.07">
 <!-- figure m1-12-launch-family from figs/M1/m1-12-launch-family.py, function launch_family; fig:launch-family -->
-<metadata id="m3-figure">{"name": "m1-12-launch-family", "source": "figs/M1/m1-12-launch-family.py", "function": "launch_family", "labels": ["fig:launch-family"], "sha256": "bee4b044073930751131bb90a07d5e47dbda41330dae19e8713545254eddd361", "alt": "Five orbits that all pass through one launch point above a central dot, where the velocity is horizontal. The slowest launch gives a small ellipse that dips close to the centre, the circular speed gives a circle, faster launches give larger ellipses that reach far below the centre, and a dashed open curve shows the parabola of escape at the square root of two times the circular speed."}</metadata>
+<metadata id="m3-figure">{"name": "m1-12-launch-family", "source": "figs/M1/m1-12-launch-family.py", "function": "launch_family", "labels": ["fig:launch-family"], "sha256": "86852ce9a226e905bfce728eacabc46c6512d2dc9cefd3686fdb24d8d8ac1b2c", "alt": "Five orbits that all pass through one launch point above a central dot, where the velocity is horizontal. The slowest launch gives a small ellipse that dips close to the centre, the circular speed gives a circle, faster launches give larger ellipses that reach far below the centre, and a dashed open curve shows the parabola of escape at the square root of two times the circular speed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -102,15 +102,15 @@
 <use xlink:href="#glyph-1-1" x="131.477" y="14.098"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="91.956" y="86.785"/>
+<use xlink:href="#glyph-0-3" x="91.956" y="72.713"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="98.753" y="86.785"/>
+<use xlink:href="#glyph-0-5" x="98.753" y="72.713"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-6" x="107.023" y="86.785"/>
-<use xlink:href="#glyph-0-7" x="111.176" y="86.785"/>
-<use xlink:href="#glyph-0-8" x="113.141" y="86.785"/>
+<use xlink:href="#glyph-0-6" x="107.023" y="72.713"/>
+<use xlink:href="#glyph-0-7" x="111.176" y="72.713"/>
+<use xlink:href="#glyph-0-8" x="113.141" y="72.713"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="89.88" y="97.458"/>

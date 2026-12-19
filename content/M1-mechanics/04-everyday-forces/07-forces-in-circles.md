@@ -16,15 +16,15 @@ In the frame of the ground no force pushes the body outward. A passenger in a ca
 
 ## A car on a flat curve
 
-A car drives around a flat curve of radius $r$ at the constant speed $v$. @fig:flat-curve shows the forces. The weight and the normal force are vertical, so they cannot point to the centre. The only horizontal force is the friction of the road on the tyres. So friction is the centripetal force here: $f = mv^2/r$.
+A car drives around a flat curve of radius $r$ at the constant speed $v$. @fig:flat-curve shows the forces. The weight and the normal force are vertical, so they cannot point to the centre. The only horizontal force is the friction of the road on the tyres. So friction is the centripetal force here: $F_f = mv^2/r$.
 
 ::: figure fig:flat-curve {fig=m1-04-flat-curve width=1.0}
-(a) A car on a flat curve, seen from above. The velocity $\mathbf{v}$ is along the road, and the friction $\mathbf{f}_s$ of the road points to the centre of the curve. (b) The free-body diagram in the vertical plane through the centre: the weight, the normal force, and the friction toward the centre.
+(a) A car on a flat curve, seen from above. The velocity $\mathbf{v}$ is along the road, and the friction $\mathbf{F}_{f,s}$ of the road points to the centre of the curve. (b) The free-body diagram in the vertical plane through the centre: the weight, the normal force, and the friction toward the centre.
 :::
 
 The friction is static. A tyre that rolls does not slip on the road, sideways or forward, so its contact patch is at rest on the road for the moment it touches. Static friction can be as large as $\mu_s F_N = \mu_s mg$. The car holds the curve while $mv^2/r \le \mu_s mg$, which gives the largest speed
 $$ v_\text{max} = \sqrt{\mu_s g r}. $$ {#eq:flat-curve-vmax}
-The mass cancels: a truck and a small car have the same top speed on the same curve, if their tyres have the same $\mu_s$. For a curve of radius 100 m on a dry road with $\mu_s = 0.8$, $v_\text{max} = \sqrt{0.8 \times 9.81 \times 100}\ \mathrm{m/s} = 28\ \mathrm{m/s}$, about 100 km/h. On ice $\mu_s$ falls to about 0.1, and $v_\text{max}$ falls by a factor of $\sqrt{8} \approx 2.8$. A car that goes faster than $v_\text{max}$ slides, and kinetic friction, which is smaller, cannot bring it back to the curve.
+The mass cancels: a truck and a small car have the same top speed on the same curve, if their tyres have the same $\mu_s$. For a curve of radius 100 m on a dry road with $\mu_s = 0.8$, $v_\text{max} = \sqrt{0.8 \times \const{g} \times \qty{100}{m}} = \qty{28}{m/s}$, about 100 km/h. On ice $\mu_s$ falls to about 0.1, and $v_\text{max}$ falls by a factor of $\sqrt{8} \approx 2.8$. A car that goes faster than $v_\text{max}$ slides, and kinetic friction, which is smaller, cannot bring it back to the curve.
 
 ## A banked curve
 
@@ -38,22 +38,22 @@ First take a road with no friction. The forces are the weight and the normal for
 $$ \tan\theta = \frac{v^2}{gr}. $$ {#eq:banked-curve}
 At this one speed, the design speed $v_d = \sqrt{gr\tan\theta}$, a car can take the curve on ice. Engineers choose the bank angle so that the traffic of the road needs little friction.
 
-At another speed, friction makes up the difference. Below the design speed the normal force by itself gives too much force toward the centre, and the car tends to slide down the bank. Static friction then points up the bank. Above the design speed the normal force gives too little, and friction points down the bank, toward the centre. Let $f$ be the friction down the bank. The two equations are then $F_N\sin\theta + f\cos\theta = mv^2/r$ toward the centre and $F_N\cos\theta - f\sin\theta = mg$ vertically. Their solution is
-$$ F_N = m\left(g\cos\theta + \frac{v^2}{r}\sin\theta\right), \qquad f = m\left(\frac{v^2}{r}\cos\theta - g\sin\theta\right). $$ {#eq:banked-friction}
-A negative $f$ points up the bank. The car stays on the curve while $|f| \le \mu_s F_N$, so a road with friction has a range of safe speeds around $v_d$.
+At another speed, friction makes up the difference. Below the design speed the normal force by itself gives too much force toward the centre, and the car tends to slide down the bank. Static friction then points up the bank. Above the design speed the normal force gives too little, and friction points down the bank, toward the centre. Let $F_f$ be the friction down the bank. The two equations are then $F_N\sin\theta + F_f\cos\theta = mv^2/r$ toward the centre and $F_N\cos\theta - F_f\sin\theta = mg$ vertically. Their solution is
+$$ F_N = m\left(g\cos\theta + \frac{v^2}{r}\sin\theta\right), \qquad F_f = m\left(\frac{v^2}{r}\cos\theta - g\sin\theta\right). $$ {#eq:banked-friction}
+A negative $F_f$ points up the bank. The car stays on the curve while $|F_f| \le \mu_s F_N$, so a road with friction has a range of safe speeds around $v_d$.
 
 ::: example ex:banked-curve (The design speed of a banked curve)
-A curve of a road has the radius 200 m and is banked at 10°. Find the design speed. Then find the friction on a car of 1200 kg at 10 m/s and at 25 m/s, and the least $\mu_s$ that each speed needs.
+A curve of a road has the radius $r = \qty{200}{m}$ and is banked at 10°. Find the design speed. Then find the friction on a car of 1200 kg at 10 m/s and at 25 m/s, and the least $\mu_s$ that each speed needs.
 
 @fig:banked-curve gives the free-body diagrams. @eq:banked-curve gives the design speed:
-$$ v_d = \sqrt{gr\tan\theta} = \sqrt{9.81 \times 200 \times 0.1763}\ \mathrm{m/s} = 18.6\ \mathrm{m/s}, $$
+$$ v_d = \sqrt{gr\tan\theta} = \sqrt{\const{g} \times \qty{200}{m} \times 0.1763} = \qty{18.6}{m/s}, $$
 about 67 km/h.
 
-At 10 m/s, $v^2/r = 0.50\ \mathrm{m/s^2}$. @eq:banked-friction gives $f = 1200 \times (0.50 \times 0.985 - 9.81 \times 0.174)\ \mathrm{N} = -1450\ \mathrm{N}$, so the friction of 1450 N points up the bank. The normal force is $F_N = 11\,700\ \mathrm{N}$, and the car needs $\mu_s \ge 1450/11\,700 = 0.12$.
+At $v = \qty{10}{m/s}$, $v^2/r = \qty{0.50}{m/s^2}$. @eq:banked-friction gives $F_f = \qty{1200}{kg} \times (\qty{0.50}{m/s^2} \times 0.9848 - \const{g} \times 0.1736) = \qty{-1450}{N}$, so the friction of 1450 N points up the bank. The normal force is $F_N = \qty{11700}{N}$, and the car needs $\mu_s \ge 1450/11\,700 = 0.12$.
 
-At 25 m/s, $v^2/r = 3.13\ \mathrm{m/s^2}$, and $f = +1650\ \mathrm{N}$, down the bank. Now $F_N = 12\,200\ \mathrm{N}$, and the car needs $\mu_s \ge 0.13$.
+At $v = \qty{25}{m/s}$, $v^2/r = \qty{3.125}{m/s^2}$, and $F_f = \qty{1200}{kg} \times (\qty{3.125}{m/s^2} \times 0.9848 - \const{g} \times 0.1736) = \qty{+1650}{N}$, down the bank. Now $F_N = \qty{12200}{N}$, and the car needs $\mu_s \ge 0.13$.
 
-A check: at $v = v_d$, $f = m(g\tan\theta\cos\theta - g\sin\theta) = 0$, as it must be. A dry road has a coefficient of about 0.7, so all three speeds are safe there. On ice the coefficient can be as small as 0.10. Then a car is safe only between 44 km/h and 85 km/h. A slower car slides down the bank, and a faster car slides up and off the curve.
+A check: at $v = v_d$, $F_f = m(g\tan\theta\cos\theta - g\sin\theta) = 0$, as it must be. A dry road has a coefficient of about 0.7, so all three speeds are safe there. On ice the coefficient can be as small as 0.10. Then a car is safe only between 44 km/h and 85 km/h. A slower car slides down the bank, and a faster car slides up and off the curve.
 :::
 
 ## The conical pendulum
@@ -66,7 +66,7 @@ Tie a small ball to a string of length $L$, and swing it in a horizontal circle,
 
 Vertically, $F_T\cos\alpha = mg$. Toward the centre, $F_T\sin\alpha = mv^2/r$. As for the banked curve, the ratio gives $\tan\alpha = v^2/(gr)$. With $v = 2\pi r/T$ and $r = L\sin\alpha$, the period of one turn is
 $$ T = 2\pi\sqrt{\frac{L\cos\alpha}{g}}. $$ {#eq:conical-pendulum}
-The period does not depend on the mass. For $L = 1.0\ \mathrm{m}$ and $\alpha = 30°$, $T = 1.87\ \mathrm{s}$, and the tension is $mg/\cos 30° = 1.15\,mg$. A faster swing has a larger angle and a shorter period. The string can never be horizontal: its vertical part must hold the weight, so $\cos\alpha$ cannot be zero.
+The period does not depend on the mass. For $L = \qty{1.0}{m}$ and $\alpha = 30°$, $T = \qty{1.87}{s}$, and the tension is $mg/\cos 30° = 1.15\,mg$. A faster swing has a larger angle and a shorter period. The string can never be horizontal: its vertical part must hold the weight, so $\cos\alpha$ cannot be zero.
 
 ## The top of a loop
 
@@ -78,7 +78,7 @@ The track can only push, so $F_N \ge 0$. The cart stays on the track while $mv^2
 (a) A cart on the inside of a vertical loop of radius $r$, at the top. (b) Its free-body diagram there: the weight and the normal force of the track both point down, toward the centre of the loop.
 :::
 
-For a loop of radius 5.0 m, the least speed at the top is $\sqrt{9.81 \times 5.0}\ \mathrm{m/s} = 7.0\ \mathrm{m/s}$. At 10 m/s, @eq:loop-top gives $F_N = m(v^2/r - g) = 1.04\,mg$. The seat pushes a rider down with about his own weight, so upside down he feels as heavy as at rest. Chapter 6 finds the speed at the top from the energy.
+For a loop of radius 5.0 m, the least speed at the top is $\sqrt{\const{g} \times \qty{5.0}{m}} = \qty{7.0}{m/s}$. At 10 m/s, @eq:loop-top gives $F_N = m(v^2/r - g) = 1.04\,mg$. The seat pushes a rider down with about his own weight, so upside down he feels as heavy as at rest. Chapter 6 finds the speed at the top from the energy.
 
 ::: check chk:forces-in-circles
 1. A car goes around a flat curve at a constant speed. Which force points to the centre of the curve, and is it static or kinetic?

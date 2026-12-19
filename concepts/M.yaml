@@ -763,7 +763,7 @@
     vi: hệ quy chiếu phi quán tính
   forms:
     en: [non-inertial frames]
-  home: M1/13-accelerated-frames
+  home: M1/13-accelerated-frames/01-linear-acceleration
   prerequisites: [inertial-frame]
 - id: inertial-force
   term:
@@ -771,55 +771,59 @@
     vi: lực quán tính
   forms:
     en: [inertial forces]
-  home: M1/13-accelerated-frames
+  home: M1/13-accelerated-frames/01-linear-acceleration
   prerequisites: [non-inertial-frame]
 - id: equivalence-principle
   term:
     en: equivalence principle
     vi: nguyên lí tương đương
-  home: M1/13-accelerated-frames
+  home: M1/13-accelerated-frames/02-equivalence-principle
   prerequisites: [inertial-force, equivalence-of-masses]
 - id: tidal-force
   term:
     en: tidal force
+    vi: lực thủy triều
   forms:
     en: [tidal forces]
-  home: M1/13-accelerated-frames
+  home: M1/13-accelerated-frames/03-tides
   prerequisites: [gravitational-field]
 - id: rotating-frame
   term:
     en: rotating frame
+    vi: hệ quy chiếu quay
   forms:
     en: [rotating frames]
-  home: M1/13-accelerated-frames
+  home: M1/13-accelerated-frames/04-rotating-frames
   prerequisites: [non-inertial-frame, angular-velocity]
 - id: centrifugal-force
   term:
     en: centrifugal force
     vi: lực quán tính li tâm
-  home: M1/13-accelerated-frames
+  home: M1/13-accelerated-frames/04-rotating-frames
   prerequisites: [rotating-frame]
 - id: coriolis-force
   term:
     en: Coriolis force
     vi: lực Coriolis
-  home: M1/13-accelerated-frames
+  home: M1/13-accelerated-frames/04-rotating-frames
   prerequisites: [rotating-frame]
 - id: euler-force
   term:
     en: Euler force
-  home: M1/13-accelerated-frames
+    vi: lực Euler
+  home: M1/13-accelerated-frames/04-rotating-frames
   prerequisites: [rotating-frame]
 - id: foucault-pendulum
   term:
     en: Foucault pendulum
     vi: con lắc Foucault
-  home: M1/13-accelerated-frames
+  home: M1/13-accelerated-frames/06-coriolis-force
   prerequisites: [coriolis-force]
 - id: proper-acceleration
   term:
     en: proper acceleration
-  home: M1/13-accelerated-frames
+    vi: gia tốc riêng
+  home: M1/13-accelerated-frames/01-linear-acceleration
   prerequisites: [inertial-force]
 - id: momentum
   term:

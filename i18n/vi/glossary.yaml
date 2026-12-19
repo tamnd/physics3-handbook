@@ -744,6 +744,24 @@ entries:
     vi: nguyên lí tương đương
     home: M1
     source: university textbooks
+  - en: proper acceleration
+    vi: gia tốc riêng
+    home: M1
+    source: university textbooks
+  - en: tidal force
+    vi: lực thủy triều
+    home: M1
+    source: university textbooks
+    note: lực thủy triều and lực gây thủy triều are both in use
+  - en: rotating frame
+    vi: hệ quy chiếu quay
+    home: M1
+    source: university textbooks
+  - en: Euler force
+    vi: lực Euler
+    home: M1
+    source: university textbooks
+    note: lực quán tính Euler is also in use
   # E1
   - en: electric charge
     vi: điện tích
@@ -781,6 +799,23 @@ entries:
     vi: điện trường đều
     home: E1
     source: GDPT 2018
+  - en: electric flux
+    vi: thông lượng điện trường
+    home: E1
+    source: university textbooks
+    note: Short form thông lượng when the field is clear.
+  - en: solid angle
+    vi: góc khối
+    home: E1
+    source: university textbooks
+  - en: Gauss's law
+    vi: định luật Gauss
+    home: E1
+    source: university textbooks
+  - en: Gaussian surface
+    vi: mặt Gauss
+    home: E1
+    source: university textbooks
   - en: electric potential
     vi: điện thế
     home: E1

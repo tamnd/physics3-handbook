@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.16pt" height="142.38pt" viewBox="0 0 373.16 142.38">
 <!-- figure m1-03-sprinter-force from figs/M1/m1-03-equations-of-motion.py, function sprinter_force; fig:sprinter-force -->
-<metadata id="m3-figure">{"name": "m1-03-sprinter-force", "source": "figs/M1/m1-03-equations-of-motion.py", "function": "sprinter_force", "labels": ["fig:sprinter-force"], "sha256": "3e7b002d3384c93ada89ab5e199fbd74e543fce12abccd460b61c4c1c8f4337a", "alt": "The free-body diagram of a sprinter, and the net forward force per kilogram of the model against time."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-sprinter-force", "source": "figs/M1/m1-03-equations-of-motion.py", "function": "sprinter_force", "labels": ["fig:sprinter-force"], "sha256": "64a140117c7103fdfd90d20b086958a7fcf309d105dcf299f9cd229debb16e57", "alt": "The free-body diagram of a sprinter, and the net forward force per kilogram of the model against time."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

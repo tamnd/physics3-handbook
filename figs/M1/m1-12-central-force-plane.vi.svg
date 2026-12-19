@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.77pt" height="149.27pt" viewBox="0 0 301.77 149.27">
 <!-- figure m1-12-central-force-plane from figs/M1/m1-12-central-force-plane.py, function plane; fig:central-force-plane -->
-<metadata id="m3-figure">{"name": "m1-12-central-force-plane", "source": "figs/M1/m1-12-central-force-plane.py", "function": "plane", "labels": ["fig:central-force-plane"], "sha256": "7b90895c652da617cd5fc0c62b5cc7c95c89d0b99fa231351d6448ddfb174c17", "alt": "A tilted plane seen in perspective, with the centre O on it. An arrow r goes from O to the body, an arrow v starts at the body along the plane, and a short arrow F points from the body back toward O. An arrow L stands up from O at right angles to the plane."}</metadata>
+<metadata id="m3-figure">{"name": "m1-12-central-force-plane", "source": "figs/M1/m1-12-central-force-plane.py", "function": "plane", "labels": ["fig:central-force-plane"], "sha256": "31615ca5bac0cfafcc118e80c3b22890d4558d4d387f875e726e0db26ddc3e57", "alt": "A tilted plane seen in perspective, with the centre O on it. An arrow r goes from O to the body, an arrow v starts at the body along the plane, and a short arrow F points from the body back toward O. An arrow L stands up from O at right angles to the plane."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -61,7 +61,7 @@
 <use xlink:href="#glyph-0-0" x="140.878" y="100.804"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="227.296" y="91.685"/>
+<use xlink:href="#glyph-1-0" x="192.007" y="89.597"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="237.943" y="75.082"/>

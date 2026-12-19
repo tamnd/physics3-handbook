@@ -46,33 +46,35 @@ Take the axis $y$ down, so that $v > 0$ is the speed of the fall. Write the drag
 $$ m\dot{v} = mg - Bv^2, \qquad \dot{v} = g\left(1 - \frac{v^2}{v_t^2}\right). $$ {#eq:fall-drag}
 
 ::: derivation der:fall-quadratic-drag (The fall from rest with quadratic drag)
+<!-- phb:allow U003, U004 u = v/v_t is a pure number, not a speed -->
 Separate the variables in @eq:fall-drag: $\mathrm{d}v/(1 - v^2/v_t^2) = g\,\mathrm{d}t$. With $u = v/v_t$ the left side is $v_t\,\mathrm{d}u/(1 - u^2)$, and $\int_0^u \mathrm{d}u'/(1 - u'^2) = \operatorname{artanh} u$ for $0 \le u < 1$. With $v = 0$ at $t = 0$, this gives $v_t \operatorname{artanh}(v/v_t) = gt$, so
 $$ v(t) = v_t \tanh\frac{gt}{v_t}. $$ {#eq:fall-tanh}
+<!-- phb:allow U003, U004 z = gt/v_t is a pure number, not a length -->
 The argument $gt/v_t$ has no unit, because $v_t/g$ is a time. For small $t$, $\tanh z \approx z$ and $v \approx gt$, the free fall. For large $t$, $\tanh z \to 1$ and $v \to v_t$.
 :::
 
 The time $v_t/g$ sets the scale of the fall. After $2v_t/g$ the speed is $\tanh 2 = 96$ percent of $v_t$, and after $3v_t/g$ it is 99.5 percent. Integrate once more and the distance fallen is $y = (v_t^2/g)\ln\cosh(gt/v_t)$. @fig:fall-with-drag shows the speed for three stacks of coffee filters.
 
 ::: figure fig:fall-with-drag {fig=m1-04-fall-with-drag width=0.85 interactive=fall-with-drag}
-The speed against time for a fall from rest with quadratic drag, @eq:fall-tanh, for stacks of 1, 2 and 4 coffee filters with $C_\mathrm{D}A = 0.0135\ \mathrm{m^2}$ and 1.0 g for each filter. The terminal speeds are 1.10, 1.55 and 2.20 m/s. The dashed line is free fall, $v = gt$. In the moving figure you set the mass and the area, and the curve and its terminal speed follow.
+The speed against time for a fall from rest with quadratic drag, @eq:fall-tanh, for stacks of 1, 2 and 4 coffee filters with $C_\mathrm{D}A = \qty{0.0135}{m^2}$ and 1.0 g for each filter. The terminal speeds are 1.10, 1.55 and 2.20 m/s. The dashed line is free fall, $v = gt$. In the moving figure you set the mass and the area, and the curve and its terminal speed follow.
 :::
 
 For linear drag, the same equation with $bv$ in place of $Bv^2$ gives $v = v_t\,(1 - e^{-t/\tau})$ with $\tau = m/b$ and $v_t = g\tau$. Chapter 3 solved this equation for a constant force with linear drag.
 
 ::: example ex:skydiver (A skydiver and a raindrop)
-Find the terminal speed of a skydiver of 80 kg, with her gear, who falls flat with $C_\mathrm{D} = 0.60$ and $A = 0.70\ \mathrm{m^2}$, in air of density $1.20\ \mathrm{kg/m^3}$. Then find the terminal speed of a raindrop of diameter 2.0 mm, with $C_\mathrm{D} = 0.50$.
+Find the terminal speed of a skydiver of 80 kg, with her gear, who falls flat with $C_\mathrm{D} = 0.60$ and $A = \qty{0.70}{m^2}$, in air of density $\qty{1.20}{kg/m^3}$. Then find the terminal speed of a raindrop of diameter $d = \qty{2.0}{mm}$, with the drag coefficient 0.50. Take $g = \const{g}$.
 
-@fig:ex-skydiver-fbd shows the two forces at the terminal speed: the weight down and the drag up, equal in size. For the skydiver, $C_\mathrm{D}A = 0.42\ \mathrm{m^2}$, and @eq:terminal-speed gives
-$$ v_t = \sqrt{\frac{2 \times 80 \times 9.81}{0.60 \times 1.20 \times 0.70}}\ \mathrm{m/s} = 56\ \mathrm{m/s}, $$
-about 200 km/h. The time scale is $v_t/g = 5.7\ \mathrm{s}$, so she reaches 96 percent of $v_t$ after 11 s, and by then she has fallen about 420 m.
+@fig:ex-skydiver-fbd shows the two forces at the terminal speed: the weight down and the drag up, equal in size. For the skydiver, $C_\mathrm{D}A = 0.60 \times \qty{0.70}{m^2} = \qty{0.42}{m^2}$, and @eq:terminal-speed gives
+$$ v_t = \sqrt{\frac{2 \times \qty{80}{kg} \times \const{g}}{0.60 \times \qty{1.20}{kg/m^3} \times \qty{0.70}{m^2}}} = \qty{56}{m/s}, $$
+about 200 km/h. The time scale is $v_t/g = \qty{5.7}{s}$, so she reaches 96 percent of $v_t$ after 11 s, and by then she has fallen about 420 m.
 
-The raindrop has the mass $m = \rho_\text{water}\pi d^3/6 = 998 \times \pi \times (2.0 \times 10^{-3})^3/6\ \mathrm{kg} = 4.2 \times 10^{-6}\ \mathrm{kg}$ and the area $A = \pi d^2/4 = 3.1 \times 10^{-6}\ \mathrm{m^2}$. Then
-$$ v_t = \sqrt{\frac{2 \times 4.2 \times 10^{-6} \times 9.81}{0.50 \times 1.20 \times 3.1 \times 10^{-6}}}\ \mathrm{m/s} = 6.6\ \mathrm{m/s}. $$
-Measured drops of this size fall at 6.5 m/s. The time scale is $v_t/g = 0.67\ \mathrm{s}$, so a raindrop from a cloud at 1 km falls almost all the way at its terminal speed. Without drag it would hit the ground at $\sqrt{2gh} = 140\ \mathrm{m/s}$.
+The raindrop has the mass $m = \rho_\text{water}\pi d^3/6 = \qty{998}{kg/m^3} \times \pi \times (\qty{2.0e-3}{m})^3/6 = \qty{4.18e-6}{kg}$ and the area $A = \pi d^2/4 = \qty{3.14e-6}{m^2}$. Then
+$$ v_t = \sqrt{\frac{2 \times \qty{4.18e-6}{kg} \times \const{g}}{0.50 \times \qty{1.20}{kg/m^3} \times \qty{3.14e-6}{m^2}}} = \qty{6.6}{m/s}. $$
+Measured drops of this size fall at 6.5 m/s. The time scale is $v_t/g = \qty{0.67}{s}$, so a raindrop from a cloud at $h = \qty{1}{km}$ falls almost all the way at its terminal speed. Without drag it would hit the ground at $\sqrt{2gh} = \qty{140}{m/s}$.
 :::
 
 ::: figure fig:ex-skydiver-fbd {fig=m1-04-ex-skydiver-fbd width=0.7}
-@ex:skydiver. The free-body diagrams at the terminal speed, not to the same scale. (a) The skydiver, flat, with her weight of 785 N and an equal drag up. (b) The raindrop of 2 mm, with its weight of $4.1 \times 10^{-5}\ \mathrm{N}$ and an equal drag up.
+@ex:skydiver. The free-body diagrams at the terminal speed, not to the same scale. (a) The skydiver, flat, with her weight of 785 N and an equal drag up. (b) The raindrop of 2 mm, with its weight of $\qty{4.1e-5}{N}$ and an equal drag up.
 :::
 
 ## Raindrops

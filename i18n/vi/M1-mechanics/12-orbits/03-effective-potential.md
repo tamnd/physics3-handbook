@@ -1,7 +1,7 @@
 ---
 title: Thế năng hiệu dụng
 source: content/M1-mechanics/12-orbits/03-effective-potential.md
-source_hash: "1c6d4560"
+source_hash: "5f02a998"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -102,7 +102,7 @@ $$ v_c = \sqrt{\frac{GM}{R}}. $$ {#eq:circular-speed}
 
 Đường tròn có ổn định không? Hãy cho vật một cú đẩy nhỏ theo phương xuyên tâm. Giếng thế trong @fig:effective-potential có cực tiểu tại $r_0$, nên vật lăn trở lại và dao động quanh $r_0$, như một viên bi trong cái bát. Đường tròn là ổn định. Độ cong của đáy giếng cho tần số của dao động xuyên tâm. Lấy đạo hàm $U_\text{eff}$ hai lần và dùng $L^2 = GMm^2r_0$:
 $$ U_\text{eff}''(r_0) = \frac{3L^2}{mr_0^4} - \frac{2GMm}{r_0^3} = \frac{GMm}{r_0^3}. $$
-Một vật khối lượng $m$ trong một giếng có độ cong $U''$ dao động với $\kappa^2 = U''/m$ (Chương 4), nên $\kappa^2 = GM/r_0^3 = \omega^2$. Dao động xuyên tâm có cùng chu kì với chuyển động trên quỹ đạo. Mỗi vòng, vật ở gần tâm nhất một lần, tại cùng một góc, nên quỹ đạo bị nhiễu nhẹ vẫn khép kín. Đó là dấu hiệu đầu tiên của đường elip. Với một lực giảm nhanh hơn hoặc chậm hơn $1/r^2$, hai chu kì khác nhau, và điểm gần tâm nhất dịch đi một chút sau mỗi vòng. Một bài tập của chương tính điều này.
+Một vật khối lượng $m$ trong một giếng có độ cong $U''$ dao động với tần số góc $\kappa$, trong đó $\kappa^2 = U''/m$ (Chương 4), nên $\kappa^2 = GM/r_0^3 = \omega^2$. Dao động xuyên tâm có cùng chu kì với chuyển động trên quỹ đạo. Mỗi vòng, vật ở gần tâm nhất một lần, tại cùng một góc, nên quỹ đạo bị nhiễu nhẹ vẫn khép kín. Đó là dấu hiệu đầu tiên của đường elip. Với một lực giảm nhanh hơn hoặc chậm hơn $1/r^2$ một chút, hai chu kì khác nhau một chút, và điểm gần tâm nhất dịch đi một chút sau mỗi vòng. Một bài tập của chương tính điều này.
 
 @fig:ueff-family cho thấy giếng thế phụ thuộc vào $L$ như thế nào. Với động lượng góc lớn hơn, hàng rào đẩy cực tiểu ra một $r_0$ lớn hơn và làm giếng nông hơn. Với $L = 0$ không có hàng rào và không có giếng: vật rơi vào tâm.
 

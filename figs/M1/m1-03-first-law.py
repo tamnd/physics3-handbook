@@ -18,6 +18,9 @@ ALT_RAMPS_THOUGHT_EXPERIMENT = ("Galileo's ramps: a ball from height h climbs se
             "height, farther each time, and on the level track it does not stop.")
 ALT_AIR_TRACK_COAST = ("Speed of a glider on a level air track against time, with error bars, all near 0.50 metres per "
             "second, and a horizontal line.")
+ALT_FRAME_ACCELERATIONS = ("A bar chart on a scale of powers of ten: the acceleration of free fall, 9.81 metres per second "
+                           "squared, against the much smaller accelerations of a point on the equator, of the Earth "
+                           "round the Sun and of the Sun round the Galaxy.")
 ALT_INERTIAL_AND_NOT = ("One puck seen from the ground moves on a straight line; seen from a turning table it moves on a "
             "curve.")
 
@@ -129,3 +132,26 @@ def inertial_and_not(a, b):
                             np.sin(-w * tt) * xx + np.cos(-w * tt) * yy]), color="muted", width=0.5, dash="dashed")
     b.points(list(zip(xr, yr)), color="accent", r=1.6)
     b.caption = "frame of the turning table"
+
+
+@figure("m1-03-frame-accelerations", size=(FULL, 2.2), alt=ALT_FRAME_ACCELERATIONS)
+def frame_accelerations(c):
+    """M1, Chapter 3, fig:frame-accelerations. The accelerations of est:ground-frame-error: omega^2 R at the
+    equator, 4 pi^2 r / T^2 for the orbit of the Earth, and v^2 / R for the Sun with v = 230 km/s and R = 8.2 kpc."""
+    a_eq = 7.292e-5**2 * 6.378e6
+    a_orbit = 4 * math.pi**2 * 1.496e11 / 3.156e7**2
+    a_gal = 230e3**2 / (8.2 * 3.0857e19)
+    assert abs(a_eq - 0.0339) < 5e-5 and abs(a_orbit - 5.93e-3) < 5e-6 and abs(a_gal - 2.1e-10) < 0.05e-10
+    rows = [("free fall", 9.81, r"9.81"), ("a point on the equator", a_eq, r"0.0339"),
+            ("the Earth round the Sun", a_orbit, r"5.93 \times 10^{-3}"),
+            ("the Sun round the Galaxy", a_gal, r"2 \times 10^{-10}")]
+    f = Frame(c, (1e-11, 1e3), (0, 4), (0, 0, 9.6, 3.4), logx=True)
+    ticks = [10.0**k for k in range(-10, 3, 2)]
+    f.axes(xlabel=r"a\,(\mathrm{m/s^2})", xticks=ticks, xticklabels=[rf"10^{{{k}}}" for k in range(-10, 3, 2)])
+    for i, (name, a, txt) in enumerate(rows):
+        y = 3.4 - i
+        color = "muted" if i == 0 else "accent"
+        c.region([f(1e-11, y - 0.18), f(a, y - 0.18), f(a, y + 0.18), f(1e-11, y + 0.18)], color=color, k=0.5,
+                 edge=color)
+        c.text(f(1.5e-11, y + 0.2), name, pos="above right")
+        c.label(f(a, y), txt, pos="right")

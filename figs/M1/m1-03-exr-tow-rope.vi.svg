@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="290.71pt" height="118.87pt" viewBox="0 0 290.71 118.87">
 <!-- figure m1-03-exr-tow-rope from figs/M1/m1-03-problems.py, function tow_rope; fig:exr-tow-rope -->
-<metadata id="m3-figure">{"name": "m1-03-exr-tow-rope", "source": "figs/M1/m1-03-problems.py", "function": "tow_rope", "labels": ["fig:exr-tow-rope"], "sha256": "b24ea878370851b0aa66147bdf52c77c404e6a2e1890dfa5cbcef4f2ff4fb3ff", "alt": "A car tows a second car up a road at 10 degrees with a rope."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-exr-tow-rope", "source": "figs/M1/m1-03-problems.py", "function": "tow_rope", "labels": ["fig:exr-tow-rope"], "sha256": "5aeda99f11bdfdcc6a756cc6276eacb4a270a45321ce62290cb35cab563aaab7", "alt": "A car tows a second car up a road at 10 degrees with a rope."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

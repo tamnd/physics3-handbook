@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.27pt" height="162.65pt" viewBox="0 0 376.27 162.65">
 <!-- figure m1-03-force-sum from figs/M1/m1-03-force-and-mass.py, function force_sum; fig:force-sum -->
-<metadata id="m3-figure">{"name": "m1-03-force-sum", "source": "figs/M1/m1-03-force-and-mass.py", "function": "force_sum", "labels": ["fig:force-sum"], "sha256": "2bbdfa9e56b4021bb7a388073b333095d53bcbd4e0c24c0520d3e5f8b921c9f6", "alt": "Three forces on a ring drawn from one point, and the same forces head to tail with their sum of 3.03 newtons at 31.5 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-force-sum", "source": "figs/M1/m1-03-force-and-mass.py", "function": "force_sum", "labels": ["fig:force-sum"], "sha256": "9045f27e1a161875649af8f5cc108bcf5e0c9bbb3d93b22ab57ee88070d6f49f", "alt": "Three forces on a ring drawn from one point, and the same forces head to tail with their sum of 3.03 newtons at 31.5 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

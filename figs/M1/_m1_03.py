@@ -106,6 +106,36 @@ assert abs(np.sqrt(SPRINT_COV[0, 0]) - 0.0458) < 1e-3 and abs(np.sqrt(SPRINT_COV
 assert abs(np.sum((SPRINT_RES / BOLT_U) ** 2) - 3.39) < 0.01 and np.max(np.abs(SPRINT_RES)) < 0.025
 
 
+# The lab of 3.7: the cart pulled by a hanging bottle. The data are simulated: a total mass of 1.200 kg, a friction
+# force of 0.10 N, six hanging masses of 50 g to 300 g, and the phone mean of each run with a noise of 0.03 m/s^2
+# (numpy default_rng(4)), rounded to 0.01 m/s^2 as the phone app shows it.
+CART_MTOT, CART_FRICTION, CART_UA = 1.200, 0.10, 0.03
+CART_MH = np.arange(1, 7) * 0.050
+CART_W = CART_MH * G
+CART_A = np.round((CART_W - CART_FRICTION) / CART_MTOT + np.random.default_rng(4).normal(0, CART_UA, 6), 2)
+
+
+def line_fit(x, y, u: float):
+    """The weighted least-squares line y = b x + c for one uncertainty u of each y: b, c, their standard
+    uncertainties, their covariance and the chi-square."""
+    x, y = np.asarray(x, float), np.asarray(y, float)
+    n, sx, sxx = x.size, x.sum(), (x * x).sum()
+    d = n * sxx - sx**2
+    b = (n * (x * y).sum() - sx * y.sum()) / d
+    c = (sxx * y.sum() - sx * (x * y).sum()) / d
+    chi2 = float((((y - b * x - c) / u) ** 2).sum())
+    return b, c, u * math.sqrt(n / d), u * math.sqrt(sxx / d), -u**2 * sx / d, chi2
+
+
+CART_B, CART_C, CART_UB, CART_UC, CART_COV, CART_CHI2 = line_fit(CART_W, CART_A, CART_UA)
+CART_MFIT, CART_UM = 1 / CART_B, CART_UB / CART_B**2
+CART_FFIT = -CART_C / CART_B
+CART_UF = math.sqrt((CART_UC / CART_B) ** 2 + (CART_C * CART_UB / CART_B**2) ** 2
+                    - 2 * CART_C / CART_B**3 * CART_COV)
+assert list(CART_A) == [0.31, 0.73, 1.19, 1.57, 1.91, 2.37]
+assert abs(CART_MFIT - 1.207) < 0.0005 and abs(CART_UM - 0.021) < 0.0005, (CART_MFIT, CART_UM)
+
+
 def euler(accel, h: float, n: int, x0: float = 0.0, v0: float = 0.0):
     """n Euler steps of length h for dv/dt = accel(t, x, v): the arrays t, x, v (as examples/M1/newton1d)."""
     t, x, v = [0.0], [x0], [v0]

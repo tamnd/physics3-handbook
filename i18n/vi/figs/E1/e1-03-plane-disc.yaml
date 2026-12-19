@@ -1,0 +1,4 @@
+# The labels of figs/E1/e1-03-plane-disc.py in Vietnamese.
+'infinite sheet': 'mặt phẳng vô hạn'
+'disc': 'đĩa'
+'A graph of the field on the axis of a charged disc against the height above it, from minus 2 to 2 disc radii. The field points away from the disc on both sides, so it is negative below and positive above. Next to the disc it is close to the constant field of an infinite sheet, shown as a dashed step that jumps from minus one to one at the sheet; farther away the field of the disc falls toward zero.': 'Đồ thị điện trường trên trục của một đĩa tích điện theo độ cao so với đĩa, từ âm 2 đến 2 lần bán kính đĩa. Điện trường hướng ra xa đĩa ở cả hai phía, nên nó âm ở dưới và dương ở trên. Sát đĩa nó gần bằng điện trường không đổi của mặt phẳng vô hạn, vẽ bằng bậc thang nét đứt nhảy từ âm một lên một tại mặt phẳng; ở xa hơn điện trường của đĩa giảm về không.'

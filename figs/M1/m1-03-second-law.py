@@ -12,6 +12,8 @@ ALT_CAR = ("A car that brakes moves to the right with its acceleration to the le
            "the weight, the normal force and the friction of the road.")
 ALT_REL = ("Log-log plot of the relative error of F = ma against v/c, for a force across the motion and along "
            "it, with marks for a car, a satellite and the Earth.")
+ALT_STATE = ("Height against time for three balls thrown up from 1.5 metres with speeds of 0, 4 and 8 metres per "
+             "second; the three curves start at the same point with different slopes, shown by dashed tangents.")
 ALT_LIFT = ("A person on a scale in a lift that speeds up going up; the free-body diagram has the weight of 589 "
             "newtons down and the normal force of 679 newtons up.")
 
@@ -34,7 +36,7 @@ def car_braking(a, b):
     # (b) the free-body diagram, 0.1 drawing units per kN
     k = 0.1
     fbd(b, (0, 0), [((0, -k * fg), r"\mathbf{F}_g", "right"), ((0, k * fg), r"\mathbf{F}_N", "right"),
-                    ((-k * f, 0), r"\mathbf{f}", "above", "accent")])
+                    ((-k * f, 0), r"\mathbf{F}_f", "above", "accent")])
     b.label((0, -k * fg), r"11.8\ \text{kN}", pos="left", size="footnotesize")
     b.label((0, k * fg), r"11.8\ \text{kN}", pos="left", size="footnotesize")
     b.label((-k * f, 0), r"6.0\ \text{kN}", pos="below", size="footnotesize")
@@ -93,3 +95,27 @@ def relativity_error(c):
         b = v / light
         f.mark(b, b**2 / 2)
         c.text(f(b, b**2 / 2), name, pos="below right")
+
+
+@figure("m1-03-initial-state", size=(WIDE, 2.6), alt=ALT_STATE)
+def initial_state(c):
+    """M1, Chapter 3, fig:initial-state. x(t) = x0 + v0 t - g t^2 / 2 with x0 = 1.5 m and v0 = 0, 4, 8 m/s, until
+    the ball reaches the ground x = 0; the dashed lines are the tangents x0 + v0 t at t = 0."""
+    x0 = 1.5
+    v0s = (0.0, 4.0, 8.0)
+    land = [(v + np.sqrt(v**2 + 2 * G * x0)) / G for v in v0s]
+    assert np.allclose(land, [0.553, 1.095, 1.801], atol=5e-4)
+    assert abs(x0 + 8.0**2 / (2 * G) - 4.762) < 5e-4
+    f = Frame(c, (0, 2.0), (0, 5.4), (0, 0, 7.4, 4.4))
+    f.axes(xlabel=r"t\,(\mathrm{s})", ylabel=r"x\,(\mathrm{m})", xticks=[0.5, 1.0, 1.5, 2.0],
+           yticks=[1, 2, 3, 4, 5], zero="0")
+    for k, (v, tl) in enumerate(zip(v0s, land)):
+        color = f"series{k + 1}"
+        t = np.linspace(0, tl, 200)
+        f.curve(t, x0 + v * t - G * t**2 / 2, color=color, dash=style.SERIES_DASH[k])
+        if v:
+            tt = min(0.45, (5.2 - x0) / v)
+            f.curve([0, tt], [x0, x0 + v * tt], color=color, width=style.CTRL, dash="dashed")
+        c.label(f(tl, 0.0), rf"v_0 = {v:.0f}\ \mathrm{{m/s}}", pos="above right", color=color)
+    f.mark(0.0, x0)
+    c.label(f(0.0, x0), r"x_0", pos="left")
