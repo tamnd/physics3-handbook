@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="189.5pt" height="141.75pt" viewBox="0 0 189.5 141.75">
 <!-- figure m1-08-gears from figs/M1/m1-08-gears.py, function gears; fig:gears -->
-<metadata id="m3-figure">{"name": "m1-08-gears", "source": "figs/M1/m1-08-gears.py", "function": "gears", "labels": ["fig:gears"], "sha256": "256d13b96ba484df0eeb27de7e272a1bf762826aee04c5de65a629747ecd26b9", "alt": "Two gears in mesh, seen along their axles. A small gear 1 on the left with radius r 1 and 12 teeth turns counterclockwise. A large gear 2 on the right with radius r 2, twice as large, and 24 teeth turns clockwise. Above the point where the teeth meet, in the gap between the gears, a short arrow v points up: the rims move together there. The force F of gear 1 on gear 2 points up at the contact, and the force minus F of gear 2 on gear 1 points down."}</metadata>
+<metadata id="m3-figure">{"name": "m1-08-gears", "source": "figs/M1/m1-08-gears.py", "function": "gears", "labels": ["fig:gears"], "sha256": "166ab5a55839a886ec343abd9d1656d316f6a939e3cdae9fae9cd6b32cc3a2bd", "alt": "Two gears in mesh, seen along their axles. A small gear 1 on the left with radius r 1 and 12 teeth turns counterclockwise. A large gear 2 on the right with radius r 2, twice as large, and 24 teeth turns clockwise. Above the point where the teeth meet, in the gap between the gears, a short arrow v points up: the rims move together there. The force F of gear 1 on gear 2 points up at the contact, and the force minus F of gear 2 on gear 1 points down."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -110,7 +110,7 @@
 <use xlink:href="#glyph-1-1" x="167.177" y="9.369"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-2-0" x="76.3" y="31.351"/>
+<use xlink:href="#glyph-2-0" x="69.969" y="24.545"/>
 </g>
 <g fill="#a1381b">
 <use xlink:href="#glyph-0-4" x="49.163" y="105.367"/>
