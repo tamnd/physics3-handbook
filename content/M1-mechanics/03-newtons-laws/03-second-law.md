@@ -14,7 +14,7 @@ $$ \mathbf{F}_\text{net} = m\mathbf{a}. $$ {#eq:second-law}
 The statement above is **Newton's second law**. It is a vector equation, so it holds for each component: $F_{\text{net},x} = ma_x$, $F_{\text{net},y} = ma_y$ and $F_{\text{net},z} = ma_z$. The acceleration has the direction of the net force, not the direction of the velocity. A ball thrown up has a velocity up and a net force down, and its speed falls.
 
 ::: lean law:newton-second
-Lean states the second law as a definition: a body of mass $m$ obeys it under a net force $\mathbf{F}_\text{net}(t)$ when $\mathbf{F}_\text{net}(t) = m\mathbf{a}(t)$ at each time. Here $\mathbf{a}$ is the derivative of the velocity, and $\mathbf{v}$ is the derivative of the position. A law is not a theorem, so Lean has nothing to prove here. It uses this statement as the assumption of the first law and of @prop:zero-force-motion. Experiments, such as @lab:cart-second-law, test whether nature obeys the law.
+Lean states the second law as a definition: a body of mass $m$ obeys it under a net force $\mathbf{F}_\text{net}(t)$ when $\mathbf{F}_\text{net}(t) = m\mathbf{a}(t)$ at each time. Here $\mathbf{a}$ is the derivative of the velocity, and $\mathbf{v}$ is the derivative of the position. A law is not a theorem, so Lean has nothing to prove here. It uses this statement as the assumption of the first law and of @prop:zero-force-motion. For the proposition, Lean checks a proof with the theorem of Mathlib that a function with a zero derivative is constant. On a line, Lean also shows that such a motion is a free particle of Physlib (ClassicalMechanics.FreeParticle). Experiments, such as @lab:cart-second-law, test whether nature obeys the law.
 :::
 
 The law fixes the unit of force from the units of mass, length and time.
@@ -84,10 +84,6 @@ If $\mathbf{F}_\text{net} = \mathbf{0}$ at all times, then $\mathbf{r}(t) = \mat
 
 ::: proof
 From @eq:second-law, $m\,\mathrm{d}\mathbf{v}/\mathrm{d}t = \mathbf{0}$ with $m > 0$, so each component of $\mathbf{v}$ has a zero derivative and is constant: $\mathbf{v}(t) = \mathbf{v}_0$. Then each component of $\mathbf{r}$ has the constant derivative $\mathbf{v}_0$, and the mean value theorem gives $\mathbf{r}(t) - \mathbf{r}_0 = \mathbf{v}_0 t$.
-:::
-
-::: lean prop:zero-force-motion
-Lean checks a proof of this proposition for a body of mass $m > 0$ that obeys the second law with a net force that is zero at all times. The proof follows the one above: the acceleration is zero, so the velocity is constant, and then $\mathbf{r}(t) = \mathbf{r}_0 + \mathbf{v}_0 t$. Lean does not split the vectors into components. It uses the theorem of Mathlib that a function with a zero derivative is constant, a form of the mean value theorem. On a line, Lean also shows that such a motion is a free particle of Physlib (ClassicalMechanics.FreeParticle), which obeys the second law of Physlib with no force.
 :::
 
 The proposition does not make the first law a special case of the second. The second law holds only in inertial frames, and the first law is what tells us which frames these are.
