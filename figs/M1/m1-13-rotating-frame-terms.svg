@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="189.71pt" height="194.34pt" viewBox="0 0 189.71 194.34">
 <!-- figure m1-13-rotating-frame-terms from figs/M1/m1-13-rotating-frame-terms.py, function terms; fig:rotating-frame-terms -->
-<metadata id="m3-figure">{"name": "m1-13-rotating-frame-terms", "source": "figs/M1/m1-13-rotating-frame-terms.py", "function": "terms", "labels": ["fig:rotating-frame-terms"], "sha256": "9a96f5efc62b577794723d61f696665d01f8c71323887155e534c0e793d597dd", "alt": "A disc seen from above turns anticlockwise about its centre, where a dot in a circle shows Omega out of the page. A body sits on the disc up and to the right of the centre. Four arrows leave it: v prime, its velocity, down and to the left; the centrifugal force, straight away from the centre; the Coriolis force, at right angles to v prime, to its right; and the Euler force along the circle, clockwise."}</metadata>
+<metadata id="m3-figure">{"name": "m1-13-rotating-frame-terms", "source": "figs/M1/m1-13-rotating-frame-terms.py", "function": "terms", "labels": ["fig:rotating-frame-terms"], "sha256": "a8712cfcf5f147983e8532d5576cd9e041f5f53b20db2f8c063f862ea1eb50a3", "alt": "A disc seen from above turns anticlockwise about its centre, where a dot in a circle shows Omega out of the page. A body sits on the disc up and to the right of the centre. Four arrows leave it: v prime, its velocity, down and to the left; the centrifugal force, straight away from the centre; the Coriolis force, at right angles to v prime, to its right; and the Euler force along the circle, clockwise."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

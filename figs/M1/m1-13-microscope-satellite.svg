@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.02pt" height="143.74pt" viewBox="0 0 302.02 143.74">
 <!-- figure m1-13-microscope-satellite from figs/M1/m1-13-microscope-satellite.py, function satellite; fig:microscope-satellite -->
-<metadata id="m3-figure">{"name": "m1-13-microscope-satellite", "source": "figs/M1/m1-13-microscope-satellite.py", "function": "satellite", "labels": ["fig:microscope-satellite"], "sha256": "ad9f493fb057c3322055d8a16dfcf033696a509444efbc28d51d67ee6a1c74fd", "alt": "Left: the Earth as a disc and the circular orbit of the satellite just outside it, at 710 kilometres, to scale; an arrow at the satellite points to the centre of the Earth. Right: a cut along the axis of the two test masses, a hollow cylinder of platinum alloy inside a hollow cylinder of titanium alloy, with the same axis. Both fall around the Earth together; the satellite measures the force needed to keep them on the same axis."}</metadata>
+<metadata id="m3-figure">{"name": "m1-13-microscope-satellite", "source": "figs/M1/m1-13-microscope-satellite.py", "function": "satellite", "labels": ["fig:microscope-satellite"], "sha256": "e8362980429c168e50e21c1ab3ef8daa5d23c355f4a449c9e10a87223c356059", "alt": "Left: the Earth as a disc and the circular orbit of the satellite just outside it, at 710 kilometres, to scale; an arrow at the satellite points to the centre of the Earth. Right: a cut along the axis of the two test masses, a hollow cylinder of platinum alloy inside a hollow cylinder of titanium alloy, with the same axis. Both fall around the Earth together; the satellite measures the force needed to keep them on the same axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

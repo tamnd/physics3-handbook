@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.69pt" height="109.36pt" viewBox="0 0 373.69 109.36">
 <!-- figure m1-13-spring-neap from figs/M1/m1-13-spring-neap.py, function springneap; fig:spring-neap -->
-<metadata id="m3-figure">{"name": "m1-13-spring-neap", "source": "figs/M1/m1-13-spring-neap.py", "function": "springneap", "labels": ["fig:spring-neap"], "sha256": "275b6b749337036d224cd0e400c7f96b5b792c5eb38ed27fd8a2b0b3bb09fe65", "alt": "Left: the Earth with the Sun to the left and the Moon on the right, in one line; the two bulges lie along the same line and add. Middle: the Moon a quarter of the way round, at right angles to the line to the Sun; the bulges lie across each other and partly cancel. Right: the range of the tide over a month goes up and down twice, from about 0.79 metres at new and full moon to 0.29 metres at the quarters."}</metadata>
+<metadata id="m3-figure">{"name": "m1-13-spring-neap", "source": "figs/M1/m1-13-spring-neap.py", "function": "springneap", "labels": ["fig:spring-neap"], "sha256": "45fc714b49e94ebcd83e526b00b1b47adbbf4d8618d930c30161041a421e9048", "alt": "Left: the Earth with the Sun to the left and the Moon on the right, in one line; the two bulges lie along the same line and add. Middle: the Moon a quarter of the way round, at right angles to the line to the Sun; the bulges lie across each other and partly cancel. Right: the range of the tide over a month goes up and down twice, from about 0.79 metres at new and full moon to 0.29 metres at the quarters."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

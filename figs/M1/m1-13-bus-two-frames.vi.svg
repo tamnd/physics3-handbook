@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="265.87pt" height="190.31pt" viewBox="0 0 265.87 190.31">
 <!-- figure m1-13-bus-two-frames from figs/M1/m1-13-bus-two-frames.py, function frames; fig:bus-two-frames -->
-<metadata id="m3-figure">{"name": "m1-13-bus-two-frames", "source": "figs/M1/m1-13-bus-two-frames.py", "function": "frames", "labels": ["fig:bus-two-frames"], "sha256": "daba62a14b49e7a0b4b4dca742250f71828ba2c91fdd68a2f84a7d84c1fb149c", "alt": "Two free-body diagrams of the bob. Left, in the frame of the ground: the tension of the strap points up and back along the strap, the weight points down, and their sum points back, the direction of the acceleration of the bus. Right, in the frame of the bus: the same tension and weight, and an inertial force that points forward. The three forces close into a triangle, so their sum is zero and the bob stays at rest in the bus."}</metadata>
+<metadata id="m3-figure">{"name": "m1-13-bus-two-frames", "source": "figs/M1/m1-13-bus-two-frames.py", "function": "frames", "labels": ["fig:bus-two-frames"], "sha256": "0cfe3fd29639b7bbf4798c171baceadca4f63b70ae60b9bfb88a2626759f80ca", "alt": "Two free-body diagrams of the bob. Left, in the frame of the ground: the tension of the strap points up and back along the strap, the weight points down, and their sum points back, the direction of the acceleration of the bus. Right, in the frame of the bus: the same tension and weight, and an inertial force that points forward. The three forces close into a triangle, so their sum is zero and the bob stays at rest in the bus."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -509,3 +509,211 @@ def rot(p, a):
 
 def add(p, q, k=1.0):
     return (p[0] + k * q[0], p[1] + k * q[1])
+
+# ============================================================================================== part 2: the Earth
+# The rotation of the Earth and the effective gravity. The model takes the Earth as a sphere of radius R_E with the
+# gravity G = 9.81 m/s^2 toward the centre, and adds the centrifugal part Omega^2 rho away from the axis.
+OMEGA_DEG_H = math.degrees(OMEGA_E) * 3600
+assert abs(OMEGA_DEG_H - 15.04) < 0.005
+CF_EQ = OMEGA_E ** 2 * R_E
+Q_ROT = CF_EQ / G
+assert abs(CF_EQ - 0.0339) < 0.00005 and abs(1 / Q_ROT - 289.2) < 0.05
+
+
+def g_eff(lat_deg, g0=G):
+    """The effective gravity (east, north, up components, m/s^2) at the latitude lat_deg on a sphere."""
+    lam = math.radians(lat_deg)
+    cf = OMEGA_E ** 2 * R_E * math.cos(lam)        # away from the axis: north part -cf sin, up part cf cos
+    return (0.0, -cf * math.sin(lam), -g0 + cf * math.cos(lam))
+
+
+def plumb_dev(lat_deg):
+    """The angle (rad) between the plumb line and the line to the centre, to first order: (Omega^2 R / 2g) sin 2lam."""
+    return OMEGA_E ** 2 * R_E / (2 * G) * math.sin(2 * math.radians(lat_deg))
+
+
+assert abs(math.degrees(plumb_dev(45)) - 0.0990) < 0.00005
+assert abs(R_E * plumb_dev(45) / 1e3 - 11.0) < 0.05 and abs(R_E * plumb_dev(30) / 1e3 - 9.55) < 0.005
+_ge = g_eff(45)
+assert abs(math.degrees(math.atan2(-_ge[1], -_ge[2])) - 0.0992) < 0.00005   # the exact angle, for the figure
+assert abs(math.hypot(*g_eff(0)) - 9.776) < 0.0005 and abs(math.hypot(*_ge) - 9.793) < 0.0005
+# GRS80 normal gravity (moritz2000): 9.7803 at the equator and 9.8322 at the poles.
+GAMMA_EQ, GAMMA_POLE = 9.780327, 9.832186
+assert abs(GAMMA_POLE - GAMMA_EQ - 0.0519) < 0.00005
+# The flattening: the surface of the sea is a surface of constant g h - Omega^2 rho^2 / 2.
+H_FLAT = OMEGA_E ** 2 * R_E ** 2 / (2 * G)
+assert abs(H_FLAT / 1e3 - 11.0) < 0.05
+F_HUYGENS, F_NEWTON, F_REAL = Q_ROT / 2, 5 * Q_ROT / 4, 1 / 298.257
+assert abs(1 / F_HUYGENS - 578) < 1 and abs(1 / F_NEWTON - 231) < 1
+A_MINUS_B = 21.385e3      # m, WGS84: a = 6378.137 km, b = 6356.752 km
+
+# The bucket: one turn a second, radius 0.15 m.
+BUCKET_W, BUCKET_R = 2 * math.pi, 0.15
+BUCKET_RISE = BUCKET_W ** 2 * BUCKET_R ** 2 / (2 * G)
+assert abs(BUCKET_RISE - 0.0453) < 0.00005
+MIRROR_T = 8.5
+MIRROR_F = G / (2 * (2 * math.pi / MIRROR_T) ** 2)
+assert abs(MIRROR_F - 8.98) < 0.005
+
+# ---------------------------------------------------------------------------------------------- Coriolis on the Earth
+CORF_45 = 2 * OMEGA_E * math.sin(math.radians(45))
+assert abs(CORF_45 - 1.031e-4) < 0.0005e-4 and abs(CORF_45 * 30 - 3.09e-3) < 0.005e-3
+REICH_H, REICH_LAT = 158.5, 50.9
+assert abs(east_shift(REICH_LAT, REICH_H) - 0.0276) < 0.00005
+ROSSBY_WEATHER = 10 / (CORF_45 * 1.0e6)
+ROSSBY_SINK = 0.1 / (CORF_45 * 0.3)
+assert abs(ROSSBY_WEATHER - 0.097) < 0.0005 and abs(ROSSBY_SINK - 3.2e3) < 0.05e3
+
+
+def foucault_rate(lat_deg):
+    """The turn rate of the plane of a Foucault pendulum, in degrees per hour (clockwise in the north)."""
+    return OMEGA_DEG_H * math.sin(math.radians(lat_deg))
+
+
+assert abs(foucault_rate(48.85) - 11.33) < 0.005 and abs(360 / foucault_rate(48.85) - 31.8) < 0.05
+assert abs(foucault_rate(21.03) - 5.40) < 0.005 and abs(360 / foucault_rate(21.03) - 66.7) < 0.05
+assert abs(foucault_rate(10.78) - 2.81) < 0.005 and abs(360 / foucault_rate(10.78) - 128) < 0.5
+assert abs(foucault_rate(-33.87) + 8.38) < 0.005
+
+# The cannon of exr:cannon-ball: fired north at 45 degrees N, it lands 20 km away after 60 s. No drag.
+CANNON_T, CANNON_X, CANNON_LAT = 60.0, 20e3, 45.0
+CANNON_VH, CANNON_VZ = CANNON_X / CANNON_T, G * CANNON_T / 2
+_lc = math.radians(CANNON_LAT)
+CANNON_EAST = OMEGA_E * CANNON_T ** 2 * CANNON_VH * math.sin(_lc)
+CANNON_WEST = OMEGA_E * CANNON_T ** 2 * G * CANNON_T / 6 * math.cos(_lc)
+assert abs(CANNON_EAST - 61.9) < 0.05 and abs(CANNON_WEST - 18.2) < 0.05
+assert abs(CANNON_EAST - CANNON_WEST - 43.7) < 0.05
+
+# ---------------------------------------------------------------------------------------------- the limits
+C_LIGHT = 299792458.0
+GPS_A = 26.56e6
+GPS_V = math.sqrt(GM_E / GPS_A)
+GPS_SR = -GPS_V ** 2 / (2 * C_LIGHT ** 2) * 86400e6           # microseconds a day
+R_MEAN = 6.371e6        # m, the mean radius of the Earth, for a clock on the ground
+GPS_GR = GM_E / C_LIGHT ** 2 * (1 / R_MEAN - 1 / GPS_A) * 86400e6
+assert abs(GPS_V - 3874) < 0.5 and abs(GPS_SR + 7.21) < 0.005 and abs(GPS_GR - 45.72) < 0.005
+assert abs(GPS_SR + GPS_GR - 38.50) < 0.005 and abs((GPS_SR + GPS_GR) * 1e-6 * C_LIGHT / 1e3 - 11.5) < 0.05
+MERC_A, MERC_E, MERC_P = 5.7909e10, 0.2056, 87.969      # m, -, days
+MERC_DPHI = 6 * math.pi * GM_SUN / (C_LIGHT ** 2 * MERC_A * (1 - MERC_E ** 2))
+MERC_CENT = MERC_DPHI * 36525 / MERC_P * 180 / math.pi * 3600
+assert abs(MERC_DPHI - 5.02e-7) < 0.005e-7 and abs(MERC_CENT - 43.0) < 0.05
+
+# ---------------------------------------------------------------------------------------------- the lab: a marble
+# lab:rotating-marble. A marble rolls on a level clear sheet that is held still a little above a turntable (a lazy
+# Susan). So in the frame of the ground S it moves on a straight line, and rolling friction slows it a little. Phone A
+# lies screen down on the turntable, with its main camera under the axis, and films up through the sheet at LAB_FPS
+# frames a second: it sees the path in the frame of the turntable S'. Phone B films from above, in S: it gives the
+# speed of the marble and, from a mark on the turntable, the rate Omega. The model of each run: the rate Omega
+# (anticlockwise from above), the speed v of the marble where it passes the axis, and the distance b of its line from
+# the axis. The tracked positions in S' have a noise of LAB_NOISE.
+LAB_FPS, LAB_NOISE, LAB_WIN, LAB_DECEL = 120, 0.001, 0.04, 0.02     # 1/s, m, m (half the window), m/s^2
+LAB_W_NOISE = 0.01                                                  # rad/s, Omega from the video of phone B
+LAB_RUNS = [(1.05, 0.26, 0.002), (1.38, 0.31, -0.003), (1.62, 0.36, 0.001), (1.91, 0.28, -0.002),
+            (2.18, 0.39, 0.003)]
+# The sensor runs: phone A runs phyphox on the turntable with its middle LAB_R_PHONE from the axis. The gyroscope
+# gives Omega and the accelerometer the push of the turntable per unit mass, Omega^2 r toward the axis, each the mean
+# over whole turns with the noise LAB_GYRO and LAB_ACC.
+LAB_R_PHONE, LAB_GYRO, LAB_ACC = 0.12, 0.005, 0.01                  # m, rad/s, m/s^2
+LAB_SENSOR_W = [0.80, 1.20, 1.60, 2.00, 2.40]
+
+
+def lab_track(w, v, b, fps=LAB_FPS, noise=LAB_NOISE, x0=-0.15, rng=None):
+    """The positions of the marble in S and in S' for one run: a list of (t, xS, yS, x', y'). In S the marble moves
+    along x at the distance b from the axis and passes x = 0 at t = 0 with the speed v. S' turns at w anticlockwise
+    and coincides with S at t = 0. The S' positions have the noise of the tracking."""
+    out = []
+    t0 = -(v - math.sqrt(max(v * v + 2 * LAB_DECEL * x0, 0.0))) / LAB_DECEL   # when it was at x0 (t0 < 0)
+    n = int(round(-2 * t0 * fps))
+    for i in range(n + 1):
+        t = t0 + i / fps
+        x = v * t - 0.5 * LAB_DECEL * t * t
+        xs, ys = x, b
+        xr, yr = rot((xs, ys), -w * t)
+        if rng is not None:
+            xr += rng.gauss(0, noise)
+            yr += rng.gauss(0, noise)
+        out.append((t, xs, ys, xr, yr))
+    return out
+
+
+def lstsq(X, y):
+    """The least-squares fit y = X c: the coefficients and their standard errors from the residuals."""
+    k = len(X[0])
+    A = [[sum(r[i] * r[j] for r in X) for j in range(k)] for i in range(k)]
+    rhs = [sum(r[i] * yy for r, yy in zip(X, y)) for i in range(k)]
+    c = solve(A, rhs)
+    res = [yy - sum(ci * ri for ci, ri in zip(c, r)) for r, yy in zip(X, y)]
+    s2 = sum(e * e for e in res) / (len(y) - k)
+    inv = [solve(A, [1.0 if j == i else 0.0 for j in range(k)]) for i in range(k)]
+    return c, [math.sqrt(s2 * inv[i][i]) for i in range(k)]
+
+
+def lab_window(track, win=LAB_WIN):
+    """The points of S' within win of the axis, turned so that the chord of the window lies along x'."""
+    pts = [(p[3], p[4]) for p in track if math.hypot(p[3], p[4]) < win]
+    (ax, ay), (bx, by) = pts[0], pts[-1]
+    a = math.atan2(by - ay, bx - ax)
+    return [rot(p, -a) for p in pts]
+
+
+def lab_curvature(track, win=LAB_WIN):
+    """The analysis of the lab: fit y' = c0 + c1 x' + c2 x'^2 to the window and return the curvature -2 c2 (1/m,
+    positive for a turn to the right of the motion, clockwise), its standard error and the number of points."""
+    q = lab_window(track, win)
+    c, s = lstsq([[1.0, x, x * x] for x, _ in q], [y for _, y in q])
+    return -2 * c[2], 2 * s[2], len(q)
+
+
+def lab_speed(track, win=LAB_WIN):
+    """The speed of the marble in S where it passes the axis: a straight line fitted to xS(t) in the window (the
+    video of phone B; its noise is small next to that of the fit of a curve)."""
+    pts = [(p[0], p[1]) for p in track if abs(p[1]) < win]
+    c, _ = lstsq([[1.0, t] for t, _ in pts], [x for _, x in pts])
+    return c[1]
+
+
+def lab_record(seed=4):
+    """The sample record of the video runs: for each, (Omega from the video, v, kappa, sigma kappa, 2 Omega / v)."""
+    rng = random.Random(seed)
+    rows = []
+    for w, v, b in LAB_RUNS:
+        tr = lab_track(w, v, b, rng=rng)
+        k, sk, _ = lab_curvature(tr)
+        vm = lab_speed(tr)
+        wm = w + rng.gauss(0, LAB_W_NOISE)
+        rows.append((wm, vm, k, sk, 2 * wm / vm))
+    return rows
+
+
+def lab_sensor(seed=29):
+    """The sample record of the sensor runs: (Omega from the gyroscope, the reading of the accelerometer along the
+    radius), and the slope r of the fit a = r Omega^2 through the origin with its standard error."""
+    rng = random.Random(seed)
+    rows = [(w + rng.gauss(0, LAB_GYRO), w * w * LAB_R_PHONE + rng.gauss(0, LAB_ACC)) for w in LAB_SENSOR_W]
+    c, s = lstsq([[w * w] for w, _ in rows], [a for _, a in rows])
+    return rows, c[0], s[0]
+
+
+def lab_bias(w, v, win=LAB_WIN):
+    """The curvature of the noise-free path over the window, over 2 Omega / v: the bias of the parabola fit (the
+    path is a spiral, and its slope in the window is not small) and of the slowing of the marble."""
+    k, _, _ = lab_curvature(lab_track(w, v, 0.0), win)
+    return k / (2 * w / v)
+
+
+_lab = lab_record()
+assert [round(r[0], 2) for r in _lab] == [1.07, 1.38, 1.62, 1.92, 2.17]
+assert [round(r[1], 2) for r in _lab] == [0.26, 0.31, 0.36, 0.28, 0.39]
+assert [round(r[2], 1) for r in _lab] == [8.2, 9.6, 8.3, 14.4, 11.8]
+assert [round(r[3], 1) for r in _lab] == [0.8, 0.9, 0.7, 0.7, 0.9]
+assert [round(r[4], 1) for r in _lab] == [8.2, 8.9, 9.0, 13.7, 11.1]
+assert [round(r[2] / r[4], 2) for r in _lab] == [0.99, 1.07, 0.93, 1.05, 1.06]
+_wts = [(r[4] / r[3]) ** 2 for r in _lab]
+LAB_MEAN = sum(w * r[2] / r[4] for w, r in zip(_wts, _lab)) / sum(_wts)
+LAB_MEAN_S = 1 / math.sqrt(sum(_wts))
+assert abs(LAB_MEAN - 1.02) < 0.005 and abs(LAB_MEAN_S - 0.034) < 0.0005
+assert all(1.015 < lab_bias(w, v) < 1.06 for w, v, _ in LAB_RUNS)
+_sens, LAB_R_FIT, LAB_R_FIT_S = lab_sensor()
+assert [round(w, 2) for w, _ in _sens] == [0.80, 1.20, 1.60, 1.99, 2.40]
+assert [round(a, 3) for _, a in _sens] == [0.074, 0.166, 0.307, 0.494, 0.698]
+assert abs(LAB_R_FIT - 0.122) < 0.0005 and abs(LAB_R_FIT_S - 0.0011) < 0.00005

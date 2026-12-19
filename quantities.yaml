@@ -522,6 +522,21 @@
   dim: L
   unit: m
   home: M1/13-accelerated-frames
+- symbol: \delta
+  name: angle between the plumb line and the line to the centre of the Earth
+  dim: 1
+  unit: rad
+  home: M1/13-accelerated-frames
+- symbol: \gamma
+  name: Lorentz factor
+  dim: 1
+  unit: 1
+  home: M1/13-accelerated-frames
+- symbol: \kappa
+  name: curvature of a path
+  dim: L^-1
+  unit: 1/m
+  home: M1/13-accelerated-frames
 
 # E1 Electricity and Magnetism
 

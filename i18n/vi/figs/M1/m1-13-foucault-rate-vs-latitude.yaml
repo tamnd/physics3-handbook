@@ -1,0 +1,8 @@
+# The labels of figs/M1/m1-13-foucault-rate-vs-latitude.py in Vietnamese.
+'Paris': 'Paris'
+'Hanoi': 'Hà Nội'
+'Ho Chi Minh City': 'TP. Hồ Chí Minh'
+'Sydney': 'Sydney'
+'clockwise': 'cùng chiều kim đồng hồ'
+'anticlockwise': 'ngược chiều kim đồng hồ'
+'A graph of the turn rate of a Foucault pendulum in degrees an hour against the latitude from 90 degrees south to 90 degrees north. The curve is a sine: 15.04 at the North Pole, zero at the equator and minus 15.04 at the South Pole. Points mark Paris at 11.33, Hanoi at 5.40, Ho Chi Minh City at 2.81 and Sydney at minus 8.39. Positive rates are clockwise seen from above, negative rates anticlockwise.': 'Đồ thị tốc độ quay của con lắc Foucault, tính bằng độ mỗi giờ, theo vĩ độ từ 90 độ nam đến 90 độ bắc. Đường cong là một hàm sin: 15,04 ở Bắc Cực, bằng không ở xích đạo và âm 15,04 ở Nam Cực. Các điểm đánh dấu Paris ở 11,33, Hà Nội ở 5,40, Thành phố Hồ Chí Minh ở 2,81 và Sydney ở âm 8,39. Tốc độ dương là cùng chiều kim đồng hồ khi nhìn từ trên xuống, tốc độ âm là ngược chiều kim đồng hồ.'

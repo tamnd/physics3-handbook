@@ -1,0 +1,10 @@
+# The labels of figs/M1/m1-13-gps-clocks.py in Vietnamese.
+'$\text{gain a day}\ (\mu\mathrm{s})$': '$\text{lượng nhanh mỗi ngày}\ (\mu\mathrm{s})$'
+'$-7.2\ \mu\mathrm{s}$': '$-7{,}2\ \mu\mathrm{s}$'
+'$+45.7\ \mu\mathrm{s}$': '$+45{,}7\ \mu\mathrm{s}$'
+'$+38.5\ \mu\mathrm{s}$': '$+38{,}5\ \mu\mathrm{s}$'
+'speed': 'tốc độ'
+'height': 'độ cao'
+'net': 'tổng'
+'$11.5\ \mathrm{km}$': '$11{,}5\ \mathrm{km}$'
+'A bar chart of the daily gain of a GPS clock over a clock on the ground, in microseconds. The first bar, for the speed of the satellite, goes down to minus 7.2. The second bar, for the height of the satellite, goes up to 45.7. The third bar, the sum, goes up to 38.5, with the note that light crosses 11.5 kilometres in that time.': 'Biểu đồ cột về lượng chạy nhanh mỗi ngày của một đồng hồ GPS so với một đồng hồ trên mặt đất, tính bằng micrô giây. Cột thứ nhất, do tốc độ của vệ tinh, đi xuống đến âm 7,2. Cột thứ hai, do độ cao của vệ tinh, đi lên đến 45,7. Cột thứ ba, tổng của hai cột, đi lên đến 38,5, với ghi chú rằng trong thời gian đó ánh sáng đi được 11,5 kilômét.'

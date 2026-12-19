@@ -1,0 +1,12 @@
+# The labels of figs/M1/m1-13-coriolis-falling-body.py in Vietnamese.
+'$\text{Coriolis}$': '$\text{Coriolis}$'
+'west': 'tây'
+'east': 'đông'
+'(a)~frame of the ground': '(a)~hệ quy chiếu mặt đất'
+'(b)~frame of the stars': '(b)~hệ quy chiếu các sao'
+'$\text{North Pole}$': '$\text{Bắc Cực}$'
+'$\text{start}$': '$\text{lúc thả}$'
+'$\text{tower at the landing}$': '$\text{tháp lúc chạm đất}$'
+'$\text{ahead}$': '$\text{vượt trước}$'
+'Two panels. Left, the frame of the ground: a tower with west on the left and east on the right. A stone let go at the top falls along a dotted curve that bends to the east, away from a dashed plumb line, and lands east of its foot; an arrow on the stone marks the Coriolis force to the east. Right, the frame of the stars, seen from above the North Pole: the Earth is a circle that turns anticlockwise, and a tower stands on it. A grey copy shows the tower when the stone is let go, a black one the tower when it lands. The dotted path of the stone curves from the top of the first tower to the ground ahead of the foot of the second.': 'Hai hình. Bên trái, hệ quy chiếu mặt đất: một tòa tháp, phía tây ở bên trái và phía đông ở bên phải. Một hòn đá thả ở đỉnh tháp rơi theo một đường chấm cong về phía đông, rời xa một dây dọi nét đứt, và chạm đất ở phía đông chân dây dọi; một mũi tên trên hòn đá chỉ lực Coriolis hướng đông. Bên phải, hệ quy chiếu các sao, nhìn từ trên Bắc Cực: Trái Đất là một hình tròn quay ngược chiều kim đồng hồ, và một tòa tháp đứng trên nó. Một bản sao màu xám cho thấy tháp lúc thả hòn đá, một bản màu đen cho thấy tháp lúc hòn đá chạm đất. Đường chấm của hòn đá cong từ đỉnh tháp thứ nhất tới mặt đất ở phía trước chân tháp thứ hai.'
+'$22.0\ \mathrm{mm}$': '$22{,}0\ \mathrm{mm}$'

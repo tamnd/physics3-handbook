@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.84pt" height="142.42pt" viewBox="0 0 372.84 142.42">
 <!-- figure m1-13-opening-bus-pendulum from figs/M1/m1-13-opening-bus-pendulum.py, function opening; fig:opening-bus-pendulum -->
-<metadata id="m3-figure">{"name": "m1-13-opening-bus-pendulum", "source": "figs/M1/m1-13-opening-bus-pendulum.py", "function": "opening", "labels": ["fig:opening-bus-pendulum"], "sha256": "bd12594efecb78a09f9b57f05b4462937c5410f3a75cff0551d7dec4f79ee62c", "alt": "Left: a bus that moves to the right and brakes. A strap hangs from the roof and is tilted forward, toward the front of the bus, by 17 degrees. Right: the angle of the strap against time. When the braking starts, the strap swings forward to about 30 degrees and then swings about a tilt of 17 degrees, the dashed line. When the bus stops, it swings back and slowly comes to hang straight down."}</metadata>
+<metadata id="m3-figure">{"name": "m1-13-opening-bus-pendulum", "source": "figs/M1/m1-13-opening-bus-pendulum.py", "function": "opening", "labels": ["fig:opening-bus-pendulum"], "sha256": "60d021eb7d7c3705c937df2ff1fd08b8cf26eade596676d274e3c80486ee9725", "alt": "Left: a bus that moves to the right and brakes. A strap hangs from the roof and is tilted forward, toward the front of the bus, by 17 degrees. Right: the angle of the strap against time. When the braking starts, the strap swings forward to about 30 degrees and then swings about a tilt of 17 degrees, the dashed line. When the bus stops, it swings back and slowly comes to hang straight down."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
