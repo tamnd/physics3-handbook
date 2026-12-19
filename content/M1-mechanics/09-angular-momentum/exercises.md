@@ -115,7 +115,7 @@ A chair and its rider have $I_{\text{out}} = \qty{5.65}{kg m^2}$ with the arms o
 :::
 
 ::: exercise exr:lod-seasons (The seasons in the length of the day) {level=2 kind=data}
-In @lab:length-of-day you read the length of the day from the record of the IERS. The table gives the mean of each month over the years 2000 to 2025, as the excess over $\qty{86400}{s}$ in milliseconds. The slow change from year to year is removed: from each monthly mean we subtract the mean of the twelve months around it. The values are rounded. Take all of the change as an exchange with the air, although part of it comes from the tides that the Sun raises in the solid Earth.
+In @lab:length-of-day you read the length of the day from the record of the IERS. The table gives the mean of each month over the years 2000 to 2025, as the excess over $\qty{86400}{s}$ in milliseconds. The slow change from year to year is removed: from each monthly mean we subtract the mean of the twelve months around it. The values are rounded. Take all of the change as an exchange with the air, and take the Earth as one rigid body. In fact about a fifth of the range comes from the tides that the Sun raises in the solid Earth, and the liquid core does not follow the change.
 
 | Month | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Oct | Nov | Dec |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
