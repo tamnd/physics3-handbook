@@ -4,6 +4,10 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+### Added
+
+- `sims/M1/slip-roll`, a solid ball that starts down a slope with no spin, slides, then rolls: its tests check the end of the slip against the formulas and the energy lost to friction over the sliding distance. The figure `m1-08-slip-then-roll` (en, vi) draws its output: v and omega R, and the energies.
+
 ## [0.1.4] - 2026-12-20
 
 ### Added
