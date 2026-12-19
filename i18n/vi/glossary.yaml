@@ -1504,6 +1504,19 @@ entries:
     home: E1
     source: GDPT 2018
     note: điện trường cảm ứng is also in use; xoáy names the closed lines
+  - en: displacement current
+    vi: dòng điện dịch
+    home: E1
+    source: university textbooks
+  - en: Ampère-Maxwell law
+    vi: định luật Ampère-Maxwell
+    home: E1
+    source: university textbooks
+  - en: Maxwell's equations
+    vi: các phương trình Maxwell
+    home: E1
+    source: university textbooks
+    note: hệ phương trình Maxwell is also in use
   # T1
   - en: temperature
     vi: nhiệt độ

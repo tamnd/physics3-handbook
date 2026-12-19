@@ -783,3 +783,25 @@
     vi: hệ số công suất
   home: E1/11-inductance-ac/06-lac-power
   prerequisites: [rms-value, impedance, power]
+- id: displacement-current
+  term:
+    en: displacement current
+    vi: dòng điện dịch
+  forms:
+    en: [displacement currents]
+  home: E1/12-maxwell-equations/01-mxw-displacement
+  prerequisites: [electric-current, electric-flux]
+- id: ampere-maxwell-law
+  term:
+    en: Ampère-Maxwell law
+    vi: định luật Ampère-Maxwell
+  home: E1/12-maxwell-equations/01-mxw-displacement
+  prerequisites: [amperes-law, displacement-current]
+- id: maxwells-equations
+  term:
+    en: Maxwell's equations
+    vi: các phương trình Maxwell
+  forms:
+    en: [equations of Maxwell]
+  home: E1/12-maxwell-equations/02-mxw-equations
+  prerequisites: [gauss-law, ampere-maxwell-law]

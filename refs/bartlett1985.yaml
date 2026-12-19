@@ -1,0 +1,12 @@
+key: bartlett1985
+type: article
+authors: [D. F. Bartlett, T. R. Corle]
+title: "Measuring Maxwell's Displacement Current Inside a Capacitor"
+journal: Physical Review Letters
+volume: 55
+number: 1
+year: 1985
+pages: "59-62"
+doi: 10.1103/PhysRevLett.55.59
+open: false
+note: The magnetic field inside a charging round capacitor, measured against the distance from the axis; it is linear in the distance, with the slope of the displacement current within 5 percent.

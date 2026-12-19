@@ -1,0 +1,7 @@
+# The labels of figs/E1/e1-12-cup.py in Vietnamese.
+$\text{current}/I$: $\text{dòng điện}/I$
+$\text{sum } I$: $\text{tổng } I$
+(a)~a cup of radius $s$: (a)~một cái cốc bán kính $s$
+(b)~the two currents: (b)~hai dòng điện
+? 'Two panels. (a) A wire comes from the left to a capacitor with round plates. A loop C of a radius larger than the plates goes round the wire. A cup hangs on the loop: a flat ring that narrows to a radius s, a tube of radius s that passes through the left plate, and a small disc in the gap. Arrows on the left plate show the current spreading out from the wire. (b) A graph against s over R from 0 to 1: the current of charges through the cup falls from I to zero as one minus s squared over R squared, the displacement current rises from zero to I as s squared over R squared, and a dashed line shows that their sum stays at I.'
+: 'Hai hình. (a) Một dây đi từ bên trái đến một tụ điện có bản tròn. Một vòng C có bán kính lớn hơn các bản bao quanh dây. Một cái cốc treo trên vòng: một vành phẳng thu hẹp đến bán kính s, một ống bán kính s đi xuyên qua bản bên trái, và một đĩa nhỏ trong khe. Các mũi tên trên bản bên trái chỉ dòng điện tỏa ra từ dây. (b) Đồ thị theo s chia R từ 0 đến 1: dòng điện tích qua cốc giảm từ I về không theo một trừ s bình phương chia R bình phương, dòng điện dịch tăng từ không đến I theo s bình phương chia R bình phương, và một đường nét đứt cho thấy tổng của chúng luôn bằng I.'

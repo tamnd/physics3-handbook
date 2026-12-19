@@ -1,0 +1,5 @@
+# The labels of figs/E1/e1-12-b-profile.py in Vietnamese.
+edge of the plates: mép các bản
+wire: dây
+? A graph of the magnetic field in the middle plane of a charging capacitor against the distance from the axis, in units of the radius of the plates. The field rises in a straight line from zero at the axis to 1 at the edge of the plates, then falls as one over r. A dashed curve, the field of the wire, is above it inside and joins it outside. Dots mark P1 at half the radius and P2 at twice the radius, both with the field one half.
+: Đồ thị từ trường trong mặt phẳng giữa của một tụ điện đang nạp theo khoảng cách đến trục, tính theo đơn vị bán kính của các bản. Từ trường tăng theo đường thẳng từ không ở trục đến 1 ở mép các bản, rồi giảm theo một chia r. Một đường cong nét đứt, từ trường của dây, nằm phía trên ở bên trong và trùng với nó ở bên ngoài. Các chấm đánh dấu P1 ở nửa bán kính và P2 ở hai lần bán kính, cả hai có từ trường bằng một nửa.
