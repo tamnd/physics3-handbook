@@ -149,7 +149,6 @@ Galilei không có đồng hồ nào đo được một lần rơi $\qty{0.4}{s}
 
 @fig:galileo-folio-116v vẽ năm đường đi theo tỉ lệ từ những con số này. Mô hình của ta đưa ra một dự đoán. Một quả cầu bắt đầu từ trạng thái nghỉ và đi xuống độ cao $h$ rời mặt bàn với tốc độ $v$ tăng theo $\sqrt{h}$ (Chương 6 cho thấy vì sao). Theo @ex:ball-off-table, nó rơi hết chiều cao $H$ của bàn trong thời gian $\sqrt{2H/g}$, như nhau với mọi $h$. Vậy $d = v\sqrt{2H/g}$, và $d$ tỉ lệ với $\sqrt{h}$:
 
-<!-- phb:allow U003 A is the constant of the fit here, in m^(1/2), not the area of the M1 notation -->
 $$ d = A\sqrt{h}. $$ {#eq:galileo-model}
 
 ::: figure fig:galileo-folio-116v {fig=m1-02-galileo-folio-116v width=0.9}
