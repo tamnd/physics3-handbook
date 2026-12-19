@@ -8,6 +8,7 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 - `lean/book.json` from physics3-lean v0.0.5, with 43 ties of M1: the torque law and the conservation of angular momentum of a system of particles of chapter 9, the shell theorem of chapter 11, and the ties of v0.0.4. The tie of `orbit_dimensions` to `der:orbit-units`, which is no label of the text, is gone. `EDITION` pins physics3-lean v0.0.5 (commit d7a2901).
 - `sims/E1/laplace`, an SOR solver of Laplace's equation on a grid with fixed electrodes: its tests check it against the exact coaxial cylinders (error of order h^2) and the capacitance of two thin strips in free space against a method-of-moments solve. The figures `e1-04-sharp-point` (the field is strongest at a sharp point) and `e1-05-capacitor-fringe` (the fringe field and the charge on the two faces of a plate) draw its output (en, vi).
+- `sims/M1/top`, a heavy symmetric top (the bicycle wheel of `ex:bicycle-wheel-precession`) integrated in its Euler angles by RK4: its tests check the conserved energy and momenta, and the nodding and the mean precession rate against the exact integrals. Its output has the mean precession rate against the spin, next to M g d/(I3 omega3), and the nodding path of the axle for the figures of M1 chapter 9.
 
 ## [0.1.4] - 2026-12-20
 
