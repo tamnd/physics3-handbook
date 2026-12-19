@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/E1-electricity-and-magnetism/02-electric-field/notes.md
-source_hash: "0ece0782"
+source_hash: "516770f2"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 
 James Clerk Maxwell, một người trẻ vừa tốt nghiệp Cambridge, đã đưa các đường sức của Faraday vào toán học. Trong bài báo *On Faraday's Lines of Force* (Về các đường sức của Faraday), đọc năm 1855 và 1856, ông so sánh các đường sức với dòng chảy của một chất lưu không có khối lượng, mà tốc độ tại mỗi điểm cho biết hướng và độ mạnh của lực. Mười năm sau, các phương trình của ông cho thấy rằng một điện trường biến đổi truyền đi trong không gian như một sóng với tốc độ ánh sáng, như tin tức trên @fig:efl-news. Từ đó, điện trường không chỉ là một cách để tính lực. Nó mang năng lượng và động lượng, như Chương 13 sẽ cho thấy.
 
-Năm \qty{1897}{J}. J. Thomson dùng điện trường để xác định tia âm cực là gì [@thomson1897]. Heinrich Hertz không thấy tia bị lệch giữa hai bản tích điện, và nhiều nhà vật lí Đức kết luận rằng tia là một sóng trong ête. Thomson thấy rằng khí trong ống dẫn một dòng điện và chắn điện trường. Với chân không tốt hơn, tia bị lệch về phía bản dương. Ông đo $m/e$ theo hai cách: từ nhiệt lượng và điện tích mà tia mang vào một cốc kim loại, và từ độ lệch trong điện trường và từ trường của @sec:efl-motion. Cả hai cách cho giá trị nhỏ hơn khoảng một nghìn lần so với ion hiđrô, với mọi chất khí và mọi kim loại làm catôt mà ông đã thử. Ông gọi các hạt này là tiểu thể (corpuscle); ngày nay chúng là electron. Bài báo của ông in tất cả các lần đo, nên @exr:efl-thomson có thể làm lại phép phân tích của ông.
+Năm 1897 J. J. Thomson dùng điện trường để xác định tia âm cực là gì [@thomson1897]. Heinrich Hertz không thấy tia bị lệch giữa hai bản tích điện, và nhiều nhà vật lí Đức kết luận rằng tia là một sóng trong ête. Thomson thấy rằng khí trong ống dẫn một dòng điện và chắn điện trường. Với chân không tốt hơn, tia bị lệch về phía bản dương. Ông đo $m/e$ theo hai cách: từ nhiệt lượng và điện tích mà tia mang vào một cốc kim loại, và từ độ lệch trong điện trường và từ trường của @sec:efl-motion. Cả hai cách cho giá trị nhỏ hơn khoảng một nghìn lần so với ion hiđrô, với mọi chất khí và mọi kim loại làm catôt mà ông đã thử. Ông gọi các hạt này là tiểu thể (corpuscle); ngày nay chúng là electron. Bài báo của ông in tất cả các lần đo, nên @exr:efl-thomson có thể làm lại phép phân tích của ông.
 
 ## Ứng dụng ngày nay
 
