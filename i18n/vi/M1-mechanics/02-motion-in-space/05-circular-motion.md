@@ -1,7 +1,7 @@
 ---
 title: Chuyển động tròn đều
 source: content/M1-mechanics/02-motion-in-space/05-circular-motion.md
-source_hash: "5dbb3f89"
+source_hash: "a4a62a25"
 translator: agent:m1ch02
 reviewed_by: ""
 ---
@@ -89,7 +89,7 @@ Bên trái: một vật trên một đường tròn ở hai thời điểm cách
 ::: example ex:salad-spinner-rim (Vành của một rổ quay rau)
 Giỏ của một rổ quay rau có bán kính 0,11 m và quay 10 vòng mỗi giây. Tìm tốc độ và gia tốc của một lá rau ở vành giỏ.
 
-Vận tốc góc là $\omega = 2\pi f = 2\pi \times 10$ rad/s $= 62{,}83$ rad/s. Tốc độ là $v = \omega r = 62{,}83 \times 0{,}11$ m/s $= 6{,}91$ m/s. Gia tốc là $a = \omega^2 r = 62{,}83^2 \times 0{,}11$ m/s² $= 434$ m/s², khoảng 44 lần $g$. Nó hướng về trục của giỏ. Các giọt nước trên lá cần gia tốc này để ở lại trên đường tròn của chúng, và lá rau không thể truyền gia tốc đó cho chúng, nên chúng văng ra. Chương 3 giải thích vì sao. @lab:salad-spinner đo $a$ theo $\omega$ với một chiếc điện thoại trong giỏ.
+Vận tốc góc là $\omega = 2\pi f = 2\pi \times 10$ rad/s $= 62{,}83$ rad/s. Tốc độ là $v = \omega r = 62{,}83 \times 0{,}11$ m/s $= 6{,}91$ m/s. Gia tốc là $a = \omega^2 r = 62{,}83^2 \times 0{,}11$ m/s² $= 434$ m/s², khoảng 44 lần $g$. Nó hướng về trục của giỏ. Các giọt nước trên lá cần gia tốc này để ở lại trên đường tròn của chúng, và lá rau không thể truyền gia tốc đó cho chúng, nên chúng văng ra. Chương 3 giải thích vì sao. Một bài thực hành của chương này đo $a$ theo $\omega$ với một chiếc điện thoại trong giỏ.
 :::
 
 ::: example ex:moon-acceleration (Gia tốc của Mặt Trăng)
