@@ -53,7 +53,7 @@ def atwood(c):
     force(c, (po[0] - r, po[1]), (0, -s * T1), r"\mathbf{F}_{T1}", pos="left")
     force(c, (po[0] + r, po[1]), (0, -s * T2), r"\mathbf{F}_{T2}", pos="right")
     force(c, po, (0, s * (T1 + T2 + MP * G)), r"\mathbf{F}_{\mathrm{axle}}", pos="right", color="ink")
-    force(c, (po[0], po[1] - 0.08), (0, -s * MP * G), r"M\mathbf{g}", pos="below", color="ink")
+    force(c, (po[0], po[1] - 0.08), (0, -s * MP * G), r"M\mathbf{g}", pos="right", color="ink")
     b2 = (5.2, 1.0)
     dot(c, b2)
     force(c, b2, (0, s * T2), r"\mathbf{F}_{T2}", pos="right")

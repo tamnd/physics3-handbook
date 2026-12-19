@@ -41,7 +41,7 @@ def friction(c):
     turn_arrow(c, o, R + 0.15, 130, 60, color="ink", width=style.VECTOR)
     c.arrow((o[0], o[1] + R + 0.45), (o[0] + 0.5, o[1] + R + 0.45), color="ink", width=style.VECTOR,
             label=r"\mathbf{a}", pos="right")
-    c.arrow((o[0], 0), (o[0] + 0.6, 0), color="accent", width=style.CURVE, label=r"\mathbf{F}_f", pos="below")
+    c.arrow((o[0], 0), (o[0] + 0.6, 0), color="accent", width=style.CURVE, label=r"\mathbf{F}_f", pos="below", at=0.45)
     c.text((2.9, 2.1), "(b)", pos="right")
     o = (6.6, R)
     ground(c, 5.6, 7.7)

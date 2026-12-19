@@ -1,7 +1,7 @@
 ---
 title: Hệ quy chiếu quay
 source: content/M1-mechanics/13-accelerated-frames/04-rotating-frames.md
-source_hash: "8f952859"
+source_hash: "74915392"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
@@ -32,6 +32,10 @@ $$ \left(\frac{\mathrm{d}\mathbf{Q}}{\mathrm{d}t}\right)_S = \left(\frac{\mathrm
 Quy tắc này đúng với mọi vectơ và tại mọi thời điểm, kể cả khi $\boldsymbol{\Omega}$ thay đổi theo thời gian.
 :::
 
+::: lean der:rotating-derivative
+Lean kiểm tra quy tắc này tại một thời điểm $t$, trong $\mathbb{R}^3$. Nó giả thiết rằng mỗi $\mathbf{e}'_i$ có đạo hàm $\boldsymbol{\Omega} \times \mathbf{e}'_i$ tại $t$ và mỗi thành phần $Q'_i$ có đạo hàm tại $t$. Từ đó nó chỉ ra @eq:rotating-derivative tại $t$. Chỉ giá trị của $\boldsymbol{\Omega}$ tại $t$ tham gia, nên quy tắc cũng đúng khi $\boldsymbol{\Omega}$ thay đổi. Lean không cần ba vectơ có độ dài 1 hay vuông góc với nhau.
+:::
+
 Áp dụng quy tắc cho $\mathbf{Q} = \boldsymbol{\Omega}$. Khi đó $\boldsymbol{\Omega} \times \boldsymbol{\Omega} = \mathbf{0}$, và cả hai hệ thấy cùng một tốc độ biến thiên $\dot{\boldsymbol{\Omega}}$ của vận tốc góc. Vậy ta có thể viết $\dot{\boldsymbol{\Omega}}$ mà không cần nói hệ quy chiếu nào.
 
 ## Gia tốc trong một hệ quy chiếu quay {#sec:rotating-acceleration}
@@ -52,6 +56,10 @@ $$ \mathbf{a} = \mathbf{a}' + 2\boldsymbol{\Omega} \times \mathbf{v}' + \boldsym
 
 *Bước 5: định luật II Newton.* Trong $S$, $m\mathbf{a} = \mathbf{F}$, tổng các lực do các vật khác tác dụng. Giải @eq:rotating-acceleration để tìm $m\mathbf{a}'$:
 $$ m\mathbf{a}' = \mathbf{F} - 2m\boldsymbol{\Omega} \times \mathbf{v}' - m\boldsymbol{\Omega} \times (\boldsymbol{\Omega} \times \mathbf{r}) - m\dot{\boldsymbol{\Omega}} \times \mathbf{r}. $$ {#eq:rotating-newton}
+:::
+
+::: lean der:rotating-acceleration
+Lean kiểm tra các Bước 1 đến 4 trong một mô hình của hệ quy chiếu quay: ba vectơ $\mathbf{e}'_i$ trong $\mathbb{R}^3$ thay đổi với tốc độ $\boldsymbol{\Omega} \times \mathbf{e}'_i$, và một vận tốc góc $\boldsymbol{\Omega}(t)$ có đạo hàm $\dot{\boldsymbol{\Omega}}$. Vật có ba tọa độ trong $S'$ với đạo hàm cấp một và cấp hai tại mọi thời điểm. Từ @der:rotating-derivative, Lean chỉ ra @eq:rotating-velocity và @eq:rotating-acceleration tại mọi thời điểm. Một định lí thứ hai, không có nhãn riêng, cho Bước 5 từ $m\mathbf{a} = \mathbf{F}$.
 :::
 
 Nếu gốc của $S'$ cũng có gia tốc $\mathbf{A}$, thì @eq:linear-inertial-force thêm số hạng $-m\mathbf{A}$. Hệ quy chiếu gắn với mặt đất trên Trái Đất là một hệ như vậy: tâm Trái Đất rơi quanh Mặt Trời và Mặt Trăng, và mặt đất quay quanh trục. Mục 13.3 đã chỉ ra rằng sự rơi chỉ để lại thủy triều. Vậy với hầu hết các chuyển động gần mặt đất, @eq:rotating-newton với sự quay của Trái Đất là phương trình chuyển động.

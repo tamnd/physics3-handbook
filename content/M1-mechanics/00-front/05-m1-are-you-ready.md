@@ -2,7 +2,7 @@
 title: Are you ready?
 ---
 
-This test checks the school physics and the calculus that the volume uses. It has fifteen questions and takes about 40 minutes. Use $g = 9.8$ m/s², and give each number with its unit. The answers are at the end, and each answer names the chapter to read again if you got it wrong. If you miss more than three, read those chapters first. If you miss only the last two, you can start, and read math3:N1 at the same time as Chapters 1 and 2.
+This test checks the school physics and the calculus that the volume uses. It has fifteen questions and takes about 40 minutes. Use $g = 9.8$ m/s², and give each number with its unit. The answers are at the back of the book, in @sec:m1-answers, and each answer names the section to read again if you got it wrong. If you miss more than three, read those chapters first. If you miss only the last two, you can start, and read math3:N1 at the same time as Chapters 1 and 2.
 
 ## Motion and Newton's laws (S14)
 
@@ -36,21 +36,3 @@ The velocity of a car on a straight road. It starts from rest, speeds up at a co
 
 14. A body moves on a line with $x(t) = 3t^2 - 2t$, with $x$ in metres and $t$ in seconds. Find its velocity and its acceleration at $t = 2$ s.
 15. Compute $\int_0^3 (2t + 1)\,\mathrm{d}t$.
-
-## Answers
-
-1. 3 m/s², the slope of the graph: 12 m/s in 4 s. Read again: S14, Chapter 3.
-2. 132 m, the area under the graph: 24 m, then 72 m, then 36 m. Read again: S14, Chapter 3.
-3. 8.25 m/s: 132 m in 16 s. The mean speed is not the mean of the largest and the smallest speed. Read again: S14, Chapter 2.
-4. 19.6 m, from $\tfrac12 g t^2$. Read again: S14, Chapter 4.
-5. The pull of the book on the Earth. The table's push on the book is not the partner of the weight: it acts on the same body, the book, and it is a force of a different type. Read again: S14, Chapter 8.
-6. 648 N, from $m(g + a)$ = 60 kg × 10.8 m/s². The scale shows the force with which it pushes up on the person. Read again: S14, Chapter 9.
-7. 0.58, which is $\tan 30°$. At constant speed the friction balances the part of the weight along the slope. Read again: S14, Chapter 10.
-8. 17.3 m/s horizontal and 10.0 m/s vertical: $20\cos 30°$ and $20\sin 30°$. Read again: S15, Chapter 1.
-9. 6.3 m/s, from $\tfrac12 m v^2 = m g h$. Read again: S15, Chapter 3.
-10. 2.4 m/s, from the conservation of momentum: 12 kg m/s shared by 5.0 kg. The kinetic energy falls from 24 J to 14.4 J, so the collision takes 9.6 J. Read again: S15, Chapter 7.
-11. 5.0 N m, from the force times the lever arm. Read again: S15, Chapter 9.
-12. 4.5 m/s², from $v^2/r$, toward the centre of the curve. Read again: S17, Chapter 2.
-13. The astronauts and the station fall around the Earth together, with the same acceleration. Nothing pushes the astronauts against the floor, so they float. Gravity on them is not zero. Read again: S17, Chapter 7.
-14. $v = 6t - 2$, so 10 m/s at $t = 2$ s. $a = 6$ m/s² at all times. Read again: math3:N1, Chapter 7.
-15. 12: an antiderivative is $t^2 + t$, and $(9 + 3) - 0 = 12$. Read again: math3:N1, Chapter 11.

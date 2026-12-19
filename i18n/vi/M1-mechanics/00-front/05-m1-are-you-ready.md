@@ -1,12 +1,12 @@
 ---
 title: Bạn đã sẵn sàng chưa?
 source: content/M1-mechanics/00-front/05-m1-are-you-ready.md
-source_hash: "65aab069"
+source_hash: "27ed2d03"
 translator: agent
 reviewed_by: ""
 ---
 
-Bài kiểm tra này kiểm tra phần vật lí phổ thông và phần giải tích mà cuốn sách dùng. Bài có mười lăm câu hỏi và mất khoảng 40 phút. Hãy dùng $g = 9{,}8$ m/s², và cho mỗi con số kèm đơn vị của nó. Đáp án ở cuối bài, và mỗi đáp án nêu chương cần đọc lại nếu bạn làm sai. Nếu bạn sai quá ba câu, hãy đọc các chương đó trước. Nếu bạn chỉ sai hai câu cuối, bạn có thể bắt đầu, và đọc math3:N1 cùng lúc với Chương 1 và Chương 2.
+Bài kiểm tra này kiểm tra phần vật lí phổ thông và phần giải tích mà cuốn sách dùng. Bài có mười lăm câu hỏi và mất khoảng 40 phút. Hãy dùng $g = 9{,}8$ m/s², và cho mỗi con số kèm đơn vị của nó. Đáp án ở cuối sách, trong @sec:m1-answers, và mỗi đáp án nêu mục cần đọc lại nếu bạn làm sai. Nếu bạn sai quá ba câu, hãy đọc các chương đó trước. Nếu bạn chỉ sai hai câu cuối, bạn có thể bắt đầu, và đọc math3:N1 cùng lúc với Chương 1 và Chương 2.
 
 ## Chuyển động và các định luật Newton (S14)
 
@@ -40,21 +40,3 @@ Vận tốc của một ô tô trên một con đường thẳng. Xe xuất phá
 
 14. Một vật chuyển động trên một đường thẳng với $x(t) = 3t^2 - 2t$, trong đó $x$ tính bằng mét và $t$ tính bằng giây. Tìm vận tốc và gia tốc của nó tại $t = 2$ s.
 15. Tính $\int_0^3 (2t + 1)\,\mathrm{d}t$.
-
-## Đáp án
-
-1. 3 m/s², là độ dốc của đồ thị: 12 m/s trong 4 s. Đọc lại: S14, Chương 3.
-2. 132 m, là diện tích dưới đồ thị: 24 m, rồi 72 m, rồi 36 m. Đọc lại: S14, Chương 3.
-3. 8,25 m/s: 132 m trong 16 s. Tốc độ trung bình không phải là trung bình của tốc độ lớn nhất và tốc độ nhỏ nhất. Đọc lại: S14, Chương 2.
-4. 19,6 m, từ $\tfrac12 g t^2$. Đọc lại: S14, Chương 4.
-5. Lực hút của quyển sách lên Trái Đất. Lực đẩy của bàn lên quyển sách không phải là lực cặp đôi với trọng lượng: nó tác dụng lên cùng một vật, quyển sách, và nó là một lực thuộc loại khác. Đọc lại: S14, Chương 8.
-6. 648 N, từ $m(g + a)$ = 60 kg × 10,8 m/s². Cân chỉ lực mà nó đẩy người lên. Đọc lại: S14, Chương 9.
-7. 0,58, tức là $\tan 30°$. Khi tốc độ không đổi, lực ma sát cân bằng thành phần của trọng lượng dọc theo mặt dốc. Đọc lại: S14, Chương 10.
-8. 17,3 m/s theo phương ngang và 10,0 m/s theo phương thẳng đứng: $20\cos 30°$ và $20\sin 30°$. Đọc lại: S15, Chương 1.
-9. 6,3 m/s, từ $\tfrac12 m v^2 = m g h$. Đọc lại: S15, Chương 3.
-10. 2,4 m/s, từ định luật bảo toàn động lượng: 12 kg m/s chia cho 5,0 kg. Động năng giảm từ 24 J xuống 14,4 J, nên va chạm làm mất 9,6 J. Đọc lại: S15, Chương 7.
-11. 5,0 N m, bằng lực nhân với cánh tay đòn. Đọc lại: S15, Chương 9.
-12. 4,5 m/s², từ $v^2/r$, hướng vào tâm của khúc cua. Đọc lại: S17, Chương 2.
-13. Các nhà du hành và trạm cùng rơi quanh Trái Đất, với cùng một gia tốc. Không có gì đẩy các nhà du hành vào sàn, nên họ lơ lửng. Trọng lực tác dụng lên họ không bằng không. Đọc lại: S17, Chương 7.
-14. $v = 6t - 2$, nên 10 m/s tại $t = 2$ s. $a = 6$ m/s² ở mọi thời điểm. Đọc lại: math3:N1, Chương 7.
-15. 12: một nguyên hàm là $t^2 + t$, và $(9 + 3) - 0 = 12$. Đọc lại: math3:N1, Chương 11.

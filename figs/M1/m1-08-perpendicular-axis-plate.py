@@ -27,5 +27,5 @@ def plate(c):
     c.label(0.5 * P, r"\rho", pos="above", color="accent")
     c.label((P[0], 0, 0), "x", pos="below", size="footnotesize")
     c.label((0, P[1], 0), "y", pos="left", size="footnotesize")
-    c.point(P, "dm", pos="right")
+    c.point(P, r"\mathrm{d}m", pos="right")
     c.point((0, 0, 0), "O", pos="below left")

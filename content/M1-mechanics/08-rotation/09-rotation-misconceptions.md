@@ -17,7 +17,7 @@ The times to roll $\qty{1}{m}$ down a slope of $\qty{10}{°}$ for solid balls an
 :::
 
 ::: misconception mis:contact-point-slides (The bottom of a rolling wheel moves forward)
-"Every point of a wheel moves forward with the car." The centre of the wheel moves at $v_\mathrm{cm}$. But the point that touches the road is at rest at that instant, and the top moves at $2v_\mathrm{cm}$. The velocity of a point is the sum of the velocity of the centre and the velocity of the turn, and at the bottom the two cancel. This is why a photograph of a moving bicycle shows sharp spokes at the bottom and smeared spokes at the top. See @sec:rolling and @fig:rolling-contact-point.
+"Every point of a wheel moves forward with the car." The centre of the wheel moves at $v_\mathrm{cm}$. But the point that touches the road is at rest at that instant, and the top moves at $2v_\mathrm{cm}$. The velocity of a point is the sum of the velocity of the centre and the velocity of the turn, and at the bottom the two cancel. See @sec:rolling and @fig:rolling-contact-point.
 :::
 
 ::: misconception mis:torque-is-energy (A torque is an energy)

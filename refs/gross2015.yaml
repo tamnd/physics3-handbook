@@ -1,0 +1,11 @@
+key: gross2015
+type: chapter
+authors: [Richard S. Gross]
+title: Earth Rotation Variations - Long Period
+booktitle: "Treatise on Geophysics, 2nd edition, Volume 3: Geodesy"
+publisher: Elsevier
+year: 2015
+pages: 215-261
+doi: 10.1016/B978-0-444-53802-4.00059-2
+open: false
+note: The book is edited by Gerald Schubert. The chapter covers the changes of the length of the day and of polar motion over periods longer than a day, and their causes in the air, the oceans and the core. It gives the axial moment of inertia of the crust and mantle, 7.1236e37 kg m², about nine tenths of that of the whole Earth, because the liquid core does not follow the fast changes. Chapter 9 of M1 uses it in sec:length-of-the-day and lab:length-of-day.

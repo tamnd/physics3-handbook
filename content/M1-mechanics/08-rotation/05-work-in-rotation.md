@@ -33,7 +33,7 @@ $$ \frac{\omega_2}{\omega_1} = \frac{r_1}{r_2} = \frac{N_1}{N_2} . $$ {#eq:gear-
 At the contact the two gears push on each other with equal and opposite forces of size $F$, by the third law. The force on gear 1 has the torque $Fr_1$ about its axis, and the force on gear 2 has the torque $Fr_2$. So the torques are in the ratio of the radii, the inverse of the ratio of the angular velocities. The power that goes in is the power that comes out, $\tau_1\omega_1 = Fr_1\omega_1 = Fr_2\omega_2 = \tau_2\omega_2$, if no energy goes to friction. A small gear that drives a large one turns it slowly with a large torque. A large gear that drives a small one turns it fast with a small torque. A chain on two sprockets, as on a bicycle, acts in the same way, but the two sprockets turn in the same sense.
 
 ::: figure fig:gears {fig=m1-08-gears width=1}
-Two gears in mesh. The small gear 1, with radius $r_1$ and $N_1$ teeth, drives the large gear 2. At the contact the rims have the same speed $v$, and the gears push on each other with equal and opposite forces $\mathbf{F}$. The large gear turns more slowly, with a larger torque.
+Two gears in mesh. The small gear 1, with radius $r_1$ and $N_1$ teeth, drives the large gear 2. At the contact the rims have the same speed $v$, and the gears push on each other with equal and opposite forces $\mathbf{F}$.
 :::
 
 ::: example ex:bicycle-gears (The gears of a bicycle)
@@ -43,7 +43,7 @@ A cyclist turns the cranks at 90 rpm and gives them the power $P = \qty{200}{W}$
 $$ \omega_2 = \frac{48}{16}\,\omega_1 = \qty{28.3}{rad/s}, \qquad v = \omega_2R = \qty{28.3}{rad/s} \times \qty{0.34}{m} = \qty{9.6}{m/s} , $$
 about $\qty{35}{km/h}$. With @eq:power-torque, the torque on the cranks is $\tau_1 = P/\omega_1 = (200/9.42)\,\mathrm{N\,m} = \qty{21.2}{N m}$. The torque on the rear wheel is three times smaller, $\tau_2 = P/\omega_2 = \qty{7.07}{N m}$. At a steady speed the wheel does not speed up its turn, so this torque must equal the torque of the forward force of the road about the axle. The force is $\tau_2/R = (7.07/0.34)\,\mathrm{N} = \qty{20.8}{N}$.
 
-*Check.* At a steady speed the force of the road balances the drag of the air, and the drag takes the power $Fv = \qty{20.8}{N} \times \qty{9.6}{m/s} = \qty{200}{W}$, the power of the legs. The force of the road itself does no work on the tyre, because the point of contact does not move. It passes the push of the chain on to the bicycle. A smaller front sprocket gives the wheel a larger torque at a lower speed, for a hill.
+*Check.* At a steady speed the force of the road balances the drag of the air, and the drag takes the power $Fv = \qty{20.8}{N} \times \qty{9.6}{m/s} = \qty{200}{W}$, the power of the legs. The force of the road itself does no work on the tyre, because the point of contact does not move. It passes the push of the chain on to the bicycle.
 :::
 
 ## A flywheel stores energy
@@ -63,7 +63,7 @@ about $\qty{0.17}{kW h}$. With @eq:work-torque, the motor turns the disc through
 @fig:flywheel-energy shows how the stored energy grows with the rate of turn. It grows as $\omega^2$, so a light wheel that spins fast can store more energy than a heavy wheel that spins slowly. The limit is the strength of the material: the rim needs the force $m\omega^2R$ toward the axis, and the force grows with $\omega^2$ too. Modern flywheels are rotors of carbon fibre that spin at tens of thousands of rpm in a vacuum.
 
 ::: figure fig:flywheel-energy {fig=m1-08-flywheel-energy width=1}
-The kinetic energy of three wheels of $\qty{100}{kg}$ and radius $\qty{0.50}{m}$ against the rate of turn: a ring, a uniform disc and a disc with a heavy hub. The energy grows as $\omega^2$. At 3000 rpm the disc of @ex:flywheel stores $\qty{0.62}{MJ}$, and a ring of the same mass stores twice as much.
+The kinetic energy of three wheels of $\qty{100}{kg}$ and radius $\qty{0.50}{m}$ against the rate of turn: a ring, a uniform disc and a disc with a heavy hub. At 3000 rpm the disc of @ex:flywheel stores $\qty{0.62}{MJ}$, and a ring of the same mass stores twice as much.
 :::
 
 ::: check chk:work-in-rotation

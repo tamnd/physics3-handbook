@@ -38,7 +38,7 @@ def race(c):
             c.circle(ctr, R, color="light", width=style.CONSTR)
         s = 0.5 * accel(BETA[name]) * T_END ** 2 / L_BOARD * S
         ctr = (p[0] + s * ux + R * nx, p[1] + s * uy + R * ny)
-        wheel(c, ctr, R, kind=RACER_KIND[name])
         c.segment((q[0], q[1]), (q[0], q[1] + 0.45), color="muted", width=style.CTRL)
-        c.label((q[0] + 0.15, q[1] + 0.25), f"{race_time(BETA[name]):.2f}" + r"\ \mathrm{s}", pos="right")
+        wheel(c, ctr, R, kind=RACER_KIND[name])
+        c.label((q[0] + R * (1 + nx) + 0.1, q[1] + 0.25), f"{race_time(BETA[name]):.2f}" + r"\ \mathrm{s}", pos="right")
     c.text((S * ux + 0.15, 0.55), "time to the end", pos="right", color="mutedtext")

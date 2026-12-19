@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.77pt" height="159.84pt" viewBox="0 0 301.77 159.84">
 <!-- figure m1-08-torque-cross-product from figs/M1/m1-08-torque-cross-product.py, function cross; fig:torque-cross-product -->
-<metadata id="m3-figure">{"name": "m1-08-torque-cross-product", "source": "figs/M1/m1-08-torque-cross-product.py", "function": "cross", "labels": ["fig:torque-cross-product"], "sha256": "2d89428ebbc3404f12c1dbe4527a335ec1fe6bd138e719cf8019b3139a37d64a", "alt": "A view in space of a horizontal plane through a point O. The vector r goes from O to a point P in the plane, and a force F acts at P, also in the plane, at an angle phi to r. The torque vector tau stands up from O at right angles to the plane, so at right angles to both r and F."}</metadata>
+<metadata id="m3-figure">{"name": "m1-08-torque-cross-product", "source": "figs/M1/m1-08-torque-cross-product.py", "function": "cross", "labels": ["fig:torque-cross-product"], "sha256": "7e5d0df2f0a1ee8a312efa6816f58241c8a1d2d051a5a00e33d0fd50e77ab8f4", "alt": "A view in space of a horizontal plane through a point O. The vector r goes from O to a point P in the plane, and a force F acts at P, also in the plane, at an angle phi to r. The torque vector tau stands up from O at right angles to the plane, so at right angles to both r and F."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -62,7 +62,7 @@
 <path fill="#1f2328" d="M 91.68 101.85 C 91.68 100.91 90.92 100.16 89.98 100.16 C 89.05 100.16 88.29 100.91 88.29 101.85 C 88.29 102.78 89.05 103.54 89.98 103.54 C 90.92 103.54 91.68 102.78 91.68 101.85 Z M 91.68 101.85 "/>
 <path fill="#1f2328" d="M 186.71 122.41 C 186.71 121.47 185.96 120.71 185.02 120.71 C 184.09 120.71 183.33 121.47 183.33 122.41 C 183.33 123.34 184.09 124.1 185.02 124.1 C 185.96 124.1 186.71 123.34 186.71 122.41 Z M 186.71 122.41 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="183.104" y="130.256"/>
+<use xlink:href="#glyph-0-0" x="135.586" y="119.976"/>
 </g>
 <g fill="#a1381b">
 <use xlink:href="#glyph-0-1" x="250.741" y="113.438"/>

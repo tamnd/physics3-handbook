@@ -1,7 +1,7 @@
 ---
 title: Những quan niệm sai về chuyển động quay
 source: content/M1-mechanics/08-rotation/09-rotation-misconceptions.md
-source_hash: "e0d883cf"
+source_hash: "dc8f8dce"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Thời gian lăn $\qty{1}{m}$ xuống một dốc $\qty{10}{°}$ của các qu�
 :::
 
 ::: misconception mis:contact-point-slides (Điểm thấp nhất của bánh xe đang lăn chuyển động về phía trước)
-"Mọi điểm của bánh xe đều chuyển động về phía trước cùng chiếc ô tô." Tâm bánh xe chuyển động với tốc độ $v_\mathrm{cm}$. Nhưng điểm chạm mặt đường đứng yên ở thời điểm đó, và điểm cao nhất chuyển động với tốc độ $2v_\mathrm{cm}$. Vận tốc của một điểm là tổng của vận tốc của tâm và vận tốc của chuyển động quay, và ở điểm thấp nhất hai vận tốc này triệt tiêu nhau. Vì vậy ảnh chụp một chiếc xe đạp đang chạy cho thấy các nan hoa ở dưới thì rõ nét còn các nan hoa ở trên thì nhoè. Xem @sec:rolling và @fig:rolling-contact-point.
+"Mọi điểm của bánh xe đều chuyển động về phía trước cùng chiếc ô tô." Tâm bánh xe chuyển động với tốc độ $v_\mathrm{cm}$. Nhưng điểm chạm mặt đường đứng yên ở thời điểm đó, và điểm cao nhất chuyển động với tốc độ $2v_\mathrm{cm}$. Vận tốc của một điểm là tổng của vận tốc của tâm và vận tốc của chuyển động quay, và ở điểm thấp nhất hai vận tốc này triệt tiêu nhau. Xem @sec:rolling và @fig:rolling-contact-point.
 :::
 
 ::: misconception mis:torque-is-energy (Mômen lực là một năng lượng)

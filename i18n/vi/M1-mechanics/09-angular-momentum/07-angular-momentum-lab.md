@@ -1,7 +1,7 @@
 ---
 title: "Thí nghiệm: ghế xoay, và độ dài ngày"
 source: content/M1-mechanics/09-angular-momentum/07-angular-momentum-lab.md
-source_hash: "c69e2381"
+source_hash: "a4eaec4f"
 translator: agent:m1ch09
 reviewed_by: ""
 ---
@@ -101,5 +101,5 @@ từ cuối tháng Bảy đến đầu tháng Tư, và trả lại lượng đó
 
 *So sánh.* Thủy triều làm ngày dài thêm khoảng $\qty{2.3}{ms}$ mỗi thế kỷ, và các lần nhật thực cho $\qty{1.8}{ms}$ mỗi thế kỷ [@stephenson2016]. Chuỗi số liệu 65 năm cho độ dốc có dấu ngược lại, và độ dốc của các đoạn cũng đổi dấu. Trong 65 năm, thủy triều chỉ làm ngày dài thêm khoảng $\qty{1.5}{ms}$. Chuỗi số liệu cho thấy những thay đổi cỡ $\qty{3}{ms}$ trong mười đến hai mươi năm, không đến từ không khí hay thủy triều. Chúng đến từ lõi lỏng của Trái Đất. Lõi và lớp phủ trao đổi mômen động lượng qua từ trường và qua hình dạng của mặt ranh giới giữa chúng, nên lớp phủ quay nhanh hơn hoặc chậm hơn trong vài thập kỷ. Các thay đổi này lên rồi xuống, nhưng trong 65 năm chúng không triệt tiêu nhau. Các lần nhật thực trải dài 2700 năm, và trong thời gian đó ngày dài thêm khoảng $\qty{50}{ms}$, lớn hơn nhiều so với các thay đổi theo thập kỷ. Vì vậy 60 năm là quá ngắn để đo sự quay chậm lại do thủy triều bằng độ dài ngày. Bạn cần một chuỗi số liệu dài bao nhiêu để tìm độ dốc do thủy triều với độ chính xác $\qty{0.5}{ms}$ mỗi thế kỷ, nếu các thay đổi theo thập kỷ có độ lớn $\qty{2}{ms}$?
 
-*Những điểm đáng ngờ.* Lõi lỏng không theo kịp các thay đổi nhanh của gió. Vì vậy trong một năm chỉ có lớp phủ và vỏ trao đổi mômen động lượng với không khí, và chúng có khoảng chín phần mười $I_\mathrm{E}$. Khi đó $\Delta L_\mathrm{atm}$ thực nhỏ hơn giá trị ở trên khoảng một phần mười. IERS không loại bỏ thủy triều của Trái Đất rắn khỏi chuỗi số liệu. Mặt Trời gây ra thủy triều với chu kỳ một năm và nửa năm, nên một phần của sóng theo năm không phải do không khí. Phép khớp tất cả các ngày cho mỗi ngày cùng một trọng số, nhưng các giá trị của thập niên 1960 kém chắc chắn hơn nhiều. Hãy khớp lại với trọng số, và xem độ dốc có thay đổi không.
+*Những điểm đáng ngờ.* Lõi lỏng không theo kịp các thay đổi nhanh của gió. Vì vậy trong một năm chỉ có lớp phủ và vỏ trao đổi mômen động lượng với không khí, và chúng có khoảng chín phần mười $I_\mathrm{E}$ [@gross2015]. Khi đó $\Delta L_\mathrm{atm}$ thực nhỏ hơn giá trị ở trên khoảng một phần mười. IERS không loại bỏ thủy triều của Trái Đất rắn khỏi chuỗi số liệu. Mặt Trời gây ra thủy triều với chu kỳ một năm và nửa năm, nên một phần của sóng theo năm không phải do không khí. Mô hình thủy triều của IERS cho các thủy triều này một khoảng biến thiên chừng $\qty{0.35}{ms}$ trong năm trung bình [@petit2010], khoảng một phần năm khoảng biến thiên của sóng. Phép khớp tất cả các ngày cho mỗi ngày cùng một trọng số, nhưng các giá trị của thập niên 1960 kém chắc chắn hơn nhiều. Hãy khớp lại với trọng số, và xem độ dốc có thay đổi không.
 :::

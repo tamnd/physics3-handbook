@@ -22,7 +22,8 @@ def cross(c):
     c.polygon3([(-0.9, -1.0, 0), (2.6, -1.0, 0), (2.6, s, 0), (-0.9, s, 0)], fill="muted", k=0.88, opacity=0.6,
                edge="muted")
     o = np.zeros(3)
-    c.arrow3(o, R, color="ink", label=r"\mathbf{r}", pos="below")
+    c.arrow3(o, R, color="ink")
+    c.label(0.5 * R, r"\mathbf{r}", pos="below")
     c.arrow3(R, R + FV, color="accent", label=r"\mathbf{F}", pos="right")
     c.segment3(R, R + 0.6 * R / np.linalg.norm(R), color="muted", width=style.CONSTR, dash="dashed")
     c.arrow3(o, 1.5 * TAU / np.linalg.norm(TAU), color="accent", width=style.CURVE,

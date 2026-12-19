@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/M1-mechanics/09-angular-momentum/exercises.md
-source_hash: "b8e0e8b1"
+source_hash: "9d82f306"
 translator: agent:m1ch09
 reviewed_by: ""
 ---
@@ -119,7 +119,7 @@ Một chiếc ghế và người ngồi trên đó có $I_{\text{out}} = \qty{5.
 :::
 
 ::: exercise exr:lod-seasons (Các mùa trong độ dài của ngày) {level=2 kind=data}
-Trong @lab:length-of-day bạn đọc độ dài của ngày từ số liệu của IERS. Bảng cho giá trị trung bình của từng tháng trong các năm từ 2000 đến 2025, dưới dạng phần vượt quá $\qty{86400}{s}$, tính bằng mili giây. Sự thay đổi chậm từ năm này sang năm khác đã được loại bỏ: từ mỗi giá trị trung bình tháng ta trừ đi giá trị trung bình của mười hai tháng quanh nó. Các giá trị đã được làm tròn. Hãy coi toàn bộ sự thay đổi là do trao đổi với không khí, dù một phần của nó đến từ thủy triều mà Mặt Trời gây ra trong phần rắn của Trái Đất.
+Trong @lab:length-of-day bạn đọc độ dài của ngày từ số liệu của IERS. Bảng cho giá trị trung bình của từng tháng trong các năm từ 2000 đến 2025, dưới dạng phần vượt quá $\qty{86400}{s}$, tính bằng mili giây. Sự thay đổi chậm từ năm này sang năm khác đã được loại bỏ: từ mỗi giá trị trung bình tháng ta trừ đi giá trị trung bình của mười hai tháng quanh nó. Các giá trị đã được làm tròn. Hãy coi toàn bộ sự thay đổi là do trao đổi với không khí, và coi Trái Đất là một vật rắn. Thực ra khoảng một phần năm khoảng biến thiên đến từ thủy triều mà Mặt Trời gây ra trong phần rắn của Trái Đất, và lõi lỏng không theo kịp sự thay đổi.
 
 | Tháng | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|

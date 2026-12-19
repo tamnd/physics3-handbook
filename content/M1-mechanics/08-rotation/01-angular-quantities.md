@@ -56,7 +56,7 @@ The angle in that time is
 $$ \theta - \theta_0 = \omega_0 t + \tfrac12\alpha t^2 = \qty{1005.31}{rad} - \qty{502.65}{rad} = \qty{502.7}{rad} , $$
 which is $502.7/(2\pi) = 80.0$ turns. @fig:angular-kinematics-graphs shows $\alpha$, $\omega$ and $\theta$ against time.
 
-*Check.* The angle is the mean angular velocity times the time, $\tfrac12 \times \qty{125.7}{rad/s} \times \qty{8.0}{s} \approx \qty{503}{rad}$, as for a car that brakes at a constant rate. The sign of $\alpha$ is opposite to the sign of $\omega$, so the fan slows down.
+*Check.* The result agrees with the estimate. The sign of $\alpha$ is opposite to the sign of $\omega$, so the fan slows down.
 :::
 
 ::: figure fig:angular-kinematics-graphs {fig=m1-08-angular-kinematics-graphs width=1}

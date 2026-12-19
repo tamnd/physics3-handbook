@@ -41,6 +41,10 @@ In $S$, Newton's second law holds: $m\mathbf{a} = \mathbf{F}$, where $\mathbf{F}
 $$ m\mathbf{a}' = \mathbf{F} - m\mathbf{A}. $$ {#eq:linear-inertial-force}
 :::
 
+::: lean der:linear-inertial-force
+Lean checks this derivation for a body and an origin $O'$ that move in any real normed space. Each motion has a position, a velocity and an acceleration, each the derivative of the one before. The motion relative to $O'$ has the position $\mathbf{r} - \mathbf{R}$, the velocity $\mathbf{v} - \dot{\mathbf{R}}$ and the acceleration $\mathbf{a} - \mathbf{A}$. If $m\mathbf{a} = \mathbf{F}$ at each time, then Lean shows @eq:linear-inertial-force at each time. The acceleration $\mathbf{A}$ can change with time. That the axes do not turn is an assumption in Lean: it subtracts the vectors in one space.
+:::
+
 So in $S'$ Newton's second law keeps its form if we add the force $-m\mathbf{A}$ to the forces of other bodies.
 
 ::: definition def:inertial-force (Inertial force)

@@ -32,10 +32,10 @@ def gyr(c):
     c.label((0.88 * R * math.cos(a), 0.88 * R * math.sin(a)), "R", pos="above left")
     b = math.radians(-60)
     c.segment(o, (k * math.cos(b), k * math.sin(b)), color="accent", width=style.CTRL)
-    c.label((0.6 * k * math.cos(b), 0.6 * k * math.sin(b)), r"k = R/\sqrt{2}", pos="right", color="accent")
+    c.label((0.55 * k * math.cos(b), 0.55 * k * math.sin(b)), r"k = R/\sqrt{2}", pos="left", color="accent")
     axis_dot(c, o)
     c.text((-R - 0.2, R + 0.3), "(a)", pos="right")
-    x0, y0, H, w, step = 2.4, -1.3, 2.4, 0.38, 0.62
+    x0, y0, H, w, step = 2.4, -1.3, 2.4, 0.38, 0.86
     c.segment((x0 - 0.15, y0), (x0 + step * len(KR), y0), color="ink", width=style.AXIS)
     for i, (name, v) in enumerate(KR):
         x = x0 + i * step

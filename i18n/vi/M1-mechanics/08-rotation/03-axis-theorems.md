@@ -1,7 +1,7 @@
 ---
 title: Các định lí về trục quay
 source: content/M1-mechanics/08-rotation/03-axis-theorems.md
-source_hash: "ad41d354"
+source_hash: "18a1879a"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ Với các số liệu, $I_A = \tfrac13 \times \qty{0.60}{kg} \times (\qty{1.20}
 :::
 
 ::: figure fig:rod-end-axis {fig=m1-08-rod-end-axis width=0.75}
-Một thanh mảnh với một trục đi qua tâm C và một trục song song đi qua đầu A, ở khoảng cách $L/2$. Mômen quán tính đối với A gấp bốn lần mômen quán tính đối với C.
+Một thanh mảnh với một trục đi qua tâm C và một trục song song đi qua đầu A, ở khoảng cách $L/2$.
 :::
 
 ## Định lí trục vuông góc

@@ -1,7 +1,7 @@
 ---
 title: Hệ quy chiếu chuyển động có gia tốc theo một đường thẳng
 source: content/M1-mechanics/13-accelerated-frames/01-linear-acceleration.md
-source_hash: "ca372060"
+source_hash: "c8346a92"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
@@ -43,6 +43,10 @@ trong $S'$. Các trục không quay, nên các thành phần của một vectơ 
 $$ \mathbf{v}' = \mathbf{v} - \dot{\mathbf{R}}, \qquad \mathbf{a}' = \mathbf{a} - \mathbf{A}. $$
 Trong $S$, định luật II Newton đúng: $m\mathbf{a} = \mathbf{F}$, trong đó $\mathbf{F}$ là tổng các lực mà các vật khác tác dụng lên vật. Thay $\mathbf{a} = \mathbf{a}' + \mathbf{A}$ vào:
 $$ m\mathbf{a}' = \mathbf{F} - m\mathbf{A}. $$ {#eq:linear-inertial-force}
+:::
+
+::: lean der:linear-inertial-force
+Lean kiểm tra phép suy ra này cho một vật và một gốc $O'$ chuyển động trong một không gian định chuẩn thực bất kỳ. Mỗi chuyển động có một vị trí, một vận tốc và một gia tốc, mỗi đại lượng là đạo hàm của đại lượng trước nó. Chuyển động so với $O'$ có vị trí $\mathbf{r} - \mathbf{R}$, vận tốc $\mathbf{v} - \dot{\mathbf{R}}$ và gia tốc $\mathbf{a} - \mathbf{A}$. Nếu $m\mathbf{a} = \mathbf{F}$ tại mọi thời điểm, thì Lean chỉ ra @eq:linear-inertial-force tại mọi thời điểm. Gia tốc $\mathbf{A}$ có thể thay đổi theo thời gian. Việc các trục không quay là một giả thiết trong Lean: nó trừ các vectơ trong cùng một không gian.
 :::
 
 Vậy trong $S'$, định luật II Newton giữ nguyên dạng nếu ta thêm lực $-m\mathbf{A}$ vào các lực của các vật khác.

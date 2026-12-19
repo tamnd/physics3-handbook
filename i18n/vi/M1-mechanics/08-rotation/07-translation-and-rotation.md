@@ -1,7 +1,7 @@
 ---
 title: Chuyển động tịnh tiến và chuyển động quay cùng lúc
 source: content/M1-mechanics/08-rotation/07-translation-and-rotation.md
-source_hash: "c4984984"
+source_hash: "893e3890"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ Với một vật lăn, đây là @eq:rolling-energy. Nhưng @eq:kinetic-energy-
 Định luật $\tau = I\alpha$ của @eq:tau-i-alpha đúng với một trục cố định. Khối tâm của con yo-yo có gia tốc, nên trục của nó không cố định. Nhưng định luật vẫn đúng đối với trục đi qua khối tâm.
 
 ::: derivation der:tau-cm (Định luật quay đối với khối tâm)
-Với hạt $i$, định luật II là $m_i\mathbf{a}_i = \mathbf{F}_i + \sum_j \mathbf{F}_{ij}$, với ngoại lực $\mathbf{F}_i$ và các nội lực $\mathbf{F}_{ij}$. Nhân có hướng từ bên trái với $\mathbf{r}_i'$ và cộng trên mọi hạt:
+Với hạt $i$, định luật 2 là $m_i\mathbf{a}_i = \mathbf{F}_i + \sum_j \mathbf{F}_{ij}$, với ngoại lực $\mathbf{F}_i$ và các nội lực $\mathbf{F}_{ij}$. Nhân có hướng từ bên trái với $\mathbf{r}_i'$ và cộng trên mọi hạt:
 $$ \sum_i \mathbf{r}_i'\times\mathbf{F}_i + \sum_{i,j} \mathbf{r}_i'\times\mathbf{F}_{ij} = \sum_i m_i\,\mathbf{r}_i'\times\mathbf{a}_i . $$
 Tổng thứ nhất là mômen $\boldsymbol{\tau}_\mathrm{cm}$ của các ngoại lực đối với khối tâm. Trong tổng thứ hai, các lực giữa hai hạt bằng nhau, ngược chiều và cùng giá, nên mômen của chúng triệt tiêu đối với mọi điểm, như trong @der:tau-i-alpha.
 
@@ -52,7 +52,7 @@ Lực căng là $F_T = M(g - a) = \qty{0.050}{kg} \times (\const{g} - \qty{0.516
 :::
 
 ::: figure fig:yo-yo-fbd {fig=m1-08-yo-yo-fbd width=0.8}
-(a) Một con yo-yo rơi khi dây của nó tháo ra khỏi trục bán kính $r$. (b) Giản đồ lực của nó: trọng lực $M\mathbf{g}$ tại tâm và lực căng $\mathbf{F}_T$ ở khoảng cách $r$ đến tâm. Lực căng làm chậm sự rơi, và mômen của nó đối với tâm làm con yo-yo quay nhanh dần.
+(a) Một con yo-yo rơi khi dây của nó tháo ra khỏi trục bán kính $r$. (b) Giản đồ lực của nó: trọng lực $M\mathbf{g}$ tại tâm và lực căng $\mathbf{F}_T$ ở khoảng cách $r$ đến tâm.
 :::
 
 Ví dụ tiếp theo là một quả cầu bị trượt. Ở đây điểm tiếp xúc trượt, nên lực ma sát là ma sát trượt, và @eq:rolling-condition không đúng cho đến khi sự trượt dừng lại.
@@ -68,13 +68,13 @@ Khi đó $v_1 = v_0 - \mu_kgt_1 = \tfrac57v_0 = \qty{5.7}{m/s}$. Quả bóng đ�
 :::
 
 ::: figure fig:skid-to-roll {fig=m1-08-skid-to-roll width=1}
-Một quả bóng bowling được ném với tốc độ $\qty{8.0}{m/s}$ không quay, với $\mu_k = \qty{0.10}{}$. Tốc độ $v$ của tâm giảm, và tốc độ $\omega R$ của vành quanh tâm tăng, cả hai đều tuyến tính. Chúng gặp nhau tại $t_1 = \qty{2.33}{s}$, ở $\tfrac57v_0 = \qty{5.7}{m/s}$. Từ đó trở đi quả bóng lăn không trượt với tốc độ không đổi.
+Một quả bóng bowling được ném với tốc độ $\qty{8.0}{m/s}$ không quay, với $\mu_k = \qty{0.10}{}$. Tốc độ $v$ của tâm giảm, và tốc độ $\omega R$ của vành quanh tâm tăng, cả hai đều tuyến tính. Chúng gặp nhau tại $t_1$, ở $\tfrac57v_0$. Từ đó trở đi quả bóng lăn không trượt với tốc độ không đổi.
 :::
 
 Trên một mặt dốc, lực ma sát có thêm một việc. @fig:slip-then-roll cho thấy cùng quả bóng đó được đặt xuống với tốc độ $\qty{3.0}{m/s}$ không quay trên một dốc $\qty{10}{°}$, với $\mu_k = \qty{0.10}{}$. Khi quả bóng trượt, lực ma sát hướng lên dốc. Khi đó tâm chỉ tăng tốc với gia tốc $g(\sin\theta - \mu_k\cos\theta)$, còn $\omega R$ tăng với tốc độ $\tfrac52\mu_kg\cos\theta$. Hai đại lượng gặp nhau tại $t_1 = \qty{1.79}{s}$, ở $\qty{4.32}{m/s}$. Từ đó trở đi quả bóng lăn với gia tốc $\tfrac57g\sin\theta$ của @eq:rolling-acceleration. Lực ma sát biến $\qty{2.59}{J}$ cho mỗi kilôgam của quả bóng thành nhiệt, tất cả trước $t_1$. Chương trình sims/M1/slip-roll tính chuyển động này từng bước một.
 
 ::: figure fig:slip-then-roll {fig=m1-08-slip-then-roll width=1}
-Một quả cầu đặc được đặt xuống với tốc độ $\qty{3.0}{m/s}$ không quay trên một dốc $\qty{10}{°}$, với $\mu_k = \qty{0.10}{}$. (a) Tốc độ $v$ của tâm và tốc độ $\omega R$ của vành quanh tâm gặp nhau tại $t^* = \qty{1.79}{s}$, rồi quả cầu lăn. (b) Động năng tịnh tiến và động năng quay, và năng lượng mà lực ma sát biến thành nhiệt. Sự mất năng lượng dừng tại $t^*$.
+Một quả bóng bowling $\qty{7}{kg}$ được đặt xuống không quay trên một dốc $\qty{10}{°}$. (a) Tốc độ $v$ của tâm và tốc độ $\omega R$ của vành quanh tâm gặp nhau tại $t_1$, rồi quả bóng lăn. (b) Động năng tịnh tiến và động năng quay, và năng lượng mà lực ma sát biến thành nhiệt. Sự mất năng lượng dừng tại $t_1$.
 :::
 
 Ví dụ cuối cùng có một trục cố định, bản lề của một cây thước đang rơi. Bản lề đẩy lên cây thước, và ta tìm lực này từ chuyển động của khối tâm.
@@ -88,7 +88,7 @@ Một cây thước mét khối lượng $M = \qty{0.10}{kg}$ và chiều dài $
 :::
 
 ::: figure fig:falling-stick {fig=m1-08-falling-stick width=1}
-(a) Một cây thước trên bản lề, được thả từ trạng thái nghỉ ở góc $\varphi$ phía trên phương ngang. (b) Gia tốc hướng xuống của đầu tự do tại thời điểm đầu tiên, $\tfrac32g\cos^2\varphi$, theo $\varphi$. Dưới $\qty{35}{°}$, đầu thước rơi nhanh hơn $g$, nên một đồng xu ở đầu thước bị bỏ lại phía sau.
+(a) Một cây thước trên bản lề, được thả từ trạng thái nghỉ ở góc $\varphi$ phía trên phương ngang. (b) Gia tốc hướng xuống của đầu tự do tại thời điểm đầu tiên, $\tfrac32g\cos^2\varphi$, theo $\varphi$. Dưới $\qty{35}{°}$, đầu thước rơi nhanh hơn $g$.
 :::
 
 Nếu cây thước bắt đầu từ trạng thái nghỉ ở góc $\varphi$ phía trên phương ngang, cánh tay đòn của trọng lực là $\tfrac12L\cos\varphi$, và đầu thước chuyển động vuông góc với thước với gia tốc $\tfrac32g\cos\varphi$. Thành phần hướng xuống của nó là $\tfrac32g\cos^2\varphi$. Thành phần này lớn hơn $g$ nếu $\cos^2\varphi > \tfrac23$, tức là khi $\varphi < \qty{35.3}{°}$.

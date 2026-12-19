@@ -30,7 +30,7 @@ def body(c):
     c.polygon(turned(SHAPE, th0), color="ink", width=style.VECTOR, fill=tint("muted", 0.8))
     o = (0.0, 0.0)
     c.segment(o, (2.9, 0.0), color="muted", width=style.CTRL, dash="dashed")
-    c.text((2.9, 0.0), "reference line", pos="below left", color="mutedtext")
+    c.text((2.95, 0.0), "reference line", pos="right", color="mutedtext")
     p = turned([(1.7, 0.2)], th0)[0]
     q = turned([(0.3, 1.0)], th0)[0]
     for pt in (p, q):
