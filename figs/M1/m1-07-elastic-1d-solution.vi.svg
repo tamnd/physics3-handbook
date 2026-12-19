@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.94pt" height="185.89pt" viewBox="0 0 377.94 185.89">
 <!-- figure m1-07-elastic-1d-solution from figs/M1/m1-07-elastic-1d-solution.py, function solution; fig:elastic-1d-solution -->
-<metadata id="m3-figure">{"name": "m1-07-elastic-1d-solution", "source": "figs/M1/m1-07-elastic-1d-solution.py", "function": "solution", "labels": ["fig:elastic-1d-solution"], "sha256": "aa86b82335b099480d3b34feba190211600b331aa60340f7a2a234b83a541e93", "alt": "A graph of the velocities after an elastic collision, in units of the first velocity of body 1, against the mass ratio m2 over m1 on a log scale from 0.01 to 100. The curve for body 2 falls from 2 on the left to 0 on the right and passes 1 at equal masses. The curve for body 1 falls from 1 on the left to minus 1 on the right and crosses zero at equal masses. Words under the curve of body 1 say that it goes on, stops and bounces back."}</metadata>
+<metadata id="m3-figure">{"name": "m1-07-elastic-1d-solution", "source": "figs/M1/m1-07-elastic-1d-solution.py", "function": "solution", "labels": ["fig:elastic-1d-solution"], "sha256": "681dce6980cc1141c8f095fe427d476ac24aabd89afb92633e37b84f7e89d19c", "alt": "A graph of the velocities after an elastic collision, in units of the first velocity of body 1, against the mass ratio m2 over m1 on a log scale from 0.01 to 100. The curve for body 2 falls from 2 on the left to 0 on the right and passes 1 at equal masses. The curve for body 1 falls from 1 on the left to minus 1 on the right and crosses zero at equal masses. Words under the curve of body 1 say that it goes on, stops and bounces back."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

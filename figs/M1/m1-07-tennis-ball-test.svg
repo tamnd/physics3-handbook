@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="327.8pt" height="173.5pt" viewBox="0 0 327.8 173.5">
 <!-- figure m1-07-tennis-ball-test from figs/M1/m1-07-tennis-ball-test.py, function test; fig:tennis-ball-test -->
-<metadata id="m3-figure">{"name": "m1-07-tennis-ball-test", "source": "figs/M1/m1-07-tennis-ball-test.py", "function": "test", "labels": ["fig:tennis-ball-test"], "sha256": "3dc14b0cec8800da3313e8e2c7dfdad211369875deacf3cbc5731c6ce723dd16", "alt": "A side view of the bounce test. A ball is held at 254 centimetres above a concrete floor, next to a scale in centimetres. A dashed path shows the ball fall to the floor and rise again. A shaded band on the scale from 134.62 to 147.32 centimetres marks the bounce heights that the rules allow. A label beside the band gives e from 0.728 to 0.762."}</metadata>
+<metadata id="m3-figure">{"name": "m1-07-tennis-ball-test", "source": "figs/M1/m1-07-tennis-ball-test.py", "function": "test", "labels": ["fig:tennis-ball-test"], "sha256": "39d08113285f90963c6b2707f61908bf52a9cf87c773710da9a969ccf0b14524", "alt": "A side view of the bounce test. A ball is held at 254 centimetres above a concrete floor, next to a scale in centimetres. A dashed path shows the ball fall to the floor and rise again. A shaded band on the scale from 134.62 to 147.32 centimetres marks the bounce heights that the rules allow. A label beside the band gives e from 0.728 to 0.762."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

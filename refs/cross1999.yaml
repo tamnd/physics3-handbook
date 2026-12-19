@@ -1,0 +1,13 @@
+key: cross1999
+type: article
+authors: [Rod Cross]
+title: The bounce of a ball
+journal: American Journal of Physics
+volume: 67
+number: 3
+pages: 222-227
+year: 1999
+doi: 10.1119/1.19229
+url: https://www.physics.usyd.edu.au/~cross/PUBLICATIONS/BallBounce.pdf
+open: true
+note: Measures the force of a bounce with a piezo sensor for many kinds of ball. A tennis ball stays on a hard surface for about 5 ms; a small steel ball for some tens of microseconds. Used for the contact time of a bounce in M1 Chapter 7.

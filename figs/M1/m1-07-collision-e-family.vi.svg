@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="240.51pt" height="157.75pt" viewBox="0 0 240.51 157.75">
 <!-- figure m1-07-collision-e-family from figs/M1/m1-07-collision-e-family.py, function family; fig:collision-e-family -->
-<metadata id="m3-figure">{"name": "m1-07-collision-e-family", "source": "figs/M1/m1-07-collision-e-family.py", "function": "family", "labels": ["fig:collision-e-family"], "sha256": "a6bb1c5e6d711b72fc9d30fc9b981f04ce898c6f19f7817fb2d0abf9fc1296bb", "alt": "A graph of the velocities after the collision, in metres per second, against the coefficient of restitution e from 0 to 1. The line for cart B rises from 1.0 to 2.0. The line for cart A falls from 1.0 to 0. A dashed horizontal line at 1.0 is the velocity of the centre of mass. Points mark e equal to 0, 0.5 and 1, labelled clay, rubber and springs."}</metadata>
+<metadata id="m3-figure">{"name": "m1-07-collision-e-family", "source": "figs/M1/m1-07-collision-e-family.py", "function": "family", "labels": ["fig:collision-e-family"], "sha256": "1ab6bc82412b637922ac45aa3f128d445d8ffdbc24a4338638769d6091f24644", "alt": "A graph of the velocities after the collision, in metres per second, against the coefficient of restitution e from 0 to 1. The line for cart B rises from 1.0 to 2.0. The line for cart A falls from 1.0 to 0. A dashed horizontal line at 1.0 is the velocity of the centre of mass. Points mark e equal to 0, 0.5 and 1, labelled clay, rubber and springs."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

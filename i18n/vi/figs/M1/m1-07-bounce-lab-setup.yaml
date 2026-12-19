@@ -1,0 +1,4 @@
+# The labels of figs/M1/m1-07-bounce-lab-setup.py in Vietnamese.
+'phone': 'điện thoại'
+'$0.5$': '$0{,}5$'
+'At the left, a ball is held at the height h0 above a hard floor, and a dashed line shows its fall. A phone lies on the floor beside the drop point, and short arcs show the sound of the bounce that reaches it. At the right, a graph of the height of the ball against the time t in seconds: the ball falls from 1 metre and bounces lower and lower. A click marks each landing, and the time between two clicks is marked tau n.': 'Bên trái, một quả bóng được giữ ở độ cao h0 phía trên một sàn cứng, và một đường nét đứt cho thấy nó rơi xuống. Một chiếc điện thoại nằm trên sàn cạnh điểm thả, và các cung ngắn cho thấy âm thanh của lần nảy truyền tới nó. Bên phải, một đồ thị độ cao của quả bóng theo thời gian t tính bằng giây: quả bóng rơi từ 1 mét và nảy lên thấp dần. Một tiếng gõ đánh dấu mỗi lần chạm sàn, và thời gian giữa hai tiếng gõ được ghi là tau n.'

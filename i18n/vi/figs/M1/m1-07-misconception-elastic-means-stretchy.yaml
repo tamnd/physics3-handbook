@@ -1,0 +1,8 @@
+# The labels of figs/M1/m1-07-misconception-elastic-means-stretchy.py in Vietnamese.
+'soft': 'mềm'
+'hard': 'cứng'
+'$0.64\,h$': '$0{,}64\,h$'
+'$e = 0.8$': '$e = 0{,}8$'
+'$0.90\,h$': '$0{,}90\,h$'
+'$e = 0.95$': '$e = 0{,}95$'
+'Two panels. (a) A soft ball and a hard ball of the same size during the contact with a hard floor. The soft ball is squashed flat into a wide ellipse. The hard ball stays nearly round. (b) Both balls are dropped from the same height h. The soft ball, with e equal to 0.8, bounces to 0.64 h. The hard ball, with e equal to 0.95, bounces to 0.90 h.': 'Hai hình. (a) Một quả bóng mềm và một quả bóng cứng cùng cỡ trong lúc tiếp xúc với một sàn cứng. Quả bóng mềm bị nén dẹt thành một elip rộng. Quả bóng cứng gần như vẫn tròn. (b) Cả hai quả bóng được thả từ cùng độ cao h. Quả bóng mềm, với e bằng 0,8, nảy lên đến 0,64 h. Quả bóng cứng, với e bằng 0,95, nảy lên đến 0,90 h.'

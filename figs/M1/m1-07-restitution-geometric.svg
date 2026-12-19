@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="338.89pt" height="164.06pt" viewBox="0 0 338.89 164.06">
 <!-- figure m1-07-restitution-geometric from figs/M1/m1-07-restitution-geometric.py, function geometric; fig:restitution-geometric -->
-<metadata id="m3-figure">{"name": "m1-07-restitution-geometric", "source": "figs/M1/m1-07-restitution-geometric.py", "function": "geometric", "labels": ["fig:restitution-geometric"], "sha256": "d5c6bc1a8dd67750be5b1c39376dafae4e8d6c5532e04c01d961f81f6e48bf58", "alt": "A graph of the time between bounces, on a log scale with marks at 0.01, 0.1 and 1 second, against the number of the bounce from 1 to 10. The points for e equal to 0.80 lie on a straight line that falls slowly. The points for e equal to 0.60 lie on a steeper straight line. Each line has the slope ln e per bounce."}</metadata>
+<metadata id="m3-figure">{"name": "m1-07-restitution-geometric", "source": "figs/M1/m1-07-restitution-geometric.py", "function": "geometric", "labels": ["fig:restitution-geometric"], "sha256": "ba831febc2de02305e249be67e348aff8cd4e00e042d5d2abcf21d97f85f78eb", "alt": "A graph of the time between bounces, on a log scale with marks at 0.01, 0.1 and 1 second, against the number of the bounce from 1 to 10. The points for e equal to 0.80 lie on a straight line that falls slowly. The points for e equal to 0.60 lie on a steeper straight line. Each line has the slope ln e per bounce."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

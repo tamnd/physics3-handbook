@@ -111,3 +111,63 @@ def click(c, x, y, amp, width=0.05, n=7, color="ink"):
 def num(v, d=1):
     """A number with d decimals for a label, in the English form (the vi file swaps the point for a comma)."""
     return f"{v:.{d}f}"
+
+
+# ---------------------------------------------------------------------------------------------- hard discs
+def collide_discs(n=30, radius=0.04, e=1.0, ncoll=200, seed=1, box=1.0, speed=1.0):
+    """An event-driven simulation of n equal smooth hard discs (mass 1) in a square box of side `box` whose edges wrap
+    around (fig:collide-snapshot, fig:collide-conservation). The discs start at random places that do not overlap,
+    all with the speed `speed` in random directions, from the seed. The time of the next collision of each pair comes
+    from the quadratic |dr + dv t| = 2 radius, for the nearest image of the pair and its eight neighbours; all discs
+    move to the first collision, and that pair reverses the component of its relative velocity along the line of the
+    centres, times e. The component across it does not change (smooth discs), so the momentum stays to the rounding
+    error. Returns a dict: x0, v0 (the start), x, v (after ncoll collisions) as n x 2 arrays, and t, P, K: the time,
+    the total momentum (Px, Py) and the total kinetic energy at the start and after each collision."""
+    import numpy as np
+
+    rng = np.random.default_rng(seed)
+    sig = 2 * radius
+    x = np.zeros((n, 2))
+    k = 0
+    while k < n:
+        p = rng.uniform(0, box, 2)
+        d = x[:k] - p
+        d -= box * np.round(d / box)
+        if k == 0 or np.min(np.hypot(d[:, 0], d[:, 1])) > 1.1 * sig:
+            x[k] = p
+            k += 1
+    a = rng.uniform(0, 2 * math.pi, n)
+    v = speed * np.stack([np.cos(a), np.sin(a)], axis=1)
+    x0, v0 = x.copy(), v.copy()
+    i, j = np.triu_indices(n, 1)
+    shifts = box * np.array([(sx, sy) for sx in (-1, 0, 1) for sy in (-1, 0, 1)], float)
+    t = 0.0
+    ts, P, K = [0.0], [v.sum(axis=0)], [0.5 * float((v * v).sum())]
+    for _ in range(ncoll):
+        dr = x[j] - x[i]
+        dr -= box * np.round(dr / box)
+        dv = v[j] - v[i]
+        vv = (dv * dv).sum(axis=1)
+        first = np.full(len(i), np.inf)
+        for s in shifts:
+            r = dr + s
+            b = (r * dv).sum(axis=1)
+            disc = b * b - vv * ((r * r).sum(axis=1) - sig * sig)
+            ok = (b < 0) & (disc > 0)
+            root = (-b - np.sqrt(np.where(ok, disc, 0.0))) / np.where(ok, vv, 1.0)
+            first = np.minimum(first, np.where(ok, np.maximum(root, 0.0), np.inf))
+        m = int(np.argmin(first))
+        dt = float(first[m])
+        x = (x + v * dt) % box
+        t += dt
+        p, q = i[m], j[m]
+        r = x[q] - x[p]
+        r -= box * np.round(r / box)
+        u = r / math.hypot(r[0], r[1])
+        dvn = 0.5 * (1 + e) * float((v[q] - v[p]) @ u) * u
+        v[p] += dvn
+        v[q] -= dvn
+        ts.append(t)
+        P.append(v.sum(axis=0))
+        K.append(0.5 * float((v * v).sum()))
+    return {"x0": x0, "v0": v0, "x": x, "v": v, "t": np.array(ts), "P": np.array(P), "K": np.array(K)}

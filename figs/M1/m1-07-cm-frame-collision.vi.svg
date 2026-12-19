@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.15pt" height="165.54pt" viewBox="0 0 371.15 165.54">
 <!-- figure m1-07-cm-frame-collision from figs/M1/m1-07-cm-frame-collision.py, function cmframe; fig:cm-frame-collision -->
-<metadata id="m3-figure">{"name": "m1-07-cm-frame-collision", "source": "figs/M1/m1-07-cm-frame-collision.py", "function": "cmframe", "labels": ["fig:cm-frame-collision"], "sha256": "f09fda6d09e0c40fc90bb3642cb6f4a41a76c697bf3ca1c1e69b45bdf8a53f18", "alt": "Three rows, for e equal to 1, 0.5 and 0. Left, before the collision, the same in each row: a large ball of 2.0 kilograms moves right at 1.0 metre per second and a small ball of 1.0 kilogram moves left at 2.0, toward it. Right, after: for e equal to 1 they move apart at 1.0 and 2.0; for e equal to 0.5 at 0.5 and 1.0; for e equal to 0 both are at rest. Bars on the far right give K rel after: 3.0, 0.75 and 0 joules."}</metadata>
+<metadata id="m3-figure">{"name": "m1-07-cm-frame-collision", "source": "figs/M1/m1-07-cm-frame-collision.py", "function": "cmframe", "labels": ["fig:cm-frame-collision"], "sha256": "0af92b82cd46c7588024eaf09e862be0833a3d97b2043fddc6d2ca5546bff6bd", "alt": "Three rows, for e equal to 1, 0.5 and 0. Left, before the collision, the same in each row: a large ball of 2.0 kilograms moves right at 1.0 metre per second and a small ball of 1.0 kilogram moves left at 2.0, toward it. Right, after: for e equal to 1 they move apart at 1.0 and 2.0; for e equal to 0.5 at 0.5 and 1.0; for e equal to 0 both are at rest. Bars on the far right give K rel after: 3.0, 0.75 and 0 joules."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

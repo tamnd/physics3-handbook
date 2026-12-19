@@ -1,7 +1,7 @@
 ---
 title: Va chạm trong một chiều
 source: content/M1-mechanics/07-collisions/01-collisions-in-1d.md
-source_hash: "3c86d672"
+source_hash: "23e00060"
 translator: agent:m1ch07
 reviewed_by: ""
 ---
@@ -18,14 +18,14 @@ Hai vật chuyển động dọc theo một đường thẳng, trục $x$. Trư�
 3. Các vật không quay, và chúng chỉ chuyển động dọc theo $x$. Mỗi vật là một chất điểm có khối lượng của vật, như trong Chương 5.
 :::
 
-Giả thiết thứ nhất là giả thiết quan trọng. Trong một vụ va chạm của hai ô tô, thời gian tiếp xúc kéo dài khoảng 0,1 s, và tốc độ của mỗi xe thay đổi vài mét trên giây. Trong cùng 0,1 s đó, lực ma sát của mặt đường với hệ số 0,7 chỉ có thể làm tốc độ thay đổi nhiều nhất $0{,}7 \times \const[3]{g_n} \times \qty{0.1}{s} = \qty{0.7}{m/s}$, và ít hơn nhiều khi bánh xe lăn. Với hai quả bi-a, thời gian tiếp xúc kéo dài khoảng 0,2 ms, và ma sát của mặt nỉ hầu như không thay đổi gì. Trong mô hình này, động lượng toàn phần của hai vật như nhau trước và sau va chạm (@der:momentum-conservation). Với các vận tốc $v$ dọc theo $x$, chỉ số $\mathrm{i}$ dành cho các giá trị ban đầu, trước va chạm, và $\mathrm{f}$ dành cho các giá trị cuối, sau va chạm,
+Giả thiết thứ nhất là giả thiết quan trọng. Trong một vụ va chạm của hai ô tô, thời gian tiếp xúc kéo dài khoảng \qty{0.1}{s}, và tốc độ của mỗi xe thay đổi vài mét trên giây. Trong cùng \qty{0.1}{s} đó, lực ma sát của mặt đường với hệ số 0,7 chỉ có thể làm tốc độ thay đổi nhiều nhất $0{,}7 \times \const{g} \times \qty{0.1}{s} = \qty{0.7}{m/s}$, và ít hơn nhiều khi bánh xe lăn. Với hai quả bi-a, thời gian tiếp xúc kéo dài khoảng \qty{0.2}{ms}, và ma sát của mặt nỉ hầu như không thay đổi gì. Trong mô hình này, động lượng toàn phần của hai vật như nhau trước và sau va chạm (@der:momentum-conservation). Với các vận tốc $v$ dọc theo $x$, chỉ số $\mathrm{i}$ dành cho các giá trị ban đầu, trước va chạm, và $\mathrm{f}$ dành cho các giá trị cuối, sau va chạm,
 $$ m_1 v_{1\mathrm{i}} + m_2 v_{2\mathrm{i}} = m_1 v_{1\mathrm{f}} + m_2 v_{2\mathrm{f}} . $$ {#eq:momentum-1d}
 Mỗi vận tốc có một dấu: dương khi hướng sang phải, âm khi hướng sang trái.
 
 Động năng thì khác. @fig:collision-1d-cases cho thấy ba va chạm của cùng hai xe với cùng các vận tốc trước va chạm. Động lượng sau va chạm như nhau trong cả ba trường hợp. Động năng thì không.
 
 ::: figure fig:collision-1d-cases {fig=m1-07-collision-1d-cases width=1}
-Ba va chạm của hai xe 1,0 kg. Trước mỗi va chạm, xe A chuyển động với tốc độ 2,0 m/s và xe B đứng yên. (a) Các xe có lò xo ở tấm cản: A dừng lại và B tiếp tục chuyển động với tốc độ 2,0 m/s. (b) Tấm cản bằng cao su cứng: A tiếp tục chuyển động với tốc độ 0,5 m/s và B với tốc độ 1,5 m/s. (c) Tấm cản có dính đất sét và hai xe dính vào nhau: cả hai chuyển động với tốc độ 1,0 m/s. Các cột bên phải cho động lượng toàn phần và động năng toàn phần sau mỗi va chạm. Động lượng lần nào cũng là $2{,}0\,\mathrm{kg\,m/s}$. Động năng là 2,0 J, 1,25 J và 1,0 J.
+Ba va chạm của hai xe \qty{1.0}{kg}. Trước mỗi va chạm, xe A chuyển động với tốc độ \qty{2.0}{m/s} và xe B đứng yên. (a) Các xe có lò xo ở tấm cản: A dừng lại và B tiếp tục chuyển động với tốc độ \qty{2.0}{m/s}. (b) Tấm cản bằng cao su cứng: A tiếp tục chuyển động với tốc độ \qty{0.5}{m/s} và B với tốc độ \qty{1.5}{m/s}. (c) Tấm cản có dính đất sét và hai xe dính vào nhau: cả hai chuyển động với tốc độ \qty{1.0}{m/s}. Các cột bên phải cho động lượng toàn phần và động năng toàn phần sau mỗi va chạm. Động lượng lần nào cũng là $\qty{2.0}{kg m/s}$. Động năng là \qty{2.0}{J}, \qty{1.25}{J} và \qty{1.0}{J}.
 :::
 
 ::: definition def:elastic-collision (Va chạm đàn hồi)
@@ -59,19 +59,19 @@ Phần động năng mà một va chạm mềm biến thành các dạng khác, 
 :::
 
 ::: example ex:sticky-cars (Một ô tô đâm vào một ô tô đang đỗ)
-Một ô tô 1200 kg chuyển động với tốc độ 15,0 m/s (54 km/h) và đâm từ phía sau vào một ô tô 1500 kg đang đỗ. Các tấm cản móc vào nhau và hai xe cùng chuyển động tiếp. Tìm tốc độ của chúng ngay sau va chạm, và phần động năng mà va chạm biến thành các dạng khác.
+Một ô tô \qty{1200}{kg} chuyển động với tốc độ \qty{15.0}{m/s} (\qty{54}{km/h}) và đâm từ phía sau vào một ô tô \qty{1500}{kg} đang đỗ. Các tấm cản móc vào nhau và hai xe cùng chuyển động tiếp. Tìm tốc độ của chúng ngay sau va chạm, và phần động năng mà va chạm biến thành các dạng khác.
 
-*Ước lượng.* Khối lượng toàn phần lớn hơn hai lần khối lượng của xe đang chạy một chút, nên tốc độ giảm xuống còn ít hơn một nửa một chút: khoảng 7 m/s. Hơn một nửa động năng một chút bị mất.
+*Ước lượng.* Khối lượng toàn phần lớn hơn hai lần khối lượng của xe đang chạy một chút, nên tốc độ giảm xuống còn ít hơn một nửa một chút: khoảng \qty{7}{m/s}. Hơn một nửa động năng một chút bị mất.
 
 *Lời giải.* Theo @eq:sticky,
-$$ v_\mathrm{f} = \frac{1200 \times 15.0}{1200 + 1500}\,\mathrm{m/s} = 6.67\,\mathrm{m/s} . $$
-Động năng trước va chạm là $\tfrac12 \times 1200 \times 15{,}0^2\,\mathrm{J} = 135\,\mathrm{kJ}$, và sau va chạm là $\tfrac12 \times 2700 \times 6{,}67^2\,\mathrm{J} = 60{,}0\,\mathrm{kJ}$. Va chạm biến $75{,}0\,\mathrm{kJ}$ thành các dạng khác. Đó là phần $1500/2700 = 5/9$ của @eq:sticky-energy-ratio.
+$$ v_\mathrm{f} = \frac{1200 \times 15.0}{1200 + 1500}\,\mathrm{m/s} = \qty{6.67}{m/s} . $$
+Động năng trước va chạm là $\tfrac12 \times 1200 \times 15{,}0^2\,\mathrm{J} = \qty{135}{kJ}$, và sau va chạm là $\tfrac12 \times 2700 \times 6{,}67^2\,\mathrm{J} = \qty{60.0}{kJ}$. Va chạm biến $\qty{75.0}{kJ}$ thành các dạng khác. Đó là phần $1500/2700 = 5/9$ của @eq:sticky-energy-ratio.
 
-*Kiểm tra.* Động lượng trước va chạm là $18\,000\,\mathrm{kg\,m/s}$ và sau va chạm là $2700 \times 6{,}67\,\mathrm{kg\,m/s} = 18\,000\,\mathrm{kg\,m/s}$. Không có động lượng nào bị mất. 75 kJ đi vào sự biến dạng kim loại của cả hai xe, vào nhiệt và vào âm thanh. @fig:car-crash-sticky cho thấy bảng cân đối.
+*Kiểm tra.* Động lượng trước va chạm là $\qty{18\,000}{kg m/s}$ và sau va chạm là $2700 \times 6{,}67\,\mathrm{kg\,m/s} = \qty{18\,000}{kg m/s}$. Không có động lượng nào bị mất. \qty{75}{kJ} đi vào sự biến dạng kim loại của cả hai xe, vào nhiệt và vào âm thanh. @fig:car-crash-sticky cho thấy bảng cân đối.
 :::
 
 ::: figure fig:car-crash-sticky {fig=m1-07-car-crash-sticky width=1}
-Va chạm của @ex:sticky-cars. Bên trái: ô tô 1200 kg chạy với tốc độ 15,0 m/s và ô tô đang đỗ trước va chạm, và hai xe móc vào nhau chuyển động với tốc độ 6,67 m/s sau va chạm. Bên phải: các cột động lượng và động năng trước và sau va chạm. Cột động lượng giữ nguyên chiều cao, $18\,000\,\mathrm{kg\,m/s}$. Cột động năng giảm từ 135 kJ xuống 60 kJ, và phần tô bóng, 75 kJ, trở thành sự biến dạng kim loại, nhiệt và âm thanh.
+Va chạm của @ex:sticky-cars. Bên trái: ô tô \qty{1200}{kg} chạy với tốc độ \qty{15.0}{m/s} và ô tô đang đỗ trước va chạm, và hai xe móc vào nhau chuyển động với tốc độ \qty{6.67}{m/s} sau va chạm. Bên phải: các cột động lượng và động năng trước và sau va chạm. Cột động lượng giữ nguyên chiều cao, $\qty{18\,000}{kg m/s}$. Cột động năng giảm từ \qty{135}{kJ} xuống \qty{60}{kJ}, và phần tô bóng, \qty{75}{kJ}, trở thành sự biến dạng kim loại, nhiệt và âm thanh.
 :::
 
 Trong một va chạm mềm, động lượng không bị mất. Chính động năng mới bị mất. Cả hai phát biểu đều xuất phát từ cùng các nội lực: chúng đẩy hai vật bằng những lực bằng nhau và ngược chiều, nên xung lượng của chúng triệt tiêu nhau. Nhưng các vật dịch chuyển những quãng đường khác nhau trong lúc đẩy nhau, và chúng bị biến dạng, nên công của các lực không triệt tiêu nhau.
@@ -96,26 +96,26 @@ Vậy hai định luật bảo toàn có đúng hai nghiệm: các vật không 
 @fig:elastic-energy-ellipse biểu diễn hai nghiệm bằng hình vẽ. Mỗi cặp vận tốc cuối $(v_{1\mathrm{f}}, v_{2\mathrm{f}})$ là một điểm của một mặt phẳng. Định luật bảo toàn động lượng cho phép các điểm của một đường thẳng, và định luật bảo toàn năng lượng cho phép các điểm của một elip. Đường thẳng cắt elip tại hai điểm. Một điểm là trạng thái ban đầu, và điểm kia là kết quả của va chạm.
 
 ::: figure fig:elastic-energy-ellipse {fig=m1-07-elastic-energy-ellipse width=1}
-Mặt phẳng của các vận tốc cuối cho một xe 2,0 kg chuyển động với tốc độ 3,0 m/s va vào một xe 1,0 kg đang đứng yên. Các điểm trên đường thẳng có động lượng của trạng thái ban đầu, $6{,}0\,\mathrm{kg\,m/s}$. Các điểm trên elip có động năng của trạng thái ban đầu, 9,0 J. Đường thẳng cắt elip tại $(3{,}0, 0)$, nơi các xe không chạm nhau, và tại $(1{,}0, 4{,}0)$, kết quả của va chạm đàn hồi. Điểm $(2{,}0, 2{,}0)$ bên trong elip là va chạm mềm, với động năng nhỏ hơn.
+Mặt phẳng của các vận tốc cuối cho một xe \qty{2.0}{kg} chuyển động với tốc độ \qty{3.0}{m/s} va vào một xe \qty{1.0}{kg} đang đứng yên. Các điểm trên đường thẳng có động lượng của trạng thái ban đầu, $\qty{6.0}{kg m/s}$. Các điểm trên elip có động năng của trạng thái ban đầu, \qty{9.0}{J}. Đường thẳng cắt elip tại $(3{,}0, 0)$, nơi các xe không chạm nhau, và tại $(1{,}0, 4{,}0)$, kết quả của va chạm đàn hồi. Điểm $(2{,}0, 2{,}0)$ bên trong elip là va chạm mềm, với động năng nhỏ hơn.
 :::
 
 ::: example ex:elastic-two-carts (Một va chạm đàn hồi của hai xe)
-Một xe 2,0 kg chuyển động với tốc độ 3,0 m/s và va vào một xe 1,0 kg đang đứng yên. Các tấm cản có lò xo, và va chạm là đàn hồi. Tìm các vận tốc sau va chạm.
+Một xe \qty{2.0}{kg} chuyển động với tốc độ \qty{3.0}{m/s} và va vào một xe \qty{1.0}{kg} đang đứng yên. Các tấm cản có lò xo, và va chạm là đàn hồi. Tìm các vận tốc sau va chạm.
 
 *Ước lượng.* Xe thứ nhất nặng hơn, nên nó tiếp tục chuyển động về phía trước, nhưng chậm hơn. Xe nhẹ rời đi nhanh hơn tốc độ xe nặng lao tới, vì vận tốc tương đối đổi chiều.
 
 *Lời giải.* Với $v_{2\mathrm{i}} = 0$, @eq:elastic-1d cho
-$$ v_{1\mathrm{f}} = \frac{2.0 - 1.0}{2.0 + 1.0} \times 3.0\,\mathrm{m/s} = 1.0\,\mathrm{m/s} , \qquad v_{2\mathrm{f}} = \frac{2 \times 2.0}{2.0 + 1.0} \times 3.0\,\mathrm{m/s} = 4.0\,\mathrm{m/s} . $$
+$$ v_{1\mathrm{f}} = \frac{2.0 - 1.0}{2.0 + 1.0} \times 3.0\,\mathrm{m/s} = \qty{1.0}{m/s} , \qquad v_{2\mathrm{f}} = \frac{2 \times 2.0}{2.0 + 1.0} \times 3.0\,\mathrm{m/s} = \qty{4.0}{m/s} . $$
 
-*Kiểm tra.* Động lượng trước va chạm là $6{,}0\,\mathrm{kg\,m/s}$ và sau va chạm là $(2{,}0 \times 1{,}0 + 1{,}0 \times 4{,}0)\,\mathrm{kg\,m/s} = 6{,}0\,\mathrm{kg\,m/s}$. Động năng trước va chạm là 9,0 J và sau va chạm là $(1{,}0 + 8{,}0)\,\mathrm{J} = 9{,}0\,\mathrm{J}$. Vận tốc tương đối trước va chạm là $-3{,}0\,\mathrm{m/s}$ và sau va chạm là $+3{,}0\,\mathrm{m/s}$. @fig:elastic-example-bars cho thấy phần của mỗi xe.
+*Kiểm tra.* Động lượng trước va chạm là $\qty{6.0}{kg m/s}$ và sau va chạm là $(2{,}0 \times 1{,}0 + 1{,}0 \times 4{,}0)\,\mathrm{kg\,m/s} = \qty{6.0}{kg m/s}$. Động năng trước va chạm là \qty{9.0}{J} và sau va chạm là $(1{,}0 + 8{,}0)\,\mathrm{J} = \qty{9.0}{J}$. Vận tốc tương đối trước va chạm là $-\qty{3.0}{m/s}$ và sau va chạm là $+\qty{3.0}{m/s}$. @fig:elastic-example-bars cho thấy phần của mỗi xe.
 :::
 
 ::: figure fig:elastic-example-bars {fig=m1-07-elastic-example-bars width=1}
-Động lượng và động năng của hai xe trong @ex:elastic-two-carts, trước và sau va chạm. Mỗi cột được chia thành phần của xe 1 và phần của xe 2. Xe nặng truyền $4{,}0\,\mathrm{kg\,m/s}$ động lượng và 8,0 J động năng của nó cho xe nhẹ. Các tổng không thay đổi.
+Động lượng và động năng của hai xe trong @ex:elastic-two-carts, trước và sau va chạm. Mỗi cột được chia thành phần của xe 1 và phần của xe 2. Xe nặng truyền $\qty{4.0}{kg m/s}$ động lượng và \qty{8.0}{J} động năng của nó cho xe nhẹ. Các tổng không thay đổi.
 :::
 
 ::: figure fig:relative-velocity-reverses {fig=m1-07-relative-velocity-reverses width=1}
-Vị trí của các xe trong @ex:elastic-two-carts theo thời gian. Trước va chạm, khoảng cách giữa hai xe thu hẹp với tốc độ 3,0 m/s. Sau va chạm, khoảng cách đó nới rộng với tốc độ 3,0 m/s. Đường nét đứt là khối tâm, chuyển động với tốc độ 2,0 m/s trong suốt thời gian.
+Vị trí của các xe trong @ex:elastic-two-carts theo thời gian. Trước va chạm, khoảng cách giữa hai xe thu hẹp với tốc độ \qty{3.0}{m/s}. Sau va chạm, khoảng cách đó nới rộng với tốc độ \qty{3.0}{m/s}. Đường nét đứt là khối tâm, chuyển động với tốc độ \qty{2.0}{m/s} trong suốt thời gian.
 :::
 
 ## Ba trường hợp đặc biệt
@@ -135,8 +135,8 @@ Các vận tốc sau một va chạm đàn hồi, tính theo đơn vị là vậ
 Một vật nặng hơn va vào một vật nhẹ hơn đang đứng yên luôn tiếp tục chuyển động về phía trước, còn một vật nhẹ hơn thì nảy ngược lại. Như vậy vật nặng không "thắng" vì đẩy mạnh hơn. Các lực tác dụng lên hai vật bằng nhau và ngược chiều tại mỗi thời điểm. Chỉ gia tốc của chúng là khác nhau.
 
 ::: check chk:collisions-1d
-1. Một xe 2,0 kg chuyển động với tốc độ 3,0 m/s va vào một xe 1,0 kg đang đứng yên, và hai xe dính vào nhau. Tìm tốc độ của chúng sau va chạm và phần động năng mà va chạm biến thành các dạng khác.
-2. Một quả bóng 0,10 kg chuyển động với tốc độ 4,0 m/s va trực diện vào một quả bóng cùng khối lượng đang đứng yên. Va chạm là đàn hồi. Các vận tốc sau va chạm bằng bao nhiêu?
-3. Hai vật chuyển động về phía nhau với tốc độ tương đối 5,0 m/s và va chạm đàn hồi. Chúng rời xa nhau nhanh bao nhiêu?
-4. Một quả bóng bàn va trực diện vào một quả bóng bowling đang đứng yên với tốc độ 10 m/s, và va chạm là đàn hồi. Quả bóng bàn nảy ngược lại với tốc độ khoảng bao nhiêu?
+1. Một xe \qty{2.0}{kg} chuyển động với tốc độ \qty{3.0}{m/s} va vào một xe \qty{1.0}{kg} đang đứng yên, và hai xe dính vào nhau. Tìm tốc độ của chúng sau va chạm và phần động năng mà va chạm biến thành các dạng khác.
+2. Một quả bóng \qty{0.10}{kg} chuyển động với tốc độ \qty{4.0}{m/s} va trực diện vào một quả bóng cùng khối lượng đang đứng yên. Va chạm là đàn hồi. Các vận tốc sau va chạm bằng bao nhiêu?
+3. Hai vật chuyển động về phía nhau với tốc độ tương đối \qty{5.0}{m/s} và va chạm đàn hồi. Chúng rời xa nhau nhanh bao nhiêu?
+4. Một quả bóng bàn va trực diện vào một quả bóng bowling đang đứng yên với tốc độ \qty{10}{m/s}, và va chạm là đàn hồi. Quả bóng bàn nảy ngược lại với tốc độ khoảng bao nhiêu?
 :::

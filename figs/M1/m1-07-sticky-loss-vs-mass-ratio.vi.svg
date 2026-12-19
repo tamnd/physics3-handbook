@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.29pt" height="142.89pt" viewBox="0 0 376.29 142.89">
 <!-- figure m1-07-sticky-loss-vs-mass-ratio from figs/M1/m1-07-sticky-loss-vs-mass-ratio.py, function loss; fig:sticky-loss-vs-mass-ratio -->
-<metadata id="m3-figure">{"name": "m1-07-sticky-loss-vs-mass-ratio", "source": "figs/M1/m1-07-sticky-loss-vs-mass-ratio.py", "function": "loss", "labels": ["fig:sticky-loss-vs-mass-ratio"], "sha256": "08f309c2f7321cef9f7b2879d4bb060afa1785ec23fd6c2b612da78c188e9a55", "alt": "A graph of the lost fraction of the kinetic energy against the mass ratio m2 over m1, on a log scale from 0.01 to 100. An S-shaped curve rises from near 0 on the left to near 1 on the right. It passes 0.5 at equal masses and 0.56 at the mass ratio 1.25 of the two cars of the example."}</metadata>
+<metadata id="m3-figure">{"name": "m1-07-sticky-loss-vs-mass-ratio", "source": "figs/M1/m1-07-sticky-loss-vs-mass-ratio.py", "function": "loss", "labels": ["fig:sticky-loss-vs-mass-ratio"], "sha256": "0fa5c5f6276c272f9a42f600052126b3e555f0cce6b1d04aec754461bbde508d", "alt": "A graph of the lost fraction of the kinetic energy against the mass ratio m2 over m1, on a log scale from 0.01 to 100. An S-shaped curve rises from near 0 on the left to near 1 on the right. It passes 0.5 at equal masses and 0.56 at the mass ratio 1.25 of the two cars of the example."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

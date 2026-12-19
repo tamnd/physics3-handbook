@@ -416,6 +416,23 @@ entries:
     vi: hệ số phục hồi
     home: M1
     source: university textbooks
+  - en: impact parameter
+    vi: tham số va chạm
+    home: M1
+    source: university textbooks
+  - en: scattering angle
+    vi: góc tán xạ
+    home: M1
+    source: university textbooks
+  - en: gravity assist
+    vi: trợ lực hấp dẫn
+    home: M1
+    source: vi.wikipedia.org
+    note: also called súng cao su hấp dẫn (gravitational slingshot)
+  - en: momentum enhancement factor
+    vi: hệ số khuếch đại động lượng
+    home: M1
+    source: translation of the term of the DART papers
   - en: centre-of-mass frame
     vi: hệ quy chiếu khối tâm
     home: M1
