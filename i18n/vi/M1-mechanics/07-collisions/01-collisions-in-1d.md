@@ -1,7 +1,7 @@
 ---
 title: Va chạm trong một chiều
 source: content/M1-mechanics/07-collisions/01-collisions-in-1d.md
-source_hash: "6ae7e242"
+source_hash: "23e00060"
 translator: agent:m1ch07
 reviewed_by: ""
 ---

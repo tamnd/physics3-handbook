@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/M1-mechanics/07-collisions/notes.md
-source_hash: "76061653"
+source_hash: "3df5b92d"
 translator: agent:m1ch07
 reviewed_by: ""
 ---
@@ -14,15 +14,21 @@ Cũng trong những năm đó, Wallis, Wren và Huygens gửi các định luậ
 
 ## Ứng dụng ngày nay
 
-Luật thi đấu thể thao quy định hệ số phục hồi của quả bóng. Luật quần vợt quy định độ cao nảy lên của một quả bóng được thả từ 254 cm (@ex:tennis-ball-e). Môn golf giới hạn "hiệu ứng giống lò xo" của mặt gậy. Các nhà sản xuất những loại bóng khác, như bóng squash và bóng bàn, cũng kiểm tra độ nảy của bóng theo cách đó.
+Luật thi đấu thể thao quy định hệ số phục hồi của quả bóng. Luật quần vợt quy định độ cao nảy lên của một quả bóng được thả từ \qty{254}{cm} (@ex:tennis-ball-e). Môn golf giới hạn "hiệu ứng giống lò xo" của mặt gậy. Các nhà sản xuất những loại bóng khác, như bóng squash và bóng bàn, cũng kiểm tra độ nảy của bóng theo cách đó.
 
 Các kĩ sư nghiên cứu va chạm ô tô dùng hệ quy chiếu khối tâm. Năng lượng mà một vụ va chạm phải hấp thụ là $\tfrac12 \mu v_\text{rel}^2$, và độ thay đổi vận tốc của mỗi xe, $\Delta v$, là con số dự đoán các chấn thương trong xe đó. Các thử nghiệm đâm vào một rào chắn cứng với một tốc độ cố định đại diện cho va chạm trực diện của hai ô tô giống nhau (@ex:head-on-vs-wall).
+
+Con lắc Newton, món đồ chơi để bàn của @fig:newtons-cradle, cho thấy các va chạm đàn hồi của @sec:collisions-in-1d. Kéo một quả cầu ra rồi thả, và một quả cầu rời đi ở đầu kia. Thả hai quả cầu, và hai quả cầu rời đi. Định luật bảo toàn động lượng cũng cho phép một quả cầu rời đi với tốc độ gấp đôi, nhưng khi đó động năng sẽ lớn gấp đôi lúc đầu. Chỉ có câu trả lời với cùng số quả cầu giữ được cả hai đại lượng. Món đồ chơi thật phức tạp hơn. Các quả cầu chạm nhau, nên cú đẩy truyền qua hàng cầu như một sóng. Kết quả gần với kết quả của các va chạm riêng rẽ nhưng không hoàn toàn như vậy. Các quả cầu ở giữa chuyển động một chút, và sau nhiều lần lắc cả hàng cầu cùng lắc theo.
+
+::: figure fig:newtons-cradle {fig=m1-07-newtons-cradle width=1}
+Con lắc Newton. (a) Một quả cầu lắc vào và một quả cầu lắc ra ở đầu kia. (b) Hai quả cầu vào, hai quả cầu ra. (c) Điều mà động lượng cho phép nhưng năng lượng cấm: một quả cầu ra với tốc độ gấp đôi. Động năng của nó sẽ gấp đôi động năng của hai quả cầu đi vào.
+:::
 
 Khối lượng rút gọn có mặt ở khắp nơi trong vật lí phân tử và nguyên tử. Dao động của một phân tử hai nguyên tử có tần số $\sqrt{k/\mu}$, với $k$ là độ cứng của liên kết. Vì vậy, cùng phân tử đó với một đồng vị nặng hơn sẽ dao động chậm hơn, và các vạch hồng ngoại của nó dịch chuyển. Các vạch của deuterium trong @exr:deuterium-line là một ví dụ khác.
 
 ## Kiến thức này dẫn tới đâu
 
-Các mục tiếp theo của chương này đưa va chạm lên hai chiều và tới các vật thực: góc tán xạ, kĩ thuật hỗ trợ hấp dẫn và cú va chạm của DART. Chương 9 bổ sung mômen động lượng, đại lượng thứ hai được bảo toàn trong một va chạm không có mômen ngoại lực; một quả bóng đập vào gậy lệch tâm cũng bắt đầu xoay. Chương 12 dùng lại khối lượng rút gọn. Hai vật hút nhau chuyển động giống như một vật có khối lượng $\mu$ quanh một tâm cố định, và định luật thứ ba của Kepler nhận tổng các khối lượng. Tập M3, về cơ học giải tích, rút gọn bài toán hai vật theo cùng cách đó bằng một hàm Lagrange. Tập T3, về thuyết động học, coi một chất khí như một số rất lớn các va chạm đàn hồi giữa các phân tử, và từ đó tìm ra áp suất, độ nhớt và sự dẫn nhiệt của chất khí. Trong vật lí hạt, năng lượng mà một va chạm có thể sử dụng là năng lượng trong hệ quy chiếu khối tâm, và đó là lí do các máy va chạm cho hai chùm hạt lao vào nhau.
+Góc tán xạ của @sec:collisions-in-2d là công cụ chính của vật lí hạt nhân và vật lí hạt. Cách các góc của những hạt bay ra phụ thuộc vào tham số va chạm cho biết lực giữa chúng, như các hạt alpha của Geiger và Marsden đã cho thấy. Đường đi của một tàu thăm dò trong một lần trợ lực hấp dẫn (@sec:real-collisions) là một hypebol, một trong các quỹ đạo của Chương 12. Chương 9 bổ sung mômen động lượng, đại lượng thứ hai được bảo toàn trong một va chạm không có mômen ngoại lực; một quả bóng đập vào gậy lệch tâm cũng bắt đầu xoay. Chương 12 dùng lại khối lượng rút gọn. Hai vật hút nhau chuyển động giống như một vật có khối lượng $\mu$ quanh một tâm cố định, và định luật thứ ba của Kepler nhận tổng các khối lượng. Tập M3, về cơ học giải tích, rút gọn bài toán hai vật theo cùng cách đó bằng một hàm Lagrange. Tập T3, về thuyết động học, coi một chất khí như một số rất lớn các va chạm đàn hồi giữa các phân tử, và từ đó tìm ra áp suất, độ nhớt và sự dẫn nhiệt của chất khí. Trong vật lí hạt, năng lượng mà một va chạm có thể sử dụng là năng lượng trong hệ quy chiếu khối tâm, và đó là lí do các máy va chạm cho hai chùm hạt lao vào nhau.
 
 ## Các sách khác
 

@@ -1,7 +1,7 @@
 ---
 title: Va chạm
 source: content/M1-mechanics/07-collisions/index.md
-source_hash: "a5b59c86"
+source_hash: "7bd678ea"
 translator: agent:m1ch07
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Hãy thả một quả bóng xuống sàn cứng và lắng nghe. Quả bóng n�
 
 Các khoảng thời gian giữa các tiếng tách tuân theo một quy luật đơn giản. Mỗi khoảng thời gian bằng cùng một phần của khoảng thời gian trước nó. Với quả bóng trong hình, phần đó là 0,85, ở lần nảy thứ nhất cũng như ở lần nảy thứ mười. Quả bóng không mất cùng một lượng tốc độ sau mỗi lần nảy. Nó giữ lại cùng một tỉ lệ tốc độ của mình. Phần năng lượng còn lại đi đâu? Vì sao tỉ lệ đó như nhau ở mỗi lần nảy? Và làm sao một quả bóng có thể nảy vô số lần chỉ trong vài giây?
 
-Một lần nảy là một va chạm của quả bóng với sàn. Ở Chương 5, bạn đã thấy rằng động lượng toàn phần của hai vật như nhau trước và sau va chạm. Đó là một quy luật, nhưng một va chạm của hai vật trên một đường thẳng có hai tốc độ chưa biết sau va chạm. Quy luật thứ hai liên quan đến năng lượng. Trong một số va chạm, động năng như nhau trước và sau va chạm. Trong phần lớn các va chạm thì không, và phần động năng mất đi trở thành âm thanh, dao động và nội năng của các vật. Chương này đo phần mất mát đó bằng một con số, hệ số phục hồi, và tìm mất mát lớn nhất mà định luật bảo toàn động lượng cho phép. Một hệ quy chiếu chuyển động cùng khối tâm làm cho mỗi va chạm trở nên đơn giản. Cũng những ý tưởng đó giải thích kĩ thuật hỗ trợ hấp dẫn của một tàu thăm dò vũ trụ, và cú đẩy mà tàu vũ trụ DART truyền cho một tiểu hành tinh năm 2022.
+Một lần nảy là một va chạm của quả bóng với sàn. Ở Chương 5, bạn đã thấy rằng động lượng toàn phần của hai vật như nhau trước và sau va chạm. Đó là một quy luật, nhưng một va chạm của hai vật trên một đường thẳng có hai tốc độ chưa biết sau va chạm. Quy luật thứ hai liên quan đến năng lượng. Trong một số va chạm, động năng như nhau trước và sau va chạm. Trong phần lớn các va chạm thì không, và phần động năng mất đi trở thành âm thanh, dao động và nội năng của các vật. Chương này đo phần mất mát đó bằng một con số, hệ số phục hồi, và tìm mất mát lớn nhất mà định luật bảo toàn động lượng cho phép. Một hệ quy chiếu chuyển động cùng khối tâm làm cho mỗi va chạm trở nên đơn giản. Cũng những ý tưởng đó giải thích trợ lực hấp dẫn của một tàu thăm dò vũ trụ, và cú đẩy mà tàu vũ trụ DART truyền cho một tiểu hành tinh năm 2022.
 
 ## Mục tiêu
 
@@ -24,7 +24,7 @@ Sau chương này, bạn có thể:
 - tìm hệ số phục hồi của một quả bóng từ các khoảng thời gian giữa các lần nảy của nó, với sai số 1 phần trăm;
 - dùng hệ quy chiếu khối tâm và khối lượng rút gọn để tìm phần năng lượng mà một va chạm có thể biến thành các dạng khác;
 - tìm góc giữa đường đi của hai quả bóng giống nhau sau một va chạm đàn hồi, và góc tán xạ theo tham số va chạm;
-- giải thích kĩ thuật hỗ trợ hấp dẫn như một va chạm đàn hồi với một hành tinh, và tìm cú đẩy của vụ va chạm DART từ số liệu đo được.
+- giải thích trợ lực hấp dẫn như một va chạm đàn hồi với một hành tinh, và tìm cú đẩy của vụ va chạm DART từ số liệu đo được.
 
 ## Bạn đã sẵn sàng chưa?
 
@@ -46,4 +46,4 @@ Một quả bi-a lăn về phía một quả bi thứ hai cùng khối lượng 
 Một quả bi-a đang chuyển động va vào một quả bi cùng khối lượng đang đứng yên, hơi lệch tâm. Hai quả bi rời đi theo hai đường. Góc giữa hai đường đó bằng bao nhiêu?
 :::
 
-Trước khi đọc tiếp, hãy ghi lại câu trả lời của bạn. Góc giữa hai đường đi nhỏ hơn $90^\circ$, bằng đúng góc đó, hay lớn hơn? Góc đó có phụ thuộc vào việc quả bi thứ nhất va lệch tâm bao nhiêu không? Mục 7.4 trả lời cả hai câu hỏi bằng một lập luận ngắn về năng lượng và động lượng.
+Trước khi đọc tiếp, hãy ghi lại câu trả lời của bạn. Góc giữa hai đường đi nhỏ hơn $90^\circ$, bằng đúng góc đó, hay lớn hơn? Góc đó có phụ thuộc vào việc quả bi thứ nhất va lệch tâm bao nhiêu không? @sec:collisions-in-2d trả lời cả hai câu hỏi bằng một lập luận ngắn về năng lượng và động lượng.

@@ -1,7 +1,7 @@
 ---
 title: Hệ số phục hồi
 source: content/M1-mechanics/07-collisions/02-restitution.md
-source_hash: "277c75ac"
+source_hash: "666e4013"
 translator: agent:m1ch07
 reviewed_by: ""
 ---
