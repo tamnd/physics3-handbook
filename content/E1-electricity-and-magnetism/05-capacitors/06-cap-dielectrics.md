@@ -44,7 +44,7 @@ The **polarization density** $\mathbf{P}$ of a material, or its polarization for
 :::
 
 ::: derivation der:cap-bound-charge (The bound charge on the face of a slab)
-<!-- phb:allow U002 delta is the small shift of the charges, a length -->
+<!-- phb:allow U003 delta is the small shift of the charges, a length, and n the number of molecules per volume -->
 Model each molecule as a charge $+q$ and a charge $-q$. Let the field move the positive charges a distance $\delta$ along $\mathbf{E}$ relative to the negative ones. With $n$ molecules per volume, $\mathbf{P} = nq\boldsymbol{\delta}$. Inside the slab the shifted charges still cancel. At the face toward which $\mathbf{P}$ points, a thin layer of thickness $\delta$ holds positive charges with no negative partners: the charge $nq\delta$ per area. The opposite face has a layer of negative charge. So a uniform polarization gives each face of the slab the **bound charge** per area
 $$ \sigma_\mathrm{b} = \mathbf{P}\cdot\hat{\mathbf{n}} , $$ {#eq:cap-bound}
 where $\hat{\mathbf{n}}$ is the outward normal of the face.
