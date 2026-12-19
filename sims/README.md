@@ -23,3 +23,4 @@ go test ./...
 | `M1/orbit` | M1, 12 | velocity Verlet | energy and angular momentum to 1 part in 10^8 over 1000 orbits; Kepler's third law |
 | `M1/precession` | M1, 12 | velocity Verlet | the exact orbit of the force -k/r^2 - c/r^3 to 1 part in 10^5; the turn of the perihelion, 2 pi (1/gamma - 1) in each orbit |
 | `M1/hohmann` | M1, 12 | velocity Verlet | the burns and the time of the transfer from 300 km to the geostationary orbit by vis-viva; the flight reaches r_2 at the time pi sqrt(a^3/GM) to 1 part in 10^6 |
+| `M1/foucault` | M1, 13 | RK4 | the exact solution of the pendulum in the turning frame; the plane of the swing turns at Omega sin(phi) in Paris, at the pole, at the equator and in the south; cusps at the turning points |
