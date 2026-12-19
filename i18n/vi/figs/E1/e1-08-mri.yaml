@@ -1,0 +1,8 @@
+# The labels of figs/E1/e1-08-mri.py in Vietnamese.
+'patient': 'người bệnh'
+'coils': 'cuộn dây'
+'(a)~the magnet, cut along its axis': '(a)~nam châm, cắt dọc theo trục'
+'six groups': 'sáu nhóm'
+'one solenoid': 'một ống dây'
+'(b)~the field on the axis': '(b)~từ trường trên trục'
+'(a) A cylinder cut along its axis, with six blocks of turns on each side of the axis: a small pair near the centre, a middle pair, and the largest pair at the two ends. A patient lies along the axis. (b) A graph of the field on the axis, as a fraction of its centre value, against z over R. The curve of the six groups is flat over the middle and falls near the ends. The curve of one solenoid of the same length is rounded at the top.': '(a) Một hình trụ cắt dọc theo trục, với sáu khối vòng dây ở mỗi bên của trục: một cặp nhỏ gần tâm, một cặp ở giữa, và cặp lớn nhất ở hai đầu. Một người bệnh nằm dọc theo trục. (b) Đồ thị của từ trường trên trục, tính theo phần của giá trị tại tâm, theo z chia cho R. Đường cong của sáu nhóm phẳng ở phần giữa và giảm gần hai đầu. Đường cong của một ống dây có cùng độ dài thì tròn ở đỉnh.'

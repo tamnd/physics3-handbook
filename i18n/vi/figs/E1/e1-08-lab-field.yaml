@@ -1,0 +1,5 @@
+# The labels of figs/E1/e1-08-lab-field.py in Vietnamese.
+'prediction': 'dự đoán'
+'(a)~the field against $z$': '(a)~từ trường theo $z$'
+'(b)~the field against $u$': '(b)~từ trường theo $u$'
+'(a) A graph of the field on the axis of the coil, in microtesla, against z from 0 to 12 centimetres. Thirteen points follow a falling bell curve from about 420 at the centre to about 17 at 12 centimetres. (b) The same points against u, which runs from 0 to 1; they lie on a straight line through the origin with a slope of about 418 microtesla.': '(a) Đồ thị của từ trường trên trục của cuộn dây, tính bằng micrôtesla, theo z từ 0 đến 12 xentimét. Mười ba điểm đi theo một đường cong hình chuông giảm dần từ khoảng 420 ở tâm đến khoảng 17 ở 12 xentimét. (b) Cùng các điểm đó theo u, chạy từ 0 đến 1; chúng nằm trên một đường thẳng đi qua gốc tọa độ với hệ số góc khoảng 418 micrôtesla.'

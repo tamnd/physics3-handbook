@@ -1124,6 +1124,10 @@ entries:
     vi: phần tử dòng điện
     home: E1
     source: university textbooks
+  - en: Helmholtz coil
+    vi: cuộn Helmholtz
+    home: E1
+    source: university textbooks
   # T1
   - en: temperature
     vi: nhiệt độ

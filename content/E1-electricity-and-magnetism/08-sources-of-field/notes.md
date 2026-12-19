@@ -12,6 +12,12 @@ Oersted published his discovery in Latin on 21 July 1820. Before the end of the 
 
 Chapter 9 shows that a magnet is a collection of small current loops in its atoms, each a dipole as in @eq:bsv-dipole, and adds the field of matter to Ampère's law. Chapter 10 makes the flux of $\mathbf{B}$ through a loop change in time, and finds that it drives a current. Chapter 11 computes the energy stored in the field of a solenoid. Chapter 12 finds that Ampère's law in the form @eq:bsv-curl-b fails when charge collects, adds the missing term. With it, Chapter 13 finds waves that travel at $1/\sqrt{\mu_0\varepsilon_0}$, the speed of light.
 
+## The force between two circles
+
+The coil balance of @sec:bsv-coil-lab needs the force between two circles of radius $R$ on one axis, at the distance $d$, each with the current $I$. The Biot-Savart law gives it in closed form with the complete elliptic integrals $K$ and $E$ of the parameter $m = 4R^2/(4R^2 + d^2)$:
+$$ F = \frac{\mu_0 I^2 d \sqrt{m}}{4R}\left[\frac{2 - m}{1 - m}\,E(m) - 2K(m)\right] . $$
+When $d$ is small compared with $R$, it tends to $\mu_0 I^2 R/d$, the force between two straight wires of length $2\pi R$. When $d$ is large, it tends to $3\pi\mu_0 I^2 R^4/(2d^4)$, the force between two dipoles. The ratio of $F$ to $\mu_0 I^2 R/d$ is the factor $\eta$ of @eq:bsv-lab-balance. For $R = \qty{4.5}{cm}$ it is 0.999 at $d = \qty{1}{mm}$, 0.949 at \qty{10}{mm}, 0.904 at \qty{15}{mm} and 0.851 at \qty{20}{mm}. Two coils of $N$ turns in thin bands give $N^2$ times this force.
+
 ## Other books
 
 Purcell and Morin [@purcell2013] derive the field of a current from the electric field and special relativity in their Chapter 5, and then treat the Biot-Savart law, Ampère's law and the curl in their Chapter 6, at the level of this volume. Griffiths [@griffiths2017] treats the same topics in his Chapter 5, with more vector calculus. Feynman, Leighton and Sands [@feynman1964] give the field of currents in their Chapters 13 and 14, and explain why the magnetic field is a relativistic effect of the electric field.
