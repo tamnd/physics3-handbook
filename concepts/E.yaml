@@ -193,6 +193,20 @@
     en: [Gaussian surfaces]
   home: E1/03-gauss-law/03-gau-symmetry
   prerequisites: [gauss-law]
+- id: faraday-cage
+  term:
+    en: Faraday cage
+    vi: lồng Faraday
+  forms:
+    en: [Faraday cages]
+  home: E1/03-gauss-law/04-gau-conductors
+  prerequisites: [gauss-law, conductor]
+- id: divergence-of-field
+  term:
+    en: divergence
+    vi: divergence
+  home: E1/03-gauss-law/05-gau-divergence
+  prerequisites: [electric-flux, gauss-law]
 - id: electric-potential-energy
   term:
     en: electric potential energy

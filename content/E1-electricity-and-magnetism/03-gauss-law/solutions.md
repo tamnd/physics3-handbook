@@ -32,6 +32,26 @@ title: Solutions
 4. Near the top of the core, at about $0.55R_\oplus$. There the uniform Earth gives about $0.55\,g_0$ and the Earth with a dense core about $1.09\,g_0$.
 :::
 
+::: answer chk:gau-conductors
+1. On its outer surface, spread evenly. The field at its centre is zero.
+2. $\sigma = -\varepsilon_0 E = \qty{-4.43e-9}{C/m^2}$, about \qty{-4.4}{nC/m^2}. The charge is negative, because the field points into the surface.
+3. The inner surface carries \qty{-2}{nC} and the outer surface \qty{+2}{nC}.
+4. Between the wires there is no metal. The charges on the wires make the field zero in the wires, but they cannot cancel it at every point of the gaps, so some field goes in through them.
+:::
+
+::: answer chk:gau-divergence
+1. $\nabla\cdot\mathbf{E} = \alpha = \qty{3.0}{N/(C m)}$, and $\rho = \varepsilon_0\alpha = \qty{2.66e-11}{C/m^3}$.
+2. No. A uniform field has zero divergence everywhere. So has the field of a charge outside the region.
+3. The arrows get shorter to the right. Less flux leaves through the right face of the box than enters through the left face.
+4. $\nabla\cdot\mathbf{E} = (1/r^2)\,\mathrm{d}(br)/\mathrm{d}r = b/r^2$, so $\rho = \varepsilon_0 b/r^2$.
+:::
+
+::: answer chk:gau-ice-pail-lab
+1. Your body is a conductor. A touch lets charge flow between the tin and you, so the charge of the tin is no longer zero, and the leaf no longer shows the charge of the straw.
+2. The charge on the outer wall does not depend on the place of the straw inside, as Gauss's law predicts.
+3. The charge of the straw is spread over its last \qty{4}{cm}, so the upper end of the charged part is \qty{4}{cm} above the tip. That end must also be well inside.
+:::
+
 ## Exercises
 
 ::: answer exr:gau-window
@@ -72,6 +92,30 @@ The flux does not change. The field on the sphere changes. No, Gauss's law by it
 
 ::: solution exr:gau-off-centre
 The flux depends only on the enclosed charge, so it stays $q/\varepsilon_0$. The field on the sphere is now stronger on the side near the charge and weaker on the far side, and it is not along the normal. Since $E$ is not constant on the sphere, we cannot take it out of the integral, and the law gives only the total flux, not $E$ at each point. Coulomb's law gives the field.
+:::
+
+::: answer exr:gau-metal-sphere
+On the surface. $\sigma = \qty{1.06e-7}{C/m^2}$, $E = \qty{1.20e4}{N/C}$ immediately outside, and zero at the centre.
+:::
+
+::: solution exr:gau-metal-sphere
+The charge of a conductor sits on its surface (@der:gau-conductor-charge). With no other charges near, the ball is symmetric, so the charge spreads evenly: $\sigma = Q/(4\pi R^2) = \qty{30e-9}{C}/(4\pi \times \qty{0.0225}{m^2}) = \qty{1.06e-7}{C/m^2}$. By @eq:gau-conductor-surface, $E = \sigma/\varepsilon_0 = \qty{1.20e4}{N/C}$, pointing away from the ball. This is the field $kQ/R^2$ of a point charge at the centre, as it must be. At the centre, and at every point of the metal, the field is zero.
+:::
+
+::: answer exr:gau-shell-cavity
+(a) \qty{-5.0}{nC} on the inner surface and \qty{+5.0}{nC} on the outer surface. (b) \qty{180}{N/C}, away from $O$. (c) No.
+:::
+
+::: solution exr:gau-shell-cavity
+(a) A Gaussian sphere in the metal of the shell has zero flux, so it encloses zero charge: the inner surface carries $-q = \qty{-5.0}{nC}$. The shell has no net charge, so the outer surface carries $+q = \qty{+5.0}{nC}$. (b) The charge on the outer surface spreads evenly, because $q$ and the inner charge together give no field in the metal or outside. A Gaussian sphere of radius $r = \qty{0.50}{m}$ encloses $q - q + q = q$, so $E = kq/r^2 = \qty{8.99e9}{N m^2/C^2} \times \qty{5.0e-9}{C}/(\qty{0.50}{m})^2 = \qty{180}{N/C}$. (c) No. When $q$ moves, only the charge on the inner surface changes (@sec:gau-conductors).
+:::
+
+::: answer exr:gau-div-plane
+$\nabla\cdot\mathbf{E} = \qty{2.0e3}{N/(C m)}$ and $\rho = \qty{1.77e-8}{C/m^3}$, the same at every point. Yes, there is charge at the origin.
+:::
+
+::: solution exr:gau-div-plane
+By @eq:gau-div-cartesian, $\nabla\cdot\mathbf{E} = \alpha + \beta = \qty{3.0e3}{N/(C m)} - \qty{1.0e3}{N/(C m)} = \qty{2.0e3}{N/(C m)}$, the same at every point. By @eq:gau-differential, $\rho = \varepsilon_0(\alpha + \beta) = \qty{1.77e-8}{C/m^3}$. The charge per volume does not depend on the field at a point, but on how the field changes near it. At the origin the field is zero, and the charge per volume is the same as everywhere else.
 :::
 
 ::: answer exr:gau-edge-charge
@@ -130,6 +174,30 @@ At 3 hours: $\sigma = \qty{0.986}{nC/m^2}$ and \qty{5.03e5}{C}. At 19 hours: $\s
 As in @est:gau-earth-charge, $\sigma = \varepsilon_0 E$ and $Q = 4\pi\varepsilon_0 R^2 E$, with $R = \qty{6.37e6}{m}$. For \qty{111.4}{V/m} these give \qty{0.986}{nC/m^2} and \qty{5.03e5}{C}. For \qty{156.1}{V/m} they give \qty{1.38}{nC/m^2} and \qty{7.05e5}{C}. The difference is \qty{2.0e5}{C}, and the ratio of the two fields is 1.40. Both charges are negative. A local cause, such as the sun or the weather over one ship, would follow local time. A curve that peaks at the same moment everywhere needs a cause that acts on the whole Earth at once: the charge of the whole Earth, which the thunderstorms of the world drive.
 :::
 
+::: answer exr:gau-div-rho-r
+(a) $\rho = 4\varepsilon_0 E_R\,r/R^2$, which grows in proportion to $r$, as in @exr:gau-rho-r. (b) $\rho = \qty{3.54e-6}{C/m^3}$ at the surface, and $Q = \qty{1.11e-8}{C}$.
+:::
+
+::: solution exr:gau-div-rho-r
+(a) $r^2 E_r = E_R r^4/R^2$, whose derivative is $4E_R r^3/R^2$. Divide by $r^2$: $\nabla\cdot\mathbf{E} = 4E_R r/R^2$, so $\rho = 4\varepsilon_0 E_R r/R^2$. This is the density $\rho_0 r/R$ of @exr:gau-rho-r with $\rho_0 = 4\varepsilon_0 E_R/R$; there Gauss's law gave the field $\propto r^2$ from the density, and here the divergence gives the density back from the field. (b) At $r = R$, $\rho = 4\varepsilon_0 E_R/R = 4 \times \const{epsilon_0} \times \qty{1.0e4}{N/C}/\qty{0.10}{m} = \qty{3.54e-6}{C/m^3}$. Gauss's law on the sphere of radius $R$ gives $Q = 4\pi\varepsilon_0 R^2 E_R = \qty{1.11e-8}{C}$. The integral of $\rho$ over the ball, $\int_0^R 4\varepsilon_0 E_R (r/R^2)\,4\pi r^2\,\mathrm{d}r$, gives the same value.
+:::
+
+::: answer exr:gau-sphere-breakdown
+(a) Above \qty{1.0e6}{N/C}. (b) $\sigma_\text{max} = \qty{1.33e-5}{C/m^2}$ and $Q_+ = \qty{1.67e-6}{C}$.
+:::
+
+::: solution exr:gau-sphere-breakdown
+(a) The field at the surface is largest at the front of the ball, where it is $3E_0$. Sparks start when $3E_0$ reaches \qty{3.0e6}{N/C}, at $E_0 = \qty{1.0e6}{N/C}$. (b) As in @ex:gau-sphere-in-field, $\sigma_\text{max} = 3\varepsilon_0 E_0 = 3 \times \const{epsilon_0} \times \qty{5.0e5}{N/C} = \qty{1.33e-5}{C/m^2}$, and $Q_+ = 3\pi\varepsilon_0 E_0 R^2 = \qty{1.67e-6}{C}$, about \qty{1.7}{µC}. The field at the front is $3E_0 = \qty{1.5e6}{N/C}$, half the breakdown field.
+:::
+
+::: answer exr:gau-pail-lab
+(a) About \qty{4.5}{cm} for a small ball and about \qty{7}{cm} for the straw. (b) The charge of the straw is spread over \qty{4}{cm} above the tip. (c) For example, the leaf angle can be read only to about $2°$, and the last few percent of the charge move it less than that.
+:::
+
+::: solution exr:gau-pail-lab
+(a) Read the depth at which each curve of @fig:gau-lab-pail (b) reaches 0.99: about \qty{4.5}{cm} for the dashed curve (a charge at the tip) and about \qty{7}{cm} for the straw. (b) Your runs should show the leaf at the same angle, within your reading error, from a depth of about \qty{7}{cm} to the bottom. The charge of the straw is spread over its last \qty{4}{cm}, so when the tip is at the depth $d$, part of the charge is only at $d - \qty{4}{cm}$. That part must also be well inside, so the tip must go about \qty{2}{cm} to \qty{3}{cm} deeper than for a small ball. (c) Near the plateau, the charge on the outside changes by a few percent, and the leaf moves by less than you can read. Another cause: if you rubbed a shorter part of the straw, its charge is closer to the tip, and the straw acts more as a small ball. Leakage during the run also lowers the angle at large depths and can hide the last rise.
+:::
+
 ::: answer exr:gau-mine-gravity
 (a) $g$ falls by \qty{6.0e-3}{m/s^2}, to \qty{9.804}{m/s^2}. (c) $g$ grows as you go down, by about \qty{3.2e-3}{m/s^2} in \qty{3.9}{km}.
 :::
@@ -144,4 +212,12 @@ As in @est:gau-earth-charge, $\sigma = \varepsilon_0 E$ and $Q = 4\pi\varepsilon
 
 ::: hint exr:gau-disc-cone
 (a) On a sphere of radius 1, the ring between the polar angles $\theta'$ and $\theta' + \mathrm{d}\theta'$ has the radius $\sin\theta'$ and the width $\mathrm{d}\theta'$. (b) Every line from the charge that crosses the disc lies inside the cone, so the flux through the disc is the flux through the cone, $q\Omega/(4\pi\varepsilon_0)$, with $\cos\theta = d/\sqrt{d^2 + a^2}$. (c) When the charge is close to the disc, the disc looks like an infinite plane from the charge, and the plane cuts space into two equal halves.
+:::
+
+::: answer exr:gau-div-point-cart
+(a) $\nabla\cdot\mathbf{E} = 0$ for $r \neq 0$. (b) The field is not defined at the origin, so the theorem does not hold for a region that contains it. (c) Zero.
+:::
+
+::: hint exr:gau-div-point-cart
+(a) $\partial r/\partial x = x/r$, so $\partial(x/r^3)/\partial x = 1/r^3 - 3x^2/r^5$. Add the three terms and use $x^2 + y^2 + z^2 = r^2$. (b) The divergence theorem needs a field whose derivatives are continuous in the whole region. Think of the point charge as the limit of the small ball of @fig:gau-div-point. (c) For a region that does not contain the origin the theorem holds, and the divergence is zero in it.
 :::

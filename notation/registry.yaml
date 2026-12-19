@@ -72,6 +72,11 @@ symbols:
     macro: 'q_\text{enc}'
     meaning: the charge enclosed by a closed surface
     volume: E1
+  - latex: '\nabla\cdot\mathbf{E}'
+    macro: '\nabla\cdot\mathbf{E}'
+    meaning: the divergence of the electric field
+    concept: divergence-of-field
+    volume: E1
   # E1 Electricity and Magnetism, chapter 4
   - latex: 'U'
     meaning: the electric potential energy of a set of charges

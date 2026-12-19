@@ -625,6 +625,11 @@
   dim: L
   unit: m
   home: E1/03-gauss-law
+- symbol: \gamma
+  name: rate at which a field grows with the distance
+  dim: M T^-3 I^-1
+  unit: N/(C m)
+  home: E1/03-gauss-law
 - symbol: V
   name: electric potential
   dim: M L^2 T^-3 I^-1

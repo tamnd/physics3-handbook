@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/E1-electricity-and-magnetism/03-gauss-law/summary.md
-source_hash: "42059d23"
+source_hash: "58882482"
 translator: agent:e1ch03
 reviewed_by: ""
 ---
@@ -15,6 +15,12 @@ reviewed_by: ""
 - Lực hấp dẫn tuân theo cùng định luật, với $-4\pi G$ thay cho $1/\varepsilon_0$. Một lõi đặc làm $g$ tăng theo độ sâu trong lớp manti.
 - Điện trường khi trời quang khoảng \qty{130}{V/m} cho thấy Trái Đất mang khoảng \qty{6e5}{C} điện tích âm, khoảng \qty{1.2}{nC/m^2} trên mặt đất. Đường cong Carnegie cho thấy điện tích này thay đổi trong ngày, vào cùng một giờ quốc tế ở mọi nơi.
 - Khi không có đối xứng cầu, đối xứng trụ hay đối xứng phẳng, định luật vẫn đúng nhưng không cho $E$. Khi đó hãy cộng các điện trường Coulomb.
+- Trong một vật dẫn ở trạng thái cân bằng, điện trường bằng không, nên theo định luật Gauss điện tích của nó nằm trên mặt ngoài. Ngay bên ngoài, điện trường vuông góc với mặt và có độ lớn $\sigma/\varepsilon_0$. Điện tích dồn về nơi mặt cong nhiều nhất.
+- Một lỗ rỗng không chứa gì trong một vật dẫn không có điện trường. Một điện tích $q$ trong lỗ đặt $-q$ lên thành lỗ và, với một vật dẫn trung hoà, $+q$ lên mặt ngoài của nó, dù $q$ ở đâu trong lỗ. Một hộp kim loại kín là một lồng Faraday; một lồng bằng dây để một phần điện trường đi vào qua các khe.
+- Cái thùng đá của Faraday đo điện tích của một vật bên trong nó mà không chạm vào vật. Với một thùng cao gấp ba bán kính, điện tích ở mặt ngoài bằng 98 phần trăm điện tích bên trong khi điện tích ở dưới miệng một bán kính.
+- Divergence của một trường là thông lượng của nó ra khỏi một mặt kín nhỏ chia cho thể tích. Trong toạ độ Descartes $\nabla\cdot\mathbf{E} = \partial E_x/\partial x + \partial E_y/\partial y + \partial E_z/\partial z$, và với một trường xuyên tâm $(1/r^2)\,\mathrm{d}(r^2 E_r)/\mathrm{d}r$.
+- Định lí divergence: thông lượng ra khỏi một mặt kín bằng tích phân của divergence trên thể tích bên trong. Nhờ nó, định luật Gauss trở thành $\nabla\cdot\mathbf{E} = \rho/\varepsilon_0$ tại mỗi điểm. Đường sức chỉ bắt đầu và kết thúc ở nơi có điện tích.
+- Điện trường của một điện tích điểm có divergence bằng không ở mọi nơi trừ tại điện tích. Nó là giới hạn của một quả cầu đều nhỏ có bán kính tiến về không.
 
 ## Kí hiệu
 
@@ -25,3 +31,4 @@ reviewed_by: ""
 | $\mathrm{d}A$ | một mảnh nhỏ của một mặt, hoặc diện tích của nó | @sec:gau-flux |
 | $\Omega$ | góc khối | @sec:gau-law |
 | $q_\text{enc}$ | điện tích được bao bởi một mặt kín | @sec:gau-law |
+| $\nabla\cdot\mathbf{E}$ | divergence của điện trường | @sec:gau-divergence |
