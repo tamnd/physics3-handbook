@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.6pt" height="98.27pt" viewBox="0 0 373.6 98.27">
 <!-- figure e1-04-voltage-scale from figs/E1/e1-04-voltage-scale.py, function voltage_scale; fig:pot-voltage-scale -->
-<metadata id="m3-figure">{"name": "e1-04-voltage-scale", "source": "figs/E1/e1-04-voltage-scale.py", "function": "voltage_scale", "labels": ["fig:pot-voltage-scale"], "sha256": "d6450a8dfcf07381b4b70c5ed11cd718b8800aca3d288ea37db64a2d9533a6e4", "alt": "A horizontal scale of voltage in volts, from 1 to 10 to the 9. Marked from left to right: a cell, 1.5; a USB port, 5; a 9 volt battery; the mains, 230; the spark from a knuckle, about 10 thousand; a school Van de Graaff generator, 450 thousand; the design of Van de Graaff's machine of 1933, 10 million; the largest difference measured by balloon in a thunderstorm, 130 million; and the potential of a thundercloud inferred from muons, 1.3 billion."}</metadata>
+<metadata id="m3-figure">{"name": "e1-04-voltage-scale", "source": "figs/E1/e1-04-voltage-scale.py", "function": "voltage_scale", "labels": ["fig:pot-voltage-scale"], "sha256": "26b6c0f55cf71c8a1029a2c893eb070b5cfa939a95916cc6e217acd0b1771722", "alt": "A horizontal scale of voltage in volts, from 1 to 10 to the 9. Marked from left to right: a cell, 1.5; a USB port, 5; a 9 volt battery; the mains, 230; the spark from a knuckle, about 10 thousand; a school Van de Graaff generator, 450 thousand; the design of Van de Graaff's machine of 1933, 10 million; the largest difference measured by balloon in a thunderstorm, 130 million; and the potential of a thundercloud inferred from muons, 1.3 billion."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 ---
 title: Điện thế
 source: content/E1-electricity-and-magnetism/04-potential/02-pot-potential.md
-source_hash: "d650d6c8"
+source_hash: "c01a6cdc"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ $$ \qty{1}{eV} = e \times \qty{1}{V} = \const[full]{e} \times \qty{1}{V} = \qty{
 Từ năm 2019, điện tích nguyên tố là chính xác, nên giá trị này cũng chính xác. Electronvôn hợp với năng lượng của nguyên tử và phân tử. Cùng với các bội số keV, MeV, GeV và TeV, nó cũng hợp với hạt nhân và các hạt cơ bản. @fig:pot-electronvolt đặt một số năng lượng trên cùng một thang.
 
 ::: figure fig:pot-electronvolt {fig=e1-04-electronvolt width=1}
-Các năng lượng tính bằng electronvôn trên một thang lũy thừa của mười. Năng lượng nhiệt $k_\mathrm{B}T$ ở nhiệt độ phòng, các photon của ánh sáng nhìn thấy, năng lượng để giải phóng electron của nguyên tử hiđrô, electron được tăng tốc qua 100 V của @ex:pot-electron-gun, năng lượng của một ống tia X, năng lượng nghỉ $mc^2$ của electron và của proton, và năng lượng của sự phân hạch một hạt nhân urani.
+Các năng lượng tính bằng electronvôn trên một thang lũy thừa của mười. Từ dưới lên: năng lượng nhiệt $k_\mathrm{B}T$ ở nhiệt độ phòng, các photon của ánh sáng nhìn thấy, và năng lượng để giải phóng electron của nguyên tử hiđrô. Tiếp theo là electron được tăng tốc qua $\qty{100}{V}$ trong @ex:pot-electron-gun, và năng lượng của một ống tia X. Trên cùng: năng lượng nghỉ $mc^2$ của electron và của proton, và năng lượng của sự phân hạch một hạt nhân urani.
 :::
 
 ::: example ex:pot-electron-gun (Một electron được tăng tốc qua 100 V)
@@ -71,8 +71,8 @@ trong đó $r_i$ là khoảng cách từ điểm đang xét tới $q_i$. Đây l
 Trong mô hình đơn giản nhất của nguyên tử hiđrô, electron chuyển động trên một đường tròn bán kính $a_0 = \const[4]{a_0}$ quanh proton. Tìm điện thế của proton tại chỗ electron, thế năng của electron, động năng của nó và năng lượng toàn phần của nó, theo electronvôn.
 
 Điện thế của proton ở khoảng cách $a_0$ là
-$$ V = \frac{ke}{a_0} = \frac{\qty{8.988e9}{N m^2/C^2} \times \qty{1.602e-19}{C}}{\qty{5.292e-11}{m}} = \qty{27.2}{V} . $$
-Electron có điện tích $-e$, nên thế năng của nó là $U = -e \times \qty{27.2}{V} = \qty{-27.2}{eV}$, tức là $\qty{-4.36e-18}{J}$. Trên đường tròn, lực hút đóng vai trò lực hướng tâm: $m_\mathrm{e}v^2/a_0 = ke^2/a_0^2$, nên $K = \tfrac12 m_\mathrm{e}v^2 = ke^2/(2a_0) = -U/2 = \qty{13.6}{eV}$. Năng lượng toàn phần là $E = K + U = \qty{-13.6}{eV}$. Để giải phóng electron, bạn phải cho nó $\qty{13.6}{eV}$, @fig:pot-hydrogen. Năng lượng đo được để giải phóng electron của một nguyên tử hiđrô là $\qty{13.6}{eV}$. Tập Q1 giải thích vì sao mô hình này, vốn sai ở hình ảnh quỹ đạo, lại cho đúng năng lượng.
+$$ V = \frac{ke}{a_0} = \frac{\qty{8.988e9}{N m^2/C^2} \times \const[4]{e}}{\const[4]{a_0}} = \qty{27.2}{V} . $$
+Electron có điện tích $-e$, nên thế năng của nó là $U = -e \times \qty{27.2}{V} = \qty{-27.2}{eV}$, tức là $\qty{-4.36e-18}{J}$. Trên đường tròn, lực hút đóng vai trò lực hướng tâm: $m_\mathrm{e}v^2/a_0 = ke^2/a_0^2$, nên $K = \tfrac12 m_\mathrm{e}v^2 = ke^2/(2a_0) = -U/2 = \qty{13.6}{eV}$. Năng lượng toàn phần là $K + U = \qty{-13.6}{eV}$. Để giải phóng electron, bạn phải cho nó $\qty{13.6}{eV}$, @fig:pot-hydrogen. Năng lượng đo được để giải phóng electron của một nguyên tử hiđrô là $\qty{13.6}{eV}$. Tập Q1 giải thích vì sao mô hình này, vốn sai ở hình ảnh quỹ đạo, lại cho đúng năng lượng.
 :::
 
 ::: figure fig:pot-hydrogen {fig=e1-04-hydrogen width=0.8}
@@ -118,13 +118,13 @@ khoảng $\qty{450}{kV}$, với điện tích $Q = V_\mathrm{max}R/k = \qty{7.5}
 ::: estimate est:pot-lightning (Điện áp và năng lượng của tia sét)
 Những quả bóng thám không bay lên xuyên qua các cơn giông mang theo dụng cụ đo điện trường trên đường đi lên. Theo @eq:pot-difference, tích phân của điện trường dọc theo đường đi cho điện thế. Marshall và Stolzenburg đã đo được các điện thế từ $\qty{-102}{MV}$ đến $\qty{+94}{MV}$ bên trong các cơn giông, và hiệu điện thế từ 20 đến 130 MV giữa các lớp tích điện của một cơn giông [@marshall2001]. Một tia sét đánh xuống đất mang khoảng $\qty{20}{C}$ [@rakov2003]. Nếu điện tích này đi qua khoảng $\qty{100}{MV}$, năng lượng theo @eq:pot-energy-change là
 $$ |\Delta U| = Q\,\Delta V \approx \qty{20}{C} \times \qty{1e8}{V} = \qty{2e9}{J} . $$
-Rakov và Uman cho từ 1 đến 10 GJ cho một tia sét [@rakov2003], phù hợp với ước lượng này. Đây là năng lượng khi đốt khoảng 40 kg xăng, được giải phóng trong chưa đầy một giây. Trong một cơn giông ở Ấn Độ năm 2014, sự thay đổi của số hạt muon tia vũ trụ tới mặt đất cho một điện thế rất lớn, $\qty{1.3}{GV}$, nhưng đây là một phép đo gián tiếp [@hariharan2019].
+Rakov và Uman cho từ 1 đến 10 GJ cho một tia sét [@rakov2003], phù hợp với ước lượng này. Đây là năng lượng khi đốt khoảng 40 kg xăng, được giải phóng trong chưa đầy một giây. Trong một cơn giông ở Ấn Độ năm 2014, sự thay đổi của số hạt muon tia vũ trụ tới mặt đất cho một điện thế $\qty{1.3}{GV}$, nhưng đây là một phép đo gián tiếp [@hariharan2019].
 :::
 
 @fig:pot-voltage-scale đặt các điện áp này trên cùng một thang, từ một viên pin tới một đám mây giông.
 
 ::: figure fig:pot-voltage-scale {fig=e1-04-voltage-scale width=1}
-Các điện áp trên một thang lũy thừa của mười: một viên pin 1,5 V, một cổng USB (5 V), một pin 9 V, điện lưới (230 V), tia lửa từ một khớp ngón tay (khoảng 10 kV), một máy phát Van de Graaff ở trường học (450 kV), thiết kế của máy Van de Graaff năm 1933 (10 MV), hiệu điện thế lớn nhất đo bằng bóng thám không trong một cơn giông (130 MV) và điện thế của một đám mây giông suy ra từ các hạt muon (1,3 GV).
+Các điện áp trên một thang lũy thừa của mười. Trong đời sống: một viên pin $\qty{1.5}{V}$, một cổng USB ($\qty{5}{V}$), một pin $\qty{9}{V}$ và điện lưới ($\qty{230}{V}$). Tia lửa và máy móc: tia lửa từ một khớp ngón tay (khoảng $\qty{10}{kV}$), một máy phát Van de Graaff ở trường học ($\qty{450}{kV}$) và thiết kế của máy Van de Graaff năm 1933 ($\qty{10}{MV}$). Cơn giông: hiệu điện thế lớn nhất đo bằng bóng thám không ($\qty{130}{MV}$) và điện thế của một đám mây giông suy ra từ các hạt muon ($\qty{1.3}{GV}$).
 :::
 
 ::: check chk:pot-potential

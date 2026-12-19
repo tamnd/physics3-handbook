@@ -53,7 +53,8 @@ ALT = ("A graph of the potential V in volts against the position x in centimetre
 @figure("e1-04-axis-potential", size=(WIDE, 2.7), alt=ALT)
 def axis_potential(c):
     f = ph.Frame(c, (-20, 20), (-100, 100), box=(0, 0, 4.4, 3.0))
-    f.axes("x", "V", "cm", "V", xticks=[-20, -10, 0, 10, 20], yticks=[-100, -50, 0, 50, 100], xat=0, yat=-20)
+    f.axes("x", "V", "cm", "V", xticks=[-20, -10, 0, 10, 20], yticks=[-100, -50, 0, 50, 100], yat=-20)
+    c.path([f(-20, 0), f(20, 0)], color="ink", width=style.CONSTR)          # V = 0
     for x in (-2, 2):
         c.path([f(x, -100), f(x, 100)], color="muted", width=style.CONSTR, dash="dotted")
     for part in pieces(exact, -20, 20, 2001):
@@ -66,5 +67,6 @@ def axis_potential(c):
     ph.charge(c, f(2, 0), 1.0, r=0.09)
     ph.charge(c, f(-2, 0), -1.0, r=0.09)
     f.point(10, exact(10), color="ink")
-    c.label(f(10, exact(10)), r"37.5\ \mathrm{V}", pos="above right")
-    c.label(f(14, far(14)), r"kp/x^2", pos="below right", color="ink")
+    c.label(f(10, exact(10)), r"37.5\ \mathrm{V}", pos="below left")
+    c.path([f(12.5, 62), f(11.6, far(11.6) + 3)], color="ink", width=style.CONSTR)
+    c.label(f(12.5, 62), r"kp/x^2", pos="above right", color="ink")

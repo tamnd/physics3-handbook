@@ -40,11 +40,11 @@ A cut through two long parallel plates with equal and opposite charges, computed
 
 The potential and the field carry the same information. @eq:pot-difference gives $V$ from $\mathbf{E}$. To go the other way, take a small step $\mathrm{d}\mathbf{l}$. By @eq:pot-difference the potential changes by
 $$ \mathrm{d}V = -\mathbf{E}\cdot\mathrm{d}\mathbf{l} = -(E_x\,\mathrm{d}x + E_y\,\mathrm{d}y + E_z\,\mathrm{d}z) . $$
-A step along $x$ alone gives $E_x = -\partial V/\partial x$, and in the same way for $y$ and $z$. With the gradient of math3:N2, Chapter 4,
+A step along the $x$ axis gives $E_x = -\partial V/\partial x$, and in the same way for $y$ and $z$. With the gradient of math3:N2, Chapter 4,
 $$ \mathbf{E} = -\nabla V = -\left(\frac{\partial V}{\partial x}, \frac{\partial V}{\partial y}, \frac{\partial V}{\partial z}\right) . $$ {#eq:pot-gradient}
 The gradient $\nabla V$ is the **potential gradient**. It points in the direction in which $V$ rises fastest, and its size is the rate of that rise. So the field points straight downhill on the map of $V$, and its size is the steepness of the slope. In one dimension, $E_x = -\mathrm{d}V/\mathrm{d}x$: the field is minus the slope of the graph of $V$.
 
-@fig:pot-hill shows this on a map. The equipotentials are the contour lines of the hill $V(x, y)$, and the arrows of $-\nabla V$ cross them at right angles, longer where the lines crowd together.
+@fig:pot-hill shows this on a map. The equipotentials are the contour lines of the hill $V(x, y)$, and the arrows of $-\nabla V$ cross them at right angles, longer where the lines crowd together. @fig:pot-gradient reads the field at one point $P$ of the map of a dipole, from the step $\Delta V$ between two lines and the distance $\Delta s$ between them.
 
 ::: figure fig:pot-hill {fig=e1-04-hill width=1}
 (a) A hill as a contour map, with the arrows of $-\nabla h$, the direction in which water runs. (b) The potential of the charges $+q$ and $-q$ as a contour map in the same style, with the arrows of $\mathbf{E} = -\nabla V$ on a grid. The arrows cross the contour lines at right angles and are long where the lines crowd together.
@@ -70,7 +70,7 @@ Three facts about $\mathbf{E} = -\nabla V$ are useful:
 
 ## Uniform fields
 
-Between two large parallel plates at the distance $d$, with the potential difference $\Delta V$ between them, the field is uniform. Take $x$ from the positive plate toward the negative one. Then $V$ falls along a straight line, $\mathrm{d}V/\mathrm{d}x = -\Delta V/d$, and
+Between two large parallel plates at the distance $d$, with the potential difference $\Delta V$ between them, the field is uniform (@def:efl-uniform-field). Take $x$ from the positive plate toward the negative one. Then $V$ falls along a straight line, $\mathrm{d}V/\mathrm{d}x = -\Delta V/d$, and
 $$ E = \frac{\Delta V}{d} . $$ {#eq:pot-uniform}
 The field points from the positive plate to the negative plate, @fig:pot-uniform-field.
 
@@ -85,7 +85,7 @@ By @eq:pot-uniform, $E = \qty{9.0}{V}/\qty{0.010}{m} = \qty{900}{V/m}$, from the
 :::
 
 ::: example ex:pot-saddle (A field from a given potential)
-Near the centre of four charges, two positive charges on the $x$ axis and two negative charges on the $y$ axis, at the same distance from the centre, the potential is close to $V = a(x^2 - y^2)$ with $a = \qty{200}{V/m^2}$. Find the field at the point $(\qty{0.10}{m}, \qty{0.20}{m})$.
+Take two positive charges on the $x$ axis and two negative charges on the $y$ axis, all at the same distance from the centre. Near the centre the potential is close to $V = a(x^2 - y^2)$ with $a = \qty{200}{V/m^2}$. Find the field at the point $(\qty{0.10}{m}, \qty{0.20}{m})$.
 
 By @eq:pot-gradient,
 $$ E_x = -\frac{\partial V}{\partial x} = -2ax , \qquad E_y = -\frac{\partial V}{\partial y} = 2ay . $$

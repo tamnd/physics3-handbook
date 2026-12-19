@@ -14,7 +14,7 @@ The voltages of thunderstorms are hard to measure: no wire reaches the cloud. Ba
 
 ## Where it goes
 
-The potential is the main tool of the rest of the volume. The later sections of this chapter find the potential of rings, discs and spheres, and the energy stored in a set of charges and in the field. Chapter 5 stores charge at a voltage in a capacitor, and Chapter 6 drives a current with a voltage. A dipole field follows from its potential in two lines (@exr:pot-dipole-field), which is easier than the sum of vectors of @sec:efl-dipole. Chapter 10 meets an electric field that is not conservative: a changing magnetic field makes a field whose work round a loop is not zero, as in @exr:pot-loop, and there the potential alone no longer gives the field. Chapter 13 writes the fields of a wave with a scalar potential and a vector potential together.
+The potential is the main tool of the rest of the volume. The later sections of this chapter find the potential of rings, discs and spheres, and the energy stored in a set of charges and in the field. Chapter 5 stores charge at a voltage in a capacitor, and Chapter 6 drives a current with a voltage. A dipole field follows from its potential in two lines (@exr:pot-dipole-field), which is easier than the sum of vectors of @sec:efl-dipole. Chapter 10 meets an electric field that is not conservative: a changing magnetic field makes a field whose work round a loop is not zero, as in @exr:pot-loop. There the potential no longer gives the whole field. Chapter 13 writes the fields of a wave with a scalar potential and a vector potential together.
 
 ## Other books
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="203.09pt" height="211.01pt" viewBox="0 0 203.09 211.01">
 <!-- figure e1-04-point-surface from figs/E1/e1-04-point-surface.py, function point_surface; fig:pot-point-surface -->
-<metadata id="m3-figure">{"name": "e1-04-point-surface", "source": "figs/E1/e1-04-point-surface.py", "function": "point_surface", "labels": ["fig:pot-point-surface"], "sha256": "a27fac47de8fcd3964174d88b15fd8a1918e281b1ef0d30d789a0ae5c9171415", "alt": "A surface over a plane, seen from the side and above. It rises from a low rim far from the charge to a tall narrow peak over the charge, cut flat at the top. Rings on the surface mark equal steps of potential; they are far apart on the low outer part and close together on the steep part near the peak. The same rings are drawn as dashed circles on the floor below."}</metadata>
+<metadata id="m3-figure">{"name": "e1-04-point-surface", "source": "figs/E1/e1-04-point-surface.py", "function": "point_surface", "labels": ["fig:pot-point-surface"], "sha256": "2917ba5a5f9caac58bbc769174cd050f5323e8b6403912e0af85a3384c262e2e", "alt": "A surface over a plane, seen from the side and above. It rises from a low rim far from the charge to a tall narrow peak over the charge, cut flat at the top. Rings on the surface mark equal steps of potential; they are far apart on the low outer part and close together on the steep part near the peak. The same rings are drawn as dashed circles on the floor below."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

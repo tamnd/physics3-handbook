@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E1-electricity-and-magnetism/04-potential/solutions.md
-source_hash: "c06c2748"
+source_hash: "5361080f"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Tự kiểm tra
 
 ::: answer chk:pot-ready
-1. Trọng lực hướng xuống còn quả bóng đi lên, nên trọng lực sinh công âm $W = -mgh = -\qty{2.0}{kg} \times \qty{9.81}{m/s^2} \times \qty{3.0}{m} = \qty{-59}{J}$ trên quả bóng. Thế năng hấp dẫn tăng $\qty{59}{J}$.
+1. Trọng lực hướng xuống còn quả bóng đi lên, nên trọng lực sinh công âm $W = -mgh = -\qty{2.0}{kg} \times \const{g} \times \qty{3.0}{m} = \qty{-59}{J}$ trên quả bóng. Thế năng hấp dẫn tăng $\qty{59}{J}$.
 2. $E = kq/r^2 = \qty{8.99e9}{N m^2/C^2} \times \qty{4.0e-9}{C}/(\qty{0.10}{m})^2 = \qty{3.6e3}{N/C}$.
 3. $\int_a^b \mathrm{d}r/r^2 = \left[-1/r\right]_a^b = 1/a - 1/b$. Với $a = 1$ và $b = 2$, tích phân bằng $1 - 1/2 = 0{,}5$.
 4. $\partial f/\partial x = 2xy$ và $\partial f/\partial y = x^2$.
@@ -18,7 +18,7 @@ reviewed_by: ""
 ::: answer chk:pot-work
 1. Bằng không. Trên đường tròn, khoảng cách tới điện tích cố định không đổi, nên lực luôn vuông góc với chuyển động. Theo @eq:pot-work-point, công chỉ phụ thuộc khoảng cách đầu và khoảng cách cuối, mà hai khoảng cách này bằng nhau.
 2. Dương, vì hai điện tích cùng dấu. Nó giảm khi chúng rời xa nhau: lực điện của mỗi electron đẩy electron kia ra xa và sinh công dương.
-3. $U = -ke^2/r = -\qty{8.99e9}{N m^2/C^2} \times (\qty{1.602e-19}{C})^2/\qty{1.0e-10}{m} = \qty{-2.3e-18}{J}$.
+3. $U = -ke^2/r = -\qty{8.99e9}{N m^2/C^2} \times (\const[4]{e})^2/\qty{1.0e-10}{m} = \qty{-2.3e-18}{J}$.
 :::
 
 ::: answer chk:pot-potential
@@ -76,9 +76,9 @@ Làm một cạnh trước. Trên cạnh dưới, $y = -L/2$ và điện tích �
 
 (b) Mỗi culông đi qua pin nhận năng lượng $\qty{1.5}{J}$, nên năng lượng là $Q\,\Delta V = \qty{9.0e3}{C} \times \qty{1.5}{V} = \qty{1.35e4}{J}$, tức $\qty{1.4e4}{J}$.
 
-(c) $N = Q/e = \qty{9.0e3}{C}/\qty{1.602e-19}{C} = 5{,}6 \times 10^{22}$.
+(c) $N = Q/e = \qty{9.0e3}{C}/\const[4]{e} = 5{,}6 \times 10^{22}$.
 
-(d) $h = Q\,\Delta V/(mg) = \qty{1.35e4}{J}/(\qty{1.0}{kg} \times \qty{9.81}{m/s^2}) = \qty{1.4e3}{m}$. Một cục pin nhỏ chứa đủ năng lượng để nâng một túi đường lên cao hơn toà nhà cao nhất Trái Đất, $\qty{828}{m}$, nhưng nó nhả năng lượng ra chậm, trong nhiều giờ.
+(d) $h = Q\,\Delta V/(mg) = \qty{1.35e4}{J}/(\qty{1.0}{kg} \times \const{g}) = \qty{1.4e3}{m}$. Một cục pin nhỏ chứa đủ năng lượng để nâng một túi đường lên cao hơn toà nhà cao nhất Trái Đất, $\qty{828}{m}$, nhưng nó nhả năng lượng ra chậm, trong nhiều giờ.
 :::
 
 ::: answer exr:pot-xray
@@ -90,7 +90,7 @@ Làm một cạnh trước. Trên cạnh dưới, $y = -L/2$ và điện tích �
 
 (b) $K/(m_e c^2) = 70/511 = 0{,}14$.
 
-(c) $v = \sqrt{2K/m_e} = \sqrt{2 \times \qty{1.12e-14}{J}/\qty{9.11e-31}{kg}} = \qty{1.57e8}{m/s}$, tức $0{,}52c$. Công thức $K = \tfrac12 mv^2$ chỉ đúng khi $K$ nhỏ so với $mc^2$. Ở đây $K$ bằng 14 % của $mc^2$, và tốc độ bằng nửa tốc độ ánh sáng, nên công thức không đủ tốt. Thuyết tương đối hẹp cho $0{,}48c$: công thức đơn giản cao hơn khoảng 10 %.
+(c) $v = \sqrt{2K/m_e} = \sqrt{2 \times \qty{1.12e-14}{J}/\const[3]{m_e}} = \qty{1.57e8}{m/s}$, tức $0{,}52c$. Công thức $K = \tfrac12 mv^2$ chỉ đúng khi $K$ nhỏ so với $mc^2$. Ở đây $K$ bằng 14 % của $mc^2$, và tốc độ bằng nửa tốc độ ánh sáng, nên công thức không đủ tốt. Thuyết tương đối hẹp cho $0{,}48c$: công thức đơn giản cao hơn khoảng 10 %.
 :::
 
 ::: answer exr:pot-zero-points
@@ -126,7 +126,7 @@ $$ \frac{\partial V}{\partial x} = -\frac{3kpzx}{r^5} , \qquad \frac{\partial V}
 
 (b) Điện trường lớn ở chỗ các đường đẳng thế dồn sát nhau. Gần $D$, sát điện tích bên phải, các đường gần nhau nhất. Ở $B$ chúng thưa hơn, ở $A$ thưa hơn nữa, và ở $C$ chúng cách xa nhau. Định luật Coulomb cho \qty{1.2e5}{N/C}, \qty{6.0e4}{N/C}, \qty{2.8e4}{N/C} và \qty{5.3e3}{N/C}.
 
-(c) Điện trường vuông góc với đường đẳng thế đi qua $A$ và hướng về phía điện thế thấp hơn, ra xa điện tích dương ở ngay dưới $A$: gần như thẳng đứng lên trên, lệch khoảng $7^\circ$ sang phải so với phương thẳng đứng.
+(c) Điện trường vuông góc với đường đẳng thế đi qua $A$ và hướng về phía điện thế thấp hơn, ra xa điện tích dương ở ngay dưới $A$. Nó hướng gần như thẳng đứng lên trên, lệch khoảng $7^\circ$ sang phải so với phương thẳng đứng.
 
 (d) Trên trục, đường $\qty{800}{V}$ nằm cách $B$ khoảng $\qty{0.32}{cm}$ về bên trái, và đường $\qty{400}{V}$ cách khoảng $\qty{0.34}{cm}$ về bên phải, hai đường cách nhau $\qty{0.66}{cm}$. Vậy $E \approx \qty{400}{V}/\qty{0.0066}{m} = \qty{6.1e4}{V/m}$, theo chiều $+x$. Định luật Coulomb cho $\qty{6.0e4}{N/C}$ tại $B$. Đọc bản đồ bằng mắt cho điện trường chính xác cỡ 10 %.
 :::
@@ -149,6 +149,6 @@ Tại điểm đó, $E_x = -(2 \times 5{,}0 \times 1{,}0 - 3{,}0 \times 2{,}0)\ 
 (a) Theo @eq:pot-uniform, $E = \Delta V/d = \qty{500}{V}/\qty{0.020}{m} = \qty{2.5e4}{V/m}$, hướng từ bản dương sang bản âm.
 
 (b) Điện trường đẩy proton cùng chiều chuyển động và sinh công dương $e\,\Delta V = \qty{500}{eV} = \qty{8.01e-17}{J}$ trên nó. Vậy $K = \qty{8.01e-17}{J}$, và
-$$ v = \sqrt{\frac{2K}{m_p}} = \sqrt{\frac{2 \times \qty{8.01e-17}{J}}{\qty{1.673e-27}{kg}}} = \qty{3.1e5}{m/s} . $$
+$$ v = \sqrt{\frac{2K}{m_p}} = \sqrt{\frac{2 \times \qty{8.01e-17}{J}}{\const[4]{m_p}}} = \qty{3.1e5}{m/s} . $$
 (c) Sau quãng đường $s$, điện thế đã giảm $Es$, và điện trường đã sinh công $eEs$ trên proton. Động năng bằng $\qty{200}{eV}$ khi $Es = \qty{200}{V}$, nên $s = \qty{200}{V}/\qty{2.5e4}{V/m} = \qty{8.0e-3}{m} = \qty{0.80}{cm}$, tức hai phần năm quãng đường giữa hai bản.
 :::

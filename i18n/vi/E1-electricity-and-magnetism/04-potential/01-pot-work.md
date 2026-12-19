@@ -1,7 +1,7 @@
 ---
 title: Công và thế năng
 source: content/E1-electricity-and-magnetism/04-potential/01-pot-work.md
-source_hash: "fe600253"
+source_hash: "5f4a44b1"
 translator: agent
 reviewed_by: ""
 ---
@@ -64,7 +64,7 @@ lên hạt cườm. Công này âm vì lực hướng ra xa quả cầu còn h�
 Trong một hạt nhân, hai proton cách nhau khoảng $\qty{2.0}{fm}$ ($\qty{1}{fm} = \qty{1e-15}{m}$). Thế năng điện của chúng bằng bao nhiêu? Nếu không có gì khác giữ chúng lại, chúng sẽ bay ra xa nhau nhanh đến mức nào?
 
 Với $e = \const[4]{e}$,
-$$ U = \frac{ke^2}{r} = \frac{\qty{8.99e9}{N m^2/C^2} \times (\qty{1.602e-19}{C})^2}{\qty{2.0e-15}{m}} = \qty{1.15e-13}{J} . $$
+$$ U = \frac{ke^2}{r} = \frac{\qty{8.99e9}{N m^2/C^2} \times (\const[4]{e})^2}{\qty{2.0e-15}{m}} = \qty{1.15e-13}{J} . $$
 Với hai phân tử nước nằm sát nhau, năng lượng của liên kết giữa chúng vào khoảng $\qty{4e-20}{J}$. Năng lượng của hai proton lớn hơn một triệu lần. Lực hạt nhân mạnh, lực kéo các proton lại với nhau ở những khoảng cách này, phải còn mạnh hơn nữa.
 
 Nếu các proton được thả ra, năng lượng này sẽ trở thành động năng. Do tính đối xứng, mỗi proton nhận một nửa, $\qty{5.8e-14}{J}$, và khi đã ở xa nhau, mỗi proton có tốc độ

@@ -28,7 +28,7 @@ ALT = ("Two panels. In the first, two equal positive charges: field lines go out
 
 @figure("e1-04-eq-pair", size=(FULL, 2.6), panels=2, alt=ALT)
 def eq_pair(a, b):
-    for c, ch, lev, cap in ((a, A_CH, A_LEV, "two charges +q"), (b, B_CH, B_LEV, "charges +2q and -q")):
+    for c, ch, lev, cap in ((a, A_CH, A_LEV, r"two charges $+q$"), (b, B_CH, B_LEV, r"charges $+2q$ and $-q$")):
         c.view(*BOX)
         curves = ph.equipotentials(c, ch, lev, box=BOX, n=220)
         ph.field_lines(c, ch, n=12, box=BOX, start=0.15)

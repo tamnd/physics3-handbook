@@ -32,7 +32,7 @@ $$ \qty{1}{eV} = e \times \qty{1}{V} = \const[full]{e} \times \qty{1}{V} = \qty{
 Since 2019 the elementary charge is exact, so this value is exact too. The electronvolt fits the energies of atoms and molecules. With its multiples keV, MeV, GeV and TeV it also fits nuclei and particles. @fig:pot-electronvolt places some energies on one scale.
 
 ::: figure fig:pot-electronvolt {fig=e1-04-electronvolt width=1}
-Energies in electronvolts on a scale of powers of ten. The thermal energy $k_\mathrm{B}T$ at room temperature, the photons of visible light, the energy to free the electron of hydrogen, the electron accelerated through 100 V of @ex:pot-electron-gun, the energy of an X-ray tube, the rest energies $mc^2$ of the electron and the proton, and the energy of the fission of a uranium nucleus.
+Energies in electronvolts on a scale of powers of ten. From the bottom: the thermal energy $k_\mathrm{B}T$ at room temperature, the photons of visible light, and the energy to free the electron of hydrogen. Then the electron accelerated through $\qty{100}{V}$ in @ex:pot-electron-gun, and the energy of an X-ray tube. At the top: the rest energies $mc^2$ of the electron and the proton, and the energy of the fission of a uranium nucleus.
 :::
 
 ::: example ex:pot-electron-gun (An electron accelerated through 100 V)
@@ -67,8 +67,8 @@ where $r_i$ is the distance of the point from $q_i$. This is a sum of numbers wi
 In the simplest model of hydrogen, the electron moves on a circle of radius $a_0 = \const[4]{a_0}$ round the proton. Find the potential of the proton at the electron, the potential energy of the electron, its kinetic energy and its total energy, in electronvolts.
 
 The potential of the proton at the distance $a_0$ is
-$$ V = \frac{ke}{a_0} = \frac{\qty{8.988e9}{N m^2/C^2} \times \qty{1.602e-19}{C}}{\qty{5.292e-11}{m}} = \qty{27.2}{V} . $$
-The electron has the charge $-e$, so its potential energy is $U = -e \times \qty{27.2}{V} = \qty{-27.2}{eV}$, or $\qty{-4.36e-18}{J}$. On a circle the attraction gives the centripetal force: $m_\mathrm{e}v^2/a_0 = ke^2/a_0^2$, so $K = \tfrac12 m_\mathrm{e}v^2 = ke^2/(2a_0) = -U/2 = \qty{13.6}{eV}$. The total energy is $E = K + U = \qty{-13.6}{eV}$. To free the electron you must give it $\qty{13.6}{eV}$, @fig:pot-hydrogen. The measured energy that frees the electron of a hydrogen atom is $\qty{13.6}{eV}$. Volume Q1 explains why this model, which is wrong in its picture of an orbit, gets the energy right.
+$$ V = \frac{ke}{a_0} = \frac{\qty{8.988e9}{N m^2/C^2} \times \const[4]{e}}{\const[4]{a_0}} = \qty{27.2}{V} . $$
+The electron has the charge $-e$, so its potential energy is $U = -e \times \qty{27.2}{V} = \qty{-27.2}{eV}$, or $\qty{-4.36e-18}{J}$. On a circle the attraction gives the centripetal force: $m_\mathrm{e}v^2/a_0 = ke^2/a_0^2$, so $K = \tfrac12 m_\mathrm{e}v^2 = ke^2/(2a_0) = -U/2 = \qty{13.6}{eV}$. The total energy is $K + U = \qty{-13.6}{eV}$. To free the electron you must give it $\qty{13.6}{eV}$, @fig:pot-hydrogen. The measured energy that frees the electron of a hydrogen atom is $\qty{13.6}{eV}$. Volume Q1 explains why this model, which is wrong in its picture of an orbit, gets the energy right.
 :::
 
 ::: figure fig:pot-hydrogen {fig=e1-04-hydrogen width=0.8}
@@ -114,13 +114,13 @@ about $\qty{450}{kV}$, with the charge $Q = V_\mathrm{max}R/k = \qty{7.5}{\mu C}
 ::: estimate est:pot-lightning (The voltage and the energy of lightning)
 Balloons that rise through thunderstorms carry instruments that measure the field on the way up. By @eq:pot-difference the integral of the field along the path gives the potential. Marshall and Stolzenburg found potentials from $\qty{-102}{MV}$ to $\qty{+94}{MV}$ inside storms, and differences of 20 to 130 MV between the charged layers of one storm [@marshall2001]. A flash of lightning to the ground carries about $\qty{20}{C}$ [@rakov2003]. If this charge falls through about $\qty{100}{MV}$, the energy by @eq:pot-energy-change is
 $$ |\Delta U| = Q\,\Delta V \approx \qty{20}{C} \times \qty{1e8}{V} = \qty{2e9}{J} . $$
-Rakov and Uman give 1 to 10 GJ for one flash [@rakov2003], in agreement. This is the energy of the burning of about 40 kg of petrol, released in less than a second. In one storm in India in 2014, the change of the rate of cosmic-ray muons at the ground gave the very large potential of $\qty{1.3}{GV}$, but this is an indirect measurement [@hariharan2019].
+Rakov and Uman give 1 to 10 GJ for one flash [@rakov2003], in agreement. This is the energy of the burning of about 40 kg of petrol, released in less than a second. In one storm in India in 2014, the change of the rate of cosmic-ray muons at the ground gave a potential of $\qty{1.3}{GV}$, but this is an indirect measurement [@hariharan2019].
 :::
 
 @fig:pot-voltage-scale places these voltages on one scale, from a cell to a thundercloud.
 
 ::: figure fig:pot-voltage-scale {fig=e1-04-voltage-scale width=1}
-Voltages on a scale of powers of ten: a 1.5 V cell, a USB port (5 V), a 9 V battery, the mains (230 V), the spark from a knuckle (about 10 kV), a school Van de Graaff generator (450 kV), the design of Van de Graaff's machine of 1933 (10 MV), the largest difference measured by balloon in a thunderstorm (130 MV) and the potential of a thundercloud inferred from muons (1.3 GV).
+Voltages on a scale of powers of ten. In daily life: a $\qty{1.5}{V}$ cell, a USB port ($\qty{5}{V}$), a $\qty{9}{V}$ battery and the mains ($\qty{230}{V}$). Sparks and machines: the spark from a knuckle (about $\qty{10}{kV}$), a school Van de Graaff generator ($\qty{450}{kV}$) and the design of Van de Graaff's machine of 1933 ($\qty{10}{MV}$). Thunderstorms: the largest difference measured by balloon ($\qty{130}{MV}$) and the potential of a thundercloud inferred from muons ($\qty{1.3}{GV}$).
 :::
 
 ::: check chk:pot-potential

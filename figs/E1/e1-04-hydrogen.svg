@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="250.47pt" height="180pt" viewBox="0 0 250.47 180">
 <!-- figure e1-04-hydrogen from figs/E1/e1-04-hydrogen.py, function hydrogen; fig:pot-hydrogen -->
-<metadata id="m3-figure">{"name": "e1-04-hydrogen", "source": "figs/E1/e1-04-hydrogen.py", "function": "hydrogen", "labels": ["fig:pot-hydrogen"], "sha256": "511003515967d8dc03e228fbdc95e3b98c0af0b4c62b41b61228833a8893a856", "alt": "A bar chart of three energies in electronvolts. The potential energy U is a bar down to minus 27.2. The kinetic energy K is a bar up to plus 13.6. The total energy E is a bar down to minus 13.6, and a dashed line at that level runs across the chart."}</metadata>
+<metadata id="m3-figure">{"name": "e1-04-hydrogen", "source": "figs/E1/e1-04-hydrogen.py", "function": "hydrogen", "labels": ["fig:pot-hydrogen"], "sha256": "12bb5082cfe02daa4ae5dd2e125c10533307b14b2c5bbb8aa7a566360d519d8a", "alt": "A bar chart of three energies in electronvolts. The potential energy U is a bar down to minus 27.2. The kinetic energy K is a bar up to plus 13.6. The total energy E is a bar down to minus 13.6, and a dashed line at that level runs across the chart."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -5,7 +5,7 @@ title: Solutions
 ## Check yourself
 
 ::: answer chk:pot-ready
-1. Gravity points down and the ball moves up, so gravity does the negative work $W = -mgh = -\qty{2.0}{kg} \times \qty{9.81}{m/s^2} \times \qty{3.0}{m} = \qty{-59}{J}$ on the ball. The gravitational potential energy grows by $\qty{59}{J}$.
+1. Gravity points down and the ball moves up, so gravity does the negative work $W = -mgh = -\qty{2.0}{kg} \times \const{g} \times \qty{3.0}{m} = \qty{-59}{J}$ on the ball. The gravitational potential energy grows by $\qty{59}{J}$.
 2. $E = kq/r^2 = \qty{8.99e9}{N m^2/C^2} \times \qty{4.0e-9}{C}/(\qty{0.10}{m})^2 = \qty{3.6e3}{N/C}$.
 3. $\int_a^b \mathrm{d}r/r^2 = \left[-1/r\right]_a^b = 1/a - 1/b$. For $a = 1$ and $b = 2$ it is $1 - 1/2 = 0.5$.
 4. $\partial f/\partial x = 2xy$ and $\partial f/\partial y = x^2$.
@@ -14,7 +14,7 @@ title: Solutions
 ::: answer chk:pot-work
 1. Zero. On the circle the distance from the fixed charge does not change, so the force is always perpendicular to the motion. By @eq:pot-work-point the work depends only on the first and the last distance, and they are equal.
 2. Positive, because the charges have the same sign. It falls as they move apart: the electric force of each electron on the other pushes them apart and does positive work.
-3. $U = -ke^2/r = -\qty{8.99e9}{N m^2/C^2} \times (\qty{1.602e-19}{C})^2/\qty{1.0e-10}{m} = \qty{-2.3e-18}{J}$.
+3. $U = -ke^2/r = -\qty{8.99e9}{N m^2/C^2} \times (\const[4]{e})^2/\qty{1.0e-10}{m} = \qty{-2.3e-18}{J}$.
 :::
 
 ::: answer chk:pot-potential
@@ -72,9 +72,9 @@ Do one side first. On the bottom side, $y = -L/2$ and the charge moves along $+x
 
 (b) Each coulomb that goes through the cell gets the energy $\qty{1.5}{J}$, so the energy is $Q\,\Delta V = \qty{9.0e3}{C} \times \qty{1.5}{V} = \qty{1.35e4}{J}$, or $\qty{1.4e4}{J}$.
 
-(c) $N = Q/e = \qty{9.0e3}{C}/\qty{1.602e-19}{C} = 5.6 \times 10^{22}$.
+(c) $N = Q/e = \qty{9.0e3}{C}/\const[4]{e} = 5.6 \times 10^{22}$.
 
-(d) $h = Q\,\Delta V/(mg) = \qty{1.35e4}{J}/(\qty{1.0}{kg} \times \qty{9.81}{m/s^2}) = \qty{1.4e3}{m}$. A small cell holds enough energy to lift a bag of sugar higher than the tallest building on Earth, $\qty{828}{m}$, but it gives the energy out slowly, over many hours.
+(d) $h = Q\,\Delta V/(mg) = \qty{1.35e4}{J}/(\qty{1.0}{kg} \times \const{g}) = \qty{1.4e3}{m}$. A small cell holds enough energy to lift a bag of sugar higher than the tallest building on Earth, $\qty{828}{m}$, but it gives the energy out slowly, over many hours.
 :::
 
 ::: answer exr:pot-xray
@@ -86,7 +86,7 @@ Do one side first. On the bottom side, $y = -L/2$ and the charge moves along $+x
 
 (b) $K/(m_e c^2) = 70/511 = 0.14$.
 
-(c) $v = \sqrt{2K/m_e} = \sqrt{2 \times \qty{1.12e-14}{J}/\qty{9.11e-31}{kg}} = \qty{1.57e8}{m/s}$, or $0.52c$. The formula $K = \tfrac12 mv^2$ holds only when $K$ is small next to $mc^2$. Here $K$ is 14 % of $mc^2$, and the speed is half the speed of light, so the formula is not good enough. Special relativity gives $0.48c$: the simple formula is about 10 % high.
+(c) $v = \sqrt{2K/m_e} = \sqrt{2 \times \qty{1.12e-14}{J}/\const[3]{m_e}} = \qty{1.57e8}{m/s}$, or $0.52c$. The formula $K = \tfrac12 mv^2$ holds only when $K$ is small next to $mc^2$. Here $K$ is 14 % of $mc^2$, and the speed is half the speed of light, so the formula is not good enough. Special relativity gives $0.48c$: the simple formula is about 10 % high.
 :::
 
 ::: answer exr:pot-zero-points
@@ -122,7 +122,7 @@ $$ \frac{\partial V}{\partial x} = -\frac{3kpzx}{r^5} , \qquad \frac{\partial V}
 
 (b) The field is large where the equipotentials crowd together. Near $D$, close to the right charge, the lines are closest. At $B$ they are farther apart, at $A$ farther still, and at $C$ they are far apart. Coulomb's law gives \qty{1.2e5}{N/C}, \qty{6.0e4}{N/C}, \qty{2.8e4}{N/C} and \qty{5.3e3}{N/C}.
 
-(c) The field is perpendicular to the equipotential through $A$ and points toward the lower potential, away from the positive charge just below $A$: almost straight up, about $7^\circ$ to the right of the vertical.
+(c) The field is perpendicular to the equipotential through $A$ and points toward the lower potential, away from the positive charge a short way below $A$. It points almost straight up, about $7^\circ$ to the right of the vertical.
 
 (d) On the axis the line of $\qty{800}{V}$ is about $\qty{0.32}{cm}$ to the left of $B$, and the line of $\qty{400}{V}$ about $\qty{0.34}{cm}$ to the right, $\qty{0.66}{cm}$ apart. So $E \approx \qty{400}{V}/\qty{0.0066}{m} = \qty{6.1e4}{V/m}$, along $+x$. Coulomb's law gives $\qty{6.0e4}{N/C}$ at $B$. A map read by eye gives the field to about 10 %.
 :::
@@ -145,6 +145,6 @@ At the point, $E_x = -(2 \times 5.0 \times 1.0 - 3.0 \times 2.0)\ \mathrm{V/m} =
 (a) By @eq:pot-uniform, $E = \Delta V/d = \qty{500}{V}/\qty{0.020}{m} = \qty{2.5e4}{V/m}$, from the positive plate toward the negative plate.
 
 (b) The field pushes the proton along its motion and does the positive work $e\,\Delta V = \qty{500}{eV} = \qty{8.01e-17}{J}$ on it. So $K = \qty{8.01e-17}{J}$, and
-$$ v = \sqrt{\frac{2K}{m_p}} = \sqrt{\frac{2 \times \qty{8.01e-17}{J}}{\qty{1.673e-27}{kg}}} = \qty{3.1e5}{m/s} . $$
+$$ v = \sqrt{\frac{2K}{m_p}} = \sqrt{\frac{2 \times \qty{8.01e-17}{J}}{\const[4]{m_p}}} = \qty{3.1e5}{m/s} . $$
 (c) After the distance $s$ the potential has fallen by $Es$, and the field has done the work $eEs$ on the proton. The kinetic energy is $\qty{200}{eV}$ where $Es = \qty{200}{V}$, so $s = \qty{200}{V}/\qty{2.5e4}{V/m} = \qty{8.0e-3}{m} = \qty{0.80}{cm}$, two fifths of the way across.
 :::

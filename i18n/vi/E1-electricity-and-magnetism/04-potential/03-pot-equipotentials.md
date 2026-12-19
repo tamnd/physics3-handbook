@@ -1,7 +1,7 @@
 ---
 title: Mặt đẳng thế và gradient
 source: content/E1-electricity-and-magnetism/04-potential/03-pot-equipotentials.md
-source_hash: "87bdadbe"
+source_hash: "5541cec5"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ Một đoạn dịch chỉ theo $x$ cho $E_x = -\partial V/\partial x$, và tư�
 $$ \mathbf{E} = -\nabla V = -\left(\frac{\partial V}{\partial x}, \frac{\partial V}{\partial y}, \frac{\partial V}{\partial z}\right) . $$ {#eq:pot-gradient}
 Vectơ $\nabla V$ là **gradient điện thế**. Nó chỉ theo hướng mà $V$ tăng nhanh nhất, và độ lớn của nó là tốc độ tăng đó. Vậy trên bản đồ của $V$, điện trường chỉ thẳng xuống dốc, và độ lớn của nó là độ dốc của sườn. Trong một chiều, $E_x = -\mathrm{d}V/\mathrm{d}x$: điện trường bằng trừ hệ số góc của đồ thị $V$.
 
-@fig:pot-hill cho thấy điều này trên một bản đồ. Các đường đẳng thế là các đường đồng mức của "ngọn đồi" $V(x, y)$, và các mũi tên $-\nabla V$ cắt chúng theo góc vuông, dài hơn ở chỗ các đường dồn sát nhau.
+@fig:pot-hill cho thấy điều này trên một bản đồ. Các đường đẳng thế là các đường đồng mức của "ngọn đồi" $V(x, y)$, và các mũi tên $-\nabla V$ cắt chúng theo góc vuông, dài hơn ở chỗ các đường dồn sát nhau. @fig:pot-gradient đọc điện trường tại một điểm $P$ trên bản đồ của một lưỡng cực, từ bước $\Delta V$ giữa hai đường và khoảng cách $\Delta s$ giữa chúng.
 
 ::: figure fig:pot-hill {fig=e1-04-hill width=1}
 (a) Một ngọn đồi vẽ thành bản đồ đường đồng mức, với các mũi tên $-\nabla h$, hướng mà nước chảy. (b) Điện thế của hai điện tích $+q$ và $-q$ vẽ thành bản đồ đường đồng mức theo cùng cách, với các mũi tên $\mathbf{E} = -\nabla V$ trên một lưới. Các mũi tên cắt các đường đồng mức theo góc vuông và dài ở chỗ các đường dồn sát nhau.
@@ -74,7 +74,7 @@ Ba điều sau về $\mathbf{E} = -\nabla V$ rất có ích:
 
 ## Điện trường đều
 
-Giữa hai bản phẳng song song rộng, đặt cách nhau $d$, với hiệu điện thế $\Delta V$ giữa chúng, điện trường là đều. Chọn trục $x$ hướng từ bản dương sang bản âm. Khi đó $V$ giảm theo một đường thẳng, $\mathrm{d}V/\mathrm{d}x = -\Delta V/d$, và
+Giữa hai bản phẳng song song rộng, đặt cách nhau $d$, với hiệu điện thế $\Delta V$ giữa chúng, điện trường là đều (@def:efl-uniform-field). Chọn trục $x$ hướng từ bản dương sang bản âm. Khi đó $V$ giảm theo một đường thẳng, $\mathrm{d}V/\mathrm{d}x = -\Delta V/d$, và
 $$ E = \frac{\Delta V}{d} . $$ {#eq:pot-uniform}
 Điện trường hướng từ bản dương sang bản âm, @fig:pot-uniform-field.
 
@@ -89,7 +89,7 @@ Theo @eq:pot-uniform, $E = \qty{9.0}{V}/\qty{0.010}{m} = \qty{900}{V/m}$, hướ
 :::
 
 ::: example ex:pot-saddle (Điện trường suy từ một điện thế cho trước)
-Gần tâm của bốn điện tích, hai điện tích dương trên trục $x$ và hai điện tích âm trên trục $y$, cùng cách tâm một khoảng, điện thế gần đúng bằng $V = a(x^2 - y^2)$ với $a = \qty{200}{V/m^2}$. Tìm điện trường tại điểm $(\qty{0.10}{m}, \qty{0.20}{m})$.
+Xét hai điện tích dương trên trục $x$ và hai điện tích âm trên trục $y$, tất cả cùng cách tâm một khoảng. Gần tâm, điện thế gần đúng bằng $V = a(x^2 - y^2)$ với $a = \qty{200}{V/m^2}$. Tìm điện trường tại điểm $(\qty{0.10}{m}, \qty{0.20}{m})$.
 
 Theo @eq:pot-gradient,
 $$ E_x = -\frac{\partial V}{\partial x} = -2ax , \qquad E_y = -\frac{\partial V}{\partial y} = 2ay . $$

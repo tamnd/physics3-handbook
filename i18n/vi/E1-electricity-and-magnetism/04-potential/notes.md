@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/E1-electricity-and-magnetism/04-potential/notes.md
-source_hash: "de1a831b"
+source_hash: "bcc74ced"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Electronvôn ra đời cùng với các máy gia tốc của vật lí hạt nh�
 
 ## Đi tiếp về đâu
 
-Điện thế là công cụ chính của phần còn lại của tập này. Các mục sau của chương này tìm điện thế của vòng tròn, đĩa và quả cầu, và năng lượng được tích trữ trong một hệ điện tích và trong điện trường. Chương 5 tích trữ điện tích ở một điện áp trong một tụ điện, và Chương 6 dùng một điện áp để tạo ra dòng điện. Điện trường của một lưỡng cực suy ra được từ điện thế của nó chỉ trong hai dòng (@exr:pot-dipole-field), dễ hơn phép cộng vectơ của @sec:efl-dipole. Chương 10 gặp một điện trường không phải là trường thế: một từ trường biến thiên tạo ra một điện trường có công trên một vòng kín khác không, như trong @exr:pot-loop, và khi đó riêng điện thế không còn cho được điện trường. Chương 13 viết các trường của một sóng bằng một thế vô hướng và một thế vectơ cùng nhau.
+Điện thế là công cụ chính của phần còn lại của tập này. Các mục sau của chương này tìm điện thế của vòng tròn, đĩa và quả cầu, và năng lượng được tích trữ trong một hệ điện tích và trong điện trường. Chương 5 tích trữ điện tích ở một điện áp trong một tụ điện, và Chương 6 dùng một điện áp để tạo ra dòng điện. Điện trường của một lưỡng cực suy ra được từ điện thế của nó chỉ trong hai dòng (@exr:pot-dipole-field), dễ hơn phép cộng vectơ của @sec:efl-dipole. Chương 10 gặp một điện trường không phải là trường thế: một từ trường biến thiên tạo ra một điện trường có công trên một vòng kín khác không, như trong @exr:pot-loop. Khi đó điện thế không còn cho được toàn bộ điện trường. Chương 13 viết các trường của một sóng bằng một thế vô hướng và một thế vectơ cùng nhau.
 
 ## Các sách khác
 

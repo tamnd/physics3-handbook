@@ -60,7 +60,7 @@ on the bead. It is negative because the force points away from the ball and the 
 In a nucleus two protons are about $\qty{2.0}{fm}$ apart ($\qty{1}{fm} = \qty{1e-15}{m}$). What is their electric potential energy? If nothing else held them, how fast would they fly apart?
 
 With $e = \const[4]{e}$,
-$$ U = \frac{ke^2}{r} = \frac{\qty{8.99e9}{N m^2/C^2} \times (\qty{1.602e-19}{C})^2}{\qty{2.0e-15}{m}} = \qty{1.15e-13}{J} . $$
+$$ U = \frac{ke^2}{r} = \frac{\qty{8.99e9}{N m^2/C^2} \times (\const[4]{e})^2}{\qty{2.0e-15}{m}} = \qty{1.15e-13}{J} . $$
 For two water molecules in contact the energy of the bond between them is near $\qty{4e-20}{J}$. The energy of the two protons is more than a million times larger. The strong nuclear force, which pulls the protons together at these distances, must be stronger still.
 
 If the protons were released, the energy would become kinetic energy. By symmetry each proton gets half, $\qty{5.8e-14}{J}$, and far apart each has the speed

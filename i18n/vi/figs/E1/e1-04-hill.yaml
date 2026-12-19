@@ -1,4 +1,4 @@
 # The labels of figs/E1/e1-04-hill.py in Vietnamese.
-'(a)~a hill, h(x, y)': '(a)~một ngọn đồi, h(x, y)'
-'(b)~the potential of +q and -q': '(b)~điện thế của +q và -q'
+'(a)~a hill, $h(x, y)$': '(a)~một ngọn đồi, $h(x, y)$'
+'(b)~the potential of $+q$ and $-q$': '(b)~điện thế của $+q$ và $-q$'
 'Two contour maps. The first is a hill with two tops, a high one in the middle and a lower one to the upper left, drawn with dashed contour lines; small arrows on a grid point downhill, across the lines at right angles, and are longest where the lines are close together. The second is the potential of a positive charge on the right and a negative charge on the left, in the same style: the arrows of the field point away from the positive charge and toward the negative one, across the dashed equipotentials.': 'Hai bản đồ đường đồng mức. Bản đồ thứ nhất là một ngọn đồi có hai đỉnh, một đỉnh cao ở giữa và một đỉnh thấp hơn ở phía trên bên trái, vẽ bằng các đường đồng mức nét đứt; các mũi tên nhỏ trên một lưới chỉ xuống dốc, cắt các đường đồng mức theo góc vuông, và dài nhất ở chỗ các đường sát nhau. Bản đồ thứ hai là điện thế của một điện tích dương bên phải và một điện tích âm bên trái, vẽ theo cùng cách: các mũi tên của điện trường hướng ra xa điện tích dương và về phía điện tích âm, cắt ngang các mặt đẳng thế nét đứt.'

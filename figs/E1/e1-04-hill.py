@@ -53,7 +53,7 @@ def hill_map(a, b):
         for pts in ph.contour(hill, BOX, float(lev), n=150):
             a.path(pts, color="muted", width=style.CTRL, dash="dashed")
     arrow_grid(a, lambda x, y: -grad(hill, x, y), GRID_X, GRID_Y, scale=0.42, cap=0.42, least=0.1)
-    a.caption = "a hill, h(x, y)"
+    a.caption = r"a hill, $h(x, y)$"
 
     b.view(*BOX)
     ph.equipotentials(b, CH, [0.0, 0.15, -0.15, 0.3, -0.3, 0.5, -0.5, 0.8, -0.8, 1.3, -1.3], box=BOX, n=180)
@@ -61,4 +61,4 @@ def hill_map(a, b):
                skip=lambda x, y: min(math.hypot(x - 1, y), math.hypot(x + 1, y)) < 0.3)
     ph.charge(b, (1.0, 0.0), 1.0, r=0.15)
     ph.charge(b, (-1.0, 0.0), -1.0, r=0.15)
-    b.caption = "the potential of +q and -q"
+    b.caption = r"the potential of $+q$ and $-q$"
