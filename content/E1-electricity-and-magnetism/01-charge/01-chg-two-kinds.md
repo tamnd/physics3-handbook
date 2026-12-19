@@ -2,7 +2,7 @@
 title: Two kinds of charge
 ---
 
-Take a roll of clear sticky tape. Stick a strip about $15\ \mathrm{cm}$ long on a dry table, and press a second strip on top of it. Pull the pair off the table, then pull the two strips apart fast. Mark the upper strip T and the lower strip B. Make a second T and B pair in the same way, and hang the four strips from the edge of a shelf.
+Take a roll of clear sticky tape. Stick a strip about $\qty{15}{cm}$ long on a dry table, and press a second strip on top of it. Pull the pair off the table, then pull the two strips apart fast. Mark the upper strip T and the lower strip B. Make a second T and B pair in the same way, and hang the four strips from the edge of a shelf.
 
 ::: lab lab:chg-tape (The tape strips) {kind=activity kit=kitchen}
 Bring the two T strips near each other: they swing apart. Two B strips also swing apart. A T strip and a B strip swing together. Then bring your finger near each strip: every strip swings towards it. A strip that you pull from the roll and do not stick to anything first is pulled by your finger, but it does not push or pull the other strips much. Write the results in a three by three table: T, B and finger along each side, with "repel", "attract" or "nothing" in each box.
@@ -26,7 +26,7 @@ The **electric charge** $q$ of a body is the property that causes electric force
 
 Which kind is positive is a choice. Franklin's choice was that glass rubbed with silk is positive. With that choice, a rubber balloon rubbed on hair becomes negative, and the electron, found more than a century later, has a negative charge. The choice is a little unlucky, because the charge that moves in a metal wire is the negative charge of electrons. It is too late to change it, and nothing in physics depends on it.
 
-The coulomb is a large charge for a rubbed object. A balloon rubbed on hair carries a few tenths of a microcoulomb, about $3 \times 10^{-7}\ \mathrm{C}$, as you measure in @sec:chg-balloon-lab. Since 2019 the SI defines the coulomb through the elementary charge of @sec:chg-conservation.
+The coulomb is a large charge for a rubbed object. A balloon rubbed on hair carries a few tenths of a microcoulomb, about $\qty{3e-7}{C}$, as you measure in @sec:chg-balloon-lab. Since 2019 the SI defines the coulomb through the elementary charge of @sec:chg-conservation.
 
 ## The triboelectric series
 

@@ -27,19 +27,20 @@ Superposition. The force $\mathbf{F}_1$ from the positive $q_1$ pushes $q$ away,
 To use @eq:chg-superposition, follow four steps. Draw the charges and pick axes. Draw each force on $q$ as an arrow, with the direction from the signs. Compute the size of each force with @eq:chg-coulomb-magnitude. Then add the components. The examples below each follow these steps, with a vector diagram for each force.
 
 ::: example ex:chg-right-angle (Two forces at a right angle)
-A charge $q_1 = +2.0\ \mu\mathrm{C}$ is at the origin. A charge $q_2 = -3.0\ \mu\mathrm{C}$ is at $x = 0.30\ \mathrm{m}$ on the $x$ axis, and $q_3 = +5.0\ \mu\mathrm{C}$ is at $y = 0.40\ \mathrm{m}$ on the $y$ axis. Find the force on $q_1$.
+A charge $q_1 = +\qty{2.0}{µC}$ is at the origin. A charge $q_2 = \qty{-3.0}{µC}$ is at $x = \qty{0.30}{m}$ on the $x$ axis, and $q_3 = +\qty{5.0}{µC}$ is at $y = \qty{0.40}{m}$ on the $y$ axis. Find the force on $q_1$.
 
 The charge $q_2$ has the opposite sign, so it pulls $q_1$ towards it, in the $+x$ direction. The charge $q_3$ has the same sign, so it pushes $q_1$ away, in the $-y$ direction, @fig:chg-right-angle. The sizes are
 
 $$
-F_2 = k\frac{|q_1 q_2|}{r^2} = 8.99 \times 10^{9}\ \mathrm{N\,m^2/C^2} \times \frac{(2.0 \times 10^{-6}\ \mathrm{C})(3.0 \times 10^{-6}\ \mathrm{C})}{(0.30\ \mathrm{m})^2} = 0.60\ \mathrm{N},
+F_2 = k\frac{|q_1 q_2|}{r^2} = \qty{8.99e9}{N m^2/C^2} \times \frac{(\qty{2.0e-6}{C})(\qty{3.0e-6}{C})}{(\qty{0.30}{m})^2} = \qty{0.60}{N},
 $$
 
 $$
-F_3 = 8.99 \times 10^{9}\ \mathrm{N\,m^2/C^2} \times \frac{(2.0 \times 10^{-6}\ \mathrm{C})(5.0 \times 10^{-6}\ \mathrm{C})}{(0.40\ \mathrm{m})^2} = 0.56\ \mathrm{N}.
+F_3 = \qty{8.99e9}{N m^2/C^2} \times \frac{(\qty{2.0e-6}{C})(\qty{5.0e-6}{C})}{(\qty{0.40}{m})^2} = \qty{0.56}{N}.
 $$
 
-So $\mathbf{F} = (0.60\ \mathrm{N}, -0.56\ \mathrm{N})$. Its size is $\sqrt{0.60^2 + 0.56^2} \ \mathrm{N} = 0.82\ \mathrm{N}$, and it points $\arctan(0.56/0.60) = 43^\circ$ below the $+x$ axis.
+<!-- phb:allow N001 the force is a vector in components, and phb reads only one number -->
+So $\mathbf{F} = (\qty{0.60}{N}, -\qty{0.56}{N})$. Its size is $\sqrt{0.60^2 + 0.56^2} \ \mathrm{N} = \qty{0.82}{N}$, and it points $\arctan(0.56/0.60) = 43^\circ$ below the $+x$ axis.
 :::
 
 ::: figure fig:chg-right-angle {fig=e1-01-right-angle width=1 alt="Axes with q1 at the origin, q2 negative on the x axis at 0.30 m and q3 positive on the y axis at 0.40 m. On q1, F2 of 0.60 N points along plus x and F3 of 0.56 N points along minus y. Their sum F of 0.82 N points 43 degrees below the x axis, with a dashed rectangle."}
@@ -49,7 +50,8 @@ The vector diagram of @ex:chg-right-angle. The two forces on $q_1$ are at a righ
 ## Equilibrium on a line
 
 ::: example ex:chg-line-equilibrium (The point of no force)
-A charge $q_1 = +4.0\ \mu\mathrm{C}$ is at $x = 0$ and a charge $q_2 = +1.0\ \mu\mathrm{C}$ is at $x = d = 0.30\ \mathrm{m}$. Where on the $x$ axis does a third charge $q$ feel no force?
+<!-- phb:allow N001 d is the name of the distance that the sentence gives, not a result -->
+A charge $q_1 = +\qty{4.0}{µC}$ is at $x = 0$ and a charge $q_2 = +\qty{1.0}{µC}$ is at $x = d = \qty{0.30}{m}$. Where on the $x$ axis does a third charge $q$ feel no force?
 
 Outside the two charges, both forces on $q$ point the same way, so they cannot cancel. Between them, the two forces point in opposite directions, @fig:chg-line-equilibrium. At a point $x$ between them, they cancel when
 
@@ -59,15 +61,16 @@ $$
 
 The charge $q$ and the constant $k$ cancel, so the answer does not depend on the third charge. Take the square root of both sides: $\sqrt{q_1}\,(d - x) = \sqrt{q_2}\,x$, so
 
+<!-- phb:allow U003 d is the distance between the charges, not a differential -->
 $$
 x = \frac{d}{1 + \sqrt{q_2/q_1}}.
 $$ {#eq:chg-line-equilibrium}
 
-Here $\sqrt{q_2/q_1} = 1/2$, and $x = (0.30\ \mathrm{m})/(3/2) = 0.20\ \mathrm{m}$. The point is nearer to the smaller charge, as it must be: the weaker charge needs a shorter distance to match the stronger one.
+Here $\sqrt{q_2/q_1} = 1/2$, and $x = (\qty{0.30}{m})/(3/2) = \qty{0.20}{m}$. The point is nearer to the smaller charge, as it must be: the weaker charge needs a shorter distance to match the stronger one.
 :::
 
 ::: figure fig:chg-line-equilibrium {fig=e1-01-line-equilibrium width=1 alt="Upper panel: q1 of 4 microcoulombs at x equal 0 and q2 of 1 microcoulomb at x equal 0.30 m, with a small positive test charge at 0.20 m where two equal and opposite arrows meet. Lower panel: the x component of the force on a positive test charge of 1 microcoulomb against x from 0.03 to 0.27 m. The curve falls from large positive values, crosses zero at x equal 0.20 m, and goes to large negative values near q2."}
-(a) The charges of @ex:chg-line-equilibrium and the point of no force. (b) The $x$ component of the force on a test charge of $1\ \mu\mathrm{C}$ between them. It crosses zero at $x = 0.20\ \mathrm{m}$.
+(a) The charges of @ex:chg-line-equilibrium and the point of no force. (b) The $x$ component of the force on a test charge of $\qty{1}{µC}$ between them. It crosses zero at $x = \qty{0.20}{m}$.
 :::
 
 Is the balance stable? For a positive $q$, move it a little towards $q_2$: the push of $q_2$ grows and the push of $q_1$ shrinks, so $q$ is pushed back. Along the line the balance is stable, as the falling curve of @fig:chg-line-equilibrium shows. But move $q$ a little off the line, and both pushes get a part away from the line: the balance is not stable in that direction.
@@ -75,18 +78,20 @@ Is the balance stable? For a positive $q$, move it a little towards $q_2$: the p
 ## Symmetry
 
 ::: example ex:chg-square (Four charges on a square)
-Four equal charges $q = +1.0\ \mu\mathrm{C}$ sit at the corners of a square with side $a = 0.10\ \mathrm{m}$. Find the force on one of them.
+Four equal charges $q = +\qty{1.0}{µC}$ sit at the corners of a square with side $a = \qty{0.10}{m}$. Find the force on one of them.
 
 Take the charge at the corner $(a, a)$, with the others at $(0, 0)$, $(a, 0)$ and $(0, a)$, @fig:chg-square. The two neighbours push along the sides, each with
 
+<!-- phb:allow N001 k is the Coulomb constant of the section, 8.99e9 N m^2/C^2, and q and a have their values in the example statement -->
 $$
-F_\mathrm{s} = k\frac{q^2}{a^2} = 0.899\ \mathrm{N}.
+F_\mathrm{s} = k\frac{q^2}{a^2} = \qty{0.899}{N}.
 $$
 
-The charge across the diagonal is at distance $\sqrt{2}\,a$, and pushes along the diagonal with $F_\mathrm{d} = k q^2 / (2a^2) = 0.449\ \mathrm{N}$. By symmetry the net force points along the diagonal, away from the centre. The two side forces each give $F_\mathrm{s}/\sqrt{2}$ along it, so
+<!-- phb:allow N001 k is the Coulomb constant of the section, 8.99e9 N m^2/C^2, and q and a have their values in the example statement -->
+The charge across the diagonal is at distance $\sqrt{2}\,a$, and pushes along the diagonal with $F_\mathrm{d} = k q^2 / (2a^2) = \qty{0.449}{N}$. By symmetry the net force points along the diagonal, away from the centre. The two side forces each give $F_\mathrm{s}/\sqrt{2}$ along it, so
 
 $$
-F = \sqrt{2}\, F_\mathrm{s} + F_\mathrm{d} = \left( \sqrt{2} + \frac{1}{2} \right) k \frac{q^2}{a^2} = 1.72\ \mathrm{N}.
+F = \sqrt{2}\, F_\mathrm{s} + F_\mathrm{d} = \left( \sqrt{2} + \frac{1}{2} \right) k \frac{q^2}{a^2} = \qty{1.72}{N}.
 $$
 :::
 
@@ -113,7 +118,7 @@ At the centre, $z = 0$, the force is zero. Far away, for $z \gg R$, $F_z \approx
 :::
 
 ::: check chk:chg-superposition
-1. In @ex:chg-right-angle, the charge $q_3$ is replaced by $-5.0\ \mu\mathrm{C}$. Which component of the force changes, and how?
+1. In @ex:chg-right-angle, the charge $q_3$ is replaced by $\qty{-5.0}{µC}$. Which component of the force changes, and how?
 2. In @ex:chg-line-equilibrium, both charges are made ten times larger. Where is the point of no force now?
 3. In @ex:chg-square, what is the net force on a fifth charge at the centre of the square?
 :::

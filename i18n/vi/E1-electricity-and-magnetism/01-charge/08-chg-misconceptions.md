@@ -1,7 +1,7 @@
 ---
 title: Quan niệm sai
 source: content/E1-electricity-and-magnetism/01-charge/08-chg-misconceptions.md
-source_hash: "9e179ea3"
+source_hash: "f620c8d1"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Cọ xát chuyển electron từ bề mặt này sang bề mặt kia. Sau khi b�
 :::
 
 ::: misconception mis:chg-neutral-no-charge (Một vật trung hoà không có điện tích)
-Một vật trung hoà có lượng điện tích dương và âm bằng nhau, khoảng $1{,}3 \times 10^{7}\ \mathrm{C}$ mỗi loại trong một cốc nước (@est:chg-water-charge trong @sec:chg-conservation). Nó trung hoà vì hai loại triệt tiêu nhau, chứ không phải vì không có điện tích. Đó là lí do một vật tích điện có thể đẩy các điện tích của một vật trung hoà tách ra, @fig:chg-neutral-not-empty.
+Một vật trung hoà có lượng điện tích dương và âm bằng nhau, khoảng $\qty{1.3e7}{C}$ mỗi loại trong một cốc nước (@est:chg-water-charge trong @sec:chg-conservation). Nó trung hoà vì hai loại triệt tiêu nhau, chứ không phải vì không có điện tích. Đó là lí do một vật tích điện có thể đẩy các điện tích của một vật trung hoà tách ra, @fig:chg-neutral-not-empty.
 :::
 
 ::: figure fig:chg-neutral-not-empty {fig=e1-01-neutral-not-empty width=1 alt="Three boxes of the same size, each filled with many plus and minus signs. The first, labelled neutral, has 24 plus signs and 24 minus signs. The second, labelled negative, has 24 plus signs and 27 minus signs. The third, labelled positive, has 24 plus signs and 21 minus signs."}
@@ -42,5 +42,5 @@ Nối đất có tác dụng theo cả hai chiều. (a) Một thanh âm đẩy e
 
 ::: check chk:chg-misconceptions
 1. Một quả cầu treo bị một thanh mang điện dương hút. Bạn có thể kết luận quả cầu mang điện âm không? Phép thử nào sẽ cho biết?
-2. Một quả bóng bay có điện tích $-0{,}3\ \mu\mathrm{C}$ treo gần một quả bóng có điện tích $-0{,}1\ \mu\mathrm{C}$. Quả nào chịu lực lớn hơn?
+2. Một quả bóng bay có điện tích $\qty{-0.3}{µC}$ treo gần một quả bóng có điện tích $\qty{-0.1}{µC}$. Quả nào chịu lực lớn hơn?
 :::

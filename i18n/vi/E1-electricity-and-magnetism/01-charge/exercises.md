@@ -1,13 +1,13 @@
 ---
 title: Bài tập
 source: content/E1-electricity-and-magnetism/01-charge/exercises.md
-source_hash: "afd78ea2"
+source_hash: "50a1c7cd"
 translator: agent
 reviewed_by: ""
 ---
 
 ::: exercise exr:chg-electron-count {level=1 kind=computation}
-Một thanh nhựa có điện tích $-1{,}0\ \mu\mathrm{C}$. Nó mang bao nhiêu electron thừa, và tổng khối lượng của các electron đó là bao nhiêu? Dùng $m_\mathrm{e} = 9{,}109 \times 10^{-31}\ \mathrm{kg}$.
+Một thanh nhựa có điện tích $\qty{-1.0}{µC}$. Nó mang bao nhiêu electron thừa, và tổng khối lượng của các electron đó là bao nhiêu? Dùng $m_\mathrm{e} = \const[4]{m_e}$.
 :::
 
 ::: exercise exr:chg-tape-predict {level=1 kind=context}
@@ -19,7 +19,7 @@ Dải X đẩy T. Nó làm gì khi ở gần B và gần một ngón tay?
 :::
 
 ::: exercise exr:chg-one-microcoulomb {level=1 kind=computation}
-Hai quả cầu nhỏ, mỗi quả mang $+1{,}0\ \mu\mathrm{C}$, đặt cách nhau $1{,}0\ \mathrm{m}$. Tìm lực giữa chúng, và so sánh với trọng lượng của một vật khối lượng $1\ \mathrm{g}$.
+Hai quả cầu nhỏ, mỗi quả mang $+\qty{1.0}{µC}$, đặt cách nhau $\qty{1.0}{m}$. Tìm lực giữa chúng, và so sánh với trọng lượng của một vật khối lượng $\qty{1}{g}$.
 :::
 
 ::: exercise exr:chg-coulomb-products {level=1 kind=data}
@@ -35,7 +35,7 @@ Một điện nghiệm tích điện dương trước (a) và sau (b) khi một 
 :::
 
 ::: exercise exr:chg-triangle {level=2 kind=computation}
-Các điện tích $q_1 = q_2 = +2{,}0\ \mu\mathrm{C}$ đặt tại hai đỉnh của một tam giác đều cạnh $0{,}10\ \mathrm{m}$, và $q_3 = -2{,}0\ \mu\mathrm{C}$ đặt tại đỉnh thứ ba, @fig:chg-exr-triangle. Vẽ giản đồ vectơ và tìm lực tác dụng lên $q_3$ và lực tác dụng lên $q_1$.
+Các điện tích $q_1 = q_2 = +\qty{2.0}{µC}$ đặt tại hai đỉnh của một tam giác đều cạnh $\qty{0.10}{m}$, và $q_3 = \qty{-2.0}{µC}$ đặt tại đỉnh thứ ba, @fig:chg-exr-triangle. Vẽ giản đồ vectơ và tìm lực tác dụng lên $q_3$ và lực tác dụng lên $q_1$.
 :::
 
 ::: figure fig:chg-exr-triangle {fig=e1-01-exr-triangle width=1 alt="An equilateral triangle with side 0.10 m. Two positive charges q1 and q2 of 2.0 microcoulombs are at the base corners, and a negative charge q3 of minus 2.0 microcoulombs is at the top corner."}
@@ -43,7 +43,7 @@ Ba điện tích trên một tam giác đều.
 :::
 
 ::: exercise exr:chg-pith-balls {level=2 kind=computation}
-Hai quả cầu bấc giống nhau, khối lượng $0{,}20\ \mathrm{g}$, treo vào cùng một điểm bằng hai sợi chỉ dài $0{,}30\ \mathrm{m}$. Sau khi chạm vào một thanh tích điện, chúng chia đều điện tích cho nhau, và mỗi sợi chỉ hợp với phương thẳng đứng một góc $10^\circ$, @fig:chg-exr-pith. Vẽ giản đồ lực của một quả cầu và tìm điện tích của mỗi quả cầu.
+Hai quả cầu bấc giống nhau, khối lượng $\qty{0.20}{g}$, treo vào cùng một điểm bằng hai sợi chỉ dài $\qty{0.30}{m}$. Sau khi chạm vào một thanh tích điện, chúng chia đều điện tích cho nhau, và mỗi sợi chỉ hợp với phương thẳng đứng một góc $10^\circ$, @fig:chg-exr-pith. Vẽ giản đồ lực của một quả cầu và tìm điện tích của mỗi quả cầu.
 :::
 
 ::: figure fig:chg-exr-pith {fig=e1-01-exr-pith width=1 alt="Two small balls hang from one point on threads of length 0.30 m. Each thread makes an angle of 10 degrees with the vertical."}
@@ -55,15 +55,15 @@ Một điện tích $+q$ đặt tại $x = 0$ và một điện tích $-4q$ đ�
 :::
 
 ::: exercise exr:chg-drop-units {level=2 kind=data}
-Với giọt 46, thời gian rơi trung bình của Millikan là $t_\mathrm{g} = 25{,}909\ \mathrm{s}$. Năm trong số các thời gian đi lên là $38{,}604\ \mathrm{s}$, $53{,}450\ \mathrm{s}$, $24{,}906\ \mathrm{s}$, $226{,}600\ \mathrm{s}$ và $16{,}216\ \mathrm{s}$. Tính $1/t_\mathrm{g} + 1/t_\mathrm{F}$ cho mỗi thời gian. Chia mỗi giá trị cho giá trị nhỏ nhất, và chứng tỏ rằng các tỉ số gần bằng tỉ số của các số nguyên. Tìm số nguyên $n$ của mỗi giá trị, và đơn vị của @xp:chg-drop46.
+Với giọt 46, thời gian rơi trung bình của Millikan là $t_\mathrm{g} = \qty{25.909}{s}$. Năm trong số các thời gian đi lên là $\qty{38.604}{s}$, $\qty{53.450}{s}$, $\qty{24.906}{s}$, $\qty{226.600}{s}$ và $\qty{16.216}{s}$. Tính $1/t_\mathrm{g} + 1/t_\mathrm{F}$ cho mỗi thời gian. Chia mỗi giá trị cho giá trị nhỏ nhất, và chứng tỏ rằng các tỉ số gần bằng tỉ số của các số nguyên. Tìm số nguyên $n$ của mỗi giá trị, và đơn vị của @xp:chg-drop46.
 :::
 
 ::: exercise exr:chg-people {level=2 kind=estimation}
-Hai người, mỗi người khối lượng $70\ \mathrm{kg}$, đứng cách nhau $1\ \mathrm{m}$. Mỗi người có số electron nhiều hơn số proton một phần trăm. Ước lượng lực giữa họ, và so sánh với trọng lượng của một người. Coi cơ thể người là nước, cứ $18\ \mathrm{g}$ có 10 electron.
+Hai người, mỗi người khối lượng $\qty{70}{kg}$, đứng cách nhau $\qty{1}{m}$. Mỗi người có số electron nhiều hơn số proton một phần trăm. Ước lượng lực giữa họ, và so sánh với trọng lượng của một người. Coi cơ thể người là nước, cứ $\qty{18}{g}$ có 10 electron.
 :::
 
 ::: exercise exr:chg-square-alternating {level=2 kind=computation}
-Các điện tích $+q$, $-q$, $+q$ và $-q$ lần lượt đặt tại các đỉnh của một hình vuông cạnh $a = 0{,}10\ \mathrm{m}$, với $q = 1{,}0\ \mu\mathrm{C}$, @fig:chg-exr-square. Vẽ các lực tác dụng lên một điện tích và tìm hợp lực.
+Các điện tích $+q$, $-q$, $+q$ và $-q$ lần lượt đặt tại các đỉnh của một hình vuông cạnh $a = \qty{0.10}{m}$, với $q = \qty{1.0}{µC}$, @fig:chg-exr-square. Vẽ các lực tác dụng lên một điện tích và tìm hợp lực.
 :::
 
 ::: figure fig:chg-exr-square {fig=e1-01-exr-square width=1 alt="A square with side 0.10 m. Its corners carry plus q, minus q, plus q and minus q in turn, so that each charge has neighbours of the opposite sign."}
@@ -71,11 +71,11 @@ Các điện tích đan dấu trên một hình vuông.
 :::
 
 ::: exercise exr:chg-balloon-trials {level=2 kind=data}
-Năm lần làm @lab:chg-balloon, với $m = 3{,}0\ \mathrm{g}$ và $L = 1{,}00\ \mathrm{m}$, cho các khoảng cách $d$ ở @fig:chg-exr-balloon: $0{,}36$, $0{,}41$, $0{,}38$, $0{,}44$ và $0{,}39\ \mathrm{m}$. Nếu bạn đã làm thí nghiệm, hãy dùng số đo của chính bạn. Dùng @eq:chg-balloon-charge để tìm $q$ cho mỗi lần đo, rồi tìm giá trị trung bình và độ lệch chuẩn của năm giá trị. Độ phân tán lớn hơn hay nhỏ hơn 4 phần trăm do sai số khi đọc? Điều đó cho bạn biết gì về việc cọ xát?
+Năm lần làm @lab:chg-balloon, với $m = \qty{3.0}{g}$ và $L = \qty{1.00}{m}$, cho các khoảng cách $d$ ở @fig:chg-exr-balloon: $0{,}36$, $0{,}41$, $0{,}38$, $0{,}44$ và $\qty{0.39}{m}$. Nếu bạn đã làm thí nghiệm, hãy dùng số đo của chính bạn. Dùng @eq:chg-balloon-charge để tìm $q$ cho mỗi lần đo, rồi tìm giá trị trung bình và độ lệch chuẩn của năm giá trị. Độ phân tán lớn hơn hay nhỏ hơn 4 phần trăm do sai số khi đọc? Điều đó cho bạn biết gì về việc cọ xát?
 :::
 
 ::: figure fig:chg-exr-balloon {fig=e1-01-exr-balloon width=1 alt="A plot of the five measured distances d between the centres of the balloons, one row for each trial, with error bars of 1 cm. The values are 0.36, 0.41, 0.38, 0.44 and 0.39 metres."}
-Khoảng cách giữa tâm hai quả bóng trong năm lần đo, với sai số đọc $1\ \mathrm{cm}$.
+Khoảng cách giữa tâm hai quả bóng trong năm lần đo, với sai số đọc $\qty{1}{cm}$.
 :::
 
 ::: exercise exr:chg-humid-day {level=2 kind=context}
@@ -83,7 +83,7 @@ Một quả bóng bay dính vào tường cả tiếng đồng hồ vào một n
 :::
 
 ::: exercise exr:chg-hydrogen-speed {level=2 kind=computation}
-Trong một mô hình đơn giản của nguyên tử hiđrô, electron chuyển động trên một đường tròn bán kính $a_0 = 5{,}29 \times 10^{-11}\ \mathrm{m}$ quanh proton, và lực hút Coulomb đóng vai trò lực hướng tâm. Tìm tốc độ của electron. Tốc độ đó bằng bao nhiêu phần tốc độ ánh sáng?
+Trong một mô hình đơn giản của nguyên tử hiđrô, electron chuyển động trên một đường tròn bán kính $a_0 = \const[3]{a_0}$ quanh proton, và lực hút Coulomb đóng vai trò lực hướng tâm. Tìm tốc độ của electron. Tốc độ đó bằng bao nhiêu phần tốc độ ánh sáng?
 :::
 
 ::: exercise exr:chg-ring-max {level=3 kind=derivation}
@@ -99,7 +99,7 @@ Ba điện tích trên một đường thẳng. Giá trị $Q$ nào làm cả ba
 :::
 
 ::: exercise exr:chg-balloon-limit {level=3 kind=estimation}
-Dùng sự đánh thủng không khí ở @sec:chg-balloon-lab. Ước lượng điện tích lớn nhất mà một quả bóng bay bán kính $12\ \mathrm{cm}$ có thể giữ. Nếu hai quả bóng như vậy, mỗi quả khối lượng $3{,}0\ \mathrm{g}$, mang điện tích này và cách nhau $0{,}40\ \mathrm{m}$, thì lực đẩy giữa chúng so với trọng lượng của chúng thế nào? Bạn sẽ thấy gì trong phòng thí nghiệm?
+Dùng sự đánh thủng không khí ở @sec:chg-balloon-lab. Ước lượng điện tích lớn nhất mà một quả bóng bay bán kính $\qty{12}{cm}$ có thể giữ. Nếu hai quả bóng như vậy, mỗi quả khối lượng $\qty{3.0}{g}$, mang điện tích này và cách nhau $\qty{0.40}{m}$, thì lực đẩy giữa chúng so với trọng lượng của chúng thế nào? Bạn sẽ thấy gì trong phòng thí nghiệm?
 :::
 
 ::: exercise exr:chg-coulomb-leak {level=3 kind=data}
@@ -107,7 +107,7 @@ Trong lần đo thứ ba của Coulomb, góc xoắn là $575{,}5^\circ$. (a) N�
 :::
 
 ::: exercise exr:chg-viscosity {level=3 kind=data}
-Giá trị cuối cùng của Millikan là $e = 1{,}592 \times 10^{-19}\ \mathrm{C}$, với độ nhớt của không khí $\eta = 1{,}824 \times 10^{-5}\ \mathrm{Pa\,s}$. Dùng $e \propto \eta^{3/2}$ từ @sec:chg-conservation, tìm giá trị của $\eta$ cho ra giá trị SI của $e$. Giá trị đó khác giá trị của Millikan bao nhiêu phần trăm? Vì sao độ phân tán của 58 giọt không cho thấy sai số này?
+Giá trị cuối cùng của Millikan là $e = \qty{1.592e-19}{C}$, với độ nhớt của không khí $\eta = \qty{1.824e-5}{Pa s}$. Dùng $e \propto \eta^{3/2}$ từ @sec:chg-conservation, tìm giá trị của $\eta$ cho ra giá trị SI của $e$. Giá trị đó khác giá trị của Millikan bao nhiêu phần trăm? Vì sao độ phân tán của 58 giọt không cho thấy sai số này?
 :::
 
 ## Thảo luận

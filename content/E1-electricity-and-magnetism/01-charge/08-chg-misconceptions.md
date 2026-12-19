@@ -9,7 +9,7 @@ Rubbing moves electrons from one surface to the other. After you rub a balloon o
 :::
 
 ::: misconception mis:chg-neutral-no-charge (A neutral body has no charge)
-A neutral body has equal amounts of positive and negative charge, about $1.3 \times 10^{7}\ \mathrm{C}$ of each in a glass of water (@est:chg-water-charge in @sec:chg-conservation). It is neutral because the two cancel, not because the charges are absent. That is why a charged body can push the charges of a neutral body apart, @fig:chg-neutral-not-empty.
+A neutral body has equal amounts of positive and negative charge, about $\qty{1.3e7}{C}$ of each in a glass of water (@est:chg-water-charge in @sec:chg-conservation). It is neutral because the two cancel, not because the charges are absent. That is why a charged body can push the charges of a neutral body apart, @fig:chg-neutral-not-empty.
 :::
 
 ::: figure fig:chg-neutral-not-empty {fig=e1-01-neutral-not-empty width=1 alt="Three boxes of the same size, each filled with many plus and minus signs. The first, labelled neutral, has 24 plus signs and 24 minus signs. The second, labelled negative, has 24 plus signs and 27 minus signs. The third, labelled positive, has 24 plus signs and 21 minus signs."}
@@ -38,5 +38,5 @@ Grounding works both ways. (a) A negative rod pushes electrons from the sphere i
 
 ::: check chk:chg-misconceptions
 1. A hanging ball is attracted by a positive rod. Can you conclude that the ball is negative? What test would tell?
-2. A balloon with $-0.3\ \mu\mathrm{C}$ hangs near a balloon with $-0.1\ \mu\mathrm{C}$. Which one feels the larger force?
+2. A balloon with $\qty{-0.3}{µC}$ hangs near a balloon with $\qty{-0.1}{µC}$. Which one feels the larger force?
 :::

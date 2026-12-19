@@ -39,10 +39,10 @@ This is **Coulomb's law**. A point charge is a charged body whose size is small 
 The number $k$ is the **Coulomb constant**. In SI units it is written as
 
 $$
-k = \frac{1}{4\pi\varepsilon_0} = 8.99 \times 10^{9}\ \mathrm{N\,m^2/C^2},
+k = \frac{1}{4\pi\varepsilon_0} = \qty{8.99e9}{N m^2/C^2},
 $$ {#eq:chg-coulomb-constant}
 
-where $\varepsilon_0 = 8.854 \times 10^{-12}\ \mathrm{F/m}$ is the **vacuum permittivity**. The $4\pi$ looks strange here, but it makes later laws simpler: Gauss's law in Chapter 3 has no $4\pi$. Before 2019 the value of $\varepsilon_0$ was exact by definition. Since 2019 the SI fixes $e$ instead, and $\varepsilon_0$ is measured, with a relative uncertainty below $10^{-9}$ [@mohr2025].
+where $\varepsilon_0 = \const[4]{epsilon_0}$ is the **vacuum permittivity**. The $4\pi$ looks strange here, but it makes later laws simpler: Gauss's law in Chapter 3 has no $4\pi$. Before 2019 the value of $\varepsilon_0$ was exact by definition. Since 2019 the SI fixes $e$ instead, and $\varepsilon_0$ is measured, with a relative uncertainty below $10^{-9}$ [@mohr2025].
 
 ## The vector form
 
@@ -69,15 +69,15 @@ $$ {#eq:chg-third-law}
 The two forces are equal in size and opposite in direction, as Newton's third law asks. A large charge and a small charge push each other with forces of the same size.
 
 ::: example ex:chg-bead (A bead that floats)
-A small charged ball with $Q = 50\ \mathrm{nC}$ is fixed on an insulating stand. A light plastic bead with charge $q = 2.0\ \mathrm{nC}$ floats at rest $5.0\ \mathrm{cm}$ straight above it. What is the mass of the bead?
+A small charged ball with $Q = \qty{50}{nC}$ is fixed on an insulating stand. A light plastic bead with charge $q = \qty{2.0}{nC}$ floats at rest $\qty{5.0}{cm}$ straight above it. What is the mass of the bead?
 
 The bead is at rest, so the forces on it add to zero, @fig:chg-bead. Gravity pulls down with $mg$. The ball repels the bead, both charges are positive, so the Coulomb force points straight up:
 
 $$
-F = k\frac{qQ}{r^2} = 8.99 \times 10^{9}\ \mathrm{N\,m^2/C^2} \times \frac{(2.0 \times 10^{-9}\ \mathrm{C})(5.0 \times 10^{-8}\ \mathrm{C})}{(0.050\ \mathrm{m})^2} = 3.6 \times 10^{-4}\ \mathrm{N}.
+F = k\frac{qQ}{r^2} = \qty{8.99e9}{N m^2/C^2} \times \frac{(\qty{2.0e-9}{C})(\qty{5.0e-8}{C})}{(\qty{0.050}{m})^2} = \qty{3.6e-4}{N}.
 $$
 
-Then $m = F/g = (3.6 \times 10^{-4}\ \mathrm{N}) / (9.8\ \mathrm{m/s^2}) = 3.7 \times 10^{-5}\ \mathrm{kg}$, or $37\ \mathrm{mg}$, a bead of a few millimetres. This balance is not stable: push the bead a little sideways, and the push of the ball has a sideways part that moves it further away. Chapter 3 shows that no arrangement of fixed charges can hold a charge in stable rest.
+Then $m = F/g = (\qty{3.6e-4}{N}) / (\qty{9.8}{m/s^2}) = \qty{3.7e-5}{kg}$, or $\qty{37}{mg}$, a bead of a few millimetres. This balance is not stable: push the bead a little sideways, and the push of the ball has a sideways part that moves it further away. Chapter 3 shows that no arrangement of fixed charges can hold a charge in stable rest.
 :::
 
 ::: figure fig:chg-bead {fig=e1-01-bead width=1 alt="A small fixed ball with charge Q at the bottom and a bead with charge q 5 cm above it. On the bead, the Coulomb force F points up and the weight mg points down, with equal lengths."}
@@ -97,7 +97,8 @@ $$
 \frac{F_\mathrm{e}}{F_\mathrm{g}} = \frac{k e^2 / r^2}{G m_\mathrm{p}^2 / r^2} = \frac{k e^2}{G m_\mathrm{p}^2} = 1.24 \times 10^{36},
 $$
 
-with $e = 1.602176634 \times 10^{-19}\ \mathrm{C}$, $G = 6.674 \times 10^{-11}\ \mathrm{m^3\,kg^{-1}\,s^{-2}}$ and $m_\mathrm{p} = 1.673 \times 10^{-27}\ \mathrm{kg}$. In hydrogen the electron and the proton are about one Bohr radius, $a_0 = 5.29 \times 10^{-11}\ \mathrm{m}$, apart, and their electric attraction is $k e^2 / a_0^2 = 8.2 \times 10^{-8}\ \mathrm{N}$. That is small for us, but it gives the electron an acceleration of about $9 \times 10^{22}\ \mathrm{m/s^2}$, near $10^{22}$ times $g$. @fig:chg-electric-gravity compares the ratio for two protons with the ratio for two electrons.
+<!-- phb:allow N001 k is the Coulomb constant of the section, 8.99e9 N m^2/C^2, and e has its value in the same sentence -->
+with $e = \const[full]{e}$, $G = \const[4]{G}$ and $m_\mathrm{p} = \const[4]{m_p}$. In hydrogen the electron and the proton are about one Bohr radius, $a_0 = \const[3]{a_0}$, apart, and their electric attraction is $k e^2 / a_0^2 = \qty{8.2e-8}{N}$. That is small for us, but it gives the electron an acceleration of about $\qty{9e22}{m/s^2}$, near $10^{22}$ times $g$. @fig:chg-electric-gravity compares the ratio for two protons with the ratio for two electrons.
 :::
 
 ::: figure fig:chg-electric-gravity {fig=e1-01-electric-gravity width=1 alt="A horizontal log scale of force ratios from 1 to 10 to the 40. A long bar for two protons reaches 1.24 times 10 to the 36. A longer bar for two electrons reaches 4.2 times 10 to the 42, beyond the scale end with an arrow. Markers for scale show 10 to the 9 and 10 to the 18."}
@@ -107,19 +108,19 @@ The ratio of the electric force to the gravitational force, on a log scale. For 
 If electricity is so much stronger, why does gravity hold the planets in their orbits? Because matter is neutral to the precision of @sec:chg-conservation. The positive and negative charges of a planet cancel, and their electric forces on another planet cancel too. Gravity has only one sign of mass, so nothing cancels it, and it adds up over every atom.
 
 ::: estimate est:chg-two-glasses (Two glasses of water)
-Take the glass of water of @est:chg-water-charge, with $1.3 \times 10^{7}\ \mathrm{C}$ of electrons. Remove one percent of the electrons from each of two such glasses, and put them $1\ \mathrm{m}$ apart. How hard do they push each other?
+Take the glass of water of @est:chg-water-charge, with $\qty{1.3e7}{C}$ of electrons. Remove one percent of the electrons from each of two such glasses, and put them $\qty{1}{m}$ apart. How hard do they push each other?
 
-Each glass then has $Q = 1.3 \times 10^{5}\ \mathrm{C}$, and
+Each glass then has $Q = \qty{1.3e5}{C}$, and
 
 $$
-F = k \frac{Q^2}{r^2} = 8.99 \times 10^{9}\ \mathrm{N\,m^2/C^2} \times \frac{(1.3 \times 10^{5}\ \mathrm{C})^2}{(1\ \mathrm{m})^2} = 1.6 \times 10^{20}\ \mathrm{N}.
+F = k \frac{Q^2}{r^2} = \qty{8.99e9}{N m^2/C^2} \times \frac{(\qty{1.3e5}{C})^2}{(\qty{1}{m})^2} = \qty{1.6e20}{N}.
 $$
 
 That is nearly $10^{20}$ times the weight of a glass of water. No glass could hold such a charge: the electrons would be pulled back from the air at once. A real charged body has a tiny excess, of the order of one electron in $10^{12}$, as in @ex:chg-electrons-count.
 :::
 
 ::: check chk:chg-coulomb-law
-1. Two charges are $2\ \mathrm{cm}$ apart. You move them to $6\ \mathrm{cm}$. By what factor does the force change?
-2. Charge $q_1 = +3\ \mu\mathrm{C}$ is at the origin and $q_2 = -1\ \mu\mathrm{C}$ is at $(2\ \mathrm{m}, 0, 0)$. What are the direction of $\mathbf{r}_{12}$ and the direction of $\mathbf{F}_{12}$?
+1. Two charges are $\qty{2}{cm}$ apart. You move them to $\qty{6}{cm}$. By what factor does the force change?
+2. Charge $q_1 = +\qty{3}{µC}$ is at the origin and $q_2 = \qty{-1}{µC}$ is at $(\qty{2}{m}, 0, 0)$. What are the direction of $\mathbf{r}_{12}$ and the direction of $\mathbf{F}_{12}$?
 3. Charge $Q$ is ten times charge $q$. Which charge feels the larger force?
 :::

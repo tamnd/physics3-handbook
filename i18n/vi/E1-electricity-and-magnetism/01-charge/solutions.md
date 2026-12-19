@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E1-electricity-and-magnetism/01-charge/solutions.md
-source_hash: "faaa3cfb"
+source_hash: "b5df0a60"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,8 +15,8 @@ reviewed_by: ""
 :::
 
 ::: answer chk:chg-conservation
-1. Tóc bạn có $+20\ \mathrm{nC}$. Số electron đã đi từ tóc sang lược là $2{,}0 \times 10^{-8}\ \mathrm{C} / e = 1{,}25 \times 10^{11}$.
-2. Không. $2{,}0 \times 10^{-19}\ \mathrm{C}$ bằng 1,25 điện tích nguyên tố, không phải một số nguyên.
+1. Tóc bạn có $+\qty{20}{nC}$. Số electron đã đi từ tóc sang lược là $\qty{2.0e-8}{C} / e = 1{,}25 \times 10^{11}$.
+2. Không. $\qty{2.0e-19}{C}$ bằng 1,25 điện tích nguyên tố, không phải một số nguyên.
 3. Gấp $11/10$ lần: tổng $v_1 + v_2$ tăng 10 phần trăm.
 :::
 
@@ -28,13 +28,13 @@ reviewed_by: ""
 
 ::: answer chk:chg-coulomb-law
 1. Khoảng cách tăng 3 lần, nên lực giảm 9 lần.
-2. $\mathbf{r}_{12} = \mathbf{r}_1 - \mathbf{r}_2 = (-2\ \mathrm{m}, 0, 0)$, theo hướng $-x$. Vì $q_1 q_2 < 0$, lực $\mathbf{F}_{12}$ ngược hướng với $\mathbf{r}_{12}$, tức là theo hướng $+x$, về phía $q_2$: đó là lực hút.
+2. $\mathbf{r}_{12} = \mathbf{r}_1 - \mathbf{r}_2 = (-\qty{2}{m}, 0, 0)$, theo hướng $-x$. Vì $q_1 q_2 < 0$, lực $\mathbf{F}_{12}$ ngược hướng với $\mathbf{r}_{12}$, tức là theo hướng $+x$, về phía $q_2$: đó là lực hút.
 3. Không điện tích nào. Hai lực có cùng độ lớn, @eq:chg-third-law.
 :::
 
 ::: answer chk:chg-superposition
-1. Chỉ thành phần $y$. Điện tích $q_3$ bây giờ hút $q_1$, nên thành phần $y$ đổi từ $-0{,}56\ \mathrm{N}$ thành $+0{,}56\ \mathrm{N}$. Thành phần $x$ vẫn là $0{,}60\ \mathrm{N}$.
-2. Vẫn ở chỗ cũ, $x = 0{,}20\ \mathrm{m}$. @eq:chg-line-equilibrium chỉ phụ thuộc vào tỉ số $q_2 / q_1$.
+1. Chỉ thành phần $y$. Điện tích $q_3$ bây giờ hút $q_1$, nên thành phần $y$ đổi từ $-\qty{0.56}{N}$ thành $+\qty{0.56}{N}$. Thành phần $x$ vẫn là $\qty{0.60}{N}$.
+2. Vẫn ở chỗ cũ, $x = \qty{0.20}{m}$. @eq:chg-line-equilibrium chỉ phụ thuộc vào tỉ số $q_2 / q_1$.
 3. Bằng không. Do tính đối xứng, bốn lực triệt tiêu nhau từng đôi một.
 :::
 
@@ -56,11 +56,11 @@ reviewed_by: ""
 ## Bài tập
 
 ::: answer exr:chg-electron-count
-$6{,}2 \times 10^{12}$ electron, có khối lượng $5{,}7 \times 10^{-18}\ \mathrm{kg}$.
+$6{,}2 \times 10^{12}$ electron, có khối lượng $\qty{5.7e-18}{kg}$.
 :::
 
 ::: solution exr:chg-electron-count
-Số electron là $N = 1{,}0 \times 10^{-6}\ \mathrm{C} / e = 6{,}2 \times 10^{12}$. Khối lượng của chúng là $N m_\mathrm{e} = 6{,}2 \times 10^{12} \times 9{,}109 \times 10^{-31}\ \mathrm{kg} = 5{,}7 \times 10^{-18}\ \mathrm{kg}$, quá nhỏ để cân được.
+Số electron là $N = \qty{1.0e-6}{C} / e = 6{,}2 \times 10^{12}$. Khối lượng của chúng là $N m_\mathrm{e} = 6{,}2 \times 10^{12} \times \const[4]{m_e} = \qty{5.7e-18}{kg}$, quá nhỏ để cân được.
 :::
 
 ::: answer exr:chg-tape-predict
@@ -72,11 +72,11 @@ X đẩy T, nên X cùng dấu với T. Khi đó X hút B, và ngón tay của b
 :::
 
 ::: answer exr:chg-one-microcoulomb
-$F = 9{,}0 \times 10^{-3}\ \mathrm{N}$, gần bằng trọng lượng của $1\ \mathrm{g}$ ($9{,}8 \times 10^{-3}\ \mathrm{N}$).
+$F = \qty{9.0e-3}{N}$, gần bằng trọng lượng của $\qty{1}{g}$ ($\qty{9.8e-3}{N}$).
 :::
 
 ::: solution exr:chg-one-microcoulomb
-$F = k q^2 / r^2 = 8{,}99 \times 10^{9}\ \mathrm{N\,m^2/C^2} \times (1{,}0 \times 10^{-6}\ \mathrm{C})^2 / (1{,}0\ \mathrm{m})^2 = 9{,}0 \times 10^{-3}\ \mathrm{N}$. Trọng lượng của $1\ \mathrm{g}$ là $9{,}8 \times 10^{-3}\ \mathrm{N}$, gần bằng như vậy. Một microcoulomb đã là một điện tích lớn đối với một vật nhỏ.
+$F = k q^2 / r^2 = \qty{8.99e9}{N m^2/C^2} \times (\qty{1.0e-6}{C})^2 / (\qty{1.0}{m})^2 = \qty{9.0e-3}{N}$. Trọng lượng của $\qty{1}{g}$ là $\qty{9.8e-3}{N}$, gần bằng như vậy. Một microcoulomb đã là một điện tích lớn đối với một vật nhỏ.
 :::
 
 ::: answer exr:chg-coulomb-products
@@ -96,19 +96,19 @@ Thanh mang điện âm hoặc trung hoà. Có, thanh có thể trung hoà.
 :::
 
 ::: answer exr:chg-triangle
-Lên $q_3$: $6{,}2\ \mathrm{N}$, hướng về trung điểm của cạnh đáy. Lên $q_1$: $3{,}6\ \mathrm{N}$, hợp với trục $+x$ góc $120^\circ$.
+Lên $q_3$: $\qty{6.2}{N}$, hướng về trung điểm của cạnh đáy. Lên $q_1$: $\qty{3.6}{N}$, hợp với trục $+x$ góc $120^\circ$.
 :::
 
 ::: solution exr:chg-triangle
-Mỗi cặp cách nhau $0{,}10\ \mathrm{m}$, nên mỗi lực có độ lớn $k (2{,}0 \times 10^{-6}\ \mathrm{C})^2 / (0{,}10\ \mathrm{m})^2 = 3{,}6\ \mathrm{N}$. Lên $q_3$: hai lực hút về phía $q_1$ và $q_2$, lệch $30^\circ$ về hai bên phương thẳng đứng. Các thành phần nằm ngang của chúng triệt tiêu nhau, và tổng là $2 \times 3{,}6\ \mathrm{N} \times \cos 30^\circ = 6{,}2\ \mathrm{N}$, hướng thẳng xuống trung điểm của cạnh đáy. Lên $q_1$: một lực đẩy $3{,}6\ \mathrm{N}$ do $q_2$ dọc theo cạnh đáy, ra xa $q_2$, và một lực hút $3{,}6\ \mathrm{N}$ về phía $q_3$, hợp với cạnh đáy một góc $60^\circ$ hướng lên. Với trục $x$ hướng từ $q_1$ đến $q_2$, tổng là $(-3{,}6 + 3{,}6\cos 60^\circ, \ 3{,}6 \sin 60^\circ) \ \mathrm{N} = (-1{,}8, 3{,}1) \ \mathrm{N}$, có độ lớn $3{,}6\ \mathrm{N}$, hợp với trục $+x$ một góc $120^\circ$.
+Mỗi cặp cách nhau $\qty{0.10}{m}$, nên mỗi lực có độ lớn $k (\qty{2.0e-6}{C})^2 / (\qty{0.10}{m})^2 = \qty{3.6}{N}$. Lên $q_3$: hai lực hút về phía $q_1$ và $q_2$, lệch $30^\circ$ về hai bên phương thẳng đứng. Các thành phần nằm ngang của chúng triệt tiêu nhau, và tổng là $2 \times \qty{3.6}{N} \times \cos 30^\circ = \qty{6.2}{N}$, hướng thẳng xuống trung điểm của cạnh đáy. Lên $q_1$: một lực đẩy $\qty{3.6}{N}$ do $q_2$ dọc theo cạnh đáy, ra xa $q_2$, và một lực hút $\qty{3.6}{N}$ về phía $q_3$, hợp với cạnh đáy một góc $60^\circ$ hướng lên. Với trục $x$ hướng từ $q_1$ đến $q_2$, tổng là $(-3{,}6 + 3{,}6\cos 60^\circ, \ 3{,}6 \sin 60^\circ) \ \mathrm{N} = (-1{,}8, 3{,}1) \ \mathrm{N}$, có độ lớn $\qty{3.6}{N}$, hợp với trục $+x$ một góc $120^\circ$.
 :::
 
 ::: answer exr:chg-pith-balls
-$q = 2{,}0 \times 10^{-8}\ \mathrm{C}$ trên mỗi quả cầu.
+$q = \qty{2.0e-8}{C}$ trên mỗi quả cầu.
 :::
 
 ::: solution exr:chg-pith-balls
-Các lực tác dụng lên một quả cầu là lực căng dọc theo sợi chỉ, trọng lượng $mg$ hướng xuống, và lực đẩy Coulomb $F$ dọc theo đường nối hai quả cầu, nằm ngang. Như trong @eq:chg-balloon-force, $F = mg\tan\theta = (2{,}0 \times 10^{-4}\ \mathrm{kg})(9{,}8\ \mathrm{m/s^2})\tan 10^\circ = 3{,}5 \times 10^{-4}\ \mathrm{N}$. Hai quả cầu cách nhau $d = 2L\sin\theta = 0{,}104\ \mathrm{m}$, nên $q = d\sqrt{F/k} = 2{,}0 \times 10^{-8}\ \mathrm{C}$, tức là $20\ \mathrm{nC}$ trên mỗi quả cầu.
+Các lực tác dụng lên một quả cầu là lực căng dọc theo sợi chỉ, trọng lượng $mg$ hướng xuống, và lực đẩy Coulomb $F$ dọc theo đường nối hai quả cầu, nằm ngang. Như trong @eq:chg-balloon-force, $F = mg\tan\theta = (\qty{2.0e-4}{kg})(\qty{9.8}{m/s^2})\tan 10^\circ = \qty{3.5e-4}{N}$. Hai quả cầu cách nhau $d = 2L\sin\theta = \qty{0.104}{m}$, nên $q = d\sqrt{F/k} = \qty{2.0e-8}{C}$, tức là $\qty{20}{nC}$ trên mỗi quả cầu.
 :::
 
 ::: answer exr:chg-zero-outside
@@ -120,35 +120,35 @@ Xét một điện tích thử dương. Giữa hai điện tích, $+q$ đẩy n�
 :::
 
 ::: answer exr:chg-drop-units
-$n = 9, 8, 11, 6, 14$; đơn vị là $0{,}00716\ \mathrm{s^{-1}}$.
+$n = 9, 8, 11, 6, 14$; đơn vị là $\qty{0.00716}{s^-1}$.
 :::
 
 ::: solution exr:chg-drop-units
-Với $1/t_\mathrm{g} = 0{,}038597\ \mathrm{s^{-1}}$, năm tổng là $0{,}064501$, $0{,}057306$, $0{,}078748$, $0{,}043010$ và $0{,}100264$, tính bằng $\mathrm{s^{-1}}$. Chia cho giá trị nhỏ nhất, ta được $1{,}4997$, $1{,}3324$, $1{,}8309$, $1$ và $2{,}3312$. Nhân với 6, các giá trị này là $9{,}00$, $7{,}99$, $10{,}99$, $6$ và $13{,}99$. Vậy $n = 9, 8, 11, 6, 14$, và mỗi tổng chia cho $n$ của nó cho đơn vị $0{,}00716\ \mathrm{s^{-1}}$, như nhau cho cả năm giá trị với sai lệch 0,1 phần trăm.
+Với $1/t_\mathrm{g} = \qty{0.038597}{s^-1}$, năm tổng là $0{,}064501$, $0{,}057306$, $0{,}078748$, $0{,}043010$ và $0{,}100264$, tính bằng $\mathrm{s^{-1}}$. Chia cho giá trị nhỏ nhất, ta được $1{,}4997$, $1{,}3324$, $1{,}8309$, $1$ và $2{,}3312$. Nhân với 6, các giá trị này là $9{,}00$, $7{,}99$, $10{,}99$, $6$ và $13{,}99$. Vậy $n = 9, 8, 11, 6, 14$, và mỗi tổng chia cho $n$ của nó cho đơn vị $\qty{0.00716}{s^-1}$, như nhau cho cả năm giá trị với sai lệch 0,1 phần trăm.
 :::
 
 ::: answer exr:chg-people
-$F \approx 1{,}3 \times 10^{25}\ \mathrm{N}$, cỡ $2 \times 10^{22}$ lần trọng lượng của một người.
+$F \approx \qty{1.3e25}{N}$, cỡ $2 \times 10^{22}$ lần trọng lượng của một người.
 :::
 
 ::: solution exr:chg-people
-Một người nặng $70\ \mathrm{kg}$ có $(70000/18) \times 10 \times 6{,}02214076 \times 10^{23}\ \mathrm{mol^{-1}} = 2{,}3 \times 10^{28}$ electron. Một phần trăm số đó mang $q = 0{,}01 \times 2{,}3 \times 10^{28} \times e = 3{,}7 \times 10^{7}\ \mathrm{C}$. Lực là $F = k q^2 / r^2 = 1{,}3 \times 10^{25}\ \mathrm{N}$. Trọng lượng của một người là $690\ \mathrm{N}$, nên lực này khoảng $2 \times 10^{22}$ lần trọng lượng. Vật chất trung hoà với độ chính xác vượt xa mức một phần trăm.
+Một người nặng $\qty{70}{kg}$ có $(70000/18) \times 10 \times \const[full]{N_A} = 2{,}3 \times 10^{28}$ electron. Một phần trăm số đó mang $q = 0{,}01 \times 2{,}3 \times 10^{28} \times e = \qty{3.7e7}{C}$. Lực là $F = k q^2 / r^2 = \qty{1.3e25}{N}$. Trọng lượng của một người là $\qty{690}{N}$, nên lực này khoảng $2 \times 10^{22}$ lần trọng lượng. Vật chất trung hoà với độ chính xác vượt xa mức một phần trăm.
 :::
 
 ::: answer exr:chg-square-alternating
-$0{,}82\ \mathrm{N}$, dọc theo đường chéo, hướng vào tâm.
+$\qty{0.82}{N}$, dọc theo đường chéo, hướng vào tâm.
 :::
 
 ::: solution exr:chg-square-alternating
-Xét một điện tích $+q$. Hai điện tích kề bên là $-q$ và hút nó dọc theo hai cạnh, mỗi lực có độ lớn $k q^2 / a^2 = 0{,}899\ \mathrm{N}$. Tổng của chúng hướng dọc theo đường chéo, về phía tâm, với độ lớn $\sqrt{2} \times 0{,}899\ \mathrm{N} = 1{,}271\ \mathrm{N}$. Điện tích ở đỉnh đối diện qua đường chéo là $+q$ và đẩy nó ra xa tâm với lực $k q^2 / (2a^2) = 0{,}449\ \mathrm{N}$. Hợp lực là $0{,}82\ \mathrm{N}$, hướng về tâm.
+Xét một điện tích $+q$. Hai điện tích kề bên là $-q$ và hút nó dọc theo hai cạnh, mỗi lực có độ lớn $k q^2 / a^2 = \qty{0.899}{N}$. Tổng của chúng hướng dọc theo đường chéo, về phía tâm, với độ lớn $\sqrt{2} \times \qty{0.899}{N} = \qty{1.271}{N}$. Điện tích ở đỉnh đối diện qua đường chéo là $+q$ và đẩy nó ra xa tâm với lực $k q^2 / (2a^2) = \qty{0.449}{N}$. Hợp lực là $\qty{0.82}{N}$, hướng về tâm.
 :::
 
 ::: answer exr:chg-balloon-trials
-$q = 0{,}28$, $0{,}34$, $0{,}30$, $0{,}38$ và $0{,}31\ \mu\mathrm{C}$; giá trị trung bình là $0{,}32\ \mu\mathrm{C}$ và độ lệch chuẩn là 12 phần trăm, gấp ba lần sai số đọc. Điện tích do cọ xát thay đổi từ lần đo này sang lần đo khác.
+$q = 0{,}28$, $0{,}34$, $0{,}30$, $0{,}38$ và $\qty{0.31}{µC}$; giá trị trung bình là $\qty{0.32}{µC}$ và độ lệch chuẩn là 12 phần trăm, gấp ba lần sai số đọc. Điện tích do cọ xát thay đổi từ lần đo này sang lần đo khác.
 :::
 
 ::: solution exr:chg-balloon-trials
-Với mỗi lần đo, $\sin\theta = d/(2L)$, và $q = d\sqrt{mg\tan\theta/k}$ theo @eq:chg-balloon-charge. Năm điện tích là $0{,}28$, $0{,}34$, $0{,}30$, $0{,}38$ và $0{,}31\ \mu\mathrm{C}$. Giá trị trung bình của chúng là $0{,}32\ \mu\mathrm{C}$, và độ lệch chuẩn là $0{,}04\ \mu\mathrm{C}$, tức 12 phần trăm. Con số này gấp ba lần 4 phần trăm của sai số đọc, nên phần lớn độ phân tán không đến từ việc đọc số. Chính điện tích thay đổi: cọ xát không bao giờ cho cùng một điện tích hai lần. Với sai số mô hình 20 phần trăm ở @sec:chg-balloon-lab, hãy ghi $q = 0{,}32 \pm 0{,}06\ \mu\mathrm{C}$.
+Với mỗi lần đo, $\sin\theta = d/(2L)$, và $q = d\sqrt{mg\tan\theta/k}$ theo @eq:chg-balloon-charge. Năm điện tích là $0{,}28$, $0{,}34$, $0{,}30$, $0{,}38$ và $\qty{0.31}{µC}$. Giá trị trung bình của chúng là $\qty{0.32}{µC}$, và độ lệch chuẩn là $\qty{0.04}{µC}$, tức 12 phần trăm. Con số này gấp ba lần 4 phần trăm của sai số đọc, nên phần lớn độ phân tán không đến từ việc đọc số. Chính điện tích thay đổi: cọ xát không bao giờ cho cùng một điện tích hai lần. Với sai số mô hình 20 phần trăm ở @sec:chg-balloon-lab, hãy ghi $q = \qty{0.32}{µC} \pm \qty{0.06}{µC}$.
 :::
 
 ::: answer exr:chg-humid-day
@@ -160,11 +160,11 @@ Vào ngày ẩm, một lớp nước mỏng phủ lên quả bóng, bức tườ
 :::
 
 ::: answer exr:chg-hydrogen-speed
-$v = 2{,}19 \times 10^{6}\ \mathrm{m/s}$, cỡ $1/137$ tốc độ ánh sáng.
+$v = \qty{2.19e6}{m/s}$, cỡ $1/137$ tốc độ ánh sáng.
 :::
 
 ::: solution exr:chg-hydrogen-speed
-Lực Coulomb đóng vai trò lực hướng tâm: $k e^2 / a_0^2 = m_\mathrm{e} v^2 / a_0$. Vậy $v = \sqrt{k e^2 / (m_\mathrm{e} a_0)} = 2{,}19 \times 10^{6}\ \mathrm{m/s}$. Tốc độ này bằng $0{,}0073$ lần tốc độ ánh sáng, khoảng $1/137$.
+Lực Coulomb đóng vai trò lực hướng tâm: $k e^2 / a_0^2 = m_\mathrm{e} v^2 / a_0$. Vậy $v = \sqrt{k e^2 / (m_\mathrm{e} a_0)} = \qty{2.19e6}{m/s}$. Tốc độ này bằng $0{,}0073$ lần tốc độ ánh sáng, khoảng $1/137$.
 :::
 
 ::: answer exr:chg-ring-max
@@ -184,11 +184,11 @@ Do tính đối xứng, $Q$ ở tâm cân bằng với mọi giá trị. Hãy c�
 :::
 
 ::: answer exr:chg-balloon-limit
-Khoảng $4{,}9\ \mu\mathrm{C}$, và một lực đẩy khoảng $1{,}3\ \mathrm{N}$, cỡ 46 lần trọng lượng.
+Khoảng $\qty{4.9}{µC}$, và một lực đẩy khoảng $\qty{1.3}{N}$, cỡ 46 lần trọng lượng.
 :::
 
 ::: hint exr:chg-balloon-limit
-Nhân mật độ điện tích mặt khi không khí bị đánh thủng, $2{,}7 \times 10^{-5}\ \mathrm{C/m^2}$, với diện tích $4\pi r^2$. Bạn sẽ tìm được khoảng $4{,}9\ \mu\mathrm{C}$, và một lực đẩy khoảng $1{,}3\ \mathrm{N}$, cỡ 46 lần trọng lượng. Hãy nghĩ xem điều gì xảy ra với các quả bóng từ lâu trước khi chúng đạt tới điện tích đó: trên một quả bóng đã cọ xát, điện tích dày đặc nhất ở đâu?
+Nhân mật độ điện tích mặt khi không khí bị đánh thủng, $\qty{2.7e-5}{C/m^2}$, với diện tích $4\pi r^2$. Bạn sẽ tìm được khoảng $\qty{4.9}{µC}$, và một lực đẩy khoảng $\qty{1.3}{N}$, cỡ 46 lần trọng lượng. Hãy nghĩ xem điều gì xảy ra với các quả bóng từ lâu trước khi chúng đạt tới điện tích đó: trên một quả bóng đã cọ xát, điện tích dày đặc nhất ở đâu?
 :::
 
 ::: answer exr:chg-coulomb-leak
@@ -200,7 +200,7 @@ Nhân mật độ điện tích mặt khi không khí bị đánh thủng, $2{,}
 :::
 
 ::: answer exr:chg-viscosity
-$\eta = 1{,}832 \times 10^{-5}\ \mathrm{Pa\,s}$, lớn hơn giá trị của Millikan 0,43 phần trăm.
+$\eta = \qty{1.832e-5}{Pa s}$, lớn hơn giá trị của Millikan 0,43 phần trăm.
 :::
 
 ::: hint exr:chg-viscosity
