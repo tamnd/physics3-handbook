@@ -13,11 +13,11 @@ The field of a current element is largest at right angles to the element and zer
 :::
 
 ::: misconception mis:bsv-ampere-only-symmetric (Ampère's law holds only for symmetric currents)
-The law holds for every steady current and every closed curve (@law:bsv-ampere). Symmetry is needed only to use it to find the field, because then $B$ comes out of the integral. Without symmetry the law is still true; it just does not give $B$ by itself (@fig:bsv-symmetry-fails).
+The law holds for every steady current and every closed curve (@law:bsv-ampere). Symmetry is needed only to use it to find the field, because then $B$ comes out of the integral. Without symmetry the law is still true; it does not give $B$ by itself (@fig:bsv-symmetry-fails, @sec:bsv-ampere).
 :::
 
 ::: misconception mis:bsv-solenoid-radius (A wider solenoid has a weaker field inside)
-The field inside a long solenoid is $\mu_0 n I$ (@eq:bsv-solenoid), with no radius in it. A wide turn is farther from the axis, but it is also longer, and the two effects cancel. Only the turns for each metre and the current count. The field of a single loop at its centre does fall with the radius, because there the number of turns is fixed, not the turns for each metre.
+The field inside a long solenoid is $\mu_0 n I$ (@eq:bsv-solenoid, @sec:bsv-ampere), with no radius in it. A wide turn is farther from the axis, but it is also longer, and the two effects cancel. Only the turns for each metre and the current count. The field of a single loop at its centre does fall with the radius, because there the number of turns is fixed, not the turns for each metre.
 :::
 
 ::: misconception mis:bsv-parallel-repel (Parallel currents repel, as like charges do)

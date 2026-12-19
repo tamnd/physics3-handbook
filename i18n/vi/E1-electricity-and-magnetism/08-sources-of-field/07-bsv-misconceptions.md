@@ -1,7 +1,7 @@
 ---
 title: Các quan niệm sai
 source: content/E1-electricity-and-magnetism/08-sources-of-field/07-bsv-misconceptions.md
-source_hash: "a3b648b6"
+source_hash: "27f78641"
 translator: agent:e1ch08
 reviewed_by: ""
 ---
@@ -17,11 +17,11 @@ Từ trường của một phần tử dòng điện lớn nhất theo hướng 
 :::
 
 ::: misconception mis:bsv-ampere-only-symmetric (Định luật Ampère chỉ đúng cho các dòng điện đối xứng)
-Định luật đúng cho mọi dòng điện không đổi và mọi đường cong kín (@law:bsv-ampere). Chỉ cần sự đối xứng để dùng nó tìm từ trường, vì khi đó $B$ đi ra ngoài tích phân. Không có sự đối xứng, định luật vẫn đúng; chỉ là tự nó không cho ra $B$ (@fig:bsv-symmetry-fails).
+Định luật đúng cho mọi dòng điện không đổi và mọi đường cong kín (@law:bsv-ampere). Chỉ cần sự đối xứng để dùng nó tìm từ trường, vì khi đó $B$ đi ra ngoài tích phân. Không có sự đối xứng, định luật vẫn đúng; chỉ là tự nó không cho ra $B$ (@fig:bsv-symmetry-fails, @sec:bsv-ampere).
 :::
 
 ::: misconception mis:bsv-solenoid-radius (Một ống dây rộng hơn có từ trường bên trong yếu hơn)
-Từ trường bên trong một ống dây dài là $\mu_0 n I$ (@eq:bsv-solenoid), không có bán kính trong đó. Một vòng dây rộng ở xa trục hơn, nhưng nó cũng dài hơn, và hai tác dụng này bù trừ nhau. Chỉ số vòng trên mỗi mét và dòng điện là quan trọng. Từ trường của một vòng dây đơn tại tâm của nó thì giảm theo bán kính, vì ở đó số vòng là cố định, chứ không phải số vòng trên mỗi mét.
+Từ trường bên trong một ống dây dài là $\mu_0 n I$ (@eq:bsv-solenoid, @sec:bsv-ampere), không có bán kính trong đó. Một vòng dây rộng ở xa trục hơn, nhưng nó cũng dài hơn, và hai tác dụng này bù trừ nhau. Chỉ số vòng trên mỗi mét và dòng điện là quan trọng. Từ trường của một vòng dây đơn tại tâm của nó thì giảm theo bán kính, vì ở đó số vòng là cố định, chứ không phải số vòng trên mỗi mét.
 :::
 
 ::: misconception mis:bsv-parallel-repel (Các dòng điện song song đẩy nhau, như các điện tích cùng dấu)
