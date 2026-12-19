@@ -87,7 +87,7 @@ Một giá trị trên thang giới hạn các điện trường mà bạn có t
 
 ::: estimate est:efl-spark (Cần bao nhiêu điện tích để tạo ra tia lửa điện?)
 Vào một ngày khô, bạn đi qua một tấm thảm rồi chạm vào tay nắm cửa bằng kim loại. Một tia lửa điện phóng ra từ khớp ngón tay của bạn khi nó cách tay nắm vài milimét. Với một mô hình thô, hãy coi khớp ngón tay là một quả cầu bán kính $R = \qty{1}{cm}$ mang điện tích $Q$. Chương 3 chỉ ra rằng ở bên ngoài một quả cầu nhiễm điện, điện trường là điện trường của một điện tích điểm đặt tại tâm quả cầu, nên tại bề mặt $E = kQ/R^2$. Không khí bị đánh thủng khi $E$ đạt $\qty{3e6}{N/C}$, ứng với điện tích
-$$ Q = \frac{E R^2}{k} = \frac{3 \times 10^6 \times (0.01)^2}{\qty{8.99e9}{C} \approx \qty{3e-8}{C} , $$
+$$ Q = \frac{E R^2}{k} = \frac{3 \times 10^6 \times (0.01)^2}{8.99 \times 10^9}\ \mathrm{C} \approx \qty{3e-8}{C} , $$
 khoảng 30 nC, tức $2 \times 10^{11}$ electron thừa. Với cùng một điện tích, điện trường tại bề mặt tăng theo $1/R^2$: một mũi nhọn bán kính \qty{1}{mm} chỉ cần một phần trăm điện tích này. Tay nắm cửa làm điện trường trong khe hở nhỏ còn mạnh hơn nữa, vì nó hút các điện tích trái dấu về phía gần của nó. Đó là lí do tia lửa điện phóng ra từ chỗ nhô của khớp ngón tay khi nó đến gần tay nắm, và lí do các cột thu lôi có đầu nhọn. Chương 4 hoàn thành ước lượng này với hiệu điện thế của cơ thể bạn.
 :::
 

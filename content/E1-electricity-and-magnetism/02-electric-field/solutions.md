@@ -98,7 +98,7 @@ About $\qty{5}{µC}$, or $3 \times 10^{13}$ extra electrons.
 
 ::: solution exr:efl-balloon
 The field at the surface of the balloon is $kQ/r^2$. Air breaks down when this field reaches $E_b = \qty{3e6}{N/C}$, so the largest charge is
-$$ Q = \frac{E_b r^2}{k} = \frac{3 \times 10^6 \times 0.12^2}{\qty{8.99e9}{C} = \qty{5e-6}{C} , $$
+$$ Q = \frac{E_b r^2}{k} = \frac{3 \times 10^6 \times 0.12^2}{8.99 \times 10^9}\ \mathrm{C} = \qty{5e-6}{C} , $$
 or $Q/e = 3 \times 10^{13}$ electrons. A real balloon holds less: the rubber is an insulator, so the charge stays on the side that you rubbed, and the field there is larger than the field of a charge spread evenly.
 :::
 

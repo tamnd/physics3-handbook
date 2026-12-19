@@ -102,7 +102,7 @@ Khoảng $\qty{5}{µC}$, tức $3 \times 10^{13}$ electron thừa.
 
 ::: solution exr:efl-balloon
 Điện trường tại bề mặt quả bóng là $kQ/r^2$. Không khí bị đánh thủng khi điện trường này đạt $E_b = \qty{3e6}{N/C}$, nên điện tích lớn nhất là
-$$ Q = \frac{E_b r^2}{k} = \frac{3 \times 10^6 \times 0.12^2}{\qty{8.99e9}{C} = \qty{5e-6}{C} , $$
+$$ Q = \frac{E_b r^2}{k} = \frac{3 \times 10^6 \times 0.12^2}{8.99 \times 10^9}\ \mathrm{C} = \qty{5e-6}{C} , $$
 tức $Q/e = 3 \times 10^{13}$ electron. Một quả bóng thật giữ được ít hơn: cao su là chất cách điện, nên điện tích nằm lại ở phía bạn đã cọ xát, và điện trường ở đó lớn hơn điện trường của một điện tích phân bố đều.
 :::
 
