@@ -1,0 +1,5 @@
+# laplace -h 0.025 -free 1,2,3,5,10 -panels 800 -coax 320 -lines 26
+w_over_d,given,moments,diff_percent
+1,2.12,2.115777,0.200
+10,1.17,1.168131,0.160
+100,1.02,1.023760,-0.367
