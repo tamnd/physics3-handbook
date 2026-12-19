@@ -40,3 +40,19 @@ The Vietnamese files come only when every file of the volume is translated and `
 - The server folder is `~/physics3/release/`. The file `~/physics3/release/env.sh` there puts pandoc, Tectonic and uv on PATH. On a loaded server, set `PHB_JOBS=2` there and the builds run one or two at a time.
 - A tag that is on another commit stops the release. Pick the next version.
 - A release that exists on the same commit gets its files and notes replaced. Use this to fix a bad upload.
+
+## Prebuild the books
+
+A release builds only the books whose inputs changed, and takes the others from the book store of phb. `scripts/prebuild.sh` fills that store before the release: run it after merges, and `phb release` then takes most books from the store at once.
+
+```sh
+scripts/prebuild.sh                 # main, in English and Vietnamese, all the volumes with a chapter
+scripts/prebuild.sh --langs en      # English only
+```
+
+The script makes a clean clone of the handbook at main in its work folder (`$PHB_PREBUILD_DIR`, else `$XDG_CACHE_HOME/phb/prebuild`) and runs `phb build` in each language. It fills the book store `$PHB_BOOK_DIR`, else `$XDG_CACHE_HOME/phb/books`. Only one prebuild runs at a time in a work folder.
+
+A prebuild helps a release only when both use the same book store and the same phb. The key of a book has the modules of phb that write it, so a new phb builds each book again once.
+
+- `phb release --remote server3` builds in `~/physics3/release/` with `XDG_CACHE_HOME=~/physics3/release/cache` and the environment of `~/physics3/release/env.sh`, and with the phb that it copies to `~/physics3/release/agent`. A prebuild for that release runs on server3 with the same three: `. ~/physics3/release/env.sh; XDG_CACHE_HOME=~/physics3/release/cache PHB_AGENT=~/physics3/release/agent scripts/prebuild.sh`. Only the person who releases runs it there.
+- A prebuild with another store or another phb does not help that release. It still checks that the books of main build.
