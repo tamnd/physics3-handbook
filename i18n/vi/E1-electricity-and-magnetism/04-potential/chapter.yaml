@@ -1,0 +1,11 @@
+title: Điện thế và năng lượng
+budget: 34
+concepts: [electric-potential-energy, electric-potential, volt, electronvolt, equipotential, potential-gradient]
+figures: [e1-04-opening, e1-04-paths, e1-04-pair-energy, e1-04-electronvolt, e1-04-electron-gun, e1-04-point-surface, e1-04-hydrogen, e1-04-axis-potential, e1-04-voltage-scale, e1-04-eq-point, e1-04-eq-dipole, e1-04-eq-pair, e1-04-eq-plates, e1-04-hill, e1-04-gradient, e1-04-uniform-field, e1-04-saddle, e1-04-exr-square, e1-04-exr-alpha, e1-04-exr-rank-map]
+sims: []
+data: []
+sources: [purcell2013, griffiths2017, feynman1964, green1828, vandegraaff1933, marshall2001, rakov2003, hariharan2019, mohr2025]
+source: content/E1-electricity-and-magnetism/04-potential/chapter.yaml
+source_hash: "2ebb1de7"
+translator: agent
+reviewed_by: ""

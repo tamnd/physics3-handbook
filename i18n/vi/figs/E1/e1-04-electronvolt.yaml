@@ -1,0 +1,10 @@
+# The labels of figs/E1/e1-04-electronvolt.py in Vietnamese.
+'heat at 300 K': 'nhiệt ở 300 K'
+'visible light': 'ánh sáng nhìn thấy'
+'freeing H': 'ion hoá H'
+'electron, 100 V': 'electron, 100 V'
+'X-ray tube': 'ống tia X'
+'electron mc²': 'mc² của electron'
+'uranium fission': 'phân hạch urani'
+'proton mc²': 'mc² của proton'
+'A horizontal scale of energy in electronvolts, from 10 to the minus 2 to 10 to the 9. Marked from left to right: the thermal energy at room temperature, 0.026; a photon of visible light, about 2; the energy to free the electron of hydrogen, 13.6; an electron accelerated through 100 volts, 100; an X-ray tube, 100 thousand; the rest energy of the electron, 511 thousand; the fission of a uranium nucleus, 200 million; and the rest energy of the proton, 938 million.': 'Một thang năng lượng nằm ngang, tính bằng electronvôn, từ 10 mũ trừ 2 đến 10 mũ 9. Từ trái sang phải có: năng lượng nhiệt ở nhiệt độ phòng, 0,026; một photon ánh sáng nhìn thấy, khoảng 2; năng lượng để giải phóng electron của nguyên tử hiđrô, 13,6; một electron được tăng tốc qua 100 vôn, 100; một ống tia X, 100 nghìn; năng lượng nghỉ của electron, 511 nghìn; sự phân hạch một hạt nhân urani, 200 triệu; và năng lượng nghỉ của proton, 938 triệu.'
