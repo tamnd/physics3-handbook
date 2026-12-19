@@ -1,7 +1,7 @@
 ---
 title: Điện trường
 source: content/E1-electricity-and-magnetism/02-electric-field/index.md
-source_hash: "78d328d9"
+source_hash: "b07f3df5"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Sau chương này, bạn có thể:
 ## Bạn đã sẵn sàng chưa?
 
 ::: check chk:efl-ready
-1. Hai quả cầu nhỏ cách nhau 10 cm, mỗi quả mang điện tích $+3{,}0\ \mathrm{nC}$. Tìm độ lớn của lực giữa chúng, và cho biết lực đó kéo chúng lại gần nhau hay đẩy chúng ra xa nhau. Nếu bạn chưa chắc, hãy đọc lại Chương 1.
+1. Hai quả cầu nhỏ cách nhau \qty{10}{cm}, mỗi quả mang điện tích $+\qty{3.0}{nC}$. Tìm độ lớn của lực giữa chúng, và cho biết lực đó kéo chúng lại gần nhau hay đẩy chúng ra xa nhau. Nếu bạn chưa chắc, hãy đọc lại Chương 1.
 2. Cộng hai vectơ $(3, 0)$ và $(0, 4)$. Cho biết độ dài của tổng và góc của nó với trục $x$.
 3. Tìm $\int_0^1 x\,(x^2 + 1)^{-3/2}\,\mathrm{d}x$ bằng phép đổi biến $u = x^2 + 1$. math3:N1, Chương 10 đến 12, trình bày tích phân và phép đổi biến.
 4. Khai triển $(1 + x)^{-2}$ đến bậc nhất theo $x$ nhỏ, và so sánh kết quả với giá trị đúng tại $x = 0{,}01$. math3:N1, Chương 9, trình bày khai triển Taylor.
@@ -41,7 +41,7 @@ Sau chương này, bạn có thể:
 ## Dự đoán
 
 ::: figure fig:efl-predict {fig=e1-02-predict width=0.8}
-Một điện tích $+q$ và một điện tích $-q$ cách nhau 10 cm. Điểm M nằm chính giữa hai điện tích, và điểm P ở phía trên M cách M 5 cm.
+Một điện tích $+q$ và một điện tích $-q$ cách nhau \qty{10}{cm}. Điểm M nằm chính giữa hai điện tích, và điểm P ở phía trên M cách M \qty{5}{cm}.
 :::
 
 @fig:efl-predict cho thấy một điện tích $+q$ và một điện tích $-q$ có cùng độ lớn. Hãy ghi lại câu trả lời của bạn trước khi đọc tiếp. Điện trường tại trung điểm M có bằng không không, vì hai điện tích có cùng độ lớn? Nếu không bằng không thì nó hướng về phía nào? Tại P, ở phía trên M, điện trường hướng về phía nào? @ex:efl-midway trả lời câu hỏi cho điểm M, và @sec:efl-dipole trả lời cho điểm P.

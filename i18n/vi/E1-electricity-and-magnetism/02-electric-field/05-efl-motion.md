@@ -1,7 +1,7 @@
 ---
 title: Điện tích trong điện trường
 source: content/E1-electricity-and-magnetism/02-electric-field/05-efl-motion.md
-source_hash: "bf4e539d"
+source_hash: "f79e900a"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -34,15 +34,15 @@ $$ \tan\theta = \frac{v_y}{v_0} = \frac{qEl}{mv_0^2} . $$ {#eq:efl-deflection}
 Ti vi kiểu cũ và dao động kí dùng chuyển động này. Một súng electron ở một đầu của ống thủy tinh cho các electron tốc độ vài lần $10^7\ \mathrm{m/s}$. Chùm tia đi giữa hai bản làm lệch và đập vào một màn hình phát sáng tại nơi các electron đến. Một cặp bản thứ hai đặt vuông góc dịch chuyển vết sáng theo phương kia.
 
 ::: example ex:efl-crt (Độ lệch của electron giữa hai bản)
-Các electron rời súng với $v_0 = 3{,}0 \times 10^7\ \mathrm{m/s}$. Chúng đi giữa hai bản dài 2,0 cm, với điện trường $E = 2{,}0 \times 10^4\ \mathrm{N/C}$ giữa hai bản, rồi đi tiếp 20 cm đến màn hình. Chúng đập vào màn hình cách trục bao xa?
+Các electron rời súng với $v_0 = \qty{3.0e7}{m/s}$. Chúng đi giữa hai bản dài \qty{2.0}{cm}, với điện trường $E = \qty{2.0e4}{N/C}$ giữa hai bản, rồi đi tiếp \qty{20}{cm} đến màn hình. Chúng đập vào màn hình cách trục bao xa?
 
-Gia tốc là $a = eE/m_e = 1{,}76 \times 10^{11}\ \mathrm{C/kg} \times 2{,}0 \times 10^4\ \mathrm{N/C} = 3{,}5 \times 10^{15}\ \mathrm{m/s^2}$. Các electron ở giữa hai bản trong thời gian $t = l/v_0 = 0{,}020/(3{,}0 \times 10^7)\ \mathrm{s} = 6{,}7 \times 10^{-10}\ \mathrm{s}$. Chúng rời hai bản ở cách trục $\tfrac12 at^2 = 0{,}78\ \mathrm{mm}$, với
+Gia tốc là $a = eE/m_e = \qty{1.76e11}{C/kg} \times \qty{2.0e4}{N/C} = \qty{3.5e15}{m/s^2}$. Các electron ở giữa hai bản trong thời gian $t = l/v_0 = 0{,}020/(3{,}0 \times 10^7)\ \mathrm{s} = \qty{6.7e-10}{s}$. Chúng rời hai bản ở cách trục $\tfrac12 at^2 = \qty{0.78}{mm}$, với
 $$ \tan\theta = \frac{eEl}{m_e v_0^2} = \frac{1.76 \times 10^{11} \times 2.0 \times 10^4 \times 0.020}{(3.0 \times 10^7)^2} = 0.078 . $$
-Trên 20 cm tiếp theo, chúng dịch thêm $0{,}20\ \mathrm{m} \times 0{,}078 = 15{,}6\ \mathrm{mm}$, nên chúng đập vào màn hình cách trục $16{,}4\ \mathrm{mm}$ (@fig:efl-crt). Một điện trường nhỏ trên một quãng ngắn dịch vết sáng đi một đoạn dài.
+Trên \qty{20}{cm} tiếp theo, chúng dịch thêm $\qty{0.20}{m} \times 0{,}078 = \qty{15.6}{mm}$, nên chúng đập vào màn hình cách trục $\qty{16.4}{mm}$ (@fig:efl-crt). Một điện trường nhỏ trên một quãng ngắn dịch vết sáng đi một đoạn dài.
 :::
 
 ::: figure fig:efl-crt {fig=e1-02-crt width=1 interactive=crt-beam}
-Hai bản và chùm tia của @ex:efl-crt, đúng tỉ lệ. Chùm tia cong về phía bản dương khi ở giữa hai bản, rồi đi thẳng tới màn hình cách 20 cm, nơi nó đến điểm cao hơn trục 16,4 mm. Kéo dài ngược lại, chùm tia thẳng cắt trục tại điểm giữa của hai bản.
+Hai bản và chùm tia của @ex:efl-crt, đúng tỉ lệ. Chùm tia cong về phía bản dương khi ở giữa hai bản, rồi đi thẳng tới màn hình cách \qty{20}{cm}, nơi nó đến điểm cao hơn trục \qty{16.4}{mm}. Kéo dài ngược lại, chùm tia thẳng cắt trục tại điểm giữa của hai bản.
 :::
 
 ## Máy in phun
@@ -59,7 +59,7 @@ Năm 1897 chưa ai biết tia âm cực là gì. Một số nhà vật lí cho r
 
 Độ lệch @eq:efl-deflection cho $\theta \approx (e/m)El/v^2$ với góc nhỏ, nhưng Thomson không biết $v$. Vì vậy ông thêm một từ trường trên cùng chiều dài đó, và chỉnh nó cho đến khi vết sáng trở về giữa. Chương 7 cho thấy một từ trường $B$ vuông góc với tia đẩy chúng bằng lực $evB$. Khi hai lực cân bằng, $eE = evB$ và $v = E/B$. Thay $v$ này vào độ lệch:
 $$ \frac{m}{e} = \frac{B^2 l}{E\theta} . $$ {#eq:efl-thomson}
-Thomson tìm được tốc độ khoảng $3 \times 10^7\ \mathrm{m/s}$ và $m/e \approx 1{,}3 \times 10^{-11}\ \mathrm{kg/C}$, với cùng một giá trị khi trong ống có không khí, hiđrô hay cacbon điôxit. Giá trị hiện nay là $5{,}69 \times 10^{-12}\ \mathrm{kg/C}$. Kết quả của ông lớn gấp 2,3 lần, nhưng có đúng bậc độ lớn. Ion hiđrô trong điện phân có $m/e = 1{,}04 \times 10^{-8}\ \mathrm{kg/C}$, lớn hơn khoảng một nghìn lần. Thomson kết luận rằng tia gồm những hạt nhẹ hơn nhiều so với nguyên tử, hoặc có điện tích lớn hơn nhiều, và chúng như nhau trong mọi chất khí. Những hạt này là electron. @exr:efl-thomson dùng bảng số liệu của ông.
+Thomson tìm được tốc độ khoảng $\qty{3e7}{m/s}$ và $m/e \approx \qty{1.3e-11}{kg/C}$, với cùng một giá trị khi trong ống có không khí, hiđrô hay cacbon điôxit. Giá trị hiện nay là $\qty{5.69e-12}{kg/C}$. Kết quả của ông lớn gấp 2,3 lần, nhưng có đúng bậc độ lớn. Ion hiđrô trong điện phân có $m/e = \qty{1.04e-8}{kg/C}$, lớn hơn khoảng một nghìn lần. Thomson kết luận rằng tia gồm những hạt nhẹ hơn nhiều so với nguyên tử, hoặc có điện tích lớn hơn nhiều, và chúng như nhau trong mọi chất khí. Những hạt này là electron. @exr:efl-thomson dùng bảng số liệu của ông.
 
 ::: check chk:efl-motion
 1. Một proton và một electron bắt đầu từ trạng thái nghỉ trong cùng một điện trường đều. So sánh độ lớn và hướng của gia tốc của chúng.

@@ -5,15 +5,15 @@ title: Solutions
 ## Check yourself
 
 ::: answer chk:efl-ready
-1. $F = kq^2/r^2 = 8.99 \times 10^9 \times (3.0 \times 10^{-9})^2/0.10^2\ \mathrm{N} = 8.1 \times 10^{-6}\ \mathrm{N}$. The charges have the same sign, so the force pushes them apart.
+1. $F = kq^2/r^2 = 8.99 \times 10^9 \times (3.0 \times 10^{-9})^2/0.10^2\ \mathrm{N} = \qty{8.1e-6}{N}$. The charges have the same sign, so the force pushes them apart.
 2. The sum is $(3, 4)$. Its length is $\sqrt{9 + 16} = 5$, and its angle with the $x$ axis is $\arctan(4/3) = 53^\circ$.
 3. With $u = x^2 + 1$, $\mathrm{d}u = 2x\,\mathrm{d}x$, and the integral is $\tfrac12\int_1^2 u^{-3/2}\,\mathrm{d}u = \left[-u^{-1/2}\right]_1^2 = 1 - 1/\sqrt2 = 0.293$.
 4. $(1 + x)^{-2} \approx 1 - 2x$. At $x = 0.01$ this gives 0.98, and the exact value is $0.98030$. The error, $0.0003$, is of the order of $x^2$.
 :::
 
 ::: answer chk:efl-field
-1. $\mathbf{F} = q\mathbf{E}$, so the force has the size $2.0 \times 10^{-9} \times 3.0 \times 10^4\ \mathrm{N} = 6.0 \times 10^{-5}\ \mathrm{N}$. The charge is negative, so the force points west.
-2. $r = \sqrt{kq/E} = \sqrt{8.99 \times 10^9 \times 1.0 \times 10^{-9}/100}\ \mathrm{m} = 0.30\ \mathrm{m}$.
+1. $\mathbf{F} = q\mathbf{E}$, so the force has the size $2.0 \times 10^{-9} \times \qty{3.0e4}{N} = \qty{6.0e-5}{N}$. The charge is negative, so the force points west.
+2. $r = \sqrt{kq/E} = \sqrt{8.99 \times 10^9 \times 1.0 \times 10^{-9}/100}\ \mathrm{m} = \qty{0.30}{m}$.
 3. The field goes as $q/r^2$: twice the charge and four times $r^2$ give half the field.
 4. Zero. The two fields have the same size and opposite directions.
 :::
@@ -26,29 +26,29 @@ title: Solutions
 :::
 
 ::: answer chk:efl-dipole
-1. $p = qd = 2.0 \times 10^{-9} \times 3.0 \times 10^{-3}\ \mathrm{C\,m} = 6.0 \times 10^{-12}\ \mathrm{C\,m}$.
-2. 10 cm is more than 30 times $d$, so the far-field formulas hold. On the axis $E = 2kp/r^3 = 2 \times 8.99 \times 10^9 \times 6.0 \times 10^{-12}/0.10^3\ \mathrm{N/C} = 1.1 \times 10^2\ \mathrm{N/C}$, along $\mathbf{p}$. On the bisector the field is half as large, 54 N/C, against $\mathbf{p}$.
+1. $p = qd = 2.0 \times 10^{-9} \times \qty{3.0e-3}{C m} = \qty{6.0e-12}{C m}$.
+2. \qty{10}{cm} is more than 30 times $d$, so the far-field formulas hold. On the axis $E = 2kp/r^3 = 2 \times 8.99 \times 10^9 \times 6.0 \times 10^{-12}/0.10^3\ \mathrm{N/C} = \qty{1.1e2}{N/C}$, along $\mathbf{p}$. On the bisector the field is half as large, 54 N/C, against $\mathbf{p}$.
 3. By $3^3 = 27$.
 4. Along $-x$, against $\mathbf{p}$: the $y$ axis is the bisector of this dipole.
 :::
 
 ::: answer chk:efl-continuous
-1. $\lambda = Q/L = -4.0\ \mathrm{nC}/2.0\ \mathrm{m} = -2.0\ \mathrm{nC/m}$.
-2. $E = 2k\lambda/x = 2 \times 8.99 \times 10^9 \times 1.0 \times 10^{-9}/0.020\ \mathrm{N/C} = 9.0 \times 10^2\ \mathrm{N/C}$.
+1. $\lambda = Q/L = -\qty{4.0}{nC}/\qty{2.0}{m} = -\qty{2.0}{nC/m}$.
+2. $E = 2k\lambda/x = 2 \times 8.99 \times 10^9 \times 1.0 \times 10^{-9}/0.020\ \mathrm{N/C} = \qty{9.0e2}{N/C}$.
 3. Zero. Each piece of the ring has a piece of the same charge on the opposite side, at the same distance from the centre, and their fields at the centre cancel.
 4. For the large sheet, the field does not change. For the long wire, it falls by a factor of 2. For the point charge, it falls by a factor of 4.
 :::
 
 ::: answer chk:efl-motion
 1. The forces have the same size $eE$, so the electron, 1836 times lighter, has 1836 times the acceleration of the proton. The proton accelerates along $\mathbf{E}$, the electron against it.
-2. By 2. The offset at the end of the plates and $\tan\theta$ are both in proportion to $E$, so the spot moves to 32.8 mm.
-3. By $1/2$. Both parts of the deflection have $mv_0^2$, twice the kinetic energy, in the denominator, so the spot moves to 8.2 mm.
+2. By 2. The offset at the end of the plates and $\tan\theta$ are both in proportion to $E$, so the spot moves to \qty{32.8}{mm}.
+3. By $1/2$. Both parts of the deflection have $mv_0^2$, twice the kinetic energy, in the denominator, so the spot moves to \qty{8.2}{mm}.
 4. The deflection in the electric field gives only the combination $(e/m)/v^2$. One measurement cannot give two unknowns. The magnetic field gives a second equation, $v = E/B$.
 :::
 
 ::: answer chk:efl-dipole-in-field
 1. Zero, since the forces on $+q$ and $-q$ cancel. The torque is zero too, since $\sin 0 = 0$.
-2. $\tau = pE\sin 30^\circ = 2.0 \times 10^{-12} \times 5.0 \times 10^4 \times 0.50\ \mathrm{N\,m} = 5.0 \times 10^{-8}\ \mathrm{N\,m}$, and $U = -pE\cos 30^\circ = -8.7 \times 10^{-8}\ \mathrm{J}$.
+2. $\tau = pE\sin 30^\circ = 2.0 \times 10^{-12} \times 5.0 \times 10^4 \times \qty{0.50}{N m} = \qty{5.0e-8}{N m}$, and $U = -pE\cos 30^\circ = -\qty{8.7e-8}{J}$.
 3. The paper becomes a dipole in both fields, but a dipole feels a net force only where the field changes from point to point (@eq:efl-dipole-force). Near the middle of a large plate the field is uniform, so the net force is zero. The field of the balloon gets stronger toward the balloon.
 :::
 
@@ -61,44 +61,45 @@ title: Solutions
 ## Problems
 
 ::: answer exr:efl-triangle
-$1.1 \times 10^4\ \mathrm{N/C}$, from $O$ toward $C$.
+$\qty{1.1e4}{N/C}$, from $O$ toward $C$.
 :::
 
 ::: solution exr:efl-triangle
-The centre is at the distance $r = a/\sqrt3 = 10\ \mathrm{cm}/\sqrt3 = 5.77\ \mathrm{cm}$ from each corner, so each charge gives a field of the same size,
-$$ E_1 = \frac{kq}{r^2} = \frac{8.99 \times 10^9 \times 2.0 \times 10^{-9}}{0.0577^2}\ \mathrm{N/C} = 5.4 \times 10^3\ \mathrm{N/C} . $$
-Put $x$ along $BC$ and $y$ up. The field of $A$ points away from $A$, straight down: $E_1(0, -1)$. The field of $B$ points away from $B$, toward $O$, at $30^\circ$ above the $x$ axis: $E_1(\cos 30^\circ, \sin 30^\circ)$. The field of $C$ points toward $C$, at $30^\circ$ below the $x$ axis: $E_1(\cos 30^\circ, -\sin 30^\circ)$. The sum is $E_1(2\cos 30^\circ, -1) = E_1(\sqrt3, -1)$, of size $2E_1 = 1.1 \times 10^4\ \mathrm{N/C}$, at $30^\circ$ below the $x$ axis. This is the direction from $O$ toward $C$.
+The centre is at the distance $r = a/\sqrt3 = \qty{10}{cm}/\sqrt3 = \qty{5.77}{cm}$ from each corner, so each charge gives a field of the same size,
+$$ E_1 = \frac{kq}{r^2} = \frac{8.99 \times 10^9 \times 2.0 \times 10^{-9}}{0.0577^2}\ \mathrm{N/C} = \qty{5.4e3}{N/C} . $$
+Put $x$ along $BC$ and $y$ up. The field of $A$ points away from $A$, straight down: $E_1(0, -1)$. The field of $B$ points away from $B$, toward $O$, at $30^\circ$ above the $x$ axis: $E_1(\cos 30^\circ, \sin 30^\circ)$. The field of $C$ points toward $C$, at $30^\circ$ below the $x$ axis: $E_1(\cos 30^\circ, -\sin 30^\circ)$. The sum is $E_1(2\cos 30^\circ, -1) = E_1(\sqrt3, -1)$, of size $2E_1 = \qty{1.1e4}{N/C}$, at $30^\circ$ below the $x$ axis. This is the direction from $O$ toward $C$.
 :::
 
 ::: answer exr:efl-null-point
-(b) At $x = 60\ \mathrm{cm}$, 30 cm beyond the charge $-q$.
+(b) At $x = \qty{60}{cm}$, \qty{30}{cm} beyond the charge $-q$.
 :::
 
 ::: solution exr:efl-null-point
 (a) Between the charges, the field of $+4q$ points away from it, toward $-q$, and the field of $-q$ points toward $-q$ too. The two fields add and cannot cancel. Off the axis, the two fields point along two different lines, so they cannot cancel either. On the axis to the left of $+4q$, the larger charge is always the closer one, and its field is always larger.
 
-(b) The zero is on the axis beyond $-q$, at some $x > 30\ \mathrm{cm}$. There the two fields have opposite directions, and their sizes are equal when
-$$ \frac{4q}{x^2} = \frac{q}{(x - 0.30\ \mathrm{m})^2} , \qquad \text{so} \qquad x = 2(x - 0.30\ \mathrm{m}) , $$
-which gives $x = 0.60\ \mathrm{m}$. The zero is closer to the smaller charge, as in @fig:efl-opening.
+(b) The zero is on the axis beyond $-q$, at some $x > \qty{30}{cm}$. There the two fields have opposite directions, and their sizes are equal when
+$$ \frac{4q}{x^2} = \frac{q}{(x - \qty{0.30}{m})^2} , \qquad \text{so} \qquad x = 2(x - \qty{0.30}{m}) , $$
+which gives $x = \qty{0.60}{m}$. The zero is closer to the smaller charge, as in @fig:efl-opening.
 :::
 
 ::: answer exr:efl-electron-weight
-$5.6 \times 10^{-11}\ \mathrm{N/C}$, pointing down.
+$\qty{5.6e-11}{N/C}$, pointing down.
 :::
 
 ::: solution exr:efl-electron-weight
 The electric force $eE$ must balance the weight $m_e g$, so
-$$ E = \frac{m_e g}{e} = \frac{9.11 \times 10^{-31} \times 9.81}{1.60 \times 10^{-19}}\ \mathrm{N/C} = 5.6 \times 10^{-11}\ \mathrm{N/C} . $$
+<!-- phb:allow U008 the chain of numbers uses the rounded values of m_e, g and e, with the unit at the end -->
+$$ E = \frac{m_e g}{e} = \frac{9.11 \times 10^{-31} \times 9.81}{1.60 \times 10^{-19}}\ \mathrm{N/C} = \qty{5.6e-11}{N/C} . $$
 The force on the electron must point up. The electron is negative, so the field points down. The fair-weather field is $2 \times 10^{12}$ times larger. In the problems of this chapter, the weight of an electron or a proton is much too small to matter.
 :::
 
 ::: answer exr:efl-balloon
-About $5\ \mathrm{\mu C}$, or $3 \times 10^{13}$ extra electrons.
+About $\qty{5}{µC}$, or $3 \times 10^{13}$ extra electrons.
 :::
 
 ::: solution exr:efl-balloon
-The field at the surface of the balloon is $kQ/r^2$. Air breaks down when this field reaches $E_b = 3 \times 10^6\ \mathrm{N/C}$, so the largest charge is
-$$ Q = \frac{E_b r^2}{k} = \frac{3 \times 10^6 \times 0.12^2}{8.99 \times 10^9}\ \mathrm{C} = 5 \times 10^{-6}\ \mathrm{C} , $$
+The field at the surface of the balloon is $kQ/r^2$. Air breaks down when this field reaches $E_b = \qty{3e6}{N/C}$, so the largest charge is
+$$ Q = \frac{E_b r^2}{k} = \frac{3 \times 10^6 \times 0.12^2}{8.99 \times 10^9}\ \mathrm{C} = \qty{5e-6}{C} , $$
 or $Q/e = 3 \times 10^{13}$ electrons. A real balloon holds less: the rubber is an insulator, so the charge stays on the side that you rubbed, and the field there is larger than the field of a charge spread evenly.
 :::
 
@@ -115,13 +116,13 @@ or $Q/e = 3 \times 10^{13}$ electrons. A real balloon holds less: the rubber is 
 :::
 
 ::: answer exr:efl-water
-$8.9 \times 10^8\ \mathrm{N/C}$ on the axis and $4.4 \times 10^8\ \mathrm{N/C}$ on the bisector. The distance is 13 times $p/e$.
+$\qty{8.9e8}{N/C}$ on the axis and $\qty{4.4e8}{N/C}$ on the bisector. The distance is 13 times $p/e$.
 :::
 
 ::: solution exr:efl-water
 On the axis,
-$$ E = \frac{2kp}{r^3} = \frac{2 \times 8.99 \times 10^9 \times 6.2 \times 10^{-30}}{(0.50 \times 10^{-9})^3}\ \mathrm{N/C} = 8.9 \times 10^8\ \mathrm{N/C} , $$
-along $\mathbf{p}$. On the bisector the field is half as large, $4.4 \times 10^8\ \mathrm{N/C}$, against $\mathbf{p}$. The distance $p/e = 0.039\ \mathrm{nm}$ is the distance of two charges $\pm e$ with the same dipole moment. At 0.50 nm we are 13 times this distance away, and @fig:efl-dipole-error shows that the far-field formulas are then good to better than 1 %. In water the next molecule is only about 0.3 nm away, where the shape of the charge cloud of the molecule matters as well.
+$$ E = \frac{2kp}{r^3} = \frac{2 \times 8.99 \times 10^9 \times 6.2 \times 10^{-30}}{(0.50 \times 10^{-9})^3}\ \mathrm{N/C} = \qty{8.9e8}{N/C} , $$
+along $\mathbf{p}$. On the bisector the field is half as large, $\qty{4.4e8}{N/C}$, against $\mathbf{p}$. The distance $p/e = \qty{0.039}{nm}$ is the distance of two charges $\pm e$ with the same dipole moment. At 0.50 nm we are 13 times this distance away, and @fig:efl-dipole-error shows that the far-field formulas are then good to better than 1 %. In water the next molecule is only about 0.3 nm away, where the shape of the charge cloud of the molecule matters as well.
 :::
 
 ::: answer exr:efl-quadrupole
@@ -135,17 +136,17 @@ with $u = d/z$. To second order, $(1 \mp u)^{-2} \approx 1 \pm 2u + 3u^2$. The t
 :::
 
 ::: answer exr:efl-semicircle
-$2kQ/(\pi R^2) = 2.3 \times 10^4\ \mathrm{N/C}$, away from the middle of the arc.
+$2kQ/(\pi R^2) = \qty{2.3e4}{N/C}$, away from the middle of the arc.
 :::
 
 ::: solution exr:efl-semicircle
 The piece of the arc at the angle $\phi$ from the line of the two ends has the charge $\mathrm{d}q = \lambda R\,\mathrm{d}\phi$, with $\lambda = Q/(\pi R)$, and it is at the distance $R$ from $O$. The pieces at $\phi$ and $\pi - \phi$ give fields with opposite parts along the line of the two ends, so only the part along the line of symmetry remains. It points away from the middle of the arc. The piece at $\phi$ gives the part $(k\lambda R\,\mathrm{d}\phi/R^2)\sin\phi$ along it, so
-$$ E = \frac{k\lambda}{R}\int_0^\pi \sin\phi\,\mathrm{d}\phi = \frac{2k\lambda}{R} = \frac{2kQ}{\pi R^2} = \frac{2 \times 8.99 \times 10^9 \times 1.0 \times 10^{-8}}{\pi \times 0.050^2}\ \mathrm{N/C} = 2.3 \times 10^4\ \mathrm{N/C} . $$
+$$ E = \frac{k\lambda}{R}\int_0^\pi \sin\phi\,\mathrm{d}\phi = \frac{2k\lambda}{R} = \frac{2kQ}{\pi R^2} = \frac{2 \times 8.99 \times 10^9 \times 1.0 \times 10^{-8}}{\pi \times 0.050^2}\ \mathrm{N/C} = \qty{2.3e4}{N/C} . $$
 A charge $Q$ at the distance $R$ would give $kQ/R^2$; the half circle gives $2/\pi = 0.64$ of this, because its pieces do not all push in the same direction.
 :::
 
 ::: answer exr:efl-rod-axis
-(c) $7.2 \times 10^3\ \mathrm{N/C}$; the point charge at the middle gives $4.0 \times 10^3\ \mathrm{N/C}$.
+(c) $\qty{7.2e3}{N/C}$; the point charge at the middle gives $\qty{4.0e3}{N/C}$.
 :::
 
 ::: solution exr:efl-rod-axis
@@ -154,7 +155,7 @@ $$ E = \int_a^{a + L} \frac{k\lambda\,\mathrm{d}s}{s^2} = k\lambda\left(\frac{1}
 
 (b) For $a \gg L$, $a(a + L) \approx a^2$ and $E \approx kQ/a^2$, the field of a point charge.
 
-(c) $E = 8.99 \times 10^9 \times 1.0 \times 10^{-8}/(0.050 \times 0.25)\ \mathrm{N/C} = 7.2 \times 10^3\ \mathrm{N/C}$. A point charge at the middle, 15 cm from P, gives $kQ/0.15^2 = 4.0 \times 10^3\ \mathrm{N/C}$. The near end of the rod is only 5 cm from P, and its field is much stronger: the rod gives 1.8 times the field of the point charge.
+(c) $E = 8.99 \times 10^9 \times 1.0 \times 10^{-8}/(0.050 \times 0.25)\ \mathrm{N/C} = \qty{7.2e3}{N/C}$. A point charge at the middle, \qty{15}{cm} from P, gives $kQ/0.15^2 = \qty{4.0e3}{N/C}$. The near end of the rod is only \qty{5}{cm} from P, and its field is much stronger: the rod gives 1.8 times the field of the point charge.
 :::
 
 ::: answer exr:efl-ring-max
@@ -177,84 +178,89 @@ The piece at $y$ gives the parts $k\lambda x\,\mathrm{d}y/r^3$ along $x$ and $-k
 :::
 
 ::: answer exr:efl-electron-proton
-(a) $1.76 \times 10^{14}\ \mathrm{m/s^2}$ and $9.58 \times 10^{10}\ \mathrm{m/s^2}$. (b) $1.07 \times 10^{-8}\ \mathrm{s}$ and $4.57 \times 10^{-7}\ \mathrm{s}$. (c) The ratio is 42.8.
+(a) $\qty{1.76e14}{m/s^2}$ and $\qty{9.58e10}{m/s^2}$. (b) $\qty{1.07e-8}{s}$ and $\qty{4.57e-7}{s}$. (c) The ratio is 42.8.
 :::
 
 ::: solution exr:efl-electron-proton
-(a) $a = eE/m$: for the electron $1.60 \times 10^{-19} \times 1.0 \times 10^3/(9.11 \times 10^{-31})\ \mathrm{m/s^2} = 1.76 \times 10^{14}\ \mathrm{m/s^2}$, against $\mathbf{E}$; for the proton $9.58 \times 10^{10}\ \mathrm{m/s^2}$, along $\mathbf{E}$.
+<!-- phb:allow U008 the chain of numbers uses the rounded values of e and m_e, with the unit at the end -->
+(a) $a = eE/m$: for the electron $1.60 \times 10^{-19} \times 1.0 \times 10^3/(9.11 \times 10^{-31})\ \mathrm{m/s^2} = \qty{1.76e14}{m/s^2}$, against $\mathbf{E}$; for the proton $\qty{9.58e10}{m/s^2}$, along $\mathbf{E}$.
 
-(b) From rest, $s = \tfrac12 at^2$, so $t = \sqrt{2s/a}$. For the electron $t = \sqrt{0.020/(1.76 \times 10^{14})}\ \mathrm{s} = 1.07 \times 10^{-8}\ \mathrm{s}$, and for the proton $4.57 \times 10^{-7}\ \mathrm{s}$.
+(b) From rest, $s = \tfrac12 at^2$, so $t = \sqrt{2s/a}$. For the electron $t = \sqrt{0.020/(1.76 \times 10^{14})}\ \mathrm{s} = \qty{1.07e-8}{s}$, and for the proton $\qty{4.57e-7}{s}$.
 
 (c) $t = \sqrt{2sm/(eE)}$ is in proportion to $\sqrt{m}$, so $t_p/t_e = \sqrt{m_p/m_e} = \sqrt{1836} = 42.8$.
 :::
 
 ::: answer exr:efl-crt-design
-$3.7 \times 10^4\ \mathrm{N/C}$.
+$\qty{3.7e4}{N/C}$.
 :::
 
 ::: solution exr:efl-crt-design
-The offset on the screen is $(eEl/m_e v_0^2)(l/2 + D)$, in proportion to $E$. To move the spot from 16.4 mm to 30 mm, multiply the field by $30/16.4$: $E = 2.0 \times 10^4 \times 30/16.4\ \mathrm{N/C} = 3.7 \times 10^4\ \mathrm{N/C}$. With the old field, a longer tube gives the same result: $l/2 + D$ must grow by the same factor, from 21 cm to 38 cm, so $D = 37\ \mathrm{cm}$. Slower electrons also work: $v_0^2$ must fall by the factor $16.4/30$.
+The offset on the screen is $(eEl/m_e v_0^2)(l/2 + D)$, in proportion to $E$. To move the spot from \qty{16.4}{mm} to \qty{30}{mm}, multiply the field by $30/16.4$: $E = 2.0 \times 10^4 \times 30/16.4\ \mathrm{N/C} = \qty{3.7e4}{N/C}$. With the old field, a longer tube gives the same result: $l/2 + D$ must grow by the same factor, from \qty{21}{cm} to \qty{38}{cm}, so $D = \qty{37}{cm}$. Slower electrons also work: $v_0^2$ must fall by the factor $16.4/30$.
 :::
 
 ::: answer exr:efl-inkjet
-(a) $9.4 \times 10^5$ electrons. (b) 0.50 mm. (c) $4.9\ \mu\mathrm{m}$, 1 % of the deflection: gravity hardly matters.
+(a) $9.4 \times 10^5$ electrons. (b) \qty{0.50}{mm}. (c) $\qty{4.9}{µm}$, 1 % of the deflection: gravity hardly matters.
 :::
 
 ::: solution exr:efl-inkjet
+<!-- phb:allow U008 the number of electrons is the charge divided by the rounded value of e -->
 (a) $1.5 \times 10^{-13}/(1.60 \times 10^{-19}) = 9.4 \times 10^5$.
 
-(b) The mass of the drop is $\rho\,\tfrac43\pi r^3 = 1000 \times \tfrac43\pi (30 \times 10^{-6})^3\ \mathrm{kg} = 1.13 \times 10^{-10}\ \mathrm{kg}$, and its acceleration is $a = qE/m = 1.5 \times 10^{-13} \times 1.0 \times 10^6/(1.13 \times 10^{-10})\ \mathrm{m/s^2} = 1.33 \times 10^3\ \mathrm{m/s^2}$. It spends $t = 0.010/20\ \mathrm{s} = 5.0 \times 10^{-4}\ \mathrm{s}$ between the plates and leaves them $\tfrac12 at^2 = 0.17\ \mathrm{mm}$ off its path, with $\tan\theta = at/v_0 = 0.033$. On the next 1.0 cm it moves $0.33\ \mathrm{mm}$ more, so it lands $0.50\ \mathrm{mm}$ from its straight path.
+(b) The mass of the drop is $\rho\,\tfrac43\pi r^3 = 1000 \times \tfrac43\pi (30 \times 10^{-6})^3\ \mathrm{kg} = \qty{1.13e-10}{kg}$, and its acceleration is $a = qE/m = 1.5 \times 10^{-13} \times 1.0 \times 10^6/(1.13 \times 10^{-10})\ \mathrm{m/s^2} = \qty{1.33e3}{m/s^2}$. It spends $t = 0.010/20\ \mathrm{s} = \qty{5.0e-4}{s}$ between the plates and leaves them $\tfrac12 at^2 = \qty{0.17}{mm}$ off its path, with $\tan\theta = at/v_0 = 0.033$. On the next \qty{1.0}{cm} it moves $\qty{0.33}{mm}$ more, so it lands $\qty{0.50}{mm}$ from its straight path.
 
-(c) The flight to the paper takes $0.020/20\ \mathrm{s} = 1.0\ \mathrm{ms}$, and the drop falls $\tfrac12 g t^2 = 4.9\ \mu\mathrm{m}$, 1 % of the deflection. The ratio $g/a = 0.0074$ says the same: the electric force is 135 times the weight. The printer can ignore gravity, or correct for it once for all drops.
+(c) The flight to the paper takes $0.020/20\ \mathrm{s} = \qty{1.0}{ms}$, and the drop falls $\tfrac12 g t^2 = \qty{4.9}{µm}$, 1 % of the deflection. The ratio $g/a = 0.0074$ says the same: the electric force is 135 times the weight. The printer can ignore gravity, or correct for it once for all drops.
 :::
 
 ::: answer exr:efl-thomson
-(a) $v$ from $2.2 \times 10^7$ to $3.6 \times 10^7\ \mathrm{m/s}$; $m/e$ = 1.39, 1.13, 1.23, 1.62, 1.59, 1.27 and $1.02 \times 10^{-11}\ \mathrm{kg/C}$. (b) Mean $1.32 \times 10^{-11}\ \mathrm{kg/C}$, standard deviation $0.22 \times 10^{-11}$, standard error $0.085 \times 10^{-11}$. (c) The mean is 2.3 times the modern value, 9 standard errors away: a systematic error.
+(a) $v$ from $2.2 \times 10^7$ to $\qty{3.6e7}{m/s}$; $m/e$ = 1.39, 1.13, 1.23, 1.62, 1.59, 1.27 and $\qty{1.02e-11}{kg/C}$. (b) Mean $\qty{1.32e-11}{kg/C}$, standard deviation $0.22 \times 10^{-11}$, standard error $0.085 \times 10^{-11}$. (c) The mean is 2.3 times the modern value, 9 standard errors away: a systematic error.
 :::
 
 ::: solution exr:efl-thomson
-(a) For the first run, $B = 5.5 \times 10^{-4}\ \mathrm{T}$, $E = 1.5 \times 10^4\ \mathrm{N/C}$ and $\theta = 8/110 = 0.0727$. Then $v = E/B = 2.73 \times 10^7\ \mathrm{m/s}$ and
-$$ \frac{m}{e} = \frac{B^2 l}{E\theta} = \frac{(5.5 \times 10^{-4})^2 \times 0.05}{1.5 \times 10^4 \times 0.0727}\ \mathrm{kg/C} = 1.39 \times 10^{-11}\ \mathrm{kg/C} . $$
-The other runs give the speeds 2.78, 2.27, 2.38, 2.17, 3.6 and $2.78 \times 10^7\ \mathrm{m/s}$ and the values of the answer. Thomson printed 1.3, 1.1, 1.2, 1.5, 1.5, 1.3 and $1.1 \times 10^{-11}\ \mathrm{kg/C}$. For four of the runs his printed value differs from the formula by 6 to 8 %, perhaps because he rounded the inputs of the table.
+(a) For the first run, $B = \qty{5.5e-4}{T}$, $E = \qty{1.5e4}{N/C}$ and $\theta = 8/110 = 0.0727$. Then $v = E/B = \qty{2.73e7}{m/s}$ and
+$$ \frac{m}{e} = \frac{B^2 l}{E\theta} = \frac{(5.5 \times 10^{-4})^2 \times 0.05}{1.5 \times 10^4 \times 0.0727}\ \mathrm{kg/C} = \qty{1.39e-11}{kg/C} . $$
+The other runs give the speeds 2.78, 2.27, 2.38, 2.17, 3.6 and $\qty{2.78e7}{m/s}$ and the values of the answer. Thomson printed 1.3, 1.1, 1.2, 1.5, 1.5, 1.3 and $\qty{1.1e-11}{kg/C}$. For four of the runs his printed value differs from the formula by 6 to 8 %, perhaps because he rounded the inputs of the table.
 
-(b) The mean is $1.32 \times 10^{-11}\ \mathrm{kg/C}$. The standard deviation of the seven values is $0.22 \times 10^{-11}\ \mathrm{kg/C}$, 17 %, and the standard error of the mean is $0.22 \times 10^{-11}/\sqrt7 = 0.085 \times 10^{-11}\ \mathrm{kg/C}$.
+(b) The mean is $\qty{1.32e-11}{kg/C}$. The standard deviation of the seven values is $\qty{0.22e-11}{kg/C}$, 17 %, and the standard error of the mean is $0.22 \times 10^{-11}/\sqrt7 = \qty{0.085e-11}{kg/C}$.
 
-(c) The mean is $2.3$ times $5.686 \times 10^{-12}\ \mathrm{kg/C}$, and the difference is $(1.32 - 0.57) \times 10^{-11}/(0.085 \times 10^{-11}) = 9$ standard errors. Scatter cannot explain this. All the runs share an error of the method: for example, Thomson took the magnetic and the electric field to act over the same length $l$, and he measured the magnetic field at one place. Such an error moves all the runs the same way. His result still settled the main question: $m/e$ is about a thousand times smaller than for the hydrogen ion, and it does not depend on the gas.
+(c) The mean is $2.3$ times $\qty{5.686e-12}{kg/C}$, and the difference is $(1.32 - 0.57) \times 10^{-11}/(0.085 \times 10^{-11}) = 9$ standard errors. Scatter cannot explain this. All the runs share an error of the method: for example, Thomson took the magnetic and the electric field to act over the same length $l$, and he measured the magnetic field at one place. Such an error moves all the runs the same way. His result still settled the main question: $m/e$ is about a thousand times smaller than for the hydrogen ion, and it does not depend on the gas.
 :::
 
 ::: answer exr:efl-dipole-flip
-(a) $7.1 \times 10^{-24}\ \mathrm{N\,m}$ and $-7.1 \times 10^{-24}\ \mathrm{J}$. (b) $2.0 \times 10^{-23}\ \mathrm{J}$. (c) $4.1 \times 10^8\ \mathrm{N/C}$. No: air breaks down at $3 \times 10^6\ \mathrm{N/C}$.
+(a) $\qty{7.1e-24}{N m}$ and $-\qty{7.1e-24}{J}$. (b) $\qty{2.0e-23}{J}$. (c) $\qty{4.1e8}{N/C}$. No: air breaks down at $\qty{3e6}{N/C}$.
 :::
 
 ::: solution exr:efl-dipole-flip
-(a) $\tau = pE\sin 45^\circ = 5.0 \times 10^{-30} \times 2.0 \times 10^6 \times 0.707\ \mathrm{N\,m} = 7.1 \times 10^{-24}\ \mathrm{N\,m}$, and $U = -pE\cos 45^\circ = -7.1 \times 10^{-24}\ \mathrm{J}$.
+(a) $\tau = pE\sin 45^\circ = 5.0 \times 10^{-30} \times 2.0 \times 10^6 \times \qty{0.707}{N m} = \qty{7.1e-24}{N m}$, and $U = -pE\cos 45^\circ = -\qty{7.1e-24}{J}$.
 
-(b) $2pE = 2.0 \times 10^{-23}\ \mathrm{J}$.
+(b) $2pE = \qty{2.0e-23}{J}$.
 
-(c) $2pE = k_B T$ gives $E = k_B T/(2p) = 4.1 \times 10^{-21}/(1.0 \times 10^{-29})\ \mathrm{N/C} = 4.1 \times 10^8\ \mathrm{N/C}$. This is more than a hundred times the breakdown field of air, so a field in air never lines up such molecules against the random motion at room temperature. Near an ion, the field is this strong.
+(c) $2pE = k_B T$ gives $E = k_B T/(2p) = 4.1 \times 10^{-21}/(1.0 \times 10^{-29})\ \mathrm{N/C} = \qty{4.1e8}{N/C}$. This is more than a hundred times the breakdown field of air, so a field in air never lines up such molecules against the random motion at room temperature. Near an ion, the field is this strong.
 :::
 
 ::: answer exr:efl-dipole-oscillation
-(a) $I = md^2/2$, so $\omega^2 = 2qE/(md)$. (b) $T = 1.4\ \mathrm{s}$. (c) $E = 2\pi^2 md/(qT^2)$.
+(a) $I = md^2/2$, so $\omega^2 = 2qE/(md)$. (b) $T = \qty{1.4}{s}$. (c) $E = 2\pi^2 md/(qT^2)$.
 :::
 
 ::: hint exr:efl-dipole-oscillation
 (a) Each ball is at the distance $d/2$ from the pin, so $I = 2m(d/2)^2 = md^2/2$. The torque @eq:efl-dipole-torque turns the rod back toward $\mathbf{E}$, so with the angle $\theta$ measured from $\mathbf{E}$ it is $-pE\sin\theta \approx -pE\theta$ for a small $\theta$. Newton's law for rotation (M1, Chapter 8), $I\ddot\theta = \tau$, gives $\ddot\theta = -(pE/I)\theta$. This is the equation of simple harmonic motion (math3:N1, Chapter 17), and $\omega^2 = pE/I = qdE/(md^2/2) = 2qE/(md)$.
 
-(b) $\omega^2 = 2 \times 1.0 \times 10^{-8} \times 1.0 \times 10^5/(1.0 \times 10^{-3} \times 0.10)\ \mathrm{s^{-2}} = 20\ \mathrm{s^{-2}}$, so $\omega = 4.5\ \mathrm{s^{-1}}$ and $T = 2\pi/\omega = 1.4\ \mathrm{s}$.
+<!-- phb:allow U008 1.0e5 N/C is a field, not the pressure atm -->
+(b) $\omega^2 = 2 \times 1.0 \times 10^{-8} \times 1.0 \times 10^5/(1.0 \times 10^{-3} \times 0.10)\ \mathrm{s^{-2}} = \qty{20}{s^-2}$, so $\omega = \qty{4.5}{s^-1}$ and $T = 2\pi/\omega = \qty{1.4}{s}$.
 
 (c) Measure the period with a stopwatch and solve $T = 2\pi\sqrt{md/(2qE)}$ for $E$. The period falls as $1/\sqrt{E}$, so a strong field gives fast swings.
 :::
 
 ::: answer exr:efl-can-result
-(a) $9.0 \times 10^4\ \mathrm{N/C}$. (b) $4.0 \times 10^{-7}\ \mathrm{C}$, about $2.5 \times 10^{12}$ electrons. (c) It is 20 % more than $0.33\ \mu\mathrm{C}$, the same size.
+(a) $\qty{9.0e4}{N/C}$. (b) $\qty{4.0e-7}{C}$, about $2.5 \times 10^{12}$ electrons. (c) It is 20 % more than $\qty{0.33}{µC}$, the same size.
 :::
 
 ::: solution exr:efl-can-result
 (a) Solve @eq:efl-can-meter for $E$:
-$$ E = \sqrt{\frac{\rho_A g \sin\theta}{2\varepsilon_0}} = \sqrt{\frac{0.424 \times 0.342}{2 \times 8.85 \times 10^{-12}}}\ \mathrm{N/C} = 9.0 \times 10^4\ \mathrm{N/C} . $$
+<!-- phb:allow U008 the chain of numbers uses the rounded value of epsilon_0, with the unit at the end -->
+$$ E = \sqrt{\frac{\rho_A g \sin\theta}{2\varepsilon_0}} = \sqrt{\frac{0.424 \times 0.342}{2 \times 8.85 \times 10^{-12}}}\ \mathrm{N/C} = \qty{9.0e4}{N/C} . $$
 
-(b) For a point charge, $E = kQ/r^2$, so $Q = Er^2/k = 9.0 \times 10^4 \times 0.20^2/(8.99 \times 10^9)\ \mathrm{C} = 4.0 \times 10^{-7}\ \mathrm{C}$. This is $4.0 \times 10^{-7}/(1.60 \times 10^{-19}) = 2.5 \times 10^{12}$ extra electrons. The other readings give values from 3.8 to $4.4 \times 10^{-7}\ \mathrm{C}$.
+<!-- phb:allow U008 the number of electrons is the charge divided by the rounded value of e -->
+(b) For a point charge, $E = kQ/r^2$, so $Q = Er^2/k = 9.0 \times 10^4 \times 0.20^2/(8.99 \times 10^9)\ \mathrm{C} = \qty{4.0e-7}{C}$. This is $4.0 \times 10^{-7}/(1.60 \times 10^{-19}) = 2.5 \times 10^{12}$ extra electrons. The other readings give values from 3.8 to $\qty{4.4e-7}{C}$.
 
 (c) Two different methods give a charge of a few tenths of a microcoulomb on a rubbed balloon. The model of the meter is rough, perhaps by tens of percent, and a balloon takes a different charge each time you rub it, so the two results agree as well as you can expect.
 :::

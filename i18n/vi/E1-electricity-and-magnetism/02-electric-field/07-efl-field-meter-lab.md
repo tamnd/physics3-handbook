@@ -1,7 +1,7 @@
 ---
 title: "Thí nghiệm: máy đo điện trường bằng vỏ lon"
 source: content/E1-electricity-and-magnetism/02-electric-field/07-efl-field-meter-lab.md
-source_hash: "165a3cf6"
+source_hash: "b0f4e169"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -17,9 +17,9 @@ Cách bố trí. Một vỏ lon rỗng đứng trên một cốc nhựa úp ngư
 
 *Các bước.*
 
-1. Úp ngược cốc trên bàn, cách tường và các vật bằng kim loại ít nhất 50 cm, và đặt lon đứng trên cốc. Cốc cách điện lon với mặt bàn.
-2. Cắt một dải giấy nhôm rộng 1 cm và dài 5 cm. Dán đầu trên của nó vào thành lon gần đỉnh, để dải nhôm buông xuống áp vào lon. Dán thước đo góc vào lon phía sau dải nhôm, với tâm của thước ở đầu trên của dải.
-3. Treo quả bóng trên một sợi chỉ từ một cái giá hoặc một cây que, với tâm ngang độ cao điểm giữa của lon, ở phía đối diện với dải nhôm. Đánh dấu trên bàn các khoảng cách $r = 16, 18, \ldots, 28\ \mathrm{cm}$ tính từ trục của lon.
+1. Úp ngược cốc trên bàn, cách tường và các vật bằng kim loại ít nhất \qty{50}{cm}, và đặt lon đứng trên cốc. Cốc cách điện lon với mặt bàn.
+2. Cắt một dải giấy nhôm rộng \qty{1}{cm} và dài \qty{5}{cm}. Dán đầu trên của nó vào thành lon gần đỉnh, để dải nhôm buông xuống áp vào lon. Dán thước đo góc vào lon phía sau dải nhôm, với tâm của thước ở đầu trên của dải.
+3. Treo quả bóng trên một sợi chỉ từ một cái giá hoặc một cây que, với tâm ngang độ cao điểm giữa của lon, ở phía đối diện với dải nhôm. Đánh dấu trên bàn các khoảng cách $r = 16, 18, \ldots, \qty{28}{cm}$ tính từ trục của lon.
 4. Chạm tay vào lon để làm mất hết điện tích trên nó. Cọ xát khắp quả bóng bằng len, và treo nó ở vạch xa nhất.
 5. Đợi đến khi lá nhôm đứng yên. Chụp ảnh lá nhôm và thước đo góc từ bên cạnh, và đọc góc $\theta$ của lá nhôm so với phương thẳng đứng.
 6. Lần lượt chuyển quả bóng đến từng vạch gần hơn, và lặp lại bước 5. Sau đó quay lại các vạch xa, để xem quả bóng có mất điện tích không. Nếu quả bóng chạm vào lon, chạm tay vào lon, cọ xát lại quả bóng và làm lại từ đầu.
@@ -35,13 +35,13 @@ Giả sử quả bóng mang điện âm. Điện trường của nó đẩy các
 
 Để có một mô hình định lượng, chúng ta cần hai kết quả của các chương sau. Một hình trụ kim loại dài trong điện trường đều vuông góc với trục của nó mang mật độ điện tích $\sigma = 2\varepsilon_0 E$ trên đường thẳng của mặt trụ quay về phía ngược với nguồn của điện trường. Chúng ta dùng kết quả này mà không chứng minh. Một mặt kim loại tích điện chịu một áp suất hướng ra ngoài $\sigma^2/(2\varepsilon_0)$ (Chương 5). Áp suất này tác dụng vuông góc với lá nhôm, tính trung bình tại điểm giữa của lá, và trọng lực cũng đặt tại điểm giữa. Lấy mômen lực đối với đầu trên của lá: lực đẩy của điện trường cân bằng với phần $\sin\theta$ của trọng lượng làm lá quay. Với giấy nhôm có khối lượng $\rho_A$ trên mỗi đơn vị diện tích,
 $$ \sin\theta = \frac{\sigma^2}{2\varepsilon_0\,\rho_A g} = \frac{2\varepsilon_0 E^2}{\rho_A g} . $$ {#eq:efl-can-meter}
-Giấy nhôm nhà bếp dày khoảng $16\ \mu\mathrm{m}$, nên $\rho_A = 2700\ \mathrm{kg/m^3} \times 16 \times 10^{-6}\ \mathrm{m} = 0{,}043\ \mathrm{kg/m^2}$ và $\rho_A g = 0{,}42\ \mathrm{N/m^2}$. Lá nhôm xòe ra $20^\circ$ trong điện trường $9{,}0 \times 10^4\ \mathrm{N/C}$, thấp hơn nhiều so với điện trường đánh thủng của không khí.
+Giấy nhôm nhà bếp dày khoảng $\qty{16}{µm}$, nên $\rho_A = \qty{2700}{kg/m^3} \times \qty{16e-6}{m} = \qty{0.043}{kg/m^2}$ và $\rho_A g = \qty{0.42}{N/m^2}$. Lá nhôm xòe ra $20^\circ$ trong điện trường $\qty{9.0e4}{N/C}$, thấp hơn nhiều so với điện trường đánh thủng của không khí.
 
 Mô hình này thô: lon ngắn, quả bóng không nhỏ, và khi lá nhôm đã nâng lên thì nó không còn là một phần của mặt lon. Nhưng chúng ta chỉ dùng nó cho một điều: $\sin\theta$ tỉ lệ với $E^2$. Nếu điện trường giảm theo $E \propto r^n$, thì $\sin\theta \propto r^{2n}$, và đồ thị log-log của $\sin\theta$ theo $r$ là một đường thẳng có hệ số góc $2n$. Định luật Coulomb dự đoán $n = -2$, tức hệ số góc $-4$.
 
 ## Phân tích
 
-Nếu bạn đã làm thí nghiệm, hãy dùng số đo của chính bạn. Các số đo trong bảng là mô phỏng: chúng tôi tạo ra chúng từ @eq:efl-can-meter cho một quả bóng có điện tích $0{,}40\ \mu\mathrm{C}$, thêm sai số đọc đến $1{,}5^\circ$, và làm tròn đến độ.
+Nếu bạn đã làm thí nghiệm, hãy dùng số đo của chính bạn. Các số đo trong bảng là mô phỏng: chúng tôi tạo ra chúng từ @eq:efl-can-meter cho một quả bóng có điện tích $\qty{0.40}{µC}$, thêm sai số đọc đến $1{,}5^\circ$, và làm tròn đến độ.
 
 | $r$ (cm) | 16 | 18 | 20 | 22 | 24 | 26 | 28 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -59,7 +59,7 @@ Các số đo mô phỏng của máy đo bằng vỏ lon, $\sin\theta$ theo $r$ 
 Các thanh sai số không như nhau. Sai số đọc $2^\circ$ bằng 2 % của $\sin\theta$ tại $57^\circ$, nhưng bằng 33 % tại $6^\circ$. Vì vậy các điểm xa cho bạn ít thông tin, và phép khớp gán cho mỗi điểm trọng số $1/\sigma^2$ (math3:P2, Chương 10) dựa vào các điểm gần. Nó cho hệ số góc $-4{,}10 \pm 0{,}23$, và cùng một kết luận. Để đo tốt hơn, hãy dùng một lá nhẹ hơn, chẳng hạn một dải lá kim loại mỏng bán ở các cửa hàng đồ thủ công, để các điểm xa cho góc lớn hơn.
 
 ::: check chk:efl-can-meter
-1. Với các số đo của bảng, quả bóng có điện tích gấp đôi. Bạn dự đoán góc bao nhiêu tại 24 cm?
+1. Với các số đo của bảng, quả bóng có điện tích gấp đôi. Bạn dự đoán góc bao nhiêu tại \qty{24}{cm}?
 2. Bạn dự đoán hệ số góc nào của đồ thị log-log nếu điện trường giảm theo $1/r$, như gần một đường thẳng dài tích điện?
 3. Tại sao phép phân tích dùng $\sin\theta$ chứ không dùng $\theta$?
 :::

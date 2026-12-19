@@ -30,15 +30,16 @@ The deflection grows with $q/m$ and falls with the kinetic energy $\tfrac12 mv_0
 The old television and the oscilloscope used this motion. An electron gun at one end of a glass tube gives electrons a speed of a few times $10^7\ \mathrm{m/s}$. The beam passes between two deflection plates and hits a screen that glows where the electrons land. A second pair of plates at right angles moves the spot the other way.
 
 ::: example ex:efl-crt (The deflection of an electron between plates)
-Electrons leave the gun with $v_0 = 3.0 \times 10^7\ \mathrm{m/s}$. They pass between plates 2.0 cm long, with the field $E = 2.0 \times 10^4\ \mathrm{N/C}$ between them, and then travel 20 cm to the screen. How far from the axis do they hit the screen?
+Electrons leave the gun with $v_0 = \qty{3.0e7}{m/s}$. They pass between plates \qty{2.0}{cm} long, with the field $E = \qty{2.0e4}{N/C}$ between them, and then travel \qty{20}{cm} to the screen. How far from the axis do they hit the screen?
 
-The acceleration is $a = eE/m_e = 1.76 \times 10^{11}\ \mathrm{C/kg} \times 2.0 \times 10^4\ \mathrm{N/C} = 3.5 \times 10^{15}\ \mathrm{m/s^2}$. The electrons spend $t = l/v_0 = 0.020/(3.0 \times 10^7)\ \mathrm{s} = 6.7 \times 10^{-10}\ \mathrm{s}$ between the plates. They leave the plates $\tfrac12 at^2 = 0.78\ \mathrm{mm}$ off the axis, with
+<!-- phb:allow U003 the numbers of the quotient carry the units that the text gives: l in metres and v_0 in m/s -->
+The acceleration is $a = eE/m_e = \qty{1.76e11}{C/kg} \times \qty{2.0e4}{N/C} = \qty{3.5e15}{m/s^2}$. The electrons spend $t = l/v_0 = 0.020/(3.0 \times 10^7)\ \mathrm{s} = \qty{6.7e-10}{s}$ between the plates. They leave the plates $\tfrac12 at^2 = \qty{0.78}{mm}$ off the axis, with
 $$ \tan\theta = \frac{eEl}{m_e v_0^2} = \frac{1.76 \times 10^{11} \times 2.0 \times 10^4 \times 0.020}{(3.0 \times 10^7)^2} = 0.078 . $$
-On the next 20 cm they move $0.20\ \mathrm{m} \times 0.078 = 15.6\ \mathrm{mm}$ more, so they hit the screen $16.4\ \mathrm{mm}$ off the axis (@fig:efl-crt). A small field over a short distance moves the spot a long way.
+On the next \qty{20}{cm} they move $\qty{0.20}{m} \times 0.078 = \qty{15.6}{mm}$ more, so they hit the screen $\qty{16.4}{mm}$ off the axis (@fig:efl-crt). A small field over a short distance moves the spot a long way.
 :::
 
 ::: figure fig:efl-crt {fig=e1-02-crt width=1 interactive=crt-beam}
-The plates and the beam of @ex:efl-crt, to scale. The beam bends toward the positive plate inside the plates, then goes straight to the screen 20 cm away, where it lands 16.4 mm above the axis. Extended back, the straight beam meets the axis at the middle of the plates.
+The plates and the beam of @ex:efl-crt, to scale. The beam bends toward the positive plate inside the plates, then goes straight to the screen \qty{20}{cm} away, where it lands \qty{16.4}{mm} above the axis. Extended back, the straight beam meets the axis at the middle of the plates.
 :::
 
 ## The ink-jet printer
@@ -55,7 +56,7 @@ Thomson's tube (after his Fig. 2, not to scale). Rays from the cathode C pass sl
 
 The deflection @eq:efl-deflection gives $\theta \approx (e/m)El/v^2$ for a small angle, but Thomson did not know $v$. So he added a magnetic field over the same length, and adjusted it until the spot came back to the middle. Chapter 7 shows that a magnetic field $B$ at right angles to the rays pushes on them with the force $evB$. When the two forces balance, $eE = evB$ and $v = E/B$. Put this $v$ into the deflection:
 $$ \frac{m}{e} = \frac{B^2 l}{E\theta} . $$ {#eq:efl-thomson}
-Thomson found speeds of about $3 \times 10^7\ \mathrm{m/s}$ and $m/e \approx 1.3 \times 10^{-11}\ \mathrm{kg/C}$, with the same value for air, hydrogen and carbon dioxide in the tube. The modern value is $5.69 \times 10^{-12}\ \mathrm{kg/C}$. His result is 2.3 times too large, but it has the right size. The hydrogen ion in electrolysis has $m/e = 1.04 \times 10^{-8}\ \mathrm{kg/C}$, about a thousand times more. Thomson concluded that the rays are particles much lighter than an atom, or with a much larger charge, and that they are the same in all gases. These particles are the electrons. @exr:efl-thomson uses his table.
+Thomson found speeds of about $\qty{3e7}{m/s}$ and $m/e \approx \qty{1.3e-11}{kg/C}$, with the same value for air, hydrogen and carbon dioxide in the tube. The modern value is $\qty{5.69e-12}{kg/C}$. His result is 2.3 times too large, but it has the right size. The hydrogen ion in electrolysis has $m/e = \qty{1.04e-8}{kg/C}$, about a thousand times more. Thomson concluded that the rays are particles much lighter than an atom, or with a much larger charge, and that they are the same in all gases. These particles are the electrons. @exr:efl-thomson uses his table.
 
 ::: check chk:efl-motion
 1. A proton and an electron start at rest in the same uniform field. Compare the sizes and the directions of their accelerations.

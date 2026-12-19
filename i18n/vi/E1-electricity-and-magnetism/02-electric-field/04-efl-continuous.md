@@ -1,12 +1,12 @@
 ---
 title: Điện tích phân bố liên tục
 source: content/E1-electricity-and-magnetism/02-electric-field/04-efl-continuous.md
-source_hash: "61ed4df8"
+source_hash: "69e94add"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
 
-Một thanh nhựa mang điện tích $-10\ \mathrm{nC}$ có thêm $6 \times 10^{10}$ electron. Bạn không thể cộng điện trường của chúng từng cái một. Nhìn từ một khoảng cách lớn hơn nhiều so với khoảng cách giữa các electron, điện tích trông như phân bố trơn, và bạn mô tả nó bằng lượng điện tích mà mỗi phần của vật mang.
+Một thanh nhựa mang điện tích $-\qty{10}{nC}$ có thêm $6 \times 10^{10}$ electron. Bạn không thể cộng điện trường của chúng từng cái một. Nhìn từ một khoảng cách lớn hơn nhiều so với khoảng cách giữa các electron, điện tích trông như phân bố trơn, và bạn mô tả nó bằng lượng điện tích mà mỗi phần của vật mang.
 
 ## Mật độ điện tích
 
@@ -47,11 +47,11 @@ $$ E \approx \frac{2k\lambda}{x} . $$ {#eq:efl-line}
 Đây là điện trường của một đường thẳng tích điện dài vô hạn. Nó chỉ giảm theo $1/x$: khi bạn ra xa, điện trường của mỗi phần giảm, nhưng một phần lớn hơn của đường thẳng nằm ở góc nhỏ so với đường trung trực và góp vào điện trường. Ở rất gần một thanh dài, hai đầu xa hầu như không ảnh hưởng, và thanh tác dụng như thể nó không có đầu.
 
 ::: example ex:efl-rod (Một thanh tích điện)
-Một thanh nhựa dài 20 cm mang 10 nC, phân bố đều. Tìm điện trường cách trung điểm của thanh 5,0 cm, trên đường trung trực, và so sánh với hai giới hạn.
+Một thanh nhựa dài \qty{20}{cm} mang 10 nC, phân bố đều. Tìm điện trường cách trung điểm của thanh \qty{5.0}{cm}, trên đường trung trực, và so sánh với hai giới hạn.
 
-Theo @eq:efl-rod với $Q = 1{,}0 \times 10^{-8}\ \mathrm{C}$, $x = 0{,}050\ \mathrm{m}$ và $L/2 = 0{,}10\ \mathrm{m}$,
-$$ E = \frac{8.99 \times 10^9 \times 1.0 \times 10^{-8}}{0.050 \times \sqrt{0.050^2 + 0.10^2}}\ \mathrm{N/C} = 1.6 \times 10^4\ \mathrm{N/C} . $$
-Đường thẳng dài vô hạn, với $\lambda = 5{,}0 \times 10^{-8}\ \mathrm{C/m}$, cho $2k\lambda/x = 1{,}8 \times 10^4\ \mathrm{N/C}$, lớn hơn 12 %. Một điện tích điểm cho $kQ/x^2 = 3{,}6 \times 10^4\ \mathrm{N/C}$, lớn hơn hai lần. Ở khoảng cách này, bằng một phần tư chiều dài thanh, thanh giống một đường thẳng dài vô hạn hơn là một điểm. @fig:efl-rod-field so sánh ba công thức ở mọi khoảng cách.
+Theo @eq:efl-rod với $Q = \qty{1.0e-8}{C}$, $x = \qty{0.050}{m}$ và $L/2 = \qty{0.10}{m}$,
+$$ E = \frac{8.99 \times 10^9 \times 1.0 \times 10^{-8}}{0.050 \times \sqrt{0.050^2 + 0.10^2}}\ \mathrm{N/C} = \qty{1.6e4}{N/C} . $$
+Đường thẳng dài vô hạn, với $\lambda = \qty{5.0e-8}{C/m}$, cho $2k\lambda/x = \qty{1.8e4}{N/C}$, lớn hơn 12 %. Một điện tích điểm cho $kQ/x^2 = \qty{3.6e4}{N/C}$, lớn hơn hai lần. Ở khoảng cách này, bằng một phần tư chiều dài thanh, thanh giống một đường thẳng dài vô hạn hơn là một điểm. @fig:efl-rod-field so sánh ba công thức ở mọi khoảng cách.
 :::
 
 ::: figure fig:efl-rod-field {fig=e1-02-rod-field width=0.8}
@@ -78,11 +78,11 @@ Tại tâm, $z = 0$, điện trường bằng không: mỗi phần của vòng c
 :::
 
 ::: example ex:efl-ring (Điện trường của một vòng)
-Một vòng bán kính 5,0 cm mang 10 nC. Tìm điện trường trên trục của vòng, cách tâm 10 cm, và so sánh với điện trường của một điện tích điểm 10 nC đặt tại tâm.
+Một vòng bán kính \qty{5.0}{cm} mang 10 nC. Tìm điện trường trên trục của vòng, cách tâm \qty{10}{cm}, và so sánh với điện trường của một điện tích điểm 10 nC đặt tại tâm.
 
-Theo @eq:efl-ring với $z = 0{,}10\ \mathrm{m}$ và $R = 0{,}050\ \mathrm{m}$,
-$$ E_z = \frac{8.99 \times 10^9 \times 1.0 \times 10^{-8} \times 0.10}{(0.10^2 + 0.050^2)^{3/2}}\ \mathrm{N/C} = 6.4 \times 10^3\ \mathrm{N/C} . $$
-Điện tích điểm cho $kQ/z^2 = 9{,}0 \times 10^3\ \mathrm{N/C}$. Tại $z = 2R$ vòng cho 0,72 lần điện trường của điện tích điểm: điện tích của nó trải ra trên một vòng, và các phần không kéo thẳng dọc theo trục.
+Theo @eq:efl-ring với $z = \qty{0.10}{m}$ và $R = \qty{0.050}{m}$,
+$$ E_z = \frac{8.99 \times 10^9 \times 1.0 \times 10^{-8} \times 0.10}{(0.10^2 + 0.050^2)^{3/2}}\ \mathrm{N/C} = \qty{6.4e3}{N/C} . $$
+Điện tích điểm cho $kQ/z^2 = \qty{9.0e3}{N/C}$. Tại $z = 2R$ vòng cho 0,72 lần điện trường của điện tích điểm: điện tích của nó trải ra trên một vòng, và các phần không kéo thẳng dọc theo trục.
 :::
 
 ## Đĩa và mặt phẳng
@@ -109,11 +109,11 @@ $$ E = \frac{\sigma}{2\varepsilon_0} . $$ {#eq:efl-plane}
 :::
 
 ::: example ex:efl-disc (Một đĩa và giới hạn mặt phẳng)
-Một đĩa nhựa bán kính 10 cm mang 10 nC, phân bố đều trên một mặt. Tìm điện trường trên trục của đĩa, cách tâm 1,0 cm, và sai số của công thức mặt phẳng tại đó.
+Một đĩa nhựa bán kính \qty{10}{cm} mang 10 nC, phân bố đều trên một mặt. Tìm điện trường trên trục của đĩa, cách tâm \qty{1.0}{cm}, và sai số của công thức mặt phẳng tại đó.
 
-Mật độ mặt là $\sigma = Q/(\pi R^2) = 1{,}0 \times 10^{-8}/(\pi \times 0{,}10^2)\ \mathrm{C/m^2} = 3{,}18 \times 10^{-7}\ \mathrm{C/m^2}$, và
-$$ \frac{\sigma}{2\varepsilon_0} = \frac{3.18 \times 10^{-7}}{2 \times 8.85 \times 10^{-12}}\ \mathrm{N/C} = 1.80 \times 10^4\ \mathrm{N/C} . $$
-Tại $z = 1{,}0\ \mathrm{cm} = R/10$, biểu thức trong ngoặc của @eq:efl-disc bằng $1 - 0{,}1/\sqrt{1{,}01} = 0{,}900$, nên $E_z = 1{,}62 \times 10^4\ \mathrm{N/C}$. Công thức mặt phẳng cho giá trị lớn hơn 11 %. Ngay cả ở một phần mười bán kính, mép đĩa vẫn có ảnh hưởng: phần mặt phẳng nằm ngoài mép đĩa sẽ cho một phần mười điện trường của mặt phẳng.
+Mật độ mặt là $\sigma = Q/(\pi R^2) = 1{,}0 \times 10^{-8}/(\pi \times 0{,}10^2)\ \mathrm{C/m^2} = \qty{3.18e-7}{C/m^2}$, và
+$$ \frac{\sigma}{2\varepsilon_0} = \frac{3.18 \times 10^{-7}}{2 \times 8.85 \times 10^{-12}}\ \mathrm{N/C} = \qty{1.80e4}{N/C} . $$
+Tại $z = \qty{1.0}{cm} = R/10$, biểu thức trong ngoặc của @eq:efl-disc bằng $1 - 0{,}1/\sqrt{1{,}01} = 0{,}900$, nên $E_z = \qty{1.62e4}{N/C}$. Công thức mặt phẳng cho giá trị lớn hơn 11 %. Ngay cả ở một phần mười bán kính, mép đĩa vẫn có ảnh hưởng: phần mặt phẳng nằm ngoài mép đĩa sẽ cho một phần mười điện trường của mặt phẳng.
 :::
 
 Đặt một mặt phẳng thứ hai có mật độ $-\sigma$ song song với mặt thứ nhất (@fig:efl-plane, b). Giữa hai mặt phẳng, hai điện trường cùng chiều, từ mặt dương sang mặt âm, và chúng cộng lại thành $\sigma/\varepsilon_0$. Bên ngoài, chúng ngược chiều và triệt tiêu nhau. Hai bản phẳng rộng song song mang điện tích trái dấu tạo ra giữa chúng một điện trường mạnh, như nhau tại mọi điểm, và hầu như không có điện trường bên ngoài. Đây là tụ điện của Chương 5, và là các bản làm lệch của ống tia âm cực ở phần sau của chương này.
@@ -123,8 +123,8 @@ Tại $z = 1{,}0\ \mathrm{cm} = R/10$, biểu thức trong ngoặc của @eq:efl
 :::
 
 ::: check chk:efl-continuous
-1. Một dây dẫn dài 2,0 m mang $-4{,}0\ \mathrm{nC}$, phân bố đều. $\lambda$ bằng bao nhiêu?
-2. Dùng @eq:efl-line để tìm điện trường cách một dây dẫn thẳng dài 2,0 cm, với $\lambda = 1{,}0\ \mathrm{nC/m}$.
+1. Một dây dẫn dài \qty{2.0}{m} mang $-\qty{4.0}{nC}$, phân bố đều. $\lambda$ bằng bao nhiêu?
+2. Dùng @eq:efl-line để tìm điện trường cách một dây dẫn thẳng dài \qty{2.0}{cm}, với $\lambda = \qty{1.0}{nC/m}$.
 3. Điện trường tại tâm của một vòng tích điện bằng bao nhiêu? Giải thích mà không dùng công thức.
-4. Bạn đi từ vị trí cách tâm của một tấm tích điện rộng 1 cm ra vị trí cách 2 cm. Điện trường thay đổi bao nhiêu lần? Với một dây dẫn dài tích điện thì sao? Và với một điện tích điểm?
+4. Bạn đi từ vị trí cách tâm của một tấm tích điện rộng \qty{1}{cm} ra vị trí cách \qty{2}{cm}. Điện trường thay đổi bao nhiêu lần? Với một dây dẫn dài tích điện thì sao? Và với một điện tích điểm?
 :::

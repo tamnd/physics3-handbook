@@ -26,7 +26,7 @@ After this chapter you can:
 ## Are you ready?
 
 ::: check chk:efl-ready
-1. Two small spheres 10 cm apart each carry $+3.0\ \mathrm{nC}$. Find the size of the force between them, and say if it pulls them together or pushes them apart. If you are not sure, read Chapter 1 again.
+1. Two small spheres \qty{10}{cm} apart each carry $+\qty{3.0}{nC}$. Find the size of the force between them, and say if it pulls them together or pushes them apart. If you are not sure, read Chapter 1 again.
 2. Add the vectors $(3, 0)$ and $(0, 4)$. Give the length of the sum and its angle with the $x$ axis.
 3. Find $\int_0^1 x\,(x^2 + 1)^{-3/2}\,\mathrm{d}x$ with the substitution $u = x^2 + 1$. math3:N1, Chapters 10 to 12, cover integrals and substitution.
 4. Expand $(1 + x)^{-2}$ to first order in a small $x$, and compare the result with the exact value at $x = 0.01$. math3:N1, Chapter 9, covers Taylor expansions.
@@ -37,7 +37,7 @@ The answers are in the solutions at the end of the chapter.
 ## Predict
 
 ::: figure fig:efl-predict {fig=e1-02-predict width=0.8}
-A charge $+q$ and a charge $-q$, 10 cm apart. The point M is midway between them, and the point P is 5 cm above M.
+A charge $+q$ and a charge $-q$, \qty{10}{cm} apart. The point M is midway between them, and the point P is \qty{5}{cm} above M.
 :::
 
 @fig:efl-predict shows a charge $+q$ and a charge $-q$ of the same size. Write down your answers before you read on. Is the field at the midpoint M zero, because the two charges have the same size? If it is not zero, which way does it point? Which way does the field point at P, above M? @ex:efl-midway answers the question for M, and @sec:efl-dipole answers it for P.
