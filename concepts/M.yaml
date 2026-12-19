@@ -734,16 +734,19 @@
 - id: gravitational-potential
   term:
     en: gravitational potential
+    vi: thế hấp dẫn
   home: M1/11-gravitation/04-gravitational-potential-energy
   prerequisites: [gravitational-potential-energy]
 - id: escape-speed
   term:
     en: escape speed
+    vi: tốc độ vũ trụ cấp II
   home: M1/11-gravitation/04-gravitational-potential-energy
   prerequisites: [gravitational-potential-energy]
 - id: torsion-balance
   term:
     en: torsion balance
+    vi: cân xoắn
   forms:
     en: [torsion balances]
   home: M1/11-gravitation/06-cavendish

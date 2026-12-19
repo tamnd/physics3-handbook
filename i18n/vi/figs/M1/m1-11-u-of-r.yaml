@@ -1,0 +1,5 @@
+# The labels of figs/M1/m1-11-u-of-r.py in Vietnamese.
+'surface': 'bề mặt'
+'tangent: $mg_\text{s}h$': 'tiếp tuyến: $mg_\text{s}h$'
+'$-0.5$': '$-0{,}5$'
+'A graph of the potential energy of a body and the Earth against the distance from the centre, in Earth radii from 1 to 5, in units of m g s R. The curve starts at minus 1 at the surface and rises toward zero, slower and slower. A straight line touches the curve at the surface and rises with the slope m g s. At 2 Earth radii the line has risen by 1, twice the true rise of one half.': 'Đồ thị thế năng của một vật và Trái Đất theo khoảng cách đến tâm, tính bằng bán kính Trái Đất từ 1 đến 5, theo đơn vị m g s R. Đường cong bắt đầu ở trừ 1 tại bề mặt và tăng dần về không, ngày càng chậm. Một đường thẳng tiếp xúc với đường cong tại bề mặt và tăng với hệ số góc m g s. Tại 2 bán kính Trái Đất, đường thẳng đã tăng 1, gấp đôi mức tăng thật là một nửa.'

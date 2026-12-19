@@ -1,7 +1,7 @@
 ---
 title: Định luật hấp dẫn
 source: content/M1-mechanics/11-gravitation/02-law-of-gravitation.md
-source_hash: "785761b6"
+source_hash: "4ea0f3ed"
 translator: agent:m1ch11
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Phát biểu này là **định luật vạn vật hấp dẫn**. Dấu trừ ch
 
 Hằng số $G$ là **hằng số hấp dẫn**. Giá trị của nó ngày nay là
 $$ G = \const{G} , $$
-theo bộ giá trị CODATA năm 2022 [@mohr2025]. Mục 11.6 kể cách đo nó, và vì sao nó là hằng số cơ bản được biết kém chính xác nhất. Hãy kiểm tra đơn vị: $Gm_1m_2/r^2$ có đơn vị $\mathrm{m^3\,kg^{-1}\,s^{-2}} \times \mathrm{kg^2}/\mathrm{m^2} = \mathrm{kg\,m/s^2}$, tức là niutơn.
+theo bộ giá trị CODATA năm 2022 [@mohr2025]. @sec:cavendish kể cách đo nó, và vì sao nó là hằng số cơ bản được biết kém chính xác nhất. Hãy kiểm tra đơn vị: $Gm_1m_2/r^2$ có đơn vị $\mathrm{m^3\,kg^{-1}\,s^{-2}} \times \mathrm{kg^2}/\mathrm{m^2} = \mathrm{kg\,m/s^2}$, tức là niutơn.
 
 Định luật đúng cho các chất điểm. Một vật thực có kích thước, và mỗi phần nhỏ của nó hút mỗi phần của vật kia. @sec:shell-theorem chứng tỏ một điều về quả cầu có khối lượng riêng chỉ phụ thuộc vào khoảng cách đến tâm. Quả cầu đó hút một vật ở bên ngoài như thể toàn bộ khối lượng của nó tập trung ở tâm. Vì thế với Trái Đất, Mặt Trăng và Mặt Trời, $r$ là khoảng cách giữa các tâm.
 
@@ -43,7 +43,7 @@ Hai quả cầu thép $m_1 = \qty{1.00}{kg}$ và $m_2 = \qty{1.00}{kg}$ nằm v�
 $$ F = \frac{G m_1 m_2}{r^2} = \qty{6.67e-9}{N} . $$
 Trọng lượng của một quả cầu vào khoảng \qty{9.8}{N}, lớn hơn lực này hơn một tỉ lần.
 
-*Kiểm tra.* Lực này bằng trọng lượng của một hạt bụi khoảng $\qty{6.8e-10}{kg}$, chưa đến một microgam. Bạn không thể cảm nhận được nó. Cavendish đã đo những lực cỡ này bằng chiếc cân của Mục 11.6.
+*Kiểm tra.* Lực này bằng trọng lượng của một hạt bụi khoảng $\qty{6.8e-10}{kg}$, chưa đến một microgam. Bạn không thể cảm nhận được nó. Cavendish đã đo những lực cỡ này bằng chiếc cân của @sec:cavendish.
 :::
 
 Lực hấp dẫn là lực yếu nhất mà bạn biết. Nó chi phối chuyển động của các hành tinh và các ngôi sao vì hai lí do. Mỗi khối lượng hút mọi khối lượng khác, nên lực hút của tất cả các phần của một vật lớn cộng dồn lại. Và các vật lớn hầu như không mang điện tích tổng cộng, nên các lực điện mạnh hơn nhiều giữa các phần của chúng triệt tiêu nhau.
@@ -78,7 +78,7 @@ trong đó $\hat{\mathbf{r}}$ hướng từ gốc tọa độ đến điểm đa
 Trường hấp dẫn của Trái Đất. (a) Tại mỗi điểm của một lưới, mũi tên hướng về tâm Trái Đất, và độ dài của nó giảm theo $1/r^2$. (b) Trong một hộp rộng \qty{10}{km} ở mặt đất, các mũi tên gần như song song và dài bằng nhau: trường gần như đều. Ở hai cạnh của hộp, chúng chỉ nghiêng vào trong khoảng $0{,}05^\circ$.
 :::
 
-Một vật rơi tự do có gia tốc $\mathbf{g}$, dù khối lượng của nó bằng bao nhiêu. Ở bề mặt Trái Đất, độ lớn của trường là $GM_\oplus/R_\oplus^2$. Vì thế giá trị $g$ đo được và bán kính Trái Đất cho tích $GM_\oplus$ với nhiều chữ số. Để có riêng khối lượng $M_\oplus$, bạn cần $G$, và đó là thí nghiệm của Cavendish ở Mục 11.6.
+Một vật rơi tự do có gia tốc $\mathbf{g}$, dù khối lượng của nó bằng bao nhiêu. Ở bề mặt Trái Đất, độ lớn của trường là $GM_\oplus/R_\oplus^2$. Vì thế giá trị $g$ đo được và bán kính Trái Đất cho tích $GM_\oplus$ với nhiều chữ số. Để có riêng khối lượng $M_\oplus$, bạn cần $G$, và đó là thí nghiệm của Cavendish ở @sec:cavendish.
 
 Trường của nhiều khối lượng là tổng các trường của chúng. Gần Trái Đất và Mặt Trăng, trên đường thẳng nối hai vật, hai trường hướng ngược chiều nhau, và tại một điểm chúng triệt tiêu nhau. @fig:field-lines-two-bodies vẽ trường của cặp vật này.
 
@@ -122,7 +122,7 @@ Newton gộp sự rơi của một quả táo và quỹ đạo của Mặt Trăn
 Khẩu pháo của Newton trên một ngọn núi cao hơn nhiều so với mọi ngọn núi thật, để dễ thấy các đường đi. Các đường đi ứng với năm tốc độ bắn, tính theo đơn vị tốc độ $v_\text{c}$ của quỹ đạo tròn ở đỉnh núi. Ở $0{,}6\,v_\text{c}$ và $0{,}8\,v_\text{c}$, viên đạn chạm đất. Ở $v_\text{c}$, nó đi vòng quanh trên một đường tròn. Ở $1{,}1\,v_\text{c}$, đường đi là một elip. Ở $1{,}5\,v_\text{c}$, viên đạn thoát ra xa.
 :::
 
-Với một quỹ đạo tròn sát trên mặt đất, trường $g$ cung cấp gia tốc hướng tâm: $v^2/R_\oplus = g$. Vậy $v = \sqrt{gR_\oplus}$, khoảng \qty{7.9}{km/s}, và một vòng quỹ đạo mất $2\pi R_\oplus/v$, khoảng 84 phút. Trong các đường đi trên @fig:newtons-cannon không chạm đất, có một đường tròn, một elip và một đường cong không khép kín. Chương 12 suy ra các hình dạng này từ định luật hấp dẫn. Mục 11.4 tìm tốc độ mà khi vượt quá nó, viên đạn không quay lại.
+Với một quỹ đạo tròn sát trên mặt đất, trường $g$ cung cấp gia tốc hướng tâm: $v^2/R_\oplus = g$. Vậy $v = \sqrt{gR_\oplus}$, khoảng \qty{7.9}{km/s}, và một vòng quỹ đạo mất $2\pi R_\oplus/v$, khoảng 84 phút. Trong các đường đi trên @fig:newtons-cannon không chạm đất, có một đường tròn, một elip và một đường cong không khép kín. Chương 12 suy ra các hình dạng này từ định luật hấp dẫn. @sec:gravitational-potential-energy tìm tốc độ mà khi vượt quá nó, viên đạn không quay lại.
 
 ::: check chk:law-of-gravitation
 1. Bạn tăng gấp đôi khối lượng của mỗi vật trong hai vật, và cũng tăng gấp đôi khoảng cách giữa chúng. Lực giữa chúng thay đổi như thế nào?
