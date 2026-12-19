@@ -46,7 +46,7 @@ $$ K = \tfrac12 Mv_\mathrm{cm}^2\left(1 + \frac{I_\mathrm{cm}}{MR^2}\right) . $$
 Tỉ số $I_\mathrm{cm}/MR^2$ chỉ phụ thuộc vào hình dạng của vật, không phụ thuộc vào khối lượng hay kích thước của nó. Tỉ số này bằng $\tfrac25$ với một quả cầu đặc, $\tfrac12$ với một hình trụ đặc và 1 với một vành mỏng. Phần năng lượng trong chuyển động quay là $(I_\mathrm{cm}/MR^2)/(1 + I_\mathrm{cm}/MR^2)$: $\tfrac27$ với quả cầu và $\tfrac12$ với vành. @fig:rolling-energy-split cho thấy cách chia năng lượng của bốn vật trong cuộc đua mở đầu.
 
 ::: figure fig:rolling-energy-split {fig=m1-08-rolling-energy-split width=1}
-Động năng của bốn vật đua ở cuối tấm ván, chia thành năng lượng của chuyển động của tâm (màu đậm) và năng lượng của chuyển động quay (màu nhạt). Cả bốn vật có cùng tổng năng lượng trên một đơn vị khối lượng, $gh$. Chuyển động quay chiếm 9 phần trăm ở lon đầy, 29 phần trăm ở quả cầu, 47 phần trăm ở lon rỗng và 50 phần trăm ở vành.
+Động năng của bốn vật đua ở cuối tấm ván, chia thành năng lượng của chuyển động của tâm (màu đậm) và năng lượng của chuyển động quay (màu nhạt). Cả bốn vật có cùng tổng năng lượng trên một đơn vị khối lượng, $gh$.
 :::
 
 ## Lăn xuống dốc
@@ -83,7 +83,7 @@ Một quả cầu đặc và một vành mỏng lăn từ trạng thái nghỉ x
 $$ t_\text{ball} = \sqrt{\frac{2 \times \qty{1.0}{m}}{\qty{1.217}{m/s^2}}} = \qty{1.28}{s} , \qquad t_\text{ring} = \sqrt{\frac{2 \times \qty{1.0}{m}}{\qty{0.852}{m/s^2}}} = \qty{1.53}{s} . $$
 Tốc độ ở cuối ván là $v = at$: $\qty{1.56}{m/s}$ với quả cầu và $\qty{1.31}{m/s}$ với vành. Khối trượt có toàn bộ gia tốc $\qty{1.70}{m/s^2}$ đã tìm ở trên, nên $t = \qty{1.08}{s}$ và $v = \qty{1.85}{m/s}$.
 
-*Kiểm tra.* Câu trả lời cho câu hỏi dự đoán ở phần mở đầu: quả cầu thắng một phần tư giây, dù hai vật làm bằng vật liệu gì. Bình phương các tốc độ tỉ lệ $2 : 1{,}4 : 1$ với khối trượt, quả cầu và vành, tức là tỉ lệ nghịch với $1 + I_\mathrm{cm}/MR^2$. Vành có năng lượng trong chuyển động quay bằng năng lượng trong chuyển động của tâm, nên tâm của nó chuyển động chậm nhất.
+*Kiểm tra.* Câu trả lời cho câu hỏi dự đoán ở phần mở đầu: quả cầu thắng một phần tư giây, dù hai vật làm bằng vật liệu gì. Bình phương các tốc độ tỉ lệ $2 : 1{,}4 : 1$ với khối trượt, quả cầu và vành, tức là tỉ lệ nghịch với $1 + I_\mathrm{cm}/MR^2$.
 :::
 
 ## Lực ma sát mà chuyển động lăn cần
