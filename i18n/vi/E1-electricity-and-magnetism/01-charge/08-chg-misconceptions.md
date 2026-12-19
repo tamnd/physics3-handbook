@@ -42,5 +42,5 @@ Nối đất có tác dụng theo cả hai chiều. (a) Một thanh âm đẩy e
 
 ::: check chk:chg-misconceptions
 1. Một quả cầu treo bị một thanh mang điện dương hút. Bạn có thể kết luận quả cầu mang điện âm không? Phép thử nào sẽ cho biết?
-2. Một quả bóng bay có điện tích $-0{,}3\ \mu\mathrm{C}$ treo gần một quả bóng có điện tích $-0{,}1\ \mu\mathrm{C}$. Quả nào chịu lực lớn hơn?
+2. Một quả bóng bay có điện tích $\qty{-0.3}{µC}$ treo gần một quả bóng có điện tích $\qty{-0.1}{µC}$. Quả nào chịu lực lớn hơn?
 :::

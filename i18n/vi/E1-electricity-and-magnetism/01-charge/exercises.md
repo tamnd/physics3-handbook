@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:chg-electron-count {level=1 kind=computation}
-Một thanh nhựa có điện tích $-1{,}0\ \mu\mathrm{C}$. Nó mang bao nhiêu electron thừa, và tổng khối lượng của các electron đó là bao nhiêu? Dùng $m_\mathrm{e} = \qty{9.109e-31}{kg}$.
+Một thanh nhựa có điện tích $\qty{-1.0}{µC}$. Nó mang bao nhiêu electron thừa, và tổng khối lượng của các electron đó là bao nhiêu? Dùng $m_\mathrm{e} = \const[4]{m_e}$.
 :::
 
 ::: exercise exr:chg-tape-predict {level=1 kind=context}
@@ -19,7 +19,7 @@ Dải X đẩy T. Nó làm gì khi ở gần B và gần một ngón tay?
 :::
 
 ::: exercise exr:chg-one-microcoulomb {level=1 kind=computation}
-Hai quả cầu nhỏ, mỗi quả mang $+1{,}0\ \mu\mathrm{C}$, đặt cách nhau $\qty{1.0}{m}$. Tìm lực giữa chúng, và so sánh với trọng lượng của một vật khối lượng $\qty{1}{g}$.
+Hai quả cầu nhỏ, mỗi quả mang $+\qty{1.0}{µC}$, đặt cách nhau $\qty{1.0}{m}$. Tìm lực giữa chúng, và so sánh với trọng lượng của một vật khối lượng $\qty{1}{g}$.
 :::
 
 ::: exercise exr:chg-coulomb-products {level=1 kind=data}
@@ -35,7 +35,7 @@ Một điện nghiệm tích điện dương trước (a) và sau (b) khi một 
 :::
 
 ::: exercise exr:chg-triangle {level=2 kind=computation}
-Các điện tích $q_1 = q_2 = +2{,}0\ \mu\mathrm{C}$ đặt tại hai đỉnh của một tam giác đều cạnh $\qty{0.10}{m}$, và $q_3 = -2{,}0\ \mu\mathrm{C}$ đặt tại đỉnh thứ ba, @fig:chg-exr-triangle. Vẽ giản đồ vectơ và tìm lực tác dụng lên $q_3$ và lực tác dụng lên $q_1$.
+Các điện tích $q_1 = q_2 = +\qty{2.0}{µC}$ đặt tại hai đỉnh của một tam giác đều cạnh $\qty{0.10}{m}$, và $q_3 = \qty{-2.0}{µC}$ đặt tại đỉnh thứ ba, @fig:chg-exr-triangle. Vẽ giản đồ vectơ và tìm lực tác dụng lên $q_3$ và lực tác dụng lên $q_1$.
 :::
 
 ::: figure fig:chg-exr-triangle {fig=e1-01-exr-triangle width=1 alt="An equilateral triangle with side 0.10 m. Two positive charges q1 and q2 of 2.0 microcoulombs are at the base corners, and a negative charge q3 of minus 2.0 microcoulombs is at the top corner."}
@@ -63,7 +63,7 @@ Hai người, mỗi người khối lượng $\qty{70}{kg}$, đứng cách nhau 
 :::
 
 ::: exercise exr:chg-square-alternating {level=2 kind=computation}
-Các điện tích $+q$, $-q$, $+q$ và $-q$ lần lượt đặt tại các đỉnh của một hình vuông cạnh $a = \qty{0.10}{m}$, với $q = 1{,}0\ \mu\mathrm{C}$, @fig:chg-exr-square. Vẽ các lực tác dụng lên một điện tích và tìm hợp lực.
+Các điện tích $+q$, $-q$, $+q$ và $-q$ lần lượt đặt tại các đỉnh của một hình vuông cạnh $a = \qty{0.10}{m}$, với $q = \qty{1.0}{µC}$, @fig:chg-exr-square. Vẽ các lực tác dụng lên một điện tích và tìm hợp lực.
 :::
 
 ::: figure fig:chg-exr-square {fig=e1-01-exr-square width=1 alt="A square with side 0.10 m. Its corners carry plus q, minus q, plus q and minus q in turn, so that each charge has neighbours of the opposite sign."}
@@ -83,7 +83,7 @@ Một quả bóng bay dính vào tường cả tiếng đồng hồ vào một n
 :::
 
 ::: exercise exr:chg-hydrogen-speed {level=2 kind=computation}
-Trong một mô hình đơn giản của nguyên tử hiđrô, electron chuyển động trên một đường tròn bán kính $a_0 = \qty{5.29e-11}{m}$ quanh proton, và lực hút Coulomb đóng vai trò lực hướng tâm. Tìm tốc độ của electron. Tốc độ đó bằng bao nhiêu phần tốc độ ánh sáng?
+Trong một mô hình đơn giản của nguyên tử hiđrô, electron chuyển động trên một đường tròn bán kính $a_0 = \const[3]{a_0}$ quanh proton, và lực hút Coulomb đóng vai trò lực hướng tâm. Tìm tốc độ của electron. Tốc độ đó bằng bao nhiêu phần tốc độ ánh sáng?
 :::
 
 ::: exercise exr:chg-ring-max {level=3 kind=derivation}

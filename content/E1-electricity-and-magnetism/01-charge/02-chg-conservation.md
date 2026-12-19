@@ -16,7 +16,7 @@ This is **charge conservation**. It is stronger than the statement "charge is no
 Two tests of charge conservation. (a) A gamma ray with no charge makes an electron and a positron near a nucleus. In a magnetic field their tracks bend in opposite directions, because their charges are $-e$ and $+e$. (b) A free neutron decays into a proton, an electron and an antineutrino. In both, the total charge is zero before and after.
 :::
 
-A gamma ray, a photon with no charge, can turn into an electron and a positron. The electron has charge $-e$ and the positron $+e$, so the total is zero before and after. A free neutron, with no charge, lives about a quarter of an hour on average and then decays into a proton ($+e$), an electron ($-e$) and an antineutrino (no charge). Again the sum is zero. A process that breaks charge conservation would be, for example, an electron that decays into particles with no charge. The Borexino detector watched the electrons in tonnes of a liquid for years and saw no such decay. If electrons decay at all, their mean life is longer than $6.6 \times 10^{28}\ \mathrm{yr}$ [@agostini2015], about $5 \times 10^{18}$ times the age of the universe.
+A gamma ray, a photon with no charge, can turn into an electron and a positron. The electron has charge $-e$ and the positron $+e$, so the total is zero before and after. A free neutron, with no charge, lives about a quarter of an hour on average and then decays into a proton ($+e$), an electron ($-e$) and an antineutrino (no charge). Again the sum is zero. A process that breaks charge conservation would be, for example, an electron that decays into particles with no charge. The Borexino detector watched the electrons in tonnes of a liquid for years and saw no such decay. If electrons decay at all, their mean life is longer than $\qty{6.6e28}{yr}$ [@agostini2015], about $5 \times 10^{18}$ times the age of the universe.
 
 ## Charge comes in units
 
@@ -26,7 +26,7 @@ $$
 q = N e, \qquad N = 0, \pm 1, \pm 2, \dots
 $$ {#eq:chg-quantization}
 
-This is **charge quantization**. Since 2019 the SI fixes the value of $e$ exactly, $e = \qty{1.602176634e-19}{C}$, and defines the coulomb from it. One coulomb is then the charge of about $6.24 \times 10^{18}$ protons.
+This is **charge quantization**. Since 2019 the SI fixes the value of $e$ exactly, $e = \const[full]{e}$, and defines the coulomb from it. One coulomb is then the charge of about $6.24 \times 10^{18}$ protons.
 
 Quarks, the parts of protons and neutrons, have charges of $\pm e/3$ and $\pm 2e/3$. But quarks are always bound in groups whose total charge is a whole multiple of $e$, and no experiment has found a free quark. For a body made of ordinary matter, @eq:chg-quantization holds.
 
@@ -38,7 +38,7 @@ A balloon gets a charge $q = -\qty{100}{nC}$ from your hair. How many electrons 
 By @eq:chg-quantization, the balloon has $N$ extra electrons with $q = -N e$:
 
 $$
-N = \frac{|q|}{e} = \frac{\qty{1.00e-7}{C}}{\qty{1.602176634e-19}{C}} = 6.24 \times 10^{11}.
+N = \frac{|q|}{e} = \frac{\qty{1.00e-7}{C}}{\const[full]{e}} = 6.24 \times 10^{11}.
 $$
 
 Six hundred billion electrons is a large number, but it is a small part of the electrons of the balloon. A balloon of a few grams has about $10^{24}$ electrons, so less than one electron in $10^{12}$ moved.
@@ -47,7 +47,7 @@ Six hundred billion electrons is a large number, but it is a small part of the e
 ::: estimate est:chg-water-charge (The charge in a glass of water)
 A glass holds $\qty{250}{g}$ of water. How much negative charge do its electrons carry?
 
-A water molecule, H₂O, has $1 + 1 + 8 = 10$ electrons. The molar mass of water is $\qty{18.0}{g/mol}$, so the glass holds $250 / 18.0 = 13.9$ moles, and $13.9 \times 10 \times \qty{6.02214076e23}{mol^-1} = 8.4 \times 10^{25}$ electrons. Their charge is
+A water molecule, H₂O, has $1 + 1 + 8 = 10$ electrons. The molar mass of water is $\qty{18.0}{g/mol}$, so the glass holds $250 / 18.0 = 13.9$ moles, and $13.9 \times 10 \times \const[full]{N_A} = 8.4 \times 10^{25}$ electrons. Their charge is
 
 $$
 Q = -(8.4 \times 10^{25}) \, e = -\qty{1.3e7}{C}.
@@ -126,7 +126,7 @@ with a statistical uncertainty of 0.07 percent. The scatter of the points about 
 Millikan's Table XX: 58 drops over 60 days [@millikan1913], in SI units. (a) The apparent charge, as $e_1^{2/3}$, against $1/(pa)$, with the straight-line fit. The line meets $1/(pa) = 0$ at $e^{2/3}$. The error bars are the scatter of the points about the line, the same for each drop, because Millikan gave no uncertainty for single drops. (b) The residuals: the points minus the line.
 :::
 
-The SI value is $e = \qty{1.602176634e-19}{C}$. Millikan's value is 0.6 percent too low, three times his stated uncertainty. @fig:chg-millikan-hist shows where the error is not. The 58 drops scatter by 0.3 percent, so their mean has a statistical uncertainty of only 0.04 percent. An error that every drop shares does not show up in the scatter. Here it was the viscosity of air. In 1935 Kellström measured it again and found it about 0.4 percent larger than the value that Millikan used [@kellstrom1935]. Since $e$ is proportional to $\eta^{3/2}$, a value of $\eta$ larger by 0.4 percent raises $e$ by 0.6 percent, and Millikan's data then agree with the modern value. A careful experiment can be wrong in one input, and only a second, independent measurement finds it.
+The SI value is $e = \const[full]{e}$. Millikan's value is 0.6 percent too low, three times his stated uncertainty. @fig:chg-millikan-hist shows where the error is not. The 58 drops scatter by 0.3 percent, so their mean has a statistical uncertainty of only 0.04 percent. An error that every drop shares does not show up in the scatter. Here it was the viscosity of air. In 1935 Kellström measured it again and found it about 0.4 percent larger than the value that Millikan used [@kellstrom1935]. Since $e$ is proportional to $\eta^{3/2}$, a value of $\eta$ larger by 0.4 percent raises $e$ by 0.6 percent, and Millikan's data then agree with the modern value. A careful experiment can be wrong in one input, and only a second, independent measurement finds it.
 
 ::: figure fig:chg-millikan-hist {fig=e1-01-millikan-hist width=1 alt="A histogram of the charge e of the 58 drops of Table XX after Millikan's correction, in units of 10 to the minus 19 coulomb, from 1.58 to 1.61. The bars form a narrow peak near 1.595. A vertical line marks the mean of the drops, and a second vertical line at 1.602 marks the exact SI value, to the right of all but five drops."}
 The values of $e$ from the 58 drops of Table XX, each corrected with Millikan's $b$. The drops scatter by 0.3 percent about their mean. The SI value $e$ (the line on the right) lies 0.5 percent above the mean, outside nearly all of them: the drops share an error that their scatter does not show.

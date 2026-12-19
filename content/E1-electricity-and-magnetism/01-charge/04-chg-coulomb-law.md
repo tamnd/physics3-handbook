@@ -42,7 +42,7 @@ $$
 k = \frac{1}{4\pi\varepsilon_0} = \qty{8.99e9}{N m^2/C^2},
 $$ {#eq:chg-coulomb-constant}
 
-where $\varepsilon_0 = 8.854 \times 10^{-12}\ \mathrm{F/m}$ is the **vacuum permittivity**. The $4\pi$ looks strange here, but it makes later laws simpler: Gauss's law in Chapter 3 has no $4\pi$. Before 2019 the value of $\varepsilon_0$ was exact by definition. Since 2019 the SI fixes $e$ instead, and $\varepsilon_0$ is measured, with a relative uncertainty below $10^{-9}$ [@mohr2025].
+where $\varepsilon_0 = \const[4]{epsilon_0}$ is the **vacuum permittivity**. The $4\pi$ looks strange here, but it makes later laws simpler: Gauss's law in Chapter 3 has no $4\pi$. Before 2019 the value of $\varepsilon_0$ was exact by definition. Since 2019 the SI fixes $e$ instead, and $\varepsilon_0$ is measured, with a relative uncertainty below $10^{-9}$ [@mohr2025].
 
 ## The vector form
 
@@ -97,7 +97,7 @@ $$
 \frac{F_\mathrm{e}}{F_\mathrm{g}} = \frac{k e^2 / r^2}{G m_\mathrm{p}^2 / r^2} = \frac{k e^2}{G m_\mathrm{p}^2} = 1.24 \times 10^{36},
 $$
 
-with $e = \qty{1.602176634e-19}{C}$, $G = \qty{6.674e-11}{m^3 kg^-1 s^-2}$ and $m_\mathrm{p} = \qty{1.673e-27}{kg}$. In hydrogen the electron and the proton are about one Bohr radius, $a_0 = \qty{5.29e-11}{m}$, apart, and their electric attraction is $k e^2 / a_0^2 = \qty{8.2e-8}{N}$. That is small for us, but it gives the electron an acceleration of about $\qty{9e22}{m/s^2}$, near $10^{22}$ times $g$. @fig:chg-electric-gravity compares the ratio for two protons with the ratio for two electrons.
+with $e = \const[full]{e}$, $G = \const[4]{G}$ and $m_\mathrm{p} = \const[4]{m_p}$. In hydrogen the electron and the proton are about one Bohr radius, $a_0 = \const[3]{a_0}$, apart, and their electric attraction is $k e^2 / a_0^2 = \qty{8.2e-8}{N}$. That is small for us, but it gives the electron an acceleration of about $\qty{9e22}{m/s^2}$, near $10^{22}$ times $g$. @fig:chg-electric-gravity compares the ratio for two protons with the ratio for two electrons.
 :::
 
 ::: figure fig:chg-electric-gravity {fig=e1-01-electric-gravity width=1 alt="A horizontal log scale of force ratios from 1 to 10 to the 40. A long bar for two protons reaches 1.24 times 10 to the 36. A longer bar for two electrons reaches 4.2 times 10 to the 42, beyond the scale end with an arrow. Markers for scale show 10 to the 9 and 10 to the 18."}
@@ -120,6 +120,6 @@ That is nearly $10^{20}$ times the weight of a glass of water. No glass could ho
 
 ::: check chk:chg-coulomb-law
 1. Two charges are $\qty{2}{cm}$ apart. You move them to $\qty{6}{cm}$. By what factor does the force change?
-2. Charge $q_1 = +3\ \mu\mathrm{C}$ is at the origin and $q_2 = -1\ \mu\mathrm{C}$ is at $(\qty{2}{m}, 0, 0)$. What are the direction of $\mathbf{r}_{12}$ and the direction of $\mathbf{F}_{12}$?
+2. Charge $q_1 = +\qty{3}{µC}$ is at the origin and $q_2 = \qty{-1}{µC}$ is at $(\qty{2}{m}, 0, 0)$. What are the direction of $\mathbf{r}_{12}$ and the direction of $\mathbf{F}_{12}$?
 3. Charge $Q$ is ten times charge $q$. Which charge feels the larger force?
 :::

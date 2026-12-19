@@ -45,7 +45,7 @@ $$ {#eq:chg-balloon-charge}
 ::: example ex:chg-balloon-data (Data: one trial)
 In one trial, each balloon has $m = \qty{3.0}{g}$, the threads are $L = \qty{1.00}{m}$, and the centres are $d = \qty{0.40}{m}$ apart. Find $q$.
 
-First $\sin\theta = 0.40/2.00 = 0.20$, so $\theta = 11.5^\circ$ and $\tan\theta = 0.204$. The push is $F = mg\tan\theta = (\qty{3.0e-3}{kg})(\qty{9.81}{m/s^2})(0.204) = \qty{6.0e-3}{N}$. Then
+First $\sin\theta = 0.40/2.00 = 0.20$, so $\theta = 11.5^\circ$ and $\tan\theta = 0.204$. The push is $F = mg\tan\theta = (\qty{3.0e-3}{kg})(\const[3]{g})(0.204) = \qty{6.0e-3}{N}$. Then
 
 $$
 q = \qty{0.40}{m} \times \sqrt{\frac{\qty{6.0e-3}{N}}{\qty{8.99e9}{N m^2/C^2}}} = \qty{3.3e-7}{C},
@@ -68,7 +68,7 @@ The model is a larger source of error. The charge is not at the centre of each b
 
 ## A check with air
 
-Is $0.33\ \mu\mathrm{C}$ reasonable? Air stops being an insulator when the charge on a surface is too dense: sparks jump. For dry air this happens near $\qty{2.7e-5}{C/m^2}$ (Chapter 4 explains the number). A balloon of radius $\qty{12}{cm}$ has a surface of $4\pi r^2 = \qty{0.18}{m^2}$, so it can hold at most about $4.9\ \mu\mathrm{C}$. The measured charge is 7 percent of that limit, and the rubbed part of the balloon holds it, so the charge on the rubbed side is denser than the mean but below the limit. The result passes the check.
+Is $\qty{0.33}{µC}$ reasonable? Air stops being an insulator when the charge on a surface is too dense: sparks jump. For dry air this happens near $\qty{2.7e-5}{C/m^2}$ (Chapter 4 explains the number). A balloon of radius $\qty{12}{cm}$ has a surface of $4\pi r^2 = \qty{0.18}{m^2}$, so it can hold at most about $\qty{4.9}{µC}$. The measured charge is 7 percent of that limit, and the rubbed part of the balloon holds it, so the charge on the rubbed side is denser than the mean but below the limit. The result passes the check.
 
 ::: check chk:chg-balloon-lab
 1. In @ex:chg-balloon-data, the balloons get twice the charge. Does $d$ double? Use $q \approx \sqrt{mg/(2kL)}\, d^{3/2}$.

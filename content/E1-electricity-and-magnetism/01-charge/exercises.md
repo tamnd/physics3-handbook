@@ -3,7 +3,7 @@ title: Exercises
 ---
 
 ::: exercise exr:chg-electron-count {level=1 kind=computation}
-A plastic rod has a charge of $-1.0\ \mu\mathrm{C}$. How many extra electrons does it carry, and what is their total mass? Use $m_\mathrm{e} = \qty{9.109e-31}{kg}$.
+A plastic rod has a charge of $\qty{-1.0}{µC}$. How many extra electrons does it carry, and what is their total mass? Use $m_\mathrm{e} = \const[4]{m_e}$.
 :::
 
 ::: exercise exr:chg-tape-predict {level=1 kind=context}
@@ -15,7 +15,7 @@ The strip X repels T. What does it do near B and near a finger?
 :::
 
 ::: exercise exr:chg-one-microcoulomb {level=1 kind=computation}
-Two small balls each carry $+1.0\ \mu\mathrm{C}$ and are $\qty{1.0}{m}$ apart. Find the force between them, and compare it with the weight of a mass of $\qty{1}{g}$.
+Two small balls each carry $+\qty{1.0}{µC}$ and are $\qty{1.0}{m}$ apart. Find the force between them, and compare it with the weight of a mass of $\qty{1}{g}$.
 :::
 
 ::: exercise exr:chg-coulomb-products {level=1 kind=data}
@@ -31,7 +31,7 @@ A positive electroscope before (a) and after (b) a rod of unknown charge comes n
 :::
 
 ::: exercise exr:chg-triangle {level=2 kind=computation}
-Charges $q_1 = q_2 = +2.0\ \mu\mathrm{C}$ sit at two corners of an equilateral triangle with side $\qty{0.10}{m}$, and $q_3 = -2.0\ \mu\mathrm{C}$ sits at the third corner, @fig:chg-exr-triangle. Draw the vector diagram and find the force on $q_3$ and the force on $q_1$.
+Charges $q_1 = q_2 = +\qty{2.0}{µC}$ sit at two corners of an equilateral triangle with side $\qty{0.10}{m}$, and $q_3 = \qty{-2.0}{µC}$ sits at the third corner, @fig:chg-exr-triangle. Draw the vector diagram and find the force on $q_3$ and the force on $q_1$.
 :::
 
 ::: figure fig:chg-exr-triangle {fig=e1-01-exr-triangle width=1 alt="An equilateral triangle with side 0.10 m. Two positive charges q1 and q2 of 2.0 microcoulombs are at the base corners, and a negative charge q3 of minus 2.0 microcoulombs is at the top corner."}
@@ -59,7 +59,7 @@ Two people of mass $\qty{70}{kg}$ stand $\qty{1}{m}$ apart. Each has one percent
 :::
 
 ::: exercise exr:chg-square-alternating {level=2 kind=computation}
-Charges $+q$, $-q$, $+q$ and $-q$ sit in turn at the corners of a square with side $a = \qty{0.10}{m}$, with $q = 1.0\ \mu\mathrm{C}$, @fig:chg-exr-square. Draw the forces on one charge and find the net force.
+Charges $+q$, $-q$, $+q$ and $-q$ sit in turn at the corners of a square with side $a = \qty{0.10}{m}$, with $q = \qty{1.0}{µC}$, @fig:chg-exr-square. Draw the forces on one charge and find the net force.
 :::
 
 ::: figure fig:chg-exr-square {fig=e1-01-exr-square width=1 alt="A square with side 0.10 m. Its corners carry plus q, minus q, plus q and minus q in turn, so that each charge has neighbours of the opposite sign."}
@@ -79,7 +79,7 @@ A balloon sticks to a wall for an hour on a dry winter day, but only for a minut
 :::
 
 ::: exercise exr:chg-hydrogen-speed {level=2 kind=computation}
-In a simple model of hydrogen, the electron moves on a circle of radius $a_0 = \qty{5.29e-11}{m}$ about the proton, and the Coulomb attraction gives the centripetal force. Find the speed of the electron. What fraction of the speed of light is it?
+In a simple model of hydrogen, the electron moves on a circle of radius $a_0 = \const[3]{a_0}$ about the proton, and the Coulomb attraction gives the centripetal force. Find the speed of the electron. What fraction of the speed of light is it?
 :::
 
 ::: exercise exr:chg-ring-max {level=3 kind=derivation}

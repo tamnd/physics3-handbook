@@ -60,7 +60,7 @@ $6{,}2 \times 10^{12}$ electron, có khối lượng $\qty{5.7e-18}{kg}$.
 :::
 
 ::: solution exr:chg-electron-count
-Số electron là $N = \qty{1.0e-6}{C} / e = 6{,}2 \times 10^{12}$. Khối lượng của chúng là $N m_\mathrm{e} = 6{,}2 \times 10^{12} \times \qty{9.109e-31}{kg} = \qty{5.7e-18}{kg}$, quá nhỏ để cân được.
+Số electron là $N = \qty{1.0e-6}{C} / e = 6{,}2 \times 10^{12}$. Khối lượng của chúng là $N m_\mathrm{e} = 6{,}2 \times 10^{12} \times \const[4]{m_e} = \qty{5.7e-18}{kg}$, quá nhỏ để cân được.
 :::
 
 ::: answer exr:chg-tape-predict
@@ -132,7 +132,7 @@ $F \approx \qty{1.3e25}{N}$, cỡ $2 \times 10^{22}$ lần trọng lượng củ
 :::
 
 ::: solution exr:chg-people
-Một người nặng $\qty{70}{kg}$ có $(70000/18) \times 10 \times \qty{6.02214076e23}{mol^-1} = 2{,}3 \times 10^{28}$ electron. Một phần trăm số đó mang $q = 0{,}01 \times 2{,}3 \times 10^{28} \times e = \qty{3.7e7}{C}$. Lực là $F = k q^2 / r^2 = \qty{1.3e25}{N}$. Trọng lượng của một người là $\qty{690}{N}$, nên lực này khoảng $2 \times 10^{22}$ lần trọng lượng. Vật chất trung hoà với độ chính xác vượt xa mức một phần trăm.
+Một người nặng $\qty{70}{kg}$ có $(70000/18) \times 10 \times \const[full]{N_A} = 2{,}3 \times 10^{28}$ electron. Một phần trăm số đó mang $q = 0{,}01 \times 2{,}3 \times 10^{28} \times e = \qty{3.7e7}{C}$. Lực là $F = k q^2 / r^2 = \qty{1.3e25}{N}$. Trọng lượng của một người là $\qty{690}{N}$, nên lực này khoảng $2 \times 10^{22}$ lần trọng lượng. Vật chất trung hoà với độ chính xác vượt xa mức một phần trăm.
 :::
 
 ::: answer exr:chg-square-alternating
@@ -144,11 +144,11 @@ Xét một điện tích $+q$. Hai điện tích kề bên là $-q$ và hút nó
 :::
 
 ::: answer exr:chg-balloon-trials
-$q = 0{,}28$, $0{,}34$, $0{,}30$, $0{,}38$ và $0{,}31\ \mu\mathrm{C}$; giá trị trung bình là $0{,}32\ \mu\mathrm{C}$ và độ lệch chuẩn là 12 phần trăm, gấp ba lần sai số đọc. Điện tích do cọ xát thay đổi từ lần đo này sang lần đo khác.
+$q = 0{,}28$, $0{,}34$, $0{,}30$, $0{,}38$ và $\qty{0.31}{µC}$; giá trị trung bình là $\qty{0.32}{µC}$ và độ lệch chuẩn là 12 phần trăm, gấp ba lần sai số đọc. Điện tích do cọ xát thay đổi từ lần đo này sang lần đo khác.
 :::
 
 ::: solution exr:chg-balloon-trials
-Với mỗi lần đo, $\sin\theta = d/(2L)$, và $q = d\sqrt{mg\tan\theta/k}$ theo @eq:chg-balloon-charge. Năm điện tích là $0{,}28$, $0{,}34$, $0{,}30$, $0{,}38$ và $0{,}31\ \mu\mathrm{C}$. Giá trị trung bình của chúng là $0{,}32\ \mu\mathrm{C}$, và độ lệch chuẩn là $0{,}04\ \mu\mathrm{C}$, tức 12 phần trăm. Con số này gấp ba lần 4 phần trăm của sai số đọc, nên phần lớn độ phân tán không đến từ việc đọc số. Chính điện tích thay đổi: cọ xát không bao giờ cho cùng một điện tích hai lần. Với sai số mô hình 20 phần trăm ở @sec:chg-balloon-lab, hãy ghi $q = 0{,}32 \pm 0{,}06\ \mu\mathrm{C}$.
+Với mỗi lần đo, $\sin\theta = d/(2L)$, và $q = d\sqrt{mg\tan\theta/k}$ theo @eq:chg-balloon-charge. Năm điện tích là $0{,}28$, $0{,}34$, $0{,}30$, $0{,}38$ và $\qty{0.31}{µC}$. Giá trị trung bình của chúng là $\qty{0.32}{µC}$, và độ lệch chuẩn là $\qty{0.04}{µC}$, tức 12 phần trăm. Con số này gấp ba lần 4 phần trăm của sai số đọc, nên phần lớn độ phân tán không đến từ việc đọc số. Chính điện tích thay đổi: cọ xát không bao giờ cho cùng một điện tích hai lần. Với sai số mô hình 20 phần trăm ở @sec:chg-balloon-lab, hãy ghi $q = \qty{0.32}{µC} \pm \qty{0.06}{µC}$.
 :::
 
 ::: answer exr:chg-humid-day
@@ -184,11 +184,11 @@ Do tính đối xứng, $Q$ ở tâm cân bằng với mọi giá trị. Hãy c�
 :::
 
 ::: answer exr:chg-balloon-limit
-Khoảng $4{,}9\ \mu\mathrm{C}$, và một lực đẩy khoảng $\qty{1.3}{N}$, cỡ 46 lần trọng lượng.
+Khoảng $\qty{4.9}{µC}$, và một lực đẩy khoảng $\qty{1.3}{N}$, cỡ 46 lần trọng lượng.
 :::
 
 ::: hint exr:chg-balloon-limit
-Nhân mật độ điện tích mặt khi không khí bị đánh thủng, $\qty{2.7e-5}{C/m^2}$, với diện tích $4\pi r^2$. Bạn sẽ tìm được khoảng $4{,}9\ \mu\mathrm{C}$, và một lực đẩy khoảng $\qty{1.3}{N}$, cỡ 46 lần trọng lượng. Hãy nghĩ xem điều gì xảy ra với các quả bóng từ lâu trước khi chúng đạt tới điện tích đó: trên một quả bóng đã cọ xát, điện tích dày đặc nhất ở đâu?
+Nhân mật độ điện tích mặt khi không khí bị đánh thủng, $\qty{2.7e-5}{C/m^2}$, với diện tích $4\pi r^2$. Bạn sẽ tìm được khoảng $\qty{4.9}{µC}$, và một lực đẩy khoảng $\qty{1.3}{N}$, cỡ 46 lần trọng lượng. Hãy nghĩ xem điều gì xảy ra với các quả bóng từ lâu trước khi chúng đạt tới điện tích đó: trên một quả bóng đã cọ xát, điện tích dày đặc nhất ở đâu?
 :::
 
 ::: answer exr:chg-coulomb-leak

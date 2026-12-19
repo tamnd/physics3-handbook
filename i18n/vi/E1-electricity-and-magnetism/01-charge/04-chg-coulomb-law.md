@@ -46,7 +46,7 @@ $$
 k = \frac{1}{4\pi\varepsilon_0} = \qty{8.99e9}{N m^2/C^2},
 $$ {#eq:chg-coulomb-constant}
 
-trong đó $\varepsilon_0 = 8{,}854 \times 10^{-12}\ \mathrm{F/m}$ là **hằng số điện**. Thừa số $4\pi$ trông lạ ở đây, nhưng nó làm các định luật sau này gọn hơn: định luật Gauss ở Chương 3 không có $4\pi$. Trước năm 2019, giá trị của $\varepsilon_0$ là chính xác theo định nghĩa. Từ năm 2019, SI cố định $e$ thay vào đó, và $\varepsilon_0$ là đại lượng đo được, với độ bất định tương đối dưới $10^{-9}$ [@mohr2025].
+trong đó $\varepsilon_0 = \const[4]{epsilon_0}$ là **hằng số điện**. Thừa số $4\pi$ trông lạ ở đây, nhưng nó làm các định luật sau này gọn hơn: định luật Gauss ở Chương 3 không có $4\pi$. Trước năm 2019, giá trị của $\varepsilon_0$ là chính xác theo định nghĩa. Từ năm 2019, SI cố định $e$ thay vào đó, và $\varepsilon_0$ là đại lượng đo được, với độ bất định tương đối dưới $10^{-9}$ [@mohr2025].
 
 ## Dạng vectơ
 
@@ -101,7 +101,7 @@ $$
 \frac{F_\mathrm{e}}{F_\mathrm{g}} = \frac{k e^2 / r^2}{G m_\mathrm{p}^2 / r^2} = \frac{k e^2}{G m_\mathrm{p}^2} = 1.24 \times 10^{36},
 $$
 
-với $e = \qty{1.602176634e-19}{C}$, $G = \qty{6.674e-11}{m^3 kg^-1 s^-2}$ và $m_\mathrm{p} = \qty{1.673e-27}{kg}$. Trong nguyên tử hiđrô, electron và proton cách nhau khoảng một bán kính Bohr, $a_0 = \qty{5.29e-11}{m}$, và lực hút điện giữa chúng là $k e^2 / a_0^2 = \qty{8.2e-8}{N}$. Lực này nhỏ đối với chúng ta, nhưng nó cho electron một gia tốc khoảng $\qty{9e22}{m/s^2}$, gần bằng $10^{22}$ lần $g$. @fig:chg-electric-gravity so sánh tỉ số của hai proton với tỉ số của hai electron.
+với $e = \const[full]{e}$, $G = \const[4]{G}$ và $m_\mathrm{p} = \const[4]{m_p}$. Trong nguyên tử hiđrô, electron và proton cách nhau khoảng một bán kính Bohr, $a_0 = \const[3]{a_0}$, và lực hút điện giữa chúng là $k e^2 / a_0^2 = \qty{8.2e-8}{N}$. Lực này nhỏ đối với chúng ta, nhưng nó cho electron một gia tốc khoảng $\qty{9e22}{m/s^2}$, gần bằng $10^{22}$ lần $g$. @fig:chg-electric-gravity so sánh tỉ số của hai proton với tỉ số của hai electron.
 :::
 
 ::: figure fig:chg-electric-gravity {fig=e1-01-electric-gravity width=1 alt="A horizontal log scale of force ratios from 1 to 10 to the 40. A long bar for two protons reaches 1.24 times 10 to the 36. A longer bar for two electrons reaches 4.2 times 10 to the 42, beyond the scale end with an arrow. Markers for scale show 10 to the 9 and 10 to the 18."}
@@ -124,6 +124,6 @@ Lực đó gần bằng $10^{20}$ lần trọng lượng của một cốc nư�
 
 ::: check chk:chg-coulomb-law
 1. Hai điện tích cách nhau $\qty{2}{cm}$. Bạn dời chúng ra cách nhau $\qty{6}{cm}$. Lực thay đổi bao nhiêu lần?
-2. Điện tích $q_1 = +3\ \mu\mathrm{C}$ đặt tại gốc toạ độ và $q_2 = -1\ \mu\mathrm{C}$ đặt tại $(\qty{2}{m}, 0, 0)$. Hướng của $\mathbf{r}_{12}$ và hướng của $\mathbf{F}_{12}$ là gì?
+2. Điện tích $q_1 = +\qty{3}{µC}$ đặt tại gốc toạ độ và $q_2 = \qty{-1}{µC}$ đặt tại $(\qty{2}{m}, 0, 0)$. Hướng của $\mathbf{r}_{12}$ và hướng của $\mathbf{F}_{12}$ là gì?
 3. Điện tích $Q$ lớn gấp mười lần điện tích $q$. Điện tích nào chịu lực lớn hơn?
 :::

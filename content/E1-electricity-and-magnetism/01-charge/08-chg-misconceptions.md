@@ -38,5 +38,5 @@ Grounding works both ways. (a) A negative rod pushes electrons from the sphere i
 
 ::: check chk:chg-misconceptions
 1. A hanging ball is attracted by a positive rod. Can you conclude that the ball is negative? What test would tell?
-2. A balloon with $-0.3\ \mu\mathrm{C}$ hangs near a balloon with $-0.1\ \mu\mathrm{C}$. Which one feels the larger force?
+2. A balloon with $\qty{-0.3}{µC}$ hangs near a balloon with $\qty{-0.1}{µC}$. Which one feels the larger force?
 :::

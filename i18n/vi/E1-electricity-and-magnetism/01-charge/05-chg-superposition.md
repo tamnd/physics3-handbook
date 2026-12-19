@@ -31,7 +31,7 @@ Phép chồng chất. Lực $\mathbf{F}_1$ do điện tích dương $q_1$ đẩy
 Để dùng @eq:chg-superposition, hãy theo bốn bước. Vẽ các điện tích và chọn các trục. Vẽ mỗi lực tác dụng lên $q$ thành một mũi tên, với hướng suy ra từ các dấu. Tính độ lớn của mỗi lực bằng @eq:chg-coulomb-magnitude. Rồi cộng các thành phần. Mỗi ví dụ dưới đây đều theo các bước này, với một giản đồ vectơ cho mỗi lực.
 
 ::: example ex:chg-right-angle (Hai lực vuông góc)
-Một điện tích $q_1 = +2{,}0\ \mu\mathrm{C}$ đặt tại gốc toạ độ. Một điện tích $q_2 = -3{,}0\ \mu\mathrm{C}$ đặt tại $x = \qty{0.30}{m}$ trên trục $x$, và $q_3 = +5{,}0\ \mu\mathrm{C}$ đặt tại $y = \qty{0.40}{m}$ trên trục $y$. Tìm lực tác dụng lên $q_1$.
+Một điện tích $q_1 = +\qty{2.0}{µC}$ đặt tại gốc toạ độ. Một điện tích $q_2 = \qty{-3.0}{µC}$ đặt tại $x = \qty{0.30}{m}$ trên trục $x$, và $q_3 = +\qty{5.0}{µC}$ đặt tại $y = \qty{0.40}{m}$ trên trục $y$. Tìm lực tác dụng lên $q_1$.
 
 Điện tích $q_2$ trái dấu, nên nó hút $q_1$ về phía nó, theo hướng $+x$. Điện tích $q_3$ cùng dấu, nên nó đẩy $q_1$ ra xa, theo hướng $-y$, @fig:chg-right-angle. Độ lớn các lực là
 
@@ -53,7 +53,7 @@ Giản đồ vectơ của @ex:chg-right-angle. Hai lực tác dụng lên $q_1$ 
 ## Cân bằng trên một đường thẳng
 
 ::: example ex:chg-line-equilibrium (Điểm không có lực)
-Một điện tích $q_1 = +4{,}0\ \mu\mathrm{C}$ đặt tại $x = 0$ và một điện tích $q_2 = +1{,}0\ \mu\mathrm{C}$ đặt tại $x = d = \qty{0.30}{m}$. Tại điểm nào trên trục $x$ thì một điện tích thứ ba $q$ không chịu lực nào?
+Một điện tích $q_1 = +\qty{4.0}{µC}$ đặt tại $x = 0$ và một điện tích $q_2 = +\qty{1.0}{µC}$ đặt tại $x = d = \qty{0.30}{m}$. Tại điểm nào trên trục $x$ thì một điện tích thứ ba $q$ không chịu lực nào?
 
 Bên ngoài hai điện tích, cả hai lực tác dụng lên $q$ cùng hướng, nên chúng không thể triệt tiêu nhau. Giữa hai điện tích, hai lực ngược hướng nhau, @fig:chg-line-equilibrium. Tại một điểm $x$ nằm giữa chúng, hai lực triệt tiêu nhau khi
 
@@ -71,7 +71,7 @@ $$ {#eq:chg-line-equilibrium}
 :::
 
 ::: figure fig:chg-line-equilibrium {fig=e1-01-line-equilibrium width=1 alt="Upper panel: q1 of 4 microcoulombs at x equal 0 and q2 of 1 microcoulomb at x equal 0.30 m, with a small positive test charge at 0.20 m where two equal and opposite arrows meet. Lower panel: the x component of the force on a positive test charge of 1 microcoulomb against x from 0.03 to 0.27 m. The curve falls from large positive values, crosses zero at x equal 0.20 m, and goes to large negative values near q2."}
-(a) Các điện tích của @ex:chg-line-equilibrium và điểm không có lực. (b) Thành phần $x$ của lực tác dụng lên một điện tích thử $1\ \mu\mathrm{C}$ đặt giữa chúng. Nó đi qua không tại $x = \qty{0.20}{m}$.
+(a) Các điện tích của @ex:chg-line-equilibrium và điểm không có lực. (b) Thành phần $x$ của lực tác dụng lên một điện tích thử $\qty{1}{µC}$ đặt giữa chúng. Nó đi qua không tại $x = \qty{0.20}{m}$.
 :::
 
 Cân bằng này có bền không? Với $q$ dương, dời nó một chút về phía $q_2$: lực đẩy của $q_2$ tăng và lực đẩy của $q_1$ giảm, nên $q$ bị đẩy trở lại. Dọc theo đường thẳng, cân bằng là bền, như đường cong đi xuống của @fig:chg-line-equilibrium cho thấy. Nhưng dời $q$ ra khỏi đường thẳng một chút, cả hai lực đẩy đều có một thành phần hướng ra xa đường thẳng: cân bằng không bền theo hướng đó.
@@ -79,7 +79,7 @@ Cân bằng này có bền không? Với $q$ dương, dời nó một chút về
 ## Tính đối xứng
 
 ::: example ex:chg-square (Bốn điện tích trên một hình vuông)
-Bốn điện tích bằng nhau $q = +1{,}0\ \mu\mathrm{C}$ đặt tại bốn đỉnh của một hình vuông cạnh $a = \qty{0.10}{m}$. Tìm lực tác dụng lên một trong số chúng.
+Bốn điện tích bằng nhau $q = +\qty{1.0}{µC}$ đặt tại bốn đỉnh của một hình vuông cạnh $a = \qty{0.10}{m}$. Tìm lực tác dụng lên một trong số chúng.
 
 Xét điện tích tại đỉnh $(a, a)$, các điện tích còn lại ở $(0, 0)$, $(a, 0)$ và $(0, a)$, @fig:chg-square. Hai điện tích kề bên đẩy dọc theo các cạnh, mỗi lực có độ lớn
 
@@ -117,7 +117,7 @@ Tại tâm, $z = 0$, lực bằng không. Ở xa, với $z \gg R$, $F_z \approx 
 :::
 
 ::: check chk:chg-superposition
-1. Trong @ex:chg-right-angle, điện tích $q_3$ được thay bằng $-5{,}0\ \mu\mathrm{C}$. Thành phần nào của lực thay đổi, và thay đổi thế nào?
+1. Trong @ex:chg-right-angle, điện tích $q_3$ được thay bằng $\qty{-5.0}{µC}$. Thành phần nào của lực thay đổi, và thay đổi thế nào?
 2. Trong @ex:chg-line-equilibrium, cả hai điện tích đều tăng lên mười lần. Bây giờ điểm không có lực ở đâu?
 3. Trong @ex:chg-square, hợp lực tác dụng lên một điện tích thứ năm đặt tại tâm hình vuông là bao nhiêu?
 :::

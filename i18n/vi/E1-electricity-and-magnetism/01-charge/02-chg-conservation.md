@@ -20,7 +20,7 @@ Trong một hệ cô lập, tổng điện tích, tức là tổng của mọi �
 Hai phép thử sự bảo toàn điện tích. (a) Một tia gamma không mang điện tạo ra một electron và một positron ở gần một hạt nhân. Trong từ trường, vết của chúng cong theo hai hướng ngược nhau, vì điện tích của chúng là $-e$ và $+e$. (b) Một neutron tự do phân rã thành một proton, một electron và một phản neutrino. Trong cả hai trường hợp, tổng điện tích bằng không trước và sau quá trình.
 :::
 
-Một tia gamma, tức là một photon không mang điện, có thể biến thành một electron và một positron. Electron có điện tích $-e$ và positron có điện tích $+e$, nên tổng bằng không cả trước và sau. Một neutron tự do, không mang điện, sống trung bình khoảng một phần tư giờ rồi phân rã thành một proton ($+e$), một electron ($-e$) và một phản neutrino (không mang điện). Tổng lại bằng không. Một quá trình vi phạm sự bảo toàn điện tích sẽ là, chẳng hạn, một electron phân rã thành các hạt không mang điện. Máy dò Borexino theo dõi các electron trong hàng tấn chất lỏng suốt nhiều năm và không thấy phân rã nào như vậy. Nếu electron có phân rã, thời gian sống trung bình của nó dài hơn $6{,}6 \times 10^{28}\ \mathrm{yr}$ [@agostini2015], khoảng $5 \times 10^{18}$ lần tuổi của vũ trụ.
+Một tia gamma, tức là một photon không mang điện, có thể biến thành một electron và một positron. Electron có điện tích $-e$ và positron có điện tích $+e$, nên tổng bằng không cả trước và sau. Một neutron tự do, không mang điện, sống trung bình khoảng một phần tư giờ rồi phân rã thành một proton ($+e$), một electron ($-e$) và một phản neutrino (không mang điện). Tổng lại bằng không. Một quá trình vi phạm sự bảo toàn điện tích sẽ là, chẳng hạn, một electron phân rã thành các hạt không mang điện. Máy dò Borexino theo dõi các electron trong hàng tấn chất lỏng suốt nhiều năm và không thấy phân rã nào như vậy. Nếu electron có phân rã, thời gian sống trung bình của nó dài hơn $\qty{6.6e28}{yr}$ [@agostini2015], khoảng $5 \times 10^{18}$ lần tuổi của vũ trụ.
 
 ## Điện tích có đơn vị nhỏ nhất
 
@@ -30,7 +30,7 @@ $$
 q = N e, \qquad N = 0, \pm 1, \pm 2, \dots
 $$ {#eq:chg-quantization}
 
-Đây là **sự lượng tử hoá điện tích**. Từ năm 2019, SI cố định chính xác giá trị của $e$, $e = \qty{1.602176634e-19}{C}$, và định nghĩa coulomb từ giá trị đó. Khi đó một coulomb là điện tích của khoảng $6{,}24 \times 10^{18}$ proton.
+Đây là **sự lượng tử hoá điện tích**. Từ năm 2019, SI cố định chính xác giá trị của $e$, $e = \const[full]{e}$, và định nghĩa coulomb từ giá trị đó. Khi đó một coulomb là điện tích của khoảng $6{,}24 \times 10^{18}$ proton.
 
 Quark, thành phần của proton và neutron, có điện tích $\pm e/3$ và $\pm 2e/3$. Nhưng quark luôn liên kết thành nhóm có tổng điện tích là một bội số nguyên của $e$, và chưa thí nghiệm nào tìm thấy một quark tự do. Với một vật làm từ vật chất thông thường, @eq:chg-quantization nghiệm đúng.
 
@@ -42,7 +42,7 @@ Một quả bóng bay nhận điện tích $q = -\qty{100}{nC}$ từ tóc của 
 Theo @eq:chg-quantization, quả bóng có $N$ electron thừa, với $q = -N e$:
 
 $$
-N = \frac{|q|}{e} = \frac{\qty{1.00e-7}{C}}{\qty{1.602176634e-19}{C}} = 6.24 \times 10^{11}.
+N = \frac{|q|}{e} = \frac{\qty{1.00e-7}{C}}{\const[full]{e}} = 6.24 \times 10^{11}.
 $$
 
 Sáu trăm tỉ electron là một con số lớn, nhưng đó chỉ là một phần nhỏ của số electron trong quả bóng. Một quả bóng bay nặng vài gam có khoảng $10^{24}$ electron, nên chưa tới một electron trên $10^{12}$ đã di chuyển.
@@ -51,7 +51,7 @@ Sáu trăm tỉ electron là một con số lớn, nhưng đó chỉ là một p
 ::: estimate est:chg-water-charge (Điện tích trong một cốc nước)
 Một cốc chứa $\qty{250}{g}$ nước. Các electron của nó mang bao nhiêu điện tích âm?
 
-Một phân tử nước, H₂O, có $1 + 1 + 8 = 10$ electron. Khối lượng mol của nước là $\qty{18.0}{g/mol}$, nên cốc chứa $250 / 18{,}0 = 13{,}9$ mol, và có $13{,}9 \times 10 \times \qty{6.02214076e23}{mol^-1} = 8{,}4 \times 10^{25}$ electron. Điện tích của chúng là
+Một phân tử nước, H₂O, có $1 + 1 + 8 = 10$ electron. Khối lượng mol của nước là $\qty{18.0}{g/mol}$, nên cốc chứa $250 / 18{,}0 = 13{,}9$ mol, và có $13{,}9 \times 10 \times \const[full]{N_A} = 8{,}4 \times 10^{25}$ electron. Điện tích của chúng là
 
 $$
 Q = -(8.4 \times 10^{25}) \, e = -\qty{1.3e7}{C}.
@@ -130,7 +130,7 @@ với độ bất định thống kê 0,07 phần trăm. Độ phân tán của 
 Bảng XX của Millikan: 58 giọt trong 60 ngày [@millikan1913], theo đơn vị SI. (a) Điện tích biểu kiến, dưới dạng $e_1^{2/3}$, theo $1/(pa)$, cùng đường thẳng khớp. Đường thẳng cắt $1/(pa) = 0$ tại $e^{2/3}$. Thanh sai số là độ phân tán của các điểm quanh đường thẳng, như nhau cho mọi giọt, vì Millikan không cho độ bất định của từng giọt. (b) Các phần dư: các điểm trừ đi đường thẳng.
 :::
 
-Giá trị SI là $e = \qty{1.602176634e-19}{C}$. Giá trị của Millikan thấp hơn 0,6 phần trăm, gấp ba lần độ bất định mà ông công bố. @fig:chg-millikan-hist cho thấy sai số không nằm ở đâu. 58 giọt phân tán 0,3 phần trăm, nên giá trị trung bình của chúng có độ bất định thống kê chỉ 0,04 phần trăm. Một sai số chung cho mọi giọt không hiện ra trong độ phân tán. Ở đây đó là độ nhớt của không khí. Năm 1935, Kellström đo lại độ nhớt và thấy nó lớn hơn khoảng 0,4 phần trăm so với giá trị Millikan đã dùng [@kellstrom1935]. Vì $e$ tỉ lệ với $\eta^{3/2}$, một giá trị $\eta$ lớn hơn 0,4 phần trăm làm $e$ tăng 0,6 phần trăm, và khi đó số liệu của Millikan khớp với giá trị hiện đại. Một thí nghiệm cẩn thận có thể sai ở một đại lượng đầu vào, và chỉ một phép đo thứ hai, độc lập, mới phát hiện ra.
+Giá trị SI là $e = \const[full]{e}$. Giá trị của Millikan thấp hơn 0,6 phần trăm, gấp ba lần độ bất định mà ông công bố. @fig:chg-millikan-hist cho thấy sai số không nằm ở đâu. 58 giọt phân tán 0,3 phần trăm, nên giá trị trung bình của chúng có độ bất định thống kê chỉ 0,04 phần trăm. Một sai số chung cho mọi giọt không hiện ra trong độ phân tán. Ở đây đó là độ nhớt của không khí. Năm 1935, Kellström đo lại độ nhớt và thấy nó lớn hơn khoảng 0,4 phần trăm so với giá trị Millikan đã dùng [@kellstrom1935]. Vì $e$ tỉ lệ với $\eta^{3/2}$, một giá trị $\eta$ lớn hơn 0,4 phần trăm làm $e$ tăng 0,6 phần trăm, và khi đó số liệu của Millikan khớp với giá trị hiện đại. Một thí nghiệm cẩn thận có thể sai ở một đại lượng đầu vào, và chỉ một phép đo thứ hai, độc lập, mới phát hiện ra.
 
 ::: figure fig:chg-millikan-hist {fig=e1-01-millikan-hist width=1 alt="A histogram of the charge e of the 58 drops of Table XX after Millikan's correction, in units of 10 to the minus 19 coulomb, from 1.58 to 1.61. The bars form a narrow peak near 1.595. A vertical line marks the mean of the drops, and a second vertical line at 1.602 marks the exact SI value, to the right of all but five drops."}
 Các giá trị $e$ từ 58 giọt của Bảng XX, mỗi giá trị đã hiệu chỉnh bằng $b$ của Millikan. Các giọt phân tán 0,3 phần trăm quanh giá trị trung bình. Giá trị SI của $e$ (đường bên phải) nằm cao hơn giá trị trung bình 0,5 phần trăm, ngoài gần như mọi giọt: các giọt có chung một sai số mà độ phân tán không cho thấy.

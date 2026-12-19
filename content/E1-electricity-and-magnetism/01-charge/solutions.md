@@ -56,7 +56,7 @@ $6.2 \times 10^{12}$ electrons, with a mass of $\qty{5.7e-18}{kg}$.
 :::
 
 ::: solution exr:chg-electron-count
-The number of electrons is $N = \qty{1.0e-6}{C} / e = 6.2 \times 10^{12}$. Their mass is $N m_\mathrm{e} = 6.2 \times 10^{12} \times \qty{9.109e-31}{kg} = \qty{5.7e-18}{kg}$, far too small to weigh.
+The number of electrons is $N = \qty{1.0e-6}{C} / e = 6.2 \times 10^{12}$. Their mass is $N m_\mathrm{e} = 6.2 \times 10^{12} \times \const[4]{m_e} = \qty{5.7e-18}{kg}$, far too small to weigh.
 :::
 
 ::: answer exr:chg-tape-predict
@@ -128,7 +128,7 @@ $F \approx \qty{1.3e25}{N}$, about $2 \times 10^{22}$ times the weight of one pe
 :::
 
 ::: solution exr:chg-people
-A person of $\qty{70}{kg}$ has $(70000/18) \times 10 \times \qty{6.02214076e23}{mol^-1} = 2.3 \times 10^{28}$ electrons. One percent of them carry $q = 0.01 \times 2.3 \times 10^{28} \times e = \qty{3.7e7}{C}$. The force is $F = k q^2 / r^2 = \qty{1.3e25}{N}$. The weight of one person is $\qty{690}{N}$, so the force is about $2 \times 10^{22}$ times the weight. Matter is neutral to far better than one percent.
+A person of $\qty{70}{kg}$ has $(70000/18) \times 10 \times \const[full]{N_A} = 2.3 \times 10^{28}$ electrons. One percent of them carry $q = 0.01 \times 2.3 \times 10^{28} \times e = \qty{3.7e7}{C}$. The force is $F = k q^2 / r^2 = \qty{1.3e25}{N}$. The weight of one person is $\qty{690}{N}$, so the force is about $2 \times 10^{22}$ times the weight. Matter is neutral to far better than one percent.
 :::
 
 ::: answer exr:chg-square-alternating
@@ -140,11 +140,11 @@ Take one charge $+q$. Its two neighbours are $-q$ and pull it along the two side
 :::
 
 ::: answer exr:chg-balloon-trials
-$q = 0.28$, $0.34$, $0.30$, $0.38$ and $0.31\ \mu\mathrm{C}$; the mean is $0.32\ \mu\mathrm{C}$ and the standard deviation 12 percent, three times the reading error. The charge from the rubbing changes from trial to trial.
+$q = 0.28$, $0.34$, $0.30$, $0.38$ and $\qty{0.31}{µC}$; the mean is $\qty{0.32}{µC}$ and the standard deviation 12 percent, three times the reading error. The charge from the rubbing changes from trial to trial.
 :::
 
 ::: solution exr:chg-balloon-trials
-For each trial, $\sin\theta = d/(2L)$, and $q = d\sqrt{mg\tan\theta/k}$ by @eq:chg-balloon-charge. The five charges are $0.28$, $0.34$, $0.30$, $0.38$ and $0.31\ \mu\mathrm{C}$. Their mean is $0.32\ \mu\mathrm{C}$, and their standard deviation is $0.04\ \mu\mathrm{C}$, or 12 percent. This is three times the 4 percent of the reading errors, so the readings do not cause most of the scatter. The charge itself changes: the rubbing does not give the same charge twice. With the 20 percent model error of @sec:chg-balloon-lab, report $q = 0.32 \pm 0.06\ \mu\mathrm{C}$.
+For each trial, $\sin\theta = d/(2L)$, and $q = d\sqrt{mg\tan\theta/k}$ by @eq:chg-balloon-charge. The five charges are $0.28$, $0.34$, $0.30$, $0.38$ and $\qty{0.31}{µC}$. Their mean is $\qty{0.32}{µC}$, and their standard deviation is $\qty{0.04}{µC}$, or 12 percent. This is three times the 4 percent of the reading errors, so the readings do not cause most of the scatter. The charge itself changes: the rubbing does not give the same charge twice. With the 20 percent model error of @sec:chg-balloon-lab, report $q = \qty{0.32}{µC} \pm \qty{0.06}{µC}$.
 :::
 
 ::: answer exr:chg-humid-day
@@ -180,11 +180,11 @@ $Q$ at the centre is balanced for any value, by symmetry. Balance the charge at 
 :::
 
 ::: answer exr:chg-balloon-limit
-About $4.9\ \mu\mathrm{C}$, and a push of about $\qty{1.3}{N}$, some 46 times the weight.
+About $\qty{4.9}{µC}$, and a push of about $\qty{1.3}{N}$, some 46 times the weight.
 :::
 
 ::: hint exr:chg-balloon-limit
-Multiply the surface charge of breakdown, $\qty{2.7e-5}{C/m^2}$, by the area $4\pi r^2$. You should find about $4.9\ \mu\mathrm{C}$, and a push of about $\qty{1.3}{N}$, some 46 times the weight. Think about what happens to the balloons long before they reach that charge: where on a rubbed balloon is the charge densest?
+Multiply the surface charge of breakdown, $\qty{2.7e-5}{C/m^2}$, by the area $4\pi r^2$. You should find about $\qty{4.9}{µC}$, and a push of about $\qty{1.3}{N}$, some 46 times the weight. Think about what happens to the balloons long before they reach that charge: where on a rubbed balloon is the charge densest?
 :::
 
 ::: answer exr:chg-coulomb-leak

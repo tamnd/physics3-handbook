@@ -49,7 +49,7 @@ $$ {#eq:chg-balloon-charge}
 ::: example ex:chg-balloon-data (Dữ liệu: một lần đo)
 Trong một lần đo, mỗi quả bóng có $m = \qty{3.0}{g}$, các sợi chỉ dài $L = \qty{1.00}{m}$, và hai tâm cách nhau $d = \qty{0.40}{m}$. Tìm $q$.
 
-Trước hết $\sin\theta = 0{,}40/2{,}00 = 0{,}20$, nên $\theta = 11{,}5^\circ$ và $\tan\theta = 0{,}204$. Lực đẩy là $F = mg\tan\theta = (\qty{3.0e-3}{kg})(\qty{9.81}{m/s^2})(0{,}204) = \qty{6.0e-3}{N}$. Khi đó
+Trước hết $\sin\theta = 0{,}40/2{,}00 = 0{,}20$, nên $\theta = 11{,}5^\circ$ và $\tan\theta = 0{,}204$. Lực đẩy là $F = mg\tan\theta = (\qty{3.0e-3}{kg})(\const[3]{g})(0{,}204) = \qty{6.0e-3}{N}$. Khi đó
 
 $$
 q = \qty{0.40}{m} \times \sqrt{\frac{\qty{6.0e-3}{N}}{\qty{8.99e9}{N m^2/C^2}}} = \qty{3.3e-7}{C},
@@ -72,7 +72,7 @@ Mô hình là một nguồn sai số lớn hơn. Điện tích không nằm ở 
 
 ## Kiểm tra bằng không khí
 
-$0{,}33\ \mu\mathrm{C}$ có hợp lí không? Không khí thôi là vật cách điện khi điện tích trên một bề mặt quá dày đặc: tia lửa điện phóng ra. Với không khí khô, điều này xảy ra ở gần $\qty{2.7e-5}{C/m^2}$ (Chương 4 giải thích con số này). Một quả bóng bán kính $\qty{12}{cm}$ có diện tích bề mặt $4\pi r^2 = \qty{0.18}{m^2}$, nên nó giữ được nhiều nhất khoảng $4{,}9\ \mu\mathrm{C}$. Điện tích đo được bằng 7 phần trăm giới hạn đó, và chỉ phần đã cọ xát của quả bóng giữ nó, nên điện tích ở phía đã cọ xát dày đặc hơn mức trung bình nhưng vẫn dưới giới hạn. Kết quả vượt qua phép kiểm tra.
+$\qty{0.33}{µC}$ có hợp lí không? Không khí thôi là vật cách điện khi điện tích trên một bề mặt quá dày đặc: tia lửa điện phóng ra. Với không khí khô, điều này xảy ra ở gần $\qty{2.7e-5}{C/m^2}$ (Chương 4 giải thích con số này). Một quả bóng bán kính $\qty{12}{cm}$ có diện tích bề mặt $4\pi r^2 = \qty{0.18}{m^2}$, nên nó giữ được nhiều nhất khoảng $\qty{4.9}{µC}$. Điện tích đo được bằng 7 phần trăm giới hạn đó, và chỉ phần đã cọ xát của quả bóng giữ nó, nên điện tích ở phía đã cọ xát dày đặc hơn mức trung bình nhưng vẫn dưới giới hạn. Kết quả vượt qua phép kiểm tra.
 
 ::: check chk:chg-balloon-lab
 1. Trong @ex:chg-balloon-data, hai quả bóng nhận điện tích gấp đôi. $d$ có tăng gấp đôi không? Dùng $q \approx \sqrt{mg/(2kL)}\, d^{3/2}$.
