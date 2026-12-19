@@ -28,7 +28,6 @@ $$ e_n = \frac{\tau_{n+1}}{\tau_n} , \qquad \text{tại tốc độ va chạm} \
 Âm thanh đi từ sàn tới điện thoại mất cùng một thời gian cho mỗi tiếng gõ, nên độ trễ này triệt tiêu trong các hiệu. Lực cản của không khí nhỏ đối với những quả bóng chậm này, và bạn có thể bỏ qua nó.
 
 Độ bất định của $e_n$ cần được xử lí cẩn thận. Mỗi $e_n$ dùng ba thời điểm gõ, $t_n$, $t_{n+1}$ và $t_{n+2}$, với $\tau_n = t_{n+1} - t_n$ và $\tau_{n+1} = t_{n+2} - t_{n+1}$. Thời điểm ở giữa xuất hiện trong cả hai khoảng, với dấu ngược nhau, nên sai số của $\tau_n$ và $\tau_{n+1}$ không độc lập. Nếu mỗi thời điểm gõ có độ bất định $\sigma$, các đạo hàm riêng của $e_n$ theo ba thời điểm cho
-<!-- phb:allow U003 sigma is the uncertainty of a click time, in seconds; sigma_{e_n} is the uncertainty of the pure number e_n -->
 $$ \sigma_{e_n} = \frac{\sigma}{\tau_n}\,\sqrt{1 + (1 + e_n)^2 + e_n^2} . $$ {#eq:e-uncertainty}
 Hai giá trị liền nhau $e_n$ và $e_{n+1}$ dùng chung khoảng $\tau_{n+1}$, nên sai số của chúng cũng tương quan với nhau. Đừng lấy trung bình chúng như thể chúng độc lập. Qua $N$ lần nảy, tích của các $e_n$ là $\tau_{N+1}/\tau_1$, nên một giá trị trung bình an toàn hơn là $(\tau_{N+1}/\tau_1)^{1/N}$, chỉ dùng khoảng đầu tiên và khoảng cuối cùng.
 

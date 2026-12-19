@@ -89,10 +89,8 @@ nên $\theta_\text{max} = \qty{1.371e-4}{rad}$, tức $0{,}0079^\circ$.
 :::
 
 Gọi bán kính của hai đĩa là $R_1$ và $R_2$, và đặt $d = R_1 + R_2$. Chúng chỉ chạm nhau nếu $b < d$. Tại lúc tiếp xúc, tâm của chúng cách nhau một khoảng $d$, và đường thẳng qua hai tâm hợp với vận tốc của vật 1 một góc $\alpha$, trong đó
-<!-- phb:allow U003 d is the distance between the centres, not a differential -->
 $$ \sin\alpha = \frac{b}{d} , $$ {#eq:contact-angle}
 như @fig:impact-parameter-discs cho thấy. Các đĩa nhẵn chỉ đẩy nhau dọc theo đường nối tâm. Trong hệ quy chiếu khối tâm, thành phần của mỗi vận tốc dọc theo đường đó đổi chiều, còn thành phần vuông góc với nó giữ nguyên, như với một quả bóng nảy khỏi một bức tường. Mỗi vận tốc bị phản xạ qua mặt phẳng tiếp xúc. Góc giữa vận tốc tới và đường nối tâm là $\alpha$, nên vận tốc quay đi một góc $180^\circ - 2\alpha$:
-<!-- phb:allow U003 d is the distance between the centres, not a differential -->
 $$ \theta' = 180^\circ - 2\alpha , \qquad \cos\frac{\theta'}{2} = \frac{b}{d} . $$ {#eq:hard-disc-angle}
 Một cú đập trực diện, $b = 0$, cho $\theta' = 180^\circ$: trong hệ quy chiếu khối tâm, các vật bật thẳng trở lại. Một cú đập sượt, $b \to d$, cho $\theta' \to 0$. Vật 2 bị đẩy dọc theo đường nối tâm, nên trong phòng thí nghiệm nó rời đi theo góc $\alpha$ so với hướng ban đầu. Điều này phù hợp với $\theta_2 = (180^\circ - \theta')/2$.
 
