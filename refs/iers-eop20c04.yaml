@@ -1,0 +1,9 @@
+key: iers-eop20c04
+type: web
+authors: [IERS Earth Orientation Centre]
+title: "EOP (IERS) 20 C04: Earth orientation parameters consistent with ITRF 2020, 1962 to now, at 0h UTC"
+url: https://hpiers.obspm.fr/iers/eop/eopc04/eopc04.1962-now
+accessed: 2026-12-18
+year: 2026
+open: true
+note: The daily length of the day from 1962-01-01 to 2026-11-18, made by the Earth Orientation Centre of the IERS at Paris Observatory (SYRTE). The data set of the lab lab:length-of-day and of the figures of sec:length-of-the-day (data/M1/iers-lod). The method of the C04 series is in Bizouard, Lambert, Gattano, Becker and Richard, J. Geod. 93 (2019) 621-633, doi 10.1007/s00190-018-1186-3.

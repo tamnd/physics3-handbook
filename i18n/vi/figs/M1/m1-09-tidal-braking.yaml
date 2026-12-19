@@ -1,0 +1,6 @@
+# The labels of figs/M1/m1-09-tidal-braking.py in Vietnamese.
+'Moon': 'Mặt Trăng'
+'Earth': 'Trái Đất'
+'orbit': 'quỹ đạo'
+'$3.8\ \mathrm{cm/yr}$': '$3{,}8\ \mathrm{cm/năm}$'
+'A drawing seen from above the North Pole. On the left is the Earth, a circle with an arrow omega that turns anticlockwise. Around it, an ellipse of ocean water has two bulges. The long axis of the ellipse is turned anticlockwise by an angle delta from the line to the Moon, on the right. Arrows show the pull of the Moon on the near bulge and on the far bulge; together they give a torque against the spin of the Earth. At the Moon an arrow F, the pull of the near bulge, points a little forward along the orbit of the Moon, and an arrow outward is labelled 3.8 cm per year.': 'Hình vẽ nhìn từ phía trên Bắc Cực. Bên trái là Trái Đất, một hình tròn có mũi tên omega quay ngược chiều kim đồng hồ. Quanh nó, một elip nước đại dương có hai chỗ phồng. Trục dài của elip quay ngược chiều kim đồng hồ một góc delta so với đường nối đến Mặt Trăng, ở bên phải. Các mũi tên chỉ lực kéo của Mặt Trăng lên chỗ phồng gần và chỗ phồng xa; cùng nhau chúng tạo ra một mômen lực ngược chiều với chuyển động quay của Trái Đất. Ở Mặt Trăng, một mũi tên F, lực kéo của chỗ phồng gần, hướng hơi về phía trước dọc theo quỹ đạo của Mặt Trăng, và một mũi tên hướng ra ngoài ghi 3,8 cm mỗi năm.'

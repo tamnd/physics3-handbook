@@ -1,0 +1,11 @@
+key: capitaine2003
+type: article
+authors: [N. Capitaine, P. T. Wallace, J. Chapront]
+title: "Expressions for IAU 2000 precession quantities"
+journal: "Astronomy & Astrophysics"
+volume: 412
+pages: "567-586"
+year: 2003
+doi: 10.1051/0004-6361:20031539
+open: true
+note: The precession model P03, adopted by the IAU in 2006. Its general precession in longitude is p_A = 5028.796195 arcsec per Julian century at J2000.0, or 50.288 arcsec per year. Chapter 9 of M1 uses it for the period of the precession of the Earth's axis, about 25 800 years.

@@ -1,0 +1,5 @@
+# The labels of figs/M1/m1-09-precession-rate-vs-spin.py in Vietnamese.
+'$\omega\ (\mathrm{rad/s})$': '$\omega\ (\mathrm{rad/s})$'
+'$\Omega\ (\mathrm{rad/s})$': '$\Omega\ (\mathrm{rad/s})$'
+'fast spin': 'quay nhanh'
+'A graph of the precession rate Omega, 0 to 3 radians per second, against the spin omega, 0 to 80 radians per second. A hyperbola falls from the top near omega = 7 and flattens toward the omega axis. The region to the right of omega = 14.8 is tinted and labelled fast spin, Omega less than omega over 10; the curve is solid there and dashed to its left. A dot at omega = 62.8 and Omega = 0.347 marks the wheel at 10 turns each second.': 'Đồ thị tốc độ tuế sai Omega, từ 0 đến 3 radian trên giây, theo tốc độ quay omega, từ 0 đến 80 radian trên giây. Một hyperbol giảm từ phía trên gần omega = 7 và thoải dần về phía trục omega. Vùng bên phải omega = 14,8 được tô màu và ghi quay nhanh, Omega nhỏ hơn omega chia 10; ở đó đường cong là nét liền, và bên trái là nét đứt. Một chấm ở omega = 62,8 và Omega = 0,347 đánh dấu bánh xe ở 10 vòng mỗi giây.'

@@ -1,7 +1,7 @@
 ---
 title: Mômen động lượng
 source: content/M1-mechanics/09-angular-momentum/index.md
-source_hash: "97107ca1"
+source_hash: "9c4f9f60"
 translator: agent:m1ch09
 reviewed_by: ""
 ---
@@ -24,8 +24,10 @@ Sau chương này, bạn có thể:
 - rút ra $\mathrm{d}\mathbf{L}/\mathrm{d}t = \boldsymbol{\tau}$ từ định luật 2 Newton, và chỉ ra khi nào mômen động lượng của một hệ được bảo toàn;
 - dự đoán tốc độ quay của ghế xoay và người ngồi sau khi thay đổi tư thế với sai số 10 phần trăm, và đo nó bằng điện thoại;
 - tìm động năng mà một sự thay đổi tư thế thêm vào hay lấy đi, và công đã tạo ra sự thay đổi đó;
-- rút ra tốc độ tuế sai của con quay hồi chuyển, $\Omega = Mgd/(I\omega)$, và kiểm tra nó bằng một bánh xe đạp;
+- rút ra tốc độ tuế sai của con quay hồi chuyển, $\Omega = Mgd/(I\omega)$, và kiểm tra nó bằng một bánh xe đạp (@sec:precession);
 - đọc những thay đổi của độ dài ngày từ dữ liệu của IERS, và giải thích chúng bằng sự trao đổi mômen động lượng.
+
+Chương này có hai bài thí nghiệm. Trong @lab:swivel-chair bạn quay trên một chiếc ghế xoay với hai chai nước và đo sự thay đổi tốc độ quay của mình bằng điện thoại. Trong @lab:length-of-day bạn đọc số liệu về độ dài của ngày và tìm xem mômen động lượng của Trái Đất đi đâu.
 
 ## Bạn đã sẵn sàng chưa?
 
@@ -47,4 +49,4 @@ Một bánh xe đạp quay nhanh trên trục của nó. Một sợi dây giữ 
 Một bánh xe đạp quay nhanh treo vào một sợi dây buộc ở một đầu trục. Một bàn tay giữ đầu kia của trục nằm ngang. Bánh xe làm gì khi bàn tay buông ra?
 :::
 
-Trước khi đọc tiếp, hãy viết câu trả lời của bạn. Bánh xe rơi xuống, đung đưa trên sợi dây như một con lắc, hay làm điều gì khác? Mục 9.4 trả lời câu hỏi này, và cho biết trục bánh xe chuyển động nhanh đến đâu.
+Trước khi đọc tiếp, hãy viết câu trả lời của bạn. Bánh xe rơi xuống, đung đưa trên sợi dây như một con lắc, hay làm điều gì khác? @sec:precession trả lời câu hỏi này, và cho biết trục bánh xe chuyển động nhanh đến đâu.

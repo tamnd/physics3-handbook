@@ -1,0 +1,5 @@
+# The labels of figs/M1/m1-09-lod-record.py in Vietnamese.
+'$3.1\ \mathrm{ms}$': '$3{,}1\ \mathrm{ms}$'
+'$-0.3\ \mathrm{ms}$': '$-0{,}3\ \mathrm{ms}$'
+'$-4.2\ \mathrm{ms}\ \text{per century}$': '$-4{,}2\ \mathrm{ms}\ \text{mỗi thế kỷ}$'
+'A graph of the length of the day less 86 400 seconds, in milliseconds, against the year from 1962 to 2026. A thin grey line of daily values wiggles up and down by about one millisecond each year. A thick line, the mean over 12 months, rises from about 1.3 ms in 1962 to a peak of 3.1 ms in 1972, falls to about 0.7 ms near 2000, stays there to about 2010, and falls to -0.3 ms in 2022. A dashed straight line through all the days falls by 4.2 ms per century.': 'Đồ thị độ dài ngày trừ đi 86 400 giây, tính bằng mili giây, theo năm từ 1962 đến 2026. Một đường mảnh màu xám gồm các giá trị theo ngày dao động lên xuống khoảng một mili giây mỗi năm. Một đường đậm, giá trị trung bình trên 12 tháng, tăng từ khoảng 1,3 ms năm 1962 lên đỉnh 3,1 ms năm 1972, giảm xuống khoảng 0,7 ms gần năm 2000, giữ ở mức đó đến khoảng năm 2010, rồi giảm xuống -0,3 ms năm 2022. Một đường thẳng nét đứt qua tất cả các ngày giảm 4,2 ms mỗi thế kỷ.'

@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/M1-mechanics/09-angular-momentum/notes.md
-source_hash: "22c6f4d3"
+source_hash: "fdd40776"
 translator: agent:m1ch09
 reviewed_by: ""
 ---
@@ -12,7 +12,11 @@ Mômen động lượng bước vào vật lí qua các hành tinh. Năm 1609, t
 
 Newton không đặt tên cho đại lượng $\mathbf{r}\times\mathbf{p}$. Trong thế kỉ XVIII, Daniel Bernoulli và Leonhard Euler dùng mômen của chuyển động đối với một trục trong từng bài toán riêng lẻ. Năm 1775, Euler phát biểu hai định luật cho một vật có hình dạng bất kì. Tốc độ biến thiên của động lượng bằng tổng lực. Tốc độ biến thiên của mômen động lượng đối với một điểm cố định bằng tổng mômen lực. Ông coi định luật thứ hai là một định luật độc lập, không phải là hệ quả của định luật thứ nhất. Mục 9.2 suy ra định luật này từ định luật thứ nhất, nhưng phải thêm một giả thiết: các lực giữa các hạt nằm trên những đường nối các hạt.
 
-Năm 1894, Étienne-Jules Marey quay phim một con mèo được ông thả rơi ngửa bụng lên trên, và trình bày các hình ảnh ở Viện Hàn lâm Khoa học Paris. Con mèo lật mình trong không khí và tiếp đất bằng bốn chân, dù không có mômen lực nào từ bên ngoài và lúc đầu không có mômen động lượng. Các thành viên của Viện Hàn lâm tranh luận nhiều tuần về việc điều này xảy ra như thế nào. Lời giải không vi phạm định luật bảo toàn mômen động lượng: con mèo quay mình bằng cách thay đổi hình dạng, giống như người đi trên bàn xoay ở Mục 9.3.
+Chuyển động tuế sai của trục Trái Đất được phát hiện rất lâu trước khi có ai giải thích được nó. Khoảng năm 130 TCN, Hipparchus so sánh vị trí các ngôi sao mà ông đo với vị trí do các nhà thiên văn khoảng 150 năm trước ông ghi lại. Mọi ngôi sao đều đã dịch đi gần cùng một góc dọc theo hoàng đạo, như thể bầu trời tự quay chậm. Ông thấy độ dịch ít nhất là một độ mỗi thế kỉ. Newton là người đầu tiên giải thích hiện tượng này, trong Quyển 3 của *Principia*. Trái Đất phình ra ở xích đạo, và Mặt Trời cùng Mặt Trăng hút phần phình đó. Mômen lực của chúng làm trục quay trên một mặt nón [@newton1999, Book 3, Proposition 39]. Các con số của ông chỉ đúng một phần, nhưng ý tưởng chính là ý tưởng của @sec:precession.
+
+Sự dài ra chậm chạp của ngày được phát hiện qua Mặt Trăng. Năm 1695, Edmond Halley so sánh các ghi chép về nhật thực và nguyệt thực từ Babylon và từ các nhà thiên văn Hi Lạp và Ả Rập với các bảng tính thời của ông. Các lần thực cổ không khớp: Mặt Trăng dường như quay quanh Trái Đất nhanh dần từ thế kỉ này sang thế kỉ khác. Đó là gia tốc thế kỉ của Mặt Trăng. Một thế kỉ sau, Pierre-Simon Laplace giải thích một phần của nó bằng một sự thay đổi chậm của quỹ đạo Trái Đất. Năm 1853, John Couch Adams chỉ ra rằng điều đó chỉ giải thích được khoảng một nửa. Phần còn lại hoàn toàn không nằm ở Mặt Trăng. Trái Đất quay chậm hơn, do ma sát của thuỷ triều, nên một đồng hồ đếm theo ngày chạy chậm. Ngày nay, các ghi chép về nhật thực từ Babylon, Trung Quốc, thế giới Ả Rập và châu Âu cho biết độ dài của ngày trong gần ba nghìn năm. Mỗi ghi chép cho biết bóng của Mặt Trăng đã rơi xuống chỗ nào trên Trái Đất. Nếu ngày giữ nguyên độ dài, bóng của nhiều lần nhật thực cổ đã rơi xuống cách đó hàng nghìn kilômét về phía tây. @sec:length-of-the-day trình bày phần vật lí.
+
+Năm 1894, Étienne-Jules Marey quay phim một con mèo được ông thả rơi ngửa bụng lên trên, và trình bày các hình ảnh ở Viện Hàn lâm Khoa học Paris. Con mèo lật mình trong không khí và tiếp đất bằng bốn chân, dù không có mômen lực nào từ bên ngoài và lúc đầu không có mômen động lượng. Các thành viên của Viện Hàn lâm tranh luận nhiều tuần về việc điều này xảy ra như thế nào. Lời giải không vi phạm định luật bảo toàn mômen động lượng: con mèo quay mình bằng cách thay đổi hình dạng, giống như người đi trên bàn xoay ở Mục 9.3, và như @fig:cat-righting cho thấy.
 
 ## Ứng dụng ngày nay
 
@@ -22,7 +26,7 @@ Con quay hồi chuyển của điện thoại trong @lab:swivel-chair không dù
 
 ## Đi tiếp đến đâu
 
-Chương 10 dùng định lí mômen động lượng cho một vật đứng yên: $\mathbf{L}$ luôn bằng không, nên tổng các mômen ngoại lực đối với mọi điểm bằng không. Chương 12 bắt đầu từ $\mathbf{L}$ không đổi của một hành tinh: nó cho định luật diện tích, và cùng với năng lượng, nó đưa quỹ đạo về một chuyển động trên một đường thẳng trong một thế năng hiệu dụng. Chương 13 mô tả chuyển động trong một hệ quy chiếu quay, nơi xuất hiện lực Coriolis của con quay hồi chuyển trong điện thoại. Các tập sau đưa mômen động lượng đi xa hơn nhiều. Tập M3 suy ra định luật bảo toàn của nó từ tính đối xứng của không gian đối với phép quay và xét vật có hình dạng bất kì bằng tenxơ quán tính. Tập E1 nối mômen động lượng của electron trong nguyên tử với mômen từ của nó. Trong cơ học lượng tử, ở các tập Q1 và Q2, mômen động lượng chỉ thay đổi theo từng bậc bằng hằng số Planck rút gọn $\hbar$. Electron có một mômen động lượng riêng mà không chuyển động quay nào của một quả cầu nhỏ giải thích được.
+Chương 10 dùng định lí mômen động lượng cho một vật đứng yên: $\mathbf{L}$ luôn bằng không, nên tổng các mômen ngoại lực đối với mọi điểm bằng không. Chương 12 bắt đầu từ $\mathbf{L}$ không đổi của một hành tinh: nó cho định luật diện tích, và cùng với năng lượng, nó đưa quỹ đạo về một chuyển động trên một đường thẳng trong một thế năng hiệu dụng. Chương 13 mô tả chuyển động trong một hệ quy chiếu quay, nơi xuất hiện lực Coriolis của con quay hồi chuyển trong điện thoại. Các tập sau đưa mômen động lượng đi xa hơn nhiều. @sec:l-not-parallel-to-omega đã cho thấy $\mathbf{L}$ và $\boldsymbol{\omega}$ không nhất thiết cùng phương. Tập M3 viết $\mathbf{L}$ cho một vật có hình dạng bất kì bằng tenxơ quán tính, một ma trận biến $\boldsymbol{\omega}$ thành $\mathbf{L}$, và giải đầy đủ bài toán con quay cùng chuyển động chương động của nó. Tập M3 cũng suy ra định luật bảo toàn mômen động lượng từ tính đối xứng của không gian đối với phép quay. Tập E1 nối mômen động lượng của electron trong nguyên tử với mômen từ của nó. Trong cơ học lượng tử, ở các tập Q1 và Q2, mômen động lượng chỉ thay đổi theo từng bậc bằng hằng số Planck rút gọn $\hbar$. Electron có một mômen động lượng riêng mà không chuyển động quay nào của một quả cầu nhỏ giải thích được.
 
 ## Sách khác
 

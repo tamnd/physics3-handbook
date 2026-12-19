@@ -131,6 +131,115 @@ $\mathrm{d}\mathbf{L}_{\text{cm}}/\mathrm{d}t = \sum_i \mathbf{r}_i'\times\mathb
 Differentiate the orbital part: $\mathrm{d}(\mathbf{R}_\mathrm{cm}\times M\mathbf{v}_\mathrm{cm})/\mathrm{d}t = \mathbf{v}_\mathrm{cm}\times M\mathbf{v}_\mathrm{cm} + \mathbf{R}_\mathrm{cm}\times M\dot{\mathbf{v}}_\mathrm{cm} = \mathbf{R}_\mathrm{cm}\times\mathbf{F}^{\text{ext}}$. Split the external torque about $O$ with $\mathbf{r}_i = \mathbf{R}_\mathrm{cm} + \mathbf{r}_i'$: $\sum_i \mathbf{r}_i\times\mathbf{F}_i^{\text{ext}} = \mathbf{R}_\mathrm{cm}\times\mathbf{F}^{\text{ext}} + \sum_i \mathbf{r}_i'\times\mathbf{F}_i^{\text{ext}}$. Subtract the first equation from @eq:torque-angular-momentum-system. Only the positions and the velocities relative to the centre of mass remain, and the point $O$ and the acceleration of the centre of mass have dropped out.
 :::
 
+::: answer exr:top-precession
+(a) $\Omega = \qty{2.34}{rad/s}$; one turn takes $\qty{2.7}{s}$. (b) Yes: $\Omega/\omega = 0.015$. (c) Nothing. (d) It becomes faster.
+:::
+
+::: solution exr:top-precession
+(a) The spin is $\omega = 2\pi f = \qty{157}{rad/s}$, so $L = I\omega = \qty{0.0251}{kg m^2/s}$. The torque of the weight about the tip is $Mgd\sin\theta$, and the part of $\mathbf{L}$ that turns is $L\sin\theta$. So, as in @sec:precession,
+$$ \Omega = \frac{Mgd}{I\omega} = \frac{0.20\times9.81\times0.030}{1.6\times10^{-4}\times157}\ \mathrm{rad/s} = \qty{2.34}{rad/s} , $$
+and one turn of the axis takes $2\pi/\Omega = \qty{2.7}{s}$.
+
+(b) $\Omega/\omega = 2.34/157 = 0.015$, much less than 1, so the formula holds.
+
+(c) Nothing. The factor $\sin\theta$ is in the torque and in the turning part of $\mathbf{L}$, so it cancels.
+
+(d) $\Omega$ is proportional to $1/\omega$, so the precession becomes faster as the spin falls. When $\Omega$ is no longer small next to $\omega$, the top wobbles and falls.
+:::
+
+::: answer exr:gyro-hands
+(a) $\qty{5.7}{N m}$, level and pointing back toward you. (b) $\qty{19}{N}$; the right hand pushes up and the left hand pushes down. (c) The right hand pushes up with $\qty{29}{N}$ and the left hand pulls down with $\qty{9.0}{N}$. (d) The forces change places.
+:::
+
+::: solution exr:gyro-hands
+(a) The axle turns about the vertical, so $\mathbf{L}$ turns too. Its tip moves on a circle of radius $L$ at the rate $\Omega$, so $|\mathrm{d}\mathbf{L}/\mathrm{d}t| = \Omega L = 0.50\times11.3\ \mathrm{N\,m} = \qty{5.7}{N m}$. Your turn to the left is counterclockwise, seen from above, so the tip of $\mathbf{L}$ moves from your left toward your back. By the angular momentum theorem, your hands must give this torque, level and pointing back toward you.
+
+(b) Two vertical forces $F$ and $-F$ at the two ends of the axle give the torque $F\times\qty{0.30}{m}$, level and along the line at right angles to the axle. So $F = \qty{5.65}{N m}/\qty{0.30}{m} = \qty{19}{N}$. Take $x$ to your right, $y$ forward and $z$ up. An upward force at your right hand, at $x = \qty{0.15}{m}$, gives a torque along $\hat{\mathbf{x}}\times\hat{\mathbf{z}} = -\hat{\mathbf{y}}$, toward you. So the right hand pushes up and the left hand pushes down.
+
+(c) Each hand also carries half the weight, $\tfrac12\times2.0\times9.81\ \mathrm{N} = \qty{9.8}{N}$. The right hand pushes up with $9.8 + 18.8 = \qty{29}{N}$. The left hand gives $9.8 - 18.8 = \qty{-9.0}{N}$: it must pull down with $\qty{9.0}{N}$.
+
+(d) The tip of $\mathbf{L}$ now moves forward, so the torque points away from you. The left hand must push up harder and the right hand must pull down. The wheel seems to twist in your hands, in a direction that you do not expect.
+:::
+
+::: answer exr:turntable-wheel
+(a) $\qty{1.6}{rad/s}$, counterclockwise seen from above, the way the wheel first spun. (b) $\qty{3.8}{J}$, from the work of your arms. (c) $\qty{0.80}{rad/s}$. (d) The push of the wheel on your hands.
+:::
+
+::: solution exr:turntable-wheel
+(a) The bearing of the stool gives no torque about its vertical axis, so the vertical part of the total angular momentum is constant. Take up as positive. At the start it is $I_\mathrm{w}\omega = 0.12\times20\ \mathrm{kg\,m^2/s} = \qty{2.4}{kg m^2/s}$. At the end the wheel has $-I_\mathrm{w}\omega$, and you, the stool and the wheel turn at $\Omega$:
+$$ I\Omega - I_\mathrm{w}\omega = I_\mathrm{w}\omega , \qquad \Omega = \frac{2I_\mathrm{w}\omega}{I} = \frac{2\times2.4}{3.0}\ \mathrm{rad/s} = \qty{1.6}{rad/s} . $$
+$\Omega$ is positive: you turn counterclockwise, seen from above, the way the wheel first spun.
+
+(b) $K = \tfrac12 I\Omega^2 = \tfrac12\times3.0\times1.6^2\ \mathrm{J} = \qty{3.8}{J}$. The spin energy of the wheel is the same as at the start, so your arms did this work. While you turn the axle, the wheel pushes back on your hands, as in @exr:gyro-hands, and your arms move against this push.
+
+(c) With the axle level, the spin of the wheel has no vertical part, so $I\Omega = I_\mathrm{w}\omega$ and $\Omega = 2.4/3.0\ \mathrm{rad/s} = \qty{0.80}{rad/s}$.
+
+(d) To turn $\mathbf{L}$ of the wheel, your hands give it a torque. By the third law the wheel gives an opposite torque to your hands. That torque has a vertical part, and it turns you and the stool. For the whole system of you, the stool and the wheel these forces are internal, so the total angular momentum stays the same.
+:::
+
+::: answer exr:dumbbell-bearings
+(a) $\qty{0.20}{kg m^2/s}$ along the shaft and $\qty{0.35}{kg m^2/s}$ at right angles to it. (b) $\qty{6.9}{N m}$. (c) $\qty{14}{N}$, in opposite directions, about 1.4 times the weight of the balls. (d) $\alpha = 0$ and $\alpha = \qty{90}{°}$.
+:::
+
+::: hint exr:dumbbell-bearings
+Write $\mathbf{L}$ of one ball as $m\,\mathbf{r}\times(\boldsymbol{\omega}\times\mathbf{r})$ and split it into a part along the shaft and a part at right angles to it. The second part is fixed to the rod and turns with it, so its tip moves on a circle at the rate $\omega$. The bearings must give the torque $\omega L_\perp$ with two opposite forces $2b$ apart.
+:::
+
+::: solution exr:dumbbell-bearings
+(a) Take $z$ along the shaft, and the rod in the $xz$ plane at this moment. One ball is at $\mathbf{r} = a(\sin\alpha, 0, \cos\alpha)$ and moves with $\mathbf{v} = \boldsymbol{\omega}\times\mathbf{r} = a\omega\sin\alpha\,\hat{\mathbf{y}}$. Then
+$$ m\,\mathbf{r}\times\mathbf{v} = ma^2\omega\sin\alpha\,(-\cos\alpha, 0, \sin\alpha) . $$
+The other ball is at $-\mathbf{r}$ with $-\mathbf{v}$ and gives the same vector. So $L_z = 2ma^2\omega\sin^2\alpha = 2\times0.50\times0.20^2\times20\times0.25\ \mathrm{kg\,m^2/s} = \qty{0.20}{kg m^2/s}$. The part at right angles to the shaft is $L_\perp = 2ma^2\omega\sin\alpha\cos\alpha = \qty{0.35}{kg m^2/s}$, in the plane of the rod and the shaft. $\mathbf{L}$ is not along $\boldsymbol{\omega}$, as in @sec:l-not-parallel-to-omega.
+
+(b) The rod turns about $z$, and $\mathbf{L}$ is fixed to the rod, so its perpendicular part turns at $\omega$. Its tip moves on a circle of radius $L_\perp$, so
+$$ \tau = \omega L_\perp = 2ma^2\omega^2\sin\alpha\cos\alpha = 20\times0.346\ \mathrm{N\,m} = \qty{6.9}{N m} . $$
+The torque is at right angles to the shaft and to the plane of the rod, and it turns with the rod.
+
+(c) The two bearings give equal and opposite forces $F$ at the distance $2b$ apart, so $F = \tau/(2b) = 6.93/0.50\ \mathrm{N} = \qty{14}{N}$. The shaft pushes on each bearing with the opposite force, which turns with the rod and shakes the bearing at the rate of the shaft. The weight of the balls is $2\times0.50\times9.81\ \mathrm{N} = \qty{9.8}{N}$, so the force is about 1.4 times the weight, and it grows as $\omega^2$.
+
+(d) $\sin\alpha\cos\alpha = 0$ at $\alpha = 0$ and at $\alpha = \qty{90}{°}$. Then $\mathbf{L}$ is along the shaft. A wheel whose mass is balanced about the axle, so that it stays where you put it at rest, can still have $\mathbf{L}$ not parallel to $\boldsymbol{\omega}$. Then the axle needs a turning torque at each turn, and the wheel shakes at speed. A dynamic balance adds small masses so that $\mathbf{L}$ lies along the axle.
+:::
+
+::: answer exr:bicycle-upright
+(a) $\qty{2.0}{kg m^2/s}$. (b) $\qty{68}{N m}$; $\qty{17}{rad/s}$, which is not plausible. (c) $\qty{2.0}{N m}$, about 3 percent of (b). (d) $\qty{29}{m}$ and $\qty{2.0}{°}$. (e) A small part: they help the front wheel steer into the lean.
+:::
+
+::: solution exr:bicycle-upright
+(a) The rim gives $I = mr^2 = 1.2\times0.34^2\ \mathrm{kg\,m^2} = \qty{0.139}{kg m^2}$. The wheel rolls, so $\omega = v/r = \qty{14.7}{rad/s}$, and $L = I\omega = \qty{2.0}{kg m^2/s}$.
+
+(b) $\tau = Mgh\sin\qty{5}{°} = \qty{80}{kg}\times\const[3]{g_n}\times\qty{1.0}{m}\times0.0872 = \qty{68}{N m}$. If the two wheels took this torque, they would precess at $\Omega = \tau/(2L) = \qty{17}{rad/s}$, nearly three turns each second. No bicycle does this. The gyroscopes are much too weak to hold the lean.
+
+(c) To turn the axle of the front wheel at $\qty{1.0}{rad/s}$, the handlebar must give $\tau = L\Omega = \qty{2.0}{N m}$. That is about 3 percent of the torque of gravity in (b).
+
+(d) In a turn of radius $R$ the bicycle balances when the friction of the road gives the centripetal force, so $\tan\phi = v^2/(gR)$, and
+$$ R = \frac{v^2}{g\tan\phi} = \frac{(\qty{5.0}{m/s})^2}{\const[3]{g_n}\times0.0875} = \qty{29}{m} . $$
+The steering angle is about $\qty{1.0}{m}/R = \qty{0.034}{rad} = \qty{2.0}{°}$. A small turn of the handlebar is enough.
+
+(e) The bicycle stays up because the rider, and the shape of the fork, steer the front wheel into the lean. The gyroscopes help a little. When the bicycle leans to the right, the torque of gravity turns $\mathbf{L}$ of the front wheel, and the wheel steers to the right, into the lean. A bicycle with an extra wheel that cancels the angular momentum of the front wheel can still be ridden [@jones1970], so the gyroscopes are not necessary.
+:::
+
+::: answer exr:greenland-day
+(b) $\qty{6.0e31}{kg m^2}$. (c) $\qty{0.065}{s}$ longer. (d) The rise of the land under the ice and the uneven oceans.
+:::
+
+::: hint exr:greenland-day
+The moment of inertia of a mass $m$ is $m\langle r_\perp^2\rangle$, with $r_\perp$ the distance from the axis. Compare $r_\perp^2$ of the ice at its latitude with the mean $\tfrac23R_\mathrm{E}^2$ of the water spread over the globe. No external torque acts, so $I\omega$ stays the same and $\Delta T/T = \Delta I/I_\mathrm{E}$.
+:::
+
+::: solution exr:greenland-day
+(a) A point at the angle $\theta$ from the axis has $r_\perp = R_\mathrm{E}\sin\theta$. The area of a band of the sphere is $2\pi R_\mathrm{E}^2\sin\theta\,\mathrm{d}\theta$, so the mean is
+$$ \langle r_\perp^2\rangle = \frac{R_\mathrm{E}^2}{4\pi}\int_0^{\pi} 2\pi\sin^3\theta\,\mathrm{d}\theta = \frac{R_\mathrm{E}^2}{2}\times\frac43 = \frac23 R_\mathrm{E}^2 . $$
+
+(b) At the latitude $\lambda$ the ice has $r_\perp = R_\mathrm{E}\cos\lambda$, and $\cos^2\qty{72}{°} = 0.095$. So
+$$ \Delta I = MR_\mathrm{E}^2\left(\tfrac23 - \cos^2\lambda\right) = 2.6\times10^{18}\times(6.371\times10^{6})^2\times0.571\ \mathrm{kg\,m^2} = \qty{6.0e31}{kg m^2} . $$
+The water moves away from the axis, so $I$ grows.
+
+(c) No external torque acts, so $I\omega$ is constant and the length of the day is proportional to $I$. Then
+$$ \frac{\Delta T}{T} = \frac{\Delta I}{I_\mathrm{E}} = \frac{6.0\times10^{31}}{8.03\times10^{37}} = 7.5\times10^{-7} , $$
+and $\Delta T = 7.5\times10^{-7}\times\qty{86164}{s} = \qty{0.065}{s}$. The day grows longer by about 65 ms. The length of the day is measured to about $\qty{0.01}{ms}$, so this change is large.
+
+(d) The rock under Greenland rises slowly when the weight of the ice is gone, which moves mass back toward the axis. The oceans are not even over the globe, and the water does not spread evenly: the sea falls near Greenland, because the ice no longer pulls on it. These effects change the answer by perhaps a third, but not its sign or its size.
+:::
+
 ::: answer exr:chair-lab-result
 (a) $k = 2.07$. (b) $\qty{7.2}{J}$ before and $\qty{14.0}{J}$ after. (c) $\qty{6.8}{J}$, from the chemical energy of the muscles.
 :::
@@ -153,4 +262,20 @@ Differentiate the orbital part: $\mathrm{d}(\mathbf{R}_\mathrm{cm}\times M\mathb
 (b) The torque is constant, so $L$ falls in a straight line whatever $I(t)$ does: $L(\qty{4.0}{s} + T) = L_4 - \tau_f T$. Then $\omega(\qty{4.0}{s}) = L_4/I_{\text{out}}$ and $\omega(\qty{4.0}{s} + T) = (L_4 - \tau_f T)/I_{\text{in}}$, and their ratio is the formula. Here $L_4 = 5.65\times2.05 - 0.25\times4.0 = \qty{10.58}{kg m^2/s}$. The formula gives the same four values as the program.
 
 (c) $\tau_f T/L_4 = 0.25\times0.4/10.58 = 0.0095$, so friction lowers the ratio by about $0.9$ percent. That is about the size of the spread of the runs in the lab, so a quick pull matters.
+:::
+
+::: answer exr:lod-seasons
+(a) Longest in April, shortest in July; the range is $\qty{1.08}{ms}$. (b) $\qty{7.3e25}{kg m^2/s}$. (c) $\qty{5.3e-7}{rad/s}$, or $\qty{3.4}{m/s}$ at the equator. (d) In the northern winter and spring.
+:::
+
+::: solution exr:lod-seasons
+(a) The largest excess is $\qty{0.37}{ms}$ in April, with March almost the same, and the smallest is $\qty{-0.71}{ms}$ in July. The range is $\Delta T = \qty{1.08}{ms}$.
+
+(b) $L = I_\mathrm{E}\omega$ with $\omega = 2\pi/T$, so a small change of the day gives $\Delta L/L = \Delta T/T$. With $L = \qty{5.86e33}{kg m^2/s}$ from @ex:earth-spin-l,
+$$ \Delta L = L\,\frac{\Delta T}{T} = 5.86\times10^{33}\times\frac{1.08\times10^{-3}}{86400}\ \mathrm{kg\,m^2/s} = \qty{7.3e25}{kg m^2/s} . $$
+The solid Earth turns slowest in March and April, so it has given this angular momentum to the air.
+
+(c) $I_\mathrm{a} = \tfrac23\times5.1\times10^{18}\times(6.371\times10^{6})^2\ \mathrm{kg\,m^2} = \qty{1.38e32}{kg m^2}$. Then $\Delta\omega_\mathrm{a} = \Delta L/I_\mathrm{a} = \qty{5.3e-7}{rad/s}$. At the equator, $\Delta u = R_\mathrm{E}\Delta\omega_\mathrm{a} = \qty{3.4}{m/s}$. A change of the mean wind of a few metres each second, over the whole globe, is enough.
+
+(d) The air has the most angular momentum, in the direction of the turn of the Earth, when the solid Earth has the least. That is when the day is longest: in the northern winter and spring. Then the strong winds from the west in the northern half of the globe carry the extra angular momentum.
 :::

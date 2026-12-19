@@ -1,0 +1,11 @@
+key: williams2016
+type: article
+authors: [James G. Williams, Dale H. Boggs]
+title: "Secular tidal changes in lunar orbit and Earth rotation"
+journal: Celestial Mechanics and Dynamical Astronomy
+volume: 126
+year: 2016
+pages: "89-129"
+doi: 10.1007/s10569-016-9702-3
+open: false
+note: Lunar laser ranging gives the tidal rates of the lunar orbit, among them da/dt = 38.30 ± 0.08 mm per year for the semimajor axis; the geophysical tide model gives a tidal increase of the length of the day of 2.395 ms per century. Chapter 9 of M1 uses the recession of the Moon in sec:length-of-the-day.
