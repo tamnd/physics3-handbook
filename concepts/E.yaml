@@ -305,3 +305,39 @@
     en: [resistances]
   home: E1/06-current
   prerequisites: [electric-current, electric-potential]
+- id: magnetic-field
+  term:
+    en: magnetic field
+    vi: từ trường
+  forms:
+    en: [magnetic fields]
+  home: E1/07-magnetic-field/01-mag-field
+  prerequisites: [force, velocity, electric-charge]
+- id: tesla
+  term:
+    en: tesla
+    vi: tesla
+  home: E1/07-magnetic-field/01-mag-field
+  prerequisites: [magnetic-field]
+- id: lorentz-force
+  term:
+    en: Lorentz force
+    vi: lực Lorentz
+  home: E1/07-magnetic-field/01-mag-field
+  prerequisites: [magnetic-field, electric-field]
+- id: cyclotron-frequency
+  term:
+    en: cyclotron frequency
+    vi: tần số cyclotron
+  forms:
+    en: [cyclotron frequencies]
+  home: E1/07-magnetic-field/02-mag-motion
+  prerequisites: [magnetic-field, centripetal-force]
+- id: velocity-selector
+  term:
+    en: velocity selector
+    vi: bộ lọc vận tốc
+  forms:
+    en: [velocity selectors]
+  home: E1/07-magnetic-field/02-mag-motion
+  prerequisites: [lorentz-force]
