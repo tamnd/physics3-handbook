@@ -38,7 +38,7 @@ reviewed_by: ""
 
 ::: answer chk:efl-continuous
 1. $\lambda = Q/L = -\qty{4.0}{nC}/\qty{2.0}{m} = -\qty{2.0}{nC/m}$.
-2. $E = 2k\lambda/x = 2 \times 8{,}99 \times 10^9 \times 1{,}0 \times 10^{-9}/\qty{0.020}{N/C} = \qty{9.0e2}{N/C}$.
+2. $E = 2k\lambda/x = 2 \times 8{,}99 \times 10^9 \times 1{,}0 \times 10^{-9}/0{,}020\ \mathrm{N/C} = \qty{9.0e2}{N/C}$.
 3. Bằng không. Mỗi phần tử của vòng có một phần tử cùng điện tích ở phía đối diện, cách tâm cùng một khoảng, và điện trường của chúng tại tâm triệt tiêu nhau.
 4. Với tấm phẳng rộng, điện trường không đổi. Với dây dài, điện trường giảm 2 lần. Với điện tích điểm, điện trường giảm 4 lần.
 :::
@@ -97,7 +97,7 @@ Lực tác dụng lên electron phải hướng lên. Electron mang điện âm,
 :::
 
 ::: answer exr:efl-balloon
-Khoảng $5\ \mathrm{\mu C}$, tức $3 \times 10^{13}$ electron thừa.
+Khoảng $\qty{5}{µC}$, tức $3 \times 10^{13}$ electron thừa.
 :::
 
 ::: solution exr:efl-balloon
@@ -201,7 +201,7 @@ $\qty{3.7e4}{N/C}$.
 :::
 
 ::: answer exr:efl-inkjet
-(a) $9{,}4 \times 10^5$ electron. (b) \qty{0.50}{mm}. (c) $4{,}9\ \mu\mathrm{m}$, bằng 1 % của độ lệch: trọng lực hầu như không quan trọng.
+(a) $9{,}4 \times 10^5$ electron. (b) \qty{0.50}{mm}. (c) $\qty{4.9}{µm}$, bằng 1 % của độ lệch: trọng lực hầu như không quan trọng.
 :::
 
 ::: solution exr:efl-inkjet
@@ -209,7 +209,7 @@ $\qty{3.7e4}{N/C}$.
 
 (b) Khối lượng của giọt mực là $\rho\,\tfrac43\pi r^3 = 1000 \times \tfrac43\pi (30 \times 10^{-6})^3\ \mathrm{kg} = \qty{1.13e-10}{kg}$, và gia tốc của nó là $a = qE/m = 1{,}5 \times 10^{-13} \times 1{,}0 \times 10^6/(1{,}13 \times 10^{-10})\ \mathrm{m/s^2} = \qty{1.33e3}{m/s^2}$. Nó ở giữa hai bản trong thời gian $t = 0{,}010/20\ \mathrm{s} = \qty{5.0e-4}{s}$ và rời hai bản cách đường đi ban đầu $\tfrac12 at^2 = \qty{0.17}{mm}$, với $\tan\theta = at/v_0 = 0{,}033$. Trên \qty{1.0}{cm} tiếp theo nó dịch thêm $\qty{0.33}{mm}$, nên nó đến giấy cách đường thẳng ban đầu $\qty{0.50}{mm}$.
 
-(c) Quãng bay đến giấy mất $0{,}020/20\ \mathrm{s} = \qty{1.0}{ms}$, và giọt mực rơi $\tfrac12 g t^2 = 4{,}9\ \mu\mathrm{m}$, bằng 1 % của độ lệch. Tỉ số $g/a = 0{,}0074$ cho cùng kết luận: lực điện lớn gấp 135 lần trọng lượng. Máy in có thể bỏ qua trọng lực, hoặc hiệu chỉnh nó một lần cho mọi giọt.
+(c) Quãng bay đến giấy mất $0{,}020/20\ \mathrm{s} = \qty{1.0}{ms}$, và giọt mực rơi $\tfrac12 g t^2 = \qty{4.9}{µm}$, bằng 1 % của độ lệch. Tỉ số $g/a = 0{,}0074$ cho cùng kết luận: lực điện lớn gấp 135 lần trọng lượng. Máy in có thể bỏ qua trọng lực, hoặc hiệu chỉnh nó một lần cho mọi giọt.
 :::
 
 ::: answer exr:efl-thomson
@@ -217,7 +217,7 @@ $\qty{3.7e4}{N/C}$.
 :::
 
 ::: solution exr:efl-thomson
-(a) Với lần đo đầu tiên, $B = 5{,}5 \times 10^{-4}\ \mathrm{T}$, $E = \qty{1.5e4}{N/C}$ và $\theta = 8/110 = 0{,}0727$. Khi đó $v = E/B = \qty{2.73e7}{m/s}$ và
+(a) Với lần đo đầu tiên, $B = \qty{5.5e-4}{T}$, $E = \qty{1.5e4}{N/C}$ và $\theta = 8/110 = 0{,}0727$. Khi đó $v = E/B = \qty{2.73e7}{m/s}$ và
 $$ \frac{m}{e} = \frac{B^2 l}{E\theta} = \frac{(5.5 \times 10^{-4})^2 \times 0.05}{1.5 \times 10^4 \times 0.0727}\ \mathrm{kg/C} = \qty{1.39e-11}{kg/C} . $$
 Các lần đo khác cho tốc độ 2,78, 2,27, 2,38, 2,17, 3,6 và $\qty{2.78e7}{m/s}$ và các giá trị của đáp số. Thomson đã in 1,3, 1,1, 1,2, 1,5, 1,5, 1,3 và $\qty{1.1e-11}{kg/C}$. Với bốn lần đo, giá trị ông in khác giá trị tính theo công thức từ 6 đến 8 %, có lẽ vì ông đã làm tròn các số liệu đầu vào của bảng.
 
@@ -251,7 +251,7 @@ Các lần đo khác cho tốc độ 2,78, 2,27, 2,38, 2,17, 3,6 và $\qty{2.78e
 :::
 
 ::: answer exr:efl-can-result
-(a) $\qty{9.0e4}{N/C}$. (b) $\qty{4.0e-7}{C}$, khoảng $2{,}5 \times 10^{12}$ electron. (c) Nó lớn hơn $0{,}33\ \mu\mathrm{C}$ 20 %, cùng bậc độ lớn.
+(a) $\qty{9.0e4}{N/C}$. (b) $\qty{4.0e-7}{C}$, khoảng $2{,}5 \times 10^{12}$ electron. (c) Nó lớn hơn $\qty{0.33}{µC}$ 20 %, cùng bậc độ lớn.
 :::
 
 ::: solution exr:efl-can-result

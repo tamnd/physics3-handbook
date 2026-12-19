@@ -34,7 +34,7 @@ title: Solutions
 
 ::: answer chk:efl-continuous
 1. $\lambda = Q/L = -\qty{4.0}{nC}/\qty{2.0}{m} = -\qty{2.0}{nC/m}$.
-2. $E = 2k\lambda/x = 2 \times 8.99 \times 10^9 \times 1.0 \times 10^{-9}/\qty{0.020}{N/C} = \qty{9.0e2}{N/C}$.
+2. $E = 2k\lambda/x = 2 \times 8.99 \times 10^9 \times 1.0 \times 10^{-9}/0.020\ \mathrm{N/C} = \qty{9.0e2}{N/C}$.
 3. Zero. Each piece of the ring has a piece of the same charge on the opposite side, at the same distance from the centre, and their fields at the centre cancel.
 4. For the large sheet, the field does not change. For the long wire, it falls by a factor of 2. For the point charge, it falls by a factor of 4.
 :::
@@ -93,7 +93,7 @@ The force on the electron must point up. The electron is negative, so the field 
 :::
 
 ::: answer exr:efl-balloon
-About $5\ \mathrm{\mu C}$, or $3 \times 10^{13}$ extra electrons.
+About $\qty{5}{µC}$, or $3 \times 10^{13}$ extra electrons.
 :::
 
 ::: solution exr:efl-balloon
@@ -197,7 +197,7 @@ The offset on the screen is $(eEl/m_e v_0^2)(l/2 + D)$, in proportion to $E$. To
 :::
 
 ::: answer exr:efl-inkjet
-(a) $9.4 \times 10^5$ electrons. (b) \qty{0.50}{mm}. (c) $4.9\ \mu\mathrm{m}$, 1 % of the deflection: gravity hardly matters.
+(a) $9.4 \times 10^5$ electrons. (b) \qty{0.50}{mm}. (c) $\qty{4.9}{µm}$, 1 % of the deflection: gravity hardly matters.
 :::
 
 ::: solution exr:efl-inkjet
@@ -205,7 +205,7 @@ The offset on the screen is $(eEl/m_e v_0^2)(l/2 + D)$, in proportion to $E$. To
 
 (b) The mass of the drop is $\rho\,\tfrac43\pi r^3 = 1000 \times \tfrac43\pi (30 \times 10^{-6})^3\ \mathrm{kg} = \qty{1.13e-10}{kg}$, and its acceleration is $a = qE/m = 1.5 \times 10^{-13} \times 1.0 \times 10^6/(1.13 \times 10^{-10})\ \mathrm{m/s^2} = \qty{1.33e3}{m/s^2}$. It spends $t = 0.010/20\ \mathrm{s} = \qty{5.0e-4}{s}$ between the plates and leaves them $\tfrac12 at^2 = \qty{0.17}{mm}$ off its path, with $\tan\theta = at/v_0 = 0.033$. On the next \qty{1.0}{cm} it moves $\qty{0.33}{mm}$ more, so it lands $\qty{0.50}{mm}$ from its straight path.
 
-(c) The flight to the paper takes $0.020/20\ \mathrm{s} = \qty{1.0}{ms}$, and the drop falls $\tfrac12 g t^2 = 4.9\ \mu\mathrm{m}$, 1 % of the deflection. The ratio $g/a = 0.0074$ says the same: the electric force is 135 times the weight. The printer can ignore gravity, or correct for it once for all drops.
+(c) The flight to the paper takes $0.020/20\ \mathrm{s} = \qty{1.0}{ms}$, and the drop falls $\tfrac12 g t^2 = \qty{4.9}{µm}$, 1 % of the deflection. The ratio $g/a = 0.0074$ says the same: the electric force is 135 times the weight. The printer can ignore gravity, or correct for it once for all drops.
 :::
 
 ::: answer exr:efl-thomson
@@ -213,7 +213,7 @@ The offset on the screen is $(eEl/m_e v_0^2)(l/2 + D)$, in proportion to $E$. To
 :::
 
 ::: solution exr:efl-thomson
-(a) For the first run, $B = 5.5 \times 10^{-4}\ \mathrm{T}$, $E = \qty{1.5e4}{N/C}$ and $\theta = 8/110 = 0.0727$. Then $v = E/B = \qty{2.73e7}{m/s}$ and
+(a) For the first run, $B = \qty{5.5e-4}{T}$, $E = \qty{1.5e4}{N/C}$ and $\theta = 8/110 = 0.0727$. Then $v = E/B = \qty{2.73e7}{m/s}$ and
 $$ \frac{m}{e} = \frac{B^2 l}{E\theta} = \frac{(5.5 \times 10^{-4})^2 \times 0.05}{1.5 \times 10^4 \times 0.0727}\ \mathrm{kg/C} = \qty{1.39e-11}{kg/C} . $$
 The other runs give the speeds 2.78, 2.27, 2.38, 2.17, 3.6 and $\qty{2.78e7}{m/s}$ and the values of the answer. Thomson printed 1.3, 1.1, 1.2, 1.5, 1.5, 1.3 and $\qty{1.1e-11}{kg/C}$. For four of the runs his printed value differs from the formula by 6 to 8 %, perhaps because he rounded the inputs of the table.
 
@@ -247,7 +247,7 @@ The other runs give the speeds 2.78, 2.27, 2.38, 2.17, 3.6 and $\qty{2.78e7}{m/s
 :::
 
 ::: answer exr:efl-can-result
-(a) $\qty{9.0e4}{N/C}$. (b) $\qty{4.0e-7}{C}$, about $2.5 \times 10^{12}$ electrons. (c) It is 20 % more than $0.33\ \mu\mathrm{C}$, the same size.
+(a) $\qty{9.0e4}{N/C}$. (b) $\qty{4.0e-7}{C}$, about $2.5 \times 10^{12}$ electrons. (c) It is 20 % more than $\qty{0.33}{µC}$, the same size.
 :::
 
 ::: solution exr:efl-can-result

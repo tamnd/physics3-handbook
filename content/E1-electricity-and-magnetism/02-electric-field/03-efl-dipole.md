@@ -93,7 +93,7 @@ One electron charge at 1.0 nm gives $ke/z^2 = \qty{1.4e9}{N/C}$, thirteen times 
 :::
 
 ::: check chk:efl-dipole
-1. Two charges of $\pm 2.0\ \mathrm{nC}$ are \qty{3.0}{mm} apart. What is their dipole moment?
+1. Two charges of $\pm \qty{2.0}{nC}$ are \qty{3.0}{mm} apart. What is their dipole moment?
 2. At \qty{10}{cm} from this dipole, on its axis, what is the field? And on the bisector?
 3. You move from $r$ to $3r$ along the axis of a dipole, far from it. By what factor does the field fall?
 4. A dipole lies along the $x$ axis with $\mathbf{p}$ along $+x$. Which way does its field point at a point far away on the $y$ axis?

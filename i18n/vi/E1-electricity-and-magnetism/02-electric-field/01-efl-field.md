@@ -39,9 +39,9 @@ $$ \mathbf{E} = \frac{k q}{r^2}\,\hat{\mathbf{r}} = \frac{1}{4\pi\varepsilon_0}\
 :::
 
 ::: example ex:efl-proton (Điện trường của prôtôn tại bán kính Bohr)
-Trong nguyên tử hiđrô, electron cách prôtôn khoảng $a_0 = \qty{5.29e-11}{m}$. Prôtôn tạo ra điện trường bao nhiêu ở khoảng cách đó, và tác dụng lực bao nhiêu lên electron?
+Trong nguyên tử hiđrô, electron cách prôtôn khoảng $a_0 = \const[3]{a_0}$. Prôtôn tạo ra điện trường bao nhiêu ở khoảng cách đó, và tác dụng lực bao nhiêu lên electron?
 
-Prôtôn có điện tích $e = \qty{1.602e-19}{C}$. Theo @eq:efl-point,
+Prôtôn có điện tích $e = \const[4]{e}$. Theo @eq:efl-point,
 $$ E = \frac{k e}{a_0^2} = \frac{8.99 \times 10^9 \times 1.602 \times 10^{-19}}{(5.29 \times 10^{-11})^2}\ \mathrm{N/C} = \qty{5.14e11}{N/C} . $$
 Điện trường hướng ra xa prôtôn. Electron có điện tích $-e$, nên theo @eq:efl-force lực tác dụng lên nó hướng về phía prôtôn, với độ lớn $eE = \qty{8.24e-8}{N}$. Đây chính là lực của định luật Coulomb giữa hai hạt: điện trường cho cùng một câu trả lời qua hai bước.
 :::
@@ -93,7 +93,7 @@ khoảng 30 nC, tức $2 \times 10^{11}$ electron thừa. Với cùng một đi�
 
 ## Điện trường mang tin tức
 
-Cho đến đây, điện trường là một cách để tính lực qua hai bước. Nếu các điện tích không bao giờ chuyển động, bạn không mất gì khi bỏ điện trường đi và dùng định luật Coulomb. Khi một điện tích chuyển động, hai hình ảnh khác nhau. Định luật Coulomb, áp dụng tại mỗi thời điểm, nói rằng lực tác dụng lên một điện tích ở xa thay đổi ngay tại thời điểm nguồn chuyển động. Không có phép đo nào phù hợp với điều đó. Sự thay đổi truyền ra từ nguồn với tốc độ ánh sáng $c = \qty{3.00e8}{m/s}$.
+Cho đến đây, điện trường là một cách để tính lực qua hai bước. Nếu các điện tích không bao giờ chuyển động, bạn không mất gì khi bỏ điện trường đi và dùng định luật Coulomb. Khi một điện tích chuyển động, hai hình ảnh khác nhau. Định luật Coulomb, áp dụng tại mỗi thời điểm, nói rằng lực tác dụng lên một điện tích ở xa thay đổi ngay tại thời điểm nguồn chuyển động. Không có phép đo nào phù hợp với điều đó. Sự thay đổi truyền ra từ nguồn với tốc độ ánh sáng $c = \const[3]{c}$.
 
 @fig:efl-news cho thấy điều đó diễn ra như thế nào. Một điện tích nằm yên tại A, và tại thời điểm $t = 0$ nó bắt đầu chuyển động sang phải. Tại một thời điểm $t$ sau đó, tin tức về sự khởi động đã đến được các điểm nằm trong khoảng cách $ct$ tính từ A. Bên ngoài vòng tròn đó, điện trường vẫn là điện trường của một điện tích nằm yên tại A. Bên trong vòng tròn, điện trường hướng ra xa vị trí hiện tại B của điện tích. Trong lớp vỏ mỏng ở giữa, các đường sức điện bị bẻ gấp để nối hai hình dạng với nhau. Chỗ gấp khúc này truyền ra ngoài với tốc độ $c$. Ở Chương 13, bạn thấy rằng một chỗ gấp khúc truyền đi như vậy là ánh sáng, và nó mang năng lượng và động lượng từ điện tích đến các điện tích ở xa. Một điện trường mang năng lượng thì không chỉ là một quy tắc để tính lực: nó là một thực thể vật lí, tồn tại tại mỗi điểm dù có điện tích thử ở đó hay không.
 

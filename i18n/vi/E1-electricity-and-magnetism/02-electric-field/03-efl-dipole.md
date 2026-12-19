@@ -97,7 +97,7 @@ Một điện tích electron cách 1,0 nm cho $ke/z^2 = \qty{1.4e9}{N/C}$, lớn
 :::
 
 ::: check chk:efl-dipole
-1. Hai điện tích $\pm 2{,}0\ \mathrm{nC}$ cách nhau \qty{3.0}{mm}. Mômen lưỡng cực của chúng bằng bao nhiêu?
+1. Hai điện tích $\pm \qty{2.0}{nC}$ cách nhau \qty{3.0}{mm}. Mômen lưỡng cực của chúng bằng bao nhiêu?
 2. Tại điểm cách lưỡng cực này \qty{10}{cm}, trên trục của nó, điện trường bằng bao nhiêu? Còn trên đường trung trực thì sao?
 3. Bạn đi từ $r$ đến $3r$ dọc theo trục của một lưỡng cực, ở xa nó. Điện trường giảm bao nhiêu lần?
 4. Một lưỡng cực nằm dọc theo trục $x$ với $\mathbf{p}$ hướng theo $+x$. Tại một điểm ở xa trên trục $y$, điện trường của nó hướng theo chiều nào?

@@ -35,9 +35,9 @@ The field of (a) a positive and (b) a negative point charge, as arrows on a grid
 :::
 
 ::: example ex:efl-proton (The field of a proton at the Bohr radius)
-In the hydrogen atom the electron is about $a_0 = \qty{5.29e-11}{m}$ from the proton. What field does the proton make at that distance, and what force does it put on the electron?
+In the hydrogen atom the electron is about $a_0 = \const[3]{a_0}$ from the proton. What field does the proton make at that distance, and what force does it put on the electron?
 
-The proton has the charge $e = \qty{1.602e-19}{C}$. By @eq:efl-point,
+The proton has the charge $e = \const[4]{e}$. By @eq:efl-point,
 $$ E = \frac{k e}{a_0^2} = \frac{8.99 \times 10^9 \times 1.602 \times 10^{-19}}{(5.29 \times 10^{-11})^2}\ \mathrm{N/C} = \qty{5.14e11}{N/C} . $$
 The field points away from the proton. The electron has the charge $-e$, so by @eq:efl-force the force on it points toward the proton, with the size $eE = \qty{8.24e-8}{N}$. This is the force of Coulomb's law between the two particles: the field gives the same answer in two steps.
 :::
@@ -89,7 +89,7 @@ about 30 nC, or $2 \times 10^{11}$ extra electrons. For the same charge, the fie
 
 ## A field carries the news
 
-So far the field is a way to compute a force in two steps. If the charges never move, nothing is lost when you leave the field out and use Coulomb's law. When a charge moves, the two pictures differ. Coulomb's law, applied at each instant, says that the force on a distant charge changes at the same instant as the source moves. No measurement agrees. The change travels out from the source at the speed of light $c = \qty{3.00e8}{m/s}$.
+So far the field is a way to compute a force in two steps. If the charges never move, nothing is lost when you leave the field out and use Coulomb's law. When a charge moves, the two pictures differ. Coulomb's law, applied at each instant, says that the force on a distant charge changes at the same instant as the source moves. No measurement agrees. The change travels out from the source at the speed of light $c = \const[3]{c}$.
 
 @fig:efl-news shows how. A charge sat at rest at A, and at the time $t = 0$ it started to move to the right. At a later time $t$, the news of the start has reached the points within the distance $ct$ of A. Beyond that circle the field is still the field of a charge at rest at A. Inside it, the field points away from the present place B of the charge. In the thin shell between, the field lines bend sharply to join the two patterns. The kink moves out at the speed $c$. In Chapter 13 you find that such a travelling kink is light, and that it carries energy and momentum from the charge to distant charges. A field that carries energy is more than a rule for computing forces: it is a physical thing, which exists at each point whether a test charge is there or not.
 

@@ -2,7 +2,7 @@
 title: Problems
 ---
 
-Take $k = \qty{8.99e9}{N m^2/C^2}$, $e = \qty{1.60e-19}{C}$ and $g = \qty{9.81}{m/s^2}$. Give each answer with the number of significant figures of the data.
+Take $k = \qty{8.99e9}{N m^2/C^2}$, $e = \const[3]{e}$ and $g = \const[3]{g}$. Give each answer with the number of significant figures of the data.
 
 ## The field of point charges
 
@@ -121,5 +121,5 @@ A dumbbell with the charges $\pm q$ turns about its middle in a uniform field (@
 ## The lab
 
 ::: exercise exr:efl-can-result {level=2 kind=data}
-Use the result of @lab:efl-can-meter: your own readings, or the simulated ones of @sec:efl-field-meter-lab. (a) From the reading $\theta = 20^\circ$ at $r = \qty{20}{cm}$ and @eq:efl-can-meter, find the field at the can. (b) The fit showed that the field falls as $1/r^2$, as the field of a point charge does. Find the charge on the balloon, and the number of extra electrons on it. (c) Compare the charge with the charge of $0.33\ \mu\mathrm{C}$ that the balloon lab of Chapter 1 found.
+Use the result of @lab:efl-can-meter: your own readings, or the simulated ones of @sec:efl-field-meter-lab. (a) From the reading $\theta = 20^\circ$ at $r = \qty{20}{cm}$ and @eq:efl-can-meter, find the field at the can. (b) The fit showed that the field falls as $1/r^2$, as the field of a point charge does. Find the charge on the balloon, and the number of extra electrons on it. (c) Compare the charge with the charge of $\qty{0.33}{µC}$ that the balloon lab of Chapter 1 found.
 :::

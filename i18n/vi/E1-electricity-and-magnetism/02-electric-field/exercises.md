@@ -6,7 +6,7 @@ translator: agent:e1ch02
 reviewed_by: ""
 ---
 
-Lấy $k = \qty{8.99e9}{N m^2/C^2}$, $e = \qty{1.60e-19}{C}$ và $g = \qty{9.81}{m/s^2}$. Ghi mỗi đáp số với số chữ số có nghĩa của dữ liệu.
+Lấy $k = \qty{8.99e9}{N m^2/C^2}$, $e = \const[3]{e}$ và $g = \const[3]{g}$. Ghi mỗi đáp số với số chữ số có nghĩa của dữ liệu.
 
 ## Điện trường của các điện tích điểm
 
@@ -125,5 +125,5 @@ Một quả tạ đôi mang các điện tích $\pm q$ quay quanh điểm giữa
 ## Thí nghiệm
 
 ::: exercise exr:efl-can-result {level=2 kind=data}
-Dùng kết quả của @lab:efl-can-meter: số đo của chính bạn, hoặc các số đo mô phỏng của @sec:efl-field-meter-lab. (a) Từ số đo $\theta = 20^\circ$ tại $r = \qty{20}{cm}$ và @eq:efl-can-meter, tìm điện trường tại lon. (b) Phép khớp cho thấy điện trường giảm theo $1/r^2$, như điện trường của một điện tích điểm. Tìm điện tích trên quả bóng, và số electron thừa trên nó. (c) So sánh điện tích này với điện tích $0{,}33\ \mu\mathrm{C}$ mà thí nghiệm quả bóng của Chương 1 tìm được.
+Dùng kết quả của @lab:efl-can-meter: số đo của chính bạn, hoặc các số đo mô phỏng của @sec:efl-field-meter-lab. (a) Từ số đo $\theta = 20^\circ$ tại $r = \qty{20}{cm}$ và @eq:efl-can-meter, tìm điện trường tại lon. (b) Phép khớp cho thấy điện trường giảm theo $1/r^2$, như điện trường của một điện tích điểm. Tìm điện tích trên quả bóng, và số electron thừa trên nó. (c) So sánh điện tích này với điện tích $\qty{0.33}{µC}$ mà thí nghiệm quả bóng của Chương 1 tìm được.
 :::
