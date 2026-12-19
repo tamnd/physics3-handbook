@@ -1,7 +1,7 @@
 ---
 title: "Thí nghiệm: điện thoại trên tấm ván nghiêng và tờ lọc cà phê rơi"
 source: content/M1-mechanics/04-everyday-forces/08-friction-and-drag-labs.md
-source_hash: "369fee77"
+source_hash: "25aab682"
 translator: agent:m1ch04
 reviewed_by: ""
 ---
@@ -102,5 +102,5 @@ Một lần chạy mô phỏng của thí nghiệm, không phải số đo. (a) 
 
 *So sánh.* Hệ số góc $0{,}495 \pm 0{,}009$ cách $\tfrac12$ 0,6 độ bất định chuẩn và cách 1 tới 57 độ bất định chuẩn. Bản ghi mô phỏng khớp với lực cản bậc hai và loại bỏ lực cản bậc nhất. Giá trị $\chi^2 = 2{,}1$ với 3 bậc tự do cho thấy các điểm phân tán quanh đường thẳng đúng như các vạch sai số dự đoán, không hơn. Số Reynolds của một tờ lọc ở $\qty{1}{m/s}$ vào khoảng 8000, nằm trong vùng lực cản bậc hai trên @fig:reynolds-scale.
 
-Ở bước này bạn cần khối lượng của một tờ lọc: cân mười tờ lọc bằng cân nhà bếp rồi chia cho mười. Trong lần chạy mô phỏng, nó là 1,0 g. Bây giờ cố định $p = \tfrac12$. Theo @eq:terminal-speed, $v_t = K\sqrt{m}$ với $K^2 = 2g/(C_\mathrm{D}\rho A)$. Giá trị trung bình có trọng số của $v_t/\sqrt{m}$, với $m$ tính bằng kilôgam, cho $K = 34{,}5 \pm 0{,}2$. Với $\rho = \qty{1.20}{kg/m^3}$, điều này cho $C_\mathrm{D}A = 2g/(\rho K^2) = 0{,}0137 \pm 0{,}0001\ \mathrm{m^2}$. Một tờ lọc có đường kính 12 cm có diện tích $A = \qty{0.0113}{m^2}$, nên $C_\mathrm{D} \approx 1{,}2$, như một cái cốc hở miệng rơi với miệng hướng lên. Cuối cùng, đếm số khung hình từ lúc thả đến lúc chạm sàn với một tờ và với bốn tờ. So sánh các thời gian này với dự đoán của Mục 4.6, 1,90 s và 1,07 s.
+Ở bước này bạn cần khối lượng của một tờ lọc: cân mười tờ lọc cùng một gói bằng cân nhà bếp rồi chia cho mười. Trong lần chạy mô phỏng, nó là 1,0 g. Bây giờ cố định $p = \tfrac12$. Theo @eq:terminal-speed, $v_t = K\sqrt{m}$ với $K^2 = 2g/(C_\mathrm{D}\rho A)$. Giá trị trung bình có trọng số của $v_t/\sqrt{m}$, với $m$ tính bằng kilôgam, cho $K = 34{,}5 \pm 0{,}2$. Với $\rho = \qty{1.20}{kg/m^3}$, điều này cho $C_\mathrm{D}A = 2g/(\rho K^2) = 0{,}0137 \pm 0{,}0001\ \mathrm{m^2}$. Một tờ lọc có đường kính 12 cm có diện tích $A = \qty{0.0113}{m^2}$, nên $C_\mathrm{D} \approx 1{,}2$, như một cái cốc hở miệng rơi với miệng hướng lên. Cuối cùng, đếm số khung hình từ lúc thả đến lúc chạm sàn với một tờ và với bốn tờ. So sánh các thời gian này với dự đoán của Mục 4.6, 1,90 s và 1,07 s.
 :::
