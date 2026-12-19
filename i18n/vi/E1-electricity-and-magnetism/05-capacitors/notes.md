@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/E1-electricity-and-magnetism/05-capacitors/notes.md
-source_hash: "b6b48a77"
+source_hash: "487ea0c5"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -14,19 +14,25 @@ Benjamin Franklin nghiên cứu chiếc bình ở Philadelphia, và nhận thấ
 
 Trong những năm 1840, William Thomson, về sau là Lord Kelvin, khi ấy mới ngoài hai mươi tuổi, tìm ra phương pháp ảnh điện. Ông dùng nó cho một điện tích ở gần một mặt phẳng và ở gần một quả cầu, và về sau cho hai quả cầu tích điện, một bài toán mà Poisson đã giải năm 1812 bằng những chuỗi dài.
 
+Faraday đặt tên cho các khái niệm của @sec:cap-dielectrics. Trong bài báo năm 1838 về các thí nghiệm với cánh kiến, thủy tinh và lưu huỳnh, ông dùng từ *dielectric* (điện môi) cho chất mà lực điện tác dụng xuyên qua, và gọi $\kappa$ là khả năng cảm ứng riêng [@faraday1838]. Phần lớn các nhà vật lí thời ông coi lực giữa các điện tích là tác dụng từ xa. Faraday cho rằng chất cách điện tham gia vào tác dụng đó: các hạt của nó bị phân cực, mỗi hạt truyền tác dụng sang hạt bên cạnh, và vì vậy chất làm thay đổi lực. Ý tưởng về một môi trường truyền tác dụng này phát triển thành điện trường của Maxwell, Chương 12.
+
 ## Ứng dụng ngày nay
 
 Màn hình của một chiếc điện thoại có một lưới các vật dẫn trong suốt dưới lớp kính, tức là một lưới các tụ điện nhỏ. Ngón tay là một vật dẫn nối với một cơ thể lớn, và nó làm thay đổi điện dung của các tụ điện gần nhất của lưới. Một mạch điện đo mỗi điện dung nhiều lần trong một giây và tìm ra vị trí của ngón tay. Mỗi bit trong bộ nhớ chính của máy tính là một điện tích trên một tụ điện cỡ vài femtôfara. Điện tích rò rỉ dần, nên bộ nhớ đọc và ghi lại mỗi bit sau mỗi vài chục mili giây. Một cáp đồng trục truyền tín hiệu của một ăngten hay một mạng máy tính, với điện dung và độ tự cảm trên mỗi mét quyết định cách nó truyền các tín hiệu nhanh. Các bộ lọc trong ống khói của nhà máy điện đặt một hiệu điện thế cao lên các dây mảnh: điện trường mạnh tại các dây làm bụi tích điện, và điện trường đưa bụi đến các tấm nối đất.
 
+Siêu tụ điện có hai điện cực bằng cacbon, với diện tích mặt trong hơn \qty{1000}{m^2} cho mỗi gam, đặt trong một chất lỏng chứa ion. Các ion tụ lại thành một lớp dày khoảng một nanômét ở mỗi điện cực. Điều này cho hàng chục fara trong một hộp nhỏ cỡ ngón tay, như trong @exr:cap-supercap, nhưng chỉ ở vài vôn, vì chất lỏng bị đánh thủng ở hiệu điện thế cao hơn. Xe buýt và cần cẩu dùng chúng để giữ năng lượng hãm phanh trong vài giây.
+
 ## Sách khác
 
-Purcell và Morin dành trọn một chương cho vật dẫn và tụ điện, với tính duy nhất của nghiệm và phương pháp ảnh điện [@purcell2013, Chapter 3]. Griffiths trình bày vật dẫn và tụ điện cùng với điện thế, và trình bày phương pháp ảnh điện và các định lí về tính duy nhất với nhiều toán học hơn trong chương tiếp theo [@griffiths2017, Chapters 2 and 3]. Bộ bài giảng Feynman trình bày các ảnh điện và điện trường của một vật dẫn tích điện có mũi nhọn, với các hình vẽ tốt [@feynman1964, Chapter 6].
+Purcell và Morin dành trọn một chương cho vật dẫn và tụ điện, với tính duy nhất của nghiệm và phương pháp ảnh điện [@purcell2013, Chapter 3]. Griffiths trình bày vật dẫn và tụ điện cùng với điện thế, và trình bày phương pháp ảnh điện và các định lí về tính duy nhất với nhiều toán học hơn trong chương tiếp theo [@griffiths2017, Chapters 2 and 3]. Bộ bài giảng Feynman trình bày các ảnh điện và điện trường của một vật dẫn tích điện có mũi nhọn, với các hình vẽ tốt [@feynman1964, Chapter 6]. Về điện môi, Purcell và Morin đi từ các phân tử đến $\mathbf{P}$ và $\mathbf{D}$ một cách cẩn thận [@purcell2013, Chapter 10]. Griffiths trình bày cả điện tích liên kết bên trong chất, và các điều kiện biên của $\mathbf{D}$ [@griffiths2017, Chapter 4]. Bộ bài giảng Feynman bàn về các phân tử phân cực và không phân cực và ảnh hưởng của nhiệt độ [@feynman1964, Chapters 10 and 11].
 
 ## Thảo luận
 
 - Cột thu lôi làm cho điện trường gần mái nhà mạnh hơn. Vì sao nó bảo vệ tòa nhà mà không hút thêm tia sét về phía tòa nhà? Bạn cần biết những gì để trả lời dứt khoát câu hỏi này?
 - Phương pháp ảnh điện cho điện trường phía trên một mặt phẳng, và không nói điều gì đúng về không gian phía dưới nó. Ảnh có phải là một điện tích thật không? Nó thật hơn hay kém thật hơn một đường sức điện?
 - Một nguồn điện trong mạch đẩy điện tích qua dây dẫn, nhưng không có điện tích nào đi qua khe hở của một tụ điện. Vậy làm sao dòng điện trong dây đi vào một bản lại bằng dòng điện trong dây đi ra từ bản kia?
+- Năng lượng của tụ điện có thể viết theo điện tích và hiệu điện thế, $\tfrac12 QV$, hoặc theo điện trường trong khe hở, $\tfrac12\varepsilon_0E^2$ nhân với thể tích. Cả hai cho cùng một số. Năng lượng nằm trong các điện tích hay trong điện trường? Có thí nghiệm nào phân biệt được không?
+- Nước có $\kappa$ lớn, và muối tan trong nước. Những tính chất nào khác của nước có thể đến từ các phân tử phân cực của nó?
 
 ## Đi tiếp đến đâu
 

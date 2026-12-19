@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E1-electricity-and-magnetism/05-capacitors/solutions.md
-source_hash: "281da347"
+source_hash: "8656d42b"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -41,6 +41,26 @@ reviewed_by: ""
 2. $C/3$.
 3. $C_\text{eq} = \qty{0.67}{µF}$ và $Q = C_\text{eq}V = \qty{6.0}{µC}$. Tụ điện nhỏ hơn có hiệu điện thế lớn hơn: $V_1 = Q/C_1 = \qty{6.0}{V}$, và \qty{3.0}{V} trên tụ kia.
 4. Bản của tụ này và bản của tụ kia được nối với nhau bằng dây dẫn giữa chúng tạo thành một vật dẫn cô lập. Lúc đầu nó không mang điện tích, và không có điện tích nào đến được nó. Vì vậy khi một bản của nó có $-Q$ thì bản kia có $+Q$.
+:::
+
+::: answer chk:cap-energy
+1. $U = \tfrac12 CV^2 = \tfrac12 \times \qty{10e-6}{F} \times (\qty{12}{V})^2 = \qty{0.72}{mJ}$. Nguồn điện đã cung cấp $QV = \qty{1.44}{mJ}$, gấp đôi.
+2. Gấp 4 lần.
+3. $Q$ giữ nguyên, $C$ giảm một nửa, nên $V$ tăng gấp đôi. $E = Q/(\varepsilon_0 A)$ giữ nguyên. $U = Q^2/(2C)$ tăng gấp đôi.
+4. $E = \qty{100}{V}/\qty{1.0e-3}{m} = \qty{100}{kV/m}$, nên $u_E = \tfrac12 \times \const[3]{epsilon_0} \times (\qty{100}{kV/m})^2 = \qty{0.044}{J/m^3}$.
+:::
+
+::: answer chk:cap-dielectrics
+1. $C = \kappa C_0 = 20{,}7 \times \qty{100}{pF} = \qty{2.07}{nF}$.
+2. $P = \varepsilon_0\chi_e E = \const[3]{epsilon_0} \times 4{,}0 \times \qty{2.0e4}{V/m} = \qty{7.1e-7}{C/m^2}$, và $D = \kappa\varepsilon_0 E = 5{,}0 \times \const[3]{epsilon_0} \times \qty{2.0e4}{V/m} = \qty{8.9e-7}{C/m^2}$.
+3. Phân tử nước là phân tử phân cực. Điện trường làm chúng quay, ngược lại chuyển động nhiệt, mà chuyển động nhiệt mạnh lên khi nhiệt độ tăng, nên ít phân tử xếp hàng hơn. Phân tử benzen không phân cực: điện trường chỉ kéo giãn chúng, và độ giãn này không phụ thuộc nhiệt độ.
+4. Theo @eq:cap-layers, $C = \varepsilon_0 A/(d/2 + d/8) = 1{,}6\,C_0$.
+:::
+
+::: answer chk:cap-epsilon0-lab
+1. Đồng hồ, dây đo và các mép được ghép song song với hai bản, và điện dung của chúng hầu như không đổi theo khoảng cách. Vì vậy chúng cộng thêm cùng một lượng vào mỗi số đọc.
+2. $d = \qty{2.5}{mm}$ và $A/d = \qty{16.0}{m}$, nên $C = \qty{8.88}{pF/m} \times \qty{16.0}{m} + \qty{20}{pF} = \qty{162}{pF}$.
+3. Giá trị $t$ của bạn ấy nhỏ hơn 4 %, nên mỗi $A/d$ lớn hơn 4 % và hệ số góc nhỏ hơn 4 %: $\varepsilon_0 = \qty{8.52e-12}{F/m}$. Giá trị $\kappa$ của bạn ấy không đổi, vì $t$ bị triệt tiêu trong đó.
 :::
 
 ## Bài tập
@@ -130,3 +150,75 @@ Nước có khối lượng riêng \qty{1000}{kg/m^3}, nên thể tích là \qty
 ::: solution exr:cap-series-rating
 Khi ghép nối tiếp, hai tụ điện mang cùng điện tích, nên các hiệu điện thế tỉ lệ với $1/C$: tụ \qty{1.0}{µF} chịu hiệu điện thế lớn gấp bốn lần tụ \qty{4.0}{µF}, tức là $4/5$ hiệu điện thế tổng. Nó đạt tới hiệu điện thế định mức trước, khi hiệu điện thế tổng là $\qty{50}{V} \times 5/4 = \qty{62.5}{V}$, lúc đó tụ kia chỉ có \qty{12.5}{V}. Tổng các hiệu điện thế định mức, \qty{100}{V}, chỉ an toàn với hai tụ điện bằng nhau. Các nhà sản xuất bộ tụ cao áp mắc một điện trở lớn song song với mỗi tụ điện để chia đều hiệu điện thế.
 :::
+
+::: answer exr:cap-supercap
+(a) $Q = \qty{27}{C}$, $U = \qty{36}{J}$. (b) \qty{3.7}{m}. (c) Khoảng 5,6.
+:::
+
+::: solution exr:cap-supercap
+(a) $Q = CV = \qty{10}{F} \times \qty{2.7}{V} = \qty{27}{C}$, và $U = \tfrac12 CV^2 = \tfrac12 \times \qty{10}{F} \times (\qty{2.7}{V})^2 = \qty{36.5}{J}$.
+
+(b) $h = U/(mg) = \qty{36.5}{J}/(\qty{1.0}{kg} \times \const{g}) = \qty{3.7}{m}$.
+
+(c) $\qty{36.5}{J}/\qty{6.53}{J} = 5{,}6$. Siêu tụ điện chứa điện tích gấp 680 lần tụ điện của đèn chớp, nhưng ở hiệu điện thế nhỏ hơn 120 lần. Năng lượng tỉ lệ với $QV$, nên nó chỉ chứa nhiều hơn vài lần.
+:::
+
+::: answer exr:cap-constant-v
+(a) $-\tfrac14 C_0V^2$. (b) Điện tích $\tfrac12 C_0V$ chạy ngược về, và nguồn nhận lại $\tfrac12 C_0V^2$. (c) $+\tfrac14 C_0V^2$.
+:::
+
+::: solution exr:cap-constant-v
+(a) Ở khoảng cách $2d$ điện dung là $C_0/2$. Năng lượng giảm từ $\tfrac12 C_0V^2$ xuống $\tfrac14 C_0V^2$, tức biến thiên $-\tfrac14 C_0V^2$.
+
+(b) Điện tích giảm từ $C_0V$ xuống $\tfrac12 C_0V$. Điện tích $\tfrac12 C_0V$ chạy ngược vào nguồn, ngược chiều hiệu điện thế $V$ của nó, và nạp cho nguồn năng lượng $\tfrac12 C_0V^2$.
+
+(c) Năng lượng được bảo toàn: công của bạn bằng độ biến thiên năng lượng của tụ điện cộng với năng lượng mà nguồn nhận, $-\tfrac14 C_0V^2 + \tfrac12 C_0V^2 = \tfrac14 C_0V^2$. Tính từ lực,
+$$ W = \int_d^{2d} \frac{\varepsilon_0 A V^2}{2x^2}\,\mathrm{d}x = \frac{\varepsilon_0 A V^2}{2}\left(\frac1d - \frac1{2d}\right) = \frac{\varepsilon_0 A V^2}{4d} = \frac14 C_0V^2 . $$
+
+(d) Hai bản hút nhau, nên bạn kéo ngược chiều lực và thực hiện công dương. Công của bạn và năng lượng mà tụ điện mất đi đều đi vào nguồn.
+:::
+
+::: answer exr:cap-cable-plastic
+\qty{108}{pF/m}.
+:::
+
+::: solution exr:cap-cable-plastic
+Chất nhựa lấp đầy khoảng giữa hai vật dẫn, nên $C = \kappa C_0$: $2{,}3 \times 2\pi \times \const[3]{epsilon_0}/1{,}18 = \qty{108}{pF/m}$. Các cáp mảnh thật có điện dung gần \qty{100}{pF/m}, như @ex:cap-coax đã nói.
+:::
+
+::: answer exr:cap-side-slab
+(a) $C = 2{,}0\,C_0$. (b) Điện trường như nhau; điện tích tự do trên mỗi đơn vị diện tích ở phía có tấm lớn gấp ba. (c) Tấm đó cho $1{,}5\,C_0$.
+:::
+
+::: solution exr:cap-side-slab
+(a) Mỗi bản là một vật dẫn, nên hai nửa có cùng hiệu điện thế $V$: chúng ghép song song. Mỗi nửa có một nửa diện tích, nên $C = \kappa C_0/2 + C_0/2 = (\kappa + 1)C_0/2 = 2{,}0\,C_0$.
+
+(b) Ở cả hai nửa $E = V/d$. Phía có tấm, điện tích tự do trên mỗi đơn vị diện tích là $D = \kappa\varepsilon_0 E$, gấp ba lần $\varepsilon_0 E$ ở phía không khí. Điện tích tự do tập trung ở chỗ có tấm, vì điện tích liên kết của tấm khử một phần điện trường của nó.
+
+(c) Một tấm có $\kappa = 3{,}0$ lấp nửa khe cho, theo @eq:cap-layers, $C = \varepsilon_0 A/(d/2 + d/6) = 1{,}5\,C_0$. Cùng một lượng vật liệu cho điện dung lớn hơn khi đặt cạnh nhau so với khi xếp thành lớp.
+:::
+
+::: answer exr:cap-slab-pull
+(b) $F = \tfrac12 V^2 (\kappa - 1)\varepsilon_0 w/d$, kéo tấm vào trong. (c) \qty{8.9e-4}{N}.
+:::
+
+::: hint exr:cap-slab-pull
+(a) Phần có tấm và phần có không khí ghép song song: $C = \kappa\varepsilon_0 wx/d + \varepsilon_0 w(L - x)/d = \varepsilon_0 w\,(L + (\kappa - 1)x)/d$.
+
+(b) Với $Q$ không đổi, $U = Q^2/(2C)$. Lực dọc theo $x$ là
+$$ F = -\frac{\mathrm{d}U}{\mathrm{d}x} = \frac{Q^2}{2C^2}\,\frac{\mathrm{d}C}{\mathrm{d}x} = \frac12 V^2\,\frac{(\kappa - 1)\varepsilon_0 w}{d} . $$
+Lực này dương, nên nó kéo tấm vào trong, với mọi $\kappa > 1$. Lực sinh ra từ điện trường ở mép các bản, phần mà @eq:cap-plates bỏ qua; cách tính bằng năng lượng tìm ra lực mà không cần mô hình của điện trường đó.
+
+(c) $F = \tfrac12 \times (\qty{1.0e3}{V})^2 \times 2{,}0 \times \const[3]{epsilon_0} \times \qty{0.10}{m}/\qty{1.0e-3}{m} = \qty{8.9e-4}{N}$, bằng trọng lượng của khoảng \qty{0.09}{g}.
+:::
+
+::: answer exr:cap-lab-unweighted
+(a) Hệ số góc $\qty{8.66(13)}{pF/m}$, tung độ gốc $\qty{23(3)}{pF}$.
+:::
+
+::: solution exr:cap-lab-unweighted
+(a) Đường bình phương tối thiểu không trọng số có hệ số góc \qty{8.66}{pF/m} và tung độ gốc \qty{23.5}{pF}. Độ phân tán của các điểm quanh đường này cho các sai số \qty{0.13}{pF/m} và \qty{3.1}{pF}.
+
+(b) Khi không có trọng số, số đọc ở khoảng cách \qty{1.0}{mm} được tính ngang với các số đọc khác, dù sai số \qty{17.6}{pF} của nó gấp mười hai lần sai số ở \qty{4.0}{mm}. Sai số suy từ độ phân tán chỉ cho biết năm điểm này tình cờ nằm cách đường thẳng của chúng bao xa. Ở đây năm điểm tình cờ nằm trong khoảng \qty{3.4}{pF} quanh đường thẳng. Khoảng đó nhỏ hơn nhiều so với sai số \qty{17.6}{pF} của điểm ở \qty{1.0}{mm}, nên sai số suy từ độ phân tán quá nhỏ. Phép khớp có trọng số dùng các sai số mà ta biết từ các khoảng cách, và $\chi^2$ bằng 3,3 với 3 bậc tự do của nó cho thấy các sai số đó gần đúng. Hãy tin phép khớp có trọng số: hệ số góc \qty{8.88(30)}{pF/m} của nó phù hợp với giá trị CODATA, còn hệ số góc không trọng số lệch 1,5 lần sai số của chính nó.
+:::
+

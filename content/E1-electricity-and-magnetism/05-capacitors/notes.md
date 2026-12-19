@@ -10,19 +10,25 @@ Benjamin Franklin studied the jar in Philadelphia, and saw that the spark of a j
 
 In the 1840s William Thomson, later Lord Kelvin, then in his early twenties, found the method of images. He used it for a charge near a plane and near a sphere, and later for two charged spheres, a problem that Poisson had solved in 1812 with long series.
 
+Faraday gave @sec:cap-dielectrics its words. In his paper of 1838 on the experiments with shellac, glass and sulphur he wrote *dielectric* for the material through which the electric forces act, and called $\kappa$ the specific inductive capacity [@faraday1838]. Most physicists of his time saw the action of charges at a distance. Faraday held that the insulator takes part: its particles become polarized, each passes the action to the next, and so the material changes the force. This idea of a medium that carries the action grew into the field of Maxwell, Chapter 12.
+
 ## Uses today
 
 The screen of a phone is a grid of transparent conductors under the glass, a grid of small capacitors. A finger is a conductor joined to a large body, and it changes the capacitance of the nearest capacitors of the grid. A circuit measures each capacitance many times a second and finds the place of the finger. Each bit of the main memory of a computer is a charge on a capacitor of some femtofarads. The charge leaks away, so the memory reads and writes each bit again every few tens of milliseconds. A coaxial cable carries the signal of an antenna or a network with a capacitance and an inductance per metre that fix its behaviour for fast signals. The filters in the chimneys of power stations put a high voltage on thin wires: the strong field at the wires charges the dust, and the field carries the dust to grounded plates.
 
+A supercapacitor has two carbon electrodes with an inner surface of more than \qty{1000}{m^2} for each gram in a liquid of ions. The ions gather in a layer about a nanometre thick at each electrode. This gives tens of farads in a can of the size of a finger, as in @exr:cap-supercap, but only at a few volts, because the liquid breaks down above them. Buses and cranes use them to store the energy of braking for some seconds.
+
 ## Other books
 
-Purcell and Morin give a full chapter to conductors and capacitors, with the uniqueness of the solution and the method of images [@purcell2013, Chapter 3]. Griffiths treats conductors and capacitors together with the potential, and gives the method of images and the uniqueness theorems with more mathematics in the next chapter [@griffiths2017, Chapters 2 and 3]. The Feynman lectures treat the images and the field of a charged conductor with a point, with good figures [@feynman1964, Chapter 6].
+Purcell and Morin give a full chapter to conductors and capacitors, with the uniqueness of the solution and the method of images [@purcell2013, Chapter 3]. Griffiths treats conductors and capacitors together with the potential, and gives the method of images and the uniqueness theorems with more mathematics in the next chapter [@griffiths2017, Chapters 2 and 3]. The Feynman lectures treat the images and the field of a charged conductor with a point, with good figures [@feynman1964, Chapter 6]. For dielectrics, Purcell and Morin go from the molecules to $\mathbf{P}$ and $\mathbf{D}$ with care [@purcell2013, Chapter 10]. Griffiths gives the bound charge in the interior too, and the boundary conditions for $\mathbf{D}$ [@griffiths2017, Chapter 4]. The Feynman lectures discuss the polar and the non-polar molecules and the effect of the temperature [@feynman1964, Chapters 10 and 11].
 
 ## Talk about it
 
 - A lightning rod makes the field near a roof stronger. Why does it protect the building and not attract more strokes to it? What would you need to know to settle the question?
 - The method of images gives the field above a plane, and says nothing true about the space below it. Is the image a real charge? Is it more real or less real than a field line?
 - A battery in a circuit pushes charge through the wire, but no charge goes across the gap of a capacitor. How then can the current in the wire to one plate equal the current in the wire from the other plate?
+- The energy of a capacitor can be written with the charges and the voltage, $\tfrac12 QV$, or with the field in the gap, $\tfrac12\varepsilon_0E^2$ times the volume. Both give the same number. Is the energy in the charges or in the field? Is there an experiment that could tell?
+- Water has a large $\kappa$, and salt dissolves in it. Which other properties of water could come from its polar molecules?
 
 ## Where it goes
 

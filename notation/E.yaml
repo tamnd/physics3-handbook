@@ -173,25 +173,25 @@ symbols:
   - latex: '\kappa'
     macro: ""
     meaning: dielectric constant (relative permittivity)
-    concept: ""
+    concept: dielectric-constant
     volume: E1
     local: false
   - latex: '\mathbf{P}'
     macro: ""
     meaning: polarization
-    concept: ""
+    concept: polarization-density
     volume: E1
     local: false
   - latex: '\mathbf{D}'
     macro: ""
     meaning: electric displacement
-    concept: ""
+    concept: electric-displacement
     volume: E1
     local: false
   - latex: '\chi_e'
     macro: ""
     meaning: electric susceptibility
-    concept: ""
+    concept: electric-susceptibility
     volume: E1
     local: false
   - latex: 'I'

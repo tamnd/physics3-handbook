@@ -1,0 +1,5 @@
+# The labels of figs/E1/e1-05-force.py in Vietnamese.
+'upper plate': 'bản trên'
+'lower plate': 'bản dưới'
+'sum': 'tổng'
+'Two horizontal plates, plus Q above and minus Q below. A first column of thin arrows shows the field of the upper plate, E over 2, pointing away from it above and below. A second column shows the field of the lower plate, E over 2, pointing toward it from above and below. A third column shows the sum: E pointing down between the plates and zero above and below. On the right, thick arrows show the force one half Q E on the upper plate pointing down and on the lower plate pointing up.': 'Hai bản nằm ngang, cộng Q ở trên và trừ Q ở dưới. Cột mũi tên mảnh thứ nhất cho điện trường của bản trên, E chia 2, hướng ra xa bản ở phía trên và phía dưới. Cột thứ hai cho điện trường của bản dưới, E chia 2, hướng về phía bản từ trên và từ dưới. Cột thứ ba cho tổng: E hướng xuống giữa hai bản và bằng không ở trên và ở dưới. Bên phải, các mũi tên đậm cho lực một nửa Q E lên bản trên hướng xuống và lên bản dưới hướng lên.'
