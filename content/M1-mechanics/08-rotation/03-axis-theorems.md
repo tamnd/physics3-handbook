@@ -21,6 +21,10 @@ $$ I = \int r^2\,\mathrm{d}m = \int r'^2\,\mathrm{d}m - 2\,\mathbf{d}\cdot\int\m
 The first integral is $I_\mathrm{cm}$, and the last integral is $M$. The middle integral is $M$ times the position of the centre of mass measured from C, and that position is zero. So $I = I_\mathrm{cm} + Md^2$.
 :::
 
+::: lean der:parallel-axis
+Lean checks this derivation for a finite set of point masses $m_i$ at the positions $\mathbf{r}_i$, with the total mass $M \neq 0$. A linear map $P$ takes each displacement to its part at right angles to the axis. So the distance of mass $i$ from the axis through the point $\mathbf{a}$ is $\lVert P(\mathbf{r}_i - \mathbf{a})\rVert$, and $I = \sum_i m_i \lVert P(\mathbf{r}_i - \mathbf{a})\rVert^2$. Lean shows that $I = I_\mathrm{cm} + Md^2$, where $d = \lVert P(\mathbf{R} - \mathbf{a})\rVert$ and $\mathbf{R}$ is the centre of mass of @def:centre-of-mass. The middle term is zero for the same reason as above: $\sum_i m_i(\mathbf{r}_i - \mathbf{R}) = \mathbf{0}$. Lean also gives the theorem for the inertia tensor of a rigid body of Physlib, from a theorem of Physlib.
+:::
+
 ::: figure fig:parallel-axis-proof {fig=m1-08-parallel-axis-proof width=0.95 interactive=parallel-axis-proof}
 (a) A body with its centre of mass C and a second axis A at the distance $d$. A piece $\mathrm{d}m$ is at $\mathbf{r}'$ from C and at $\mathbf{r}$ from A. (b) The moment of inertia of a thin rod against the distance $d$ of the axis from its centre: the parabola $I = \tfrac1{12}ML^2 + Md^2$.
 :::
@@ -32,13 +36,14 @@ The theorem connects an axis through the centre of mass with a parallel axis. It
 :::
 
 ::: example ex:rod-end (A rod about its end)
-A uniform rod of mass 0.60 kg and length 1.20 m turns about an axis through one end, at right angles to the rod. Find its moment of inertia.
+A uniform rod of mass $M = \qty{0.60}{kg}$ and length $L = \qty{1.20}{m}$ turns about an axis through one end, at right angles to the rod. Find its moment of inertia.
 
 *Solution.* @eq:i-rod-centre gives $I_\mathrm{cm} = \tfrac1{12}ML^2$ about the centre C. The axis through the end A is parallel to it, at the distance $d = L/2$, as @fig:rod-end-axis shows.
 
 By @eq:parallel-axis,
+<!-- phb:allow U003 M times the square of L/2 is a moment of inertia, not a function of L/2 -->
 $$ I_A = \frac1{12}ML^2 + M\left(\frac{L}{2}\right)^2 = \frac1{12}ML^2 + \frac14ML^2 = \frac13ML^2 . $$
-With the numbers, $I_A = \tfrac13 \times 0.60 \times 1.20^2\,\mathrm{kg\,m^2} = 0.288\,\mathrm{kg\,m^2}$.
+With the numbers, $I_A = \tfrac13 \times \qty{0.60}{kg} \times (\qty{1.20}{m})^2 = \qty{0.288}{kg m^2}$.
 
 *Check.* The integral from the end gives the same result: $\int_0^L x^2\,(M/L)\,\mathrm{d}x = \tfrac13ML^2$. The value is four times the value about the centre, because the far end of the rod is now twice as far from the axis.
 :::
@@ -79,8 +84,8 @@ One disc of mass $M$ and radius $R$ about four axes, with $I$ in units of $MR^2$
 :::
 
 ::: check chk:axis-theorems
-1. A disc of 2.0 kg and radius 0.20 m turns about an axis at right angles to it through a point of its rim. Find $I$.
-2. The moment of inertia of a body about an axis A is $0.50\,\mathrm{kg\,m^2}$. Its mass is 2.0 kg, and the centre of mass is 0.30 m from A. Find $I_\mathrm{cm}$ about the parallel axis.
+1. A disc of $\qty{2.0}{kg}$ and radius $\qty{0.20}{m}$ turns about an axis at right angles to it through a point of its rim. Find $I$.
+2. The moment of inertia of a body about an axis A is $\qty{0.50}{kg m^2}$. Its mass is $\qty{2.0}{kg}$, and the centre of mass is $\qty{0.30}{m}$ from A. Find $I_\mathrm{cm}$ about the parallel axis.
 3. Can the moment of inertia about an axis be less than $I_\mathrm{cm}$ about the parallel axis through the centre of mass? Why?
 4. Can you use the perpendicular-axis theorem for a cube? Why?
 5. A square plate has the side $a$ and the mass $M$. Find its moment of inertia about an axis at right angles to the plate through its centre.

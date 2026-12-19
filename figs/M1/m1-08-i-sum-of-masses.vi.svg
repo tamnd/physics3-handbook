@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="150.37pt" height="174.06pt" viewBox="0 0 150.37 174.06">
 <!-- figure m1-08-i-sum-of-masses from figs/M1/m1-08-i-sum-of-masses.py, function pieces; fig:i-sum-of-masses -->
-<metadata id="m3-figure">{"name": "m1-08-i-sum-of-masses", "source": "figs/M1/m1-08-i-sum-of-masses.py", "function": "pieces", "labels": ["fig:i-sum-of-masses"], "sha256": "9099f4ba3ac580257d7a49a1104c71298b11ed90066ac82086ac08f67c9e79a5", "alt": "A flat body of irregular shape seen along the axis, which is a dot at O. Three small pieces m1, m2 and m3 lie at distances r1, r2 and r3 from the axis; a dashed circle through each piece shows its path. Each piece has a velocity arrow at right angles to its radius, longer for the pieces far from the axis."}</metadata>
+<metadata id="m3-figure">{"name": "m1-08-i-sum-of-masses", "source": "figs/M1/m1-08-i-sum-of-masses.py", "function": "pieces", "labels": ["fig:i-sum-of-masses"], "sha256": "34fd9ebdf122d8d0fb25bae43905ec2d12e95af2ead11874f52f04a195d50242", "alt": "A flat body of irregular shape seen along the axis, which is a dot at O. Three small pieces m1, m2 and m3 lie at distances r1, r2 and r3 from the axis; a dashed circle through each piece shows its path. Each piece has a velocity arrow at right angles to its radius, longer for the pieces far from the axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

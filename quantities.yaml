@@ -372,6 +372,11 @@
   dim: L
   unit: m
   home: M1/08-rotation
+- symbol: N
+  name: number of teeth of a gear
+  dim: 1
+  unit: 1
+  home: M1/08-rotation
 - symbol: H
   name: force of a hinge on a body
   dim: M L T^-2

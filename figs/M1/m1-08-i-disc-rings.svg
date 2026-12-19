@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="159.61pt" height="165.69pt" viewBox="0 0 159.61 165.69">
 <!-- figure m1-08-i-disc-rings from figs/M1/m1-08-i-disc-rings.py, function rings; fig:i-disc-rings -->
-<metadata id="m3-figure">{"name": "m1-08-i-disc-rings", "source": "figs/M1/m1-08-i-disc-rings.py", "function": "rings", "labels": ["fig:i-disc-rings"], "sha256": "7c1128cdafaf6c1ff66d6ac3b2a3335ae4bc6f2e4d3b400b3c30c79818c22773", "alt": "A disc of radius R seen along its axis, which is a dot at the centre. A thin ring of radius r and width dr is shaded. All the mass of the ring is at the same distance r from the axis."}</metadata>
+<metadata id="m3-figure">{"name": "m1-08-i-disc-rings", "source": "figs/M1/m1-08-i-disc-rings.py", "function": "rings", "labels": ["fig:i-disc-rings"], "sha256": "86a30367eeb647f614d9ff451a99cb8215f70848e4f98c2f70a194c8f61c59df", "alt": "A disc of radius R seen along its axis, which is a dot at the centre. A thin ring of radius r and width dr is shaded. All the mass of the ring is at the same distance r from the axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

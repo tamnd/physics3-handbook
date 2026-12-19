@@ -33,14 +33,14 @@ A thin ring and a disc of the same mass $M$ and radius $R$ turn at the same angu
 :::
 
 ::: example ex:bicycle-rim (The energy of a bicycle wheel)
-A bicycle stands upside down, and its front wheel turns freely. The rim and the tyre have the mass 0.90 kg at the radius 0.33 m. The hub and the spokes are light, and we ignore them. A point of the tyre moves at 10 m/s. Find the rotational kinetic energy of the wheel.
+A bicycle stands upside down, and its front wheel turns freely. The rim and the tyre have the mass $M = \qty{0.90}{kg}$ at the radius $R = \qty{0.33}{m}$. The hub and the spokes are light, and we ignore them. A point of the tyre moves at $v = \qty{10}{m/s}$. Find the rotational kinetic energy of the wheel.
 
-*Solution.* Treat the rim and the tyre as a thin ring: all the mass is at the distance $R = 0.33\,\mathrm{m}$ from the axle.
+*Solution.* Treat the rim and the tyre as a thin ring: all the mass is at the distance $R = \qty{0.33}{m}$ from the axle.
 
-The moment of inertia is $I = MR^2 = 0.90 \times 0.33^2\,\mathrm{kg\,m^2} = 0.098\,\mathrm{kg\,m^2}$. The angular velocity is $\omega = v/R = (10/0.33)\,\mathrm{rad/s} = 30\,\mathrm{rad/s}$, about 290 turns per minute. Then
-$$ K = \tfrac12 I\omega^2 = \tfrac12 \times 0.098 \times 30.3^2\,\mathrm{J} = 45\,\mathrm{J} . $$
+The moment of inertia is $I = MR^2 = \qty{0.90}{kg} \times (\qty{0.33}{m})^2 = \qty{0.098}{kg m^2}$. The angular velocity is $\omega = v/R = \qty{10}{m/s}/\qty{0.33}{m} = \qty{30}{rad/s}$, about 290 turns per minute. Then
+$$ K = \tfrac12 I\omega^2 = \tfrac12 \times \qty{0.098}{kg m^2} \times (\qty{30.3}{rad/s})^2 = \qty{45}{J} . $$
 
-*Check.* For a thin ring, $\tfrac12 I\omega^2 = \tfrac12 MR^2\omega^2 = \tfrac12 Mv^2$, because each piece moves at the same speed $v$. So $K = \tfrac12 \times 0.90 \times 10^2\,\mathrm{J} = 45\,\mathrm{J}$, the same result. The light spokes add a little to $I$, but less than their mass suggests, because most of their mass is near the axle.
+*Check.* For a thin ring, $\tfrac12 I\omega^2 = \tfrac12 MR^2\omega^2 = \tfrac12 Mv^2$, because each piece moves at the same speed $v$. So $K = \tfrac12 \times \qty{0.90}{kg} \times (\qty{10}{m/s})^2 = \qty{45}{J}$, the same result. The light spokes add a little to $I$, but less than their mass suggests, because most of their mass is near the axle.
 :::
 
 ## From a sum to an integral
@@ -50,6 +50,7 @@ $$ I = \int r^2\,\mathrm{d}m . $$ {#eq:moment-of-inertia-integral}
 To find the integral, we choose pieces in which all the mass is at the same distance from the axis, or nearly so. For a uniform body, the mass of a piece is the density times its length, area or volume. The symmetry of the body then tells us how to cut it.
 
 **A thin rod about its centre.** A uniform rod has the mass $M$ and the length $L$, and the axis passes through its centre at right angles to the rod. Put the $x$ axis along the rod, with $x = 0$ at the centre, as in @fig:i-rod-strips. A piece of length $\mathrm{d}x$ has the mass $\mathrm{d}m = (M/L)\,\mathrm{d}x$, and it is at the distance $|x|$ from the axis. So
+<!-- phb:allow U004 the limits of the integral are lengths, not exponents -->
 $$ I = \int_{-L/2}^{L/2} x^2\,\frac{M}{L}\,\mathrm{d}x = \frac{M}{L}\left[\frac{x^3}{3}\right]_{-L/2}^{L/2} = \frac{1}{12}ML^2 . $$ {#eq:i-rod-centre}
 
 ::: figure fig:i-rod-strips {fig=m1-08-i-rod-strips width=0.8}
@@ -88,6 +89,10 @@ Put in $\rho_m$:
 $$ I = \frac{8\pi}{15}\,\frac{3M}{4\pi R^3}\,R^5 = \frac25 MR^2 . $$ {#eq:i-ball}
 :::
 
+::: lean der:ball-inertia
+Lean checks this result with an integral over the ball in three dimensions, not with the shells. The ball is the set of points at a distance of at most $R$ from the centre, and its density is $M/V$, where $V$ is its volume. For $R > 0$, Lean shows that $(M/V)\int (x^2 + y^2)\,\mathrm{d}V = \tfrac25MR^2$ for the axis $z$. The proof uses the symmetry of the ball: the integrals of $x^2$, $y^2$ and $z^2$ are equal, and their sum is the integral of $r^2$, which is $\tfrac35R^2V$. Lean computes this last integral with a theorem of Mathlib for the integral of a function of the distance from the centre.
+:::
+
 The ball has a smaller $I$ than the shell of the same mass and radius, because much of its mass is near the centre. @fig:i-table-shapes collects the results of this section, with some results of the next section and of the problems. In each case $I$ is the mass times the square of a length times a pure number. The number tells how the mass is spread about the axis.
 
 ::: figure fig:i-table-shapes {fig=m1-08-i-table-shapes width=1.0}
@@ -112,9 +117,9 @@ For a disc, $k = \sqrt{1/2}\,R = 0.71R$: a ring of radius $0.71R$ with the mass 
 The Earth is a good test. If it had the same density everywhere, its moment of inertia about its axis would be $0.4MR^2$. But the iron core is much denser than the rock of the mantle. The model PREM of the inner Earth [@dziewonski1981] gives the density at each depth. The integral of @der:ball-inertia with this density gives $I = 0.331MR^2$, or $k = 0.575R$. Astronomers find nearly the same value from the flattening of the Earth and the slow precession of its axis, a subject of Chapter 9. So the moment of inertia tells us about the inside of the Earth, where no one can go.
 
 ::: check chk:moment-of-inertia
-1. Two small balls of 0.50 kg each sit at the ends of a light rod 0.60 m long. Find $I$ about an axis through the centre of the rod at right angles to it.
-2. A disc of 2.0 kg and radius 0.10 m turns at 100 rad/s. What is its rotational kinetic energy?
+1. Two small balls of $\qty{0.50}{kg}$ each sit at the ends of a light rod $\qty{0.60}{m}$ long. Find $I$ about an axis through the centre of the rod at right angles to it.
+2. A disc of $\qty{2.0}{kg}$ and radius $\qty{0.10}{m}$ turns at $\qty{100}{rad/s}$. What is its rotational kinetic energy?
 3. A ring and a disc have the same mass and radius, and turn at the same angular velocity. Which has more kinetic energy, and by what factor?
-4. Find $I$ and the radius of gyration of a uniform ball of 5.0 kg and radius 0.10 m about a diameter.
+4. Find $I$ and the radius of gyration of a uniform ball of $\qty{5.0}{kg}$ and radius $\qty{0.10}{m}$ about a diameter.
 5. A hollow ball and a solid ball have the same mass and the same radius. Which has the larger moment of inertia about a diameter, and why?
 :::

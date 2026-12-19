@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="197.56pt" height="168.74pt" viewBox="0 0 197.56 168.74">
 <!-- figure m1-08-rigid-body-axis from figs/M1/m1-08-rigid-body-axis.py, function body; fig:rigid-body-axis -->
-<metadata id="m3-figure">{"name": "m1-08-rigid-body-axis", "source": "figs/M1/m1-08-rigid-body-axis.py", "function": "body", "labels": ["fig:rigid-body-axis"], "sha256": "9381057a09c2d073dfba2be990d40461ad14a7e3d3ff19586f48d07805eb2142", "alt": "A flat body of irregular shape pinned at a point O. A dashed horizontal line from O is the fixed reference line. A line from O to a point P of the body makes the angle theta with it. Two points of the body, P and Q, lie on dashed circles about O. A faint copy of the body, turned back a little, shows where it was a moment before, and a curved arrow shows the sense of the turn."}</metadata>
+<metadata id="m3-figure">{"name": "m1-08-rigid-body-axis", "source": "figs/M1/m1-08-rigid-body-axis.py", "function": "body", "labels": ["fig:rigid-body-axis"], "sha256": "d46d36b050af1b747b4bf0d6412b58f27fab6553aaf86c00e40999e77520f1bd", "alt": "A flat body of irregular shape pinned at a point O. A dashed horizontal line from O is the fixed reference line. A line from O to a point P of the body makes the angle theta with it. Two points of the body, P and Q, lie on dashed circles about O. A faint copy of the body, turned back a little, shows where it was a moment before, and a curved arrow shows the sense of the turn."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

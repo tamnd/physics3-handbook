@@ -5,7 +5,9 @@ turning arrow, a wheel, a pulley) live here, so that each figure and the text us
 `Frame` and the drawings of surfaces come from the helper of Chapter 6 (_m1_06.py).
 """
 
+import csv
 import math
+import os
 
 from _m1_06 import Frame, box, dot, force, ground, slope_ground, wall  # noqa: F401  (shared with the figures)
 
@@ -101,3 +103,44 @@ def pulley(c, p, r, axle=0.06, fill=None):
     """A pulley of radius r on a fixed axle at p."""
     c.circle(p, r, color="ink", width=style.VECTOR, fill=fill or tint("muted", 0.8))
     c.circle(p, axle, color="ink", width=style.VECTOR, fill="white")
+
+
+# ------------------------------------------------------------------------------------------------- the race lab
+# The sample record of lab:rolling-race: five times (s) for each body on a board of L = 1.000 m raised by h = 0.174 m.
+# The record is computed from a model (the times of race_time made 1.2 percent longer by rolling resistance, plus a
+# random scatter of 0.015 s), as the lab says.
+LAB_L, LAB_H = 1.000, 0.174
+LAB_ANGLE = math.degrees(math.asin(LAB_H / LAB_L))
+LAB_RUNS = {
+    "full can": [1.15, 1.19, 1.16, 1.16, 1.16],
+    "solid ball": [1.30, 1.31, 1.30, 1.29, 1.28],
+    "empty can": [1.48, 1.50, 1.51, 1.53, 1.51],
+    "ring": [1.56, 1.56, 1.55, 1.52, 1.57],
+}
+
+
+def mean_se(xs):
+    """The mean and the standard uncertainty of the mean (the sample standard deviation over sqrt n)."""
+    n = len(xs)
+    m = sum(xs) / n
+    s = math.sqrt(sum((x - m) ** 2 for x in xs) / (n - 1))
+    return m, s / math.sqrt(n)
+
+
+# ------------------------------------------------------------------------------------------------- the Crab pulsar
+# The monthly ephemeris of the Crab pulsar of Jodrell Bank (refs/lyne1993.yaml), from the HEASARC copy:
+# data/M1/crab-pulsar-ephemeris/extract/crab-monthly.csv, 560 entries from 1982-02-15 to 2026-10-15.
+_HERE = os.path.dirname(os.path.abspath(__file__))
+CRAB_FILE = os.path.join(_HERE, "..", "..", "data", "M1", "crab-pulsar-ephemeris", "extract", "crab-monthly.csv")
+CRAB_I = 1e38           # kg m^2, the moment of inertia taken in the lab
+CRAB_GLITCHES = ["1989-09", "2004-03", "2017-11"]
+
+
+def crab():
+    """The year (decimal), f (Hz) and fdot (Hz/s) of each entry, as lists."""
+    with open(CRAB_FILE) as fh:
+        rows = list(csv.DictReader(fh))
+    year = [2000.0 + (int(r["mjd"]) - 51544.5) / 365.25 for r in rows]
+    f = [float(r["nu_hz"]) for r in rows]
+    fd = [float(r["nu_dot_hz_s"]) for r in rows]
+    return year, f, fd

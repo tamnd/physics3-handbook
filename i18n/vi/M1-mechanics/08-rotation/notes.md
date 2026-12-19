@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/M1-mechanics/08-rotation/notes.md
-source_hash: "9130c1df"
+source_hash: "ec328de9"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -11,6 +11,8 @@ reviewed_by: ""
 Mômen quán tính ra đời từ đồng hồ quả lắc. Năm 1673, Christiaan Huygens xuất bản *Horologium oscillatorium*, cuốn sách của ông về đồng hồ và về con lắc vật lí, một vật dao động quanh một điểm treo [@huygens1986]. Để tìm chu kì của một vật như vậy, ông cần tổng của mỗi khối lượng nhân với bình phương khoảng cách của nó đến điểm treo, đại lượng của @eq:moment-of-inertia. Ông không đặt tên cho nó. Cuốn sách của ông cũng chứa quy tắc mà ngày nay là định lí trục song song. Vì lí do này, định lí còn được gọi là định lí Huygens Steiner.
 
 Leonhard Euler đặt tên cho đại lượng này. Năm 1765, cuốn *Theoria motus corporum solidorum seu rigidorum* của ông trình bày đầy đủ chuyển động của vật rắn, với *momentum inertiae*, tức mômen quán tính, đối với mỗi trục [@euler1765]. Euler cũng chứng tỏ rằng mỗi vật có ba trục, vuông góc với nhau từng đôi một, mà vật có thể quay quanh chúng mà không có mômen lực lên trục. Chương 9 gặp lại các trục này khi mômen động lượng và vận tốc góc hướng theo các phương khác nhau.
+
+Động năng quay của một ngôi sao trở thành một câu hỏi vào năm 1968, ngay sau khi người ta phát hiện ra các sao xung. Thomas Gold đề xuất rằng một sao xung là một sao neutron đang quay, và ông tiên đoán rằng chu kì của nó phải tăng chậm khi ngôi sao mất dần động năng [@gold1968]. Một năm sau, Richards và Comella đo được sự tăng chậm này với sao xung trong tinh vân Con Cua [@richards1969]. Công suất mà họ tìm được xấp xỉ công suất của tinh vân, như @lab:crab-pulsar tìm lại với dữ liệu ngày nay.
 
 ## Ứng dụng ngày nay
 
@@ -22,7 +24,7 @@ Kleppner và Kolenkow trình bày cẩn thận chuyển động quay quanh một
 
 ## Đi tiếp về đâu
 
-Phần còn lại của chương này dùng mômen quán tính và mômen lực cho chuyển động lăn: năng lượng của một vật lăn và thứ tự của cuộc đua trong @fig:rolling-race-opening. Chương 9 biến $\tau = I\alpha$ thành định luật của mômen động lượng, $\boldsymbol{\tau} = \mathrm{d}\mathbf{L}/\mathrm{d}t$, và dùng nó cho người trượt băng, con quay hồi chuyển và độ dài của ngày. Chương 10 cho tổng mômen lực bằng không với các vật đứng yên của tĩnh học. Chương 12 dùng mômen động lượng của một quỹ đạo, và Chương 13 dùng vận tốc góc của Trái Đất đang quay. Con lắc vật lí của Huygens trở lại cùng các dao động trong một tập sau.
+Chương 9 biến $\tau = I\alpha$ thành định luật của mômen động lượng, $\boldsymbol{\tau} = \mathrm{d}\mathbf{L}/\mathrm{d}t$, và dùng nó cho người trượt băng, con quay hồi chuyển và độ dài của ngày. Định luật đối với khối tâm của @sec:translation-and-rotation là bước đầu tiên đến định luật đó. Chương 10 cho tổng lực và tổng mômen lực bằng không với các vật đứng yên của tĩnh học. Chương 12 dùng mômen động lượng của một quỹ đạo, và Chương 13 dùng vận tốc góc của Trái Đất đang quay. Con lắc vật lí của Huygens trở lại cùng các dao động trong một tập sau. Sự hãm của sao xung Con Cua trở lại trong các tập về vật lí thiên văn, ở đó nam châm đang quay của ngôi sao tạo ra mômen lực.
 
 ## Thảo luận
 
