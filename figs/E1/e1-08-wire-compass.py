@@ -14,7 +14,7 @@ BW = MU0 * 10 / (2 * math.pi * 0.05)
 assert abs(BW - 4.0e-5) < 1e-7
 ANG = math.degrees(math.atan2(40, 20))
 assert round(ANG) == 63
-S = 0.035  # drawing units for each uT
+S = 0.02  # drawing units for each uT
 
 ALT = ("(a) A side view: a horizontal wire with an arrow toward the north, 5 centimetres above a flat compass on a "
        "table. (b) A top view with north up: an arrow north for the field of the Earth, 20 microtesla, an arrow west "

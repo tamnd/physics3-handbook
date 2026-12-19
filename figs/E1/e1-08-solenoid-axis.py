@@ -36,9 +36,9 @@ def solaxis(c):
     dash = {1.0: "solid", 4.0: "dashed", 20.0: "solid"}
     for L in LS:
         f.curve(U, solenoid_axis(U * L, L), color=cols[L], dash=dash[L])
-    c.label(f(0.0, float(solenoid_axis(0, 1.0))), r"L = R", pos="above", gap=3)
-    c.label(f(0.62, float(solenoid_axis(0.62 * 4, 4.0))), r"L = 4R", pos="right", color="accent", gap=4)
+    c.label(f(0.0, float(solenoid_axis(0, 1.0))), r"L = R", pos="below", gap=4)
+    c.label(f(0.0, 0.72), r"L = 4R", pos="center", color="accent")
     c.label(f(0.0, 1.0), r"L = 20R", pos="above", color="accent", gap=3)
     f.vline(-0.5, color="muted", width=style.CTRL, dash="dotted")
     f.vline(0.5, color="muted", width=style.CTRL, dash="dotted")
-    c.text(f(0.5, 0.0), "end", pos="above right", size="small", gap=3)
+    c.text(f(0.5, 1.04), "end", pos="right", size="small", gap=3)

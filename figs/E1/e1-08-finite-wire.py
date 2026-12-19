@@ -27,7 +27,7 @@ ALT = ("A vertical wire with an arrow up for the current, from y1 below to y2 ab
 
 @figure("e1-08-finite-wire", size=(WIDE, 2.3), alt=ALT)
 def finite(c):
-    current_arrow(c, (0, Y1), (0, Y2), label="I", pos="left", at=0.25, width=style.CURVE)
+    current_arrow(c, (0, Y1), (0, Y2), label="I", pos="left", at=0.12, width=style.CURVE)
     c.segment((0, YE - 0.09), (0, YE + 0.09), color="accent", width=3.0)
     c.label((0, YE), r"\mathrm{d}y", pos="left", color="accent", gap=5)
     c.label((0, Y1), "y_1", pos="left", gap=4)
@@ -40,9 +40,9 @@ def finite(c):
     c.segment(P, (0, Y2), color="muted", width=style.CONSTR)
     c.segment(P, (0, YE), color="ink", width=style.CTRL)
     c.label((X * 0.45, YE * 0.55), "r", pos="above right", gap=2)
-    c.angle(P, (0, 0), (0, Y2), r"\beta_2", r=40)
-    c.angle(P, (0, 0), (0, YE), r"\beta", r=24)
-    c.angle(P, (0, Y1), (0, 0), r"\beta_1", r=30)
+    c.angle(P, (0, Y2), (0, 0), r"\beta_2", r=40)
+    c.angle(P, (0, YE), (0, 0), r"\beta", r=24)
+    c.angle(P, (0, 0), (0, Y1), r"\beta_1", r=30)
     field_in(c, P, r=0.11)
     c.label(P, "P", pos="below", gap=7)
     c.label(P, r"\mathrm{d}\mathbf{B}", pos="right", color="accent", gap=7)

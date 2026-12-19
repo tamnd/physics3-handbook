@@ -18,8 +18,10 @@ ALT = ("Two wires seen end on, 10 cm apart: the left one with a dot for a curren
 def twowires(c):
     c.path([(-0.5, 0), (0.5, 0), (0, H)], color="muted", width=style.CTRL, dash="dashed", closed=True)
     c.helper((0, 0), (0, H))
-    wire_out(c, (-0.5, 0.0), r=0.09, label=r"10\ \mathrm{A}", pos="left")
-    wire_in(c, (0.5, 0.0), r=0.09, label=r"10\ \mathrm{A}", pos="right")
+    wire_out(c, (-0.5, 0.0), r=0.09)
+    wire_in(c, (0.5, 0.0), r=0.09)
+    c.label((-0.5, 0.0), r"10\ \mathrm{A}", pos="left", gap=13)
+    c.label((0.5, 0.0), r"10\ \mathrm{A}", pos="right", gap=13)
     c.point((0, 0), "M", pos="below")
     c.point((0, H), "P", pos="above")
     c.label((-0.25, H / 2), r"10\ \mathrm{cm}", pos="above left", gap=2)

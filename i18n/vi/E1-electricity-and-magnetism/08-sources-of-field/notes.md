@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/E1-electricity-and-magnetism/08-sources-of-field/notes.md
-source_hash: "00000000"
+source_hash: "ac24207c"
 translator: agent:e1ch08
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Nguồn của từ trường
 source: content/E1-electricity-and-magnetism/08-sources-of-field/index.md
-source_hash: "00000000"
+source_hash: "8173072b"
 translator: agent:e1ch08
 reviewed_by: ""
 ---

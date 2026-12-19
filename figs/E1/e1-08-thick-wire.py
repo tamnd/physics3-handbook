@@ -55,7 +55,7 @@ def thick(a, b):
     f.axes(r"r/a", r"B\,/\,(\mu_0 I/2\pi a)", xticks=(0, 1, 2, 3, 4), yticks=(0, 0.5, 1))
     f.curve(U, bth(U), color="accent")
     f.vline(1, color="muted", width=style.CTRL, dash="dashed")
-    b.label(f(0.5, 0.5), r"\frac{\mu_0 I r}{2\pi a^2}", pos="above left", color="accent", gap=3)
+    b.label(f(0.62, 0.22), r"\frac{\mu_0 I r}{2\pi a^2}", pos="center", color="accent")
     b.label(f(2.2, 1 / 2.2), r"\frac{\mu_0 I}{2\pi r}", pos="above right", color="accent", gap=3)
     b.text(f(1, 0), "surface", pos="below right", size="small", gap=12)
     b.caption = "the field against r"

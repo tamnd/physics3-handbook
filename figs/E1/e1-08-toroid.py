@@ -55,7 +55,7 @@ def toroid(a, b):
             color="accent", gap=3)
     a.segment((0, 0), (1.3 * math.cos(3.4), 1.3 * math.sin(3.4)), color="accent", width=style.CTRL)
     a.label((0.65 * math.cos(3.4), 0.65 * math.sin(3.4)), "r", pos="above", color="accent", gap=2)
-    a.text((0, 0), "hole", pos="center", size="small")
+    a.text((0, 0.3), "hole", pos="center", size="small")
     a.caption = "a toroid seen from above"
 
     f = Frame(b, (0, 2.4), (0, 1.15), (0, 0, 3.4, 2.0))

@@ -1,7 +1,7 @@
 ---
 title: Định luật Biot-Savart
 source: content/E1-electricity-and-magnetism/08-sources-of-field/01-bsv-biot-savart.md
-source_hash: "00000000"
+source_hash: "4ee5e37e"
 translator: agent:e1ch08
 reviewed_by: ""
 ---
