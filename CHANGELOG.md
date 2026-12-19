@@ -12,6 +12,7 @@ All notable changes to the handbook are recorded in this file. The versions foll
 - `sims/M1/top`, a heavy symmetric top (the bicycle wheel of `ex:bicycle-wheel-precession`) integrated in its Euler angles by RK4: its tests check the conserved energy and momenta, and the nodding and the mean precession rate against the exact integrals. Its output has the mean precession rate against the spin, next to M g d/(I3 omega3), and the nodding path of the axle for the figures of M1 chapter 9.
 - `sims/E1/rc`, the charge and the discharge of a capacitor through a resistor by RK4, with a step source and a square-wave source: its tests check it against V0 (1 - e^{-t/RC}), the energy split (half of the work of the source to the capacitor and half to the resistor) and the steady state of the square wave. Its output has the voltage, the current and the energies for E1 chapter 6 and the Arduino RC lab.
 - `scripts/prebuild.sh` builds the books of main into the book store of phb, so that a release takes them from the store. `docs/releasing.md` says when and where to run it.
+- `sims/E1/cyclotron`, a charge in a uniform magnetic field and in crossed electric and magnetic fields, moved by the Boris push: its tests check the radius m v/(qB), the period 2 pi m/(qB), the constant speed, the drift speed E/B, the straight path of the velocity selector and the height of the cycloid. Its output has the circle, the helix and the crossed-field paths for E1 chapter 7.
 
 ## [0.1.4] - 2026-12-20
 
