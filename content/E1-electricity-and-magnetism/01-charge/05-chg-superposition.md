@@ -39,6 +39,7 @@ $$
 F_3 = \qty{8.99e9}{N m^2/C^2} \times \frac{(\qty{2.0e-6}{C})(\qty{5.0e-6}{C})}{(\qty{0.40}{m})^2} = \qty{0.56}{N}.
 $$
 
+<!-- phb:allow N001 the force is a vector in components, and phb reads only one number -->
 So $\mathbf{F} = (\qty{0.60}{N}, -\qty{0.56}{N})$. Its size is $\sqrt{0.60^2 + 0.56^2} \ \mathrm{N} = \qty{0.82}{N}$, and it points $\arctan(0.56/0.60) = 43^\circ$ below the $+x$ axis.
 :::
 
@@ -49,6 +50,7 @@ The vector diagram of @ex:chg-right-angle. The two forces on $q_1$ are at a righ
 ## Equilibrium on a line
 
 ::: example ex:chg-line-equilibrium (The point of no force)
+<!-- phb:allow N001 d is the name of the distance that the sentence gives, not a result -->
 A charge $q_1 = +\qty{4.0}{µC}$ is at $x = 0$ and a charge $q_2 = +\qty{1.0}{µC}$ is at $x = d = \qty{0.30}{m}$. Where on the $x$ axis does a third charge $q$ feel no force?
 
 Outside the two charges, both forces on $q$ point the same way, so they cannot cancel. Between them, the two forces point in opposite directions, @fig:chg-line-equilibrium. At a point $x$ between them, they cancel when
@@ -59,6 +61,7 @@ $$
 
 The charge $q$ and the constant $k$ cancel, so the answer does not depend on the third charge. Take the square root of both sides: $\sqrt{q_1}\,(d - x) = \sqrt{q_2}\,x$, so
 
+<!-- phb:allow U003 d is the distance between the charges, not a differential -->
 $$
 x = \frac{d}{1 + \sqrt{q_2/q_1}}.
 $$ {#eq:chg-line-equilibrium}
@@ -79,10 +82,12 @@ Four equal charges $q = +\qty{1.0}{µC}$ sit at the corners of a square with sid
 
 Take the charge at the corner $(a, a)$, with the others at $(0, 0)$, $(a, 0)$ and $(0, a)$, @fig:chg-square. The two neighbours push along the sides, each with
 
+<!-- phb:allow N001 k is the Coulomb constant of the section, 8.99e9 N m^2/C^2, and q and a have their values in the example statement -->
 $$
 F_\mathrm{s} = k\frac{q^2}{a^2} = \qty{0.899}{N}.
 $$
 
+<!-- phb:allow N001 k is the Coulomb constant of the section, 8.99e9 N m^2/C^2, and q and a have their values in the example statement -->
 The charge across the diagonal is at distance $\sqrt{2}\,a$, and pushes along the diagonal with $F_\mathrm{d} = k q^2 / (2a^2) = \qty{0.449}{N}$. By symmetry the net force points along the diagonal, away from the centre. The two side forces each give $F_\mathrm{s}/\sqrt{2}$ along it, so
 
 $$

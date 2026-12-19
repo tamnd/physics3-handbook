@@ -42,7 +42,7 @@ Một quả bóng bay nhận điện tích $q = -\qty{100}{nC}$ từ tóc của 
 Theo @eq:chg-quantization, quả bóng có $N$ electron thừa, với $q = -N e$:
 
 $$
-N = \frac{|q|}{e} = \frac{\qty{1.00e-7}{C}}{\const[full]{e}} = 6.24 \times 10^{11}.
+N = \frac{|q|}{e} = \frac{\qty{1.00e-7}{C}}{\const[full]{e}} = \qty{6.24e11}{}.
 $$
 
 Sáu trăm tỉ electron là một con số lớn, nhưng đó chỉ là một phần nhỏ của số electron trong quả bóng. Một quả bóng bay nặng vài gam có khoảng $10^{24}$ electron, nên chưa tới một electron trên $10^{12}$ đã di chuyển.

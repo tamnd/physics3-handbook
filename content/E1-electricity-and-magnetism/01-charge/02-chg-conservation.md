@@ -38,7 +38,7 @@ A balloon gets a charge $q = -\qty{100}{nC}$ from your hair. How many electrons 
 By @eq:chg-quantization, the balloon has $N$ extra electrons with $q = -N e$:
 
 $$
-N = \frac{|q|}{e} = \frac{\qty{1.00e-7}{C}}{\const[full]{e}} = 6.24 \times 10^{11}.
+N = \frac{|q|}{e} = \frac{\qty{1.00e-7}{C}}{\const[full]{e}} = \qty{6.24e11}{}.
 $$
 
 Six hundred billion electrons is a large number, but it is a small part of the electrons of the balloon. A balloon of a few grams has about $10^{24}$ electrons, so less than one electron in $10^{12}$ moved.
@@ -47,6 +47,7 @@ Six hundred billion electrons is a large number, but it is a small part of the e
 ::: estimate est:chg-water-charge (The charge in a glass of water)
 A glass holds $\qty{250}{g}$ of water. How much negative charge do its electrons carry?
 
+<!-- phb:allow U003 13.9 is the number of moles, written as a pure number, so the product is a count of electrons -->
 A water molecule, H₂O, has $1 + 1 + 8 = 10$ electrons. The molar mass of water is $\qty{18.0}{g/mol}$, so the glass holds $250 / 18.0 = 13.9$ moles, and $13.9 \times 10 \times \const[full]{N_A} = 8.4 \times 10^{25}$ electrons. Their charge is
 
 $$
@@ -74,12 +75,14 @@ The forces on one drop. (a) Falling with the plates off: the drag balances the w
 
 At a constant falling speed $v_1$, the drag balances the weight $mg$ (less the small buoyancy of the air). At a constant rising speed $v_2$, the electric force balances the weight and the drag, which now points down:
 
+<!-- phb:allow U003 V is the voltage between the plates and d their distance, not a volume and a differential -->
 $$
 mg = 6\pi\eta a v_1, \qquad \frac{qV}{d} = mg + 6\pi\eta a v_2.
 $$ {#eq:chg-drop-balance}
 
 Put the first equation into the second, and solve for $q$:
 
+<!-- phb:allow U003 V is the voltage between the plates and d their distance, not a volume and a differential -->
 $$
 q = \frac{6\pi\eta a d}{V} \, (v_1 + v_2).
 $$ {#eq:chg-drop-charge}
@@ -96,6 +99,7 @@ One drop, nineteen charges. Drop 46 of Millikan's Table XI [@millikan1913], comp
 
 The unit of @xp:chg-drop46 is one elementary charge, but to get $e$ in coulombs we need the radius $a$ in @eq:chg-drop-charge. It comes from the falling speed: the drop is a sphere of oil with density $\rho$, so $mg = \tfrac{4}{3}\pi a^3 \rho g$, and the first equation of @eq:chg-drop-balance gives
 
+<!-- phb:allow U003 a is the radius of the drop and rho the density of the oil, not an acceleration and a charge density -->
 $$
 a = \sqrt{\frac{9 \eta v_1}{2 \rho g}}.
 $$ {#eq:chg-drop-radius}
@@ -106,6 +110,7 @@ Then $q$ in @eq:chg-drop-charge is proportional to $\eta a$, and $a$ is proporti
 
 Stokes's law is not exact for the smallest drops. Their radius, about one to six micrometres, is not much larger than the distance that an air molecule moves between collisions, and at low pressure $p$ this distance grows. The drop then slips through the air a little, and the drag is smaller than $6\pi\eta a v$. Millikan used drops of many sizes and air at many pressures. For each drop he computed an apparent charge $e_1$ with Stokes's law. He found that $e_1^{2/3}$ lies on a straight line when plotted against $1/(pa)$:
 
+<!-- phb:allow U003 e_1 is the charge from the line before the correction, b is the constant of the correction in Pa m, and p is the pressure of the air -->
 $$
 e_1^{2/3} = e^{2/3} \left( 1 + \frac{b}{pa} \right),
 $$ {#eq:chg-millikan-line}

@@ -45,6 +45,7 @@ $$ {#eq:chg-balloon-charge}
 ::: example ex:chg-balloon-data (Data: one trial)
 In one trial, each balloon has $m = \qty{3.0}{g}$, the threads are $L = \qty{1.00}{m}$, and the centres are $d = \qty{0.40}{m}$ apart. Find $q$.
 
+<!-- phb:allow N001 phb cannot read a product of quantities in brackets without a multiplication sign -->
 First $\sin\theta = 0.40/2.00 = 0.20$, so $\theta = 11.5^\circ$ and $\tan\theta = 0.204$. The push is $F = mg\tan\theta = (\qty{3.0e-3}{kg})(\const[3]{g})(0.204) = \qty{6.0e-3}{N}$. Then
 
 $$
@@ -58,6 +59,7 @@ a third of a microcoulomb on each balloon, or about $2 \times 10^{12}$ extra ele
 
 How good is this number? First the measured inputs. For a small angle, $\tan\theta \approx d/(2L)$, and @eq:chg-balloon-charge becomes $q \approx \sqrt{mg/(2kL)}\, d^{3/2}$. So a relative error in $d$ counts one and a half times, and the relative errors in $m$ and $L$ count half:
 
+<!-- phb:allow U003 delta d, delta m and delta L are the uncertainties of d, m and L, with the same units, and d is a distance, not a differential -->
 $$
 \frac{\delta q}{q} = \sqrt{\left(\frac{3}{2}\frac{\delta d}{d}\right)^2 + \left(\frac{1}{2}\frac{\delta m}{m}\right)^2 + \left(\frac{1}{2}\frac{\delta L}{L}\right)^2}.
 $$ {#eq:chg-balloon-error}

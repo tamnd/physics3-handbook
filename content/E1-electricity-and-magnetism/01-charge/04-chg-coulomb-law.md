@@ -97,6 +97,7 @@ $$
 \frac{F_\mathrm{e}}{F_\mathrm{g}} = \frac{k e^2 / r^2}{G m_\mathrm{p}^2 / r^2} = \frac{k e^2}{G m_\mathrm{p}^2} = 1.24 \times 10^{36},
 $$
 
+<!-- phb:allow N001 k is the Coulomb constant of the section, 8.99e9 N m^2/C^2, and e has its value in the same sentence -->
 with $e = \const[full]{e}$, $G = \const[4]{G}$ and $m_\mathrm{p} = \const[4]{m_p}$. In hydrogen the electron and the proton are about one Bohr radius, $a_0 = \const[3]{a_0}$, apart, and their electric attraction is $k e^2 / a_0^2 = \qty{8.2e-8}{N}$. That is small for us, but it gives the electron an acceleration of about $\qty{9e22}{m/s^2}$, near $10^{22}$ times $g$. @fig:chg-electric-gravity compares the ratio for two protons with the ratio for two electrons.
 :::
 
