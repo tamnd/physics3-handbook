@@ -6,7 +6,7 @@ translator: agent:m1ch03
 reviewed_by: ""
 ---
 
-Hãy quay lại ba đường ray của @fig:opening-cart-tracks. Xe chậm lại với gia tốc \qty{0.80}{m/s^2} trên thảm, \qty{0.15}{m/s^2} trên sàn nhẵn và \qty{0.005}{m/s^2} trên đệm khí. Mỗi lần sàn cọ xát ít hơn, xe mất tốc độ chậm hơn. Sự cọ xát của sàn và lực cản của không khí là các lực, và lực càng nhỏ thì vận tốc thay đổi càng ít. Hãy đi đến cuối dãy này: khi không có cọ xát và không có không khí, tốc độ hoàn toàn không đổi. Không ai có một đường ray không ma sát, nên điểm cuối của dãy là một phép ngoại suy. Phần còn lại của mục này giải thích vì sao các nhà vật lý tin vào phép ngoại suy đó, và nó đúng trong những hệ quy chiếu nào.
+Hãy quay lại ba đường ray của @fig:opening-cart-tracks. Mỗi lần sàn cọ xát ít hơn, xe mất tốc độ chậm hơn. Sự cọ xát của sàn và lực cản của không khí là các lực, và lực càng nhỏ thì vận tốc thay đổi càng ít. Hãy đi đến cuối dãy này: khi không có cọ xát và không có không khí, tốc độ hoàn toàn không đổi. Không ai có một đường ray không ma sát, nên điểm cuối của dãy là một phép ngoại suy. Phần còn lại của mục này giải thích vì sao các nhà vật lý tin vào phép ngoại suy đó, và nó đúng trong những hệ quy chiếu nào.
 
 ## Các mặt phẳng nghiêng của Galileo
 
@@ -59,7 +59,7 @@ Mặt đất quay cùng Trái Đất mỗi ngày một vòng, và Trái Đất c
 ::: estimate est:ground-frame-error (Mặt đất khác hệ quy chiếu quán tính bao nhiêu)
 Một điểm trên xích đạo chuyển động trên đường tròn bán kính $R = \const[4]{R_E}$ với tốc độ góc của Trái Đất, $\omega = \qty{7.292e-5}{rad/s}$. Gia tốc của nó hướng về trục Trái Đất là
 $$ a = \omega^2 R. $$
-Vậy $a = \omega^2 R = \qty{0.0339}{m/s^2}$. Gia tốc này bằng 0,35 phần trăm của $g = \const{g}$. Tâm Trái Đất chuyển động quanh Mặt Trời trên một đường gần tròn bán kính $r = \const[4]{au}$ trong một năm, tức $T = \qty{3.156e7}{s}$. Gia tốc của nó là $a = 4\pi^2 r / T^2 = \qty{5.93e-3}{m/s^2}$, bằng 0,06 phần trăm của $g$. Kiểm tra đơn vị: $(\text{rad/s})^2 \cdot \text{m} = \text{m/s}^2$, vì radian là một số thuần túy.
+Vậy $a = \qty{0.0339}{m/s^2}$. Gia tốc này bằng 0,35 phần trăm của $g = \const{g}$. Tâm Trái Đất chuyển động quanh Mặt Trời trên một đường gần tròn bán kính $r = \const[4]{au}$ trong một năm, tức $T = \qty{3.156e7}{s}$. Gia tốc của nó là $a = 4\pi^2 r / T^2 = \qty{5.93e-3}{m/s^2}$, bằng 0,06 phần trăm của $g$. Kiểm tra đơn vị: $(\text{rad/s})^2 \cdot \text{m} = \text{m/s}^2$, vì radian là một số thuần túy.
 :::
 
 Vậy hệ quy chiếu mặt đất là quán tính với sai số khoảng 3 phần nghìn của $g$. Với một xe đẩy, một quả bóng hay một ô tô, sai số này nhỏ hơn sai số của phép đo, và trong các Chương 3 đến 12, ta coi mặt đất là một hệ quy chiếu quán tính. Với một con lắc dao động trong nhiều giờ, với gió và với đạn pháo bắn xa, sai số này có ảnh hưởng. Chương 13 đo nó bằng con lắc Foucault. Hệ quy chiếu trong đó Mặt Trời đứng yên và các trục hướng về các ngôi sao xa còn tốt hơn nữa. Mặt Trời chuyển động quanh tâm Thiên Hà với gia tốc khoảng \qty{2e-10}{m/s^2}, nhỏ hơn rất nhiều so với mọi thứ mà tập này đo. @fig:frame-accelerations so sánh bốn gia tốc này trên thang lũy thừa của mười.
@@ -68,9 +68,9 @@ Vậy hệ quy chiếu mặt đất là quán tính với sai số khoảng 3 ph
 Gia tốc của ba hệ quy chiếu và gia tốc rơi tự do $g$, trên thang lũy thừa của mười. Một điểm trên xích đạo có \qty{0.0339}{m/s^2}. Tâm Trái Đất trên quỹ đạo của nó có \qty{5.93e-3}{m/s^2}. Mặt Trời trên đường đi quanh tâm Thiên Hà có khoảng \qty{2e-10}{m/s^2}.
 :::
 
-Bây giờ hãy xem lại dự đoán của bạn cho @fig:predict-cart. Trên đường ray không có ma sát, tốc độ sau cú đẩy là một đường nằm ngang: nó giữ nguyên giá trị mà cú đẩy đã cho. Trên đường ray thật, tốc độ giảm, chậm trên đường ray nhẵn và nhanh trên đường ray nhám, như trên @fig:opening-cart-tracks. Nếu bạn vẽ một đường giảm về không cho đường ray không ma sát, bạn đã dùng ý tưởng rằng chuyển động cần có lực. Ý tưởng này đã cũ và rất phổ biến, và phần các quan niệm sai ở cuối chương này sẽ quay lại với nó.
+Bây giờ hãy xem lại dự đoán của bạn cho @fig:predict-cart. Trên đường ray không có ma sát, tốc độ sau cú đẩy là một đường nằm ngang: nó giữ nguyên giá trị mà cú đẩy đã cho. Trên đường ray thật, tốc độ giảm, như trên @fig:opening-cart-tracks. Nếu bạn vẽ một đường giảm về không cho đường ray không ma sát, bạn đã dùng ý tưởng rằng chuyển động cần có lực. Ý tưởng này đã cũ và rất phổ biến, và phần các quan niệm sai ở cuối chương này sẽ quay lại với nó.
 
-Định luật 1 có giới hạn. Nó chỉ đúng trong các hệ quy chiếu quán tính, và các hệ quy chiếu quán tính của cơ học Newton là những hệ trong đó không gian phẳng và các đồng hồ chạy khớp nhau. Gần một khối lượng lớn, như gần một sao neutron, và ở tốc độ gần tốc độ ánh sáng, thuyết tương đối rộng thay các hệ quy chiếu quán tính bằng các hệ quy chiếu rơi tự do (nhóm tập R).
+Định luật 1 có giới hạn. Nó chỉ đúng trong các hệ quy chiếu quán tính, và trong cơ học Newton mọi hệ quy chiếu quán tính có chung một không gian phẳng và một thời gian. Ở tốc độ gần tốc độ ánh sáng, thuyết tương đối hẹp vẫn giữ các hệ quy chiếu quán tính, nhưng đồng hồ của hai hệ như vậy không chạy khớp nhau. Gần một khối lượng lớn, như gần một sao neutron, thuyết tương đối rộng thay các hệ quy chiếu quán tính bằng các hệ quy chiếu rơi tự do (nhóm tập R).
 
 ::: check chk:first-law
 1. Một đĩa khúc côn cầu trượt trên băng và chậm lại từ \qty{10}{m/s} xuống \qty{9}{m/s} trong \qty{5}{s}. Có hợp lực tác dụng lên nó không? Vật nào tác dụng hợp lực đó?

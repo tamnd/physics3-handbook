@@ -7,7 +7,7 @@ Before a physics course, most students hold ideas about force that are close to 
 ::: misconception mis:motion-needs-force (Motion needs a force)
 *The idea.* A body moves only while a force pushes it in the direction of its motion. After a push, the body carries a "force of the push" that runs out, and then the body stops.
 
-*The physics.* After the push, no body pushes forward. A crate that slides on a floor has three forces on it: its weight, the normal force and the friction of the floor, which points back. The net force points back, so the crate slows down, as @fig:misconception-motion-needs-force shows. With less friction it slides farther, and with no friction it would not stop, as @law:newton-first says. A force changes the velocity. It does not keep it up. Test: on an air track, a glider keeps its speed after the push, as in @fig:air-track-coast. @sec:first-law states this law.
+*The physics.* After the push, no body pushes forward. A crate that slides on a floor has three forces on it: its weight, the normal force and the friction of the floor, which points back. The net force points back, so the crate slows down, as @fig:misconception-motion-needs-force shows. With less friction it slides farther, and with no friction it would not stop, as @law:newton-first says. A force changes the velocity. It does not keep it up. Test: on an air track, a glider keeps its speed after the push, as in @fig:air-track-coast.
 :::
 
 ::: figure fig:misconception-motion-needs-force {fig=m1-03-misconception-motion-needs-force width=1}
@@ -23,7 +23,7 @@ Before a physics course, most students hold ideas about force that are close to 
 ::: misconception mis:truck-pushes-harder (The larger body pushes harder)
 *The idea.* When a truck hits a car, the truck pushes on the car harder than the car pushes on the truck.
 
-*The physics.* The two forces are an interaction pair. By @law:newton-third they are equal and opposite at each instant, as in @fig:fci-items (a). The effects differ because the masses differ: the same force gives the car a much larger acceleration. Chapter 5 follows the collision through time. Test: put a force sensor on each of two carts of different masses, and let them collide. The two records are mirror images. @sec:third-law states this law.
+*The physics.* The two forces are an interaction pair. By @law:newton-third they are equal and opposite at each instant, as in @fig:fci-items (a). The effects differ because the masses differ: the same force gives the car a much larger acceleration. Chapter 5 follows the collision through time. Test: put a force sensor on each of two carts of different masses, and let them collide. The two records are mirror images.
 :::
 
 ::: misconception mis:pair-cancels (The forces of a pair cancel)
@@ -35,7 +35,7 @@ Before a physics course, most students hold ideas about force that are close to 
 ::: misconception mis:normal-force-weight-pair (The normal force is the partner of the weight)
 *The idea.* The table pushes up on the book because the book pushes down with its weight. So the normal force and the weight are an interaction pair of the third law, and they are always equal.
 
-*The physics.* The two forces both act on the book, so they are not a pair. The partner of the weight is the pull of the book on the Earth. The partner of the normal force is the push of the book on the table. A book at rest has $F_N = mg$ because it does not accelerate, as in @fig:fci-items (b), and not because of the third law. In a lift that speeds up going up, $F_N = m(g + a)$ is larger than $mg$, as in @ex:lift-scale and @fig:fci-items (c). @sec:weight-and-normal-force gives more cases. Test: stand on a bathroom scale in a lift and read it while the lift starts and stops. @sec:third-law names the pairs, and @sec:free-body-diagrams finds $F_N$ from the second law.
+*The physics.* The two forces both act on the book, so they are not a pair. The partner of the weight is the pull of the book on the Earth. The partner of the normal force is the push of the book on the table. A book at rest has $F_N = mg$ because it does not accelerate, as in @fig:fci-items (b), and not because of the third law. In a lift that speeds up going up, $F_N = m(g + a)$ is larger than $mg$, as in @ex:lift-scale and @fig:fci-items (c). @sec:weight-and-normal-force gives more cases. Test: stand on a bathroom scale in a lift and read it while the lift starts and stops.
 :::
 
 ::: misconception mis:rest-means-no-force (A body at rest has no force on it)

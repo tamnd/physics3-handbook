@@ -36,7 +36,7 @@ $$ \mathbf{F}_\text{net} = \mathbf{F}_1 + \mathbf{F}_2 + \cdots + \mathbf{F}_n =
 Bạn cộng các lực như cộng các độ dịch chuyển (Chương 2 của tập này): cộng các thành phần $x$, cộng các thành phần $y$, rồi dựng tổng từ hai kết quả đó. @fig:force-sum cho thấy ba lực tác dụng lên một vòng nhỏ và tổng của chúng. Một vật có hợp lực tác dụng lên nó bằng không thì ở trạng thái cân bằng, dù từng lực riêng có thể lớn. Chương 10 nghiên cứu các vật cân bằng.
 
 ::: figure fig:force-sum {fig=m1-03-force-sum width=1 alt="Left: three arrows from one point, of 4.0 newtons along x, 3.0 newtons along y, and 2.0 newtons down and to the left. Right: the same arrows placed head to tail, with the sum drawn from the first tail to the last head, 3.0 newtons at 31.5 degrees above the x axis."}
-Tổng của ba lực tác dụng lên một vòng nhỏ. (a) Các lực $\mathbf{F}_1$ (\qty{4.0}{N} theo $x$), $\mathbf{F}_2$ (\qty{3.0}{N} theo $y$) và $\mathbf{F}_3$ (\qty{2.0}{N} ở góc \qty{225}{\degree}). (b) Đặt nối đuôi nhau, tổng là $\mathbf{F}_\text{net}$ = (\qty{2.59}{N}; \qty{1.59}{N}), có độ lớn \qty{3.03}{N}, ở góc \qty{31.5}{\degree} phía trên trục $x$.
+Tổng của ba lực tác dụng lên một vòng nhỏ. (a) Các lực $\mathbf{F}_1$ (\qty{4.0}{N} theo $x$), $\mathbf{F}_2$ (\qty{3.0}{N} theo $y$) và $\mathbf{F}_3$ (\qty{2.0}{N} ở góc \qty{225}{\degree}). (b) Đặt nối đuôi nhau, tổng $\mathbf{F}_\text{net}$ đi từ gốc của mũi tên đầu tiên tới ngọn của mũi tên cuối cùng (@ex:three-forces).
 :::
 
 ::: example ex:three-forces (Tổng của ba lực)

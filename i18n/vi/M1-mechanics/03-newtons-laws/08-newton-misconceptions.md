@@ -11,7 +11,7 @@ Trước khi học vật lí, phần lớn học sinh và sinh viên có những
 ::: misconception mis:motion-needs-force (Chuyển động cần có lực)
 *Quan niệm.* Một vật chỉ chuyển động khi có lực đẩy nó theo hướng chuyển động. Sau một cú đẩy, vật mang theo một "lực của cú đẩy", lực này cạn dần, rồi vật dừng lại.
 
-*Vật lí.* Sau cú đẩy, không có vật nào đẩy về phía trước nữa. Một thùng hàng trượt trên sàn chịu ba lực: trọng lượng, phản lực pháp tuyến và lực ma sát của sàn, hướng về phía sau. Hợp lực hướng về phía sau, nên thùng chậm dần, như @fig:misconception-motion-needs-force cho thấy. Ma sát càng nhỏ, thùng trượt càng xa, và nếu không có ma sát thì nó không dừng, đúng như @law:newton-first. Lực làm thay đổi vận tốc, chứ không duy trì vận tốc. Phép thử: trên đệm khí, một tàu lượn giữ nguyên tốc độ sau cú đẩy, như ở @fig:air-track-coast. @sec:first-law phát biểu định luật này.
+*Vật lí.* Sau cú đẩy, không có vật nào đẩy về phía trước nữa. Một thùng hàng trượt trên sàn chịu ba lực: trọng lượng, phản lực pháp tuyến và lực ma sát của sàn, hướng về phía sau. Hợp lực hướng về phía sau, nên thùng chậm dần, như @fig:misconception-motion-needs-force cho thấy. Ma sát càng nhỏ, thùng trượt càng xa, và nếu không có ma sát thì nó không dừng, đúng như @law:newton-first. Lực làm thay đổi vận tốc, chứ không duy trì vận tốc. Phép thử: trên đệm khí, một tàu lượn giữ nguyên tốc độ sau cú đẩy, như ở @fig:air-track-coast.
 :::
 
 ::: figure fig:misconception-motion-needs-force {fig=m1-03-misconception-motion-needs-force width=1}
@@ -27,7 +27,7 @@ Trước khi học vật lí, phần lớn học sinh và sinh viên có những
 ::: misconception mis:truck-pushes-harder (Vật lớn hơn đẩy mạnh hơn)
 *Quan niệm.* Khi một xe tải đâm vào một ô tô, xe tải đẩy ô tô mạnh hơn ô tô đẩy xe tải.
 
-*Vật lí.* Hai lực đó là một cặp lực tương tác. Theo @law:newton-third, chúng bằng nhau và ngược chiều tại mỗi thời điểm, như ở @fig:fci-items (a). Tác dụng khác nhau vì khối lượng khác nhau: cùng một lực cho ô tô một gia tốc lớn hơn nhiều. Chương 5 theo dõi va chạm này theo thời gian. Phép thử: gắn một cảm biến lực lên mỗi xe trong hai xe có khối lượng khác nhau, rồi cho chúng va chạm. Hai bản ghi là ảnh qua gương của nhau. @sec:third-law phát biểu định luật này.
+*Vật lí.* Hai lực đó là một cặp lực tương tác. Theo @law:newton-third, chúng bằng nhau và ngược chiều tại mỗi thời điểm, như ở @fig:fci-items (a). Tác dụng khác nhau vì khối lượng khác nhau: cùng một lực cho ô tô một gia tốc lớn hơn nhiều. Chương 5 theo dõi va chạm này theo thời gian. Phép thử: gắn một cảm biến lực lên mỗi xe trong hai xe có khối lượng khác nhau, rồi cho chúng va chạm. Hai bản ghi là ảnh qua gương của nhau.
 :::
 
 ::: misconception mis:pair-cancels (Hai lực của một cặp triệt tiêu nhau)
@@ -39,7 +39,7 @@ Trước khi học vật lí, phần lớn học sinh và sinh viên có những
 ::: misconception mis:normal-force-weight-pair (Phản lực pháp tuyến cùng cặp với trọng lượng)
 *Quan niệm.* Mặt bàn đẩy quyển sách lên vì quyển sách đè xuống bằng trọng lượng của nó. Vậy phản lực pháp tuyến và trọng lượng là một cặp lực tương tác của định luật 3, và chúng luôn bằng nhau.
 
-*Vật lí.* Cả hai lực cùng tác dụng lên quyển sách, nên chúng không phải một cặp. Lực cùng cặp với trọng lượng là lực hút của quyển sách lên Trái Đất. Lực cùng cặp với phản lực pháp tuyến là lực đẩy của quyển sách lên mặt bàn. Một quyển sách nằm yên có $F_N = mg$ vì nó không có gia tốc, như ở @fig:fci-items (b), chứ không phải vì định luật 3. Trong thang máy đang tăng tốc đi lên, $F_N = m(g + a)$ lớn hơn $mg$, như ở @ex:lift-scale và @fig:fci-items (c). @sec:weight-and-normal-force cho thêm các trường hợp khác. Phép thử: đứng trên một cân sức khỏe trong thang máy và đọc số khi thang máy bắt đầu chạy và khi dừng. @sec:third-law nêu các cặp lực, và @sec:free-body-diagrams tìm $F_N$ từ định luật 2.
+*Vật lí.* Cả hai lực cùng tác dụng lên quyển sách, nên chúng không phải một cặp. Lực cùng cặp với trọng lượng là lực hút của quyển sách lên Trái Đất. Lực cùng cặp với phản lực pháp tuyến là lực đẩy của quyển sách lên mặt bàn. Một quyển sách nằm yên có $F_N = mg$ vì nó không có gia tốc, như ở @fig:fci-items (b), chứ không phải vì định luật 3. Trong thang máy đang tăng tốc đi lên, $F_N = m(g + a)$ lớn hơn $mg$, như ở @ex:lift-scale và @fig:fci-items (c). @sec:weight-and-normal-force cho thêm các trường hợp khác. Phép thử: đứng trên một cân sức khỏe trong thang máy và đọc số khi thang máy bắt đầu chạy và khi dừng.
 :::
 
 ::: misconception mis:rest-means-no-force (Vật đứng yên không chịu lực nào)

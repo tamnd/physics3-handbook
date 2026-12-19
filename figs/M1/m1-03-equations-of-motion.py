@@ -70,7 +70,7 @@ def force_of_v(c):
     f.axes(xlabel=r"t\,(\mathrm{s})", ylabel=r"v\,(\mathrm{m/s})", xticks=range(1, 9), yticks=[5, 10, 15, 20])
     t = np.linspace(0, 8, 300)
     f.curve([0, 2.0], [0, 20.0], color="muted", width=style.CTRL, dash="dotted")
-    c.text(f(1.9, 20.3), r"slope $F_0/m$", pos="above left", color="muted")
+    c.text(f(0.25, 20.8), r"slope $F_0/m$", pos="above right", color="muted")
     for k, (tau, name) in enumerate(((0.5, r"\tau = 0.5\ \mathrm{s}"), (1.0, r"\tau = 1.0\ \mathrm{s}"),
                                      (2.0, r"\tau = 2.0\ \mathrm{s}"))):
         vt = a0 * tau
@@ -181,8 +181,8 @@ def euler_error(c):
     gh = hs[2:]  # the guides of slope 1 and 2, from 12.5 ms to 100 ms
     f.curve(1000 * gh, 0.3 * gh, color="muted", width=style.CONSTR)
     f.curve(1000 * gh, 0.1 * gh**2, color="muted", width=style.CONSTR)
-    c.text(f(40, 0.3 * 0.04), "slope 1", pos="below right", color="muted")
-    c.text(f(40, 0.1 * 0.04**2), "slope 2", pos="below right", color="muted")
+    c.text(f(32, 0.3 * 0.032), "slope 1", pos="below right", color="muted")
+    c.text(f(32, 0.1 * 0.032**2), "slope 2", pos="below right", color="muted")
     f.curve(ms, ee, color="series1", width=style.VECTOR)
     f.curve(ms, em, color="series3", width=style.VECTOR, dash="dashed")
     for x, y1, y2 in zip(ms, ee, em):

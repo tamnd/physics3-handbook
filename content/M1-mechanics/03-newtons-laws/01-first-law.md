@@ -2,7 +2,7 @@
 title: The first law
 ---
 
-Go back to the three tracks of @fig:opening-cart-tracks. The cart slows at \qty{0.80}{m/s^2} on carpet, at \qty{0.15}{m/s^2} on a smooth floor and at \qty{0.005}{m/s^2} on an air track. Each time the floor rubs less, the cart loses its speed more slowly. The rubbing of the floor and the push of the air are forces, and the less force there is, the less the velocity changes. Follow the list to its end: with no rubbing and no air the speed does not change at all. Nobody has a track with no friction, so this end of the list is an extrapolation. The rest of this section says why physicists trust it, and in which frames of reference it holds.
+Go back to the three tracks of @fig:opening-cart-tracks. Each time the floor rubs less, the cart loses its speed more slowly. The rubbing of the floor and the push of the air are forces, and the less force there is, the less the velocity changes. Follow the list to its end: with no rubbing and no air the speed does not change at all. Nobody has a track with no friction, so this end of the list is an extrapolation. The rest of this section says why physicists trust it, and in which frames of reference it holds.
 
 ## Galileo's ramps
 
@@ -55,7 +55,7 @@ The ground turns with the Earth once a day, and the Earth moves round the Sun on
 ::: estimate est:ground-frame-error (How far the ground is from an inertial frame)
 A point on the equator moves on a circle of radius $R = \const[4]{R_E}$ with the angular speed of the Earth, $\omega = \qty{7.292e-5}{rad/s}$. Its acceleration toward the axis of the Earth is
 $$ a = \omega^2 R. $$
-So $a = \omega^2 R = \qty{0.0339}{m/s^2}$. This is 0.35 percent of $g = \const{g}$. The centre of the Earth moves round the Sun on a near circle of radius $r = \const[4]{au}$ in one year, $T = \qty{3.156e7}{s}$. Its acceleration is $a = 4\pi^2 r / T^2 = \qty{5.93e-3}{m/s^2}$, which is 0.06 percent of $g$. Check of units: $(\text{rad/s})^2 \cdot \text{m} = \text{m/s}^2$, since the radian is a pure number.
+So $a = \qty{0.0339}{m/s^2}$. This is 0.35 percent of $g = \const{g}$. The centre of the Earth moves round the Sun on a near circle of radius $r = \const[4]{au}$ in one year, $T = \qty{3.156e7}{s}$. Its acceleration is $a = 4\pi^2 r / T^2 = \qty{5.93e-3}{m/s^2}$, which is 0.06 percent of $g$. Check of units: $(\text{rad/s})^2 \cdot \text{m} = \text{m/s}^2$, since the radian is a pure number.
 :::
 
 So the frame of the ground is inertial to about 3 parts in 1000 of $g$. For a cart, a ball or a car this error is smaller than the errors of the measurement, and in Chapters 3 to 12 we treat the ground as an inertial frame. For a pendulum that swings for hours, for the winds and for long-range shells the error matters. Chapter 13 measures it with the Foucault pendulum. The frame in which the Sun is at rest and the axes point at distant stars is better still. The Sun moves round the centre of the Galaxy with an acceleration of about \qty{2e-10}{m/s^2}, far below anything this volume measures. @fig:frame-accelerations compares the four accelerations on a scale of powers of ten.
@@ -64,9 +64,9 @@ So the frame of the ground is inertial to about 3 parts in 1000 of $g$. For a ca
 The accelerations of three frames and the acceleration $g$ of free fall, on a scale of powers of ten. A point on the equator has \qty{0.0339}{m/s^2}. The centre of the Earth on its orbit has \qty{5.93e-3}{m/s^2}. The Sun on its path round the centre of the Galaxy has about \qty{2e-10}{m/s^2}.
 :::
 
-Now look at your prediction for @fig:predict-cart. On a track with no friction the speed after the push is a horizontal line: it stays at the value that the push gave. On a real track it falls, slowly on a smooth track and fast on a rough one, as in @fig:opening-cart-tracks. If you drew a line that falls to zero on the track with no friction, you used the idea that motion needs a force. This idea is old and common, and the misconceptions at the end of this chapter come back to it.
+Now look at your prediction for @fig:predict-cart. On a track with no friction the speed after the push is a horizontal line: it stays at the value that the push gave. On a real track it falls, as in @fig:opening-cart-tracks. If you drew a line that falls to zero on the track with no friction, you used the idea that motion needs a force. This idea is old and common, and the misconceptions at the end of this chapter come back to it.
 
-The first law has limits. It holds in inertial frames only, and the inertial frames of Newton's mechanics are frames in which space is flat and clocks agree. Near a large mass, as near a neutron star, and at speeds near the speed of light, general relativity replaces the inertial frames by freely falling frames (shelf R).
+The first law has limits. It holds in inertial frames only, and in Newton's mechanics all inertial frames share one flat space and one time. At speeds near the speed of light, special relativity keeps the inertial frames, but the clocks of two such frames do not agree. Near a large mass, as near a neutron star, general relativity replaces the inertial frames by freely falling frames (shelf R).
 
 ::: check chk:first-law
 1. A hockey puck slides on ice and slows from \qty{10}{m/s} to \qty{9}{m/s} in \qty{5}{s}. Is there a net force on it? Which body exerts it?

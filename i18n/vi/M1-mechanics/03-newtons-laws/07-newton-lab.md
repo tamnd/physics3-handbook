@@ -30,7 +30,7 @@ Trước hết, kiểm tra định luật 1 (phần A). Tháo túi khỏi dây. 
 Sau đó kiểm tra định luật 2 (phần B), trên mặt bàn nằm ngang, không dùng ván. Cân xe cùng điện thoại, tất cả các chai và túi, rồi chỉnh bằng băng dính hoặc đồng xu cho đúng $M = \qty{1.200}{kg}$. Làm các bước sau:
 
 1. Mở thí nghiệm "Acceleration with g" của phyphox. Đặt điện thoại nằm phẳng trên xe, với trục $x$ của nó dọc theo sợi dây.
-2. Bỏ một chai vào túi và năm chai trên xe. Giữ xe cách ống chỉ \qty{0.70}{m}. Bắt đầu ghi, chờ \qty{0.5}{s}, rồi thả tay.
+2. Bỏ một chai vào túi và năm chai trên xe. Kéo xe lùi lại cho tới khi túi cao hơn gối \qty{0.70}{m}. Khi đó xe phải cách vật chắn hơn \qty{0.70}{m}. Bắt đầu ghi, chờ \qty{0.5}{s}, rồi thả tay.
 3. Dừng ghi sau khi xe chạm vật chắn. Làm ba lần.
 4. Chuyển thêm một chai từ xe vào túi và làm lại, cho tới khi trong túi có sáu chai.
 

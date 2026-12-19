@@ -12,7 +12,7 @@ from _m1_03 import (CART_A, CART_B, CART_C, CART_CHI2, CART_FFIT, CART_MFIT, CAR
 
 from phb.figlib import FULL, WIDE, figure, style, tint
 
-ALT_SETUP = ("A toy cart with a phone and small bottles on a table; a string runs from the cart over a spool at "
+ALT_SETUP = ("A toy cart with a phone and small bottles on a table; a string runs from the cart over a reel at "
              "the edge to a bag of bottles that hangs above a cushion; the free-body diagrams of the cart and of the bag.")
 ALT_RECORD = ("The acceleration recorded by the phone against time for one run: near zero at rest, a steady value "
               "while the bag falls, and a sharp dip when the cart hits the stop.")
@@ -27,7 +27,7 @@ DATA = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "dat
 
 @figure("m1-03-cart-lab-setup", size=(FULL, 2.3), panels=2, ratios=(1.9, 1), share=False, alt=ALT_SETUP)
 def cart_lab_setup(a, b):
-    """M1, Chapter 3, fig:newton-cart-setup. Not to scale. The table top is the line y = 0, the spool sits at its
+    """M1, Chapter 3, fig:newton-cart-setup. Not to scale. The table top is the line y = 0, the reel sits at its
     right edge, and the bottle hangs 0.7 m above the cushion."""
     ground(a, -0.2, 5.0, 0.0)
     a.segment((5.0, 0.0), (5.0, -2.2), color="ink", width=0.8)               # the edge and the leg of the table
@@ -43,7 +43,7 @@ def cart_lab_setup(a, b):
     a.text((4.39, 0.55), "stop", pos="above")
     sp = (5.15, 0.36)
     pulley(a, sp, r=0.15)
-    a.text((5.35, 0.75), "spool", pos="above")
+    a.text((5.36, 0.40), "reel", pos="right")
     rope(a, (2.1, 0.36), (sp[0], 0.36 + 0.15))
     rope(a, (sp[0] + 0.15, sp[1]), (sp[0] + 0.15, -0.9))
     block(a, sp[0] + 0.03, -1.4, 0.24, 0.5, fill="muted", k=0.45)          # the hanging bottle
@@ -94,13 +94,13 @@ def cart_acceleration_record(c):
     assert abs(mean - a_run) < 0.03, mean
     f = Frame(c, (0, 2.3), (-1.5, 2.0), (0, 0, 8.4, 4.0))
     f.axes(xlabel=r"t\,(\mathrm{s})", ylabel=r"a_x\,(\mathrm{m/s^2})", xticks=[0.5, 1.0, 1.5, 2.0],
-           yticks=[-1, 1, 2], xat=0.0, zero="0")
+           yticks=[-1, 0, 1, 2])
     c.region([f(w0, -1.5), f(w1, -1.5), f(w1, 2.0), f(w0, 2.0)], color="accent", k=0.9)
     f.curve(t, a, color="ink", width=style.CTRL)
     f.hline(a[win].mean(), color="accent", width=style.CURVE, x0=w0, x1=w1)
     c.text(f(1.15, 1.75), "window for the mean", pos="center")
     c.text(f(0.30, 0.45), "at rest", pos="center")
-    c.text(f(1.80, 0.55), "bag lands", pos="above")
+    c.text(f(2.02, 0.55), "bag lands", pos="above")
     c.text(f(1.98, -1.3), "stop", pos="right")
 
 

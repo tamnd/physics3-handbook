@@ -56,15 +56,15 @@ reviewed_by: ""
 ## Bài tập
 
 ::: answer exr:frames-inertial
-(a) \qty{0.5}{m/s^2}, tức 5 phần trăm của $g$: không phải hệ quy chiếu quán tính với sai số 1 phần trăm. (b) \qty{5}{m/s^2}, bằng nửa $g$: không phải hệ quy chiếu quán tính. (c) Bằng không so với mặt đất: là hệ quy chiếu quán tính với cùng độ chính xác như mặt đất, khoảng 0,35 phần trăm của $g$.
+(a) \qty{0.5}{m/s^2}, tức 5 phần trăm của $g$: không phải hệ quy chiếu quán tính với sai số 1 phần trăm. (b) \qty{5}{m/s^2}, bằng nửa $g$: không phải hệ quy chiếu quán tính.
 :::
 
 ::: solution exr:frames-inertial
-(a) $a = \Delta v/\Delta t = 30/60 = \qty{0.50}{m/s^2}$, bằng $\qty{0.50}{m/s^2}/g = 0{,}051$, tức 5,1 phần trăm của $g$. (b) Ô tô chuyển động trên một đường tròn, nên $a = v^2/r = 100/20 = \qty{5.0}{m/s^2}$ hướng vào tâm (Chương 2), bằng 51 phần trăm của $g$. (c) Vận tốc không đổi so với mặt đất cho gia tốc bằng không so với mặt đất. Hệ quy chiếu gắn với máy bay cũng là hệ quy chiếu quán tính như mặt đất, với sai số khoảng 0,35 phần trăm của $g$ (@est:ground-frame-error).
+(a) $a = \Delta v/\Delta t = 30/60 = \qty{0.50}{m/s^2}$, bằng $\qty{0.50}{m/s^2}/g = 0{,}051$, tức 5,1 phần trăm của $g$. (b) Ô tô chuyển động trên một đường tròn, nên $a = v^2/r = 100/20 = \qty{5.0}{m/s^2}$ hướng vào tâm (Chương 2), bằng 51 phần trăm của $g$.
 :::
 
 ::: answer exr:air-track-limit
-(a) \qty{0.0021}{m/s^2}. (b) Khoảng 0,85 mN. (c) Đo trong thời gian dài hơn: với tốc độ khung hình cố định, độ bất định của hệ số góc giảm theo lũy thừa $-3/2$ của thời gian đo.
+(a) \qty{0.0021}{m/s^2}. (b) Khoảng 0,85 mN. (c) Đo trong thời gian dài hơn: với tốc độ khung hình cố định, độ bất định của hệ số góc giảm theo lũy thừa $-3/2$ của thời gian đo. Vậy một lần đo dài hơn $10^{2/3} \approx 4{,}6$ lần làm giới hạn nhỏ đi mười lần.
 :::
 
 ::: hint exr:air-track-limit
@@ -93,14 +93,6 @@ Các thành phần: $F_{\text{net},x} = 6{,}0 + 8{,}0\cos 60^\circ = \qty{10.0}{
 
 ::: solution exr:kibble-power
 (a) $UI = mgv = \qty{1}{kg} \times \const{g} \times \qty{0.002}{m/s} = \qty{0.0196}{W}$. (b) $I = 0{,}0196/1 = 0{,}0196$ A, khoảng 20 mA. (c) Từ $m = UI/(gv)$, một sai số tỉ đối của $v$ cho cùng sai số tỉ đối đó của $m$. Vậy phải biết $v$, và cả $g$, với độ chính xác khoảng 1 phần $10^8$. Cân đo $v$ bằng một giao thoa kế laser và đo $g$ bằng một trọng lực kế tuyệt đối.
-:::
-
-::: answer exr:stop-car
-\qty{6.25}{m/s^2}, \qty{4.0}{s}, \qty{9.4}{kN}.
-:::
-
-::: solution exr:stop-car
-Từ $v^2 = v_0^2 + 2a_x\Delta x$ với $v = 0$: $a_x = -25^2/(2 \times 50) = \qty{-6.25}{m/s^2}$. Thời gian hãm là $t = 25/6{,}25 = \qty{4.0}{s}$. Giản đồ lực giống như trên @fig:car-braking-fbd: lực ma sát chính là hợp lực, $F_f = 1500 \times 6{,}25 = \qty{9375}{N}$, tức \qty{9.4}{kN}.
 :::
 
 ::: answer exr:block-pulled-angle
@@ -148,7 +140,7 @@ Giả sử khối lượng là \qty{70}{kg}, độ hạ người khi khuỵu là
 :::
 
 ::: solution exr:atwood-rider
-(a) Theo @eq:atwood-a với $m_1 = \qty{1.0}{kg}$ và $m_2 = \qty{1.10}{kg}$, $a = (0.10/2.10) \times \const{g} = \qty{0.467}{m/s^2}$. Vật bên trái cho $F_T = m_1(g + a) = 1{,}0 \times 10{,}28 = \qty{10.28}{N}$. (b) Gia trọng chịu trọng lực \qty{0.981}{N} hướng xuống và lực đẩy $N$ của vật hướng lên, và nó đi xuống với gia tốc $a$: $0{,}981 - N = 0{,}10 \times 0{,}467$, nên $N = \qty{0.934}{N}$. (c) $v = \sqrt{2ad} = \sqrt{2 \times 0{,}467 \times 0{,}40} = \qty{0.61}{m/s}$. Sau đó hai vật có khối lượng bằng nhau, hợp lực lên mỗi vật bằng không, và theo định luật 1 chúng tiếp tục chuyển động với \qty{0.61}{m/s}. Atwood đã dùng cách này để kiểm tra định luật 1 và để đo tốc độ.
+(a) Theo @eq:atwood-a với $m_1 = \qty{1.0}{kg}$ và $m_2 = \qty{1.10}{kg}$, $a = (0{,}10/2{,}10) \times \const{g} = \qty{0.467}{m/s^2}$. Vật bên trái cho $F_T = m_1(g + a) = 1{,}0 \times 10{,}28 = \qty{10.28}{N}$. (b) Gia trọng chịu trọng lực \qty{0.981}{N} hướng xuống và lực đẩy $F_N$ của vật hướng lên, và nó đi xuống với gia tốc $a$: $0{,}981 - F_N = 0{,}10 \times 0{,}467$, nên $F_N = \qty{0.934}{N}$. (c) $v = \sqrt{2ad} = \sqrt{2 \times 0{,}467 \times 0{,}40} = \qty{0.61}{m/s}$. Sau đó hai vật có khối lượng bằng nhau, hợp lực lên mỗi vật bằng không, và theo định luật 1 chúng tiếp tục chuyển động với \qty{0.61}{m/s}. Atwood đã dùng cách này để kiểm tra định luật 1 và để đo tốc độ.
 :::
 
 ::: answer exr:atwood-table
@@ -156,7 +148,7 @@ $a = m_2g/(m_1 + m_2)$ và $F_T = m_1m_2g/(m_1 + m_2)$; với câu (d), \qty{1.9
 :::
 
 ::: solution exr:atwood-table
-(a) Với $m_1$: trọng lực và phản lực pháp tuyến triệt tiêu nhau, và lực căng $F_T$ kéo nó về phía ròng rọc. Với $m_2$: $F_T$ hướng lên và $m_2g$ hướng xuống. Dây không giãn, nên hai gia tốc có cùng độ lớn $a$: $m_1$ hướng về phía mép bàn và $m_2$ hướng xuống. (b) $F_T = m_1a$ và $m_2g - F_T = m_2a$. Cộng hai phương trình: $m_2 g = (m_1 + m_2)a$. Sau đó $F_T = m_1a$. (c) Với $m_1 = 0$, $a = g$ và $F_T = 0$: $m_2$ rơi tự do. Với $m_2 = 0$, $a = 0$: không có gì kéo. Với $m_1 \gg m_2$, $a \approx (m_2/m_1)g$ nhỏ và $F_T \approx m_2g$: vật treo gần như không chuyển động và dây giữ trọng lượng của nó. (d) $a = 0.50 \times \const{g}/2.50 = \qty{1.96}{m/s^2}$ và $F_T = 2{,}0 \times 1{,}96 = \qty{3.92}{N}$.
+(a) Với $m_1$: trọng lực và phản lực pháp tuyến triệt tiêu nhau, và lực căng $F_T$ kéo nó về phía ròng rọc. Với $m_2$: $F_T$ hướng lên và $m_2g$ hướng xuống. Dây không giãn, nên hai gia tốc có cùng độ lớn $a$: $m_1$ hướng về phía mép bàn và $m_2$ hướng xuống. (b) $F_T = m_1a$ và $m_2g - F_T = m_2a$. Cộng hai phương trình: $m_2 g = (m_1 + m_2)a$. Sau đó $F_T = m_1a$. (c) Với $m_1 = 0$, $a = g$ và $F_T = 0$: $m_2$ rơi tự do. Với $m_2 = 0$, $a = 0$: không có gì kéo. Với $m_1 \gg m_2$, $a \approx (m_2/m_1)g$ nhỏ và $F_T \approx m_2g$: vật treo gần như không chuyển động và dây giữ trọng lượng của nó. (d) $a = 0{,}50 \times \const{g}/2{,}50 = \qty{1.96}{m/s^2}$ và $F_T = 2{,}0 \times 1{,}96 = \qty{3.92}{N}$.
 :::
 
 ::: answer exr:chain-table
@@ -202,7 +194,7 @@ Tách biến: $\mathrm{d}v/v^2 = -(b/m)\,\mathrm{d}t$. Đặt hằng số thời
 
 (c) Tại thời điểm nằm giữa hai thời điểm giữa, $t = \qty{2.71}{s}$, mô hình cho $(12{,}21/1{,}24)\ \text{m/s}^2 \times e^{-2{,}71/1{,}24} = \qty{1.1}{N/kg}$. Giá trị của (b) lớn hơn khoảng 6 phần trăm.
 
-(d) Kết quả của (b) là $a = [10/(t_{30} - t_{20}) - 10/(t_{20} - t_{10})] / [(t_{30} - t_{10})/2]$, với quãng đường tính bằng mét. Một thay đổi \qty{0.02}{s} của $t_{10}$, $t_{20}$ hoặc $t_{30}$ làm $a$ thay đổi 0,20, 0,47 hoặc \qty{0.27}{m/s^2}. Ba sai số này độc lập, nên chúng cộng theo bình phương thành \qty{0.58}{m/s^2}. Vậy $a = \qty{1.2}{m/s^2} \pm \qty{0.6}{m/s^2}$, và độ bất định bằng một nửa giá trị. Gia tốc tính từ thời gian từng đoạn là hiệu của các hiệu, và điều này làm các sai số nhỏ của thời gian trở nên lớn. Phép khớp của @ex:sprinter dùng cả mười thời gian cùng lúc, và cho lực lúc xuất phát với độ chính xác 1,4 phần trăm.
+(d) Kết quả của (b) là $a = [10/(t_{30} - t_{20}) - 10/(t_{20} - t_{10})] / [(t_{30} - t_{10})/2]$, với quãng đường tính bằng mét. Một thay đổi \qty{0.02}{s} của $t_{10}$, $t_{20}$ hoặc $t_{30}$ làm $a$ thay đổi 0,20, 0,47 hoặc \qty{0.26}{m/s^2}. Ba sai số này độc lập, nên chúng cộng theo bình phương thành \qty{0.58}{m/s^2}. Vậy $a = \qty{1.2}{m/s^2} \pm \qty{0.6}{m/s^2}$, và độ bất định bằng một nửa giá trị. Gia tốc tính từ thời gian từng đoạn là hiệu của các hiệu, và điều này làm các sai số nhỏ của thời gian trở nên lớn. Phép khớp của @ex:sprinter dùng cả mười thời gian cùng lúc, và cho lực lúc xuất phát với độ chính xác 1,4 phần trăm.
 :::
 
 ::: answer exr:tow-rope

@@ -39,7 +39,7 @@ The carts start at rest and are released together. At each instant the two force
 A book rests on a table. @fig:third-law-pairs shows the four forces of the problem. The Earth pulls the book down with the weight $\mathbf{F}_g$. The book pulls the Earth up with the force $-\mathbf{F}_g$, which acts on the Earth. The table pushes the book up with the normal force $\mathbf{F}_N$, and the book pushes the table down with $-\mathbf{F}_N$.
 
 ::: figure fig:third-law-pairs {fig=m1-03-third-law-pairs width=0.9 alt="A book on a table on the Earth with four force arrows in two colours. The weight of the book down and the pull of the book on the Earth up form one pair. The normal force of the table on the book up and the push of the book on the table down form the second pair."}
-The two interaction pairs of a book on a table. Pair 1 (gravitational): the Earth pulls the book and the book pulls the Earth. Pair 2 (contact): the table pushes the book and the book pushes the table. Only two of the four forces act on the book: $\mathbf{F}_g$ and $\mathbf{F}_N$. They are equal and opposite here, but they are not a pair.
+The two interaction pairs of a book on a table. Pair 1 (gravitational): the Earth pulls the book and the book pulls the Earth. Pair 2 (contact): the table pushes the book and the book pushes the table. Only two of the four forces act on the book: $\mathbf{F}_g$ and $\mathbf{F}_N$.
 :::
 
 On the book there are two forces, $\mathbf{F}_g$ and $\mathbf{F}_N$. The book does not accelerate, so the second law gives $F_N = F_g$. These two forces are equal and opposite, but they are not an interaction pair. They act on the same body, and they are of two kinds. The second law makes them equal, not the third law. Put the table in a lift that speeds up going up, and $F_N$ becomes larger than $F_g$, as in @ex:lift-scale. The forces of a pair stay equal in all cases.
@@ -58,10 +58,10 @@ Take a horse of \qty{500}{kg}, a cart of \qty{300}{kg} and a friction of \qty{30
 
 ## Walking
 
-When you walk, your foot pushes back on the floor through friction. By the third law the floor pushes your foot forward with a force of the same size, and this forward force speeds you up. @fig:walking-forces shows the pair. You cannot walk on a floor with no friction, such as smooth ice: the foot slides back, and nothing pushes you forward. A car is the same. The wheels push the road back, and the road pushes the car forward. The engine is inside the car, and an internal force cannot speed up the car (@sec:free-body-diagrams).
+When you walk, your foot pushes back on the floor through friction. By the third law the floor pushes your foot forward with a force of the same size, and this forward force speeds you up. @fig:walking-forces shows the pair. You cannot walk on a floor with no friction, such as smooth ice: the foot slides back, and nothing pushes you forward. A car is the same. The wheels push the road back, and the road pushes the car forward.
 
 ::: figure fig:walking-forces {fig=m1-03-walking-forces width=0.85 alt="A person walks to the right on a floor. At the rear foot, a force arrow of the floor on the foot points forward and up, and a force arrow of the foot on the floor points back and down."}
-Walking. The foot pushes the floor back and down, and the floor pushes the foot forward and up with a force of the same size. The forward part is a friction force. The pair acts on the walker and on the Earth, so the Earth gets an equal push back, and an acceleration $10^{23}$ times smaller than the walker.
+Walking. The foot pushes the floor back and down, and the floor pushes the foot forward and up with a force of the same size. The forward part is a friction force.
 :::
 
 Your push on the floor speeds up the Earth too. A walker of \qty{70}{kg} who speeds up at \qty{1.0}{m/s^2} pushes the Earth back with \qty{70}{N}. The Earth has a mass of \qty{5.97e24}{kg}, so its acceleration is $\qty{70}{N} / (\qty{5.97e24}{kg}) = \qty{1.2e-23}{m/s^2}$. No instrument can measure this, but the law says that it is there.

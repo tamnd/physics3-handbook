@@ -10,7 +10,7 @@ reviewed_by: ""
 Một cú đẩy, ba mặt sàn. Cùng một xe đồ chơi rời tay với tốc độ \qty{1.0}{m/s}. Trên thảm, xe dừng sau \qty{1.25}{s}, còn trên sàn nhẵn, xe dừng sau \qty{6.7}{s}. Trên đệm khí, xe mất khoảng 1 phần trăm tốc độ khi đi hết đường ray dài \qty{2}{m}. Các đường cong được tính, không phải đo. Mỗi đường có một gia tốc hãm không đổi (0,80, 0,15 và \qty{0.005}{m/s^2}), cỡ bằng gia tốc mà video quay bằng điện thoại của một xe như vậy cho thấy. Sàn càng nhẵn, tốc độ giảm càng chậm.
 :::
 
-Đẩy một xe đồ chơi một lần trên thảm, xe dừng lại sau một hai gang tay. Đẩy nó y như thế trên sàn nhẵn, xe lăn qua cả căn phòng. Đặt một xe trượt lên đệm khí, nơi một lớp không khí mỏng nâng xe khỏi thanh kim loại, xe đến đầu kia với tốc độ gần bằng tốc độ ban đầu. @fig:opening-cart-tracks vẽ tốc độ theo thời gian trong ba trường hợp.
+Đẩy một xe đồ chơi một lần trên thảm, xe dừng lại sau khoảng nửa mét. Đẩy nó y như thế trên sàn nhẵn, xe lăn qua cả căn phòng. Đặt một xe trượt lên đệm khí, nơi một lớp không khí mỏng nâng xe khỏi thanh kim loại, xe đến đầu kia với tốc độ gần bằng tốc độ ban đầu. @fig:opening-cart-tracks vẽ tốc độ theo thời gian trong ba trường hợp.
 
 Kinh nghiệm hằng ngày nói rằng một vật đang chuyển động sẽ tự dừng lại, và phải đẩy thì vật mới tiếp tục chuyển động. Ba đường cong nói điều khác. Xe chậm lại nhanh hơn ở nơi sàn cọ xát nhiều hơn, và chậm lại ít hơn ở nơi sàn cọ xát ít hơn. Vậy xe làm gì khi không có gì cọ xát cả? Nếu câu trả lời là "xe đi mãi với cùng một tốc độ", thì chuyển động không cần nguyên nhân. Chỉ sự thay đổi chuyển động mới cần nguyên nhân. Nguyên nhân đó là lực.
 
@@ -24,7 +24,7 @@ Sau chương này, bạn có thể:
 - vẽ đúng giản đồ lực cho từng vật của một hệ các vật nối với nhau, và gọi tên lực đi cặp với mỗi lực;
 - viết $\mathbf{F}_\text{net} = m\mathbf{a}$ thành một phương trình vi phân, và giải nó khi lực phụ thuộc vào thời gian, vào vận tốc hay vào vị trí;
 - giải phương trình chuyển động bằng phương pháp Euler, và cho biết sai số của phương pháp phụ thuộc vào bước như thế nào;
-- kiểm tra $F = ma$ bằng một điện thoại trên xe với sai số 3 phần trăm, và khớp mô hình của một vận động viên chạy ngắn với thời gian từng đoạn của một cuộc đua thật.
+- kiểm tra $F = ma$ bằng một điện thoại trên xe với sai số 2 phần trăm, và khớp mô hình của một vận động viên chạy ngắn với thời gian từng đoạn của một cuộc đua thật.
 
 ## Bạn đã sẵn sàng chưa?
 

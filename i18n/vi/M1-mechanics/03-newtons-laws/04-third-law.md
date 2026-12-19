@@ -43,7 +43,7 @@ Hai xe ban đầu đứng yên và được thả ra cùng lúc. Tại mỗi th�
 Một quyển sách nằm yên trên bàn. @fig:third-law-pairs cho thấy bốn lực của bài toán. Trái Đất kéo quyển sách xuống bằng trọng lượng $\mathbf{F}_g$. Quyển sách kéo Trái Đất lên bằng lực $-\mathbf{F}_g$, lực này tác dụng lên Trái Đất. Mặt bàn đẩy quyển sách lên bằng phản lực pháp tuyến $\mathbf{F}_N$, và quyển sách đẩy mặt bàn xuống bằng $-\mathbf{F}_N$.
 
 ::: figure fig:third-law-pairs {fig=m1-03-third-law-pairs width=0.9 alt="A book on a table on the Earth with four force arrows in two colours. The weight of the book down and the pull of the book on the Earth up form one pair. The normal force of the table on the book up and the push of the book on the table down form the second pair."}
-Hai cặp lực tương tác của quyển sách trên bàn. Cặp 1 (hấp dẫn): Trái Đất kéo quyển sách và quyển sách kéo Trái Đất. Cặp 2 (tiếp xúc): mặt bàn đẩy quyển sách và quyển sách đẩy mặt bàn. Chỉ có hai trong bốn lực tác dụng lên quyển sách: $\mathbf{F}_g$ và $\mathbf{F}_N$. Ở đây chúng bằng nhau và ngược hướng, nhưng chúng không phải là một cặp.
+Hai cặp lực tương tác của quyển sách trên bàn. Cặp 1 (hấp dẫn): Trái Đất kéo quyển sách và quyển sách kéo Trái Đất. Cặp 2 (tiếp xúc): mặt bàn đẩy quyển sách và quyển sách đẩy mặt bàn. Chỉ có hai trong bốn lực tác dụng lên quyển sách: $\mathbf{F}_g$ và $\mathbf{F}_N$.
 :::
 
 Lên quyển sách có hai lực, $\mathbf{F}_g$ và $\mathbf{F}_N$. Quyển sách không có gia tốc, nên định luật 2 cho $F_N = F_g$. Hai lực này bằng nhau và ngược hướng, nhưng chúng không phải là một cặp lực tương tác. Chúng tác dụng lên cùng một vật, và chúng thuộc hai loại khác nhau. Định luật 2 làm chúng bằng nhau, không phải định luật 3. Đặt chiếc bàn trong một thang máy đang tăng tốc đi lên, $F_N$ sẽ lớn hơn $F_g$, như trong @ex:lift-scale. Các lực của một cặp thì luôn bằng nhau trong mọi trường hợp.
@@ -62,10 +62,10 @@ Lấy một con ngựa \qty{500}{kg}, một cỗ xe \qty{300}{kg} và lực ma s
 
 ## Bước đi
 
-Khi bạn đi bộ, bàn chân đẩy sàn về phía sau nhờ lực ma sát. Theo định luật 3, sàn đẩy bàn chân bạn về phía trước với một lực có cùng độ lớn, và lực hướng về phía trước này làm bạn tăng tốc. @fig:walking-forces cho thấy cặp lực đó. Bạn không thể đi trên một mặt sàn không có ma sát, chẳng hạn mặt băng nhẵn: bàn chân trượt về phía sau, và không có gì đẩy bạn về phía trước. Ô tô cũng vậy. Bánh xe đẩy mặt đường về phía sau, và mặt đường đẩy ô tô về phía trước. Động cơ nằm bên trong ô tô, và một nội lực không thể làm ô tô tăng tốc (@sec:free-body-diagrams).
+Khi bạn đi bộ, bàn chân đẩy sàn về phía sau nhờ lực ma sát. Theo định luật 3, sàn đẩy bàn chân bạn về phía trước với một lực có cùng độ lớn, và lực hướng về phía trước này làm bạn tăng tốc. @fig:walking-forces cho thấy cặp lực đó. Bạn không thể đi trên một mặt sàn không có ma sát, chẳng hạn mặt băng nhẵn: bàn chân trượt về phía sau, và không có gì đẩy bạn về phía trước. Ô tô cũng vậy. Bánh xe đẩy mặt đường về phía sau, và mặt đường đẩy ô tô về phía trước.
 
 ::: figure fig:walking-forces {fig=m1-03-walking-forces width=0.85 alt="A person walks to the right on a floor. At the rear foot, a force arrow of the floor on the foot points forward and up, and a force arrow of the foot on the floor points back and down."}
-Bước đi. Bàn chân đẩy sàn về phía sau và xuống dưới, và sàn đẩy bàn chân về phía trước và lên trên với một lực có cùng độ lớn. Thành phần hướng về phía trước là một lực ma sát. Cặp lực này tác dụng lên người đi bộ và lên Trái Đất, nên Trái Đất nhận một lực đẩy bằng như vậy về phía sau, và một gia tốc nhỏ hơn gia tốc của người đi bộ $10^{23}$ lần.
+Bước đi. Bàn chân đẩy sàn về phía sau và xuống dưới, và sàn đẩy bàn chân về phía trước và lên trên với một lực có cùng độ lớn. Thành phần hướng về phía trước là một lực ma sát.
 :::
 
 Lực đẩy của bạn lên sàn cũng làm Trái Đất tăng tốc. Một người đi bộ \qty{70}{kg} tăng tốc với \qty{1.0}{m/s^2} đẩy Trái Đất về phía sau với \qty{70}{N}. Trái Đất có khối lượng \qty{5.97e24}{kg}, nên gia tốc của nó là $\qty{70}{N} / (\qty{5.97e24}{kg}) = \qty{1.2e-23}{m/s^2}$. Không dụng cụ nào đo được giá trị này, nhưng định luật nói rằng nó có thật.

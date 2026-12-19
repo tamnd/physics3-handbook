@@ -52,15 +52,15 @@ title: Solutions
 ## Problems
 
 ::: answer exr:frames-inertial
-(a) \qty{0.5}{m/s^2}, or 5 percent of $g$: not inertial to 1 percent. (b) \qty{5}{m/s^2}, half of $g$: not inertial. (c) Zero relative to the ground: inertial to the precision of the ground, about 0.35 percent of $g$.
+(a) \qty{0.5}{m/s^2}, or 5 percent of $g$: not inertial to 1 percent. (b) \qty{5}{m/s^2}, half of $g$: not inertial.
 :::
 
 ::: solution exr:frames-inertial
-(a) $a = \Delta v/\Delta t = 30/60 = \qty{0.50}{m/s^2}$, which is $\qty{0.50}{m/s^2}/g = 0.051$, or 5.1 percent of $g$. (b) The car moves on a circle, so $a = v^2/r = 100/20 = \qty{5.0}{m/s^2}$ toward the centre (Chapter 2), which is 51 percent of $g$. (c) A constant velocity relative to the ground gives zero acceleration relative to the ground. The frame of the aircraft is as inertial as the ground, to about 0.35 percent of $g$ (@est:ground-frame-error).
+(a) $a = \Delta v/\Delta t = 30/60 = \qty{0.50}{m/s^2}$, which is $\qty{0.50}{m/s^2}/g = 0.051$, or 5.1 percent of $g$. (b) The car moves on a circle, so $a = v^2/r = 100/20 = \qty{5.0}{m/s^2}$ toward the centre (Chapter 2), which is 51 percent of $g$.
 :::
 
 ::: answer exr:air-track-limit
-(a) \qty{0.0021}{m/s^2}. (b) About 0.85 mN. (c) Run for longer: the uncertainty of the slope falls as the run time to the power $-3/2$ at a fixed frame rate.
+(a) \qty{0.0021}{m/s^2}. (b) About 0.85 mN. (c) Run for longer: the uncertainty of the slope falls as the run time to the power $-3/2$ at a fixed frame rate. So a run $10^{2/3} \approx 4.6$ times longer makes the limit ten times smaller.
 :::
 
 ::: hint exr:air-track-limit
@@ -89,14 +89,6 @@ Components: $F_{\text{net},x} = 6.0 + 8.0\cos 60^\circ = \qty{10.0}{N}$ and $F_{
 
 ::: solution exr:kibble-power
 (a) $UI = mgv = \qty{1}{kg} \times \const{g} \times \qty{0.002}{m/s} = \qty{0.0196}{W}$. (b) $I = 0.0196/1 = 0.0196$ A, about 20 mA. (c) From $m = UI/(gv)$, a relative error in $v$ gives the same relative error in $m$. So $v$, and $g$ too, must be known to about 1 part in $10^8$. The balance measures $v$ with a laser interferometer and $g$ with an absolute gravimeter.
-:::
-
-::: answer exr:stop-car
-\qty{6.25}{m/s^2}, \qty{4.0}{s}, \qty{9.4}{kN}.
-:::
-
-::: solution exr:stop-car
-From $v^2 = v_0^2 + 2a_x\Delta x$ with $v = 0$: $a_x = -25^2/(2 \times 50) = \qty{-6.25}{m/s^2}$. The time is $t = 25/6.25 = \qty{4.0}{s}$. The free-body diagram is that of @fig:car-braking-fbd: the friction is the net force, $F_f = 1500 \times 6.25 = \qty{9375}{N}$, or \qty{9.4}{kN}.
 :::
 
 ::: answer exr:block-pulled-angle
@@ -144,7 +136,7 @@ Assume a mass of \qty{70}{kg}, a crouch of \qty{0.40}{m}, and a rise of the cent
 :::
 
 ::: solution exr:atwood-rider
-(a) By @eq:atwood-a with $m_1 = \qty{1.0}{kg}$ and $m_2 = \qty{1.10}{kg}$, $a = (0.10/2.10) \times \const{g} = \qty{0.467}{m/s^2}$. The left mass gives $F_T = m_1(g + a) = 1.0 \times 10.28 = \qty{10.28}{N}$. (b) The rider has its weight \qty{0.981}{N} down and the push $N$ of the mass up, and it goes down with $a$: $0.981 - N = 0.10 \times 0.467$, so $N = \qty{0.934}{N}$. (c) $v = \sqrt{2ad} = \sqrt{2 \times 0.467 \times 0.40} = \qty{0.61}{m/s}$. Then the two masses are equal, the net force on each is zero, and they move on at \qty{0.61}{m/s} by the first law. Atwood used this to test the first law and to measure the speed.
+(a) By @eq:atwood-a with $m_1 = \qty{1.0}{kg}$ and $m_2 = \qty{1.10}{kg}$, $a = (0.10/2.10) \times \const{g} = \qty{0.467}{m/s^2}$. The left mass gives $F_T = m_1(g + a) = 1.0 \times 10.28 = \qty{10.28}{N}$. (b) The rider has its weight \qty{0.981}{N} down and the push $F_N$ of the mass up, and it goes down with $a$: $0.981 - F_N = 0.10 \times 0.467$, so $F_N = \qty{0.934}{N}$. (c) $v = \sqrt{2ad} = \sqrt{2 \times 0.467 \times 0.40} = \qty{0.61}{m/s}$. Then the two masses are equal, the net force on each is zero, and they move on at \qty{0.61}{m/s} by the first law. Atwood used this to test the first law and to measure the speed.
 :::
 
 ::: answer exr:atwood-table
@@ -198,7 +190,7 @@ Separate the variables: $\mathrm{d}v/v^2 = -(b/m)\,\mathrm{d}t$. Write the time 
 
 (c) Halfway between the middle times, at $t = \qty{2.71}{s}$, the model gives $(12.21/1.24)\ \text{m/s}^2 \times e^{-2.71/1.24} = \qty{1.1}{N/kg}$. The value of (b) is about 6 percent more.
 
-(d) The result of (b) is $a = [10/(t_{30} - t_{20}) - 10/(t_{20} - t_{10})] / [(t_{30} - t_{10})/2]$, with the distances in metres. A change of \qty{0.02}{s} in $t_{10}$, $t_{20}$ or $t_{30}$ changes $a$ by 0.20, 0.47 or \qty{0.27}{m/s^2}. The three errors are independent, so they add in quadrature to \qty{0.58}{m/s^2}. Thus $a = \qty{1.2}{m/s^2} \pm \qty{0.6}{m/s^2}$, and the uncertainty is half the value. An acceleration from split times is a difference of differences, and this makes small errors of the times large. The fit of @ex:sprinter uses all ten times at once, and gives the force at the start to 1.4 percent.
+(d) The result of (b) is $a = [10/(t_{30} - t_{20}) - 10/(t_{20} - t_{10})] / [(t_{30} - t_{10})/2]$, with the distances in metres. A change of \qty{0.02}{s} in $t_{10}$, $t_{20}$ or $t_{30}$ changes $a$ by 0.20, 0.47 or \qty{0.26}{m/s^2}. The three errors are independent, so they add in quadrature to \qty{0.58}{m/s^2}. Thus $a = \qty{1.2}{m/s^2} \pm \qty{0.6}{m/s^2}$, and the uncertainty is half the value. An acceleration from split times is a difference of differences, and this makes small errors of the times large. The fit of @ex:sprinter uses all ten times at once, and gives the force at the start to 1.4 percent.
 :::
 
 ::: answer exr:tow-rope

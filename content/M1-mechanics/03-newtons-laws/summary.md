@@ -12,7 +12,7 @@ The third law says that forces come in interaction pairs. If body A exerts a for
 
 A free-body diagram shows only one body, with one arrow for each force that another body exerts on it. For connected bodies, we draw one diagram for each body, write the second law for each component, and add the constraints of the strings and the surfaces. For a system as a whole, the internal forces cancel in pairs, and only the external forces change its motion.
 
-The equation of motion $m\ddot{x} = F(t, x, v)$ has a solution by hand when the force depends only on the time, only on the velocity, or only on the position. A constant push with a linear drag gives $v = v_t(1 - e^{-t/\tau})$, and this model fits the splits of a \qty{100}{m} race to within \qty{0.02}{s}. For other forces, a computer takes small steps in time. The error of the Euler method falls as the step $\Delta t$, and the error of the midpoint method as $(\Delta t)^2$.
+The equation of motion $m\ddot{x} = F(t, x, v)$ has a solution by hand when the force depends only on the time, only on the velocity, or only on the position. A constant push with a linear drag gives $v = v_t(1 - e^{-t/\tau})$, and this model fits the splits of a \qty{100}{m} race to within about \qty{0.02}{s}, the uncertainty of the times. For other forces, a computer takes small steps in time. The error of the Euler method falls as the step $\Delta t$, and the error of the midpoint method as $(\Delta t)^2$.
 
 @fig:summary-three-laws shows the laws side by side.
 
