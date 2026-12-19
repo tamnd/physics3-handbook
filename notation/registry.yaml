@@ -201,3 +201,14 @@ symbols:
     meaning: the curl of a field
     concept: curl-of-field
     volume: E1
+  - latex: '\nabla^2 V'
+    macro: '\nabla^2 V'
+    meaning: the Laplacian of the potential
+    volume: E1
+  - latex: '\omega'
+    macro: '\omega'
+    meaning: angular frequency
+    volume: E1
+    local:
+      - scope: E1/04-potential
+        meaning: the over-relaxation factor

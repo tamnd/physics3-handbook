@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E1-electricity-and-magnetism/04-potential/solutions.md
-source_hash: "f091dd04"
+source_hash: "f89e8d45"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,6 +43,19 @@ reviewed_by: ""
 1. Ba cặp giống nhau, nên theo @eq:pot-system-energy, $U = 3kq^2/a$.
 2. Theo @eq:pot-shell-energy, $U = kQ^2/(2R)$ tăng theo $Q^2$, nên tăng 4 lần.
 3. Theo @eq:pot-energy-density, $u_E = \tfrac12 \times \qty{8.85e-12}{F/m} \times (\qty{1.0e4}{V/m})^2 = \qty{4.4e-4}{J/m^3}$, nên $\qty{1.0}{m^3}$ giữ $\qty{4.4e-4}{J}$.
+:::
+
+::: answer chk:pot-laplace
+1. \qty{4.0}{V}, trung bình $(2{,}0 + 3{,}0 + 5{,}0 + 6{,}0)/4$.
+2. Tại một cực tiểu, mọi điểm quanh nó sẽ có điện thế cao hơn, nên trung bình quanh nó sẽ cao hơn giá trị tại đó. Nhưng trong một vùng không có điện tích, giá trị đó chính là trung bình.
+3. Mỗi bước đi quá xa vượt qua trung bình, các giá trị dao động qua lại quanh nghiệm, và số lượt quét lại tăng lên. Tại $\omega = 2$, các giá trị không bao giờ ổn định.
+4. Ở cùng điện thế, điện trường gần mũi kim lớn hơn nhiều so với ở bề mặt quả cầu, như điện trường tính được trong @fig:pot-sharp-point cho thấy. Nó đạt tới điện trường đánh thủng, và điện tích rò vào không khí bằng phóng điện vầng quang.
+:::
+
+::: answer chk:pot-tray-map
+1. Lấy đối xứng cách bố trí qua đường $x = \qty{15}{cm}$. Hai vỏ lon đổi chỗ, nên $V$ trở thành $V_+ + V_- - V$, còn một điểm trên đường thì đứng yên tại chỗ. Vậy ở đó $V = (V_+ + V_-)/2$.
+2. $E = \qty{0.80}{V}/\qty{1.0}{cm} = \qty{0.80}{V/cm}$, tức là \qty{80}{V/m}.
+3. Không có dòng điện nào đi qua thành hộp, nên điện trường không có thành phần nào cắt ngang thành, và nó chạy dọc theo thành. Các đường đẳng thế vuông góc với điện trường, nên chúng gặp thành theo góc vuông.
 :::
 
 ## Bài tập
@@ -319,4 +332,78 @@ $$ Q = \frac{VR}{k} = \frac{\qty{3.0e5}{V} \times \qty{0.15}{m}}{\qty{8.99e9}{N 
 (c) Ngay bên ngoài, $E = kQ/R^2 = V/R = \qty{3.0e5}{V}/\qty{0.15}{m} = \qty{2.0e6}{V/m}$, và theo @eq:pot-energy-density, $u_E = \tfrac12 \times \qty{8.85e-12}{F/m} \times (\qty{2.0e6}{V/m})^2 = \qty{18}{J/m^3}$.
 
 (d) Điện trường đánh thủng của không khí vào khoảng $\qty{3e6}{V/m}$, ứng với $\qty{40}{J/m^3}$. Ở $\qty{300}{kV}$, quả cầu còn dưới cả hai. Ở $\qty{500}{kV}$, điện trường tại bề mặt sẽ là $\qty{3.3e6}{V/m}$, vượt điện trường đánh thủng, nên không khí quanh quả cầu sẽ phóng tia lửa điện trước. Quả cầu này giữ được nhiều nhất $E_\mathrm{b}R = \qty{450}{kV}$, như trong @est:pot-van-de-graaff.
+:::
+
+::: answer exr:pot-laplace-check
+(a) Ba đạo hàm bậc hai cộng lại bằng $-3/r^3 + 3(x^2 + y^2 + z^2)/r^5 = 0$. (b) Bốn điểm lân cận cho $1{,}25$, $-0{,}75$, $-1{,}25$ và $0{,}75$, tính bằng vôn, với trung bình $0$, đúng bằng giá trị tại $(1; 1)$.
+:::
+
+::: solution exr:pot-laplace-check
+(a) Lấy đạo hàm $-x/r^3$ một lần nữa theo $x$. Với $\partial r/\partial x = x/r$,
+$$ \frac{\partial^2}{\partial x^2}\frac{1}{r} = -\frac{1}{r^3} + \frac{3x}{r^4}\,\frac{x}{r} = -\frac{1}{r^3} + \frac{3x^2}{r^5} . $$
+Các đạo hàm theo $y$ và $z$ cũng vậy, với $y$ và $z$ thay cho $x$. Tổng là
+$$ \nabla^2\frac{1}{r} = -\frac{3}{r^3} + \frac{3(x^2 + y^2 + z^2)}{r^5} = -\frac{3}{r^3} + \frac{3}{r^3} = 0 . $$
+Vậy $\nabla^2(kQ/r) = 0$ ở mọi chỗ có $r \ne 0$. Tại $r = 0$, điện thế không có đạo hàm, và điện tích nằm ở đó.
+
+(b) Tại $(1; 1)$, $V = 1 - 1 = 0$. Các điểm lân cận là $(1{,}5; 1)$ với $2{,}25 - 1 = 1{,}25$, $(0{,}5; 1)$ với $0{,}25 - 1 = -0{,}75$, $(1; 1{,}5)$ với $1 - 2{,}25 = -1{,}25$ và $(1; 0{,}5)$ với $1 - 0{,}25 = 0{,}75$. Tổng của chúng bằng $0$, nên trung bình bằng $0$, đúng bằng giá trị tại nút. Ở đây quy tắc đúng chính xác, vì các số hạng bậc $h^4$ trong khai triển Taylor bằng không với $x^2 - y^2$.
+:::
+
+::: answer exr:pot-poisson-slab
+(a) $V = -\rho x^2/(2\varepsilon_0)$. (b) $E_x = \rho x/\varepsilon_0$. (c) $V = \qty{-5.6}{V}$ và $E = \qty{1.1e3}{V/m}$.
+:::
+
+::: solution exr:pot-poisson-slab
+(a) Với $V$ chỉ là hàm của $x$, @eq:pot-poisson là $\mathrm{d}^2V/\mathrm{d}x^2 = -\rho/\varepsilon_0$. Lấy tích phân hai lần: $V = -\rho x^2/(2\varepsilon_0) + Cx + D$. Bản như nhau ở hai phía của $x = 0$, nên $V(-x) = V(x)$ và $C = 0$. Với $V(0) = 0$, $D = 0$.
+
+(b) $E_x = -\mathrm{d}V/\mathrm{d}x = \rho x/\varepsilon_0$. Nó bằng không ở giữa và hướng ra xa khỏi đó ở cả hai phía, khi $\rho > 0$. Kiểm tra: một hộp có các mặt diện tích $A$ tại $-x$ và $x$ chứa điện tích $2\rho Ax$. Điện trường đi ra qua cả hai mặt, nên thông lượng là $2E_xA$. Định luật Gauss cho $2E_xA = 2\rho Ax/\varepsilon_0$, cùng $E_x$ đó.
+
+(c) $V(a) = -\frac{\qty{1.0e-6}{C/m^3} \times (\qty{0.010}{m})^2}{2 \times \const[3]{epsilon_0}} = \qty{-5.6}{V}$ và $E = \frac{\qty{1.0e-6}{C/m^3} \times \qty{0.010}{m}}{\const[3]{epsilon_0}} = \qty{1.1e3}{V/m}$.
+:::
+
+::: answer exr:pot-relax-two
+(a) Sau một lượt quét $a = \qty{20}{V}$, $b = \qty{0}{V}$; sau hai lượt quét $a = \qty{25}{V}$, $b = \qty{5}{V}$. (b) $a = \qty{30}{V}$ và $b = \qty{10}{V}$. (c) $30 + 30 + 10 + 10 = 80$, tính bằng vôn.
+:::
+
+::: solution exr:pot-relax-two
+(a) Một nút trên có các điểm lân cận \qty{80}{V} (cạnh trên), \qty{0}{V} (một thành bên), nút trên còn lại và nút dưới nằm ngay dưới nó. Một nút dưới có \qty{0}{V} ở dưới, \qty{0}{V} ở bên, nút dưới còn lại và nút trên nằm ngay trên nó. Lượt quét 1: $a = (80 + 0 + 0 + 0)/4 = 20$ và $b = 0$. Lượt quét 2: $a = (80 + 0 + 20 + 0)/4 = 25$ và $b = (0 + 0 + 0 + 20)/4 = 5$, tất cả tính bằng vôn.
+
+(b) Quy tắc trung bình cho
+$$ 4a = 80 + a + b , \qquad 4b = b + a . $$
+Phương trình thứ hai cho $a = 3b$. Khi đó $12b = 80 + 4b$, nên $b = \qty{10}{V}$ và $a = \qty{30}{V}$.
+
+(c) Lấy nút trên bên trái. Khi cạnh trên ở \qty{80}{V}, nó là một nút sát cạnh nóng, nên nó có $a = \qty{30}{V}$. Khi cạnh trái ở \qty{80}{V}, nó lại sát cạnh nóng: \qty{30}{V}. Khi cạnh dưới hoặc cạnh phải ở \qty{80}{V}, nó là một nút xa cạnh nóng: mỗi lần \qty{10}{V}. Tổng là $30 + 30 + 10 + 10 = 80$, tính bằng vôn, đúng như phải thế, vì bốn bài toán cộng lại thành hộp có mọi cạnh ở \qty{80}{V}.
+:::
+
+::: answer exr:pot-earnshaw
+(a) Không. Điện thế ở tâm là trung bình trên một mặt cầu nhỏ quanh nó. Vậy một số điểm của mặt cầu có điện thế bằng hoặc thấp hơn, và điện tích có thể chuyển động về phía chúng. (b) Thông lượng qua một mặt cầu nhỏ quanh điểm đó sẽ âm, nhưng khi bên trong không có điện tích, nó bằng không. (c) Mọi điểm mà điện tích có thể nằm yên đều ở trong khoảng không, nên (a) và (b) áp dụng cho nó.
+:::
+
+::: hint exr:pot-earnshaw
+Với (a), một điểm bền là một cực tiểu của $qV$. Điện thế tại một điểm trong khoảng không có thể thấp hơn tại mọi điểm của một mặt cầu nhỏ quanh nó không? Với (b), tìm dấu của thông lượng qua một mặt cầu nhỏ quanh một điểm mà điện trường hướng vào trong từ mọi phía.
+:::
+
+::: answer exr:pot-tray-lab
+(a) Có: $(V_+ + V_-)/2 = \qty{4.39}{V}$. (b) \qty{0.57}{V/cm}. (c) \qty{5.24}{V} và \qty{3.76}{V}, nên \qty{0.74}{V/cm}, cao hơn mô hình 1 %. (d) \qty{1.14}{V} tại vỏ lon $+$ và \qty{0.92}{V} tại vỏ lon $-$.
+:::
+
+::: solution exr:pot-tray-lab
+(a) Theo tính đối xứng của @sec:pot-tray-lab, tâm ở $(V_+ + V_-)/2 = (\qty{7.86}{V} + \qty{0.92}{V})/2 = \qty{4.39}{V}$, đúng bằng số đọc.
+
+(b) $E \approx (\qty{4.96}{V} - \qty{3.82}{V})/\qty{2.0}{cm} = \qty{0.57}{V/cm}$.
+
+(c) Khoảng điện áp giữa hai vỏ lon là $V_+ - V_- = \qty{6.94}{V}$. Đổi thang, $\qty{9}{V} \times (4{,}96 - 0{,}92)/6{,}94 = \qty{5.24}{V}$ và $\qty{9}{V} \times (3{,}82 - 0{,}92)/6{,}94 = \qty{3.76}{V}$. Điện trường là $(\qty{5.239}{V} - \qty{3.761}{V})/\qty{2.0}{cm} = \qty{0.74}{V/cm}$. Giá trị này cao hơn giá trị của mô hình, \qty{0.73}{V/cm}, 1 %, nằm gọn trong độ bất định do vị trí của que đo.
+
+(d) Nước sát vỏ lon $+$ ở \qty{7.86}{V}, nên $\qty{9.00}{V} - \qty{7.86}{V} = \qty{1.14}{V}$ bị mất tại vỏ lon đó. Nước sát vỏ lon $-$ cao hơn nó \qty{0.92}{V}.
+:::
+
+::: answer exr:pot-mis-zero
+(a) $x = d/3$. (b) $E = 13{,}5\,kq/d^2$, hướng về phía điện tích $-2q$. (c) $x = -2{,}41d$, nơi $V = -0{,}172\,kq/d$.
+:::
+
+::: solution exr:pot-mis-zero
+(a) Giữa hai điện tích, $V = kq/x - 2kq/(d - x)$. Nó bằng không khi $d - x = 2x$, tại $x = d/3$.
+
+(b) Điện tích $+q$ cách đó $d/3$ và đẩy một điện tích thử theo chiều $+x$ với $kq/(d/3)^2 = 9\,kq/d^2$. Điện tích $-2q$ cách đó $2d/3$ và kéo nó theo chiều $+x$ với $2kq/(2d/3)^2 = 4{,}5\,kq/d^2$. Điện trường là $13{,}5\,kq/d^2$ theo chiều $+x$, hướng về phía điện tích $-2q$. Ở đó điện thế bằng không, nhưng điện trường thì không.
+
+(c) Giữa hai điện tích, cả hai điện trường đều hướng theo chiều $+x$, và ở phía bên kia điện tích $-2q$, điện trường của nó lớn hơn. Vậy $\mathbf{E} = \mathbf{0}$ chỉ tại một điểm $x = -s$ ở phía bên kia của $+q$, nơi $kq/s^2 = 2kq/(d + s)^2$. Khi đó $d + s = \sqrt2\,s$ và $s = d/(\sqrt2 - 1) = 2{,}41d$. Ở đó $V = kq/(2{,}414d) - 2kq/(3{,}414d) = -0{,}172\,kq/d$. Ở đó điện trường bằng không, nhưng điện thế thì không.
 :::

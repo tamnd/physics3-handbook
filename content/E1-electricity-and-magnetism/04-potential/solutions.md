@@ -41,6 +41,19 @@ title: Solutions
 3. By @eq:pot-energy-density, $u_E = \tfrac12 \times \qty{8.85e-12}{F/m} \times (\qty{1.0e4}{V/m})^2 = \qty{4.4e-4}{J/m^3}$, so $\qty{1.0}{m^3}$ holds $\qty{4.4e-4}{J}$.
 :::
 
+::: answer chk:pot-laplace
+1. \qty{4.0}{V}, the mean $(2.0 + 3.0 + 5.0 + 6.0)/4$.
+2. At a minimum every point round it would have a higher potential, so the mean round it would be higher than the value there. But in a region with no charge the value is the mean.
+3. Each step goes too far past the mean, the values swing to and fro round the solution, and the count of sweeps grows again. At $\omega = 2$ the values never settle.
+4. At the same potential the field near the tip is much larger than at the surface of the ball, as the computed field of @fig:pot-sharp-point shows. It reaches the breakdown field, and the charge leaks into the air by a corona discharge.
+:::
+
+::: answer chk:pot-tray-map
+1. Reflect the set-up in the line $x = \qty{15}{cm}$. The tins change places, so $V$ becomes $V_+ + V_- - V$, while a point on the line stays where it is. So $V = (V_+ + V_-)/2$ there.
+2. $E = \qty{0.80}{V}/\qty{1.0}{cm} = \qty{0.80}{V/cm}$, or \qty{80}{V/m}.
+3. No current crosses a wall, so the field has no part across it, and it runs along the wall. The equipotentials are at right angles to the field, so they meet the wall at right angles.
+:::
+
 ## Problems
 
 ::: answer exr:pot-square
@@ -315,4 +328,78 @@ $$ Q = \frac{VR}{k} = \frac{\qty{3.0e5}{V} \times \qty{0.15}{m}}{\qty{8.99e9}{N 
 (c) In the air at the surface, $E = kQ/R^2 = V/R = \qty{3.0e5}{V}/\qty{0.15}{m} = \qty{2.0e6}{V/m}$, and by @eq:pot-energy-density, $u_E = \tfrac12 \times \qty{8.85e-12}{F/m} \times (\qty{2.0e6}{V/m})^2 = \qty{18}{J/m^3}$.
 
 (d) The breakdown field of air is about $\qty{3e6}{V/m}$, with $\qty{40}{J/m^3}$. At $\qty{300}{kV}$ the dome is below both. At $\qty{500}{kV}$ the field at the surface would be $\qty{3.3e6}{V/m}$, above the breakdown field, so the air round the dome would spark first. This dome holds at most $E_\mathrm{b}R = \qty{450}{kV}$, as in @est:pot-van-de-graaff.
+:::
+
+::: answer exr:pot-laplace-check
+(a) The three second derivatives add to $-3/r^3 + 3(x^2 + y^2 + z^2)/r^5 = 0$. (b) The four neighbours give $1.25$, $-0.75$, $-1.25$ and $0.75$, in volts, with the mean $0$, the value at $(1, 1)$.
+:::
+
+::: solution exr:pot-laplace-check
+(a) Differentiate $-x/r^3$ again with respect to $x$. With $\partial r/\partial x = x/r$,
+$$ \frac{\partial^2}{\partial x^2}\frac{1}{r} = -\frac{1}{r^3} + \frac{3x}{r^4}\,\frac{x}{r} = -\frac{1}{r^3} + \frac{3x^2}{r^5} . $$
+The derivatives along $y$ and $z$ are the same with $y$ and $z$ in place of $x$. The sum is
+$$ \nabla^2\frac{1}{r} = -\frac{3}{r^3} + \frac{3(x^2 + y^2 + z^2)}{r^5} = -\frac{3}{r^3} + \frac{3}{r^3} = 0 . $$
+So $\nabla^2(kQ/r) = 0$ wherever $r \ne 0$. At $r = 0$ the potential has no derivatives, and the charge sits there.
+
+(b) At $(1, 1)$, $V = 1 - 1 = 0$. The neighbours are $(1.5, 1)$ with $2.25 - 1 = 1.25$, $(0.5, 1)$ with $0.25 - 1 = -0.75$, $(1, 1.5)$ with $1 - 2.25 = -1.25$ and $(1, 0.5)$ with $1 - 0.25 = 0.75$. Their sum is $0$, so their mean is $0$, the value at the node. Here the rule holds exactly, since the terms of order $h^4$ in the Taylor expansion are zero for $x^2 - y^2$.
+:::
+
+::: answer exr:pot-poisson-slab
+(a) $V = -\rho x^2/(2\varepsilon_0)$. (b) $E_x = \rho x/\varepsilon_0$. (c) $V = \qty{-5.6}{V}$ and $E = \qty{1.1e3}{V/m}$.
+:::
+
+::: solution exr:pot-poisson-slab
+(a) With $V$ a function of $x$ only, @eq:pot-poisson is $\mathrm{d}^2V/\mathrm{d}x^2 = -\rho/\varepsilon_0$. Integrate twice: $V = -\rho x^2/(2\varepsilon_0) + Cx + D$. The slab is the same on both sides of $x = 0$, so $V(-x) = V(x)$ and $C = 0$. With $V(0) = 0$, $D = 0$.
+
+(b) $E_x = -\mathrm{d}V/\mathrm{d}x = \rho x/\varepsilon_0$. It is zero in the middle and points away from it on both sides, for $\rho > 0$. Check: a box with faces of area $A$ at $-x$ and $x$ holds the charge $2\rho Ax$. The field leaves through both faces, so the flux is $2E_xA$. Gauss's law gives $2E_xA = 2\rho Ax/\varepsilon_0$, the same $E_x$.
+
+(c) $V(a) = -\frac{\qty{1.0e-6}{C/m^3} \times (\qty{0.010}{m})^2}{2 \times \const[3]{epsilon_0}} = \qty{-5.6}{V}$ and $E = \frac{\qty{1.0e-6}{C/m^3} \times \qty{0.010}{m}}{\const[3]{epsilon_0}} = \qty{1.1e3}{V/m}$.
+:::
+
+::: answer exr:pot-relax-two
+(a) After one sweep $a = \qty{20}{V}$, $b = \qty{0}{V}$; after two sweeps $a = \qty{25}{V}$, $b = \qty{5}{V}$. (b) $a = \qty{30}{V}$ and $b = \qty{10}{V}$. (c) $30 + 30 + 10 + 10 = 80$, in volts.
+:::
+
+::: solution exr:pot-relax-two
+(a) A top node has the neighbours \qty{80}{V} (the top side), \qty{0}{V} (a side wall), the other top node and the bottom node below it. A bottom node has \qty{0}{V} below, \qty{0}{V} at the side, the other bottom node and the top node above it. Sweep 1: $a = (80 + 0 + 0 + 0)/4 = 20$ and $b = 0$. Sweep 2: $a = (80 + 0 + 20 + 0)/4 = 25$ and $b = (0 + 0 + 0 + 20)/4 = 5$, all in volts.
+
+(b) The rule of the mean gives
+$$ 4a = 80 + a + b , \qquad 4b = b + a . $$
+The second gives $a = 3b$. Then $12b = 80 + 4b$, so $b = \qty{10}{V}$ and $a = \qty{30}{V}$.
+
+(c) Take the top left node. With the top side at \qty{80}{V} it is a node next to the hot side, so it has $a = \qty{30}{V}$. With the left side at \qty{80}{V} it is again next to the hot side: \qty{30}{V}. With the bottom side or the right side at \qty{80}{V} it is a node away from the hot side: \qty{10}{V} each. The sum is $30 + 30 + 10 + 10 = 80$, in volts, as it must be, since the four problems add up to the box with all sides at \qty{80}{V}.
+:::
+
+::: answer exr:pot-earnshaw
+(a) No. The potential at the centre is the mean over a small sphere round it. So some points of the sphere are at the same or a lower potential, and the charge can move toward them. (b) The flux through a small sphere round the point would be negative, but with no charge inside it is zero. (c) Any point where the charge could rest is in empty space, so (a) and (b) apply to it.
+:::
+
+::: hint exr:pot-earnshaw
+For (a), a stable point is a minimum of $qV$. Can the potential at a point of empty space be lower than at every point of a small sphere round it? For (b), find the sign of the flux through a small sphere round a point where the field points inward on every side.
+:::
+
+::: answer exr:pot-tray-lab
+(a) Yes: $(V_+ + V_-)/2 = \qty{4.39}{V}$. (b) \qty{0.57}{V/cm}. (c) \qty{5.24}{V} and \qty{3.76}{V}, so \qty{0.74}{V/cm}, 1 % above the model. (d) \qty{1.14}{V} at the $+$ tin and \qty{0.92}{V} at the $-$ tin.
+:::
+
+::: solution exr:pot-tray-lab
+(a) By the symmetry of @sec:pot-tray-lab the centre is at $(V_+ + V_-)/2 = (\qty{7.86}{V} + \qty{0.92}{V})/2 = \qty{4.39}{V}$, the reading.
+
+(b) $E \approx (\qty{4.96}{V} - \qty{3.82}{V})/\qty{2.0}{cm} = \qty{0.57}{V/cm}$.
+
+(c) The span between the tins is $V_+ - V_- = \qty{6.94}{V}$. Scaled, $\qty{9}{V} \times (4.96 - 0.92)/6.94 = \qty{5.24}{V}$ and $\qty{9}{V} \times (3.82 - 0.92)/6.94 = \qty{3.76}{V}$. The field is $(\qty{5.239}{V} - \qty{3.761}{V})/\qty{2.0}{cm} = \qty{0.74}{V/cm}$. This is 1 % above the model value \qty{0.73}{V/cm}, well within the uncertainty of the place of the probe.
+
+(d) The water next to the $+$ tin is at \qty{7.86}{V}, so $\qty{9.00}{V} - \qty{7.86}{V} = \qty{1.14}{V}$ is lost at that tin. The water next to the $-$ tin is \qty{0.92}{V} above it.
+:::
+
+::: answer exr:pot-mis-zero
+(a) $x = d/3$. (b) $E = 13.5\,kq/d^2$, toward the $-2q$ charge. (c) $x = -2.41d$, where $V = -0.172\,kq/d$.
+:::
+
+::: solution exr:pot-mis-zero
+(a) Between the charges $V = kq/x - 2kq/(d - x)$. It is zero where $d - x = 2x$, at $x = d/3$.
+
+(b) The charge $+q$ is $d/3$ away and pushes a test charge along $+x$ with $kq/(d/3)^2 = 9\,kq/d^2$. The charge $-2q$ is $2d/3$ away and pulls it along $+x$ with $2kq/(2d/3)^2 = 4.5\,kq/d^2$. The field is $13.5\,kq/d^2$ along $+x$, toward the $-2q$ charge. The potential is zero there, but the field is not.
+
+(c) Between the charges both fields point along $+x$, and beyond the $-2q$ charge its field is the larger. So $\mathbf{E} = \mathbf{0}$ only at a point $x = -s$ on the far side of $+q$, where $kq/s^2 = 2kq/(d + s)^2$. Then $d + s = \sqrt2\,s$ and $s = d/(\sqrt2 - 1) = 2.41d$. There $V = kq/(2.414d) - 2kq/(3.414d) = -0.172\,kq/d$. The field is zero there, but the potential is not.
 :::

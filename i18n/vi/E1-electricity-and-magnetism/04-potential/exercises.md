@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/E1-electricity-and-magnetism/04-potential/exercises.md
-source_hash: "ea31ba16"
+source_hash: "c57bc9d0"
 translator: agent
 reviewed_by: ""
 ---
@@ -110,4 +110,32 @@ CODATA cho bán kính điện tích của proton là $\qty{0.84075}{fm}$ [@mohr2
 
 ::: exercise exr:pot-dome-spark {level=1 kind=context}
 Một máy phát Van de Graaff có một quả cầu bán kính $R = \qty{0.15}{m}$ được tích điện tới $V = \qty{300}{kV}$. (a) Tìm điện tích trên quả cầu. (b) Tìm năng lượng mà nó giữ. (c) Tìm điện trường và mật độ năng lượng $u_E$ ngay bên ngoài quả cầu. (d) So sánh chúng với điện trường đánh thủng và mật độ năng lượng lớn nhất mà không khí giữ được, theo @est:pot-storm-energy. Bạn có thể tích điện cho quả cầu này tới $\qty{500}{kV}$ không?
+:::
+
+## Phương trình Laplace và phương pháp hồi phục
+
+::: exercise exr:pot-laplace-check {level=1 kind=derivation}
+(a) Dùng $\partial(1/r)/\partial x = -x/r^3$ từ @der:pot-point-field để chứng tỏ rằng $\partial^2(1/r)/\partial x^2 = -1/r^3 + 3x^2/r^5$. Cộng ba đạo hàm bậc hai, và chứng tỏ rằng $V = kQ/r$ thoả mãn phương trình Laplace, @eq:pot-laplace, ở mọi chỗ trừ tại $r = 0$. (b) Điện thế $V = x^2 - y^2$, với $x$ và $y$ tính bằng mét và $V$ tính bằng vôn, thoả mãn phương trình Laplace trong mặt phẳng. Kiểm tra @eq:pot-mean-value tại nút $(1; 1)$ với bước $h = 0{,}5$.
+:::
+
+::: exercise exr:pot-poisson-slab {level=2 kind=derivation}
+Một bản phẳng rộng, $-a \le x \le a$, mang điện tích $\rho$ trên một đơn vị thể tích, phân bố đều. Điện thế chỉ phụ thuộc vào $x$, và ta đặt $V = 0$ tại $x = 0$. (a) Giải @eq:pot-poisson bên trong bản, và chứng tỏ rằng $V = -\rho x^2/(2\varepsilon_0)$. (b) Tìm điện trường bên trong từ @eq:pot-gradient. Kiểm tra nó bằng định luật Gauss với một hộp có các mặt tại $-x$ và $x$. (c) Lấy $\rho = \qty{1.0e-6}{C/m^3}$ và $a = \qty{1.0}{cm}$. Tìm $V$ và $E$ tại mặt $x = a$.
+:::
+
+::: exercise exr:pot-relax-two {level=2 kind=computation}
+Một hộp vuông có $2 \times 2$ nút tự do bên trong. Cạnh trên của nó được giữ ở \qty{80}{V} và ba cạnh kia ở \qty{0}{V}. (a) Do đối xứng, hai nút trên có cùng một giá trị $a$ và hai nút dưới có cùng một giá trị $b$. Bắt đầu với \qty{0}{V} tại các nút tự do và làm hai lượt quét như trong @ex:pot-relax-hand. (b) Viết @eq:pot-mean-value cho một nút trên và cho một nút dưới, rồi giải tìm $a$ và $b$. (c) Kiểm tra kết quả bằng lập luận của @ex:pot-relax-hand: lần lượt đặt mỗi cạnh ở \qty{80}{V}, và cộng bốn giá trị của một nút.
+:::
+
+::: exercise exr:pot-earnshaw {level=3 kind=derivation}
+Tám điện tích dương bằng nhau nằm ở các đỉnh của một hình lập phương. Một điện tích thử dương nhỏ nằm ở tâm, nơi điện trường bằng không. (a) Điện tích thử có ở cân bằng bền không? Dùng giá trị trung bình của điện thế trên một mặt cầu nhỏ quanh tâm. (b) Chứng tỏ bằng định luật Gauss rằng không có điểm nào trong khoảng không có thể có điện trường hướng vào trong từ mọi phía. (c) Vì sao một hệ điện tích cố định đứng yên không bao giờ giữ được một điện tích ở cân bằng bền?
+:::
+
+## Thí nghiệm và các quan niệm sai
+
+::: exercise exr:pot-tray-lab {level=2 kind=context}
+Trong thí nghiệm của @sec:pot-tray-lab, pin chỉ \qty{9.00}{V}. Với que đo nhúng trong nước sát các vỏ lon, đồng hồ chỉ $V_+ = \qty{7.86}{V}$ và $V_- = \qty{0.92}{V}$. Trên đường giữa, nó chỉ \qty{4.96}{V} tại $x = \qty{14}{cm}$, \qty{4.39}{V} tại $x = \qty{15}{cm}$ và \qty{3.82}{V} tại $x = \qty{16}{cm}$. (a) Số đọc ở tâm có đúng như tính đối xứng dự đoán không? (b) Tìm điện trường ở tâm từ các số đọc tại $x = 14$ và $\qty{16}{cm}$. (c) Đổi thang hai số đọc như trong @sec:pot-tray-lab, và tìm lại điện trường. So sánh nó với giá trị của mô hình, \qty{0.73}{V/cm}. (d) Mỗi vỏ lon làm mất bao nhiêu vôn?
+:::
+
+::: exercise exr:pot-mis-zero {level=1 kind=computation}
+Một điện tích $+q$ nằm tại $x = 0$ và một điện tích $-2q$ tại $x = d$. (a) Tìm điểm giữa chúng mà tại đó $V = 0$. (b) Tìm điện trường tại điểm đó. (c) Tìm điểm trên trục $x$ mà tại đó $\mathbf{E} = \mathbf{0}$, và điện thế ở đó.
 :::

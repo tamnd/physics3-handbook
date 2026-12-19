@@ -14,6 +14,11 @@ title: Summary
 - A shell has $V = kQ/R$ everywhere inside, where the field is zero. A uniform ball has $3kQ/2R$ at its centre. Round a long line, $V_a - V_b = 2k\lambda\ln(b/a)$, and the zero cannot be put far away. The equipotentials of a rod are ellipses.
 - A set of point charges has the energy $U = \sum_\text{pairs} kq_iq_j/r_{ij} = \tfrac12\sum_i q_iV_i$. A charged shell has $kQ^2/2R = \tfrac12 QV$, and a uniform ball $\tfrac35 kQ^2/R$.
 - The same energy can be counted in the field, with the energy density $u_E = \varepsilon_0E^2/2$. The energy of a lightning flash was stored in the field of the cloud.
+- With $\mathbf{E} = -\nabla V$, Gauss's law becomes Poisson's equation, $\nabla^2 V = -\rho/\varepsilon_0$. Where there is no charge it is Laplace's equation, $\nabla^2 V = 0$.
+- On a square grid, Laplace's equation says that the potential at each node is the mean of its four neighbours. So in empty space $V$ has no maximum or minimum, a charge cannot rest there in stable equilibrium (Earnshaw's theorem), and the values on the edge of a region fix $V$ inside.
+- Relaxation solves Laplace's equation: replace each free value by the mean of its neighbours, sweep after sweep. Over-relaxation, $V_\text{new} = V_\text{old} + \omega(\bar V - V_\text{old})$ with $1 < \omega < 2$, cuts the number of sweeps: 90 in place of 1269 on a grid of $39 \times 39$ free nodes.
+- The field is strongest at the sharp points of a conductor. There the air breaks down at a low voltage and glows in a corona discharge, which leaks the charge away.
+- In a thin layer of salt water the potential obeys Laplace's equation too. A 9 V battery and a multimeter map it. Once the voltage drops at the electrodes are scaled out, the readings can be set against the computed map, which gives about \qty{0.73}{V/cm} at the centre of the tray.
 
 ## Symbols
 
@@ -26,3 +31,5 @@ title: Summary
 | $E_\mathrm{b}$ | the breakdown field of air | @sec:pot-potential |
 | $\nabla V$ | the gradient of the potential | @sec:pot-equipotentials |
 | $u_E$ | the energy density of the electric field | @sec:pot-energy |
+| $\nabla^2 V$ | the Laplacian of the potential | @sec:pot-laplace |
+| $\omega$ | the over-relaxation factor | @sec:pot-laplace |

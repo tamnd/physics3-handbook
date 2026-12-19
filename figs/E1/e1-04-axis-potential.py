@@ -28,12 +28,19 @@ assert abs(exact(10) - 37.45) < 0.01 and abs(far(10) - 35.95) < 0.02
 VMAX = 100.0
 
 
+POLES = (-2.0, 2.0)                # the charges, where the exact potential has no value
+
+
 def pieces(fn, x0, x1, n=600):
-    """The parts of the graph of fn on [x0, x1] where |fn| <= VMAX, as lists of (x, V)."""
+    """The parts of the graph of fn on [x0, x1] where |fn| <= VMAX, as lists of (x, V).
+
+    Sample points at a charge are left out: they end a part, as a value beyond VMAX does, and fn is not called there.
+    """
     out, cur = [], []
     for x in np.linspace(x0, x1, n):
-        v = fn(x)
-        if abs(v) <= VMAX:
+        at_pole = any(abs(x - p) < 1e-9 for p in POLES)
+        v = None if at_pole else fn(x)
+        if v is not None and abs(v) <= VMAX:
             cur.append((x, v))
         elif cur:
             out.append(cur)

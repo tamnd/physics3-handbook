@@ -107,3 +107,31 @@ CODATA gives the radius of the charge of the proton as $\qty{0.84075}{fm}$ [@moh
 ::: exercise exr:pot-dome-spark {level=1 kind=context}
 A Van de Graaff generator has a dome of radius $R = \qty{0.15}{m}$ charged to $V = \qty{300}{kV}$. (a) Find the charge on the dome. (b) Find the energy that it holds. (c) Find the field and the energy density $u_E$ in the air at the surface of the dome. (d) Compare them with the breakdown field and the largest energy density that air holds, from @est:pot-storm-energy. Can you charge this dome to $\qty{500}{kV}$?
 :::
+
+## Laplace's equation and relaxation
+
+::: exercise exr:pot-laplace-check {level=1 kind=derivation}
+(a) Use $\partial(1/r)/\partial x = -x/r^3$ from @der:pot-point-field to show that $\partial^2(1/r)/\partial x^2 = -1/r^3 + 3x^2/r^5$. Add the three second derivatives, and show that $V = kQ/r$ satisfies Laplace's equation, @eq:pot-laplace, everywhere except at $r = 0$. (b) The potential $V = x^2 - y^2$, with $x$ and $y$ in metres and $V$ in volts, satisfies Laplace's equation in the plane. Check @eq:pot-mean-value at the node $(1, 1)$ with the step $h = 0.5$.
+:::
+
+::: exercise exr:pot-poisson-slab {level=2 kind=derivation}
+A wide flat slab, $-a \le x \le a$, carries the charge $\rho$ per volume, spread evenly. The potential depends only on $x$, and we put $V = 0$ at $x = 0$. (a) Solve @eq:pot-poisson inside the slab, and show that $V = -\rho x^2/(2\varepsilon_0)$. (b) Find the field inside from @eq:pot-gradient. Check it with Gauss's law and a box whose faces are at $-x$ and $x$. (c) Take $\rho = \qty{1.0e-6}{C/m^3}$ and $a = \qty{1.0}{cm}$. Find $V$ and $E$ at the face $x = a$.
+:::
+
+::: exercise exr:pot-relax-two {level=2 kind=computation}
+A square box has $2 \times 2$ free nodes inside. Its top side is held at \qty{80}{V} and the other three sides at \qty{0}{V}. (a) By symmetry the two top nodes have one value $a$ and the two bottom nodes one value $b$. Start with \qty{0}{V} at the free nodes and do two sweeps as in @ex:pot-relax-hand. (b) Write @eq:pot-mean-value for a top node and for a bottom node, and solve for $a$ and $b$. (c) Check the result with the argument of @ex:pot-relax-hand: put each side in turn at \qty{80}{V}, and add the four values of one node.
+:::
+
+::: exercise exr:pot-earnshaw {level=3 kind=derivation}
+Eight equal positive charges sit at the corners of a cube. A small positive test charge sits at the centre, where the field is zero. (a) Is the test charge in stable equilibrium? Use the mean value of the potential on a small sphere round the centre. (b) Show with Gauss's law that no point of empty space can have a field that points inward from every side. (c) Why can a fixed set of charges at rest never hold a charge in stable equilibrium?
+:::
+
+## The lab and the misconceptions
+
+::: exercise exr:pot-tray-lab {level=2 kind=context}
+In the lab of @sec:pot-tray-lab, the battery reads \qty{9.00}{V}. With the probe in the water next to the tins the meter reads $V_+ = \qty{7.86}{V}$ and $V_- = \qty{0.92}{V}$. On the centre line it reads \qty{4.96}{V} at $x = \qty{14}{cm}$, \qty{4.39}{V} at $x = \qty{15}{cm}$ and \qty{3.82}{V} at $x = \qty{16}{cm}$. (a) Is the reading at the centre what the symmetry predicts? (b) Find the field at the centre from the readings at $x = 14$ and $\qty{16}{cm}$. (c) Scale the two readings as in @sec:pot-tray-lab, and find the field again. Compare it with the model value \qty{0.73}{V/cm}. (d) How many volts are lost at each tin?
+:::
+
+::: exercise exr:pot-mis-zero {level=1 kind=computation}
+A charge $+q$ sits at $x = 0$ and a charge $-2q$ at $x = d$. (a) Find the point between them where $V = 0$. (b) Find the field at that point. (c) Find the point on the $x$ axis where $\mathbf{E} = \mathbf{0}$, and the potential there.
+:::

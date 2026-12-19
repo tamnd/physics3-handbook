@@ -1,7 +1,7 @@
 title: Potential and energy
 budget: 34
-concepts: [electric-potential-energy, electric-potential, volt, electronvolt, equipotential, potential-gradient, field-energy-density]
-figures: [e1-04-opening, e1-04-paths, e1-04-pair-energy, e1-04-electronvolt, e1-04-electron-gun, e1-04-point-surface, e1-04-hydrogen, e1-04-axis-potential, e1-04-voltage-scale, e1-04-eq-point, e1-04-eq-dipole, e1-04-eq-pair, e1-04-eq-plates, e1-04-hill, e1-04-gradient, e1-04-uniform-field, e1-04-saddle, e1-04-ring-disc, e1-04-ring-map, e1-04-sphere-potential, e1-04-rod-map, e1-04-assemble, e1-04-field-energy, e1-04-fission, e1-04-exr-square, e1-04-exr-alpha, e1-04-exr-rank-map]
-sims: []
+concepts: [electric-potential-energy, electric-potential, volt, electronvolt, equipotential, potential-gradient, field-energy-density, poisson-equation, laplace-equation, corona-discharge]
+figures: [e1-04-opening, e1-04-paths, e1-04-pair-energy, e1-04-electronvolt, e1-04-electron-gun, e1-04-point-surface, e1-04-hydrogen, e1-04-axis-potential, e1-04-voltage-scale, e1-04-eq-point, e1-04-eq-dipole, e1-04-eq-pair, e1-04-eq-plates, e1-04-hill, e1-04-gradient, e1-04-uniform-field, e1-04-saddle, e1-04-ring-disc, e1-04-ring-map, e1-04-sphere-potential, e1-04-rod-map, e1-04-assemble, e1-04-field-energy, e1-04-fission, e1-04-mean-value, e1-04-relax-steps, e1-04-relax-converge, e1-04-sharp-point, e1-04-lab-tray, e1-04-mis-zero, e1-04-exr-square, e1-04-exr-alpha, e1-04-exr-rank-map]
+sims: [laplace]
 data: []
-sources: [purcell2013, griffiths2017, feynman1964, green1828, vandegraaff1933, marshall2001, rakov2003, hariharan2019, mohr2025, krane1988, meitner1939]
+sources: [purcell2013, griffiths2017, feynman1964, green1828, vandegraaff1933, marshall2001, rakov2003, hariharan2019, mohr2025, krane1988, meitner1939, richardson1911, young1954]

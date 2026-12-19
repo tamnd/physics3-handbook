@@ -941,6 +941,30 @@ entries:
     vi: mật độ năng lượng điện trường
     home: E1
     source: university textbooks
+  - en: "Poisson's equation"
+    vi: phương trình Poisson
+    home: E1
+    source: university textbooks
+  - en: "Laplace's equation"
+    vi: phương trình Laplace
+    home: E1
+    source: university textbooks
+  - en: "Laplacian"
+    vi: toán tử Laplace
+    home: E1
+    source: university textbooks
+  - en: "relaxation"
+    vi: phương pháp hồi phục
+    home: E1
+    source: university textbooks
+  - en: "over-relaxation"
+    vi: hồi phục quá mức
+    home: E1
+    source: university textbooks
+  - en: "corona discharge"
+    vi: phóng điện vầng quang
+    home: E1
+    source: university textbooks
   - en: capacitance
     vi: điện dung
     home: E1

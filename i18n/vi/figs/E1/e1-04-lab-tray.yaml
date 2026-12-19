@@ -1,0 +1,8 @@
+# The labels of figs/E1/e1-04-lab-tray.py in Vietnamese.
+'COM': 'COM'
+'probe': 'que đo'
+'$y = 10\,\mathrm{cm}$': '$y = 10\,\mathrm{cm}$'
+'$y = 17.5\,\mathrm{cm}$': '$y = 17{,}5\,\mathrm{cm}$'
+'(a)~the set-up': '(a)~bố trí thí nghiệm'
+'(b)~the model $V$ along two lines': '(b)~$V$ theo mô hình dọc hai đường'
+'Two panels. The first shows the set-up from above: a clear box on squared paper with about a centimetre of salt water, two round tins as electrodes joined to the plus and minus terminals of a 9 volt battery, and a multimeter whose common lead goes to the minus tin and whose probe touches the water. The second is a graph of the model potential against the position x across the tray, from 0 to 30 centimetres. Along the centre line it is flat at 9 volts in the left tin, falls steeply near it, passes 4.5 volts at the middle with a gentle slope, and falls steeply to 0 at the right tin. Along a line near the wall it falls more gently, from about 8 volts to about 1 volt, through the same 4.5 volts at the middle.': 'Hai hình. Hình thứ nhất cho bố trí thí nghiệm nhìn từ trên xuống: một hộp trong suốt đặt trên giấy kẻ ô, chứa khoảng một xentimét nước muối, hai lon tròn làm điện cực nối với cực dương và cực âm của một pin 9 vôn, và một đồng hồ vạn năng có dây chung nối với lon âm và que đo chạm vào nước. Hình thứ hai là đồ thị điện thế theo mô hình theo vị trí x dọc khay, từ 0 đến 30 xentimét. Dọc đường giữa, nó nằm ngang ở 9 vôn trong lon bên trái, giảm nhanh gần lon, đi qua 4,5 vôn ở giữa với độ dốc nhỏ, và giảm nhanh về 0 ở lon bên phải. Dọc một đường gần thành hộp, nó giảm thoải hơn, từ khoảng 8 vôn xuống khoảng 1 vôn, qua cùng giá trị 4,5 vôn ở giữa.'
