@@ -1,11 +1,11 @@
 title: Tĩnh học
 budget: 28
-concepts: [static-equilibrium, centre-of-gravity, law-of-the-lever, statically-indeterminate]
-figures: [m1-10-opening-ladder-angles, m1-10-predict-ladder-climber, m1-10-equilibrium-two-conditions, m1-10-torque-any-point, m1-10-statics-method-strip, m1-10-sign-cable, m1-10-plumb-line-cg, m1-10-phone-balance, m1-10-board-two-scales, m1-10-cg-tall-building, m1-10-lever-law, m1-10-beam-two-loads, m1-10-beam-two-supports, m1-10-cantilever, m1-10-forearm, m1-10-truss, m1-10-four-leg-table, m1-10-stress-strain, m1-10-exr-seesaw, m1-10-exr-door-hinges, m1-10-exr-l-bracket, m1-10-exr-sign-strut, m1-10-exr-tower-crane, m1-10-exr-stool]
+concepts: [static-equilibrium, centre-of-gravity, law-of-the-lever, statically-indeterminate, stability-of-equilibrium, tipping-angle, base-of-support]
+figures: [m1-10-opening-ladder-angles, m1-10-predict-ladder-climber, m1-10-equilibrium-two-conditions, m1-10-torque-any-point, m1-10-statics-method-strip, m1-10-sign-cable, m1-10-plumb-line-cg, m1-10-phone-balance, m1-10-board-two-scales, m1-10-cg-tall-building, m1-10-lever-law, m1-10-beam-two-loads, m1-10-beam-two-supports, m1-10-cantilever, m1-10-forearm, m1-10-truss, m1-10-four-leg-table, m1-10-stress-strain, m1-10-ladder-fbd, m1-10-ladder-slip-angle-vs-mu, m1-10-ladder-climber, m1-10-meter-stick-fingers, m1-10-stability-energy, m1-10-tipping-angle, m1-10-pisa-tower, m1-10-ladder-lab-setup, m1-10-ladder-lab-data, m1-10-pisa-margin, m1-10-misconception-cg-must-be-in-body, m1-10-exr-seesaw, m1-10-exr-door-hinges, m1-10-exr-l-bracket, m1-10-exr-sign-strut, m1-10-exr-tower-crane, m1-10-exr-stool, m1-10-exr-ladder-person, m1-10-exr-crate-slope, m1-10-exr-cube-cylinder]
 sims: []
-data: []
-sources: [kleppner2014, morin2008, french1971, feynman1963]
+data: [pisa-tower]
+sources: [kleppner2014, morin2008, french1971, feynman1963, burland2009, ortiz2005]
 source: content/M1-mechanics/10-statics/chapter.yaml
-source_hash: "fc4b0d96"
+source_hash: "90c2dbf9"
 translator: agent:m1ch10
 reviewed_by: ""

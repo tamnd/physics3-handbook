@@ -1,13 +1,13 @@
 ---
 title: Tĩnh học
 source: content/M1-mechanics/10-statics/index.md
-source_hash: "b97e5276"
+source_hash: "e3d3a7eb"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
 
 ::: figure fig:opening-ladder-angles {fig=m1-10-opening-ladder-angles width=1}
-Một cây thước dài $30\ \mathrm{cm}$ dựa vào thành một cái hộp đặt trên một tờ giấy, ở năm góc khác nhau so với mặt bàn. Từ $75^\circ$ xuống đến $55^\circ$, thước đứng yên ở chỗ bạn đặt. Ở $48^\circ$, chân thước trượt ra và thước đổ. Với hệ số ma sát $\mu_f = 0{,}35$ ở chân thước và $\mu_w = 0{,}30$ ở thành hộp, mô hình cái thang ở phần sau của chương này dự đoán rằng một cây thước đồng chất sẽ trượt khi góc nhỏ hơn $52^\circ$. Dải tô màu trên thang chia độ đánh dấu các góc nhỏ hơn giới hạn đó.
+Một cây thước dài $30\ \mathrm{cm}$ dựa vào thành một cái hộp đặt trên một tờ giấy, ở năm góc khác nhau so với mặt bàn. Từ $75^\circ$ xuống đến $55^\circ$, thước đứng yên ở chỗ bạn đặt. Ở $48^\circ$, chân thước trượt ra và thước đổ. Với hệ số ma sát $\mu_f = 0{,}35$ ở chân thước và $\mu_w = 0{,}30$ ở thành hộp, mô hình của @sec:ladder dự đoán rằng một cây thước đồng chất sẽ trượt khi góc nhỏ hơn $52^\circ$. Dải tô màu trên thang chia độ đánh dấu các góc nhỏ hơn giới hạn đó.
 :::
 
 Hãy dựa một cây thước vào thành một cái hộp, như @fig:opening-ladder-angles cho thấy. Khi dựng dốc, thước đứng yên. Hạ đầu trên của thước xuống từng chút một, đến một góc nào đó chân thước trượt ra và thước đổ nằm xuống. Một cái thang dựa vào tường cũng như vậy, và ngã từ thang là một trong những tai nạn thường gặp nhất trong nhà. Ở góc nào thì cái thang bị trượt? Vì sao một người đứng cao trên thang làm thang dễ trượt hơn, còn cũng người đó đứng ở bậc thấp nhất thì không?
@@ -48,4 +48,4 @@ Một người leo lên một cái thang đặt trên sàn nhám và dựa vào 
 Cùng một cái thang dựa vào bức tường nhẵn, với một người đứng ở bậc thấp nhất (trái) và ở gần đỉnh (phải). Hình nào gần với lúc thang trượt hơn?
 :::
 
-Trước khi đọc tiếp, hãy ghi lại câu trả lời của bạn. Thang dễ trượt hơn khi người đứng gần chân thang hay gần đỉnh thang? Câu trả lời có phụ thuộc vào khối lượng của người đó không? Một mục về cái thang ở phần sau của chương này trả lời cả hai câu hỏi bằng một phương trình.
+Trước khi đọc tiếp, hãy ghi lại câu trả lời của bạn. Thang dễ trượt hơn khi người đứng gần chân thang hay gần đỉnh thang? Câu trả lời có phụ thuộc vào khối lượng của người đó không? @sec:ladder trả lời cả hai câu hỏi bằng một phương trình.

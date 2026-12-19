@@ -548,6 +548,19 @@ entries:
     home: M1
     source: university textbooks
     note: the term of the Vietnamese textbooks of strength of materials (sức bền vật liệu); hệ siêu tĩnh for a structure
+  - en: stability of an equilibrium
+    vi: tính bền của cân bằng
+    home: M1
+    source: university textbooks
+    note: from the names cân bằng bền, không bền and phiếm định
+  - en: tipping angle
+    vi: góc lật
+    home: M1
+    source: university textbooks
+  - en: base of support
+    vi: mặt chân đế
+    home: M1
+    source: GDPT 2018
   # M1, gravitation and orbits (chapters 11 and 12)
   - en: gravitational force
     vi: lực hấp dẫn

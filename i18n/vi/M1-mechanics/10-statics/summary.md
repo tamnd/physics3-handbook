@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/M1-mechanics/10-statics/summary.md
-source_hash: "23139c9c"
+source_hash: "2c122b1e"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ reviewed_by: ""
 - Đòn bẩy. Một đòn bẩy đứng yên có $F_1 d_1 = F_2 d_2$ đối với điểm tựa của nó (@eq:lever-law): các lực tỉ lệ nghịch với cánh tay đòn của chúng. Đòn bẩy không cho không công. Ở cẳng tay, cơ nhị đầu kéo với lực khoảng chín lần trọng lượng của vật trong bàn tay, và khuỷu tay chịu một lực gần bằng như vậy.
 - Dầm và khung. Các mômen lực đối với mỗi gối đỡ của một cái dầm cho lực của gối đỡ kia. Một cái dầm bị lật khi lực của một gối đỡ giảm đến không, như tấm ván trên @fig:beam-two-supports ở $3{,}50\ \mathrm{m}$. Một dầm công xôn cần một chỗ giữ tạo ra mômen lực. Các thanh của một giàn có chốt tại các nút chịu kéo hoặc chịu nén dọc theo chiều dài của chúng, và điều kiện cân bằng của mỗi nút cho các lực.
 - Giới hạn của tĩnh học. Một vật có nhiều lực đỡ chưa biết hơn số phương trình, như một cái bàn bốn chân, là siêu tĩnh (@def:statically-indeterminate). Những thay đổi nhỏ về hình dạng của các gối đỡ quyết định chúng chia nhau tải trọng thế nào, và mô hình vật rắn không làm được điều đó.
+- Cái thang. Một cái thang đồng chất bị trượt khi góc nhỏ hơn $\theta_\text{min}$ với $\tan\theta_\text{min} = (1 - \mu_w\mu_f)/(2\mu_f)$ (@eq:ladder-slip). Khối lượng và chiều dài triệt tiêu, và ma sát của sàn quan trọng nhất: $\mu_f = 0{,}40$ với một bức tường nhẵn cho $51^\circ$. Một người ở phần $s$ của chiều dài cần một lực ma sát tăng theo $s$ (@eq:ladder-climber), nên thang dễ trượt nhất khi người ở gần đỉnh. Quy tắc bốn trên một, $76^\circ$, để lại một khoảng an toàn lớn.
+- Tính bền của cân bằng. Một vị trí cân bằng là bền, không bền hay phiếm định khi độ cao của trọng tâm có cực tiểu, cực đại hay không đổi tại đó (@def:stability-of-equilibrium). Một vật còn đứng khi đường thẳng đứng qua trọng tâm của nó còn đi qua bên trong mặt chân đế của nó. Một cái hộp có chiều rộng $b$ và chiều cao $h$ bị lật ở $\tan\phi_\text{tip} = b/h$ (@eq:tipping-angle), góc này phụ thuộc vào hình dạng, không phụ thuộc vào khối lượng. Một chiếc xe buýt có trọng tâm cao $1{,}2\ \mathrm{m}$ và khoảng cách bánh xe $2{,}5\ \mathrm{m}$ bị lật ở $46^\circ$.
+- Tháp Pisa. Nếu là một vật rắn trên nền cứng, tháp sẽ bị lật ở $23^\circ$. Tháp đã gần sụp đổ ở $5{,}5^\circ$, vì lớp đất mềm dưới mép phía nam của nó bị lún. Đến năm 2008 các công trình đã giảm độ nghiêng của tháp đi $0{,}54^\circ$ (@lab:leaning-tower).
 
 | Kí hiệu | Ý nghĩa | Đơn vị SI |
 | --- | --- | --- |
@@ -23,3 +26,9 @@ reviewed_by: ""
 | $\mathbf{R}_\mathrm{cm}$ | vị trí của khối tâm, ở đây cũng là của trọng tâm | m |
 | $m$, $M$ | khối lượng của một phần; khối lượng của cả vật | kg |
 | $g$ | gia tốc rơi tự do tại nơi đặt vật | m/s² |
+| $\mu_f$, $\mu_w$ | hệ số ma sát nghỉ ở sàn và ở tường | 1 |
+| $\theta$, $\theta_\text{min}$ | góc của cái thang với sàn; góc mà dưới nó thang bị trượt | rad hoặc ° |
+| $N_f$, $N_w$; $f_f$, $f_w$ | phản lực pháp tuyến của sàn và của tường; lực ma sát của chúng | N |
+| $s$ | vị trí của một người trên cái thang, tính bằng phần của chiều dài từ chân thang | 1 |
+| $\phi$, $\phi_\text{tip}$ | góc nghiêng của một vật; góc lật của nó | rad hoặc ° |
+| $b$, $h$ | chiều rộng và chiều cao của một cái hộp | m |

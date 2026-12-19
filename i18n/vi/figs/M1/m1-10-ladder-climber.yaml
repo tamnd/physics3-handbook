@@ -1,0 +1,11 @@
+# The labels of figs/M1/m1-10-ladder-climber.py in Vietnamese.
+'smooth': 'nhẵn'
+'$\mu_\text{need}$': '$\mu_\text{cần}$'
+'slips beyond': 'trượt khi vượt quá'
+'$s = 0.87$': '$s = 0{,}87$'
+'$0.5$': '$0{,}5$'
+'$0.1$': '$0{,}1$'
+'$0.2$': '$0{,}2$'
+'$0.3$': '$0{,}3$'
+'$0.4$': '$0{,}4$'
+'(a) A ladder leans at 70 degrees against a smooth wall on the right. A painter is drawn at three places on it: low, near the middle, and high up at 0.87 of its length, where the painter is drawn in colour. (b) A graph of the coefficient of friction that the ladder needs against the place s of the painter, from 0 at the foot to 1 at the top. At 70 degrees the need rises along a straight line from 0.02 to 0.34. At 76 degrees it rises less, to 0.23. A dashed level line at 0.30 is the coefficient of the floor. The 70 degree line crosses it at s = 0.87, marked slips beyond.': '(a) Một cái thang dựa ở góc 70 độ vào một bức tường nhẵn ở bên phải. Một người thợ sơn được vẽ ở ba chỗ trên thang: thấp, gần giữa, và cao ở 0,87 chiều dài của thang, nơi người thợ sơn được vẽ bằng màu. (b) Đồ thị hệ số ma sát mà cái thang cần theo vị trí s của người thợ sơn, từ 0 ở chân thang đến 1 ở đỉnh. Ở 70 độ, nhu cầu tăng theo một đường thẳng từ 0,02 đến 0,34. Ở 76 độ nó tăng ít hơn, đến 0,23. Một đường nằm ngang nét đứt ở 0,30 là hệ số ma sát của sàn. Đường 70 độ cắt nó tại s = 0,87, được ghi là trượt khi vượt quá.'
