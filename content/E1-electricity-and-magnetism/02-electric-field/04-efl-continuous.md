@@ -8,6 +8,7 @@ A plastic rod with a charge of $-\qty{10}{nC}$ carries $6 \times 10^{10}$ extra 
 
 ::: definition def:efl-charge-density (Charge density)
 A **charge density** gives the charge per unit size of a body. On a thin rod or wire, the line density $\lambda$ is the charge per unit length, in C/m. On a thin sheet, the surface density $\sigma$ is the charge per unit area, in C/m². In a volume, the density $\rho$ is the charge per unit volume, in C/m³. A small piece of the body carries the charge
+<!-- phb:allow U003 rho is the volume density of charge, in C/m^3, and dV is the element of volume -->
 $$ \mathrm{d}q = \lambda\,\mathrm{d}l , \qquad \mathrm{d}q = \sigma\,\mathrm{d}A , \qquad \mathrm{d}q = \rho\,\mathrm{d}V . $$ {#eq:efl-charge-element}
 :::
 
