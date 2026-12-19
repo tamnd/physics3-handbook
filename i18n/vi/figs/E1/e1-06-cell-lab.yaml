@@ -1,0 +1,5 @@
+# The labels of figs/E1/e1-06-cell-lab.py in Vietnamese.
+'$\text{AA cell}$': '$\text{pin AA}$'
+'$\text{switch}$': '$\text{khóa}$'
+'close the switch for a few seconds only': 'chỉ đóng khóa trong vài giây'
+'A circuit. An AA cell, drawn as a cell symbol, has a voltmeter V joined across its two ends. A second loop from the same two ends holds a push switch and a resistor R. A note says to close the switch only for a few seconds.': 'Một mạch điện. Một pin AA, vẽ bằng kí hiệu pin, có một vôn kế V mắc giữa hai cực. Một vòng mạch thứ hai từ cùng hai cực đó gồm một khóa bấm và một điện trở R. Một ghi chú nói rằng chỉ đóng khóa trong vài giây.'

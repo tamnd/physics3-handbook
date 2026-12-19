@@ -1,0 +1,6 @@
+# The labels of figs/E1/e1-06-drude.py in Vietnamese.
+'$\text{start}$': '$\text{xuất phát}$'
+'(a)~no field': '(a)~không có điện trường'
+'$\text{drift}$': '$\text{trôi}$'
+'(b)~a field to the right': '(b)~điện trường hướng sang phải'
+'Two panels with a dot for the start of a path. In the first, with no field, an electron moves in straight pieces that change direction at random collisions; the path wanders round the start. In the second, with a field E pointing right, the same random pieces each shift a little to the left, and the path moves steadily to the left. An arrow marks the drift velocity, to the left, against the field.': 'Hai hình, mỗi hình có một chấm đánh dấu điểm xuất phát của một quỹ đạo. Trong hình thứ nhất, không có điện trường, một electron chuyển động theo những đoạn thẳng đổi hướng tại các va chạm ngẫu nhiên; quỹ đạo đi loanh quanh điểm xuất phát. Trong hình thứ hai, với điện trường E hướng sang phải, mỗi đoạn ngẫu nhiên như thế lệch một chút sang trái, và quỹ đạo dịch dần đều sang trái. Một mũi tên chỉ vận tốc trôi, hướng sang trái, ngược chiều điện trường.'

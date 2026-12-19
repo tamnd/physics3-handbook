@@ -1,0 +1,4 @@
+# The labels of figs/E1/e1-06-power-transfer.py in Vietnamese.
+'(a)~power in the load': '(a)~công suất trên tải'
+'(b)~efficiency': '(b)~hiệu suất'
+'Two graphs against the load resistance R, from 0 to 5 ohms. The first shows the power in the load: it rises from zero, has a peak of 1.125 watts at R equal to r, 0.5 ohms, and then falls slowly. The second shows the efficiency R over R plus r: it rises from zero, passes 50 percent at R equal to r and 83 percent at 2.5 ohms, and comes near 100 percent for large R.': 'Hai đồ thị theo điện trở tải R, từ 0 tới 5 ôm. Đồ thị thứ nhất cho công suất trên tải: nó tăng từ không, đạt cực đại 1,125 oát khi R bằng r, tức 0,5 ôm, rồi giảm chậm. Đồ thị thứ hai cho hiệu suất R chia cho R cộng r: nó tăng từ không, qua 50 phần trăm khi R bằng r và 83 phần trăm tại 2,5 ôm, và tiến gần 100 phần trăm khi R lớn.'

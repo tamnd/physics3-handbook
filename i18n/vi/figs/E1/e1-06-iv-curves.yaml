@@ -1,0 +1,5 @@
+# The labels of figs/E1/e1-06-iv-curves.py in Vietnamese.
+'(a)~resistor, 20 Ω': '(a)~điện trở, 20 Ω'
+'(b)~lamp, 6 V 0.3 A': '(b)~bóng đèn, 6 V 0,3 A'
+'(c)~red LED': '(c)~LED đỏ'
+'Three graphs of current against voltage. The first, for a resistor of 20 ohms, is a straight line through the origin up to 0.3 amperes at 6 volts. The second, for a lamp, starts steeper than the line of the resistor and bends over, to reach 0.3 amperes at 6 volts; the line of 20 ohms is drawn dashed for comparison. The third, for a red LED, is flat at zero up to about 1.6 volts and then rises fast to 20 milliamperes at 2 volts.': 'Ba đồ thị của cường độ dòng điện theo hiệu điện thế. Đồ thị thứ nhất, cho một điện trở 20 ôm, là một đường thẳng qua gốc tọa độ, tới 0,3 ampe tại 6 vôn. Đồ thị thứ hai, cho một bóng đèn, lúc đầu dốc hơn đường của điện trở rồi cong xuống, tới 0,3 ampe tại 6 vôn; đường 20 ôm được vẽ nét đứt để so sánh. Đồ thị thứ ba, cho một LED đỏ, nằm ngang ở số không tới khoảng 1,6 vôn rồi tăng nhanh tới 20 miliampe tại 2 vôn.'

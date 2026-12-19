@@ -8,6 +8,9 @@ symbols:
     meaning: electric charge
     concept: electric-charge
     volume: E1
+    local:
+      - scope: E1/06-current
+        meaning: the charge of one carrier
   - latex: 'Q'
     meaning: electric charge
     concept: electric-charge
@@ -50,6 +53,8 @@ symbols:
       # F3 chapter 4, Multiple integrals
       - scope: F3/04-multiple-integrals
         meaning: a scaled coordinate without unit, as y/b
+      - scope: E1/06-current
+        meaning: the efficiency
   - latex: 'e_1'
     macro: 'e_1'
     meaning: the apparent charge of a drop from Stokes's law
@@ -143,6 +148,8 @@ symbols:
       # F3 chapter 4, Multiple integrals
       - scope: F3/04-multiple-integrals
         meaning: a volume
+      - scope: E1/06-current
+        meaning: the potential difference, or the terminal voltage of a source
   - latex: '\Delta V'
     macro: '\Delta V'
     meaning: the potential difference, or voltage, between two points
@@ -187,6 +194,8 @@ symbols:
     meaning: a distance from a point
     volume: E1
     local:
+      - scope: E1/06-current
+        meaning: the internal resistance of a source
       - scope: E1/07-magnetic-field
         meaning: the radius of the circle of a charge in a uniform magnetic field
       - scope: M2/07-travelling-waves
@@ -206,6 +215,8 @@ symbols:
       - scope: F3/03-integrals
         meaning: the trapezoid sum
       - scope: F3/05-gradient
+        meaning: the temperature
+      - scope: E1/06-current
         meaning: the temperature
   - latex: '\omega_\mathrm{c}'
     macro: '\omega_\mathrm{c}'
@@ -328,6 +339,8 @@ symbols:
       # F3 chapter 4, Multiple integrals
       - scope: F3/04-multiple-integrals
         meaning: the mass of a part of a body
+      - scope: E1/06-current
+        meaning: the mass of a charge carrier
   - latex: '\Gamma'
     macro: '\Gamma'
     meaning: the circulation round a closed curve
@@ -343,9 +356,12 @@ symbols:
     local:
       - scope: E1/07-magnetic-field
         meaning: the number of charge carriers per unit volume
+      - scope: E1/06-current
+        meaning: the number of carriers in each unit of volume
   - latex: '\mathbf{J}'
     macro: '\mathbf{J}'
     meaning: the current density
+    concept: current-density
     volume: E1
   - latex: '\nabla\times\mathbf{F}'
     macro: '\nabla\times\mathbf{F}'
@@ -486,6 +502,7 @@ symbols:
   - latex: '\sigma'
     macro: '\sigma'
     meaning: the conductivity of a metal
+    concept: conductivity
     volume: E1
     local:
       - scope: F3/02-series
@@ -495,6 +512,8 @@ symbols:
       # F3 chapter 4, Multiple integrals
       - scope: F3/04-multiple-integrals
         meaning: the mass per area of a plate
+      - scope: E1/06-current
+        meaning: the conductivity
   - latex: 'N_\text{p}'
     macro: 'N_\text{p}'
     meaning: the number of turns of the primary coil of a transformer
@@ -515,6 +534,8 @@ symbols:
         meaning: the length of a chain from one fixed end to the other
       - scope: F3/02-series
         meaning: the length of a pendulum
+      - scope: E1/06-current
+        meaning: the length of a wire
   - latex: '\Phi_B'
     macro: '\Phi_B'
     meaning: the magnetic flux through all the turns of a coil
@@ -546,7 +567,11 @@ symbols:
   - latex: '\mathcal{E}'
     macro: '\mathcal{E}'
     meaning: an emf
+    concept: electromotive-force
     volume: E1
+    local:
+      - scope: E1/06-current
+        meaning: the electromotive force of a source
   - latex: '\tau'
     macro: '\tau'
     meaning: the time constant L/R of an LR circuit
@@ -559,6 +584,8 @@ symbols:
         meaning: the decay time of the energy of an oscillator
       - scope: F3/03-integrals
         meaning: the mean life of a decay
+      - scope: E1/06-current
+        meaning: the mean time between collisions
   - latex: 'I_\mathrm{f}'
     macro: 'I_\mathrm{f}'
     meaning: the final current of an LR circuit
@@ -677,6 +704,9 @@ symbols:
     meaning: the mean power
     concept: power
     volume: E1
+    local:
+      - scope: E1/06-current
+        meaning: the power
   - latex: 'V_\mathrm{rms}'
     macro: 'V_\mathrm{rms}'
     meaning: the RMS value of a voltage
@@ -727,6 +757,8 @@ symbols:
       # F3 chapter 4, Multiple integrals
       - scope: F3/04-multiple-integrals
         meaning: an area
+      - scope: E1/06-current
+        meaning: the area of a cross section
   - latex: '\varphi'
     meaning: the phase constant
     concept: phase-constant
@@ -978,6 +1010,8 @@ symbols:
       # F3 chapter 4, Multiple integrals
       - scope: F3/04-multiple-integrals
         meaning: the side of a square
+      - scope: E1/06-current
+        meaning: the mean free path
   - latex: '\tilde{y}'
     macro: '\tilde{y}'
     meaning: the complex amplitude of a wave
@@ -1302,6 +1336,9 @@ symbols:
     macro: '\rho'
     meaning: the density, mass per unit volume
     volume: F3
+    local:
+      - scope: E1/06-current
+        meaning: the resistivity
   - latex: 'x_\text{cm}'
     macro: 'x_\text{cm}'
     meaning: the position of the centre of mass
@@ -1343,6 +1380,9 @@ symbols:
     macro: 'R'
     meaning: the radius of a body
     volume: F3
+    local:
+      - scope: E1/06-current
+        meaning: the resistance of a body or a load
   - latex: 'x'
     macro: 'x'
     meaning: the first Cartesian coordinate
@@ -1351,6 +1391,9 @@ symbols:
     macro: '\alpha'
     meaning: the angle of a slope
     volume: F3
+    local:
+      - scope: E1/06-current
+        meaning: the temperature coefficient of the resistivity
   - latex: '\mathrm{d}V'
     macro: '\mathrm{d}V'
     meaning: a volume element, the volume of a small piece of a body
@@ -1428,3 +1471,9 @@ symbols:
     local:
       - scope: F3/06-divergence-curl
         meaning: twice the vertical component of the turning of the Earth, $2\Omega\sin\varphi$
+  # E1 Electricity and Magnetism, chapter 6
+  - latex: '\mathbf{v}_\mathrm{d}'
+    macro: '\mathbf{v}_\mathrm{d}'
+    meaning: the drift velocity of the carriers
+    concept: drift-velocity
+    volume: E1

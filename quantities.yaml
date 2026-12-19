@@ -2915,3 +2915,83 @@
   dim: 1
   unit: rad
   home: A1/01-the-sky-from-your-window
+- symbol: I
+  name: electric current
+  dim: I
+  unit: A
+  home: E1/06-current
+- symbol: J
+  name: current density
+  dim: L^-2 I
+  unit: A/m^2
+  home: E1/06-current
+- symbol: n
+  name: number density of charge carriers
+  dim: L^-3
+  unit: m^-3
+  home: E1/06-current
+- symbol: R
+  name: resistance
+  dim: M L^2 T^-3 I^-2
+  unit: Ω
+  home: E1/06-current
+- symbol: r
+  name: internal resistance of a source
+  dim: M L^2 T^-3 I^-2
+  unit: Ω
+  home: E1/06-current
+- symbol: \sigma
+  name: conductivity
+  dim: M^-1 L^-3 T^3 I^2
+  unit: S/m
+  home: E1/06-current
+- symbol: \rho
+  name: resistivity
+  dim: M L^3 T^-3 I^-2
+  unit: Ω m
+  home: E1/06-current
+- symbol: \alpha
+  name: temperature coefficient of resistivity
+  dim: Θ^-1
+  unit: 1/K
+  home: E1/06-current
+- symbol: \tau
+  name: time constant; mean time between collisions
+  dim: T
+  unit: s
+  home: E1/06-current
+- symbol: \ell
+  name: mean free path
+  dim: L
+  unit: m
+  home: E1/06-current
+- symbol: T
+  name: temperature
+  dim: Θ
+  unit: K
+  home: E1/06-current
+- symbol: L
+  name: length of a wire
+  dim: L
+  unit: m
+  home: E1/06-current
+- symbol: \mathcal{E}
+  name: electromotive force
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: E1/06-current
+- symbol: \eta
+  name: efficiency
+  dim: 1
+  unit: 1
+  home: E1/06-current
+- symbol: P
+  name: power
+  dim: M L^2 T^-3
+  unit: W
+  home: E1/06-current
+- symbol: m
+  name: mass of a charge carrier
+  dim: M
+  unit: kg
+  home: E1/06-current

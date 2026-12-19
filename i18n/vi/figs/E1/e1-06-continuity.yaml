@@ -1,0 +1,5 @@
+# The labels of figs/E1/e1-06-continuity.py in Vietnamese.
+'$I_\text{out} = -\mathrm{d}Q/\mathrm{d}t$': '$I_\text{ra} = -\mathrm{d}Q/\mathrm{d}t$'
+'(a)~a closed surface': '(a)~một mặt kín'
+'(b)~a small box': '(b)~một hộp nhỏ'
+'Two panels. The first shows a closed blob-shaped surface S with the charge Q inside. Arrows of the current density J cross the surface: some point in and more point out. A note says that the current out of S equals minus dQ by dt. The second panel shows a small box with sides dx, dy and dz. An arrow J_x at x enters through the left face, and an arrow J_x at x plus dx leaves through the right face.': 'Hai hình. Hình thứ nhất vẽ một mặt kín S có dạng một khối tròn, chứa điện tích Q bên trong. Các mũi tên của mật độ dòng điện J đi qua mặt: một số hướng vào trong và nhiều hơn hướng ra ngoài. Một ghi chú nói rằng dòng điện đi ra khỏi S bằng trừ dQ trên dt. Hình thứ hai vẽ một hộp nhỏ có các cạnh dx, dy và dz. Một mũi tên J_x tại x đi vào qua mặt bên trái, và một mũi tên J_x tại x cộng dx đi ra qua mặt bên phải.'

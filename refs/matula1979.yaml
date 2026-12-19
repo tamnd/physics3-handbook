@@ -1,0 +1,12 @@
+key: matula1979
+type: article
+authors: [R. A. Matula]
+title: Electrical resistivity of copper, gold, palladium, and silver
+journal: Journal of Physical and Chemical Reference Data
+volume: 8
+number: 4
+year: 1979
+pages: 1147-1298
+doi: 10.1063/1.555614
+open: true
+note: The review of all measurements of the resistivity of four metals up to 1979, with recommended values and their uncertainties. Table 2 gives copper from 1 K to the melting point. E1 transcribes it in data/E1/resistivity-nist. NIST gives a free reprint.
