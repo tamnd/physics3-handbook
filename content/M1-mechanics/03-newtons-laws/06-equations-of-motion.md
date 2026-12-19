@@ -19,7 +19,7 @@ The final velocity is $F_0\tau/m = \qty{2000}{N} \times \qty{0.0050}{s} / \qty{0
 :::
 
 ::: figure fig:force-of-t {fig=m1-03-force-of-t width=1 alt="Left: the free-body diagram of the ball with one force arrow from the foot. Centre: the force against time in milliseconds, which falls from 2000 newtons. Right: the velocity against time, which rises toward 22.2 metres per second."}
-A push that dies away. (a) The free-body diagram of the ball during the kick: the force $\mathbf{F}$ of the foot. The weight is too small to draw at this scale. (b) The force $F = F_0 e^{-t/\tau}$ with $F_0$ = \qty{2000}{N} and $\tau$ = \qty{5.0}{ms}. (c) The velocity of the ball. It reaches 63 percent of its final value \qty{22.2}{m/s} at $t = \tau$.
+A push that dies away. (a) The free-body diagram of the ball during the kick: the force $\mathbf{F}$ of the foot. The weight is too small to draw at this scale. (b) The force $F = F_0 e^{-t/\tau}$ with $F_0$ = \qty{2000}{N} and $\tau$ = \qty{5.0}{ms}. (c) The velocity of the ball.
 :::
 
 A real kick has a force that first grows and then falls, over about \qty{10}{ms}. The final velocity depends only on the area under $F(t)$, here $F_0\tau = \qty{10}{N s}$. Two kicks with the same area give the ball the same velocity.
@@ -70,7 +70,7 @@ The only horizontal forces on the runner are the push of the ground on the feet 
 @fig:sprinter-model fits the model to the \qty{10}{m} split times of Usain Bolt in the \qty{100}{m} final of the World Championships in Berlin, 2009 [@graubner2011]. The source gives the times to \qty{0.01}{s}, with an uncertainty of \qty{0.02}{s} on each. We subtract the reaction time of \qty{0.146}{s} from each time. The two parameters are $v_\text{max}$ and $\tau$. A fit by least squares gives $v_\text{max} = \qty{12.21}{m/s} \pm \qty{0.05}{m/s}$ and $\tau = \qty{1.24}{s} \pm \qty{0.02}{s}$. The sum of the squares of the residuals, each divided by \qty{0.02}{s}, is 3.4 for 8 degrees of freedom. All residuals are less than \qty{0.025}{s}, so the model fits the race to within the errors of the times. The model gives \qty{9.57}{s} for the \qty{100}{m}, and the race took \qty{9.58}{s}. The two uncertainties above are not independent: a larger $v_\text{max}$ goes with a larger $\tau$ (correlation 0.94).
 
 ::: figure fig:sprinter-model {fig=m1-03-sprinter-model width=1 alt="Top: the time at each 10 metre mark of Bolt's 2009 final, after the reaction time, with error bars of 0.02 seconds, and the fitted curve of the sprinter model through them. Bottom: the residuals, all within 0.025 seconds of zero, with error bars."}
-The sprinter model fitted to the \qty{10}{m} split times of Bolt, Berlin 2009 [@graubner2011], after the reaction time of \qty{0.146}{s}. (a) The position against the time. The error bars of \qty{0.02}{s} on each time are shorter than the dots are wide. The curve is @eq:linear-drag-v with $v_\text{max}$ = \qty{12.21}{m/s} and $\tau$ = \qty{1.24}{s}. (b) The residuals, the measured time minus the time of the model at each mark.
+The sprinter model fitted to the \qty{10}{m} split times of Bolt, Berlin 2009 [@graubner2011], after the reaction time of \qty{0.146}{s}. (a) The position against the time. The error bars of \qty{0.02}{s} on each time are shorter than the dots are wide. The curve is @eq:linear-drag-v with the fitted parameters. (b) The residuals, the measured time minus the time of the model at each mark.
 :::
 
 ::: example ex:sprinter (The top speed and the force of a sprinter)
@@ -85,7 +85,7 @@ The laser record of the same race gives a top speed of \qty{12.34}{m/s} at \qty{
 The force on the sprinter. (a) The free-body diagram, averaged over one step: the weight $\mathbf{F}_g$, the push $\mathbf{F}_\text{ground}$ of the ground and the drag $\mathbf{F}_D$ of the air. (b) The net horizontal force per kilogram of the model, $(F_0/m)e^{-t/\tau}$. It falls to half its start value after $\tau\ln 2$ = \qty{0.86}{s}.
 :::
 
-How much of the drag term of the model is the air? The estimate below says that it is a small part.
+How much of the drag term of the model is the air?
 
 ::: estimate est:sprinter-air-drag (The drag of the air on a sprinter)
 The drag of the air is $\tfrac{1}{2}C_\mathrm{D}\rho Av^2$ (Chapter 4). Take the density of air $\rho = \qty{1.2}{kg/m^3}$ and, for an upright runner, a drag area $C_\mathrm{D}A$ of about \qty{0.4}{m^2}, a value that we assume. At \qty{12.2}{m/s} the drag is $\tfrac{1}{2} \times \qty{0.4}{m^2} \times \qty{1.2}{kg/m^3} \times (\qty{12.2}{m/s})^2 \approx \qty{36}{N}$. For a runner of \qty{90}{kg} the model term $mv/\tau$ at the same speed is $F_0 = \qty{890}{N}$. The air is about 4 percent of it. Most of the fall of the net force comes from the legs, not from the air.
@@ -138,7 +138,7 @@ The Euler method for the rounded sprinter model, $F/m = \qty{10}{m/s^2} - v/(\qt
 :::
 
 ::: figure fig:euler-error {fig=m1-03-euler-error width=0.8 alt="Log-log plot of the error of the speed at 2 seconds against the step from 0.0125 to 0.4 seconds. The Euler points lie on a line of slope 1 and the midpoint points on a steeper line of slope 2, below the Euler line."}
-The error of the speed at $t$ = \qty{2}{s} against the step $\Delta t$, for the model of @fig:euler-steps, from `newton1d`. The Euler error falls as $\Delta t$ (slope 1) and the midpoint error as $(\Delta t)^2$ (slope 2). At $\Delta t$ = \qty{0.1}{s} the two errors are \qty{0.14}{m/s} and \qty{0.0049}{m/s}.
+The error of the speed at $t$ = \qty{2}{s} against the step $\Delta t$, for the model of @fig:euler-steps, from `newton1d`. The Euler error falls as $\Delta t$ (slope 1) and the midpoint error as $(\Delta t)^2$ (slope 2).
 :::
 
 ::: check chk:equations-of-motion

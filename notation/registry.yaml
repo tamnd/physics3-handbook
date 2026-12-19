@@ -20,6 +20,8 @@ symbols:
     meaning: a whole number of elementary charges
     volume: E1
     local:
+      - scope: E1/07-magnetic-field
+        meaning: the number of turns of a coil
       - scope: E1/08-sources-of-field
         meaning: the number of turns of a coil or a toroid
   - latex: '\eta'
@@ -110,6 +112,59 @@ symbols:
     macro: 'u_E'
     meaning: the energy density of the electric field
     concept: field-energy-density
+    volume: E1
+  # E1 Electricity and Magnetism, chapter 7
+  - latex: '\mathbf{B}'
+    macro: '\mathbf{B}'
+    meaning: the magnetic field
+    concept: magnetic-field
+    volume: E1
+  - latex: '\theta'
+    meaning: an angle
+    volume: E1
+    local:
+      - scope: E1/07-magnetic-field
+        meaning: the angle between the velocity, or the wire, and the magnetic field
+  - latex: 'r'
+    meaning: a distance from a point
+    volume: E1
+    local:
+      - scope: E1/07-magnetic-field
+        meaning: the radius of the circle of a charge in a uniform magnetic field
+  - latex: 'T'
+    meaning: a period
+    volume: E1
+  - latex: '\omega_\mathrm{c}'
+    macro: '\omega_\mathrm{c}'
+    meaning: the cyclotron angular frequency
+    concept: cyclotron-frequency
+    volume: E1
+  - latex: 'f_\mathrm{c}'
+    macro: 'f_\mathrm{c}'
+    meaning: the cyclotron frequency
+    concept: cyclotron-frequency
+    volume: E1
+  - latex: 'v_\parallel'
+    macro: 'v_\parallel'
+    meaning: the part of the velocity along the magnetic field
+    volume: E1
+  - latex: 'v_\perp'
+    macro: 'v_\perp'
+    meaning: the part of the velocity at a right angle to the magnetic field
+    volume: E1
+  - latex: 'd'
+    meaning: a distance
+    volume: E1
+    local:
+      - scope: E1/07-magnetic-field
+        meaning: the pitch of a helix
+  - latex: 'I'
+    meaning: the electric current
+    concept: electric-current
+    volume: E1
+  - latex: '\mathrm{d}\boldsymbol{\ell}'
+    macro: '\mathrm{d}\boldsymbol{\ell}'
+    meaning: a short piece of wire, in the direction of the current
     volume: E1
   # E1 Electricity and Magnetism, chapter 8
   - latex: 'I\,\mathrm{d}\boldsymbol{\ell}'

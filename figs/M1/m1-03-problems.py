@@ -119,7 +119,7 @@ def tow_rope(c):
     n = np.array([-np.sin(th), np.cos(th)])
     c.segment((0, 0), tuple(5.5 * u), color="ink", width=0.8)
     c.segment((0, 0), (5.5 * np.cos(th), 0), color="muted", width=0.4, dash="dashed")
-    c.angle((0, 0), (1.0, 0), tuple(u), r=45)
+    c.angle((0, 0), (1.0, 0), tuple(u), r=30)
     c.label((1.25, 0.1), "10^\\circ", pos="center", size="footnotesize")
     c.view(-0.3, 5.6, -0.25, 2.1)
 

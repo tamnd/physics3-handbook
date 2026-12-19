@@ -1,7 +1,7 @@
 ---
 title: Giải phương trình chuyển động
 source: content/M1-mechanics/03-newtons-laws/06-equations-of-motion.md
-source_hash: "3aeb1512"
+source_hash: "c1763798"
 translator: agent:m1ch03
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Vận tốc cuối là $F_0\tau/m = \qty{2000}{N} \times \qty{0.0050}{s} / \qty{
 :::
 
 ::: figure fig:force-of-t {fig=m1-03-force-of-t width=1 alt="Left: the free-body diagram of the ball with one force arrow from the foot. Centre: the force against time in milliseconds, which falls from 2000 newtons. Right: the velocity against time, which rises toward 22.2 metres per second."}
-Một cú đẩy tắt dần. (a) Giản đồ lực của quả bóng trong lúc đá: lực $\mathbf{F}$ của bàn chân. Trọng lượng quá nhỏ để vẽ ở tỉ lệ này. (b) Lực $F = F_0 e^{-t/\tau}$ với $F_0$ = \qty{2000}{N} và $\tau$ = \qty{5.0}{ms}. (c) Vận tốc của quả bóng. Nó đạt 63 phần trăm giá trị cuối \qty{22.2}{m/s} tại $t = \tau$.
+Một cú đẩy tắt dần. (a) Giản đồ lực của quả bóng trong lúc đá: lực $\mathbf{F}$ của bàn chân. Trọng lượng quá nhỏ để vẽ ở tỉ lệ này. (b) Lực $F = F_0 e^{-t/\tau}$ với $F_0$ = \qty{2000}{N} và $\tau$ = \qty{5.0}{ms}. (c) Vận tốc của quả bóng.
 :::
 
 Một cú đá thật có lực lúc đầu tăng rồi giảm, trong khoảng \qty{10}{ms}. Vận tốc cuối chỉ phụ thuộc diện tích dưới đường $F(t)$, ở đây là $F_0\tau = \qty{10}{N s}$. Hai cú đá có cùng diện tích cho quả bóng cùng một vận tốc.
@@ -74,7 +74,7 @@ Các lực nằm ngang duy nhất tác dụng lên người chạy là lực đ�
 @fig:sprinter-model khớp mô hình với thời gian tại từng mốc \qty{10}{m} của Usain Bolt trong trận chung kết \qty{100}{m} của Giải vô địch thế giới tại Berlin năm 2009 [@graubner2011]. Nguồn này cho các thời gian chính xác đến \qty{0.01}{s}, với độ bất định \qty{0.02}{s} cho mỗi giá trị. Ta trừ thời gian phản xạ \qty{0.146}{s} khỏi mỗi thời gian. Hai tham số là $v_\text{max}$ và $\tau$. Phép khớp bình phương tối thiểu cho $v_\text{max} = \qty{12.21}{m/s} \pm \qty{0.05}{m/s}$ và $\tau = \qty{1.24}{s} \pm \qty{0.02}{s}$. Tổng bình phương các phần dư, mỗi phần dư chia cho \qty{0.02}{s}, bằng 3,4 với 8 bậc tự do. Mọi phần dư đều nhỏ hơn \qty{0.025}{s}, nên mô hình khớp với cuộc đua trong phạm vi sai số của các thời gian. Mô hình cho \qty{9.57}{s} cho \qty{100}{m}, và cuộc đua thật mất \qty{9.58}{s}. Hai độ bất định ở trên không độc lập: $v_\text{max}$ lớn hơn đi cùng $\tau$ lớn hơn (hệ số tương quan 0,94).
 
 ::: figure fig:sprinter-model {fig=m1-03-sprinter-model width=1 alt="Top: the time at each 10 metre mark of Bolt's 2009 final, after the reaction time, with error bars of 0.02 seconds, and the fitted curve of the sprinter model through them. Bottom: the residuals, all within 0.025 seconds of zero, with error bars."}
-Mô hình vận động viên chạy nước rút khớp với thời gian tại từng mốc \qty{10}{m} của Bolt, Berlin 2009 [@graubner2011], sau khi trừ thời gian phản xạ \qty{0.146}{s}. (a) Vị trí theo thời gian. Thanh sai số \qty{0.02}{s} của mỗi thời gian ngắn hơn bề rộng của các chấm. Đường cong là @eq:linear-drag-v với $v_\text{max}$ = \qty{12.21}{m/s} và $\tau$ = \qty{1.24}{s}. (b) Các phần dư, tức thời gian đo được trừ thời gian của mô hình tại mỗi mốc.
+Mô hình vận động viên chạy nước rút khớp với thời gian tại từng mốc \qty{10}{m} của Bolt, Berlin 2009 [@graubner2011], sau khi trừ thời gian phản xạ \qty{0.146}{s}. (a) Vị trí theo thời gian. Thanh sai số \qty{0.02}{s} của mỗi thời gian ngắn hơn bề rộng của các chấm. Đường cong là @eq:linear-drag-v với các tham số khớp được. (b) Các phần dư, tức thời gian đo được trừ thời gian của mô hình tại mỗi mốc.
 :::
 
 ::: example ex:sprinter (Tốc độ cực đại và lực của một vận động viên chạy nước rút)
@@ -89,7 +89,7 @@ Bản ghi laser của cùng cuộc đua cho tốc độ cực đại \qty{12.34}
 Lực tác dụng lên vận động viên chạy nước rút. (a) Giản đồ lực, lấy trung bình trên một bước chạy: trọng lượng $\mathbf{F}_g$, lực đẩy $\mathbf{F}_\text{ground}$ của mặt đất và lực cản $\mathbf{F}_D$ của không khí. (b) Hợp lực nằm ngang trên mỗi kilôgam của mô hình, $(F_0/m)e^{-t/\tau}$. Nó giảm còn một nửa giá trị ban đầu sau $\tau\ln 2$ = \qty{0.86}{s}.
 :::
 
-Không khí chiếm bao nhiêu trong số hạng cản của mô hình? Ước lượng dưới đây cho thấy nó chỉ là một phần nhỏ.
+Không khí chiếm bao nhiêu trong số hạng cản của mô hình?
 
 ::: estimate est:sprinter-air-drag (Lực cản của không khí lên vận động viên chạy nước rút)
 Lực cản của không khí là $\tfrac{1}{2}C_\mathrm{D}\rho Av^2$ (Chương 4). Lấy khối lượng riêng của không khí $\rho = \qty{1.2}{kg/m^3}$ và, với một người chạy đứng thẳng, một diện tích cản $C_\mathrm{D}A$ khoảng \qty{0.4}{m^2}, một giá trị mà ta giả định. Tại \qty{12.2}{m/s} lực cản là $\tfrac{1}{2} \times \qty{0.4}{m^2} \times \qty{1.2}{kg/m^3} \times (\qty{12.2}{m/s})^2 \approx \qty{36}{N}$. Với người chạy \qty{90}{kg}, số hạng $mv/\tau$ của mô hình tại cùng tốc độ bằng $F_0 = \qty{890}{N}$. Không khí chiếm khoảng 4 phần trăm của nó. Phần lớn sự giảm của hợp lực đến từ đôi chân, không phải từ không khí.
@@ -104,7 +104,7 @@ $$ v_{n+1} = v_n + a_n\,\Delta t, \qquad x_{n+1} = x_n + v_n\,\Delta t, \qquad a
 ::: example ex:euler-step (Một bước Euler bằng tay)
 Lấy một mô hình chạy nước rút đã làm tròn với $F/m = (\qty{10}{m/s^2}) - v/(\qty{1.0}{s})$, từ trạng thái nghỉ, và bước $\Delta t = \qty{0.1}{s}$. Thực hiện ba bước Euler và so sánh với @eq:linear-drag-v.
 
-Tại $t_0 = 0$: $v_0 = 0$, nên $a_0 = \qty{10}{m/s^2}$. Bước thứ nhất cho $v_1 = 0 + \qty{10}{m/s^2} \times \qty{0.1}{s} = \qty{1.0}{m/s}$ và $x_1 = 0 + 0 \times \qty{0.1}{s} = 0$. Sau đó $a_1 = \qty{10}{m/s^2} - \qty{1.0}{m/s^2} = \qty{9.0}{m/s^2}$, nên $v_2 = \qty{1.0}{m/s} + \qty{0.90}{m/s} = \qty{1.9}{m/s}$ và $x_2 = 0 + \qty{1.0}{m/s} \times \qty{0.1}{s} = \qty{0.10}{m}$. Bước thứ ba cho $a_2 = \qty{8.1}{m/s^2}$, $v_3 = \qty{2.71}{m/s}$ và $x_3 = \qty{0.29}{m}$. Các giá trị chính xác tại $t = \qty{0.3}{s}$ là $v = \qty{10}{m/s} \times (1 - e^{-0.3}) = \qty{2.59}{m/s}$ và $x = \qty{0.41}{m}$. Tốc độ theo Euler cao hơn 5 phần trăm, vì nó dùng gia tốc lớn nhất của mỗi bước cho cả bước. Vị trí theo Euler thấp hơn 29 phần trăm, vì nó dùng tốc độ nhỏ nhất của mỗi bước cho cả bước.
+Tại $t_0 = 0$: $v_0 = 0$, nên $a_0 = \qty{10}{m/s^2}$. Bước thứ nhất cho $v_1 = 0 + \qty{10}{m/s^2} \times \qty{0.1}{s} = \qty{1.0}{m/s}$ và $x_1 = 0 + 0 \times \qty{0.1}{s} = 0$. Sau đó $a_1 = \qty{10}{m/s^2} - \qty{1.0}{m/s^2} = \qty{9.0}{m/s^2}$, nên $v_2 = \qty{1.0}{m/s} + \qty{0.90}{m/s} = \qty{1.9}{m/s}$ và $x_2 = 0 + \qty{1.0}{m/s} \times \qty{0.1}{s} = \qty{0.10}{m}$. Bước thứ ba cho $a_2 = \qty{8.1}{m/s^2}$, $v_3 = \qty{2.71}{m/s}$ và $x_3 = \qty{0.29}{m}$. Các giá trị chính xác tại $t = \qty{0.3}{s}$ là $v = \qty{10}{m/s} \times (1 - e^{-0{,}3}) = \qty{2.59}{m/s}$ và $x = \qty{0.41}{m}$. Tốc độ theo Euler cao hơn 5 phần trăm, vì nó dùng gia tốc lớn nhất của mỗi bước cho cả bước. Vị trí theo Euler thấp hơn 29 phần trăm, vì nó dùng tốc độ nhỏ nhất của mỗi bước cho cả bước.
 :::
 
 Chương trình `examples/M1/newton1d` thực hiện các bước này. Bước Euler của nó là đoạn mã dưới đây.
@@ -142,7 +142,7 @@ Phương pháp Euler cho mô hình chạy nước rút đã làm tròn, $F/m = \
 :::
 
 ::: figure fig:euler-error {fig=m1-03-euler-error width=0.8 alt="Log-log plot of the error of the speed at 2 seconds against the step from 0.0125 to 0.4 seconds. The Euler points lie on a line of slope 1 and the midpoint points on a steeper line of slope 2, below the Euler line."}
-Sai số của tốc độ tại $t$ = \qty{2}{s} theo bước $\Delta t$, với mô hình của @fig:euler-steps, tính bằng `newton1d`. Sai số Euler giảm theo $\Delta t$ (hệ số góc 1) và sai số điểm giữa giảm theo $(\Delta t)^2$ (hệ số góc 2). Tại $\Delta t$ = \qty{0.1}{s} hai sai số là \qty{0.14}{m/s} và \qty{0.0049}{m/s}.
+Sai số của tốc độ tại $t$ = \qty{2}{s} theo bước $\Delta t$, với mô hình của @fig:euler-steps, tính bằng `newton1d`. Sai số Euler giảm theo $\Delta t$ (hệ số góc 1) và sai số điểm giữa giảm theo $(\Delta t)^2$ (hệ số góc 2).
 :::
 
 ::: check chk:equations-of-motion

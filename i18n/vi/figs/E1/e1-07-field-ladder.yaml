@@ -1,0 +1,9 @@
+# The labels of figs/E1/e1-07-field-ladder.py in Vietnamese.
+'heart': 'tim'
+'refrigerator magnet': 'nam châm tủ lạnh'
+'neodymium magnet': 'nam châm neodymi'
+'MRI scanner': 'máy chụp cộng hưởng từ'
+'strongest lab magnet': 'nam châm mạnh nhất'
+'Earth': 'Trái Đất'
+'neutron stars': 'sao neutron'
+'A horizontal scale of magnetic field from ten to the minus ten tesla to ten to the eleven tesla, in powers of ten. Marks from the left: the heart near ten to the minus ten; the Earth, a short bar from 25 to 65 microtesla; a refrigerator magnet near five millitesla; a neodymium magnet at half a tesla; a scanner for magnetic resonance imaging near two tesla; the strongest laboratory magnet at 45 tesla; and neutron stars, a bar from ten to the eight tesla and up.': 'Một thang từ trường nằm ngang từ 10 mũ trừ 10 tesla đến 10 mũ 11 tesla, theo các luỹ thừa của 10. Các vạch từ trái sang phải: tim, gần 10 mũ trừ 10; Trái Đất, một đoạn ngắn từ 25 đến 65 microtesla; một nam châm tủ lạnh, gần 5 militesla; một nam châm neodymi, ở nửa tesla; một máy chụp cộng hưởng từ, gần 2 tesla; nam châm mạnh nhất trong phòng thí nghiệm, ở 45 tesla; và các sao neutron, một đoạn từ 10 mũ 8 tesla trở lên.'

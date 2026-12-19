@@ -150,6 +150,6 @@ def walking_forces(c):
     foot = (-0.95, 0.0)
     c.arrow(foot, (foot[0] + 0.3, foot[1] + 1.1), color="series1", width=1.2, label=r"\mathbf{F}", pos="left")
     c.arrow(foot, (foot[0] - 0.3, foot[1] - 1.1), color="series1", width=1.2, label=r"-\mathbf{F}", pos="left")
-    c.text((-0.6, 1.25), "floor on foot", pos="left", color="series1", size="footnotesize")
-    c.text((-1.4, -0.95), "foot on floor", pos="left", color="series1", size="footnotesize")
+    c.text((-0.92, 1.0), "floor on foot", pos="left", color="series1", size="footnotesize")
+    c.text((-0.95, -0.65), "foot on floor", pos="right", color="series1", size="footnotesize")
     c.view(-2.6, 2.0, -1.2, 3.1)

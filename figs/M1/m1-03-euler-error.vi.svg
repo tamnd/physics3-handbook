@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="294.61pt" height="163.97pt" viewBox="0 0 294.61 163.97">
 <!-- figure m1-03-euler-error from figs/M1/m1-03-equations-of-motion.py, function euler_error; fig:euler-error -->
-<metadata id="m3-figure">{"name": "m1-03-euler-error", "source": "figs/M1/m1-03-equations-of-motion.py", "function": "euler_error", "labels": ["fig:euler-error"], "sha256": "64a140117c7103fdfd90d20b086958a7fcf309d105dcf299f9cd229debb16e57", "alt": "Log-log plot of the error of Euler and of the midpoint method against the step."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-euler-error", "source": "figs/M1/m1-03-equations-of-motion.py", "function": "euler_error", "labels": ["fig:euler-error"], "sha256": "a922e29ca365ff38cf380b6a6851eda8554a628863463219517dccd010de5ca2", "alt": "Log-log plot of the error of Euler and of the midpoint method against the step."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -282,40 +282,40 @@
 <use xlink:href="#glyph-0-6" x="113.273" y="10.116"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-2-9" x="109.867" y="80.422"/>
-<use xlink:href="#glyph-2-10" x="114.685" y="80.422"/>
+<use xlink:href="#glyph-2-9" x="98.317" y="82.942"/>
+<use xlink:href="#glyph-2-10" x="103.135" y="82.942"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-2-1" x="120.926" y="80.422"/>
-<use xlink:href="#glyph-2-4" x="124.418" y="80.422"/>
+<use xlink:href="#glyph-2-1" x="109.376" y="82.942"/>
+<use xlink:href="#glyph-2-4" x="112.868" y="82.942"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-2-11" x="131.17" y="80.422"/>
-<use xlink:href="#glyph-2-12" x="135.647" y="80.422"/>
+<use xlink:href="#glyph-2-11" x="119.62" y="82.942"/>
+<use xlink:href="#glyph-2-12" x="124.097" y="82.942"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-2-5" x="140.223" y="80.422"/>
+<use xlink:href="#glyph-2-5" x="128.673" y="82.942"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-2-13" x="146.294" y="80.422"/>
+<use xlink:href="#glyph-2-13" x="134.744" y="82.942"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-2-9" x="109.867" y="129.001"/>
-<use xlink:href="#glyph-2-10" x="114.685" y="129.001"/>
+<use xlink:href="#glyph-2-9" x="98.317" y="134.012"/>
+<use xlink:href="#glyph-2-10" x="103.135" y="134.012"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-2-1" x="120.926" y="129.001"/>
-<use xlink:href="#glyph-2-4" x="124.418" y="129.001"/>
+<use xlink:href="#glyph-2-1" x="109.376" y="134.012"/>
+<use xlink:href="#glyph-2-4" x="112.868" y="134.012"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-2-11" x="131.17" y="129.001"/>
-<use xlink:href="#glyph-2-12" x="135.647" y="129.001"/>
+<use xlink:href="#glyph-2-11" x="119.62" y="134.012"/>
+<use xlink:href="#glyph-2-12" x="124.097" y="134.012"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-2-5" x="140.223" y="129.001"/>
+<use xlink:href="#glyph-2-5" x="128.673" y="134.012"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-2-14" x="146.294" y="129.001"/>
+<use xlink:href="#glyph-2-14" x="134.744" y="134.012"/>
 </g>
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-2-15" x="235.929" y="30.299"/>

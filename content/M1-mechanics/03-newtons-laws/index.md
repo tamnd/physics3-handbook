@@ -6,7 +6,7 @@ title: Newton's laws
 One push, three floors. The same toy cart leaves the hand at \qty{1.0}{m/s}. On carpet it stops after \qty{1.25}{s}, and on a smooth floor after \qty{6.7}{s}. On an air track it loses about 1 percent of its speed while it crosses the \qty{2}{m} track. The curves are computed, not measured. Each has a constant deceleration (0.80, 0.15 and \qty{0.005}{m/s^2}) of the size that a phone video of such a cart shows. The smoother the floor, the slower the speed falls.
 :::
 
-Give a toy cart one push on a carpet and it stops after a hand's breadth or two. Give it the same push on a smooth floor and it rolls across the room. Put a glider on an air track, where a thin layer of air holds it off the metal, and it reaches the far end at almost the speed it started with. @fig:opening-cart-tracks shows the speed against time in the three cases.
+Give a toy cart one push on a carpet and it stops after about half a metre. Give it the same push on a smooth floor and it rolls across the room. Put a glider on an air track, where a thin layer of air holds it off the metal, and it reaches the far end at almost the speed it started with. @fig:opening-cart-tracks shows the speed against time in the three cases.
 
 Everyday life says that a moving body stops by itself, and that you must push to keep it going. The three curves say something else. The cart slows down more where the floor rubs more, and it slows down less where the floor rubs less. So what does the cart do when nothing rubs at all? If the answer is "it goes on for ever at the same speed", then motion needs no cause. Only a change of motion needs a cause. That cause is a force.
 
@@ -20,7 +20,7 @@ After this chapter you can:
 - draw a correct free-body diagram for each body of a system of connected bodies, and name the pair of each force;
 - write $\mathbf{F}_\text{net} = m\mathbf{a}$ as a differential equation, and solve it for a force that depends on the time, on the velocity or on the position;
 - solve the equation of motion with the Euler method, and say how its error depends on the step;
-- test $F = ma$ with a phone on a cart to 3 percent, and fit the model of a sprinter to the split times of a real race.
+- test $F = ma$ with a phone on a cart to 2 percent, and fit the model of a sprinter to the split times of a real race.
 
 ## Are you ready?
 

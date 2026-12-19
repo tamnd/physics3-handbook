@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="97.85pt" viewBox="0 0 378.07 97.85">
 <!-- figure m1-03-horse-and-cart from figs/M1/m1-03-third-law.py, function horse_and_cart; fig:horse-and-cart -->
-<metadata id="m3-figure">{"name": "m1-03-horse-and-cart", "source": "figs/M1/m1-03-third-law.py", "function": "horse_and_cart", "labels": ["fig:horse-and-cart"], "sha256": "304407fda09eee5a38ba24752f2af7007aab17b07a38e77a9e97c2356a5940f4", "alt": "A horse pulls a cart; the free-body diagrams of the cart, the horse and the ground with the horizontal forces only."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-horse-and-cart", "source": "figs/M1/m1-03-third-law.py", "function": "horse_and_cart", "labels": ["fig:horse-and-cart"], "sha256": "6fb6081d8154b85a123945e7fb148221f41c5a0ff93f06138bd8694d0fb20290", "alt": "A horse pulls a cart; the free-body diagrams of the cart, the horse and the ground with the horizontal forces only."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

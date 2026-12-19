@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/M1-mechanics/03-newtons-laws/exercises.md
-source_hash: "09a38ddf"
+source_hash: "c33a883b"
 translator: agent:m1ch03
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ Lấy $g = \const{g}$ và bỏ qua không khí, trừ khi bài cho khác. Với 
 ## Định luật 1 và hệ quy chiếu quán tính
 
 ::: exercise exr:frames-inertial {level=1 kind=context}
-Với mỗi hệ quy chiếu dưới đây, hãy ước lượng độ lớn gia tốc của nó so với mặt đất. Sau đó cho biết hệ đó có là hệ quy chiếu quán tính với sai số 1 phần trăm của $g$ hay không. (a) Một đoàn tàu hãm phanh từ \qty{30}{m/s} đến dừng hẳn trong \qty{60}{s}. (b) Một ô tô chạy \qty{10}{m/s} trên một vòng xuyến bán kính \qty{20}{m}. (c) Một máy bay bay đều \qty{250}{m/s} theo một đường thẳng.
+Với mỗi hệ quy chiếu dưới đây, hãy ước lượng độ lớn gia tốc của nó so với mặt đất. Sau đó cho biết hệ đó có là hệ quy chiếu quán tính với sai số 1 phần trăm của $g$ hay không. (a) Một đoàn tàu hãm phanh từ \qty{30}{m/s} đến dừng hẳn trong \qty{60}{s}. (b) Một ô tô chạy \qty{10}{m/s} trên một vòng xuyến bán kính \qty{20}{m}.
 :::
 
 ::: exercise exr:air-track-limit {level=3 kind=data}
@@ -37,10 +37,6 @@ Hai lực của @exr:two-forces-angle, nhìn từ trên xuống.
 :::
 
 ## Định luật 2
-
-::: exercise exr:stop-car {level=1 kind=context}
-Một ô tô \qty{1500}{kg} chạy \qty{25}{m/s} (\qty{90}{km/h}) trên đường nằm ngang. Người lái hãm phanh, và xe dừng sau \qty{50}{m} với gia tốc không đổi. Tìm độ lớn gia tốc, thời gian hãm và lực ma sát của mặt đường lên xe.
-:::
 
 ::: exercise exr:block-pulled-angle {level=2 kind=computation}
 Một khối \qty{5.0}{kg} nằm trên sàn nằm ngang không ma sát. Một sợi dây kéo nó với lực \qty{20}{N} hướng lên, hợp với phương ngang góc \qty{30}{\degree}, như trên @fig:exr-block-angle. (a) Tìm gia tốc của khối. (b) Tìm phản lực pháp tuyến của sàn. (c) Lực kéo theo cùng sợi dây phải bằng bao nhiêu để nhấc khối lên khỏi sàn?
