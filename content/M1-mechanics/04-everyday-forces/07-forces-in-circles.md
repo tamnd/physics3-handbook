@@ -10,7 +10,7 @@ In @sec:circular-motion you found the acceleration of a body that moves at the s
 $$ F_\text{net} = \frac{mv^2}{r}, \qquad \text{toward the centre}. $$ {#eq:centripetal-force}
 The net force that keeps a body on a circle is the **centripetal force**. The name says where the force points, not what it is. It is not a new kind of force, and it never goes into a free-body diagram as an extra arrow. You draw the real forces (weight, normal force, friction, tension) and then you ask which of them, or which parts of them, point to the centre. Their sum must be $mv^2/r$.
 
-The method is the method of Chapter 3, with one axis toward the centre, along the acceleration, and one axis up. Along the axis to the centre the components add up to $mv^2/r$. Along the vertical axis they add up to zero, because the body does not rise or fall.
+For a body that moves on a horizontal circle, the method is the method of Chapter 3, with one axis toward the centre, along the acceleration, and one axis up. Along the axis to the centre the components add up to $mv^2/r$. Along the vertical axis they add up to zero, because the body does not rise or fall.
 
 In the frame of the ground no force pushes the body outward. A passenger in a car that turns left feels pushed to the right, but no body pushes him: his body tends to go straight on, and the car turns under him. The misconceptions at the end of the chapter come back to this "centrifugal force".
 

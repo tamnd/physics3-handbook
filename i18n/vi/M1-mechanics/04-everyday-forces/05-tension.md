@@ -1,7 +1,7 @@
 ---
 title: Lực căng, dây và ròng rọc
 source: content/M1-mechanics/04-everyday-forces/05-tension.md
-source_hash: "e13b1db9"
+source_hash: "0f9d275f"
 translator: agent:m1ch04
 reviewed_by: ""
 ---
@@ -65,7 +65,7 @@ Trong gió mạnh, một con thuyền kéo dây neo của nó với lực 4,0 kN
 
 @fig:ex-boat-post vẽ cái cọc nhìn từ trên xuống. Tỉ số của hai lực căng là $\qty{4000}{N} / \qty{50}{N} = 80$. @eq:capstan cho
 $$ \theta = \frac{\ln 80}{\mu_s} = \frac{4.382}{0.30} = \qty{14.6}{rad} = 2.32\ \text{turns}. $$
-Tức là 2,32 vòng. Vậy bạn cần ít nhất hai vòng rưỡi; ba vòng thì an toàn hơn. Với ba vòng, lực 50 N giữ được tới $\qty{50}{N} \times e^{0{,}30 \times 6\pi} = \qty{14}{kN}$.
+Tức là 2,32 vòng. Vậy bạn cần ít nhất 2,3 vòng. Hai vòng rưỡi giữ được thuyền, và ba vòng thì an toàn hơn. Với ba vòng, lực 50 N giữ được tới $\qty{50}{N} \times e^{0{,}30 \times 6\pi} = \qty{14}{kN}$.
 
 Kiểm tra: với $\mu_s = 0$, công thức cho $F_{T,1} = F_{T,2}$, tức là ròng rọc lí tưởng. Khi không có ma sát, cái cọc chỉ đổi hướng của dây.
 :::

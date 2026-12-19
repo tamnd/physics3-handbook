@@ -46,7 +46,7 @@ The answer is that the area you see is not the area in contact. Bowden and Tabor
 (a) A block on a table. (b) The surface of contact under a microscope, with the heights drawn larger than they are. The two surfaces touch at a few spots, and the gap between them is open everywhere else. The picture is a sketch, not a measured profile.
 :::
 
-At each spot the pressure is so large that the tips of the bumps flatten until each spot can carry its share of the load. Twice the load flattens the tips twice as much, so the real area of contact doubles. On the narrow face of the brick, each spot carries more load and grows, but there are fewer spots, and the real area stays the same. Friction is the force needed to shear these spots of contact, so it is proportional to the real area of contact, and through it to the load. It does not depend on the area you see. This picture explains both facts of the model: friction is proportional to $F_N$, and it does not depend on the apparent area.
+At each spot the pressure is so large that the tips of the bumps flatten until each spot can carry its share of the load. Twice the load flattens the tips until the real area of contact is twice as large. On the narrow face of the brick, each spot carries more load and grows, but there are fewer spots, and the real area stays the same. Friction is the force needed to shear these spots of contact, so it is proportional to the real area of contact, and through it to the load. It does not depend on the area you see. This picture explains both facts of the model: friction is proportional to $F_N$, and it does not depend on the apparent area.
 
 ## The angle of repose
 

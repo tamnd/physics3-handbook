@@ -1,7 +1,7 @@
 ---
 title: Lực ma sát
 source: content/M1-mechanics/04-everyday-forces/02-friction.md
-source_hash: "ad534642"
+source_hash: "3facc4d3"
 translator: agent:m1ch04
 reviewed_by: ""
 ---
@@ -50,7 +50,7 @@ Câu trả lời là diện tích bạn nhìn thấy không phải diện tích 
 (a) Một khối gỗ trên mặt bàn. (b) Mặt tiếp xúc dưới kính hiển vi, với độ cao được vẽ phóng to. Hai bề mặt chỉ chạm nhau ở vài điểm, và ở mọi chỗ khác giữa chúng là khe hở. Hình là hình vẽ minh họa, không phải một mặt cắt đo được.
 :::
 
-Tại mỗi điểm tiếp xúc, áp suất lớn đến mức đỉnh các chỗ gồ bị dẹt xuống cho tới khi mỗi điểm đỡ được phần tải của nó. Tải gấp đôi làm các đỉnh dẹt nhiều gấp đôi, nên diện tích tiếp xúc thực tăng gấp đôi. Trên mặt hẹp của viên gạch, mỗi điểm chịu tải lớn hơn và rộng ra, nhưng số điểm ít hơn, nên diện tích tiếp xúc thực vẫn như cũ. Lực ma sát là lực cần để cắt đứt các điểm tiếp xúc này, nên nó tỉ lệ với diện tích tiếp xúc thực, và qua đó tỉ lệ với tải. Nó không phụ thuộc vào diện tích nhìn thấy. Hình ảnh này giải thích cả hai sự kiện của mô hình: lực ma sát tỉ lệ với $F_N$, và không phụ thuộc vào diện tích biểu kiến.
+Tại mỗi điểm tiếp xúc, áp suất lớn đến mức đỉnh các chỗ gồ bị dẹt xuống cho tới khi mỗi điểm đỡ được phần tải của nó. Tải gấp đôi làm các đỉnh dẹt xuống cho tới khi diện tích tiếp xúc thực lớn gấp đôi. Trên mặt hẹp của viên gạch, mỗi điểm chịu tải lớn hơn và rộng ra, nhưng số điểm ít hơn, nên diện tích tiếp xúc thực vẫn như cũ. Lực ma sát là lực cần để cắt đứt các điểm tiếp xúc này, nên nó tỉ lệ với diện tích tiếp xúc thực, và qua đó tỉ lệ với tải. Nó không phụ thuộc vào diện tích nhìn thấy. Hình ảnh này giải thích cả hai sự kiện của mô hình: lực ma sát tỉ lệ với $F_N$, và không phụ thuộc vào diện tích biểu kiến.
 
 ## Góc nghỉ
 
