@@ -70,7 +70,7 @@ def cyclist(c):
     for k in ("rear", "front"):
         c.arrow(q[k], (q[k][0], q[k][1] + 0.5), color="accent", width=style.CURVE)
     c.label((q["front"][0], q["front"][1] + 0.5), r"\mathbf{F}_N", pos="right", color="accent")
-    c.arrow(q["rear"], (q["rear"][0] + 0.45, q["rear"][1]), color="accent", width=style.CURVE, label=r"\mathbf{f}",
+    c.arrow(q["rear"], (q["rear"][0] + 0.45, q["rear"][1]), color="accent", width=style.CURVE, label=r"\mathbf{F}_f",
             pos="below")
     c.arrow(q["front"], (q["front"][0] - 0.28, q["front"][1]), color="accent", width=style.CURVE,
             label=r"\mathbf{F}_r", pos="below")

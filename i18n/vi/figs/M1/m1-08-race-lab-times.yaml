@@ -1,0 +1,7 @@
+# The labels of figs/M1/m1-08-race-lab-times.py in Vietnamese.
+'frozen can': 'lon đông đá'
+'full can': 'lon đầy'
+'solid ball': 'quả cầu đặc'
+'empty can': 'lon rỗng'
+'ring': 'vành'
+'A graph of the time down the board in seconds, from 1.0 to 1.65, against the ratio I cm over M R squared, from 0 to 1.1. A rising curve is the prediction. Four open squares on it are the predictions for the full can, 1.13 s, the solid ball, 1.28 s, the empty can, 1.48 s, and the ring, 1.53 s. Four dots with short error bars are the mean measured times, each a little above its square: 1.16, 1.30, 1.51 and 1.55 s. A dashed horizontal line at 1.33 s is the time of a can of frozen soup.': 'Đồ thị thời gian xuống hết tấm ván tính bằng giây, từ 1,0 đến 1,65, theo tỉ số I cm trên M R bình phương, từ 0 đến 1,1. Một đường cong đi lên là dự đoán. Bốn hình vuông rỗng trên đó là các dự đoán cho lon đầy, 1,13 s, quả cầu đặc, 1,28 s, lon rỗng, 1,48 s, và vành, 1,53 s. Bốn chấm với thanh sai số ngắn là thời gian đo trung bình, mỗi chấm cao hơn hình vuông của nó một chút: 1,16, 1,30, 1,51 và 1,55 s. Một đường nét đứt nằm ngang ở 1,33 s là thời gian của một lon súp đông đá.'

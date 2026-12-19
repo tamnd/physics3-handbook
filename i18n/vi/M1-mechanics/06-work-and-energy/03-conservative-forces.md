@@ -1,7 +1,7 @@
 ---
 title: Lực thế và thế năng
 source: content/M1-mechanics/06-work-and-energy/03-conservative-forces.md
-source_hash: "e2e5929f"
+source_hash: "8700b3ae"
 translator: agent:m1ch06
 reviewed_by: ""
 ---
@@ -24,13 +24,13 @@ Phép thử đường đi kín. (a) Hai đường đi từ A đến B tạo thà
 Trọng lực gần mặt đất vượt qua phép thử: theo @eq:work-gravity, công của nó trên một vòng kín bằng $-mg$ nhân với tổng độ biến thiên độ cao, mà tổng này bằng không. Lực đàn hồi của lò xo $F_x = -kx$ cũng vượt qua: công của nó từ $x_A$ đến $x_B$ là $-\tfrac12 k(x_B^2 - x_A^2)$ và chỉ phụ thuộc vào hai điểm đầu và cuối. Lực ma sát trượt không vượt qua, vì nó luôn hướng ngược chiều chuyển động. Lực cản của không khí cũng không vượt qua, vì cùng lí do đó. Phản lực pháp tuyến của một mặt cố định là một trường hợp đặc biệt. Nó vuông góc với chuyển động và hoàn toàn không thực hiện công, nên nó không có mặt trong bảng cân đối năng lượng.
 
 ::: example ex:loop-test (Hai trường lực trong mặt phẳng)
-Tìm công của lực $\mathbf{F}_1 = c\,(y, x)$ và của lực $\mathbf{F}_2 = c\,(-y, x)$, với $c = 1\,\mathrm{N/m}$, trên đường tròn bán kính $R = 1\,\mathrm{m}$ tâm tại gốc toạ độ, đi một vòng ngược chiều kim đồng hồ.
+Tìm công của lực $\mathbf{F}_1 = c\,(y, x)$ và của lực $\mathbf{F}_2 = c\,(-y, x)$, với $c = \qty{1}{N/m}$, trên đường tròn bán kính $R = \qty{1}{m}$ tâm tại gốc toạ độ, đi một vòng ngược chiều kim đồng hồ.
 
 *Lời giải.* Viết đường tròn dưới dạng $x = R\cos u$, $y = R\sin u$ với $0 \le u \le 2\pi$, nên $\mathrm{d}x = -R\sin u\,\mathrm{d}u$ và $\mathrm{d}y = R\cos u\,\mathrm{d}u$. Với $\mathbf{F}_1$,
 $$ \oint (y\,\mathrm{d}x + x\,\mathrm{d}y) = \int_0^{2\pi} R^2\left(-\sin^2 u + \cos^2 u\right)\mathrm{d}u = \int_0^{2\pi} R^2\cos 2u\,\mathrm{d}u = 0 . $$
 Với $\mathbf{F}_2$,
 $$ \oint (-y\,\mathrm{d}x + x\,\mathrm{d}y) = \int_0^{2\pi} R^2\left(\sin^2 u + \cos^2 u\right)\mathrm{d}u = 2\pi R^2 . $$
-Vậy $W_1 = 0$ và $W_2 = 2\pi\,\mathrm{J} = 6{,}28\,\mathrm{J}$.
+Vậy $W_1 = 0$ và $W_2 = 2\pi\,\mathrm{J} = \qty{6.28}{J}$.
 
 *Kiểm tra.* Tại mọi điểm, $\mathbf{F}_2$ hướng dọc theo đường tròn và có độ lớn $cR$, nên công của nó bằng $cR$ nhân với chiều dài $2\pi R$. Kết quả là $2\pi\,\mathrm{J}$. $\mathbf{F}_2$ không phải là lực thế. Một vòng kín không đủ để chứng minh $\mathbf{F}_1$ là lực thế, nhưng phần tiếp theo của mục này sẽ chứng minh điều đó.
 :::
@@ -57,15 +57,23 @@ Chọn trục $y$ hướng lên và điểm mốc tại $y = 0$. Theo @eq:work-g
 $$ U_g(y) = mgy . $$ {#eq:u-gravity}
 :::
 
+::: lean der:u-gravity
+Lean kiểm tra @eq:u-gravity. Nó định nghĩa thế năng của một lực $F(y)$ dọc theo một trục là $U(y) = -\int_0^y F(y')\,\mathrm{d}y'$, với mốc tại $0$, và tính nó cho lực không đổi $-mg$.
+:::
+
 @fig:gravity-u-zero cho thấy một quả bóng trên giá với hai cách chọn gốc thế năng, mặt sàn và mặt bàn. Các giá trị của $U_g$ khác nhau, nhưng độ biến thiên của $U_g$ khi quả bóng rơi từ giá xuống bàn là như nhau trong cả hai cách chọn. Hãy chọn gốc nào làm cho phép tính ngắn gọn.
 
 ::: figure fig:gravity-u-zero {fig=m1-06-gravity-u-zero width=1}
-Một quả bóng 0,50 kg rơi từ một cái giá ở độ cao 1,8 m xuống một mặt bàn ở độ cao 0,8 m. Với gốc của $U_g$ tại mặt sàn, $U_g$ giảm từ 8,8 J xuống 3,9 J. Với gốc tại mặt bàn, nó giảm từ 4,9 J xuống 0 J. Độ biến thiên bằng $-4{,}9\,\mathrm{J}$ trong cả hai trường hợp.
+Một quả bóng \qty{0.50}{kg} rơi từ một cái giá ở độ cao \qty{1.8}{m} xuống một mặt bàn ở độ cao \qty{0.8}{m}. Với gốc của $U_g$ tại mặt sàn, $U_g$ giảm từ \qty{8.8}{J} xuống \qty{3.9}{J}. Với gốc tại mặt bàn, nó giảm từ \qty{4.9}{J} xuống \qty{0}{J}. Độ biến thiên bằng $-\qty{4.9}{J}$ trong cả hai trường hợp.
 :::
 
 ::: derivation der:u-spring (Thế năng của lò xo)
 Một lò xo tuân theo $F_x = -kx$, trong đó $x$ là độ dãn so với chiều dài tự nhiên. Chọn điểm mốc tại $x = 0$. Khi đó
 $$ U_s(x) = -\int_0^x (-kx')\,\mathrm{d}x' = \tfrac12 k x^2 . $$ {#eq:u-spring}
+:::
+
+::: lean der:u-spring
+Lean kiểm tra @eq:u-spring với cùng định nghĩa của thế năng, $U(x) = -\int_0^x F(x')\,\mathrm{d}x'$, cho lực $F_x = -kx$.
 :::
 
 Lò xo có một gốc tự nhiên: chiều dài khi không bị biến dạng. Lò xo bị nén và lò xo bị dãn đều tích trữ năng lượng, nên $U_s$ như nhau với $+x$ và $-x$. @fig:spring-u cho thấy đường parabol và lực tại ba điểm.
@@ -88,7 +96,7 @@ Trong không gian ba chiều, lập luận tương tự theo từng trục cho b
 $$ \mathbf{F} = -\nabla U . $$ {#eq:force-gradient}
 Gradient hướng theo chiều mà $U$ tăng nhanh nhất. Lực hướng theo chiều ngược lại, xuống theo sườn dốc nhất của ngọn đồi năng lượng.
 
-Bây giờ ta có thể hoàn tất @ex:loop-test. Lực $\mathbf{F}_1 = c\,(y, x)$ bằng $-\nabla U$ với $U = -cxy$, vì $-\partial U/\partial x = cy$ và $-\partial U/\partial y = cx$. Một lực có thế năng thì có công bằng không trên mọi vòng kín, nên $\mathbf{F}_1$ là lực thế. Công dọc theo $y = x$ từ $(0,0)$ đến $(1\,\mathrm{m}, 1\,\mathrm{m})$ là $U(0,0) - U(1,1) = 1\,\mathrm{J}$, chính là đáp số của câu hỏi thứ ba trong mục “Bạn đã sẵn sàng chưa?”.
+Bây giờ ta có thể hoàn tất @ex:loop-test. Lực $\mathbf{F}_1 = c\,(y, x)$ bằng $-\nabla U$ với $U = -cxy$, vì $-\partial U/\partial x = cy$ và $-\partial U/\partial y = cx$. Một lực có thế năng thì có công bằng không trên mọi vòng kín, nên $\mathbf{F}_1$ là lực thế. Công dọc theo $y = x$ từ $(0,0)$ đến $(\qty{1}{m}, \qty{1}{m})$ là $U(0,0) - U(1,1) = \qty{1}{J}$, chính là đáp số của câu hỏi thứ ba trong mục “Bạn đã sẵn sàng chưa?”.
 
 ## Phép thử không cần vòng kín: rot (curl)
 
@@ -101,8 +109,8 @@ Hai trường lực trong mặt phẳng. (a) $\mathbf{F}_1 = c\,(y, x)$ có rot 
 Thế năng thuộc về một cặp vật, không phải của một vật. Năng lượng $mgy$ là năng lượng của quả bóng và Trái Đất cùng nhau, được lưu giữ nhờ lực giữa chúng. Ta nói “thế năng của quả bóng” cho gọn. @sec:energy-of-systems sẽ trở lại vấn đề này.
 
 ::: check chk:conservative
-1. Một lực thực hiện công $-3\,\mathrm{J}$ từ A đến B theo một đường đi và $-5\,\mathrm{J}$ theo một đường khác. Lực đó có phải là lực thế không?
-2. Tìm lực ứng với $U(x) = 4x^3 - 2x$ (tính bằng jun, với $x$ tính bằng mét) tại $x = 1\,\mathrm{m}$.
-3. Một quả bóng 0,20 kg ở cao 3,0 m so với mặt sàn và 2,2 m so với một mặt bàn. Tìm $U_g$ của quả bóng với mỗi cách chọn gốc, và độ biến thiên của $U_g$ khi nó rơi xuống bàn.
+1. Một lực thực hiện công $-\qty{3}{J}$ từ A đến B theo một đường đi và $-\qty{5}{J}$ theo một đường khác. Lực đó có phải là lực thế không?
+2. Tìm lực ứng với $U(x) = 4x^3 - 2x$ (tính bằng jun, với $x$ tính bằng mét) tại $x = \qty{1}{m}$.
+3. Một quả bóng \qty{0.20}{kg} ở cao \qty{3.0}{m} so với mặt sàn và \qty{2.2}{m} so với một mặt bàn. Tìm $U_g$ của quả bóng với mỗi cách chọn gốc, và độ biến thiên của $U_g$ khi nó rơi xuống bàn.
 4. Lực $\mathbf{F} = (2x, 2y)\,\mathrm{N/m}$ có phải là lực thế không? Nếu có, hãy cho một biểu thức thế năng của nó.
 :::

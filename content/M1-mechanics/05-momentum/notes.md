@@ -16,15 +16,15 @@ A sketch of a rocket of the kind that Tsiolkovsky described in 1903: tanks of li
 
 ## Uses today
 
-Crash tests use the impulse-momentum theorem. In @fig:crumple-zone a car hits a wall at $13.9\ \mathrm{m/s}$, and its front crushes by $0.6\ \mathrm{m}$. With a constant deceleration, the cabin stops in $t = 2d/v = 0.086\ \mathrm{s}$, so its average acceleration is $161\ \mathrm{m/s^2}$, about 16 times $g$. A car with a rigid front that crushes by $5\ \mathrm{cm}$ stops in $7\ \mathrm{ms}$, and the acceleration is about 200 times $g$. The engineers design the front to crush in a controlled way and the cabin not to crush.
+Crash tests use the impulse-momentum theorem. In @fig:crumple-zone a car hits a wall at $\qty{13.9}{m/s}$, and its front crushes by $\qty{0.6}{m}$. With a constant deceleration, the cabin stops in $t = 2d/v = \qty{0.086}{s}$, so its average acceleration is $\qty{161}{m/s^2}$, about 16 times $g$. A car with a rigid front that crushes by $\qty{5}{cm}$ stops in $\qty{7}{ms}$, and the acceleration is about 200 times $g$. The engineers design the front to crush in a controlled way and the cabin not to crush.
 
 ::: figure fig:crumple-zone {fig=m1-05-crumple-zone width=1}
-A car in a crash test against a rigid wall at $50\ \mathrm{km/h}$. The front crushes by about $0.6\ \mathrm{m}$ and the cabin keeps its shape. The crush makes the stopping time longer and the average force smaller.
+A car in a crash test against a rigid wall at $\qty{50}{km/h}$. The front crushes by about $\qty{0.6}{m}$ and the cabin keeps its shape. The crush makes the stopping time longer and the average force smaller.
 :::
 
-Sports scientists use force plates. A force plate is a stiff platform on load cells, and it records the vertical force of the feet many hundred times each second. The area under the force minus the weight, from the start of a jump to the instant the feet leave the plate, is the impulse on the body. Divide it by the mass and you get the speed at take-off. A jumper of $70\ \mathrm{kg}$ with a net impulse of $168\ \mathrm{N\,s}$ leaves the plate at $2.4\ \mathrm{m/s}$.
+Sports scientists use force plates. A force plate is a stiff platform on load cells, and it records the vertical force of the feet many hundred times each second. The area under the force minus the weight, from the start of a jump to the instant the feet leave the plate, is the impulse on the body. Divide it by the mass and you get the speed at take-off. A jumper of $\qty{70}{kg}$ with a net impulse of $\qty{168}{N s}$ leaves the plate at $\qty{2.4}{m/s}$.
 
-Engineers rate a rocket engine by its specific impulse: the impulse that it gives for each kilogram of fuel that it burns. By @eq:rocket-motion this is the exhaust speed $u$, in $\mathrm{N\,s/kg} = \mathrm{m/s}$. Many books divide it by $g_\mathrm{n}$ and give it in seconds. The F-1 engines of the Saturn V had $2594.4\ \mathrm{N\,s/kg}$, or $264.6\ \mathrm{s}$, at sea level, the mean of the five engines [@msfc1969, Table 5-1]. Engines that burn hydrogen reach $4$ to $4.5\ \mathrm{km/s}$ in space, and the ion engines of space probes reach $30\ \mathrm{km/s}$ with a tiny thrust.
+Engineers rate a rocket engine by its specific impulse: the impulse that it gives for each kilogram of fuel that it burns. By @eq:rocket-motion this is the exhaust speed $u$, in $\mathrm{N\,s/kg} = \mathrm{m/s}$. Many books divide it by $g_\mathrm{n}$ and give it in seconds. The F-1 engines of the Saturn V had $\qty{2594.4}{N s/kg}$, or $\qty{264.6}{s}$, at sea level, the mean of the five engines [@msfc1969, Table 5-1]. Engines that burn hydrogen reach $4$ to $\qty{4.5}{km/s}$ in space, and the ion engines of space probes reach $\qty{30}{km/s}$ with a tiny thrust.
 
 ## Where it goes
 

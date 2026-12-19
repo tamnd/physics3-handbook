@@ -12,18 +12,22 @@ $$ \mathbf{R}_\mathrm{cm} = \frac{1}{M} \sum_i m_i \mathbf{r}_i. $$ {#eq:centre-
 For a body whose mass is spread out, the sum becomes an integral over the body, $\mathbf{R}_\mathrm{cm} = \frac{1}{M}\int \mathbf{r}\,\mathrm{d}m$.
 :::
 
+::: lean def:centre-of-mass
+Lean defines the centre of mass of a finite number of particles as $\frac{1}{M}\sum_i m_i\mathbf{r}_i$, as in @eq:centre-of-mass. The integral for a body whose mass is spread out is not in Lean.
+:::
+
 The centre of mass is a weighted average of the positions, with the masses as weights. Each component is an average of its own: $X = \sum_i m_i x_i / M$, and the same for $Y$ and $Z$. For two particles on the $x$ axis,
 $$ X = \frac{m_1 x_1 + m_2 x_2}{m_1 + m_2}. $$
 The point $X$ lies between $x_1$ and $x_2$. Its distances from the two particles are in the inverse ratio of the masses, $(X - x_1)/(x_2 - X) = m_2/m_1$, so it lies nearer the heavier one. In @fig:cm-two-masses, $m_2 = 3m_1$, and $X$ is three quarters of the way from $x_1$ to $x_2$.
 
 ::: figure fig:cm-two-masses {fig=m1-05-cm-two-masses width=1}
-(a) Two bodies with $m_2 = 3m_1$: the centre of mass divides the segment in the ratio $3 : 1$, nearer the heavier body. (b) The Earth to scale, with the centre of mass of the Earth and the Moon. It lies inside the Earth, $4671\ \mathrm{km}$ from the centre.
+(a) Two bodies with $m_2 = 3m_1$: the centre of mass divides the segment in the ratio $3 : 1$, nearer the heavier body. (b) The Earth to scale, with the centre of mass of the Earth and the Moon. It lies inside the Earth, $\qty{4671}{km}$ from the centre.
 :::
 
 ::: example ex:earth-moon-cm (The Earth and the Moon)
-The mean distance from the centre of the Earth to the centre of the Moon is $d = 384\,400\ \mathrm{km}$ [@williams2024]. The mass of the Moon is $m_M/M_E = 0.0123000371$ [@pitjeva2009], where $M_E$ is the mass of the Earth. Put the Earth at $x = 0$ and the Moon at $x = d$. Then
+The mean distance from the centre of the Earth to the centre of the Moon is $d = \qty{384400}{km}$ [@williams2024]. The mass of the Moon is $m_M/M_E = 0.0123000371$ [@pitjeva2009], where $M_E$ is the mass of the Earth. Put the Earth at $x = 0$ and the Moon at $x = d$. Then
 $$ X = \frac{m_M d}{M_E + m_M} = \frac{(m_M/M_E)\,d}{1 + m_M/M_E}. $$
-With the numbers, $X = 0.0123 \times 384\,400\ \mathrm{km}/1.0123 = 4671\ \mathrm{km}$. The radius of the Earth is about $6400\ \mathrm{km}$, so the centre of mass of the pair lies inside the Earth, about $1700\ \mathrm{km}$ below the surface. The Earth and the Moon both turn about this point once a month, and the Earth wobbles about it on a small circle. The distance $d$ changes by about 5 percent either way in a month, so $X$ moves between about $4400\ \mathrm{km}$ and $4900\ \mathrm{km}$.
+With the numbers, $X = 0.0123 \times \qty{384400}{km}/1.0123 = \qty{4671}{km}$. The radius of the Earth is about $\qty{6400}{km}$, so the centre of mass of the pair lies inside the Earth, about $\qty{1700}{km}$ below the surface. The Earth and the Moon both turn about this point once a month, and the Earth wobbles about it on a small circle. The distance $d$ changes by about 5 percent either way in a month, so $X$ moves between about $\qty{4400}{km}$ and $\qty{4900}{km}$.
 :::
 
 ## Bodies with mass spread out
@@ -78,18 +82,23 @@ The centre of mass moves as a particle of mass $M$ under the sum of the external
 By @eq:p-equals-mv, $M\dot{\mathbf{R}}_\mathrm{cm} = \mathbf{p}_\text{tot}$. Differentiate once more: $M\ddot{\mathbf{R}}_\mathrm{cm} = \mathrm{d}\mathbf{p}_\text{tot}/\mathrm{d}t$. By @der:momentum-conservation, $\mathrm{d}\mathbf{p}_\text{tot}/\mathrm{d}t = \mathbf{F}_\text{ext}$. If $\mathbf{F}_\text{ext} = \mathbf{0}$, then $\ddot{\mathbf{R}}_\mathrm{cm} = \mathbf{0}$, and $\dot{\mathbf{R}}_\mathrm{cm}$ is constant.
 :::
 
+::: lean der:cm-motion
+Lean checks the statement for a finite number of particles with the total mass $M > 0$. Each particle obeys the second law, and the internal forces obey the third law. Lean shows that $\mathbf{R}_\mathrm{cm}(t)$ is the position of a motion that obeys the second law with the mass $M$ and the force $\mathbf{F}_\text{ext}$, and that $\dot{\mathbf{R}}_\mathrm{cm}$ is constant when all the external forces are zero.
+:::
+
 The internal forces can be as large and as complicated as they like: they do not move the centre of mass. The person on the skateboard of @fig:skater-throws-ball cannot move the centre of mass of the person and the ball by a throw. Once a diver leaves the board, no twist or tuck changes the parabola of the diver's centre of mass. Only the external forces, here gravity and a little air drag, decide it.
 
-A high jumper uses this. After take-off, the centre of mass follows a parabola that the jumper can no longer change. In the flop, the jumper arches the back over the bar, so that the head and the legs hang down on both sides. @fig:high-jumper-cm models the body as a uniform band bent into an arc of radius $0.5\ \mathrm{m}$ that turns through $170^\circ$. A uniform arc of radius $r$ and half angle $\alpha$ has its centre of mass on its axis at the distance $r\sin\alpha/\alpha$ from the centre of the arc (@exr:arc-cm asks for the proof). With $\alpha = 85^\circ$, the centre of mass lies $0.5\ \mathrm{m} - 0.336\ \mathrm{m} = 16.4\ \mathrm{cm}$ below the top of the arc. When the top of the arc passes $10\ \mathrm{cm}$ above the bar, the centre of mass is $6.4\ \mathrm{cm}$ below the bar, while each part of the body passes over the bar in turn. The jumper clears a bar higher than the top of the parabola.
+A high jumper uses this. After take-off, the centre of mass follows a parabola that the jumper can no longer change. In the flop, the jumper arches the back over the bar, so that the head and the legs hang down on both sides. @fig:high-jumper-cm models the body as a uniform band bent into an arc of radius $\qty{0.5}{m}$ that turns through $170^\circ$. A uniform arc of radius $r$ and half angle $\alpha$ has its centre of mass on its axis at the distance $r\sin\alpha/\alpha$ from the centre of the arc (@exr:arc-cm asks for the proof). With $\alpha = 85^\circ$, the centre of mass lies $\qty{0.5}{m} - \qty{0.336}{m} = \qty{16.4}{cm}$ below the top of the arc. When the top of the arc passes $\qty{10}{cm}$ above the bar, the centre of mass is $\qty{6.4}{cm}$ below the bar, while each part of the body passes over the bar in turn. The jumper clears a bar higher than the top of the parabola.
 
 ::: figure fig:high-jumper-cm {fig=m1-05-high-jumper-cm width=1}
-A model of a high jumper in a flop over a bar at $2.0\ \mathrm{m}$: the body as a band bent around the bar, seen from the side, with the bar end on. Every part of the body passes over the bar, but the centre of mass passes $6.4\ \mathrm{cm}$ below it, on the dashed parabola.
+A model of a high jumper in a flop over a bar at $\qty{2.0}{m}$: the body as a band bent around the bar, seen from the side, with the bar end on. Every part of the body passes over the bar, but the centre of mass passes $\qty{6.4}{cm}$ below it, on the dashed parabola.
 :::
 
 ::: example ex:shell-burst (A shell that bursts)
-A firework shell leaves the ground at $40\ \mathrm{m/s}$, $60^\circ$ above the horizontal. At the top of its path it bursts into two halves of equal mass. One half stops and falls straight down. Where does the other half land? Leave out the air.
+A firework shell leaves the ground at $\qty{40}{m/s}$, $60^\circ$ above the horizontal. At the top of its path it bursts into two halves of equal mass. One half stops and falls straight down. Where does the other half land? Leave out the air.
 
-The components of the launch velocity are $v_x = 20.0\ \mathrm{m/s}$ and $v_y = 34.6\ \mathrm{m/s}$. The shell reaches the top at $t = v_y/g = 3.53\ \mathrm{s}$, at $x = v_x t = 70.6\ \mathrm{m}$ and the height $61.2\ \mathrm{m}$. Without the burst it would land at $R = 2v_x t = 141\ \mathrm{m}$. The forces of the burst are internal, so by @der:cm-motion the centre of mass goes on along the same parabola and lands at $x = 141\ \mathrm{m}$. Both halves start from the top with no vertical velocity, so they reach the ground at the same time as the centre of mass. The first half lands at $x = 70.6\ \mathrm{m}$, and the centre of mass is midway between the halves, so the second half lands at $2(141.2\ \mathrm{m}) - 70.6\ \mathrm{m} = 212\ \mathrm{m}$. The momentum gives the same result: at the top the total momentum is $M v_x$, all of it in the second half, of mass $M/2$, which then moves at $2v_x = 40\ \mathrm{m/s}$.
+<!-- phb:allow N001,N002 g has the value 9.81 m/s^2 of the book; the x of the landing point of the centre of mass is a new value of x, after the x of the top of the path -->
+The components of the launch velocity are $v_x = \qty{20.0}{m/s}$ and $v_y = \qty{34.6}{m/s}$. The shell reaches the top at $t = v_y/g = \qty{3.53}{s}$, at $x = v_x t = \qty{70.6}{m}$ and the height $\qty{61.2}{m}$. Without the burst it would land at $R = 2v_x t = \qty{141}{m}$. The forces of the burst are internal, so by @der:cm-motion the centre of mass goes on along the same parabola and lands at $x = \qty{141}{m}$. Both halves start from the top with no vertical velocity, so they reach the ground at the same time as the centre of mass. The first half lands at $x = \qty{70.6}{m}$, and the centre of mass is midway between the halves, so the second half lands at $2(\qty{141.2}{m}) - \qty{70.6}{m} = \qty{212}{m}$. The momentum gives the same result: at the top the total momentum is $M v_x$, all of it in the second half, of mass $M/2$, which then moves at $2v_x = \qty{40}{m/s}$.
 :::
 
 @fig:shell-bursts shows the paths of the two halves and of their centre of mass.
@@ -101,7 +110,7 @@ The shell of @ex:shell-burst. It bursts at the top into two equal halves. One fa
 The result @der:cm-motion holds for any system of particles, and so for any body, in Newtonian mechanics. Its use needs care in two cases. If the system gains or loses mass, as a rocket does, $M$ is not constant, and the next section shows what to do. And the centre of mass moves as a particle, but the body also turns about it. The chapters on rotation describe that motion.
 
 ::: check chk:centre-of-mass
-1. A mass of $1.0\ \mathrm{kg}$ sits at $x = 0$ and a mass of $4.0\ \mathrm{kg}$ at $x = 5.0\ \mathrm{m}$. Where is their centre of mass?
+1. A mass of $\qty{1.0}{kg}$ sits at $x = 0$ and a mass of $\qty{4.0}{kg}$ at $x = \qty{5.0}{m}$. Where is their centre of mass?
 2. A thin wire is bent into a half circle of radius $R$. Is its centre of mass on the wire? Use @fig:high-jumper-cm and its formula to find it.
 3. A cat falls from a branch and turns its body in the air to land on its feet. Can the turn change the path of the cat's centre of mass?
 :::

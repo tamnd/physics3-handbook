@@ -28,7 +28,7 @@ The law of gravitation for two point masses. The unit vector $\hat{\mathbf{r}}$ 
 
 The constant $G$ is the **gravitational constant**. Its value today is
 $$ G = \const{G} , $$
-from the CODATA adjustment of 2022 [@mohr2025]. Section 11.6 tells how it is measured, and why it is the least well known of the fundamental constants. Check the unit: $Gm_1m_2/r^2$ has the unit $\mathrm{m^3\,kg^{-1}\,s^{-2}} \times \mathrm{kg^2}/\mathrm{m^2} = \mathrm{kg\,m/s^2}$, a newton.
+from the CODATA adjustment of 2022 [@mohr2025]. @sec:cavendish tells how it is measured, and why it is the least well known of the fundamental constants. Check the unit: $Gm_1m_2/r^2$ has the unit $\mathrm{m^3\,kg^{-1}\,s^{-2}} \times \mathrm{kg^2}/\mathrm{m^2} = \mathrm{kg\,m/s^2}$, a newton.
 
 The law holds for point masses. A real body has a size, and each small part of it pulls each part of the other body. @sec:shell-theorem shows that a ball whose density depends only on the distance from its centre pulls a body outside as if all its mass were at the centre. So for the Earth, the Moon and the Sun, $r$ is the distance between the centres.
 
@@ -39,7 +39,7 @@ Two steel balls of $m_1 = \qty{1.00}{kg}$ and $m_2 = \qty{1.00}{kg}$ lie with th
 $$ F = \frac{G m_1 m_2}{r^2} = \qty{6.67e-9}{N} . $$
 The weight of one ball is about \qty{9.8}{N}, more than a thousand million times larger.
 
-*Check.* The force is the weight of a grain of dust of about $\qty{6.8e-10}{kg}$, less than a microgram. You cannot feel it. Cavendish measured forces of this size with the balance of Section 11.6.
+*Check.* The force is the weight of a grain of dust of about $\qty{6.8e-10}{kg}$, less than a microgram. You cannot feel it. Cavendish measured forces of this size with the balance of @sec:cavendish.
 :::
 
 Gravity is the weakest force that you know. It rules the motion of planets and stars for two reasons. Every mass attracts every other mass, so the pulls of all the parts of a large body add up. And large bodies carry almost no net electric charge, so the much stronger electric forces between their parts cancel.
@@ -74,7 +74,7 @@ where $\hat{\mathbf{r}}$ points from the origin to the point. The field points t
 The gravitational field of the Earth. (a) At each point of a grid the arrow points to the centre of the Earth, and its length falls as $1/r^2$. (b) In a box \qty{10}{km} wide at the ground the arrows are almost parallel and of one length: the field is close to uniform. At the sides of the box they lean in by only about $0.05^\circ$.
 :::
 
-A body in free fall has the acceleration $\mathbf{g}$, whatever its mass. At the surface of the Earth the size of the field is $GM_\oplus/R_\oplus^2$. So the measured $g$ and the radius of the Earth give the product $GM_\oplus$ to many digits. To get the mass $M_\oplus$ by itself you need $G$, and that is the experiment of Cavendish in Section 11.6.
+A body in free fall has the acceleration $\mathbf{g}$, whatever its mass. At the surface of the Earth the size of the field is $GM_\oplus/R_\oplus^2$. So the measured $g$ and the radius of the Earth give the product $GM_\oplus$ to many digits. To get the mass $M_\oplus$ by itself you need $G$, and that is the experiment of Cavendish in @sec:cavendish.
 
 The field of many masses is the sum of their fields. Near the Earth and the Moon the two fields point in opposite directions on the line between the bodies, and at one point they cancel. @fig:field-lines-two-bodies shows the field of the pair.
 
@@ -118,7 +118,7 @@ Newton joined the fall of an apple and the orbit of the Moon in one picture. Put
 Newton's cannon on a mountain far higher than any real one, so that the paths are easy to see. The paths are for five launch speeds, in units of the speed $v_\text{c}$ of the circular orbit at the top. At $0.6\,v_\text{c}$ and $0.8\,v_\text{c}$ the ball hits the ground. At $v_\text{c}$ it goes around on a circle. At $1.1\,v_\text{c}$ the path is an ellipse. At $1.5\,v_\text{c}$ the ball escapes.
 :::
 
-For a circular orbit close above the ground, the field $g$ gives the centripetal acceleration: $v^2/R_\oplus = g$. So $v = \sqrt{gR_\oplus}$, about \qty{7.9}{km/s}, and one orbit takes $2\pi R_\oplus/v$, about 84 minutes. Of the paths of @fig:newtons-cannon that do not hit the ground, one is a circle, one is an ellipse and one is a curve that does not close. Chapter 12 derives these shapes from the law of gravitation, and Section 11.4 finds the speed above which the ball does not come back.
+For a circular orbit close above the ground, the field $g$ gives the centripetal acceleration: $v^2/R_\oplus = g$. So $v = \sqrt{gR_\oplus}$, about \qty{7.9}{km/s}, and one orbit takes $2\pi R_\oplus/v$, about 84 minutes. Of the paths of @fig:newtons-cannon that do not hit the ground, one is a circle, one is an ellipse and one is a curve that does not close. Chapter 12 derives these shapes from the law of gravitation, and @sec:gravitational-potential-energy finds the speed above which the ball does not come back.
 
 ::: check chk:law-of-gravitation
 1. You double the mass of each of two bodies and also double the distance between them. How does the force between them change?

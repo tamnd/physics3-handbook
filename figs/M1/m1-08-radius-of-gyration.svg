@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.21pt" height="146.07pt" viewBox="0 0 299.21 146.07">
 <!-- figure m1-08-radius-of-gyration from figs/M1/m1-08-radius-of-gyration.py, function gyr; fig:radius-of-gyration -->
-<metadata id="m3-figure">{"name": "m1-08-radius-of-gyration", "source": "figs/M1/m1-08-radius-of-gyration.py", "function": "gyr", "labels": ["fig:radius-of-gyration"], "sha256": "814880dfa90074e55e7ebeba1ee0efc1870727da1163e0ff5774d1502ac3ea33", "alt": "(a) A disc of radius R and, inside the same outline, a dashed thin ring of radius k, about 0.71 R, with the same mass and the same moment of inertia. (b) Bars of k over R for five bodies: thin ring 1, thin spherical shell 0.82, disc 0.71, uniform ball 0.63, Earth 0.58. The Earth is the lowest, because its mass is concentrated toward its centre."}</metadata>
+<metadata id="m3-figure">{"name": "m1-08-radius-of-gyration", "source": "figs/M1/m1-08-radius-of-gyration.py", "function": "gyr", "labels": ["fig:radius-of-gyration"], "sha256": "bcfe187558a710f34c96d41bbdf38284d9f7ff051a168eb8c100c8eaea3611e3", "alt": "(a) A disc of radius R and, inside the same outline, a dashed thin ring of radius k, about 0.71 R, with the same mass and the same moment of inertia. (b) Bars of k over R for five bodies: thin ring 1, thin spherical shell 0.82, disc 0.71, uniform ball 0.63, Earth 0.58. The Earth is the lowest, because its mass is concentrated toward its centre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

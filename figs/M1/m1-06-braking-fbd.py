@@ -28,5 +28,5 @@ def brake(c):
     dot(c, o)
     force(c, o, (0, 1.0), r"\mathbf{F}_N", pos="above")
     force(c, o, (0, -1.0), r"\mathbf{F}_g", pos="below")
-    force(c, o, (-0.7, 0), r"\mathbf{f}", pos="left")
+    force(c, o, (-0.7, 0), r"\mathbf{F}_f", pos="left")
     c.text((5.7, 2.0), "(b)", pos="right")

@@ -1,7 +1,7 @@
 title: Universal gravitation
 budget: 34
-concepts: [moon-test, universal-gravitation, gravitational-constant, gravitational-field, equivalence-of-masses, shell-theorem]
-figures: [m1-11-opening-moon-falls, m1-11-predict-tunnel, m1-11-moon-test-numbers, m1-11-inverse-square-check, m1-11-force-pair-gravity, m1-11-superposition-three-masses, m1-11-field-arrows-earth, m1-11-field-lines-two-bodies, m1-11-equivalence-teaser, m1-11-newtons-cannon, m1-11-shell-ring-slicing, m1-11-shell-field-vs-r, m1-11-inside-shell-cones, m1-11-field-inside-earth, m1-11-tunnel-through-earth]
+concepts: [moon-test, universal-gravitation, gravitational-constant, gravitational-field, equivalence-of-masses, shell-theorem, gravitational-potential-energy, gravitational-potential, escape-speed, torsion-balance]
+figures: [m1-11-opening-moon-falls, m1-11-predict-tunnel, m1-11-moon-test-numbers, m1-11-inverse-square-check, m1-11-force-pair-gravity, m1-11-superposition-three-masses, m1-11-field-arrows-earth, m1-11-field-lines-two-bodies, m1-11-equivalence-teaser, m1-11-newtons-cannon, m1-11-shell-ring-slicing, m1-11-shell-field-vs-r, m1-11-inside-shell-cones, m1-11-field-inside-earth, m1-11-tunnel-through-earth, m1-11-work-integral-steps, m1-11-u-of-r, m1-11-potential-well-earth, m1-11-escape-speed-bodies, m1-11-g-vs-height, m1-11-g-vs-latitude, m1-11-gravity-anomaly, m1-11-torsion-balance, m1-11-cavendish-29-values, m1-11-pendulum-lab, m1-11-misconception-no-gravity-in-orbit, m1-11-summary-gravitation]
 sims: []
-data: []
-sources: [kleppner2014, morin2008, feynman1963, newton1999, westfall1973, mohr2025, williams2024, horizons2026, touboul2022, dziewonski1981]
+data: [cavendish-1798]
+sources: [kleppner2014, morin2008, feynman1963, newton1999, westfall1973, mohr2025, williams2024, horizons2026, touboul2022, dziewonski1981, cavendish1798, stigler1977, moritz2000, staacks2018, williams2026]

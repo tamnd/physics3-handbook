@@ -1,7 +1,7 @@
 ---
 title: Các đại lượng góc
 source: content/M1-mechanics/08-rotation/01-angular-quantities.md
-source_hash: "2c015e62"
+source_hash: "ff8c6aae"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Cho đến nay ta coi mỗi vật là một chất điểm, hoặc chỉ theo d�
 **Vật rắn** là vật mà khoảng cách giữa hai điểm bất kì của nó không đổi khi vật chuyển động.
 :::
 
-Không có vật thật nào là rắn tuyệt đối. Một bánh xe hơi cong khi chịu tải, và một hộp súp chứa chất lỏng có thể chảy. Nhưng với nhiều vật, sự thay đổi hình dạng quá nhỏ để có ảnh hưởng, và mô hình vật rắn cho kết quả tốt. Trước hết ta nghiên cứu một vật rắn quay quanh một trục cố định, như cánh cửa trên bản lề hay cánh quạt trên trục của nó.
+Không có vật thật nào là rắn tuyệt đối. Một bánh xe hơi cong khi chịu tải, và một lon súp chứa chất lỏng có thể chảy. Nhưng với nhiều vật, sự thay đổi hình dạng quá nhỏ để có ảnh hưởng, và mô hình vật rắn cho kết quả tốt. Trước hết ta nghiên cứu một vật rắn quay quanh một trục cố định, như cánh cửa trên bản lề hay cánh quạt trên trục của nó.
 
 Khi một vật rắn quay quanh một trục cố định, mỗi điểm của nó chuyển động trên một đường tròn quanh trục. Các đường tròn này nằm trong các mặt phẳng vuông góc với trục, và tâm của chúng nằm trên trục. @fig:rigid-body-axis cho thấy một vật phẳng nhìn dọc theo trục quay. Vẽ trên vật một đoạn thẳng từ trục O đến một điểm P. Khi vật quay, đoạn thẳng quay theo. Mọi đoạn thẳng trên vật quay được cùng một góc trong cùng một khoảng thời gian, vì khoảng cách giữa các điểm không đổi. Vì vậy một góc duy nhất mô tả vị trí của cả vật.
 
@@ -28,17 +28,17 @@ Một vật rắn phẳng quay quanh một trục cố định đi qua O, vuông
 
 Radian là đơn vị tự nhiên của góc. Trên đường tròn bán kính $r$, góc ở tâm $\theta$ chắn một cung có độ dài
 $$ s = r\theta . $$ {#eq:arc-length}
-@eq:arc-length là định nghĩa của góc tính bằng radian: $\theta = s/r$. Một radian là góc có cung dài bằng bán kính, khoảng 57,3°, như @fig:radian cho thấy. Một vòng quay đầy đủ có cung $2\pi r$, nên bằng $2\pi$ rad. Radian là tỉ số của hai độ dài, nên nó không có thứ nguyên, và ta có thể bỏ đơn vị "rad" trong một tích. Góc tính bằng độ không tuân theo @eq:arc-length. Mọi công thức của chương này đều cần góc tính bằng radian.
+@eq:arc-length là định nghĩa của góc tính bằng radian: $\theta = s/r$. Một radian là góc có cung dài bằng bán kính, khoảng $\qty{57.3}{°}$, như @fig:radian cho thấy. Một vòng quay đầy đủ có cung $2\pi r$, nên bằng $2\pi$ rad. Radian là tỉ số của hai độ dài, nên nó không có thứ nguyên, và ta có thể bỏ đơn vị "rad" trong một tích. Góc tính bằng độ không tuân theo @eq:arc-length. Mọi công thức của chương này đều cần góc tính bằng radian.
 
 ::: figure fig:radian {fig=m1-08-radian width=0.75}
-(a) Góc ở tâm $\theta$ của đường tròn bán kính $r$ chắn cung $s = r\theta$. (b) Một radian là góc có cung dài bằng bán kính, khoảng 57,3°.
+(a) Góc ở tâm $\theta$ của đường tròn bán kính $r$ chắn cung $s = r\theta$. (b) Một radian là góc có cung dài bằng bán kính, khoảng $\qty{57.3}{°}$.
 :::
 
 ## Vận tốc góc và gia tốc góc
 
 Vật quay, và góc của nó thay đổi theo thời gian. Vận tốc góc là tốc độ biến thiên của góc,
 $$ \omega = \frac{\mathrm{d}\theta}{\mathrm{d}t} , $$ {#eq:angular-velocity}
-tính bằng rad/s. Nó dương khi vật quay ngược chiều kim đồng hồ. Độ lớn $\lvert\omega\rvert$ của nó là tốc độ góc. Các kĩ sư thường cho tốc độ góc bằng số vòng mỗi phút (vòng/phút). Một vòng mỗi phút là $2\pi\,\mathrm{rad}/(60\,\mathrm{s}) = 0{,}105\,\mathrm{rad/s}$.
+tính bằng rad/s. Nó dương khi vật quay ngược chiều kim đồng hồ. Độ lớn $\lvert\omega\rvert$ của nó là tốc độ góc. Các kĩ sư thường cho tốc độ góc bằng số vòng mỗi phút (vòng/phút). Một vòng mỗi phút là $2\pi/\qty{60}{s} = \qty{0.105}{rad/s}$.
 
 ::: definition def:angular-acceleration (Gia tốc góc)
 **Gia tốc góc** của một vật quay quanh một trục cố định là tốc độ biến thiên của vận tốc góc của nó,
@@ -50,21 +50,21 @@ Ba đại lượng $\theta$, $\omega$ và $\alpha$ đóng vai trò của vị tr
 $$ \omega = \omega_0 + \alpha t, \qquad \theta = \theta_0 + \omega_0 t + \tfrac12\alpha t^2, \qquad \omega^2 = \omega_0^2 + 2\alpha(\theta - \theta_0) . $$ {#eq:constant-alpha}
 
 ::: example ex:fan-stops (Một cái quạt dừng lại)
-Một cái quạt quay với tốc độ 1200 vòng/phút. Bạn tắt quạt, và nó dừng lại sau 8,0 s với gia tốc góc không đổi. Tìm $\alpha$, và số vòng quạt quay được trước khi dừng.
+Một cái quạt quay với tốc độ 1200 vòng/phút. Bạn tắt quạt, và nó dừng lại sau $t = \qty{8.0}{s}$ với gia tốc góc không đổi. Tìm $\alpha$, và số vòng quạt quay được trước khi dừng.
 
-*Ước lượng.* 1200 vòng/phút là 20 vòng mỗi giây. Với trung bình 10 vòng mỗi giây trong 8 s, quạt quay được khoảng 80 vòng.
+*Ước lượng.* 1200 vòng/phút là 20 vòng mỗi giây. Với trung bình 10 vòng mỗi giây trong $\qty{8}{s}$, quạt quay được khoảng 80 vòng.
 
-*Lời giải.* Vận tốc góc ban đầu là $\omega_0 = 1200 \times 2\pi\,\mathrm{rad}/(60\,\mathrm{s}) = 125{,}7\,\mathrm{rad/s}$. Quạt dừng lại tại $t = 8{,}0\,\mathrm{s}$, nên @eq:constant-alpha cho
-$$ \alpha = \frac{0 - \omega_0}{t} = -\frac{125.7\,\mathrm{rad/s}}{8.0\,\mathrm{s}} = -15.7\,\mathrm{rad/s^2} . $$
+*Lời giải.* Vận tốc góc ban đầu là $\omega_0 = 1200 \times 2\pi/\qty{60}{s} = \qty{125.7}{rad/s}$. Quạt dừng lại tại $t = \qty{8.0}{s}$, nên @eq:constant-alpha cho
+$$ \alpha = \frac{0 - \omega_0}{t} = -\frac{\qty{125.7}{rad/s}}{\qty{8.0}{s}} = \qty{-15.7}{rad/s^2} . $$
 Góc quay được trong thời gian đó là
-$$ \theta - \theta_0 = \omega_0 t + \tfrac12\alpha t^2 = (1005.3 - 502.7)\,\mathrm{rad} = 502.7\,\mathrm{rad} , $$
+$$ \theta - \theta_0 = \omega_0 t + \tfrac12\alpha t^2 = \qty{1005.31}{rad} - \qty{502.65}{rad} = \qty{502.7}{rad} , $$
 tức là $502{,}7/(2\pi) = 80{,}0$ vòng. @fig:angular-kinematics-graphs cho thấy $\alpha$, $\omega$ và $\theta$ theo thời gian.
 
-*Kiểm tra.* Góc quay bằng vận tốc góc trung bình nhân với thời gian, $\tfrac12 \times 125{,}7 \times 8{,}0 \approx 503$ rad, giống như một chiếc xe phanh với gia tốc không đổi. Dấu của $\alpha$ ngược với dấu của $\omega$, nên quạt quay chậm dần.
+*Kiểm tra.* Góc quay bằng vận tốc góc trung bình nhân với thời gian, $\tfrac12 \times \qty{125.7}{rad/s} \times \qty{8.0}{s} \approx \qty{503}{rad}$, giống như một chiếc xe phanh với gia tốc không đổi. Dấu của $\alpha$ ngược với dấu của $\omega$, nên quạt quay chậm dần.
 :::
 
 ::: figure fig:angular-kinematics-graphs {fig=m1-08-angular-kinematics-graphs width=1}
-Cái quạt của @ex:fan-stops. (a) Gia tốc góc bằng $-15{,}7\,\mathrm{rad/s^2}$ cho đến khi quạt dừng tại 8 s. (b) Vận tốc góc giảm theo đường thẳng từ 125,7 rad/s về không. (c) Góc tăng theo đường parabol và dừng ở 502,7 rad, tức 80 vòng.
+Cái quạt của @ex:fan-stops. (a) Gia tốc góc bằng $\qty{-15.7}{rad/s^2}$ cho đến khi quạt dừng tại $\qty{8}{s}$. (b) Vận tốc góc giảm theo đường thẳng từ $\qty{125.7}{rad/s}$ về không. (c) Góc tăng theo đường parabol và dừng ở $\qty{502.7}{rad}$, tức 80 vòng.
 :::
 
 ## Tốc độ và gia tốc của một điểm
@@ -92,9 +92,9 @@ Một điểm P trên vành của một bánh xe quay ngược chiều kim đồ
 :::
 
 ::: example ex:fan-tip (Đầu cánh quạt)
-Đầu các cánh của cái quạt trong @ex:fan-stops ở cách trục $r = 0{,}15\,\mathrm{m}$. Tại thời điểm bạn tắt quạt, tìm tốc độ của một đầu cánh và hai phần gia tốc của nó.
+Đầu các cánh của cái quạt trong @ex:fan-stops ở cách trục $r = \qty{0.15}{m}$. Tại thời điểm bạn tắt quạt, tìm tốc độ của một đầu cánh và hai phần gia tốc của nó.
 
-*Lời giải.* Theo @eq:v-omega-r, $v = \omega_0 r = 125{,}7 \times 0{,}15\,\mathrm{m/s} = 18{,}8\,\mathrm{m/s}$, khoảng 68 km/h. Phần hướng vào trục là $a_\perp = \omega_0^2 r = 125{,}7^2 \times 0{,}15\,\mathrm{m/s^2} = 2370\,\mathrm{m/s^2}$, khoảng $240\,g$. Phần dọc theo đường tròn là $a_\parallel = \alpha r = -15{,}7 \times 0{,}15\,\mathrm{m/s^2} = -2{,}36\,\mathrm{m/s^2}$.
+*Lời giải.* Theo @eq:v-omega-r, $v = \omega_0 r = \qty{125.66}{rad/s} \times \qty{0.15}{m} = \qty{18.85}{m/s}$, khoảng $\qty{68}{km/h}$. Phần hướng vào trục là $a_\perp = \omega_0^2 r = (\qty{125.7}{rad/s})^2 \times \qty{0.15}{m} = \qty{2370}{m/s^2}$, khoảng $240\,g$. Phần dọc theo đường tròn là $a_\parallel = \alpha r = \qty{-15.7}{rad/s^2} \times \qty{0.15}{m} = \qty{-2.36}{m/s^2}$.
 
 *Kiểm tra.* Phần hướng vào trục lớn gấp 1000 lần phần dọc theo đường tròn. Vật liệu của cánh quạt phải kéo mỗi đầu cánh về phía trục với một lực bằng khoảng $240$ lần trọng lượng của nó. Một cái quạt bị vỡ sẽ ném các mảnh đi theo tiếp tuyến, với tốc độ $v$.
 :::
@@ -110,9 +110,9 @@ Chiều của vận tốc góc. (a) Nhìn từ trên xuống, đĩa quay ngượ
 Với vectơ này, vận tốc của một điểm ở vị trí $\mathbf{r}$ tính từ một điểm trên trục là $\mathbf{v} = \boldsymbol{\omega}\times\mathbf{r}$. Độ lớn của nó là $\omega r\sin\phi$, trong đó $r\sin\phi$ là khoảng cách từ điểm đó đến trục, nên kết quả khớp với @eq:v-omega-r. Với một trục cố định, gia tốc góc $\boldsymbol{\alpha} = \mathrm{d}\boldsymbol{\omega}/\mathrm{d}t$ cũng hướng dọc theo trục: hướng lên khi vật quay nhanh dần theo chiều của @fig:right-hand-rule (a), và hướng xuống khi vật quay chậm dần. Chương 9 dùng các vectơ này khi bản thân trục quay.
 
 ::: check chk:angular-quantities
-1. Một bánh xe quay được 3,0 vòng. Góc quay tính bằng radian là bao nhiêu? Một điểm trên vành của nó cách trục 0,30 m. Điểm đó đi được bao xa?
+1. Một bánh xe quay được 3,0 vòng. Góc quay tính bằng radian là bao nhiêu? Một điểm trên vành của nó cách trục $\qty{0.30}{m}$. Điểm đó đi được bao xa?
 2. Một mũi khoan quay với tốc độ 3000 vòng/phút. Vận tốc góc của nó tính bằng rad/s là bao nhiêu?
-3. Hai điểm của một đĩa cách trục 5 cm và 10 cm. So sánh vận tốc góc, tốc độ và gia tốc hướng vào trục của chúng.
+3. Hai điểm của một đĩa cách trục $\qty{5}{cm}$ và $\qty{10}{cm}$. So sánh vận tốc góc, tốc độ và gia tốc hướng vào trục của chúng.
 4. Một bánh xe quay với vận tốc góc không đổi. Một điểm trên vành của nó có gia tốc không? Theo hướng nào?
 5. Nhìn từ trên xuống, một vòng quay ngựa gỗ quay cùng chiều kim đồng hồ. $\boldsymbol{\omega}$ hướng theo chiều nào?
 :::

@@ -61,7 +61,7 @@ def vt_mass(a, b):
 
     g = Frame(b, (0.4, 5.6), (-3, 3), (0, 0, 4.8, 4.8))
     g.axes(xlabel="n", ylabel="\\text{residual}\\,(\\%)", xticks=[1, 2, 3, 4, 5], yticks=[-3, -2, -1, 0, 1, 2, 3],
-           yticklabels=["-3", "", "-1", "0", "1", "", "3"], xat=-3)
+           yticklabels=["-3", "-2", "-1", "0", "1", "2", "3"], xat=-3)
     b.segment(g(0.4, 0), g(5.6, 0), color="series1", width=style.CURVE)
     for n, (r, d) in enumerate(zip(RES, DRES), start=1):
         g.errbar(n, r, sy=d)

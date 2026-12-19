@@ -1,7 +1,7 @@
 ---
 title: Mômen quán tính
 source: content/M1-mechanics/08-rotation/02-moment-of-inertia.md
-source_hash: "4bda7c26"
+source_hash: "fdc99a98"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -37,14 +37,14 @@ Một vành mỏng và một đĩa có cùng khối lượng $M$ và bán kính 
 :::
 
 ::: example ex:bicycle-rim (Năng lượng của một bánh xe đạp)
-Một chiếc xe đạp được dựng ngược, và bánh trước của nó quay tự do. Vành và lốp có khối lượng 0,90 kg ở bán kính 0,33 m. Moay ơ và nan hoa nhẹ, nên ta bỏ qua chúng. Một điểm của lốp chuyển động với tốc độ 10 m/s. Tìm động năng quay của bánh xe.
+Một chiếc xe đạp được dựng ngược, và bánh trước của nó quay tự do. Vành và lốp có khối lượng $M = \qty{0.90}{kg}$ ở bán kính $R = \qty{0.33}{m}$. Moay ơ và nan hoa nhẹ, nên ta bỏ qua chúng. Một điểm của lốp chuyển động với tốc độ $v = \qty{10}{m/s}$. Tìm động năng quay của bánh xe.
 
-*Lời giải.* Coi vành và lốp là một vành mỏng: toàn bộ khối lượng ở khoảng cách $R = 0{,}33\,\mathrm{m}$ đến trục.
+*Lời giải.* Coi vành và lốp là một vành mỏng: toàn bộ khối lượng ở khoảng cách $R = \qty{0.33}{m}$ đến trục.
 
-Mômen quán tính là $I = MR^2 = 0{,}90 \times 0{,}33^2\,\mathrm{kg\,m^2} = 0{,}098\,\mathrm{kg\,m^2}$. Vận tốc góc là $\omega = v/R = (10/0{,}33)\,\mathrm{rad/s} = 30\,\mathrm{rad/s}$, khoảng 290 vòng mỗi phút. Khi đó
-$$ K = \tfrac12 I\omega^2 = \tfrac12 \times 0.098 \times 30.3^2\,\mathrm{J} = 45\,\mathrm{J} . $$
+Mômen quán tính là $I = MR^2 = \qty{0.90}{kg} \times (\qty{0.33}{m})^2 = \qty{0.098}{kg m^2}$. Vận tốc góc là $\omega = v/R = \qty{10}{m/s}/\qty{0.33}{m} = \qty{30}{rad/s}$, khoảng 290 vòng mỗi phút. Khi đó
+$$ K = \tfrac12 I\omega^2 = \tfrac12 \times \qty{0.098}{kg m^2} \times (\qty{30.3}{rad/s})^2 = \qty{45}{J} . $$
 
-*Kiểm tra.* Với một vành mỏng, $\tfrac12 I\omega^2 = \tfrac12 MR^2\omega^2 = \tfrac12 Mv^2$, vì mọi phần chuyển động với cùng tốc độ $v$. Vậy $K = \tfrac12 \times 0{,}90 \times 10^2\,\mathrm{J} = 45\,\mathrm{J}$, cùng kết quả. Các nan hoa nhẹ làm $I$ tăng thêm một chút, nhưng ít hơn khối lượng của chúng gợi ý, vì phần lớn khối lượng của nan hoa ở gần trục.
+*Kiểm tra.* Với một vành mỏng, $\tfrac12 I\omega^2 = \tfrac12 MR^2\omega^2 = \tfrac12 Mv^2$, vì mọi phần chuyển động với cùng tốc độ $v$. Vậy $K = \tfrac12 \times \qty{0.90}{kg} \times (\qty{10}{m/s})^2 = \qty{45}{J}$, cùng kết quả. Các nan hoa nhẹ làm $I$ tăng thêm một chút, nhưng ít hơn khối lượng của chúng gợi ý, vì phần lớn khối lượng của nan hoa ở gần trục.
 :::
 
 ## Từ tổng đến tích phân
@@ -92,6 +92,10 @@ Thay $\rho_m$ vào:
 $$ I = \frac{8\pi}{15}\,\frac{3M}{4\pi R^3}\,R^5 = \frac25 MR^2 . $$ {#eq:i-ball}
 :::
 
+::: lean der:ball-inertia
+Lean kiểm tra kết quả này bằng một tích phân trên quả cầu trong ba chiều, không dùng các lớp vỏ. Quả cầu là tập các điểm cách tâm không quá $R$, và khối lượng riêng của nó là $M/V$, trong đó $V$ là thể tích của nó. Với $R > 0$, Lean chứng minh rằng $(M/V)\int (x^2 + y^2)\,\mathrm{d}V = \tfrac25MR^2$ đối với trục $z$. Chứng minh dùng tính đối xứng của quả cầu: các tích phân của $x^2$, $y^2$ và $z^2$ bằng nhau, và tổng của chúng là tích phân của $r^2$, bằng $\tfrac35R^2V$. Lean tính tích phân cuối này bằng một định lí của Mathlib về tích phân của một hàm của khoảng cách tới tâm.
+:::
+
 Quả cầu đặc có $I$ nhỏ hơn vỏ cầu cùng khối lượng và bán kính, vì phần lớn khối lượng của nó ở gần tâm. @fig:i-table-shapes tập hợp các kết quả của mục này, cùng một số kết quả của mục sau và của các bài tập. Trong mỗi trường hợp, $I$ bằng khối lượng nhân với bình phương một độ dài nhân với một hệ số thuần túy. Hệ số này cho biết khối lượng phân bố quanh trục như thế nào.
 
 ::: figure fig:i-table-shapes {fig=m1-08-i-table-shapes width=1.0}
@@ -116,9 +120,9 @@ Với một đĩa, $k = \sqrt{1/2}\,R = 0{,}71R$: một vành bán kính $0{,}71
 Trái Đất là một phép thử tốt. Nếu Trái Đất có cùng khối lượng riêng ở mọi nơi, mômen quán tính đối với trục của nó sẽ là $0{,}4MR^2$. Nhưng lõi sắt đặc hơn nhiều so với đá của lớp phủ. Mô hình PREM về cấu trúc bên trong Trái Đất [@dziewonski1981] cho khối lượng riêng ở mỗi độ sâu. Tích phân của @der:ball-inertia với khối lượng riêng này cho $I = 0{,}331MR^2$, tức $k = 0{,}575R$. Các nhà thiên văn tìm được giá trị gần như vậy từ độ dẹt của Trái Đất và sự tuế sai chậm của trục quay, một chủ đề của Chương 9. Vậy mômen quán tính cho ta biết về bên trong Trái Đất, nơi không ai có thể đến.
 
 ::: check chk:moment-of-inertia
-1. Hai quả cầu nhỏ, mỗi quả 0,50 kg, gắn ở hai đầu một thanh nhẹ dài 0,60 m. Tìm $I$ đối với trục đi qua tâm của thanh và vuông góc với thanh.
-2. Một đĩa 2,0 kg bán kính 0,10 m quay với vận tốc góc 100 rad/s. Động năng quay của nó là bao nhiêu?
+1. Hai quả cầu nhỏ, mỗi quả $\qty{0.50}{kg}$, gắn ở hai đầu một thanh nhẹ dài $\qty{0.60}{m}$. Tìm $I$ đối với trục đi qua tâm của thanh và vuông góc với thanh.
+2. Một đĩa $\qty{2.0}{kg}$ bán kính $\qty{0.10}{m}$ quay với vận tốc góc $\qty{100}{rad/s}$. Động năng quay của nó là bao nhiêu?
 3. Một vành và một đĩa có cùng khối lượng và bán kính, và quay với cùng vận tốc góc. Vật nào có động năng lớn hơn, và lớn hơn bao nhiêu lần?
-4. Tìm $I$ và bán kính quán tính của một quả cầu đồng chất 5,0 kg bán kính 0,10 m đối với một đường kính.
+4. Tìm $I$ và bán kính quán tính của một quả cầu đồng chất $\qty{5.0}{kg}$ bán kính $\qty{0.10}{m}$ đối với một đường kính.
 5. Một quả cầu rỗng và một quả cầu đặc có cùng khối lượng và cùng bán kính. Quả nào có mômen quán tính đối với một đường kính lớn hơn, và vì sao?
 :::

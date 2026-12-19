@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/M1-mechanics/11-gravitation/solutions.md
-source_hash: "65a7d281"
+source_hash: "38d3b9d4"
 translator: agent:m1ch11
 reviewed_by: ""
 ---
@@ -34,6 +34,27 @@ reviewed_by: ""
 2. Tại $R/2$, trường bằng $g_\text{s}/2$, theo @eq:field-uniform-ball. Tại $2R$, nó bằng $g_\text{s}/4$, theo định luật nghịch đảo bình phương.
 3. Như nhau. Chu kì là $T = 2\pi\sqrt{R/g_\text{s}}$, và với một quả cầu đồng nhất $g_\text{s} = \tfrac43\pi G\rho R$. Vậy $T = 2\pi/\sqrt{\tfrac43\pi G\rho}$, chỉ phụ thuộc vào khối lượng riêng.
 4. Phần lớn khối lượng của Trái Đất nằm trong lõi có khối lượng riêng lớn của nó. Khi ta đi xuống qua lớp phủ, khối lượng $m(r)$ nằm trong bán kính của ta chỉ giảm một chút, còn $r^2$ giảm nhanh hơn, nên $Gm(r)/r^2$ tăng. Trong một quả cầu đồng nhất, $m(r)$ giảm theo $r^3$, nhanh hơn $r^2$.
+:::
+
+::: answer chk:gravitational-potential-energy
+1. Với tốc độ vũ trụ cấp II, \qty{11.2}{km/s}. Năng lượng bằng không ở rất xa, nên tại bề mặt $\tfrac12 v^2 = GM_\oplus/R_\oplus$, chính là @eq:escape-speed.
+2. Không. Động năng $\tfrac12 mv^2$ không bao giờ âm. Chỉ $U$ là âm, vì mốc không của nó ở vô cực, và năng lượng toàn phần của một vệ tinh liên kết cũng âm.
+3. $g_r = -\mathrm{d}\Phi/\mathrm{d}r = -\frac{GM}{2R^3}\cdot 2r = -GMr/R^3$. Dấu trừ cho biết trường hướng về tâm, và độ lớn của nó là $GMr/R^3$.
+4. Lớn gấp đôi. $M = \tfrac43\pi R^3\rho$, nên $v_\text{esc} = \sqrt{2GM/R} = R\sqrt{\tfrac83\pi G\rho}$, tăng tỉ lệ với $R$ khi $\rho$ không đổi.
+:::
+
+::: answer chk:g-on-the-earth
+1. Nó giảm $100 \times \qty{3.086e-6}{m/s^2} = \qty{3.1e-4}{m/s^2}$, khoảng 0,003 phần trăm.
+2. Một vật đứng yên trên mặt đất ở xích đạo chuyển động trên một đường tròn bán kính $R$ quanh trục. Một phần lực hút của trọng lực phải tạo cho nó gia tốc hướng tâm. Ở cực, vật nằm trên trục, và nó không chuyển động trên một đường tròn.
+3. Số chỉ ở cực lớn hơn, theo tỉ lệ $0{,}052/9{,}780$, khoảng 0,5 phần trăm.
+4. Âm. Hang chứa ít khối lượng hơn lớp đá lẽ ra lấp đầy nó, nên khối lượng dư $\Delta M$ của nó âm.
+:::
+
+::: answer chk:cavendish
+1. Theo @eq:torsion-period, chu kì của cân thứ hai ngắn bằng một nửa. Theo $\kappa\theta = GMmL/r^2$, độ lệch của nó nhỏ bằng một phần tư.
+2. Cả mômen lực của trọng lực và mômen quán tính của thanh đều tỉ lệ với $m$. Mômen lực cho góc lệch, và mômen quán tính cho hằng số xoắn từ chu kì, nên $m$ triệt tiêu.
+3. Bên trong Trái Đất phải có khối lượng riêng lớn hơn ở bề mặt của nó. Khối lượng của nó tập trung về phía tâm, trong lõi có khối lượng riêng lớn của @fig:field-inside-earth.
+4. Chỉ $M_\oplus$. Giá trị đo được của $g$ và giá trị của $GM_\oplus$ không phụ thuộc vào giá trị $G$ mà ta dùng. Khối lượng $M_\oplus = GM_\oplus/G$ sẽ nhỏ hơn 1 phần trăm.
 :::
 
 ## Bài tập
@@ -146,4 +167,92 @@ Tại $r = R$, $M = 4\pi\rho_0R^3(1/3 - 1/4) = \pi\rho_0R^3/3$.
 
 ::: hint exr:water-tunnel
 (a) Dọc theo đường hầm, trường hướng về tâm từ cả hai phía. (b) Trong một chất lưu đứng yên, áp suất thay đổi dọc theo đường hầm theo $\mathrm{d}p/\mathrm{d}x = \rho_\text{w} g_x$. Ở đây $g_x = -g_\text{s}x/R_\oplus$ là thành phần của trường dọc theo đường hầm, và $\rho_\text{w}$ là khối lượng riêng của nước. Lấy tích phân từ mặt thoáng $x = h$, nơi $p = 0$, đến tâm. Bạn sẽ tìm được $p(0) = \rho_\text{w} g_\text{s} h^2/2R_\oplus$. (c) Khoảng $3 \times 10^{10}\ \mathrm{Pa}$, nếu nước không bị nén. Giả thiết đó có hợp lí không?
+:::
+
+::: answer exr:asteroid-escape
+(a) \qty{5.3}{m/s}. (b) \qty{3.1}{m/s}. (c) Không.
+:::
+
+::: solution exr:asteroid-escape
+(a) Khối lượng là $M = \tfrac43\pi R^3\rho = \qty{1.05e15}{kg}$, với $R = \qty{5.0e3}{m}$ và $\rho = \qty{2000}{kg/m^3}$. Khi đó $v_\text{esc} = \sqrt{2GM/R} = \qty{5.3}{m/s}$.
+
+(b) Một cú nhảy lên độ cao $h = \qty{0.5}{m}$ cần $v = \sqrt{2gh} = \qty{3.1}{m/s}$.
+
+(c) Trên tiểu hành tinh, đôi chân cho bạn gần như cùng tốc độ đó, \qty{3.1}{m/s}, nhỏ hơn tốc độ thoát. Theo năng lượng, bạn sẽ lên đến độ cao $Rv^2/(v_\text{esc}^2 - v^2)$, khoảng \qty{2.7}{km}, rồi rơi trở lại sau một thời gian dài. Một vật nhỏ bằng một nửa, với cùng khối lượng riêng, sẽ cho phép bạn nhảy thoát ra.
+:::
+
+::: answer exr:mgh-first-term
+(b) Số hạng thứ hai là $-mg_\text{s}h^2/R$. (c) Cho tới khoảng \qty{64}{km}.
+:::
+
+::: solution exr:mgh-first-term
+(a) $\Delta U = GMm/R - GMm/(R + h) = GMm\,h/(R(R + h))$. Với $g_\text{s} = GM/R^2$, biểu thức này là $mg_\text{s}h\,R/(R + h) = mg_\text{s}h/(1 + h/R)$.
+
+(b) Với $h < R$, $1/(1 + h/R) = 1 - h/R + h^2/R^2 - \cdots$. Vậy $\Delta U = mg_\text{s}h - mg_\text{s}h^2/R + \cdots$. Số hạng đầu tiên là thế năng của Chương 6. Số hạng thứ hai là phần hiệu chỉnh.
+
+(c) Sai số tương đối của $mg_\text{s}h$ vào khoảng $h/R$. Nó bằng 1 phần trăm tại $h = 0{,}01R_\oplus$, khoảng \qty{64}{km}.
+:::
+
+::: answer exr:potential-inside-ball
+(b) $v = \sqrt{3GM/R} = \sqrt{3/2}\,v_\text{esc}$, khoảng \qty{13.7}{km/s} với Trái Đất.
+:::
+
+::: hint exr:potential-inside-ball
+(a) Bên trong quả cầu, $\mathrm{d}\Phi/\mathrm{d}r = +GMr/R^3$, theo @eq:field-from-potential và @eq:field-uniform-ball. Lấy tích phân từ $r$ đến $R$, và dùng $\Phi(R) = -GM/R$ để thế liên tục tại bề mặt. (b) Quả bóng phải đến vô cực với $E \ge 0$, nên $\tfrac12 v^2 \ge -\Phi(0)$. Bạn sẽ tìm được $\Phi(0) = -\tfrac32 GM/R$, và một tốc độ bằng $\sqrt{3/2} = 1{,}22$ lần tốc độ thoát từ bề mặt.
+:::
+
+::: answer exr:plane-weight
+(a) Khoảng \qty{2.2}{N}. (b) Khoảng \qty{0.22}{kg}. (c) Về nguyên tắc là có, nhưng chuyển động của máy bay trong không khí làm số chỉ thay đổi nhiều hơn rất nhiều.
+:::
+
+::: solution exr:plane-weight
+(a) Theo @eq:g-height-linear, trường tại $h = \qty{1.0e4}{m}$ nhỏ hơn một tỉ lệ $2h/R_\oplus = 0{,}0031$. Trọng lượng trên mặt đất là $mg = \qty{70}{kg} \times \const{g} = \qty{687}{N}$, nên trọng lượng trong máy bay nhỏ hơn $0{,}0031 \times 687\ \mathrm{N} = \qty{2.2}{N}$.
+
+(b) Cân chỉ lực chia cho $g$ chuẩn, nên số chỉ giảm $0{,}0031 \times 70\ \mathrm{kg} = \qty{0.22}{kg}$.
+
+(c) Độ thay đổi bằng hai vạch chia của cân, nên một cái cân đặt trên sàn máy bay khi không khí lặng có thể cho thấy nó. Trong một chuyến bay thật, mỗi cú xóc nhỏ của không khí làm số chỉ thay đổi nhiều hơn thế. Lí do là khi máy bay có gia tốc lên hay xuống, cân đo lực của sàn chứ không đo trọng lượng (Chương 4, trọng lượng biểu kiến).
+:::
+
+::: answer exr:pendulum-clock
+(a) Hà Nội \qty{9.787}{m/s^2}, Oslo \qty{9.819}{m/s^2}. (b) Nó chạy nhanh khoảng \qty{142}{s} mỗi ngày. (c) Dài hơn 0,33 phần trăm.
+:::
+
+::: solution exr:pendulum-clock
+(a) Tại $21{,}0^\circ$, $\sin^2\lambda = 0{,}1284$ và $\sin^2 2\lambda = 0{,}448$, nên $g = \qty{9.787}{m/s^2}$. Tại $59{,}9^\circ$, $\sin^2\lambda = 0{,}7487$ và $\sin^2 2\lambda = 0{,}752$, nên $g = \qty{9.819}{m/s^2}$.
+
+(b) Ở Oslo, $g$ lớn hơn một tỉ lệ $0{,}032/9{,}787 = 0{,}0033$. Chu kì của con lắc là $T = 2\pi\sqrt{L/g}$, nên nó ngắn hơn một nửa tỉ lệ đó, 0,0016. Đồng hồ đếm số dao động, nên nó chạy nhanh. Trong một ngày, nó nhanh thêm $0{,}0016 \times \qty{86400}{s}$, khoảng \qty{142}{s}.
+
+(c) Chu kì giữ nguyên nếu $L/g$ giữ nguyên, nên con lắc phải dài hơn cùng tỉ lệ như $g$, 0,33 phần trăm. Với một con lắc dài khoảng \qty{1}{m}, đó là khoảng \qty{3}{mm}.
+:::
+
+::: answer exr:mountain-plumb
+Khoảng 16 giây cung.
+:::
+
+::: solution exr:mountain-plumb
+Khối lượng của khối cầu là $M = \tfrac43\pi R^3\rho$, khoảng $\tfrac43\pi\times 10^9 \times 2700\ \mathrm{kg} \approx 1{,}1 \times 10^{13}\ \mathrm{kg}$. Ở khoảng cách \qty{1}{km}, trường của nó là $GM/d^2 \approx 7{,}5 \times 10^{-4}\ \mathrm{m/s^2}$, theo phương ngang. Dây dọi treo theo hướng của tổng trường này và $g$, nên nó lệch một góc $\qty{7.5e-4}{m/s^2}/\const{g} \approx \qty{7.7e-5}{rad}$, khoảng 16 giây cung. Mô hình quả cầu khá thô: một ngọn đồi thật thì rộng và thấp, và phần lớn khối lượng của nó ở xa hơn, nên góc thật nhỏ hơn. Tỉ số giữa lực hút của ngọn đồi và lực hút của Trái Đất cho tỉ số giữa khối lượng riêng của ngọn đồi và khối lượng riêng trung bình của Trái Đất. Vậy một phép đo như vậy cân được Trái Đất, như cân xoắn của Cavendish.
+:::
+
+::: answer exr:cavendish-wires
+(a) Sáu giá trị đầu: 5,31, $u = 0{,}12$. 23 giá trị cuối: 5,48, $u = 0{,}040$. (b) Không: hiệu 0,17 bằng 1,4 lần độ bất định 0,13 của nó.
+:::
+
+::: solution exr:cavendish-wires
+(a) Sáu giá trị đầu có giá trị trung bình 5,312 và độ lệch chuẩn 0,293, nên $u_1 = 0{,}293/\sqrt6 = 0{,}12$. 23 giá trị cuối có giá trị trung bình 5,483 và độ lệch chuẩn 0,190, nên $u_2 = 0{,}190/\sqrt{23} = 0{,}040$.
+
+(b) Hiệu là $5{,}483 - 5{,}312 = 0{,}17$, với độ bất định $\sqrt{u_1^2 + u_2^2} = 0{,}13$. Nó bằng 1,4 lần độ bất định của nó, nhỏ hơn hai lần. Số liệu không cho thấy sợi dây thứ nhất cho các giá trị khác.
+
+(c) Cả 29 giá trị: không có gì trong số liệu cho thấy sáu giá trị đầu sai, và nhiều giá trị hơn cho $u$ nhỏ hơn; giá trị trung bình là 5,448(41). 23 giá trị cuối: dụng cụ đã thay đổi, và sáu giá trị đầu có thể chứa một sai số chưa biết của sợi dây thứ nhất; giá trị trung bình là 5,483(40). Cả hai lựa chọn đều bảo vệ được, nếu bạn nêu lựa chọn trước khi xem kết quả. Giá trị ngày nay, 5,513, nằm trong phạm vi một độ bất định của giá trị trung bình của 23 giá trị cuối, và cách giá trị trung bình của cả 29 giá trị 1,6 lần độ bất định.
+:::
+
+::: answer exr:lab-g-result
+(a) $g = \qty{9.786(10)}{m/s^2}$. (b) Trọng lực chuẩn là \qty{9.787}{m/s^2}; hai giá trị phù hợp trong phạm vi 0,1 lần độ bất định. (c) Nó làm $g$ nhỏ đi nhiều nhất 0,1 phần trăm, khoảng một lần độ bất định.
+:::
+
+::: solution exr:lab-g-result
+(a) Theo @eq:phone-pendulum-line, hệ số góc là $b = 4\pi^2/g$, nên $g = 4\pi^2/b = \qty{9.786}{m/s^2}$. Độ bất định tương đối của $g$ bằng của $b$, $0{,}004/4{,}034 = 0{,}10$ phần trăm, nên $u = \qty{0.010}{m/s^2}$.
+
+(b) Tại $21{,}0^\circ$, @eq:normal-gravity cho \qty{9.7870}{m/s^2} ở mực nước biển. Độ cao \qty{15}{m} làm giảm $15 \times \qty{3.086e-6}{m/s^2} = \qty{0.00005}{m/s^2}$, nên trọng lực chuẩn là \qty{9.787}{m/s^2}. Hiệu là \qty{0.001}{m/s^2}, bằng một phần mười của $u$. Bài thí nghiệm phù hợp với công thức.
+
+(c) Với biên độ $\theta_0 = 5^\circ = 0{,}087$ rad, chu kì dài hơn $\theta_0^2/16 = 0{,}05$ phần trăm, và $T^2$ lớn hơn 0,1 phần trăm. Vậy $g$ của bài thí nghiệm nhỏ hơn giá trị thật nhiều nhất 0,1 phần trăm, tức \qty{0.009}{m/s^2}. Biên độ giảm dần trong 20 dao động, nên ảnh hưởng thật nhỏ hơn. Nó gần bằng độ bất định ở câu (a), nên một bạn đọc cẩn thận sẽ cho con lắc bắt đầu dao động với biên độ nhỏ hơn, hoặc hiệu chỉnh cho nó.
 :::

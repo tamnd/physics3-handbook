@@ -1,7 +1,7 @@
 ---
 title: Các định lí về trục quay
 source: content/M1-mechanics/08-rotation/03-axis-theorems.md
-source_hash: "4baf9076"
+source_hash: "ad41d354"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -25,6 +25,10 @@ $$ I = \int r^2\,\mathrm{d}m = \int r'^2\,\mathrm{d}m - 2\,\mathbf{d}\cdot\int\m
 Tích phân thứ nhất là $I_\mathrm{cm}$, và tích phân cuối là $M$. Tích phân ở giữa bằng $M$ nhân với vị trí của khối tâm tính từ C, và vị trí này bằng không. Vậy $I = I_\mathrm{cm} + Md^2$.
 :::
 
+::: lean der:parallel-axis
+Lean kiểm tra phép suy luận này cho một tập hữu hạn các chất điểm $m_i$ tại các vị trí $\mathbf{r}_i$, với tổng khối lượng $M \neq 0$. Một ánh xạ tuyến tính $P$ đưa mỗi độ dời về phần vuông góc với trục của nó. Vậy khoảng cách từ chất điểm $i$ tới trục đi qua điểm $\mathbf{a}$ là $\lVert P(\mathbf{r}_i - \mathbf{a})\rVert$, và $I = \sum_i m_i \lVert P(\mathbf{r}_i - \mathbf{a})\rVert^2$. Lean chứng minh rằng $I = I_\mathrm{cm} + Md^2$, trong đó $d = \lVert P(\mathbf{R} - \mathbf{a})\rVert$ và $\mathbf{R}$ là khối tâm của @def:centre-of-mass. Số hạng ở giữa bằng không vì cùng lí do như ở trên: $\sum_i m_i(\mathbf{r}_i - \mathbf{R}) = \mathbf{0}$. Lean cũng đưa ra định lí cho tenxơ quán tính của một vật rắn của Physlib, từ một định lí của Physlib.
+:::
+
 ::: figure fig:parallel-axis-proof {fig=m1-08-parallel-axis-proof width=0.95 interactive=parallel-axis-proof}
 (a) Một vật có khối tâm C và một trục thứ hai A ở khoảng cách $d$. Một phần $\mathrm{d}m$ ở vị trí $\mathbf{r}'$ tính từ C và $\mathbf{r}$ tính từ A. (b) Mômen quán tính của một thanh mảnh theo khoảng cách $d$ từ trục đến tâm thanh: đường parabol $I = \tfrac1{12}ML^2 + Md^2$.
 :::
@@ -36,13 +40,13 @@ Số hạng $Md^2$ là mômen quán tính của một chất điểm khối lư�
 :::
 
 ::: example ex:rod-end (Thanh đối với trục qua một đầu)
-Một thanh đồng chất khối lượng 0,60 kg và chiều dài 1,20 m quay quanh một trục đi qua một đầu, vuông góc với thanh. Tìm mômen quán tính của nó.
+Một thanh đồng chất khối lượng $M = \qty{0.60}{kg}$ và chiều dài $L = \qty{1.20}{m}$ quay quanh một trục đi qua một đầu, vuông góc với thanh. Tìm mômen quán tính của nó.
 
 *Lời giải.* @eq:i-rod-centre cho $I_\mathrm{cm} = \tfrac1{12}ML^2$ đối với tâm C. Trục đi qua đầu A song song với trục này, ở khoảng cách $d = L/2$, như @fig:rod-end-axis cho thấy.
 
 Theo @eq:parallel-axis,
 $$ I_A = \frac1{12}ML^2 + M\left(\frac{L}{2}\right)^2 = \frac1{12}ML^2 + \frac14ML^2 = \frac13ML^2 . $$
-Với các số liệu, $I_A = \tfrac13 \times 0{,}60 \times 1{,}20^2\,\mathrm{kg\,m^2} = 0{,}288\,\mathrm{kg\,m^2}$.
+Với các số liệu, $I_A = \tfrac13 \times \qty{0.60}{kg} \times (\qty{1.20}{m})^2 = \qty{0.288}{kg m^2}$.
 
 *Kiểm tra.* Tích phân từ đầu thanh cho cùng kết quả: $\int_0^L x^2\,(M/L)\,\mathrm{d}x = \tfrac13ML^2$. Giá trị này gấp bốn lần giá trị đối với tâm, vì đầu xa của thanh bây giờ ở xa trục gấp đôi.
 :::
@@ -83,8 +87,8 @@ Một đĩa khối lượng $M$ và bán kính $R$ đối với bốn trục, v�
 :::
 
 ::: check chk:axis-theorems
-1. Một đĩa 2,0 kg bán kính 0,20 m quay quanh một trục vuông góc với đĩa và đi qua một điểm trên vành. Tìm $I$.
-2. Mômen quán tính của một vật đối với trục A là $0{,}50\,\mathrm{kg\,m^2}$. Khối lượng của nó là 2,0 kg, và khối tâm cách A 0,30 m. Tìm $I_\mathrm{cm}$ đối với trục song song.
+1. Một đĩa $\qty{2.0}{kg}$ bán kính $\qty{0.20}{m}$ quay quanh một trục vuông góc với đĩa và đi qua một điểm trên vành. Tìm $I$.
+2. Mômen quán tính của một vật đối với trục A là $\qty{0.50}{kg m^2}$. Khối lượng của nó là $\qty{2.0}{kg}$, và khối tâm cách A $\qty{0.30}{m}$. Tìm $I_\mathrm{cm}$ đối với trục song song.
 3. Mômen quán tính đối với một trục có thể nhỏ hơn $I_\mathrm{cm}$ đối với trục song song đi qua khối tâm không? Vì sao?
 4. Có thể dùng định lí trục vuông góc cho một khối lập phương không? Vì sao?
 5. Một tấm vuông có cạnh $a$ và khối lượng $M$. Tìm mômen quán tính của nó đối với trục vuông góc với tấm và đi qua tâm.

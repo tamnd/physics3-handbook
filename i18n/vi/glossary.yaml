@@ -582,6 +582,14 @@ entries:
     vi: thế năng hấp dẫn
     home: M1
     source: university textbooks
+  - en: gravitational potential
+    vi: thế hấp dẫn
+    home: M1
+    source: university textbooks
+  - en: torsion balance
+    vi: cân xoắn
+    home: M1
+    source: university textbooks
   - en: Moon test
     vi: phép thử Mặt Trăng
     home: M1
@@ -762,6 +770,58 @@ entries:
     home: M1
     source: university textbooks
     note: lực quán tính Euler is also in use
+  # M1, chapter 8
+  - en: rolling resistance
+    vi: lực cản lăn
+    home: M1
+    source: university textbooks
+  - en: gear
+    vi: bánh răng
+    home: M1
+    source: university textbooks
+  - en: flywheel
+    vi: bánh đà
+    home: M1
+    source: university textbooks
+  - en: pulley
+    vi: ròng rọc
+    home: M1
+    source: university textbooks
+    note: puli is in use for the pulley of a belt drive
+  - en: bearing
+    vi: ổ trục
+    home: M1
+    source: university textbooks
+  - en: hinge
+    vi: bản lề
+    home: M1
+    source: university textbooks
+  - en: spoke
+    vi: nan hoa
+    home: M1
+    source: university textbooks
+  - en: cycloid
+    vi: đường cycloid
+    home: M1
+    source: university textbooks
+    note: xycloit is also in use
+  - en: revolutions per minute
+    vi: vòng/phút
+    home: M1
+    source: university textbooks
+    note: the unit rpm
+  - en: pulsar
+    vi: sao xung
+    home: M1
+    source: university textbooks
+  - en: neutron star
+    vi: sao neutron
+    home: M1
+    source: university textbooks
+  - en: nebula
+    vi: tinh vân
+    home: M1
+    source: university textbooks
   # E1
   - en: electric charge
     vi: điện tích
@@ -820,6 +880,26 @@ entries:
     vi: điện thế
     home: E1
     source: GDPT 2018
+  - en: electric potential energy
+    vi: thế năng điện
+    home: E1
+    source: GDPT 2018
+  - en: volt
+    vi: vôn
+    home: E1
+    source: GDPT 2018
+  - en: electronvolt
+    vi: electronvôn
+    home: E1
+    source: university textbooks
+  - en: equipotential
+    vi: mặt đẳng thế
+    home: E1
+    source: university textbooks
+  - en: potential gradient
+    vi: gradient điện thế
+    home: E1
+    source: university textbooks
   - en: capacitance
     vi: điện dung
     home: E1

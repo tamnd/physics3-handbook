@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.8pt" height="165.95pt" viewBox="0 0 374.8 165.95">
 <!-- figure m1-04-filter-vt-vs-mass from figs/M1/m1-04-filter-vt-vs-mass.py, function vt_mass; fig:filter-vt-vs-mass -->
-<metadata id="m3-figure">{"name": "m1-04-filter-vt-vs-mass", "source": "figs/M1/m1-04-filter-vt-vs-mass.py", "function": "vt_mass", "labels": ["fig:filter-vt-vs-mass"], "sha256": "a0201a5cf79e5dbb2258df598d813a7400f450f24c310d29e536832613224b0b", "alt": "Left: a graph on logarithmic axes of the terminal speed in metres per second, from 0.9 to 3, against the mass of the stack in grams, from 1 to 5. Five dots, for 1 to 5 filters, lie on a straight solid line of slope 0.495 plus or minus 0.009. Their error bars, about 1 percent, are smaller than the dots. A dashed line of slope 1, the prediction of linear drag, starts at the dot of one filter and rises far above the other dots. Right: the residuals, the percent by which each speed differs from the solid line, from minus 1 to plus 1.4 percent, each with an error bar of about 1 percent; all five error bars reach zero or come within 0.1 percent of it. A note says that the run is simulated."}</metadata>
+<metadata id="m3-figure">{"name": "m1-04-filter-vt-vs-mass", "source": "figs/M1/m1-04-filter-vt-vs-mass.py", "function": "vt_mass", "labels": ["fig:filter-vt-vs-mass"], "sha256": "60ec7c2619e79a7653699ce18c80612efa0c45d10c1a133baa78d509c35fda57", "alt": "Left: a graph on logarithmic axes of the terminal speed in metres per second, from 0.9 to 3, against the mass of the stack in grams, from 1 to 5. Five dots, for 1 to 5 filters, lie on a straight solid line of slope 0.495 plus or minus 0.009. Their error bars, about 1 percent, are smaller than the dots. A dashed line of slope 1, the prediction of linear drag, starts at the dot of one filter and rises far above the other dots. Right: the residuals, the percent by which each speed differs from the solid line, from minus 1 to plus 1.4 percent, each with an error bar of about 1 percent; all five error bars reach zero or come within 0.1 percent of it. A note says that the run is simulated."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -447,6 +447,10 @@
 <use xlink:href="#glyph-0-7" x="231.773" y="133.498"/>
 </g>
 <g fill="#1f2328">
+<use xlink:href="#glyph-0-16" x="225.966" y="114.608"/>
+<use xlink:href="#glyph-0-6" x="231.773" y="114.608"/>
+</g>
+<g fill="#1f2328">
 <use xlink:href="#glyph-0-16" x="225.966" y="95.673"/>
 <use xlink:href="#glyph-0-5" x="231.773" y="95.673"/>
 </g>
@@ -455,6 +459,9 @@
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-5" x="231.773" y="57.822"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-0-6" x="231.773" y="38.906"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-7" x="231.773" y="19.944"/>

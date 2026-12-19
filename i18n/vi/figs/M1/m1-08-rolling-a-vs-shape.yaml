@@ -1,0 +1,7 @@
+# The labels of figs/M1/m1-08-rolling-a-vs-shape.py in Vietnamese.
+'block': 'khối'
+'full can': 'lon đầy'
+'solid ball': 'quả cầu đặc'
+'empty can': 'lon rỗng'
+'ring': 'vành'
+'A graph of the acceleration as a fraction of g sin theta against the ratio I cm over M R squared, from 0 to 1.1. The curve falls from 1 at zero to one half at 1. An open dot at the top left, at 1, is a block that slides without friction. Four dots lie on the curve: the full can at 0.10 and 0.91, the solid ball at 0.4 and 0.71, the empty can at 0.87 and 0.53, and the ring at 1 and 0.5.': 'Đồ thị gia tốc, tính theo phần của g sin theta, theo tỉ số I cm trên M R bình phương, từ 0 đến 1,1. Đường cong giảm từ 1 tại không xuống một nửa tại 1. Một chấm rỗng ở góc trên bên trái, tại 1, là một khối trượt không ma sát. Bốn chấm nằm trên đường cong: lon đầy tại 0,10 và 0,91, quả cầu đặc tại 0,4 và 0,71, lon rỗng tại 0,87 và 0,53, và vành tại 1 và 0,5.'

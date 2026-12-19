@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/M1-mechanics/11-gravitation/notes.md
-source_hash: "145373ef"
+source_hash: "ea8a8776"
 translator: agent:m1ch11
 reviewed_by: ""
 ---
@@ -14,15 +14,19 @@ Nếu bạn làm lại phép tính với các số trên, bạn được 15,01 b
 
 Định lý vỏ cầu là Mệnh đề 70 và 71 của Quyển 1 [@newton1999, Quyển 1, Mệnh đề 70 và 71]. Newton chứng minh chúng bằng hình học của các hình nón nhỏ và các vành, không dùng tích phân. Nếu không có các mệnh đề này, phép thử Mặt Trăng sẽ so sánh Mặt Trăng với một vật ở gần mặt đất mà không có quy tắc rõ ràng nào cho khoảng cách. Mặt đất ở gần một số phần của Trái Đất và ở xa các phần khác.
 
+John Michell thiết kế cân xoắn để cân Trái Đất, nhưng ông mất năm 1793 trước khi kịp dùng nó. Cavendish dựng lại phần lớn dụng cụ và thực hiện các phép đo của mình trong các năm 1797 và 1798. Ông đặt cân trong một căn phòng đóng kín và quan sát nó qua các kính viễn vọng từ bên ngoài [@cavendish1798]. Ông đưa ra kết quả dưới dạng khối lượng riêng của Trái Đất, không phải một giá trị của $G$; hai cách nói này tương đương nhau, qua @eq:density-earth. Bài báo của ông cho giá trị trung bình 5,48. Giá trị trung bình của 29 giá trị của ông là 5,448: khi tính trung bình, ông đã dùng 5,88 thay cho giá trị thứ ba là 4,88. Bạn có thể tìm ra lỗi nhầm này bằng số liệu của @lab:cavendish, và @exr:cavendish-wires xem xét việc thay sợi dây.
+
 ## Ứng dụng ngày nay
 
 Trường bên trong Trái Đất trên @fig:field-inside-earth không đến từ các lỗ khoan xuống đất. Nó đến từ thời gian truyền của các sóng động đất. Các nhà địa chấn học khớp một mô hình của khối lượng riêng, tốc độ sóng và các hằng số đàn hồi với hàng nghìn thời gian truyền như vậy. Mô hình khớp cũng phải cho đúng khối lượng đo được của Trái Đất và mômen quán tính của nó. PREM, năm 1981, là mô hình chuẩn thuộc loại đó [@dziewonski1981]. Cùng phép cộng trên các vỏ như trong @eq:field-inside-ball khi đó cho trường và áp suất ở mỗi độ sâu.
 
 Sự chồng chất các trường của @eq:gravitation-sum là nền tảng của mọi chương trình tính đường đi của một tàu vũ trụ. Một chương trình như vậy cộng lực hút của Mặt Trời, các hành tinh và các vệ tinh lớn ở mỗi bước, như phép tính của @fig:newtons-cannon làm cho một vật.
 
+Trọng lực kế tìm ra quặng, vòm muối và các hầm lò cũ nhờ những dị thường nhỏ của @sec:g-on-the-earth. Các cặp vệ tinh đo khoảng cách giữa chúng theo dõi những thay đổi của trường của toàn bộ Trái Đất từ tháng này sang tháng khác. Từ những thay đổi đó, các nhà địa vật lí tìm ra lượng nước di chuyển trong các khối băng lớn và dưới lòng đất. Mỗi cuộc khảo sát như vậy trước hết trừ đi trọng lực chuẩn của @eq:normal-gravity, vì các dị thường nhỏ hơn $g$ một triệu lần.
+
 ## Đi tiếp đến đâu
 
-Phần còn lại của chương này chuyển lực thành năng lượng. Mục 11.4 tìm thế năng $-GMm/r$, thế hấp dẫn và tốc độ vũ trụ cấp II. Mục 11.5 cho thấy $g$ thay đổi theo độ cao và vĩ độ trên Trái Đất thật như thế nào, và Mục 11.6 đo $G$ bằng cân xoắn của Cavendish. Chương 12 dùng định luật hấp dẫn và định lý vỏ cầu để suy ra các định luật Kepler và quỹ đạo của các hành tinh và vệ tinh. Chương 13 xét thủy triều, sinh ra từ sự thay đổi của trường trên phạm vi một vật. Nó cũng xét nguyên lí tương đương, xuất phát từ sự bằng nhau của khối lượng hấp dẫn và khối lượng quán tính. Trong tập E1, trường của một điện tích tuân theo cùng định luật nghịch đảo bình phương. Định lý vỏ cầu và phương trình trường của @rem:gauss-gravity đúng cho nó, với dấu ngược lại. Thuyết tương đối rộng thay thế định luật hấp dẫn khi trường mạnh hoặc khi tốc độ gần tốc độ ánh sáng.
+Thế năng $-GMm/r$ của @sec:gravitational-potential-energy và năng lượng của một vật trong giếng thế của @fig:potential-well-earth là nền tảng của Chương 12. Ở đó, định luật hấp dẫn và định lý vỏ cầu cho các định luật Kepler và quỹ đạo của các hành tinh và vệ tinh. Mức không của năng lượng, ứng với tốc độ vũ trụ cấp II của @der:escape-speed, phân chia các quỹ đạo kín với các quỹ đạo hở. Chương 13 xét thủy triều, sinh ra từ sự thay đổi của trường trên phạm vi một vật. Nó cũng xét nguyên lí tương đương, xuất phát từ sự bằng nhau của khối lượng hấp dẫn và khối lượng quán tính. Trong tập E1, trường của một điện tích tuân theo cùng định luật nghịch đảo bình phương. Định lý vỏ cầu và phương trình trường của @rem:gauss-gravity đúng cho nó, với dấu ngược lại. Thuyết tương đối rộng thay thế định luật hấp dẫn khi trường mạnh hoặc khi tốc độ gần tốc độ ánh sáng.
 
 ## Sách tham khảo khác
 
@@ -33,3 +37,4 @@ Bài giảng của Feynman trình bày định luật hấp dẫn và lịch s�
 - Mặt Trăng rơi về phía Trái Đất liên tục. Vì sao nó không bao giờ rơi xuống mặt đất? Điều gì phải thay đổi để nó rơi xuống?
 - Nếu bạn có thể tắt lực hấp dẫn của Trái Đất trong một giây, điều gì sẽ xảy ra với Mặt Trăng trong giây đó?
 - Bên trong một hành tinh rỗng, bạn sẽ lơ lửng. Bạn sẽ lơ lửng ở mọi điểm bên trong hay chỉ ở tâm? Làm thế nào để kiểm tra điều đó?
+- Cavendish quan sát cân của mình qua các kính viễn vọng từ bên ngoài căn phòng đóng kín. Điều gì sẽ sai đi nếu ông đứng ngay cạnh nó?

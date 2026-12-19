@@ -1,7 +1,7 @@
 ---
 title: Lò xo
 source: content/M1-mechanics/04-everyday-forces/04-springs.md
-source_hash: "40dece15"
+source_hash: "bcba89e8"
 translator: agent:m1ch04
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ $$ F_x = -kx. $$ {#eq:hooke}
 **Độ cứng** $k > 0$ là một tính chất của lò xo, đo bằng N/m. Mô hình giả thiết rằng lò xo không có khối lượng, nằm trong giới hạn đàn hồi, và đứng yên hoặc thay đổi chậm.
 :::
 
-Dấu trừ cho biết chiều của lực. Kéo giãn lò xo ($x > 0$) thì nó kéo ngược về phía $-x$. Nén nó ($x < 0$) thì nó đẩy ra phía $+x$. Trong cả hai trường hợp, lực hướng về vị trí tự nhiên. Lò xo cứng có $k$ lớn, lò xo mềm có $k$ nhỏ. Đường khớp trong @fig:hooke-data cho lò xo đó $k = 24{,}4 \pm 0{,}1\ \mathrm{N/m}$: một lực kéo 24,4 N làm lò xo giãn 1 m, hay một lực kéo 0,244 N làm nó giãn 1 cm.
+Dấu trừ cho biết chiều của lực. Kéo giãn lò xo ($x > 0$) thì nó kéo ngược về phía $-x$. Nén nó ($x < 0$) thì nó đẩy ra phía $+x$. Trong cả hai trường hợp, lực hướng về vị trí tự nhiên. Lò xo cứng có $k$ lớn, lò xo mềm có $k$ nhỏ. Đường khớp trong @fig:hooke-data cho lò xo đó $k = 24{,}4 \pm 0{,}1\ \mathrm{N/m}$: lực tăng thêm 24,4 N cho mỗi mét độ giãn, tức là 0,244 N cho mỗi xentimét.
 
 Vì sao định luật này đúng? Ở chiều dài tự nhiên, lò xo ở trạng thái cân bằng: lực của nó ở đó bằng không. Với mọi lực thay đổi trơn theo $x$, số hạng đầu tiên trong chuỗi Taylor của nó quanh vị trí cân bằng là $F_x \approx F_x'(0)\,x$. Vậy khi đủ gần vị trí cân bằng, mọi lực trơn đều là một lực Hooke, với $k = -F_x'(0)$. Lập luận này cũng đúng cho liên kết giữa các nguyên tử, cho một sợi dây chun bị kéo căng và cho một cái thước bị uốn cong. Đó là lí do định luật Hooke xuất hiện ở rất nhiều nơi, và cũng là lí do nó chỉ đúng với những độ dời nhỏ.
 
@@ -32,7 +32,7 @@ Vì sao định luật này đúng? Ở chiều dài tự nhiên, lò xo ở tr�
 
 ## Lực kế
 
-Lực kế là một lò xo gắn với một kim chỉ và một thước chia độ, như trong @fig:spring-scale. Lực kế treo đứng yên, nên lò xo kéo vật nặng bằng một lực bằng lực kéo của vật lên móc. Định luật Hooke làm các vạch chia trên thước cách đều nhau, nên bạn có thể chuẩn lực kế bằng hai vật nặng rồi kẻ các vạch còn lại bằng thước.
+Lực kế là một lò xo gắn với một kim chỉ và một thước chia độ, như trong @fig:spring-scale. Lò xo kéo vật nặng, và theo định luật 3 Newton, vật nặng kéo móc của lò xo bằng một lực có cùng độ lớn. Vật nặng treo đứng yên, nên lực này bằng trọng lượng của nó. Định luật Hooke làm các vạch chia trên thước cách đều nhau, nên bạn có thể chuẩn lực kế bằng hai vật nặng rồi kẻ các vạch còn lại bằng thước.
 
 ::: figure fig:spring-scale {fig=m1-04-spring-scale width=0.6}
 (a) Một lực kế có $k = \qty{100}{N/m}$ và một vật nặng 0,50 kg. Các vạch cách nhau 1 cm, mỗi vạch ứng với một niutơn, và kim chỉ ở 4,9 N. (b) Giản đồ lực của vật nặng: trọng lượng $\mathbf{F}_g$ và lực kéo của lò xo $\mathbf{F}_\text{spring}$ bằng nhau và ngược chiều.

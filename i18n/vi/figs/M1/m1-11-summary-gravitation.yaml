@@ -1,0 +1,5 @@
+# The labels of figs/M1/m1-11-summary-gravitation.py in Vietnamese.
+'escape': 'thoát'
+'$-1.5$': '$-1{,}5$'
+'$-0.5$': '$-0{,}5$'
+'Three small panels. (a) The field of gravity against the distance from the centre of the Earth, up to four Earth radii: it grows from zero at the centre to a peak of 10.7 metres per second squared at the core, is about 9.8 at the surface, and falls as one over r squared outside. (b) The potential against the distance: lowest at the centre, minus 1.5 g s R, minus 1 at the surface, and rising toward zero, the level of escape. (c) A torsion balance seen from above: a rod with small balls, pulled round by two large balls.': 'Ba hình nhỏ. (a) Trường hấp dẫn theo khoảng cách đến tâm Trái Đất, đến bốn bán kính Trái Đất: nó tăng từ không ở tâm đến đỉnh 10,7 mét trên giây bình phương ở lõi, vào khoảng 9,8 ở bề mặt, và giảm theo một chia r bình phương ở bên ngoài. (b) Thế hấp dẫn theo khoảng cách: thấp nhất ở tâm, trừ 1,5 g s R, bằng trừ 1 ở bề mặt, và tăng về không, mức để thoát ra. (c) Một cân xoắn nhìn từ trên: một thanh có các quả cầu nhỏ, bị hai quả cầu lớn kéo quay.'

@@ -1,0 +1,6 @@
+# The labels of figs/M1/m1-08-flywheel-energy.py in Vietnamese.
+'$\omega\ (\mathrm{rad/s})$': '$\omega\ (\mathrm{rad/s})$'
+'ring': 'vành'
+'disc': 'đĩa'
+'heavy hub': 'moay ơ nặng'
+'A graph of kinetic energy in megajoules against the rate of turn omega in radians per second, from 0 to 380. Three curves of three wheels of 100 kg and radius 0.50 m rise as parabolas from zero. The ring is the steepest and reaches 1.23 MJ at 314 rad per second, which is 3000 rpm. The uniform disc reaches 0.62 MJ there, a dot marks it. The disc with a heavy hub is the lowest, at 0.28 MJ.': 'Đồ thị động năng tính bằng mêga jun theo tốc độ quay omega tính bằng radian trên giây, từ 0 đến 380. Ba đường cong của ba bánh xe 100 kg bán kính 0,50 m đi lên như các parabol từ không. Vành dốc nhất và đạt 1,23 MJ tại 314 radian trên giây, tức 3000 vòng một phút. Đĩa đồng chất đạt 0,62 MJ ở đó, một chấm đánh dấu điểm này. Đĩa có moay ơ nặng thấp nhất, ở 0,28 MJ.'

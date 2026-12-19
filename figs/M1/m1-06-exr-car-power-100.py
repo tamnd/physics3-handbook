@@ -26,7 +26,7 @@ def car(c):
     for x in (rear[0], front[0]):
         c.arrow((x, 0.0), (x, 0.6), color="accent", width=style.CURVE)
     c.label((front[0], 0.6), r"\mathbf{F}_N", pos="above right", color="accent", halo=True)
-    c.arrow((front[0], 0.0), (front[0] + 0.75, 0.0), color="accent", width=style.CURVE, label=r"\mathbf{f}",
+    c.arrow((front[0], 0.0), (front[0] + 0.75, 0.0), color="accent", width=style.CURVE, label=r"\mathbf{F}_f",
             pos="below")
     c.arrow((rear[0], 0.0), (rear[0] - 0.4, 0.0), color="accent", width=style.CURVE, label=r"\mathbf{F}_r",
             pos="below")

@@ -1,0 +1,5 @@
+# The labels of figs/M1/m1-08-slip-then-roll.py in Vietnamese.
+lost to friction: mất do ma sát
+(a)~speed and spin: (a)~tốc độ và chuyển động quay
+(b)~energies: (b)~năng lượng
+'Two graphs against the time from 0 to 3 s, with a dotted line at t* = 1.79 s. Left: the speed v starts at 3 m/s and rises slowly, the line omega R starts at 0 and rises fast; they meet at t*, and after t* they are one line that rises at a slope between the two. Right: the kinetic energy of translation rises from 31.5 J, the kinetic energy of rotation rises from zero, and the energy lost to friction rises to 18.1 J at t* and then stays level.': 'Hai đồ thị theo thời gian từ 0 đến 3 s, với một đường chấm tại t* = 1,79 s. Bên trái: tốc độ v bắt đầu ở 3 m/s và tăng chậm, đường omega R bắt đầu ở 0 và tăng nhanh; chúng gặp nhau tại t*, và sau t* chúng là một đường duy nhất tăng với độ dốc nằm giữa hai độ dốc trước. Bên phải: động năng tịnh tiến tăng từ 31,5 J, động năng quay tăng từ không, và năng lượng mất do ma sát tăng đến 18,1 J tại t* rồi giữ nguyên.'

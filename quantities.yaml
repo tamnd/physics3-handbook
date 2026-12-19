@@ -372,6 +372,11 @@
   dim: L
   unit: m
   home: M1/08-rotation
+- symbol: N
+  name: number of teeth of a gear
+  dim: 1
+  unit: 1
+  home: M1/08-rotation
 - symbol: H
   name: force of a hinge on a body
   dim: M L T^-2
@@ -381,6 +386,16 @@
   name: angle at the field point in the shell theorem
   dim: 1
   unit: rad
+  home: M1/11-gravitation
+- symbol: \kappa
+  name: torsion constant of a wire
+  dim: M L^2 T^-2
+  unit: N m/rad
+  home: M1/11-gravitation
+- symbol: L
+  name: length of the rod of a torsion balance or of a pendulum
+  dim: L
+  unit: m
   home: M1/11-gravitation
 - symbol: a
   name: semi-major axis of an orbit
@@ -570,3 +585,18 @@
   dim: L
   unit: m
   home: E1/03-gauss-law
+- symbol: V
+  name: electric potential
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: E1/04-potential
+- symbol: U
+  name: electric potential energy
+  dim: M L^2 T^-2
+  unit: J
+  home: E1/04-potential
+- symbol: E_\mathrm{b}
+  name: breakdown field of air
+  dim: M L T^-3 I^-1
+  unit: V/m
+  home: E1/04-potential

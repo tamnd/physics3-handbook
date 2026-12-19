@@ -16,7 +16,8 @@ Take as the system the belt, the sand on it, and the sand that lands on it in th
 $$ F = \dot{m} v. $$ {#eq:belt-force}
 
 ::: example ex:conveyor-belt (The force on a conveyor belt)
-Sand falls onto a belt at $\dot{m} = 20\ \mathrm{kg/s}$, and the belt runs at $v = 1.5\ \mathrm{m/s}$. By @eq:belt-force the motor must push with $F = (20\ \mathrm{kg/s})(1.5\ \mathrm{m/s}) = 30\ \mathrm{N}$, on top of the force that runs the empty belt. The force does not depend on how much sand rides on the belt, only on the rate at which new sand arrives. The motor works at the rate $F v = 45\ \mathrm{W}$. The energy of motion of the sand grows at only $\tfrac12\dot{m} v^2 = 22.5\ \mathrm{W}$. The other half warms the sand and the belt, because each grain slides on the belt for a moment before it moves with it.
+<!-- phb:allow N001 phb reads m-dot as the rate of change of m; the example gives m-dot as its input -->
+Sand falls onto a belt at $\dot{m} = \qty{20}{kg/s}$, and the belt runs at $v = \qty{1.5}{m/s}$. By @eq:belt-force the motor must push with $F = (\qty{20}{kg/s})(\qty{1.5}{m/s}) = \qty{30}{N}$, on top of the force that runs the empty belt. The force does not depend on how much sand rides on the belt, only on the rate at which new sand arrives. The motor works at the rate $F v = \qty{45}{W}$. The energy of motion of the sand grows at only $\tfrac12\dot{m} v^2 = \qty{22.5}{W}$. The other half warms the sand and the belt, because each grain slides on the belt for a moment before it moves with it.
 :::
 
 ## Rain into a cart
@@ -24,12 +25,12 @@ Sand falls onto a belt at $\dot{m} = 20\ \mathrm{kg/s}$, and the belt runs at $v
 An open cart rolls on a smooth level track in a shower of rain, as in @fig:rain-cart. The rain falls straight down. Does the cart speed up, slow down, or keep its speed?
 
 ::: figure fig:rain-cart {fig=m1-05-rain-cart width=1}
-Left: an open cart of $2.0\ \mathrm{kg}$ rolls at $0.50\ \mathrm{m/s}$ through vertical rain and collects $10\ \mathrm{g}$ of water each second. Right: its speed against time. The horizontal momentum $m v$ of the cart and its water stays the same, so the speed falls as the mass grows: to half when the cart holds its own mass of water.
+Left: an open cart of $\qty{2.0}{kg}$ rolls at $\qty{0.50}{m/s}$ through vertical rain and collects $\qty{10}{g}$ of water each second. Right: its speed against time. The horizontal momentum $m v$ of the cart and its water stays the same, so the speed falls as the mass grows: to half when the cart holds its own mass of water.
 :::
 
-Take as the system the cart, the water in it, and the rain that falls into it in the next $\mathrm{d}t$. The rain brings no horizontal momentum, and the smooth track gives no horizontal force. So the horizontal momentum of the system stays the same: $m v = m_0 v_0$, where $m$ is the mass of the cart and its water. The cart slows down. Each new drop must be brought up to the speed of the cart, and the cart pays for it with its own speed. A cart of $2.0\ \mathrm{kg}$ at $0.50\ \mathrm{m/s}$ moves at $0.25\ \mathrm{m/s}$ when it holds $2.0\ \mathrm{kg}$ of water.
+Take as the system the cart, the water in it, and the rain that falls into it in the next $\mathrm{d}t$. The rain brings no horizontal momentum, and the smooth track gives no horizontal force. So the horizontal momentum of the system stays the same: $m v = m_0 v_0$, where $m$ is the mass of the cart and its water. The cart slows down. Each new drop must be brought up to the speed of the cart, and the cart pays for it with its own speed. A cart of $\qty{2.0}{kg}$ at $\qty{0.50}{m/s}$ moves at $\qty{0.25}{m/s}$ when it holds $\qty{2.0}{kg}$ of water.
 
-Now the rain stops, and the water drains out through a hole in the floor of the cart. Each drop leaves the cart with the velocity of the cart, and it carries its own share of the momentum away. Nothing pushes on the cart horizontally, and nothing changes the velocity of the rest of it. So the cart keeps its speed of $0.25\ \mathrm{m/s}$, while its mass falls.
+Now the rain stops, and the water drains out through a hole in the floor of the cart. Each drop leaves the cart with the velocity of the cart, and it carries its own share of the momentum away. Nothing pushes on the cart horizontally, and nothing changes the velocity of the rest of it. So the cart keeps its speed of $\qty{0.25}{m/s}$, while its mass falls.
 
 ## A formula that fails
 

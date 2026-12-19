@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/M1-mechanics/04-everyday-forces/solutions.md
-source_hash: "e803d5d9"
+source_hash: "a1631f39"
 translator: agent:m1ch04
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ reviewed_by: ""
 ::: answer chk:drag
 1. Bằng không. Ở tốc độ giới hạn, lực cản bằng trọng lượng. Quả bóng chuyển động với vận tốc không đổi và không có gia tốc.
 2. Theo @eq:terminal-speed, $v_t$ tăng theo $\sqrt{m}$, nên nó lớn gấp $\sqrt{4} = 2$ lần.
-3. $\mathrm{Re} = \rho v d/\eta = 1{,}204 \times 10 \times 0{,}01 / (1{,}81 \times 10^{-5}) = 6{,}6 \times 10^3$. Số này lớn hơn 1 rất nhiều, nên lực cản là bậc hai.
+3. $\mathrm{Re} = \rho v d/\eta = 1{,}204 \times 10 \times 0{,}01 / (1{,}81 \times 10^{-5}) = 6{,}7 \times 10^3$. Số này nằm trong khoảng từ $10^3$ đến $10^5$, nên lực cản là bậc hai.
 4. Theo @eq:terminal-speed, $v_t$ tăng theo $1/\sqrt{A}$, nên nó lớn gấp $\sqrt{2} = 1{,}41$ lần.
 :::
 
@@ -168,7 +168,7 @@ Trọng lượng của cái xô là $\qty{20}{kg} \times \const{g} = \qty{196.2}
 
 ::: solution exr:parachute
 1. Trọng lượng của chị là $\qty{80}{kg} \times \const{g} = \qty{785}{N}$. @eq:terminal-speed cho $v_t = \sqrt{2 \times \qty{785}{N} / (\qty{1.20}{kg/m^3} \times \qty{40}{m^2})} = \qty{5.7}{m/s}$.
-2. Lực cản là $\tfrac12 C_\mathrm{D}\rho A v^2$, và ở $v_\text{new}$ nó bằng trọng lượng. Vậy ở tốc độ $v_\text{old}$ nó bằng $(v_\text{old}/v_\text{new})^2 = (56/5{,}7)^2 \approx 95$ lần trọng lượng, khoảng 75 kN. Khi đó hợp lực là $94\,mg$ hướng lên, và gia tốc của chị là $94\,g \approx \qty{920}{m/s^2}$, hướng lên.
+2. Lực cản là $\tfrac12 C_\mathrm{D}\rho A v^2$, và ở $v_\text{new}$ nó bằng trọng lượng. Vậy ở tốc độ $v_\text{old}$ nó bằng $(v_\text{old}/v_\text{new})^2 = (55{,}8/5{,}72)^2 \approx 95$ lần trọng lượng, khoảng 75 kN. Khi đó hợp lực là $94\,mg$ hướng lên, và gia tốc của chị là $94\,g \approx \qty{920}{m/s^2}$, hướng lên.
 3. Một gia tốc 94 $g$ sẽ làm chị bị thương và có thể xé rách tán dù. Một chiếc dù mở trong 2 đến 3 s cho chị chậm dần trong khi lực cản tăng lên, để gia tốc lớn nhất chỉ còn vài $g$.
 :::
 
@@ -223,7 +223,7 @@ Ghế ở xa hơn mép đĩa một đoạn $\qty{5.0}{m} \times \sin 35° = \qty
 1. Ba lực tác dụng lên xe: trọng lượng $\mathbf{F}_g$, phản lực pháp tuyến $\mathbf{F}_N$ của mặt đường, hướng ra khỏi mặt đường, và lực ma sát nghỉ hướng lên dọc dốc. Theo phương vuông góc với mặt dốc, $F_N = mg\cos 15°$. Dọc theo mặt dốc, xe đứng yên khi $mg\sin 15° = F_{f,s} \le \mu_s mg\cos 15°$. Khối lượng triệt tiêu, và $\mu_s \ge \tan 15° = 0{,}268$. Đây là góc nghỉ của @eq:repose.
 2. Giá trị cao nhất với băng là khoảng 0,2, dưới 0,268. Vì thế con phố không thể giữ xe trên bất kì loại băng nào, và xe trượt xuống dốc.
 3. Độ dốc lớn nhất là $\theta = \arctan\mu_s$: $\arctan 0{,}05 = 2{,}9°$, $\arctan 0{,}10 = 5{,}7°$ và $\arctan 0{,}20 = 11{,}3°$. Trên băng ướt, ngay cả một con dốc 3° cũng có thể quá dốc.
-4. Khi xe đã trượt, lực ma sát trượt tác dụng. Với lốp xe trên băng, $\mu_k$ nhỏ hơn $\mu_s$, mà $\mu_s$ nhỏ hơn 0,268. Hợp lực hướng xuống dốc là $mg(\sin 15° - \mu_k\cos 15°) > 0$, nên xe tăng tốc. Với $\mu_k = 0{,}10$, gia tốc là $\const{g} \times (0{,}259 - 0{,}10 \times 0{,}966) = \qty{1.6}{m/s^2}$. Xe chỉ dừng lại ở chỗ mặt dốc thoải hơn $\arctan\mu_k$.
+4. Khi xe đã trượt, lực ma sát trượt tác dụng. Với lốp xe trên băng, $\mu_k$ nhỏ hơn $\mu_s$, mà $\mu_s$ nhỏ hơn 0,268. Hợp lực hướng xuống dốc là $mg(\sin 15° - \mu_k\cos 15°) > 0$, nên xe tăng tốc. Với $\mu_k = 0{,}10$, gia tốc là $\const{g} \times (0{,}259 - 0{,}10 \times 0{,}966) = \qty{1.6}{m/s^2}$. Xe chỉ chậm dần ở chỗ mặt dốc thoải hơn $\arctan\mu_k$.
 :::
 
 

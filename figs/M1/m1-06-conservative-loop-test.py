@@ -55,5 +55,5 @@ def loop(c):
         L = math.hypot(*v)
         v = (v[0] / L, v[1] / L)
         c.arrow(p, (p[0] - 0.5 * v[0], p[1] - 0.5 * v[1]), color="accent", width=style.CURVE,
-                label=r"\mathbf{f}" if k == 0 else None, pos="right")
+                label=r"\mathbf{F}_f" if k == 0 else None, pos="right")
     c.text((5.0, 1.6), "(b)", pos="right")

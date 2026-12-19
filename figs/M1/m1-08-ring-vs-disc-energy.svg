@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.72pt" height="129.54pt" viewBox="0 0 298.72 129.54">
 <!-- figure m1-08-ring-vs-disc-energy from figs/M1/m1-08-ring-vs-disc-energy.py, function energy; fig:ring-vs-disc-energy -->
-<metadata id="m3-figure">{"name": "m1-08-ring-vs-disc-energy", "source": "figs/M1/m1-08-ring-vs-disc-energy.py", "function": "energy", "labels": ["fig:ring-vs-disc-energy"], "sha256": "59b22711e33c79bfa7f558a795188fb279aac78750addeff40c17201ec02b352", "alt": "A ring and a disc of the same size side by side, both turning counterclockwise at the same rate. On the ring all the velocity arrows have the rim length; on the disc the arrows are shorter toward the centre. To the right, two bars compare their kinetic energies of turning: the bar of the disc is half as tall as the bar of the ring."}</metadata>
+<metadata id="m3-figure">{"name": "m1-08-ring-vs-disc-energy", "source": "figs/M1/m1-08-ring-vs-disc-energy.py", "function": "energy", "labels": ["fig:ring-vs-disc-energy"], "sha256": "7267d5d1e1a3feeba2fcac5c7b9bef3dbbf96949be3e0c55af06739fe30eba43", "alt": "A ring and a disc of the same size side by side, both turning counterclockwise at the same rate. On the ring all the velocity arrows have the rim length; on the disc the arrows are shorter toward the centre. To the right, two bars compare their kinetic energies of turning: the bar of the disc is half as tall as the bar of the ring."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

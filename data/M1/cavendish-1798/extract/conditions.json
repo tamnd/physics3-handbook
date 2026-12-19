@@ -1,0 +1,12 @@
+{
+ "source": "Cavendish 1798, Phil. Trans. R. Soc. Lond. 88, 469-526, doi:10.1098/rstl.1798.0022; values as printed by Stigler 1977, Ann. Statist. 5, 1055-1098, doi:10.1214/aos/1176343997",
+ "quantity": "mean density of the Earth relative to water",
+ "apparatus": "torsion balance; the wire was changed for a stiffer one after the sixth measurement",
+ "note": "the 1798 paper took the third value, 4.88, as 5.88 in its mean of 5.48",
+ "columns": {
+  "n": "number of the measurement, in order",
+  "density": "density relative to water",
+  "first_wire": "1 for the first six measurements, made with the first wire, else 0"
+ },
+ "rows": 29
+}

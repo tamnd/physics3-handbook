@@ -23,9 +23,13 @@ Two bodies A and B exert forces on each other that obey the third law, and no ot
 Add the two equations above: $\mathrm{d}(\mathbf{p}_A + \mathbf{p}_B)/\mathrm{d}t = \mathbf{F}_{BA} + \mathbf{F}_{AB} = \mathbf{0}$. A vector function with zero derivative on an interval is constant on it, so $\mathbf{p}_A + \mathbf{p}_B$ is constant.
 :::
 
+::: lean der:two-body-momentum
+Lean checks the statement for two bodies A and B of fixed masses $m_A$ and $m_B$ that obey the second law. At each time the force on B is the negative of the force on A, and no other force acts. Then $m_A\mathbf{v}_A + m_B\mathbf{v}_B$ at each time $t$ is equal to its value at $t = 0$.
+:::
+
 In the language of impulse: the impulse of B on A and the impulse of A on B are the areas of the two curves of @fig:two-body-forces. The curves are mirror images, so the areas are equal and opposite. Whatever momentum A loses, B gains. We do not need to know the shape of the force, nor how long the collision lasts.
 
-For the cars of the opening, car A of $0.152\ \mathrm{kg}$ moves at $0.80\ \mathrm{m/s}$ toward car B of $0.148\ \mathrm{kg}$, at rest. The total momentum before the collision is $(0.152\ \mathrm{kg})(0.80\ \mathrm{m/s}) = 0.1216\ \mathrm{kg\,m/s}$. After it, the cars move together at a speed $v$, with the total momentum $(0.300\ \mathrm{kg})\,v$. The two are equal, so $v = 0.1216\ \mathrm{kg\,m/s}/0.300\ \mathrm{kg} = 0.405\ \mathrm{m/s}$. The measured speed after the collision agrees with this within its error bar of $0.02\ \mathrm{m/s}$.
+For the cars of the opening, car A of $\qty{0.152}{kg}$ moves at $\qty{0.80}{m/s}$ toward car B of $\qty{0.148}{kg}$, at rest. The total momentum before the collision is $(\qty{0.152}{kg})(\qty{0.80}{m/s}) = \qty{0.1216}{kg m/s}$. After it, the cars move together at a speed $v$, with the total momentum $(\qty{0.300}{kg})\,v$. The two are equal, so $v = \qty{0.1216}{kg m/s}/\qty{0.300}{kg} = \qty{0.405}{m/s}$. The measured speed after the collision agrees with this within its error bar of $\qty{0.02}{m/s}$.
 
 ## Systems and their boundary
 
@@ -49,6 +53,10 @@ where $\mathbf{p}_\text{tot}$ is the total momentum and $\mathbf{F}_\text{ext}$ 
 Let $\mathbf{F}_{ji}$ be the force of particle $j$ on particle $i$, and $\mathbf{F}^\text{ext}_i$ the external force on particle $i$. The second law for particle $i$ is $\mathrm{d}\mathbf{p}_i/\mathrm{d}t = \mathbf{F}^\text{ext}_i + \sum_{j \neq i} \mathbf{F}_{ji}$. Add these $N$ equations. The left sides add to $\mathrm{d}\mathbf{p}_\text{tot}/\mathrm{d}t$. On the right, the external forces add to $\mathbf{F}_\text{ext}$. The internal forces come in pairs $\mathbf{F}_{ji} + \mathbf{F}_{ij}$, and each pair is zero by the third law. This gives @eq:system-momentum. If $\mathbf{F}_\text{ext} = \mathbf{0}$ at each instant, then $\mathbf{p}_\text{tot}$ has zero derivative and is constant.
 :::
 
+::: lean der:momentum-conservation
+Lean checks the two parts for a system of a finite number of particles. Particle $i$ obeys the second law with the net force $\sum_j \mathbf{F}_{ji} + \mathbf{F}^\text{ext}_i$, and the internal forces obey the third law, $\mathbf{F}_{ji} = -\mathbf{F}_{ij}$. Then the derivative of $\mathbf{p}_\text{tot}$ at each time is the sum of the external forces. When all the external forces are zero, $\mathbf{p}_\text{tot}$ at each time is equal to its value at $t = 0$.
+:::
+
 This is the **conservation of momentum**. It holds for each component on its own. When only the vertical external forces fail to cancel, as for bodies on a level track or in free fall, the horizontal component of $\mathbf{p}_\text{tot}$ still stays the same.
 
 The law does not care what the internal forces are. Springs, clay, glue, friction between the bodies and explosions all cancel in pairs. In a collision where the bodies stick and get warm, the energy of motion is lost, but the momentum is not. The chapter on collisions uses both facts together.
@@ -57,36 +65,36 @@ The law does not care what the internal forces are. Springs, clay, glue, frictio
 
 No real system is isolated. The cars of the opening roll with a little friction, and a football in a kick feels its weight. Still, @eq:system-momentum gives the change of $\mathbf{p}_\text{tot}$ in a time $\Delta t$ as the external impulse $\mathbf{F}_\text{ext}\,\Delta t$, at most. In a short event the internal forces are large and the time is small. The external forces stay at their usual size, so their impulse in the short time is small.
 
-For the kick, @ex:kick-impulse found the impulse of the weight to be 0.3 percent of the impulse of the foot. For the cars, the rolling friction of the floor slows them by about $0.02\ \mathrm{m/s^2}$. In the $0.6\ \mathrm{s}$ of the record it changes $p_\text{tot}$ by $(0.300\ \mathrm{kg})(0.02\ \mathrm{m/s^2})(0.6\ \mathrm{s}) = 0.0036\ \mathrm{kg\,m/s}$, which is 3 percent and about one error bar of the sum. During the collision itself, which lasts at most about $12\ \mathrm{ms}$ (@lab:toy-car-collisions), the change is at least fifty times smaller. So we use the conservation of momentum across a short event, from the instant before it to the instant after it, even when outside forces act.
+For the kick, @ex:kick-impulse found the impulse of the weight to be 0.3 percent of the impulse of the foot. For the cars, the rolling friction of the floor slows them by about $\qty{0.02}{m/s^2}$. In the $\qty{0.6}{s}$ of the record it changes $p_\text{tot}$ by $(\qty{0.300}{kg})(\qty{0.02}{m/s^2})(\qty{0.6}{s}) = \qty{0.0036}{kg m/s}$, which is 3 percent and about one error bar of the sum. During the collision itself, which lasts at most about $\qty{12}{ms}$ (@lab:toy-car-collisions), the change is at least fifty times smaller. So we use the conservation of momentum across a short event, from the instant before it to the instant after it, even when outside forces act.
 
 ## Recoil
 
 Before a gun fires, the gun and the bullet are at rest, and the total momentum is zero. The powder gas pushes the bullet forward and the gun back, with internal forces. The instant after the shot the total momentum is still zero, so the gun moves back. This is **recoil**. @fig:recoil-gun shows the momenta of a rifle and its bullet.
 
 ::: figure fig:recoil-gun {fig=m1-05-recoil-gun width=1}
-A rifle and its bullet before and after the shot. Before, the total momentum is zero. After, the momentum of the bullet to the right and the momentum of the rifle to the left have the same size, $8\ \mathrm{kg\,m/s}$, and they still add to zero.
+A rifle and its bullet before and after the shot. Before, the total momentum is zero. After, the momentum of the bullet to the right and the momentum of the rifle to the left have the same size, $\qty{8}{kg m/s}$, and they still add to zero.
 :::
 
 ::: example ex:rifle-recoil (The recoil of a rifle)
-A rifle of mass $m_r = 4.0\ \mathrm{kg}$ fires a bullet of mass $m_b = 10\ \mathrm{g}$ at $v_b = 800\ \mathrm{m/s}$. Take $x$ along the motion of the bullet. The total momentum is zero before the shot and the instant after it, so $m_b v_b + m_r v_r = 0$, and
+A rifle of mass $m_r = \qty{4.0}{kg}$ fires a bullet of mass $m_b = \qty{10}{g}$ at $v_b = \qty{800}{m/s}$. Take $x$ along the motion of the bullet. The total momentum is zero before the shot and the instant after it, so $m_b v_b + m_r v_r = 0$, and
 $$ v_r = -\frac{m_b v_b}{m_r}. $$
-With the numbers, $v_r = -(0.010\ \mathrm{kg})(800\ \mathrm{m/s})/(4.0\ \mathrm{kg}) = -2.0\ \mathrm{m/s}$, so the rifle moves back at $2.0\ \mathrm{m/s}$. A shooter holds the rifle tight against the shoulder. Then the rifle and the body, about $80\ \mathrm{kg}$ in all, recoil together at only $0.1\ \mathrm{m/s}$. The model leaves out the powder gas. The gas leaves the barrel faster than the bullet and also carries momentum, so a real rifle recoils somewhat faster.
+With the numbers, $v_r = -(\qty{0.010}{kg})(\qty{800}{m/s})/(\qty{4.0}{kg}) = -\qty{2.0}{m/s}$, so the rifle moves back at $\qty{2.0}{m/s}$. A shooter holds the rifle tight against the shoulder. Then the rifle and the body, about $\qty{80}{kg}$ in all, recoil together at only $\qty{0.1}{m/s}$. The model leaves out the powder gas. The gas leaves the barrel faster than the bullet and also carries momentum, so a real rifle recoils somewhat faster.
 :::
 
 ::: example ex:ice-throw (A throw on ice)
-A person of mass $60\ \mathrm{kg}$ stands at rest on smooth ice and throws a ball of $5.0\ \mathrm{kg}$ forward at $8.0\ \mathrm{m/s}$. The ice gives almost no horizontal force, so the horizontal momentum stays zero: $(60\ \mathrm{kg})\,v + (5.0\ \mathrm{kg})(8.0\ \mathrm{m/s}) = 0$. The person slides back at $v = -0.67\ \mathrm{m/s}$.
+A person of mass $\qty{60}{kg}$ stands at rest on smooth ice and throws a ball of $\qty{5.0}{kg}$ forward at $\qty{8.0}{m/s}$. The ice gives almost no horizontal force, so the horizontal momentum stays zero: $(\qty{60}{kg})\,v + (\qty{5.0}{kg})(\qty{8.0}{m/s}) = 0$. The person slides back at $v = -\qty{0.67}{m/s}$.
 :::
 
-Now return to the prediction of the person on the skateboard. The person moves backward. The two momenta are equal and opposite, so the speeds are in the inverse ratio of the masses. A person of $60\ \mathrm{kg}$ who throws a ball of $10\ \mathrm{kg}$ moves at one sixth of the speed of the ball. A heavier ball sends the person back faster, as @fig:skater-throws-ball shows. The person and the ball together keep a total momentum of zero, and the point between them that @sec:centre-of-mass calls the centre of mass does not move.
+Now return to the prediction of the person on the skateboard. The person moves backward. The two momenta are equal and opposite, so the speeds are in the inverse ratio of the masses. A person of $\qty{60}{kg}$ who throws a ball of $\qty{10}{kg}$ moves at one sixth of the speed of the ball. A heavier ball sends the person back faster, as @fig:skater-throws-ball shows. The person and the ball together keep a total momentum of zero, and the point between them that @sec:centre-of-mass calls the centre of mass does not move.
 
 ::: figure fig:skater-throws-ball {fig=m1-05-skater-throws-ball interactive=skater-throws-ball width=1}
-A person of $60\ \mathrm{kg}$ on a skateboard throws a ball at $3\ \mathrm{m/s}$, for three masses of the ball: $2\ \mathrm{kg}$, $10\ \mathrm{kg}$ and $30\ \mathrm{kg}$. The drawing shows the positions one second after the throw. The person rolls back at $0.1\ \mathrm{m/s}$, $0.5\ \mathrm{m/s}$ and $1.5\ \mathrm{m/s}$. The dashed line, at the centre of mass of the person and the ball, does not move. On the site you set the two masses and the speed of the throw.
+A person of $\qty{60}{kg}$ on a skateboard throws a ball at $\qty{3}{m/s}$, for three masses of the ball: $\qty{2}{kg}$, $\qty{10}{kg}$ and $\qty{30}{kg}$. The drawing shows the positions one second after the throw. The person rolls back at $\qty{0.1}{m/s}$, $\qty{0.5}{m/s}$ and $\qty{1.5}{m/s}$. The dashed line, at the centre of mass of the person and the ball, does not move. On the site you set the two masses and the speed of the throw.
 :::
 
 The conservation of momentum is one of the best tested laws of physics. It holds in the collisions of cars, of atoms and of elementary particles. Two limits matter later in this course. At speeds near the speed of light the momentum is not $m\mathbf{v}$, and relativity gives the right form. Between moving charges the forces are not always equal and opposite, because the electromagnetic field carries momentum too. The law then holds for the charges and the field together.
 
 ::: check chk:momentum-conservation
-1. A cart of $2.0\ \mathrm{kg}$ at $3.0\ \mathrm{m/s}$ hits a cart of $1.0\ \mathrm{kg}$ at rest, and the two stick. How fast do they move after the collision?
-2. You stand on a frozen pond with no friction, $10\ \mathrm{m}$ from the shore. How can you reach the shore?
+1. A cart of $\qty{2.0}{kg}$ at $\qty{3.0}{m/s}$ hits a cart of $\qty{1.0}{kg}$ at rest, and the two stick. How fast do they move after the collision?
+2. You stand on a frozen pond with no friction, $\qty{10}{m}$ from the shore. How can you reach the shore?
 3. A stone falls toward the ground. Is the momentum of the stone conserved? Is the momentum of the stone and the Earth together conserved?
 :::

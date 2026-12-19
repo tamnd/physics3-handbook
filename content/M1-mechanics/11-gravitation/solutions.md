@@ -32,6 +32,27 @@ title: Solutions
 4. Most of the mass of the Earth is in its dense core. As you go down through the mantle, the mass $m(r)$ inside your radius falls only a little, while $r^2$ falls faster, so $Gm(r)/r^2$ grows. In a uniform ball $m(r)$ falls as $r^3$, faster than $r^2$.
 :::
 
+::: answer chk:gravitational-potential-energy
+1. With the escape speed, \qty{11.2}{km/s}. The energy is zero far away, so at the surface $\tfrac12 v^2 = GM_\oplus/R_\oplus$, which is @eq:escape-speed.
+2. No. The kinetic energy $\tfrac12 mv^2$ is never negative. Only $U$ is negative, because its zero is at infinity, and the total energy of a bound satellite is negative too.
+3. $g_r = -\mathrm{d}\Phi/\mathrm{d}r = -\frac{GM}{2R^3}\cdot 2r = -GMr/R^3$. The minus sign says that the field points toward the centre, and its size is $GMr/R^3$.
+4. Twice as large. $M = \tfrac43\pi R^3\rho$, so $v_\text{esc} = \sqrt{2GM/R} = R\sqrt{\tfrac83\pi G\rho}$, which grows as $R$ when $\rho$ is fixed.
+:::
+
+::: answer chk:g-on-the-earth
+1. It falls by $100 \times \qty{3.086e-6}{m/s^2} = \qty{3.1e-4}{m/s^2}$, about 0.003 percent.
+2. A body at rest on the ground at the equator moves on a circle of radius $R$ about the axis, and part of the pull of gravity must give it its centripetal acceleration. At a pole the body is on the axis, and it does not move on a circle.
+3. The reading at the pole is larger, by $0.052/9.780$, about 0.5 percent.
+4. Negative. The cave holds less mass than the rock that would fill it, so its extra mass $\Delta M$ is negative.
+:::
+
+::: answer chk:cavendish
+1. By @eq:torsion-period the period of the second balance is half as long. By $\kappa\theta = GMmL/r^2$ its deflection is a quarter as large.
+2. Both the torque of gravity and the moment of inertia of the rod are proportional to $m$. The torque gives the angle, and the moment of inertia gives the torsion constant from the period, so $m$ cancels.
+3. The Earth must be denser inside than at its surface. Its mass is concentrated toward the centre, in the dense core of @fig:field-inside-earth.
+4. Only $M_\oplus$. The measured $g$ and the value of $GM_\oplus$ do not depend on our value of $G$. The mass $M_\oplus = GM_\oplus/G$ would be 1 percent smaller.
+:::
+
 ## Problems
 
 ::: answer exr:earth-moon-force
@@ -142,4 +163,92 @@ At $r = R$, $M = 4\pi\rho_0R^3(1/3 - 1/4) = \pi\rho_0R^3/3$.
 
 ::: hint exr:water-tunnel
 (a) Along the tunnel the field points to the centre from both sides. (b) In a fluid at rest the pressure changes along the tunnel as $\mathrm{d}p/\mathrm{d}x = \rho_\text{w} g_x$, where $g_x = -g_\text{s}x/R_\oplus$ is the part of the field along the tunnel and $\rho_\text{w}$ is the density of water. Integrate from the surface $x = h$, where $p = 0$, to the centre. You should find $p(0) = \rho_\text{w} g_\text{s} h^2/2R_\oplus$. (c) About $3 \times 10^{10}\ \mathrm{Pa}$, if the water does not compress. Is that a good assumption?
+:::
+
+::: answer exr:asteroid-escape
+(a) \qty{5.3}{m/s}. (b) \qty{3.1}{m/s}. (c) No.
+:::
+
+::: solution exr:asteroid-escape
+(a) The mass is $M = \tfrac43\pi R^3\rho = \qty{1.05e15}{kg}$ with $R = \qty{5.0e3}{m}$ and $\rho = \qty{2000}{kg/m^3}$. Then $v_\text{esc} = \sqrt{2GM/R} = \qty{5.3}{m/s}$.
+
+(b) A jump to the height $h = \qty{0.5}{m}$ needs $v = \sqrt{2gh} = \qty{3.1}{m/s}$.
+
+(c) Your legs give you about the same speed on the asteroid, \qty{3.1}{m/s}, which is less than the escape speed. By the energy, you would go up to the height $Rv^2/(v_\text{esc}^2 - v^2)$, about \qty{2.7}{km}, and come back after a long time. A body twice as small, with the same density, would let you jump off.
+:::
+
+::: answer exr:mgh-first-term
+(b) The second term is $-mg_\text{s}h^2/R$. (c) Up to about \qty{64}{km}.
+:::
+
+::: solution exr:mgh-first-term
+(a) $\Delta U = GMm/R - GMm/(R + h) = GMm\,h/(R(R + h))$. With $g_\text{s} = GM/R^2$ this is $mg_\text{s}h\,R/(R + h) = mg_\text{s}h/(1 + h/R)$.
+
+(b) For $h < R$, $1/(1 + h/R) = 1 - h/R + h^2/R^2 - \cdots$. So $\Delta U = mg_\text{s}h - mg_\text{s}h^2/R + \cdots$. The first term is the potential energy of Chapter 6. The second is the correction.
+
+(c) The relative error of $mg_\text{s}h$ is about $h/R$. It is 1 percent at $h = 0.01R_\oplus$, about \qty{64}{km}.
+:::
+
+::: answer exr:potential-inside-ball
+(b) $v = \sqrt{3GM/R} = \sqrt{3/2}\,v_\text{esc}$, about \qty{13.7}{km/s} for the Earth.
+:::
+
+::: hint exr:potential-inside-ball
+(a) Inside the ball $\mathrm{d}\Phi/\mathrm{d}r = +GMr/R^3$, by @eq:field-from-potential and @eq:field-uniform-ball. Integrate from $r$ to $R$, and use $\Phi(R) = -GM/R$ so that the potential is continuous at the surface. (b) The ball must reach infinity with $E \ge 0$, so $\tfrac12 v^2 \ge -\Phi(0)$. You should find $\Phi(0) = -\tfrac32 GM/R$, and a speed $\sqrt{3/2} = 1.22$ times the escape speed from the surface.
+:::
+
+::: answer exr:plane-weight
+(a) About \qty{2.2}{N}. (b) About \qty{0.22}{kg}. (c) Yes in principle, but the motion of the plane in the air moves the reading far more.
+:::
+
+::: solution exr:plane-weight
+(a) By @eq:g-height-linear the field at $h = \qty{1.0e4}{m}$ is smaller by the fraction $2h/R_\oplus = 0.0031$. The weight on the ground is $mg = \qty{70}{kg} \times \const{g} = \qty{687}{N}$, so the weight in the plane is smaller by $0.0031 \times 687\ \mathrm{N} = \qty{2.2}{N}$.
+
+(b) The scale shows the force divided by the standard $g$, so the reading falls by $0.0031 \times 70\ \mathrm{kg} = \qty{0.22}{kg}$.
+
+(c) The change is twice the step of the scale. So a scale on the floor of a plane in calm air could show it. In real flight each small bump of the air changes the reading by more. When the plane accelerates up or down, the scale measures the force of the floor, not the weight (Chapter 4, apparent weight).
+:::
+
+::: answer exr:pendulum-clock
+(a) Hanoi \qty{9.787}{m/s^2}, Oslo \qty{9.819}{m/s^2}. (b) It gains about \qty{142}{s} each day. (c) Longer by 0.33 percent.
+:::
+
+::: solution exr:pendulum-clock
+(a) At $21.0^\circ$, $\sin^2\lambda = 0.1284$ and $\sin^2 2\lambda = 0.448$, so $g = \qty{9.787}{m/s^2}$. At $59.9^\circ$, $\sin^2\lambda = 0.7487$ and $\sin^2 2\lambda = 0.752$, so $g = \qty{9.819}{m/s^2}$.
+
+(b) $g$ is larger in Oslo by the fraction $0.032/9.787 = 0.0033$. The period of a pendulum is $T = 2\pi\sqrt{L/g}$, so it is shorter by half that fraction, 0.0016. The clock counts swings, so it runs fast. In one day it gains $0.0016 \times \qty{86400}{s}$, about \qty{142}{s}.
+
+(c) The period stays the same if $L/g$ stays the same, so the pendulum must be longer by the same fraction as $g$, 0.33 percent. For a pendulum near \qty{1}{m} long that is about \qty{3}{mm}.
+:::
+
+::: answer exr:mountain-plumb
+About 16 seconds of arc.
+:::
+
+::: solution exr:mountain-plumb
+The mass of the ball is $M = \tfrac43\pi R^3\rho$, about $\tfrac43\pi\times 10^9 \times 2700\ \mathrm{kg} \approx 1.1 \times 10^{13}\ \mathrm{kg}$. At the distance \qty{1}{km} its field is $GM/d^2 \approx 7.5 \times 10^{-4}\ \mathrm{m/s^2}$, horizontal. The plumb line hangs along the sum of this field and $g$, so it turns by the angle $\qty{7.5e-4}{m/s^2}/\const{g} \approx \qty{7.7e-5}{rad}$, about 16 seconds of arc. The model of a ball is rough: a real hill is wide and low, and most of its mass is farther away, so the true angle is smaller. The ratio of the pull of the hill to the pull of the Earth gives the ratio of the density of the hill to the mean density of the Earth. So such a measurement weighs the Earth, as the balance of Cavendish does.
+:::
+
+::: answer exr:cavendish-wires
+(a) First six: 5.31, $u = 0.12$. Last 23: 5.48, $u = 0.040$. (b) No: the difference 0.17 is 1.4 times its uncertainty 0.13.
+:::
+
+::: solution exr:cavendish-wires
+(a) The first six values have the mean 5.312 and the standard deviation 0.293, so $u_1 = 0.293/\sqrt6 = 0.12$. The last 23 have the mean 5.483 and the standard deviation 0.190, so $u_2 = 0.190/\sqrt{23} = 0.040$.
+
+(b) The difference is $5.483 - 5.312 = 0.17$, with the uncertainty $\sqrt{u_1^2 + u_2^2} = 0.13$. It is 1.4 times its uncertainty, less than twice. The data do not show that the first wire gave different values.
+
+(c) All 29: nothing in the data shows that the first six are wrong, and more values give a smaller $u$; the mean is 5.448(41). The last 23: the apparatus changed, and an unknown error of the first wire could be in the first six; the mean is 5.483(40). Both are defensible if you state the choice before you look at the result. The value of today, 5.513, lies within one uncertainty of the mean of the last 23 and 1.6 uncertainties from the mean of all 29.
+:::
+
+::: answer exr:lab-g-result
+(a) $g = \qty{9.786(10)}{m/s^2}$. (b) The normal gravity is \qty{9.787}{m/s^2}; the two agree within 0.1 of the uncertainty. (c) It lowers $g$ by at most 0.1 percent, about one uncertainty.
+:::
+
+::: solution exr:lab-g-result
+(a) By @eq:phone-pendulum-line the slope is $b = 4\pi^2/g$, so $g = 4\pi^2/b = \qty{9.786}{m/s^2}$. The relative uncertainty of $g$ is that of $b$, $0.004/4.034 = 0.10$ percent, so $u = \qty{0.010}{m/s^2}$.
+
+(b) At $21.0^\circ$, @eq:normal-gravity gives \qty{9.7870}{m/s^2} at sea level. The height of \qty{15}{m} takes off $15 \times \qty{3.086e-6}{m/s^2} = \qty{0.00005}{m/s^2}$, so the normal gravity is \qty{9.787}{m/s^2}. The difference is \qty{0.001}{m/s^2}, a tenth of $u$. The lab agrees with the formula.
+
+(c) At the amplitude $\theta_0 = 5^\circ = 0.087$ rad the period is longer by $\theta_0^2/16 = 0.05$ percent, and $T^2$ by 0.1 percent. So the $g$ of the lab is too small by at most 0.1 percent, \qty{0.009}{m/s^2}. The amplitude falls during the 20 swings, so the true effect is smaller. It is close to the uncertainty of (a), so a careful reader would start the swings at a smaller amplitude or correct for it.
 :::

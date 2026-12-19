@@ -72,3 +72,29 @@ symbols:
     macro: 'q_\text{enc}'
     meaning: the charge enclosed by a closed surface
     volume: E1
+  # E1 Electricity and Magnetism, chapter 4
+  - latex: 'U'
+    meaning: the electric potential energy of a set of charges
+    concept: electric-potential-energy
+    volume: E1
+  - latex: 'W'
+    meaning: the work done on a charge by the electric force
+    volume: E1
+  - latex: 'V'
+    meaning: the electric potential
+    concept: electric-potential
+    volume: E1
+  - latex: '\Delta V'
+    macro: '\Delta V'
+    meaning: the potential difference, or voltage, between two points
+    concept: volt
+    volume: E1
+  - latex: '\nabla V'
+    macro: '\nabla V'
+    meaning: the gradient of the potential
+    concept: potential-gradient
+    volume: E1
+  - latex: 'E_\mathrm{b}'
+    macro: 'E_\mathrm{b}'
+    meaning: the breakdown field of air
+    volume: E1

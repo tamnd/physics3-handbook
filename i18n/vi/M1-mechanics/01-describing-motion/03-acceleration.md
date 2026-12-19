@@ -1,12 +1,12 @@
 ---
 title: Gia tốc
 source: content/M1-mechanics/01-describing-motion/03-acceleration.md
-source_hash: "b16d43f3"
+source_hash: "3358e5ce"
 translator: agent:m1ch01
 reviewed_by: ""
 ---
 
-Quả bóng rơi ở @sec:velocity có vận tốc $v = g t$. Sau 0,1 s nó rơi với 0,98 m/s, sau 0,2 s với 1,96 m/s, và vận tốc của nó tăng thêm 9,81 m/s sau mỗi giây. Vận tốc của Bolt tăng nhanh trong 2 s đầu rồi giữ ở gần 12 m/s. Một ô tô dừng ở đèn đỏ có vận tốc bằng không, và một lúc sau nó chuyển động. Trong mỗi trường hợp vận tốc thay đổi, và tốc độ của sự thay đổi đó là đại lượng thứ ba của chuyển động.
+Quả bóng rơi ở @sec:velocity có vận tốc $v = g t$. Sau \qty{0.1}{s} nó rơi với \qty{0.98}{m/s}, sau \qty{0.2}{s} với \qty{1.96}{m/s}, và vận tốc của nó tăng thêm \qty{9.81}{m/s} sau mỗi giây. Vận tốc của Bolt tăng nhanh trong \qty{2}{s} đầu rồi giữ ở gần \qty{12}{m/s}. Một ô tô dừng ở đèn đỏ có vận tốc bằng không, và một lúc sau nó chuyển động. Trong mỗi trường hợp vận tốc thay đổi, và tốc độ của sự thay đổi đó là đại lượng thứ ba của chuyển động.
 
 ## Gia tốc trung bình và gia tốc {#sec:rate-of-change-of-velocity}
 
@@ -16,7 +16,7 @@ $$ \bar a = \frac{\Delta v}{\Delta t} = \frac{v_2 - v_1}{t_2 - t_1}. $$ {#eq:ave
 Đơn vị SI là mét trên giây trên giây, $(\mathrm{m/s})/\mathrm{s} = \mathrm{m/s^2}$.
 :::
 
-Một ô tô tăng tốc từ trạng thái nghỉ lên 100 km/h trong 8,0 s có $\Delta v = 100\ \mathrm{km/h} = 27{,}8\ \mathrm{m/s}$, và [gia tốc trung bình]{.idx} của nó là $27{,}8\ \mathrm{m/s} / 8{,}0\ \mathrm{s} = 3{,}5\ \mathrm{m/s^2}$. Trung bình, sau mỗi giây vận tốc của xe tăng thêm 3,5 m/s. Chính đơn vị đã nói điều này: mét trên giây, trên mỗi giây.
+Một ô tô tăng tốc từ trạng thái nghỉ lên \qty{100}{km/h} trong \qty{8.0}{s} có $\Delta v = \qty{100}{km/h} = \qty{27.8}{m/s}$, và [gia tốc trung bình]{.idx} của nó là $\qty{27.8}{m/s} / \qty{8.0}{s} = \qty{3.5}{m/s^2}$. Trung bình, sau mỗi giây vận tốc của xe tăng thêm \qty{3.5}{m/s}. Chính đơn vị đã nói điều này: mét trên giây, trên mỗi giây.
 
 Tại một thời điểm, ta lấy giới hạn, như đã làm với vận tốc.
 
@@ -26,11 +26,11 @@ $$ a(t) = \lim_{\Delta t \to 0} \frac{v(t + \Delta t) - v(t)}{\Delta t} = \frac{
 Đơn vị SI của nó là $\mathrm{m/s^2}$.
 :::
 
-Gia tốc là hệ số góc của tiếp tuyến với đồ thị $v$-$t$. Nó cũng là đạo hàm bậc hai của vị trí. Với quả bóng rơi, $v = g t$ nên $a = g = 9{,}81\ \mathrm{m/s^2}$ tại mọi thời điểm. Gia tốc của nó không đổi.
+Gia tốc là hệ số góc của tiếp tuyến với đồ thị $v$-$t$. Nó cũng là đạo hàm bậc hai của vị trí. Với quả bóng rơi, $v = g t$ nên $a = g = \qty{9.81}{m/s^2}$ tại mọi thời điểm. Gia tốc của nó không đổi.
 
 Bây giờ hãy nhìn lại các khoảng cách trên @fig:opening-strobe. Gọi $d_{n-1}$, $d_n$ và $d_{n+1}$ là ba vị trí liên tiếp, cách nhau một bước thời gian $\Delta t$. Hai khoảng cách là $d_n - d_{n-1}$ và $d_{n+1} - d_n$. Mỗi khoảng cách chia cho $\Delta t$ là một vận tốc trung bình, và độ biến thiên của hai vận tốc này chia cho $\Delta t$ là một gia tốc trung bình:
 $$ a \approx \frac{(d_{n+1} - d_n) - (d_n - d_{n-1})}{\Delta t^2} = \frac{d_{n+1} - 2 d_n + d_{n-1}}{\Delta t^2}. $$ {#eq:second-difference}
-Với quy luật $d = \tfrac12 g t^2$, [sai phân bậc hai]{.idx} này đúng bằng $g$, với mọi $n$ và mọi $\Delta t$ (@chk:acceleration yêu cầu bạn chứng minh điều đó). Vậy mỗi khoảng cách dài hơn khoảng cách trước nó một đoạn $g\,\Delta t^2 = 9{,}81\ \mathrm{m/s^2} \times (0{,}05\ \mathrm{s})^2 = 2{,}45\ \mathrm{cm}$. Đây là quy luật ở phần mở đầu. Các khoảng cách tăng đều nghĩa là gia tốc không đổi.
+Với quy luật $d = \tfrac12 g t^2$, [sai phân bậc hai]{.idx} này đúng bằng $g$, với mọi $n$ và mọi $\Delta t$ (@chk:acceleration yêu cầu bạn chứng minh điều đó). Vậy mỗi khoảng cách dài hơn khoảng cách trước nó một đoạn $g\,\Delta t^2 = \const{g} \times (\qty{0.05}{s})^2 = \qty{2.45}{cm}$. Đây là quy luật ở phần mở đầu. Các khoảng cách tăng đều nghĩa là gia tốc không đổi.
 
 ## Ký hiệu dấu chấm {#sec:dot-notation}
 
@@ -61,38 +61,38 @@ Quy tắc này trả lời câu hỏi ở phần mở đầu. Một quả bóng 
 Mỗi chuyển động có ba đồ thị: $x$ theo $t$, $v$ theo $t$ và $a$ theo $t$. Hệ số góc của đồ thị thứ nhất là giá trị của đồ thị thứ hai, và hệ số góc của đồ thị thứ hai là giá trị của đồ thị thứ ba. Gia tốc cũng thể hiện qua hình dạng của đồ thị $x$-$t$. Ở nơi $a > 0$, hệ số góc của $x$ tăng và đồ thị cong lên. Ở nơi $a < 0$, đồ thị cong xuống. Ở nơi $a = 0$, đồ thị thẳng. @fig:xt-vt-at-stack vẽ ba đồ thị của một ô tô trên cùng một trục thời gian.
 
 ::: figure fig:xt-vt-at-stack {fig=m1-01-xt-vt-at-stack width=0.85 interactive=xt-vt-at-stack}
-Ba đồ thị của một ô tô trên cùng một trục thời gian. Xe tăng tốc từ trạng thái nghỉ với $2{,}5\ \mathrm{m/s^2}$ trong 4 s, chạy đều 10 m/s trong 6 s, rồi hãm phanh với $-2\ \mathrm{m/s^2}$ trong 5 s đến khi dừng. Đường nét đứt là con trỏ thời gian tại 12 s, ở đó $x = 96\ \mathrm{m}$, $v = 6\ \mathrm{m/s}$ và $a = -2\ \mathrm{m/s^2}$. Trên trang web, bạn kéo con trỏ và một ô tô chạy trên đường ray phía trên các đồ thị.
+Ba đồ thị của một ô tô trên cùng một trục thời gian. Xe tăng tốc từ trạng thái nghỉ với $\qty{2.5}{m/s^2}$ trong \qty{4}{s}, chạy đều \qty{10}{m/s} trong \qty{6}{s}, rồi hãm phanh với $-\qty{2}{m/s^2}$ trong \qty{5}{s} đến khi dừng. Đường nét đứt là con trỏ thời gian tại \qty{12}{s}, ở đó $x = \qty{96}{m}$, $v = \qty{6}{m/s}$ và $a = -\qty{2}{m/s^2}$. Trên trang web, bạn kéo con trỏ và một ô tô chạy trên đường ray phía trên các đồ thị.
 :::
 
-Hãy đọc hình từ dưới lên. Trong 4 s đầu, gia tốc không đổi và bằng $2{,}5\ \mathrm{m/s^2}$. Vì vậy vận tốc tăng theo một đường thẳng đến 10 m/s, và vị trí cong lên đến 20 m. Từ 4 s đến 10 s, gia tốc bằng không, vận tốc không đổi và vị trí tăng theo một đường thẳng đến 80 m. Từ 10 s đến 15 s, gia tốc là $-2\ \mathrm{m/s^2}$. Vận tốc giảm theo một đường thẳng về không, và vị trí cong xuống đến 105 m rồi dừng ở đó. Đồ thị $a$-$t$ nhảy bậc tại 4 s và tại 10 s. Đây là một mô hình. Một ô tô thật thay đổi gia tốc trong một phần nhỏ của giây, nên đồ thị của nó có những đoạn dốc chứ không có bước nhảy.
+Hãy đọc hình từ dưới lên. Trong \qty{4}{s} đầu, gia tốc không đổi và bằng $\qty{2.5}{m/s^2}$. Vì vậy vận tốc tăng theo một đường thẳng đến \qty{10}{m/s}, và vị trí cong lên đến \qty{20}{m}. Từ \qty{4}{s} đến \qty{10}{s}, gia tốc bằng không, vận tốc không đổi và vị trí tăng theo một đường thẳng đến \qty{80}{m}. Từ \qty{10}{s} đến \qty{15}{s}, gia tốc là $-\qty{2}{m/s^2}$. Vận tốc giảm theo một đường thẳng về không, và vị trí cong xuống đến \qty{105}{m} rồi dừng ở đó. Đồ thị $a$-$t$ nhảy bậc tại \qty{4}{s} và tại \qty{10}{s}. Đây là một mô hình. Một ô tô thật thay đổi gia tốc trong một phần nhỏ của giây, nên đồ thị của nó có những đoạn dốc chứ không có bước nhảy.
 
 ::: example ex:cart-acceleration (Gia tốc của xe)
 Tìm gia tốc của xe trong @ex:cart, thời điểm gia tốc bằng không, và cho biết khi nào xe nhanh dần, khi nào xe chậm dần.
 
-Từ $v(t) = 0{,}75\,t^2 - 6\,t + 9$, gia tốc là $a(t) = 1{,}5\,t - 6$, tính bằng $\mathrm{m/s^2}$ với $t$ tính bằng giây. Nó bằng không tại $t = 4\ \mathrm{s}$, âm trước thời điểm đó và dương sau thời điểm đó.
+Từ $v(t) = 0{,}75\,t^2 - 6\,t + 9$, gia tốc là $a(t) = 1{,}5\,t - 6$, tính bằng $\mathrm{m/s^2}$ với $t$ tính bằng giây. Nó bằng không tại $t = \qty{4}{s}$, âm trước thời điểm đó và dương sau thời điểm đó.
 
-So sánh các dấu. Từ 0 đến 2 s, $v > 0$ và $a < 0$: xe đi tới và chậm dần. Từ 2 s đến 4 s, $v < 0$ và $a < 0$: xe lùi và nhanh dần. Từ 4 s đến 6 s, $v < 0$ và $a > 0$: xe lùi và chậm dần. Từ 6 s đến 8 s, cả hai đều dương và xe nhanh dần. Tại 4 s, xe lùi nhanh nhất, với 3 m/s, và đồ thị $x$-$t$ chuyển từ cong xuống sang cong lên. @fig:cart-three-graphs vẽ ba đồ thị.
+So sánh các dấu. Từ 0 đến \qty{2}{s}, $v > 0$ và $a < 0$: xe đi tới và chậm dần. Từ \qty{2}{s} đến \qty{4}{s}, $v < 0$ và $a < 0$: xe lùi và nhanh dần. Từ \qty{4}{s} đến \qty{6}{s}, $v < 0$ và $a > 0$: xe lùi và chậm dần. Từ \qty{6}{s} đến \qty{8}{s}, cả hai đều dương và xe nhanh dần. Tại \qty{4}{s}, xe lùi nhanh nhất, với \qty{3}{m/s}, và đồ thị $x$-$t$ chuyển từ cong xuống sang cong lên. @fig:cart-three-graphs vẽ ba đồ thị.
 :::
 
 ::: figure fig:cart-three-graphs {fig=m1-01-cart-three-graphs width=0.85}
-Vị trí, vận tốc và gia tốc của xe trong @ex:cart. Đường nét đứt tại 4 s đánh dấu $a = 0$. Ở đó vận tốc có giá trị nhỏ nhất, $-3\ \mathrm{m/s}$, và đồ thị $x$-$t$ chuyển từ cong xuống sang cong lên.
+Vị trí, vận tốc và gia tốc của xe trong @ex:cart. Đường nét đứt tại \qty{4}{s} đánh dấu $a = 0$. Ở đó vận tốc có giá trị nhỏ nhất, $-\qty{3}{m/s}$, và đồ thị $x$-$t$ chuyển từ cong xuống sang cong lên.
 :::
 
 ## Gia tốc từ số liệu {#sec:acceleration-from-data}
 
-Từ các vận tốc của Bolt trên @fig:bolt-velocity, ta có thể tính gia tốc của anh. Gán mỗi vận tốc trung bình cho thời điểm giữa của khoảng thời gian tương ứng, rồi lấy độ biến thiên vận tốc giữa hai khoảng liền nhau chia cho độ biến thiên của các thời điểm giữa. Hai khoảng đầu tiên cho $\bar a = (10{,}10\ \mathrm{m/s} - 5{,}73\ \mathrm{m/s}) / (2{,}24\ \mathrm{s} - 0{,}87\ \mathrm{s}) = 3{,}2\ \mathrm{m/s^2}$.
+Từ các vận tốc của Bolt trên @fig:bolt-velocity, ta có thể tính gia tốc của anh. Gán mỗi vận tốc trung bình cho thời điểm giữa của khoảng thời gian tương ứng, rồi lấy độ biến thiên vận tốc giữa hai khoảng liền nhau chia cho độ biến thiên của các thời điểm giữa. Hai khoảng đầu tiên cho $\bar a = (\qty{10.10}{m/s} - \qty{5.73}{m/s}) / (\qty{2.24}{s} - \qty{0.87}{s}) = \qty{3.2}{m/s^2}$.
 
-Lúc xuất phát, gia tốc lớn hơn. Bolt xuất phát từ trạng thái nghỉ. Lấy vận tốc trung bình của anh trên 10 m đầu, 5,7 m/s, làm vận tốc tại thời điểm giữa, 0,87 s sau khi anh rời bàn đạp. Khi đó gia tốc trung bình của anh trong 0,87 s đầu vào khoảng $(5{,}7\ \mathrm{m/s}) / (0{,}87\ \mathrm{s}) = 6{,}6\ \mathrm{m/s^2}$. @fig:bolt-acceleration cho cả chín giá trị.
+Lúc xuất phát, gia tốc lớn hơn. Bolt xuất phát từ trạng thái nghỉ. Lấy vận tốc trung bình của anh trên \qty{10}{m} đầu, \qty{5.7}{m/s}, làm vận tốc tại thời điểm giữa, \qty{0.87}{s} sau khi anh rời bàn đạp. Khi đó gia tốc trung bình của anh trong \qty{0.87}{s} đầu vào khoảng $(\qty{5.7}{m/s}) / (\qty{0.87}{s}) = \qty{6.6}{m/s^2}$. @fig:bolt-acceleration cho cả chín giá trị.
 
 ::: figure fig:bolt-acceleration {fig=m1-01-bolt-acceleration width=0.85}
-Gia tốc trung bình của Bolt giữa các thời điểm giữa của hai đoạn 10 m liền nhau, từ @fig:bolt-velocity. Các vạch sai số đến từ độ bất định của các thời điểm. Sau khoảng 5 s, các giá trị phân tán quanh không, và các vạch sai số của chúng, khoảng $0{,}9\ \mathrm{m/s^2}$, lớn hơn chính các giá trị.
+Gia tốc trung bình của Bolt giữa các thời điểm giữa của hai đoạn \qty{10}{m} liền nhau, từ @fig:bolt-velocity. Các vạch sai số đến từ độ bất định của các thời điểm. Sau khoảng \qty{5}{s}, các giá trị phân tán quanh không, và các vạch sai số của chúng, khoảng $\qty{0.9}{m/s^2}$, lớn hơn chính các giá trị.
 :::
 
-Giá trị thứ nhất là $3{,}2 \pm 0{,}3\ \mathrm{m/s^2}$ và giá trị thứ hai là $1{,}1 \pm 0{,}6\ \mathrm{m/s^2}$. Sau khoảng 5 s, các giá trị nằm giữa $-0{,}2$ và $0{,}2\ \mathrm{m/s^2}$, với vạch sai số khoảng $0{,}9\ \mathrm{m/s^2}$. Hai vận tốc trong một hiệu số có chung một thời điểm, nên sai số của chúng không độc lập. Nếu thời điểm đó bị trễ, vận tốc thứ nhất quá nhỏ và vận tốc thứ hai quá lớn, và sai số của hiệu số lớn hơn so với khi các sai số độc lập. Số liệu không cho biết Bolt nhanh lên hay chậm đi một chút ở cuối cuộc đua. Mỗi hiệu số chia cho một khoảng thời gian ngắn, và sai số tăng lên sau mỗi bước. Sai số 0,02 s trên một thời điểm cho khoảng 3 phần trăm trên một vận tốc, và một sai số lớn hơn nhiều trên một gia tốc. Đây là một quy tắc chung của số liệu. Mỗi lần lấy đạo hàm của một bản ghi có nhiễu, ta được một kết quả nhiễu hơn bản ghi. @sec:sensor-data đo hiệu ứng này. Mục đó cũng cho thấy bước ngược lại, từ gia tốc về vị trí, ở đó nhiễu ngẫu nhiên triệt tiêu một phần nhưng một sai số không đổi lại tăng dần.
+Giá trị thứ nhất là $3{,}2 \pm 0{,}3\ \mathrm{m/s^2}$ và giá trị thứ hai là $1{,}1 \pm 0{,}6\ \mathrm{m/s^2}$. Sau khoảng \qty{5}{s}, các giá trị nằm giữa $-0{,}2$ và $\qty{0.2}{m/s^2}$, với vạch sai số khoảng $\qty{0.9}{m/s^2}$. Hai vận tốc trong một hiệu số có chung một thời điểm, nên sai số của chúng không độc lập. Nếu thời điểm đó bị trễ, vận tốc thứ nhất quá nhỏ và vận tốc thứ hai quá lớn, và sai số của hiệu số lớn hơn so với khi các sai số độc lập. Số liệu không cho biết Bolt nhanh lên hay chậm đi một chút ở cuối cuộc đua. Mỗi hiệu số chia cho một khoảng thời gian ngắn, và sai số tăng lên sau mỗi bước. Sai số \qty{0.02}{s} trên một thời điểm cho khoảng 3 phần trăm trên một vận tốc, và một sai số lớn hơn nhiều trên một gia tốc. Đây là một quy tắc chung của số liệu. Mỗi lần lấy đạo hàm của một bản ghi có nhiễu, ta được một kết quả nhiễu hơn bản ghi. @sec:sensor-data đo hiệu ứng này. Mục đó cũng cho thấy bước ngược lại, từ gia tốc về vị trí, ở đó nhiễu ngẫu nhiên triệt tiêu một phần nhưng một sai số không đổi lại tăng dần.
 
 ::: check chk:acceleration
-1. Một đoàn tàu chậm dần từ 30 m/s xuống 18 m/s trong 40 s trên một đường ray thẳng. Tìm gia tốc trung bình của nó.
-2. Một chất điểm có $x(t) = 4t - t^2$, với $x$ tính bằng mét và $t$ tính bằng giây. Tìm gia tốc của nó. Tại $t = 3\ \mathrm{s}$, nó nhanh dần hay chậm dần?
+1. Một đoàn tàu chậm dần từ \qty{30}{m/s} xuống \qty{18}{m/s} trong \qty{40}{s} trên một đường ray thẳng. Tìm gia tốc trung bình của nó.
+2. Một chất điểm có $x(t) = 4t - t^2$, với $x$ tính bằng mét và $t$ tính bằng giây. Tìm gia tốc của nó. Tại $t = \qty{3}{s}$, nó nhanh dần hay chậm dần?
 3. Chứng minh rằng sai phân bậc hai @eq:second-difference của $d = \tfrac12 g t^2$ đúng bằng $g$ với mọi $n$ và mọi $\Delta t$.
-4. Một đèn chớp lóe sáng sau mỗi 0,10 s chiếu vào một quả bóng rơi. Mỗi khoảng cách giữa hai ảnh dài hơn khoảng cách trước nó bao nhiêu?
+4. Một đèn chớp lóe sáng sau mỗi \qty{0.10}{s} chiếu vào một quả bóng rơi. Mỗi khoảng cách giữa hai ảnh dài hơn khoảng cách trước nó bao nhiêu?
 :::
