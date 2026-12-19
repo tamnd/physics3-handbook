@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Lấy một cuộn băng dính trong. Dán một dải dài khoảng $15\ \mathrm{cm}$ lên một mặt bàn khô, rồi ép một dải thứ hai lên trên nó. Bóc cả cặp khỏi mặt bàn, rồi giật nhanh hai dải ra khỏi nhau. Đánh dấu dải trên là T và dải dưới là B. Làm thêm một cặp T và B theo cùng cách đó, rồi treo bốn dải lên mép một cái kệ.
+Lấy một cuộn băng dính trong. Dán một dải dài khoảng $\qty{15}{cm}$ lên một mặt bàn khô, rồi ép một dải thứ hai lên trên nó. Bóc cả cặp khỏi mặt bàn, rồi giật nhanh hai dải ra khỏi nhau. Đánh dấu dải trên là T và dải dưới là B. Làm thêm một cặp T và B theo cùng cách đó, rồi treo bốn dải lên mép một cái kệ.
 
 ::: lab lab:chg-tape (Các dải băng dính) {kind=activity kit=kitchen}
 Đưa hai dải T lại gần nhau: chúng lệch ra xa nhau. Hai dải B cũng lệch ra xa nhau. Một dải T và một dải B lệch lại gần nhau. Sau đó đưa ngón tay lại gần từng dải: dải nào cũng lệch về phía ngón tay. Một dải vừa kéo ra từ cuộn và chưa dán vào đâu bị ngón tay hút, nhưng nó gần như không đẩy hay hút các dải khác. Ghi kết quả vào một bảng ba nhân ba: T, B và ngón tay dọc theo mỗi cạnh, với "đẩy", "hút" hoặc "không gì cả" trong mỗi ô.
@@ -30,7 +30,7 @@ Ta gọi **điện tích** $q$ của một vật là tính chất gây ra lực 
 
 Loại nào là dương là một sự lựa chọn. Franklin chọn thuỷ tinh cọ xát với lụa là dương. Với lựa chọn đó, một quả bóng cao su cọ lên tóc trở thành âm, và electron, được tìm ra hơn một thế kỉ sau, có điện tích âm. Lựa chọn này hơi kém may, vì điện tích di chuyển trong dây kim loại là điện tích âm của electron. Đã quá muộn để đổi, và không điều gì trong vật lí phụ thuộc vào nó.
 
-Coulomb là một điện tích lớn so với một vật cọ xát. Một quả bóng bay cọ lên tóc mang vài phần mười microcoulomb, khoảng $3 \times 10^{-7}\ \mathrm{C}$, như bạn sẽ đo ở @sec:chg-balloon-lab. Từ năm 2019, SI định nghĩa coulomb thông qua điện tích nguyên tố của @sec:chg-conservation.
+Coulomb là một điện tích lớn so với một vật cọ xát. Một quả bóng bay cọ lên tóc mang vài phần mười microcoulomb, khoảng $\qty{3e-7}{C}$, như bạn sẽ đo ở @sec:chg-balloon-lab. Từ năm 2019, SI định nghĩa coulomb thông qua điện tích nguyên tố của @sec:chg-conservation.
 
 ## Dãy ma sát điện
 

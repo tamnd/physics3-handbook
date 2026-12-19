@@ -13,14 +13,14 @@ Cách bố trí. Hai quả bóng bay giống nhau treo vào cùng một điểm.
 :::
 
 ::: lab lab:chg-balloon (Điện tích trên một quả bóng bay) {kind=home kit=kitchen}
-*Dụng cụ.* Hai quả bóng bay tròn giống nhau, đường kính khoảng $25\ \mathrm{cm}$ khi thổi căng; chỉ mảnh và bền; băng dính; một cây thước hoặc một thước dây; một cái cân nhà bếp đọc được đến $0{,}1\ \mathrm{g}$ hoặc chính xác hơn. Bạn cũng cần camera của điện thoại và một chiếc áo len hoặc mái tóc khô. Hãy làm vào một ngày khô ráo: không khí ẩm làm điện tích thoát đi chỉ trong vài giây.
+*Dụng cụ.* Hai quả bóng bay tròn giống nhau, đường kính khoảng $\qty{25}{cm}$ khi thổi căng; chỉ mảnh và bền; băng dính; một cây thước hoặc một thước dây; một cái cân nhà bếp đọc được đến $\qty{0.1}{g}$ hoặc chính xác hơn. Bạn cũng cần camera của điện thoại và một chiếc áo len hoặc mái tóc khô. Hãy làm vào một ngày khô ráo: không khí ẩm làm điện tích thoát đi chỉ trong vài giây.
 
 *Các bước.*
 
 1. Thổi hai quả bóng bay to bằng nhau rồi buộc lại. Cân từng quả. Cân chỉ trọng lượng của lớp cao su trừ đi lực đẩy Archimedes của không khí; đó chính là lực hướng xuống mà bạn cần.
 2. Buộc một sợi chỉ vào mỗi quả bóng và dán hai đầu tự do vào cùng một điểm dưới một cái kệ, sao cho hai quả bóng treo cạnh nhau và chạm nhau. Đo $L$, khoảng cách từ điểm treo đến tâm của mỗi quả bóng.
 3. Cọ toàn bộ bề mặt của mỗi quả bóng bằng len, với số lần cọ như nhau cho cả hai quả. Để chúng treo tự do. Chúng đẩy nhau ra xa rồi đứng yên.
-4. Giữ cây thước phía sau hai quả bóng, trong mặt phẳng của chúng, và chụp ảnh từ khoảng cách ít nhất $2\ \mathrm{m}$, ở độ cao của hai tâm. Đọc $d$, khoảng cách giữa hai tâm, trên tấm ảnh.
+4. Giữ cây thước phía sau hai quả bóng, trong mặt phẳng của chúng, và chụp ảnh từ khoảng cách ít nhất $\qty{2}{m}$, ở độ cao của hai tâm. Đọc $d$, khoảng cách giữa hai tâm, trên tấm ảnh.
 5. Lặp lại bước 3 và bước 4 năm lần. Giữa các lần đo, làm hai quả bóng mất điện tích bằng cách dùng bàn tay ẩm chạm lên khắp bề mặt của chúng.
 
 ::: safety
@@ -47,12 +47,12 @@ q = d \sqrt{\frac{mg\tan\theta}{k}}.
 $$ {#eq:chg-balloon-charge}
 
 ::: example ex:chg-balloon-data (Dữ liệu: một lần đo)
-Trong một lần đo, mỗi quả bóng có $m = 3{,}0\ \mathrm{g}$, các sợi chỉ dài $L = 1{,}00\ \mathrm{m}$, và hai tâm cách nhau $d = 0{,}40\ \mathrm{m}$. Tìm $q$.
+Trong một lần đo, mỗi quả bóng có $m = \qty{3.0}{g}$, các sợi chỉ dài $L = \qty{1.00}{m}$, và hai tâm cách nhau $d = \qty{0.40}{m}$. Tìm $q$.
 
-Trước hết $\sin\theta = 0{,}40/2{,}00 = 0{,}20$, nên $\theta = 11{,}5^\circ$ và $\tan\theta = 0{,}204$. Lực đẩy là $F = mg\tan\theta = (3{,}0 \times 10^{-3}\ \mathrm{kg})(9{,}81\ \mathrm{m/s^2})(0{,}204) = 6{,}0 \times 10^{-3}\ \mathrm{N}$. Khi đó
+Trước hết $\sin\theta = 0{,}40/2{,}00 = 0{,}20$, nên $\theta = 11{,}5^\circ$ và $\tan\theta = 0{,}204$. Lực đẩy là $F = mg\tan\theta = (\qty{3.0e-3}{kg})(\qty{9.81}{m/s^2})(0{,}204) = \qty{6.0e-3}{N}$. Khi đó
 
 $$
-q = 0.40\ \mathrm{m} \times \sqrt{\frac{6.0 \times 10^{-3}\ \mathrm{N}}{8.99 \times 10^{9}\ \mathrm{N\,m^2/C^2}}} = 3.3 \times 10^{-7}\ \mathrm{C},
+q = \qty{0.40}{m} \times \sqrt{\frac{\qty{6.0e-3}{N}}{\qty{8.99e9}{N m^2/C^2}}} = \qty{3.3e-7}{C},
 $$
 
 tức là một phần ba microcoulomb trên mỗi quả bóng, hay khoảng $2 \times 10^{12}$ electron thừa.
@@ -66,13 +66,13 @@ $$
 \frac{\delta q}{q} = \sqrt{\left(\frac{3}{2}\frac{\delta d}{d}\right)^2 + \left(\frac{1}{2}\frac{\delta m}{m}\right)^2 + \left(\frac{1}{2}\frac{\delta L}{L}\right)^2}.
 $$ {#eq:chg-balloon-error}
 
-Với $\delta d = 1\ \mathrm{cm}$, $\delta m = 0{,}1\ \mathrm{g}$ và $\delta L = 1\ \mathrm{cm}$, ba số hạng lần lượt là 3,8 phần trăm, 1,7 phần trăm và 0,5 phần trăm, và $\delta q / q$ vào khoảng 4 phần trăm.
+Với $\delta d = \qty{1}{cm}$, $\delta m = \qty{0.1}{g}$ và $\delta L = \qty{1}{cm}$, ba số hạng lần lượt là 3,8 phần trăm, 1,7 phần trăm và 0,5 phần trăm, và $\delta q / q$ vào khoảng 4 phần trăm.
 
 Mô hình là một nguồn sai số lớn hơn. Điện tích không nằm ở tâm mỗi quả bóng: nó nằm trên phần cao su đã cọ xát. Hai điện tích đẩy nhau về hai phía xa, nên khoảng cách thật giữa các điện tích lớn hơn $d$. Mỗi quả bóng cũng làm quả kia phân cực một chút (@sec:chg-conductors), và điện tích thoát đi trong lúc đo. Độ phân tán của năm lần đo cho thấy việc cọ xát thay đổi bao nhiêu từ lần này sang lần khác. Gộp lại, các yếu tố này giới hạn độ chính xác của kết quả ở khoảng 20 phần trăm. Hãy báo cáo $q$ là giá trị trung bình của các lần đo, kèm độ bất định lớn hơn trong hai độ bất định.
 
 ## Kiểm tra bằng không khí
 
-$0{,}33\ \mu\mathrm{C}$ có hợp lí không? Không khí thôi là vật cách điện khi điện tích trên một bề mặt quá dày đặc: tia lửa điện phóng ra. Với không khí khô, điều này xảy ra ở gần $2{,}7 \times 10^{-5}\ \mathrm{C/m^2}$ (Chương 4 giải thích con số này). Một quả bóng bán kính $12\ \mathrm{cm}$ có diện tích bề mặt $4\pi r^2 = 0{,}18\ \mathrm{m^2}$, nên nó giữ được nhiều nhất khoảng $4{,}9\ \mu\mathrm{C}$. Điện tích đo được bằng 7 phần trăm giới hạn đó, và chỉ phần đã cọ xát của quả bóng giữ nó, nên điện tích ở phía đã cọ xát dày đặc hơn mức trung bình nhưng vẫn dưới giới hạn. Kết quả vượt qua phép kiểm tra.
+$0{,}33\ \mu\mathrm{C}$ có hợp lí không? Không khí thôi là vật cách điện khi điện tích trên một bề mặt quá dày đặc: tia lửa điện phóng ra. Với không khí khô, điều này xảy ra ở gần $\qty{2.7e-5}{C/m^2}$ (Chương 4 giải thích con số này). Một quả bóng bán kính $\qty{12}{cm}$ có diện tích bề mặt $4\pi r^2 = \qty{0.18}{m^2}$, nên nó giữ được nhiều nhất khoảng $4{,}9\ \mu\mathrm{C}$. Điện tích đo được bằng 7 phần trăm giới hạn đó, và chỉ phần đã cọ xát của quả bóng giữ nó, nên điện tích ở phía đã cọ xát dày đặc hơn mức trung bình nhưng vẫn dưới giới hạn. Kết quả vượt qua phép kiểm tra.
 
 ::: check chk:chg-balloon-lab
 1. Trong @ex:chg-balloon-data, hai quả bóng nhận điện tích gấp đôi. $d$ có tăng gấp đôi không? Dùng $q \approx \sqrt{mg/(2kL)}\, d^{3/2}$.

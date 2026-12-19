@@ -43,7 +43,7 @@ Lực là lực đẩy khi hai điện tích cùng dấu và là lực hút khi 
 Số $k$ là **hằng số Coulomb**. Trong đơn vị SI, nó được viết là
 
 $$
-k = \frac{1}{4\pi\varepsilon_0} = 8.99 \times 10^{9}\ \mathrm{N\,m^2/C^2},
+k = \frac{1}{4\pi\varepsilon_0} = \qty{8.99e9}{N m^2/C^2},
 $$ {#eq:chg-coulomb-constant}
 
 trong đó $\varepsilon_0 = 8{,}854 \times 10^{-12}\ \mathrm{F/m}$ là **hằng số điện**. Thừa số $4\pi$ trông lạ ở đây, nhưng nó làm các định luật sau này gọn hơn: định luật Gauss ở Chương 3 không có $4\pi$. Trước năm 2019, giá trị của $\varepsilon_0$ là chính xác theo định nghĩa. Từ năm 2019, SI cố định $e$ thay vào đó, và $\varepsilon_0$ là đại lượng đo được, với độ bất định tương đối dưới $10^{-9}$ [@mohr2025].
@@ -73,15 +73,15 @@ $$ {#eq:chg-third-law}
 Hai lực có độ lớn bằng nhau và ngược hướng, đúng như định luật III Newton đòi hỏi. Một điện tích lớn và một điện tích nhỏ đẩy nhau bằng những lực có cùng độ lớn.
 
 ::: example ex:chg-bead (Hạt cườm lơ lửng)
-Một quả cầu nhỏ tích điện $Q = 50\ \mathrm{nC}$ được giữ cố định trên một giá cách điện. Một hạt cườm nhựa nhẹ có điện tích $q = 2{,}0\ \mathrm{nC}$ lơ lửng đứng yên ngay phía trên nó $5{,}0\ \mathrm{cm}$. Khối lượng của hạt cườm là bao nhiêu?
+Một quả cầu nhỏ tích điện $Q = \qty{50}{nC}$ được giữ cố định trên một giá cách điện. Một hạt cườm nhựa nhẹ có điện tích $q = \qty{2.0}{nC}$ lơ lửng đứng yên ngay phía trên nó $\qty{5.0}{cm}$. Khối lượng của hạt cườm là bao nhiêu?
 
 Hạt cườm đứng yên, nên các lực tác dụng lên nó có tổng bằng không, @fig:chg-bead. Trọng lực kéo xuống với độ lớn $mg$. Quả cầu đẩy hạt cườm, vì cả hai điện tích đều dương, nên lực Coulomb hướng thẳng lên:
 
 $$
-F = k\frac{qQ}{r^2} = 8.99 \times 10^{9}\ \mathrm{N\,m^2/C^2} \times \frac{(2.0 \times 10^{-9}\ \mathrm{C})(5.0 \times 10^{-8}\ \mathrm{C})}{(0.050\ \mathrm{m})^2} = 3.6 \times 10^{-4}\ \mathrm{N}.
+F = k\frac{qQ}{r^2} = \qty{8.99e9}{N m^2/C^2} \times \frac{(\qty{2.0e-9}{C})(\qty{5.0e-8}{C})}{(\qty{0.050}{m})^2} = \qty{3.6e-4}{N}.
 $$
 
-Khi đó $m = F/g = (3{,}6 \times 10^{-4}\ \mathrm{N}) / (9{,}8\ \mathrm{m/s^2}) = 3{,}7 \times 10^{-5}\ \mathrm{kg}$, tức là $37\ \mathrm{mg}$, một hạt cườm cỡ vài milimét. Trạng thái cân bằng này không bền: đẩy hạt cườm sang ngang một chút, lực đẩy của quả cầu có một thành phần nằm ngang đẩy nó ra xa thêm. Chương 3 cho thấy không có cách sắp xếp nào của các điện tích cố định có thể giữ một điện tích đứng yên ở trạng thái cân bằng bền.
+Khi đó $m = F/g = (\qty{3.6e-4}{N}) / (\qty{9.8}{m/s^2}) = \qty{3.7e-5}{kg}$, tức là $\qty{37}{mg}$, một hạt cườm cỡ vài milimét. Trạng thái cân bằng này không bền: đẩy hạt cườm sang ngang một chút, lực đẩy của quả cầu có một thành phần nằm ngang đẩy nó ra xa thêm. Chương 3 cho thấy không có cách sắp xếp nào của các điện tích cố định có thể giữ một điện tích đứng yên ở trạng thái cân bằng bền.
 :::
 
 ::: figure fig:chg-bead {fig=e1-01-bead width=1 alt="A small fixed ball with charge Q at the bottom and a bead with charge q 5 cm above it. On the bead, the Coulomb force F points up and the weight mg points down, with equal lengths."}
@@ -101,7 +101,7 @@ $$
 \frac{F_\mathrm{e}}{F_\mathrm{g}} = \frac{k e^2 / r^2}{G m_\mathrm{p}^2 / r^2} = \frac{k e^2}{G m_\mathrm{p}^2} = 1.24 \times 10^{36},
 $$
 
-với $e = 1{,}602176634 \times 10^{-19}\ \mathrm{C}$, $G = 6{,}674 \times 10^{-11}\ \mathrm{m^3\,kg^{-1}\,s^{-2}}$ và $m_\mathrm{p} = 1{,}673 \times 10^{-27}\ \mathrm{kg}$. Trong nguyên tử hiđrô, electron và proton cách nhau khoảng một bán kính Bohr, $a_0 = 5{,}29 \times 10^{-11}\ \mathrm{m}$, và lực hút điện giữa chúng là $k e^2 / a_0^2 = 8{,}2 \times 10^{-8}\ \mathrm{N}$. Lực này nhỏ đối với chúng ta, nhưng nó cho electron một gia tốc khoảng $9 \times 10^{22}\ \mathrm{m/s^2}$, gần bằng $10^{22}$ lần $g$. @fig:chg-electric-gravity so sánh tỉ số của hai proton với tỉ số của hai electron.
+với $e = \qty{1.602176634e-19}{C}$, $G = \qty{6.674e-11}{m^3 kg^-1 s^-2}$ và $m_\mathrm{p} = \qty{1.673e-27}{kg}$. Trong nguyên tử hiđrô, electron và proton cách nhau khoảng một bán kính Bohr, $a_0 = \qty{5.29e-11}{m}$, và lực hút điện giữa chúng là $k e^2 / a_0^2 = \qty{8.2e-8}{N}$. Lực này nhỏ đối với chúng ta, nhưng nó cho electron một gia tốc khoảng $\qty{9e22}{m/s^2}$, gần bằng $10^{22}$ lần $g$. @fig:chg-electric-gravity so sánh tỉ số của hai proton với tỉ số của hai electron.
 :::
 
 ::: figure fig:chg-electric-gravity {fig=e1-01-electric-gravity width=1 alt="A horizontal log scale of force ratios from 1 to 10 to the 40. A long bar for two protons reaches 1.24 times 10 to the 36. A longer bar for two electrons reaches 4.2 times 10 to the 42, beyond the scale end with an arrow. Markers for scale show 10 to the 9 and 10 to the 18."}
@@ -111,19 +111,19 @@ Tỉ số giữa lực điện và lực hấp dẫn, trên thang logarit. Với
 Nếu lực điện mạnh hơn nhiều như vậy, vì sao lực hấp dẫn lại giữ các hành tinh trên quỹ đạo của chúng? Vì vật chất trung hoà với độ chính xác đã nêu ở @sec:chg-conservation. Các điện tích dương và âm của một hành tinh triệt tiêu nhau, và lực điện của chúng lên một hành tinh khác cũng triệt tiêu. Khối lượng chỉ có một dấu, nên không có gì triệt tiêu lực hấp dẫn, và nó cộng dồn qua từng nguyên tử.
 
 ::: estimate est:chg-two-glasses (Hai cốc nước)
-Lấy cốc nước của @est:chg-water-charge, có $1{,}3 \times 10^{7}\ \mathrm{C}$ điện tích của electron. Lấy đi một phần trăm số electron của mỗi cốc trong hai cốc như vậy, rồi đặt chúng cách nhau $1\ \mathrm{m}$. Chúng đẩy nhau mạnh đến đâu?
+Lấy cốc nước của @est:chg-water-charge, có $\qty{1.3e7}{C}$ điện tích của electron. Lấy đi một phần trăm số electron của mỗi cốc trong hai cốc như vậy, rồi đặt chúng cách nhau $\qty{1}{m}$. Chúng đẩy nhau mạnh đến đâu?
 
-Khi đó mỗi cốc có $Q = 1{,}3 \times 10^{5}\ \mathrm{C}$, và
+Khi đó mỗi cốc có $Q = \qty{1.3e5}{C}$, và
 
 $$
-F = k \frac{Q^2}{r^2} = 8.99 \times 10^{9}\ \mathrm{N\,m^2/C^2} \times \frac{(1.3 \times 10^{5}\ \mathrm{C})^2}{(1\ \mathrm{m})^2} = 1.6 \times 10^{20}\ \mathrm{N}.
+F = k \frac{Q^2}{r^2} = \qty{8.99e9}{N m^2/C^2} \times \frac{(\qty{1.3e5}{C})^2}{(\qty{1}{m})^2} = \qty{1.6e20}{N}.
 $$
 
 Lực đó gần bằng $10^{20}$ lần trọng lượng của một cốc nước. Không cốc nào giữ được một điện tích như vậy: các electron sẽ bị hút trở lại từ không khí ngay lập tức. Một vật tích điện thật chỉ thừa hoặc thiếu một lượng nhỏ xíu, cỡ một electron trên $10^{12}$, như trong @ex:chg-electrons-count.
 :::
 
 ::: check chk:chg-coulomb-law
-1. Hai điện tích cách nhau $2\ \mathrm{cm}$. Bạn dời chúng ra cách nhau $6\ \mathrm{cm}$. Lực thay đổi bao nhiêu lần?
-2. Điện tích $q_1 = +3\ \mu\mathrm{C}$ đặt tại gốc toạ độ và $q_2 = -1\ \mu\mathrm{C}$ đặt tại $(2\ \mathrm{m}, 0, 0)$. Hướng của $\mathbf{r}_{12}$ và hướng của $\mathbf{F}_{12}$ là gì?
+1. Hai điện tích cách nhau $\qty{2}{cm}$. Bạn dời chúng ra cách nhau $\qty{6}{cm}$. Lực thay đổi bao nhiêu lần?
+2. Điện tích $q_1 = +3\ \mu\mathrm{C}$ đặt tại gốc toạ độ và $q_2 = -1\ \mu\mathrm{C}$ đặt tại $(\qty{2}{m}, 0, 0)$. Hướng của $\mathbf{r}_{12}$ và hướng của $\mathbf{F}_{12}$ là gì?
 3. Điện tích $Q$ lớn gấp mười lần điện tích $q$. Điện tích nào chịu lực lớn hơn?
 :::

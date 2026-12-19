@@ -31,19 +31,19 @@ Phép chồng chất. Lực $\mathbf{F}_1$ do điện tích dương $q_1$ đẩy
 Để dùng @eq:chg-superposition, hãy theo bốn bước. Vẽ các điện tích và chọn các trục. Vẽ mỗi lực tác dụng lên $q$ thành một mũi tên, với hướng suy ra từ các dấu. Tính độ lớn của mỗi lực bằng @eq:chg-coulomb-magnitude. Rồi cộng các thành phần. Mỗi ví dụ dưới đây đều theo các bước này, với một giản đồ vectơ cho mỗi lực.
 
 ::: example ex:chg-right-angle (Hai lực vuông góc)
-Một điện tích $q_1 = +2{,}0\ \mu\mathrm{C}$ đặt tại gốc toạ độ. Một điện tích $q_2 = -3{,}0\ \mu\mathrm{C}$ đặt tại $x = 0{,}30\ \mathrm{m}$ trên trục $x$, và $q_3 = +5{,}0\ \mu\mathrm{C}$ đặt tại $y = 0{,}40\ \mathrm{m}$ trên trục $y$. Tìm lực tác dụng lên $q_1$.
+Một điện tích $q_1 = +2{,}0\ \mu\mathrm{C}$ đặt tại gốc toạ độ. Một điện tích $q_2 = -3{,}0\ \mu\mathrm{C}$ đặt tại $x = \qty{0.30}{m}$ trên trục $x$, và $q_3 = +5{,}0\ \mu\mathrm{C}$ đặt tại $y = \qty{0.40}{m}$ trên trục $y$. Tìm lực tác dụng lên $q_1$.
 
 Điện tích $q_2$ trái dấu, nên nó hút $q_1$ về phía nó, theo hướng $+x$. Điện tích $q_3$ cùng dấu, nên nó đẩy $q_1$ ra xa, theo hướng $-y$, @fig:chg-right-angle. Độ lớn các lực là
 
 $$
-F_2 = k\frac{|q_1 q_2|}{r^2} = 8.99 \times 10^{9}\ \mathrm{N\,m^2/C^2} \times \frac{(2.0 \times 10^{-6}\ \mathrm{C})(3.0 \times 10^{-6}\ \mathrm{C})}{(0.30\ \mathrm{m})^2} = 0.60\ \mathrm{N},
+F_2 = k\frac{|q_1 q_2|}{r^2} = \qty{8.99e9}{N m^2/C^2} \times \frac{(\qty{2.0e-6}{C})(\qty{3.0e-6}{C})}{(\qty{0.30}{m})^2} = \qty{0.60}{N},
 $$
 
 $$
-F_3 = 8.99 \times 10^{9}\ \mathrm{N\,m^2/C^2} \times \frac{(2.0 \times 10^{-6}\ \mathrm{C})(5.0 \times 10^{-6}\ \mathrm{C})}{(0.40\ \mathrm{m})^2} = 0.56\ \mathrm{N}.
+F_3 = \qty{8.99e9}{N m^2/C^2} \times \frac{(\qty{2.0e-6}{C})(\qty{5.0e-6}{C})}{(\qty{0.40}{m})^2} = \qty{0.56}{N}.
 $$
 
-Vậy $\mathbf{F} = (0{,}60\ \mathrm{N}, -0{,}56\ \mathrm{N})$. Độ lớn của nó là $\sqrt{0{,}60^2 + 0{,}56^2} \ \mathrm{N} = 0{,}82\ \mathrm{N}$, và nó hướng xuống dưới trục $+x$ một góc $\arctan(0{,}56/0{,}60) = 43^\circ$.
+Vậy $\mathbf{F} = (\qty{0.60}{N}, -\qty{0.56}{N})$. Độ lớn của nó là $\sqrt{0{,}60^2 + 0{,}56^2} \ \mathrm{N} = \qty{0.82}{N}$, và nó hướng xuống dưới trục $+x$ một góc $\arctan(0{,}56/0{,}60) = 43^\circ$.
 :::
 
 ::: figure fig:chg-right-angle {fig=e1-01-right-angle width=1 alt="Axes with q1 at the origin, q2 negative on the x axis at 0.30 m and q3 positive on the y axis at 0.40 m. On q1, F2 of 0.60 N points along plus x and F3 of 0.56 N points along minus y. Their sum F of 0.82 N points 43 degrees below the x axis, with a dashed rectangle."}
@@ -53,7 +53,7 @@ Giản đồ vectơ của @ex:chg-right-angle. Hai lực tác dụng lên $q_1$ 
 ## Cân bằng trên một đường thẳng
 
 ::: example ex:chg-line-equilibrium (Điểm không có lực)
-Một điện tích $q_1 = +4{,}0\ \mu\mathrm{C}$ đặt tại $x = 0$ và một điện tích $q_2 = +1{,}0\ \mu\mathrm{C}$ đặt tại $x = d = 0{,}30\ \mathrm{m}$. Tại điểm nào trên trục $x$ thì một điện tích thứ ba $q$ không chịu lực nào?
+Một điện tích $q_1 = +4{,}0\ \mu\mathrm{C}$ đặt tại $x = 0$ và một điện tích $q_2 = +1{,}0\ \mu\mathrm{C}$ đặt tại $x = d = \qty{0.30}{m}$. Tại điểm nào trên trục $x$ thì một điện tích thứ ba $q$ không chịu lực nào?
 
 Bên ngoài hai điện tích, cả hai lực tác dụng lên $q$ cùng hướng, nên chúng không thể triệt tiêu nhau. Giữa hai điện tích, hai lực ngược hướng nhau, @fig:chg-line-equilibrium. Tại một điểm $x$ nằm giữa chúng, hai lực triệt tiêu nhau khi
 
@@ -67,11 +67,11 @@ $$
 x = \frac{d}{1 + \sqrt{q_2/q_1}}.
 $$ {#eq:chg-line-equilibrium}
 
-Ở đây $\sqrt{q_2/q_1} = 1/2$, và $x = (0{,}30\ \mathrm{m})/(3/2) = 0{,}20\ \mathrm{m}$. Điểm này nằm gần điện tích nhỏ hơn, và phải như vậy: điện tích yếu hơn cần một khoảng cách ngắn hơn để cân bằng với điện tích mạnh hơn.
+Ở đây $\sqrt{q_2/q_1} = 1/2$, và $x = (\qty{0.30}{m})/(3/2) = \qty{0.20}{m}$. Điểm này nằm gần điện tích nhỏ hơn, và phải như vậy: điện tích yếu hơn cần một khoảng cách ngắn hơn để cân bằng với điện tích mạnh hơn.
 :::
 
 ::: figure fig:chg-line-equilibrium {fig=e1-01-line-equilibrium width=1 alt="Upper panel: q1 of 4 microcoulombs at x equal 0 and q2 of 1 microcoulomb at x equal 0.30 m, with a small positive test charge at 0.20 m where two equal and opposite arrows meet. Lower panel: the x component of the force on a positive test charge of 1 microcoulomb against x from 0.03 to 0.27 m. The curve falls from large positive values, crosses zero at x equal 0.20 m, and goes to large negative values near q2."}
-(a) Các điện tích của @ex:chg-line-equilibrium và điểm không có lực. (b) Thành phần $x$ của lực tác dụng lên một điện tích thử $1\ \mu\mathrm{C}$ đặt giữa chúng. Nó đi qua không tại $x = 0{,}20\ \mathrm{m}$.
+(a) Các điện tích của @ex:chg-line-equilibrium và điểm không có lực. (b) Thành phần $x$ của lực tác dụng lên một điện tích thử $1\ \mu\mathrm{C}$ đặt giữa chúng. Nó đi qua không tại $x = \qty{0.20}{m}$.
 :::
 
 Cân bằng này có bền không? Với $q$ dương, dời nó một chút về phía $q_2$: lực đẩy của $q_2$ tăng và lực đẩy của $q_1$ giảm, nên $q$ bị đẩy trở lại. Dọc theo đường thẳng, cân bằng là bền, như đường cong đi xuống của @fig:chg-line-equilibrium cho thấy. Nhưng dời $q$ ra khỏi đường thẳng một chút, cả hai lực đẩy đều có một thành phần hướng ra xa đường thẳng: cân bằng không bền theo hướng đó.
@@ -79,18 +79,18 @@ Cân bằng này có bền không? Với $q$ dương, dời nó một chút về
 ## Tính đối xứng
 
 ::: example ex:chg-square (Bốn điện tích trên một hình vuông)
-Bốn điện tích bằng nhau $q = +1{,}0\ \mu\mathrm{C}$ đặt tại bốn đỉnh của một hình vuông cạnh $a = 0{,}10\ \mathrm{m}$. Tìm lực tác dụng lên một trong số chúng.
+Bốn điện tích bằng nhau $q = +1{,}0\ \mu\mathrm{C}$ đặt tại bốn đỉnh của một hình vuông cạnh $a = \qty{0.10}{m}$. Tìm lực tác dụng lên một trong số chúng.
 
 Xét điện tích tại đỉnh $(a, a)$, các điện tích còn lại ở $(0, 0)$, $(a, 0)$ và $(0, a)$, @fig:chg-square. Hai điện tích kề bên đẩy dọc theo các cạnh, mỗi lực có độ lớn
 
 $$
-F_\mathrm{s} = k\frac{q^2}{a^2} = 0.899\ \mathrm{N}.
+F_\mathrm{s} = k\frac{q^2}{a^2} = \qty{0.899}{N}.
 $$
 
-Điện tích ở đỉnh đối diện qua đường chéo cách một khoảng $\sqrt{2}\,a$, và đẩy dọc theo đường chéo với $F_\mathrm{d} = k q^2 / (2a^2) = 0{,}449\ \mathrm{N}$. Do tính đối xứng, hợp lực hướng dọc theo đường chéo, ra xa tâm. Mỗi lực dọc theo cạnh cho một thành phần $F_\mathrm{s}/\sqrt{2}$ theo đường chéo, nên
+Điện tích ở đỉnh đối diện qua đường chéo cách một khoảng $\sqrt{2}\,a$, và đẩy dọc theo đường chéo với $F_\mathrm{d} = k q^2 / (2a^2) = \qty{0.449}{N}$. Do tính đối xứng, hợp lực hướng dọc theo đường chéo, ra xa tâm. Mỗi lực dọc theo cạnh cho một thành phần $F_\mathrm{s}/\sqrt{2}$ theo đường chéo, nên
 
 $$
-F = \sqrt{2}\, F_\mathrm{s} + F_\mathrm{d} = \left( \sqrt{2} + \frac{1}{2} \right) k \frac{q^2}{a^2} = 1.72\ \mathrm{N}.
+F = \sqrt{2}\, F_\mathrm{s} + F_\mathrm{d} = \left( \sqrt{2} + \frac{1}{2} \right) k \frac{q^2}{a^2} = \qty{1.72}{N}.
 $$
 :::
 
