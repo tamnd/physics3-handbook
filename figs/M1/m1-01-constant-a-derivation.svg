@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="271.6pt" height="168.54pt" viewBox="0 0 271.6 168.54">
 <!-- figure m1-01-constant-a-derivation from figs/M1/m1-01-constant-a-derivation.py, function deriv; fig:constant-a-derivation -->
-<metadata id="m3-figure">{"name": "m1-01-constant-a-derivation", "source": "figs/M1/m1-01-constant-a-derivation.py", "function": "deriv", "labels": ["fig:constant-a-derivation"], "sha256": "95da055d723fc50938d1a02ec14f3efc18087325c1be8fd3584d41a42c1bf1d7", "alt": "A velocity graph with a straight line rising from v nought at time zero to v nought plus a t at time t. The area under it is split into a lower rectangle of height v nought, marked v nought t, and an upper triangle of height a t, marked one half a t squared. A brace on the right marks the height a t."}</metadata>
+<metadata id="m3-figure">{"name": "m1-01-constant-a-derivation", "source": "figs/M1/m1-01-constant-a-derivation.py", "function": "deriv", "labels": ["fig:constant-a-derivation"], "sha256": "c78c30360ad7c679f9b22079ebe97acba15f8772ecffba9ba2dbefafe7d56ef4", "alt": "A velocity graph with a straight line rising from v nought at time zero to v nought plus a t at time t. The area under it is split into a lower rectangle of height v nought, marked v nought t, and an upper triangle of height a t, marked one half a t squared. A brace on the right marks the height a t."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

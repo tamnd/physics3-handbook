@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="293.55pt" height="164.14pt" viewBox="0 0 293.55 164.14">
 <!-- figure m1-01-fall-data-fit from figs/M1/m1-01-fall-data-fit.py, function fit; fig:fall-data-fit -->
-<metadata id="m3-figure">{"name": "m1-01-fall-data-fit", "source": "figs/M1/m1-01-fall-data-fit.py", "function": "fit", "labels": ["fig:fall-data-fit"], "sha256": "5c298de2728017d9173ed3d2c2cfd5264711b9ad0f1eb3a15ca6a6dc4cc85d6f", "alt": "A graph of the height H in metres against the square of the time in seconds squared, from 0 to 0.3. Five points with short horizontal bars lie close to a solid straight line with slope 4.91 that meets the H axis a little above zero. A dashed line from the origin lies a few centimetres below the points."}</metadata>
+<metadata id="m3-figure">{"name": "m1-01-fall-data-fit", "source": "figs/M1/m1-01-fall-data-fit.py", "function": "fit", "labels": ["fig:fall-data-fit"], "sha256": "a57a2c5605bc8d8da20d0f76983da2661885b8c3946f55548b2ab4c501389daa", "alt": "A graph of the height H in metres against the square of the time in seconds squared, from 0 to 0.3. Five points with short horizontal bars lie close to a solid straight line with slope 4.91 that meets the H axis a little above zero. A dashed line from the origin lies a few centimetres below the points."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

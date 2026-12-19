@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="253.21pt" height="252.01pt" viewBox="0 0 253.21 252.01">
 <!-- figure m1-01-cart-three-graphs from figs/M1/m1-01-cart-three-graphs.py, function cart; fig:cart-three-graphs -->
-<metadata id="m3-figure">{"name": "m1-01-cart-three-graphs", "source": "figs/M1/m1-01-cart-three-graphs.py", "function": "cart", "labels": ["fig:cart-three-graphs"], "sha256": "44ff5ca1d5d2e0bec2c074b52e415d0b2ea5c80cf3ed3ccea6e391dc5a482844", "alt": "Three graphs on one time axis from 0 to 8 seconds. Position: up to 8 metres, down to 0, up to 8. Velocity: a parabola from 9 down to minus 3 at 4 seconds and back to 9. Acceleration: a straight line from minus 6 through zero at 4 seconds to 6. A dashed vertical line at 4 seconds crosses all three."}</metadata>
+<metadata id="m3-figure">{"name": "m1-01-cart-three-graphs", "source": "figs/M1/m1-01-cart-three-graphs.py", "function": "cart", "labels": ["fig:cart-three-graphs"], "sha256": "13e6289caf0b15cbd11208492a49aca73580c3f27c615cd5d569fb6de6c28068", "alt": "Three graphs on one time axis from 0 to 8 seconds. Position: up to 8 metres, down to 0, up to 8. Velocity: a parabola from 9 down to minus 3 at 4 seconds and back to 9. Acceleration: a straight line from minus 6 through zero at 4 seconds to 6. A dashed vertical line at 4 seconds crosses all three."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

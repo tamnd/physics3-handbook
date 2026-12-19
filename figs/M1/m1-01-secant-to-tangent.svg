@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="292.78pt" height="178.26pt" viewBox="0 0 292.78 178.26">
 <!-- figure m1-01-secant-to-tangent from figs/M1/m1-01-secant-to-tangent.py, function secants; fig:secant-to-tangent -->
-<metadata id="m3-figure">{"name": "m1-01-secant-to-tangent", "source": "figs/M1/m1-01-secant-to-tangent.py", "function": "secants", "labels": ["fig:secant-to-tangent"], "sha256": "25946b38fcbe04fc842d6b933e577090a423f5f59bf9f8817d3c6ed04f3fdd26", "alt": "The curve of distance against time of the falling ball. Three grey straight lines go through the point P at 0.3 seconds and through points further on the curve; the nearer the second point, the closer the line lies to a coloured line that touches the curve at P."}</metadata>
+<metadata id="m3-figure">{"name": "m1-01-secant-to-tangent", "source": "figs/M1/m1-01-secant-to-tangent.py", "function": "secants", "labels": ["fig:secant-to-tangent"], "sha256": "dad8b2ba73439aee9e0cef5c99cbe6250264b425c39d2c45b394927f6d4ed53f", "alt": "The curve of distance against time of the falling ball. Three grey straight lines go through the point P at 0.3 seconds and through points further on the curve; the nearer the second point, the closer the line lies to a coloured line that touches the curve at P."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="283.76pt" height="254.18pt" viewBox="0 0 283.76 254.18">
 <!-- figure m1-01-changing-acceleration from figs/M1/m1-01-changing-acceleration.py, function changing; fig:changing-acceleration -->
-<metadata id="m3-figure">{"name": "m1-01-changing-acceleration", "source": "figs/M1/m1-01-changing-acceleration.py", "function": "changing", "labels": ["fig:changing-acceleration"], "sha256": "a606088122bfbadb6aef778c0cf64dbd8e31dbed62215a250ece1efcf20b7e3f", "alt": "Three graphs on one time axis from 0 to 3 seconds. Bottom: the acceleration, a cosine between plus and minus 2 metres per second squared. Middle: the velocity, a sine between plus and minus 0.32 metres per second. Top: the position in centimetres, which swings between 0 and 10.1; a dashed curve that starts with a small velocity rises away from it to about 25 centimetres."}</metadata>
+<metadata id="m3-figure">{"name": "m1-01-changing-acceleration", "source": "figs/M1/m1-01-changing-acceleration.py", "function": "changing", "labels": ["fig:changing-acceleration"], "sha256": "45f156551b98baf83b647496b14b7b6ca94ff284c8870331884ea1ece6895300", "alt": "Three graphs on one time axis from 0 to 3 seconds. Bottom: the acceleration, a cosine between plus and minus 2 metres per second squared. Middle: the velocity, a sine between plus and minus 0.32 metres per second. Top: the position in centimetres, which swings between 0 and 10.1; a dashed curve that starts with a small velocity rises away from it to about 25 centimetres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

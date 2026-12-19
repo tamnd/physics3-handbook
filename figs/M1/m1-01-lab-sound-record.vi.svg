@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="222.88pt" height="127.85pt" viewBox="0 0 222.88 127.85">
 <!-- figure m1-01-lab-sound-record from figs/M1/m1-01-lab-sound-record.py, function record; fig:lab-sound-record -->
-<metadata id="m3-figure">{"name": "m1-01-lab-sound-record", "source": "figs/M1/m1-01-lab-sound-record.py", "function": "record", "labels": ["fig:lab-sound-record"], "sha256": "fa924aad282bd0abb2dc2406d9b80a54c33d3acd650c9526804f75777e6d8f41", "alt": "A graph of the sound signal against time from 0 to 0.6 seconds. The signal is flat and small except for two short bursts, one at 0.05 seconds, the hit of the ruler, and one at 0.50 seconds, the landing of the ball. A dashed horizontal line marks the threshold. An arrow between the two bursts is marked 0.452 seconds."}</metadata>
+<metadata id="m3-figure">{"name": "m1-01-lab-sound-record", "source": "figs/M1/m1-01-lab-sound-record.py", "function": "record", "labels": ["fig:lab-sound-record"], "sha256": "dfe10018556795b1bb9e7a9b5af9eee1e5addf98c8839cf398b0d00619fc1169", "alt": "A graph of the sound signal against time from 0 to 0.6 seconds. The signal is flat and small except for two short bursts, one at 0.05 seconds, the hit of the ruler, and one at 0.50 seconds, the landing of the ball. A dashed horizontal line marks the threshold. An arrow between the two bursts is marked 0.452 seconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

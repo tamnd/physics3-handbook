@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="205.71pt" height="139.93pt" viewBox="0 0 205.71 139.93">
 <!-- figure m1-01-mis-same-place from figs/M1/m1-01-mis-same-place.py, function same_place; fig:mis-same-place -->
-<metadata id="m3-figure">{"name": "m1-01-mis-same-place", "source": "figs/M1/m1-01-mis-same-place.py", "function": "same_place", "labels": ["fig:mis-same-place"], "sha256": "e1cee72194d7ac3fd8d297424222af54c63bccd4b480d483f7de2dad0960874a", "alt": "A graph of position against time from 0 to 18 seconds. A straight line for car A starts at 75 metres and rises steadily. A curve for car B starts at zero and bends up. They cross at 15 seconds and 225 metres, where the curve is much steeper than the line. A dashed line touches the curve of B at 5 seconds and is parallel to the line of A; there A is 100 metres ahead of B."}</metadata>
+<metadata id="m3-figure">{"name": "m1-01-mis-same-place", "source": "figs/M1/m1-01-mis-same-place.py", "function": "same_place", "labels": ["fig:mis-same-place"], "sha256": "412f264f57af3ba009fed8655eb2a4b834d46967afde42f1fdffd6e4da31c41c", "alt": "A graph of position against time from 0 to 18 seconds. A straight line for car A starts at 75 metres and rises steadily. A curve for car B starts at zero and bends up. They cross at 15 seconds and 225 metres, where the curve is much steeper than the line. A dashed line touches the curve of B at 5 seconds and is parallel to the line of A; there A is 100 metres ahead of B."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
