@@ -1,7 +1,7 @@
 ---
 title: Lưỡng cực trong điện trường
 source: content/E1-electricity-and-magnetism/02-electric-field/06-efl-dipole-in-field.md
-source_hash: "a2f113f3"
+source_hash: "e24dab3e"
 translator: agent:e1ch02
 reviewed_by: ""
 ---

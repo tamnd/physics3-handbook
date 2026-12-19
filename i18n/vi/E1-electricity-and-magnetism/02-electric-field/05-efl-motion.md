@@ -1,7 +1,7 @@
 ---
 title: Điện tích trong điện trường
 source: content/E1-electricity-and-magnetism/02-electric-field/05-efl-motion.md
-source_hash: "bf4e539d"
+source_hash: "f79e900a"
 translator: agent:e1ch02
 reviewed_by: ""
 ---

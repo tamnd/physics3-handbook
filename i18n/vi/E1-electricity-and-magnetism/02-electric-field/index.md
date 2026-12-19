@@ -1,7 +1,7 @@
 ---
 title: Điện trường
 source: content/E1-electricity-and-magnetism/02-electric-field/index.md
-source_hash: "78d328d9"
+source_hash: "b07f3df5"
 translator: agent:e1ch02
 reviewed_by: ""
 ---

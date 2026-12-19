@@ -1,7 +1,7 @@
 ---
 title: "Thí nghiệm: máy đo điện trường bằng vỏ lon"
 source: content/E1-electricity-and-magnetism/02-electric-field/07-efl-field-meter-lab.md
-source_hash: "165a3cf6"
+source_hash: "b0f4e169"
 translator: agent:e1ch02
 reviewed_by: ""
 ---

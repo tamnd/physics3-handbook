@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/E1-electricity-and-magnetism/02-electric-field/notes.md
-source_hash: "516770f2"
+source_hash: "0ece0782"
 translator: agent:e1ch02
 reviewed_by: ""
 ---

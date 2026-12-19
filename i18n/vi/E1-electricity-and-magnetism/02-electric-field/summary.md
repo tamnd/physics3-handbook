@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/E1-electricity-and-magnetism/02-electric-field/summary.md
-source_hash: "03ff5bb2"
+source_hash: "28e7aec0"
 translator: agent:e1ch02
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E1-electricity-and-magnetism/02-electric-field/solutions.md
-source_hash: "8e0c7ee6"
+source_hash: "2859dc81"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
