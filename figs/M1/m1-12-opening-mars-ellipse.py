@@ -1,7 +1,7 @@
 """M1, Chapter 12, fig:opening-mars-ellipse. The orbits of the inner planets and the orbit of Mars, from JPL Horizons.
 
 (a) The paths of Mercury, Venus, the Earth and Mars in the plane of the ecliptic over one orbit each, from the
-heliocentric positions of DE441 in _m1_12_data.py (the last full orbit before 2025). (b) The path of Mars alone,
+heliocentric positions of DE441 in _m1_12_data.py (the last full orbit before 2025). (b) Only the path of Mars,
 at about the same scale: twelve positions at equal steps of time (one twelfth of the period), the Sun at the
 focus S, the empty centre C of the ellipse, and two shaded sectors of one step each, near perihelion and near aphelion.
 The program fits the ellipse to the data points (focus at the Sun) and checks that the two sectors have equal areas to 1 %.
@@ -36,7 +36,7 @@ def area(poly):
 
 
 ALT = ("Two panels. Left: four nested closed paths around the Sun, the orbits of Mercury, Venus, the Earth and Mars, "
-       "drawn from measured positions. Right: the orbit of Mars alone, with twelve dots at equal steps of time; the "
+       "drawn from measured positions. Right: only the orbit of Mars, with twelve dots at equal steps of time; the "
        "dots are farther apart near the Sun. The Sun sits at a focus, away from the centre of the ellipse, and two "
        "shaded slices of one time step each, a long thin one and a short wide one, have the same area.")
 
