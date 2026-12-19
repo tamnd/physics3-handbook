@@ -1,0 +1,4 @@
+# The labels of figs/E1/e1-05-fringe-ratio.py in Vietnamese.
+'$1.17$': '$1{,}17$'
+'$1.02$': '$1{,}02$'
+'A graph of the capacitance of two strips divided by epsilon zero A over d, against the width over the gap on a log scale from 1 to 100. Seven dots joined by a curve fall from about 2.1 at a width of one gap to 1.17 at ten gaps and 1.02 at a hundred gaps, close to the dashed line at 1.': 'Đồ thị của điện dung của hai dải chia cho epsilon không nhân A chia d, theo tỉ số giữa bề rộng và khoảng cách, trên thang logarit từ 1 đến 100. Bảy chấm nối bằng một đường giảm từ khoảng 2,1 khi bề rộng bằng một khoảng cách xuống 1,17 khi bằng mười khoảng cách và 1,02 khi bằng một trăm khoảng cách, gần đường nét đứt ở mức 1.'

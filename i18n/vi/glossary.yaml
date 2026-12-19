@@ -941,6 +941,43 @@ entries:
     vi: điện dung
     home: E1
     source: GDPT 2018
+  - en: electrostatic equilibrium
+    vi: cân bằng tĩnh điện
+    home: E1
+    source: university textbooks
+  - en: method of images
+    vi: phương pháp ảnh điện
+    home: E1
+    source: university textbooks
+  - en: capacitor
+    vi: tụ điện
+    home: E1
+    source: GDPT 2018
+  - en: farad
+    vi: fara
+    home: E1
+    source: GDPT 2018
+    note: The unit, symbol F.
+  - en: induced charge
+    vi: điện tích hưởng ứng
+    home: E1
+    source: university textbooks
+  - en: image charge
+    vi: điện tích ảnh
+    home: E1
+    source: university textbooks
+  - en: lightning rod
+    vi: cột thu lôi
+    home: E1
+    source: GDPT 2018
+  - en: coaxial cable
+    vi: cáp đồng trục
+    home: E1
+    source: university textbooks
+  - en: equivalent capacitance
+    vi: điện dung tương đương
+    home: E1
+    source: GDPT 2018
   - en: electric current
     vi: dòng điện
     home: E1
