@@ -1,7 +1,7 @@
 ---
 title: Quan niệm sai
 source: content/M1-mechanics/05-momentum/08-momentum-misconceptions.md
-source_hash: "81d54f37"
+source_hash: "64395245"
 translator: agent:m1ch05
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Mỗi khối dưới đây nêu một quan niệm sai thường gặp, giải th
 :::
 
 ::: figure fig:misconception-heavier-wins {fig=m1-05-misconception-heavier-wins width=1}
-Một xe tải $10\,000\ \mathrm{kg}$ và một ô tô $1000\ \mathrm{kg}$ va chạm trực diện. Phía trên: các lực tác dụng lên hai xe bằng nhau và ngược chiều tại mọi thời điểm. Phía dưới: các độ biến thiên động lượng bằng nhau và ngược chiều, nhưng vận tốc của ô tô thay đổi gấp mười lần vận tốc của xe tải.
+Một xe tải $\qty{10000}{kg}$ và một ô tô $\qty{1000}{kg}$ va chạm trực diện. Phía trên: các lực tác dụng lên hai xe bằng nhau và ngược chiều tại mọi thời điểm. Phía dưới: các độ biến thiên động lượng bằng nhau và ngược chiều, nhưng vận tốc của ô tô thay đổi gấp mười lần vận tốc của xe tải.
 :::
 
 ::: misconception mis:momentum-lost (Động lượng chỉ bảo toàn khi không có gì mất đi)

@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/M1-mechanics/05-momentum/summary.md
-source_hash: "300b57a5"
+source_hash: "5390bee0"
 translator: agent:m1ch05
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Các ý chính của chương. (a) Xung lượng của một lực là diện t�
 - Định luật $\mathrm{d}\mathbf{p}/\mathrm{d}t = \mathbf{F}$ đúng cho một tập hợp hạt cố định. Với một hệ có khối lượng thay đổi, hãy theo dõi vật cùng khối lượng nhập vào hay rời khỏi nó từ $t$ đến $t + \mathrm{d}t$. Cách làm này cho $m\,\mathrm{d}\mathbf{v}/\mathrm{d}t = \mathbf{F}_\text{ext} + (\mathbf{w} - \mathbf{v})\,\mathrm{d}m/\mathrm{d}t$, trong đó $\mathbf{w} - \mathbf{v}$ là vận tốc của khối lượng mới so với vật. Công thức $\mathbf{F} = \mathrm{d}(m\mathbf{v})/\mathrm{d}t$ nói chung là sai.
 - Khối lượng nhập vào ở trạng thái đứng yên làm vật chậm lại, như mưa làm chậm một xe goòng hở miệng. Khối lượng rời đi với vận tốc của vật không làm đổi tốc độ của nó. Một băng tải nhận cát với tốc độ $\dot{m}$ cần thêm một lực $\dot{m} v$.
 - Tên lửa đẩy vào chính khí phụt của nó. Lực đẩy phản lực của nó là $u\,\lvert\mathrm{d}m/\mathrm{d}t\rvert$. Trong không gian tự do, tốc độ của nó tăng thêm $\Delta v = u\ln(m_0/m_1)$, bất kể đốt nhanh hay chậm. Gần Trái Đất, trọng lực lấy đi tới $g t_b$ và lực cản lấy thêm một ít. Các tầng bỏ lại bồn rỗng và đạt những tốc độ mà một tầng không đạt được.
-- Tầng thứ nhất của Saturn V trong chuyến Apollo 11 có $\Delta v$ lí tưởng $3{,}25\ \mathrm{km/s}$ và thực tế thêm được $2{,}36\ \mathrm{km/s}$; phần lớn chênh lệch là do trọng lực.
+- Tầng thứ nhất của Saturn V trong chuyến Apollo 11 có $\Delta v$ lí tưởng $\qty{3.25}{km/s}$ và thực tế thêm được $\qty{2.36}{km/s}$; phần lớn chênh lệch là do trọng lực.
 - Một tia mang tới khối lượng $\dot{m}$ mỗi giây với tốc độ $v$ và dừng lại ở một tấm phẳng thì đẩy tấm với lực $\dot{m} v$. Vòi nước đẩy ngược vào tay với cùng lực đó. Một dòng chảy mang động lượng với tốc độ $\rho v^2$ qua mỗi mét vuông.
 
 | Kí hiệu | Ý nghĩa | Đơn vị SI |

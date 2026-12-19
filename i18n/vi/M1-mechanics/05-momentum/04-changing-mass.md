@@ -1,7 +1,7 @@
 ---
 title: Hệ có khối lượng thay đổi
 source: content/M1-mechanics/05-momentum/04-changing-mass.md
-source_hash: "22e23cfa"
+source_hash: "c07ab32c"
 translator: agent:m1ch05
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Ta chọn hệ gồm băng, cát nằm trên băng, và lượng cát sẽ rơi 
 $$ F = \dot{m} v. $$ {#eq:belt-force}
 
 ::: example ex:conveyor-belt (Lực tác dụng lên băng tải)
-Cát rơi lên băng với $\dot{m} = 20\ \mathrm{kg/s}$, và băng chạy với $v = 1{,}5\ \mathrm{m/s}$. Theo @eq:belt-force, động cơ phải đẩy thêm một lực $F = (20\ \mathrm{kg/s})(1{,}5\ \mathrm{m/s}) = 30\ \mathrm{N}$, ngoài lực cần để chạy băng rỗng. Lực này không phụ thuộc vào lượng cát đang nằm trên băng, mà chỉ phụ thuộc vào tốc độ cát mới rơi xuống. Động cơ sinh công với công suất $F v = 45\ \mathrm{W}$. Động năng của cát chỉ tăng với tốc độ $\tfrac12\dot{m} v^2 = 22{,}5\ \mathrm{W}$. Nửa còn lại làm nóng cát và băng, vì mỗi hạt cát trượt trên băng trong một khoảnh khắc trước khi chuyển động cùng băng.
+Cát rơi lên băng với $\dot{m} = \qty{20}{kg/s}$, và băng chạy với $v = \qty{1.5}{m/s}$. Theo @eq:belt-force, động cơ phải đẩy thêm một lực $F = (\qty{20}{kg/s})(\qty{1.5}{m/s}) = \qty{30}{N}$, ngoài lực cần để chạy băng rỗng. Lực này không phụ thuộc vào lượng cát đang nằm trên băng, mà chỉ phụ thuộc vào tốc độ cát mới rơi xuống. Động cơ sinh công với công suất $F v = \qty{45}{W}$. Động năng của cát chỉ tăng với tốc độ $\tfrac12\dot{m} v^2 = \qty{22.5}{W}$. Nửa còn lại làm nóng cát và băng, vì mỗi hạt cát trượt trên băng trong một khoảnh khắc trước khi chuyển động cùng băng.
 :::
 
 ## Mưa rơi vào xe goòng
@@ -28,12 +28,12 @@ Cát rơi lên băng với $\dot{m} = 20\ \mathrm{kg/s}$, và băng chạy với
 Một chiếc xe goòng hở miệng lăn trên một đường ray nằm ngang, nhẵn, giữa cơn mưa, như trên @fig:rain-cart. Mưa rơi thẳng đứng. Xe sẽ nhanh lên, chậm lại, hay giữ nguyên tốc độ?
 
 ::: figure fig:rain-cart {fig=m1-05-rain-cart width=1}
-Bên trái: một xe goòng hở miệng nặng $2{,}0\ \mathrm{kg}$ lăn với tốc độ $0{,}50\ \mathrm{m/s}$ trong mưa rơi thẳng đứng, và mỗi giây hứng thêm $10\ \mathrm{g}$ nước. Bên phải: tốc độ của xe theo thời gian. Động lượng ngang $m v$ của xe và nước trong xe không đổi, nên tốc độ giảm khi khối lượng tăng: còn một nửa khi lượng nước bằng khối lượng của xe.
+Bên trái: một xe goòng hở miệng nặng $\qty{2.0}{kg}$ lăn với tốc độ $\qty{0.50}{m/s}$ trong mưa rơi thẳng đứng, và mỗi giây hứng thêm $\qty{10}{g}$ nước. Bên phải: tốc độ của xe theo thời gian. Động lượng ngang $m v$ của xe và nước trong xe không đổi, nên tốc độ giảm khi khối lượng tăng: còn một nửa khi lượng nước bằng khối lượng của xe.
 :::
 
-Ta chọn hệ gồm xe, nước trong xe, và lượng mưa sẽ rơi vào xe trong $\mathrm{d}t$ tiếp theo. Mưa không mang theo động lượng ngang, và đường ray nhẵn không tác dụng lực ngang nào. Vậy động lượng ngang của hệ không đổi: $m v = m_0 v_0$, trong đó $m$ là khối lượng của xe và nước trong xe. Xe chậm lại. Mỗi giọt nước mới phải được kéo lên tốc độ của xe, và xe trả giá bằng chính tốc độ của nó. Một xe $2{,}0\ \mathrm{kg}$ đang chạy $0{,}50\ \mathrm{m/s}$ sẽ chỉ còn $0{,}25\ \mathrm{m/s}$ khi chứa $2{,}0\ \mathrm{kg}$ nước.
+Ta chọn hệ gồm xe, nước trong xe, và lượng mưa sẽ rơi vào xe trong $\mathrm{d}t$ tiếp theo. Mưa không mang theo động lượng ngang, và đường ray nhẵn không tác dụng lực ngang nào. Vậy động lượng ngang của hệ không đổi: $m v = m_0 v_0$, trong đó $m$ là khối lượng của xe và nước trong xe. Xe chậm lại. Mỗi giọt nước mới phải được kéo lên tốc độ của xe, và xe trả giá bằng chính tốc độ của nó. Một xe $\qty{2.0}{kg}$ đang chạy $\qty{0.50}{m/s}$ sẽ chỉ còn $\qty{0.25}{m/s}$ khi chứa $\qty{2.0}{kg}$ nước.
 
-Bây giờ mưa tạnh, và nước chảy ra qua một lỗ ở đáy xe. Mỗi giọt rời xe với vận tốc của xe, và mang đi đúng phần động lượng của nó. Không có gì đẩy xe theo phương ngang, và không có gì làm thay đổi vận tốc của phần còn lại. Vậy xe giữ nguyên tốc độ $0{,}25\ \mathrm{m/s}$, trong khi khối lượng của nó giảm dần.
+Bây giờ mưa tạnh, và nước chảy ra qua một lỗ ở đáy xe. Mỗi giọt rời xe với vận tốc của xe, và mang đi đúng phần động lượng của nó. Không có gì đẩy xe theo phương ngang, và không có gì làm thay đổi vận tốc của phần còn lại. Vậy xe giữ nguyên tốc độ $\qty{0.25}{m/s}$, trong khi khối lượng của nó giảm dần.
 
 ## Một công thức sai
 

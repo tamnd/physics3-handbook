@@ -1,7 +1,7 @@
 ---
 title: Tia và dòng chảy
 source: content/M1-mechanics/05-momentum/06-jets-and-streams.md
-source_hash: "a99e5f09"
+source_hash: "b9c3b5c0"
 translator: agent:m1ch05
 reviewed_by: ""
 ---
@@ -13,14 +13,14 @@ Một dòng nước, dòng khí hay dòng cát mang theo động lượng. Khi d
 Một tia nước đập thẳng vào một tấm phẳng và tỏa ra hai bên trên mặt tấm, như trên @fig:jet-on-plate. Giả sử mỗi giây tia nước mang tới một khối lượng $\dot{m}$ với tốc độ $v$. Tia nước tác dụng lên tấm một lực bằng bao nhiêu?
 
 ::: figure fig:jet-on-plate {fig=m1-05-jet-on-plate width=1}
-Bên trái: một tia nước $\dot{m} = 2\ \mathrm{kg/s}$ với $v = 10\ \mathrm{m/s}$ đập vào một tấm phẳng rồi chảy ra hai bên. Mỗi giây tấm lấy đi động lượng $\dot{m} v = 20\ \mathrm{kg\,m/s}$ theo phương của tia, nên tia đẩy tấm với lực $20\ \mathrm{N}$. Bên phải: một cái gáo hắt nước quay ngược lại với cùng tốc độ. Độ biến thiên động lượng tăng gấp đôi, và lực cũng vậy.
+Bên trái: một tia nước $\dot{m} = \qty{2}{kg/s}$ với $v = \qty{10}{m/s}$ đập vào một tấm phẳng rồi chảy ra hai bên. Mỗi giây tấm lấy đi động lượng $\dot{m} v = \qty{20}{kg m/s}$ theo phương của tia, nên tia đẩy tấm với lực $\qty{20}{N}$. Bên phải: một cái gáo hắt nước quay ngược lại với cùng tốc độ. Độ biến thiên động lượng tăng gấp đôi, và lực cũng vậy.
 :::
 
 Ta chọn hệ gồm phần nước trong một hộp bao quanh tấm, cùng với phần nước sẽ đi vào hộp trong $\mathrm{d}t$ tiếp theo. Trong thời gian $\mathrm{d}t$, một khối lượng $\dot{m}\,\mathrm{d}t$ đi vào hộp với động lượng $\dot{m} v\,\mathrm{d}t$ theo phương của tia. Cũng khối lượng đó đi ra hai bên, không có động lượng theo phương của tia. Ở mỗi thời điểm, nước trong hộp vẫn chuyển động như cũ. Vậy động lượng của hệ theo phương của tia giảm đi $\dot{m} v\,\mathrm{d}t$, và tấm đẩy nước ngược lại với lực $\dot{m} v$. Theo định luật 3 Newton, nước đẩy tấm về phía trước với lực
 $$ F = \dot{m} v. $$ {#eq:jet-force}
 
 ::: example ex:jet-plate (Tia nước đập vào tấm phẳng)
-Một tia nước mang $\dot{m} = 2{,}0\ \mathrm{kg/s}$ nước với $v = 10\ \mathrm{m/s}$ tới một tấm phẳng. Theo @eq:jet-force, nó đẩy tấm với lực $F = (2{,}0\ \mathrm{kg/s})(10\ \mathrm{m/s}) = 20\ \mathrm{N}$, xấp xỉ trọng lượng của $2\ \mathrm{kg}$. Nếu một cái gáo hắt nước quay ngược lại với cùng tốc độ, mỗi kilôgam nước có độ biến thiên động lượng $2v$, và lực bằng $40\ \mathrm{N}$. Vì lí do đó, bánh xe của tuabin Pelton có những cái gáo hình dạng như vậy.
+Một tia nước mang $\dot{m} = \qty{2.0}{kg/s}$ nước với $v = \qty{10}{m/s}$ tới một tấm phẳng. Theo @eq:jet-force, nó đẩy tấm với lực $F = (\qty{2.0}{kg/s})(\qty{10}{m/s}) = \qty{20}{N}$, xấp xỉ trọng lượng của $\qty{2}{kg}$. Nếu một cái gáo hắt nước quay ngược lại với cùng tốc độ, mỗi kilôgam nước có độ biến thiên động lượng $2v$, và lực bằng $\qty{40}{N}$. Vì lí do đó, bánh xe của tuabin Pelton có những cái gáo hình dạng như vậy.
 :::
 
 Lực phụ thuộc vào tích $\dot{m} v$. Một tia nhanh gấp đôi qua cùng một vòi phun sẽ mang tới khối lượng gấp đôi mỗi giây, và mỗi kilôgam mang động lượng gấp đôi. Vậy lực tăng theo $v^2$.
@@ -30,10 +30,10 @@ Lực phụ thuộc vào tích $\dot{m} v$. Một tia nhanh gấp đôi qua cùn
 Nước vào vòi chậm từ vòi máy và ra khỏi đầu phun rất nhanh. Mỗi giây vòi truyền cho nước động lượng $\dot{m} v$, nên theo định luật 3 Newton nước đẩy đầu phun lùi lại với lực $\dot{m} v$. Người lính cứu hỏa cảm nhận rõ lực đẩy này, như trên @fig:hose-push.
 
 ::: figure fig:hose-push {fig=m1-05-hose-push width=1}
-Một vòi chữa cháy phun $1000$ lít nước mỗi phút với tốc độ $30\ \mathrm{m/s}$. Nước nhận động lượng với tốc độ $\dot{m} v$, nên nó đẩy đầu phun lùi lại với lực khoảng $500\ \mathrm{N}$. Hai người lính cứu hỏa giữ đầu phun và chúi người về phía trước để chống lại lực đẩy.
+Một vòi chữa cháy phun $1000$ lít nước mỗi phút với tốc độ $\qty{30}{m/s}$. Nước nhận động lượng với tốc độ $\dot{m} v$, nên nó đẩy đầu phun lùi lại với lực khoảng $\qty{500}{N}$. Hai người lính cứu hỏa giữ đầu phun và chúi người về phía trước để chống lại lực đẩy.
 :::
 
-Một vòi tưới vườn phun $0{,}25\ \mathrm{kg/s}$ với $10\ \mathrm{m/s}$ chỉ đẩy lùi với lực $2{,}5\ \mathrm{N}$. Một vòi chữa cháy phun $1000\ \mathrm{L}$ mỗi phút, khoảng $16{,}7\ \mathrm{kg/s}$, với $30\ \mathrm{m/s}$, và đẩy lùi với lực khoảng $500\ \mathrm{N}$, gần bằng trọng lượng của một người. Vòi nước là một tên lửa lấy khối lượng từ vòi máy: lực đẩy $\dot{m} v$ chính là lực đẩy phản lực $u\,\lvert\mathrm{d}m/\mathrm{d}t\rvert$ của @sec:rocket-equation, với tốc độ của nước thay cho $u$.
+Một vòi tưới vườn phun $\qty{0.25}{kg/s}$ với $\qty{10}{m/s}$ chỉ đẩy lùi với lực $\qty{2.5}{N}$. Một vòi chữa cháy phun $\qty{1000}{L}$ mỗi phút, khoảng $\qty{16.7}{kg/s}$, với $\qty{30}{m/s}$, và đẩy lùi với lực khoảng $\qty{500}{N}$, gần bằng trọng lượng của một người. Vòi nước là một tên lửa lấy khối lượng từ vòi máy: lực đẩy $\dot{m} v$ chính là lực đẩy phản lực $u\,\lvert\mathrm{d}m/\mathrm{d}t\rvert$ của @sec:rocket-equation, với tốc độ của nước thay cho $u$.
 
 ## Dòng động lượng
 

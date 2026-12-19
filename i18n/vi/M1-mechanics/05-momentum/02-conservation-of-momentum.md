@@ -1,7 +1,7 @@
 ---
 title: Bảo toàn động lượng
 source: content/M1-mechanics/05-momentum/02-conservation-of-momentum.md
-source_hash: "6c957fcd"
+source_hash: "7fc78141"
 translator: agent:m1ch05
 reviewed_by: ""
 ---
@@ -27,9 +27,13 @@ Hai vật A và B tác dụng lên nhau những lực tuân theo định luật 
 Cộng hai phương trình trên: $\mathrm{d}(\mathbf{p}_A + \mathbf{p}_B)/\mathrm{d}t = \mathbf{F}_{BA} + \mathbf{F}_{AB} = \mathbf{0}$. Một hàm vectơ có đạo hàm bằng không trên một khoảng thì không đổi trên khoảng đó, nên $\mathbf{p}_A + \mathbf{p}_B$ không đổi.
 :::
 
+::: lean der:two-body-momentum
+Lean kiểm tra phát biểu cho hai vật A và B có khối lượng $m_A$ và $m_B$ không đổi, tuân theo định luật 2 Newton. Tại mỗi thời điểm, lực lên B bằng đối của lực lên A, và không có lực nào khác tác dụng. Khi đó $m_A\mathbf{v}_A + m_B\mathbf{v}_B$ tại mỗi thời điểm $t$ bằng giá trị của nó tại $t = 0$.
+:::
+
 Nói theo ngôn ngữ xung lượng: xung lượng của B lên A và xung lượng của A lên B là diện tích dưới hai đường cong trên @fig:two-body-forces. Hai đường cong đối xứng gương với nhau, nên hai diện tích bằng nhau và ngược dấu. A mất bao nhiêu động lượng thì B nhận bấy nhiêu. Ta không cần biết dạng của lực, cũng không cần biết va chạm kéo dài bao lâu.
 
-Với hai xe ở đầu chương, xe A khối lượng $0{,}152\ \mathrm{kg}$ chạy với tốc độ $0{,}80\ \mathrm{m/s}$ về phía xe B khối lượng $0{,}148\ \mathrm{kg}$ đang đứng yên. Tổng động lượng trước va chạm là $(0{,}152\ \mathrm{kg})(0{,}80\ \mathrm{m/s}) = 0{,}1216\ \mathrm{kg\,m/s}$. Sau va chạm, hai xe cùng chạy với tốc độ $v$, và tổng động lượng là $(0{,}300\ \mathrm{kg})\,v$. Hai giá trị này bằng nhau, nên $v = 0{,}1216\ \mathrm{kg\,m/s}/0{,}300\ \mathrm{kg} = 0{,}405\ \mathrm{m/s}$. Tốc độ đo được sau va chạm phù hợp với giá trị này trong phạm vi thanh sai số $0{,}02\ \mathrm{m/s}$.
+Với hai xe ở đầu chương, xe A khối lượng $\qty{0.152}{kg}$ chạy với tốc độ $\qty{0.80}{m/s}$ về phía xe B khối lượng $\qty{0.148}{kg}$ đang đứng yên. Tổng động lượng trước va chạm là $(\qty{0.152}{kg})(\qty{0.80}{m/s}) = \qty{0.1216}{kg m/s}$. Sau va chạm, hai xe cùng chạy với tốc độ $v$, và tổng động lượng là $(\qty{0.300}{kg})\,v$. Hai giá trị này bằng nhau, nên $v = \qty{0.1216}{kg m/s}/\qty{0.300}{kg} = \qty{0.405}{m/s}$. Tốc độ đo được sau va chạm phù hợp với giá trị này trong phạm vi thanh sai số $\qty{0.02}{m/s}$.
 
 ## Hệ và biên của hệ
 
@@ -53,6 +57,10 @@ trong đó $\mathbf{p}_\text{tot}$ là tổng động lượng và $\mathbf{F}_\
 Gọi $\mathbf{F}_{ji}$ là lực của chất điểm $j$ lên chất điểm $i$, và $\mathbf{F}^\text{ext}_i$ là ngoại lực lên chất điểm $i$. Định luật II cho chất điểm $i$ là $\mathrm{d}\mathbf{p}_i/\mathrm{d}t = \mathbf{F}^\text{ext}_i + \sum_{j \neq i} \mathbf{F}_{ji}$. Cộng $N$ phương trình này. Các vế trái cộng lại thành $\mathrm{d}\mathbf{p}_\text{tot}/\mathrm{d}t$. Ở vế phải, các ngoại lực cộng lại thành $\mathbf{F}_\text{ext}$. Các nội lực đi thành từng cặp $\mathbf{F}_{ji} + \mathbf{F}_{ij}$, và theo định luật 3 Newton mỗi cặp bằng không. Ta được @eq:system-momentum. Nếu $\mathbf{F}_\text{ext} = \mathbf{0}$ ở mọi thời điểm thì $\mathbf{p}_\text{tot}$ có đạo hàm bằng không, nên $\mathbf{p}_\text{tot}$ không đổi.
 :::
 
+::: lean der:momentum-conservation
+Lean kiểm tra hai phần cho một hệ có hữu hạn chất điểm. Chất điểm $i$ tuân theo định luật 2 Newton với lực tổng hợp $\sum_j \mathbf{F}_{ji} + \mathbf{F}^\text{ext}_i$, và các nội lực tuân theo định luật 3 Newton, $\mathbf{F}_{ji} = -\mathbf{F}_{ij}$. Khi đó đạo hàm của $\mathbf{p}_\text{tot}$ tại mỗi thời điểm bằng tổng các ngoại lực. Khi mọi ngoại lực bằng không, $\mathbf{p}_\text{tot}$ tại mỗi thời điểm bằng giá trị của nó tại $t = 0$.
+:::
+
 Đây là định luật **bảo toàn động lượng**. Định luật đúng cho từng thành phần riêng rẽ. Khi chỉ các ngoại lực theo phương thẳng đứng không triệt tiêu nhau, như với các vật trên đường ray nằm ngang hay các vật rơi tự do, thành phần nằm ngang của $\mathbf{p}_\text{tot}$ vẫn giữ nguyên.
 
 Định luật không phụ thuộc vào bản chất của nội lực. Lò xo, đất nặn, keo dán, ma sát giữa các vật và các vụ nổ đều cho những lực triệt tiêu nhau từng cặp. Trong một va chạm mà các vật dính vào nhau và nóng lên, năng lượng chuyển động bị mất, nhưng động lượng thì không. Chương về va chạm dùng cả hai sự kiện này cùng lúc.
@@ -61,36 +69,36 @@ Gọi $\mathbf{F}_{ji}$ là lực của chất điểm $j$ lên chất điểm $
 
 Không hệ thật nào cô lập hoàn toàn. Hai xe ở đầu chương lăn với một chút ma sát, và quả bóng trong cú sút vẫn chịu trọng lực. Dù vậy, theo @eq:system-momentum, độ biến thiên của $\mathbf{p}_\text{tot}$ trong khoảng thời gian $\Delta t$ nhiều nhất bằng xung lượng của ngoại lực, $\mathbf{F}_\text{ext}\,\Delta t$. Trong một sự kiện ngắn, nội lực lớn còn thời gian thì nhỏ. Ngoại lực vẫn giữ độ lớn thông thường của chúng, nên xung lượng của chúng trong thời gian ngắn ấy là nhỏ.
 
-Với cú sút, @ex:kick-impulse cho thấy xung lượng của trọng lực bằng 0,3 phần trăm xung lượng của chân. Với hai xe, ma sát lăn của sàn làm chúng chậm lại khoảng $0{,}02\ \mathrm{m/s^2}$. Trong $0{,}6\ \mathrm{s}$ của bản ghi, ma sát làm $p_\text{tot}$ thay đổi $(0{,}300\ \mathrm{kg})(0{,}02\ \mathrm{m/s^2})(0{,}6\ \mathrm{s}) = 0{,}0036\ \mathrm{kg\,m/s}$, tức 3 phần trăm, cỡ một thanh sai số của tổng. Trong chính lúc va chạm, chỉ kéo dài nhiều nhất khoảng $12\ \mathrm{ms}$ (@lab:toy-car-collisions), độ thay đổi còn nhỏ hơn ít nhất năm mươi lần. Vì thế ta dùng định luật bảo toàn động lượng cho một sự kiện ngắn, từ ngay trước đến ngay sau sự kiện, kể cả khi có ngoại lực.
+Với cú sút, @ex:kick-impulse cho thấy xung lượng của trọng lực bằng 0,3 phần trăm xung lượng của chân. Với hai xe, ma sát lăn của sàn làm chúng chậm lại khoảng $\qty{0.02}{m/s^2}$. Trong $\qty{0.6}{s}$ của bản ghi, ma sát làm $p_\text{tot}$ thay đổi $(\qty{0.300}{kg})(\qty{0.02}{m/s^2})(\qty{0.6}{s}) = \qty{0.0036}{kg m/s}$, tức 3 phần trăm, cỡ một thanh sai số của tổng. Trong chính lúc va chạm, chỉ kéo dài nhiều nhất khoảng $\qty{12}{ms}$ (@lab:toy-car-collisions), độ thay đổi còn nhỏ hơn ít nhất năm mươi lần. Vì thế ta dùng định luật bảo toàn động lượng cho một sự kiện ngắn, từ ngay trước đến ngay sau sự kiện, kể cả khi có ngoại lực.
 
 ## Sự giật lùi
 
 Trước khi súng bắn, súng và viên đạn đứng yên, và tổng động lượng bằng không. Khí thuốc súng đẩy viên đạn về phía trước và đẩy súng về phía sau, bằng nội lực. Ngay sau phát bắn, tổng động lượng vẫn bằng không, nên súng chuyển động về phía sau. Đó là **sự giật lùi**. @fig:recoil-gun cho động lượng của một khẩu súng trường và viên đạn của nó.
 
 ::: figure fig:recoil-gun {fig=m1-05-recoil-gun width=1}
-Một khẩu súng trường và viên đạn trước và sau phát bắn. Trước khi bắn, tổng động lượng bằng không. Sau khi bắn, động lượng của viên đạn hướng sang phải và động lượng của súng hướng sang trái có cùng độ lớn, $8\ \mathrm{kg\,m/s}$, và tổng của chúng vẫn bằng không.
+Một khẩu súng trường và viên đạn trước và sau phát bắn. Trước khi bắn, tổng động lượng bằng không. Sau khi bắn, động lượng của viên đạn hướng sang phải và động lượng của súng hướng sang trái có cùng độ lớn, $\qty{8}{kg m/s}$, và tổng của chúng vẫn bằng không.
 :::
 
 ::: example ex:rifle-recoil (Sự giật lùi của súng trường)
-Một khẩu súng trường khối lượng $m_r = 4{,}0\ \mathrm{kg}$ bắn một viên đạn khối lượng $m_b = 10\ \mathrm{g}$ với tốc độ $v_b = 800\ \mathrm{m/s}$. Chọn trục $x$ theo chiều chuyển động của viên đạn. Tổng động lượng bằng không trước phát bắn và ngay sau phát bắn, nên $m_b v_b + m_r v_r = 0$, và
+Một khẩu súng trường khối lượng $m_r = \qty{4.0}{kg}$ bắn một viên đạn khối lượng $m_b = \qty{10}{g}$ với tốc độ $v_b = \qty{800}{m/s}$. Chọn trục $x$ theo chiều chuyển động của viên đạn. Tổng động lượng bằng không trước phát bắn và ngay sau phát bắn, nên $m_b v_b + m_r v_r = 0$, và
 $$ v_r = -\frac{m_b v_b}{m_r}. $$
-Thay số, $v_r = -(0{,}010\ \mathrm{kg})(800\ \mathrm{m/s})/(4{,}0\ \mathrm{kg}) = -2{,}0\ \mathrm{m/s}$, nên súng lùi về sau với tốc độ $2{,}0\ \mathrm{m/s}$. Người bắn tì chặt súng vào vai. Khi đó súng và thân người, tổng cộng khoảng $80\ \mathrm{kg}$, cùng lùi với tốc độ chỉ $0{,}1\ \mathrm{m/s}$. Mô hình này bỏ qua khí thuốc súng. Khí ra khỏi nòng nhanh hơn viên đạn và cũng mang động lượng, nên một khẩu súng thật giật lùi nhanh hơn một chút.
+Thay số, $v_r = -(\qty{0.010}{kg})(\qty{800}{m/s})/(\qty{4.0}{kg}) = -\qty{2.0}{m/s}$, nên súng lùi về sau với tốc độ $\qty{2.0}{m/s}$. Người bắn tì chặt súng vào vai. Khi đó súng và thân người, tổng cộng khoảng $\qty{80}{kg}$, cùng lùi với tốc độ chỉ $\qty{0.1}{m/s}$. Mô hình này bỏ qua khí thuốc súng. Khí ra khỏi nòng nhanh hơn viên đạn và cũng mang động lượng, nên một khẩu súng thật giật lùi nhanh hơn một chút.
 :::
 
 ::: example ex:ice-throw (Ném trên mặt băng)
-Một người khối lượng $60\ \mathrm{kg}$ đứng yên trên mặt băng trơn và ném một quả bóng $5{,}0\ \mathrm{kg}$ về phía trước với tốc độ $8{,}0\ \mathrm{m/s}$. Mặt băng hầu như không tác dụng lực theo phương ngang, nên động lượng theo phương ngang vẫn bằng không: $(60\ \mathrm{kg})\,v + (5{,}0\ \mathrm{kg})(8{,}0\ \mathrm{m/s}) = 0$. Người đó trượt về phía sau với $v = -0{,}67\ \mathrm{m/s}$.
+Một người khối lượng $\qty{60}{kg}$ đứng yên trên mặt băng trơn và ném một quả bóng $\qty{5.0}{kg}$ về phía trước với tốc độ $\qty{8.0}{m/s}$. Mặt băng hầu như không tác dụng lực theo phương ngang, nên động lượng theo phương ngang vẫn bằng không: $(\qty{60}{kg})\,v + (\qty{5.0}{kg})(\qty{8.0}{m/s}) = 0$. Người đó trượt về phía sau với $v = -\qty{0.67}{m/s}$.
 :::
 
-Bây giờ hãy quay lại dự đoán về người trên ván trượt. Người đó chuyển động về phía sau. Hai động lượng bằng nhau và ngược chiều, nên tốc độ tỉ lệ nghịch với khối lượng. Một người $60\ \mathrm{kg}$ ném một quả bóng $10\ \mathrm{kg}$ thì lùi với tốc độ bằng một phần sáu tốc độ của quả bóng. Quả bóng càng nặng thì người lùi càng nhanh, như @fig:skater-throws-ball cho thấy. Người và quả bóng cùng nhau giữ tổng động lượng bằng không, và điểm nằm giữa chúng mà @sec:centre-of-mass gọi là khối tâm thì đứng yên.
+Bây giờ hãy quay lại dự đoán về người trên ván trượt. Người đó chuyển động về phía sau. Hai động lượng bằng nhau và ngược chiều, nên tốc độ tỉ lệ nghịch với khối lượng. Một người $\qty{60}{kg}$ ném một quả bóng $\qty{10}{kg}$ thì lùi với tốc độ bằng một phần sáu tốc độ của quả bóng. Quả bóng càng nặng thì người lùi càng nhanh, như @fig:skater-throws-ball cho thấy. Người và quả bóng cùng nhau giữ tổng động lượng bằng không, và điểm nằm giữa chúng mà @sec:centre-of-mass gọi là khối tâm thì đứng yên.
 
 ::: figure fig:skater-throws-ball {fig=m1-05-skater-throws-ball interactive=skater-throws-ball width=1}
-Một người $60\ \mathrm{kg}$ trên ván trượt ném một quả bóng với tốc độ $3\ \mathrm{m/s}$, với ba khối lượng của quả bóng: $2\ \mathrm{kg}$, $10\ \mathrm{kg}$ và $30\ \mathrm{kg}$. Hình vẽ cho các vị trí một giây sau cú ném. Người lăn về sau với tốc độ $0{,}1\ \mathrm{m/s}$, $0{,}5\ \mathrm{m/s}$ và $1{,}5\ \mathrm{m/s}$. Đường nét đứt, đặt ở khối tâm của người và quả bóng, đứng yên. Trên trang web, bạn chọn được hai khối lượng và tốc độ ném.
+Một người $\qty{60}{kg}$ trên ván trượt ném một quả bóng với tốc độ $\qty{3}{m/s}$, với ba khối lượng của quả bóng: $\qty{2}{kg}$, $\qty{10}{kg}$ và $\qty{30}{kg}$. Hình vẽ cho các vị trí một giây sau cú ném. Người lăn về sau với tốc độ $\qty{0.1}{m/s}$, $\qty{0.5}{m/s}$ và $\qty{1.5}{m/s}$. Đường nét đứt, đặt ở khối tâm của người và quả bóng, đứng yên. Trên trang web, bạn chọn được hai khối lượng và tốc độ ném.
 :::
 
 Định luật bảo toàn động lượng là một trong những định luật được kiểm nghiệm kĩ nhất của vật lí. Nó đúng trong va chạm của ô tô, của nguyên tử và của các hạt cơ bản. Về sau trong giáo trình này, có hai giới hạn cần lưu ý. Ở tốc độ gần tốc độ ánh sáng, động lượng không còn là $m\mathbf{v}$, và thuyết tương đối cho dạng đúng của nó. Giữa các điện tích đang chuyển động, các lực không phải lúc nào cũng bằng nhau và ngược chiều, vì trường điện từ cũng mang động lượng. Khi đó định luật đúng cho các điện tích và trường gộp lại.
 
 ::: check chk:momentum-conservation
-1. Một xe đẩy $2{,}0\ \mathrm{kg}$ chạy với tốc độ $3{,}0\ \mathrm{m/s}$ đâm vào một xe đẩy $1{,}0\ \mathrm{kg}$ đang đứng yên, và hai xe dính vào nhau. Sau va chạm chúng chạy nhanh bao nhiêu?
-2. Bạn đứng trên một mặt ao đóng băng không có ma sát, cách bờ $10\ \mathrm{m}$. Làm cách nào để bạn vào được bờ?
+1. Một xe đẩy $\qty{2.0}{kg}$ chạy với tốc độ $\qty{3.0}{m/s}$ đâm vào một xe đẩy $\qty{1.0}{kg}$ đang đứng yên, và hai xe dính vào nhau. Sau va chạm chúng chạy nhanh bao nhiêu?
+2. Bạn đứng trên một mặt ao đóng băng không có ma sát, cách bờ $\qty{10}{m}$. Làm cách nào để bạn vào được bờ?
 3. Một hòn đá rơi xuống đất. Động lượng của hòn đá có được bảo toàn không? Động lượng của hòn đá và Trái Đất gộp lại có được bảo toàn không?
 :::

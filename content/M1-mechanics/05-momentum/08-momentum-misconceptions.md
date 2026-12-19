@@ -13,7 +13,7 @@ Each block below states a common wrong idea, says why it seems right, and gives 
 :::
 
 ::: figure fig:misconception-heavier-wins {fig=m1-05-misconception-heavier-wins width=1}
-A truck of $10\,000\ \mathrm{kg}$ and a car of $1000\ \mathrm{kg}$ in a head-on collision. Top: the forces on the two bodies are equal and opposite at each instant. Bottom: the changes of momentum are equal and opposite, but the car changes its velocity ten times as much as the truck.
+A truck of $\qty{10000}{kg}$ and a car of $\qty{1000}{kg}$ in a head-on collision. Top: the forces on the two bodies are equal and opposite at each instant. Bottom: the changes of momentum are equal and opposite, but the car changes its velocity ten times as much as the truck.
 :::
 
 ::: misconception mis:momentum-lost (Momentum is conserved only when nothing is lost)

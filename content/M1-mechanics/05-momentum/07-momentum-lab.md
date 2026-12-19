@@ -7,13 +7,13 @@ This chapter has two labs. In the first you film collisions of two toy cars and 
 ::: lab lab:toy-car-collisions (Collisions of two toy cars) {kind=home kit=phone}
 *Goal.* Measure the total momentum of two toy cars before and after a collision, with its uncertainty, for collisions that stick and collisions that bounce.
 
-*Kit.* Two toy cars that roll freely, of $100$ to $300\ \mathrm{g}$ each. A lump of modelling clay and a strong rubber band. A kitchen scale that reads to $1\ \mathrm{g}$. A phone that films at 240 frames per second, and a second phone, a tripod or a pile of books to hold it. A metre rule or a strip of paper with marks every $10\ \mathrm{cm}$. The free program Tracker, or any program that gives the position of a point in each frame of a video.
+*Kit.* Two toy cars that roll freely, of $100$ to $\qty{300}{g}$ each. A lump of modelling clay and a strong rubber band. A kitchen scale that reads to $\qty{1}{g}$. A phone that films at 240 frames per second, and a second phone, a tripod or a pile of books to hold it. A metre rule or a strip of paper with marks every $\qty{10}{cm}$. The free program Tracker, or any program that gives the position of a point in each frame of a video.
 
 *Set-up.* @fig:cart-lab-setup shows the set-up.
 
 1. Weigh each car on the scale, with its clay or its rubber band. Write the masses down.
 2. Lay the metre rule on a smooth level floor. The cars roll along it.
-3. Fix the phone about $1\ \mathrm{m}$ above the rule, with the camera looking straight down.
+3. Fix the phone about $\qty{1}{m}$ above the rule, with the camera looking straight down.
 4. Put a small mark of tape on the top of each car. Tracker follows the marks.
 
 ::: figure fig:cart-lab-setup {fig=m1-05-cart-lab-setup width=1}
@@ -23,9 +23,9 @@ The set-up of the lab, from the side. A phone on a stand looks straight down on 
 *Method.*
 
 1. Put clay on the front of both cars. Put car B at rest in the middle of the rule.
-2. Start the video. Push car A toward car B, and let it go about $30\ \mathrm{cm}$ before it hits.
-3. Stop the video when the cars have rolled $30\ \mathrm{cm}$ after the collision.
-4. Repeat with a load of about $100\ \mathrm{g}$ taped on car B.
+2. Start the video. Push car A toward car B, and let it go about $\qty{30}{cm}$ before it hits.
+3. Stop the video when the cars have rolled $\qty{30}{cm}$ after the collision.
+4. Repeat with a load of about $\qty{100}{g}$ taped on car B.
 5. Replace the clay by the rubber band on car B, so that the cars bounce. Repeat steps 1 to 4.
 
 *Analysis.*
@@ -37,13 +37,13 @@ The set-up of the lab, from the side. A phone on a stand looks straight down on 
 5. Take the fits as near the collision as you can, but leave out the frames of the collision itself.
 6. Compute the momentum $p = m v$ of each car and the total momentum before and after.
 
-@fig:cart-lab-tracks shows the tracks of run 1 of the sample record below. Before the collision the two marks move on two straight lines of different slopes; after it they move on two parallel lines, because the cars move together. The frames of the collision itself lie in the grey band. They take about $12\ \mathrm{ms}$, three frames, and the fits leave them out.
+@fig:cart-lab-tracks shows the tracks of run 1 of the sample record below. Before the collision the two marks move on two straight lines of different slopes; after it they move on two parallel lines, because the cars move together. The frames of the collision itself lie in the grey band. They take about $\qty{12}{ms}$, three frames, and the fits leave them out.
 
 ::: figure fig:cart-lab-tracks {fig=m1-05-cart-lab-tracks width=1}
-The positions of the marks of the two cars in run 1, one dot for each frame. The black lines are the fits over 12 frames on each side of the collision (grey band); their slopes are the velocities of the table. The error of a position, $1\ \mathrm{mm}$, is smaller than a dot.
+The positions of the marks of the two cars in run 1, one dot for each frame. The black lines are the fits over 12 frames on each side of the collision (grey band); their slopes are the velocities of the table. The error of a position, $\qty{1}{mm}$, is smaller than a dot.
 :::
 
-The uncertainty of a fitted velocity is about $0.02\ \mathrm{m/s}$ when the position of a mark has an error of $1\ \mathrm{mm}$ in each frame. The program of the fit gives it to you. The scale gives each mass to $1\ \mathrm{g}$. The uncertainty of one momentum is then $\sigma_p = \sqrt{(m\,\sigma_v)^2 + (v\,\sigma_m)^2}$. The uncertainties of a sum of independent terms add in squares, so the uncertainty of the total momentum is the square root of the sum of the squares of the uncertainties of its terms.
+The uncertainty of a fitted velocity is about $\qty{0.02}{m/s}$ when the position of a mark has an error of $\qty{1}{mm}$ in each frame. The program of the fit gives it to you. The scale gives each mass to $\qty{1}{g}$. The uncertainty of one momentum is then $\sigma_p = \sqrt{(m\,\sigma_v)^2 + (v\,\sigma_m)^2}$. The uncertainties of a sum of independent terms add in squares, so the uncertainty of the total momentum is the square root of the sum of the squares of the uncertainties of its terms.
 
 *A sample record.* The table gives the result of five runs. The record is computed from a model of such runs, as the record of the opening. Momenta are in $\mathrm{kg\,m/s}$, and each uncertainty is one standard uncertainty.
 
@@ -85,17 +85,17 @@ The speed at liftoff is the speed of the pad in the rotation of the Earth, at th
 
 1. From the masses, find the mean rate at which the stage burns its mass from liftoff to the centre engine cutoff. Then find it from there to the outboard cutoff.
 2. Compare the ratio of the two rates with $4/5$. After the first cutoff, four of the five engines still burn.
-3. Compute the mass ratio and the speed of the rocket equation at both cutoffs, with $u = 2.594\ \mathrm{km/s}$ and the speed of the pad at the start.
+3. Compute the mass ratio and the speed of the rocket equation at both cutoffs, with $u = \qty{2.594}{km/s}$ and the speed of the pad at the start.
 4. Find the loss at each cutoff: the ideal speed minus the measured speed.
 5. Compute the gravity loss $g t$ of a vertical climb at each cutoff. Is the loss that you found larger or smaller? Why?
 
-*Results.* The two burn rates are $13\,260\ \mathrm{kg/s}$ and $10\,716\ \mathrm{kg/s}$. Their ratio is 0.81, close to $4/5$. The first rate agrees with the five F-1 engines of @sec:rocket-equation, which burn $2.59\ \mathrm{t}$ each second each. At the centre engine cutoff the ideal speed is $2.90\ \mathrm{km/s}$, the measured speed is $1.98\ \mathrm{km/s}$, and the loss is $0.92\ \mathrm{km/s}$. At the outboard cutoff the ideal speed is $3.66\ \mathrm{km/s}$, the measured speed is $2.76\ \mathrm{km/s}$, and the loss is $0.90\ \mathrm{km/s}$. @fig:saturn-v-budget shows the second budget.
+*Results.* The two burn rates are $\qty{13260}{kg/s}$ and $\qty{10716}{kg/s}$. Their ratio is 0.81, close to $4/5$. The first rate agrees with the five F-1 engines of @sec:rocket-equation, which burn $\qty{2.59}{t}$ each second each. At the centre engine cutoff the ideal speed is $\qty{2.90}{km/s}$, the measured speed is $\qty{1.98}{km/s}$, and the loss is $\qty{0.92}{km/s}$. At the outboard cutoff the ideal speed is $\qty{3.66}{km/s}$, the measured speed is $\qty{2.76}{km/s}$, and the loss is $\qty{0.90}{km/s}$. @fig:saturn-v-budget shows the second budget.
 
 ::: figure fig:saturn-v-budget {fig=m1-05-saturn-v-budget width=1}
-The speed budget of the first stage of AS-506 at the outboard engines cutoff. The rocket equation gives $3.25\ \mathrm{km/s}$. The stage added $2.36\ \mathrm{km/s}$ to the speed of the pad; the other $0.90\ \mathrm{km/s}$ went to gravity and drag. The three numbers are rounded, so their sum is off by $0.01\ \mathrm{km/s}$. The grey bar is the loss $g t$ of a vertical climb, an upper bound on the gravity loss of a path that tilts over.
+The speed budget of the first stage of AS-506 at the outboard engines cutoff. The rocket equation gives $\qty{3.25}{km/s}$. The stage added $\qty{2.36}{km/s}$ to the speed of the pad; the other $\qty{0.90}{km/s}$ went to gravity and drag. The three numbers are rounded, so their sum is off by $\qty{0.01}{km/s}$. The grey bar is the loss $g t$ of a vertical climb, an upper bound on the gravity loss of a path that tilts over.
 :::
 
-The loss is smaller than the bound $g t$, which is $1.32\ \mathrm{km/s}$ at the first cutoff and $1.58\ \mathrm{km/s}$ at the second. The rocket climbs straight up for only the first few seconds, and then tilts over. Only the part of the weight along the path slows it, and at the outboard cutoff the path rises at only $19^\circ$ above the horizontal. Between the two cutoffs something odd happens. The measured speed grows by $785\ \mathrm{m/s}$, more than the $763\ \mathrm{m/s}$ of the rocket equation, although gravity still acts. The cause is the exhaust speed. Above $40\ \mathrm{km}$ the air is thin and pushes less against the jet at the mouth of the nozzle. So the F-1 gives more thrust for each kilogram of gas than at sea level, as if it threw its gas faster.
+The loss is smaller than the bound $g t$, which is $\qty{1.32}{km/s}$ at the first cutoff and $\qty{1.58}{km/s}$ at the second. The rocket climbs straight up for only the first few seconds, and then tilts over. Only the part of the weight along the path slows it, and at the outboard cutoff the path rises at only $19^\circ$ above the horizontal. Between the two cutoffs something odd happens. The measured speed grows by $\qty{785}{m/s}$, more than the $\qty{763}{m/s}$ of the rocket equation, although gravity still acts. The cause is the exhaust speed. Above $\qty{40}{km}$ the air is thin and pushes less against the jet at the mouth of the nozzle. So the F-1 gives more thrust for each kilogram of gas than at sea level, as if it threw its gas faster.
 
-*Doubts.* The model uses the exhaust speed at sea level for the whole burn. The true exhaust speed grows as the air thins, so the true ideal speed is larger, and so is the true loss: the loss that we find is a lower bound. The model also compares speeds and not velocities. With the directions of Table 4-2, the change of velocity at the outboard cutoff has the size $2.40\ \mathrm{km/s}$, and the loss is $0.86\ \mathrm{km/s}$ in place of $0.90\ \mathrm{km/s}$. The masses include all mass that leaves the vehicle, not only the burned propellant. The record has only three points, so it cannot show the shape of the curve between them.
+*Doubts.* The model uses the exhaust speed at sea level for the whole burn. The true exhaust speed grows as the air thins, so the true ideal speed is larger, and so is the true loss: the loss that we find is a lower bound. The model also compares speeds and not velocities. With the directions of Table 4-2, the change of velocity at the outboard cutoff has the size $\qty{2.40}{km/s}$, and the loss is $\qty{0.86}{km/s}$ in place of $\qty{0.90}{km/s}$. The masses include all mass that leaves the vehicle, not only the burned propellant. The record has only three points, so it cannot show the shape of the curve between them.
 :::
