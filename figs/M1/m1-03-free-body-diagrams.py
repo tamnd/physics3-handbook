@@ -143,13 +143,15 @@ def atwood_machine(a, b, c):
     a.caption = "the machine"
     # (b) the two free-body diagrams, 0.08 drawing units per newton
     s = 0.08
-    fbd(b, (-0.9, 1.4), [((0, s * ten), r"\mathbf{F}_T", "left"), ((0, -s * m1 * G), r"m_1\mathbf{g}", "left")])
-    fbd(b, (0.75, 1.4), [((0, s * ten), r"\mathbf{F}_T", "left"), ((0, -s * m2 * G), r"m_2\mathbf{g}", "left")])
-    b.label((-0.9, 1.4 + s * ten), r"10.70\ \text{N}", pos="right", size="footnotesize")
-    b.label((0.75, 1.4 + s * ten), r"10.70\ \text{N}", pos="right", size="footnotesize")
-    b.label((-0.9, 1.4 - s * m1 * G), r"9.81\ \text{N}", pos="right", size="footnotesize")
-    b.label((0.75, 1.4 - s * m2 * G), r"11.77\ \text{N}", pos="right", size="footnotesize")
-    b.view(-1.55, 1.75, -0.3, 3.2)
+    # the labels of the left diagram stand on its left and those of the right diagram on its right, each value
+    # beside the shaft next to its symbol, so that no label sits in the gap between the two diagrams
+    fbd(b, (-0.5, 1.4), [((0, s * ten), r"\mathbf{F}_T", "left"), ((0, -s * m1 * G), r"m_1\mathbf{g}", "left")])
+    fbd(b, (0.5, 1.4), [((0, s * ten), r"\mathbf{F}_T", "right"), ((0, -s * m2 * G), r"m_2\mathbf{g}", "right")])
+    b.label((-0.55, 1.4 + s * ten - 0.4), r"10.70\ \text{N}", pos="left", size="footnotesize")
+    b.label((0.55, 1.4 + s * ten - 0.4), r"10.70\ \text{N}", pos="right", size="footnotesize")
+    b.label((-0.55, 1.4 - s * m1 * G + 0.4), r"9.81\ \text{N}", pos="left", size="footnotesize")
+    b.label((0.55, 1.4 - s * m2 * G + 0.4), r"11.77\ \text{N}", pos="right", size="footnotesize")
+    b.view(-1.65, 1.65, -0.3, 3.2)
     b.caption = "free-body diagrams"
     # (c) the tension between the two weights, for three pairs
     k = 0.07
