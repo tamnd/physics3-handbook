@@ -18,12 +18,16 @@ The work depends only on the distances of the end points, not on the path. So gr
 A path from A to B near a mass $M$, replaced by small steps along the radius and across it. On a step across the radius the force is at right angles to the step and does no work. The steps along the radius add up to the change of $r$ from $r_A$ to $r_B$, whatever the path.
 :::
 
-::: derivation der:gravitational-potential-energy (The potential energy of gravity) {lean="none: the statement that U = -GMm/r is a potential of the inverse-square force is asked for in physics3-lean"}
+::: derivation der:gravitational-potential-energy (The potential energy of gravity)
 By the definition of Chapter 6, the change of the potential energy is the negative of the work of the force: $U(r_B) - U(r_A) = -W_{A\to B}$. With @eq:work-gravitation,
 $$ U(r_B) - U(r_A) = -\frac{GMm}{r_B} + \frac{GMm}{r_A} . $$
 Only the change of $U$ has a meaning, so we can choose where $U$ is zero. The force goes to zero far away, so take $U = 0$ at $r_B \to \infty$. Then $-GMm/r_B \to 0$, and with $r_A = r$,
 $$ U(r) = -\frac{GMm}{r} . $$ {#eq:gravitational-potential-energy}
 Check: $F_r = -\mathrm{d}U/\mathrm{d}r = -GMm/r^2$, the radial part of the force.
+:::
+
+::: lean der:gravitational-potential-energy
+Lean checks @der:gravitational-potential-energy for all $G$, $M$ and $m$, with $U(r) = -GMm/r$ and the radial force $F_r(s) = -GMm/s^2$. For $r_A > 0$ and $r_B > 0$, it shows that $U(r_B) - U(r_A) = -\int_{r_A}^{r_B} F_r\,\mathrm{d}s$, the negative of the work of the force, and that $U(r) \to 0$ as $r \to \infty$. It also shows the check: for $r > 0$, $-\mathrm{d}U/\mathrm{d}r = -GMm/r^2$.
 :::
 
 This is the **gravitational potential energy** of the pair. It belongs to the two bodies together, not to the small body. It is negative at every finite distance, because the zero is at infinity and the force pulls in: a body far away loses potential energy as it falls in. This book puts the zero of $U$ at infinity for the law of gravitation, and at a stated height for $mgy$ near the ground.

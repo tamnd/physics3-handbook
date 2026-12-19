@@ -1,7 +1,7 @@
 ---
 title: Chuyển động lăn
 source: content/M1-mechanics/08-rotation/06-rolling.md
-source_hash: "8a71cc91"
+source_hash: "8bbc8957"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -62,6 +62,10 @@ Vật bắt đầu từ trạng thái nghỉ và lăn được quãng đường 
 $$ Mgs\sin\theta = \tfrac12 Mv_\mathrm{cm}^2\left(1 + \frac{I_\mathrm{cm}}{MR^2}\right) . $$
 Lấy đạo hàm theo thời gian. Ở vế trái, $\mathrm{d}s/\mathrm{d}t = v_\mathrm{cm}$. Ở vế phải, $\mathrm{d}(v_\mathrm{cm}^2)/\mathrm{d}t = 2v_\mathrm{cm}a_\mathrm{cm}$. Chia cho $Mv_\mathrm{cm}$:
 $$ a_\mathrm{cm} = \frac{g\sin\theta}{1 + I_\mathrm{cm}/MR^2} . $$ {#eq:rolling-acceleration}
+:::
+
+::: lean der:rolling-acceleration
+Lean kiểm tra phép suy luận này từ năng lượng tại mỗi thời điểm. Vật có khối lượng $M > 0$, bán kính $R \neq 0$ và mômen quán tính $I_\mathrm{cm} \ge 0$. Quãng đường $s$, tốc độ $v_\mathrm{cm}$ và gia tốc $a_\mathrm{cm}$ của tâm vật là của cùng một chuyển động dọc theo mặt dốc. Lean giả thiết rằng $Mgs\sin\theta = \tfrac12 Mv_\mathrm{cm}^2 + \tfrac12 I_\mathrm{cm}(v_\mathrm{cm}/R)^2$ tại mỗi thời điểm. Lean chứng minh rằng @eq:rolling-acceleration đúng tại mỗi thời điểm có $v_\mathrm{cm} \neq 0$. Đây là điều kiện của bước chia cho $Mv_\mathrm{cm}$ ở trên.
 :::
 
 Gia tốc không đổi, và nó nhỏ hơn gia tốc $g\sin\theta$ của một khối trượt không ma sát. Khối lượng và bán kính không có mặt trong kết quả. Chỉ hình dạng có ảnh hưởng, qua tỉ số $I_\mathrm{cm}/MR^2$. Một vật có khối lượng tập trung gần trục lăn nhanh, và một vật có khối lượng ở vành lăn chậm, như @fig:rolling-a-vs-shape cho thấy. Trong mọi vật tròn, vành mỏng là chậm nhất, với $a = \tfrac12 g\sin\theta$. Một quả cầu đặc bằng chì và một quả cầu đặc bằng gỗ đến chân dốc cùng lúc, và một vành lớn với một vành nhỏ cũng vậy.
