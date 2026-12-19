@@ -97,9 +97,6 @@ $$ v_\text{esc} = \sqrt{\frac{2GM}{r}} . $$ {#eq:escape-speed}
 
 This least speed is the **escape speed** from the distance $r$. It does not depend on the mass of the body, nor on the direction of the velocity, because the energy has neither. A body thrown up at $v_\text{esc}$ and a body thrown sideways at $v_\text{esc}$ both escape, if the sideways path does not hit the ground. Their paths differ; Chapter 12 shows that both are parabolas, and that a body with less energy moves on an ellipse. The escape speed is $\sqrt2$ times the speed of a circular orbit at the same $r$, which was $\sqrt{g_\text{s}R_\oplus}$ close above the ground in @sec:law-of-gravitation.
 
-::: lean der:escape-speed
-Lean checks @der:escape-speed per unit mass, in the model of Chapter 12: with $\mu = GM$ and the energy $E = \tfrac12 v^2 - \mu/r$ per unit mass, $E \ge 0$ holds exactly when $v^2 \ge 2\mu/r$. The model assumes that the motion is in a plane and that the body is never at the centre.
-:::
 
 ::: example ex:escape-earth-moon (The escape speed from the Earth and from the Moon)
 Find the escape speed from the surface of the Earth, with $M = \qty{5.972e24}{kg}$ and $R = \qty{6.371e6}{m}$, and from the surface of the Moon, with $M_\text{M} = \qty{7.35e22}{kg}$ and $R_\text{M} = \qty{1.737e6}{m}$.

@@ -1,7 +1,7 @@
 ---
 title: Thế năng hấp dẫn
 source: content/M1-mechanics/11-gravitation/04-gravitational-potential-energy.md
-source_hash: "b467ae47"
+source_hash: "9edd9328"
 translator: agent:m1ch11
 reviewed_by: ""
 ---
@@ -101,9 +101,6 @@ $$ v_\text{esc} = \sqrt{\frac{2GM}{r}} . $$ {#eq:escape-speed}
 
 Tốc độ nhỏ nhất này là **tốc độ vũ trụ cấp II** ứng với khoảng cách $r$, còn gọi là tốc độ thoát. Nó không phụ thuộc vào khối lượng của vật, cũng không phụ thuộc vào hướng của vận tốc, vì năng lượng không phụ thuộc vào cả hai. Một vật ném thẳng lên với tốc độ $v_\text{esc}$ và một vật ném ngang với tốc độ $v_\text{esc}$ đều thoát ra, nếu đường đi theo phương ngang không chạm mặt đất. Đường đi của chúng khác nhau; Chương 12 chứng tỏ rằng cả hai đều là parabol, và một vật có năng lượng nhỏ hơn thì chuyển động trên một đường elip. Tốc độ thoát bằng $\sqrt2$ lần tốc độ của quỹ đạo tròn ở cùng $r$. Ở sát mặt đất, tốc độ quỹ đạo tròn đó là $\sqrt{g_\text{s}R_\oplus}$, như ở @sec:law-of-gravitation.
 
-::: lean der:escape-speed
-Lean kiểm tra @der:escape-speed cho một đơn vị khối lượng, trong mô hình của Chương 12: với $\mu = GM$ và năng lượng $E = \tfrac12 v^2 - \mu/r$ trên một đơn vị khối lượng, $E \ge 0$ khi và chỉ khi $v^2 \ge 2\mu/r$. Mô hình giả thiết rằng chuyển động nằm trong một mặt phẳng và vật không bao giờ ở tại tâm.
-:::
 
 ::: example ex:escape-earth-moon (Tốc độ thoát khỏi Trái Đất và khỏi Mặt Trăng)
 Tìm tốc độ thoát từ bề mặt Trái Đất, với $M = \qty{5.972e24}{kg}$ và $R = \qty{6.371e6}{m}$, và từ bề mặt Mặt Trăng, với $M_\text{M} = \qty{7.35e22}{kg}$ và $R_\text{M} = \qty{1.737e6}{m}$.
