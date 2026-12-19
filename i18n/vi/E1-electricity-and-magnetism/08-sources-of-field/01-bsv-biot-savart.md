@@ -124,7 +124,7 @@ $$ B_0 = \frac{\mu_0 I}{2R} = \frac{\const{mu_0} \times \qty{1.0}{A}}{2 \times \
 Một cuộn dây dẹt 100 vòng có bán kính \qty{10}{cm} và mang dòng điện \qty{1.0}{A}. Hãy tìm từ trường tại tâm của nó, và trên trục của nó cách tâm \qty{10}{cm}.
 
 *Lời giải.* Từ trường tại tâm gấp 100 lần từ trường của @ex:bsv-loop-centre: $B_0 = N\mu_0 I/(2R) = \qty{628}{\micro T}$. Tại $z = R$, @eq:bsv-loop-axis cho
-$$ B = B_0\,\frac{R^3}{\left(R^2 + R^2\right)^{3/2}} = \frac{B_0}{2^{3/2}} = 0{,}354\,B_0 = \qty{222}{\micro T} . $$
+$$ B = B_0\,\frac{R^3}{\left(R^2 + R^2\right)^{3/2}} = \frac{B_0}{2^{3/2}} = 0.354\,B_0 = \qty{222}{\micro T} . $$
 
 *Kiểm tra.* Tại $z = R$, mỗi phần tử ở xa gấp $\sqrt{2}$ lần so với khi ở tâm, điều này chia từ trường của nó cho 2, và chỉ phần $\sin 45^\circ = 1/\sqrt{2}$ của nó nằm dọc theo trục. Hai thừa số đó cho $1/2^{3/2}$.
 :::

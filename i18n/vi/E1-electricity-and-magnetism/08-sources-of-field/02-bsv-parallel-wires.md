@@ -56,7 +56,7 @@ Một cân dòng điện nhìn từ bên cạnh. Một cuộn dây treo trên c�
 :::
 
 Từ ngày 20 tháng Năm năm 2019, hệ SI định nghĩa ampe qua điện tích nguyên tố: $e = \qty{1.602176634e-19}{C}$ chính xác, và một ampe là dòng chảy của $1/e$ điện tích nguyên tố mỗi giây [@bipm2019]. Giờ đây $\mu_0$ là một con số được đo. Giá trị tốt nhất của nó đến từ hằng số cấu trúc tinh tế $\alpha$, qua $\mu_0 = 2\alpha h/(e^2 c)$, và bằng [@mohr2025]
-$$ \frac{\mu_0}{4\pi \times 10^{-7}\ \mathrm{N/A^2}} = 1{,}00000000055 \pm 0{,}00000000015 . $$
+$$ \frac{\mu_0}{4\pi \times 10^{-7}\ \mathrm{N/A^2}} = 1.00000000055 \pm 0.00000000015 . $$
 Giá trị cũ chỉ sai khoảng năm phần $10^{10}$, nhỏ hơn rất nhiều so với độ bất định của mọi phép đo từ trường trong cuốn sách này. Bài thực hành ở cuối chương này đo $\mu_0$ bằng hai cuộn dây và một chiếc cân nhà bếp, với độ chính xác vài phần trăm.
 
 Hằng số $\varepsilon_0$ của định luật Coulomb và hằng số $\mu_0$ của chương này dường như thuộc về hai lĩnh vực riêng biệt. Tích của chúng cho
