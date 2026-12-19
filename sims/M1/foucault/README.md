@@ -9,7 +9,7 @@ y'' = -w0^2 y - 2 Omega_z x'
 
 with w0 = sqrt(g/L). The program integrates these equations by the classical Runge-Kutta method of order 4. It is the simulation `foucault` of M1, Chapter 13, and the figure `figs/M1/m1-13-foucault-path.py` reads its output. The numbers are those of the pendulum of the Pantheon in Paris: L = 67 m, a swing of 3 m, the latitude 48.85 degrees, and the sidereal day of 86164.1 s, so Omega = 2 pi / 86164.1 s.
 
-With z = x + iy and z = exp(-i Omega_z t) u, the equation for u is that of an oscillator of frequency w = sqrt(w0^2 + Omega_z^2). For the bob let go from rest at (A, 0) the exact solution is z = exp(-i Omega_z t) (A cos(wt) + i (Omega_z A / w) sin(wt)): a very thin ellipse that turns clockwise at the rate Omega_z, 15.04 degrees per hour at the pole, 11.33 in Paris and 0 at the equator. The bob stops at each turning point, so the path has cusps there and no loops.
+With z = x + iy and z = exp(-i Omega_z t) u, the equation for u is that of an oscillator of frequency w = sqrt(w0^2 + Omega_z^2). For the bob let go from rest at (A, 0) the exact solution is z = exp(-i Omega_z t) (A cos(wt) + i (Omega_z A / w) sin(wt)): a thin ellipse that turns clockwise at the rate Omega_z, 15.04 degrees per hour at the pole, 11.33 in Paris and 0 at the equator. The bob stops at each turning point, so the path has cusps there and no loops.
 
 The program finds each turning point as the step where r.v changes sign from positive to negative. It gets the fraction f of the step by a linear interpolation of r.v, then makes one step of RK4 of length f h from the state before the step. The angle of the plane of the swing is the angle of the turning point, measured clockwise from east, reduced to half a turn and then made continuous.
 

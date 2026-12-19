@@ -20,7 +20,7 @@ OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "sims
 EARTH = 6371.0          # km
 SCALE = 5000.0          # km of arrow for each km/s of burn
 
-ALT = ("The Earth to scale at the centre, with a circle just outside it for the low orbit 300 km up and a large "
+ALT = ("The Earth to scale at the centre, with a circle close outside it for the low orbit 300 km up and a large "
        "circle, more than six times as wide, for the geostationary orbit. A half ellipse in colour goes from the "
        "right side of the low orbit, over the top, to the left side of the large circle. An arrow along the orbit "
        "at the start of the half ellipse is the first burn, Delta v_1, and a shorter arrow at its end is the second "

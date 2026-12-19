@@ -45,7 +45,7 @@ func (p Pendulum) RK4(s State, h float64) State {
 // Exact is the solution for the bob let go from rest at (A, 0). With z = x + iy the equations are
 // d2z/dt2 = -w0^2 z - 2i Omega_z dz/dt. Put z = exp(-i Omega_z t) u: then d2u/dt2 = -(w0^2 + Omega_z^2) u, an
 // oscillator of frequency w = sqrt(w0^2 + Omega_z^2), with u = A and du/dt = i Omega_z A at t = 0. So
-// u = A cos(wt) + i (Omega_z A / w) sin(wt): an ellipse, very thin, that turns clockwise at the rate Omega_z.
+// u = A cos(wt) + i (Omega_z A / w) sin(wt): a thin ellipse that turns clockwise at the rate Omega_z.
 func (p Pendulum) Exact(a, t float64) State {
 	w := math.Hypot(p.W0, p.Wz)
 	c, s := math.Cos(w*t), math.Sin(w*t)
