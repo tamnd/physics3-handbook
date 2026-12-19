@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/M1-mechanics/07-collisions/solutions.md
-source_hash: "47c11a48"
+source_hash: "32242d58"
 translator: agent:m1ch07
 reviewed_by: ""
 ---
