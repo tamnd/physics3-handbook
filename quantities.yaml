@@ -680,3 +680,8 @@
   dim: M^-1 L^-2 T^4 I^2
   unit: F
   home: E1/05-capacitors
+- symbol: u_E
+  name: energy density of the electric field
+  dim: M L^-1 T^-2
+  unit: J/m^3
+  home: E1/04-potential

@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E1-electricity-and-magnetism/04-potential/solutions.md
-source_hash: "5361080f"
+source_hash: "f091dd04"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,6 +31,18 @@ reviewed_by: ""
 1. $E \approx \Delta V/\Delta s = \qty{2.0}{V}/\qty{4.0e-3}{m} = \qty{500}{V/m}$. Điện trường hướng từ đường $\qty{22}{V}$ về phía đường $\qty{20}{V}$, vuông góc với cả hai.
 2. Không. Tại điểm cắt, điện thế sẽ có hai giá trị.
 3. $E_x = -\mathrm{d}V/\mathrm{d}x = -2 \times \qty{5.0}{V/m^2} \times \qty{2.0}{m} = \qty{-20}{V/m}$. Điện trường hướng theo chiều $-x$.
+:::
+
+::: answer chk:pot-continuous
+1. Mọi phần nhỏ của nửa vòng đều cách tâm một khoảng $R$, nên theo @eq:pot-continuous, $V = kQ/R$. Điện thế là một con số, nên hướng của từng phần không đóng vai trò gì. Để tìm điện trường, ta phải cộng các vectơ và tìm xem phần nào triệt tiêu.
+2. Không. Theo @eq:pot-ring, $V = kQ/R$ ở tâm. Điện trường là độ dốc của $V$. Ở tâm, độ dốc theo mọi hướng bằng không, nhưng $V$ thì không.
+3. Theo @eq:pot-line, $V_a - V_b = 2k\lambda\ln(b/a) = 2 \times \qty{8.99e9}{N m^2/C^2} \times \qty{2.0e-9}{C/m} \times \ln 4 = \qty{50}{V}$. Điểm cách dây $\qty{1.0}{cm}$ có điện thế cao hơn.
+:::
+
+::: answer chk:pot-energy
+1. Ba cặp giống nhau, nên theo @eq:pot-system-energy, $U = 3kq^2/a$.
+2. Theo @eq:pot-shell-energy, $U = kQ^2/(2R)$ tăng theo $Q^2$, nên tăng 4 lần.
+3. Theo @eq:pot-energy-density, $u_E = \tfrac12 \times \qty{8.85e-12}{F/m} \times (\qty{1.0e4}{V/m})^2 = \qty{4.4e-4}{J/m^3}$, nên $\qty{1.0}{m^3}$ giữ $\qty{4.4e-4}{J}$.
 :::
 
 ## Bài tập
@@ -151,4 +163,160 @@ Tại điểm đó, $E_x = -(2 \times 5{,}0 \times 1{,}0 - 3{,}0 \times 2{,}0)\ 
 (b) Điện trường đẩy proton cùng chiều chuyển động và sinh công dương $e\,\Delta V = \qty{500}{eV} = \qty{8.01e-17}{J}$ trên nó. Vậy $K = \qty{8.01e-17}{J}$, và
 $$ v = \sqrt{\frac{2K}{m_p}} = \sqrt{\frac{2 \times \qty{8.01e-17}{J}}{\const[4]{m_p}}} = \qty{3.1e5}{m/s} . $$
 (c) Sau quãng đường $s$, điện thế đã giảm $Es$, và điện trường đã sinh công $eEs$ trên proton. Động năng bằng $\qty{200}{eV}$ khi $Es = \qty{200}{V}$, nên $s = \qty{200}{V}/\qty{2.5e4}{V/m} = \qty{8.0e-3}{m} = \qty{0.80}{cm}$, tức hai phần năm quãng đường giữa hai bản.
+:::
+
+::: answer exr:pot-ring-electron
+(a) $\qty{994}{V}$. (b) $\qty{1.87e7}{m/s}$. (c) Nó dừng ở phía bên kia, cách tâm $\qty{10}{cm}$, và dao động qua lại dọc theo trục.
+:::
+
+::: solution exr:pot-ring-electron
+(a) Theo @ex:pot-ring, điện thế bằng $\qty{1798}{V}$ ở tâm và $\qty{804}{V}$ tại $z = \qty{10}{cm}$. Electron đi lên một hiệu điện thế $\Delta V = \qty{994}{V}$. Điện tích của nó âm, nên thế năng của nó giảm $e\,\Delta V = \qty{994}{eV}$.
+
+(b) Theo @eq:pot-energy-conservation, động năng của nó ở tâm là $K = \qty{994}{eV} = \qty{1.59e-16}{J}$, và
+$$ v = \sqrt{\frac{2K}{m_\mathrm{e}}} = \sqrt{\frac{2 \times \qty{1.59e-16}{J}}{\const[4]{m_e}}} = \qty{1.87e7}{m/s} . $$
+Tốc độ này bằng 6 % tốc độ ánh sáng, nên công thức $K = \tfrac12 mv^2$ vẫn dùng tốt.
+
+(c) Sau khi qua tâm, điện trường đẩy electron ngược lại. Nó dừng ở nơi thế năng của nó lại bằng lúc đầu, nơi $V = \qty{804}{V}$: tại $z = \qty{-10}{cm}$, theo tính đối xứng. Sau đó nó quay lại, và dao động qua lại dọc theo trục. Với electron, tâm là đáy của một thung lũng dọc theo trục, còn với proton trong @ex:pot-ring nó là đỉnh của một ngọn đồi. Trong mặt phẳng của vòng, vai trò đổi ngược, như điểm yên ngựa trên @fig:pot-ring-map cho thấy.
+:::
+
+::: answer exr:pot-disc-limits
+(a) $E_z = (\sigma/2\varepsilon_0)\left(1 - z/\sqrt{z^2 + R^2}\right)$. (b) $\sigma/2\varepsilon_0$ và $kQ/z^2$. (c) Tại $z = \qty{1.0}{m}$, $R^2/4z^2 = 0{,}0025$.
+:::
+
+::: solution exr:pot-disc-limits
+(a) Đạo hàm của $\sqrt{z^2 + R^2}$ là $z/\sqrt{z^2 + R^2}$, nên
+$$ E_z = -\frac{\mathrm{d}V}{\mathrm{d}z} = -\frac{\sigma}{2\varepsilon_0}\left(\frac{z}{\sqrt{z^2 + R^2}} - 1\right) = \frac{\sigma}{2\varepsilon_0}\left(1 - \frac{z}{\sqrt{z^2 + R^2}}\right) , $$
+chính là @eq:efl-disc.
+
+(b) Khi $z \to 0$, tỉ số $z/\sqrt{z^2 + R^2}$ tiến tới không, và $E_z \to \sigma/2\varepsilon_0$, điện trường của một mặt phẳng, @eq:efl-plane. Khi $z \gg R$, $z/\sqrt{z^2 + R^2} \approx 1 - R^2/(2z^2)$, nên $E_z \approx \sigma R^2/(4\varepsilon_0 z^2) = kQ/z^2$ với $Q = \sigma\pi R^2$.
+
+(c) Đặt $x = R^2/z^2$. Khi đó $\sqrt{z^2 + R^2} - z = z\left(\sqrt{1 + x} - 1\right) \approx z\left(x/2 - x^2/8\right) = R^2/(2z) - R^4/(8z^3)$. Vậy
+$$ V \approx \frac{\sigma R^2}{4\varepsilon_0 z}\left(1 - \frac{R^2}{4z^2}\right) = \frac{kQ}{z}\left(1 - \frac{R^2}{4z^2}\right) . $$
+Với đĩa trong @ex:pot-disc tại $z = \qty{1.0}{m}$, $R^2/4z^2 = 0{,}01/4 = 0{,}0025$. Đĩa cho điện thế nhỏ hơn của một điện tích điểm $0{,}25\,\%$, làm tròn thành 0,3 % như trong ví dụ.
+:::
+
+::: answer exr:pot-rod-axis
+(a) $V = k\lambda\ln\left((L + d)/d\right)$. (c) $V = \qty{723}{V}$ và $E = \qty{7.19e3}{V/m}$, dọc theo thanh và hướng ra xa thanh.
+:::
+
+::: solution exr:pot-rod-axis
+(a) Đầu gần cách P một khoảng $d$ và đầu xa cách P một khoảng $d + L$. Phần nhỏ $\mathrm{d}q = \lambda\,\mathrm{d}x$ cách P một khoảng $x$ cho $k\lambda\,\mathrm{d}x/x$, nên
+$$ V = k\lambda\int_d^{d+L} \frac{\mathrm{d}x}{x} = k\lambda\ln\frac{L + d}{d} . $$
+(b) Trên đường thẳng chứa thanh, $r_1 = d$ và $r_2 = d + L$. Khi đó @eq:pot-rod cho $k\lambda\ln\left((2d + 2L)/(2d)\right)$, cùng kết quả.
+
+(c) $k\lambda = \qty{8.99e9}{N m^2/C^2} \times \qty{5.0e-8}{C/m} = \qty{450}{V}$, và $\ln(\qty{25}{cm}/\qty{5.0}{cm}) = \ln 5 = 1{,}61$, nên $V = \qty{723}{V}$. Điện trường bằng trừ độ dốc:
+$$ E = -\frac{\mathrm{d}V}{\mathrm{d}d} = k\lambda\left(\frac1d - \frac{1}{L + d}\right) = \frac{k\lambda L}{d(L + d)} = \frac{\qty{450}{V} \times \qty{0.20}{m}}{\qty{0.050}{m} \times \qty{0.25}{m}} = \qty{7.19e3}{V/m} . $$
+Nó hướng ra xa thanh, dọc theo đường thẳng chứa thanh.
+
+(d) Khi $d \gg L$, $\ln(1 + L/d) \approx L/d$, nên $V \approx k\lambda L/d = kQ/d$, điện thế của một điện tích điểm.
+:::
+
+::: answer exr:pot-rod-ellipse
+(a) và (b) là các chứng minh. (c) $V$ chỉ phụ thuộc vào $r_1 + r_2$. (d) $V \approx k\lambda L/r = kQ/r$.
+:::
+
+::: hint exr:pot-rod-ellipse
+Đặt $u = x' - x$. Tích phân của $\mathrm{d}u/\sqrt{u^2 + y^2}$ là $\ln\left(u + \sqrt{u^2 + y^2}\right)$. Ở câu (b), gọi tử số và mẫu số của phân số là $A$ và $B$, rồi dùng $r_1^2 - r_2^2 = 2xL$.
+:::
+
+::: solution exr:pot-rod-ellipse
+(a) Phần nhỏ $\lambda\,\mathrm{d}x'$ tại $x'$ cách P một khoảng $\sqrt{(x' - x)^2 + y^2}$. Với $u = x' - x$,
+$$ V = k\lambda\int_{-L/2 - x}^{L/2 - x} \frac{\mathrm{d}u}{\sqrt{u^2 + y^2}} = k\lambda\left[\ln\left(u + \sqrt{u^2 + y^2}\right)\right]_{-L/2 - x}^{L/2 - x} . $$
+Ở cận trên, $\sqrt{u^2 + y^2} = r_2$, và ở cận dưới nó bằng $r_1$. Từ đó ta được kết quả.
+
+(b) Gọi tử số là $A = L/2 - x + r_2$, mẫu số là $B = r_1 - x - L/2$, và đặt $S = r_1 + r_2$. Khi đó $A - B = L + r_2 - r_1$ và $A + B = S - 2x$. Đẳng thức $A/B = (S + L)/(S - L)$ tương đương với $S(A - B) = L(A + B)$, tức là $S(L + r_2 - r_1) = L(S - 2x)$, hay $(r_1 + r_2)(r_1 - r_2) = 2xL$. Đẳng thức này đúng, vì $r_1^2 = (x + L/2)^2 + y^2$ và $r_2^2 = (x - L/2)^2 + y^2$ hơn kém nhau $2xL$.
+
+(c) $V$ chỉ phụ thuộc vào P qua $S = r_1 + r_2$, và nó giảm khi $S$ tăng. Vậy $V$ có một giá trị trên mỗi đường có $S$ cố định. Các điểm có tổng khoảng cách tới hai điểm cố định bằng một hằng số tạo thành một elip có tiêu điểm tại hai điểm đó (math3:N1). Ở đây các tiêu điểm là hai đầu thanh.
+
+(d) Ở xa, $r_1 \approx r_2 \approx r$, nên $S \approx 2r$, và $V \approx k\lambda\ln\left((1 + L/2r)/(1 - L/2r)\right) \approx k\lambda L/r$, với $\ln(1 + x) \approx x$.
+:::
+
+::: answer exr:pot-geiger
+(a) $\lambda = \qty{9.3e-9}{C/m}$. (b) $\qty{6.7e6}{V/m}$ tại dây và $\qty{1.7e4}{V/m}$ tại ống. (c) Tới $\qty{56}{\mu m}$ tính từ trục, một lớp dày khoảng $\qty{30}{\mu m}$ quanh dây.
+:::
+
+::: solution exr:pot-geiger
+(a) Theo @eq:pot-line, $\Delta V = 2k\lambda\ln(b/a)$, với $\ln(\qty{1.0e-2}{m}/\qty{2.5e-5}{m}) = \ln 400 = 5{,}99$. Vậy
+$$ \lambda = \frac{\Delta V}{2k\ln(b/a)} = \frac{\qty{1000}{V}}{2 \times \qty{8.99e9}{N m^2/C^2} \times 5.99} = \qty{9.3e-9}{C/m} . $$
+(b) Điện trường là $E = 2k\lambda/r = \Delta V/(r\ln(b/a))$. Tại dây, $E = \qty{1000}{V}/(\qty{2.5e-5}{m} \times 5{,}99) = \qty{6.7e6}{V/m}$. Tại ống, $E = \qty{1000}{V}/(\qty{0.010}{m} \times 5{,}99) = \qty{1.7e4}{V/m}$, nhỏ hơn 400 lần.
+
+(c) Điện trường đạt $\qty{3e6}{V/m}$ tại $r = \Delta V/(E\ln(b/a)) = \qty{1000}{V}/(\qty{3e6}{V/m} \times 5{,}99) = \qty{5.6e-5}{m}$. Chỉ một lớp mỏng quanh dây, từ $\qty{25}{\mu m}$ tới $\qty{56}{\mu m}$, có điện trường mạnh. Một electron được giải phóng ở bất kì đâu trong ống trôi về lớp này và gây ra một loạt electron mới ở đó.
+
+(d) Điện trường tại bề mặt dây là $\Delta V/(a\ln(b/a))$. Với một dây mảnh, $a$ nhỏ và điện trường tại bề mặt lớn, trong khi $\ln(b/a)$ chỉ tăng chậm. Một thanh bán kính $\qty{2}{mm}$ chỉ có điện trường $\qty{3e5}{V/m}$ tại bề mặt với cùng điện áp.
+:::
+
+::: answer exr:pot-three-in-line
+(a) $U = \qty{-1.17e-6}{J}$. (c) $\qty{1.44e-6}{J}$.
+:::
+
+::: solution exr:pot-three-in-line
+(a) Viết các điện tích theo nC và các khoảng cách theo mét. Mỗi cặp cho $k q_iq_j/r_{ij}$, với $k \times \qty{1}{nC^2/m} = \qty{8.99e-9}{J}$:
+$$ U = \left(\frac{3.0 \times (-2.0)}{0.050} + \frac{3.0 \times 1.0}{0.10} + \frac{(-2.0) \times 1.0}{0.050}\right) \times \qty{8.99e-9}{J} = (-120 + 30 - 40) \times \qty{8.99e-9}{J} = \qty{-1.17e-6}{J} . $$
+(b) Điện thế tại ba điện tích là
+$$ V_1 = k\left(\frac{\qty{-2.0}{nC}}{\qty{0.050}{m}} + \frac{\qty{1.0}{nC}}{\qty{0.10}{m}}\right) = \qty{-270}{V} , \quad V_2 = k\,\frac{\qty{3.0}{nC} + \qty{1.0}{nC}}{\qty{0.050}{m}} = \qty{719}{V} , \quad V_3 = k\left(\frac{\qty{3.0}{nC}}{\qty{0.10}{m}} - \frac{\qty{2.0}{nC}}{\qty{0.050}{m}}\right) = \qty{-89.9}{V} . $$
+Khi đó $\tfrac12(q_1V_1 + q_2V_2 + q_3V_3) = \tfrac12(-0{,}809 - 1{,}438 - 0{,}090) \times 10^{-6}\ \mathrm{J} = \qty{-1.17e-6}{J}$, cùng kết quả.
+
+(c) Khi không còn điện tích ở giữa, năng lượng là năng lượng của cặp ở hai đầu, $30 \times \qty{8.99e-9}{J} = \qty{0.270e-6}{J}$. Công cần thực hiện là độ biến thiên, $\qty{0.270e-6}{J} - (\qty{-1.17e-6}{J}) = \qty{1.44e-6}{J}$. Nó cũng bằng $-q_2V_2 = \qty{2.0e-9}{C} \times \qty{719}{V}$.
+:::
+
+::: answer exr:pot-ion-chain
+(b) $U = -2\ln 2\,ke^2/a$ cho mỗi cặp. (c) $\qty{-7.08}{eV}$. (d) Chặt hơn.
+:::
+
+::: hint exr:pot-ion-chain
+Cộng điện thế do các ion lân cận ở hai bên, từng cặp một. Chuỗi $1 - \tfrac12 + \tfrac13 - \dots$ bằng $\ln 2$. Sau đó dùng @eq:pot-half-sum, công thức này đếm mỗi cặp một lần.
+:::
+
+::: solution exr:pot-ion-chain
+(a) Xét một ion dương. Hai ion gần nhất, cách nó $a$, là ion âm và cho $-2ke/a$. Hai ion cách $2a$ là ion dương và cho $+2ke/(2a)$, hai ion cách $3a$ cho $-2ke/(3a)$, và cứ thế:
+$$ V = -\frac{2ke}{a}\left(1 - \frac12 + \frac13 - \frac14 + \dots\right) = -\frac{2ke\ln 2}{a} . $$
+Tại một ion âm, mọi dấu đổi ngược, và $V = +2ke\ln 2/a$.
+
+(b) Trong một hàng dài $N$ ion, ở xa hai đầu, mỗi ion có $qV = -2ke^2\ln 2/a$. Theo @eq:pot-half-sum, $U = \tfrac12 N(-2ke^2\ln 2/a)$, và $N/2$ cặp cho
+$$ \frac{U}{N/2} = -\frac{2\ln 2\,ke^2}{a} = -1.386\,\frac{ke^2}{a} . $$
+(c) Với $ke^2 = \qty{1.440}{eV nm}$, $ke^2/a = \qty{1.440}{eV nm}/\qty{0.282}{nm} = \qty{5.11}{eV}$, và năng lượng của mỗi cặp là $\qty{-7.08}{eV}$.
+
+(d) Tinh thể có $-1{,}748\,ke^2/a = \qty{-8.93}{eV}$ cho mỗi cặp, thấp hơn của hàng ion. Mỗi ion trong tinh thể có sáu ion trái dấu ở khoảng cách $a$, không phải hai, nên nó liên kết chặt hơn. Lực đẩy giữa các ion ở khoảng cách ngắn, mà tổng này bỏ qua, làm độ lớn của năng lượng thực nhỏ hơn.
+:::
+
+::: answer exr:pot-ball-inside-energy
+(d) $\qty{7.19e-6}{J}$ bên trong và $\qty{3.60e-5}{J}$ bên ngoài.
+:::
+
+::: solution exr:pot-ball-inside-energy
+(a) Bên trong, $E = kQr/R^3$, nên $u_E = \varepsilon_0k^2Q^2r^2/(2R^6)$. Một lớp bán kính $r$ có thể tích $4\pi r^2\,\mathrm{d}r$, và
+$$ U_\text{trong} = \int_0^R \frac{\varepsilon_0k^2Q^2r^2}{2R^6}\,4\pi r^2\,\mathrm{d}r = \frac{2\pi\varepsilon_0k^2Q^2}{R^6}\,\frac{R^5}{5} = \frac{kQ^2}{10R} , $$
+với $2\pi\varepsilon_0k = 1/2$.
+
+(b) Bên ngoài, điện trường là điện trường của một điện tích điểm, giống điện trường của một vỏ cầu, nên tích phân chính là tích phân trong @sec:pot-energy, $kQ^2/(2R)$.
+
+(c) $kQ^2/(10R) + kQ^2/(2R) = 6kQ^2/(10R) = \tfrac35 kQ^2/R$, @eq:pot-ball-energy. Phần bên trong bằng $1/6$ của toàn bộ.
+
+(d) Với quả cầu trong @ex:pot-ball, $kQ^2/R = \qty{8.99e9}{N m^2/C^2} \times (\qty{2.0e-8}{C})^2/\qty{0.050}{m} = \qty{7.19e-5}{J}$. Bên trong có $\qty{7.19e-6}{J}$ và bên ngoài có $\qty{3.60e-5}{J}$, tổng cộng $\qty{4.31e-5}{J}$.
+:::
+
+::: answer exr:pot-proton-energy
+(a) $\qty{1.03}{MeV}$. (b) Khoảng 0,11 %. (c) Năng lượng điện là một phần nhỏ, và các phần khác làm neutron nặng hơn.
+:::
+
+::: solution exr:pot-proton-energy
+(a) Theo @eq:pot-ball-energy với $ke^2 = \qty{1.440}{MeV fm}$,
+$$ U = \frac35\,\frac{ke^2}{r_\mathrm{p}} = 0.6 \times \frac{\qty{1.440}{MeV fm}}{\qty{0.84075}{fm}} = \qty{1.03}{MeV} . $$
+(b) $\qty{1.03}{MeV}/\qty{938.3}{MeV} = 0{,}0011$, khoảng 0,11 %.
+
+(c) Nếu hai hạt giống hệt nhau trừ điện tích, proton sẽ nặng hơn khoảng $\qty{1}{MeV}$. Thực ra nó nhẹ hơn $\qty{1.29}{MeV}$. Vậy các phần năng lượng không đến từ điện tích khác nhau hơn $\qty{2}{MeV}$ giữa hai hạt. Chúng đến từ các quark bên trong, vốn khác nhau, và từ lực mạnh liên kết chúng. Năng lượng điện chỉ là một hiệu chỉnh nhỏ so với chúng.
+:::
+
+::: answer exr:pot-dome-spark
+(a) $Q = \qty{5.0e-6}{C}$. (b) $U = \qty{0.75}{J}$. (c) $E = \qty{2.0e6}{V/m}$ và $u_E = \qty{18}{J/m^3}$. (d) Không: ở $\qty{500}{kV}$, điện trường sẽ vượt quá điện trường đánh thủng.
+:::
+
+::: solution exr:pot-dome-spark
+(a) Quả cầu là một vỏ cầu, với $V = kQ/R$ theo @eq:pot-shell, nên
+$$ Q = \frac{VR}{k} = \frac{\qty{3.0e5}{V} \times \qty{0.15}{m}}{\qty{8.99e9}{N m^2/C^2}} = \qty{5.0e-6}{C} . $$
+(b) Theo @eq:pot-shell-energy, $U = \tfrac12 QV = \tfrac12 \times \qty{5.0e-6}{C} \times \qty{3.0e5}{V} = \qty{0.75}{J}$.
+
+(c) Ngay bên ngoài, $E = kQ/R^2 = V/R = \qty{3.0e5}{V}/\qty{0.15}{m} = \qty{2.0e6}{V/m}$, và theo @eq:pot-energy-density, $u_E = \tfrac12 \times \qty{8.85e-12}{F/m} \times (\qty{2.0e6}{V/m})^2 = \qty{18}{J/m^3}$.
+
+(d) Điện trường đánh thủng của không khí vào khoảng $\qty{3e6}{V/m}$, ứng với $\qty{40}{J/m^3}$. Ở $\qty{300}{kV}$, quả cầu còn dưới cả hai. Ở $\qty{500}{kV}$, điện trường tại bề mặt sẽ là $\qty{3.3e6}{V/m}$, vượt điện trường đánh thủng, nên không khí quanh quả cầu sẽ phóng tia lửa điện trước. Quả cầu này giữ được nhiều nhất $E_\mathrm{b}R = \qty{450}{kV}$, như trong @est:pot-van-de-graaff.
 :::

@@ -103,3 +103,8 @@ symbols:
     macro: 'E_\mathrm{b}'
     meaning: the breakdown field of air
     volume: E1
+  - latex: 'u_E'
+    macro: 'u_E'
+    meaning: the energy density of the electric field
+    concept: field-energy-density
+    volume: E1

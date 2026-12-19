@@ -1,7 +1,7 @@
 ---
 title: Điện thế và năng lượng
 source: content/E1-electricity-and-magnetism/04-potential/index.md
-source_hash: "d49d6952"
+source_hash: "bbdb2d42"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Hãy nhìn một cục pin. Viên pin nhỏ trong cái điều khiển từ xa g
 
 Câu hỏi của chương này là: con số "1,5 V" trên một cục pin đo cái gì?
 
-Câu trả lời là một năng lượng trên một đơn vị điện tích. Trong @sec:pot-work, ta thấy rằng lực điện của các điện tích đứng yên là một lực thế, giống như trọng lực, nên nó có một thế năng. Trong @sec:pot-potential, ta chia năng lượng đó cho điện tích và được điện thế, đo bằng vôn. Khi đó con số "1,5 V" có một nghĩa rõ ràng, và từ nó ta có electronvôn, đơn vị năng lượng của nguyên tử và hạt nhân. Trong @sec:pot-equipotentials, ta vẽ bản đồ của điện thế, giống như bản đồ ở @fig:pot-opening, và đọc điện trường từ đó, như ta đọc độ dốc của một ngọn đồi trên bản đồ đường đồng mức.
+Câu trả lời là một năng lượng trên một đơn vị điện tích. Trong @sec:pot-work, ta thấy rằng lực điện của các điện tích đứng yên là một lực thế, giống như trọng lực, nên nó có một thế năng. Trong @sec:pot-potential, ta chia năng lượng đó cho điện tích và được điện thế, đo bằng vôn. Khi đó con số "1,5 V" có một nghĩa rõ ràng, và từ nó ta có electronvôn, đơn vị năng lượng của nguyên tử và hạt nhân. Trong @sec:pot-equipotentials, ta vẽ bản đồ của điện thế, giống như bản đồ ở @fig:pot-opening, và đọc điện trường từ đó, như ta đọc độ dốc của một ngọn đồi trên bản đồ đường đồng mức. Trong @sec:pot-continuous, ta cộng điện thế của các phần nhỏ của một vòng, một đĩa, một quả cầu và một đường thẳng. Trong @sec:pot-energy, ta tìm năng lượng của một hệ điện tích, của một quả cầu tích điện và của một hạt nhân urani, và thấy rằng năng lượng đó có thể được tính trong điện trường.
 
 ## Mục tiêu
 

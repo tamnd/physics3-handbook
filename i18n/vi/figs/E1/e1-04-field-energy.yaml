@@ -1,0 +1,6 @@
+# The labels of figs/E1/e1-04-field-energy.py in Vietnamese.
+'(a)~the energy per volume, ball': '(a)~năng lượng trên một đơn vị thể tích, quả cầu'
+'ball': 'quả cầu'
+'shell': 'vỏ cầu'
+'(b)~the energy within r': '(b)~năng lượng trong bán kính r'
+'Two graphs. The first is the energy per volume of the field of a charged ball against the distance r from the centre: it rises from zero at the centre as r squared to 0.023 joules per cubic metre at the surface, then falls steeply outside. The second is the part of the whole energy that lies within the radius r, in units of R, from 0 to 8: the curve of the shell is zero inside and rises to one half at r = 2R; the curve of the ball starts at zero, reaches one sixth at the surface and one half at r = 5R/3, and both creep toward 1.': 'Hai đồ thị. Đồ thị thứ nhất là năng lượng trên một đơn vị thể tích của điện trường của một quả cầu tích điện theo khoảng cách r tới tâm: nó tăng từ không ở tâm theo r bình phương tới 0,023 jun trên mét khối tại bề mặt, rồi giảm nhanh ở bên ngoài. Đồ thị thứ hai là phần của toàn bộ năng lượng nằm trong bán kính r, tính theo R, từ 0 đến 8: đường của vỏ cầu bằng không bên trong và tăng tới một nửa tại r = 2R; đường của quả cầu bắt đầu từ không, đạt một phần sáu tại bề mặt và một nửa tại r = 5R/3, và cả hai tiến dần về 1.'
