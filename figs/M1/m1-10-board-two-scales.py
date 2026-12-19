@@ -1,7 +1,7 @@
 """M1, Chapter 10, fig:board-two-scales and ex:person-cg. A uniform board (2.00 m, 6.0 kg) rests on two bathroom
 scales at its ends. A person of 70.0 kg and 1.75 m lies on it, soles over the foot scale. The scales read 37.3 kg (head)
 and 38.7 kg (foot). (a) The set-up. (b) The free-body diagram of the board and the person, with the forces to scale:
-F_h = 366 N, F_f = 380 N, m_b g = 58.9 N, m_p g = 687 N at x = 0.98 m from the soles."""
+F_1 = 366 N, F_2 = 380 N, m_b g = 58.9 N, m_p g = 687 N at x = 0.98 m from the soles."""
 
 from _m1_10 import BODY, G, NORMAL, WEIGHT, beam, cg_mark, dim, force, ground
 
@@ -18,8 +18,8 @@ K = 0.0011   # units of the drawing for each newton
 
 ALT = ("(a) A board rests on two bathroom scales, one under each end. A person lies on it on the back, head to the "
        "left, with the soles over the right scale. The left scale reads 37.3 kilograms and the right one 38.7 "
-       "kilograms. (b) The board and the person as one body, with the forces to scale: two arrows up at the ends, F_h "
-       "at the head end and F_f at the foot end, a short arrow m_b g down onto the middle from above, and a long arrow m_p g down at "
+       "kilograms. (b) The board and the person as one body, with the forces to scale: two arrows up at the ends, F_1 "
+       "at the head end and F_2 at the foot end, a short arrow m_b g down onto the middle from above, and a long arrow m_p g down at "
        "the distance x from the right end.")
 
 
@@ -55,8 +55,8 @@ def board(c):
     # (b) the free-body diagram
     x0 = x1 + 0.9
     beam(c, x0, x0 + x1, 0.0, h=0.07, fill=tint("ink", 0.92))
-    force(c, (x0, 0.0), (0, K * RH * G), "F_h", color=NORMAL, pos="right")
-    force(c, (x0 + x1, 0.0), (0, K * RF * G), "F_f", color=NORMAL, pos="left")
+    force(c, (x0, 0.0), (0, K * RH * G), "F_1", color=NORMAL, pos="right")
+    force(c, (x0 + x1, 0.0), (0, K * RF * G), "F_2", color=NORMAL, pos="left")
     force(c, (x0 + x1 / 2, 0.035 + K * MB * G), (0, -K * MB * G), "m_b g", color=WEIGHT, pos="right", at=0.0)
     xg = x0 + x1 - X * S
     force(c, (xg, -0.035), (0, -K * MP * G), "m_p g", color=WEIGHT, pos="left")

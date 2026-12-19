@@ -1,7 +1,7 @@
 ---
 title: Trọng tâm
 source: content/M1-mechanics/10-statics/02-centre-of-gravity.md
-source_hash: "b04e231c"
+source_hash: "398c333a"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
@@ -47,21 +47,21 @@ Cùng ý tưởng đó áp dụng được cho mọi vật mà bạn có thể t
 Để tìm trọng tâm của một người, hãy dùng một tấm ván đặt trên hai cái cân, như trên @fig:board-two-scales. Hai lực đỡ và các trọng lượng tác dụng lên tấm ván, và các mômen lực đối với một gối đỡ cho vị trí của trọng tâm.
 
 ::: example ex:person-cg (Trọng tâm của một người)
-Một tấm ván đồng chất dài $\ell = 2{,}00\ \mathrm{m}$, khối lượng $6{,}0\ \mathrm{kg}$, đặt trên hai cái cân sức khỏe, mỗi cái dưới một đầu ván. Mỗi cân chỉ $3{,}0\ \mathrm{kg}$. Một người $70{,}0\ \mathrm{kg}$, cao $1{,}75\ \mathrm{m}$, nằm trên tấm ván với lòng bàn chân ở ngay trên cái cân phía chân. Bây giờ cân phía đầu chỉ $37{,}3\ \mathrm{kg}$, và cân phía chân chỉ $38{,}7\ \mathrm{kg}$. Trọng tâm của người đó cách lòng bàn chân bao xa?
+Một tấm ván đồng chất dài $\ell = \qty{2.00}{m}$, khối lượng $\qty{6.0}{kg}$, đặt trên hai cái cân sức khỏe, mỗi cái dưới một đầu ván. Mỗi cân chỉ $\qty{3.0}{kg}$. Một người $\qty{70.0}{kg}$, cao $\qty{1.75}{m}$, nằm trên tấm ván với lòng bàn chân ở ngay trên cái cân phía chân. Bây giờ cân phía đầu chỉ $\qty{37.3}{kg}$, và cân phía chân chỉ $\qty{38.7}{kg}$. Trọng tâm của người đó cách lòng bàn chân bao xa?
 
-*Ước lượng.* Cân phía đầu chỉ ít hơn cân phía chân một chút. Vậy trọng tâm gần phía chân hơn điểm giữa tấm ván một chút: nhỏ hơn $1{,}00\ \mathrm{m}$ một chút.
+*Ước lượng.* Cân phía đầu chỉ ít hơn cân phía chân một chút. Vậy trọng tâm gần phía chân hơn điểm giữa tấm ván một chút: nhỏ hơn $\qty{1.00}{m}$ một chút.
 
-*Lời giải.* Một cái cân sức khỏe chỉ lực tác dụng lên nó chia cho $g$, nên cân phía đầu đẩy lên với lực $F_h = 37{,}3\ \mathrm{kg} \times g$. Lấy mômen lực đối với cái cân phía chân, là điểm mà từ đó ta đo vị trí chưa biết $x$ của trọng tâm người:
-$$ F_h \ell - m_b g\,\tfrac12 \ell - m_p g\,x = 0 , $$
+*Lời giải.* Một cái cân sức khỏe chỉ lực tác dụng lên nó chia cho $g$, nên cân phía đầu đẩy lên với lực $F_1 = \qty{37.3}{kg} \times g$. Lấy mômen lực đối với cái cân phía chân, là điểm mà từ đó ta đo vị trí chưa biết $x$ của trọng tâm người:
+$$ F_1 \ell - m_b g\,\tfrac12 \ell - m_p g\,x = 0 , $$
 nên
-$$ x = \frac{F_h/g - \tfrac12 m_b}{m_p}\,\ell = \frac{37.3 - 3.0}{70.0} \times 2.00\ \mathrm{m} = 0.98\ \mathrm{m} . $$
+$$ x = \frac{F_1/g - \tfrac12 m_b}{m_p}\,\ell = \frac{37.3 - 3.0}{70.0} \times \qty{2.00}{m} = \qty{0.98}{m} . $$
 Tỉ số này là $0{,}98/1{,}75 = 0{,}56$, tức 56 phần trăm chiều cao của người, đo từ lòng bàn chân.
 
-*Kiểm tra.* Hai số chỉ cộng lại bằng $76{,}0\ \mathrm{kg}$, tức khối lượng của tấm ván và người, đúng như phương trình lực đòi hỏi. Một giá trị gần 55 phần trăm là bình thường với một người lớn nằm thẳng, nên kết quả là hợp lí.
+*Kiểm tra.* Hai số chỉ cộng lại bằng $\qty{76.0}{kg}$, tức khối lượng của tấm ván và người, đúng như phương trình lực đòi hỏi. Một giá trị gần 55 phần trăm là bình thường với một người lớn nằm thẳng, nên kết quả là hợp lí.
 :::
 
 ::: figure fig:board-two-scales {fig=m1-10-board-two-scales width=1}
-(a) Một người nằm trên một tấm ván đặt trên hai cái cân sức khỏe. (b) Giản đồ lực của tấm ván và người cùng nhau. Hai cái cân đẩy lên với các lực $F_h$ và $F_f$. Trọng lượng $m_b g$ của tấm ván đặt tại điểm giữa ván, và trọng lượng $m_p g$ của người đặt tại khoảng cách chưa biết $x$ tính từ lòng bàn chân.
+(a) Một người nằm trên một tấm ván đặt trên hai cái cân sức khỏe. (b) Giản đồ lực của tấm ván và người cùng nhau. Cái cân ở đầu phía đầu người đẩy lên với lực $F_1$, và cái cân ở đầu phía chân với lực $F_2$. Trọng lượng $m_b g$ của tấm ván đặt tại điểm giữa ván, và trọng lượng $m_p g$ của người đặt tại khoảng cách chưa biết $x$ tính từ lòng bàn chân.
 :::
 
 Điểm này dịch chuyển khi vật thay đổi hình dạng. Giơ hai tay lên quá đầu, trọng tâm của bạn nâng lên vài xentimét. Một vận động viên nhảy cao uốn người qua xà có thể có trọng tâm nằm dưới xà, ở ngoài cơ thể, như Chương 5 đã cho thấy với khối tâm.
@@ -72,10 +72,10 @@ Một vật cao chịu một trường hơi yếu hơn ở đỉnh so với ở 
 
 Lấy một ngọn tháp đồng chất cao $H$ đặt trên mặt đất, và nghiêng nó đi một góc nhỏ $\theta$, như trên @fig:cg-tall-building. Một lát mỏng ở độ cao $z$ có trọng lượng $\mathrm{d}F = (M/H)\,g(z)\,\mathrm{d}z$ và cánh tay đòn $z\sin\theta$ đối với chân tháp. Tổng mômen lực bằng mômen của toàn bộ trọng lượng $F = \int\mathrm{d}F$ đặt ở độ cao
 $$ z_\text{cg} = \frac{\int_0^H z\,g(z)\,\mathrm{d}z}{\int_0^H g(z)\,\mathrm{d}z} . $$
-Với $g(z) = g_0 R^2/(R + z)^2 \approx g_0(1 - 2z/R)$, trong đó $R$ là bán kính Trái Đất, các tích phân cho $z_\text{cg} \approx \tfrac12 H - H^2/(6R)$ đến bậc nhất theo $H/R$. Với một ngọn tháp đồng chất cao $830\ \mathrm{m}$, xấp xỉ chiều cao của tòa nhà cao nhất, trường ở đỉnh yếu hơn ở chân $0{,}026$ phần trăm, và $H^2/(6R) = 830^2/(6 \times 6{,}371 \times 10^6)\ \mathrm{m} = 1{,}8\ \mathrm{cm}$. Trọng tâm nằm thấp hơn khối tâm, ở độ cao $415\ \mathrm{m}$, một khoảng $1{,}8\ \mathrm{cm}$.
+Với $g(z) = g_0 R^2/(R + z)^2 \approx g_0(1 - 2z/R)$, trong đó $R$ là bán kính Trái Đất, các tích phân cho $z_\text{cg} \approx \tfrac12 H - H^2/(6R)$ đến bậc nhất theo $H/R$. Với một ngọn tháp đồng chất cao $\qty{830}{m}$, xấp xỉ chiều cao của tòa nhà cao nhất, trường ở đỉnh yếu hơn ở chân $0{,}026$ phần trăm, và $H^2/(6R) = (\qty{830}{m})^2/(6 \times \qty{6.371e6}{m}) = \qty{1.8}{cm}$. Trọng tâm nằm thấp hơn khối tâm, ở độ cao $\qty{415}{m}$, một khoảng $\qty{1.8}{cm}$.
 
 ::: figure fig:cg-tall-building {fig=m1-10-cg-tall-building width=1}
-Một ngọn tháp đồng chất trong trường hấp dẫn của Trái Đất, bị nghiêng, không theo tỉ lệ. Các mũi tên cho thấy trọng lượng của các lát bằng nhau, ngắn dần về phía đỉnh vì trường yếu dần. Khối tâm CM ở nửa chiều cao. Trọng tâm G, nơi toàn bộ trọng lượng tác dụng, thấp hơn một chút. Với một ngọn tháp $830\ \mathrm{m}$, khoảng cách này là $1{,}8\ \mathrm{cm}$; hình vẽ phóng to nó lên nhiều.
+Một ngọn tháp đồng chất trong trường hấp dẫn của Trái Đất, bị nghiêng, không theo tỉ lệ. Các mũi tên cho thấy trọng lượng của các lát bằng nhau, ngắn dần về phía đỉnh vì trường yếu dần. Khối tâm CM ở nửa chiều cao. Trọng tâm G, nơi toàn bộ trọng lượng tác dụng, thấp hơn một chút. Với một ngọn tháp $\qty{830}{m}$, khoảng cách này là $\qty{1.8}{cm}$; hình vẽ phóng to nó lên nhiều.
 :::
 
 Khoảng cách này nhỏ hơn bề rộng của một viên gạch, nên các kĩ sư bỏ qua nó. Nó có ý nghĩa với một vệ tinh dài trên quỹ đạo. Ở đó, sự chênh lệch nhỏ giữa trọng lượng ở hai đầu vệ tinh tạo ra một mômen lực, và mômen lực này làm vệ tinh quay cho đến khi trục dài của nó hướng về Trái Đất. Trong một trường không đều, trọng tâm còn phụ thuộc vào cách đặt vật, nên nó chỉ là một điểm hữu ích khi trường gần như đều.

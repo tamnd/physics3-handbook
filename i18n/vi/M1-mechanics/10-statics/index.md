@@ -1,13 +1,13 @@
 ---
 title: Tĩnh học
 source: content/M1-mechanics/10-statics/index.md
-source_hash: "e3d3a7eb"
+source_hash: "1d401ebc"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
 
 ::: figure fig:opening-ladder-angles {fig=m1-10-opening-ladder-angles width=1}
-Một cây thước dài $30\ \mathrm{cm}$ dựa vào thành một cái hộp đặt trên một tờ giấy, ở năm góc khác nhau so với mặt bàn. Từ $75^\circ$ xuống đến $55^\circ$, thước đứng yên ở chỗ bạn đặt. Ở $48^\circ$, chân thước trượt ra và thước đổ. Với hệ số ma sát $\mu_f = 0{,}35$ ở chân thước và $\mu_w = 0{,}30$ ở thành hộp, mô hình của @sec:ladder dự đoán rằng một cây thước đồng chất sẽ trượt khi góc nhỏ hơn $52^\circ$. Dải tô màu trên thang chia độ đánh dấu các góc nhỏ hơn giới hạn đó.
+Một cây thước dài $\qty{30}{cm}$ dựa vào thành một cái hộp đặt trên một tờ giấy, ở năm góc khác nhau so với mặt bàn. Từ $75^\circ$ xuống đến $55^\circ$, thước đứng yên ở chỗ bạn đặt. Ở $48^\circ$, chân thước trượt ra và thước đổ. Với hệ số ma sát $\mu_f = 0{,}35$ ở chân thước và $\mu_w = 0{,}30$ ở thành hộp, mô hình của @sec:ladder dự đoán rằng một cây thước đồng chất sẽ trượt khi góc nhỏ hơn $52^\circ$. Dải tô màu trên thang chia độ đánh dấu các góc nhỏ hơn giới hạn đó.
 :::
 
 Hãy dựa một cây thước vào thành một cái hộp, như @fig:opening-ladder-angles cho thấy. Khi dựng dốc, thước đứng yên. Hạ đầu trên của thước xuống từng chút một, đến một góc nào đó chân thước trượt ra và thước đổ nằm xuống. Một cái thang dựa vào tường cũng như vậy, và ngã từ thang là một trong những tai nạn thường gặp nhất trong nhà. Ở góc nào thì cái thang bị trượt? Vì sao một người đứng cao trên thang làm thang dễ trượt hơn, còn cũng người đó đứng ở bậc thấp nhất thì không?
@@ -33,9 +33,9 @@ Sau chương này, bạn có thể:
 Chương này dùng mômen lực của Chương 8, lực ma sát của Chương 4, khối tâm của Chương 5 và giản đồ năng lượng của Chương 6. Chương này cũng giải các hệ phương trình tuyến tính nhỏ. Hãy thử trả lời các câu hỏi. Nếu trả lời sai, hãy đọc lại phần được nêu sau câu hỏi.
 
 ::: check chk:statics-ready
-1. Bạn đẩy một cái cờ lê với lực $20\ \mathrm{N}$ vuông góc với tay cầm, cách tâm bu lông $0{,}25\ \mathrm{m}$. Độ lớn của mômen lực đối với bu lông bằng bao nhiêu? (Chương 8, mômen lực)
-2. Một cái hộp $12\ \mathrm{kg}$ đặt trên sàn với $\mu_s = 0{,}50$. Lực đẩy theo phương ngang lớn nhất mà không làm hộp trượt bằng bao nhiêu? (Chương 4, lực ma sát nghỉ)
-3. Một vật $2{,}0\ \mathrm{kg}$ ở $x = 0$ và một vật $3{,}0\ \mathrm{kg}$ ở $x = 1{,}0\ \mathrm{m}$. Khối tâm của chúng ở đâu? (@sec:centre-of-mass)
+1. Bạn đẩy một cái cờ lê với lực $\qty{20}{N}$ vuông góc với tay cầm, cách tâm bu lông $\qty{0.25}{m}$. Độ lớn của mômen lực đối với bu lông bằng bao nhiêu? (Chương 8, mômen lực)
+2. Một cái hộp $\qty{12}{kg}$ đặt trên sàn với $\mu_s = 0{,}50$. Lực đẩy theo phương ngang lớn nhất mà không làm hộp trượt bằng bao nhiêu? (Chương 4, lực ma sát nghỉ)
+3. Một vật $\qty{2.0}{kg}$ ở $x = 0$ và một vật $\qty{3.0}{kg}$ ở $x = \qty{1.0}{m}$. Khối tâm của chúng ở đâu? (@sec:centre-of-mass)
 4. Một vật chuyển động trên một đường thẳng với thế năng $U(x) = U_0\cos(x/b)$, trong đó $U_0 > 0$. Vị trí cân bằng tại $x = 0$ là bền hay không bền? (@sec:energy-diagrams)
 5. Giải hệ $2a + b = 7$ và $a - b = -1$ để tìm $a$ và $b$. (math3:A1, Chương 2)
 :::

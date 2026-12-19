@@ -43,21 +43,21 @@ The same idea works on any body that you can hang or balance. Balance a phone on
 To find the centre of gravity of a person, use a board on two scales, as in @fig:board-two-scales. Two support forces and the weights act on the board, and the torques about one support give the position of the centre of gravity.
 
 ::: example ex:person-cg (The centre of gravity of a person)
-A uniform board of length $\ell = 2.00\ \mathrm{m}$ and mass $6.0\ \mathrm{kg}$ rests on two bathroom scales, one under each end. Each scale reads $3.0\ \mathrm{kg}$. A person of $70.0\ \mathrm{kg}$ and height $1.75\ \mathrm{m}$ lies on the board with the soles of the feet over the scale at the foot end. The scale at the head end now reads $37.3\ \mathrm{kg}$, and the scale at the foot end reads $38.7\ \mathrm{kg}$. How far from the soles is the centre of gravity of the person?
+A uniform board of length $\ell = \qty{2.00}{m}$ and mass $\qty{6.0}{kg}$ rests on two bathroom scales, one under each end. Each scale reads $\qty{3.0}{kg}$. A person of $\qty{70.0}{kg}$ and height $\qty{1.75}{m}$ lies on the board with the soles of the feet over the scale at the foot end. The scale at the head end now reads $\qty{37.3}{kg}$, and the scale at the foot end reads $\qty{38.7}{kg}$. How far from the soles is the centre of gravity of the person?
 
-*Estimate.* The scale at the head reads a little less than the scale at the feet. So the centre of gravity is a little nearer the feet than the middle of the board: a little under $1.00\ \mathrm{m}$.
+*Estimate.* The scale at the head reads a little less than the scale at the feet. So the centre of gravity is a little nearer the feet than the middle of the board: a little under $\qty{1.00}{m}$.
 
-*Solution.* A bathroom scale shows the force on it divided by $g$, so the head scale pushes up with $F_h = 37.3\ \mathrm{kg} \times g$. Take the torques about the scale at the foot end, where the unknown position $x$ of the centre of gravity of the person is measured from:
-$$ F_h \ell - m_b g\,\tfrac12 \ell - m_p g\,x = 0 , $$
+*Solution.* A bathroom scale shows the force on it divided by $g$, so the head scale pushes up with $F_1 = \qty{37.3}{kg} \times g$. Take the torques about the scale at the foot end, where the unknown position $x$ of the centre of gravity of the person is measured from:
+$$ F_1 \ell - m_b g\,\tfrac12 \ell - m_p g\,x = 0 , $$
 so
-$$ x = \frac{F_h/g - \tfrac12 m_b}{m_p}\,\ell = \frac{37.3 - 3.0}{70.0} \times 2.00\ \mathrm{m} = 0.98\ \mathrm{m} . $$
+$$ x = \frac{F_1/g - \tfrac12 m_b}{m_p}\,\ell = \frac{37.3 - 3.0}{70.0} \times \qty{2.00}{m} = \qty{0.98}{m} . $$
 This is $0.98/1.75 = 0.56$, or 56 percent, of the height of the person, measured from the soles.
 
-*Check.* The two readings add up to $76.0\ \mathrm{kg}$, the mass of the board and the person, as the force equation needs. A value near 55 percent is usual for an adult who lies straight, so the result is reasonable.
+*Check.* The two readings add up to $\qty{76.0}{kg}$, the mass of the board and the person, as the force equation needs. A value near 55 percent is usual for an adult who lies straight, so the result is reasonable.
 :::
 
 ::: figure fig:board-two-scales {fig=m1-10-board-two-scales width=1}
-(a) A person lies on a board that rests on two bathroom scales. (b) The free-body diagram of the board and the person together. The two scales push up with $F_h$ and $F_f$. The weight $m_b g$ of the board acts at its middle, and the weight $m_p g$ of the person at the unknown distance $x$ from the soles.
+(a) A person lies on a board that rests on two bathroom scales. (b) The free-body diagram of the board and the person together. The scale at the head end pushes up with $F_1$, and the scale at the foot end with $F_2$. The weight $m_b g$ of the board acts at its middle, and the weight $m_p g$ of the person at the unknown distance $x$ from the soles.
 :::
 
 The point moves when the body changes its shape. Lift your arms over your head, and the centre of gravity rises by a few centimetres. A high jumper who bends over the bar can have the centre of gravity below the bar, outside the body, as Chapter 5 showed for the centre of mass.
@@ -68,10 +68,10 @@ A tall body feels a slightly weaker field at its top than at its foot, because $
 
 Take a uniform tower of height $H$ on the ground, and tilt it by a small angle $\theta$, as in @fig:cg-tall-building. A slice at the height $z$ has the weight $\mathrm{d}F = (M/H)\,g(z)\,\mathrm{d}z$ and the lever arm $z\sin\theta$ about the foot. The net torque is the torque of the whole weight $F = \int\mathrm{d}F$ at the height
 $$ z_\text{cg} = \frac{\int_0^H z\,g(z)\,\mathrm{d}z}{\int_0^H g(z)\,\mathrm{d}z} . $$
-With $g(z) = g_0 R^2/(R + z)^2 \approx g_0(1 - 2z/R)$, where $R$ is the radius of the Earth, the integrals give $z_\text{cg} \approx \tfrac12 H - H^2/(6R)$ to first order in $H/R$. For a uniform tower of $830\ \mathrm{m}$, about the height of the tallest building, the field at the top is $0.026$ percent weaker than at the foot, and $H^2/(6R) = 830^2/(6 \times 6.371 \times 10^6)\ \mathrm{m} = 1.8\ \mathrm{cm}$. The centre of gravity is $1.8\ \mathrm{cm}$ below the centre of mass, at $415\ \mathrm{m}$.
+With $g(z) = g_0 R^2/(R + z)^2 \approx g_0(1 - 2z/R)$, where $R$ is the radius of the Earth, the integrals give $z_\text{cg} \approx \tfrac12 H - H^2/(6R)$ to first order in $H/R$. For a uniform tower of $\qty{830}{m}$, about the height of the tallest building, the field at the top is $0.026$ percent weaker than at the foot, and $H^2/(6R) = (\qty{830}{m})^2/(6 \times \qty{6.371e6}{m}) = \qty{1.8}{cm}$. The centre of gravity is $\qty{1.8}{cm}$ below the centre of mass, at $\qty{415}{m}$.
 
 ::: figure fig:cg-tall-building {fig=m1-10-cg-tall-building width=1}
-A uniform tower in the field of the Earth, tilted, not to scale. The arrows show the weights of equal slices, which get shorter toward the top because the field gets weaker. The centre of mass CM is at half the height. The centre of gravity G, where the whole weight acts, is a little lower. For a tower of $830\ \mathrm{m}$ the gap is $1.8\ \mathrm{cm}$; the drawing makes it much larger.
+A uniform tower in the field of the Earth, tilted, not to scale. The arrows show the weights of equal slices, which get shorter toward the top because the field gets weaker. The centre of mass CM is at half the height. The centre of gravity G, where the whole weight acts, is a little lower. For a tower of $\qty{830}{m}$ the gap is $\qty{1.8}{cm}$; the drawing makes it much larger.
 :::
 
 The gap is less than the width of a brick, so engineers ignore it. It matters for a long satellite in orbit. There the small difference of the weights at its two ends gives a torque, and this torque turns the satellite until its long axis points at the Earth. In a field that is not uniform the centre of gravity also depends on how the body is turned, so it is a useful point only when the field is nearly uniform.

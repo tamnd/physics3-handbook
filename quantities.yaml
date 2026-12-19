@@ -432,6 +432,21 @@
   dim: M L T^-2
   unit: N
   home: M1/10-statics
+- symbol: s
+  name: place of a person along a ladder, as a fraction of its length from the foot
+  dim: 1
+  unit: 1
+  home: M1/10-statics
+- symbol: b
+  name: width of the base of a box
+  dim: L
+  unit: m
+  home: M1/10-statics
+- symbol: k
+  name: number of books at the top of a stack
+  dim: 1
+  unit: 1
+  home: M1/10-statics
 - symbol: \alpha
   name: angle at the field point in the shell theorem
   dim: 1

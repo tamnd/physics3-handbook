@@ -1,7 +1,7 @@
 ---
 title: Cân bằng của vật rắn
 source: content/M1-mechanics/10-statics/01-equilibrium.md
-source_hash: "a397f1a1"
+source_hash: "9db5c14b"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
@@ -57,16 +57,16 @@ Bước thứ hai đưa vectơ không đổi $\mathbf{r}_P$ ra ngoài tổng, nh
 Vậy khi các lực có tổng bằng không, tổng mômen lực có cùng một giá trị đối với mọi điểm. Nếu nó bằng không đối với một điểm, nó bằng không đối với mọi điểm, kể cả một điểm ở ngoài vật. @fig:torque-any-point kiểm tra điều này trên một tấm ván đặt trên hai gối đỡ.
 
 ::: figure fig:torque-any-point {fig=m1-10-torque-any-point width=1}
-Một tấm ván trọng lượng $200\ \mathrm{N}$ đặt trên hai gối đỡ cách nhau $1{,}6\ \mathrm{m}$, với tâm của ván cách gối đỡ bên trái $1{,}0\ \mathrm{m}$. Các gối đỡ đẩy lên với lực $75\ \mathrm{N}$ và $125\ \mathrm{N}$. Tổng mômen lực bằng không đối với đầu trái $O$, đối với điểm $P$ ở ngoài tấm ván, và đối với điểm $Q$ ở phía trên tấm ván. Bảng sau hình cho mômen của từng lực đối với từng điểm.
+Một tấm ván trọng lượng $\qty{200}{N}$ đặt trên hai gối đỡ cách nhau $\qty{1.6}{m}$, với tâm của ván cách gối đỡ bên trái $\qty{1.0}{m}$. Các gối đỡ đẩy lên với lực $\qty{75}{N}$ và $\qty{125}{N}$. Tổng mômen lực bằng không đối với đầu trái $O$, đối với điểm $P$ ở ngoài tấm ván, và đối với điểm $Q$ ở phía trên tấm ván. Bảng sau hình cho mômen của từng lực đối với từng điểm.
 :::
 
 Các mômen lực của @fig:torque-any-point, tính bằng N m, với chiều ngược chiều kim đồng hồ là dương:
 
-| Lực | Đối với $O$ ($x = 0$) | Đối với $P$ ($x = -0{,}5\ \mathrm{m}$) | Đối với $Q$ ($x = 1{,}3\ \mathrm{m}$) |
+| Lực | Đối với $O$ ($x = 0$) | Đối với $P$ ($x = -\qty{0.5}{m}$) | Đối với $Q$ ($x = \qty{1.3}{m}$) |
 | --- | --- | --- | --- |
-| $75\ \mathrm{N}$ hướng lên tại $x = 0$ | $0$ | $+37{,}5$ | $-97{,}5$ |
-| $200\ \mathrm{N}$ hướng xuống tại $x = 1{,}0\ \mathrm{m}$ | $-200$ | $-300$ | $+60$ |
-| $125\ \mathrm{N}$ hướng lên tại $x = 1{,}6\ \mathrm{m}$ | $+200$ | $+262{,}5$ | $+37{,}5$ |
+| $\qty{75}{N}$ hướng lên tại $x = 0$ | $0$ | $+37{,}5$ | $-97{,}5$ |
+| $\qty{200}{N}$ hướng xuống tại $x = \qty{1.0}{m}$ | $-200$ | $-300$ | $+60$ |
+| $\qty{125}{N}$ hướng lên tại $x = \qty{1.6}{m}$ | $+200$ | $+262{,}5$ | $+37{,}5$ |
 | Tổng | $0$ | $0$ | $0$ |
 
 Các lực đều thẳng đứng, nên chỉ các khoảng cách theo phương ngang có mặt trong mômen lực, và $Q$ cho cùng các con số như mọi điểm trên đường thẳng đứng đi qua nó.
@@ -92,26 +92,26 @@ Phương pháp trên tấm biển của @ex:sign-cable. (1) Thanh, tách khỏi 
 :::
 
 ::: example ex:sign-cable (Lực căng trong sợi cáp giữ tấm biển)
-Một thanh đồng chất dài $\ell = 1{,}20\ \mathrm{m}$, khối lượng $m_r = 3{,}0\ \mathrm{kg}$, nhô ra vuông góc với một bức tường, gắn vào tường bằng một bản lề. Một tấm biển khối lượng $m_s = 8{,}0\ \mathrm{kg}$ treo ở đầu xa của thanh. Một sợi cáp nối từ đầu xa đến tường giữ cho thanh nằm ngang, hợp với thanh góc $40^\circ$, như @fig:sign-cable cho thấy. Tìm lực căng của sợi cáp và lực của bản lề tác dụng lên thanh.
+Một thanh đồng chất dài $\ell = \qty{1.20}{m}$, khối lượng $m_r = \qty{3.0}{kg}$, nhô ra vuông góc với một bức tường, gắn vào tường bằng một bản lề. Một tấm biển khối lượng $m_s = \qty{8.0}{kg}$ treo ở đầu xa của thanh. Một sợi cáp nối từ đầu xa đến tường giữ cho thanh nằm ngang, hợp với thanh góc $40^\circ$, như @fig:sign-cable cho thấy. Tìm lực căng của sợi cáp và lực của bản lề tác dụng lên thanh.
 
-*Ước lượng.* Nếu không có sợi cáp, đầu xa phải chịu khoảng một nửa trọng lượng của thanh và toàn bộ trọng lượng của tấm biển, khoảng $(1{,}5 + 8{,}0) \times 10\ \mathrm{N} \approx 95\ \mathrm{N}$. Sợi cáp kéo xiên, nên chỉ phần thẳng đứng của lực căng, $F_T\sin 40^\circ \approx 0{,}64\,F_T$, giữ được trọng lượng này. Vậy có thể chờ đợi $F_T \approx 150\ \mathrm{N}$.
+*Ước lượng.* Nếu không có sợi cáp, đầu xa phải chịu khoảng một nửa trọng lượng của thanh và toàn bộ trọng lượng của tấm biển, khoảng $(1{,}5 + 8{,}0) \times \qty{10}{N} \approx \qty{95}{N}$. Sợi cáp kéo xiên, nên chỉ phần thẳng đứng của lực căng, $F_T\sin 40^\circ \approx 0{,}64\,F_T$, giữ được trọng lượng này. Vậy có thể chờ đợi $F_T \approx \qty{150}{N}$.
 
 *Lời giải.* Chọn trục $x$ dọc theo thanh, hướng ra xa tường, và trục $y$ hướng lên. Bốn lực tác dụng lên thanh: trọng lượng $m_r g$ của thanh tại điểm giữa, lực kéo $m_s g$ của tấm biển tại đầu xa, lực căng $F_T$ dọc theo sợi cáp hướng về phía tường, và lực của bản lề. Lực của bản lề có các thành phần $H_x$ và $H_y$. Lấy mômen lực đối với bản lề. $H_x$ và $H_y$ không có cánh tay đòn đối với điểm đó. Lực căng tác dụng tại đầu xa, với phần thẳng đứng $F_T\sin 40^\circ$ và cánh tay đòn $\ell$, còn phần nằm ngang của nó hướng vào bản lề:
 $$ F_T \ell\sin 40^\circ - m_r g\,\tfrac12 \ell - m_s g\,\ell = 0 , $$
 nên
-$$ F_T = \frac{(\tfrac12 m_r + m_s)\,g}{\sin 40^\circ} = \frac{9.5 \times 9.81}{0.6428}\ \mathrm{N} = 145\ \mathrm{N} . $$
+$$ F_T = \frac{(\tfrac12 m_r + m_s)\,g}{\sin 40^\circ} = \frac{\qty{9.5}{kg} \times \const{g}}{0.6428} = \qty{145}{N} . $$
 Chiều dài $\ell$ bị triệt tiêu. Hai phương trình lực cho lực của bản lề:
-$$ H_x = F_T\cos 40^\circ = 111\ \mathrm{N} , \qquad H_y = (m_r + m_s)\,g - F_T\sin 40^\circ = 107.9\ \mathrm{N} - 93.2\ \mathrm{N} = 14.7\ \mathrm{N} . $$
-Bản lề đẩy thanh ra xa tường với lực $111\ \mathrm{N}$ và đẩy lên với lực $14{,}7\ \mathrm{N}$: một lực $112\ \mathrm{N}$ hướng lên trên thanh một góc $7{,}5^\circ$.
+$$ H_x = F_T\cos 40^\circ = \qty{111}{N} , \qquad H_y = (m_r + m_s)\,g - F_T\sin 40^\circ = \qty{107.9}{N} - \qty{93.2}{N} = \qty{14.7}{N} . $$
+Bản lề đẩy thanh ra xa tường với lực $\qty{111}{N}$ và đẩy lên với lực $\qty{14.7}{N}$: một lực $\qty{112}{N}$ hướng lên trên thanh một góc $7{,}5^\circ$.
 
-*Kiểm tra.* Lấy mômen lực đối với đầu xa của thanh. Ở đó $F_T$ và lực kéo của tấm biển không có cánh tay đòn, còn $H_x$ tác dụng dọc theo thanh. Phần còn lại là $H_y \ell - m_r g\,\tfrac12 \ell = (14{,}7 \times 1{,}20 - 3{,}0 \times 9{,}81 \times 0{,}60)\ \mathrm{N\,m} \approx 0$, đúng như phải thế. Mỗi số hạng là một lực nhân với một chiều dài, tính bằng N m.
+*Kiểm tra.* Lấy mômen lực đối với đầu xa của thanh. Ở đó $F_T$ và lực kéo của tấm biển không có cánh tay đòn, còn $H_x$ tác dụng dọc theo thanh. Phần còn lại là $H_y \ell - m_r g\,\tfrac12 \ell = \qty{14.7}{N} \times \qty{1.20}{m} - \qty{3.0}{kg} \times \const{g} \times \qty{0.60}{m} \approx 0$, đúng như phải thế. Mỗi số hạng là một lực nhân với một chiều dài, tính bằng N m.
 :::
 
 ::: figure fig:sign-cable {fig=m1-10-sign-cable width=1}
 (a) Một tấm biển treo ở đầu một thanh gắn bản lề, được một sợi cáp hợp với thanh góc $40^\circ$ giữ nằm ngang. (b) Giản đồ lực của thanh: các trọng lượng $m_r g$ và $m_s g$, lực căng $F_T$, và các phần $H_x$ và $H_y$ của lực do bản lề tác dụng. Mỗi mũi tên bắt đầu tại điểm đặt của lực tương ứng.
 :::
 
-Bản lề trong @ex:sign-cable chỉ đỡ $14{,}7\ \mathrm{N}$ theo phương thẳng đứng, nhỏ hơn nhiều so với các trọng lượng. Sợi cáp làm phần lớn việc nâng đỡ, và bù lại nó ép mạnh thanh vào tường. Một sợi cáp hợp góc nhỏ hơn thì phải kéo mạnh hơn: ở $20^\circ$, lực căng là $272\ \mathrm{N}$. Đó là lí do các sợi cáp giữ tấm biển hay ban công chạy dốc lên tường.
+Bản lề trong @ex:sign-cable chỉ đỡ $\qty{14.7}{N}$ theo phương thẳng đứng, nhỏ hơn nhiều so với các trọng lượng. Sợi cáp làm phần lớn việc nâng đỡ, và bù lại nó ép mạnh thanh vào tường. Một sợi cáp hợp góc nhỏ hơn thì phải kéo mạnh hơn: ở $20^\circ$, lực căng là $\qty{272}{N}$. Đó là lí do các sợi cáp giữ tấm biển hay ban công chạy dốc lên tường.
 
 ::: check chk:equilibrium
 1. Một vật chịu ba lực, và ba lực này có tổng bằng không. Vật có nhất thiết ở trạng thái cân bằng không? Cho một ví dụ.
