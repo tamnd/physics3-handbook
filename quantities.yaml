@@ -432,6 +432,26 @@
   dim: 1
   unit: 1
   home: M1/13-accelerated-frames
+- symbol: A
+  name: acceleration of a frame
+  dim: L T^-2
+  unit: m/s^2
+  home: M1/13-accelerated-frames
+- symbol: \rho
+  name: distance from the axis of rotation
+  dim: L
+  unit: m
+  home: M1/13-accelerated-frames
+- symbol: H
+  name: height of the equilibrium tide
+  dim: L
+  unit: m
+  home: M1/13-accelerated-frames
+- symbol: L
+  name: length of a pendulum or a strap
+  dim: L
+  unit: m
+  home: M1/13-accelerated-frames
 
 # E1 Electricity and Magnetism
 

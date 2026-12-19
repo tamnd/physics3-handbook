@@ -1,0 +1,12 @@
+# The labels of figs/M1/m1-13-equivalence-tests.py in Vietnamese.
+'$\text{year}$': '$\text{năm}$'
+'$\text{bound on }|\eta|$': '$\text{cận trên của }|\eta|$'
+'Newton': 'Newton'
+'E\"otv\"os': 'E\"otv\"os'
+'Roll, Krotkov, Dicke': 'Roll, Krotkov, Dicke'
+'Braginsky, Panov': 'Braginsky, Panov'
+'E\"ot-Wash': 'E\"ot-Wash'
+'lunar laser ranging': 'đo khoảng cách Mặt Trăng bằng laser'
+'MICROSCOPE 2017': 'MICROSCOPE 2017'
+'MICROSCOPE 2022': 'MICROSCOPE 2022'
+'A graph of the bound on eta, the relative difference of the free-fall accelerations of two bodies, against the year, on a logarithmic scale from one in a hundred to one in ten to the sixteenth. The points fall from about ten to the minus 3 for the pendulums of Newton in 1687, through a few parts in a billion for Eotvos in 1922, to about ten to the minus 13 for torsion balances and lunar laser ranging, and to 7 times ten to the minus 15 for the satellite MICROSCOPE in 2022.': 'Đồ thị cận trên của eta, hiệu tương đối của gia tốc rơi tự do của hai vật, theo năm, trên thang logarit từ một phần trăm đến một phần mười mũ mười sáu. Các điểm giảm từ khoảng mười mũ trừ 3 với các con lắc của Newton năm 1687, qua vài phần tỷ với Eötvös năm 1922, đến khoảng mười mũ trừ 13 với các cân xoắn và phép đo khoảng cách Mặt Trăng bằng laser, và đến 7 nhân mười mũ trừ 15 với vệ tinh MICROSCOPE năm 2022.'

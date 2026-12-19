@@ -354,3 +354,15 @@ symbols:
     concept: equivalence-principle
     volume: M1/13-accelerated-frames
     local: true
+  - latex: \mathbf{A}
+    macro: ""
+    meaning: acceleration of a frame that does not turn
+    concept: inertial-force
+    volume: M1/13-accelerated-frames
+    local: true
+  - latex: \mathbf{a}_\text{tid}
+    macro: ""
+    meaning: tidal acceleration
+    concept: tidal-force
+    volume: M1/13-accelerated-frames
+    local: true

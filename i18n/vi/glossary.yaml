@@ -731,6 +731,24 @@ entries:
     vi: nguyên lí tương đương
     home: M1
     source: university textbooks
+  - en: proper acceleration
+    vi: gia tốc riêng
+    home: M1
+    source: university textbooks
+  - en: tidal force
+    vi: lực thủy triều
+    home: M1
+    source: university textbooks
+    note: lực thủy triều and lực gây thủy triều are both in use
+  - en: rotating frame
+    vi: hệ quy chiếu quay
+    home: M1
+    source: university textbooks
+  - en: Euler force
+    vi: lực Euler
+    home: M1
+    source: university textbooks
+    note: lực quán tính Euler is also in use
   # E1
   - en: electric charge
     vi: điện tích

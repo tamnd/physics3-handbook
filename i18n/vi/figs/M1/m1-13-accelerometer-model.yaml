@@ -1,0 +1,8 @@
+# The labels of figs/M1/m1-13-accelerometer-model.py in Vietnamese.
+'reads 9.8 m/s$^2$': 'chỉ 9,8 m/s$^2$'
+'reads 0 m/s$^2$': 'chỉ 0 m/s$^2$'
+'reads 14.7 m/s$^2$': 'chỉ 14,7 m/s$^2$'
+'(a)~at rest on a table': '(a)~nằm yên trên bàn'
+'(b)~in free fall': '(b)~rơi tự do'
+'(c)~speeding up upward': '(c)~tăng tốc đi lên'
+'Three boxes, each with a small mass that hangs from a spring. Left: the box rests on a table; the spring is stretched and the reading is 9.8 metres per second squared. Middle: the box falls freely; the spring has its natural length and the reading is zero. Right: the box speeds up upward at half of g; the spring is stretched more and the reading is 14.7.': 'Ba hộp, mỗi hộp có một vật nhỏ treo vào một lò xo. Bên trái: hộp nằm yên trên bàn; lò xo bị giãn và số chỉ là 9,8 mét trên giây bình phương. Ở giữa: hộp rơi tự do; lò xo có chiều dài tự nhiên và số chỉ bằng không. Bên phải: hộp tăng tốc đi lên với gia tốc bằng nửa g; lò xo giãn nhiều hơn và số chỉ là 14,7.'
