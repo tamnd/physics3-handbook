@@ -6,7 +6,7 @@ translator: agent:m1ch07
 reviewed_by: ""
 ---
 
-Lấy $g = \const[3]{g_n}$. Ghi mỗi đáp số với số chữ số có nghĩa của dữ liệu. Trừ khi bài tập nói khác, các vật chuyển động trên một đường thẳng, và không có ngoại lực nào tác dụng lên chúng trong lúc va chạm.
+Lấy $g = \const{g}$. Ghi mỗi đáp số với số chữ số có nghĩa của dữ liệu. Trừ khi bài tập nói khác, các vật chuyển động trên một đường thẳng, và không có ngoại lực nào tác dụng lên chúng trong lúc va chạm.
 
 ## Va chạm trên một đường thẳng
 

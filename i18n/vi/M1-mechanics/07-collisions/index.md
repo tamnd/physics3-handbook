@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: figure fig:opening-bounce-sound {fig=m1-07-opening-bounce-sound width=1}
-(a) Âm thanh của một quả bóng nảy trên sàn cứng, do một điện thoại ghi lại. Mỗi lần nảy tạo ra một tiếng tách. Các tiếng tách đến ngày càng sát nhau và dừng lại sau khoảng 4 s. (b) Khoảng thời gian giữa một tiếng tách và tiếng tách tiếp theo, theo số thứ tự của lần nảy. Mỗi khoảng thời gian bằng cùng một phần, 0,85, của khoảng thời gian trước nó, nên các điểm nằm trên một cấp số nhân. Bản ghi được tính từ mô hình một quả bóng có $e = 0{,}85$ thả từ độ cao 0,50 m; bài thí nghiệm của chương này cho bạn một bản ghi của chính bạn.
+(a) Âm thanh của một quả bóng nảy trên sàn cứng, do một điện thoại ghi lại. Mỗi lần nảy tạo ra một tiếng tách. Các tiếng tách đến ngày càng sát nhau và dừng lại sau khoảng \qty{4}{s}. (b) Khoảng thời gian giữa một tiếng tách và tiếng tách tiếp theo, theo số thứ tự của lần nảy. Mỗi khoảng thời gian bằng cùng một phần, 0,85, của khoảng thời gian trước nó, nên các điểm nằm trên một cấp số nhân. Bản ghi được tính từ mô hình một quả bóng có $e = 0{,}85$ thả từ độ cao \qty{0.50}{m}; bài thí nghiệm của chương này cho bạn một bản ghi của chính bạn.
 :::
 
 Hãy thả một quả bóng xuống sàn cứng và lắng nghe. Quả bóng nảy lên với một tiếng tách, bay lên, rơi xuống và lại kêu tách. Mỗi lần nảy thấp hơn lần trước, và các tiếng tách đến ngày càng nhanh, như một hồi trống dồn dập dần. Sau vài giây, quả bóng nằm yên. Một điện thoại có ứng dụng phyphox ghi lại các tiếng tách và cho thời điểm của từng tiếng, như trên @fig:opening-bounce-sound.
@@ -31,11 +31,11 @@ Sau chương này, bạn có thể:
 Chương này dùng động lượng của Chương 5, động năng của Chương 6, phép đổi hệ quy chiếu của Chương 2 và cấp số nhân của Math 3.0. Hãy thử trả lời các câu hỏi. Nếu trả lời sai, hãy đọc lại phần được nêu sau câu hỏi.
 
 ::: check chk:collisions-ready
-1. Một quả bóng 0,50 kg chuyển động với tốc độ 4,0 m/s sang phải, và một quả bóng 1,5 kg chuyển động với tốc độ 1,0 m/s sang trái. Động lượng toàn phần của chúng bằng bao nhiêu? (Chương 5, @sec:conservation-of-momentum)
+1. Một quả bóng \qty{0.50}{kg} chuyển động với tốc độ \qty{4.0}{m/s} sang phải, và một quả bóng \qty{1.5}{kg} chuyển động với tốc độ \qty{1.0}{m/s} sang trái. Động lượng toàn phần của chúng bằng bao nhiêu? (Chương 5, @sec:conservation-of-momentum)
 2. Động năng của quả bóng thứ nhất bằng bao nhiêu? Hãy viết động năng theo động lượng $p$ thay cho tốc độ. (Chương 6, @sec:kinetic-energy)
-3. Một đoàn tàu chạy với tốc độ 20 m/s. Một hành khách đi về phía đầu tàu với tốc độ 1,5 m/s so với tàu. Hành khách chuyển động nhanh bao nhiêu so với mặt đất? (Chương 2, chuyển động tương đối)
+3. Một đoàn tàu chạy với tốc độ \qty{20}{m/s}. Một hành khách đi về phía đầu tàu với tốc độ \qty{1.5}{m/s} so với tàu. Hành khách chuyển động nhanh bao nhiêu so với mặt đất? (Chương 2, chuyển động tương đối)
 4. Tính tổng $1 + 0{,}8 + 0{,}8^2 + 0{,}8^3 + \dots$ (math3:N1, Chương 4, cấp số nhân)
-5. Một quả bóng rơi từ trạng thái nghỉ qua độ cao 1,25 m. Nó chạm sàn với tốc độ bao nhiêu? Lấy $g = \const[3]{g_n}$. (Chương 1, rơi tự do, hoặc Chương 6, @sec:conservation-of-energy)
+5. Một quả bóng rơi từ trạng thái nghỉ qua độ cao \qty{1.25}{m}. Nó chạm sàn với tốc độ bao nhiêu? Lấy $g = \const{g}$. (Chương 1, rơi tự do, hoặc Chương 6, @sec:conservation-of-energy)
 :::
 
 ## Dự đoán

@@ -5,32 +5,32 @@ title: Solutions
 ## Check yourself
 
 ::: answer chk:collisions-ready
-1. Take the right as positive: $0.50 \times 4.0 + 1.5 \times (-1.0) = 0.5\,\mathrm{kg\,m/s}$, to the right.
-2. $K = \tfrac12 \times 0.50 \times 4.0^2\,\mathrm{J} = 4.0\,\mathrm{J}$. With $p = mv$, $K = p^2/(2m) = 2.0^2/(2 \times 0.50)\,\mathrm{J} = 4.0\,\mathrm{J}$.
-3. $20 + 1.5 = 21.5\,\mathrm{m/s}$.
+1. Take the right as positive: $0.50 \times 4.0 + 1.5 \times (-1.0) = \qty{0.5}{kg m/s}$, to the right.
+2. $K = \tfrac12 \times 0.50 \times 4.0^2\,\mathrm{J} = \qty{4.0}{J}$. With $p = mv$, $K = p^2/(2m) = 2.0^2/(2 \times 0.50)\,\mathrm{J} = \qty{4.0}{J}$.
+3. $20 + 1.5 = \qty{21.5}{m/s}$.
 4. $1/(1 - 0.8) = 5$.
-5. $v = \sqrt{2 \times \const[3]{g_n} \times \qty{1.25}{m}} = \qty{4.95}{m/s}$.
+5. $v = \sqrt{2 \times \const{g} \times \qty{1.25}{m}} = \qty{4.95}{m/s}$.
 :::
 
 ::: answer chk:collisions-1d
-1. $v_\mathrm{f} = 6.0/3.0\,\mathrm{m/s} = 2.0\,\mathrm{m/s}$. The kinetic energy falls from 9.0 J to $\tfrac12 \times 3.0 \times 2.0^2\,\mathrm{J} = 6.0\,\mathrm{J}$, so 3.0 J goes into other forms.
-2. The balls exchange their velocities: the first one stops, and the second one moves on at 4.0 m/s.
-3. At 5.0 m/s, by @eq:relative-velocity-reverses.
-4. At almost 10 m/s. The bowling ball is about 2500 times heavier, so the ping pong ball keeps all but about 0.1 percent of its speed.
+1. $v_\mathrm{f} = 6.0/3.0\,\mathrm{m/s} = \qty{2.0}{m/s}$. The kinetic energy falls from \qty{9.0}{J} to $\tfrac12 \times 3.0 \times 2.0^2\,\mathrm{J} = \qty{6.0}{J}$, so \qty{3.0}{J} goes into other forms.
+2. The balls exchange their velocities: the first one stops, and the second one moves on at \qty{4.0}{m/s}.
+3. At \qty{5.0}{m/s}, by @eq:relative-velocity-reverses.
+4. At almost \qty{10}{m/s}. The bowling ball is about 2500 times heavier, so the ping pong ball keeps all but about 0.1 percent of its speed.
 :::
 
 ::: answer chk:restitution
 1. $e = 4.0/5.0 = 0.80$. The ball keeps $e^2 = 0.64$ of its kinetic energy.
-2. $h_1 = 0.70^2 \times 2.0\,\mathrm{m} = 0.98\,\mathrm{m}$.
+2. $h_1 = 0.70^2 \times 2.0\,\mathrm{m} = \qty{0.98}{m}$.
 3. $e = 0.340/0.400 = 0.85$.
 4. A perfectly inelastic collision: the carts stick together.
 :::
 
 ::: answer chk:centre-of-mass-frame
-1. $v_\mathrm{cm} = 6.0/4.0\,\mathrm{m/s} = 1.5\,\mathrm{m/s}$. In the centre-of-mass frame the heavy ball moves at $+0.5\,\mathrm{m/s}$ and the light ball at $-1.5\,\mathrm{m/s}$. The momenta are $\pm 1.5\,\mathrm{kg\,m/s}$.
-2. $\mu = 9.104 \times 10^{-31}\,\mathrm{kg}$, 0.05 percent less than the mass of the electron.
-3. $\mu = 1.0\,\mathrm{kg}$ and $v_\text{rel} = 6.0\,\mathrm{m/s}$, so $K_\text{rel} = 18\,\mathrm{J}$. The collision turns $(1 - 0.36) \times 18\,\mathrm{J} = 11.5\,\mathrm{J}$ into other forms.
-4. $v_\mathrm{cm} = 1.0\,\mathrm{m/s}$, so $v_{1\mathrm{f}} = (2.0 - 4.0)\,\mathrm{m/s} = -2.0\,\mathrm{m/s}$ and $v_{2\mathrm{f}} = (2.0 - 0)\,\mathrm{m/s} = 2.0\,\mathrm{m/s}$. The light ball bounces back.
+1. $v_\mathrm{cm} = 6.0/4.0\,\mathrm{m/s} = \qty{1.5}{m/s}$. In the centre-of-mass frame the heavy ball moves at $+\qty{0.5}{m/s}$ and the light ball at $-\qty{1.5}{m/s}$. The momenta are $\pm \qty{1.5}{kg m/s}$.
+2. $\mu = \qty{9.104e-31}{kg}$, 0.05 percent less than the mass of the electron.
+3. $\mu = \qty{1.0}{kg}$ and $v_\text{rel} = \qty{6.0}{m/s}$, so $K_\text{rel} = \qty{18}{J}$. The collision turns $(1 - 0.36) \times 18\,\mathrm{J} = \qty{11.5}{J}$ into other forms.
+4. $v_\mathrm{cm} = \qty{1.0}{m/s}$, so $v_{1\mathrm{f}} = (2.0 - 4.0)\,\mathrm{m/s} = -\qty{2.0}{m/s}$ and $v_{2\mathrm{f}} = (2.0 - 0)\,\mathrm{m/s} = \qty{2.0}{m/s}$. The light ball bounces back.
 :::
 
 ::: answer chk:collisions-2d
@@ -41,36 +41,36 @@ title: Solutions
 :::
 
 ::: answer chk:real-collisions
-1. The momentum changes by $0.16 \times (40 + 50) = 14.4$, in $\mathrm{N\,s}$, so the mean force is $14.4/0.0010 = 14\,400$, in newtons: about $\qty{14}{kN}$.
+1. The momentum changes by $0.16 \times (40 + 50) = \qty{14.4}{N s}$, so the mean force is $14.4/0.0010 = \qty{14\,400}{N}$: about $\qty{14}{kN}$.
 2. During the swing the strings and gravity pull on the block, so the net external force is not zero. Its momentum changes from $(m + M)V$ to zero at the top.
-3. By @eq:gravity-assist-head-on, $10 + 2 \times 9.7 = 29.4$, in $\mathrm{km/s}$.
+3. By @eq:gravity-assist-head-on, $10 + 2 \times 9.7 = \qty{29.4}{km/s}$.
 4. Smaller, by the factor $\beta = 3.5$: about $\qty{0.77}{mm/s}$ in place of $\qty{2.70}{mm/s}$.
 :::
 
 ## Problems
 
 ::: answer exr:sticky-wagons
-(a) 0.80 m/s. (b) 24 kJ.
+(a) \qty{0.80}{m/s}. (b) \qty{24}{kJ}.
 :::
 
 ::: solution exr:sticky-wagons
-(a) By @eq:sticky, $v_\mathrm{f} = 20 \times 2.0/50\,\mathrm{m/s} = 0.80\,\mathrm{m/s}$. (b) The kinetic energy is $\tfrac12 \times 20\,000 \times 2.0^2\,\mathrm{J} = 40\,\mathrm{kJ}$ before and $\tfrac12 \times 50\,000 \times 0.80^2\,\mathrm{J} = 16\,\mathrm{kJ}$ after, so 24 kJ goes into other forms. This is the fraction $30/50$ of @eq:sticky-energy-ratio. (c) Into the springs and dampers of the buffers and couplings, where it becomes internal energy, and into the sound of the bang.
+(a) By @eq:sticky, $v_\mathrm{f} = 20 \times 2.0/50\,\mathrm{m/s} = \qty{0.80}{m/s}$. (b) The kinetic energy is $\tfrac12 \times 20\,000 \times 2.0^2\,\mathrm{J} = \qty{40}{kJ}$ before and $\tfrac12 \times 50\,000 \times 0.80^2\,\mathrm{J} = \qty{16}{kJ}$ after, so \qty{24}{kJ} goes into other forms. This is the fraction $30/50$ of @eq:sticky-energy-ratio. (c) Into the springs and dampers of the buffers and couplings, where it becomes internal energy, and into the sound of the bang.
 :::
 
 ::: answer exr:puck-boards
-(a) 5.6 m/s. (b) $2.3\,\mathrm{N\,s}$ and 460 N. (c) 51 percent.
+(a) \qty{5.6}{m/s}. (b) $\qty{2.3}{N s}$ and \qty{460}{N}. (c) 51 percent.
 :::
 
 ::: solution exr:puck-boards
-(a) The boards do not move, so $v_\mathrm{f} = -e\,v_\mathrm{i} = -0.70 \times 8.0\,\mathrm{m/s} = -5.6\,\mathrm{m/s}$. (b) The impulse is $m\,\Delta v = 0.17 \times (5.6 + 8.0)\,\mathrm{N\,s} = 2.3\,\mathrm{N\,s}$, away from the boards. The mean force is $2.31\,\mathrm{N\,s}/0.0050\,\mathrm{s} = 460\,\mathrm{N}$, about 280 times the weight of the puck. (c) The puck keeps $e^2 = 0.49$ of its kinetic energy and loses 51 percent.
+(a) The boards do not move, so $v_\mathrm{f} = -e\,v_\mathrm{i} = -0.70 \times 8.0\,\mathrm{m/s} = -\qty{5.6}{m/s}$. (b) The impulse is $m\,\Delta v = 0.17 \times (5.6 + 8.0)\,\mathrm{N\,s} = \qty{2.3}{N s}$, away from the boards. The mean force is $2.31\,\mathrm{N\,s}/0.0050\,\mathrm{s} = \qty{460}{N}$, about 280 times the weight of the puck. (c) The puck keeps $e^2 = 0.49$ of its kinetic energy and loses 51 percent.
 :::
 
 ::: answer exr:three-ball-cradle
-(a) A moves back at 0.67 m/s, B is at rest, and C moves forward at 1.33 m/s. (b) $0.20\,\mathrm{kg\,m/s}$ and 0.20 J, before and after.
+(a) A moves back at \qty{0.67}{m/s}, B is at rest, and C moves forward at \qty{1.33}{m/s}. (b) $\qty{0.20}{kg m/s}$ and \qty{0.20}{J}, before and after.
 :::
 
 ::: solution exr:three-ball-cradle
-(a) A and B have equal masses, so A stops and B moves on at 2.0 m/s. Then B hits C, with $q = 0.20/0.10 = 2$. By @eq:elastic-at-rest, B moves at $(1 - 2)/(1 + 2) \times 2.0\,\mathrm{m/s} = -0.67\,\mathrm{m/s}$ and C at $2/3 \times 2.0\,\mathrm{m/s} = 1.33\,\mathrm{m/s}$. B now moves back into A, which is at rest. They have equal masses, so B stops and A moves back at 0.67 m/s. A moves away to the left, C to the right, and B is at rest, so no ball hits another. (b) The momentum is $0.10 \times 2.0 = 0.20\,\mathrm{kg\,m/s}$ at the start and $0.10 \times (-0.667) + 0.20 \times 1.333 = 0.20\,\mathrm{kg\,m/s}$ at the end. The kinetic energy is $\tfrac12 \times 0.10 \times 2.0^2 = 0.20\,\mathrm{J}$ at the start and $\tfrac12 \times 0.10 \times 0.667^2 + \tfrac12 \times 0.20 \times 1.333^2 = 0.022 + 0.178 = 0.20\,\mathrm{J}$ at the end.
+(a) A and B have equal masses, so A stops and B moves on at \qty{2.0}{m/s}. Then B hits C, with $q = 0.20/0.10 = 2$. By @eq:elastic-at-rest, B moves at $(1 - 2)/(1 + 2) \times 2.0\,\mathrm{m/s} = -\qty{0.67}{m/s}$ and C at $2/3 \times 2.0\,\mathrm{m/s} = \qty{1.33}{m/s}$. B now moves back into A, which is at rest. They have equal masses, so B stops and A moves back at \qty{0.67}{m/s}. A moves away to the left, C to the right, and B is at rest, so no ball hits another. (b) The momentum is $0.10 \times 2.0 = \qty{0.20}{kg m/s}$ at the start and $0.10 \times (-0.667) + 0.20 \times 1.333 = \qty{0.20}{kg m/s}$ at the end. The kinetic energy is $\tfrac12 \times 0.10 \times 2.0^2 = \qty{0.20}{J}$ at the start and $\tfrac12 \times 0.10 \times 0.667^2 + \tfrac12 \times 0.20 \times 1.333^2 = 0.022 + 0.178 = \qty{0.20}{J}$ at the end.
 :::
 
 ::: answer exr:elastic-from-cm-frame
@@ -100,35 +100,35 @@ The same steps with the indices 1 and 2 exchanged give $v_{2\mathrm{f}}$. For th
 :::
 
 ::: answer exr:car-crash-calories
-(a) 145 kJ, or 35 kcal. (b) About 1.4 MW. (c) The energy is released in 0.1 s, in a small volume of the car.
+(a) \qty{145}{kJ}, or \qty{35}{kcal}. (b) About \qty{1.4}{MW}. (c) The energy is released in \qty{0.1}{s}, in a small volume of the car.
 :::
 
 ::: solution exr:car-crash-calories
-(a) $50\,\mathrm{km/h} = 13.9\,\mathrm{m/s}$, so $K = \tfrac12 \times 1500 \times 13.9^2\,\mathrm{J} = 145\,\mathrm{kJ}$. This is $145\,000/4184 = 35\,\mathrm{kcal}$, about the energy in two teaspoons of sugar. (b) $145\,\mathrm{kJ}/0.1\,\mathrm{s} \approx 1.4\,\mathrm{MW}$, the power of about 15 cars at full throttle. (c) Your body releases 35 kcal over many minutes, as heat spread through many kilograms of tissue. The crash releases the same energy in a tenth of a second, in the front of the car and in the bodies inside it. The damage comes from the large forces and the high power, not from the amount of energy.
+(a) $\qty{50}{km/h} = \qty{13.9}{m/s}$, so $K = \tfrac12 \times 1500 \times 13.9^2\,\mathrm{J} = \qty{145}{kJ}$. This is $145\,000/4184 = \qty{35}{kcal}$, about the energy in two teaspoons of sugar. (b) $\qty{145}{kJ}/\qty{0.1}{s} \approx \qty{1.4}{MW}$, the power of about 15 cars at full throttle. (c) Your body releases \qty{35}{kcal} over many minutes, as heat spread through many kilograms of tissue. The crash releases the same energy in a tenth of a second, in the front of the car and in the bodies inside it. The damage comes from the large forces and the high power, not from the amount of energy.
 :::
 
 ::: answer exr:head-on-truck
-(a) 25 km/h, in the direction in which the truck moved. (b) The car changes its velocity by 75 km/h, the truck by 25 km/h. (c) The people in the car feel three times the acceleration. (d) 289 kJ.
+(a) \qty{25}{km/h}, in the direction in which the truck moved. (b) The car changes its velocity by \qty{75}{km/h}, the truck by \qty{25}{km/h}. (c) The people in the car feel three times the acceleration. (d) \qty{289}{kJ}.
 :::
 
 ::: solution exr:head-on-truck
-(a) Take the direction of the truck as positive. $v_\mathrm{f} = (3000 \times 50 - 1000 \times 50)/4000\,\mathrm{km/h} = 25\,\mathrm{km/h}$. (b) The car goes from $-50$ to $+25\,\mathrm{km/h}$, a change of 75 km/h. The truck goes from 50 to 25 km/h, a change of 25 km/h. (c) The two vehicles push on each other with equal and opposite forces for the same time. The car has a third of the mass, so it gets three times the change of velocity, and its passengers feel three times the acceleration. (d) $\mu = 3000 \times 1000/4000\,\mathrm{kg} = 750\,\mathrm{kg}$ and $v_\text{rel} = 100\,\mathrm{km/h} = 27.8\,\mathrm{m/s}$, so $K_\text{rel} = \tfrac12 \times 750 \times 27.8^2\,\mathrm{J} = 289\,\mathrm{kJ}$. All of it goes into other forms, because the vehicles stick.
+(a) Take the direction of the truck as positive. $v_\mathrm{f} = (3000 \times 50 - 1000 \times 50)/4000\,\mathrm{km/h} = \qty{25}{km/h}$. (b) The car goes from $-50$ to $+\qty{25}{km/h}$, a change of \qty{75}{km/h}. The truck goes from 50 to \qty{25}{km/h}, a change of \qty{25}{km/h}. (c) The two vehicles push on each other with equal and opposite forces for the same time. The car has a third of the mass, so it gets three times the change of velocity, and its passengers feel three times the acceleration. (d) $\mu = 3000 \times 1000/4000\,\mathrm{kg} = \qty{750}{kg}$ and $v_\text{rel} = \qty{100}{km/h} = \qty{27.8}{m/s}$, so $K_\text{rel} = \tfrac12 \times 750 \times 27.8^2\,\mathrm{J} = \qty{289}{kJ}$. All of it goes into other forms, because the vehicles stick.
 :::
 
 ::: answer exr:e-two-heights
-(a) 0.894. (b) 0.96 m. (c) 20 percent.
+(a) 0.894. (b) \qty{0.96}{m}. (c) 20 percent.
 :::
 
 ::: solution exr:e-two-heights
-(a) By @eq:e-from-heights, $e = \sqrt{1.20/1.50} = \sqrt{0.80} = 0.894$. (b) Each height is $e^2 = 0.80$ times the one before: $0.80 \times 1.20\,\mathrm{m} = 0.96\,\mathrm{m}$. (c) The ball keeps $e^2 = 0.80$ of its kinetic energy, so it loses 20 percent at each bounce.
+(a) By @eq:e-from-heights, $e = \sqrt{1.20/1.50} = \sqrt{0.80} = 0.894$. (b) Each height is $e^2 = 0.80$ times the one before: $0.80 \times 1.20\,\mathrm{m} = \qty{0.96}{m}$. (c) The ball keeps $e^2 = 0.80$ of its kinetic energy, so it loses 20 percent at each bounce.
 :::
 
 ::: answer exr:click-times
-(a) Times 0.521, 0.448, 0.385, 0.332, 0.285 and 0.244 s; ratios 0.860, 0.859, 0.862, 0.858 and 0.856. (b) $e = 0.859 \pm 0.001$. (c) 0.45 m. (d) About 3.7 s.
+(a) Times 0.521, 0.448, 0.385, 0.332, 0.285 and \qty{0.244}{s}; ratios 0.860, 0.859, 0.862, 0.858 and 0.856. (b) $e = 0.859 \pm 0.001$. (c) \qty{0.45}{m}. (d) About \qty{3.7}{s}.
 :::
 
 ::: solution exr:click-times
-(a) Subtract neighbouring times: 0.521, 0.448, 0.385, 0.332, 0.285 and 0.244 s. The ratios of neighbouring times are 0.860, 0.859, 0.862, 0.858 and 0.856. (b) Their mean is 0.859 and their standard deviation is 0.0023, so the standard uncertainty of the mean is $0.0023/\sqrt5 = 0.001$: $e = 0.859 \pm 0.001$. (c) By @eq:bounce-intervals the first time is $\tau_1 = 2e\,t_0$, so $t_0 = 0.521/(2 \times 0.859)\,\mathrm{s} = 0.303\,\mathrm{s}$, and $h_0 = \tfrac12 g t_0^2 = 0.45\,\mathrm{m}$. (d) After the first click the ball flies for $\tau_1 + \tau_2 + \dots = \tau_1/(1 - e) = 0.521/0.141\,\mathrm{s} = 3.7\,\mathrm{s}$.
+(a) Subtract neighbouring times: 0.521, 0.448, 0.385, 0.332, 0.285 and \qty{0.244}{s}. The ratios of neighbouring times are 0.860, 0.859, 0.862, 0.858 and 0.856. (b) Their mean is 0.859 and their standard deviation is 0.0023, so the standard uncertainty of the mean is $0.0023/\sqrt5 = 0.001$: $e = 0.859 \pm 0.001$. (c) By @eq:bounce-intervals the first time is $\tau_1 = 2e\,t_0$, so $t_0 = 0.521/(2 \times 0.859)\,\mathrm{s} = \qty{0.303}{s}$, and $h_0 = \tfrac12 g t_0^2 = \qty{0.45}{m}$. (d) After the first click the ball flies for $\tau_1 + \tau_2 + \dots = \tau_1/(1 - e) = 0.521/0.141\,\mathrm{s} = \qty{3.7}{s}$.
 :::
 
 ::: answer exr:reduced-mass-equal
@@ -136,15 +136,15 @@ The same steps with the indices 1 and 2 exchanged give $v_{2\mathrm{f}}$. For th
 :::
 
 ::: solution exr:reduced-mass-equal
-(a) $\mu = m \cdot m/(m + m) = m/2$. (b) Write $\mu = m_1 \times m_2/(m_1 + m_2)$. The second factor is less than 1 because $m_1 > 0$, so $\mu < m_1$. In the same way $\mu = m_2 \times m_1/(m_1 + m_2) < m_2$. (c) $\mu = m_1/(1 + m_1/m_2)$, and $m_1/m_2 \to 0$. For a ball of 0.1 kg and the Earth, $m_1/m_2 \approx 2 \times 10^{-26}$, so $\mu$ equals the mass of the ball to that precision. The Earth hardly moves, and the separation moves like the ball.
+(a) $\mu = m \cdot m/(m + m) = m/2$. (b) Write $\mu = m_1 \times m_2/(m_1 + m_2)$. The second factor is less than 1 because $m_1 > 0$, so $\mu < m_1$. In the same way $\mu = m_2 \times m_1/(m_1 + m_2) < m_2$. (c) $\mu = m_1/(1 + m_1/m_2)$, and $m_1/m_2 \to 0$. For a ball of \qty{0.1}{kg} and the Earth, $m_1/m_2 \approx 2 \times 10^{-26}$, so $\mu$ equals the mass of the ball to that precision. The Earth hardly moves, and the separation moves like the ball.
 :::
 
 ::: answer exr:deuterium-line
-(a) $\mu_\mathrm{H} = 0.999456\,m_e$ and $\mu_\mathrm{D} = 0.999728\,m_e$. (b) At 656.10 nm, 0.18 nm shorter. (c) The two lines are only 0.027 percent apart.
+(a) $\mu_\mathrm{H} = 0.999456\,m_e$ and $\mu_\mathrm{D} = 0.999728\,m_e$. (b) At \qty{656.10}{nm}, \qty{0.18}{nm} shorter. (c) The two lines are only 0.027 percent apart.
 :::
 
 ::: solution exr:deuterium-line
-(a) $\mu/m_e = 1/(1 + m_e/m_\text{nucleus})$. For hydrogen $m_e/m_p = 5.446 \times 10^{-4}$, so $\mu_\mathrm{H} = 0.999456\,m_e$. For deuterium $m_e/m_d = 2.724 \times 10^{-4}$, so $\mu_\mathrm{D} = 0.999728\,m_e$. (b) The energies of deuterium are larger by the factor $\mu_\mathrm{D}/\mu_\mathrm{H} = 1.000272$, so its wavelengths are smaller by the same factor: $656.28\,\mathrm{nm}/1.000272 = 656.10\,\mathrm{nm}$. (c) The shift is 0.18 nm, or 0.027 percent of the wavelength. Deuterium is also rare, about one atom in 6400 in natural hydrogen, so its line is faint and lies close to a bright line. A spectrometer must separate the lines well to show it.
+(a) $\mu/m_e = 1/(1 + m_e/m_\text{nucleus})$. For hydrogen $m_e/m_p = 5.446 \times 10^{-4}$, so $\mu_\mathrm{H} = 0.999456\,m_e$. For deuterium $m_e/m_d = 2.724 \times 10^{-4}$, so $\mu_\mathrm{D} = 0.999728\,m_e$. (b) The energies of deuterium are larger by the factor $\mu_\mathrm{D}/\mu_\mathrm{H} = 1.000272$, so its wavelengths are smaller by the same factor: $656.28\,\mathrm{nm}/1.000272 = \qty{656.10}{nm}$. (c) The shift is \qty{0.18}{nm}, or 0.027 percent of the wavelength. Deuterium is also rare, about one atom in 6400 in natural hydrogen, so its line is faint and lies close to a bright line. A spectrometer must separate the lines well to show it.
 :::
 
 ::: answer exr:puck-wall-angle
@@ -152,15 +152,15 @@ The same steps with the indices 1 and 2 exchanged give $v_{2\mathrm{f}}$. For th
 :::
 
 ::: solution exr:puck-wall-angle
-(a) Along the boards the component $8.0\cos 40^\circ = 6.13$, in $\mathrm{m/s}$, does not change. At a right angle the component $8.0\sin 40^\circ = 5.14$ becomes $0.70 \times 5.14 = 3.60$ away from the boards. The speed is $\sqrt{6.13^2 + 3.60^2} = 7.11$, and the angle with the boards is $\arctan(3.60/6.13) = 30.4^\circ$. (b) Only the component at a right angle changes, by $5.14 + 3.60 = 8.74$, so $J = 0.17 \times 8.74 = 1.49$, in $\mathrm{N\,s}$. (c) $1 - 7.11^2/8.0^2 = 0.21$. Only the component at a right angle loses energy: $(1 - e^2)\sin^2 40^\circ = 0.51 \times 0.413 = 0.21$. A glancing bounce loses less than a head-on one.
+(a) Along the boards the component $8.0\cos 40^\circ = \qty{6.13}{m/s}$, does not change. At a right angle the component $8.0\sin 40^\circ = 5.14$ becomes $0.70 \times 5.14 = 3.60$ away from the boards. The speed is $\sqrt{6.13^2 + 3.60^2} = 7.11$, and the angle with the boards is $\arctan(3.60/6.13) = 30.4^\circ$. (b) Only the component at a right angle changes, by $5.14 + 3.60 = 8.74$, so $J = 0.17 \times 8.74 = \qty{1.49}{N s}$. (c) $1 - 7.11^2/8.0^2 = 0.21$. Only the component at a right angle loses energy: $(1 - e^2)\sin^2 40^\circ = 0.51 \times 0.413 = 0.21$. A glancing bounce loses less than a head-on one.
 :::
 
 ::: answer exr:pucks-90
-(a) $\qty{2.93}{m/s}$ and $\qty{2.07}{m/s}$. (b) No: 20 percent of the kinetic energy is lost. (c) The angle between the two paths is $75^\circ$, not $90^\circ$.
+(a) $\qty{2.93}{m/s}$ and $\qty{2.07}{m/s}$. (b) No: 19.6 percent of the kinetic energy is lost. (c) The angle between the two paths is $75^\circ$, not $90^\circ$.
 :::
 
 ::: solution exr:pucks-90
-(a) The masses cancel in @eq:momentum-2d. Across the first path, $v_1\sin 30^\circ = v_2\sin 45^\circ$, so $v_1 = 1.414\,v_2$. Along it, $v_1\cos 30^\circ + v_2\cos 45^\circ = 4.0$, so $(1.225 + 0.707)\,v_2 = 4.0$, and $v_2 = 2.07$ and $v_1 = 2.93$, in $\mathrm{m/s}$. (b) $(2.93^2 + 2.07^2)/4.0^2 = (8.57 + 4.29)/16 = 0.804$, so 19.6 percent of the kinetic energy is lost. (c) By @der:equal-masses-right-angle an elastic collision of equal masses, one at rest, gives a right angle between the paths. Here the angle is $30^\circ + 45^\circ = 75^\circ$, so the collision cannot be elastic.
+(a) The masses cancel in @eq:momentum-2d. Across the first path, $v_1\sin 30^\circ = v_2\sin 45^\circ$, so $v_1 = 1.414\,v_2$. Along it, $v_1\cos 30^\circ + v_2\cos 45^\circ = 4.0$, so $(1.225 + 0.707)\,v_2 = 4.0$, and $v_2 = \qty{2.07}{m/s}$ and $v_1 = \qty{2.93}{m/s}$. (b) $(2.93^2 + 2.07^2)/4.0^2 = (8.57 + 4.29)/16 = 0.804$, so 19.6 percent of the kinetic energy is lost. (c) By @der:equal-masses-right-angle an elastic collision of equal masses, one at rest, gives a right angle between the paths. Here the angle is $30^\circ + 45^\circ = 75^\circ$, so the collision cannot be elastic.
 :::
 
 ::: answer exr:alpha-on-proton
@@ -176,7 +176,7 @@ The same steps with the indices 1 and 2 exchanged give $v_{2\mathrm{f}}$. For th
 :::
 
 ::: solution exr:ballistic-pendulum-energy
-(a) The block starts its swing at $V = \sqrt{2gh} = \sqrt{2 \times 9.81 \times 0.080} = 1.253$, in $\mathrm{m/s}$. By @eq:ballistic-pendulum, $v = (1.505/0.0050) \times 1.253 = 377$. (b) Before the collision $K = \tfrac12 \times 0.0050 \times 377^2 = 355$, in joules. After it $K = (m + M)gh = 1.505 \times 9.81 \times 0.080 = 1.18$. So $\qty{354}{J}$ is turned into other forms, the fraction $M/(m + M) = 0.997$ by @eq:sticky-energy-ratio. (c) $v = \sqrt{2(m + M)gh/m} = \sqrt{2 \times 1.505 \times 9.81 \times 0.080/0.0050} = 21.7$, in $\mathrm{m/s}$. The student uses energy conservation for the collision, in which nearly all the kinetic energy is lost.
+(a) The block starts its swing at $V = \sqrt{2gh} = \sqrt{2 \times \const{g} \times \qty{0.080}{m}} = \qty{1.253}{m/s}$. By @eq:ballistic-pendulum, $v = (1.505/0.0050) \times 1.253 = 377$. (b) Before the collision $K = \tfrac12 \times 0.0050 \times 377^2 = \qty{355}{J}$. After it $K = (m + M)gh = \qty{1.505}{kg} \times \const{g} \times \qty{0.080}{m} = \qty{1.18}{J}$. So $\qty{354}{J}$ is turned into other forms, the fraction $M/(m + M) = 0.997$ by @eq:sticky-energy-ratio. (c) $v = \sqrt{2(m + M)gh/m} = \sqrt{2 \times \qty{1.505}{kg} \times \const{g} \times \qty{0.080}{m}/\qty{0.0050}{kg}} = \qty{21.7}{m/s}$. The student uses energy conservation for the collision, in which nearly all the kinetic energy is lost.
 :::
 
 ::: answer exr:phone-drop
@@ -184,7 +184,7 @@ The same steps with the indices 1 and 2 exchanged give $v_{2\mathrm{f}}$. For th
 :::
 
 ::: solution exr:phone-drop
-(a) $v = \sqrt{2gh} = \sqrt{2 \times 9.81 \times 1.20} = 4.85$, in $\mathrm{m/s}$. By @eq:e-from-heights the bounce height is $e^2 h = 0.09 \times 1.20 = 0.108$, in metres. (b) $J = m(1 + e)v = 0.20 \times 1.30 \times 4.85 = 1.26$, in $\mathrm{N\,s}$. (c) By @eq:mean-contact-force, $1.26/0.0010 = 1260$ and $1.26/0.0050 = 252$, in newtons. The weight is $0.20 \times 9.81 = 1.96$. (d) The impulse depends only on the change of the velocity, which a case changes little. The case makes the contact last longer, so the mean force, and the stress in the glass, is smaller. A soft case also lowers $e$, so the phone bounces less high.
+(a) $v = \sqrt{2gh} = \sqrt{2 \times \const{g} \times \qty{1.20}{m}} = \qty{4.85}{m/s}$. By @eq:e-from-heights the bounce height is $e^2 h = 0.09 \times 1.20 = \qty{0.108}{m}$. (b) $J = m(1 + e)v = 0.20 \times 1.30 \times 4.85 = \qty{1.26}{N s}$. (c) By @eq:mean-contact-force, $1.26/0.0010 = \qty{1260}{N}$ and $1.26/0.0050 = \qty{252}{N}$. The weight is $\qty{0.20}{kg} \times \const{g} = \qty{1.96}{N}$. (d) The impulse depends only on the change of the velocity, which a case changes little. The case makes the contact last longer, so the mean force, and the stress in the glass, is smaller. A soft case also lowers $e$, so the phone bounces less high.
 :::
 
 ::: answer exr:gravity-assist-head-on
@@ -196,17 +196,17 @@ The same steps with the indices 1 and 2 exchanged give $v_{2\mathrm{f}}$. For th
 :::
 
 ::: answer exr:golf-bounce-prediction
-(a) $\qty{3.84}{m/s}$, almost the speed of the lab value, so the value applies. (b) $0.572 \pm 0.004$, in metres. (c) $\qty{1.31}{m}$. The ball then hits at about $\qty{5.1}{m/s}$, and $e$ is a little smaller at higher speed.
+(a) $\qty{3.84}{m/s}$, almost the speed of the lab value, so the value applies. (b) $\qty{0.572}{m} \pm \qty{0.004}{m}$. (c) $\qty{1.31}{m}$. The ball then hits at about $\qty{5.1}{m/s}$, and $e$ is a little smaller at higher speed.
 :::
 
 ::: solution exr:golf-bounce-prediction
-(a) $v = \sqrt{2 \times 9.81 \times 0.75} = 3.84$, in $\mathrm{m/s}$, within 1 percent of the speed of the lab value. (b) By @eq:e-from-heights, $h_1 = e^2 h_0 = 0.873^2 \times 0.75 = 0.572$, in metres. The uncertainty is $2e\,\sigma_e h_0 = 2 \times 0.873 \times 0.003 \times 0.75 = 0.004$. (c) $h_0 = 1.00/0.873^2 = 1.31$, in metres. The ball then hits at $\sqrt{2 \times 9.81 \times 1.31} = 5.07$, faster than in the lab, and @fig:bounce-lab-record shows that $e$ falls as the speed of impact grows.
+(a) $v = \sqrt{2 \times \const{g} \times \qty{0.75}{m}} = \qty{3.84}{m/s}$, within 1 percent of the speed of the lab value. (b) By @eq:e-from-heights, $h_1 = e^2 h_0 = 0.873^2 \times 0.75 = \qty{0.572}{m}$. The uncertainty is $2e\,\sigma_e h_0 = 2 \times 0.873 \times 0.003 \times 0.75 = 0.004$. (c) $h_0 = 1.00/0.873^2 = \qty{1.31}{m}$. The ball then hits at $\sqrt{2 \times \const{g} \times \qty{1.31}{m}} = \qty{5.07}{m/s}$, faster than in the lab, and @fig:bounce-lab-record shows that $e$ falls as the speed of impact grows.
 :::
 
 ::: answer exr:dart-density
-(a) 2.2 and 4.8, close to the values 2.2 and 4.9 of the full analysis. (b) About $\qty{680}{kg/m^3}$, less than the density of water: not reasonable for rock, even with many empty spaces.
+(a) 2.20 and 4.85, close to the values 2.2 and 4.9 of the full analysis. (b) About $\qty{680}{kg/m^3}$, less than the density of water: not reasonable for rock, even with many empty spaces.
 :::
 
 ::: solution exr:dart-density
-(a) The mass of Dimorphos is proportional to its density, so $\Delta v_0$ is inversely proportional to it, and $\beta = \Delta v/\Delta v_0$ is proportional to it. At $\qty{2400}{kg/m^3}$, $\beta = 2.71/0.769 = 3.53$. At $\qty{1500}{kg/m^3}$, $\beta = 3.53 \times 1500/2400 = 2.20$. At $\qty{3300}{kg/m^3}$, $\beta = 3.53 \times 3300/2400 = 4.85$. (b) $\beta = 1$ at $2400/3.53 = 680$, in $\mathrm{kg/m^3}$. Rock has a density of 2500 to 3500. A pile of loose rocks with half of its volume empty still has more than 1200. So the ejecta certainly added to the push.
+(a) The mass of Dimorphos is proportional to its density, so $\Delta v_0$ is inversely proportional to it, and $\beta = \Delta v/\Delta v_0$ is proportional to it. At $\qty{2400}{kg/m^3}$, $\beta = 2.71/0.769 = 3.53$. At $\qty{1500}{kg/m^3}$, $\beta = 3.53 \times 1500/2400 = 2.20$. At $\qty{3300}{kg/m^3}$, $\beta = 3.53 \times 3300/2400 = 4.85$. (b) $\beta = 1$ at $2400/3.53 = \qty{680}{kg/m^3}$. Rock has a density of 2500 to 3500. A pile of loose rocks with half of its volume empty still has more than 1200. So the ejecta certainly added to the push.
 :::

@@ -13,7 +13,7 @@ reviewed_by: ""
 2. $K = \tfrac12 \times 0{,}50 \times 4{,}0^2\,\mathrm{J} = 4{,}0\,\mathrm{J}$. Với $p = mv$, $K = p^2/(2m) = 2{,}0^2/(2 \times 0{,}50)\,\mathrm{J} = 4{,}0\,\mathrm{J}$.
 3. $20 + 1{,}5 = 21{,}5\,\mathrm{m/s}$.
 4. $1/(1 - 0{,}8) = 5$.
-5. $v = \sqrt{2 \times \const[3]{g_n} \times \qty{1.25}{m}} = \qty{4.95}{m/s}$.
+5. $v = \sqrt{2 \times \const{g} \times \qty{1.25}{m}} = \qty{4.95}{m/s}$.
 :::
 
 ::: answer chk:collisions-1d

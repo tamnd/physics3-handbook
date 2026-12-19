@@ -10,7 +10,7 @@ In the same years Wallis, Wren and Huygens sent their laws to the Royal Society 
 
 ## Uses today
 
-Sports rules set the coefficient of restitution of the ball. The rules of tennis fix the bounce height of a ball dropped from 254 cm (@ex:tennis-ball-e). Golf limits the "spring-like effect" of the face of a club. The makers of other balls, such as squash balls and table tennis balls, test their bounce in the same way.
+Sports rules set the coefficient of restitution of the ball. The rules of tennis fix the bounce height of a ball dropped from \qty{254}{cm} (@ex:tennis-ball-e). Golf limits the "spring-like effect" of the face of a club. The makers of other balls, such as squash balls and table tennis balls, test their bounce in the same way.
 
 Crash engineers use the centre-of-mass frame. The energy that a crash must absorb is $\tfrac12 \mu v_\text{rel}^2$, and the change of velocity of each car, $\Delta v$, is the number that predicts the injuries in it. The tests against a rigid barrier at a fixed speed stand for the head-on collision of two equal cars (@ex:head-on-vs-wall).
 

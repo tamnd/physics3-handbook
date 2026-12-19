@@ -2,7 +2,7 @@
 title: The centre-of-mass frame
 ---
 
-In @ex:elastic-two-carts a cart of 2.0 kg at 3.0 m/s hits a cart of 1.0 kg at rest, and the result is not easy to guess. The collision looks simpler to an observer who moves along with the centre of mass of the two carts. This section uses that observer. It gives a short way to solve each collision on a line. It shows how much kinetic energy a collision can turn into other forms. And it turns the motion of two bodies into the motion of one.
+In @ex:elastic-two-carts a cart of \qty{2.0}{kg} at \qty{3.0}{m/s} hits a cart of \qty{1.0}{kg} at rest, and the result is not easy to guess. The collision looks simpler to an observer who moves along with the centre of mass of the two carts. This section uses that observer. It gives a short way to solve each collision on a line. It shows how much kinetic energy a collision can turn into other forms. And it turns the motion of two bodies into the motion of one.
 
 ## The frame of the centre of mass
 
@@ -16,7 +16,7 @@ $$ m_1\mathbf{v}_1' + m_2\mathbf{v}_2' = \mathbf{0} . $$
 So the two bodies always have equal and opposite momenta in the centre-of-mass frame, before, during and after a collision. @fig:lab-to-cm-frame shows the carts of @ex:elastic-two-carts in both frames.
 
 ::: figure fig:lab-to-cm-frame {fig=m1-07-lab-to-cm-frame width=1 interactive=lab-to-cm-frame}
-The elastic collision of @ex:elastic-two-carts in two frames. Top, in the lab: the cart of 2.0 kg moves at 3.0 m/s toward the cart of 1.0 kg at rest. After the collision they move at 1.0 m/s and 4.0 m/s. The centre of mass moves at 2.0 m/s all the time. Bottom, in the frame of the centre of mass: before the collision the carts move toward it at 1.0 m/s and 2.0 m/s. After it they move away at the same speeds. Their momenta are $\pm 2.0\,\mathrm{kg\,m/s}$.
+The elastic collision of @ex:elastic-two-carts in two frames. Top, in the lab: the cart of \qty{2.0}{kg} moves at \qty{3.0}{m/s} toward the cart of \qty{1.0}{kg} at rest. After the collision they move at \qty{1.0}{m/s} and \qty{4.0}{m/s}. The centre of mass moves at \qty{2.0}{m/s} all the time. Bottom, in the frame of the centre of mass: before the collision the carts move toward it at \qty{1.0}{m/s} and \qty{2.0}{m/s}. After it they move away at the same speeds. Their momenta are $\pm \qty{2.0}{kg m/s}$.
 :::
 
 How large are the momenta? Use the relative velocity $\mathbf{v}_\text{rel} = \mathbf{v}_1 - \mathbf{v}_2$. It is the same in both frames, because the velocity of the frame cancels in the difference.
@@ -35,7 +35,7 @@ The **reduced mass** of two bodies of masses $m_1$ and $m_2$ is
 $$ \mu = \frac{m_1 m_2}{m_1 + m_2} , \qquad \text{or} \qquad \frac{1}{\mu} = \frac{1}{m_1} + \frac{1}{m_2} . $$ {#eq:reduced-mass}
 :::
 
-The reduced mass is smaller than each of the two masses. For two equal masses $m$ it is $m/2$. When one mass is much larger, $\mu$ is close to the smaller mass. For a ball of 0.1 kg and the Earth, $\mu$ is the mass of the ball to 2 parts in $10^{26}$. In the centre-of-mass frame each body has the momentum $\mu v_\text{rel}$ in size.
+The reduced mass is smaller than each of the two masses. For two equal masses $m$ it is $m/2$. When one mass is much larger, $\mu$ is close to the smaller mass. For a ball of \qty{0.1}{kg} and the Earth, $\mu$ is the mass of the ball to 2 parts in $10^{26}$. In the centre-of-mass frame each body has the momentum $\mu v_\text{rel}$ in size.
 
 ## The kinetic energy in two parts
 
@@ -48,7 +48,7 @@ With @eq:k-cm-rel, the kinetic energy of the two bodies in the lab is
 $$ K = \tfrac12 M v_\mathrm{cm}^2 + \tfrac12 \mu v_\text{rel}^2 . $$ {#eq:k-cm-mu}
 :::
 
-For the carts of @ex:elastic-two-carts, $\mu = 2.0 \times 1.0/3.0\,\mathrm{kg} = 0.667\,\mathrm{kg}$ and $v_\text{rel} = 3.0\,\mathrm{m/s}$. So $K_\text{rel} = \tfrac12 \times 0.667 \times 3.0^2\,\mathrm{J} = 3.0\,\mathrm{J}$, and $K_\mathrm{cm} = \tfrac12 \times 3.0 \times 2.0^2\,\mathrm{J} = 6.0\,\mathrm{J}$. The sum is the 9.0 J of the example.
+For the carts of @ex:elastic-two-carts, $\mu = 2.0 \times 1.0/3.0\,\mathrm{kg} = \qty{0.667}{kg}$ and $v_\text{rel} = \qty{3.0}{m/s}$. So $K_\text{rel} = \tfrac12 \times 0.667 \times 3.0^2\,\mathrm{J} = \qty{3.0}{J}$, and $K_\mathrm{cm} = \tfrac12 \times 3.0 \times 2.0^2\,\mathrm{J} = \qty{6.0}{J}$. The sum is the \qty{9.0}{J} of the example.
 
 ## Collisions seen from the centre of mass
 
@@ -64,15 +64,15 @@ The same collision on a line, seen from the centre of mass, for three values of 
 
 The elastic case gives a quick way to solve @eq:elastic-1d. Go to the centre-of-mass frame, reverse each velocity, and go back. With $v_1' = v_{1\mathrm{i}} - v_\mathrm{cm}$,
 $$ v_{1\mathrm{f}} = v_\mathrm{cm} - (v_{1\mathrm{i}} - v_\mathrm{cm}) = 2v_\mathrm{cm} - v_{1\mathrm{i}} , \qquad v_{2\mathrm{f}} = 2v_\mathrm{cm} - v_{2\mathrm{i}} . $$ {#eq:elastic-cm}
-For the carts of @ex:elastic-two-carts, $v_\mathrm{cm} = 2.0\,\mathrm{m/s}$, so $v_{1\mathrm{f}} = (4.0 - 3.0)\,\mathrm{m/s} = 1.0\,\mathrm{m/s}$ and $v_{2\mathrm{f}} = (4.0 - 0)\,\mathrm{m/s} = 4.0\,\mathrm{m/s}$, as before.
+For the carts of @ex:elastic-two-carts, $v_\mathrm{cm} = \qty{2.0}{m/s}$, so $v_{1\mathrm{f}} = (4.0 - 3.0)\,\mathrm{m/s} = \qty{1.0}{m/s}$ and $v_{2\mathrm{f}} = (4.0 - 0)\,\mathrm{m/s} = \qty{4.0}{m/s}$, as before.
 
 With the coefficient of restitution, $v_\text{rel}$ becomes $e$ times as large in size, and $K_\text{rel}$ becomes $e^2$ times as large. The collision turns the kinetic energy
 $$ \Delta K_\text{lost} = (1 - e^2)\,\tfrac12 \mu v_\text{rel}^2 $$ {#eq:energy-loss-e}
-into other forms. For the carts of @fig:collision-1d-cases with $e = 0.5$: $\mu = 0.50\,\mathrm{kg}$ and $v_\text{rel} = 2.0\,\mathrm{m/s}$, so $\Delta K_\text{lost} = 0.75 \times \tfrac12 \times 0.50 \times 2.0^2\,\mathrm{J} = 0.75\,\mathrm{J}$. This agrees with the 2.0 J and 1.25 J of @sec:restitution.
+into other forms. For the carts of @fig:collision-1d-cases with $e = 0.5$: $\mu = \qty{0.50}{kg}$ and $v_\text{rel} = \qty{2.0}{m/s}$, so $\Delta K_\text{lost} = 0.75 \times \tfrac12 \times 0.50 \times 2.0^2\,\mathrm{J} = \qty{0.75}{J}$. This agrees with the \qty{2.0}{J} and \qty{1.25}{J} of @sec:restitution.
 
 ## The energy that a collision can use
 
-The largest loss is at $e = 0$, the sticky collision: it turns all of $K_\text{rel}$ into other forms. The part $K_\mathrm{cm}$ must stay as kinetic energy, because the momentum must stay. So $K_\text{rel} = \tfrac12 \mu v_\text{rel}^2$ is the energy that is available to a collision: to bend metal, to break a bond or to make new particles. For the cars of @ex:sticky-cars, $\mu = 1200 \times 1500/2700\,\mathrm{kg} = 667\,\mathrm{kg}$ and $v_\text{rel} = 15.0\,\mathrm{m/s}$, so $K_\text{rel} = \tfrac12 \times 667 \times 15.0^2\,\mathrm{J} = 75.0\,\mathrm{kJ}$. This is the 75.0 kJ of the example, without the step through $v_\mathrm{f}$.
+The largest loss is at $e = 0$, the sticky collision: it turns all of $K_\text{rel}$ into other forms. The part $K_\mathrm{cm}$ must stay as kinetic energy, because the momentum must stay. So $K_\text{rel} = \tfrac12 \mu v_\text{rel}^2$ is the energy that is available to a collision: to bend metal, to break a bond or to make new particles. For the cars of @ex:sticky-cars, $\mu = 1200 \times 1500/2700\,\mathrm{kg} = \qty{667}{kg}$ and $v_\text{rel} = \qty{15.0}{m/s}$, so $K_\text{rel} = \tfrac12 \times 667 \times 15.0^2\,\mathrm{J} = \qty{75.0}{kJ}$. This is the \qty{75.0}{kJ} of the example, without the step through $v_\mathrm{f}$.
 
 When body 2 is at rest, $v_\text{rel} = v_{1\mathrm{i}}$, and the available fraction of the kinetic energy is
 $$ \frac{K_\text{rel}}{K} = \frac{\mu}{m_1} = \frac{m_2}{m_1 + m_2} , $$
@@ -83,19 +83,19 @@ Body 1 hits body 2 at rest. Its kinetic energy is split into $K_\mathrm{cm}$, wh
 :::
 
 ::: example ex:head-on-vs-wall (Head on or into a wall?)
-Two equal cars, each of mass $m$, drive toward each other at 50 km/h, collide head on and stop. Is this like one car that hits a rigid wall at 50 km/h, or at 100 km/h?
+Two equal cars, each of mass $m$, drive toward each other at \qty{50}{km/h}, collide head on and stop. Is this like one car that hits a rigid wall at \qty{50}{km/h}, or at \qty{100}{km/h}?
 
-*Estimate.* The relative speed is 100 km/h, and that sounds bad. But each car has only its own kinetic energy to lose.
+*Estimate.* The relative speed is \qty{100}{km/h}, and that sounds bad. But each car has only its own kinetic energy to lose.
 
-*Solution.* The total momentum is zero, so the lab is the centre-of-mass frame, and after the collision both cars are at rest. With $\mu = m/2$ and $v_\text{rel} = 2v$, where $v = 50\,\mathrm{km/h}$, the collision turns
+*Solution.* The total momentum is zero, so the lab is the centre-of-mass frame, and after the collision both cars are at rest. With $\mu = m/2$ and $v_\text{rel} = 2v$, where $v = \qty{50}{km/h}$, the collision turns
 $$ K_\text{rel} = \tfrac12 \cdot \frac{m}{2} \cdot (2v)^2 = 2 \times \tfrac12 m v^2 $$
-into other forms. That is the kinetic energy of each car at 50 km/h, twice. Each car stops from 50 km/h in a short distance, as it does at a rigid wall. So the head-on collision is like a hit on a rigid wall at 50 km/h, for each car.
+into other forms. That is the kinetic energy of each car at \qty{50}{km/h}, twice. Each car stops from \qty{50}{km/h} in a short distance, as it does at a rigid wall. So the head-on collision is like a hit on a rigid wall at \qty{50}{km/h}, for each car.
 
-*Check.* A car that hits a wall at 100 km/h has $\tfrac12 m (2v)^2 = 4 \times \tfrac12 m v^2$ to lose, four times as much. Crash tests of cars against a rigid barrier at 50 km/h model the head-on collision of two equal cars at 50 km/h each. @fig:head-on-vs-wall shows the three cases.
+*Check.* A car that hits a wall at \qty{100}{km/h} has $\tfrac12 m (2v)^2 = 4 \times \tfrac12 m v^2$ to lose, four times as much. Crash tests of cars against a rigid barrier at \qty{50}{km/h} model the head-on collision of two equal cars at \qty{50}{km/h} each. @fig:head-on-vs-wall shows the three cases.
 :::
 
 ::: figure fig:head-on-vs-wall {fig=m1-07-head-on-vs-wall width=1}
-(a) Two equal cars at 50 km/h each collide head on and stop. (b) One car hits a rigid wall at 50 km/h. (c) One car hits a rigid wall at 100 km/h. The bars give the kinetic energy that each car must lose, in units of $\tfrac12 mv^2$ at 50 km/h: 1, 1 and 4. A wall that does not move acts like the mirror image of the car.
+(a) Two equal cars at \qty{50}{km/h} each collide head on and stop. (b) One car hits a rigid wall at \qty{50}{km/h}. (c) One car hits a rigid wall at \qty{100}{km/h}. The bars give the kinetic energy that each car must lose, in units of $\tfrac12 mv^2$ at \qty{50}{km/h}: 1, 1 and 4. A wall that does not move acts like the mirror image of the car.
 :::
 
 The wall in @fig:head-on-vs-wall is a mirror. In the head-on collision of two equal cars, the middle plane between them does not move, by symmetry, and no part of either car crosses it. So each car meets something like a rigid wall at the middle plane. This argument is only as good as the symmetry: when the cars have different masses or different stiffness, the lighter or softer car takes more of the damage.
@@ -118,7 +118,7 @@ The separation moves like one body of mass $\mu$ under the force $\mathbf{F}$ of
 (a) Two bodies of masses $m_1$ and $m_2$ pull on each other with equal and opposite forces, and move about their centre of mass. (b) The same motion as one body of mass $\mu$ that moves about a fixed centre, at the separation $\mathbf{r} = \mathbf{r}_1 - \mathbf{r}_2$. The paths of the two bodies in (a) are copies of the path in (b), made smaller by the factors $m_2/M$ and $m_1/M$.
 :::
 
-For the two argon atoms of @ex:lennard-jones-frequency, both of mass $m = 6.63 \times 10^{-26}\,\mathrm{kg}$, the reduced mass is $m/2 = 3.32 \times 10^{-26}\,\mathrm{kg}$. That is the mass that Chapter 6 used for the vibration of the pair. The spring of the bond acts on the separation of the atoms, and the separation moves like a body of mass $m/2$ on that spring.
+For the two argon atoms of @ex:lennard-jones-frequency, both of mass $m = \qty{6.63e-26}{kg}$, the reduced mass is $m/2 = \qty{3.32e-26}{kg}$. That is the mass that Chapter 6 used for the vibration of the pair. The spring of the bond acts on the separation of the atoms, and the separation moves like a body of mass $m/2$ on that spring.
 
 ::: example ex:earth-moon-reduced-mass (The Earth and the Moon as one body)
 The mass of the Moon is $m_M/M_E = 0.0123000371$ of the mass of the Earth [@pitjeva2009], and their mean distance is $r = \qty{384400}{km}$ [@williams2024], as in @ex:earth-moon-cm. With $GM_E = \const{GM_E}$ and $G = \const[4]{G}$, the mass of the Earth is $M_E = \qty{5.972e24}{kg}$. Find the reduced mass of the pair. What period of the Moon around the Earth follows from @eq:two-body, for a circular orbit?
@@ -130,12 +130,12 @@ $$ \mu = \frac{m_M}{1 + m_M/M_E} = \qty{7.256e22}{kg} , $$
 1.2 percent less than $m_M$. Gravity gives $\mathbf{F} = -G M_E m_M\,\mathbf{r}/r^3$, and @eq:two-body divided by $\mu$ gives $\ddot{\mathbf{r}} = -G(M_E + m_M)\,\mathbf{r}/r^3$. On a circle of radius $r$ the acceleration is $4\pi^2 r/T^2$ toward the centre (Chapter 3), so
 $$ T = 2\pi\sqrt{\frac{r^3}{G M_E (1 + m_M/M_E)}} = \qty{2.357e6}{s} . $$
 
-*Check.* The result is 27.28 d. The measured period of the Moon relative to the stars is 27.32 d. A model that keeps the Earth fixed, with only $GM_E$, gives 27.45 d. The motion of the Earth about the centre of mass brings the model to within 0.15 percent of the measurement. The pull of the Sun accounts for most of the rest. Chapter 12 uses the same step for the planets.
+*Check.* The result is \qty{27.28}{d}. The measured period of the Moon relative to the stars is \qty{27.32}{d}. A model that keeps the Earth fixed, with only $GM_E$, gives \qty{27.45}{d}. The motion of the Earth about the centre of mass brings the model to within 0.15 percent of the measurement. The pull of the Sun accounts for most of the rest. Chapter 12 uses the same step for the planets.
 :::
 
 ::: check chk:centre-of-mass-frame
-1. A ball of 3.0 kg at 2.0 m/s moves toward a ball of 1.0 kg at rest. Find $v_\mathrm{cm}$ and the velocities of both balls in the centre-of-mass frame.
+1. A ball of \qty{3.0}{kg} at \qty{2.0}{m/s} moves toward a ball of \qty{1.0}{kg} at rest. Find $v_\mathrm{cm}$ and the velocities of both balls in the centre-of-mass frame.
 2. Find the reduced mass of a proton and an electron. Their masses are $\const[4]{m_p}$ and $\const[4]{m_e}$.
-3. Two balls of 2.0 kg move toward each other, each at 3.0 m/s, and collide with $e = 0.60$. How much kinetic energy does the collision turn into other forms?
-4. Use @eq:elastic-cm for an elastic collision of a ball of 1.0 kg at 4.0 m/s with a ball of 3.0 kg at rest.
+3. Two balls of \qty{2.0}{kg} move toward each other, each at \qty{3.0}{m/s}, and collide with $e = 0.60$. How much kinetic energy does the collision turn into other forms?
+4. Use @eq:elastic-cm for an elastic collision of a ball of \qty{1.0}{kg} at \qty{4.0}{m/s} with a ball of \qty{3.0}{kg} at rest.
 :::

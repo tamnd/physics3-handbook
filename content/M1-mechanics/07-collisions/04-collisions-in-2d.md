@@ -71,7 +71,7 @@ An alpha particle, of mass $m_\alpha = \qty{6.645e-27}{kg}$, hits an electron at
 
 *Solution.* By @eq:max-scattering-angle, with $m_e = \const[4]{m_e}$,
 $$ \sin\theta_\text{max} = \frac{m_e}{m_\alpha} = 1.371 \times 10^{-4} , $$
-so $\theta_\text{max} = 1.371 \times 10^{-4}\ \mathrm{rad}$, or $0.0079^\circ$.
+so $\theta_\text{max} = \qty{1.371e-4}{rad}$, or $0.0079^\circ$.
 
 *Check.* A bowling ball that hits a ping pong ball does not turn either. In 1909 Geiger and Marsden sent alpha particles through a thin gold foil, and a few of them came back. Electrons cannot turn an alpha particle by more than $0.008^\circ$, so something in the atom is much heavier than an alpha particle. Rutherford found it in 1911: the small, heavy nucleus.
 :::
@@ -85,8 +85,10 @@ The **impact parameter** $b$ of a collision is the distance between the line alo
 :::
 
 Let the discs have the radii $R_1$ and $R_2$, and let $d = R_1 + R_2$. They touch only if $b < d$. At the moment of contact their centres are the distance $d$ apart, and the line through the centres makes the angle $\alpha$ with the velocity of body 1, where
+<!-- phb:allow U003 d is the distance between the centres, not a differential -->
 $$ \sin\alpha = \frac{b}{d} , $$ {#eq:contact-angle}
 as @fig:impact-parameter-discs shows. Smooth discs push each other only along the line of the centres. In the centre-of-mass frame the component of each velocity along that line reverses, and the component across it stays the same, as for a ball that bounces off a wall. Each velocity is reflected in the plane of contact. The angle between the incoming velocity and the line of centres is $\alpha$, so the velocity turns by $180^\circ - 2\alpha$:
+<!-- phb:allow U003 d is the distance between the centres, not a differential -->
 $$ \theta' = 180^\circ - 2\alpha , \qquad \cos\frac{\theta'}{2} = \frac{b}{d} . $$ {#eq:hard-disc-angle}
 A head-on hit, $b = 0$, gives $\theta' = 180^\circ$: the bodies come straight back in the centre-of-mass frame. A grazing hit, $b \to d$, gives $\theta' \to 0$. Body 2 is pushed along the line of the centres, so it leaves the lab at the angle $\alpha$ to the first direction. This agrees with $\theta_2 = (180^\circ - \theta')/2$.
 
@@ -117,7 +119,7 @@ A gas is a crowd of molecules that collide all the time. A model of hard discs t
 
 @fig:collide-snapshot shows 30 discs in a box whose edges wrap around: a disc that leaves at the right comes back at the left. So no wall pushes on the discs, and no external force acts. @fig:collide-conservation shows the total momentum and the total kinetic energy against time, computed one collision at a time.
 
-::: figure fig:collide-snapshot {fig=m1-07-collide-snapshot width=1}
+::: figure fig:collide-snapshot {fig=m1-07-collide-snapshot width=1 interactive=collide-snapshot}
 Thirty equal hard discs in a square box whose edges wrap around, with their velocities as arrows, at the start (a) and after 200 collisions (b). At the start all discs have the same speed in random directions. After many collisions some discs are fast and others are slow.
 :::
 

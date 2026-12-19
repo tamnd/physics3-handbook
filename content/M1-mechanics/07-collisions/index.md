@@ -3,7 +3,7 @@ title: Collisions
 ---
 
 ::: figure fig:opening-bounce-sound {fig=m1-07-opening-bounce-sound width=1}
-(a) The sound of a ball that bounces on a hard floor, as a phone records it. Each bounce makes a click. The clicks come closer and closer together and stop after about 4 s. (b) The time between one click and the next, against the number of the bounce. Each time is the same fraction, 0.85, of the time before it, so the points fall on a geometric series. The record is computed from a model of a ball with $e = 0.85$ dropped from 0.50 m; the lab of this chapter gives you a record of your own.
+(a) The sound of a ball that bounces on a hard floor, as a phone records it. Each bounce makes a click. The clicks come closer and closer together and stop after about \qty{4}{s}. (b) The time between one click and the next, against the number of the bounce. Each time is the same fraction, 0.85, of the time before it, so the points fall on a geometric series. The record is computed from a model of a ball with $e = 0.85$ dropped from \qty{0.50}{m}; the lab of this chapter gives you a record of your own.
 :::
 
 Drop a ball on a hard floor and listen. The ball bounces with a click, rises, falls and clicks again. Each bounce is lower than the one before, and the clicks come faster and faster, like a drum roll that speeds up. After a few seconds the ball lies still. A phone with the app phyphox records the clicks and gives the time of each one, as in @fig:opening-bounce-sound.
@@ -27,11 +27,11 @@ After this chapter you can:
 This chapter uses the momentum of Chapter 5, the kinetic energy of Chapter 6, the change of frame of Chapter 2 and the geometric series of Math 3.0. Try the questions. If an answer is wrong, read again the place named after the question.
 
 ::: check chk:collisions-ready
-1. A ball of 0.50 kg moves at 4.0 m/s to the right, and a ball of 1.5 kg moves at 1.0 m/s to the left. What is their total momentum? (Chapter 5, @sec:conservation-of-momentum)
+1. A ball of \qty{0.50}{kg} moves at \qty{4.0}{m/s} to the right, and a ball of \qty{1.5}{kg} moves at \qty{1.0}{m/s} to the left. What is their total momentum? (Chapter 5, @sec:conservation-of-momentum)
 2. What is the kinetic energy of the first ball? Write it with the momentum $p$ in place of the speed. (Chapter 6, @sec:kinetic-energy)
-3. A train moves at 20 m/s. A passenger walks toward the front of the train at 1.5 m/s relative to the train. How fast does the passenger move relative to the ground? (Chapter 2, relative motion)
+3. A train moves at \qty{20}{m/s}. A passenger walks toward the front of the train at \qty{1.5}{m/s} relative to the train. How fast does the passenger move relative to the ground? (Chapter 2, relative motion)
 4. Find the sum $1 + 0.8 + 0.8^2 + 0.8^3 + \dots$ (math3:N1, Chapter 4, the geometric series)
-5. A ball falls from rest through 1.25 m. How fast does it hit the floor? Take $g = \const[3]{g_n}$. (Chapter 1, free fall, or Chapter 6, @sec:conservation-of-energy)
+5. A ball falls from rest through \qty{1.25}{m}. How fast does it hit the floor? Take $g = \const{g}$. (Chapter 1, free fall, or Chapter 6, @sec:conservation-of-energy)
 :::
 
 ## Predict
