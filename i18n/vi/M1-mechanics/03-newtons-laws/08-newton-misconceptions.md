@@ -1,7 +1,7 @@
 ---
 title: Quan niệm sai
 source: content/M1-mechanics/03-newtons-laws/08-newton-misconceptions.md
-source_hash: "0c462369"
+source_hash: "1198a8fb"
 translator: agent:m1ch03
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ Trước khi học vật lí, phần lớn học sinh và sinh viên có những
 ::: misconception mis:motion-needs-force (Chuyển động cần có lực)
 *Quan niệm.* Một vật chỉ chuyển động khi có lực đẩy nó theo hướng chuyển động. Sau một cú đẩy, vật mang theo một "lực của cú đẩy", lực này cạn dần, rồi vật dừng lại.
 
-*Vật lí.* Sau cú đẩy, không có vật nào đẩy về phía trước nữa. Một thùng hàng trượt trên sàn chịu ba lực: trọng lượng, phản lực pháp tuyến và lực ma sát của sàn, hướng về phía sau. Hợp lực hướng về phía sau, nên thùng chậm dần, như @fig:misconception-motion-needs-force cho thấy. Ma sát càng nhỏ, thùng trượt càng xa, và nếu không có ma sát thì nó không dừng, đúng như @law:newton-first. Lực làm thay đổi vận tốc, chứ không duy trì vận tốc. Phép thử: trên đệm khí, một tàu lượn giữ nguyên tốc độ sau cú đẩy, như ở @fig:air-track-coast.
+*Vật lí.* Sau cú đẩy, không có vật nào đẩy về phía trước nữa. Một thùng hàng trượt trên sàn chịu ba lực: trọng lượng, phản lực pháp tuyến và lực ma sát của sàn, hướng về phía sau. Hợp lực hướng về phía sau, nên thùng chậm dần, như @fig:misconception-motion-needs-force cho thấy. Ma sát càng nhỏ, thùng trượt càng xa, và nếu không có ma sát thì nó không dừng, đúng như @law:newton-first. Lực làm thay đổi vận tốc, chứ không duy trì vận tốc. Phép thử: trên đệm khí, một tàu lượn giữ nguyên tốc độ sau cú đẩy, như ở @fig:air-track-coast. @sec:first-law phát biểu định luật này.
 :::
 
 ::: figure fig:misconception-motion-needs-force {fig=m1-03-misconception-motion-needs-force width=1}
@@ -27,7 +27,7 @@ Trước khi học vật lí, phần lớn học sinh và sinh viên có những
 ::: misconception mis:truck-pushes-harder (Vật lớn hơn đẩy mạnh hơn)
 *Quan niệm.* Khi một xe tải đâm vào một ô tô, xe tải đẩy ô tô mạnh hơn ô tô đẩy xe tải.
 
-*Vật lí.* Hai lực đó là một cặp lực tương tác. Theo @law:newton-third, chúng bằng nhau và ngược chiều tại mỗi thời điểm, như ở @fig:fci-items (a). Tác dụng khác nhau vì khối lượng khác nhau: cùng một lực cho ô tô một gia tốc lớn hơn nhiều. Chương 5 theo dõi va chạm này theo thời gian. Phép thử: gắn một cảm biến lực lên mỗi xe trong hai xe có khối lượng khác nhau, rồi cho chúng va chạm. Hai bản ghi là ảnh qua gương của nhau.
+*Vật lí.* Hai lực đó là một cặp lực tương tác. Theo @law:newton-third, chúng bằng nhau và ngược chiều tại mỗi thời điểm, như ở @fig:fci-items (a). Tác dụng khác nhau vì khối lượng khác nhau: cùng một lực cho ô tô một gia tốc lớn hơn nhiều. Chương 5 theo dõi va chạm này theo thời gian. Phép thử: gắn một cảm biến lực lên mỗi xe trong hai xe có khối lượng khác nhau, rồi cho chúng va chạm. Hai bản ghi là ảnh qua gương của nhau. @sec:third-law phát biểu định luật này.
 :::
 
 ::: misconception mis:pair-cancels (Hai lực của một cặp triệt tiêu nhau)
