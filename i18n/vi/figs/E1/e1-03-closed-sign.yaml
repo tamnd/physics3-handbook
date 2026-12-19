@@ -1,0 +1,4 @@
+# The labels of figs/E1/e1-03-closed-sign.py in Vietnamese.
+'leaves: flux > 0': 'đi ra: thông lượng > 0'
+'enters: flux < 0': 'đi vào: thông lượng < 0'
+'The cross-section of a closed surface in a uniform field that points to the right. Arrows of the outward normal stand on the curve. On the right side the field leaves and the flux is positive; on the left side it enters and the flux is negative. Each field line enters once and leaves once, so the total flux is zero.': 'Mặt cắt của một mặt kín trong điện trường đều hướng sang phải. Các mũi tên pháp tuyến hướng ra đặt trên đường cong. Ở phía phải điện trường đi ra và thông lượng dương; ở phía trái nó đi vào và thông lượng âm. Mỗi đường sức vào một lần và ra một lần, nên thông lượng toàn phần bằng không.'

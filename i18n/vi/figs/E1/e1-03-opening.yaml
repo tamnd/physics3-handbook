@@ -1,0 +1,5 @@
+# The labels of figs/E1/e1-03-opening.py in Vietnamese.
+'surface': 'bề mặt'
+'(a)~the charged sphere': '(a)~mặt cầu tích điện'
+'(b)~the field on a line from the centre': '(b)~điện trường trên một đường thẳng từ tâm'
+'(a) A sphere covered with many small positive charges, and a point P at distance r from its centre. (b) A graph of the field against r over R from 0 to 3. Dots computed from the 2000 charges are zero inside the sphere. Outside, they lie on the curve of a single point charge at the centre, which falls as one over r squared.': '(a) Một mặt cầu phủ nhiều điện tích dương nhỏ, và một điểm P cách tâm một khoảng r. (b) Đồ thị điện trường theo r chia R từ 0 đến 3. Các chấm tính từ 2000 điện tích bằng không bên trong mặt cầu. Bên ngoài, chúng nằm trên đường của một điện tích điểm duy nhất đặt ở tâm, giảm theo một trên r bình phương.'

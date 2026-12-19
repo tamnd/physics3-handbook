@@ -515,3 +515,23 @@
   dim: M L^-2
   unit: kg/m^2
   home: E1/02-electric-field
+- symbol: \Phi_E
+  name: electric flux
+  dim: M L^3 T^-3 I^-1
+  unit: N m^2/C
+  home: E1/03-gauss-law
+- symbol: \Omega
+  name: solid angle
+  dim: 1
+  unit: sr
+  home: E1/03-gauss-law
+- symbol: a
+  name: side of a cube; inner radius; radius of a disc
+  dim: L
+  unit: m
+  home: E1/03-gauss-law
+- symbol: b
+  name: outer radius of a shell or a tube
+  dim: L
+  unit: m
+  home: E1/03-gauss-law

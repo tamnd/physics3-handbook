@@ -1,0 +1,7 @@
+title: Gauss's law
+budget: 32
+concepts: [electric-flux, solid-angle, gauss-law, gaussian-surface]
+figures: [e1-03-opening, e1-03-predict, e1-03-water-loop, e1-03-area-vector, e1-03-closed-sign, e1-03-cube-uniform, e1-03-hemisphere, e1-03-sphere-flux, e1-03-solid-angle, e1-03-charge-outside, e1-03-lines-count, e1-03-cube-charge, e1-03-shell-test, e1-03-symmetry, e1-03-gauss-surfaces, e1-03-ball-enclosed, e1-03-ball-field, e1-03-earth-g, e1-03-coax, e1-03-plane-disc, e1-03-ball-slab, e1-03-carnegie, e1-03-symmetry-fails, e1-03-exr-edge-charge, e1-03-exr-thick-shell, e1-03-exr-two-sheets, e1-03-exr-linear-field, e1-03-exr-disc-cone]
+sims: []
+data: [carnegie-curve]
+sources: [dziewonski1981, feynman1964, griffiths2017, harrison2013, purcell2013, williams1971]

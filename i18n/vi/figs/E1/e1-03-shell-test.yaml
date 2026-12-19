@@ -1,0 +1,3 @@
+# The labels of figs/E1/e1-03-shell-test.py in Vietnamese.
+'shell': 'vỏ cầu'
+'A graph of the field inside a charged shell against the position along a diameter, from minus 0.9 to 0.9 of the radius. For an exact inverse square law the field is zero everywhere. For an exponent a little above 2 the field inside points toward the centre, and for an exponent a little below 2 it points away from the centre; both grow toward the shell.': 'Đồ thị điện trường bên trong một vỏ cầu tích điện theo vị trí dọc một đường kính, từ âm 0,9 đến 0,9 lần bán kính. Với định luật nghịch đảo bình phương chính xác, điện trường bằng không ở mọi nơi. Với số mũ lớn hơn 2 một chút, điện trường bên trong hướng vào tâm, và với số mũ nhỏ hơn 2 một chút, nó hướng ra xa tâm; cả hai tăng dần về phía vỏ.'

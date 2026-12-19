@@ -50,3 +50,25 @@ symbols:
   - latex: '\epsilon'
     meaning: the change of the exponent in 1/r^(2+epsilon)
     volume: E1
+  # E1 Electricity and Magnetism, chapter 3
+  - latex: '\hat{\mathbf{n}}'
+    macro: '\hat{\mathbf{n}}'
+    meaning: the unit normal of a surface, outward on a closed surface
+    volume: E1
+  - latex: '\Phi_E'
+    macro: '\Phi_E'
+    meaning: the electric flux
+    concept: electric-flux
+    volume: E1
+  - latex: '\mathrm{d}A'
+    macro: '\mathrm{d}A'
+    meaning: a small patch of a surface, or its area
+    volume: E1
+  - latex: '\Omega'
+    meaning: the solid angle
+    concept: solid-angle
+    volume: E1
+  - latex: 'q_\text{enc}'
+    macro: 'q_\text{enc}'
+    meaning: the charge enclosed by a closed surface
+    volume: E1
