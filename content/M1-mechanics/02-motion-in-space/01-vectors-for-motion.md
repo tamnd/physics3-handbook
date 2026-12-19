@@ -31,15 +31,15 @@ $$ \Delta\mathbf{r} = \mathbf{r}_2 - \mathbf{r}_1 = \Delta x\,\hat{\mathbf{x}} +
 As in Chapter 1, $\Delta$ always means the final value minus the initial value. The displacement is the arrow from the start to the end. It does not depend on the origin: move $O$, and $\mathbf{r}_1$ and $\mathbf{r}_2$ both change by the same arrow, which cancels in the difference. A trip in several legs has a displacement that is the sum of the displacements of the legs. Draw the legs head to tail, and the sum goes from the tail of the first to the head of the last. The distance travelled $s$ is the length of the path. It is never less than $\lvert\Delta\mathbf{r}\rvert$, and it is equal only for a straight path that does not turn back.
 
 ::: example ex:drone-displacement (The displacement of a drone)
-A drone takes off from a point in a field. It flies 30 m east, then 40 m north, then climbs 12 m. Find its displacement, its size and the distance travelled.
+A drone takes off from a point in a field. It flies $\qty{30}{m}$ east, then $\qty{40}{m}$ north, then climbs $\qty{12}{m}$. Find its displacement, its size and the distance travelled.
 
-Take $x$ east, $y$ north and $z$ up, with the origin at the take-off point. The three legs are $30\,\hat{\mathbf{x}}$ m, $40\,\hat{\mathbf{y}}$ m and $12\,\hat{\mathbf{z}}$ m, and their sum is $\Delta\mathbf{r} = (30\,\hat{\mathbf{x}} + 40\,\hat{\mathbf{y}} + 12\,\hat{\mathbf{z}})$ m. Its size is $\lvert\Delta\mathbf{r}\rvert = \sqrt{30^2 + 40^2 + 12^2}$ m $= \sqrt{2644}$ m $= 51.4$ m.
+Take $x$ east, $y$ north and $z$ up, with the origin at the take-off point. The three legs are $\qty{30}{m}\,\hat{\mathbf{x}}$, $\qty{40}{m}\,\hat{\mathbf{y}}$ and $\qty{12}{m}\,\hat{\mathbf{z}}$, and their sum is $\Delta\mathbf{r} = (30\,\hat{\mathbf{x}} + 40\,\hat{\mathbf{y}} + 12\,\hat{\mathbf{z}})\ \mathrm{m}$. Its size is $\lvert\Delta\mathbf{r}\rvert = \sqrt{30^2 + 40^2 + 12^2}\ \mathrm{m} = \sqrt{2644}\ \mathrm{m} = \qty{51.4}{m}$.
 
-The distance travelled is $s = 30 + 40 + 12 = 82$ m. A flight straight to the end point covers only 51.4 m. @fig:displacement-sum shows the three legs and their sum.
+The distance travelled is $s = (30 + 40 + 12)\ \mathrm{m} = \qty{82}{m}$. A flight straight to the end point covers only $\qty{51.4}{m}$. @fig:displacement-sum shows the three legs and their sum.
 :::
 
 ::: figure fig:displacement-sum {fig=m1-02-displacement-sum width=0.6}
-The three legs of the flight of the drone, head to tail, and their sum $\Delta\mathbf{r}$. The sum is shorter than the path: 51.4 m against 82 m.
+The three legs of the flight of the drone, head to tail, and their sum $\Delta\mathbf{r}$. The sum is shorter than the path: $\qty{51.4}{m}$ against $\qty{82}{m}$.
 :::
 
 ## A vector does not depend on the axes
@@ -51,21 +51,21 @@ $$ x' = x\cos\varphi + y\sin\varphi, \qquad y' = -x\sin\varphi + y\cos\varphi. $
 A short computation gives $x'^2 + y'^2 = x^2 + y^2$, because $\cos^2\varphi + \sin^2\varphi = 1$. The length of the arrow does not change, and neither does the angle between two arrows. These are properties of the arrow itself.
 
 ::: figure fig:components-two-axes {fig=m1-02-components-two-axes width=0.65}
-One displacement $\Delta\mathbf{r}$ on two sets of axes. On the axes $x$, $y$ its components are $(4, 3)$ m. On the axes $x'$, $y'$, turned by $\varphi = 30^\circ$, they are $(4.96, 0.60)$ m. The length is 5.00 m in both.
+One displacement $\Delta\mathbf{r}$ on two sets of axes. On the axes $x$, $y$ its components are $(4, 3)\ \mathrm{m}$. On the axes $x'$, $y'$, turned by $\varphi = 30^\circ$, they are $(4.96, 0.60)\ \mathrm{m}$. The length is $\qty{5.00}{m}$ in both.
 :::
 
 ::: example ex:rotated-axes (The same arrow on turned axes)
-A displacement has the components $(4.0, 3.0)$ m on the axes $x$, $y$. Find its components on axes turned by $\varphi = 30^\circ$, and check its length.
+A displacement has the components $x = \qty{4.0}{m}$ and $y = \qty{3.0}{m}$ on the axes $x$, $y$. Find its components on axes turned by $\varphi = 30^\circ$, and check its length.
 
-With $\cos 30^\circ = 0.8660$ and $\sin 30^\circ = 0.5000$, @eq:rotate-components gives $x' = 4.0 \times 0.8660 + 3.0 \times 0.5000 = 4.96$ m and $y' = -4.0 \times 0.5000 + 3.0 \times 0.8660 = 0.60$ m.
+With $\cos 30^\circ = 0.8660$ and $\sin 30^\circ = 0.5000$, @eq:rotate-components gives $x' = \qty{4.0}{m} \times 0.8660 + \qty{3.0}{m} \times 0.5000 = \qty{4.96}{m}$ and $y' = -\qty{4.0}{m} \times 0.5000 + \qty{3.0}{m} \times 0.8660 = \qty{0.60}{m}$.
 
-The length is $\sqrt{4.96^2 + 0.60^2}$ m $= 5.00$ m on the new axes, and $\sqrt{4.0^2 + 3.0^2}$ m $= 5.0$ m on the old ones.
+The length is $\sqrt{x'^2 + y'^2} = \qty{5.00}{m}$ on the new axes, and $\sqrt{x^2 + y^2} = \qty{5.0}{m}$ on the old ones.
 :::
 
 This is why physics writes its laws with vectors. A law in the form "vector equals vector" holds in every set of axes at once, because both sides turn in the same way. You may then choose the axes that make a problem short. For a thrown ball, a vertical axis $y$ makes the acceleration have one component, and @sec:projectiles uses this choice. For a body on a slope, Chapter 4 takes one axis along the slope.
 
 ::: pitfall
-Sizes do not add; vectors do. The drone of @ex:drone-displacement flies legs of 30 m, 40 m and 12 m, but it does not end 82 m from its start. Add the components, then take the length of the sum.
+Sizes do not add; vectors do. The drone of @ex:drone-displacement flies legs of $\qty{30}{m}$, $\qty{40}{m}$ and $\qty{12}{m}$, but it does not end $\qty{82}{m}$ from its start. Add the components, then take the length of the sum.
 :::
 
 ::: pitfall
@@ -73,7 +73,7 @@ A component can be negative, and a size never is. A ball that moves to the left 
 :::
 
 ::: check chk:vectors-for-motion
-1. A body moves from $(2.0, -1.0, 0)$ m to $(5.0, 3.0, 0)$ m. Find $\Delta\mathbf{r}$ and $\lvert\Delta\mathbf{r}\rvert$.
-2. A runner goes once around a circular track of length 400 m and stops at the start. Find her displacement and the distance she travelled.
-3. Turn the axes by $\varphi = 90^\circ$. What are the new components of the arrow $(4.0, 3.0)$ m?
+1. A body moves from $(2.0, -1.0, 0)\ \mathrm{m}$ to $(5.0, 3.0, 0)\ \mathrm{m}$. Find $\Delta\mathbf{r}$ and $\lvert\Delta\mathbf{r}\rvert$.
+2. A runner goes once around a circular track of length $\qty{400}{m}$ and stops at the start. Find her displacement and the distance she travelled.
+3. Turn the axes by $\varphi = 90^\circ$. What are the new components of the arrow $(4.0, 3.0)\ \mathrm{m}$?
 :::

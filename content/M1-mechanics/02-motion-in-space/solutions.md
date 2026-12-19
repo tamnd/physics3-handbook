@@ -5,82 +5,96 @@ title: Solutions
 ## Check yourself
 
 ::: answer chk:ready-motion-in-space
-1. $x = 5.0\ \mathrm{m} \times \cos 37^\circ = 4.0$ m and $y = 5.0\ \mathrm{m} \times \sin 37^\circ = 3.0$ m.
-2. $\overrightarrow{AB} = (4 - 1, 6 - 2, 2 - 2)$ m $= (3, 4, 0)$ m, of length $\sqrt{9 + 16}$ m $= 5$ m.
+1. $x = \qty{5.0}{m} \times \cos 37^\circ = \qty{4.0}{m}$ and $y = \qty{5.0}{m} \times \sin 37^\circ = \qty{3.0}{m}$.
+2. $\overrightarrow{AB} = (4 - 1, 6 - 2, 2 - 2)\ \mathrm{m} = (3, 4, 0)\ \mathrm{m}$, of length $\sqrt{9 + 16}\ \mathrm{m} = \qty{5}{m}$.
 3. By the chain rule, $\dfrac{\mathrm{d}}{\mathrm{d}t}\cos(\omega t) = -\omega\sin(\omega t)$.
-4. $v = \omega r = 2.0\ \mathrm{rad/s} \times 0.30\ \mathrm{m} = 0.60$ m/s.
+4. $v = \omega r = \qty{2.0}{rad/s} \times \qty{0.30}{m} = \qty{0.60}{m/s}$.
 :::
 
 ::: answer chk:vectors-for-motion
-1. $\Delta\mathbf{r} = (3.0, 4.0, 0)$ m and $\lvert\Delta\mathbf{r}\rvert = 5.0$ m.
-2. The displacement is zero, because she ends at the start. The distance travelled is 400 m.
-3. With $\varphi = 90^\circ$, @eq:rotate-components gives $x' = y = 3.0$ m and $y' = -x = -4.0$ m. The arrow is the same; only its components change.
+1. $\Delta\mathbf{r} = (3.0, 4.0, 0)\ \mathrm{m}$ and $\lvert\Delta\mathbf{r}\rvert = \qty{5.0}{m}$.
+2. The displacement is zero, because she ends at the start. The distance travelled is $\qty{400}{m}$.
+3. With $\varphi = 90^\circ$, @eq:rotate-components gives $x' = y = \qty{3.0}{m}$ and $y' = -x = \qty{-4.0}{m}$. The arrow is the same; only its components change.
 :::
 
 ::: answer chk:velocity-and-acceleration-vectors
-1. $\mathbf{v} = 3.0\,\hat{\mathbf{x}} + (12 - 9.8\,t)\,\hat{\mathbf{y}}$, so at 1.0 s, $\mathbf{v} = (3.0, 2.2)$ m/s. $\mathbf{a} = -9.8\,\hat{\mathbf{y}}$ m/s² at all times.
-2. The speed is steady, so $a_\parallel = 0$. $a_\perp = v^2/\rho = 64/20$ m/s² $= 3.2$ m/s², toward the inner side of the curve.
+1. $\mathbf{v} = 3.0\,\hat{\mathbf{x}} + (12 - 9.8\,t)\,\hat{\mathbf{y}}$, so at $\qty{1.0}{s}$, $\mathbf{v} = (3.0, 2.2)\ \mathrm{m/s}$. $\mathbf{a} = -9.8\,\hat{\mathbf{y}}\ \mathrm{m/s^2}$ at all times.
+2. The speed is steady, so $a_\parallel = 0$. $a_\perp = v^2/\rho = (\qty{8.0}{m/s})^2/(\qty{20}{m}) = \qty{3.2}{m/s^2}$, toward the inner side of the curve.
 3. The track is straight, so $\rho = \infty$ and $a_\perp = 0$. The train slows down, so $a_\parallel < 0$.
 :::
 
 ::: answer chk:projectiles
-1. $t_\text{f} = 2 \times 20 \times \sin 30^\circ/9.81$ s $= 2.04$ s and $R = 400 \sin 60^\circ/9.81$ m $= 35.3$ m. The launch at 60° has the same range.
+1. $t_\text{f} = 2 \times \qty{20}{m/s} \times \sin 30^\circ/\const{g} = \qty{2.04}{s}$ and $R = (\qty{20}{m/s})^2 \sin 60^\circ/\const{g} = \qty{35.3}{m}$. The launch at 60° has the same range.
 2. They reach the floor at the same time. The vertical motion of each is $y = -\tfrac12 gt^2$, and the horizontal speed does not enter it.
-3. At the top $v_y = 0$, so $\mathbf{v} = (10 \cos 60^\circ, 0)$ m/s $= (5.0, 0)$ m/s, horizontal. The acceleration is $\mathbf{g}$, 9.81 m/s² down, as at every point of the path. Neither is zero.
+3. At the top $v_y = 0$, so $\mathbf{v} = (10 \cos 60^\circ, 0)\ \mathrm{m/s} = (5.0, 0)\ \mathrm{m/s}$, horizontal. The acceleration is $\mathbf{g}$, $\const{g}$ down, as at every point of the path. Neither is zero.
 :::
 
 ::: answer chk:projectiles-in-air
-1. The ratio is $(v/v_t)^2$: 0.01 at 4 m/s and 1 at 40 m/s. At 40 m/s the air cancels gravity for a ball that falls.
-2. The body cannot pass $x = v_{0x}v_t/g = 10 \cos 60^\circ \times 5/9.81$ m $= 2.55$ m.
+1. The ratio is $(v/v_t)^2$: 0.01 at $\qty{4}{m/s}$ and 1 at $\qty{40}{m/s}$. At $\qty{40}{m/s}$ the air cancels gravity for a ball that falls.
+2. The body cannot pass $x = v_{0x}v_t/g = \qty{10}{m/s} \times \cos 60^\circ \times \qty{5}{m/s}/\const{g} = \qty{2.55}{m}$.
 3. On the way up the air and gravity both slow the ball, so the size of its acceleration is more than $g$. On the way down the air works against gravity, so the size is less than $g$. The fall covers the same height with a smaller acceleration, so it takes longer.
 :::
 
 ::: answer chk:circular-motion
-1. $\omega = 2\pi \times 3.0$ rad/s $= 18.8$ rad/s and $T = 1/3.0$ s $= 0.33$ s.
-2. Both points have the same $\omega$. The point at 10 cm has twice the speed, $v = \omega r$, and twice the acceleration, $a = \omega^2 r$.
+1. $\omega = 2\pi \times \qty{3.0}{Hz} = \qty{18.8}{rad/s}$ and $T = 1/\qty{3.0}{Hz} = \qty{0.33}{s}$.
+2. Both points have the same $\omega$. The point at $\qty{10}{cm}$ has twice the speed, $v = \omega r$, and twice the acceleration, $a = \omega^2 r$.
 3. $\hat{\mathbf{r}}$ points out from the centre, and $\hat{\boldsymbol{\theta}}$ and $\mathbf{v}$ point along the motion. The car slows down, so $\mathbf{a}$ points inward and backward, between $-\hat{\mathbf{r}}$ and $-\hat{\boldsymbol{\theta}}$.
+:::
+
+::: answer chk:relative-motion
+1. $\mathbf{v}_\mathrm{BA} = \mathbf{v}_\mathrm{B} - \mathbf{v}_\mathrm{A}$: $\qty{35}{m/s}$ to the west. A moves relative to B at $\qty{35}{m/s}$ to the east.
+2. $\mathbf{v}' = \mathbf{v} - \mathbf{v}_0 = (2.0, 4.0)\ \mathrm{m/s}$. The acceleration is the same, $(0, -9.8)\ \mathrm{m/s^2}$, by @prop:same-acceleration.
+3. It comes back to your hand: in the frame of the train it moves straight up and down. In the frame of the ground it moves on a parabola, forward with the train, and you move forward with it.
 :::
 
 ## Exercises
 
 ::: answer exr:hiker-displacement
-$\Delta\mathbf{r} = (2.50, 2.60, 0.50)$ km, of size 3.64 km. She walks 7.04 km, 1.9 times as far.
+$\Delta\mathbf{r} = (2.50, 2.60, 0.50)\ \mathrm{km}$, of size $\qty{3.64}{km}$. She walks $\qty{7.04}{km}$, 1.9 times as far.
 :::
 
 ::: solution exr:hiker-displacement
-The first leg is $(4.0, 0, 0)$ km. The second leg points 60° north of west, so its horizontal part is $3.0 \times (-\cos 60^\circ, \sin 60^\circ) = (-1.50, 2.598)$ km, and it climbs 0.50 km. The sum is $\Delta\mathbf{r} = (2.50, 2.598, 0.50)$ km, and $\lvert\Delta\mathbf{r}\rvert = \sqrt{6.25 + 6.75 + 0.25}$ km $= 3.64$ km. The second leg is straight, so its length is $\sqrt{3.0^2 + 0.50^2}$ km $= 3.04$ km, and the distance walked is $4.0 + 3.04 = 7.04$ km. The distance is larger than the size of the displacement, as it must be: the straight line is the shortest path.
+The first leg is $(4.0, 0, 0)\ \mathrm{km}$. The second leg points 60° north of west, so its horizontal part is $\qty{3.0}{km} \times (-\cos 60^\circ, \sin 60^\circ) = (-1.50, 2.598)\ \mathrm{km}$, and it climbs $\qty{0.50}{km}$. The sum is $\Delta\mathbf{r} = (2.50, 2.598, 0.50)\ \mathrm{km}$, and $\lvert\Delta\mathbf{r}\rvert = \sqrt{6.25 + 6.75 + 0.25}\ \mathrm{km} = \qty{3.64}{km}$. The second leg is straight, so its length is $\sqrt{3.0^2 + 0.50^2}\ \mathrm{km} = \qty{3.04}{km}$, and the distance walked is $\qty{4.0}{km} + \qty{3.04}{km} = \qty{7.04}{km}$. The distance is larger than the size of the displacement, as it must be: the straight line is the shortest path.
 :::
 
 ::: answer exr:range-30-60
-At 30°: $t_\text{f} = 2.04$ s, $R = 35.3$ m, $y_\text{max} = 5.10$ m. At 60°: $t_\text{f} = 3.53$ s, $R = 35.3$ m, $y_\text{max} = 15.3$ m. Only the range is the same.
+At 30°: $t_\text{f} = \qty{2.04}{s}$, $R = \qty{35.3}{m}$, $y_\text{max} = \qty{5.10}{m}$. At 60°: $t_\text{f} = \qty{3.53}{s}$, $R = \qty{35.3}{m}$, $y_\text{max} = \qty{15.3}{m}$. Only the range is the same.
 :::
 
 ::: solution exr:range-30-60
-By @eq:projectile-range with $v_0^2/g = 400/9.81$ m $= 40.77$ m: $R = 40.77 \sin 60^\circ$ m $= 35.3$ m for both angles, since $\sin 60^\circ = \sin 120^\circ$. The time of flight is $2v_0\sin\theta/g$: $40 \times 0.5/9.81 = 2.04$ s and $40 \times 0.866/9.81 = 3.53$ s. The height is $v_0^2\sin^2\theta/(2g)$: $20.39 \times 0.25 = 5.10$ m and $20.39 \times 0.75 = 15.3$ m. The steep throw stays $\sqrt3$ times as long in the air and rises 3 times as high.
+By @eq:projectile-range with $v_0^2/g = (\qty{20}{m/s})^2/\const{g} = \qty{40.77}{m}$: $R = \qty{40.77}{m} \times \sin 60^\circ = \qty{35.3}{m}$ for both angles, since $\sin 60^\circ = \sin 120^\circ$. The time of flight is $2v_0\sin\theta/g$: $\qty{4.077}{s} \times 0.5 = \qty{2.04}{s}$ and $\qty{4.077}{s} \times 0.866 = \qty{3.53}{s}$. The height is $v_0^2\sin^2\theta/(2g)$: $\qty{20.39}{m} \times 0.25 = \qty{5.10}{m}$ and $\qty{20.39}{m} \times 0.75 = \qty{15.3}{m}$. The steep throw stays $\sqrt3$ times as long in the air and rises 3 times as high.
 :::
 
 ::: answer exr:velocity-from-position
-$\mathbf{v} = (3.0\,t, 4.0, -0.60\,t^2)$ m/s and $\mathbf{a} = (3.0, 0, -1.2\,t)$ m/s². At 2.0 s the speed is 7.60 m/s and $a = 3.84$ m/s². It speeds up.
+$\mathbf{v} = (3.0\,t, 4.0, -0.60\,t^2)\ \mathrm{m/s}$ and $\mathbf{a} = (3.0, 0, -1.2\,t)\ \mathrm{m/s^2}$. At $\qty{2.0}{s}$ the speed is $\qty{7.60}{m/s}$ and $a = \qty{3.84}{m/s^2}$. It speeds up.
 :::
 
 ::: solution exr:velocity-from-position
-By @prop:vector-derivative, differentiate each component: $\mathbf{v} = 3.0\,t\,\hat{\mathbf{x}} + 4.0\,\hat{\mathbf{y}} - 0.60\,t^2\,\hat{\mathbf{z}}$ and $\mathbf{a} = 3.0\,\hat{\mathbf{x}} - 1.2\,t\,\hat{\mathbf{z}}$. At $t = 2.0$ s, $\mathbf{v} = (6.0, 4.0, -2.4)$ m/s with $v = \sqrt{36 + 16 + 5.76}$ m/s $= 7.60$ m/s, and $\mathbf{a} = (3.0, 0, -2.4)$ m/s² with $a = \sqrt{9 + 5.76}$ m/s² $= 3.84$ m/s². Then $\mathbf{a} \cdot \mathbf{v} = 18 + 5.76 = 23.8$ m²/s³ $> 0$. Since $\mathrm{d}(v^2)/\mathrm{d}t = 2\,\mathbf{a} \cdot \mathbf{v}$, the speed grows: $a_\parallel = 23.76/7.60$ m/s² $= 3.13$ m/s².
+By @prop:vector-derivative, differentiate each component: $\mathbf{v} = 3.0\,t\,\hat{\mathbf{x}} + 4.0\,\hat{\mathbf{y}} - 0.60\,t^2\,\hat{\mathbf{z}}$ and $\mathbf{a} = 3.0\,\hat{\mathbf{x}} - 1.2\,t\,\hat{\mathbf{z}}$. At $t = \qty{2.0}{s}$, $\mathbf{v} = (6.0, 4.0, -2.4)\ \mathrm{m/s}$ with $v = \sqrt{36 + 16 + 5.76}\ \mathrm{m/s} = \qty{7.60}{m/s}$, and $\mathbf{a} = (3.0, 0, -2.4)\ \mathrm{m/s^2}$ with $a = \sqrt{9 + 5.76}\ \mathrm{m/s^2} = \qty{3.84}{m/s^2}$. Then $\mathbf{a} \cdot \mathbf{v} = 18 + 5.76 = 23.8$ m²/s³ $> 0$. Since $\mathrm{d}(v^2)/\mathrm{d}t = 2\,\mathbf{a} \cdot \mathbf{v}$, the speed grows: $a_\parallel = 23.76/7.60$ m/s² $= \qty{3.13}{m/s^2}$.
 :::
 
 ::: answer exr:air-one-percent
-Below 2.0 m/s for 1 percent, and below 6.3 m/s for 10 percent.
+Below $\qty{2.0}{m/s}$ for 1 percent, and below $\qty{6.3}{m/s}$ for 10 percent.
 :::
 
 ::: solution exr:air-one-percent
-The ratio of the air part to $g$ is $(v/v_t)^2$. It is less than 0.01 when $v < 0.1\,v_t = 2.0$ m/s, and less than 0.1 when $v < \sqrt{0.1}\,v_t = 6.3$ m/s.
+The ratio of the air part to $g$ is $(v/v_t)^2$. It is less than 0.01 when $v < 0.1\,v_t = \qty{2.0}{m/s}$, and less than 0.1 when $v < \sqrt{0.1}\,v_t = \qty{6.3}{m/s}$.
 :::
 
 ::: answer exr:washing-machine
-$\omega = 147$ rad/s, $T = 42.9$ ms, $v = 36.7$ m/s and $a = 5.37 \times 10^3$ m/s², about 548 times $g$.
+$\omega = \qty{147}{rad/s}$, $T = \qty{42.9}{ms}$, $v = \qty{36.7}{m/s}$ and $a = \qty{5.37e3}{m/s^2}$, about 548 times $g$.
 :::
 
 ::: solution exr:washing-machine
-The frequency is $f = 1400/60$ Hz $= 23.33$ Hz. Then $\omega = 2\pi f = 146.6$ rad/s and $T = 1/f = 0.0429$ s. At the wall $v = \omega r = 146.6 \times 0.25$ m/s $= 36.7$ m/s and $a = \omega^2 r = 146.6^2 \times 0.25$ m/s² $= 5374$ m/s². This is $5374/9.81 = 548$ times $g$.
+The frequency is $f = 1400/\qty{60}{s} = \qty{23.33}{Hz}$. Then $\omega = 2\pi f = \qty{146.6}{rad/s}$ and $T = 1/f = \qty{0.0429}{s}$. At the wall $v = \omega r = \qty{146.6}{rad/s} \times \qty{0.25}{m} = \qty{36.7}{m/s}$ and $a = \omega^2 r = (\qty{146.6}{rad/s})^2 \times \qty{0.25}{m} = \qty{5374}{m/s^2}$. This is 548 times $g$.
+:::
+
+::: answer exr:plane-crosswind
+Head $12.4^\circ$ west of north. The speed relative to the ground is $\qty{68.4}{m/s}$, and the flight takes $\qty{4.39e3}{s}$, about 73 minutes.
+:::
+
+::: solution exr:plane-crosswind
+Take $\hat{\mathbf{x}}$ east and $\hat{\mathbf{y}}$ north. The plane heads at the angle $\phi$ west of north, so its velocity relative to the air is $\qty{70}{m/s} \times (-\sin\phi, \cos\phi)$. Its velocity relative to the ground adds the wind, $(\qty{15}{m/s}, 0)$, by @eq:relative-velocity. For a path due north the east part is zero: $\sin\phi = 15/70 = 0.214$, so $\phi = 12.4^\circ$. The speed relative to the ground is $\sqrt{(\qty{70}{m/s})^2 - (\qty{15}{m/s})^2} = \qty{68.4}{m/s}$, and the flight takes $\qty{300}{km}/\qty{68.4}{m/s} = \qty{4.39e3}{s}$, or 73.1 minutes. The wind costs about 2 percent of the speed, and the nose of the plane points a little into the wind.
 :::
 
 ::: answer exr:clear-the-wall
@@ -88,23 +102,23 @@ All angles from 31.7° to 69.6°.
 :::
 
 ::: solution exr:clear-the-wall
-The ball grazes the top of the wall when the path passes through $(20, 4.0)$ m. With $gx^2/(2v_0^2) = 9.81 \times 400/648$ m $= 6.056$ m, @eq:aim-quadratic is $6.056\tan^2\theta - 20\tan\theta + 10.056 = 0$. Its roots are $\tan\theta = (20 \pm \sqrt{400 - 243.6})/12.11 = (20 \pm 12.51)/12.11$, that is 2.684 and 0.6187, or 69.6° and 31.7°. Between the two roots the left side of the quadratic is negative, which means that the path at $x = 20$ m is above 4.0 m. So every angle from 31.7° to 69.6° clears the wall.
+The ball grazes the top of the wall when the path passes through $(20, 4.0)\ \mathrm{m}$. With $gx^2/(2v_0^2) = \const{g} \times (\qty{20}{m})^2/(2 \times (\qty{18}{m/s})^2) = \qty{6.056}{m}$, @eq:aim-quadratic is $6.056\tan^2\theta - 20\tan\theta + 10.056 = 0$. Its roots are $\tan\theta = (20 \pm \sqrt{400 - 243.6})/12.11 = (20 \pm 12.51)/12.11$, that is 2.684 and 0.6187, or 69.6° and 31.7°. Between the two roots the left side of the quadratic is negative, which means that the path at $x = \qty{20}{m}$ is above $\qty{4.0}{m}$. So every angle from 31.7° to 69.6° clears the wall.
 :::
 
 ::: answer exr:stone-from-cliff
-It lands after 2.95 s, 30.7 m from the foot of the cliff, at 25.2 m/s and 65.6° below the horizontal.
+It lands after $\qty{2.95}{s}$, $\qty{30.7}{m}$ from the foot of the cliff, at $\qty{25.2}{m/s}$ and 65.6° below the horizontal.
 :::
 
 ::: solution exr:stone-from-cliff
-Put the origin at the top edge with $y$ up. Then $v_x = 12 \cos 30^\circ = 10.39$ m/s and $v_{0y} = 12 \sin 30^\circ = 6.0$ m/s. The stone lands at $y = -25$ m: $-25 = 6.0\,t - 4.905\,t^2$, so $4.905\,t^2 - 6.0\,t - 25 = 0$ and the positive root is $t = (6.0 + \sqrt{36 + 490.5})/9.81$ s $= 2.95$ s. Then $x = 10.39 \times 2.951$ m $= 30.7$ m. At the ground $v_y = 6.0 - 9.81 \times 2.951 = -22.95$ m/s, so $v = \sqrt{10.39^2 + 22.95^2}$ m/s $= 25.2$ m/s, at $\arctan(22.95/10.39) = 65.6^\circ$ below the horizontal. The check: $v_y^2 = 36 + 2 \times 9.81 \times 25 = 526.5$ m²/s², and $v^2 = 108.0 + 526.5 = 634.5$ m²/s², so $v = 25.2$ m/s again.
+Put the origin at the top edge with $y$ up. Then $v_x = \qty{12}{m/s} \times \cos 30^\circ = \qty{10.39}{m/s}$ and $v_{0y} = \qty{12}{m/s} \times \sin 30^\circ = \qty{6.0}{m/s}$. The stone lands at $y = \qty{-25}{m}$: with lengths in metres and times in seconds, $-25 = 6.0\,t - 4.905\,t^2$, so $4.905\,t^2 - 6.0\,t - 25 = 0$ and the positive root is $t = (6.0 + \sqrt{36 + 490.5})/(2 \times 4.905) = 2.95$, that is $\qty{2.95}{s}$. Then $x = \qty{10.39}{m/s} \times \qty{2.951}{s} = \qty{30.7}{m}$. At the ground $v_y = v_{0y} - gt = \qty{6.0}{m/s} - \const{g} \times \qty{2.951}{s} = \qty{-22.95}{m/s}$, so $v = \sqrt{v_x^2 + v_y^2} = \qty{25.2}{m/s}$, at $\arctan(22.95/10.39) = 65.6^\circ$ below the horizontal. The check: $v_y^2 = v_{0y}^2 + 2gh = (\qty{6.0}{m/s})^2 + 2 \times \const{g} \times \qty{25}{m} = \qty{526.5}{m^2/s^2}$, and $v^2 = v_x^2 + v_y^2 = \qty{634.5}{m^2/s^2}$, so $v = \qty{25.2}{m/s}$ again.
 :::
 
 ::: answer exr:curvature-top
-$\rho_\text{top} = v_0^2\cos^2\theta/g$ and $\rho_\text{launch} = v_0^2/(g\cos\theta)$. For 20 m/s at 60°: 10.2 m at the top and 81.5 m at the launch. The path bends more sharply at the top.
+$\rho_\text{top} = v_0^2\cos^2\theta/g$ and $\rho_\text{launch} = v_0^2/(g\cos\theta)$. For $\qty{20}{m/s}$ at 60°: $\qty{10.2}{m}$ at the top and $\qty{81.5}{m}$ at the launch. The path bends more sharply at the top.
 :::
 
 ::: solution exr:curvature-top
-At the top the velocity is horizontal, $v = v_0\cos\theta$, and $\mathbf{g}$ is at right angles to it, so all of $\mathbf{g}$ is $a_\perp$. Then $a_\perp = v^2/\rho$ gives $\rho = v_0^2\cos^2\theta/g$. At the launch the speed is $v_0$, and the part of $\mathbf{g}$ across the velocity is $g\cos\theta$, so $\rho = v_0^2/(g\cos\theta)$. For 20 m/s at 60°: $\rho_\text{top} = 400 \times 0.25/9.81$ m $= 10.2$ m and $\rho_\text{launch} = 400/(9.81 \times 0.5)$ m $= 81.5$ m. The top is where the speed is smallest and all of $\mathbf{g}$ turns the velocity, so the path bends most there.
+At the top the velocity is horizontal, $v = v_0\cos\theta$, and $\mathbf{g}$ is at right angles to it, so all of $\mathbf{g}$ is $a_\perp$. Then $a_\perp = v^2/\rho$ gives $\rho = v_0^2\cos^2\theta/g$. At the launch the speed is $v_0$, and the part of $\mathbf{g}$ across the velocity is $g\cos\theta$, so $\rho = v_0^2/(g\cos\theta)$. For $\qty{20}{m/s}$ at 60°: $\rho_\text{top} = (\qty{20}{m/s})^2 \times 0.25/\const{g} = \qty{10.2}{m}$ and $\rho_\text{launch} = (\qty{20}{m/s})^2/(\const{g} \times 0.5) = \qty{81.5}{m}$. The top is where the speed is smallest and all of $\mathbf{g}$ turns the velocity, so the path bends most there.
 :::
 
 ::: answer exr:galileo-folio
@@ -122,35 +136,65 @@ At 47.8° or at 73.1° above the horizontal. The low jet is better.
 :::
 
 ::: solution exr:fire-hose
-Put the origin at the nozzle. The sill is at $x = 15$ m and $y = 10 - 1.0 = 9.0$ m. With $gx^2/(2v_0^2) = 9.81 \times 225/648$ m $= 3.406$ m, @eq:aim-quadratic is $3.406\tan^2\theta - 15\tan\theta + 12.406 = 0$, with the roots $\tan\theta = (15 \pm \sqrt{225 - 169.0})/6.813 = (15 \pm 7.48)/6.813$, that is 3.300 and 1.104, or 73.1° and 47.8°. The low jet takes $t = 15/(18\cos 47.8^\circ)$ s $= 1.24$ s and arrives with $v_y = 18 \sin 47.8^\circ - 9.81 \times 1.24 = +1.2$ m/s: it still rises a little, so it goes in over the sill and into the room. The high jet takes 2.87 s and arrives with $v_y = -11.0$ m/s, so it falls steeply. For the high jet, a small error in the angle moves the point where the water meets the wall about five times as far as for the low jet. The low jet is better. In real air a jet of 18 m/s breaks into drops and slows, so the firefighter aims a little higher than 47.8°.
+Put the origin at the nozzle. The sill is at $x = \qty{15}{m}$ and $y = \qty{10}{m} - \qty{1.0}{m} = \qty{9.0}{m}$. With $gx^2/(2v_0^2) = \const{g} \times (\qty{15}{m})^2/(2 \times (\qty{18}{m/s})^2) = \qty{3.406}{m}$, @eq:aim-quadratic is $3.406\tan^2\theta - 15\tan\theta + 12.406 = 0$, with the roots $\tan\theta = (15 \pm \sqrt{225 - 169.0})/6.813 = (15 \pm 7.48)/6.813$, that is 3.300 and 1.104, or 73.1° and 47.8°. The low jet takes $t = \qty{15}{m}/(\qty{18}{m/s} \times \cos 47.8^\circ) = \qty{1.24}{s}$ and arrives with $v_y = \qty{18}{m/s} \times \sin 47.8^\circ - \const{g} \times \qty{1.24}{s} = \qty{1.2}{m/s}$: it still rises a little, so it goes in over the sill and into the room. The high jet takes $\qty{2.87}{s}$ and arrives with $v_y = \qty{-11.0}{m/s}$, so it falls steeply. For the high jet, a small error in the angle moves the point where the water meets the wall about five times as far as for the low jet. The low jet is better. In real air a jet of $\qty{18}{m/s}$ breaks into drops and slows, so the firefighter aims a little higher than 47.8°.
 :::
 
 ::: answer exr:hammer-release
-(1) Path A. (2) 27.6 m/s and 382 m/s², toward the centre. (3) $\mathbf{g}$, 9.81 m/s² down.
+(1) Path A. (2) $\qty{27.6}{m/s}$ and $\qty{382}{m/s^2}$, toward the centre. (3) $\mathbf{g}$, $\const{g}$ down.
 :::
 
 ::: solution exr:hammer-release
 1. After the release nothing pulls the ball toward the centre. Its only acceleration is $\mathbf{g}$, which is vertical, so the horizontal part of its velocity stays constant. Seen from above, the ball moves on a straight line in the direction of its velocity at the release, which is tangent to the circle. This is path A.
-2. $\omega = 2\pi \times 2.2$ rad/s $= 13.82$ rad/s, so $v = \omega r = 27.6$ m/s and $a = \omega^2 r = 13.82^2 \times 2.0$ m/s² $= 382$ m/s², about 39 times $g$.
-3. An instant after the release the acceleration is $\mathbf{g}$. It changes from 382 m/s² toward the centre to 9.81 m/s² down at the instant of the release.
+2. $\omega = 2\pi \times \qty{2.2}{Hz} = \qty{13.82}{rad/s}$, so $v = \omega r = \qty{27.6}{m/s}$ and $a = \omega^2 r = (\qty{13.82}{rad/s})^2 \times \qty{2.0}{m} = \qty{382}{m/s^2}$, about 39 times $g$.
+3. An instant after the release the acceleration is $\mathbf{g}$. It changes from $\qty{382}{m/s^2}$ toward the centre to $\const{g}$ down at the instant of the release.
 :::
 
 ::: answer exr:roundabout
-$r = 47.0$ m and $\mathrm{d}v/\mathrm{d}t = -2.57$ m/s². The car slows down.
+$r = \qty{47.0}{m}$ and $\mathrm{d}v/\mathrm{d}t = \qty{-2.57}{m/s^2}$. The car slows down.
 :::
 
 ::: solution exr:roundabout
-The part of $\mathbf{a}$ toward the centre is $v^2/r = 4.0 \cos 40^\circ$ m/s² $= 3.064$ m/s², so $r = 12^2/3.064$ m $= 47.0$ m. The part along the motion is $4.0 \sin 40^\circ$ m/s² $= 2.57$ m/s², and it points backward, so by @eq:circular-acceleration $\mathrm{d}v/\mathrm{d}t = -2.57$ m/s². The car slows down.
+The part of $\mathbf{a}$ toward the centre is $v^2/r = \qty{4.0}{m/s^2} \times \cos 40^\circ = \qty{3.064}{m/s^2}$, so $r = (\qty{12}{m/s})^2/(\qty{3.064}{m/s^2}) = \qty{47.0}{m}$. The part along the motion is $\qty{4.0}{m/s^2} \times \sin 40^\circ = \qty{2.57}{m/s^2}$, and it points backward, so by @eq:circular-acceleration $\mathrm{d}v/\mathrm{d}t = \qty{-2.57}{m/s^2}$. The car slows down.
 :::
 
 ::: answer exr:linear-drag-top
-(3) $t_\text{top} = 0.707$ s and $y_\text{max} = 3.13$ m, against 1.02 s and 5.10 m in vacuum.
+(3) $t_\text{top} = \qty{0.707}{s}$ and $y_\text{max} = \qty{3.13}{m}$, against $\qty{1.02}{s}$ and $\qty{5.10}{m}$ in vacuum.
 :::
 
 ::: solution exr:linear-drag-top
 1. From @der:linear-drag-path, $e^{-gt_\text{top}/v_t} = v_t/(v_{0y} + v_t)$, so $1 - e^{-gt_\text{top}/v_t} = v_{0y}/(v_{0y} + v_t)$. Put this and $t_\text{top} = (v_t/g)\ln(1 + v_{0y}/v_t)$ into $y(t)$: $y_\text{max} = (v_t/g)\,v_{0y} - (v_t^2/g)\ln(1 + v_{0y}/v_t)$.
 2. Put $w = v_{0y}/v_t$, which tends to 0. With $\ln(1 + w) = w - w^2/2 + w^3/3 - \dotsb$, $y_\text{max} = (v_t^2/g)(w^2/2 - w^3/3 + \dotsb) = v_{0y}^2/(2g) - v_{0y}^3/(3gv_t) + \dotsb$. The first term is the vacuum value, and the others tend to 0.
-3. $t_\text{top} = (10/9.81)\ln 2$ s $= 0.707$ s and $y_\text{max} = (10/9.81)(10 - 10\ln 2)$ m $= 3.13$ m. In vacuum, $v_{0y}/g = 1.02$ s and $v_{0y}^2/(2g) = 5.10$ m.
+3. $t_\text{top} = (v_t/g)\ln 2 = \qty{0.707}{s}$ and $y_\text{max} = (v_t/g)(v_{0y} - v_t\ln 2) = \qty{3.13}{m}$. In vacuum, $v_{0y}/g = \qty{1.02}{s}$ and $v_{0y}^2/(2g) = \qty{5.10}{m}$.
+:::
+
+::: answer exr:polar-acceleration
+(3) $\mathbf{a} = -r\omega^2\,\hat{\mathbf{r}} + 2u\omega\,\hat{\boldsymbol{\theta}}$.
+:::
+
+::: solution exr:polar-acceleration
+1. Differentiate $\mathbf{v} = \dot{r}\,\hat{\mathbf{r}} + r\dot{\theta}\,\hat{\boldsymbol{\theta}}$ term by term with the product rule and @eq:polar-unit-derivatives: $\mathbf{a} = \ddot{r}\,\hat{\mathbf{r}} + \dot{r}\dot{\theta}\,\hat{\boldsymbol{\theta}} + (\dot{r}\dot{\theta} + r\ddot{\theta})\,\hat{\boldsymbol{\theta}} - r\dot{\theta}^2\,\hat{\mathbf{r}}$. Collect the terms.
+2. With $\dot{r} = \ddot{r} = 0$, $\mathbf{a} = -r\dot{\theta}^2\,\hat{\mathbf{r}} + r\ddot{\theta}\,\hat{\boldsymbol{\theta}}$, which is @eq:circular-acceleration with $v = r\dot{\theta}$.
+3. With $\dot{r} = u$, $\ddot{r} = 0$, $\dot{\theta} = \omega$ and $\ddot{\theta} = 0$, $\mathbf{a} = -r\omega^2\,\hat{\mathbf{r}} + 2u\omega\,\hat{\boldsymbol{\theta}}$. The part along $\hat{\boldsymbol{\theta}}$ has two equal causes. The bead moves out, so its speed across the rod, $\omega r$, grows at the rate $\omega u$. Its velocity along the rod, $u\,\hat{\mathbf{r}}$, turns with the rod, and this changes the velocity at the rate $u\omega$ along $\hat{\boldsymbol{\theta}}$.
+:::
+
+::: answer exr:rain-streaks
+1. $\qty{6.68}{m/s}$. 2. From $\qty{6.06}{m/s}$ (at $68^\circ$) to $\qty{7.32}{m/s}$ (at $64^\circ$). 3. About $\qty{2.1}{mm}$, between about 1.8 and $\qty{2.4}{mm}$.
+:::
+
+::: solution exr:rain-streaks
+1. Take $\hat{\mathbf{x}}$ forward and $\hat{\mathbf{y}}$ up. Relative to the train the drops move at $\mathbf{v}_\mathrm{R} - \mathbf{v}_\mathrm{T}$, by @eq:relative-velocity: backward at $v_\mathrm{T}$ and down at $v_\mathrm{R}$, as in @ex:rain-on-car. A streak follows a drop across the glass, so $\tan\beta = v_\mathrm{T}/v_\mathrm{R}$, and $v_\mathrm{R} = v_\mathrm{T}/\tan\beta = \qty{15.0}{m/s}/\tan 66^\circ = \qty{6.68}{m/s}$.
+2. At $64^\circ$, $v_\mathrm{R} = \qty{15.0}{m/s}/2.050 = \qty{7.32}{m/s}$. At $68^\circ$, $v_\mathrm{R} = \qty{15.0}{m/s}/2.475 = \qty{6.06}{m/s}$. An error of only $2^\circ$ gives an error of about 9 percent in the speed, because $\tan\beta$ changes fast at large angles.
+3. The speed $\qty{6.68}{m/s}$ lies between $\qty{6.49}{m/s}$ and $\qty{6.90}{m/s}$. A straight line between the two gives $\qty{2.0}{mm} + \qty{0.2}{mm} \times 0.19/0.41 = \qty{2.1}{mm}$. The range of part 2 gives a little less than $\qty{1.8}{mm}$ to a little more than $\qty{2.4}{mm}$. The air that flows round the train also bends the paths of the drops near the glass, so the true error is larger.
+:::
+
+::: answer exr:spinner-limit
+1. $\qty{18.8}{rad/s}$, or 2.99 turns per second. 2. $\qty{38.9}{m/s^2}$, about $4g$.
+:::
+
+::: solution exr:spinner-limit
+1. From $a = \omega^2 r$, the sensor stays inside its range while $\omega \le \sqrt{a_\text{max}/r} = \sqrt{\qty{30}{m/s^2}/\qty{0.0848}{m}} = \qty{18.8}{rad/s}$. In turns per second, $f = \omega/(2\pi) = 2.99$. The limit of 3 turns per second in the safety block of the lab keeps such a sensor inside its range, with little to spare.
+2. At one rate $a$ grows as $r$, so at the rim $a = \qty{30}{m/s^2} \times 0.11/0.0848 = \qty{38.9}{m/s^2}$, about four times $g$.
+3. With your slope $r$, the limit is $\sqrt{(\qty{30}{m/s^2})/r}$. A sensor nearer the axis allows a faster turn.
 :::
 
 ::: answer exr:envelope
@@ -162,19 +206,17 @@ The part of $\mathbf{a}$ toward the centre is $v^2/r = 4.0 \cos 40^\circ$ m/s² 
 :::
 
 ::: answer exr:best-angle-height
-For 13 m/s from 2.0 m: 42.0°, with a range of 19.1 m. At 45° the range is 19.0 m, 0.08 m less.
+For $\qty{13}{m/s}$ from $\qty{2.0}{m}$: 42.0°, with a range of $\qty{19.1}{m}$. At 45° the range is $\qty{19.0}{m}$, $\qty{0.08}{m}$ less.
 :::
 
 ::: hint exr:best-angle-height
 The landing point satisfies $-h = x\tan\theta - gx^2(1 + \tan^2\theta)/(2v_0^2)$. Treat $x$ as a function of $\tan\theta$ and set $\mathrm{d}x/\mathrm{d}(\tan\theta) = 0$: this gives $\tan\theta = v_0^2/(gx)$. Put it back into the equation and solve for $x$. Another route uses the envelope: the largest range is where the envelope of @sec:envelope, moved down by $h$, meets the ground.
 :::
 
-::: answer exr:polar-acceleration
-(3) $\mathbf{a} = -r\omega^2\,\hat{\mathbf{r}} + 2u\omega\,\hat{\boldsymbol{\theta}}$.
+::: answer exr:river-least-drift
+3. Head at $53.1^\circ$ from the upstream direction of the bank. The least drift is $\qty{80}{m}$, and the crossing takes $\qty{62.5}{s}$.
 :::
 
-::: solution exr:polar-acceleration
-1. Differentiate $\mathbf{v} = \dot{r}\,\hat{\mathbf{r}} + r\dot{\theta}\,\hat{\boldsymbol{\theta}}$ term by term with the product rule and @eq:polar-unit-derivatives: $\mathbf{a} = \ddot{r}\,\hat{\mathbf{r}} + \dot{r}\dot{\theta}\,\hat{\boldsymbol{\theta}} + (\dot{r}\dot{\theta} + r\ddot{\theta})\,\hat{\boldsymbol{\theta}} - r\dot{\theta}^2\,\hat{\mathbf{r}}$. Collect the terms.
-2. With $\dot{r} = \ddot{r} = 0$, $\mathbf{a} = -r\dot{\theta}^2\,\hat{\mathbf{r}} + r\ddot{\theta}\,\hat{\boldsymbol{\theta}}$, which is @eq:circular-acceleration with $v = r\dot{\theta}$.
-3. With $\dot{r} = u$, $\ddot{r} = 0$, $\dot{\theta} = \omega$ and $\ddot{\theta} = 0$, $\mathbf{a} = -r\omega^2\,\hat{\mathbf{r}} + 2u\omega\,\hat{\boldsymbol{\theta}}$. The part along $\hat{\boldsymbol{\theta}}$ has two equal causes. The bead moves out, so its speed across the rod, $\omega r$, grows at the rate $\omega u$. Its velocity along the rod, $u\,\hat{\mathbf{r}}$, turns with the rod, and this changes the velocity at the rate $u\omega$ along $\hat{\boldsymbol{\theta}}$.
+::: hint exr:river-least-drift
+Draw $\mathbf{u}$ from one point. Whatever the heading, the tip of $\mathbf{v} = \mathbf{u} + \mathbf{v}'$ lies on a circle of radius $v'$ about the tip of $\mathbf{u}$, and this circle does not reach the line across when $u > v'$. The drift is least when $\mathbf{v}$ makes the largest angle with the bank, that is when it touches the circle. Then $\sin\theta = v'/u$ for the angle $\theta$ of $\mathbf{v}$ with the bank, and the drift is $d/\tan\theta = d\sqrt{u^2 - v'^2}/v'$.
 :::

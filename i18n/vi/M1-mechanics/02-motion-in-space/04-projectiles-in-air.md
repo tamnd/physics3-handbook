@@ -1,12 +1,12 @@
 ---
 title: Chuyển động ném trong không khí
 source: content/M1-mechanics/02-motion-in-space/04-projectiles-in-air.md
-source_hash: "891ede75"
+source_hash: "6c0bf8fd"
 translator: agent:m1ch02
 reviewed_by: ""
 ---
 
-Ném một quả bóng bàn với 20 m/s theo góc 45°. Công thức của @der:projectile-range nói rằng nó chạm đất cách 40,8 m, nhưng nó chạm đất cách chưa đến 10 m. Không khí đẩy lên mọi vật chuyển động trong nó, và với một quả bóng nhẹ, lực đẩy này lớn hơn trọng lượng của bóng. Mục này thêm không khí vào mô hình của @sec:projectiles. Ta giải chính xác một định luật của không khí và giải một định luật thứ hai bằng máy tính. Sau đó ta xem không khí làm gì với hình dạng của đường đi và với góc tốt nhất.
+Ném một quả bóng bàn với $\qty{20}{m/s}$ theo góc 45°. Công thức của @der:projectile-range nói rằng nó chạm đất cách $\qty{40.8}{m}$, nhưng nó chạm đất cách chưa đến $\qty{10}{m}$. Không khí đẩy lên mọi vật chuyển động trong nó, và với một quả bóng nhẹ, lực đẩy này lớn hơn trọng lượng của bóng. Mục này thêm không khí vào mô hình của @sec:projectiles. Ta giải chính xác một định luật của không khí và giải một định luật thứ hai bằng máy tính. Sau đó ta xem không khí làm gì với hình dạng của đường đi và với góc tốt nhất.
 
 ## Một mô hình của không khí {#sec:drag-model}
 
@@ -31,9 +31,9 @@ Với một quả bóng nhẵn, $C_\mathrm{D}$ gần bằng $0{,}5$ trong một 
 ::: estimate est:when-air-matters (Khi nào không khí đáng kể?)
 Dưới lực cản bậc hai, không khí truyền cho một quả bóng có tốc độ $v$ gia tốc $g\,(v/v_t)^2$, nên tỉ số giữa phần do không khí và $g$ là $(v/v_t)^2$. Không khí làm thay đổi tầm xa một phần có cỡ chừng ấy.
 
-Một viên bi thủy tinh đường kính 16 mm có khối lượng gần 5,4 g. Khi đó @eq:terminal-speed-ball cho $v_t \approx 30$ m/s. Ở 2 m/s, như trong @lab:galileo-ramp, tỉ số là $(2/30)^2 \approx 0{,}004$, và mô hình chân không đúng. Một quả bóng bàn có $m = 2{,}7$ g và $d = 40$ mm [@ittf2022], nên $v_t = 8{,}4$ m/s. Ở 20 m/s, phần do không khí bằng $(20/8{,}4)^2 \approx 6$ lần $g$ lúc ném, và mô hình chân không không còn đúng.
+Một viên bi thủy tinh đường kính $\qty{16}{mm}$ có khối lượng gần $\qty{5.4}{g}$. Khi đó @eq:terminal-speed-ball cho $v_t \approx \qty{30}{m/s}$. Ở $\qty{2}{m/s}$, như trong @lab:galileo-ramp, tỉ số là $(2/30)^2 \approx 0{,}004$, và mô hình chân không đúng. Một quả bóng bàn có $m = \qty{2.7}{g}$ và $d = \qty{40}{mm}$ [@ittf2022], nên $v_t = \qty{8.4}{m/s}$. Ở $\qty{20}{m/s}$, phần do không khí bằng $(20/8{,}4)^2 \approx 6$ lần $g$ lúc ném, và mô hình chân không không còn đúng.
 
-Một quả bóng đá có khối lượng từ 410 g đến 450 g và chu vi từ 68 cm đến 70 cm [@ifab2026]. Với $m = 0{,}43$ kg và $d = 0{,}22$ m, @eq:terminal-speed-ball cho $v_t \approx 19$ m/s. Với cú sút ở 25 m/s của @ex:football-range, phần do không khí bằng $(25/19)^2 \approx 1{,}7$ lần $g$ lúc sút.
+Một quả bóng đá có khối lượng từ $\qty{410}{g}$ đến $\qty{450}{g}$ và chu vi từ $\qty{68}{cm}$ đến $\qty{70}{cm}$ [@ifab2026]. Với $m = \qty{0.43}{kg}$ và $d = \qty{0.22}{m}$, @eq:terminal-speed-ball cho $v_t \approx \qty{19}{m/s}$. Với cú sút ở $\qty{25}{m/s}$ của @ex:football-range, phần do không khí bằng $(25/19)^2 \approx 1{,}7$ lần $g$ lúc sút.
 :::
 
 ## Lực cản tuyến tính: một nghiệm chính xác {#sec:linear-drag}
@@ -45,7 +45,7 @@ Vật rời gốc tọa độ lúc $t = 0$ với các thành phần vận tốc 
 
 $$ x(t) = \frac{v_{0x}v_t}{g}\left(1 - e^{-gt/v_t}\right), \qquad y(t) = \frac{v_t}{g}\left(v_{0y} + v_t\right)\left(1 - e^{-gt/v_t}\right) - v_t\,t. $$ {#eq:linear-drag-position}
 
-Vật không thể vượt qua đường thẳng đứng $x = v_{0x}v_t/g$. Về sau, $v_x \to 0$ và $v_y \to -v_t$, nên vật rơi thẳng xuống với tốc độ giới hạn của nó. Đỉnh của đường đi là nơi $v_y = 0$, vào thời điểm $t_\text{top} = (v_t/g)\ln(1 + v_{0y}/v_t)$. Vì $\ln(1 + u) < u$ với $u > 0$, thời gian này nhỏ hơn giá trị trong chân không $v_{0y}/g$.
+Vật không thể vượt qua đường thẳng đứng $x = v_{0x}v_t/g$. Về sau, $v_x \to 0$ và $v_y \to -v_t$, nên vật rơi thẳng xuống với tốc độ giới hạn của nó. Đỉnh của đường đi là nơi $v_y = 0$, vào thời điểm $t_\text{top} = (v_t/g)\ln(1 + v_{0y}/v_t)$. Vì $\ln(1 + v_{0y}/v_t) < v_{0y}/v_t$, thời gian này nhỏ hơn giá trị trong chân không $v_{0y}/g$.
 :::
 
 Đường đi nhận được khi bạn rút $t$ từ $x(t)$ rồi thay vào $y(t)$:
@@ -56,10 +56,10 @@ Với lực cản yếu, khai triển lôgarit thành $\ln(1 - w) = -w - w^2/2 -
 
 $$ R \approx \frac{v_0^2\sin 2\theta}{g}\left(1 - \frac{4 v_0\sin\theta}{3 v_t}\right). $$ {#eq:linear-drag-range}
 
-Với $v_0 = 20$ m/s, $\theta = 45°$ và $v_t = 100$ m/s, công thức này cho $R \approx 33{,}1$ m. Đường đi chính xác cho 34,2 m, và số hạng tiếp theo theo $v_0/v_t$ bù phần chênh lệch. @fig:linear-drag-paths cho các đường đi chính xác với lực cản mạnh hơn.
+Với $v_0 = \qty{20}{m/s}$, $\theta = 45°$ và $v_t = \qty{100}{m/s}$, công thức này cho $R \approx \qty{33.1}{m}$. Đường đi chính xác cho $\qty{34.2}{m}$, và số hạng tiếp theo theo $v_0/v_t$ bù phần chênh lệch. @fig:linear-drag-paths cho các đường đi chính xác với lực cản mạnh hơn.
 
 ::: figure fig:linear-drag-paths {fig=m1-02-linear-drag-paths width=0.9}
-Các đường đi dưới lực cản tuyến tính ở 20 m/s và 45°, với các tốc độ giới hạn 40 m/s, 20 m/s và 10 m/s, và trong chân không (nét đứt). Tầm xa là 27,2 m, 20,0 m và 12,7 m. Mỗi đường đi cong xuống về phía đường thẳng đứng $x = v_{0x}v_t/g$ của nó, được vẽ với $v_t = 10$ m/s và 20 m/s.
+Các đường đi dưới lực cản tuyến tính ở $\qty{20}{m/s}$ và 45°, với các tốc độ giới hạn $\qty{40}{m/s}$, $\qty{20}{m/s}$ và $\qty{10}{m/s}$, và trong chân không (nét đứt). Tầm xa là $\qty{27.2}{m}$, $\qty{20.0}{m}$ và $\qty{12.7}{m}$. Mỗi đường đi cong xuống về phía đường thẳng đứng $x = v_{0x}v_t/g$ của nó, được vẽ với $v_t = \qty{10}{m/s}$ và $\qty{20}{m/s}$.
 :::
 
 ## Lực cản bậc hai: một nghiệm số {#sec:quadratic-drag}
@@ -70,18 +70,18 @@ $$ a_x = -\frac{g}{v_t^2}\,v\,v_x, \qquad a_y = -g - \frac{g}{v_t^2}\,v\,v_y, \q
 
 Giờ mỗi thành phần chứa tốc độ $v$, và $v$ chứa cả hai thành phần. Chuyển động ngang phụ thuộc vào chuyển động thẳng đứng, và kết quả của @sec:independent-components không còn đúng. Các phương trình này không có nghiệm biểu diễn bằng các hàm thông thường, nên ta giải chúng bằng máy tính.
 
-Trạng thái của quả bóng là bốn số $(x, y, v_x, v_y)$, và @eq:quadratic-drag-components cho tốc độ thay đổi của chúng. Một phương pháp số đưa trạng thái tiến lên theo những bước thời gian nhỏ $\Delta t$. Các hình của ta dùng phương pháp Runge-Kutta bậc bốn với $\Delta t = 1$ ms (math3:N1, Chương 13). Ta kiểm tra nó theo hai cách. Khi không có lực cản, nó cho parabol của @eq:projectile-path chính xác đến $10^{-6}$ m. Khi ta chia đôi bước, tầm xa của quả bóng bàn thay đổi chưa đến $10^{-7}$ m. @fig:quadratic-drag-paths cho thấy các đường đi với ba tốc độ giới hạn.
+Trạng thái của quả bóng là bốn số $(x, y, v_x, v_y)$, và @eq:quadratic-drag-components cho tốc độ thay đổi của chúng. Một phương pháp số đưa trạng thái tiến lên theo những bước thời gian nhỏ $\Delta t$. Các hình của ta dùng phương pháp Runge-Kutta bậc bốn với $\Delta t = \qty{1}{ms}$ (math3:N1, Chương 13). Ta kiểm tra nó theo hai cách. Khi không có lực cản, nó cho parabol của @eq:projectile-path chính xác đến $10^{-6}$ m. Khi ta chia đôi bước, tầm xa của quả bóng bàn thay đổi chưa đến $10^{-7}$ m. @fig:quadratic-drag-paths cho thấy các đường đi với ba tốc độ giới hạn.
 
 ::: figure fig:quadratic-drag-paths {fig=m1-02-quadratic-drag-paths interactive=quadratic-drag-paths width=0.9}
-Các đường đi dưới lực cản bậc hai ở 20 m/s và 45°, và trong chân không (nét đứt). Các tốc độ giới hạn là 32,4 m/s (một quả bóng golf), 16 m/s và 8,4 m/s (một quả bóng bàn). Một chấm đánh dấu đỉnh của mỗi đường đi. Khi lực cản tăng, đỉnh dời về phía trước và đoạn rơi dốc hơn.
+Các đường đi dưới lực cản bậc hai ở $\qty{20}{m/s}$ và 45°, và trong chân không (nét đứt). Các tốc độ giới hạn là $\qty{32.4}{m/s}$ (một quả bóng golf), $\qty{16}{m/s}$ và $\qty{8.4}{m/s}$ (một quả bóng bàn). Một chấm đánh dấu đỉnh của mỗi đường đi. Khi lực cản tăng, đỉnh dời về phía trước và đoạn rơi dốc hơn.
 :::
 
 ::: example ex:table-tennis-golf (Một quả bóng bàn và một quả bóng golf)
-Hai quả bóng có kích thước gần như nhau được ném với 20 m/s theo góc 45°. Quả bóng bàn có $m = 2{,}7$ g và $d = 40$ mm [@ittf2022]. Quả bóng golf có $m = 45{,}93$ g và $d = 42{,}67$ mm, các giới hạn của luật [@randa2019]. Tìm tốc độ giới hạn và tầm xa của chúng.
+Hai quả bóng có kích thước gần như nhau được ném với $\qty{20}{m/s}$ theo góc 45°. Quả bóng bàn có $m = \qty{2.7}{g}$ và $d = \qty{40}{mm}$ [@ittf2022]. Quả bóng golf có $m = \qty{45.93}{g}$ và $d = \qty{42.67}{mm}$, các giới hạn của luật [@randa2019]. Tìm tốc độ giới hạn và tầm xa của chúng.
 
-Với quả bóng bàn, diện tích là $A = \pi (\qty{0.040}{m})^2/4 = \qty{1.257e-3}{m^2}$, và @eq:terminal-speed-ball cho $v_t = \sqrt{2 \times 0{,}0027 \times 9{,}81/(0{,}5 \times 1{,}2 \times 1{,}257 \times 10^{-3})}\ \mathrm{m/s} = \qty{8.38}{m/s}$. Với quả bóng golf, $A = \pi (\qty{0.04267}{m})^2/4 = \qty{1.430e-3}{m^2}$ và $v_t = \sqrt{2 \times 0{,}04593 \times 9{,}81/(0{,}5 \times 1{,}2 \times 1{,}430 \times 10^{-3})}\ \mathrm{m/s} = \qty{32.4}{m/s}$. Quả bóng golf nặng gấp 17 lần và có diện tích gần như bằng, nên tốc độ giới hạn của nó lớn hơn khoảng $\sqrt{17} \approx 4$ lần.
+Với quả bóng bàn, diện tích là $A = \pi (\qty{0.040}{m})^2/4 = \qty{1.257e-3}{m^2}$, và @eq:terminal-speed-ball cho $v_t = \sqrt{2 \times \qty{0.0027}{kg} \times \const{g}/(0{,}5 \times \qty{1.2}{kg/m^3} \times \qty{1.257e-3}{m^2})} = \qty{8.38}{m/s}$. Với quả bóng golf, $A = \pi (\qty{0.04267}{m})^2/4 = \qty{1.430e-3}{m^2}$ và $v_t = \sqrt{2 \times \qty{0.04593}{kg} \times \const{g}/(0{,}5 \times \qty{1.2}{kg/m^3} \times \qty{1.430e-3}{m^2})} = \qty{32.4}{m/s}$. Quả bóng golf nặng gấp 17 lần và có diện tích gần như bằng, nên tốc độ giới hạn của nó lớn hơn khoảng $\sqrt{17} \approx 4$ lần.
 
-Nghiệm số cho quả bóng bàn tầm xa 9,59 m và thời gian bay 1,75 s. Với quả bóng golf, nó cho 31,8 m và 2,69 s. Trong chân không, cả hai sẽ bay 40,8 m trong 2,88 s. Quả bóng bàn mất 76 phần trăm tầm xa trong chân không, và quả bóng golf mất 22 phần trăm.
+Nghiệm số cho quả bóng bàn tầm xa $\qty{9.59}{m}$ và thời gian bay $\qty{1.75}{s}$. Với quả bóng golf, nó cho $\qty{31.8}{m}$ và $\qty{2.69}{s}$. Trong chân không, cả hai sẽ bay $\qty{40.8}{m}$ trong $\qty{2.88}{s}$. Quả bóng bàn mất 76 phần trăm tầm xa trong chân không, và quả bóng golf mất 22 phần trăm.
 :::
 
 ## Đường đi không đối xứng {#sec:drag-asymmetry}
@@ -93,7 +93,7 @@ Ta chứng tỏ điều thứ nhất với một quả bóng ném thẳng lên �
 Điều thứ hai đến từ chuyển động ngang. Không khí luôn làm giảm $v_x$, nên quả bóng tiến về phía trước chậm hơn trong nửa sau của chuyến bay so với nửa đầu. Đỉnh của đường đi nằm quá điểm giữa của tầm xa, và quả bóng đi xuống theo một góc dốc hơn góc lúc đi lên.
 
 ::: figure fig:drag-asymmetry {fig=m1-02-drag-asymmetry width=0.9}
-Quả bóng bàn của @ex:table-tennis-golf, sau mỗi khoảng 0,1 s. Nó đi lên trong 0,75 s và rơi trong 1,00 s. Đỉnh ở $x = 5{,}9$ m, bằng 62 phần trăm tầm xa. Các chấm sát nhau ở gần cuối, nơi quả bóng đi xuống theo góc 71° dưới phương ngang với 7,0 m/s, không thấp hơn $v_t$ nhiều.
+Quả bóng bàn của @ex:table-tennis-golf, sau mỗi khoảng $\qty{0.1}{s}$. Nó đi lên trong $\qty{0.75}{s}$ và rơi trong $\qty{1.00}{s}$. Đỉnh ở $x = \qty{5.9}{m}$, bằng 62 phần trăm tầm xa. Các chấm sát nhau ở gần cuối, nơi quả bóng đi xuống theo góc 71° dưới phương ngang với $\qty{7.0}{m/s}$, không thấp hơn $v_t$ nhiều.
 :::
 
 ## Góc tốt nhất nhỏ hơn 45° {#sec:best-angle}
@@ -104,10 +104,10 @@ Với lực cản tuyến tính và $v_0 \ll v_t$, đưa @eq:linear-drag-range v
 
 $$ \theta_\text{best} \approx 45° - 13.5° \times \frac{v_0}{v_t} \quad \text{(linear drag)}. $$ {#eq:best-angle-linear}
 
-Với lực cản bậc hai, nghiệm số cho @fig:best-angle-vs-drag. Góc tốt nhất của quả bóng golf ở 20 m/s là 43,1°, và của quả bóng bàn là 34,8°. Một quả bóng golf thật còn quay ngược, điều này cho nó một lực nâng [@bearman1976] và lại làm thay đổi góc tốt nhất.
+Với lực cản bậc hai, nghiệm số cho @fig:best-angle-vs-drag. Góc tốt nhất của quả bóng golf ở $\qty{20}{m/s}$ là 43,1°, và của quả bóng bàn là 34,8°. Một quả bóng golf thật còn quay ngược, điều này cho nó một lực nâng [@bearman1976] và lại làm thay đổi góc tốt nhất.
 
 ::: figure fig:best-angle-vs-drag {fig=m1-02-best-angle-vs-drag width=0.7}
-Góc ném cho tầm xa lớn nhất, theo $v_0/v_t$, với lực cản tuyến tính và với lực cản bậc hai. Đường chấm chấm là @eq:best-angle-linear. Hai dấu là quả bóng golf và quả bóng bàn của @ex:table-tennis-golf ở 20 m/s.
+Góc ném cho tầm xa lớn nhất, theo $v_0/v_t$, với lực cản tuyến tính và với lực cản bậc hai. Đường chấm chấm là @eq:best-angle-linear. Hai dấu là quả bóng golf và quả bóng bàn của @ex:table-tennis-golf ở $\qty{20}{m/s}$.
 :::
 
 ::: pitfall
@@ -115,7 +115,7 @@ Không khí không chỉ làm ngắn đường đi. Nó làm thay đổi hình d
 :::
 
 ::: check chk:projectiles-in-air
-1. Một quả bóng có $v_t = 40$ m/s. Dưới lực cản bậc hai, gia tốc do không khí bằng bao nhiêu phần của $g$ ở các tốc độ 4 m/s và 40 m/s?
-2. Dưới lực cản tuyến tính, một vật ném với 10 m/s theo góc 60° có thể đi xa nhất bao nhiêu theo phương ngang, nếu $v_t = 5$ m/s?
+1. Một quả bóng có $v_t = \qty{40}{m/s}$. Dưới lực cản bậc hai, gia tốc do không khí bằng bao nhiêu phần của $g$ ở các tốc độ $\qty{4}{m/s}$ và $\qty{40}{m/s}$?
+2. Dưới lực cản tuyến tính, một vật ném với $\qty{10}{m/s}$ theo góc 60° có thể đi xa nhất bao nhiêu theo phương ngang, nếu $v_t = \qty{5}{m/s}$?
 3. Vì sao quả bóng của @fig:drag-asymmetry rơi lâu hơn thời gian nó đi lên?
 :::

@@ -1,0 +1,12 @@
+{
+ "source": "Galileo Galilei, Ms. Gal. 72, folio 116v (Biblioteca Nazionale Centrale, Florence), as read by Drake 1973, Isis 64, 291-305, doi:10.1086/351124",
+ "edition": "https://www.mpiwg-berlin.mpg.de/Galileo_Prototype/HTML/F116_V/F116_V.HTM",
+ "unit": "punto (Galileo's unit of length)",
+ "table_height_punti": 828,
+ "uncertainty_note": "the folio records no uncertainty; the book estimates it from the scatter of the points about d = A sqrt(h)",
+ "columns": {
+  "h_punti": "height of the start of the ball on the inclined plane, in punti",
+  "d_punti": "distance of the landing point from the foot of the table, in punti"
+ },
+ "rows": 5
+}
