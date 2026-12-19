@@ -28,6 +28,10 @@ $$ \left(\frac{\mathrm{d}\mathbf{Q}}{\mathrm{d}t}\right)_S = \left(\frac{\mathrm
 The rule holds for each vector and at each instant, also when $\boldsymbol{\Omega}$ changes with time.
 :::
 
+::: lean der:rotating-derivative
+Lean checks this rule at one instant $t$, in $\mathbb{R}^3$. It assumes that each $\mathbf{e}'_i$ has the derivative $\boldsymbol{\Omega} \times \mathbf{e}'_i$ at $t$ and that each component $Q'_i$ has a derivative at $t$. From these it shows @eq:rotating-derivative at $t$. Only the value of $\boldsymbol{\Omega}$ at $t$ enters, so the rule holds also when $\boldsymbol{\Omega}$ changes. Lean does not need the three vectors to have length 1 or to be at right angles.
+:::
+
 Apply the rule to $\mathbf{Q} = \boldsymbol{\Omega}$. Then $\boldsymbol{\Omega} \times \boldsymbol{\Omega} = \mathbf{0}$, and both frames see the same rate of change $\dot{\boldsymbol{\Omega}}$ of the angular velocity. So we can write $\dot{\boldsymbol{\Omega}}$ with no frame.
 
 ## The acceleration in a rotating frame {#sec:rotating-acceleration}
@@ -48,6 +52,10 @@ $$ \mathbf{a} = \mathbf{a}' + 2\boldsymbol{\Omega} \times \mathbf{v}' + \boldsym
 
 *Step 5: Newton's second law.* In $S$, $m\mathbf{a} = \mathbf{F}$, the sum of the forces of other bodies. Solve @eq:rotating-acceleration for $m\mathbf{a}'$:
 $$ m\mathbf{a}' = \mathbf{F} - 2m\boldsymbol{\Omega} \times \mathbf{v}' - m\boldsymbol{\Omega} \times (\boldsymbol{\Omega} \times \mathbf{r}) - m\dot{\boldsymbol{\Omega}} \times \mathbf{r}. $$ {#eq:rotating-newton}
+:::
+
+::: lean der:rotating-acceleration
+Lean checks Steps 1 to 4 in a model of a rotating frame: three vectors $\mathbf{e}'_i$ in $\mathbb{R}^3$ that change at the rates $\boldsymbol{\Omega} \times \mathbf{e}'_i$, and an angular velocity $\boldsymbol{\Omega}(t)$ with the derivative $\dot{\boldsymbol{\Omega}}$. The body has three coordinates in $S'$ with first and second derivatives at each time. From @der:rotating-derivative, Lean shows @eq:rotating-velocity and @eq:rotating-acceleration at each time. A second theorem, with no label of its own, gives Step 5 from $m\mathbf{a} = \mathbf{F}$.
 :::
 
 If the origin of $S'$ also accelerates, with $\mathbf{A}$, @eq:linear-inertial-force adds the term $-m\mathbf{A}$. The frame of the ground on the Earth is such a frame: the centre of the Earth falls around the Sun and the Moon, and the ground turns about the axis. Section 13.3 showed that the fall leaves only the tides. So for most motions near the ground, @eq:rotating-newton with the turn of the Earth is the equation of motion.
