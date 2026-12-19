@@ -1,7 +1,7 @@
 ---
 title: Bạn đã sẵn sàng chưa?
 source: content/E1-electricity-and-magnetism/00-front/02-e1-are-you-ready.md
-source_hash: "17a5d29b"
+source_hash: "245cab13"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,23 +12,23 @@ Nếu bạn làm đúng từ 12 câu trở lên, hãy bắt đầu với Chươn
 
 ## Lực và chuyển động
 
-1. Một cái hộp khối lượng $2{,}0\ \mathrm{kg}$ nằm yên trên một mặt phẳng nghiêng nhám, nghiêng $30^\circ$ so với phương ngang. Vẽ giản đồ lực của hộp. Tìm phản lực pháp tuyến và lực ma sát tác dụng lên hộp. Dùng $g = 9{,}81\ \mathrm{m/s^2}$.
-2. Một đĩa nhỏ khối lượng $0{,}15\ \mathrm{kg}$ buộc vào một sợi dây dài $0{,}80\ \mathrm{m}$ chuyển động tròn trên một mặt bàn nằm ngang không ma sát, với tốc độ $4{,}0\ \mathrm{m/s}$. Tìm lực căng của dây, và cho biết hướng của nó.
+1. Một cái hộp khối lượng $\qty{2.0}{kg}$ nằm yên trên một mặt phẳng nghiêng nhám, nghiêng $30^\circ$ so với phương ngang. Vẽ giản đồ lực của hộp. Tìm phản lực pháp tuyến và lực ma sát tác dụng lên hộp. Dùng $g = \qty{9.81}{m/s^2}$.
+2. Một đĩa nhỏ khối lượng $\qty{0.15}{kg}$ buộc vào một sợi dây dài $\qty{0.80}{m}$ chuyển động tròn trên một mặt bàn nằm ngang không ma sát, với tốc độ $\qty{4.0}{m/s}$. Tìm lực căng của dây, và cho biết hướng của nó.
 
 ## Công và năng lượng
 
-3. Một lò xo có độ cứng $200\ \mathrm{N/m}$ bị nén một đoạn $0{,}10\ \mathrm{m}$, rồi đẩy một quả bóng khối lượng $0{,}050\ \mathrm{kg}$ trên một mặt phẳng ngang không ma sát. Tìm tốc độ của quả bóng khi nó rời lò xo.
-4. Một hạt trên trục $x$ có thế năng $U(x) = a/x$ với $x > 0$, trong đó $a = 2{,}0\ \mathrm{J\,m}$. Tìm lực tác dụng lên hạt tại $x = 0{,}50\ \mathrm{m}$. Lực hướng về phía $x$ lớn hơn hay nhỏ hơn?
+3. Một lò xo có độ cứng $\qty{200}{N/m}$ bị nén một đoạn $\qty{0.10}{m}$, rồi đẩy một quả bóng khối lượng $\qty{0.050}{kg}$ trên một mặt phẳng ngang không ma sát. Tìm tốc độ của quả bóng khi nó rời lò xo.
+4. Một hạt trên trục $x$ có thế năng $U(x) = a/x$ với $x > 0$, trong đó $a = \qty{2.0}{J m}$. Tìm lực tác dụng lên hạt tại $x = \qty{0.50}{m}$. Lực hướng về phía $x$ lớn hơn hay nhỏ hơn?
 
 ## Dao động và tốc độ biến thiên
 
-5. Một vật khối lượng $0{,}20\ \mathrm{kg}$ gắn vào một lò xo có độ cứng $80\ \mathrm{N/m}$ dao động trên một mặt phẳng ngang không ma sát. Kiểm tra rằng $x(t) = A\cos(\omega t)$ là nghiệm của $m\ddot{x} = -kx$, và tìm $\omega$ và chu kì.
+5. Một vật khối lượng $\qty{0.20}{kg}$ gắn vào một lò xo có độ cứng $\qty{80}{N/m}$ dao động trên một mặt phẳng ngang không ma sát. Kiểm tra rằng $x(t) = A\cos(\omega t)$ là nghiệm của $m\ddot{x} = -kx$, và tìm $\omega$ và chu kì.
 6. Tốc độ của một vật bị hãm bởi một lực cản tỉ lệ với tốc độ của nó tuân theo $\mathrm{d}v/\mathrm{d}t = -v/\tau$, với $v(0) = v_0$. Giải phương trình này. Sau bao lâu thì tốc độ bằng $v_0/2$?
 
 ## Mômen lực và hấp dẫn
 
 7. Một lực $\mathbf{F} = (0, 10, 0)\,\mathrm{N}$ tác dụng tại điểm $\mathbf{r} = (3, 0, 0)\,\mathrm{m}$. Tìm mômen lực $\boldsymbol{\tau} = \mathbf{r} \times \mathbf{F}$ đối với gốc tọa độ. Mômen lực có thay đổi không nếu lực tác dụng tại $(3, 4, 0)\,\mathrm{m}$?
-8. Một vệ tinh khối lượng $500\ \mathrm{kg}$ chuyển động ở khoảng cách $7000\ \mathrm{km}$ tính từ tâm Trái Đất. Tìm lực hấp dẫn tác dụng lên nó, với $GM_\mathrm{E} = 3{,}986 \times 10^{14}\ \mathrm{m^3/s^2}$. Lực thay đổi bao nhiêu lần khi khoảng cách tăng gấp đôi?
+8. Một vệ tinh khối lượng $\qty{500}{kg}$ chuyển động ở khoảng cách $\qty{7000}{km}$ tính từ tâm Trái Đất. Tìm lực hấp dẫn tác dụng lên nó, với $GM_\mathrm{E} = \const[4]{GM_E}$. Lực thay đổi bao nhiêu lần khi khoảng cách tăng gấp đôi?
 
 ## Vectơ và trường
 
