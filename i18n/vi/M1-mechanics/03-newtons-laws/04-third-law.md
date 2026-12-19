@@ -1,7 +1,7 @@
 ---
 title: Định luật 3
 source: content/M1-mechanics/03-newtons-laws/04-third-law.md
-source_hash: "584593fb"
+source_hash: "26904561"
 translator: agent:m1ch03
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ Newton đặt một viên đá nam châm, tức là một nam châm tự nhiên,
 Một nam châm và một cái đinh trên hai xe. (a) Nam châm kéo đinh sang trái và đinh kéo nam châm sang phải với một lực có cùng độ lớn. (b) Xe B có khối lượng bằng một nửa xe A, nên tại mỗi thời điểm gia tốc của nó gấp đôi. Hai xe gặp nhau ở vị trí cách xe A một phần ba khoảng cách ban đầu.
 :::
 
-Hai xe ban đầu đứng yên và được thả ra cùng lúc. Tại mỗi thời điểm hai lực có cùng độ lớn $F$, nên $m_\text{A}a_\text{A} = m_\text{B}a_\text{B}$. Lực tăng lên khi hai xe lại gần nhau, nhưng tỉ số các gia tốc vẫn là $a_\text{B}/a_\text{A} = m_\text{A}/m_\text{B} = 2$. Vì vậy, trong cùng một khoảng thời gian, quãng đường xe B đi được luôn gấp đôi quãng đường xe A đi được. Với khoảng cách ban đầu 0,30 m, xe A đi được 0,10 m và xe B đi được 0,20 m trước khi chúng gặp nhau. Chương 5 cho thấy kết quả này chính là sự bảo toàn động lượng.
+Hai xe ban đầu đứng yên và được thả ra cùng lúc. Tại mỗi thời điểm hai lực có cùng độ lớn $F$, nên $m_\text{A}a_\text{A} = m_\text{B}a_\text{B}$. Lực tăng lên khi hai xe lại gần nhau, nhưng tỉ số các gia tốc vẫn là $a_\text{B}/a_\text{A} = m_\text{A}/m_\text{B} = 2$. Vì vậy, trong cùng một khoảng thời gian, quãng đường xe B đi được luôn gấp đôi quãng đường xe A đi được. Với khoảng cách ban đầu \qty{0.30}{m}, xe A đi được \qty{0.10}{m} và xe B đi được \qty{0.20}{m} trước khi chúng gặp nhau. Chương 5 cho thấy kết quả này chính là sự bảo toàn động lượng.
 
 ## Quyển sách trên bàn
 
@@ -52,13 +52,13 @@ Lên quyển sách có hai lực, $\mathbf{F}_g$ và $\mathbf{F}_N$. Quyển sá
 
 Có một câu đố cũ như sau. Một con ngựa kéo một cỗ xe. Theo định luật 3, cỗ xe kéo ngựa lại với một lực có cùng độ lớn. Vậy hai lực triệt tiêu nhau, và con ngựa không bao giờ kéo được cỗ xe đi. Sai ở đâu?
 
-Cái sai là cộng các lực tác dụng lên hai vật khác nhau. Hãy vẽ một giản đồ lực cho mỗi vật, như trên @fig:horse-and-cart. Cỗ xe chịu lực kéo $T$ của dây về phía trước và lực ma sát $f$ của mặt đường về phía sau. Con ngựa chịu lực kéo $T$ của dây về phía sau và lực đẩy $P$ của mặt đất lên móng về phía trước. Móng ngựa đẩy mặt đất về phía sau với $P$, và mặt đất đẩy con ngựa về phía trước với $P$: đây là cặp lực tương tác thứ ba.
+Cái sai là cộng các lực tác dụng lên hai vật khác nhau. Hãy vẽ một giản đồ lực cho mỗi vật, như trên @fig:horse-and-cart. Cỗ xe chịu lực kéo $F_T$ của dây về phía trước và lực ma sát $F_f$ của mặt đường về phía sau. Con ngựa chịu lực kéo $F_T$ của dây về phía sau và lực đẩy $F_\text{h}$ của mặt đất lên móng về phía trước. Móng ngựa đẩy mặt đất về phía sau với $F_\text{h}$, và mặt đất đẩy con ngựa về phía trước với $F_\text{h}$: đây là cặp lực tương tác thứ ba.
 
 ::: figure fig:horse-and-cart {fig=m1-03-horse-and-cart width=1 alt="Top: a horse pulls a cart through a rope on a road. Below, three free-body diagrams. The cart has the rope pull forward and the road friction back. The horse has the rope pull back and the ground push forward, which is longer. The ground has the push of the hooves back and the friction of the cart wheels forward."}
-Con ngựa và cỗ xe, chỉ vẽ các lực nằm ngang. (a) Bố trí. (b) Cỗ xe: dây kéo nó về phía trước với $T$ = 450 N và mặt đường giữ nó lại với $f$ = 300 N. (c) Con ngựa: dây kéo nó về phía sau với 450 N và mặt đất đẩy nó về phía trước với $P$ = 700 N. (d) Mặt đất: móng ngựa đẩy nó về phía sau với 700 N và bánh xe đẩy nó về phía trước với 300 N. Hai lực của mỗi cặp có cùng màu.
+Con ngựa và cỗ xe, chỉ vẽ các lực nằm ngang. (a) Bố trí. (b) Cỗ xe: dây kéo nó về phía trước với $F_T$ = \qty{450}{N} và mặt đường giữ nó lại với $F_f$ = \qty{300}{N}. (c) Con ngựa: dây kéo nó về phía sau với \qty{450}{N} và mặt đất đẩy nó về phía trước với $F_\text{h}$ = \qty{700}{N}. (d) Mặt đất: móng ngựa đẩy nó về phía sau với \qty{700}{N} và bánh xe đẩy nó về phía trước với \qty{300}{N}. Hai lực của mỗi cặp có cùng màu.
 :::
 
-Lấy một con ngựa 500 kg, một cỗ xe 300 kg và lực ma sát 300 N lên cỗ xe, và cho cả hai tăng tốc với $a = 0{,}50$ m/s². Định luật 2 cho cỗ xe là $T - f = m_\text{xe}a$, nên $T = 300\ \text{N} + 300\ \text{kg} \times 0{,}50\ \text{m/s}^2 = 450$ N. Định luật 2 cho con ngựa là $P - T = m_\text{ngựa}a$, nên $P = 450\ \text{N} + 250\ \text{N} = 700$ N. Con ngựa chuyển động vì mặt đất đẩy nó về phía trước mạnh hơn dây kéo nó về phía sau. Cỗ xe chuyển động vì dây kéo nó về phía trước mạnh hơn mặt đường giữ nó lại. Trên băng, mặt đất không thể đẩy móng ngựa về phía trước với 700 N, và con ngựa bị trượt.
+Lấy một con ngựa \qty{500}{kg}, một cỗ xe \qty{300}{kg} và lực ma sát \qty{300}{N} lên cỗ xe, và cho cả hai tăng tốc với $a = \qty{0.50}{m/s^2}$. Định luật 2 cho cỗ xe là $F_T - F_f = m_\text{xe}a$, nên $F_T = \qty{300}{N} + \qty{300}{kg} \times \qty{0.50}{m/s^2} = \qty{450}{N}$. Định luật 2 cho con ngựa là $F_\text{h} - F_T = m_\text{ngựa}a$, nên $F_\text{h} = \qty{450}{N} + \qty{250}{N} = \qty{700}{N}$. Con ngựa chuyển động vì mặt đất đẩy nó về phía trước mạnh hơn dây kéo nó về phía sau. Cỗ xe chuyển động vì dây kéo nó về phía trước mạnh hơn mặt đường giữ nó lại. Trên băng, mặt đất không thể đẩy móng ngựa về phía trước với \qty{700}{N}, và con ngựa bị trượt.
 
 ## Bước đi
 
@@ -68,7 +68,7 @@ Khi bạn đi bộ, bàn chân đẩy sàn về phía sau nhờ lực ma sát. T
 Bước đi. Bàn chân đẩy sàn về phía sau và xuống dưới, và sàn đẩy bàn chân về phía trước và lên trên với một lực có cùng độ lớn. Thành phần hướng về phía trước là một lực ma sát. Cặp lực này tác dụng lên người đi bộ và lên Trái Đất, nên Trái Đất nhận một lực đẩy bằng như vậy về phía sau, và một gia tốc nhỏ hơn gia tốc của người đi bộ $10^{23}$ lần.
 :::
 
-Lực đẩy của bạn lên sàn cũng làm Trái Đất tăng tốc. Một người đi bộ 70 kg tăng tốc với 1,0 m/s² đẩy Trái Đất về phía sau với 70 N. Trái Đất có khối lượng $5{,}97 \times 10^{24}$ kg, nên gia tốc của nó là $70\ \text{N} / (5{,}97 \times 10^{24}\ \text{kg}) = 1{,}2 \times 10^{-23}$ m/s². Không dụng cụ nào đo được giá trị này, nhưng định luật nói rằng nó có thật.
+Lực đẩy của bạn lên sàn cũng làm Trái Đất tăng tốc. Một người đi bộ \qty{70}{kg} tăng tốc với \qty{1.0}{m/s^2} đẩy Trái Đất về phía sau với \qty{70}{N}. Trái Đất có khối lượng \qty{5.97e24}{kg}, nên gia tốc của nó là $\qty{70}{N} / (\qty{5.97e24}{kg}) = \qty{1.2e-23}{m/s^2}$. Không dụng cụ nào đo được giá trị này, nhưng định luật nói rằng nó có thật.
 
 ## Khi định luật không đúng
 
@@ -77,5 +77,5 @@ Hai điện tích đứng yên đẩy hoặc hút nhau bằng các lực bằng 
 ::: check chk:third-law
 1. Một xe tải và một ô tô nhỏ đâm trực diện vào nhau. Lực nào lớn hơn: lực của xe tải lên ô tô hay lực của ô tô lên xe tải? Vật nào có gia tốc lớn hơn?
 2. Một quyển sách nằm trên bàn. Hãy nêu lực cùng cặp với phản lực pháp tuyến của mặt bàn lên quyển sách.
-3. Một quả táo rơi từ trên cây. Trái Đất kéo quả táo với lực 1,5 N. Quả táo kéo Trái Đất với lực bằng bao nhiêu, và theo hướng nào?
+3. Một quả táo rơi từ trên cây. Trái Đất kéo quả táo với lực \qty{1.5}{N}. Quả táo kéo Trái Đất với lực bằng bao nhiêu, và theo hướng nào?
 :::

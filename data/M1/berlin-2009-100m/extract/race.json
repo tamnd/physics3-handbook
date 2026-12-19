@@ -1,0 +1,95 @@
+{
+ "race": "100 m men, final, IAAF World Championships in Athletics, Berlin",
+ "date": "16 August 2009",
+ "wind_m_s": 0.9,
+ "uncertainty_time_s": 0.02,
+ "times": "from the gun; the 10 m splits from laser distance measurement (Table A), the 20 m splits from video at 50 frames per second (Table 4)",
+ "finalists": [
+  {
+   "place": 1,
+   "athlete": "Usain Bolt",
+   "country": "JAM",
+   "mark_s": 9.58,
+   "reaction_s": 0.146,
+   "lane": 4
+  },
+  {
+   "place": 2,
+   "athlete": "Tyson Gay",
+   "country": "USA",
+   "mark_s": 9.71,
+   "reaction_s": 0.144,
+   "lane": 5
+  },
+  {
+   "place": 3,
+   "athlete": "Asafa Powell",
+   "country": "JAM",
+   "mark_s": 9.84,
+   "reaction_s": 0.134,
+   "lane": 6
+  },
+  {
+   "place": 4,
+   "athlete": "Daniel Bailey",
+   "country": "ANT",
+   "mark_s": 9.93,
+   "reaction_s": 0.129,
+   "lane": 3
+  },
+  {
+   "place": 5,
+   "athlete": "Richard Thompson",
+   "country": "TRI",
+   "mark_s": 9.93,
+   "reaction_s": 0.119,
+   "lane": 8
+  },
+  {
+   "place": 6,
+   "athlete": "Dwain Chambers",
+   "country": "GBR",
+   "mark_s": 10.0,
+   "reaction_s": 0.123,
+   "lane": 1
+  },
+  {
+   "place": 7,
+   "athlete": "Marc Burns",
+   "country": "TRI",
+   "mark_s": 10.0,
+   "reaction_s": 0.165,
+   "lane": 2
+  },
+  {
+   "place": 8,
+   "athlete": "Darvis Patton",
+   "country": "USA",
+   "mark_s": 10.34,
+   "reaction_s": 0.149,
+   "lane": 7
+  }
+ ],
+ "top_speed": {
+  "Bolt": {
+   "v99_m_s": 12.22,
+   "x_v99_m": 51.27,
+   "vmax_m_s": 12.34,
+   "x_vmax_m": 67.9
+  },
+  "Gay": {
+   "v99_m_s": 12.09,
+   "x_v99_m": 52.45,
+   "vmax_m_s": 12.2,
+   "x_vmax_m": 55.23
+  },
+  "Powell": {
+   "v99_m_s": 11.87,
+   "x_v99_m": 52.55,
+   "vmax_m_s": 11.99,
+   "x_vmax_m": 53.75
+  }
+ },
+ "source": "Graubner and Nixdorf 2011, New Studies in Athletics 26:1/2, 19-53, Tables 3, 4, A and D",
+ "source_sha256": "1f1b7e4e9cf38fd57de354e68d683411d886358bdb0d96172779ae6704d5da24"
+}

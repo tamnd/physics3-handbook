@@ -25,9 +25,9 @@
 '$\mathbf{F}_\mathrm{ground}$': '$\mathbf{F}_\mathrm{ground}$'
 '$F_\text{net}/m\,(\mathrm{N/kg})$': '$F_\text{net}/m\,(\mathrm{N/kg})$'
 '(b)~net force of the model': '(b)~hợp lực của mô hình'
-'Euler, $h = 0.5$ s': 'Euler, $h = 0{,}5$ s'
-'Euler, $h = 0.1$ s': 'Euler, $h = 0{,}1$ s'
-'midpoint, $h = 0.5$ s': 'điểm giữa, $h = 0{,}5$ s'
+'Euler, $\Delta t = 0.5$ s': 'Euler, $\Delta t = 0{,}5$ s'
+'Euler, $\Delta t = 0.1$ s': 'Euler, $\Delta t = 0{,}1$ s'
+'midpoint, $\Delta t = 0.5$ s': 'điểm giữa, $\Delta t = 0{,}5$ s'
 '$\text{error of}\ v\ \text{at}\ 2\ \mathrm{s}\,(\mathrm{m/s})$': '$\text{sai số của}\ v\ \text{tại}\ 2\ \mathrm{s}\,(\mathrm{m/s})$'
 # The alt texts.
 'Log-log plot of the error of Euler and of the midpoint method against the step.': 'Đồ thị log-log của sai số của phương pháp Euler và của phương pháp điểm giữa theo bước thời gian.'

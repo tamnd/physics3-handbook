@@ -1,7 +1,7 @@
 ---
 title: Lực và khối lượng
 source: content/M1-mechanics/03-newtons-laws/02-force-and-mass.md
-source_hash: "7cfc7f3b"
+source_hash: "77c55f57"
 translator: agent:m1ch03
 reviewed_by: ""
 ---
@@ -12,10 +12,10 @@ reviewed_by: ""
 
 Ở trường phổ thông, bạn đã gặp lực như một lực đẩy hay một lực kéo (S14, Chương 8). Một lực đẩy hay lực kéo luôn đến từ một vật thứ hai: bàn tay, sợi dây, mặt sàn, Trái Đất. Nó có độ lớn và có hướng. Ta đo nó bằng một lò xo, vì lò xo kéo càng mạnh thì giãn càng nhiều.
 
-Lấy một lò xo và đánh dấu chiều dài của nó khi không bị kéo. Khi độ giãn của lò xo có một giá trị định trước, chẳng hạn 5,0 cm, ta gọi lực kéo của nó là một đơn vị lực. Bây giờ treo một vòng nhỏ vào hai lò xo như thế đặt cạnh nhau, mỗi lò xo cùng giãn 5,0 cm. Lực kéo lên vòng là hai đơn vị. Với ba lò xo, lực kéo là ba đơn vị. Lực kế là một lò xo có độ giãn được khắc vạch theo các lực kéo như vậy, như trên @fig:spring-scale-calibration.
+Lấy một lò xo và đánh dấu chiều dài của nó khi không bị kéo. Khi độ giãn của lò xo có một giá trị định trước, chẳng hạn \qty{5.0}{cm}, ta gọi lực kéo của nó là một đơn vị lực. Bây giờ treo một vòng nhỏ vào hai lò xo như thế đặt cạnh nhau, mỗi lò xo cùng giãn \qty{5.0}{cm}. Lực kéo lên vòng là hai đơn vị. Với ba lò xo, lực kéo là ba đơn vị. Lực kế là một lò xo có độ giãn được khắc vạch theo các lực kéo như vậy, như trên @fig:spring-scale-calibration.
 
 ::: figure fig:spring-scale-calibration {fig=m1-03-spring-scale-calibration width=1 alt="Left: a scale spring pulls a ring down against one, two and three reference springs. Right: points of stretch against force from 0 to 5 units lie on a straight line through the origin, with small error bars."}
-Hiệu chuẩn một lực kế. (a) Lò xo của lực kế giữ một vòng nhỏ, ngược với $n$ lò xo mẫu, mỗi lò xo mẫu giãn đúng độ dài đơn vị của nó. (b) Độ giãn của lò xo lực kế theo $n$. Các điểm được tính cho một lò xo giãn 2,0 cm cho mỗi đơn vị, với sai số 2 mm ở mỗi lần đọc. Đường thẳng qua gốc nằm trong các thanh sai số, nên lò xo này tuyến tính trong khoảng đo này.
+Hiệu chuẩn một lực kế. (a) Lò xo của lực kế giữ một vòng nhỏ, ngược với $n$ lò xo mẫu, mỗi lò xo mẫu giãn đúng độ dài đơn vị của nó. (b) Độ giãn của lò xo lực kế theo $n$. Các điểm được tính cho một lò xo giãn \qty{2.0}{cm} cho mỗi đơn vị, với sai số \qty{2}{mm} ở mỗi lần đọc. Đường thẳng qua gốc nằm trong các thanh sai số, nên lò xo này tuyến tính trong khoảng đo này.
 :::
 
 Phép hiệu chuẩn không dựa vào một định luật nào của lò xo. Nó chỉ dùng một sự kiện: các lò xo giống nhau, giãn như nhau, thì kéo như nhau. Một lò xo tuân theo định luật Hooke, với độ giãn tỉ lệ với lực kéo, thì dễ đọc, và Chương 4 sẽ nghiên cứu nó. Một lò xo không tuân theo định luật Hooke vẫn dùng được: bạn đọc độ giãn của nó trên đường cong hiệu chuẩn.
@@ -36,13 +36,13 @@ $$ \mathbf{F}_\text{net} = \mathbf{F}_1 + \mathbf{F}_2 + \cdots + \mathbf{F}_n =
 Bạn cộng các lực như cộng các độ dịch chuyển (Chương 2 của tập này): cộng các thành phần $x$, cộng các thành phần $y$, rồi dựng tổng từ hai kết quả đó. @fig:force-sum cho thấy ba lực tác dụng lên một vòng nhỏ và tổng của chúng. Một vật có hợp lực tác dụng lên nó bằng không thì ở trạng thái cân bằng, dù từng lực riêng có thể lớn. Chương 10 nghiên cứu các vật cân bằng.
 
 ::: figure fig:force-sum {fig=m1-03-force-sum width=1 alt="Left: three arrows from one point, of 4.0 newtons along x, 3.0 newtons along y, and 2.0 newtons down and to the left. Right: the same arrows placed head to tail, with the sum drawn from the first tail to the last head, 3.0 newtons at 31.5 degrees above the x axis."}
-Tổng của ba lực tác dụng lên một vòng nhỏ. (a) Các lực $\mathbf{F}_1$ (4,0 N theo $x$), $\mathbf{F}_2$ (3,0 N theo $y$) và $\mathbf{F}_3$ (2,0 N ở góc 225°). (b) Đặt nối đuôi nhau, tổng là $\mathbf{F}_\text{net}$ = (2,59 N; 1,59 N), có độ lớn 3,03 N, ở góc 31,5° phía trên trục $x$.
+Tổng của ba lực tác dụng lên một vòng nhỏ. (a) Các lực $\mathbf{F}_1$ (\qty{4.0}{N} theo $x$), $\mathbf{F}_2$ (\qty{3.0}{N} theo $y$) và $\mathbf{F}_3$ (\qty{2.0}{N} ở góc \qty{225}{\degree}). (b) Đặt nối đuôi nhau, tổng là $\mathbf{F}_\text{net}$ = (\qty{2.59}{N}; \qty{1.59}{N}), có độ lớn \qty{3.03}{N}, ở góc \qty{31.5}{\degree} phía trên trục $x$.
 :::
 
 ::: example ex:three-forces (Tổng của ba lực)
 Vòng nhỏ trên @fig:force-sum chịu ba lực ghi trong chú thích hình. Các thành phần của hợp lực là tổng các thành phần của các lực:
 $$ F_{\text{net},x} = F_{1x} + F_{2x} + F_{3x}, \qquad F_{\text{net},y} = F_{1y} + F_{2y} + F_{3y}. $$
-Vậy $F_{\text{net},x} = 4{,}0 + 0 + 2{,}0\cos 225^\circ = 4{,}0 - 1{,}41 = 2{,}59$ N, và $F_{\text{net},y} = 0 + 3{,}0 + 2{,}0\sin 225^\circ = 3{,}0 - 1{,}41 = 1{,}59$ N. Độ lớn là $\sqrt{2{,}59^2 + 1{,}59^2}$ N = 3,03 N, và hướng ở góc $\arctan(1{,}59/2{,}59) = 31{,}5^\circ$ phía trên trục $x$. Một lực thứ tư 3,03 N ở góc $211{,}5^\circ$ giữ vòng ở trạng thái cân bằng.
+Vậy $F_{\text{net},x} = \qty{4.0}{N} + 0 + \qty{2.0}{N}\cos 225^\circ = \qty{4.0}{N} - \qty{1.41}{N} = \qty{2.59}{N}$, và $F_{\text{net},y} = 0 + \qty{3.0}{N} + \qty{2.0}{N}\sin 225^\circ = \qty{3.0}{N} - \qty{1.41}{N} = \qty{1.59}{N}$. Với các thành phần trước khi làm tròn, độ lớn là $\sqrt{(\qty{2.586}{N})^2 + (\qty{1.586}{N})^2} = \qty{3.03}{N}$, và hướng ở góc $\arctan(1{,}586/2{,}586) = 31{,}5^\circ$ phía trên trục $x$. Một lực thứ tư \qty{3.03}{N} ở góc $211{,}5^\circ$ giữ vòng ở trạng thái cân bằng.
 :::
 
 ## Đo khối lượng bằng gia tốc
@@ -52,7 +52,7 @@ Sút một quả bóng đá và một quả bóng bowling với cùng một cú 
 Dùng một lò xo có độ giãn định trước để kéo một xe mẫu, sao cho lực mỗi lần đều như nhau. Đo gia tốc $a_0$ của xe. Bây giờ dùng cùng lò xo đó, với cùng độ giãn, kéo một xe thứ hai, và đo gia tốc $a$ của nó. @fig:mass-by-acceleration cho thấy hai lần chạy. Thí nghiệm cho thấy tỉ số $a_0/a$ không phụ thuộc vào độ lớn của lực: kéo bằng hai lò xo thì cả hai gia tốc đều tăng gấp đôi. Vậy tỉ số này là một tính chất của hai xe.
 
 ::: figure fig:mass-by-acceleration {fig=m1-03-mass-by-acceleration width=1 alt="Two rows. In each row a hand pulls a cart with a spring of the same stretch. The top cart is the standard of 1.00 kilogram and has an acceleration arrow of 0.60 metres per second squared. The bottom cart is larger and has a shorter arrow of 0.40 metres per second squared."}
-Đo khối lượng bằng gia tốc. Cùng một lò xo, với cùng độ giãn, kéo một xe mẫu 1,00 kg và một xe chưa biết khối lượng. Xe mẫu tăng tốc với 0,60 m/s², xe kia với 0,40 m/s², nên khối lượng chưa biết là $1{,}00 \times 0{,}60/0{,}40 = 1{,}50$ kg.
+Đo khối lượng bằng gia tốc. Cùng một lò xo, với cùng độ giãn, kéo một xe mẫu \qty{1.00}{kg} và một xe chưa biết khối lượng. Xe mẫu tăng tốc với \qty{0.60}{m/s^2}, xe kia với \qty{0.40}{m/s^2}, nên khối lượng chưa biết là $1{,}00 \times 0{,}60/0{,}40 = \qty{1.50}{kg}$.
 :::
 
 ::: definition def:mass (Khối lượng)
@@ -77,7 +77,7 @@ Cân Kibble, không theo tỉ lệ. (a) Chế độ cân: lực từ tác dụng
 :::
 
 ::: check chk:force-and-mass
-1. Một lò xo giãn 3,0 cm dưới một đơn vị lực. Nếu lò xo tuyến tính, dưới 2,5 đơn vị lực nó giãn bao nhiêu?
-2. Một lò xo gây cho một xe 2,0 kg gia tốc 0,90 m/s². Cùng lò xo đó, với cùng độ giãn, gây cho một xe thứ hai gia tốc 0,30 m/s². Khối lượng của xe thứ hai là bao nhiêu?
-3. Hai lực 5,0 N tác dụng lên một vật, một lực theo chiều $+x$ và một lực hợp với nó góc 120°. Hợp lực có độ lớn và hướng thế nào?
+1. Một lò xo giãn \qty{3.0}{cm} dưới một đơn vị lực. Nếu lò xo tuyến tính, dưới 2,5 đơn vị lực nó giãn bao nhiêu?
+2. Một lò xo gây cho một xe \qty{2.0}{kg} gia tốc \qty{0.90}{m/s^2}. Cùng lò xo đó, với cùng độ giãn, gây cho một xe thứ hai gia tốc \qty{0.30}{m/s^2}. Khối lượng của xe thứ hai là bao nhiêu?
+3. Hai lực \qty{5.0}{N} tác dụng lên một vật, một lực theo chiều $+x$ và một lực hợp với nó góc \qty{120}{\degree}. Hợp lực có độ lớn và hướng thế nào?
 :::
