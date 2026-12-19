@@ -1,17 +1,17 @@
 ---
 title: Bài tập
 source: content/M1-mechanics/06-work-and-energy/exercises.md
-source_hash: "9ff75fa7"
+source_hash: "f6db6e6c"
 translator: agent:m1ch06
 reviewed_by: ""
 ---
 
-Lấy $g = 9{,}81\,\mathrm{m/s^2}$. Ghi mỗi đáp số với số chữ số có nghĩa của dữ liệu.
+Lấy $g = \qty{9.81}{m/s^2}$. Ghi mỗi đáp số với số chữ số có nghĩa của dữ liệu.
 
 ## Công và động năng
 
 ::: exercise exr:force-at-angle {level=1 kind=computation}
-Bạn kéo một chiếc vali đi 40 m trên sàn phẳng bằng một sợi dây đeo hợp với phương ngang góc $35^\circ$ về phía trên, như @fig:exr-force-at-angle cho thấy. Lực căng của dây đeo là 60 N, và vali chuyển động với vận tốc không đổi. (a) Lực căng thực hiện một công bằng bao nhiêu? (b) Lực ma sát thực hiện một công bằng bao nhiêu? (c) Trọng lượng và phản lực pháp tuyến thực hiện công bằng bao nhiêu?
+Bạn kéo một chiếc vali đi \qty{40}{m} trên sàn phẳng bằng một sợi dây đeo hợp với phương ngang góc $35^\circ$ về phía trên, như @fig:exr-force-at-angle cho thấy. Lực căng của dây đeo là \qty{60}{N}, và vali chuyển động với vận tốc không đổi. (a) Lực căng thực hiện một công bằng bao nhiêu? (b) Lực ma sát thực hiện một công bằng bao nhiêu? (c) Trọng lượng và phản lực pháp tuyến thực hiện công bằng bao nhiêu?
 :::
 
 ::: figure fig:exr-force-at-angle {fig=m1-06-exr-force-at-angle width=0.5}
@@ -19,19 +19,19 @@ Một chiếc vali được kéo trên sàn phẳng bằng một sợi dây đeo
 :::
 
 ::: exercise exr:bridge-throw {level=1 kind=computation}
-Bạn đứng trên một cây cầu cao 20 m so với mặt sông và ném một hòn đá với tốc độ 5,0 m/s. Bỏ qua không khí. (a) Hòn đá chạm mặt nước với tốc độ bao nhiêu nếu bạn ném thẳng xuống? (b) Tốc độ đó bằng bao nhiêu nếu bạn ném thẳng lên? (c) Tốc độ đó bằng bao nhiêu nếu bạn ném theo phương ngang?
+Bạn đứng trên một cây cầu cao \qty{20}{m} so với mặt sông và ném một hòn đá với tốc độ \qty{5.0}{m/s}. Bỏ qua không khí. (a) Hòn đá chạm mặt nước với tốc độ bao nhiêu nếu bạn ném thẳng xuống? (b) Tốc độ đó bằng bao nhiêu nếu bạn ném thẳng lên? (c) Tốc độ đó bằng bao nhiêu nếu bạn ném theo phương ngang?
 :::
 
 ::: exercise exr:spring-energy-ratio {level=1 kind=computation}
-Một lò xo bị kéo dãn 2,0 cm tích trữ 0,10 J. (a) Độ cứng của lò xo bằng bao nhiêu? (b) Khi dãn 6,0 cm, lò xo tích trữ bao nhiêu năng lượng? (c) Tay bạn thực hiện một công bằng bao nhiêu để kéo dãn lò xo từ 2,0 cm đến 6,0 cm?
+Một lò xo bị kéo dãn \qty{2.0}{cm} tích trữ \qty{0.10}{J}. (a) Độ cứng của lò xo bằng bao nhiêu? (b) Khi dãn \qty{6.0}{cm}, lò xo tích trữ bao nhiêu năng lượng? (c) Tay bạn thực hiện một công bằng bao nhiêu để kéo dãn lò xo từ \qty{2.0}{cm} đến \qty{6.0}{cm}?
 :::
 
 ::: exercise exr:stopping-distance {level=2 kind=context}
-Người lái xe cần 1,0 s để phản ứng trước khi phanh bắt đầu tác dụng, và sau đó phanh cho $\mu = 0{,}7$ trên đường khô, như trong @ex:braking-distance. (a) Tìm quãng đường dừng xe, tức tổng của quãng đường phản ứng và quãng đường phanh, ở 30 km/h, 50 km/h và 100 km/h. (b) Một em nhỏ bước xuống đường ở phía trước xe 20 m. Ở 30 km/h, xe có dừng kịp không? Ở 50 km/h, khi đến chỗ em nhỏ, xe vẫn còn chạy nhanh bao nhiêu?
+Người lái xe cần \qty{1.0}{s} để phản ứng trước khi phanh bắt đầu tác dụng, và sau đó phanh cho $\mu = 0{,}7$ trên đường khô, như trong @ex:braking-distance. (a) Tìm quãng đường dừng xe, tức tổng của quãng đường phản ứng và quãng đường phanh, ở \qty{30}{km/h}, \qty{50}{km/h} và \qty{100}{km/h}. (b) Một em nhỏ bước xuống đường ở phía trước xe \qty{20}{m}. Ở \qty{30}{km/h}, xe có dừng kịp không? Ở \qty{50}{km/h}, khi đến chỗ em nhỏ, xe vẫn còn chạy nhanh bao nhiêu?
 :::
 
 ::: exercise exr:incline-work {level=2 kind=computation}
-Bạn đẩy một cái thùng 15 kg từ trạng thái nghỉ đi lên 3,0 m trên một mặt dốc nghiêng $25^\circ$ bằng một lực nằm ngang 120 N, như @fig:exr-incline-work cho thấy. Hệ số ma sát trượt là 0,20. Tìm công của từng lực tác dụng lên thùng, công toàn phần, và tốc độ của thùng sau 3,0 m.
+Bạn đẩy một cái thùng \qty{15}{kg} từ trạng thái nghỉ đi lên \qty{3.0}{m} trên một mặt dốc nghiêng $25^\circ$ bằng một lực nằm ngang \qty{120}{N}, như @fig:exr-incline-work cho thấy. Hệ số ma sát trượt là 0,20. Tìm công của từng lực tác dụng lên thùng, công toàn phần, và tốc độ của thùng sau \qty{3.0}{m}.
 :::
 
 ::: figure fig:exr-incline-work {fig=m1-06-exr-incline-work width=0.9}
@@ -39,17 +39,17 @@ Bạn đẩy một cái thùng 15 kg từ trạng thái nghỉ đi lên 3,0 m tr
 :::
 
 ::: exercise exr:sprinter-energy {level=1 kind=estimation}
-Ước lượng động năng của một vận động viên chạy nước rút 80 kg ở tốc độ lớn nhất 12 m/s. Đổi động năng đó ra calo thực phẩm (1 kcal = 4184 J). Các cơ biến khoảng một phần tư năng lượng thức ăn mà chúng dùng thành công. Bao nhiêu năng lượng thức ăn đi vào tốc độ? So sánh với một quả chuối, khoảng 100 kcal.
+Ước lượng động năng của một vận động viên chạy nước rút \qty{80}{kg} ở tốc độ lớn nhất \qty{12}{m/s}. Đổi động năng đó ra calo thực phẩm (\qty{1}{kcal} = \qty{4184}{J}). Các cơ biến khoảng một phần tư năng lượng thức ăn mà chúng dùng thành công. Bao nhiêu năng lượng thức ăn đi vào tốc độ? So sánh với một quả chuối, khoảng \qty{100}{kcal}.
 :::
 
 ## Thế năng và sự bảo toàn
 
 ::: exercise exr:block-spring-rough {level=2 kind=computation}
-Một vật 0,50 kg được gắn với một lò xo có $k = 80\,\mathrm{N/m}$, như @fig:exr-block-spring-rough cho thấy. Bạn nén lò xo 0,20 m rồi thả vật từ trạng thái nghỉ. Hệ số ma sát trượt giữa vật và sàn là 0,30. (a) Vật chuyển động nhanh bao nhiêu khi lò xo đi qua chiều dài tự nhiên? (b) Vật đi quá chiều dài tự nhiên bao xa trước khi dừng lại trong một khoảnh khắc?
+Một vật \qty{0.50}{kg} được gắn với một lò xo có $k = \qty{80}{N/m}$, như @fig:exr-block-spring-rough cho thấy. Bạn nén lò xo \qty{0.20}{m} rồi thả vật từ trạng thái nghỉ. Hệ số ma sát trượt giữa vật và sàn là 0,30. (a) Vật chuyển động nhanh bao nhiêu khi lò xo đi qua chiều dài tự nhiên? (b) Vật đi quá chiều dài tự nhiên bao xa trước khi dừng lại trong một khoảnh khắc?
 :::
 
 ::: figure fig:exr-block-spring-rough {fig=m1-06-exr-block-spring-rough width=0.5}
-Một vật trên sàn nhám, gắn với một lò xo đang bị nén 0,20 m (@exr:block-spring-rough).
+Một vật trên sàn nhám, gắn với một lò xo đang bị nén \qty{0.20}{m} (@exr:block-spring-rough).
 :::
 
 ::: exercise exr:pendulum-peg {level=2 kind=derivation}
@@ -61,11 +61,11 @@ Một con lắc được thả khi dây nằm ngang; một cái chốt P ở dư
 :::
 
 ::: exercise exr:chain-off-table {level=2 kind=derivation}
-Một sợi xích đồng chất có chiều dài $L = 1{,}0\,\mathrm{m}$ nằm trên một mặt bàn nhẵn, với một đoạn dài $a = 0{,}20\,\mathrm{m}$ buông thõng qua mép bàn. Bạn thả sợi xích từ trạng thái nghỉ. Tìm tốc độ của sợi xích khi mắt xích cuối cùng rời khỏi mặt bàn. Chọn gốc của $U_g$ tại mặt bàn, và tìm thế năng của phần buông thõng từ độ cao của khối tâm phần đó.
+Một sợi xích đồng chất có chiều dài $L = \qty{1.0}{m}$ nằm trên một mặt bàn nhẵn, với một đoạn dài $a = \qty{0.20}{m}$ buông thõng qua mép bàn. Bạn thả sợi xích từ trạng thái nghỉ. Tìm tốc độ của sợi xích khi mắt xích cuối cùng rời khỏi mặt bàn. Chọn gốc của $U_g$ tại mặt bàn, và tìm thế năng của phần buông thõng từ độ cao của khối tâm phần đó.
 :::
 
 ::: exercise exr:coaster-friction-start {level=2 kind=context}
-Một nhà thiết kế dự định làm một vòng nhào lộn bán kính $R = 5{,}0\,\mathrm{m}$, như trong @ex:loop-least-height và @fig:exr-coaster-friction-start. Các phép đo trên một tàu lượn tương tự cho thấy lực ma sát và không khí lấy đi 10 phần trăm năng lượng $mgh$ lúc xuất phát trước khi đoàn tàu đến đỉnh vòng. Ở đây $h$ là độ cao của điểm xuất phát so với điểm thấp nhất của vòng. Điểm xuất phát thấp nhất để đoàn tàu vẫn bám đường ray ở đỉnh vòng là bao nhiêu? Độ cao đó lớn hơn đáp số khi không có ma sát bao nhiêu? Các tàu lượn thật còn xuất phát cao hơn nữa. Hãy nêu một lí do.
+Một nhà thiết kế dự định làm một vòng nhào lộn bán kính $R = \qty{5.0}{m}$, như trong @ex:loop-least-height và @fig:exr-coaster-friction-start. Các phép đo trên một tàu lượn tương tự cho thấy lực ma sát và không khí lấy đi 10 phần trăm năng lượng $mgh$ lúc xuất phát trước khi đoàn tàu đến đỉnh vòng. Ở đây $h$ là độ cao của điểm xuất phát so với điểm thấp nhất của vòng. Điểm xuất phát thấp nhất để đoàn tàu vẫn bám đường ray ở đỉnh vòng là bao nhiêu? Độ cao đó lớn hơn đáp số khi không có ma sát bao nhiêu? Các tàu lượn thật còn xuất phát cao hơn nữa. Hãy nêu một lí do.
 :::
 
 ::: figure fig:exr-coaster-friction-start {fig=m1-06-exr-coaster-friction-start width=0.5}
@@ -81,11 +81,11 @@ là một thế năng của $\mathbf{F}$, tức là $F_x = -\partial U/\partial 
 ## Giản đồ năng lượng, công suất và hệ
 
 ::: exercise exr:lift-power {level=1 kind=computation}
-Một thang máy nâng một vật 50 kg lên với tốc độ không đổi 1,0 m/s. (a) Dây cáp cung cấp cho vật một công suất bằng bao nhiêu? (b) Động cơ có hiệu suất 70 phần trăm. Động cơ tiêu thụ một công suất điện bằng bao nhiêu? (c) Thang máy cần bao lâu để nâng vật lên 12 m, và nó dùng bao nhiêu năng lượng điện?
+Một thang máy nâng một vật \qty{50}{kg} lên với tốc độ không đổi \qty{1.0}{m/s}. (a) Dây cáp cung cấp cho vật một công suất bằng bao nhiêu? (b) Động cơ có hiệu suất 70 phần trăm. Động cơ tiêu thụ một công suất điện bằng bao nhiêu? (c) Thang máy cần bao lâu để nâng vật lên \qty{12}{m}, và nó dùng bao nhiêu năng lượng điện?
 :::
 
 ::: exercise exr:read-energy-diagram {level=2 kind=computation}
-Một vật 2,0 kg chuyển động dọc theo trục $x$ với thế năng cho trên @fig:exr-read-energy-diagram. (a) Chỉ ra các vị trí cân bằng, và cho biết vị trí nào là cân bằng bền, cân bằng không bền hay cân bằng phiếm định. (b) Vật xuất phát tại $x = 4{,}5\,\mathrm{m}$ với $E = 2{,}0\,\mathrm{J}$. Vật chuyển động giữa hai vị trí nào, và tốc độ lớn nhất của nó bằng bao nhiêu? (c) Năng lượng nhỏ nhất để một vật ở $x = 4{,}5\,\mathrm{m}$ đến được $x = 7{,}5\,\mathrm{m}$ là bao nhiêu? (d) Một vật có $E = 3{,}5\,\mathrm{J}$ xuất phát tại $x = 1{,}5\,\mathrm{m}$ và chuyển động sang phải. Mô tả chuyển động của nó.
+Một vật \qty{2.0}{kg} chuyển động dọc theo trục $x$ với thế năng cho trên @fig:exr-read-energy-diagram. (a) Chỉ ra các vị trí cân bằng, và cho biết vị trí nào là cân bằng bền, cân bằng không bền hay cân bằng phiếm định. (b) Vật xuất phát tại $x = \qty{4.5}{m}$ với $E = \qty{2.0}{J}$. Vật chuyển động giữa hai vị trí nào, và tốc độ lớn nhất của nó bằng bao nhiêu? (c) Năng lượng nhỏ nhất để một vật ở $x = \qty{4.5}{m}$ đến được $x = \qty{7.5}{m}$ là bao nhiêu? (d) Một vật có $E = \qty{3.5}{J}$ xuất phát tại $x = \qty{1.5}{m}$ và chuyển động sang phải. Mô tả chuyển động của nó.
 :::
 
 ::: figure fig:exr-read-energy-diagram {fig=m1-06-exr-read-energy-diagram width=0.8}
@@ -93,11 +93,11 @@ Một thế năng $U(x)$ có hai hố thế, một ngọn đồi và một đo�
 :::
 
 ::: exercise exr:quartic-well {level=2 kind=computation}
-Một vật khối lượng $m = 0{,}50\,\mathrm{kg}$ chuyển động trên một đường thẳng với $U(x) = cx^4$, trong đó $c = 2{,}0\,\mathrm{J/m^4}$. (a) Tìm các điểm quay lui khi $E = 0{,}50\,\mathrm{J}$. (b) Đặt $x = Au$ trong @eq:period-integral, với $A$ là biên độ, và chứng minh rằng chu kì tỉ lệ với $1/A$. (c) Có thể dùng @eq:small-oscillation tại $x = 0$ không? Chu kì thay đổi thế nào khi biên độ dần tới không?
+Một vật khối lượng $m = \qty{0.50}{kg}$ chuyển động trên một đường thẳng với $U(x) = cx^4$, trong đó $c = \qty{2.0}{J/m^4}$. (a) Tìm các điểm quay lui khi $E = \qty{0.50}{J}$. (b) Đặt $x = Au$ trong @eq:period-integral, với $A$ là biên độ, và chứng minh rằng chu kì tỉ lệ với $1/A$. (c) Có thể dùng @eq:small-oscillation tại $x = 0$ không? Chu kì thay đổi thế nào khi biên độ dần tới không?
 :::
 
 ::: exercise exr:car-power-100 {level=2 kind=context}
-Một ô tô 1500 kg chạy với tốc độ không đổi 100 km/h trên đường phẳng, không có gió, như @fig:exr-car-power-100 cho thấy. Xe có $C_\mathrm{D}A = 0{,}65\,\mathrm{m^2}$, không khí có $\rho = 1{,}2\,\mathrm{kg/m^3}$, và lốp xe có $C_\text{rr} = 0{,}010$. (a) Tìm lực cản của không khí và lực cản lăn. (b) Các bánh xe phải cung cấp một công suất bằng bao nhiêu? (c) Động cơ biến 30 phần trăm năng lượng của nhiên liệu thành công ở các bánh xe, và mỗi lít xăng cháy cho khoảng 34 MJ. Xe dùng bao nhiêu lít xăng cho 100 km? (d) Ở 130 km/h, công suất tăng lên bao nhiêu lần?
+Một ô tô \qty{1500}{kg} chạy với tốc độ không đổi \qty{100}{km/h} trên đường phẳng, không có gió, như @fig:exr-car-power-100 cho thấy. Xe có $C_\mathrm{D}A = \qty{0.65}{m^2}$, không khí có $\rho = \qty{1.2}{kg/m^3}$, và lốp xe có $C_\text{rr} = 0{,}010$. (a) Tìm lực cản của không khí và lực cản lăn. (b) Các bánh xe phải cung cấp một công suất bằng bao nhiêu? (c) Động cơ biến 30 phần trăm năng lượng của nhiên liệu thành công ở các bánh xe, và mỗi lít xăng cháy cho khoảng \qty{34}{MJ}. Xe dùng bao nhiêu lít xăng cho \qty{100}{km}? (d) Ở \qty{130}{km/h}, công suất tăng lên bao nhiêu lần?
 :::
 
 ::: figure fig:exr-car-power-100 {fig=m1-06-exr-car-power-100 width=0.6}
@@ -109,7 +109,7 @@ Giản đồ lực của một ô tô chuyển động với vận tốc không 
 :::
 
 ::: exercise exr:crash-pulse-data {level=2 kind=data}
-Dùng dữ liệu của @lab:crash-pulse. (a) Tìm thời điểm mà tốc độ của khoang xe bằng không, và quãng đường $x_\text{max}$ mà khoang xe đã đi được đến lúc đó. (b) Tìm gia tốc trung bình của khoang xe trong khoảng thời gian đó, và gia tốc trung bình trên quãng đường đó, $v_0^2/(2x_\text{max})$. Ghi cả hai theo đơn vị $g$, và giải thích vì sao chúng khác nhau. (c) Một người lái có thắt dây an toàn đi về phía trước 0,20 m so với khoang xe trước khi dây an toàn và túi khí giữ cô lại. Tìm gia tốc trung bình của cô trên quãng đường dừng của cô. (d) Một ô tô có vùng biến dạng ngắn bằng một nửa dừng lại từ cùng tốc độ. Lực trung bình thay đổi thế nào?
+Dùng dữ liệu của @lab:crash-pulse. (a) Tìm thời điểm mà tốc độ của khoang xe bằng không, và quãng đường $x_\text{max}$ mà khoang xe đã đi được đến lúc đó. (b) Tìm gia tốc trung bình của khoang xe trong khoảng thời gian đó, và gia tốc trung bình trên quãng đường đó, $v_0^2/(2x_\text{max})$. Ghi cả hai theo đơn vị $g$, và giải thích vì sao chúng khác nhau. (c) Một người lái có thắt dây an toàn đi về phía trước \qty{0.20}{m} so với khoang xe trước khi dây an toàn và túi khí giữ cô lại. Tìm gia tốc trung bình của cô trên quãng đường dừng của cô. (d) Một ô tô có vùng biến dạng ngắn bằng một nửa dừng lại từ cùng tốc độ. Lực trung bình thay đổi thế nào?
 :::
 
 ::: exercise exr:pendulum-period-amplitude {level=2 kind=computation}

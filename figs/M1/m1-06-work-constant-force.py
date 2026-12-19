@@ -36,7 +36,7 @@ def sledge(c):
     force(c, o, (FT * math.cos(TH), FT * math.sin(TH)), r"\mathbf{F}_T", pos="above right")
     force(c, o, (0, FN * 0.8), r"\mathbf{F}_N", pos="above")
     force(c, o, (0, -FG * 0.8), r"\mathbf{F}_g", pos="below")
-    force(c, o, (-FF, 0), r"\mathbf{f}", pos="left")
+    force(c, o, (-FF, 0), r"\mathbf{F}_f", pos="left")
     c.arrow(o, (o[0] + FF, o[1]), color="ink", width=style.CTRL, dash="dashed")
     c.label((o[0] + FF, o[1]), r"F_T\cos\theta", pos="below right", size="footnotesize")
     c.text((7.3, 2.0), "(b)", pos="right")

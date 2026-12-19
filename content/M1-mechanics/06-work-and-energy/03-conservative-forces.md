@@ -20,13 +20,17 @@ The closed-path test. (a) Two paths from A to B make a loop. When the force is c
 Gravity near the ground passes the test: by @eq:work-gravity its work around a loop is $-mg$ times the total change of height, which is zero. The spring force $F_x = -kx$ passes it too: its work from $x_A$ to $x_B$ is $-\tfrac12 k(x_B^2 - x_A^2)$ and depends only on the end points. Kinetic friction fails it, because it always points against the motion. Air drag fails it for the same reason. The normal force of a fixed surface is a special case. It is at a right angle to the motion and does no work at all, so it does not enter the energy account.
 
 ::: example ex:loop-test (Two fields in the plane)
-Find the work of the force $\mathbf{F}_1 = c\,(y, x)$ and of the force $\mathbf{F}_2 = c\,(-y, x)$, with $c = 1\,\mathrm{N/m}$, around the circle of radius $R = 1\,\mathrm{m}$ about the origin, taken once against the clock.
+<!-- phb:allow U003 c is the constant of the two fields, in N/m, not the speed of light -->
+Find the work of the force $\mathbf{F}_1 = c\,(y, x)$ and of the force $\mathbf{F}_2 = c\,(-y, x)$, with $c = \qty{1}{N/m}$, around the circle of radius $R = \qty{1}{m}$ about the origin, taken once against the clock.
 
+<!-- phb:allow U003,U004 u is the angle that marks the point on the circle, a pure number -->
 *Solution.* Write the circle as $x = R\cos u$, $y = R\sin u$ for $0 \le u \le 2\pi$, so $\mathrm{d}x = -R\sin u\,\mathrm{d}u$ and $\mathrm{d}y = R\cos u\,\mathrm{d}u$. For $\mathbf{F}_1$,
+<!-- phb:allow U003,U004 u is the angle that marks the point on the circle, a pure number -->
 $$ \oint (y\,\mathrm{d}x + x\,\mathrm{d}y) = \int_0^{2\pi} R^2\left(-\sin^2 u + \cos^2 u\right)\mathrm{d}u = \int_0^{2\pi} R^2\cos 2u\,\mathrm{d}u = 0 . $$
 For $\mathbf{F}_2$,
+<!-- phb:allow U003,U004 u is the angle that marks the point on the circle, a pure number -->
 $$ \oint (-y\,\mathrm{d}x + x\,\mathrm{d}y) = \int_0^{2\pi} R^2\left(\sin^2 u + \cos^2 u\right)\mathrm{d}u = 2\pi R^2 . $$
-So $W_1 = 0$ and $W_2 = 2\pi\,\mathrm{J} = 6.28\,\mathrm{J}$.
+So $W_1 = 0$ and $W_2 = 2\pi\,\mathrm{J} = \qty{6.28}{J}$.
 
 *Check.* $\mathbf{F}_2$ points along the circle at every point, with size $cR$, so its work is $cR$ times the length $2\pi R$. That is $2\pi\,\mathrm{J}$. $\mathbf{F}_2$ is not conservative. One loop does not prove that $\mathbf{F}_1$ is conservative, but the next part of this section does.
 :::
@@ -53,15 +57,23 @@ Take $y$ up and the reference at $y = 0$. By @eq:work-gravity the work of gravit
 $$ U_g(y) = mgy . $$ {#eq:u-gravity}
 :::
 
+::: lean der:u-gravity
+Lean checks @eq:u-gravity. It defines the potential energy of a force $F(y)$ along one axis as $U(y) = -\int_0^y F(y')\,\mathrm{d}y'$, with the reference at $0$, and calculates it for the constant force $-mg$.
+:::
+
 @fig:gravity-u-zero shows a ball on a shelf with two choices of zero, the floor and the table. The values of $U_g$ differ, but the change of $U_g$ when the ball falls from the shelf to the table is the same for both. Pick the zero that makes your sums short.
 
 ::: figure fig:gravity-u-zero {fig=m1-06-gravity-u-zero width=1}
-A ball of 0.50 kg falls from a shelf at 1.8 m to a table at 0.8 m. With the zero of $U_g$ at the floor, $U_g$ goes from 8.8 J to 3.9 J. With the zero at the table, it goes from 4.9 J to 0 J. The change is $-4.9\,\mathrm{J}$ in both cases.
+A ball of \qty{0.50}{kg} falls from a shelf at \qty{1.8}{m} to a table at \qty{0.8}{m}. With the zero of $U_g$ at the floor, $U_g$ goes from \qty{8.8}{J} to \qty{3.9}{J}. With the zero at the table, it goes from \qty{4.9}{J} to \qty{0}{J}. The change is $-\qty{4.9}{J}$ in both cases.
 :::
 
 ::: derivation der:u-spring (Potential energy of a spring)
 A spring obeys $F_x = -kx$, where $x$ is the stretch from the natural length. Take the reference at $x = 0$. Then
 $$ U_s(x) = -\int_0^x (-kx')\,\mathrm{d}x' = \tfrac12 k x^2 . $$ {#eq:u-spring}
+:::
+
+::: lean der:u-spring
+Lean checks @eq:u-spring with the same definition of the potential energy, $U(x) = -\int_0^x F(x')\,\mathrm{d}x'$, for the force $F_x = -kx$.
 :::
 
 The spring has a natural zero: the unstretched length. A squeezed spring and a stretched spring both store energy, so $U_s$ is the same for $+x$ and $-x$. @fig:spring-u shows the parabola and the force at three points.
@@ -84,7 +96,7 @@ In three dimensions, the same argument along each axis gives three equations, $F
 $$ \mathbf{F} = -\nabla U . $$ {#eq:force-gradient}
 The gradient points in the direction in which $U$ grows fastest. The force points the other way, down the steepest slope of the energy hill.
 
-Now we can finish @ex:loop-test. The force $\mathbf{F}_1 = c\,(y, x)$ is $-\nabla U$ for $U = -cxy$, since $-\partial U/\partial x = cy$ and $-\partial U/\partial y = cx$. A force with a potential has zero work around every loop, so $\mathbf{F}_1$ is conservative. The work along $y = x$ from $(0,0)$ to $(1\,\mathrm{m}, 1\,\mathrm{m})$ is $U(0,0) - U(1,1) = 1\,\mathrm{J}$, the answer to the third question of "Are you ready?".
+Now we can finish @ex:loop-test. The force $\mathbf{F}_1 = c\,(y, x)$ is $-\nabla U$ for $U = -cxy$, since $-\partial U/\partial x = cy$ and $-\partial U/\partial y = cx$. A force with a potential has zero work around every loop, so $\mathbf{F}_1$ is conservative. The work along $y = x$ from $(0,0)$ to $(\qty{1}{m}, \qty{1}{m})$ is $U(0,0) - U(1,1) = \qty{1}{J}$, the answer to the third question of "Are you ready?".
 
 ## A test without loops: the curl
 
@@ -97,8 +109,8 @@ Two force fields in the plane. (a) $\mathbf{F}_1 = c\,(y, x)$ has zero curl and 
 The potential energy belongs to a pair of bodies, not to one. The energy $mgy$ is the energy of the ball and the Earth together, held by the force between them. We say "the potential energy of the ball" for short. @sec:energy-of-systems returns to this.
 
 ::: check chk:conservative
-1. A force does $-3\,\mathrm{J}$ of work from A to B along one path and $-5\,\mathrm{J}$ along another. Is it conservative?
-2. Find the force for $U(x) = 4x^3 - 2x$ (in joules, with $x$ in metres) at $x = 1\,\mathrm{m}$.
-3. A ball of 0.20 kg is 3.0 m above the floor and 2.2 m above a table. Find its $U_g$ for each zero, and the change of $U_g$ when it falls to the table.
+1. A force does $-\qty{3}{J}$ of work from A to B along one path and $-\qty{5}{J}$ along another. Is it conservative?
+2. Find the force for $U(x) = 4x^3 - 2x$ (in joules, with $x$ in metres) at $x = \qty{1}{m}$.
+3. A ball of \qty{0.20}{kg} is \qty{3.0}{m} above the floor and \qty{2.2}{m} above a table. Find its $U_g$ for each zero, and the change of $U_g$ when it falls to the table.
 4. Is the force $\mathbf{F} = (2x, 2y)\,\mathrm{N/m}$ conservative? If it is, give a potential energy.
 :::

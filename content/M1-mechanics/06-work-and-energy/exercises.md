@@ -2,12 +2,12 @@
 title: Problems
 ---
 
-Take $g = 9.81\,\mathrm{m/s^2}$. Give each answer with the number of significant figures of the data.
+Take $g = \qty{9.81}{m/s^2}$. Give each answer with the number of significant figures of the data.
 
 ## Work and kinetic energy
 
 ::: exercise exr:force-at-angle {level=1 kind=computation}
-You pull a suitcase 40 m along a level floor with a strap at $35^\circ$ above the horizontal, as @fig:exr-force-at-angle shows. The tension in the strap is 60 N, and the suitcase moves at constant velocity. (a) What work does the tension do? (b) What work does friction do? (c) What work do the weight and the normal force do?
+You pull a suitcase \qty{40}{m} along a level floor with a strap at $35^\circ$ above the horizontal, as @fig:exr-force-at-angle shows. The tension in the strap is \qty{60}{N}, and the suitcase moves at constant velocity. (a) What work does the tension do? (b) What work does friction do? (c) What work do the weight and the normal force do?
 :::
 
 ::: figure fig:exr-force-at-angle {fig=m1-06-exr-force-at-angle width=0.5}
@@ -15,19 +15,19 @@ A suitcase pulled along a level floor by a strap at $35^\circ$ (@exr:force-at-an
 :::
 
 ::: exercise exr:bridge-throw {level=1 kind=computation}
-You stand on a bridge 20 m above a river and throw a stone at 5.0 m/s. Ignore the air. (a) How fast does the stone hit the water if you throw it straight down? (b) How fast if you throw it straight up? (c) How fast if you throw it horizontally?
+You stand on a bridge \qty{20}{m} above a river and throw a stone at \qty{5.0}{m/s}. Ignore the air. (a) How fast does the stone hit the water if you throw it straight down? (b) How fast if you throw it straight up? (c) How fast if you throw it horizontally?
 :::
 
 ::: exercise exr:spring-energy-ratio {level=1 kind=computation}
-A spring stretched by 2.0 cm stores 0.10 J. (a) What is its spring constant? (b) How much energy does it store at 6.0 cm? (c) How much work does your hand do to stretch it from 2.0 cm to 6.0 cm?
+A spring stretched by \qty{2.0}{cm} stores \qty{0.10}{J}. (a) What is its spring constant? (b) How much energy does it store at \qty{6.0}{cm}? (c) How much work does your hand do to stretch it from \qty{2.0}{cm} to \qty{6.0}{cm}?
 :::
 
 ::: exercise exr:stopping-distance {level=2 kind=context}
-A driver needs 1.0 s to react before the brakes act, and the brakes then give $\mu = 0.7$ on a dry road, as in @ex:braking-distance. (a) Find the stopping distance, the reaction distance plus the braking distance, at 30, 50 and 100 km/h. (b) A child steps onto the road 20 m ahead of the car. At 30 km/h, does the car stop in time? At 50 km/h, how fast does the car still move when it reaches the child?
+A driver needs \qty{1.0}{s} to react before the brakes act, and the brakes then give $\mu = 0.7$ on a dry road, as in @ex:braking-distance. (a) Find the stopping distance, the reaction distance plus the braking distance, at 30, 50 and \qty{100}{km/h}. (b) A child steps onto the road \qty{20}{m} ahead of the car. At \qty{30}{km/h}, does the car stop in time? At \qty{50}{km/h}, how fast does the car still move when it reaches the child?
 :::
 
 ::: exercise exr:incline-work {level=2 kind=computation}
-You push a crate of 15 kg from rest 3.0 m up a ramp at $25^\circ$ with a horizontal force of 120 N, as @fig:exr-incline-work shows. The coefficient of kinetic friction is 0.20. Find the work of each force on the crate, the net work, and the speed of the crate after 3.0 m.
+You push a crate of \qty{15}{kg} from rest \qty{3.0}{m} up a ramp at $25^\circ$ with a horizontal force of \qty{120}{N}, as @fig:exr-incline-work shows. The coefficient of kinetic friction is 0.20. Find the work of each force on the crate, the net work, and the speed of the crate after \qty{3.0}{m}.
 :::
 
 ::: figure fig:exr-incline-work {fig=m1-06-exr-incline-work width=0.9}
@@ -35,17 +35,17 @@ You push a crate of 15 kg from rest 3.0 m up a ramp at $25^\circ$ with a horizon
 :::
 
 ::: exercise exr:sprinter-energy {level=1 kind=estimation}
-Estimate the kinetic energy of a sprinter of 80 kg at a top speed of 12 m/s. Give it in food calories too (1 kcal = 4184 J). The muscles turn about one quarter of the food energy that they use into work. How much food energy goes into the speed? Compare it with a banana, about 100 kcal.
+Estimate the kinetic energy of a sprinter of \qty{80}{kg} at a top speed of \qty{12}{m/s}. Give it in food calories too (\qty{1}{kcal} = \qty{4184}{J}). The muscles turn about one quarter of the food energy that they use into work. How much food energy goes into the speed? Compare it with a banana, about \qty{100}{kcal}.
 :::
 
 ## Potential energy and conservation
 
 ::: exercise exr:block-spring-rough {level=2 kind=computation}
-A block of 0.50 kg is fixed to a spring with $k = 80\,\mathrm{N/m}$, as @fig:exr-block-spring-rough shows. You compress the spring by 0.20 m and release the block from rest. The coefficient of kinetic friction between the block and the floor is 0.30. (a) How fast does the block move when the spring passes its natural length? (b) How far beyond the natural length does the block go before it stops for an instant?
+A block of \qty{0.50}{kg} is fixed to a spring with $k = \qty{80}{N/m}$, as @fig:exr-block-spring-rough shows. You compress the spring by \qty{0.20}{m} and release the block from rest. The coefficient of kinetic friction between the block and the floor is 0.30. (a) How fast does the block move when the spring passes its natural length? (b) How far beyond the natural length does the block go before it stops for an instant?
 :::
 
 ::: figure fig:exr-block-spring-rough {fig=m1-06-exr-block-spring-rough width=0.5}
-A block on a rough floor, fixed to a spring that is compressed by 0.20 m (@exr:block-spring-rough).
+A block on a rough floor, fixed to a spring that is compressed by \qty{0.20}{m} (@exr:block-spring-rough).
 :::
 
 ::: exercise exr:pendulum-peg {level=2 kind=derivation}
@@ -57,11 +57,11 @@ A pendulum released with its string horizontal; a peg P below the pivot catches 
 :::
 
 ::: exercise exr:chain-off-table {level=2 kind=derivation}
-A uniform chain of length $L = 1.0\,\mathrm{m}$ lies on a smooth table, with a length $a = 0.20\,\mathrm{m}$ hanging over the edge. You release it from rest. Find the speed of the chain when its last link leaves the table. Take the zero of $U_g$ at the top of the table, and find the potential energy of the hanging part from the height of its centre.
+A uniform chain of length $L = \qty{1.0}{m}$ lies on a smooth table, with a length $a = \qty{0.20}{m}$ hanging over the edge. You release it from rest. Find the speed of the chain when its last link leaves the table. Take the zero of $U_g$ at the top of the table, and find the potential energy of the hanging part from the height of its centre.
 :::
 
 ::: exercise exr:coaster-friction-start {level=2 kind=context}
-A designer plans a loop of radius $R = 5.0\,\mathrm{m}$, as in @ex:loop-least-height and @fig:exr-coaster-friction-start. Measurements on a similar ride show that friction and the air take 10 percent of the energy $mgh$ of the start before the train reaches the top of the loop. Here $h$ is the height of the start above the bottom of the loop. What is the lowest start that keeps the train on the track at the top? How much higher is that than the frictionless answer? Real rides start higher still. Give one reason why.
+A designer plans a loop of radius $R = \qty{5.0}{m}$, as in @ex:loop-least-height and @fig:exr-coaster-friction-start. Measurements on a similar ride show that friction and the air take 10 percent of the energy $mgh$ of the start before the train reaches the top of the loop. Here $h$ is the height of the start above the bottom of the loop. What is the lowest start that keeps the train on the track at the top? How much higher is that than the frictionless answer? Real rides start higher still. Give one reason why.
 :::
 
 ::: figure fig:exr-coaster-friction-start {fig=m1-06-exr-coaster-friction-start width=0.5}
@@ -77,11 +77,11 @@ is a potential energy of $\mathbf{F}$: that $F_x = -\partial U/\partial x$ and $
 ## Energy diagrams, power and systems
 
 ::: exercise exr:lift-power {level=1 kind=computation}
-A lift raises a load of 50 kg at a constant 1.0 m/s. (a) What power does the cable give the load? (b) The motor has an efficiency of 70 percent. What electric power does it take? (c) How long does the lift need to raise the load by 12 m, and how much electric energy does it use?
+A lift raises a load of \qty{50}{kg} at a constant \qty{1.0}{m/s}. (a) What power does the cable give the load? (b) The motor has an efficiency of 70 percent. What electric power does it take? (c) How long does the lift need to raise the load by \qty{12}{m}, and how much electric energy does it use?
 :::
 
 ::: exercise exr:read-energy-diagram {level=2 kind=computation}
-A body of 2.0 kg moves along the $x$ axis with the potential energy of @fig:exr-read-energy-diagram. (a) Name the equilibria and say which are stable, unstable or neutral. (b) The body starts at $x = 4.5\,\mathrm{m}$ with $E = 2.0\,\mathrm{J}$. Between which positions does it move, and what is its largest speed? (c) What is the least energy that lets a body at $x = 4.5\,\mathrm{m}$ reach $x = 7.5\,\mathrm{m}$? (d) A body with $E = 3.5\,\mathrm{J}$ starts at $x = 1.5\,\mathrm{m}$ and moves to the right. Describe its motion.
+A body of \qty{2.0}{kg} moves along the $x$ axis with the potential energy of @fig:exr-read-energy-diagram. (a) Name the equilibria and say which are stable, unstable or neutral. (b) The body starts at $x = \qty{4.5}{m}$ with $E = \qty{2.0}{J}$. Between which positions does it move, and what is its largest speed? (c) What is the least energy that lets a body at $x = \qty{4.5}{m}$ reach $x = \qty{7.5}{m}$? (d) A body with $E = \qty{3.5}{J}$ starts at $x = \qty{1.5}{m}$ and moves to the right. Describe its motion.
 :::
 
 ::: figure fig:exr-read-energy-diagram {fig=m1-06-exr-read-energy-diagram width=0.8}
@@ -89,11 +89,11 @@ A potential energy $U(x)$ with two wells, a hill and a flat part on the right, a
 :::
 
 ::: exercise exr:quartic-well {level=2 kind=computation}
-A body of mass $m = 0.50\,\mathrm{kg}$ moves along a line with $U(x) = cx^4$, where $c = 2.0\,\mathrm{J/m^4}$. (a) Find the turning points for $E = 0.50\,\mathrm{J}$. (b) Put $x = Au$ in @eq:period-integral, where $A$ is the amplitude, and show that the period is proportional to $1/A$. (c) Can you use @eq:small-oscillation at $x = 0$? What happens to the period as the amplitude goes to zero?
+A body of mass $m = \qty{0.50}{kg}$ moves along a line with $U(x) = cx^4$, where $c = \qty{2.0}{J/m^4}$. (a) Find the turning points for $E = \qty{0.50}{J}$. (b) Put $x = Au$ in @eq:period-integral, where $A$ is the amplitude, and show that the period is proportional to $1/A$. (c) Can you use @eq:small-oscillation at $x = 0$? What happens to the period as the amplitude goes to zero?
 :::
 
 ::: exercise exr:car-power-100 {level=2 kind=context}
-A car of 1500 kg drives at a constant 100 km/h on a level road with no wind, as @fig:exr-car-power-100 shows. It has $C_\mathrm{D}A = 0.65\,\mathrm{m^2}$, the air has $\rho = 1.2\,\mathrm{kg/m^3}$, and the tyres have $C_\text{rr} = 0.010$. (a) Find the drag and the rolling resistance. (b) What power must the wheels give? (c) The engine turns 30 percent of the energy of its fuel into work at the wheels, and petrol gives about 34 MJ for each litre that burns. How many litres does the car use for 100 km? (d) By what factor does the power grow at 130 km/h?
+A car of \qty{1500}{kg} drives at a constant \qty{100}{km/h} on a level road with no wind, as @fig:exr-car-power-100 shows. It has $C_\mathrm{D}A = \qty{0.65}{m^2}$, the air has $\rho = \qty{1.2}{kg/m^3}$, and the tyres have $C_\text{rr} = 0.010$. (a) Find the drag and the rolling resistance. (b) What power must the wheels give? (c) The engine turns 30 percent of the energy of its fuel into work at the wheels, and petrol gives about \qty{34}{MJ} for each litre that burns. How many litres does the car use for \qty{100}{km}? (d) By what factor does the power grow at \qty{130}{km/h}?
 :::
 
 ::: figure fig:exr-car-power-100 {fig=m1-06-exr-car-power-100 width=0.6}
@@ -105,7 +105,7 @@ The free-body diagram of a car at constant velocity on a level road (@exr:car-po
 :::
 
 ::: exercise exr:crash-pulse-data {level=2 kind=data}
-Use the data of @lab:crash-pulse. (a) Find the time at which the speed of the cabin is zero, and the distance $x_\text{max}$ that it has moved by then. (b) Find the average acceleration of the cabin over that time, and over that distance, $v_0^2/(2x_\text{max})$. Give both in units of $g$, and say why they differ. (c) A belted driver moves 0.20 m forward relative to the cabin before the belt and the airbag stop her. Find her average acceleration over her stopping distance. (d) A car with a crush zone half as long stops from the same speed. What happens to the average force?
+Use the data of @lab:crash-pulse. (a) Find the time at which the speed of the cabin is zero, and the distance $x_\text{max}$ that it has moved by then. (b) Find the average acceleration of the cabin over that time, and over that distance, $v_0^2/(2x_\text{max})$. Give both in units of $g$, and say why they differ. (c) A belted driver moves \qty{0.20}{m} forward relative to the cabin before the belt and the airbag stop her. Find her average acceleration over her stopping distance. (d) A car with a crush zone half as long stops from the same speed. What happens to the average force?
 :::
 
 ::: exercise exr:pendulum-period-amplitude {level=2 kind=computation}

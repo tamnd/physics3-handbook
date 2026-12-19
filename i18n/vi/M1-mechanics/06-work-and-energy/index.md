@@ -1,7 +1,7 @@
 ---
 title: Công và năng lượng
 source: content/M1-mechanics/06-work-and-energy/index.md
-source_hash: "38f29c33"
+source_hash: "4bd4efce"
 translator: agent:m1ch06
 reviewed_by: ""
 ---
@@ -35,8 +35,8 @@ Chương này dùng tích vô hướng, quy tắc đạo hàm hàm hợp và tí
 1. Tính tích vô hướng của $\mathbf{a} = (3, 4)$ và $\mathbf{b} = (2, -1)$, và côsin của góc giữa chúng. (math3:S23, Chương 3)
 2. Tốc độ $v(t)$ của một vật thay đổi theo thời gian. Viết đạo hàm của $v^2$ theo thời gian. (math3:N1, Chương 7, quy tắc đạo hàm hàm hợp)
 3. Một đường $C$ đi từ $(0, 0)$ đến $(1, 1)$ dọc theo đường thẳng $y = x$. Tính $\int_C (y\,\mathrm{d}x + x\,\mathrm{d}y)$. (math3:N2, Chương 12)
-4. Một vật khối lượng 2,0 kg trượt trên sàn với $\mu_k = 0{,}25$. Độ lớn của lực ma sát tác dụng lên vật bằng bao nhiêu? (Chương 4, lực ma sát trượt)
-5. Một quả bóng rơi từ trạng thái nghỉ qua độ cao 5,0 m. Ở trường phổ thông, bạn đã tìm tốc độ của nó lúc chạm đất từ năng lượng. Tốc độ đó bằng bao nhiêu, với $g = 9{,}81\,\mathrm{m/s^2}$? (S15, Chương 3)
+4. Một vật khối lượng \qty{2.0}{kg} trượt trên sàn với $\mu_k = 0{,}25$. Độ lớn của lực ma sát tác dụng lên vật bằng bao nhiêu? (Chương 4, lực ma sát trượt)
+5. Một quả bóng rơi từ trạng thái nghỉ qua độ cao \qty{5.0}{m}. Ở trường phổ thông, bạn đã tìm tốc độ của nó lúc chạm đất từ năng lượng. Tốc độ đó bằng bao nhiêu, với $g = \qty{9.81}{m/s^2}$? (S15, Chương 3)
 :::
 
 ## Dự đoán

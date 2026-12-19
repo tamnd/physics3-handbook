@@ -38,6 +38,6 @@ def incline(c):
     dot(c, o)
     force(c, o, (0, -1.1), r"\mathbf{F}_g", pos="below")
     force(c, o, (0.95 * n[0], 0.95 * n[1]), r"\mathbf{F}_N", pos="above left")
-    force(c, o, (-0.5 * u[0], -0.5 * u[1]), r"\mathbf{f}", pos="left")
+    force(c, o, (-0.5 * u[0], -0.5 * u[1]), r"\mathbf{F}_f", pos="left")
     force(c, o, (0.85, 0), r"\mathbf{F}", pos="right")
     c.text((5.4, 2.3), "(b)", pos="right")

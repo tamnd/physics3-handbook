@@ -43,11 +43,13 @@ Three equilibria, where the slope of $U$ is zero. (a) At a minimum, $U'' > 0$: t
 :::
 
 ::: example ex:cubic-equilibria (The equilibria of a cubic potential)
-A body of mass $m = 0.50\,\mathrm{kg}$ moves along a line with the potential energy $U(x) = U_0\,(s^3 - 3s)$, where $s = x/b$, $U_0 = 1.0\,\mathrm{J}$ and $b = 1.0\,\mathrm{m}$. Find the equilibria and their stability. Which energies give bound motion?
+<!-- phb:allow U003 b is a length and s = x/b is a pure number; quantities.yaml gives b and s other meanings -->
+A body of mass $m = \qty{0.50}{kg}$ moves along a line with the potential energy $U(x) = U_0\,(s^3 - 3s)$, where $s = x/b$, $U_0 = \qty{1.0}{J}$ and $b = \qty{1.0}{m}$. Find the equilibria and their stability. Which energies give bound motion?
 
-*Solution.* The slope is $U'(x) = (3U_0/b)(s^2 - 1)$. It is zero at $s = \pm 1$, so at $x = -1.0\,\mathrm{m}$ and at $x = +1.0\,\mathrm{m}$. The second derivative is $U''(x) = 6U_0 s/b^2$. At $x = +1.0\,\mathrm{m}$ it is $+6.0\,\mathrm{J/m^2}$, so that point is a stable equilibrium, with $U = -2.0\,\mathrm{J}$. At $x = -1.0\,\mathrm{m}$ it is $-6.0\,\mathrm{J/m^2}$, so that point is unstable, with $U = +2.0\,\mathrm{J}$. A body in the well has bound motion if its energy lies between $-2.0\,\mathrm{J}$ and $+2.0\,\mathrm{J}$, below the top of the hill on the left. For $E = 0$ the turning points solve $s^3 - 3s = 0$ in the well: $x = 0$ and $x = \sqrt3\,b = 1.7\,\mathrm{m}$.
+<!-- phb:allow U003 s = x/b is a pure number, b is a length, and U' and U'' are the derivatives of U with respect to x -->
+*Solution.* The slope is $U'(x) = (3U_0/b)(s^2 - 1)$. It is zero at $s = \pm 1$, so at $x = -\qty{1.0}{m}$ and at $x = +\qty{1.0}{m}$. The second derivative is $U''(x) = 6U_0 s/b^2$. At $x = +\qty{1.0}{m}$ it is $+\qty{6.0}{J/m^2}$, so that point is a stable equilibrium, with $U = -\qty{2.0}{J}$. At $x = -\qty{1.0}{m}$ it is $-\qty{6.0}{J/m^2}$, so that point is unstable, with $U = +\qty{2.0}{J}$. A body in the well has bound motion if its energy lies between $-\qty{2.0}{J}$ and $+\qty{2.0}{J}$, below the top of the hill on the left. For $E = 0$ the turning points solve $s^3 - 3s = 0$ in the well: $x = 0$ and $x = \sqrt3\,b = \qty{1.7}{m}$.
 
-*Check.* For large positive $x$ the term $s^3$ wins, and $U$ rises without end. For large negative $x$ it falls without end. So a body with $E > 2.0\,\mathrm{J}$ crosses the hill and moves off to the left for ever, as the diagram predicts.
+*Check.* For large positive $x$ the term $s^3$ wins, and $U$ rises without end. For large negative $x$ it falls without end. So a body with $E > \qty{2.0}{J}$ crosses the hill and moves off to the left for ever, as the diagram predicts.
 :::
 
 ## Small oscillations
@@ -56,13 +58,16 @@ Near the bottom of any smooth well, the curve looks like a parabola. Taylor's th
 
 ::: derivation der:small-oscillations (Small oscillations about a minimum)
 Let $x_0$ be a minimum of $U$, with $U'(x_0) = 0$ and $U''(x_0) > 0$. Taylor's theorem gives
+<!-- phb:allow U003 U'' is the second derivative of U with respect to x, not U -->
 $$ U(x) = U(x_0) + \tfrac12 U''(x_0)\,(x - x_0)^2 + \dots , $$
+<!-- phb:allow U003 U'' is the second derivative of U with respect to x, not U -->
 with no term of first order, because the slope is zero. Near $x_0$ the force is $F_x = -U''(x_0)(x - x_0)$, the force of a spring with the constant $k = U''(x_0)$. A body of mass $m$ on a spring oscillates with the angular frequency $\sqrt{k/m}$ (M2). So the body oscillates about $x_0$ with
+<!-- phb:allow U003 U'' is the second derivative of U with respect to x, not U -->
 $$ \omega = \sqrt{\frac{U''(x_0)}{m}} $$ {#eq:small-oscillation}
 when the amplitude is small enough that the terms of higher order do not matter.
 :::
 
-@fig:small-oscillation-parabola shows a well and the parabola that fits its bottom. For a small energy the turning points of the two curves agree, and the motion is that of the spring. For a larger energy they differ, and the frequency changes. The body of @ex:cubic-equilibria oscillates about $x = 1.0\,\mathrm{m}$ with $\omega = \sqrt{(6.0\,\mathrm{J/m^2})/(0.50\,\mathrm{kg})} = 3.5\,\mathrm{rad/s}$, when the amplitude is small.
+@fig:small-oscillation-parabola shows a well and the parabola that fits its bottom. For a small energy the turning points of the two curves agree, and the motion is that of the spring. For a larger energy they differ, and the frequency changes. The body of @ex:cubic-equilibria oscillates about $x = \qty{1.0}{m}$ with $\omega = \sqrt{(\qty{6.0}{J/m^2})/(\qty{0.50}{kg})} = \qty{3.5}{rad/s}$, when the amplitude is small.
 
 ::: figure fig:small-oscillation-parabola {fig=m1-06-small-oscillation-parabola width=1 interactive=small-oscillation-parabola}
 The well $U(x)$ of @ex:cubic-equilibria (black) and the parabola $U(x_0) + \tfrac12 U''(x_0)(x - x_0)^2$ that fits its bottom (coloured). For the low energy $E_a$ the turning points of the well and of the parabola nearly agree. For the higher energy $E_b$ the well is wider on the left and narrower on the right, so the motion is no longer that of a spring. On the site you set the amplitude and watch a body move in the well and in the parabola side by side.
@@ -71,7 +76,7 @@ The well $U(x)$ of @ex:cubic-equilibria (black) and the parabola $U(x_0) + \tfra
 ::: model mod:lennard-jones (The Lennard-Jones potential)
 Two atoms of a noble gas at the distance $r$ have the potential energy
 $$ U(r) = 4\varepsilon \left[ \left(\frac{\sigma}{r}\right)^{12} - \left(\frac{\sigma}{r}\right)^{6} \right] . $$ {#eq:lennard-jones}
-The term in $r^{-12}$ is a steep wall: the atoms repel when their electron clouds overlap. The term in $r^{-6}$ is a weak attraction at larger distances. The depth $\varepsilon$ and the size $\sigma$ come from measurements on the gas. For argon $\varepsilon = 1.66 \times 10^{-21}\,\mathrm{J}$, which is $k_B \times 120\,\mathrm{K}$, and $\sigma = 0.34\,\mathrm{nm}$ [@rahman1964].
+The term in $r^{-12}$ is a steep wall: the atoms repel when their electron clouds overlap. The term in $r^{-6}$ is a weak attraction at larger distances. The depth $\varepsilon$ and the size $\sigma$ come from measurements on the gas. For argon $\varepsilon = \qty{1.66e-21}{J}$, which is $k_B \times \qty{120}{K}$, and $\sigma = \qty{0.34}{nm}$ [@rahman1964].
 :::
 
 @fig:lennard-jones shows the potential and its force. The minimum is where $U'(r) = 0$. This gives $r_0 = 2^{1/6}\sigma$, the length of the bond, with $U(r_0) = -\varepsilon$. For $r < r_0$ the force pushes the atoms apart, and for $r > r_0$ it pulls them together.
@@ -81,12 +86,14 @@ The term in $r^{-12}$ is a steep wall: the atoms repel when their electron cloud
 :::
 
 ::: example ex:lennard-jones-frequency (The vibration of an argon molecule)
-Two argon atoms, each of mass $m = 6.63 \times 10^{-26}\,\mathrm{kg}$, form a weak molecule in the potential of @mod:lennard-jones. Find the bond length, the spring constant $U''(r_0)$ of the bond and the angular frequency of small vibrations.
+Two argon atoms, each of mass $m = \qty{6.63e-26}{kg}$, form a weak molecule in the potential of @mod:lennard-jones. Find the bond length, the spring constant $U''(r_0)$ of the bond and the angular frequency of small vibrations.
 
-*Solution.* The bond length is $r_0 = 2^{1/6} \times 0.34\,\mathrm{nm} = 0.38\,\mathrm{nm}$. Differentiate @eq:lennard-jones twice: $U''(r) = 4\varepsilon\left(156\,\sigma^{12}/r^{14} - 42\,\sigma^6/r^8\right)$. At $r_0$, $(\sigma/r_0)^6 = \tfrac12$ and $(\sigma/r_0)^{12} = \tfrac14$, so $U''(r_0) = (4\varepsilon/r_0^2)(39 - 21) = 72\,\varepsilon/r_0^2$. With $r_0^2 = 2^{1/3}\sigma^2$,
-$$ U''(r_0) = \frac{72\,\varepsilon}{2^{1/3}\sigma^2} = 57.1\,\frac{\varepsilon}{\sigma^2} = 0.82\,\mathrm{N/m} . $$
-Both atoms move. Chapter 7 shows that their distance then changes as for one body with half the mass of an atom, $m/2 = 3.32 \times 10^{-26}\,\mathrm{kg}$. @eq:small-oscillation gives
-$$ \omega = \sqrt{\frac{0.82\,\mathrm{N/m}}{3.32 \times 10^{-26}\,\mathrm{kg}}} = 5.0 \times 10^{12}\,\mathrm{rad/s} , $$
+<!-- phb:allow U003 U'' is the second derivative of U with respect to r, not U -->
+*Solution.* The bond length is $r_0 = 2^{1/6} \times \qty{0.34}{nm} = \qty{0.38}{nm}$. Differentiate @eq:lennard-jones twice: $U''(r) = 4\varepsilon\left(156\,\sigma^{12}/r^{14} - 42\,\sigma^6/r^8\right)$. At $r_0$, $(\sigma/r_0)^6 = \tfrac12$ and $(\sigma/r_0)^{12} = \tfrac14$, so $U''(r_0) = (4\varepsilon/r_0^2)(39 - 21) = 72\,\varepsilon/r_0^2$. With $r_0^2 = 2^{1/3}\sigma^2$,
+<!-- phb:allow U003,N001 U'' is the second derivative of U with respect to r, not U; epsilon and sigma are the parameters of the model, with their values in the example -->
+$$ U''(r_0) = \frac{72\,\varepsilon}{2^{1/3}\sigma^2} = 57.1\,\frac{\varepsilon}{\sigma^2} = \qty{0.82}{N/m} . $$
+Both atoms move. Chapter 7 shows that their distance then changes as for one body with half the mass of an atom, $m/2 = \qty{3.32e-26}{kg}$. @eq:small-oscillation gives
+$$ \omega = \sqrt{\frac{\qty{0.82}{N/m}}{\qty{3.32e-26}{kg}}} = \qty{5.0e12}{rad/s} , $$
 a period of 1.3 ps.
 
 *Check.* The bond is softer than a spring in the lab, but the mass is tiny, so the frequency is high. The well is shallow: at room temperature the energy of the random motion of a molecule, $k_B T$, is about $2.4\,\varepsilon$. So two argon atoms that meet at room temperature fly apart again, and argon is a gas.
