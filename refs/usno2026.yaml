@@ -1,0 +1,10 @@
+key: usno2026
+type: web
+authors: [Astronomical Applications Department, US Naval Observatory]
+title: "Phases of the Moon"
+publisher: US Naval Observatory
+year: 2026
+url: https://aa.usno.navy.mil/data/MoonPhases
+accessed: 2026-12-18
+open: true
+note: The times of the new, first quarter, full and last quarter Moon. M1 Chapter 13 uses those of January 2025 to mark the tide record of Boston.

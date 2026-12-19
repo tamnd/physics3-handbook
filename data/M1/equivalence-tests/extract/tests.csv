@@ -1,0 +1,9 @@
+year,key,method,bodies,eta,sigma,bound,arxiv
+1687,newton1687,pendulums,"gold, silver, lead, wood and others",,,0.001,
+1922,eotvos1922,torsion balance,"several pairs",,,5e-09,
+1964,roll1964,torsion balance,"Au, Al",1.3e-11,1e-11,,
+1972,braginsky1972,torsion balance,"Pt, Al",,,9e-13,
+2008,schlamminger2008,torsion balance,"Be, Ti",3e-14,1.8e-13,,0712.0607
+2012,williams2012,lunar laser ranging,"Earth, Moon",-8e-14,1.3e-13,,1203.2150
+2017,touboul2017,satellite,"Ti, Pt",-1e-15,1.3e-14,,1712.01176
+2022,touboul2022,satellite,"Ti, Pt",-1.5e-15,2.7e-15,,2209.15487
