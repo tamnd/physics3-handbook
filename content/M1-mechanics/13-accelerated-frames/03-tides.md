@@ -23,6 +23,10 @@ where we dropped the terms of order $r^2/d^2$. The first term is the pull at the
 $$ \mathbf{a}_\text{tid} = \frac{GM}{d^3}\,(2x,\ -y,\ -z) = \frac{GM}{d^3}\left[ 3(\mathbf{r}\cdot\hat{\mathbf{d}})\,\hat{\mathbf{d}} - \mathbf{r} \right]. $$ {#eq:tidal-acceleration}
 :::
 
+::: lean der:tidal-acceleration
+Lean checks the first-order step in another way. It takes the pull $GM(\mathbf{d} - \mathbf{r})/|\mathbf{d} - \mathbf{r}|^3$ in any real inner product space, with $\mathbf{d} \ne \mathbf{0}$, and shows that its derivative at the centre $\mathbf{r} = \mathbf{0}$ is the linear map of @eq:tidal-acceleration. So the pull at $\mathbf{r}$ minus the pull at the centre is @eq:tidal-acceleration to first order in $r$. Lean does not use the binomial rule and does not bound the terms of order $r^2/d^2$.
+:::
+
 On the line to the Moon, at the distance $R$ from the centre, the tidal acceleration is $2GMR/d^3$ and points away from the centre, on the near side and on the far side alike. At right angles to that line it is $GMR/d^3$ and points to the centre. It falls as $1/d^3$, not as $1/d^2$: it is the change of the pull across the Earth, the derivative of $GM/d^2$ times the radius.
 
 ::: example ex:moon-sun-tides (The tidal accelerations of the Moon and the Sun)

@@ -1,7 +1,7 @@
 ---
 title: Thủy triều
 source: content/M1-mechanics/13-accelerated-frames/03-tides.md
-source_hash: "1d81faa4"
+source_hash: "f403f3ba"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
@@ -25,6 +25,10 @@ $$ \mathbf{g}_M(\mathbf{r}) = GM\,\frac{\mathbf{d} - \mathbf{r}}{|\mathbf{d} - \
 $$ \mathbf{g}_M(\mathbf{r}) = \frac{GM}{d^3}\left(1 + \frac{3x}{d}\right)(d - x,\ -y,\ -z) = \frac{GM}{d^2}\,(1, 0, 0) + \frac{GM}{d^3}\,(2x,\ -y,\ -z), $$
 trong đó ta đã bỏ các số hạng bậc $r^2/d^2$. Số hạng thứ nhất là lực hút tại tâm. Trừ nó đi, như trong @eq:tidal-force:
 $$ \mathbf{a}_\text{tid} = \frac{GM}{d^3}\,(2x,\ -y,\ -z) = \frac{GM}{d^3}\left[ 3(\mathbf{r}\cdot\hat{\mathbf{d}})\,\hat{\mathbf{d}} - \mathbf{r} \right]. $$ {#eq:tidal-acceleration}
+:::
+
+::: lean der:tidal-acceleration
+Lean kiểm tra bước bậc một theo một cách khác. Nó lấy lực hút $GM(\mathbf{d} - \mathbf{r})/|\mathbf{d} - \mathbf{r}|^3$ trong một không gian tích trong thực bất kỳ, với $\mathbf{d} \ne \mathbf{0}$, và chỉ ra rằng đạo hàm của nó tại tâm $\mathbf{r} = \mathbf{0}$ là ánh xạ tuyến tính của @eq:tidal-acceleration. Vậy lực hút tại $\mathbf{r}$ trừ lực hút tại tâm là @eq:tidal-acceleration đến bậc một theo $r$. Lean không dùng quy tắc nhị thức và không chặn các số hạng bậc $r^2/d^2$.
 :::
 
 Trên đường thẳng nối với Mặt Trăng, ở khoảng cách $R$ từ tâm, gia tốc thủy triều bằng $2GMR/d^3$ và hướng ra xa tâm, ở phía gần cũng như ở phía xa. Theo phương vuông góc với đường đó, nó bằng $GMR/d^3$ và hướng về tâm. Nó giảm theo $1/d^3$, không theo $1/d^2$: nó là độ biến thiên của lực hút trên bề ngang Trái Đất, tức đạo hàm của $GM/d^2$ nhân với bán kính.
