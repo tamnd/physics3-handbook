@@ -1,7 +1,7 @@
 ---
 title: Thế năng hấp dẫn
 source: content/M1-mechanics/11-gravitation/04-gravitational-potential-energy.md
-source_hash: "066dab61"
+source_hash: "b467ae47"
 translator: agent:m1ch11
 reviewed_by: ""
 ---
@@ -22,12 +22,16 @@ Công chỉ phụ thuộc vào khoảng cách của hai điểm đầu và cuố
 Một đường đi từ A đến B ở gần một khối lượng $M$, được thay bằng các bước nhỏ dọc theo bán kính và ngang qua bán kính. Trên một bước ngang qua bán kính, lực vuông góc với bước và không sinh công. Các bước dọc theo bán kính cộng lại thành độ biến thiên của $r$ từ $r_A$ đến $r_B$, dù đường đi thế nào.
 :::
 
-::: derivation der:gravitational-potential-energy (Thế năng của lực hấp dẫn) {lean="none: the statement that U = -GMm/r is a potential of the inverse-square force is asked for in physics3-lean"}
+::: derivation der:gravitational-potential-energy (Thế năng của lực hấp dẫn)
 Theo định nghĩa của Chương 6, độ biến thiên của thế năng bằng số đối của công của lực: $U(r_B) - U(r_A) = -W_{A\to B}$. Với @eq:work-gravitation,
 $$ U(r_B) - U(r_A) = -\frac{GMm}{r_B} + \frac{GMm}{r_A} . $$
 Chỉ độ biến thiên của $U$ mới có ý nghĩa, nên ta có thể chọn chỗ $U$ bằng không. Lực tiến về không ở rất xa, nên ta lấy $U = 0$ khi $r_B \to \infty$. Khi đó $-GMm/r_B \to 0$, và với $r_A = r$,
 $$ U(r) = -\frac{GMm}{r} . $$ {#eq:gravitational-potential-energy}
 Kiểm tra: $F_r = -\mathrm{d}U/\mathrm{d}r = -GMm/r^2$, đúng là thành phần xuyên tâm của lực.
+:::
+
+::: lean der:gravitational-potential-energy
+Lean kiểm tra @der:gravitational-potential-energy với mọi $G$, $M$ và $m$, với $U(r) = -GMm/r$ và lực xuyên tâm $F_r(s) = -GMm/s^2$. Với $r_A > 0$ và $r_B > 0$, Lean chứng minh rằng $U(r_B) - U(r_A) = -\int_{r_A}^{r_B} F_r\,\mathrm{d}s$, số đối của công của lực, và rằng $U(r) \to 0$ khi $r \to \infty$. Lean cũng chứng minh phép kiểm tra: với $r > 0$, $-\mathrm{d}U/\mathrm{d}r = -GMm/r^2$.
 :::
 
 Đây là **thế năng hấp dẫn** của cặp vật. Nó thuộc về cả hai vật, không riêng của vật nhỏ. Nó âm ở mọi khoảng cách hữu hạn, vì gốc thế năng ở vô cùng và lực hướng vào trong: một vật ở rất xa mất thế năng khi nó rơi vào. Cuốn sách này đặt gốc của $U$ ở vô cùng khi dùng định luật hấp dẫn, và ở một độ cao được nêu rõ khi dùng $mgy$ gần mặt đất.
