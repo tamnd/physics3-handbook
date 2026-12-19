@@ -14,7 +14,7 @@ To add the pulls, cut the shell into rings around the line OP, as in @fig:shell-
 A thin shell of radius $R$ cut into rings around the line from its centre O to the point P. The ring at the angle $\theta$ has the radius $R\sin\theta$ and the width $R\,\mathrm{d}\theta$. Each point of the ring is at the distance $s$ from P, and the line to it makes the angle $\alpha$ with the line PO.
 :::
 
-::: derivation der:shell-theorem (The field of a thin uniform shell) {lean="none: physics3-lean does not state the shell theorem yet; it is asked for"}
+::: derivation der:shell-theorem (The field of a thin uniform shell)
 *Assumptions.* The shell is thin, its mass $M$ is spread uniformly over the sphere of radius $R$, and P is not on the shell, so $r \ne R$. Each small piece of the shell pulls as a point mass, by @eq:gravitation.
 
 *The ring.* The ring at the angle $\theta$ from the line OP has the radius $R\sin\theta$ and the width $R\,\mathrm{d}\theta$. Its area is $2\pi R\sin\theta \cdot R\,\mathrm{d}\theta$, so its mass is
@@ -34,6 +34,10 @@ So the bracket gives $2R + (r^2 - R^2)\cdot 2R/(r^2 - R^2) = 4R$, and
 $$ g = \frac{GM}{4Rr^2}\cdot 4R = \frac{GM}{r^2} . $$
 
 *Inside, $r < R$.* Now $s$ goes from $R - r$ to $R + r$. The integrals are $2r$ and $1/(R - r) - 1/(R + r) = 2r/(R^2 - r^2)$. The bracket gives $2r + (r^2 - R^2)\cdot 2r/(R^2 - r^2) = 2r - 2r = 0$, so $g = 0$.
+:::
+
+::: lean der:shell-theorem
+Lean checks @der:shell-theorem from the field of the rings after the change of variable: it takes $g = \frac{GM}{4Rr^2} \int_{|r-R|}^{r+R} \left(1 + \frac{r^2 - R^2}{s^2}\right) \mathrm{d}s$, with $R > 0$ and $r > 0$, and shows that $g = GM/r^2$ for $r > R$ and $g = 0$ for $r < R$. The case $r = R$, a point on the shell, is left out, as in the derivation.
 :::
 
 This result is the **shell theorem**:
