@@ -3,7 +3,7 @@ title: Statics
 ---
 
 ::: figure fig:opening-ladder-angles {fig=m1-10-opening-ladder-angles width=1}
-A ruler of $30\ \mathrm{cm}$ leans against the side of a box on a sheet of paper, at five angles to the table. From $75^\circ$ down to $55^\circ$ it stays where you put it. At $48^\circ$ its foot slides out and it falls. With the coefficients of friction $\mu_f = 0.35$ at the foot and $\mu_w = 0.30$ at the box, the model of the ladder later in this chapter predicts that a uniform ruler slips below $52^\circ$. The shaded band on the scale marks the angles below that limit.
+A ruler of $30\ \mathrm{cm}$ leans against the side of a box on a sheet of paper, at five angles to the table. From $75^\circ$ down to $55^\circ$ it stays where you put it. At $48^\circ$ its foot slides out and it falls. With the coefficients of friction $\mu_f = 0.35$ at the foot and $\mu_w = 0.30$ at the box, the model of @sec:ladder predicts that a uniform ruler slips below $52^\circ$. The shaded band on the scale marks the angles below that limit.
 :::
 
 Lean a ruler against the side of a box, as @fig:opening-ladder-angles shows. Steep, it stays. Lower its top a little at a time, and at some angle its foot slides out and the ruler falls flat. A ladder against a wall does the same, and a fall from a ladder is one of the most common accidents at home. At what angle does a ladder slip? Why does a person high on the ladder make it more likely to slip, while the same person on the bottom rung does not?
@@ -44,4 +44,4 @@ A person climbs a ladder that stands on a rough floor and leans on a smooth wall
 The same ladder against a smooth wall, with a person on the bottom rung (left) and near the top (right). Which picture is closer to a slip?
 :::
 
-Before you read on, write down your answer. Is the ladder more likely to slip when the person stands near the bottom or near the top? Does the answer depend on the mass of the person? A section on the ladder later in this chapter answers both questions with one equation.
+Before you read on, write down your answer. Is the ladder more likely to slip when the person stands near the bottom or near the top? Does the answer depend on the mass of the person? @sec:ladder answers both questions with one equation.

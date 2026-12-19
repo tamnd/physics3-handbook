@@ -1,0 +1,9 @@
+# The labels of figs/M1/m1-10-ladder-slip-angle-vs-mu.py in Vietnamese.
+'stays': 'đứng yên'
+'slips': 'trượt'
+'$0.2$': '$0{,}2$'
+'$0.4$': '$0{,}4$'
+'$0.6$': '$0{,}6$'
+'$0.8$': '$0{,}8$'
+'$0.3$': '$0{,}3$'
+'A graph of the slip angle theta_min of a ladder, in degrees from 0 to 90, against the coefficient of friction of the floor mu_f from 0 to 1. Three curves fall from left to right: for mu_w = 0, from about 79 degrees at mu_f = 0.1 to 27 degrees at mu_f = 1; for mu_w = 0.3, a few degrees lower; and for mu_w = 0.6, lower again, to 11 degrees at mu_f = 1. The region above the curves is marked stays and the region below slips. A dot on the middle curve marks mu_f = 0.35 at 52 degrees. A dashed level line at 76 degrees marks the rule of four to one.': 'Đồ thị góc trượt theta_min của một cái thang, tính bằng độ từ 0 đến 90, theo hệ số ma sát của sàn mu_f từ 0 đến 1. Ba đường cong đi xuống từ trái sang phải: với mu_w = 0, từ khoảng 79 độ tại mu_f = 0,1 xuống 27 độ tại mu_f = 1; với mu_w = 0,3, thấp hơn vài độ; và với mu_w = 0,6, thấp hơn nữa, xuống 11 độ tại mu_f = 1. Miền phía trên các đường cong được ghi là đứng yên và miền phía dưới là trượt. Một chấm trên đường cong ở giữa đánh dấu mu_f = 0,35 tại 52 độ. Một đường nằm ngang nét đứt ở 76 độ đánh dấu quy tắc bốn trên một.'

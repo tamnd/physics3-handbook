@@ -689,16 +689,19 @@
 - id: stability-of-equilibrium
   term:
     en: stability of an equilibrium
+    vi: tính bền của cân bằng
   home: M1/10-statics/05-stability
   prerequisites: [static-equilibrium, stable-equilibrium]
 - id: tipping-angle
   term:
     en: tipping angle
+    vi: góc lật
   home: M1/10-statics/05-stability
   prerequisites: [centre-of-gravity]
 - id: base-of-support
   term:
     en: base of support
+    vi: mặt chân đế
   home: M1/10-statics/05-stability
   prerequisites: [centre-of-gravity]
 - id: moon-test

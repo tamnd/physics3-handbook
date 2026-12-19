@@ -1,0 +1,9 @@
+# The labels of figs/M1/m1-10-ladder-lab-data.py in Vietnamese.
+'$\text{predicted}$': '$\text{dự đoán}$'
+'$\text{measured}$': '$\text{đo được}$'
+'paper, box': 'giấy, thùng'
+'cloth, box': 'vải, thùng'
+'paper, plastic': 'giấy, nhựa'
+'simulated run,': 'lần chạy mô phỏng,'
+'not a measurement': 'không phải số đo'
+'A simulated run, not a measurement. A graph of the measured slip angle, from 34 to 56 degrees, against the predicted slip angle on the same scale. A diagonal line marks where the two agree. Three points with error bars in both directions: cloth on box near 37 predicted and 36 measured, paper on box near 52 and 51, and paper on plastic near 53.5 and 52.7. All three lie about one degree below the diagonal.': 'Một lần chạy mô phỏng, không phải một phép đo. Đồ thị góc trượt đo được, từ 34 đến 56 độ, theo góc trượt dự đoán trên cùng thang đo. Một đường chéo đánh dấu chỗ hai góc bằng nhau. Ba điểm với thanh sai số theo cả hai chiều: vải trên thùng gần 37 dự đoán và 36 đo được, giấy trên thùng gần 52 và 51, và giấy trên nhựa gần 53,5 và 52,7. Cả ba điểm nằm dưới đường chéo khoảng một độ.'

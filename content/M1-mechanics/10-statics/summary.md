@@ -9,6 +9,9 @@ title: Summary
 - Levers. A lever at rest has $F_1 d_1 = F_2 d_2$ about its fulcrum (@eq:lever-law): the forces are in the inverse ratio of their lever arms. The lever does not give work for free. In the forearm the biceps pulls with about nine times the weight of a load in the hand, and the elbow carries almost as much.
 - Beams and frames. The torques about each support of a beam give the force of the other. A beam tips when a support force reaches zero, as the plank of @fig:beam-two-supports does at $3.50\ \mathrm{m}$. A cantilever needs a holder that gives a torque. The members of a truss with pins at the joints are in tension or compression along their length, and the equilibrium of each joint gives the forces.
 - The limit of statics. A body with more unknown support forces than equations, as a table with four legs, is statically indeterminate (@def:statically-indeterminate). The small changes of shape of the supports decide how they share the load, and the rigid model cannot.
+- The ladder. A uniform ladder slips below the angle $\theta_\text{min}$ with $\tan\theta_\text{min} = (1 - \mu_w\mu_f)/(2\mu_f)$ (@eq:ladder-slip). The mass and the length cancel, and the friction of the floor matters most: $\mu_f = 0.40$ on a smooth wall gives $51^\circ$. A person at the fraction $s$ of the length needs a friction that grows with $s$ (@eq:ladder-climber), so the ladder is most likely to slip with the person near the top. The rule of four to one, $76^\circ$, leaves a large margin.
+- Stability. An equilibrium is stable, unstable or neutral as the height of the centre of gravity has a minimum, a maximum or no change there (@def:stability-of-equilibrium). A body stands as long as the vertical through its centre of gravity passes inside its base of support. A box of width $b$ and height $h$ tips at $\tan\phi_\text{tip} = b/h$ (@eq:tipping-angle), which depends on the shape, not on the mass. A bus with its centre of gravity $1.2\ \mathrm{m}$ up and a track of $2.5\ \mathrm{m}$ tips at $46^\circ$.
+- The Tower of Pisa. As a rigid body on rigid ground it would tip at $23^\circ$. It came close to failure at $5.5^\circ$, because the soft soil under its south edge gave way. By 2008 the works had reduced its tilt by $0.54^\circ$ (@lab:leaning-tower).
 
 | Symbol | Meaning | SI unit |
 | --- | --- | --- |
@@ -19,3 +22,9 @@ title: Summary
 | $\mathbf{R}_\mathrm{cm}$ | position of the centre of mass, here also of the centre of gravity | m |
 | $m$, $M$ | mass of a part; mass of a whole body | kg |
 | $g$ | acceleration of free fall at the place of the body | m/s² |
+| $\mu_f$, $\mu_w$ | coefficients of static friction at the floor and at the wall | 1 |
+| $\theta$, $\theta_\text{min}$ | angle of a ladder to the floor; the angle below which it slips | rad or ° |
+| $N_f$, $N_w$; $f_f$, $f_w$ | normal forces of the floor and the wall; their frictions | N |
+| $s$ | place of a person along a ladder, as a fraction of its length from the foot | 1 |
+| $\phi$, $\phi_\text{tip}$ | tilt of a body; its tipping angle | rad or ° |
+| $b$, $h$ | width and height of a box | m |

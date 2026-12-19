@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/M1-mechanics/10-statics/solutions.md
-source_hash: "b35d7973"
+source_hash: "228d3571"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
@@ -35,6 +35,20 @@ reviewed_by: ""
 2. Lực không thay đổi. Lực của cơ, lực của khớp, trọng lượng của cẳng tay và trọng lượng của vật đều thẳng đứng, nên mỗi cánh tay đòn là khoảng cách theo phương ngang tính từ khuỷu tay. Khi cẳng tay chúc xuống dưới phương ngang $30^\circ$, mỗi khoảng cách này bằng $\cos 30^\circ$ lần khoảng cách khi cẳng tay nằm ngang, và $\cos 30^\circ$ bị triệt tiêu trong phương trình mômen lực.
 3. Khi người đứng ngay trên $B$, người không có cánh tay đòn đối với $B$. Các mômen lực đối với $B$ cho $F_A \times 2{,}50\ \mathrm{m} = 30 \times 9{,}81 \times 1{,}00\ \mathrm{N\,m}$, nên $F_A = 118\ \mathrm{N}$ và $F_B = 883\ \mathrm{N} - 118\ \mathrm{N} = 765\ \mathrm{N}$.
 4. Không, kệ là siêu tĩnh. Với các tải trọng thẳng đứng lên một cái kệ thẳng, có hai phương trình, phương trình của các lực thẳng đứng và phương trình mômen lực đối với một điểm, và ba lực chưa biết của các giá đỡ.
+:::
+
+::: answer chk:ladder
+1. $45^\circ$. Với $\mu_w = 0$, @eq:ladder-slip cho $\tan\theta_\text{min} = 1/(2 \times 0{,}50) = 1$.
+2. Mỗi lực trong các phương trình tỉ lệ với $mg$: trọng lượng, và qua các phương trình lực, cả các phản lực pháp tuyến và các lực ma sát. Vì vậy $m$ bị giản ước khỏi phương trình mômen lực, và $L$ cũng vậy, vì mỗi cánh tay đòn tỉ lệ với $L$.
+3. Có, với một khoảng dư rất nhỏ. Với $M = 20\ \mathrm{kg}$ ở $s = 1$, @eq:ladder-climber cho $\mu_\text{need} = (6 + 20) \times 0{,}364/32 = 0{,}296$, nhỏ hơn $0{,}30$ một chút. Gần như không có biên an toàn, nên một sai số nhỏ của $\mu_f$ sẽ làm thang trượt.
+4. Dưới trọng tâm mới, giữa điểm giữa của thanh và cái búa. Lập luận trong bài chỉ dùng các khoảng cách tới trọng tâm, nên hai ngón tay luôn dồn về phía trọng tâm, dù nó nằm ở đâu.
+:::
+
+::: answer chk:stability
+1. Đứng trên đáy phẳng thì nó ở cân bằng bền: khi nghiêng, trọng tâm của nó được nâng lên. Nằm nghiêng thì nó ở cân bằng phiếm định: nó lăn, và trọng tâm của nó giữ nguyên độ cao. Dựng trên mũi nhọn thì nó ở cân bằng không bền: khi nghiêng, trọng tâm của nó hạ xuống.
+2. $\tan\phi_\text{tip} = 0{,}30/0{,}90$, nên $\phi_\text{tip} = 18^\circ$ ($18{,}4^\circ$). Góc này không đổi: cát lấp đầy hộp một cách đều giữ trọng tâm ở tâm, và góc chỉ phụ thuộc vào hình dạng.
+3. Đứng dạng chân cho mặt chân đế lớn hơn. Khi xe buýt tăng tốc, giảm tốc hay rẽ, đường thẳng đứng qua trọng tâm của bạn dịch chuyển trong hệ quy chiếu gắn với xe buýt, và một mặt chân đế rộng hơn giữ nó ở bên trong khi bị đẩy mạnh hơn.
+4. $\tfrac{L}{2}(1 + \tfrac12 + \tfrac13 + \tfrac14 + \tfrac15) = \tfrac{L}{2} \times 2{,}283 = 1{,}14\,L$.
 :::
 
 ## Bài tập
@@ -127,4 +141,123 @@ Khi ngồi xổm sâu, đường tác dụng của trọng lượng dịch ra xa
 (a) Khi tấm ván sắp lật, mái chỉ đẩy lên ván tại mép mái. Gọi $a$ là đoạn ván nhô ra. Lấy mômen lực đối với mép mái. Người thợ sơn, ở đầu ngoài, có cánh tay đòn $a$. Trọng tâm của tấm ván ở điểm giữa, cách đầu ngoài $1{,}0\ \mathrm{m}$, nên cánh tay đòn của nó ở phía bên kia là $(1{,}0\ \mathrm{m} - a)$. Ở giới hạn, $70\ \mathrm{kg} \times g \times a = 10\ \mathrm{kg} \times g \times (1{,}0\ \mathrm{m} - a)$, nên $a = 10/80\ \mathrm{m} = 0{,}13\ \mathrm{m}$ (12,5 cm).
 
 (b) Một tấm ván chỉ nhô ra $12{,}5\ \mathrm{cm}$ thì vô ích đối với người thợ sơn, còn khi nhô ra xa hơn, tấm ván sẽ lật ngay khi người thợ sơn bước qua mép mái. Hãy cố định đầu trong vào mái, hoặc đặt một vật nặng lên đó. Một vật nặng $M$ đặt ở đầu trong, xa mép mái hơn trọng tâm của tấm ván $1{,}0\ \mathrm{m}$, cho phép phần nhô ra dài hơn mà vẫn an toàn. Tốt hơn nữa, hãy dùng giàn giáo.
+:::
+
+::: answer exr:fridge-tilt
+(a) $18^\circ$ ($18{,}4^\circ$). (b) Không. (c) Lớn hơn.
+:::
+
+::: solution exr:fridge-tilt
+(a) Tủ lạnh quay quanh cạnh sau. Nó lật khi trọng tâm của nó ở ngay trên cạnh đó, tức là khi $\tan\phi_\text{tip} = 0{,}60/1{,}80$ theo @eq:tipping-angle, nên $\phi_\text{tip} = 18^\circ$ ($18{,}4^\circ$).
+
+(b) Không. Góc lật phụ thuộc vào vị trí của trọng tâm, không phụ thuộc vào khối lượng. Một tủ lạnh rỗng cần một lực đẩy nhỏ hơn để nghiêng tới $18^\circ$, nhưng nó lật ở cùng góc đó.
+
+(c) Cạnh sau cách trọng tâm $0{,}30\ \mathrm{m}$ theo phương ngang, ở bất kỳ độ cao nào. Khi trọng tâm ở độ cao $y < 0{,}90\ \mathrm{m}$, $\tan\phi_\text{tip} = 0{,}30\ \mathrm{m}/y$ lớn hơn, nên góc lật lớn hơn.
+:::
+
+::: answer exr:ladder-person
+(a) Tường đẩy với lực $240\ \mathrm{N}$, sàn đẩy lên với lực $883\ \mathrm{N}$, và lực ma sát của sàn là $240\ \mathrm{N}$ hướng về phía tường. (b) $0{,}27$ (0,272).
+:::
+
+::: solution exr:ladder-person
+(a) Tường nhẵn, nên lực duy nhất của nó là phản lực pháp tuyến $N_w$, nằm ngang. Các lực theo phương thẳng đứng cho $N_f = (15 + 75) \times 9{,}81\ \mathrm{N} = 883\ \mathrm{N}$. Lấy mômen lực đối với chân thang. Trọng lượng của thang tác dụng tại điểm cách chân $2{,}5\ \mathrm{m}$ dọc theo thang và trọng lượng của người tại điểm cách chân $3{,}0\ \mathrm{m}$, mỗi lực có cánh tay đòn bằng khoảng cách đó nhân với $\cos 65^\circ$. Tường tác dụng tại điểm cách chân $5{,}0\ \mathrm{m}$ dọc theo thang, với cánh tay đòn $5{,}0\ \mathrm{m} \times \sin 65^\circ$:
+$$ N_w \times 5.0 \sin 65^\circ = (15 \times 2.5 + 75 \times 3.0) \times 9.81 \times \cos 65^\circ , $$
+nên $N_w = 240\ \mathrm{N}$. Các lực theo phương ngang cho lực ma sát của sàn, $f_f = N_w = 240\ \mathrm{N}$, hướng về phía tường.
+
+(b) Thang đứng yên nếu $f_f \leq \mu_f N_f$, nên $\mu_f \geq 240/883 = 0{,}27$. Đây là @eq:ladder-climber với $s = 0{,}60$: $(7{,}5 + 45) \times \cot 65^\circ/90 = 0{,}272$.
+:::
+
+::: answer exr:crate-tip-or-slide
+(a) Xem lời giải. (b) Nó trượt trước, ở góc $22^\circ$ ($21{,}8^\circ$). (c) Nó lật trước, ở góc $27^\circ$ ($26{,}6^\circ$).
+:::
+
+::: solution exr:crate-tip-or-slide
+(a) Thùng đứng vuông góc với mặt dốc, nên trong hệ quy chiếu gắn với thùng, phương thẳng đứng bị quay đi một góc $\alpha$. Đường thẳng đứng qua trọng tâm chạm tới cạnh dưới của đáy thùng khi $\tan\alpha = (0{,}30\ \mathrm{m})/(0{,}60\ \mathrm{m}) = b/h$, giống như một cái hộp nghiêng một góc $\alpha$ trên sàn nằm ngang. Quá góc đó, mômen lực của trọng lượng đối với cạnh dưới làm thùng lật, và phản lực pháp tuyến không thể ngăn nó, vì phản lực này tác dụng bên trong đáy. Vậy thùng lật ở $\alpha = \phi_\text{tip} = \arctan 0{,}50 = 26{,}6^\circ$.
+
+(b) Một vật trên mặt dốc trượt khi $\tan\alpha > \mu_s$, như trong @lab:friction-tilt. Với $\mu_s = 0{,}40$ điều này xảy ra ở $\alpha = \arctan 0{,}40 = 21{,}8^\circ$, trước khi thùng tới $26{,}6^\circ$. Vậy nó trượt trước.
+
+(c) Với $\mu_s = 0{,}60$ thùng sẽ trượt ở $31{,}0^\circ$, nhưng nó lật ở $26{,}6^\circ$ trước. Quy tắc: thùng lật trước nếu $\mu_s > b/h$, và trượt trước nếu $\mu_s < b/h$.
+:::
+
+::: answer exr:slip-formula
+(a) Xem lời giải. (b) $48^\circ$ ($48{,}4^\circ$), nhỏ hơn ba độ so với $51{,}3^\circ$ của thang đồng chất.
+:::
+
+::: solution exr:slip-formula
+(a) Các phương trình lực không đổi: $f_f = N_w$ và $N_f + f_w = mg$. Ở giới hạn, $N_w = \mu_f N_f$, $f_w = \mu_w\mu_f N_f$, và $N_f = mg/(1 + \mu_w\mu_f)$. Trọng lượng bây giờ tác dụng tại điểm cách chân $cL$ dọc theo thang, nên mômen lực đối với chân thang cho
+$$ N_w L\sin\theta + f_w L\cos\theta = mg\,cL\cos\theta . $$
+Chia cho $L\cos\theta$ và thay các lực vào: $\mu_f N_f(\tan\theta + \mu_w) = c\,mg$. Vậy $\tan\theta + \mu_w = c\,(1 + \mu_w\mu_f)/\mu_f$, đó là kết quả cần tìm. Với $c = \tfrac12$,
+$$ \frac{1 + \mu_w\mu_f}{2\mu_f} - \mu_w = \frac{1 + \mu_w\mu_f - 2\mu_w\mu_f}{2\mu_f} = \frac{1 - \mu_w\mu_f}{2\mu_f} , $$
+đó chính là @eq:ladder-slip.
+
+(b) Với $\mu_w = 0$, $\tan\theta_\text{min} = c/\mu_f = 0{,}45/0{,}40 = 1{,}125$, nên $\theta_\text{min} = 48{,}4^\circ$. Một trọng tâm thấp cho trọng lượng một cánh tay đòn nhỏ hơn đối với chân thang, nên tường phải đẩy ít hơn, và sàn cần ít lực ma sát hơn.
+:::
+
+::: answer exr:climber-safe-angle
+(a) $s_\text{max} = \left(\mu_f(m + M)\tan\theta - \tfrac12 m\right)/M$. (b) $0{,}52$, $0{,}66$, $0{,}87$, rồi tới đỉnh thang ở $75^\circ$ và $80^\circ$. (c) $72^\circ$ ($72{,}2^\circ$). Có: $76^\circ$ để lại một biên an toàn khoảng $4^\circ$.
+:::
+
+::: solution exr:climber-safe-angle
+(a) Thang đứng yên khi $\mu_\text{need}(s) \leq \mu_f$. Cho hai vế bằng nhau trong @eq:ladder-climber và giải theo $s$:
+$$ s_\text{max} = \frac{\mu_f(m + M)\tan\theta - \tfrac12 m}{M} = \frac{27.6\tan\theta - 6}{80} . $$
+
+(b) Với $\tan\theta = 1{,}732$, $2{,}145$, $2{,}747$, $3{,}732$ và $5{,}671$:
+
+| $\theta$ | $60^\circ$ | $65^\circ$ | $70^\circ$ | $75^\circ$ | $80^\circ$ |
+| --- | --- | --- | --- | --- | --- |
+| $s_\text{max}$ | $0{,}52$ | $0{,}66$ | $0{,}87$ | $1{,}21$ | $1{,}88$ |
+
+Một giá trị lớn hơn 1 có nghĩa là người thợ sơn có thể lên tới đỉnh thang.
+
+(c) Cho $s_\text{max} = 1$: $\tan\theta = 86/27{,}6 = 3{,}12$, nên $\theta = 72{,}2^\circ$. Quy tắc bốn trên một cho $76^\circ$, góc này an toàn trên sàn này, với biên an toàn khoảng $4^\circ$. Trên một sàn có ít ma sát hơn, chẳng hạn một sàn ướt, góc $72^\circ$ tăng lên, và biên an toàn mất đi.
+:::
+
+::: answer exr:lab-ladder
+(a) $0{,}362$. (b) Nó lớn hơn $0{,}012$, khoảng một độ bất định tổng hợp; đầu thanh có thể bám vào giấy chặt hơn mặt phẳng của thanh một chút. (c) $54^\circ$ ($54{,}1^\circ$).
+:::
+
+::: solution exr:lab-ladder
+(a) @eq:ladder-slip cho $2\mu_f\tan\theta = 1 - \mu_w\mu_f$, nên
+$$ \mu_f = \frac{1}{2\tan\theta + \mu_w} = \frac{1}{2 \times 1.231 + 0.30} = 0.362 . $$
+Sai số $0{,}5^\circ$ của góc cho sai số khoảng $0{,}006$ của $\mu_f$.
+
+(b) Hiệu số so với $0{,}35$ là $0{,}012$. Độ bất định tổng hợp là $\sqrt{0{,}010^2 + 0{,}006^2} = 0{,}012$, nên hiệu số khoảng bằng một độ bất định tổng hợp: tự nó chưa phải là một sự bất đồng rõ ràng. Nhưng cả ba lần đo của bài thí nghiệm đều nằm về cùng một phía. Một cách giải thích là đầu thanh, với cạnh sắc của nó, bám vào giấy chặt hơn một chút so với mặt phẳng mà phép nghiêng tấm ván đo được. Một cách kiểm tra là đo $\mu_f$ khi thanh dựng trên đầu của nó, chẳng hạn bằng một khối nhỏ dán vào đầu thanh.
+
+(c) Với $\mu_w = 0$, $\tan\theta_\text{min} = 1/(2 \times 0{,}362) = 1{,}381$, nên $\theta_\text{min} = 54{,}1^\circ$.
+:::
+
+::: answer exr:pisa-lead
+(a) Khoảng $5{,}6\ \mathrm{m}$. (b) $0{,}21\ \mathrm{m}$; mômen giảm khoảng $30\ \mathrm{MN\,m}$, khoảng 9 phần trăm. (c) Khoảng 300 năm (325 năm) theo tốc độ của năm 1990.
+:::
+
+::: solution exr:pisa-lead
+(a) Trọng lượng của khối chì là $600 \times 10^3 \times 9{,}81\ \mathrm{N} = 5{,}89\ \mathrm{MN}$. Mức giảm 10 phần trăm của $327\ \mathrm{MN\,m}$ là $32{,}7\ \mathrm{MN\,m}$, nên khối chì tác dụng tại điểm cách tâm $32{,}7/5{,}89\ \mathrm{m} = 5{,}6\ \mathrm{m}$ về phía bắc. Điểm này nằm bên trong vành gạch đá, trải từ $2{,}25\ \mathrm{m}$ đến $9{,}80\ \mathrm{m}$ tính từ tâm.
+
+(b) $1948$ giây cung là $1948/3600 = 0{,}541^\circ$. Trọng tâm, ở độ cao $22{,}6\ \mathrm{m}$, dịch về phía bắc $22{,}6\ \mathrm{m} \times \sin 0{,}541^\circ = 0{,}21\ \mathrm{m}$. Mômen giảm $142\ \mathrm{MN} \times 0{,}21\ \mathrm{m} = 30\ \mathrm{MN\,m}$, khoảng 9 phần trăm của $327\ \mathrm{MN\,m}$.
+
+(c) $1948/6 = 325$ năm theo tốc độ của năm 1990, tức là khoảng ba thế kỷ.
+:::
+
+::: answer exr:ladder-both-ends
+(a) Xem gợi ý. (b) $72{,}1^\circ$ khi $\mu_w = 0{,}20$, và $72{,}2^\circ$ khi tường nhẵn. (c) Lực ma sát của tường chỉ mang một phần nhỏ của trọng lượng, và nó tác dụng với một cánh tay đòn nhỏ đối với chân thang.
+:::
+
+::: hint exr:ladder-both-ends
+Viết các lực ở giới hạn như trong @der:ladder-slip: $N_w = \mu_f N_f$, $f_w = \mu_w\mu_f N_f$ và $N_f(1 + \mu_w\mu_f) = (m + M)g$. Mômen lực đối với chân thang bây giờ có hai trọng lượng, với các cánh tay đòn $\tfrac12 L\cos\theta$ và $sL\cos\theta$. Chia cho $L\cos\theta$. Với câu (b), $(6 + 80) \times 1{,}06/(92 \times 0{,}30) - 0{,}20 = 3{,}103$. Với câu (c), so sánh $f_w$ với $(m + M)g$, và cánh tay đòn $L\cos\theta$ của $f_w$ với cánh tay đòn $L\sin\theta$ của $N_w$ ở $72^\circ$.
+:::
+
+::: answer exr:pisa-pressure
+(a) $p_0 = 497\ \mathrm{kPa}$. (b) $k = 45{,}3\ \mathrm{kPa/m}$. (c) $940\ \mathrm{kPa}$ ở mép phía nam và $53\ \mathrm{kPa}$ ở mép phía bắc, gần với các giá trị đã công bố.
+:::
+
+::: hint exr:pisa-pressure
+Phương trình lực là $\int p\,\mathrm{d}A = W$. Số hạng $kx$ cộng lại bằng không trên vành khuyên, vì vành khuyên đối xứng qua $x = 0$, nên $p_0 = W/A$ với $A = \tfrac{\pi}{4}(D^2 - d^2) = 286\ \mathrm{m^2}$. Mômen lực của áp suất đối với tâm là $\int x\,p\,\mathrm{d}A = k\int x^2\,\mathrm{d}A$, vì số hạng $p_0 x$ cộng lại bằng không; cho nó bằng $327\ \mathrm{MN\,m}$, với $\int x^2\,\mathrm{d}A = 7224\ \mathrm{m^4}$. Các mép ở $x = \pm D/2$. Mô hình cho $p_0 \pm 444\ \mathrm{kPa}$. Kết quả này gần với các giá trị đã công bố nhưng không bằng chúng, vì đất thật không phải là một nền cứng với áp suất phân bố theo một đường thẳng.
+:::
+
+::: answer exr:cube-on-cylinder
+(a) Xem gợi ý. (b) $y''(0) = R - \tfrac12 a$, dương khi $a < 2R$. (c) Không, trên bút chì thì không, vì $2\ \mathrm{cm} > 8\ \mathrm{mm}$; có, trên hộp thiếc thì được, vì $2\ \mathrm{cm} < 7\ \mathrm{cm}$.
+:::
+
+::: hint exr:cube-on-cylinder
+Sau khi quay, điểm tiếp xúc ở góc $\phi$ tính từ đỉnh hình trụ, tại $R(\sin\phi, \cos\phi)$. Mặt dưới của khối lập phương tiếp xúc với hình trụ tại đó. Khối lập phương lăn không trượt, nên tâm của mặt dưới cách điểm tiếp xúc một khoảng $R\phi$, dọc theo mặt đó, về phía đỉnh cũ. Sau đó đi một đoạn $\tfrac12 a$ theo pháp tuyến $(\sin\phi, \cos\phi)$ tới tâm của khối lập phương. Với câu (b), khai triển $\cos\phi \approx 1 - \tfrac12\phi^2$ và $\phi\sin\phi \approx \phi^2$, nên $y \approx R + \tfrac12 a + \tfrac12(R - \tfrac12 a)\phi^2$. Độ cao có cực tiểu tại $\phi = 0$ chỉ khi $R > \tfrac12 a$.
 :::
