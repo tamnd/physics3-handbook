@@ -2,6 +2,12 @@
 title: Summary
 ---
 
+@fig:summary-vectors shows the vectors of the chapter at one point of a path.
+
+::: figure fig:summary-vectors {fig=m1-02-summary-vectors width=0.75}
+The vectors of the chapter at one point $P$ of a path. The position vector $\mathbf{r}$ goes from the origin $O$ to $P$. The velocity $\mathbf{v}$ is tangent to the path. The acceleration $\mathbf{a}$ has the part $a_\parallel$ along the path and the part $a_\perp$ toward the centre of the circle of curvature, of radius $\rho$.
+:::
+
 - The position vector $\mathbf{r} = x\,\hat{\mathbf{x}} + y\,\hat{\mathbf{y}} + z\,\hat{\mathbf{z}}$ goes from the origin to the body (@def:position-vector). A displacement $\Delta\mathbf{r}$ is a difference of position vectors, and displacements add as arrows. The vector does not depend on the axes; its components do (@eq:rotate-components).
 - The velocity $\mathbf{v} = \dot{\mathbf{r}}$ and the acceleration $\mathbf{a} = \dot{\mathbf{v}}$, in m/s and m/s², are computed component by component when the unit vectors are fixed (@prop:vector-derivative). The velocity is tangent to the path, and its size is the speed $v = \mathrm{d}s/\mathrm{d}t$.
 - The acceleration has a part along the path and a part across it: $a_\parallel = \mathrm{d}v/\mathrm{d}t$ changes the speed, and $a_\perp = v^2/\rho$ turns the velocity toward the inner side of the bend (@prop:tangent-normal-acceleration). The radius of curvature $\rho$, in metres, is the radius of the circle that fits the path best (@def:radius-of-curvature).
@@ -13,6 +19,9 @@ title: Summary
 - Linear drag keeps the components apart and has an exact solution; the body cannot pass $x = v_{0x}v_t/g$ (@der:linear-drag-path). Quadratic drag couples them and needs a numerical solution. In air the path is not symmetric, the fall takes longer than the rise, and the best angle is below 45° (@sec:best-angle).
 - In plane polar coordinates, $\hat{\mathbf{r}}$ and $\hat{\boldsymbol{\theta}}$ turn with the body: $\dot{\hat{\mathbf{r}}} = \dot{\theta}\,\hat{\boldsymbol{\theta}}$ and $\dot{\hat{\boldsymbol{\theta}}} = -\dot{\theta}\,\hat{\mathbf{r}}$ (@prop:polar-unit-derivatives), and $\mathbf{v} = \dot{r}\,\hat{\mathbf{r}} + r\dot{\theta}\,\hat{\boldsymbol{\theta}}$.
 - In uniform circular motion (@def:uniform-circular-motion) with the angular velocity $\omega$ (@def:angular-velocity), $v = \omega r$, $T = 2\pi/\omega$, and the centripetal acceleration is $\mathbf{a} = -\omega^2\mathbf{r}$, of size $v^2/r$ (@der:centripetal-acceleration). When the speed changes, $\mathbf{a}$ also has the part $\mathrm{d}v/\mathrm{d}t$ along the motion (@eq:circular-acceleration).
+- The Galilean transformation $\mathbf{r}' = \mathbf{r} - \mathbf{v}_0 t$, $t' = t$ changes to a frame S' that moves at the constant velocity $\mathbf{v}_0$ (@def:galilean-transformation). Velocities change as $\mathbf{v}' = \mathbf{v} - \mathbf{v}_0$, and the velocity of B relative to A is $\mathbf{v}_\mathrm{BA} = \mathbf{v}_\mathrm{B} - \mathbf{v}_\mathrm{A}$ (@def:relative-velocity). Velocities add as arrows: this gives the heading of a boat across a river and the slant of rain seen from a car.
+- Frames that move at constant velocity relative to each other measure different velocities and paths, but the same acceleration (@prop:same-acceleration). A ball dropped in a train falls straight down in the train and moves on a parabola relative to the ground.
+- In @lab:salad-spinner the acceleration of a phone in a turning basket lies on a line through the origin against $\omega^2$. Its slope is the distance $r$ of the sensor from the axis.
 - What Lean checks. physics3-lean checks @prop:vector-derivative, @prop:tangent-normal-acceleration and @der:projectile-range, and it states the model of @mod:projectile. It takes the turn of the tangent, $\dot{\hat{\mathbf{t}}} = (v/\rho)\,\hat{\mathbf{n}}$, as given; this chapter derives it from the radius of curvature.
 
 ## Symbols
@@ -38,3 +47,6 @@ title: Summary
 | $\hat{\mathbf{r}}$, $\hat{\boldsymbol{\theta}}$ | radial and angular unit vectors | 1 | @sec:circular-motion |
 | $\boldsymbol{\omega}$, $\omega$ | angular velocity | rad/s | @sec:circular-motion |
 | $T$, $f$ | period, frequency | s, Hz | @sec:circular-motion |
+| $\mathbf{v}_0$ | velocity of the frame S' relative to the frame S (here not a launch velocity) | m/s | @sec:relative-motion |
+| $\mathbf{r}'$, $\mathbf{v}'$, $\mathbf{a}'$ | position, velocity and acceleration measured in S' | m, m/s, m/s² | @sec:relative-motion |
+| $\mathbf{v}_\mathrm{BA}$ | velocity of the body B relative to the body A | m/s | @sec:relative-motion |

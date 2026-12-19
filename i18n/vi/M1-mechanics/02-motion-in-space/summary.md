@@ -1,10 +1,16 @@
 ---
 title: Tóm tắt
 source: content/M1-mechanics/02-motion-in-space/summary.md
-source_hash: "eea08b30"
+source_hash: "1a900548"
 translator: agent:m1ch02
 reviewed_by: ""
 ---
+
+@fig:summary-vectors cho thấy các vectơ của chương tại một điểm của một đường đi.
+
+::: figure fig:summary-vectors {fig=m1-02-summary-vectors width=0.75}
+Các vectơ của chương tại một điểm $P$ của một đường đi. Vectơ vị trí $\mathbf{r}$ đi từ gốc $O$ đến $P$. Vận tốc $\mathbf{v}$ tiếp tuyến với đường đi. Gia tốc $\mathbf{a}$ có phần $a_\parallel$ dọc theo đường đi và phần $a_\perp$ hướng về tâm của đường tròn cong, bán kính $\rho$.
+:::
 
 - Vectơ vị trí $\mathbf{r} = x\,\hat{\mathbf{x}} + y\,\hat{\mathbf{y}} + z\,\hat{\mathbf{z}}$ đi từ gốc tọa độ đến vật (@def:position-vector). Một độ dịch chuyển $\Delta\mathbf{r}$ là hiệu của hai vectơ vị trí, và các độ dịch chuyển cộng với nhau như các mũi tên. Vectơ không phụ thuộc vào các trục; các thành phần của nó thì có (@eq:rotate-components).
 - Vận tốc $\mathbf{v} = \dot{\mathbf{r}}$ và gia tốc $\mathbf{a} = \dot{\mathbf{v}}$, tính bằng m/s và m/s², được tính theo từng thành phần khi các vectơ đơn vị cố định (@prop:vector-derivative). Vận tốc tiếp tuyến với đường đi, và độ lớn của nó là tốc độ $v = \mathrm{d}s/\mathrm{d}t$.
@@ -17,6 +23,9 @@ reviewed_by: ""
 - Lực cản tuyến tính giữ các thành phần tách rời và có một nghiệm chính xác; vật không thể vượt qua $x = v_{0x}v_t/g$ (@der:linear-drag-path). Lực cản bậc hai liên kết các thành phần và cần một nghiệm số. Trong không khí, đường đi không đối xứng, đoạn rơi lâu hơn đoạn lên, và góc tốt nhất nhỏ hơn 45° (@sec:best-angle).
 - Trong tọa độ cực của mặt phẳng, $\hat{\mathbf{r}}$ và $\hat{\boldsymbol{\theta}}$ quay cùng với vật: $\dot{\hat{\mathbf{r}}} = \dot{\theta}\,\hat{\boldsymbol{\theta}}$ và $\dot{\hat{\boldsymbol{\theta}}} = -\dot{\theta}\,\hat{\mathbf{r}}$ (@prop:polar-unit-derivatives), và $\mathbf{v} = \dot{r}\,\hat{\mathbf{r}} + r\dot{\theta}\,\hat{\boldsymbol{\theta}}$.
 - Trong chuyển động tròn đều (@def:uniform-circular-motion) với vận tốc góc $\omega$ (@def:angular-velocity), $v = \omega r$, $T = 2\pi/\omega$, và gia tốc hướng tâm là $\mathbf{a} = -\omega^2\mathbf{r}$, có độ lớn $v^2/r$ (@der:centripetal-acceleration). Khi tốc độ thay đổi, $\mathbf{a}$ có thêm phần $\mathrm{d}v/\mathrm{d}t$ dọc theo chuyển động (@eq:circular-acceleration).
+- Phép biến đổi Galilei $\mathbf{r}' = \mathbf{r} - \mathbf{v}_0 t$, $t' = t$ chuyển sang một hệ quy chiếu S' chuyển động với vận tốc không đổi $\mathbf{v}_0$ (@def:galilean-transformation). Vận tốc biến đổi theo $\mathbf{v}' = \mathbf{v} - \mathbf{v}_0$, và vận tốc của B so với A là $\mathbf{v}_\mathrm{BA} = \mathbf{v}_\mathrm{B} - \mathbf{v}_\mathrm{A}$ (@def:relative-velocity). Các vận tốc cộng như các mũi tên: điều này cho hướng của một chiếc thuyền qua sông và độ xiên của mưa nhìn từ một ô tô.
+- Các hệ quy chiếu chuyển động với vận tốc không đổi so với nhau đo được những vận tốc và đường đi khác nhau, nhưng cùng một gia tốc (@prop:same-acceleration). Một quả bóng thả rơi trong tàu rơi thẳng xuống trong tàu và chuyển động trên một parabol so với mặt đất.
+- Trong @lab:salad-spinner, gia tốc của một chiếc điện thoại trong một rổ quay nằm trên một đường thẳng qua gốc tọa độ khi vẽ theo $\omega^2$. Hệ số góc của nó là khoảng cách $r$ từ cảm biến đến trục.
 - Lean kiểm tra gì. physics3-lean kiểm tra @prop:vector-derivative, @prop:tangent-normal-acceleration và @der:projectile-range, và nó phát biểu mô hình của @mod:projectile. Nó coi sự quay của tiếp tuyến, $\dot{\hat{\mathbf{t}}} = (v/\rho)\,\hat{\mathbf{n}}$, là cho trước; chương này suy ra nó từ bán kính cong.
 
 ## Ký hiệu
@@ -42,3 +51,6 @@ reviewed_by: ""
 | $\hat{\mathbf{r}}$, $\hat{\boldsymbol{\theta}}$ | vectơ đơn vị xuyên tâm và vectơ đơn vị góc | 1 | @sec:circular-motion |
 | $\boldsymbol{\omega}$, $\omega$ | vận tốc góc | rad/s | @sec:circular-motion |
 | $T$, $f$ | chu kì, tần số | s, Hz | @sec:circular-motion |
+| $\mathbf{v}_0$ | vận tốc của hệ S' so với hệ S (ở đây không phải vận tốc ném) | m/s | @sec:relative-motion |
+| $\mathbf{r}'$, $\mathbf{v}'$, $\mathbf{a}'$ | vị trí, vận tốc và gia tốc đo trong S' | m, m/s, m/s² | @sec:relative-motion |
+| $\mathbf{v}_\mathrm{BA}$ | vận tốc của vật B so với vật A | m/s | @sec:relative-motion |

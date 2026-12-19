@@ -40,7 +40,7 @@ The chords $\Delta\mathbf{r}$ from $\mathbf{r}(t)$ to $\mathbf{r}(t + \Delta t)$
 
 ## The acceleration along and across the path
 
-On a line the acceleration changes the speed. On a curve it can also change the direction. A car that takes a bend at a steady 20 m/s has a velocity that turns, so it accelerates, although its speed is constant. To separate the two effects, write the velocity as its size times a unit vector $\hat{\mathbf{t}}$ along the tangent, $\mathbf{v} = v\,\hat{\mathbf{t}}$. Then we need a measure of how sharply the path bends.
+On a line the acceleration changes the speed. On a curve it can also change the direction. A car that takes a bend at a steady $\qty{20}{m/s}$ has a velocity that turns, so it accelerates, although its speed is constant. To separate the two effects, write the velocity as its size times a unit vector $\hat{\mathbf{t}}$ along the tangent, $\mathbf{v} = v\,\hat{\mathbf{t}}$. Then we need a measure of how sharply the path bends.
 
 ::: definition def:radius-of-curvature (Radius of curvature)
 At a point of a smooth path, the circle that fits the path best has its centre on the inner side of the bend, on the normal to the path. The **radius of curvature** $\rho$ is the radius of this circle. When the direction of the tangent turns by a small angle $\mathrm{d}\psi$ over the arc length $\mathrm{d}s$, then $\rho = \mathrm{d}s/\mathrm{d}\psi$.
@@ -69,11 +69,11 @@ Lean checks the step of the product rule and the right angle. It takes a tangent
 The part along the path, $a_\parallel$, changes the speed. It is positive when the body speeds up and negative when it slows down. The part across the path, $a_\perp$, turns the velocity. It is never negative, and it points toward the inner side of the bend. A body at constant speed on a curve has $a_\parallel = 0$ and $a_\perp = v^2/\rho > 0$: it accelerates. For a circle, $\rho$ is the radius, and @sec:circular-motion finds $a_\perp = v^2/r$ again in another way.
 
 ::: example ex:car-on-bend (A car that speeds up on a bend)
-A car takes a bend with a radius of curvature of 80 m. At one instant its speed is 20 m/s, and it speeds up at 1.5 m/s². Find its acceleration.
+A car takes a bend with a radius of curvature of $\rho = \qty{80}{m}$. At one instant its speed is $v = \qty{20}{m/s}$, and it speeds up at $\qty{1.5}{m/s^2}$. Find its acceleration.
 
-The part along the path is $a_\parallel = 1.5$ m/s². The part across the path is $a_\perp = v^2/\rho = (20\ \mathrm{m/s})^2/(80\ \mathrm{m}) = 5.0$ m/s².
+The part $a_\parallel$ along the path is the rate at which the car speeds up, $\qty{1.5}{m/s^2}$. The part $a_\perp$ across the path is $v^2/\rho = \qty{5.0}{m/s^2}$.
 
-The two parts are at right angles, so $a = \sqrt{1.5^2 + 5.0^2}$ m/s² $= 5.2$ m/s². The acceleration points at $\arctan(5.0/1.5) = 73^\circ$ from the velocity, toward the inside of the bend, as in @fig:acceleration-split. Most of the acceleration turns the car; a small part speeds it up.
+The two parts are at right angles, so $a = \sqrt{a_\parallel^2 + a_\perp^2}$, which is $\sqrt{(\qty{1.5}{m/s^2})^2 + (\qty{5.0}{m/s^2})^2} = \qty{5.2}{m/s^2}$. The acceleration points at $\arctan(5.0/1.5) = 73^\circ$ from the velocity, toward the inside of the bend, as in @fig:acceleration-split. Most of the acceleration turns the car; a small part speeds it up.
 :::
 
 ::: figure fig:acceleration-split {fig=m1-02-acceleration-split width=0.6}
@@ -87,15 +87,15 @@ A car drives up the spiral ramp of a car park at a steady rate. Its position is
 
 $$ \mathbf{r}(t) = R\cos(\omega t)\,\hat{\mathbf{x}} + R\sin(\omega t)\,\hat{\mathbf{y}} + ct\,\hat{\mathbf{z}}, $$
 
-with $R = 12$ m, one turn in 20 s so that $\omega = 2\pi/(20\ \mathrm{s}) = 0.314$ rad/s, and a rise of 3.0 m for each turn, so that $c = 0.15$ m/s. Find the velocity, the speed, the acceleration and the radius of curvature.
+with $R = \qty{12}{m}$, one turn in $\qty{20}{s}$ so that $\omega = 2\pi/(\qty{20}{s}) = \qty{0.314}{rad/s}$, and a rise of $\qty{3.0}{m}$ for each turn, so that $c = \qty{0.15}{m/s}$. Find the velocity, the speed, the acceleration and the radius of curvature.
 
 By @prop:vector-derivative, take each component in turn, with the chain rule:
 
 $$ \mathbf{v} = -R\omega\sin(\omega t)\,\hat{\mathbf{x}} + R\omega\cos(\omega t)\,\hat{\mathbf{y}} + c\,\hat{\mathbf{z}}, \qquad \mathbf{a} = -R\omega^2\cos(\omega t)\,\hat{\mathbf{x}} - R\omega^2\sin(\omega t)\,\hat{\mathbf{y}}. $$
 
-The speed is $v = \sqrt{R^2\omega^2 + c^2} = \sqrt{3.770^2 + 0.15^2}$ m/s $= 3.77$ m/s, the same at all times. The acceleration is horizontal and points to the axis of the ramp. Its size is $R\omega^2 = 1.18$ m/s². The speed is constant, so $a_\parallel = 0$ and all of $\mathbf{a}$ is $a_\perp$. Then @eq:acceleration-parts gives $\rho = v^2/a = (R^2\omega^2 + c^2)/(R\omega^2) = (3.773^2/1.184)$ m $= 12.02$ m.
+The speed is $v = \sqrt{R^2\omega^2 + c^2} = \qty{3.77}{m/s}$, the same at all times. The acceleration is horizontal and points to the axis of the ramp. Its size is $R\omega^2 = \qty{1.18}{m/s^2}$. The speed is constant, so $a_\parallel = 0$ and all of $\mathbf{a}$ is $a_\perp$. Then @eq:acceleration-parts gives $\rho = v^2/a = (R^2\omega^2 + c^2)/(R\omega^2) = \qty{12.02}{m}$.
 
-The path bends a little less than the circle of radius 12 m below it, because it also climbs. @fig:helix-ramp shows the two vectors.
+The path bends a little less than the circle of radius $\qty{12}{m}$ below it, because it also climbs. @fig:helix-ramp shows the two vectors.
 :::
 
 ::: figure fig:helix-ramp {fig=m1-02-helix-ramp width=0.5}
@@ -107,7 +107,7 @@ The velocity is along the path; the acceleration in general is not. Do not draw 
 :::
 
 ::: check chk:velocity-and-acceleration-vectors
-1. A body has $\mathbf{r}(t) = (3.0\,t)\,\hat{\mathbf{x}} + (12\,t - 4.9\,t^2)\,\hat{\mathbf{y}}$ in metres, with $t$ in seconds. Find $\mathbf{v}$ and $\mathbf{a}$ at $t = 1.0$ s.
-2. A cyclist rides at a steady 8.0 m/s on a curve of radius of curvature 20 m. Find $a_\parallel$ and $a_\perp$.
+1. A body has $\mathbf{r}(t) = (3.0\,t)\,\hat{\mathbf{x}} + (12\,t - 4.9\,t^2)\,\hat{\mathbf{y}}$ in metres, with $t$ in seconds. Find $\mathbf{v}$ and $\mathbf{a}$ at $t = \qty{1.0}{s}$.
+2. A cyclist rides at a steady $\qty{8.0}{m/s}$ on a curve of radius of curvature $\qty{20}{m}$. Find $a_\parallel$ and $a_\perp$.
 3. A train brakes on a straight track. Which of $a_\parallel$ and $a_\perp$ is zero, and what is the sign of the other?
 :::

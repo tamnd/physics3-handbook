@@ -1,7 +1,7 @@
 ---
 title: Vectơ vận tốc và vectơ gia tốc
 source: content/M1-mechanics/02-motion-in-space/02-velocity-and-acceleration-vectors.md
-source_hash: "7c40c0aa"
+source_hash: "107820dd"
 translator: agent:m1ch02
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ Các dây cung $\Delta\mathbf{r}$ từ $\mathbf{r}(t)$ đến $\mathbf{r}(t + \D
 
 ## Gia tốc dọc theo và vuông góc với đường đi
 
-Trên một đường thẳng, gia tốc làm thay đổi tốc độ. Trên một đường cong, nó còn có thể làm thay đổi hướng. Một ô tô vào khúc cua với tốc độ không đổi 20 m/s có vận tốc quay hướng, nên nó có gia tốc, mặc dù tốc độ của nó không đổi. Để tách hai tác dụng này, viết vận tốc bằng độ lớn của nó nhân với một vectơ đơn vị $\hat{\mathbf{t}}$ dọc theo tiếp tuyến, $\mathbf{v} = v\,\hat{\mathbf{t}}$. Khi đó ta cần một số đo cho biết đường đi cong gấp đến mức nào.
+Trên một đường thẳng, gia tốc làm thay đổi tốc độ. Trên một đường cong, nó còn có thể làm thay đổi hướng. Một ô tô vào khúc cua với tốc độ không đổi $\qty{20}{m/s}$ có vận tốc quay hướng, nên nó có gia tốc, mặc dù tốc độ của nó không đổi. Để tách hai tác dụng này, viết vận tốc bằng độ lớn của nó nhân với một vectơ đơn vị $\hat{\mathbf{t}}$ dọc theo tiếp tuyến, $\mathbf{v} = v\,\hat{\mathbf{t}}$. Khi đó ta cần một số đo cho biết đường đi cong gấp đến mức nào.
 
 ::: definition def:radius-of-curvature (Bán kính cong)
 Tại một điểm của một đường đi trơn, đường tròn khớp nhất với đường đi có tâm nằm ở phía trong của khúc cong, trên pháp tuyến của đường đi. **Bán kính cong** $\rho$ là bán kính của đường tròn này. Khi hướng của tiếp tuyến quay một góc nhỏ $\mathrm{d}\psi$ trên độ dài cung $\mathrm{d}s$, thì $\rho = \mathrm{d}s/\mathrm{d}\psi$.
@@ -73,11 +73,11 @@ Lean kiểm tra bước của quy tắc đạo hàm tích và góc vuông. Nó l
 Phần dọc theo đường đi, $a_\parallel$, làm thay đổi tốc độ. Nó dương khi vật nhanh dần và âm khi vật chậm dần. Phần vuông góc với đường đi, $a_\perp$, làm quay vận tốc. Nó không bao giờ âm, và nó hướng về phía trong của khúc cong. Một vật chuyển động với tốc độ không đổi trên một đường cong có $a_\parallel = 0$ và $a_\perp = v^2/\rho > 0$: nó có gia tốc. Với một đường tròn, $\rho$ là bán kính, và @sec:circular-motion tìm lại $a_\perp = v^2/r$ theo một cách khác.
 
 ::: example ex:car-on-bend (Một ô tô nhanh dần trên khúc cua)
-Một ô tô vào một khúc cua có bán kính cong 80 m. Tại một thời điểm, tốc độ của nó là 20 m/s, và nó tăng tốc với 1,5 m/s². Tìm gia tốc của nó.
+Một ô tô vào một khúc cua có bán kính cong $\rho = \qty{80}{m}$. Tại một thời điểm, tốc độ của nó là $v = \qty{20}{m/s}$, và nó tăng tốc với $\qty{1.5}{m/s^2}$. Tìm gia tốc của nó.
 
-Phần dọc theo đường đi là $a_\parallel = 1{,}5$ m/s². Phần vuông góc với đường đi là $a_\perp = v^2/\rho = (20\ \mathrm{m/s})^2/(80\ \mathrm{m}) = 5{,}0$ m/s².
+Phần $a_\parallel$ dọc theo đường đi là gia tốc làm ô tô nhanh lên, $\qty{1.5}{m/s^2}$. Phần $a_\perp$ vuông góc với đường đi là $v^2/\rho = \qty{5.0}{m/s^2}$.
 
-Hai phần vuông góc với nhau, nên $a = \sqrt{1{,}5^2 + 5{,}0^2}$ m/s² $= 5{,}2$ m/s². Gia tốc hợp với vận tốc một góc $\arctan(5{,}0/1{,}5) = 73^\circ$, về phía trong của khúc cua, như trên @fig:acceleration-split. Phần lớn gia tốc làm quay ô tô; một phần nhỏ làm nó nhanh lên.
+Hai phần vuông góc với nhau, nên $a = \sqrt{a_\parallel^2 + a_\perp^2}$, tức là $\sqrt{(\qty{1.5}{m/s^2})^2 + (\qty{5.0}{m/s^2})^2} = \qty{5.2}{m/s^2}$. Gia tốc hợp với vận tốc một góc $\arctan(5{,}0/1{,}5) = 73^\circ$, về phía trong của khúc cua, như trên @fig:acceleration-split. Phần lớn gia tốc làm quay ô tô; một phần nhỏ làm nó nhanh lên.
 :::
 
 ::: figure fig:acceleration-split {fig=m1-02-acceleration-split width=0.6}
@@ -91,15 +91,15 @@ Một ô tô chạy lên dốc xoắn của một bãi đỗ xe với nhịp đ�
 
 $$ \mathbf{r}(t) = R\cos(\omega t)\,\hat{\mathbf{x}} + R\sin(\omega t)\,\hat{\mathbf{y}} + ct\,\hat{\mathbf{z}}, $$
 
-với $R = 12$ m, một vòng trong 20 s nên $\omega = 2\pi/(20\ \mathrm{s}) = 0{,}314$ rad/s, và mỗi vòng lên cao 3,0 m, nên $c = 0{,}15$ m/s. Tìm vận tốc, tốc độ, gia tốc và bán kính cong.
+với $R = \qty{12}{m}$, một vòng trong $\qty{20}{s}$ nên $\omega = 2\pi/(\qty{20}{s}) = \qty{0.314}{rad/s}$, và mỗi vòng lên cao $\qty{3.0}{m}$, nên $c = \qty{0.15}{m/s}$. Tìm vận tốc, tốc độ, gia tốc và bán kính cong.
 
 Theo @prop:vector-derivative, lấy đạo hàm từng thành phần, với quy tắc đạo hàm của hàm hợp:
 
 $$ \mathbf{v} = -R\omega\sin(\omega t)\,\hat{\mathbf{x}} + R\omega\cos(\omega t)\,\hat{\mathbf{y}} + c\,\hat{\mathbf{z}}, \qquad \mathbf{a} = -R\omega^2\cos(\omega t)\,\hat{\mathbf{x}} - R\omega^2\sin(\omega t)\,\hat{\mathbf{y}}. $$
 
-Tốc độ là $v = \sqrt{R^2\omega^2 + c^2} = \sqrt{3{,}770^2 + 0{,}15^2}$ m/s $= 3{,}77$ m/s, như nhau tại mọi thời điểm. Gia tốc nằm ngang và hướng về trục của dốc. Độ lớn của nó là $R\omega^2 = 1{,}18$ m/s². Tốc độ không đổi, nên $a_\parallel = 0$ và toàn bộ $\mathbf{a}$ là $a_\perp$. Khi đó @eq:acceleration-parts cho $\rho = v^2/a = (R^2\omega^2 + c^2)/(R\omega^2) = (3{,}773^2/1{,}184)$ m $= 12{,}02$ m.
+Tốc độ là $v = \sqrt{R^2\omega^2 + c^2} = \qty{3.77}{m/s}$, như nhau tại mọi thời điểm. Gia tốc nằm ngang và hướng về trục của dốc. Độ lớn của nó là $R\omega^2 = \qty{1.18}{m/s^2}$. Tốc độ không đổi, nên $a_\parallel = 0$ và toàn bộ $\mathbf{a}$ là $a_\perp$. Khi đó @eq:acceleration-parts cho $\rho = v^2/a = (R^2\omega^2 + c^2)/(R\omega^2) = \qty{12.02}{m}$.
 
-Đường đi cong ít hơn một chút so với đường tròn bán kính 12 m bên dưới nó, vì nó còn đi lên. @fig:helix-ramp cho thấy hai vectơ.
+Đường đi cong ít hơn một chút so với đường tròn bán kính $\qty{12}{m}$ bên dưới nó, vì nó còn đi lên. @fig:helix-ramp cho thấy hai vectơ.
 :::
 
 ::: figure fig:helix-ramp {fig=m1-02-helix-ramp width=0.5}
@@ -111,7 +111,7 @@ Vận tốc nằm dọc theo đường đi; gia tốc nói chung thì không. Đ
 :::
 
 ::: check chk:velocity-and-acceleration-vectors
-1. Một vật có $\mathbf{r}(t) = (3{,}0\,t)\,\hat{\mathbf{x}} + (12\,t - 4{,}9\,t^2)\,\hat{\mathbf{y}}$ tính bằng mét, với $t$ tính bằng giây. Tìm $\mathbf{v}$ và $\mathbf{a}$ tại $t = 1{,}0$ s.
-2. Một người đi xe đạp chạy đều với 8,0 m/s trên một đường cong có bán kính cong 20 m. Tìm $a_\parallel$ và $a_\perp$.
+1. Một vật có $\mathbf{r}(t) = (3{,}0\,t)\,\hat{\mathbf{x}} + (12\,t - 4{,}9\,t^2)\,\hat{\mathbf{y}}$ tính bằng mét, với $t$ tính bằng giây. Tìm $\mathbf{v}$ và $\mathbf{a}$ tại $t = \qty{1.0}{s}$.
+2. Một người đi xe đạp chạy đều với $\qty{8.0}{m/s}$ trên một đường cong có bán kính cong $\qty{20}{m}$. Tìm $a_\parallel$ và $a_\perp$.
 3. Một đoàn tàu hãm phanh trên đường ray thẳng. Trong $a_\parallel$ và $a_\perp$, cái nào bằng không, và cái còn lại có dấu gì?
 :::

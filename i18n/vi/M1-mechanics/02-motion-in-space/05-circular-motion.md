@@ -1,7 +1,7 @@
 ---
 title: Chuyển động tròn đều
 source: content/M1-mechanics/02-motion-in-space/05-circular-motion.md
-source_hash: "a4a62a25"
+source_hash: "3f0f3cd2"
 translator: agent:m1ch02
 reviewed_by: ""
 ---
@@ -87,15 +87,15 @@ Bên trái: một vật trên một đường tròn ở hai thời điểm cách
 :::
 
 ::: example ex:salad-spinner-rim (Vành của một rổ quay rau)
-Giỏ của một rổ quay rau có bán kính 0,11 m và quay 10 vòng mỗi giây. Tìm tốc độ và gia tốc của một lá rau ở vành giỏ.
+Giỏ của một rổ quay rau có bán kính $r = \qty{0.11}{m}$ và quay 10 vòng mỗi giây, $f = \qty{10}{Hz}$. Tìm tốc độ và gia tốc của một lá rau ở vành giỏ.
 
-Vận tốc góc là $\omega = 2\pi f = 2\pi \times 10$ rad/s $= 62{,}83$ rad/s. Tốc độ là $v = \omega r = 62{,}83 \times 0{,}11$ m/s $= 6{,}91$ m/s. Gia tốc là $a = \omega^2 r = 62{,}83^2 \times 0{,}11$ m/s² $= 434$ m/s², khoảng 44 lần $g$. Nó hướng về trục của giỏ. Các giọt nước trên lá cần gia tốc này để ở lại trên đường tròn của chúng, và lá rau không thể truyền gia tốc đó cho chúng, nên chúng văng ra. Chương 3 giải thích vì sao. Một bài thực hành của chương này đo $a$ theo $\omega$ với một chiếc điện thoại trong giỏ.
+Vận tốc góc là $\omega = 2\pi f = \qty{62.83}{rad/s}$. Tốc độ là $v = \omega r = \qty{6.91}{m/s}$. Gia tốc là $a = \omega^2 r = \qty{434}{m/s^2}$, khoảng 44 lần $g$. Nó hướng về trục của giỏ. Các giọt nước trên lá cần gia tốc này để ở lại trên đường tròn của chúng, và lá rau không thể truyền gia tốc đó cho chúng, nên chúng văng ra. Chương 3 giải thích vì sao. @lab:salad-spinner đo $a$ theo $\omega$ với một chiếc điện thoại trong giỏ.
 :::
 
 ::: example ex:moon-acceleration (Gia tốc của Mặt Trăng)
-Mặt Trăng chuyển động quanh Trái Đất trên một quỹ đạo gần tròn bán kính $r = 3{,}844 \times 10^8$ m, và nó đi hết một vòng trong 27,3217 ngày [@williams2024]. Tìm gia tốc của nó.
+Mặt Trăng chuyển động quanh Trái Đất trên một quỹ đạo gần tròn bán kính $r = \qty{3.844e8}{m}$, và nó đi hết một vòng trong 27,3217 ngày [@williams2024]. Tìm gia tốc của nó.
 
-Chu kì là $T = 27{,}3217 \times 86\,400$ s $= 2{,}3606 \times 10^6$ s, nên $\omega = 2\pi/T = 2{,}6617 \times 10^{-6}$ rad/s. Khi đó $a = \omega^2 r = (2{,}6617 \times 10^{-6})^2 \times 3{,}844 \times 10^8$ m/s² $= 2{,}723 \times 10^{-3}$ m/s². Giá trị này là $g/3602$. Mặt Trăng ở cách khoảng 60 lần bán kính Trái Đất, và $60^2 = 3600$. Chương 11 cho thấy đây không phải là một sự trùng hợp.
+Chu kì là $T = 27{,}3217 \times \qty{86400}{s} = \qty{2.3606e6}{s}$, nên $\omega = 2\pi/T = \qty{2.6617e-6}{rad/s}$. Khi đó $a = \omega^2 r = \qty{2.723e-3}{m/s^2}$. Giá trị này là $g/3602$. Mặt Trăng ở cách khoảng 60 lần bán kính Trái Đất, và $60^2 = 3600$. Chương 11 cho thấy đây không phải là một sự trùng hợp.
 :::
 
 ## Chuyển động tròn với tốc độ thay đổi {#sec:changing-speed}
@@ -107,7 +107,7 @@ $$ \mathbf{a} = r\ddot{\theta}\,\hat{\boldsymbol{\theta}} - r\dot{\theta}^2\,\ha
 Phần dọc theo $\hat{\boldsymbol{\theta}}$, hướng chuyển động, làm thay đổi tốc độ. Phần dọc theo $-\hat{\mathbf{r}}$ làm vận tốc quay. Đây là $a_\parallel$ và $a_\perp$ của @eq:acceleration-parts, với $\hat{\mathbf{t}} = \hat{\boldsymbol{\theta}}$, $\hat{\mathbf{n}} = -\hat{\mathbf{r}}$ và $\rho = r$. Khi tốc độ thay đổi, gia tốc không còn hướng về tâm, như @fig:circular-changing-speed cho thấy.
 
 ::: figure fig:circular-changing-speed {fig=m1-02-circular-changing-speed width=0.6}
-Một vật nhanh dần trên một đường tròn bán kính 20 m. Ở 10 m/s, với $\mathrm{d}v/\mathrm{d}t = 3{,}0$ m/s², gia tốc có phần 5,0 m/s² hướng về tâm và phần 3,0 m/s² dọc theo chuyển động. Độ lớn của nó là 5,8 m/s², lệch 31° về phía trước so với bán kính. Các mũi tên được vẽ theo tỉ lệ.
+Một vật nhanh dần trên một đường tròn bán kính $\qty{20}{m}$. Ở $\qty{10}{m/s}$, với $\mathrm{d}v/\mathrm{d}t = \qty{3.0}{m/s^2}$, gia tốc có phần $\qty{5.0}{m/s^2}$ hướng về tâm và phần $\qty{3.0}{m/s^2}$ dọc theo chuyển động. Độ lớn của nó là $\qty{5.8}{m/s^2}$, lệch 31° về phía trước so với bán kính. Các mũi tên được vẽ theo tỉ lệ.
 :::
 
 ::: pitfall
@@ -116,6 +116,6 @@ Một vật nhanh dần trên một đường tròn bán kính 20 m. Ở 10 m/s,
 
 ::: check chk:circular-motion
 1. Một bánh xe quay 3,0 vòng mỗi giây. Tìm $\omega$ và $T$.
-2. Hai điểm của một đĩa đang quay ở cách trục 5 cm và 10 cm. So sánh tốc độ và gia tốc của chúng.
+2. Hai điểm của một đĩa đang quay ở cách trục $\qty{5}{cm}$ và $\qty{10}{cm}$. So sánh tốc độ và gia tốc của chúng.
 3. Một ô tô đi quanh một vòng xuyến ngược chiều kim đồng hồ và chậm dần. Vẽ hướng của $\hat{\mathbf{r}}$, $\hat{\boldsymbol{\theta}}$, $\mathbf{v}$ và $\mathbf{a}$.
 :::

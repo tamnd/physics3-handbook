@@ -257,6 +257,16 @@
   dim: L
   unit: m
   home: M1/02-motion-in-space
+- symbol: \rho_\text{air}
+  name: density of the air
+  dim: M L^-3
+  unit: kg/m^3
+  home: M1/02-motion-in-space
+- symbol: \beta
+  name: angle of the rain from the vertical
+  dim: 1
+  unit: rad
+  home: M1/02-motion-in-space
 - symbol: \tau
   name: time constant
   dim: T

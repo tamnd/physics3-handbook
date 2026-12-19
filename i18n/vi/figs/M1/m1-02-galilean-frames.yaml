@@ -1,0 +1,5 @@
+# The labels of figs/M1/m1-02-galilean-frames.py in Vietnamese.
+'(a)~frame of the train, S''': '(a)~hệ quy chiếu của tàu, S'''
+'(b)~frame of the ground, S': '(b)~hệ quy chiếu của mặt đất, S'
+'$\mathbf{v}_0 = 3.0\ \mathrm{m/s}$': '$\mathbf{v}_0 = 3{,}0\ \mathrm{m/s}$'
+'Two panels at one scale. Left, in the frame of the train: a person in a coach holds out a hand, and the dots of the dropped ball fall in a straight vertical line to the floor under the hand. Right, in the frame of the ground: the coach moves to the right at 3.0 m/s, drawn grey where it starts and black where the ball lands. The dots of the ball lie on a parabola that ends on the floor under the hand of the person in the black coach.': 'Hai hình cùng tỉ lệ. Trái, trong hệ quy chiếu của tàu: một người trong toa tàu đưa tay ra, và các chấm của quả bóng thả rơi rơi theo một đường thẳng đứng xuống sàn ngay dưới bàn tay. Phải, trong hệ quy chiếu của mặt đất: toa tàu chuyển động sang phải với 3,0 m/s, vẽ màu xám ở chỗ bắt đầu và màu đen ở chỗ quả bóng chạm sàn. Các chấm của quả bóng nằm trên một parabol kết thúc trên sàn ngay dưới bàn tay của người trong toa tàu màu đen.'

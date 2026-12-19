@@ -1,7 +1,7 @@
 ---
 title: Vectơ cho chuyển động
 source: content/M1-mechanics/02-motion-in-space/01-vectors-for-motion.md
-source_hash: "f575483e"
+source_hash: "2265f156"
 translator: agent:m1ch02
 reviewed_by: ""
 ---
@@ -35,15 +35,15 @@ $$ \Delta\mathbf{r} = \mathbf{r}_2 - \mathbf{r}_1 = \Delta x\,\hat{\mathbf{x}} +
 Như ở Chương 1, $\Delta$ luôn có nghĩa là giá trị cuối trừ giá trị đầu. Độ dịch chuyển là mũi tên từ điểm đầu đến điểm cuối. Nó không phụ thuộc vào gốc tọa độ: dời $O$ đi, thì $\mathbf{r}_1$ và $\mathbf{r}_2$ cùng thay đổi một mũi tên như nhau, và mũi tên này triệt tiêu trong hiệu. Một chuyến đi gồm nhiều chặng có độ dịch chuyển bằng tổng các độ dịch chuyển của các chặng. Vẽ các chặng nối đuôi nhau, ngọn của chặng trước là gốc của chặng sau, thì tổng đi từ gốc của chặng đầu đến ngọn của chặng cuối. Quãng đường đi được $s$ là độ dài của đường đi. Nó không bao giờ nhỏ hơn $\lvert\Delta\mathbf{r}\rvert$, và chỉ bằng nhau với một đường thẳng không quay đầu.
 
 ::: example ex:drone-displacement (Độ dịch chuyển của một drone)
-Một drone cất cánh từ một điểm trên cánh đồng. Nó bay 30 m về phía đông, rồi 40 m về phía bắc, rồi lên cao 12 m. Tìm độ dịch chuyển, độ lớn của nó và quãng đường đi được.
+Một drone cất cánh từ một điểm trên cánh đồng. Nó bay $\qty{30}{m}$ về phía đông, rồi $\qty{40}{m}$ về phía bắc, rồi lên cao $\qty{12}{m}$. Tìm độ dịch chuyển, độ lớn của nó và quãng đường đi được.
 
-Lấy $x$ hướng đông, $y$ hướng bắc và $z$ hướng lên, với gốc tọa độ tại điểm cất cánh. Ba chặng là $30\,\hat{\mathbf{x}}$ m, $40\,\hat{\mathbf{y}}$ m và $12\,\hat{\mathbf{z}}$ m, và tổng của chúng là $\Delta\mathbf{r} = (30\,\hat{\mathbf{x}} + 40\,\hat{\mathbf{y}} + 12\,\hat{\mathbf{z}})$ m. Độ lớn của nó là $\lvert\Delta\mathbf{r}\rvert = \sqrt{30^2 + 40^2 + 12^2}$ m $= \sqrt{2644}$ m $= 51{,}4$ m.
+Lấy $x$ hướng đông, $y$ hướng bắc và $z$ hướng lên, với gốc tọa độ tại điểm cất cánh. Ba chặng là $\qty{30}{m}\,\hat{\mathbf{x}}$, $\qty{40}{m}\,\hat{\mathbf{y}}$ và $\qty{12}{m}\,\hat{\mathbf{z}}$, và tổng của chúng là $\Delta\mathbf{r} = (30\,\hat{\mathbf{x}} + 40\,\hat{\mathbf{y}} + 12\,\hat{\mathbf{z}})\ \mathrm{m}$. Độ lớn của nó là $\lvert\Delta\mathbf{r}\rvert = \sqrt{30^2 + 40^2 + 12^2}\ \mathrm{m} = \sqrt{2644}\ \mathrm{m} = \qty{51.4}{m}$.
 
-Quãng đường đi được là $s = 30 + 40 + 12 = 82$ m. Một chuyến bay thẳng đến điểm cuối chỉ đi 51,4 m. @fig:displacement-sum cho thấy ba chặng và tổng của chúng.
+Quãng đường đi được là $s = (30 + 40 + 12)\ \mathrm{m} = \qty{82}{m}$. Một chuyến bay thẳng đến điểm cuối chỉ đi $\qty{51.4}{m}$. @fig:displacement-sum cho thấy ba chặng và tổng của chúng.
 :::
 
 ::: figure fig:displacement-sum {fig=m1-02-displacement-sum width=0.6}
-Ba chặng bay của drone, nối đuôi nhau, và tổng $\Delta\mathbf{r}$ của chúng. Tổng ngắn hơn đường đi: 51,4 m so với 82 m.
+Ba chặng bay của drone, nối đuôi nhau, và tổng $\Delta\mathbf{r}$ của chúng. Tổng ngắn hơn đường đi: $\qty{51.4}{m}$ so với $\qty{82}{m}$.
 :::
 
 ## Vectơ không phụ thuộc vào các trục
@@ -55,21 +55,21 @@ $$ x' = x\cos\varphi + y\sin\varphi, \qquad y' = -x\sin\varphi + y\cos\varphi. $
 Một phép tính ngắn cho $x'^2 + y'^2 = x^2 + y^2$, vì $\cos^2\varphi + \sin^2\varphi = 1$. Độ dài của mũi tên không đổi, và góc giữa hai mũi tên cũng không đổi. Đây là các tính chất của chính mũi tên.
 
 ::: figure fig:components-two-axes {fig=m1-02-components-two-axes width=0.65}
-Một độ dịch chuyển $\Delta\mathbf{r}$ trên hai hệ trục. Trên các trục $x$, $y$, các thành phần của nó là $(4, 3)$ m. Trên các trục $x'$, $y'$, quay một góc $\varphi = 30^\circ$, chúng là $(4{,}96;\ 0{,}60)$ m. Độ dài là 5,00 m trong cả hai hệ.
+Một độ dịch chuyển $\Delta\mathbf{r}$ trên hai hệ trục. Trên các trục $x$, $y$, các thành phần của nó là $(4;\ 3)\ \mathrm{m}$. Trên các trục $x'$, $y'$, quay một góc $\varphi = 30^\circ$, chúng là $(4{,}96;\ 0{,}60)\ \mathrm{m}$. Độ dài là $\qty{5.00}{m}$ trong cả hai hệ.
 :::
 
 ::: example ex:rotated-axes (Cùng một mũi tên trên các trục đã quay)
-Một độ dịch chuyển có các thành phần $(4{,}0;\ 3{,}0)$ m trên các trục $x$, $y$. Tìm các thành phần của nó trên các trục quay một góc $\varphi = 30^\circ$, và kiểm tra độ dài của nó.
+Một độ dịch chuyển có các thành phần $x = \qty{4.0}{m}$ và $y = \qty{3.0}{m}$ trên các trục $x$, $y$. Tìm các thành phần của nó trên các trục quay một góc $\varphi = 30^\circ$, và kiểm tra độ dài của nó.
 
-Với $\cos 30^\circ = 0{,}8660$ và $\sin 30^\circ = 0{,}5000$, @eq:rotate-components cho $x' = 4{,}0 \times 0{,}8660 + 3{,}0 \times 0{,}5000 = 4{,}96$ m và $y' = -4{,}0 \times 0{,}5000 + 3{,}0 \times 0{,}8660 = 0{,}60$ m.
+Với $\cos 30^\circ = 0{,}8660$ và $\sin 30^\circ = 0{,}5000$, @eq:rotate-components cho $x' = \qty{4.0}{m} \times 0{,}8660 + \qty{3.0}{m} \times 0{,}5000 = \qty{4.96}{m}$ và $y' = -\qty{4.0}{m} \times 0{,}5000 + \qty{3.0}{m} \times 0{,}8660 = \qty{0.60}{m}$.
 
-Độ dài là $\sqrt{4{,}96^2 + 0{,}60^2}$ m $= 5{,}00$ m trên các trục mới, và $\sqrt{4{,}0^2 + 3{,}0^2}$ m $= 5{,}0$ m trên các trục cũ.
+Độ dài là $\sqrt{x'^2 + y'^2} = \qty{5.00}{m}$ trên các trục mới, và $\sqrt{x^2 + y^2} = \qty{5.0}{m}$ trên các trục cũ.
 :::
 
 Đây là lý do vật lý viết các định luật của nó bằng vectơ. Một định luật có dạng "vectơ bằng vectơ" đúng trong mọi hệ trục cùng lúc, vì hai vế quay theo cùng một cách. Khi đó bạn có thể chọn các trục làm cho bài toán ngắn gọn. Với một quả bóng bị ném, trục $y$ thẳng đứng làm cho gia tốc chỉ có một thành phần, và @sec:projectiles dùng cách chọn này. Với một vật trên mặt dốc, Chương 4 lấy một trục dọc theo mặt dốc.
 
 ::: pitfall
-Độ lớn không cộng với nhau; vectơ thì có. Drone ở @ex:drone-displacement bay các chặng 30 m, 40 m và 12 m, nhưng nó không dừng ở cách điểm xuất phát 82 m. Hãy cộng các thành phần, rồi lấy độ dài của tổng.
+Độ lớn không cộng với nhau; vectơ thì có. Drone ở @ex:drone-displacement bay các chặng $\qty{30}{m}$, $\qty{40}{m}$ và $\qty{12}{m}$, nhưng nó không dừng ở cách điểm xuất phát $\qty{82}{m}$. Hãy cộng các thành phần, rồi lấy độ dài của tổng.
 :::
 
 ::: pitfall
@@ -77,7 +77,7 @@ Một thành phần có thể âm, còn một độ lớn thì không bao giờ 
 :::
 
 ::: check chk:vectors-for-motion
-1. Một vật đi từ $(2{,}0;\ -1{,}0;\ 0)$ m đến $(5{,}0;\ 3{,}0;\ 0)$ m. Tìm $\Delta\mathbf{r}$ và $\lvert\Delta\mathbf{r}\rvert$.
-2. Một người chạy đi một vòng quanh đường chạy tròn dài 400 m và dừng tại điểm xuất phát. Tìm độ dịch chuyển của cô và quãng đường cô đã đi.
-3. Quay các trục một góc $\varphi = 90^\circ$. Các thành phần mới của mũi tên $(4{,}0;\ 3{,}0)$ m là gì?
+1. Một vật đi từ $(2{,}0;\ -1{,}0;\ 0)\ \mathrm{m}$ đến $(5{,}0;\ 3{,}0;\ 0)\ \mathrm{m}$. Tìm $\Delta\mathbf{r}$ và $\lvert\Delta\mathbf{r}\rvert$.
+2. Một người chạy đi một vòng quanh đường chạy tròn dài $\qty{400}{m}$ và dừng tại điểm xuất phát. Tìm độ dịch chuyển của cô và quãng đường cô đã đi.
+3. Quay các trục một góc $\varphi = 90^\circ$. Các thành phần mới của mũi tên $(4{,}0;\ 3{,}0)\ \mathrm{m}$ là gì?
 :::
