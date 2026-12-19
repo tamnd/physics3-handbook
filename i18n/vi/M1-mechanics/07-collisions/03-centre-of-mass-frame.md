@@ -1,7 +1,7 @@
 ---
 title: Hệ quy chiếu khối tâm
 source: content/M1-mechanics/07-collisions/03-centre-of-mass-frame.md
-source_hash: "712f158a"
+source_hash: "d74a9d0c"
 translator: agent:m1ch07
 reviewed_by: ""
 ---
@@ -78,7 +78,7 @@ thành các dạng khác. Với các xe của @fig:collision-1d-cases và $e = 0
 
 Mất mát lớn nhất xảy ra ở $e = 0$, va chạm dính: nó biến toàn bộ $K_\text{rel}$ thành các dạng khác. Phần $K_\mathrm{cm}$ phải còn lại dưới dạng động năng, vì động lượng phải được bảo toàn. Vậy $K_\text{rel} = \tfrac12 \mu v_\text{rel}^2$ là năng lượng có sẵn cho một va chạm: để làm cong kim loại, để phá vỡ một liên kết hoặc để tạo ra các hạt mới. Với các ô tô của @ex:sticky-cars, $\mu = 1200 \times 1500/2700\,\mathrm{kg} = \qty{667}{kg}$ và $v_\text{rel} = \qty{15.0}{m/s}$, nên $K_\text{rel} = \tfrac12 \times 667 \times 15{,}0^2\,\mathrm{J} = \qty{75.0}{kJ}$. Đây là \qty{75.0}{kJ} của ví dụ, mà không cần bước tính qua $v_\mathrm{f}$.
 
-Khi vật 2 đứng yên, $v_\text{rel} = v_{1\mathrm{i}}$, và phần động năng có thể sử dụng là
+Khi vật 2 đứng yên, $v_\text{rel} = v_{1\mathrm{i}}$, và [phần động năng có thể sử dụng]{.idx key="động năng!có thể sử dụng trong va chạm"} là
 $$ \frac{K_\text{rel}}{K} = \frac{\mu}{m_1} = \frac{m_2}{m_1 + m_2} , $$
 tức là lại chính @eq:sticky-energy-ratio. @fig:available-energy cho thấy phần này phụ thuộc vào các khối lượng như thế nào. Các nhà vật lí cho các hạt va chạm vào nhau gặp phải giới hạn này. Bắn vào một bia nặng đứng yên thì lãng phí ít năng lượng. Nhưng hai hạt có khối lượng bằng nhau, một hạt đứng yên, chỉ có thể sử dụng một nửa động năng. Hai chùm hạt gặp nhau trực diện, với động lượng bằng nhau và ngược chiều, đã ở sẵn trong hệ quy chiếu khối tâm và có thể sử dụng toàn bộ động năng. Các hạt trong một máy va chạm chuyển động với tốc độ gần bằng tốc độ ánh sáng, và khi đó quy tắc còn chặt hơn (Tập R1), nhưng ý tưởng vẫn như vậy.
 
@@ -93,9 +93,9 @@ Hai ô tô giống nhau, mỗi chiếc có khối lượng $m$, chạy về phí
 
 *Lời giải.* Tổng động lượng bằng không, nên hệ phòng thí nghiệm chính là hệ quy chiếu khối tâm, và sau va chạm cả hai xe đều đứng yên. Với $\mu = m/2$ và $v_\text{rel} = 2v$, trong đó $v = \qty{50}{km/h}$, va chạm biến
 $$ K_\text{rel} = \tfrac12 \cdot \frac{m}{2} \cdot (2v)^2 = 2 \times \tfrac12 m v^2 $$
-thành các dạng khác. Đó là hai lần động năng của mỗi xe ở \qty{50}{km/h}. Mỗi xe dừng lại từ \qty{50}{km/h} trên một quãng đường ngắn, như khi đâm vào một bức tường cứng. Vậy va chạm trực diện giống như một cú đâm vào bức tường cứng ở \qty{50}{km/h}, đối với mỗi xe.
+thành các dạng khác. Đó là hai lần động năng của mỗi xe ở \qty{50}{km/h}. Mỗi xe dừng lại từ \qty{50}{km/h} trên một quãng đường ngắn, như khi đâm vào một bức tường cứng. Vậy [va chạm trực diện]{.idx} giống như một cú đâm vào bức tường cứng ở \qty{50}{km/h}, đối với mỗi xe.
 
-*Kiểm tra.* Một ô tô đâm vào tường ở \qty{100}{km/h} phải mất $\tfrac12 m (2v)^2 = 4 \times \tfrac12 m v^2$, gấp bốn lần. Các phép thử va chạm ô tô với một rào chắn cứng ở \qty{50}{km/h} mô phỏng va chạm trực diện của hai ô tô giống nhau, mỗi chiếc chạy \qty{50}{km/h}. @fig:head-on-vs-wall cho thấy ba trường hợp.
+*Kiểm tra.* Một ô tô đâm vào tường ở \qty{100}{km/h} phải mất $\tfrac12 m (2v)^2 = 4 \times \tfrac12 m v^2$, gấp bốn lần. Các [phép thử va chạm ô tô]{.idx key="thử nghiệm va chạm"} với một rào chắn cứng ở \qty{50}{km/h} mô phỏng va chạm trực diện của hai ô tô giống nhau, mỗi chiếc chạy \qty{50}{km/h}. @fig:head-on-vs-wall cho thấy ba trường hợp.
 :::
 
 ::: figure fig:head-on-vs-wall {fig=m1-07-head-on-vs-wall width=1}
@@ -106,7 +106,7 @@ Bức tường trong @fig:head-on-vs-wall là một tấm gương. Trong va ch�
 
 ## Hai vật như một vật
 
-Khối lượng rút gọn không chỉ dùng để mô tả va chạm. Hai vật kéo hoặc đẩy nhau bằng một lực chỉ phụ thuộc vào vị trí tương đối của chúng thì chuyển động giống như một vật có khối lượng $\mu$.
+Khối lượng rút gọn không chỉ dùng để mô tả va chạm. [Hai vật kéo hoặc đẩy nhau]{.idx key="bài toán hai vật"} bằng một lực chỉ phụ thuộc vào vị trí tương đối của chúng thì chuyển động giống như một vật có khối lượng $\mu$.
 
 ::: derivation der:two-body-reduction (Chuyển động của hai vật như chuyển động của một vật)
 Hai vật ở $\mathbf{r}_1$ và $\mathbf{r}_2$ tác dụng lên nhau và không chịu tác dụng nào khác. Vật 2 kéo vật 1 bằng lực $\mathbf{F}(\mathbf{r})$, lực này phụ thuộc vào vị trí tương đối $\mathbf{r} = \mathbf{r}_1 - \mathbf{r}_2$. Theo định luật 3 Newton, vật 1 kéo vật 2 bằng lực $-\mathbf{F}$. Định luật 2 Newton cho mỗi vật cho

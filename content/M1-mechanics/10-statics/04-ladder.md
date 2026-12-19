@@ -24,7 +24,7 @@ $$ \tan\theta_\text{min} = \frac{1 - \mu_w\mu_f}{2\mu_f} . $$ {#eq:ladder-slip}
 Above $\theta_\text{min}$ the ladder needs less friction than the limits allow, and it stays at rest. If $\mu_w\mu_f \geq 1$, the ladder does not slip at any angle.
 :::
 
-Above the slip angle a ladder with friction at both ends has four unknown forces and three equations, so it is statically indeterminate (@def:statically-indeterminate). The two frictions can share the load in many ways, and the rigid model cannot say which. At the instant of slip both reach their limits, and these two conditions fix the forces. That is why the derivation can take both at their limits.
+Above the [slip angle]{.idx key="ladder!slip angle"} a ladder with friction at both ends has four unknown forces and three equations, so it is statically indeterminate (@def:statically-indeterminate). The two frictions can share the load in many ways, and the rigid model cannot say which. At the instant of slip both reach their limits, and these two conditions fix the forces. That is why the derivation can take both at their limits.
 
 The mass $m$ and the length $\ell$ cancel. A heavy ladder and a light one, a ruler and a long ladder, all slip at the same angle when the friction is the same. The equation does not need a uniform ladder either: it needs only the centre of gravity at the middle. @fig:ladder-slip-angle-vs-mu shows @eq:ladder-slip. Friction at the floor matters most. A smooth wall, $\mu_w = 0$, gives $\tan\theta_\text{min} = 1/(2\mu_f)$, and friction at the wall lowers the slip angle by a few degrees only.
 
@@ -58,7 +58,7 @@ The ladder and the painter of @ex:ladder-climber. (a) The painter at three heigh
 
 ## A metre stick on two fingers
 
-Hold a metre stick level on your two index fingers, one near each end, and move the fingers slowly toward each other. The fingers do not meet anywhere you like. One finger slides while the other stays, then they change roles, and they always meet under the centre of gravity of the stick, at the $\qty{50}{cm}$ mark.
+Hold a [metre stick]{.idx key="metre stick on two fingers"} level on your two index fingers, one near each end, and move the fingers slowly toward each other. The fingers do not meet anywhere you like. One finger slides while the other stays, then they change roles, and they always meet under the centre of gravity of the stick, at the $\qty{50}{cm}$ mark.
 
 The torque equation explains this. Let the fingers be at the distances $d_A$ and $d_B$ from the centre of gravity. The torques about the centre of gravity give $F_A d_A = F_B d_B$, so the finger closer to the middle carries more of the weight, $F_A = W d_B/(d_A + d_B)$. At the start both fingers push inward, and the finger with the smaller normal force reaches its limit of static friction first. So the finger farther from the middle slides. Its kinetic friction $\mu_k F_A$ grows as it moves in, because $F_A$ grows. The other finger holds the stick with static friction, which must balance $\mu_k F_A$, and it holds until $\mu_k F_A = \mu_s F_B$. That is when $d_A = (\mu_k/\mu_s)\,d_B$. Then the sliding finger stops and the other one starts to slide. Each change multiplies the distance by $\mu_k/\mu_s < 1$, so the fingers close in on the middle from both sides. @fig:meter-stick-fingers shows the steps for $\mu_s = 0.50$ and $\mu_k = 0.40$.
 

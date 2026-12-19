@@ -1,7 +1,7 @@
 ---
 title: Động năng
 source: content/M1-mechanics/06-work-and-energy/02-kinetic-energy.md
-source_hash: "8bd7af53"
+source_hash: "b29249e2"
 translator: agent:m1ch06
 reviewed_by: ""
 ---
@@ -64,7 +64,7 @@ $$ v = \sqrt{2gh} = \sqrt{2 \times \const{g} \times \qty{20}{m}} = \qty{19.8}{m/
 
 ## Quãng đường phanh
 
-Một chiếc ô tô phanh gấp trên đường phẳng và khô. Các bánh xe bị bó cứng, hoặc hệ thống phanh chống bó cứng giữ chúng ở gần giới hạn, và mặt đường đẩy ngược lại lốp xe bằng một lực ma sát vào khoảng $\mu mg$. @fig:braking-fbd cho thấy giản đồ lực.
+Một chiếc ô tô phanh gấp trên đường phẳng và khô. Các bánh xe bị bó cứng, hoặc hệ thống [phanh chống bó cứng]{.idx} giữ chúng ở gần giới hạn, và mặt đường đẩy ngược lại lốp xe bằng một lực ma sát vào khoảng $\mu mg$. @fig:braking-fbd cho thấy giản đồ lực.
 
 ::: figure fig:braking-fbd {fig=m1-06-braking-fbd width=0.9}
 (a) Một ô tô phanh trên đường phẳng. (b) Giản đồ lực của ô tô khi coi là chất điểm: trọng lượng $\mathbf{F}_g$, phản lực pháp tuyến $\mathbf{F}_N$ của mặt đường và lực ma sát $\mathbf{F}_f$ ngược chiều chuyển động. Chỉ lực ma sát thực hiện công.
@@ -81,7 +81,7 @@ $$ d = \frac{v_0^2}{2\mu g} = \frac{(\qty{30}{m/s})^2}{2 \times 0.7 \times \cons
 *Kiểm tra.* Đơn vị là $\mathrm{m^2/s^2}$ chia cho $\mathrm{m/s^2}$, tức là mét. Khối lượng bị triệt tiêu: một xe tải nặng có cùng loại lốp và cùng $\mu$ dừng lại sau cùng một quãng đường.
 :::
 
-@eq:braking-distance chứa bài học chính của an toàn giao thông. Quãng đường phanh tăng theo bình phương của tốc độ. @fig:braking-distance-vs-v vẽ đồ thị của nó. Tốc độ gấp đôi cần quãng đường gấp bốn. Ở \qty{25}{m/s} thay vì \qty{30}{m/s}, quãng đường giảm từ \qty{65.5}{m} xuống \qty{45.5}{m}. Giả sử một ô tô phanh từ \qty{25}{m/s} và dừng lại ngay trước mặt một em nhỏ. Nếu cùng chiếc xe đó phanh tại cùng chỗ đó từ \qty{30}{m/s}, thì khi đến chỗ em nhỏ, xe vẫn còn chạy với tốc độ $\sqrt{30^2 - 25^2} = \qty{16.6}{m/s}$, khoảng \qty{60}{km/h}.
+@eq:braking-distance chứa bài học chính của an toàn giao thông. [Quãng đường phanh]{.idx key="quãng đường phanh"} tăng theo bình phương của tốc độ. @fig:braking-distance-vs-v vẽ đồ thị của nó. Tốc độ gấp đôi cần quãng đường gấp bốn. Ở \qty{25}{m/s} thay vì \qty{30}{m/s}, quãng đường giảm từ \qty{65.5}{m} xuống \qty{45.5}{m}. Giả sử một ô tô phanh từ \qty{25}{m/s} và dừng lại ngay trước mặt một em nhỏ. Nếu cùng chiếc xe đó phanh tại cùng chỗ đó từ \qty{30}{m/s}, thì khi đến chỗ em nhỏ, xe vẫn còn chạy với tốc độ $\sqrt{30^2 - 25^2} = \qty{16.6}{m/s}$, khoảng \qty{60}{km/h}.
 
 ::: figure fig:braking-distance-vs-v {fig=m1-06-braking-distance-vs-v width=0.9}
 Quãng đường phanh $d = v_0^2/(2\mu g)$ theo tốc độ ban đầu, trên đường khô ($\mu = 0{,}7$) và trên đường ướt ($\mu = 0{,}4$), không tính thời gian phản ứng của người lái. Quãng đường tăng theo bình phương của tốc độ.

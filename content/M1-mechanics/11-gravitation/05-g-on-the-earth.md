@@ -30,13 +30,13 @@ The field $g = g_\text{s}R^2/(R + h)^2$ against the height $h$ above the ground.
 
 ## The rotation and the shape of the Earth
 
-The Earth turns once in a sidereal day with the angular speed $\omega = \qty{7.292115e-5}{rad/s}$. A body at rest on the ground at the latitude $\lambda$ moves on a circle of radius $R\cos\lambda$ about the axis. It has an acceleration $\omega^2 R\cos\lambda$ toward the axis, and a part of the pull of gravity must give it. What is left is the force that a spring scale reads and the acceleration of free fall that a pendulum measures relative to the ground. So the measured $g$ is the field of gravity minus the centripetal acceleration of the place, as vectors. At the equator the two are on one line, and $g$ is smaller by
+The Earth turns once in a [sidereal day]{.idx} with the angular speed $\omega = \qty{7.292115e-5}{rad/s}$. A body at rest on the ground at the latitude $\lambda$ moves on a circle of radius $R\cos\lambda$ about the axis. It has an acceleration $\omega^2 R\cos\lambda$ toward the axis, and a part of the pull of gravity must give it. What is left is the force that a spring scale reads and the acceleration of free fall that a pendulum measures relative to the ground. So the measured $g$ is the field of gravity minus the centripetal acceleration of the place, as vectors. At the equator the two are on one line, and $g$ is smaller by
 $$ \omega^2 R_\text{eq} = \qty{0.0339}{m/s^2} , $$
 with $R_\text{eq} = \const[4]{R_E}$. At the poles the circle has zero radius, and the rotation changes nothing. Between them the centripetal acceleration points to the axis, not to the centre, so the measured $g$ does not point exactly to the centre of the Earth. On a round Earth that turns, a plumb line would hang off the line to the centre by up to about $0.1^\circ$. Chapter 13 treats the same effect in a frame that turns with the Earth.
 
 The rotation also gave the Earth its shape. Over millions of years the rock flowed, slowly, like a thick fluid, and the Earth took the shape of a flattened ball. Its radius at the equator is \qty{6378.137}{km} and at the poles \qty{6356.752}{km}, \qty{21}{km} less [@moritz2000]. At the poles you stand closer to the centre, and $g$ is larger. The surface of the sea follows a surface of constant potential of gravity and rotation together, and this flattened shape is close to it.
 
-Geodesists put the two effects together in the normal gravity of the Geodetic Reference System 1980, the field of a flattened Earth that turns [@moritz2000]. At sea level and at the latitude $\lambda$, a short form of it is
+Geodesists put the two effects together in the [normal gravity]{.idx} of the [Geodetic Reference System 1980]{.idx}, the field of a flattened Earth that turns [@moritz2000]. At sea level and at the latitude $\lambda$, a short form of it is
 $$ g(\lambda) = \qty{9.780327}{m/s^2} \left(1 + 0.0053024\sin^2\lambda - 0.0000058\sin^2 2\lambda\right) , $$ {#eq:normal-gravity}
 to about \qty{1e-6}{m/s^2}. At the height $h$, subtract $\qty{3.086e-6}{m/s^2} \times h$, with $h$ in metres. Chapter 1 used this formula for the lab of free fall.
 
@@ -83,7 +83,7 @@ $$ \Delta g = G\,\Delta M/d^2 = \qty{6.99e-6}{m/s^2} . $$
 
 Because $g$ changes from place to place, a standard needs one fixed number. The standard acceleration of free fall is
 $$ g_\text{n} = \const{g_n} , $$
-exactly, by agreement. It is close to the normal gravity at sea level at $45^\circ$, \qty{9.806}{m/s^2}, but it is not a measurement at any place. It defines units such as the kilogram-force and the "g" in which pilots and engineers give accelerations. For a falling body or a weight, this book uses $\const{g}$, or the local value when the place is known.
+exactly, by agreement. It is close to the normal gravity at sea level at $45^\circ$, \qty{9.806}{m/s^2}, but it is not a measurement at any place. It defines units such as the [kilogram-force]{.idx} and the "g" in which pilots and engineers give accelerations. For a falling body or a weight, this book uses $\const{g}$, or the local value when the place is known.
 
 ::: check chk:g-on-the-earth
 1. By how much does $g$ change when you go up \qty{100}{m} in a tall building?

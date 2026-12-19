@@ -1,7 +1,7 @@
 ---
 title: Chuyển động lăn
 source: content/M1-mechanics/08-rotation/06-rolling.md
-source_hash: "e86df9d4"
+source_hash: "eb837f2b"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -25,9 +25,9 @@ Vận tốc của mỗi điểm của một vật lăn là tổng của hai ph�
 Vận tốc của bốn điểm trên vành một bánh xe đang lăn. (a) Chuyển động của tâm: mọi điểm chuyển động với $\mathbf{v}_\mathrm{cm}$. (b) Chuyển động quay quanh tâm: mỗi điểm của vành chuyển động với tốc độ $\omega R = v_\mathrm{cm}$ dọc theo vành. (c) Tổng: điểm tiếp xúc P đứng yên, đỉnh chuyển động với tốc độ $2v_\mathrm{cm}$, và mỗi vận tốc vuông góc với đường nối từ P.
 :::
 
-Có một cách ngắn hơn để thấy cùng kết quả. Tại mỗi thời điểm, vật quay quanh điểm tiếp xúc P với vận tốc góc $\omega$. Mỗi điểm chuyển động vuông góc với đường nối từ P, với tốc độ bằng $\omega$ nhân với khoảng cách của nó đến P. Điểm P thay đổi từ thời điểm này sang thời điểm khác, nhưng tại mỗi thời điểm nó đứng yên.
+Có một cách ngắn hơn để thấy cùng kết quả. Tại mỗi thời điểm, vật [quay quanh điểm tiếp xúc]{.idx key="điểm tiếp xúc!của vật lăn"} P với vận tốc góc $\omega$. Mỗi điểm chuyển động vuông góc với đường nối từ P, với tốc độ bằng $\omega$ nhân với khoảng cách của nó đến P. Điểm P thay đổi từ thời điểm này sang thời điểm khác, nhưng tại mỗi thời điểm nó đứng yên.
 
-Một điểm trên vành vạch ra một đường cong gọi là đường cycloid, như trong @fig:cycloid. Gọi $\phi = \omega t$ là góc mà bánh xe đã quay kể từ lúc điểm đó ở dưới cùng. Khi đó tâm ở $x = R\phi$, và điểm đó ở
+Một điểm trên vành vạch ra một đường cong gọi là [đường cycloid]{.idx}, như trong @fig:cycloid. Gọi $\phi = \omega t$ là góc mà bánh xe đã quay kể từ lúc điểm đó ở dưới cùng. Khi đó tâm ở $x = R\phi$, và điểm đó ở
 $$ x = R(\phi - \sin\phi) , \qquad y = R(1 - \cos\phi) . $$
 Ở dưới cùng, điểm đó dừng lại trong một khoảnh khắc, rồi rời mặt đất theo phương thẳng đứng. Nó không lúc nào trượt dọc theo mặt đất.
 
@@ -43,7 +43,7 @@ với $\omega R = v_\mathrm{cm}$. Động năng của một vật lăn bằng n�
 
 Với $\omega = v_\mathrm{cm}/R$, năng lượng là
 $$ K = \tfrac12 Mv_\mathrm{cm}^2\left(1 + \frac{I_\mathrm{cm}}{MR^2}\right) . $$
-Tỉ số $I_\mathrm{cm}/MR^2$ chỉ phụ thuộc vào hình dạng của vật, không phụ thuộc vào khối lượng hay kích thước của nó. Tỉ số này bằng $\tfrac25$ với một quả cầu đặc, $\tfrac12$ với một hình trụ đặc và 1 với một vành mỏng. Phần năng lượng trong chuyển động quay là $(I_\mathrm{cm}/MR^2)/(1 + I_\mathrm{cm}/MR^2)$: $\tfrac27$ với quả cầu và $\tfrac12$ với vành. @fig:rolling-energy-split cho thấy cách chia năng lượng của bốn vật trong cuộc đua mở đầu.
+Tỉ số $I_\mathrm{cm}/MR^2$ chỉ phụ thuộc vào hình dạng của vật, không phụ thuộc vào khối lượng hay kích thước của nó. Tỉ số này bằng $\tfrac25$ với một quả cầu đặc, $\tfrac12$ với một hình trụ đặc và 1 với một vành mỏng. Phần năng lượng trong chuyển động quay là $(I_\mathrm{cm}/MR^2)/(1 + I_\mathrm{cm}/MR^2)$: $\tfrac27$ với quả cầu và $\tfrac12$ với vành. @fig:rolling-energy-split cho thấy cách chia năng lượng của bốn vật trong [cuộc đua]{.idx key="cuộc đua lăn"} mở đầu.
 
 ::: figure fig:rolling-energy-split {fig=m1-08-rolling-energy-split width=1}
 Động năng của bốn vật đua ở cuối tấm ván, chia thành năng lượng của chuyển động của tâm (màu đậm) và năng lượng của chuyển động quay (màu nhạt). Cả bốn vật có cùng tổng năng lượng trên một đơn vị khối lượng, $gh$.
@@ -100,7 +100,7 @@ Trên một mặt dốc hơn, vật vừa trượt vừa quay. Trên cùng một
 
 Lực ma sát nghỉ không sinh công lên vật lăn, vì điểm đặt của nó không chuyển động. Nó không lấy đi năng lượng nào. Nó chỉ chuyển năng lượng từ chuyển động của tâm sang chuyển động quay: nó làm tâm chậm lại và làm vật quay nhanh lên, với cùng một lượng năng lượng. Vì thế phương pháp năng lượng của @der:rolling-acceleration cho kết quả đúng.
 
-Các vật thật mất một ít năng lượng khi lăn. Vật và bề mặt bị biến dạng một chút ở chỗ tiếp xúc, và sự biến dạng này tiêu tốn một ít năng lượng. Sự mất mát này gọi là lực cản lăn. Với các vật cứng trên một tấm ván cứng, nó nhỏ, và @lab:rolling-race thấy rằng nó làm mỗi thời gian dài thêm 1 đến 3 phần trăm.
+Các vật thật mất một ít năng lượng khi lăn. Vật và bề mặt bị biến dạng một chút ở chỗ tiếp xúc, và sự biến dạng này tiêu tốn một ít năng lượng. Sự mất mát này gọi là [lực cản lăn]{.idx}. Với các vật cứng trên một tấm ván cứng, nó nhỏ, và @lab:rolling-race thấy rằng nó làm mỗi thời gian dài thêm 1 đến 3 phần trăm.
 
 ::: check chk:rolling
 1. Một ô tô chạy với tốc độ $\qty{20}{m/s}$. Đỉnh của lốp xe chuyển động nhanh bao nhiêu so với mặt đường? Còn đáy của lốp?

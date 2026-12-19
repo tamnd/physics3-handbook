@@ -1,7 +1,7 @@
 ---
 title: Chuyển động ném trong không khí
 source: content/M1-mechanics/02-motion-in-space/04-projectiles-in-air.md
-source_hash: "6c0bf8fd"
+source_hash: "125bd29e"
 translator: agent:m1ch02
 reviewed_by: ""
 ---
@@ -19,10 +19,10 @@ $$ \mathbf{a} = \mathbf{g} - \frac{g}{v_t}\,\mathbf{v} \quad \text{(linear drag)
 
 Hằng số $v_t$ là tốc độ giới hạn của vật (Chương 4). Một vật rơi thẳng xuống với tốc độ $v_t$ có $\mathbf{a} = 0$, vì không khí triệt tiêu $\mathbf{g}$, và nó giữ nguyên tốc độ này.
 
-Lực cản tuyến tính đúng với những vật nhỏ ở tốc độ thấp, như một giọt sương mù hay một hạt phấn hoa, khi không khí chảy êm quanh vật. Lực cản bậc hai đúng với một quả bóng trong không khí ở tốc độ của một trận đấu. Không định luật nào tính đến sự quay của vật hay gió.
+[Lực cản tuyến tính]{.idx} đúng với những vật nhỏ ở tốc độ thấp, như một giọt sương mù hay một hạt phấn hoa, khi không khí chảy êm quanh vật. [Lực cản bậc hai]{.idx} đúng với một quả bóng trong không khí ở tốc độ của một trận đấu. Không định luật nào tính đến sự quay của vật hay gió.
 :::
 
-Chương 4 tìm tốc độ giới hạn của một quả bóng khối lượng $m$ và đường kính $d$ dưới lực cản bậc hai. Với diện tích tiết diện $A = \pi d^2/4$, khối lượng riêng $\rho_\text{air}$ của không khí và hệ số cản $C_\mathrm{D}$,
+Chương 4 tìm tốc độ giới hạn của một quả bóng khối lượng $m$ và đường kính $d$ dưới lực cản bậc hai. Với diện tích tiết diện $A = \pi d^2/4$, khối lượng riêng $\rho_\text{air}$ của không khí và [hệ số cản]{.idx} $C_\mathrm{D}$,
 
 $$ v_t = \sqrt{\frac{2mg}{C_\mathrm{D}\,\rho_\text{air}\,A}}. $$ {#eq:terminal-speed-ball}
 
@@ -70,7 +70,7 @@ $$ a_x = -\frac{g}{v_t^2}\,v\,v_x, \qquad a_y = -g - \frac{g}{v_t^2}\,v\,v_y, \q
 
 Giờ mỗi thành phần chứa tốc độ $v$, và $v$ chứa cả hai thành phần. Chuyển động ngang phụ thuộc vào chuyển động thẳng đứng, và kết quả của @sec:independent-components không còn đúng. Các phương trình này không có nghiệm biểu diễn bằng các hàm thông thường, nên ta giải chúng bằng máy tính.
 
-Trạng thái của quả bóng là bốn số $(x, y, v_x, v_y)$, và @eq:quadratic-drag-components cho tốc độ thay đổi của chúng. Một phương pháp số đưa trạng thái tiến lên theo những bước thời gian nhỏ $\Delta t$. Các hình của ta dùng phương pháp Runge-Kutta bậc bốn với $\Delta t = \qty{1}{ms}$ (math3:N1, Chương 13). Ta kiểm tra nó theo hai cách. Khi không có lực cản, nó cho parabol của @eq:projectile-path chính xác đến $10^{-6}$ m. Khi ta chia đôi bước, tầm xa của quả bóng bàn thay đổi chưa đến $10^{-7}$ m. @fig:quadratic-drag-paths cho thấy các đường đi với ba tốc độ giới hạn.
+Trạng thái của quả bóng là bốn số $(x, y, v_x, v_y)$, và @eq:quadratic-drag-components cho tốc độ thay đổi của chúng. Một phương pháp số đưa trạng thái tiến lên theo những bước thời gian nhỏ $\Delta t$. Các hình của ta dùng [phương pháp Runge-Kutta]{.idx} bậc bốn với $\Delta t = \qty{1}{ms}$ (math3:N1, Chương 13). Ta kiểm tra nó theo hai cách. Khi không có lực cản, nó cho parabol của @eq:projectile-path chính xác đến $10^{-6}$ m. Khi ta chia đôi bước, tầm xa của quả bóng bàn thay đổi chưa đến $10^{-7}$ m. @fig:quadratic-drag-paths cho thấy các đường đi với ba tốc độ giới hạn.
 
 ::: figure fig:quadratic-drag-paths {fig=m1-02-quadratic-drag-paths interactive=quadratic-drag-paths width=0.9}
 Các đường đi dưới lực cản bậc hai ở $\qty{20}{m/s}$ và 45°, và trong chân không (nét đứt). Các tốc độ giới hạn là $\qty{32.4}{m/s}$ (một quả bóng golf), $\qty{16}{m/s}$ và $\qty{8.4}{m/s}$ (một quả bóng bàn). Một chấm đánh dấu đỉnh của mỗi đường đi. Khi lực cản tăng, đỉnh dời về phía trước và đoạn rơi dốc hơn.

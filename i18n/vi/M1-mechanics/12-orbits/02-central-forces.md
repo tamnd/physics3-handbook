@@ -1,7 +1,7 @@
 ---
 title: Lực xuyên tâm
 source: content/M1-mechanics/12-orbits/02-central-forces.md
-source_hash: "850595ea"
+source_hash: "18ea0e25"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ $$ \mathbf{F} = F(r)\,\hat{\mathbf{r}}. $$ {#eq:central-force}
 Ở đây $\hat{\mathbf{r}} = \mathbf{r}/r$. Thành phần xuyên tâm $F(r)$ âm với một lực hút.
 :::
 
-Lực hấp dẫn trong bài toán Kepler là lực xuyên tâm, với $F(r) = -GMm/r^2$. Một vật gắn vào một lò xo có đầu kia cố định tại $O$ chịu lực xuyên tâm $F(r) = -kr$ (khi chiều dài tự nhiên của lò xo bằng không). Một lực xuyên tâm đối với $O$ không có mômen lực đối với $O$, vì $\mathbf{r} \times \hat{\mathbf{r}} = \mathbf{0}$. Chương 9 đã chứng tỏ rằng mômen lực bằng tốc độ biến thiên của động lượng góc. Vậy động lượng góc không đổi.
+Lực hấp dẫn trong [bài toán Kepler]{.idx} là lực xuyên tâm, với $F(r) = -GMm/r^2$. Một vật gắn vào một lò xo có đầu kia cố định tại $O$ chịu lực xuyên tâm $F(r) = -kr$ (khi chiều dài tự nhiên của lò xo bằng không). Một lực xuyên tâm đối với $O$ không có mômen lực đối với $O$, vì $\mathbf{r} \times \hat{\mathbf{r}} = \mathbf{0}$. Chương 9 đã chứng tỏ rằng mômen lực bằng tốc độ biến thiên của động lượng góc. Vậy động lượng góc không đổi.
 
 ::: derivation der:angular-momentum-conservation (Động lượng góc của một vật chịu lực xuyên tâm không đổi)
 Xét động lượng góc $\mathbf{L} = \mathbf{r} \times m\mathbf{v}$ đối với $O$ và lấy đạo hàm theo quy tắc đạo hàm của tích:

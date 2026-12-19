@@ -2,7 +2,7 @@
 title: Translation and rotation together
 ---
 
-A thrown spanner tumbles through the air, and a yo-yo spins as it falls on its string. Neither body turns about a fixed axis. Yet the motion of each one is simple if we look at it in the right way. The centre of mass moves as a particle, by Chapter 5, and the body turns about its centre of mass. This section shows that the two motions obey two separate laws, and that the kinetic energy splits into two separate parts.
+A thrown spanner tumbles through the air, and a [yo-yo]{.idx} spins as it falls on its string. Neither body turns about a fixed axis. Yet the motion of each one is simple if we look at it in the right way. The centre of mass moves as a particle, by Chapter 5, and the body turns about its centre of mass. This section shows that the two motions obey two separate laws, and that the kinetic energy splits into two separate parts.
 
 ## Two motions of a rigid body
 
@@ -18,7 +18,7 @@ For a rolling body, this is @eq:rolling-energy. But @eq:kinetic-energy-split hol
 
 ## The law of rotation about the centre of mass
 
-The law $\tau = I\alpha$ of @eq:tau-i-alpha holds for a fixed axis. The centre of mass of a yo-yo accelerates, so its axis is not fixed. But the law still holds about the axis through the centre of mass.
+The law $\tau = I\alpha$ of @eq:tau-i-alpha holds for a fixed axis. The centre of mass of a yo-yo accelerates, so its axis is not fixed. But [the law still holds about the axis through the centre of mass]{.idx key="torque!about the centre of mass"}.
 
 ::: derivation der:tau-cm (The law of rotation about the centre of mass)
 For particle $i$, the second law is $m_i\mathbf{a}_i = \mathbf{F}_i + \sum_j \mathbf{F}_{ij}$, with the external force $\mathbf{F}_i$ and the internal forces $\mathbf{F}_{ij}$. Take the cross product with $\mathbf{r}_i'$ from the left and add over all particles:
@@ -51,10 +51,10 @@ The tension is $F_T = M(g - a) = \qty{0.050}{kg} \times (\const{g} - \qty{0.516}
 (a) A yo-yo falls as its string unwinds from the axle of radius $r$. (b) Its free-body diagram: the weight $M\mathbf{g}$ at the centre and the tension $\mathbf{F}_T$ at the distance $r$ from the centre.
 :::
 
-A ball that skids is the next example. Here the contact point slides, so the friction is kinetic, and @eq:rolling-condition does not hold until the slide stops.
+[A ball that skids]{.idx key="skidding"} is the next example. Here the contact point slides, so the friction is kinetic, and @eq:rolling-condition does not hold until the slide stops.
 
 ::: example ex:bowling-ball (A bowling ball skids and then rolls)
-A bowler throws a ball of radius $R = \qty{0.11}{m}$ along the lane at $v_0 = \qty{8.0}{m/s}$, without spin. The ball is close to a uniform solid ball, and the coefficient of kinetic friction between the ball and the lane is $\mu_k = \qty{0.10}{}$. Find when the ball starts to roll without slipping, how far it has gone, and its speed then.
+[A bowler throws a ball]{.idx key="bowling ball"} of radius $R = \qty{0.11}{m}$ along the lane at $v_0 = \qty{8.0}{m/s}$, without spin. The ball is close to a uniform solid ball, and the coefficient of kinetic friction between the ball and the lane is $\mu_k = \qty{0.10}{}$. Find when the ball starts to roll without slipping, how far it has gone, and its speed then.
 
 *Solution.* At first the bottom of the ball slides forward on the lane, so the kinetic friction $F_f = \mu_kMg$ points backward. It slows the centre: by @eq:cm-motion, $v = v_0 - \mu_kgt$. Its torque $F_fR$ about the centre speeds up the turn: by @eq:tau-cm, $\mu_kMgR = \tfrac25MR^2\alpha$, so $\alpha = \tfrac52\mu_kg/R$ and $\omega R = \tfrac52\mu_kgt$. @fig:skid-to-roll shows the two speeds. The slide stops when $v = \omega R$:
 $$ v_0 - \mu_kgt_1 = \tfrac52\mu_kgt_1 , \qquad t_1 = \frac{2v_0}{7\mu_kg} = \frac{2 \times \qty{8.0}{m/s}}{7 \times 0.10 \times \const{g}} = \qty{2.33}{s} . $$
@@ -76,7 +76,7 @@ A bowling ball of $\qty{7}{kg}$ put down without spin on a slope of $\qty{10}{°
 The last example has a fixed axis, the hinge of a falling stick. The hinge pushes on the stick, and we find this force from the motion of the centre of mass.
 
 ::: example ex:falling-stick (A stick that falls faster than a stone)
-A metre stick of mass $M = \qty{0.10}{kg}$ and length $L = \qty{1.00}{m}$ turns on a hinge at one end, as in @fig:falling-stick. You hold it horizontal and let it go. Find the acceleration of its free end and the force of the hinge at the first instant.
+A [metre stick]{.idx key="falling stick"} of mass $M = \qty{0.10}{kg}$ and length $L = \qty{1.00}{m}$ turns on a hinge at one end, as in @fig:falling-stick. You hold it horizontal and let it go. Find the acceleration of its free end and the force of the hinge at the first instant.
 
 *Solution.* The weight acts at the centre, at $L/2$ from the hinge, and @eq:tau-i-alpha about the hinge gives $Mg\,L/2 = \tfrac13ML^2\alpha$. So $\alpha = 3\const{g}/(2L) = \qty{14.7}{rad/s^2}$. At the first instant $\omega = 0$, so the stick has no acceleration toward the hinge. The free end has the acceleration $\alpha L = \tfrac32\const{g} = \qty{14.7}{m/s^2}$, straight down. The centre has $\alpha L/2 = \tfrac34g$, and @eq:cm-motion gives the hinge force $F$, up: $Mg - F = M\,\tfrac34g$, so $F = \tfrac14M\const{g} = \qty{0.25}{N}$.
 

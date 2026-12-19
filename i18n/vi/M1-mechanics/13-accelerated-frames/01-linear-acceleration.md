@@ -1,7 +1,7 @@
 ---
 title: Hệ quy chiếu chuyển động có gia tốc theo một đường thẳng
 source: content/M1-mechanics/13-accelerated-frames/01-linear-acceleration.md
-source_hash: "c8346a92"
+source_hash: "9058a3a6"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
@@ -57,7 +57,7 @@ Trong một hệ quy chiếu phi quán tính, một **lực quán tính** là m�
 
 Lực quán tính khác các lực của Chương 3 và 4 ở ba điểm. Không vật nào tác dụng nó, nên nó không có lực đối theo nghĩa của định luật III Newton. Nó tỉ lệ với khối lượng của vật. Và nó mất đi khi bạn chuyển sang một hệ quy chiếu quán tính. Một số sách gọi nó là lực ảo hay lực giả. Chữ "ảo" không có nghĩa là các tác dụng của nó không có thật: quai treo nghiêng, và một hành khách không thắt dây an toàn trượt về phía trước. Nó có nghĩa là lực sinh ra từ việc chọn hệ quy chiếu, chứ không từ một vật khác.
 
-Khi $\mathbf{A}$ không đổi, lực quán tính $-m\mathbf{A}$ tác dụng như một trọng lực đều bổ sung. Trong xe buýt đang hãm, quả nặng chịu trọng lực hiệu dụng $\mathbf{g} - \mathbf{A}$, có độ lớn $\sqrt{g^2 + A^2}$, nghiêng góc $\theta$ của @eq:bus-tilt so với phương thẳng đứng. Quả nặng treo dọc theo nó, và dao động quanh nó như một con lắc dao động quanh phương thẳng đứng.
+Khi $\mathbf{A}$ không đổi, lực quán tính $-m\mathbf{A}$ tác dụng như một trọng lực đều bổ sung. Trong xe buýt đang hãm, quả nặng chịu [trọng lực hiệu dụng]{.idx} $\mathbf{g} - \mathbf{A}$, có độ lớn $\sqrt{g^2 + A^2}$, nghiêng góc $\theta$ của @eq:bus-tilt so với phương thẳng đứng. Quả nặng treo dọc theo nó, và dao động quanh nó như một con lắc dao động quanh phương thẳng đứng.
 
 ::: example ex:bus-pendulum (Quai treo trong một xe buýt đang hãm)
 Một xe buýt hãm với gia tốc $A = \qty{3.0}{m/s^2}$. Một quả nặng khối lượng $m = \qty{0.20}{kg}$ treo trên một sợi dây dài $L = \qty{0.30}{m}$ từ trần xe. Với $g = \const{g}$, tìm góc nghiêng của dây, lực căng của nó, và chu kì của các dao động nhỏ quanh góc nghiêng đó.
@@ -100,7 +100,7 @@ mà cân chỉ là $m(g - A)/g = \qty{59.3}{kg}$.
 
 ## Gia tốc kế đo gì {#sec:accelerometer}
 
-Gia tốc kế của một điện thoại là một khối thử nhỏ gắn trên các lò xo, trong một vỏ gắn chặt với điện thoại. Điện thoại đo các lò xo giãn ra bao nhiêu. @fig:accelerometer-model vẽ một mô hình với một lò xo theo phương thẳng đứng. Trong hệ quy chiếu gắn với vỏ, có gia tốc $\mathbf{a}$, khối thử $m$ đứng yên khi số chỉ ổn định. Ba lực tác dụng lên nó: lực $\mathbf{F}_s$ của lò xo, trọng lực $m\mathbf{g}$ của nó, và lực quán tính $-m\mathbf{a}$. Tổng của chúng bằng không, nên
+[Gia tốc kế]{.idx key="gia tốc kế"} của một điện thoại là một khối thử nhỏ gắn trên các lò xo, trong một vỏ gắn chặt với điện thoại. Điện thoại đo các lò xo giãn ra bao nhiêu. @fig:accelerometer-model vẽ một mô hình với một lò xo theo phương thẳng đứng. Trong hệ quy chiếu gắn với vỏ, có gia tốc $\mathbf{a}$, khối thử $m$ đứng yên khi số chỉ ổn định. Ba lực tác dụng lên nó: lực $\mathbf{F}_s$ của lò xo, trọng lực $m\mathbf{g}$ của nó, và lực quán tính $-m\mathbf{a}$. Tổng của chúng bằng không, nên
 $$ \frac{\mathbf{F}_s}{m} = \mathbf{a} - \mathbf{g}. $$ {#eq:accelerometer}
 Điện thoại hiển thị $\mathbf{F}_s/m$, lực của lò xo trên một đơn vị khối lượng. Đó không phải là gia tốc $\mathbf{a}$ của điện thoại, mà là $\mathbf{a} - \mathbf{g}$.
 
@@ -120,7 +120,7 @@ Một điện thoại nằm yên trên bàn chỉ $9{,}8\ \mathrm{m/s^2}$, hư�
 
 Vậy một gia tốc kế không phân biệt được trọng lực với gia tốc. Nó không phân biệt được một điện thoại nằm yên trên Trái Đất với một điện thoại trong một tên lửa tăng tốc với gia tốc $g$ ở xa mọi ngôi sao. Mục 13.2 biến điều này thành một nguyên lí. Một điện thoại dùng để dẫn đường phải biết $\mathbf{g}$ tại chỗ của nó và trừ nó đi. Để tìm phía nào là phía dưới, một điện thoại nằm yên dùng cũng sự kiện ấy theo chiều ngược lại: nó đọc được $-\mathbf{g}$.
 
-Các nhà du hành của Trạm Vũ trụ Quốc tế (ISS) không cảm thấy trọng lượng. Ở độ cao 420 km của trạm, trọng lực không nhỏ. Trong @ex:iss-gravity, nó bằng 88 phần trăm giá trị ở mặt đất. Trạm và phi hành đoàn cùng rơi quanh Trái Đất, và không có gì đẩy lên một vật ở bên trong trạm. Gia tốc riêng của họ bằng không, như của một điện thoại đang rơi tự do. Chữ "không trọng lượng" có nghĩa như vậy: không có lực đẩy của sàn, chứ không phải không có trọng lực.
+Các nhà du hành của Trạm Vũ trụ Quốc tế (ISS) không cảm thấy trọng lượng. Ở độ cao 420 km của trạm, trọng lực không nhỏ. Trong @ex:iss-gravity, nó bằng 88 phần trăm giá trị ở mặt đất. Trạm và phi hành đoàn cùng rơi quanh Trái Đất, và không có gì đẩy lên một vật ở bên trong trạm. Gia tốc riêng của họ bằng không, như của một điện thoại đang rơi tự do. Chữ "[không trọng lượng]{.idx key="không trọng lượng"}" có nghĩa như vậy: không có lực đẩy của sàn, chứ không phải không có trọng lực.
 
 ::: example ex:iss-gravity (Trọng lực ở độ cao của ISS)
 ISS bay trên quỹ đạo ở độ cao $h = \qty{420}{km}$ so với mặt đất. Lấy bán kính Trái Đất $R = \const{R_E}$ và khối lượng Trái Đất $M = \qty{5.972e24}{kg}$ (Chương 11), với $G = \const[4]{G}$. Tìm gia tốc rơi tự do $g_\mathrm{ISS}$ ở độ cao đó, và so sánh nó với $g = \const{g}$ ở mặt đất.

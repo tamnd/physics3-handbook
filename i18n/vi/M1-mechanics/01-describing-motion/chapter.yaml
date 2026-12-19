@@ -6,6 +6,6 @@ sims: []
 data: [berlin-2009-100m]
 sources: [graubner2011, helene2010, moritz2000, harnsoongnoen2024, drake1978, clagett1968, galilei1638, staacks2018, kleppner2014, morin2008, french1971, feynman1963, trowbridge1980, trowbridge1981, mcdermott1987, beichner1994]
 source: content/M1-mechanics/01-describing-motion/chapter.yaml
-source_hash: "a0fb6e91"
+source_hash: "968728fc"
 translator: agent:m1ch01
 reviewed_by: ""

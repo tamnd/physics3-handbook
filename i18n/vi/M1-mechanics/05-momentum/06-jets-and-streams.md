@@ -1,7 +1,7 @@
 ---
 title: Tia và dòng chảy
 source: content/M1-mechanics/05-momentum/06-jets-and-streams.md
-source_hash: "b9c3b5c0"
+source_hash: "d9bd82a8"
 translator: agent:m1ch05
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Một dòng nước, dòng khí hay dòng cát mang theo động lượng. Khi d
 
 ## Tia nước đập vào tấm phẳng
 
-Một tia nước đập thẳng vào một tấm phẳng và tỏa ra hai bên trên mặt tấm, như trên @fig:jet-on-plate. Giả sử mỗi giây tia nước mang tới một khối lượng $\dot{m}$ với tốc độ $v$. Tia nước tác dụng lên tấm một lực bằng bao nhiêu?
+Một [tia nước]{.idx} đập thẳng vào một tấm phẳng và tỏa ra hai bên trên mặt tấm, như trên @fig:jet-on-plate. Giả sử mỗi giây tia nước mang tới một khối lượng $\dot{m}$ với tốc độ $v$. Tia nước tác dụng lên tấm một lực bằng bao nhiêu?
 
 ::: figure fig:jet-on-plate {fig=m1-05-jet-on-plate width=1}
 Bên trái: một tia nước $\dot{m} = \qty{2}{kg/s}$ với $v = \qty{10}{m/s}$ đập vào một tấm phẳng rồi chảy ra hai bên. Mỗi giây tấm lấy đi động lượng $\dot{m} v = \qty{20}{kg m/s}$ theo phương của tia, nên tia đẩy tấm với lực $\qty{20}{N}$. Bên phải: một cái gáo hắt nước quay ngược lại với cùng tốc độ. Độ biến thiên động lượng tăng gấp đôi, và lực cũng vậy.
@@ -33,8 +33,8 @@ Nước vào vòi chậm từ vòi máy và ra khỏi đầu phun rất nhanh. M
 Một vòi chữa cháy phun $1000$ lít nước mỗi phút với tốc độ $\qty{30}{m/s}$. Nước nhận động lượng với tốc độ $\dot{m} v$, nên nó đẩy đầu phun lùi lại với lực khoảng $\qty{500}{N}$. Hai người lính cứu hỏa giữ đầu phun và chúi người về phía trước để chống lại lực đẩy.
 :::
 
-Một vòi tưới vườn phun $\qty{0.25}{kg/s}$ với $\qty{10}{m/s}$ chỉ đẩy lùi với lực $\qty{2.5}{N}$. Một vòi chữa cháy phun $\qty{1000}{L}$ mỗi phút, khoảng $\qty{16.7}{kg/s}$, với $\qty{30}{m/s}$, và đẩy lùi với lực khoảng $\qty{500}{N}$, gần bằng trọng lượng của một người. Vòi nước là một tên lửa lấy khối lượng từ vòi máy: lực đẩy $\dot{m} v$ chính là lực đẩy phản lực $u\,\lvert\mathrm{d}m/\mathrm{d}t\rvert$ của @sec:rocket-equation, với tốc độ của nước thay cho $u$.
+Một vòi tưới vườn phun $\qty{0.25}{kg/s}$ với $\qty{10}{m/s}$ chỉ đẩy lùi với lực $\qty{2.5}{N}$. Một [vòi chữa cháy]{.idx} phun $\qty{1000}{L}$ mỗi phút, khoảng $\qty{16.7}{kg/s}$, với $\qty{30}{m/s}$, và đẩy lùi với lực khoảng $\qty{500}{N}$, gần bằng trọng lượng của một người. Vòi nước là một tên lửa lấy khối lượng từ vòi máy: lực đẩy $\dot{m} v$ chính là lực đẩy phản lực $u\,\lvert\mathrm{d}m/\mathrm{d}t\rvert$ của @sec:rocket-equation, với tốc độ của nước thay cho $u$.
 
 ## Dòng động lượng
 
-Tia nước trên @fig:jet-on-plate cho ta một cách nhìn mới về động lượng. Một dòng có khối lượng riêng $\rho$ chuyển động với tốc độ $v$ qua diện tích $A$ mang theo khối lượng $\rho A v$ mỗi giây, và mỗi kilôgam mang động lượng $v$. Vậy mỗi giây dòng mang động lượng $\rho v^2 A$, tức $\rho v^2$ qua mỗi mét vuông. Dòng động lượng này có đơn vị của áp suất, $\mathrm{N/m^2}$. Khi dòng dừng lại ở một bức tường và chảy đi dọc theo tường, bức tường chịu lực $\rho v^2 A$. Gió đẩy lên mặt người đi xe đạp với một áp suất cùng bậc độ lớn. Động lượng chảy qua không gian như khối lượng, và lực tác dụng lên một vật là tốc độ động lượng chảy vào vật đó. Tập M5, Cơ học chất lưu, viết định luật 2 Newton cho chất lưu dưới dạng cân bằng giữa động lượng chảy vào và chảy ra khỏi một hộp cố định. Các tập về điện từ học, bắt đầu từ E1, cho thấy ánh sáng cũng mang động lượng, và ánh sáng Mặt Trời đẩy lên một tấm gương với một áp suất nhỏ.
+Tia nước trên @fig:jet-on-plate cho ta một cách nhìn mới về động lượng. Một dòng có khối lượng riêng $\rho$ chuyển động với tốc độ $v$ qua diện tích $A$ mang theo khối lượng $\rho A v$ mỗi giây, và mỗi kilôgam mang động lượng $v$. Vậy mỗi giây dòng mang động lượng $\rho v^2 A$, tức $\rho v^2$ qua mỗi mét vuông. [Dòng động lượng]{.idx key="dòng động lượng"} này có đơn vị của áp suất, $\mathrm{N/m^2}$. Khi dòng dừng lại ở một bức tường và chảy đi dọc theo tường, bức tường chịu lực $\rho v^2 A$. Gió đẩy lên mặt người đi xe đạp với một áp suất cùng bậc độ lớn. Động lượng chảy qua không gian như khối lượng, và lực tác dụng lên một vật là tốc độ động lượng chảy vào vật đó. Tập M5, Cơ học chất lưu, viết định luật 2 Newton cho chất lưu dưới dạng cân bằng giữa động lượng chảy vào và chảy ra khỏi một hộp cố định. Các tập về điện từ học, bắt đầu từ E1, cho thấy ánh sáng cũng mang động lượng, và ánh sáng Mặt Trời đẩy lên một tấm gương với một áp suất nhỏ.

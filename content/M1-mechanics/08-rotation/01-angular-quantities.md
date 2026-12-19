@@ -22,7 +22,7 @@ A flat rigid body turns about a fixed axis through O, at right angles to the pag
 The **angular position** $\theta$ of a body that turns about a fixed axis is the angle from a fixed reference line to a line fixed in the body, both at right angles to the axis. We choose one sense of turn as positive, counterclockwise in the figures of this chapter, and we measure $\theta$ in radians.
 :::
 
-The radian is the natural unit of angle. On a circle of radius $r$, an angle $\theta$ at the centre cuts an arc of length
+The [radian]{.idx} is the natural unit of angle. On a circle of radius $r$, an angle $\theta$ at the centre cuts an arc of length
 $$ s = r\theta . $$ {#eq:arc-length}
 @eq:arc-length is the definition of the angle in radians: $\theta = s/r$. One radian is the angle whose arc is as long as the radius, about $\qty{57.3}{°}$, as @fig:radian shows. A full turn has the arc $2\pi r$, so it is $2\pi$ rad. The radian is a ratio of two lengths, so it has no dimension, and we may drop the unit "rad" in a product. An angle in degrees does not obey @eq:arc-length. All the formulas of this chapter need the angle in radians.
 
@@ -34,7 +34,7 @@ $$ s = r\theta . $$ {#eq:arc-length}
 
 The body turns, and its angle changes with time. The angular velocity is the rate of change of the angle,
 $$ \omega = \frac{\mathrm{d}\theta}{\mathrm{d}t} , $$ {#eq:angular-velocity}
-in rad/s. It is positive when the body turns counterclockwise. Its size $\lvert\omega\rvert$ is the angular speed. Engineers often give the angular speed in turns per minute (rpm). One turn per minute is $2\pi/\qty{60}{s} = \qty{0.105}{rad/s}$.
+in rad/s. It is positive when the body turns counterclockwise. Its size $\lvert\omega\rvert$ is the [angular speed]{.idx}. Engineers often give the angular speed in [turns per minute]{.idx key="rpm (turns per minute)"} (rpm). One turn per minute is $2\pi/\qty{60}{s} = \qty{0.105}{rad/s}$.
 
 ::: definition def:angular-acceleration (Angular acceleration)
 The **angular acceleration** of a body that turns about a fixed axis is the rate of change of its angular velocity,
@@ -98,7 +98,7 @@ The tips of the blades of the fan of @ex:fan-stops are at $r = \qty{0.15}{m}$ fr
 
 ## The angular velocity as a vector
 
-A number with a sign is enough for a turn about one fixed axis. In space, the axis itself has a direction, and we use a vector. The vector $\boldsymbol{\omega}$ points along the axis, and its size is the angular speed. Its sense comes from the right-hand rule: curl the fingers of the right hand in the sense of the turn, and the thumb points along $\boldsymbol{\omega}$. A wheel that turns counterclockwise when you look down on it has $\boldsymbol{\omega}$ pointing up, as @fig:right-hand-rule shows.
+A number with a sign is enough for a turn about one fixed axis. In space, the axis itself has a direction, and we use a vector. The vector $\boldsymbol{\omega}$ points along the axis, and its size is the angular speed. Its sense comes from the [right-hand rule]{.idx}: curl the fingers of the right hand in the sense of the turn, and the thumb points along $\boldsymbol{\omega}$. A wheel that turns counterclockwise when you look down on it has $\boldsymbol{\omega}$ pointing up, as @fig:right-hand-rule shows.
 
 ::: figure fig:right-hand-rule {fig=m1-08-right-hand-rule width=0.75}
 The sense of the angular velocity. (a) Seen from above, the disc turns counterclockwise, and $\boldsymbol{\omega}$ points up. (b) Seen from above, the disc turns clockwise, and $\boldsymbol{\omega}$ points down.

@@ -7,7 +7,7 @@ A truck and a bicycle roll toward you at the same speed. Both are hard to stop, 
 ::: definition def:momentum (Momentum)
 The **momentum** of a body of mass $m$ that moves with velocity $\mathbf{v}$ is the vector
 $$ \mathbf{p} = m\mathbf{v}. $$ {#eq:momentum}
-Its SI unit is the kilogram metre per second, kg m/s. The total momentum of a system of bodies is the vector sum $\mathbf{p}_\text{tot} = \sum_i m_i\mathbf{v}_i$ of the momenta of its bodies.
+Its SI unit is the kilogram metre per second, kg m/s. The [total momentum]{.idx} of a system of bodies is the vector sum $\mathbf{p}_\text{tot} = \sum_i m_i\mathbf{v}_i$ of the momenta of its bodies.
 :::
 
 ::: lean def:momentum
@@ -55,7 +55,7 @@ In one dimension the impulse is the area under the graph of $F_x$ against $t$, w
 The force of a seat belt on a person of $\qty{75}{kg}$ in a crash at $\qty{50}{km/h}$, as a smooth pulse of $\qty{0.10}{s}$. The shaded area is the impulse, $\qty{1042}{N s}$. The dashed rectangle has the same area and the same base; its height is the average force, $\qty{10.4}{kN}$.
 :::
 
-The *average force* of a pulse is the constant force that gives the same impulse in the same time:
+The *[average force]{.idx}* of a pulse is the constant force that gives the same impulse in the same time:
 $$ \mathbf{F}_\text{avg} = \frac{\mathbf{J}}{\Delta t} = \frac{\Delta\mathbf{p}}{\Delta t}. $$ {#eq:average-force}
 In @fig:force-time-crash it is the height of the rectangle with the same area as the pulse. The peak of the pulse is higher than the average. For the smooth pulse of the figure, half a period of a sine, the peak is $\pi/2$ times the average.
 
@@ -65,7 +65,7 @@ $$ F_\text{avg} = \frac{J}{\Delta t}. $$
 With the numbers, $F_\text{avg} = \qty{10.75}{N s}/\qty{0.0080}{s} = \qty{1.3}{kN}$. The weight of the ball is $(\qty{0.43}{kg})(\const{g}) = \qty{4.2}{N}$, so the foot pushes with about 320 times the weight of the ball. The impulse of the weight during the contact is $(\qty{4.2}{N})(\qty{0.0080}{s}) = \qty{0.034}{N s}$, which is 0.3 percent of $J$, so we can leave the weight out.
 :::
 
-A force plate measures a force-time curve as a list of samples. @fig:impulse-area shows such a record of the kick, with one sample each $\Delta t = \qty{0.5}{ms}$. To find the impulse we add the areas of the trapezoids between the samples (math3:N1, Chapter 10):
+A [force plate]{.idx} measures a force-time curve as a list of samples. @fig:impulse-area shows such a record of the kick, with one sample each $\Delta t = \qty{0.5}{ms}$. To find the impulse we add the areas of the trapezoids between the samples (math3:N1, Chapter 10):
 $$ J \approx \sum_k \frac{F_k + F_{k+1}}{2}\,\Delta t. $$ {#eq:trapezoid-impulse}
 Each sample has a standard uncertainty of $\qty{60}{N}$. The 15 inner samples each enter the sum with the weight $\Delta t$, and their errors are independent, so the uncertainty of $J$ is $\Delta t \cdot \qty{60}{N} \cdot \sqrt{15} = \qty{0.12}{N s}$. The record gives $J = (10.8 \pm 0.1)\,\mathrm{N\,s}$, in agreement with $m v = \qty{10.75}{N s}$.
 
@@ -95,9 +95,9 @@ A ball off a bat. (a) The velocities before and after the hit. (b) The momenta d
 
 A car at $\qty{50}{km/h}$, which is $\qty{13.9}{m/s}$, hits a wall. A person of $\qty{75}{kg}$ inside must lose a momentum of $(\qty{75}{kg})(\qty{13.9}{m/s}) = \qty{1042}{kg m/s}$, whatever the car and the belts do. The impulse is fixed. The only choice is the time over which it acts, and by @eq:average-force a longer time means a smaller force.
 
-The car is built to make that time long. Its front crushes by more than half a metre (a crumple zone), and the belt stretches a little. Together they stop the body in about $\qty{0.10}{s}$, as in @fig:force-time-crash. The average force is then $\qty{1042}{N s}/\qty{0.10}{s} = \qty{10.4}{kN}$, about 14 times the weight of the person, spread over the chest and the hips by a wide belt.
+The car is built to make that time long. Its front crushes by more than half a metre (a [crumple zone]{.idx}), and the belt stretches a little. Together they stop the body in about $\qty{0.10}{s}$, as in @fig:force-time-crash. The average force is then $\qty{1042}{N s}/\qty{0.10}{s} = \qty{10.4}{kN}$, about 14 times the weight of the person, spread over the chest and the hips by a wide belt.
 
-The head is not held by the belt. Its mass is about $\qty{5}{kg}$, so it must lose $\qty{69}{kg m/s}$. If it hits the steering wheel, it stops in about $\qty{6}{ms}$, and the average force is $\qty{11.6}{kN}$. An airbag stops the head over about $\qty{60}{ms}$, and the average force falls to $\qty{1.16}{kN}$. @fig:airbag-curves shows the two pulses. They have equal areas, and the airbag pulse is ten times lower and ten times longer. The same idea makes you bend your knees when you land from a jump.
+The head is not held by the belt. Its mass is about $\qty{5}{kg}$, so it must lose $\qty{69}{kg m/s}$. If it hits the steering wheel, it stops in about $\qty{6}{ms}$, and the average force is $\qty{11.6}{kN}$. An [airbag]{.idx} stops the head over about $\qty{60}{ms}$, and the average force falls to $\qty{1.16}{kN}$. @fig:airbag-curves shows the two pulses. They have equal areas, and the airbag pulse is ten times lower and ten times longer. The same idea makes you bend your knees when you land from a jump.
 
 ::: figure fig:airbag-curves {fig=m1-05-airbag-curves width=1}
 The force on the head of a person in a crash at $\qty{50}{km/h}$: on a steering wheel (solid) and on an airbag (dashed). The two pulses have the same area, $\qty{69}{N s}$, so they give the head the same change of momentum. The airbag stretches the time by a factor of 10 and divides the force by 10.

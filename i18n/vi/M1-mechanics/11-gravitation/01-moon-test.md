@@ -1,7 +1,7 @@
 ---
 title: Phép thử Mặt Trăng
 source: content/M1-mechanics/11-gravitation/01-moon-test.md
-source_hash: "701e5290"
+source_hash: "189e0a8e"
 translator: agent:m1ch11
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Quỹ đạo của Mặt Trăng gần như là một đường tròn. Vì thế 
 
 ## Gia tốc của Mặt Trăng
 
-Khoảng cách trung bình từ tâm Trái Đất đến tâm Mặt Trăng là $r = \qty{3.844e8}{m}$ [@williams2024]. Mặt Trăng đi hết một vòng quanh Trái Đất, đo so với các ngôi sao, trong $T = \qty{27.3217}{d}$. Đó là tháng thiên văn. Tháng của các tuần trăng, từ một lần trăng non đến lần sau, dài hơn, bằng 29,5 ngày. Lí do là trong cùng thời gian đó Trái Đất chuyển động trên quỹ đạo của chính nó, nên Mặt Trời không phải là một mốc cố định. Với tháng thiên văn, @eq:moon-acceleration cho
+Khoảng cách trung bình từ tâm Trái Đất đến tâm Mặt Trăng là $r = \qty{3.844e8}{m}$ [@williams2024]. Mặt Trăng đi hết một vòng quanh Trái Đất, đo so với các ngôi sao, trong $T = \qty{27.3217}{d}$. Đó là [tháng thiên văn]{.idx}. Tháng của các tuần trăng, từ một lần trăng non đến lần sau, dài hơn, bằng 29,5 ngày. Lí do là trong cùng thời gian đó Trái Đất chuyển động trên quỹ đạo của chính nó, nên Mặt Trời không phải là một mốc cố định. Với tháng thiên văn, @eq:moon-acceleration cho
 $$ a_\text{Moon} = \frac{4\pi^2 \times \qty{3.844e8}{m}}{(\qty{27.3217}{d})^2} = \qty{2.72e-3}{m/s^2} . $$
 Đó là một gia tốc nhỏ. Xét một vật lúc đầu không có vận tốc theo phương nối với Trái Đất. Trong một phút, nó rơi về phía Trái Đất một quãng $\tfrac12 a t^2 = \qty{4.90}{m}$, chính là khoảng hở trên @fig:moon-falls.
 
@@ -23,7 +23,7 @@ Tỉ số của hai khoảng cách đến tâm Trái Đất là $r/R_\oplus$, v�
 ::: experiment xp:moon-test (Phép thử Mặt Trăng)
 Nếu lực hút của Trái Đất lên một vật giảm theo $1/r^2$, với $r$ là khoảng cách đến tâm Trái Đất, thì gia tốc của Mặt Trăng phải là
 $$ a_\text{Moon} = g \left( \frac{R_\oplus}{r} \right)^2 . $$ {#eq:moon-test}
-Newton đã làm phép thử này trong Quyển 3 của *Principia* [@newton1999, Quyển 3, Mệnh đề 4]. Ông lấy khoảng cách đến Mặt Trăng bằng 60 lần bán kính Trái Đất, và tháng thiên văn bằng 27 ngày 7 giờ 43 phút. Với chu vi Trái Đất, ông lấy 123 249 600 bộ Paris, theo cuộc đo đạc của Pháp thời đó. Từ các số liệu này, ông tìm được quãng đường Mặt Trăng rơi về phía Trái Đất trong một phút: khoảng 15 bộ Paris. Gần mặt đất, định luật nghịch đảo bình phương làm gia tốc lớn hơn $60^2$ lần. Quãng đường rơi tỉ lệ với tích của gia tốc và bình phương thời gian. Vì thế một vật gần mặt đất phải rơi cũng 15 bộ đó trong một giây, một thời gian ngắn hơn 60 lần. Huygens đã đo chiều dài của một con lắc đếm giây ở Paris. Từ đó Newton tìm được rằng một vật gần mặt đất rơi 15 bộ Paris, 1 insơ và $1\tfrac79$ ligne trong giây đầu tiên. Hai quãng đường rơi khớp nhau tốt hơn một phần trăm.
+Newton đã làm phép thử này trong Quyển 3 của *Principia* [@newton1999, Quyển 3, Mệnh đề 4]. Ông lấy khoảng cách đến Mặt Trăng bằng 60 lần bán kính Trái Đất, và tháng thiên văn bằng 27 ngày 7 giờ 43 phút. Với chu vi Trái Đất, ông lấy 123 249 600 bộ Paris, theo cuộc đo đạc của Pháp thời đó. Từ các số liệu này, ông tìm được quãng đường Mặt Trăng rơi về phía Trái Đất trong một phút: khoảng 15 bộ Paris. Gần mặt đất, định luật nghịch đảo bình phương làm gia tốc lớn hơn $60^2$ lần. Quãng đường rơi tỉ lệ với tích của gia tốc và bình phương thời gian. Vì thế một vật gần mặt đất phải rơi cũng 15 bộ đó trong một giây, một thời gian ngắn hơn 60 lần. [Huygens]{.idx} đã đo chiều dài của một con lắc đếm giây ở Paris. Từ đó Newton tìm được rằng một vật gần mặt đất rơi 15 bộ Paris, 1 insơ và $1\tfrac79$ ligne trong giây đầu tiên. Hai quãng đường rơi khớp nhau tốt hơn một phần trăm.
 :::
 
 Ta gọi phép so sánh này là **phép thử Mặt Trăng**. @fig:moon-test-numbers trình bày nó với các số liệu ngày nay và với các khoảng cách theo đúng tỉ lệ.

@@ -28,11 +28,11 @@ The weight of the ball is $mg = \qty{0.559}{N}$. The peak force is about 400 tim
 *Check.* During the contact the weight gives the impulse $mg\,\Delta t = \qty{0.0028}{N s}$, only 0.4 percent of $J$. So it was right to treat the bounce as a collision with no external force, and to use the velocities immediately before and immediately after it.
 :::
 
-This is the reason why the laws of collisions work so well. The forces between the bodies are hundreds of times larger than gravity, friction or the push of a hand. Over the short contact time the impulse of these external forces is small, so the total momentum of the bodies is nearly the same immediately before and immediately after the collision. The external forces matter again before and after.
+This is the reason why the laws of collisions work so well. The forces between the bodies are hundreds of times larger than gravity, friction or the push of a hand. Over the short [contact time]{.idx} the impulse of these external forces is small, so the total momentum of the bodies is nearly the same immediately before and immediately after the collision. The external forces matter again before and after.
 
 ## The ballistic pendulum
 
-How fast does a bullet fly? In 1742 Benjamin Robins answered this question with a heavy wooden block that hung as a pendulum. The bullet hits the block and stays in it, and the block swings up to a height $h$ that is easy to measure. @fig:ballistic-pendulum shows the two stages.
+How fast does a bullet fly? In 1742 [Benjamin Robins]{.idx key="Robins, Benjamin"} answered this question with [a heavy wooden block that hung as a pendulum]{.idx key="ballistic pendulum"}. The bullet hits the block and stays in it, and the block swings up to a height $h$ that is easy to measure. @fig:ballistic-pendulum shows the two stages.
 
 ::: figure fig:ballistic-pendulum {fig=m1-07-ballistic-pendulum width=1}
 The ballistic pendulum. (a) A bullet of mass $m$ at the speed $v$ hits a block of mass $M$ at rest, which hangs on two strings. (b) Immediately after the collision, before the block has moved, the block and the bullet move together at the speed $V$. (c) The block swings up until it stops at the height $h$. Momentum stays the same in the collision, from (a) to (b). Mechanical energy stays the same in the swing, from (b) to (c).
@@ -91,11 +91,11 @@ $$ \Delta K = \tfrac12 m (v_\mathrm{f}^2 - v_\mathrm{i}^2) = \qty{1.306e11}{J} .
 *Check.* The energy comes from Jupiter. The momentum of the probe changes by $m\,\Delta\mathbf{u}$, of size $m u\sqrt{2}$, and Jupiter, of mass $M = \qty{1.898e27}{kg}$, takes the opposite change. Its speed changes by $\Delta V = \sqrt{2}\,m u/M = \qty{7.5e-21}{m/s}$. This is far too small to measure, but the energy of Jupiter changes by $M\,\mathbf{U} \cdot \Delta\mathbf{V}$. The angle between $\mathbf{U}$ and $\Delta\mathbf{V}$ is $135^\circ$, so this change is $\qty{-1.306e11}{J}$, the energy that the probe gains. To turn by $90^\circ$ at this speed, the probe passes at about 7.3 times the radius of Jupiter from its centre, on a hyperbola (Chapter 12, @sec:conic-kinds).
 :::
 
-A probe can also lose speed in a gravity assist, if it passes behind the planet in the other sense. Probes to Mercury do this to fall closer to the Sun. The two Voyager probes, launched in 1977, used Jupiter and Saturn to reach the outer planets much sooner than their rockets could have taken them without help.
+A probe can also lose speed in a gravity assist, if it passes behind the planet in the other sense. Probes to Mercury do this to fall closer to the Sun. The two [Voyager probes]{.idx key="Voyager"}, launched in 1977, used Jupiter and Saturn to reach the outer planets much sooner than their rockets could have taken them without help.
 
 ## A spacecraft hits an asteroid
 
-On 26 September 2022 at 23:14 UTC, the spacecraft of the Double Asteroid Redirection Test (DART) of NASA hit Dimorphos, a small asteroid that orbits a larger asteroid, Didymos [@cheng2023]. This was the first test of a way to push an asteroid off a path toward the Earth. DART had a mass of $\qty{579.4}{kg}$ and hit at $\qty{6.14}{km/s}$ relative to Dimorphos. Dimorphos is about \qty{177}{m} long, and its mass is nearly eight million times that of DART. @fig:dart-geometry shows the geometry.
+On 26 September 2022 at 23:14 UTC, the spacecraft of the [Double Asteroid Redirection Test (DART)]{.idx key="DART (Double Asteroid Redirection Test)"} of NASA hit [Dimorphos]{.idx}, a small asteroid that orbits a larger asteroid, [Didymos]{.idx} [@cheng2023]. This was the first test of a way to push an asteroid off a path toward the Earth. DART had a mass of $\qty{579.4}{kg}$ and hit at $\qty{6.14}{km/s}$ relative to Dimorphos. Dimorphos is about \qty{177}{m} long, and its mass is nearly eight million times that of DART. @fig:dart-geometry shows the geometry.
 
 ::: figure fig:dart-geometry {fig=m1-07-dart-geometry width=1}
 The DART impact, not to scale. Dimorphos orbits Didymos at a distance of \qty{1.206}{km}, once in 11.92 hours. DART hit Dimorphos nearly head on against its orbital motion, at $14^\circ$ to the direction of the orbit. Debris, the ejecta, flew out from the crater, back along the path of DART. The push of the impact and of the ejecta slowed Dimorphos on its orbit.
@@ -104,10 +104,10 @@ The DART impact, not to scale. Dimorphos orbits Didymos at a distance of \qty{1.
 If DART had only stuck in Dimorphos, the collision would have been perfectly inelastic, and @eq:sticky would give the change of velocity of Dimorphos. But the impact threw out a large cloud of rock and dust back toward the side from which DART came. By the third law the ejecta pushed Dimorphos the other way, in the direction in which DART moved. So Dimorphos got more momentum than DART brought.
 
 ::: definition def:momentum-enhancement (Momentum enhancement factor)
-In a kinetic impact on an asteroid, the **momentum enhancement factor** $\beta$ is the momentum that the asteroid gains divided by the momentum of the impactor. With no ejecta, $\beta = 1$.
+In a [kinetic impact]{.idx} on an asteroid, the **momentum enhancement factor** $\beta$ is the momentum that the asteroid gains divided by the momentum of the impactor. With no ejecta, $\beta = 1$.
 :::
 
-In the simplest model the ejecta fly straight back along the path of the impactor. Along the direction of the orbit,
+In the simplest model the [ejecta]{.idx} fly straight back along the path of the impactor. Along the direction of the orbit,
 $$ M\,\Delta v_T = \beta\, m\, U_T , $$ {#eq:momentum-enhancement}
 where $M$ is the mass of the asteroid and $m$ is the mass of the impactor. $U_T$ is the component of the velocity of the impactor along the orbit, and $\Delta v_T$ is the change of the orbital speed of the asteroid.
 
@@ -124,7 +124,7 @@ $$ \beta = \frac{M\,\Delta v_T}{m U_T} = 3.51 . $$
 *Check.* The full analysis of @cheng2023 takes the measured direction of the ejecta and the shapes of both asteroids into account. Its value of $\beta$ for the same density is 3.61, with an uncertainty of about 0.2. The simple model is close. The ejecta carried about two and a half times as much momentum as DART itself. The density of Dimorphos is not known well, and $\beta$ grows with it: @lab:dart and @exr:dart-density explore this.
 :::
 
-A $\beta$ much larger than 1 is good news for the defence of the Earth: a spacecraft can push a loose, rubble-like asteroid much harder than its own momentum suggests. The change of \qty{2.7}{mm/s} looks tiny, but it changed the orbit of Dimorphos around Didymos by more than half an hour, and telescopes on the Earth measured the change [@thomas2023]. @lab:dart uses this measurement.
+A $\beta$ much larger than 1 is good news for the [defence of the Earth]{.idx key="planetary defence"}: a spacecraft can push a loose, rubble-like asteroid much harder than its own momentum suggests. The change of \qty{2.7}{mm/s} looks tiny, but it changed the orbit of Dimorphos around Didymos by more than half an hour, and telescopes on the Earth measured the change [@thomas2023]. @lab:dart uses this measurement.
 
 ::: check chk:real-collisions
 1. A ball of $\qty{0.16}{kg}$ hits a bat at $\qty{40}{m/s}$ and leaves at $\qty{50}{m/s}$ the other way. The contact lasts $\qty{1.0}{ms}$. Find the mean force.

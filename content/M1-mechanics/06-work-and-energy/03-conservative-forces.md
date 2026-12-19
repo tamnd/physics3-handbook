@@ -40,7 +40,7 @@ So $W_1 = 0$ and $W_2 = 2\pi\,\mathrm{J} = \qty{6.28}{J}$.
 When a force is conservative, its work from a fixed point O to any point P depends only on P. So it is a function of the position, and we can give it a name.
 
 ::: definition def:potential-energy (Potential energy)
-Choose a reference point O. The **potential energy** of a conservative force $\mathbf{F}$ at the point P is minus the work of the force from O to P:
+Choose a [reference point]{.idx sub="of potential energy"} O. The **potential energy** of a conservative force $\mathbf{F}$ at the point P is minus the work of the force from O to P:
 $$ U(\mathbf{r}_P) = -\int_{O}^{P} \mathbf{F}\cdot\mathrm{d}\mathbf{r} . $$ {#eq:potential-energy}
 Then the work of the force from A to B on any path is minus the change of $U$:
 $$ W_{A\to B} = -\left[U(\mathbf{r}_B) - U(\mathbf{r}_A)\right] = -\Delta U . $$ {#eq:work-minus-delta-u}
@@ -92,7 +92,7 @@ The force is minus the slope of the potential energy curve, as @fig:u-from-f sho
 (a) A potential energy curve $U(x)$ with its tangent at three points. (b) The force $F_x = -\mathrm{d}U/\mathrm{d}x$. Where $U$ rises, $F_x$ is negative; where $U$ has a minimum or a maximum, $F_x$ is zero.
 :::
 
-In three dimensions, the same argument along each axis gives three equations, $F_x = -\partial U/\partial x$, $F_y = -\partial U/\partial y$, $F_z = -\partial U/\partial z$. Together they say that the force is minus the gradient of $U$:
+In three dimensions, the same argument along each axis gives three equations, $F_x = -\partial U/\partial x$, $F_y = -\partial U/\partial y$, $F_z = -\partial U/\partial z$. Together they say that the force is minus the [gradient]{.idx} of $U$:
 $$ \mathbf{F} = -\nabla U . $$ {#eq:force-gradient}
 The gradient points in the direction in which $U$ grows fastest. The force points the other way, down the steepest slope of the energy hill.
 
@@ -100,13 +100,13 @@ Now we can finish @ex:loop-test. The force $\mathbf{F}_1 = c\,(y, x)$ is $-\nabl
 
 ## A test without loops: the curl
 
-You cannot check every loop one by one. There is a local test. Take a small square loop of sides $\mathrm{d}x$ and $\mathrm{d}y$ in the plane. Go around it against the clock and add the work on the four sides. The bottom side gives $F_x(x, y)\,\mathrm{d}x$, and the top side, taken backwards, gives $-F_x(x, y + \mathrm{d}y)\,\mathrm{d}x$. Together they give $-(\partial F_x/\partial y)\,\mathrm{d}y\,\mathrm{d}x$. In the same way the right and the left sides give $(\partial F_y/\partial x)\,\mathrm{d}x\,\mathrm{d}y$. So the work of $\mathbf{F}$ around the square is $\left(\partial F_y/\partial x - \partial F_x/\partial y\right)\mathrm{d}x\,\mathrm{d}y$. This combination is the $z$ part of the curl of $\mathbf{F}$, written $\nabla\times\mathbf{F}$. For $\mathbf{F}_1$ it is $c - c = 0$. For $\mathbf{F}_2$ it is $c - (-c) = 2c$. Multiply $2c$ by the area $\pi R^2$ of the circle, and you get the $2\pi\,\mathrm{J}$ of @ex:loop-test. The theorem behind this is in math3:N2, Chapter 15: on a region with no holes, a force with zero curl everywhere has a potential, and so it is conservative. @fig:field-arrows-curl shows the two fields. @exr:curl-free-potential asks you to prove it in the plane.
+You cannot check every loop one by one. There is a local test. Take a small square loop of sides $\mathrm{d}x$ and $\mathrm{d}y$ in the plane. Go around it against the clock and add the work on the four sides. The bottom side gives $F_x(x, y)\,\mathrm{d}x$, and the top side, taken backwards, gives $-F_x(x, y + \mathrm{d}y)\,\mathrm{d}x$. Together they give $-(\partial F_x/\partial y)\,\mathrm{d}y\,\mathrm{d}x$. In the same way the right and the left sides give $(\partial F_y/\partial x)\,\mathrm{d}x\,\mathrm{d}y$. So the work of $\mathbf{F}$ around the square is $\left(\partial F_y/\partial x - \partial F_x/\partial y\right)\mathrm{d}x\,\mathrm{d}y$. This combination is the $z$ part of the [curl]{.idx} of $\mathbf{F}$, written $\nabla\times\mathbf{F}$. For $\mathbf{F}_1$ it is $c - c = 0$. For $\mathbf{F}_2$ it is $c - (-c) = 2c$. Multiply $2c$ by the area $\pi R^2$ of the circle, and you get the $2\pi\,\mathrm{J}$ of @ex:loop-test. The theorem behind this is in math3:N2, Chapter 15: on a region with no holes, a force with zero curl everywhere has a potential, and so it is conservative. @fig:field-arrows-curl shows the two fields. @exr:curl-free-potential asks you to prove it in the plane.
 
 ::: figure fig:field-arrows-curl {fig=m1-06-field-arrows-curl width=1}
 Two force fields in the plane. (a) $\mathbf{F}_1 = c\,(y, x)$ has zero curl and is conservative; the thin curves are lines of constant $U = -cxy$, and the arrows cross them at right angles. (b) $\mathbf{F}_2 = c\,(-y, x)$ turns around the origin. Its curl is $2c$ everywhere, and its work around the circle is not zero.
 :::
 
-The potential energy belongs to a pair of bodies, not to one. The energy $mgy$ is the energy of the ball and the Earth together, held by the force between them. We say "the potential energy of the ball" for short. @sec:energy-of-systems returns to this.
+The potential energy belongs to a [pair of bodies]{.idx key="potential energy!of a pair of bodies"}, not to one. The energy $mgy$ is the energy of the ball and the Earth together, held by the force between them. We say "the potential energy of the ball" for short. @sec:energy-of-systems returns to this.
 
 ::: check chk:conservative
 1. A force does $-\qty{3}{J}$ of work from A to B along one path and $-\qty{5}{J}$ along another. Is it conservative?

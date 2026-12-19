@@ -2,7 +2,7 @@
 title: Satellites of the Earth
 ---
 
-Thousands of working satellites go around the Earth. Each one follows the laws of this chapter, with the Earth at the focus and $GM_\oplus = \const{GM_E}$ [@prsa2016]. This section looks at three kinds of orbit: the low orbit of the International Space Station, the geostationary orbit of the weather and television satellites, and the orbits of the navigation satellites. It ends with the six numbers that fix an orbit, and with a first case where Newton's mechanics is not enough.
+Thousands of working satellites go around the Earth. Each one follows the laws of this chapter, with the Earth at the focus and $GM_\oplus = \const{GM_E}$ [@prsa2016]. This section looks at three kinds of orbit: the low orbit of the [International Space Station]{.idx}, the geostationary orbit of the weather and television satellites, and the orbits of the navigation satellites. It ends with the six numbers that fix an orbit, and with a first case where Newton's mechanics is not enough.
 
 ## The International Space Station {#sec:iss}
 
@@ -35,9 +35,9 @@ The plane must be the equator, because the plane of every orbit passes through t
 How many numbers fix an orbit? The motion follows from the position and the velocity at one instant, which are six numbers. So an orbit needs six numbers, and an instant at which they hold, the epoch. The six numbers that astronomers use are the **orbital elements**. Each says something that you can see.
 
 - The semi-major axis $a$ and the eccentricity $e$ give the size and the shape. By @eq:orbit-energy-axis and @eq:eccentricity-energy they come from the energy and the size of the angular momentum.
-- The inclination $i$ and the longitude of the ascending node $\Omega$ give the plane. The inclination is the angle between the plane of the orbit and a reference plane: the equator for a satellite, the plane of the Earth's orbit for a planet. The ascending node is where the orbit crosses that plane going north. Both come from the direction of $\mathbf{L}$.
-- The argument of the periapsis $\omega$ gives the direction of the periapsis in the plane of the orbit, measured from the ascending node. It comes from the direction of the eccentricity vector of @eq:eccentricity-vector.
-- The mean anomaly at the epoch gives where the body is on its orbit at that instant, as a fraction of a period after the periapsis.
+- The [inclination]{.idx} $i$ and the [longitude of the ascending node]{.idx} $\Omega$ give the plane. The inclination is the angle between the plane of the orbit and a reference plane: the equator for a satellite, the plane of the Earth's orbit for a planet. The ascending node is where the orbit crosses that plane going north. Both come from the direction of $\mathbf{L}$.
+- The [argument of the periapsis]{.idx} $\omega$ gives the direction of the periapsis in the plane of the orbit, measured from the ascending node. It comes from the direction of the eccentricity vector of @eq:eccentricity-vector.
+- The [mean anomaly]{.idx} at the epoch gives where the body is on its orbit at that instant, as a fraction of a period after the periapsis.
 
 The elements of the ISS of @ex:iss-orbit are of this kind, with the mean motion in place of $a$. The United States Space Force fits such elements to the tracking data of thousands of objects and publishes them. Its fit uses a model with the flattening of the Earth and the drag of the air, so the elements are means over that model, not the exact elements of a Kepler orbit. The value of $a$ from the mean motion is good to about 10 km, the size of the swing that the flattening of the Earth gives $a$ in each orbit.
 
@@ -49,7 +49,7 @@ The ground track of the International Space Station over three turns, on a map o
 
 ## Navigation satellites and the step to relativity {#sec:gps}
 
-The satellites of the Global Positioning System go around the Earth twice in each sidereal day. With $T = 43\,082\ \mathrm{s}$, @eq:kepler-third-law gives $a = 26\,562\ \mathrm{km}$, a height of $20\,184\ \mathrm{km}$, and the speed $3.87\ \mathrm{km/s}$. Each satellite carries an atomic clock and sends the time. A receiver finds its distance from each satellite from the time the signal takes to arrive. Light goes $30\ \mathrm{cm}$ in a nanosecond, so an error of one microsecond in a clock is an error of 300 m in the position.
+The satellites of the [Global Positioning System]{.idx} go around the Earth twice in each sidereal day. With $T = 43\,082\ \mathrm{s}$, @eq:kepler-third-law gives $a = 26\,562\ \mathrm{km}$, a height of $20\,184\ \mathrm{km}$, and the speed $3.87\ \mathrm{km/s}$. Each satellite carries an atomic clock and sends the time. A receiver finds its distance from each satellite from the time the signal takes to arrive. Light goes $30\ \mathrm{cm}$ in a nanosecond, so an error of one microsecond in a clock is an error of 300 m in the position.
 
 Here Newton's mechanics is not enough. Two effects of relativity change the rate of the clocks on the satellites. Moving clocks run slow, by the fraction $v^2/(2c^2)$, which is about $7\ \mathrm{\mu s}$ a day at $3.87\ \mathrm{km/s}$. Clocks higher in the gravity of the Earth run fast, by the fraction $GM_\oplus(1/R_\oplus - 1/a)/c^2$, about $46\ \mathrm{\mu s}$ a day. The net effect is that a clock on a satellite gains about $38\ \mathrm{\mu s}$ a day on a clock on the ground. Without this correction, the error in the position would grow by about 11 km a day. The clocks are set to run slow by this amount before launch [@ashby2003]. Volume R1 derives both effects. The orbit itself, with its period and its height, is pure Newton.
 

@@ -30,7 +30,7 @@ The skater of @ex:skater-energy, with $L = \qty{33.0}{kg m^2/s}$ fixed. (a) Her 
 
 ## Collisions with a pivot
 
-A bullet of $\qty{10}{g}$ flies at $\qty{400}{m/s}$ into a door, at right angles to it, and stays in the wood. The door turns on its hinges. How fast does it turn? @fig:bullet-rod shows the door from above.
+[A bullet]{.idx key="collision!with a pivot"} of $\qty{10}{g}$ flies at $\qty{400}{m/s}$ into a door, at right angles to it, and stays in the wood. The door turns on its hinges. How fast does it turn? @fig:bullet-rod shows the door from above.
 
 ::: figure fig:bullet-rod {fig=m1-09-bullet-rod width=1}
 A door seen from above, with the hinge at $O$. (a) A bullet of mass $m$ hits the door at the distance $d$ from the hinge. (b) After the hit the door and the bullet turn together at $\omega$. During the short hit the hinge pushes on the door with a large force $\mathbf{F}_{\text{h}}$. That force goes through $O$, so it gives no torque about $O$, and the angular momentum about $O$ is the same before and after.
@@ -54,7 +54,7 @@ The hit is a fully inelastic collision of the kind of Chapter 5, with the hinge 
 
 ## Two bodies that push on each other
 
-A heavy turntable can turn on a vertical axis with little friction. A person stands on its edge, and at first both are at rest. The person starts to walk along the edge. The turntable turns the other way, as @fig:turntable-walker shows. The person and the table push on each other through the friction of the shoes, and these forces are internal. The axle gives no torque about the axis. So the total $L_z$ stays at zero: the angular momentum of the walker in one sense is equal and opposite to that of the table.
+A heavy [turntable]{.idx} can turn on a vertical axis with little friction. A person stands on its edge, and at first both are at rest. The person starts to walk along the edge. The turntable turns the other way, as @fig:turntable-walker shows. The person and the table push on each other through the friction of the shoes, and these forces are internal. The axle gives no torque about the axis. So the total $L_z$ stays at zero: the angular momentum of the walker in one sense is equal and opposite to that of the table.
 
 ::: figure fig:turntable-walker {fig=m1-09-turntable-walker width=1}
 A person walks counterclockwise along the edge of a turntable that is at first at rest. (a) The turntable turns clockwise, so the total angular momentum stays zero. (b) The angle turned by the walker and by the table against time, relative to the ground: their angular momenta are equal and opposite at every instant. After one lap relative to the table, the walker has gone only two thirds of a lap relative to the ground.

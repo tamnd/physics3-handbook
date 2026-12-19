@@ -1,7 +1,7 @@
 ---
 title: Mômen động lượng của một hạt
 source: content/M1-mechanics/09-angular-momentum/01-angular-momentum-of-a-particle.md
-source_hash: "ef6eafb5"
+source_hash: "8a5eafab"
 translator: agent:m1ch09
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ Như vậy, một vật không cần quay mới có mômen động lượng. Nó
 
 Các tam giác trên @fig:l-straight-line chứa một quy luật đúng với mọi chuyển động. Trong một khoảng thời gian ngắn $\mathrm{d}t$, hạt dời đi $\mathbf{v}\,\mathrm{d}t$. Đoạn thẳng từ $O$ quét nên một tam giác mảnh có hai cạnh $\mathbf{r}$ và $\mathbf{v}\,\mathrm{d}t$. Diện tích của nó bằng một nửa diện tích hình bình hành dựng trên hai cạnh đó, $\mathrm{d}A = \tfrac12\lvert\mathbf{r}\times\mathbf{v}\rvert\,\mathrm{d}t$. Theo @eq:angular-momentum,
 $$ \frac{\mathrm{d}A}{\mathrm{d}t} = \frac{L}{2m} . $$ {#eq:area-rate}
-Tốc độ quét diện tích của đoạn thẳng từ $O$ bằng mômen động lượng đối với $O$ chia cho $2m$. @fig:area-swept vẽ tam giác mảnh đó trên một đường cong. Khi $L$ không đổi, đoạn thẳng quét được những diện tích bằng nhau trong những khoảng thời gian bằng nhau. Kepler đã tìm ra quy luật này cho các hành tinh, như Chương 12 trình bày ([[law-of-areas>|định luật diện tích]]).
+Tốc độ quét diện tích của đoạn thẳng từ $O$ bằng mômen động lượng đối với $O$ chia cho $2m$. @fig:area-swept vẽ tam giác mảnh đó trên một đường cong. Khi $L$ không đổi, đoạn thẳng [quét được những diện tích bằng nhau trong những khoảng thời gian bằng nhau]{.idx key="định luật diện tích!từ mômen động lượng"}. Kepler đã tìm ra quy luật này cho các hành tinh, như Chương 12 trình bày ([[law-of-areas>|định luật diện tích]]).
 
 ::: figure fig:area-swept {fig=m1-09-area-swept width=0.8}
 Một hạt trên đường cong dời đi $\mathbf{v}\,\mathrm{d}t$ trong khoảng thời gian ngắn $\mathrm{d}t$. Đoạn thẳng từ $O$ quét nên tam giác mảnh được tô đậm, có hai cạnh $\mathbf{r}$ và $\mathbf{v}\,\mathrm{d}t$. Diện tích của nó là $\tfrac12\lvert\mathbf{r}\times\mathbf{v}\rvert\,\mathrm{d}t = (L/2m)\,\mathrm{d}t$.
@@ -85,14 +85,14 @@ Có hai điều kiện của phép chứng minh cần lưu ý. Điểm $O$ đứ
 
 ## Lực xuyên tâm
 
-Một lực luôn hướng dọc theo đường thẳng từ hạt đến $O$ thì không có cánh tay đòn đối với $O$. Mômen của nó đối với $O$ bằng không, vì $\mathbf{r}\times\mathbf{F} = \mathbf{0}$ khi $\mathbf{F}$ song song với $\mathbf{r}$. Vậy mômen động lượng đối với $O$ giữ nguyên. Lực hút của Mặt Trời lên một hành tinh và lực kéo của sợi dây lên một quả bóng quay quanh một cái đinh cố định là những lực như vậy. Chương 12 gọi chúng là lực xuyên tâm và rút ra kết quả này cho chúng ở @der:angular-momentum-conservation. Vì $\mathbf{L}$ cố định và $\mathbf{r}$ luôn vuông góc với $\mathbf{L}$, quỹ đạo nằm trong một mặt phẳng. Vì $L$ không đổi, đoạn thẳng từ Mặt Trời quét được những diện tích bằng nhau trong những khoảng thời gian bằng nhau, theo @eq:area-rate. @fig:kepler-areas-teaser cho thấy các diện tích bằng nhau trên quỹ đạo của một sao chổi.
+Một lực luôn hướng dọc theo đường thẳng từ hạt đến $O$ thì không có cánh tay đòn đối với $O$. Mômen của nó đối với $O$ bằng không, vì $\mathbf{r}\times\mathbf{F} = \mathbf{0}$ khi $\mathbf{F}$ song song với $\mathbf{r}$. Vậy mômen động lượng đối với $O$ giữ nguyên. Lực hút của Mặt Trời lên một hành tinh và lực kéo của sợi dây lên một quả bóng quay quanh một cái đinh cố định là những lực như vậy. Chương 12 gọi chúng là [lực xuyên tâm]{.idx key="lực xuyên tâm!và mômen động lượng"} và rút ra kết quả này cho chúng ở @der:angular-momentum-conservation. Vì $\mathbf{L}$ cố định và $\mathbf{r}$ luôn vuông góc với $\mathbf{L}$, quỹ đạo nằm trong một mặt phẳng. Vì $L$ không đổi, đoạn thẳng từ Mặt Trời quét được những diện tích bằng nhau trong những khoảng thời gian bằng nhau, theo @eq:area-rate. @fig:kepler-areas-teaser cho thấy các diện tích bằng nhau trên quỹ đạo của một sao chổi.
 
 ::: figure fig:kepler-areas-teaser {fig=m1-09-kepler-areas-teaser width=1}
 Quỹ đạo của sao chổi Halley, vẽ theo đúng tỉ lệ từ các tham số quỹ đạo, với các vị trí của nó sau mười hai khoảng thời gian bằng nhau. Mỗi hình quạt tô đậm được quét trong cùng một khoảng thời gian, và các hình quạt có diện tích bằng nhau: dài và mảnh khi xa Mặt Trời, ngắn và rộng khi gần Mặt Trời. Ở điểm gần nhất, sao chổi chuyển động nhanh gấp khoảng 61 lần so với ở điểm xa nhất. Chương 12 rút ra hình dạng của quỹ đạo.
 :::
 
 ::: example ex:halley-speeds (Điểm nhanh nhất và điểm chậm nhất của một sao chổi)
-Sao chổi Halley đến cách Mặt Trời $r_\mathrm{p} = \qty{0.575}{au}$ ở điểm gần nhất và ra xa đến $r_\mathrm{a} = \qty{35.3}{au}$ ở điểm xa nhất [@sbdb2026]. Ở điểm gần nhất, nó chuyển động nhanh gấp bao nhiêu lần so với ở điểm xa nhất?
+[Sao chổi Halley]{.idx key="sao chổi!Halley"} đến cách Mặt Trời $r_\mathrm{p} = \qty{0.575}{au}$ ở điểm gần nhất và ra xa đến $r_\mathrm{a} = \qty{35.3}{au}$ ở điểm xa nhất [@sbdb2026]. Ở điểm gần nhất, nó chuyển động nhanh gấp bao nhiêu lần so với ở điểm xa nhất?
 
 *Ước lượng.* Sao chổi đến gần Mặt Trời hơn khoảng 60 lần, nên nó chuyển động nhanh hơn khoảng 60 lần.
 

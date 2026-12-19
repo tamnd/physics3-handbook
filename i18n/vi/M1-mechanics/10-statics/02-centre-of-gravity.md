@@ -1,7 +1,7 @@
 ---
 title: Trọng tâm
 source: content/M1-mechanics/10-statics/02-centre-of-gravity.md
-source_hash: "398c333a"
+source_hash: "6c42ddc4"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Mọi vật trong cuốn sách này, trừ ở phần cuối của mục này, �
 
 Treo một vật phẳng, chẳng hạn một mảnh bìa cứng, vào một cái đinh ghim xuyên qua một điểm $A$ gần mép của nó, sao cho vật có thể quay tự do. Vật đung đưa, rồi dừng lại. Khi đứng yên, tổng mômen lực đối với đinh ghim bằng không. Có hai lực tác dụng: lực của đinh ghim, không có mômen đối với đinh ghim, và trọng lượng đặt tại trọng tâm. Vậy trọng lượng cũng phải không có mômen, và giá của nó phải đi qua đinh ghim. Trọng tâm nằm trên đường thẳng đứng đi qua $A$.
 
-Treo một dây dọi, tức một sợi chỉ buộc một vật nặng nhỏ, vào cùng đinh ghim đó, và vẽ đường của nó lên tấm bìa. Sau đó treo tấm bìa tại một điểm thứ hai $B$, và vẽ đường thứ hai. Trọng tâm nằm trên cả hai đường, nên nó là giao điểm của chúng, như @fig:plumb-line-cg cho thấy. Lần treo thứ ba cho một đường thứ ba đi qua cùng điểm đó, và đó là một phép kiểm tra.
+Treo một [dây dọi]{.idx}, tức một sợi chỉ buộc một vật nặng nhỏ, vào cùng đinh ghim đó, và vẽ đường của nó lên tấm bìa. Sau đó treo tấm bìa tại một điểm thứ hai $B$, và vẽ đường thứ hai. Trọng tâm nằm trên cả hai đường, nên nó là giao điểm của chúng, như @fig:plumb-line-cg cho thấy. Lần treo thứ ba cho một đường thứ ba đi qua cùng điểm đó, và đó là một phép kiểm tra.
 
 ::: figure fig:plumb-line-cg {fig=m1-10-plumb-line-cg width=1}
 Một tấm bìa có hình dạng bất kì treo vào một đinh ghim, lần đầu qua điểm $A$, sau đó qua điểm $B$. Mỗi lần, một dây dọi đánh dấu đường thẳng đứng đi qua đinh ghim. Hai đường cắt nhau tại trọng tâm G. Hình dạng và điểm G là kết quả tính toán: G là trọng tâm hình học của đa giác, và trong mỗi hình nhỏ tấm bìa được xoay cho đến khi G nằm ngay dưới đinh ghim.
@@ -78,7 +78,7 @@ Với $g(z) = g_0 R^2/(R + z)^2 \approx g_0(1 - 2z/R)$, trong đó $R$ là bán 
 Một ngọn tháp đồng chất trong trường hấp dẫn của Trái Đất, bị nghiêng, không theo tỉ lệ. Các mũi tên cho thấy trọng lượng của các lát bằng nhau, ngắn dần về phía đỉnh vì trường yếu dần. Khối tâm CM ở nửa chiều cao. Trọng tâm G, nơi toàn bộ trọng lượng tác dụng, thấp hơn một chút. Với một ngọn tháp $\qty{830}{m}$, khoảng cách này là $\qty{1.8}{cm}$; hình vẽ phóng to nó lên nhiều.
 :::
 
-Khoảng cách này nhỏ hơn bề rộng của một viên gạch, nên các kĩ sư bỏ qua nó. Nó có ý nghĩa với một vệ tinh dài trên quỹ đạo. Ở đó, sự chênh lệch nhỏ giữa trọng lượng ở hai đầu vệ tinh tạo ra một mômen lực, và mômen lực này làm vệ tinh quay cho đến khi trục dài của nó hướng về Trái Đất. Trong một trường không đều, trọng tâm còn phụ thuộc vào cách đặt vật, nên nó chỉ là một điểm hữu ích khi trường gần như đều.
+Khoảng cách này nhỏ hơn bề rộng của một viên gạch, nên các kĩ sư bỏ qua nó. Nó có ý nghĩa với một vệ tinh dài trên quỹ đạo. Ở đó, sự chênh lệch nhỏ giữa trọng lượng ở hai đầu vệ tinh tạo ra một mômen lực, và mômen lực này làm vệ tinh quay cho đến khi trục dài của nó hướng về Trái Đất. Trong một [trường không đều]{.idx key="trọng tâm!trong trường không đều"}, trọng tâm còn phụ thuộc vào cách đặt vật, nên nó chỉ là một điểm hữu ích khi trường gần như đều.
 
 ::: check chk:centre-of-gravity
 1. Trọng tâm của một chiếc vòng đồng chất ở đâu? Của một chữ L đồng chất làm từ hai thanh bằng nhau thì ở đâu?

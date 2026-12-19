@@ -2,7 +2,7 @@
 title: Systems with changing mass
 ---
 
-So far each body kept its mass. Many bodies do not. A conveyor belt picks up sand, an open cart fills with rain, and a rocket throws away most of its mass in a few minutes. The second law $\mathrm{d}\mathbf{p}/\mathrm{d}t = \mathbf{F}_\text{net}$ holds for a fixed set of particles. When particles join a body or leave it, we must choose the set with care. A body that gains or loses mass while it moves is a **system with changing mass**. This section gives one method for all of them.
+So far each body kept its mass. Many bodies do not. A [conveyor belt]{.idx} picks up sand, an open cart fills with rain, and a rocket throws away most of its mass in a few minutes. The second law $\mathrm{d}\mathbf{p}/\mathrm{d}t = \mathbf{F}_\text{net}$ holds for a fixed set of particles. When particles join a body or leave it, we must choose the set with care. A body that gains or loses mass while it moves is a **system with changing mass**. This section gives one method for all of them.
 
 ## Sand on a belt
 
@@ -12,7 +12,7 @@ Sand falls straight down from a hopper onto a belt, as in @fig:conveyor-belt. A 
 Sand falls from a hopper onto a belt that runs at the speed $v$. Each grain lands with no horizontal velocity, and the belt must bring it up to $v$. In a time $\mathrm{d}t$ a mass $\dot{m}\,\mathrm{d}t$ lands, and the horizontal momentum of the system grows by $\dot{m} v\,\mathrm{d}t$. The force of the motor $F$ supplies it.
 :::
 
-Take as the system the belt, the sand on it, and the sand that lands on it in the next short time $\mathrm{d}t$. This is a fixed set of particles, so @eq:system-momentum holds for it. Let sand land at the rate $\dot{m}$, in kilograms each second. In the time $\mathrm{d}t$ a mass $\dot{m}\,\mathrm{d}t$ goes from zero horizontal velocity to $v$. The rest of the system keeps its velocity. So the horizontal momentum of the system grows by $\dot{m} v\,\mathrm{d}t$. The only horizontal external force is the push $F$ of the motor through the rollers, so $F\,\mathrm{d}t = \dot{m} v\,\mathrm{d}t$, and
+Take as the system the belt, the sand on it, and the sand that lands on it in the next short time $\mathrm{d}t$. This is a [fixed set of particles]{.idx}, so @eq:system-momentum holds for it. Let sand land at the rate $\dot{m}$, in kilograms each second. In the time $\mathrm{d}t$ a mass $\dot{m}\,\mathrm{d}t$ goes from zero horizontal velocity to $v$. The rest of the system keeps its velocity. So the horizontal momentum of the system grows by $\dot{m} v\,\mathrm{d}t$. The only horizontal external force is the push $F$ of the motor through the rollers, so $F\,\mathrm{d}t = \dot{m} v\,\mathrm{d}t$, and
 $$ F = \dot{m} v. $$ {#eq:belt-force}
 
 ::: example ex:conveyor-belt (The force on a conveyor belt)

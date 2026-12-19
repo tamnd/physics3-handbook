@@ -22,7 +22,7 @@ Read the three parts one by one.
 
 - A body that moves over the ground, with $v'_z = 0$, feels the horizontal acceleration $2\Omega\sin\lambda$ times its speed, at right angles to its velocity. In the northern half of the Earth, where $\sin\lambda > 0$, it points to the right of the motion. In the southern half it points to the left. At the equator it is zero.
 - A body that falls, with $v'_z < 0$, feels an acceleration to the east, of the size $2\Omega\cos\lambda\,|v'_z|$. A body that rises is pushed to the west.
-- A body that moves to the east is pushed up, and a body that moves to the west is pushed down. A ship that sails east weighs a little less than a ship that sails west. Eötvös explained this effect in measurements of gravity at sea, early in the twentieth century.
+- A body that moves to the east is pushed up, and a body that moves to the west is pushed down. A ship that sails east weighs a little less than a ship that sails west. [Eötvös]{.idx key="Eötvös effect"} explained this effect in measurements of gravity at sea, early in the twentieth century.
 
 The vertical part only changes the weight a little. The horizontal parts change the paths.
 
@@ -66,11 +66,11 @@ The check of the example gives the direction but not the exact number. In the fr
 A stone falls from a tower on the equator. (a) In the frame of the ground, the Coriolis force pushes it to the east, and it lands to the east of the foot of the plumb line. (b) In the frame of the stars, seen from above the North Pole, the tower turns with the Earth. The stone keeps its angular momentum, turns faster than the tower as it falls, and gets ahead. Not to scale: the deflection is 2.2 cm for a tower of 100 m.
 :::
 
-Ferdinand Reich measured the effect in 1831. He dropped balls 158.5 m down a mine shaft in Freiberg, in Saxony, at the latitude $50.9^\circ$. @eq:eastward-deflection gives 27.6 mm there. The single drops scattered by centimetres, because of the air in the shaft, so he took the mean of many drops. The mean was about 28 mm to the east. A second, much smaller effect moves the stone a little to the south in the northern half of the Earth. It is of the order of $\Omega^2$, and we neglect it.
+[Ferdinand Reich]{.idx key="Reich, Ferdinand"} measured the effect in 1831. He dropped balls 158.5 m down a mine shaft in Freiberg, in Saxony, at the latitude $50.9^\circ$. @eq:eastward-deflection gives 27.6 mm there. The single drops scattered by centimetres, because of the air in the shaft, so he took the mean of many drops. The mean was about 28 mm to the east. A second, much smaller effect moves the stone a little to the south in the northern half of the Earth. It is of the order of $\Omega^2$, and we neglect it.
 
 ## Winds around a low {#sec:winds}
 
-Air flows from high pressure toward low pressure. In the northern half of the Earth the Coriolis force turns it to the right. So the air does not flow straight into a low. It turns to the right of its path and goes around the low anticlockwise, seen from above, as in @fig:coriolis-winds. In the southern half the air goes around a low clockwise. That is the turn of each storm on a weather map.
+Air flows from high pressure toward [low pressure]{.idx key="wind!around a low"}. In the northern half of the Earth the Coriolis force turns it to the right. So the air does not flow straight into a low. It turns to the right of its path and goes around the low anticlockwise, seen from above, as in @fig:coriolis-winds. In the southern half the air goes around a low clockwise. That is the turn of each storm on a weather map.
 
 ::: figure fig:coriolis-winds {fig=m1-13-coriolis-winds width=1.0}
 Air flows toward a low in the northern half of the Earth. (a) With no rotation, the air would flow straight in, along the push of the pressure (grey arrows). (b) The Coriolis force turns each stream to the right. The air goes around the low anticlockwise and slowly spirals in. Close to the ground, friction lets it spiral in faster. The lines of constant pressure are circles.
@@ -80,11 +80,11 @@ When does the Coriolis force matter? Compare it with the acceleration that a flo
 
 $$ \frac{v^2/L}{2\Omega v\sin\lambda} = \frac{v}{2\Omega L\sin\lambda}, $$ {#eq:rossby-number}
 
-the Rossby number. For the wind around a low at $45^\circ$, with $v = \qty{10}{m/s}$ and $L = \qty{1000}{km}$, the ratio is 0.097. The Coriolis force is ten times larger than the acceleration of the turn of the flow. So the wind cannot flow into the low: it blows almost along the lines of constant pressure, with the push of the pressure toward the low balanced by the Coriolis force away from it. This balance holds for most of the winds above the ground and for the large currents of the ocean.
+the [Rossby number]{.idx}. For the wind around a low at $45^\circ$, with $v = \qty{10}{m/s}$ and $L = \qty{1000}{km}$, the ratio is 0.097. The Coriolis force is ten times larger than the acceleration of the turn of the flow. So the wind cannot flow into the low: it blows almost along the lines of constant pressure, with the push of the pressure toward the low balanced by the Coriolis force away from it. This balance holds for most of the winds above the ground and for the large currents of the ocean.
 
 ## The sink myth {#sec:sink-myth}
 
-Many people say that the water in a sink drains anticlockwise in the northern half of the Earth and clockwise in the southern half. Apply @eq:rossby-number to a sink. The water moves at about $v = \qty{0.1}{m/s}$ over the size $L = \qty{0.3}{m}$, so the ratio is about 3200 at $45^\circ$. The Coriolis acceleration is about $\qty{1e-5}{m/s^2}$. The water in a sink still moves from the filling, the basin is not round, and the plug hole is not at the centre. Each of these gives accelerations hundreds or thousands of times larger. @fig:sink-myth-numbers compares the sizes. The sense of the turn in a sink comes from the way you filled it, and it can be either one.
+Many people say that the water in a [sink]{.idx} drains anticlockwise in the northern half of the Earth and clockwise in the southern half. Apply @eq:rossby-number to a sink. The water moves at about $v = \qty{0.1}{m/s}$ over the size $L = \qty{0.3}{m}$, so the ratio is about 3200 at $45^\circ$. The Coriolis acceleration is about $\qty{1e-5}{m/s^2}$. The water in a sink still moves from the filling, the basin is not round, and the plug hole is not at the centre. Each of these gives accelerations hundreds or thousands of times larger. @fig:sink-myth-numbers compares the sizes. The sense of the turn in a sink comes from the way you filled it, and it can be either one.
 
 ::: figure fig:sink-myth-numbers {fig=m1-13-sink-myth-numbers width=1.0}
 Accelerations in a sink and in the weather, on a log scale, in m/s². For the sink, water at 0.1 m/s across 0.3 m; for the weather, wind at 10 m/s around a low 1000 km across; both at the latitude $45^\circ$. In the sink, the acceleration $v^2/L$ of the turn of the flow is 3200 times the Coriolis acceleration. In the weather, the Coriolis acceleration is ten times $v^2/L$.
@@ -94,11 +94,11 @@ The effect is real, but you must work to see it. In 1962 Ascher Shapiro at MIT f
 
 ## Long-range shells {#sec:long-range-shells}
 
-A shell from a long-range gun flies for about a minute over tens of kilometres. The Coriolis force acts on it all that time. The horizontal velocity of hundreds of metres per second gives a sideways push, by @eq:coriolis-local. The vertical velocity gives a push to the west on the way up and to the east on the way down. For a shell that flies for 60 s over 20 km, these add up to tens of metres, and @exr:cannon-ball finds 44 m. Gunners must aim for it.
+A shell from a [long-range gun]{.idx key="shell, long-range"} flies for about a minute over tens of kilometres. The Coriolis force acts on it all that time. The horizontal velocity of hundreds of metres per second gives a sideways push, by @eq:coriolis-local. The vertical velocity gives a push to the west on the way up and to the east on the way down. For a shell that flies for 60 s over 20 km, these add up to tens of metres, and @exr:cannon-ball finds 44 m. Gunners must aim for it.
 
 ## The Foucault pendulum {#sec:foucault}
 
-In 1851 Léon Foucault hung a ball of 28 kg on a wire 67 m long from the dome of the Panthéon in Paris. It swung with a period of 16.4 s, and in an hour its plane of swing turned by about $11^\circ$, clockwise seen from above. A **Foucault pendulum** is a long pendulum that can swing in any vertical plane. Its plane of swing turns slowly relative to the ground, because the ground turns.
+In 1851 Léon Foucault hung a ball of 28 kg on a wire 67 m long from the dome of the [Panthéon]{.idx} in Paris. It swung with a period of 16.4 s, and in an hour its plane of swing turned by about $11^\circ$, clockwise seen from above. A **Foucault pendulum** is a long pendulum that can swing in any vertical plane. Its plane of swing turns slowly relative to the ground, because the ground turns.
 
 Start at the North Pole. In the frame of the stars, the forces on the ball, its weight and the pull of the wire, both lie in the plane of swing. So nothing turns the plane: it stays fixed relative to the stars, and the Earth turns under it. In the frame of the ground the plane turns clockwise, once in a sidereal day, at $15.04^\circ$ an hour. At the equator the axis of the Earth is horizontal. The horizontal part of the Coriolis force in @eq:coriolis-local is zero there, and the plane does not turn. At the latitude $\lambda$, only the vertical part $\Omega\sin\lambda$ of the rotation acts on the horizontal swing. The plane turns clockwise in the north and anticlockwise in the south, at the rate
 

@@ -1,7 +1,7 @@
 ---
 title: Chuyển động tròn đều
 source: content/M1-mechanics/02-motion-in-space/05-circular-motion.md
-source_hash: "3f0f3cd2"
+source_hash: "6d042765"
 translator: agent:m1ch02
 reviewed_by: ""
 ---
@@ -10,11 +10,11 @@ Một điểm trên một bánh xe đang quay, một chiếc điện thoại tro
 
 ## Tọa độ cực trong mặt phẳng {#sec:polar-coordinates}
 
-Đặt gốc tọa độ ở tâm đường tròn và các trục $x$, $y$ trong mặt phẳng của nó. Một điểm $P$ của mặt phẳng có khoảng cách $r = \lvert\mathbf{r}\rvert$ đến gốc và góc $\theta$ tính từ trục $x$, đo ngược chiều kim đồng hồ. Đây là các tọa độ cực của nó trong mặt phẳng, và
+Đặt gốc tọa độ ở tâm đường tròn và các trục $x$, $y$ trong mặt phẳng của nó. Một điểm $P$ của mặt phẳng có khoảng cách $r = \lvert\mathbf{r}\rvert$ đến gốc và góc $\theta$ tính từ trục $x$, đo ngược chiều kim đồng hồ. Đây là các [tọa độ cực]{.idx} của nó trong mặt phẳng, và
 
 $$ x = r\cos\theta, \qquad y = r\sin\theta. $$ {#eq:polar-to-cartesian}
 
-Tại $P$, ta dùng hai vectơ đơn vị. Vectơ đơn vị xuyên tâm $\hat{\mathbf{r}}$ hướng ra xa gốc. Vectơ đơn vị góc $\hat{\boldsymbol{\theta}}$ hướng theo chiều mà $P$ di chuyển khi $\theta$ tăng và $r$ giữ nguyên. Theo các thành phần,
+Tại $P$, ta dùng hai vectơ đơn vị. [Vectơ đơn vị xuyên tâm]{.idx key="vectơ đơn vị!xuyên tâm"} $\hat{\mathbf{r}}$ hướng ra xa gốc. [Vectơ đơn vị góc]{.idx key="vectơ đơn vị!góc"} $\hat{\boldsymbol{\theta}}$ hướng theo chiều mà $P$ di chuyển khi $\theta$ tăng và $r$ giữ nguyên. Theo các thành phần,
 
 $$ \hat{\mathbf{r}} = \cos\theta\,\hat{\mathbf{x}} + \sin\theta\,\hat{\mathbf{y}}, \qquad \hat{\boldsymbol{\theta}} = -\sin\theta\,\hat{\mathbf{x}} + \cos\theta\,\hat{\mathbf{y}}. $$ {#eq:polar-unit-vectors}
 
@@ -60,7 +60,7 @@ Phần thứ nhất làm thay đổi khoảng cách đến gốc, và phần th�
 Một vật chuyển động trên một đường tròn quanh một trục, và $\theta$ là góc của nó quanh trục. **Vận tốc góc** của nó là $\omega = \dot{\theta}$, tính bằng radian trên giây. Vectơ vận tốc góc $\boldsymbol{\omega}$ có độ lớn $\lvert\dot{\theta}\rvert$ và hướng dọc theo trục. Chiều của nó theo quy tắc bàn tay phải: khi các ngón tay phải của bạn khum theo chiều chuyển động, ngón cái chỉ theo $\boldsymbol{\omega}$.
 :::
 
-Với một chuyển động ngược chiều kim đồng hồ trong mặt phẳng $xy$, $\boldsymbol{\omega} = \omega\,\hat{\mathbf{z}}$. Trong chuyển động tròn đều, $\omega$ không đổi, và $\theta = \theta_0 + \omega t$. Vật đi hết một vòng trong chu kì $T = 2\pi/\omega$. Số vòng trong mỗi giây là tần số $f = 1/T = \omega/(2\pi)$, tính bằng hertz (Hz). Trên một đường tròn bán kính $r$, khoảng cách $r$ không đổi, nên @eq:velocity-polar cho $\mathbf{v} = r\omega\,\hat{\boldsymbol{\theta}}$ và tốc độ $v = \omega r$ mà bạn đã gặp ở trường phổ thông. Dưới dạng vectơ, $\mathbf{v} = \boldsymbol{\omega} \times \mathbf{r}$, khi gốc là tâm đường tròn.
+Với một chuyển động ngược chiều kim đồng hồ trong mặt phẳng $xy$, $\boldsymbol{\omega} = \omega\,\hat{\mathbf{z}}$. Trong chuyển động tròn đều, $\omega$ không đổi, và $\theta = \theta_0 + \omega t$. Vật đi hết một vòng trong [chu kì]{.idx} $T = 2\pi/\omega$. Số vòng trong mỗi giây là [tần số]{.idx} $f = 1/T = \omega/(2\pi)$, tính bằng hertz (Hz). Trên một đường tròn bán kính $r$, khoảng cách $r$ không đổi, nên @eq:velocity-polar cho $\mathbf{v} = r\omega\,\hat{\boldsymbol{\theta}}$ và tốc độ $v = \omega r$ mà bạn đã gặp ở trường phổ thông. Dưới dạng vectơ, $\mathbf{v} = \boldsymbol{\omega} \times \mathbf{r}$, khi gốc là tâm đường tròn.
 
 ::: derivation der:centripetal-acceleration (Gia tốc của chuyển động tròn đều)
 Một vật chuyển động trên một đường tròn bán kính $r$ quanh gốc với $\omega$ không đổi. Vận tốc của nó là $\mathbf{v} = r\omega\,\hat{\boldsymbol{\theta}}$, với $r$ và $\omega$ không đổi. Theo @eq:polar-unit-derivatives, $\mathbf{a} = r\omega\,\mathrm{d}\hat{\boldsymbol{\theta}}/\mathrm{d}t = -r\omega^2\,\hat{\mathbf{r}}$. Với $\mathbf{r} = r\,\hat{\mathbf{r}}$ và $v = \omega r$, đây là
@@ -80,7 +80,7 @@ Bạn cũng có thể tìm $v^2/r$ mà không cần vectơ đơn vị. Trong m�
 
 $$ a = \lim_{\Delta t \to 0}\frac{\lvert\Delta\mathbf{v}\rvert}{\Delta t} = v\,\frac{\mathrm{d}\theta}{\mathrm{d}t} = v\omega = \frac{v^2}{r}. $$ {#eq:velocity-triangle}
 
-Khi $\Delta t \to 0$, đáy của tam giác trở nên vuông góc với vận tốc, và $\Delta\mathbf{v}$ hướng về tâm. Huygens và Newton đã tìm ra $v^2/r$ vào thế kỉ mười bảy bằng những lập luận từ hình học của đường tròn (xem phần ghi chú).
+Khi $\Delta t \to 0$, đáy của tam giác trở nên vuông góc với vận tốc, và $\Delta\mathbf{v}$ hướng về tâm. [Huygens]{.idx} và Newton đã tìm ra $v^2/r$ vào thế kỉ mười bảy bằng những lập luận từ hình học của đường tròn (xem phần ghi chú).
 
 ::: figure fig:circular-velocity-triangle {fig=m1-02-circular-velocity-triangle width=0.9}
 Bên trái: một vật trên một đường tròn ở hai thời điểm cách nhau $\Delta t$, với các vận tốc $\mathbf{v}_1$ và $\mathbf{v}_2$ có cùng độ dài. Bên phải: hai vận tốc đặt chung gốc. Góc giữa chúng là $\Delta\theta$, bằng góc ở tâm, và $\Delta\mathbf{v}$ hướng về tâm đường tròn.

@@ -51,7 +51,7 @@ $$ r \le \frac{GMm}{-E}. $$ {#eq:bound-orbit}
 A body with negative energy never goes farther from the centre than this distance.
 :::
 
-For an orbit with $L \ne 0$ the bound in @eq:bound-orbit is not reached, because the barrier term adds to the energy. It is reached when $L = 0$: a body that falls straight down from rest at $r$ has $E = -GMm/r$. @fig:radial-motion shows a bound orbit as a motion in $r$: it swings between $r_p$ and $r_a$ once in each turn around the centre, fast near $r_p$ and slowly near $r_a$.
+For an orbit with $L \ne 0$ the bound in @eq:bound-orbit is not reached, because the barrier term adds to the energy. It is reached when $L = 0$: a body that falls straight down from rest at $r$ has $E = -GMm/r$. @fig:radial-motion shows a [bound orbit]{.idx key="orbit!bound"} as a motion in $r$: it swings between $r_p$ and $r_a$ once in each turn around the centre, fast near $r_p$ and slowly near $r_a$.
 
 ::: figure fig:radial-motion {fig=m1-12-radial-motion width=0.9 alt="Two panels. Left: a graph of r against t, a wave that stays between two dashed lines r_p and r_a; its dips are sharp and its tops are broad. Right: an ellipse between two dashed circles centred on the attracting body, touching the inner circle at one point and the outer circle at the opposite point."}
 A bound orbit with $e = 0.5$. (a) The distance $r$ against the time $t$ over two periods $T$. It swings between the turning points $r_p$ and $r_a$, with sharp dips at $r_p$, where the body is fast, and broad tops at $r_a$. (b) The same orbit in the plane. It stays in the ring between the circles of radius $r_p$ and $r_a$, and touches each circle once in each turn.

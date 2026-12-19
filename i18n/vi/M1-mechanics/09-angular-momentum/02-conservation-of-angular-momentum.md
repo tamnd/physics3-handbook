@@ -1,12 +1,12 @@
 ---
 title: Bảo toàn mômen động lượng
 source: content/M1-mechanics/09-angular-momentum/02-conservation-of-angular-momentum.md
-source_hash: "9c6f6faa"
+source_hash: "e2c17b2c"
 translator: agent:m1ch09
 reviewed_by: ""
 ---
 
-Một vận động viên trượt băng quay chậm với hai tay dang ra. Cô thu tay vào, và cô quay nhanh hơn ba hay bốn lần. Không ai đẩy cô, và mặt băng gần như không tạo ra mômen lực nào. Một vận động viên nhảy cầu rời ván nhảy với một chuyển động quay chậm rồi co người lại, và chuyển động quay trở nên đủ nhanh cho hai vòng rưỡi lộn người. Mục này cho thấy một vật gồm nhiều hạt cũng tuân theo định lí mômen động lượng của Mục 9.1, chỉ với các mômen của ngoại lực. Khi không có mômen ngoại lực, mômen động lượng toàn phần giữ nguyên, và vật chỉ có thể thay đổi tốc độ quay bằng cách thay đổi hình dạng của nó.
+Một [vận động viên trượt băng]{.idx} quay chậm với hai tay dang ra. Cô thu tay vào, và cô quay nhanh hơn ba hay bốn lần. Không ai đẩy cô, và mặt băng gần như không tạo ra mômen lực nào. Một [vận động viên nhảy cầu]{.idx} rời ván nhảy với một chuyển động quay chậm rồi co người lại, và chuyển động quay trở nên đủ nhanh cho hai vòng rưỡi lộn người. Mục này cho thấy một vật gồm nhiều hạt cũng tuân theo định lí mômen động lượng của Mục 9.1, chỉ với các mômen của ngoại lực. Khi không có mômen ngoại lực, mômen động lượng toàn phần giữ nguyên, và vật chỉ có thể thay đổi tốc độ quay bằng cách thay đổi hình dạng của nó.
 
 ## Hệ nhiều hạt
 
@@ -45,7 +45,7 @@ $$ \mathbf{L} = \sum_i \mathbf{r}_i\times\mathbf{p}_i = \text{hằng số} . $$ 
 
 ## Mômen động lượng quỹ đạo và mômen động lượng riêng
 
-Một con quay vừa quay vừa trượt trên mặt bàn có hai chuyển động. Khối tâm của nó chuyển động, và con quay quay quanh khối tâm. Mômen động lượng cũng tách ra theo cùng cách đó. Viết vị trí của mỗi hạt dưới dạng $\mathbf{r}_i = \mathbf{R}_\mathrm{cm} + \mathbf{r}_i'$, trong đó $\mathbf{R}_\mathrm{cm}$ là khối tâm của @eq:centre-of-mass và $\mathbf{r}_i'$ là vị trí của hạt đối với khối tâm. Khi đó $\mathbf{v}_i = \mathbf{v}_\mathrm{cm} + \mathbf{v}_i'$. Thay các biểu thức này vào @eq:l-system:
+Một [con quay]{.idx key="con quay (đồ chơi)"} vừa quay vừa trượt trên mặt bàn có hai chuyển động. Khối tâm của nó chuyển động, và con quay quay quanh khối tâm. Mômen động lượng cũng tách ra theo cùng cách đó. Viết vị trí của mỗi hạt dưới dạng $\mathbf{r}_i = \mathbf{R}_\mathrm{cm} + \mathbf{r}_i'$, trong đó $\mathbf{R}_\mathrm{cm}$ là khối tâm của @eq:centre-of-mass và $\mathbf{r}_i'$ là vị trí của hạt đối với khối tâm. Khi đó $\mathbf{v}_i = \mathbf{v}_\mathrm{cm} + \mathbf{v}_i'$. Thay các biểu thức này vào @eq:l-system:
 $$ \mathbf{L} = \sum_i m_i(\mathbf{R}_\mathrm{cm} + \mathbf{r}_i')\times(\mathbf{v}_\mathrm{cm} + \mathbf{v}_i') . $$
 Hai trong bốn số hạng chứa $\sum_i m_i\mathbf{r}_i'$ hoặc $\sum_i m_i\mathbf{v}_i'$. Các tổng này bằng không, vì đối với chính nó, khối tâm nằm ở $\mathbf{r}' = \mathbf{0}$ và không chuyển động. Với $M = \sum_i m_i$, phần còn lại là
 $$ \mathbf{L} = \mathbf{R}_\mathrm{cm}\times M\mathbf{v}_\mathrm{cm} + \sum_i \mathbf{r}_i'\times m_i\mathbf{v}_i' . $$ {#eq:l-orbital-spin}
@@ -66,7 +66,7 @@ $$ L_z = \left(\sum_i m_i d_i^2\right)\omega = I\omega . $$ {#eq:l-i-omega}
 Kết hợp với @eq:torque-angular-momentum-system, $\tau_z^{\text{ext}} = \mathrm{d}L_z/\mathrm{d}t = I\,\mathrm{d}\omega/\mathrm{d}t$ khi $I$ không đổi. Đây là định luật của chuyển động quay ở Chương 8, giờ được suy ra từ định luật 2 Newton cho các hạt. @eq:l-i-omega chỉ cho thành phần $z$ của $\mathbf{L}$. Với một vật đối xứng quanh trục của nó, như một bánh xe hay một cái đĩa, các thành phần khác bằng không và $\mathbf{L} = I\boldsymbol{\omega}$. Mục 9.5 đưa ra một vật mà các thành phần đó khác không.
 
 ::: example ex:earth-spin-l (Mômen động lượng riêng của Trái Đất)
-Mômen quán tính của Trái Đất đối với trục của nó là $I_\mathrm{E} = \qty{8.03e37}{kg m^2}$ [@yoder1995]. Trái Đất quay một vòng trong một ngày sao, $T = \qty{86164}{s}$. Tìm mômen động lượng riêng của Trái Đất và so sánh với mômen động lượng quỹ đạo ở @ex:earth-orbital-l.
+Mômen quán tính của Trái Đất đối với trục của nó là $I_\mathrm{E} = \qty{8.03e37}{kg m^2}$ [@yoder1995]. Trái Đất quay một vòng trong một [ngày sao]{.idx}, $T = \qty{86164}{s}$. Tìm mômen động lượng riêng của Trái Đất và so sánh với mômen động lượng quỹ đạo ở @ex:earth-orbital-l.
 
 *Ước lượng.* $\omega \approx 2\pi/\qty{9e4}{s} \approx \qty{7e-5}{rad/s}$, nên $L_\mathrm{cm} \approx \qty{8e37}{kg m^2}\times\qty{7e-5}{rad/s} \approx \qty{6e33}{kg m^2/s}$.
 

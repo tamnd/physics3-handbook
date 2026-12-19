@@ -14,7 +14,7 @@ $$ \mathbf{r} = x\,\hat{\mathbf{x}} + y\,\hat{\mathbf{y}} + z\,\hat{\mathbf{z}},
 where $\hat{\mathbf{x}}$, $\hat{\mathbf{y}}$ and $\hat{\mathbf{z}}$ are the unit vectors along the axes. Its size is the distance from $O$ to $P$, $r = \lvert\mathbf{r}\rvert = \sqrt{x^2 + y^2 + z^2}$. Its SI unit is the metre.
 :::
 
-@fig:position-vector shows the parts. A unit vector has length 1 and no unit: it only gives a direction. The component $x$ carries the unit, so $x\,\hat{\mathbf{x}}$ is an arrow of length $\lvert x\rvert$ metres along the $x$ axis, forward when $x > 0$ and backward when $x < 0$. The three axes are right-handed: turn the fingers of your right hand from $x$ to $y$, and the thumb points along $z$. In this volume the axis $z$ points up when we work in space. For motion in a vertical plane we use only $x$ and $y$, and $y$ points up.
+@fig:position-vector shows the parts. A [unit vector]{.idx} has length 1 and no unit: it only gives a direction. The component $x$ carries the unit, so $x\,\hat{\mathbf{x}}$ is an arrow of length $\lvert x\rvert$ metres along the $x$ axis, forward when $x > 0$ and backward when $x < 0$. The three axes are right-handed: turn the fingers of your right hand from $x$ to $y$, and the thumb points along $z$. In this volume the axis $z$ points up when we work in space. For motion in a vertical plane we use only $x$ and $y$, and $y$ points up.
 
 ::: figure fig:position-vector {fig=m1-02-position-vector width=0.6}
 The position vector $\mathbf{r}$ of the point $P$ is the arrow from the origin $O$ to $P$. The dashed lines give its components $x$, $y$ and $z$. The short arrows at $O$ are the unit vectors, each of length 1.

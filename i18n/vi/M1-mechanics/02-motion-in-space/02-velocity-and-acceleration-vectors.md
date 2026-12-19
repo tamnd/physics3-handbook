@@ -1,7 +1,7 @@
 ---
 title: Vectơ vận tốc và vectơ gia tốc
 source: content/M1-mechanics/02-motion-in-space/02-velocity-and-acceleration-vectors.md
-source_hash: "107820dd"
+source_hash: "44bf5434"
 translator: agent:m1ch02
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Vậy $v_x = \dot{x}$, $v_y = \dot{y}$, $v_z = \dot{z}$, và theo cùng cách đ
 
 ## Vận tốc tiếp tuyến với đường đi
 
-@fig:velocity-tangent cho thấy dây cung $\Delta\mathbf{r}$ với ba giá trị của $\Delta t$. Khi $\Delta t$ nhỏ dần, điểm thứ hai trượt dọc theo đường đi về phía điểm thứ nhất, và dây cung quay dần về phía tiếp tuyến. Do đó vận tốc tiếp tuyến với đường đi, và nó hướng theo chiều chuyển động. Độ lớn của nó là tốc độ. Trong một thời gian ngắn $\mathrm{d}t$, vật đi được quãng đường $\mathrm{d}s$ dọc theo đường đi, và dây cung và cung có cùng độ dài đến bậc một, nên
+@fig:velocity-tangent cho thấy dây cung $\Delta\mathbf{r}$ với ba giá trị của $\Delta t$. Khi $\Delta t$ nhỏ dần, điểm thứ hai trượt dọc theo đường đi về phía điểm thứ nhất, và dây cung quay dần về phía [tiếp tuyến]{.idx sub="của một đường đi"}. Do đó vận tốc tiếp tuyến với đường đi, và nó hướng theo chiều chuyển động. Độ lớn của nó là tốc độ. Trong một thời gian ngắn $\mathrm{d}t$, vật đi được quãng đường $\mathrm{d}s$ dọc theo đường đi, và dây cung và cung có cùng độ dài đến bậc một, nên
 
 $$ v = \lvert\mathbf{v}\rvert = \frac{\mathrm{d}s}{\mathrm{d}t}. $$ {#eq:speed-arc}
 

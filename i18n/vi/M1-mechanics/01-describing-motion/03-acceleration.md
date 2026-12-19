@@ -1,7 +1,7 @@
 ---
 title: Gia tốc
 source: content/M1-mechanics/01-describing-motion/03-acceleration.md
-source_hash: "10e50b6e"
+source_hash: "2f9325db"
 translator: agent:m1ch01
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Với quy luật $d = \tfrac12 g t^2$, [sai phân bậc hai]{.idx} này đúng b
 
 ## Ký hiệu dấu chấm {#sec:dot-notation}
 
-Cơ học lấy đạo hàm theo thời gian thường xuyên đến mức nó có một ký hiệu ngắn cho phép tính này: một dấu chấm trên ký hiệu. Hai dấu chấm là đạo hàm bậc hai.
+Cơ học lấy đạo hàm theo thời gian thường xuyên đến mức nó có một ký hiệu ngắn cho phép tính này: một [dấu chấm trên ký hiệu]{.idx key="ký hiệu dấu chấm"}. Hai dấu chấm là đạo hàm bậc hai.
 $$ \dot x = \frac{\mathrm{d}x}{\mathrm{d}t}, \qquad \ddot x = \frac{\mathrm{d}^2 x}{\mathrm{d}t^2}, \qquad v = \dot x, \qquad a = \dot v = \ddot x. $$
 Isaac Newton đã dùng dấu chấm với cùng ý nghĩa. Dấu chấm luôn là đạo hàm theo thời gian, không bao giờ là đạo hàm theo vị trí. Từ đây, sách dùng song song cả hai cách viết.
 

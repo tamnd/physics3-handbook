@@ -70,7 +70,7 @@ The flat shape and the tilt of the plumb line are one effect. A plumb line is at
 
 ## The water in a turning bucket {#sec:bucket}
 
-Put a bucket of water on a turntable and turn it at the steady rate $\Omega$ about its axis. After a minute the water turns with the bucket, and its surface becomes a bowl. In the frame of the bucket the water is at rest. @fig:bucket-paraboloid shows the forces on a small piece of water at the surface. The piece is at the distance $\rho$ from the axis. The forces are its weight $m g$ down, the centrifugal force $m\Omega^2\rho$ out, and the push of the water around it. The push of a liquid at rest is at right angles to its surface. So the surface is at right angles to the sum of the weight and the centrifugal force, and its slope is
+Put a [bucket]{.idx key="bucket, turning"} of water on a turntable and turn it at the steady rate $\Omega$ about its axis. After a minute the water turns with the bucket, and its surface becomes a bowl. In the frame of the bucket the water is at rest. @fig:bucket-paraboloid shows the forces on a small piece of water at the surface. The piece is at the distance $\rho$ from the axis. The forces are its weight $m g$ down, the centrifugal force $m\Omega^2\rho$ out, and the push of the water around it. The push of a liquid at rest is at right angles to its surface. So the surface is at right angles to the sum of the weight and the centrifugal force, and its slope is
 
 $$ \frac{\mathrm{d}z}{\mathrm{d}\rho} = \frac{\Omega^2\rho}{g}. $$
 

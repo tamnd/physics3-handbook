@@ -2,7 +2,7 @@
 title: Conservation of angular momentum
 ---
 
-A skater turns slowly with her arms out. She pulls her arms in, and she turns three or four times faster. No one pushed her, and the ice gives almost no torque. A diver leaves the board with a slow turn and tucks, and the turn becomes fast enough for two and a half somersaults. This section shows that a body made of many particles obeys the angular momentum theorem of Section 9.1 too, with only the external torques. When there are none, the total angular momentum stays the same, and the body can change its speed of turning only by changing its shape.
+A [skater]{.idx} turns slowly with her arms out. She pulls her arms in, and she turns three or four times faster. No one pushed her, and the ice gives almost no torque. A [diver]{.idx} leaves the board with a slow turn and tucks, and the turn becomes fast enough for two and a half somersaults. This section shows that a body made of many particles obeys the angular momentum theorem of Section 9.1 too, with only the external torques. When there are none, the total angular momentum stays the same, and the body can change its speed of turning only by changing its shape.
 
 ## Many particles
 
@@ -41,7 +41,7 @@ This is the **conservation of angular momentum**. It is a law of the same kind a
 
 ## Orbital and spin angular momentum
 
-A spinning top that also slides across a table has two motions. Its centre of mass moves, and the top turns about its centre of mass. The angular momentum splits in the same way. Write the position of each particle as $\mathbf{r}_i = \mathbf{R}_\mathrm{cm} + \mathbf{r}_i'$, where $\mathbf{R}_\mathrm{cm}$ is the centre of mass of @eq:centre-of-mass and $\mathbf{r}_i'$ is the position relative to it. Then $\mathbf{v}_i = \mathbf{v}_\mathrm{cm} + \mathbf{v}_i'$. Put these in @eq:l-system:
+A [spinning top]{.idx} that also slides across a table has two motions. Its centre of mass moves, and the top turns about its centre of mass. The angular momentum splits in the same way. Write the position of each particle as $\mathbf{r}_i = \mathbf{R}_\mathrm{cm} + \mathbf{r}_i'$, where $\mathbf{R}_\mathrm{cm}$ is the centre of mass of @eq:centre-of-mass and $\mathbf{r}_i'$ is the position relative to it. Then $\mathbf{v}_i = \mathbf{v}_\mathrm{cm} + \mathbf{v}_i'$. Put these in @eq:l-system:
 $$ \mathbf{L} = \sum_i m_i(\mathbf{R}_\mathrm{cm} + \mathbf{r}_i')\times(\mathbf{v}_\mathrm{cm} + \mathbf{v}_i') . $$
 Two of the four terms contain $\sum_i m_i\mathbf{r}_i'$ or $\sum_i m_i\mathbf{v}_i'$. These sums are zero, because the centre of mass is at $\mathbf{r}' = \mathbf{0}$ relative to itself and does not move relative to itself. With $M = \sum_i m_i$, what remains is
 $$ \mathbf{L} = \mathbf{R}_\mathrm{cm}\times M\mathbf{v}_\mathrm{cm} + \sum_i \mathbf{r}_i'\times m_i\mathbf{v}_i' . $$ {#eq:l-orbital-spin}
@@ -62,7 +62,7 @@ $$ L_z = \left(\sum_i m_i d_i^2\right)\omega = I\omega . $$ {#eq:l-i-omega}
 With @eq:torque-angular-momentum-system, $\tau_z^{\text{ext}} = \mathrm{d}L_z/\mathrm{d}t = I\,\mathrm{d}\omega/\mathrm{d}t$ when $I$ is constant. This is the law of turning of Chapter 8, now derived from the second law of the particles. @eq:l-i-omega gives only the $z$ part of $\mathbf{L}$. For a body that is symmetric about its axis, such as a wheel or a disc, the other parts are zero and $\mathbf{L} = I\boldsymbol{\omega}$. Section 9.5 shows a body for which they are not zero.
 
 ::: example ex:earth-spin-l (The spin angular momentum of the Earth)
-The moment of inertia of the Earth about its axis is $I_\mathrm{E} = \qty{8.03e37}{kg m^2}$ [@yoder1995]. It turns once in a sidereal day, $T = \qty{86164}{s}$. Find its spin angular momentum and compare it with the orbital angular momentum of @ex:earth-orbital-l.
+The moment of inertia of the Earth about its axis is $I_\mathrm{E} = \qty{8.03e37}{kg m^2}$ [@yoder1995]. It turns once in a [sidereal day]{.idx}, $T = \qty{86164}{s}$. Find its spin angular momentum and compare it with the orbital angular momentum of @ex:earth-orbital-l.
 
 *Estimate.* $\omega \approx 2\pi/\qty{9e4}{s} \approx \qty{7e-5}{rad/s}$, so $L_\mathrm{cm} \approx \qty{8e37}{kg m^2}\times\qty{7e-5}{rad/s} \approx \qty{6e33}{kg m^2/s}$.
 

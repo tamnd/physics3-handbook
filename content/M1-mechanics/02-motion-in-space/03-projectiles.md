@@ -7,7 +7,7 @@ A ball that leaves a hand or a table moves on a curve and then lands. Near the g
 ## The model {#sec:projectile-model}
 
 ::: definition def:projectile-motion (Projectile motion)
-**Projectile motion** is the motion of a body whose acceleration is the constant vector $\mathbf{g}$, of size $g$ and directed down. A body in projectile motion is a projectile.
+**Projectile motion** is the motion of a body whose acceleration is the constant vector $\mathbf{g}$, of size $g$ and directed down. A body in projectile motion is a [projectile]{.idx}.
 :::
 
 A thrown ball is not exactly a projectile. The air pushes on it, the Earth turns under it, and $\mathbf{g}$ changes a little from place to place. The definition describes a model, and we must state where the model holds.
@@ -49,13 +49,13 @@ Eliminate $t$ from @eq:projectile-position. For $\cos\theta \neq 0$, $t = x/(v_0
 
 $$ y = x\tan\theta - \frac{g}{2v_0^2\cos^2\theta}\,x^2. $$ {#eq:projectile-path}
 
-This is a parabola that opens downward, with a vertical axis. @fig:projectile-parabola shows three paths at $\qty{20}{m/s}$. In the online book you can move the launch angle and read the range.
+This is a [parabola]{.idx} that opens downward, with a vertical axis. @fig:projectile-parabola shows three paths at $\qty{20}{m/s}$. In the online book you can move the launch angle and read the range.
 
 ::: figure fig:projectile-parabola {fig=m1-02-projectile-parabola interactive=projectile width=0.9}
 Paths at $\qty{20}{m/s}$ in vacuum at 30°, 45° and 60°. The path at 45° goes furthest, $\qty{40.8}{m}$. The paths at 30° and 60° land at the same point, $\qty{35.3}{m}$ away, but the path at 60° rises three times as high.
 :::
 
-The **range** of a projectile is the horizontal distance from its launch point to the point where it comes back to the level of the launch. With the height and the time of flight it follows from @eq:projectile-position.
+The **range** of a projectile is the horizontal distance from its launch point to the point where it comes back to the level of the launch. With the height and the [time of flight]{.idx} it follows from @eq:projectile-position.
 
 ::: derivation der:projectile-range (Time of flight, range and height)
 A projectile leaves level ground at the speed $v_0$ and the angle $\theta$, with $0 < \theta < \pi/2$, and lands on the same level. It lands when $y = 0$ for $t > 0$. By @eq:projectile-position, $y = t\,(v_0\sin\theta - \tfrac12 g t)$, which is zero at $t = 0$ and at the time of flight $t_\text{f} = 2v_0\sin\theta/g$. The range is $R = x(t_\text{f}) = 2v_0^2\sin\theta\cos\theta/g = v_0^2\sin 2\theta/g$. At the top $v_y = 0$, so the top is at $t_\text{f}/2$, and the greatest height is $y(t_\text{f}/2) = v_0^2\sin^2\theta/g - v_0^2\sin^2\theta/(2g)$. Together,
@@ -129,7 +129,7 @@ Fix the speed $v_0$ and change the angle. Which points can the projectile reach?
 
 $$ x^2 - 4\,\frac{gx^2}{2v_0^2}\left(y + \frac{gx^2}{2v_0^2}\right) \geq 0 \quad\Longleftrightarrow\quad y \leq \frac{v_0^2}{2g} - \frac{g}{2v_0^2}\,x^2. $$ {#eq:safety-envelope}
 
-The curve where equality holds is a parabola, the envelope of the paths, also called the parabola of safety. @fig:safety-envelope shows it for $\qty{10}{m/s}$. Each path touches it at one point, where the two roots of @eq:aim-quadratic become one. Its top is at $v_0^2/(2g) = \qty{5.10}{m}$, the height of a ball thrown straight up, and it meets the ground at $v_0^2/g = \qty{10.2}{m}$, the largest range. A spectator outside this parabola is safe from a ball thrown at $\qty{10}{m/s}$, at any angle. The same reasoning gives the zone that fragments of a firework can reach, and @exr:envelope asks you to find the focus of the parabola.
+The curve where equality holds is a parabola, the [envelope]{.idx} of the paths, also called the [parabola of safety]{.idx}. @fig:safety-envelope shows it for $\qty{10}{m/s}$. Each path touches it at one point, where the two roots of @eq:aim-quadratic become one. Its top is at $v_0^2/(2g) = \qty{5.10}{m}$, the height of a ball thrown straight up, and it meets the ground at $v_0^2/g = \qty{10.2}{m}$, the largest range. A spectator outside this parabola is safe from a ball thrown at $\qty{10}{m/s}$, at any angle. The same reasoning gives the zone that fragments of a firework can reach, and @exr:envelope asks you to find the focus of the parabola.
 
 ::: figure fig:safety-envelope {fig=m1-02-safety-envelope width=0.85}
 Paths at $\qty{10}{m/s}$ from one point, at angles from 10° to 85° in steps of 5°, with their envelope (dashed), the parabola of safety. No path crosses it.
@@ -137,7 +137,7 @@ Paths at $\qty{10}{m/s}$ from one point, at angles from 10° to 85° in steps of
 
 ## Galileo's test {#sec:galileo-folio}
 
-Galileo had no clock that could time a fall of $\qty{0.4}{s}$ to 1 percent. He found the parabola by another route. One page of his notes on motion is folio 116v of the manuscript Ms. Gal. 72 in Florence. On it he rolled a ball down an inclined plane from a measured height $h$ and let it run onto a table. He then measured the distance $d$ from the foot of the table to the point where the ball landed [@drake1973; @naylor1976]. His unit was the punto, about $\qty{0.94}{mm}$. Drake reads the height of the table as 828 punti, about $\qty{0.78}{m}$. The page has no date; Drake places it near 1608.
+[Galileo]{.idx} had no clock that could time a fall of $\qty{0.4}{s}$ to 1 percent. He found the parabola by another route. One page of his notes on motion is [folio 116v]{.idx key="Galileo!folio 116v"} of the manuscript Ms. Gal. 72 in Florence. On it he rolled a ball down an inclined plane from a measured height $h$ and let it run onto a table. He then measured the distance $d$ from the foot of the table to the point where the ball landed [@drake1973; @naylor1976]. His unit was the punto, about $\qty{0.94}{mm}$. Drake reads the height of the table as 828 punti, about $\qty{0.78}{m}$. The page has no date; Drake places it near 1608.
 
 | $h$ (punti) | 300 | 600 | 800 | 828 | 1000 |
 | --- | --- | --- | --- | --- | --- |
@@ -152,7 +152,7 @@ $$ d = A\sqrt{h}. $$ {#eq:galileo-model}
 Galileo's folio 116v redrawn from its numbers, to scale in punti. The ball leaves a table 828 punti high horizontally after it descends the height $h$, and it lands at the distance $d$ marked on the floor. Solid and dashed lines alternate from one path to the next.
 :::
 
-A test needs an uncertainty, and Galileo gave none. We estimate it from the scatter of the points. The least-squares line through the origin has $A = \sum d_i\sqrt{h_i}/\sum h_i = 47.09$ punti$^{1/2}$. The residuals $d_i - A\sqrt{h_i}$ are $-16$, $+19$, $-4$, $-15$ and $+11$ punti, and their standard deviation, with 4 degrees of freedom, is 15 punti, about 1.2 percent of $d$. Then the uncertainty of $A$ is $15/\sqrt{\sum h_i} = 0.26$ punti$^{1/2}$, so $A = 47.09(26)$ punti$^{1/2}$. @fig:galileo-fit shows the fit with error bars of 15 punti and the residuals. The residuals have no trend, so the $\sqrt{h}$ law describes the data to 1 or 2 percent.
+A test needs an uncertainty, and Galileo gave none. We estimate it from the scatter of the points. The [least-squares line]{.idx} through the origin has $A = \sum d_i\sqrt{h_i}/\sum h_i = 47.09$ punti$^{1/2}$. The residuals $d_i - A\sqrt{h_i}$ are $-16$, $+19$, $-4$, $-15$ and $+11$ punti, and their standard deviation, with 4 degrees of freedom, is 15 punti, about 1.2 percent of $d$. Then the uncertainty of $A$ is $15/\sqrt{\sum h_i} = 0.26$ punti$^{1/2}$, so $A = 47.09(26)$ punti$^{1/2}$. @fig:galileo-fit shows the fit with error bars of 15 punti and the residuals. The residuals have no trend, so the $\sqrt{h}$ law describes the data to 1 or 2 percent.
 
 ::: figure fig:galileo-fit {fig=m1-02-galileo-fit width=1}
 Galileo's distances against $\sqrt{h}$ with the fit $d = A\sqrt{h}$ (solid), and the line of a sphere that rolls without slipping, $d = 2\sqrt{5hH/7}$ (dashed). The error bars, 15 punti, are the scatter of the residuals; Galileo recorded no uncertainty. (b) The residuals.
@@ -171,7 +171,7 @@ The set-up, not to scale. The ruler slopes from the books onto the table and end
 ::: lab lab:galileo-ramp (Galileo's ramp at home) {kind=home kit=phone}
 The goal is to measure $d$ against $h$, to test $d \propto \sqrt{h}$, and to compare your $A$ with the rolling model $2\sqrt{5H/7}$.
 
-You need a ruler with a groove, or two rulers taped side by side to make a channel. You also need a few books, a marble or a steel ball, a table, a tape measure, and sheets of paper with carbon paper (or a tray of flour). A plumb line is a thread with a nut tied to it. The phone must film at 120 or 240 frames per second.
+You need a ruler with a groove, or two rulers taped side by side to make a channel. You also need a few books, a marble or a steel ball, a table, a tape measure, and sheets of paper with carbon paper (or a tray of flour). A [plumb line]{.idx} is a thread with a nut tied to it. The phone must film at 120 or 240 frames per second.
 
 ::: safety
 Marbles on a floor make people slip: count your marbles before and after, and pick each one up. Keep marbles away from small children, who can swallow them. Make sure the pile of books cannot fall off the table.

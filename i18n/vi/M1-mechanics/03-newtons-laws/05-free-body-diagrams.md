@@ -1,7 +1,7 @@
 ---
 title: Giản đồ lực và hệ vật
 source: content/M1-mechanics/03-newtons-laws/05-free-body-diagrams.md
-source_hash: "418188c1"
+source_hash: "ae8b99b6"
 translator: agent:m1ch03
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Năm bước cho một khối hộp được một sợi dây kéo trên mặt b
 :::
 
 1. **Chọn vật.** Vẽ một đường khép kín bao quanh vật trên hình phác của bạn. Mọi thứ bên trong đường đó là vật, và mọi thứ bên ngoài tác dụng lên nó.
-2. **Tìm các chỗ tiếp xúc.** Đi một vòng theo đường khép kín. Mỗi chỗ một vật khác chạm vào vật cho một lực tiếp xúc: phản lực pháp tuyến, lực ma sát, lực căng của dây, hoặc một lực đẩy. Sau đó thêm các lực tác dụng từ xa. Trong tập này, đó là trọng lượng và, hiếm khi, một lực từ hay một lực điện.
+2. **Tìm các chỗ tiếp xúc.** Đi một vòng theo đường khép kín. Mỗi chỗ một vật khác chạm vào vật cho một [lực tiếp xúc]{.idx}: phản lực pháp tuyến, lực ma sát, lực căng của dây, hoặc một lực đẩy. Sau đó thêm các lực tác dụng từ xa. Trong tập này, đó là trọng lượng và, hiếm khi, một lực từ hay một lực điện.
 3. **Vẽ các lực.** Vẽ vật thành một chấm hay một hình hộp, và vẽ mỗi lực thành một mũi tên xuất phát từ nó. Đặt cho mỗi lực một tên cho biết vật nào gây ra nó. Mỗi mũi tên phải có một vật gây ra nó. Một mũi tên không có vật nào như vậy là sai.
 4. **Chọn các trục.** Nếu bạn biết hướng của gia tốc, hãy đặt một trục theo hướng đó. Khi đó thành phần kia của gia tốc bằng không.
 5. **Viết định luật 2 cho từng thành phần.** Thêm các liên kết giữa các vật, đếm số ẩn và số phương trình, rồi giải. Kiểm tra đơn vị và các trường hợp giới hạn.
@@ -62,7 +62,7 @@ Với một sợi dây lý tưởng, tổng chiều dài không đổi. Nếu m�
 
 ## Máy Atwood
 
-Máy Atwood gồm hai vật nặng ở hai đầu một sợi dây vắt qua ròng rọc, như trên @fig:atwood-machine. George Atwood chế tạo nó vào những năm 1780 để làm chậm sự rơi tự do, sao cho một chiếc đồng hồ có thể đo được thời gian. Khi hai vật nặng gần bằng nhau, gia tốc chỉ là một phần nhỏ của $g$.
+[Máy Atwood]{.idx key="máy Atwood"} gồm hai vật nặng ở hai đầu một sợi dây vắt qua ròng rọc, như trên @fig:atwood-machine. George Atwood chế tạo nó vào những năm 1780 để làm chậm sự rơi tự do, sao cho một chiếc đồng hồ có thể đo được thời gian. Khi hai vật nặng gần bằng nhau, gia tốc chỉ là một phần nhỏ của $g$.
 
 ::: figure fig:atwood-machine {fig=m1-03-atwood-machine interactive=atwood-machine width=1 alt="Left: a pulley with a string over it and two hanging masses of 1.0 and 1.2 kilograms, with acceleration arrows. Centre: the free-body diagrams of the two masses, each with the tension up and the weight down. Right: for three pairs of masses, the tension as a mark between the two weights."}
 Máy Atwood. (a) Các vật nặng \qty{1.0}{kg} và \qty{1.2}{kg} trên một sợi dây vắt qua ròng rọc. (b) Các giản đồ lực: lực căng $F_T$ = \qty{10.70}{N} hướng lên trên mỗi vật, các trọng lượng $m_1g$ và $m_2g$ hướng xuống. (c) Với ba cặp vật nặng (\qty{1.0}{kg} đi với \qty{1.2}{kg}, \qty{2.0}{kg} và \qty{4.0}{kg}), lực căng luôn nằm giữa hai trọng lượng. Trong hình động, bạn chọn hai khối lượng.

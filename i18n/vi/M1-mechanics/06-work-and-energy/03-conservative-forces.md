@@ -1,7 +1,7 @@
 ---
 title: Lực thế và thế năng
 source: content/M1-mechanics/06-work-and-energy/03-conservative-forces.md
-source_hash: "8700b3ae"
+source_hash: "3301b4f1"
 translator: agent:m1ch06
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ Vậy $W_1 = 0$ và $W_2 = 2\pi\,\mathrm{J} = \qty{6.28}{J}$.
 Khi một lực là lực thế, công của nó từ một điểm cố định O đến một điểm P bất kì chỉ phụ thuộc vào P. Vậy công đó là một hàm của vị trí, và ta có thể đặt cho nó một cái tên.
 
 ::: definition def:potential-energy (Thế năng)
-Chọn một điểm mốc O. **Thế năng** của một lực thế $\mathbf{F}$ tại điểm P bằng số đối của công của lực đó từ O đến P:
+Chọn một [điểm mốc]{.idx sub="của thế năng"} O. **Thế năng** của một lực thế $\mathbf{F}$ tại điểm P bằng số đối của công của lực đó từ O đến P:
 $$ U(\mathbf{r}_P) = -\int_{O}^{P} \mathbf{F}\cdot\mathrm{d}\mathbf{r} . $$ {#eq:potential-energy}
 Khi đó công của lực từ A đến B trên một đường đi bất kì bằng số đối của độ biến thiên của $U$:
 $$ W_{A\to B} = -\left[U(\mathbf{r}_B) - U(\mathbf{r}_A)\right] = -\Delta U . $$ {#eq:work-minus-delta-u}
@@ -92,7 +92,7 @@ Lực bằng số đối của độ dốc của đường cong thế năng, nh�
 (a) Một đường cong thế năng $U(x)$ với tiếp tuyến tại ba điểm. (b) Lực $F_x = -\mathrm{d}U/\mathrm{d}x$. Ở nơi $U$ tăng, $F_x$ âm; ở nơi $U$ có cực tiểu hay cực đại, $F_x$ bằng không.
 :::
 
-Trong không gian ba chiều, lập luận tương tự theo từng trục cho ba phương trình, $F_x = -\partial U/\partial x$, $F_y = -\partial U/\partial y$, $F_z = -\partial U/\partial z$. Gộp lại, ba phương trình này nói rằng lực bằng số đối của gradient của $U$:
+Trong không gian ba chiều, lập luận tương tự theo từng trục cho ba phương trình, $F_x = -\partial U/\partial x$, $F_y = -\partial U/\partial y$, $F_z = -\partial U/\partial z$. Gộp lại, ba phương trình này nói rằng lực bằng số đối của [gradient]{.idx} của $U$:
 $$ \mathbf{F} = -\nabla U . $$ {#eq:force-gradient}
 Gradient hướng theo chiều mà $U$ tăng nhanh nhất. Lực hướng theo chiều ngược lại, xuống theo sườn dốc nhất của ngọn đồi năng lượng.
 
@@ -100,13 +100,13 @@ Bây giờ ta có thể hoàn tất @ex:loop-test. Lực $\mathbf{F}_1 = c\,(y, 
 
 ## Phép thử không cần vòng kín: rot (curl)
 
-Bạn không thể kiểm tra lần lượt từng vòng kín. Có một phép thử cục bộ. Lấy một vòng kín hình vuông nhỏ có các cạnh $\mathrm{d}x$ và $\mathrm{d}y$ trong mặt phẳng. Đi quanh vòng đó ngược chiều kim đồng hồ và cộng công trên bốn cạnh. Cạnh dưới cho $F_x(x, y)\,\mathrm{d}x$, còn cạnh trên, đi theo chiều ngược lại, cho $-F_x(x, y + \mathrm{d}y)\,\mathrm{d}x$. Gộp lại, hai cạnh này cho $-(\partial F_x/\partial y)\,\mathrm{d}y\,\mathrm{d}x$. Tương tự, cạnh phải và cạnh trái cho $(\partial F_y/\partial x)\,\mathrm{d}x\,\mathrm{d}y$. Vậy công của $\mathbf{F}$ trên hình vuông là $\left(\partial F_y/\partial x - \partial F_x/\partial y\right)\mathrm{d}x\,\mathrm{d}y$. Tổ hợp này là thành phần $z$ của rot của $\mathbf{F}$, kí hiệu $\nabla\times\mathbf{F}$. Với $\mathbf{F}_1$, nó bằng $c - c = 0$. Với $\mathbf{F}_2$, nó bằng $c - (-c) = 2c$. Nhân $2c$ với diện tích $\pi R^2$ của hình tròn, bạn được đúng $2\pi\,\mathrm{J}$ của @ex:loop-test. Định lí đứng sau điều này nằm trong math3:N2, Chương 15: trên một miền không có lỗ thủng, một lực có rot bằng không ở mọi nơi thì có thế năng, và do đó là lực thế. @fig:field-arrows-curl cho thấy hai trường lực. @exr:curl-free-potential yêu cầu bạn chứng minh định lí đó trong mặt phẳng.
+Bạn không thể kiểm tra lần lượt từng vòng kín. Có một phép thử cục bộ. Lấy một vòng kín hình vuông nhỏ có các cạnh $\mathrm{d}x$ và $\mathrm{d}y$ trong mặt phẳng. Đi quanh vòng đó ngược chiều kim đồng hồ và cộng công trên bốn cạnh. Cạnh dưới cho $F_x(x, y)\,\mathrm{d}x$, còn cạnh trên, đi theo chiều ngược lại, cho $-F_x(x, y + \mathrm{d}y)\,\mathrm{d}x$. Gộp lại, hai cạnh này cho $-(\partial F_x/\partial y)\,\mathrm{d}y\,\mathrm{d}x$. Tương tự, cạnh phải và cạnh trái cho $(\partial F_y/\partial x)\,\mathrm{d}x\,\mathrm{d}y$. Vậy công của $\mathbf{F}$ trên hình vuông là $\left(\partial F_y/\partial x - \partial F_x/\partial y\right)\mathrm{d}x\,\mathrm{d}y$. Tổ hợp này là thành phần $z$ của [rot]{.idx} của $\mathbf{F}$, kí hiệu $\nabla\times\mathbf{F}$. Với $\mathbf{F}_1$, nó bằng $c - c = 0$. Với $\mathbf{F}_2$, nó bằng $c - (-c) = 2c$. Nhân $2c$ với diện tích $\pi R^2$ của hình tròn, bạn được đúng $2\pi\,\mathrm{J}$ của @ex:loop-test. Định lí đứng sau điều này nằm trong math3:N2, Chương 15: trên một miền không có lỗ thủng, một lực có rot bằng không ở mọi nơi thì có thế năng, và do đó là lực thế. @fig:field-arrows-curl cho thấy hai trường lực. @exr:curl-free-potential yêu cầu bạn chứng minh định lí đó trong mặt phẳng.
 
 ::: figure fig:field-arrows-curl {fig=m1-06-field-arrows-curl width=1}
 Hai trường lực trong mặt phẳng. (a) $\mathbf{F}_1 = c\,(y, x)$ có rot bằng không và là lực thế; các đường cong mảnh là các đường trên đó $U = -cxy$ không đổi, và các mũi tên cắt chúng theo góc vuông. (b) $\mathbf{F}_2 = c\,(-y, x)$ xoay quanh gốc toạ độ. Rot của nó bằng $2c$ ở mọi nơi, và công của nó trên đường tròn khác không.
 :::
 
-Thế năng thuộc về một cặp vật, không phải của một vật. Năng lượng $mgy$ là năng lượng của quả bóng và Trái Đất cùng nhau, được lưu giữ nhờ lực giữa chúng. Ta nói “thế năng của quả bóng” cho gọn. @sec:energy-of-systems sẽ trở lại vấn đề này.
+Thế năng thuộc về một [cặp vật]{.idx key="thế năng!của một cặp vật"}, không phải của một vật. Năng lượng $mgy$ là năng lượng của quả bóng và Trái Đất cùng nhau, được lưu giữ nhờ lực giữa chúng. Ta nói “thế năng của quả bóng” cho gọn. @sec:energy-of-systems sẽ trở lại vấn đề này.
 
 ::: check chk:conservative
 1. Một lực thực hiện công $-\qty{3}{J}$ từ A đến B theo một đường đi và $-\qty{5}{J}$ theo một đường khác. Lực đó có phải là lực thế không?

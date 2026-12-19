@@ -1,7 +1,7 @@
 ---
 title: Chuyển động từ gia tốc
 source: content/M1-mechanics/01-describing-motion/04-motion-from-acceleration.md
-source_hash: "1ced3621"
+source_hash: "5b503e5a"
 translator: agent:m1ch01
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Bạn có thể kiểm tra các diện tích bằng công thức của chiếc x
 
 ## Gia tốc không đổi {#sec:constant-acceleration}
 
-Chuyển động với **gia tốc không đổi** có cùng một $a$ tại mọi thời điểm. Khi đó hai tích phân trở nên dễ, và chúng cho ba phương trình mà bạn đã gặp ở trường phổ thông.
+Chuyển động với **gia tốc không đổi** có cùng một $a$ tại mọi thời điểm. Khi đó hai tích phân trở nên dễ, và chúng cho [ba phương trình]{.idx key="gia tốc không đổi!các phương trình"} mà bạn đã gặp ở trường phổ thông.
 
 ::: derivation der:constant-acceleration (Các phương trình của chuyển động có gia tốc không đổi)
 Cho $a$ không đổi, và gọi $v_0$ và $x_0$ là vận tốc và vị trí tại $t = 0$. Từ @eq:velocity-from-acceleration, $v(t) = v_0 + \int_0^t a\,\mathrm{d}t' = v_0 + a t$. Thay kết quả này vào @eq:position-from-velocity: $x(t) = x_0 + \int_0^t (v_0 + a t')\,\mathrm{d}t' = x_0 + v_0 t + \tfrac12 a t^2$. Lấy $t = (v - v_0)/a$ từ kết quả thứ nhất và thay vào kết quả thứ hai; các số hạng chứa $v_0 v$ triệt tiêu, và phần còn lại là phương trình thứ ba:

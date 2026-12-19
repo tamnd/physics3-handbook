@@ -1,7 +1,7 @@
 ---
 title: Hai vật và định luật III
 source: content/M1-mechanics/12-orbits/05-kepler-third-law.md
-source_hash: "6cb6bb38"
+source_hash: "4a8996d4"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Hai vật với $m_1 = 2m_2$ trên các quỹ đạo có $e = 0{,}5$. (a) Trong 
 
 ## Khối tâm ở đâu {#sec:barycentre}
 
-Các nhà thiên văn gọi khối tâm của một hệ thiên thể là khối tâm chung của hệ. Với Trái Đất và Mặt Trăng, tỉ số khối lượng là $m_\text{Moon}/M_\oplus = 0{,}012\,300$ [@prsa2016]. Theo @eq:two-body-positions, tâm Trái Đất cách khối tâm chung một khoảng $a\,m_\text{Moon}/M$, bằng $4671\ \mathrm{km}$ với $a = 384\,400\ \mathrm{km}$. Điểm này nằm trong lòng Trái Đất, ở ba phần tư đường từ tâm ra bề mặt. Trái Đất lắc quanh điểm này mỗi tháng một lần. Với Mặt Trời và Sao Mộc, khoảng cách đó là $1{,}07$ bán kính Mặt Trời, ngay bên ngoài bề mặt của nó. @fig:barycentre vẽ cả hai trường hợp đúng tỉ lệ.
+Các nhà thiên văn gọi khối tâm của một hệ thiên thể là [khối tâm chung]{.idx} của hệ. Với Trái Đất và Mặt Trăng, tỉ số khối lượng là $m_\text{Moon}/M_\oplus = 0{,}012\,300$ [@prsa2016]. Theo @eq:two-body-positions, tâm Trái Đất cách khối tâm chung một khoảng $a\,m_\text{Moon}/M$, bằng $4671\ \mathrm{km}$ với $a = 384\,400\ \mathrm{km}$. Điểm này nằm trong lòng Trái Đất, ở ba phần tư đường từ tâm ra bề mặt. Trái Đất lắc quanh điểm này mỗi tháng một lần. Với Mặt Trời và Sao Mộc, khoảng cách đó là $1{,}07$ bán kính Mặt Trời, ngay bên ngoài bề mặt của nó. @fig:barycentre vẽ cả hai trường hợp đúng tỉ lệ.
 
 ::: figure fig:barycentre {fig=m1-12-barycentre width=1.0 alt="Two panels. Left: a circle for the Earth with a cross at its centre and a small open dot about three quarters of the way to the surface: the centre of mass of the Earth and the Moon. Right: a circle for the Sun with the centre of mass of the Sun and Jupiter a little outside its edge."}
 Khối tâm chung $C$ của hai cặp, đúng tỉ lệ. (a) Trái Đất và Mặt Trăng: $C$ cách tâm Trái Đất $4671\ \mathrm{km}$, nằm bên trong Trái Đất. (b) Mặt Trời và Sao Mộc: $C$ cách tâm Mặt Trời 1,07 bán kính Mặt Trời, ngay bên ngoài bề mặt. Các đường nét đứt chỉ về phía vật nhỏ hơn, nằm xa ngoài hình vẽ.
@@ -75,7 +75,7 @@ Trước hết là Mặt Trời. Trái Đất đi quanh Mặt Trời trong $T = 
 
 Tiếp theo là Sao Mộc, từ các vệ tinh của nó. Callisto, vệ tinh lớn ở ngoài cùng, có $a = 1{,}882\,75 \times 10^6\ \mathrm{km}$ và $T = 16{,}6890\ \mathrm{d}$ trong số liệu Horizons. Định luật cho $GM = 1{,}267\,21 \times 10^{17}\ \mathrm{m^3/s^2}$, nên Sao Mộc có $1{,}898\,6 \times 10^{27}\ \mathrm{kg}$, gấp 318 lần khối lượng Trái Đất. Ganymede cho cùng giá trị đến 4 phần triệu. Io, vệ tinh lớn ở gần nhất, cho một giá trị lớn hơn 4 phần vạn. Sao Mộc tự quay một vòng trong 10 giờ và phình ra ở xích đạo. Ở gần hành tinh, chỗ phình thêm một chút vào lực hút của một chất điểm, và Io chịu ảnh hưởng này nhiều nhất. Tàu vũ trụ Juno đã đo chỗ phình qua con số $J_2 = 0{,}014\,697$ [@iess2018]. Với một vệ tinh trong mặt phẳng xích đạo, chỗ phình làm lực hút lớn thêm một phần $\tfrac32 J_2 (R/a)^2$, với $R = 71\,492\ \mathrm{km}$ là bán kính của Sao Mộc. Phần này là 6,3 phần vạn với Io và 0,3 phần vạn với Callisto. Giá trị từ Callisto còn chứa khối lượng của Callisto và lực hút của ba vệ tinh ở bên trong quỹ đạo của nó, 2,4 phần vạn. Bỏ các phần này đi thì cả hai vệ tinh đều cho $GM$ của Sao Mộc theo số liệu Juno đến 4 phần triệu, và Sao Mộc không kể các vệ tinh có $1{,}898\,1 \times 10^{27}\ \mathrm{kg}$.
 
-Các sao đôi là trường hợp thứ ba. Hai ngôi sao đi quanh khối tâm chung của chúng, và kính thiên văn có thể theo dõi cả hai. Chu kì và kích thước của quỹ đạo tương đối cho tổng các khối lượng theo @eq:kepler-third-law. Kích thước của hai quỹ đạo quanh $C$ cho tỉ số các khối lượng, vì theo @eq:two-body-positions chúng tỉ lệ theo $m_2 : m_1$. Hai điều này cùng nhau cho từng khối lượng. Phần lớn những gì ta biết về khối lượng của các ngôi sao đến từ những cặp như vậy.
+[Các sao đôi]{.idx key="sao đôi"} là trường hợp thứ ba. Hai ngôi sao đi quanh khối tâm chung của chúng, và kính thiên văn có thể theo dõi cả hai. Chu kì và kích thước của quỹ đạo tương đối cho tổng các khối lượng theo @eq:kepler-third-law. Kích thước của hai quỹ đạo quanh $C$ cho tỉ số các khối lượng, vì theo @eq:two-body-positions chúng tỉ lệ theo $m_2 : m_1$. Hai điều này cùng nhau cho từng khối lượng. Phần lớn những gì ta biết về khối lượng của các ngôi sao đến từ những cặp như vậy.
 
 ::: example ex:binary-masses (Cân một sao đôi)
 Một sao đôi có quỹ đạo tương đối với $a = 20\ \mathrm{au}$ và chu kì $T = 50$ năm. Ngôi sao sáng hơn chuyển động trên một elip quanh khối tâm chung, lớn bằng một nửa elip của ngôi sao mờ hơn. Tìm hai khối lượng theo đơn vị khối lượng Mặt Trời.

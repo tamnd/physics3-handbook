@@ -1,7 +1,7 @@
 ---
 title: Va chạm thực tế
 source: content/M1-mechanics/07-collisions/05-real-collisions.md
-source_hash: "ee3c6efb"
+source_hash: "a2675776"
 translator: agent:m1ch07
 reviewed_by: ""
 ---
@@ -32,11 +32,11 @@ Trọng lượng của quả bóng là $mg = \qty{0.559}{N}$. Lực đỉnh lớ
 *Kiểm tra.* Trong lúc tiếp xúc, trọng lượng cho xung lượng $mg\,\Delta t = \qty{0.0028}{N s}$, chỉ bằng 0,4 phần trăm của $J$. Vậy coi lần nảy là một va chạm không có ngoại lực, và dùng các vận tốc ngay trước và ngay sau nó, là đúng.
 :::
 
-Đây là lí do các định luật va chạm áp dụng tốt như vậy. Lực giữa các vật lớn hơn trọng lực, lực ma sát hay lực đẩy của bàn tay hàng trăm lần. Trong thời gian tiếp xúc ngắn, xung lượng của các ngoại lực này nhỏ, nên tổng động lượng của các vật gần như như nhau ngay trước và ngay sau va chạm. Các ngoại lực lại có ý nghĩa trước và sau đó.
+Đây là lí do các định luật va chạm áp dụng tốt như vậy. Lực giữa các vật lớn hơn trọng lực, lực ma sát hay lực đẩy của bàn tay hàng trăm lần. Trong [thời gian tiếp xúc]{.idx} ngắn, xung lượng của các ngoại lực này nhỏ, nên tổng động lượng của các vật gần như như nhau ngay trước và ngay sau va chạm. Các ngoại lực lại có ý nghĩa trước và sau đó.
 
 ## Con lắc đạn đạo
 
-Một viên đạn bay nhanh đến đâu? Năm 1742, Benjamin Robins trả lời câu hỏi này bằng một khối gỗ nặng treo như một con lắc. Viên đạn đập vào khối gỗ và nằm lại trong đó, và khối gỗ đung đưa lên tới một độ cao $h$ dễ đo. @fig:ballistic-pendulum cho thấy hai giai đoạn.
+Một viên đạn bay nhanh đến đâu? Năm 1742, [Benjamin Robins]{.idx key="Robins, Benjamin"} trả lời câu hỏi này bằng [một khối gỗ nặng treo như một con lắc]{.idx key="con lắc thử đạn"}. Viên đạn đập vào khối gỗ và nằm lại trong đó, và khối gỗ đung đưa lên tới một độ cao $h$ dễ đo. @fig:ballistic-pendulum cho thấy hai giai đoạn.
 
 ::: figure fig:ballistic-pendulum {fig=m1-07-ballistic-pendulum width=1}
 Con lắc đạn đạo. (a) Một viên đạn khối lượng $m$ với tốc độ $v$ đập vào một khối gỗ khối lượng $M$ đứng yên, treo trên hai sợi dây. (b) Ngay sau va chạm, trước khi khối gỗ kịp dịch chuyển, khối gỗ và viên đạn chuyển động cùng nhau với tốc độ $V$. (c) Khối gỗ đung đưa lên tới khi dừng lại ở độ cao $h$. Động lượng giữ nguyên trong va chạm, từ (a) đến (b). Cơ năng giữ nguyên trong lúc đung đưa, từ (b) đến (c).
@@ -95,11 +95,11 @@ $$ \Delta K = \tfrac12 m (v_\mathrm{f}^2 - v_\mathrm{i}^2) = \qty{1.306e11}{J} .
 *Kiểm tra.* Năng lượng đến từ Sao Mộc. Động lượng của tàu thay đổi một lượng $m\,\Delta\mathbf{u}$, có độ lớn $m u\sqrt{2}$, và Sao Mộc, có khối lượng $M = \qty{1.898e27}{kg}$, nhận độ biến thiên ngược lại. Tốc độ của nó thay đổi $\Delta V = \sqrt{2}\,m u/M = \qty{7.5e-21}{m/s}$. Lượng này quá nhỏ để đo được, nhưng năng lượng của Sao Mộc thay đổi một lượng $M\,\mathbf{U} \cdot \Delta\mathbf{V}$. Góc giữa $\mathbf{U}$ và $\Delta\mathbf{V}$ là $135^\circ$, nên độ biến thiên này là $\qty{-1.306e11}{J}$, đúng bằng năng lượng mà tàu nhận thêm. Để quay $90^\circ$ ở tốc độ này, tàu bay qua ở khoảng cách chừng 7,3 lần bán kính Sao Mộc tính từ tâm của nó, trên một hypebol (Chương 12, @sec:conic-kinds).
 :::
 
-Một tàu thăm dò cũng có thể mất tốc độ trong một lần trợ lực hấp dẫn, nếu nó bay qua phía sau hành tinh theo chiều ngược lại. Các tàu thăm dò tới Sao Thủy làm như vậy để rơi lại gần Mặt Trời hơn. Hai tàu Voyager, phóng năm 1977, đã dùng Sao Mộc và Sao Thổ để tới các hành tinh bên ngoài sớm hơn nhiều so với khi chỉ dùng tên lửa của chúng.
+Một tàu thăm dò cũng có thể mất tốc độ trong một lần trợ lực hấp dẫn, nếu nó bay qua phía sau hành tinh theo chiều ngược lại. Các tàu thăm dò tới Sao Thủy làm như vậy để rơi lại gần Mặt Trời hơn. Hai [tàu Voyager]{.idx key="Voyager"}, phóng năm 1977, đã dùng Sao Mộc và Sao Thổ để tới các hành tinh bên ngoài sớm hơn nhiều so với khi chỉ dùng tên lửa của chúng.
 
 ## Một tàu vũ trụ đâm vào một tiểu hành tinh
 
-Ngày 26 tháng 9 năm 2022 lúc 23:14 UTC, tàu vũ trụ của Thử nghiệm Chuyển hướng Tiểu hành tinh Đôi (DART) của NASA đâm vào Dimorphos, một tiểu hành tinh nhỏ quay quanh một tiểu hành tinh lớn hơn, Didymos [@cheng2023]. Đây là lần thử đầu tiên một cách đẩy một tiểu hành tinh ra khỏi một đường đi hướng về Trái Đất. DART có khối lượng $\qty{579.4}{kg}$ và đâm vào với $\qty{6.14}{km/s}$ so với Dimorphos. Dimorphos dài khoảng \qty{177}{m}, và khối lượng của nó gần tám triệu lần khối lượng của DART. @fig:dart-geometry cho thấy hình học của vụ va chạm.
+Ngày 26 tháng 9 năm 2022 lúc 23:14 UTC, tàu vũ trụ của [Thử nghiệm Chuyển hướng Tiểu hành tinh Đôi (DART)]{.idx key="DART (Thử nghiệm Chuyển hướng Tiểu hành tinh Đôi)"} của NASA đâm vào [Dimorphos]{.idx}, một tiểu hành tinh nhỏ quay quanh một tiểu hành tinh lớn hơn, [Didymos]{.idx} [@cheng2023]. Đây là lần thử đầu tiên một cách đẩy một tiểu hành tinh ra khỏi một đường đi hướng về Trái Đất. DART có khối lượng $\qty{579.4}{kg}$ và đâm vào với $\qty{6.14}{km/s}$ so với Dimorphos. Dimorphos dài khoảng \qty{177}{m}, và khối lượng của nó gần tám triệu lần khối lượng của DART. @fig:dart-geometry cho thấy hình học của vụ va chạm.
 
 ::: figure fig:dart-geometry {fig=m1-07-dart-geometry width=1}
 Vụ va chạm DART, không theo tỉ lệ. Dimorphos quay quanh Didymos ở khoảng cách \qty{1.206}{km}, mỗi vòng 11,92 giờ. DART đâm vào Dimorphos gần như trực diện, ngược chiều chuyển động trên quỹ đạo của nó, ở góc $14^\circ$ so với hướng của quỹ đạo. Các mảnh vỡ, tức vật chất bắn ra, bay ra từ miệng hố, ngược trở lại theo đường đi của DART. Lực đẩy của cú đâm và của vật chất bắn ra làm Dimorphos chậm lại trên quỹ đạo của nó.
@@ -108,10 +108,10 @@ Vụ va chạm DART, không theo tỉ lệ. Dimorphos quay quanh Didymos ở kho
 Nếu DART chỉ cắm vào Dimorphos, va chạm sẽ là va chạm mềm, và @eq:sticky sẽ cho độ biến thiên vận tốc của Dimorphos. Nhưng cú đâm đã bắn ra một đám mây lớn gồm đá và bụi ngược về phía mà DART đã đến. Theo định luật thứ ba, vật chất bắn ra đẩy Dimorphos theo chiều kia, theo hướng mà DART chuyển động. Vậy Dimorphos nhận được nhiều động lượng hơn động lượng mà DART mang tới.
 
 ::: definition def:momentum-enhancement (Hệ số khuếch đại động lượng)
-Trong một cú va chạm động năng lên một tiểu hành tinh, **hệ số khuếch đại động lượng** $\beta$ là động lượng mà tiểu hành tinh nhận được chia cho động lượng của vật va chạm. Khi không có vật chất bắn ra, $\beta = 1$.
+Trong một cú [va chạm động năng]{.idx} lên một tiểu hành tinh, **hệ số khuếch đại động lượng** $\beta$ là động lượng mà tiểu hành tinh nhận được chia cho động lượng của vật va chạm. Khi không có vật chất bắn ra, $\beta = 1$.
 :::
 
-Trong mô hình đơn giản nhất, vật chất bắn ra bay thẳng ngược lại theo đường đi của vật va chạm. Dọc theo hướng của quỹ đạo,
+Trong mô hình đơn giản nhất, [vật chất bắn ra]{.idx} bay thẳng ngược lại theo đường đi của vật va chạm. Dọc theo hướng của quỹ đạo,
 $$ M\,\Delta v_T = \beta\, m\, U_T , $$ {#eq:momentum-enhancement}
 trong đó $M$ là khối lượng của tiểu hành tinh và $m$ là khối lượng của vật va chạm. $U_T$ là thành phần vận tốc của vật va chạm dọc theo quỹ đạo, và $\Delta v_T$ là độ biến thiên tốc độ quỹ đạo của tiểu hành tinh.
 
@@ -128,7 +128,7 @@ $$ \beta = \frac{M\,\Delta v_T}{m U_T} = 3.51 . $$
 *Kiểm tra.* Phân tích đầy đủ của @cheng2023 tính đến hướng đo được của vật chất bắn ra và hình dạng của cả hai tiểu hành tinh. Giá trị $\beta$ của phân tích đó với cùng khối lượng riêng là 3,61, với độ bất định khoảng 0,2. Mô hình đơn giản cho kết quả gần đúng. Vật chất bắn ra mang khoảng hai lần rưỡi động lượng của chính DART. Khối lượng riêng của Dimorphos chưa được biết rõ, và $\beta$ tăng theo nó: @lab:dart và @exr:dart-density khảo sát điều này.
 :::
 
-Một $\beta$ lớn hơn 1 nhiều là tin tốt cho việc bảo vệ Trái Đất: một tàu vũ trụ có thể đẩy một tiểu hành tinh xốp, giống như một đống đá vụn, mạnh hơn nhiều so với động lượng của chính nó. Độ biến thiên \qty{2.7}{mm/s} trông rất nhỏ, nhưng nó đã làm chu kì quỹ đạo của Dimorphos quanh Didymos thay đổi hơn nửa giờ, và các kính thiên văn trên Trái Đất đã đo được sự thay đổi đó [@thomas2023]. @lab:dart dùng phép đo này.
+Một $\beta$ lớn hơn 1 nhiều là tin tốt cho việc [bảo vệ Trái Đất]{.idx key="bảo vệ Trái Đất"}: một tàu vũ trụ có thể đẩy một tiểu hành tinh xốp, giống như một đống đá vụn, mạnh hơn nhiều so với động lượng của chính nó. Độ biến thiên \qty{2.7}{mm/s} trông rất nhỏ, nhưng nó đã làm chu kì quỹ đạo của Dimorphos quanh Didymos thay đổi hơn nửa giờ, và các kính thiên văn trên Trái Đất đã đo được sự thay đổi đó [@thomas2023]. @lab:dart dùng phép đo này.
 
 ::: check chk:real-collisions
 1. Một quả bóng $\qty{0.16}{kg}$ đập vào một cây gậy với $\qty{40}{m/s}$ và rời đi với $\qty{50}{m/s}$ theo chiều ngược lại. Sự tiếp xúc kéo dài $\qty{1.0}{ms}$. Tìm lực trung bình.

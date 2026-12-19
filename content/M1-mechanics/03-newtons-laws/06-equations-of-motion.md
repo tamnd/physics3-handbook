@@ -2,7 +2,7 @@
 title: Solving the equation of motion
 ---
 
-A free-body diagram and the second law give the equation of motion @eq:equation-of-motion, $m\ddot{x} = F(t, x, v)$. To predict the motion we must solve it. Three kinds of force give an equation that we can solve by hand: a force that depends only on the time, only on the velocity, or only on the position. For all other forces, a computer takes small steps in time. This section does the three cases by hand, fits a model of a sprinter to a real race, and then makes the first steps of a numerical method.
+A free-body diagram and the second law give the equation of motion @eq:equation-of-motion, $m\ddot{x} = F(t, x, v)$. To predict the motion we must solve it. Three kinds of force give an equation that we can solve by hand: a force that depends only on the time, only on the velocity, or only on the position. For all other forces, a computer takes small steps in time. This section does the three cases by hand, fits a model of a [sprinter]{.idx key="sprinter model"} to a real race, and then makes the first steps of a numerical method.
 
 ## A force that depends on the time
 
@@ -26,7 +26,7 @@ A real kick has a force that first grows and then falls, over about \qty{10}{ms}
 
 ## A force that depends on the velocity
 
-The drag of air or of water depends on the velocity. When the force is $F(v)$, the second law is $m\,\mathrm{d}v/\mathrm{d}t = F(v)$. Put all the $v$ on one side and $t$ on the other, and integrate both sides. This method is the separation of the variables (math3:N1, Chapter 17).
+The [drag]{.idx} of air or of water depends on the velocity. When the force is $F(v)$, the second law is $m\,\mathrm{d}v/\mathrm{d}t = F(v)$. Put all the $v$ on one side and $t$ on the other, and integrate both sides. This method is the separation of the variables (math3:N1, Chapter 17).
 
 ::: derivation der:linear-drag-velocity (The velocity under a constant force and a linear drag)
 A body of mass $m$ starts from rest. A constant force $F_0$ pushes it, and a drag $bv$ holds it back. Write $\tau = m/b$, so that the drag is $mv/\tau$. The second law is
@@ -95,7 +95,7 @@ The drag of the air is $\tfrac{1}{2}C_\mathrm{D}\rho Av^2$ (Chapter 4). Take the
 
 Most forces depend on $t$, $x$ and $v$ together, and then no formula solves the equation. A computer then takes small steps in time. Write $x_n$ and $v_n$ for the position and the velocity at $t_n = n\,\Delta t$, with a step $\Delta t$. Over one short step, take the acceleration and the velocity as constant at their values at the start of the step:
 $$ v_{n+1} = v_n + a_n\,\Delta t, \qquad x_{n+1} = x_n + v_n\,\Delta t, \qquad a_n = \frac{F(t_n, x_n, v_n)}{m}. $$ {#eq:euler}
-This is the Euler method (math3:N1, Chapter 17). Each step uses only what we know at the start of the step.
+This is the [Euler method]{.idx} (math3:N1, Chapter 17). Each step uses only what we know at the start of the step.
 
 ::: example ex:euler-step (One Euler step by hand)
 Take a rounded sprinter model with $F/m = (\qty{10}{m/s^2}) - v/(\qty{1.0}{s})$, from rest, and a step $\Delta t = \qty{0.1}{s}$. Make three Euler steps and compare with @eq:linear-drag-v.
@@ -114,7 +114,7 @@ return State{
 }
 ```
 
-The midpoint method makes the step with the acceleration and the velocity at the middle of the step. It first takes a half step with Euler's method, then uses the values there for the whole step:
+The [midpoint method]{.idx} makes the step with the acceleration and the velocity at the middle of the step. It first takes a half step with Euler's method, then uses the values there for the whole step:
 
 ```go file=examples/M1/newton1d/newton1d.go region=midpoint
 a := f(s.T, s.X, s.V) / m

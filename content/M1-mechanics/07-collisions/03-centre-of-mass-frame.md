@@ -74,7 +74,7 @@ into other forms. For the carts of @fig:collision-1d-cases with $e = 0.5$: $\mu 
 
 The largest loss is at $e = 0$, the sticky collision: it turns all of $K_\text{rel}$ into other forms. The part $K_\mathrm{cm}$ must stay as kinetic energy, because the momentum must stay. So $K_\text{rel} = \tfrac12 \mu v_\text{rel}^2$ is the energy that is available to a collision: to bend metal, to break a bond or to make new particles. For the cars of @ex:sticky-cars, $\mu = 1200 \times 1500/2700\,\mathrm{kg} = \qty{667}{kg}$ and $v_\text{rel} = \qty{15.0}{m/s}$, so $K_\text{rel} = \tfrac12 \times 667 \times 15.0^2\,\mathrm{J} = \qty{75.0}{kJ}$. This is the \qty{75.0}{kJ} of the example, without the step through $v_\mathrm{f}$.
 
-When body 2 is at rest, $v_\text{rel} = v_{1\mathrm{i}}$, and the available fraction of the kinetic energy is
+When body 2 is at rest, $v_\text{rel} = v_{1\mathrm{i}}$, and the [available fraction of the kinetic energy]{.idx key="kinetic energy!available in a collision"} is
 $$ \frac{K_\text{rel}}{K} = \frac{\mu}{m_1} = \frac{m_2}{m_1 + m_2} , $$
 which is @eq:sticky-energy-ratio again. @fig:available-energy shows how it depends on the masses. Physicists who smash particles together meet this limit. To hit a heavy target at rest wastes little energy. But two equal particles, one of them at rest, can use only half of the kinetic energy. Two beams that meet head on, with equal and opposite momenta, are already in the centre-of-mass frame and can use all of it. The particles of a collider move close to the speed of light, and the rule is then stronger (volume R1), but the idea is the same.
 
@@ -89,9 +89,9 @@ Two equal cars, each of mass $m$, drive toward each other at \qty{50}{km/h}, col
 
 *Solution.* The total momentum is zero, so the lab is the centre-of-mass frame, and after the collision both cars are at rest. With $\mu = m/2$ and $v_\text{rel} = 2v$, where $v = \qty{50}{km/h}$, the collision turns
 $$ K_\text{rel} = \tfrac12 \cdot \frac{m}{2} \cdot (2v)^2 = 2 \times \tfrac12 m v^2 $$
-into other forms. That is the kinetic energy of each car at \qty{50}{km/h}, twice. Each car stops from \qty{50}{km/h} in a short distance, as it does at a rigid wall. So the head-on collision is like a hit on a rigid wall at \qty{50}{km/h}, for each car.
+into other forms. That is the kinetic energy of each car at \qty{50}{km/h}, twice. Each car stops from \qty{50}{km/h} in a short distance, as it does at a rigid wall. So the [head-on collision]{.idx} is like a hit on a rigid wall at \qty{50}{km/h}, for each car.
 
-*Check.* A car that hits a wall at \qty{100}{km/h} has $\tfrac12 m (2v)^2 = 4 \times \tfrac12 m v^2$ to lose, four times as much. Crash tests of cars against a rigid barrier at \qty{50}{km/h} model the head-on collision of two equal cars at \qty{50}{km/h} each. @fig:head-on-vs-wall shows the three cases.
+*Check.* A car that hits a wall at \qty{100}{km/h} has $\tfrac12 m (2v)^2 = 4 \times \tfrac12 m v^2$ to lose, four times as much. [Crash tests]{.idx key="crash test"} of cars against a rigid barrier at \qty{50}{km/h} model the head-on collision of two equal cars at \qty{50}{km/h} each. @fig:head-on-vs-wall shows the three cases.
 :::
 
 ::: figure fig:head-on-vs-wall {fig=m1-07-head-on-vs-wall width=1}
@@ -102,7 +102,7 @@ The wall in @fig:head-on-vs-wall is a mirror. In the head-on collision of two eq
 
 ## Two bodies as one
 
-The reduced mass does more than describe collisions. Two bodies that pull or push on each other with a force that depends only on their separation move like one body of mass $\mu$.
+The reduced mass does more than describe collisions. [Two bodies that pull or push on each other]{.idx key="two-body problem"} with a force that depends only on their separation move like one body of mass $\mu$.
 
 ::: derivation der:two-body-reduction (The motion of two bodies as one body)
 Two bodies at $\mathbf{r}_1$ and $\mathbf{r}_2$ act on each other and on nothing else. Body 2 pulls on body 1 with the force $\mathbf{F}(\mathbf{r})$, which depends on the separation $\mathbf{r} = \mathbf{r}_1 - \mathbf{r}_2$. By the third law body 1 pulls on body 2 with $-\mathbf{F}$. The second law for each body gives

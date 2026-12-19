@@ -15,7 +15,7 @@ The middle term is zero. So
 $$ K = K_\mathrm{cm} + K_\text{rel} , \qquad K_\mathrm{cm} = \tfrac12 M v_\mathrm{cm}^2 , \qquad K_\text{rel} = \sum_i \tfrac12 m_i v_i'^2 . $$ {#eq:k-cm-rel}
 :::
 
-The kinetic energy of a system is that of its whole mass moving with the centre of mass, plus the kinetic energy of the motion relative to the centre of mass. @fig:km-and-krel shows the split for two carts.
+The [kinetic energy of a system]{.idx key="kinetic energy!of a system"} is that of its whole mass moving with the centre of mass, plus the kinetic energy of the motion relative to the centre of mass. @fig:km-and-krel shows the split for two carts.
 
 ::: figure fig:km-and-krel {fig=m1-06-km-and-krel width=1}
 (a) A cart of \qty{1.0}{kg} moves at \qty{4.0}{m/s} toward a cart of \qty{3.0}{kg} at rest. The centre of mass moves at \qty{1.0}{m/s}. (b) The same carts seen from the centre of mass: they move toward each other at \qty{3.0}{m/s} and \qty{1.0}{m/s}. (c) The energy bars: the total $K = \qty{8.0}{J}$ splits into $K_\mathrm{cm} = \qty{2.0}{J}$ and $K_\text{rel} = \qty{6.0}{J}$.
@@ -73,9 +73,9 @@ The **energy** of a system is the sum of the kinetic energy of its parts, the po
 $$ E_\text{sys} = K + U + E_\text{int} . $$ {#eq:energy-of-system}
 :::
 
-Experiment after experiment, from Joule's paddle wheel to the crash test of @lab:crash-pulse, gives the same result. The energy of a system changes only by the work of outside forces on it, and by heat that flows in, which the volume T1 adds:
+Experiment after experiment, from [Joule's paddle wheel]{.idx} to the crash test of @lab:crash-pulse, gives the same result. The energy of a system changes only by the work of outside forces on it, and by [heat]{.idx} that flows in, which the volume T1 adds:
 $$ \Delta E_\text{sys} = W_\text{ext} . $$ {#eq:energy-system-balance}
-This is the conservation of energy. Take the person and the Earth as the system of a jump. Then $W_\text{ext}$ is zero during the push, so $\Delta K + \Delta U = -\Delta E_\text{int}$. The chemical energy of the muscles falls by \qty{618}{J} and more, since the muscles also warm up.
+This is the [conservation of energy]{.idx}. Take the person and the Earth as the system of a jump. Then $W_\text{ext}$ is zero during the push, so $\Delta K + \Delta U = -\Delta E_\text{int}$. The chemical energy of the muscles falls by \qty{618}{J} and more, since the muscles also warm up.
 
 ## Where the energy of friction goes
 

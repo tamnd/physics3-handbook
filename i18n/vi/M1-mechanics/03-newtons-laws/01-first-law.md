@@ -1,7 +1,7 @@
 ---
 title: Định luật 1
 source: content/M1-mechanics/03-newtons-laws/01-first-law.md
-source_hash: "b2fb3154"
+source_hash: "37a66788"
 translator: agent:m1ch03
 reviewed_by: ""
 ---
@@ -10,13 +10,13 @@ Hãy quay lại ba đường ray của @fig:opening-cart-tracks. Mỗi lần sà
 
 ## Các mặt phẳng nghiêng của Galileo
 
-Galileo Galilei đã làm cùng phép ngoại suy đó với một quả bóng lăn trên các mặt phẳng nghiêng [@galilei1914, Third and Fourth Days]. Cho một quả bóng lăn xuống một mặt nghiêng rồi lăn lên một mặt nghiêng thứ hai, như trên @fig:ramps-thought-experiment. Với các mặt nghiêng nhẵn, quả bóng lên mặt thứ hai đến gần đúng độ cao mà nó bắt đầu lăn. Bây giờ làm cho mặt nghiêng thứ hai thoải hơn. Quả bóng vẫn lên đến gần cùng độ cao đó, nên nó lăn một quãng dài hơn dọc mặt nghiêng rồi mới dừng. Làm mặt thứ hai thoải hơn nữa, quãng đường lại dài hơn nữa. Khi mặt thứ hai nằm ngang, quả bóng không bao giờ lên lại được độ cao ban đầu. Nó lăn tiếp, và khi không có ma sát, nó lăn mãi với tốc độ mà nó có ở chân mặt nghiêng.
+[Galileo Galilei]{.idx key="Galileo"} đã làm cùng phép ngoại suy đó với một quả bóng lăn trên các mặt phẳng nghiêng [@galilei1914, Third and Fourth Days]. Cho một quả bóng lăn xuống một mặt nghiêng rồi lăn lên một mặt nghiêng thứ hai, như trên @fig:ramps-thought-experiment. Với các mặt nghiêng nhẵn, quả bóng lên mặt thứ hai đến gần đúng độ cao mà nó bắt đầu lăn. Bây giờ làm cho mặt nghiêng thứ hai thoải hơn. Quả bóng vẫn lên đến gần cùng độ cao đó, nên nó lăn một quãng dài hơn dọc mặt nghiêng rồi mới dừng. Làm mặt thứ hai thoải hơn nữa, quãng đường lại dài hơn nữa. Khi mặt thứ hai nằm ngang, quả bóng không bao giờ lên lại được độ cao ban đầu. Nó lăn tiếp, và khi không có ma sát, nó lăn mãi với tốc độ mà nó có ở chân mặt nghiêng.
 
 ::: figure fig:ramps-thought-experiment {fig=m1-03-ramps-thought-experiment interactive=ramps-thought-experiment width=1 alt="A ball rolls down a ramp on the left from a height h. On the right three second ramps of lower and lower slope rise to the same height h, at longer and longer distances. A fourth, level track goes on to the right edge with no end."}
 Các mặt phẳng nghiêng của Galileo. Một quả bóng thả ra ở độ cao $h$ lên mỗi mặt nghiêng thứ hai đến cùng độ cao $h$ khi không có ma sát. Độ dốc càng nhỏ, quả bóng lăn càng xa; trên đường nằm ngang, nó không bao giờ dừng. Trên trang web, bạn đặt độ dốc của mặt nghiêng thứ hai và xem quả bóng lăn.
 :::
 
-Các mặt nghiêng cho thấy một quy luật, và quy luật đó cần được kiểm tra. Các mặt nghiêng không bao giờ hết ma sát, và quả bóng lên đến độ cao hơi thấp hơn độ cao ban đầu. Đệm khí là phép kiểm tra hiện đại. @fig:air-track-coast cho thấy một xe trượt tự chạy trên đệm khí nằm ngang sau một cú đẩy. Trong phạm vi các vạch sai số của bản ghi, tốc độ của xe không đổi trên suốt chiều dài đường ray.
+Các mặt nghiêng cho thấy một quy luật, và quy luật đó cần được kiểm tra. Các mặt nghiêng không bao giờ hết ma sát, và quả bóng lên đến độ cao hơi thấp hơn độ cao ban đầu. [Đệm khí]{.idx key="đệm khí"} là phép kiểm tra hiện đại. @fig:air-track-coast cho thấy một xe trượt tự chạy trên đệm khí nằm ngang sau một cú đẩy. Trong phạm vi các vạch sai số của bản ghi, tốc độ của xe không đổi trên suốt chiều dài đường ray.
 
 ::: figure fig:air-track-coast {fig=m1-03-air-track-coast width=0.9 alt="Points with error bars of speed against time for a glider on a level air track, from 0 to 3 seconds. All points lie near 0.50 metres per second. A horizontal line through them fits within the error bars."}
 Một xe trượt tự chạy trên đệm khí nằm ngang. Các điểm là tốc độ lấy từ một video điện thoại mô phỏng, 30 khung hình mỗi giây, với sai số \qty{1}{mm} ở mỗi vị trí; mỗi vạch là một độ bất định chuẩn. Đường thẳng là tốc độ không đổi \qty{0.50}{m/s}, và các điểm phân tán quanh nó khoảng một vạch. Bài thí nghiệm của chương này hướng dẫn bạn tự lấy một bản ghi như vậy.
@@ -70,7 +70,7 @@ Gia tốc của ba hệ quy chiếu và gia tốc rơi tự do $g$, trên thang 
 
 Bây giờ hãy xem lại dự đoán của bạn cho @fig:predict-cart. Trên đường ray không có ma sát, tốc độ sau cú đẩy là một đường nằm ngang: nó giữ nguyên giá trị mà cú đẩy đã cho. Trên đường ray thật, tốc độ giảm, như trên @fig:opening-cart-tracks. Nếu bạn vẽ một đường giảm về không cho đường ray không ma sát, bạn đã dùng ý tưởng rằng chuyển động cần có lực. Ý tưởng này đã cũ và rất phổ biến, và phần các quan niệm sai ở cuối chương này sẽ quay lại với nó.
 
-Định luật 1 có giới hạn. Nó chỉ đúng trong các hệ quy chiếu quán tính, và trong cơ học Newton mọi hệ quy chiếu quán tính có chung một không gian phẳng và một thời gian. Ở tốc độ gần tốc độ ánh sáng, thuyết tương đối hẹp vẫn giữ các hệ quy chiếu quán tính, nhưng đồng hồ của hai hệ như vậy không chạy khớp nhau. Gần một khối lượng lớn, như gần một sao neutron, thuyết tương đối rộng thay các hệ quy chiếu quán tính bằng các hệ quy chiếu rơi tự do (nhóm tập R).
+Định luật 1 có giới hạn. Nó chỉ đúng trong các hệ quy chiếu quán tính, và trong cơ học Newton mọi hệ quy chiếu quán tính có chung một không gian phẳng và một thời gian. Ở tốc độ gần tốc độ ánh sáng, [thuyết tương đối hẹp]{.idx key="thuyết tương đối!hẹp"} vẫn giữ các hệ quy chiếu quán tính, nhưng đồng hồ của hai hệ như vậy không chạy khớp nhau. Gần một khối lượng lớn, như gần một sao neutron, thuyết tương đối rộng thay các hệ quy chiếu quán tính bằng các hệ quy chiếu rơi tự do (nhóm tập R).
 
 ::: check chk:first-law
 1. Một đĩa khúc côn cầu trượt trên băng và chậm lại từ \qty{10}{m/s} xuống \qty{9}{m/s} trong \qty{5}{s}. Có hợp lực tác dụng lên nó không? Vật nào tác dụng hợp lực đó?

@@ -1,7 +1,7 @@
 ---
 title: Lò xo
 source: content/M1-mechanics/04-everyday-forces/04-springs.md
-source_hash: "bcba89e8"
+source_hash: "df5e58bf"
 translator: agent:m1ch04
 reviewed_by: ""
 ---
@@ -16,23 +16,23 @@ Treo một lò xo vào móc và lần lượt treo thêm các quả nặng vào 
 (a) Lực tác dụng lên một lò xo thép theo độ giãn của nó, với các tải từ 0 đến 0,60 kg, mỗi bước 50 g. Đây là một lần chạy mô phỏng, với độ bất định khi đọc là 1 mm cho mỗi độ giãn. Đường thẳng là đường khớp có trọng số với 11 điểm đầu, có hệ số góc $k = 24{,}4 \pm 0{,}1\ \mathrm{N/m}$. Quá khoảng 5 N, lò xo vượt giới hạn đàn hồi, và hai điểm cuối nằm bên phải đường thẳng. (b) Độ giãn trừ đi độ giãn theo đường khớp, tính bằng mm, với các thanh sai số 1 mm. 11 điểm đầu dao động quanh số không, trong phạm vi thanh sai số của chúng.
 :::
 
-Cho tới khoảng 5 N, các điểm nằm trên một đường thẳng đi qua gốc tọa độ. Tải gấp đôi thì độ giãn gấp đôi. Đây là quy luật mà Robert Hooke công bố năm 1678.
+Cho tới khoảng 5 N, các điểm nằm trên một đường thẳng đi qua gốc tọa độ. Tải gấp đôi thì độ giãn gấp đôi. Đây là quy luật mà [Robert Hooke]{.idx key="Hooke, Robert"} công bố năm 1678.
 
 ::: model mod:hooke (Định luật Hooke) {lean="none: an empirical model of a spring; the evidence is the record of fig:hooke-data"}
 **Định luật Hooke**: một lò xo có đầu tự do bị dời đi một đoạn $x$ khỏi vị trí tự nhiên sẽ kéo đầu đó trở lại bằng lực
 $$ F_x = -kx. $$ {#eq:hooke}
-**Độ cứng** $k > 0$ là một tính chất của lò xo, đo bằng N/m. Mô hình giả thiết rằng lò xo không có khối lượng, nằm trong giới hạn đàn hồi, và đứng yên hoặc thay đổi chậm.
+**Độ cứng** $k > 0$ là một tính chất của lò xo, đo bằng N/m. Mô hình giả thiết rằng lò xo không có khối lượng, nằm trong [giới hạn đàn hồi]{.idx}, và đứng yên hoặc thay đổi chậm.
 :::
 
 Dấu trừ cho biết chiều của lực. Kéo giãn lò xo ($x > 0$) thì nó kéo ngược về phía $-x$. Nén nó ($x < 0$) thì nó đẩy ra phía $+x$. Trong cả hai trường hợp, lực hướng về vị trí tự nhiên. Lò xo cứng có $k$ lớn, lò xo mềm có $k$ nhỏ. Đường khớp trong @fig:hooke-data cho lò xo đó $k = 24{,}4 \pm 0{,}1\ \mathrm{N/m}$: lực tăng thêm 24,4 N cho mỗi mét độ giãn, tức là 0,244 N cho mỗi xentimét.
 
-Vì sao định luật này đúng? Ở chiều dài tự nhiên, lò xo ở trạng thái cân bằng: lực của nó ở đó bằng không. Với mọi lực thay đổi trơn theo $x$, số hạng đầu tiên trong chuỗi Taylor của nó quanh vị trí cân bằng là $F_x \approx F_x'(0)\,x$. Vậy khi đủ gần vị trí cân bằng, mọi lực trơn đều là một lực Hooke, với $k = -F_x'(0)$. Lập luận này cũng đúng cho liên kết giữa các nguyên tử, cho một sợi dây chun bị kéo căng và cho một cái thước bị uốn cong. Đó là lí do định luật Hooke xuất hiện ở rất nhiều nơi, và cũng là lí do nó chỉ đúng với những độ dời nhỏ.
+Vì sao định luật này đúng? Ở chiều dài tự nhiên, lò xo ở trạng thái cân bằng: lực của nó ở đó bằng không. Với mọi lực thay đổi trơn theo $x$, số hạng đầu tiên trong [chuỗi Taylor]{.idx} của nó quanh vị trí cân bằng là $F_x \approx F_x'(0)\,x$. Vậy khi đủ gần vị trí cân bằng, mọi lực trơn đều là một lực Hooke, với $k = -F_x'(0)$. Lập luận này cũng đúng cho liên kết giữa các nguyên tử, cho một sợi dây chun bị kéo căng và cho một cái thước bị uốn cong. Đó là lí do định luật Hooke xuất hiện ở rất nhiều nơi, và cũng là lí do nó chỉ đúng với những độ dời nhỏ.
 
 *Giới hạn đàn hồi.* Quá giới hạn đàn hồi, thép của các vòng lò xo bắt đầu chảy dẻo. Độ giãn tăng nhanh hơn lực, và lò xo không trở về chiều dài tự nhiên khi bạn bỏ tải ra. Lực kế chỉ dùng được dưới giới hạn này, và một lực kế tốt có một chốt chặn để giữ nó ở dưới giới hạn.
 
 ## Lực kế
 
-Lực kế là một lò xo gắn với một kim chỉ và một thước chia độ, như trong @fig:spring-scale. Lò xo kéo vật nặng, và theo định luật 3 Newton, vật nặng kéo móc của lò xo bằng một lực có cùng độ lớn. Vật nặng treo đứng yên, nên lực này bằng trọng lượng của nó. Định luật Hooke làm các vạch chia trên thước cách đều nhau, nên bạn có thể chuẩn lực kế bằng hai vật nặng rồi kẻ các vạch còn lại bằng thước.
+[Lực kế]{.idx key="lực kế"} là một lò xo gắn với một kim chỉ và một thước chia độ, như trong @fig:spring-scale. Lò xo kéo vật nặng, và theo định luật 3 Newton, vật nặng kéo móc của lò xo bằng một lực có cùng độ lớn. Vật nặng treo đứng yên, nên lực này bằng trọng lượng của nó. Định luật Hooke làm các vạch chia trên thước cách đều nhau, nên bạn có thể chuẩn lực kế bằng hai vật nặng rồi kẻ các vạch còn lại bằng thước.
 
 ::: figure fig:spring-scale {fig=m1-04-spring-scale width=0.6}
 (a) Một lực kế có $k = \qty{100}{N/m}$ và một vật nặng 0,50 kg. Các vạch cách nhau 1 cm, mỗi vạch ứng với một niutơn, và kim chỉ ở 4,9 N. (b) Giản đồ lực của vật nặng: trọng lượng $\mathbf{F}_g$ và lực kéo của lò xo $\mathbf{F}_\text{spring}$ bằng nhau và ngược chiều.
@@ -42,7 +42,7 @@ Lực kế đo lực tác dụng lên móc của nó, không đo khối lượng
 
 ## Lò xo mắc nối tiếp và mắc song song
 
-Hai lò xo có thể chia nhau một tải theo hai cách, như trong @fig:springs-series-parallel. Mắc nối tiếp thì lò xo này treo vào lò xo kia. Mắc song song thì chúng treo cạnh nhau và cùng giữ một thanh.
+Hai lò xo có thể chia nhau một tải theo hai cách, như trong @fig:springs-series-parallel. [Mắc nối tiếp]{.idx key="lò xo!mắc nối tiếp"} thì lò xo này treo vào lò xo kia. [Mắc song song]{.idx key="lò xo!mắc song song"} thì chúng treo cạnh nhau và cùng giữ một thanh.
 
 ::: figure fig:springs-series-parallel {fig=m1-04-springs-series-parallel width=0.9}
 (a) Hai lò xo mắc nối tiếp giữ một vật nặng: cả hai chịu toàn bộ lực $F$, và độ giãn của chúng cộng lại. (b) Hai lò xo mắc song song giữ một thanh luôn nằm ngang: cả hai có cùng độ giãn $x$, và lực của chúng cộng lại. Trong mỗi trường hợp, cặp lò xo hoạt động như một lò xo duy nhất có độ cứng $k$ ghi bên dưới.
@@ -72,12 +72,12 @@ $$ x_1 = \frac{\qty{19.62}{N}}{\qty{200}{N/m}} = \qty{9.81}{cm}, \qquad x_2 = \f
 
 Đặt một khối gỗ khối lượng $m$ trên một mặt bàn nằm ngang không ma sát, và nối nó với tường bằng một lò xo, như trong @fig:mass-on-spring. Kéo khối gỗ ra rồi thả tay. Trọng lượng và phản lực pháp tuyến triệt tiêu nhau, và lực nằm ngang duy nhất là lực lò xo. Với $x$ đo từ vị trí tự nhiên, định luật II Newton cho
 $$ m\ddot{x} = -kx. $$ {#eq:oscillator}
-Bạn đã gặp phương trình này ở trường phổ thông, là phương trình của dao động điều hòa (S17). Nghiệm của nó là một hàm côsin.
+Bạn đã gặp phương trình này ở trường phổ thông, là phương trình của [dao động điều hòa]{.idx} (S17). Nghiệm của nó là một hàm côsin.
 
 ::: derivation der:oscillator-solution (Chuyển động của vật gắn với lò xo)
 Thử $x(t) = A\cos(\omega t - \varphi)$, với các hằng số $A$, $\omega$ và $\varphi$. Các đạo hàm của nó là $\dot{x} = -A\omega\sin(\omega t - \varphi)$ và $\ddot{x} = -A\omega^2\cos(\omega t - \varphi) = -\omega^2 x$. Thay vào @eq:oscillator: $-m\omega^2 x = -kx$ với mọi $t$. Điều này đúng khi
 $$ \omega = \sqrt{\frac{k}{m}}. $$ {#eq:oscillator-omega}
-Vậy $x(t) = A\cos(\omega t - \varphi)$ là nghiệm của $m\ddot{x} = -kx$ với mọi biên độ $A$ và mọi pha $\varphi$. Vị trí và vận tốc tại $t = 0$ xác định $A$ và $\varphi$. Chuyển động lặp lại sau chu kì $T = 2\pi/\omega = 2\pi\sqrt{m/k}$.
+Vậy $x(t) = A\cos(\omega t - \varphi)$ là nghiệm của $m\ddot{x} = -kx$ với mọi [biên độ]{.idx} $A$ và mọi pha $\varphi$. Vị trí và vận tốc tại $t = 0$ xác định $A$ và $\varphi$. Chuyển động lặp lại sau [chu kì]{.idx sub="của vật gắn lò xo"} $T = 2\pi/\omega = 2\pi\sqrt{m/k}$.
 :::
 
 ::: lean der:oscillator-solution

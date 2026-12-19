@@ -1,7 +1,7 @@
 ---
 title: Mômen lực
 source: content/M1-mechanics/08-rotation/04-torque.md
-source_hash: "285ba768"
+source_hash: "f15a7f09"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ reviewed_by: ""
 ::: definition def:torque (Mômen lực)
 Một lực $\mathbf{F}$ tác dụng tại một điểm có vị trí $\mathbf{r}$ tính từ một điểm O. **Mômen lực** của lực đó đối với O là
 $$ \boldsymbol{\tau} = \mathbf{r}\times\mathbf{F} . $$ {#eq:torque}
-Đơn vị của nó là niutơn mét, N m.
+Đơn vị của nó là [niutơn mét]{.idx}, N m.
 :::
 
 Độ lớn của tích có hướng là $\tau = rF\sin\phi$, trong đó $\phi$ là góc giữa $\mathbf{r}$ và $\mathbf{F}$. @fig:lever-arm cho thấy ba cách đọc tích này. (a) Lấy tích của hai độ dài và sin của góc giữa chúng. (b) Vẽ giá của lực, đường thẳng đi qua điểm đặt theo phương $\mathbf{F}$. Khoảng cách từ O đến đường này là $r_\perp = r\sin\phi$. Khi đó $\tau = r_\perp F$. (c) Tách lực thành một phần dọc theo $\mathbf{r}$ và một phần $F_\perp = F\sin\phi$ vuông góc với nó. Phần dọc theo $\mathbf{r}$ kéo vào điểm tựa và không có mômen. Khi đó $\tau = rF_\perp$.
@@ -22,7 +22,7 @@ $$ \boldsymbol{\tau} = \mathbf{r}\times\mathbf{F} . $$ {#eq:torque}
 Ba cách đọc mômen của một lực đối với O. (a) $\tau = rF\sin\phi$. (b) $\tau = r_\perp F$, với cánh tay đòn $r_\perp$ từ O đến giá của lực. (c) $\tau = rF_\perp$, với phần của lực vuông góc với $\mathbf{r}$.
 :::
 
-Ta gọi khoảng cách $r_\perp$ từ O đến giá của lực là **cánh tay đòn** của lực. Một lực không có mômen đối với O nếu giá của nó đi qua O. Một lực được trượt dọc theo giá của nó giữ nguyên mômen, vì cánh tay đòn không đổi.
+Ta gọi khoảng cách $r_\perp$ từ O đến [giá của lực]{.idx} là **cánh tay đòn** của lực. Một lực không có mômen đối với O nếu giá của nó đi qua O. Một lực được trượt dọc theo giá của nó giữ nguyên mômen, vì cánh tay đòn không đổi.
 
 Mômen lực là một vectơ. Theo quy tắc của tích có hướng, nó vuông góc với cả $\mathbf{r}$ và $\mathbf{F}$, như trong @fig:torque-cross-product. Khum các ngón tay phải theo chiều mà lực có xu hướng làm vật quay quanh O, thì ngón cái chỉ theo $\boldsymbol{\tau}$. Đây là cùng quy tắc bàn tay phải như cho $\boldsymbol{\omega}$ trong @fig:right-hand-rule.
 
@@ -68,7 +68,7 @@ Vế trái chứa mômen của các ngoại lực và của các nội lực. Th
 
 Vậy với một vật rắn trên một trục cố định,
 $$ \tau_{\text{ext},z} = I\alpha . $$ {#eq:tau-i-alpha}
-@eq:tau-i-alpha có dạng của định luật 2. Tổng mômen ngoại lực thay cho hợp lực, mômen quán tính thay cho khối lượng, và gia tốc góc thay cho gia tốc. Một vật có mômen quán tính lớn cần một mômen lực lớn để thay đổi vận tốc góc của nó.
+@eq:tau-i-alpha có [dạng của định luật 2]{.idx key="định luật 2 Newton!cho chuyển động quay"}. Tổng mômen ngoại lực thay cho hợp lực, mômen quán tính thay cho khối lượng, và gia tốc góc thay cho gia tốc. Một vật có mômen quán tính lớn cần một mômen lực lớn để thay đổi vận tốc góc của nó.
 
 ::: figure fig:torque-derivation-particles {fig=m1-08-torque-derivation-particles width=0.65}
 Hai hạt $i$ và $j$ của một vật trên trục O kéo nhau bằng hai lực bằng nhau và ngược chiều dọc theo đường nối chúng.
@@ -78,7 +78,7 @@ Giả thiết về nội lực đúng với các lực tiếp xúc trong chất 
 
 **Mômen của trọng lực.** Trọng lực tác dụng lên mỗi hạt của vật. Trong một trường đều $\mathbf{g}$, tổng mômen của các trọng lực đối với O là
 $$ \sum_i \mathbf{r}_i\times m_i\mathbf{g} = \Big(\sum_i m_i\mathbf{r}_i\Big)\times\mathbf{g} = \mathbf{R}_\mathrm{cm}\times M\mathbf{g} , $$
-với @def:centre-of-mass. Vậy trọng lực của một vật có cùng mômen như một lực $M\mathbf{g}$ đặt tại khối tâm. Một vật trên một trục đi qua khối tâm của nó không có mômen từ trọng lực, và nó đứng yên ở mọi vị trí. Một bánh xe luôn dừng lại với cùng một điểm ở dưới cùng là bánh xe mất cân bằng: khối tâm của nó không nằm trên trục.
+với @def:centre-of-mass. Vậy [trọng lực của một vật có cùng mômen]{.idx key="trọng lực!mômen của"} như một lực $M\mathbf{g}$ đặt tại khối tâm. Một vật trên một trục đi qua khối tâm của nó không có mômen từ trọng lực, và nó đứng yên ở mọi vị trí. Một bánh xe luôn dừng lại với cùng một điểm ở dưới cùng là bánh xe mất cân bằng: khối tâm của nó không nằm trên trục.
 
 ## Hai ví dụ
 
@@ -99,7 +99,7 @@ $$ \alpha = \frac{\tau}{I} = \frac{\qty{7.5}{N m}}{\qty{4.27}{kg m^2}} = \qty{1.
 :::
 
 ::: example ex:atwood-heavy-pulley (Máy Atwood với ròng rọc nặng)
-Một sợi dây nhẹ vắt qua một ròng rọc là một đĩa đồng chất khối lượng $M = \qty{0.50}{kg}$ trên một trục cố định không ma sát. Một vật $m_1 = \qty{1.0}{kg}$ treo bên trái và một vật $m_2 = \qty{1.2}{kg}$ treo bên phải, như trong @fig:atwood-heavy-pulley. Dây không trượt trên ròng rọc. Tìm gia tốc của các vật và lực căng trong hai đoạn dây.
+Một sợi dây nhẹ [vắt qua một ròng rọc]{.idx key="máy Atwood!với ròng rọc nặng"} là một đĩa đồng chất khối lượng $M = \qty{0.50}{kg}$ trên một trục cố định không ma sát. Một vật $m_1 = \qty{1.0}{kg}$ treo bên trái và một vật $m_2 = \qty{1.2}{kg}$ treo bên phải, như trong @fig:atwood-heavy-pulley. Dây không trượt trên ròng rọc. Tìm gia tốc của các vật và lực căng trong hai đoạn dây.
 
 *Lời giải.* Ròng rọc quay, nên lực căng ở hai bên của nó không bằng nhau: hiệu của chúng cho mômen lực làm ròng rọc quay nhanh dần. Ta viết định luật 2 cho mỗi vật và @eq:tau-i-alpha cho ròng rọc. Dây không trượt, nên một điểm trên vành chuyển động cùng dây: $a = \alpha R$, theo @eq:v-omega-r.
 

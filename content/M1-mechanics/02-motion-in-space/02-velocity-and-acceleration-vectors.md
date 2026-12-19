@@ -30,7 +30,7 @@ So $v_x = \dot{x}$, $v_y = \dot{y}$, $v_z = \dot{z}$, and in the same way $a_x =
 
 ## The velocity is tangent to the path
 
-@fig:velocity-tangent shows the chord $\Delta\mathbf{r}$ for three values of $\Delta t$. As $\Delta t$ shrinks, the second point slides along the path toward the first, and the chord turns toward the tangent line. The velocity is therefore tangent to the path, and it points in the direction of motion. Its size is the speed. In a short time $\mathrm{d}t$ the body moves the distance $\mathrm{d}s$ along the path, and the chord and the arc have the same length to first order, so
+@fig:velocity-tangent shows the chord $\Delta\mathbf{r}$ for three values of $\Delta t$. As $\Delta t$ shrinks, the second point slides along the path toward the first, and the chord turns toward the [tangent]{.idx sub="to a path"} line. The velocity is therefore tangent to the path, and it points in the direction of motion. Its size is the speed. In a short time $\mathrm{d}t$ the body moves the distance $\mathrm{d}s$ along the path, and the chord and the arc have the same length to first order, so
 
 $$ v = \lvert\mathbf{v}\rvert = \frac{\mathrm{d}s}{\mathrm{d}t}. $$ {#eq:speed-arc}
 

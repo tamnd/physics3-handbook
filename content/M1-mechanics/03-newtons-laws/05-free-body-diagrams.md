@@ -13,7 +13,7 @@ The five steps for a block that a string pulls along a rough table. (a) Choose t
 :::
 
 1. **Choose the body.** Draw a closed line around it in your sketch. Everything inside the line is the body, and everything outside acts on it.
-2. **Find the contacts.** Go around the closed line. Each place where another body touches the body gives a contact force: a normal force, a friction force, the tension of a string, or a push. Then add the forces that act at a distance. In this volume these are the weight and, rarely, a magnetic or an electric force.
+2. **Find the contacts.** Go around the closed line. Each place where another body touches the body gives a [contact force]{.idx}: a normal force, a friction force, the tension of a string, or a push. Then add the forces that act at a distance. In this volume these are the weight and, rarely, a magnetic or an electric force.
 3. **Draw the forces.** Draw the body as a dot or a box, and draw each force as an arrow from it. Give each force a name that says which body exerts it. Each arrow must have a body that exerts it. An arrow with no such body is wrong.
 4. **Choose the axes.** If you know the direction of the acceleration, put one axis along it. Then the other component of the acceleration is zero.
 5. **Write the second law for each component.** Add the constraints between the bodies, count the unknowns and the equations, and solve. Check the units and the limits.
@@ -58,7 +58,7 @@ For an ideal string, the total length is constant. If one end goes down by \qty{
 
 ## The Atwood machine
 
-The Atwood machine is two masses on the ends of a string over a pulley, as in @fig:atwood-machine. George Atwood built it in the 1780s to slow down free fall, so that a clock could time it. When the two masses are nearly equal, the acceleration is a small part of $g$.
+The [Atwood machine]{.idx} is two masses on the ends of a string over a pulley, as in @fig:atwood-machine. George Atwood built it in the 1780s to slow down free fall, so that a clock could time it. When the two masses are nearly equal, the acceleration is a small part of $g$.
 
 ::: figure fig:atwood-machine {fig=m1-03-atwood-machine interactive=atwood-machine width=1 alt="Left: a pulley with a string over it and two hanging masses of 1.0 and 1.2 kilograms, with acceleration arrows. Centre: the free-body diagrams of the two masses, each with the tension up and the weight down. Right: for three pairs of masses, the tension as a mark between the two weights."}
 The Atwood machine. (a) Masses of \qty{1.0}{kg} and \qty{1.2}{kg} on a string over a pulley. (b) The free-body diagrams: the tension $F_T$ = \qty{10.70}{N} up on each mass, the weights $m_1g$ and $m_2g$ down. (c) For three pairs of masses (\qty{1.0}{kg} with 1.2, 2.0 and \qty{4.0}{kg}), the tension always lies between the two weights. In the moving figure, you set the two masses.

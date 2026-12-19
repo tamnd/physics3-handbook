@@ -1,12 +1,12 @@
 ---
 title: Cân Trái Đất
 source: content/M1-mechanics/11-gravitation/06-cavendish.md
-source_hash: "66dc715e"
+source_hash: "fde16ac1"
 translator: agent:m1ch11
 reviewed_by: ""
 ---
 
-Trường tại mặt đất cho tích $GM_\oplus = g_\text{s}R_\oplus^2$, và quỹ đạo của các vệ tinh cho tích này với rất nhiều chữ số. Muốn tìm riêng khối lượng $M_\oplus$, hay khối lượng riêng trung bình của Trái Đất, ta phải biết $G$. Khi đó ta phải đo lực hút giữa hai vật có khối lượng đã biết trong phòng thí nghiệm. @ex:two-balls đã cho thấy lực hút này chỉ vào khoảng một phần tỉ trọng lượng của các vật. Henry Cavendish đã đo nó vào năm 1798 bằng một chiếc cân do John Michell thiết kế và chế tạo [@cavendish1798]. Mục này giải thích chiếc cân của ông, tìm $G$ từ nó, và cho biết vì sao đến nay $G$ vẫn là hằng số cơ bản được biết kém chính xác nhất.
+Trường tại mặt đất cho tích $GM_\oplus = g_\text{s}R_\oplus^2$, và quỹ đạo của các vệ tinh cho tích này với rất nhiều chữ số. Muốn tìm riêng khối lượng $M_\oplus$, hay [khối lượng riêng trung bình của Trái Đất]{.idx key="khối lượng riêng của Trái Đất"}, ta phải biết $G$. Khi đó ta phải đo lực hút giữa hai vật có khối lượng đã biết trong phòng thí nghiệm. @ex:two-balls đã cho thấy lực hút này chỉ vào khoảng một phần tỉ trọng lượng của các vật. [Henry Cavendish]{.idx key="Cavendish, Henry"} đã đo nó vào năm 1798 bằng một chiếc cân do [John Michell]{.idx key="Michell, John"} thiết kế và chế tạo [@cavendish1798]. Mục này giải thích chiếc cân của ông, tìm $G$ từ nó, và cho biết vì sao đến nay $G$ vẫn là hằng số cơ bản được biết kém chính xác nhất.
 
 ## Cân xoắn
 
@@ -72,7 +72,7 @@ $$ G = \frac{3g_\text{s}}{4\pi \rho R} = \qty{6.75e-11}{m^3 kg^-1 s^-2} . $$
 
 ## G ngày nay
 
-Từ năm 1798 đến nay, nhiều phòng thí nghiệm đã đo $G$, bằng cân xoắn, bằng con lắc, bằng những đòn cân nghiêng và bằng những đám nguyên tử lạnh rơi tự do. Bộ giá trị CODATA năm 2022 cho
+Từ năm 1798 đến nay, nhiều phòng thí nghiệm đã đo $G$, bằng cân xoắn, bằng con lắc, bằng những đòn cân nghiêng và bằng những đám nguyên tử lạnh rơi tự do. Bộ giá trị [CODATA]{.idx} năm 2022 cho
 $$ G = \const[full]{G} , $$
 với độ bất định chuẩn tương đối 2,2 phần trên $10^5$ [@mohr2025]. Khối lượng của electron và của proton được biết với độ bất định khoảng 3 phần trên $10^{10}$, chính xác hơn trên mười nghìn lần. Ba điều làm cho $G$ khó đo.
 

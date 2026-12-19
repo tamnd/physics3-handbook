@@ -15,14 +15,14 @@ Cut a rope in your mind at some point. The two parts pull on each other there, w
 :::
 
 ::: model mod:ideal-rope (The ideal rope) {lean="none: a model; a rope with mass is treated in the text"}
-An ideal rope has no mass, it does not stretch, and it bends freely. It pulls along its own length, and the tension is the same at each point of it, also when the rope accelerates.
+An [ideal rope]{.idx} has no mass, it does not stretch, and it bends freely. It pulls along its own length, and the tension is the same at each point of it, also when the rope accelerates.
 :::
 
 Real ropes come close to this model when their mass is small compared with the masses they pull. A rope with mass has a tension that changes along it. A rope that hangs from a hook, as in @fig:ideal-rope, carries at each point the weight of the rope below that point. Its tension grows from zero at the free end to the full weight of the rope at the top. A long cable of a lift or a mine has to carry its own weight as well as the load, and this limits how long a steel cable can be.
 
 ## Pulleys
 
-An ideal pulley has no mass and turns with no friction. It changes the direction of a rope and leaves its tension the same. (The proof needs the turning of the wheel, in Chapter 8. A pulley with mass needs a different tension on its two sides to turn it faster.) Chapter 3 uses one pulley in the Atwood machine. Here we use pulleys to lift a heavy load with a small force, as in @fig:pulley-systems.
+An [ideal pulley]{.idx} has no mass and turns with no friction. It changes the direction of a rope and leaves its tension the same. (The proof needs the turning of the wheel, in Chapter 8. A pulley with mass needs a different tension on its two sides to turn it faster.) Chapter 3 uses one pulley in the Atwood machine. Here we use pulleys to lift a heavy load with a small force, as in @fig:pulley-systems.
 
 ::: figure fig:pulley-systems {fig=m1-04-pulley-systems width=1.0}
 Three ways to lift a load of weight $W$ at a constant speed with an ideal rope. (a) One fixed pulley: the pull is $W$, and only its direction changes. (b) One pulley that moves with the load: two parts of the rope hold the load, so the pull is $W/2$. (c) A block and tackle with four parts of the rope on the moving block: the pull is $W/4$. Below each part: the free-body diagram of the moving block and the load.
@@ -30,7 +30,7 @@ Three ways to lift a load of weight $W$ at a constant speed with an ideal rope. 
 
 Look at the moving block in panel (c) of @fig:pulley-systems. It rises at a constant speed, so the net force on it is zero. Four parts of one ideal rope hold it, and each part has the tension $F_T$ of the rope. So $4F_T = W$, and you pull with $W/4$. With $n$ parts of the rope on the moving block, the pull is $W/n$. A mechanic can lift a car engine of 80 kg, with a weight of 785 N, with a pull of only 196 N.
 
-The block and tackle does not give something for nothing. To lift the load by 1 m, each of the four parts must get 1 m shorter, so you pull 4 m of rope through your hands. A quarter of the force over four times the distance: Chapter 6 shows that the work is the same.
+The [block and tackle]{.idx} does not give something for nothing. To lift the load by 1 m, each of the four parts must get 1 m shorter, so you pull 4 m of rope through your hands. A quarter of the force over four times the distance: Chapter 6 shows that the work is the same.
 
 ## A rope around a post
 

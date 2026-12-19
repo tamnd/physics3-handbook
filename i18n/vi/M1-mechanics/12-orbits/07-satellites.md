@@ -1,12 +1,12 @@
 ---
 title: Vệ tinh của Trái Đất
 source: content/M1-mechanics/12-orbits/07-satellites.md
-source_hash: "16269380"
+source_hash: "0e8d616e"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
 
-Hàng nghìn vệ tinh đang hoạt động bay quanh Trái Đất. Mỗi vệ tinh tuân theo các định luật của chương này, với Trái Đất ở tiêu điểm và $GM_\oplus = \const{GM_E}$ [@prsa2016]. Mục này xét ba loại quỹ đạo: quỹ đạo thấp của Trạm Vũ trụ Quốc tế, quỹ đạo địa tĩnh của các vệ tinh thời tiết và truyền hình, và quỹ đạo của các vệ tinh dẫn đường. Mục kết thúc với sáu con số xác định một quỹ đạo, và với một trường hợp đầu tiên mà cơ học Newton không đủ.
+Hàng nghìn vệ tinh đang hoạt động bay quanh Trái Đất. Mỗi vệ tinh tuân theo các định luật của chương này, với Trái Đất ở tiêu điểm và $GM_\oplus = \const{GM_E}$ [@prsa2016]. Mục này xét ba loại quỹ đạo: quỹ đạo thấp của [Trạm Vũ trụ Quốc tế]{.idx}, quỹ đạo địa tĩnh của các vệ tinh thời tiết và truyền hình, và quỹ đạo của các vệ tinh dẫn đường. Mục kết thúc với sáu con số xác định một quỹ đạo, và với một trường hợp đầu tiên mà cơ học Newton không đủ.
 
 ## Trạm Vũ trụ Quốc tế {#sec:iss}
 
@@ -39,9 +39,9 @@ Mặt phẳng phải là xích đạo, vì mặt phẳng của mọi quỹ đạ
 Cần bao nhiêu con số để xác định một quỹ đạo? Chuyển động suy ra từ vị trí và vận tốc tại một thời điểm, tức là sáu con số. Vậy một quỹ đạo cần sáu con số, và một thời điểm mà chúng đúng, gọi là kỉ nguyên. Sáu con số mà các nhà thiên văn dùng là **các yếu tố quỹ đạo**. Mỗi yếu tố nói lên một điều mà bạn có thể thấy.
 
 - Bán trục lớn $a$ và tâm sai $e$ cho kích thước và hình dạng. Theo @eq:orbit-energy-axis và @eq:eccentricity-energy, chúng suy ra từ năng lượng và độ lớn của động lượng góc.
-- Độ nghiêng $i$ và kinh độ của điểm nút lên $\Omega$ cho mặt phẳng. Độ nghiêng là góc giữa mặt phẳng quỹ đạo và một mặt phẳng tham chiếu: xích đạo với một vệ tinh, mặt phẳng quỹ đạo của Trái Đất với một hành tinh. Điểm nút lên là nơi quỹ đạo cắt mặt phẳng đó khi đi lên phía bắc. Cả hai suy ra từ hướng của $\mathbf{L}$.
-- Acgumen của điểm cận tâm $\omega$ cho hướng của điểm cận tâm trong mặt phẳng quỹ đạo, đo từ điểm nút lên. Nó suy ra từ hướng của vectơ tâm sai của @eq:eccentricity-vector.
-- Dị thường trung bình tại kỉ nguyên cho biết vật ở đâu trên quỹ đạo tại thời điểm đó, dưới dạng một phần của chu kì sau điểm cận tâm.
+- [Độ nghiêng]{.idx key="độ nghiêng"} $i$ và [kinh độ của điểm nút lên]{.idx} $\Omega$ cho mặt phẳng. Độ nghiêng là góc giữa mặt phẳng quỹ đạo và một mặt phẳng tham chiếu: xích đạo với một vệ tinh, mặt phẳng quỹ đạo của Trái Đất với một hành tinh. Điểm nút lên là nơi quỹ đạo cắt mặt phẳng đó khi đi lên phía bắc. Cả hai suy ra từ hướng của $\mathbf{L}$.
+- [Acgumen của điểm cận tâm]{.idx key="acgumen của điểm cận tâm"} $\omega$ cho hướng của điểm cận tâm trong mặt phẳng quỹ đạo, đo từ điểm nút lên. Nó suy ra từ hướng của vectơ tâm sai của @eq:eccentricity-vector.
+- [Dị thường trung bình]{.idx key="dị thường trung bình"} tại kỉ nguyên cho biết vật ở đâu trên quỹ đạo tại thời điểm đó, dưới dạng một phần của chu kì sau điểm cận tâm.
 
 Các yếu tố của ISS trong @ex:iss-orbit thuộc loại này, với chuyển động trung bình thay cho $a$. Lực lượng Vũ trụ Hoa Kì khớp các yếu tố như vậy với dữ liệu theo dõi của hàng nghìn vật thể và công bố chúng. Phép khớp dùng một mô hình có độ dẹt của Trái Đất và lực cản của không khí, nên các yếu tố là giá trị trung bình theo mô hình đó, không phải các yếu tố chính xác của một quỹ đạo Kepler. Giá trị $a$ suy ra từ chuyển động trung bình chính xác đến khoảng 10 km, cỡ dao động mà độ dẹt của Trái Đất gây ra cho $a$ trong mỗi vòng.
 
@@ -53,7 +53,7 @@ Vết trên mặt đất của Trạm Vũ trụ Quốc tế qua ba vòng, trên 
 
 ## Vệ tinh dẫn đường và bước sang thuyết tương đối {#sec:gps}
 
-Các vệ tinh của Hệ thống Định vị Toàn cầu bay quanh Trái Đất hai vòng trong mỗi ngày sao. Với $T = 43\,082\ \mathrm{s}$, @eq:kepler-third-law cho $a = 26\,562\ \mathrm{km}$, độ cao $20\,184\ \mathrm{km}$, và tốc độ $3{,}87\ \mathrm{km/s}$. Mỗi vệ tinh mang một đồng hồ nguyên tử và phát đi thời gian. Một máy thu tìm khoảng cách đến mỗi vệ tinh từ thời gian tín hiệu đi đến. Ánh sáng đi $30\ \mathrm{cm}$ trong một nano giây, nên sai số một micro giây của một đồng hồ là sai số 300 m của vị trí.
+Các vệ tinh của [Hệ thống Định vị Toàn cầu]{.idx} bay quanh Trái Đất hai vòng trong mỗi ngày sao. Với $T = 43\,082\ \mathrm{s}$, @eq:kepler-third-law cho $a = 26\,562\ \mathrm{km}$, độ cao $20\,184\ \mathrm{km}$, và tốc độ $3{,}87\ \mathrm{km/s}$. Mỗi vệ tinh mang một đồng hồ nguyên tử và phát đi thời gian. Một máy thu tìm khoảng cách đến mỗi vệ tinh từ thời gian tín hiệu đi đến. Ánh sáng đi $30\ \mathrm{cm}$ trong một nano giây, nên sai số một micro giây của một đồng hồ là sai số 300 m của vị trí.
 
 Ở đây cơ học Newton không đủ. Hai hiệu ứng của thuyết tương đối làm thay đổi nhịp của các đồng hồ trên vệ tinh. Đồng hồ chuyển động chạy chậm, theo tỉ lệ $v^2/(2c^2)$, khoảng $7\ \mathrm{\mu s}$ một ngày ở tốc độ $3{,}87\ \mathrm{km/s}$. Đồng hồ ở cao hơn trong trường hấp dẫn của Trái Đất chạy nhanh, theo tỉ lệ $GM_\oplus(1/R_\oplus - 1/a)/c^2$, khoảng $46\ \mathrm{\mu s}$ một ngày. Hiệu ứng tổng cộng là một đồng hồ trên vệ tinh nhanh hơn một đồng hồ trên mặt đất khoảng $38\ \mathrm{\mu s}$ mỗi ngày. Nếu không hiệu chỉnh, sai số vị trí sẽ tăng khoảng 11 km mỗi ngày. Các đồng hồ được chỉnh để chạy chậm đúng lượng này trước khi phóng [@ashby2003]. Tập R1 suy ra cả hai hiệu ứng. Bản thân quỹ đạo, với chu kì và độ cao của nó, hoàn toàn là cơ học Newton.
 

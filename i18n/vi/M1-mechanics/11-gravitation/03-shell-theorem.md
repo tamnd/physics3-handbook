@@ -1,12 +1,12 @@
 ---
 title: Định lý vỏ cầu
 source: content/M1-mechanics/11-gravitation/03-shell-theorem.md
-source_hash: "7a979109"
+source_hash: "b5a9fd64"
 translator: agent:m1ch11
 reviewed_by: ""
 ---
 
-Định luật hấp dẫn của @sec:law-of-gravitation áp dụng cho các chất điểm. Trái Đất không phải là một điểm. Bán kính của nó là \qty{6371}{km}, và một quả táo trên mặt đất ở gần một số phần của Trái Đất hơn nhiều so với các phần khác. Thế nhưng phép thử Mặt Trăng lại dùng khoảng cách tính từ tâm Trái Đất, như thể toàn bộ khối lượng của nó tập trung ở tâm. Mục này chứng tỏ rằng điều đó đúng với một quả cầu có khối lượng riêng chỉ phụ thuộc vào khoảng cách đến tâm. Newton đã chứng minh điều này trong cuốn Principia [@newton1999, Quyển 1, Mệnh đề 70 đến 76], và ông mất nhiều năm mới tìm ra cách chứng minh.
+Định luật hấp dẫn của @sec:law-of-gravitation áp dụng cho các chất điểm. Trái Đất không phải là một điểm. Bán kính của nó là \qty{6371}{km}, và một quả táo trên mặt đất ở gần một số phần của Trái Đất hơn nhiều so với các phần khác. Thế nhưng phép thử Mặt Trăng lại dùng khoảng cách tính từ tâm Trái Đất, như thể toàn bộ khối lượng của nó tập trung ở tâm. Mục này chứng tỏ rằng điều đó đúng với một quả cầu có khối lượng riêng chỉ phụ thuộc vào khoảng cách đến tâm. Newton đã chứng minh điều này trong cuốn [Principia]{.idx} [@newton1999, Quyển 1, Mệnh đề 70 đến 76], và ông mất nhiều năm mới tìm ra cách chứng minh.
 
 ## Trường của một vỏ cầu mỏng
 
@@ -60,7 +60,7 @@ Newton đưa ra một hình ảnh ngắn gọn cho kết quả ở bên trong. �
 Một hình nón kép hẹp xuất phát từ một điểm P bên trong vỏ cầu. Mảnh gần thì nhỏ và ở gần; mảnh xa thì lớn và ở xa. Khối lượng của chúng có tỉ số $r_1^2 : r_2^2$, và lực hút của chúng lên P bằng nhau và ngược chiều.
 :::
 
-Hai mảnh cắt vỏ cầu dưới những góc bằng nhau, vì dây cung qua P hợp với vỏ cầu cùng một góc ở hai đầu của nó. Đó là lí do diện tích của chúng có tỉ số đúng bằng $r_1^2 : r_2^2$. Lập luận này dùng định luật nghịch đảo bình phương ở một bước: với một lực kiểu $1/r^3$, mảnh gần sẽ thắng, và trường bên trong sẽ không bằng không.
+Hai mảnh cắt vỏ cầu dưới những góc bằng nhau, vì dây cung qua P hợp với vỏ cầu cùng một góc ở hai đầu của nó. Đó là lí do diện tích của chúng có tỉ số đúng bằng $r_1^2 : r_2^2$. Lập luận này dùng [định luật nghịch đảo bình phương]{.idx} ở một bước: với một lực kiểu $1/r^3$, mảnh gần sẽ thắng, và trường bên trong sẽ không bằng không.
 
 ::: example ex:shell-field (Trường của một vỏ cầu ở bên ngoài và bên trong)
 Một vỏ cầu mỏng đồng nhất có khối lượng $M = \qty{5.00e3}{kg}$ và bán kính $R = \qty{2.00}{m}$. Tìm trường tại các điểm cách tâm của nó $r = \qty{3.00}{m}$ và $r = \qty{1.00}{m}$.
@@ -89,7 +89,7 @@ trong đó $g_\text{s} = GM/R^2$ là trường tại bề mặt. Bên trong mộ
 
 ## Trường bên trong Trái Đất
 
-Trái Đất không đồng nhất. Khối lượng riêng trung bình của nó là \qty{5513}{kg/m^3}, nhưng đất đá ở bề mặt chỉ có khoảng \qty{2700}{kg/m^3}. Các sóng động đất truyền qua Trái Đất cho thấy khối lượng riêng tăng theo độ sâu. Chúng cũng cho thấy khối lượng riêng nhảy vọt tại ranh giới của lõi sắt, cách tâm \qty{3480}{km}. Mô hình tham chiếu sơ bộ của Trái Đất, PREM, cho khối lượng riêng như một hàm của $r$ [@dziewonski1981]. Với @eq:field-inside-ball, ta có thể tìm $g(r)$ từ đó: cộng khối lượng của các vỏ để có $m(r)$, rồi chia cho $r^2$.
+Trái Đất không đồng nhất. Khối lượng riêng trung bình của nó là \qty{5513}{kg/m^3}, nhưng đất đá ở bề mặt chỉ có khoảng \qty{2700}{kg/m^3}. Các sóng động đất truyền qua Trái Đất cho thấy khối lượng riêng tăng theo độ sâu. Chúng cũng cho thấy khối lượng riêng nhảy vọt tại ranh giới của lõi sắt, cách tâm \qty{3480}{km}. [Mô hình tham chiếu sơ bộ của Trái Đất]{.idx key="mô hình tham chiếu sơ bộ của Trái Đất"}, PREM, cho khối lượng riêng như một hàm của $r$ [@dziewonski1981]. Với @eq:field-inside-ball, ta có thể tìm $g(r)$ từ đó: cộng khối lượng của các vỏ để có $m(r)$, rồi chia cho $r^2$.
 
 @fig:field-inside-earth cho thấy kết quả. Trường không giảm khi ta đi xuống từ bề mặt. Nó giữ ở gần \qty{10}{m/s^2} suốt lớp phủ và đạt giá trị lớn nhất, \qty{10.7}{m/s^2}, ở mặt trên của lõi. Lí do là lõi có khối lượng riêng lớn. Lõi chứa 33 phần trăm khối lượng của Trái Đất trong 16 phần trăm thể tích của nó. Khi ta đi xuống qua lớp phủ, $r^2$ giảm nhanh hơn $m(r)$, nên trường tăng một chút. Chỉ khi vào trong lõi, trường mới giảm dần về không tại tâm.
 
@@ -99,7 +99,7 @@ Trường $g$ theo khoảng cách $r$ đến tâm Trái Đất. Nét đứt: m�
 
 ## Đường hầm xuyên qua Trái Đất
 
-Bây giờ ta có thể trả lời câu hỏi ở đầu chương. Đào một đường hầm thẳng đi qua tâm Trái Đất và thả một quả bóng vào đó, không có không khí và không có ma sát. Gọi $x$ là vị trí của quả bóng dọc theo đường hầm, tính từ tâm. Với một Trái Đất đồng nhất, @eq:field-uniform-ball cho lực tác dụng lên quả bóng
+Bây giờ ta có thể trả lời câu hỏi ở đầu chương. Đào một [đường hầm]{.idx key="đường hầm xuyên Trái Đất"} thẳng đi qua tâm Trái Đất và thả một quả bóng vào đó, không có không khí và không có ma sát. Gọi $x$ là vị trí của quả bóng dọc theo đường hầm, tính từ tâm. Với một Trái Đất đồng nhất, @eq:field-uniform-ball cho lực tác dụng lên quả bóng
 $$ F_x = -\frac{m g_\text{s}}{R}\,x . $$ {#eq:tunnel-force}
 Đây là lực của một lò xo có độ cứng $k = m g_\text{s}/R$, và định luật 2 Newton cho @eq:oscillator của Chương 4. Vậy theo @der:oscillator-solution, quả bóng dao động điều hòa: $x = R\cos(\omega t)$ khi nó bắt đầu từ trạng thái nghỉ tại $x = R$. Tần số góc là $\omega = \sqrt{k/m}$, và chu kì là
 $$ \omega = \sqrt{\frac{g_\text{s}}{R}} , \qquad T = 2\pi\sqrt{\frac{R}{g_\text{s}}} . $$ {#eq:tunnel-period}

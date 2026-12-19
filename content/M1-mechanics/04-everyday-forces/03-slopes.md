@@ -2,7 +2,7 @@
 title: Slopes
 ---
 
-A slope is the first place where the forces of a body do not line up with one axis. The weight points straight down, the normal force points across the slope, and friction points along it. The method of Chapter 3 still works, but you choose the axes with care. This section solves the block on a slope with and without friction, finds the best angle to pull a sledge, and asks what holds a car on a hill.
+A [slope]{.idx} is the first place where the forces of a body do not line up with one axis. The weight points straight down, the normal force points across the slope, and friction points along it. The method of Chapter 3 still works, but you choose the axes with care. This section solves the block on a slope with and without friction, finds the best angle to pull a [sledge]{.idx}, and asks what holds a car on a hill.
 
 ## The block on a slope
 
@@ -24,7 +24,7 @@ The weight on a slope at the angle $\theta$, split into the part $F_g\sin\theta$
 
 *Without friction.* On ice the only forces are the weight and the normal force. Newton's second law along $y$ gives $F_N - mg\cos\theta = 0$, and along $x$ it gives $mg\sin\theta = m a_x$. So
 $$ F_N = mg\cos\theta, \qquad a = g\sin\theta. $$ {#eq:slope-frictionless}
-The normal force is smaller than the weight, and it gets smaller as the slope gets steeper. The acceleration does not depend on the mass. Galileo used this result: a ball that rolls on a gentle slope falls slowly enough to time it. (A rolling ball is a little slower than a sliding block, because a part of its motion is rotation; Chapter 8 gives the factor.)
+The normal force is smaller than the weight, and it gets smaller as the slope gets steeper. The acceleration does not depend on the mass. [Galileo]{.idx} used this result: a ball that rolls on a gentle slope falls slowly enough to time it. (A rolling ball is a little slower than a sliding block, because a part of its motion is rotation; Chapter 8 gives the factor.)
 
 *With friction, at rest.* The block stays at rest when $F_{f,s} = mg\sin\theta$ and $F_{f,s} \le \mu_s F_N = \mu_s mg\cos\theta$. As in Section 4.2, this gives $\tan\theta \le \mu_s$.
 

@@ -1,7 +1,7 @@
 ---
 title: "Thí nghiệm: dây bungee bằng dây chun và xung va chạm"
 source: content/M1-mechanics/06-work-and-energy/08-energy-labs.md
-source_hash: "6bad24f4"
+source_hash: "7aaf0f47"
 translator: agent:m1ch06
 reviewed_by: ""
 ---
@@ -35,9 +35,9 @@ Hình vẽ phác phép cân bằng năng lượng của cú rơi. Đường cong
 :::
 
 ::: lab lab:crash-pulse (Năng lượng của một vụ va chạm) {kind=data data=nhtsa-crash-pulse}
-*Mục tiêu.* Từ gia tốc của một ô tô trong một thử nghiệm va chạm, tìm tốc độ và quãng đường biến dạng của xe trong lúc va chạm, rồi theo dõi động năng \qty{216}{kJ} của xe.
+*Mục tiêu.* Từ gia tốc của một ô tô trong một [thử nghiệm va chạm]{.idx}, tìm tốc độ và quãng đường biến dạng của xe trong lúc va chạm, rồi theo dõi động năng \qty{216}{kJ} của xe.
 
-*Số liệu.* Số liệu lấy từ thử nghiệm 10146 trong cơ sở dữ liệu thử nghiệm va chạm xe của Cục Quản lí An toàn Giao thông Đường cao tốc Quốc gia Hoa Kỳ [@nhtsa10146]. Trong thử nghiệm này, một chiếc Toyota Camry đời 2018 nặng \qty{1719}{kg} lao vào một bức tường chắn bằng bê tông cứng với tốc độ \qty{57.09}{km/h}, tức \qty{15.86}{m/s}. Bốn gia tốc kế đặt trên thanh ngang dưới ghế sau ghi lại gia tốc của khoang xe theo chiều dọc xe, 10 000 lần mỗi giây. Tệp `data/M1/nhtsa-crash-pulse/extract/pulse.csv` cho bốn tín hiệu, tính bằng m/s², sau bộ lọc chuẩn của thử nghiệm va chạm (CFC 60). Tệp có bước \qty{1}{ms}, từ \qty{10}{ms} trước lúc va chạm đến \qty{200}{ms} sau đó. Sau thử nghiệm, đầu xe ngắn đi \qty{0.518}{m}.
+*Số liệu.* Số liệu lấy từ thử nghiệm 10146 trong cơ sở dữ liệu thử nghiệm va chạm xe của [Cục Quản lí An toàn Giao thông Đường cao tốc Quốc gia]{.idx} Hoa Kỳ [@nhtsa10146]. Trong thử nghiệm này, một chiếc Toyota Camry đời 2018 nặng \qty{1719}{kg} lao vào một bức tường chắn bằng bê tông cứng với tốc độ \qty{57.09}{km/h}, tức \qty{15.86}{m/s}. Bốn gia tốc kế đặt trên thanh ngang dưới ghế sau ghi lại gia tốc của khoang xe theo chiều dọc xe, 10 000 lần mỗi giây. Tệp `data/M1/nhtsa-crash-pulse/extract/pulse.csv` cho bốn tín hiệu, tính bằng m/s², sau bộ lọc chuẩn của thử nghiệm va chạm (CFC 60). Tệp có bước \qty{1}{ms}, từ \qty{10}{ms} trước lúc va chạm đến \qty{200}{ms} sau đó. Sau thử nghiệm, đầu xe ngắn đi \qty{0.518}{m}.
 
 *Phương pháp.* (1) Vẽ đồ thị bốn tín hiệu theo thời gian, như trên @fig:crash-pulse. Tại mỗi thời điểm, lấy giá trị trung bình và độ lệch chuẩn của chúng. (2) Lấy tích phân gia tốc trung bình theo quy tắc hình thang để có tốc độ, $v(t) = v_0 + \int_{t_0}^{t} a\,\mathrm{d}t'$, với $v_0 = \qty{15.86}{m/s}$. (3) Lấy tích phân tốc độ để có quãng đường $x(t)$ mà khoang xe đi được sau lúc va chạm. (4) Vẽ đồ thị lực của tường chắn, $F = -Ma$, theo $x$, và tìm diện tích dưới đồ thị cho đến giá trị lớn nhất của $x$. (5) Lặp lại các bước (2) đến (4) cho riêng từng tín hiệu, để tìm độ phân tán của các kết quả.
 

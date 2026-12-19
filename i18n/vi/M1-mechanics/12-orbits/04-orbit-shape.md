@@ -1,7 +1,7 @@
 ---
 title: Hình dạng của quỹ đạo
 source: content/M1-mechanics/12-orbits/04-orbit-shape.md
-source_hash: "601b75d4"
+source_hash: "8046cc66"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ Quỹ đạo theo biến $u = 1/r$. (a) $u$ theo $\theta$ với $e = 0{,}5$: m�
 $$ r\left( 1 + e\cos(\theta - \varpi) \right) = p, \qquad p = \frac{L^2}{GMm^2}. $$ {#eq:orbit}
 :::
 
-So sánh @eq:orbit với @eq:ellipse-polar. Chúng là cùng một đường cong, với góc được đo từ hướng $\varpi$. Với $e < 1$, quỹ đạo là một elip có tâm lực ở một tiêu điểm, với tham số tiêu $p$ và tâm sai $e$. Điểm cận tâm nằm theo hướng $\theta = \varpi$, nơi côsin bằng 1. Vậy các quỹ đạo liên kết của bài toán Kepler là những elip có Mặt Trời ở một tiêu điểm. Đó là định luật I Kepler, @law:kepler-first, giờ được suy ra từ định luật II Newton và định luật vạn vật hấp dẫn.
+So sánh @eq:orbit với @eq:ellipse-polar. Chúng là cùng một đường cong, với góc được đo từ hướng $\varpi$. Với $e < 1$, quỹ đạo là một elip có tâm lực ở một tiêu điểm, với [tham số tiêu]{.idx} $p$ và tâm sai $e$. Điểm cận tâm nằm theo hướng $\theta = \varpi$, nơi côsin bằng 1. Vậy các quỹ đạo liên kết của bài toán Kepler là những elip có Mặt Trời ở một tiêu điểm. Đó là định luật I Kepler, @law:kepler-first, giờ được suy ra từ định luật II Newton và định luật vạn vật hấp dẫn.
 
 Hằng số $p$ chỉ được xác định bởi động lượng góc. Các hằng số $e$ và $\varpi$ được xác định bởi điều kiện ban đầu: $e$ quyết định hình dạng, còn $\varpi$ xoay quỹ đạo trong mặt phẳng của nó.
 
@@ -54,7 +54,7 @@ $$ \dot{\mathbf{v}} \times \mathbf{L} = -\frac{GMm}{r^3}\,\mathbf{r} \times (\ma
 Biểu thức trong ngoặc ở vế phải là đạo hàm của $\hat{\mathbf{r}} = \mathbf{r}/r$. Vậy $\mathrm{d}(\mathbf{v} \times \mathbf{L})/\mathrm{d}t = GMm\,\mathrm{d}\hat{\mathbf{r}}/\mathrm{d}t$, và $\mathrm{d}\mathbf{e}/\mathrm{d}t = \mathbf{0}$.
 :::
 
-Các sách khác dùng vectơ $GMm^2\,\mathbf{e}$ và gọi nó là vectơ Laplace-Runge-Lenz. Nó nằm trong mặt phẳng quỹ đạo. Bây giờ lấy tích vô hướng của $\mathbf{r}$ với @eq:eccentricity-vector. Ở vế trái, $\mathbf{r} \cdot \mathbf{e} = re\cos(\theta - \varpi)$, trong đó $\varpi$ là hướng của $\mathbf{e}$. Ở vế phải, $\mathbf{r} \cdot (\mathbf{v} \times \mathbf{L}) = (\mathbf{r} \times \mathbf{v}) \cdot \mathbf{L} = L^2/m$, và $\mathbf{r} \cdot \hat{\mathbf{r}} = r$. Vậy $re\cos(\theta - \varpi) = L^2/(GMm^2) - r$, lại chính là @eq:orbit. Độ lớn của $\mathbf{e}$ là tâm sai, và hướng của nó là hướng của điểm cận tâm. Một lực không đúng bằng $1/r^2$ vẫn giữ $\mathbf{L}$ không đổi nhưng làm $\mathbf{e}$ quay chậm: quỹ đạo tuế sai, như trên @fig:precession.
+Các sách khác dùng vectơ $GMm^2\,\mathbf{e}$ và gọi nó là [vectơ Laplace-Runge-Lenz]{.idx}. Nó nằm trong mặt phẳng quỹ đạo. Bây giờ lấy tích vô hướng của $\mathbf{r}$ với @eq:eccentricity-vector. Ở vế trái, $\mathbf{r} \cdot \mathbf{e} = re\cos(\theta - \varpi)$, trong đó $\varpi$ là hướng của $\mathbf{e}$. Ở vế phải, $\mathbf{r} \cdot (\mathbf{v} \times \mathbf{L}) = (\mathbf{r} \times \mathbf{v}) \cdot \mathbf{L} = L^2/m$, và $\mathbf{r} \cdot \hat{\mathbf{r}} = r$. Vậy $re\cos(\theta - \varpi) = L^2/(GMm^2) - r$, lại chính là @eq:orbit. Độ lớn của $\mathbf{e}$ là tâm sai, và hướng của nó là hướng của điểm cận tâm. Một lực không đúng bằng $1/r^2$ vẫn giữ $\mathbf{L}$ không đổi nhưng làm $\mathbf{e}$ quay chậm: quỹ đạo [tuế sai]{.idx key="tuế sai!của một quỹ đạo"}, như trên @fig:precession.
 
 ::: figure fig:precession {fig=m1-12-precession width=1 alt="Two panels. Left: the path of a body around the Sun S over 12 orbits. Each loop is close to an ellipse, but each one is turned a little from the one before, so the path makes a rosette, and the dots of the 13 perihelia lie on an arc that turns through 112 degrees. Right: the angle of the perihelion against the number of the orbit. The dots from the simulation lie on a straight line from 0 to 112 degrees, the line of the exact orbit, which gives 9.35 degrees in each orbit."}
 Một quỹ đạo không khép kín. Lực là lực tỉ lệ nghịch với bình phương khoảng cách cộng với một lực phụ nhỏ giảm theo $1/r^3$. Quỹ đạo có $e = 0{,}5$, và lực phụ bằng 5 phần trăm lực chính tại khoảng cách $L^2/(GMm^2)$ (chương trình sims/M1/precession). (a) Mười hai vòng: mỗi vòng gần như một elip, nhưng điểm cận nhật quay, và 13 điểm cận nhật nằm trên một cung $112^\circ$. (b) Góc của điểm cận nhật theo số thứ tự $n$ của vòng. Các chấm của mô phỏng nằm trên đường chính xác, tăng $360^\circ(1/0{,}974\,68 - 1) = 9{,}35^\circ$ mỗi vòng.
@@ -83,13 +83,13 @@ Giải ra $e^2$ và thay lại $p = L^2/(GMm^2)$:
 $$ e^2 = 1 + \frac{2EL^2}{G^2M^2m^3}. $$ {#eq:eccentricity-energy}
 :::
 
-Vậy $e < 1$ khi $E < 0$, $e = 1$ khi $E = 0$, và $e > 1$ khi $E > 0$, như @fig:e-from-energy cho thấy. Các quỹ đạo liên kết của Mục 12.3 là các elip, còn các quỹ đạo không liên kết là các parabol và hypebol. Năng lượng nhỏ nhất với một $L$ cho trước là $E_\text{min} = -G^2M^2m^3/(2L^2)$, ứng với $e = 0$: đường tròn của @eq:circular-radius.
+Vậy $e < 1$ khi $E < 0$, $e = 1$ khi $E = 0$, và $e > 1$ khi $E > 0$, như @fig:e-from-energy cho thấy. Các quỹ đạo liên kết của Mục 12.3 là các elip, còn các [quỹ đạo không liên kết]{.idx key="quỹ đạo!không liên kết"} là các parabol và hypebol. Năng lượng nhỏ nhất với một $L$ cho trước là $E_\text{min} = -G^2M^2m^3/(2L^2)$, ứng với $e = 0$: đường tròn của @eq:circular-radius.
 
 ::: figure fig:e-from-energy {fig=m1-12-e-from-energy width=0.6 alt="A graph of the eccentricity against the energy. It starts at zero at the least energy, rises to one at zero energy and goes on rising above one. Below one the orbits are ellipses, at one a parabola, above one hyperbolas."}
 Tâm sai theo năng lượng với một giá trị của động lượng góc, $e = \sqrt{1 + E/\lvert E_\text{min}\rvert}$. Đường tròn ở $E = E_\text{min}$. Các elip lấp đầy khoảng $E_\text{min} < E < 0$, parabol ở $E = 0$, và các hypebol có $E > 0$.
 :::
 
-Các sao chổi cho thấy toàn bộ khoảng giá trị này. Sao chổi Halley có $e = 0{,}968$: nó vào gần Mặt Trời đến $q = 0{,}575\ \mathrm{au}$, bên trong quỹ đạo của Sao Kim, và ra xa đến $Q = 35{,}3\ \mathrm{au}$, bên ngoài Sao Hải Vương [@sbdb2026]. @fig:halley vẽ quỹ đạo của nó theo đúng tỉ lệ. Thiên thể 1I/'Oumuamua, được phát hiện năm 2017, có $e = 1{,}20$: nó đến từ một ngôi sao khác, đi qua Mặt Trời một lần trên một hypebol, rồi rời đi.
+Các sao chổi cho thấy toàn bộ khoảng giá trị này. [Sao chổi Halley]{.idx key="sao chổi!Halley"} có $e = 0{,}968$: nó vào gần Mặt Trời đến $q = 0{,}575\ \mathrm{au}$, bên trong quỹ đạo của Sao Kim, và ra xa đến $Q = 35{,}3\ \mathrm{au}$, bên ngoài Sao Hải Vương [@sbdb2026]. @fig:halley vẽ quỹ đạo của nó theo đúng tỉ lệ. Thiên thể 1I/'Oumuamua, được phát hiện năm 2017, có $e = 1{,}20$: nó đến từ một ngôi sao khác, đi qua Mặt Trời một lần trên một hypebol, rồi rời đi.
 
 ::: figure fig:halley {fig=m1-12-halley width=0.85 alt="A long, thin ellipse that reaches from a little inside the orbit of the Earth, on the right, to beyond the orbit of Neptune, on the left. Circles for the orbits of the Earth, Mars, Jupiter, Saturn, Uranus and Neptune are centred on the Sun near the right end of the ellipse."}
 Quỹ đạo của sao chổi 1P/Halley, $e = 0{,}968$, từ các yếu tố quỹ đạo của Cơ sở dữ liệu Thiên thể nhỏ của JPL [@sbdb2026], cùng với quỹ đạo của các hành tinh từ Trái Đất đến Sao Hải Vương để so sánh kích thước. Khoảng cách cận nhật là $q = 0{,}575\ \mathrm{au}$ và khoảng cách viễn nhật là $Q = 35{,}3\ \mathrm{au}$. Quỹ đạo của Halley nghiêng $162^\circ$ so với mặt phẳng quỹ đạo của Trái Đất, nên hình vẽ thể hiện đúng kích thước, nhưng không thể hiện đúng các chỗ giao nhau.

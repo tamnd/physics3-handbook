@@ -1,7 +1,7 @@
 ---
 title: Tính bền của cân bằng
 source: content/M1-mechanics/10-statics/05-stability.md
-source_hash: "e0c8808e"
+source_hash: "574bd2ef"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Một vật đang cân bằng có thể mất cân bằng sau một cú đẩy n
 Trong một trường đều, thế năng của một vật là $U = Mgy_\mathrm{cg}$, trong đó $y_\mathrm{cg}$ là độ cao của trọng tâm của nó: tổng các $m_i g y_i$ của các phần bằng $Mg$ nhân với độ cao trung bình. Vì vậy giản đồ năng lượng của một vật mà bạn làm nghiêng là đồ thị độ cao của trọng tâm theo góc nghiêng. Một vị trí cân bằng là một điểm mà tại đó đồ thị này nằm ngang.
 
 ::: definition def:stability-of-equilibrium (Tính bền của cân bằng)
-**Tính bền của cân bằng** cho biết điều gì xảy ra với một vật sau một cú đẩy nhỏ. Cân bằng là bền nếu vật trở về phía vị trí cân bằng, không bền nếu vật đi ra xa nó, và phiếm định nếu vật ở yên tại vị trí mới. Với một vật rắn trong một trường đều, độ cao của trọng tâm quyết định điều này. Cân bằng là bền tại nơi độ cao này có cực tiểu, không bền tại nơi nó có cực đại, và phiếm định tại nơi nó không thay đổi.
+**Tính bền của cân bằng** cho biết điều gì xảy ra với một vật sau một cú đẩy nhỏ. Cân bằng là bền nếu vật trở về phía vị trí cân bằng, [không bền]{.idx key="cân bằng!không bền"} nếu vật đi ra xa nó, và [phiếm định]{.idx key="cân bằng!phiếm định"} nếu vật ở yên tại vị trí mới. Với một vật rắn trong một trường đều, độ cao của trọng tâm quyết định điều này. Cân bằng là bền tại nơi độ cao này có cực tiểu, không bền tại nơi nó có cực đại, và phiếm định tại nơi nó không thay đổi.
 :::
 
 Một cái nón đứng trên đáy thì cân bằng bền, vì mỗi lần nghiêng đều nâng trọng tâm của nó lên. Một cái nón dựng trên đỉnh thì cân bằng không bền, vì mỗi lần nghiêng đều hạ trọng tâm xuống. Một cái nón nằm trên mặt bên thì cân bằng phiếm định: nó lăn, và trọng tâm của nó ở yên một độ cao. Đây là ba trường hợp của @def:stable-equilibrium, với độ cao của trọng tâm đóng vai trò thế năng.
@@ -54,7 +54,7 @@ Bạn có thể xếp sách thành chồng sao cho cuốn trên cùng nhô ra qu
 ::: example ex:book-stack (Độ nhô của một chồng sách)
 Bạn có bốn cuốn sách giống nhau dài $\ell = \qty{20}{cm}$. Cuốn trên cùng có thể nhô ra quá mép bàn bao xa?
 
-*Lời giải.* Gọi cuốn trên cùng là cuốn 1. Tại giới hạn, mỗi nhóm $k$ cuốn trên cùng có trọng tâm tại mép của cuốn $k + 1$ ở dưới nó, hoặc của mặt bàn khi $k = 4$. Cuốn 1 nhô ra $\ell/2$ quá cuốn 2. Hai cuốn trên cùng có trọng tâm tại mép của cuốn 3. Đặt gốc tọa độ ở đó. Cuốn 1 có tâm tại $x_1$, cuốn 2 tại $x_2 = x_1 - \ell/2$, và $(x_1 + x_2)/2 = 0$ cho $x_2 = -\ell/4$: cuốn 2 nhô ra $\ell/4$ quá cuốn 3. Theo cách tương tự, cuốn $k$ nhô ra $\ell/(2k)$ quá cuốn sách hoặc mặt bàn ở dưới nó. Lí do là $k - 1$ cuốn có trọng tâm tại mép và một cuốn có tâm nằm vào trong $\ell/2$ phải có trọng tâm chung tại mép mới. Tổng độ nhô là
+*Lời giải.* Gọi cuốn trên cùng là cuốn 1. Tại giới hạn, mỗi nhóm $k$ cuốn trên cùng có trọng tâm tại mép của cuốn $k + 1$ ở dưới nó, hoặc của mặt bàn khi $k = 4$. Cuốn 1 nhô ra $\ell/2$ quá cuốn 2. Hai cuốn trên cùng có trọng tâm tại mép của cuốn 3. Đặt gốc tọa độ ở đó. Cuốn 1 có tâm tại $x_1$, cuốn 2 tại $x_2 = x_1 - \ell/2$, và $(x_1 + x_2)/2 = 0$ cho $x_2 = -\ell/4$: cuốn 2 nhô ra $\ell/4$ quá cuốn 3. Theo cách tương tự, cuốn $k$ nhô ra $\ell/(2k)$ quá cuốn sách hoặc mặt bàn ở dưới nó. Lí do là $k - 1$ cuốn có trọng tâm tại mép và một cuốn có tâm nằm vào trong $\ell/2$ phải có trọng tâm chung tại mép mới. Tổng [độ nhô]{.idx} là
 $$ \frac{\ell}{2}\left(1 + \frac12 + \frac13 + \frac14\right) = \frac{\ell}{2} \times 2.083 = 1.04\,\ell = \qty{21}{cm} . $$
 Với bốn cuốn sách, cuốn trên cùng nằm ra ngoài mép bàn một đoạn dài hơn chính chiều dài của nó. Trong thực tế bạn để lại vài milimét dự trữ ở mỗi cuốn.
 :::
@@ -63,7 +63,7 @@ Với $n$ cuốn sách, độ nhô là $\tfrac{\ell}{2}\sum_{k=1}^{n} 1/k$. Tổ
 
 ## Tháp Pisa
 
-Tháp Pisa là một tòa tháp xây gần cao $\qty{60}{m}$, trên một móng hình vành khuyên đường kính $\qty{19.6}{m}$. Nó bắt đầu nghiêng trong khi xây, việc xây bắt đầu năm 1173, và độ nghiêng tăng dần trong tám thế kỉ. Năm 1993 tòa tháp nặng $\qty{142}{MN}$, trọng tâm của nó ở cao $\qty{22.6}{m}$ so với móng, và nó nghiêng $5{,}5^\circ$ [@burland2009]. Nếu là một vật rắn trên nền cứng, nó sẽ lật ở $\arctan(9{,}8/22{,}6) = 23^\circ$, như @fig:tipping-angle (c) cho thấy. Thế nhưng năm 1990 tòa tháp bị đóng cửa, vì độ nghiêng của nó tăng nhanh hơn mỗi năm và móng của nó đã gần với sự phá hủy [@burland2009]. Đất dưới tòa tháp là sét mềm và bùn. Khi tòa tháp nghiêng, áp suất dưới phía nam của nó tăng, đất ở đó lún xuống, và tòa tháp nghiêng thêm. Các kĩ sư gọi đây là sự mất ổn định do nghiêng. Mô hình vật rắn của chương này đặt giới hạn ở $23^\circ$; đất đặt giới hạn thấp hơn nhiều, chỉ cao hơn một chút so với độ nghiêng mà tòa tháp đã đạt tới. @fig:pisa-tower cho thấy tòa tháp, trọng tâm và mặt đáy của nó, và @lab:leaning-tower tính tiếp với các con số này.
+[Tháp Pisa]{.idx} là một tòa tháp xây gần cao $\qty{60}{m}$, trên một móng hình vành khuyên đường kính $\qty{19.6}{m}$. Nó bắt đầu nghiêng trong khi xây, việc xây bắt đầu năm 1173, và độ nghiêng tăng dần trong tám thế kỉ. Năm 1993 tòa tháp nặng $\qty{142}{MN}$, trọng tâm của nó ở cao $\qty{22.6}{m}$ so với móng, và nó nghiêng $5{,}5^\circ$ [@burland2009]. Nếu là một vật rắn trên nền cứng, nó sẽ lật ở $\arctan(9{,}8/22{,}6) = 23^\circ$, như @fig:tipping-angle (c) cho thấy. Thế nhưng năm 1990 tòa tháp bị đóng cửa, vì độ nghiêng của nó tăng nhanh hơn mỗi năm và móng của nó đã gần với sự phá hủy [@burland2009]. Đất dưới tòa tháp là sét mềm và bùn. Khi tòa tháp nghiêng, áp suất dưới phía nam của nó tăng, đất ở đó lún xuống, và tòa tháp nghiêng thêm. Các kĩ sư gọi đây là sự mất ổn định do nghiêng. Mô hình vật rắn của chương này đặt giới hạn ở $23^\circ$; đất đặt giới hạn thấp hơn nhiều, chỉ cao hơn một chút so với độ nghiêng mà tòa tháp đã đạt tới. @fig:pisa-tower cho thấy tòa tháp, trọng tâm và mặt đáy của nó, và @lab:leaning-tower tính tiếp với các con số này.
 
 ::: figure fig:pisa-tower {fig=m1-10-pisa-tower width=1}
 Tháp Pisa trong mặt phẳng của độ nghiêng, theo các giá trị đã công bố [@burland2009]. (a) Tòa tháp nghiêng $5{,}5^\circ$, như năm 1993, với trọng tâm ở cao $\qty{22.6}{m}$ so với móng và lệch $\qty{2.2}{m}$ về phía nam so với tâm của mặt đáy, mặt đáy rộng $\qty{19.6}{m}$. (b) Độ nghiêng $23^\circ$ mà tại đó một tòa tháp cứng trên nền cứng sẽ lật. Khi đó đường thẳng đứng đi qua trọng tâm đi qua mép phía nam của mặt đáy.

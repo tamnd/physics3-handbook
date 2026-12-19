@@ -16,7 +16,7 @@ Let the frame S' move at the constant velocity $\mathbf{v}_0$ relative to the fr
 $$ \mathbf{r}' = \mathbf{r} - \mathbf{v}_0 t, \qquad t' = t. $$ {#eq:galilean-transformation}
 :::
 
-The second equation says that the two frames share one time: a clock in the train and a clock on the platform agree. Newton took this as given. At the speeds of this book the error is far too small for a phone or a stopwatch to see. The theory of relativity replaces @eq:galilean-transformation when speeds come near the speed of light.
+The second equation says that the two frames share one time: a clock in the train and a clock on the platform agree. Newton took this as given. At the speeds of this book the error is far too small for a phone or a stopwatch to see. The [theory of relativity]{.idx key="relativity"} replaces @eq:galilean-transformation when speeds come near the speed of light.
 
 ## Velocities add {#sec:velocities-add}
 

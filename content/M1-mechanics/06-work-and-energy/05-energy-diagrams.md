@@ -14,26 +14,26 @@ The left side cannot be negative. So the body can be only where $U(x) \le E$.
 An **energy diagram** of a body that moves along a line is the graph of its potential energy $U(x)$, with a horizontal line at the height of its mechanical energy $E$.
 :::
 
-@fig:energy-diagram-general shows an energy diagram with a well and a hill. At each $x$ the gap from the curve up to the line is the kinetic energy of @eq:kinetic-from-diagram. Where the curve rises above the line, the kinetic energy would be negative, so the body cannot go there.
+@fig:energy-diagram-general shows an energy diagram with a [well]{.idx key="potential well"} and a hill. At each $x$ the gap from the curve up to the line is the kinetic energy of @eq:kinetic-from-diagram. Where the curve rises above the line, the kinetic energy would be negative, so the body cannot go there.
 
 ::: definition def:turning-point (Turning point)
 A **turning point** is a position where $U(x) = E$. There the kinetic energy is zero and the body stops for an instant.
 :::
 
-At a turning point the force $F_x = -\mathrm{d}U/\mathrm{d}x$ of @eq:force-from-u points back into the region where the body may move, because $U$ rises out of that region. So the body turns back. Between two turning points the body moves back and forth for ever, and we call the motion bound. With only one turning point, or none, the body can move off to infinity.
+At a turning point the force $F_x = -\mathrm{d}U/\mathrm{d}x$ of @eq:force-from-u points back into the region where the body may move, because $U$ rises out of that region. So the body turns back. Between two turning points the body moves back and forth for ever, and we call the [motion bound]{.idx key="bound motion"}. With only one turning point, or none, the body can move off to infinity.
 
 ::: figure fig:energy-diagram-general {fig=m1-06-energy-diagram-general width=1 interactive=energy-diagram-general}
 An energy diagram with a wall on the left, a well and a hill. For the energy $E_1$ the body moves back and forth in the well between the turning points $x_1$ and $x_2$. For $E_2$ there are two allowed regions: a body in the well stays there, and a body that comes from the right turns back at $x_4$. For $E_3$, above the hill, the body crosses the hill and turns back only at the wall. The shaded bands are the allowed regions. On the site you drag the line $E$; the turning points follow, and a ball moves in the well.
 :::
 
-The diagram also tells which allowed region a body is in. For $E_2$ in @fig:energy-diagram-general the same energy gives two kinds of motion. The start decides between them, because the body cannot cross the hill between the regions.
+The diagram also tells which [allowed region]{.idx} a body is in. For $E_2$ in @fig:energy-diagram-general the same energy gives two kinds of motion. The start decides between them, because the body cannot cross the hill between the regions.
 
 ## Equilibrium and stability
 
 The force is minus the slope of the curve. Where the curve falls to the right, the force points to the right, so the force always points downhill on the diagram. Where the slope is zero, there is no force, and a body at rest there stays at rest. Such a point $x_0$ is an equilibrium. What happens after a small push depends on the shape of the curve near $x_0$, as @fig:u-second-derivative shows.
 
 ::: definition def:stable-equilibrium (Stable equilibrium)
-An equilibrium $x_0$, where $U'(x_0) = 0$, is a **stable equilibrium** if after a small push the body stays near $x_0$ for all time. It is unstable if a small push can take the body far away.
+An equilibrium $x_0$, where $U'(x_0) = 0$, is a **stable equilibrium** if after a small push the body stays near $x_0$ for all time. It is [unstable]{.idx key="equilibrium!unstable"} if a small push can take the body far away.
 :::
 
 Look at the sign of the second derivative. If $U''(x_0) > 0$, then $U$ has a minimum at $x_0$. On each side the slope points up and away, so the force points back toward $x_0$. A small push gives the body a small kinetic energy, so its energy line lies a little above the bottom of the well. The turning points are close to $x_0$, and the body cannot leave. The equilibrium is stable. If $U''(x_0) < 0$, then $U$ has a maximum, the force points away on each side, and the equilibrium is unstable. If $U''(x_0) = 0$, the test says nothing, and you must look at the shape of $U$ further out. A flat piece of $U$ gives a neutral equilibrium: a body pushed there moves on at constant speed.
@@ -54,7 +54,7 @@ A body of mass $m = \qty{0.50}{kg}$ moves along a line with the potential energy
 
 ## Small oscillations
 
-Near the bottom of any smooth well, the curve looks like a parabola. Taylor's theorem (math3:N1, Chapter 9) makes this exact to second order, and the parabola is the potential energy of a spring.
+Near the bottom of any smooth well, the curve looks like a parabola. [Taylor's theorem]{.idx} (math3:N1, Chapter 9) makes this exact to second order, and the parabola is the potential energy of a spring.
 
 ::: derivation der:small-oscillations (Small oscillations about a minimum)
 Let $x_0$ be a minimum of $U$, with $U'(x_0) = 0$ and $U''(x_0) > 0$. Taylor's theorem gives
@@ -76,10 +76,10 @@ The well $U(x)$ of @ex:cubic-equilibria (black) and the parabola $U(x_0) + \tfra
 ::: model mod:lennard-jones (The Lennard-Jones potential)
 Two atoms of a noble gas at the distance $r$ have the potential energy
 $$ U(r) = 4\varepsilon \left[ \left(\frac{\sigma}{r}\right)^{12} - \left(\frac{\sigma}{r}\right)^{6} \right] . $$ {#eq:lennard-jones}
-The term in $r^{-12}$ is a steep wall: the atoms repel when their electron clouds overlap. The term in $r^{-6}$ is a weak attraction at larger distances. The depth $\varepsilon$ and the size $\sigma$ come from measurements on the gas. For argon $\varepsilon = \qty{1.66e-21}{J}$, which is $k_B \times \qty{120}{K}$, and $\sigma = \qty{0.34}{nm}$ [@rahman1964].
+The term in $r^{-12}$ is a steep wall: the atoms repel when their electron clouds overlap. The term in $r^{-6}$ is a weak attraction at larger distances. The depth $\varepsilon$ and the size $\sigma$ come from measurements on the gas. For [argon]{.idx} $\varepsilon = \qty{1.66e-21}{J}$, which is $k_B \times \qty{120}{K}$, and $\sigma = \qty{0.34}{nm}$ [@rahman1964].
 :::
 
-@fig:lennard-jones shows the potential and its force. The minimum is where $U'(r) = 0$. This gives $r_0 = 2^{1/6}\sigma$, the length of the bond, with $U(r_0) = -\varepsilon$. For $r < r_0$ the force pushes the atoms apart, and for $r > r_0$ it pulls them together.
+@fig:lennard-jones shows the potential and its force. The minimum is where $U'(r) = 0$. This gives $r_0 = 2^{1/6}\sigma$, the [length of the bond]{.idx key="bond length"}, with $U(r_0) = -\varepsilon$. For $r < r_0$ the force pushes the atoms apart, and for $r > r_0$ it pulls them together.
 
 ::: figure fig:lennard-jones {fig=m1-06-lennard-jones width=1}
 (a) The Lennard-Jones potential of two argon atoms, in units of $\varepsilon$, against their distance in units of $\sigma$. The minimum at $r_0 = 2^{1/6}\sigma$ is the bond length, and its depth is $\varepsilon$. The dashed parabola fits the bottom of the well. (b) The force $F_r = -\mathrm{d}U/\mathrm{d}r$ on one atom, in units of $\varepsilon/\sigma$: positive, a push, inside $r_0$, and negative, a pull, outside it.
@@ -112,7 +112,7 @@ $$ T = 2\int_{x_1}^{x_2} \frac{\mathrm{d}x}{\sqrt{2\,(E - U(x))/m}} . $$ {#eq:pe
 
 At the turning points the denominator is zero, but the integral is finite: near a turning point $E - U$ grows in proportion to the distance from it, and $\int \mathrm{d}u/\sqrt{u}$ converges. A program that computes the integral must still treat the ends with care, for example by a change of variable that removes the square root. For a spring, $U = \tfrac12 kx^2$ and $E = \tfrac12 kA^2$, and @eq:period-integral gives
 $$ T = 2\sqrt{\frac{m}{k}}\int_{-A}^{A}\frac{\mathrm{d}x}{\sqrt{A^2 - x^2}} = 2\pi\sqrt{\frac{m}{k}} , $$
-the same for every amplitude $A$. In most other wells the period depends on the amplitude. A pendulum of length $L$ is such a case. Its kinetic energy is $\tfrac12 mL^2\dot\theta^2$, so the angle $\theta$ takes the place of $x$, $mL^2$ takes the place of $m$, and $U = mgL(1 - \cos\theta)$. The same steps give
+the same for every amplitude $A$. In most other wells the period depends on the amplitude. A [pendulum]{.idx sub="period at large amplitude"} of length $L$ is such a case. Its kinetic energy is $\tfrac12 mL^2\dot\theta^2$, so the angle $\theta$ takes the place of $x$, $mL^2$ takes the place of $m$, and $U = mgL(1 - \cos\theta)$. The same steps give
 $$ T = 4\sqrt{\frac{L}{2g}}\int_0^{\theta_0}\frac{\mathrm{d}\theta}{\sqrt{\cos\theta - \cos\theta_0}} , $$
 where $\theta_0$ is the amplitude. @fig:quadrature-period plots this integral. At $30^\circ$ the period is 1.7 percent longer than $2\pi\sqrt{L/g}$, and at $90^\circ$ it is 18 percent longer.
 

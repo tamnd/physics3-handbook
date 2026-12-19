@@ -9,7 +9,7 @@ Push on a door near its free edge, and it swings open with ease. Push with the s
 ::: definition def:torque (Torque)
 A force $\mathbf{F}$ acts at a point whose position from a point O is $\mathbf{r}$. The **torque** of the force about O is
 $$ \boldsymbol{\tau} = \mathbf{r}\times\mathbf{F} . $$ {#eq:torque}
-Its unit is the newton metre, N m.
+Its unit is the [newton metre]{.idx}, N m.
 :::
 
 The size of the cross product is $\tau = rF\sin\phi$, where $\phi$ is the angle between $\mathbf{r}$ and $\mathbf{F}$. @fig:lever-arm shows three ways to read this product. (a) Take the product of the two lengths and the sine of the angle between them. (b) Draw the line of action of the force, the line through the point of action along $\mathbf{F}$. The distance from O to this line is $r_\perp = r\sin\phi$. Then $\tau = r_\perp F$. (c) Split the force into a part along $\mathbf{r}$ and a part $F_\perp = F\sin\phi$ at right angles to it. The part along $\mathbf{r}$ pulls on the pivot and has no torque. Then $\tau = rF_\perp$.
@@ -18,7 +18,7 @@ The size of the cross product is $\tau = rF\sin\phi$, where $\phi$ is the angle 
 Three ways to read the torque of one force about O. (a) $\tau = rF\sin\phi$. (b) $\tau = r_\perp F$, with the lever arm $r_\perp$ from O to the line of action. (c) $\tau = rF_\perp$, with the part of the force at right angles to $\mathbf{r}$.
 :::
 
-We call the distance $r_\perp$ from O to the line of action the **lever arm** of the force. A force has no torque about O if its line of action passes through O. A force that you move along its line of action keeps its torque, because the lever arm does not change.
+We call the distance $r_\perp$ from O to the [line of action]{.idx} the **lever arm** of the force. A force has no torque about O if its line of action passes through O. A force that you move along its line of action keeps its torque, because the lever arm does not change.
 
 The torque is a vector. By the rule of the cross product, it is at right angles to both $\mathbf{r}$ and $\mathbf{F}$, as in @fig:torque-cross-product. Curl the fingers of the right hand in the sense in which the force tries to turn the body about O, and the thumb points along $\boldsymbol{\tau}$. This is the same right-hand rule as for $\boldsymbol{\omega}$ in @fig:right-hand-rule.
 
@@ -64,7 +64,7 @@ The left side contains the torques of the external forces and of the internal fo
 
 So for a rigid body on a fixed axis,
 $$ \tau_{\text{ext},z} = I\alpha . $$ {#eq:tau-i-alpha}
-@eq:tau-i-alpha has the form of the second law. The net external torque takes the place of the net force, the moment of inertia takes the place of the mass, and the angular acceleration takes the place of the acceleration. A body with a large moment of inertia needs a large torque to change its angular velocity.
+@eq:tau-i-alpha has [the form of the second law]{.idx key="Newton's second law!for rotation"}. The net external torque takes the place of the net force, the moment of inertia takes the place of the mass, and the angular acceleration takes the place of the acceleration. A body with a large moment of inertia needs a large torque to change its angular velocity.
 
 ::: figure fig:torque-derivation-particles {fig=m1-08-torque-derivation-particles width=0.65}
 Two particles $i$ and $j$ of a body on the axis O pull on each other with equal and opposite forces along the line between them.
@@ -74,7 +74,7 @@ The assumption about the internal forces holds for the contact forces in a solid
 
 **The torque of the weight.** Gravity acts on each particle of a body. In a uniform field $\mathbf{g}$, the sum of the torques of the weights about O is
 $$ \sum_i \mathbf{r}_i\times m_i\mathbf{g} = \Big(\sum_i m_i\mathbf{r}_i\Big)\times\mathbf{g} = \mathbf{R}_\mathrm{cm}\times M\mathbf{g} , $$
-with @def:centre-of-mass. So the weight of a body has the same torque as one force $M\mathbf{g}$ at the centre of mass. A body on an axis through its centre of mass has no torque from its weight, and it stays at rest in any position. A wheel that always stops with the same point at the bottom is out of balance: its centre of mass is not on the axle.
+with @def:centre-of-mass. So [the weight of a body has the same torque]{.idx key="weight!torque of"} as one force $M\mathbf{g}$ at the centre of mass. A body on an axis through its centre of mass has no torque from its weight, and it stays at rest in any position. A wheel that always stops with the same point at the bottom is out of balance: its centre of mass is not on the axle.
 
 ## Two examples
 
@@ -95,7 +95,7 @@ At $\qty{0.20}{m}$, $\tau = \qty{0.20}{m} \times \qty{10}{N} = \qty{2.0}{N m}$, 
 :::
 
 ::: example ex:atwood-heavy-pulley (An Atwood machine with a heavy pulley)
-A light cord passes over a pulley, a uniform disc of mass $M = \qty{0.50}{kg}$ on a fixed axle without friction. A block of $m_1 = \qty{1.0}{kg}$ hangs on the left and a block of $m_2 = \qty{1.2}{kg}$ on the right, as in @fig:atwood-heavy-pulley. The cord does not slip on the pulley. Find the acceleration of the blocks and the tensions in the two parts of the cord.
+A light cord [passes over a pulley]{.idx key="Atwood machine!with a heavy pulley"}, a uniform disc of mass $M = \qty{0.50}{kg}$ on a fixed axle without friction. A block of $m_1 = \qty{1.0}{kg}$ hangs on the left and a block of $m_2 = \qty{1.2}{kg}$ on the right, as in @fig:atwood-heavy-pulley. The cord does not slip on the pulley. Find the acceleration of the blocks and the tensions in the two parts of the cord.
 
 *Solution.* The pulley turns, so the tensions on its two sides are not equal: their difference gives the torque that speeds it up. We write a second law for each block and @eq:tau-i-alpha for the pulley. The cord does not slip, so a point of the rim moves with the cord: $a = \alpha R$, with @eq:v-omega-r.
 

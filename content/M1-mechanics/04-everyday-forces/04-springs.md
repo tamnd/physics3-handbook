@@ -12,23 +12,23 @@ Hang a spring from a hook and add masses to its lower end, one at a time. Each m
 (a) The force on a steel spring against its stretch, for loads of 0 to 0.60 kg in steps of 50 g. A simulated run, with a reading uncertainty of 1 mm on each stretch. The line is the weighted fit to the first 11 points, with the slope $k = 24.4 \pm 0.1\ \mathrm{N/m}$. Past about 5 N the spring passes its elastic limit, and the last two points lie to the right of the line. (b) The stretch minus the stretch of the fit, in mm, with the error bars of 1 mm. The first 11 points scatter about zero within their bars.
 :::
 
-Up to about 5 N the points lie on a straight line through the origin. A double load gives a double stretch. This is the rule that Robert Hooke published in 1678.
+Up to about 5 N the points lie on a straight line through the origin. A double load gives a double stretch. This is the rule that [Robert Hooke]{.idx key="Hooke, Robert"} published in 1678.
 
 ::: model mod:hooke (Hooke's law) {lean="none: an empirical model of a spring; the evidence is the record of fig:hooke-data"}
 **Hooke's law**: a spring whose free end is moved by $x$ from its relaxed position pulls the end back with the force
 $$ F_x = -kx. $$ {#eq:hooke}
-The **spring constant** $k > 0$ is a property of the spring, in N/m. The model assumes that the spring has no mass, that it is inside its elastic limit, and that it is at rest or changes slowly.
+The **spring constant** $k > 0$ is a property of the spring, in N/m. The model assumes that the spring has no mass, that it is inside its [elastic limit]{.idx}, and that it is at rest or changes slowly.
 :::
 
 The minus sign gives the direction. Stretch the spring ($x > 0$) and it pulls back toward $-x$. Compress it ($x < 0$) and it pushes out toward $+x$. In both cases the force points back to the relaxed position. A stiff spring has a large $k$, and a soft spring has a small $k$. The fit in @fig:hooke-data gives $k = 24.4 \pm 0.1\ \mathrm{N/m}$ for its spring: the force increases by 24.4 N for each metre of stretch, which is 0.244 N for each centimetre.
 
-Why does the law hold at all? A spring at its relaxed length is at equilibrium: its force there is zero. For any force that changes smoothly with $x$, the first term of its Taylor series about the equilibrium is $F_x \approx F_x'(0)\,x$. So close enough to equilibrium, every smooth force is a Hooke force, with $k = -F_x'(0)$. The same argument holds for the bonds between atoms, for a stretched rubber band and for a bent ruler. This is why Hooke's law appears in so many places, and also why it holds only for small displacements.
+Why does the law hold at all? A spring at its relaxed length is at equilibrium: its force there is zero. For any force that changes smoothly with $x$, the first term of its [Taylor series]{.idx} about the equilibrium is $F_x \approx F_x'(0)\,x$. So close enough to equilibrium, every smooth force is a Hooke force, with $k = -F_x'(0)$. The same argument holds for the bonds between atoms, for a stretched rubber band and for a bent ruler. This is why Hooke's law appears in so many places, and also why it holds only for small displacements.
 
 *The elastic limit.* Past the elastic limit, the steel of the coils starts to flow. The stretch grows faster than the force, and the spring does not return to its relaxed length when you take the load off. A spring scale is useful only below this limit, and a good scale has a stop that keeps it there.
 
 ## The spring scale
 
-A spring scale is a spring with a pointer and a ruler, as in @fig:spring-scale. The spring pulls on the load, and by the third law the load pulls on the hook of the spring with the same force. The load hangs at rest, so this force equals its weight. Hooke's law makes the marks of the ruler equally spaced, so you can calibrate the scale with two loads and draw the other marks with a ruler.
+A [spring scale]{.idx} is a spring with a pointer and a ruler, as in @fig:spring-scale. The spring pulls on the load, and by the third law the load pulls on the hook of the spring with the same force. The load hangs at rest, so this force equals its weight. Hooke's law makes the marks of the ruler equally spaced, so you can calibrate the scale with two loads and draw the other marks with a ruler.
 
 ::: figure fig:spring-scale {fig=m1-04-spring-scale width=0.6}
 (a) A spring scale with $k = \qty{100}{N/m}$ and a load of 0.50 kg. The marks are 1 cm apart, one for each newton, and the pointer is at 4.9 N. (b) The free-body diagram of the load: the weight $\mathbf{F}_g$ and the pull of the spring $\mathbf{F}_\text{spring}$ are equal and opposite.
@@ -38,7 +38,7 @@ A scale measures the force on its hook, not a mass. A scale marked in kilograms 
 
 ## Springs in series and in parallel
 
-Two springs can share a load in two ways, as in @fig:springs-series-parallel. In series, one hangs from the other. In parallel, they hang side by side and both hold the same bar.
+Two springs can share a load in two ways, as in @fig:springs-series-parallel. [In series]{.idx key="spring!in series"}, one hangs from the other. [In parallel]{.idx key="spring!in parallel"}, they hang side by side and both hold the same bar.
 
 ::: figure fig:springs-series-parallel {fig=m1-04-springs-series-parallel width=0.9}
 (a) Two springs in series hold a load: both carry the full force $F$, and their stretches add. (b) Two springs in parallel hold a bar that stays level: both have the same stretch $x$, and their forces add. In each case the pair acts as one spring with the constant $k$ shown below it.
@@ -70,14 +70,14 @@ The total stretch is 16.35 cm. @eq:springs-series gives $1/k = 1/200 + 1/300 = 1
 
 Put a block of mass $m$ on a level table with no friction, and fix it to a wall with a spring, as in @fig:mass-on-spring. Pull the block out and let it go. The weight and the normal force cancel, and the only horizontal force is the spring force. With $x$ measured from the relaxed position, Newton's second law gives
 $$ m\ddot{x} = -kx. $$ {#eq:oscillator}
-You met this equation in school as the equation of simple harmonic motion (S17). Its solution is a cosine.
+You met this equation in school as the equation of [simple harmonic motion]{.idx} (S17). Its solution is a cosine.
 
 ::: derivation der:oscillator-solution (The motion of a mass on a spring)
 <!-- phb:allow U003 A is the amplitude, a length, not an area -->
 Try $x(t) = A\cos(\omega t - \varphi)$, with constants $A$, $\omega$ and $\varphi$. Its derivatives are $\dot{x} = -A\omega\sin(\omega t - \varphi)$ and $\ddot{x} = -A\omega^2\cos(\omega t - \varphi) = -\omega^2 x$. Put this into @eq:oscillator: $-m\omega^2 x = -kx$ for all $t$. This holds when
 $$ \omega = \sqrt{\frac{k}{m}}. $$ {#eq:oscillator-omega}
 <!-- phb:allow U003 A is the amplitude, a length, not an area -->
-So $x(t) = A\cos(\omega t - \varphi)$ solves $m\ddot{x} = -kx$ for every amplitude $A$ and every phase $\varphi$. The position and the velocity at $t = 0$ fix $A$ and $\varphi$. The motion repeats after the period $T = 2\pi/\omega = 2\pi\sqrt{m/k}$.
+So $x(t) = A\cos(\omega t - \varphi)$ solves $m\ddot{x} = -kx$ for every [amplitude]{.idx} $A$ and every phase $\varphi$. The position and the velocity at $t = 0$ fix $A$ and $\varphi$. The motion repeats after the [period]{.idx sub="of a mass on a spring"} $T = 2\pi/\omega = 2\pi\sqrt{m/k}$.
 :::
 
 ::: lean der:oscillator-solution

@@ -35,7 +35,7 @@ The **normal force** $\mathbf{F}_N$ is the force that a surface exerts on a body
 
 How does a table know how hard to push? The table is not rigid. Under the book its top bends by a small amount, far too small to see, and the atoms of its surface move closer to the atoms below them. The bent table pushes back, as a compressed spring does. The table bends until its push equals what the book needs to stay at rest. A stiff surface reaches this push with a small bend, and a soft cushion with a large one, but the push is the same.
 
-So the normal force has no formula of its own. It is a constraint force: it takes the value that keeps the body from moving into the surface. You find it from Newton's second law, after you know the motion. @fig:normal-adjusts shows three cases for a book of mass 1.0 kg. The book is at rest each time, so the net force is zero, and the normal force changes from case to case.
+So the normal force has no formula of its own. It is a [constraint force]{.idx}: it takes the value that keeps the body from moving into the surface. You find it from Newton's second law, after you know the motion. @fig:normal-adjusts shows three cases for a book of mass 1.0 kg. The book is at rest each time, so the net force is zero, and the normal force changes from case to case.
 
 ::: figure fig:normal-adjusts {fig=m1-04-normal-adjusts width=1.0}
 <!-- phb:allow U008 9.81 N is the weight of the book of 1.0 kg, not the constant g -->
@@ -51,13 +51,13 @@ The weight and the normal force on a book at rest have the same size and opposit
 
 ## Apparent weight
 
-You cannot feel your weight. You feel the forces of the surfaces that hold you up: the floor on your feet, the chair on your body. A bathroom scale measures the same thing. A spring inside it is compressed by the force on its plate, and the display shows this force divided by $g$, in kilograms. So the scale measures the normal force on you, not your weight.
+You cannot feel your weight. You feel the forces of the surfaces that hold you up: the floor on your feet, the chair on your body. A [bathroom scale]{.idx} measures the same thing. A spring inside it is compressed by the force on its plate, and the display shows this force divided by $g$, in kilograms. So the scale measures the normal force on you, not your weight.
 
 ::: definition def:apparent-weight (Apparent weight)
 The **apparent weight** of a body is the size of the force with which a support holds it up. For a body on a scale it is the normal force $F_N$ of the scale.
 :::
 
-In a room at rest the two are equal. In a lift that accelerates they are not. Take the axis $y$ up, and let the lift have the acceleration $a_y$. The forces on you are your weight $-mg$ and the normal force $F_N$ of the scale, so Newton's second law gives $F_N - mg = m a_y$, or
+In a room at rest the two are equal. In a [lift]{.idx sub="apparent weight in a"} that accelerates they are not. Take the axis $y$ up, and let the lift have the acceleration $a_y$. The forces on you are your weight $-mg$ and the normal force $F_N$ of the scale, so Newton's second law gives $F_N - mg = m a_y$, or
 $$ F_N = m\,(g + a_y). $$ {#eq:apparent-weight}
 When the lift speeds up on its way up, $a_y > 0$ and the scale reads more than your mass. When it slows down on its way up, $a_y < 0$ and the scale reads less. @fig:lift-scale shows the record of a ride.
 

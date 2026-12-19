@@ -1,7 +1,7 @@
 ---
 title: Mômen quán tính
 source: content/M1-mechanics/08-rotation/02-moment-of-inertia.md
-source_hash: "20dc5606"
+source_hash: "9d5366ef"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -53,17 +53,17 @@ Một vật thật không phải là một tập hợp điểm. Khối lượng 
 $$ I = \int r^2\,\mathrm{d}m . $$ {#eq:moment-of-inertia-integral}
 Để tính tích phân, ta chọn các phần mà toàn bộ khối lượng của chúng ở cùng một khoảng cách đến trục, hoặc gần như vậy. Với một vật đồng chất, khối lượng của một phần bằng khối lượng riêng nhân với độ dài, diện tích hoặc thể tích của nó. Tính đối xứng của vật cho ta biết cách chia vật.
 
-**Thanh mảnh đối với trục qua tâm.** Một thanh đồng chất có khối lượng $M$ và chiều dài $L$, và trục đi qua tâm của thanh, vuông góc với thanh. Đặt trục $x$ dọc theo thanh, với $x = 0$ ở tâm, như trong @fig:i-rod-strips. Một đoạn dài $\mathrm{d}x$ có khối lượng $\mathrm{d}m = (M/L)\,\mathrm{d}x$, và nó ở khoảng cách $|x|$ đến trục. Vậy
+**Thanh mảnh đối với trục qua tâm.** Một [thanh đồng chất]{.idx key="mômen quán tính!của thanh mảnh"} có khối lượng $M$ và chiều dài $L$, và trục đi qua tâm của thanh, vuông góc với thanh. Đặt trục $x$ dọc theo thanh, với $x = 0$ ở tâm, như trong @fig:i-rod-strips. Một đoạn dài $\mathrm{d}x$ có khối lượng $\mathrm{d}m = (M/L)\,\mathrm{d}x$, và nó ở khoảng cách $|x|$ đến trục. Vậy
 $$ I = \int_{-L/2}^{L/2} x^2\,\frac{M}{L}\,\mathrm{d}x = \frac{M}{L}\left[\frac{x^3}{3}\right]_{-L/2}^{L/2} = \frac{1}{12}ML^2 . $$ {#eq:i-rod-centre}
 
 ::: figure fig:i-rod-strips {fig=m1-08-i-rod-strips width=0.8}
 Một thanh mảnh dài $L$ với trục đi qua tâm. Đoạn dài $\mathrm{d}x$ ở khoảng cách $x$ đến trục có khối lượng $(M/L)\,\mathrm{d}x$.
 :::
 
-**Vành mỏng đối với trục của nó.** Toàn bộ khối lượng của một vành mỏng bán kính $R$ ở khoảng cách $R$ đến trục của vành. Vậy $I = \int R^2\,\mathrm{d}m = R^2\int\mathrm{d}m = MR^2$. Điều này cũng đúng cho một ống mỏng đối với trục của nó: chiều dài dọc theo trục không làm thay đổi các khoảng cách.
+**Vành mỏng đối với trục của nó.** Toàn bộ khối lượng của một [vành mỏng]{.idx key="mômen quán tính!của vành mỏng"} bán kính $R$ ở khoảng cách $R$ đến trục của vành. Vậy $I = \int R^2\,\mathrm{d}m = R^2\int\mathrm{d}m = MR^2$. Điều này cũng đúng cho một ống mỏng đối với trục của nó: chiều dài dọc theo trục không làm thay đổi các khoảng cách.
 
 ::: example ex:disc-inertia (Mômen quán tính của một đĩa)
-Tìm mômen quán tính của một đĩa đồng chất khối lượng $M$ và bán kính $R$ đối với trục đi qua tâm và vuông góc với đĩa.
+Tìm mômen quán tính của một [đĩa đồng chất]{.idx key="mômen quán tính!của đĩa"} khối lượng $M$ và bán kính $R$ đối với trục đi qua tâm và vuông góc với đĩa.
 
 *Lời giải.* Chia đĩa thành các vành mỏng, như trong @fig:i-disc-rings. Toàn bộ khối lượng của vành bán kính $r$ và bề rộng $\mathrm{d}r$ ở khoảng cách $r$ đến trục.
 
@@ -77,7 +77,7 @@ $$ I = \int_0^R r^2\,\sigma\,2\pi r\,\mathrm{d}r = 2\pi\sigma\,\frac{R^4}{4} = \
 Một đĩa bán kính $R$ được chia thành các vành mỏng. Toàn bộ khối lượng của vành bán kính $r$ và bề rộng $\mathrm{d}r$ ở khoảng cách $r$ đến trục.
 :::
 
-**Vỏ cầu mỏng đối với một đường kính.** Một vỏ cầu mỏng khối lượng $M$ và bán kính $R$ có tâm ở gốc tọa độ, như trong @fig:i-sphere-shells (a). Một phần $\mathrm{d}m$ tại điểm $(x, y, z)$ ở khoảng cách $\sqrt{x^2 + y^2}$ đến trục $z$, nên $I_z = \int(x^2 + y^2)\,\mathrm{d}m$. Tương tự, $I_x = \int(y^2 + z^2)\,\mathrm{d}m$ và $I_y = \int(x^2 + z^2)\,\mathrm{d}m$. Vỏ cầu trông như nhau đối với mỗi trục, nên ba giá trị này bằng nhau. Cộng chúng lại:
+**Vỏ cầu mỏng đối với một đường kính.** Một [vỏ cầu mỏng]{.idx key="mômen quán tính!của vỏ cầu"} khối lượng $M$ và bán kính $R$ có tâm ở gốc tọa độ, như trong @fig:i-sphere-shells (a). Một phần $\mathrm{d}m$ tại điểm $(x, y, z)$ ở khoảng cách $\sqrt{x^2 + y^2}$ đến trục $z$, nên $I_z = \int(x^2 + y^2)\,\mathrm{d}m$. Tương tự, $I_x = \int(y^2 + z^2)\,\mathrm{d}m$ và $I_y = \int(x^2 + z^2)\,\mathrm{d}m$. Vỏ cầu trông như nhau đối với mỗi trục, nên ba giá trị này bằng nhau. Cộng chúng lại:
 $$ 3I = \int 2(x^2 + y^2 + z^2)\,\mathrm{d}m = 2R^2\int\mathrm{d}m = 2MR^2 , $$
 vì mỗi phần của vỏ cầu ở khoảng cách $R$ đến tâm. Vậy $I = \tfrac23 MR^2$ cho một vỏ cầu mỏng đối với một đường kính bất kì.
 
@@ -86,7 +86,7 @@ vì mỗi phần của vỏ cầu ở khoảng cách $R$ đến tâm. Vậy $I =
 :::
 
 ::: derivation der:ball-inertia (Mômen quán tính của một quả cầu đặc)
-Một quả cầu đồng chất có khối lượng $M$, bán kính $R$ và khối lượng riêng $\rho_m = M/(\tfrac43\pi R^3)$. Chia nó thành các vỏ cầu mỏng, như trong @fig:i-sphere-shells (b). Vỏ cầu bán kính $r$ và bề dày $\mathrm{d}r$ có khối lượng $\mathrm{d}m = \rho_m\,4\pi r^2\,\mathrm{d}r$. Theo kết quả cho vỏ cầu mỏng, nó đóng góp $\tfrac23 r^2\,\mathrm{d}m$ vào mômen quán tính đối với một đường kính. Vậy
+Một [quả cầu đồng chất]{.idx key="mômen quán tính!của quả cầu đặc"} có khối lượng $M$, bán kính $R$ và khối lượng riêng $\rho_m = M/(\tfrac43\pi R^3)$. Chia nó thành các vỏ cầu mỏng, như trong @fig:i-sphere-shells (b). Vỏ cầu bán kính $r$ và bề dày $\mathrm{d}r$ có khối lượng $\mathrm{d}m = \rho_m\,4\pi r^2\,\mathrm{d}r$. Theo kết quả cho vỏ cầu mỏng, nó đóng góp $\tfrac23 r^2\,\mathrm{d}m$ vào mômen quán tính đối với một đường kính. Vậy
 $$ I = \int_0^R \tfrac23 r^2\,\rho_m\,4\pi r^2\,\mathrm{d}r = \frac{8\pi\rho_m}{3}\,\frac{R^5}{5} . $$
 Thay $\rho_m$ vào:
 $$ I = \frac{8\pi}{15}\,\frac{3M}{4\pi R^3}\,R^5 = \frac25 MR^2 . $$ {#eq:i-ball}
@@ -117,7 +117,7 @@ Với một đĩa, $k = \sqrt{1/2}\,R = 0{,}71R$: một vành bán kính $0{,}71
 (a) Một đĩa bán kính $R$ và một vành mỏng bán kính $k = 0{,}71R$ có cùng khối lượng và cùng mômen quán tính. (b) Tỉ số $k/R$ của năm vật. Trái Đất có giá trị thấp nhất, vì khối lượng của nó tập trung về phía tâm.
 :::
 
-Trái Đất là một phép thử tốt. Nếu Trái Đất có cùng khối lượng riêng ở mọi nơi, mômen quán tính đối với trục của nó sẽ là $0{,}4MR^2$. Nhưng lõi sắt đặc hơn nhiều so với đá của lớp phủ. Mô hình PREM về cấu trúc bên trong Trái Đất [@dziewonski1981] cho khối lượng riêng ở mỗi độ sâu. Tích phân của @der:ball-inertia với khối lượng riêng này cho $I = 0{,}331MR^2$, tức $k = 0{,}575R$. Các nhà thiên văn tìm được giá trị gần như vậy từ độ dẹt của Trái Đất và sự tuế sai chậm của trục quay, một chủ đề của Chương 9. Vậy mômen quán tính cho ta biết về bên trong Trái Đất, nơi không ai có thể đến.
+[Trái Đất]{.idx key="mômen quán tính!của Trái Đất"} là một phép thử tốt. Nếu Trái Đất có cùng khối lượng riêng ở mọi nơi, mômen quán tính đối với trục của nó sẽ là $0{,}4MR^2$. Nhưng lõi sắt đặc hơn nhiều so với đá của lớp phủ. Mô hình PREM về cấu trúc bên trong Trái Đất [@dziewonski1981] cho khối lượng riêng ở mỗi độ sâu. Tích phân của @der:ball-inertia với khối lượng riêng này cho $I = 0{,}331MR^2$, tức $k = 0{,}575R$. Các nhà thiên văn tìm được giá trị gần như vậy từ độ dẹt của Trái Đất và sự tuế sai chậm của trục quay, một chủ đề của Chương 9. Vậy mômen quán tính cho ta biết về bên trong Trái Đất, nơi không ai có thể đến.
 
 ::: check chk:moment-of-inertia
 1. Hai quả cầu nhỏ, mỗi quả $\qty{0.50}{kg}$, gắn ở hai đầu một thanh nhẹ dài $\qty{0.60}{m}$. Tìm $I$ đối với trục đi qua tâm của thanh và vuông góc với thanh.

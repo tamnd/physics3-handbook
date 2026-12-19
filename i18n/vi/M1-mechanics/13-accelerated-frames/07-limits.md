@@ -1,7 +1,7 @@
 ---
 title: Giới hạn của cơ học Newton
 source: content/M1-mechanics/13-accelerated-frames/07-limits.md
-source_hash: "65b693c6"
+source_hash: "a4ba839f"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Trong cơ học Newton, động lượng của một vật là $m\mathbf{v}$, v�
 
 $$ \mathbf{p} = \gamma m\mathbf{v}, \qquad \gamma = \frac{1}{\sqrt{1 - v^2/c^2}}. $$ {#eq:lorentz-factor}
 
-Hệ số Lorentz $\gamma$ bằng 1 khi vật đứng yên và tăng không giới hạn khi $v$ tiến gần $c$. Vì thế không vật nào có khối lượng đạt tới $c$. Với một vật chậm, $\gamma - 1$ xấp xỉ $v^2/2c^2$, và động lượng của Newton là một phép gần đúng tốt.
+[Hệ số Lorentz]{.idx key="hệ số Lorentz"} $\gamma$ bằng 1 khi vật đứng yên và tăng không giới hạn khi $v$ tiến gần $c$. Vì thế không vật nào có khối lượng đạt tới $c$. Với một vật chậm, $\gamma - 1$ xấp xỉ $v^2/2c^2$, và động lượng của Newton là một phép gần đúng tốt.
 
 ::: example ex:momentum-correction (Hiệu chỉnh động lượng của một ô tô và của một electron)
 Tìm $\gamma - 1$, phần mà động lượng theo thuyết tương đối lớn hơn $m v$, cho một ô tô với $v = \qty{30}{m/s}$ và cho một electron với $v = 0{,}1c$.
@@ -36,7 +36,7 @@ Tốc độ của một electron theo động năng $K$ của nó, trên thang l
 
 ## Đồng hồ trên quỹ đạo {#sec:gps-clocks}
 
-Các vệ tinh của Hệ thống Định vị Toàn cầu (GPS) mang đồng hồ nguyên tử. Một máy thu tìm vị trí của nó từ các thời điểm tín hiệu của bốn vệ tinh trở lên tới nơi. Sai 1 ns về thời gian là sai 30 cm về khoảng cách, vì ánh sáng đi được 30 cm trong 1 ns. Cơ học Newton có một thời gian chung cho mọi đồng hồ. Thuyết tương đối có hai hiệu chỉnh cho nó.
+Các vệ tinh của [Hệ thống Định vị Toàn cầu]{.idx} (GPS) mang [đồng hồ nguyên tử]{.idx}. Một máy thu tìm vị trí của nó từ các thời điểm tín hiệu của bốn vệ tinh trở lên tới nơi. Sai 1 ns về thời gian là sai 30 cm về khoảng cách, vì ánh sáng đi được 30 cm trong 1 ns. Cơ học Newton có một thời gian chung cho mọi đồng hồ. Thuyết tương đối có hai hiệu chỉnh cho nó.
 
 Một đồng hồ chuyển động với tốc độ $v$ chạy chậm đi một phần $v^2/2c^2$ (Tập R1). Một đồng hồ ở cao hơn trong trường hấp dẫn của Trái Đất chạy nhanh hơn (Tập R2). Xét một đồng hồ cách tâm $r$ và một đồng hồ trên mặt đất cách tâm $R$. Đồng hồ ở cao hơn chạy nhanh thêm một phần $(GM_E/c^2)(1/R - 1/r)$. Hai phần đó là
 
@@ -66,7 +66,7 @@ Phần nhanh thêm mỗi ngày của một đồng hồ GPS so với một đồ
 
 ## Điểm cận nhật của Sao Thủy {#sec:mercury}
 
-Theo Chương 12, một hành tinh chỉ chịu lực hút của Mặt Trời chuyển động trên một elip không quay. Các hành tinh khác cũng hút, nên elip của mỗi hành tinh quay chậm. Điểm của quỹ đạo gần Mặt Trời nhất, điểm cận nhật, chuyển động quanh Mặt Trời. Với Sao Thủy, độ quay đo được là khoảng 575 giây cung mỗi thế kỉ so với các ngôi sao. Lực hấp dẫn Newton với lực hút của các hành tinh khác cho khoảng 532. Năm 1859, Urbain Le Verrier nhận ra rằng phần chênh lệch không thể giải thích được. Ngày nay nó là 43 giây cung mỗi thế kỉ.
+Theo Chương 12, một hành tinh chỉ chịu lực hút của Mặt Trời chuyển động trên một elip không quay. Các hành tinh khác cũng hút, nên elip của mỗi hành tinh quay chậm. Điểm của quỹ đạo gần Mặt Trời nhất, điểm cận nhật, chuyển động quanh Mặt Trời. Với [Sao Thủy]{.idx key="Sao Thủy!điểm cận nhật của"}, độ quay đo được là khoảng 575 giây cung mỗi thế kỉ so với các ngôi sao. Lực hấp dẫn Newton với lực hút của các hành tinh khác cho khoảng 532. Năm 1859, [Urbain Le Verrier]{.idx key="Le Verrier, Urbain"} nhận ra rằng phần chênh lệch không thể giải thích được. Ngày nay nó là 43 giây cung mỗi thế kỉ.
 
 Thuyết tương đối rộng (Tập R2) giải thích được nó. Trong mỗi vòng, quỹ đạo quay một góc
 
@@ -88,7 +88,7 @@ Cơ học lượng tử (Tập Q1) cho mỗi vật một bước sóng $h/(m v)$
 
 ## Cơ học Newton đúng ở đâu {#sec:newton-domain}
 
-Cơ học Newton không sai. Nó là giới hạn của thuyết tương đối khi $v/c$ và $GM/(rc^2)$ nhỏ, và là giới hạn của cơ học lượng tử khi bước sóng $h/(mv)$ nhỏ so với kích thước của chuyển động. Trong miền đó, sai số của nó nhỏ như những con số này. @fig:newton-domain-map vẽ miền đó trên một bản đồ tốc độ theo kích thước.
+Cơ học Newton không sai. Nó là giới hạn của thuyết tương đối khi $v/c$ và $GM/(rc^2)$ nhỏ, và là giới hạn của [cơ học lượng tử]{.idx} khi bước sóng $h/(mv)$ nhỏ so với kích thước của chuyển động. Trong miền đó, sai số của nó nhỏ như những con số này. @fig:newton-domain-map vẽ miền đó trên một bản đồ tốc độ theo kích thước.
 
 | Trường hợp | Con số nhỏ | Độ lớn |
 | --- | --- | --- |

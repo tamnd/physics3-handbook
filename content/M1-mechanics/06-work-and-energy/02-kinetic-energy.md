@@ -62,7 +62,7 @@ $$ v = \sqrt{2gh} = \sqrt{2 \times \const{g} \times \qty{20}{m}} = \qty{19.8}{m/
 
 ## Braking distance
 
-A car brakes hard on a flat dry road. The wheels lock, or the anti-lock brakes hold them close to the limit, and the road pushes back on the tyres with a friction force of about $\mu mg$. @fig:braking-fbd shows the free-body diagram.
+A car brakes hard on a flat dry road. The wheels lock, or the [anti-lock brakes]{.idx key="anti-lock brake"} hold them close to the limit, and the road pushes back on the tyres with a friction force of about $\mu mg$. @fig:braking-fbd shows the free-body diagram.
 
 ::: figure fig:braking-fbd {fig=m1-06-braking-fbd width=0.9}
 (a) A car brakes on a flat road. (b) Its free-body diagram as a point: the weight $\mathbf{F}_g$, the normal force $\mathbf{F}_N$ of the road and the friction $\mathbf{F}_f$ against the motion. Only friction does work.
@@ -79,7 +79,7 @@ $$ d = \frac{v_0^2}{2\mu g} = \frac{(\qty{30}{m/s})^2}{2 \times 0.7 \times \cons
 *Check.* The units are $\mathrm{m^2/s^2}$ over $\mathrm{m/s^2}$, which is metres. The mass cancels: a heavy truck with the same tyres and the same $\mu$ stops in the same distance.
 :::
 
-@eq:braking-distance holds the main lesson of road safety. The braking distance grows as the square of the speed. @fig:braking-distance-vs-v plots it. Twice the speed needs four times the distance. At \qty{25}{m/s} instead of \qty{30}{m/s} the distance falls from \qty{65.5}{m} to \qty{45.5}{m}. Suppose that a car which brakes from \qty{25}{m/s} stops right in front of a child. If the same car brakes at the same place from \qty{30}{m/s}, it still moves at $\sqrt{30^2 - 25^2} = \qty{16.6}{m/s}$, about \qty{60}{km/h}, when it reaches the child.
+@eq:braking-distance holds the main lesson of road safety. The [braking distance]{.idx} grows as the square of the speed. @fig:braking-distance-vs-v plots it. Twice the speed needs four times the distance. At \qty{25}{m/s} instead of \qty{30}{m/s} the distance falls from \qty{65.5}{m} to \qty{45.5}{m}. Suppose that a car which brakes from \qty{25}{m/s} stops right in front of a child. If the same car brakes at the same place from \qty{30}{m/s}, it still moves at $\sqrt{30^2 - 25^2} = \qty{16.6}{m/s}$, about \qty{60}{km/h}, when it reaches the child.
 
 ::: figure fig:braking-distance-vs-v {fig=m1-06-braking-distance-vs-v width=0.9}
 The braking distance $d = v_0^2/(2\mu g)$ against the starting speed for a dry road ($\mu = 0.7$) and a wet road ($\mu = 0.4$), without the reaction time of the driver. The distance grows as the square of the speed.
