@@ -1,0 +1,4 @@
+# The labels of figs/M1/m1-07-collide-snapshot.py in Vietnamese.
+'(a)~start': '(a)~lúc đầu'
+'(b)~after 200 collisions': '(b)~sau 200 va chạm'
+'Two square boxes, each with 30 small discs and an arrow on each disc for its velocity. (a) At the start all arrows have the same length and point in random directions. (b) After 200 elastic collisions the arrows have many different lengths. The fastest disc moves at about 2.2 times the first speed, and the slowest at less than 0.1 times it.': 'Hai hộp vuông, mỗi hộp có 30 đĩa nhỏ và trên mỗi đĩa có một mũi tên chỉ vận tốc của nó. (a) Lúc đầu mọi mũi tên dài bằng nhau và chỉ theo các hướng ngẫu nhiên. (b) Sau 200 va chạm đàn hồi các mũi tên có nhiều độ dài khác nhau. Đĩa nhanh nhất chuyển động với tốc độ khoảng 2,2 lần tốc độ ban đầu, và đĩa chậm nhất nhỏ hơn 0,1 lần tốc độ đó.'

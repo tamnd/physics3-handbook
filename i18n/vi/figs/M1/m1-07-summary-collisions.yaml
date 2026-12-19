@@ -1,0 +1,7 @@
+# The labels of figs/M1/m1-07-summary-collisions.py in Vietnamese.
+'$0.5$': '$0{,}5$'
+'sticky': 'va chạm mềm'
+'inelastic': 'không đàn hồi'
+'elastic': 'đàn hồi'
+'$\beta \approx 3.5$': '$\beta \approx 3{,}5$'
+'Three panels. (a) A graph of the part of the energy K rel that a collision loses, against the coefficient of restitution e from 0 to 1. The curve 1 minus e squared falls from 1 at e equal to 0, sticky, through the inelastic collisions, to 0 at e equal to 1, elastic. (b) The velocity diagram: the arrow v cm ends at the centre C of a circle. The arrow v 1f goes from the start of v cm to a point on the circle, at the angle theta prime from C. (c) Top: a probe meets a planet that moves at U head on, comes in at v and leaves the other way at v plus 2U. Bottom: a bar of the momentum of the DART impact, one part from DART and beta minus 1 parts from the ejecta, about 3.5 in total.': 'Ba hình. (a) Đồ thị phần năng lượng K rel mà một va chạm mất đi, theo hệ số phục hồi e từ 0 đến 1. Đường cong 1 trừ e bình phương giảm từ 1 tại e bằng 0, va chạm mềm, qua các va chạm không đàn hồi, đến 0 tại e bằng 1, đàn hồi. (b) Giản đồ vận tốc: mũi tên v cm kết thúc tại tâm C của một đường tròn. Mũi tên v 1f đi từ gốc của v cm đến một điểm trên đường tròn, theo góc theta phẩy nhìn từ C. (c) Trên: một tàu thăm dò gặp trực diện một hành tinh chuyển động với U, đến với v và rời đi theo chiều ngược lại với v cộng 2U. Dưới: một cột động lượng của va chạm DART, một phần từ DART và beta trừ 1 phần từ vật chất bắn ra, tổng cộng khoảng 3,5.'

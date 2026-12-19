@@ -208,5 +208,5 @@ The same steps with the indices 1 and 2 exchanged give $v_{2\mathrm{f}}$. For th
 :::
 
 ::: solution exr:dart-density
-(a) The mass of Dimorphos is proportional to its density, so $\Delta v_0$ is inversely proportional to it, and $\beta = \Delta v/\Delta v_0$ is proportional to it. At $\qty{2400}{kg/m^3}$, $\beta = 2.71/0.769 = 3.53$. At $\qty{1500}{kg/m^3}$, $\beta = 3.53 \times 1500/2400 = 2.20$. At $\qty{3300}{kg/m^3}$, $\beta = 3.53 \times 3300/2400 = 4.85$. (b) $\beta = 1$ at $2400/3.53 = \qty{680}{kg/m^3}$. Rock has a density of 2500 to 3500. A pile of loose rocks with half of its volume empty still has more than 1200. So the ejecta certainly added to the push.
+(a) The mass of Dimorphos is proportional to its density, so $\Delta v_0$ is inversely proportional to it, and $\beta = \Delta v/\Delta v_0$ is proportional to it. At $\qty{2400}{kg/m^3}$, $\beta = 2.71/0.769 = 3.524$. At $\qty{1500}{kg/m^3}$, $\beta = 3.524 \times 1500/2400 = 2.20$. At $\qty{3300}{kg/m^3}$, $\beta = 3.524 \times 3300/2400 = 4.85$. (b) $\beta = 1$ at $2400/3.524 = \qty{680}{kg/m^3}$. Rock has a density of \qty{2500}{kg/m^3} to \qty{3500}{kg/m^3}. A pile of loose rocks with half of its volume empty still has more than \qty{1200}{kg/m^3}. So the ejecta certainly added to the push.
 :::

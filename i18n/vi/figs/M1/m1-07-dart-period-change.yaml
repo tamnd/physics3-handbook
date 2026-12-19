@@ -1,0 +1,12 @@
+# The labels of figs/M1/m1-07-dart-period-change.py in Vietnamese.
+'before': 'trước'
+'after': 'sau'
+'$11.2$': '$11{,}2$'
+'$11.4$': '$11{,}4$'
+'$11.6$': '$11{,}6$'
+'$11.8$': '$11{,}8$'
+'$12.0$': '$12{,}0$'
+'$11.921\ \mathrm{h}$': '$11{,}921\ \mathrm{h}$'
+'$11.372 \pm 0.017\ \mathrm{h}$': '$11{,}372 \pm 0{,}017\ \mathrm{h}$'
+'$\Delta P = -33.0\ \mathrm{min}$': '$\Delta P = -33{,}0\ \mathrm{min}$'
+'A graph of the orbit period P of Dimorphos in hours, before and after the DART impact. Before, the period is 11.921 hours, with an error bar too short to see. After, it is 11.372 hours, with an error bar of 0.017 hours. An arrow between them marks the fall of 33.0 minutes. A dashed level at 11.766 hours, labelled beta equal to 1, shows the period that the push of DART would give with no ejecta.': 'Đồ thị chu kì quỹ đạo P của Dimorphos tính bằng giờ, trước và sau vụ va chạm DART. Trước đó, chu kì là 11,921 giờ, với thanh sai số quá ngắn để nhìn thấy. Sau đó, chu kì là 11,372 giờ, với thanh sai số 0,017 giờ. Một mũi tên giữa hai điểm đánh dấu mức giảm 33,0 phút. Một mức nét đứt tại 11,766 giờ, ghi beta bằng 1, cho chu kì mà cú đẩy của DART sẽ tạo ra nếu không có vật chất bắn ra.'

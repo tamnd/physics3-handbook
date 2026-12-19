@@ -1,0 +1,8 @@
+# The labels of figs/M1/m1-07-scattering-angle.py in Vietnamese.
+'$0.2$': '$0{,}2$'
+'$0.4$': '$0{,}4$'
+'$0.6$': '$0{,}6$'
+'$0.8$': '$0{,}8$'
+'$\theta_\text{max} = 14.5^\circ$': '$\theta_\text{max} = 14{,}5^\circ$'
+'$m_1/m_2 = 0.25$': '$m_1/m_2 = 0{,}25$'
+'A graph of the scattering angle theta 1 in degrees, from 0 to 180, against b over d, from 0 to 1, for three mass ratios m1 over m2. For 0.25 the curve starts at 180 degrees at b equal to 0 and falls to 0 at b equal to d. For equal masses it starts at 90 degrees and falls to 0, with the cosine of theta 1 equal to b over d. For 4 the curve starts at 0, rises to 14.5 degrees near b over d of 0.61 and falls back to 0. A dashed line marks theta max at 14.5 degrees.': 'Đồ thị góc tán xạ theta 1 tính bằng độ, từ 0 đến 180, theo b trên d, từ 0 đến 1, cho ba tỉ số khối lượng m1 trên m2. Với 0,25 đường cong bắt đầu ở 180 độ tại b bằng 0 và giảm về 0 tại b bằng d. Với hai khối lượng bằng nhau nó bắt đầu ở 90 độ và giảm về 0, với cosin của theta 1 bằng b trên d. Với 4 đường cong bắt đầu ở 0, tăng đến 14,5 độ gần b trên d bằng 0,61 rồi giảm về 0. Một đường nét đứt đánh dấu theta max tại 14,5 độ.'
