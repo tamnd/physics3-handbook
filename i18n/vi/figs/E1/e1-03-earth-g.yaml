@@ -1,0 +1,6 @@
+# The labels of figs/E1/e1-03-earth-g.py in Vietnamese.
+'core': 'lõi'
+'mantle': 'lớp phủ'
+'uniform Earth': 'Trái Đất đồng chất'
+'dense core': 'lõi đặc'
+'A graph of the strength of gravity against the distance from the centre of the Earth, in Earth radii from 0 to 3. For a uniform Earth gravity grows in a straight line to its surface value and then falls as one over r squared. For an Earth with a dense core it grows fast in the core, reaches about 1.09 times the surface value at the top of the core, stays near that in the mantle, and then follows the same curve outside.': 'Đồ thị cường độ trọng trường theo khoảng cách đến tâm Trái Đất, tính bằng bán kính Trái Đất từ 0 đến 3. Với Trái Đất đồng nhất, trọng trường tăng theo đường thẳng đến giá trị ở mặt đất rồi giảm theo một trên r bình phương. Với Trái Đất có lõi đặc, nó tăng nhanh trong lõi, đạt khoảng 1,09 lần giá trị ở mặt đất tại mặt lõi, giữ gần mức đó trong lớp manti, rồi theo cùng đường cong bên ngoài.'

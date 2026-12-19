@@ -165,6 +165,34 @@
     en: [uniform fields]
   home: E1/02-electric-field/05-efl-motion
   prerequisites: [electric-field]
+- id: electric-flux
+  term:
+    en: electric flux
+    vi: thông lượng điện trường
+  home: E1/03-gauss-law/01-gau-flux
+  prerequisites: [electric-field, field-line]
+- id: solid-angle
+  term:
+    en: solid angle
+    vi: góc khối
+  forms:
+    en: [solid angles]
+  home: E1/03-gauss-law/02-gau-law
+  prerequisites: []
+- id: gauss-law
+  term:
+    en: Gauss's law
+    vi: định luật Gauss
+  home: E1/03-gauss-law/02-gau-law
+  prerequisites: [electric-flux, solid-angle, coulombs-law, superposition-principle]
+- id: gaussian-surface
+  term:
+    en: Gaussian surface
+    vi: mặt Gauss
+  forms:
+    en: [Gaussian surfaces]
+  home: E1/03-gauss-law/03-gau-symmetry
+  prerequisites: [gauss-law]
 - id: electric-potential
   term:
     en: electric potential

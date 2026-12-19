@@ -768,6 +768,23 @@ entries:
     vi: điện trường đều
     home: E1
     source: GDPT 2018
+  - en: electric flux
+    vi: thông lượng điện trường
+    home: E1
+    source: university textbooks
+    note: Short form thông lượng when the field is clear.
+  - en: solid angle
+    vi: góc khối
+    home: E1
+    source: university textbooks
+  - en: Gauss's law
+    vi: định luật Gauss
+    home: E1
+    source: university textbooks
+  - en: Gaussian surface
+    vi: mặt Gauss
+    home: E1
+    source: university textbooks
   - en: electric potential
     vi: điện thế
     home: E1
