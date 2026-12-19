@@ -58,8 +58,8 @@ def fbd_method(p1, p2, p3, p4, p5):
     fbd(p3, (0, 0), _block_forces())
     p3.view(-1.2, 1.2, -1.1, 1.1)
     p3.caption = "the forces"
-    p4.arrow((-0.9, -0.9), (-0.2, -0.9), color="muted", width=0.6, label="x", pos="right")
-    p4.arrow((-0.9, -0.9), (-0.9, -0.2), color="muted", width=0.6, label="y", pos="above")
+    p4.arrow((-1.15, -0.9), (-0.55, -0.9), color="muted", width=0.6, label="x", pos="right")
+    p4.arrow((-1.15, -0.9), (-1.15, -0.3), color="muted", width=0.6, label="y", pos="above")
     fbd(p4, (0, 0), _block_forces())
     p4.view(-1.2, 1.2, -1.1, 1.1)
     p4.caption = "the axes"
@@ -90,7 +90,7 @@ def fbd_block_on_table(a, b):
 
 @figure("m1-03-connected-blocks", size=(FULL, 2.0), panels=3, ratios=(1.6, 1, 1), share=False, alt=ALT_CONNECTED)
 def connected_blocks(a, b, c):
-    """M1, Chapter 3, fig:connected-blocks. 3.0 kg and 1.0 kg, F = 8.0 N: a = 2.0 m/s^2, P = 2.0 N. The vertical
+    """M1, Chapter 3, fig:connected-blocks. 3.0 kg and 1.0 kg, F = 8.0 N: a = 2.0 m/s^2, F_c = 2.0 N. The vertical
     forces use 0.02 drawing units per newton and the horizontal forces 0.12; panel (c) is drawn at twice the scale of
     panel (b)."""
     assert abs(BLOCK_F - BLOCK_P - BLOCK_M1 * BLOCK_A) < 1e-12
@@ -107,13 +107,13 @@ def connected_blocks(a, b, c):
     w1, w2 = BLOCK_M1 * G, BLOCK_M2 * G
     fbd(b, (0, 0), [((0, -sv * w1), r"\mathbf{F}_{g1}", "right"), ((0, sv * w1), r"\mathbf{F}_{N1}", "right"),
                     ((sh * BLOCK_F, 0), r"\mathbf{F}", "above"),
-                    ((-sh * BLOCK_P, 0), r"-\mathbf{P}", "above", "series1")])
+                    ((-sh * BLOCK_P, 0), r"-\mathbf{F}_\text{c}", "above", "series1")])
     b.label((sh * BLOCK_F, 0), r"8.0\ \text{N}", pos="below", size="footnotesize")
-    b.label((-sh * BLOCK_P, 0), r"2.0\ \text{N}", pos="below", size="footnotesize")
+    b.label((-sh * BLOCK_P - 0.12, 0), r"2.0\ \text{N}", pos="below", size="footnotesize")
     b.view(-0.8, 1.4, -0.85, 0.85)
     b.caption = "block 1"
     fbd(c, (0, 0), [((0, -sv * w2), r"\mathbf{F}_{g2}", "left"), ((0, sv * w2), r"\mathbf{F}_{N2}", "left"),
-                    ((sh * BLOCK_P, 0), r"\mathbf{P}", "above", "series1")])
+                    ((sh * BLOCK_P, 0), r"\mathbf{F}_\text{c}", "above", "series1")])
     c.label((sh * BLOCK_P, 0), r"2.0\ \text{N}", pos="below", size="footnotesize")
     c.view(-0.4, 0.7, -0.425, 0.425)
     c.caption = "block 2"

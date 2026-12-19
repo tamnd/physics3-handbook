@@ -116,14 +116,14 @@ def horse_and_cart(a, b, c, d):
     b.view(-1.5, 1.5, -1.0, 1.0)
     b.caption = "cart"
     # (c) the horse
-    fbd(c, (0, 0), [((-s * HORSE_T, 0), r"\mathbf{F}_T'", "above"), ((s * HORSE_P, 0), r"\mathbf{P}", "above",
+    fbd(c, (0, 0), [((-s * HORSE_T, 0), r"\mathbf{F}_T'", "above"), ((s * HORSE_P, 0), r"\mathbf{F}_\text{h}", "above",
                                                                    "series2")])
     c.label((-s * HORSE_T, 0), r"450\ \text{N}", pos="below", size="footnotesize")
     c.label((s * HORSE_P, 0), r"700\ \text{N}", pos="below", size="footnotesize")
     c.view(-1.5, 1.5, -1.0, 1.0)
     c.caption = "horse"
     # (d) the ground
-    fbd(d, (0, 0), [((-s * HORSE_P, 0), r"-\mathbf{P}", "above", "series2"),
+    fbd(d, (0, 0), [((-s * HORSE_P, 0), r"-\mathbf{F}_\text{h}", "above", "series2"),
                     ((s * CART_F, 0), r"-\mathbf{F}_f", "above", "series1")])
     d.label((-s * HORSE_P, 0), r"700\ \text{N}", pos="below", size="footnotesize")
     d.label((s * CART_F, 0), r"300\ \text{N}", pos="below", size="footnotesize")

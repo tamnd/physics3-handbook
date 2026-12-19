@@ -31,7 +31,7 @@ In an inertial frame of reference, a body on which the net force is zero moves w
 The statement above is **Newton's first law**. It uses the words "inertial frame", which we define next, and "net force", the sum of all the forces on the body, which @sec:force-and-mass defines.
 
 ::: lean law:newton-first
-Lean states the first law for a body whose position $\mathbf{r}(t)$ has the velocity $\mathbf{v}(t)$ as its derivative at each time: if the net force is zero at all times, then $\mathbf{v}(t) = \mathbf{v}(0)$. The positions are vectors of any real normed space, so the statement holds in one, two or three dimensions. Lean also proves that the second law of @sec:second-law with a mass $m > 0$ gives the first law. The inertial frame is not a part of the statement. Lean takes the position and the velocity that an inertial frame measures, and experiments, not Lean, show that such frames exist.
+Lean states the first law for a body whose position $\mathbf{r}(t)$ has the velocity $\mathbf{v}(t)$ as its derivative at each time: if the net force is zero at all times, then $\mathbf{v}(t) = \mathbf{v}(0)$. The positions are vectors of any real normed space, so the statement holds in one, two or three dimensions. Lean also checks a proof that the second law of @sec:second-law with a mass $m > 0$ gives the first law. The inertial frame is not a part of the statement. Lean takes the position and the velocity that an inertial frame measures, and experiments, not Lean, show that such frames exist.
 :::
 
 ## Inertial frames
@@ -53,9 +53,9 @@ The definition and the first law go together. The first law says that inertial f
 The ground turns with the Earth once a day, and the Earth moves round the Sun once a year. So the frame of the ground is not exactly inertial. The question is how large the error is.
 
 ::: estimate est:ground-frame-error (How far the ground is from an inertial frame)
-A point on the equator moves on a circle of radius $R = \qty{6.378e6}{m}$ with the angular speed of the Earth, $\omega = 7.292 \times 10^{-5}$ rad/s. Its acceleration toward the axis of the Earth is
+A point on the equator moves on a circle of radius $R = \const[4]{R_E}$ with the angular speed of the Earth, $\omega = \qty{7.292e-5}{rad/s}$. Its acceleration toward the axis of the Earth is
 $$ a = \omega^2 R. $$
-So $a = (\qty{7.292e-5}{rad/s})^2 \times \qty{6.378e6}{m} = \qty{0.0339}{m/s^2}$. This is 0.35 percent of $g = \const{g}$. The centre of the Earth moves round the Sun on a near circle of radius \qty{1.496e11}{m} in one year, \qty{3.156e7}{s}. Its acceleration is $4\pi^2 r / T^2 = \qty{5.93e-3}{m/s^2}$, which is 0.06 percent of $g$. Check of units: $(\text{rad/s})^2 \cdot \text{m} = \text{m/s}^2$, since the radian is a pure number.
+So $a = \omega^2 R = \qty{0.0339}{m/s^2}$. This is 0.35 percent of $g = \const{g}$. The centre of the Earth moves round the Sun on a near circle of radius $r = \const[4]{au}$ in one year, $T = \qty{3.156e7}{s}$. Its acceleration is $a = 4\pi^2 r / T^2 = \qty{5.93e-3}{m/s^2}$, which is 0.06 percent of $g$. Check of units: $(\text{rad/s})^2 \cdot \text{m} = \text{m/s}^2$, since the radian is a pure number.
 :::
 
 So the frame of the ground is inertial to about 3 parts in 1000 of $g$. For a cart, a ball or a car this error is smaller than the errors of the measurement, and in Chapters 3 to 12 we treat the ground as an inertial frame. For a pendulum that swings for hours, for the winds and for long-range shells the error matters. Chapter 13 measures it with the Foucault pendulum. The frame in which the Sun is at rest and the axes point at distant stars is better still. The Sun moves round the centre of the Galaxy with an acceleration of about \qty{2e-10}{m/s^2}, far below anything this volume measures. @fig:frame-accelerations compares the four accelerations on a scale of powers of ten.

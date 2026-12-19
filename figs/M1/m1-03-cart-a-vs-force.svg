@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="309.54pt" height="207.42pt" viewBox="0 0 309.54 207.42">
 <!-- figure m1-03-cart-a-vs-force from figs/M1/m1-03-labs.py, function cart_a_vs_force; fig:cart-a-vs-force -->
-<metadata id="m3-figure">{"name": "m1-03-cart-a-vs-force", "source": "figs/M1/m1-03-labs.py", "function": "cart_a_vs_force", "labels": ["fig:cart-a-vs-force"], "sha256": "af0fe18c62c4885e990ad7746e414bccad49c9defb2b6fefafb31417b9ec352e", "alt": "The acceleration of the cart against the weight of the hanging bag for six runs, with error bars and a straight line fit; below, the residuals with error bars."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-cart-a-vs-force", "source": "figs/M1/m1-03-labs.py", "function": "cart_a_vs_force", "labels": ["fig:cart-a-vs-force"], "sha256": "ef6e4f6a7f8f6aa8b65aa3c1963b821d2304d7db9d31e80cb4bf75c3f4394294", "alt": "The acceleration of the cart against the weight of the hanging bag for six runs, with error bars and a straight line fit; below, the residuals with error bars."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

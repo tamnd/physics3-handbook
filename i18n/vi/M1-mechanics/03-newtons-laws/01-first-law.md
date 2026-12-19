@@ -1,7 +1,7 @@
 ---
 title: Định luật 1
 source: content/M1-mechanics/03-newtons-laws/01-first-law.md
-source_hash: "940c52f1"
+source_hash: "7feb5b65"
 translator: agent:m1ch03
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ Trong một hệ quy chiếu quán tính, một vật có hợp lực tác dụn
 Phát biểu trên là **định luật 1 Newton**. Nó dùng cụm từ "hệ quy chiếu quán tính", mà ta định nghĩa ngay sau đây, và "hợp lực", tức tổng của mọi lực tác dụng lên vật, mà @sec:force-and-mass định nghĩa.
 
 ::: lean law:newton-first
-Lean phát biểu định luật 1 cho một vật có vị trí $\mathbf{r}(t)$ với đạo hàm là vận tốc $\mathbf{v}(t)$ tại mỗi thời điểm: nếu hợp lực bằng không tại mọi thời điểm, thì $\mathbf{v}(t) = \mathbf{v}(0)$. Các vị trí là vectơ của một không gian định chuẩn thực bất kì, nên phát biểu đúng trong một, hai hay ba chiều. Lean cũng chứng minh rằng định luật 2 của @sec:second-law với khối lượng $m > 0$ cho định luật 1. Hệ quy chiếu quán tính không nằm trong phát biểu. Lean lấy vị trí và vận tốc mà một hệ quy chiếu quán tính đo được, và thí nghiệm, không phải Lean, cho thấy các hệ như vậy tồn tại.
+Lean phát biểu định luật 1 cho một vật có vị trí $\mathbf{r}(t)$ với đạo hàm là vận tốc $\mathbf{v}(t)$ tại mỗi thời điểm: nếu hợp lực bằng không tại mọi thời điểm, thì $\mathbf{v}(t) = \mathbf{v}(0)$. Các vị trí là vectơ của một không gian định chuẩn thực bất kì, nên phát biểu đúng trong một, hai hay ba chiều. Lean cũng kiểm tra một chứng minh rằng định luật 2 của @sec:second-law với khối lượng $m > 0$ cho định luật 1. Hệ quy chiếu quán tính không nằm trong phát biểu. Lean lấy vị trí và vận tốc mà một hệ quy chiếu quán tính đo được, và thí nghiệm, không phải Lean, cho thấy các hệ như vậy tồn tại.
 :::
 
 ## Hệ quy chiếu quán tính
@@ -57,9 +57,9 @@ Một đĩa trượt, hai hệ quy chiếu. (a) Trong hệ quy chiếu mặt đ�
 Mặt đất quay cùng Trái Đất mỗi ngày một vòng, và Trái Đất chuyển động quanh Mặt Trời mỗi năm một vòng. Vì vậy hệ quy chiếu mặt đất không hoàn toàn là quán tính. Câu hỏi là sai số lớn đến đâu.
 
 ::: estimate est:ground-frame-error (Mặt đất khác hệ quy chiếu quán tính bao nhiêu)
-Một điểm trên xích đạo chuyển động trên đường tròn bán kính $R = \qty{6.378e6}{m}$ với tốc độ góc của Trái Đất, $\omega = 7{,}292 \times 10^{-5}$ rad/s. Gia tốc của nó hướng về trục Trái Đất là
+Một điểm trên xích đạo chuyển động trên đường tròn bán kính $R = \const[4]{R_E}$ với tốc độ góc của Trái Đất, $\omega = \qty{7.292e-5}{rad/s}$. Gia tốc của nó hướng về trục Trái Đất là
 $$ a = \omega^2 R. $$
-Vậy $a = (\qty{7.292e-5}{rad/s})^2 \times \qty{6.378e6}{m} = \qty{0.0339}{m/s^2}$. Gia tốc này bằng 0,35 phần trăm của $g = \const{g}$. Tâm Trái Đất chuyển động quanh Mặt Trời trên một đường gần tròn bán kính \qty{1.496e11}{m} trong một năm, tức \qty{3.156e7}{s}. Gia tốc của nó là $4\pi^2 r / T^2 = \qty{5.93e-3}{m/s^2}$, bằng 0,06 phần trăm của $g$. Kiểm tra đơn vị: $(\text{rad/s})^2 \cdot \text{m} = \text{m/s}^2$, vì radian là một số thuần túy.
+Vậy $a = \omega^2 R = \qty{0.0339}{m/s^2}$. Gia tốc này bằng 0,35 phần trăm của $g = \const{g}$. Tâm Trái Đất chuyển động quanh Mặt Trời trên một đường gần tròn bán kính $r = \const[4]{au}$ trong một năm, tức $T = \qty{3.156e7}{s}$. Gia tốc của nó là $a = 4\pi^2 r / T^2 = \qty{5.93e-3}{m/s^2}$, bằng 0,06 phần trăm của $g$. Kiểm tra đơn vị: $(\text{rad/s})^2 \cdot \text{m} = \text{m/s}^2$, vì radian là một số thuần túy.
 :::
 
 Vậy hệ quy chiếu mặt đất là quán tính với sai số khoảng 3 phần nghìn của $g$. Với một xe đẩy, một quả bóng hay một ô tô, sai số này nhỏ hơn sai số của phép đo, và trong các Chương 3 đến 12, ta coi mặt đất là một hệ quy chiếu quán tính. Với một con lắc dao động trong nhiều giờ, với gió và với đạn pháo bắn xa, sai số này có ảnh hưởng. Chương 13 đo nó bằng con lắc Foucault. Hệ quy chiếu trong đó Mặt Trời đứng yên và các trục hướng về các ngôi sao xa còn tốt hơn nữa. Mặt Trời chuyển động quanh tâm Thiên Hà với gia tốc khoảng \qty{2e-10}{m/s^2}, nhỏ hơn rất nhiều so với mọi thứ mà tập này đo. @fig:frame-accelerations so sánh bốn gia tốc này trên thang lũy thừa của mười.

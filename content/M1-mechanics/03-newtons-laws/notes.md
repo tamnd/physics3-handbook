@@ -14,7 +14,7 @@ The three laws in the Latin of the *Principia* (1687), with a plain English tran
 Newton did not use the equation $\mathbf{F} = m\mathbf{a}$. He wrote in words and in geometry. Leonhard Euler wrote the second law as differential equations in components in 1750, and that is the form of this chapter.
 :::
 
-Newton tested the third law himself. In the Scholium after the laws he describes collisions of balls that hang on strings 10 feet long, and a lodestone and a piece of iron that float together on water and do not move off [@newton1999, Scholium to the laws]. In 1927 Furusawa, Hill and Parkinson timed sprinters with coils of wire along the track and a magnet on the runner. They found that the speed rises as $V(1 - e^{-t/k})$, the model that @sec:equations-of-motion fits to the race of 2009 [@furusawa1927].
+Newton tested the third law himself. In the Scholium after the laws he describes collisions of balls that hang on strings 10 feet long. He also describes a lodestone and a piece of iron that float together on water and do not move off [@newton1999, Scholium to the laws]. In 1927 Furusawa, Hill and Parkinson timed sprinters with coils of wire along the track and a magnet on the runner. They found that the speed rises as $V(1 - e^{-t/k})$, the model that @sec:equations-of-motion fits to the race of 2009 [@furusawa1927].
 
 The kilogram of 1889 was a cylinder of platinum and iridium, the International Prototype. The redefinition of 2019 fixed the Planck constant, and two methods now realise the kilogram: the Kibble balance and the count of atoms in a sphere of silicon 28 [@bipm2019; @robinson2016].
 

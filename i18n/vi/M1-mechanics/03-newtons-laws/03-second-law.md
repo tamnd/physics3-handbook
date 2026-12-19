@@ -1,7 +1,7 @@
 ---
 title: Định luật 2
 source: content/M1-mechanics/03-newtons-laws/03-second-law.md
-source_hash: "eacc2888"
+source_hash: "a7c0a6b3"
 translator: agent:m1ch03
 reviewed_by: ""
 ---
@@ -59,11 +59,11 @@ Một ô tô hãm phanh. (a) Ô tô chuyển động sang phải và gia tốc c
 :::
 
 ::: example ex:lift-scale (Cân trong thang máy)
-Một người khối lượng \qty{60}{kg} đứng trên một cái cân sức khỏe trong thang máy. Thang máy bắt đầu đi lên với gia tốc \qty{1.5}{m/s^2}. Cân chỉ bao nhiêu?
+Một người khối lượng $m = \qty{60}{kg}$ đứng trên một cái cân sức khỏe trong thang máy. Thang máy bắt đầu đi lên với gia tốc $a_y = \qty{1.5}{m/s^2}$. Cân chỉ bao nhiêu?
 
-Cân sức khỏe đo lực mà nó đẩy lên bàn chân, tức là phản lực pháp tuyến $\mathbf{F}_N$. Nó hiển thị lực này chia cho \const{g}, dưới dạng một khối lượng tính bằng kilôgam. Giản đồ lực của người ở @fig:lift-scale-fbd. Chọn trục $y$ hướng lên. Thành phần $y$ của định luật 2 là
+Cân sức khỏe đo lực mà nó đẩy lên bàn chân, tức là phản lực pháp tuyến $\mathbf{F}_N$. Nó hiển thị lực này chia cho $g = \const{g}$, dưới dạng một khối lượng tính bằng kilôgam. Giản đồ lực của người ở @fig:lift-scale-fbd. Chọn trục $y$ hướng lên. Thành phần $y$ của định luật 2 là
 $$ F_N - mg = ma_y, \qquad F_N = m(g + a_y). $$
-Với $a_y = \qty{1.5}{m/s^2}$, $F_N = \qty{60}{kg} \times (\const{g} + \qty{1.5}{m/s^2}) = \qty{679}{N}$. Cân chỉ $\qty{679}{N}/\const{g} = \qty{69.2}{kg}$, nhiều hơn 15 phần trăm so với khi đứng yên. Khi thang máy chậm dần ở gần đỉnh, $a_y$ âm và cân chỉ ít hơn \qty{60}{kg}. Trong một thang máy rơi tự do, $a_y = -g$ và cân chỉ số không. Ở trường phổ thông bạn đã gặp kết quả này như một quy tắc (S14); ở đây nó suy ra từ giản đồ lực.
+Vậy $F_N = m(g + a_y) = \qty{679}{N}$, và cân chỉ $F_N/g = \qty{69.2}{kg}$, nhiều hơn 15 phần trăm so với khi đứng yên. Khi thang máy chậm dần ở gần đỉnh, $a_y$ âm và cân chỉ ít hơn \qty{60}{kg}. Trong một thang máy rơi tự do, $a_y = -g$ và cân chỉ số không. Ở trường phổ thông bạn đã gặp kết quả này như một quy tắc (S14); ở đây nó suy ra từ giản đồ lực.
 :::
 
 ::: figure fig:lift-scale-fbd {fig=m1-03-lift-scale-fbd width=0.8 alt="Left: a person on a scale in a lift, with an acceleration arrow up. Right: the free-body diagram of the person: the weight of 589 newtons down and a longer normal force of 679 newtons up."}
@@ -91,7 +91,7 @@ Từ @eq:second-law, $m\,\mathrm{d}\mathbf{v}/\mathrm{d}t = \mathbf{0}$ với $m
 :::
 
 ::: lean prop:zero-force-motion
-Lean chứng minh mệnh đề này cho một vật khối lượng $m > 0$ tuân theo định luật 2 với hợp lực bằng không tại mọi thời điểm. Chứng minh đi theo chứng minh ở trên: gia tốc bằng không, nên vận tốc không đổi, và khi đó $\mathbf{r}(t) = \mathbf{r}_0 + \mathbf{v}_0 t$. Lean không tách các vectơ thành các thành phần. Nó dùng định lý của Mathlib rằng một hàm có đạo hàm bằng không là hằng số, một dạng của định lý giá trị trung bình. Trên một đường thẳng, Lean cũng chứng tỏ rằng một chuyển động như vậy là một hạt tự do của Physlib (ClassicalMechanics.FreeParticle), tuân theo định luật 2 của Physlib khi không có lực.
+Lean kiểm tra một chứng minh của mệnh đề này cho một vật khối lượng $m > 0$ tuân theo định luật 2 với hợp lực bằng không tại mọi thời điểm. Chứng minh đi theo chứng minh ở trên: gia tốc bằng không, nên vận tốc không đổi, và khi đó $\mathbf{r}(t) = \mathbf{r}_0 + \mathbf{v}_0 t$. Lean không tách các vectơ thành các thành phần. Nó dùng định lý của Mathlib rằng một hàm có đạo hàm bằng không là hằng số, một dạng của định lý giá trị trung bình. Trên một đường thẳng, Lean cũng chứng tỏ rằng một chuyển động như vậy là một hạt tự do của Physlib (ClassicalMechanics.FreeParticle), tuân theo định luật 2 của Physlib khi không có lực.
 :::
 
 Mệnh đề này không biến định luật 1 thành một trường hợp riêng của định luật 2. Định luật 2 chỉ đúng trong các hệ quy chiếu quán tính, và chính định luật 1 cho ta biết đó là những hệ nào.

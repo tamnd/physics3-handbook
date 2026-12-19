@@ -1,7 +1,7 @@
 ---
 title: Giải phương trình chuyển động
 source: content/M1-mechanics/03-newtons-laws/06-equations-of-motion.md
-source_hash: "2e2a77dc"
+source_hash: "3aeb1512"
 translator: agent:m1ch03
 reviewed_by: ""
 ---
@@ -78,7 +78,7 @@ Mô hình vận động viên chạy nước rút khớp với thời gian tại
 :::
 
 ::: example ex:sprinter (Tốc độ cực đại và lực của một vận động viên chạy nước rút)
-Từ phép khớp, tìm tốc độ cực đại của Bolt theo mô hình, gia tốc của anh lúc xuất phát, và lực hướng về phía trước tác dụng lên một người chạy \qty{90}{kg} lúc xuất phát, sau \qty{1}{s} và tại \qty{3}{s}.
+Từ phép khớp, tìm tốc độ cực đại của Bolt theo mô hình và gia tốc của anh lúc xuất phát. Sau đó tìm lực hướng về phía trước tác dụng lên một người chạy \qty{90}{kg} lúc xuất phát, sau \qty{1}{s} và tại \qty{3}{s}.
 
 Phép khớp cho $\tau = \qty{1.24}{s}$, và tốc độ cực đại của mô hình là $v_\text{max} = \qty{12.21}{m/s}$, tức \qty{44.0}{km/h}. Tại $t = 0$ tốc độ bằng không, nên lực là $F_0$ và gia tốc là $F_0/m = v_\text{max}/\tau$. Với các giá trị của phép khớp trước khi làm tròn, gia tốc này bằng $\qty{9.9}{m/s^2} \pm \qty{0.1}{m/s^2}$. Giá trị này xấp xỉ $g$. Với người chạy có khối lượng $m = \qty{90}{kg}$, $F_0 = \qty{90}{kg} \times \qty{9.9}{m/s^2} = \qty{890}{N}$, xấp xỉ trọng lượng của người chạy. Hợp lực là $m\,\mathrm{d}v/\mathrm{d}t = F_0 e^{-t/\tau}$, như @fig:sprinter-force cho thấy. Sau \qty{1}{s} nó bằng $\qty{890}{N} \times e^{-1/1{,}24} = \qty{400}{N}$, và tại \qty{3}{s} nó bằng \qty{79}{N}. Mô hình đạt 95 phần trăm tốc độ cực đại tại $t = \tau\ln 20 = \qty{3.7}{s}$, sau khoảng \qty{31}{m}.
 
@@ -92,7 +92,7 @@ Lực tác dụng lên vận động viên chạy nước rút. (a) Giản đồ
 Không khí chiếm bao nhiêu trong số hạng cản của mô hình? Ước lượng dưới đây cho thấy nó chỉ là một phần nhỏ.
 
 ::: estimate est:sprinter-air-drag (Lực cản của không khí lên vận động viên chạy nước rút)
-Lực cản của không khí là $\tfrac{1}{2}C_\mathrm{D}\rho Av^2$ (Chương 4). Lấy khối lượng riêng của không khí $\rho = \qty{1.2}{kg/m^3}$ và, với một người chạy đứng thẳng, $C_\mathrm{D}A \approx \qty{0.4}{m^2}$, một giá trị mà ta giả định. Tại \qty{12.2}{m/s} lực cản là $\tfrac{1}{2} \times \qty{0.4}{m^2} \times \qty{1.2}{kg/m^3} \times (\qty{12.2}{m/s})^2 \approx \qty{36}{N}$. Với người chạy \qty{90}{kg}, số hạng $mv/\tau$ của mô hình tại cùng tốc độ bằng $F_0 = \qty{890}{N}$. Không khí chiếm khoảng 4 phần trăm của nó. Phần lớn sự giảm của hợp lực đến từ đôi chân, không phải từ không khí.
+Lực cản của không khí là $\tfrac{1}{2}C_\mathrm{D}\rho Av^2$ (Chương 4). Lấy khối lượng riêng của không khí $\rho = \qty{1.2}{kg/m^3}$ và, với một người chạy đứng thẳng, một diện tích cản $C_\mathrm{D}A$ khoảng \qty{0.4}{m^2}, một giá trị mà ta giả định. Tại \qty{12.2}{m/s} lực cản là $\tfrac{1}{2} \times \qty{0.4}{m^2} \times \qty{1.2}{kg/m^3} \times (\qty{12.2}{m/s})^2 \approx \qty{36}{N}$. Với người chạy \qty{90}{kg}, số hạng $mv/\tau$ của mô hình tại cùng tốc độ bằng $F_0 = \qty{890}{N}$. Không khí chiếm khoảng 4 phần trăm của nó. Phần lớn sự giảm của hợp lực đến từ đôi chân, không phải từ không khí.
 :::
 
 ## Phương pháp Euler
@@ -104,7 +104,7 @@ $$ v_{n+1} = v_n + a_n\,\Delta t, \qquad x_{n+1} = x_n + v_n\,\Delta t, \qquad a
 ::: example ex:euler-step (Một bước Euler bằng tay)
 Lấy một mô hình chạy nước rút đã làm tròn với $F/m = (\qty{10}{m/s^2}) - v/(\qty{1.0}{s})$, từ trạng thái nghỉ, và bước $\Delta t = \qty{0.1}{s}$. Thực hiện ba bước Euler và so sánh với @eq:linear-drag-v.
 
-Tại $t_0 = 0$: $v_0 = 0$, nên $a_0 = \qty{10}{m/s^2}$. Bước thứ nhất cho $v_1 = 0 + \qty{10}{m/s^2} \times \qty{0.1}{s} = \qty{1.0}{m/s}$ và $x_1 = 0 + 0 \times \qty{0.1}{s} = 0$. Sau đó $a_1 = 10 - 1{,}0 = \qty{9.0}{m/s^2}$, nên $v_2 = 1{,}0 + 0{,}90 = \qty{1.9}{m/s}$ và $x_2 = 0 + 1{,}0 \times 0{,}1 = \qty{0.10}{m}$. Bước thứ ba cho $a_2 = \qty{8.1}{m/s^2}$, $v_3 = \qty{2.71}{m/s}$ và $x_3 = \qty{0.29}{m}$. Các giá trị chính xác tại $t = \qty{0.3}{s}$ là $v = 10(1 - e^{-0{,}3})\ \text{m/s} = \qty{2.59}{m/s}$ và $x = \qty{0.41}{m}$. Tốc độ theo Euler cao hơn 5 phần trăm, vì nó dùng gia tốc lớn nhất của mỗi bước cho cả bước. Vị trí theo Euler thấp hơn 29 phần trăm, vì nó dùng tốc độ nhỏ nhất của mỗi bước cho cả bước.
+Tại $t_0 = 0$: $v_0 = 0$, nên $a_0 = \qty{10}{m/s^2}$. Bước thứ nhất cho $v_1 = 0 + \qty{10}{m/s^2} \times \qty{0.1}{s} = \qty{1.0}{m/s}$ và $x_1 = 0 + 0 \times \qty{0.1}{s} = 0$. Sau đó $a_1 = \qty{10}{m/s^2} - \qty{1.0}{m/s^2} = \qty{9.0}{m/s^2}$, nên $v_2 = \qty{1.0}{m/s} + \qty{0.90}{m/s} = \qty{1.9}{m/s}$ và $x_2 = 0 + \qty{1.0}{m/s} \times \qty{0.1}{s} = \qty{0.10}{m}$. Bước thứ ba cho $a_2 = \qty{8.1}{m/s^2}$, $v_3 = \qty{2.71}{m/s}$ và $x_3 = \qty{0.29}{m}$. Các giá trị chính xác tại $t = \qty{0.3}{s}$ là $v = \qty{10}{m/s} \times (1 - e^{-0.3}) = \qty{2.59}{m/s}$ và $x = \qty{0.41}{m}$. Tốc độ theo Euler cao hơn 5 phần trăm, vì nó dùng gia tốc lớn nhất của mỗi bước cho cả bước. Vị trí theo Euler thấp hơn 29 phần trăm, vì nó dùng tốc độ nhỏ nhất của mỗi bước cho cả bước.
 :::
 
 Chương trình `examples/M1/newton1d` thực hiện các bước này. Bước Euler của nó là đoạn mã dưới đây.

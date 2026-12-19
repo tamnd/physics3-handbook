@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="154.7pt" height="153.08pt" viewBox="0 0 154.7 153.08">
 <!-- figure m1-03-magnet-and-nail from figs/M1/m1-03-third-law.py, function magnet_and_nail; fig:magnet-and-nail -->
-<metadata id="m3-figure">{"name": "m1-03-magnet-and-nail", "source": "figs/M1/m1-03-third-law.py", "function": "magnet_and_nail", "labels": ["fig:magnet-and-nail"], "sha256": "09d16b9b80c21b26869a363b40eb7e4d1083a57736c252d0fa79ec3904e517c5", "alt": "Two carts on a level track, one with a magnet and one with a nail, with equal and opposite force arrows; below, the carts where they meet, one third of the gap from the magnet cart."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-magnet-and-nail", "source": "figs/M1/m1-03-third-law.py", "function": "magnet_and_nail", "labels": ["fig:magnet-and-nail"], "sha256": "304407fda09eee5a38ba24752f2af7007aab17b07a38e77a9e97c2356a5940f4", "alt": "Two carts on a level track, one with a magnet and one with a nail, with equal and opposite force arrows; below, the carts where they meet, one third of the gap from the magnet cart."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 ---
 title: Định luật 3
 source: content/M1-mechanics/03-newtons-laws/04-third-law.md
-source_hash: "f5b657e4"
+source_hash: "26904561"
 translator: agent:m1ch03
 reviewed_by: ""
 ---
@@ -52,13 +52,13 @@ Lên quyển sách có hai lực, $\mathbf{F}_g$ và $\mathbf{F}_N$. Quyển sá
 
 Có một câu đố cũ như sau. Một con ngựa kéo một cỗ xe. Theo định luật 3, cỗ xe kéo ngựa lại với một lực có cùng độ lớn. Vậy hai lực triệt tiêu nhau, và con ngựa không bao giờ kéo được cỗ xe đi. Sai ở đâu?
 
-Cái sai là cộng các lực tác dụng lên hai vật khác nhau. Hãy vẽ một giản đồ lực cho mỗi vật, như trên @fig:horse-and-cart. Cỗ xe chịu lực kéo $F_T$ của dây về phía trước và lực ma sát $F_f$ của mặt đường về phía sau. Con ngựa chịu lực kéo $F_T$ của dây về phía sau và lực đẩy $P$ của mặt đất lên móng về phía trước. Móng ngựa đẩy mặt đất về phía sau với $P$, và mặt đất đẩy con ngựa về phía trước với $P$: đây là cặp lực tương tác thứ ba.
+Cái sai là cộng các lực tác dụng lên hai vật khác nhau. Hãy vẽ một giản đồ lực cho mỗi vật, như trên @fig:horse-and-cart. Cỗ xe chịu lực kéo $F_T$ của dây về phía trước và lực ma sát $F_f$ của mặt đường về phía sau. Con ngựa chịu lực kéo $F_T$ của dây về phía sau và lực đẩy $F_\text{h}$ của mặt đất lên móng về phía trước. Móng ngựa đẩy mặt đất về phía sau với $F_\text{h}$, và mặt đất đẩy con ngựa về phía trước với $F_\text{h}$: đây là cặp lực tương tác thứ ba.
 
 ::: figure fig:horse-and-cart {fig=m1-03-horse-and-cart width=1 alt="Top: a horse pulls a cart through a rope on a road. Below, three free-body diagrams. The cart has the rope pull forward and the road friction back. The horse has the rope pull back and the ground push forward, which is longer. The ground has the push of the hooves back and the friction of the cart wheels forward."}
-Con ngựa và cỗ xe, chỉ vẽ các lực nằm ngang. (a) Bố trí. (b) Cỗ xe: dây kéo nó về phía trước với $F_T$ = \qty{450}{N} và mặt đường giữ nó lại với $F_f$ = \qty{300}{N}. (c) Con ngựa: dây kéo nó về phía sau với \qty{450}{N} và mặt đất đẩy nó về phía trước với $P$ = \qty{700}{N}. (d) Mặt đất: móng ngựa đẩy nó về phía sau với \qty{700}{N} và bánh xe đẩy nó về phía trước với \qty{300}{N}. Hai lực của mỗi cặp có cùng màu.
+Con ngựa và cỗ xe, chỉ vẽ các lực nằm ngang. (a) Bố trí. (b) Cỗ xe: dây kéo nó về phía trước với $F_T$ = \qty{450}{N} và mặt đường giữ nó lại với $F_f$ = \qty{300}{N}. (c) Con ngựa: dây kéo nó về phía sau với \qty{450}{N} và mặt đất đẩy nó về phía trước với $F_\text{h}$ = \qty{700}{N}. (d) Mặt đất: móng ngựa đẩy nó về phía sau với \qty{700}{N} và bánh xe đẩy nó về phía trước với \qty{300}{N}. Hai lực của mỗi cặp có cùng màu.
 :::
 
-Lấy một con ngựa \qty{500}{kg}, một cỗ xe \qty{300}{kg} và lực ma sát \qty{300}{N} lên cỗ xe, và cho cả hai tăng tốc với $a = \qty{0.50}{m/s^2}$. Định luật 2 cho cỗ xe là $F_T - F_f = m_\text{xe}a$, nên $F_T = \qty{300}{N} + \qty{300}{kg} \times \qty{0.50}{m/s^2} = \qty{450}{N}$. Định luật 2 cho con ngựa là $P - F_T = m_\text{ngựa}a$, nên $P = \qty{450}{N} + \qty{250}{N} = \qty{700}{N}$. Con ngựa chuyển động vì mặt đất đẩy nó về phía trước mạnh hơn dây kéo nó về phía sau. Cỗ xe chuyển động vì dây kéo nó về phía trước mạnh hơn mặt đường giữ nó lại. Trên băng, mặt đất không thể đẩy móng ngựa về phía trước với \qty{700}{N}, và con ngựa bị trượt.
+Lấy một con ngựa \qty{500}{kg}, một cỗ xe \qty{300}{kg} và lực ma sát \qty{300}{N} lên cỗ xe, và cho cả hai tăng tốc với $a = \qty{0.50}{m/s^2}$. Định luật 2 cho cỗ xe là $F_T - F_f = m_\text{xe}a$, nên $F_T = \qty{300}{N} + \qty{300}{kg} \times \qty{0.50}{m/s^2} = \qty{450}{N}$. Định luật 2 cho con ngựa là $F_\text{h} - F_T = m_\text{ngựa}a$, nên $F_\text{h} = \qty{450}{N} + \qty{250}{N} = \qty{700}{N}$. Con ngựa chuyển động vì mặt đất đẩy nó về phía trước mạnh hơn dây kéo nó về phía sau. Cỗ xe chuyển động vì dây kéo nó về phía trước mạnh hơn mặt đường giữ nó lại. Trên băng, mặt đất không thể đẩy móng ngựa về phía trước với \qty{700}{N}, và con ngựa bị trượt.
 
 ## Bước đi
 

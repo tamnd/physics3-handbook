@@ -74,7 +74,7 @@ The sprinter model fitted to the \qty{10}{m} split times of Bolt, Berlin 2009 [@
 :::
 
 ::: example ex:sprinter (The top speed and the force of a sprinter)
-From the fit, find the top speed of Bolt in the model, his acceleration at the start, and the forward force on a runner of \qty{90}{kg} at the start, after \qty{1}{s} and at \qty{3}{s}.
+From the fit, find the top speed of Bolt in the model and his acceleration at the start. Then find the forward force on a runner of \qty{90}{kg} at the start, after \qty{1}{s} and at \qty{3}{s}.
 
 The fit gives $\tau = \qty{1.24}{s}$, and the top speed of the model is $v_\text{max} = \qty{12.21}{m/s}$, or \qty{44.0}{km/h}. At $t = 0$ the speed is zero, so the force is $F_0$ and the acceleration is $F_0/m = v_\text{max}/\tau$. With the values of the fit before rounding, this is $\qty{9.9}{m/s^2} \pm \qty{0.1}{m/s^2}$. This is about $g$. For a runner of mass $m = \qty{90}{kg}$, $F_0 = \qty{90}{kg} \times \qty{9.9}{m/s^2} = \qty{890}{N}$, about the weight of the runner. The net force is $m\,\mathrm{d}v/\mathrm{d}t = F_0 e^{-t/\tau}$, as @fig:sprinter-force shows. After \qty{1}{s} it is $\qty{890}{N} \times e^{-1/1.24} = \qty{400}{N}$, and at \qty{3}{s} it is \qty{79}{N}. The model reaches 95 percent of the top speed at $t = \tau\ln 20 = \qty{3.7}{s}$, after about \qty{31}{m}.
 
@@ -88,7 +88,7 @@ The force on the sprinter. (a) The free-body diagram, averaged over one step: th
 How much of the drag term of the model is the air? The estimate below says that it is a small part.
 
 ::: estimate est:sprinter-air-drag (The drag of the air on a sprinter)
-The drag of the air is $\tfrac{1}{2}C_\mathrm{D}\rho Av^2$ (Chapter 4). Take the density of air $\rho = \qty{1.2}{kg/m^3}$ and, for an upright runner, $C_\mathrm{D}A \approx \qty{0.4}{m^2}$, a value that we assume. At \qty{12.2}{m/s} the drag is $\tfrac{1}{2} \times \qty{0.4}{m^2} \times \qty{1.2}{kg/m^3} \times (\qty{12.2}{m/s})^2 \approx \qty{36}{N}$. For a runner of \qty{90}{kg} the model term $mv/\tau$ at the same speed is $F_0 = \qty{890}{N}$. The air is about 4 percent of it. Most of the fall of the net force comes from the legs, not from the air.
+The drag of the air is $\tfrac{1}{2}C_\mathrm{D}\rho Av^2$ (Chapter 4). Take the density of air $\rho = \qty{1.2}{kg/m^3}$ and, for an upright runner, a drag area $C_\mathrm{D}A$ of about \qty{0.4}{m^2}, a value that we assume. At \qty{12.2}{m/s} the drag is $\tfrac{1}{2} \times \qty{0.4}{m^2} \times \qty{1.2}{kg/m^3} \times (\qty{12.2}{m/s})^2 \approx \qty{36}{N}$. For a runner of \qty{90}{kg} the model term $mv/\tau$ at the same speed is $F_0 = \qty{890}{N}$. The air is about 4 percent of it. Most of the fall of the net force comes from the legs, not from the air.
 :::
 
 ## The Euler method
@@ -100,7 +100,7 @@ This is the Euler method (math3:N1, Chapter 17). Each step uses only what we kno
 ::: example ex:euler-step (One Euler step by hand)
 Take a rounded sprinter model with $F/m = (\qty{10}{m/s^2}) - v/(\qty{1.0}{s})$, from rest, and a step $\Delta t = \qty{0.1}{s}$. Make three Euler steps and compare with @eq:linear-drag-v.
 
-At $t_0 = 0$: $v_0 = 0$, so $a_0 = \qty{10}{m/s^2}$. The first step gives $v_1 = 0 + \qty{10}{m/s^2} \times \qty{0.1}{s} = \qty{1.0}{m/s}$ and $x_1 = 0 + 0 \times \qty{0.1}{s} = 0$. Then $a_1 = 10 - 1.0 = \qty{9.0}{m/s^2}$, so $v_2 = 1.0 + 0.90 = \qty{1.9}{m/s}$ and $x_2 = 0 + 1.0 \times 0.1 = \qty{0.10}{m}$. The third step gives $a_2 = \qty{8.1}{m/s^2}$, $v_3 = \qty{2.71}{m/s}$ and $x_3 = \qty{0.29}{m}$. The exact values at $t = \qty{0.3}{s}$ are $v = 10(1 - e^{-0.3})\ \text{m/s} = \qty{2.59}{m/s}$ and $x = \qty{0.41}{m}$. Euler's speed is 5 percent too high, because it uses the largest acceleration of each step for the whole step. Its position is 29 percent too low, because it uses the smallest speed of each step for the whole step.
+At $t_0 = 0$: $v_0 = 0$, so $a_0 = \qty{10}{m/s^2}$. The first step gives $v_1 = 0 + \qty{10}{m/s^2} \times \qty{0.1}{s} = \qty{1.0}{m/s}$ and $x_1 = 0 + 0 \times \qty{0.1}{s} = 0$. Then $a_1 = \qty{10}{m/s^2} - \qty{1.0}{m/s^2} = \qty{9.0}{m/s^2}$, so $v_2 = \qty{1.0}{m/s} + \qty{0.90}{m/s} = \qty{1.9}{m/s}$ and $x_2 = 0 + \qty{1.0}{m/s} \times \qty{0.1}{s} = \qty{0.10}{m}$. The third step gives $a_2 = \qty{8.1}{m/s^2}$, $v_3 = \qty{2.71}{m/s}$ and $x_3 = \qty{0.29}{m}$. The exact values at $t = \qty{0.3}{s}$ are $v = \qty{10}{m/s} \times (1 - e^{-0.3}) = \qty{2.59}{m/s}$ and $x = \qty{0.41}{m}$. Euler's speed is 5 percent too high, because it uses the largest acceleration of each step for the whole step. Its position is 29 percent too low, because it uses the smallest speed of each step for the whole step.
 :::
 
 The program `examples/M1/newton1d` makes these steps. Its Euler step is the listing below.

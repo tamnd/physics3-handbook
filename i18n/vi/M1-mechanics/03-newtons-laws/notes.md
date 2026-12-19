@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/M1-mechanics/03-newtons-laws/notes.md
-source_hash: "9ea366a8"
+source_hash: "55214b5c"
 translator: agent:m1ch03
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Ba định luật bằng tiếng Latinh trong cuốn *Principia* (1687), mỗi �
 Newton không dùng phương trình $\mathbf{F} = m\mathbf{a}$. Ông viết bằng lời và bằng hình học. Năm 1750, Leonhard Euler viết định luật 2 thành các phương trình vi phân theo từng thành phần, và đó là dạng được dùng trong chương này.
 :::
 
-Chính Newton đã kiểm tra định luật 3. Trong phần Chú giải sau các định luật, ông mô tả va chạm của những quả cầu treo trên các sợi dây dài 10 feet, và một viên nam châm với một miếng sắt cùng nổi trên mặt nước mà không chuyển động ra xa [@newton1999, Scholium to the laws]. Năm 1927, Furusawa, Hill và Parkinson đo thời gian của các vận động viên chạy nước rút bằng các cuộn dây dọc đường chạy và một nam châm gắn trên người chạy. Họ thấy rằng tốc độ tăng theo $V(1 - e^{-t/k})$, chính là mô hình mà @sec:equations-of-motion khớp với cuộc đua năm 2009 [@furusawa1927].
+Chính Newton đã kiểm tra định luật 3. Trong phần Chú giải sau các định luật, ông mô tả va chạm của những quả cầu treo trên các sợi dây dài 10 feet. Ông cũng mô tả một viên nam châm với một miếng sắt cùng nổi trên mặt nước mà không chuyển động ra xa [@newton1999, Scholium to the laws]. Năm 1927, Furusawa, Hill và Parkinson đo thời gian của các vận động viên chạy nước rút bằng các cuộn dây dọc đường chạy và một nam châm gắn trên người chạy. Họ thấy rằng tốc độ tăng theo $V(1 - e^{-t/k})$, chính là mô hình mà @sec:equations-of-motion khớp với cuộc đua năm 2009 [@furusawa1927].
 
 Kilôgam năm 1889 là một khối trụ bằng platin và iriđi, gọi là Kilôgam chuẩn quốc tế. Định nghĩa mới năm 2019 cố định giá trị của hằng số Planck. Ngày nay có hai phương pháp thực hiện kilôgam: cân Kibble và phép đếm nguyên tử trong một quả cầu silic 28 [@bipm2019; @robinson2016].
 

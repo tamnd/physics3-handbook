@@ -55,11 +55,11 @@ A car that brakes. (a) The car moves to the right and its acceleration points to
 :::
 
 ::: example ex:lift-scale (A scale in a lift)
-A person of mass \qty{60}{kg} stands on a bathroom scale in a lift. The lift starts to go up with an acceleration of \qty{1.5}{m/s^2}. What does the scale read?
+A person of mass $m = \qty{60}{kg}$ stands on a bathroom scale in a lift. The lift starts to go up with an acceleration $a_y = \qty{1.5}{m/s^2}$. What does the scale read?
 
-A bathroom scale measures the force with which it pushes up on the feet, the normal force $\mathbf{F}_N$. It shows this force divided by \const{g}, as a mass in kilograms. The free-body diagram of the person is in @fig:lift-scale-fbd. Take $y$ up. The $y$ component of the second law is
+A bathroom scale measures the force with which it pushes up on the feet, the normal force $\mathbf{F}_N$. It shows this force divided by $g = \const{g}$, as a mass in kilograms. The free-body diagram of the person is in @fig:lift-scale-fbd. Take $y$ up. The $y$ component of the second law is
 $$ F_N - mg = ma_y, \qquad F_N = m(g + a_y). $$
-With $a_y = \qty{1.5}{m/s^2}$, $F_N = \qty{60}{kg} \times (\const{g} + \qty{1.5}{m/s^2}) = \qty{679}{N}$. The scale reads $\qty{679}{N}/\const{g} = \qty{69.2}{kg}$, which is 15 percent more than at rest. When the lift slows down at the top, $a_y$ is negative and the scale reads less than \qty{60}{kg}. In a lift that falls freely, $a_y = -g$ and the scale reads zero. At school you met this result as a rule (S14); here it follows from the diagram.
+So $F_N = m(g + a_y) = \qty{679}{N}$, and the scale reads $F_N/g = \qty{69.2}{kg}$, which is 15 percent more than at rest. When the lift slows down at the top, $a_y$ is negative and the scale reads less than \qty{60}{kg}. In a lift that falls freely, $a_y = -g$ and the scale reads zero. At school you met this result as a rule (S14); here it follows from the diagram.
 :::
 
 ::: figure fig:lift-scale-fbd {fig=m1-03-lift-scale-fbd width=0.8 alt="Left: a person on a scale in a lift, with an acceleration arrow up. Right: the free-body diagram of the person: the weight of 589 newtons down and a longer normal force of 679 newtons up."}
@@ -87,7 +87,7 @@ From @eq:second-law, $m\,\mathrm{d}\mathbf{v}/\mathrm{d}t = \mathbf{0}$ with $m 
 :::
 
 ::: lean prop:zero-force-motion
-Lean proves this proposition for a body of mass $m > 0$ that obeys the second law with a net force that is zero at all times. The proof follows the one above: the acceleration is zero, so the velocity is constant, and then $\mathbf{r}(t) = \mathbf{r}_0 + \mathbf{v}_0 t$. Lean does not split the vectors into components. It uses the theorem of Mathlib that a function with a zero derivative is constant, a form of the mean value theorem. On a line, Lean also shows that such a motion is a free particle of Physlib (ClassicalMechanics.FreeParticle), which obeys the second law of Physlib with no force.
+Lean checks a proof of this proposition for a body of mass $m > 0$ that obeys the second law with a net force that is zero at all times. The proof follows the one above: the acceleration is zero, so the velocity is constant, and then $\mathbf{r}(t) = \mathbf{r}_0 + \mathbf{v}_0 t$. Lean does not split the vectors into components. It uses the theorem of Mathlib that a function with a zero derivative is constant, a form of the mean value theorem. On a line, Lean also shows that such a motion is a free particle of Physlib (ClassicalMechanics.FreeParticle), which obeys the second law of Physlib with no force.
 :::
 
 The proposition does not make the first law a special case of the second. The second law holds only in inertial frames, and the first law is what tells us which frames these are.

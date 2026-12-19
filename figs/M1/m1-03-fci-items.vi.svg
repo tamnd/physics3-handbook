@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="383.87pt" height="122.8pt" viewBox="0 0 383.87 122.8">
 <!-- figure m1-03-fci-items from figs/M1/m1-03-misconceptions.py, function fci_items; fig:fci-items -->
-<metadata id="m3-figure">{"name": "m1-03-fci-items", "source": "figs/M1/m1-03-misconceptions.py", "function": "fci_items", "labels": ["fig:fci-items"], "sha256": "b3430df0d3f14bcb3105fb7394a5b414cff88fa7b61886643e320d7597d97627", "alt": "Four small pictures: a truck and a car that collide with equal and opposite forces; a book on a table with its weight and the normal force, which are not a pair; a person in a lift that speeds up, with the normal force longer than the weight; a ball at the top of its flight with its weight only."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-fci-items", "source": "figs/M1/m1-03-misconceptions.py", "function": "fci_items", "labels": ["fig:fci-items"], "sha256": "42e85739d649d32167403943cade3b99cfe849cf8ab64d5be341534fbdffb314", "alt": "Four small pictures: a truck and a car that collide with equal and opposite forces; a book on a table with its weight and the normal force, which are not a pair; a person in a lift that speeds up, with the normal force longer than the weight; a ball at the top of its flight with its weight only."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

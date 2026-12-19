@@ -65,6 +65,7 @@ The mass of @eq:mass-ratio is the inertial mass. A balance compares a different 
 The standard body of @eq:mass-ratio needs a mass of one unit. From 1889 to 2019 the kilogram was the mass of one metal cylinder of platinum and iridium, kept near Paris. Its copies drifted against it by about 50 micrograms in a century, and nobody could say which of them had changed. Since 20 May 2019 the kilogram has been defined by a fixed value of the Planck constant $h$ [@bipm2019]. In that definition the metre and the second are fixed too, so a mass can be measured in any lab that can measure lengths, times and electric quantities with enough care.
 
 The Kibble balance turns $h$ into a mass, as @fig:kibble-balance shows. In the first mode a coil in the field of a magnet carries a current $I$. The magnetic force on the coil holds the weight $mg$ of the mass on the other side. In the second mode the coil moves through the same field at a speed $v$, and a voltage $U$ appears across it. The field and the length of the wire cancel between the two modes, and
+<!-- phb:allow U003 U is a voltage and I a current here, not an energy and a moment of inertia -->
 $$ mgv = UI. $$ {#eq:kibble}
 The voltage and the current are measured against two quantum effects, the Josephson effect and the quantum Hall effect, whose constants contain $h$. The best balances reach about 1 part in $10^8$ [@robinson2016]. Chapter 7 of volume E1 explains the magnetic force on the coil.
 

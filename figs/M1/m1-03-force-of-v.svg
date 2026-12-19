@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.19pt" height="162.92pt" viewBox="0 0 296.19 162.92">
 <!-- figure m1-03-force-of-v from figs/M1/m1-03-equations-of-motion.py, function force_of_v; fig:force-of-v -->
-<metadata id="m3-figure">{"name": "m1-03-force-of-v", "source": "figs/M1/m1-03-equations-of-motion.py", "function": "force_of_v", "labels": ["fig:force-of-v"], "sha256": "b44a416e6b51e7206aef965c07371b9190f947d1ba3a65cbd043248398819afe", "alt": "Speed against time under a constant push and a linear drag for three drag times, each tending to its terminal speed."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-force-of-v", "source": "figs/M1/m1-03-equations-of-motion.py", "function": "force_of_v", "labels": ["fig:force-of-v"], "sha256": "64a140117c7103fdfd90d20b086958a7fcf309d105dcf299f9cd229debb16e57", "alt": "Speed against time under a constant push and a linear drag for three drag times, each tending to its terminal speed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
