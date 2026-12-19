@@ -32,6 +32,7 @@ The old television and the oscilloscope used this motion. An electron gun at one
 ::: example ex:efl-crt (The deflection of an electron between plates)
 Electrons leave the gun with $v_0 = \qty{3.0e7}{m/s}$. They pass between plates \qty{2.0}{cm} long, with the field $E = \qty{2.0e4}{N/C}$ between them, and then travel \qty{20}{cm} to the screen. How far from the axis do they hit the screen?
 
+<!-- phb:allow U003 the numbers of the quotient carry the units that the text gives: l in metres and v_0 in m/s -->
 The acceleration is $a = eE/m_e = \qty{1.76e11}{C/kg} \times \qty{2.0e4}{N/C} = \qty{3.5e15}{m/s^2}$. The electrons spend $t = l/v_0 = 0.020/(3.0 \times 10^7)\ \mathrm{s} = \qty{6.7e-10}{s}$ between the plates. They leave the plates $\tfrac12 at^2 = \qty{0.78}{mm}$ off the axis, with
 $$ \tan\theta = \frac{eEl}{m_e v_0^2} = \frac{1.76 \times 10^{11} \times 2.0 \times 10^4 \times 0.020}{(3.0 \times 10^7)^2} = 0.078 . $$
 On the next \qty{20}{cm} they move $\qty{0.20}{m} \times 0.078 = \qty{15.6}{mm}$ more, so they hit the screen $\qty{16.4}{mm}$ off the axis (@fig:efl-crt). A small field over a short distance moves the spot a long way.

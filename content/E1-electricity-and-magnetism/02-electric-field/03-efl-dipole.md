@@ -68,7 +68,9 @@ The field on the axis of a dipole (solid curve) against $z/d$, on log-log axes, 
 How large is the error of @eq:efl-dipole-axis at $z = 5d$?
 
 Divide the exact field @eq:efl-dipole-axis-exact by the far field @eq:efl-dipole-axis:
+<!-- phb:allow U003 d is the distance between the charges, not a differential -->
 $$ \frac{E_\text{exact}}{E_\text{far}} = \frac{z^4}{(z^2 - d^2/4)^2} = \left(1 - \frac{d^2}{4z^2}\right)^{-2} . $$
+<!-- phb:allow U003 d is the distance between the charges, not a differential, and x is a small pure number -->
 At $z = 5d$, $d^2/(4z^2) = 1/100$, and the ratio is $0.99^{-2} = 1.020$. The far field is 2.0 % too small. On the bisector the ratio is $(1 + d^2/4y^2)^{-3/2} = 1.01^{-3/2} = 0.985$ at $y = 5d$, so there the far field is 1.5 % too large. For small $x$, $(1 - x)^{-2} \approx 1 + 2x$: the error falls as $d^2/z^2$, by a factor of 4 each time the distance doubles (@fig:efl-dipole-error).
 :::
 
@@ -89,6 +91,7 @@ Find the field of a water molecule 1.0 nm away along its axis, and compare it wi
 
 The distance is about 25 times $p/e$, so the far field @eq:efl-dipole-axis applies:
 $$ E = \frac{2kp}{z^3} = \frac{2 \times 8.99 \times 10^9 \times 6.19 \times 10^{-30}}{(1.0 \times 10^{-9})^3}\ \mathrm{N/C} = \qty{1.1e8}{N/C} . $$
+<!-- phb:allow N001 k is the Coulomb constant of the chapter, 8.99e9 N m^2/C^2, e is the elementary charge, and z = 1.0 nm is in the same sentence -->
 One electron charge at 1.0 nm gives $ke/z^2 = \qty{1.4e9}{N/C}$, thirteen times more. The neutral molecule still makes a strong field nearby: it is more than thirty times the field at which air breaks down. This field binds water molecules to each other and to ions, and it is why salt dissolves in water.
 :::
 

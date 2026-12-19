@@ -88,6 +88,7 @@ $\qty{5.6e-11}{N/C}$, pointing down.
 
 ::: solution exr:efl-electron-weight
 The electric force $eE$ must balance the weight $m_e g$, so
+<!-- phb:allow U008 the chain of numbers uses the rounded values of m_e, g and e, with the unit at the end -->
 $$ E = \frac{m_e g}{e} = \frac{9.11 \times 10^{-31} \times 9.81}{1.60 \times 10^{-19}}\ \mathrm{N/C} = \qty{5.6e-11}{N/C} . $$
 The force on the electron must point up. The electron is negative, so the field points down. The fair-weather field is $2 \times 10^{12}$ times larger. In the problems of this chapter, the weight of an electron or a proton is much too small to matter.
 :::
@@ -181,6 +182,7 @@ The piece at $y$ gives the parts $k\lambda x\,\mathrm{d}y/r^3$ along $x$ and $-k
 :::
 
 ::: solution exr:efl-electron-proton
+<!-- phb:allow U008 the chain of numbers uses the rounded values of e and m_e, with the unit at the end -->
 (a) $a = eE/m$: for the electron $1.60 \times 10^{-19} \times 1.0 \times 10^3/(9.11 \times 10^{-31})\ \mathrm{m/s^2} = \qty{1.76e14}{m/s^2}$, against $\mathbf{E}$; for the proton $\qty{9.58e10}{m/s^2}$, along $\mathbf{E}$.
 
 (b) From rest, $s = \tfrac12 at^2$, so $t = \sqrt{2s/a}$. For the electron $t = \sqrt{0.020/(1.76 \times 10^{14})}\ \mathrm{s} = \qty{1.07e-8}{s}$, and for the proton $\qty{4.57e-7}{s}$.
@@ -201,6 +203,7 @@ The offset on the screen is $(eEl/m_e v_0^2)(l/2 + D)$, in proportion to $E$. To
 :::
 
 ::: solution exr:efl-inkjet
+<!-- phb:allow U008 the number of electrons is the charge divided by the rounded value of e -->
 (a) $1.5 \times 10^{-13}/(1.60 \times 10^{-19}) = 9.4 \times 10^5$.
 
 (b) The mass of the drop is $\rho\,\tfrac43\pi r^3 = 1000 \times \tfrac43\pi (30 \times 10^{-6})^3\ \mathrm{kg} = \qty{1.13e-10}{kg}$, and its acceleration is $a = qE/m = 1.5 \times 10^{-13} \times 1.0 \times 10^6/(1.13 \times 10^{-10})\ \mathrm{m/s^2} = \qty{1.33e3}{m/s^2}$. It spends $t = 0.010/20\ \mathrm{s} = \qty{5.0e-4}{s}$ between the plates and leaves them $\tfrac12 at^2 = \qty{0.17}{mm}$ off its path, with $\tan\theta = at/v_0 = 0.033$. On the next \qty{1.0}{cm} it moves $\qty{0.33}{mm}$ more, so it lands $\qty{0.50}{mm}$ from its straight path.
@@ -241,6 +244,7 @@ The other runs give the speeds 2.78, 2.27, 2.38, 2.17, 3.6 and $\qty{2.78e7}{m/s
 ::: hint exr:efl-dipole-oscillation
 (a) Each ball is at the distance $d/2$ from the pin, so $I = 2m(d/2)^2 = md^2/2$. The torque @eq:efl-dipole-torque turns the rod back toward $\mathbf{E}$, so with the angle $\theta$ measured from $\mathbf{E}$ it is $-pE\sin\theta \approx -pE\theta$ for a small $\theta$. Newton's law for rotation (M1, Chapter 8), $I\ddot\theta = \tau$, gives $\ddot\theta = -(pE/I)\theta$. This is the equation of simple harmonic motion (math3:N1, Chapter 17), and $\omega^2 = pE/I = qdE/(md^2/2) = 2qE/(md)$.
 
+<!-- phb:allow U008 1.0e5 N/C is a field, not the pressure atm -->
 (b) $\omega^2 = 2 \times 1.0 \times 10^{-8} \times 1.0 \times 10^5/(1.0 \times 10^{-3} \times 0.10)\ \mathrm{s^{-2}} = \qty{20}{s^-2}$, so $\omega = \qty{4.5}{s^-1}$ and $T = 2\pi/\omega = \qty{1.4}{s}$.
 
 (c) Measure the period with a stopwatch and solve $T = 2\pi\sqrt{md/(2qE)}$ for $E$. The period falls as $1/\sqrt{E}$, so a strong field gives fast swings.
@@ -252,8 +256,10 @@ The other runs give the speeds 2.78, 2.27, 2.38, 2.17, 3.6 and $\qty{2.78e7}{m/s
 
 ::: solution exr:efl-can-result
 (a) Solve @eq:efl-can-meter for $E$:
+<!-- phb:allow U008 the chain of numbers uses the rounded value of epsilon_0, with the unit at the end -->
 $$ E = \sqrt{\frac{\rho_A g \sin\theta}{2\varepsilon_0}} = \sqrt{\frac{0.424 \times 0.342}{2 \times 8.85 \times 10^{-12}}}\ \mathrm{N/C} = \qty{9.0e4}{N/C} . $$
 
+<!-- phb:allow U008 the number of electrons is the charge divided by the rounded value of e -->
 (b) For a point charge, $E = kQ/r^2$, so $Q = Er^2/k = 9.0 \times 10^4 \times 0.20^2/(8.99 \times 10^9)\ \mathrm{C} = \qty{4.0e-7}{C}$. This is $4.0 \times 10^{-7}/(1.60 \times 10^{-19}) = 2.5 \times 10^{12}$ extra electrons. The other readings give values from 3.8 to $\qty{4.4e-7}{C}$.
 
 (c) Two different methods give a charge of a few tenths of a microcoulomb on a rubbed balloon. The model of the meter is rough, perhaps by tens of percent, and a balloon takes a different charge each time you rub it, so the two results agree as well as you can expect.

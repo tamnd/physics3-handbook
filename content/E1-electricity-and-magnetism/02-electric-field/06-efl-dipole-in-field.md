@@ -8,6 +8,7 @@ A dipole has no net charge, so a uniform field gives it no net force: the force 
 
 ::: derivation der:efl-dipole-torque (The torque on a dipole)
 Let $\mathbf{p}$ make the angle $\theta$ with a uniform field $\mathbf{E}$ (@fig:efl-dipole-torque, a). Take the torques about the centre of the dipole. Each charge is at the distance $d/2$ from the centre, and each force has the size $qE$ and the lever arm $(d/2)\sin\theta$. The two torques turn the dipole the same way, so the total torque has the size
+<!-- phb:allow U003 d is the distance between the charges, not a differential -->
 $$ \tau = 2\,qE\,\frac{d}{2}\sin\theta = pE\sin\theta . $$
 As a vector, with the cross product of M1, Chapter 8,
 $$ \boldsymbol{\tau} = \mathbf{p} \times \mathbf{E} . $$ {#eq:efl-dipole-torque}
@@ -26,8 +27,10 @@ The energy is lowest, $-pE$, with $\mathbf{p}$ along $\mathbf{E}$: this position
 :::
 
 ::: example ex:efl-water-torque (A water molecule in a field of 100 000 N/C)
+<!-- phb:allow U008,U003,N001 1.0e5 N/C is a field, not the pressure atm; T is the room temperature, not a time, and k_B T is an energy that the text gives -->
 A water molecule, $p = \qty{6.19e-30}{C m}$, is in a field of $\qty{1.0e5}{N/C}$. Find the largest torque on it and the work to turn it from along the field to against it. Compare the work with the energy $k_B T = \qty{4.1e-21}{J}$ of the random motion of a molecule at room temperature.
 
+<!-- phb:allow U008,N001 1.0e5 N/C is a field, not the pressure atm; p and E have their values in the example statement -->
 The largest torque is $pE = 6.19 \times 10^{-30} \times \qty{1.0e5}{N m} = \qty{6.2e-25}{N m}$. The work is $2pE = \qty{1.2e-24}{J}$, which is $3.0 \times 10^{-4}\,k_B T$. Collisions turn the molecules about thousands of times more strongly than the field. So the field lines up the molecules of a glass of water only a little: on average, a small fraction of each dipole points along the field. Even at the breakdown field of air, $\qty{3e6}{N/C}$, the work $2pE$ is less than 1 % of $k_B T$. Chapter 5 shows how this small alignment changes the field inside matter.
 :::
 

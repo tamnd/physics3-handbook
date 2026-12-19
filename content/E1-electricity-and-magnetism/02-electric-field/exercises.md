@@ -111,6 +111,7 @@ A molecule has the dipole moment $p = \qty{5.0e-30}{C m}$. (a) Find the torque o
 :::
 
 ::: exercise exr:efl-dipole-oscillation {level=3 kind=derivation}
+<!-- phb:allow U008 1.0e5 N/C is a field, not the pressure atm -->
 Two small balls of mass $m$, with the charges $+q$ and $-q$, sit at the ends of a light rod of length $d$. The rod lies on a smooth horizontal table and turns about a pin through its middle, in a uniform horizontal field $\mathbf{E}$ (@fig:efl-exr-dipole-oscillation). (a) Show that after a small turn from the line of $\mathbf{E}$, the angle obeys $\ddot\theta = -\omega^2\theta$, with $\omega^2 = pE/I$, and find $I$. (b) Find the period for $m = \qty{1.0}{g}$, $q = \qty{10}{nC}$, $d = \qty{10}{cm}$ and $E = \qty{1.0e5}{N/C}$. (c) How could you use the period to measure an unknown field?
 :::
 
