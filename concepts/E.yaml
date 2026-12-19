@@ -269,18 +269,12 @@
     en: [capacitors]
   home: E1/05-capacitors/03-cap-capacitance
   prerequisites: [conductor, electric-potential]
-- id: electric-field-energy-density
+- id: field-energy-density
   term:
     en: energy density of the electric field
     vi: mật độ năng lượng điện trường
   home: E1/04-potential/05-pot-energy
   prerequisites: [electric-potential-energy, electric-field]
-- id: corona-discharge
-  term:
-    en: corona discharge
-    vi: phóng điện vầng quang
-  home: E1/04-potential/06-pot-conductors
-  prerequisites: [dielectric-breakdown, conductor]
 - id: capacitance
   term:
     en: capacitance

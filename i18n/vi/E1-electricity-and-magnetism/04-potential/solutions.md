@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E1-electricity-and-magnetism/04-potential/solutions.md
-source_hash: "aa906624"
+source_hash: "f091dd04"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,12 +43,6 @@ reviewed_by: ""
 1. Ba cặp giống nhau, nên theo @eq:pot-system-energy, $U = 3kq^2/a$.
 2. Theo @eq:pot-shell-energy, $U = kQ^2/(2R)$ tăng theo $Q^2$, nên tăng 4 lần.
 3. Theo @eq:pot-energy-density, $u_E = \tfrac12 \times \qty{8.85e-12}{F/m} \times (\qty{1.0e4}{V/m})^2 = \qty{4.4e-4}{J/m^3}$, nên $\qty{1.0}{m^3}$ giữ $\qty{4.4e-4}{J}$.
-:::
-
-::: answer chk:pot-conductors
-1. $\qty{2.0}{kV}$. Toàn bộ vật dẫn, cả bên trong lẫn bề mặt, có một điện thế.
-2. Theo @eq:pot-two-spheres, điện tích theo tỉ số $1:3$ và điện trường ở bề mặt theo tỉ số $3:1$, quả cầu nhỏ trước.
-3. Đầu kim có bán kính nhỏ, nên ở cùng điện thế, điện trường ở đó lớn hơn nhiều, $E \approx V/r$. Nó đạt tới điện trường đánh thủng, và điện tích rò vào không khí do phóng điện vầng quang.
 :::
 
 ## Bài tập
@@ -325,28 +319,4 @@ $$ Q = \frac{VR}{k} = \frac{\qty{3.0e5}{V} \times \qty{0.15}{m}}{\qty{8.99e9}{N 
 (c) Ngay bên ngoài, $E = kQ/R^2 = V/R = \qty{3.0e5}{V}/\qty{0.15}{m} = \qty{2.0e6}{V/m}$, và theo @eq:pot-energy-density, $u_E = \tfrac12 \times \qty{8.85e-12}{F/m} \times (\qty{2.0e6}{V/m})^2 = \qty{18}{J/m^3}$.
 
 (d) Điện trường đánh thủng của không khí vào khoảng $\qty{3e6}{V/m}$, ứng với $\qty{40}{J/m^3}$. Ở $\qty{300}{kV}$, quả cầu còn dưới cả hai. Ở $\qty{500}{kV}$, điện trường tại bề mặt sẽ là $\qty{3.3e6}{V/m}$, vượt điện trường đánh thủng, nên không khí quanh quả cầu sẽ phóng tia lửa điện trước. Quả cầu này giữ được nhiều nhất $E_\mathrm{b}R = \qty{450}{kV}$, như trong @est:pot-van-de-graaff.
-:::
-
-::: answer exr:pot-blunt-sharp
-(a) $E_\text{nhọn}/E_\text{tròn} = 40$. (b) $\qty{4.0e6}{V/m}$; có, nó lớn hơn $\qty{3e6}{V/m}$. (c) $\qty{7.5e4}{V/m}$.
-:::
-
-::: solution exr:pot-blunt-sharp
-(a) Hai đầu có cùng điện thế $V$, và điện trường ở một quả cầu là $V/R$. Theo @eq:pot-two-spheres, tỉ số bằng nghịch đảo tỉ số các bán kính, $\qty{2.0e-2}{m}/\qty{5.0e-4}{m} = 40$.
-
-(b) $E = 40 \times \qty{1.0e5}{V/m} = \qty{4.0e6}{V/m}$. Giá trị này lớn hơn điện trường đánh thủng $\qty{3e6}{V/m}$, nên không khí ở đầu nhọn bị đánh thủng và phát sáng do phóng điện vầng quang.
-
-(c) Đầu nhọn đạt $\qty{3e6}{V/m}$ khi đầu tròn có $\qty{3e6}{V/m}/40 = \qty{7.5e4}{V/m}$.
-:::
-
-::: answer exr:pot-charge-share
-(a) $\qty{26.7}{nC}$ và $\qty{13.3}{nC}$, ở $\qty{2.40}{kV}$. (b) $\qty{7.19e-5}{J}$ trước và $\qty{4.79e-5}{J}$ sau. (c) Một phần ba, $\qty{2.40e-5}{J}$, mất thành nhiệt trong dây và thành bức xạ.
-:::
-
-::: solution exr:pot-charge-share
-(a) Hai quả cầu ở xa nhau, nên mỗi quả giống như một quả cầu đứng riêng. Khi nối với nhau, chúng có một điện thế, và theo @eq:pot-two-spheres điện tích của chúng theo tỉ số các bán kính, $2:1$. Điện tích $\qty{40}{nC}$ được bảo toàn, nên $Q_1 = \qty{26.7}{nC}$ và $Q_2 = \qty{13.3}{nC}$. Điện thế chung là
-$$ V = \frac{kQ_1}{R_1} = \frac{\qty{8.99e9}{N m^2/C^2} \times \qty{2.667e-8}{C}}{\qty{0.10}{m}} = \qty{2.40e3}{V} . $$
-(b) Lúc đầu, quả cầu thứ nhất ở $kQ/R_1 = \qty{3.60e3}{V}$, và theo @eq:pot-shell-energy năng lượng của nó là $\tfrac12 \times \qty{4.0e-8}{C} \times \qty{3.60e3}{V} = \qty{7.19e-5}{J}$. Lúc sau, hai quả cầu giữ $\tfrac12 Q_1V + \tfrac12 Q_2V = \tfrac12 \times \qty{4.0e-8}{C} \times \qty{2.40e3}{V} = \qty{4.79e-5}{J}$.
-
-(c) Phần mất đi là $\qty{2.40e-5}{J}$, một phần ba lúc đầu. Viết bằng ký hiệu, tỉ số sau trên trước là $R_1/(R_1 + R_2) = 2/3$. Trong lúc điện tích chảy, dòng điện làm nóng dây, và các điện tích chuyển động phát ra một ít năng lượng dưới dạng bức xạ. Phần mất đi không phụ thuộc vào điện trở của dây: một dây mảnh hơn mang dòng điện nhỏ hơn trong thời gian dài hơn.
 :::

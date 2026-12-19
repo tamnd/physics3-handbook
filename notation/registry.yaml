@@ -106,5 +106,5 @@ symbols:
   - latex: 'u_E'
     macro: 'u_E'
     meaning: the energy density of the electric field
-    concept: electric-field-energy-density
+    concept: field-energy-density
     volume: E1

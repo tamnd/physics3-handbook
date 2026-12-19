@@ -14,7 +14,6 @@ title: Summary
 - A shell has $V = kQ/R$ everywhere inside, where the field is zero. A uniform ball has $3kQ/2R$ at its centre. Round a long line, $V_a - V_b = 2k\lambda\ln(b/a)$, and the zero cannot be put far away. The equipotentials of a rod are ellipses.
 - A set of point charges has the energy $U = \sum_\text{pairs} kq_iq_j/r_{ij} = \tfrac12\sum_i q_iV_i$. A charged shell has $kQ^2/2R = \tfrac12 QV$, and a uniform ball $\tfrac35 kQ^2/R$.
 - The same energy can be counted in the field, with the energy density $u_E = \varepsilon_0E^2/2$. The energy of a lightning flash was stored in the field of the cloud.
-- A conductor at rest has one potential, and the field at its surface is at a right angle to it. Two spheres joined by a wire have charges in the ratio of their radii and surface fields in the inverse ratio. The field is strongest at sharp points, where a corona discharge leaks the charge into the air; a dome that must hold its charge is large and smooth.
 
 ## Symbols
 

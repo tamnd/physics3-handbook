@@ -41,12 +41,6 @@ title: Solutions
 3. By @eq:pot-energy-density, $u_E = \tfrac12 \times \qty{8.85e-12}{F/m} \times (\qty{1.0e4}{V/m})^2 = \qty{4.4e-4}{J/m^3}$, so $\qty{1.0}{m^3}$ holds $\qty{4.4e-4}{J}$.
 :::
 
-::: answer chk:pot-conductors
-1. $\qty{2.0}{kV}$. The whole conductor, inside and surface, has one potential.
-2. By @eq:pot-two-spheres the charges are in the ratio $1:3$ and the fields at the surfaces in the ratio $3:1$, the small sphere first.
-3. The tip of the needle has a small radius, so at the same potential the field there is much larger, $E pprox V/r$. It reaches the breakdown field, and the charge leaks into the air by a corona discharge.
-:::
-
 ## Problems
 
 ::: answer exr:pot-square
@@ -321,28 +315,4 @@ $$ Q = \frac{VR}{k} = \frac{\qty{3.0e5}{V} \times \qty{0.15}{m}}{\qty{8.99e9}{N 
 (c) In the air at the surface, $E = kQ/R^2 = V/R = \qty{3.0e5}{V}/\qty{0.15}{m} = \qty{2.0e6}{V/m}$, and by @eq:pot-energy-density, $u_E = \tfrac12 \times \qty{8.85e-12}{F/m} \times (\qty{2.0e6}{V/m})^2 = \qty{18}{J/m^3}$.
 
 (d) The breakdown field of air is about $\qty{3e6}{V/m}$, with $\qty{40}{J/m^3}$. At $\qty{300}{kV}$ the dome is below both. At $\qty{500}{kV}$ the field at the surface would be $\qty{3.3e6}{V/m}$, above the breakdown field, so the air round the dome would spark first. This dome holds at most $E_\mathrm{b}R = \qty{450}{kV}$, as in @est:pot-van-de-graaff.
-:::
-
-::: answer exr:pot-blunt-sharp
-(a) $E_\text{point}/E_\text{round} = 40$. (b) $\qty{4.0e6}{V/m}$; yes, it is above $\qty{3e6}{V/m}$. (c) $\qty{7.5e4}{V/m}$.
-:::
-
-::: solution exr:pot-blunt-sharp
-(a) Both ends have one potential $V$, and the field at a sphere is $V/R$. By @eq:pot-two-spheres the ratio is the inverse ratio of the radii, $\qty{2.0e-2}{m}/\qty{5.0e-4}{m} = 40$.
-
-(b) $E = 40 \times \qty{1.0e5}{V/m} = \qty{4.0e6}{V/m}$. This is above the breakdown field $\qty{3e6}{V/m}$, so the air at the point breaks down and glows with a corona discharge.
-
-(c) The point reaches $\qty{3e6}{V/m}$ when the round end has $\qty{3e6}{V/m}/40 = \qty{7.5e4}{V/m}$.
-:::
-
-::: answer exr:pot-charge-share
-(a) $\qty{26.7}{nC}$ and $\qty{13.3}{nC}$, at $\qty{2.40}{kV}$. (b) $\qty{7.19e-5}{J}$ before and $\qty{4.79e-5}{J}$ after. (c) One third, $\qty{2.40e-5}{J}$, lost to heat in the wire and to radiation.
-:::
-
-::: solution exr:pot-charge-share
-(a) The spheres are far apart, so each is like a lone sphere. Joined, they have one potential, and by @eq:pot-two-spheres their charges are in the ratio of the radii, $2:1$. The charge $\qty{40}{nC}$ is conserved, so $Q_1 = \qty{26.7}{nC}$ and $Q_2 = \qty{13.3}{nC}$. The common potential is
-$$ V = \frac{kQ_1}{R_1} = \frac{\qty{8.99e9}{N m^2/C^2} \times \qty{2.667e-8}{C}}{\qty{0.10}{m}} = \qty{2.40e3}{V} . $$
-(b) Before, the first sphere is at $kQ/R_1 = \qty{3.60e3}{V}$, and by @eq:pot-shell-energy its energy is $\tfrac12 \times \qty{4.0e-8}{C} \times \qty{3.60e3}{V} = \qty{7.19e-5}{J}$. After, the two spheres hold $\tfrac12 Q_1V + \tfrac12 Q_2V = \tfrac12 \times \qty{4.0e-8}{C} \times \qty{2.40e3}{V} = \qty{4.79e-5}{J}$.
-
-(c) The loss is $\qty{2.40e-5}{J}$, one third of the start. In symbols the ratio after to before is $R_1/(R_1 + R_2) = 2/3$. While the charge flows, the current heats the wire, and the moving charges send out a little energy as radiation. The loss does not depend on the resistance of the wire: a thinner wire carries a smaller current for a longer time.
 :::

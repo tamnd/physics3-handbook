@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/E1-electricity-and-magnetism/04-potential/summary.md
-source_hash: "47d049cb"
+source_hash: "bbe0f811"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,6 @@ reviewed_by: ""
 - Một vỏ cầu có $V = kQ/R$ ở mọi điểm bên trong, nơi điện trường bằng không. Một quả cầu tích điện đều có $3kQ/2R$ ở tâm. Quanh một đường dài, $V_a - V_b = 2k\lambda\ln(b/a)$, và không thể đặt gốc điện thế ở rất xa. Các mặt đẳng thế của một thanh là những elip.
 - Một hệ điện tích điểm có năng lượng $U = \sum_\text{các cặp} kq_iq_j/r_{ij} = \tfrac12\sum_i q_iV_i$. Một vỏ cầu tích điện có $kQ^2/2R = \tfrac12 QV$, và một quả cầu tích điện đều có $\tfrac35 kQ^2/R$.
 - Cùng năng lượng đó có thể được tính trong điện trường, với mật độ năng lượng $u_E = \varepsilon_0E^2/2$. Năng lượng của một tia sét đã được tích trữ trong điện trường của đám mây.
-- Một vật dẫn đứng yên có một điện thế, và điện trường ở bề mặt vuông góc với bề mặt. Hai quả cầu nối bằng một dây dẫn có điện tích theo tỉ số các bán kính và điện trường ở bề mặt theo tỉ số nghịch đảo. Điện trường mạnh nhất ở các mũi nhọn, nơi sự phóng điện vầng quang làm điện tích rò vào không khí; một vòm cần giữ điện tích thì phải lớn và nhẵn.
 
 ## Kí hiệu
 

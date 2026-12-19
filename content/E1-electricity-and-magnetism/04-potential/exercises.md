@@ -107,13 +107,3 @@ CODATA gives the radius of the charge of the proton as $\qty{0.84075}{fm}$ [@moh
 ::: exercise exr:pot-dome-spark {level=1 kind=context}
 A Van de Graaff generator has a dome of radius $R = \qty{0.15}{m}$ charged to $V = \qty{300}{kV}$. (a) Find the charge on the dome. (b) Find the energy that it holds. (c) Find the field and the energy density $u_E$ in the air at the surface of the dome. (d) Compare them with the breakdown field and the largest energy density that air holds, from @est:pot-storm-energy. Can you charge this dome to $\qty{500}{kV}$?
 :::
-
-## Conductors and sharp points
-
-::: exercise exr:pot-blunt-sharp {level=1 kind=context}
-A metal rod has a round end of radius $\qty{2.0}{cm}$ and a pointed end, rounded to the radius $\qty{0.50}{mm}$. Treat each end as a sphere joined to the other by a wire, as in @eq:pot-two-spheres. (a) Find the ratio of the fields at the surfaces of the two ends. (b) The field at the round end is $\qty{1.0e5}{V/m}$. Find the field at the pointed end. Does the air break down there? (c) At what field at the round end does the pointed end reach the breakdown field?
-:::
-
-::: exercise exr:pot-charge-share {level=2 kind=computation}
-A metal sphere of radius $\qty{10}{cm}$ holds the charge $\qty{40}{nC}$. A thin wire joins it to a second sphere, of radius $\qty{5.0}{cm}$, far away and with no charge. (a) Find the charge on each sphere and their common potential after the charge has spread. (b) Find the energy of the charges before and after, with @eq:pot-shell-energy. (c) What part of the energy is lost, and where does it go?
-:::

@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/E1-electricity-and-magnetism/04-potential/exercises.md
-source_hash: "2e68550c"
+source_hash: "ea31ba16"
 translator: agent
 reviewed_by: ""
 ---
@@ -110,14 +110,4 @@ CODATA cho bán kính điện tích của proton là $\qty{0.84075}{fm}$ [@mohr2
 
 ::: exercise exr:pot-dome-spark {level=1 kind=context}
 Một máy phát Van de Graaff có một quả cầu bán kính $R = \qty{0.15}{m}$ được tích điện tới $V = \qty{300}{kV}$. (a) Tìm điện tích trên quả cầu. (b) Tìm năng lượng mà nó giữ. (c) Tìm điện trường và mật độ năng lượng $u_E$ ngay bên ngoài quả cầu. (d) So sánh chúng với điện trường đánh thủng và mật độ năng lượng lớn nhất mà không khí giữ được, theo @est:pot-storm-energy. Bạn có thể tích điện cho quả cầu này tới $\qty{500}{kV}$ không?
-:::
-
-## Vật dẫn và mũi nhọn
-
-::: exercise exr:pot-blunt-sharp {level=1 kind=context}
-Một thanh kim loại có một đầu tròn bán kính $\qty{2.0}{cm}$ và một đầu nhọn, được mài tròn tới bán kính $\qty{0.50}{mm}$. Hãy coi mỗi đầu như một quả cầu nối với đầu kia bằng một dây dẫn, như trong @eq:pot-two-spheres. (a) Tìm tỉ số điện trường ở bề mặt hai đầu. (b) Điện trường ở đầu tròn là $\qty{1.0e5}{V/m}$. Tìm điện trường ở đầu nhọn. Không khí ở đó có bị đánh thủng không? (c) Điện trường ở đầu tròn bằng bao nhiêu thì đầu nhọn đạt tới điện trường đánh thủng?
-:::
-
-::: exercise exr:pot-charge-share {level=2 kind=computation}
-Một quả cầu kim loại bán kính $\qty{10}{cm}$ mang điện tích $\qty{40}{nC}$. Một dây mảnh nối nó với quả cầu thứ hai, bán kính $\qty{5.0}{cm}$, ở rất xa và không mang điện. (a) Tìm điện tích trên mỗi quả cầu và điện thế chung của chúng sau khi điện tích đã phân bố lại. (b) Tìm năng lượng của các điện tích trước và sau, dùng @eq:pot-shell-energy. (c) Phần năng lượng nào bị mất, và nó đi đâu?
 :::
