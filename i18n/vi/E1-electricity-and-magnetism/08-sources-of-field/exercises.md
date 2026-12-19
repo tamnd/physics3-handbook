@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/E1-electricity-and-magnetism/08-sources-of-field/exercises.md
-source_hash: "097cec65"
+source_hash: "77286017"
 translator: agent:e1ch08
 reviewed_by: ""
 ---
@@ -79,5 +79,5 @@ Dây điện của một cái đèn có hai dây cách nhau \qty{5}{mm}, mang \q
 :::
 
 ::: exercise exr:bsv-loop-axis-max {level=3 kind=derivation}
-Từ trường trên trục của một vòng dây, @eq:bsv-loop-axis, lớn nhất ở tâm và giảm về hai phía. (a) Chứng tỏ rằng nó thay đổi theo $z$ nhanh nhất tại $z = \pm R/2$. (b) Tại hai điểm này đạo hàm cấp hai $\mathrm{d}^2B_z/\mathrm{d}z^2$ bằng không. Hai vòng dây đồng trục giống nhau cách nhau một khoảng $R$ mang cùng dòng điện theo cùng chiều. Dùng (b) để giải thích tại sao từ trường tổng của chúng rất phẳng gần trung điểm. (c) Khai triển từ trường tổng quanh trung điểm đến bậc $z^4$ và ước lượng nó còn nằm trong khoảng một phần trăm giá trị tại trung điểm đến cách trung điểm bao xa.
+Từ trường trên trục của một vòng dây, @eq:bsv-loop-axis, lớn nhất ở tâm và giảm về hai phía. (a) Chứng tỏ rằng nó thay đổi theo $z$ nhanh nhất tại $z = \pm R/2$. (b) Tại hai điểm này đạo hàm cấp hai $\mathrm{d}^2B_z/\mathrm{d}z^2$ bằng không. Hai vòng dây đồng trục giống nhau cách nhau một khoảng $R$ mang cùng dòng điện theo cùng chiều. Dùng (b) để giải thích tại sao từ trường tổng của chúng phẳng gần trung điểm. (c) Khai triển từ trường tổng quanh trung điểm đến bậc $z^4$ và ước lượng nó còn nằm trong khoảng một phần trăm giá trị tại trung điểm đến cách trung điểm bao xa.
 :::

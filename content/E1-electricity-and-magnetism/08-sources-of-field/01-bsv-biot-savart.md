@@ -2,7 +2,7 @@
 title: The Biot-Savart law
 ---
 
-In April 1820 Hans Christian Oersted in Copenhagen put a compass under a wire and closed the circuit. The needle turned and stood across the wire. His report reached Paris in September. In October Jean-Baptiste Biot and Félix Savart hung a small magnet near a long vertical wire and timed its swings. A magnet swings faster in a stronger field, so the times gave the field at each distance. They found that the field of a long wire falls as $1/r$, where $r$ is the distance from the wire [@biot1820]. Laplace then asked which law for a small piece of wire gives this $1/r$ when you add the pieces. This section states that law and adds the pieces for a straight wire and for a loop.
+In April 1820 Hans Christian Oersted in Copenhagen put a compass under a wire and closed the circuit. The needle turned and stood across the wire. His report reached Paris in September. In October Jean-Baptiste Biot and Félix Savart hung a small magnet near a long vertical wire and timed its swings. A magnet swings faster in a stronger field, so the times gave the field at each distance. They found that the field of a long wire falls as $1/r$, where $r$ is the distance from the wire [@biot1820]. Laplace then asked which law for a small piece of wire gives this $1/r$ when you add the pieces. This section states that law, the **Biot-Savart law**, and adds the pieces for a straight wire and for a loop.
 
 ## The law
 
@@ -26,7 +26,7 @@ The constant $\mu_0$ is the **magnetic constant**, $\mu_0 = \qty{1.25663706127e-
 - The field $\mathrm{d}\mathbf{B}$ is at right angles to the element and to $\hat{\mathbf{r}}$, by the cross product. It does not point toward the element or away from it. It goes round the element.
 - Its size, $\mathrm{d}B = (\mu_0/4\pi)\,I\,\mathrm{d}\ell\,\sin\theta/r^2$, is zero on the line of the element and largest at right angles to it.
 
-A current element cannot exist alone. Charge that flows into a short piece of wire must flow out again, or charge collects at its ends. So the law is tested only through its sum over closed circuits, @eq:bsv-law. Many element laws give the same sum. The Biot-Savart form is the simplest one, and it is the one that agrees with Ampère's law of @sec:bsv-ampere.
+A current element cannot exist by itself. Charge that flows into a short piece of wire must flow out again, or charge collects at its ends. So the law is tested only through its sum over closed circuits, @eq:bsv-law. Many element laws give the same sum. The Biot-Savart form is the simplest one, and it is the one that agrees with Ampère's law of @sec:bsv-ampere.
 
 The value of $\mu_0$ is close to $4\pi \times 10^{-7}\ \mathrm{N/A^2}$, and before 2019 it was exactly that number, by the definition of the ampere. @sec:bsv-parallel-wires tells the story. In a computation you can use
 $$ \frac{\mu_0}{4\pi} = \qty{1.0e-7}{N/A^2} , $$
@@ -46,16 +46,16 @@ where $\beta_1$ and $\beta_2$ are the angles under which P sees the two ends, me
 A straight wire from $y_1$ to $y_2$ and a point P at the distance $x$. The angles $\beta_1$ and $\beta_2$ are measured from the perpendicular PO. An element $\mathrm{d}y$ at the angle $\beta$ is at the distance $r = x/\cos\beta$. Here $\beta_1$ is negative, because the lower end is below O.
 :::
 
-For a very long wire, $\beta_1 \to -90^\circ$ and $\beta_2 \to +90^\circ$, so the bracket in @eq:bsv-finite-wire tends to 2. This gives the field of a long straight wire.
+For a long wire, $\beta_1 \to -90^\circ$ and $\beta_2 \to +90^\circ$, so the bracket in @eq:bsv-finite-wire tends to 2. This gives the field of a long straight wire.
 
 ::: derivation der:bsv-long-wire (The field of a long straight wire)
 At the distance $r$ from a long straight wire with the current $I$,
 $$ B = \frac{\mu_0 I}{2\pi r} . $$ {#eq:bsv-wire}
-The field lines are circles round the wire, in planes at right angles to it. The direction follows the **right-hand rule**: point the thumb of the right hand along the current, and the fingers curl in the direction of $\mathbf{B}$.
+The field lines are circles round the wire, in planes at right angles to it. The direction follows the right-hand rule: point the thumb of the right hand along the current, and the fingers curl in the direction of $\mathbf{B}$.
 :::
 
 ::: experiment xp:bsv-oscillations (The swings of a magnet near a wire)
-Biot and Savart hung a short magnetized needle on a thread, so that it could turn in a horizontal plane, near a long vertical wire. A magnet that is turned a little from the direction of the field swings back and forth, and the square of its rate of swings is proportional to the field at its place. They counted the swings in a fixed time with no current, which gave the field of the Earth alone, and then with the current at several distances from the wire. They took away the part of the Earth, and found that the square of the rate fell as $1/r$ [@biot1820]. Later Biot bent the wire into a V and found how the field depends on the angle of the wire. Laplace showed that both results follow from one law for an element, @eq:bsv-element.
+Biot and Savart hung a short magnetized needle on a thread, so that it could turn in a horizontal plane, near a long vertical wire. A magnet that is turned a little from the direction of the field swings back and forth, and the square of its rate of swings is proportional to the field at its place. They counted the swings in a fixed time with no current, which gave the field of the Earth only, and then with the current at several distances from the wire. They took away the part of the Earth, and found that the square of the rate fell as $1/r$ [@biot1820]. Later Biot bent the wire into a V and found how the field depends on the angle of the wire. Laplace showed that both results follow from one law for an element, @eq:bsv-element.
 :::
 
 This is the $1/r$ that Biot and Savart measured. @fig:bsv-wire-circles shows the circles and the rule. The field of a long line of charge also falls as $1/r$ (Chapter 3), for the same reason: the elements of a long line add up to $1/r$ when each one gives $1/r^2$. But the electric field points away from the line, and the magnetic field goes round it.
@@ -135,7 +135,7 @@ Far from the loop, at $|z| \gg R$, the $R^2$ in the bracket of @eq:bsv-loop-axis
 $$ B_z \approx \frac{\mu_0 I R^2}{2|z|^3} = \frac{\mu_0}{4\pi}\,\frac{2m}{|z|^3} , $$ {#eq:bsv-dipole-axis}
 with $m = I\pi R^2$, the current times the area of the loop. Chapter 7 calls $\mathbf{m} = I A\,\hat{\mathbf{n}}$ the magnetic moment of the loop. Compare the field of an electric dipole on its axis, $E_z \approx 2kp/z^3$ (Chapter 2): the same form, with $\mu_0/4\pi$ in place of $k$ and $m$ in place of $p$. The match holds off the axis too. A sum with @eq:bsv-law over the loop, at a point far away at the angle $\theta$ from the axis, gives
 $$ \mathbf{B} = \frac{\mu_0}{4\pi}\,\frac{m}{r^3}\left(2\cos\theta\,\hat{\mathbf{r}} + \sin\theta\,\hat{\boldsymbol{\theta}}\right) , $$ {#eq:bsv-dipole}
-the field of a dipole. A small loop of current is a **magnetic dipole**, and far away only its moment counts, not its shape: a square loop with the same $I A$ has the same far field. @fig:bsv-loop-dipole compares the lines near the loop with the lines of a dipole.
+the field of a dipole. A small loop of current is a magnetic dipole, and far away only its moment counts, not its shape: a square loop with the same $I A$ has the same far field. @fig:bsv-loop-dipole compares the lines near the loop with the lines of a dipole.
 
 ::: figure fig:bsv-loop-dipole {fig=e1-08-loop-dipole width=1}
 (a) The field lines of a circular loop, cut through its axis, computed from the Biot-Savart law. Near the wire they are almost circles round it. (b) The lines of a point magnetic dipole with the same moment, @eq:bsv-dipole. Beyond about $2R$ the two pictures are hard to tell apart. Inside the loop the lines of (a) close through the loop, while the lines of (b) meet at the point.

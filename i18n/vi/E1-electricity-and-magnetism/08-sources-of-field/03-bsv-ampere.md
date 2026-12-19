@@ -1,7 +1,7 @@
 ---
 title: Định luật Ampère
 source: content/E1-electricity-and-magnetism/08-sources-of-field/03-bsv-ampere.md
-source_hash: "c0055789"
+source_hash: "5e7675a0"
 translator: agent:e1ch08
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ $$ \oint_C \mathbf{B}\cdot\mathrm{d}\boldsymbol{\ell} = \mu_0 I_\text{enc} . $$ 
 Dòng điện $I_\text{enc}$ được tính là dương khi nó chạy theo chiều của ngón cái của bàn tay phải có các ngón khum theo $C$, và là âm khi chạy theo chiều kia.
 :::
 
-Ampère không viết định luật dưới dạng này. Nó mang tên ông vì nó suy ra từ công trình của ông về lực giữa các dòng điện [@ampere1826]. Hãy đọc nó như bạn đọc định luật Gauss. Vế trái là từ trường tổng, từ mọi dòng điện, bên trong đường cong và bên ngoài nó. Vế phải chỉ là dòng điện đi qua đường cong. Một dòng điện bên ngoài đường cong làm thay đổi từ trường trên đường cong, nhưng không làm thay đổi lưu số. @fig:bsv-enclosed cho thấy bốn dây và một đường cong: chỉ những dây mà đường cong bao quanh được tính, mỗi dây với dấu của nó.
+Đây là **định luật Ampère**. Ampère không viết định luật dưới dạng này. Nó mang tên ông vì nó suy ra từ công trình của ông về lực giữa các dòng điện [@ampere1826]. Hãy đọc nó như bạn đọc định luật Gauss. Vế trái là từ trường tổng, từ mọi dòng điện, bên trong đường cong và bên ngoài nó. Vế phải chỉ là dòng điện đi qua đường cong. Một dòng điện bên ngoài đường cong làm thay đổi từ trường trên đường cong, nhưng không làm thay đổi lưu số. @fig:bsv-enclosed cho thấy bốn dây và một đường cong: chỉ những dây mà đường cong bao quanh được tính, mỗi dây với dấu của nó.
 
 ::: figure fig:bsv-enclosed {fig=e1-08-enclosed width=0.9 interactive=ampere-loop}
 Bốn dây dài nhìn từ đầu dây, với các dòng điện $I_1 = \qty{2}{A}$ và $I_2 = \qty{3}{A}$ đi ra khỏi trang giấy, $I_3 = \qty{1}{A}$ đi vào trang giấy và $I_4 = \qty{5}{A}$ đi ra khỏi trang giấy, và một đường cong kín $C$, lấy ngược chiều kim đồng hồ. Đường cong bao quanh ba dây đầu tiên, nên $I_\text{enc} = 2 + 3 - 1 = \qty{4}{A}$. Dây có $I_4$ làm thay đổi từ trường trên đường cong nhưng không làm thay đổi lưu số. Trên trang web, bạn kéo đường cong, và lưu số, được cộng từng bước, chỉ thay đổi khi một dây cắt qua đường cong.

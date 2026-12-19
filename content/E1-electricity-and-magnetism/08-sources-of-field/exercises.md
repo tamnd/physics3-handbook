@@ -75,5 +75,5 @@ A cable of a lamp has two wires \qty{5}{mm} apart, which carry \qty{10}{A} to th
 :::
 
 ::: exercise exr:bsv-loop-axis-max {level=3 kind=derivation}
-The field on the axis of a loop, @eq:bsv-loop-axis, is largest at the centre and falls to both sides. (a) Show that it changes fastest with $z$ at $z = \pm R/2$. (b) At these two points the second derivative $\mathrm{d}^2B_z/\mathrm{d}z^2$ is zero. Two equal coaxial loops a distance $R$ apart carry the same current in the same direction. Explain with (b) why their total field is very flat near the midpoint. (c) Expand the total field about the midpoint to the order $z^4$ and estimate how far from the midpoint it stays within one percent of its value there.
+The field on the axis of a loop, @eq:bsv-loop-axis, is largest at the centre and falls to both sides. (a) Show that it changes fastest with $z$ at $z = \pm R/2$. (b) At these two points the second derivative $\mathrm{d}^2B_z/\mathrm{d}z^2$ is zero. Two equal coaxial loops a distance $R$ apart carry the same current in the same direction. Explain with (b) why their total field is flat near the midpoint. (c) Expand the total field about the midpoint to the order $z^4$ and estimate how far from the midpoint it stays within one percent of its value there.
 :::

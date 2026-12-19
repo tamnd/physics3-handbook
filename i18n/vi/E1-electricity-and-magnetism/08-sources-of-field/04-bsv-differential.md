@@ -1,7 +1,7 @@
 ---
 title: Các dạng vi phân
 source: content/E1-electricity-and-magnetism/08-sources-of-field/04-bsv-differential.md
-source_hash: "dbcf98b4"
+source_hash: "954a5b15"
 translator: agent:e1ch08
 reviewed_by: ""
 ---

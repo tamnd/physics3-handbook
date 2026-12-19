@@ -305,23 +305,37 @@
     en: [resistances]
   home: E1/06-current
   prerequisites: [electric-current, electric-potential]
+- id: current-element
+  term:
+    en: current element
+    vi: phần tử dòng điện
+  forms:
+    en: [current elements]
+  home: E1/08-sources-of-field/01-bsv-biot-savart
+  prerequisites: [electric-current]
 - id: biot-savart-law
   term:
     en: Biot-Savart law
     vi: định luật Biot-Savart
-  home: E1/08-sources-of-field
+  home: E1/08-sources-of-field/01-bsv-biot-savart
   prerequisites: [electric-current]
 - id: vacuum-permeability
   term:
     en: magnetic constant
     vi: hằng số từ
-  home: E1/08-sources-of-field
+  home: E1/08-sources-of-field/01-bsv-biot-savart
+  prerequisites: [biot-savart-law]
+- id: circulation
+  term:
+    en: circulation
+    vi: lưu số
+  home: E1/08-sources-of-field/03-bsv-ampere
   prerequisites: [biot-savart-law]
 - id: amperes-law
   term:
     en: Ampère's law
     vi: định luật Ampère
-  home: E1/08-sources-of-field
+  home: E1/08-sources-of-field/03-bsv-ampere
   prerequisites: [biot-savart-law]
 - id: amperian-loop
   term:
@@ -329,7 +343,7 @@
     vi: vòng Ampère
   forms:
     en: [Amperian loops]
-  home: E1/08-sources-of-field
+  home: E1/08-sources-of-field/03-bsv-ampere
   prerequisites: [amperes-law]
 - id: solenoid
   term:
@@ -337,7 +351,7 @@
     vi: ống dây
   forms:
     en: [solenoids]
-  home: E1/08-sources-of-field
+  home: E1/08-sources-of-field/03-bsv-ampere
   prerequisites: [amperes-law]
 - id: toroid
   term:
@@ -345,11 +359,19 @@
     vi: cuộn dây hình xuyến
   forms:
     en: [toroids]
-  home: E1/08-sources-of-field
+  home: E1/08-sources-of-field/03-bsv-ampere
   prerequisites: [amperes-law]
 - id: curl-of-field
   term:
     en: curl
     vi: rôta
-  home: E1/08-sources-of-field
+  home: E1/08-sources-of-field/04-bsv-differential
   prerequisites: [amperes-law]
+- id: magnetic-monopole
+  term:
+    en: magnetic monopole
+    vi: đơn cực từ
+  forms:
+    en: [magnetic monopoles]
+  home: E1/08-sources-of-field/04-bsv-differential
+  prerequisites: [curl-of-field]

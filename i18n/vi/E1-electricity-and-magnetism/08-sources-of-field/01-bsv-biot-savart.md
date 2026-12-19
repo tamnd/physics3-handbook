@@ -1,12 +1,12 @@
 ---
 title: Định luật Biot-Savart
 source: content/E1-electricity-and-magnetism/08-sources-of-field/01-bsv-biot-savart.md
-source_hash: "4ee5e37e"
+source_hash: "8428b53d"
 translator: agent:e1ch08
 reviewed_by: ""
 ---
 
-Tháng Tư năm 1820, Hans Christian Oersted ở Copenhagen đặt một chiếc la bàn dưới một dây dẫn và đóng mạch điện. Kim la bàn quay và nằm ngang qua dây. Báo cáo của ông đến Paris vào tháng Chín. Tháng Mười, Jean-Baptiste Biot và Félix Savart treo một nam châm nhỏ gần một dây dẫn dài thẳng đứng và đo thời gian dao động của nó. Một nam châm dao động nhanh hơn trong một từ trường mạnh hơn, nên các thời gian đó cho biết từ trường tại mỗi khoảng cách. Họ thấy rằng từ trường của một dây dài giảm theo $1/r$, trong đó $r$ là khoảng cách đến dây [@biot1820]. Sau đó Laplace hỏi định luật nào cho một đoạn dây nhỏ sẽ cho kết quả $1/r$ này khi cộng các đoạn lại. Mục này phát biểu định luật đó và cộng các đoạn cho một dây thẳng và cho một vòng dây.
+Tháng Tư năm 1820, Hans Christian Oersted ở Copenhagen đặt một chiếc la bàn dưới một dây dẫn và đóng mạch điện. Kim la bàn quay và nằm ngang qua dây. Báo cáo của ông đến Paris vào tháng Chín. Tháng Mười, Jean-Baptiste Biot và Félix Savart treo một nam châm nhỏ gần một dây dẫn dài thẳng đứng và đo thời gian dao động của nó. Một nam châm dao động nhanh hơn trong một từ trường mạnh hơn, nên các thời gian đó cho biết từ trường tại mỗi khoảng cách. Họ thấy rằng từ trường của một dây dài giảm theo $1/r$, trong đó $r$ là khoảng cách đến dây [@biot1820]. Sau đó Laplace hỏi định luật nào cho một đoạn dây nhỏ sẽ cho kết quả $1/r$ này khi cộng các đoạn lại. Mục này phát biểu định luật đó, **định luật Biot-Savart**, và cộng các đoạn cho một dây thẳng và cho một vòng dây.
 
 ## Định luật
 
@@ -50,12 +50,12 @@ trong đó $\beta_1$ và $\beta_2$ là các góc mà từ P nhìn thấy hai đ�
 Một dây thẳng từ $y_1$ đến $y_2$ và một điểm P ở khoảng cách $x$. Các góc $\beta_1$ và $\beta_2$ được đo từ đường vuông góc PO. Một phần tử $\mathrm{d}y$ ở góc $\beta$ có khoảng cách $r = x/\cos\beta$. Ở đây $\beta_1$ âm, vì đầu dưới nằm dưới O.
 :::
 
-Với một dây rất dài, $\beta_1 \to -90^\circ$ và $\beta_2 \to +90^\circ$, nên biểu thức trong ngoặc của @eq:bsv-finite-wire tiến đến 2. Điều này cho từ trường của một dây thẳng dài.
+Với một dây dài, $\beta_1 \to -90^\circ$ và $\beta_2 \to +90^\circ$, nên biểu thức trong ngoặc của @eq:bsv-finite-wire tiến đến 2. Điều này cho từ trường của một dây thẳng dài.
 
 ::: derivation der:bsv-long-wire (Từ trường của một dây thẳng dài)
 Tại khoảng cách $r$ đến một dây thẳng dài có dòng điện $I$,
 $$ B = \frac{\mu_0 I}{2\pi r} . $$ {#eq:bsv-wire}
-Các đường sức từ là những đường tròn quanh dây, nằm trong các mặt phẳng vuông góc với dây. Chiều của từ trường theo **quy tắc bàn tay phải**: hướng ngón cái của bàn tay phải theo dòng điện, các ngón tay khum lại theo chiều của $\mathbf{B}$.
+Các đường sức từ là những đường tròn quanh dây, nằm trong các mặt phẳng vuông góc với dây. Chiều của từ trường theo quy tắc bàn tay phải: hướng ngón cái của bàn tay phải theo dòng điện, các ngón tay khum lại theo chiều của $\mathbf{B}$.
 :::
 
 ::: experiment xp:bsv-oscillations (Dao động của một nam châm gần một dây dẫn)
@@ -124,7 +124,7 @@ $$ B_0 = \frac{\mu_0 I}{2R} = \frac{\const{mu_0} \times \qty{1.0}{A}}{2 \times \
 Một cuộn dây dẹt 100 vòng có bán kính \qty{10}{cm} và mang dòng điện \qty{1.0}{A}. Hãy tìm từ trường tại tâm của nó, và trên trục của nó cách tâm \qty{10}{cm}.
 
 *Lời giải.* Từ trường tại tâm gấp 100 lần từ trường của @ex:bsv-loop-centre: $B_0 = N\mu_0 I/(2R) = \qty{628}{\micro T}$. Tại $z = R$, @eq:bsv-loop-axis cho
-$$ B = B_0\,\frac{R^3}{\left(R^2 + R^2\right)^{3/2}} = \frac{B_0}{2^{3/2}} = 0.354\,B_0 = \qty{222}{\micro T} . $$
+$$ B = B_0\,\frac{R^3}{\left(R^2 + R^2\right)^{3/2}} = \frac{B_0}{2^{3/2}} = 0{,}354\,B_0 = \qty{222}{\micro T} . $$
 
 *Kiểm tra.* Tại $z = R$, mỗi phần tử ở xa gấp $\sqrt{2}$ lần so với khi ở tâm, điều này chia từ trường của nó cho 2, và chỉ phần $\sin 45^\circ = 1/\sqrt{2}$ của nó nằm dọc theo trục. Hai thừa số đó cho $1/2^{3/2}$.
 :::
@@ -139,7 +139,7 @@ Từ trường trên trục của một vòng dây, @eq:bsv-loop-axis, theo đơ
 $$ B_z \approx \frac{\mu_0 I R^2}{2|z|^3} = \frac{\mu_0}{4\pi}\,\frac{2m}{|z|^3} , $$ {#eq:bsv-dipole-axis}
 với $m = I\pi R^2$, là dòng điện nhân với diện tích của vòng dây. Chương 7 gọi $\mathbf{m} = I A\,\hat{\mathbf{n}}$ là mômen từ của vòng dây. Hãy so sánh với điện trường của một lưỡng cực điện trên trục của nó, $E_z \approx 2kp/z^3$ (Chương 2): cùng một dạng, với $\mu_0/4\pi$ thay cho $k$ và $m$ thay cho $p$. Sự tương ứng này cũng đúng ngoài trục. Một phép cộng theo @eq:bsv-law trên vòng dây, tại một điểm ở xa theo góc $\theta$ so với trục, cho
 $$ \mathbf{B} = \frac{\mu_0}{4\pi}\,\frac{m}{r^3}\left(2\cos\theta\,\hat{\mathbf{r}} + \sin\theta\,\hat{\boldsymbol{\theta}}\right) , $$ {#eq:bsv-dipole}
-là từ trường của một lưỡng cực. Một vòng dòng điện nhỏ là một **lưỡng cực từ**, và ở xa chỉ mômen của nó có ý nghĩa, không phải hình dạng của nó: một vòng dây vuông có cùng $I A$ có cùng từ trường ở xa. @fig:bsv-loop-dipole so sánh các đường sức gần vòng dây với các đường sức của một lưỡng cực.
+là từ trường của một lưỡng cực. Một vòng dòng điện nhỏ là một lưỡng cực từ, và ở xa chỉ mômen của nó có ý nghĩa, không phải hình dạng của nó: một vòng dây vuông có cùng $I A$ có cùng từ trường ở xa. @fig:bsv-loop-dipole so sánh các đường sức gần vòng dây với các đường sức của một lưỡng cực.
 
 ::: figure fig:bsv-loop-dipole {fig=e1-08-loop-dipole width=1}
 (a) Các đường sức từ của một vòng dây tròn, cắt qua trục của nó, được tính từ định luật Biot-Savart. Gần dây, chúng gần như là những đường tròn quanh dây. (b) Các đường sức của một lưỡng cực từ điểm có cùng mômen, @eq:bsv-dipole. Từ khoảng $2R$ trở ra, khó phân biệt hai hình. Bên trong vòng dây, các đường sức của (a) khép kín qua vòng dây, còn các đường sức của (b) gặp nhau tại một điểm.

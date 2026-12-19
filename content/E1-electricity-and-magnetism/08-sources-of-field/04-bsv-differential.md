@@ -77,7 +77,7 @@ With the divergence theorem (Chapter 3), the flux of $\mathbf{B}$ through every 
 $$ \oint_S \mathbf{B}\cdot\hat{\mathbf{n}}\,\mathrm{d}A = 0 . $$ {#eq:bsv-gauss-b}
 :::
 
-Compare Gauss's law. The flux of $\mathbf{E}$ through a closed surface counts the charge inside. The flux of $\mathbf{B}$ is always zero, so there is no magnetic charge to count: no **magnetic monopole**, a single north pole or south pole alone. Every field line of $\mathbf{B}$ that enters a closed surface leaves it again. The lines close on themselves, as the lines of the loop in @fig:bsv-loop-dipole do, or they go on for ever without an end.
+Compare Gauss's law. The flux of $\mathbf{E}$ through a closed surface counts the charge inside. The flux of $\mathbf{B}$ is always zero, so there is no magnetic charge to count: no **magnetic monopole**, a single north pole or south pole by itself. Every field line of $\mathbf{B}$ that enters a closed surface leaves it again. The lines close on themselves, as the lines of the loop in @fig:bsv-loop-dipole do, or they go on for ever without an end.
 
 @fig:bsv-magnet-cut shows what this means for a bar magnet. Cut it in two, and each half is a whole magnet with a north end and a south end. Cut again, and the same happens, down to the atoms. Inside the magnet the field lines run from the south end to the north end and close the lines outside. Chapter 9 shows that the field of a magnet comes from small loops of current in its atoms, and the field of a loop has no ends.
 

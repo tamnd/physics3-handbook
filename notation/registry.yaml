@@ -19,6 +19,9 @@ symbols:
   - latex: 'N'
     meaning: a whole number of elementary charges
     volume: E1
+    local:
+      - scope: E1/08-sources-of-field
+        meaning: the number of turns of a coil or a toroid
   - latex: '\eta'
     meaning: the viscosity of a fluid
     volume: E1
@@ -107,4 +110,39 @@ symbols:
     macro: 'u_E'
     meaning: the energy density of the electric field
     concept: field-energy-density
+    volume: E1
+  # E1 Electricity and Magnetism, chapter 8
+  - latex: 'I\,\mathrm{d}\boldsymbol{\ell}'
+    macro: 'I\,\mathrm{d}\boldsymbol{\ell}'
+    meaning: a current element
+    concept: current-element
+    volume: E1
+  - latex: '\mu_0'
+    macro: '\mu_0'
+    meaning: the magnetic constant
+    concept: vacuum-permeability
+    volume: E1
+  - latex: 'm'
+    meaning: 'the magnetic moment of a loop, $IA$'
+    volume: E1
+  - latex: '\Gamma'
+    macro: '\Gamma'
+    meaning: the circulation round a closed curve
+    concept: circulation
+    volume: E1
+  - latex: 'I_\text{enc}'
+    macro: 'I_\text{enc}'
+    meaning: the current through a closed curve
+    volume: E1
+  - latex: 'n'
+    meaning: the turns on each metre of a solenoid
+    volume: E1
+  - latex: '\mathbf{J}'
+    macro: '\mathbf{J}'
+    meaning: the current density
+    volume: E1
+  - latex: '\nabla\times\mathbf{F}'
+    macro: '\nabla\times\mathbf{F}'
+    meaning: the curl of a field
+    concept: curl-of-field
     volume: E1

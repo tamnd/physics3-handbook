@@ -1,7 +1,7 @@
 ---
 title: Lực giữa các dòng điện
 source: content/E1-electricity-and-magnetism/08-sources-of-field/02-bsv-parallel-wires.md
-source_hash: "abb0ebb9"
+source_hash: "37c66d8f"
 translator: agent:e1ch08
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ Ampe là dòng điện không đổi mà, khi chạy trong hai dây dẫn thẳn
 Đặt $I_1 = I_2 = \qty{1}{A}$ và $d = \qty{1}{m}$ vào @eq:bsv-parallel-force: $F/L = \mu_0/(2\pi) \times 1\ \mathrm{A^2/m}$. Để giá trị này bằng $2 \times 10^{-7}\ \mathrm{N/m}$, $\mu_0$ phải đúng bằng $4\pi \times 10^{-7}\ \mathrm{N/A^2}$. Vậy trong hệ SI cũ, giá trị của $\mu_0$ không được đo. Nó được cố định bởi định nghĩa, và phép đo được dồn vào ampe. Không phòng thí nghiệm nào có thể làm được các dây dài vô hạn, nên định nghĩa được thực hiện bằng các cuộn dây, mà lực giữa chúng có thể tính được từ định luật Biot-Savart.
 
 ::: experiment xp:bsv-current-balance (Cân dòng điện)
-Một cân dòng điện, @fig:bsv-current-balance, treo một cuộn dây vào một cánh tay đòn của một chiếc cân, giữa hai cuộn dây cố định trên cùng một trục. Cùng một dòng điện chạy qua cả ba cuộn dây, mắc nối tiếp. Các cuộn dây cố định được quấn sao cho một cuộn kéo cuộn dây treo xuống dưới và cuộn kia đẩy nó xuống dưới, và một quả cân trên cánh tay đòn kia cân bằng lực đó. Lực bằng $I^2$ nhân với một thừa số chỉ phụ thuộc vào hình dạng của các cuộn dây, mà định luật Biot-Savart cho từ các bán kính và vị trí đo được của chúng. Vậy chiếc cân đo $I$ theo ampe từ một khối lượng, một độ dài và $\mu_0$. Các cân dòng điện tốt nhất của thế kỉ hai mươi đạt độ chính xác vài phần triệu. Lực giữa các cuộn dây phù hợp với phép tính Biot-Savart cho mọi hình dạng cuộn dây đã được thử, đó là một phép kiểm tra @eq:bsv-law cho các mạch kín.
+Một cân dòng điện, @fig:bsv-current-balance, treo một cuộn dây vào một cánh tay đòn của một chiếc cân, giữa hai cuộn dây cố định trên cùng một trục. Cùng một dòng điện chạy qua cả ba cuộn dây, mắc nối tiếp. Các cuộn dây cố định được quấn sao cho một cuộn kéo cuộn dây treo xuống dưới và cuộn kia đẩy nó xuống dưới, và một quả cân trên cánh tay đòn kia cân bằng lực đó. Lực bằng $I^2$ nhân với một thừa số chỉ phụ thuộc vào hình dạng của các cuộn dây, mà định luật Biot-Savart cho từ các bán kính và vị trí đo được của chúng. Vậy chiếc cân đo $I$ theo ampe từ một khối lượng, một độ dài và $\mu_0$. Các cân dòng điện tốt nhất của thế kỉ hai mươi đạt độ chính xác vài phần triệu [@driscoll1958]. Lực giữa các cuộn dây phù hợp với phép tính Biot-Savart cho mọi hình dạng cuộn dây đã được thử, đó là một phép kiểm tra @eq:bsv-law cho các mạch kín.
 :::
 
 ::: figure fig:bsv-current-balance {fig=e1-08-current-balance width=0.9}
@@ -56,7 +56,7 @@ Một cân dòng điện nhìn từ bên cạnh. Một cuộn dây treo trên c�
 :::
 
 Từ ngày 20 tháng Năm năm 2019, hệ SI định nghĩa ampe qua điện tích nguyên tố: $e = \qty{1.602176634e-19}{C}$ chính xác, và một ampe là dòng chảy của $1/e$ điện tích nguyên tố mỗi giây [@bipm2019]. Giờ đây $\mu_0$ là một con số được đo. Giá trị tốt nhất của nó đến từ hằng số cấu trúc tinh tế $\alpha$, qua $\mu_0 = 2\alpha h/(e^2 c)$, và bằng [@mohr2025]
-$$ \frac{\mu_0}{4\pi \times 10^{-7}\ \mathrm{N/A^2}} = 1.00000000055 \pm 0.00000000015 . $$
+$$ \frac{\mu_0}{4\pi \times 10^{-7}\ \mathrm{N/A^2}} = 1{,}00000000055 \pm 0{,}00000000015 . $$
 Giá trị cũ chỉ sai khoảng năm phần $10^{10}$, nhỏ hơn rất nhiều so với độ bất định của mọi phép đo từ trường trong cuốn sách này. Bài thực hành ở cuối chương này đo $\mu_0$ bằng hai cuộn dây và một chiếc cân nhà bếp, với độ chính xác vài phần trăm.
 
 Hằng số $\varepsilon_0$ của định luật Coulomb và hằng số $\mu_0$ của chương này dường như thuộc về hai lĩnh vực riêng biệt. Tích của chúng cho
