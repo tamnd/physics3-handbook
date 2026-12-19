@@ -1,0 +1,5 @@
+# The labels of figs/E1/e1-04-assemble.py in Vietnamese.
+'(a)~bring $q_1$': '(a)~đưa $q_1$ vào'
+'(b)~bring $q_2$': '(b)~đưa $q_2$ vào'
+'(c)~bring $q_3$': '(c)~đưa $q_3$ vào'
+'Three panels show the same triangle of charges being built. In the first, a positive charge q1 is carried from far away to a corner; nothing else is there, so the work is zero. In the second, a positive charge q2 comes in to the second corner, pushed against the repulsion of q1; the work is plus 0.36 microjoules. In the third, a negative charge q3 comes in to the top corner, pulled by both; the work is minus 0.72 microjoules. The total energy of the set is minus 0.36 microjoules.': 'Ba hình cho thấy cùng một tam giác điện tích được dựng dần. Ở hình thứ nhất, một điện tích dương q1 được mang từ rất xa tới một đỉnh; ở đó chưa có gì, nên công bằng không. Ở hình thứ hai, một điện tích dương q2 tới đỉnh thứ hai, bị đẩy ngược bởi lực đẩy của q1; công bằng cộng 0,36 microjun. Ở hình thứ ba, một điện tích âm q3 tới đỉnh trên cùng, bị cả hai kéo vào; công bằng trừ 0,72 microjun. Năng lượng toàn phần của hệ là trừ 0,36 microjun.'

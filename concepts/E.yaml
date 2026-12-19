@@ -269,6 +269,12 @@
     en: [capacitors]
   home: E1/05-capacitors/03-cap-capacitance
   prerequisites: [conductor, electric-potential]
+- id: field-energy-density
+  term:
+    en: energy density of the electric field
+    vi: mật độ năng lượng điện trường
+  home: E1/04-potential/05-pot-energy
+  prerequisites: [electric-potential-energy, electric-field]
 - id: capacitance
   term:
     en: capacitance

@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/E1-electricity-and-magnetism/04-potential/exercises.md
-source_hash: "af5be4c3"
+source_hash: "ea31ba16"
 translator: agent
 reviewed_by: ""
 ---
@@ -64,4 +64,50 @@ Trong một miền không gian, điện thế là $V = a x^2 - b x y + c z$, v�
 
 ::: exercise exr:pot-plates-proton {level=2 kind=computation}
 Hai bản phẳng song song rộng đặt cách nhau $d = \qty{2.0}{cm}$, và hiệu điện thế giữa chúng là $\Delta V = \qty{500}{V}$. Một proton rời bản dương từ trạng thái nghỉ. (a) Tìm điện trường giữa hai bản. (b) Tìm tốc độ của proton khi nó tới bản âm. (c) Ở khoảng cách bao nhiêu tính từ bản dương thì động năng của nó bằng $\qty{200}{eV}$?
+:::
+
+## Điện tích phân bố liên tục
+
+::: exercise exr:pot-ring-electron {level=1 kind=computation}
+Một electron bắt đầu từ trạng thái nghỉ trên trục của vòng trong @ex:pot-ring, cách tâm của vòng $\qty{10}{cm}$. (a) Trên đường tới tâm, nó đi qua một hiệu điện thế bằng bao nhiêu? (b) Nó đi qua tâm với tốc độ bao nhiêu? (c) Nó lại dừng ở đâu, và sau đó nó làm gì?
+:::
+
+::: exercise exr:pot-disc-limits {level=2 kind=derivation}
+Xuất phát từ điện thế trên trục của một đĩa, @eq:pot-disc. (a) Lấy $E_z = -\mathrm{d}V/\mathrm{d}z$ và chứng tỏ rằng nó cho @eq:efl-disc của Chương 2. (b) Chứng tỏ rằng $E_z$ tiến tới $\sigma/2\varepsilon_0$ khi $z \to 0$ và tới $kQ/z^2$ khi $z \to \infty$. (c) Khai triển $V$ theo lũy thừa của $R/z$ tới số hạng thứ hai, và chứng tỏ rằng $V \approx (kQ/z)\,(1 - R^2/4z^2)$. Dùng kết quả đó để giải thích con số 0,3 % trong @ex:pot-disc.
+:::
+
+::: exercise exr:pot-rod-axis {level=2 kind=computation}
+Thanh trong @ex:efl-rod có chiều dài $L = \qty{20}{cm}$ và điện tích trên một đơn vị chiều dài $\lambda = \qty{5.0e-8}{C/m}$. (a) Dùng @eq:pot-continuous để tìm điện thế trên đường thẳng chứa thanh, ở khoảng cách $d$ phía ngoài một đầu thanh. (b) Kiểm tra kết quả bằng @eq:pot-rod. (c) Tìm $V$ và điện trường tại $d = \qty{5.0}{cm}$. (d) Chứng tỏ rằng $V \approx kQ/d$ khi $d \gg L$.
+:::
+
+::: exercise exr:pot-rod-ellipse {level=3 kind=derivation}
+Đặt một thanh dài $L$, có điện tích $\lambda$ trên một đơn vị chiều dài, trên trục $x$ từ $-L/2$ tới $L/2$, và lấy một điểm P tại $(x, y)$. Gọi $r_1$ và $r_2$ là khoảng cách từ P tới hai đầu thanh tại $-L/2$ và $L/2$. (a) Dùng $\int \mathrm{d}u/\sqrt{u^2 + y^2} = \ln\left(u + \sqrt{u^2 + y^2}\right)$ để chứng tỏ rằng
+$$ V = k\lambda\ln\frac{L/2 - x + r_2}{-L/2 - x + r_1} . $$
+(b) Dùng $r_1^2 - r_2^2 = 2xL$ để chứng tỏ rằng biểu thức này bằng @eq:pot-rod. (c) Giải thích vì sao các mặt đẳng thế là những elip có tiêu điểm ở hai đầu thanh. (d) Chứng tỏ rằng $V \approx k\lambda L/r$ ở xa thanh.
+:::
+
+::: exercise exr:pot-geiger {level=2 kind=context}
+Một ống đếm Geiger là một ống kim loại bán kính $b = \qty{1.0}{cm}$ chứa đầy khí, với một sợi dây mảnh bán kính $a = \qty{25}{\mu m}$ dọc theo trục. Dây được giữ ở điện thế cao hơn ống $\qty{1000}{V}$. (a) Dùng @eq:pot-line để tìm điện tích trên một đơn vị chiều dài của dây. (b) Tìm điện trường tại bề mặt dây và tại mặt trong của ống. (c) Một electron được giải phóng trong khí chỉ nhận đủ năng lượng để giải phóng thêm electron ở nơi điện trường mạnh. Lấy ngưỡng là $\qty{3e6}{V/m}$, và tìm miền này kéo dài tới bao xa tính từ trục. (d) Vì sao ống đếm dùng một sợi dây mảnh mà không dùng một thanh to?
+:::
+
+## Năng lượng của các điện tích và của điện trường
+
+::: exercise exr:pot-three-in-line {level=1 kind=computation}
+Các điện tích $\qty{+3.0}{nC}$, $\qty{-2.0}{nC}$ và $\qty{+1.0}{nC}$ nằm trên trục $x$ tại $x = 0$, $\qty{5.0}{cm}$ và $\qty{10}{cm}$. (a) Tìm năng lượng của hệ bằng @eq:pot-system-energy. (b) Kiểm tra lại bằng @eq:pot-half-sum. (c) Bạn phải thực hiện một công bằng bao nhiêu để đưa điện tích ở giữa ra rất xa, trong khi giữ cố định hai điện tích kia?
+:::
+
+::: exercise exr:pot-ion-chain {level=3 kind=derivation}
+Một hàng dài các ion lần lượt có điện tích $+e$ và $-e$, mỗi ion cách ion bên cạnh một khoảng $a$. (a) Chứng tỏ rằng điện thế tại một ion do tất cả các ion khác gây ra là $V = \mp(2ke/a)\left(1 - \tfrac12 + \tfrac13 - \tfrac14 + \dots\right)$, với dấu trừ tại một ion dương. (b) Tổng trong ngoặc bằng $\ln 2$. Dùng @eq:pot-half-sum để tìm năng lượng của mỗi cặp ion. (c) Lấy $a = \qty{0.282}{nm}$, khoảng cách trong một tinh thể muối ăn, và cho kết quả theo electronvôn. (d) Với tinh thể muối ăn có dạng lập phương, cùng một tổng cho $1{,}748$ thay cho $2\ln 2$. Tinh thể liên kết chặt hơn hay lỏng hơn hàng ion?
+:::
+
+::: exercise exr:pot-ball-inside-energy {level=2 kind=derivation}
+Lấy một quả cầu tích điện đều bán kính $R$ và điện tích $Q$. (a) Lấy tích phân mật độ năng lượng $u_E$ của @eq:pot-energy-density trên phần bên trong quả cầu, và chứng tỏ rằng phần này bằng $kQ^2/(10R)$. (b) Lấy tích phân $u_E$ trên phần bên ngoài, và chứng tỏ rằng phần này bằng $kQ^2/(2R)$, năng lượng của một vỏ cầu. (c) Kiểm tra rằng tổng của chúng là @eq:pot-ball-energy. (d) Cho giá trị của hai phần với quả cầu trong @ex:pot-ball.
+:::
+
+::: exercise exr:pot-proton-energy {level=2 kind=computation}
+CODATA cho bán kính điện tích của proton là $\qty{0.84075}{fm}$ [@mohr2025]. (a) Coi proton là một quả cầu tích điện đều có điện tích $e$ và bán kính này, và tìm năng lượng điện của nó theo MeV bằng @eq:pot-ball-energy. (b) Năng lượng này là bao nhiêu phần của năng lượng nghỉ của proton, $\qty{938.3}{MeV}$? (c) Neutron không có điện tích, nhưng năng lượng nghỉ của nó lớn hơn của proton $\qty{1.29}{MeV}$ [@mohr2025]. Điều đó cho bạn biết gì về các phần khác của năng lượng của hai hạt?
+:::
+
+::: exercise exr:pot-dome-spark {level=1 kind=context}
+Một máy phát Van de Graaff có một quả cầu bán kính $R = \qty{0.15}{m}$ được tích điện tới $V = \qty{300}{kV}$. (a) Tìm điện tích trên quả cầu. (b) Tìm năng lượng mà nó giữ. (c) Tìm điện trường và mật độ năng lượng $u_E$ ngay bên ngoài quả cầu. (d) So sánh chúng với điện trường đánh thủng và mật độ năng lượng lớn nhất mà không khí giữ được, theo @est:pot-storm-energy. Bạn có thể tích điện cho quả cầu này tới $\qty{500}{kV}$ không?
 :::
