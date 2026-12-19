@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/E1-electricity-and-magnetism/08-sources-of-field/summary.md
-source_hash: "a29af1bd"
+source_hash: "c9d67ad7"
 translator: agent:e1ch08
 reviewed_by: ""
 ---
@@ -15,6 +15,8 @@ reviewed_by: ""
 - Khi có đối xứng, một vòng Ampère cho từ trường. Dây dày: $\mu_0 I r/(2\pi a^2)$ bên trong, $\mu_0 I/(2\pi r)$ bên ngoài. Ống dây dài: $\mu_0 n I$ bên trong, như nhau tại mọi điểm và với mọi bán kính, và bằng không bên ngoài. Cuộn dây hình xuyến: $\mu_0 N I/(2\pi r)$ bên trong vành, bằng không bên ngoài.
 - Rôta là lưu số trên mỗi đơn vị diện tích, và định lý Stokes cộng nó trên một mặt. Tại mỗi điểm, $\nabla\times\mathbf{B} = \mu_0\mathbf{J}$: từ trường chỉ xoáy ở nơi có dòng điện chạy qua.
 - $\nabla\cdot\mathbf{B} = 0$: thông lượng của $\mathbf{B}$ qua mọi mặt kín bằng không. Chưa ai từng tìm thấy một đơn cực từ. Các đường sức của $\mathbf{B}$ không có đầu mút, và một nam châm bị cắt làm đôi cho hai nam châm.
+- Hai cuộn dây giống nhau trên một trục, cách nhau một bán kính, tạo thành một cuộn Helmholtz: số hạng $z^2$ của từ trường tại tâm bằng không, từ trường tại tâm bằng $0{,}7155\,\mu_0 N I/R$, và từ trường sai khác giá trị đó không quá 1 phần trăm cho đến $0{,}31R$ trên trục. Nam châm của máy MRI dùng nhiều nhóm vòng dây hơn để triệt tiêu nhiều số hạng hơn.
+- Một cuộn dây 50 vòng và một điện thoại đo $\mu_0$ đến khoảng 2 phần trăm từ từ trường trên trục, và hai cuộn dây trên một cân nhà bếp đo nó đến khoảng 4 phần trăm từ lực giữa chúng.
 
 ## Kí hiệu
 

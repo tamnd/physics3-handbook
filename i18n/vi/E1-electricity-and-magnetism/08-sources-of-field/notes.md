@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/E1-electricity-and-magnetism/08-sources-of-field/notes.md
-source_hash: "ac24207c"
+source_hash: "2d16189a"
 translator: agent:e1ch08
 reviewed_by: ""
 ---
@@ -15,6 +15,12 @@ Oersted công bố khám phá của mình bằng tiếng Latin ngày 21 tháng 7
 ## Đi tiếp về đâu
 
 Chương 9 cho thấy một nam châm là một tập hợp các vòng dòng điện nhỏ trong các nguyên tử của nó, mỗi vòng là một lưỡng cực như trong @eq:bsv-dipole, và thêm từ trường của vật chất vào định luật Ampère. Chương 10 làm cho thông lượng của $\mathbf{B}$ qua một vòng dây thay đổi theo thời gian, và thấy rằng nó tạo ra một dòng điện. Chương 11 tính năng lượng tích trữ trong từ trường của một ống dây. Chương 12 thấy rằng định luật Ampère dưới dạng @eq:bsv-curl-b không đúng khi điện tích dồn lại, và thêm số hạng còn thiếu. Với số hạng đó, Chương 13 tìm thấy các sóng truyền với tốc độ $1/\sqrt{\mu_0\varepsilon_0}$, tốc độ ánh sáng.
+
+## Lực giữa hai đường tròn
+
+Cân cuộn dây của @sec:bsv-coil-lab cần lực giữa hai đường tròn bán kính $R$ trên một trục, cách nhau một khoảng $d$, mỗi đường tròn mang dòng điện $I$. Định luật Biot-Savart cho lực này dưới dạng đóng với các tích phân elliptic đầy đủ $K$ và $E$ của tham số $m = 4R^2/(4R^2 + d^2)$:
+$$ F = \frac{\mu_0 I^2 d \sqrt{m}}{4R}\left[\frac{2 - m}{1 - m}\,E(m) - 2K(m)\right] . $$
+Khi $d$ nhỏ so với $R$, lực tiến đến $\mu_0 I^2 R/d$, là lực giữa hai dây thẳng dài $2\pi R$. Khi $d$ lớn, lực tiến đến $3\pi\mu_0 I^2 R^4/(2d^4)$, là lực giữa hai lưỡng cực. Tỉ số của $F$ và $\mu_0 I^2 R/d$ là hệ số $\eta$ của @eq:bsv-lab-balance. Với $R = \qty{4.5}{cm}$, nó bằng 0,999 tại $d = \qty{1}{mm}$, 0,949 tại \qty{10}{mm}, 0,904 tại \qty{15}{mm} và 0,851 tại \qty{20}{mm}. Hai cuộn dây $N$ vòng nằm trong các dải mỏng cho lực lớn gấp $N^2$ lần.
 
 ## Các sách khác
 

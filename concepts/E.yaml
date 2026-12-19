@@ -411,3 +411,11 @@
     en: [magnetic monopoles]
   home: E1/08-sources-of-field/04-bsv-differential
   prerequisites: [curl-of-field]
+- id: helmholtz-coil
+  term:
+    en: Helmholtz coil
+    vi: cuộn Helmholtz
+  forms:
+    en: [Helmholtz coils]
+  home: E1/08-sources-of-field/05-bsv-helmholtz
+  prerequisites: [biot-savart-law]

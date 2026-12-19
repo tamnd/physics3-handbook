@@ -11,6 +11,8 @@ title: Summary
 - With symmetry, an Amperian loop gives the field. Thick wire: $\mu_0 I r/(2\pi a^2)$ inside, $\mu_0 I/(2\pi r)$ outside. Long solenoid: $\mu_0 n I$ inside, the same at every point and for every radius, and zero outside. Toroid: $\mu_0 N I/(2\pi r)$ inside the ring, zero outside.
 - The curl is the circulation for each unit of area, and Stokes' theorem adds it over a surface. At each point, $\nabla\times\mathbf{B} = \mu_0\mathbf{J}$: the field turns only where a current flows.
 - $\nabla\cdot\mathbf{B} = 0$: the flux of $\mathbf{B}$ through every closed surface is zero. No magnetic monopole has ever been found. The field lines of $\mathbf{B}$ have no ends, and a magnet cut in two gives two magnets.
+- Two equal coils on one axis, one radius apart, make a Helmholtz coil: the $z^2$ term of the field at the centre is zero, the centre field is $0.7155\,\mu_0 N I/R$, and the field stays within 1 percent of it out to $0.31R$ on the axis. The magnet of an MRI scanner uses more groups of turns to cancel more terms.
+- A coil of 50 turns and a phone measure $\mu_0$ to about 2 percent from the field on the axis, and two coils on a kitchen scale measure it to about 4 percent from the force between them.
 
 ## Symbols
 
