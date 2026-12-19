@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/M1-mechanics/03-newtons-laws/summary.md
-source_hash: "dd18c5dd"
+source_hash: "00bedead"
 translator: agent:m1ch03
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Lực là sự đẩy hay sự kéo của một vật thứ hai. Ta đo lực b�
 
 Giản đồ lực vẽ riêng một vật, với một mũi tên cho mỗi lực mà một vật khác tác dụng lên nó. Với các vật nối với nhau, ta vẽ một giản đồ cho mỗi vật, viết định luật 2 cho từng thành phần, và thêm các liên kết của dây và của bề mặt. Với cả một hệ vật, các nội lực triệt tiêu nhau theo từng cặp, và chỉ các ngoại lực làm thay đổi chuyển động của hệ.
 
-Phương trình chuyển động $m\ddot{x} = F(t, x, v)$ giải được bằng tay khi lực chỉ phụ thuộc thời gian, chỉ phụ thuộc vận tốc, hoặc chỉ phụ thuộc vị trí. Một lực đẩy không đổi cùng một lực cản tuyến tính cho $v = v_t(1 - e^{-t/\tau})$, và mô hình này khớp với thời gian từng chặng của một cuộc chạy \qty{100}{m} trong phạm vi \qty{0.02}{s}. Với các lực khác, máy tính đi từng bước nhỏ theo thời gian. Sai số của phương pháp Euler giảm theo bước $\Delta t$, và sai số của phương pháp điểm giữa giảm theo $(\Delta t)^2$.
+Phương trình chuyển động $m\ddot{x} = F(t, x, v)$ giải được bằng tay khi lực chỉ phụ thuộc thời gian, chỉ phụ thuộc vận tốc, hoặc chỉ phụ thuộc vị trí. Một lực đẩy không đổi cùng một lực cản tuyến tính cho $v = v_t(1 - e^{-t/\tau})$, và mô hình này khớp với thời gian từng chặng của một cuộc chạy \qty{100}{m} trong phạm vi khoảng \qty{0.02}{s}, bằng độ bất định của các thời gian. Với các lực khác, máy tính đi từng bước nhỏ theo thời gian. Sai số của phương pháp Euler giảm theo bước $\Delta t$, và sai số của phương pháp điểm giữa giảm theo $(\Delta t)^2$.
 
 @fig:summary-three-laws đặt các định luật cạnh nhau.
 

@@ -7,7 +7,7 @@ Take $g = \const{g}$ and neglect the air unless a problem says otherwise. Draw a
 ## The first law and inertial frames
 
 ::: exercise exr:frames-inertial {level=1 kind=context}
-For each frame below, estimate the size of its acceleration relative to the ground. Then say if the frame is inertial to 1 percent of $g$. (a) A train that brakes from \qty{30}{m/s} to rest in \qty{60}{s}. (b) A car on a roundabout of radius \qty{20}{m} at \qty{10}{m/s}. (c) An aircraft that cruises at a constant \qty{250}{m/s} on a straight course.
+For each frame below, estimate the size of its acceleration relative to the ground. Then say if the frame is inertial to 1 percent of $g$. (a) A train that brakes from \qty{30}{m/s} to rest in \qty{60}{s}. (b) A car on a roundabout of radius \qty{20}{m} at \qty{10}{m/s}.
 :::
 
 ::: exercise exr:air-track-limit {level=3 kind=data}
@@ -33,10 +33,6 @@ In the moving mode of a Kibble balance the coil moves at 2 mm/s. In the weighing
 :::
 
 ## The second law
-
-::: exercise exr:stop-car {level=1 kind=context}
-A car of \qty{1500}{kg} moves at \qty{25}{m/s} (\qty{90}{km/h}) on a level road. The driver brakes and the car stops in \qty{50}{m}, with a constant deceleration. Find the deceleration, the time to stop and the friction of the road on the car.
-:::
 
 ::: exercise exr:block-pulled-angle {level=2 kind=computation}
 A block of \qty{5.0}{kg} lies on a level floor with no friction. A rope pulls it with \qty{20}{N} at \qty{30}{\degree} above the horizontal, as in @fig:exr-block-angle. (a) Find the acceleration of the block. (b) Find the normal force of the floor. (c) What pull along the same rope lifts the block off the floor?

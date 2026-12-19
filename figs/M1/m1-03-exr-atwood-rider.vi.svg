@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="180.58pt" height="181.71pt" viewBox="0 0 180.58 181.71">
 <!-- figure m1-03-exr-atwood-rider from figs/M1/m1-03-problems.py, function atwood_rider; fig:exr-atwood-rider -->
-<metadata id="m3-figure">{"name": "m1-03-exr-atwood-rider", "source": "figs/M1/m1-03-problems.py", "function": "atwood_rider", "labels": ["fig:exr-atwood-rider"], "sha256": "5aeda99f11bdfdcc6a756cc6276eacb4a270a45321ce62290cb35cab563aaab7", "alt": "An Atwood machine with two masses of 1.0 kilogram, a rider of 0.10 kilogram on the right mass, and a ring below."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-exr-atwood-rider", "source": "figs/M1/m1-03-problems.py", "function": "atwood_rider", "labels": ["fig:exr-atwood-rider"], "sha256": "3db1802a062c8a11d5cc770a31dbc41bcb74b4936b056243ef38e41857fc5371", "alt": "An Atwood machine with two masses of 1.0 kilogram, a rider of 0.10 kilogram on the right mass, and a ring below."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="239.65pt" height="101.77pt" viewBox="0 0 239.65 101.77">
 <!-- figure m1-03-exr-block-angle from figs/M1/m1-03-problems.py, function block_angle; fig:exr-block-angle -->
-<metadata id="m3-figure">{"name": "m1-03-exr-block-angle", "source": "figs/M1/m1-03-problems.py", "function": "block_angle", "labels": ["fig:exr-block-angle"], "sha256": "5aeda99f11bdfdcc6a756cc6276eacb4a270a45321ce62290cb35cab563aaab7", "alt": "A block on a level floor pulled by a rope at 30 degrees above the horizontal with a force of 20 newtons."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-exr-block-angle", "source": "figs/M1/m1-03-problems.py", "function": "block_angle", "labels": ["fig:exr-block-angle"], "sha256": "3db1802a062c8a11d5cc770a31dbc41bcb74b4936b056243ef38e41857fc5371", "alt": "A block on a level floor pulled by a rope at 30 degrees above the horizontal with a force of 20 newtons."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

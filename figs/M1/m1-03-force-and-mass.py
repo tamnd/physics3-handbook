@@ -80,7 +80,7 @@ def force_sum(a, b):
     p1, p2, p3 = F1, F1 + F2, F1 + F2 + F3
     b.arrow(o, p1, width=1.0, label=r"\mathbf{F}_1", pos="below")
     b.arrow(p1, p2, width=1.0, label=r"\mathbf{F}_2", pos="right", at=0.5)
-    b.arrow(p2, p3, width=1.0, label=r"\mathbf{F}_3", pos="above right", at=0.5)
+    b.arrow(p2, p3, width=1.0, label=r"\mathbf{F}_3", pos="above left", at=0.5)
     b.arrow(o, p3, color="accent", width=1.4, label=r"\mathbf{F}_\text{net}", pos="above left", at=0.55)
     b.angle(o, (1, 0), p3, label="31.5^\\circ", r=16)
     b.caption = "head to tail"

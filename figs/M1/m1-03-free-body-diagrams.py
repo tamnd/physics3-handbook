@@ -80,11 +80,11 @@ def fbd_block_on_table(a, b):
     fbd(b, (0, 0), _block_forces())
     b.arrow((0, 0.12), (0.9, 0.75), color="series5", width=1.0, dash="dashed", label=r"m\mathbf{a}", pos="right")
     b.arrow((0, -0.12), (1.0, -0.6), color="series5", width=1.0, dash="dashed")
-    b.text((1.0, -0.6), "force of motion", pos="below", color="series5", size="footnotesize")
+    b.text((1.2, -0.62), "force of motion", pos="below", color="series5", size="footnotesize")
     for (x, y) in ((0.55, 0.5), (0.6, -0.4)):
         b.segment((x - 0.12, y - 0.12), (x + 0.12, y + 0.12), color="series5", width=1.4)
         b.segment((x - 0.12, y + 0.12), (x + 0.12, y - 0.12), color="series5", width=1.4)
-    b.view(-1.6, 1.6, -1.2, 1.2)
+    b.view(-1.0, 2.2, -1.2, 1.2)
     b.caption = "two errors"
 
 
@@ -143,13 +143,15 @@ def atwood_machine(a, b, c):
     a.caption = "the machine"
     # (b) the two free-body diagrams, 0.08 drawing units per newton
     s = 0.08
-    fbd(b, (-0.7, 1.4), [((0, s * ten), r"\mathbf{F}_T", "left"), ((0, -s * m1 * G), r"m_1\mathbf{g}", "left")])
-    fbd(b, (0.7, 1.4), [((0, s * ten), r"\mathbf{F}_T", "left"), ((0, -s * m2 * G), r"m_2\mathbf{g}", "left")])
-    b.label((-0.7, 1.4 + s * ten), r"10.70\ \text{N}", pos="above", size="footnotesize")
-    b.label((0.7, 1.4 + s * ten), r"10.70\ \text{N}", pos="above", size="footnotesize")
-    b.label((-0.7, 1.4 - s * m1 * G), r"9.81\ \text{N}", pos="below", size="footnotesize")
-    b.label((0.7, 1.4 - s * m2 * G), r"11.77\ \text{N}", pos="below", size="footnotesize")
-    b.view(-1.3, 1.5, -0.3, 3.2)
+    # the labels of the left diagram stand on its left and those of the right diagram on its right, each value
+    # beside the shaft next to its symbol, so that no label sits in the gap between the two diagrams
+    fbd(b, (-0.5, 1.4), [((0, s * ten), r"\mathbf{F}_T", "left"), ((0, -s * m1 * G), r"m_1\mathbf{g}", "left")])
+    fbd(b, (0.5, 1.4), [((0, s * ten), r"\mathbf{F}_T", "right"), ((0, -s * m2 * G), r"m_2\mathbf{g}", "right")])
+    b.label((-0.55, 1.4 + s * ten - 0.4), r"10.70\ \text{N}", pos="left", size="footnotesize")
+    b.label((0.55, 1.4 + s * ten - 0.4), r"10.70\ \text{N}", pos="right", size="footnotesize")
+    b.label((-0.55, 1.4 - s * m1 * G + 0.4), r"9.81\ \text{N}", pos="left", size="footnotesize")
+    b.label((0.55, 1.4 - s * m2 * G + 0.4), r"11.77\ \text{N}", pos="right", size="footnotesize")
+    b.view(-1.65, 1.65, -0.3, 3.2)
     b.caption = "free-body diagrams"
     # (c) the tension between the two weights, for three pairs
     k = 0.07
@@ -168,10 +170,10 @@ def atwood_machine(a, b, c):
         c.point((x, t * k), color="accent", r=2.4)
         c.label((x, -0.05), rf"{q:.1f}\ \text{{kg}}", pos="below", size="footnotesize")
     c.label((1.5, -0.55), r"m_2,\ \text{with}\ m_1 = 1.0\ \text{kg}", pos="center", size="footnotesize")
-    c.point((0.3, 3.75), hollow=True, r=2.2)
-    c.text((0.42, 3.75), "weights", pos="right", size="footnotesize")
-    c.point((1.5, 3.75), color="accent", r=2.4)
-    c.text((1.62, 3.75), "tension", pos="right", size="footnotesize")
+    c.point((1.0, 3.85), hollow=True, r=2.2)
+    c.text((1.12, 3.85), "weights", pos="right", size="footnotesize")
+    c.point((1.0, 3.5), color="accent", r=2.4)
+    c.text((1.12, 3.5), "tension", pos="right", size="footnotesize")
     c.view(-0.5, 2.6, -0.8, 4.0)
     c.caption = "three pairs"
 
@@ -195,4 +197,4 @@ def atwood_ratio(c):
         f.mark(q, (q - 1) / (q + 1), color="series1")
         f.mark(q, 2 * q / (q + 1), color="series2")
     c.text(f(6.0, 0.72), r"acceleration $a/g$", pos="below right", color="series1")
-    c.text(f(6.0, 1.72), r"tension $T/(m_1 g)$", pos="below right", color="series2")
+    c.text(f(6.0, 1.72), r"tension $F_T/(m_1 g)$", pos="below right", color="series2")

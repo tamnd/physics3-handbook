@@ -35,7 +35,7 @@ Before a physics course, most students hold ideas about force that are close to 
 ::: misconception mis:normal-force-weight-pair (The normal force is the partner of the weight)
 *The idea.* The table pushes up on the book because the book pushes down with its weight. So the normal force and the weight are an interaction pair of the third law, and they are always equal.
 
-*The physics.* The two forces both act on the book, so they are not a pair. The partner of the weight is the pull of the book on the Earth. The partner of the normal force is the push of the book on the table. A book at rest has $F_N = mg$ because it does not accelerate, as in @fig:fci-items (b), and not because of the third law. In a lift that speeds up going up, $F_N = m(g + a)$ is larger than $mg$, as in @ex:lift-scale and @fig:fci-items (c). @sec:weight-and-normal-force gives more cases. Test: stand on a bathroom scale in a lift and read it while the lift starts and stops. @sec:third-law names the pairs, and @sec:free-body-diagrams finds $F_N$ from the second law.
+*The physics.* The two forces both act on the book, so they are not a pair. The partner of the weight is the pull of the book on the Earth. The partner of the normal force is the push of the book on the table. A book at rest has $F_N = mg$ because it does not accelerate, as in @fig:fci-items (b), and not because of the third law. In a lift that speeds up going up, $F_N = m(g + a)$ is larger than $mg$, as in @ex:lift-scale and @fig:fci-items (c). @sec:weight-and-normal-force gives more cases. Test: stand on a bathroom scale in a lift and read it while the lift starts and stops.
 :::
 
 ::: misconception mis:rest-means-no-force (A body at rest has no force on it)

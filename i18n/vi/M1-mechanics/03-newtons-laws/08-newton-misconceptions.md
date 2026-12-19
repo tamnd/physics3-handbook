@@ -1,7 +1,7 @@
 ---
 title: Quan niệm sai
 source: content/M1-mechanics/03-newtons-laws/08-newton-misconceptions.md
-source_hash: "a6c46b81"
+source_hash: "1198a8fb"
 translator: agent:m1ch03
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ Trước khi học vật lí, phần lớn học sinh và sinh viên có những
 ::: misconception mis:normal-force-weight-pair (Phản lực pháp tuyến cùng cặp với trọng lượng)
 *Quan niệm.* Mặt bàn đẩy quyển sách lên vì quyển sách đè xuống bằng trọng lượng của nó. Vậy phản lực pháp tuyến và trọng lượng là một cặp lực tương tác của định luật 3, và chúng luôn bằng nhau.
 
-*Vật lí.* Cả hai lực cùng tác dụng lên quyển sách, nên chúng không phải một cặp. Lực cùng cặp với trọng lượng là lực hút của quyển sách lên Trái Đất. Lực cùng cặp với phản lực pháp tuyến là lực đẩy của quyển sách lên mặt bàn. Một quyển sách nằm yên có $F_N = mg$ vì nó không có gia tốc, như ở @fig:fci-items (b), chứ không phải vì định luật 3. Trong thang máy đang tăng tốc đi lên, $F_N = m(g + a)$ lớn hơn $mg$, như ở @ex:lift-scale và @fig:fci-items (c). @sec:weight-and-normal-force cho thêm các trường hợp khác. Phép thử: đứng trên một cân sức khỏe trong thang máy và đọc số khi thang máy bắt đầu chạy và khi dừng. @sec:third-law nêu các cặp lực, và @sec:free-body-diagrams tìm $F_N$ từ định luật 2.
+*Vật lí.* Cả hai lực cùng tác dụng lên quyển sách, nên chúng không phải một cặp. Lực cùng cặp với trọng lượng là lực hút của quyển sách lên Trái Đất. Lực cùng cặp với phản lực pháp tuyến là lực đẩy của quyển sách lên mặt bàn. Một quyển sách nằm yên có $F_N = mg$ vì nó không có gia tốc, như ở @fig:fci-items (b), chứ không phải vì định luật 3. Trong thang máy đang tăng tốc đi lên, $F_N = m(g + a)$ lớn hơn $mg$, như ở @ex:lift-scale và @fig:fci-items (c). @sec:weight-and-normal-force cho thêm các trường hợp khác. Phép thử: đứng trên một cân sức khỏe trong thang máy và đọc số khi thang máy bắt đầu chạy và khi dừng.
 :::
 
 ::: misconception mis:rest-means-no-force (Vật đứng yên không chịu lực nào)

@@ -32,7 +32,7 @@ $$ \mathbf{F}_\text{net} = \mathbf{F}_1 + \mathbf{F}_2 + \cdots + \mathbf{F}_n =
 You add forces as you add displacements (Chapter 2 of this volume): add the $x$ components, add the $y$ components, and build the sum from them. @fig:force-sum shows three forces on one ring and their sum. A body on which the net force is zero is in equilibrium, even though each separate force may be large. Chapter 10 studies bodies in equilibrium.
 
 ::: figure fig:force-sum {fig=m1-03-force-sum width=1 alt="Left: three arrows from one point, of 4.0 newtons along x, 3.0 newtons along y, and 2.0 newtons down and to the left. Right: the same arrows placed head to tail, with the sum drawn from the first tail to the last head, 3.0 newtons at 31.5 degrees above the x axis."}
-The sum of three forces on a ring. (a) The forces $\mathbf{F}_1$ (\qty{4.0}{N} along $x$), $\mathbf{F}_2$ (\qty{3.0}{N} along $y$) and $\mathbf{F}_3$ (\qty{2.0}{N} at \qty{225}{\degree}). (b) Head to tail, the sum is $\mathbf{F}_\text{net}$ = (\qty{2.59}{N}, \qty{1.59}{N}), of size \qty{3.03}{N} at \qty{31.5}{\degree} above the $x$ axis.
+The sum of three forces on a ring. (a) The forces $\mathbf{F}_1$ (\qty{4.0}{N} along $x$), $\mathbf{F}_2$ (\qty{3.0}{N} along $y$) and $\mathbf{F}_3$ (\qty{2.0}{N} at \qty{225}{\degree}). (b) Head to tail, the sum $\mathbf{F}_\text{net}$ goes from the first tail to the last head (@ex:three-forces).
 :::
 
 ::: example ex:three-forces (The sum of three forces)

@@ -26,7 +26,7 @@ First test the first law (part A). Take the bag off the string. Put the board on
 Then test the second law (part B), on the level table without the board. Weigh the cart with the phone and all the bottles and the bag, and adjust it with tape or coins to $M = \qty{1.200}{kg}$. Do these steps:
 
 1. Open the phyphox experiment "Acceleration with g". Put the phone flat on the cart, with its $x$ axis along the string.
-2. Put one bottle in the bag and five on the cart. Hold the cart \qty{0.70}{m} from the reel. Start the record, wait \qty{0.5}{s}, and let go.
+2. Put one bottle in the bag and five on the cart. Pull the cart back until the bag is \qty{0.70}{m} above the cushion. The cart must then be more than \qty{0.70}{m} from the stop. Start the record, wait \qty{0.5}{s}, and let go.
 3. Stop the record after the cart hits the stop. Do three runs.
 4. Move one more bottle from the cart to the bag, and repeat, up to six bottles in the bag.
 

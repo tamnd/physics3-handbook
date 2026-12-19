@@ -39,11 +39,11 @@ Take the two blocks as one system. The weights and the normal forces cancel in t
 
 Now draw the free-body diagram of block 2 only, as in @fig:connected-blocks. The only horizontal force on it is the push $F_\text{c}$ of block 1. So $F_\text{c} = m_2 a = \qty{1.0}{kg} \times \qty{2.0}{m/s^2} = \qty{2.0}{N}$. Check with block 1: it feels $F$ forward and $F_\text{c}$ back, and $F - F_\text{c} = \qty{6.0}{N} = m_1 a$.
 
-When the hand pushes block 2, the contact force must speed up block 1, which has the larger mass. Then $F_\text{c} = m_1 a = \qty{6.0}{N}$. The acceleration is the same, but the contact force is three times as large. The force between the blocks depends on the mass behind the contact, not on the mass in front of the hand.
+When the hand pushes block 2, the contact force must speed up block 1, which has the larger mass. Then $F_\text{c} = m_1 a = \qty{6.0}{N}$. The acceleration is the same, but the contact force is three times as large. The contact force speeds up only the block that the hand does not touch, so its size depends on the mass of that block.
 :::
 
 ::: figure fig:connected-blocks {fig=m1-03-connected-blocks width=1 alt="Top: a hand pushes a block of 3 kilograms to the right against a block of 1 kilogram on a table. Below: the free-body diagram of each block. Block 1 has the push of 8 newtons to the right and the contact force of 2 newtons to the left. Block 2 has the contact force of 2 newtons to the right. Both have the weight and the normal force."}
-Two blocks pushed together with \qty{8.0}{N}. (a) The set-up. (b) Block 1: the hand pushes it with \qty{8.0}{N} and block 2 pushes it back with \qty{2.0}{N}. (c) Block 2: block 1 pushes it with \qty{2.0}{N}. The two contact forces are an interaction pair and have the same colour. The net force is \qty{6.0}{N} on block 1 and \qty{2.0}{N} on block 2, three times the mass for three times the force. The horizontal arrows are drawn six times larger than the vertical ones, and (c) is drawn at twice the scale of (b).
+Two blocks pushed together with \qty{8.0}{N}. (a) The set-up. (b) Block 1: the hand pushes it with \qty{8.0}{N} and block 2 pushes it back with \qty{2.0}{N}. (c) Block 2: block 1 pushes it with \qty{2.0}{N}. The two contact forces are an interaction pair and have the same colour. The horizontal arrows are drawn six times larger than the vertical ones, and (c) is drawn at twice the scale of (b).
 :::
 
 ## Constraints
@@ -83,7 +83,7 @@ The free-body diagrams are in @fig:atwood-machine. With $g = \const{g}$, @eq:atw
 :::
 
 ::: figure fig:atwood-a-vs-mass-ratio {fig=m1-03-atwood-a-vs-mass-ratio width=0.85 alt="Two curves against the mass ratio m2 over m1 from 1 to 10. The acceleration over g rises from 0 toward 1. The tension over m1 g rises from 1 toward 2. Dots mark the ratios 1.2, 2 and 4."}
-The acceleration $a/g$ and the tension $F_T/(m_1g)$ of the Atwood machine against the mass ratio $m_2/m_1$. At the ratio 1 the masses balance. For a large ratio, $a$ goes to $g$ and $F_T$ goes to $2m_1g$. The dots are the three pairs of @fig:atwood-machine.
+The acceleration $a/g$ and the tension $F_T/(m_1g)$ of the Atwood machine against the mass ratio $m_2/m_1$. The dots are the three pairs of @fig:atwood-machine.
 :::
 
 A real pulley has a mass and some friction, and the string has a mass. Each effect makes the acceleration smaller than @eq:atwood-a. Chapter 8 adds the mass of the pulley.

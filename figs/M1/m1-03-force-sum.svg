@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.27pt" height="162.65pt" viewBox="0 0 376.27 162.65">
 <!-- figure m1-03-force-sum from figs/M1/m1-03-force-and-mass.py, function force_sum; fig:force-sum -->
-<metadata id="m3-figure">{"name": "m1-03-force-sum", "source": "figs/M1/m1-03-force-and-mass.py", "function": "force_sum", "labels": ["fig:force-sum"], "sha256": "9045f27e1a161875649af8f5cc108bcf5e0c9bbb3d93b22ab57ee88070d6f49f", "alt": "Three forces on a ring drawn from one point, and the same forces head to tail with their sum of 3.03 newtons at 31.5 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-force-sum", "source": "figs/M1/m1-03-force-and-mass.py", "function": "force_sum", "labels": ["fig:force-sum"], "sha256": "50270aded85ebee8db0b5f73b79c1c4deb978c1393e208bb7d1ea162ea04d3b3", "alt": "Three forces on a ring drawn from one point, and the same forces head to tail with their sum of 3.03 newtons at 31.5 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -220,10 +220,10 @@
 <use xlink:href="#glyph-1-2" x="365.633" y="57.332"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="341.155" y="27.068"/>
+<use xlink:href="#glyph-2-0" x="326.545" y="27.068"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-3" x="346.031" y="28.947"/>
+<use xlink:href="#glyph-1-3" x="331.421" y="28.947"/>
 </g>
 <g fill="#a1381b">
 <use xlink:href="#glyph-2-0" x="271.383" y="65.14"/>

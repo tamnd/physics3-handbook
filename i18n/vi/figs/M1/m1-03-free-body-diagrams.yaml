@@ -31,7 +31,7 @@
 'tension': 'lực căng'
 '(c)~three pairs': '(c)~ba cặp khối lượng'
 'acceleration $a/g$': 'gia tốc $a/g$'
-'tension $T/(m_1 g)$': 'lực căng $T/(m_1 g)$'
+'tension $F_T/(m_1 g)$': 'lực căng $F_T/(m_1 g)$'
 '$0.5$': '$0{,}5$'
 '$1.5$': '$1{,}5$'
 # The alt texts.

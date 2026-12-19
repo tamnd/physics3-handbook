@@ -1,7 +1,7 @@
 ---
 title: Giản đồ lực và hệ vật
 source: content/M1-mechanics/03-newtons-laws/05-free-body-diagrams.md
-source_hash: "5c1d2795"
+source_hash: "418188c1"
 translator: agent:m1ch03
 reviewed_by: ""
 ---
@@ -43,11 +43,11 @@ Xét hai khối như một hệ. Các trọng lượng và các phản lực ph�
 
 Bây giờ vẽ giản đồ lực của riêng khối 2, như trên @fig:connected-blocks. Lực nằm ngang duy nhất lên nó là lực đẩy $F_\text{c}$ của khối 1. Vậy $F_\text{c} = m_2 a = \qty{1.0}{kg} \times \qty{2.0}{m/s^2} = \qty{2.0}{N}$. Kiểm tra với khối 1: nó chịu $F$ hướng về phía trước và $F_\text{c}$ hướng về phía sau, và $F - F_\text{c} = \qty{6.0}{N} = m_1 a$.
 
-Khi bàn tay đẩy khối 2, lực tiếp xúc phải làm khối 1, khối có khối lượng lớn hơn, tăng tốc. Khi đó $F_\text{c} = m_1 a = \qty{6.0}{N}$. Gia tốc vẫn như cũ, nhưng lực tiếp xúc lớn gấp ba lần. Lực giữa hai khối phụ thuộc vào khối lượng ở phía sau chỗ tiếp xúc, không phụ thuộc vào khối lượng ở phía trước bàn tay.
+Khi bàn tay đẩy khối 2, lực tiếp xúc phải làm khối 1, khối có khối lượng lớn hơn, tăng tốc. Khi đó $F_\text{c} = m_1 a = \qty{6.0}{N}$. Gia tốc vẫn như cũ, nhưng lực tiếp xúc lớn gấp ba lần. Lực tiếp xúc chỉ làm tăng tốc khối mà bàn tay không chạm vào, nên độ lớn của nó phụ thuộc vào khối lượng của khối đó.
 :::
 
 ::: figure fig:connected-blocks {fig=m1-03-connected-blocks width=1 alt="Top: a hand pushes a block of 3 kilograms to the right against a block of 1 kilogram on a table. Below: the free-body diagram of each block. Block 1 has the push of 8 newtons to the right and the contact force of 2 newtons to the left. Block 2 has the contact force of 2 newtons to the right. Both have the weight and the normal force."}
-Hai khối hộp được đẩy cùng nhau với lực \qty{8.0}{N}. (a) Bố trí. (b) Khối 1: bàn tay đẩy nó với \qty{8.0}{N} và khối 2 đẩy ngược lại nó với \qty{2.0}{N}. (c) Khối 2: khối 1 đẩy nó với \qty{2.0}{N}. Hai lực tiếp xúc là một cặp lực tương tác và có cùng màu. Hợp lực là \qty{6.0}{N} lên khối 1 và \qty{2.0}{N} lên khối 2, khối lượng gấp ba thì lực gấp ba. Các mũi tên nằm ngang được vẽ lớn gấp sáu lần các mũi tên thẳng đứng, và (c) được vẽ với tỉ lệ gấp đôi (b).
+Hai khối hộp được đẩy cùng nhau với lực \qty{8.0}{N}. (a) Bố trí. (b) Khối 1: bàn tay đẩy nó với \qty{8.0}{N} và khối 2 đẩy ngược lại nó với \qty{2.0}{N}. (c) Khối 2: khối 1 đẩy nó với \qty{2.0}{N}. Hai lực tiếp xúc là một cặp lực tương tác và có cùng màu. Các mũi tên nằm ngang được vẽ lớn gấp sáu lần các mũi tên thẳng đứng, và (c) được vẽ với tỉ lệ gấp đôi (b).
 :::
 
 ## Liên kết
@@ -87,7 +87,7 @@ Các giản đồ lực ở trên @fig:atwood-machine. Với $g = \const{g}$, @e
 :::
 
 ::: figure fig:atwood-a-vs-mass-ratio {fig=m1-03-atwood-a-vs-mass-ratio width=0.85 alt="Two curves against the mass ratio m2 over m1 from 1 to 10. The acceleration over g rises from 0 toward 1. The tension over m1 g rises from 1 toward 2. Dots mark the ratios 1.2, 2 and 4."}
-Gia tốc $a/g$ và lực căng $F_T/(m_1g)$ của máy Atwood theo tỉ số khối lượng $m_2/m_1$. Tại tỉ số 1 các vật nặng cân bằng. Với tỉ số lớn, $a$ tiến tới $g$ và $F_T$ tiến tới $2m_1g$. Các chấm là ba cặp vật của @fig:atwood-machine.
+Gia tốc $a/g$ và lực căng $F_T/(m_1g)$ của máy Atwood theo tỉ số khối lượng $m_2/m_1$. Các chấm là ba cặp vật của @fig:atwood-machine.
 :::
 
 Một ròng rọc thật có khối lượng và có ma sát, và sợi dây cũng có khối lượng. Mỗi hiệu ứng đó làm gia tốc nhỏ hơn giá trị của @eq:atwood-a. Chương 8 tính thêm khối lượng của ròng rọc.
