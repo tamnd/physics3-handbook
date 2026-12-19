@@ -167,7 +167,7 @@ The first integral is $I_\mathrm{cm}$, and the last is $M$. The centre of mass i
 
 (b) The cord does not slip on the hub, so $\alpha = a/r = \qty{0.125}{m/s^2}/\qty{0.020}{m} = \qty{6.25}{rad/s^2}$. The torque of the cord is $F_Tr = \qty{4.84}{N} \times \qty{0.020}{m} = \qty{0.0969}{N m}$. By @eq:tau-i-alpha, $I = \qty{0.0969}{N m}/\qty{6.25}{rad/s^2} = \qty{0.0155}{kg m^2}$. In one formula, $I = mr^2(g/a - 1)$.
 
-(c) After $\qty{1.00}{m}$, $v = at = \qty{0.50}{m/s}$ and $\omega = v/r = \qty{25}{rad/s}$. The block loses $mgh = \qty{4.905}{J}$. It gains $\tfrac12 mv^2 = \qty{0.0625}{J}$, and the wheel gains $\tfrac12 I\omega^2 = \qty{4.84}{J}$. The sum is $\qty{4.905}{J}$, so the energy agrees. Most of the energy goes into the wheel. The friction of a real axle makes the measured $I$ too large, so a careful measurement also times the wheel as it slows down after the block lands.
+(c) After $\qty{1.00}{m}$, $v = at = \qty{0.50}{m/s}$ and $\omega = v/r = \qty{25}{rad/s}$. The block loses $mgh = \qty{4.903}{J}$. It gains $\tfrac12 mv^2 = \qty{0.0625}{J}$, and the wheel gains $\tfrac12 I\omega^2 = \qty{4.84}{J}$. The sum is $\qty{4.903}{J}$, so the energy agrees. Most of the energy goes into the wheel. The friction of a real axle makes the measured $I$ too large, so a careful measurement also times the wheel as it slows down after the block lands.
 :::
 
 ::: answer exr:motor-power

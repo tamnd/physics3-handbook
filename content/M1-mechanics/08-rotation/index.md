@@ -3,7 +3,7 @@ title: Rotation about a fixed axis
 ---
 
 ::: figure fig:rolling-race-opening {fig=m1-08-opening-rolling-race width=1}
-Four bodies of the same radius roll from rest down four equal boards, $\qty{1.0}{m}$ long at $\qty{10}{°}$: a full can of soup, a solid ball, an empty can and a thin ring. The faint circles show each body every $\qty{0.2}{s}$, and the dark body shows where it is when the full can reaches the end. The times on the right come from the theory of this chapter. The full can wins, and the ring comes last.
+Four bodies of the same radius roll from rest down four equal boards, $\qty{1.0}{m}$ long at $\qty{10}{°}$: a full can of soup, a solid ball, an empty can and a thin ring. The faint circles show each body every $\qty{0.2}{s}$, and the dark body shows where it is when the full can reaches the end. The times on the right come from the theory of this chapter.
 :::
 
 Put a board at a small slope and let four round things roll down it side by side. They are a full can of soup, a solid ball, an empty can and a ring cut from a pipe. All of them have about the same radius. Before you try it, guess the order. Most people expect that the heavy bodies win, or that the order is random. It is not. Each time you run the race, the order is the same, as @fig:rolling-race-opening shows. The full can wins, the ball comes second, the empty can third and the ring last. A full can and an empty can of the same size do not arrive together. Why does the full can roll faster than the empty one?

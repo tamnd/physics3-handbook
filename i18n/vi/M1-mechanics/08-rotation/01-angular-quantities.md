@@ -1,7 +1,7 @@
 ---
 title: Các đại lượng góc
 source: content/M1-mechanics/08-rotation/01-angular-quantities.md
-source_hash: "ff8c6aae"
+source_hash: "b99fcdf4"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -60,7 +60,7 @@ Góc quay được trong thời gian đó là
 $$ \theta - \theta_0 = \omega_0 t + \tfrac12\alpha t^2 = \qty{1005.31}{rad} - \qty{502.65}{rad} = \qty{502.7}{rad} , $$
 tức là $502{,}7/(2\pi) = 80{,}0$ vòng. @fig:angular-kinematics-graphs cho thấy $\alpha$, $\omega$ và $\theta$ theo thời gian.
 
-*Kiểm tra.* Góc quay bằng vận tốc góc trung bình nhân với thời gian, $\tfrac12 \times \qty{125.7}{rad/s} \times \qty{8.0}{s} \approx \qty{503}{rad}$, giống như một chiếc xe phanh với gia tốc không đổi. Dấu của $\alpha$ ngược với dấu của $\omega$, nên quạt quay chậm dần.
+*Kiểm tra.* Kết quả khớp với ước lượng. Dấu của $\alpha$ ngược với dấu của $\omega$, nên quạt quay chậm dần.
 :::
 
 ::: figure fig:angular-kinematics-graphs {fig=m1-08-angular-kinematics-graphs width=1}

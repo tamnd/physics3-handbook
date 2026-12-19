@@ -1,7 +1,7 @@
 ---
 title: Công và công suất trong chuyển động quay
 source: content/M1-mechanics/08-rotation/05-work-in-rotation.md
-source_hash: "f899365c"
+source_hash: "a181cfb1"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -34,10 +34,10 @@ $$ P = \frac{\mathrm{d}W}{\mathrm{d}t} = \tau\omega . $$ {#eq:power-torque}
 
 Hai bánh răng ăn khớp nhau, như trong @fig:gears, quay ngược chiều nhau. Tại điểm tiếp xúc, răng của hai bánh chuyển động cùng nhau, nên vành của chúng có cùng tốc độ: $\omega_1r_1 = \omega_2r_2$. Các răng cách đều nhau trên cả hai bánh, nên số răng $N_1$ và $N_2$ tỉ lệ với bán kính. Khi đó
 $$ \frac{\omega_2}{\omega_1} = \frac{r_1}{r_2} = \frac{N_1}{N_2} . $$ {#eq:gear-ratio}
-Tại chỗ tiếp xúc, hai bánh răng đẩy nhau bằng hai lực bằng nhau và ngược chiều, có độ lớn $F$, theo định luật III. Lực lên bánh 1 có mômen $Fr_1$ đối với trục của nó, và lực lên bánh 2 có mômen $Fr_2$. Vậy các mômen lực tỉ lệ với bán kính, tức là tỉ lệ nghịch với các vận tốc góc. Công suất đi vào bằng công suất đi ra, $\tau_1\omega_1 = Fr_1\omega_1 = Fr_2\omega_2 = \tau_2\omega_2$, nếu không có năng lượng mất vào ma sát. Một bánh răng nhỏ kéo một bánh răng lớn làm nó quay chậm với mômen lực lớn. Một bánh răng lớn kéo một bánh răng nhỏ làm nó quay nhanh với mômen lực nhỏ. Một sợi xích trên hai đĩa xích, như ở xe đạp, tác dụng theo cùng cách, nhưng hai đĩa xích quay cùng chiều.
+Tại chỗ tiếp xúc, hai bánh răng đẩy nhau bằng hai lực bằng nhau và ngược chiều, có độ lớn $F$, theo định luật 3. Lực lên bánh 1 có mômen $Fr_1$ đối với trục của nó, và lực lên bánh 2 có mômen $Fr_2$. Vậy các mômen lực tỉ lệ với bán kính, tức là tỉ lệ nghịch với các vận tốc góc. Công suất đi vào bằng công suất đi ra, $\tau_1\omega_1 = Fr_1\omega_1 = Fr_2\omega_2 = \tau_2\omega_2$, nếu không có năng lượng mất vào ma sát. Một bánh răng nhỏ kéo một bánh răng lớn làm nó quay chậm với mômen lực lớn. Một bánh răng lớn kéo một bánh răng nhỏ làm nó quay nhanh với mômen lực nhỏ. Một sợi xích trên hai đĩa xích, như ở xe đạp, tác dụng theo cùng cách, nhưng hai đĩa xích quay cùng chiều.
 
 ::: figure fig:gears {fig=m1-08-gears width=1}
-Hai bánh răng ăn khớp nhau. Bánh răng nhỏ 1, bán kính $r_1$ và có $N_1$ răng, kéo bánh răng lớn 2. Tại chỗ tiếp xúc, các vành có cùng tốc độ $v$, và hai bánh răng đẩy nhau bằng hai lực $\mathbf{F}$ bằng nhau và ngược chiều. Bánh răng lớn quay chậm hơn, với mômen lực lớn hơn.
+Hai bánh răng ăn khớp nhau. Bánh răng nhỏ 1, bán kính $r_1$ và có $N_1$ răng, kéo bánh răng lớn 2. Tại chỗ tiếp xúc, các vành có cùng tốc độ $v$, và hai bánh răng đẩy nhau bằng hai lực $\mathbf{F}$ bằng nhau và ngược chiều.
 :::
 
 ::: example ex:bicycle-gears (Bộ truyền động của xe đạp)
@@ -47,7 +47,7 @@ Một người đi xe đạp quay bàn đạp ở 90 vòng/phút và truyền ch
 $$ \omega_2 = \frac{48}{16}\,\omega_1 = \qty{28.3}{rad/s}, \qquad v = \omega_2R = \qty{28.3}{rad/s} \times \qty{0.34}{m} = \qty{9.6}{m/s} , $$
 khoảng $\qty{35}{km/h}$. Với @eq:power-torque, mômen lực lên bàn đạp là $\tau_1 = P/\omega_1 = (200/9{,}42)\,\mathrm{N\,m} = \qty{21.2}{N m}$. Mômen lực lên bánh sau nhỏ hơn ba lần, $\tau_2 = P/\omega_2 = \qty{7.07}{N m}$. Ở tốc độ không đổi, bánh xe không quay nhanh thêm, nên mômen lực này phải bằng mômen của lực đẩy tới của mặt đường đối với trục bánh. Lực đó là $\tau_2/R = (7{,}07/0{,}34)\,\mathrm{N} = \qty{20.8}{N}$.
 
-*Kiểm tra.* Ở tốc độ không đổi, lực của mặt đường cân bằng lực cản của không khí, và lực cản lấy đi công suất $Fv = \qty{20.8}{N} \times \qty{9.6}{m/s} = \qty{200}{W}$, đúng bằng công suất của đôi chân. Bản thân lực của mặt đường không sinh công lên lốp, vì điểm tiếp xúc không chuyển động. Nó chuyển lực kéo của xích sang xe đạp. Một đĩa trước nhỏ hơn cho bánh xe mômen lực lớn hơn ở tốc độ thấp hơn, phù hợp khi lên dốc.
+*Kiểm tra.* Ở tốc độ không đổi, lực của mặt đường cân bằng lực cản của không khí, và lực cản lấy đi công suất $Fv = \qty{20.8}{N} \times \qty{9.6}{m/s} = \qty{200}{W}$, đúng bằng công suất của đôi chân. Bản thân lực của mặt đường không sinh công lên lốp, vì điểm tiếp xúc không chuyển động. Nó chuyển lực kéo của xích sang xe đạp.
 :::
 
 ## Bánh đà tích trữ năng lượng
@@ -67,7 +67,7 @@ khoảng $\qty{0.17}{kW h}$. Với @eq:work-torque, động cơ làm đĩa quay 
 @fig:flywheel-energy cho thấy năng lượng tích trữ tăng theo tốc độ quay như thế nào. Nó tăng theo $\omega^2$, nên một bánh nhẹ quay nhanh có thể tích trữ nhiều năng lượng hơn một bánh nặng quay chậm. Giới hạn là độ bền của vật liệu: vành cần lực $m\omega^2R$ hướng vào trục, và lực này cũng tăng theo $\omega^2$. Các bánh đà hiện đại là những rôto bằng sợi cacbon quay hàng chục nghìn vòng/phút trong chân không.
 
 ::: figure fig:flywheel-energy {fig=m1-08-flywheel-energy width=1}
-Động năng của ba bánh xe $\qty{100}{kg}$, bán kính $\qty{0.50}{m}$, theo tốc độ quay: một vành, một đĩa đồng chất và một đĩa có moay ơ nặng. Năng lượng tăng theo $\omega^2$. Ở 3000 vòng/phút, đĩa của @ex:flywheel tích trữ $\qty{0.62}{MJ}$, và một vành cùng khối lượng tích trữ gấp đôi.
+Động năng của ba bánh xe $\qty{100}{kg}$, bán kính $\qty{0.50}{m}$, theo tốc độ quay: một vành, một đĩa đồng chất và một đĩa có moay ơ nặng. Ở 3000 vòng/phút, đĩa của @ex:flywheel tích trữ $\qty{0.62}{MJ}$, và một vành cùng khối lượng tích trữ gấp đôi.
 :::
 
 ::: check chk:work-in-rotation

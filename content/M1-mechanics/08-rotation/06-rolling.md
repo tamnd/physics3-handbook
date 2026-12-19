@@ -28,7 +28,7 @@ $$ x = R(\phi - \sin\phi) , \qquad y = R(1 - \cos\phi) . $$
 At the bottom the point stops for an instant, and it leaves the ground straight up. It does not slide along the ground at any time.
 
 ::: figure fig:cycloid {fig=m1-08-cycloid width=1}
-The path of a point on the rim of a rolling wheel, a cycloid. The wheel is drawn at five positions in one turn, with the point marked. The point stops at each contact with the ground and leaves it straight up. The highest point of the path is at the height $2R$.
+The path of a point on the rim of a rolling wheel, a cycloid. The wheel is drawn at five positions in one turn, with the point marked. The highest point of the path is at the height $2R$.
 :::
 
 ## The kinetic energy of a rolling body
@@ -50,7 +50,7 @@ The kinetic energy of the four racers at the end of the board, split into the en
 A body rolls without slipping from rest down a slope at the angle $\theta$. Three forces act on it: the weight $M\mathbf{g}$, the normal force $\mathbf{F}_N$ and the friction $\mathbf{F}_f$ of the slope, as @fig:rolling-slope-fbd shows. The normal force and the friction act at the contact point. This point does not move while the force acts on it, so neither force does work on the body. Only the weight does work. The body is rigid, so the mechanical energy does not change.
 
 ::: figure fig:rolling-slope-fbd {fig=m1-08-rolling-slope-fbd width=0.8}
-A body that rolls down a slope at the angle $\theta$, with the three forces on it. The weight $M\mathbf{g}$ acts at the centre. The normal force $\mathbf{F}_N$ and the friction $\mathbf{F}_f$ up the slope act at the contact point P. The friction has a torque about the centre, and this torque speeds up the turn.
+A body that rolls down a slope at the angle $\theta$, with the three forces on it. The weight $M\mathbf{g}$ acts at the centre. The normal force $\mathbf{F}_N$ and the friction $\mathbf{F}_f$ up the slope act at the contact point P.
 :::
 
 ::: derivation der:rolling-acceleration (The acceleration of a rolling body on a slope)

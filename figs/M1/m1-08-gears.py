@@ -52,7 +52,7 @@ def gears(c):
     turn_arrow(c, o2, R2 + 0.3, 70, -10, label=r"\omega_2", pos="above right", at=0.2)
     p = (R1, 0.0)
     c.arrow((p[0] + 0.1, 0.12), (p[0] + 0.1, 0.85), color="accent", width=style.CURVE, label=r"\mathbf{F}",
-            pos="right", at=1.0)
+            pos="above", at=1.0)
     c.arrow((p[0] - 0.1, -0.12), (p[0] - 0.1, -0.85), color="accent", width=style.CURVE, label=r"-\mathbf{F}",
             pos="left", at=1.0)
     c.arrow((p[0] - 0.08, 0.45), (p[0] - 0.08, 0.85), color="ink", width=style.VECTOR, label=r"\mathbf{v}",

@@ -32,7 +32,7 @@ $$ x = R(\phi - \sin\phi) , \qquad y = R(1 - \cos\phi) . $$
 Ở dưới cùng, điểm đó dừng lại trong một khoảnh khắc, rồi rời mặt đất theo phương thẳng đứng. Nó không lúc nào trượt dọc theo mặt đất.
 
 ::: figure fig:cycloid {fig=m1-08-cycloid width=1}
-Quỹ đạo của một điểm trên vành một bánh xe đang lăn, một đường cycloid. Bánh xe được vẽ ở năm vị trí trong một vòng quay, với điểm đó được đánh dấu. Điểm đó dừng lại mỗi lần chạm đất và rời mặt đất theo phương thẳng đứng. Điểm cao nhất của quỹ đạo ở độ cao $2R$.
+Quỹ đạo của một điểm trên vành một bánh xe đang lăn, một đường cycloid. Bánh xe được vẽ ở năm vị trí trong một vòng quay, với điểm đó được đánh dấu. Điểm cao nhất của quỹ đạo ở độ cao $2R$.
 :::
 
 ## Động năng của một vật lăn
@@ -54,7 +54,7 @@ Tỉ số $I_\mathrm{cm}/MR^2$ chỉ phụ thuộc vào hình dạng của vật
 Một vật lăn không trượt từ trạng thái nghỉ xuống một mặt dốc nghiêng góc $\theta$. Ba lực tác dụng lên nó: trọng lực $M\mathbf{g}$, phản lực pháp tuyến $\mathbf{F}_N$ và lực ma sát $\mathbf{F}_f$ của mặt dốc, như @fig:rolling-slope-fbd cho thấy. Phản lực pháp tuyến và lực ma sát đặt tại điểm tiếp xúc. Điểm này không chuyển động trong lúc lực tác dụng lên nó, nên không lực nào trong hai lực đó sinh công lên vật. Chỉ trọng lực sinh công. Vật là vật rắn, nên cơ năng không đổi.
 
 ::: figure fig:rolling-slope-fbd {fig=m1-08-rolling-slope-fbd width=0.8}
-Một vật lăn xuống một mặt dốc nghiêng góc $\theta$, với ba lực tác dụng lên nó. Trọng lực $M\mathbf{g}$ đặt tại tâm. Phản lực pháp tuyến $\mathbf{F}_N$ và lực ma sát $\mathbf{F}_f$ hướng lên dốc đặt tại điểm tiếp xúc P. Lực ma sát có mômen đối với tâm, và mômen này làm vật quay nhanh dần.
+Một vật lăn xuống một mặt dốc nghiêng góc $\theta$, với ba lực tác dụng lên nó. Trọng lực $M\mathbf{g}$ đặt tại tâm. Phản lực pháp tuyến $\mathbf{F}_N$ và lực ma sát $\mathbf{F}_f$ hướng lên dốc đặt tại điểm tiếp xúc P.
 :::
 
 ::: derivation der:rolling-acceleration (Gia tốc của một vật lăn trên mặt dốc)

@@ -30,7 +30,7 @@ def shells(c):
     c.arrow((0, 0), (-0.75, -0.75), color="ink", width=style.AXIS, label="x", pos="below left")
     p = (R * math.cos(math.radians(40)), R * math.sin(math.radians(40)))
     c.circle(p, 0.08, color="ink", width=style.VECTOR, fill=tint("accent", 0.4))
-    c.label(p, "dm", pos="above right", gap=4)
+    c.label(p, r"\mathrm{d}m", pos="above right", gap=4)
     c.segment((0, p[1]), p, color="accent", width=style.VECTOR)
     c.label((0.5 * p[0], p[1]), r"\rho", pos="above", color="accent")
     c.right_angle((0, p[1]), (0, 0), p)
@@ -51,7 +51,7 @@ def shells(c):
               width=style.CTRL)
     c.label((o2[0] + 0.8 * R * math.cos(math.radians(-40)), 0.8 * R * math.sin(math.radians(-40))), "R",
             pos="below left")
-    c.label((o2[0] + (r + dr) * math.cos(math.radians(60)), (r + dr) * math.sin(math.radians(60))), "dr",
+    c.label((o2[0] + (r + dr) * math.cos(math.radians(60)), (r + dr) * math.sin(math.radians(60))), r"\mathrm{d}r",
             pos="above right", color="accent")
     c.point(o2, r=1.2)
     c.text((o2[0] - R - 0.3, R + 0.4), "(b)", pos="right")

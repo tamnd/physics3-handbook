@@ -23,7 +23,7 @@ def proof(c):
     c.polygon(SHAPE, fill=tint("muted", 0.85), color="ink", width=style.VECTOR)
     C, A, P = (0.0, 0.0), (1.05, -0.45), (-0.55, 0.75)
     c.circle(P, 0.07, color="ink", width=style.VECTOR, fill=tint("accent", 0.4))
-    c.label(P, "dm", pos="above left", gap=4)
+    c.label(P, r"\mathrm{d}m", pos="above left", gap=4)
     c.arrow(C, P, color="ink", width=style.VECTOR, label=r"\mathbf{r}'", pos="left", at=0.55)
     c.arrow(A, P, color="accent", width=style.VECTOR, label=r"\mathbf{r}", pos="above right", at=0.5)
     c.arrow(C, A, color="ink", width=style.CTRL, label=r"\mathbf{d}", pos="below", at=0.55)

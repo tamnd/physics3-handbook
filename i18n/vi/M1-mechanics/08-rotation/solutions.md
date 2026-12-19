@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/M1-mechanics/08-rotation/solutions.md
-source_hash: "fee79c5c"
+source_hash: "b97c260e"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -171,7 +171,7 @@ Tích phân thứ nhất là $I_\mathrm{cm}$, và tích phân cuối là $M$. Kh
 
 (b) Dây không trượt trên moay ơ, nên $\alpha = a/r = \qty{0.125}{m/s^2}/\qty{0.020}{m} = \qty{6.25}{rad/s^2}$. Mômen lực của dây là $F_Tr = \qty{4.84}{N} \times \qty{0.020}{m} = \qty{0.0969}{N m}$. Theo @eq:tau-i-alpha, $I = \qty{0.0969}{N m}/\qty{6.25}{rad/s^2} = \qty{0.0155}{kg m^2}$. Trong một công thức, $I = mr^2(g/a - 1)$.
 
-(c) Sau $\qty{1.00}{m}$, $v = at = \qty{0.50}{m/s}$ và $\omega = v/r = \qty{25}{rad/s}$. Vật mất $mgh = \qty{4.905}{J}$. Nó nhận $\tfrac12 mv^2 = \qty{0.0625}{J}$, và bánh xe nhận $\tfrac12 I\omega^2 = \qty{4.84}{J}$. Tổng là $\qty{4.905}{J}$, nên năng lượng khớp. Phần lớn năng lượng đi vào bánh xe. Ma sát của một trục thật làm $I$ đo được lớn quá, nên một phép đo cẩn thận còn đo thời gian bánh xe chậm dần sau khi vật chạm đất.
+(c) Sau $\qty{1.00}{m}$, $v = at = \qty{0.50}{m/s}$ và $\omega = v/r = \qty{25}{rad/s}$. Vật mất $mgh = \qty{4.903}{J}$. Nó nhận $\tfrac12 mv^2 = \qty{0.0625}{J}$, và bánh xe nhận $\tfrac12 I\omega^2 = \qty{4.84}{J}$. Tổng là $\qty{4.903}{J}$, nên năng lượng khớp. Phần lớn năng lượng đi vào bánh xe. Ma sát của một trục thật làm $I$ đo được lớn quá, nên một phép đo cẩn thận còn đo thời gian bánh xe chậm dần sau khi vật chạm đất.
 :::
 
 ::: answer exr:motor-power

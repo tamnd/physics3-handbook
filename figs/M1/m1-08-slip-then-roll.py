@@ -3,10 +3,10 @@
 The program sims/M1/slip-roll moves a solid sphere (m = 7 kg, R = 0.11 m, I = 2/5 m R^2) down a slope of 10 degrees,
 with mu_k = 0.10 and g = 9.81 m/s^2. It starts with v0 = 3.0 m/s and no spin. While v > omega R, kinetic friction acts
 up the slope: v grows at g (sin(theta) - mu_k cos(theta)) = 0.74 m/s^2 and omega R at (5/2) mu_k g cos(theta)
-= 2.42 m/s^2. They meet at t* = v0 / (g (3.5 mu_k cos(theta) - sin(theta))) = 1.79 s, at 4.32 m/s. Then the ball rolls
+= 2.42 m/s^2. They meet at t1 = v0 / (g (3.5 mu_k cos(theta) - sin(theta))) = 1.79 s, at 4.32 m/s. Then the ball rolls
 with dv/dt = (5/7) g sin(theta) = 1.22 m/s^2 (it needs mu_s >= (2/7) tan(theta) = 0.050). (a) v and omega R against
 t, in the colours of fig:skid-to-roll. (b) The kinetic energy of translation and of rotation, and the energy lost to
-friction, mu_k m g cos(theta) times the 2.68 m that the contact point slides: 18.1 J, all of it before t*. The
+friction, mu_k m g cos(theta) times the 2.68 m that the contact point slides: 18.1 J, all of it before t1. The
 figure reads sims/M1/slip-roll/out and checks it against the formulas.
 """
 
@@ -18,10 +18,10 @@ from phb.figlib import physics as ph
 
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "sims", "M1", "slip-roll", "out")
 
-ALT = ("Two graphs against the time from 0 to 3 s, with a dotted line at t* = 1.79 s. Left: the speed v starts at "
-       "3 m/s and rises slowly, the line omega R starts at 0 and rises fast; they meet at t*, and after t* they are "
+ALT = ("Two graphs against the time from 0 to 3 s, with a dotted line at t1 = 1.79 s. Left: the speed v starts at "
+       "3 m/s and rises slowly, the line omega R starts at 0 and rises fast; they meet at t1, and after t1 they are "
        "one line that rises at a slope between the two. Right: the kinetic energy of translation rises from 31.5 J, "
-       "the kinetic energy of rotation rises from zero, and the energy lost to friction rises to 18.1 J at t* and "
+       "the kinetic energy of rotation rises from zero, and the energy lost to friction rises to 18.1 J at t1 and "
        "then stays level.")
 
 
@@ -40,7 +40,7 @@ def slip_then_roll(a, b):
     # (a) v and omega R
     ph.plot_frame(a, 0, 3, 0, 6, x="t", xunit="s", y="v", yunit="m/s", xticks=[0, 1, 2, 3], yticks=[0, 2, 4, 6])
     a.segment((ts, 0), (ts, 6), color="muted", width=style.CONSTR, dash="dotted")
-    a.label((ts, 6), "t^*", pos="above right")
+    a.label((ts, 6), "t_1", pos="above right")
     a.curve(list(zip(t, m["v"], strict=True)), color="series1")
     a.curve(list(zip(t, m["wr"], strict=True)), color="series2", dash="dashed")
     a.label((0.6, 3 + 0.6 * 0.737), "v", pos="above", color="series1")
@@ -52,7 +52,7 @@ def slip_then_roll(a, b):
                   yticks=[0, 25, 50, 75, 100, 125])
     b.region([(0, 0), (ts, 0), (ts, 125), (0, 125)], color="muted", k=0.9)
     b.segment((ts, 0), (ts, 125), color="muted", width=style.CONSTR, dash="dotted")
-    b.label((ts, 125), "t^*", pos="above right")
+    b.label((ts, 125), "t_1", pos="above right")
     b.curve(list(zip(t, m["kt"], strict=True)), color="series1")
     b.curve(list(zip(t, m["kr"], strict=True)), color="series2", dash="dashed")
     b.curve(list(zip(t, m["loss"], strict=True)), color="ink", dash="dotted")

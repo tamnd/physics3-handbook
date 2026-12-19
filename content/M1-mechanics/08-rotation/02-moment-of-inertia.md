@@ -9,7 +9,7 @@ A body that turns has kinetic energy, although its centre of mass may stay at re
 Cut a rigid body into small pieces of mass $m_1$, $m_2$, $m_3$ and so on, as in @fig:i-sum-of-masses. The piece $i$ is at the distance $r_i$ from the axis. All pieces turn with the same angular velocity $\omega$, so @eq:v-omega-r gives the speed $v_i = r_i\omega$ of each piece. The pieces far from the axis move fast, and the pieces near the axis move slowly.
 
 ::: figure fig:i-sum-of-masses {fig=m1-08-i-sum-of-masses width=0.7}
-A rigid body seen along its axis O, cut into small pieces. The piece $m_i$ moves on a circle of radius $r_i$ with the speed $v_i = r_i\omega$. The pieces far from the axis move faster.
+A rigid body seen along its axis O, cut into small pieces. The piece $m_i$ moves on a circle of radius $r_i$ with the speed $v_i = r_i\omega$.
 :::
 
 The kinetic energy of the body is the sum of the kinetic energies of its pieces:
@@ -29,7 +29,7 @@ We call it the **rotational kinetic energy**. It is not a new kind of energy. It
 The moment of inertia depends on more than the mass. It depends on where the mass is. A piece at twice the distance from the axis adds four times as much to $I$. @fig:ring-vs-disc-energy compares a thin ring and a flat disc with the same mass and the same radius. In the ring, all the mass is on the rim, so $I = MR^2$. In the disc, much of the mass is near the axis, and below we find $I = \tfrac12 MR^2$. At the same $\omega$, the ring has twice the kinetic energy of the disc.
 
 ::: figure fig:ring-vs-disc-energy {fig=m1-08-ring-vs-disc-energy width=0.85}
-A thin ring and a disc of the same mass $M$ and radius $R$ turn at the same angular velocity. All points of the ring move at the speed $\omega R$; the points of the disc move slower toward the centre. The bars compare their rotational kinetic energies: the disc has half the energy of the ring.
+A thin ring and a disc of the same mass $M$ and radius $R$ turn at the same angular velocity. All points of the ring move at the speed $\omega R$; the points of the disc move slower toward the centre. The bars compare their rotational kinetic energies.
 :::
 
 ::: example ex:bicycle-rim (The energy of a bicycle wheel)
@@ -37,10 +37,10 @@ A bicycle stands upside down, and its front wheel turns freely. The rim and the 
 
 *Solution.* Treat the rim and the tyre as a thin ring: all the mass is at the distance $R = \qty{0.33}{m}$ from the axle.
 
-The moment of inertia is $I = MR^2 = \qty{0.90}{kg} \times (\qty{0.33}{m})^2 = \qty{0.098}{kg m^2}$. The angular velocity is $\omega = v/R = \qty{10}{m/s}/\qty{0.33}{m} = \qty{30}{rad/s}$, about 290 turns per minute. Then
+The moment of inertia is $I = MR^2 = \qty{0.90}{kg} \times (\qty{0.33}{m})^2 = \qty{0.098}{kg m^2}$. The angular velocity is $\omega = v/R = \qty{10}{m/s}/\qty{0.33}{m} = \qty{30.3}{rad/s}$, about 290 turns per minute. Then
 $$ K = \tfrac12 I\omega^2 = \tfrac12 \times \qty{0.098}{kg m^2} \times (\qty{30.3}{rad/s})^2 = \qty{45}{J} . $$
 
-*Check.* For a thin ring, $\tfrac12 I\omega^2 = \tfrac12 MR^2\omega^2 = \tfrac12 Mv^2$, because each piece moves at the same speed $v$. So $K = \tfrac12 \times \qty{0.90}{kg} \times (\qty{10}{m/s})^2 = \qty{45}{J}$, the same result. The light spokes add a little to $I$, but less than their mass suggests, because most of their mass is near the axle.
+*Check.* For a thin ring, $\tfrac12 I\omega^2 = \tfrac12 MR^2\omega^2 = \tfrac12 Mv^2$, because each piece moves at the same speed $v$. So $K = \tfrac12 \times \qty{0.90}{kg} \times (\qty{10}{m/s})^2 = \qty{45}{J}$, the same result. The light spokes add a little to $I$, but less than the same mass on the rim would add, because their mass is spread from the axle to the rim.
 :::
 
 ## From a sum to an integral
