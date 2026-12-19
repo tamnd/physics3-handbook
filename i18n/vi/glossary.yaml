@@ -1060,6 +1060,26 @@ entries:
     vi: nguyên lí chồng chất
     home: E1
     source: GDPT 2018
+  - en: magnetic field
+    vi: từ trường
+    home: E1
+    source: GDPT 2018
+  - en: Lorentz force
+    vi: lực Lorentz
+    home: E1
+    source: university textbooks
+  - en: tesla
+    vi: tesla
+    home: E1
+    source: GDPT 2018
+  - en: cyclotron frequency
+    vi: tần số cyclotron
+    home: E1
+    source: university textbooks
+  - en: velocity selector
+    vi: bộ lọc vận tốc
+    home: E1
+    source: university textbooks
   # T1
   - en: temperature
     vi: nhiệt độ

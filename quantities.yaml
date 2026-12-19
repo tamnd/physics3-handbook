@@ -706,3 +706,38 @@
   dim: M L^-1 T^-2
   unit: J/m^3
   home: E1/04-potential
+- symbol: I
+  name: electric current
+  dim: I
+  unit: A
+  home: E1/07-magnetic-field
+- symbol: p
+  name: momentum
+  dim: M L T^-1
+  unit: kg m/s
+  home: E1/07-magnetic-field
+- symbol: N
+  name: number of turns of a coil
+  dim: 1
+  unit: 1
+  home: E1/07-magnetic-field
+- symbol: a
+  name: radius of a coil
+  dim: L
+  unit: m
+  home: E1/07-magnetic-field
+- symbol: n
+  name: number of charge carriers per volume
+  dim: L^-3
+  unit: m^-3
+  home: E1/07-magnetic-field
+- symbol: A
+  name: area of the cross-section of a wire
+  dim: L^2
+  unit: m^2
+  home: E1/07-magnetic-field
+- symbol: v_d
+  name: drift speed of the charge carriers
+  dim: L T^-1
+  unit: m/s
+  home: E1/07-magnetic-field
