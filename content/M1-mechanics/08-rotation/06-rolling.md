@@ -60,6 +60,10 @@ Take the derivative with respect to time. On the left, $\mathrm{d}s/\mathrm{d}t 
 $$ a_\mathrm{cm} = \frac{g\sin\theta}{1 + I_\mathrm{cm}/MR^2} . $$ {#eq:rolling-acceleration}
 :::
 
+::: lean der:rolling-acceleration
+Lean checks this derivation from the energy at each time. The body has the mass $M > 0$, the radius $R \neq 0$ and the moment of inertia $I_\mathrm{cm} \ge 0$. The distance $s$, the speed $v_\mathrm{cm}$ and the acceleration $a_\mathrm{cm}$ of its centre come from one motion along the slope. Lean assumes that $Mgs\sin\theta = \tfrac12 Mv_\mathrm{cm}^2 + \tfrac12 I_\mathrm{cm}(v_\mathrm{cm}/R)^2$ at each time. It shows that @eq:rolling-acceleration holds at each time where $v_\mathrm{cm} \neq 0$. This is the condition of the step above where we divide by $Mv_\mathrm{cm}$.
+:::
+
 The acceleration is constant, and it is smaller than the acceleration $g\sin\theta$ of a block that slides without friction. The mass and the radius drop out. Only the shape counts, through the ratio $I_\mathrm{cm}/MR^2$. A body with its mass near the axis rolls fast, and a body with its mass at the rim rolls slowly, as @fig:rolling-a-vs-shape shows. Of all round bodies, a thin ring is the slowest, with $a = \tfrac12 g\sin\theta$. A solid ball of lead and a solid ball of wood reach the bottom together, and a large ring and a small ring do too.
 
 ::: figure fig:rolling-a-vs-shape {fig=m1-08-rolling-a-vs-shape width=1 interactive=rolling-a-vs-shape}

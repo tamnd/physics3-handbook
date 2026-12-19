@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.32pt" height="222.2pt" viewBox="0 0 364.32 222.2">
 <!-- figure m1-13-tide-gauge-record from figs/M1/m1-13-tide-gauge-record.py, function record; fig:tide-gauge-record -->
-<metadata id="m3-figure">{"name": "m1-13-tide-gauge-record", "source": "figs/M1/m1-13-tide-gauge-record.py", "function": "record", "labels": ["fig:tide-gauge-record"], "sha256": "37d5bf28a34ae383557400d8e754bca9cd7272a5bbaa9f964c4bd5eecd3808cd", "alt": "Top: the height of the sea at Boston over January 2025, a dense wave of two highs and two lows a day between about minus 1.9 and plus 2.1 metres; the wave is tallest near the full moon of 13 January and the new moon of 29 January and smallest near the quarters. Bottom: the range of each day, from about 2.2 metres near the last quarter to 3.7 metres at the full moon."}</metadata>
+<metadata id="m3-figure">{"name": "m1-13-tide-gauge-record", "source": "figs/M1/m1-13-tide-gauge-record.py", "function": "record", "labels": ["fig:tide-gauge-record"], "sha256": "2aab8fe7c1aacb3884a3d28d833c658f65a83cb7455033e4d29a5bfa7c6d9baf", "alt": "Top: the height of the sea at Boston over January 2025, a dense wave of two highs and two lows a day between about minus 1.9 and plus 2.1 metres; the wave is tallest near the full moon of 13 January and the new moon of 29 January and smallest near the quarters. Bottom: the range of each day, from about 2.2 metres near the last quarter to 3.7 metres at the full moon."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

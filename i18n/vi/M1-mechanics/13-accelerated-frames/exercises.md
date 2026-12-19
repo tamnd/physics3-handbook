@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/M1-mechanics/13-accelerated-frames/exercises.md
-source_hash: "b3304adb"
+source_hash: "f6678126"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
@@ -90,4 +90,64 @@ Một bàn xoay bắt đầu từ trạng thái nghỉ và quay nhanh dần vớ
 
 ::: figure fig:exr-euler-turntable {fig=m1-13-exr-euler-turntable width=0.5 alt="Một bàn xoay nhìn từ trên xuống, có một đồng xu nằm trên đó ở khoảng cách r tính từ tâm. Một mũi tên cong chỉ chiều quay, ngược chiều kim đồng hồ, với các nhãn Omega theo t và tốc độ biến thiên của nó."}
 Bàn xoay và đồng xu của @exr:euler-turntable, nhìn từ trên xuống.
+:::
+
+## Lực quán tính li tâm trên Trái Đất
+
+::: exercise exr:scale-equator {level=1 kind=computation}
+Một cái cân sức khỏe chỉ lực tác dụng lên nó chia cho $g = \const{g}$, tính bằng kilôgam. Một người khối lượng 70,0 kg đứng trên nó. (a) Trong mô hình tròn của @sec:effective-gravity, chỉ vì sự quay của Trái Đất, ở xích đạo cân chỉ ít hơn ở cực bao nhiêu? (b) Gia tốc rơi tự do của Trái Đất quy chiếu là $\qty{9.7803}{m/s^2}$ ở xích đạo và $\qty{9.8322}{m/s^2}$ ở hai cực. Hiệu thật của hai số chỉ là bao nhiêu? (c) Một ngày phải ngắn đến đâu để người đó không còn trọng lượng ở xích đạo?
+:::
+
+::: exercise exr:bead-on-rod {level=2 kind=derivation}
+Một thanh thẳng nằm ngang quay đều với tốc độ $\Omega$ quanh một trục thẳng đứng đi qua một đầu của nó, như trong @fig:exr-bead-on-rod. Một hạt cườm trượt trên thanh không ma sát. Nó bắt đầu đứng yên so với thanh, cách trục một khoảng $r_0$. (a) Trong hệ quy chiếu của thanh, chứng minh rằng khoảng cách $r$ từ hạt cườm tới trục thỏa mãn $\ddot r = \Omega^2 r$, và kiểm tra rằng $r = r_0\cosh(\Omega t)$. (b) Lấy $r_0 = \qty{0.10}{m}$, $\Omega = \qty{2.0}{rad/s}$ và một thanh dài 0,50 m. Khi nào hạt cườm tới đầu thanh, và khi đó nó chuyển động dọc theo thanh nhanh đến đâu? (c) Hạt cườm có khối lượng 50 g. Vào lúc hạt cườm rời thanh, thanh đẩy nó sang ngang mạnh đến đâu? Lực đẩy này cân bằng với lực quán tính nào?
+:::
+
+::: figure fig:exr-bead-on-rod {fig=m1-13-exr-bead-on-rod width=0.5 alt="Một thanh nhìn từ trên xuống quay ngược chiều kim đồng hồ quanh một đầu, được đánh dấu bằng một chấm. Một hạt cườm nằm trên thanh ở khoảng cách r tính từ trục. Một mũi tên cong chỉ sự quay Omega, và một mũi tên dọc theo thanh cho thấy hạt cườm trượt ra ngoài."}
+Thanh và hạt cườm của @exr:bead-on-rod, nhìn từ trên xuống.
+:::
+
+::: exercise exr:liquid-surface {level=2 kind=derivation}
+Một cái xô tròn bán kính $\qty{0.15}{m}$ chứa nước tới độ cao 0,10 m. Nó quay với tốc độ $\Omega$ quanh trục của nó. (a) Dùng thế năng của @eq:centrifugal-potential để chứng minh rằng mặt nước là mặt paraboloid của @eq:paraboloid. (b) Chứng minh rằng độ cao trung bình của mặt paraboloid trên đáy xô bằng một nửa độ cao của nó ở thành xô, nên ở tâm nước hạ xuống bằng đúng lượng nước dâng lên ở thành. (c) Ở tốc độ quay nào thì đáy xô bắt đầu khô ở tâm? Cái xô phải cao bao nhiêu?
+:::
+
+## Lực Coriolis
+
+::: exercise exr:foucault-latitude {level=1 kind=computation}
+(a) Ở Hà Nội, vĩ độ $21{,}03^\circ$ bắc, mặt phẳng dao động của một con lắc Foucault quay với tốc độ nào? Nó cần bao lâu để quay một vòng? (b) Tìm tốc độ đó ở vĩ độ của chính bạn. (c) Ở vĩ độ nào thì mặt phẳng quay một vòng trong 48 giờ? Lấy ngày sao là 23,934 h.
+:::
+
+::: exercise exr:cannon-ball {level=2 kind=computation}
+Một khẩu pháo ở vĩ độ $45^\circ$ bắc bắn một quả đạn về đúng hướng bắc, như trong @fig:exr-cannon-ball. Nếu không có không khí và Trái Đất không quay, quả đạn sẽ bay 60 s và rơi cách 20 km. (a) Tìm tốc độ nằm ngang và tốc độ thẳng đứng lúc bắt đầu. (b) Chuyển động nằm ngang cho một gia tốc Coriolis $2\Omega v'_y\sin\lambda$ về phía đông. Tìm độ lệch mà nó gây ra. (c) Chuyển động thẳng đứng cho gia tốc $-2\Omega v'_z\cos\lambda$ dọc theo $x$. Chứng minh rằng nó làm quả đạn dời về phía tây một đoạn $\Omega\cos\lambda\,(g T^3/6)$ trong thời gian bay $T$, và tính đoạn đó. (d) Quả đạn rơi ở đâu?
+:::
+
+::: figure fig:exr-cannon-ball {fig=m1-13-exr-cannon-ball width=0.5 alt="Một bản đồ nhìn từ trên xuống, hướng bắc ở phía trên. Một khẩu pháo ở phía dưới bắn một quả đạn về phía bắc dọc theo một đường nét đứt dài 20 kilômét tới một mục tiêu ở phía trên. Một mũi tên nhỏ gần mục tiêu chỉ về phía đông, sang phải, có ghi một dấu hỏi."}
+Quả đạn của @exr:cannon-ball, nhìn từ trên xuống. Hướng bắc ở phía trên và hướng đông ở bên phải.
+:::
+
+::: exercise exr:football-kick {level=2 kind=estimation}
+Một cầu thủ ở vĩ độ $45^\circ$ bắc sút một quả bóng về đúng hướng bắc với 25 m/s, hợp với mặt đất $45^\circ$. Bỏ qua không khí. (a) Tìm thời gian bay và tầm xa. (b) Ước lượng độ lệch về phía đông do chuyển động nằm ngang và về phía tây do chuyển động thẳng đứng, như trong @exr:cannon-ball. (c) Lực Coriolis có giúp gì cho cầu thủ không? So sánh độ lệch tổng cộng với kích thước của quả bóng, 22 cm.
+:::
+
+::: exercise exr:foucault-no-coriolis {level=2 kind=computation sim=foucault}
+Chương trình `foucault` chỉ có thành phần thẳng đứng $\Omega\sin\lambda$ của sự quay của Trái Đất, nên một lần chạy với `-lat 0` là một lần chạy không có số hạng Coriolis. (a) Chạy nó với `-lat 48.85` và với `-lat 0`, và vẽ góc của mặt phẳng dao động trong `turn.csv` theo thời gian cho cả hai. Khi tắt số hạng Coriolis thì còn lại gì? (b) Trong `path.csv` của lần chạy cho Paris, với sự quay lớn gấp 200 lần, tìm góc mà mặt phẳng quay được trong một chu kì. So sánh nó với 200 lần góc quay thật trong một chu kì. (c) Chạy với `-lat -33.9`, vĩ độ của Sydney. Mặt phẳng quay theo chiều nào, và nhanh đến đâu?
+:::
+
+::: exercise exr:foucault-equations {level=3 kind=derivation}
+Bắt đầu từ @eq:foucault-equations, và viết $\Omega_z = \Omega\sin\lambda$. (a) Đặt $\zeta = x + \mathrm{i}y$ và chứng minh rằng $\ddot\zeta + 2\mathrm{i}\Omega_z\dot\zeta + \omega_0^2\zeta = 0$. (b) Đặt $\zeta = \mathrm{e}^{-\mathrm{i}\Omega_z t}w$ và chứng minh rằng $\ddot w + (\omega_0^2 + \Omega_z^2)w = 0$ một cách chính xác. (c) Chuyển động của $w$ trông như thế nào, và thừa số $\mathrm{e}^{-\mathrm{i}\Omega_z t}$ làm gì với nó? Ở nửa bắc của Trái Đất, mặt phẳng quay theo chiều nào? (d) Quả cầu được thả không vận tốc đầu ở $x = A$, $y = 0$. Tìm $w(t)$, và chứng minh rằng đường đi có một đỉnh nhọn ở mỗi đầu của dao động.
+:::
+
+## Giới hạn của cơ học Newton
+
+::: exercise exr:electron-tube {level=1 kind=computation}
+Một hiệu điện thế 25 kV tăng tốc các electron từ trạng thái nghỉ trong một đèn hình tivi, nên mỗi electron có động năng $K = \qty{25}{keV}$. Năng lượng nghỉ của một electron là $m c^2 = \qty{511.0}{keV}$. (a) Tìm tốc độ từ công thức $K = \tfrac12 m v^2$ của Newton, tính theo phần của $c$. (b) Trong thuyết tương đối, $K = (\gamma - 1)m c^2$. Tìm $\gamma$ và tốc độ. (c) Tốc độ theo Newton lớn quá bao nhiêu phần trăm?
+:::
+
+## Các bài thực hành
+
+::: exercise exr:marble-lab {level=2 kind=computation}
+Dùng lần lăn 4 của bộ số liệu mẫu của @lab:rotating-marble: $\Omega = \qty{1.92}{rad/s}$, $v = \qty{0.28}{m/s}$ và $\kappa = 14{,}4 \pm 0{,}7$ trên mét. (a) Tìm gia tốc Coriolis $2\Omega v$ của viên bi ở gần trục, và bán kính cong $1/\kappa$ của đường đi. (b) Tìm gia tốc li tâm ở mép cửa sổ, cách trục 4 cm, tính theo phần của gia tốc Coriolis. Dùng điều đó để giải thích vì sao phép khớp chỉ dùng một cửa sổ nhỏ, và vì sao độ cong đo được hơi quá lớn. (c) Nếu viên bi lăn nhanh gấp đôi với cùng tốc độ quay, bạn sẽ chờ đợi độ cong bằng bao nhiêu?
+:::
+
+::: exercise exr:equivalence-data {level=2 kind=data source=will2014}
+Dùng bảng và phép khớp của @lab:equivalence-tests. (a) Giới hạn đã giảm $0{,}51 \pm 0{,}07$ bậc độ lớn mỗi thập kỉ từ 1922 đến 2022. Nếu xu hướng tiếp tục từ giá trị $6{,}9 \times 10^{-15}$ của năm 2022, nó sẽ đạt tới $10^{-17}$ vào năm nào? Cho một khoảng từ độ bất định của độ dốc. (b) Một lí thuyết dự đoán $\eta = 1 \times 10^{-14}$ cho titan và platin. Kết quả cuối cùng của MICROSCOPE, $\eta = (-1{,}5 \pm 2{,}7) \times 10^{-15}$, khác giá trị đó bao nhiêu độ bất định chuẩn? (c) Roll, Krotkov và Dicke tìm được $\eta = (1{,}3 \pm 1{,}0) \times 10^{-11}$. Họ có tìm thấy một sự vi phạm nguyên lí tương đương không? Giải thích bằng độ lệch chuẩn hoá.
 :::

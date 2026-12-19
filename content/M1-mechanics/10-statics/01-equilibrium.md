@@ -53,16 +53,16 @@ The second step takes the constant vector $\mathbf{r}_P$ out of the sum, by the 
 So when the forces add to zero, the net torque has one value for all points. If it is zero about one point, it is zero about every point, even about a point outside the body. @fig:torque-any-point checks this on a plank on two supports.
 
 ::: figure fig:torque-any-point {fig=m1-10-torque-any-point width=1}
-A plank of weight $200\ \mathrm{N}$ rests on two supports, $1.6\ \mathrm{m}$ apart, with its centre $1.0\ \mathrm{m}$ from the left support. The supports push up with $75\ \mathrm{N}$ and $125\ \mathrm{N}$. The net torque is zero about the left end $O$, about the point $P$ outside the plank, and about the point $Q$ above it. The table after the figure gives the torque of each force about each point.
+A plank of weight $\qty{200}{N}$ rests on two supports, $\qty{1.6}{m}$ apart, with its centre $\qty{1.0}{m}$ from the left support. The supports push up with $\qty{75}{N}$ and $\qty{125}{N}$. The net torque is zero about the left end $O$, about the point $P$ outside the plank, and about the point $Q$ above it. The table after the figure gives the torque of each force about each point.
 :::
 
 The torques of @fig:torque-any-point, in N m, with counterclockwise positive:
 
-| Force | About $O$ ($x = 0$) | About $P$ ($x = -0.5\ \mathrm{m}$) | About $Q$ ($x = 1.3\ \mathrm{m}$) |
+| Force | About $O$ ($x = 0$) | About $P$ ($x = -\qty{0.5}{m}$) | About $Q$ ($x = \qty{1.3}{m}$) |
 | --- | --- | --- | --- |
-| $75\ \mathrm{N}$ up at $x = 0$ | $0$ | $+37.5$ | $-97.5$ |
-| $200\ \mathrm{N}$ down at $x = 1.0\ \mathrm{m}$ | $-200$ | $-300$ | $+60$ |
-| $125\ \mathrm{N}$ up at $x = 1.6\ \mathrm{m}$ | $+200$ | $+262.5$ | $+37.5$ |
+| $\qty{75}{N}$ up at $x = 0$ | $0$ | $+37.5$ | $-97.5$ |
+| $\qty{200}{N}$ down at $x = \qty{1.0}{m}$ | $-200$ | $-300$ | $+60$ |
+| $\qty{125}{N}$ up at $x = \qty{1.6}{m}$ | $+200$ | $+262.5$ | $+37.5$ |
 | Sum | $0$ | $0$ | $0$ |
 
 The forces are vertical, so only the horizontal distances enter, and $Q$ gives the same numbers as any point on the vertical line through it.
@@ -88,26 +88,26 @@ The method on the sign of @ex:sign-cable. (1) The rod, cut free from the wall an
 :::
 
 ::: example ex:sign-cable (The tension in the cable of a sign)
-A uniform rod of length $\ell = 1.20\ \mathrm{m}$ and mass $m_r = 3.0\ \mathrm{kg}$ sticks out at a right angle from a wall, on a hinge. A sign of mass $m_s = 8.0\ \mathrm{kg}$ hangs from the far end of the rod. A cable from the far end to the wall holds the rod level, at $40^\circ$ to the rod, as @fig:sign-cable shows. Find the tension in the cable and the force of the hinge on the rod.
+A uniform rod of length $\ell = \qty{1.20}{m}$ and mass $m_r = \qty{3.0}{kg}$ sticks out at a right angle from a wall, on a hinge. A sign of mass $m_s = \qty{8.0}{kg}$ hangs from the far end of the rod. A cable from the far end to the wall holds the rod level, at $40^\circ$ to the rod, as @fig:sign-cable shows. Find the tension in the cable and the force of the hinge on the rod.
 
-*Estimate.* Without the cable, the far end would carry about half the weight of the rod and all the weight of the sign, about $(1.5 + 8.0) \times 10\ \mathrm{N} \approx 95\ \mathrm{N}$. The cable pulls at a slope, so only its vertical part, $F_T\sin 40^\circ \approx 0.64\,F_T$, holds this up. So expect $F_T \approx 150\ \mathrm{N}$.
+*Estimate.* Without the cable, the far end would carry about half the weight of the rod and all the weight of the sign, about $(1.5 + 8.0) \times \qty{10}{N} \approx \qty{95}{N}$. The cable pulls at a slope, so only its vertical part, $F_T\sin 40^\circ \approx 0.64\,F_T$, holds this up. So expect $F_T \approx \qty{150}{N}$.
 
 *Solution.* Put $x$ along the rod, away from the wall, and $y$ up. Four forces act on the rod: its weight $m_r g$ at its middle, the pull $m_s g$ of the sign at the far end, the tension $F_T$ along the cable toward the wall, and the hinge force. The hinge force has the components $H_x$ and $H_y$. Take the torques about the hinge. $H_x$ and $H_y$ have no lever arm there. The tension acts at the far end with the vertical part $F_T\sin 40^\circ$ and the lever arm $\ell$, and its horizontal part points at the hinge:
 $$ F_T \ell\sin 40^\circ - m_r g\,\tfrac12 \ell - m_s g\,\ell = 0 , $$
 so
-$$ F_T = \frac{(\tfrac12 m_r + m_s)\,g}{\sin 40^\circ} = \frac{9.5 \times 9.81}{0.6428}\ \mathrm{N} = 145\ \mathrm{N} . $$
+$$ F_T = \frac{(\tfrac12 m_r + m_s)\,g}{\sin 40^\circ} = \frac{\qty{9.5}{kg} \times \const{g}}{0.6428} = \qty{145}{N} . $$
 The length $\ell$ cancels. The two force equations give the hinge:
-$$ H_x = F_T\cos 40^\circ = 111\ \mathrm{N} , \qquad H_y = (m_r + m_s)\,g - F_T\sin 40^\circ = 107.9\ \mathrm{N} - 93.2\ \mathrm{N} = 14.7\ \mathrm{N} . $$
-The hinge pushes the rod away from the wall with $111\ \mathrm{N}$ and up with $14.7\ \mathrm{N}$: a force of $112\ \mathrm{N}$ at $7.5^\circ$ above the rod.
+$$ H_x = F_T\cos 40^\circ = \qty{111}{N} , \qquad H_y = (m_r + m_s)\,g - F_T\sin 40^\circ = \qty{107.9}{N} - \qty{93.2}{N} = \qty{14.7}{N} . $$
+The hinge pushes the rod away from the wall with $\qty{111}{N}$ and up with $\qty{14.7}{N}$: a force of $\qty{112}{N}$ at $7.5^\circ$ above the rod.
 
-*Check.* Take the torques about the far end of the rod. There $F_T$ and the pull of the sign have no lever arm, and $H_x$ acts along the rod. What is left is $H_y \ell - m_r g\,\tfrac12 \ell = (14.7 \times 1.20 - 3.0 \times 9.81 \times 0.60)\ \mathrm{N\,m} \approx 0$, as it must be. Each term is a force times a length, in N m.
+*Check.* Take the torques about the far end of the rod. There $F_T$ and the pull of the sign have no lever arm, and $H_x$ acts along the rod. What is left is $H_y \ell - m_r g\,\tfrac12 \ell = \qty{14.7}{N} \times \qty{1.20}{m} - \qty{3.0}{kg} \times \const{g} \times \qty{0.60}{m} \approx 0$, as it must be. Each term is a force times a length, in N m.
 :::
 
 ::: figure fig:sign-cable {fig=m1-10-sign-cable width=1}
 (a) A sign hangs from the end of a rod on a hinge, which a cable holds level at $40^\circ$. (b) The free-body diagram of the rod: the weights $m_r g$ and $m_s g$, the tension $F_T$, and the parts $H_x$ and $H_y$ of the force of the hinge. Each arrow starts at the point where its force acts.
 :::
 
-The hinge in @ex:sign-cable carries only $14.7\ \mathrm{N}$ up, much less than the weights. The cable does most of the lifting, and in exchange it pushes the rod hard into the wall. A cable at a smaller angle pulls harder: at $20^\circ$ the tension is $272\ \mathrm{N}$. This is why the cables of a sign or a balcony run steeply up to the wall.
+The hinge in @ex:sign-cable carries only $\qty{14.7}{N}$ up, much less than the weights. The cable does most of the lifting, and in exchange it pushes the rod hard into the wall. A cable at a smaller angle pulls harder: at $20^\circ$ the tension is $\qty{272}{N}$. This is why the cables of a sign or a balcony run steeply up to the wall.
 
 ::: check chk:equilibrium
 1. A body has three forces on it, and they add to zero. Must it be in equilibrium? Give an example.

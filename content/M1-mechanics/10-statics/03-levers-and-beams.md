@@ -22,22 +22,22 @@ The **law of the lever** is @eq:lever-law: the forces on a lever at rest are in 
 Three levers. (a) A crowbar: the fulcrum is between the effort $F_1$ and the load $F_2$. (b) A wheelbarrow: the load is between the fulcrum, the axle, and the effort. (c) The forearm: the effort of the muscle is between the fulcrum, the elbow, and the load in the hand. In each panel the lever arms are to one scale and the forces to another, and $F_1 d_1 = F_2 d_2$. Panels (b) and (c) use the numbers of the text.
 :::
 
-A wheelbarrow carries $60\ \mathrm{kg}$ of sand whose centre of gravity is $0.40\ \mathrm{m}$ in front of the axle, measured along the ground, and you hold the handles $1.30\ \mathrm{m}$ from the axle. Your hands lift $60 \times 9.81 \times 0.40/1.30\ \mathrm{N} = 181\ \mathrm{N}$, the weight of $18\ \mathrm{kg}$. The wheel carries the rest.
+A wheelbarrow carries $\qty{60}{kg}$ of sand whose centre of gravity is $\qty{0.40}{m}$ in front of the axle, measured along the ground, and you hold the handles $\qty{1.30}{m}$ from the axle. Your hands lift $\qty{60}{kg} \times \const{g} \times \qty{0.40}{m}/\qty{1.30}{m} = \qty{181}{N}$, the weight of $\qty{18}{kg}$. The wheel carries the rest.
 
 ## A beam on two supports
 
 A beam that rests on two supports has two unknown forces, both vertical when the loads are vertical. Two equations fix them: the torques about each support. Each torque equation has one unknown only, because the other support has no lever arm about the point.
 
 ::: example ex:beam-two-loads (A beam with two loads)
-A uniform beam of a footbridge is $6.0\ \mathrm{m}$ long, has a mass of $120\ \mathrm{kg}$, and rests on two supports $A$ and $B$ at its ends. A cart of $200\ \mathrm{kg}$ stands $1.5\ \mathrm{m}$ from $A$, and a person of $80\ \mathrm{kg}$ stands $4.0\ \mathrm{m}$ from $A$, as in @fig:beam-two-loads. Find the forces of the supports.
+A uniform beam of a footbridge is $\qty{6.0}{m}$ long, has a mass of $\qty{120}{kg}$, and rests on two supports $A$ and $B$ at its ends. A cart of $\qty{200}{kg}$ stands $\qty{1.5}{m}$ from $A$, and a person of $\qty{80}{kg}$ stands $\qty{4.0}{m}$ from $A$, as in @fig:beam-two-loads. Find the forces of the supports.
 
-*Estimate.* The total load is $400\ \mathrm{kg}$, about $3.9\ \mathrm{kN}$. The heavy cart is near $A$, so $A$ carries more than half.
+*Estimate.* The total load is $\qty{400}{kg}$, about $\qty{3.9}{kN}$. The heavy cart is near $A$, so $A$ carries more than half.
 
 *Solution.* Put $x$ along the beam from $A$. The torques about $A$, with counterclockwise positive, are
-$$ F_B \times 6.0\ \mathrm{m} - (120 \times 3.0 + 200 \times 1.5 + 80 \times 4.0)\ \mathrm{kg\,m} \times g = 0 , $$
-so $F_B = 163.3\ \mathrm{kg} \times 9.81\ \mathrm{m/s^2} = 1.60\ \mathrm{kN}$. The force equation gives $F_A = 400\ \mathrm{kg} \times 9.81\ \mathrm{m/s^2} - F_B = 2.32\ \mathrm{kN}$.
+$$ F_B \times \qty{6.0}{m} - (120 \times 3.0 + 200 \times 1.5 + 80 \times 4.0)\,\mathrm{kg\,m} \times g = 0 , $$
+so $F_B = \qty{163.3}{kg} \times \const{g} = \qty{1.60}{kN}$. The force equation gives $F_A = \qty{400}{kg} \times \const{g} - F_B = \qty{2.32}{kN}$.
 
-*Check.* The torques about $B$: $-F_A \times 6.0\ \mathrm{m} + (120 \times 3.0 + 200 \times 4.5 + 80 \times 2.0)\ \mathrm{kg\,m} \times g = (-13.93 + 13.93)\ \mathrm{kN\,m} = 0$.
+*Check.* The torques about $B$: $-F_A \times \qty{6.0}{m} + (120 \times 3.0 + 200 \times 4.5 + 80 \times 2.0)\,\mathrm{kg\,m} \times g = (-13.93 + 13.93)\,\mathrm{kN\,m} = 0$.
 :::
 
 ::: figure fig:beam-two-loads {fig=m1-10-beam-two-loads width=1}
@@ -46,12 +46,12 @@ so $F_B = 163.3\ \mathrm{kg} \times 9.81\ \mathrm{m/s^2} = 1.60\ \mathrm{kN}$. T
 
 The equations of @ex:beam-two-loads are linear in the unknowns, as are all the equations of statics when the geometry is fixed. With more bodies and more supports, they form a system of linear equations, which the methods of math3:A1, Chapter 2 solve.
 
-Now let one load move. A plank of $4.0\ \mathrm{m}$ and $30\ \mathrm{kg}$ rests on two supports at $0.50\ \mathrm{m}$ and $3.00\ \mathrm{m}$ from its left end, so that $1.00\ \mathrm{m}$ of it sticks out on the right. A person of $60\ \mathrm{kg}$ walks along it. The torques about each support give each force as a linear function of the position $x$ of the person, as @fig:beam-two-supports shows. As the person walks past the right support, the force of the left support falls. It reaches zero at
-$$ x = 3.00\ \mathrm{m} + \frac{30\ \mathrm{kg}}{60\ \mathrm{kg}} \times 1.00\ \mathrm{m} = 3.50\ \mathrm{m} . $$
-Beyond that point the left support would have to pull down, and it cannot. The plank tips about the right support, and the person falls with it, $0.50\ \mathrm{m}$ before the end.
+Now let one load move. A plank of $\qty{4.0}{m}$ and $\qty{30}{kg}$ rests on two supports at $\qty{0.50}{m}$ and $\qty{3.00}{m}$ from its left end, so that $\qty{1.00}{m}$ of it sticks out on the right. A person of $\qty{60}{kg}$ walks along it. The torques about each support give each force as a linear function of the position $x$ of the person, as @fig:beam-two-supports shows. As the person walks past the right support, the force of the left support falls. It reaches zero at
+$$ x = \qty{3.00}{m} + \frac{\qty{30}{kg}}{\qty{60}{kg}} \times \qty{1.00}{m} = \qty{3.50}{m} . $$
+Beyond that point the left support would have to pull down, and it cannot. The plank tips about the right support, and the person falls with it, $\qty{0.50}{m}$ before the end.
 
 ::: figure fig:beam-two-supports {fig=m1-10-beam-two-supports width=1 interactive=beam-two-supports}
-A plank of $30\ \mathrm{kg}$ on two supports, with a person of $60\ \mathrm{kg}$ at the position $x$. (a) The plank, with the person at three positions. (b) The forces $F_A$ and $F_B$ of the supports against $x$. They are straight lines that add up to the constant $883\ \mathrm{N}$. $F_A$ reaches zero at $x = 3.50\ \mathrm{m}$, where the plank starts to tip. On the site you drag the person along the plank and watch the two forces; past $3.50\ \mathrm{m}$ the plank tips.
+A plank of $\qty{30}{kg}$ on two supports, with a person of $\qty{60}{kg}$ at the position $x$. (a) The plank, with the person at three positions. (b) The forces $F_A$ and $F_B$ of the supports against $x$. They are straight lines that add up to the constant $\qty{883}{N}$. $F_A$ reaches zero at $x = \qty{3.50}{m}$, where the plank starts to tip. On the site you drag the person along the plank and watch the two forces; past $\qty{3.50}{m}$ the plank tips.
 :::
 
 ## The cantilever
@@ -59,17 +59,17 @@ A plank of $30\ \mathrm{kg}$ on two supports, with a person of $60\ \mathrm{kg}$
 A beam held at one end only is a cantilever: a balcony, a shelf on a wall, a diving board. If a single support held the end at one point, the beam would turn about that point and fall. So a cantilever needs a holder that gives a torque too. A diving board does this with two supports close together: a bolt at the end, which pulls down, and a support a little farther out, which pushes up.
 
 ::: example ex:diving-board (The forces on a diving board)
-A uniform diving board is $4.0\ \mathrm{m}$ long and has a mass of $30\ \mathrm{kg}$. A bolt holds its back end down, and a support $1.2\ \mathrm{m}$ from the back end holds it up. A diver of $60\ \mathrm{kg}$ stands at the front end, as in @fig:cantilever (a). Find the forces of the bolt and of the support.
+A uniform diving board is $\qty{4.0}{m}$ long and has a mass of $\qty{30}{kg}$. A bolt holds its back end down, and a support $\qty{1.2}{m}$ from the back end holds it up. A diver of $\qty{60}{kg}$ stands at the front end, as in @fig:cantilever (a). Find the forces of the bolt and of the support.
 
-*Solution.* Take the torques about the support, where the unknown upward force acts. The bolt is $1.2\ \mathrm{m}$ behind it, the middle of the board $0.8\ \mathrm{m}$ in front and the diver $2.8\ \mathrm{m}$ in front. Let $F_b$ be the downward force of the bolt:
-$$ F_b \times 1.2\ \mathrm{m} = (60 \times 2.8 + 30 \times 0.8)\ \mathrm{kg\,m} \times g , $$
-so $F_b = 160\ \mathrm{kg} \times g = 1.57\ \mathrm{kN}$, down. The force equation gives the support: $F_s = F_b + 90\ \mathrm{kg} \times g = 250\ \mathrm{kg} \times g = 2.45\ \mathrm{kN}$, up.
+*Solution.* Take the torques about the support, where the unknown upward force acts. The bolt is $\qty{1.2}{m}$ behind it, the middle of the board $\qty{0.8}{m}$ in front and the diver $\qty{2.8}{m}$ in front. Let $F_b$ be the downward force of the bolt:
+$$ F_b \times \qty{1.2}{m} = (60 \times 2.8 + 30 \times 0.8)\,\mathrm{kg\,m} \times g , $$
+so $F_b = \qty{160}{kg} \times \const{g} = \qty{1.57}{kN}$, down. The force equation gives the support: $F_s = F_b + \qty{90}{kg} \times \const{g} = \qty{250}{kg} \times \const{g} = \qty{2.45}{kN}$, up.
 
-*Check.* The support carries $2.45\ \mathrm{kN}$, nearly three times the weight of the diver and the board, $0.88\ \mathrm{kN}$. This is the price of a short lever arm $1.2\ \mathrm{m}$ against a long one $2.8\ \mathrm{m}$.
+*Check.* The support carries $\qty{2.45}{kN}$, nearly three times the weight of the diver and the board, $\qty{0.88}{kN}$. This is the price of a short lever arm $\qty{1.2}{m}$ against a long one $\qty{2.8}{m}$.
 :::
 
 ::: figure fig:cantilever {fig=m1-10-cantilever width=1}
-(a) A diving board with a bolt at its back end and a support $1.2\ \mathrm{m}$ in front of it. The bolt pulls down with $1.57\ \mathrm{kN}$ and the support pushes up with $2.45\ \mathrm{kN}$. (b) A light beam built into a wall, with a load $W$ at its end, $1.8\ \mathrm{m}$ from the face of the wall, and $0.6\ \mathrm{m}$ of the beam inside the wall. The wall pushes up with $4W$ near its face and down with $3W$ on the inner end. Together these give an upward force $W$ and a torque that balances the torque of the load. The arrows are to scale in each panel.
+(a) A diving board with a bolt at its back end and a support $\qty{1.2}{m}$ in front of it. The bolt pulls down with $\qty{1.57}{kN}$ and the support pushes up with $\qty{2.45}{kN}$. (b) A light beam built into a wall, with a load $W$ at its end, $\qty{1.8}{m}$ from the face of the wall, and $\qty{0.6}{m}$ of the beam inside the wall. The wall pushes up with $4W$ near its face and down with $3W$ on the inner end. Together these give an upward force $W$ and a torque that balances the torque of the load. The arrows are to scale in each panel.
 :::
 
 A beam built into a wall works the same way, as @fig:cantilever (b) shows. The wall pushes up near the outer face, and down on the end of the beam far inside. Together these forces give an upward force equal to the load and a torque that balances the torque of the load. The farther out the load, the larger this torque, and the harder the beam presses on the wall.
@@ -79,19 +79,19 @@ A beam built into a wall works the same way, as @fig:cantilever (b) shows. The w
 Your forearm is a lever of the third kind, with the elbow as the fulcrum. The biceps muscle pulls up on the forearm a few centimetres from the elbow, and the load in the hand is far out. So the muscle must pull much harder than the weight of the load.
 
 ::: example ex:biceps (The force of the biceps)
-You hold a load of $5.0\ \mathrm{kg}$ in your hand, with the forearm level and the upper arm vertical, as in @fig:forearm. Take typical values for an adult. The biceps pulls straight up at $4.0\ \mathrm{cm}$ from the joint of the elbow, and the load is $33\ \mathrm{cm}$ from the elbow. The forearm and the hand have a mass of $1.5\ \mathrm{kg}$, with their centre of gravity $17\ \mathrm{cm}$ from the elbow. Find the force of the biceps and the force of the upper arm on the forearm at the elbow.
+You hold a load of $\qty{5.0}{kg}$ in your hand, with the forearm level and the upper arm vertical, as in @fig:forearm. Take typical values for an adult. The biceps pulls straight up at $\qty{4.0}{cm}$ from the joint of the elbow, and the load is $\qty{33}{cm}$ from the elbow. The forearm and the hand have a mass of $\qty{1.5}{kg}$, with their centre of gravity $\qty{17}{cm}$ from the elbow. Find the force of the biceps and the force of the upper arm on the forearm at the elbow.
 
-*Estimate.* The lever arms are in the ratio $33/4.0 \approx 8$, so the muscle pulls with about eight times the weight of the load, $8 \times 49\ \mathrm{N} \approx 400\ \mathrm{N}$, plus a little for the forearm.
+*Estimate.* The lever arms are in the ratio $33/4.0 \approx 8$, so the muscle pulls with about eight times the weight of the load, $8 \times \qty{49}{N} \approx \qty{400}{N}$, plus a little for the forearm.
 
 *Solution.* Take the torques about the elbow, where the unknown joint force acts:
-$$ F_m \times 0.040\ \mathrm{m} = 5.0 \times 9.81 \times 0.33\ \mathrm{N\,m} + 1.5 \times 9.81 \times 0.17\ \mathrm{N\,m} = (16.19 + 2.50)\ \mathrm{N\,m} , $$
-so $F_m = 467\ \mathrm{N}$. The load by itself would need $405\ \mathrm{N}$, $8.25$ times its weight; the forearm adds $62\ \mathrm{N}$. The force equation gives the joint force: $F_e = F_m - (5.0 + 1.5) \times 9.81\ \mathrm{N} = 403\ \mathrm{N}$. It is positive, so with $F_e$ drawn downward in the diagram, the upper arm presses down on the forearm at the elbow with $403\ \mathrm{N}$.
+$$ F_m \times \qty{0.040}{m} = \qty{5.0}{kg} \times \const{g} \times \qty{0.33}{m} + \qty{1.5}{kg} \times \const{g} \times \qty{0.17}{m} = \qty{16.19}{N m} + \qty{2.50}{N m} , $$
+so $F_m = \qty{467}{N}$. The load by itself would need $\qty{405}{N}$, $8.25$ times its weight; the forearm adds $\qty{62}{N}$. The force equation gives the joint force: $F_e = F_m - (\qty{5.0}{kg} + \qty{1.5}{kg}) \times \const{g} = \qty{403}{N}$. It is positive, so with $F_e$ drawn downward in the diagram, the upper arm presses down on the forearm at the elbow with $\qty{403}{N}$.
 
-*Check.* The torques about the point where the biceps acts: $F_e \times 0.040\ \mathrm{m} = 16.1\ \mathrm{N\,m}$, and the load and the forearm give $(49.05 \times 0.29 + 14.72 \times 0.13)\ \mathrm{N\,m} = 16.1\ \mathrm{N\,m}$ the other way.
+*Check.* The torques about the point where the biceps acts: $F_e \times \qty{0.040}{m} = \qty{16.1}{N m}$, and the load and the forearm give $\qty{49.05}{N} \times \qty{0.29}{m} + \qty{14.72}{N} \times \qty{0.13}{m} = \qty{16.1}{N m}$ the other way.
 :::
 
 ::: figure fig:forearm {fig=m1-10-forearm width=1}
-(a) The bones of the arm, the biceps and a load in the hand, with the forearm level. (b) The free-body diagram of the forearm and the hand. The muscle pulls up with $F_m$ at $4.0\ \mathrm{cm}$ from the elbow, and the joint force $F_e$ acts at the elbow. The weight of the forearm acts at $17\ \mathrm{cm}$, and the weight of the load at $33\ \mathrm{cm}$. The arrows are to scale; the muscle force is more than nine times the weight of the load.
+(a) The bones of the arm, the biceps and a load in the hand, with the forearm level. (b) The free-body diagram of the forearm and the hand. The muscle pulls up with $F_m$ at $\qty{4.0}{cm}$ from the elbow, and the joint force $F_e$ acts at the elbow. The weight of the forearm acts at $\qty{17}{cm}$, and the weight of the load at $\qty{33}{cm}$. The arrows are to scale; the muscle force is more than nine times the weight of the load.
 :::
 
 A muscle that pulls near the joint is weak for holding a load, but it moves the hand eight times as far and as fast as it shortens. Animals that run or throw use this trade. The large joint force is why the cartilage of the elbow and of the knee wears out with age.
@@ -101,11 +101,11 @@ A muscle that pulls near the joint is weak for holding a load, but it moves the 
 A truss is a frame of straight members joined at their ends, as in roofs, cranes and many bridges. In a simple model each joint is a pin that cannot give a torque, and the loads act only at the joints. Then each member has forces only at its two ends, and for it to be at rest these must be equal, opposite and along the member. So each member is in tension or in compression along its length, and the equilibrium of each joint as a point gives the forces in the members.
 
 ::: example ex:roof-truss (The forces in a roof truss)
-Two rafters of a roof meet at the top at $30^\circ$ to the horizontal, and a level tie joins their lower ends, as in @fig:truss. The truss rests on two walls under its lower corners. A load of $2.0\ \mathrm{kN}$ acts at the top joint. Ignore the weight of the members. Find the force in each rafter and in the tie.
+Two rafters of a roof meet at the top at $30^\circ$ to the horizontal, and a level tie joins their lower ends, as in @fig:truss. The truss rests on two walls under its lower corners. A load of $\qty{2.0}{kN}$ acts at the top joint. Ignore the weight of the members. Find the force in each rafter and in the tie.
 
-*Solution.* By symmetry each wall pushes up with $1.0\ \mathrm{kN}$. At the top joint three forces act: the load down, and the push of each rafter along it. Each rafter pushes up along its length with the force $F_C$, at $30^\circ$ to the horizontal. The horizontal parts cancel, and the vertical parts hold the load: $2F_C\sin 30^\circ = 2.0\ \mathrm{kN}$, so $F_C = 2.0\ \mathrm{kN}$, a compression. At a lower corner the rafter pushes down and out along its length with $F_C$, the wall pushes up with $1.0\ \mathrm{kN}$, and the tie pulls inward with its tension $F_T$. The horizontal forces give $F_T = F_C\cos 30^\circ = 1.73\ \mathrm{kN}$, and the vertical forces give $F_C\sin 30^\circ = 1.0\ \mathrm{kN}$, which agrees with the force of the wall.
+*Solution.* By symmetry each wall pushes up with $\qty{1.0}{kN}$. At the top joint three forces act: the load down, and the push of each rafter along it. Each rafter pushes up along its length with the force $F_C$, at $30^\circ$ to the horizontal. The horizontal parts cancel, and the vertical parts hold the load: $2F_C\sin 30^\circ - \qty{2.0}{kN} = 0$, so $F_C = \qty{2.0}{kN}/(2\sin 30^\circ) = \qty{2.0}{kN}$, a compression. At a lower corner the rafter pushes down and out along its length with $F_C$, the wall pushes up with $\qty{1.0}{kN}$, and the tie pulls inward with its tension $F_T$. The horizontal forces give $F_T = F_C\cos 30^\circ = \qty{2.0}{kN} \times \cos 30^\circ = \qty{1.73}{kN}$, and the vertical forces give $F_C\sin 30^\circ = \qty{1.0}{kN}$, which agrees with the force of the wall.
 
-*Check.* A flatter roof needs larger forces: with $\sin\theta$ in the denominator, $F_C = 1.0\ \mathrm{kN}/\sin\theta$ grows without bound as the angle $\theta$ goes to zero. The tie keeps the feet of the rafters from spreading and pushing the walls apart.
+*Check.* A flatter roof needs larger forces: with $\sin\theta$ in the denominator, $F_C = \qty{1.0}{kN}/\sin\theta$ grows without bound as the angle $\theta$ goes to zero. The tie keeps the feet of the rafters from spreading and pushing the walls apart.
 :::
 
 ::: figure fig:truss {fig=m1-10-truss width=1}
@@ -129,11 +129,11 @@ A square table with a load $W$ at its centre, seen from above, with the force of
 The model of a leg as a spring holds only for small changes of shape. @fig:stress-strain shows how a bar of steel responds when you pull on it. The force divided by the area of the bar is the stress, and the change of length divided by the length is the strain. At first the stress grows in proportion to the strain, as for a spring. Beyond the yield point the bar stretches without much more force and does not come back to its length. Engineers keep the stress in each member of a structure well below the yield point.
 
 ::: figure fig:stress-strain {fig=m1-10-stress-strain width=1}
-A sketch of the stress against the strain for a bar of mild steel that you pull, with typical values. The first part is a straight line of slope $200\ \mathrm{GPa}$, the elastic part, where the bar comes back to its length. At the yield point, near $250\ \mathrm{MPa}$, the bar starts to flow; it then hardens to the largest stress, near $400\ \mathrm{MPa}$, narrows and breaks. The elastic part is so steep that it is drawn on a stretched scale in the small panel.
+A sketch of the stress against the strain for a bar of mild steel that you pull, with typical values. The first part is a straight line of slope $\qty{200}{GPa}$, the elastic part, where the bar comes back to its length. At the yield point, near $\qty{250}{MPa}$, the bar starts to flow; it then hardens to the largest stress, near $\qty{400}{MPa}$, narrows and breaks. The elastic part is so steep that it is drawn on a stretched scale in the small panel.
 :::
 
 ::: check chk:levers-and-beams
-1. A see-saw has its pivot at the middle. A child of $20\ \mathrm{kg}$ sits $1.5\ \mathrm{m}$ from the pivot. Where must a child of $30\ \mathrm{kg}$ sit to balance?
+1. A see-saw has its pivot at the middle. A child of $\qty{20}{kg}$ sits $\qty{1.5}{m}$ from the pivot. Where must a child of $\qty{30}{kg}$ sit to balance?
 2. In @ex:biceps, what happens to the force of the biceps if you hold the load with the forearm at $30^\circ$ below the level, with the muscle still parallel to the upper arm? Answer without numbers.
 3. In @fig:beam-two-supports, what is the force of each support when the person stands at the right support?
 4. A shelf rests on three brackets. Is it statically determinate for vertical loads? Explain.

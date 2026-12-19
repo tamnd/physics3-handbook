@@ -1,0 +1,13 @@
+# The labels of figs/M1/m1-13-newton-domain-map.py in Vietnamese.
+'$L\,(\mathrm{m})$': '$L\,(\mathrm{m})$'
+'relativity': 'tương đối tính'
+'quantum': 'lượng tử'
+'Newtonian mechanics': 'cơ học Newton'
+'electron': 'electron'
+'water': 'nước'
+'car': 'ô tô'
+'GPS satellite': 'vệ tinh GPS'
+'Mercury': 'Sao Thủy'
+'TV tube': 'đèn hình TV'
+'electron in hydrogen': 'electron trong hiđrô'
+'A map with the size of a body on the horizontal axis, from a millionth of a millionth of a metre to a hundred million metres, and its speed on the vertical axis, from a micrometre a second to the speed of light, both on logarithmic scales. A band at the top, just below the speed of light, is marked relativity. A steep line on the left, the quantum boundary, cuts off a region marked quantum for small and slow bodies. A dashed line, less steep, is the same boundary for an electron. The large region at the lower right is marked Newtonian mechanics. In it lie a car, a GPS satellite and Mercury. The electrons of a television tube lie in the band of relativity, and an electron in hydrogen lies to the left of the dashed line for an electron, where quantum mechanics is needed.': 'Một bản đồ với kích thước của vật trên trục ngang, từ một phần triệu của một phần triệu mét đến một trăm triệu mét, và tốc độ của nó trên trục đứng, từ một micrômét mỗi giây đến tốc độ ánh sáng, cả hai trên thang logarit. Một dải ở trên cùng, ngay dưới tốc độ ánh sáng, được ghi là tương đối tính. Một đường dốc ở bên trái, biên lượng tử, cắt ra một miền được ghi là lượng tử cho các vật nhỏ và chậm. Một đường nét đứt, ít dốc hơn, là cùng biên đó cho một electron. Miền lớn ở phía dưới bên phải được ghi là cơ học Newton. Trong đó có một ô tô, một vệ tinh GPS và Sao Thủy. Các electron của đèn hình ti vi nằm trong dải tương đối tính, và một electron trong nguyên tử hiđrô nằm bên trái đường nét đứt của electron, nơi cần đến cơ học lượng tử.'

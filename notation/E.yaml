@@ -393,6 +393,12 @@ symbols:
     concept: ""
     volume: E1/02-electric-field
     local: true
+  - latex: 'T'
+    macro: ""
+    meaning: temperature
+    concept: ""
+    volume: E1/02-electric-field
+    local: true
   - latex: '\sigma'
     macro: ""
     meaning: conductivity
