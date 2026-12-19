@@ -1,7 +1,7 @@
 ---
 title: "Thí nghiệm: điện thoại trên tấm ván nghiêng và tờ lọc cà phê rơi"
 source: content/M1-mechanics/04-everyday-forces/08-friction-and-drag-labs.md
-source_hash: "f74d5660"
+source_hash: "25aab682"
 translator: agent:m1ch04
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ $$ \bar\theta_s = 24.6° \pm 0.4°, \qquad \mu_s = \tan\bar\theta_s = 0.46 \pm 0
 
 *Phương pháp, ma sát trượt.*
 
-1. Đặt tấm ván dài lên chồng sách, nghiêng một góc lớn hơn $\bar\theta_s$, chẳng hạn 30°. Đo góc bằng phyphox, với điện thoại nằm yên trên tấm ván.
+1. Đặt tấm ván dài lên chồng sách, nghiêng một góc lớn hơn $\bar\theta_s$, chẳng hạn 30°. Giữ điện thoại đứng yên trên tấm ván, và đo góc bằng phyphox.
 2. Dán hai vạch băng dính lên tấm ván, cách nhau $d = \qty{0.80}{m}$ dọc theo mặt nghiêng. Đặt gối bên dưới vạch thấp hơn.
 3. Đặt điện thoại thứ hai ở bên cạnh tấm ván, sao cho video thấy cả hai vạch. Quay ở 60 khung hình mỗi giây.
 4. Giữ điện thoại với mép trước của nó ở vạch trên, rồi thả ra mà không đẩy. Làm năm lần đo.
@@ -49,13 +49,13 @@ Trong bản ghi mô phỏng, $\theta = 30{,}0°$ và $t = \qty{0.92}{s}$. Khi đ
 
 Riêng chiếc điện thoại cũng cho một giá trị thứ hai của $\mu_k$. Gia tốc kế của nó đo lực của tấm ván lên điện thoại chia cho khối lượng của nó, chứ không đo trọng lực, như trong @lab:lift-height. Trong lúc điện thoại trượt, lực trên một đơn vị khối lượng này có thành phần $g\cos\theta$ hướng ra khỏi tấm ván và thành phần ma sát $\mu_k g\cos\theta$ hướng lên dọc tấm ván. Ứng dụng coi lực này hướng thẳng lên, ngược với trọng lực. Vì thế nó đọc được góc $\arctan\mu_k$ giữa lực và pháp tuyến của tấm ván, chứ không phải $\theta$. Trên @fig:tilt-angle-record (a), số đọc giảm xuống 19,5° trong lúc trượt, và $\tan 19{,}5° = 0{,}354$. Giá trị này không phụ thuộc vào góc nghiêng của tấm ván.
 
-*So sánh.* Mô hình ma sát khô, @mod:dry-friction, đưa ra ba khẳng định mà bạn có thể kiểm tra. Thứ nhất, $\mu_k < \mu_s$. Bản ghi mô phỏng cho $0{,}355 \pm 0{,}016$ so với $0{,}46 \pm 0{,}01$, chênh nhau khoảng sáu lần độ bất định tổng hợp. Thứ hai, góc trượt không phụ thuộc vào khối lượng, vì $m$ triệt tiêu trong @eq:repose. Dán vài đồng xu vào mặt sau của vỏ và làm thêm mười lần đo. Hai giá trị trung bình phải khớp nhau trong khoảng $0{,}6°$, sai số chuẩn tổng hợp. Thứ ba, $\mu_k$ không phụ thuộc vào tốc độ. Lặp lại cú trượt ở 35°, nơi điện thoại trượt nhanh hơn, và so sánh hai giá trị của $\mu_k$. Nếu các giá trị của bạn không khớp, hãy xem lại tấm ván: một bề mặt bụi hay ẩm làm $\mu_s$ thay đổi giữa các lần đo.
+*So sánh.* Mô hình ma sát khô, @mod:dry-friction, đưa ra ba khẳng định mà bạn có thể kiểm tra. Thứ nhất, $\mu_k < \mu_s$. Bản ghi mô phỏng cho $0{,}355 \pm 0{,}016$ so với $0{,}46 \pm 0{,}01$, chênh nhau khoảng sáu lần độ bất định tổng hợp. Thứ hai, góc trượt không phụ thuộc vào khối lượng, vì $m$ triệt tiêu trong @eq:repose. Dán vài đồng xu vào mặt sau của vỏ và làm thêm mười lần đo. Hai giá trị trung bình phải khớp nhau trong khoảng $0{,}5°$, sai số chuẩn tổng hợp. Thứ ba, $\mu_k$ không phụ thuộc vào tốc độ. Lặp lại cú trượt ở 35°, nơi điện thoại trượt nhanh hơn, và so sánh hai giá trị của $\mu_k$. Nếu các giá trị của bạn không khớp, hãy xem lại tấm ván: một bề mặt bụi hay ẩm làm $\mu_s$ thay đổi giữa các lần đo.
 :::
 
 ::: lab lab:coffee-filters (Tờ lọc cà phê rơi) {kind=home kit=phone}
 *Mục tiêu.* Đo tốc độ giới hạn $v_t$ của các chồng từ 1 đến 5 tờ lọc cà phê lồng vào nhau. Lực cản bậc hai, @eq:terminal-speed, dự đoán $v_t \propto \sqrt{m}$, còn lực cản bậc nhất dự đoán $v_t \propto m$. Tìm xem bản ghi tuân theo định luật nào, và tìm tích $C_\mathrm{D}A$ của một tờ lọc.
 
-*Dụng cụ.* Năm tờ lọc cà phê bằng giấy giống nhau, loại hình giỏ, đáy phẳng và thành gấp nếp. Một điện thoại quay được từ 30 khung hình mỗi giây trở lên, đặt trên giá hoặc trên chồng sách. Một thước dây và băng dính giấy. Chương trình miễn phí Tracker, hoặc chương trình bất kì cho vị trí của một điểm trong mỗi khung hình của video.
+*Dụng cụ.* Năm tờ lọc cà phê bằng giấy giống nhau, loại hình giỏ, đáy phẳng và thành gấp nếp. Một điện thoại quay được từ 30 khung hình mỗi giây trở lên, đặt trên giá hoặc trên chồng sách. Một thước dây, băng dính giấy và một cái cân nhà bếp. Chương trình miễn phí Tracker, hoặc chương trình bất kì cho vị trí của một điểm trong mỗi khung hình của video.
 
 ::: safety
 Bạn thả các tờ lọc từ độ cao 2 m. Hãy đứng trên một chiếc ghế bậc vững chắc hoặc trên một bậc cầu thang có tay vịn, không bao giờ đứng trên ghế có bánh xe hay trên bàn. Nhờ một người thứ hai giữ ghế. Dọn trống sàn bên dưới, và bước xuống cẩn thận giữa các lần thả.
@@ -68,7 +68,7 @@ Bạn thả các tờ lọc từ độ cao 2 m. Hãy đứng trên một chiếc
 3. Cầm một tờ lọc, miệng hướng lên, đáy ở vạch 2,0 m, cách tường khoảng 10 cm. Bắt đầu quay video và thả tờ lọc ra mà không đẩy. Làm năm lần thả.
 4. Lồng các tờ lọc thành chồng 2, 3, 4 và 5 tờ, và thả mỗi chồng năm lần.
 
-Các tờ lọc giống nhau, nên một chồng $n$ tờ có khối lượng gấp $n$ lần một tờ. Phép kiểm tra chỉ dùng các tỉ số này. Bạn không cần cân. @fig:filter-fall-tracks cho thấy các quỹ đạo rơi của một lần đo mẫu.
+Các tờ lọc giống nhau, nên một chồng $n$ tờ có khối lượng gấp $n$ lần một tờ. Phép kiểm tra hệ số góc chỉ dùng các tỉ số này. @fig:filter-fall-tracks cho thấy các quỹ đạo rơi của một lần đo mẫu.
 
 ::: figure fig:filter-fall-tracks {fig=m1-04-filter-fall-tracks width=1}
 Một lần chạy mô phỏng của thí nghiệm, không phải số đo. Quỹ đạo của lần thả đầu tiên của mỗi chồng: quãng đường rơi $y$ theo thời gian, mỗi khung hình một chấm, ở 30 khung hình mỗi giây. Lúc đầu mỗi quỹ đạo cong, rồi trở thành thẳng khi chồng tờ lọc đạt tốc độ giới hạn. Các đường thẳng là đường khớp trên mét cuối cùng, bên dưới đường nét đứt. Chồng 5 tờ chạm sàn sau 0,97 s, một tờ sau 1,87 s.
@@ -83,7 +83,7 @@ Một lần chạy mô phỏng của thí nghiệm, không phải số đo. Qu�
 
 Phép khớp trên mét cuối cùng giả thiết rằng ở đó chồng tờ lọc đã đạt tốc độ giới hạn. Theo @eq:fall-tanh, tốc độ của một tờ lọc chỉ còn cách $v_t$ dưới 0,1 phần trăm từ lâu trước khi nó rơi được 1 m. Với 5 tờ, tốc độ ở 1 m bằng 98 phần trăm $v_t$, nên phép khớp cho tốc độ thấp hơn khoảng nửa phần trăm. Sai lệch này nhỏ hơn các vạch sai số, nhưng nó kéo hệ số góc của phép khớp tiếp theo xuống một chút. Để loại bỏ nó, hãy khớp toàn bộ quỹ đạo với $y = (v_t^2/g)\ln\cosh(gt/v_t)$, với $v_t$ là tham số tự do.
 
-*Một bản ghi mẫu.* Bảng dưới đây cho bản ghi của một lần chạy mô phỏng, tính từ mô hình lực cản bậc hai với sai số ngẫu nhiên 3 phần trăm trong mỗi lần thả và 3 mm trong mỗi vị trí. Hai cột cuối cho dự đoán của hai định luật, tính từ tốc độ trung bình của một tờ lọc, $v_1$.
+*Một bản ghi mẫu.* Bảng dưới đây cho bản ghi của một lần chạy mô phỏng, tính từ mô hình lực cản bậc hai với sai số ngẫu nhiên 3 phần trăm trong mỗi lần thả và 3 mm trong mỗi vị trí. Hai cột cuối cho dự đoán của hai định luật, tính từ tốc độ trung bình của một tờ lọc, $v_1$. Các tốc độ được làm tròn tới 0,01 m/s; các giá trị trung bình và sai số của chúng được tính từ các giá trị chưa làm tròn.
 
 | $n$ | Năm tốc độ (m/s) | $v_t$ (m/s) | $\sqrt{n}\,v_1$ | $n\,v_1$ |
 | --- | --- | --- | --- | --- |
@@ -100,7 +100,7 @@ $$ p = 0.495 \pm 0.009, \qquad \chi^2 = 2.1 \text{ for 3 degrees of freedom}. $$
 Một lần chạy mô phỏng của thí nghiệm, không phải số đo. (a) Tốc độ giới hạn theo khối lượng của chồng tờ lọc trên trục logarit, từ bản ghi mẫu. Các vạch sai số, tức là sai số chuẩn của các giá trị trung bình, vào khoảng 1 phần trăm và nhỏ hơn các chấm. Đường liền là đường khớp có trọng số, với hệ số góc $0{,}495 \pm 0{,}009$. Đường nét đứt có hệ số góc 1, dự đoán của lực cản bậc nhất, đi qua điểm của một tờ lọc. (b) Phần dư: số phần trăm mà mỗi giá trị trung bình lệch khỏi đường khớp, với cùng các vạch sai số.
 :::
 
-*So sánh.* Hệ số góc $0{,}495 \pm 0{,}009$ cách $\tfrac12$ 0,6 độ bất định chuẩn và cách 1 tới 57 độ bất định chuẩn. Bản ghi mô phỏng khớp với lực cản bậc hai và loại bỏ lực cản bậc nhất. Giá trị $\chi^2 = 2{,}1$ với 3 bậc tự do cho thấy các điểm phân tán quanh đường thẳng đúng như các vạch sai số dự đoán, không hơn. Số Reynolds của một tờ lọc ở $\qty{1}{m/s}$ vào khoảng 9000, nằm trong vùng lực cản bậc hai trên @fig:reynolds-scale.
+*So sánh.* Hệ số góc $0{,}495 \pm 0{,}009$ cách $\tfrac12$ 0,6 độ bất định chuẩn và cách 1 tới 57 độ bất định chuẩn. Bản ghi mô phỏng khớp với lực cản bậc hai và loại bỏ lực cản bậc nhất. Giá trị $\chi^2 = 2{,}1$ với 3 bậc tự do cho thấy các điểm phân tán quanh đường thẳng đúng như các vạch sai số dự đoán, không hơn. Số Reynolds của một tờ lọc ở $\qty{1}{m/s}$ vào khoảng 8000, nằm trong vùng lực cản bậc hai trên @fig:reynolds-scale.
 
-Bây giờ cố định $p = \tfrac12$. Theo @eq:terminal-speed, $v_t = K\sqrt{m}$ với $K^2 = 2g/(C_\mathrm{D}\rho A)$. Giá trị trung bình có trọng số của $v_t/\sqrt{m}$, với $m$ tính bằng kilôgam, cho $K = 34{,}5 \pm 0{,}2$. Với $\rho = \qty{1.20}{kg/m^3}$, điều này cho $C_\mathrm{D}A = 2g/(\rho K^2) = 0{,}0137 \pm 0{,}0001\ \mathrm{m^2}$. Một tờ lọc có đường kính 12 cm có diện tích $A = \qty{0.0113}{m^2}$, nên $C_\mathrm{D} \approx 1{,}2$, như một cái cốc hở miệng rơi với miệng hướng lên. Cuối cùng, đếm số khung hình từ lúc thả đến lúc chạm sàn với một tờ và với bốn tờ. So sánh các thời gian này với dự đoán của Mục 4.6, 1,90 s và 1,07 s.
+Ở bước này bạn cần khối lượng của một tờ lọc: cân mười tờ lọc cùng một gói bằng cân nhà bếp rồi chia cho mười. Trong lần chạy mô phỏng, nó là 1,0 g. Bây giờ cố định $p = \tfrac12$. Theo @eq:terminal-speed, $v_t = K\sqrt{m}$ với $K^2 = 2g/(C_\mathrm{D}\rho A)$. Giá trị trung bình có trọng số của $v_t/\sqrt{m}$, với $m$ tính bằng kilôgam, cho $K = 34{,}5 \pm 0{,}2$. Với $\rho = \qty{1.20}{kg/m^3}$, điều này cho $C_\mathrm{D}A = 2g/(\rho K^2) = 0{,}0137 \pm 0{,}0001\ \mathrm{m^2}$. Một tờ lọc có đường kính 12 cm có diện tích $A = \qty{0.0113}{m^2}$, nên $C_\mathrm{D} \approx 1{,}2$, như một cái cốc hở miệng rơi với miệng hướng lên. Cuối cùng, đếm số khung hình từ lúc thả đến lúc chạm sàn với một tờ và với bốn tờ. So sánh các thời gian này với dự đoán của Mục 4.6, 1,90 s và 1,07 s.
 :::

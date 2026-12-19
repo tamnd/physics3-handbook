@@ -62,7 +62,7 @@ A boat pulls on its mooring rope with 4.0 kN in a strong wind. The rope goes aro
 @fig:ex-boat-post shows the post from above. The ratio of the two tensions is $\qty{4000}{N} / \qty{50}{N} = 80$. @eq:capstan gives
 <!-- phb:allow N001 a turn is 2 pi rad, and phb has no unit for a turn -->
 $$ \theta = \frac{\ln 80}{\mu_s} = \frac{4.382}{0.30} = \qty{14.6}{rad} = 2.32\ \text{turns}. $$
-So you need at least two and a half turns; three turns are safer. With three turns, 50 N holds up to $\qty{50}{N} \times e^{0.30 \times 6\pi} = \qty{14}{kN}$.
+So you need at least 2.3 turns. Two and a half turns hold the boat, and three turns are safer. With three turns, 50 N holds up to $\qty{50}{N} \times e^{0.30 \times 6\pi} = \qty{14}{kN}$.
 
 A check: for $\mu_s = 0$ the formula gives $F_{T,1} = F_{T,2}$, which is the ideal pulley. With no friction, the post only changes the direction of the rope.
 :::

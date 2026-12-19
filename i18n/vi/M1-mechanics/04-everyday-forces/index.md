@@ -1,7 +1,7 @@
 ---
 title: Các lực trong đời sống hằng ngày
 source: content/M1-mechanics/04-everyday-forces/index.md
-source_hash: "d779a46a"
+source_hash: "54549ccd"
 translator: agent:m1ch04
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Sau chương này, bạn có thể:
 - vẽ giản đồ lực của một vật chịu trọng lượng, phản lực pháp tuyến, lực ma sát, lực đàn hồi của lò xo, lực căng và lực cản, rồi giải nó để tìm gia tốc hay một lực chưa biết;
 - đo $\mu_s$ và $\mu_k$ của một điện thoại trên tấm ván bằng cảm biến của điện thoại, và nêu mỗi giá trị kèm độ bất định chuẩn của nó;
 - tính lực giữ của một sợi dây quấn quanh một cái cọc, và số vòng quấn cần cho một lực kéo cho trước;
-- tìm tốc độ giới hạn của một vật rơi từ định luật lực cản, và kiểm tra định luật $v^2$ bằng các tờ lọc cà phê với sai số khoảng 10 phần trăm;
+- tìm tốc độ giới hạn của một vật rơi từ định luật lực cản, và kiểm tra định luật $v^2$ bằng các tờ lọc cà phê với sai số khoảng 2 phần trăm;
 - chỉ ra lực nào gây ra gia tốc hướng tâm của một ô tô ở khúc cua, của một con lắc nón và của một xe goòng ở đỉnh một vòng lộn.
 
 ## Bạn đã sẵn sàng chưa?

@@ -1,7 +1,7 @@
 ---
 title: Lực trong chuyển động tròn
 source: content/M1-mechanics/04-everyday-forces/07-forces-in-circles.md
-source_hash: "e0cf2fb8"
+source_hash: "2d4181f0"
 translator: agent:m1ch04
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Trong @sec:circular-motion bạn đã tìm gia tốc của một vật chuyển 
 $$ F_\text{net} = \frac{mv^2}{r}, \qquad \text{toward the centre}. $$ {#eq:centripetal-force}
 Hợp lực giữ một vật trên đường tròn là **lực hướng tâm**. Cái tên này nói lực hướng về đâu, không nói lực đó là gì. Nó không phải một loại lực mới, và không bao giờ được vẽ thêm thành một mũi tên riêng trên giản đồ lực. Bạn vẽ các lực thật (trọng lượng, phản lực pháp tuyến, lực ma sát, lực căng), rồi hỏi lực nào, hay thành phần nào của chúng, hướng vào tâm. Tổng của chúng phải bằng $mv^2/r$.
 
-Phương pháp vẫn là phương pháp của Chương 3, với một trục hướng vào tâm, dọc theo gia tốc, và một trục hướng lên. Theo trục hướng vào tâm, tổng các thành phần bằng $mv^2/r$. Theo trục thẳng đứng, tổng các thành phần bằng không, vì vật không đi lên hay đi xuống.
+Với một vật chuyển động trên đường tròn nằm ngang, phương pháp vẫn là phương pháp của Chương 3, với một trục hướng vào tâm, dọc theo gia tốc, và một trục hướng lên. Theo trục hướng vào tâm, tổng các thành phần bằng $mv^2/r$. Theo trục thẳng đứng, tổng các thành phần bằng không, vì vật không đi lên hay đi xuống.
 
 Trong hệ quy chiếu gắn với mặt đất, không có lực nào đẩy vật ra ngoài. Một hành khách trong ô tô rẽ trái cảm thấy bị đẩy sang phải, nhưng không có vật nào đẩy anh ta. Cơ thể anh ta có xu hướng đi thẳng, và chiếc xe rẽ bên dưới anh ta. Phần quan niệm sai ở cuối chương sẽ quay lại "lực li tâm" này.
 
@@ -26,7 +26,7 @@ Một ô tô chạy quanh một khúc cua phẳng bán kính $r$ với tốc đ�
 (a) Một ô tô trên khúc cua phẳng, nhìn từ trên xuống. Vận tốc $\mathbf{v}$ dọc theo mặt đường, và lực ma sát $\mathbf{F}_{f,s}$ của mặt đường hướng vào tâm khúc cua. (b) Giản đồ lực trong mặt phẳng thẳng đứng đi qua tâm: trọng lượng, phản lực pháp tuyến, và lực ma sát hướng vào tâm.
 :::
 
-Lực ma sát ở đây là ma sát nghỉ. Một lốp xe đang lăn không trượt trên mặt đường, cả theo phương ngang lẫn phương tới, nên chỗ tiếp xúc của lốp đứng yên trên mặt đường trong lúc nó chạm đường. Lực ma sát nghỉ có thể lớn đến $\mu_s F_N = \mu_s mg$. Xe giữ được khúc cua khi $mv^2/r \le \mu_s mg$, và điều này cho tốc độ lớn nhất
+Lực ma sát ở đây là ma sát nghỉ. Một lốp xe đang lăn không trượt trên mặt đường, cả sang ngang lẫn về phía trước, nên chỗ tiếp xúc của lốp đứng yên trên mặt đường trong lúc nó chạm đường. Lực ma sát nghỉ có thể lớn đến $\mu_s F_N = \mu_s mg$. Xe giữ được khúc cua khi $mv^2/r \le \mu_s mg$, và điều này cho tốc độ lớn nhất
 $$ v_\text{max} = \sqrt{\mu_s g r}. $$ {#eq:flat-curve-vmax}
 Khối lượng triệt tiêu: một xe tải và một xe con có cùng tốc độ lớn nhất trên cùng một khúc cua, nếu lốp của chúng có cùng $\mu_s$. Với khúc cua bán kính 100 m trên mặt đường khô có $\mu_s = 0{,}8$, ta có $v_\text{max} = \sqrt{0{,}8 \times \const{g} \times \qty{100}{m}} = \qty{28}{m/s}$, khoảng 100 km/h. Trên mặt băng, $\mu_s$ giảm xuống khoảng 0,1, và $v_\text{max}$ giảm $\sqrt{8} \approx 2{,}8$ lần. Một xe chạy nhanh hơn $v_\text{max}$ sẽ trượt, và lực ma sát trượt, nhỏ hơn, không thể đưa nó trở lại khúc cua.
 

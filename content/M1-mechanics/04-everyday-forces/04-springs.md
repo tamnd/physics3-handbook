@@ -20,7 +20,7 @@ $$ F_x = -kx. $$ {#eq:hooke}
 The **spring constant** $k > 0$ is a property of the spring, in N/m. The model assumes that the spring has no mass, that it is inside its elastic limit, and that it is at rest or changes slowly.
 :::
 
-The minus sign gives the direction. Stretch the spring ($x > 0$) and it pulls back toward $-x$. Compress it ($x < 0$) and it pushes out toward $+x$. In both cases the force points back to the relaxed position. A stiff spring has a large $k$, and a soft spring has a small $k$. The fit in @fig:hooke-data gives $k = 24.4 \pm 0.1\ \mathrm{N/m}$ for its spring: a pull of 24.4 N stretches the spring by 1 m, or a pull of 0.244 N by 1 cm.
+The minus sign gives the direction. Stretch the spring ($x > 0$) and it pulls back toward $-x$. Compress it ($x < 0$) and it pushes out toward $+x$. In both cases the force points back to the relaxed position. A stiff spring has a large $k$, and a soft spring has a small $k$. The fit in @fig:hooke-data gives $k = 24.4 \pm 0.1\ \mathrm{N/m}$ for its spring: the force increases by 24.4 N for each metre of stretch, which is 0.244 N for each centimetre.
 
 Why does the law hold at all? A spring at its relaxed length is at equilibrium: its force there is zero. For any force that changes smoothly with $x$, the first term of its Taylor series about the equilibrium is $F_x \approx F_x'(0)\,x$. So close enough to equilibrium, every smooth force is a Hooke force, with $k = -F_x'(0)$. The same argument holds for the bonds between atoms, for a stretched rubber band and for a bent ruler. This is why Hooke's law appears in so many places, and also why it holds only for small displacements.
 
@@ -28,7 +28,7 @@ Why does the law hold at all? A spring at its relaxed length is at equilibrium: 
 
 ## The spring scale
 
-A spring scale is a spring with a pointer and a ruler, as in @fig:spring-scale. The scale hangs at rest, so the spring pulls on the load with a force equal to the pull of the load on the hook. Hooke's law makes the marks of the ruler equally spaced, so you can calibrate the scale with two loads and draw the other marks with a ruler.
+A spring scale is a spring with a pointer and a ruler, as in @fig:spring-scale. The spring pulls on the load, and by the third law the load pulls on the hook of the spring with the same force. The load hangs at rest, so this force equals its weight. Hooke's law makes the marks of the ruler equally spaced, so you can calibrate the scale with two loads and draw the other marks with a ruler.
 
 ::: figure fig:spring-scale {fig=m1-04-spring-scale width=0.6}
 (a) A spring scale with $k = \qty{100}{N/m}$ and a load of 0.50 kg. The marks are 1 cm apart, one for each newton, and the pointer is at 4.9 N. (b) The free-body diagram of the load: the weight $\mathbf{F}_g$ and the pull of the spring $\mathbf{F}_\text{spring}$ are equal and opposite.
