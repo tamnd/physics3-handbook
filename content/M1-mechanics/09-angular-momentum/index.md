@@ -20,8 +20,10 @@ After this chapter you can:
 - derive $\mathrm{d}\mathbf{L}/\mathrm{d}t = \boldsymbol{\tau}$ from Newton's second law, and say when the angular momentum of a system is conserved;
 - predict the spin rate of a swivel chair and its rider after a change of shape to 10 percent, and measure it with a phone;
 - find the kinetic energy that a change of shape gives or takes, and the work that does it;
-- derive the precession rate of a gyroscope, $\Omega = Mgd/(I\omega)$, and test it with a bicycle wheel;
+- derive the precession rate of a gyroscope, $\Omega = Mgd/(I\omega)$, and test it with a bicycle wheel (@sec:precession);
 - read the changes of the length of the day from the data of the IERS, and explain them by the exchange of angular momentum.
+
+This chapter has two labs. In @lab:swivel-chair you spin on a swivel chair with two bottles and measure the change of your spin with a phone. In @lab:length-of-day you read the record of the length of the day and find where the angular momentum of the Earth goes.
 
 ## Are you ready?
 
@@ -43,4 +45,4 @@ A bicycle wheel spins fast on its axle. A string holds one end of the axle, and 
 A bicycle wheel that spins fast hangs from a string tied to one end of its axle. A hand holds the other end of the axle level. What does the wheel do when the hand lets go?
 :::
 
-Before you read on, write down your answer. Does the wheel fall, does it swing down on the string as a pendulum, or does it do something else? Section 9.4 answers the question, and shows how fast the axle moves.
+Before you read on, write down your answer. Does the wheel fall, does it swing down on the string as a pendulum, or does it do something else? @sec:precession answers the question, and shows how fast the axle moves.

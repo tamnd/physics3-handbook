@@ -1,7 +1,7 @@
 title: Angular momentum
 budget: 32
-concepts: [angular-momentum, torque-angular-momentum-theorem, conservation-of-angular-momentum, orbital-angular-momentum, spin-angular-momentum]
-figures: [m1-09-opening-chair-gyro, m1-09-predict-wheel, m1-09-l-of-a-particle, m1-09-l-straight-line, m1-09-area-swept, m1-09-torque-changes-l, m1-09-kepler-areas-teaser, m1-09-internal-forces-central, m1-09-l-orbital-and-spin, m1-09-skater-arms, m1-09-diver-tuck, m1-09-skater-energy, m1-09-bullet-rod, m1-09-turntable-walker, m1-09-chair-lab-setup, m1-09-chair-lab-omega, m1-09-chair-lab-ratios, m1-09-exr-l-two-points, m1-09-exr-puck-hole, m1-09-exr-disc-drop, m1-09-exr-merry-go-round, m1-09-exr-rod-hit-end, m1-09-exr-helicopter-tail]
+concepts: [angular-momentum, torque-angular-momentum-theorem, conservation-of-angular-momentum, orbital-angular-momentum, spin-angular-momentum, precession, gyroscope, nutation, length-of-day]
+figures: [m1-09-opening-chair-gyro, m1-09-predict-wheel, m1-09-l-of-a-particle, m1-09-l-straight-line, m1-09-area-swept, m1-09-torque-changes-l, m1-09-kepler-areas-teaser, m1-09-internal-forces-central, m1-09-l-orbital-and-spin, m1-09-skater-arms, m1-09-diver-tuck, m1-09-skater-energy, m1-09-bullet-rod, m1-09-turntable-walker, m1-09-gyroscope-vectors, m1-09-precession-rate-vs-spin, m1-09-nutation-path, m1-09-earth-precession, m1-09-dumbbell-tilted, m1-09-wheel-balance, m1-09-lod-record, m1-09-lod-seasonal, m1-09-tidal-braking, m1-09-chair-lab-setup, m1-09-chair-lab-omega, m1-09-chair-lab-ratios, m1-09-misconception-l-needs-motion, m1-09-cat-righting, m1-09-exr-l-two-points, m1-09-exr-puck-hole, m1-09-exr-disc-drop, m1-09-exr-merry-go-round, m1-09-exr-rod-hit-end, m1-09-exr-helicopter-tail, m1-09-exr-top-precession, m1-09-exr-turntable-wheel, m1-09-exr-dumbbell-bearings]
 sims: []
-data: []
-sources: [kleppner2014, morin2008, feynman1963, ling2016, kepler1609, newton1999, sbdb2026, yoder1995]
+data: [iers-lod]
+sources: [kleppner2014, morin2008, feynman1963, ling2016, kepler1609, newton1999, sbdb2026, yoder1995, capitaine2003, stephenson2016, williams2016, iers-eop20c04, jones1970]

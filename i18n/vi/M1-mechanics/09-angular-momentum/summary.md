@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/M1-mechanics/09-angular-momentum/summary.md
-source_hash: "00c86c58"
+source_hash: "b88964ae"
 translator: agent:m1ch09
 reviewed_by: ""
 ---
@@ -13,7 +13,11 @@ reviewed_by: ""
 - Quỹ đạo và riêng. $\mathbf{L} = \mathbf{R}_\mathrm{cm}\times M\mathbf{v}_\mathrm{cm} + \mathbf{L}_{\text{cm}}$ (@eq:l-orbital-spin): phần quỹ đạo của khối tâm và phần riêng đối với khối tâm. Phần riêng tuân theo $\mathrm{d}\mathbf{L}_{\text{cm}}/\mathrm{d}t = \boldsymbol{\tau}_{\text{cm}}^{\text{ext}}$ ngay cả khi khối tâm có gia tốc. Trọng lực không tạo ra mômen nào đối với khối tâm, nên một vật rơi tự do giữ nguyên mômen động lượng riêng của nó.
 - Vật rắn quay quanh một trục cố định. $L_z = I\omega$ (@eq:l-i-omega). Khi không có mômen lực đối với trục, $I\omega$ không đổi: một vận động viên trượt băng thu người từ $I_1$ về $I_2$ sẽ quay nhanh hơn $I_1/I_2$ lần.
 - Năng lượng. Với $L$ cố định, $K = L^2/(2I)$ (@eq:k-rot-l). Khi $I$ giảm, $K$ tăng, và cơ bắp cung cấp phần chênh lệch. Trong một va chạm làm một vật dính vào một vật đang quay, $L$ được bảo toàn còn $K$ thì không. Động lượng, mômen động lượng và năng lượng là ba định luật riêng biệt: mỗi định luật có thể đúng khi các định luật kia không đúng.
-- Bài thí nghiệm. Một người ngồi trên ghế xoay, hai tay cầm chai nước, đo $\omega_2/\omega_1 = I_{\text{out}}/I_{\text{in}}$ bằng con quay hồi chuyển của điện thoại. Hai lần đo cho mômen quán tính của cơ thể, và lần đo thứ ba kiểm tra dự đoán (@lab:swivel-chair).
+- Tuế sai. Một mômen lực vuông góc với $\mathbf{L}$ làm $\mathbf{L}$ quay và không làm thay đổi độ lớn của nó (@sec:precession). Một con quay hồi chuyển có tâm cách điểm treo một khoảng $d$ tuế sai với tốc độ $\Omega = Mgd/(I\omega)$, nếu $\Omega$ nhỏ hơn $\omega$ rất nhiều. Độ nghiêng của trục không làm thay đổi tốc độ này. Điểm treo vẫn chịu toàn bộ trọng lượng. Mômen lực của Mặt Trời và Mặt Trăng lên phần phình ở xích đạo làm trục Trái Đất quay trên một mặt nón trong khoảng 25 800 năm.
+- $\mathbf{L}$ và $\boldsymbol{\omega}$. Với một vật không đối xứng quanh trục quay, $\mathbf{L}$ không cùng phương với $\boldsymbol{\omega}$ (@sec:l-not-parallel-to-omega). Khi đó $\mathbf{L}$ quay cùng với vật, và các ổ trục phải tạo ra một mômen lực ở mỗi vòng quay. Một bánh xe được cân bằng khi $\mathbf{L}$ của nó nằm dọc theo trục.
+- Độ dài của ngày. Với phần rắn của Trái Đất, một ngày là $T = 2\pi I/L$, nên một thay đổi nhỏ cho $\Delta T/T = \Delta I/I - \Delta L/L$ (@sec:length-of-the-day). Gió lấy mômen động lượng từ phần rắn của Trái Đất và trả lại theo các mùa. Thuỷ triều chuyển mômen động lượng từ chuyển động tự quay của Trái Đất sang quỹ đạo của Mặt Trăng, nên ngày dài ra và Mặt Trăng lùi ra xa.
+- Các bài thí nghiệm. Một người ngồi trên ghế xoay, hai tay cầm chai nước, đo $\omega_2/\omega_1 = I_{\text{out}}/I_{\text{in}}$ bằng con quay hồi chuyển của điện thoại. Hai lần đo cho mômen quán tính của cơ thể, và lần đo thứ ba kiểm tra dự đoán (@lab:swivel-chair). Số liệu của IERS cho những thay đổi của độ dài của ngày, và sự trao đổi mômen động lượng với không khí và với Mặt Trăng giải thích chúng (@lab:length-of-day).
+- Những quan niệm sai. Một vật không cần quay mới có mômen động lượng, và mômen động lượng của nó phụ thuộc vào điểm được chọn. Con quay hồi chuyển không triệt tiêu trọng lực. Vận động viên trượt băng giữ nguyên mômen động lượng nhưng không giữ nguyên động năng. Sự quay của Trái Đất quá yếu để quyết định chiều xoáy trong bồn rửa (@sec:angular-momentum-misconceptions).
 
 | Đại lượng | Kí hiệu | Công thức | Đơn vị |
 | --- | --- | --- | --- |
@@ -25,3 +29,4 @@ reviewed_by: ""
 | mômen động lượng riêng | $\mathbf{L}_{\text{cm}}$ | $\sum_i \mathbf{r}_i'\times m_i\mathbf{v}_i'$ | $\mathrm{kg\,m^2/s}$ |
 | mômen động lượng đối với một trục cố định | $L_z$ | $I\omega$ | $\mathrm{kg\,m^2/s}$ |
 | động năng quay | $K$ | $\tfrac12 I\omega^2 = L^2/(2I)$ | $\mathrm{J}$ |
+| tốc độ tuế sai | $\Omega$ | $Mgd/(I\omega)$ | $\mathrm{rad/s}$ |

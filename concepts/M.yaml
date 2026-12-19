@@ -650,11 +650,13 @@
 - id: nutation
   term:
     en: nutation
+    vi: chương động
   home: M1/09-angular-momentum/04-precession
   prerequisites: [precession]
 - id: length-of-day
   term:
     en: length of the day
+    vi: độ dài ngày
   home: M1/09-angular-momentum/06-length-of-the-day
   prerequisites: [conservation-of-angular-momentum]
 - id: static-equilibrium

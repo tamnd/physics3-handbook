@@ -1,12 +1,12 @@
 ---
-title: "Thí nghiệm: ghế xoay và hai chai nước"
+title: "Thí nghiệm: ghế xoay, và độ dài ngày"
 source: content/M1-mechanics/09-angular-momentum/07-angular-momentum-lab.md
-source_hash: "3aa59995"
+source_hash: "c69e2381"
 translator: agent:m1ch09
 reviewed_by: ""
 ---
 
-Trong bài thí nghiệm của chương này, bạn ngồi trên một chiếc ghế xoay, hai tay cầm hai chai nước, rồi thu tay vào. Con quay hồi chuyển của điện thoại ghi lại tốc độ quay. Bạn kiểm tra định luật bảo toàn mômen động lượng: bạn tìm mômen quán tính của cơ thể mình từ hai loạt đo, rồi dự đoán kết quả của loạt đo thứ ba trước khi làm.
+Hai bài thí nghiệm kiểm tra định luật bảo toàn mômen động lượng. Bài thứ nhất làm ở nhà: bạn ngồi trên một chiếc ghế xoay, hai tay cầm hai chai nước, rồi thu tay vào. Con quay hồi chuyển của điện thoại ghi lại tốc độ quay. Bạn tìm mômen quán tính của cơ thể mình từ hai loạt đo, rồi dự đoán kết quả của loạt đo thứ ba trước khi làm. Bài thứ hai là bài phân tích số liệu: bạn đọc chuỗi số liệu về độ dài ngày. Bạn tìm lượng mômen động lượng mà không khí lấy từ Trái Đất trong một năm và tốc độ Trái Đất quay chậm lại.
 
 ::: lab lab:swivel-chair (Ghế xoay và hai chai nước) {kind=home kit=phone}
 *Mục tiêu.* Đo vận tốc góc của một người ngồi trên ghế xoay trước và sau khi người đó thu tay vào. Dùng hai loạt đo để tìm mômen quán tính của ghế và người. Dự đoán tỉ số các vận tốc góc của loạt đo thứ ba, rồi kiểm tra dự đoán.
@@ -78,4 +78,28 @@ Tỉ số $k = \omega_2/\omega_1$ của mỗi lần đo trong bộ số liệu m
 ::: safety
 Bắt đầu chậm, một vòng trong ba giây hoặc chậm hơn: khi thu tay, ghế sẽ quay nhanh hơn gấp đôi. Người phụ giúp khởi động và dừng ghế bằng tay, và luôn đứng cạnh ghế, sẵn sàng giữ lưng ghế. Dọn trống sàn quanh ghế. Đậy kín các chai và cầm chặt; đừng ném hay vung chai. Dừng ngay nếu bạn thấy chóng mặt hoặc buồn nôn, và đợi đến khi thấy khỏe hẳn rồi mới đứng dậy. Đừng dùng ghế có lưng cao dễ bị đổ.
 :::
+:::
+
+::: lab lab:length-of-day (Độ dài ngày) {kind=data data=iers-lod}
+*Mục tiêu.* Từ chuỗi số liệu về độ dài ngày, tìm mômen động lượng mà không khí lấy từ Trái Đất rắn trong một năm. Tìm độ dốc của chuỗi số liệu, và so sánh nó với sự quay chậm lại của Trái Đất do thủy triều.
+
+*Số liệu.* Chuỗi EOP 20 C04 của IERS [@iers-eop20c04] cho độ dài ngày trừ đi $\qty{86400}{s}$ cho từng ngày từ 1 tháng 1 năm 1962 đến 18 tháng 11 năm 2026, tổng cộng 23 698 ngày. Tệp `data/M1/iers-lod/extract/lod_5day.csv` cho cứ năm ngày một giá trị: ngày, năm viết dưới dạng số thập phân, phần dư tính bằng ms và độ bất định chuẩn của nó. Tệp `lod_monthly.csv` cho giá trị trung bình của từng tháng. Tập lệnh `fetch.py` tải về toàn bộ chuỗi số liệu theo ngày. Độ bất định của một giá trị theo ngày vào khoảng $\qty{1.4}{ms}$ trong thập niên 1960 và khoảng $\qty{0.04}{ms}$ từ năm 2015. Các giá trị theo ngày cũng chứa thủy triều của Mặt Trăng với chu kỳ 14 ngày và 28 ngày, có độ lớn vài phần mười mili giây. Giá trị trung bình theo tháng loại bỏ phần lớn các thủy triều này.
+
+*Phương pháp.*
+
+1. Vẽ đồ thị phần dư theo năm, như trong @fig:lod-record.
+2. Tính giá trị trung bình trên 12 tháng xung quanh mỗi tháng. Lấy giá trị trung bình của tháng trừ đi giá trị đó, rồi vẽ phần còn lại theo ngày trong năm, như trong @fig:lod-seasonal.
+3. Khớp các giá trị theo ngày từ năm 2000 đến năm 2025 bằng tổng của ba phần. Phần thứ nhất là một đa thức theo thời gian cho các thay đổi chậm. Phần thứ hai là một hàm cosin và một hàm sin chu kỳ một năm, và phần thứ ba là một hàm cosin và một hàm sin chu kỳ nửa năm. Đây là một phép khớp bình phương tối thiểu tuyến tính. Tìm biên độ của mỗi sóng và khoảng biến thiên của tổng của chúng.
+4. Dùng @eq:lod-atmosphere với $L_\mathrm{E} = \qty{5.86e33}{kg m^2/s}$ và $T = \qty{86400}{s}$ để đổi khoảng biến thiên này thành mômen động lượng.
+5. Khớp một đường thẳng với tất cả các ngày. Sau đó khớp các đường thẳng với các đoạn từ năm 1962 đến năm 1972, từ năm 1973 đến năm 2004 và từ năm 2005 đến năm 2026.
+
+*Phân tích.* Phép khớp cho một sóng chu kỳ một năm với biên độ $\qty{0.39}{ms}$ và một sóng chu kỳ nửa năm với biên độ $\qty{0.32}{ms}$. Tổng của chúng đạt đỉnh vào đầu tháng Tư và thấp nhất vào cuối tháng Bảy, với khoảng biến thiên $\qty{1.17}{ms}$. Không khí phải nhận
+$$ \Delta L_\mathrm{atm} = L_\mathrm{E}\,\frac{\Delta T}{T} = \qty{5.86e33}{kg m^2/s}\times\frac{\qty{1.17e-3}{s}}{\qty{86400}{s}} = \qty{7.9e25}{kg m^2/s} $$
+từ cuối tháng Bảy đến đầu tháng Tư, và trả lại lượng đó từ tháng Tư đến tháng Bảy. Các giá trị theo ngày phân tán quanh đường khớp $\qty{0.38}{ms}$ (một độ lệch chuẩn). Phần lớn sự phân tán này là thủy triều chu kỳ 14 ngày và 28 ngày.
+
+Đường thẳng qua tất cả các ngày giảm $\qty{4.2}{ms}$ mỗi thế kỷ. Các đường thẳng qua các đoạn có độ dốc $\qty{16.2}{ms}$, $\qty{-6.9}{ms}$ và $\qty{-4.7}{ms}$ mỗi thế kỷ.
+
+*So sánh.* Thủy triều làm ngày dài thêm khoảng $\qty{2.3}{ms}$ mỗi thế kỷ, và các lần nhật thực cho $\qty{1.8}{ms}$ mỗi thế kỷ [@stephenson2016]. Chuỗi số liệu 65 năm cho độ dốc có dấu ngược lại, và độ dốc của các đoạn cũng đổi dấu. Trong 65 năm, thủy triều chỉ làm ngày dài thêm khoảng $\qty{1.5}{ms}$. Chuỗi số liệu cho thấy những thay đổi cỡ $\qty{3}{ms}$ trong mười đến hai mươi năm, không đến từ không khí hay thủy triều. Chúng đến từ lõi lỏng của Trái Đất. Lõi và lớp phủ trao đổi mômen động lượng qua từ trường và qua hình dạng của mặt ranh giới giữa chúng, nên lớp phủ quay nhanh hơn hoặc chậm hơn trong vài thập kỷ. Các thay đổi này lên rồi xuống, nhưng trong 65 năm chúng không triệt tiêu nhau. Các lần nhật thực trải dài 2700 năm, và trong thời gian đó ngày dài thêm khoảng $\qty{50}{ms}$, lớn hơn nhiều so với các thay đổi theo thập kỷ. Vì vậy 60 năm là quá ngắn để đo sự quay chậm lại do thủy triều bằng độ dài ngày. Bạn cần một chuỗi số liệu dài bao nhiêu để tìm độ dốc do thủy triều với độ chính xác $\qty{0.5}{ms}$ mỗi thế kỷ, nếu các thay đổi theo thập kỷ có độ lớn $\qty{2}{ms}$?
+
+*Những điểm đáng ngờ.* Lõi lỏng không theo kịp các thay đổi nhanh của gió. Vì vậy trong một năm chỉ có lớp phủ và vỏ trao đổi mômen động lượng với không khí, và chúng có khoảng chín phần mười $I_\mathrm{E}$. Khi đó $\Delta L_\mathrm{atm}$ thực nhỏ hơn giá trị ở trên khoảng một phần mười. IERS không loại bỏ thủy triều của Trái Đất rắn khỏi chuỗi số liệu. Mặt Trời gây ra thủy triều với chu kỳ một năm và nửa năm, nên một phần của sóng theo năm không phải do không khí. Phép khớp tất cả các ngày cho mỗi ngày cùng một trọng số, nhưng các giá trị của thập niên 1960 kém chắc chắn hơn nhiều. Hãy khớp lại với trọng số, và xem độ dốc có thay đổi không.
 :::

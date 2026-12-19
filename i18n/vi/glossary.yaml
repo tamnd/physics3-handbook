@@ -530,6 +530,16 @@ entries:
     vi: con quay hồi chuyển
     home: M1
     source: university textbooks
+  - en: nutation
+    vi: chương động
+    home: M1
+    source: university textbooks
+    note: the nodding of the axis of a top or of the Earth on top of its precession
+  - en: length of the day
+    vi: độ dài ngày
+    home: M1
+    source: university textbooks
+    note: the time of one turn of the Earth relative to the Sun, in seconds of atomic time
   - en: static equilibrium
     vi: cân bằng tĩnh
     home: M1

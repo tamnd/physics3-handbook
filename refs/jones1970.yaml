@@ -1,0 +1,12 @@
+key: jones1970
+type: article
+authors: [David E. H. Jones]
+title: "The stability of the bicycle"
+journal: "Physics Today"
+volume: 23
+number: 4
+year: 1970
+pages: "34-40"
+doi: 10.1063/1.3022064
+open: false
+note: Jones built a bicycle with a second front wheel that turned the other way and cancelled the angular momentum of the first, and found that he could still ride it. Chapter 9 of M1 uses it in the solution of exr:bicycle-upright.
