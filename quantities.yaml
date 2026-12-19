@@ -655,3 +655,58 @@
   dim: M L T^-3 I^-1
   unit: V/m
   home: E1/04-potential
+- symbol: I
+  name: electric current
+  dim: I
+  unit: A
+  home: E1/08-sources-of-field
+- symbol: m
+  name: magnetic moment of a current loop
+  dim: L^2 I
+  unit: A m^2
+  home: E1/08-sources-of-field
+- symbol: n
+  name: number of turns on each metre of a solenoid
+  dim: L^-1
+  unit: 1/m
+  home: E1/08-sources-of-field
+- symbol: N
+  name: number of turns of a coil
+  dim: 1
+  unit: 1
+  home: E1/08-sources-of-field
+- symbol: J
+  name: current density
+  dim: L^-2 I
+  unit: A/m^2
+  home: E1/08-sources-of-field
+- symbol: K
+  name: current on each metre of width of a sheet
+  dim: L^-1 I
+  unit: A/m
+  home: E1/08-sources-of-field
+- symbol: L
+  name: length of a wire or a solenoid
+  dim: L
+  unit: m
+  home: E1/08-sources-of-field
+- symbol: \Gamma
+  name: circulation of a field round a closed curve
+  dim: M L T^-2 I^-1
+  unit: T m
+  home: E1/08-sources-of-field
+- symbol: \beta
+  name: angle seen from a point to an end of a wire
+  dim: 1
+  unit: rad
+  home: E1/08-sources-of-field
+- symbol: w
+  name: length of a side of an Amperian rectangle
+  dim: L
+  unit: m
+  home: E1/08-sources-of-field
+- symbol: c
+  name: rate of change of a field with position
+  dim: M L^-1 T^-2 I^-1
+  unit: T/m
+  home: E1/08-sources-of-field

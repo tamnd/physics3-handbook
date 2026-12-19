@@ -271,3 +271,51 @@
     en: [resistances]
   home: E1/06-current
   prerequisites: [electric-current, electric-potential]
+- id: biot-savart-law
+  term:
+    en: Biot-Savart law
+    vi: định luật Biot-Savart
+  home: E1/08-sources-of-field
+  prerequisites: [electric-current]
+- id: vacuum-permeability
+  term:
+    en: magnetic constant
+    vi: hằng số từ
+  home: E1/08-sources-of-field
+  prerequisites: [biot-savart-law]
+- id: amperes-law
+  term:
+    en: Ampère's law
+    vi: định luật Ampère
+  home: E1/08-sources-of-field
+  prerequisites: [biot-savart-law]
+- id: amperian-loop
+  term:
+    en: Amperian loop
+    vi: vòng Ampère
+  forms:
+    en: [Amperian loops]
+  home: E1/08-sources-of-field
+  prerequisites: [amperes-law]
+- id: solenoid
+  term:
+    en: solenoid
+    vi: ống dây
+  forms:
+    en: [solenoids]
+  home: E1/08-sources-of-field
+  prerequisites: [amperes-law]
+- id: toroid
+  term:
+    en: toroid
+    vi: cuộn dây hình xuyến
+  forms:
+    en: [toroids]
+  home: E1/08-sources-of-field
+  prerequisites: [amperes-law]
+- id: curl-of-field
+  term:
+    en: curl
+    vi: rôta
+  home: E1/08-sources-of-field
+  prerequisites: [amperes-law]

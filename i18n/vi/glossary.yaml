@@ -1019,6 +1019,50 @@ entries:
     vi: nguyên lí chồng chất
     home: E1
     source: GDPT 2018
+  - en: Biot-Savart law
+    vi: định luật Biot-Savart
+    home: E1
+    source: university textbooks
+  - en: magnetic constant
+    vi: hằng số từ
+    home: E1
+    source: university textbooks
+  - en: Ampère's law
+    vi: định luật Ampère
+    home: E1
+    source: university textbooks
+  - en: Amperian loop
+    vi: vòng Ampère
+    home: E1
+    source: university textbooks
+  - en: solenoid
+    vi: ống dây
+    home: E1
+    source: university textbooks
+  - en: toroid
+    vi: cuộn dây hình xuyến
+    home: E1
+    source: university textbooks
+  - en: curl
+    vi: rôta
+    home: E1
+    source: university textbooks
+  - en: circulation
+    vi: lưu số
+    home: E1
+    source: university textbooks
+  - en: magnetic monopole
+    vi: đơn cực từ
+    home: E1
+    source: university textbooks
+  - en: magnetic dipole
+    vi: lưỡng cực từ
+    home: E1
+    source: university textbooks
+  - en: current element
+    vi: phần tử dòng điện
+    home: E1
+    source: university textbooks
   # T1
   - en: temperature
     vi: nhiệt độ
