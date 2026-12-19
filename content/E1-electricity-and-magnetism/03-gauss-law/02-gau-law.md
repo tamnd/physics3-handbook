@@ -58,7 +58,7 @@ This does not say that the field of the outside charge is zero on the surface. I
 
 Many charges $q_1, q_2, \ldots$ make the field $\mathbf{E} = \mathbf{E}_1 + \mathbf{E}_2 + \cdots$, by superposition (Chapter 2). The flux is an integral of $\mathbf{E}\cdot\hat{\mathbf{n}}$, so it is the sum of the fluxes of the separate fields. Each charge inside adds $q_i/\varepsilon_0$, and each charge outside adds zero. A charge spread through a volume is a limit of many small point charges, so the same holds for it. We have derived the law of this chapter.
 
-::: law law:gau-gauss (Gauss's law) {evidence=xp:gau-williams}
+::: law law:gau-gauss (Gauss's law) {evidence=xp:gau-williams lean="none: an empirical law; the evidence is the test of Williams, Faller and Hill and the tests of the inverse square law"}
 The electric flux through any closed surface $S$ equals the charge enclosed by $S$ divided by $\varepsilon_0$:
 $$ \oint_S \mathbf{E}\cdot\hat{\mathbf{n}}\,\mathrm{d}A = \frac{q_\text{enc}}{\varepsilon_0} . $$ {#eq:gau-law}
 Here $\mathbf{E}$ is the total field at each point of $S$, from all charges, inside and outside, and $q_\text{enc}$ is the sum of the charges inside $S$, with their signs.

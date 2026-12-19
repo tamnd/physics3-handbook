@@ -1,7 +1,7 @@
 ---
 title: Định luật Gauss
 source: content/E1-electricity-and-magnetism/03-gauss-law/02-gau-law.md
-source_hash: "6c8302de"
+source_hash: "49b7834a"
 translator: agent:e1ch03
 reviewed_by: ""
 ---
@@ -62,7 +62,7 @@ Một điện tích điểm bên ngoài một mặt kín, nhìn theo một vết
 
 Nhiều điện tích $q_1, q_2, \ldots$ tạo ra điện trường $\mathbf{E} = \mathbf{E}_1 + \mathbf{E}_2 + \cdots$, theo nguyên lí chồng chất (Chương 2). Thông lượng là một tích phân của $\mathbf{E}\cdot\hat{\mathbf{n}}$, nên nó là tổng thông lượng của các điện trường riêng lẻ. Mỗi điện tích bên trong thêm $q_i/\varepsilon_0$, và mỗi điện tích bên ngoài thêm không. Một điện tích phân bố trong một thể tích là giới hạn của nhiều điện tích điểm nhỏ, nên điều này cũng đúng với nó. Chúng ta đã suy ra định luật của chương này.
 
-::: law law:gau-gauss (Định luật Gauss) {evidence=xp:gau-williams}
+::: law law:gau-gauss (Định luật Gauss) {evidence=xp:gau-williams lean="none: một định luật thực nghiệm; bằng chứng là phép thử của Williams, Faller và Hill và các phép thử định luật tỉ lệ nghịch với bình phương khoảng cách"}
 Thông lượng điện trường qua một mặt kín $S$ bất kì bằng điện tích được $S$ bao quanh chia cho $\varepsilon_0$:
 $$ \oint_S \mathbf{E}\cdot\hat{\mathbf{n}}\,\mathrm{d}A = \frac{q_\text{enc}}{\varepsilon_0} . $$ {#eq:gau-law}
 Ở đây $\mathbf{E}$ là điện trường tổng tại mỗi điểm của $S$, do tất cả các điện tích, bên trong và bên ngoài, tạo ra, và $q_\text{enc}$ là tổng các điện tích bên trong $S$, kể cả dấu của chúng.

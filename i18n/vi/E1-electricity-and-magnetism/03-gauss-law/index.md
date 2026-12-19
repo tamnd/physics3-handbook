@@ -1,7 +1,7 @@
 ---
 title: Định luật Gauss
 source: content/E1-electricity-and-magnetism/03-gauss-law/index.md
-source_hash: "74074975"
+source_hash: "934ddb6a"
 translator: agent:e1ch03
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Sau chương này, bạn có thể:
 - phát biểu định luật Gauss, suy ra nó từ định luật Coulomb bằng góc khối, và nói thí nghiệm nào kiểm tra nó và kiểm tra tốt đến mức nào;
 - chọn một mặt Gauss cho đối xứng cầu, đối xứng trụ và đối xứng phẳng, và tìm điện trường của một vỏ cầu, một quả cầu, một đường thẳng, một cáp đồng trục, một mặt phẳng và một bản phẳng dày;
 - ước lượng điện tích của Trái Đất từ điện trường thời tiết đẹp đo được;
-- giải thích vì sao điện trường bên trong một vật dẫn kín bằng không, và kiểm tra điều đó bằng một vỏ lon và một dải băng dính;
+- giải thích vì sao điện trường bên trong một vật dẫn kín bằng không, và kiểm tra điều đó bằng một hộp thiếc và một lá giấy nhôm;
 - suy ra dạng vi phân $\nabla\cdot\mathbf{E} = \rho/\varepsilon_0$ bằng định lí divergence, và tính một divergence.
 
 ## Bạn đã sẵn sàng chưa?

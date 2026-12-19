@@ -20,7 +20,7 @@ After this chapter you can:
 - state Gauss's law, derive it from Coulomb's law with the solid angle, and say which experiment tests it and how well;
 - choose a Gaussian surface for spherical, cylindrical and planar symmetry, and find the field of a shell, a ball, a line, a coaxial cable, a plane and a slab;
 - estimate the charge of the Earth from the measured fair-weather field;
-- explain why the field inside a closed conductor is zero, and test it with a can and a strip of tape;
+- explain why the field inside a closed conductor is zero, and test it with a tin and a foil leaf;
 - derive the differential form $\nabla\cdot\mathbf{E} = \rho/\varepsilon_0$ with the divergence theorem, and compute a divergence.
 
 ## Are you ready?

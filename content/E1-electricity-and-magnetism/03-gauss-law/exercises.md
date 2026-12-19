@@ -22,6 +22,26 @@ A closed cylinder of radius \qty{0.10}{m} stands in a uniform field of \qty{300}
 A point charge is at the centre of a sphere, and then you move it to a point halfway to the surface. Does the flux through the sphere change? Does the field on the sphere change? Can you still find the field on the sphere from Gauss's law with no other information?
 :::
 
+::: exercise exr:gau-metal-sphere {level=1 kind=computation}
+A metal ball of radius \qty{0.15}{m} carries the charge \qty{30}{nC}, and no other charges are near it. Where is the charge? Find the charge per area on the ball, the field immediately outside its surface and the field at its centre.
+:::
+
+::: exercise exr:gau-shell-cavity {level=1 kind=computation}
+A metal shell with no net charge has the inner radius \qty{0.10}{m} and the outer radius \qty{0.12}{m}. A charge $q = \qty{5.0}{nC}$ hangs in the hollow, off the centre $O$, @fig:gau-exr-cavity. (a) Find the charge on the inner surface and on the outer surface of the shell. (b) Find the field at the point $P$, at \qty{0.50}{m} from $O$. (c) Does the field at $P$ change when $q$ moves to another place in the hollow?
+:::
+
+::: figure fig:gau-exr-cavity {fig=e1-03-exr-cavity width=0.6}
+A charge off the centre of a hollow metal shell, and a point $P$ outside.
+:::
+
+::: exercise exr:gau-div-plane {level=1 kind=computation}
+In a region the field is $\mathbf{E} = \alpha x\,\hat{\mathbf{x}} + \beta y\,\hat{\mathbf{y}}$, with $\alpha = \qty{3.0e3}{N/(C m)}$ and $\beta = \qty{-1.0e3}{N/(C m)}$, @fig:gau-exr-div-field. Find the divergence of the field and the charge per volume. At the origin the field is zero. Is there charge there?
+:::
+
+::: figure fig:gau-exr-div-field {fig=e1-03-exr-div-field width=0.5}
+The field $\mathbf{E} = \alpha x\,\hat{\mathbf{x}} + \beta y\,\hat{\mathbf{y}}$ in the plane $z = 0$.
+:::
+
 ::: exercise exr:gau-edge-charge {level=2 kind=derivation}
 A point charge $q$ sits at the middle of one edge of a cube, @fig:gau-exr-edge-charge. Find the flux through the whole surface of the cube. What is the flux through each of the two faces that contain the edge? Use the method of @ex:gau-cube-charge.
 :::
@@ -66,6 +86,18 @@ A field that grows along $x$, and a cube.
 Read the Table 5 values of the Carnegie curve, @fig:gau-carnegie: the lowest hourly mean is \qty{111.4}{V/m}, near 3 hours UT, and the highest is \qty{156.1}{V/m}, near 19 hours UT. Find the charge per area on the sea and the total charge of the Earth at each time, as in @est:gau-earth-charge. By how much does the charge of the Earth change during the day? The curve has its peak at the same universal time at every place on the oceans. What does that tell you about its cause?
 :::
 
+::: exercise exr:gau-div-rho-r {level=2 kind=derivation}
+In a ball of radius $R$ the field points away from the centre and has the size $E_r = E_R\,(r/R)^2$, for $r$ up to $R$. (a) Use @eq:gau-div-spherical to find the charge per volume $\rho(r)$. Compare with @exr:gau-rho-r. (b) Take $E_R = \qty{1.0e4}{N/C}$ and $R = \qty{0.10}{m}$. Find $\rho$ at the surface, and the total charge of the ball from Gauss's law on a sphere of radius $R$.
+:::
+
+::: exercise exr:gau-sphere-breakdown {level=2 kind=computation}
+A metal ball of radius $R = \qty{0.20}{m}$ with no net charge is put in a uniform field $E_0$, as in @ex:gau-sphere-in-field. (a) Air breaks down in a field of about \qty{3.0e6}{N/C}. Above which value of $E_0$ do sparks start at the ball? (b) Take $E_0 = \qty{5.0e5}{N/C}$. Find the largest charge per area on the ball, and the charge on its positive half.
+:::
+
+::: exercise exr:gau-pail-lab {level=2 kind=data}
+Use your result of @lab:gau-ice-pail and the prediction of @fig:gau-lab-pail (b). (a) Use the prediction for a small charged ball and for the rubbed straw. At which depth below the rim does the charge on the outside of the tin reach 99 percent of the charge inside? (b) Compare the depth at which the leaf stopped moving in your runs with these values. Why must the straw go deeper than the ball? (c) A reader finds that the leaf stops moving when the tip is only \qty{3}{cm} below the rim. Give one reason in the measurement that can explain this.
+:::
+
 ::: exercise exr:gau-mine-gravity {level=3 kind=derivation}
 (a) Use the uniform Earth of @eq:gau-gravity to find by how much $g$ falls at the bottom of a mine with a depth of \qty{3.9}{km}. (b) In real mines $g$ grows a little with depth. Write $g(r) = GM(r)/r^2$, where $M(r)$ is the mass inside $r$, and show that $\mathrm{d}g/\mathrm{d}r = 4\pi G(\rho - \tfrac{2}{3}\bar\rho)$, where $\rho$ is the density at $r$ and $\bar\rho$ is the mean density inside $r$. (c) The rock near the surface has $\rho = \qty{2700}{kg/m^3}$, and the mean density of the Earth is \qty{5510}{kg/m^3}. Does $g$ grow or fall as you go down? By how much does it change in \qty{3.9}{km}? Compare with @fig:gau-earth-g.
 :::
@@ -76,6 +108,10 @@ A point charge $q$ is on the axis of a disc of radius $a$, at the distance $d$ f
 
 ::: figure fig:gau-exr-disc-cone {fig=e1-03-exr-disc-cone width=0.6}
 A charge on the axis of a disc. The flux through the disc equals the flux through the cap of the sphere (dashed).
+:::
+
+::: exercise exr:gau-div-point-cart {level=3 kind=derivation}
+(a) Show in Cartesian coordinates that the field of a point charge at the origin, $\mathbf{E} = kq\,(x, y, z)/r^3$ with $r = \sqrt{x^2 + y^2 + z^2}$, has zero divergence at every point except the origin. (b) The flux of this field through a sphere round the origin is $q/\varepsilon_0$, not zero. Why does the divergence theorem not give zero? (c) Find the flux through a closed surface that does not enclose the origin.
 :::
 
 ## Talk about it

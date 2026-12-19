@@ -1,0 +1,11 @@
+key: chapman2015
+type: article
+authors: [S. J. Chapman, D. P. Hewett, L. N. Trefethen]
+title: "Mathematics of the Faraday Cage"
+journal: SIAM Review
+volume: 57
+year: 2015
+pages: "398-417"
+doi: 10.1137/140984452
+open: false
+note: The field inside a cage of n wires in the plane falls only in proportion to 1/n, with a logarithm of the wire radius, and not exponentially.

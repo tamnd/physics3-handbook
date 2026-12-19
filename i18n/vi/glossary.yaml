@@ -903,6 +903,16 @@ entries:
     vi: mặt Gauss
     home: E1
     source: university textbooks
+  - en: Faraday cage
+    vi: lồng Faraday
+    home: E1
+    source: university textbooks
+  - en: divergence
+    vi: divergence
+    home: E1
+    source: university textbooks
+    note: The divergence of a vector field. Some textbooks write độ phân kỳ or only div; the English word is kept, as in the E1 front matter.
+    kept: true
   - en: electric potential
     vi: điện thế
     home: E1

@@ -11,6 +11,12 @@ title: Summary
 - Gravity obeys the same law, with $-4\pi G$ in place of $1/\varepsilon_0$. A dense core makes $g$ grow with depth in the mantle.
 - The fair-weather field of about \qty{130}{V/m} shows that the Earth carries about \qty{6e5}{C} of negative charge, about \qty{1.2}{nC/m^2} on the ground. The Carnegie curve shows that this charge changes during the day, at the same universal time everywhere.
 - Without spherical, cylindrical or planar symmetry, the law is still true but does not give $E$. Then add Coulomb fields.
+- In a conductor in equilibrium the field is zero, so by Gauss's law its charge sits on its surface. Immediately outside, the field is normal to the surface and has the size $\sigma/\varepsilon_0$. The charge crowds where the surface curves most.
+- An empty hole in a conductor has no field. A charge $q$ in a hole puts $-q$ on the wall of the hole and, on a neutral conductor, $+q$ on its outer surface, wherever $q$ is in the hole. A closed metal box is a Faraday cage; a cage of wires lets some field in through its gaps.
+- Faraday's ice pail measures the charge of a body inside it without touching it. In a pail three times as high as its radius, the charge on the outside is 98 percent of the charge inside when the charge is one radius below the rim.
+- The divergence of a field is its flux out of a small closed surface per volume. In Cartesian coordinates $\nabla\cdot\mathbf{E} = \partial E_x/\partial x + \partial E_y/\partial y + \partial E_z/\partial z$, and for a radial field $(1/r^2)\,\mathrm{d}(r^2 E_r)/\mathrm{d}r$.
+- The divergence theorem: the flux out of a closed surface is the integral of the divergence over the volume inside. With it, Gauss's law becomes $\nabla\cdot\mathbf{E} = \rho/\varepsilon_0$ at each point. Field lines start and end only where there is charge.
+- The field of a point charge has zero divergence everywhere except at the charge. It is the limit of a small uniform ball whose radius goes to zero.
 
 ## Symbols
 
@@ -21,3 +27,4 @@ title: Summary
 | $\mathrm{d}A$ | a small patch of a surface, or its area | @sec:gau-flux |
 | $\Omega$ | the solid angle | @sec:gau-law |
 | $q_\text{enc}$ | the charge enclosed by a closed surface | @sec:gau-law |
+| $\nabla\cdot\mathbf{E}$ | the divergence of the electric field | @sec:gau-divergence |
