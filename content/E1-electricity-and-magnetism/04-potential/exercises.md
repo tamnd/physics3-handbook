@@ -61,3 +61,59 @@ In a region of space the potential is $V = a x^2 - b x y + c z$, with $a = \qty{
 ::: exercise exr:pot-plates-proton {level=2 kind=computation}
 Two large parallel plates are $d = \qty{2.0}{cm}$ apart, and the potential difference between them is $\Delta V = \qty{500}{V}$. A proton leaves the positive plate from rest. (a) Find the field between the plates. (b) Find the speed of the proton when it reaches the negative plate. (c) At what distance from the positive plate is its kinetic energy $\qty{200}{eV}$?
 :::
+
+## Continuous charges
+
+::: exercise exr:pot-ring-electron {level=1 kind=computation}
+An electron starts from rest on the axis of the ring of @ex:pot-ring, $\qty{10}{cm}$ from its centre. (a) Through what potential difference does it fall on its way to the centre? (b) How fast does it pass the centre? (c) Where does it stop again, and what does it do next?
+:::
+
+::: exercise exr:pot-disc-limits {level=2 kind=derivation}
+Start from the potential on the axis of a disc, @eq:pot-disc. (a) Take $E_z = -\mathrm{d}V/\mathrm{d}z$ and show that it gives @eq:efl-disc of Chapter 2. (b) Show that $E_z$ tends to $\sigma/2\varepsilon_0$ as $z \to 0$ and to $kQ/z^2$ as $z \to \infty$. (c) Expand $V$ in powers of $R/z$ up to the second term, and show that $V \approx (kQ/z)\,(1 - R^2/4z^2)$. Use it to explain the 0.3 % of @ex:pot-disc.
+:::
+
+::: exercise exr:pot-rod-axis {level=2 kind=computation}
+The rod of @ex:efl-rod has the length $L = \qty{20}{cm}$ and the charge $\lambda = \qty{5.0e-8}{C/m}$ per length. (a) Use @eq:pot-continuous to find the potential on the line of the rod, at the distance $d$ beyond one end. (b) Check your result against @eq:pot-rod. (c) Find $V$ and the field at $d = \qty{5.0}{cm}$. (d) Show that $V \approx kQ/d$ when $d \gg L$.
+:::
+
+::: exercise exr:pot-rod-ellipse {level=3 kind=derivation}
+Put a rod of length $L$ with the charge $\lambda$ per length on the $x$ axis from $-L/2$ to $L/2$, and take a point P at $(x, y)$. Let $r_1$ and $r_2$ be the distances from P to the ends at $-L/2$ and $L/2$. (a) Use $\int \mathrm{d}u/\sqrt{u^2 + y^2} = \ln\left(u + \sqrt{u^2 + y^2}\right)$ to show that
+$$ V = k\lambda\ln\frac{L/2 - x + r_2}{-L/2 - x + r_1} . $$
+(b) Use $r_1^2 - r_2^2 = 2xL$ to show that this equals @eq:pot-rod. (c) Explain why the equipotentials are ellipses with their foci at the ends of the rod. (d) Show that $V \approx k\lambda L/r$ far from the rod.
+:::
+
+::: exercise exr:pot-geiger {level=2 kind=context}
+A Geiger counter is a metal tube of radius $b = \qty{1.0}{cm}$ filled with gas, with a thin wire of radius $a = \qty{25}{\mu m}$ along its axis. The wire is held $\qty{1000}{V}$ above the tube. (a) Use @eq:pot-line to find the charge per length on the wire. (b) Find the field at the surface of the wire and at the inner surface of the tube. (c) An electron set free in the gas gains enough energy to free more electrons only where the field is strong. Take $\qty{3e6}{V/m}$ as the threshold, and find how far from the axis this region reaches. (d) Why does the counter use a thin wire and not a thick rod?
+:::
+
+## The energy of charges and fields
+
+::: exercise exr:pot-three-in-line {level=1 kind=computation}
+The charges $\qty{+3.0}{nC}$, $\qty{-2.0}{nC}$ and $\qty{+1.0}{nC}$ sit on the $x$ axis at $x = 0$, $\qty{5.0}{cm}$ and $\qty{10}{cm}$. (a) Find the energy of the set with @eq:pot-system-energy. (b) Check it with @eq:pot-half-sum. (c) How much work must you do to take the middle charge away to far away, with the other two held fixed?
+:::
+
+::: exercise exr:pot-ion-chain {level=3 kind=derivation}
+A long row of ions has the charges $+e$ and $-e$ in turn, at the distance $a$ from each neighbour. (a) Show that the potential at one ion due to all the others is $V = \mp(2ke/a)\left(1 - \tfrac12 + \tfrac13 - \tfrac14 + \dots\right)$, with the minus sign at a positive ion. (b) The sum in the bracket is $\ln 2$. Use @eq:pot-half-sum to find the energy per pair of ions. (c) Take $a = \qty{0.282}{nm}$, the distance in a crystal of salt, and give the result in electronvolts. (d) For the cubic crystal of salt the same sum gives $1.748$ in place of $2\ln 2$. Is the crystal bound more or less tightly than the row?
+:::
+
+::: exercise exr:pot-ball-inside-energy {level=2 kind=derivation}
+Take a uniformly charged ball of radius $R$ and charge $Q$. (a) Integrate the energy density $u_E$ of @eq:pot-energy-density over the inside of the ball, and show that this part is $kQ^2/(10R)$. (b) Integrate $u_E$ over the outside, and show that this part is $kQ^2/(2R)$, the energy of a shell. (c) Check that the sum is @eq:pot-ball-energy. (d) Give the two parts for the ball of @ex:pot-ball.
+:::
+
+::: exercise exr:pot-proton-energy {level=2 kind=computation}
+CODATA gives the radius of the charge of the proton as $\qty{0.84075}{fm}$ [@mohr2025]. (a) Treat the proton as a uniform ball of charge $e$ with this radius, and find its electric energy in MeV with @eq:pot-ball-energy. (b) What part of the rest energy of the proton, $\qty{938.3}{MeV}$, is this? (c) The neutron has no charge, yet its rest energy is $\qty{1.29}{MeV}$ larger than that of the proton [@mohr2025]. What does this tell you about the other parts of the energy of the two particles?
+:::
+
+::: exercise exr:pot-dome-spark {level=1 kind=context}
+A Van de Graaff generator has a dome of radius $R = \qty{0.15}{m}$ charged to $V = \qty{300}{kV}$. (a) Find the charge on the dome. (b) Find the energy that it holds. (c) Find the field and the energy density $u_E$ in the air at the surface of the dome. (d) Compare them with the breakdown field and the largest energy density that air holds, from @est:pot-storm-energy. Can you charge this dome to $\qty{500}{kV}$?
+:::
+
+## Conductors and sharp points
+
+::: exercise exr:pot-blunt-sharp {level=1 kind=context}
+A metal rod has a round end of radius $\qty{2.0}{cm}$ and a pointed end, rounded to the radius $\qty{0.50}{mm}$. Treat each end as a sphere joined to the other by a wire, as in @eq:pot-two-spheres. (a) Find the ratio of the fields at the surfaces of the two ends. (b) The field at the round end is $\qty{1.0e5}{V/m}$. Find the field at the pointed end. Does the air break down there? (c) At what field at the round end does the pointed end reach the breakdown field?
+:::
+
+::: exercise exr:pot-charge-share {level=2 kind=computation}
+A metal sphere of radius $\qty{10}{cm}$ holds the charge $\qty{40}{nC}$. A thin wire joins it to a second sphere, of radius $\qty{5.0}{cm}$, far away and with no charge. (a) Find the charge on each sphere and their common potential after the charge has spread. (b) Find the energy of the charges before and after, with @eq:pot-shell-energy. (c) What part of the energy is lost, and where does it go?
+:::

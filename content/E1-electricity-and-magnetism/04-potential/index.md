@@ -10,7 +10,7 @@ Look at a battery. The small cell in a remote control says "1.5 V", and the box-
 
 The question of this chapter is: what does the "1.5 V" on a battery measure?
 
-The answer is an energy per charge. In @sec:pot-work we find that the electric force of charges at rest is a conservative force, like gravity, so it has a potential energy. In @sec:pot-potential we divide that energy by the charge and get the electric potential, measured in volts. Then the "1.5 V" has a plain meaning, and the electronvolt, the unit of energy of atoms and nuclei, follows from it. In @sec:pot-equipotentials we draw maps of the potential, like the map of @fig:pot-opening, and read the electric field from them as you read the slope of a hill from a contour map.
+The answer is an energy per charge. In @sec:pot-work we find that the electric force of charges at rest is a conservative force, like gravity, so it has a potential energy. In @sec:pot-potential we divide that energy by the charge and get the electric potential, measured in volts. Then the "1.5 V" has a plain meaning, and the electronvolt, the unit of energy of atoms and nuclei, follows from it. In @sec:pot-equipotentials we draw maps of the potential, like the map of @fig:pot-opening, and read the electric field from them as you read the slope of a hill from a contour map. In @sec:pot-continuous we add up the potentials of the pieces of a ring, a disc, a sphere and a line. In @sec:pot-energy we find the energy of a set of charges, of a charged sphere and of a uranium nucleus, and see that the energy can be counted in the field. In @sec:pot-conductors we see that a conductor at rest has one potential, and why the field is strongest at its sharp points.
 
 ## Goals
 

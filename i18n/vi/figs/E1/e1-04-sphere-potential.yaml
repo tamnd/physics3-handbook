@@ -1,0 +1,6 @@
+# The labels of figs/E1/e1-04-sphere-potential.py in Vietnamese.
+'shell': 'vỏ cầu'
+'ball': 'quả cầu'
+'(a)~the potential': '(a)~điện thế'
+'(b)~the field': '(b)~điện trường'
+'Two graphs against the distance r from the centre, from 0 to 20 centimetres, for a shell and for a ball of the same charge and radius 5 centimetres. The first is the potential: the shell is flat at 3.60 kilovolts inside, the ball is a hump of 5.39 kilovolts at the centre, and both join at the surface and fall as one over r outside. The second is the field: zero inside the shell with a jump at the surface, a straight rise inside the ball, and the same fall as one over r squared outside, from 71.9 kilovolts per metre at the surface.': 'Hai đồ thị theo khoảng cách r tới tâm, từ 0 đến 20 xentimét, cho một vỏ cầu và một quả cầu có cùng điện tích và cùng bán kính 5 xentimét. Đồ thị thứ nhất là điện thế: của vỏ cầu nằm ngang ở 3,60 kilôvôn bên trong, của quả cầu là một vòm cao 5,39 kilôvôn ở tâm, hai đường gặp nhau tại bề mặt và cùng giảm theo một chia r ở bên ngoài. Đồ thị thứ hai là điện trường: bằng không bên trong vỏ cầu và nhảy lên tại bề mặt, tăng theo đường thẳng bên trong quả cầu, và cùng giảm theo một chia r bình phương ở bên ngoài, từ 71,9 kilôvôn trên mét tại bề mặt.'
