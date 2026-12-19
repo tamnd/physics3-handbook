@@ -1236,6 +1236,39 @@ entries:
     home: E1
     source: GDPT 2018
     note: of a wave, the mean power per area (cường độ sóng)
+  - en: magnetization
+    vi: độ từ hoá
+    home: E1
+    source: university textbooks
+  - en: magnetic field strength
+    vi: cường độ từ trường
+    home: E1
+    source: university textbooks
+    note: the field H; the field B is từ trường, in some books cảm ứng từ
+  - en: magnetic susceptibility
+    vi: độ cảm từ
+    home: E1
+    source: university textbooks
+  - en: relative permeability
+    vi: độ từ thẩm tỉ đối
+    home: E1
+    source: university textbooks
+  - en: diamagnetism
+    vi: tính nghịch từ
+    home: E1
+    source: university textbooks
+  - en: paramagnetism
+    vi: tính thuận từ
+    home: E1
+    source: university textbooks
+  - en: bound current
+    vi: dòng điện liên kết
+    home: E1
+    source: university textbooks
+  - en: Bohr magneton
+    vi: magneton Bohr
+    home: E1
+    source: university textbooks
   # T1
   - en: temperature
     vi: nhiệt độ

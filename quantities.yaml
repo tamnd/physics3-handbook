@@ -811,6 +811,26 @@
   dim: M L^-1 T^-2
   unit: J/m^3
   home: E1/04-potential
+- symbol: m
+  name: magnetic dipole moment
+  dim: L^2 I
+  unit: A m^2
+  home: E1/09-magnetism-in-matter
+- symbol: M
+  name: magnetization
+  dim: L^-1 I
+  unit: A/m
+  home: E1/09-magnetism-in-matter
+- symbol: H
+  name: magnetic field strength
+  dim: L^-1 I
+  unit: A/m
+  home: E1/09-magnetism-in-matter
+- symbol: K
+  name: current per length of a surface current
+  dim: L^-1 I
+  unit: A/m
+  home: E1/09-magnetism-in-matter
 - symbol: I
   name: electric current
   dim: I
@@ -821,6 +841,26 @@
   dim: M L T^-1
   unit: kg m/s
   home: E1/07-magnetic-field
+- symbol: I
+  name: electric current
+  dim: I
+  unit: A
+  home: E1/09-magnetism-in-matter
+- symbol: \chi_m
+  name: magnetic susceptibility
+  dim: 1
+  unit: 1
+  home: E1/09-magnetism-in-matter
+- symbol: \mu_r
+  name: relative permeability
+  dim: 1
+  unit: 1
+  home: E1/09-magnetism-in-matter
+- symbol: n
+  name: number of atoms, molecules or electrons per volume
+  dim: L^-3
+  unit: m^-3
+  home: E1/09-magnetism-in-matter
 - symbol: N
   name: number of turns of a coil
   dim: 1
@@ -871,3 +911,43 @@
   dim: I T L^-2
   unit: C/m^2
   home: E1/05-capacitors
+- symbol: N
+  name: number of turns of a coil
+  dim: 1
+  unit: 1
+  home: E1/09-magnetism-in-matter
+- symbol: T
+  name: temperature
+  dim: Θ
+  unit: K
+  home: E1/09-magnetism-in-matter
+- symbol: C
+  name: Curie constant
+  dim: Θ
+  unit: K
+  home: E1/09-magnetism-in-matter
+- symbol: a
+  name: radius of a loop, an orbit or a disc
+  dim: L
+  unit: m
+  home: E1/09-magnetism-in-matter
+- symbol: \rho
+  name: mass density
+  dim: M L^-3
+  unit: kg/m^3
+  home: E1/09-magnetism-in-matter
+- symbol: V
+  name: volume of a body or a region of matter
+  dim: L^3
+  unit: m^3
+  home: E1/09-magnetism-in-matter
+- symbol: x
+  name: the ratio mB/(k_B T) of the magnetic energy of a moment to the thermal energy
+  dim: 1
+  unit: 1
+  home: E1/09-magnetism-in-matter
+- symbol: p
+  name: pressure of a gas
+  dim: M L^-1 T^-2
+  unit: Pa
+  home: E1/09-magnetism-in-matter

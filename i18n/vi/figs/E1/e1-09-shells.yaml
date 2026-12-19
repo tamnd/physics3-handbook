@@ -1,0 +1,6 @@
+# The labels of figs/E1/e1-09-shells.py in Vietnamese.
+'helium': 'heli'
+'sodium': 'natri'
+'iron': 'sắt'
+'$4 \text{ unpaired}$': '$4 \text{ không ghép cặp}$'
+'Three rows of boxes, one row for each atom, with an arrow for each electron. Helium has one box with one up and one down arrow, so its moment is zero. Sodium has one box with one up arrow, so its moment is about one Bohr magneton. Iron has five boxes: one with an up and a down arrow, and four with one up arrow each, so it has four unpaired electrons.': 'Ba hàng ô, mỗi hàng cho một nguyên tử, với một mũi tên cho mỗi electron. Heli có một ô với một mũi tên lên và một mũi tên xuống, nên mômen của nó bằng không. Natri có một ô với một mũi tên lên, nên mômen của nó khoảng một magneton Bohr. Sắt có năm ô: một ô có một mũi tên lên và một mũi tên xuống, và bốn ô mỗi ô có một mũi tên lên, nên nó có bốn electron không ghép cặp.'

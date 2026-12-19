@@ -547,3 +547,49 @@
     vi: cường độ sóng
   home: E1/13-em-waves/03-emw-energy
   prerequisites: [plane-wave, power]
+- id: magnetization
+  term:
+    en: magnetization
+    vi: độ từ hoá
+  home: E1/09-magnetism-in-matter/02-mmt-magnetization
+  prerequisites: [electric-current, magnetic-field]
+- id: bound-current
+  term:
+    en: bound current
+    vi: dòng điện liên kết
+  home: E1/09-magnetism-in-matter/02-mmt-magnetization
+  prerequisites: [magnetization]
+- id: magnetic-field-strength
+  term:
+    en: magnetic field strength
+    vi: cường độ từ trường
+  home: E1/09-magnetism-in-matter/02-mmt-magnetization
+  prerequisites: [magnetization]
+- id: magnetic-susceptibility
+  term:
+    en: magnetic susceptibility
+    vi: độ cảm từ
+  home: E1/09-magnetism-in-matter/02-mmt-magnetization
+  prerequisites: [magnetization, magnetic-field-strength]
+- id: relative-permeability
+  term:
+    en: relative permeability
+    vi: độ từ thẩm tỉ đối
+  home: E1/09-magnetism-in-matter/02-mmt-magnetization
+  prerequisites: [magnetic-susceptibility]
+- id: diamagnetism
+  term:
+    en: diamagnetism
+    vi: tính nghịch từ
+  forms:
+    en: [diamagnetic]
+  home: E1/09-magnetism-in-matter/03-mmt-dia-para
+  prerequisites: [magnetic-susceptibility]
+- id: paramagnetism
+  term:
+    en: paramagnetism
+    vi: tính thuận từ
+  forms:
+    en: [paramagnetic]
+  home: E1/09-magnetism-in-matter/03-mmt-dia-para
+  prerequisites: [magnetic-susceptibility]
