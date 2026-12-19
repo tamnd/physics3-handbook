@@ -1,7 +1,7 @@
 ---
 title: Định lý vỏ cầu
 source: content/M1-mechanics/11-gravitation/03-shell-theorem.md
-source_hash: "18451c3c"
+source_hash: "7a979109"
 translator: agent:m1ch11
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Xét một vỏ cầu mỏng bán kính $R$ và khối lượng $M$, với khố
 Một vỏ cầu mỏng bán kính $R$ được cắt thành các vành quanh đường thẳng nối tâm O của nó với điểm P. Vành ở góc $\theta$ có bán kính $R\sin\theta$ và bề rộng $R\,\mathrm{d}\theta$. Mỗi điểm của vành cách P một khoảng $s$, và đường thẳng nối P với điểm đó hợp với đường thẳng PO một góc $\alpha$.
 :::
 
-::: derivation der:shell-theorem (Trường của một vỏ cầu mỏng đồng nhất) {lean="none: physics3-lean does not state the shell theorem yet; it is asked for"}
+::: derivation der:shell-theorem (Trường của một vỏ cầu mỏng đồng nhất)
 *Giả thiết.* Vỏ cầu mỏng, khối lượng $M$ của nó phân bố đều trên mặt cầu bán kính $R$, và P không nằm trên vỏ, nên $r \ne R$. Mỗi mẩu nhỏ của vỏ hút như một chất điểm, theo @eq:gravitation.
 
 *Vành.* Vành ở góc $\theta$ so với đường thẳng OP có bán kính $R\sin\theta$ và bề rộng $R\,\mathrm{d}\theta$. Diện tích của nó là $2\pi R\sin\theta \cdot R\,\mathrm{d}\theta$, nên khối lượng của nó là
@@ -38,6 +38,10 @@ Vậy biểu thức trong ngoặc cho $2R + (r^2 - R^2)\cdot 2R/(r^2 - R^2) = 4R
 $$ g = \frac{GM}{4Rr^2}\cdot 4R = \frac{GM}{r^2} . $$
 
 *Bên trong, $r < R$.* Lúc này $s$ đi từ $R - r$ đến $R + r$. Các tích phân là $2r$ và $1/(R - r) - 1/(R + r) = 2r/(R^2 - r^2)$. Biểu thức trong ngoặc cho $2r + (r^2 - R^2)\cdot 2r/(R^2 - r^2) = 2r - 2r = 0$, nên $g = 0$.
+:::
+
+::: lean der:shell-theorem
+Lean kiểm tra @der:shell-theorem từ trường của các vành sau phép đổi biến: nó lấy $g = \frac{GM}{4Rr^2} \int_{|r-R|}^{r+R} \left(1 + \frac{r^2 - R^2}{s^2}\right) \mathrm{d}s$, với $R > 0$ và $r > 0$, và chứng minh rằng $g = GM/r^2$ khi $r > R$ và $g = 0$ khi $r < R$. Trường hợp $r = R$, một điểm nằm trên vỏ, bị bỏ ra ngoài, như trong phần suy luận.
 :::
 
 Kết quả này là **định lý vỏ cầu**:
