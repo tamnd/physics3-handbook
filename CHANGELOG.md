@@ -4,6 +4,10 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+### Added
+
+- `lean/book.json` from physics3-lean v0.0.5, with 43 ties of M1: the torque law and the conservation of angular momentum of a system of particles of chapter 9, the shell theorem of chapter 11, and the ties of v0.0.4. The tie of `orbit_dimensions` to `der:orbit-units`, which is no label of the text, is gone. `EDITION` pins physics3-lean v0.0.5 (commit d7a2901).
+
 ## [0.1.4] - 2026-12-20
 
 ### Added
