@@ -1,7 +1,7 @@
 ---
 title: Hệ quy chiếu quay
 source: content/M1-mechanics/13-accelerated-frames/04-rotating-frames.md
-source_hash: "8f952859"
+source_hash: "74915392"
 translator: agent:m1ch13
 reviewed_by: ""
 ---

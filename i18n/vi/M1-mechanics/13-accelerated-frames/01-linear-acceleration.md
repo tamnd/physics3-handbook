@@ -1,7 +1,7 @@
 ---
 title: Hệ quy chiếu chuyển động có gia tốc theo một đường thẳng
 source: content/M1-mechanics/13-accelerated-frames/01-linear-acceleration.md
-source_hash: "ca372060"
+source_hash: "c8346a92"
 translator: agent:m1ch13
 reviewed_by: ""
 ---

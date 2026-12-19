@@ -1,7 +1,7 @@
 ---
 title: Thủy triều
 source: content/M1-mechanics/13-accelerated-frames/03-tides.md
-source_hash: "1d81faa4"
+source_hash: "f403f3ba"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
