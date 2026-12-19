@@ -10,10 +10,11 @@ from phb.figlib import style
 G_MODEL = 9.81  # m/s^2, the value of g in the drawn (model) figures; the measured values are in FALL below
 
 # Usain Bolt, 100 m final of the 2009 World Championships, Berlin: the times at each 10 m mark, from the gun, in s.
-# Source: Helene and Yamashita 2010 (refs/helene2010.yaml), Table I, from the biomechanics report of the IAAF.
-# The reaction time to the gun was 0.146 s. The paper gives an uncertainty of 0.02 s for each time.
+# Source: Graubner and Nixdorf 2011 (refs/graubner2011.yaml), Table A, the biomechanics report of the IAAF
+# (data/M1/berlin-2009-100m). The reaction time to the gun was 0.146 s. The report gives an uncertainty of 0.01 s to
+# 0.02 s for each time; the chapter uses 0.02 s.
 BOLT_X = [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
-BOLT_T = [0.0, 1.89, 2.88, 3.78, 4.64, 5.47, 6.29, 7.10, 7.92, 8.75, 9.58]
+BOLT_T = [0.0, 1.88, 2.88, 3.78, 4.64, 5.47, 6.29, 7.10, 7.92, 8.74, 9.58]
 BOLT_REACTION = 0.146
 BOLT_SIGMA_T = 0.02
 

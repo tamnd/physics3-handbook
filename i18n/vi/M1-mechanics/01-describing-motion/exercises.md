@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/M1-mechanics/01-describing-motion/exercises.md
-source_hash: "29138ae4"
+source_hash: "1520c6f8"
 translator: agent:m1ch01
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ Một người lái xe đang chạy \qty{100}{km/h} thì đọc một tin nhắn
 :::
 
 ::: exercise exr:bolt-ends (Đầu và cuối một cuộc chạy) {level=1 kind=data}
-Dùng các thời điểm của Bolt trong trận chung kết năm 2009 (@fig:bolt-positions), tính từ tiếng súng. Đó là \qty{1.89}{s} tại \qty{10}{m}, \qty{2.88}{s} tại \qty{20}{m}, \qty{7.92}{s} tại \qty{80}{m} và \qty{9.58}{s} tại \qty{100}{m}. Thời gian phản ứng của anh là \qty{0.146}{s}. Tìm vận tốc trung bình của anh trên \qty{20}{m} đầu tiên của chuyển động và trên \qty{20}{m} cuối cùng. Vì sao hai giá trị khác nhau nhiều như vậy?
+Dùng các thời điểm của Bolt trong trận chung kết năm 2009 (@fig:bolt-positions), tính từ tiếng súng. Đó là \qty{1.88}{s} tại \qty{10}{m}, \qty{2.88}{s} tại \qty{20}{m}, \qty{7.92}{s} tại \qty{80}{m} và \qty{9.58}{s} tại \qty{100}{m}. Thời gian phản ứng của anh là \qty{0.146}{s}. Tìm vận tốc trung bình của anh trên \qty{20}{m} đầu tiên của chuyển động và trên \qty{20}{m} cuối cùng. Vì sao hai giá trị khác nhau nhiều như vậy?
 :::
 
 ::: exercise exr:balcony-throw (Ném từ ban công) {level=2 kind=context}

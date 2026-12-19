@@ -2,7 +2,7 @@
 
 From fig:bolt-velocity: a = (v2 - v1) / (t2 - t1) between the mid times of two neighbouring intervals. The
 uncertainty comes from the 0.02 s of each of the three times. The two velocities share the middle time, so their
-errors are not independent, and the uncertainty is propagated from the times. The first value is 3.19 +- 0.26 m/s^2;
+errors are not independent, and the uncertainty is propagated from the times. The first value is 3.10 +- 0.26 m/s^2;
 after 5 s the values scatter about zero with uncertainties near 0.9 m/s^2.
 """
 
@@ -33,10 +33,10 @@ for k in range(len(IV) - 1):
         tp[j] += 1e-6
         var += ((_acc(tp, k) - a) / 1e-6 * BOLT_SIGMA_T) ** 2
     ACC.append(((IV[k][0] + IV[k + 1][0]) / 2, a, math.sqrt(var)))
-assert abs(ACC[0][1] - 3.19) < 0.01 and abs(ACC[0][2] - 0.26) < 0.01
+assert abs(ACC[0][1] - 3.10) < 0.01 and abs(ACC[0][2] - 0.26) < 0.01
 
 ALT = ("Nine points of acceleration against time with error bars. The first point, at about 1.6 seconds, is near "
-       "3.2 metres per second squared. The next ones fall toward zero, and from about 5 seconds on they scatter "
+       "3.1 metres per second squared. The next ones fall toward zero, and from about 5 seconds on they scatter "
        "around zero with error bars larger than the values.")
 
 

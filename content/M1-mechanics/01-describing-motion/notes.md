@@ -26,7 +26,7 @@ Chapter 2 makes the position, the velocity and the acceleration into vectors, an
 - **Navigation without a map.** Aircraft, ships, submarines and spacecraft carry accelerometers and gyroscopes and integrate their records twice. The drift of such an integral is the reason that they correct their position from satellites or from stars.
 - **Safety in a car.** The accelerometer of an airbag sees the large negative acceleration of a crash and fires the bag within a few milliseconds.
 - **Measuring g.** An absolute gravimeter drops a mirror in a vacuum and times its fall with a laser. It measures $g$ to about one part in $10^{8}$ or better, which is enough to see the ground rise and fall with the tides and to find dense rock or empty caves under the ground.
-- **Sport.** Split times from video, as for the race of Bolt in this chapter [@helene2010], show where a runner gains and loses speed.
+- **Sport.** Split times from video and laser records, as for the race of Bolt in this chapter [@graubner2011], show where a runner gains and loses speed. Helene and Yamashita fit a model of the force and the power to the same race [@helene2010].
 
 ## Other books
 

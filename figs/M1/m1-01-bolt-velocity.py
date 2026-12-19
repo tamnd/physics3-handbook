@@ -10,11 +10,11 @@ from _m1_01 import Frame, bolt_intervals
 from phb.figlib import WIDE, figure, style
 
 IV = bolt_intervals()
-assert abs(IV[0][3] - 5.734) < 1e-3 and max(range(10), key=lambda i: IV[i][3]) == 6
+assert abs(IV[0][3] - 5.767) < 1e-3 and max(range(10), key=lambda i: IV[i][3]) == 6
 assert abs(IV[6][3] - 12.346) < 1e-3
 
 ALT = ("A step graph of velocity against time from 0 to 9.4 seconds. The first step is at about 5.7 metres per "
-       "second, the second at 10.1, and the steps rise to about 12.3 at 6 to 7 seconds and then drop a little. "
+       "second, the second at 10.0, and the steps rise to about 12.3 at 6 to 7 seconds and then drop a little. "
        "Each step has an error bar at its middle.")
 
 

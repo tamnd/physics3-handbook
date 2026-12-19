@@ -2,7 +2,7 @@
 title: Velocity
 ---
 
-Bolt took \qty{1.89}{s} for the first \qty{10}{m} of his race, and \qty{0.81}{s} for the \qty{10}{m} from \qty{60}{m} to \qty{70}{m}. In the second interval he moved faster. "How fast" compares a displacement with the time that it takes, and this section makes the comparison exact. It does it twice: first over an interval of time, and then at one instant.
+Bolt took \qty{1.88}{s} for the first \qty{10}{m} of his race, and \qty{0.81}{s} for the \qty{10}{m} from \qty{60}{m} to \qty{70}{m}. In the second interval he moved faster. "How fast" compares a displacement with the time that it takes, and this section makes the comparison exact. It does it twice: first over an interval of time, and then at one instant.
 
 ## Average velocity {#sec:average-velocity}
 
@@ -25,11 +25,11 @@ For the falling ball we use the distance fallen $d$, measured downward from the 
 ::: example ex:bolt-intervals (Bolt's velocity over 10 m)
 Find Bolt's average velocity over the first \qty{10}{m} and over the \qty{10}{m} from \qty{60}{m} to \qty{70}{m}. Use the times of @sec:position-and-time and their uncertainty of \qty{0.02}{s}.
 
-For the first \qty{10}{m}, the motion starts at the reaction time, \qty{0.146}{s} after the gun, and ends at \qty{1.89}{s}. So $\Delta t = \qty{1.89}{s} - \qty{0.146}{s} = \qty{1.744}{s}$ and $\bar v = \qty{10}{m} / \qty{1.744}{s} = \qty{5.73}{m/s}$.
+For the first \qty{10}{m}, the motion starts at the reaction time, \qty{0.146}{s} after the gun, and ends at \qty{1.88}{s}. So $\Delta t = \qty{1.88}{s} - \qty{0.146}{s} = \qty{1.734}{s}$ and $\bar v = \qty{10}{m} / \qty{1.734}{s} = \qty{5.77}{m/s}$.
 
 From \qty{60}{m} to \qty{70}{m}, $\Delta t = \qty{7.10}{s} - \qty{6.29}{s} = \qty{0.81}{s}$ and $\bar v = \qty{10}{m} / \qty{0.81}{s} = \qty{12.35}{m/s}$.
 
-Each time is uncertain by \qty{0.02}{s}. In the difference of two times the two errors add as independent errors, to $\sqrt{0.02^2 + 0.02^2}\ \mathrm{s} = \qty{0.028}{s}$. That is 3.5 percent of \qty{0.81}{s}, so $\bar v$ is uncertain by 3.5 percent too: $\bar v = 12.3 \pm 0.4\ \mathrm{m/s}$. The reaction time is known to the millisecond, so the first interval has only the error of one time: $\bar v = 5.73 \pm 0.07\ \mathrm{m/s}$.
+Each time is uncertain by \qty{0.02}{s}. In the difference of two times the two errors add as independent errors, to $\sqrt{0.02^2 + 0.02^2}\ \mathrm{s} = \qty{0.028}{s}$. That is 3.5 percent of \qty{0.81}{s}, so $\bar v$ is uncertain by 3.5 percent too: $\bar v = 12.3 \pm 0.4\ \mathrm{m/s}$. The reaction time is known to the millisecond, so the first interval has only the error of one time: $\bar v = 5.77 \pm 0.07\ \mathrm{m/s}$.
 :::
 
 @fig:bolt-velocity shows the average velocity over each \qty{10}{m} of the race. Over the whole race from the gun, Bolt's average velocity was $\qty{100}{m} / \qty{9.58}{s} = \qty{10.4}{m/s}$. No \qty{10}{m} interval had this velocity: the average hides a slow start and a fast middle. In the last \qty{40}{m} the values do not change within their error bars.

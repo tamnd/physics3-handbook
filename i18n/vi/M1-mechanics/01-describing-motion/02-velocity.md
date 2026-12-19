@@ -1,12 +1,12 @@
 ---
 title: Vận tốc
 source: content/M1-mechanics/01-describing-motion/02-velocity.md
-source_hash: "aa358ec9"
+source_hash: "a8fe0707"
 translator: agent:m1ch01
 reviewed_by: ""
 ---
 
-Bolt mất \qty{1.89}{s} cho \qty{10}{m} đầu tiên của cuộc đua, và \qty{0.81}{s} cho \qty{10}{m} từ mốc \qty{60}{m} đến mốc \qty{70}{m}. Trong khoảng thứ hai anh chạy nhanh hơn. "Nhanh đến mức nào" là phép so sánh một độ dịch chuyển với thời gian để thực hiện nó, và mục này làm cho phép so sánh đó chính xác. Mục này làm việc đó hai lần: trước hết trên một khoảng thời gian, sau đó tại một thời điểm.
+Bolt mất \qty{1.88}{s} cho \qty{10}{m} đầu tiên của cuộc đua, và \qty{0.81}{s} cho \qty{10}{m} từ mốc \qty{60}{m} đến mốc \qty{70}{m}. Trong khoảng thứ hai anh chạy nhanh hơn. "Nhanh đến mức nào" là phép so sánh một độ dịch chuyển với thời gian để thực hiện nó, và mục này làm cho phép so sánh đó chính xác. Mục này làm việc đó hai lần: trước hết trên một khoảng thời gian, sau đó tại một thời điểm.
 
 ## Vận tốc trung bình {#sec:average-velocity}
 
@@ -29,11 +29,11 @@ Với quả bóng rơi, ta dùng quãng đường rơi $d$, đo hướng xuống
 ::: example ex:bolt-intervals (Vận tốc của Bolt trên 10 m)
 Tìm vận tốc trung bình của Bolt trên \qty{10}{m} đầu tiên và trên \qty{10}{m} từ mốc \qty{60}{m} đến mốc \qty{70}{m}. Dùng các thời điểm ở @sec:position-and-time và độ bất định \qty{0.02}{s} của chúng.
 
-Với \qty{10}{m} đầu, chuyển động bắt đầu lúc Bolt phản ứng, \qty{0.146}{s} sau tiếng súng, và kết thúc lúc \qty{1.89}{s}. Vậy $\Delta t = \qty{1.89}{s} - \qty{0.146}{s} = \qty{1.744}{s}$ và $\bar v = \qty{10}{m} / \qty{1.744}{s} = \qty{5.73}{m/s}$.
+Với \qty{10}{m} đầu, chuyển động bắt đầu lúc Bolt phản ứng, \qty{0.146}{s} sau tiếng súng, và kết thúc lúc \qty{1.88}{s}. Vậy $\Delta t = \qty{1.88}{s} - \qty{0.146}{s} = \qty{1.734}{s}$ và $\bar v = \qty{10}{m} / \qty{1.734}{s} = \qty{5.77}{m/s}$.
 
 Từ \qty{60}{m} đến \qty{70}{m}, $\Delta t = \qty{7.10}{s} - \qty{6.29}{s} = \qty{0.81}{s}$ và $\bar v = \qty{10}{m} / \qty{0.81}{s} = \qty{12.35}{m/s}$.
 
-Mỗi thời điểm có độ bất định \qty{0.02}{s}. Trong hiệu của hai thời điểm, hai sai số độc lập cộng lại thành $\sqrt{0{,}02^2 + 0{,}02^2}\ \mathrm{s} = \qty{0.028}{s}$. Đó là 3,5 phần trăm của \qty{0.81}{s}, nên $\bar v$ cũng có độ bất định 3,5 phần trăm: $\bar v = 12{,}3 \pm 0{,}4\ \mathrm{m/s}$. Thời gian phản ứng được đo chính xác đến mili giây, nên khoảng đầu tiên chỉ chịu sai số của một thời điểm: $\bar v = 5{,}73 \pm 0{,}07\ \mathrm{m/s}$.
+Mỗi thời điểm có độ bất định \qty{0.02}{s}. Trong hiệu của hai thời điểm, hai sai số độc lập cộng lại thành $\sqrt{0{,}02^2 + 0{,}02^2}\ \mathrm{s} = \qty{0.028}{s}$. Đó là 3,5 phần trăm của \qty{0.81}{s}, nên $\bar v$ cũng có độ bất định 3,5 phần trăm: $\bar v = 12{,}3 \pm 0{,}4\ \mathrm{m/s}$. Thời gian phản ứng được đo chính xác đến mili giây, nên khoảng đầu tiên chỉ chịu sai số của một thời điểm: $\bar v = 5{,}77 \pm 0{,}07\ \mathrm{m/s}$.
 :::
 
 @fig:bolt-velocity cho vận tốc trung bình trên mỗi đoạn \qty{10}{m} của cuộc đua. Trên cả cuộc đua tính từ tiếng súng, vận tốc trung bình của Bolt là $\qty{100}{m} / \qty{9.58}{s} = \qty{10.4}{m/s}$. Không đoạn \qty{10}{m} nào có vận tốc này: giá trị trung bình che đi một lúc xuất phát chậm và một quãng giữa nhanh. Trong \qty{40}{m} cuối, các giá trị không thay đổi khi kể đến vạch sai số của chúng.
