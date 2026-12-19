@@ -859,6 +859,26 @@ entries:
     vi: điện thế
     home: E1
     source: GDPT 2018
+  - en: electric potential energy
+    vi: thế năng điện
+    home: E1
+    source: GDPT 2018
+  - en: volt
+    vi: vôn
+    home: E1
+    source: GDPT 2018
+  - en: electronvolt
+    vi: electronvôn
+    home: E1
+    source: university textbooks
+  - en: equipotential
+    vi: mặt đẳng thế
+    home: E1
+    source: university textbooks
+  - en: potential gradient
+    vi: gradient điện thế
+    home: E1
+    source: university textbooks
   - en: capacitance
     vi: điện dung
     home: E1

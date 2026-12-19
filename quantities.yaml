@@ -575,3 +575,18 @@
   dim: L
   unit: m
   home: E1/03-gauss-law
+- symbol: V
+  name: electric potential
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: E1/04-potential
+- symbol: U
+  name: electric potential energy
+  dim: M L^2 T^-2
+  unit: J
+  home: E1/04-potential
+- symbol: E_\mathrm{b}
+  name: breakdown field of air
+  dim: M L T^-3 I^-1
+  unit: V/m
+  home: E1/04-potential

@@ -1,0 +1,6 @@
+# The labels of figs/E1/e1-04-electron-gun.py in Vietnamese.
+'cathode': 'catốt'
+'anode': 'anốt'
+'(a)~the gun': '(a)~súng electron'
+'(b)~the energies': '(b)~các năng lượng'
+'Two panels. The first shows a hot cathode on the left at 0 volts and a plate anode with a hole on the right at 100 volts, joined below by a battery. Electrons drawn as dots leave the cathode and move to the right, farther apart as they speed up. The second panel is a graph across the gap: the kinetic energy rises along a straight line from 0 to 100 electronvolts, the potential energy falls from 0 to minus 100, and the sum is zero all the way.': 'Hai hình. Hình thứ nhất có một catốt nóng bên trái ở 0 vôn và một anốt dạng tấm có lỗ bên phải ở 100 vôn, nối với nhau phía dưới qua một pin. Các electron, vẽ thành chấm, rời catốt và đi sang phải, cách nhau xa dần khi chúng nhanh lên. Hình thứ hai là đồ thị dọc theo khe: động năng tăng theo một đường thẳng từ 0 đến 100 electronvôn, thế năng giảm từ 0 xuống trừ 100, và tổng của chúng luôn bằng không.'
