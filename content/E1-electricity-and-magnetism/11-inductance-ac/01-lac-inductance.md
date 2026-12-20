@@ -23,7 +23,7 @@ The unit honours Joseph Henry, who saw the effect in 1832 [@henry1832]. Coils in
 ## The voltage of a coil
 
 ::: derivation der:lac-self-emf (The emf of a changing current)
-Faraday's law (Chapter 10) gives the emf round the coil, $\mathcal{E} = -\mathrm{d}\Phi_B/\mathrm{d}t$. With $\Phi_B = LI$ from @eq:lac-inductance and a constant $L$,
+Faraday's law, @eq:far-faraday, gives the emf round the coil, $\mathcal{E} = -\mathrm{d}\Phi_B/\mathrm{d}t$. With $\Phi_B = LI$ from @eq:lac-inductance and a constant $L$,
 $$ \mathcal{E} = -L\frac{\mathrm{d}I}{\mathrm{d}t} . $$ {#eq:lac-self-emf}
 The emf acts along the wire, in the direction of $I$. The minus sign is Lenz's law: when the current grows, the emf pushes against it, and when the current falls, the emf pushes the charges on.
 :::
@@ -131,7 +131,7 @@ When $I_1$ grows at $\qty{100}{A/s}$, @eq:lac-mutual-emf gives an emf of size $M
 A long solenoid 1 of $N_1$ turns on the length $\ell$, cut along its axis, and a short coil 2 of $N_2$ turns and radius $r_2$ at its middle. Inside the long coil the field $\mathbf{B}_1$ is uniform, so the flux through each turn of coil 2 is $B_1\pi r_2^2$.
 :::
 
-Chapter 10 showed that an ideal transformer, two coils on one closed ring of iron that share all their flux, has the voltage ratio $V_2/V_1 = N_2/N_1$. In the words of this section, its two coils have the largest mutual inductance that two coils can have, as @sec:lac-energy shows. @sec:lac-power adds the losses of a real transformer.
+@sec:far-transformer showed that an ideal transformer, two coils on one closed ring of iron that share all their flux, has the voltage ratio $V_2/V_1 = N_2/N_1$ of @eq:far-transformer. In the words of this section, its two coils have the largest mutual inductance that two coils can have, as @sec:lac-energy shows. @sec:lac-power adds the losses of a real transformer.
 
 ::: check chk:lac-inductance
 1. The current in a coil of $\qty{25}{mH}$ grows at $\qty{40}{A/s}$. Find the voltage across the coil. Is the end where the current goes in at the higher or at the lower potential?

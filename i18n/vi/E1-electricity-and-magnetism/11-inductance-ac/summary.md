@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/E1-electricity-and-magnetism/11-inductance-ac/summary.md
-source_hash: "e33897ba"
+source_hash: "8ec6708e"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 - Từ thông của một cuộn dây qua chính các vòng của nó tỉ lệ với dòng điện của nó: $\Phi_B = LI$. Độ tự cảm $L$ phụ thuộc vào hình dạng của cuộn dây. Đơn vị của nó là henry, $\qty{1}{H} = \qty{1}{V s/A}$.
 - Một dòng điện biến thiên cho suất điện động $\mathcal{E} = -L\,\mathrm{d}I/\mathrm{d}t$, và điện áp $L\,\mathrm{d}I/\mathrm{d}t$ giữa hai đầu một cuộn dây lí tưởng. Một dòng điện không đổi không cho điện áp, và dòng điện của một cuộn dây không thể nhảy vọt.
 - Một ống dây dài có $L = \mu_0N^2A/\ell$. Một cuộn dây ngắn có độ tự cảm nhỏ hơn, theo hệ số Nagaoka. Một cuộn dây hình xuyến có $L = (\mu_0N^2h/2\pi)\ln(b/a)$.
-- Hai cuộn dây có hệ số hỗ cảm $M_{21} = \Phi_{21}/I_1$, và một dòng điện biến thiên trong cuộn này sinh ra suất điện động $-M\,\mathrm{d}I_1/\mathrm{d}t$ trong cuộn kia. $M_{12} = M_{21}$, và $M^2 \le L_1L_2$. Hai cuộn dây có chung toàn bộ từ thông, như trong máy biến áp lí tưởng của Chương 10, đạt tới giới hạn này.
+- Hai cuộn dây có hệ số hỗ cảm $M_{21} = \Phi_{21}/I_1$, và một dòng điện biến thiên trong cuộn này sinh ra suất điện động $-M\,\mathrm{d}I_1/\mathrm{d}t$ trong cuộn kia. $M_{12} = M_{21}$, và $M^2 \le L_1L_2$. Hai cuộn dây có chung toàn bộ từ thông, như trong máy biến áp lí tưởng của @sec:far-transformer, đạt tới giới hạn này.
 - Một mạch RL có hằng số thời gian $\tau = L/R$. Sau khi nối pin, dòng điện tăng theo $(\mathcal{E}/R)(1 - e^{-t/\tau})$. Khi không có pin, nó tắt dần theo $I_0e^{-t/\tau}$.
 - Khi dòng điện của một cuộn dây bị ngắt, cuộn dây duy trì nó, và điện áp có thể lên tới hàng nghìn vôn: tia lửa điện ở khoá. Một điốt mắc song song với cuộn dây cho dòng điện một đường đi và ngăn tia lửa điện.
 - Một cuộn dây có dòng điện $I$ tích trữ năng lượng $\tfrac12 LI^2$. Năng lượng nằm trong từ trường, với mật độ năng lượng $u_B = B^2/(2\mu_0)$. Một từ trường $\qty{1}{T}$ tích trữ khoảng $\qty{4e5}{J/m^3}$, gấp mười nghìn lần mật độ năng lượng của điện trường lớn nhất trong không khí.

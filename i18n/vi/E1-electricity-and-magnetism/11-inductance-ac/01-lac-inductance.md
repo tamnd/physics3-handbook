@@ -1,7 +1,7 @@
 ---
 title: Độ tự cảm
 source: content/E1-electricity-and-magnetism/11-inductance-ac/01-lac-inductance.md
-source_hash: "800f6d12"
+source_hash: "abce0209"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ Nó phụ thuộc vào hình dạng và kích thước của cuộn dây, không
 ## Điện áp của một cuộn dây
 
 ::: derivation der:lac-self-emf (Suất điện động của một dòng điện biến thiên)
-Định luật Faraday (Chương 10) cho suất điện động trong cuộn dây, $\mathcal{E} = -\mathrm{d}\Phi_B/\mathrm{d}t$. Với $\Phi_B = LI$ từ @eq:lac-inductance và $L$ không đổi,
+Định luật Faraday, @eq:far-faraday, cho suất điện động trong cuộn dây, $\mathcal{E} = -\mathrm{d}\Phi_B/\mathrm{d}t$. Với $\Phi_B = LI$ từ @eq:lac-inductance và $L$ không đổi,
 $$ \mathcal{E} = -L\frac{\mathrm{d}I}{\mathrm{d}t} . $$ {#eq:lac-self-emf}
 Suất điện động tác dụng dọc theo dây dẫn, theo chiều của $I$. Dấu trừ là định luật Lenz: khi dòng điện tăng, suất điện động chống lại nó, và khi dòng điện giảm, suất điện động đẩy các điện tích đi tiếp.
 :::
@@ -135,7 +135,7 @@ Khi $I_1$ tăng với tốc độ $\qty{100}{A/s}$, @eq:lac-mutual-emf cho một
 Một ống dây dài 1 gồm $N_1$ vòng trên chiều dài $\ell$, cắt dọc theo trục, và một cuộn ngắn 2 gồm $N_2$ vòng, bán kính $r_2$, ở giữa nó. Bên trong cuộn dài, từ trường $\mathbf{B}_1$ là đều, nên từ thông qua mỗi vòng của cuộn 2 là $B_1\pi r_2^2$.
 :::
 
-Chương 10 đã chỉ ra rằng một máy biến áp lí tưởng, gồm hai cuộn dây trên cùng một vòng sắt kín có chung toàn bộ từ thông, có tỉ số điện áp $V_2/V_1 = N_2/N_1$. Theo ngôn ngữ của mục này, hai cuộn dây của nó có hệ số hỗ cảm lớn nhất mà hai cuộn dây có thể có, như @sec:lac-energy cho thấy. @sec:lac-power thêm vào các hao phí của một máy biến áp thật.
+@sec:far-transformer đã chỉ ra rằng một máy biến áp lí tưởng, gồm hai cuộn dây trên cùng một vòng sắt kín có chung toàn bộ từ thông, có tỉ số điện áp $V_2/V_1 = N_2/N_1$ của @eq:far-transformer. Theo ngôn ngữ của mục này, hai cuộn dây của nó có hệ số hỗ cảm lớn nhất mà hai cuộn dây có thể có, như @sec:lac-energy cho thấy. @sec:lac-power thêm vào các hao phí của một máy biến áp thật.
 
 ::: check chk:lac-inductance
 1. Dòng điện trong một cuộn dây $\qty{25}{mH}$ tăng với tốc độ $\qty{40}{A/s}$. Tìm điện áp giữa hai đầu cuộn dây. Đầu mà dòng điện đi vào có điện thế cao hơn hay thấp hơn?
