@@ -138,7 +138,7 @@ Khi ngồi xổm sâu, đường tác dụng của trọng lượng dịch ra xa
 :::
 
 ::: solution exr:plank-roof
-(a) Khi tấm ván sắp lật, mái chỉ đẩy lên ván tại mép mái. Gọi $a$ là đoạn ván nhô ra. Lấy mômen lực đối với mép mái. Người thợ sơn, ở đầu ngoài, có cánh tay đòn $a$. Trọng tâm của tấm ván ở điểm giữa, cách đầu ngoài $\qty{1.0}{m}$, nên cánh tay đòn của nó ở phía bên kia là $(\qty{1.0}{m} - a)$. Ở giới hạn, $\qty{70}{kg} \times g \times a = \qty{10}{kg} \times g \times (\qty{1.0}{m} - a)$, nên $a = \tfrac{10}{80} \times \qty{1.0}{m} = \qty{0.13}{m}$ (\qty{12.5}{cm}).
+(a) Khi tấm ván sắp lật, mái chỉ tác dụng lực lên ván tại mép mái. Gọi $a$ là đoạn ván nhô ra. Lấy mômen lực đối với mép mái. Người thợ sơn, ở đầu ngoài, có cánh tay đòn $a$. Trọng tâm của tấm ván ở điểm giữa, cách đầu ngoài $\qty{1.0}{m}$, nên cánh tay đòn của nó ở phía bên kia là $(\qty{1.0}{m} - a)$. Ở giới hạn, $\qty{70}{kg} \times g \times a = \qty{10}{kg} \times g \times (\qty{1.0}{m} - a)$, nên $a = \tfrac{10}{80} \times \qty{1.0}{m} = \qty{0.13}{m}$ (\qty{12.5}{cm}).
 
 (b) Một tấm ván chỉ nhô ra $\qty{12.5}{cm}$ thì vô ích đối với người thợ sơn, còn khi nhô ra xa hơn, tấm ván sẽ lật trước khi người thợ sơn đi qua mép mái được $\qty{12.5}{cm}$. Hãy cố định đầu trong vào mái, hoặc đặt một vật nặng lên đó. Một vật nặng $M$ đặt ở đầu trong, xa mép mái hơn trọng tâm của tấm ván $\qty{1.0}{m}$, cho phép phần nhô ra dài hơn mà vẫn an toàn. Tốt hơn nữa, hãy dùng giàn giáo.
 :::

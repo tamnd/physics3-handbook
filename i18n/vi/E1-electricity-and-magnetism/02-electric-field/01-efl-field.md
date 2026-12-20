@@ -6,7 +6,7 @@ translator: agent:e1ch02
 reviewed_by: ""
 ---
 
-Định luật Coulomb cho lực giữa hai điện tích từ độ lớn của chúng và khoảng cách giữa chúng. Khi bạn dịch chuyển một điện tích, lực tác dụng lên điện tích kia thay đổi. Định luật không nói gì về những gì ở giữa hai điện tích. Faraday không tin rằng một điện tích tác dụng được tại một chỗ mà nó không có mặt. Ông hình dung không gian xung quanh một điện tích chứa đầy những đường có thể kéo và đẩy, và các điện tích ở đầu các đường chịu lực kéo đó. Dạng hiện đại của hình ảnh này là điện trường. Điện trường tách lực thành hai bước: các điện tích tạo ra điện trường trong không gian xung quanh chúng, và điện trường tại một chỗ đẩy lên điện tích đặt tại chỗ đó.
+Định luật Coulomb cho lực giữa hai điện tích từ độ lớn của chúng và khoảng cách giữa chúng. Khi bạn dịch chuyển một điện tích, lực tác dụng lên điện tích kia thay đổi. Định luật không nói gì về những gì ở giữa hai điện tích. Faraday không tin rằng một điện tích tác dụng được tại một chỗ mà nó không có mặt. Ông hình dung không gian xung quanh một điện tích chứa đầy những đường có thể kéo và đẩy, và các điện tích ở đầu các đường chịu lực kéo đó. Dạng hiện đại của hình ảnh này là điện trường. Điện trường tách lực thành hai bước: các điện tích tạo ra điện trường trong không gian xung quanh chúng, và điện trường tại một chỗ tác dụng lực lên điện tích đặt tại chỗ đó.
 
 ## Lực trên một đơn vị điện tích
 
@@ -25,7 +25,7 @@ $$ \mathbf{F} = q\mathbf{E} . $$ {#eq:efl-force}
 Điện trường tại P hướng ra xa điện tích nguồn dương $Q$. (a) Một điện tích thử dương tại P chịu lực $\mathbf{F} = q_0\mathbf{E}$ cùng chiều điện trường. (b) Một điện tích thử âm chịu lực ngược chiều điện trường. Điện trường tại P như nhau trong cả hai trường hợp: nó thuộc về điểm P, không thuộc về điện tích thử.
 :::
 
-Vì sao điện tích thử phải nhỏ? Một điện tích thật có độ lớn hữu hạn đẩy lên các điện tích tạo ra điện trường. Trên một quả cầu kim loại, các điện tích di chuyển được, và chúng di chuyển nhiều hơn khi bạn đưa một điện tích thử lớn hơn lại gần. Khi đó lực đo được phụ thuộc vào $q_0$ theo một cách không phải là tỉ lệ đơn giản. Định nghĩa lấy giới hạn của điện tích thử nhỏ: điện trường là điện trường mà các điện tích nguồn tạo ra khi không có gì làm nhiễu chúng. Với các điện tích điểm được giữ cố định, như trong chương này, độ lớn của $q_0$ không quan trọng.
+Vì sao điện tích thử phải nhỏ? Một điện tích thật có độ lớn hữu hạn tác dụng lực lên các điện tích tạo ra điện trường. Trên một quả cầu kim loại, các điện tích di chuyển được, và chúng di chuyển nhiều hơn khi bạn đưa một điện tích thử lớn hơn lại gần. Khi đó lực đo được phụ thuộc vào $q_0$ theo một cách không phải là tỉ lệ đơn giản. Định nghĩa lấy giới hạn của điện tích thử nhỏ: điện trường là điện trường mà các điện tích nguồn tạo ra khi không có gì làm nhiễu chúng. Với các điện tích điểm được giữ cố định, như trong chương này, độ lớn của $q_0$ không quan trọng.
 
 ## Điện trường của một điện tích điểm
 

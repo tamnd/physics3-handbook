@@ -14,7 +14,7 @@ Một chiếc radio, một ngọn đèn và một ống tia X dường như ch�
 
 Câu hỏi của chương này là: ánh sáng là gì? Trước năm 1860, ánh sáng là một bí ẩn riêng, với những định luật riêng về phản xạ, khúc xạ và màu sắc. Điện và từ chẳng liên quan gì đến nó. Rồi Maxwell thêm dòng điện dịch vào định luật Ampère (Chương 12), và bốn phương trình tiên đoán các sóng của trường, với một tốc độ do hai hằng số đo trong phòng thí nghiệm quyết định. Tốc độ đó là tốc độ ánh sáng. Năm 1888, Hertz tạo ra những sóng như vậy bằng một tia lửa điện và một vòng dây, và đo bước sóng của chúng [@hertz1888].
 
-Chương này suy ra các sóng từ các phương trình. Nó chỉ ra rằng các trường của một sóng vuông góc với hướng truyền và vuông góc với nhau, và rằng sóng mang năng lượng và động lượng. Một chùm ánh nắng mang hơn một kilôoát qua mỗi mét vuông, và nó đẩy lên vật mà nó chiếu vào. Bạn sẽ đo tốc độ ánh sáng bằng một chiếc điện thoại và bằng một lò vi sóng.
+Chương này suy ra các sóng từ các phương trình. Nó chỉ ra rằng các trường của một sóng vuông góc với hướng truyền và vuông góc với nhau, và rằng sóng mang năng lượng và động lượng. Một chùm ánh nắng mang hơn một kilôoát qua mỗi mét vuông, và nó tác dụng lực lên vật mà nó chiếu vào. Bạn sẽ đo tốc độ ánh sáng bằng một chiếc điện thoại và bằng một lò vi sóng.
 
 ## Mục tiêu
 

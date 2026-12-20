@@ -6,7 +6,7 @@ translator: agent:m1ch05
 reviewed_by: ""
 ---
 
-Một dòng nước, dòng khí hay dòng cát mang theo động lượng. Khi dòng ấy đổi hướng hay dừng lại, động lượng của nó thay đổi, và phải có một vật nào đó đẩy lên nó. Theo định luật 3 Newton, dòng chảy đẩy ngược lại vật đó. Phương pháp của @sec:changing-mass cho ngay lực này: chọn một tập hợp hạt cố định, rồi tìm tốc độ biến thiên động lượng của nó.
+Một dòng nước, dòng khí hay dòng cát mang theo động lượng. Khi dòng ấy đổi hướng hay dừng lại, động lượng của nó thay đổi, và phải có một vật nào đó tác dụng lực lên nó. Theo định luật 3 Newton, dòng chảy đẩy ngược lại vật đó. Phương pháp của @sec:changing-mass cho ngay lực này: chọn một tập hợp hạt cố định, rồi tìm tốc độ biến thiên động lượng của nó.
 
 ## Tia nước đập vào tấm phẳng
 
@@ -37,4 +37,4 @@ Một vòi tưới vườn phun $\qty{0.25}{kg/s}$ với $\qty{10}{m/s}$ chỉ �
 
 ## Dòng động lượng
 
-Tia nước trên @fig:jet-on-plate cho ta một cách nhìn mới về động lượng. Một dòng có khối lượng riêng $\rho$ chuyển động với tốc độ $v$ qua diện tích $A$ mang theo khối lượng $\rho A v$ mỗi giây, và mỗi kilôgam mang động lượng $v$. Vậy mỗi giây dòng mang động lượng $\rho v^2 A$, tức $\rho v^2$ qua mỗi mét vuông. [Dòng động lượng]{.idx key="dòng động lượng"} này có đơn vị của áp suất, $\mathrm{N/m^2}$. Khi dòng dừng lại ở một bức tường và chảy đi dọc theo tường, bức tường chịu lực $\rho v^2 A$. Gió đẩy lên mặt người đi xe đạp với một áp suất cùng bậc độ lớn. Động lượng chảy qua không gian như khối lượng, và lực tác dụng lên một vật là tốc độ động lượng chảy vào vật đó. Tập M5, Cơ học chất lưu, viết định luật 2 Newton cho chất lưu dưới dạng cân bằng giữa động lượng chảy vào và chảy ra khỏi một hộp cố định. Các tập về điện từ học, bắt đầu từ E1, cho thấy ánh sáng cũng mang động lượng, và ánh sáng Mặt Trời đẩy lên một tấm gương với một áp suất nhỏ.
+Tia nước trên @fig:jet-on-plate cho ta một cách nhìn mới về động lượng. Một dòng có khối lượng riêng $\rho$ chuyển động với tốc độ $v$ qua diện tích $A$ mang theo khối lượng $\rho A v$ mỗi giây, và mỗi kilôgam mang động lượng $v$. Vậy mỗi giây dòng mang động lượng $\rho v^2 A$, tức $\rho v^2$ qua mỗi mét vuông. [Dòng động lượng]{.idx key="dòng động lượng"} này có đơn vị của áp suất, $\mathrm{N/m^2}$. Khi dòng dừng lại ở một bức tường và chảy đi dọc theo tường, bức tường chịu lực $\rho v^2 A$. Gió tác dụng lên mặt người đi xe đạp với một áp suất cùng bậc độ lớn. Động lượng chảy qua không gian như khối lượng, và lực tác dụng lên một vật là tốc độ động lượng chảy vào vật đó. Tập M5, Cơ học chất lưu, viết định luật 2 Newton cho chất lưu dưới dạng cân bằng giữa động lượng chảy vào và chảy ra khỏi một hộp cố định. Các tập về điện từ học, bắt đầu từ E1, cho thấy ánh sáng cũng mang động lượng, và ánh sáng Mặt Trời tác dụng lên một tấm gương với một áp suất nhỏ.
