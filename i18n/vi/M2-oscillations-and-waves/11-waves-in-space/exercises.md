@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/M2-oscillations-and-waves/11-waves-in-space/exercises.md
-source_hash: "23a24aaf"
+source_hash: "744da84a"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
@@ -88,4 +88,18 @@ Một máy bay phản lực bay ngang ở độ cao $h = \qty{2.0}{km}$ với Ma
 
 ::: figure fig:wsp-exr-jet-boom {fig=m2-11-exr-jet-boom width=0.9}
 Máy bay của @exr:wsp-sonic-boom và một mép của nón Mach của nó, ở thời điểm nón tới người quan sát $O$.
+:::
+
+## Thực hành
+
+::: exercise exr:wsp-lab-semitone {level=2 kind=data}
+Trong lần đo 2 của số đọc mô phỏng ở @lab:wsp-doppler-swing, điện thoại B nghe được $f'_\mathrm{max} = \qty{4074.8}{Hz}$ và $f'_\mathrm{min} = \qty{3929.4}{Hz}$. Lấy $v = \qty{340}{m/s}$. (a) Tìm tỉ số $f'_\mathrm{max}/f'_\mathrm{min}$, và quãng tính theo nửa cung. Một nửa cung là tỉ số $2^{1/12}$. (b) Điện thoại phải chuyển động nhanh bao nhiêu để quãng đó bằng một nửa cung? (c) Với tốc độ đó và $\ell = \qty{1.50}{m}$, một vòng mất khoảng bao lâu? Lấy $\cos\theta_\mathrm{c} \approx 1$. Quay với tốc độ đó có an toàn không? (d) Một người bạn nói rằng một âm $\qty{8000}{Hz}$ sẽ làm độ dịch dễ nghe hơn và dễ đo hơn. Cô ấy đúng ở từng điểm không?
+:::
+
+::: exercise exr:wsp-lab-one-phone {level=2 kind=derivation}
+Trong cách làm với một điện thoại của @lab:wsp-doppler-swing, một cái loa đứng yên phát âm $f$, và điện thoại trong túi ghi âm đó trong khi nó chuyển động trên đường tròn với tốc độ $u$. (a) Chứng minh rằng $f'_\mathrm{max} = f(v + u)/v$ và $f'_\mathrm{min} = f(v - u)/v$. Chứng minh rằng công thức thứ nhất của @eq:wsp-lab-speed vẫn cho $u$, nhưng bây giờ $f$ là trung bình $(f'_\mathrm{max} + f'_\mathrm{min})/2$. (b) Lấy $u = \qty{6.18}{m/s}$, $f = \qty{4000.6}{Hz}$ và $v = \qty{340}{m/s}$. Tìm $f'_\mathrm{max}$ và $f'_\mathrm{min}$ khi người quan sát chuyển động, và khi nguồn chuyển động như trong bài thực hành. (c) Chứng minh rằng hai cặp giá trị lệch nhau cùng một lượng, khoảng $f u^2/v^2$. Trung bình của năm số đọc có độ bất định khoảng $\qty{0.5}{Hz}$. Bài thực hành có phân biệt được nguồn chuyển động hay người quan sát chuyển động không? Kiểm tra câu trả lời của bạn với lần đo 2 của số đọc mô phỏng.
+:::
+
+::: exercise exr:wsp-lab-inside {level=3 kind=derivation}
+Bài thực hành @lab:wsp-doppler-swing đặt điện thoại B ở ngoài đường tròn. Bài tập này cho thấy vì sao. Điện thoại trên dây chuyển động với tốc độ $u$ trên một đường tròn bán kính $r$ quanh điểm $O$. Điện thoại B đứng yên cách $O$ một khoảng $D$, trong mặt phẳng của đường tròn. Chỉ một thí nghiệm tưởng tượng mới đặt điện thoại B ở trong đường tròn: không bao giờ đứng hay đặt vật gì ở đó. (a) Bạn cầm điện thoại B tại $O$. Nó nghe thấy gì? (b) Chứng minh rằng phần của vận tốc dọc theo đường từ điện thoại tới điện thoại B có độ lớn lớn nhất là $u$ khi $D > r$, và $uD/r$ khi $D < r$. (c) Tìm $f'_\mathrm{max}$ cho điện thoại B tại $D = r/2$, với lần đo 2 của bài thực hành, $u = \qty{6.18}{m/s}$, $f = \qty{4000.6}{Hz}$ và $v = \qty{340}{m/s}$.
 :::

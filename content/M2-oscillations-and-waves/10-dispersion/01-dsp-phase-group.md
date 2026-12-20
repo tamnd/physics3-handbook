@@ -93,6 +93,8 @@ Read the three regions of the graph.
 
 The largest angular frequency is $2\sqrt{\kappa/m}$. Drive one end of the chain faster than that and no wave travels: the beads near the drive shake, and the motion dies out along the chain.
 
+The simulation `chain` (sims/M2/chain) drives one end of a chain of 400 beads in this way. In units with $m = \kappa = a = 1$ the cut-off is $\qty{2}{rad/s}$. At $\qty{1}{rad/s}$ the front of the wave moves at 0.835 bead spacings per second, close to the group velocity 0.866 from @eq:dsp-chain-velocities. At $\qty{2.5}{rad/s}$ no front moves along the chain: the amplitude falls by the factor 0.25 from each bead to the next, and each bead moves opposite to its neighbours.
+
 ::: example ex:dsp-beads (Waves on a cord of nuts)
 A cord carries nuts of mass $m = \qty{10}{g}$, one every $a = \qty{10}{cm}$, and is stretched to the tension $F_\mathrm{T} = \qty{20}{N}$, as in Chapter 5. (a) Find the highest frequency that can travel along the cord. (b) Find the phase velocity and the group velocity of waves of wavelength $\lambda = \qty{40}{cm}$. (c) Compare them with the speed on a cord of the same mass per length without beads. @fig:dsp-beads-example shows the dispersion relation.
 

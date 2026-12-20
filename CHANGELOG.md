@@ -17,6 +17,7 @@ All notable changes to the handbook are recorded in this file. The versions foll
 - `sims/M2/packet`, a Gaussian wave packet in a dispersive medium by the FFT, for a line, a lattice, a stiff string and deep water: its tests check the FFT, the centre and the width of the packet against the exact moments of the group velocity, the Gaussian formula for a quadratic omega(k), and the speeds of the peak and of a crest. Its output is for M2 chapter 10.
 - `sims/E1/rails`, a rod on rails in a magnetic field by RK4, with the energy check: its tests check the coast, the push and the motor against the exact solution, the energy balance at each step, the failure of the balance with the wrong sign in Faraday's law, B L q = m v and the order of RK4 and of Euler's method. Its output is for E1 chapter 10, Problem 10.17.
 - `sims/M2/string`, the wave equation on a uniform string by the leapfrog scheme, with fixed and free ends: its tests check d'Alembert's solution, the energy of the scheme, the blow-up when the Courant number is larger than 1, the reflections at a free and a fixed end, and the mode energies of a pluck. Its output is for M2 chapters 6 and 8. The M2 plan now has `join` for Chapter 7 and `series` for Chapter 8.
+- M2 chapter 10 cites `sims/M2/chain` (the drive of a chain of 400 beads below and above the cut-off) and `sims/M2/packet` (the width of a Gaussian packet against the formula of the chapter), in `01-dsp-phase-group.md` and `02-dsp-packets.md`, in English and Vietnamese.
 
 ### Fixed
 
@@ -25,6 +26,7 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ### Changed
 
+- The page budget of M2 chapter 11 (Waves in two and three dimensions) is now 42 pages, the pages of the draft build of the complete chapter, and the M2 volume budget is now 440 pages (406 before; the plan already gave 40 pages to chapter 2), in `content/` and in `i18n/vi/`. Section 2.3 of `docs/plan/volumes/M2.md` gives the reason. The figures and the lab stay; only repetition is cut.
 - The page budget of E1 chapter 7 (The magnetic field) is now 62 pages, the pages that `phb` counts for the complete chapter, and the E1 volume goes from 748 to 756 pages, in `content/` and in `i18n/vi/`. Section 2.3 of `docs/plan/volumes/E1.md` gives the reason.
 - The page budget of M2 chapter 10 (Dispersion) is now 44 pages, the pages that `phb` counts for the complete chapter, and the M2 volume goes from 386 to 406 pages, in `content/` and in `i18n/vi/`. Section 2.3 of `docs/plan/volumes/M2.md` gives the reason. The figures stay; only repetition is cut.
 - The page budgets of M1 and E1 come from the measured pages: each complete chapter has the pages of its last build rounded up to an even number, and each chapter that is not complete has its first budget times 1.8 (or its measured pages, if they are more). M1 goes from 480 to 710 pages and E1 from 460 to 748, in `content/` and in `i18n/vi/`. Sections 2.3 of `docs/plan/volumes/M1.md` and `E1.md` give the reason. `phb check` gives no B001 fault now.

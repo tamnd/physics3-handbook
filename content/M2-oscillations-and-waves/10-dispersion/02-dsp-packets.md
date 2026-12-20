@@ -79,6 +79,8 @@ Read @eq:dsp-packet-width.
 - A narrow packet has a wide band, so it spreads faster: $t_\mathrm{s}$ grows as $w_0^2$. At late times the packet that started narrowest is the widest.
 - The height falls as $\sqrt{w_0/w}$, so the square of the height times the width stays the same. The energy of the packet does not go away; the same energy is spread over a longer stretch.
 
+The simulation `packet` (sims/M2/packet) tests @eq:dsp-packet-width without the Taylor series. It moves a Gaussian packet with the exact $\omega(k)$ of four media, each scaled so that $k_0 = 1$ and $\omega(k_0) = 1$, and with $w_0 = 14.1$, a little more than two wavelengths. After the time 200, about 32 periods, the width has grown by the factor 2.688 on a stiff string, where @eq:dsp-packet-width gives 2.693, and by the factor 1.121 on deep water, where it gives 1.118. The centre of the packet moves at the mean of the group velocity over the band, and this mean differs from $v_\mathrm{g}$ at $k_0$ by 0.2 percent at most.
+
 ## How long until a packet spreads {#sec:dsp-spreading-time}
 
 ::: example ex:dsp-swell-spread (A group of swell spreads)

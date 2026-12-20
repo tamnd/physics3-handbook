@@ -915,6 +915,31 @@
   dim: 1
   unit: rad
   home: M2/11-waves-in-space
+- symbol: f'_\mathrm{max}
+  name: largest frequency heard in the lab of a phone on a cord
+  dim: T^-1
+  unit: Hz
+  home: M2/11-waves-in-space
+- symbol: f'_\mathrm{min}
+  name: smallest frequency heard in the lab of a phone on a cord
+  dim: T^-1
+  unit: Hz
+  home: M2/11-waves-in-space
+- symbol: u_\mathrm{D}
+  name: speed of the phone on the cord from the Doppler shift
+  dim: L T^-1
+  unit: m/s
+  home: M2/11-waves-in-space
+- symbol: u_\mathrm{circ}
+  name: speed of the phone on the cord from the radius and the period, 2 pi r/T
+  dim: L T^-1
+  unit: m/s
+  home: M2/11-waves-in-space
+- symbol: \theta_\mathrm{c}
+  name: angle of the cord below the horizontal
+  dim: 1
+  unit: rad
+  home: M2/11-waves-in-space
 
 
 # E1 Electricity and Magnetism
