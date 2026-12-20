@@ -21,6 +21,7 @@ go test ./...
 | Simulation | Chapter | Method | Tests |
 | --- | --- | --- | --- |
 | `M1/trajectory` | M1, 2 and 4 | RK4 with no drag, linear drag and quadratic drag | the parabola to 1e-9 m; the exact path with linear drag to 1e-10 m; the range, time, top, landing and best angle of a golf ball and a table tennis ball at 20 m/s and 45 degrees; a range that changes by 2e-7 m for half the step; the terminal speeds and fall times of coffee filters against vt tanh(g t/vt) |
+| `M1/collide` | M1, 5 and 7 | exact collisions on a line and of smooth discs; event-driven discs in a box whose edges wrap around | momentum, restitution, the energy loss (1 - e^2) mu v_rel^2 / 2 and K = K_cm + K_rel to 1e-12; the right angle of equal masses; the angles in the centre-of-mass frame and in the lab; the largest angle asin(m2/m1); a gas of discs keeps its momentum to 1e-12, and its energy for e = 1; the worked examples of the chapter |
 | `M1/orbit` | M1, 12 | velocity Verlet | energy and angular momentum to 1 part in 10^8 over 1000 orbits; Kepler's third law |
 | `M1/precession` | M1, 12 | velocity Verlet | the exact orbit of the force -k/r^2 - c/r^3 to 1 part in 10^5; the turn of the perihelion, 2 pi (1/gamma - 1) in each orbit |
 | `M1/hohmann` | M1, 12 | velocity Verlet | the burns and the time of the transfer from 300 km to the geostationary orbit by vis-viva; the flight reaches r_2 at the time pi sqrt(a^3/GM) to 1 part in 10^6 |

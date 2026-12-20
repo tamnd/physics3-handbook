@@ -1,0 +1,95 @@
+{
+  "discs": 30,
+  "radius": 0.04,
+  "area_fraction": 0.15079644737231007,
+  "seed": 6,
+  "collisions": 200,
+  "restitution": 0.9,
+  "time": 2.2442540279207193,
+  "momentum_start": [
+    0.08774033468274538,
+    -0.09452194984730201
+  ],
+  "momentum_error": 1.2733999435713964e-16,
+  "energy_ratio": 0.3180914965451485,
+  "energy_balance_error": 5.921189464667501e-17,
+  "elastic_energy_error": 1.9984014443252818e-15,
+  "half_energy_time": 1.3528302743703158,
+  "elastic_time": 2.242287370986307,
+  "closest_over_diameter": 0.9999999999999962,
+  "elastic_speed_min": 0.14144325237339478,
+  "elastic_speed_max": 2.3062133338325603,
+  "examples": [
+    {
+      "name": "sticky cars",
+      "values": {
+        "k_after_kJ": 60,
+        "k_before_kJ": 135,
+        "lost_fraction": 0.5555555555555556,
+        "lost_kJ": 75,
+        "v_f": 6.666666666666667
+      }
+    },
+    {
+      "name": "elastic carts",
+      "values": {
+        "k_cm": 6,
+        "k_rel": 3,
+        "mu": 0.6666666666666666,
+        "v1f": 1,
+        "v2f": 4,
+        "v_cm": 2
+      }
+    },
+    {
+      "name": "head on",
+      "values": {
+        "k_rel_per_car": 1,
+        "wall_at_2v": 4
+      }
+    },
+    {
+      "name": "two balls e 0.6",
+      "values": {
+        "lost_J": 11.520000000000001,
+        "lost_formula_J": 11.52,
+        "v1f": -1.7999999999999998,
+        "v2f": 1.7999999999999998
+      }
+    },
+    {
+      "name": "half-ball hit",
+      "values": {
+        "right_angle_deg": 89.99999999999999,
+        "theta1_deg": 59.999999999999986,
+        "theta2_deg": 30.000000000000004,
+        "v1f": 1,
+        "v2f": 1.7320508075688772
+      }
+    },
+    {
+      "name": "alpha on electron",
+      "values": {
+        "asin_ratio_rad": 0.00013708628656781903,
+        "theta_max_deg": 0.00785446564936749,
+        "theta_max_rad": 0.00013708628656625718
+      }
+    },
+    {
+      "name": "ball stack",
+      "values": {
+        "height_ratio": 7.0088136658013145,
+        "tennis_speed": 2.6474164133738602
+      }
+    },
+    {
+      "name": "carts of chapter 5",
+      "values": {
+        "k_kept": 0.5066666666666666,
+        "p_after": 0.12159999999999999,
+        "p_before": 0.1216,
+        "v_after": 0.4053333333333333
+      }
+    }
+  ]
+}
