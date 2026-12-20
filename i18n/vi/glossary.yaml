@@ -1269,6 +1269,45 @@ entries:
     vi: magneton Bohr
     home: E1
     source: university textbooks
+  - en: inductance
+    vi: độ tự cảm
+    home: E1
+    source: GDPT 2018
+    note: the self-inductance L of a coil; hệ số tự cảm is also in use
+  - en: mutual inductance
+    vi: hệ số hỗ cảm
+    home: E1
+    source: university textbooks
+  - en: henry
+    vi: henry
+    home: E1
+    source: GDPT 2018
+    note: the unit H
+  - en: self-induction
+    vi: hiện tượng tự cảm
+    home: E1
+    source: GDPT 2018
+  - en: LR circuit
+    vi: mạch RL
+    home: E1
+    source: university textbooks
+  - en: time constant
+    vi: hằng số thời gian
+    home: E1
+    source: university textbooks
+  - en: energy density of the magnetic field
+    vi: mật độ năng lượng từ trường
+    home: E1
+    source: university textbooks
+  - en: LC circuit
+    vi: mạch LC
+    home: E1
+    source: GDPT 2018
+    note: mạch dao động in the school books
+  - en: RLC circuit
+    vi: mạch RLC
+    home: E1
+    source: GDPT 2018
   # T1
   - en: temperature
     vi: nhiệt độ

@@ -1,0 +1,4 @@
+# The labels of figs/E1/e1-11-two-orders.py in Vietnamese.
+'A plane with the current I 1 along the horizontal axis and I 2 along the vertical axis. A solid path goes from the origin along the I 1 axis and then straight up to the point with the final currents. A dashed path goes up the I 2 axis first and then across to the same point. Each leg is labelled with the work done on it.': 'Một mặt phẳng với dòng điện I 1 theo trục ngang và I 2 theo trục dọc. Một đường liền đi từ gốc toạ độ dọc theo trục I 1 rồi đi thẳng lên tới điểm có các dòng điện cuối. Một đường nét đứt đi lên trục I 2 trước rồi đi ngang tới cùng điểm đó. Mỗi đoạn được ghi công thực hiện trên nó.'
+'order 1': 'thứ tự 1'
+'order 2': 'thứ tự 2'

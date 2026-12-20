@@ -1,0 +1,10 @@
+key: horowitz2015
+type: book
+authors: [Paul Horowitz, Winfield Hill]
+title: The Art of Electronics
+edition: 3
+publisher: Cambridge University Press
+year: 2015
+isbn: 978-0-521-80926-9
+open: false
+note: The standard handbook of practical electronics. Chapter 1 shows the large voltage at the switch-off of a coil and the diode across the coil that stops it. Chapter 11 of E1 uses it for the flyback diode.

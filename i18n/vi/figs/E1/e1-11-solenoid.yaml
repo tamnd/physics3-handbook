@@ -1,0 +1,5 @@
+# The labels of figs/E1/e1-11-solenoid.py in Vietnamese.
+'(a)~the coil': '(a)~cuộn dây'
+'(b)~the factor for a short coil': '(b)~hệ số của một cuộn dây ngắn'
+'Nagaoka factor': 'hệ số Nagaoka'
+'Two panels. The first shows a coil of wire wound along a tube, with its length l and its diameter d marked. The second is a graph of the Nagaoka factor against the ratio d over l on a log scale from 0.01 to 10. The factor is close to 1 for a long thin coil and falls toward zero for a short wide coil. A dot marks the coil of the example at d over l equal to 0.2, where the factor is 0.920.': 'Hai hình. Hình thứ nhất cho thấy một cuộn dây quấn dọc theo một ống, với chiều dài l và đường kính d được đánh dấu. Hình thứ hai là một đồ thị của hệ số Nagaoka theo tỉ số d chia cho l trên thang logarit từ 0,01 tới 10. Hệ số này gần bằng 1 với một cuộn dây dài và mảnh, và giảm về không với một cuộn dây ngắn và rộng. Một chấm đánh dấu cuộn dây của ví dụ tại d chia cho l bằng 0,2, nơi hệ số là 0,920.'

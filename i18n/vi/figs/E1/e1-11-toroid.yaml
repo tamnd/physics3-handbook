@@ -1,0 +1,5 @@
+# The labels of figs/E1/e1-11-toroid.py in Vietnamese.
+'(a)~from above': '(a)~nhìn từ trên'
+'(b)~the cut': '(b)~mặt cắt'
+'Two panels. The first shows a ring seen from above, with many turns of wire wound round it and a dashed circle inside the ring for a field line, with an arrow. The inner radius is a and the outer radius b. The second shows the cut through the ring: a rectangle between the radii a and b, of height h, with a thin shaded strip of width d r at the radius r.': 'Hai hình. Hình thứ nhất cho thấy một vòng xuyến nhìn từ trên xuống, với nhiều vòng dây quấn quanh nó và một đường tròn nét đứt bên trong vòng xuyến cho một đường sức, có mũi tên. Bán kính trong là a và bán kính ngoài là b. Hình thứ hai cho thấy mặt cắt qua vòng xuyến: một hình chữ nhật giữa các bán kính a và b, có chiều cao h, với một dải mỏng tô màu bề rộng d r tại bán kính r.'
+'axis': 'trục'
