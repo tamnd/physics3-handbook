@@ -2,7 +2,7 @@
 title: "Lab: a phone on a spring"
 ---
 
-This lab tests @eq:sho with your phone and finds two numbers of a real spring. In the first part, you hang the phone in a bag from a spring, add water to the bag in steps, and measure the period at each load. A straight line through the squares of the periods gives the spring constant. The place where the line crosses the axis gives the part of the mass of the spring that moves with the load. In the second part, a rubber band takes the place of the spring, and the same method shows that the band is not linear. M1 Chapter 11 measured $g$ with a phone pendulum in @lab:phone-pendulum-g. The timing works in the same way here, so this lab does not repeat its advice. @fig:sho-lab-setup shows the set-up.
+This lab tests @eq:sho with your phone and finds two numbers of a real spring. In the first part, you hang the phone in a bag from a spring, add water to the bag in steps, and measure the period at each load. A straight line through the squares of the periods gives the spring constant. The place where the line crosses the axis gives the part of the mass of the spring that moves with the load. In the second part, a rubber band takes the place of the spring, and the same method shows that the band is not linear. M1 Chapter 11 measured $g$ with a phone pendulum in @lab:phone-pendulum-g. The timing works in the same way here, so this lab does not repeat its advice. @fig:sho-lab-setup shows the set-up. The tables and the graphs of this section show simulated readings, not a measurement.
 
 ::: figure fig:sho-lab-setup {fig=m2-01-lab-setup width=1}
 (a) The set-up, to scale. The spring hangs from a hook under a shelf, the phone is in a zip bag on a clip at its lower end, and a bag of water hangs from the zip bag. A tape measure hangs from the shelf beside the spring. (b) A spring of length $\ell$ at the instant when its lower end moves at the speed $v$. The bars show the speed of each part of the spring.
@@ -46,9 +46,9 @@ Check that the hook and the clip hold more than twice the largest load before yo
 
 ## The analysis of the period
 
-*A sample record.* The numbers of this lab come from a simulated run, computed with random errors from @eq:sho-lab-line and from Hooke's law. They are not a measurement. Make your own runs and use your own numbers.
+*Simulated readings.* The readings in the tables of this section are simulated readings, not a measurement. They were computed with random errors from @eq:sho-lab-line and from Hooke's law. Make your own runs and use your own numbers.
 
-In the simulated run, the spring has the mass $m_\mathrm{s} = \qty{45}{g}$. Each period has a random error of \qty{2}{ms}, and each stretch an error of \qty{1}{mm}. The six loads give these readings:
+In the simulated run, the spring has the mass $m_\mathrm{s} = \qty{45}{g}$. Each period has a random error of \qty{2}{ms}, and each stretch an error of \qty{1}{mm}. The six loads give these simulated readings:
 
 | $m$ (kg) | $T$ (s) | stretch (cm) |
 | --- | --- | --- |
@@ -64,7 +64,7 @@ $$ k = \frac{4\pi^2}{\qty{1.636}{s^2/kg}} = \qty{24.13}{N/m} , \qquad m_\mathrm{
 The two standard errors give $k = (24.13 \pm 0.27)$ N/m and $m_\mathrm{eff} = (16.8 \pm 3.9)$ g. @eq:sho-spring-mass predicts $m_\mathrm{s}/3 = \qty{15}{g}$, which is inside this range.
 
 ::: figure fig:sho-lab-fit {fig=m2-01-lab-fit width=1}
-A simulated run of the lab, not a measurement. (a) The square of the period against the hanging mass, with the straight line that fits best, drawn back to the point where it meets the mass axis. (b) The residuals, the differences between the points and the line, with the same error bars.
+Simulated readings of the lab, not a measurement. (a) The square of the period against the hanging mass, with the straight line that fits best, drawn back to the point where it meets the mass axis. (b) The residuals, the differences between the points and the line, with the same error bars.
 :::
 
 A straight line can fit six points well and still be the wrong model. The residuals in @fig:sho-lab-fit (b) test this. They lie on both sides of zero with no pattern, and the largest is about twice its error bar. If the spring got stiffer or softer as it stretched, the residuals would make a curve: negative at the two ends and positive in the middle, or the reverse. The second part of the lab shows such a curve in its extreme form.
@@ -98,7 +98,7 @@ Rubber bands can break and snap back. Wear glasses, and keep your face away from
 
 ## The analysis of the band
 
-The simulated band has a force that grows faster than the stretch, $F = (\qty{15}{N/m})x + (\qty{400}{N/m^3})x^3$, and its own mass is left out. A real band can bend the other way over part of its range. The method below works for either. With the same loads as the spring, the simulated run gives:
+The simulated band has a force that grows faster than the stretch, $F = (\qty{15}{N/m})x + (\qty{400}{N/m^3})x^3$, and its own mass is left out. A real band can bend the other way over part of its range. The method below works for either. With the same loads as the spring, the simulated readings are these:
 
 | $m$ (kg) | stretch (cm) | $T$ (s) |
 | --- | --- | --- |
@@ -112,7 +112,7 @@ The simulated band has a force that grows faster than the stretch, $F = (\qty{15
 @fig:sho-lab-band compares the band with the spring. The force on the band against its stretch is a curve, not a line. The period of the band hardly changes while the load more than doubles, from \qty{0.538}{s} to \qty{0.605}{s}. A spring would give a period that grows as $\sqrt{m + m_\mathrm{eff}}$, as the spring of the first part does.
 
 ::: figure fig:sho-lab-band {fig=m2-01-lab-band width=1}
-A simulated run of the band, with the spring of the first part for comparison. Not a measurement. (a) The weight of the load against the stretch at rest. (b) The period against the hanging mass. The curve through the spring points is $T = 2\pi\sqrt{(m + m_\mathrm{eff})/k}$ with the values of the fit.
+Simulated readings of the band, with the spring of the first part for comparison. Not a measurement. (a) The weight of the load against the stretch at rest. (b) The period against the hanging mass. The curve through the spring points is $T = 2\pi\sqrt{(m + m_\mathrm{eff})/k}$ with the values of the fit.
 :::
 
 The reason is in @sec:sho-restoring-force. A small swing about the position of rest feels the slope of the force curve there, $\mathrm{d}F/\mathrm{d}x$, and not the ratio $F/x$. Each load stretches the band to a steeper part of the curve, so a heavier load also has a stiffer restoring force, and the two nearly cancel. From the first row, the period gives $4\pi^2 m/T^2 = \qty{28.0}{N/m}$. The ratio of the force to the stretch is $mg/x = \qty{19.5}{N/m}$, much smaller. A plot of $T^2$ against $m$ for the band is not a straight line, and a slope through it does not give a constant of the band, because the band has no single constant.

@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/M2-oscillations-and-waves/01-harmonic-oscillator/exercises.md
-source_hash: "2a5c4926"
+source_hash: "ce815254"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ Viết $2\cos\omega t + 3\cos(\omega t - \pi/3)$ thành một hàm côsin, trư�
 :::
 
 ::: exercise exr:sho-lab-predict {level=1 kind=data}
-Dùng kết quả của bạn trong @lab:sho-phone-spring, hoặc các giá trị mô phỏng $k = \qty{24.13}{N/m}$ và $m_\mathrm{eff} = \qty{16.8}{g}$. (a) Dự đoán chu kì khi có \qty{300}{g} nước trong túi, sao cho $m = \qty{0.505}{kg}$. (b) Một bạn đọc bỏ qua $m_\mathrm{eff}$ và tìm $k = 4\pi^2 m/T^2$ chỉ từ hàng thứ nhất của bảng. Bạn đọc đó được giá trị nào, và sai bao nhiêu? (c) Lò xo có khối lượng \qty{45}{g}. @eq:sho-spring-mass dự đoán tung độ gốc nào của đường thẳng trong @fig:sho-lab-fit? So sánh nó với tung độ gốc của phép khớp.
+Dùng kết quả của bạn trong @lab:sho-phone-spring, hoặc các giá trị từ số đọc mô phỏng, $k = \qty{24.13}{N/m}$ và $m_\mathrm{eff} = \qty{16.8}{g}$. (a) Dự đoán chu kì khi có \qty{300}{g} nước trong túi, sao cho $m = \qty{0.505}{kg}$. (b) Một bạn đọc bỏ qua $m_\mathrm{eff}$ và tìm $k = 4\pi^2 m/T^2$ chỉ từ hàng thứ nhất của bảng. Bạn đọc đó được giá trị nào, và sai bao nhiêu? (c) Lò xo có khối lượng \qty{45}{g}. @eq:sho-spring-mass dự đoán tung độ gốc nào của đường thẳng trong @fig:sho-lab-fit? So sánh nó với tung độ gốc của phép khớp.
 :::
 
 ::: exercise exr:sho-two-springs {level=2 kind=derivation}

@@ -1,4 +1,4 @@
-"""M2, Chapter 1, fig:sho-lab-band. The simulated run of the second part of the lab, the rubber band, with the
+"""M2, Chapter 1, fig:sho-lab-band. Simulated readings of the second part of the lab, the rubber band, with the
 spring of the first part for comparison (_m2_01_lab). Not a measurement.
 
 (a) The force F = m g on the band and on the spring against the stretch x at rest. The spring points lie on the
@@ -19,7 +19,7 @@ from phb.figlib import physics as ph
 SPRING, BAND = "series1", "series3"
 assert 1.40 < T[-1] / T[0] < 1.50 and 1.10 < BAND_T[-1] / BAND_T[0] < 1.14
 
-ALT = ("(a) A graph of the force in newtons, from 0 to 5, against the stretch in centimetres, from 0 to 20. The spring "
+ALT = ("Simulated readings, not a measurement. (a) A graph of the force in newtons, from 0 to 5, against the stretch in centimetres, from 0 to 20. The spring "
        "points lie on a straight line through the origin, from 8.4 centimetres at 2 newtons to 18.4 centimetres at 4.5 "
        "newtons. The band points lie on a curve through the origin that bends upward, from 10.3 centimetres at 2 "
        "newtons to only 17 centimetres at 4.5 newtons. (b) A graph of the period in seconds, from 0.5 to 0.9, against "

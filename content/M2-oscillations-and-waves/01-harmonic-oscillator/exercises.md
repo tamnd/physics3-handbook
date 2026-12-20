@@ -27,7 +27,7 @@ Write $2\cos\omega t + 3\cos(\omega t - \pi/3)$ as one cosine, first by adding t
 :::
 
 ::: exercise exr:sho-lab-predict {level=1 kind=data}
-Use your result of @lab:sho-phone-spring, or the simulated values $k = \qty{24.13}{N/m}$ and $m_\mathrm{eff} = \qty{16.8}{g}$. (a) Predict the period with \qty{300}{g} of water in the bag, so that $m = \qty{0.505}{kg}$. (b) A reader leaves out $m_\mathrm{eff}$ and finds $k = 4\pi^2 m/T^2$ from the first row of the table only. What does the reader get, and by how much is it wrong? (c) The spring has the mass \qty{45}{g}. Which intercept of the line of @fig:sho-lab-fit does @eq:sho-spring-mass predict? Compare it with the intercept of the fit.
+Use your result of @lab:sho-phone-spring, or the values from the simulated readings, $k = \qty{24.13}{N/m}$ and $m_\mathrm{eff} = \qty{16.8}{g}$. (a) Predict the period with \qty{300}{g} of water in the bag, so that $m = \qty{0.505}{kg}$. (b) A reader leaves out $m_\mathrm{eff}$ and finds $k = 4\pi^2 m/T^2$ from the first row of the table only. What does the reader get, and by how much is it wrong? (c) The spring has the mass \qty{45}{g}. Which intercept of the line of @fig:sho-lab-fit does @eq:sho-spring-mass predict? Compare it with the intercept of the fit.
 :::
 
 ::: exercise exr:sho-two-springs {level=2 kind=derivation}
