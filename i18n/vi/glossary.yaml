@@ -225,9 +225,9 @@ entries:
     source: university textbooks
   - en: envelope
     vi: đường bao
-    home: M1
+    home: M2
     source: university textbooks
-    note: of a family of paths; the parabola of safety is parabol an toàn
+    note: of a family of paths in M1, where the parabola of safety is parabol an toàn; of a damped oscillation in M2, the curve that bounds its swings
   - en: relative velocity
     vi: vận tốc tương đối
     home: M1
@@ -1341,6 +1341,45 @@ entries:
     vi: mạch RLC
     home: E1
     source: GDPT 2018
+  # M2
+  - en: damping
+    vi: sự tắt dần
+    home: M2
+    source: GDPT 2018
+    note: the loss of the energy of an oscillation; a damped oscillation is dao động tắt dần
+  - en: damped oscillator
+    vi: dao động tử tắt dần
+    home: M2
+    source: university textbooks
+  - en: damping rate
+    vi: hệ số tắt dần
+    home: M2
+    source: university textbooks
+    note: the rate gamma = b/m, at which the energy of a weakly damped oscillator decays
+  - en: quality factor
+    vi: hệ số phẩm chất
+    home: M2
+    source: university textbooks
+    note: Q of an oscillator or of a circuit; E1 Chapter 11 uses the same term
+  - en: logarithmic decrement
+    vi: giảm lượng lôga
+    home: M2
+    source: university textbooks
+    note: the logarithm of the ratio of two maxima one period apart
+  - en: underdamped motion
+    vi: tắt dần yếu
+    home: M2
+    source: university textbooks
+    note: the regime name Tắt dần yếu; the motion is dao động tắt dần yếu
+  - en: critical damping
+    vi: tắt dần tới hạn
+    home: M2
+    source: university textbooks
+  - en: overdamped motion
+    vi: tắt dần mạnh
+    home: M2
+    source: university textbooks
+    note: the regime name Tắt dần mạnh; the motion returns without oscillation
   - en: ferromagnetism
     vi: tính sắt từ
     home: E1

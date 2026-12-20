@@ -366,6 +366,49 @@ symbols:
     concept: tidal-force
     volume: M1/13-accelerated-frames
     local: true
+  # M2 Oscillations and Waves, Chapter 2
+  - latex: \gamma
+    macro: ""
+    meaning: the damping rate
+    concept: damping-rate
+    volume: M2/02-damping
+    local: false
+  - latex: \omega_\mathrm{d}
+    macro: ""
+    meaning: the angular frequency of a damped oscillator
+    concept: damped-oscillator
+    volume: M2/02-damping
+    local: false
+  - latex: T_\mathrm{d}
+    macro: ""
+    meaning: the period of a damped oscillator
+    concept: damped-oscillator
+    volume: M2/02-damping
+    local: false
+  - latex: b_\mathrm{c}
+    macro: ""
+    meaning: the drag constant of critical damping
+    concept: critical-damping
+    volume: M2/02-damping
+    local: true
+  - latex: \tau
+    macro: ""
+    meaning: the decay time of the energy of an oscillator
+    concept: quality-factor
+    volume: M2/02-damping
+    local: false
+  - latex: Q
+    macro: ""
+    meaning: the quality factor of an oscillator
+    concept: quality-factor
+    volume: M2/02-damping
+    local: false
+  - latex: \Lambda
+    macro: ""
+    meaning: the logarithmic decrement
+    concept: logarithmic-decrement
+    volume: M2/02-damping
+    local: false
   # M2 Oscillations and Waves, chapter 10
   - latex: k
     macro: ""

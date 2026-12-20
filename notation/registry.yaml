@@ -15,6 +15,8 @@ symbols:
     local:
       - scope: E1/11-inductance-ac
         meaning: the quality factor of a resonant circuit
+      - scope: M2
+        meaning: the quality factor of an oscillator
   - latex: 'e'
     meaning: the elementary charge
     concept: elementary-charge
@@ -352,6 +354,9 @@ symbols:
     meaning: the time constant L/R of an LR circuit
     concept: lr-circuit
     volume: E1
+    local:
+      - scope: M2
+        meaning: the decay time of the energy of an oscillator
   - latex: 'I_\mathrm{f}'
     macro: 'I_\mathrm{f}'
     meaning: the final current of an LR circuit
@@ -375,14 +380,23 @@ symbols:
     meaning: the damping rate R/(2L) of an RLC circuit
     concept: rlc-circuit
     volume: E1
+    local:
+      - scope: M2
+        meaning: the damping rate of an oscillator
   - latex: '\omega_\mathrm{d}'
     macro: '\omega_\mathrm{d}'
     meaning: the angular frequency of a damped swing
     concept: rlc-circuit
     volume: E1
+    local:
+      - scope: M2
+        meaning: the angular frequency of a damped oscillator
   - latex: 's'
     meaning: a rate of the solution e^{st} of a circuit
     volume: E1
+    local:
+      - scope: M2
+        meaning: a root of the characteristic equation of an oscillator
   - latex: 'R_\mathrm{c}'
     macro: 'R_\mathrm{c}'
     meaning: the critical resistance 2\sqrt{L/C}
@@ -445,4 +459,18 @@ symbols:
   - latex: 'm_\mathrm{eff}'
     macro: 'm_\mathrm{eff}'
     meaning: the effective mass of a spring
+    volume: M2
+  # M2 Oscillations and Waves, chapter 2
+  - latex: 'T_\mathrm{d}'
+    macro: 'T_\mathrm{d}'
+    meaning: the period of a damped oscillator
+    volume: M2
+  - latex: 'b_\mathrm{c}'
+    macro: 'b_\mathrm{c}'
+    meaning: the drag constant of critical damping
+    volume: M2
+  - latex: '\Lambda'
+    macro: '\Lambda'
+    meaning: the logarithmic decrement
+    concept: logarithmic-decrement
     volume: M2

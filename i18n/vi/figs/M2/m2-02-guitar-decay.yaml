@@ -1,0 +1,4 @@
+# The labels of figs/M2/m2-02-guitar-decay.py in Vietnamese.
+'(a)~the envelope of the string': '(a)~đường bao của dây đàn'
+'(b)~the energy in decibels': '(b)~năng lượng tính bằng đêxiben'
+'Two graphs. The first shows a shaded band between two curves that close in from 1 and minus 1 over 4 seconds: the envelope of the vibration of the string. The second shows the energy in decibels against time from 0 to 12 seconds: a straight line that falls from 0 to minus 60 decibels at 11.2 seconds.': 'Hai đồ thị. Đồ thị thứ nhất là một dải tô màu giữa hai đường cong khép dần lại từ 1 và âm 1 trong 4 giây: đường bao của dao động của dây đàn. Đồ thị thứ hai là năng lượng tính bằng đêxiben theo thời gian từ 0 đến 12 giây: một đường thẳng giảm từ 0 tới âm 60 đêxiben ở 11,2 giây.'

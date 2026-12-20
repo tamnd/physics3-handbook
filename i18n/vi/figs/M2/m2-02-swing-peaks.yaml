@@ -1,0 +1,4 @@
+# The labels of figs/M2/m2-02-swing-peaks.py in Vietnamese.
+'(a)~the amplitude of each swing': '(a)~biên độ của mỗi lần đưa'
+'(b)~the same points on a log scale': '(b)~cùng các điểm đó trên thang lôga'
+'Two graphs of the amplitude of a swing against the number of the swing, from 0 to 30. In the first, the points fall along a curve, from 1 to one half at swing 10, one quarter at swing 20 and one eighth at swing 30. In the second the vertical scale is logarithmic, and the same points lie on a straight line.': 'Hai đồ thị biên độ của một chiếc xích đu theo số thứ tự của lần đưa, từ 0 đến 30. Trong đồ thị thứ nhất, các điểm nằm dọc một đường cong, từ 1 xuống một nửa ở lần đưa thứ 10, một phần tư ở lần thứ 20 và một phần tám ở lần thứ 30. Trong đồ thị thứ hai, thang đứng là thang lôga, và cùng các điểm đó nằm trên một đường thẳng.'
