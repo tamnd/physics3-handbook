@@ -1,7 +1,7 @@
 ---
 title: Dao động tử ở khắp nơi
 source: content/M2-oscillations-and-waves/01-harmonic-oscillator/05-sho-examples.md
-source_hash: "96199f9f"
+source_hash: "7f215b36"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
@@ -85,7 +85,7 @@ $$ T = 2\pi\sqrt{\frac{\pi R}{4g}} = 2\pi\sqrt{\frac{\pi \times \qty{0.15}{m}}{4
 
 Thổi ngang qua miệng một cái chai rỗng, nó phát ra một nốt trầm. Không khí trong cổ chai chuyển động ra vào như một cái nút. Không khí trong thân chai đóng vai trò lò xo của nó (@fig:sho-bottle). Gọi tiết diện của cổ chai là $A_\mathrm{n}$ và chiều dài là $\ell$, và thể tích của chai là $V$. Cái nút có khối lượng $m = \rho A_\mathrm{n}\ell$, trong đó $\rho$ là khối lượng riêng của không khí. Khi cái nút đi vào chai một đoạn $x$, thể tích của không khí bên trong giảm $A_\mathrm{n}x$. Sự nén diễn ra nhanh, nên không khí không có thời gian trao đổi nhiệt với thuỷ tinh. Khi đó áp suất tăng $\Delta p = \gamma p_0 A_\mathrm{n}x/V$, trong đó $p_0$ là áp suất của không khí và $\gamma = 1{,}40$ với không khí; tập sách về nhiệt động lực học dẫn ra quy tắc này. Áp suất tăng thêm đẩy cái nút ra với lực $A_\mathrm{n}\Delta p$, nên $k = \gamma p_0 A_\mathrm{n}^2/V$, và
 $$ \omega_0^2 = \frac{k}{m} = \frac{\gamma p_0}{\rho}\,\frac{A_\mathrm{n}}{V\ell} = v^2\,\frac{A_\mathrm{n}}{V\ell} . $$ {#eq:sho-bottle}
-Ở đây $v = \sqrt{\gamma p_0/\rho}$ là [tốc độ âm]{.idx} trong không khí, mà Tập M6 dẫn ra. Giá trị đo được của nó là \qty{343}{m/s} ở \qty{20}{°C}.
+Ở đây $v = \sqrt{\gamma p_0/\rho}$ là [tốc độ âm]{.idx} trong không khí, mà Tập M6 dẫn ra. Trong không khí khô ở \qty{20}{°C}, nó bằng \qty{343}{m/s} [@cramer1993].
 
 ::: figure fig:sho-bottle {fig=m2-01-bottle width=1}
 (a) Một cái chai như một dao động tử: nút không khí trong cổ chai là khối lượng, và không khí trong thân chai là lò xo. (b) Cùng dao động tử đó vẽ như một vật trên một lò xo.

@@ -1,7 +1,7 @@
 ---
 title: Biên độ phức
 source: content/M2-oscillations-and-waves/01-harmonic-oscillator/04-sho-complex.md
-source_hash: "b2843082"
+source_hash: "72212bd8"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ $$ \dot{x} = \operatorname{Re}\left(i\omega_0\tilde{x}\,e^{i\omega_0 t}\right) ,
 Mỗi lần lấy đạo hàm theo thời gian là nhân biên độ phức với $i\omega_0$. Trong mặt phẳng, nhân với $i\omega_0$ kéo dài mũi tên $\omega_0$ lần và quay nó một phần tư vòng. Vậy mũi tên vận tốc đi trước mũi tên vị trí một phần tư vòng, và mũi tên gia tốc đi trước nửa vòng, hướng theo chiều ngược lại (@fig:sho-complex-derivs). Đây là sự lệch pha vuông góc của @fig:sho-xva, trong một hình.
 
 ::: figure fig:sho-complex-derivs {fig=m2-01-complex-derivs width=0.75}
-Biên độ phức của vị trí, vận tốc và gia tốc, vẽ với $\omega_0 = 1{,}5$ theo đơn vị của thời gian. Mỗi đạo hàm kéo dài mũi tên $\omega_0$ lần và quay nó một phần tư vòng ngược chiều kim đồng hồ. Cả ba mũi tên cùng quay với $\omega_0$, và các bóng trên trục thực là $x$, $\dot{x}$ và $\ddot{x}$.
+Biên độ phức của vị trí, vận tốc và gia tốc, vẽ với $\omega_0 = 1{,}5$ trên một đơn vị thời gian. Mỗi đạo hàm kéo dài mũi tên $\omega_0$ lần và quay nó một phần tư vòng ngược chiều kim đồng hồ. Cả ba mũi tên cùng quay với $\omega_0$, và các bóng trên trục thực là $x$, $\dot{x}$ và $\ddot{x}$.
 :::
 
 Bây giờ hãy thay nghiệm thử $x = \operatorname{Re}(\tilde{x}e^{i\omega t})$ với $\omega$ chưa biết vào $\ddot{x} = -\omega_0^2 x$. Hai vế là phần thực của $-\omega^2\tilde{x}e^{i\omega t}$ và của $-\omega_0^2\tilde{x}e^{i\omega t}$. Chúng bằng nhau tại mọi thời điểm khi $\omega^2 = \omega_0^2$, với mọi $\tilde{x}$. Phương trình vi phân đã trở thành một dòng đại số. Khi có sự tắt dần (Chương 2) và một lực cưỡng bức (Chương 3), cùng bước này cho kết quả trong vài dòng, trong khi dạng thực cần một trang.

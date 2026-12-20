@@ -67,11 +67,11 @@ By @eq:sho-sag, $T = 2\pi\sqrt{(\qty{0.12}{m})/\const{g}} = \qty{0.695}{s}$. The
 :::
 
 ::: answer exr:sho-start
-$A = \qty{5.15}{cm}$, $\varphi = \qty{1.97}{rad}$ ($112.9^\circ$), and $x = A$ first at $t = \qty{0.311}{s}$.
+$A = \qty{5.15}{cm}$ and $\varphi = \qty{1.97}{rad}$ ($112.9^\circ$). The block was at $x = -A$ \qty{0.185}{s} before $t = 0$, and it passes $x = 0$ at $t = \qty{0.063}{s}$. Its largest speed is \qty{0.326}{m/s}.
 :::
 
 ::: solution exr:sho-start
-$\omega_0 = \sqrt{(\qty{8.0}{N/m})/(\qty{0.20}{kg})} = \qty{6.32}{rad/s}$. Then $C = x_0 = \qty{-2.0}{cm}$ and $S = v_0/\omega_0 = \qty{4.74}{cm}$. By @eq:sho-initial, $A = \sqrt{(\qty{2.0}{cm})^2 + (\qty{4.74}{cm})^2} = \qty{5.15}{cm}$. Here $C < 0$ and $S > 0$, so $\varphi$ is between $\pi/2$ and $\pi$: $\cos\varphi = -2.0/5.15$ gives $\varphi = \qty{1.97}{rad}$. The block is at $x = A$ at $t = \varphi/\omega_0 = \qty{0.311}{s}$. The energy at the start is $\tfrac12 kx_0^2 + \tfrac12 mv_0^2 = \qty{0.0016}{J} + \qty{0.0090}{J} = \qty{0.0106}{J}$, and $\tfrac12 kA^2 = \tfrac12(\qty{8.0}{N/m})(\qty{0.0515}{m})^2 = \qty{0.0106}{J}$.
+$\omega_0 = \sqrt{(\qty{8.0}{N/m})/(\qty{0.20}{kg})} = \qty{6.32}{rad/s}$. Then $C = x_0 = \qty{-2.0}{cm}$ and $S = v_0/\omega_0 = \qty{4.74}{cm}$. By @eq:sho-initial, $A = \sqrt{(\qty{2.0}{cm})^2 + (\qty{4.74}{cm})^2} = \qty{5.15}{cm}$. Here $C < 0$ and $S > 0$, so $\varphi$ is between $\pi/2$ and $\pi$: $\cos\varphi = -2.0/5.15$ gives $\varphi = \qty{1.97}{rad}$. The phase of the motion is $\omega_0 t - \varphi$, and it grows with time. The block is at $x = -A$ when the phase is $-\pi$, at $t = (\varphi - \pi)/\omega_0 = (1.97 - 3.14)/(\qty{6.32}{rad/s}) = \qty{-0.185}{s}$, so \qty{0.185}{s} before $t = 0$. It passes $x = 0$ toward $+x$ when the phase is $-\pi/2$, at $t = (1.97 - 1.57)/(\qty{6.32}{rad/s}) = \qty{0.063}{s}$. The largest speed is $A\omega_0 = \qty{0.326}{m/s}$ at $x = 0$, from $A$ and $\omega_0$ with one more digit. The energy at the start is $\tfrac12 kx_0^2 + \tfrac12 mv_0^2 = \qty{0.0016}{J} + \qty{0.0090}{J} = \qty{0.0106}{J}$. At the middle all of it is kinetic: $\tfrac12 m v_\mathrm{max}^2 = \tfrac12(\qty{0.20}{kg})(\qty{0.326}{m/s})^2 = \qty{0.0106}{J}$.
 :::
 
 ::: answer exr:sho-energy-share
@@ -147,11 +147,11 @@ The block floats with the fraction $600/1000$ of its height under water, so $h =
 :::
 
 ::: answer exr:sho-space-scale
-The chair has \qty{12.4}{kg} and the astronaut \qty{65.2}{kg}.
+The chair has \qty{12.4}{kg} and the astronaut \qty{65.3}{kg}.
 :::
 
 ::: solution exr:sho-space-scale
-From $T = 2\pi\sqrt{m/k}$, $m = kT^2/(4\pi^2)$. The empty chair has $m = (\qty{606}{N/m})(\qty{0.90}{s})^2/(4\pi^2) = \qty{12.4}{kg}$. With the astronaut, $(\qty{606}{N/m})(\qty{2.25}{s})^2/(4\pi^2) = \qty{77.7}{kg}$, so she has \qty{65.2}{kg}. The method measures inertia, not weight, so it works with no gravity. If she moves relative to the chair, her body is a second mass on a second spring, the soft parts of her body. The motion is then not one oscillation with one period, and the mass that the formula gives is wrong.
+From $T = 2\pi\sqrt{m/k}$, $m = kT^2/(4\pi^2)$. The empty chair has $m = (\qty{606}{N/m})(\qty{0.90}{s})^2/(4\pi^2) = \qty{12.4}{kg}$. With the astronaut, $(\qty{606}{N/m})(\qty{2.25}{s})^2/(4\pi^2) = \qty{77.7}{kg}$, so she has \qty{65.3}{kg}. The method measures inertia, not weight, so it works with no gravity. If she moves relative to the chair, her body is a second mass on a second spring, the soft parts of her body. The motion is then not one oscillation with one period, and the mass that the formula gives is wrong.
 :::
 
 ::: answer exr:sho-isotope

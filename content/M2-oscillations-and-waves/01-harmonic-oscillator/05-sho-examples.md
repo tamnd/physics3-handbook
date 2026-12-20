@@ -81,7 +81,7 @@ $$ T = 2\pi\sqrt{\frac{\pi R}{4g}} = 2\pi\sqrt{\frac{\pi \times \qty{0.15}{m}}{4
 
 Blow across the mouth of an empty bottle, and it sounds a low note. The air in the neck moves in and out as one plug. The air in the body of the bottle acts as its spring (@fig:sho-bottle). Let the neck have the cross-section $A_\mathrm{n}$ and the length $\ell$, and the bottle the volume $V$. The plug has the mass $m = \rho A_\mathrm{n}\ell$, where $\rho$ is the density of air. When the plug moves into the bottle by $x$, the volume of the air inside falls by $A_\mathrm{n}x$. The compression is fast, so the air has no time to exchange heat with the glass. The pressure then rises by $\Delta p = \gamma p_0 A_\mathrm{n}x/V$, where $p_0$ is the pressure of the air and $\gamma = 1.40$ for air; the volume on thermodynamics derives this rule. The extra pressure pushes the plug out with the force $A_\mathrm{n}\Delta p$, so $k = \gamma p_0 A_\mathrm{n}^2/V$, and
 $$ \omega_0^2 = \frac{k}{m} = \frac{\gamma p_0}{\rho}\,\frac{A_\mathrm{n}}{V\ell} = v^2\,\frac{A_\mathrm{n}}{V\ell} . $$ {#eq:sho-bottle}
-Here $v = \sqrt{\gamma p_0/\rho}$ is the [speed of sound]{.idx} in air, which Volume M6 derives. Its measured value is \qty{343}{m/s} at \qty{20}{°C}.
+Here $v = \sqrt{\gamma p_0/\rho}$ is the [speed of sound]{.idx} in air, which Volume M6 derives. In dry air at \qty{20}{°C} it is \qty{343}{m/s} [@cramer1993].
 
 ::: figure fig:sho-bottle {fig=m2-01-bottle width=1}
 (a) A bottle as an oscillator: the plug of air in the neck is the mass, and the air in the body is the spring. (b) The same oscillator drawn as a body on a spring.

@@ -15,7 +15,7 @@ A child stands still on a trampoline, which sags by \qty{12}{cm} under her. Trea
 :::
 
 ::: exercise exr:sho-start {level=1 kind=computation}
-A block of \qty{0.20}{kg} on a spring with $k = \qty{8.0}{N/m}$ is at $x_0 = \qty{-2.0}{cm}$ at $t = 0$ and moves with $v_0 = \qty{0.30}{m/s}$ toward $+x$. Find the amplitude, the phase constant and the first time at which the block is at $x = A$. Check the amplitude with the energy.
+A block of \qty{0.20}{kg} on a spring with $k = \qty{8.0}{N/m}$ passes $x_0 = \qty{-2.0}{cm}$ at $t = 0$, moving toward $+x$ at $v_0 = \qty{0.30}{m/s}$. Find the amplitude and the phase constant. How long before $t = 0$ was the block at its turning point $x = -A$? When does it first pass the middle, $x = 0$? Find its largest speed, and check it with the energy.
 :::
 
 ::: exercise exr:sho-energy-share {level=1 kind=computation}

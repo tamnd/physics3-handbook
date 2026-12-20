@@ -1,7 +1,7 @@
 ---
 title: Năng lượng
 source: content/M2-oscillations-and-waves/01-harmonic-oscillator/03-sho-energy.md
-source_hash: "9d3e2107"
+source_hash: "5f7b371f"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ $$ \langle\cos^2(\omega_0 t - \varphi)\rangle = \langle\sin^2(\omega_0 t - \varp
 
 Vậy động năng trung bình bằng thế năng trung bình, và mỗi đại lượng bằng một nửa năng lượng toàn phần:
 $$ \langle K \rangle = \langle U \rangle = \tfrac12 E = \tfrac14 kA^2 . $$ {#eq:sho-mean-energy}
-Vật lí nhiệt dùng kết quả này cho các nguyên tử của một chất rắn, nơi mỗi nguyên tử là một dao động tử nhỏ. Đó là một tính chất của parabol. Với một giếng có $U \propto x^4$, vật ở lâu hơn gần các thành dốc, và cùng một kiểu tính toán cho $\langle K \rangle = 2\langle U \rangle$. Sự chia đều của @eq:sho-mean-energy là thêm một dấu hiệu của một lực tuyến tính.
+Vật lí nhiệt dùng kết quả này cho các nguyên tử của một chất rắn, nơi mỗi nguyên tử là một dao động tử nhỏ. Đó là một tính chất của parabol. Với một giếng có $U \propto x^4$, đáy giếng phẳng và các thành giếng dốc, nên vật ở phần lớn thời gian tại nơi $U$ nhỏ. Cùng một kiểu tính toán cho $\langle K \rangle = 2\langle U \rangle$. Sự chia đều của @eq:sho-mean-energy là thêm một dấu hiệu của một lực tuyến tính.
 
 ## Giản đồ năng lượng
 
@@ -72,7 +72,7 @@ $$ F = -\frac{4F_\mathrm{T}}{L}\,y . $$
 :::
 
 ::: figure fig:sho-guitar {fig=m2-01-guitar width=0.9}
-Một dây có hai đầu cố định, bị kéo ở điểm giữa sang bên một đoạn $y$. Hai nửa dây kéo điểm giữa bằng lực căng dọc theo mỗi nửa; các thành phần dọc theo dây triệt tiêu nhau, và các thành phần vuông góc với dây cộng lại. Tỉ lệ theo phương ngang dây được phóng to cho dễ nhìn.
+Một dây có hai đầu cố định, bị kéo ở điểm giữa sang bên một đoạn $y$. Hai nửa dây kéo điểm giữa bằng lực căng dọc theo mỗi nửa; các thành phần dọc theo đường nối hai đầu triệt tiêu nhau, và các thành phần vuông góc với đường đó cộng lại. Tỉ lệ theo phương vuông góc với dây được phóng to cho dễ nhìn.
 :::
 
 ::: check chk:sho-energy

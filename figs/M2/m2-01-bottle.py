@@ -45,7 +45,7 @@ def bottle(a, b):
     ph.spring(b, (0, 0.45), (2.4, 0.45), coils=8, width=0.26)
     ph.block(b, (2.9, 0.45), 1.0, 0.8, fill="accent")
     b.label((1.2, 0.45), "k = \\gamma p_0 A_\\mathrm{n}^2/V", pos="above", gap=10)
-    b.label((2.9, 0), "m = \\rho A_\\mathrm{n}\\ell", pos="below", gap=4)
+    b.label((2.9, 0), "m = \\rho A_\\mathrm{n}\\ell", pos="below", gap=14)
     b.segment((2.5, 1.15), (3.3, 1.15), color="ink", width=style.VECTOR, arrow="<->")
     b.label((2.9, 1.15), "x", pos="above", gap=2)
     b.caption = "the model"

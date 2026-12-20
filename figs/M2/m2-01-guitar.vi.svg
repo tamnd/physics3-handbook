@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.86pt" height="104.14pt" viewBox="0 0 377.86 104.14">
 <!-- figure m2-01-guitar from figs/M2/m2-01-guitar.py, function guitar; fig:sho-guitar -->
-<metadata id="m3-figure">{"name": "m2-01-guitar", "source": "figs/M2/m2-01-guitar.py", "function": "guitar", "labels": ["fig:sho-guitar"], "sha256": "24278ebb4f3cdc381c6c82c33640406899cff73249a04f68424584df55caaeba", "alt": "A string fixed at two ends L apart, with a dashed line between the ends. The middle of the string is pulled up by y, so the string makes two straight halves at a small angle theta to the dashed line. At the middle two arrows F T point along the halves, down to the left and down to the right. Dashed parts of the two arrows along the dashed line point opposite ways; their parts across it both point down, and a longer arrow down from the middle, 2 F T sin theta, is their sum."}</metadata>
+<metadata id="m3-figure">{"name": "m2-01-guitar", "source": "figs/M2/m2-01-guitar.py", "function": "guitar", "labels": ["fig:sho-guitar"], "sha256": "1fcbd7d9ddc88748c28e695230cd57e1a97bb17aa909c933c91b625c06c1c01e", "alt": "A string fixed at two ends L apart, with a dashed line between the ends. The middle of the string is pulled up by y, so the string makes two straight halves at a small angle theta to the dashed line. At the middle two arrows F T point along the halves, down to the left and down to the right. Dashed parts of the two arrows along the dashed line point opposite ways; their parts across it both point down, and a longer arrow down from the middle, 2 F T sin theta, is their sum."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -103,19 +103,19 @@
 <use xlink:href="#glyph-1-0" x="270.814" y="30.119"/>
 </g>
 <g fill="#86198f">
-<use xlink:href="#glyph-0-3" x="199.711" y="66.166"/>
-<use xlink:href="#glyph-0-2" x="203.846" y="66.166"/>
+<use xlink:href="#glyph-0-3" x="200.498" y="36.139"/>
+<use xlink:href="#glyph-0-2" x="204.633" y="36.139"/>
 </g>
 <g fill="#86198f">
-<use xlink:href="#glyph-1-0" x="207.981" y="68.033"/>
+<use xlink:href="#glyph-1-0" x="208.768" y="38.007"/>
 </g>
 <g fill="#86198f">
-<use xlink:href="#glyph-2-0" x="213.497" y="66.166"/>
-<use xlink:href="#glyph-2-1" x="216.965" y="66.166"/>
-<use xlink:href="#glyph-2-2" x="219.375" y="66.166"/>
+<use xlink:href="#glyph-2-0" x="214.284" y="36.139"/>
+<use xlink:href="#glyph-2-1" x="217.752" y="36.139"/>
+<use xlink:href="#glyph-2-2" x="220.162" y="36.139"/>
 </g>
 <g fill="#86198f">
-<use xlink:href="#glyph-0-0" x="225.677" y="66.166"/>
+<use xlink:href="#glyph-0-0" x="226.465" y="36.139"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-4" x="186.478" y="96.042"/>
