@@ -15,6 +15,7 @@ This file gives how Physics 3.0 knows that a chapter and a volume are right. It 
 | Budget | A chapter or a volume more than 25 percent over its page budget (a warning at 10 percent) | v0.1.0 |
 | Languages | A translation whose structure differs from its English file | v0.1.0 |
 | Units | A labelled display whose sides have different dimensions; exp, log, sin or cos of a quantity with a dimension | v0.2.0 |
+| Math | A character in math that KaTeX does not take with the strict settings of the site, as the µ of `\mathrm{µF}`: write `\mu`, put words in `\text{...}` and a unit in `\qty` (S012) | v0.2.0 |
 | Constants | A constant typed by hand; a constant without a source | v0.2.0 |
 | Examples | A worked example or an estimate whose printed result differs from the result computed from its inputs | v0.2.0 |
 | Safety | A home lab without a safety box; a school activity with heat or tools without "with an adult"; an item of the list in [writing.md](writing.md), section 6 | v0.2.0 |

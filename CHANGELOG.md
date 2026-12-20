@@ -33,6 +33,7 @@ All notable changes to the handbook are recorded in this file. The versions foll
 ### Changed
 
 - The page budget of E1 chapter 10 (Faraday's law) is now 60 pages, its measured 59 pages rounded up to an even number, and the E1 volume goes from 756 to 758 pages, in `content/` and in `i18n/vi/`. Section 2.3 of `docs/plan/volumes/E1.md` gives the reason. The figures stay.
+- `docs/quality.md`, section 1: the check Math, S012 of phb v0.1.4: a character in math that KaTeX does not take with the strict settings of the site, as the µ of `\mathrm{µF}`, is a fault.
 - The page budget of M2 chapter 11 (Waves in two and three dimensions) is now 42 pages, the pages of the draft build of the complete chapter, and the M2 volume budget is now 440 pages (406 before; the plan already gave 40 pages to chapter 2), in `content/` and in `i18n/vi/`. Section 2.3 of `docs/plan/volumes/M2.md` gives the reason. The figures and the lab stay; only repetition is cut.
 - The page budget of E1 chapter 7 (The magnetic field) is now 62 pages, the pages that `phb` counts for the complete chapter, and the E1 volume goes from 748 to 756 pages, in `content/` and in `i18n/vi/`. Section 2.3 of `docs/plan/volumes/E1.md` gives the reason.
 - M1 chapter 3, section 3.3 (en, vi): one Lean box. The box on `law:newton-second` now says what Lean checks for `prop:zero-force-motion`, and the box on the proposition is gone, as docs/lean.md §6 asks. The vi glossary gets six terms of chapter 3: interaction pair, partner of a force, rider, drag area, midpoint method and sensor offset.
