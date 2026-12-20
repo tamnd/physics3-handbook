@@ -25,16 +25,16 @@ def ruler(c, x0):
 @figure("m1-10-equilibrium-two-conditions", size=(FULL, 1.9), alt=ALT)
 def two_conditions(c):
     ruler(c, 0.0)
+    c.segment((-F - 0.2, 0), (LR + F + 0.2, 0), color="muted", width=style.CONSTR, dash="dashed")
     force(c, (0.0, 0.0), (-F, 0), r"-\mathbf{F}", color=PUSH, pos="above")
     force(c, (LR, 0.0), (F, 0), r"\mathbf{F}", color=PUSH, pos="above")
-    c.segment((-F - 0.2, 0), (LR + F + 0.2, 0), color="muted", width=style.CONSTR, dash="dashed")
     c.text((LR / 2, -0.95), "(a) at rest", pos="center")
     x0 = LR + 2 * F + 1.0
     ruler(c, x0)
-    force(c, (x0 + LR, 0.0), (0, F), r"\mathbf{F}", color=PUSH, pos="right")
-    force(c, (x0, 0.0), (0, -F), r"-\mathbf{F}", color=PUSH, pos="left")
     for x in (x0, x0 + LR):
         c.segment((x, -F - 0.15), (x, F + 0.15), color="muted", width=style.CONSTR, dash="dashed")
+    force(c, (x0 + LR, 0.0), (0, F), r"\mathbf{F}", color=PUSH, pos="right")
+    force(c, (x0, 0.0), (0, -F), r"-\mathbf{F}", color=PUSH, pos="left")
     c.arrow((x0, F + 0.1), (x0 + LR, F + 0.1), color="mutedtext", width=style.CTRL, both=True)
     c.label((x0 + LR / 2, F + 0.1), "d", pos="above", color="mutedtext")
     c.arc((x0 + LR / 2, 0), 0.45, -60, 60, color="mutedtext", width=style.VECTOR, arrow="->")

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.46pt" height="145.78pt" viewBox="0 0 377.46 145.78">
 <!-- figure m1-10-stability-energy from figs/M1/m1-10-stability-energy.py, function energy; fig:stability-energy -->
-<metadata id="m3-figure">{"name": "m1-10-stability-energy", "source": "figs/M1/m1-10-stability-energy.py", "function": "energy", "labels": ["fig:stability-energy"], "sha256": "7b00c88c22f3e594c8241cb08ed9ac49c1565458c6137b5f31d7c49a2ea5ab25", "alt": "(a) Three copies of a tall box, side by side on a floor, each tilted to the right about its lower right edge: upright, at 15 degrees and at 26.6 degrees. Each has its centre of gravity marked, with a dashed vertical line through it. For the first two the line falls inside the base, to the left of the edge. For the third it passes through the edge. (b) A graph of the height y of the centre of gravity against the tilt phi, from 0 to 90 degrees. The curve rises from 0.40 metres to a maximum of 0.447 metres at 26.6 degrees and then falls to 0.20 metres at 90 degrees. Left of the maximum it says falls back, and right of it falls over."}</metadata>
+<metadata id="m3-figure">{"name": "m1-10-stability-energy", "source": "figs/M1/m1-10-stability-energy.py", "function": "energy", "labels": ["fig:stability-energy"], "sha256": "85238a6b919bfcae8dcd4ba641d0db02ffedf74f135f359930744db8069ac2cf", "alt": "(a) Three copies of a tall box, side by side on a floor, each tilted to the right about its lower right edge: upright, at 15 degrees and at 26.6 degrees. Each has its centre of gravity marked, with a dashed vertical line through it. For the first two the line falls inside the base, to the left of the edge. For the third it passes through the edge. (b) A graph of the height y of the centre of gravity against the tilt phi, from 0 to 90 degrees. The curve rises from 0.40 metres to a maximum of 0.447 metres at 26.6 degrees and then falls to 0.20 metres at 90 degrees. Left of the maximum it says falls back, and right of it falls over."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -164,26 +164,26 @@
 <path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-dasharray="0.498 1.494" stroke-miterlimit="10" d="M 262.72 -112.28 L 262.72 -33.19 " transform="matrix(0.998, 0, 0, -0.998, -2.099, 1.629)"/>
 <path fill="#a1381b" d="M 262.61 34.77 C 262.61 33.45 261.54 32.39 260.22 32.39 C 258.91 32.39 257.84 33.45 257.84 34.77 C 257.84 36.09 258.91 37.16 260.22 37.16 C 261.54 37.16 262.61 36.09 262.61 34.77 Z M 262.61 34.77 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="30.614" y="125.475"/>
+<use xlink:href="#glyph-0-0" x="30.614" y="129.437"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="34.777" y="122.117"/>
+<use xlink:href="#glyph-1-0" x="34.777" y="126.08"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="85.905" y="125.475"/>
-<use xlink:href="#glyph-0-2" x="90.068" y="125.475"/>
+<use xlink:href="#glyph-0-1" x="85.905" y="129.437"/>
+<use xlink:href="#glyph-0-2" x="90.068" y="129.437"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="94.231" y="122.117"/>
+<use xlink:href="#glyph-1-0" x="94.231" y="126.08"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-0-3" x="140.211" y="125.475"/>
-<use xlink:href="#glyph-0-4" x="144.374" y="125.475"/>
-<use xlink:href="#glyph-0-5" x="148.537" y="125.475"/>
-<use xlink:href="#glyph-0-4" x="150.507" y="125.475"/>
+<use xlink:href="#glyph-0-3" x="140.211" y="129.437"/>
+<use xlink:href="#glyph-0-4" x="144.374" y="129.437"/>
+<use xlink:href="#glyph-0-5" x="148.537" y="129.437"/>
+<use xlink:href="#glyph-0-4" x="150.507" y="129.437"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-1-0" x="154.67" y="122.117"/>
+<use xlink:href="#glyph-1-0" x="154.67" y="126.08"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="95.532" y="140.254"/>
@@ -260,14 +260,14 @@
 <use xlink:href="#glyph-3-2" x="271.308" y="109.097"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-2-4" x="226.613" y="98.273"/>
-<use xlink:href="#glyph-2-5" x="229.442" y="98.273"/>
-<use xlink:href="#glyph-2-6" x="232.773" y="98.273"/>
+<use xlink:href="#glyph-2-4" x="231.113" y="98.273"/>
+<use xlink:href="#glyph-2-5" x="233.942" y="98.273"/>
+<use xlink:href="#glyph-2-6" x="237.273" y="98.273"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-2-7" x="239.496" y="98.273"/>
-<use xlink:href="#glyph-2-8" x="241.86" y="98.273"/>
-<use xlink:href="#glyph-2-9" x="245.951" y="98.273"/>
+<use xlink:href="#glyph-2-7" x="243.996" y="98.273"/>
+<use xlink:href="#glyph-2-8" x="246.36" y="98.273"/>
+<use xlink:href="#glyph-2-9" x="250.451" y="98.273"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-2-10" x="304.357" y="99.397"/>

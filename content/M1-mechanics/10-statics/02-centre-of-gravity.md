@@ -2,7 +2,7 @@
 title: The centre of gravity
 ---
 
-Gravity pulls on every particle of a body, so the weight is not one force but a great many small ones. Each of them has its own torque. In @ex:sign-cable we put the whole weight of the rod at its middle. This section shows why that is right, finds the point for any body, and shows how to find it with a string or with two kitchen scales.
+Gravity pulls on every particle of a body, so the weight is not one force but a great many small ones. Each of them has its own torque. In @ex:sign-cable we put the whole weight of the rod at its middle. This section shows why that is right, finds the point for any body, and shows how to find it with a string or with two bathroom scales.
 
 ## One point for the whole weight
 
@@ -20,7 +20,7 @@ The result is the torque of one force $M\mathbf{g}$ at the centre of mass. The o
 The **centre of gravity** of a body is the point where its whole weight $M\mathbf{g}$ can act and give the same force and torque as the weights of all its parts, about every point. In a uniform field it is the centre of mass.
 :::
 
-All the bodies of this book, except in the last part of this section, are in a uniform field, so the two points are one. The two names keep two ideas apart. The centre of mass belongs to the body itself: it moves as @der:cm-motion says, and it exists in space far from any planet. The centre of gravity belongs to the body in a field: it is where the weight acts.
+All the bodies of this chapter, except in the last part of this section, are in a uniform field, so the two points are one. The two names keep two ideas apart. The centre of mass belongs to the body itself: it moves as @der:cm-motion says, and it exists in space far from any planet. The centre of gravity belongs to the body in a field: it is where the weight acts.
 
 ## Finding it with a plumb line
 
@@ -66,7 +66,7 @@ The point moves when the body changes its shape. Lift your arms over your head, 
 
 A tall body feels a slightly weaker field at its top than at its foot, because $g$ falls as $1/r^2$ with the distance $r$ from the centre of the Earth. The upper parts then weigh a little less, and the centre of gravity lies a little below the centre of mass. How much?
 
-Take a uniform tower of height $H$ on the ground, and tilt it by a small angle $\theta$, as in @fig:cg-tall-building. A slice at the height $z$ has the weight $\mathrm{d}F = (M/H)\,g(z)\,\mathrm{d}z$ and the lever arm $z\sin\theta$ about the foot. The net torque is the torque of the whole weight $F = \int\mathrm{d}F$ at the height
+Take a uniform tower of height $H$ on the ground, and tilt it by a small angle $\theta$, as in @fig:cg-tall-building. Take the weights of all the slices as vertical and parallel, and let only their size change with the height. A slice at the height $z$ has the weight $\mathrm{d}F = (M/H)\,g(z)\,\mathrm{d}z$ and the lever arm $z\sin\theta$ about the foot. The net torque is the torque of the whole weight $F = \int\mathrm{d}F$ at the height
 $$ z_\text{cg} = \frac{\int_0^H z\,g(z)\,\mathrm{d}z}{\int_0^H g(z)\,\mathrm{d}z} . $$
 With $g(z) = g_0 R^2/(R + z)^2 \approx g_0(1 - 2z/R)$, where $R$ is the radius of the Earth, the integrals give $z_\text{cg} \approx \tfrac12 H - H^2/(6R)$ to first order in $H/R$. For a uniform tower of $\qty{830}{m}$, about the height of the tallest building, the field at the top is $0.026$ percent weaker than at the foot, and $H^2/(6R) = (\qty{830}{m})^2/(6 \times \qty{6.371e6}{m}) = \qty{1.8}{cm}$. The centre of gravity is $\qty{1.8}{cm}$ below the centre of mass, at $\qty{415}{m}$.
 

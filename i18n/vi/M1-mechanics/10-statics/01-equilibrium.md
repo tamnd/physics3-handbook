@@ -1,7 +1,7 @@
 ---
 title: Cân bằng của vật rắn
 source: content/M1-mechanics/10-statics/01-equilibrium.md
-source_hash: "6ff282cf"
+source_hash: "b87e92f4"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
@@ -75,7 +75,7 @@ Các lực đều thẳng đứng, nên chỉ các khoảng cách theo phương 
 
 Khi mọi lực nằm trong một mặt phẳng, các phương trình vectơ của @def:static-equilibrium trở thành ba phương trình cho các con số:
 $$ \sum F_x = 0 , \qquad \sum F_y = 0 , \qquad \sum \tau_z = 0 \ \text{đối với một điểm.} $$ {#eq:three-equations}
-Ba phương trình có thể xác định nhiều nhất ba ẩn số: chẳng hạn độ lớn và hướng của lực tại một [bản lề]{.idx} (hai con số) và lực căng của một sợi cáp. Bạn có thể thay một trong hai phương trình lực bằng một phương trình mômen lực đối với một điểm thứ hai, hoặc thay cả hai bằng các phương trình mômen lực đối với ba điểm không thẳng hàng. Hệ phương trình mới vẫn tương đương với @eq:three-equations, và thường giải nhanh hơn.
+Ba phương trình có thể xác định nhiều nhất ba ẩn số: chẳng hạn độ lớn và hướng của lực tại một [bản lề]{.idx} (hai con số) và lực căng của một sợi cáp. Bạn có thể thay một trong hai phương trình lực bằng một phương trình mômen lực đối với một điểm thứ hai. Khi đó đường thẳng đi qua hai điểm không được vuông góc với trục của phương trình lực mà bạn giữ lại. Bạn cũng có thể thay cả hai phương trình lực bằng các phương trình mômen lực đối với ba điểm không thẳng hàng. Mỗi hệ phương trình mới vẫn tương đương với @eq:three-equations, và thường giải nhanh hơn.
 
 ## Phương pháp
 
@@ -94,7 +94,7 @@ Phương pháp trên tấm biển của @ex:sign-cable. (1) Thanh, tách khỏi 
 ::: example ex:sign-cable (Lực căng trong sợi cáp giữ tấm biển)
 Một thanh đồng chất dài $\ell = \qty{1.20}{m}$, khối lượng $m_r = \qty{3.0}{kg}$, nhô ra vuông góc với một bức tường, gắn vào tường bằng một bản lề. Một tấm biển khối lượng $m_s = \qty{8.0}{kg}$ treo ở đầu xa của thanh. Một sợi cáp nối từ đầu xa đến tường giữ cho thanh nằm ngang, hợp với thanh góc $40^\circ$, như @fig:sign-cable cho thấy. Tìm lực căng của sợi cáp và lực của bản lề tác dụng lên thanh.
 
-*Ước lượng.* Nếu không có sợi cáp, đầu xa phải chịu khoảng một nửa trọng lượng của thanh và toàn bộ trọng lượng của tấm biển, khoảng $(1{,}5 + 8{,}0) \times \qty{10}{N} \approx \qty{95}{N}$. Sợi cáp kéo xiên, nên chỉ phần thẳng đứng của lực căng, $F_T\sin 40^\circ \approx 0{,}64\,F_T$, giữ được trọng lượng này. Vậy có thể chờ đợi $F_T \approx \qty{150}{N}$.
+*Ước lượng.* Một sợi cáp thẳng đứng ở đầu xa sẽ phải chịu khoảng một nửa trọng lượng của thanh và toàn bộ trọng lượng của tấm biển, khoảng $(1{,}5 + 8{,}0) \times \qty{10}{N} \approx \qty{95}{N}$. Sợi cáp thật kéo xiên, nên chỉ phần thẳng đứng của lực căng, $F_T\sin 40^\circ \approx 0{,}64\,F_T$, giữ được trọng lượng này. Vậy có thể chờ đợi $F_T \approx \qty{150}{N}$.
 
 *Lời giải.* Chọn trục $x$ dọc theo thanh, hướng ra xa tường, và trục $y$ hướng lên. Bốn lực tác dụng lên thanh: trọng lượng $m_r g$ của thanh tại điểm giữa, lực kéo $m_s g$ của tấm biển tại đầu xa, lực căng $F_T$ dọc theo sợi cáp hướng về phía tường, và lực của bản lề. Lực của bản lề có các thành phần $H_x$ và $H_y$. Lấy mômen lực đối với bản lề. $H_x$ và $H_y$ không có cánh tay đòn đối với điểm đó. Lực căng tác dụng tại đầu xa, với phần thẳng đứng $F_T\sin 40^\circ$ và cánh tay đòn $\ell$, còn phần nằm ngang của nó hướng vào bản lề:
 $$ F_T \ell\sin 40^\circ - m_r g\,\tfrac12 \ell - m_s g\,\ell = 0 , $$
@@ -102,7 +102,7 @@ nên
 $$ F_T = \frac{(\tfrac12 m_r + m_s)\,g}{\sin 40^\circ} = \frac{\qty{9.5}{kg} \times \const{g}}{0.6428} = \qty{145}{N} . $$
 Chiều dài $\ell$ bị triệt tiêu. Hai phương trình lực cho lực của bản lề:
 $$ H_x = F_T\cos 40^\circ = \qty{111}{N} , \qquad H_y = (m_r + m_s)\,g - F_T\sin 40^\circ = \qty{107.9}{N} - \qty{93.2}{N} = \qty{14.7}{N} . $$
-Bản lề đẩy thanh ra xa tường với lực $\qty{111}{N}$ và đẩy lên với lực $\qty{14.7}{N}$: một lực $\qty{112}{N}$ hướng lên trên thanh một góc $7{,}5^\circ$.
+Bản lề đẩy thanh ra xa tường với lực $\qty{111}{N}$ và đẩy lên với lực $\qty{14.7}{N}$: một lực $\qty{112}{N}$ hướng lên, hợp với thanh một góc $7{,}5^\circ$.
 
 *Kiểm tra.* Lấy mômen lực đối với đầu xa của thanh. Ở đó $F_T$ và lực kéo của tấm biển không có cánh tay đòn, còn $H_x$ tác dụng dọc theo thanh. Phần còn lại là $H_y \ell - m_r g\,\tfrac12 \ell = \qty{14.7}{N} \times \qty{1.20}{m} - \qty{3.0}{kg} \times \const{g} \times \qty{0.60}{m} \approx 0$, đúng như phải thế. Mỗi số hạng là một lực nhân với một chiều dài, tính bằng N m.
 :::

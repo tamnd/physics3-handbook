@@ -31,7 +31,7 @@ def sign(c):
     beam(c, 0.0, x1, 0.05, h=0.1)
     hinge(c, (0.0, 0.0))
     c.segment((x1, 0.0), top, color=TENSION, width=style.VECTOR)
-    c.angle((x1, 0.0), top, (0.0, 0.0), label="40^\\circ", r=16)
+    c.angle((x1, 0.0), top, (0.0, 0.0), label="40^\\circ", r=24)
     w, sx = 0.7, x1 - 0.05        # the sign hangs from a hook at the far end on two chains
     c.segment((x1 - 0.02, -0.05), (sx - w / 2 + 0.08, -0.35), color="ink", width=style.CTRL)
     c.segment((x1 - 0.02, -0.05), (sx + w / 2 - 0.08, -0.35), color="ink", width=style.CTRL)
@@ -41,11 +41,11 @@ def sign(c):
     c.text((x1 / 2, -1.05), "(a)", pos="center")
     # (b) the free-body diagram
     x0 = x1 + 1.3
-    beam(c, x0, x0 + x1, 0.05, h=0.1, fill=tint("ink", 0.92))
-    hinge(c, (x0, 0.0))
+    beam(c, x0, x0 + x1, 0.05, h=0.1, fill=tint("ink", 0.92))   # the rod alone: no hinge, its force instead
     force(c, (x0 + x1, 0.0), polar(K * FT, 180 - TH), "F_T", color=TENSION, pos="above")
     force(c, (x0 + x1 / 2, 0.0), (0, -K * MR * G), "m_r g", color=WEIGHT, pos="below")
     force(c, (x0 + x1, 0.0), (0, -K * MS * G), "m_s g", color=WEIGHT, pos="right")
-    force(c, (x0, -0.12), (K * HX, 0), "H_x", color=SUPPORT, pos="below", at=0.5)
+    force(c, (x0, 0.0), (K * HX, 0), None, color=SUPPORT)               # from the hinge, along the rod
+    c.label((x0 + K * HX / 2, -0.05), "H_x", pos="below", color=SUPPORT)
     force(c, (x0, 0.0), (0, K * HY), "H_y", color=SUPPORT, pos="above left")
     c.text((x0 + x1 / 2, -1.05), "(b)", pos="center")

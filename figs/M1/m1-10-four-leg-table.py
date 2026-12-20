@@ -37,5 +37,6 @@ def table(c):
                 c.circle(p, 0.22 * math.sqrt(f / 0.5), color=NORMAL, width=style.VECTOR, fill=tint(NORMAL, 0.6))
             else:
                 c.circle(p, 0.03, color="ink", width=style.VECTOR, fill="white")
-            c.label(p, LABEL[f], pos="above right" if sy > 0 else "below right", gap=10)
+            c.label(p, LABEL[f], pos="above right" if sy > 0 else "below right",
+                    gap={0.25: 10, 0.5: 15, 0.0: 6}[f])
         c.text((x0, -1.2), name, pos="center")

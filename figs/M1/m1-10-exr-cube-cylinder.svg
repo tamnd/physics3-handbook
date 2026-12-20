@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="238.47pt" height="162.9pt" viewBox="0 0 238.47 162.9">
 <!-- figure m1-10-exr-cube-cylinder from figs/M1/m1-10-exr-cube-cylinder.py, function cube; fig:exr-cube-cylinder -->
-<metadata id="m3-figure">{"name": "m1-10-exr-cube-cylinder", "source": "figs/M1/m1-10-exr-cube-cylinder.py", "function": "cube", "labels": ["fig:exr-cube-cylinder"], "sha256": "31d761b1434c96e633fd0f1e76938da13e0f9e981e8a7280ca3c205ce5e36480", "alt": "Two drawings of a cube on a horizontal cylinder seen from its end, as a circle of radius R. (a) The cube rests on the top of the cylinder, with its centre right above the axis. (b) The cube has rolled to the right by the angle phi. Its lower face touches the cylinder at the point P, at the angle phi from the top. An arc on the cylinder from the top to P and a segment along the face from P to C, the centre of the lower face, both have the length R phi. The centre of the cube is marked."}</metadata>
+<metadata id="m3-figure">{"name": "m1-10-exr-cube-cylinder", "source": "figs/M1/m1-10-exr-cube-cylinder.py", "function": "cube", "labels": ["fig:exr-cube-cylinder"], "sha256": "4919ff3ff18faa74f6b21a566d4944fd4224e7f974b46eacdd5b1f8d7f050e89", "alt": "Two drawings of a cube on a horizontal cylinder seen from its end, as a circle of radius R. (a) The cube rests on the top of the cylinder, with its centre right above the axis. (b) The cube has rolled to the right by the angle phi. Its lower face touches the cylinder at the point P, at the angle phi from the top. An arc on the cylinder from the top to P and a segment along the face from P to C, the centre of the lower face, both have the length R phi. The centre of the cube is marked."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -82,16 +82,16 @@
 <use xlink:href="#glyph-1-2" x="41.664" y="157.367"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="209.644" y="70.632"/>
+<use xlink:href="#glyph-0-3" x="208.654" y="63.631"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-4" x="180.202" y="56.687"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-0-1" x="200.933" y="56.145"/>
+<use xlink:href="#glyph-0-1" x="192.859" y="54.589"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-0-0" x="206.283" y="56.145"/>
+<use xlink:href="#glyph-0-0" x="198.209" y="54.589"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="183.909" y="157.367"/>

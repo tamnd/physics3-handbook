@@ -9,7 +9,7 @@ from phb.figlib import HALF, figure, style, tint
 M, W, D, HD = 24.0, 0.90, 1.60, 2.0     # kg, width, the distance of the hinges, the height of the door (m)
 FH = M * G * (W / 2) / D
 assert abs(FH - 66.2) < 0.05
-K = 0.0035    # units of the drawing for each newton
+K = 0.0025    # units of the drawing for each newton
 
 ALT = ("A door seen from the front, hung on two hinges, 1 and 2, on its left edge, 1.60 metres apart; the door is "
        "0.90 metres wide. An arrow points down from the centre of the door: its weight, 24 kilograms times g.")

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="309.17pt" height="163.85pt" viewBox="0 0 309.17 163.85">
 <!-- figure m1-10-ladder-slip-angle-vs-mu from figs/M1/m1-10-ladder-slip-angle-vs-mu.py, function slip; fig:ladder-slip-angle-vs-mu -->
-<metadata id="m3-figure">{"name": "m1-10-ladder-slip-angle-vs-mu", "source": "figs/M1/m1-10-ladder-slip-angle-vs-mu.py", "function": "slip", "labels": ["fig:ladder-slip-angle-vs-mu"], "sha256": "48cd7fdbc3358fa2acd365753ed7f6aaf6887d1e313f4535bbb1ddc1e2f634f5", "alt": "A graph of the slip angle theta_min of a ladder, in degrees from 0 to 90, against the coefficient of friction of the floor mu_f from 0 to 1. Three curves fall from left to right: for mu_w = 0, from about 79 degrees at mu_f = 0.1 to 27 degrees at mu_f = 1; for mu_w = 0.3, a few degrees lower; and for mu_w = 0.6, lower again, to 11 degrees at mu_f = 1. The region above the curves is marked stays and the region below slips. A dot on the middle curve marks mu_f = 0.35 at 52 degrees. A dashed level line at 76 degrees marks the rule of four to one."}</metadata>
+<metadata id="m3-figure">{"name": "m1-10-ladder-slip-angle-vs-mu", "source": "figs/M1/m1-10-ladder-slip-angle-vs-mu.py", "function": "slip", "labels": ["fig:ladder-slip-angle-vs-mu"], "sha256": "df8131e9ee882395afdfb4f48cb54184314c7ea914a98c9fab1d476746edfcc7", "alt": "A graph of the slip angle theta_min of a ladder, in degrees from 0 to 90, against the coefficient of friction of the floor mu_f from 0 to 1. Three curves fall from left to right: for mu_w = 0, from about 79 degrees at mu_f = 0.1 to 27 degrees at mu_f = 1; for mu_w = 0.3, a few degrees lower; and for mu_w = 0.6, lower again, to 11 degrees at mu_f = 1. The region above the curves is marked stays and the region below slips. A dot on the middle curve marks mu_f = 0.35 at 52 degrees. A dashed level line at 76 degrees marks the rule of four to one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -196,26 +196,26 @@
 <use xlink:href="#glyph-3-2" x="286.278" y="51.143"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-0-0" x="211.073" y="99.762"/>
+<use xlink:href="#glyph-0-0" x="274.796" y="116.312"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-1-2" x="215.401" y="101.64"/>
+<use xlink:href="#glyph-1-2" x="279.124" y="118.19"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-0-11" x="222.519" y="99.762"/>
+<use xlink:href="#glyph-0-11" x="286.242" y="116.312"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-0-2" x="230.791" y="99.762"/>
+<use xlink:href="#glyph-0-2" x="294.514" y="116.312"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="161.535" y="114.344"/>
-<use xlink:href="#glyph-0-3" x="165.693" y="114.344"/>
-<use xlink:href="#glyph-0-9" x="167.66" y="114.344"/>
+<use xlink:href="#glyph-0-2" x="274.796" y="127.071"/>
+<use xlink:href="#glyph-0-3" x="278.954" y="127.071"/>
+<use xlink:href="#glyph-0-9" x="280.921" y="127.071"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-2" x="232.156" y="139.74"/>
-<use xlink:href="#glyph-0-3" x="236.314" y="139.74"/>
-<use xlink:href="#glyph-0-6" x="238.281" y="139.74"/>
+<use xlink:href="#glyph-0-2" x="274.796" y="137.786"/>
+<use xlink:href="#glyph-0-3" x="278.954" y="137.786"/>
+<use xlink:href="#glyph-0-6" x="280.921" y="137.786"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-12" x="110.174" y="77.254"/>

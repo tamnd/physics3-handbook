@@ -1,7 +1,7 @@
 ---
 title: "Thí nghiệm: sự trượt của cái thang và tòa tháp nghiêng"
 source: content/M1-mechanics/10-statics/06-statics-lab.md
-source_hash: "4dc9325d"
+source_hash: "705040dc"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
@@ -25,8 +25,8 @@ Khi trượt, cây thước đổ nằm xuống mặt bàn cùng với chiếc �
 
 *Cách làm, góc trượt.*
 
-1. Dán một tờ giấy lên mặt bàn, sát mặt bên của cái hộp. Dựng cây thước trên tờ giấy, đầu trên tựa vào mặt bên của cái hộp, ở góc khoảng $80^\circ$, như trên @fig:ladder-lab-setup.
-2. Bắt đầu ghi "Inclination". Dịch chân cây thước ra xa cái hộp khoảng $\qty{5}{mm}$, buông tay, và chờ hai giây. Làm như vậy nhiều lần. Mỗi bước hạ cây thước xuống chưa đến nửa độ.
+1. Dán một tờ giấy lên mặt bàn, sát mặt bên của cái hộp. Dựng cây thước trên tờ giấy, đầu trên tựa vào mặt bên của cái hộp, ở góc khoảng $80^\circ$, như trên @fig:ladder-lab-setup. Đầu trên phải chạm vào mặt phẳng của thành hộp, không chạm vào mép trên của hộp, nên hộp phải cao hơn đầu trên của cây thước.
+2. Bắt đầu ghi "Inclination". Dịch chân cây thước ra xa cái hộp khoảng $\qty{5}{mm}$, buông tay, và chờ hai giây. Làm như vậy nhiều lần. Với một thước mét, mỗi bước hạ cây thước xuống chưa đến nửa độ.
 3. Đến một bước nào đó, chân thước trượt và cây thước đổ. Trong bản ghi, đoạn nằm ngang cuối cùng trước khi đổ là góc trượt của lần đo đó. Làm mười lần.
 4. Làm lại với mảnh vải dưới chân thước, và với bìa nhựa dán trên mặt bên của cái hộp.
 
@@ -42,7 +42,7 @@ Khi trượt, cây thước đổ nằm xuống mặt bàn cùng với chiếc �
 Cách bố trí của @lab:ladder-slip. Một thước mét có điện thoại dán ở chính giữa dựa vào mặt bên của một cái hộp đầy sách. Chân thước đứng trên một tờ giấy dán trên mặt bàn. Chân thước dịch ra xa cái hộp theo từng bước khoảng $\qty{5}{mm}$, và điện thoại ghi lại góc $\theta$ của cây thước. Khăn trên bàn đỡ cây thước khi nó đổ.
 :::
 
-*Xử lí số liệu.* Độ bất định của dự đoán gần như hoàn toàn đến từ $\mu_f$. Đạo hàm của @eq:ladder-slip cho $\partial\theta_\text{min}/\partial\mu_f \approx -89^\circ$ cho mỗi đơn vị của $\mu_f$ tại $\mu_f = 0{,}35$, nên một sai số $0{,}01$ của $\mu_f$ cho $0{,}9^\circ$, còn một sai số $0{,}01$ của $\mu_w$ chỉ cho $0{,}1^\circ$. @fig:ladder-lab-data vẽ ba cặp mặt tiếp xúc. Trong bản ghi mô phỏng, mỗi góc đo được thấp hơn dự đoán của nó khoảng $1^\circ$, cỡ một độ bất định tổng hợp, từ $1{,}0^\circ$ đến $1{,}3^\circ$. Cả ba đều nằm về cùng một phía, và điều này gợi ý một sai số nhỏ của phương pháp. Có hai nguyên nhân dễ xảy ra. Mỗi bước dịch chân thước làm cây thước giật nhẹ, và cú giật có thể làm sự trượt bắt đầu sớm hơn một chút. Ngoài ra, phương pháp mặt nghiêng đo ma sát của mặt phẳng của cây thước, còn chân thước chạm tờ giấy bằng đầu mút của nó. Hãy thay đổi một trong hai điều này và xem độ chênh lệch có thay đổi không.
+*Xử lí số liệu.* Độ bất định của dự đoán gần như hoàn toàn đến từ $\mu_f$. Đạo hàm của @eq:ladder-slip cho $\partial\theta_\text{min}/\partial\mu_f \approx -89^\circ$ cho mỗi đơn vị của $\mu_f$ tại $\mu_f = 0{,}35$, nên một sai số $0{,}01$ của $\mu_f$ cho $0{,}9^\circ$, còn một sai số $0{,}01$ của $\mu_w$ chỉ cho $0{,}1^\circ$. @fig:ladder-lab-data vẽ ba cặp mặt tiếp xúc. Trong bản ghi mô phỏng, mỗi góc đo được thấp hơn dự đoán của nó khoảng $1^\circ$, cỡ một độ bất định tổng hợp, từ $0{,}9^\circ$ đến $1{,}3^\circ$. Cả ba đều nằm về cùng một phía, và điều này gợi ý một sai số nhỏ của phương pháp. Có hai nguyên nhân dễ xảy ra. Mỗi bước dịch chân thước làm cây thước giật nhẹ, và cú giật có thể làm sự trượt bắt đầu sớm hơn một chút. Ngoài ra, phương pháp mặt nghiêng đo ma sát của mặt phẳng của cây thước, còn chân thước chạm tờ giấy bằng đầu mút của nó. Hãy thay đổi một trong hai điều này và xem độ chênh lệch có thay đổi không.
 
 ::: figure fig:ladder-lab-data {fig=m1-10-ladder-lab-data width=1}
 Một lần đo mô phỏng của @lab:ladder-slip, không phải một phép đo. Góc trượt đo được theo góc dự đoán cho ba cặp mặt tiếp xúc, với thanh sai số bằng một sai số chuẩn cho các góc đo được và bằng một độ bất định chuẩn cho các dự đoán. Đường chéo là nơi hai giá trị bằng nhau. Ba điểm nằm thấp hơn nó khoảng $1^\circ$.

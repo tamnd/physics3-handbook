@@ -55,9 +55,10 @@ def pisa(c):
     g = tower(c, o, TILT)
     c.segment((g[0], g[1] + 0.25), (g[0], 0.0), color="accent", width=style.CTRL, dash="dashed")
     dim(c, (o[0] - D_F / 2 * S, 0.0), (o[0] + D_F / 2 * S, 0.0), "19.6\\,\\mathrm{m}", off=(0, -0.3))
-    c.label(g, "22.6\\,\\mathrm{m}", pos="left", gap=8)
+    dim(c, o, g, "22.6\\,\\mathrm{m}", off=rot((-0.5, 0.0), -TILT), pos="left")   # along the axis, outside the shaft
     c.segment(o, add(o, rot((0, 2.45), -TILT)), color="muted", width=style.CONSTR, dash="dotted")   # the axis
-    c.angle(g, o, (g[0], 0.0), label="5.5^\\circ", r=18)
+    c.angle(g, o, (g[0], 0.0), r=12)
+    c.label(add(g, (0.0, -0.2)), "5.5^\\circ", pos="left")    # the wedge is too narrow for the label
     c.text((o[0], -0.85), "(a) 1993", pos="center")
     # (b) the rigid limit
     e = (4.0, 0.0)

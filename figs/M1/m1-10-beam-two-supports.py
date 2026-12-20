@@ -40,8 +40,8 @@ def two_supports(c):
     beam(c, 0.0, x1, 0.0, h=0.07, fill=BODY)
     pin(c, (XA * S, -0.07), size=0.13)
     pin(c, (XB * S, -0.07), size=0.13)
-    c.label((XA * S, -0.2), "A", pos="left", gap=6)
-    c.label((XB * S, -0.2), "B", pos="right", gap=6)
+    c.label((XA * S - 0.12, -0.13), "A", pos="left")
+    c.label((XB * S + 0.12, -0.13), "B", pos="right")
     for x, col in ((1.0, "muted"), (3.0, "muted"), (X_TIP, "ink")):
         person(c, (x * S, 0.0), h=0.6, color=col)
     c.label((X_TIP * S, 0.66), "x = 3.50\\,\\mathrm{m}", pos="above", size="footnotesize")

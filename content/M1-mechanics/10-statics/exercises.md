@@ -67,7 +67,7 @@ A painter wants to stand on the outer end of a uniform plank of $\qty{2.0}{m}$ a
 ## Ladders, tipping and stability
 
 ::: exercise exr:fridge-tilt {level=1 kind=computation}
-A full fridge has a depth of $\qty{0.60}{m}$ and a height of $\qty{1.80}{m}$, with its centre of gravity at its centre. You tilt it back onto its rear edge to put a trolley under it. (a) At what tilt does it tip over backward? (b) Does the angle change if you take the food out, so that the mass falls but the centre of gravity stays at the centre? (c) The motor at the bottom makes the centre of gravity lower than the centre. Does this make the tipping angle larger or smaller?
+A full fridge has a depth of $\qty{0.70}{m}$ and a height of $\qty{1.80}{m}$, with its centre of gravity at its centre. You tilt it back onto its rear edge to put a trolley under it. (a) At what tilt does it tip over backward? (b) Does the angle change if you take the food out, so that the mass falls but the centre of gravity stays at the centre? (c) The motor at the bottom makes the centre of gravity lower than the centre. Does this make the tipping angle larger or smaller?
 :::
 
 ::: exercise exr:ladder-person {level=2 kind=computation}

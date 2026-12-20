@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="278.25pt" height="178.42pt" viewBox="0 0 278.25 178.42">
 <!-- figure m1-10-ladder-lab-data from figs/M1/m1-10-ladder-lab-data.py, function data; fig:ladder-lab-data -->
-<metadata id="m3-figure">{"name": "m1-10-ladder-lab-data", "source": "figs/M1/m1-10-ladder-lab-data.py", "function": "data", "labels": ["fig:ladder-lab-data"], "sha256": "360012b3a6779776e717722adf066bdf179b09430a414f1e673387882f027220", "alt": "A simulated run, not a measurement. A graph of the measured slip angle, from 34 to 56 degrees, against the predicted slip angle on the same scale. A diagonal line marks where the two agree. Three points with error bars in both directions: cloth on box near 37 predicted and 36 measured, paper on box near 52 and 51, and paper on plastic near 53.5 and 52.7. All three lie about one degree below the diagonal."}</metadata>
+<metadata id="m3-figure">{"name": "m1-10-ladder-lab-data", "source": "figs/M1/m1-10-ladder-lab-data.py", "function": "data", "labels": ["fig:ladder-lab-data"], "sha256": "18a811c4ff1639900388d9335d3260e0b4620189bab5bb5aee3fe2c44f6b47ec", "alt": "A simulated run, not a measurement. A graph of the measured slip angle, from 34 to 56 degrees, against the predicted slip angle on the same scale. A diagonal line marks where the two agree. Three points with error bars in both directions: cloth on box near 37 predicted and 36 measured, paper on box near 52 and 51, and paper on plastic near 53.5 and 52.7. All three lie about one degree below the diagonal."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -277,62 +277,62 @@
 <use xlink:href="#glyph-0-9" x="73.872" y="159.181"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-9" x="97.192" y="44.733"/>
-<use xlink:href="#glyph-0-10" x="101.661" y="44.733"/>
-<use xlink:href="#glyph-0-11" x="104.083" y="44.733"/>
-<use xlink:href="#glyph-0-12" x="108.167" y="44.733"/>
+<use xlink:href="#glyph-0-9" x="149.774" y="52.205"/>
+<use xlink:href="#glyph-0-10" x="154.243" y="52.205"/>
+<use xlink:href="#glyph-0-11" x="156.665" y="52.205"/>
+<use xlink:href="#glyph-0-12" x="160.749" y="52.205"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-13" x="112.252" y="44.733"/>
+<use xlink:href="#glyph-0-13" x="164.833" y="52.205"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="116.443" y="44.733"/>
-<use xlink:href="#glyph-0-15" x="121.287" y="44.733"/>
-<use xlink:href="#glyph-0-1" x="126.095" y="44.733"/>
-<use xlink:href="#glyph-0-19" x="130.841" y="44.733"/>
+<use xlink:href="#glyph-0-5" x="169.025" y="52.205"/>
+<use xlink:href="#glyph-0-15" x="173.869" y="52.205"/>
+<use xlink:href="#glyph-0-1" x="178.677" y="52.205"/>
+<use xlink:href="#glyph-0-19" x="183.423" y="52.205"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-20" x="201.848" y="76.872"/>
-<use xlink:href="#glyph-0-21" x="204.207" y="76.872"/>
-<use xlink:href="#glyph-0-5" x="208.291" y="76.872"/>
+<use xlink:href="#glyph-0-20" x="201.848" y="99.278"/>
+<use xlink:href="#glyph-0-21" x="204.207" y="99.278"/>
+<use xlink:href="#glyph-0-5" x="208.291" y="99.278"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-8" x="215.37" y="76.872"/>
-<use xlink:href="#glyph-0-15" x="219.195" y="76.872"/>
-<use xlink:href="#glyph-0-22" x="224.003" y="76.872"/>
-<use xlink:href="#glyph-0-12" x="228.088" y="76.872"/>
+<use xlink:href="#glyph-0-8" x="215.37" y="99.278"/>
+<use xlink:href="#glyph-0-15" x="219.195" y="99.278"/>
+<use xlink:href="#glyph-0-22" x="224.003" y="99.278"/>
+<use xlink:href="#glyph-0-12" x="228.088" y="99.278"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-23" x="234.925" y="76.872"/>
-<use xlink:href="#glyph-0-24" x="241.985" y="76.872"/>
+<use xlink:href="#glyph-0-23" x="234.925" y="99.278"/>
+<use xlink:href="#glyph-0-24" x="241.985" y="99.278"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-25" x="248.724" y="76.872"/>
-<use xlink:href="#glyph-0-15" x="253.362" y="76.872"/>
-<use xlink:href="#glyph-0-26" x="258.171" y="76.872"/>
-<use xlink:href="#glyph-0-5" x="262.675" y="76.872"/>
-<use xlink:href="#glyph-0-9" x="267.519" y="76.872"/>
-<use xlink:href="#glyph-0-13" x="271.988" y="76.872"/>
+<use xlink:href="#glyph-0-25" x="248.724" y="99.278"/>
+<use xlink:href="#glyph-0-15" x="253.362" y="99.278"/>
+<use xlink:href="#glyph-0-26" x="258.171" y="99.278"/>
+<use xlink:href="#glyph-0-5" x="262.675" y="99.278"/>
+<use xlink:href="#glyph-0-9" x="267.519" y="99.278"/>
+<use xlink:href="#glyph-0-13" x="271.988" y="99.278"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-27" x="201.848" y="93.684"/>
-<use xlink:href="#glyph-0-15" x="206.423" y="93.684"/>
-<use xlink:href="#glyph-0-24" x="211.232" y="93.684"/>
-<use xlink:href="#glyph-0-5" x="215.736" y="93.684"/>
-<use xlink:href="#glyph-0-9" x="220.58" y="93.684"/>
+<use xlink:href="#glyph-0-27" x="201.848" y="116.09"/>
+<use xlink:href="#glyph-0-15" x="206.423" y="116.09"/>
+<use xlink:href="#glyph-0-24" x="211.232" y="116.09"/>
+<use xlink:href="#glyph-0-5" x="215.736" y="116.09"/>
+<use xlink:href="#glyph-0-9" x="220.58" y="116.09"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-25" x="227.283" y="93.684"/>
-<use xlink:href="#glyph-0-15" x="231.922" y="93.684"/>
-<use xlink:href="#glyph-0-18" x="236.73" y="93.684"/>
-<use xlink:href="#glyph-0-10" x="240.814" y="93.684"/>
+<use xlink:href="#glyph-0-25" x="227.283" y="116.09"/>
+<use xlink:href="#glyph-0-15" x="231.922" y="116.09"/>
+<use xlink:href="#glyph-0-18" x="236.73" y="116.09"/>
+<use xlink:href="#glyph-0-10" x="240.814" y="116.09"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-28" x="245.471" y="93.684"/>
-<use xlink:href="#glyph-0-29" x="248.956" y="93.684"/>
+<use xlink:href="#glyph-0-28" x="245.471" y="116.09"/>
+<use xlink:href="#glyph-0-29" x="248.956" y="116.09"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-2" x="255.695" y="93.684"/>
-<use xlink:href="#glyph-0-3" x="260.217" y="93.684"/>
+<use xlink:href="#glyph-0-2" x="255.695" y="116.09"/>
+<use xlink:href="#glyph-0-3" x="260.217" y="116.09"/>
 </g>
 </svg>

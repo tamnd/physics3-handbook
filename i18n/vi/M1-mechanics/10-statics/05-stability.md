@@ -1,12 +1,12 @@
 ---
 title: Tính bền của cân bằng
 source: content/M1-mechanics/10-statics/05-stability.md
-source_hash: "574bd2ef"
+source_hash: "9d896795"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
 
-Một vật đang cân bằng có thể mất cân bằng sau một cú đẩy nhỏ. Một cây bút chì dựng trên đầu nhọn thì đổ; cũng cây bút chì đó nằm trên thân thì lăn một chút rồi dừng; một cái hộp bị nghiêng một chút thì trở lại. Ba phương trình của @eq:three-equations không phân biệt được các trường hợp này, vì chúng chỉ đúng tại thời điểm cân bằng. Để biết điều gì xảy ra sau cú đẩy, hãy xét năng lượng, như trong @sec:energy-diagrams.
+Một vật đang cân bằng có thể mất cân bằng sau một cú đẩy nhỏ. Một cây bút chì dựng trên đầu nhọn thì đổ; cũng cây bút chì đó nằm trên thân thì lăn một chút rồi dừng; một cái hộp bị nghiêng một chút thì trở lại. Ba phương trình của @eq:three-equations không phân biệt được các trường hợp này, vì chúng chỉ mô tả vị trí cân bằng, không mô tả các vị trí ở gần nó. Để biết điều gì xảy ra sau cú đẩy, hãy xét năng lượng, như trong @sec:energy-diagrams.
 
 ## Năng lượng của trọng tâm
 
@@ -16,7 +16,7 @@ Trong một trường đều, thế năng của một vật là $U = Mgy_\mathrm
 **Tính bền của cân bằng** cho biết điều gì xảy ra với một vật sau một cú đẩy nhỏ. Cân bằng là bền nếu vật trở về phía vị trí cân bằng, [không bền]{.idx key="cân bằng!không bền"} nếu vật đi ra xa nó, và [phiếm định]{.idx key="cân bằng!phiếm định"} nếu vật ở yên tại vị trí mới. Với một vật rắn trong một trường đều, độ cao của trọng tâm quyết định điều này. Cân bằng là bền tại nơi độ cao này có cực tiểu, không bền tại nơi nó có cực đại, và phiếm định tại nơi nó không thay đổi.
 :::
 
-Một cái nón đứng trên đáy thì cân bằng bền, vì mỗi lần nghiêng đều nâng trọng tâm của nó lên. Một cái nón dựng trên đỉnh thì cân bằng không bền, vì mỗi lần nghiêng đều hạ trọng tâm xuống. Một cái nón nằm trên mặt bên thì cân bằng phiếm định: nó lăn, và trọng tâm của nó ở yên một độ cao. Đây là ba trường hợp của @def:stable-equilibrium, với độ cao của trọng tâm đóng vai trò thế năng.
+Một cái nón đứng trên đáy thì cân bằng bền, vì mỗi lần nghiêng đều nâng trọng tâm của nó lên. Một cái nón dựng trên đỉnh thì cân bằng không bền, vì mỗi lần nghiêng đều hạ trọng tâm xuống. Một cái nón nằm trên mặt bên thì cân bằng phiếm định: nó lăn, và trọng tâm của nó ở yên một độ cao. Đây là ba trường hợp của @sec:energy-diagrams, với độ cao của trọng tâm đóng vai trò thế năng.
 
 ## Góc lật của một cái hộp
 
@@ -35,7 +35,7 @@ Một cái hộp có chiều rộng $b = \qty{0.40}{m}$ và chiều cao $h = \qt
 
 Độ tăng của trọng tâm là hàng rào năng lượng mà một cú đẩy phải cung cấp: $Mg\,(\tfrac12\sqrt{b^2 + h^2} - \tfrac12 h)$. Một cái hộp rộng và thấp có góc lật lớn và hàng rào cao. Một cái hộp cao và hẹp có góc lật nhỏ, và một cú đẩy nhỏ làm nó lật. Góc lật chỉ phụ thuộc vào hình dạng, không phụ thuộc vào khối lượng. Hàng rào tăng theo khối lượng, nên một cái hộp nặng cần một cú đẩy lớn hơn để lật, nhưng nó lật ở cùng một góc.
 
-Quy tắc này đúng với mọi vật. **Mặt chân đế** của một vật là phần diện tích trên mặt đất nằm bên trong đường bao quanh các điểm tiếp xúc của nó. Với một cái hộp, đó là diện tích mặt đáy của nó, với một cái ghế đẩu là tam giác tạo bởi các chân của nó, và với một người là phần diện tích của hai bàn chân và mặt đất giữa chúng. Một vật trên một mặt nằm ngang còn đứng vững khi đường thẳng đứng đi qua trọng tâm của nó còn đi qua bên trong mặt chân đế. Nó lật khi đường này vượt qua cạnh, và góc mà tại đó điều này xảy ra là góc lật của nó. Một người xách một cái túi nặng ở một tay thì nghiêng người về phía bên kia để giữ đường này ở bên trong mặt chân đế. Một robot đi bộ giữ điểm nằm dưới trọng tâm của nó ở bên trong diện tích của bàn chân đang đặt trên mặt đất.
+Quy tắc này đúng với mọi vật. **Mặt chân đế** của một vật là phần diện tích trên mặt đất nằm bên trong đường bao quanh các điểm tiếp xúc của nó. Với một cái hộp, đó là diện tích mặt đáy của nó, với một cái ghế đẩu là tam giác tạo bởi các chân của nó, và với một người là phần diện tích của hai bàn chân và mặt đất giữa chúng. Một vật trên một mặt nằm ngang còn đứng vững khi đường thẳng đứng đi qua trọng tâm của nó còn đi qua bên trong mặt chân đế. Nó lật khi đường này vượt qua cạnh, và góc mà tại đó điều này xảy ra là góc lật của nó. Một người xách một cái túi nặng ở một tay thì nghiêng người về phía bên kia để giữ đường này ở bên trong mặt chân đế. Một robot đi bộ chậm giữ điểm nằm dưới trọng tâm của nó ở bên trong diện tích của bàn chân đang đặt trên mặt đất.
 
 ::: example ex:bus-tipping (Góc lật của một chiếc xe buýt)
 Một chiếc xe buýt có trọng tâm ở cao $\qty{1.2}{m}$ so với mặt đường, ở giữa các bánh xe, và vệt bánh xe, tức khoảng cách giữa các bánh bên trái và bên phải, là $\qty{2.5}{m}$. Trên một bệ nghiêng sang một bên, nó lật ở góc nào?
@@ -63,7 +63,7 @@ Với $n$ cuốn sách, độ nhô là $\tfrac{\ell}{2}\sum_{k=1}^{n} 1/k$. Tổ
 
 ## Tháp Pisa
 
-[Tháp Pisa]{.idx} là một tòa tháp xây gần cao $\qty{60}{m}$, trên một móng hình vành khuyên đường kính $\qty{19.6}{m}$. Nó bắt đầu nghiêng trong khi xây, việc xây bắt đầu năm 1173, và độ nghiêng tăng dần trong tám thế kỉ. Năm 1993 tòa tháp nặng $\qty{142}{MN}$, trọng tâm của nó ở cao $\qty{22.6}{m}$ so với móng, và nó nghiêng $5{,}5^\circ$ [@burland2009]. Nếu là một vật rắn trên nền cứng, nó sẽ lật ở $\arctan(9{,}8/22{,}6) = 23^\circ$, như @fig:tipping-angle (c) cho thấy. Thế nhưng năm 1990 tòa tháp bị đóng cửa, vì độ nghiêng của nó tăng nhanh hơn mỗi năm và móng của nó đã gần với sự phá hủy [@burland2009]. Đất dưới tòa tháp là sét mềm và bùn. Khi tòa tháp nghiêng, áp suất dưới phía nam của nó tăng, đất ở đó lún xuống, và tòa tháp nghiêng thêm. Các kĩ sư gọi đây là sự mất ổn định do nghiêng. Mô hình vật rắn của chương này đặt giới hạn ở $23^\circ$; đất đặt giới hạn thấp hơn nhiều, chỉ cao hơn một chút so với độ nghiêng mà tòa tháp đã đạt tới. @fig:pisa-tower cho thấy tòa tháp, trọng tâm và mặt đáy của nó, và @lab:leaning-tower tính tiếp với các con số này.
+[Tháp Pisa]{.idx} là một tòa tháp xây bằng đá cao gần $\qty{60}{m}$, trên một móng hình vành khuyên đường kính $\qty{19.6}{m}$. Nó bắt đầu nghiêng trong khi xây, việc xây bắt đầu năm 1173, và độ nghiêng tăng dần trong tám thế kỉ. Năm 1993 tòa tháp nặng $\qty{142}{MN}$, trọng tâm của nó ở cao $\qty{22.6}{m}$ so với móng, và nó nghiêng $5{,}5^\circ$ [@burland2009]. Nếu là một vật rắn trên nền cứng, nó sẽ lật ở $\arctan(9{,}8/22{,}6) = 23^\circ$, như @fig:tipping-angle (c) cho thấy. Thế nhưng năm 1990 tòa tháp bị đóng cửa, vì độ nghiêng của nó tăng nhanh hơn mỗi năm và móng của nó đã gần với sự phá hủy [@burland2009]. Đất dưới tòa tháp là sét mềm và bùn. Khi tòa tháp nghiêng, áp suất dưới phía nam của nó tăng, đất ở đó lún xuống, và tòa tháp nghiêng thêm. Các kĩ sư gọi đây là sự mất ổn định do nghiêng. Mô hình vật rắn của chương này đặt giới hạn ở $23^\circ$; đất đặt giới hạn thấp hơn nhiều, chỉ cao hơn một chút so với độ nghiêng mà tòa tháp đã đạt tới. @fig:pisa-tower cho thấy tòa tháp, trọng tâm và mặt đáy của nó, và @lab:leaning-tower tính tiếp với các con số này.
 
 ::: figure fig:pisa-tower {fig=m1-10-pisa-tower width=1}
 Tháp Pisa trong mặt phẳng của độ nghiêng, theo các giá trị đã công bố [@burland2009]. (a) Tòa tháp nghiêng $5{,}5^\circ$, như năm 1993, với trọng tâm ở cao $\qty{22.6}{m}$ so với móng và lệch $\qty{2.2}{m}$ về phía nam so với tâm của mặt đáy, mặt đáy rộng $\qty{19.6}{m}$. (b) Độ nghiêng $23^\circ$ mà tại đó một tòa tháp cứng trên nền cứng sẽ lật. Khi đó đường thẳng đứng đi qua trọng tâm đi qua mép phía nam của mặt đáy.

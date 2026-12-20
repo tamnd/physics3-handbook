@@ -46,16 +46,15 @@ def tipping(c):
     tipped(c, e, BOX, [(rect(-0.40 * s, 0, 0, 0.80 * s), BODY)], (-0.20 * s, 0.40 * s))
     c.angle(e, add(e, rot((-1, 0), -BOX)), add(e, (-1, 0)), label="26.6^\\circ", r=26)
     c.text((0.9, -0.5), "(a)", pos="center")
-    # (b) the bus, 0.5 unit for each metre, seen from the front; the wheels are circles that touch the ground
+    # (b) the bus, 0.5 unit for each metre, seen from the front: the tyres are dark rectangles under the body, 2.5 m
+    # apart from the outer face of one to the outer face of the other; it turns about the outer lower edge of a tyre
     s = 0.5
     e = (3.3, 0.0)
-    r = 0.45 * s
     ground(c, 2.2, 4.1, 0.0, step=0.2, depth=0.12, color=GROUND)
+    tyres = [(rect(-0.3 * s, 0, 0, 0.9 * s), "ink"), (rect(-2.5 * s, 0, -2.2 * s, 0.9 * s), "ink")]
     body = rect(-2.55 * s, 0.6 * s, 0.05 * s, 3.0 * s)
     win = (rect(-2.3 * s, 2.0 * s, -0.2 * s, 2.7 * s), tint("ink", 0.7))
-    c.circle((e[0], e[1] + r), r, color="ink", width=style.VECTOR, fill="ink")
-    c.circle(add(e, rot((-2.5 * s, r), -BUS)), r, color="ink", width=style.VECTOR, fill="ink")
-    tipped(c, e, BUS, [(body, tint("ink", 0.9)), win], (-1.25 * s, 1.2 * s))
+    tipped(c, e, BUS, tyres + [(body, tint("ink", 0.9)), win], (-1.25 * s, 1.2 * s))
     c.angle(e, add(e, rot((-1, 0), -BUS)), add(e, (-1, 0)), label="46^\\circ", r=22)
     c.text((3.2, -0.5), "(b)", pos="center")
     # (c) the tower, 0.045 unit for each metre

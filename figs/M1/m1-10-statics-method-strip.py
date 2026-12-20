@@ -28,7 +28,8 @@ def forces(c, x0):
     force(c, (x0 + LR, 0.0), polar(0.5, 180 - TH), "F_T", color=TENSION, pos="above")
     force(c, (x0 + LR / 2, 0.0), (0, -0.25), None, color=WEIGHT)
     force(c, (x0 + LR, 0.0), (0, -0.4), None, color=WEIGHT)
-    force(c, (x0, -0.08), (0.3, 0), "H_x", color=SUPPORT, pos="below", at=0.45)
+    force(c, (x0, 0.0), (0.3, 0), None, color=SUPPORT)                # from the hinge, along the rod
+    c.label((x0 + 0.15, -0.04), "H_x", pos="below", color=SUPPORT)
     force(c, (x0, 0.0), (0, 0.22), "H_y", color=SUPPORT, pos="left")
 
 

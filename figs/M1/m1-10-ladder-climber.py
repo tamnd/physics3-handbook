@@ -54,7 +54,9 @@ def climber(c):
         k += 0.24
     for s, col in ((0.2, "muted"), (0.55, "muted"), (S_MAX, "accent")):
         p = add(foot, mul(s * LEN * D, u))
-        person(c, add(p, (-0.03, 0.0)), h=0.55, lean=0.1, color=col, arms="forward")
+        f = add(p, (n[0] - 0.03, n[1]))      # the feet on the upper rail
+        assert f[0] + (0.05 * 0.85 + 0.25) * 0.55 < xw - 0.02    # the hand stays in front of the wall
+        person(c, f, h=0.55, lean=0.05, color=col, arms="forward")
     c.label(add(foot, mul(S_MAX * LEN * D, u)), "s = 0.87", pos="left", color="accent", gap=14)
     c.angle(foot, (xw, 0.0), top, label="70^\\circ", r=16)
     c.text((xw + 0.12, dy), "smooth", pos="right", color="mutedtext")
@@ -66,7 +68,7 @@ def climber(c):
     c.curve([f(0, MU), f(1.0, MU)], color="muted", width=style.CTRL, dash="dashed")
     c.label(f(0.02, MU), "\\mu_f", pos="above right", color="mutedtext")
     c.curve(f.fn(need, 0, 1.0, 2), color="accent")
-    c.curve(f.fn(lambda s: need(s, TH_RULE), 0, 1.0, 2), color="ink", dash="dashed")
+    c.curve(f.fn(lambda s: need(s, TH_RULE), 0, 1.0, 2), color="ink")
     c.label(f(1.0, need(1.0)), "70^\\circ", pos="right", color="accent")
     c.label(f(1.0, need(1.0, TH_RULE)), "76^\\circ", pos="right", color="ink")
     f.point(S_MAX, MU, color="accent", r=2.4)

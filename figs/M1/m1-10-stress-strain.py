@@ -52,5 +52,5 @@ def stress_strain(c):
     g.axes(xlabel="", ylabel="", xticks=[0, 0.1, 0.2, 0.3, 0.4], xticklabels=["0", "", "0.2", "", "0.4"],
            yticks=[0, 250], grid=False, over=0.15)
     c.curve(g.fn(stress, 0, 0.4, 400))
-    c.text(g(0.17, 140), "elastic", pos="right", color="accent")
+    c.text(g(0.07, 140), "elastic", pos="right", color="accent")   # next to the straight part
     c.label(g(0.2, 0), "\\varepsilon\\,(\\%)", pos="below", gap=14, size="footnotesize")

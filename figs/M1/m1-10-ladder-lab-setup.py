@@ -1,6 +1,7 @@
 """M1, Chapter 10, fig:ladder-lab-setup and lab:ladder-slip. A metre stick with a phone taped at its middle leans
 against the side of a box full of books, on a sheet of paper taped to a table. The foot moves away from the box in
-steps of about 5 mm; the phone records the angle theta. Folded towels lie on the table on each side of the stick."""
+steps of about 5 mm; the phone records the angle theta. A folded towel lies on the table where the stick falls, to
+the left of its foot."""
 
 import math
 

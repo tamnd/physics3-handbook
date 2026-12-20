@@ -40,12 +40,15 @@ def opening(c):
         foot = (xw - L * math.cos(math.radians(a)), 0.0)
         col = "ink" if ok else "accent"
         c.segment(foot, top, color=col, width=2.6)
-        c.arc(foot, 0.28, 0, a, color=col, width=style.CTRL)
-        c.label(add(foot, polar(0.3, a / 2)), f"{a}^\\circ", pos="right", color=col)
+        c.arc(foot, min(0.28, 0.8 * (xw - foot[0])), 0, a, color=col, width=style.CTRL)   # inside the gap
+        if xw - foot[0] > 0.5:    # room between the foot and the box
+            c.label(add(foot, polar(0.3, a / 2)), f"{a}^\\circ", pos="right", color=col)
+        else:                     # a steep ruler: the label goes on the face of the box, next to the arc
+            c.label((xw, 0.14), f"{a}^\\circ", pos="right", color=col)
         c.text(((foot[0] + xw + BOX_W) / 2, -0.12), "stays" if ok else "slips", pos="below",
                color="mutedtext" if ok else "accent")
         if not ok:
-            c.arrow(add(foot, (-0.02, 0.1)), add(foot, (-0.32, 0.1)), color="accent", width=style.VECTOR)
+            c.arrow(add(foot, (-0.02, 0.1)), add(foot, (-0.24, 0.1)), color="accent", width=style.VECTOR)
     # the scale of the angle
     y0 = -0.75
     a0, a1 = 40, 80

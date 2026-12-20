@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/M1-mechanics/10-statics/solutions.md
-source_hash: "1be146fb"
+source_hash: "28c9c74c"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:equilibrium
-1. Không. Các lực có thể có tổng bằng không mà vẫn cho một mômen lực. Hai lực bằng nhau và ngược chiều tác dụng lên hai đầu của một vô lăng, cùng với một lực thứ ba bằng không, tạo thành một ngẫu lực: vô lăng bắt đầu quay.
+1. Không. Các lực có thể có tổng bằng không mà vẫn cho một mômen lực. Đẩy một cây thước dài $\ell$ theo phương vuông góc với nó bằng lực $2F$ ở một đầu, và kéo ngược lại bằng lực $F$ ở điểm giữa và lực $F$ ở đầu kia. Tổng các lực bằng không, nhưng tổng mômen lực của chúng đối với đầu thứ nhất là $\tfrac12 F\ell + F\ell = \tfrac32 F\ell$, nên thước bắt đầu quay.
 2. $H_x$ và $H_y$ tác dụng tại bản lề, nên cánh tay đòn của chúng đối với bản lề bằng không. Phần nằm ngang của lực căng tác dụng dọc theo thanh, trên một đường đi qua bản lề, nên cánh tay đòn của nó cũng bằng không.
 3. Đối với gốc tọa độ, $\tau_z = xF_y - yF_x = 3 \times 10 - 4 \times 0 = \qty{30}{N m}$. Đối với $(3, 0)\ \mathrm{m}$, vị trí của điểm đặt lực là $(0, 4)\ \mathrm{m}$, nên $\tau_z = 0 \times 10 - 4 \times 0 = 0$: giá của lực đi qua điểm đó.
 4. Mỗi gối đỡ cho $W/2$. Dầm và các gối đỡ của nó đối xứng qua điểm giữa, nên không có gì khiến một gối đỡ chịu nhiều hơn gối đỡ kia. Tính chất đã dùng là trọng tâm của một cái dầm đồng chất nằm ở điểm giữa của nó.
@@ -140,19 +140,19 @@ Khi ngồi xổm sâu, đường tác dụng của trọng lượng dịch ra xa
 ::: solution exr:plank-roof
 (a) Khi tấm ván sắp lật, mái chỉ đẩy lên ván tại mép mái. Gọi $a$ là đoạn ván nhô ra. Lấy mômen lực đối với mép mái. Người thợ sơn, ở đầu ngoài, có cánh tay đòn $a$. Trọng tâm của tấm ván ở điểm giữa, cách đầu ngoài $\qty{1.0}{m}$, nên cánh tay đòn của nó ở phía bên kia là $(\qty{1.0}{m} - a)$. Ở giới hạn, $\qty{70}{kg} \times g \times a = \qty{10}{kg} \times g \times (\qty{1.0}{m} - a)$, nên $a = \tfrac{10}{80} \times \qty{1.0}{m} = \qty{0.13}{m}$ (\qty{12.5}{cm}).
 
-(b) Một tấm ván chỉ nhô ra $\qty{12.5}{cm}$ thì vô ích đối với người thợ sơn, còn khi nhô ra xa hơn, tấm ván sẽ lật ngay khi người thợ sơn bước qua mép mái. Hãy cố định đầu trong vào mái, hoặc đặt một vật nặng lên đó. Một vật nặng $M$ đặt ở đầu trong, xa mép mái hơn trọng tâm của tấm ván $\qty{1.0}{m}$, cho phép phần nhô ra dài hơn mà vẫn an toàn. Tốt hơn nữa, hãy dùng giàn giáo.
+(b) Một tấm ván chỉ nhô ra $\qty{12.5}{cm}$ thì vô ích đối với người thợ sơn, còn khi nhô ra xa hơn, tấm ván sẽ lật trước khi người thợ sơn đi qua mép mái được $\qty{12.5}{cm}$. Hãy cố định đầu trong vào mái, hoặc đặt một vật nặng lên đó. Một vật nặng $M$ đặt ở đầu trong, xa mép mái hơn trọng tâm của tấm ván $\qty{1.0}{m}$, cho phép phần nhô ra dài hơn mà vẫn an toàn. Tốt hơn nữa, hãy dùng giàn giáo.
 :::
 
 ::: answer exr:fridge-tilt
-(a) $18^\circ$ ($18{,}4^\circ$). (b) Không. (c) Lớn hơn.
+(a) $21^\circ$ ($21{,}3^\circ$). (b) Không. (c) Lớn hơn.
 :::
 
 ::: solution exr:fridge-tilt
-(a) Tủ lạnh quay quanh cạnh sau. Nó lật khi trọng tâm của nó ở ngay trên cạnh đó, tức là khi $\tan\phi_\text{tip} = 0{,}60/1{,}80$ theo @eq:tipping-angle, nên $\phi_\text{tip} = 18^\circ$ ($18{,}4^\circ$).
+(a) Tủ lạnh quay quanh cạnh sau. Nó lật khi trọng tâm của nó ở ngay trên cạnh đó, tức là khi $\tan\phi_\text{tip} = 0{,}70/1{,}80$ theo @eq:tipping-angle, nên $\phi_\text{tip} = 21^\circ$ ($21{,}3^\circ$).
 
-(b) Không. Góc lật phụ thuộc vào vị trí của trọng tâm, không phụ thuộc vào khối lượng. Một tủ lạnh rỗng cần một lực đẩy nhỏ hơn để nghiêng tới $18^\circ$, nhưng nó lật ở cùng góc đó.
+(b) Không. Góc lật phụ thuộc vào vị trí của trọng tâm, không phụ thuộc vào khối lượng. Một tủ lạnh rỗng cần một lực đẩy nhỏ hơn để nghiêng tới $21^\circ$, nhưng nó lật ở cùng góc đó.
 
-(c) Cạnh sau cách trọng tâm $\qty{0.30}{m}$ theo phương ngang, ở bất kỳ độ cao nào. Khi trọng tâm ở độ cao $y < \qty{0.90}{m}$, $\tan\phi_\text{tip} = \qty{0.30}{m}/y$ lớn hơn, nên góc lật lớn hơn.
+(c) Cạnh sau cách trọng tâm $\qty{0.35}{m}$ theo phương ngang, ở bất kỳ độ cao nào. Khi trọng tâm ở độ cao $y < \qty{0.90}{m}$, $\tan\phi_\text{tip} = \qty{0.35}{m}/y$ lớn hơn, nên góc lật lớn hơn.
 :::
 
 ::: answer exr:ladder-person
@@ -172,7 +172,7 @@ nên $F_w = \qty{240}{N}$. Các lực theo phương ngang cho lực ma sát củ
 :::
 
 ::: solution exr:crate-tip-or-slide
-(a) Thùng đứng vuông góc với mặt dốc, nên trong hệ quy chiếu gắn với thùng, phương thẳng đứng bị quay đi một góc $\alpha$. Đường thẳng đứng qua trọng tâm chạm tới cạnh dưới của đáy thùng khi $\tan\alpha = (\qty{0.30}{m})/(\qty{0.60}{m}) = b/h$, giống như một cái hộp nghiêng một góc $\alpha$ trên sàn nằm ngang. Quá góc đó, mômen lực của trọng lượng đối với cạnh dưới làm thùng lật, và phản lực pháp tuyến không thể ngăn nó, vì phản lực này tác dụng bên trong đáy. Vậy thùng lật ở $\alpha = \phi_\text{tip} = \arctan 0{,}50 = 26{,}6^\circ$.
+(a) Thùng đứng vuông góc với mặt dốc, nên trong hệ quy chiếu gắn với thùng, phương thẳng đứng bị quay đi một góc $\alpha$. Đường thẳng đứng qua trọng tâm chạm tới cạnh dưới của đáy thùng khi $\tan\alpha = (\qty{0.30}{m})/(\qty{0.60}{m})$, tức là nửa chiều rộng chia cho nửa chiều cao. Đây là $b/h$ của @eq:tipping-angle, giống như một cái hộp nghiêng một góc $\alpha$ trên sàn nằm ngang. Quá góc đó, mômen lực của trọng lượng đối với cạnh dưới làm thùng lật, và phản lực pháp tuyến không thể ngăn nó, vì phản lực này tác dụng bên trong đáy. Vậy thùng lật ở $\alpha = \phi_\text{tip} = \arctan 0{,}50 = 26{,}6^\circ$.
 
 (b) Một vật trên mặt dốc trượt khi $\tan\alpha > \mu_s$, như trong @lab:friction-tilt. Với $\mu_s = 0{,}40$ điều này xảy ra ở $\alpha = \arctan 0{,}40 = 21{,}8^\circ$, trước khi thùng tới $26{,}6^\circ$. Vậy nó trượt trước.
 
@@ -255,7 +255,7 @@ Phương trình lực là $\int p\,\mathrm{d}A = W$. Số hạng $kx$ cộng l�
 :::
 
 ::: answer exr:cube-on-cylinder
-(a) Xem gợi ý. (b) $y''(0) = R - \tfrac12 a$, dương khi $a < 2R$. (c) Không, trên bút chì thì không, vì $\qty{2}{cm} > \qty{8}{mm}$; có, trên hộp thiếc thì được, vì $\qty{2}{cm} < \qty{7}{cm}$.
+(a) Xem gợi ý. (b) $y''(0) = R - \tfrac12 a$, dương khi $a < 2R$. (c) Trên bút chì thì không: $a = \qty{2}{cm}$ lớn hơn đường kính $2R = \qty{8}{mm}$. Trên hộp thiếc thì có: $\qty{2}{cm} < \qty{7}{cm}$.
 :::
 
 ::: hint exr:cube-on-cylinder
