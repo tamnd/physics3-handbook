@@ -6,6 +6,7 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ### Added
 
+- The F3 plan (`docs/plan/volumes/F3.md`): the notation, the budget of 450 pages in four parts, the 14 chapters with their sections, label prefixes, figures, moving figures, worked examples, labs, data sets, simulations, Lean targets and Math 3.0 links. `volume.yaml` of F3 in English and Vietnamese (`status: draft`), the homes of 36 F3 concepts at the chapter folders in `concepts/F.yaml`, and the notation of shelf F in `notation/F.yaml`.
 - The E1 back matter has the table of the constants that the volume uses (`99-back/02-e1-table-of-constants.md`, en and vi): each value is `\const[full]`, so the digits come from `constants.yaml`.
 - Nine terms of E1 chapter 7 in the Vietnamese glossary: declination, magnetic latitude, magnetic equator, north magnetic pole, hole, drift speed, brush, deflection and back electromotive force.
 - Lean boxes in M1 chapter 7 for `der:elastic-1d`, `der:k-cm-mu` and `der:equal-masses-right-angle`, and in chapter 12 for `der:orbit-units` again, from physics3-lean v0.0.7 (en, vi).

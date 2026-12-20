@@ -1,0 +1,28 @@
+code: F3
+title: Mathematical Methods for Physics I
+description: >-
+  Physics speaks in vectors, series, integrals, fields, matrices and differential equations. This volume teaches these methods the way a physicist uses them: each method starts from a physics problem, comes with a picture, and ends with a number that you can check. You add forces and turn them with complex numbers, expand a pendulum in a small angle, weigh the Earth shell by shell, read the gradient of a hill, the divergence of a source and the curl of a whirlpool, and move a law between its integral and its differential form. Then you find the modes of a shaking tower as eigenvectors, solve the equations of cooling and of resonance, and build a square wave from sines. The proofs stay in Math 3.0; here you measure each method with your phone, a magnet, a multimeter and a cup of coffee. At the end you measure the flux out of a box round a magnet and the three modes of a tower of rulers, and compare each with the method.
+slug: mathematical-methods-for-physics-i
+level: undergraduate
+year: 1
+budget: 450
+prerequisites: [S15]
+math3: [N1, A1]
+units: SI
+status: draft
+# lean_lib: F3 waits until physics3-lean exports its ties of Physics3.F3 to lean/book.json.
+chapters:
+  - 01-vectors-complex
+  - 02-series
+  - 03-integrals
+  - 04-multiple-integrals
+  - 05-gradient
+  - 06-divergence-curl
+  - 07-line-surface
+  - 08-integral-theorems
+  - 09-curvilinear
+  - 10-matrices
+  - 11-eigenvalues
+  - 12-first-order
+  - 13-second-order
+  - 14-fourier-series

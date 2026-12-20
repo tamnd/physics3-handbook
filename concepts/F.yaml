@@ -39,3 +39,223 @@
     en: standard error
   home: F2/03-repeated-measurements
   prerequisites: [standard-uncertainty]
+# F3 Mathematical Methods for Physics I
+# The mathematical concepts of F3 (vector, derivative, gradient, divergence, curl, eigenvalue, Fourier coefficient) have their
+# homes in Math 3.0 and are not registered here; the text names them as math3:N1, math3:N2, math3:A1. These are the
+# physics ideas of the methods. Each home is a chapter folder until the chapter is written (docs/plan/volumes/F3.md).
+- id: vector-quantity
+  term:
+    en: vector quantity
+  forms:
+    en: [vector quantities]
+  home: F3/01-vectors-complex
+  prerequisites: []
+- id: right-hand-rule
+  term:
+    en: right-hand rule
+  home: F3/01-vectors-complex
+  prerequisites: [vector-quantity]
+- id: complex-representation
+  term:
+    en: complex representation
+  home: F3/01-vectors-complex
+  prerequisites: []
+- id: small-parameter
+  term:
+    en: small parameter
+  forms:
+    en: [small parameters]
+  home: F3/02-series
+  prerequisites: []
+- id: leading-order
+  term:
+    en: leading order
+  home: F3/02-series
+  prerequisites: [small-parameter]
+- id: harmonic-approximation
+  term:
+    en: harmonic approximation
+  home: F3/02-series
+  prerequisites: [leading-order]
+- id: mass-element
+  term:
+    en: mass element
+  forms:
+    en: [mass elements]
+  home: F3/03-integrals
+  prerequisites: []
+- id: continuous-distribution
+  term:
+    en: continuous distribution
+  forms:
+    en: [continuous distributions]
+  home: F3/03-integrals
+  prerequisites: [mass-element]
+- id: area-element
+  term:
+    en: area element
+  forms:
+    en: [area elements]
+  home: F3/04-multiple-integrals
+  prerequisites: [mass-element]
+- id: volume-element
+  term:
+    en: volume element
+  forms:
+    en: [volume elements]
+  home: F3/04-multiple-integrals
+  prerequisites: [area-element]
+- id: density-profile
+  term:
+    en: density profile
+  forms:
+    en: [density profiles]
+  home: F3/04-multiple-integrals
+  prerequisites: [volume-element]
+- id: scalar-field
+  term:
+    en: scalar field
+  forms:
+    en: [scalar fields]
+  home: F3/05-gradient
+  prerequisites: []
+- id: field-map
+  term:
+    en: field map
+  forms:
+    en: [field maps]
+  home: F3/05-gradient
+  prerequisites: [scalar-field]
+- id: force-from-potential
+  term:
+    en: force from a potential
+  home: F3/05-gradient
+  prerequisites: [scalar-field]
+- id: source-density
+  term:
+    en: source density
+  home: F3/06-divergence-curl
+  prerequisites: [field-map]
+- id: circulation-density
+  term:
+    en: circulation density
+  home: F3/06-divergence-curl
+  prerequisites: [field-map]
+- id: path-independence
+  term:
+    en: path independence
+  home: F3/07-line-surface
+  prerequisites: [force-from-potential]
+- id: field-flux
+  term:
+    en: flux of a field
+  home: F3/07-line-surface
+  prerequisites: [source-density]
+- id: field-circulation
+  term:
+    en: circulation of a field
+  home: F3/07-line-surface
+  prerequisites: [circulation-density]
+- id: integral-form-of-a-law
+  term:
+    en: integral form of a law
+  forms:
+    en: [integral form]
+  home: F3/08-integral-theorems
+  prerequisites: [field-flux, field-circulation]
+- id: differential-form-of-a-law
+  term:
+    en: differential form of a law
+  forms:
+    en: [differential form]
+  home: F3/08-integral-theorems
+  prerequisites: [integral-form-of-a-law]
+- id: equation-of-continuity
+  term:
+    en: equation of continuity
+  home: F3/08-integral-theorems
+  prerequisites: [source-density, field-flux]
+- id: local-unit-vectors
+  term:
+    en: local unit vectors
+  forms:
+    en: [local unit vector]
+  home: F3/09-curvilinear
+  prerequisites: [vector-quantity]
+- id: loop-current-method
+  term:
+    en: loop current method
+  forms:
+    en: [loop currents, loop current]
+  home: F3/10-matrices
+  prerequisites: []
+- id: mode-shape
+  term:
+    en: mode shape
+  forms:
+    en: [mode shapes]
+  home: F3/11-eigenvalues
+  prerequisites: []
+- id: zero-mode
+  term:
+    en: zero mode
+  forms:
+    en: [zero modes]
+  home: F3/11-eigenvalues
+  prerequisites: [mode-shape]
+- id: principal-axes-of-inertia
+  term:
+    en: principal axes of inertia
+  forms:
+    en: [principal axis of inertia]
+  home: F3/11-eigenvalues
+  prerequisites: []
+- id: newtons-law-of-cooling
+  term:
+    en: "Newton's law of cooling"
+  home: F3/12-first-order
+  prerequisites: []
+- id: exponential-relaxation
+  term:
+    en: exponential relaxation
+  home: F3/12-first-order
+  prerequisites: [newtons-law-of-cooling]
+- id: transient-response
+  term:
+    en: transient response
+  home: F3/13-second-order
+  prerequisites: []
+- id: steady-state-response
+  term:
+    en: steady-state response
+  home: F3/13-second-order
+  prerequisites: [complex-representation]
+- id: resonance-curve
+  term:
+    en: resonance curve
+  forms:
+    en: [resonance curves]
+  home: F3/13-second-order
+  prerequisites: [steady-state-response]
+- id: harmonic-amplitude
+  term:
+    en: harmonic amplitude
+  forms:
+    en: [harmonic amplitudes]
+  home: F3/14-fourier-series
+  prerequisites: []
+- id: square-wave-series
+  term:
+    en: square-wave series
+  home: F3/14-fourier-series
+  prerequisites: [harmonic-amplitude]
+- id: gibbs-overshoot
+  term:
+    en: Gibbs overshoot
+  home: F3/14-fourier-series
+  prerequisites: [square-wave-series]
+- id: harmonic-power
+  term:
+    en: harmonic power
+  home: F3/14-fourier-series
+  prerequisites: [harmonic-amplitude]

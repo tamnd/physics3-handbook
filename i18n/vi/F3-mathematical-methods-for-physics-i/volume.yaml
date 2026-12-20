@@ -1,0 +1,31 @@
+source: content/F3-mathematical-methods-for-physics-i/volume.yaml
+source_hash: "cfa47868"
+translator: agent
+reviewed_by: ""
+code: F3
+title: Phương pháp toán cho vật lí I
+description: >-
+  Vật lí nói bằng vectơ, chuỗi, tích phân, trường, ma trận và phương trình vi phân. Cuốn sách này dạy các phương pháp đó theo cách một nhà vật lí dùng chúng: mỗi phương pháp bắt đầu từ một bài toán vật lí, đi kèm một hình vẽ, và kết thúc bằng một con số mà bạn kiểm tra được. Bạn cộng các lực và quay chúng bằng số phức, khai triển con lắc theo một góc nhỏ, cân Trái Đất từng lớp vỏ cầu một, đọc gradient của một ngọn đồi, divergence của một nguồn và rôta của một xoáy nước, và chuyển một định luật giữa dạng tích phân và dạng vi phân của nó. Rồi bạn tìm các mode của một tòa tháp đang rung như các vectơ riêng, giải các phương trình của sự nguội đi và của cộng hưởng, và dựng một sóng vuông từ các hàm sin. Các chứng minh ở lại trong Math 3.0; ở đây bạn đo mỗi phương pháp bằng điện thoại, một nam châm, một đồng hồ vạn năng và một cốc cà phê. Cuối sách, bạn đo thông lượng đi ra khỏi một cái hộp bao quanh nam châm và ba mode của một tòa tháp bằng thước kẻ, và so sánh mỗi kết quả với phương pháp.
+slug: mathematical-methods-for-physics-i
+level: undergraduate
+year: 1
+budget: 450
+prerequisites: [S15]
+math3: [N1, A1]
+units: SI
+status: draft
+chapters:
+  - 01-vectors-complex
+  - 02-series
+  - 03-integrals
+  - 04-multiple-integrals
+  - 05-gradient
+  - 06-divergence-curl
+  - 07-line-surface
+  - 08-integral-theorems
+  - 09-curvilinear
+  - 10-matrices
+  - 11-eigenvalues
+  - 12-first-order
+  - 13-second-order
+  - 14-fourier-series
