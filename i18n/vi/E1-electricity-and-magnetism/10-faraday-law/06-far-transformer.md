@@ -30,7 +30,7 @@ $$ \frac{\omega B_0A}{\sqrt2} = \frac{2\pi \times \qty{50}{Hz} \times \qty{4.8e-
 trên mỗi vòng. Vậy cuộn sơ cấp cần $230/0{,}1066 \approx 2160$ vòng, và cuộn thứ cấp cần $12/0{,}1066 \approx 113$ vòng. Ít vòng hơn ở cuộn sơ cấp sẽ đẩy sắt vượt quá từ trường đỉnh của nó. Một bóng đèn $\qty{24}{W}$ ở cuộn thứ cấp lấy $\qty{24}{W}/\qty{12}{V} = \qty{2.0}{A}$, và khi đó cuộn sơ cấp lấy $\qty{24}{W}/\qty{230}{V} = \qty{0.10}{A}$.
 :::
 
-Một máy biến áp thực mất một phần năng lượng. Từ thông biến thiên tạo ra các [dòng điện Foucault]{.idx key="dòng điện xoáy!trong lõi máy biến áp"} trong sắt, đó là lí do lõi được làm bằng những lá mỏng cách điện, như trong @sec:far-eddy. Chương 11 tính các hao phí của một máy biến áp thực và đo một máy biến áp do bạn tự quấn.
+Một máy biến áp thực mất một phần năng lượng. Từ thông biến thiên tạo ra các [dòng điện Foucault]{.idx key="dòng điện Foucault!trong lõi máy biến áp"} trong sắt, đó là lí do lõi được làm bằng những lá mỏng cách điện, như trong @sec:far-eddy. Chương 11 tính các hao phí của một máy biến áp thực và đo một máy biến áp do bạn tự quấn.
 
 ## Lưới điện
 

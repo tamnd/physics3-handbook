@@ -3,7 +3,7 @@
 (a) A side view, not to scale: the pipe is shortened with a break mark. It stands on a clamp stand a few centimetres
 above a ceramic tile; the pen taps the top as the magnet is let go, and the phone on the table records the sound.
 
-(b) A synthetic recording, computed: low noise everywhere (seeded, so the drawing does not change), a sharp decaying
+(b) A simulated recording, computed, not a measurement: low noise everywhere (seeded, so the drawing does not change), a sharp decaying
 burst at t = 0.3 s (the tap) and another at the landing (the click). The time between them is the time of fall of a
 magnet at its terminal speed through a copper pipe 1.00 m long: v_t = 5336 (S/s) / (sigma w) with sigma = 4.9e7 S/m
 for the copper of a plumbing pipe and w = 1.0 mm gives v_t = 0.109 m/s and T = 1.00 m / v_t = 9.2 s. (The magnet
@@ -45,7 +45,7 @@ SX = 0.95                      # the rod of the clamp stand
 
 ALT = ("Two panels. (a) A copper pipe stands upright in a clamp, a few centimetres above a ceramic tile, with a phone "
        "on the table beside it. A pen taps the top of the pipe as the magnet is let go there; the pipe is 1 m long. "
-       "(b) A recording of sound against time from 0 to 10 seconds, with small noise. A sharp burst marks the tap "
+       "(b) A simulated recording, not a measurement, of sound against time from 0 to 10 seconds, with small noise. A sharp burst marks the tap "
        "at 0.3 seconds, and another marks the click of the landing 9.2 seconds later.")
 
 

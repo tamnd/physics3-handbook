@@ -1,10 +1,13 @@
-"""E1, Chapter 10, fig:far-lab-times. A computed example of the analysis of lab:far-magnet-pipe. It is not a
-measurement.
+"""E1, Chapter 10, fig:far-lab-times. Simulated readings of lab:far-magnet-pipe and their analysis, not a measurement.
+
+The readings are the file data/E1/far-pipe-lab/extract/times.csv, made by its fetch.py from the model below. A real
+run of the lab should take their place (see the doubt issue #485).
 
 The magnet of Example far-pipe-speed (M = 5.9 g, mu = 0.80 A m^2) falls through pipes 1.00 m long with walls of
 1.0 mm and a = 8.0 mm: copper, sigma = 4.9e7 S/m, and aluminium 6063, 3.2e7 S/m. The model (h.pipe_drag) gives the
 terminal speeds 0.109 and 0.167 m/s, and with the start from rest (fig:far-pipe-start) the times 9.19 and 6.01 s.
-Each of the ten runs per pipe gets a random error of 0.10 s, the error of the start with the pen, a fixed seed.
+Each of the ten runs per pipe gets a random error of 0.10 s, the error of the start with the pen (seed 2), and is
+rounded to 0.01 s.
 (a) The ten times of each pipe, their mean and the band of the mean plus or minus s/sqrt(10): copper
 9.19 +- 0.04 s, aluminium 6.00 +- 0.02 s. (b) The ratio v_Al/v_Cu = t_Cu/t_Al = 1.531 +- 0.008 with its error bar,
 against the prediction for 6063, sigma_Cu/sigma_Al = 1.53, and for 6061, 4.9/2.5 = 1.96. Each prediction is drawn
@@ -12,7 +15,9 @@ as a band of +-4.2 %: the walls measured with a caliper to 0.03 mm, 3 % for each
 wall, the bands would be +-28 % wide and would overlap.
 """
 
+import csv
 import math
+import os
 
 import numpy as np
 from _e1_10 import G, pipe_drag
@@ -22,7 +27,8 @@ from phb.figlib import physics as ph
 
 MASS, MU, A, W, LEN = 5.9e-3, 0.80, 8.0e-3, 1.0e-3, 1.00
 SIG_CU, SIG_63, SIG_61 = 4.9e7, 3.2e7, 2.5e7
-N, ERR, UW = 10, 0.10, 0.03                     # runs, s, the relative error of each wall
+N, UW = 10, 0.03                                # runs, the relative error of each wall
+DATA = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "data", "E1", "far-pipe-lab", "extract")
 
 
 def fall_time(sigma):
@@ -31,9 +37,11 @@ def fall_time(sigma):
     return LEN / vt + vt / G
 
 
-rng = np.random.default_rng(2)
-T_CU = fall_time(SIG_CU) + ERR * rng.standard_normal(N)
-T_AL = fall_time(SIG_63) + ERR * rng.standard_normal(N)
+with open(os.path.join(DATA, "times.csv"), newline="") as fh:
+    ROWS = list(csv.DictReader(fh))
+T_CU = np.array([float(r["t_s"]) for r in ROWS if r["pipe"] == "Cu"])
+T_AL = np.array([float(r["t_s"]) for r in ROWS if r["pipe"] == "Al6063"])
+assert len(T_CU) == len(T_AL) == N
 M_CU, M_AL = T_CU.mean(), T_AL.mean()
 U_CU, U_AL = T_CU.std(ddof=1) / math.sqrt(N), T_AL.std(ddof=1) / math.sqrt(N)
 RATIO = M_CU / M_AL
@@ -49,7 +57,8 @@ assert f"{P63:.2f}" == "1.53" and f"{P61:.2f}" == "1.96" and f"{100 * UP:.1f}" =
 assert abs(RATIO - P63) < UP * P63 and abs(RATIO - P61) > 3 * UP * P61      # it picks out the alloy
 assert f"{100 * math.hypot(0.2, 0.2):.0f}" == "28"                         # with a ruler
 
-ALT = ("Two graphs. (a) The times of ten runs for each pipe, plotted against the number of the run, from 1 to 10. "
+ALT = ("Simulated readings, not a measurement. Two graphs. (a) The times of ten simulated runs for each pipe, "
+       "plotted against the number of the run, from 1 to 10. "
        "The copper times scatter between about 9.0 and 9.4 seconds about a mean of 9.19, with a narrow band of plus "
        "or minus 0.04. The aluminium times scatter about a mean of 6.00 with a band of plus or minus 0.02. (b) The "
        "ratio of the speeds, 1.531 with a small error bar, lies inside the shaded band of the prediction for "

@@ -16,7 +16,7 @@ Faraday không viết định luật của ông thành một phương trình. Ô
 
 Rolf Wideröe tìm ra quy tắc 2:1 của betatron trong luận án năm 1927 của ông, nhưng ống của ông không giữ được các electron. Donald Kerst chế tạo betatron đầu tiên hoạt động được ở Đại học Illinois năm 1940 [@kerst1941]. Các electron cũng phải được giữ theo phương thẳng đứng, nếu không chúng trôi dạt vào thành ống. Một từ trường yếu dần chậm theo bán kính làm được việc này, và Kerst cùng Robert Serber đã xây dựng lí thuyết của những chuyển động nhỏ này năm 1941.
 
-Năm 1824, François Arago phát hiện rằng một đĩa đồng quay bên dưới một kim la bàn kéo kim quay theo, và rằng một kim dao động phía trên một tấm đồng dừng lại sớm hơn. Không ai giải thích được "từ tính của chuyển động quay" này cho tới khi có định luật Faraday: đĩa mang các dòng điện Foucault. Năm 1855, Léon Foucault chỉ ra rằng một đĩa đồng quay giữa hai cực của một nam châm điện bị nóng lên, và rằng công cần để quay nó tăng lên khi bật nam châm. Trong tiếng Pháp, dòng điện xoáy đến nay vẫn được gọi là dòng điện Foucault.
+Năm 1824, François Arago phát hiện rằng một đĩa đồng quay bên dưới một kim la bàn kéo kim quay theo, và rằng một kim dao động phía trên một tấm đồng dừng lại sớm hơn. Không ai giải thích được "từ tính của chuyển động quay" này cho tới khi có định luật Faraday: đĩa mang các dòng điện Foucault. Năm 1855, Léon Foucault chỉ ra rằng một đĩa đồng quay giữa hai cực của một nam châm điện bị nóng lên, và rằng công cần để quay nó tăng lên khi bật nam châm. Trong tiếng Pháp, và trong sách giáo khoa Việt Nam, các dòng điện này đến nay vẫn mang tên dòng điện Foucault.
 
 ## Ứng dụng ngày nay
 

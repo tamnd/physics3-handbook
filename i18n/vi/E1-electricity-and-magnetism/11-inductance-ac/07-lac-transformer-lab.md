@@ -57,7 +57,7 @@ Vậy $L_1 = \qty{1.19}{mH}$, và suất điện động bằng phần $\omega L
 
 Thứ hai, một phần từ thông của cuộn sơ cấp thoát ra giữa các vòng dây và cây đinh, và không đi qua cuộn thứ cấp. Gọi $k$ là phần từ thông của cuộn sơ cấp đi qua các vòng của cuộn thứ cấp. Khi đó
 $$ \frac{V_2}{V_1} = k\,\frac{\omega L_1}{|Z_1|}\,\frac{N_2}{N_1} , $$ {#eq:lac-lab-ratio}
-và lần chạy mô phỏng cho $k = 0{,}896/0{,}938 = 0{,}955$. Số đọc $R_1$ đến $\qty{0.1}{\Omega}$ cho $k$ một độ bất định khoảng 0,012, lớn hơn nhiều so với độ phân tán của các điểm. Dòng điện xoáy trong cây đinh đặc làm nóng nó, và điều này cộng thêm vào phần thực của $Z_1$ ngoài $R_1$. Vì vậy $k$ thật lớn hơn 0,955 một chút. Một lõi gồm các sợi sắt mảnh, cách điện với nhau, có dòng điện xoáy nhỏ hơn.
+và lần chạy mô phỏng cho $k = 0{,}896/0{,}938 = 0{,}955$. Số đọc $R_1$ đến $\qty{0.1}{\Omega}$ cho $k$ một độ bất định khoảng 0,012, lớn hơn nhiều so với độ phân tán của các điểm. Dòng điện Foucault trong cây đinh đặc làm nóng nó, và điều này cộng thêm vào phần thực của $Z_1$ ngoài $R_1$. Vì vậy $k$ thật lớn hơn 0,955 một chút. Một lõi gồm các sợi sắt mảnh, cách điện với nhau, có dòng điện Foucault nhỏ hơn.
 
 Đồng hồ vạn năng đọc $V_1$ và $V_2$ trên cùng một thang. Khi đó, sai số thang đo của nó ở $\qty{400}{Hz}$ triệt tiêu trong tỉ số. Nhiều đồng hồ rẻ tiền chỉ đọc đúng điện xoay chiều đến vài trăm hertz, nên đừng dùng tần số cao hơn cho phần này. Trong bước 7 không bắt buộc, một dòng điện không đổi cho một từ thông không đổi. Khi đó định luật Faraday không cho suất điện động nào trong cuộn thứ cấp: máy biến áp cần một dòng điện biến thiên.
 
