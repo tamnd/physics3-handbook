@@ -979,3 +979,570 @@
     en: [orbital element]
   home: M1/12-orbits/07-satellites
   prerequisites: [semi-major-axis, eccentricity]
+
+# M2 Oscillations and Waves. The homes are the chapter folders of docs/plan/volumes/M2.md; each chapter moves its homes to its sections.
+- id: simple-harmonic-motion
+  term:
+    en: simple harmonic motion
+    vi: dao động điều hoà
+  home: M2/01-harmonic-oscillator
+  prerequisites: [hookes-law, newtons-second-law]
+- id: restoring-force
+  term:
+    en: restoring force
+    vi: lực kéo về
+  forms:
+    en: [restoring forces]
+  home: M2/01-harmonic-oscillator
+  prerequisites: [force, stable-equilibrium]
+- id: amplitude
+  term:
+    en: amplitude
+    vi: biên độ
+  forms:
+    en: [amplitudes]
+  home: M2/01-harmonic-oscillator
+  prerequisites: [simple-harmonic-motion]
+- id: angular-frequency
+  term:
+    en: angular frequency
+    vi: tần số góc
+  forms:
+    en: [angular frequencies]
+  home: M2/01-harmonic-oscillator
+  prerequisites: [simple-harmonic-motion]
+- id: phase-constant
+  term:
+    en: phase constant
+    vi: pha ban đầu
+  home: M2/01-harmonic-oscillator
+  prerequisites: [simple-harmonic-motion]
+- id: circle-of-reference
+  term:
+    en: circle of reference
+  home: M2/01-harmonic-oscillator
+  prerequisites: [uniform-circular-motion, simple-harmonic-motion]
+- id: complex-amplitude
+  term:
+    en: complex amplitude
+    vi: biên độ phức
+  forms:
+    en: [complex amplitudes]
+  home: M2/01-harmonic-oscillator
+  prerequisites: [amplitude, phase-constant]
+- id: simple-pendulum
+  term:
+    en: simple pendulum
+    vi: con lắc đơn
+  forms:
+    en: [simple pendulums]
+  home: M2/01-harmonic-oscillator
+  prerequisites: [simple-harmonic-motion]
+- id: physical-pendulum
+  term:
+    en: physical pendulum
+    vi: con lắc vật lí
+  forms:
+    en: [physical pendulums]
+  home: M2/01-harmonic-oscillator
+  prerequisites: [simple-pendulum, moment-of-inertia]
+- id: damping
+  term:
+    en: damping
+    vi: sự tắt dần
+  home: M2/02-damping
+  prerequisites: [simple-harmonic-motion, drag-force]
+- id: damped-oscillator
+  term:
+    en: damped oscillator
+  forms:
+    en: [damped oscillators]
+  home: M2/02-damping
+  prerequisites: [simple-harmonic-motion, drag-force]
+- id: damping-rate
+  term:
+    en: damping rate
+  home: M2/02-damping
+  prerequisites: [damped-oscillator]
+- id: quality-factor
+  term:
+    en: quality factor
+    vi: hệ số phẩm chất
+  home: M2/02-damping
+  prerequisites: [damping-rate, angular-frequency]
+- id: logarithmic-decrement
+  term:
+    en: logarithmic decrement
+  home: M2/02-damping
+  prerequisites: [damped-oscillator]
+- id: underdamped-motion
+  term:
+    en: underdamped motion
+    vi: tắt dần yếu
+  home: M2/02-damping
+  prerequisites: [damped-oscillator]
+- id: critical-damping
+  term:
+    en: critical damping
+    vi: tắt dần tới hạn
+  home: M2/02-damping
+  prerequisites: [damped-oscillator]
+- id: overdamped-motion
+  term:
+    en: overdamped motion
+    vi: tắt dần mạnh
+  home: M2/02-damping
+  prerequisites: [damped-oscillator]
+- id: envelope
+  term:
+    en: envelope
+  forms:
+    en: [envelopes]
+  home: M2/02-damping
+  prerequisites: [damped-oscillator]
+- id: driven-oscillator
+  term:
+    en: driven oscillator
+  forms:
+    en: [driven oscillators]
+  home: M2/03-resonance
+  prerequisites: [damped-oscillator]
+- id: steady-state
+  term:
+    en: steady state
+  home: M2/03-resonance
+  prerequisites: [driven-oscillator]
+- id: transient
+  term:
+    en: transient
+  forms:
+    en: [transients]
+  home: M2/03-resonance
+  prerequisites: [driven-oscillator]
+- id: resonance
+  term:
+    en: resonance
+    vi: cộng hưởng
+  forms:
+    en: [resonances]
+  home: M2/03-resonance
+  prerequisites: [driven-oscillator, angular-frequency]
+- id: phase-lag
+  term:
+    en: phase lag
+  home: M2/03-resonance
+  prerequisites: [driven-oscillator, phase-constant]
+- id: resonance-width
+  term:
+    en: width of a resonance
+  home: M2/03-resonance
+  prerequisites: [resonance, quality-factor]
+- id: lorentzian
+  term:
+    en: Lorentzian
+  home: M2/03-resonance
+  prerequisites: [resonance-width]
+- id: tuned-mass-damper
+  term:
+    en: tuned mass damper
+  forms:
+    en: [tuned mass dampers]
+  home: M2/03-resonance
+  prerequisites: [resonance]
+- id: coupled-oscillators
+  term:
+    en: coupled oscillators
+  home: M2/04-coupled-oscillators
+  prerequisites: [simple-harmonic-motion]
+- id: normal-mode
+  term:
+    en: normal mode
+  forms:
+    en: [normal modes]
+  home: M2/04-coupled-oscillators
+  prerequisites: [coupled-oscillators]
+- id: normal-coordinate
+  term:
+    en: normal coordinate
+  forms:
+    en: [normal coordinates]
+  home: M2/04-coupled-oscillators
+  prerequisites: [normal-mode]
+- id: beats
+  term:
+    en: beats
+    vi: phách
+  forms:
+    en: [beat]
+  home: M2/04-coupled-oscillators
+  prerequisites: [normal-mode]
+- id: avoided-crossing
+  term:
+    en: avoided crossing
+  home: M2/04-coupled-oscillators
+  prerequisites: [normal-mode]
+- id: stiffness-matrix
+  term:
+    en: stiffness matrix
+  home: M2/05-many-oscillators
+  prerequisites: [normal-mode, spring-constant]
+- id: wave-number
+  term:
+    en: wave number
+    vi: số sóng
+  forms:
+    en: [wave numbers]
+  home: M2/05-many-oscillators
+  prerequisites: [normal-mode]
+- id: dispersion-relation
+  term:
+    en: dispersion relation
+  forms:
+    en: [dispersion relations]
+  home: M2/05-many-oscillators
+  prerequisites: [stiffness-matrix, wave-number]
+- id: cut-off-frequency
+  term:
+    en: cut-off frequency
+  home: M2/05-many-oscillators
+  prerequisites: [dispersion-relation]
+- id: aliasing
+  term:
+    en: aliasing
+  home: M2/05-many-oscillators
+  prerequisites: [wave-number]
+- id: mode-superposition
+  term:
+    en: superposition of modes
+  home: M2/05-many-oscillators
+  prerequisites: [normal-mode]
+- id: continuum-limit
+  term:
+    en: continuum limit
+  home: M2/06-wave-equation
+  prerequisites: [stiffness-matrix]
+- id: wave-equation
+  term:
+    en: wave equation
+    vi: phương trình sóng
+  home: M2/06-wave-equation
+  prerequisites: [continuum-limit, tension]
+- id: wave-speed
+  term:
+    en: wave speed
+    vi: tốc độ truyền sóng
+  home: M2/06-wave-equation
+  prerequisites: [wave-equation]
+- id: dalembert-solution
+  term:
+    en: "d'Alembert's solution"
+  home: M2/06-wave-equation
+  prerequisites: [wave-equation]
+- id: harmonic-wave
+  term:
+    en: harmonic wave
+  forms:
+    en: [harmonic waves]
+  home: M2/06-wave-equation
+  prerequisites: [wave-equation, wave-number]
+- id: wavelength
+  term:
+    en: wavelength
+    vi: bước sóng
+  forms:
+    en: [wavelengths]
+  home: M2/06-wave-equation
+  prerequisites: [harmonic-wave]
+- id: transverse-wave
+  term:
+    en: transverse wave
+    vi: sóng ngang
+  forms:
+    en: [transverse waves]
+  home: M2/06-wave-equation
+  prerequisites: [wave-speed]
+- id: longitudinal-wave
+  term:
+    en: longitudinal wave
+    vi: sóng dọc
+  forms:
+    en: [longitudinal waves]
+  home: M2/06-wave-equation
+  prerequisites: [wave-speed]
+- id: wave-energy-density
+  term:
+    en: energy per length of a wave
+  home: M2/07-travelling-waves
+  prerequisites: [harmonic-wave, kinetic-energy, potential-energy]
+- id: wave-power
+  term:
+    en: power of a wave
+  home: M2/07-travelling-waves
+  prerequisites: [wave-energy-density, power]
+- id: intensity
+  term:
+    en: intensity
+  home: M2/07-travelling-waves
+  prerequisites: [wave-power]
+- id: mechanical-impedance
+  term:
+    en: mechanical impedance
+    vi: trở kháng cơ học
+  home: M2/07-travelling-waves
+  prerequisites: [wave-speed]
+- id: reflection-coefficient
+  term:
+    en: reflection coefficient
+  forms:
+    en: [reflection coefficients]
+  home: M2/07-travelling-waves
+  prerequisites: [mechanical-impedance]
+- id: transmission-coefficient
+  term:
+    en: transmission coefficient
+  forms:
+    en: [transmission coefficients]
+  home: M2/07-travelling-waves
+  prerequisites: [mechanical-impedance]
+- id: impedance-matching
+  term:
+    en: impedance matching
+  home: M2/07-travelling-waves
+  prerequisites: [reflection-coefficient]
+- id: standing-wave
+  term:
+    en: standing wave
+    vi: sóng dừng
+  forms:
+    en: [standing waves]
+  home: M2/08-standing-waves
+  prerequisites: [harmonic-wave]
+- id: node
+  term:
+    en: node
+    vi: nút
+  forms:
+    en: [nodes]
+  home: M2/08-standing-waves
+  prerequisites: [standing-wave]
+- id: antinode
+  term:
+    en: antinode
+    vi: bụng
+  forms:
+    en: [antinodes]
+  home: M2/08-standing-waves
+  prerequisites: [standing-wave]
+- id: harmonic
+  term:
+    en: harmonic
+    vi: hoạ âm
+  forms:
+    en: [harmonics]
+  home: M2/08-standing-waves
+  prerequisites: [standing-wave]
+- id: fundamental-frequency
+  term:
+    en: fundamental frequency
+  home: M2/08-standing-waves
+  prerequisites: [standing-wave]
+- id: fourier-series
+  term:
+    en: Fourier series
+    vi: chuỗi Fourier
+  home: M2/08-standing-waves
+  prerequisites: [normal-mode, harmonic]
+- id: fourier-coefficient
+  term:
+    en: Fourier coefficient
+  forms:
+    en: [Fourier coefficients]
+  home: M2/08-standing-waves
+  prerequisites: [fourier-series]
+- id: gibbs-phenomenon
+  term:
+    en: Gibbs phenomenon
+  home: M2/08-standing-waves
+  prerequisites: [fourier-series]
+- id: timbre
+  term:
+    en: timbre
+    vi: âm sắc
+  home: M2/08-standing-waves
+  prerequisites: [harmonic]
+- id: complex-fourier-series
+  term:
+    en: complex Fourier series
+  home: M2/09-fourier-analysis
+  prerequisites: [fourier-series, complex-amplitude]
+- id: spectrum
+  term:
+    en: spectrum
+    vi: phổ
+  forms:
+    en: [spectra]
+  home: M2/09-fourier-analysis
+  prerequisites: [complex-fourier-series]
+- id: fourier-transform
+  term:
+    en: Fourier transform
+    vi: biến đổi Fourier
+  home: M2/09-fourier-analysis
+  prerequisites: [complex-fourier-series]
+- id: time-frequency-uncertainty
+  term:
+    en: time-frequency uncertainty relation
+  home: M2/09-fourier-analysis
+  prerequisites: [fourier-transform]
+- id: discrete-fourier-transform
+  term:
+    en: discrete Fourier transform
+  home: M2/09-fourier-analysis
+  prerequisites: [fourier-transform, sample-rate]
+- id: nyquist-frequency
+  term:
+    en: Nyquist frequency
+  home: M2/09-fourier-analysis
+  prerequisites: [discrete-fourier-transform, aliasing]
+- id: spectral-leakage
+  term:
+    en: spectral leakage
+  home: M2/09-fourier-analysis
+  prerequisites: [discrete-fourier-transform]
+- id: spectrogram
+  term:
+    en: spectrogram
+  forms:
+    en: [spectrograms]
+  home: M2/09-fourier-analysis
+  prerequisites: [spectrum]
+- id: formant
+  term:
+    en: formant
+  forms:
+    en: [formants]
+  home: M2/09-fourier-analysis
+  prerequisites: [spectrum]
+- id: dispersion
+  term:
+    en: dispersion
+    vi: tán sắc
+  home: M2/10-dispersion
+  prerequisites: [harmonic-wave, dispersion-relation]
+- id: phase-velocity
+  term:
+    en: phase velocity
+    vi: vận tốc pha
+  home: M2/10-dispersion
+  prerequisites: [dispersion-relation]
+- id: group-velocity
+  term:
+    en: group velocity
+    vi: vận tốc nhóm
+  home: M2/10-dispersion
+  prerequisites: [phase-velocity]
+- id: wave-packet
+  term:
+    en: wave packet
+    vi: bó sóng
+  forms:
+    en: [wave packets]
+  home: M2/10-dispersion
+  prerequisites: [group-velocity, fourier-transform]
+- id: stiff-string
+  term:
+    en: stiff string
+  home: M2/10-dispersion
+  prerequisites: [dispersion]
+- id: capillary-wave
+  term:
+    en: capillary wave
+  forms:
+    en: [capillary waves]
+  home: M2/10-dispersion
+  prerequisites: [dispersion]
+- id: membrane
+  term:
+    en: membrane
+    vi: màng
+  forms:
+    en: [membranes]
+  home: M2/11-waves-in-space
+  prerequisites: [wave-equation]
+- id: nodal-line
+  term:
+    en: nodal line
+  forms:
+    en: [nodal lines]
+  home: M2/11-waves-in-space
+  prerequisites: [membrane, node]
+- id: spherical-wave
+  term:
+    en: spherical wave
+    vi: sóng cầu
+  forms:
+    en: [spherical waves]
+  home: M2/11-waves-in-space
+  prerequisites: [wave-equation, intensity]
+- id: inverse-square-law-of-intensity
+  term:
+    en: inverse square law of intensity
+  home: M2/11-waves-in-space
+  prerequisites: [spherical-wave]
+- id: doppler-effect
+  term:
+    en: Doppler effect
+    vi: hiệu ứng Doppler
+  home: M2/11-waves-in-space
+  prerequisites: [wave-speed]
+- id: mach-cone
+  term:
+    en: Mach cone
+  home: M2/11-waves-in-space
+  prerequisites: [doppler-effect]
+- id: interference
+  term:
+    en: interference
+    vi: giao thoa
+  home: M2/12-interference
+  prerequisites: [harmonic-wave]
+- id: path-difference
+  term:
+    en: path difference
+    vi: hiệu đường đi
+  home: M2/12-interference
+  prerequisites: [interference]
+- id: constructive-interference
+  term:
+    en: constructive interference
+  home: M2/12-interference
+  prerequisites: [path-difference]
+- id: destructive-interference
+  term:
+    en: destructive interference
+  home: M2/12-interference
+  prerequisites: [path-difference]
+- id: coherence
+  term:
+    en: coherence
+  home: M2/12-interference
+  prerequisites: [interference]
+- id: phased-array
+  term:
+    en: phased array
+  forms:
+    en: [phased arrays]
+  home: M2/12-interference
+  prerequisites: [interference]
+- id: huygens-principle
+  term:
+    en: "Huygens' principle"
+    vi: nguyên lí Huygens
+  home: M2/12-interference
+  prerequisites: [spherical-wave]
+- id: diffraction
+  term:
+    en: diffraction
+    vi: nhiễu xạ
+  home: M2/12-interference
+  prerequisites: [huygens-principle]
