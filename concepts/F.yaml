@@ -46,19 +46,22 @@
 - id: vector-quantity
   term:
     en: vector quantity
+    vi: đại lượng vectơ
   forms:
     en: [vector quantities]
-  home: F3/01-vectors-complex
+  home: F3/01-vectors-complex/01-vec-adding
   prerequisites: []
 - id: right-hand-rule
   term:
     en: right-hand rule
-  home: F3/01-vectors-complex
+    vi: quy tắc bàn tay phải
+  home: F3/01-vectors-complex/03-vec-cross-product
   prerequisites: [vector-quantity]
 - id: complex-representation
   term:
     en: complex representation
-  home: F3/01-vectors-complex
+    vi: biểu diễn phức
+  home: F3/01-vectors-complex/06-vec-oscillations
   prerequisites: []
 - id: small-parameter
   term:

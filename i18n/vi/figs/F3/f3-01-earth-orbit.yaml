@@ -1,0 +1,9 @@
+# The labels of figs/F3/f3-01-earth-orbit.py in Vietnamese.
+'Sun': 'Mặt Trời'
+'1 Jan': '1/1'
+'1 Apr': '1/4'
+'1 Jul': '1/7'
+'1 Oct': '1/10'
+'(a)~the orbit': '(a)~quỹ đạo'
+'(b)~divided by the mean': '(b)~chia cho giá trị trung bình'
+'(a) The orbit of the Earth round the Sun, a closed curve that is nearly a circle, seen from the north of the ecliptic, with the Sun as a dot near its centre. On four days, 1 January, 1 April, 1 July and 1 October, an arrow r goes from the Sun to the Earth and a shorter arrow v goes from the Earth along the orbit, counterclockwise. A small circle with a dot beside each Earth marks h, out of the page. (b) A graph against the day of the year from 0 to 365, with three curves divided by their means. The distance r dips to its lowest in early January and rises to its highest in early July; the speed v does the opposite. Both stay within about 2 percent of 1. The length h is a flat line at 1.': '(a) Quỹ đạo của Trái Đất quanh Mặt Trời, một đường cong kín gần như một đường tròn, nhìn từ phía bắc mặt phẳng hoàng đạo, với Mặt Trời là một chấm gần tâm. Vào bốn ngày, 1 tháng 1, 1 tháng 4, 1 tháng 7 và 1 tháng 10, một mũi tên r đi từ Mặt Trời tới Trái Đất và một mũi tên ngắn hơn v đi từ Trái Đất dọc theo quỹ đạo, ngược chiều kim đồng hồ. Một vòng tròn nhỏ có chấm bên cạnh mỗi vị trí Trái Đất đánh dấu h, hướng ra khỏi trang giấy. (b) Một đồ thị theo ngày trong năm từ 0 đến 365, với ba đường cong chia cho giá trị trung bình của chúng. Khoảng cách r xuống thấp nhất vào đầu tháng 1 và lên cao nhất vào đầu tháng 7; tốc độ v thì ngược lại. Cả hai đều nằm trong khoảng 2 phần trăm quanh 1. Độ lớn h là một đường thẳng nằm ngang ở 1.'

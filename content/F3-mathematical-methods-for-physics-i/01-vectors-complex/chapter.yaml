@@ -1,0 +1,7 @@
+title: Vectors and complex numbers
+budget: 28
+concepts: [vector-quantity, right-hand-rule, complex-representation]
+figures: [f3-01-opening, f3-01-predict, f3-01-head-tail, f3-01-components, f3-01-slope, f3-01-ring-sum, f3-01-boat, f3-01-work, f3-01-dot-angles, f3-01-methane, f3-01-phone-axes, f3-01-spanner, f3-01-right-hand, f3-01-cross-parallelogram, f3-01-magnetic-force, f3-01-axes-3d, f3-01-triple-box, f3-01-earth-omega, f3-01-earth-orbit, f3-01-complex-plane, f3-01-times-i, f3-01-euler-circle, f3-01-product-turn, f3-01-turning-arrow, f3-01-two-oscillations, f3-01-lab-setup, f3-01-lab-results, f3-01-misc-length, f3-01-exr-sign, f3-01-exr-plane, f3-01-exr-door, f3-01-exr-cell, f3-01-exr-three-phase, f3-01-exr-slow-boat]
+sims: []
+data: [horizons-earth]
+sources: [horizons2026, park2021, staacks2018, euler1748, wessel1799, wilson1901, crowe1967, steinmetz1894, feynman1963]
