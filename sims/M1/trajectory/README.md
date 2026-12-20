@@ -44,10 +44,10 @@ The coffee filters have vt = 1.099, 1.554, 1.903, 2.197 and 2.457 m/s for one to
 
 ## Tests
 
-- With no drag, the points are on the parabola to 1e-9 m. The range is v0^2 sin(2 theta)/g to 1e-5 m at 20, 45 and 70 degrees, and to 8.1e-7 m at 45 degrees with a step of 1 ms.
-- With linear drag, RK4 agrees with the exact solution to 1e-10 m, and the ranges and the first-order range are those above.
+- With no drag, the points inside the flight are on the parabola to 1e-9 m (the run gives 9.8e-13 m). The range is v0^2 sin(2 theta)/g to 1e-5 m at 20, 45 and 70 degrees, and to 8.1e-7 m at 45 degrees with a step of 1 ms.
+- With linear drag, RK4 agrees with the exact solution to 1e-10 m (the run gives 3.3e-12 m), and the ranges and the first-order range are those above.
 - The golf and table tennis values above, the best angles, and a range that changes by less than 1e-6 m (2.0e-7 m) when the step is halved. For v0/vt = 0.01 with linear drag, the best angle is 45 - 0.135 degrees.
-- The terminal speeds and fall times of the filters, the speed against the exact vt tanh(g t / vt) to 1e-9 m/s, and 98 % of vt after 1 m for five filters.
+- The terminal speeds and fall times of the filters, the speed against the exact vt tanh(g t / vt) to 1e-9 m/s (the run gives 1.0e-10 m/s), and 98 % of vt after 1 m for five filters.
 - The run writes all the files, and bad flags give an error.
 
 The landing is a straight line inside the last step, so its error is of order g dt^2. With a step of 1 ms that is 8e-7 m. The points inside the flight are on the exact path to rounding error.

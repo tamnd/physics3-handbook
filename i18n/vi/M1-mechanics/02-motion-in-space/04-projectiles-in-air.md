@@ -1,7 +1,7 @@
 ---
 title: Chuyển động ném trong không khí
 source: content/M1-mechanics/02-motion-in-space/04-projectiles-in-air.md
-source_hash: "cd4626c7"
+source_hash: "2b445720"
 translator: agent:m1ch02
 reviewed_by: ""
 ---
@@ -82,6 +82,10 @@ Hai quả bóng có kích thước gần như nhau được ném với $\qty{20}
 Với quả bóng bàn, diện tích là $A = \pi (\qty{0.040}{m})^2/4 = \qty{1.257e-3}{m^2}$, và @eq:terminal-speed-ball cho $v_t = \sqrt{2 \times \qty{0.0027}{kg} \times \const{g}/(0{,}5 \times \qty{1.2}{kg/m^3} \times \qty{1.257e-3}{m^2})} = \qty{8.38}{m/s}$. Với quả bóng golf, $A = \pi (\qty{0.04267}{m})^2/4 = \qty{1.430e-3}{m^2}$ và $v_t = \sqrt{2 \times \qty{0.04593}{kg} \times \const{g}/(0{,}5 \times \qty{1.2}{kg/m^3} \times \qty{1.430e-3}{m^2})} = \qty{32.4}{m/s}$. Quả bóng golf nặng gấp 17 lần và có diện tích gần như bằng, nên tốc độ giới hạn của nó lớn hơn khoảng $\sqrt{17} \approx 4$ lần.
 
 Nghiệm số cho quả bóng bàn tầm xa $\qty{9.59}{m}$ và thời gian bay $\qty{1.75}{s}$. Với quả bóng golf, nó cho $\qty{31.8}{m}$ và $\qty{2.69}{s}$. Trong chân không, cả hai sẽ bay $\qty{40.8}{m}$ trong $\qty{2.88}{s}$. Quả bóng bàn mất 76 phần trăm tầm xa trong chân không, và quả bóng golf mất 22 phần trăm.
+:::
+
+::: simulation sim:quadratic-drag (Một quả bóng trong không khí, từng bước một) {sim=trajectory}
+Chương trình `sims/M1/trajectory` di chuyển một quả bóng trong không khí đứng yên bằng phương pháp Runge-Kutta bậc bốn với $\Delta t = \qty{1}{ms}$, khi không có lực cản, với lực cản tuyến tính hoặc với lực cản bậc hai. Nó tìm đỉnh ở nơi $v_y$ đổi dấu, và điểm chạm đất ở nơi $y$ đổi dấu, bằng một đoạn thẳng bên trong bước đó. Khi không có lực cản, các điểm của chuyển động nằm trên parabol của @eq:projectile-path đến $10^{-12}$ m. Đoạn thẳng của bước cuối làm điểm chạm đất lệch $8 \times 10^{-7}$ m, nên tầm xa \qty{40.77}{m} và cả đường đi khớp với parabol đến \qty{1e-6}{m}, như ở trên. Với lực cản tuyến tính, chương trình khớp với nghiệm chính xác của @sec:linear-drag đến $10^{-11}$ m. Với quả bóng bàn của @ex:table-tennis-golf, nó cho tầm xa \qty{9.59}{m}, và một bước bằng một nửa làm tầm xa thay đổi \qty{2e-7}{m}. Một phép tìm kiếm theo góc ném cho các góc tốt nhất của @sec:best-angle: 43,1° với quả bóng golf và 34,8° với quả bóng bàn. Thay đổi tốc độ ném bằng cờ `-v0`, góc bằng `-angle`, hệ số cản bằng `-cd` và bước bằng `-dt`. Chương 4 dùng cùng chương trình này cho các tờ lọc cà phê rơi.
 :::
 
 ## Đường đi không đối xứng {#sec:drag-asymmetry}

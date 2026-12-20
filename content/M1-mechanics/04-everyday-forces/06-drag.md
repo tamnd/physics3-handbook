@@ -59,6 +59,10 @@ The time $v_t/g$ sets the scale of the fall. After $2v_t/g$ the speed is $\tanh 
 The speed against time for a fall from rest with quadratic drag, @eq:fall-tanh, for stacks of 1, 2 and 4 coffee filters with $C_\mathrm{D}A = \qty{0.0135}{m^2}$ and 1.0 g for each filter. The terminal speeds are 1.10, 1.55 and 2.20 m/s. The dashed line is free fall, $v = gt$. In the moving figure you set the mass and the area, and the curve and its terminal speed follow.
 :::
 
+::: simulation sim:drag-fall (The coffee filters, step by step) {sim=trajectory}
+The program `sims/M1/trajectory` of Chapter 2 also drops the coffee filters. With $C_\mathrm{D}A = \qty{0.0135}{m^2}$, \qty{1.0}{g} for each filter and air of \qty{1.204}{kg/m^3}, it gives the terminal speeds 1.10, 1.55, 1.90, 2.20 and 2.46 m/s for 1 to 5 filters. A fall from \qty{2}{m} takes \qty{1.90}{s} for one filter and \qty{1.07}{s} for four, and five filters move at 98 percent of $v_t$ after \qty{1}{m}. The speeds of the steps agree with @eq:fall-tanh to about $10^{-10}$ m/s. Change the mass with the flag `-filter-mass`, the area with `-cda` and the height with `-height`.
+:::
+
 For linear drag, the same equation with $bv$ in place of $Bv^2$ gives $v = v_t\,(1 - e^{-t/\tau})$ with $\tau = m/b$ and $v_t = g\tau$. Chapter 3 solved this equation for a constant force with linear drag.
 
 ::: example ex:skydiver (A skydiver and a raindrop)

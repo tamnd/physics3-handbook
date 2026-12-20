@@ -80,6 +80,10 @@ For the table tennis ball the area is $A = \pi (\qty{0.040}{m})^2/4 = \qty{1.257
 The numerical solution gives a range of $\qty{9.59}{m}$ and a time of flight of $\qty{1.75}{s}$ for the table tennis ball. For the golf ball it gives $\qty{31.8}{m}$ and $\qty{2.69}{s}$. In vacuum, both would go $\qty{40.8}{m}$ in $\qty{2.88}{s}$. The table tennis ball loses 76 percent of the vacuum range, and the golf ball loses 22 percent.
 :::
 
+::: simulation sim:quadratic-drag (A ball in air, step by step) {sim=trajectory}
+The program `sims/M1/trajectory` moves a ball through still air by the fourth-order Runge-Kutta method with $\Delta t = \qty{1}{ms}$, with no drag, with linear drag or with quadratic drag. It finds the top where $v_y$ changes sign, and the landing where $y$ changes sign, by a straight line inside that step. With no drag, the points of the flight lie on the parabola of @eq:projectile-path to $10^{-12}$ m. The straight line of the last step puts the landing point off by $8 \times 10^{-7}$ m, so the range of \qty{40.77}{m} and the whole path agree with the parabola to \qty{1e-6}{m}, as above. With linear drag the program agrees with the exact solution of @sec:linear-drag to $10^{-11}$ m. For the table tennis ball of @ex:table-tennis-golf it gives the range \qty{9.59}{m}, and a step of half the size changes the range by \qty{2e-7}{m}. A search over the launch angle gives the best angles of @sec:best-angle: 43.1° for the golf ball and 34.8° for the table tennis ball. Change the launch speed with the flag `-v0`, the angle with `-angle`, the drag coefficient with `-cd` and the step with `-dt`. Chapter 4 uses the same program for falling coffee filters.
+:::
+
 ## The path is not symmetric {#sec:drag-asymmetry}
 
 In vacuum the path is a parabola with a vertical axis, and the descent is the mirror image of the rise. In air this symmetry fails, as @fig:drag-asymmetry shows. The ball takes longer to come down than to go up, and its fall is steeper than its rise.
