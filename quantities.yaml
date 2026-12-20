@@ -670,6 +670,16 @@
   dim: 1
   unit: 1
   home: M2/02-damping
+- symbol: A
+  name: amplitude of an oscillation
+  dim: L
+  unit: m
+  home: M2/02-damping
+- symbol: L
+  name: length of a pendulum
+  dim: L
+  unit: m
+  home: M2/02-damping
 - symbol: s
   name: root of the characteristic equation
   dim: T^-1
