@@ -41,7 +41,7 @@ title: Solutions
 :::
 
 ::: answer chk:trw-matching
-1. $4(\num{1.48e6})(\num{3.96e7})/(\num{1.48e6} + \num{3.96e7})^2 = 0.139$.
+1. $4(1.48 \times 10^{6})(3.96 \times 10^{7})/(1.48 \times 10^{6} + 3.96 \times 10^{7})^2 = 0.139$.
 2. $\sqrt{(\qty{0.20}{kg/s})(\qty{0.80}{kg/s})} = \qty{0.40}{kg/s}$.
 3. The wavelength in the layer is now \qty{33.3}{mm}, so the layer is half a wavelength thick. It reflects 0.8, as with no layer.
 4. The echoes of a gradual change cancel for each wavelength shorter than the change. A quarter-wave layer needs a trip across and back of half a period, which holds for one frequency.
@@ -98,7 +98,7 @@ The bead moves with the string at its place, with the velocity $w_\mathrm{t}$, a
 :::
 
 ::: solution exr:trw-probe
-(a) $4(\num{3.4e7})(\num{1.63e6})/(\num{3.4e7} + \num{1.63e6})^2 = 0.175$. (b) $\sqrt{(\num{3.4e7})(\num{1.63e6})}\ \mathrm{kg/(m^2\,s)} = \qty{7.44e6}{kg/(m^2 s)}$. (c) $\lambda = (\qty{2500}{m/s})/(\qty{5.0e6}{Hz}) = \qty{0.50}{mm}$, and the layer is $\lambda/4 = \qty{0.125}{mm}$ thick. (d) $((\num{3.4e7})(\num{1.63e6})^2)^{1/3}\ \mathrm{kg/(m^2\,s)} = \qty{4.49e6}{kg/(m^2 s)}$. A quarter-wave layer cancels the echo at one frequency only. A short pulse is a sum of harmonic waves over a band of frequencies (Chapter 9). So the probe needs a layer that passes the whole band well, even if it does not cancel the echo at any one frequency.
+(a) $4(3.4 \times 10^{7})(1.63 \times 10^{6})/(3.4 \times 10^{7} + 1.63 \times 10^{6})^2 = 0.175$. (b) $\sqrt{(3.4 \times 10^{7})(1.63 \times 10^{6})}\ \mathrm{kg/(m^2\,s)} = \qty{7.44e6}{kg/(m^2 s)}$. (c) $\lambda = (\qty{2500}{m/s})/(\qty{5.0e6}{Hz}) = \qty{0.50}{mm}$, and the layer is $\lambda/4 = \qty{0.125}{mm}$ thick. (d) $((3.4 \times 10^{7})(1.63 \times 10^{6})^2)^{1/3}\ \mathrm{kg/(m^2\,s)} = \qty{4.49e6}{kg/(m^2 s)}$. A quarter-wave layer cancels the echo at one frequency only. A short pulse is a sum of harmonic waves over a band of frequencies (Chapter 9). So the probe needs a layer that passes the whole band well, even if it does not cancel the echo at any one frequency.
 :::
 
 ::: answer exr:trw-local-energy
@@ -114,9 +114,9 @@ Differentiate $u$ by the chain rule, and use $\partial^2 y/\partial x\,\partial 
 :::
 
 ::: answer exr:trw-underwater
-(a) \num{1.11e-3}. (b) About 30 decibels weaker.
+(a) $1.11 \times 10^{-3}$. (b) About 30 decibels weaker.
 :::
 
 ::: solution exr:trw-underwater
-(a) $4(412)(\num{1.48e6})/(\num{1.48e6} + 412)^2 = \num{1.11e-3}$. (b) $10\log_{10}(\num{1.11e-3}) = -29.5$, so the sound in the water is about 30 decibels weaker. The rest of the power reflects back into the air, and almost all the sound stays above the surface.
+(a) $4(412)(1.48 \times 10^{6})/(1.48 \times 10^{6} + 412)^2 = 1.11 \times 10^{-3}$. (b) $10\log_{10}(1.11 \times 10^{-3}) = -29.5$, so the sound in the water is about 30 decibels weaker. The rest of the power reflects back into the air, and almost all the sound stays above the surface.
 :::

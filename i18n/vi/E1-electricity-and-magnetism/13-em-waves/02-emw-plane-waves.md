@@ -1,7 +1,7 @@
 ---
 title: Sóng phẳng và sự phân cực
 source: content/E1-electricity-and-magnetism/13-em-waves/02-emw-plane-waves.md
-source_hash: "3359355c"
+source_hash: "a02dfee5"
 translator: agent:e1ch13
 reviewed_by: ""
 ---
@@ -69,7 +69,7 @@ Các trường của một sóng phẳng tại một thời điểm, vẽ dọc 
 ::: example ex:emw-b-field (Từ trường của một sóng vô tuyến)
 Gần một máy phát mạnh, một sóng phẳng truyền về phía bắc, theo $+y$, với $\mathbf{E}$ thẳng đứng. Tại một thời điểm $\mathbf{E}$ hướng lên và có độ lớn \qty{30}{V/m}. Tìm $\mathbf{B}$.
 
-Theo @eq:emw-b0, $B = E/c = (\qty{30}{V/m})/\const{c} = \qty{1.0e-7}{T}$, hay \qty{0.10}{\mu T}. Lấy $x$ hướng đông, $y$ hướng bắc và $z$ hướng lên. Khi đó $\hat{\mathbf{k}} = \hat{\mathbf{y}}$ và $\mathbf{E} \propto \hat{\mathbf{z}}$, nên $\mathbf{B} \propto \hat{\mathbf{y}}\times\hat{\mathbf{z}} = \hat{\mathbf{x}}$: hướng đông. Từ trường của Trái Đất khoảng \qty{50}{\mu T}, lớn gấp 500 lần. Một la bàn không nhận thấy sóng, nhưng trường của sóng đổi chiều \num{e8} lần mỗi giây, và một ăng ten được điều hưởng theo nó thì nhận thấy.
+Theo @eq:emw-b0, $B = E/c = (\qty{30}{V/m})/\const{c} = \qty{1.0e-7}{T}$, hay \qty{0.10}{\mu T}. Lấy $x$ hướng đông, $y$ hướng bắc và $z$ hướng lên. Khi đó $\hat{\mathbf{k}} = \hat{\mathbf{y}}$ và $\mathbf{E} \propto \hat{\mathbf{z}}$, nên $\mathbf{B} \propto \hat{\mathbf{y}}\times\hat{\mathbf{z}} = \hat{\mathbf{x}}$: hướng đông. Từ trường của Trái Đất khoảng \qty{50}{\mu T}, lớn gấp 500 lần. Một la bàn không nhận thấy sóng, nhưng trường của sóng đổi chiều $10^{8}$ lần mỗi giây, và một ăng ten được điều hưởng theo nó thì nhận thấy.
 :::
 
 ## Sự phân cực

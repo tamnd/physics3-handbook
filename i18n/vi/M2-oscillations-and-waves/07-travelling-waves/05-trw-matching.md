@@ -1,7 +1,7 @@
 ---
 title: Phối hợp trở kháng
 source: content/M2-oscillations-and-waves/07-travelling-waves/05-trw-matching.md
-source_hash: "5ed3f28d"
+source_hash: "063b6642"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
@@ -19,9 +19,9 @@ $$ \frac{Z_2}{Z_1}\,\mathcal{T}^2 = \frac{4Z_1Z_2}{(Z_1 + Z_2)^2} . $$
 Một đầu dò siêu âm gửi âm thanh vào cơ thể. Giữa đầu dò và da có hoặc một lớp không khí mỏng hoặc một lớp gel. Không khí có $\rho = \qty{1.20}{kg/m^3}$ và $v = \qty{343}{m/s}$. Mô mềm có $\rho = \qty{1.06e3}{kg/m^3}$ và $v = \qty{1540}{m/s}$. Gel chủ yếu là nước, với $\rho = \qty{1.00e3}{kg/m^3}$ và $v = \qty{1480}{m/s}$. Tìm phần công suất đi từ không khí vào da, và từ gel vào da. Âm thanh gặp da theo phương vuông góc với da.
 
 *Lời giải.* Các trở kháng trên một đơn vị diện tích $\rho v$ là \qty{412}{kg/(m^2 s)} với không khí, \qty{1.63e6}{kg/(m^2 s)} với mô và \qty{1.48e6}{kg/(m^2 s)} với gel. Từ không khí vào mô, phần đó là
-$$ \frac{4 \times 412 \times \num{1.63e6}}{(\num{1.63e6} + 412)^2} = \num{1.01e-3} . $$
+$$ \frac{4 \times 412 \times 1.63 \times 10^{6}}{(1.63 \times 10^{6} + 412)^2} = 1.01 \times 10^{-3} . $$
 Chỉ một phần nghìn đi qua, và phần còn lại quay lại. Từ gel vào mô, phần đó là
-$$ \frac{4 \times \num{1.48e6} \times \num{1.63e6}}{(\num{1.48e6} + \num{1.63e6})^2} = 0.998 . $$
+$$ \frac{4 \times 1.48 \times 10^{6} \times 1.63 \times 10^{6}}{(1.48 \times 10^{6} + 1.63 \times 10^{6})^2} = 0.998 . $$
 Gel cho gần như toàn bộ âm thanh đi qua (@fig:trw-ultrasound-gel). Âm thanh cũng phải đi qua mặt phân cách từ đầu dò vào không khí, nơi mất mát còn lớn hơn, nên một khe không khí sẽ gần như không để lại gì cho lần quét.
 :::
 

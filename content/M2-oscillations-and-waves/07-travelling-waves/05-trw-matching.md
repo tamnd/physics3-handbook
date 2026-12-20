@@ -15,9 +15,9 @@ $$ \frac{Z_2}{Z_1}\,\mathcal{T}^2 = \frac{4Z_1Z_2}{(Z_1 + Z_2)^2} . $$
 An ultrasound probe sends sound into the body. Between the probe and the skin there is either a thin layer of air or a gel. Air has $\rho = \qty{1.20}{kg/m^3}$ and $v = \qty{343}{m/s}$. Soft tissue has $\rho = \qty{1.06e3}{kg/m^3}$ and $v = \qty{1540}{m/s}$. The gel is mostly water, with $\rho = \qty{1.00e3}{kg/m^3}$ and $v = \qty{1480}{m/s}$. Find the fraction of the power that crosses from the air into the skin, and from the gel into the skin. The sound meets the skin at right angles.
 
 *Solution.* The impedances per area $\rho v$ are \qty{412}{kg/(m^2 s)} for air, \qty{1.63e6}{kg/(m^2 s)} for tissue and \qty{1.48e6}{kg/(m^2 s)} for the gel. From air into tissue the fraction is
-$$ \frac{4 \times 412 \times \num{1.63e6}}{(\num{1.63e6} + 412)^2} = \num{1.01e-3} . $$
+$$ \frac{4 \times 412 \times 1.63 \times 10^{6}}{(1.63 \times 10^{6} + 412)^2} = 1.01 \times 10^{-3} . $$
 Only one part in a thousand crosses, and the rest comes back. From the gel into tissue the fraction is
-$$ \frac{4 \times \num{1.48e6} \times \num{1.63e6}}{(\num{1.48e6} + \num{1.63e6})^2} = 0.998 . $$
+$$ \frac{4 \times 1.48 \times 10^{6} \times 1.63 \times 10^{6}}{(1.48 \times 10^{6} + 1.63 \times 10^{6})^2} = 0.998 . $$
 The gel lets almost all the sound through (@fig:trw-ultrasound-gel). The sound must also cross the boundary from the probe into the air, where the loss is even larger, so a gap of air would leave almost nothing for the scan.
 :::
 

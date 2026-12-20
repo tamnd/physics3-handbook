@@ -65,7 +65,7 @@ The fields of a plane wave at one moment, drawn along the $z$ axis. $\mathbf{E}$
 ::: example ex:emw-b-field (The magnetic field of a radio wave)
 Near a strong transmitter a plane wave moves north, along $+y$, with $\mathbf{E}$ vertical. At one moment $\mathbf{E}$ points up and has the size \qty{30}{V/m}. Find $\mathbf{B}$.
 
-By @eq:emw-b0, $B = E/c = (\qty{30}{V/m})/\const{c} = \qty{1.0e-7}{T}$, or \qty{0.10}{\mu T}. Take $x$ east, $y$ north and $z$ up. Then $\hat{\mathbf{k}} = \hat{\mathbf{y}}$ and $\mathbf{E} \propto \hat{\mathbf{z}}$, so $\mathbf{B} \propto \hat{\mathbf{y}}\times\hat{\mathbf{z}} = \hat{\mathbf{x}}$: east. The field of the Earth is some \qty{50}{\mu T}, 500 times more. A compass does not see the wave, but the field of the wave changes \num{e8} times a second, and an antenna that is tuned to it does.
+By @eq:emw-b0, $B = E/c = (\qty{30}{V/m})/\const{c} = \qty{1.0e-7}{T}$, or \qty{0.10}{\mu T}. Take $x$ east, $y$ north and $z$ up. Then $\hat{\mathbf{k}} = \hat{\mathbf{y}}$ and $\mathbf{E} \propto \hat{\mathbf{z}}$, so $\mathbf{B} \propto \hat{\mathbf{y}}\times\hat{\mathbf{z}} = \hat{\mathbf{x}}$: east. The field of the Earth is some \qty{50}{\mu T}, 500 times more. A compass does not see the wave, but the field of the wave changes $10^{8}$ times a second, and an antenna that is tuned to it does.
 :::
 
 ## Polarization
