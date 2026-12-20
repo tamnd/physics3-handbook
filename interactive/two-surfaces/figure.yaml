@@ -1,0 +1,61 @@
+# E1, chapter 12, fig:mxw-cup. A cup of radius s on a loop C round the wire that charges a capacitor. The reader
+# sets the radius of the cup and the current I. The figure gives the current of charges through the cup,
+# I(1 - s^2/R^2), and the displacement current through it, I s^2/R^2. At the start value s = 0.55 R it is the still
+# picture, figs/E1/e1-12-cup.py.
+inputs:
+  - key: s
+    label:
+      en: "Radius of the cup, <var>s</var>/<var>R</var>"
+      vi: "Bán kính của cốc, <var>s</var>/<var>R</var>"
+    min: 0
+    max: 1
+    step: 0.01
+    start: 0.55
+  - key: I
+    label:
+      en: "Current in the wire, <var>I</var> (mA)"
+      vi: "Dòng điện trong dây, <var>I</var> (mA)"
+    min: 1
+    max: 10
+    step: 0.5
+    start: 4
+readout:
+  - key: Ic
+    label:
+      en: "current of charges"
+      vi: "dòng điện tích"
+    unit: "mA"
+    digits: 2
+  - key: Id
+    label:
+      en: "displacement current"
+      vi: "dòng điện dịch"
+    unit: "mA"
+    digits: 2
+  - key: sum
+    label:
+      en: "sum"
+      vi: "tổng"
+    unit: "mA"
+    digits: 2
+say:
+  wire:
+    en: "The cup has shrunk to the wire. All of the current, {sum} mA, goes through it as a current of charges."
+    vi: "Cái cốc đã co lại thành dây. Toàn bộ dòng điện, {sum} mA, đi qua nó dưới dạng dòng điện tích."
+  both:
+    en: "The tube carries the current of charges that flows out in the plate beyond the cup, {Ic} mA. The disc in the gap carries the displacement current, {Id} mA. Their sum is {sum} mA for every cup."
+    vi: "Ống mang dòng điện tích chảy ra trong bản tới phần nằm ngoài cốc, {Ic} mA. Đĩa trong khe mang dòng điện dịch, {Id} mA. Tổng của chúng bằng {sum} mA với mọi cái cốc."
+  gap:
+    en: "The cup holds the whole gap. No charge crosses it, and all of the current, {sum} mA, goes through it as a displacement current."
+    vi: "Cái cốc chứa cả khe. Không có điện tích nào đi qua nó, và toàn bộ dòng điện, {sum} mA, đi qua nó dưới dạng dòng điện dịch."
+# The text, check question 2: for s = R/2 and I = 4.0 mA the two currents are 3.0 and 1.0 mA. For s = 0 the cup is
+# the wire, and for s = R it holds the whole gap.
+checks:
+  - in: {s: 0.5, I: 4}
+    out: {Ic: 3, Id: 1, sum: 4, say: both}
+  - in: {s: 0.55, I: 4}
+    out: {Ic: 2.79, Id: 1.2100000000000002, sum: 4, say: both}
+  - in: {s: 0, I: 4}
+    out: {Ic: 4, Id: 0, sum: 4, say: wire}
+  - in: {s: 1, I: 10}
+    out: {Ic: 0, Id: 10, sum: 10, say: gap}

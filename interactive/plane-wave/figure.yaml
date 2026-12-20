@@ -1,0 +1,44 @@
+# E1, chapter 13, fig:emw-plane-wave. The fields of a plane wave along +z, E = E0 cos(kz - wt) along x and
+# c B = E0 cos(kz - wt) along y, as in eq:emw-plane-wave. The reader sets the time t as a part of the period T. The
+# pattern moves along +z by t/T of a wavelength, and at every point E and c B have the same value, as the text says:
+# the two fields are in phase, and E x B points along +z. At the start value t = 0 it is the still picture,
+# figs/E1/e1-13-plane-wave-3d.py.
+inputs:
+  - key: t
+    label:
+      en: "Time, <var>t</var>/<var>T</var>"
+      vi: "Thời gian, <var>t</var>/<var>T</var>"
+    min: 0
+    max: 1
+    step: 0.01
+    start: 0
+readout:
+  - key: tT
+    label: "<var>t</var>/<var>T</var>"
+    digits: 2
+  - key: E
+    label:
+      en: "<var>E</var><sub>x</sub>/<var>E</var><sub>0</sub> at <var>z</var> = 0"
+      vi: "<var>E</var><sub>x</sub>/<var>E</var><sub>0</sub> tại <var>z</var> = 0"
+    digits: 2
+  - key: B
+    label:
+      en: "<var>c</var><var>B</var><sub>y</sub>/<var>E</var><sub>0</sub> at <var>z</var> = 0"
+      vi: "<var>c</var><var>B</var><sub>y</sub>/<var>E</var><sub>0</sub> tại <var>z</var> = 0"
+    digits: 2
+say:
+  move:
+    en: "The wave has moved {tT} of a wavelength in the direction of travel. At every point the electric field and the magnetic field times the speed of light have the same value, so the two fields stay in phase."
+    vi: "Sóng đã đi được {tT} bước sóng theo hướng truyền. Tại mọi điểm, điện trường và từ trường nhân với tốc độ ánh sáng có cùng giá trị, nên hai trường luôn cùng pha."
+# E = cB at every point and every time, and the two fields are zero and largest at the same places. After one period
+# the pattern is back where it started. A quarter period moves the crest at z = 0 to z = L/4, so the field at z = 0
+# is zero there.
+checks:
+  - in: {t: 0}
+    out: {tT: 0, E: 1, B: 1, say: move}
+  - in: {t: 0.5}
+    out: {tT: 0.5, E: -1, B: -1}
+  - in: {t: 0.125}
+    out: {E: 0.7071067811865476, B: 0.7071067811865476}
+  - in: {t: 1}
+    out: {E: 1, B: 1}

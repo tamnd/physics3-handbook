@@ -1,0 +1,37 @@
+# E1, chapter 12, fig:mxw-four. The four equations of Maxwell as pictures, as in the still picture,
+# figs/E1/e1-12-four.py. The reader picks one of the four laws: its picture gets a frame, its equation in integral
+# form is written under the pictures, and the sentence gives the law in words and the experiment that tests it, from
+# the list at the end of the section. At the start value the frame is on the first law, Gauss's law.
+inputs:
+  - key: law
+    label:
+      en: "Law, from (a) to (d)"
+      vi: "Định luật, từ (a) đến (d)"
+    min: 1
+    max: 4
+    step: 1
+    start: 1
+readout: []
+say:
+  gauss:
+    en: "Gauss's law. The flux of the electric field out of a closed surface is the charge inside, divided by the vacuum permittivity. The test: Williams, Faller and Hill found no field inside a charged shell, so the law holds to better than one part in 10¹⁵."
+    vi: "Định luật Gauss. Thông lượng của điện trường ra khỏi một mặt kín bằng điện tích bên trong chia cho hằng số điện. Kiểm chứng: Williams, Faller và Hill không thấy trường nào bên trong một vỏ mang điện, nên định luật đúng với độ chính xác tốt hơn một phần 10¹⁵."
+  nocharge:
+    en: "No magnetic charge. The flux of the magnetic field out of a closed surface is always zero, so its lines have no ends. The test: every magnet that has been cut has given two magnets, each with two poles. Searches in cosmic rays, in old rocks and at colliders have found no magnetic charge."
+    vi: "Không có từ tích. Thông lượng của từ trường ra khỏi một mặt kín luôn bằng không, nên các đường sức của nó không có đầu mút. Kiểm chứng: mỗi nam châm từng bị cắt đều cho hai nam châm, mỗi nam châm có hai cực. Các cuộc tìm kiếm trong tia vũ trụ, trong đá cổ và ở các máy va chạm hạt chưa thấy từ tích nào."
+  faraday:
+    en: "Faraday's law. A magnetic field that changes makes an electric field that circles it, in the direction of the minus sign. The test: every generator and transformer, and a magnet that falls slowly through a copper pipe."
+    vi: "Định luật Faraday. Một từ trường biến thiên tạo ra một điện trường đi vòng quanh nó, theo chiều của dấu trừ. Kiểm chứng: mỗi máy phát điện và máy biến áp, và một nam châm rơi chậm qua một ống đồng."
+  ampere:
+    en: "The Ampère-Maxwell law. A current, or an electric field that changes, makes a magnetic field that circles it. The test: the field of a coil, the current balance, the field inside a charging capacitor, and the waves that Hertz made in 1888."
+    vi: "Định luật Ampère-Maxwell. Một dòng điện, hoặc một điện trường biến thiên, tạo ra một từ trường đi vòng quanh nó. Kiểm chứng: từ trường của một cuộn dây, cân dòng điện, từ trường bên trong một tụ điện đang nạp, và các sóng mà Hertz tạo ra năm 1888."
+# The four laws in the order of law:mxw-maxwell and of the panels (a) to (d).
+checks:
+  - in: {law: 1}
+    out: {law: 1, say: gauss}
+  - in: {law: 2}
+    out: {law: 2, say: nocharge}
+  - in: {law: 3}
+    out: {law: 3, say: faraday}
+  - in: {law: 4}
+    out: {law: 4, say: ampere}

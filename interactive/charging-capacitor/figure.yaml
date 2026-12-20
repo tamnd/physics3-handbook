@@ -1,0 +1,42 @@
+# E1, chapter 12, fig:mxw-charging. The capacitor of example ex:mxw-one-nanofarad: round plates of radius 10 cm,
+# 0.28 mm apart in air. The reader sets the rate dV/dt at which the voltage rises. The figure gives the displacement
+# current I_d = C dV/dt and the field B = mu0 I_d/(2 pi R) at the edge of the plates, and draws more circles of B
+# for a larger field. At the start value, 1 V each microsecond, it is the still picture, figs/E1/e1-12-charging.py.
+inputs:
+  - key: rate
+    label:
+      en: "Rate of charge, d<var>V</var>/d<var>t</var> (V/μs)"
+      vi: "Tốc độ nạp, d<var>V</var>/d<var>t</var> (V/μs)"
+    min: 0.2
+    max: 4
+    step: 0.1
+    start: 1
+readout:
+  - key: rate
+    label: "d<var>V</var>/d<var>t</var>"
+    unit: "V/μs"
+    digits: 1
+  - key: Id
+    label: "<var>I</var><sub><var>d</var></sub>"
+    unit: "mA"
+    digits: 2
+  - key: B
+    label:
+      en: "<var>B</var> at <var>r</var> = <var>R</var>"
+      vi: "<var>B</var> tại <var>r</var> = <var>R</var>"
+    unit: "nT"
+    digits: 1
+say:
+  charge:
+    en: "The plates have the capacitance {C} nF. The displacement current between them is {Id} mA, the same as the current in the wires, and the magnetic field at the edge of the plates is {B} nT."
+    vi: "Các bản có điện dung {C} nF. Dòng điện dịch giữa chúng là {Id} mA, bằng dòng điện trong các dây, và từ trường ở mép các bản là {B} nT."
+# The example: C = 0.99 nF, I_d = 0.99 mA and B = 2.0e-9 T at the edge, for dV/dt = 1.0e6 V/s. With
+# eps0 = 8.8541878188e-12 F/m and mu0 = 1.25663706127e-6 N/A^2 as in figs/E1/_e1_12.py. Both currents grow in
+# proportion to the rate.
+checks:
+  - in: {rate: 1}
+    out: {C: 0.9934375501802257, Id: 0.9934375501802258, B: 1.986875100098119, say: charge}
+  - in: {rate: 0.2}
+    out: {Id: 0.19868751003604515, B: 0.39737502001962377}
+  - in: {rate: 4}
+    out: {Id: 3.9737502007209033, B: 7.947500400392476}
