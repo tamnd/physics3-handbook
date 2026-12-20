@@ -1,6 +1,7 @@
-"""M2, Chapter 10, fig:dsp-lab-pattern. How to read the wavelength in lab:dsp-ripples: a computed picture of the
-bright lines under the dish at 20 Hz (spacing on the paper lambda H/(H - s) = 1.21 cm / 0.978 = 1.237 cm), seen from
-above, with a ruler on the paper. Ten spaces along a line from the tip span 12.4 cm on the paper. Not a photograph."""
+"""M2, Chapter 10, fig:dsp-lab-pattern. Simulated readings, not a measurement. How to read the wavelength in
+lab:dsp-ripples: a computed picture of the bright lines under the dish at 20 Hz (spacing on the paper lambda H/(H -
+s) = 1.21 cm / 0.978 = 1.237 cm), seen from above, with a ruler on the paper. Ten spaces along a line from the tip
+span 12.4 cm on the paper. Not a photograph."""
 
 import math
 
@@ -8,10 +9,10 @@ from phb.figlib import FULL, figure, style, tint
 
 from _m2_10d import LAMP, RECORD, SURF
 
-ALT = ("A view from above of the bright lines that the ripples make on the paper under the dish, computed, not a "
-       "photograph. Circles of bright lines spread from the tip of the straw at the left. A ruler with centimetre "
-       "marks lies along the bottom. A bracket marks ten spaces between bright lines along a line from the tip, "
-       "which span 12.4 centimetres on the paper.")
+ALT = ("Simulated readings, not a measurement: a view from above of the bright lines that the ripples make on the "
+       "paper under the dish, computed, not a photograph. Circles of bright lines spread from the tip of the straw "
+       "at the left. A ruler with centimetre marks lies along the bottom. A bracket marks ten spaces between bright "
+       "lines along a line from the tip, which span 12.4 centimetres on the paper.")
 
 LAM = dict(RECORD)[20] * 100                 # cm, the ripples of 20 Hz
 SP = LAM * LAMP / (LAMP - SURF)              # cm, the spacing on the paper

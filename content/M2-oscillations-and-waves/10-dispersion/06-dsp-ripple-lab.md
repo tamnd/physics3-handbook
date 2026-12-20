@@ -2,7 +2,7 @@
 title: Lab
 ---
 
-This chapter has two labs. In the first you make ripples in a glass dish with a small loudspeaker and measure their speed against their wavelength. The ripples are short enough that surface tension and gravity both matter, so you see the smallest speed of @sec:dsp-min-speed in your own kitchen. In the second you read the swell of a far storm in the buoy record of @sec:dsp-swell-buoy and test how much the distance depends on the way you read the ridge.
+This chapter has two labs. In the first you make ripples in a glass dish with a small loudspeaker and measure their speed against their wavelength. The ripples are short enough that surface tension and gravity both matter, so you see the smallest speed of @sec:dsp-min-speed in your own kitchen. The table and the graphs of the first lab show simulated readings, not a measurement. In the second you read the swell of a far storm in the buoy record of @sec:dsp-swell-buoy and test how much the distance depends on the way you read the ridge.
 
 ::: lab lab:dsp-ripples (The speed of ripples) {kind=home kit=kitchen}
 *Goal.* Measure the wavelength $\lambda$ of ripples on water at several frequencies $f$ from $\qty{8}{Hz}$ to $\qty{60}{Hz}$. Plot the phase velocity $v_\mathrm{p} = f\lambda$ against $\lambda$ and compare it with the relation of @eq:dsp-water. Find the surface tension of your water and the smallest speed of the ripples.
@@ -29,7 +29,7 @@ The set-up of the lab, from the side. The dish, the water and the straw are to s
 5. Repeat for the frequencies $8$, $10$, $12$, $15$, $25$, $30$, $40$, $50$ and $\qty{60}{Hz}$.
 
 ::: figure fig:dsp-lab-pattern {fig=m2-10-lab-pattern width=1.0}
-How to read the wavelength: the bright lines at $\qty{20}{Hz}$ on the paper, seen from above, with the ruler beside them. Count the spaces, not the lines, and measure from the middle of one bright line to the middle of another. This picture is computed, not a photo.
+How to read the wavelength: the simulated pattern of bright lines at $\qty{20}{Hz}$ on the paper, seen from above, with the ruler beside them. Count the spaces, not the lines, and measure from the middle of one bright line to the middle of another. This picture is computed from the simulated readings, not a photo.
 :::
 
 *Analysis.* The water is shallow, but not for the ripples. In $\qty{1.5}{cm}$ of water, $\tanh(kh) > 0.995$ for every wavelength of the lab, so the deep-water form of @eq:dsp-water holds to better than 0.3 percent in $\omega$: $\omega^2 = gk + \gamma_\mathrm{s}k^3/\rho$. Divide by $k$:
@@ -41,7 +41,7 @@ So $\omega^2/k$ against $k^2$ is a straight line. Its intercept is $g$ and its s
 3. Fit a straight line to $\omega^2/k$ against $k^2$ by least squares, with the fit of a spreadsheet. Find $g$ and $\gamma_\mathrm{s} = \rho \times \text{slope}$, with their uncertainties.
 4. From your $g$ and $\gamma_\mathrm{s}$, find the wavelength of the smallest speed, $\lambda_\mathrm{c} = 2\pi\sqrt{\gamma_\mathrm{s}/(\rho g)}$, and that speed, by @eq:dsp-min-speed.
 
-*A sample record.* The table gives ten tones. The record is computed from @eq:dsp-water for clean water at 20 °C, 1.5 cm deep, with a random error of 2 percent added to each wavelength. It is not a measurement. The wavelengths are after the correction of step 4 of the method, and each other column is computed from the wavelength in the table.
+*Simulated readings.* The table gives simulated readings for ten tones, not a measurement. They were computed from @eq:dsp-water for clean water at 20 °C, 1.5 cm deep, with a random error of 2 percent added to each wavelength. Make your own run and use your own numbers. The wavelengths are after the correction of step 4 of the method, and each other column is computed from the wavelength in the table.
 
 | $f$ (Hz) | $\lambda$ (cm) | $v_\mathrm{p}$ (m/s) | $k$ (rad/m) | $k^2$ ($10^4\ \mathrm{rad^2/m^2}$) | $\omega^2/k$ ($\mathrm{m/s^2}$) |
 | --- | --- | --- | --- | --- | --- |
@@ -59,10 +59,10 @@ So $\omega^2/k$ against $k^2$ is a straight line. Its intercept is $g$ and its s
 @fig:dsp-lab-results (a) plots $v_\mathrm{p}$ against $\lambda$. The speed falls from $\qty{0.247}{m/s}$ at $\qty{3.09}{cm}$ to about $\qty{0.23}{m/s}$ near $\qty{1.5}{cm}$ to $\qty{1.9}{cm}$, and then rises again to $\qty{0.312}{m/s}$ at $\qty{0.52}{cm}$. Ripples that are shorter or longer than about $\qty{1.7}{cm}$ are faster than the ripples near $\qty{1.7}{cm}$: that is the minimum.
 
 ::: figure fig:dsp-lab-results {fig=m2-10-lab-results width=1.0}
-(a) The phase velocity of the ripples against the wavelength, for the ten tones of the sample record, with error bars of 2 percent. The curve is the prediction for clean water at 20 °C. Look for the lowest point of the curve, between the points at $\qty{12}{Hz}$ and $\qty{15}{Hz}$. (b) The same record as $\omega^2/k$ against $k^2$, with the straight line of the fit. The intercept of the line is $g$, and its slope is $\gamma_\mathrm{s}/\rho$.
+(a) The phase velocity of the ripples against the wavelength, for the simulated readings of the ten tones, not a measurement, with error bars of 2 percent. The curve is the prediction for clean water at 20 °C. Look for the lowest point of the curve, between the points at $\qty{12}{Hz}$ and $\qty{15}{Hz}$. (b) The same record as $\omega^2/k$ against $k^2$, with the straight line of the fit. The intercept of the line is $g$, and its slope is $\gamma_\mathrm{s}/\rho$.
 :::
 
-@fig:dsp-lab-results (b) shows the straight line. The fit gives the intercept $g = \qty{9.2(9)}{m/s^2}$ and the slope $\gamma_\mathrm{s}/\rho = \qty{7.23(12)e-5}{m^3/s^2}$, so $\gamma_\mathrm{s} = \qty{0.0722(12)}{N/m}$. Both agree with the values in the model, $\const{g}$ and $\qty{0.0728}{N/m}$, within their uncertainties. With these values the smallest speed is $\qty{0.227}{m/s}$ at $\lambda_\mathrm{c} = \qty{1.76}{cm}$, close to the $\qty{0.231}{m/s}$ at $\qty{1.71}{cm}$ of @ex:dsp-ripple-minimum.
+@fig:dsp-lab-results (b) shows the straight line. The fit of the simulated readings gives the intercept $g = \qty{9.21(86)}{m/s^2}$ and the slope $\gamma_\mathrm{s}/\rho = \qty{7.23(12)e-5}{m^3/s^2}$, so $\gamma_\mathrm{s} = \qty{0.0722(12)}{N/m}$. Both agree with the values in the model, $\const{g}$ and $\qty{0.0728}{N/m}$, within their uncertainties. With these values the smallest speed is $\qty{0.227}{m/s}$ at $\lambda_\mathrm{c} = \qty{1.76}{cm}$, close to the $\qty{0.231}{m/s}$ at $\qty{1.71}{cm}$ of @ex:dsp-ripple-minimum.
 
 The slope is sure to under 2 percent, but the intercept only to 9 percent. Most ripples of the lab are short, and for them the term $\gamma_\mathrm{s}k^2/\rho$ is much larger than $g$: at $\qty{60}{Hz}$ it is 11 times larger. So the ripples measure the surface tension well and gravity poorly. Only the tones below about $\qty{12}{Hz}$ give much information on $g$. A fit that gives each point a weight in proportion to the inverse square of its uncertainty would use these points better.
 

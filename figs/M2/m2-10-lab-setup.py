@@ -20,7 +20,7 @@ BASE, WALL, TOP = 0.7, 0.5, 5.0
 X0, X1 = 0.0, 30.0
 S = 100 * SURF                    # cm, the water surface above the paper
 TIP = 2.0                         # cm, the tip of the straw from the inner wall
-LAM = 1.21                        # cm, the ripples of 20 Hz in the sample record
+LAM = 1.21                        # cm, the ripples of 20 Hz in the simulated readings
 LAMP_Y = 14.0                     # cm in the drawing; the real lamp is at 100 cm
 
 

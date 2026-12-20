@@ -95,7 +95,7 @@ The wake of the boat of @exr:dsp-wake-photo, seen from above (computed, not a ph
 ## The lab
 
 ::: exercise exr:dsp-tray-depth {level=1 kind=computation}
-The ripple lab of @sec:dsp-ripple-lab uses water $\qty{1.5}{cm}$ deep and takes the water to be deep for the ripples. (a) Find $\tanh(kh)$ for the longest ripple of the sample record, $\lambda = \qty{3.09}{cm}$. (b) Find the wavelength at which $\tanh(kh) = 0.95$. (c) Find the frequency of that wave from @eq:dsp-water, with $\tanh(kh) = 0.95$. Below about which frequency must the lab use the full relation?
+The ripple lab of @sec:dsp-ripple-lab uses water $\qty{1.5}{cm}$ deep and takes the water to be deep for the ripples. (a) Find $\tanh(kh)$ for the longest ripple of the simulated readings, $\lambda = \qty{3.09}{cm}$. (b) Find the wavelength at which $\tanh(kh) = 0.95$. (c) Find the frequency of that wave from @eq:dsp-water, with $\tanh(kh) = 0.95$. Below about which frequency must the lab use the full relation?
 :::
 
 ::: exercise exr:dsp-ripple-strobe {level=2 kind=computation}
@@ -103,5 +103,5 @@ A phone films the ripples of the lab at 30 frames per second. (a) The tone is $\
 :::
 
 ::: exercise exr:dsp-ripple-soap {level=2 kind=data}
-The fit of the sample record of @lab:dsp-ripples gave $\gamma_\mathrm{s} = \qty{0.0722}{N/m}$ for clean water. Then one drop of washing-up liquid goes into the dish, and the ripples at $\qty{30}{Hz}$ have $\lambda = \qty{0.66}{cm}$ in place of $\qty{0.85}{cm}$. (a) Use @eq:dsp-lab-line with $g = \const{g}$ to find the new surface tension. (b) Find the wavelength and the speed of the slowest ripples now, and compare them with the result of the lab for clean water. (c) Each wavelength has an error of 2 percent. Show that the tone of $\qty{30}{Hz}$ gives $\gamma_\mathrm{s}$ about twice as precisely as a tone of $\qty{8}{Hz}$ would.
+The fit of the simulated readings of @lab:dsp-ripples gave $\gamma_\mathrm{s} = \qty{0.0722}{N/m}$ for clean water. Then one drop of washing-up liquid goes into the dish, and the ripples at $\qty{30}{Hz}$ have $\lambda = \qty{0.66}{cm}$ in place of $\qty{0.85}{cm}$. (a) Use @eq:dsp-lab-line with $g = \const{g}$ to find the new surface tension. (b) Find the wavelength and the speed of the slowest ripples now, and compare them with the result of the lab for clean water. (c) Each wavelength has an error of 2 percent. Show that the tone of $\qty{30}{Hz}$ gives $\gamma_\mathrm{s}$ about twice as precisely as a tone of $\qty{8}{Hz}$ would.
 :::

@@ -1,11 +1,11 @@
 """M2, Chapter 10, helpers for the ripple lab (lab:dsp-ripples) and the misconceptions.
 
-The sample record of the lab is computed, not measured. Ripples on clean water at 20 C (gamma_s = 0.0728 N/m,
-rho = 998 kg/m^3), 1.5 cm deep, obey omega^2 = (g k + gamma_s k^3/rho) tanh(k h), the relation that the text
-states and M5 derives. For each tone the record takes the wavelength of this relation and adds a random error of
-2 percent (one standard deviation, seed 10), then rounds it to 0.01 cm, as a reader who counts ten crests on a photo
-with a ruler might. The analysis fits a straight line to omega^2/k against k^2: the intercept is g and the slope is
-gamma_s/rho, since tanh(k h) > 0.995 for every tone of the record.
+The readings of the lab are simulated readings, not a measurement; issue #403 asks for a real run. Ripples on clean
+water at 20 C (gamma_s = 0.0728 N/m, rho = 998 kg/m^3), 1.5 cm deep, obey omega^2 = (g k + gamma_s k^3/rho) tanh(k
+h), the relation that the text states and M5 derives. For each tone the record takes the wavelength of this relation
+and adds a random error of 2 percent (one standard deviation, seed 10), then rounds it to 0.01 cm, as a reader who
+counts ten crests on a photo with a ruler might. The analysis fits a straight line to omega^2/k against k^2: the
+intercept is g and the slope is gamma_s/rho, since tanh(k h) > 0.995 for every tone of the record.
 """
 
 import math

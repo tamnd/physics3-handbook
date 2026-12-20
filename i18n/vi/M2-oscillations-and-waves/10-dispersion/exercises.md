@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/M2-oscillations-and-waves/10-dispersion/exercises.md
-source_hash: "5a2731c8"
+source_hash: "8c73d14d"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
@@ -99,7 +99,7 @@ Vệt sóng sau chiếc thuyền của @exr:dsp-wake-photo, nhìn từ trên xu�
 ## Thực hành
 
 ::: exercise exr:dsp-tray-depth {level=1 kind=computation}
-Bài thực hành gợn sóng của @sec:dsp-ripple-lab dùng nước sâu $\qty{1.5}{cm}$ và coi nước là sâu đối với gợn sóng. (a) Tìm $\tanh(kh)$ cho gợn sóng dài nhất của bộ số liệu mẫu, $\lambda = \qty{3.09}{cm}$. (b) Tìm bước sóng mà tại đó $\tanh(kh) = 0{,}95$. (c) Tìm tần số của sóng đó từ @eq:dsp-water, với $\tanh(kh) = 0{,}95$. Dưới khoảng tần số nào thì bài thực hành phải dùng hệ thức đầy đủ?
+Bài thực hành gợn sóng của @sec:dsp-ripple-lab dùng nước sâu $\qty{1.5}{cm}$ và coi nước là sâu đối với gợn sóng. (a) Tìm $\tanh(kh)$ cho gợn sóng dài nhất của số đọc mô phỏng, $\lambda = \qty{3.09}{cm}$. (b) Tìm bước sóng mà tại đó $\tanh(kh) = 0{,}95$. (c) Tìm tần số của sóng đó từ @eq:dsp-water, với $\tanh(kh) = 0{,}95$. Dưới khoảng tần số nào thì bài thực hành phải dùng hệ thức đầy đủ?
 :::
 
 ::: exercise exr:dsp-ripple-strobe {level=2 kind=computation}
@@ -107,5 +107,5 @@ Một điện thoại quay phim gợn sóng của bài thực hành với 30 khu
 :::
 
 ::: exercise exr:dsp-ripple-soap {level=2 kind=data}
-Phép khớp bộ số liệu mẫu của @lab:dsp-ripples cho $\gamma_\mathrm{s} = \qty{0.0722}{N/m}$ với nước sạch. Sau đó một giọt nước rửa bát rơi vào khay, và gợn sóng ở $\qty{30}{Hz}$ có $\lambda = \qty{0.66}{cm}$ thay vì $\qty{0.85}{cm}$. (a) Dùng @eq:dsp-lab-line với $g = \const{g}$ để tìm sức căng mặt ngoài mới. (b) Tìm bước sóng và tốc độ của các gợn sóng chậm nhất lúc này, và so sánh chúng với kết quả của bài thực hành cho nước sạch. (c) Mỗi bước sóng có sai số 2 phần trăm. Chứng tỏ rằng âm $\qty{30}{Hz}$ cho $\gamma_\mathrm{s}$ chính xác hơn khoảng hai lần so với một âm $\qty{8}{Hz}$.
+Phép khớp số đọc mô phỏng của @lab:dsp-ripples cho $\gamma_\mathrm{s} = \qty{0.0722}{N/m}$ với nước sạch. Sau đó một giọt nước rửa bát rơi vào khay, và gợn sóng ở $\qty{30}{Hz}$ có $\lambda = \qty{0.66}{cm}$ thay vì $\qty{0.85}{cm}$. (a) Dùng @eq:dsp-lab-line với $g = \const{g}$ để tìm sức căng mặt ngoài mới. (b) Tìm bước sóng và tốc độ của các gợn sóng chậm nhất lúc này, và so sánh chúng với kết quả của bài thực hành cho nước sạch. (c) Mỗi bước sóng có sai số 2 phần trăm. Chứng tỏ rằng âm $\qty{30}{Hz}$ cho $\gamma_\mathrm{s}$ chính xác hơn khoảng hai lần so với một âm $\qty{8}{Hz}$.
 :::

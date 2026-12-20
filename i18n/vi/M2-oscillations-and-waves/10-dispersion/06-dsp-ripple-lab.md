@@ -1,12 +1,12 @@
 ---
 title: Thực hành
 source: content/M2-oscillations-and-waves/10-dispersion/06-dsp-ripple-lab.md
-source_hash: "3cd1f3a9"
+source_hash: "aca460d6"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
 
-Chương này có hai bài thực hành. Trong bài thứ nhất, bạn tạo gợn sóng trong một khay thuỷ tinh bằng một cái loa nhỏ và đo tốc độ của chúng theo bước sóng. Các gợn sóng đủ ngắn để cả sức căng mặt ngoài lẫn trọng lực đều có vai trò, nên bạn thấy tốc độ nhỏ nhất của @sec:dsp-min-speed ngay trong bếp nhà mình. Trong bài thứ hai, bạn đọc sóng lừng của một cơn bão ở xa trong số liệu phao của @sec:dsp-swell-buoy và kiểm tra xem khoảng cách phụ thuộc bao nhiêu vào cách bạn đọc đường gờ.
+Chương này có hai bài thực hành. Trong bài thứ nhất, bạn tạo gợn sóng trong một khay thuỷ tinh bằng một cái loa nhỏ và đo tốc độ của chúng theo bước sóng. Các gợn sóng đủ ngắn để cả sức căng mặt ngoài lẫn trọng lực đều có vai trò, nên bạn thấy tốc độ nhỏ nhất của @sec:dsp-min-speed ngay trong bếp nhà mình. Bảng và các đồ thị của bài thực hành thứ nhất cho thấy số đọc mô phỏng, không phải một phép đo. Trong bài thứ hai, bạn đọc sóng lừng của một cơn bão ở xa trong số liệu phao của @sec:dsp-swell-buoy và kiểm tra xem khoảng cách phụ thuộc bao nhiêu vào cách bạn đọc đường gờ.
 
 ::: lab lab:dsp-ripples (Tốc độ của gợn sóng) {kind=home kit=kitchen}
 *Mục tiêu.* Đo bước sóng $\lambda$ của gợn sóng trên mặt nước ở nhiều tần số $f$ từ $\qty{8}{Hz}$ đến $\qty{60}{Hz}$. Vẽ vận tốc pha $v_\mathrm{p} = f\lambda$ theo $\lambda$ và so sánh với hệ thức của @eq:dsp-water. Tìm sức căng mặt ngoài của nước bạn dùng và tốc độ nhỏ nhất của gợn sóng.
@@ -33,7 +33,7 @@ Cách bố trí của bài thực hành, nhìn ngang. Khay, nước và ống h�
 5. Làm lại với các tần số $8$, $10$, $12$, $15$, $25$, $30$, $40$, $50$ và $\qty{60}{Hz}$.
 
 ::: figure fig:dsp-lab-pattern {fig=m2-10-lab-pattern width=1.0}
-Cách đọc bước sóng: các vạch sáng ở $\qty{20}{Hz}$ trên giấy, nhìn từ trên xuống, có thước bên cạnh. Hãy đếm các khoảng, không đếm các vạch, và đo từ giữa một vạch sáng đến giữa một vạch sáng khác. Hình này là hình tính toán, không phải ảnh chụp.
+Cách đọc bước sóng: hình mô phỏng các vạch sáng ở $\qty{20}{Hz}$ trên giấy, nhìn từ trên xuống, có thước bên cạnh. Hãy đếm các khoảng, không đếm các vạch, và đo từ giữa một vạch sáng đến giữa một vạch sáng khác. Hình này được tính từ số đọc mô phỏng, không phải ảnh chụp.
 :::
 
 *Xử lí số liệu.* Nước nông, nhưng không nông đối với gợn sóng. Trong $\qty{1.5}{cm}$ nước, $\tanh(kh) > 0{,}995$ với mọi bước sóng của bài thực hành, nên dạng nước sâu của @eq:dsp-water đúng đến tốt hơn 0,3 phần trăm về $\omega$: $\omega^2 = gk + \gamma_\mathrm{s}k^3/\rho$. Chia cho $k$:
@@ -45,7 +45,7 @@ Vậy đồ thị $\omega^2/k$ theo $k^2$ là một đường thẳng. Tung đ�
 3. Khớp một đường thẳng với $\omega^2/k$ theo $k^2$ bằng phương pháp bình phương tối thiểu, dùng hàm khớp của một bảng tính. Tìm $g$ và $\gamma_\mathrm{s} = \rho \times \text{hệ số góc}$, cùng với độ bất định của chúng.
 4. Từ $g$ và $\gamma_\mathrm{s}$ của bạn, tìm bước sóng có tốc độ nhỏ nhất, $\lambda_\mathrm{c} = 2\pi\sqrt{\gamma_\mathrm{s}/(\rho g)}$, và tốc độ đó, theo @eq:dsp-min-speed.
 
-*Một bộ số liệu mẫu.* Bảng cho mười âm. Số liệu được tính từ @eq:dsp-water cho nước sạch ở 20 °C, sâu 1,5 cm, với một sai số ngẫu nhiên 2 phần trăm cộng vào mỗi bước sóng. Đây không phải là số đo. Các bước sóng đã được hiệu chỉnh theo bước 4 của cách làm, và mỗi cột khác được tính từ bước sóng trong bảng.
+*Số đọc mô phỏng.* Bảng cho số đọc mô phỏng của mười âm, không phải một phép đo. Chúng được tính từ @eq:dsp-water cho nước sạch ở 20 °C, sâu 1,5 cm, với một sai số ngẫu nhiên 2 phần trăm cộng vào mỗi bước sóng. Hãy tự làm một lần đo và dùng số liệu của chính bạn. Các bước sóng đã được hiệu chỉnh theo bước 4 của cách làm, và mỗi cột khác được tính từ bước sóng trong bảng.
 
 | $f$ (Hz) | $\lambda$ (cm) | $v_\mathrm{p}$ (m/s) | $k$ (rad/m) | $k^2$ ($10^4\ \mathrm{rad^2/m^2}$) | $\omega^2/k$ ($\mathrm{m/s^2}$) |
 | --- | --- | --- | --- | --- | --- |
@@ -63,10 +63,10 @@ Vậy đồ thị $\omega^2/k$ theo $k^2$ là một đường thẳng. Tung đ�
 @fig:dsp-lab-results (a) vẽ $v_\mathrm{p}$ theo $\lambda$. Tốc độ giảm từ $\qty{0.247}{m/s}$ ở $\qty{3.09}{cm}$ xuống khoảng $\qty{0.23}{m/s}$ ở gần $\qty{1.5}{cm}$ đến $\qty{1.9}{cm}$, rồi tăng lại đến $\qty{0.312}{m/s}$ ở $\qty{0.52}{cm}$. Các gợn sóng ngắn hơn hoặc dài hơn khoảng $\qty{1.7}{cm}$ đều nhanh hơn các gợn sóng ở gần $\qty{1.7}{cm}$: đó là cực tiểu.
 
 ::: figure fig:dsp-lab-results {fig=m2-10-lab-results width=1.0}
-(a) Vận tốc pha của gợn sóng theo bước sóng, cho mười âm của bộ số liệu mẫu, với thanh sai số 2 phần trăm. Đường cong là dự đoán cho nước sạch ở 20 °C. Hãy tìm điểm thấp nhất của đường cong, giữa các điểm ở $\qty{12}{Hz}$ và $\qty{15}{Hz}$. (b) Cùng bộ số liệu đó dưới dạng $\omega^2/k$ theo $k^2$, với đường thẳng khớp. Tung độ gốc của đường thẳng là $g$, và hệ số góc của nó là $\gamma_\mathrm{s}/\rho$.
+(a) Vận tốc pha của gợn sóng theo bước sóng, cho số đọc mô phỏng của mười âm, không phải một phép đo, với thanh sai số 2 phần trăm. Đường cong là dự đoán cho nước sạch ở 20 °C. Hãy tìm điểm thấp nhất của đường cong, giữa các điểm ở $\qty{12}{Hz}$ và $\qty{15}{Hz}$. (b) Cùng bộ số liệu đó dưới dạng $\omega^2/k$ theo $k^2$, với đường thẳng khớp. Tung độ gốc của đường thẳng là $g$, và hệ số góc của nó là $\gamma_\mathrm{s}/\rho$.
 :::
 
-@fig:dsp-lab-results (b) cho thấy đường thẳng. Phép khớp cho tung độ gốc $g = \qty{9.2(9)}{m/s^2}$ và hệ số góc $\gamma_\mathrm{s}/\rho = \qty{7.23(12)e-5}{m^3/s^2}$, nên $\gamma_\mathrm{s} = \qty{0.0722(12)}{N/m}$. Cả hai đều phù hợp với các giá trị trong mô hình, $\const{g}$ và $\qty{0.0728}{N/m}$, trong phạm vi độ bất định của chúng. Với các giá trị này, tốc độ nhỏ nhất là $\qty{0.227}{m/s}$ ở $\lambda_\mathrm{c} = \qty{1.76}{cm}$, gần với $\qty{0.231}{m/s}$ ở $\qty{1.71}{cm}$ của @ex:dsp-ripple-minimum.
+@fig:dsp-lab-results (b) cho thấy đường thẳng. Phép khớp số đọc mô phỏng cho tung độ gốc $g = \qty{9.21(86)}{m/s^2}$ và hệ số góc $\gamma_\mathrm{s}/\rho = \qty{7.23(12)e-5}{m^3/s^2}$, nên $\gamma_\mathrm{s} = \qty{0.0722(12)}{N/m}$. Cả hai đều phù hợp với các giá trị trong mô hình, $\const{g}$ và $\qty{0.0728}{N/m}$, trong phạm vi độ bất định của chúng. Với các giá trị này, tốc độ nhỏ nhất là $\qty{0.227}{m/s}$ ở $\lambda_\mathrm{c} = \qty{1.76}{cm}$, gần với $\qty{0.231}{m/s}$ ở $\qty{1.71}{cm}$ của @ex:dsp-ripple-minimum.
 
 Hệ số góc chắc chắn đến dưới 2 phần trăm, nhưng tung độ gốc chỉ đến 9 phần trăm. Phần lớn gợn sóng của bài thực hành là ngắn, và với chúng số hạng $\gamma_\mathrm{s}k^2/\rho$ lớn hơn $g$ nhiều: ở $\qty{60}{Hz}$ nó lớn gấp 11 lần. Vì vậy gợn sóng đo sức căng mặt ngoài tốt và đo trọng lực kém. Chỉ các âm dưới khoảng $\qty{12}{Hz}$ cho nhiều thông tin về $g$. Một phép khớp gán cho mỗi điểm một trọng số tỉ lệ với nghịch đảo bình phương độ bất định của nó sẽ dùng các điểm này tốt hơn.
 

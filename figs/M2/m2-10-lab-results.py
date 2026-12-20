@@ -1,6 +1,6 @@
-"""M2, Chapter 10, fig:dsp-lab-results. The sample record of lab:dsp-ripples (computed, see _m2_10d).
+"""M2, Chapter 10, fig:dsp-lab-results. Simulated readings of lab:dsp-ripples, not a measurement (see _m2_10d).
 (a) v_p = f lambda against lambda, with 2 percent error bars, and the prediction for clean water at 20 C on deep
-water (gamma_s = 0.0728 N/m). (b) omega^2/k against k^2 with the least squares line: intercept g = 9.2(9) m/s^2,
+water (gamma_s = 0.0728 N/m). (b) omega^2/k against k^2 with the least squares line: intercept g = 9.21(86) m/s^2,
 slope gamma_s/rho = 7.23(12)e-5 m^3/s^2."""
 
 from phb.figlib import FULL, figure, style
@@ -8,11 +8,12 @@ from phb.figlib import physics as ph
 
 from _m2_10d import FIT, RECORD, VPS, X, Y, vp_deep
 
-ALT = ("Two graphs of the computed sample record of the ripple lab. Left: the phase velocity against the wavelength, "
-       "from 0.5 to 3.2 centimetres. Ten points with small error bars follow the predicted curve for clean water: "
-       "the speed falls from about 0.31 metres per second at 0.5 centimetres to a lowest value near 0.23 metres per "
-       "second at about 1.7 centimetres, then rises a little. Right: omega squared over k against k squared. The "
-       "points lie on a straight line that crosses the vertical axis near 9 metres per second squared.")
+ALT = ("Simulated readings, not a measurement: two graphs of the simulated readings of the ripple lab. Left: the "
+       "phase velocity against the wavelength, from 0.5 to 3.2 centimetres. Ten points with small error bars "
+       "follow the predicted curve for clean water: the speed falls from about 0.31 metres per second at 0.5 "
+       "centimetres to a lowest value near 0.23 metres per second at about 1.7 centimetres, then rises a little. "
+       "Right: omega squared over k against k squared. The points lie on a straight line that crosses the vertical "
+       "axis near 9 metres per second squared.")
 
 
 @figure("m2-10-lab-results", size=(FULL, 2.5), panels=2, share=False, alt=ALT)
