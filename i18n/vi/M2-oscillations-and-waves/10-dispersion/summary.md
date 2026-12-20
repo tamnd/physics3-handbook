@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/M2-oscillations-and-waves/10-dispersion/summary.md
-source_hash: "828a1ec8"
+source_hash: "86c3ca33"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ reviewed_by: ""
 - Sóng nước. Hệ thức tán sắc $\omega^2 = (gk + \gamma_\mathrm{s}k^3/\rho)\tanh(kh)$ (@eq:dsp-water) được phát biểu trong chương này mà không chứng minh; tập M5 (Cơ học chất lưu) sẽ suy ra nó. Trên nước sâu, sóng trọng lực có $v_\mathrm{g} = v_\mathrm{p}/2$ (@eq:dsp-gravity-group), còn sóng mao dẫn có $v_\mathrm{g} = \tfrac32 v_\mathrm{p}$ (@eq:dsp-capillary-group). Trên nước nông, $v_\mathrm{p} = v_\mathrm{g} = \sqrt{gh}$ (@eq:dsp-shallow): một sóng thần trên đại dương sâu $\qty{4000}{m}$ đi với tốc độ $\qty{198}{m/s}$. Vận tốc pha trên nước sâu có giá trị nhỏ nhất $\qty{0.231}{m/s}$ ở bước sóng $\qty{1.71}{cm}$ (@eq:dsp-min-speed).
 - Sóng lừng. Trên nước sâu, sóng lừng chu kì $T$ đi với tốc độ $v_\mathrm{g} = gT/(4\pi)$ (@eq:dsp-swell-vg), nên các chu kì dài tới trước. Từ một cơn bão cách $\qty{3000}{km}$, sóng lừng $\qty{20}{s}$ tới sau $\qty{53.4}{h}$ và sóng lừng $\qty{14}{s}$ tới sau $\qty{76.2}{h}$. Tại một phao, tần số tăng theo một đường thẳng, $f = g(t - t_0)/(4\pi D)$ (@eq:dsp-swell-ridge). Phổ của phao 46086 từ ngày 26 đến ngày 30 tháng 11 năm 2024 cho thấy cơn bão ở cách $\qty{10000(700)}{km}$, về phía nam.
 - Vệt sóng Kelvin. Các sóng của một chiếc thuyền theo kịp nó, $v_\mathrm{p} = U\cos\theta$ (@eq:dsp-kelvin-pace), và năng lượng của chúng chuyển động với một nửa tốc độ đó. Vì vậy vệt sóng lấp đầy một hình nêm có nửa góc $\arcsin(1/3) = 19{,}47^\circ$ (@eq:dsp-kelvin-angle), tức góc toàn phần khoảng $39^\circ$. Trên nước sâu, góc này không phụ thuộc vào tốc độ của thuyền; một chiếc thuyền nhanh hơn tạo ra một bản phóng to của cùng một hình.
-- Thực hành. Với gợn sóng trên mặt nước, đồ thị $\omega^2/k$ theo $k^2$ là một đường thẳng có tung độ gốc $g$ và hệ số góc $\gamma_\mathrm{s}/\rho$ (@eq:dsp-lab-line). Bộ số liệu mẫu của @lab:dsp-ripples cho $\gamma_\mathrm{s} = \qty{0.0722(12)}{N/m}$ và tốc độ nhỏ nhất $\qty{0.227}{m/s}$ ở $\qty{1.76}{cm}$. Gợn sóng ngắn đo sức căng mặt ngoài tốt và đo trọng lực kém.
+- Thực hành. Với gợn sóng trên mặt nước, đồ thị $\omega^2/k$ theo $k^2$ là một đường thẳng có tung độ gốc $g$ và hệ số góc $\gamma_\mathrm{s}/\rho$ (@eq:dsp-lab-line). Số đọc mô phỏng của @lab:dsp-ripples cho $\gamma_\mathrm{s} = \qty{0.0722(12)}{N/m}$ và tốc độ nhỏ nhất $\qty{0.227}{m/s}$ ở $\qty{1.76}{cm}$. Gợn sóng ngắn đo sức căng mặt ngoài tốt và đo trọng lực kém.
 
 | Kí hiệu | Ý nghĩa | Đơn vị | Mục |
 | --- | --- | --- | --- |
