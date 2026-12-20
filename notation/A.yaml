@@ -1,0 +1,340 @@
+# The notation of shelf A, Astrophysics and cosmology (docs/content-format.md, section 1, and docs/plan/40-the-chapter.md).
+#
+# Each symbol has the fields of notation/M.yaml and notation/E.yaml: latex, macro, meaning, concept (an id of
+# concepts/A.yaml, or ""), volume (the volume and the chapter folder where the symbol is first used) and local (true when
+# the meaning holds only in that chapter and the chapters the plan names).
+#
+# The source of the A1 entries is the notation table of docs/plan/volumes/A1.md. The quantities of each chapter go into
+# quantities.yaml in the pull request of the chapter. A1 writes the latitude phi, as lambda is the wavelength; M1 writes
+# lambda for the latitude. h and A are local to Chapters 1 to 3 (h is the Planck constant from Chapter 4 on); H is local
+# to Chapters 1 and 2; a(t) is local to Chapter 12, where a is not a semi-major axis; P is local to Chapter 9.
+
+conventions:
+  - Angles on the sky are in degrees, arcminutes and arcseconds, with milliarcseconds for Gaia; derivations use radians. Right ascension is in hours, minutes and seconds, and 1 h is 15 degrees.
+  - Azimuth is measured from north through east, and altitude up from the horizon.
+  - The astronomical unit is exact (IAU 2012), the parsec is 648000/pi au (IAU 2015), and the light-year uses the Julian year.
+  - Solar and planetary values are the nominal values of IAU 2015 Resolution B3; the other constants come from constants.yaml.
+  - A magnitude always carries the index of its band, as m_V or M_G, so that m and M stay masses. Magnitudes are in the Vega system unless the text names the AB system.
+  - A force in A1 always has an index, as F_g, so that F stays a flux.
+  - Each observing lab gives the instructions for both hemispheres.
+
+symbols:
+  # A1 Astronomy
+  - latex: 'h'
+    macro: ""
+    meaning: altitude of a point on the sky
+    concept: altitude-and-azimuth
+    volume: A1/01-the-sky-from-your-window
+    local: true
+  - latex: 'A'
+    macro: ""
+    meaning: azimuth of a point on the sky
+    concept: altitude-and-azimuth
+    volume: A1/01-the-sky-from-your-window
+    local: true
+  - latex: '\phi'
+    macro: ""
+    meaning: latitude of the observer
+    concept: ""
+    volume: A1/01-the-sky-from-your-window
+    local: false
+  - latex: '\alpha'
+    macro: ""
+    meaning: right ascension
+    concept: right-ascension
+    volume: A1/01-the-sky-from-your-window
+    local: false
+  - latex: '\delta'
+    macro: ""
+    meaning: declination
+    concept: declination
+    volume: A1/01-the-sky-from-your-window
+    local: false
+  - latex: 'H'
+    macro: ""
+    meaning: hour angle
+    concept: hour-angle
+    volume: A1/01-the-sky-from-your-window
+    local: true
+  - latex: '\varepsilon'
+    macro: ""
+    meaning: obliquity of the ecliptic
+    concept: obliquity-of-the-ecliptic
+    volume: A1/01-the-sky-from-your-window
+    local: false
+  - latex: 'T_\mathrm{sid}'
+    macro: ""
+    meaning: sidereal period
+    concept: sidereal-period
+    volume: A1/01-the-sky-from-your-window
+    local: false
+  - latex: 'T_\mathrm{syn}'
+    macro: ""
+    meaning: synodic period
+    concept: synodic-period
+    volume: A1/01-the-sky-from-your-window
+    local: false
+  - latex: '\theta'
+    macro: ""
+    meaning: angle on the sky; angular size
+    concept: angular-size
+    volume: A1/02-earth-moon-and-sun
+    local: false
+  - latex: 'R_\oplus'
+    macro: ""
+    meaning: radius of the Earth
+    concept: ""
+    volume: A1/02-earth-moon-and-sun
+    local: false
+  - latex: 'M_\oplus'
+    macro: ""
+    meaning: mass of the Earth
+    concept: ""
+    volume: A1/02-earth-moon-and-sun
+    local: false
+  - latex: 'a'
+    macro: ""
+    meaning: semi-major axis of an orbit
+    concept: ""
+    volume: A1/03-planets-and-keplers-laws
+    local: false
+  - latex: 'e'
+    macro: ""
+    meaning: eccentricity of an orbit
+    concept: ""
+    volume: A1/03-planets-and-keplers-laws
+    local: false
+  - latex: 'L'
+    macro: ""
+    meaning: luminosity
+    concept: luminosity
+    volume: A1/04-light-and-telescopes
+    local: false
+  - latex: 'F'
+    macro: ""
+    meaning: flux
+    concept: radiative-flux
+    volume: A1/04-light-and-telescopes
+    local: false
+  - latex: 'm_X'
+    macro: ""
+    meaning: apparent magnitude in the band X
+    concept: apparent-magnitude
+    volume: A1/04-light-and-telescopes
+    local: false
+  - latex: 'M_X'
+    macro: ""
+    meaning: absolute magnitude in the band X
+    concept: absolute-magnitude
+    volume: A1/06-distances-to-the-stars
+    local: false
+  - latex: 'D'
+    macro: ""
+    meaning: diameter of the aperture of a telescope
+    concept: aperture
+    volume: A1/04-light-and-telescopes
+    local: false
+  - latex: '\lambda'
+    macro: ""
+    meaning: wavelength
+    concept: ""
+    volume: A1/04-light-and-telescopes
+    local: false
+  - latex: '\nu'
+    macro: ""
+    meaning: frequency
+    concept: ""
+    volume: A1/04-light-and-telescopes
+    local: false
+  - latex: 'T'
+    macro: ""
+    meaning: temperature
+    concept: ""
+    volume: A1/05-spectra
+    local: false
+  - latex: 'T_\mathrm{eff}'
+    macro: ""
+    meaning: effective temperature of a star
+    concept: effective-temperature
+    volume: A1/07-the-sun-as-a-star
+    local: false
+  - latex: '\sigma'
+    macro: ""
+    meaning: Stefan-Boltzmann constant
+    concept: ""
+    volume: A1/05-spectra
+    local: false
+  - latex: 'b'
+    macro: ""
+    meaning: Wien's constant
+    concept: ""
+    volume: A1/05-spectra
+    local: false
+  - latex: 'B_\lambda'
+    macro: ""
+    meaning: spectral radiance
+    concept: ""
+    volume: A1/05-spectra
+    local: false
+  - latex: 'z'
+    macro: ""
+    meaning: redshift
+    concept: redshift
+    volume: A1/05-spectra
+    local: false
+  - latex: 'v_r'
+    macro: ""
+    meaning: radial velocity
+    concept: radial-velocity
+    volume: A1/05-spectra
+    local: false
+  - latex: 'v_t'
+    macro: ""
+    meaning: tangential velocity
+    concept: tangential-velocity
+    volume: A1/06-distances-to-the-stars
+    local: false
+  - latex: '\varpi'
+    macro: ""
+    meaning: parallax
+    concept: parallax
+    volume: A1/06-distances-to-the-stars
+    local: false
+  - latex: 'd'
+    macro: ""
+    meaning: distance
+    concept: ""
+    volume: A1/06-distances-to-the-stars
+    local: false
+  - latex: '\mu'
+    macro: ""
+    meaning: proper motion
+    concept: proper-motion
+    volume: A1/06-distances-to-the-stars
+    local: false
+  - latex: 'S_\odot'
+    macro: ""
+    meaning: solar constant
+    concept: solar-constant
+    volume: A1/07-the-sun-as-a-star
+    local: false
+  - latex: 'M_\odot'
+    macro: ""
+    meaning: nominal mass of the Sun
+    concept: ""
+    volume: A1/07-the-sun-as-a-star
+    local: false
+  - latex: 'R_\odot'
+    macro: ""
+    meaning: nominal radius of the Sun
+    concept: ""
+    volume: A1/07-the-sun-as-a-star
+    local: false
+  - latex: 'L_\odot'
+    macro: ""
+    meaning: nominal luminosity of the Sun
+    concept: luminosity
+    volume: A1/07-the-sun-as-a-star
+    local: false
+  - latex: '\tau'
+    macro: ""
+    meaning: time scale
+    concept: ""
+    volume: A1/07-the-sun-as-a-star
+    local: false
+  - latex: 'B-V'
+    macro: ""
+    meaning: colour index
+    concept: colour-index
+    volume: A1/08-hr-diagram
+    local: false
+  - latex: 'R_\mathrm{S}'
+    macro: ""
+    meaning: Schwarzschild radius
+    concept: schwarzschild-radius
+    volume: A1/09-how-stars-die
+    local: false
+  - latex: 'P'
+    macro: ""
+    meaning: period of a pulsar
+    concept: pulsar
+    volume: A1/09-how-stars-die
+    local: true
+  - latex: '\dot P'
+    macro: ""
+    meaning: rate of change of the period of a pulsar
+    concept: pulsar
+    volume: A1/09-how-stars-die
+    local: true
+  - latex: 'v_\mathrm{c}'
+    macro: ""
+    meaning: circular speed in a galaxy
+    concept: rotation-curve
+    volume: A1/10-milky-way
+    local: false
+  - latex: 'R_0'
+    macro: ""
+    meaning: distance of the Sun from the centre of the galaxy
+    concept: ""
+    volume: A1/10-milky-way
+    local: false
+  - latex: 'H_0'
+    macro: ""
+    meaning: Hubble constant
+    concept: hubble-constant
+    volume: A1/11-galaxies-and-hubble-law
+    local: false
+  - latex: 'a(t)'
+    macro: ""
+    meaning: scale factor
+    concept: scale-factor
+    volume: A1/12-big-bang
+    local: true
+  - latex: 'T_\mathrm{CMB}'
+    macro: ""
+    meaning: temperature of the cosmic microwave background
+    concept: cosmic-microwave-background
+    volume: A1/12-big-bang
+    local: false
+  - latex: 'Y_\mathrm{p}'
+    macro: ""
+    meaning: mass fraction of helium made in the first minutes
+    concept: big-bang-nucleosynthesis
+    volume: A1/12-big-bang
+    local: false
+  - latex: 'K'
+    macro: ""
+    meaning: semi-amplitude of a radial-velocity curve
+    concept: radial-velocity-method
+    volume: A1/13-exoplanets
+    local: false
+  - latex: 'R_\mathrm{p}'
+    macro: ""
+    meaning: radius of a planet
+    concept: ""
+    volume: A1/13-exoplanets
+    local: false
+  - latex: 'R_\star'
+    macro: ""
+    meaning: radius of a star
+    concept: ""
+    volume: A1/13-exoplanets
+    local: false
+  - latex: 'M_\mathrm{p}'
+    macro: ""
+    meaning: mass of a planet
+    concept: ""
+    volume: A1/13-exoplanets
+    local: false
+  - latex: 'M_\star'
+    macro: ""
+    meaning: mass of a star
+    concept: ""
+    volume: A1/13-exoplanets
+    local: false
+  - latex: 'T_\mathrm{eq}'
+    macro: ""
+    meaning: equilibrium temperature of a planet
+    concept: equilibrium-temperature
+    volume: A1/13-exoplanets
+    local: false
