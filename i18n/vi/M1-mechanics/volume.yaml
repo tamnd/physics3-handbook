@@ -1,5 +1,5 @@
 source: content/M1-mechanics/volume.yaml
-source_hash: "72f3b38c"
+source_hash: "2a52395e"
 translator: agent
 reviewed_by: ""
 code: M1
@@ -9,7 +9,7 @@ description: >-
 slug: mechanics
 level: undergraduate
 year: 1
-budget: 710
+budget: 734
 prerequisites: [S15]
 math3: [N1]
 units: SI
