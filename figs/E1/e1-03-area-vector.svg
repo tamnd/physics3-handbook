@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.81pt" height="148.38pt" viewBox="0 0 376.81 148.38">
 <!-- figure e1-03-area-vector from figs/E1/e1-03-area-vector.py, function area; fig:gau-area-vector -->
-<metadata id="m3-figure">{"name": "e1-03-area-vector", "source": "figs/E1/e1-03-area-vector.py", "function": "area", "labels": ["fig:gau-area-vector"], "sha256": "d9f75ce1189fdf6318913b8db82efae8f867031ed2720bdcf8008b4af6861896", "alt": "(a) A square patch in space with an arrow n-hat at right angles to it, and parallel arrows of a uniform field E that cross the patch at the angle theta to n-hat. (b) A graph of the flux over E A against theta from 0 to 180 degrees: a cosine curve, 1 at 0 degrees, 0.5 at 60, 0 at 90, minus 0.5 at 120 and minus 1 at 180."}</metadata>
+<metadata id="m3-figure">{"name": "e1-03-area-vector", "source": "figs/E1/e1-03-area-vector.py", "function": "area", "labels": ["fig:gau-area-vector"], "sha256": "96bad15094e66470aa6ca58aff484b698a9606f00e6388a0fe032df4e57861f8", "alt": "(a) A square patch in space with an arrow n-hat at right angles to it, and parallel arrows of a uniform field E that cross the patch at the angle theta to n-hat. (b) A graph of the flux over E A against theta from 0 to 180 degrees: a cosine curve, 1 at 0 degrees, 0.5 at 60, 0 at 90, minus 0.5 at 120 and minus 1 at 180."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -344,23 +344,23 @@
 <use xlink:href="#glyph-0-18" x="237.633" y="9.996"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-2-3" x="206.111" y="59.828"/>
-<use xlink:href="#glyph-2-10" x="210.932" y="59.828"/>
-<use xlink:href="#glyph-2-19" x="215.674" y="59.828"/>
+<use xlink:href="#glyph-2-3" x="223.246" y="63.978"/>
+<use xlink:href="#glyph-2-10" x="228.067" y="63.978"/>
+<use xlink:href="#glyph-2-19" x="232.809" y="63.978"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-2-12" x="222.281" y="59.828"/>
-<use xlink:href="#glyph-2-10" x="226.782" y="59.828"/>
-<use xlink:href="#glyph-2-4" x="231.523" y="59.828"/>
+<use xlink:href="#glyph-2-12" x="239.416" y="63.978"/>
+<use xlink:href="#glyph-2-10" x="243.916" y="63.978"/>
+<use xlink:href="#glyph-2-4" x="248.658" y="63.978"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-2-3" x="322.726" y="80.492"/>
-<use xlink:href="#glyph-2-10" x="327.548" y="80.492"/>
-<use xlink:href="#glyph-2-19" x="332.289" y="80.492"/>
+<use xlink:href="#glyph-2-3" x="305.592" y="76.37"/>
+<use xlink:href="#glyph-2-10" x="310.413" y="76.37"/>
+<use xlink:href="#glyph-2-19" x="315.155" y="76.37"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-2-8" x="338.897" y="80.492"/>
-<use xlink:href="#glyph-2-9" x="341.317" y="80.492"/>
+<use xlink:href="#glyph-2-8" x="321.762" y="76.37"/>
+<use xlink:href="#glyph-2-9" x="324.182" y="76.37"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="245.661" y="140.384"/>

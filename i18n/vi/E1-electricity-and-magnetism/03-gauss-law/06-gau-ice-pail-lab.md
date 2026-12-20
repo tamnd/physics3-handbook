@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: thùng đá của Faraday"
 source: content/E1-electricity-and-magnetism/03-gauss-law/06-gau-ice-pail-lab.md
-source_hash: "36103c00"
+source_hash: "88a4fb6b"
 translator: agent:e1ch03
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Trong @sec:gau-conductors, định luật Gauss cho ta biết rằng một đi�
 1. Dán băng dính phủ miệng hộp đã bị cắt. Úp ngược cốc trên bàn và đặt hộp lên cốc. Chạm tay vào hộp để làm mất mọi điện tích, rồi không chạm vào nó nữa trong suốt một lần đo.
 2. Dán một đầu ngắn của dải giấy nhôm vào mặt ngoài hộp, tại nửa chiều cao của hộp, sao cho dải giấy treo xuống dọc theo thành hộp. Dán thước đo góc lên một tấm bìa phía sau dải giấy, với tâm thước ở đầu trên của dải giấy, và đặt điện thoại ở phía trước, sao cho ảnh chụp thấy được dải giấy và thước đo góc.
 3. Đánh dấu ống hút cứ mỗi xentimét tính từ một đầu, với các vạch từ 0 đến 10. Cọ đoạn \qty{4}{cm} cuối ở đầu có vạch bằng len, mười lần.
-4. Cầm ống hút ở đầu xa, thẳng đứng, trên trục của hộp. Bắt đầu với đầu ống ở trên miệng \qty{8}{cm}. Chụp một ảnh, rồi hạ ống hút xuống \qty{2}{cm} và chụp ảnh khác. Tiếp tục cho đến khi đầu ống ở dưới miệng \qty{10}{cm}, gần đáy. Đọc độ sâu $d$ từ vạch ở ngang miệng hộp. Giữ tay bạn ở trên miệng ít nhất \qty{10}{cm}.
+4. Cầm ống hút ở đầu xa, thẳng đứng, trên trục của hộp. Bắt đầu với đầu ống ở trên miệng \qty{8}{cm}. Chụp một ảnh, rồi hạ ống hút xuống \qty{2}{cm} và chụp ảnh khác. Tiếp tục cho đến khi đầu ống ở dưới miệng \qty{10}{cm}, gần đáy. Khi đầu ống ở dưới miệng, đọc độ sâu $d$ từ vạch ở ngang miệng hộp; khi đầu ống ở trên miệng, đo độ cao của nó bằng thước. Giữ tay bạn ở trên miệng ít nhất \qty{10}{cm}.
 5. Với đầu ống ở dưới miệng \qty{8}{cm}, di chuyển ống hút sang một bên của hộp, rồi sang bên kia, không chạm vào thành hộp. Chụp một ảnh ở mỗi chỗ. Rồi rút ống hút ra và chụp ảnh cuối cùng.
 6. Tuỳ chọn, phép thử của Faraday. Cọ một quả bóng bay vào len và chạm nó vào viên giấy nhôm treo trên một sợi chỉ. Hạ viên giấy vào hộp cho đến khi nó chạm đáy, và quan sát lá. Kéo viên giấy ra, rồi hạ nó vào lại.
 7. Từ các ảnh, đọc góc của lá so với phương thẳng đứng ở mỗi độ sâu. Lặp lại lần đo thêm hai lần nữa. Cọ lại ống hút trước mỗi lần đo.
@@ -36,9 +36,13 @@ Vẽ đồ thị góc của lá theo $d$ cho mỗi lần đo. Góc không tỉ l
 
 "Nằm sâu bên trong" là sâu bao nhiêu? Phần đã cọ xát của ống hút dài \qty{4}{cm}, nên điện tích của nó trung bình nằm trên đầu ống \qty{2}{cm}. Tất cả điện tích đó phải vào sâu bên trong. Mô hình của @fig:gau-lab-pail (b) cho 99 phần trăm điện tích ở mặt ngoài khi đầu ống ở dưới miệng \qty{7.0}{cm}. Với điện tích chỉ ở đầu ống, nó cho 99 phần trăm tại \qty{4.5}{cm}, lớn hơn một bán kính của hộp một chút. Dưới các độ sâu này, góc phải giữ nguyên trong phạm vi sai số đọc của bạn. Đó là dự đoán của định luật Gauss: điện tích ở mặt ngoài không phụ thuộc vào vị trí của điện tích bên trong.
 
-Bước 5 kiểm tra cùng dự đoán đó theo một cách khác. Di chuyển ống hút sang một bên làm điện tích trên thành trong thay đổi mạnh, vì điện tích của thành dồn về phía gần, như trong @fig:gau-cavity. Nó không làm thay đổi điện tích trên thành ngoài, nên lá không động đậy. Khi bạn rút ống hút ra, điện tích của ống hút đi theo nó, và lá rơi xuống lại.
+Bước 5 kiểm tra cùng dự đoán đó theo một cách khác. Di chuyển ống hút sang một bên làm cách phân bố điện tích của thành trong thay đổi mạnh, vì điện tích đó dồn về phía gần, như trong @fig:gau-cavity. Nó không làm thay đổi điện tích tổng của thành trong, cũng không làm thay đổi điện tích trên thành ngoài, nên lá không động đậy. Khi bạn rút ống hút ra, điện tích của ống hút đi theo nó, và lá rơi xuống lại.
 
-Ở bước 6, lá nâng lên khi viên giấy đi vào, và nó không động đậy khi viên giấy chạm đáy. Điện tích $q$ của viên giấy và điện tích $-q$ trên thành trong triệt tiêu nhau, còn điện tích $+q$ trên thành ngoài ở lại. Viên giấy đi ra không còn điện tích: khi bạn hạ nó vào lại, lá không động đậy. Đây là kết quả của Faraday năm 1843 [@faraday1843].
+Ở bước 6, lá nâng lên khi viên giấy đi vào, và nó không động đậy khi viên giấy chạm đáy. Điện tích $q$ của viên giấy và điện tích $-q$ trên thành trong triệt tiêu nhau, còn điện tích $+q$ trên thành ngoài ở lại. Viên giấy đi ra không còn điện tích: khi bạn hạ nó vào lại, lá không động đậy. @fig:gau-pail-touch vẽ các điện tích ở ba giai đoạn. Đây là kết quả của Faraday năm 1843 [@faraday1843].
+
+::: figure fig:gau-pail-touch {fig=e1-03-pail-touch width=1}
+Thí nghiệm của Faraday, bước 6, trên một mặt cắt qua hộp. (a) Viên giấy tích điện ở bên trong: thành trong mang $-q$ và thành ngoài mang $+q$. (b) Viên giấy chạm đáy: $q$ và $-q$ triệt tiêu nhau, và thành ngoài giữ $+q$. (c) Viên giấy đi ra không còn điện tích, và hộp giữ $+q$. Lá nghiêng cùng một góc trong cả ba hình.
+:::
 
 ## Độ bất định
 

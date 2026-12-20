@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="205.84pt" height="147.48pt" viewBox="0 0 205.84 147.48">
 <!-- figure e1-03-exr-edge-charge from figs/E1/e1-03-exr-edge-charge.py, function edge; fig:gau-exr-edge-charge -->
-<metadata id="m3-figure">{"name": "e1-03-exr-edge-charge", "source": "figs/E1/e1-03-exr-edge-charge.py", "function": "edge", "labels": ["fig:gau-exr-edge-charge"], "sha256": "22d3549da7465fdaae4a1111ccbf226b39f0fa2bce6520f147368618f39aaa95", "alt": "A cube drawn with solid edges and a positive charge q at the middle of its front vertical edge. Three more cubes, drawn with dashed grey edges, share that edge, so that four cubes surround the charge."}</metadata>
+<metadata id="m3-figure">{"name": "e1-03-exr-edge-charge", "source": "figs/E1/e1-03-exr-edge-charge.py", "function": "edge", "labels": ["fig:gau-exr-edge-charge"], "sha256": "69fdb3a7dde8cce514cb4d6c2d1e0471d9b92e98ead64b8586e992bf20ef16af", "alt": "A cube drawn with solid edges and a positive charge q at the middle of its left front vertical edge. Three more cubes, drawn with thin grey edges, share that edge, so that four cubes surround the charge."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -117,8 +117,8 @@
 <g fill="#ffffff">
 <use xlink:href="#glyph-0-0" x="99.849" y="75.807"/>
 </g>
-<path fill="#ffffff" fill-opacity="0.85" d="M 95.59 68.94 L 90.44 68.94 C 89.89 68.94 89.44 69.38 89.44 69.93 L 89.44 77.04 C 89.44 77.59 89.89 78.03 90.44 78.03 L 95.59 78.03 C 96.14 78.03 96.59 77.59 96.59 77.04 L 96.59 69.93 C 96.59 69.38 96.14 68.94 95.59 68.94 Z M 95.59 68.94 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 113.3 59.98 L 108.14 59.98 C 107.59 59.98 107.15 60.43 107.15 60.98 L 107.15 68.08 C 107.15 68.63 107.59 69.07 108.14 69.07 L 113.3 69.07 C 113.85 69.07 114.29 68.63 114.29 68.08 L 114.29 60.98 C 114.29 60.43 113.85 59.98 113.3 59.98 Z M 113.3 59.98 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="90.932" y="74.413"/>
+<use xlink:href="#glyph-0-1" x="108.64" y="65.46"/>
 </g>
 </svg>

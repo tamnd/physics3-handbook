@@ -1,7 +1,7 @@
 ---
 title: Quan niệm sai
 source: content/E1-electricity-and-magnetism/03-gauss-law/07-gau-misconceptions.md
-source_hash: "b7273a7f"
+source_hash: "1431d6ec"
 translator: agent:e1ch03
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Năm [quan niệm sai]{.idx key="quan niệm sai!về định luật Gauss"} v�
 :::
 
 ::: misconception mis:gau-zero-flux (Thông lượng qua một mặt bằng không nghĩa là điện trường trên mặt bằng không)
-Thông lượng bằng không nghĩa là lượng điện trường đi ra bằng lượng đi vào. @fig:gau-mis-dipole-flux cho thấy một lưỡng cực trong một mặt cầu Gauss. Điện tích bao trong bằng không, nên thông lượng bằng không, nhưng điện trường không bằng không tại điểm nào của mặt cầu. Nó hướng ra trên một nửa và hướng vào trên nửa kia. Thông lượng của một điện trường đều qua một mặt kín cũng bằng không (@ex:gau-cube-field trong @sec:gau-flux). Chỉ khi có tính đối xứng, khi điện trường có cùng độ lớn tại mọi điểm của mặt, thông lượng bằng không mới cho điện trường bằng không.
+Thông lượng bằng không nghĩa là lượng điện trường đi ra bằng lượng đi vào. @fig:gau-mis-dipole-flux cho thấy một lưỡng cực trong một mặt cầu Gauss. Điện tích bao trong bằng không, nên thông lượng bằng không, nhưng điện trường không bằng không tại điểm nào của mặt cầu. Nó hướng ra trên một nửa và hướng vào trên nửa kia. Thông lượng của một điện trường đều qua một mặt kín cũng bằng không (@ex:gau-cube-field trong @sec:gau-flux). Chỉ khi tính đối xứng làm cho điện trường vuông góc với mặt và có cùng độ lớn tại mọi điểm của mặt, thông lượng bằng không mới cho điện trường bằng không.
 :::
 
 ::: figure fig:gau-mis-dipole-flux {fig=e1-03-mis-dipole-flux width=1}

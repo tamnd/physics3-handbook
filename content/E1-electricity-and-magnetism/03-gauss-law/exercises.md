@@ -14,10 +14,6 @@ On a sphere of radius \qty{0.25}{m} the field points straight toward the centre 
 You draw field lines as in @fig:gau-lines-count, with 12 lines for each nanocoulomb of charge. A closed curve round part of a drawing is crossed by 30 lines going out and 6 lines coming in. How much charge does it enclose? Could it enclose a charge of \qty{-1.0}{nC} as well as positive charges?
 :::
 
-::: exercise exr:gau-can {level=1 kind=computation}
-A closed cylinder of radius \qty{0.10}{m} stands in a uniform field of \qty{300}{N/C}, with its axis along the field. Find the flux through each end and through the curved side, and the total flux.
-:::
-
 ::: exercise exr:gau-off-centre {level=1 kind=context}
 A point charge is at the centre of a sphere, and then you move it to a point halfway to the surface. Does the flux through the sphere change? Does the field on the sphere change? Can you still find the field on the sphere from Gauss's law with no other information?
 :::
@@ -90,16 +86,12 @@ Read the Table 5 values of the Carnegie curve, @fig:gau-carnegie: the lowest hou
 In a ball of radius $R$ the field points away from the centre and has the size $E_r = E_R\,(r/R)^2$, for $r$ up to $R$. (a) Use @eq:gau-div-spherical to find the charge per volume $\rho(r)$. Compare with @exr:gau-rho-r. (b) Take $E_R = \qty{1.0e4}{N/C}$ and $R = \qty{0.10}{m}$. Find $\rho$ at the surface, and the total charge of the ball from Gauss's law on a sphere of radius $R$.
 :::
 
-::: exercise exr:gau-sphere-breakdown {level=2 kind=computation}
-A metal ball of radius $R = \qty{0.20}{m}$ with no net charge is put in a uniform field $E_0$, as in @ex:gau-sphere-in-field. (a) Air breaks down in a field of about \qty{3.0e6}{N/C}. Above which value of $E_0$ do sparks start at the ball? (b) Take $E_0 = \qty{5.0e5}{N/C}$. Find the largest charge per area on the ball, and the charge on its positive half.
-:::
-
 ::: exercise exr:gau-pail-lab {level=2 kind=data}
 Use your result of @lab:gau-ice-pail and the prediction of @fig:gau-lab-pail (b). (a) Use the prediction for a small charged ball and for the rubbed straw. At which depth below the rim does the charge on the outside of the tin reach 99 percent of the charge inside? (b) Compare the depth at which the leaf stopped moving in your runs with these values. Why must the straw go deeper than the ball? (c) A reader finds that the leaf stops moving when the tip is only \qty{3}{cm} below the rim. Give one reason in the measurement that can explain this.
 :::
 
 ::: exercise exr:gau-mine-gravity {level=3 kind=derivation}
-(a) Use the uniform Earth of @eq:gau-gravity to find by how much $g$ falls at the bottom of a mine with a depth of \qty{3.9}{km}. (b) In real mines $g$ grows a little with depth. Write $g(r) = GM(r)/r^2$, where $M(r)$ is the mass inside $r$, and show that $\mathrm{d}g/\mathrm{d}r = 4\pi G(\rho - \tfrac{2}{3}\bar\rho)$, where $\rho$ is the density at $r$ and $\bar\rho$ is the mean density inside $r$. (c) The rock near the surface has $\rho = \qty{2700}{kg/m^3}$, and the mean density of the Earth is \qty{5510}{kg/m^3}. Does $g$ grow or fall as you go down? By how much does it change in \qty{3.9}{km}? Compare with @fig:gau-earth-g.
+(a) Use @eq:gau-gravity for a uniform Earth to find by how much $g$ falls at the bottom of a mine with a depth of \qty{3.9}{km}. (b) In real mines $g$ grows a little with depth. Write $g(r) = GM(r)/r^2$, where $M(r)$ is the mass inside $r$, and show that $\mathrm{d}g/\mathrm{d}r = 4\pi G(\rho - \tfrac{2}{3}\bar\rho)$, where $\rho$ is the density at $r$ and $\bar\rho$ is the mean density inside $r$. (c) The rock near the surface has $\rho = \qty{2700}{kg/m^3}$, and the mean density of the Earth is \qty{5510}{kg/m^3}. Does $g$ grow or fall as you go down? By how much does it change in \qty{3.9}{km}? Compare with @fig:gau-earth-g.
 :::
 
 ::: exercise exr:gau-disc-cone {level=3 kind=derivation}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="318.42pt" height="174.74pt" viewBox="0 0 318.42 174.74">
 <!-- figure e1-03-cube-charge from figs/E1/e1-03-cube-charge.py, function cube; fig:gau-cube-charge -->
-<metadata id="m3-figure">{"name": "e1-03-cube-charge", "source": "figs/E1/e1-03-cube-charge.py", "function": "cube", "labels": ["fig:gau-cube-charge"], "sha256": "3f8b75d86e8313e78f6a62348b3ddad7869fae39170cf6394085eeeb1daa0508", "alt": "(a) A cube with a positive charge at its centre; each of the six faces has one sixth of q over epsilon zero. (b) A cube with the charge at one corner, drawn inside a cube twice as large made of eight such cubes. The three far faces of the small cube each have one twenty-fourth of q over epsilon zero, and the three faces that meet at the charge have none."}</metadata>
+<metadata id="m3-figure">{"name": "e1-03-cube-charge", "source": "figs/E1/e1-03-cube-charge.py", "function": "cube", "labels": ["fig:gau-cube-charge"], "sha256": "8c2f1250034ab1c686a40650a4322a11934614fd66edd4f68247d23a01dafb9d", "alt": "(a) A cube with a positive charge at its centre; each of the six faces has one sixth of q over epsilon zero. (b) A cube with the charge at one corner, drawn inside a cube twice as large made of eight such cubes. The three far faces of the small cube each have one twenty-fourth of q over epsilon zero, and the three faces that meet at the charge have none."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -118,8 +118,9 @@
 <g fill="#ffffff">
 <use xlink:href="#glyph-0-0" x="35.79" y="85.833"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 41.27 70.72 L 36.11 70.72 C 35.56 70.72 35.11 71.17 35.11 71.71 L 35.11 78.83 C 35.11 79.38 35.56 79.83 36.11 79.83 L 41.27 79.83 C 41.82 79.83 42.27 79.38 42.27 78.83 L 42.27 71.71 C 42.27 71.17 41.82 70.72 41.27 70.72 Z M 41.27 70.72 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="28.613" y="75.47"/>
+<use xlink:href="#glyph-0-1" x="36.605" y="76.205"/>
 </g>
 <path fill="#ffffff" fill-opacity="0.85" d="M 78.14 77.89 L 64.41 77.89 C 63.87 77.89 63.42 78.34 63.42 78.89 L 63.42 98.6 C 63.42 99.14 63.87 99.59 64.41 99.59 L 78.14 99.59 C 78.69 99.59 79.13 99.14 79.13 98.6 L 79.13 78.89 C 79.13 78.34 78.69 77.89 78.14 77.89 Z M 78.14 77.89 "/>
 <g fill="#a1381b">

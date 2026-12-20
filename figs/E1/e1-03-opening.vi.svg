@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.56pt" height="145.17pt" viewBox="0 0 377.56 145.17">
 <!-- figure e1-03-opening from figs/E1/e1-03-opening.py, function opening; fig:gau-opening -->
-<metadata id="m3-figure">{"name": "e1-03-opening", "source": "figs/E1/e1-03-opening.py", "function": "opening", "labels": ["fig:gau-opening"], "sha256": "c7b0b2111de30cbaac266dffcecc90bc37dbbcc376a0bfcb61d227f6b32a3ec9", "alt": "(a) A sphere covered with many small positive charges, and a point P at distance r from its centre. (b) A graph of the field against r over R from 0 to 3. Dots computed from the 2000 charges are zero inside the sphere. Outside, they lie on the curve of a single point charge at the centre, which falls as one over r squared."}</metadata>
+<metadata id="m3-figure">{"name": "e1-03-opening", "source": "figs/E1/e1-03-opening.py", "function": "opening", "labels": ["fig:gau-opening"], "sha256": "35b841ed896eb535a6f074e04ea44a7a2947d2af5ea9646388140f73d537b33c", "alt": "(a) A sphere covered with many small positive charges, and a point P at distance r from its centre. (b) A graph of the field against r over R from 0 to 3. Dots computed from the 2000 charges are zero inside the sphere. Outside, they lie on the curve of a single point charge at the centre, which falls as one over r squared."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -484,13 +484,13 @@
 <use xlink:href="#glyph-0-3" x="196.199" y="101.684"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-1-15" x="192.302" y="30.659"/>
-<use xlink:href="#glyph-1-16" x="196.698" y="30.659"/>
+<use xlink:href="#glyph-1-15" x="185.002" y="30.659"/>
+<use xlink:href="#glyph-1-16" x="189.398" y="30.659"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-1-3" x="202.912" y="30.659"/>
-<use xlink:href="#glyph-1-4" x="209.955" y="30.659"/>
-<use xlink:href="#glyph-1-5" x="214.029" y="30.659"/>
+<use xlink:href="#glyph-1-3" x="195.612" y="30.659"/>
+<use xlink:href="#glyph-1-4" x="202.655" y="30.659"/>
+<use xlink:href="#glyph-1-5" x="206.729" y="30.659"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="173.807" y="136.942"/>

@@ -1,7 +1,7 @@
 """E1, Chapter 3, fig:gau-symmetry-fails. Where the symmetry fails: a rod of length 2h with charge lambda per length.
 (a) The field on a cylinder of radius rho = 0.5h round the rod, summed from 2000 short pieces of the rod (Coulomb's
 law only): near the middle it is nearly radial, near the ends it tilts and the radial part falls. The flux through
-the cylinder is still q_enc/eps0, but E is not the same everywhere on it, so Gauss's law alone does not give E.
+the cylinder is still q_enc/eps0, but E is not the same everywhere on it, so Gauss's law by itself does not give E.
 (b) The radial part E_rho on the cylinder, as a fraction of the infinite-line value 2k lambda/rho, against z/h, for
 rho = 0.1h and 0.5h, from the closed form (assert against the sum). At the middle of a long rod (rho = 0.1h) the
 line formula is good to 0.5 percent (assert)."""
@@ -38,7 +38,8 @@ ALT = ("(a) A charged rod drawn as a short horizontal bar, with a dashed rectang
        "cylinder. Field arrows on the cylinder point straight out near the middle of the rod, and tilt outward and "
        "get shorter near and past the ends. (b) A graph of the radial field on the cylinder against the position "
        "along the rod, as a fraction of the value for an infinite line: for a thin cylinder it is close to 1 along "
-       "most of the rod and drops to one half at the ends; for a wide cylinder it is lower everywhere.")
+       "most of the rod and drops to one half at the ends; for a wide cylinder it is lower along the rod, and a little "
+       "higher beyond its ends.")
 
 
 @figure("e1-03-symmetry-fails", size=(FULL, 2.3), panels=2, ratios=(1.1, 1.4), share=False, alt=ALT)

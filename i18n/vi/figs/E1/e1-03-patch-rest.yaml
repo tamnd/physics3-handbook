@@ -1,0 +1,11 @@
+# The labels of figs/E1/e1-03-patch-rest.py in Vietnamese.
+'(a)~a charged plane': '(a)~một mặt phẳng tích điện'
+'(b)~the surface of a conductor': '(b)~mặt của một vật dẫn điện'
+'patch': 'mảnh'
+'rest': 'phần còn lại'
+'sum': 'tổng'
+'air': 'không khí'
+'metal': 'kim loại'
+'$\dfrac{\sigma}{2\varepsilon_0}$': '$\dfrac{\sigma}{2\varepsilon_0}$'
+'$\dfrac{\sigma}{\varepsilon_0}$': '$\dfrac{\sigma}{\varepsilon_0}$'
+'(a) A horizontal charged plane with plus signs. Three arrows above it point up and three below it point down, all of the same length, marked sigma over two epsilon zero. (b) A horizontal metal surface with plus signs, metal below and air above, and a short piece of it marked as the patch. Three columns of arrows show the field just above and just below the patch. Patch: one arrow up above it, one arrow down below it. Rest of the charges: one arrow up above and one arrow up below. Sum: one arrow twice as long up above, marked sigma over epsilon zero, and zero below.': '(a) Một mặt phẳng tích điện nằm ngang có các dấu cộng. Ba mũi tên phía trên hướng lên và ba mũi tên phía dưới hướng xuống, tất cả dài bằng nhau, ghi sigma chia hai epsilon không. (b) Một mặt kim loại nằm ngang có các dấu cộng, kim loại ở dưới và không khí ở trên, với một đoạn ngắn được đánh dấu là mảnh. Ba cột mũi tên cho thấy điện trường ngay trên và ngay dưới mảnh. Mảnh: một mũi tên hướng lên ở trên, một mũi tên hướng xuống ở dưới. Phần còn lại của các điện tích: một mũi tên hướng lên ở trên và một mũi tên hướng lên ở dưới. Tổng: một mũi tên dài gấp đôi hướng lên ở trên, ghi sigma chia epsilon không, và bằng không ở dưới.'

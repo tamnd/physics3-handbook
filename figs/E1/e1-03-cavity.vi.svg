@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="197.47pt" height="197.44pt" viewBox="0 0 197.47 197.44">
 <!-- figure e1-03-cavity from figs/E1/e1-03-cavity.py, function cavity; fig:gau-cavity -->
-<metadata id="m3-figure">{"name": "e1-03-cavity", "source": "figs/E1/e1-03-cavity.py", "function": "cavity", "labels": ["fig:gau-cavity"], "sha256": "4c43dbb28b675ac6b514ae019ffc2569cee36043fece0691a12a78e819dc193a", "alt": "The cut through a thick metal rod with a round hole off its centre. A positive charged wire sits in the hole, off the centre of the hole. Sixteen field lines leave the wire and end on the wall of the hole, where minus signs crowd on the side nearest the wire. The metal has no lines. Outside, plus signs are spread evenly round the rod and sixteen straight lines point out from its centre, as for a charge on the axis of the rod."}</metadata>
+<metadata id="m3-figure">{"name": "e1-03-cavity", "source": "figs/E1/e1-03-cavity.py", "function": "cavity", "labels": ["fig:gau-cavity"], "sha256": "f1fac5f44de4b403412bb6bb49a13a40a23266f5022e5c0fb1a0466fb2476709", "alt": "The cut through a thick metal rod with a round hole off its centre. A positive charged wire sits in the hole, off the centre of the hole. Sixteen field lines leave the wire and end on the wall of the hole, where minus signs crowd on the side nearest the wire. The metal has no lines. Outside, plus signs are spread evenly round the rod and sixteen straight lines point out from its centre, as for a charge on the axis of the rod."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -11,7 +11,7 @@
 <path d="M 2.67 0.05 C 2.78 0.16 3.02 0.16 3.12 0.05 L 3.12 -2.09 L 5.27 -2.09 C 5.38 -2.2 5.38 -2.44 5.27 -2.55 L 3.12 -2.55 L 3.12 -4.69 C 3.02 -4.8 2.78 -4.8 2.67 -4.69 L 2.67 -2.55 L 0.53 -2.55 C 0.42 -2.44 0.42 -2.2 0.53 -2.09 L 2.67 -2.09 Z M 2.67 0.05 "/>
 </g>
 <g id="glyph-0-2">
-<path d="M 0.53 1.14 C 0.45 1.22 0.39 1.28 0.33 1.38 L 0.62 1.55 C 0.77 1.39 0.89 1.25 1.03 1.12 C 1.17 1.05 1.28 1.02 1.36 1.02 C 2.16 1.02 2.53 1.88 3.64 1.88 C 4.19 1.88 4.59 1.64 5.02 1.14 L 4.89 1.03 C 4.67 1.27 4.33 1.36 4.08 1.36 C 3.33 1.36 2.78 0.62 1.83 0.62 C 1.78 0.62 1.72 0.62 1.66 0.64 C 2.19 0.3 2.66 0.11 2.95 0.03 C 4.31 -0.23 5.34 -1.38 5.66 -2.94 C 5.69 -3.17 5.72 -3.39 5.72 -3.61 C 5.72 -5 4.77 -5.88 3.47 -5.88 C 1.94 -5.88 0.59 -4.52 0.25 -2.77 C 0.2 -2.53 0.17 -2.31 0.17 -2.09 C 0.17 -0.84 0.92 -0.06 2.03 0.08 C 1.47 0.34 0.91 0.77 0.53 1.14 Z M 3.3 -5.58 C 4.27 -5.58 4.92 -4.94 4.92 -3.67 C 4.92 -3.39 4.89 -3.09 4.83 -2.77 C 4.52 -1.17 3.58 -0.22 2.59 -0.22 C 1.72 -0.22 0.98 -0.92 0.98 -2.19 C 0.98 -2.41 1.02 -2.66 1.08 -2.92 C 1.44 -4.8 2.52 -5.58 3.3 -5.58 Z M 3.3 -5.58 "/>
+<path d="M 2.09 1.44 C 2.03 1.69 1.91 1.8 1.62 1.84 L 1.45 1.88 C 1.41 1.88 1.36 1.89 1.36 1.94 L 1.36 2.11 L 1.38 2.12 C 1.38 2.12 2 2.08 2.31 2.08 C 2.66 2.08 3.27 2.09 3.27 2.09 L 3.28 2.08 L 3.28 1.91 C 3.28 1.86 3.27 1.84 3.23 1.83 L 3.06 1.81 C 2.94 1.78 2.7 1.75 2.77 1.44 L 3.97 -3.77 C 3.98 -3.81 3.98 -3.86 3.98 -3.89 C 3.98 -3.97 3.92 -3.98 3.89 -3.98 C 3.83 -3.98 3.7 -3.95 3.61 -3.81 L 3.36 -3.45 C 3.14 -3.73 2.86 -3.92 2.5 -3.92 C 1.55 -3.92 0.17 -2.84 0.17 -1.31 C 0.17 -0.64 0.39 0.09 1.22 0.09 C 1.66 0.09 2.09 -0.12 2.66 -0.89 L 2.69 -0.89 Z M 3.08 -2.95 C 3.08 -2.81 2.91 -2.11 2.73 -1.61 C 2.53 -1.03 1.75 -0.28 1.41 -0.28 C 1.06 -0.28 0.92 -0.91 0.92 -1.41 C 0.92 -2.48 1.62 -3.61 2.53 -3.61 C 2.84 -3.61 3.08 -3.31 3.08 -2.95 Z M 3.08 -2.95 "/>
 </g>
 <g id="glyph-0-3">
 <path d="M 0.53 -1.66 C 0.42 -1.55 0.42 -1.31 0.53 -1.2 L 5.27 -1.2 C 5.38 -1.31 5.38 -1.55 5.27 -1.66 Z M 0.53 -3.44 C 0.42 -3.33 0.42 -3.09 0.53 -3 L 5.27 -3 C 5.38 -3.09 5.38 -3.33 5.27 -3.44 Z M 0.53 -3.44 "/>
@@ -271,9 +271,9 @@
 <g fill="#ffffff">
 <use xlink:href="#glyph-0-1" x="91.108" y="90.352"/>
 </g>
-<path fill="#ffffff" fill-opacity="0.85" d="M 105.62 91.76 L 98.73 91.76 C 98.18 91.76 97.74 92.2 97.74 92.75 L 97.74 101.5 C 97.74 102.05 98.18 102.49 98.73 102.49 L 105.62 102.49 C 106.16 102.49 106.61 102.05 106.61 101.5 L 106.61 92.75 C 106.61 92.2 106.16 91.76 105.62 91.76 Z M 105.62 91.76 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 89.31 75.23 L 84.15 75.23 C 83.6 75.23 83.16 75.67 83.16 76.22 L 83.16 83.33 C 83.16 83.88 83.6 84.32 84.15 84.32 L 89.31 84.32 C 89.86 84.32 90.3 83.88 90.3 83.33 L 90.3 76.22 C 90.3 75.67 89.86 75.23 89.31 75.23 Z M 89.31 75.23 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="99.227" y="99.132"/>
+<use xlink:href="#glyph-0-2" x="84.645" y="80.705"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="125.46" y="107.25"/>

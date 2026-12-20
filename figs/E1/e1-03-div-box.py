@@ -35,9 +35,9 @@ def divbox(c):
             c.segment3((X1, y, z), (X1 + ex(X1), y, z), color="ink", width=style.VECTOR, arrow=True)
     c.label((X1 + ex(X1), 0.7, 0.7), r"\mathbf{E}", pos="right")
     c.label((X0, 0.5, 1.0), r"-E_x(x)\,\mathrm{d}y\,\mathrm{d}z", pos="above left", halo=True)
-    c.label((X1, 1.0, 1.0), r"+E_x(x+\mathrm{d}x)\,\mathrm{d}y\,\mathrm{d}z", pos="above", color="accent",
+    c.label((X1, 1.0, 1.0), r"+E_x(x+\mathrm{d}x)\,\mathrm{d}y\,\mathrm{d}z", pos="above right", color="accent",
             halo=True)
     c.label((0.5, 0.0, 0.0), r"\mathrm{d}x", pos="below")
     c.label((X1, 0.5, 0.0), r"\mathrm{d}y", pos="below right")
-    c.label((X1, 0.0, 0.5), r"\mathrm{d}z", pos="left")
+    c.label((X0, 0.0, 0.2), r"\mathrm{d}z", pos="left")
     c.label((X0, 0.0, 0.0), r"(x, y, z)", pos="below left")

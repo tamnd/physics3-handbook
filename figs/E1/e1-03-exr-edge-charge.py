@@ -28,8 +28,8 @@ def face_flux(axis, x0, sign, n=600):
 TOTAL = face_flux(0, 1.0, 1) + face_flux(1, 1.0, 1) + face_flux(2, 0.0, -1) + face_flux(2, 1.0, 1)
 assert abs(TOTAL - 0.25) < 1e-3
 
-ALT = ("A cube drawn with solid edges and a positive charge q at the middle of its front vertical edge. Three more "
-       "cubes, drawn with dashed grey edges, share that edge, so that four cubes surround the charge.")
+ALT = ("A cube drawn with solid edges and a positive charge q at the middle of its left front vertical edge. "
+       "Three more cubes, drawn with thin grey edges, share that edge, so that four cubes surround the charge.")
 
 
 @figure("e1-03-exr-edge-charge", size=(FULL * 0.55, 2.4), view=(-58, 22), alt=ALT)
@@ -42,4 +42,4 @@ def edge(c):
     box_edges(c, (0, 0, 0), (1, 1, 1))
     c.point(tuple(QP), color="accent", r=3.2)
     c.label(tuple(QP), "+", pos="center", color="white", gap=0)
-    c.label(tuple(QP), "q", pos="left", gap=6, halo=True)
+    c.label(tuple(QP), "q", pos="above right", gap=6, halo=True)

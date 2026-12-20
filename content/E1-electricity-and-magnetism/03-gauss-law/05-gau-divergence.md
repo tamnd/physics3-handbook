@@ -66,7 +66,11 @@ The step also goes back. Integrate @eq:gau-differential over a region $V$ and us
 
 ## Radial fields
 
-For a field with spherical symmetry, $\mathbf{E} = E_r(r)\,\hat{\mathbf{r}}$, a box is a poor shape. A thin spherical shell is better.
+For a field with spherical symmetry, $\mathbf{E} = E_r(r)\,\hat{\mathbf{r}}$, a box is a poor shape. A thin spherical shell is better. @fig:gau-div-shell shows such a shell inside and outside a uniform ball.
+
+::: figure fig:gau-div-shell {fig=e1-03-div-shell width=1}
+The thin shell between the spheres of radius $r$ and $r + \mathrm{d}r$, in a cut through a uniform charged ball of radius $R$. The arrows show $E_r$ on the two spheres. (a) A shell inside the ball, $r = 0.5R$ and $r + \mathrm{d}r = 0.7R$: the flux out is $(0.7/0.5)^3 = 2.74$ times the flux in, and the divergence is $\rho/\varepsilon_0$. (b) A shell outside the ball, $r = 1.25R$ and $r + \mathrm{d}r = 1.55R$: $r^2E_r$ is the same on both spheres, the flux out equals the flux in, and the divergence is zero.
+:::
 
 ::: derivation der:gau-div-spherical (The divergence of a radial field) {lean="none: physics3-lean does not state that the inverse square field has zero divergence away from the origin yet; it is asked for"}
 Take the shell between the spheres of radius $r$ and $r + \mathrm{d}r$. The flux out through the outer sphere is $E_r(r + \mathrm{d}r)\,4\pi(r + \mathrm{d}r)^2$. The flux out through the inner sphere is $-E_r(r)\,4\pi r^2$, because there the outward normal of the shell points to the centre. The sum is the change of $4\pi r^2 E_r$ over $\mathrm{d}r$, which is $4\pi\,\mathrm{d}(r^2 E_r)/\mathrm{d}r$ times $\mathrm{d}r$. The volume of the shell is $4\pi r^2\,\mathrm{d}r$. By the symmetry the divergence is the same at all points of the shell, so it is the flux divided by the volume:
@@ -97,7 +101,7 @@ The field of a point charge, $\mathbf{E} = kq\,\hat{\mathbf{r}}/r^2$, has $r^2 E
 (a) A point charge $q$. A small box away from the charge has zero net flux, so the divergence is zero there. A small sphere round the charge (dashed) has the flux $q/\varepsilon_0$, however small it is. (b) The field of a uniform ball with the charge $q$ and the radius $a$, against $r$, for $a$ equal to 1, 0.7 and 0.5. Inside, the field grows in a straight line; outside, all three follow $kq/r^2$. As $a$ shrinks, the charge per volume grows, and the field outside does not change.
 :::
 
-@fig:gau-div-point (b) shows how to think of this. Spread the charge $q$ evenly through a small ball of radius $a$. The charge per volume is $3q/(4\pi a^3)$, and outside the ball the field is the field of the point charge. As $a$ shrinks, the field outside stays the same, and $\rho$ becomes larger in a smaller ball, while its integral stays $q$. In the limit, $\rho$ is zero everywhere except at the origin, where it has no finite value. Physicists write such a density with the Dirac delta, $\rho = q\,\delta^3(\mathbf{r})$, a limit of functions whose integral over every region round the origin is 1. Then @eq:gau-differential holds also for point charges. Chapter 4 uses the same idea for the potential.
+@fig:gau-div-point (b) shows how to think of this. Spread the charge $q$ evenly through a small ball of radius $a$. The charge per volume is $3q/(4\pi a^3)$, and outside the ball the field is the field of the point charge. As $a$ shrinks, the field outside stays the same, and $\rho$ becomes larger in a smaller ball, while its integral stays $q$. In the limit, $\rho$ is zero everywhere except at the origin, where it has no finite value. Physicists write such a density with the Dirac delta, $\rho = q\,\delta^3(\mathbf{r})$, a limit of functions whose integral over every region round the origin is 1. Then @eq:gau-differential holds also for point charges. Chapter 4 meets the same limit again: the energy of a charge on a sphere grows without bound as the sphere shrinks (@est:pot-electron-radius).
 
 ::: check chk:gau-divergence
 1. A field is $\mathbf{E} = \alpha x\,\hat{\mathbf{x}}$ with $\alpha = \qty{3.0}{N/(C m)}$. Find its divergence and the charge per volume.

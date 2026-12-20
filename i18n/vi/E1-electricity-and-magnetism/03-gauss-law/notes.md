@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/E1-electricity-and-magnetism/03-gauss-law/notes.md
-source_hash: "1278f5d1"
+source_hash: "54a8fb8b"
 translator: agent:e1ch03
 reviewed_by: ""
 ---
@@ -20,10 +20,10 @@ Dữ liệu Carnegie đến từ chuyến đi biển cuối cùng của tàu Car
 
 ## Đi tiếp về đâu
 
-Chương 4 đưa thêm điện thế. Nó dùng điện trường của mặt cầu và mặt phẳng từ chương này, và cho thấy một đường sức không thể bắt đầu và kết thúc trên cùng một vật dẫn, bước mà @sec:gau-conductors còn để ngỏ. Với điện thế, $\nabla\cdot\mathbf{E} = \rho/\varepsilon_0$ trở thành phương trình Poisson. Chương 5 dùng $E = \sigma/\varepsilon_0$ ở mặt một vật dẫn để giải thích cột thu lôi và để tìm điện trường giữa hai bản của một tụ điện. Chương 8 phát biểu cùng định luật cho từ trường, trong đó thông lượng qua mọi mặt kín bằng không, và Chương 12 đưa định luật Gauss, ở dạng vi phân, thành phương trình đầu tiên trong các phương trình Maxwell. Chương 13 dùng lại lồng Faraday cho sóng. Với lực hấp dẫn, cùng định luật đó cho trường bên trong Trái Đất mà địa chấn học đo được [@dziewonski1981].
+Chương 4 đưa thêm điện thế. Nó dùng điện trường của mặt cầu và mặt phẳng từ chương này. Nó cũng cho thấy điện thế giảm dọc theo một đường sức. @sec:gau-conductors dùng điều này để chứng tỏ rằng một lỗ rỗng không chứa gì trong một vật dẫn không có điện trường. Với điện thế, $\nabla\cdot\mathbf{E} = \rho/\varepsilon_0$ trở thành phương trình Poisson. Chương 5 dùng $E = \sigma/\varepsilon_0$ ở mặt một vật dẫn để giải thích cột thu lôi và để tìm điện trường giữa hai bản của một tụ điện. Chương 8 phát biểu cùng định luật cho từ trường, trong đó thông lượng qua mọi mặt kín bằng không, và Chương 12 đưa định luật Gauss, ở dạng vi phân, thành phương trình đầu tiên trong các phương trình Maxwell. Chương 13 dùng lại một lưới dây kim loại, làm kính phân cực cho sóng. Với lực hấp dẫn, cùng định luật đó cho trường bên trong Trái Đất mà địa chấn học đo được [@dziewonski1981].
 
 ## Các sách khác
 
 Purcell và Morin [@purcell2013] suy ra định luật Gauss trong Chương 1 của họ và dạng vi phân trong Chương 2, với nhiều ví dụ ở mức của cuốn sách này. Griffiths [@griffiths2017] trình bày định luật và cách dùng nó với tính đối xứng trong Chương 2 của ông, ở mức cao hơn cuốn sách này một chút. Feynman, Leighton và Sands [@feynman1964] giải thích thông lượng bằng dòng chảy của một chất lưu, như @sec:gau-flux làm.
 
-Chapman, Hewett và Trefethen [@chapman2015] tính sự che chắn của một lồng bằng dây trong hai chiều, như @fig:gau-faraday-cage làm, và so sánh nó với các khẳng định của sách giáo khoa. Bài báo của họ chỉ cần phần toán của cuốn sách này và phương pháp ảnh điện của Chương 5.
+Chapman, Hewett và Trefethen [@chapman2015] tính sự che chắn của một lồng bằng dây trong hai chiều, như @fig:gau-faraday-cage làm, và so sánh nó với các khẳng định của sách giáo khoa. Họ thấy rằng điện trường lọt vào trong chỉ giảm tỉ lệ với khoảng cách giữa các dây, chứ không giảm theo hàm mũ như một số sách giáo khoa viết.

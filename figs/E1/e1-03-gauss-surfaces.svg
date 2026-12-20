@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.83pt" height="124.3pt" viewBox="0 0 361.83 124.3">
 <!-- figure e1-03-gauss-surfaces from figs/E1/e1-03-gauss-surfaces.py, function surfaces; fig:gau-gauss-surfaces -->
-<metadata id="m3-figure">{"name": "e1-03-gauss-surfaces", "source": "figs/E1/e1-03-gauss-surfaces.py", "function": "surfaces", "labels": ["fig:gau-gauss-surfaces"], "sha256": "ed9116a90ba7edf197e500f541fa1daef0050a8f1d7245460920737448305f3d", "alt": "(a) A small charged ball inside a larger dashed sphere of radius r, with field arrows pointing out through the sphere. (b) A long vertical line of charge inside a dashed cylinder of radius r and length L, with field arrows pointing straight out through its side. (c) A flat sheet of charge with a short dashed cylinder across it; field arrows point up through its top face and down through its bottom face."}</metadata>
+<metadata id="m3-figure">{"name": "e1-03-gauss-surfaces", "source": "figs/E1/e1-03-gauss-surfaces.py", "function": "surfaces", "labels": ["fig:gau-gauss-surfaces"], "sha256": "094d293c0bb66463032f6b3fb1f43f4101ed205584295106ec5e1cf81a0d6367", "alt": "(a) A small charged ball inside a larger dashed sphere of radius r, with field arrows pointing out through the sphere. (b) A long vertical line of charge inside a dashed cylinder of radius r and length L, with field arrows pointing straight out through its side. (c) A flat sheet of charge with a short dashed cylinder across it; field arrows point up through its top face and down through its bottom face."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -169,10 +169,6 @@
 <path fill="#1f2328" stroke-width="0.794" stroke="#1f2328" stroke-miterlimit="10" d="M 3.53 0 L 1.31 0.81 L 2.06 0 L 1.32 -0.81 Z M 3.53 0 " transform="matrix(0.95, -0.293, -0.293, -0.95, 189.84, 59.32)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 201.66 -41.75 L 209.81 -39.24 " transform="matrix(0.994, 0, 0, -0.994, -17.017, -1.365)"/>
 <path fill="#1f2328" stroke-width="0.794" stroke="#1f2328" stroke-miterlimit="10" d="M 3.53 0 L 1.31 0.81 L 2.06 0 L 1.32 -0.81 Z M 3.53 0 " transform="matrix(0.95, -0.293, -0.293, -0.95, 189.84, 38.207)"/>
-<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 186.83 -61.77 L 184.72 -59.32 " transform="matrix(0.994, 0, 0, -0.994, -17.017, -1.365)"/>
-<path fill="#1f2328" stroke-width="0.794" stroke="#1f2328" stroke-miterlimit="10" d="M 3.53 0 L 1.31 0.81 L 2.06 0 L 1.32 -0.81 Z M 3.53 0 " transform="matrix(-0.65, -0.752, -0.752, 0.65, 167.882, 59.028)"/>
-<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 186.83 -40.54 L 184.72 -38.09 " transform="matrix(0.994, 0, 0, -0.994, -17.017, -1.365)"/>
-<path fill="#1f2328" stroke-width="0.794" stroke="#1f2328" stroke-miterlimit="10" d="M 3.53 0 L 1.31 0.81 L 2.06 0 L 1.32 -0.81 Z M 3.53 0 " transform="matrix(-0.65, -0.752, -0.752, 0.65, 167.882, 37.916)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 175.98 -65.11 L 163.98 -64.13 " transform="matrix(0.994, 0, 0, -0.994, -17.017, -1.365)"/>
 <path fill="#1f2328" stroke-width="0.794" stroke="#1f2328" stroke-miterlimit="10" d="M 3.53 0 L 1.31 0.81 L 2.06 0 L 1.31 -0.81 Z M 3.53 0 " transform="matrix(-0.991, -0.081, -0.081, 0.991, 147.892, 62.554)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 175.98 -43.88 L 163.98 -42.89 " transform="matrix(0.994, 0, 0, -0.994, -17.017, -1.365)"/>
@@ -181,10 +177,6 @@
 <path fill="#1f2328" stroke-width="0.794" stroke="#1f2328" stroke-miterlimit="10" d="M 3.53 0 L 1.31 0.81 L 2.06 0 L 1.32 -0.81 Z M 3.53 0 " transform="matrix(-0.95, 0.293, 0.293, 0.95, 155.621, 69.896)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 179.95 -48.47 L 171.83 -50.98 " transform="matrix(0.994, 0, 0, -0.994, -17.017, -1.365)"/>
 <path fill="#1f2328" stroke-width="0.794" stroke="#1f2328" stroke-miterlimit="10" d="M 3.53 0 L 1.31 0.81 L 2.06 0 L 1.32 -0.81 Z M 3.53 0 " transform="matrix(-0.95, 0.293, 0.293, 0.95, 155.621, 48.783)"/>
-<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 194.77 -70.92 L 196.9 -73.37 " transform="matrix(0.994, 0, 0, -0.994, -17.017, -1.365)"/>
-<path fill="#1f2328" stroke-width="0.794" stroke="#1f2328" stroke-miterlimit="10" d="M 3.53 0 L 1.31 0.81 L 2.06 0 L 1.31 -0.81 Z M 3.53 0 " transform="matrix(0.653, 0.75, 0.75, -0.653, 177.568, 70.201)"/>
-<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 194.77 -49.69 L 196.9 -52.15 " transform="matrix(0.994, 0, 0, -0.994, -17.017, -1.365)"/>
-<path fill="#1f2328" stroke-width="0.794" stroke="#1f2328" stroke-miterlimit="10" d="M 3.53 0 L 1.32 0.81 L 2.06 0 L 1.31 -0.81 Z M 3.53 0 " transform="matrix(0.653, 0.75, 0.75, -0.653, 177.568, 49.088)"/>
 <g fill="#a1381b">
 <use xlink:href="#glyph-0-1" x="191.849" y="56.929"/>
 </g>
@@ -240,7 +232,7 @@
 <use xlink:href="#glyph-0-3" x="352.212" y="51.571"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-0-4" x="315.426" y="44.857"/>
+<use xlink:href="#glyph-0-4" x="314.778" y="38.68"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="285.866" y="116.236"/>

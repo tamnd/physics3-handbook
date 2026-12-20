@@ -40,11 +40,11 @@ def symmetry(a, b):
     a.caption = "a sphere of charge"
 
     b.path([(0, -1.4), (0, 1.9)], color="accent", width=2.4)
-    for y in (-1.0, -0.4, 0.2, 0.8, 1.4):
+    for y in (-1.25, -0.65, -0.05, 0.55, 1.15, 1.75):
         b.label((0, y), "+", pos="left", color="accent", gap=3)
     p = np.array([1.5, 0.25])
-    b.path([(-0.5, p[1]), (3.0, p[1])], color="muted", width=style.CTRL, dash="dash dot")
-    b.text((3.0, p[1]), "mirror", pos="below left", color="mutedtext")
+    b.path([(-0.5, p[1]), (3.3, p[1])], color="muted", width=style.CTRL, dash="dash dot")
+    b.text((3.3, p[1]), "mirror", pos="below left", color="mutedtext")
     t = math.radians(35)
     for s in (1, -1):
         b.arrow(p, p + 0.95 * np.array([math.cos(t), s * math.sin(t)]), color="muted", width=style.VECTOR,

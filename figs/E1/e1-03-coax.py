@@ -1,5 +1,6 @@
 """E1, Chapter 3, fig:gau-coax. A coaxial cable: an inner wire of radius a = 1 mm with charge lambda = +5 nC/m and an
-outer tube of radius b = 3.5 mm with -lambda. (a) The cross-section with two Gaussian cylinders (seen end on): the
+outer tube of radius b = 3.5 mm with -lambda, on its inner surface (a Gaussian cylinder in the metal of the
+tube encloses zero charge). (a) The cross-section with two Gaussian cylinders (seen end on): the
 one between the conductors encloses lambda per length, the one outside encloses nothing. (b) E(r) from Gauss's law:
 zero in the wire, lambda/(2 pi eps0 r) between (89.9 kN/C at a, 44.9 kN/C at 2 mm, assert), zero outside. The field
 arrows in (a) have lengths in proportion to E."""
@@ -30,9 +31,9 @@ def coax(a, b):
     a.circle((0, 0), B, color="ink", width=1.6, fill=None)
     a.circle((0, 0), A, color="accent", width=style.VECTOR, fill=tint("accent", 0.5))
     a.label((0, 0), r"+\lambda", pos="center")
-    for t in np.radians(np.arange(0, 360, 30) + 15):
+    for t in np.radians(np.arange(0, 360, 45) + 22.5):   # -lambda sits on the inner surface of the tube
         u = np.array([np.cos(t), np.sin(t)])
-        a.label((B + 0.35) * u, "-", pos="center", gap=0)
+        a.label((B - 0.35) * u, "-", pos="center", gap=0)
     for t in np.radians(np.arange(0, 360, 45)):
         u = np.array([np.cos(t), np.sin(t)])
         for r0 in (1.2, 2.4):
@@ -50,6 +51,6 @@ def coax(a, b):
     for part in (RS[RS < A], RS[(RS >= A) & (RS <= B)], RS[RS > B]):
         f.curve(part, [E(r) for r in part], color="accent")
     b.label(f(2.2, E(2.2)), r"\frac{\lambda}{2\pi\varepsilon_0 r}", pos="above right", color="accent")
-    b.text(f(A, 100), "wire", pos="above left", color="mutedtext")
+    b.text(f(A / 2, 100), "wire", pos="above", color="mutedtext")
     b.text(f(B, 100), "tube", pos="above", color="mutedtext")
     b.caption = "the field"

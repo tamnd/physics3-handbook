@@ -1,0 +1,8 @@
+# The labels of figs/E1/e1-03-div-shell.py in Vietnamese.
+'(a)~a shell inside the ball': '(a)~một vỏ bên trong quả cầu'
+'(b)~a shell outside the ball': '(b)~một vỏ bên ngoài quả cầu'
+'$\Phi_\text{out} = 2.74\,\Phi_\text{in}$': '$\Phi_\text{ra} = 2{,}74\,\Phi_\text{vào}$'
+'$\Phi_\text{out} = \Phi_\text{in}$': '$\Phi_\text{ra} = \Phi_\text{vào}$'
+'$\hat{\mathbf{n}}$': '$\hat{\mathbf{n}}$'
+'$\mathrm{d}r$': '$\mathrm{d}r$'
+'Two cuts through a uniform charged ball, drawn as a tinted disc, each with a thin shell drawn as a darker ring. Radial arrows end on the inner circle of the ring and start again on its outer circle. (a) The shell inside the ball: the arrows at the outer circle are longer than those at the inner circle, and the flux out is 2.74 times the flux in. Two small arrows marked n show the outward normal of the shell: toward the centre on the inner circle and away from it on the outer circle. (b) The shell outside the ball: the arrows at the outer circle are shorter, and the flux out equals the flux in.': 'Hai mặt cắt qua một quả cầu tích điện đều, vẽ thành một đĩa tô màu nhạt, mỗi mặt cắt có một vỏ mỏng vẽ thành một vành đậm hơn. Các mũi tên hướng tâm kết thúc trên đường tròn trong của vành và bắt đầu lại trên đường tròn ngoài. (a) Vỏ bên trong quả cầu: các mũi tên ở đường tròn ngoài dài hơn các mũi tên ở đường tròn trong, và thông lượng ra bằng 2,74 lần thông lượng vào. Hai mũi tên nhỏ ghi n chỉ pháp tuyến hướng ra của vỏ: hướng về tâm trên đường tròn trong và hướng ra xa tâm trên đường tròn ngoài. (b) Vỏ bên ngoài quả cầu: các mũi tên ở đường tròn ngoài ngắn hơn, và thông lượng ra bằng thông lượng vào.'

@@ -1,4 +1,4 @@
 # The labels of figs/E1/e1-03-ball-field.py in Vietnamese.
-'shell: E = 0 inside': 'vỏ cầu: E = 0 bên trong'
+'shell: $E = 0$': 'vỏ cầu: $E = 0$'
 'ball': 'quả cầu đặc'
 'A graph of the field against r over R from 0 to 3 for two bodies with the same charge and radius. For a uniform ball the field grows in a straight line from zero at the centre to its largest value at the surface, then falls as one over r squared. For a thin shell the field is zero inside and jumps to the same largest value at the surface. Dots summed from many point charges in the ball lie on the line of the ball.': 'Đồ thị điện trường theo r chia R từ 0 đến 3 cho hai vật cùng điện tích và cùng bán kính. Với quả cầu đặc đều, điện trường tăng theo đường thẳng từ không ở tâm đến giá trị lớn nhất ở mặt ngoài, rồi giảm theo một trên r bình phương. Với vỏ cầu mỏng, điện trường bằng không bên trong và nhảy lên cùng giá trị lớn nhất đó ở mặt vỏ. Các chấm cộng từ nhiều điện tích điểm trong quả cầu nằm trên đường của quả cầu.'

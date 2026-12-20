@@ -33,8 +33,8 @@ def sphere(a, b):
             u = np.array([math.cos(t), math.sin(t)])
             a.arrow(r * u, (r + ln) * u, color="accent", width=style.VECTOR)
         a.label((r, 0.0), lab, pos="above right", color="accent", halo=True)
-    a.label(1.7 * np.array([math.cos(math.pi / 8), math.sin(math.pi / 8)]), r"\mathbf{E}", pos="above right",
-            color="accent")
+    u8 = np.array([math.cos(math.pi / 8), math.sin(math.pi / 8)])
+    a.label(1.35 * u8 + 0.15 * np.array([-u8[1], u8[0]]), r"\mathbf{E}", pos="center", color="accent")
     charge(a, (0, 0), 1, r=0.15, label="q", pos="below left")
     a.caption = "two spheres round one charge"
 

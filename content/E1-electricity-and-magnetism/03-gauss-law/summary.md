@@ -8,7 +8,7 @@ title: Summary
 - Gauss's law: $\oint \mathbf{E}\cdot\hat{\mathbf{n}}\,\mathrm{d}A = q_\text{enc}/\varepsilon_0$ for every closed surface. Only the charge inside counts, but the field on the surface comes from all charges, inside and outside.
 - Gauss's law holds because the exponent in Coulomb's law is 2. The null test of Williams, Faller and Hill finds no field inside a closed shell, and so shows that the exponent is 2 to within a few parts in $10^{16}$.
 - With enough symmetry, a Gaussian surface turns the law into a formula for $E$. Sphere: $kQ/r^2$ outside a ball or shell, zero inside a shell, $kQr/R^3$ inside a uniform ball. Line: $\lambda/(2\pi\varepsilon_0 r)$. Plane: $\sigma/(2\varepsilon_0)$ on each side, with a jump of $\sigma/\varepsilon_0$ across the plane.
-- Gravity obeys the same law, with $-4\pi G$ in place of $1/\varepsilon_0$. A dense core makes $g$ grow with depth in the mantle.
+- Gravity obeys the same law, with $-4\pi G$ in place of $1/\varepsilon_0$. A dense core makes $g$ largest at the top of the core, about \qty{10.7}{m/s^2}, more than at the surface.
 - The fair-weather field of about \qty{130}{V/m} shows that the Earth carries about \qty{6e5}{C} of negative charge, about \qty{1.2}{nC/m^2} on the ground. The Carnegie curve shows that this charge changes during the day, at the same universal time everywhere.
 - Without spherical, cylindrical or planar symmetry, the law is still true but does not give $E$. Then add Coulomb fields.
 - In a conductor in equilibrium the field is zero, so by Gauss's law its charge sits on its surface. Immediately outside, the field is normal to the surface and has the size $\sigma/\varepsilon_0$. The charge crowds where the surface curves most.

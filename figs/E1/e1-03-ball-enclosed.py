@@ -33,7 +33,8 @@ def enclosed(a, b):
     f.curve(XS, XS**3, color="ink", width=style.VECTOR)
     f.curve(XS, XS**2, color="ink", width=style.VECTOR, dash="dashed")
     f.curve(XS, XS, color="accent")
-    b.label(f(0.88, 0.88**3), r"q_\text{enc}/Q", pos="right")
-    b.label(f(0.7, 0.49), r"A/(4\pi R^2)", pos="below right")
+    for y, dash, lab in ((0.92, "dashed", r"A/(4\pi R^2)"), (0.8, "solid", r"q_\text{enc}/Q")):  # a legend
+        b.path([f(0.04, y), f(0.16, y)], color="ink", width=style.VECTOR, dash=dash)
+        b.label(f(0.16, y), lab, pos="right", halo=True)
     b.label(f(0.4, 0.4), r"E/(kQ/R^2)", pos="above left", color="accent")
     b.caption = "charge, area and field"

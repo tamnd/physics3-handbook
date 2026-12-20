@@ -66,7 +66,7 @@ Here $\mathbf{E}$ is the total field at each point of $S$, from all charges, ins
 
 This is **Gauss's law**, named after Carl Friedrich Gauss, who used it in his work on gravity and on electric and magnetic forces in the first half of the nineteenth century. Read it carefully. The left side contains the total field, also the field of charges outside. Those charges change the field on the surface, but not the net flux. The right side contains only the charges inside. A charge on the surface itself is a limit case that we avoid: we always choose surfaces that do not pass through a point charge.
 
-@fig:gau-lines-count shows the law with the field lines of two charges, $+2q$ and $-q$. The figure draws 8 lines for each unit $q$ of charge, so 16 lines leave $+2q$. Eight of them end on $-q$, and eight go far away. For each closed curve, count the lines that go out and the lines that come in. Out minus in is 8 times the enclosed charge in units of $q$, whatever the shape of the curve. Now go back to @fig:gau-predict. The circle $S_1$ and the wavy curve $S_2$ enclose the same charge, so both have the same net count: all 16 lines go out. The wavy shape does not change it. The curve $S_3$ encloses no charge. Each line that enters it leaves it again, so its net count is zero.
+@fig:gau-lines-count shows the law with the field lines of two charges, $+2q$ and $-q$. The figure draws 8 lines for each unit $q$ of charge, so 16 lines leave $+2q$. Eight of them end on $-q$, and eight go far away. For each closed curve, count the lines that go out and the lines that come in. Out minus in is 8 times the enclosed charge in units of $q$, whatever the shape of the curve. Now go back to @fig:gau-predict, which draws 16 lines for its charge $+q$: the number of lines for each unit of charge is a choice, and it must stay the same within one figure. The circle $S_1$ and the wavy curve $S_2$ enclose the same charge, so both have the same net count: all 16 lines go out. The wavy shape does not change it. The curve $S_3$ encloses no charge. Each line that enters it leaves it again, so its net count is zero.
 
 ::: figure fig:gau-lines-count {fig=e1-03-lines-count width=1 interactive=gauss-curve}
 The computed field lines of $+2q$ and $-q$, with 8 lines for each unit of charge. For each closed curve the label gives the lines out, minus the lines in, and the net. $S_1$ encloses $+2q$, $S_2$ encloses $-q$, $S_3$ encloses both, and $S_4$ encloses no charge. On the site you can drag the points of a curve: the net count changes only when a charge crosses the curve.
@@ -83,7 +83,7 @@ With the charge at the centre, the six faces are all alike as seen from the char
 $$ \Phi_E = \frac{q}{6\varepsilon_0} = \qty{18.8}{N m^2/C} . $$
 With the charge at a corner, the integrals are hard, but a symmetry argument is easy. Put eight equal cubes round the corner. Together they make one large cube with the charge at its centre. Each face of the large cube gets $q/(6\varepsilon_0)$, and it is made of four small faces that the charge sees in the same way. Each of the three far faces of the first small cube is one of them, so
 $$ \Phi_E = \frac{q}{24\varepsilon_0} = \qty{4.71}{N m^2/C} . $$
-On the three faces that meet at the corner, the field runs along the face, and the flux is zero.
+On the three faces that meet at the corner, the field runs along the face, and the flux is zero. Here the surface of the small cube passes through the charge, the limit case that Gauss's law avoids. So we find the flux of each face from the large cube, not from the law for the small cube.
 
 *Check.* The three far faces give $3 \times 4.71 = 14.1$ in $\mathrm{N\,m^2/C}$, one eighth of $q/\varepsilon_0$. The charge at the corner is shared by eight cubes, and each holds one eighth of the solid angle round it.
 :::
@@ -94,10 +94,10 @@ On the three faces that meet at the corner, the field runs along the face, and t
 
 ## How well is the law tested?
 
-Gauss's law rests on the exponent 2 in Coulomb's law. The cancellation of @fig:gau-sphere-flux needs it, and so does the cancellation for a charge outside. So a test of Gauss's law is a test of the [inverse square law]{.idx}. The most sensitive test uses a consequence that @sec:gau-symmetry derives: a closed shell of charge has no field inside. @fig:gau-shell-test shows what a small change of the exponent would do. The pushes of the near and the far parts of the shell no longer cancel, and a field appears inside.
+Gauss's law rests on the exponent 2 in Coulomb's law. The cancellation of @fig:gau-sphere-flux needs it, and so does the cancellation for a charge outside. So a test of Gauss's law is a test of the [inverse square law]{.idx}. The most sensitive test uses a consequence that @sec:gau-symmetry derives for a charged spherical shell and @sec:gau-conductors for any closed conductor: there is no field inside. @fig:gau-shell-test shows what a small change of the exponent would do. The pushes of the near and the far parts of the shell no longer cancel, and a field appears inside.
 
 ::: figure fig:gau-shell-test {fig=e1-03-shell-test width=0.9}
-The field inside a charged shell along a diameter, for a force law $1/r^{2+\epsilon}$, summed over 20000 rings of the shell. For $\epsilon = 0$ the field is zero everywhere inside. For $\epsilon = +0.05$ it points toward the centre, and for $\epsilon = -0.05$ it points away. A real test looks for a field far smaller than this.
+The field inside a positively charged spherical shell along a diameter, for a force law $1/r^{2+\epsilon}$, summed over 20000 rings of the shell. For $\epsilon = 0$ the field is zero everywhere inside. For $\epsilon = +0.05$ it points toward the centre, and for $\epsilon = -0.05$ it points away. A real test looks for a field far smaller than this.
 :::
 
 ::: experiment xp:gau-williams (The test of Williams, Faller and Hill)

@@ -48,6 +48,6 @@ def area(a, b):
     f.curve(xs, np.cos(np.radians(xs)), color="accent")
     for x in (0, 60, 90, 120, 180):
         f.mark(x, math.cos(math.radians(x)), color="ink")
-    b.text(f(20, 0.25), "flux out", pos="center", color="mutedtext")
-    b.text(f(160, -0.25), "flux in", pos="center", color="mutedtext")
+    b.text(f(41, 0.15), "flux out", pos="center", color="mutedtext")
+    b.text(f(139, -0.15), "flux in", pos="center", color="mutedtext")
     b.caption = r"$\Phi_E = EA\cos\theta$"

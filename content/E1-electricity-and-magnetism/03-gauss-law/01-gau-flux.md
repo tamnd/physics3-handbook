@@ -45,7 +45,7 @@ $$ \Phi_E = \oint_S \mathbf{E}\cdot\hat{\mathbf{n}}\,\mathrm{d}A , $$
 counts what leaves minus what enters. The circle on the integral sign says that the surface is closed. @fig:gau-closed-sign shows a closed surface in a uniform field. Every line that enters the surface on the left leaves it on the right, so the negative and the positive parts cancel.
 
 ::: figure fig:gau-closed-sign {fig=e1-03-closed-sign width=0.9}
-A closed surface, seen as a cut, in a uniform field. On the right part the outward normal points along the field, and the flux is positive. On the left part the normal points against the field, and the flux is negative. Each field line crosses the surface twice, once in and once out, so the net flux is zero.
+A closed surface, seen as a cut, in a uniform field. On the right part the outward normal has a part along the field, and the flux is positive. On the left part the normal has a part against the field, and the flux is negative. Each field line crosses the surface twice, once in and once out, so the net flux is zero.
 :::
 
 ::: example ex:gau-cube-field (A cube in a uniform field)
@@ -63,7 +63,7 @@ On the other four faces the normal is at a right angle to the field, $\cos\theta
 :::
 
 ::: figure fig:gau-cube-uniform {fig=e1-03-cube-uniform width=0.8}
-A cube with edges $a$ in a uniform field along $x$. The field enters through the back face (flux $-Ea^2$), leaves through the front face (flux $+Ea^2$), and runs along the other four faces (flux 0).
+A cube with edges $a$ in a uniform field along $x$. The field enters through the left face, at $x = 0$ (flux $-Ea^2$), leaves through the right face, at $x = a$ (flux $+Ea^2$), and runs along the other four faces (flux 0).
 :::
 
 ::: example ex:gau-hemisphere (The flux through a dome)
@@ -83,7 +83,7 @@ $$ \Phi_E = \pi R^2 E = \qty{62.8}{N m^2/C} . $$
 A hemisphere of radius $R$ in a uniform vertical field. Each field line that crosses the flat base also crosses the dome, so both have the flux $\pi R^2 E$. The program of the figure checks the integral with a sum over small patches.
 :::
 
-The check of the dome holds a useful trick. When two open surfaces have the same rim, and no charge lies between them, the same flux crosses both. You can replace a hard surface by an easy one with the same rim. @sec:gau-law shows why this works.
+The check of the dome holds a useful trick. When two open surfaces have the same rim, their normals point to the same side, and no charge lies between them, the same flux crosses both. You can replace a hard surface by an easy one with the same rim. @sec:gau-law shows why this works.
 
 ::: check chk:gau-flux
 1. A flat sheet of $\qty{0.50}{m^2}$ is in a uniform field of $\qty{300}{N/C}$. The field makes the angle $30°$ with the sheet, not with its normal. What is the size of the flux?

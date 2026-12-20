@@ -44,7 +44,7 @@ def outside(c):
     c.region([q, o0, o1], color="accent", k=0.8)
     c.path([i0, i1], color="accent", width=2.0)
     c.path([o0, o1], color="accent", width=2.0)
-    c.label(0.5 * (i0 + i1), r"\mathrm{d}A_1", pos="above left", color="accent", halo=True)
+    c.label(0.5 * (i0 + i1), r"\mathrm{d}A_1", pos="left", color="accent", halo=True)
     c.label(0.5 * (o0 + o1), r"\mathrm{d}A_2", pos="above right", color="accent", halo=True)
     for p in P_IN:
         c.point(p, color="ink", r=1.4)
