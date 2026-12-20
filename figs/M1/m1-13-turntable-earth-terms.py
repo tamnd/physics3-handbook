@@ -57,7 +57,7 @@ def terms(a, b):
     a.circle(p, 0.012, color="ink", width=style.VECTOR, fill=tint("ink", 0.4))
     a.caption = "a puck on a turntable"
     # (b) the sizes on a log scale, with g
-    f = Frame(b, (-5, 2), (0, 5.6), (0.0, 0.0, 4.2, 3.0))
+    f = Frame(b, (-5, 1.7), (0, 5.6), (0.0, 0.0, 3.8, 3.0))
     f.axes(xlabel="a\\,(\\mathrm{m/s^2})", ylabel="", xticks=[-5, -4, -3, -2, -1, 0, 1], yticks=(),
            xticklabels=["10^{-5}", "", "10^{-3}", "", "10^{-1}", "", "10"], xat=0, yat=-5)
     h = 0.26
@@ -68,6 +68,6 @@ def terms(a, b):
                closed=True, fill=tint(col, 0.6 if col == "accent" else 0.8))
         b.label(f(x1, y), val, pos="right", gap=3)
         b.label(f(-5, y), lab, pos="left", gap=3)
-    b.text(f(-5, 3.4), "turntable", pos="left", gap=34)
-    b.text(f(-5, 1.2), "Earth", pos="left", gap=34)
+    b.text(f(-5, 3.4), "turntable", pos="left", gap=28)
+    b.text(f(-5, 1.2), "Earth", pos="left", gap=28)
     b.caption = "the sizes on a log scale"

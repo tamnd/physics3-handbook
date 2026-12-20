@@ -21,7 +21,7 @@ ROWS = [("Moon", "accent"), ("Sun", "muted")]
 
 
 def bars(c, values, xr, xticks, xlabel, fmts):
-    f = Frame(c, xr, (0, 2), (0.0, 0.0, 3.0, 1.2))
+    f = Frame(c, xr, (0, 2), (0.0, 0.0, 2.6, 1.2))
     f.axes(xlabel="", xticks=xticks, grid=False)
     c.label(f((xr[0] + xr[1]) / 2, 0), xlabel, pos="below", gap=14)
     for i, ((name, col), v, fmt) in enumerate(zip(ROWS, values, fmts)):
