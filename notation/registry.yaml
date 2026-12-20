@@ -552,3 +552,15 @@ symbols:
     meaning: the logarithmic decrement
     concept: logarithmic-decrement
     volume: M2
+  - latex: 'x_\mathrm{f}'
+    macro: 'x_\mathrm{f}'
+    meaning: the half width of the dead zone of dry friction
+    volume: M2
+  - latex: '\kappa'
+    macro: '\kappa'
+    meaning: the constant of the envelope under quadratic drag
+    volume: M2
+  - latex: 'm_\mathrm{a}'
+    macro: 'm_\mathrm{a}'
+    meaning: the added mass of a body in a fluid
+    volume: M2

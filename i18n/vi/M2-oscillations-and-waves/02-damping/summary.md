@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/M2-oscillations-and-waves/02-damping/summary.md
-source_hash: "9e079ee1"
+source_hash: "09b61ada"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,10 @@ reviewed_by: ""
 - Hệ số phẩm chất là $Q = \omega_0/\gamma = \omega_0\tau$. Trong $Q$ chu kì, biên độ giảm còn $e^{-\pi} = 4{,}3\,\%$. Khi tắt dần yếu, $Q \approx 2\pi E/\Delta E$, trong đó $\Delta E$ là năng lượng mất đi trong một chu kì, đúng tới khoảng $\pi/Q$.
 - Giảm lượng lôga là $\Lambda = \ln(x_n/x_{n+1}) = \gamma T_\mathrm{d}/2 \approx \pi/Q$. Một phép khớp đường thẳng $\ln x_n$ theo $n$ cho nó từ cả một bản ghi.
 - $Q$ trải từ 0,5 với một bộ đóng cửa và 1,7 với một chiếc ô tô tới $10^4$ với một âm thoa thạch anh trong chân không. Nó đạt $2 \times 10^9$ với các sợi treo gương của LIGO và $5 \times 10^9$ với một hốc cộng hưởng siêu dẫn. Nó thuộc về cả dao động tử, không chỉ thuộc về vật liệu của nó.
+- Ma sát khô có độ lớn không đổi $F_\mathrm{f}$ lấy đi cùng một lượng, $2F_\mathrm{f}/k$, ở mỗi điểm quay đầu. Đường bao là một đường thẳng, chu kì không đổi, và chuyển động dừng lại trong vùng chết $|x| \le x_\mathrm{f} = F_\mathrm{f}/k$ sau một số hữu hạn lần dao động.
+- Lực cản bậc hai $-B\dot{x}|\dot{x}|$ lấy đi $\tfrac83 B\omega_0^2A^3$ trong một chu kì. Khi đó $\mathrm{d}A/\mathrm{d}t = -\kappa A^2$ với $\kappa = 4B\omega_0/3\pi m$, và $1/A = 1/A_0 + \kappa t$: mỗi lần biên độ giảm một nửa mất thời gian gấp đôi lần trước.
+- Năng lượng mất trong một chu kì tăng theo $A^p$ thì $Q \propto A^{2-p}$. Chỉ lực cản bậc nhất cho một $Q$ không phụ thuộc biên độ. Đồ thị nào trong ba đồ thị $A$, $\ln A$ và $1/A$ theo thời gian là đường thẳng thì nó gọi tên lực: ma sát khô, lực cản bậc nhất hay lực cản bậc hai.
+- Trong bài thực hành, các số đo mô phỏng của một chai cát treo trên một sợi dây cho $Q \approx 620$ trong không khí, với một phần bậc hai nhỏ mà các phần dư làm lộ ra. Trong nước $1/A$ là đường thẳng, và hệ số góc cho $C_\mathrm{D} \approx 1{,}3$. Chu kì trong nước dài gấp 1,8 lần, do lực đẩy Archimedes và khối lượng kèm theo của nước.
 
 ## Kí hiệu
 
@@ -31,3 +35,6 @@ reviewed_by: ""
 | $\tau$ | thời gian tắt dần của năng lượng của một dao động tử | @sec:dmp-energy-q |
 | $Q$ | hệ số phẩm chất của một dao động tử | @sec:dmp-energy-q |
 | $\Lambda$ | giảm lượng lôga | @sec:dmp-energy-q |
+| $x_\mathrm{f}$ | nửa bề rộng của vùng chết của ma sát khô, $F_\mathrm{f}/k$ | @sec:dmp-friction-laws |
+| $\kappa$ | hằng số của đường bao khi có lực cản bậc hai | @sec:dmp-friction-laws |
+| $m_\mathrm{a}$ | khối lượng kèm theo của một vật trong chất lưu | @sec:dmp-decay-lab |

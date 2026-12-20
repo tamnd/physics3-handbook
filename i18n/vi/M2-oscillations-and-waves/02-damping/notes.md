@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/M2-oscillations-and-waves/02-damping/notes.md
-source_hash: "0b112f66"
+source_hash: "86339f1c"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,4 +18,4 @@ Chương 3 tác dụng lên dao động tử tắt dần một lực tuần hoà
 
 ## Các sách khác
 
-French, Vibrations and Waves, Chương 3, xét các dao động tắt dần tự do bằng cùng các phương pháp [@french1971waves]. OpenStax University Physics, Tập 1, Mục 15.5, trình bày ngắn hơn và miễn phí về ba chế độ [@ling2016]. Cuốn Theory of Sound của Rayleigh vẫn đáng đọc vì cách nó xét sự mất năng lượng trong nhiều loại vật dao động [@rayleigh1877]. Friedt và Carry mô tả âm thoa thạch anh của một chiếc đồng hồ đeo tay, và chỉ ra cách đo $Q$ của nó bằng các mạch điện tử đơn giản [@friedt2007].
+French, Vibrations and Waves, Chương 3, xét các dao động tắt dần tự do bằng cùng các phương pháp [@french1971waves]. OpenStax University Physics, Tập 1, Mục 15.5, trình bày ngắn hơn và miễn phí về ba chế độ [@ling2016]. Cuốn Theory of Sound của Rayleigh vẫn đáng đọc vì cách nó xét sự mất năng lượng trong nhiều loại vật dao động [@rayleigh1877]. Friedt và Carry mô tả âm thoa thạch anh của một chiếc đồng hồ đeo tay, và chỉ ra cách đo $Q$ của nó bằng các mạch điện tử đơn giản [@friedt2007]. Marchewka, Abbott và Beichner giải dao động tử có ma sát khô từng nửa lần dao động một, và chỉ ra vì sao nó dừng lại sau một thời gian hữu hạn [@marchewka2004]. Lelas và Pezer xét đồng thời ma sát khô, lực cản bậc nhất và lực cản bậc hai khi chúng yếu, bằng phương pháp của @sec:dmp-friction-laws [@lelas2025]. Nelson và Olsson liệt kê các hiệu chính mà một con lắc thật cần, trong đó có lực đẩy Archimedes và khối lượng kèm theo của chất lưu quanh quả nặng [@nelson1986].

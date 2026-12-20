@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/M2-oscillations-and-waves/02-damping/exercises.md
-source_hash: "7df0a474"
+source_hash: "0e83f3e4"
 translator: agent
 reviewed_by: ""
 ---
@@ -76,4 +76,60 @@ Một âm thoa $\qty{440}{Hz}$ được gõ. Năng lượng âm của nó giảm
 
 ::: exercise exr:dmp-ligo {level=2 kind=context}
 Các sợi silica treo gương của LIGO dao động như các dây đàn vĩ cầm. Lấy một mode ở $\qty{500}{Hz}$ với $Q = 2 \times 10^9$, giá trị cao nhất đo được cho các mode này [@cumming2020]. (a) Tìm thời gian tắt dần năng lượng $\tau$ của nó theo ngày. (b) Nó cần bao lâu để mất một nửa năng lượng, và nó thực hiện bao nhiêu chu kì trong thời gian đó? (c) Sợi bị làm cho ngân lên bởi một trận động đất nhỏ. Vì sao nó tiếp tục ngân rất lâu sau khi sự rung lắc đã dừng?
+:::
+
+## Những định luật ma sát khác
+
+::: exercise exr:dmp-coulomb-record {level=1 kind=computation}
+Một khối $\qty{0.20}{kg}$ gắn trên một lò xo $k = \qty{8.0}{N/m}$ trượt trên mặt bàn và được thả không vận tốc đầu tại $x = \qty{8.0}{cm}$. @fig:dmp-exr-coulomb là bản ghi chuyển động của nó. (a) Đọc các điểm quay đầu, và chứng tỏ rằng chúng giảm một lượng như nhau sau mỗi nửa lần dao động. (b) Tìm $x_\mathrm{f}$ và hệ số ma sát trượt $\mu_k$. (c) Khối dừng lại ở đâu và khi nào? (d) Chu kì dao động của nó là bao nhiêu?
+:::
+
+::: figure fig:dmp-exr-coulomb {fig=m2-02-exr-coulomb width=1}
+Bản ghi của một khối gắn lò xo trượt trên mặt bàn có ma sát khô, được thả không vận tốc đầu tại \qty{8.0}{cm}. Các chấm đánh dấu các điểm quay đầu (@exr:dmp-coulomb-record).
+:::
+
+::: exercise exr:dmp-which-law {level=2 kind=computation}
+Ba dao động tử, mỗi cái được thả tại $\qty{100}{mm}$, cho các biên độ sau, cứ \qty{10}{s} một lần. @fig:dmp-exr-which-law vẽ chúng.
+
+| $t$ (s) | 0 | 10 | 20 | 30 | 40 |
+| --- | --- | --- | --- | --- | --- |
+| bản ghi 1, $A$ (mm) | 100 | 80 | 60 | 40 | 20 |
+| bản ghi 2, $A$ (mm) | 100 | 66,7 | 50,0 | 40,0 | 33,3 |
+| bản ghi 3, $A$ (mm) | 100 | 70,0 | 49,0 | 34,3 | 24,0 |
+
+(a) Mỗi bản ghi tuân theo định luật ma sát nào? (b) Với mỗi bản ghi, tìm hằng số của đường bao: độ giảm của $A$ trong mỗi giây, hệ số tắt dần $\gamma$, hoặc $\kappa$. (c) Trong ba dao động tử, cái nào dừng hẳn trong vòng một phút?
+:::
+
+::: figure fig:dmp-exr-which-law {fig=m2-02-exr-which-law width=0.85}
+Biên độ của ba sự tắt dần, cứ \qty{10}{s} một lần (@exr:dmp-which-law).
+:::
+
+::: exercise exr:dmp-quadratic-halving {level=2 kind=derivation}
+(a) Từ @eq:dmp-quadratic-envelope, chứng tỏ rằng với lực cản bậc hai, biên độ cần thời gian $1/(\kappa A)$ để giảm từ $A$ xuống $A/2$. Chứng tỏ rằng các lần giảm một nửa kể từ $A_0$ kéo dài $t_1$, $2t_1$, $4t_1$, và cứ thế, với $t_1 = 1/(\kappa A_0)$. (b) Con lắc của @sec:dmp-decay-lab trong không khí có $\kappa = \qty{0.013}{1/(m s)}$. Nếu chỉ có sự mất mát này, biên độ của nó cần bao lâu để giảm từ 15 xuống \qty{7.5}{cm}, rồi xuống \qty{3.75}{cm}? (c) Nếu chỉ có sự mất mát tuyến tính, $\gamma/2 = \qty{0.0011}{1/s}$, mỗi lần giảm một nửa kéo dài bao lâu? Sự mất mát nào thắng ở biên độ lớn, và sự mất mát nào thắng ở biên độ nhỏ?
+:::
+
+::: exercise exr:dmp-coulomb-period {level=2 kind=derivation}
+Một vật gắn lò xo trượt với lực ma sát khô $F_\mathrm{f}$. (a) Dùng @eq:dmp-coulomb-force để chứng tỏ rằng mỗi nửa lần dao động kéo dài đúng $\pi/\omega_0$, bất kể biên độ. (b) Chứng tỏ rằng các điểm quay đầu nằm trên hai đường thẳng có hệ số góc $\pm 2F_\mathrm{f}\omega_0/\pi k$. (c) Chứng tỏ rằng năng lượng mất đi trong một chu kì vào khoảng $4F_\mathrm{f}A$ khi $A \gg x_\mathrm{f}$, và $Q$ của chu kì đó, $2\pi E/\Delta E$, bằng $\pi A/4x_\mathrm{f}$.
+:::
+
+::: exercise exr:dmp-heavy-light {level=1 kind=estimation}
+Hai chai nhựa cùng hình dạng treo trên hai sợi dây dài \qty{1}{m}. Một chai đầy cát, \qty{0.95}{kg}; chai kia rỗng, \qty{25}{g}. Không khí cản cả hai như nhau. Chai đầy có $Q \approx 620$ trong không khí. Ước lượng $Q$ của chai rỗng, và nó dao động trong khoảng bao lâu trước khi biên độ giảm còn 4 phần trăm.
+:::
+
+## Bài thực hành
+
+::: exercise exr:dmp-lab-q {level=1 kind=data}
+Dùng các số đo mô phỏng của lần chạy trong không khí, tệp `extract/air.csv` của bộ dữ liệu `dmp-pendulum-decay`. (a) Chỉ từ lần đưa 0 và lần đưa 100, tìm giảm lượng lôga và $Q$. Sai số của mỗi biên độ là \qty{0.8}{mm}; sai số của $Q$ bạn tìm được là bao nhiêu? (b) Làm lại với lần đưa 0 và 50, rồi với lần đưa 50 và 100. (c) So sánh với phép khớp của cả 101 lần đưa trong @sec:dmp-decay-lab, $Q \approx 620$, và với hai nửa của nó. Các giá trị từ hai điểm cho thấy điều gì, và che giấu điều gì?
+:::
+
+::: exercise exr:dmp-lab-water-period {level=3 kind=context}
+Một bạn đọc làm một lần chạy thật của @lab:dmp-pendulum-decay với một chai có $m = \qty{0.950}{kg}$ và $V = \qty{0.50}{L}$. Chị đo được $T = \qty{2.01}{s}$ trong không khí và $T_\mathrm{w} = \qty{3.40}{s}$ trong nước. (a) Tìm khối lượng kèm $m_\mathrm{a}$ và tỉ số $m_\mathrm{a}/\rho V$. So sánh nó với các giá trị của một quả cầu và của một hình trụ dài. (b) Chị đổ đầy cùng chiếc chai đó bằng bi chì tới $\qty{3.0}{kg}$. Chị chờ đợi chu kì trong nước là bao nhiêu? (c) Vì sao nước ít ảnh hưởng hơn tới một quả nặng nặng hơn? Điều đó có ý nghĩa gì với một đồng hồ quả lắc, có quả nặng dao động trong không khí?
+:::
+
+::: exercise exr:dmp-lab-mixed {level=3 kind=data}
+@fig:dmp-exr-lab-mixed cho thấy giảm lượng lôga của mỗi khối 20 lần đưa của lần chạy mô phỏng trong không khí, theo biên độ trung bình $\bar{A}$ của khối, cùng với sai số chuẩn của nó. (a) Từ tổng trong @sec:dmp-friction-laws, khi không có ma sát khô, chứng tỏ rằng $\Lambda = (\gamma/2 + \kappa\bar{A})\,T$ phải là một đường thẳng. (b) Vẽ đường thẳng khớp nhất, và tìm $\gamma/2$ và $\kappa$ từ tung độ gốc và hệ số góc của nó, với $T = \qty{2.006}{s}$. (c) Tìm $C_\mathrm{D}$ như trong @sec:dmp-decay-lab, và so sánh với kết quả của hai nửa. Vì sao các sai số lớn như vậy?
+:::
+
+::: figure fig:dmp-exr-lab-mixed {fig=m2-02-exr-lab-mixed width=0.85}
+Số đo mô phỏng, không phải một phép đo. Giảm lượng lôga $\Lambda$ của mỗi khối 20 lần đưa của lần chạy trong không khí theo biên độ trung bình của khối, cùng với sai số chuẩn của mỗi khối (@exr:dmp-lab-mixed).
 :::

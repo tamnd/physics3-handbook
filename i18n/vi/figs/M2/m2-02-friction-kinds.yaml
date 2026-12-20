@@ -1,0 +1,5 @@
+# The labels of figs/M2/m2-02-friction-kinds.py in Vietnamese.
+'(a)~dry friction': '(a)~ma sát khô'
+'(b)~linear drag': '(b)~lực cản tuyến tính'
+'(c)~quadratic drag': '(c)~lực cản bậc hai'
+'Three graphs of position against time from 0 to 12 seconds, each starting at x 0 and oscillating once a second. (a) Dry friction: the peaks lie on two straight dashed lines that meet the time axis at about 10 seconds, where the motion stops. (b) Linear drag: the peaks lie on two dashed exponential curves, and at 12 seconds the swing is still about 0.3 of x 0. (c) Quadratic drag: the peaks fall fast at first and then more and more slowly, and at 12 seconds the swing is still about 0.45 of x 0.': 'Ba đồ thị vị trí theo thời gian từ 0 đến 12 giây, mỗi đồ thị bắt đầu tại x 0 và dao động mỗi giây một lần. (a) Ma sát khô: các đỉnh nằm trên hai đường thẳng nét đứt cắt trục thời gian vào khoảng 10 giây, khi chuyển động dừng lại. (b) Lực cản tuyến tính: các đỉnh nằm trên hai đường cong hàm mũ nét đứt, và ở 12 giây biên độ vẫn còn khoảng 0,3 của x 0. (c) Lực cản bậc hai: các đỉnh lúc đầu giảm nhanh rồi ngày càng chậm, và ở 12 giây biên độ vẫn còn khoảng 0,45 của x 0.'

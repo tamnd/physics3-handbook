@@ -35,6 +35,12 @@ title: Solutions
 3. $\Lambda = \ln(5.0/4.0) = 0.22$, and $Q \approx \pi/\Lambda = 14$.
 :::
 
+::: answer chk:dmp-friction-laws
+1. The turning points fall by $\qty{1.4}{cm}$ in each half swing, so the next one is $\qty{7.8}{cm}$ from equilibrium, and $x_\mathrm{f} = \qty{1.4}{cm}/2 = \qty{0.7}{cm}$.
+2. The first halving takes $t_1 = \qty{30}{s}$ and the second $2t_1 = \qty{60}{s}$, so it reaches a quarter after $\qty{90}{s}$.
+3. Linear drag. Over a factor of 5 in amplitude, dry friction or quadratic drag would bend the line so much that the bend shows.
+:::
+
 ## Problems
 
 ::: answer exr:dmp-swing-count
@@ -173,4 +179,90 @@ Write $x = C_+e^{s_+t} + C_-e^{s_-t}$. Then $x = 0$ where $e^{(s_+ - s_-)t} = -C
 (b) $e^{-t/\tau} = \tfrac12$ at $t = \tau\ln 2 = \qty{4.4e5}{s} = 5.1$ days. In that time the fibre makes $\qty{500}{Hz} \times \qty{4.4e5}{s} = 2.2 \times 10^8$ cycles.
 
 (c) By @eq:dmp-q-energy the fibre loses only $2\pi/Q = 3 \times 10^{-9}$ of its energy in each cycle. The earthquake gave it energy in a few seconds, and the fibre needs days to give it away. For this reason the LIGO detectors damp the two lowest violin modes of each fibre on purpose while they observe [@cumming2020].
+:::
+
+::: answer exr:dmp-coulomb-record
+(a) 8.0, 6.5, 5.1, 3.6, 2.1 and 0.64 cm, alternately on the two sides: each is \qty{1.47}{cm} below the one before. (b) $x_\mathrm{f} = \qty{0.74}{cm}$ and $\mu_k = 0.030$. (c) At $\qty{0.64}{cm}$ on the side opposite to the release, after five half swings, at $t = \qty{2.5}{s}$. (d) $T = \qty{0.99}{s}$.
+:::
+
+::: solution exr:dmp-coulomb-record
+(a) The turning points read from the record are 8.0, 6.5, 5.1, 3.6, 2.1 and 0.64 cm from equilibrium. The differences are all close to \qty{1.47}{cm}, as @eq:dmp-coulomb-step predicts.
+
+(b) Each half swing takes off $2x_\mathrm{f}$, so $x_\mathrm{f} = \qty{1.47}{cm}/2 = \qty{0.74}{cm}$. Then $F_\mathrm{f} = kx_\mathrm{f} = \qty{8.0}{N/m} \times \qty{0.0074}{m} = \qty{0.059}{N}$, and $\mu_k = F_\mathrm{f}/mg = \qty{0.059}{N}/(\qty{0.20}{kg} \times \const{g}) = 0.030$.
+
+(c) The fifth turning point is \qty{0.64}{cm} from equilibrium, inside the dead zone $|x| \le \qty{0.74}{cm}$, so the block stops there. After an odd number of half swings it is on the side opposite to the release. Each half swing takes $T/2$, so it stops at $t = 2.5T = \qty{2.5}{s}$.
+
+(d) Dry friction does not change the period, so $T = 2\pi\sqrt{m/k} = 2\pi\sqrt{\qty{0.20}{kg}/\qty{8.0}{N/m}} = \qty{0.99}{s}$. On the record, five half swings take \qty{2.5}{s}.
+:::
+
+::: answer exr:dmp-which-law
+(a) Record 1: dry friction. Record 2: quadratic drag. Record 3: linear drag. (b) Record 1 loses $\qty{2.0}{mm}$ per second; record 2 has $\kappa = \qty{0.50}{1/(m s)}$; record 3 has $\gamma = \qty{0.071}{1/s}$. (c) Record 1, at about \qty{50}{s}.
+:::
+
+::: solution exr:dmp-which-law
+(a) Record 1 falls by \qty{20}{mm} in each \qty{10}{s}, the same amount, so it is straight on a plot of $A$: dry friction. Record 3 keeps 0.70 of its amplitude in each \qty{10}{s}, the same fraction, so $\ln A$ is straight: linear drag. For record 2, $1/A$ is 10.0, 15.0, 20.0, 25.0 and 30.0 per metre, a straight line: quadratic drag.
+
+(b) Record 1: $\mathrm{d}A/\mathrm{d}t = \qty{-20}{mm}/\qty{10}{s} = \qty{-2.0}{mm/s}$. Record 2: by @eq:dmp-quadratic-envelope, $\kappa$ is the slope of $1/A$, $\kappa = (\qty{5.0}{1/m})/\qty{10}{s} = \qty{0.50}{1/(m s)}$. Record 3: $e^{-\gamma \times \qty{10}{s}/2} = 0.70$, so $\gamma = 2\ln(1/0.70)/\qty{10}{s} = \qty{0.071}{1/s}$.
+
+(c) Only dry friction stops in a finite time. At \qty{2.0}{mm/s} record 1 reaches its dead zone at about \qty{50}{s}. The other two go on getting smaller forever; after a minute record 2 is at \qty{25}{mm} and record 3 at \qty{12}{mm}.
+:::
+
+::: answer exr:dmp-quadratic-halving
+(a) See the solution. (b) \qty{510}{s}, and then a further \qty{1030}{s}. (c) \qty{630}{s} for each halving. Quadratic drag wins at large amplitude, and linear drag at small.
+:::
+
+::: solution exr:dmp-quadratic-halving
+(a) By @eq:dmp-quadratic-envelope, $1/A$ grows by $\kappa$ each second. To go from $A$ to $A/2$, $1/A$ must grow by $1/A$, which takes the time $1/(\kappa A)$. The first halving, from $A_0$, takes $t_1 = 1/(\kappa A_0)$. The next starts from $A_0/2$ and takes $2t_1$, the next $4t_1$, and so on.
+
+(b) $t_1 = 1/(\qty{0.013}{1/(m s)} \times \qty{0.15}{m}) = \qty{510}{s}$. The next halving, to \qty{3.75}{cm}, takes $2t_1 = \qty{1030}{s}$.
+
+(c) The linear loss makes $A$ fall as $e^{-\gamma t/2}$, so each halving takes $\ln 2/(\gamma/2) = 0.693/\qty{0.0011}{1/s} = \qty{630}{s}$, whatever the amplitude. At \qty{15}{cm} the quadratic loss halves the amplitude sooner, so it wins. The two rates are equal where $\kappa A = \gamma/2$, at $A = \qty{8.5}{cm}$. Below that the linear loss wins.
+:::
+
+::: answer exr:dmp-coulomb-period
+(a), (b) and (c): see the solution.
+:::
+
+::: solution exr:dmp-coulomb-period
+(a) During a half swing the friction has a fixed direction, and @eq:dmp-coulomb-force is the equation of the free oscillator about the centre $\pm x_\mathrm{f}$. The block goes from rest at one turning point to rest at the next, half a cycle of that oscillator, which takes $\pi/\omega_0$ for any amplitude.
+
+(b) By @eq:dmp-coulomb-step each half swing takes $2F_\mathrm{f}/k$ off the turning point in a time $\pi/\omega_0$. The turning points on each side therefore fall at the rate $(2F_\mathrm{f}/k)/(\pi/\omega_0) = 2F_\mathrm{f}\omega_0/\pi k$, and they lie on two lines with the slopes $\mp 2F_\mathrm{f}\omega_0/\pi k$, one above and one below the axis.
+
+(c) In one cycle the block slides about $4A$, and the friction takes $4F_\mathrm{f}A$. With $E = \tfrac12 kA^2$ and $x_\mathrm{f} = F_\mathrm{f}/k$, $2\pi E/\Delta E = 2\pi \times \tfrac12 kA^2/(4kx_\mathrm{f}A) = \pi A/4x_\mathrm{f}$. It grows with the amplitude, as @sec:dmp-friction-laws found.
+:::
+
+::: answer exr:dmp-heavy-light
+$Q \approx 16$; it swings for about 30 s.
+:::
+
+::: solution exr:dmp-heavy-light
+The same drag on a body of mass $m$ gives the damping rate $b/m$, or $\kappa = 4B\omega_0/3\pi m$ for quadratic drag. The two bottles have the same $\omega_0$, because a pendulum's period does not depend on its mass. So $Q$ goes as $m$, and the empty bottle has $Q \approx 620 \times \qty{0.025}{kg}/\qty{0.95}{kg} \approx 16$. In $Q$ cycles the amplitude falls to $e^{-\pi} = 4$ percent (@sec:dmp-energy-q), so it swings for about 16 periods of \qty{2.0}{s}, half a minute. This is the estimate of @mis:dmp-heavy-bob.
+:::
+
+::: answer exr:dmp-lab-q
+(a) $\Lambda = 0.00499$ and $Q = 630$, with an error of about 13. (b) $Q = 566$ from swings 0 and 50, and 709 from swings 50 and 100. (c) See the solution.
+:::
+
+::: solution exr:dmp-lab-q
+(a) $\Lambda = \ln(150.7/91.5)/100 = 0.00499$, and $Q = \pi/\Lambda = 630$. The error of $\ln A$ is $0.8/A$, so the error of the difference of the two logarithms is $\sqrt{(0.8/150.7)^2 + (0.8/91.5)^2} = 0.0102$. Divided by 100 swings, $\Lambda$ has the error 0.00010, 2 percent, and $Q$ the error 13.
+
+(b) Swings 0 and 50: $\Lambda = \ln(150.7/114.2)/50 = 0.00555$ and $Q = 566$. Swings 50 and 100: $\Lambda = \ln(114.2/91.5)/50 = 0.00443$ and $Q = 709$. Their errors are 3 and 5 percent.
+
+(c) The value from the two ends agrees with the fit, $Q \approx 620$, within its error. The two halves differ by far more than their errors, as the fit of the two halves did in @sec:dmp-decay-lab, where it gave 573 and 663. Two points use only two of the 101 readings, so they are less precise than the fit. They also hide the shape: a single pair of points always lies on some straight line, and only the points in between can show the bow.
+:::
+
+::: answer exr:dmp-lab-water-period
+(a) $m_\mathrm{a} = \qty{0.34}{kg}$, or $0.68\,\rho V$, between the sphere, 0.5, and the long cylinder, 1. (b) About \qty{2.32}{s}. (c) See the hint.
+:::
+
+::: hint exr:dmp-lab-water-period
+Solve @eq:dmp-lab-period for $m_\mathrm{a}$, with $\rho V = \qty{0.50}{kg}$. In (b) the added mass stays the same, because it depends on the shape and the volume of the bottle and not on what is inside it. In (c) compare $m_\mathrm{a}$ and $\rho V$ with $m$ in @eq:dmp-lab-period, and remember that air is 800 times less dense than water.
+:::
+
+::: answer exr:dmp-lab-mixed
+(a) See the hint. (b) The line $\Lambda \approx 0.0013 + (\qty{3.1e-5}{1/mm})\bar{A}$ gives $\gamma/2 \approx \qty{0.0007}{1/s}$ and $\kappa \approx \qty{0.016}{1/(m s)}$, with standard errors of about $\qty{0.0004}{1/s}$ and $\qty{0.003}{1/(m s)}$. (c) $C_\mathrm{D} \approx 1.4 \pm 0.3$, within the errors of the value 1.2 from the two halves.
+:::
+
+::: hint exr:dmp-lab-mixed
+Over a block of swings the amplitude changes little, so the rate of decay $\gamma/2 + \kappa A$ is nearly that at $\bar{A}$, and the decrement of one swing is that rate times $T$. The intercept of the line at $\bar{A} = 0$ gives $\gamma T/2$ and its slope gives $\kappa T$. For the errors, notice how far the line must be drawn back to reach $\bar{A} = 0$, and how small the range of $\bar{A}$ is.
 :::
