@@ -1,7 +1,7 @@
 ---
 title: Năng lượng từ trường
 source: content/E1-electricity-and-magnetism/11-inductance-ac/03-lac-energy.md
-source_hash: "a0c76aca"
+source_hash: "c40eaaa6"
 translator: agent
 reviewed_by: ""
 ---
@@ -88,7 +88,7 @@ Năng lượng của một trường không bao giờ âm, vì $u_B \ge 0$ tại
 $$ U = \frac12 I_1^2\left(L_1 - 2Mx + L_2x^2\right) . $$
 Biểu thức trong ngoặc nhỏ nhất tại $x = M/L_2$, nơi nó bằng $L_1 - M^2/L_2$. Giá trị này không được âm, nên
 $$ M^2 \le L_1L_2 . $$ {#eq:lac-m-bound}
-Hai cuộn dây trên cùng một vòng sắt, như trong máy biến áp lí tưởng của Chương 10, đạt tới giới hạn này. Ở đó, mỗi vòng có cùng một từ thông, và từ thông này tỉ lệ với số vòng nhân với dòng điện. Vậy $L_1$ tỉ lệ với $N_1^2$, $L_2$ với $N_2^2$ và $M$ với $N_1N_2$, với cùng một hệ số, và $M^2 = L_1L_2$.
+Hai cuộn dây trên cùng một vòng sắt, như trong máy biến áp lí tưởng của @sec:far-transformer, đạt tới giới hạn này. Ở đó, mỗi vòng có cùng một từ thông, và từ thông này tỉ lệ với số vòng nhân với dòng điện. Vậy $L_1$ tỉ lệ với $N_1^2$, $L_2$ với $N_2^2$ và $M$ với $N_1N_2$, với cùng một hệ số, và $M^2 = L_1L_2$.
 
 ::: check chk:lac-energy
 1. Một cuộn dây $\qty{0.20}{H}$ có dòng điện $\qty{3.0}{A}$. Nó tích trữ bao nhiêu năng lượng?

@@ -1,12 +1,12 @@
 ---
 title: "Thực hành: máy biến áp đinh sắt và cộng hưởng LC"
 source: content/E1-electricity-and-magnetism/11-inductance-ac/07-lac-transformer-lab.md
-source_hash: "e554525a"
+source_hash: "29f1959f"
 translator: agent
 reviewed_by: ""
 ---
 
-Bài thực hành này kiểm tra hai kết quả của chương với hai cuộn dây quấn trên một cây đinh sắt. Trong phần thứ nhất, điện thoại phát một âm vào một cuộn, và bạn so sánh điện áp của cuộn kia với tỉ số vòng dây của máy biến áp lí tưởng (Chương 10). Trong phần thứ hai, một cuộn dây và một tụ điện mắc song song chọn ra một tần số của âm, và bạn so sánh nó với $1/\sqrt{LC}$. @fig:lac-lab-setup cho thấy hai cách bố trí. Bạn cần bộ dụng cụ chế tạo cho các cuộn dây và đồng hồ vạn năng, và điện thoại làm nguồn. Bài này không có phiên bản chỉ dùng bộ dụng cụ điện thoại.
+Bài thực hành này kiểm tra hai kết quả của chương với hai cuộn dây quấn trên một cây đinh sắt. Trong phần thứ nhất, điện thoại phát một âm vào một cuộn, và bạn so sánh điện áp của cuộn kia với tỉ số vòng dây của máy biến áp lí tưởng, @eq:far-transformer. Trong phần thứ hai, một cuộn dây và một tụ điện mắc song song chọn ra một tần số của âm, và bạn so sánh nó với $1/\sqrt{LC}$. @fig:lac-lab-setup cho thấy hai cách bố trí. Bạn cần bộ dụng cụ chế tạo cho các cuộn dây và đồng hồ vạn năng, và điện thoại làm nguồn. Bài này không có phiên bản chỉ dùng bộ dụng cụ điện thoại.
 
 ::: figure fig:lac-lab-setup {fig=e1-11-lab-setup width=1}
 (a) Máy biến áp đinh sắt. Cây đinh và chiều dài của các cuộn dây đúng tỉ lệ, nhưng các lớp dây quấn được vẽ dày hơn thực tế. Cuộn sơ cấp 200 vòng là một lớp trên $\qty{7}{cm}$ của cây đinh. Cuộn thứ cấp 400 vòng gồm hai lớp quấn bên trên, với các đầu ra ở vòng 50, 100 và 200. Điện thoại cấp điện cho cuộn sơ cấp qua $R_\mathrm{s} = \qty{33}{\Omega}$, và đồng hồ vạn năng lần lượt đọc $V_R$, $V_1$ và $V_2$. (b) Mạch LC. Toàn bộ cuộn thứ cấp mắc song song với một tụ điện $C$, được cấp điện từ điện thoại qua $R_\mathrm{f} = \qty{1.0}{k\Omega}$. Đồng hồ vạn năng đọc điện áp ở hai đầu cặp này.
@@ -32,7 +32,7 @@ Chỉ dùng điện thoại, một pin AA, hoặc một bộ đổi điện xoay
 
 ## Phân tích tỉ số điện áp
 
-Nếu máy biến áp là lí tưởng, nó sẽ cho $V_2/V_1 = N_2/N_1$, như Chương 10 đã tìm ra. Vẽ $V_2/V_1$ theo $N_2/N_1$. Các điểm phải nằm trên một đường thẳng đi qua gốc tọa độ, và một máy biến áp lí tưởng cho hệ số góc bằng 1.
+Nếu máy biến áp là lí tưởng, nó sẽ cho $V_2/V_1 = N_2/N_1$, như trong @sec:far-transformer. Vẽ $V_2/V_1$ theo $N_2/N_1$. Các điểm phải nằm trên một đường thẳng đi qua gốc tọa độ, và một máy biến áp lí tưởng cho hệ số góc bằng 1.
 
 *Một bản ghi mẫu.* Các số liệu của bài thực hành này đến từ một lần chạy mô phỏng, tính từ các công thức của chương này với các sai số ngẫu nhiên. Chúng không phải là một phép đo. Hãy tự làm các lần đo của bạn và dùng số liệu của chính bạn.
 

@@ -84,7 +84,7 @@ The energy of a field is never negative, since $u_B \ge 0$ at each point. So @eq
 $$ U = \frac12 I_1^2\left(L_1 - 2Mx + L_2x^2\right) . $$
 The bracket is smallest at $x = M/L_2$, where it is $L_1 - M^2/L_2$. This must not be negative, so
 $$ M^2 \le L_1L_2 . $$ {#eq:lac-m-bound}
-Two coils on one iron ring, as in the ideal transformer of Chapter 10, reach the bound. There each turn sees the same flux, and this flux is proportional to the number of turns times the current. So $L_1$ is proportional to $N_1^2$, $L_2$ to $N_2^2$ and $M$ to $N_1N_2$, with the same factor, and $M^2 = L_1L_2$.
+Two coils on one iron ring, as in the ideal transformer of @sec:far-transformer, reach the bound. There each turn sees the same flux, and this flux is proportional to the number of turns times the current. So $L_1$ is proportional to $N_1^2$, $L_2$ to $N_2^2$ and $M$ to $N_1N_2$, with the same factor, and $M^2 = L_1L_2$.
 
 ::: check chk:lac-energy
 1. A coil of $\qty{0.20}{H}$ carries $\qty{3.0}{A}$. How much energy does it store?
