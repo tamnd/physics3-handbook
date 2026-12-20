@@ -1,7 +1,7 @@
 """E1, Chapter 1, fig:chg-contact. Charging by contact, in three steps.
 
 A negative rod comes near a neutral metal sphere on an insulating stand, touches it, and leaves. The signs are counted
-so that the total charge stays the same: six extra electrons on the rod at the start, four on the rod and two on the
+so that the total charge stays the same: four extra electrons on the rod at the start, two on the rod and two on the
 sphere at the contact and after it. After the rod leaves, the two electrons spread over the surface of the sphere.
 """
 
@@ -12,7 +12,7 @@ from _e1_01 import NEG, rod, sign, sphere
 from phb.figlib import FULL, figure, style
 
 R = 0.8
-ROD0, ROD1 = 6, 4      # the minus signs on the rod before and after the contact
+ROD0, ROD1 = 4, 2      # the minus signs on the rod before and after the contact
 SPH = ROD0 - ROD1      # the minus signs that move to the sphere
 assert ROD1 + SPH == ROD0 and SPH > 0
 

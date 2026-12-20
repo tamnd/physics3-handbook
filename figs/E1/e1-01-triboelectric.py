@@ -15,7 +15,7 @@ assert SERIES.index("glass") < SERIES.index("silk")          # glass rubbed with
 assert SERIES.index("human hair") < SERIES.index("rubber")   # hair positive, balloon negative
 
 ALT = ("A vertical ladder of materials. From the top, the positive end: glass, human hair, nylon, wool, silk, paper, "
-       "cotton, rubber, polyester, polyethylene, PVC, PTFE at the bottom, the negative end. An example below shows "
+       "cotton, rubber, polyester, polyethylene, PVC, PTFE at the bottom, the negative end. An example on the right shows "
        "that hair rubbed with a balloon becomes positive and the balloon negative.")
 
 H = 0.42   # the height of one rung

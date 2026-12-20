@@ -11,7 +11,7 @@ Bring the two T strips near each other: they swing apart. Two B strips also swin
 @fig:chg-tape-test shows the first three results. They fit one rule. There are two kinds of something, call them kind T and kind B. Two bodies of the same kind push each other away, and two bodies of different kinds pull each other together. A body with neither kind, such as your finger, is pulled by both kinds. We come back to that last result in @sec:chg-conductors, because it is the [balloon on the wall]{.idx key="balloon on a wall"} in a smaller form.
 
 ::: figure fig:chg-tape-test {fig=e1-01-tape-test width=1 alt="Three panels of hanging tape strips. In the first panel two T strips bend away from each other. In the second panel two B strips bend away from each other. In the third panel a T strip and a B strip bend towards each other. Arrows show the force on each strip."}
-The tape experiments. Two T strips push each other away, and so do two B strips. A T strip and a B strip pull each other together. Each strip also pulls a finger, which has no charge.
+The tape experiments. Two T strips push each other away, and so do two B strips. A T strip and a B strip pull each other together.
 :::
 
 Could there be a third kind? If there were, some new strip would repel both T and B, or attract both T and B and repel itself. In more than two hundred years of experiments with all kinds of materials, nobody found one. Every charged body either acts like T or acts like B.
@@ -32,9 +32,9 @@ The coulomb is a large charge for a rubbed object. A balloon rubbed on hair carr
 
 Rubbing, or even firm contact and separation, of two different materials leaves one of them positive and the other negative. This is the **triboelectric effect** (from the Greek *tribein*, to rub). The tape strips charge in the same way: the glue of the top strip touches the back of the bottom strip, and the two leave with opposite charges.
 
-Experimenters list materials in a [triboelectric series]{.idx}, @fig:chg-triboelectric. When two materials touch and separate, the one higher in the list usually takes the positive charge. Glass rubbed with silk becomes positive, and a balloon rubbed with hair becomes negative. Use the series with care. Small changes in the surface, the humidity and the way you rub can change the order of two neighbours, and two pieces of the same material can charge each other. The physics of [contact charging]{.idx key="charging!by contact"} is still an open question [@lacks2019].
+Experimenters list materials in a [triboelectric series]{.idx}, @fig:chg-triboelectric. When two materials touch and separate, the one higher in the list usually takes the positive charge. Use the series with care. Small changes in the surface, the humidity and the way you rub can change the order of two neighbours, and two pieces of the same material can charge each other. The physics of [contact charging]{.idx key="charging!by contact"} is still an open question [@lacks2019].
 
-::: figure fig:chg-triboelectric {fig=e1-01-triboelectric width=1 alt="A vertical ladder of materials. From the top, the positive end: glass, human hair, nylon, wool, silk, paper, cotton, rubber, polyester, polyethylene, PVC, PTFE at the bottom, the negative end. An example below shows that hair rubbed with a balloon becomes positive and the balloon negative."}
+::: figure fig:chg-triboelectric {fig=e1-01-triboelectric width=1 alt="A vertical ladder of materials. From the top, the positive end: glass, human hair, nylon, wool, silk, paper, cotton, rubber, polyester, polyethylene, PVC, PTFE at the bottom, the negative end. An example on the right shows that hair rubbed with a balloon becomes positive and the balloon negative."}
 A triboelectric series. When two materials touch and separate, the one higher in the list usually becomes positive and the lower one negative. Hair and a rubber balloon: the hair becomes positive, the balloon negative. The order changes a little from one laboratory to the next [@lacks2019].
 :::
 

@@ -72,7 +72,7 @@ def slab(c):
 
 ALT = ("Two panels. In the first, one molecule near a negative charge: its electron cloud is shifted away from the "
        "charge and the nucleus is nearer; a short distance separates the two centres. The attraction on the near "
-       "positive end is drawn as a longer arrow than the repulsion on the far negative end. In the second, a row of "
+       "positive end is drawn as a longer arrow than the repulsion on the far negative end. In the second, rows of "
        "such molecules in an insulator near a negative balloon, all shifted the same way, with a layer of positive "
        "charge on the surface nearest the balloon and negative charge on the far surface.")
 

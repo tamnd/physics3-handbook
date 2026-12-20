@@ -12,7 +12,7 @@ from _e1_01 import NEG, POS, sign
 
 from phb.figlib import FULL, figure, style, tint
 
-BC, BR = (-1.8, 0.0), 1.75         # the balloon: centre and radius (the wall face is x = 0)
+BC, BR = (-1.8, 0.0), 1.8          # the balloon: centre and radius (the wall face is x = 0)
 WALL = (0.0, 2.3, -2.6, 2.6)       # x0, x1, y0, y1
 Q = (-1.1, 0.0)                     # the centre of the extra charge, on the rubbed side
 

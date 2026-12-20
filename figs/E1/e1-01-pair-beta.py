@@ -39,8 +39,9 @@ def pair_beta(a, b):
     a.text((-1.3, -0.1), "no track", pos="below", size="scriptsize", color="muted")
     a.circle((0, 0), 0.12, color=POS, width=style.CTRL, fill=tint(POS, 0.6))
     a.text((0, -0.15), "nucleus", pos="below", size="scriptsize")
-    pe = track(a, (0, 1.1), 1.1, -90, 5, NEG)
-    pp = track(a, (0, -1.1), 1.1, 90, -5, POS)
+    # F = q v x B with v along +x and B into the page: the positron bends up (+y), the electron down
+    pe = track(a, (0, -1.1), 1.1, 90, -5, NEG)
+    pp = track(a, (0, 1.1), 1.1, -90, 5, POS)
     a.label(pe, "e^-\\ (-e)", pos="right", color=NEG, size="footnotesize")
     a.label(pp, "e^+\\ (+e)", pos="right", color=POS, size="footnotesize")
     for x, y in ((-2.2, 1.0), (-1.2, 1.0), (2.1, 0.0), (-2.2, -1.0), (-1.2, -1.0)):

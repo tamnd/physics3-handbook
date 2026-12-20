@@ -1,7 +1,7 @@
 ---
 title: Định luật Coulomb
 source: content/E1-electricity-and-magnetism/01-charge/04-chg-coulomb-law.md
-source_hash: "cf163b82"
+source_hash: "d425945d"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Cân xoắn của Coulomb, vẽ đơn giản hoá. Một sợi dây mảnh treo 
 :::
 
 ::: experiment xp:chg-coulomb-trials (Ba lần đo của Coulomb)
-Coulomb báo cáo ba lần đo [@coulomb1785]. Khi hai quả cầu cách nhau $36^\circ$ trên thang chia, góc xoắn là $36^\circ$. Để giữ chúng cách nhau $18^\circ$, ông cần góc xoắn $144^\circ$, lớn gấp bốn lần. Để giữ chúng cách nhau $8{,}5^\circ$, ông cần $575{,}5^\circ$. Khoảng cách giảm một nửa thì lực tăng bốn lần: lực tỉ lệ với $1/r^2$. Lần đo thứ ba cho $575{,}5/36 = 16{,}0$ với tỉ số khoảng cách $36/8{,}5 = 4{,}24$, trong khi $1/r^2$ tiên đoán 18,0. Coulomb nói rằng hai quả cầu đã mất bớt điện tích trong lần đo này, làm lực nhỏ đi. Ông không cho độ bất định. @fig:chg-coulomb-data vẽ ba lần đo trên thang logarit.
+Coulomb báo cáo ba lần đo [@coulomb1785]. Khi hai quả cầu cách nhau $36^\circ$ trên thang chia, góc xoắn là $36^\circ$. Để giữ chúng cách nhau $18^\circ$, ông cần góc xoắn $144^\circ$, lớn gấp bốn lần. Để giữ chúng cách nhau $8{,}5^\circ$, ông cần $575{,}5^\circ$. Khoảng cách giảm một nửa thì lực tăng bốn lần: lực tỉ lệ với $1/r^2$. Lần đo thứ ba cho $575{,}5/36 = 16{,}0$ với tỉ số khoảng cách $36/8{,}5 = 4{,}24$, trong khi $1/r^2$ tiên đoán $(36/8{,}5)^2 = 17{,}9$. Coulomb nói rằng hai quả cầu đã mất bớt điện tích trong lần đo này, làm lực nhỏ đi. Ông không cho độ bất định. @fig:chg-coulomb-data vẽ ba lần đo trên thang logarit.
 :::
 
 ::: figure fig:chg-coulomb-data {fig=e1-01-coulomb-data width=1 alt="A log-log plot of the twist angle in degrees against the separation in degrees for Coulomb's three trials. The points at 36, 18 and 8.5 degrees have twists of 36, 144 and 575.5 degrees. A straight line of slope minus 2 passes through the first two points and a little above the third. Horizontal error bars of half a degree show an assumed reading uncertainty."}
@@ -38,7 +38,7 @@ $$ {#eq:chg-coulomb-magnitude}
 Lực là lực đẩy khi hai điện tích cùng dấu và là lực hút khi chúng trái dấu.
 :::
 
-Đây là **định luật Coulomb**. Một [điện tích điểm]{.idx} là một vật tích điện có kích thước nhỏ so với khoảng cách từ nó đến các vật khác. Chương 3 cho thấy một quả cầu có điện tích phân bố đều trên nó tác dụng như một điện tích điểm đặt tại tâm.
+Đây là **định luật Coulomb**. Một [điện tích điểm]{.idx} là một vật tích điện có kích thước nhỏ so với khoảng cách từ nó đến các vật khác. Chương 3 cho thấy một quả cầu có điện tích phân bố đều trên nó tác dụng lên các điện tích ở bên ngoài nó như một điện tích điểm đặt tại tâm.
 
 Số $k$ là **hằng số Coulomb**. Trong đơn vị SI, nó được viết là
 
@@ -81,7 +81,7 @@ $$
 F = k\frac{qQ}{r^2} = \qty{8.99e9}{N m^2/C^2} \times \frac{(\qty{2.0e-9}{C})(\qty{5.0e-8}{C})}{(\qty{0.050}{m})^2} = \qty{3.6e-4}{N}.
 $$
 
-Khi đó $m = F/g = (\qty{3.6e-4}{N}) / (\qty{9.8}{m/s^2}) = \qty{3.7e-5}{kg}$, tức là $\qty{37}{mg}$, một hạt cườm cỡ vài milimét. Trạng thái cân bằng này không bền: đẩy hạt cườm sang ngang một chút, lực đẩy của quả cầu có một thành phần nằm ngang đẩy nó ra xa thêm. Chương 3 cho thấy không có cách sắp xếp nào của các điện tích cố định có thể giữ một điện tích đứng yên ở trạng thái cân bằng bền.
+Khi đó $m = F/g = (\qty{3.6e-4}{N}) / \const{g} = \qty{3.7e-5}{kg}$, tức là $\qty{37}{mg}$, một hạt cườm cỡ vài milimét. Trạng thái cân bằng này không bền: đẩy hạt cườm sang ngang một chút, lực đẩy của quả cầu có một thành phần nằm ngang đẩy nó ra xa thêm. Chương 4 cho thấy không có cách sắp xếp nào của các điện tích cố định có thể giữ một điện tích đứng yên ở trạng thái cân bằng bền.
 :::
 
 ::: figure fig:chg-bead {fig=e1-01-bead width=1 alt="A small fixed ball with charge Q at the bottom and a bead with charge q 5 cm above it. On the bead, the Coulomb force F points up and the weight mg points down, with equal lengths."}
@@ -104,7 +104,7 @@ $$
 với $e = \const[full]{e}$, $G = \const[4]{G}$ và $m_\mathrm{p} = \const[4]{m_p}$. Trong nguyên tử hiđrô, electron và proton cách nhau khoảng một [bán kính Bohr]{.idx}, $a_0 = \const[3]{a_0}$, và lực hút điện giữa chúng là $k e^2 / a_0^2 = \qty{8.2e-8}{N}$. Lực này nhỏ đối với chúng ta, nhưng nó cho electron một gia tốc khoảng $\qty{9e22}{m/s^2}$, gần bằng $10^{22}$ lần $g$. @fig:chg-electric-gravity so sánh tỉ số của hai proton với tỉ số của hai electron.
 :::
 
-::: figure fig:chg-electric-gravity {fig=e1-01-electric-gravity width=1 alt="A horizontal log scale of force ratios from 1 to 10 to the 40. A long bar for two protons reaches 1.24 times 10 to the 36. A longer bar for two electrons reaches 4.2 times 10 to the 42, beyond the scale end with an arrow. Markers for scale show 10 to the 9 and 10 to the 18."}
+::: figure fig:chg-electric-gravity {fig=e1-01-electric-gravity width=1 alt="A horizontal log scale of force ratios from 1 to 10 to the 40. A long bar for two protons reaches 1.24 times 10 to the 36. A longer bar for two electrons reaches 4.2 times 10 to the 42, beyond the scale end with an arrow. Labelled ticks mark 1, 10 to the 10, 10 to the 20, 10 to the 30 and 10 to the 40."}
 Tỉ số giữa lực điện và lực hấp dẫn, trên thang logarit. Với hai proton tỉ số này là $1{,}24 \times 10^{36}$, và với hai electron là $4{,}2 \times 10^{42}$, ở mọi khoảng cách.
 :::
 
@@ -116,10 +116,10 @@ Lấy cốc nước của @est:chg-water-charge, có $\qty{1.3e7}{C}$ điện t�
 Khi đó mỗi cốc có $Q = \qty{1.3e5}{C}$, và
 
 $$
-F = k \frac{Q^2}{r^2} = \qty{8.99e9}{N m^2/C^2} \times \frac{(\qty{1.3e5}{C})^2}{(\qty{1}{m})^2} = \qty{1.6e20}{N}.
+F = k \frac{Q^2}{r^2} = \qty{8.99e9}{N m^2/C^2} \times \frac{(\qty{1.3e5}{C})^2}{(\qty{1}{m})^2} = \qty{1.5e20}{N}.
 $$
 
-Lực đó gần bằng $10^{20}$ lần trọng lượng của một cốc nước. Không cốc nào giữ được một điện tích như vậy: các electron sẽ bị hút trở lại từ không khí ngay lập tức. Một vật tích điện thật chỉ thừa hoặc thiếu một lượng nhỏ xíu, cỡ một electron trên $10^{12}$, như trong @ex:chg-electrons-count.
+Trọng lượng của nước trong cốc là $(\qty{0.250}{kg}) \, \const{g} = \qty{2.5}{N}$, nên lực đó cỡ $6 \times 10^{19}$ lần trọng lượng này. Không cốc nào giữ được một điện tích như vậy: các electron sẽ bị hút trở lại từ không khí ngay lập tức. Một vật tích điện thật chỉ thừa hoặc thiếu một lượng nhỏ xíu, cỡ một electron trên $10^{12}$, như trong @ex:chg-electrons-count.
 :::
 
 ::: check chk:chg-coulomb-law

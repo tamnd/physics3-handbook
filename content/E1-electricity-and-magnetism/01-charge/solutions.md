@@ -56,7 +56,7 @@ $6.2 \times 10^{12}$ electrons, with a mass of $\qty{5.7e-18}{kg}$.
 :::
 
 ::: solution exr:chg-electron-count
-The number of electrons is $N = \qty{1.0e-6}{C} / e = 6.2 \times 10^{12}$. Their mass is $N m_\mathrm{e} = 6.2 \times 10^{12} \times \const[4]{m_e} = \qty{5.7e-18}{kg}$, far too small to weigh.
+The number of electrons is $N = \qty{1.0e-6}{C} / e = 6.24 \times 10^{12}$. Their mass is $N m_\mathrm{e} = 6.24 \times 10^{12} \times \const[4]{m_e} = \qty{5.7e-18}{kg}$, far too small to weigh.
 :::
 
 ::: answer exr:chg-tape-predict
@@ -88,11 +88,11 @@ The rod is negative or neutral. Yes, it can be neutral.
 :::
 
 ::: solution exr:chg-electroscope-sign
-The positive charge on the leaves became smaller, so some electrons moved down into the leaves, or some positive charge moved up to the ball. A negative rod does this: it pushes electrons down. But a neutral rod, or your hand, does it too: it is polarized and attracts the positive charge of the electroscope up to the ball. So the rod is negative or neutral. Only a larger spread of the leaves would prove a sign: positive.
+The positive charge on the leaves became smaller, so some electrons moved from the ball down into the leaves. A negative rod does this: it pushes electrons down. But a neutral rod, or your hand, does it too: the electroscope polarizes it, its near end becomes negative, and that end pushes electrons of the electroscope down. So the rod is negative or neutral. Only a larger spread of the leaves would prove a sign: positive.
 :::
 
 ::: answer exr:chg-triangle
-On $q_3$: $\qty{6.2}{N}$ towards the middle of the base. On $q_1$: $\qty{3.6}{N}$ at $120^\circ$ from the $+x$ axis.
+On $q_3$: $\qty{6.2}{N}$ towards the middle of the base. On $q_1$: $\qty{3.6}{N}$ at $120^\circ$ from the direction from $q_1$ to $q_2$, parallel to the side from $q_2$ to $q_3$.
 :::
 
 ::: solution exr:chg-triangle
@@ -104,7 +104,7 @@ $q = \qty{2.0e-8}{C}$ on each ball.
 :::
 
 ::: solution exr:chg-pith-balls
-The forces on one ball are the tension along the thread, the weight $mg$ down, and the Coulomb push $F$ along the line between the balls, which is horizontal. As in @eq:chg-balloon-force, $F = mg\tan\theta = (\qty{2.0e-4}{kg})(\qty{9.8}{m/s^2})\tan 10^\circ = \qty{3.5e-4}{N}$. The balls are $d = 2L\sin\theta = \qty{0.104}{m}$ apart, so $q = d\sqrt{F/k} = \qty{2.0e-8}{C}$, or $\qty{20}{nC}$ on each ball.
+The forces on one ball are the tension along the thread, the weight $mg$ down, and the Coulomb push $F$ along the line between the balls, which is horizontal. As in @eq:chg-balloon-force, $F = mg\tan\theta = (\qty{2.0e-4}{kg})(\const[3]{g})\tan 10^\circ = \qty{3.46e-4}{N}$. The balls are $d = 2L\sin\theta = \qty{0.104}{m}$ apart, so $q = d\sqrt{F/k} = \qty{2.0e-8}{C}$, or $\qty{20}{nC}$ on each ball.
 :::
 
 ::: answer exr:chg-zero-outside
@@ -128,7 +128,7 @@ $F \approx \qty{1.3e25}{N}$, about $2 \times 10^{22}$ times the weight of one pe
 :::
 
 ::: solution exr:chg-people
-A person of $\qty{70}{kg}$ has $(70000/18) \times 10 \times \const[full]{N_A} = 2.3 \times 10^{28}$ electrons. One percent of them carry $q = 0.01 \times 2.3 \times 10^{28} \times e = \qty{3.7e7}{C}$. The force is $F = k q^2 / r^2 = \qty{1.3e25}{N}$. The weight of one person is $\qty{690}{N}$, so the force is about $2 \times 10^{22}$ times the weight. Matter is neutral to far better than one percent.
+A person of $\qty{70}{kg}$ has $(70000/18) \times 10 \times \const[full]{N_A} = 2.34 \times 10^{28}$ electrons. One percent of them carry $q = 0.01 \times 2.34 \times 10^{28} \times e = \qty{3.75e7}{C}$. The force is $F = k q^2 / r^2 = \qty{1.3e25}{N}$. The weight of one person is $\qty{690}{N}$, so the force is about $2 \times 10^{22}$ times the weight. Matter is neutral to far better than one percent.
 :::
 
 ::: answer exr:chg-square-alternating
@@ -164,7 +164,7 @@ The Coulomb force is the centripetal force: $k e^2 / a_0^2 = m_\mathrm{e} v^2 / 
 :::
 
 ::: answer exr:chg-ring-max
-(a) $z = R/\sqrt{2}$, with a largest force of $0.385\ kNqQ/R^2$.
+(a) $z = R/\sqrt{2}$, with a largest force of $0.385\ kNqQ/R^2$. (b) On the axis the sum agrees with @eq:chg-ring to rounding error, for every $N$.
 :::
 
 ::: hint exr:chg-ring-max
@@ -180,7 +180,7 @@ $Q$ at the centre is balanced for any value, by symmetry. Balance the charge at 
 :::
 
 ::: answer exr:chg-balloon-limit
-About $\qty{4.9}{µC}$, and a push of about $\qty{1.3}{N}$, some 46 times the weight.
+About $\qty{4.9}{µC}$, and a push of about $\qty{1.3}{N}$, some 46 times the weight. In the lab you never see this. The charge is densest on the rubbed side, so the air breaks down there first, and the charge leaks away into the air long before the balloon holds $\qty{4.9}{µC}$.
 :::
 
 ::: hint exr:chg-balloon-limit
@@ -188,7 +188,7 @@ Multiply the surface charge of breakdown, $\qty{2.7e-5}{C/m^2}$, by the area $4\
 :::
 
 ::: answer exr:chg-coulomb-leak
-(a) $9.0^\circ$. (b) About 89 percent of $q_1 q_2$.
+(a) $9.0^\circ$, half a degree more than the $8.5^\circ$ that Coulomb reported. (b) About 89 percent of $q_1 q_2$.
 :::
 
 ::: hint exr:chg-coulomb-leak
@@ -196,7 +196,7 @@ Multiply the surface charge of breakdown, $\qty{2.7e-5}{C/m^2}$, by the area $4\
 :::
 
 ::: answer exr:chg-viscosity
-$\eta = \qty{1.832e-5}{Pa s}$, 0.43 percent larger than Millikan's value.
+$\eta = \qty{1.832e-5}{Pa s}$, 0.43 percent larger than Millikan's value. Every drop uses the same $\eta$, so the error moves all 58 values by the same factor and adds no scatter.
 :::
 
 ::: hint exr:chg-viscosity

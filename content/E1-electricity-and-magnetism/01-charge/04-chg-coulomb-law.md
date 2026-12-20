@@ -13,14 +13,14 @@ Coulomb's torsion balance, simplified. A thin wire holds a needle with a small b
 :::
 
 ::: experiment xp:chg-coulomb-trials (Coulomb's three trials)
-Coulomb reported three trials [@coulomb1785]. With the balls $36^\circ$ apart on the scale, the twist was $36^\circ$. To hold them $18^\circ$ apart, he needed a twist of $144^\circ$, four times as much. To hold them $8.5^\circ$ apart, he needed $575.5^\circ$. Half the distance gives four times the force: the force goes as $1/r^2$. The third trial gives $575.5/36 = 16.0$ for a distance ratio of $36/8.5 = 4.24$, where $1/r^2$ predicts 18.0. Coulomb said that the balls lost some charge during the trial, which makes the force smaller. He gave no uncertainties. @fig:chg-coulomb-data plots the three trials on log scales.
+Coulomb reported three trials [@coulomb1785]. With the balls $36^\circ$ apart on the scale, the twist was $36^\circ$. To hold them $18^\circ$ apart, he needed a twist of $144^\circ$, four times as much. To hold them $8.5^\circ$ apart, he needed $575.5^\circ$. Half the distance gives four times the force: the force goes as $1/r^2$. The third trial gives $575.5/36 = 16.0$ for a distance ratio of $36/8.5 = 4.24$, where $1/r^2$ predicts $(36/8.5)^2 = 17.9$. Coulomb said that the balls lost some charge during the trial, which makes the force smaller. He gave no uncertainties. @fig:chg-coulomb-data plots the three trials on log scales.
 :::
 
 ::: figure fig:chg-coulomb-data {fig=e1-01-coulomb-data width=1 alt="A log-log plot of the twist angle in degrees against the separation in degrees for Coulomb's three trials. The points at 36, 18 and 8.5 degrees have twists of 36, 144 and 575.5 degrees. A straight line of slope minus 2 passes through the first two points and a little above the third. Horizontal error bars of half a degree show an assumed reading uncertainty."}
 Coulomb's three trials on log scales. The line has slope $-2$, the inverse square law. The error bars are an assumed reading uncertainty of $0.5^\circ$ on each separation: Coulomb gave none. A least-squares line through the three points has slope $-1.92$.
 :::
 
-The force also depends on the charges. Touch a charged metal ball with an equal neutral ball, and by symmetry the charge divides into two equal halves. With half the charge on one ball, the balance shows half the force. The force is proportional to each charge, so to their product.
+The force also depends on the charges. Touch a charged metal ball with an identical neutral ball, and by symmetry the charge divides into two equal halves. With half the charge on one ball, the balance shows half the force. The force is proportional to each charge, so to their product.
 
 ## The law
 
@@ -34,7 +34,7 @@ $$ {#eq:chg-coulomb-magnitude}
 The force is a repulsion when the charges have the same sign and an attraction when they have opposite signs.
 :::
 
-This is **Coulomb's law**. A [point charge]{.idx} is a charged body whose size is small compared with its distance from the other bodies. Chapter 3 shows that a sphere with its charge spread evenly over it acts like a point charge at its centre.
+This is **Coulomb's law**. A [point charge]{.idx} is a charged body whose size is small compared with its distance from the other bodies. Chapter 3 shows that a sphere with its charge spread evenly over it acts, for charges outside it, like a point charge at its centre.
 
 The number $k$ is the **Coulomb constant**. In SI units it is written as
 
@@ -77,7 +77,7 @@ $$
 F = k\frac{qQ}{r^2} = \qty{8.99e9}{N m^2/C^2} \times \frac{(\qty{2.0e-9}{C})(\qty{5.0e-8}{C})}{(\qty{0.050}{m})^2} = \qty{3.6e-4}{N}.
 $$
 
-Then $m = F/g = (\qty{3.6e-4}{N}) / (\qty{9.8}{m/s^2}) = \qty{3.7e-5}{kg}$, or $\qty{37}{mg}$, a bead of a few millimetres. This balance is not stable: push the bead a little sideways, and the push of the ball has a sideways part that moves it further away. Chapter 3 shows that no arrangement of fixed charges can hold a charge in stable rest.
+Then $m = F/g = (\qty{3.6e-4}{N}) / \const{g} = \qty{3.7e-5}{kg}$, or $\qty{37}{mg}$, a bead of a few millimetres. This balance is not stable: push the bead a little sideways, and the push of the ball has a sideways part that moves it further away. Chapter 4 shows that no arrangement of fixed charges can hold a charge in stable rest.
 :::
 
 ::: figure fig:chg-bead {fig=e1-01-bead width=1 alt="A small fixed ball with charge Q at the bottom and a bead with charge q 5 cm above it. On the bead, the Coulomb force F points up and the weight mg points down, with equal lengths."}
@@ -101,7 +101,7 @@ $$
 with $e = \const[full]{e}$, $G = \const[4]{G}$ and $m_\mathrm{p} = \const[4]{m_p}$. In hydrogen the electron and the proton are about one [Bohr radius]{.idx}, $a_0 = \const[3]{a_0}$, apart, and their electric attraction is $k e^2 / a_0^2 = \qty{8.2e-8}{N}$. That is small for us, but it gives the electron an acceleration of about $\qty{9e22}{m/s^2}$, near $10^{22}$ times $g$. @fig:chg-electric-gravity compares the ratio for two protons with the ratio for two electrons.
 :::
 
-::: figure fig:chg-electric-gravity {fig=e1-01-electric-gravity width=1 alt="A horizontal log scale of force ratios from 1 to 10 to the 40. A long bar for two protons reaches 1.24 times 10 to the 36. A longer bar for two electrons reaches 4.2 times 10 to the 42, beyond the scale end with an arrow. Markers for scale show 10 to the 9 and 10 to the 18."}
+::: figure fig:chg-electric-gravity {fig=e1-01-electric-gravity width=1 alt="A horizontal log scale of force ratios from 1 to 10 to the 40. A long bar for two protons reaches 1.24 times 10 to the 36. A longer bar for two electrons reaches 4.2 times 10 to the 42, beyond the scale end with an arrow. Labelled ticks mark 1, 10 to the 10, 10 to the 20, 10 to the 30 and 10 to the 40."}
 The ratio of the electric force to the gravitational force, on a log scale. For two protons it is $1.24 \times 10^{36}$, and for two electrons $4.2 \times 10^{42}$, at any distance.
 :::
 
@@ -113,10 +113,10 @@ Take the glass of water of @est:chg-water-charge, with $\qty{1.3e7}{C}$ of elect
 Each glass then has $Q = \qty{1.3e5}{C}$, and
 
 $$
-F = k \frac{Q^2}{r^2} = \qty{8.99e9}{N m^2/C^2} \times \frac{(\qty{1.3e5}{C})^2}{(\qty{1}{m})^2} = \qty{1.6e20}{N}.
+F = k \frac{Q^2}{r^2} = \qty{8.99e9}{N m^2/C^2} \times \frac{(\qty{1.3e5}{C})^2}{(\qty{1}{m})^2} = \qty{1.5e20}{N}.
 $$
 
-That is nearly $10^{20}$ times the weight of a glass of water. No glass could hold such a charge: the electrons would be pulled back from the air at once. A real charged body has a tiny excess, of the order of one electron in $10^{12}$, as in @ex:chg-electrons-count.
+The water weighs $(\qty{0.250}{kg}) \, \const{g} = \qty{2.5}{N}$, so the force is about $6 \times 10^{19}$ times its weight. No glass could hold such a charge: the electrons would be pulled back from the air at once. A real charged body has a tiny excess, of the order of one electron in $10^{12}$, as in @ex:chg-electrons-count.
 :::
 
 ::: check chk:chg-coulomb-law

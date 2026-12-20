@@ -31,10 +31,10 @@ def electron(c, p):
 
 def atom(c, p, angles, name, net):
     c.circle(p, R, color="muted", width=style.CONSTR, dash="dashed")
-    c.circle(p, 0.25, color=POS, width=style.CTRL, fill=tint(POS, 0.7))
+    c.circle(p, 0.33, color=POS, width=style.CTRL, fill=tint(POS, 0.7))
     for k in range(Z):
         a = math.radians(90 + 120 * k)
-        sign(c, (p[0] + 0.11 * math.cos(a), p[1] + 0.11 * math.sin(a)), +1, "tiny")
+        sign(c, (p[0] + 0.15 * math.cos(a), p[1] + 0.15 * math.sin(a)), +1, "small")
     for d in angles:
         a = math.radians(d)
         electron(c, (p[0] + R * math.cos(a), p[1] + R * math.sin(a)))

@@ -12,7 +12,7 @@ Around 1773 [Henry Cavendish]{.idx key="Cavendish, Henry"} fixed a metal sphere 
 The null test of Cavendish. (a) Connect the inner sphere to the outer sphere and charge the outer one. (b) Remove the connection. (c) Open the outer sphere: the inner sphere has no charge. With an inverse square law it must have none. With $1/r^{2+\epsilon}$ it would have a charge that grows with $\epsilon$.
 :::
 
-Why does this test the exponent? In Chapter 3 you show that with an exact inverse square law, the charges on a closed conducting shell exert no force at all on a charge inside it. The pushes of the near part of the shell and of the far part cancel exactly. Seen from inside, the area of a patch of the far side grows as $r^2$, and its force falls as $1/r^2$. With any other exponent they do not cancel. Then the charge on the outer sphere would push or pull charge along the wire onto the inner sphere, and the inner sphere would keep some charge when the wire is cut. Cavendish saw none, and from the sensitivity of his electroscope he concluded that $|\epsilon| < 1/50$ [@cavendish1879].
+Why does this test the exponent? In Chapter 3 you show that with an exact inverse square law, the charges on a closed conducting shell exert no force at all on a charge inside it. The pushes of the near part of the shell and of the far part cancel exactly. Seen from inside, the patch that a thin cone cuts from the far side has an area that grows as $r^2$, and its force falls as $1/r^2$. With any other exponent they do not cancel. Then the charge on the outer sphere would push or pull charge along the wire onto the inner sphere, and the inner sphere would keep some charge when the wire is cut. Cavendish saw none, and from the sensitivity of his electroscope he concluded that $|\epsilon| < 1/50$ [@cavendish1879].
 
 Cavendish never published this work. James Clerk Maxwell found it in his papers a century later, published it in 1879, and repeated the test with better instruments: he found $|\epsilon| < 1/21600$ [@cavendish1879].
 
@@ -27,7 +27,7 @@ The bound on $|\epsilon|$ in $1/r^{2+\epsilon}$ from null tests, against the yea
 So the exponent in Coulomb's law differs from 2 by less than $10^{-15}$, at the scale of a laboratory. The [inverse square law]{.idx} is among the best tested laws of physics.
 
 ::: remark rem:chg-photon-mass (Where the law could fail)
-An exponent of exactly 2 is tied to a fact about light. If the photon had a small mass, the electric force would weaken faster than $1/r^2$ at large distances. Chapter 13 shows how the tests of this section become bounds on the [photon mass]{.idx key="photon!mass of"} [@tu2005]. At short distances, inside atoms and nuclei, quantum physics changes the law, and the volumes on quantum physics and particles treat it. For all the distances of this volume, from atoms to power lines, Coulomb's law holds.
+An exponent of exactly 2 is tied to a fact about light. If the photon had a small mass, the electric force would weaken faster than $1/r^2$ at large distances. So the tests of this section also set upper bounds on the [photon mass]{.idx key="photon!mass of"} [@tu2005]. At distances much smaller than an atom, quantum physics changes the law, and the volumes on quantum physics and particles treat it. For all the distances of this volume, from atoms to power lines, Coulomb's law holds.
 :::
 
 ::: check chk:chg-inverse-square

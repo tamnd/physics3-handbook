@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E1-electricity-and-magnetism/01-charge/solutions.md
-source_hash: "b5df0a60"
+source_hash: "7a23af58"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ reviewed_by: ""
 
 ::: answer chk:chg-inverse-square
 1. Một điện tích trên quả cầu trong sau khi bỏ quả cầu ngoài đi.
-2. Một thí nghiệm không hỏi một đại lượng có bằng không hay không, nên máy dò có thể nhạy hết mức, và không cần đo một lực lớn đến nhiều chữ số. Một phép thử trực tiếp phải đo hai lực lớn và tìm một hiệu nhỏ giữa chúng.
+2. Thí nghiệm không là thí nghiệm hỏi xem một đại lượng có bằng không hay không, nên máy dò có thể nhạy hết mức, và không cần đo một lực lớn đến nhiều chữ số. Một phép thử trực tiếp phải đo hai lực lớn và tìm một hiệu nhỏ giữa chúng.
 :::
 
 ::: answer chk:chg-balloon-lab
@@ -60,7 +60,7 @@ $6{,}2 \times 10^{12}$ electron, có khối lượng $\qty{5.7e-18}{kg}$.
 :::
 
 ::: solution exr:chg-electron-count
-Số electron là $N = \qty{1.0e-6}{C} / e = 6{,}2 \times 10^{12}$. Khối lượng của chúng là $N m_\mathrm{e} = 6{,}2 \times 10^{12} \times \const[4]{m_e} = \qty{5.7e-18}{kg}$, quá nhỏ để cân được.
+Số electron là $N = \qty{1.0e-6}{C} / e = 6{,}24 \times 10^{12}$. Khối lượng của chúng là $N m_\mathrm{e} = 6{,}24 \times 10^{12} \times \const[4]{m_e} = \qty{5.7e-18}{kg}$, quá nhỏ để cân được.
 :::
 
 ::: answer exr:chg-tape-predict
@@ -80,7 +80,7 @@ $F = k q^2 / r^2 = \qty{8.99e9}{N m^2/C^2} \times (\qty{1.0e-6}{C})^2 / (\qty{1.
 :::
 
 ::: answer exr:chg-coulomb-products
-$46656$, $46656$ và $41580$ độ lập phương. Định luật nghịch đảo bình phương cho một tích không đổi; lần đo thứ ba thấp hơn 10,9 phần trăm.
+$46656$, $46656$ và $41580$ độ mũ ba. Định luật tỉ lệ nghịch với bình phương khoảng cách cho một tích không đổi; lần đo thứ ba thấp hơn 10,9 phần trăm.
 :::
 
 ::: solution exr:chg-coulomb-products
@@ -92,11 +92,11 @@ Thanh mang điện âm hoặc trung hoà. Có, thanh có thể trung hoà.
 :::
 
 ::: solution exr:chg-electroscope-sign
-Điện tích dương trên hai lá đã giảm, nên một số electron đã đi xuống hai lá, hoặc một phần điện tích dương đã đi lên quả cầu. Một thanh mang điện âm làm được điều này: nó đẩy electron xuống. Nhưng một thanh trung hoà, hay bàn tay của bạn, cũng làm được: nó bị phân cực và hút điện tích dương của điện nghiệm lên quả cầu. Vậy thanh mang điện âm hoặc trung hoà. Chỉ khi hai lá xoè rộng hơn mới chứng tỏ được một dấu: dương.
+Điện tích dương trên hai lá đã giảm, nên một số electron đã đi từ quả cầu xuống hai lá. Một thanh mang điện âm làm được điều này: nó đẩy electron xuống. Nhưng một thanh trung hoà, hay bàn tay của bạn, cũng làm được: điện nghiệm làm nó phân cực, đầu gần của nó trở thành âm, và đầu đó đẩy electron của điện nghiệm xuống. Vậy thanh mang điện âm hoặc trung hoà. Chỉ khi hai lá xoè rộng hơn mới chứng tỏ được một dấu: dương.
 :::
 
 ::: answer exr:chg-triangle
-Lên $q_3$: $\qty{6.2}{N}$, hướng về trung điểm của cạnh đáy. Lên $q_1$: $\qty{3.6}{N}$, hợp với trục $+x$ góc $120^\circ$.
+Lên $q_3$: $\qty{6.2}{N}$, hướng về trung điểm của cạnh đáy. Lên $q_1$: $\qty{3.6}{N}$, hợp với hướng từ $q_1$ đến $q_2$ góc $120^\circ$, song song với cạnh từ $q_2$ đến $q_3$.
 :::
 
 ::: solution exr:chg-triangle
@@ -108,7 +108,7 @@ $q = \qty{2.0e-8}{C}$ trên mỗi quả cầu.
 :::
 
 ::: solution exr:chg-pith-balls
-Các lực tác dụng lên một quả cầu là lực căng dọc theo sợi chỉ, trọng lượng $mg$ hướng xuống, và lực đẩy Coulomb $F$ dọc theo đường nối hai quả cầu, nằm ngang. Như trong @eq:chg-balloon-force, $F = mg\tan\theta = (\qty{2.0e-4}{kg})(\qty{9.8}{m/s^2})\tan 10^\circ = \qty{3.5e-4}{N}$. Hai quả cầu cách nhau $d = 2L\sin\theta = \qty{0.104}{m}$, nên $q = d\sqrt{F/k} = \qty{2.0e-8}{C}$, tức là $\qty{20}{nC}$ trên mỗi quả cầu.
+Các lực tác dụng lên một quả cầu là lực căng dọc theo sợi chỉ, trọng lượng $mg$ hướng xuống, và lực đẩy Coulomb $F$ dọc theo đường nối hai quả cầu, nằm ngang. Như trong @eq:chg-balloon-force, $F = mg\tan\theta = (\qty{2.0e-4}{kg})(\const[3]{g})\tan 10^\circ = \qty{3.46e-4}{N}$. Hai quả cầu cách nhau $d = 2L\sin\theta = \qty{0.104}{m}$, nên $q = d\sqrt{F/k} = \qty{2.0e-8}{C}$, tức là $\qty{20}{nC}$ trên mỗi quả cầu.
 :::
 
 ::: answer exr:chg-zero-outside
@@ -132,7 +132,7 @@ $F \approx \qty{1.3e25}{N}$, cỡ $2 \times 10^{22}$ lần trọng lượng củ
 :::
 
 ::: solution exr:chg-people
-Một người nặng $\qty{70}{kg}$ có $(70000/18) \times 10 \times \const[full]{N_A} = 2{,}3 \times 10^{28}$ electron. Một phần trăm số đó mang $q = 0{,}01 \times 2{,}3 \times 10^{28} \times e = \qty{3.7e7}{C}$. Lực là $F = k q^2 / r^2 = \qty{1.3e25}{N}$. Trọng lượng của một người là $\qty{690}{N}$, nên lực này khoảng $2 \times 10^{22}$ lần trọng lượng. Vật chất trung hoà với độ chính xác vượt xa mức một phần trăm.
+Một người nặng $\qty{70}{kg}$ có $(70000/18) \times 10 \times \const[full]{N_A} = 2{,}34 \times 10^{28}$ electron. Một phần trăm số đó mang $q = 0{,}01 \times 2{,}34 \times 10^{28} \times e = \qty{3.75e7}{C}$. Lực là $F = k q^2 / r^2 = \qty{1.3e25}{N}$. Trọng lượng của một người là $\qty{690}{N}$, nên lực này khoảng $2 \times 10^{22}$ lần trọng lượng. Vật chất trung hoà với độ chính xác vượt xa mức một phần trăm.
 :::
 
 ::: answer exr:chg-square-alternating
@@ -168,7 +168,7 @@ Lực Coulomb đóng vai trò lực hướng tâm: $k e^2 / a_0^2 = m_\mathrm{e}
 :::
 
 ::: answer exr:chg-ring-max
-(a) $z = R/\sqrt{2}$, lực lớn nhất là $0{,}385\ kNqQ/R^2$.
+(a) $z = R/\sqrt{2}$, lực lớn nhất là $0{,}385\ kNqQ/R^2$. (b) Trên trục, tổng khớp với @eq:chg-ring, sai khác chỉ do làm tròn, với mọi $N$.
 :::
 
 ::: hint exr:chg-ring-max
@@ -184,7 +184,7 @@ Do tính đối xứng, $Q$ ở tâm cân bằng với mọi giá trị. Hãy c�
 :::
 
 ::: answer exr:chg-balloon-limit
-Khoảng $\qty{4.9}{µC}$, và một lực đẩy khoảng $\qty{1.3}{N}$, cỡ 46 lần trọng lượng.
+Khoảng $\qty{4.9}{µC}$, và một lực đẩy khoảng $\qty{1.3}{N}$, cỡ 46 lần trọng lượng. Trong phòng thí nghiệm bạn không bao giờ thấy điều này. Điện tích dày đặc nhất ở phía đã cọ xát, nên không khí ở đó bị đánh thủng trước, và điện tích thoát vào không khí từ lâu trước khi quả bóng giữ được $\qty{4.9}{µC}$.
 :::
 
 ::: hint exr:chg-balloon-limit
@@ -192,7 +192,7 @@ Nhân mật độ điện tích mặt khi không khí bị đánh thủng, $\qty
 :::
 
 ::: answer exr:chg-coulomb-leak
-(a) $9{,}0^\circ$. (b) Khoảng 89 phần trăm của $q_1 q_2$.
+(a) $9{,}0^\circ$, lớn hơn nửa độ so với $8{,}5^\circ$ mà Coulomb báo cáo. (b) Khoảng 89 phần trăm của $q_1 q_2$.
 :::
 
 ::: hint exr:chg-coulomb-leak
@@ -200,7 +200,7 @@ Nhân mật độ điện tích mặt khi không khí bị đánh thủng, $\qty
 :::
 
 ::: answer exr:chg-viscosity
-$\eta = \qty{1.832e-5}{Pa s}$, lớn hơn giá trị của Millikan 0,43 phần trăm.
+$\eta = \qty{1.832e-5}{Pa s}$, lớn hơn giá trị của Millikan 0,43 phần trăm. Mọi giọt đều dùng cùng một giá trị $\eta$, nên sai số này làm cả 58 giá trị dịch đi theo cùng một hệ số và không làm tăng độ phân tán.
 :::
 
 ::: hint exr:chg-viscosity

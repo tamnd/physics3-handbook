@@ -23,7 +23,7 @@ H = 0.32                       # the height of a bar
 
 ALT = ("A horizontal log scale of force ratios from 1 to 10 to the 40. A long bar for two protons reaches 1.24 times "
        "10 to the 36. A longer bar for two electrons reaches 4.2 times 10 to the 42, beyond the scale end with an "
-       "arrow. Markers for scale show 10 to the 9 and 10 to the 18.")
+       "arrow. Labelled ticks mark 1, 10 to the 10, 10 to the 20, 10 to the 30 and 10 to the 40.")
 
 
 @figure("e1-01-electric-gravity", size=(FULL, 1.45), alt=ALT)

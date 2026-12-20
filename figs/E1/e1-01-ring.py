@@ -59,9 +59,9 @@ def ring(a, b):
         a.arrow(Q, tip, color=FORCE, width=style.VECTOR)
     for i in range(8):
         t = 2 * math.pi * i / 8
-        charge(a, (R * math.cos(t), FLAT * R * math.sin(t)), 0.17, +1, size="tiny")
-    charge(a, Q, 0.2, +1, size="tiny")
-    a.label((Q[0] + 0.19, Q[1] - 0.07), "Q", pos=-20, gap=4)
+        charge(a, (R * math.cos(t), FLAT * R * math.sin(t)), 0.21, +1)
+    charge(a, Q, 0.24, +1)
+    a.label((Q[0] + 0.23, Q[1] - 0.08), "Q", pos=-20, gap=4)
     a.caption = "a ring of charges"
     # (b) the axial force
     f = Frame(b, (0, 4.3), (0, 0.5), (0, 0, 5.0, 3.0))

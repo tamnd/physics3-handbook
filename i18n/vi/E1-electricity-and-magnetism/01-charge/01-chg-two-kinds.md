@@ -1,7 +1,7 @@
 ---
 title: Hai loại điện tích
 source: content/E1-electricity-and-magnetism/01-charge/01-chg-two-kinds.md
-source_hash: "00765ca0"
+source_hash: "608cdbee"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ Lấy một cuộn băng dính trong. Dán một dải dài khoảng $\qty{15}{c
 @fig:chg-tape-test cho thấy ba kết quả đầu. Chúng tuân theo một quy tắc. Có hai loại của một thứ gì đó, ta gọi là loại T và loại B. Hai vật cùng loại đẩy nhau, và hai vật khác loại hút nhau. Một vật không mang loại nào, như ngón tay của bạn, bị cả hai loại hút. Chúng ta quay lại kết quả cuối này ở @sec:chg-conductors, vì đó chính là [quả bóng bay trên tường]{.idx} ở dạng nhỏ hơn.
 
 ::: figure fig:chg-tape-test {fig=e1-01-tape-test width=1 alt="Three panels of hanging tape strips. In the first panel two T strips bend away from each other. In the second panel two B strips bend away from each other. In the third panel a T strip and a B strip bend towards each other. Arrows show the force on each strip."}
-Các thí nghiệm với băng dính. Hai dải T đẩy nhau, hai dải B cũng vậy. Một dải T và một dải B hút nhau. Mỗi dải cũng hút ngón tay, vốn không mang điện tích.
+Các thí nghiệm với băng dính. Hai dải T đẩy nhau, hai dải B cũng vậy. Một dải T và một dải B hút nhau.
 :::
 
 Có thể có loại thứ ba không? Nếu có, sẽ có một dải mới nào đó đẩy cả T lẫn B, hoặc hút cả T lẫn B và đẩy chính loại của nó. Trong hơn hai trăm năm thí nghiệm với đủ loại vật liệu, chưa ai tìm thấy loại thứ ba. Mọi vật tích điện đều hoặc giống T, hoặc giống B.
@@ -36,9 +36,9 @@ Coulomb là một điện tích lớn so với một vật cọ xát. Một qu�
 
 Cọ xát, hoặc chỉ cần tiếp xúc chặt rồi tách ra, hai vật liệu khác nhau làm một vật trở thành dương và vật kia trở thành âm. Đây là **hiệu ứng ma sát điện** (từ tiếng Hi Lạp *tribein*, nghĩa là cọ xát). Các dải băng dính tích điện theo cùng cách đó: lớp keo của dải trên chạm vào mặt lưng của dải dưới, và hai dải tách ra với điện tích trái dấu.
 
-Các nhà thực nghiệm xếp vật liệu thành một [dãy ma sát điện]{.idx}, @fig:chg-triboelectric. Khi hai vật liệu tiếp xúc rồi tách ra, vật liệu đứng cao hơn trong dãy thường nhận điện tích dương. Thuỷ tinh cọ với lụa trở thành dương, và quả bóng bay cọ với tóc trở thành âm. Hãy dùng dãy này cẩn thận. Những thay đổi nhỏ ở bề mặt, ở độ ẩm và ở cách cọ có thể đổi thứ tự của hai vật liệu đứng cạnh nhau, và hai mẩu của cùng một vật liệu có thể làm nhau tích điện. Vật lí của sự [nhiễm điện do tiếp xúc]{.idx key="nhiễm điện!do tiếp xúc"} vẫn là một câu hỏi mở [@lacks2019].
+Các nhà thực nghiệm xếp vật liệu thành một [dãy ma sát điện]{.idx}, @fig:chg-triboelectric. Khi hai vật liệu tiếp xúc rồi tách ra, vật liệu đứng cao hơn trong dãy thường nhận điện tích dương. Hãy dùng dãy này cẩn thận. Những thay đổi nhỏ ở bề mặt, ở độ ẩm và ở cách cọ có thể đổi thứ tự của hai vật liệu đứng cạnh nhau, và hai mẩu của cùng một vật liệu có thể làm nhau tích điện. Vật lí của sự [nhiễm điện do tiếp xúc]{.idx key="nhiễm điện!do tiếp xúc"} vẫn là một câu hỏi mở [@lacks2019].
 
-::: figure fig:chg-triboelectric {fig=e1-01-triboelectric width=1 alt="A vertical ladder of materials. From the top, the positive end: glass, human hair, nylon, wool, silk, paper, cotton, rubber, polyester, polyethylene, PVC, PTFE at the bottom, the negative end. An example below shows that hair rubbed with a balloon becomes positive and the balloon negative."}
+::: figure fig:chg-triboelectric {fig=e1-01-triboelectric width=1 alt="A vertical ladder of materials. From the top, the positive end: glass, human hair, nylon, wool, silk, paper, cotton, rubber, polyester, polyethylene, PVC, PTFE at the bottom, the negative end. An example on the right shows that hair rubbed with a balloon becomes positive and the balloon negative."}
 Một dãy ma sát điện. Khi hai vật liệu tiếp xúc rồi tách ra, vật liệu đứng cao hơn trong dãy thường trở thành dương và vật liệu thấp hơn trở thành âm. Tóc và quả bóng cao su: tóc trở thành dương, quả bóng trở thành âm. Thứ tự thay đổi đôi chút từ phòng thí nghiệm này sang phòng thí nghiệm khác [@lacks2019].
 :::
 

@@ -13,7 +13,7 @@ from _e1_01 import rod, sign
 from phb.figlib import FULL, figure, style, tint
 
 TOP = 1.15         # the centre of the ball
-RB = 0.22          # the radius of the ball
+RB = 0.3           # the radius of the ball
 JOINT = -0.9       # where the leaves hang from the rod
 LEAF = 0.85        # the length of a leaf
 
@@ -37,8 +37,8 @@ def scope(c, angle, ball=0, leaves=0):
             m = ((tip[0]) * 0.55 + s * 0.17, JOINT + (tip[1] - JOINT) * 0.55)
             sign(c, m, leaves)
     if ball:
-        sign(c, (-0.11, TOP + 0.02), ball, size="scriptsize")
-        sign(c, (0.11, TOP + 0.02), ball, size="scriptsize")
+        sign(c, (-0.14, TOP + 0.02), ball, size="small")
+        sign(c, (0.14, TOP + 0.02), ball, size="small")
 
 
 ALT = ("Three panels of a foil electroscope: a metal ball on a rod through an insulating stopper into a jar, with "

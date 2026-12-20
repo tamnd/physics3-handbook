@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: điện tích trên một quả bóng bay"
 source: content/E1-electricity-and-magnetism/01-charge/07-chg-balloon-lab.md
-source_hash: "bd9a4cc9"
+source_hash: "b9a8f603"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Cách bố trí. Hai quả bóng bay giống nhau treo vào cùng một điểm.
 
 *Các bước.*
 
-1. Thổi hai quả bóng bay to bằng nhau rồi buộc lại. Cân từng quả. Cân chỉ trọng lượng của lớp cao su trừ đi [lực đẩy Archimedes]{.idx key="lực đẩy Archimedes!của không khí"} của không khí; đó chính là lực hướng xuống mà bạn cần.
+1. Thổi hai quả bóng bay to bằng nhau rồi buộc lại. Cân từng quả. Số chỉ $m$ của cân cho $mg$, trọng lượng của quả bóng trừ đi [lực đẩy Archimedes]{.idx key="lực đẩy Archimedes!của không khí"} của không khí. Đây là hợp lực hướng xuống tác dụng lên quả bóng trong phòng, và đó chính là lực mà bạn cần.
 2. Buộc một sợi chỉ vào mỗi quả bóng và dán hai đầu tự do vào cùng một điểm dưới một cái kệ, sao cho hai quả bóng treo cạnh nhau và chạm nhau. Đo $L$, khoảng cách từ điểm treo đến tâm của mỗi quả bóng.
 3. Cọ toàn bộ bề mặt của mỗi quả bóng bằng len, với số lần cọ như nhau cho cả hai quả. Để chúng treo tự do. Chúng đẩy nhau ra xa rồi đứng yên.
 4. Giữ cây thước phía sau hai quả bóng, trong mặt phẳng của chúng, và chụp ảnh từ khoảng cách ít nhất $\qty{2}{m}$, ở độ cao của hai tâm. Đọc $d$, khoảng cách giữa hai tâm, trên tấm ảnh.
@@ -30,10 +30,10 @@ Bóng bay và các mảnh vỡ của chúng có thể làm trẻ nhỏ bị hóc
 
 ## Phân tích
 
-Mỗi quả bóng đứng yên, nên ba lực tác dụng lên nó có tổng bằng không, @fig:chg-balloon-fbd. Thành phần thẳng đứng của lực căng giữ trọng lượng, $T\cos\theta = mg$. Thành phần nằm ngang cân bằng với lực đẩy điện, $T\sin\theta = F$. Chia phương trình thứ hai cho phương trình thứ nhất:
+Mỗi quả bóng đứng yên, nên ba lực tác dụng lên nó có tổng bằng không, @fig:chg-balloon-fbd. Thành phần thẳng đứng của lực căng giữ trọng lượng, $F_T\cos\theta = mg$. Thành phần nằm ngang cân bằng với lực đẩy điện, $F_T\sin\theta = F$. Chia phương trình thứ hai cho phương trình thứ nhất:
 
-::: figure fig:chg-balloon-fbd {fig=e1-01-balloon-fbd width=1 alt="Left: the free-body diagram of the right balloon, with the tension T along the thread at angle theta to the vertical, the weight mg straight down, and the electric force F horizontal to the right. Right: the three forces drawn tip to tail form a closed right triangle, with mg vertical, F horizontal and T as the hypotenuse, and the angle theta between T and the vertical."}
-(a) Các lực tác dụng lên quả bóng bên phải: lực căng $T$ của sợi chỉ, trọng lượng $mg$ và lực đẩy Coulomb $F$ của quả bóng kia. (b) Khi đứng yên, ba lực có tổng bằng không, nên chúng tạo thành một tam giác khép kín, và $\tan\theta = F/(mg)$.
+::: figure fig:chg-balloon-fbd {fig=e1-01-balloon-fbd width=1 alt="Left: the free-body diagram of the right balloon, with the tension F_T along the thread at angle theta to the vertical, the weight mg straight down, and the electric force F horizontal to the right. Right: the three forces drawn tip to tail form a closed right triangle, with mg vertical, F horizontal and F_T as the hypotenuse, and the angle theta between F_T and the vertical."}
+(a) Các lực tác dụng lên quả bóng bên phải: lực căng $F_T$ của sợi chỉ, trọng lượng $mg$ và lực đẩy Coulomb $F$ của quả bóng kia. (b) Khi đứng yên, ba lực có tổng bằng không, nên chúng tạo thành một tam giác khép kín, và $\tan\theta = F/(mg)$.
 :::
 
 $$
@@ -68,11 +68,11 @@ $$ {#eq:chg-balloon-error}
 
 Với $\delta d = \qty{1}{cm}$, $\delta m = \qty{0.1}{g}$ và $\delta L = \qty{1}{cm}$, ba số hạng lần lượt là 3,8 phần trăm, 1,7 phần trăm và 0,5 phần trăm, và $\delta q / q$ vào khoảng 4 phần trăm.
 
-Mô hình là một nguồn sai số lớn hơn. Điện tích không nằm ở tâm mỗi quả bóng: nó nằm trên phần cao su đã cọ xát. Hai điện tích đẩy nhau về hai phía xa, nên khoảng cách thật giữa các điện tích lớn hơn $d$. Mỗi quả bóng cũng làm quả kia phân cực một chút (@sec:chg-conductors), và điện tích thoát đi trong lúc đo. Độ phân tán của năm lần đo cho thấy việc cọ xát thay đổi bao nhiêu từ lần này sang lần khác. Gộp lại, các yếu tố này giới hạn độ chính xác của kết quả ở khoảng 20 phần trăm. Hãy báo cáo $q$ là giá trị trung bình của các lần đo, kèm độ bất định lớn hơn trong hai độ bất định.
+Mô hình là một nguồn sai số lớn hơn. Điện tích không nằm ở tâm mỗi quả bóng: nó nằm trên phần cao su đã cọ xát, và không di chuyển được trên lớp cao su. Nhưng mỗi quả bóng có thể xoay trên sợi chỉ cho đến khi phía mang nhiều điện tích hơn quay ra xa quả bóng kia, nên khoảng cách thật giữa các điện tích có thể lớn hơn $d$. Mỗi quả bóng cũng làm quả kia phân cực một chút (@sec:chg-conductors), và điện tích thoát đi trong lúc đo. Độ phân tán của năm lần đo cho thấy việc cọ xát thay đổi bao nhiêu từ lần này sang lần khác. Gộp lại, các yếu tố này giới hạn độ chính xác của kết quả ở khoảng 20 phần trăm. Hãy báo cáo $q$ là giá trị trung bình của các lần đo, kèm độ bất định lớn hơn trong hai độ bất định.
 
 ## Kiểm tra bằng không khí
 
-$\qty{0.33}{µC}$ có hợp lí không? Không khí thôi là vật cách điện khi điện tích trên một bề mặt quá dày đặc: [tia lửa điện]{.idx} phóng ra. Với không khí khô, điều này xảy ra ở gần $\qty{2.7e-5}{C/m^2}$ (Chương 4 giải thích con số này). Một quả bóng bán kính $\qty{12}{cm}$ có diện tích bề mặt $4\pi r^2 = \qty{0.18}{m^2}$, nên nó giữ được nhiều nhất khoảng $\qty{4.9}{µC}$. Điện tích đo được bằng 7 phần trăm giới hạn đó, và chỉ phần đã cọ xát của quả bóng giữ nó, nên điện tích ở phía đã cọ xát dày đặc hơn mức trung bình nhưng vẫn dưới giới hạn. Kết quả vượt qua phép kiểm tra.
+$\qty{0.33}{µC}$ có hợp lí không? Không khí thôi là vật cách điện khi điện tích trên một bề mặt quá dày đặc: [tia lửa điện]{.idx} phóng ra. Với không khí khô, điều này xảy ra ở gần $\qty{2.7e-5}{C/m^2}$ (Chương 2 giải thích con số này). Một quả bóng bán kính $\qty{12}{cm}$ có diện tích bề mặt $4\pi r^2 = \qty{0.18}{m^2}$, nên nó giữ được nhiều nhất khoảng $\qty{4.9}{µC}$. Điện tích đo được bằng 7 phần trăm giới hạn đó. Dù toàn bộ điện tích nằm trên một phần tư bề mặt, mật độ của nó cũng chỉ vào khoảng 27 phần trăm giới hạn. Kết quả vượt qua phép kiểm tra.
 
 ::: check chk:chg-balloon-lab
 1. Trong @ex:chg-balloon-data, hai quả bóng nhận điện tích gấp đôi. $d$ có tăng gấp đôi không? Dùng $q \approx \sqrt{mg/(2kL)}\, d^{3/2}$.
