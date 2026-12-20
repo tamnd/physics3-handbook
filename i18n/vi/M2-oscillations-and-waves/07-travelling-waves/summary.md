@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/M2-oscillations-and-waves/07-travelling-waves/summary.md
-source_hash: "6c30f05c"
+source_hash: "c7192d56"
 translator: agent:m1ch10
 reviewed_by: ""
 ---

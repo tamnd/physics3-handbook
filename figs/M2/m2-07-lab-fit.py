@@ -49,6 +49,6 @@ def labfit(a, b):
            yticklabels=["0.92", "0.94", "0.96", "0.98", "1.00"], xat=0.9)
     b.segment(g(0.5, 1.0), g(4.5, 1.0), color="muted", width=style.CTRL)
     b.segment(g(0.5, Q_MEAN), g(4.5, Q_MEAN), color="ink", width=style.CTRL, dash="dashed")
-    b.text(g(4.5, Q_MEAN), "mean", pos="above left", gap=2)
+    b.text(g(1.5, Q_MEAN), "mean", pos="below", gap=3)
     g.errorbars([1, 2, 3, 4], Q, yerr=SIG_Q)
     b.caption = "the loss"

@@ -18,7 +18,7 @@ The second test uses the first condition at the join, $1 + \mathcal{R} = \mathca
 
 The third test is free of the loss. Divide $\mathcal{R}$ by $\mathcal{T}$:
 $$ \frac{\mathcal{R}}{\mathcal{T}} = \frac{Z_1 - Z_2}{2Z_1} , \qquad\text{so}\qquad \frac{Z_2}{Z_1} = 1 - 2\,\frac{\mathcal{R}}{\mathcal{T}} . $$ {#eq:trw-lab-ratio}
-A loss that makes both pulses smaller by the same factor does not change the ratio. So the video alone gives $Z_2/Z_1$, which you can compare with the kitchen scale.
+A loss that makes both pulses smaller by the same factor does not change the ratio. So the video by itself gives $Z_2/Z_1$, which you can compare with the kitchen scale.
 
 Two parts of the set-up need care. The first is the join. A heavy knot is a small mass on the string, and a mass reflects a short pulse even between two equal ropes (@exr:trw-bead). Join the ends of the ropes with a short loop of strong thread, not with a knot of the ropes. A loop of thread adds about \qty{0.1}{g}. The second is the length of the pulse. At the mark $M_1$ the incident pulse must pass before the reflected pulse comes back, so the pulse must be shorter than \qty{1.60}{m}. A sharp blow with the side of the hand gives a pulse that lasts about \qty{20}{ms}. On the fastest rope of the run below, at \qty{44.7}{m/s}, it is about \qty{0.9}{m} long.
 
@@ -34,7 +34,7 @@ At 240 frames per second the pulse on the fastest rope moves \qty{0.19}{m} from 
 1. Weigh each rope on the kitchen scale and measure its length. Its mass divided by its length is $\mu$.
 2. Join the end of the light cord to the end of the clothesline with a short loop of thread. Tie the free end of the light cord to the door handle. Lay the broom handle across the backs of two chairs, about \qty{5.5}{m} from the door, at the height of the handle. Lay the clothesline over it and tie the bag to its end.
 3. Fill the bag with \qty{2}{L} of water. The tension is then about \qty{20}{N}, but you do not need its value.
-4. Put two strips of tape on the floor under the ropes, $M_1$ and $M_2$, each \qty{0.80}{m} from the join. Tape the metre stick upright to a chair just behind the join.
+4. Put two strips of tape on the floor under the ropes, $M_1$ and $M_2$, each \qty{0.80}{m} from the join. Tape the metre stick upright to a chair close behind the join.
 5. Set the phone on the books, about \qty{2.5}{m} to the side of the ropes, so that $M_1$, $M_2$ and the metre stick are in the picture. Start a slow-motion video.
 6. Strike the light cord sharply with the side of your hand, about \qty{1}{m} from the door. Send five pulses, a few seconds apart.
 7. Strike the clothesline in the same way, about \qty{1}{m} from the broom handle, and send five more pulses.
@@ -51,7 +51,7 @@ Tie the rope to the door handle well, and check that the broom handle holds the 
 
 *Simulated readings.* The readings in the table of this section are simulated readings, not a measurement. They were computed from @eq:trw-coefficients, with a loss of 4 percent of the height over \qty{1.60}{m} of rope and a random error of about \qty{0.4}{mm} in each mean height. Make your own runs and use your own numbers.
 
-In the simulated run the kitchen scale gives \qty{0.0200}{kg/m} for the light cord, \qty{0.0800}{kg/m} for the clothesline and \qty{0.0100}{kg/m} for the thin cord. The table gives, for each join and each side, the ratio $Z_2/Z_1 = \sqrt{\mu_2/\mu_1}$ from the scale, and the mean heights of five pulses: $h_\mathrm{i}$ for the incident pulse, $h_\mathrm{r}$ for the reflected pulse and $h_\mathrm{t}$ for the transmitted pulse. A height below the rope at rest is negative. The measured coefficients are $\mathcal{R} = h_\mathrm{r}/h_\mathrm{i}$ and $\mathcal{T} = h_\mathrm{t}/h_\mathrm{i}$. The last two columns give the prediction of @eq:trw-coefficients.
+In the simulated run the kitchen scale gives \qty{0.0200}{kg/m} for the light cord, \qty{0.0800}{kg/m} for the clothesline and \qty{0.0100}{kg/m} for the thin cord. For each join and each side, the table gives the ratio $Z_2/Z_1 = \sqrt{\mu_2/\mu_1}$ from the scale. It also gives the mean heights of five pulses: $h_\mathrm{i}$ for the incident pulse, $h_\mathrm{r}$ for the reflected pulse and $h_\mathrm{t}$ for the transmitted pulse. A height below the rope at rest is negative. The measured coefficients are $\mathcal{R} = h_\mathrm{r}/h_\mathrm{i}$ and $\mathcal{T} = h_\mathrm{t}/h_\mathrm{i}$. The last two columns give the prediction of @eq:trw-coefficients.
 
 | pulse from, into | $Z_2/Z_1$ | $h_\mathrm{i}$ (mm) | $h_\mathrm{r}$ (mm) | $h_\mathrm{t}$ (mm) | $\mathcal{R}$ | $\mathcal{T}$ | predicted $\mathcal{R}$ | predicted $\mathcal{T}$ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |

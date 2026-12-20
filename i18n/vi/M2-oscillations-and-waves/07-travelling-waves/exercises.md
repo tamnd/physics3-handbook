@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/M2-oscillations-and-waves/07-travelling-waves/exercises.md
-source_hash: "7ec85e7c"
+source_hash: "626dfbe4"
 translator: agent:m1ch10
 reviewed_by: ""
 ---

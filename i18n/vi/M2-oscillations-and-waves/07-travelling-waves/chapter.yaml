@@ -1,9 +1,9 @@
 source: content/M2-oscillations-and-waves/07-travelling-waves/chapter.yaml
-source_hash: "a0e80c11"
+source_hash: "473f54a7"
 translator: agent:m1ch10
 reviewed_by: ""
 title: Sóng chạy và năng lượng
-budget: 26
+budget: 44
 concepts: [wave-energy-density, wave-power, intensity, mechanical-impedance, reflection-coefficient, transmission-coefficient, impedance-matching]
 figures: [m2-07-opening, m2-07-predict, m2-07-stretch-piece, m2-07-energy-pulse, m2-07-energy-harmonic, m2-07-end-force, m2-07-power-scaling, m2-07-drive-end, m2-07-join-pulses, m2-07-rt-ratio, m2-07-energy-fractions, m2-07-fixed-end, m2-07-free-end, m2-07-dashpot-end, m2-07-ultrasound-gel, m2-07-quarter-layer, m2-07-gradual]
 sims: [join, string]

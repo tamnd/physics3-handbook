@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: một xung tại một chỗ nối"
 source: content/M2-oscillations-and-waves/07-travelling-waves/06-trw-rope-join.md
-source_hash: "00000000"
+source_hash: "29151f81"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Hai phần của cách bố trí cần cẩn thận. Phần thứ nhất là ch�
 1. Cân mỗi sợi dây trên cân nhà bếp và đo chiều dài của nó. Khối lượng của nó chia cho chiều dài của nó là $\mu$.
 2. Nối đầu của sợi dây nhẹ với đầu của sợi dây phơi bằng một vòng chỉ ngắn. Buộc đầu tự do của sợi dây nhẹ vào tay nắm cửa. Đặt cán chổi ngang trên lưng hai cái ghế, cách cửa khoảng \qty{5.5}{m}, ở độ cao của tay nắm. Vắt sợi dây phơi qua nó và buộc túi vào đầu dây.
 3. Đổ \qty{2}{L} nước vào túi. Khi đó lực căng vào khoảng \qty{20}{N}, nhưng bạn không cần giá trị của nó.
-4. Dán hai dải băng dính trên sàn dưới các sợi dây, $M_1$ và $M_2$, mỗi dải cách chỗ nối \qty{0.80}{m}. Dán thước mét đứng thẳng vào một cái ghế ngay phía sau chỗ nối.
+4. Dán hai dải băng dính trên sàn dưới các sợi dây, $M_1$ và $M_2$, mỗi dải cách chỗ nối \qty{0.80}{m}. Dán thước mét đứng thẳng vào một cái ghế sát phía sau chỗ nối.
 5. Đặt điện thoại trên chồng sách, cách các sợi dây khoảng \qty{2.5}{m} về một bên, sao cho $M_1$, $M_2$ và thước mét nằm trong khung hình. Bắt đầu quay một video chậm.
 6. Đánh mạnh vào sợi dây nhẹ bằng cạnh bàn tay, cách cửa khoảng \qty{1}{m}. Gửi năm xung, cách nhau vài giây.
 7. Đánh vào sợi dây phơi theo cùng cách, cách cán chổi khoảng \qty{1}{m}, và gửi thêm năm xung.
