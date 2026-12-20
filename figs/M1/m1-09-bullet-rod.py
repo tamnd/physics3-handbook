@@ -10,10 +10,11 @@ from _m1_09 import wall
 
 W, D, T = 0.90, 0.80, 0.045
 
-ALT = ("Two panels, a door seen from above with its hinge at O on a wall at the left. Left: the door lies along the "
-       "wall line to the right; a small bullet below it moves up toward it, with an arrow v, and will hit at the "
-       "distance d from the hinge. Right: the door has turned up by an angle with the bullet stuck in it; a curved "
-       "arrow omega shows the turn, and an arrow F h at the hinge shows the push of the hinge.")
+ALT = ("Two panels, a door seen from above with its hinge at O on a wall at the left. Left: the door sticks out "
+       "to the right from the hinge, at right angles to the wall; a small bullet below it moves up toward it, with "
+       "an arrow v, and will hit at the distance d from the hinge. Right: the door has turned up by an angle with "
+       "the bullet stuck in it; a curved arrow omega shows the turn, and an arrow F h at the hinge shows the push "
+       "of the hinge.")
 
 
 def door(c, ang):

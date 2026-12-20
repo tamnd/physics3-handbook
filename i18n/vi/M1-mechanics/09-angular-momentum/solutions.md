@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/M1-mechanics/09-angular-momentum/solutions.md
-source_hash: "2410cb1d"
+source_hash: "d2532264"
 translator: agent:m1ch09
 reviewed_by: ""
 ---
@@ -62,11 +62,11 @@ Trong mặt phẳng, $L_z = m(xv_y - yv_x)$.
 
 (b) $v_2 = r_1v_1/r_2 = 0{,}40\times2{,}0/0{,}10\ \mathrm{m/s} = \qty{8.0}{m/s}$. $K_1 = \tfrac12\times0{,}20\times2{,}0^2\ \mathrm{J} = \qty{0.40}{J}$ và $K_2 = \tfrac12\times0{,}20\times8{,}0^2\ \mathrm{J} = \qty{6.4}{J}$.
 
-(c) Ở bán kính $r$, $v = L/(mr)$, nên $T = mv^2/r = L^2/(mr^3)$. Vật trượt chuyển động vào trong, cùng chiều với lực căng, nên lực căng thực hiện công dương
+(c) Ở bán kính $r$, $v = L/(mr)$, nên $F_T = mv^2/r = L^2/(mr^3)$. Vật trượt chuyển động vào trong, cùng chiều với lực căng, nên lực căng thực hiện công dương
 $$ W = \int_{r_2}^{r_1} \frac{L^2}{mr^3}\,\mathrm{d}r = \frac{L^2}{2m}\left(\frac{1}{r_2^2} - \frac{1}{r_1^2}\right) . $$
 Với $L = 0{,}20\times0{,}40\times2{,}0\ \mathrm{kg\,m^2/s} = \qty{0.16}{kg m^2/s}$, $W = (0{,}16^2/0{,}40)\times(100 - 6{,}25)\ \mathrm{J} = \qty{6.0}{J}$, đúng bằng $K_2 - K_1$. Tay bạn cung cấp năng lượng này.
 
-(d) $T = 0{,}20\times8{,}0^2/0{,}10\ \mathrm{N} = \qty{128}{N}$, khoảng $\qty{1.3e2}{N}$: gấp 64 lần giá trị $\qty{2.0}{N}$ lúc đầu.
+(d) $F_T = 0{,}20\times8{,}0^2/0{,}10\ \mathrm{N} = \qty{128}{N}$, khoảng $\qty{1.3e2}{N}$: gấp 64 lần giá trị $\qty{2.0}{N}$ lúc đầu.
 :::
 
 ::: answer exr:hurricane-l
@@ -76,7 +76,7 @@ Với $L = 0{,}20\times0{,}40\times2{,}0\ \mathrm{kg\,m^2/s} = \qty{0.16}{kg m^2
 ::: solution exr:hurricane-l
 (a) $M = \rho\pi R^2h \approx 1\times\pi\times(2{,}5\times10^{5})^2\times10^{4}\ \mathrm{kg} \approx \qty{2e15}{kg}$. Một đĩa đồng chất quay như vật rắn có $L = \tfrac12 MR^2\omega = \tfrac12 MRv \approx \tfrac12\times2\times10^{15}\times2{,}5\times10^{5}\times25\ \mathrm{kg\,m^2/s} \approx \qty{6e21}{kg m^2/s}$.
 
-(b) Chuyển động tự quay của Trái Đất có $\qty{5.9e33}{kg m^2/s}$, nên cơn bão lấy đi khoảng $1\times10^{-12}$ của lượng đó. Mômen quán tính của phần rắn của Trái Đất không đổi, nên $\omega$ giảm cùng một tỉ lệ, và ngày dài thêm $10^{-12}\times86\,164\ \mathrm{s} \approx \qty{1e-7}{s}$. Các phép đo tốt nhất của độ dài ngày có độ bất định khoảng $10^{-5}\ \mathrm{s}$, lớn hơn một trăm lần. Toàn bộ khí quyển thì khác: sự thay đổi của gió trong khí quyển làm độ dài ngày thay đổi đến khoảng một mili giây trong một năm.
+(b) Chuyển động tự quay của Trái Đất có $\qty{5.9e33}{kg m^2/s}$, nên cơn bão lấy đi khoảng $1\times10^{-12}$ của lượng đó. Mômen quán tính của phần rắn của Trái Đất không đổi, nên $\omega$ giảm cùng một tỉ lệ, và ngày dài thêm $10^{-12}\times86\,164\ \mathrm{s} \approx \qty{1e-7}{s}$. Độ dài của một ngày được đo với độ bất định khoảng $\qty{4e-5}{s}$ (@lab:length-of-day), lớn hơn vài trăm lần. Toàn bộ khí quyển thì khác: sự thay đổi của gió trong khí quyển làm độ dài ngày thay đổi đến khoảng một mili giây trong một năm.
 :::
 
 ::: answer exr:disc-drop
@@ -122,7 +122,7 @@ theo định lí trục song song cho thanh. Vậy $\omega = 0{,}227/0{,}106\ \m
 ::: solution exr:helicopter-tail
 (a) Công suất là $P = \tau\omega$, nên $\tau = P/\omega = 600\,000/30\ \mathrm{N\,m} = \qty{2.0e4}{N m}$. Khi bay ổn định, lực cản của không khí lên các cánh quạt gây ra một mômen bằng như vậy theo chiều ngược lại, và $\omega$ không đổi.
 
-(b) Động cơ đẩy lên cánh quạt và, theo định luật III, đẩy lên thân với mômen ngược chiều. Không khí gần như không gây mômen lên thân đối với trục thẳng đứng, nên thân sẽ quay theo chiều ngược với cánh quạt. Mômen động lượng toàn phần của cánh quạt và thân đối với trục thẳng đứng sẽ vẫn bằng không.
+(b) Động cơ tác dụng lên cánh quạt và, theo định luật III, tác dụng lên thân một mômen ngược chiều. Không khí gần như không gây mômen lên thân đối với trục thẳng đứng, nên thân sẽ quay theo chiều ngược với cánh quạt. Mômen động lượng toàn phần của cánh quạt và thân đối với trục thẳng đứng sẽ vẫn bằng không.
 
 (c) Cánh quạt đuôi phải gây ra một mômen $\qty{2.0e4}{N m}$ đối với trục của cánh quạt chính: $F = \tau/d = 2{,}0\times10^{4}/7{,}5\ \mathrm{N} = \qty{2.7}{kN}$. Phi công thay đổi lực này bằng bàn đạp để quay trực thăng sang trái hoặc sang phải.
 :::
@@ -174,7 +174,7 @@ và trục quay hết một vòng trong $2\pi/\Omega = \qty{2.7}{s}$.
 $$ I\Omega - I_\mathrm{w}\omega = I_\mathrm{w}\omega , \qquad \Omega = \frac{2I_\mathrm{w}\omega}{I} = \frac{2\times2.4}{3.0}\ \mathrm{rad/s} = \qty{1.6}{rad/s} . $$
 $\Omega$ dương: bạn quay ngược chiều kim đồng hồ khi nhìn từ trên xuống, cùng chiều quay ban đầu của bánh xe.
 
-(b) $K = \tfrac12 I\Omega^2 = \tfrac12\times3{,}0\times1{,}6^2\ \mathrm{J} = \qty{3.8}{J}$. Năng lượng quay của bánh xe vẫn như lúc đầu, nên hai cánh tay bạn đã thực hiện công này. Trong khi bạn xoay trục, bánh xe đẩy ngược lại lên tay bạn, như trong @exr:gyro-hands, và hai cánh tay bạn chuyển động ngược với lực đẩy này.
+(b) $K = \tfrac12 I\Omega^2 = \tfrac12\times3{,}0\times1{,}6^2\ \mathrm{J} = \qty{3.8}{J}$. Năng lượng quay của bánh xe vẫn như lúc đầu, nên hai cánh tay bạn đã thực hiện công này. Trong khi bạn xoay trục, bánh xe đẩy ngược lại vào tay bạn, như trong @exr:gyro-hands, và hai cánh tay bạn chuyển động ngược với lực đẩy này.
 
 (c) Khi trục nằm ngang, chuyển động quay của bánh xe không có thành phần thẳng đứng, nên $I\Omega = I_\mathrm{w}\omega$ và $\Omega = 2{,}4/3{,}0\ \mathrm{rad/s} = \qty{0.80}{rad/s}$.
 
@@ -182,7 +182,7 @@ $\Omega$ dương: bạn quay ngược chiều kim đồng hồ khi nhìn từ tr
 :::
 
 ::: answer exr:dumbbell-bearings
-(a) $\qty{0.20}{kg m^2/s}$ dọc theo trục và $\qty{0.35}{kg m^2/s}$ vuông góc với trục. (b) $\qty{6.9}{N m}$. (c) $\qty{14}{N}$, ngược chiều nhau, khoảng 1,4 lần trọng lượng của hai quả cầu. (d) $\alpha = 0$ và $\alpha = \qty{90}{°}$.
+(a) $\qty{0.20}{kg m^2/s}$ dọc theo trục và $\qty{0.35}{kg m^2/s}$ vuông góc với trục. (b) $\qty{6.9}{N m}$. (c) $\qty{14}{N}$, ngược chiều nhau, khoảng 1,4 lần trọng lượng của hai quả cầu. (d) Bằng không khi $\alpha = 0$ và $\alpha = \qty{90}{°}$, lớn nhất khi $\alpha = \qty{45}{°}$. Mômen lực như nhau tại $\alpha$ và tại $\qty{90}{°} - \alpha$.
 :::
 
 ::: hint exr:dumbbell-bearings
@@ -198,9 +198,9 @@ Quả cầu kia ở $-\mathbf{r}$ với $-\mathbf{v}$ và cho cùng một vectơ
 $$ \tau = \omega L_\perp = 2ma^2\omega^2\sin\alpha\cos\alpha = 20\times0.346\ \mathrm{N\,m} = \qty{6.9}{N m} . $$
 Mômen lực vuông góc với trục và với mặt phẳng của thanh, và nó quay cùng với thanh.
 
-(c) Hai ổ trục tạo ra hai lực $F$ bằng nhau và ngược chiều, cách nhau $2b$, nên $F = \tau/(2b) = 6{,}93/0{,}50\ \mathrm{N} = \qty{14}{N}$. Trục quay đẩy lên mỗi ổ trục một lực ngược lại, lực này quay cùng với thanh và làm ổ trục rung với tần số quay của trục. Trọng lượng của hai quả cầu là $2\times0{,}50\times9{,}81\ \mathrm{N} = \qty{9.8}{N}$, nên lực này khoảng 1,4 lần trọng lượng, và nó tăng theo $\omega^2$.
+(c) Hai ổ trục tạo ra hai lực $F$ bằng nhau và ngược chiều, cách nhau $2b$, nên $F = \tau/(2b) = 6{,}93/0{,}50\ \mathrm{N} = \qty{14}{N}$. Trục quay tác dụng lên mỗi ổ trục một lực ngược lại, lực này quay cùng với thanh và làm ổ trục rung với tần số quay của trục. Trọng lượng của hai quả cầu là $2\times0{,}50\times9{,}81\ \mathrm{N} = \qty{9.8}{N}$, nên lực này khoảng 1,4 lần trọng lượng, và nó tăng theo $\omega^2$.
 
-(d) $\sin\alpha\cos\alpha = 0$ khi $\alpha = 0$ và khi $\alpha = \qty{90}{°}$. Khi đó $\mathbf{L}$ nằm dọc theo trục. Một bánh xe có khối lượng phân bố cân bằng quanh trục, tức là nó đứng yên ở bất kì vị trí nào bạn đặt khi không quay, vẫn có thể có $\mathbf{L}$ không cùng phương với $\boldsymbol{\omega}$. Khi đó trục cần một mômen lực xoay ở mỗi vòng quay, và bánh xe rung khi chạy nhanh. Phép cân bằng động gắn thêm những khối lượng nhỏ để $\mathbf{L}$ nằm dọc theo trục.
+(d) Mômen lực tỉ lệ với $\sin\alpha\cos\alpha = \tfrac12\sin2\alpha$. Giá trị này bằng không khi $\alpha = 0$ và khi $\alpha = \qty{90}{°}$, lúc đó $L_\perp = 0$. Nó lớn nhất khi $\alpha = \qty{45}{°}$, lúc đó $\tau = ma^2\omega^2 = \qty{8.0}{N m}$. Nó có cùng giá trị tại $\alpha$ và tại $\qty{90}{°} - \alpha$, nên quả tạ của @ex:tilted-dumbbell ở góc $\qty{60}{°}$ cần cùng một mômen lực, $\qty{6.93}{N m}$, như quả tạ này ở góc $\qty{30}{°}$. Một bánh xe có khối lượng phân bố cân bằng quanh trục, tức là nó đứng yên ở bất kì vị trí nào bạn đặt khi không quay, vẫn có thể có $\mathbf{L}$ không cùng phương với $\boldsymbol{\omega}$. Khi đó trục cần một mômen lực xoay ở mỗi vòng quay, và bánh xe rung khi chạy nhanh. Phép cân bằng động gắn thêm những khối lượng nhỏ để $\mathbf{L}$ nằm dọc theo trục.
 :::
 
 ::: answer exr:bicycle-upright
@@ -216,7 +216,7 @@ Mômen lực vuông góc với trục và với mặt phẳng của thanh, và n
 
 (d) Trên một khúc quanh bán kính $R$, xe đạp cân bằng khi lực ma sát của mặt đường cung cấp lực hướng tâm, nên $\tan\phi = v^2/(gR)$, và
 $$ R = \frac{v^2}{g\tan\phi} = \frac{(\qty{5.0}{m/s})^2}{\const[3]{g_n}\times0.0875} = \qty{29}{m} . $$
-Góc lái vào khoảng $\qty{1.0}{m}/R = \qty{0.034}{rad} = \qty{2.0}{°}$. Chỉ cần xoay ghi đông một chút.
+Góc lái vào khoảng $\qty{1.0}{m}/R = \qty{0.0343}{rad} = \qty{2.0}{°}$. Chỉ cần xoay ghi đông một chút.
 
 (e) Xe đạp không đổ vì người đạp xe, và hình dạng của càng xe, lái bánh trước về phía xe đang nghiêng. Các con quay hồi chuyển giúp một chút. Khi xe đạp nghiêng sang phải, mômen của trọng lực làm $\mathbf{L}$ của bánh trước quay, và bánh xe lái sang phải, về phía xe nghiêng. Một chiếc xe đạp có thêm một bánh xe phụ triệt tiêu mômen động lượng của bánh trước vẫn đạp được [@jones1970], nên các con quay hồi chuyển không phải là điều kiện cần.
 :::
@@ -239,7 +239,7 @@ Nước dịch ra xa trục, nên $I$ tăng.
 
 (c) Không có mômen ngoại lực nào, nên $I\omega$ không đổi và độ dài của ngày tỉ lệ với $I$. Khi đó
 $$ \frac{\Delta T}{T} = \frac{\Delta I}{I_\mathrm{E}} = \frac{6.0\times10^{31}}{8.03\times10^{37}} = 7.5\times10^{-7} , $$
-và $\Delta T = 7{,}5\times10^{-7}\times\qty{86164}{s} = \qty{0.065}{s}$. Ngày dài thêm khoảng 65 ms. Độ dài của ngày được đo chính xác đến khoảng $\qty{0.01}{ms}$, nên đây là một thay đổi lớn.
+và $\Delta T = 7{,}5\times10^{-7}\times\qty{86164}{s} = \qty{0.065}{s}$. Ngày dài thêm khoảng 65 ms. Độ dài của ngày được đo chính xác đến khoảng $\qty{0.04}{ms}$ (@lab:length-of-day), nên đây là một thay đổi lớn.
 
 (d) Đất đá dưới Greenland từ từ nâng lên khi sức nặng của lớp băng không còn, điều này đưa khối lượng trở lại gần trục. Các đại dương không phân bố đều trên địa cầu, và nước không trải ra đều: mực nước biển gần Greenland hạ xuống, vì lớp băng không còn hút nước nữa. Những hiệu ứng này làm đáp số thay đổi có thể đến một phần ba, nhưng không đổi dấu hay bậc độ lớn của nó.
 :::

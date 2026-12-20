@@ -34,7 +34,8 @@ ALT = ("A graph of the ratio k for nine runs in three groups, A, B and C, on a s
 @figure("m1-09-chair-lab-ratios", size=(FULL, 2.4), alt=ALT)
 def ratios(c):
     f = Frame(c, (0, 12), (1.6, 2.45), (0, 0, 8.0, 3.4))
-    f.axes(xlabel="", ylabel=r"k = \omega_2/\omega_1", xticks=[], yticks=[1.6, 1.8, 2.0, 2.2, 2.4], xat=1.6)
+    f.axes(xlabel="", ylabel=r"k = \omega_2/\omega_1", xticks=[], yticks=[1.6, 1.8, 2.0, 2.2, 2.4],
+           yticklabels=["1.6", "1.8", "2.0", "2.2", "2.4"], xat=1.6)
     for g, run in enumerate("ABC"):
         x0 = 1.0 + 4.0 * g
         ks = [k for r, _, _, _, k in TAB if r == run]

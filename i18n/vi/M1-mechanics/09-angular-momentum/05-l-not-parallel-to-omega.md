@@ -1,7 +1,7 @@
 ---
 title: Khi L và ω khác phương
 source: content/M1-mechanics/09-angular-momentum/05-l-not-parallel-to-omega.md
-source_hash: "e9d1e7a3"
+source_hash: "d0f61a1d"
 translator: agent:m1ch09
 reviewed_by: ""
 ---
@@ -14,10 +14,10 @@ Mỗi vật nhỏ chuyển động trên một đường tròn quanh trục vớ
 $$ L_\perp = 2mr^2\omega\sin\theta\cos\theta . $$
 Vậy $\mathbf{L}$ không cùng phương với $\boldsymbol{\omega}$. Thành phần $L_\perp$ gắn cố định với vật, và nó quay cùng với vật với tốc độ $\omega$. Một vectơ có độ lớn không đổi $L_\perp$ quay với tốc độ $\omega$ thì thay đổi với tốc độ
 $$ \left|\frac{\mathrm{d}\mathbf{L}}{\mathrm{d}t}\right| = \omega L_\perp . $$ {#eq:dl-dt-tilted}
-Theo @eq:torque-angular-momentum-system, phải có một mômen ngoại lực có độ lớn này tác dụng lên vật. Chỉ có các ổ trục mới tạo ra được nó. Chúng đẩy lên trục quay bằng hai lực ngang bằng nhau và ngược chiều, và hai lực này quay cùng với vật. Trục quay đẩy ngược lại các ổ trục, và các ổ trục bị rung. Đây là tuế sai của Mục 9.4 theo chiều ngược lại. Ở đó một mômen lực làm $\mathbf{L}$ quay; ở đây vật làm $\mathbf{L}$ quay, và các ổ trục phải tạo ra mômen lực. Khi thanh vuông góc với trục, $\cos\theta = 0$, và các ổ trục không chịu mômen nào.
+Theo @eq:torque-angular-momentum-system, phải có một mômen ngoại lực có độ lớn này tác dụng lên vật. Chỉ có các ổ trục mới tạo ra được nó. Chúng đẩy vào trục quay bằng hai lực ngang bằng nhau và ngược chiều, và hai lực này quay cùng với vật. Trục quay đẩy ngược lại các ổ trục, và các ổ trục bị rung. Đây là tuế sai của Mục 9.4 theo chiều ngược lại. Ở đó một mômen lực làm $\mathbf{L}$ quay; ở đây vật làm $\mathbf{L}$ quay, và các ổ trục phải tạo ra mômen lực. Khi thanh vuông góc với trục, $\cos\theta = 0$, và các ổ trục không chịu mômen nào.
 
 ::: figure fig:dumbbell-tilted {fig=m1-09-dumbbell-tilted width=1}
-Một thanh có hai vật nhỏ quay trên một trục và hợp với trục một góc $\theta$. Mômen động lượng $\mathbf{L}$ của nó vuông góc với thanh, không cùng phương với $\boldsymbol{\omega}$. Thành phần $\mathbf{L}_\perp$ quay cùng với vật, nên hai ổ trục phải đẩy lên trục quay bằng các lực $\mathbf{F}$ và $-\mathbf{F}$. Ở thời điểm này ổ trục bên trái đẩy lên và ổ trục bên phải đẩy xuống. Nửa vòng sau, các lực đổi chiều.
+Một thanh có hai vật nhỏ quay trên một trục và hợp với trục một góc $\theta$. Mômen động lượng $\mathbf{L}$ của nó vuông góc với thanh, không cùng phương với $\boldsymbol{\omega}$. Thành phần $\mathbf{L}_\perp$ quay cùng với vật, nên hai ổ trục phải đẩy vào trục quay bằng các lực $\mathbf{F}$ và $-\mathbf{F}$. Ở thời điểm này ổ trục bên trái đẩy lên và ổ trục bên phải đẩy xuống. Nửa vòng sau, các lực đổi chiều.
 :::
 
 ::: example ex:tilted-dumbbell (Các ổ trục của một quả tạ nghiêng)
@@ -34,7 +34,7 @@ Theo @eq:dl-dt-tilted, mômen lực là $\omega L_\perp = \qty{6.93}{N m}$. Hai 
 
 ## Tại sao phải cân bằng bánh xe
 
-Một bánh xe có thể mất cân bằng theo hai cách, như @fig:wheel-balance cho thấy. Khi [mất cân bằng tĩnh]{.idx}, khối tâm không nằm trên trục. Đặt một bánh xe như vậy lên một trục quay tự do khi đứng yên, và nó quay cho đến khi phía nặng hơn ở dưới. Khi bánh xe quay, khối tâm của nó chuyển động trên một đường tròn nhỏ, và các ổ trục phải kéo nó vào trong bằng một lực quay cùng với bánh xe. Một khối lượng thừa $\qty{20}{g}$ ở cách trục $\qty{0.20}{m}$ của một bánh xe ô tô chạy với $\qty{100}{km/h}$ cần một lực khoảng $\qty{32}{N}$, lực này quay 14 vòng mỗi giây. Người lái cảm thấy nó qua sự rung của vô lăng.
+Một bánh xe có thể mất cân bằng theo hai cách, như @fig:wheel-balance cho thấy. Khi [mất cân bằng tĩnh]{.idx}, khối tâm không nằm trên trục. Đặt một bánh xe như vậy lên một trục quay tự do khi đứng yên, và nó quay cho đến khi phía nặng hơn ở dưới. Khi bánh xe quay, khối tâm của nó chuyển động trên một đường tròn nhỏ, và các ổ trục phải kéo nó vào trong bằng một lực quay cùng với bánh xe. Một khối lượng thừa $\qty{20}{g}$ ở cách trục $\qty{0.20}{m}$ của một bánh xe ô tô bán kính $\qty{0.31}{m}$ chạy với $\qty{100}{km/h}$ cần một lực khoảng $\qty{32}{N}$, lực này quay 14 vòng mỗi giây. Người lái cảm thấy nó qua sự rung của vô lăng.
 
 Khi [mất cân bằng động]{.idx}, khối tâm nằm trên trục, nhưng khối lượng không đối xứng qua mặt phẳng của bánh xe. Hai chỗ nặng ở hai phía đối diện của trục, một chỗ gần mặt ngoài và một chỗ gần mặt trong, tác dụng như quả tạ nghiêng. Khi đứng yên, bánh xe nằm yên ở mọi vị trí, nên một phép thử khi đứng yên không cho thấy gì. Khi bánh xe quay, $\mathbf{L}$ không cùng phương với $\boldsymbol{\omega}$, và các ổ trục phải tạo ra mômen lực của @eq:dl-dt-tilted. Một cửa hàng lốp quay từng bánh xe trên một máy đo các lực tác dụng lên ổ trục của nó. Sau đó họ gắn các khối nhỏ từ $\qty{5}{g}$ đến $\qty{60}{g}$ vào mép trong và mép ngoài của vành. Cần hai mặt phẳng: một khối có thể đưa khối tâm về trục, nhưng không thể đồng thời làm $\mathbf{L}$ song song với $\boldsymbol{\omega}$.
 

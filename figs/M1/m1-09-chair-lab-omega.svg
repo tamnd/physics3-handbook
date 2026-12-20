@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="347.25pt" height="171.27pt" viewBox="0 0 347.25 171.27">
 <!-- figure m1-09-chair-lab-omega from figs/M1/m1-09-chair-lab-omega.py, function omega; fig:chair-lab-omega -->
-<metadata id="m3-figure">{"name": "m1-09-chair-lab-omega", "source": "figs/M1/m1-09-chair-lab-omega.py", "function": "omega", "labels": ["fig:chair-lab-omega"], "sha256": "f605982b679cda89812f920c09e8e62ad2d4ec09fa729a2f3ce29b9e12cbfd7a", "alt": "A graph of the spin rate from the gyroscope against time, 0 to 7 seconds, one dot each hundredth of a second. The dots lie near 2.0 radians per second and fall slowly to 1.9 at 4.0 seconds. In a grey band from 4.0 to 4.4 seconds they rise to 4.4, and then fall slowly to 4.1 at 7 seconds. Two straight black lines fit the dots before and after the band; open circles mark omega 1 = 1.88 and omega 2 = 4.43."}</metadata>
+<metadata id="m3-figure">{"name": "m1-09-chair-lab-omega", "source": "figs/M1/m1-09-chair-lab-omega.py", "function": "omega", "labels": ["fig:chair-lab-omega"], "sha256": "de2f11b1afb5dd2bcf2cab0f1197e14d2dd14d30d2b044d938d6f8b9812b1fc4", "alt": "A graph of the spin rate from the gyroscope against time, 0 to 7 seconds, one dot each hundredth of a second. The dots lie near 2.0 radians per second and fall slowly to 1.9 at 4.0 seconds. In a grey band from 4.0 to 4.4 seconds they rise to 4.4, and then fall slowly to 4.1 at 7 seconds. Two straight black lines fit the dots before and after the band; open circles mark omega 1 = 1.88 and omega 2 = 4.43."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -108,8 +108,6 @@
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 25.96 -76.28 L 28.94 -76.28 " transform="matrix(0.996, 0, 0, -0.996, -15.081, 1.523)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 25.96 -49.58 L 28.94 -49.58 " transform="matrix(0.996, 0, 0, -0.996, -15.081, 1.523)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 25.96 -22.88 L 28.94 -22.88 " transform="matrix(0.996, 0, 0, -0.996, -15.081, 1.523)"/>
-<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 112.2 -103.69 L 196.95 -106.1 " transform="matrix(0.996, 0, 0, -0.996, -15.081, 1.523)"/>
-<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 213.91 -37.95 L 298.66 -43.71 " transform="matrix(0.996, 0, 0, -0.996, -15.081, 1.523)"/>
 <path fill="#a1381b" d="M 12.79 102.6 C 12.79 102.3 12.54 102.05 12.24 102.05 C 11.94 102.05 11.7 102.3 11.7 102.6 C 11.7 102.9 11.94 103.15 12.24 103.15 C 12.54 103.15 12.79 102.9 12.79 102.6 Z M 12.79 102.6 "/>
 <path fill="#a1381b" d="M 13.21 102.38 C 13.21 102.07 12.97 101.83 12.67 101.83 C 12.36 101.83 12.12 102.07 12.12 102.38 C 12.12 102.68 12.36 102.92 12.67 102.92 C 12.97 102.92 13.21 102.68 13.21 102.38 Z M 13.21 102.38 "/>
 <path fill="#a1381b" d="M 13.64 102.66 C 13.64 102.36 13.39 102.11 13.09 102.11 C 12.79 102.11 12.54 102.36 12.54 102.66 C 12.54 102.96 12.79 103.2 13.09 103.2 C 13.39 103.2 13.64 102.96 13.64 102.66 Z M 13.64 102.66 "/>
@@ -811,6 +809,8 @@
 <path fill="#a1381b" d="M 307.33 46.68 C 307.33 46.38 307.09 46.14 306.79 46.14 C 306.48 46.14 306.24 46.38 306.24 46.68 C 306.24 46.98 306.48 47.23 306.79 47.23 C 307.09 47.23 307.33 46.98 307.33 46.68 Z M 307.33 46.68 "/>
 <path fill="#a1381b" d="M 307.75 47.08 C 307.75 46.78 307.51 46.54 307.21 46.54 C 306.91 46.54 306.66 46.78 306.66 47.08 C 306.66 47.38 306.91 47.62 307.21 47.62 C 307.51 47.62 307.75 47.38 307.75 47.08 Z M 307.75 47.08 "/>
 <path fill="#a1381b" d="M 308.18 46.82 C 308.18 46.52 307.93 46.28 307.63 46.28 C 307.33 46.28 307.09 46.52 307.09 46.82 C 307.09 47.13 307.33 47.37 307.63 47.37 C 307.93 47.37 308.18 47.13 308.18 46.82 Z M 308.18 46.82 "/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 112.2 -103.69 L 196.95 -106.1 " transform="matrix(0.996, 0, 0, -0.996, -15.081, 1.523)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 213.91 -37.95 L 298.66 -43.71 " transform="matrix(0.996, 0, 0, -0.996, -15.081, 1.523)"/>
 <path fill="#ffffff" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 199.54 -106.1 C 199.54 -104.67 198.38 -103.51 196.95 -103.51 C 195.52 -103.51 194.36 -104.67 194.36 -106.1 C 194.36 -107.53 195.52 -108.69 196.95 -108.69 C 198.38 -108.69 199.54 -107.53 199.54 -106.1 Z M 199.54 -106.1 " transform="matrix(0.996, 0, 0, -0.996, -15.081, 1.523)"/>
 <path fill="#ffffff" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 216.5 -37.95 C 216.5 -36.53 215.33 -35.37 213.91 -35.37 C 212.47 -35.37 211.31 -36.53 211.31 -37.95 C 211.31 -39.39 212.47 -40.55 213.91 -40.55 C 215.33 -40.55 216.5 -39.39 216.5 -37.95 Z M 216.5 -37.95 " transform="matrix(0.996, 0, 0, -0.996, -15.081, 1.523)"/>
 <g fill="#1f2328">

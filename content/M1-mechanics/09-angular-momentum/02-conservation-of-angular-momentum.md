@@ -91,13 +91,13 @@ A skater turns at $f_1 = \qty{1.5}{Hz}$, one and a half turns each second, with 
 
 *Solution.* The ice gives almost no torque about the vertical axis, so $I_1\omega_1 = I_2\omega_2$. The angular velocity is $\omega = 2\pi f$, so the rates of turning obey the same rule:
 $$ f_2 = \frac{I_1}{I_2}\,f_1 = \frac{\qty{3.5}{kg m^2}}{\qty{1.2}{kg m^2}}\times\qty{1.5}{Hz} = \qty{4.4}{Hz} . $$
-*Check.* The rate grows when $I$ falls, as it must. Good skaters reach 5 to 6 revolutions per second in a tight spin.
+*Check.* The rate grows when $I$ falls, as it must. The fastest skaters reach about 5 revolutions per second in a tight spin.
 :::
 
 A diver uses the same rule in the air, about the horizontal axis through her centre of mass. Gravity gives no torque about the centre of mass, so the spin angular momentum is fixed from the moment her feet leave the board. @fig:diver-tuck shows the result.
 
 ::: estimate est:diver-tuck (A diver in a tuck)
-Model a straight diver of mass $m = \qty{60}{kg}$ and height $\ell = \qty{1.7}{m}$ as a thin rod. About a horizontal axis through the centre her moment of inertia is $I_1 = \tfrac{1}{12}m\ell^2 = \qty{14}{kg m^2}$. In a tight tuck she is a ball of about $\qty{0.5}{m}$, and her moment of inertia is about $I_2 = \qty{3.5}{kg m^2}$. The tuck makes her turn about $I_1/I_2 = 4$ times faster. A dive that would give half a somersault straight gives two somersaults in the tuck.
+Model a straight diver of mass $m = \qty{60}{kg}$ and height $\ell = \qty{1.7}{m}$ as a thin rod. About a horizontal axis through the centre her moment of inertia is $I_1 = \tfrac{1}{12}m\ell^2 = \qty{14}{kg m^2}$. In a tight tuck she is a ball of radius about $r = \qty{0.38}{m}$, and her moment of inertia is about $I_2 = \tfrac25 m r^2 = \qty{3.5}{kg m^2}$. The tuck makes her turn about $I_1/I_2 = 4$ times faster. A dive that would give half a somersault straight gives two somersaults in the tuck.
 :::
 
 ::: figure fig:diver-tuck {fig=m1-09-diver-tuck width=1}

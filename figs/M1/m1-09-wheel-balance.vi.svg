@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.27pt" height="143.77pt" viewBox="0 0 376.27 143.77">
 <!-- figure m1-09-wheel-balance from figs/M1/m1-09-wheel-balance.py, function balance; fig:wheel-balance -->
-<metadata id="m3-figure">{"name": "m1-09-wheel-balance", "source": "figs/M1/m1-09-wheel-balance.py", "function": "balance", "labels": ["fig:wheel-balance"], "sha256": "d7cf15d9d829805864baf4458196e396830d68230581de5267ca18b1ae0c8e8b", "alt": "Two drawings of a car wheel. Left, the wheel face on, with spokes: an extra mass sits on the rim at the upper right, and the centre of mass, a small mark, is a little off the axle toward it. An arrow F at the axle points the other way, and a hollow balance mass sits on the rim at the lower left. Right, the wheel edge on, a tall rounded box on a horizontal axle, its outer face on the left and its inner face on the right: one extra mass at the top near the outer face and one at the bottom near the inner face, joined by a dashed line through the centre. Hollow balance masses sit at the top near the inner face and at the bottom near the outer face."}</metadata>
+<metadata id="m3-figure">{"name": "m1-09-wheel-balance", "source": "figs/M1/m1-09-wheel-balance.py", "function": "balance", "labels": ["fig:wheel-balance"], "sha256": "154be08f01b2ed3e9c34202f61c4efa55491f10b724c0d930900c69dc0dca4cd", "alt": "Two drawings of a car wheel. Left, the wheel face on, with spokes: an extra mass sits on the rim at the upper right, and the centre of mass, a small mark, is a little off the axle toward it. An arrow F at the axle points the other way, and a hollow balance mass sits on the rim at the lower left. Right, the wheel edge on, a tall rounded box on a horizontal axle, its outer face on the left and its inner face on the right: one extra mass at the top near the outer face and one at the bottom near the inner face, joined by a dashed line through the centre. Hollow balance masses sit at the top near the inner face and at the bottom near the outer face."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -197,6 +197,7 @@
 <path fill="#ffffff" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 292.71 -28.74 L 293.05 -28.71 L 293.33 -28.57 L 293.62 -28.37 L 293.82 -28.12 L 293.93 -27.84 L 293.96 -27.5 L 293.96 -20.01 L 293.93 -19.67 L 293.82 -19.39 L 293.62 -19.11 L 293.33 -18.91 L 293.05 -18.79 L 292.71 -18.77 L 285.22 -18.77 L 284.88 -18.79 L 284.6 -18.91 L 284.35 -19.11 L 284.15 -19.39 L 284.01 -19.67 L 283.98 -20.01 L 283.98 -27.5 L 284.01 -27.84 L 284.15 -28.12 L 284.35 -28.37 L 284.6 -28.57 L 284.88 -28.71 L 285.22 -28.74 Z M 292.71 -28.74 " transform="matrix(0.998, 0, 0, -0.998, -3.574, 2.576)"/>
 <path fill="#ffffff" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 277.71 -102.08 L 278.05 -102.02 L 278.34 -101.91 L 278.59 -101.71 L 278.82 -101.45 L 278.93 -101.14 L 278.96 -100.83 L 278.96 -93.32 L 278.93 -93.01 L 278.82 -92.69 L 278.59 -92.44 L 278.34 -92.24 L 278.05 -92.1 L 277.71 -92.07 L 270.23 -92.07 L 269.89 -92.1 L 269.61 -92.24 L 269.35 -92.44 L 269.15 -92.69 L 269.01 -93.01 L 268.98 -93.32 L 268.98 -100.83 L 269.01 -101.14 L 269.15 -101.45 L 269.35 -101.71 L 269.61 -101.91 L 269.89 -102.02 L 270.23 -102.08 Z M 277.71 -102.08 " transform="matrix(0.998, 0, 0, -0.998, -3.574, 2.576)"/>
 <path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 298.97 -22.93 L 293.96 -23.76 " transform="matrix(0.998, 0, 0, -0.998, -3.574, 2.576)"/>
+<path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 263.96 -39.57 L 271.48 -28.74 " transform="matrix(0.998, 0, 0, -0.998, -3.574, 2.576)"/>
 <g fill="#4b5563">
 <use xlink:href="#glyph-0-13" x="224.246" y="117.854"/>
 <use xlink:href="#glyph-0-21" x="231.315" y="117.854"/>
@@ -246,28 +247,28 @@
 <use xlink:href="#glyph-0-8" x="359.606" y="27.759"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-12" x="183.81" y="28.419"/>
-<use xlink:href="#glyph-0-25" x="187.64" y="28.419"/>
-<use xlink:href="#glyph-0-12" x="191.729" y="28.419"/>
+<use xlink:href="#glyph-0-12" x="183.81" y="44.206"/>
+<use xlink:href="#glyph-0-25" x="187.64" y="44.206"/>
+<use xlink:href="#glyph-0-12" x="191.729" y="44.206"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="197.797" y="28.419"/>
-<use xlink:href="#glyph-0-1" x="202.379" y="28.419"/>
-<use xlink:href="#glyph-0-2" x="207.193" y="28.419"/>
-<use xlink:href="#glyph-0-3" x="211.704" y="28.419"/>
+<use xlink:href="#glyph-0-0" x="197.797" y="44.206"/>
+<use xlink:href="#glyph-0-1" x="202.379" y="44.206"/>
+<use xlink:href="#glyph-0-2" x="207.193" y="44.206"/>
+<use xlink:href="#glyph-0-3" x="211.704" y="44.206"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="216.366" y="28.419"/>
-<use xlink:href="#glyph-0-5" x="218.729" y="28.419"/>
-<use xlink:href="#glyph-0-6" x="223.481" y="28.419"/>
-<use xlink:href="#glyph-0-7" x="227.964" y="28.419"/>
-<use xlink:href="#glyph-0-8" x="232.814" y="28.419"/>
+<use xlink:href="#glyph-0-4" x="216.366" y="44.206"/>
+<use xlink:href="#glyph-0-5" x="218.729" y="44.206"/>
+<use xlink:href="#glyph-0-6" x="223.481" y="44.206"/>
+<use xlink:href="#glyph-0-7" x="227.964" y="44.206"/>
+<use xlink:href="#glyph-0-8" x="232.814" y="44.206"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-9" x="239.526" y="28.419"/>
-<use xlink:href="#glyph-0-1" x="242.354" y="28.419"/>
-<use xlink:href="#glyph-0-10" x="247.169" y="28.419"/>
-<use xlink:href="#glyph-0-11" x="251.92" y="28.419"/>
+<use xlink:href="#glyph-0-9" x="239.526" y="44.206"/>
+<use xlink:href="#glyph-0-1" x="242.354" y="44.206"/>
+<use xlink:href="#glyph-0-10" x="247.169" y="44.206"/>
+<use xlink:href="#glyph-0-11" x="251.92" y="44.206"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-17" x="244.807" y="136.085"/>

@@ -8,7 +8,7 @@ import math
 from phb.figlib import FULL, figure, style, tint
 
 ALT = ("Two drawings of a spinning wheel on a level axle hung from a string at the point O. Left, from the side: the "
-       "string pulls up at O with an arrow T, the weight M g points down at the centre of the wheel, L points along "
+       "string pulls up at O with an arrow F T, the weight M g points down at the centre of the wheel, L points along "
        "the axle away from O, and the torque tau at O points into the page. Right, from above: the axle and L point "
        "to the right from O, and the wheel is a thin bar across the axle. The torque tau at O points up the page, at "
        "right angles to the axle. A short arrow d L = tau d t at the tip of L points the same way. A dashed copy of "
@@ -45,7 +45,7 @@ def gyro(a, b):
     a.path(ellipse(d, 1.3, 0.22 * R, 0.9 * R), color="muted", width=style.CONSTR, closed=True)
     a.point((0, 1.3), r=2.2)
     a.label((0, 1.3), "O", pos="below left")
-    a.arrow((0.0, 1.3), (0.0, 2.25), color="accent", width=style.CURVE, label=r"\mathbf{T}", pos="left", at=0.7)
+    a.arrow((0.0, 1.3), (0.0, 2.25), color="accent", width=style.CURVE, label=r"\mathbf{F}_\mathrm{T}", pos="left", at=0.7)
     a.arrow((d, 1.3), (d, 0.15), color="accent", width=style.CURVE, label=r"M\mathbf{g}", pos="right", at=0.85)
     a.arrow((2.0, 1.3), (3.0, 1.3), color="ink", width=style.VECTOR, label=r"\mathbf{L}", pos="above")
     into_page(a, (-0.5, 0.85), label=r"\boldsymbol{\tau}", pos="below")
@@ -55,10 +55,9 @@ def gyro(a, b):
     # (b) from above
     b.view(-0.9, 3.4, -1.2, 1.9)
     phi = 14.0
-    u = (math.cos(math.radians(phi)), math.sin(math.radians(phi)))
     Lt = 3.0
     # the axle at t + dt, dashed
-    b.segment((0, 0), (Lt * u[0], Lt * u[1]), color="muted", width=style.CTRL, dash="dashed")
+    b.segment((0, 0), (Lt, Lt * math.tan(math.radians(phi))), color="muted", width=style.CTRL, dash="dashed")
     # the axle and the wheel at t
     b.segment((0, 0), (2.0, 0), color="muted", width=3.0)
     b.rounded_rect(d - 0.07, -0.95, d + 0.07, 0.95, 0.04, color="ink", width=style.VECTOR, fill=tint("accent", 0.6))
@@ -68,8 +67,8 @@ def gyro(a, b):
     b.arrow((0, 0), (0, 0.9), color="accent", width=style.CURVE, label=r"\boldsymbol{\tau}", pos="left")
     b.point((0, 0), r=2.2)
     b.label((0, 0), "O", pos="below left")
-    b.arc((0, 0), 1.05, 1, phi - 1, color="ink", width=style.CTRL)
-    b.label((1.05 * math.cos(math.radians(phi / 2)), 1.05 * math.sin(math.radians(phi / 2))), r"\mathrm{d}\phi",
+    b.arc((0, 0), 0.75, 1, phi - 1, color="ink", width=style.CTRL)
+    b.label((0.75 * math.cos(math.radians(phi / 2)), 0.75 * math.sin(math.radians(phi / 2))), r"\mathrm{d}\phi",
             pos="right", size="footnotesize")
     # the slow turn of the axle about O
     b.path(ellipse(0, 0, 2.45, 2.45, 24, 48), color="ink", width=style.VECTOR, arrow="->")

@@ -1,7 +1,7 @@
 ---
 title: Mômen động lượng và năng lượng
 source: content/M1-mechanics/09-angular-momentum/03-angular-momentum-and-energy.md
-source_hash: "eb030911"
+source_hash: "7efe42cf"
 translator: agent:m1ch09
 reviewed_by: ""
 ---
@@ -19,8 +19,8 @@ Xét vận động viên trượt băng ở @ex:skater-spin: $I_1 = \qty{3.5}{kg
 
 *Ước lượng.* $L$ không đổi và $I$ giảm khoảng 3 lần, nên $K$ tăng khoảng 3 lần. $\omega_1 \approx \qty{9}{rad/s}$, nên $K_1 \approx \tfrac12\times\qty{3.5}{kg m^2}\times(\qty{9}{rad/s})^2 \approx \qty{140}{J}$, và công vào khoảng $\qty{300}{J}$.
 
-*Lời giải.* $\omega_1 = 2\pi f_1 = \qty{9.42}{rad/s}$ và $L = I_1\omega_1 = \qty{33.0}{kg m^2/s}$. Theo @eq:k-rot-l,
-$$ K_1 = \frac{L^2}{2I_1} = \frac{(\qty{33.0}{kg m^2/s})^2}{2\times\qty{3.5}{kg m^2}} = \qty{155}{J}, \qquad K_2 = \frac{L^2}{2I_2} = \frac{(\qty{33.0}{kg m^2/s})^2}{2\times\qty{1.2}{kg m^2}} = \qty{453}{J} . $$
+*Lời giải.* $\omega_1 = 2\pi f_1 = \qty{9.425}{rad/s}$ và $L = I_1\omega_1 = \qty{32.99}{kg m^2/s}$. Theo @eq:k-rot-l,
+$$ K_1 = \frac{L^2}{2I_1} = \frac{(\qty{32.99}{kg m^2/s})^2}{2\times\qty{3.5}{kg m^2}} = \qty{155}{J}, \qquad K_2 = \frac{L^2}{2I_2} = \frac{(\qty{32.99}{kg m^2/s})^2}{2\times\qty{1.2}{kg m^2}} = \qty{453}{J} . $$
 Cơ bắp của cô sinh công $W = K_2 - K_1 = \qty{298}{J}$.
 
 *Kiểm tra.* $K_2/K_1 = 2{,}92 = I_1/I_2$, đúng như @eq:k-rot-l. Nếu cô thu tay trong $\qty{0.5}{s}$ thì công suất trung bình là $\qty{600}{W}$: một nỗ lực mạnh nhưng ngắn, giống như chạy nhanh lên cầu thang. Khi cô dang tay ra trở lại, năng lượng quay về cơ bắp và biến thành nhiệt.
@@ -48,13 +48,13 @@ Viên đạn khối lượng $m = \qty{0.010}{kg}$ chuyển động với tốc 
 *Ước lượng.* Cánh cửa là một tấm phẳng mỏng quay quanh cạnh của nó, nên $I \approx \tfrac13 M\ell^2 \approx \qty{5}{kg m^2}$. Mômen động lượng là $L = mvd \approx \qty{3}{kg m^2/s}$, nên $\omega \approx L/I \approx \qty{0.6}{rad/s}$.
 
 *Lời giải.* Cánh cửa quay quanh cạnh của nó, nên $I_{\text{door}} = \tfrac13 M\ell^2 = \qty{5.40}{kg m^2}$. Viên đạn nằm trong cửa thêm vào $md^2 = \qty{0.0064}{kg m^2}$. Mômen động lượng đối với bản lề trước va chạm là $mvd = \qty{3.20}{kg m^2/s}$. Sau va chạm,
-$$ \omega = \frac{mvd}{I_{\text{door}} + md^2} = \frac{\qty{3.20}{kg m^2/s}}{\qty{5.41}{kg m^2}} = \qty{0.592}{rad/s} . $$
+$$ \omega = \frac{mvd}{I_{\text{door}} + md^2} = \frac{\qty{3.20}{kg m^2/s}}{\qty{5.406}{kg m^2}} = \qty{0.592}{rad/s} . $$
 Động năng là $\tfrac12mv^2 = \qty{800}{J}$ trước va chạm và $\tfrac12(I_{\text{door}} + md^2)\omega^2 = \qty{0.95}{J}$ sau va chạm. Chỉ còn lại $0{,}12$ phần trăm. Phần còn lại biến thành nhiệt và làm hỏng gỗ.
 
 *Kiểm tra.* Động lượng không được bảo toàn: trước va chạm nó là $mv = \qty{4.0}{kg m/s}$. Sau va chạm, khối tâm của cánh cửa chuyển động với tốc độ $\tfrac12\ell\omega = \qty{0.27}{m/s}$, ứng với $\qty{5.3}{kg m/s}$. Bản lề đã bù phần chênh lệch, bằng một xung lượng $\qty{1.3}{N s}$.
 :::
 
-Va chạm này là một va chạm mềm hoàn toàn thuộc loại đã gặp ở Chương 5, chỉ khác là có bản lề thay cho một vật tự do. Mômen động lượng đối với bản lề đóng vai trò mà động lượng đã đóng ở đó. Với một cánh cửa tự do, nằm trên mặt băng, thì cả động lượng lẫn mômen động lượng đối với khối tâm đều được bảo toàn; @exr:rod-hit-end dùng cả hai.
+Va chạm này là một va chạm mềm thuộc loại đã gặp ở Chương 7, chỉ khác là có bản lề thay cho một vật tự do. Mômen động lượng đối với bản lề đóng vai trò mà động lượng đã đóng ở đó. Với một cánh cửa tự do, nằm trên mặt băng, thì cả động lượng lẫn mômen động lượng đối với khối tâm đều được bảo toàn; @exr:rod-hit-end dùng cả hai.
 
 ## Hai vật đẩy nhau
 
@@ -90,7 +90,7 @@ Ba định luật bảo toàn của tập sách này có ba điều kiện. Đ�
 | Người đi trên bàn xoay | không bảo toàn: trục đẩy | bảo toàn đối với trục | tăng: người sinh công |
 | Sao chổi trên quỹ đạo | không bảo toàn: Mặt Trời hút | bảo toàn đối với Mặt Trời | bảo toàn |
 
-Động lượng và mômen động lượng là vectơ, và mỗi đại lượng có thể được bảo toàn theo một phương nhưng không theo phương khác. Năng lượng là một số, và nó không quan tâm đến việc các nội lực triệt tiêu nhau từng đôi: các lực này vẫn có thể sinh công. Khi bắt đầu một bài toán, hãy lần lượt đặt ba câu hỏi đó.
+Động lượng và mômen động lượng là vectơ, và mỗi đại lượng có thể được bảo toàn theo một phương nhưng không theo phương khác. Năng lượng là một số. Các nội lực triệt tiêu nhau từng đôi trong động lượng và mômen động lượng, nhưng chúng vẫn có thể sinh công và làm thay đổi năng lượng. Khi bắt đầu một bài toán, hãy lần lượt đặt ba câu hỏi đó.
 
 ::: check chk:l-and-energy
 1. Một bánh xe có $I = \qty{0.50}{kg m^2}$ quay với $\qty{10}{rad/s}$. Tìm $L$ và $K$.

@@ -21,7 +21,7 @@ A cat that falls upside down turns over with zero angular momentum, in a schemat
 :::
 
 ::: misconception mis:gyroscope-defies-gravity (A gyroscope cancels gravity)
-"The spin holds the wheel up, so the string carries less weight." It does not. The centre of the precessing wheel moves on a level circle, so the net vertical force on the wheel is zero, and the string pulls up with the full weight $Mg$. A spring scale on the string reads the same value with or without spin. The spin changes what the torque does. Without spin, the torque of the weight turns the wheel down, and it swings on the string. With a fast spin, the same torque turns the large $\mathbf{L}$ sideways, and the axle moves on a level circle. @sec:precession gives the rate.
+"The spin holds the wheel up, so the string carries less weight." It does not. The centre of the precessing wheel moves on a level circle, so the net vertical force on the wheel is zero, and the string pulls up with the full weight $Mg$. A spring scale on the string reads the same value as for the wheel that hangs at rest with no spin. The spin changes what the torque does. Without spin, the torque of the weight turns the wheel down, and it swings on the string. With a fast spin, the same torque turns the large $\mathbf{L}$ sideways, and the axle moves on a level circle. @sec:precession gives the rate.
 :::
 
 ::: misconception mis:skater-energy-conserved (The energy of a spinning skater is conserved)

@@ -15,7 +15,7 @@ A ball at $(3.0, 4.0)\ \mathrm{m}$ with its velocity $\mathbf{v}$, the origin $O
 :::
 
 ::: exercise exr:puck-hole (A puck on a string) {level=2 kind=computation}
-A puck of $\qty{0.20}{kg}$ slides on a smooth table on a circle of radius $\qty{0.40}{m}$ at $\qty{2.0}{m/s}$. Its string goes down through a small hole at the centre of the circle, as @fig:exr-puck-hole shows. You pull the string slowly from below until the radius is $\qty{0.10}{m}$. (a) Why is the angular momentum of the puck about the hole constant? (b) Find the final speed, and the kinetic energy before and after. (c) The tension is $T = mv^2/r$ at each radius. Show that the work of the tension, $\int T\,\mathrm{d}r$ from $\qty{0.10}{m}$ to $\qty{0.40}{m}$, equals the change of the kinetic energy. (d) What is the tension at the end?
+A puck of $\qty{0.20}{kg}$ slides on a smooth table on a circle of radius $\qty{0.40}{m}$ at $\qty{2.0}{m/s}$. Its string goes down through a small hole at the centre of the circle, as @fig:exr-puck-hole shows. You pull the string slowly from below until the radius is $\qty{0.10}{m}$. (a) Why is the angular momentum of the puck about the hole constant? (b) Find the final speed, and the kinetic energy before and after. (c) The tension is $F_T = mv^2/r$ at each radius. Show that the work of the tension, $\int F_T\,\mathrm{d}r$ from $\qty{0.10}{m}$ to $\qty{0.40}{m}$, equals the change of the kinetic energy. (d) What is the tension at the end?
 :::
 
 ::: figure fig:exr-puck-hole {fig=m1-09-exr-puck-hole width=0.6}
@@ -23,7 +23,7 @@ A puck on a smooth table, on a string through a hole at the centre of its circle
 :::
 
 ::: exercise exr:hurricane-l (The angular momentum of a hurricane) {level=1 kind=estimation}
-Model a hurricane as a disc of air of radius $\qty{250}{km}$ and height $\qty{10}{km}$, with a density of about $\qty{1}{kg/m^3}$, that turns as a rigid body with a speed of $\qty{25}{m/s}$ at its edge. (a) Estimate its mass and its angular momentum about its axis. (b) The air took this angular momentum from the solid Earth. Ignore the tilt of the axis of the storm, and use the angular momentum of the spin of the Earth from @ex:earth-spin-l. By how much does the length of the day change? Can you measure it?
+Model a hurricane as a disc of air of radius $\qty{250}{km}$ and height $\qty{10}{km}$, with a density of about $\qty{1}{kg/m^3}$, that turns as a rigid body with a speed of $\qty{25}{m/s}$ at its edge. (a) Estimate its mass and its angular momentum about its axis. (b) Suppose that the air took all of this angular momentum from the solid Earth. (Real storms get most of it from the turning air around them.) Ignore the tilt of the axis of the storm, and use the angular momentum of the spin of the Earth from @ex:earth-spin-l. By how much does the length of the day change? Can you measure it?
 :::
 
 ## Conservation of angular momentum
@@ -87,7 +87,7 @@ You sit at rest on a stool that turns freely, and you hold a bicycle wheel above
 :::
 
 ::: exercise exr:dumbbell-bearings (A tilted dumbbell on a shaft) {level=3 kind=computation}
-Two small balls of mass $m = \qty{0.50}{kg}$ each are at the ends of a light rod of length $2a = \qty{0.40}{m}$. The middle of the rod is fixed to a shaft at the angle $\alpha = \qty{30}{°}$, as @fig:exr-dumbbell-bearings shows. The shaft turns at the constant $\omega = \qty{20}{rad/s}$ in two bearings, each at $b = \qty{0.25}{m}$ from the middle of the rod. Ignore gravity. (a) Find the angular momentum $\mathbf{L}$ of the balls about the middle of the rod. Give its part along the shaft and its part at right angles to the shaft. (b) Show that $\mathbf{L}$ turns with the rod, and find the torque that the bearings must give. (c) Find the force of each bearing on the shaft. Compare it with the weight of the balls. (d) For which angles $\alpha$ is the torque zero? Use @sec:l-not-parallel-to-omega to say why a car wheel must be balanced while it turns, not only at rest.
+Two small balls of mass $m = \qty{0.50}{kg}$ each are at the ends of a light rod of length $2a = \qty{0.40}{m}$. The middle of the rod is fixed to a shaft at the angle $\alpha = \qty{30}{°}$, as @fig:exr-dumbbell-bearings shows. The shaft turns at the constant $\omega = \qty{20}{rad/s}$ in two bearings, each at $b = \qty{0.25}{m}$ from the middle of the rod. Ignore gravity. (a) Find the angular momentum $\mathbf{L}$ of the balls about the middle of the rod. Give its part along the shaft and its part at right angles to the shaft. (b) Show that $\mathbf{L}$ turns with the rod, and find the torque that the bearings must give. (c) Find the force of each bearing on the shaft. Compare it with the weight of the balls. (d) For which angles $\alpha$ is the torque zero, and for which angle is it largest? The dumbbell of @ex:tilted-dumbbell has the same $m$, $a$ and $\omega$, but its rod makes the angle $\qty{60}{°}$ with the axle. Why do its bearings need the same torque? Use @sec:l-not-parallel-to-omega to say why a car wheel must be balanced while it turns, not only at rest.
 :::
 
 ::: figure fig:exr-dumbbell-bearings {fig=m1-09-exr-dumbbell-bearings width=0.7}

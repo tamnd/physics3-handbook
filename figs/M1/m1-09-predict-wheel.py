@@ -23,7 +23,7 @@ def wheel(c):
         x = -0.55 + 0.22 * k
         c.segment((x, 3.2), (x + 0.12, 3.32), color="muted", width=style.CONSTR)
     c.segment((0, 3.2), (0, 1.5), color="ink", width=style.CTRL)
-    c.text((0.05, 2.5), "string", pos="left")
+    c.text((-0.04, 2.5), "string", pos="left")
     # the axle, behind and in front of the wheel
     cx, cy, R = 1.0, 1.5, 1.05
     c.segment((0, 1.5), (cx, 1.5), color="ink", width=3.0)

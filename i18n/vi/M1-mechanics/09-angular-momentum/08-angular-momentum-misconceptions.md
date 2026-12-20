@@ -1,7 +1,7 @@
 ---
 title: Những quan niệm sai về mômen động lượng
 source: content/M1-mechanics/09-angular-momentum/08-angular-momentum-misconceptions.md
-source_hash: "2781696a"
+source_hash: "54f7a5ec"
 translator: agent:m1ch09
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ Một con mèo rơi khi đang ngửa bụng lên trên lật mình lại với m
 :::
 
 ::: misconception mis:gyroscope-defies-gravity (Con quay hồi chuyển triệt tiêu trọng lực)
-"Chuyển động quay giữ bánh xe lên, nên sợi dây chịu ít trọng lượng hơn." Không phải vậy. Tâm của bánh xe đang tuế sai chuyển động trên một đường tròn nằm ngang, nên hợp lực theo phương thẳng đứng lên bánh xe bằng không, và sợi dây kéo lên với toàn bộ trọng lượng $Mg$. Một lực kế lò xo trên sợi dây chỉ cùng một giá trị, dù bánh xe có quay hay không. Chuyển động quay thay đổi tác dụng của mômen lực. Khi bánh xe không quay, mômen của trọng lực làm bánh xe lật xuống, và nó đung đưa trên sợi dây. Khi bánh xe quay nhanh, cùng mômen lực đó làm vectơ $\mathbf{L}$ lớn quay sang ngang, và trục chuyển động trên một đường tròn nằm ngang. @sec:precession cho tốc độ tuế sai.
+"Chuyển động quay giữ bánh xe lên, nên sợi dây chịu ít trọng lượng hơn." Không phải vậy. Tâm của bánh xe đang tuế sai chuyển động trên một đường tròn nằm ngang, nên hợp lực theo phương thẳng đứng lên bánh xe bằng không, và sợi dây kéo lên với toàn bộ trọng lượng $Mg$. Một lực kế lò xo trên sợi dây chỉ cùng một giá trị như khi bánh xe không quay và treo đứng yên. Chuyển động quay thay đổi tác dụng của mômen lực. Khi bánh xe không quay, mômen của trọng lực làm bánh xe lật xuống, và nó đung đưa trên sợi dây. Khi bánh xe quay nhanh, cùng mômen lực đó làm vectơ $\mathbf{L}$ lớn quay sang ngang, và trục chuyển động trên một đường tròn nằm ngang. @sec:precession cho tốc độ tuế sai.
 :::
 
 ::: misconception mis:skater-energy-conserved (Năng lượng của vận động viên trượt băng đang quay được bảo toàn)
