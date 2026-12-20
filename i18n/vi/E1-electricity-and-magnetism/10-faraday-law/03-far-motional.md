@@ -1,7 +1,7 @@
 ---
 title: Suất điện động chuyển động
 source: content/E1-electricity-and-magnetism/10-faraday-law/03-far-motional.md
-source_hash: "acaf1e60"
+source_hash: "b20918d0"
 translator: agent:m1ch07
 reviewed_by: ""
 ---
@@ -82,6 +82,10 @@ Thanh cho thấy bằng số vì sao dấu của định luật Faraday không t
 
 ::: figure fig:far-lenz-energy {fig=e1-10-lenz-energy width=0.8}
 Vì sao dấu là dấu trừ. Một thanh trôi trên hai thanh ray nối qua một điện trở, với tốc độ $v_0$ tại $t = 0$. Với dấu thật (quy tắc Lenz), lực tác dụng lên thanh chống lại chuyển động của nó, và tốc độ của nó giảm theo $v_0e^{-t/\tau}$. Với dấu kia, lực sẽ đẩy thanh đi tiếp, và tốc độ của nó sẽ tăng theo $v_0e^{t/\tau}$ mà không có nguồn năng lượng nào.
+:::
+
+::: simulation sim:far-rails (Thanh trên ray, từng bước một) {sim=rails}
+Chương trình `sims/E1/rails` giải từng bước định luật Newton cho thanh của @ex:far-rails bằng phương pháp Runge-Kutta bậc bốn. Nó cũng cộng dồn nhiệt trong điện trở, công của một lực đẩy và năng lượng từ một nguồn pin, và ở mỗi bước nó kiểm tra rằng năng lượng được cân bằng. Với thanh trôi tự do từ $\qty{2.0}{m/s}$, tốc độ khớp với @eq:far-coast tới $\qty{1e-14}{m/s}$, và sau $\tau = \qty{5.0}{s}$ nó bằng $0{,}367879\,v_0$, tức là $v_0/e$. Sau $\qty{30}{s}$ thanh đã đi được $\qty{9.975}{m}$ trong tổng số $\qty{10}{m}$ mà nó đi được, và nhiệt là $\qty{0.199999}{J}$ trong $\qty{0.20}{J}$ động năng lúc đầu. Với dấu ngược lại trong định luật Faraday, tốc độ sau $\qty{10}{s}$ là $\qty{14.778}{m/s}$, động năng là $\qty{10.92}{J}$ và nhiệt là $\qty{10.72}{J}$. Cộng lại, chúng nhiều hơn năng lượng lúc đầu của thanh $\qty{21.44}{J}$, và không có gì cung cấp năng lượng này. Với một lực đẩy không đổi $\qty{0.040}{N}$ từ trạng thái nghỉ, thanh tiến tới tốc độ ổn định $\qty{2.0}{m/s}$ của @ex:far-rails. Với một nguồn pin $\qty{0.20}{V}$ thay cho lực đẩy, thanh là một động cơ nhỏ (@exr:far-rail-battery): trong $\qty{30}{s}$ nguồn cho $\qty{0.399}{J}$, một nửa cho thanh và một nửa cho điện trở. Với 10 bước trong mỗi $\tau$, sai số năng lượng tại $2\tau$ là $\qty{4.4e-7}{J}$ với phương pháp Runge-Kutta và $\qty{1.0e-2}{J}$ với phương pháp Euler. @exr:far-rails-program yêu cầu bạn viết chương trình bằng phương pháp Euler.
 :::
 
 ## Máy phát điện
