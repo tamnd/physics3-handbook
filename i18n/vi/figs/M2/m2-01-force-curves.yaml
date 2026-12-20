@@ -1,0 +1,5 @@
+# The labels of figs/M2/m2-01-force-curves.py in Vietnamese.
+'rubber band': 'dây chun'
+'steel spring': 'lò xo thép'
+'pendulum': 'con lắc'
+'A graph of the restoring force, divided by its slope at zero, against the displacement from minus 1.6 to 1.6. A dashed straight line through the origin falls from upper left to lower right. The steel spring lies on it everywhere. The rubber band leaves it outward: its curve is steeper at both ends. The pendulum leaves it inward: its curve, minus the sine, bends back toward the axis at both ends.': 'Đồ thị của lực kéo về, chia cho hệ số góc của nó tại không, theo độ dịch chuyển từ trừ 1,6 đến 1,6. Một đường thẳng nét đứt qua gốc đi xuống từ trên bên trái đến dưới bên phải. Lò xo thép nằm trên đường này ở mọi nơi. Dây chun rời khỏi nó ra phía ngoài: đường cong của nó dốc hơn ở cả hai đầu. Con lắc rời khỏi nó vào phía trong: đường cong của nó, trừ sin, uốn ngược về phía trục ở cả hai đầu.'

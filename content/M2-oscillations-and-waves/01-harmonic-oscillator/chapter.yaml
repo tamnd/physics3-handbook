@@ -1,0 +1,7 @@
+title: The simple harmonic oscillator
+budget: 26
+concepts: [simple-harmonic-motion, restoring-force, amplitude, angular-frequency, phase-constant, circle-of-reference, complex-amplitude, simple-pendulum, physical-pendulum]
+figures: [m2-01-opening, m2-01-predict, m2-01-force-curves, m2-01-hanging-spring, m2-01-car, m2-01-scaling, m2-01-reading-a-curve, m2-01-phase-family, m2-01-start-data, m2-01-phase-plane, m2-01-circle, m2-01-xva, m2-01-energy-bars, m2-01-energy-time, m2-01-energy-well, m2-01-guitar, m2-01-complex-arrow, m2-01-complex-derivs, m2-01-complex-sum, m2-01-pendulum, m2-01-pendulum-amplitude, m2-01-physical-pendulum, m2-01-floating, m2-01-bottle, m2-01-hcl-well, m2-01-exr-read, m2-01-exr-springs, m2-01-exr-u-tube, m2-01-exr-tunnel, m2-01-exr-hoop, m2-01-exr-phase]
+sims: []
+data: []
+sources: [huber1979, huygens1986, galilei1914, french1971waves, feynman1963, morin2008, staacks2018]

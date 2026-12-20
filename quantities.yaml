@@ -559,6 +559,82 @@
   unit: 1/m
   home: M1/13-accelerated-frames
 
+# M2 Oscillations and Waves
+- symbol: A
+  name: amplitude of an oscillation
+  dim: L
+  unit: m
+  home: M2/01-harmonic-oscillator
+- symbol: A_\mathrm{w}
+  name: area of a floating body at the water line
+  dim: L^2
+  unit: m^2
+  home: M2/01-harmonic-oscillator
+- symbol: A_\mathrm{n}
+  name: area of the cross-section of the neck of a bottle
+  dim: L^2
+  unit: m^2
+  home: M2/01-harmonic-oscillator
+- symbol: C
+  name: coefficient of the cosine term of an oscillation
+  dim: L
+  unit: m
+  home: M2/01-harmonic-oscillator
+- symbol: S
+  name: coefficient of the sine term of an oscillation
+  dim: L
+  unit: m
+  home: M2/01-harmonic-oscillator
+- symbol: \Delta
+  name: stretch of a hanging spring at rest
+  dim: L
+  unit: m
+  home: M2/01-harmonic-oscillator
+- symbol: i
+  name: imaginary unit, with i^2 = -1
+  dim: 1
+  unit: 1
+  home: M2/01-harmonic-oscillator
+- symbol: u
+  name: phase of an oscillation, u = \omega_0 t - \varphi
+  dim: 1
+  unit: rad
+  home: M2/01-harmonic-oscillator
+- symbol: L
+  name: length of a pendulum, a rod or a string
+  dim: L
+  unit: m
+  home: M2/01-harmonic-oscillator
+- symbol: \ell
+  name: length of the neck of a bottle or of a column of liquid
+  dim: L
+  unit: m
+  home: M2/01-harmonic-oscillator
+- symbol: \lambda
+  name: wavelength of light
+  dim: L
+  unit: m
+  home: M2/01-harmonic-oscillator
+- symbol: \gamma
+  name: ratio of the heat capacities of a gas
+  dim: 1
+  unit: 1
+  home: M2/01-harmonic-oscillator
+- symbol: p_0
+  name: pressure of the air
+  dim: M L^-1 T^-2
+  unit: Pa
+  home: M2/01-harmonic-oscillator
+- symbol: \rho
+  name: density of a fluid
+  dim: M L^-3
+  unit: kg/m^3
+  home: M2/01-harmonic-oscillator
+- symbol: V
+  name: volume of the air in a bottle
+  dim: L^3
+  unit: m^3
+  home: M2/01-harmonic-oscillator
 # E1 Electricity and Magnetism
 
 - symbol: q

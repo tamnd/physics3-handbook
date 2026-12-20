@@ -985,7 +985,7 @@
   term:
     en: simple harmonic motion
     vi: dao động điều hoà
-  home: M2/01-harmonic-oscillator
+  home: M2/01-harmonic-oscillator/01-sho-restoring-force
   prerequisites: [hookes-law, newtons-second-law]
 - id: restoring-force
   term:
@@ -993,7 +993,7 @@
     vi: lực kéo về
   forms:
     en: [restoring forces]
-  home: M2/01-harmonic-oscillator
+  home: M2/01-harmonic-oscillator/01-sho-restoring-force
   prerequisites: [force, stable-equilibrium]
 - id: amplitude
   term:
@@ -1001,7 +1001,7 @@
     vi: biên độ
   forms:
     en: [amplitudes]
-  home: M2/01-harmonic-oscillator
+  home: M2/01-harmonic-oscillator/02-sho-solution
   prerequisites: [simple-harmonic-motion]
 - id: angular-frequency
   term:
@@ -1009,18 +1009,18 @@
     vi: tần số góc
   forms:
     en: [angular frequencies]
-  home: M2/01-harmonic-oscillator
+  home: M2/01-harmonic-oscillator/02-sho-solution
   prerequisites: [simple-harmonic-motion]
 - id: phase-constant
   term:
     en: phase constant
     vi: pha ban đầu
-  home: M2/01-harmonic-oscillator
+  home: M2/01-harmonic-oscillator/02-sho-solution
   prerequisites: [simple-harmonic-motion]
 - id: circle-of-reference
   term:
     en: circle of reference
-  home: M2/01-harmonic-oscillator
+  home: M2/01-harmonic-oscillator/02-sho-solution
   prerequisites: [uniform-circular-motion, simple-harmonic-motion]
 - id: complex-amplitude
   term:
@@ -1028,7 +1028,7 @@
     vi: biên độ phức
   forms:
     en: [complex amplitudes]
-  home: M2/01-harmonic-oscillator
+  home: M2/01-harmonic-oscillator/04-sho-complex
   prerequisites: [amplitude, phase-constant]
 - id: simple-pendulum
   term:
@@ -1036,7 +1036,7 @@
     vi: con lắc đơn
   forms:
     en: [simple pendulums]
-  home: M2/01-harmonic-oscillator
+  home: M2/01-harmonic-oscillator/05-sho-examples
   prerequisites: [simple-harmonic-motion]
 - id: physical-pendulum
   term:
@@ -1044,7 +1044,7 @@
     vi: con lắc vật lí
   forms:
     en: [physical pendulums]
-  home: M2/01-harmonic-oscillator
+  home: M2/01-harmonic-oscillator/05-sho-examples
   prerequisites: [simple-pendulum, moment-of-inertia]
 - id: damping
   term:

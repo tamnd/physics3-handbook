@@ -1,0 +1,4 @@
+# The labels of figs/M2/m2-01-hcl-well.py in Vietnamese.
+'Morse': 'Morse'
+'parabola': 'parabol'
+'A graph of the potential energy in electronvolts, from 0 to 6, against the separation of the two atoms in nanometres, from 0.07 to 0.30. The Morse curve has its bottom at zero near 0.13 nanometres. On the left it rises steeply; on the right it rises more slowly and levels off toward 4.6 electronvolts. A dashed parabola touches it at the bottom and agrees with it near there, but higher up it is narrower than the Morse curve, above all on the right.': 'Đồ thị của thế năng tính bằng electronvôn, từ 0 đến 6, theo khoảng cách giữa hai nguyên tử tính bằng nanômét, từ 0,07 đến 0,30. Đường cong Morse có đáy bằng không gần 0,13 nanômét. Ở bên trái nó tăng rất dốc; ở bên phải nó tăng chậm hơn và tiến dần đến 4,6 electronvôn. Một parabol nét đứt tiếp xúc với nó ở đáy và trùng với nó gần đó, nhưng lên cao hơn thì parabol hẹp hơn đường cong Morse, nhất là ở bên phải.'

@@ -1,0 +1,9 @@
+# The labels of figs/M2/m2-01-pendulum-amplitude.py in Vietnamese.
+'exact': 'chính xác'
+'series': 'chuỗi'
+'small angle': 'góc nhỏ'
+'(a)~the period': '(a)~chu kì'
+'cosine': 'cosin'
+'pendulum': 'con lắc'
+'(b)~a swing from $60^\circ$': '(b)~thả từ $60^\circ$'
+'(a) A graph of the period divided by the small-angle period against the amplitude, from 0 to 150 degrees. A flat line at 1 is labelled small angle. The exact curve starts at 1 and rises slowly, then faster, to about 1.76 at 150 degrees. The series curve follows the exact curve up to about 60 degrees, which a dashed line marks, and then falls below it. (b) A graph of the angle in degrees against time in units of the small-angle period, from 0 to 2.2. The pendulum let go from 60 degrees and a cosine of the same amplitude start together at 60 degrees. The pendulum falls behind, and after two periods it is visibly late.': '(a) Đồ thị của chu kì chia cho chu kì ở góc nhỏ theo biên độ, từ 0 đến 150 độ. Một đường nằm ngang tại 1 ghi góc nhỏ. Đường chính xác bắt đầu tại 1 và tăng chậm, rồi nhanh hơn, đến khoảng 1,76 tại 150 độ. Đường chuỗi bám theo đường chính xác đến khoảng 60 độ, nơi có một đường nét đứt đánh dấu, rồi nằm thấp hơn nó. (b) Đồ thị của góc tính bằng độ theo thời gian tính bằng đơn vị chu kì ở góc nhỏ, từ 0 đến 2,2. Con lắc thả từ 60 độ và một đường cosin cùng biên độ cùng bắt đầu tại 60 độ. Con lắc chậm dần lại phía sau, và sau hai chu kì nó trễ thấy rõ.'
