@@ -1,0 +1,6 @@
+title: Driven oscillations and resonance
+budget: 28
+concepts: [driven-oscillator, steady-state, transient, resonance, phase-lag, resonance-width, lorentzian]
+figures: [m2-03-amplitude, m2-03-beats, m2-03-bridge-frequencies, m2-03-buildup, m2-03-driven-model, m2-03-exr-beats, m2-03-exr-curve, m2-03-exr-phasor, m2-03-lag, m2-03-lorentzian, m2-03-motion, m2-03-opening, m2-03-phasor, m2-03-power, m2-03-regions, m2-03-sharp-slow, m2-03-width]
+sims: [driven]
+sources: [dallard2001, fuller2000, billah1991, blaauwgeers2007, french1971waves, feynman1963, galilei1914, rayleigh1877]

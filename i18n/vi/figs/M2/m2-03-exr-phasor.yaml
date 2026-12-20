@@ -1,0 +1,8 @@
+# The labels of figs/M2/m2-03-exr-phasor.py in Vietnamese.
+'Im': 'Im'
+'Re': 'Re'
+'Three arrows tip to tail on a square grid of 0.1 units, with a fourth arrow closing the triangle. The first arrow runs from the origin along the real axis to 1. The second runs back from 1 to minus 0.44. The third runs up from there to a height of 0.24. The closing arrow runs from the origin to that last tip, up and to the left. The arrows are named spring, inertia, drag and force.': 'Ba mũi tên nối đuôi nhau trên một lưới vuông 0,1 đơn vị, với mũi tên thứ tư khép kín tam giác. Mũi tên thứ nhất đi từ gốc dọc theo trục thực tới 1. Mũi tên thứ hai đi ngược từ 1 về âm 0,44. Mũi tên thứ ba đi lên từ đó tới độ cao 0,24. Mũi tên khép kín đi từ gốc tới đầu mũi tên cuối, lên trên và sang trái. Các mũi tên có tên là lò xo, quán tính, lực cản và lực.'
+'drag': 'lực cản'
+'force': 'lực'
+'inertia': 'quán tính'
+'spring': 'lò xo'

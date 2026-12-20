@@ -1,7 +1,7 @@
 ---
 title: Những định luật ma sát khác
 source: content/M2-oscillations-and-waves/02-damping/05-dmp-friction-laws.md
-source_hash: "91c032f8"
+source_hash: "e3ec6fc4"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ Từ @eq:dmp-coulomb-step suy ra ba điều, và mỗi điều khác với lực
 ::: example ex:dmp-coulomb-block (Một vật dừng lại)
 Một vật $\qty{0.50}{kg}$ gắn vào một lò xo có $k = \qty{20}{N/m}$ trượt trên một mặt bàn với $\mu_k = 0{,}020$. Nó được thả không vận tốc đầu ở $\qty{10}{cm}$. Nó dừng ở đâu, và khi nào?
 
-*Lời giải.* Lực ma sát là $F_\mathrm{f} = \mu_k mg = 0{,}020 \times \qty{0.50}{kg} \times \const{g} = \qty{0.098}{N}$, nên $x_\mathrm{f} = F_\mathrm{f}/k = \qty{0.49}{cm}$. Mỗi nửa lần dao động lấy đi \qty{0.98}{cm} của điểm quay đầu: 10,00, 9,02, 8,04 cm, và cứ thế, lần lượt ở hai bên. Điểm quay đầu thứ chín cách vị trí cân bằng \qty{1.17}{cm}, ở ngoài vùng chết, nên vật tiếp tục chuyển động. Điểm thứ mười cách vị trí cân bằng \qty{0.19}{cm}, ở trong vùng chết, và vật dừng ở đó. Mười nửa lần dao động kéo dài $5T$, với $T = 2\pi\sqrt{m/k} = \qty{0.99}{s}$, nên nó dừng sau \qty{5.0}{s}.
+*Lời giải.* Lực ma sát là $F_\mathrm{f} = \mu_k mg = 0{,}020 \times \qty{0.50}{kg} \times \const{g} = \qty{0.098}{N}$, nên $x_\mathrm{f} = F_\mathrm{f}/k = \qty{0.49}{cm}$. Mỗi nửa lần dao động lấy đi \qty{0.98}{cm} của điểm quay đầu: 10,00, 9,02, 8,04 cm, và cứ thế, lần lượt ở hai bên. Điểm quay đầu thứ chín cách vị trí cân bằng \qty{1.17}{cm}, ở ngoài vùng chết, nên vật tiếp tục chuyển động. Điểm thứ mười cách vị trí cân bằng \qty{0.19}{cm}, ở trong vùng chết, và vật dừng ở đó. Mười nửa lần dao động kéo dài $5T$, với $T = 2\pi\sqrt{m/k} = \qty{0.99}{s}$ khi $m = \qty{0.50}{kg}$ và $k = \qty{20}{N/m}$, nên nó dừng sau \qty{5.0}{s}.
 
 *Kiểm tra.* Một vật chịu lực cản bậc nhất sẽ không bao giờ dừng, và những lần dao động cuối của nó nhỏ đến mức không nhìn thấy. Ở đây chuyển động kết thúc vào một thời điểm xác định, cách vị trí cân bằng \qty{2}{mm}, như @fig:dmp-coulomb cho thấy.
 :::

@@ -1,0 +1,9 @@
+# The labels of figs/M2/m2-03-regions.py in Vietnamese.
+'Three bar charts of the sizes of the four forces on the block, in units of the drive, for Q equal to 5. At half the natural frequency the spring force is 1.32 and the drag and the inertia are small: the spring balances the drive. At the natural frequency the spring force and the inertia are both 5 and cancel, and the drag is 1, equal to the drive. At twice the natural frequency the inertia is 1.32 and the others are small: the inertia balances the drive.': 'Ba biểu đồ cột về độ lớn của bốn lực tác dụng lên vật, theo đơn vị lực cưỡng bức, với Q bằng 5. Ở một nửa tần số riêng, lực lò xo là 1,32, còn lực cản và quán tính nhỏ: lò xo cân bằng với lực cưỡng bức. Ở tần số riêng, lực lò xo và quán tính đều bằng 5 và triệt tiêu nhau, còn lực cản bằng 1, bằng lực cưỡng bức. Ở hai lần tần số riêng, quán tính là 1,32 và các lực khác nhỏ: quán tính cân bằng với lực cưỡng bức.'
+'drag': 'lực cản'
+'drive': 'cưỡng bức'
+'inertia': 'quán tính'
+'mass': 'khối lượng'
+'resonance': 'cộng hưởng'
+'spring': 'lò xo'
+'stiffness': 'độ cứng'

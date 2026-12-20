@@ -1,7 +1,7 @@
 ---
 title: Năng lượng và hệ số phẩm chất
 source: content/M2-oscillations-and-waves/02-damping/04-dmp-energy-q.md
-source_hash: "72355218"
+source_hash: "17a238ef"
 translator: agent
 reviewed_by: ""
 ---
@@ -77,7 +77,7 @@ Một chiếc xích đu giảm một nửa biên độ sau 10 lần đưa. Tìm 
 
 Sau 10 lần đưa, biên độ được nhân với $e^{-10\Lambda} = 1/2$, nên
 $$ \Lambda = \frac{\ln 2}{10} = 0.0693 , \qquad Q \approx \frac{\pi}{\Lambda} = 45.3 . $$
-Mỗi lần đưa giữ lại $e^{-\Lambda} = 0{,}933$ biên độ của lần trước, và $0{,}933^2 = 0{,}871$ năng lượng. Vậy nó mất 12,9 % năng lượng trong mỗi lần đưa, trong khi @eq:dmp-q-energy cho $2\pi/Q = 13{,}9\,\%$. Phần chênh lệch là $\pi/Q$ của phép gần đúng. Một chiếc xích đu dài $\qty{2.5}{m}$ có chu kì $T = 2\pi\sqrt{L/\const{g}} = \qty{3.17}{s}$, nên thời gian tắt dần năng lượng của nó là $\tau = Q/\omega_0 = QT/2\pi = \qty{22.9}{s}$.
+Mỗi lần đưa giữ lại $e^{-\Lambda} = 0{,}933$ biên độ của lần trước, và $0{,}933^2 = 0{,}871$ năng lượng. Vậy nó mất 12,9 % năng lượng trong mỗi lần đưa, trong khi @eq:dmp-q-energy cho $2\pi/Q = 13{,}9\,\%$. Phần chênh lệch là $\pi/Q$ của phép gần đúng. Một chiếc xích đu dài $L = \qty{2.5}{m}$ có chu kì $T = 2\pi\sqrt{L/\const{g}} = \qty{3.17}{s}$, nên thời gian tắt dần năng lượng của nó là $\tau = Q/\omega_0 = QT/2\pi = \qty{22.9}{s}$.
 :::
 
 ::: example ex:dmp-guitar (Một nốt đàn guitar kéo dài bao lâu)
@@ -95,7 +95,7 @@ Một nốt ở $\qty{196}{Hz}$ với $Q = 1000$. (a) Dải nằm giữa các đ
 ::: example ex:dmp-quartz (Một âm thoa thạch anh)
 Tinh thể của một đồng hồ thạch anh là một âm thoa nhỏ dao động ở $\qty{32768}{Hz}$, tức là $2^{15}$ chu kì mỗi giây. Trong vỏ kín, không có không khí, Friedt và Carry đo được $Q \approx 10^4$; khi mở vỏ, khoảng $10^3$ [@friedt2007]. Tìm thời gian tắt dần của năng lượng trong chân không, và độ dịch tần số do sự tắt dần trong không khí.
 
-Trong chân không, $\gamma = \omega_0/Q = 2\pi \times \qty{32768}{Hz}/10^4 = \qty{20.6}{1/s}$, nên $\tau = \qty{48.6}{ms}$. Biên độ giảm còn $e^{-\pi}$ sau $Q$ chu kì, tức là $10^4/\qty{32768}{Hz} = \qty{0.305}{s}$. Trong không khí, @eq:dmp-shift cho độ dịch $f_0/8Q^2 = \qty{0.0041}{Hz}$. Tần số đo được giảm $\qty{13}{Hz}$, còn $\qty{32755}{Hz}$, khi mở vỏ [@friedt2007]. Như vậy lớn hơn ba nghìn lần so với mức sự tắt dần có thể giải thích. Friedt và Carry quy cả hai thay đổi cho tương tác nhớt của các nhánh âm thoa với không khí [@friedt2007]. Không khí chuyển động cùng các nhánh cộng thêm vào khối lượng của chúng, và một dao động tử nặng hơn có tần số thấp hơn.
+Trong chân không, $\gamma = \omega_0/Q = 2\pi \times \qty{32768}{Hz}/10^4 = \qty{20.6}{1/s}$, nên $\tau = \qty{48.6}{ms}$. Biên độ giảm còn $e^{-\pi}$ sau $Q$ chu kì, tức là $10^4/\qty{32768}{Hz} = \qty{0.305}{s}$. Trong không khí, với $f_0 = \qty{32768}{Hz}$ và $Q = 10^3$, @eq:dmp-shift cho độ dịch $f_0/8Q^2 = \qty{0.0041}{Hz}$. Tần số đo được giảm $\qty{13}{Hz}$, còn $\qty{32755}{Hz}$, khi mở vỏ [@friedt2007]. Như vậy lớn hơn ba nghìn lần so với mức sự tắt dần có thể giải thích. Friedt và Carry quy cả hai thay đổi cho tương tác nhớt của các nhánh âm thoa với không khí [@friedt2007]. Không khí chuyển động cùng các nhánh cộng thêm vào khối lượng của chúng, và một dao động tử nặng hơn có tần số thấp hơn.
 :::
 
 ## Hệ số phẩm chất của các dao động tử thật
@@ -121,9 +121,9 @@ Các giá trị trải qua mười bậc của mười. Một chiếc ô tô đ�
 $Q$ thuộc về cả dao động tử, không chỉ thuộc về vật liệu của nó. Âm thoa có một giá trị $Q$ trong vỏ và một giá trị khác trong không khí, và một dây đàn có một giá trị $Q$ trên cây đàn guitar và một giá trị khác trên một thanh thép.
 
 ::: estimate est:dmp-clock (Năng lượng giữ cho một chiếc đồng hồ chạy)
-Một chiếc đồng hồ quả lắc đứng chạy trong 8 ngày trong khi một quả tạ $\qty{4}{kg}$ hạ xuống, chẳng hạn, $\qty{1.2}{m}$. Con lắc của nó gõ nhịp giây, nên chu kì của nó là $\qty{2}{s}$ và chiều dài của nó là $L = \const{g}T^2/4\pi^2 = \qty{0.994}{m}$. Lấy một quả nặng $\qty{1}{kg}$ dao động $3^\circ$ về mỗi phía. Con lắc phải có $Q$ ít nhất bằng bao nhiêu?
+Một chiếc đồng hồ quả lắc đứng chạy trong 8 ngày trong khi một quả tạ $\qty{4}{kg}$ hạ xuống, chẳng hạn, $\qty{1.2}{m}$. Con lắc của nó gõ nhịp giây, nên chu kì của nó là $T = \qty{2}{s}$ và chiều dài của nó là $L = \const{g}T^2/4\pi^2 = \qty{0.994}{m}$. Lấy một quả nặng $\qty{1}{kg}$ dao động $3^\circ$ về mỗi phía. Con lắc phải có $Q$ ít nhất bằng bao nhiêu?
 
-Quả tạ cho công suất $P = mgh/t = (\qty{4}{kg})\const{g}(\qty{1.2}{m})/(8 \times \qty{86400}{s}) = \qty{6.8e-5}{W}$, tức là $\qty{1.36e-4}{J}$ trong mỗi chu kì 2 s. Con lắc chứa $E = mgL(1 - \cos 3^\circ) = \qty{0.0134}{J}$. Một phần công suất dùng cho ma sát của các bánh răng, nên bản thân con lắc mất nhiều nhất $\Delta E = \qty{1.36e-4}{J}$ mỗi chu kì, và theo @eq:dmp-q-energy
+Quả tạ cho công suất $P = mgh/t = (\qty{4}{kg})\const{g}(\qty{1.2}{m})/(8 \times \qty{86400}{s}) = \qty{6.8e-5}{W}$, tức là $\qty{1.36e-4}{J}$ trong mỗi chu kì 2 s. Với $m = \qty{1}{kg}$ và $L = \qty{0.994}{m}$, con lắc chứa $E = m\const{g}L(1 - \cos 3^\circ) = \qty{0.0134}{J}$. Một phần công suất dùng cho ma sát của các bánh răng, nên bản thân con lắc mất nhiều nhất $\Delta E = \qty{1.36e-4}{J}$ mỗi chu kì, và theo @eq:dmp-q-energy
 $$ Q \ge 2\pi\,\frac{\qty{0.0134}{J}}{\qty{1.36e-4}{J}} = 620 . $$
 Một con lắc cọ xát ở trục quay hay kéo một quả nặng lớn trong không khí không thể giữ cho đồng hồ chạy với công suất nhỏ như vậy.
 :::

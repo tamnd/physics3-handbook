@@ -1,7 +1,7 @@
 ---
 title: Tắt dần yếu, tới hạn và mạnh
 source: content/M2-oscillations-and-waves/02-damping/03-dmp-regimes.md
-source_hash: "aac3709b"
+source_hash: "9b902d05"
 translator: agent
 reviewed_by: ""
 ---
@@ -84,7 +84,7 @@ Một chiếc ô tô $\qty{1200}{kg}$ đặt trên bốn lò xo cùng tác dụn
 
 Khi không có tắt dần, $\omega_0 = \sqrt{k/m} = \sqrt{\qty{8.0e4}{N/m}/\qty{1200}{kg}} = \qty{8.16}{rad/s}$, nên $f_0 = \qty{1.30}{Hz}$. Theo @eq:dmp-critical-b,
 $$ b_\mathrm{c} = 2\sqrt{km} = 2\sqrt{\qty{8.0e4}{N/m} \times \qty{1200}{kg}} = \qty{1.96e4}{kg/s} . $$
-Với 0,3 giá trị này, $b = \qty{5.88e3}{kg/s}$ và $\gamma = b/m = \qty{4.90}{1/s}$. Khi đó $\omega_\mathrm{d} = \sqrt{\omega_0^2 - \gamma^2/4} = \qty{7.79}{rad/s}$, và $T_\mathrm{d} = \qty{0.807}{s}$. Bị ấn xuống rồi thả ra, thân xe đi qua vị trí nghỉ và vọt lố, tại $t = T_\mathrm{d}/2$, một đoạn bằng
+Với 0,3 giá trị này, $b = \qty{5.88e3}{kg/s}$, và với $m = \qty{1200}{kg}$, hệ số tắt dần là $\gamma = b/m = \qty{4.90}{1/s}$. Khi đó $\omega_\mathrm{d} = \sqrt{\omega_0^2 - \gamma^2/4} = \qty{7.79}{rad/s}$, và $T_\mathrm{d} = \qty{0.807}{s}$. Bị ấn xuống rồi thả ra, thân xe đi qua vị trí nghỉ và vọt lố, tại $t = T_\mathrm{d}/2$, một đoạn bằng
 $$ e^{-\gamma T_\mathrm{d}/4} = e^{-0.988} = 0.37 $$
 lần độ ấn, như @fig:dmp-car-model cho thấy. Lần vọt lố tiếp theo bằng $0{,}37^2 = 0{,}14$ lần độ ấn, nên chiếc xe ổn định sau khoảng một lần nảy.
 :::

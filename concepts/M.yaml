@@ -1125,21 +1125,24 @@
 - id: driven-oscillator
   term:
     en: driven oscillator
+    vi: dao động tử cưỡng bức
   forms:
     en: [driven oscillators]
-  home: M2/03-resonance
+  home: M2/03-resonance/02-rsn-driven
   prerequisites: [damped-oscillator]
 - id: steady-state
   term:
     en: steady state
-  home: M2/03-resonance
+    vi: trạng thái ổn định
+  home: M2/03-resonance/02-rsn-driven
   prerequisites: [driven-oscillator]
 - id: transient
   term:
     en: transient
+    vi: quá trình quá độ
   forms:
     en: [transients]
-  home: M2/03-resonance
+  home: M2/03-resonance/02-rsn-driven
   prerequisites: [driven-oscillator]
 - id: resonance
   term:
@@ -1147,29 +1150,33 @@
     vi: cộng hưởng
   forms:
     en: [resonances]
-  home: M2/03-resonance
+  home: M2/03-resonance/03-rsn-response
   prerequisites: [driven-oscillator, angular-frequency]
 - id: phase-lag
   term:
     en: phase lag
-  home: M2/03-resonance
+    vi: độ trễ pha
+  home: M2/03-resonance/02-rsn-driven
   prerequisites: [driven-oscillator, phase-constant]
 - id: resonance-width
   term:
     en: width of a resonance
-  home: M2/03-resonance
+    vi: độ rộng cộng hưởng
+  home: M2/03-resonance/04-rsn-power
   prerequisites: [resonance, quality-factor]
 - id: lorentzian
   term:
     en: Lorentzian
-  home: M2/03-resonance
+    vi: đường Lorentz
+  home: M2/03-resonance/04-rsn-power
   prerequisites: [resonance-width]
 - id: tuned-mass-damper
   term:
     en: tuned mass damper
+    vi: bộ giảm chấn khối lượng điều hưởng
   forms:
     en: [tuned mass dampers]
-  home: M2/03-resonance
+  home: M2/03-resonance/06-rsn-applications
   prerequisites: [resonance]
 - id: coupled-oscillators
   term:

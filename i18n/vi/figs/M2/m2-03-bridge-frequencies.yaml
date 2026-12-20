@@ -1,0 +1,13 @@
+# The labels of figs/M2/m2-03-bridge-frequencies.py in Vietnamese.
+'Millennium Bridge, sideways': 'cầu Thiên niên kỉ, ngang'
+'Tacoma Narrows bridge': 'cầu Tacoma Narrows'
+'Two rows on one frequency axis from 0 to 2.4 hertz. In the row of the Millennium Bridge, dots mark its sideways modes at 0.49, 0.8 and 1.0 hertz, and a shaded band below 1.3 hertz marks the bridges that can sway like it. Hollow dots mark the sideways push of walkers near 1 hertz and their vertical push near 2 hertz. In the row of the Tacoma Narrows bridge, dots mark the twisting at 0.20 and 0.23 hertz and the vertical motion at 0.60 hertz. A hollow dot marks the vortices of the wind near 1 hertz, far from the twisting.': 'Hai hàng trên cùng một trục tần số từ 0 đến 2,4 hertz. Ở hàng của cầu Thiên niên kỉ, các chấm đánh dấu các mode ngang của nó ở 0,49, 0,8 và 1,0 hertz. Một dải tô dưới 1,3 hertz đánh dấu những cây cầu có thể đung đưa như nó. Các chấm rỗng đánh dấu lực đẩy ngang của người đi bộ gần 1 hertz và lực đẩy thẳng đứng của họ gần 2 hertz. Ở hàng của cầu Tacoma Narrows, các chấm đánh dấu chuyển động xoắn ở 0,20 và 0,23 hertz và chuyển động thẳng đứng ở 0,60 hertz. Một chấm rỗng đánh dấu các xoáy của gió gần 1 hertz, xa tần số xoắn.'
+'below 1.3 Hz': 'dưới 1,3 Hz'
+'centre 1': 'giữa 1'
+'centre 2': 'giữa 2'
+'south': 'nam'
+'twist': 'xoắn'
+'vertical': 'thẳng đứng'
+'vortices of the wind': 'xoáy của gió'
+'walkers, sideways': 'người đi bộ, ngang'
+'walkers, vertical': 'người đi bộ, thẳng đứng'

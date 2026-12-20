@@ -1657,6 +1657,39 @@ entries:
     home: M2
     source: university textbooks
     note: the regime name Tắt dần mạnh; the motion returns without oscillation
+  - en: driven oscillator
+    vi: dao động tử cưỡng bức
+    home: M2
+    source: university textbooks
+    note: its motion is dao động cưỡng bức, the GDPT 2018 term
+  - en: steady state
+    vi: trạng thái ổn định
+    home: M2
+    source: university textbooks
+    note: E1 Chapter 11 uses the same term for an AC circuit
+  - en: transient
+    vi: quá trình quá độ
+    home: M2
+    source: university textbooks
+    note: the part of the motion that dies away after the drive starts
+  - en: resonance
+    vi: cộng hưởng
+    home: M2
+    source: GDPT 2018
+  - en: phase lag
+    vi: độ trễ pha
+    home: M2
+    source: university textbooks
+  - en: width of a resonance
+    vi: độ rộng cộng hưởng
+    home: M2
+    source: university textbooks
+    note: the full width at half power
+  - en: Lorentzian
+    vi: đường Lorentz
+    home: M2
+    source: university textbooks
+    note: the curve of a resonance near its peak
   - en: ferromagnetism
     vi: tính sắt từ
     home: E1

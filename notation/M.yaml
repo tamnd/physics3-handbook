@@ -424,6 +424,49 @@ symbols:
     meaning: the added mass of a body in a fluid
     volume: M2/02-damping
     local: false
+  # M2 Oscillations and Waves, Chapter 3
+  - latex: F_0
+    macro: ""
+    meaning: the amplitude of a driving force
+    concept: driven-oscillator
+    volume: M2/03-resonance
+    local: false
+  - latex: \delta
+    macro: ""
+    meaning: the phase lag of the motion behind the drive
+    concept: phase-lag
+    volume: M2/03-resonance
+    local: true
+  - latex: u
+    macro: ""
+    meaning: the drive frequency in units of the natural frequency
+    concept: driven-oscillator
+    volume: M2/03-resonance
+    local: true
+  - latex: \langle P\rangle
+    macro: ""
+    meaning: the mean power that a drive gives to an oscillator
+    concept: resonance
+    volume: M2/03-resonance
+    local: false
+  - latex: P_\mathrm{max}
+    macro: ""
+    meaning: the mean power of a drive at the natural frequency
+    concept: resonance
+    volume: M2/03-resonance
+    local: true
+  - latex: \omega_\pm
+    macro: ""
+    meaning: the half-power points of a resonance
+    concept: resonance-width
+    volume: M2/03-resonance
+    local: false
+  - latex: \Delta\omega
+    macro: ""
+    meaning: the full width of a resonance at half power
+    concept: resonance-width
+    volume: M2/03-resonance
+    local: false
   # M2 Oscillations and Waves, chapter 8
   - latex: F_\mathrm{T}
     macro: ""
