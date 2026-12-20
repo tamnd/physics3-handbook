@@ -7,6 +7,8 @@ import (
 	"math/cmplx"
 	"os"
 	"path/filepath"
+	"strconv"
+	"strings"
 	"testing"
 )
 
@@ -159,5 +161,93 @@ func TestRunWritesOut(t *testing.T) {
 		if err := run(append(bad, "-out", dir), &w); err == nil {
 			t.Errorf("%v is accepted", bad)
 		}
+	}
+}
+
+// writeWAV writes the samples x (from -1 to 1) as a 16-bit PCM WAV file with the given channels, each channel
+// carrying the same samples.
+func writeWAV(t *testing.T, path string, x []float64, rate, channels int) {
+	t.Helper()
+	data := make([]byte, 0, 2*channels*len(x))
+	for _, v := range x {
+		s := uint16(int16(math.Round(v * 32767)))
+		for c := 0; c < channels; c++ {
+			data = append(data, byte(s), byte(s>>8))
+		}
+	}
+	le := func(v uint32, n int) []byte {
+		b := make([]byte, n)
+		for i := range b {
+			b[i] = byte(v >> (8 * i))
+		}
+		return b
+	}
+	var b bytes.Buffer
+	b.WriteString("RIFF")
+	b.Write(le(uint32(36+len(data)), 4))
+	b.WriteString("WAVEfmt ")
+	b.Write(le(16, 4))
+	b.Write(le(1, 2))
+	b.Write(le(uint32(channels), 2))
+	b.Write(le(uint32(rate), 4))
+	b.Write(le(uint32(rate*2*channels), 4))
+	b.Write(le(uint32(2*channels), 2))
+	b.Write(le(16, 2))
+	b.WriteString("data")
+	b.Write(le(uint32(len(data)), 4))
+	b.Write(data)
+	if err := os.WriteFile(path, b.Bytes(), 0o644); err != nil {
+		t.Fatal(err)
+	}
+}
+
+// TestWAV writes a recording of eight harmonics of 125 Hz, with the amplitudes 0.3/n, reads it back, and checks the
+// peaks of its spectrum.
+func TestWAV(t *testing.T) {
+	dir := t.TempDir()
+	const rate = 48000
+	x := make([]float64, rate)
+	for i := range x {
+		for n := 1; n <= 8; n++ {
+			x[i] += 0.3 / float64(n) * math.Sin(2*math.Pi*125*float64(n)*float64(i)/rate+0.3*float64(n))
+		}
+	}
+	for _, ch := range []int{1, 2} {
+		path := filepath.Join(dir, "voice.wav")
+		writeWAV(t, path, x, rate, ch)
+		y, r, err := ReadWAV(path)
+		if err != nil || r != rate || len(y) != rate || math.Abs(y[100]-x[100]) > 1e-4 {
+			t.Fatalf("%d channels: rate %g, %d samples, %v", ch, r, len(y), err)
+		}
+		var w bytes.Buffer
+		if err := run([]string{"-wav", path, "-out", dir}, &w); err != nil {
+			t.Fatal(err)
+		}
+		b, err := os.ReadFile(filepath.Join(dir, "wav_peaks.csv"))
+		if err != nil {
+			t.Fatal(err)
+		}
+		var got []float64
+		for _, line := range strings.Split(strings.TrimSpace(string(b)), "\n")[2:] {
+			f, _ := strconv.ParseFloat(strings.Split(line, ",")[0], 64)
+			got = append(got, f)
+		}
+		if len(got) != 8 {
+			t.Fatalf("%d channels: peaks %v", ch, got)
+		}
+		for n, f := range got {
+			if math.Abs(f-125*float64(n+1)) > 0.5 {
+				t.Errorf("%d channels: peak %d at %g Hz", ch, n+1, f)
+			}
+		}
+	}
+	if err := run([]string{"-wav", filepath.Join(dir, "voice.wav"), "-from", "0.9", "-out", dir}, &bytes.Buffer{}); err == nil {
+		t.Error("a piece past the end of the recording gave no error")
+	}
+	if err := os.WriteFile(filepath.Join(dir, "bad.wav"), []byte("not a wav file"), 0o644); err != nil {
+		t.Fatal(err)
+	}
+	if _, _, err := ReadWAV(filepath.Join(dir, "bad.wav")); err == nil {
+		t.Error("a file that is not WAV gave no error")
 	}
 }

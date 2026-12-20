@@ -74,6 +74,14 @@ $$ \lvert c_n\rvert = \frac{2B}{\pi n}\cdot\frac{1}{n\omega_1} = \frac{2(4A/T)}{
 for odd $n$, and its harmonics have the amplitudes $2\lvert c_n\rvert = 8A/(\pi^2n^2)$. For even $n \ne 0$ the slope has $c_n = 0$, so the triangle has none either, and its mean is zero. (b) The fundamental has the mean square $\tfrac12(8A/\pi^2)^2 = 32A^2/\pi^4$. Divided by $A^2/3$ this is $96/\pi^4 = 0.986$. The fundamental holds 98.6 percent of the power, against 81.1 percent for the square wave. (c) The third harmonic of the triangle is $1/9$ of the fundamental, while that of the square wave is $1/3$. The triangle has much less power in the high harmonics, so it sounds softer and rounder, closer to a pure tone. It has corners and no jumps, and @rem:stw-convergence says that corners give coefficients that fall as $1/n^2$.
 :::
 
+::: answer exr:fou-read-lines
+(a) $\qty{2.5}{ms}$. (b) $\qty{2.875}{V^2}$ and $\qty{1.70}{V}$. (c) $0.70$. (d) $\qty{0.29}{W}$.
+:::
+
+::: solution exr:fou-read-lines
+(a) The lines are at the multiples of $\qty{400}{Hz}$, so $f_1 = \qty{400}{Hz}$ and $T = 1/f_1 = \qty{2.5}{ms}$. (b) A harmonic of the amplitude $a$ has $\lvert c_n\rvert = \lvert c_{-n}\rvert = a/2$, so it adds $a^2/2$ to the sum in @eq:fou-parseval, and the mean adds its square. The mean square is $(\qty{0.5}{V})^2 + \tfrac12\left((\qty{2.0}{V})^2 + (\qty{1.0}{V})^2 + (\qty{0.5}{V})^2\right) = \qty{0.25}{V^2} + \qty{2.625}{V^2} = \qty{2.875}{V^2}$. The rms value is $\sqrt{\qty{2.875}{V^2}} = \qty{1.70}{V}$. (c) The fundamental gives $\qty{2.0}{V^2}$, and $2.0/2.875 = 0.70$. (d) The mean power is the mean of $V^2/R$, $\qty{2.875}{V^2}/\qty{10}{\Omega} = \qty{0.29}{W}$.
+:::
+
 ::: answer exr:fou-triangle-pulse
 (b) At $f = k/t_w$ for every whole number $k \ne 0$. $\lvert X\rvert$ falls as $1/f^2$, against $1/f$ for the rectangle. (c) Yes: $\sigma_f = \sqrt{3}/(2\pi t_w) = 0.276/t_w$.
 :::
@@ -118,6 +126,14 @@ $\sigma_t\sigma_f \ge 1/(4\pi)$, with equality only when $x' = -kt\,x$ for a con
 Since $xx' = \tfrac12(x^2)'$, integration by parts gives $\int tx\,x'\,\mathrm{d}t = -\tfrac12\int x^2\,\mathrm{d}t = -E/2$. The transform of $x'$ is $i2\pi fX$, so by @eq:fou-plancherel $\int x'^2\,\mathrm{d}t = 4\pi^2\int f^2\lvert X\rvert^2\,\mathrm{d}f = 4\pi^2E\sigma_f^2$. Also $\int t^2x^2\,\mathrm{d}t = E\sigma_t^2$. Put these into the inequality and take the square root. Cauchy and Schwarz give an equality only when $v$ is a constant times $u$.
 :::
 
+::: answer exr:fou-decay-db
+(a) 20 dB/s. (b) $2\tau = \qty{0.434}{s}$, $\tau = \qty{0.217}{s}$. (c) $\qty{0.733}{Hz}$ and $Q = 267$. (d) No: the window gives lines at least $\qty{2}{Hz}$ wide.
+:::
+
+::: solution exr:fou-decay-db
+(a) The level falls from $-10$ dB at $\qty{0.5}{s}$ to $-50$ dB at $\qty{2.5}{s}$: 40 dB in $\qty{2.0}{s}$, or 20 dB/s. (b) The amplitude loses 8.69 dB in $2\tau$, so $2\tau$ is 8.69 dB divided by 20 dB/s, $\qty{0.434}{s}$, and $\tau = \qty{0.217}{s}$. (c) By @eq:fou-note-width the width is $1/(2\pi \times \qty{0.217}{s}) = \qty{0.733}{Hz}$, and $Q = f_0/\text{width} = \qty{196}{Hz}/\qty{0.733}{Hz} = 267$. The same comes from $Q = \pi f_0 \cdot 2\tau = \pi(\qty{196}{Hz})(\qty{0.434}{s})$. (d) The width of (c) is that of $\lvert X\rvert^2$. The width of $\lvert X\rvert$ is $\sqrt{3}$ times larger, $\qty{1.27}{Hz}$. A Hann window of $\qty{1}{s}$ by itself makes the line $2/t_w = \qty{2}{Hz}$ wide, more than the width of the note, so the window sets the width. To see the width of the note the piece must be much longer than $2/\qty{0.733}{Hz} = \qty{2.7}{s}$. By then the note has fallen by more than 50 dB, into the noise of the room.
+:::
+
 ::: answer exr:fou-heart-rate
 (a) $N = 600$, $\delta f = \qty{0.05}{Hz}$ and $f_\mathrm{s}/2 = \qty{15}{Hz}$. (b) 72 beats per minute. (c) To about half a bin, $\pm 1.5$ beats per minute; a longer record makes it more precise.
 :::
@@ -160,6 +176,24 @@ In @eq:fou-dft, $\sum_n e^{i2\pi kn/N}e^{-i2\pi jn/N}$ is $N$ for $j = k$ and ze
 (a) $N^2 = 2^{40} = 1.10 \times 10^{12}$ products, at $10^9$ a second: $\qty{1100}{s}$, or $\qty{18.3}{min}$. (b) $N\log_2 N = 2^{20} \times 20 = 2.10 \times 10^7$ products: $\qty{0.021}{s}$. (c) The ratio is $N/\log_2 N = 2^{20}/20 = 52\,429$.
 :::
 
+::: answer exr:fou-samples
+(a) $\qty{3}{Hz}$, $\qty{17}{Hz}$, $\qty{23}{Hz}$, $\qty{37}{Hz}$, $\qty{43}{Hz}$ and $\qty{57}{Hz}$. (b) $\qty{23}{Hz}$. (c) Any rate above 60 a second.
+:::
+
+::: solution exr:fou-samples
+(a) The dashed sine has $\qty{3}{Hz}$. By @eq:fou-alias a cosine at $f$ and one at $f_\mathrm{s} - f$ give the same samples, and adding $f_\mathrm{s}$ to a frequency changes no sample, since $\cos(2\pi(f + f_\mathrm{s})n\Delta t) = \cos(2\pi fn\Delta t + 2\pi n)$. So $kf_\mathrm{s} \pm \qty{3}{Hz}$ all fit: $\qty{3}{Hz}$, $\qty{17}{Hz}$, $\qty{23}{Hz}$, $\qty{37}{Hz}$, $\qty{43}{Hz}$ and $\qty{57}{Hz}$. (b) The only one between $\qty{20}{Hz}$ and $\qty{30}{Hz}$ is $\qty{23}{Hz}$. (c) The Nyquist frequency must be above the fastest motor, $\qty{30}{Hz}$, so the rate must be above 60 samples a second. Then every frequency the motor can have is below $f_\mathrm{s}/2$ and has no alias in the range.
+:::
+
+::: answer exr:fou-two-bins
+(c) $d = 0.30$, $f = \qty{440.6}{Hz}$ and $A = \qty{0.80}{V}$.
+:::
+
+::: solution exr:fou-two-bins
+(a) The half of the cosine with the positive frequency is $\tfrac{A}{2}e^{i2\pi(j_0 + d)n/N}$. With $u = j_0 + d - j$, @eq:fou-dft gives the geometric series
+$$ X_j = \frac{A}{2}\sum_{n=0}^{N-1} e^{i2\pi un/N} = \frac{A}{2}\,\frac{1 - e^{i2\pi u}}{1 - e^{i2\pi u/N}} . $$
+The top has the size $2\lvert\sin\pi u\rvert$. For large $N$ the bottom is close to $2\pi\lvert u\rvert/N$ in size. So $\lvert X_j\rvert = (NA/2)\lvert\sin\pi u\rvert/(\pi\lvert u\rvert)$, and $2\lvert X_j\rvert/N = A\lvert\operatorname{sinc}u\rvert$. The bin $j_0$ has $u = d$, and the bin $j_0 + 1$ has $u = d - 1$, which gives $A\operatorname{sinc}(1 - d)$, since the sinc is even. (b) $\sin\pi(1 - d) = \sin\pi d$, so the ratio is $\dfrac{\sin\pi d/(\pi(1 - d))}{\sin\pi d/(\pi d)} = \dfrac{d}{1 - d}$. (c) The ratio is $0.294/0.687 = 0.428$, so $d = 0.428/1.428 = 0.300$. The bins are $1/\qty{0.5}{s} = \qty{2}{Hz}$ apart, so the tone is at $\qty{440}{Hz} + 0.300 \times \qty{2}{Hz} = \qty{440.6}{Hz}$. With $\operatorname{sinc}0.3 = \sin(0.3\pi)/(0.3\pi) = 0.858$, the amplitude is $\qty{0.687}{V}/0.858 = \qty{0.80}{V}$. The bin at $\qty{440}{Hz}$ on its own would read $\qty{0.69}{V}$, 14 percent low, which is why a window such as the Hann window is used.
+:::
+
 ::: answer exr:fou-helium-voice
 (a) It stays the same. (b) They rise by the factor 1.8: $\qty{1314}{Hz}$, $\qty{1962}{Hz}$ and $\qty{4392}{Hz}$. (c) The envelope of the harmonics moves up, while their spacing stays the same.
 :::
@@ -174,4 +208,38 @@ In @eq:fou-dft, $\sum_n e^{i2\pi kn/N}e^{-i2\pi jn/N}$ is $N$ for $j = k$ and ze
 
 ::: solution exr:fou-chirp-window
 (a) The call falls by $\qty{20}{kHz}$ in $\qty{2}{ms}$, at the rate $r = \qty{1e7}{Hz/s}$. In one window it moves by $rt_w$. (b) $rt_w = 1/t_w$ gives $t_w = 1/\sqrt{r} = \qty{3.2e-4}{s}$, and then both widths are $\sqrt{r} = \qty{3.2}{kHz}$. The trace is about this wide, or a little more, as the two widths add. (c) The thickness is about $rt_w + 1/t_w$. A shorter window makes $1/t_w$ larger, and a longer one makes $rt_w$ larger. The sum is smallest where the two terms are equal, which is the $t_w$ of (b). This is the trade of @sec:fou-spectrogram.
+:::
+
+::: answer exr:fou-melody
+(a) The notes start at $\qty{0}{s}$, $\qty{0.40}{s}$ and $\qty{0.80}{s}$, and each lasts $\qty{0.35}{s}$. (b) C5, E5 and G5. (c) No. (d) A window of at least $\qty{64}{ms}$, which blurs the times more.
+:::
+
+::: solution exr:fou-melody
+(a) Each note is a stack of three lines, from $\qty{0}{s}$ to $\qty{0.35}{s}$, from $\qty{0.40}{s}$ to $\qty{0.75}{s}$ and from $\qty{0.80}{s}$ to $\qty{1.15}{s}$. (b) The third lines lie near $\qty{1.57}{kHz}$, $\qty{1.98}{kHz}$ and $\qty{2.35}{kHz}$, so the pitches are near $\qty{523}{Hz}$, $\qty{660}{Hz}$ and $\qty{783}{Hz}$. An error of $\qty{30}{Hz}$ in reading a third line is an error of $\qty{10}{Hz}$ in the pitch, as for the line 10 in @ex:fou-pitch. The notes of the list are at least $\qty{39}{Hz}$ apart, so the notes are C5, E5 and G5. (c) The bins are $1/\qty{50}{ms} = \qty{20}{Hz}$ apart. C5 and $\mathrm{C}\sharp5$ are $\qty{554.37}{Hz} - \qty{523.25}{Hz} = \qty{31.1}{Hz}$ apart, $1.6$ bins, fewer than two, so they make one broad peak (@sec:fou-resolution). (d) Two bins need $1/t_w \le \qty{31.1}{Hz}/2$, so $t_w \ge 2/\qty{31.1}{Hz} = \qty{64}{ms}$. The start and the end of each note are then blurred over $\qty{64}{ms}$ in place of $\qty{50}{ms}$. This is the trade of @sec:fou-spectrogram.
+:::
+
+::: answer exr:fou-soprano
+(a) The line 2, $\qty{20}{Hz}$ from $F_1$, and the line 18, $\qty{40}{Hz}$ from $F_2$. (b) $\qty{880}{Hz}$, $\qty{1760}{Hz}$, $\qty{2640}{Hz}$ and $\qty{3520}{Hz}$; no. (c) The lines are too far apart to show the formants. (d) A line then sits near the peak of $F_1$.
+:::
+
+::: solution exr:fou-soprano
+(a) The lines are at $n \times \qty{125}{Hz}$. The line 2, at $\qty{250}{Hz}$, is $\qty{20}{Hz}$ from $F_1$. The line 18, at $\qty{2250}{Hz}$, is $\qty{40}{Hz}$ from $F_2$. The lines follow the dashed curve closely, so the humps of the vowel are easy to see. (b) The lines are at $\qty{880}{Hz}$, $\qty{1760}{Hz}$, $\qty{2640}{Hz}$ and $\qty{3520}{Hz}$. $F_1 = \qty{270}{Hz}$ lies far below the lowest line, so no line shows it, and the four lines cannot tell where the peak of the curve is. The vowel of who'd, with $F_1 = \qty{300}{Hz}$, gives nearly the same four lines. (c) A spectrum shows the envelope only at the lines, as in @lab:fou-voice-spectrum. At $\qty{880}{Hz}$ the lines are farther apart than the first formants of most vowels are from each other, so many vowels sound alike. (d) If $F_1$ moves up near $\qty{880}{Hz}$, the line 1 sits near the peak of the gain. The tract passes it with a large gain, so the note is louder for the same effort of the vocal folds.
+:::
+
+## The lab and the data
+
+::: answer exr:fou-lab-record-length
+(a) 12000 samples and 11025 samples, both with bins $\qty{4.00}{Hz}$ apart. (b) $\qty{15.5}{ms}$. (c) No.
+:::
+
+::: solution exr:fou-lab-record-length
+(a) $N = f_\mathrm{s}t_w$: $\qty{48000}{Hz} \times \qty{0.25}{s} = 12000$ and $\qty{44100}{Hz} \times \qty{0.25}{s} = 11025$. By @eq:fou-bin the bins are $1/t_w = \qty{4.00}{Hz}$ apart in both cases, since only the length counts. (b) The lines are $\qty{129.2}{Hz}$ apart, and two bins must fit in this, so $1/t_w \le \qty{64.6}{Hz}$ and $t_w \ge \qty{15.5}{ms}$. (c) No. A piece of $\qty{1}{s}$ gives bins $\qty{1}{Hz}$ apart, but the lines stay $\qty{129}{Hz}$ apart. The formant lies somewhere between two lines, and no length of the piece puts a line there. The error $f_1/2$ is set by the spacing of the lines, not by the bins (@mis:fou-more-samples). A long piece also smears the high lines, since a held note wobbles.
+:::
+
+::: answer exr:fou-lab-pluck
+(a) The lines 3, 6 and 9, so $d/L$ is close to $1/3$. (b) $d/L = 0.320$ or $0.347$, so $d = \qty{20.8}{cm}$ or $\qty{22.6}{cm}$. (c) $d = \qty{20.8}{cm}$.
+:::
+
+::: solution exr:fou-lab-pluck
+(a) The lines 3, 6 and 9 are all near $-26$ dB, at least 8 dB below their neighbours. By @eq:fou-lab-pluck the line $n$ is missing when $nd/L$ is a whole number, so $3d/L$ is close to 1 and $d/L$ is close to $1/3$, $d$ about $\qty{22}{cm}$. (b) With $x = \pi d/L$ the ratio of the line 3 to the line 1 is $\lvert\sin 3x\rvert/(3\sin x) = \lvert 3\sin x - 4\sin^3 x\rvert/(3\sin x) = \lvert 1 - \tfrac43\sin^2 x\rvert$. The level $-26.1$ dB is the ratio $10^{-26.1/20} = 0.0495$. So $1 - \tfrac43\sin^2 x = \pm 0.0495$, and $\sin^2 x = \tfrac34(1 \mp 0.0495) = 0.7129$ or $0.7871$. Then $\sin x = 0.8443$ or $0.8872$, $x = 57.60^\circ$ or $62.53^\circ$, and $d/L = x/180^\circ = 0.320$ or $0.347$. With $L = \qty{65}{cm}$, $d = \qty{20.8}{cm}$ or $\qty{22.6}{cm}$. The two values lie on the two sides of $L/3 = \qty{21.7}{cm}$. (c) The tape at $\qty{21}{cm}$ is $\qty{0.2}{cm}$ from $\qty{20.8}{cm}$ and $\qty{1.6}{cm}$ from $\qty{22.6}{cm}$, so $d = \qty{20.8}{cm}$ and $d/L = 0.320$. The level of the line 2 agrees: $\lvert\sin 2x\rvert/(2\sin x) = \cos x = 0.536$ is $-5.4$ dB, while $d/L = 0.347$ would give $\cos x = 0.461$, $-6.7$ dB.
 :::

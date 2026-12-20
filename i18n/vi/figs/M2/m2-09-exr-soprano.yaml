@@ -1,0 +1,5 @@
+# The labels of figs/M2/m2-09-exr-soprano.py in Vietnamese.
+'$\text{level}\;(\mathrm{dB})$': '$\text{mức}\;(\mathrm{dB})$'
+'(a)~pitch 125 Hz': '(a)~độ cao 125 Hz'
+'(b)~pitch 880 Hz': '(b)~độ cao 880 Hz'
+'Two plots of level in decibels against frequency from 0 to 3.5 kilohertz, each with the same dashed curve: a peak near 0.27 kilohertz, a broad dip, and two peaks near 2.3 and 3 kilohertz. (a) Many lines 125 hertz apart follow the curve. (b) Only four lines, at 0.88, 1.76, 2.64 and 3.52 kilohertz; the first lies far to the right of the first peak of the curve.': 'Hai đồ thị của mức tính bằng decibel theo tần số từ 0 đến 3,5 kilôhéc, mỗi đồ thị có cùng một đường cong nét đứt: một đỉnh gần 0,27 kilôhéc, một chỗ trũng rộng, và hai đỉnh gần 2,3 và 3 kilôhéc. (a) Nhiều vạch cách nhau 125 héc bám theo đường cong. (b) Chỉ bốn vạch, ở 0,88, 1,76, 2,64 và 3,52 kilôhéc; vạch đầu tiên nằm xa về bên phải của đỉnh đầu tiên của đường cong.'

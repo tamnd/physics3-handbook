@@ -104,3 +104,98 @@ def amplitude(x, dt, f, window="hann"):
     f = np.atleast_1d(np.asarray(f, float))
     e = np.exp(-2j * np.pi * np.outer(f, n) * dt)
     return 2 * np.abs(e @ (w * x)) / w.sum()
+
+
+# The lab (lab:fou-voice-spectrum). The simulated readings come from a model reader, not from a recording: the voice
+# above with the pitch and the formants below, recorded at 48 kHz, and a piece of 0.25 s from 0.25 s analysed with the
+# Hann window as the program sims/M2/fourier -wav does. The formants of the reader are 2 to 7 percent above the means
+# for men of Peterson and Barney; the pitch wobbles by 0.4 percent at 3 Hz, as a held note does.
+LAB_RATE = 48000.0
+LAB_VOWELS = {"hod": (122.0, (760, 1150, 2500), 0.3), "head": (125.0, (560, 1880, 2550), 1.1),
+              "heed": (129.0, (290, 2350, 3050), 2.0), "hawed": (123.0, (590, 880, 2500), 2.9),
+              "who'd": (128.0, (320, 920, 2300), 4.2)}
+LAB_PIECE = (12000, 12000)  # the first sample and the number of samples of the piece
+
+
+def lab_vowel(word):
+    """The model recording of the vowel of `word`, 0.5 s at 48 kHz: the times (s) and the signal."""
+    p, F, ph = LAB_VOWELS[word]
+    t = np.arange(24000) / LAB_RATE
+    f1 = p * (1 + 0.004 * np.sin(2 * math.pi * 3 * t + ph))
+    return t, voice(t, f1, np.tile(np.array(F, float), (len(t), 1)))
+
+
+def hann_spectrum(x, rate):
+    """The one-sided Hann amplitude 2|X_k|/sum(w) on the bins, as sims/M2/fourier: the frequencies and the amplitudes."""
+    w = np.sin(np.pi * np.arange(len(x)) / len(x)) ** 2
+    return np.fft.rfftfreq(len(x), 1 / rate), 2 * np.abs(np.fft.rfft(w * x)) / w.sum()
+
+
+def peaks(f, a, low):
+    """The local maxima of a above low, refined by a parabola through three points, as Peaks in sims/M2/fourier."""
+    out = []
+    for i in range(1, len(a) - 1):
+        if a[i] > a[i - 1] and a[i] >= a[i + 1] and a[i] > low:
+            d = 0.5 * (a[i - 1] - a[i + 1]) / (a[i - 1] - 2 * a[i] + a[i + 1])
+            out.append((f[i] + d * (f[i + 1] - f[i]), a[i] - 0.25 * (a[i - 1] - a[i + 1]) * d))
+    return out
+
+
+def lab_lines(word):
+    """The lines of the piece of the vowel below 4 kHz: a dict from the harmonic number n to (the frequency in Hz,
+    the level in dB below the strongest line)."""
+    t, x = lab_vowel(word)
+    n0, n = LAB_PIECE
+    f, a = hann_spectrum(x[n0:n0 + n], LAB_RATE)
+    pk = [(ff, aa) for ff, aa in peaks(f, a, a.max() * 1e-3) if ff < 4000]
+    top = max(aa for _, aa in pk)
+    p = LAB_VOWELS[word][0]
+    out = {}
+    for ff, aa in pk:
+        k = round(ff / p)
+        if k >= 1 and abs(ff / p - k) < 0.15:
+            out[k] = (ff, 20 * math.log10(aa / top))
+    return out
+
+
+def lab_reading(word):
+    """The readings of the lab for a vowel: the frequency of the line 10, and (n, frequency) of the strongest line in
+    the first two humps of the spectrum, the fundamental left out."""
+    lv = lab_lines(word)
+    mx = [k for k in sorted(lv) if k > 1 and lv.get(k - 1, (0, -99))[1] < lv[k][1] >= lv.get(k + 1, (0, -99))[1]]
+    return lv[10][0], (mx[0], lv[mx[0]][0]), (mx[1], lv[mx[1]][0])
+
+
+def lab_whistle(t):
+    """The model whistle of the lab: 1500 Hz that wanders by 3 Hz at 0.8 Hz, with a second harmonic 34 dB lower."""
+    ph = 2 * math.pi * (1500 * t - 3 / (2 * math.pi * 0.8) * (np.cos(2 * math.pi * 0.8 * t + 0.5) - math.cos(0.5)))
+    return np.sin(ph) + 0.02 * np.sin(2 * ph)
+
+
+def lab_width(tw):
+    """The full width at half height (Hz) of the Hann peak of the whistle, for a piece of tw seconds from 0.2 s."""
+    n0, n = int(0.2 * LAB_RATE), int(round(tw * LAB_RATE))
+    x = lab_whistle(np.arange(n0, n0 + n) / LAB_RATE)
+    w = np.sin(np.pi * np.arange(n) / n) ** 2
+    f = np.linspace(1500 - 3 / tw, 1500 + 3 / tw, 1201)
+    a = 2 * np.abs(np.exp(-2j * np.pi * np.outer(f, np.arange(n)) / LAB_RATE) @ (w * x)) / w.sum()
+    half = a.max() / 2
+    up = np.nonzero(a >= half)[0]
+    lo, hi = up[0], up[-1]
+    flo = f[lo - 1] + (half - a[lo - 1]) / (a[lo] - a[lo - 1]) * (f[lo] - f[lo - 1])
+    fhi = f[hi] + (half - a[hi]) / (a[hi + 1] - a[hi]) * (f[hi + 1] - f[hi])
+    return fhi - flo
+
+
+LAB_WINDOWS = (0.02, 0.05, 0.1, 0.2, 0.5)
+
+# The string of the lab: an A string (110 Hz) plucked at 0.245 of its length from the bridge. The ideal levels
+# |sin(n pi beta)|/n, with a colouring of the body of up to 2.5 dB, in dB below the strongest line.
+LAB_BETA = 0.245
+LAB_BODY = (1.5, -2.0, 0.5, 2.5, -1.0, -2.5, 1.0, 0.0, 2.0, -1.5)
+
+
+def lab_string():
+    """The levels (dB below the strongest) of the harmonics 1 to 10 of the plucked string of the lab."""
+    v = [20 * math.log10(abs(math.sin(n * math.pi * LAB_BETA)) / n) + LAB_BODY[n - 1] for n in range(1, 11)]
+    return [round(x - max(v), 1) for x in v]

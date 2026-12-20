@@ -9,7 +9,7 @@ The discrete Fourier transform X_k = sum x_n e^{-2 pi i k n/N} of sampled signal
 - the Lorentzian of a decaying note, with the full width gamma/pi at half height;
 - the tidal lines in the hourly record of January 2025 at Boston.
 
-It is the simulation `fourier` of M2, Chapter 9.
+It is the simulation `fourier` of M2, Chapter 9. With `-wav` it reads a recording instead, for the lab of that chapter.
 
 ## Run
 
@@ -19,6 +19,14 @@ go run ./M2/fourier -out M2/fourier/out
 ```
 
 Flags: `-tide` (the hourly record, "../data/M1/boston-tide-2025/extract/hourly.csv"), `-gamma` (the decay rate of the note, 2 per second, from 0.5 to 20), `-cycles` (the cycles of the tone bursts, "3,10,30", each from 1 to 100) and `-out` (the output folder). The record must have one value each hour with no gaps.
+
+To analyse a recording, as in the lab `lab:fou-voice-spectrum`:
+
+```sh
+go run ./M2/fourier -wav vowels.wav -from 3.5 -dur 0.25 -out mine
+```
+
+The file must be a WAV file of 16-bit samples (the program takes the first channel). `-from` and `-dur` choose the piece in seconds (0.5 and 0.25), `-fmax` the highest frequency written (4000 Hz), and `-step` the step in frequency (0, the bin width 1/dur). The program writes `wav.csv` (the Hann amplitude and the level in dB below the largest) and `wav_peaks.csv` (the peaks less than 50 dB below the largest, refined by a parabola), and prints the peaks.
 
 ## Output
 
@@ -55,7 +63,7 @@ The first line of each CSV file is a comment with the command that wrote it. `ou
 
 ### What one month can and cannot show
 
-N2 is 0.036 cpd from M2 and S2 is 0.068 cpd from M2, so they are 1.1 and 2.1 resolution widths away. The Hann window makes the main lobe 2/T wide on each side, and N2 and S2 merge with M2: the Hann spectrum shows only O1, K1 and M2. With no window, the spectrum has peaks near N2 and S2, but the side lobes of M2 fall at the same frequencies and have heights of the same order, so the heights 0.34 and 0.33 m are not the amplitudes of N2 and S2. The amplitudes at the exact frequencies with no window are 0.138 (O1), 0.189 (K1), 0.246 (N2), 1.332 (M2) and 0.248 m (S2). To separate N2 and S2 from M2 a longer record is necessary (a resolution of 1/T much smaller than 0.036 cpd, so T of several months), or a least-squares fit of the five lines with their known frequencies, as in M1, Chapter 13.
+N2 is 0.036 cpd from M2 and S2 is 0.068 cpd from M2, so they are 1.1 and 2.1 resolution widths away. The Hann window makes the main lobe 2/T wide on each side, so N2 merges with M2 and S2 shows only as a shoulder on its side: the Hann spectrum has peaks only at O1, K1 and M2. With no window, the spectrum has peaks near N2 and S2, but the side lobes of M2 fall at the same frequencies and have heights of the same order, so the heights 0.34 and 0.33 m are not the amplitudes of N2 and S2. The amplitudes at the exact frequencies with no window are 0.138 (O1), 0.189 (K1), 0.246 (N2), 1.332 (M2) and 0.248 m (S2). To separate N2 and S2 from M2 a longer record is necessary (a resolution of 1/T much smaller than 0.036 cpd, so T of several months), or a least-squares fit of the five lines with their known frequencies, as in M1, Chapter 13.
 
 ## Tests
 
@@ -65,6 +73,7 @@ N2 is 0.036 cpd from M2 and S2 is 0.068 cpd from M2, so they are 1.1 and 2.1 res
 - The parabola through three points finds the top of a sampled parabola to 1e-12.
 - The reader refuses a record with a missing hour, and reads 744 hours from the record of January 2025.
 - The command writes the files; the summary has the FFT, Parseval, aliasing and decay results, the product 1 for each burst, and the peaks of O1, K1 and M2 with both windows, M2 near 1.932 cpd with an amplitude from 1.2 to 1.5 m, and no peak without a name in the Hann spectrum. The command refuses 0 cycles, gamma = 100 and a missing file.
+- A WAV file of eight harmonics of 125 Hz, mono and stereo, reads back with its sample rate, and its spectrum has eight peaks within 0.5 Hz of 125n Hz. The reader refuses a file that is not WAV, and the command refuses a piece past the end of the recording.
 
 ## Data
 

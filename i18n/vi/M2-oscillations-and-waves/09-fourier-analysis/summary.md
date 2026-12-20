@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/M2-oscillations-and-waves/09-fourier-analysis/summary.md
-source_hash: "ac4529a7"
+source_hash: "434e9f44"
 translator: agent:e1ch03
 reviewed_by: ""
 ---
@@ -14,6 +14,7 @@ reviewed_by: ""
 - Biến đổi Fourier rời rạc. Một bản ghi gồm $N$ mẫu với tần số lấy mẫu $f_\mathrm{s} = 1/\Delta t$ có DFT là $X_j$ (@eq:fou-dft), với biến đổi ngược @eq:fou-idft. Các ô của nó cách nhau $\delta f = 1/(N\Delta t)$ (@eq:fou-bin), tức là một chia cho độ dài của bản ghi. Một âm đơn có biên độ $A$ nằm trên một ô cho $\lvert X_j\rvert = NA/2$. FFT tính DFT với khoảng $N\log_2 N$ phép nhân thay vì $N^2$.
 - Chồng phổ và rò rỉ. Không tần số nào trên tần số Nyquist $f_\mathrm{s}/2$ có thể nhìn thấy được: $f_\mathrm{s} - f$ cho cùng các mẫu như $f$ (@eq:fou-alias). Một âm đơn không vừa khít một số nguyên lần trong bản ghi sẽ rò rỉ sang nhiều ô. Cửa sổ Hann (@eq:fou-hann) cắt bớt sự rò rỉ ở xa âm đơn và làm đỉnh rộng ra đến $2\,\delta f$ ở mỗi bên. Với nó, hai vạch có độ lớn gần nhau cần khoảng hai ô giữa chúng, nên bản ghi phải dài khoảng gấp đôi $1/\Delta$, và dài hơn nữa khi một vạch yếu hơn nhiều.
 - Đọc phổ. Một nguyên âm là một tập các hoạ âm của độ cao, với độ mạnh do các formant của ống phát âm quyết định; độ cao là khoảng cách giữa các vạch. Một phổ đồ cho thấy phổ của các cửa sổ ngắn nối tiếp nhau, và độ dài của cửa sổ đổi độ nét theo thời gian lấy độ nét theo tần số. Một tháng thủy triều ở Boston cho thấy M2, K1 và O1 là các đỉnh, S2 là một chỗ vai trên M2, còn N2 thì không hiện ra chút nào.
+- Bài thực hành. Trong @lab:fou-voice-spectrum, độ cao của một nguyên âm là tần số của vạch 10 chia cho 10, và mỗi formant được đọc từ vạch mạnh nhất của cái bướu của nó, với sai số chừng nửa độ cao. Số đo mô phỏng của năm nguyên âm nằm trong khoảng \qty{45}{Hz} quanh các giá trị trung bình của Peterson và Barney. Một đoạn Hann của một tiếng huýt sáo đều cho một vạch rộng $f_w = 2/t_w$ (@eq:fou-lab-width), và một dây đàn được gảy tại $L/4$ mất các hoạ âm 4 và 8, như $\lvert\sin(n\pi d/L)\rvert/n$ dự đoán (@eq:fou-lab-pluck).
 
 ## Kí hiệu
 
@@ -37,3 +38,5 @@ reviewed_by: ""
 | $w_n$ | trọng số của mẫu $n$ trong một cửa sổ | | @sec:fou-leakage |
 | $\Delta$ | khoảng cách giữa tần số của hai vạch | Hz | @sec:fou-resolution |
 | $F_1$, $F_2$, $F_3$ | ba formant đầu tiên của một nguyên âm | Hz | @sec:fou-voice |
+| $L$ | chiều dài của một dây đàn từ lược đàn đến ngựa đàn | m | @sec:fou-lab-reading |
+| $d$ | khoảng cách từ ngựa đàn đến điểm gảy một dây đàn | m | @sec:fou-lab-reading |

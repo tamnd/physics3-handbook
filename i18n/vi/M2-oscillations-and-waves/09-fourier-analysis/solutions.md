@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/M2-oscillations-and-waves/09-fourier-analysis/solutions.md
-source_hash: "b3c8ad27"
+source_hash: "69b85a31"
 translator: agent:e1ch03
 reviewed_by: ""
 ---
@@ -78,6 +78,14 @@ $$ \lvert c_n\rvert = \frac{2B}{\pi n}\cdot\frac{1}{n\omega_1} = \frac{2(4A/T)}{
 với $n$ lẻ, và các hoạ âm của nó có biên độ $2\lvert c_n\rvert = 8A/(\pi^2n^2)$. Với $n \ne 0$ chẵn, độ dốc có $c_n = 0$, nên sóng tam giác cũng không có các hoạ âm đó, và giá trị trung bình của nó bằng không. (b) Âm cơ bản có giá trị trung bình bình phương $\tfrac12(8A/\pi^2)^2 = 32A^2/\pi^4$. Chia cho $A^2/3$, ta được $96/\pi^4 = 0{,}986$. Âm cơ bản giữ 98,6 phần trăm công suất, so với 81,1 phần trăm của sóng vuông. (c) Hoạ âm thứ ba của sóng tam giác bằng $1/9$ âm cơ bản, còn của sóng vuông bằng $1/3$. Sóng tam giác có ít công suất hơn nhiều ở các hoạ âm cao, nên nó nghe êm và tròn hơn, gần với một âm đơn hơn. Nó có các góc gãy và không có bước nhảy, và @rem:stw-convergence nói rằng các góc gãy cho các hệ số giảm theo $1/n^2$.
 :::
 
+::: answer exr:fou-read-lines
+(a) $\qty{2.5}{ms}$. (b) $\qty{2.875}{V^2}$ và $\qty{1.70}{V}$. (c) $0{,}70$. (d) $\qty{0.29}{W}$.
+:::
+
+::: solution exr:fou-read-lines
+(a) Các vạch nằm tại các bội của $\qty{400}{Hz}$, nên $f_1 = \qty{400}{Hz}$ và $T = 1/f_1 = \qty{2.5}{ms}$. (b) Một hoạ âm biên độ $a$ có $\lvert c_n\rvert = \lvert c_{-n}\rvert = a/2$, nên nó đóng góp $a^2/2$ vào tổng trong @eq:fou-parseval, và giá trị trung bình đóng góp bình phương của nó. Bình phương trung bình là $(\qty{0.5}{V})^2 + \tfrac12\left((\qty{2.0}{V})^2 + (\qty{1.0}{V})^2 + (\qty{0.5}{V})^2\right) = \qty{0.25}{V^2} + \qty{2.625}{V^2} = \qty{2.875}{V^2}$. Giá trị hiệu dụng là $\sqrt{\qty{2.875}{V^2}} = \qty{1.70}{V}$. (c) Âm cơ bản đóng góp $\qty{2.0}{V^2}$, và $2{,}0/2{,}875 = 0{,}70$. (d) Công suất trung bình là trung bình của $V^2/R$, $\qty{2.875}{V^2}/\qty{10}{\Omega} = \qty{0.29}{W}$.
+:::
+
 ::: answer exr:fou-triangle-pulse
 (b) Tại $f = k/t_w$ với mọi số nguyên $k \ne 0$. $\lvert X\rvert$ giảm theo $1/f^2$, so với $1/f$ của hình chữ nhật. (c) Có: $\sigma_f = \sqrt{3}/(2\pi t_w) = 0{,}276/t_w$.
 :::
@@ -122,6 +130,14 @@ $\sigma_t\sigma_f \ge 1/(4\pi)$, với dấu bằng chỉ khi $x' = -kt\,x$ vớ
 Vì $xx' = \tfrac12(x^2)'$, tích phân từng phần cho $\int tx\,x'\,\mathrm{d}t = -\tfrac12\int x^2\,\mathrm{d}t = -E/2$. Biến đổi của $x'$ là $i2\pi fX$, nên theo @eq:fou-plancherel $\int x'^2\,\mathrm{d}t = 4\pi^2\int f^2\lvert X\rvert^2\,\mathrm{d}f = 4\pi^2E\sigma_f^2$. Ngoài ra $\int t^2x^2\,\mathrm{d}t = E\sigma_t^2$. Đưa các kết quả này vào bất đẳng thức và lấy căn bậc hai. Bất đẳng thức Cauchy và Schwarz chỉ thành đẳng thức khi $v$ bằng một hằng số nhân với $u$.
 :::
 
+::: answer exr:fou-decay-db
+(a) 20 dB/s. (b) $2\tau = \qty{0.434}{s}$, $\tau = \qty{0.217}{s}$. (c) $\qty{0.733}{Hz}$ và $Q = 267$. (d) Không: cửa sổ cho các vạch rộng ít nhất $\qty{2}{Hz}$.
+:::
+
+::: solution exr:fou-decay-db
+(a) Mức giảm từ $-10$ dB tại $\qty{0.5}{s}$ xuống $-50$ dB tại $\qty{2.5}{s}$: 40 dB trong $\qty{2.0}{s}$, tức 20 dB/s. (b) Biên độ mất 8,69 dB trong $2\tau$, nên $2\tau$ bằng 8,69 dB chia cho 20 dB/s, tức $\qty{0.434}{s}$, và $\tau = \qty{0.217}{s}$. (c) Theo @eq:fou-note-width, độ rộng là $1/(2\pi \times \qty{0.217}{s}) = \qty{0.733}{Hz}$, và $Q = f_0/\text{độ rộng} = \qty{196}{Hz}/\qty{0.733}{Hz} = 267$. Cùng kết quả đó đến từ $Q = \pi f_0 \cdot 2\tau = \pi(\qty{196}{Hz})(\qty{0.434}{s})$. (d) Độ rộng của (c) là độ rộng của $\lvert X\rvert^2$. Độ rộng của $\lvert X\rvert$ lớn hơn $\sqrt{3}$ lần, $\qty{1.27}{Hz}$. Riêng một cửa sổ Hann $\qty{1}{s}$ đã làm vạch rộng $2/t_w = \qty{2}{Hz}$, lớn hơn độ rộng của nốt, nên cửa sổ quyết định độ rộng. Để thấy độ rộng của nốt, đoạn phải dài hơn nhiều so với $2/\qty{0.733}{Hz} = \qty{2.7}{s}$. Đến lúc đó nốt đã giảm hơn 50 dB, chìm vào tiếng ồn của phòng.
+:::
+
 ::: answer exr:fou-heart-rate
 (a) $N = 600$, $\delta f = \qty{0.05}{Hz}$ và $f_\mathrm{s}/2 = \qty{15}{Hz}$. (b) 72 nhịp mỗi phút. (c) Đến khoảng nửa ô, $\pm 1{,}5$ nhịp mỗi phút; một bản ghi dài hơn làm nó chính xác hơn.
 :::
@@ -164,6 +180,24 @@ Trong @eq:fou-dft, $\sum_n e^{i2\pi kn/N}e^{-i2\pi jn/N}$ bằng $N$ khi $j = k$
 (a) $N^2 = 2^{40} = 1{,}10 \times 10^{12}$ phép nhân, với $10^9$ phép mỗi giây: $\qty{1100}{s}$, tức là $\qty{18.3}{min}$. (b) $N\log_2 N = 2^{20} \times 20 = 2{,}10 \times 10^7$ phép nhân: $\qty{0.021}{s}$. (c) Tỉ số là $N/\log_2 N = 2^{20}/20 = 52\,429$.
 :::
 
+::: answer exr:fou-samples
+(a) $\qty{3}{Hz}$, $\qty{17}{Hz}$, $\qty{23}{Hz}$, $\qty{37}{Hz}$, $\qty{43}{Hz}$ và $\qty{57}{Hz}$. (b) $\qty{23}{Hz}$. (c) Bất kì tần số nào trên 60 mẫu một giây.
+:::
+
+::: solution exr:fou-samples
+(a) Hình sin nét đứt có $\qty{3}{Hz}$. Theo @eq:fou-alias, một hàm cosin tại $f$ và một hàm tại $f_\mathrm{s} - f$ cho cùng các mẫu, và cộng $f_\mathrm{s}$ vào một tần số không làm thay đổi mẫu nào, vì $\cos(2\pi(f + f_\mathrm{s})n\Delta t) = \cos(2\pi fn\Delta t + 2\pi n)$. Vậy mọi $kf_\mathrm{s} \pm \qty{3}{Hz}$ đều khớp: $\qty{3}{Hz}$, $\qty{17}{Hz}$, $\qty{23}{Hz}$, $\qty{37}{Hz}$, $\qty{43}{Hz}$ và $\qty{57}{Hz}$. (b) Tần số duy nhất giữa $\qty{20}{Hz}$ và $\qty{30}{Hz}$ là $\qty{23}{Hz}$. (c) Tần số Nyquist phải cao hơn động cơ nhanh nhất, $\qty{30}{Hz}$, nên tần số lấy mẫu phải trên 60 mẫu một giây. Khi đó mọi tần số mà động cơ có thể có đều dưới $f_\mathrm{s}/2$ và không có ảnh chồng phổ nào trong khoảng đó.
+:::
+
+::: answer exr:fou-two-bins
+(c) $d = 0{,}30$, $f = \qty{440.6}{Hz}$ và $A = \qty{0.80}{V}$.
+:::
+
+::: solution exr:fou-two-bins
+(a) Nửa của hàm cosin có tần số dương là $\tfrac{A}{2}e^{i2\pi(j_0 + d)n/N}$. Với $u = j_0 + d - j$, @eq:fou-dft cho cấp số nhân
+$$ X_j = \frac{A}{2}\sum_{n=0}^{N-1} e^{i2\pi un/N} = \frac{A}{2}\,\frac{1 - e^{i2\pi u}}{1 - e^{i2\pi u/N}} . $$
+Tử số có độ lớn $2\lvert\sin\pi u\rvert$. Với $N$ lớn, mẫu số có độ lớn gần bằng $2\pi\lvert u\rvert/N$. Vậy $\lvert X_j\rvert = (NA/2)\lvert\sin\pi u\rvert/(\pi\lvert u\rvert)$, và $2\lvert X_j\rvert/N = A\lvert\operatorname{sinc}u\rvert$. Ô $j_0$ có $u = d$, và ô $j_0 + 1$ có $u = d - 1$, cho ra $A\operatorname{sinc}(1 - d)$, vì hàm sinc là hàm chẵn. (b) $\sin\pi(1 - d) = \sin\pi d$, nên tỉ số là $\dfrac{\sin\pi d/(\pi(1 - d))}{\sin\pi d/(\pi d)} = \dfrac{d}{1 - d}$. (c) Tỉ số là $0{,}294/0{,}687 = 0{,}428$, nên $d = 0{,}428/1{,}428 = 0{,}300$. Các ô cách nhau $1/\qty{0.5}{s} = \qty{2}{Hz}$, nên âm đơn ở $\qty{440}{Hz} + 0{,}300 \times \qty{2}{Hz} = \qty{440.6}{Hz}$. Với $\operatorname{sinc}0{,}3 = \sin(0{,}3\pi)/(0{,}3\pi) = 0{,}858$, biên độ là $\qty{0.687}{V}/0{,}858 = \qty{0.80}{V}$. Riêng ô ở $\qty{440}{Hz}$ sẽ đọc được $\qty{0.69}{V}$, thấp 14 phần trăm, đó là lí do người ta dùng một cửa sổ như cửa sổ Hann.
+:::
+
 ::: answer exr:fou-helium-voice
 (a) Nó giữ nguyên. (b) Chúng tăng lên 1,8 lần: $\qty{1314}{Hz}$, $\qty{1962}{Hz}$ và $\qty{4392}{Hz}$. (c) Đường bao của các hoạ âm dịch lên, trong khi khoảng cách giữa chúng giữ nguyên.
 :::
@@ -178,4 +212,38 @@ Trong @eq:fou-dft, $\sum_n e^{i2\pi kn/N}e^{-i2\pi jn/N}$ bằng $N$ khi $j = k$
 
 ::: solution exr:fou-chirp-window
 (a) Tiếng kêu giảm $\qty{20}{kHz}$ trong $\qty{2}{ms}$, với tốc độ $r = \qty{1e7}{Hz/s}$. Trong một cửa sổ nó dịch đi $rt_w$. (b) $rt_w = 1/t_w$ cho $t_w = 1/\sqrt{r} = \qty{3.2e-4}{s}$, và khi đó cả hai độ rộng đều bằng $\sqrt{r} = \qty{3.2}{kHz}$. Vệt rộng khoảng chừng đó, hoặc hơn một chút, vì hai độ rộng cộng lại. (c) Độ dày vào khoảng $rt_w + 1/t_w$. Một cửa sổ ngắn hơn làm $1/t_w$ lớn hơn, và một cửa sổ dài hơn làm $rt_w$ lớn hơn. Tổng nhỏ nhất khi hai số hạng bằng nhau, tức là tại $t_w$ ở câu (b). Đây là sự đánh đổi ở @sec:fou-spectrogram.
+:::
+
+::: answer exr:fou-melody
+(a) Các nốt bắt đầu tại $\qty{0}{s}$, $\qty{0.40}{s}$ và $\qty{0.80}{s}$, và mỗi nốt kéo dài $\qty{0.35}{s}$. (b) C5, E5 và G5. (c) Không. (d) Một cửa sổ ít nhất $\qty{64}{ms}$, làm thời gian nhoè hơn.
+:::
+
+::: solution exr:fou-melody
+(a) Mỗi nốt là một chồng ba vạch, từ $\qty{0}{s}$ đến $\qty{0.35}{s}$, từ $\qty{0.40}{s}$ đến $\qty{0.75}{s}$ và từ $\qty{0.80}{s}$ đến $\qty{1.15}{s}$. (b) Các vạch thứ ba nằm gần $\qty{1.57}{kHz}$, $\qty{1.98}{kHz}$ và $\qty{2.35}{kHz}$, nên các độ cao gần $\qty{523}{Hz}$, $\qty{660}{Hz}$ và $\qty{783}{Hz}$. Một sai số $\qty{30}{Hz}$ khi đọc một vạch thứ ba là một sai số $\qty{10}{Hz}$ của độ cao, như với vạch 10 trong @ex:fou-pitch. Các nốt của danh sách cách nhau ít nhất $\qty{39}{Hz}$, nên các nốt là C5, E5 và G5. (c) Các ô cách nhau $1/\qty{50}{ms} = \qty{20}{Hz}$. C5 và $\mathrm{C}\sharp5$ cách nhau $\qty{554.37}{Hz} - \qty{523.25}{Hz} = \qty{31.1}{Hz}$, tức $1{,}6$ ô, ít hơn hai, nên chúng tạo thành một đỉnh rộng (@sec:fou-resolution). (d) Hai ô cần $1/t_w \le \qty{31.1}{Hz}/2$, nên $t_w \ge 2/\qty{31.1}{Hz} = \qty{64}{ms}$. Khi đó lúc bắt đầu và lúc kết thúc của mỗi nốt bị nhoè trên $\qty{64}{ms}$ thay vì $\qty{50}{ms}$. Đây là sự đánh đổi của @sec:fou-spectrogram.
+:::
+
+::: answer exr:fou-soprano
+(a) Vạch 2, cách $F_1$ $\qty{20}{Hz}$, và vạch 18, cách $F_2$ $\qty{40}{Hz}$. (b) $\qty{880}{Hz}$, $\qty{1760}{Hz}$, $\qty{2640}{Hz}$ và $\qty{3520}{Hz}$; không. (c) Các vạch cách nhau quá xa để cho thấy các formant. (d) Khi đó một vạch nằm gần đỉnh của $F_1$.
+:::
+
+::: solution exr:fou-soprano
+(a) Các vạch nằm tại $n \times \qty{125}{Hz}$. Vạch 2, tại $\qty{250}{Hz}$, cách $F_1$ $\qty{20}{Hz}$. Vạch 18, tại $\qty{2250}{Hz}$, cách $F_2$ $\qty{40}{Hz}$. Các vạch bám sát đường cong nét đứt, nên dễ thấy các cái bướu của nguyên âm. (b) Các vạch nằm tại $\qty{880}{Hz}$, $\qty{1760}{Hz}$, $\qty{2640}{Hz}$ và $\qty{3520}{Hz}$. $F_1 = \qty{270}{Hz}$ nằm thấp hơn vạch thấp nhất rất nhiều, nên không vạch nào cho thấy nó, và bốn vạch không thể cho biết đỉnh của đường cong ở đâu. Nguyên âm của who'd, với $F_1 = \qty{300}{Hz}$, cho gần như cùng bốn vạch. (c) Một phổ chỉ cho thấy đường bao tại các vạch, như trong @lab:fou-voice-spectrum. Ở $\qty{880}{Hz}$, các vạch cách nhau xa hơn khoảng cách giữa các formant thứ nhất của hầu hết các nguyên âm, nên nhiều nguyên âm nghe giống nhau. (d) Nếu $F_1$ dịch lên gần $\qty{880}{Hz}$, vạch 1 nằm gần đỉnh của độ lợi. Ống phát âm cho nó qua với độ lợi lớn, nên nốt to hơn với cùng một sự gắng sức của dây thanh.
+:::
+
+## Bài thực hành và dữ liệu
+
+::: answer exr:fou-lab-record-length
+(a) 12000 mẫu và 11025 mẫu, cả hai có các ô cách nhau $\qty{4.00}{Hz}$. (b) $\qty{15.5}{ms}$. (c) Không.
+:::
+
+::: solution exr:fou-lab-record-length
+(a) $N = f_\mathrm{s}t_w$: $\qty{48000}{Hz} \times \qty{0.25}{s} = 12000$ và $\qty{44100}{Hz} \times \qty{0.25}{s} = 11025$. Theo @eq:fou-bin, các ô cách nhau $1/t_w = \qty{4.00}{Hz}$ trong cả hai trường hợp, vì chỉ độ dài là quan trọng. (b) Các vạch cách nhau $\qty{129.2}{Hz}$, và hai ô phải vừa trong khoảng này, nên $1/t_w \le \qty{64.6}{Hz}$ và $t_w \ge \qty{15.5}{ms}$. (c) Không. Một đoạn $\qty{1}{s}$ cho các ô cách nhau $\qty{1}{Hz}$, nhưng các vạch vẫn cách nhau $\qty{129}{Hz}$. Formant nằm đâu đó giữa hai vạch, và không độ dài đoạn nào đặt được một vạch vào đó. Sai số $f_1/2$ do khoảng cách giữa các vạch quyết định, không do các ô (@mis:fou-more-samples). Một đoạn dài cũng làm nhoè các vạch cao, vì một nốt được giữ vẫn dao động.
+:::
+
+::: answer exr:fou-lab-pluck
+(a) Các vạch 3, 6 và 9, nên $d/L$ gần $1/3$. (b) $d/L = 0{,}320$ hoặc $0{,}347$, nên $d = \qty{20.8}{cm}$ hoặc $\qty{22.6}{cm}$. (c) $d = \qty{20.8}{cm}$.
+:::
+
+::: solution exr:fou-lab-pluck
+(a) Các vạch 3, 6 và 9 đều gần $-26$ dB, thấp hơn các vạch bên cạnh ít nhất 8 dB. Theo @eq:fou-lab-pluck, vạch $n$ vắng mặt khi $nd/L$ là một số nguyên, nên $3d/L$ gần 1 và $d/L$ gần $1/3$, $d$ chừng $\qty{22}{cm}$. (b) Với $x = \pi d/L$, tỉ số của vạch 3 với vạch 1 là $\lvert\sin 3x\rvert/(3\sin x) = \lvert 3\sin x - 4\sin^3 x\rvert/(3\sin x) = \lvert 1 - \tfrac43\sin^2 x\rvert$. Mức $-26{,}1$ dB là tỉ số $10^{-26{,}1/20} = 0{,}0495$. Vậy $1 - \tfrac43\sin^2 x = \pm 0{,}0495$, và $\sin^2 x = \tfrac34(1 \mp 0{,}0495) = 0{,}7129$ hoặc $0{,}7871$. Khi đó $\sin x = 0{,}8443$ hoặc $0{,}8872$, $x = 57{,}60^\circ$ hoặc $62{,}53^\circ$, và $d/L = x/180^\circ = 0{,}320$ hoặc $0{,}347$. Với $L = \qty{65}{cm}$, $d = \qty{20.8}{cm}$ hoặc $\qty{22.6}{cm}$. Hai giá trị nằm ở hai bên của $L/3 = \qty{21.7}{cm}$. (c) Băng dính ở $\qty{21}{cm}$ cách $\qty{20.8}{cm}$ $\qty{0.2}{cm}$ và cách $\qty{22.6}{cm}$ $\qty{1.6}{cm}$, nên $d = \qty{20.8}{cm}$ và $d/L = 0{,}320$. Mức của vạch 2 cũng khớp: $\lvert\sin 2x\rvert/(2\sin x) = \cos x = 0{,}536$ là $-5{,}4$ dB, còn $d/L = 0{,}347$ sẽ cho $\cos x = 0{,}461$, tức $-6{,}7$ dB.
 :::

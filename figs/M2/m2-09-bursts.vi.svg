@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.4pt" height="210.65pt" viewBox="0 0 373.4 210.65">
 <!-- figure m2-09-bursts from figs/M2/m2-09-bursts.py, function bursts; fig:fou-bursts -->
-<metadata id="m3-figure">{"name": "m2-09-bursts", "source": "figs/M2/m2-09-bursts.py", "function": "bursts", "labels": ["fig:fou-bursts"], "sha256": "4afd57ae2843cf66fc51ba61bdc6be90c018c1a7b97c73c8d252bfb3aac34d51", "alt": "Three rows. On the left, bursts of a tone of 100 hertz with 3, 10 and 30 cycles, 0.03, 0.1 and 0.3 seconds long. On the right, the spectrum of each burst from 0 to 200 hertz, a peak at 100 hertz with smaller side lobes. The peak of the shortest burst is the widest, with its first zeros 33 hertz on each side; the peak of the longest burst is the narrowest, with its first zeros 3.3 hertz on each side."}</metadata>
+<metadata id="m3-figure">{"name": "m2-09-bursts", "source": "figs/M2/m2-09-bursts.py", "function": "bursts", "labels": ["fig:fou-bursts"], "sha256": "c388cdd6a765bd2169e7f21fd843661a2382d2913fe43ff5825d62b3860ebcc2", "alt": "Three rows. On the left, bursts of a tone of 100 hertz with 3, 10 and 30 cycles, 0.03, 0.1 and 0.3 seconds long. On the right, the spectrum of each burst from 0 to 200 hertz, a peak at 100 hertz with smaller side lobes. The peak of the shortest burst is the widest, with its first zeros 33 hertz on each side; the peak of the longest burst is the narrowest, with its first zeros 3.3 hertz on each side."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

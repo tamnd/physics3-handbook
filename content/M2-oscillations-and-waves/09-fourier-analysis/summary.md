@@ -10,6 +10,7 @@ title: Summary
 - The discrete Fourier transform. A record of $N$ samples at the rate $f_\mathrm{s} = 1/\Delta t$ has the DFT $X_j$ (@eq:fou-dft), with the inverse @eq:fou-idft. Its bins are $\delta f = 1/(N\Delta t)$ apart (@eq:fou-bin), one over the length of the record. A tone of amplitude $A$ on a bin gives $\lvert X_j\rvert = NA/2$. The FFT computes the DFT with about $N\log_2 N$ products instead of $N^2$.
 - Aliasing and leakage. No frequency above the Nyquist frequency $f_\mathrm{s}/2$ can be seen: $f_\mathrm{s} - f$ gives the same samples as $f$ (@eq:fou-alias). A tone that does not fit the record a whole number of times leaks into many bins. The Hann window (@eq:fou-hann) cuts the leakage far from the tone and widens the peak to $2\,\delta f$ on each side. With it, two lines of similar size need about two bins between them, so the record must be about twice $1/\Delta$ long, and longer when one line is much weaker.
 - Reading spectra. A vowel is a set of harmonics of the pitch, with strengths set by the formants of the vocal tract; the pitch is the spacing of the lines. A spectrogram shows the spectra of short windows one after another, and the length of the window trades sharpness in time for sharpness in frequency. The month of tides at Boston shows M2, K1 and O1 as peaks, S2 as a shoulder on M2, and N2 not at all.
+- The lab. In @lab:fou-voice-spectrum the pitch of a vowel is the frequency of the line 10 over 10, and each formant is read from the strongest line of its hump, to about half the pitch. The simulated readings of five vowels lie within \qty{45}{Hz} of the means of Peterson and Barney. A Hann piece of a steady whistle gives a line $f_w = 2/t_w$ wide (@eq:fou-lab-width), and a string plucked at $L/4$ loses the harmonics 4 and 8, as $\lvert\sin(n\pi d/L)\rvert/n$ predicts (@eq:fou-lab-pluck).
 
 ## Symbols
 
@@ -33,3 +34,5 @@ title: Summary
 | $w_n$ | the weight of the sample $n$ in a window | | @sec:fou-leakage |
 | $\Delta$ | the distance between the frequencies of two lines | Hz | @sec:fou-resolution |
 | $F_1$, $F_2$, $F_3$ | the first three formants of a vowel | Hz | @sec:fou-voice |
+| $L$ | the length of a string from the nut to the bridge | m | @sec:fou-lab-reading |
+| $d$ | the distance from the bridge to the point where a string is plucked | m | @sec:fou-lab-reading |
