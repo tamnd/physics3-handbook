@@ -1,12 +1,12 @@
 ---
 title: Các dao động tử liên kết trong tự nhiên
 source: content/M2-oscillations-and-waves/04-coupled-oscillators/05-cpl-examples.md
-source_hash: "9ce68267"
+source_hash: "878d212c"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
 
-Hai dao động tử liên kết xuất hiện ở mọi nơi có hai bộ phận có thể dao động tác dụng lực lên nhau. Mục này xét bốn trường hợp bằng phương pháp của @sec:cpl-eigenvalues: một phân tử, một lò xo bị xoắn, một con lắc kép và hai dao động tử có tần số khác nhau. Trường hợp thứ năm thuộc về E1 Điện và từ. Trong E1 Chương 11, Cảm ứng và mạch xoay chiều, hai mạch LC dùng chung một tụ điện hoặc một cặp cuộn dây có hai mode và cho phách, với cùng các phương trình.
+Hai dao động tử liên kết xuất hiện ở mọi nơi có hai bộ phận có thể dao động tác dụng lực lên nhau. Mục này xét bốn trường hợp bằng phương pháp của @sec:cpl-eigenvalues: một phân tử, một lò xo bị xoắn, một con lắc kép và hai dao động tử có tần số khác nhau. Trường hợp thứ năm là một mạch điện. Một mạch LC là một dao động tử (@sec:lac-lc), và hai mạch LC dùng chung một tụ điện, hoặc có hai cuộn dây với hệ số hỗ cảm (@def:lac-mutual), có hai mode và cho phách, với cùng các phương trình.
 
 ## Phân tử cacbon điôxit
 

@@ -2,7 +2,7 @@
 title: Coupled oscillators in nature
 ---
 
-Two coupled oscillators appear wherever two parts that can vibrate push on each other. This section treats four cases with the method of @sec:cpl-eigenvalues: a molecule, a spring that twists, a double pendulum and two oscillators with different frequencies. A fifth case belongs to E1 Electricity and Magnetism. In its Chapter 11, Inductance and AC circuits, two LC circuits that share a capacitor or a pair of coils have two normal modes and show beats, with the same equations.
+Two coupled oscillators appear wherever two parts that can vibrate push on each other. This section treats four cases with the method of @sec:cpl-eigenvalues: a molecule, a spring that twists, a double pendulum and two oscillators with different frequencies. A fifth case is electrical. An LC circuit is an oscillator (@sec:lac-lc), and two LC circuits that share a capacitor, or whose coils have a mutual inductance (@def:lac-mutual), have two normal modes and show beats, with the same equations.
 
 ## The carbon dioxide molecule
 

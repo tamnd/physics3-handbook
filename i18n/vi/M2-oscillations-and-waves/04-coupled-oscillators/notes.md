@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/M2-oscillations-and-waves/04-coupled-oscillators/notes.md
-source_hash: "15d249b6"
+source_hash: "e0d81a90"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -31,4 +31,4 @@ French dành trọn một chương cho các dao động tử liên kết, từ h
 
 ## Đi tiếp đến đâu
 
-Chương 5 nối $N$ vật giống nhau thành một chuỗi. Phương pháp của @sec:cpl-eigenvalues cho $N$ mode, với các dạng là hàm sin và các tần số nằm trên một đường cong có một tần số cao nhất. Chương 6 cho $N$ tăng mãi và tìm ra phương trình sóng, với các mode là các sóng dừng trên một sợi dây. Chương 8 dùng tính trực giao của các mode để tìm các hệ số Fourier. M3 Cơ học giải tích viết các ma trận $\mathsf{K}$ và $\mathsf{M}$ từ các năng lượng của mọi hệ ở gần một vị trí cân bằng bền. E1 Điện và từ, trong Chương 11, liên kết hai mạch LC bằng cùng phần toán học này. Q1 Vật lí hiện đại gặp lại hiện tượng tránh giao nhau trong các mức năng lượng của hai trạng thái lượng tử liên kết.
+Chương 5 nối $N$ vật giống nhau thành một chuỗi. Phương pháp của @sec:cpl-eigenvalues cho $N$ mode, với các dạng là hàm sin và các tần số nằm trên một đường cong có một tần số cao nhất. Chương 6 cho $N$ tăng mãi và tìm ra phương trình sóng, với các mode là các sóng dừng trên một sợi dây. Chương 8 dùng tính trực giao của các mode để tìm các hệ số Fourier. M3 Cơ học giải tích viết các ma trận $\mathsf{K}$ và $\mathsf{M}$ từ các năng lượng của mọi hệ ở gần một vị trí cân bằng bền. Hai mạch LC (@sec:lac-lc) dùng chung một tụ điện, hoặc có hai cuộn dây với hệ số hỗ cảm (@def:lac-mutual), liên kết với nhau bằng cùng phần toán học này. Q1 Vật lí hiện đại gặp lại hiện tượng tránh giao cắt trong các mức năng lượng của hai trạng thái lượng tử liên kết.

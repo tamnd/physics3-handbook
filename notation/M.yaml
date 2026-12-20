@@ -789,3 +789,45 @@ symbols:
     concept: ""
     volume: M2/04-coupled-oscillators
     local: true
+  - latex: u_1, u_2
+    macro: ""
+    meaning: sideways displacements of the two knots on the cord in the lab of two coupled pendulums
+    concept: ""
+    volume: M2/04-coupled-oscillators
+    local: true
+  - latex: H
+    macro: ""
+    meaning: tension of the middle part of the cord in the lab of two coupled pendulums
+    concept: ""
+    volume: M2/04-coupled-oscillators
+    local: true
+  - latex: D
+    macro: ""
+    meaning: distance between the two ties of the cord in the lab of two coupled pendulums
+    concept: ""
+    volume: M2/04-coupled-oscillators
+    local: true
+  - latex: d
+    macro: ""
+    meaning: distance between the two knots of the threads in the lab of two coupled pendulums
+    concept: ""
+    volume: M2/04-coupled-oscillators
+    local: true
+  - latex: h
+    macro: ""
+    meaning: sag of a knot below the line between the ties in the lab of two coupled pendulums
+    concept: ""
+    volume: M2/04-coupled-oscillators
+    local: true
+  - latex: t_{20}
+    macro: ""
+    meaning: time of 20 full swings in the lab of two coupled pendulums
+    concept: ""
+    volume: M2/04-coupled-oscillators
+    local: true
+  - latex: S
+    macro: ""
+    meaning: length of the cord between the ties in the lab of two coupled pendulums; not the frame S of M1
+    concept: ""
+    volume: M2/04-coupled-oscillators
+    local: true

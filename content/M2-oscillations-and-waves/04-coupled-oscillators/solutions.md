@@ -93,6 +93,26 @@ $\omega_1 = \sqrt{k/m} = \sqrt{(\qty{40}{N/m})/(\qty{0.25}{kg})} = \qty{12.6}{ra
 (c) The second row gives $-a_1 + (1 - \lambda)a_2 = 0$, so $a_2/a_1 = 1/(1 - \lambda)$. This is $1.618$ for the slow mode, where both blocks move the same way and the lower block more. It is $-0.618$ for the fast mode, where they move in opposite directions. The numbers are the golden ratio and its inverse.
 :::
 
+::: answer exr:cpl-spring-pendulums
+$\varepsilon = 0.016$, $\omega_1 = \qty{4.95}{rad/s}$, $\omega_2 = \qty{5.03}{rad/s}$, $T_\mathrm{b} = \qty{78}{s}$, about 62 swings.
+:::
+
+::: solution exr:cpl-spring-pendulums
+Each pendulum acts as a spring with $k = mg/L = (\qty{0.25}{kg})(\const{g})/(\qty{0.40}{m}) = \qty{6.13}{N/m}$, so $\varepsilon = k_\mathrm{c}/k = 0.016$. Mode 1 is the swing of one pendulum, $\omega_1 = \sqrt{g/L} = \qty{4.95}{rad/s}$, and $\omega_2 = \omega_1\sqrt{1 + 2\varepsilon} = \qty{5.03}{rad/s}$. @eq:cpl-beat-period gives $T_\mathrm{b} = 2\pi/(\omega_2 - \omega_1) = \qty{78}{s}$. One swing takes $T_0 = 2\pi/\omega_1 = \qty{1.27}{s}$, so a pendulum makes about $T_\mathrm{b}/T_0 = 62$ swings in one beat period. @eq:cpl-weak gives the same to 1 percent.
+:::
+
+::: answer exr:cpl-config-read
+(a) Path (a): mode 1 only. Path (b): mode 2 only. Path (c): both modes. (b) \qty{3.0}{cm} and \qty{1.0}{cm}. (c) 0.13.
+:::
+
+::: solution exr:cpl-config-read
+(a) Path (a) lies on the diagonal $x_2 = x_1$, so $q_2 = 0$ at all times: only mode 1. Path (b) lies on $x_2 = -x_1$, so $q_1 = 0$: only mode 2. Path (c) fills a region, so both modes are present.
+
+(b) Path (c) fills a rectangle whose sides are parallel to the diagonals. Its sides lie on $x_1 + x_2 = \pm\qty{3.0}{cm}$ and $x_1 - x_2 = \pm\qty{1.0}{cm}$. So $q_1$ goes between $\pm\qty{3.0}{cm}$ and $q_2$ between $\pm\qty{1.0}{cm}$.
+
+(c) At a turning point of each mode, @eq:cpl-mode-energy gives $E_{q_1} = \tfrac14 kq_1^2$ and $E_{q_2} = \tfrac14(k + 2k_\mathrm{c})q_2^2 = \tfrac14 k(1 + 2\varepsilon)q_2^2$. The fraction in mode 2 is $1.4 \times 1.0^2/(3.0^2 + 1.4 \times 1.0^2) = 1.4/10.4 = 0.13$.
+:::
+
 ::: answer exr:cpl-unequal-springs
 (b) $\omega^2 = k/m$ and $(k + 2k_\mathrm{c})/m$. (c) $\omega^2 = k_1/m$ and $k_2/m$, each block by itself.
 :::
@@ -163,10 +183,44 @@ A beat of one in \qty{5}{s} is $f_\mathrm{b} = \qty{0.2}{Hz}$. The tuner hears a
 (b) By @eq:cpl-mode-energy, $E \ge E_{q_2} \ge \tfrac14(k + 2k_\mathrm{c})q_2^2$. So $U_\mathrm{c}/E \le \tfrac12 k_\mathrm{c}q_2^2/(\tfrac14(k + 2k_\mathrm{c})q_2^2) = 2k_\mathrm{c}/(k + 2k_\mathrm{c})$. The two inequalities are equalities when $E_{q_1} = 0$ and $\dot q_2 = 0$: a pure mode 2 at the instants when the blocks are at their largest displacements.
 :::
 
+::: answer exr:cpl-damped-beats
+(a) $T_\mathrm{b} \approx \qty{40}{s}$, a swing takes \qty{1.50}{s}, and the largest swings are about 8.0, 6.4 and \qty{5.1}{cm}. (b) $Q \approx 380$. (c) $\varepsilon \approx 0.038$. (d) After about 4.5 beat periods, \qty{180}{s}.
+:::
+
+::: solution exr:cpl-damped-beats
+(a) The swing of the pendulum dies to zero at about 20, 60 and \qty{100}{s}, so $T_\mathrm{b} \approx \qty{40}{s}$. There are about 27 swings in each beat period, so a swing takes $\qty{40}{s}/27 \approx \qty{1.50}{s}$. The largest swings are at 0, 40 and \qty{80}{s}.
+
+(b) The largest swing falls by the factor $6.4/8.0 = 0.80$ in each beat period. With the damping of Chapter 2 the amplitude falls as $e^{-\gamma t/2}$, so $\gamma = 2\ln(1.25)/(\qty{40}{s}) = \qty{0.0112}{1/s}$. With $\bar\omega = 2\pi/(\qty{1.50}{s}) = \qty{4.19}{rad/s}$, $Q = \bar\omega/\gamma \approx 380$. The beats and the damping do not mix: each mode decays at the same rate, so the whole record decays as $e^{-\gamma t/2}$.
+
+(c) By @eq:cpl-weak, $\varepsilon \approx T_0/T_\mathrm{b} = \qty{1.50}{s}/\qty{40}{s} = 0.038$.
+
+(d) The amplitude falls to $1/e$ at $t = 2/\gamma = \qty{180}{s}$, after about 4.5 beat periods. A weaker coupling, with a longer beat period, would show fewer beats before the swing dies away.
+:::
+
 ::: answer exr:cpl-co2-k
 $k = \qty{1.42e3}{N/m}$, \qty{15}{\%} less than the \qty{1.68e3}{N/m} of the symmetric stretch.
 :::
 
 ::: solution exr:cpl-co2-k
 $f_\mathrm{a} = c\tilde\nu_\mathrm{a} = \qty{70.4}{THz}$. By @eq:cpl-co2, $k = m_\mathrm{O}(2\pi f_\mathrm{a})^2/(1 + 2m_\mathrm{O}/m_\mathrm{C})$, with $m_\mathrm{O} = \qty{2.66e-26}{kg}$ and $1 + 2m_\mathrm{O}/m_\mathrm{C} = 3.667$. This gives $k = \qty{1.42e3}{N/m}$. One spring constant cannot fit both stretches, so the model leaves out some physics: the direct coupling between the two bonds, and the mixing of the symmetric stretch with the bend.
+:::
+
+::: answer exr:cpl-avoided-data
+(a) About \qty{0.015}{Hz}, at $L_\mathrm{b} = \qty{1.00}{m}$. (b) $\Omega_\mathrm{c} \approx \qty{0.55}{rad/s}$. (c) $\varepsilon \approx 0.03$.
+:::
+
+::: solution exr:cpl-avoided-data
+(a) At $L_\mathrm{b} = \qty{1.00}{m}$, where the two pendulums have the same length, $f_+ \approx \qty{0.513}{Hz}$ and $f_- \approx \qty{0.498}{Hz}$, so the gap is about \qty{0.015}{Hz}. Elsewhere the gap is larger.
+
+(b) At the smallest gap $\Omega_\mathrm{a} = \Omega_\mathrm{b}$, and @eq:cpl-avoided gives $\omega_+^2 - \omega_-^2 = 2\Omega_\mathrm{c}^2$. So $\Omega_\mathrm{c}^2 = \tfrac12(2\pi)^2(f_+^2 - f_-^2) = \qty{0.30}{rad^2/s^2}$, and $\Omega_\mathrm{c} \approx \qty{0.55}{rad/s}$. The gap is the difference of two close readings, so this is good to about 15 percent.
+
+(c) At the smallest gap $\omega_-^2 = \Omega_\mathrm{a}^2 - \Omega_\mathrm{c}^2 = k/m$, the frequency of one pendulum by itself. So $\varepsilon = k_\mathrm{c}/k = \Omega_\mathrm{c}^2/\omega_-^2 = 0.30/(2\pi \times \qty{0.498}{Hz})^2 \approx 0.03$.
+:::
+
+::: answer exr:cpl-lab-design
+(a) $d \approx \qty{0.72}{m}$. (b) The swings die away in a few minutes, and the threads must then agree within about \qty{1}{mm}.
+:::
+
+::: hint exr:cpl-lab-design
+(a) Find $\omega_1$ from @eq:cpl-lab-modes, add $2\pi/T_\mathrm{b}$ to get $\omega_2$, and solve the formula for $\omega_2$ for $d$. (b) Compare five minutes with the time in which the swing of a bottle in air falls to $1/e$, and use @eq:cpl-weak to find the coupling ratio. Two threads that differ by $\delta L$ tune the bottles apart by about $\delta L/2L$.
 :::
