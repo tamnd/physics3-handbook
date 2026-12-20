@@ -1,7 +1,7 @@
 ---
 title: Va chạm trong hai chiều
 source: content/M1-mechanics/07-collisions/04-collisions-in-2d.md
-source_hash: "a11a1cda"
+source_hash: "986b8eca"
 translator: agent:m1ch07
 reviewed_by: ""
 ---
@@ -134,6 +134,10 @@ Các đĩa của @fig:collide-snapshot theo thời gian. (a) Hai thành phần c
 :::
 
 Có những thứ thay đổi và có những thứ không. Động lượng của đám đông giữ nguyên. Năng lượng giữ nguyên khi $e = 1$. Nhưng tốc độ của từng đĩa trải rộng ra: đám đông chuyển từ các tốc độ bằng nhau sang một phân bố tốc độ rộng rồi ở gần phân bố đó. Sự phân bố tốc độ này là điểm khởi đầu của thuyết động học chất khí trong Tập T3.
+
+::: simulation sim:collide (Từng va chạm một) {sim=collide}
+Chương trình `sims/M1/collide` tính các va chạm của chương này bằng các công thức của chương. Trên một đường thẳng, nó cho các giá trị của @ex:sticky-cars, @ex:elastic-two-carts và @ex:head-on-vs-wall. Nó cũng nhìn các xe của @ex:elastic-two-carts từ các hệ quy chiếu chuyển động với tốc độ từ 0 đến \qty{2.0}{m/s}: động lượng và động năng thay đổi theo hệ quy chiếu, nhưng vận tốc tương đối và năng lượng mà va chạm lấy đi thì không. Trong mặt phẳng, nó cho các góc của @fig:scattering-angle: góc lớn nhất của đĩa 1 là $14{,}48^\circ$ với $m_1/m_2 = 4$ và $30{,}00^\circ$ với $m_1/m_2 = 2$, như @eq:max-scattering-angle cho biết. Nó di chuyển 30 đĩa của @fig:collide-snapshot từ va chạm này đến va chạm tiếp theo, không có bước thời gian, nên sai số duy nhất là sai số làm tròn. Tổng động lượng thay đổi khoảng $10^{-16}$. Với $e = 1$, động năng thay đổi $2 \times 10^{-15}$ giá trị của nó qua 249 va chạm, và tốc độ trải rộng từ 0,14 đến 2,31 lần tốc độ lúc đầu. Với $e = 0{,}9$, một nửa động năng mất đi ở $t = 1{,}35$, và còn 32 phần trăm sau 200 va chạm, ở $t = 2{,}24$; thời gian tính bằng đơn vị cạnh hộp chia cho tốc độ lúc đầu. Điểm khởi đầu là ngẫu nhiên, nên các số này hơi khác các số của @fig:collide-conservation. Thay đổi số đĩa bằng cờ `-n`, bán kính của chúng bằng `-radius` và hệ số phục hồi bằng `-e`.
+:::
 
 ::: check chk:collisions-2d
 1. Một đĩa trượt $\qty{0.20}{kg}$ với $\qty{3.0}{m/s}$ dọc theo $x$ đập vào một đĩa trượt $\qty{0.20}{kg}$ đứng yên. Sau va chạm, đĩa thứ nhất chuyển động với $\qty{1.5}{m/s}$ ở góc $60^\circ$ so với trục $x$. Tìm vận tốc của đĩa thứ hai.
