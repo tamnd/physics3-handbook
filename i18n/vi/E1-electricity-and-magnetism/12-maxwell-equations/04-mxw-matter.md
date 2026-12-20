@@ -1,12 +1,12 @@
 ---
 title: Các phương trình trong môi trường vật chất
 source: content/E1-electricity-and-magnetism/12-maxwell-equations/04-mxw-matter.md
-source_hash: "4d973fb8"
+source_hash: "4def9aa0"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
 
-Các phương trình của @sec:mxw-equations đúng ở mọi nơi, cả bên trong thuỷ tinh, nước và sắt. Ở đó mật độ điện tích $\rho$ và mật độ dòng điện $\mathbf{J}$ phải tính mọi điện tích, cả những điện tích bị liên kết trong các phân tử. Khó biết từng điện tích liên kết một. Trong mục này, chúng ta giấu chúng vào hai trường mới, $\mathbf{D}$ và $\mathbf{H}$. Rồi ta viết các phương trình chỉ với các điện tích tự do và các dòng điện tự do, những thứ mà ta điều khiển và đo được.
+Các phương trình của @sec:mxw-equations đúng ở mọi nơi, cả bên trong thuỷ tinh, nước và sắt. Ở đó mật độ điện tích $\rho$ và mật độ dòng điện $\mathbf{J}$ phải tính mọi điện tích, cả những điện tích bị liên kết trong các phân tử. Khó biết từng [điện tích liên kết]{.idx} một. Trong mục này, chúng ta giấu chúng vào hai trường mới, $\mathbf{D}$ và $\mathbf{H}$. Rồi ta viết các phương trình chỉ với các điện tích tự do và các dòng điện tự do, những thứ mà ta điều khiển và đo được.
 
 ## Điện tích liên kết và dòng điện phân cực
 
@@ -28,7 +28,7 @@ $\mathbf{J}_\mathrm{p}$ là **dòng điện phân cực**. Nó là một dòng �
 Một điện môi giữa hai bản của một tụ điện đang tích điện. (a) Các phân tử là các lưỡng cực, và mỗi phân tử giãn thêm một chút trong lúc điện trường tăng. (b) Điện tích liên kết trên các mặt của tấm điện môi tăng lên, và các điện tích chuyển động bên trong mang dòng điện phân cực $\partial\mathbf{P}/\partial t$ qua mọi mặt phẳng trong tấm.
 :::
 
-Chất từ có các dòng điện liên kết của riêng nó. Chương 9 mô tả một chất bị từ hoá bằng vectơ từ hoá $\mathbf{M}$ của nó, tức mômen từ trên một đơn vị thể tích. Chương đó cũng chỉ ra rằng các vòng dòng điện nguyên tử của nó tác dụng lên từ trường như một dòng điện với mật độ $\nabla\times\mathbf{M}$. Divergence của một rôta bằng không (@eq:mxw-div-curl), nên dòng điện này không đưa điện tích vào hay ra khỏi vùng nào.
+Chất từ có các [dòng điện liên kết]{.idx} của riêng nó. Chương 9 mô tả một chất bị từ hoá bằng vectơ từ hoá $\mathbf{M}$ của nó, tức mômen từ trên một đơn vị thể tích. Chương đó cũng chỉ ra rằng các vòng dòng điện nguyên tử của nó tác dụng lên từ trường như một dòng điện với mật độ $\nabla\times\mathbf{M}$. [Divergence của một rôta]{.idx key="divergence!của một rôta"} bằng không (@eq:mxw-div-curl), nên dòng điện này không đưa điện tích vào hay ra khỏi vùng nào.
 
 ## Điện tích tự do và các trường D và H
 
@@ -39,7 +39,7 @@ $$ \rho = \rho_\mathrm{f} - \nabla\cdot\mathbf{P} , \qquad \mathbf{J} = \mathbf{
 ::: derivation der:mxw-matter (Các phương trình Maxwell trong môi trường vật chất)
 Thay $\rho$ vào định luật Gauss, @eq:mxw-diff-gauss, và nhân với $\varepsilon_0$:
 $$ \nabla\cdot(\varepsilon_0\mathbf{E}) = \rho_\mathrm{f} - \nabla\cdot\mathbf{P} , \qquad \text{so} \qquad \nabla\cdot(\varepsilon_0\mathbf{E} + \mathbf{P}) = \rho_\mathrm{f} . $$
-Trường trong ngoặc là vectơ cảm ứng điện $\mathbf{D} = \varepsilon_0\mathbf{E} + \mathbf{P}$ của Chương 5 (@def:cap-displacement). Thay $\mathbf{J}$ vào định luật Ampère-Maxwell, @eq:mxw-diff-ampere, và chia cho $\mu_0$:
+Trường trong ngoặc là [vectơ cảm ứng điện]{.idx} $\mathbf{D} = \varepsilon_0\mathbf{E} + \mathbf{P}$ của Chương 5 (@def:cap-displacement). Thay $\mathbf{J}$ vào định luật Ampère-Maxwell, @eq:mxw-diff-ampere, và chia cho $\mu_0$:
 $$ \nabla\times\frac{\mathbf{B}}{\mu_0} = \mathbf{J}_\mathrm{f} + \frac{\partial\mathbf{P}}{\partial t} + \nabla\times\mathbf{M} + \varepsilon_0\frac{\partial\mathbf{E}}{\partial t} . $$
 Chuyển $\nabla\times\mathbf{M}$ sang vế trái, và gộp hai đạo hàm theo thời gian thành $\partial\mathbf{D}/\partial t$:
 $$ \nabla\times\left(\frac{\mathbf{B}}{\mu_0} - \mathbf{M}\right) = \mathbf{J}_\mathrm{f} + \frac{\partial\mathbf{D}}{\partial t} . $$
@@ -82,7 +82,7 @@ Một tụ điện đã tích điện với một tấm giấy, $\kappa = 2{,}69
 
 ## Một tụ điện bị rò
 
-Không có chất cách điện nào hoàn hảo. Lấp khe của một tụ điện bằng một chất vừa có hằng số điện môi $\kappa$ vừa có độ dẫn điện nhỏ $\sigma$, tích điện cho hai bản đến $\pm Q_0$, rồi bỏ dây nối đi. Điện tích rò qua chất từ bản này sang bản kia, như trong @fig:mxw-leaky.
+Không có chất cách điện nào hoàn hảo. Lấp khe của một tụ điện bằng một chất vừa có hằng số điện môi $\kappa$ vừa có độ dẫn điện nhỏ $\sigma$, tích điện cho hai bản đến $\pm Q_0$, rồi bỏ dây nối đi. [Điện tích rò]{.idx key="tụ điện!dòng điện rò của"} qua chất từ bản này sang bản kia, như trong @fig:mxw-leaky.
 
 ::: example ex:mxw-leaky (Tụ điện bị rò)
 Hai bản có diện tích $A$ và khe $d$, và các mép ở rất xa. Điện tích rò nhanh đến mức nào, và sự rò tạo ra từ trường gì?

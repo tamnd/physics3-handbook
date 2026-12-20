@@ -1,7 +1,7 @@
 ---
 title: Dòng điện Foucault
 source: content/E1-electricity-and-magnetism/10-faraday-law/05-far-eddy.md
-source_hash: "f512b4f1"
+source_hash: "76cdae51"
 translator: agent:m1ch07
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ reviewed_by: ""
 Dòng điện Foucault trong một tấm chuyển động qua một từ trường. (a) Một tấm đồng chuyển động sang phải qua một vùng từ trường hướng vào trong trang giấy. Ở chỗ tấm đi vào, từ thông qua tấm tăng và một vòng dòng điện chạy ngược chiều kim đồng hồ. Ở chỗ tấm đi ra, một vòng chạy cùng chiều kim đồng hồ. Trong từ trường, hai vòng cộng vào nhau, và lực $\mathbf{F}$ tác dụng lên dòng điện hướng ngược $\mathbf{v}$. (b) Cùng tấm đó với các khe cắt ngang. Các dòng điện không thể chạy vòng, và lực nhỏ hơn nhiều.
 :::
 
-Lực tăng tỉ lệ với tốc độ, như với thanh trên hai thanh ray. Nó tác dụng giống như lực cản của chất lưu ở tốc độ thấp (M1, Chương 4), không có tiếp xúc và không mài mòn. Phanh của nhiều đoàn tàu, tàu lượn siêu tốc và xe đạp tập thể dục dùng lực này. Cũng chính tính chất đó làm cho nó vô dụng khi cần giữ một đoàn tàu đứng yên: ở tốc độ bằng không thì không có lực, nên các phương tiện này cũng cần một phanh ma sát.
+Lực tăng tỉ lệ với tốc độ, như với thanh trên hai thanh ray. Nó tác dụng giống như lực cản của chất lưu ở tốc độ thấp (M1, Chương 4), không có tiếp xúc và không mài mòn. [Phanh]{.idx key="phanh từ"} của nhiều đoàn tàu, tàu lượn siêu tốc và xe đạp tập thể dục dùng lực này. Cũng chính tính chất đó làm cho nó vô dụng khi cần giữ một đoàn tàu đứng yên: ở tốc độ bằng không thì không có lực, nên các phương tiện này cũng cần một phanh ma sát.
 
 ::: estimate est:far-eddy-brake (Lực tác dụng lên một tấm trong nam châm)
 Lực có thể lớn tới đâu? Trong từ trường, mỗi điện tích trong tấm chịu lực $q\mathbf{v}\times\mathbf{B}$, lực này tác dụng giống như một điện trường có độ lớn $vB$. Trong một kim loại có độ dẫn điện $\sigma$ (Chương 6), nó đẩy một mật độ dòng điện $\sigma vB$, nhiều nhất là vậy, nếu dòng điện có thể khép kín mà không gặp điện trở nào khác. Cho phần của tấm nằm trong từ trường có bề dày $d$ và diện tích $\ell^2$. Khi đó lực tác dụng lên dòng điện trong phần này nhiều nhất là $\sigma vB \times B \times d\ell^2$. Lấy một tấm đồng dày $\qty{2.0}{mm}$ trong một khe kích thước $\qty{4.0}{cm}$ nhân $\qty{4.0}{cm}$, với $B = \qty{0.50}{T}$, ở tốc độ $v = \qty{1.0}{m/s}$:
@@ -36,7 +36,7 @@ Một nam châm có mômen $\mu$ rơi với tốc độ $v$ qua một ống bán
 
 Nam châm rơi nhanh bao nhiêu? Một lập luận về tỉ lệ cho dạng của câu trả lời. Coi nam châm là một vòng dòng điện nhỏ có mômen từ $\mu$, và ống là một chồng các vòng mỏng bán kính $a$. @eq:bsv-dipole viết mômen là $m$; chương này giữ $m$ cho khối lượng. Từ trường của nam châm tại thành ống có cỡ $\mu_0\mu/a^3$. Một vòng ở khoảng cách cỡ $a$ tính từ nam châm có từ thông biến thiên với tốc độ cỡ $v \times \mu_0\mu/a^2$, nên điện trường cảm ứng trong thành ống có cỡ $v\mu_0\mu/a^3$. Công suất trên một đơn vị thể tích trong một kim loại có điện trường $E$ là $\sigma E^2$ (Chương 6), và thể tích đáng kể vào khoảng $2\pi a \times a \times w$. Khi rơi đều, công suất này bằng tốc độ $Mgv$ mà trọng lực thực hiện công lên nam châm khối lượng $M$:
 $$ Mgv_\text{t} \sim \sigma\left(\frac{v_\text{t}\mu_0\mu}{a^3}\right)^2 a^2w , \qquad v_\text{t} \sim \frac{Mga^4}{\sigma w\mu_0^2\mu^2} . $$
-Lập luận này bỏ qua mọi hệ số thuần số. @exr:far-pipe-integral cộng chính xác công suất của mọi vòng, với một nam châm nhỏ, và tìm được thừa số $1024/45 \approx 23$ ở phía trước. Levin, da Silveira và Rizzato đưa ra một mô hình loại này [@levin2006].
+Lập luận này bỏ qua mọi hệ số thuần số. @exr:far-pipe-integral cộng chính xác công suất của mọi vòng, với một nam châm nhỏ, và tìm được thừa số $1024/45 \approx 23$ ở phía trước. [Levin]{.idx key="Levin, Yan"}, [da Silveira]{.idx key="da Silveira, Fernando L."} và [Rizzato]{.idx key="Rizzato, Felipe B."} đưa ra một mô hình loại này [@levin2006].
 
 ::: example ex:far-pipe-speed (Một nam châm trong một ống đồng)
 Một nam châm neodymium hình trụ, đường kính $\qty{10}{mm}$ và dài $\qty{10}{mm}$, có khối lượng $M = \qty{5.9}{g}$ và mômen từ $\mu = \qty{0.80}{A m^2}$. Nó rơi qua một ống đồng có đường kính trong $\qty{15}{mm}$ và thành dày $w = \qty{1.0}{mm}$, nên giữa thành ống nằm ở $a = \qty{8.0}{mm}$. Đồng làm ống nước có độ dẫn điện $\sigma = \qty{4.9e7}{S/m}$, nhỏ hơn đồng nguyên chất một chút. Ước lượng tốc độ giới hạn và thời gian rơi qua $\qty{1.0}{m}$ ống.
@@ -50,13 +50,13 @@ Tốc độ giới hạn không phụ thuộc vào chiều dài của ống, và
 
 ## Bếp từ và máy dò kim loại
 
-Một bếp từ có một cuộn dây phẳng nằm dưới một tấm kính, @fig:far-hob. Một dòng điện xoay chiều khoảng $\qty{25}{kHz}$ trong cuộn dây tạo ra một từ trường biến thiên nhanh qua đáy nồi. Các dòng điện Foucault trong nồi làm nóng trực tiếp nồi, trong khi tấm kính, không có dòng điện chạy qua, vẫn mát, trừ những chỗ bị nồi nóng hâm nóng. Nồi phải làm bằng một kim loại mà trong đó từ trường và các dòng điện tập trung ở gần đáy: sắt và phần lớn các loại thép dùng tốt. Nồi nhôm và nồi đồng thường nóng kém trên phần lớn các bếp, vì điện trở của chúng quá nhỏ để cuộn dây truyền được công suất của nó, trừ khi đáy nồi có một tấm sắt.
+Một [bếp từ]{.idx} có một cuộn dây phẳng nằm dưới một tấm kính, @fig:far-hob. Một dòng điện xoay chiều khoảng $\qty{25}{kHz}$ trong cuộn dây tạo ra một từ trường biến thiên nhanh qua đáy nồi. Các dòng điện Foucault trong nồi làm nóng trực tiếp nồi, trong khi tấm kính, không có dòng điện chạy qua, vẫn mát, trừ những chỗ bị nồi nóng hâm nóng. Nồi phải làm bằng một kim loại mà trong đó từ trường và các dòng điện tập trung ở gần đáy: sắt và phần lớn các loại thép dùng tốt. Nồi nhôm và nồi đồng thường nóng kém trên phần lớn các bếp, vì điện trở của chúng quá nhỏ để cuộn dây truyền được công suất của nó, trừ khi đáy nồi có một tấm sắt.
 
 ::: figure fig:far-hob {fig=e1-10-hob width=1}
 (a) Một bếp từ. Một cuộn dây phẳng dưới tấm kính có dòng điện xoay chiều chạy qua. Từ trường biến thiên của nó đi qua đáy nồi, và các dòng điện Foucault chạy vòng trong đáy nồi và làm nóng nó. (b) Một máy dò kim loại. Một cuộn dây phát một từ trường biến thiên vào lòng đất. Một mẩu kim loại có các dòng điện Foucault, và từ trường của chúng tạo ra một suất điện động trong một cuộn dây thu.
 :::
 
-Một máy dò kim loại dùng dòng điện Foucault để tìm kim loại, @fig:far-hob (b). Một cuộn dây phát một từ trường biến thiên vào lòng đất. Một đồng xu hay một đoạn ống trong lòng đất có các dòng điện Foucault, và từ trường của chúng tạo ra một suất điện động nhỏ trong một cuộn dây thứ hai, hoặc làm thay đổi suất điện động trong cuộn thứ nhất. Các cổng dò ở sân bay, bộ phân loại đồng xu của máy bán hàng tự động và các cảm biến đếm xe ở đèn giao thông cũng hoạt động theo cách đó.
+Một [máy dò kim loại]{.idx} dùng dòng điện Foucault để tìm kim loại, @fig:far-hob (b). Một cuộn dây phát một từ trường biến thiên vào lòng đất. Một đồng xu hay một đoạn ống trong lòng đất có các dòng điện Foucault, và từ trường của chúng tạo ra một suất điện động nhỏ trong một cuộn dây thứ hai, hoặc làm thay đổi suất điện động trong cuộn thứ nhất. Các cổng dò ở sân bay, bộ phân loại đồng xu của máy bán hàng tự động và các cảm biến đếm xe ở đèn giao thông cũng hoạt động theo cách đó.
 
 ::: check chk:far-eddy
 1. Một con lắc bằng đồng dao động qua khe của một nam châm và dừng lại sau vài lần dao động. Năng lượng của nó đi đâu? Điều gì xảy ra nếu con lắc làm bằng nhựa?

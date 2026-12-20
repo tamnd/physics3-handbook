@@ -22,7 +22,7 @@ This lab uses no apparatus of its own. If you repeat the two measurements, follo
 
 ## The propagation of the uncertainty
 
-The result depends on the two inputs through powers, $c_\text{lab} = \varepsilon_0^{-1/2}\mu_0^{-1/2}$. For a product of powers, the relative uncertainty of the result is found from the relative uncertainties of the inputs, by the delta method of statistics (math3:P2, Chapter 2).
+The result depends on the two inputs through powers, $c_\text{lab} = \varepsilon_0^{-1/2}\mu_0^{-1/2}$. For a product of powers, the relative uncertainty of the result is found from the relative uncertainties of the inputs, by the [delta method]{.idx} of statistics (math3:P2, Chapter 2).
 
 ::: derivation der:mxw-c-uncertainty (The uncertainty of the speed)
 Take the logarithm: $\ln c_\text{lab} = -\tfrac12\ln\varepsilon_0 - \tfrac12\ln\mu_0$. A small change $\delta\varepsilon_0$ changes $\ln\varepsilon_0$ by $\delta\varepsilon_0/\varepsilon_0$, so it changes $\ln c_\text{lab}$, which is the relative change of $c_\text{lab}$, by $-\tfrac12 u_\varepsilon$. In the same way $\delta\mu_0$ changes it by $-\tfrac12 u_\mu$. The two labs are separate, so their errors are independent, and independent errors add in squares:

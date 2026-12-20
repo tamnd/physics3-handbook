@@ -1,12 +1,12 @@
 ---
 title: Định luật Lenz
 source: content/E1-electricity-and-magnetism/10-faraday-law/02-far-lenz.md
-source_hash: "2e0bf08f"
+source_hash: "7734b773"
 translator: agent:m1ch07
 reviewed_by: ""
 ---
 
-Quy tắc dấu của @sec:far-induction luôn dùng được, nhưng nó đòi hỏi một pháp tuyến, một bàn tay phải và một chút cẩn thận. Năm 1834, Emil Lenz, ở Saint Petersburg, đưa ra một quy tắc tìm ngay được chiều của một dòng điện cảm ứng [@lenz1834]. Mục này phát biểu quy tắc, dùng nó, và cho thấy vì sao nó phải đúng.
+Quy tắc dấu của @sec:far-induction luôn dùng được, nhưng nó đòi hỏi một pháp tuyến, một bàn tay phải và một chút cẩn thận. Năm 1834, [Emil Lenz]{.idx key="Lenz, Emil"}, ở Saint Petersburg, đưa ra một quy tắc tìm ngay được chiều của một dòng điện cảm ứng [@lenz1834]. Mục này phát biểu quy tắc, dùng nó, và cho thấy vì sao nó phải đúng.
 
 ## Chiều của dòng điện cảm ứng
 
@@ -49,11 +49,11 @@ Vì sao dòng điện cảm ứng phải chống lại sự biến thiên? Giả
 
 Với dấu thật, bạn phải thực hiện công để đẩy nam châm về phía vòng, ngược lại lực đẩy của vòng, và để kéo nó ra xa, ngược lại lực hút của vòng. Công đó trở thành nhiệt trong vòng. Trong @sec:far-motional, ta theo dõi năng lượng từng bước cho một thanh trượt trên hai thanh ray, và thấy rằng công của lực đẩy bằng nhiệt lượng, tới từng jun. Dấu trừ của định luật Faraday chính là sự bảo toàn năng lượng.
 
-Bây giờ hãy quay lại nam châm trong ống đồng, @fig:far-opening. Thành ống là một chồng các vòng đồng. Bên dưới nam châm đang rơi, từ thông qua mỗi vòng tăng, và dòng điện cảm ứng tạo ra một từ trường đẩy nam châm lên. Bên trên nam châm, từ thông qua mỗi vòng giảm, và dòng điện cảm ứng tạo ra một từ trường kéo nam châm lên. Cả hai vòng dòng điện đều chống lại sự rơi. Nam châm rơi càng nhanh, từ thông biến thiên càng nhanh, các dòng điện càng lớn, và lực càng lớn. Khi lực bằng trọng lượng của nam châm, nam châm rơi với tốc độ không đổi, tốc độ giới hạn của nó. Khi đó toàn bộ thế năng mà nó mất đi trở thành nhiệt trong đồng. Trong một ống nhựa không có dòng điện chạy, và nam châm rơi tự do. Trong một ống đồng có một khe xẻ dọc chiều dài, các dòng điện không thể chạy vòng quanh ống, và nam châm rơi gần như tự do. Một mục sau của chương này tính tốc độ giới hạn, và bài thực hành của chương đo nó.
+Bây giờ hãy quay lại [nam châm trong ống đồng]{.idx}, @fig:far-opening. Thành ống là một chồng các vòng đồng. Bên dưới nam châm đang rơi, từ thông qua mỗi vòng tăng, và dòng điện cảm ứng tạo ra một từ trường đẩy nam châm lên. Bên trên nam châm, từ thông qua mỗi vòng giảm, và dòng điện cảm ứng tạo ra một từ trường kéo nam châm lên. Cả hai vòng dòng điện đều chống lại sự rơi. Nam châm rơi càng nhanh, từ thông biến thiên càng nhanh, các dòng điện càng lớn, và lực càng lớn. Khi lực bằng trọng lượng của nam châm, nam châm rơi với tốc độ không đổi, [tốc độ giới hạn]{.idx sub="của nam châm trong ống"} của nó. Khi đó toàn bộ thế năng mà nó mất đi trở thành nhiệt trong đồng. Trong một ống nhựa không có dòng điện chạy, và nam châm rơi tự do. Trong một ống đồng có một khe xẻ dọc chiều dài, các dòng điện không thể chạy vòng quanh ống, và nam châm rơi gần như tự do. Một mục sau của chương này tính tốc độ giới hạn, và bài thực hành của chương đo nó.
 
 ## Vòng nhảy
 
-Năm 1887, Elihu Thomson trình diễn một dạng của định luật Lenz mà cả một giảng đường đều nhìn thấy được. Một cuộn dây đặt trên một thanh sắt dài nhô lên phía trên nó, và một vòng nhôm được lồng lỏng vào thanh, @fig:far-jumping-ring. Khi cuộn dây được bật lên, vòng nhảy lên dọc theo thanh, và với một cuộn dây mạnh, nó bay vọt khỏi đầu trên của thanh. Dòng điện trong cuộn dây tăng, nên từ thông qua vòng tăng, và dòng điện cảm ứng trong vòng chạy vòng theo chiều ngược lại. Hai dây song song có dòng điện ngược chiều thì đẩy nhau (@sec:bsv-parallel-wires). Vậy cuộn dây đẩy vòng ra xa. Một vòng bị cắt hở có cùng suất điện động, nhưng không có dòng điện nào chạy vòng quanh được, và nó không chuyển động.
+Năm 1887, [Elihu Thomson]{.idx key="Thomson, Elihu"} trình diễn một dạng của định luật Lenz mà cả một giảng đường đều nhìn thấy được. Một cuộn dây đặt trên một thanh sắt dài nhô lên phía trên nó, và một [vòng nhôm]{.idx key="vòng nhảy"} được lồng lỏng vào thanh, @fig:far-jumping-ring. Khi cuộn dây được bật lên, vòng nhảy lên dọc theo thanh, và với một cuộn dây mạnh, nó bay vọt khỏi đầu trên của thanh. Dòng điện trong cuộn dây tăng, nên từ thông qua vòng tăng, và dòng điện cảm ứng trong vòng chạy vòng theo chiều ngược lại. Hai dây song song có dòng điện ngược chiều thì đẩy nhau (@sec:bsv-parallel-wires). Vậy cuộn dây đẩy vòng ra xa. Một vòng bị cắt hở có cùng suất điện động, nhưng không có dòng điện nào chạy vòng quanh được, và nó không chuyển động.
 
 ::: figure fig:far-jumping-ring {fig=e1-10-jumping-ring width=0.8}
 Vòng nhảy (không theo tỉ lệ). Một cuộn dây đặt trên một lõi sắt dài và nối với một nguồn xoay chiều qua một công tắc. (a) Khi công tắc đóng, một vòng nhôm trên lõi nhảy lên: dòng điện cảm ứng của nó chạy ngược chiều dòng điện trong cuộn dây, và các dòng điện ngược chiều thì đẩy nhau. (b) Một vòng bị cắt hở không có dòng điện chạy vòng quanh, và nó nằm yên.

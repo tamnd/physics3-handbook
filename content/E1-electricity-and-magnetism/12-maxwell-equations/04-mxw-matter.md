@@ -6,7 +6,7 @@ The equations of @sec:mxw-equations hold everywhere, also inside glass, water an
 
 ## Bound charge and the polarization current
 
-Chapter 5 described a dielectric by its polarization $\mathbf{P}$, the dipole moment per volume (@def:cap-polarization). When a field polarizes a slab, the charges in each molecule shift a little, and bound charge $\sigma_\mathrm{b} = \mathbf{P}\cdot\hat{\mathbf{n}}$ appears on each face (@eq:cap-bound). The same counting works for any closed surface in the material.
+Chapter 5 described a dielectric by its polarization $\mathbf{P}$, the dipole moment per volume (@def:cap-polarization). When a field polarizes a slab, the charges in each molecule shift a little, and [bound charge]{.idx} $\sigma_\mathrm{b} = \mathbf{P}\cdot\hat{\mathbf{n}}$ appears on each face (@eq:cap-bound). The same counting works for any closed surface in the material.
 
 ::: derivation der:mxw-bound-density (The bound charge density and the polarization current)
 While the polarization builds up from zero to $\mathbf{P}$, the bound charge $\mathbf{P}\cdot\mathrm{d}\mathbf{A}$ crosses each small piece $\mathrm{d}\mathbf{A}$ of a surface, as on the face of the slab in Chapter 5. So the bound charge that leaves a closed surface $S$ is $\oint_S \mathbf{P}\cdot\mathrm{d}\mathbf{A}$. The volume $V$ inside was neutral at the start, so the bound charge left in it is
@@ -24,7 +24,7 @@ $\mathbf{J}_\mathrm{p}$ is the **polarization current**. It is a real flow of ch
 A dielectric between the plates of a capacitor that charges. (a) The molecules are dipoles, and each one stretches a little more while the field grows. (b) The bound charge on the faces of the slab grows, and the moving charges inside carry the polarization current $\partial\mathbf{P}/\partial t$ across every plane in the slab.
 :::
 
-Magnetic matter has bound currents of its own. Chapter 9 describes a magnetized material by its magnetization $\mathbf{M}$, the magnetic moment per volume, and shows that its atomic current loops act on the field as a current with the density $\nabla\times\mathbf{M}$. The divergence of a curl is zero (@eq:mxw-div-curl), so this current moves no charge into or out of any region.
+Magnetic matter has [bound currents]{.idx key="bound current"} of its own. Chapter 9 describes a magnetized material by its magnetization $\mathbf{M}$, the magnetic moment per volume, and shows that its atomic current loops act on the field as a current with the density $\nabla\times\mathbf{M}$. The [divergence of a curl]{.idx key="divergence!of a curl"} is zero (@eq:mxw-div-curl), so this current moves no charge into or out of any region.
 
 ## Free charges and the fields D and H
 
@@ -35,7 +35,7 @@ Here $\rho_\mathrm{f}$ and $\mathbf{J}_\mathrm{f}$ are the charges and currents 
 ::: derivation der:mxw-matter (The equations of Maxwell in matter)
 Put $\rho$ into Gauss's law, @eq:mxw-diff-gauss, and multiply by $\varepsilon_0$:
 $$ \nabla\cdot(\varepsilon_0\mathbf{E}) = \rho_\mathrm{f} - \nabla\cdot\mathbf{P} , \qquad \text{so} \qquad \nabla\cdot(\varepsilon_0\mathbf{E} + \mathbf{P}) = \rho_\mathrm{f} . $$
-The field in brackets is the displacement field $\mathbf{D} = \varepsilon_0\mathbf{E} + \mathbf{P}$ of Chapter 5 (@def:cap-displacement). Put $\mathbf{J}$ into the Ampère-Maxwell law, @eq:mxw-diff-ampere, and divide by $\mu_0$:
+The field in brackets is the [displacement field]{.idx} $\mathbf{D} = \varepsilon_0\mathbf{E} + \mathbf{P}$ of Chapter 5 (@def:cap-displacement). Put $\mathbf{J}$ into the Ampère-Maxwell law, @eq:mxw-diff-ampere, and divide by $\mu_0$:
 $$ \nabla\times\frac{\mathbf{B}}{\mu_0} = \mathbf{J}_\mathrm{f} + \frac{\partial\mathbf{P}}{\partial t} + \nabla\times\mathbf{M} + \varepsilon_0\frac{\partial\mathbf{E}}{\partial t} . $$
 Move $\nabla\times\mathbf{M}$ to the left, and join the two time derivatives into $\partial\mathbf{D}/\partial t$:
 $$ \nabla\times\left(\frac{\mathbf{B}}{\mu_0} - \mathbf{M}\right) = \mathbf{J}_\mathrm{f} + \frac{\partial\mathbf{D}}{\partial t} . $$
@@ -78,7 +78,7 @@ A charged capacitor with a slab of paper, $\kappa = 2.69$, in the middle of its 
 
 ## A capacitor that leaks
 
-No insulator is perfect. Fill the gap of a capacitor with a material that has both a dielectric constant $\kappa$ and a small conductivity $\sigma$, charge the plates to $\pm Q_0$, and take the wires away. The charge leaks through the material from one plate to the other, as in @fig:mxw-leaky.
+No insulator is perfect. Fill the gap of a capacitor with a material that has both a dielectric constant $\kappa$ and a small conductivity $\sigma$, charge the plates to $\pm Q_0$, and take the wires away. The [charge leaks]{.idx key="capacitor!leakage of"} through the material from one plate to the other, as in @fig:mxw-leaky.
 
 ::: example ex:mxw-leaky (The leaky capacitor)
 The plates have the area $A$ and the gap $d$, and the edges are far away. How fast does the charge leak, and what magnetic field does the leak make?

@@ -1,12 +1,12 @@
 ---
 title: Quan niệm sai
 source: content/E1-electricity-and-magnetism/12-maxwell-equations/07-mxw-misconceptions.md
-source_hash: "54f659bb"
+source_hash: "a2900015"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
 
-Năm quan niệm sai về các phương trình Maxwell rất phổ biến, kể cả ở những học sinh giải được các bài tập của chương này. Mỗi quan niệm dưới đây đi kèm bằng chứng chống lại nó.
+Năm [quan niệm sai về các phương trình Maxwell]{.idx key="quan niệm sai!về các phương trình Maxwell"} rất phổ biến, kể cả ở những học sinh giải được các bài tập của chương này. Mỗi quan niệm dưới đây đi kèm bằng chứng chống lại nó.
 
 ::: misconception mis:mxw-displacement-charges (Dòng điện dịch là một dòng điện tích)
 Trong chân không, dòng điện dịch là một điện trường biến thiên và không gì khác. Giữa hai bản của một tụ điện trong không khí, không có điện tích nào đi qua khe, nhưng $\varepsilon_0\,\mathrm{d}\Phi_E/\mathrm{d}t$ tạo ra từ trường như một dòng điện (@def:mxw-displacement, @sec:mxw-displacement). Trong một điện môi, một phần của $\partial\mathbf{D}/\partial t$ là dòng điện phân cực của các điện tích liên kết, nhưng phần $\varepsilon_0\,\partial\mathbf{E}/\partial t$ vẫn là một trường (@ex:mxw-dielectric-gap). Cái tên đến từ mô hình của Maxwell, trong đó chân không là một môi trường có các phần dịch chuyển.

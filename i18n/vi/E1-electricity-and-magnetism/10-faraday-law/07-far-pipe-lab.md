@@ -1,12 +1,12 @@
 ---
 title: "Thí nghiệm: một nam châm trong một ống"
 source: content/E1-electricity-and-magnetism/10-faraday-law/07-far-pipe-lab.md
-source_hash: "77e8427a"
+source_hash: "7d469910"
 translator: agent:m1ch07
 reviewed_by: ""
 ---
 
-@sec:far-eddy dự đoán rằng một nam châm rơi qua một ống kim loại với tốc độ giới hạn $v_\text{t}$ tỉ lệ với $1/(\sigma w)$, với cùng một nam châm và cùng một lòng ống. Trong thí nghiệm này, bạn đo thời gian rơi của cùng một nam châm qua một ống đồng và một ống nhôm có cùng lòng ống, @fig:far-lab-setup. Sau đó bạn so sánh tỉ số các tốc độ với tỉ số các giá trị $\sigma w$ của hai ống. Điện thoại là đồng hồ: đồng hồ bấm giờ âm thanh của ứng dụng phyphox [@staacks2018] bắt đầu chạy ở một tiếng động lớn và dừng ở tiếng tiếp theo.
+@sec:far-eddy dự đoán rằng một nam châm rơi qua một ống kim loại với tốc độ giới hạn $v_\text{t}$ tỉ lệ với $1/(\sigma w)$, với cùng một nam châm và cùng một lòng ống. Trong thí nghiệm này, bạn đo thời gian rơi của cùng một nam châm qua một ống đồng và một ống nhôm có cùng lòng ống, @fig:far-lab-setup. Sau đó bạn so sánh tỉ số các tốc độ với tỉ số các giá trị $\sigma w$ của hai ống. Điện thoại là đồng hồ: [đồng hồ bấm giờ âm thanh]{.idx key="phyphox" sub="đồng hồ bấm giờ âm thanh"} của ứng dụng phyphox [@staacks2018] bắt đầu chạy ở một tiếng động lớn và dừng ở tiếng tiếp theo.
 
 ::: figure fig:far-lab-setup {fig=e1-10-lab-setup width=1}
 (a) Cách bố trí. Một ống dài \qty{1}{m} đứng thẳng trên một viên gạch men, được giữ bằng một cái kẹp hoặc dán băng dính vào chân bàn, với một khe hở vài xentimét bên dưới. Điện thoại nằm gần chân ống. Bạn gõ bút vào đầu trên của ống đúng lúc thả nam châm; nam châm kêu tách một tiếng khi rơi xuống viên gạch. (b) Âm thanh mà điện thoại ghi được trong một lần đo: tiếng gõ, rồi tiếng tách khi nam châm chạm đất khoảng \qty{9}{s} sau đó với một ống đồng.
@@ -23,7 +23,7 @@ reviewed_by: ""
 4. Giữ nam châm bên trong đầu trên của ống. Gõ vào đầu trên của ống bằng cái bút cầm ở tay kia, và thả nam châm cùng lúc đó. Tiếng tách của nam châm trên viên gạch làm đồng hồ dừng. Ghi lại thời gian.
 5. Lặp lại bước 4 mười lần. Sau đó làm như vậy với ống nhôm.
 6. Kiểm tra đồng hồ bằng ống nhựa: nam châm rơi tự do, và thời gian phải gần với $\sqrt{2L/g}$, khoảng \qty{0.45}{s} với \qty{1}{m}. Độ chênh lệch cho bạn biết bạn khởi động đồng hồ bằng cái bút tốt đến đâu.
-7. Không bắt buộc. Quấn 200 vòng dây điện từ (dây đồng tráng men) quanh khoảng giữa ống nhựa, và cạo sạch hai đầu dây. Nối chúng qua một điện trở \qty{1}{k\ohm} vào đầu vào micro của điện thoại bằng một bộ chuyển đổi tai nghe. Mở chức năng dao động kí âm thanh của phyphox và thả nam châm qua ống. Bạn thấy suất điện động của @fig:far-coil-pulse: một xung theo một chiều khi nam châm đi vào cuộn dây và theo chiều kia khi nó đi ra.
+7. Không bắt buộc. Quấn 200 vòng dây điện từ ([dây đồng tráng men]{.idx}) quanh khoảng giữa ống nhựa, và cạo sạch hai đầu dây. Nối chúng qua một điện trở \qty{1}{k\ohm} vào đầu vào micro của điện thoại bằng một bộ chuyển đổi tai nghe. Mở chức năng dao động kí âm thanh của phyphox và thả nam châm qua ống. Bạn thấy suất điện động của @fig:far-coil-pulse: một xung theo một chiều khi nam châm đi vào cuộn dây và theo chiều kia khi nó đi ra.
 
 ::: safety
 Nam châm neodymium rất mạnh. Hai nam châm, hoặc một nam châm và một vật bằng thép, hút vào nhau rất mạnh: chúng kẹp da, và nam châm có thể vỡ thành những mảnh sắc. Mỗi lần chỉ cầm một nam châm. Để nam châm tránh xa máy tạo nhịp tim và các thiết bị cấy ghép y tế khác, tránh xa thẻ ngân hàng và trẻ nhỏ, vì trẻ có thể nuốt chúng; hai nam châm bị nuốt có thể hút nhau qua thành ruột và gây tổn thương nghiêm trọng. Mài hoặc dán băng dính các đầu cắt của ống, vì chúng có thể sắc. Ở bước 7, không nối gì vào điện thoại ngoài cuộn dây và điện trở: không pin, không điện lưới. Thí nghiệm không dùng điện áp nào trên vài milivôn của cuộn dây.

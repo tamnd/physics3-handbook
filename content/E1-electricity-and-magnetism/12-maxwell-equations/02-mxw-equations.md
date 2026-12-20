@@ -2,7 +2,7 @@
 title: The four equations
 ---
 
-With the displacement current, four laws describe every electric and magnetic field of this volume. Three of them we have met: Gauss's law in Chapter 3, Gauss's law for the magnetic field in Chapter 8, and Faraday's law in Chapter 10. The fourth is the Ampère-Maxwell law of @sec:mxw-displacement. Together they are the **equations of Maxwell**. In this section we write them for loops and surfaces, then for points, and then we list the experiments that test them.
+With the displacement current, four laws describe every electric and magnetic field of this volume. Three of them we have met: Gauss's law in Chapter 3, [Gauss's law for the magnetic field]{.idx key="Gauss's law!for the magnetic field"} in Chapter 8, and Faraday's law in Chapter 10. The fourth is the Ampère-Maxwell law of @sec:mxw-displacement. Together they are the **equations of Maxwell**. In this section we write them for loops and surfaces, then for points, and then we list the experiments that test them.
 
 ## The four laws in integral form
 
@@ -40,7 +40,7 @@ The four equations tell how charges and currents make the fields, and the Lorent
 
 ## From loops to points {#sec:mxw-differential}
 
-Each law in integral form is about a whole surface or a whole loop. To get a law at one point, we shrink the surface or the loop to the point. For a closed surface, Chapter 3 did this with the divergence (@def:gau-divergence) and the divergence theorem (@thm:gau-div-theorem). For a loop we need a second kind of derivative of a field, the curl, which Chapter 8 defines (@def:bsv-curl). We recall it here.
+Each law in [integral form]{.idx key="Maxwell's equations!integral form"} is about a whole surface or a whole loop. To get a law at one point, we shrink the surface or the loop to the point. For a closed surface, Chapter 3 did this with the divergence (@def:gau-divergence) and the divergence theorem (@thm:gau-div-theorem). For a loop we need a second kind of derivative of a field, the curl, which Chapter 8 defines (@def:bsv-curl). We recall it here.
 
 ::: remark rem:mxw-curl (The curl)
 Take a point $P$, a unit vector $\hat{\mathbf{n}}$, and a small flat loop round $P$ at right angles to $\hat{\mathbf{n}}$, with the area $\Delta A$ and the direction of the right-hand rule. The curl of a field $\mathbf{F}$ is the vector $\nabla\times\mathbf{F}$ whose component along $\hat{\mathbf{n}}$ is the circulation per area,
@@ -64,7 +64,7 @@ Math 3.0 gives the proof (math3:N2, Chapter 15). With the two theorems, each int
 
 *No magnetic charge.* In the same way, $\int_V \nabla\cdot\mathbf{B}\,\mathrm{d}V = 0$ for every region, so $\nabla\cdot\mathbf{B} = 0$.
 
-*Faraday's law.* Stokes' theorem turns the circulation of $\mathbf{E}$ into $\int_S (\nabla\times\mathbf{E})\cdot\mathrm{d}\mathbf{A}$. For a surface that does not move, $\mathrm{d}\Phi_B/\mathrm{d}t = \int_S (\partial\mathbf{B}/\partial t)\cdot\mathrm{d}\mathbf{A}$. The two surface integrals are equal for every surface, so $\nabla\times\mathbf{E} = -\partial\mathbf{B}/\partial t$.
+*Faraday's law.* [Stokes' theorem]{.idx} turns the circulation of $\mathbf{E}$ into $\int_S (\nabla\times\mathbf{E})\cdot\mathrm{d}\mathbf{A}$. For a surface that does not move, $\mathrm{d}\Phi_B/\mathrm{d}t = \int_S (\partial\mathbf{B}/\partial t)\cdot\mathrm{d}\mathbf{A}$. The two surface integrals are equal for every surface, so $\nabla\times\mathbf{E} = -\partial\mathbf{B}/\partial t$.
 
 *The Ampère-Maxwell law.* The current through $S$ is $\int_S \mathbf{J}\cdot\mathrm{d}\mathbf{A}$, with the current density $\mathbf{J}$ of Chapter 6. Stokes' theorem on the left and the same step for $\Phi_E$ give
 $$ \int_S (\nabla\times\mathbf{B})\cdot\mathrm{d}\mathbf{A} = \int_S \left(\mu_0\mathbf{J} + \mu_0\varepsilon_0\frac{\partial\mathbf{E}}{\partial t}\right)\cdot\mathrm{d}\mathbf{A} $$
@@ -76,7 +76,7 @@ $$ \nabla\cdot\mathbf{E} = \frac{\rho}{\varepsilon_0} , $$ {#eq:mxw-diff-gauss}
 $$ \nabla\cdot\mathbf{B} = 0 , $$ {#eq:mxw-diff-no-monopole}
 $$ \nabla\times\mathbf{E} = -\frac{\partial\mathbf{B}}{\partial t} , $$ {#eq:mxw-diff-faraday}
 $$ \nabla\times\mathbf{B} = \mu_0\mathbf{J} + \mu_0\varepsilon_0\frac{\partial\mathbf{E}}{\partial t} . $$ {#eq:mxw-diff-ampere}
-The integral form is the one to use when a symmetry makes the field the same over a surface or along a loop, as in Chapters 3 and 8. The differential form is the one to use for a field that changes from point to point, and it is the start of Chapter 13. The table gives both forms side by side.
+The integral form is the one to use when a symmetry makes the field the same over a surface or along a loop, as in Chapters 3 and 8. The [differential form]{.idx key="Maxwell's equations!differential form"} is the one to use for a field that changes from point to point, and it is the start of Chapter 13. The table gives both forms side by side.
 
 | Law | Integral form | Differential form | In words |
 | --- | --- | --- | --- |
@@ -114,11 +114,11 @@ Each equation is a summary of experiments, and each one has been tested well bey
 One test of each equation. (a) Gauss's law: two metal shells, one inside the other. The outer shell is joined to a high voltage, and a detector on the inner shell finds no field. (b) No magnetic charge: a bar magnet broken in two gives two magnets, each with a north and a south end. (c) Faraday's law: a magnet falls slowly through a copper pipe, because it drives currents round the pipe. (d) The Ampère-Maxwell law: a small coil in the gap of a charging capacitor picks up the magnetic field there.
 :::
 
-- Gauss's law follows from the inverse square law of Coulomb (@sec:gau-law). Williams, Faller and Hill found no field inside a charged shell, so the law holds to better than one part in $10^{15}$ (@xp:gau-williams). The ice pail of Chapter 3 (@lab:gau-ice-pail) tests the law on a desk.
-- No magnetic charge. Every magnet that has been cut has given two magnets, each with two poles. Searches in cosmic rays, in old rocks and at particle colliders have found no particle with a magnetic charge. One detector saw one event in 1982 that looked like such a particle [@cabrera1982], and no detector has seen a second one.
+- Gauss's law follows from the inverse square law of Coulomb (@sec:gau-law). [Williams]{.idx key="Williams, E. R."}, [Faller]{.idx key="Faller, J. E."} and [Hill]{.idx key="Hill, H. A."} found no field inside a charged shell, so the law holds to better than one part in $10^{15}$ (@xp:gau-williams). The [ice pail]{.idx key="ice-pail experiment"} of Chapter 3 (@lab:gau-ice-pail) tests the law on a desk.
+- No magnetic charge. Every magnet that has been cut has given two magnets, each with two poles. [Searches]{.idx key="magnetic monopole!searches for"} in cosmic rays, in old rocks and at particle colliders have found no particle with a magnetic charge. One detector saw one event in 1982 that looked like such a particle [@cabrera1982], and no detector has seen a second one.
 - Faraday's law. Every generator and transformer tests it. In the home lab of Chapter 10 a magnet falls slowly through a copper pipe, because the currents that its changing flux makes in the pipe push on it.
-- The Ampère-Maxwell law. The current term is tested by the field of a coil and by the force between the coils of the current balance (@xp:bsv-current-balance). The displacement term is tested by the field inside a charging capacitor (@xp:mxw-bartlett-corle) and by the existence of electromagnetic waves, which Hertz made in 1888 (Chapter 13). The equations give these waves the speed $1/\sqrt{\mu_0\varepsilon_0}$, and measurements with only charges and currents give the speed of light for it (@xp:mxw-weber-kohlrausch, @lab:mxw-speed-of-light).
+- The Ampère-Maxwell law. The current term is tested by the field of a coil and by the force between the coils of the [current balance]{.idx} (@xp:bsv-current-balance). The displacement term is tested by the field inside a charging capacitor (@xp:mxw-bartlett-corle) and by the existence of electromagnetic waves, which [Hertz]{.idx key="Hertz, Heinrich"} made in 1888 (Chapter 13). The equations give these waves the speed $1/\sqrt{\mu_0\varepsilon_0}$, and measurements with only charges and currents give the speed of light for it (@xp:mxw-weber-kohlrausch, @lab:mxw-speed-of-light).
 
 ::: remark rem:mxw-limits (Where the equations stop)
-The equations hold for all the fields of this volume, from a balloon to a power line. They hold in the same form for a radio wave and for light, and with the Lorentz force they are exact in special relativity, R1 in the map of Physics 3.0. They fail where the field comes in quanta: for single photons, for the light of one atom, for fields so strong that they make pairs of particles. Quantum electrodynamics keeps the equations of Maxwell as the limit for many photons, and Q1 starts on that road.
+The equations hold for all the fields of this volume, from a balloon to a power line. They hold in the same form for a radio wave and for light, and with the Lorentz force they are exact in special relativity, R1 in the map of Physics 3.0. They fail where the field comes in quanta: for single photons, for the light of one atom, for fields so strong that they make pairs of particles. [Quantum electrodynamics]{.idx key="quantum electrodynamics"} keeps the equations of Maxwell as the limit for many photons, and Q1 starts on that road.
 :::

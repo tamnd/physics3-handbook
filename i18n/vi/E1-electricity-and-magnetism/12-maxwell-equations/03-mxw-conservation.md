@@ -1,12 +1,12 @@
 ---
 title: Những gì các phương trình chứa đựng
 source: content/E1-electricity-and-magnetism/12-maxwell-equations/03-mxw-conservation.md
-source_hash: "9396a044"
+source_hash: "e40593cd"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
 
-Maxwell thêm dòng điện dịch để cứu sự bảo toàn điện tích cho một tụ điện. Trong mục này, chúng ta chỉ ra rằng bốn phương trình chứa sự bảo toàn điện tích cho mọi dòng điện, tại mọi điểm. Sau đó chúng ta thấy rằng bốn phương trình không phải là bốn định luật độc lập, và rằng khi không có điện tích, chúng đối xử với $\mathbf{E}$ và $\mathbf{B}$ gần như như nhau.
+Maxwell thêm dòng điện dịch để cứu sự bảo toàn điện tích cho một tụ điện. Trong mục này, chúng ta chỉ ra rằng bốn phương trình chứa [sự bảo toàn điện tích]{.idx key="định luật bảo toàn điện tích" sub="từ các phương trình Maxwell"} cho mọi dòng điện, tại mọi điểm. Sau đó chúng ta thấy rằng bốn phương trình không phải là bốn định luật độc lập, và rằng khi không có điện tích, chúng đối xử với $\mathbf{E}$ và $\mathbf{B}$ gần như như nhau.
 
 ## Sự bảo toàn điện tích
 
@@ -36,7 +36,7 @@ $$ \frac{\partial\rho}{\partial t} + \nabla\cdot\mathbf{J} = 0 . $$ {#eq:mxw-con
 Lấy tích phân trên một miền $V$ có mặt bao $S$ và dùng định lí divergence. Kết quả là @eq:mxw-charge-integral.
 :::
 
-@eq:mxw-continuity là phương trình liên tục của Chương 6, ở đây được suy ra từ các phương trình Maxwell. Bây giờ hãy bỏ dòng điện dịch và lấy divergence một lần nữa. Kết quả là $\nabla\cdot\mathbf{J} = 0$ ở mọi nơi, nên theo @eq:mxw-continuity, điện tích không bao giờ có thể tích tụ tại bất kì điểm nào. Một tụ điện không thể nạp, và một quả bóng bay không thể nhiễm điện khi cọ xát. Định luật Ampère của Chương 8 đúng với dòng điện không đổi và sai với mọi dòng điện làm thay đổi một điện tích. Sự bảo toàn điện tích đòi hỏi một số hạng mới có divergence bằng $-\mu_0\,\partial\rho/\partial t$. Theo định luật Gauss, $\mu_0\varepsilon_0\,\partial\mathbf{E}/\partial t$ có divergence đó, và nó là số hạng đơn giản nhất làm được điều này. Chỉ thí nghiệm mới có thể cho thấy nó là số hạng đúng, và @sec:mxw-equations liệt kê các phép thử.
+@eq:mxw-continuity là [phương trình liên tục]{.idx} của Chương 6, ở đây được suy ra từ các phương trình Maxwell. Bây giờ hãy bỏ dòng điện dịch và lấy divergence một lần nữa. Kết quả là $\nabla\cdot\mathbf{J} = 0$ ở mọi nơi, nên theo @eq:mxw-continuity, điện tích không bao giờ có thể tích tụ tại bất kì điểm nào. Một tụ điện không thể nạp, và một quả bóng bay không thể nhiễm điện khi cọ xát. Định luật Ampère của Chương 8 đúng với dòng điện không đổi và sai với mọi dòng điện làm thay đổi một điện tích. Sự bảo toàn điện tích đòi hỏi một số hạng mới có divergence bằng $-\mu_0\,\partial\rho/\partial t$. Theo định luật Gauss, $\mu_0\varepsilon_0\,\partial\mathbf{E}/\partial t$ có divergence đó, và nó là số hạng đơn giản nhất làm được điều này. Chỉ thí nghiệm mới có thể cho thấy nó là số hạng đúng, và @sec:mxw-equations liệt kê các phép thử.
 
 ::: example ex:mxw-leaking-sphere (Một điện tích rò đi)
 Một quả cầu kim loại nhỏ mang điện tích $Q$ nằm trong một bể lớn chứa chất lỏng dẫn điện kém. Điện tích rò đi qua chất lỏng theo mọi hướng như nhau, như trong @fig:mxw-leaking, với dòng điện $I = -\mathrm{d}Q/\mathrm{d}t$. Từ trường trong chất lỏng bằng bao nhiêu?
