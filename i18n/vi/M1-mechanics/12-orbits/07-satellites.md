@@ -20,7 +20,7 @@ $$ a = \left( \frac{GM_\oplus T^2}{4\pi^2} \right)^{1/3}, $$
 bằng $6795\ \mathrm{km}$. Trạm ở cao $417\ \mathrm{km}$ so với xích đạo. Tốc độ của nó là $\sqrt{GM_\oplus/a} = 7{,}66\ \mathrm{km/s}$. Điểm cao nhất và điểm thấp nhất cách nhau $r_a - r_p = 2ae = 9{,}4\ \mathrm{km}$, nên quỹ đạo là một đường tròn với sai lệch dưới 0,07 phần trăm.
 :::
 
-Ở thang đo của Trái Đất, quỹ đạo là một vòng mảnh ngay trên mặt đất, như @fig:iss cho thấy. Ở độ cao này, trọng trường vẫn là $GM_\oplus/a^2 = 8{,}63\ \mathrm{m/s^2}$, bằng 88 phần trăm giá trị của nó trên mặt đất. Phi hành đoàn lơ lửng vì trạm và mọi thứ trong đó cùng rơi, trên cùng một quỹ đạo, với cùng một gia tốc. Không có gì trong trạm đẩy lên phi hành đoàn, nên họ không cảm thấy trọng lượng.
+Ở thang đo của Trái Đất, quỹ đạo là một vòng mảnh ngay trên mặt đất, như @fig:iss cho thấy. Ở độ cao này, trọng trường vẫn là $GM_\oplus/a^2 = 8{,}63\ \mathrm{m/s^2}$, bằng 88 phần trăm giá trị của nó trên mặt đất. Phi hành đoàn lơ lửng vì trạm và mọi thứ trong đó cùng rơi, trên cùng một quỹ đạo, với cùng một gia tốc. Không có gì trong trạm tác dụng lực lên phi hành đoàn, nên họ không cảm thấy trọng lượng.
 
 ::: figure fig:iss {fig=m1-12-iss width=1.0 alt="Two panels. Left: a large circle for the Earth with a thin coloured ring a little outside it, the orbit of the station. Right: a small piece of the same drawing, enlarged, with the ground, the orbit 417 km above it, and a bar for 100 km."}
 Quỹ đạo của Trạm Vũ trụ Quốc tế. (a) Vẽ theo đúng tỉ lệ với Trái Đất, quỹ đạo (tô màu) là một vòng mảnh ngay trên mặt đất. (b) Một dải gần mặt đất, dài $600\ \mathrm{km}$: quỹ đạo ở cao $417\ \mathrm{km}$.

@@ -21,7 +21,7 @@ Quỹ đạo ở xa đời sống hằng ngày, và những hình ảnh mà ngư
 
 *Vì sao nó có vẻ đúng.* Phi hành đoàn lơ lửng, và phim ảnh nói "không trọng lực".
 
-*Vật lí.* Ở độ cao của trạm, 417 km, trọng trường là $8{,}63\ \mathrm{m/s^2}$, bằng 88 phần trăm giá trị trên mặt đất. Không có nó, trạm sẽ bay đi theo một đường thẳng. Phi hành đoàn lơ lửng vì họ và trạm cùng rơi với cùng một gia tốc, nên sàn không đẩy lên họ. Bạn cảm thấy điều tương tự trong một khoảnh khắc ở đỉnh của một cú nhảy. Xem @sec:iss.
+*Vật lí.* Ở độ cao của trạm, 417 km, trọng trường là $8{,}63\ \mathrm{m/s^2}$, bằng 88 phần trăm giá trị trên mặt đất. Không có nó, trạm sẽ bay đi theo một đường thẳng. Phi hành đoàn lơ lửng vì họ và trạm cùng rơi với cùng một gia tốc, nên sàn không tác dụng lực lên họ. Bạn cảm thấy điều tương tự trong một khoảnh khắc ở đỉnh của một cú nhảy. Xem @sec:iss.
 :::
 
 ::: misconception mis:seasons-distance (Các mùa là do khoảng cách đến Mặt Trời)

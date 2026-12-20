@@ -24,7 +24,7 @@ $$ \mathrm{d}\mathbf{F} = I\,\mathrm{d}\boldsymbol{\ell}\times\mathbf{B} . $$ {#
 Với các hạt tải điện âm, cả $q$ và $\mathbf{v}_d$ đều đổi dấu, và $q\mathbf{v}_d$ không đổi. Vậy @eq:mag-wire-element đúng với hạt tải điện mang dấu nào cũng được.
 :::
 
-Lực tác dụng lên các hạt tải điện đang chuyển động. Chúng không thể rời khỏi dây, nên chúng đẩy lên kim loại, và cả sợi dây chuyển động. @eq:mag-wire-element không cho thấy dấu của các hạt tải điện: một dòng electron chạy sang trái và một dòng điện tích dương chạy sang phải chịu cùng một lực. Một mục sau của chương này, về hiệu ứng Hall, tìm ra một hiệu ứng nhỏ cho thấy được dấu đó.
+Lực tác dụng lên các hạt tải điện đang chuyển động. Chúng không thể rời khỏi dây, nên chúng tác dụng lực lên kim loại, và cả sợi dây chuyển động. @eq:mag-wire-element không cho thấy dấu của các hạt tải điện: một dòng electron chạy sang trái và một dòng điện tích dương chạy sang phải chịu cùng một lực. Một mục sau của chương này, về hiệu ứng Hall, tìm ra một hiệu ứng nhỏ cho thấy được dấu đó.
 
 Với một dây thẳng có chiều dài $\ell$ trong một từ trường đều, mọi đoạn nhỏ đều chịu cùng một lực, và các lực cộng lại:
 $$ \mathbf{F} = I\,\boldsymbol{\ell}\times\mathbf{B} , \qquad F = I\ell B\sin\theta , $$ {#eq:mag-wire-force}

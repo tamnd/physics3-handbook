@@ -97,7 +97,7 @@ Sự khác nhau này giữa trọng lực và lực ma sát là chủ đề củ
 
 ## Giới hạn của mô hình
 
-@eq:work-constant và @eq:work-line-integral coi vật là một chất điểm: lực tác dụng tại chỗ vật đang ở, và vật dịch chuyển một đoạn $\mathrm{d}\mathbf{r}$. Với một vật bị biến dạng hay quay, ta phải dùng độ dịch chuyển của điểm đặt lực. Khi bạn đẩy vào tường để lấy đà, tường đẩy lên tay bạn, nhưng tay bạn không dịch chuyển trong lúc còn chạm tường. Tường không thực hiện công lên bạn, dù cơ thể bạn nhanh lên. @sec:energy-of-systems xét những hệ như vậy.
+@eq:work-constant và @eq:work-line-integral coi vật là một chất điểm: lực tác dụng tại chỗ vật đang ở, và vật dịch chuyển một đoạn $\mathrm{d}\mathbf{r}$. Với một vật bị biến dạng hay quay, ta phải dùng độ dịch chuyển của điểm đặt lực. Khi bạn đẩy vào tường để lấy đà, tường tác dụng lực lên tay bạn, nhưng tay bạn không dịch chuyển trong lúc còn chạm tường. Tường không thực hiện công lên bạn, dù cơ thể bạn nhanh lên. @sec:energy-of-systems xét những hệ như vậy.
 
 ::: check chk:work
 1. Bạn bê một cái hộp \qty{10}{kg} đi ngang qua phòng ở độ cao không đổi, với tốc độ không đổi. Lực của hai tay bạn thực hiện lên hộp một công bằng bao nhiêu?

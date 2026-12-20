@@ -77,7 +77,7 @@ Trên một mặt dốc, lực ma sát có thêm một việc. @fig:slip-then-ro
 Một quả bóng bowling $\qty{7}{kg}$ được đặt xuống không quay trên một dốc $\qty{10}{°}$. (a) Tốc độ $v$ của tâm và tốc độ $\omega R$ của vành quanh tâm gặp nhau tại $t_1$, rồi quả bóng lăn. (b) Động năng tịnh tiến và động năng quay, và năng lượng mà lực ma sát biến thành nhiệt. Sự mất năng lượng dừng tại $t_1$.
 :::
 
-Ví dụ cuối cùng có một trục cố định, bản lề của một cây thước đang rơi. Bản lề đẩy lên cây thước, và ta tìm lực này từ chuyển động của khối tâm.
+Ví dụ cuối cùng có một trục cố định, bản lề của một cây thước đang rơi. Bản lề tác dụng lực lên cây thước, và ta tìm lực này từ chuyển động của khối tâm.
 
 ::: example ex:falling-stick (Cây thước rơi nhanh hơn hòn đá)
 Một [cây thước mét]{.idx key="cây thước rơi"} khối lượng $M = \qty{0.10}{kg}$ và chiều dài $L = \qty{1.00}{m}$ quay trên một bản lề ở một đầu, như trong @fig:falling-stick. Bạn giữ nó nằm ngang rồi thả ra. Tìm gia tốc của đầu tự do và lực của bản lề tại thời điểm đầu tiên.

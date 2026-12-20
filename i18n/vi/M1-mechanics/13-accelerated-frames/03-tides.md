@@ -43,7 +43,7 @@ $$ a_M = 2GM_M R/d_M^3 = \qty{1.10e-6}{m/s^2}, $$
 $$ a_S = 2GM_S R/d_S^3 = \qty{5.06e-7}{m/s^2}. $$
 Tỉ số là $a_M/a_S = 2{,}18$. Với $g = \const{g}$, thủy triều của Mặt Trăng bằng $a_M/g = \qty{1.12e-7}{}$ trọng lực của Trái Đất.
 
-*Kiểm tra.* Mặt Trăng thắng trong thủy triều dù Mặt Trời hút Trái Đất mạnh hơn 180 lần. Một chênh lệch một phần $10^7$ trong trọng lượng của một vật nằm dưới mức mà một cân nhà bếp có thể thấy. Biển cảm nhận thủy triều vì thành phần nằm ngang của lực thủy triều đẩy lên cả một đại dương, trên hàng nghìn kilômét.
+*Kiểm tra.* Mặt Trăng thắng trong thủy triều dù Mặt Trời hút Trái Đất mạnh hơn 180 lần. Một chênh lệch một phần $10^7$ trong trọng lượng của một vật nằm dưới mức mà một cân nhà bếp có thể thấy. Biển cảm nhận thủy triều vì thành phần nằm ngang của lực thủy triều tác dụng lên cả một đại dương, trên hàng nghìn kilômét.
 :::
 
 ## Hai chỗ phồng {#sec:two-bulges}

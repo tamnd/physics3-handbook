@@ -88,7 +88,7 @@ Góc tốt nhất chỉ tiết kiệm được 0,5 phần trăm. Dây chếch 30
 
 ## Ô tô đỗ trên dốc
 
-Một ô tô đỗ trên con dốc nghiêng 12°. Phanh khóa các bánh xe, nên lốp không quay. Cái gì giữ chiếc xe lại? @fig:car-on-hill vẽ các lực. Mặt đường đẩy lên lốp bằng một phản lực pháp tuyến vuông góc với mặt đường và một lực ma sát nghỉ dọc theo mặt đường. Lực ma sát nghỉ hướng lên dốc, ngược chiều với sự trượt sẽ xảy ra nếu không có nó, và có độ lớn $mg\sin 12° = 0{,}21\,mg$. Xe đứng yên chừng nào $\tan\theta \le \mu_s$, nên giữa lốp và mặt đường cần có $\mu_s \ge 0{,}21$.
+Một ô tô đỗ trên con dốc nghiêng 12°. Phanh khóa các bánh xe, nên lốp không quay. Cái gì giữ chiếc xe lại? @fig:car-on-hill vẽ các lực. Mặt đường tác dụng lên lốp bằng một phản lực pháp tuyến vuông góc với mặt đường và một lực ma sát nghỉ dọc theo mặt đường. Lực ma sát nghỉ hướng lên dốc, ngược chiều với sự trượt sẽ xảy ra nếu không có nó, và có độ lớn $mg\sin 12° = 0{,}21\,mg$. Xe đứng yên chừng nào $\tan\theta \le \mu_s$, nên giữa lốp và mặt đường cần có $\mu_s \ge 0{,}21$.
 
 ::: figure fig:car-on-hill {fig=m1-04-car-on-hill width=0.8}
 (a) Ô tô đỗ trên dốc nghiêng $\theta = 12°$, với trọng lượng $\mathbf{F}_g$ đặt ở khối tâm và phản lực pháp tuyến $\mathbf{F}_N$ của mặt đường. (b) Giản đồ lực bổ sung lực ma sát nghỉ $\mathbf{F}_{f,s}$ của mặt đường lên lốp, hướng lên dốc. Mỗi lực của mặt đường được vẽ gộp thành một lực, và các mũi tên vẽ theo tỉ lệ.
