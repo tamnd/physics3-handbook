@@ -1,7 +1,7 @@
 ---
 title: Điện trường của một điện tích
 source: content/E1-electricity-and-magnetism/02-electric-field/01-efl-field.md
-source_hash: "2b59d069"
+source_hash: "1fd5b20d"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ $$ \mathbf{E} = \frac{k q}{r^2}\,\hat{\mathbf{r}} = \frac{1}{4\pi\varepsilon_0}\
 Trong nguyên tử hiđrô, electron cách prôtôn khoảng $a_0 = \const[3]{a_0}$. Prôtôn tạo ra điện trường bao nhiêu ở khoảng cách đó, và tác dụng lực bao nhiêu lên electron?
 
 Prôtôn có điện tích $e = \const[4]{e}$. Theo @eq:efl-point,
-$$ E = \frac{k e}{a_0^2} = \frac{8.99 \times 10^9 \times 1.602 \times 10^{-19}}{(5.29 \times 10^{-11})^2}\ \mathrm{N/C} = \qty{5.14e11}{N/C} . $$
+$$ E = \frac{k e}{a_0^2} = \frac{8.988 \times 10^9 \times 1.602 \times 10^{-19}}{(5.292 \times 10^{-11})^2}\ \mathrm{N/C} = \qty{5.14e11}{N/C} . $$
 Điện trường hướng ra xa prôtôn. Electron có điện tích $-e$, nên theo @eq:efl-force lực tác dụng lên nó hướng về phía prôtôn, với độ lớn $eE = \qty{8.24e-8}{N}$. Đây chính là lực của định luật Coulomb giữa hai hạt: điện trường cho cùng một câu trả lời qua hai bước.
 :::
 

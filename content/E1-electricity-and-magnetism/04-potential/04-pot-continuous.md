@@ -26,7 +26,7 @@ Take the ring of @ex:efl-ring: $R = \qty{5.0}{cm}$ and $Q = \qty{10}{nC}$. Find 
 
 At the centre, by @eq:pot-ring with $z = 0$,
 $$ V = \frac{kQ}{R} = \frac{\qty{8.99e9}{N m^2/C^2} \times \qty{1.0e-8}{C}}{\qty{0.050}{m}} = \qty{1.80e3}{V} . $$
-At $z = \qty{0.10}{m}$ the distance to each piece is $\sqrt{0.10^2 + 0.050^2}\ \mathrm{m} = \qty{0.112}{m}$, and $V = \qty{804}{V}$. A point charge of $\qty{10}{nC}$ would give $\qty{899}{V}$ there. The slope of $V$ at this point gives $E_z = \qty{6.4e3}{V/m}$, as in @ex:efl-ring.
+At $z = \qty{0.10}{m}$ the distance to each piece is $\sqrt{0.10^2 + 0.050^2}\ \mathrm{m} = \qty{0.112}{m}$, and the potential on the axis is $V_z = \qty{804}{V}$. A point charge of $\qty{10}{nC}$ would give $\qty{899}{V}$ there. The slope of $V$ at this point gives $E_z = \qty{6.4e3}{V/m}$, as in @ex:efl-ring.
 
 The proton falls from $\qty{1.80}{kV}$ to $V = 0$. By @eq:pot-energy-conservation it gains $\qty{1.80}{keV}$, or $\qty{2.88e-16}{J}$, so
 $$ v = \sqrt{\frac{2K}{m_\mathrm{p}}} = \sqrt{\frac{2 \times \qty{2.88e-16}{J}}{\const[4]{m_p}}} = \qty{5.9e5}{m/s} . $$
@@ -59,7 +59,7 @@ Take the disc of @ex:efl-disc: $R = \qty{10}{cm}$ and $Q = \qty{10}{nC}$, so $\s
 
 By @eq:pot-disc, at the centre
 $$ V = \frac{\sigma R}{2\varepsilon_0} = \qty{1.80e4}{V/m} \times \qty{0.10}{m} = \qty{1.80e3}{V} . $$
-At $z = \qty{0.10}{m}$ the bracket is $(\sqrt{0.020} - 0.10)\ \mathrm{m} = \qty{0.0414}{m}$, and $V = \qty{745}{V}$. A point charge would give $\qty{899}{V}$. At $z = \qty{1.0}{m}$ the bracket is $\qty{0.00499}{m}$, and $V = \qty{89.7}{V}$, within 0.3 % of the point charge, $\qty{89.9}{V}$.
+At $z = \qty{0.10}{m}$ the bracket is $(\sqrt{0.020} - 0.10)\ \mathrm{m} = \qty{0.0414}{m}$, and $V_z = \qty{745}{V}$. A point charge would give $\qty{899}{V}$. At $z = \qty{1.0}{m}$ the bracket is $\qty{0.00499}{m}$, and $V_z = \qty{89.7}{V}$, within 0.3 % of the point charge, $\qty{89.9}{V}$.
 
 The disc has twice the radius of the ring of @ex:pot-ring and the same charge, yet the two centres have the same potential, $\qty{1.80}{kV}$. On the disc the average of $1/s$ over the charge is $2/R$, so its centre has $V = 2kQ/R$.
 :::
