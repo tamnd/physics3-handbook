@@ -240,13 +240,13 @@ The angle in a half circle is a right angle (Thales). With $u = \sec\theta/(2R)$
 :::
 
 ::: answer exr:pendulum-lab-areas
-(a) The rate is $\tfrac12(x\dot y - y\dot x) = \tfrac12 AB\omega$, and a tenth of the period $2\pi/\omega$ sweeps $\pi AB/10$. (b) With the fitted sizes the model gives $12.41$, $24.84$, $13.84$ and $46.06\ \mathrm{cm^2}$. All four measured areas agree within one standard deviation and within 1.1 percent. (c) $9.1$, $6.1$, $14.5$ and $11.3\ \mathrm{cm}$.
+(a) The rate is $\tfrac12(x\dot y - y\dot x) = \tfrac12 AB\omega$, and a tenth of the period $2\pi/\omega$ sweeps $\pi AB/10$. (b) With the fitted sizes the model gives $12.42$, $24.83$, $13.86$ and $46.04\ \mathrm{cm^2}$. All four measured areas agree within one standard deviation and within 1 percent. (c) $9.1$, $6.1$, $14.5$ and $11.3\ \mathrm{cm}$.
 :::
 
 ::: solution exr:pendulum-lab-areas
 (a) The area swept about $O$ in a short time $\mathrm{d}t$ is half the cross product of $\mathbf{r}$ and $\mathrm{d}\mathbf{r}$, so the rate is $\tfrac12(x\dot y - y\dot x)$. With $\dot x = -A\omega\sin\omega t$ and $\dot y = B\omega\cos\omega t$ this is $\tfrac12 AB\omega(\cos^2\omega t + \sin^2\omega t) = \tfrac12 AB\omega$, a constant. A tenth of the period, $2\pi/(10\omega)$, sweeps $\tfrac12 AB\omega \times 2\pi/(10\omega) = \pi AB/10$.
 
-(b) With the fitted sizes of the table, the predicted areas are $12.41$, $24.84$, $13.84$ and $46.06\ \mathrm{cm^2}$. The record gives $12.38 \pm 0.57$, $24.81 \pm 0.47$, $13.99 \pm 0.57$ and $46.24 \pm 1.09\ \mathrm{cm^2}$. Each differs from its prediction by less than one standard deviation and by at most 1.1 percent. The planned sizes give $12.57$, $25.13$, $14.14$ and $47.12\ \mathrm{cm^2}$, 1 to 2 percent too much. A launch by hand does not give the planned loop exactly. So always use the $A$ and $B$ of the fit in step 2.
+(b) With the fitted sizes of the table, the predicted areas are $12.42$, $24.83$, $13.86$ and $46.04\ \mathrm{cm^2}$. The record gives $12.38 \pm 0.57$, $24.81 \pm 0.47$, $13.99 \pm 0.57$ and $46.24 \pm 1.09\ \mathrm{cm^2}$. Each differs from its prediction by less than one standard deviation and by less than 1 percent. The planned sizes give $12.57$, $25.13$, $14.14$ and $47.12\ \mathrm{cm^2}$, 1.2 to 2.3 percent too much. A launch by hand does not give the planned loop exactly. So always use the $A$ and $B$ of the fit in step 2.
 
 (c) A focus is at the distance $\sqrt{A^2 - B^2}$ from the centre: $\sqrt{9.96^2 - 3.97^2}\ \mathrm{cm} = 9.1\ \mathrm{cm}$, then $6.1\ \mathrm{cm}$, $14.5\ \mathrm{cm}$ and $11.3\ \mathrm{cm}$. The record has the centre within 2 mm of the rest point, so the data rule out a focus by a factor of 30 or more.
 :::

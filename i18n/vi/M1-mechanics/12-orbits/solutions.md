@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/M1-mechanics/12-orbits/solutions.md
-source_hash: "bf06b9d6"
+source_hash: "1b37437e"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -244,13 +244,13 @@ Góc nội tiếp chắn nửa đường tròn là góc vuông (Thales). Với $
 :::
 
 ::: answer exr:pendulum-lab-areas
-(a) Tốc độ quét là $\tfrac12(x\dot y - y\dot x) = \tfrac12 AB\omega$, và một phần mười chu kì $2\pi/\omega$ quét được $\pi AB/10$. (b) Với các kích thước đã khớp, mô hình cho $12{,}41$, $24{,}84$, $13{,}84$ và $46{,}06\ \mathrm{cm^2}$. Cả bốn diện tích đo được đều khớp trong phạm vi một độ lệch chuẩn và trong phạm vi 1,1 phần trăm. (c) $9{,}1$, $6{,}1$, $14{,}5$ và $11{,}3\ \mathrm{cm}$.
+(a) Tốc độ quét là $\tfrac12(x\dot y - y\dot x) = \tfrac12 AB\omega$, và một phần mười chu kì $2\pi/\omega$ quét được $\pi AB/10$. (b) Với các kích thước đã khớp, mô hình cho $12{,}42$, $24{,}83$, $13{,}86$ và $46{,}04\ \mathrm{cm^2}$. Cả bốn diện tích đo được đều khớp trong phạm vi một độ lệch chuẩn và trong phạm vi 1 phần trăm. (c) $9{,}1$, $6{,}1$, $14{,}5$ và $11{,}3\ \mathrm{cm}$.
 :::
 
 ::: solution exr:pendulum-lab-areas
 (a) Diện tích quét quanh $O$ trong một thời gian ngắn $\mathrm{d}t$ bằng một nửa tích có hướng của $\mathbf{r}$ và $\mathrm{d}\mathbf{r}$, nên tốc độ quét là $\tfrac12(x\dot y - y\dot x)$. Với $\dot x = -A\omega\sin\omega t$ và $\dot y = B\omega\cos\omega t$, đại lượng này bằng $\tfrac12 AB\omega(\cos^2\omega t + \sin^2\omega t) = \tfrac12 AB\omega$, một hằng số. Một phần mười chu kì, $2\pi/(10\omega)$, quét được $\tfrac12 AB\omega \times 2\pi/(10\omega) = \pi AB/10$.
 
-(b) Với các kích thước đã khớp trong bảng, các diện tích dự đoán là $12{,}41$, $24{,}84$, $13{,}84$ và $46{,}06\ \mathrm{cm^2}$. Bản ghi cho $12{,}38 \pm 0{,}57$, $24{,}81 \pm 0{,}47$, $13{,}99 \pm 0{,}57$ và $46{,}24 \pm 1{,}09\ \mathrm{cm^2}$. Mỗi giá trị khác dự đoán của nó ít hơn một độ lệch chuẩn và nhiều nhất 1,1 phần trăm. Các kích thước dự định cho $12{,}57$, $25{,}13$, $14{,}14$ và $47{,}12\ \mathrm{cm^2}$, nhiều quá 1 đến 2 phần trăm. Thả bằng tay không cho đúng vòng dự định. Vậy hãy luôn dùng $A$ và $B$ của phép khớp ở bước 2.
+(b) Với các kích thước đã khớp trong bảng, các diện tích dự đoán là $12{,}42$, $24{,}83$, $13{,}86$ và $46{,}04\ \mathrm{cm^2}$. Bản ghi cho $12{,}38 \pm 0{,}57$, $24{,}81 \pm 0{,}47$, $13{,}99 \pm 0{,}57$ và $46{,}24 \pm 1{,}09\ \mathrm{cm^2}$. Mỗi giá trị khác dự đoán của nó ít hơn một độ lệch chuẩn và ít hơn 1 phần trăm. Các kích thước dự định cho $12{,}57$, $25{,}13$, $14{,}14$ và $47{,}12\ \mathrm{cm^2}$, nhiều quá 1,2 đến 2,3 phần trăm. Thả bằng tay không cho đúng vòng dự định. Vậy hãy luôn dùng $A$ và $B$ của phép khớp ở bước 2.
 
 (c) Một tiêu điểm cách tâm một khoảng $\sqrt{A^2 - B^2}$: $\sqrt{9{,}96^2 - 3{,}97^2}\ \mathrm{cm} = 9{,}1\ \mathrm{cm}$, rồi $6{,}1\ \mathrm{cm}$, $14{,}5\ \mathrm{cm}$ và $11{,}3\ \mathrm{cm}$. Bản ghi cho tâm cách điểm nghỉ không quá 2 mm, nên dữ liệu loại trừ một tiêu điểm với hệ số 30 hoặc hơn.
 :::
