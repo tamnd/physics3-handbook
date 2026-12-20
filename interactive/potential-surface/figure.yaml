@@ -1,0 +1,43 @@
+# E1, chapter 4, fig:pot-point-surface. The reader picks a level of the potential V = kq/r of a positive point charge.
+# The figure draws its ring on the surface and its contour line on the floor, and gives the radius and the field
+# there. The other rings of the still picture stay grey. At the start value, V = 1, it is the still picture,
+# figs/E1/e1-04-point-surface.py, with units in which kq = 1.
+inputs:
+  - key: V
+    label:
+      en: "Potential of the ring, <var>V</var>, in units of <var>kq</var> per unit length"
+      vi: "Điện thế của vòng, <var>V</var>, theo đơn vị <var>kq</var> trên một đơn vị độ dài"
+    min: 0.6
+    max: 2.4
+    step: 0.05
+    start: 1
+readout:
+  - key: V
+    label: "<var>V</var>"
+    unit: ""
+    digits: 2
+  - key: r
+    label:
+      en: "radius <var>r</var> = <var>kq</var>/<var>V</var>"
+      vi: "bán kính <var>r</var> = <var>kq</var>/<var>V</var>"
+    unit: ""
+    digits: 3
+  - key: E
+    label:
+      en: "field <var>E</var> = <var>kq</var>/<var>r</var><sup>2</sup>"
+      vi: "điện trường <var>E</var> = <var>kq</var>/<var>r</var><sup>2</sup>"
+    unit: ""
+    digits: 3
+say:
+  ring:
+    en: "The contour line of potential {V} is a circle of radius {r}. There the field is {E}. The higher the ring, the steeper the surface and the stronger the field."
+    vi: "Đường đồng mức có điện thế {V} là một đường tròn bán kính {r}. Tại đó điện trường bằng {E}. Vòng càng cao thì mặt càng dốc và điện trường càng mạnh."
+# The levels of the still picture are V = 0.75, 1, ..., 2.25, with kq = 1. The ring of V lies at r = 1/V, and the
+# field there is 1/r^2 = V^2: 1 at V = 1, 4 at V = 2.
+checks:
+  - in: {V: 1}
+    out: {V: 1, r: 1, E: 1, say: ring}
+  - in: {V: 2}
+    out: {r: 0.5, E: 4}
+  - in: {V: 1.25}
+    out: {r: 0.8, E: 1.5625}

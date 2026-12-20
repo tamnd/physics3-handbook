@@ -1,0 +1,63 @@
+# E1, chapter 4, fig:pot-sphere-potential. The reader moves a point r out from the centre of a charged shell and of a
+# uniform ball of ex:pot-ball, both with Q = 20 nC and R = 5.0 cm. The figure marks the potential and the field of
+# each at r, with a line of slope -E on the potential of the ball. At the start value, r = R, it is the still
+# picture, figs/E1/e1-04-sphere-potential.py.
+inputs:
+  - key: r
+    label:
+      en: "Distance from the centre, <var>r</var>, in cm"
+      vi: "Khoảng cách đến tâm, <var>r</var>, tính bằng cm"
+    min: 0
+    max: 20
+    step: 0.25
+    start: 5
+readout:
+  - key: r
+    label: "<var>r</var>"
+    unit: "cm"
+    digits: 2
+  - key: Vb
+    label:
+      en: "<var>V</var> of the ball"
+      vi: "<var>V</var> của quả cầu đặc"
+    unit: "kV"
+    digits: 2
+  - key: Vs
+    label:
+      en: "<var>V</var> of the shell"
+      vi: "<var>V</var> của vỏ cầu"
+    unit: "kV"
+    digits: 2
+  - key: Eb
+    label:
+      en: "<var>E</var> of the ball"
+      vi: "<var>E</var> của quả cầu đặc"
+    unit: "kV/m"
+    digits: 1
+  - key: Es
+    label:
+      en: "<var>E</var> of the shell"
+      vi: "<var>E</var> của vỏ cầu"
+    unit: "kV/m"
+    digits: 1
+say:
+  inside:
+    en: "Inside, the shell has a flat potential of {Vs} kilovolts and no field. The ball has {Vb} kilovolts and a field of {Eb} kilovolts per metre."
+    vi: "Bên trong, vỏ cầu có điện thế không đổi {Vs} kilôvôn và không có điện trường. Quả cầu đặc có {Vb} kilôvôn và điện trường {Eb} kilôvôn trên mét."
+  surface:
+    en: "At the surface both have {Vb} kilovolts. The field of the ball is {Eb} kilovolts per metre, and the field of the shell jumps there from zero to the same value."
+    vi: "Tại bề mặt, cả hai đều có {Vb} kilôvôn. Điện trường của quả cầu đặc là {Eb} kilôvôn trên mét, còn điện trường của vỏ cầu nhảy từ không lên cùng giá trị đó."
+  outside:
+    en: "Outside, both are the same as a point charge: {Vb} kilovolts and {Eb} kilovolts per metre."
+    vi: "Bên ngoài, cả hai giống như một điện tích điểm: {Vb} kilôvôn và {Eb} kilôvôn trên mét."
+# The numbers of ex:pot-ball and the caption: kQ/R = 3.60 kV at the surface and inside the shell, 5.39 kV at the
+# centre of the ball, 71.9 kV/m at its surface, 28.8 kV/m at 2 cm (ex:gau-ball) and 1.80 kV at 10 cm.
+checks:
+  - in: {r: 5}
+    out: {r: 5, Vb: 3.595020714468319, Vs: 3.595020714468319, Eb: 71.90041428936638, Es: 71.90041428936638, say: surface}
+  - in: {r: 0}
+    out: {Vb: 5.392531071702479, Vs: 3.595020714468319, Es: 0, Eb: 0, say: inside}
+  - in: {r: 2}
+    out: {Vb: 5.104929414545013, Eb: 28.760165715746556, say: inside}
+  - in: {r: 10}
+    out: {Vb: 1.7975103572341595, Vs: 1.7975103572341595, Eb: 17.975103572341595, say: outside}

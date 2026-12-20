@@ -1,0 +1,74 @@
+# E1, chapter 3, fig:gau-lines-count. The reader moves and sizes a closed curve, a circle, among the computed field
+# lines of +2q and -q, and reads the lines that cross it outward and inward. At the start values, the centre (-1, 0)
+# and the radius 0.5, the circle is S1 of the still picture, figs/E1/e1-03-lines-count.py.
+inputs:
+  - key: cx
+    label:
+      en: "Centre of the circle, <var>x</var>"
+      vi: "Tâm của đường tròn, <var>x</var>"
+    min: -4
+    max: 4
+    step: 0.05
+    start: -1
+  - key: cy
+    label:
+      en: "Centre of the circle, <var>y</var>"
+      vi: "Tâm của đường tròn, <var>y</var>"
+    min: -2
+    max: 2
+    step: 0.05
+    start: 0
+  - key: r
+    label:
+      en: "Radius of the circle"
+      vi: "Bán kính của đường tròn"
+    min: 0.2
+    max: 2.4
+    step: 0.05
+    start: 0.5
+readout:
+  - key: nout
+    label:
+      en: "lines out"
+      vi: "số đường ra"
+    unit: ""
+    digits: 0
+  - key: nin
+    label:
+      en: "lines in"
+      vi: "số đường vào"
+    unit: ""
+    digits: 0
+  - key: net
+    label:
+      en: "net count"
+      vi: "số đếm tổng"
+    unit: ""
+    digits: 0
+  - key: qenc
+    label: "<var>q</var><sub>enc</sub>"
+    unit: "<var>q</var>"
+    digits: 0
+say:
+  count:
+    en: "{nout} lines cross the curve outward and {nin} inward. The net count is {net}, 8 lines for each unit of the enclosed charge."
+    vi: "{nout} đường sức đi qua đường cong ra ngoài và {nin} đường đi vào trong. Số đếm tổng là {net}, 8 đường cho mỗi đơn vị điện tích bên trong."
+  none:
+    en: "{nout} lines cross the curve outward and {nin} inward. The curve encloses no charge, so the net count is zero."
+    vi: "{nout} đường sức đi qua đường cong ra ngoài và {nin} đường đi vào trong. Đường cong không bao điện tích nào, nên số đếm tổng bằng không."
+  edge:
+    en: "A charge lies on the curve. As the curve moves across it, the net count changes by 8 lines for each unit of charge."
+    vi: "Một điện tích nằm trên đường cong. Khi đường cong đi qua nó, số đếm tổng thay đổi 8 đường cho mỗi đơn vị điện tích."
+# The caption and the asserts of the still program: 16 lines leave +2q; S1 round +2q counts 16 - 0 = 16, S2 round
+# -q counts 0 - 8 = -8, a curve round both counts 8 more out than in, and a curve round no charge as many in as out.
+checks:
+  - in: {cx: -1, cy: 0, r: 0.5}
+    out: {nout: 16, nin: 0, net: 16, qenc: 2, say: count}
+  - in: {cx: 1, cy: 0, r: 0.4}
+    out: {nout: 0, nin: 8, net: -8, qenc: -1, say: count}
+  - in: {cx: 0, cy: 0, r: 2.25}
+    out: {net: 8, qenc: 1, say: count}
+  - in: {cx: -3.65, cy: 0, r: 0.6}
+    out: {net: 0, qenc: 0, say: none}
+  - in: {cx: -0.5, cy: 0, r: 0.5}
+    out: {say: edge}

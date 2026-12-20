@@ -1,0 +1,43 @@
+# E1, chapter 3, fig:gau-ball-enclosed. The reader moves a Gaussian sphere of radius r through a uniform ball of
+# radius R and reads the enclosed charge, the area of the sphere and the field, as fractions of their values at the
+# surface. At the start value, r/R = 0.62, it is the still picture, figs/E1/e1-03-ball-enclosed.py.
+inputs:
+  - key: x
+    label:
+      en: "Radius of the Gaussian sphere, <var>r</var>/<var>R</var>"
+      vi: "Bán kính mặt cầu Gauss, <var>r</var>/<var>R</var>"
+    min: 0.05
+    max: 1
+    step: 0.01
+    start: 0.62
+readout:
+  - key: q
+    label: "<var>q</var><sub>enc</sub>/<var>Q</var>"
+    unit: ""
+    digits: 3
+  - key: A
+    label: "<var>A</var>/(4π<var>R</var><sup>2</sup>)"
+    unit: ""
+    digits: 3
+  - key: E
+    label: "<var>E</var>/(<var>kQ</var>/<var>R</var><sup>2</sup>)"
+    unit: ""
+    digits: 3
+say:
+  inside:
+    en: "The Gaussian sphere encloses {q} of the charge of the ball. Its area is {A} of the area of the ball. The field on it is their ratio, {E} of the field at the surface."
+    vi: "Mặt cầu Gauss bao {q} điện tích của quả cầu. Diện tích của nó bằng {A} diện tích mặt quả cầu. Điện trường trên nó là tỉ số của hai số này, bằng {E} điện trường tại mặt quả cầu."
+  surface:
+    en: "The Gaussian sphere is the surface of the ball. It encloses all the charge, and the field on it is kQ/R²."
+    vi: "Mặt cầu Gauss là mặt của quả cầu. Nó bao toàn bộ điện tích, và điện trường trên nó bằng kQ/R²."
+# The caption: the enclosed charge grows as (r/R)^3, the area as (r/R)^2 and the field as r/R. ex:gau-ball: at two
+# fifths of the radius the field is 2/5 of the surface value, 0.4 x 71900 = 28760 N/C.
+checks:
+  - in: {x: 0.62}
+    out: {x: 0.62, q: 0.238328, A: 0.3844, E: 0.62, say: inside}
+  - in: {x: 0.4}
+    out: {q: 0.064, A: 0.16, E: 0.4, say: inside}
+  - in: {x: 0.5}
+    out: {q: 0.125, A: 0.25, E: 0.5, say: inside}
+  - in: {x: 1}
+    out: {q: 1, A: 1, E: 1, say: surface}
