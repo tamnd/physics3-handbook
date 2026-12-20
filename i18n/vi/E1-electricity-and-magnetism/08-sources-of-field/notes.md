@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/E1-electricity-and-magnetism/08-sources-of-field/notes.md
-source_hash: "2d16189a"
+source_hash: "68aa77fc"
 translator: agent:e1ch08
 reviewed_by: ""
 ---
@@ -21,6 +21,14 @@ Chương 9 cho thấy một nam châm là một tập hợp các vòng dòng đi
 Cân cuộn dây của @sec:bsv-coil-lab cần lực giữa hai đường tròn bán kính $R$ trên một trục, cách nhau một khoảng $d$, mỗi đường tròn mang dòng điện $I$. Định luật Biot-Savart cho lực này dưới dạng đóng với các tích phân elliptic đầy đủ $K$ và $E$ của tham số $m = 4R^2/(4R^2 + d^2)$:
 $$ F = \frac{\mu_0 I^2 d \sqrt{m}}{4R}\left[\frac{2 - m}{1 - m}\,E(m) - 2K(m)\right] . $$
 Khi $d$ nhỏ so với $R$, lực tiến đến $\mu_0 I^2 R/d$, là lực giữa hai dây thẳng dài $2\pi R$. Khi $d$ lớn, lực tiến đến $3\pi\mu_0 I^2 R^4/(2d^4)$, là lực giữa hai lưỡng cực. Tỉ số của $F$ và $\mu_0 I^2 R/d$ là hệ số $\eta$ của @eq:bsv-lab-balance. Với $R = \qty{4.5}{cm}$, nó bằng 0,999 tại $d = \qty{1}{mm}$, 0,949 tại \qty{10}{mm}, 0,904 tại \qty{15}{mm} và 0,851 tại \qty{20}{mm}. Hai cuộn dây $N$ vòng nằm trong các dải mỏng cho lực lớn gấp $N^2$ lần.
+
+## Từ trường tính bằng tích phân số
+
+Chương trình `sims/E1/biot-savart` cắt mỗi dây thành những đoạn thẳng ngắn và cộng từ trường của các đoạn theo định luật Biot-Savart, tại một điểm bất kỳ trên trục hoặc ngoài trục. Các giá trị cho vòng dây, ống dây và cặp Helmholtz trong chương này khớp với chương trình. Trên trục của một vòng dây bán kính \qty{10}{cm} mang \qty{1}{A}, tổng cho \qty{6.283}{\mu T} tại tâm và khớp với @eq:bsv-loop-axis đến 1 phần $10^{13}$. Ngoài trục, tổng khớp với dạng đóng theo $K$ và $E$. Một ống dây bán kính \qty{2}{cm}, dài \qty{20}{cm}, có 200 vòng và mang \qty{1}{A} có $\mu_0 n I = \qty{1.257}{mT}$. Tổng cho \qty{1.232}{mT} tại tâm, nhỏ hơn 2 phần trăm, và \qty{0.625}{mT} tại mỗi đầu, gần một nửa của $\mu_0 n I$. Trên trục, từ trường sai khác không quá 1 phần trăm so với giá trị tại tâm trong khoảng \qty{3.8}{cm} về mỗi phía của tâm, so với \qty{10}{cm} từ tâm đến mỗi đầu.
+
+Với một cặp Helmholtz bán kính $R$, độ lớn của từ trường sai khác không quá 1 phần trăm so với $B_0$ đến $0{,}314R$ dọc theo trục, và đến $0{,}378R$ tính từ trục trong mặt phẳng giữa. Chuỗi $1 - \tfrac{144}{125}z^4/R^4$ cho $0{,}305R$ trên trục. Với 0,1 phần trăm, hai khoảng cách này là $0{,}173R$ và $0{,}217R$.
+
+Khoảng cách $d = R$ làm cho từ trường phẳng nhất tại tâm, nhưng không cho vùng dài nhất trong 1 phần trăm. Khi hai cuộn dây xa nhau hơn, từ trường có một chỗ trũng nông tại tâm và một đỉnh thấp ở mỗi bên. Tại $d = 1{,}116R$ các đỉnh cao hơn giá trị tại tâm 1 phần trăm, và từ trường sai khác không quá 1 phần trăm so với $B_0$ đến khoảng $0{,}50R$ trên trục, xa gấp 1,6 lần so với tại $d = R$. Với 0,1 phần trăm, khoảng cách tốt nhất là $d = 1{,}036R$, với khoảng cách $0{,}272R$. Vậy khoảng cách của một cặp cuộn dây phụ thuộc vào dung sai mà thí nghiệm cần.
 
 ## Các sách khác
 

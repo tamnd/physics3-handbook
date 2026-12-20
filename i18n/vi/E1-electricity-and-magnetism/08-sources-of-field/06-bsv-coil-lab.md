@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: từ trường của một cuộn dây và $\\mu_0$"
 source: content/E1-electricity-and-magnetism/08-sources-of-field/06-bsv-coil-lab.md
-source_hash: "be6529fd"
+source_hash: "e102bf8e"
 translator: agent:e1ch08
 reviewed_by: ""
 ---
@@ -50,7 +50,7 @@ Một lần chạy mô phỏng của bài thực hành, không phải một phé
 
 Hệ số góc có sai số chuẩn 0,5 phần trăm. Hai sai số khác lớn hơn. Bán kính $R$ được biết đến khoảng \qty{0.5}{mm}, vì các vòng dây nằm trong một dải chứ không nằm trên một đường tròn: đó là 1,1 phần trăm. Đồng hồ vạn năng đọc dòng điện đến khoảng 1 phần trăm. Ba sai số này cộng theo bình phương thành 1,6 phần trăm, nên lần chạy mô phỏng cho $\mu_0 = (1{,}25 \pm 0{,}02) \times 10^{-6}$ T m/A. Giá trị của CODATA 2022 là $1{,}25663706127 \times 10^{-6}$ T m/A, nằm trong khoảng này.
 
-Những chỗ mà các số đọc phân tán nhiều nhất cho bạn biết sai số nào quan trọng. Gần $z = R$ từ trường giảm nhanh nhất, khoảng \qty{9}{\mu T} cho mỗi milimét, nên một sai số \qty{1}{mm} ở vị trí của cảm biến gây ra một sai số lớn ở đó và một sai số nhỏ ở tâm và ở xa. Nếu các điểm của bạn phân tán nhiều nhất gần $z = R$, thì vị trí của dấu là vấn đề. Nếu mọi điểm của bạn nằm cao hơn hoặc thấp hơn đường cong vài phần trăm, hãy xem lại $R$ và $I$.
+Những chỗ mà các số đọc phân tán nhiều nhất cho bạn biết sai số nào quan trọng. Gần $z = R/2$ từ trường giảm nhanh nhất, khoảng \qty{8}{\mu T} cho mỗi milimét, nên một sai số \qty{1}{mm} ở vị trí của cảm biến gây ra một sai số lớn ở đó và một sai số nhỏ ở tâm và ở xa. Nếu các điểm của bạn phân tán nhiều nhất gần $z = R/2$, thì vị trí của dấu là vấn đề. Nếu mọi điểm của bạn nằm cao hơn hoặc thấp hơn đường cong vài phần trăm, hãy xem lại $R$ và $I$.
 
 Với bước 7 không bắt buộc, vẽ $B$ theo $1/r$. Theo @eq:bsv-wire các điểm nằm trên một đường thẳng đi qua gốc tọa độ với hệ số góc $\mu_0 I/(2\pi)$. Với \qty{0.6}{A}, từ trường là \qty{6}{\mu T} tại \qty{2}{cm}, khoảng một phần mười từ trường của Trái Đất, nên ở đây việc đảo chiều dòng điện trong bước 5 càng cần thiết hơn.
 

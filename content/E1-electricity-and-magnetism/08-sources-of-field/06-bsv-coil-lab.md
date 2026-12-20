@@ -46,7 +46,7 @@ A simulated run of the lab, not a measurement. (a) The field on the axis of the 
 
 The slope has a standard error of 0.5 percent. Two other errors are larger. The radius $R$ is known to about \qty{0.5}{mm}, because the turns lie in a band and not on one circle: that is 1.1 percent. The multimeter reads the current to about 1 percent. These three add in squares to 1.6 percent, so the simulated run gives $\mu_0 = (1.25 \pm 0.02) \times 10^{-6}$ T m/A. The value of CODATA 2022 is $1.25663706127 \times 10^{-6}$ T m/A, inside this range.
 
-The places where the readings scatter most tell you which error matters. Near $z = R$ the field falls fastest, by about \qty{9}{\mu T} for each millimetre, so an error of \qty{1}{mm} in the position of the sensor gives a large error there and a small one at the centre and far away. If your points scatter most near $z = R$, the position of the mark is the problem. If all your points lie a few percent above or below the curve, look at $R$ and $I$.
+The places where the readings scatter most tell you which error matters. Near $z = R/2$ the field falls fastest, by about \qty{8}{\mu T} for each millimetre, so an error of \qty{1}{mm} in the position of the sensor gives a large error there and a small one at the centre and far away. If your points scatter most near $z = R/2$, the position of the mark is the problem. If all your points lie a few percent above or below the curve, look at $R$ and $I$.
 
 For the optional step 7, plot $B$ against $1/r$. By @eq:bsv-wire the points lie on a line through the origin with the slope $\mu_0 I/(2\pi)$. With \qty{0.6}{A}, the field is \qty{6}{\mu T} at \qty{2}{cm}, about a tenth of the field of the Earth, so the reversal of the current in step 5 is needed here even more.
 

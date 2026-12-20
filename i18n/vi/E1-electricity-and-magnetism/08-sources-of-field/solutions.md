@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E1-electricity-and-magnetism/08-sources-of-field/solutions.md
-source_hash: "29b6e8eb"
+source_hash: "df62d0f3"
 translator: agent:e1ch08
 reviewed_by: ""
 ---
@@ -154,5 +154,5 @@ Hai dây ở cách điểm đó $r - d/2$ và $r + d/2$, với các dòng điệ
 :::
 
 ::: hint exr:bsv-loop-axis-max
-(a) Với $u = z/R$, $B_z \propto (1 + u^2)^{-3/2}$. Lấy đạo hàm hai lần và cho đạo hàm cấp hai bằng không: bạn được $1 - 4u^2 = 0$. (b) Gần trung điểm, từ trường của mỗi vòng ở gần điểm có đạo hàm cấp hai bằng không của nó, và các đạo hàm cấp một của hai vòng triệt tiêu nhau do đối xứng. Vậy các đạo hàm cấp một, cấp hai và cấp ba của tổng bằng không tại trung điểm. (c) Số hạng bậc $z^4$ là $-\frac{144}{125}(z/R)^4$ lần giá trị tại trung điểm. Cho nó bằng $0{,}01$: $z \approx 0{,}31R$.
+(a) Với $u = z/R$, $B_z \propto (1 + u^2)^{-3/2}$. Lấy đạo hàm hai lần và cho đạo hàm cấp hai bằng không: bạn được $1 - 4u^2 = 0$. (b) Gần trung điểm, từ trường của mỗi vòng ở gần điểm có đạo hàm cấp hai bằng không của nó, và các đạo hàm cấp một của hai vòng triệt tiêu nhau do đối xứng. Vậy các đạo hàm cấp một, cấp hai và cấp ba của tổng bằng không tại trung điểm. (c) Số hạng bậc $z^4$ là $-\frac{144}{125}(z/R)^4$ lần giá trị tại trung điểm. Cho nó bằng $0{,}01$: $z \approx 0{,}305R$. Từ trường chính xác sai khác không quá một phần trăm đến $0{,}314R$ (@fig:bsv-helmholtz-spacing).
 :::

@@ -150,5 +150,5 @@ The two wires are at $r - d/2$ and $r + d/2$ from the point, with opposite curre
 :::
 
 ::: hint exr:bsv-loop-axis-max
-(a) With $u = z/R$, $B_z \propto (1 + u^2)^{-3/2}$. Differentiate twice and set the second derivative to zero: you get $1 - 4u^2 = 0$. (b) Near the midpoint the field of each loop is near its point of zero second derivative, and the first derivatives of the two loops cancel by symmetry. So the first, second and third derivatives of the sum are zero at the midpoint. (c) The term of order $z^4$ is $-\frac{144}{125}(z/R)^4$ times the value at the midpoint. Set it to $0.01$: $z \approx 0.31R$.
+(a) With $u = z/R$, $B_z \propto (1 + u^2)^{-3/2}$. Differentiate twice and set the second derivative to zero: you get $1 - 4u^2 = 0$. (b) Near the midpoint the field of each loop is near its point of zero second derivative, and the first derivatives of the two loops cancel by symmetry. So the first, second and third derivatives of the sum are zero at the midpoint. (c) The term of order $z^4$ is $-\frac{144}{125}(z/R)^4$ times the value at the midpoint. Set it to $0.01$: $z \approx 0.305R$. The exact field stays within one percent out to $0.314R$ (@fig:bsv-helmholtz-spacing).
 :::

@@ -7,6 +7,11 @@ All notable changes to the handbook are recorded in this file. The versions foll
 ### Added
 
 - `sims/E1/rlc`, a driven series RLC circuit by RK4: its tests check the steady amplitude and phase against V0/|Z| and atan((omega L - 1/(omega C))/R), the half-power points, the width R/L and Q, and the free decay. Its output has the resonance curves and the phase for Q = 2, 10 and 50, the build-up at resonance and the free decay for E1 chapter 11.
+- E1 chapter 8 notes give the results of `sims/E1/biot-savart`: the field of the loop and of a finite solenoid, the region of a Helmholtz pair within 1 and 0.1 percent of the centre field, and the spacing d = 1.116 R that makes the 1 percent region longest, in English and Vietnamese.
+
+### Fixed
+
+- E1 chapter 8, the coil lab: the field on the axis of the coil falls fastest near z = R/2, by about 8 µT for each millimetre, not near z = R by 9 µT. The hint of the last exercise gives the series value 0.305 R and the exact value 0.314 R. The README of `sims/E1/biot-savart` gives the best 1 percent region as 0.502 R, the value in its summary.json.
 
 ### Changed
 
