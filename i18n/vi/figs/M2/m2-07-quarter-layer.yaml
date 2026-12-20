@@ -1,0 +1,7 @@
+# The labels of figs/M2/m2-07-quarter-layer.py in Vietnamese.
+'incoming': 'sóng tới'
+'1st echo': 'tiếng vọng 1'
+'2nd echo': 'tiếng vọng 2'
+'(a)~two echoes': '(a)~hai tiếng vọng'
+'(b)~reflection against thickness': '(b)~phản xạ theo bề dày'
+'(a) Three strings in a row, thin, middle and thick, the middle one a short layer a quarter of its wavelength long. An arrow of the incoming wave goes right. Two arrows of echoes go back to the left: one from the front of the layer and one from its back. (b) A graph of the size of the reflection coefficient against the thickness of the layer, from 0 to 1 wavelength of the layer. It is 0.8 at 0, falls to 0 at a quarter, rises to 0.8 at a half, and falls to 0 again at three quarters.': '(a) Ba sợi dây nối tiếp, mảnh, vừa và dày, sợi giữa là một lớp ngắn dài một phần tư bước sóng của nó. Một mũi tên của sóng tới hướng sang phải. Hai mũi tên của tiếng vọng quay lại về bên trái: một từ mặt trước của lớp và một từ mặt sau của nó. (b) Đồ thị độ lớn của hệ số phản xạ theo bề dày của lớp, từ 0 đến 1 bước sóng của lớp. Nó bằng 0,8 tại 0, giảm về 0 tại một phần tư, tăng lên 0,8 tại một nửa, và lại giảm về 0 tại ba phần tư.'

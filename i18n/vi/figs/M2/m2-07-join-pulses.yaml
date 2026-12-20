@@ -1,0 +1,5 @@
+# The labels of figs/M2/m2-07-join-pulses.py in Vietnamese.
+'incident': 'sóng tới'
+'reflected': 'sóng phản xạ'
+'transmitted': 'sóng truyền qua'
+'Two rows. Top, before: a light string on the left and a heavier string on the right meet at a knot. An upward pulse of height 1 on the light string moves right toward the knot. Bottom, after: on the light string a pulse upside down, a third as high, moves left; on the heavy string a pulse two thirds as high and half as wide moves right.': 'Hai hàng. Trên, trước: một sợi dây nhẹ bên trái và một sợi dây nặng hơn bên phải gặp nhau tại một nút. Một xung hướng lên cao 1 trên dây nhẹ chuyển động sang phải về phía nút. Dưới, sau: trên dây nhẹ, một xung lộn ngược, cao một phần ba, chuyển động sang trái; trên dây nặng, một xung cao hai phần ba và rộng một nửa chuyển động sang phải.'

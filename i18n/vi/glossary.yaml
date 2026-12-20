@@ -929,6 +929,62 @@ entries:
     home: M2
     source: university textbooks
     note: the lines x - vt = const and x + vt = const of the wave equation
+  # M2, chapter 7
+  - en: energy per length of a wave
+    vi: mật độ năng lượng dài của sóng
+    home: M2
+    source: university textbooks
+    note: u, in J/m
+  - en: power of a wave
+    vi: công suất của sóng
+    home: M2
+    source: university textbooks
+  - en: mechanical impedance
+    vi: trở kháng cơ học
+    home: M2
+    source: university textbooks
+    note: Z = sqrt(F_T mu), in kg/s
+  - en: reflection coefficient
+    vi: hệ số phản xạ
+    home: M2
+    source: university textbooks
+  - en: transmission coefficient
+    vi: hệ số truyền qua
+    home: M2
+    source: university textbooks
+  - en: impedance matching
+    vi: phối hợp trở kháng
+    home: M2
+    source: university textbooks
+  - en: incident wave
+    vi: sóng tới
+    home: M2
+    source: GDPT 2018
+  - en: reflected wave
+    vi: sóng phản xạ
+    home: M2
+    source: GDPT 2018
+  - en: transmitted wave
+    vi: sóng truyền qua
+    home: M2
+    source: university textbooks
+  - en: fixed end
+    vi: đầu cố định
+    home: M2
+    source: GDPT 2018
+  - en: free end
+    vi: đầu tự do
+    home: M2
+    source: GDPT 2018
+  - en: dashpot
+    vi: bộ giảm chấn
+    home: M2
+    source: university textbooks
+    note: a part that pushes back with a force proportional to its velocity
+  - en: quarter-wave layer
+    vi: lớp một phần tư bước sóng
+    home: M2
+    source: university textbooks
   # M2, chapter 10
   - en: dispersion
     vi: tán sắc

@@ -888,6 +888,73 @@
   unit: 1
   home: M2/06-wave-equation
 
+# Chapter 7, Travelling waves and energy
+- symbol: u
+  name: energy per length of a wave
+  dim: M L T^-2
+  unit: J/m
+  home: M2/07-travelling-waves
+- symbol: u_K
+  name: kinetic energy per length of a wave
+  dim: M L T^-2
+  unit: J/m
+  home: M2/07-travelling-waves
+- symbol: u_U
+  name: potential energy per length of a wave
+  dim: M L T^-2
+  unit: J/m
+  home: M2/07-travelling-waves
+- symbol: w
+  name: velocity of a point of a string along y
+  dim: L T^-1
+  unit: m/s
+  home: M2/07-travelling-waves
+- symbol: P
+  name: power carried by a wave past a point
+  dim: M L^2 T^-3
+  unit: W
+  home: M2/07-travelling-waves
+- symbol: I
+  name: intensity of a wave, power per area
+  dim: M T^-3
+  unit: W/m^2
+  home: M2/07-travelling-waves
+- symbol: S
+  name: area that a wave crosses
+  dim: L^2
+  unit: m^2
+  home: M2/07-travelling-waves
+- symbol: Z
+  name: mechanical impedance of a string or a rod
+  dim: M T^-1
+  unit: kg/s
+  home: M2/07-travelling-waves
+- symbol: '\mathcal{R}'
+  name: reflection coefficient of a join
+  dim: 1
+  unit: 1
+  home: M2/07-travelling-waves
+- symbol: '\mathcal{T}'
+  name: transmission coefficient of a join
+  dim: 1
+  unit: 1
+  home: M2/07-travelling-waves
+- symbol: b
+  name: constant of a dashpot at the end of a string
+  dim: M T^-1
+  unit: kg/s
+  home: M2/07-travelling-waves
+- symbol: r
+  name: reflection coefficient at one face of a layer
+  dim: 1
+  unit: 1
+  home: M2/07-travelling-waves
+- symbol: d
+  name: thickness of a matching layer
+  dim: L
+  unit: m
+  home: M2/07-travelling-waves
+
 # Chapter 8, Standing waves and Fourier series
 - symbol: F_\mathrm{T}
   name: tension of a string

@@ -1,0 +1,5 @@
+# The labels of figs/M2/m2-07-gradual.py in Vietnamese.
+'bell': 'loa kèn'
+'(a)~the bell of a trumpet': '(a)~loa của kèn trumpet'
+'(b)~reflection against the length of the change': '(b)~phản xạ theo chiều dài của vùng chuyển tiếp'
+'(a) The outline of the bell of a trumpet, a tube that widens slowly and then fast at its open end. (b) A graph of the size of the reflection coefficient against the length of a gradual change in wavelengths, from 0 to 3. It starts at 0.8 for a sudden step, falls fast to nearly zero at half a wavelength, and stays below about 0.02 beyond one wavelength.': '(a) Đường viền của loa kèn trumpet, một ống mở rộng chậm rồi nhanh ở đầu hở của nó. (b) Đồ thị độ lớn của hệ số phản xạ theo chiều dài của một thay đổi từ từ, tính bằng bước sóng, từ 0 đến 3. Nó bắt đầu ở 0,8 với một bậc đột ngột, giảm nhanh tới gần không ở nửa bước sóng, và giữ dưới khoảng 0,02 khi dài hơn một bước sóng.'
