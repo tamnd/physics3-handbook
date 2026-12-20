@@ -1,0 +1,5 @@
+when,motion,segments,per_minute,f_hz,size,size_unit,wind_mph,source
+1940-07 to 1940-11,vertical,1,8,0.133,2,ft,,fuller2000
+1940-11-07 09:30,vertical,8 or 9,36,0.600,3,ft,40-45,fuller2000
+1940-11-07 10:00,torsion,2,14,0.233,,,40-45,fuller2000
+1940-11-07 after 10:00,torsion,2,12,0.200,35,deg,40-45,fuller2000

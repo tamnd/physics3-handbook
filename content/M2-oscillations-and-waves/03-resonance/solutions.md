@@ -41,6 +41,12 @@ title: Solutions
 3. About $1/\Delta f = \qty{0.5}{s}$.
 :::
 
+::: answer chk:rsn-applications
+1. The displacement: $u = 5$, and @eq:rsn-seismometer gives $Z/X_\mathrm{g} = 0.9995$.
+2. No. With $u = \qty{25}{Hz}/\qty{20}{Hz} = 1.25$, below $\sqrt2$, @eq:rsn-transmissibility gives $T > 1$: 1.78 for weak damping, 1.17 even for $Q = 1$. The mounts pass on more force than the pump makes.
+3. It splits the resonance into two peaks on either side of $\omega_0$, as tall as the old one (@eq:rsn-tmd-split). A drive a few percent off $\omega_0$ finds one of them. A dashpot in the damper is needed to make both peaks low.
+:::
+
 ## Problems
 
 ::: answer exr:rsn-units
@@ -180,4 +186,84 @@ Write $x = A\cos(\omega t - \delta)$ and $v = -\omega A\sin(\omega t - \delta)$,
 
 ::: hint exr:rsn-sweep
 The sweep at the rate $r$ spends the time $\Delta f/r$ inside the width of the resonance. Compare it with the time $2Q/\omega_0 = 1/(\pi\Delta f)$ that the amplitude needs to build up, @eq:rsn-rise-time.
+:::
+
+::: answer exr:rsn-seismometer
+(a) $Z = \qty{1.00}{\mu m}$. (b) $Z = \qty{0.193}{\mu m}$. (c) $\qty{1.58e-4}{m/s^2}$; $a/\omega_0^2 = \qty{0.198}{\mu m}$.
+:::
+
+::: solution exr:rsn-seismometer
+(a) $u = \qty{20}{Hz}/\qty{4.5}{Hz} = 4.44$. By @eq:rsn-seismometer with $Q = 0.70$, $Z/X_\mathrm{g} = 19.75/\sqrt{18.75^2 + 40.3} = 0.998$, so $Z = \qty{1.00}{\mu m}$. The geophone records the displacement of the ground.
+
+(b) $u = \qty{2.0}{Hz}/\qty{4.5}{Hz} = 0.444$, so $u^2 = 0.198$, and $Z/X_\mathrm{g} = 0.198/\sqrt{0.802^2 + 0.403} = 0.193$. So $Z = \qty{0.193}{\mu m}$.
+
+(c) The ground has the acceleration $\omega^2X_\mathrm{g} = (2\pi\times\qty{2.0}{Hz})^2\times\qty{1.0e-6}{m} = \qty{1.58e-4}{m/s^2}$. Divided by $\omega_0^2 = (2\pi\times\qty{4.5}{Hz})^2 = \qty{799}{1/s^2}$ it gives $\qty{0.198}{\mu m}$, within 3 % of (b). Below resonance the geophone works as an accelerometer.
+:::
+
+::: answer exr:rsn-quartz-drift
+(a) $9.26\times10^{-8}$; $\qty{0.24}{s}$. (b) $3.29\times10^{-7}$; $\qty{0.85}{s}$.
+:::
+
+::: solution exr:rsn-quartz-drift
+(a) By @eq:rsn-quartz-phase the fraction is $u - 1 = 0.005/(2\times2.7\times10^4) = 9.26\times10^{-8}$. In 30 days, $\qty{2.59e6}{s}$, the watch is off by $9.26\times10^{-8}\times\qty{2.59e6}{s} = \qty{0.24}{s}$.
+
+(b) With $Q = 7600$ the fraction is $0.005/(2\times7600) = 3.29\times10^{-7}$, and the watch is off by $\qty{0.85}{s}$ in 30 days, three and a half times as much. A watch in air would need a better circuit.
+:::
+
+::: answer exr:rsn-mount
+(a) $u = 4.82$, so $f_0 = \qty{5.19}{Hz}$. (b) $\qty{3.19e3}{N/m}$ per foot; a sag of $\qty{0.92}{cm}$. (c) $u = \sqrt{21}$, so $f_0 = \qty{5.46}{Hz}$. (d) $T = 10.05$, ten times the force.
+:::
+
+::: solution exr:rsn-mount
+(a) The fan runs at $\qty{25}{Hz}$. We need $T \le 0.05$ in @eq:rsn-transmissibility with $Q = 10$. $T$ falls as $u$ grows, and solving $T = 0.05$ by trial gives $u = 4.82$. So $f_0 \le \qty{25}{Hz}/4.82 = \qty{5.19}{Hz}$.
+
+(b) The total stiffness is $k = m(2\pi f_0)^2 = \qty{12}{kg}\times(2\pi\times\qty{5.19}{Hz})^2 = \qty{1.28e4}{N/m}$, or $\qty{3.19e3}{N/m}$ for each of four feet. The sag is $m\const{g}/k = \qty{0.92}{cm}$.
+
+(c) With no damping $T = 1/(u^2 - 1) = 0.05$ gives $u^2 = 21$, $u = 4.58$ and $f_0 = \qty{5.46}{Hz}$. The damping of the rubber asks for a slightly softer mount.
+
+(d) At $u = 1$, @eq:rsn-transmissibility gives $T = Q\sqrt{1 + 1/Q^2} = 10.05$. While the fan passes through $\qty{5.19}{Hz}$ the floor feels ten times its force, but the force of an unbalance at that low speed is only $(5.19/25)^2 = 4$ % of the force at full speed.
+:::
+
+::: answer exr:rsn-read-split
+(a) $f_- = \qty{1.79}{Hz}$, $f_+ = \qty{2.24}{Hz}$; $f_-f_+ = \qty{4.01}{Hz^2}$. (b) $r = 0.05$. (c) $\qty{1.0}{t}$.
+:::
+
+::: solution exr:rsn-read-split
+(a) The peaks are at $\qty{1.79}{Hz}$ and $\qty{2.24}{Hz}$. Their product is $\qty{4.01}{Hz^2}$, against $f_\mathrm{s}^2 = \qty{4.00}{Hz^2}$. This is $u_+^2u_-^2 = 1$ of @eq:rsn-tmd-split.
+
+(b) By @eq:rsn-tmd-split, $u_+^2 - u_-^2 = 2\sqrt{r + r^2/4}$. From the readings, $(2.24^2 - 1.79^2)/2.00^2 = 0.453$, so $\sqrt{r + r^2/4} = 0.227$ and $r + r^2/4 = 0.0514$. Since $r^2/4$ is small, $r \approx 0.051$, about 0.05. The figure was drawn with $r = 0.05$, which gives peaks at 1.789 and $\qty{2.236}{Hz}$.
+
+(c) $m_\mathrm{d} = rM = 0.05\times\qty{20}{t} = \qty{1.0}{t}$.
+:::
+
+::: answer exr:rsn-footbridge
+(a) 22 walkers. (b) $b/b_\mathrm{c} = 0.13$. (c) $Q = 3.8$.
+:::
+
+::: solution exr:rsn-footbridge
+(a) The damping rate is $\gamma = 4\pi f(b/b_\mathrm{c}) = 4\pi\times\qty{0.9}{Hz}\times0.005 = \qty{0.0565}{1/s}$. By @eq:rsn-walkers-limit, $N_\mathrm{L} = 2M\gamma/b_\mathrm{w} = 2\times\qty{6.0e4}{kg}\times\qty{0.0565}{1/s}/\qty{300}{N\,s/m} = 22.6$. So 22 walkers are safe, and the 23rd tips the mode over.
+
+(b) Solve @eq:rsn-walkers-limit for the damping ratio with $N_\mathrm{L} = 600$: $b/b_\mathrm{c} = N_\mathrm{L}b_\mathrm{w}/8\pi fM = 600\times\qty{300}{N\,s/m}/(8\pi\times\qty{0.9}{Hz}\times\qty{6.0e4}{kg}) = 0.133$, 13 % of critical damping, 27 times the bare bridge.
+
+(c) $Q = 1/(2\times0.133) = 3.8$. The bridge must become a poor oscillator, as the Millennium Bridge did with its dampers.
+:::
+
+::: answer exr:rsn-flutter
+(a) About $\qty{0.012}{1/s}$, 6 % per cycle. (b) $\gamma_\mathrm{eff} \approx \qty{-0.024}{1/s}$. (c) $\qty{0.030}{1/s}$, 16 % per cycle, $\gamma_\mathrm{eff} \approx \qty{-0.06}{1/s}$.
+:::
+
+::: hint exr:rsn-flutter
+A free motion has the amplitude $e^{-\gamma_\mathrm{eff}t/2}$, so a growing one has a negative $\gamma_\mathrm{eff}$. Its growth from $1^\circ$ to $35^\circ$ in the time $t$ gives the rate $\ln35/t$. One cycle at $\qty{0.20}{Hz}$ lasts $\qty{5}{s}$.
+:::
+
+::: answer exr:rsn-glass-data
+(a) The slope is about $\qty{-5.5}{1/s}$. (b) $Q \approx 700$ and $\Delta f \approx \qty{1.8}{Hz}$. (c) Well below $\pi\Delta f^2 \approx \qty{10}{Hz/s}$.
+:::
+
+::: solution exr:rsn-glass-data
+(a) The values of $\ln a$ are $-0.025$, $-0.565$, $-1.106$, $-1.711$, $-2.241$, $-2.781$ and $-3.347$, and they lie on a straight line. The best line through these seven points has the slope $\qty{-5.55}{1/s}$. The two end points by themselves give $(-3.347 + 0.025)/\qty{0.6}{s} = \qty{-5.54}{1/s}$.
+
+(b) The slope is $-\gamma/2$, so, as in the lab, $Q = \pi f_0/|\text{slope}| = \pi\times\qty{1240}{Hz}/\qty{5.55}{1/s} = 702$. The width is $\Delta f = f_0/Q = \qty{1.77}{Hz}$. The 13 readings of the data set give the slope $\qty{-5.53}{1/s}$ and $Q = 704$. The model that made the readings put in $Q = 700$.
+
+(c) By @exr:rsn-sweep the sweep must be well below $\pi\Delta f^2 = \pi\times(\qty{1.77}{Hz})^2 = \qty{9.8}{Hz/s}$. This glass has a wider resonance than the glass of the lab and may be swept four times as fast.
 :::

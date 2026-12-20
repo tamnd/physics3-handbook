@@ -161,9 +161,14 @@ symbols:
         meaning: the radius of the circle of a charge in a uniform magnetic field
       - scope: M2/07-travelling-waves
         meaning: the reflection coefficient at one face of a layer
+      - scope: M2/03-resonance
+        meaning: the mass ratio m_\mathrm{d}/M of a tuned mass damper
   - latex: 'T'
     meaning: a period
     volume: E1
+    local:
+      - scope: M2/03-resonance
+        meaning: the transmissibility of a mount
   - latex: '\omega_\mathrm{c}'
     macro: '\omega_\mathrm{c}'
     meaning: the cyclotron angular frequency
@@ -445,6 +450,9 @@ symbols:
     meaning: the mutual inductance of two coils
     concept: mutual-inductance
     volume: E1
+    local:
+      - scope: M2/03-resonance
+        meaning: the modal mass of a structure
   - latex: 'M_{21}'
     macro: 'M_{21}'
     meaning: the mutual inductance of two coils
@@ -534,6 +542,8 @@ symbols:
     local:
       - scope: E1/07-magnetic-field
         meaning: the downward part of the field of the Earth
+      - scope: M2/03-resonance
+        meaning: the amplitude of a seismometer's mass relative to its case
   - latex: '\hat{V}'
     macro: '\hat{V}'
     meaning: the phasor of a voltage
@@ -705,6 +715,40 @@ symbols:
   - latex: 'P_\mathrm{max}'
     macro: 'P_\mathrm{max}'
     meaning: the mean power of a drive at the natural frequency
+    volume: M2
+  - latex: 'X_\mathrm{g}'
+    macro: 'X_\mathrm{g}'
+    meaning: the amplitude of the motion of the ground
+    volume: M2
+  - latex: 'K'
+    meaning: the stiffness of a structure
+    volume: M2
+  - latex: 'm_\mathrm{d}'
+    macro: 'm_\mathrm{d}'
+    meaning: the mass of a tuned mass damper
+    concept: tuned-mass-damper
+    volume: M2
+  - latex: 'k_\mathrm{d}'
+    macro: 'k_\mathrm{d}'
+    meaning: the spring constant of a tuned mass damper
+    concept: tuned-mass-damper
+    volume: M2
+  - latex: 'b_\mathrm{d}'
+    macro: 'b_\mathrm{d}'
+    meaning: the dashpot constant of a tuned mass damper
+    concept: tuned-mass-damper
+    volume: M2
+  - latex: 'b_\mathrm{w}'
+    macro: 'b_\mathrm{w}'
+    meaning: the sideways drag constant of one walker, with the wrong sign
+    volume: M2
+  - latex: '\gamma_\mathrm{eff}'
+    macro: '\gamma_\mathrm{eff}'
+    meaning: the damping rate of a mode with the walkers on it
+    volume: M2
+  - latex: 'N_\mathrm{L}'
+    macro: 'N_\mathrm{L}'
+    meaning: the number of walkers at which a sway starts by itself
     volume: M2
   # M2 Oscillations and Waves, chapter 6
   - latex: 'a'

@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/M2-oscillations-and-waves/03-resonance/exercises.md
-source_hash: "9ca0b710"
+source_hash: "e4e41bd0"
 translator: agent
 reviewed_by: ""
 ---
@@ -74,4 +74,46 @@ Sự bắt đầu của một dao động tử cưỡng bức có $f_0 = \qty{1.
 
 ::: exercise exr:rsn-sweep {level=3 kind=estimation}
 Để ghi một đường cong cộng hưởng, bạn quét chậm tần số của một âm qua cộng hưởng và ghi lại biên độ. Nếu quét quá nhanh, dao động tử không có thời gian để đạt trạng thái ổn định, và đường cong thu được thấp hơn và rộng hơn đáng lẽ phải có. (a) Ước lượng tốc độ quét nhanh nhất, theo Hz/s, vẫn cho đường cong ổn định, chỉ theo $\Delta f$. (b) Áp dụng cho một chiếc li rượu có $f_0 = \qty{800}{Hz}$ và $Q = 1000$. Một lần quét từ $\qty{790}{Hz}$ tới $\qty{810}{Hz}$ với tốc độ an toàn mất bao lâu?
+:::
+
+## Cộng hưởng được dùng và cộng hưởng gây hỏng
+
+::: exercise exr:rsn-seismometer {level=1 kind=computation}
+Một máy thu địa chấn (geophone), một máy đo địa chấn nhỏ dùng trong khảo sát, có $f_0 = \qty{4.5}{Hz}$ và $Q = 0{,}70$. Mặt đất chuyển động với biên độ $X_\mathrm{g} = \qty{1.0}{\mu m}$. (a) Tìm biên độ $Z$ của chuyển động trong vỏ ở $\qty{20}{Hz}$. (b) Tìm $Z$ ở $\qty{2.0}{Hz}$. (c) Ở $\qty{2.0}{Hz}$, tìm biên độ gia tốc của mặt đất, và so sánh $Z$ với $a/\omega_0^2$.
+:::
+
+::: exercise exr:rsn-quartz-drift {level=1 kind=computation}
+Mạch điện của một chiếc đồng hồ thạch anh có sai số pha $\qty{0.005}{rad}$. (a) Với âm thoa trong vỏ kín của nó, có $Q = 2{,}7\times10^4$, tần số lệch đi một phần bằng bao nhiêu, và đồng hồ chạy nhanh hay chậm bao nhiêu giây trong 30 ngày? (b) Làm lại với âm thoa trong không khí của phòng, có $Q = 7600$.
+:::
+
+::: exercise exr:rsn-mount {level=2 kind=computation}
+Một cái quạt khối lượng $m = \qty{12}{kg}$ chạy 1500 vòng mỗi phút và đứng trên bốn chân cao su giống nhau. Nhiều nhất 5 % lực rung của nó được truyền tới sàn. (a) Các chân có $Q = 10$. Tần số riêng $f_0$ cao nhất mà cái quạt trên các chân của nó được phép có là bao nhiêu? (b) Tìm độ cứng của mỗi chân và độ lún của cái quạt dưới trọng lượng của nó. (c) Khi không có tắt dần, $f_0$ nào là đủ? (d) Khi khởi động, cái quạt đi qua $f_0$. Khi đó phần nào của lực của nó truyền tới sàn?
+:::
+
+::: exercise exr:rsn-read-split {level=2 kind=computation}
+@fig:rsn-exr-split cho thấy đáp ứng của một sàn nhà có $f_\mathrm{s} = \qty{2.00}{Hz}$ đối với một máy rung, khi đứng một mình và khi có một bộ giảm chấn khối lượng điều hưởng không có bộ giảm chấn nhớt. (a) Đọc tần số $f_-$ và $f_+$ của hai đỉnh, và kiểm tra rằng $f_-f_+ = f_\mathrm{s}^2$. (b) Dùng @eq:rsn-tmd-split để tìm tỉ số khối lượng $r$ từ $(f_+^2 - f_-^2)/f_\mathrm{s}^2$. (c) Khối lượng mode của sàn là $\qty{20}{t}$. Khối lượng của bộ giảm chấn khối lượng là bao nhiêu?
+:::
+
+::: figure fig:rsn-exr-split {fig=m2-03-exr-split width=1}
+Biên độ của một sàn nhà chịu lực cưỡng bức của một máy rung, theo đơn vị $F_0/K$, theo tần số của máy rung: khi đứng một mình (nét đứt) và khi có một bộ giảm chấn khối lượng điều hưởng không có bộ giảm chấn nhớt (nét liền) (@exr:rsn-read-split).
+:::
+
+::: exercise exr:rsn-footbridge {level=2 kind=computation}
+Một cầu đi bộ mới có một mode ngang ở $f = \qty{0.9}{Hz}$ với khối lượng mode $M = \qty{60}{t}$ và tỉ số tắt dần $b/b_\mathrm{c} = 0{,}005$. Lấy $b_\mathrm{w} = \qty{300}{N\,s/m}$ cho mỗi người đi bộ. (a) Bao nhiêu người đi bộ có thể cùng lúc đi qua cầu trước khi mode trở nên không ổn định? (b) Cây cầu phải chở được 600 người đi bộ. Các bộ giảm chấn phải cho nó tỉ số tắt dần bằng bao nhiêu? (c) Khi đó $Q$ bằng bao nhiêu?
+:::
+
+::: exercise exr:rsn-flutter {level=3 kind=estimation}
+Ngày 7 tháng 11 năm 1940, chuyển động xoắn của cầu Tacoma Narrows, ở $\qty{0.20}{Hz}$, lớn lên tới $35^\circ$ mỗi phía trong vòng vài phút. Giả sử nó lớn lên đều từ $1^\circ$ tới $35^\circ$ trong khoảng $\qty{5}{min}$. (a) Ước lượng tốc độ lớn lên của biên độ, và phần mà nó lớn thêm trong mỗi chu kì. (b) Ước lượng hệ số tắt dần hiệu dụng $\gamma_\mathrm{eff}$ của mode xoắn. (c) Các câu trả lời thay đổi thế nào nếu sự lớn lên mất $\qty{2}{min}$?
+:::
+
+## Thực hành: cộng hưởng của một chiếc li rượu
+
+::: exercise exr:rsn-glass-data {level=2 kind=data}
+Bộ dữ liệu `rsn-glass-resonance` cũng có tiếng ngân của một chiếc li thứ hai sau một cú gõ, trong `second.csv`. Giống như phần còn lại của bộ dữ liệu, đây là các số đo mô phỏng, không phải một phép đo. Cú gõ cho phổ có đỉnh ở $\qty{1240}{Hz}$. Bảng dưới đây cho biên độ cứ mỗi $\qty{0.1}{s}$.
+
+| $t$ (s) | 0,0 | 0,1 | 0,2 | 0,3 | 0,4 | 0,5 | 0,6 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| $a$ | 0,9754 | 0,5685 | 0,3310 | 0,1806 | 0,1064 | 0,0620 | 0,0352 |
+
+(a) Vẽ $\ln a$ theo $t$, và tìm hệ số góc của đường thẳng khớp tốt nhất. (b) Tìm $Q$ và độ rộng toàn phần $\Delta f$ của cộng hưởng của chiếc li này. (c) Một lần quét liên tục qua cộng hưởng của nó có thể nhanh tới mức nào?
 :::

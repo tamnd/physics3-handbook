@@ -765,6 +765,66 @@
   dim: T^-1
   unit: rad/s
   home: M2/03-resonance
+- symbol: X_\mathrm{g}
+  name: amplitude of the motion of the ground
+  dim: L
+  unit: m
+  home: M2/03-resonance
+- symbol: Z
+  name: amplitude of the mass of a seismometer relative to its case
+  dim: L
+  unit: m
+  home: M2/03-resonance
+- symbol: T
+  name: transmissibility of a mount
+  dim: 1
+  unit: 1
+  home: M2/03-resonance
+- symbol: M
+  name: modal mass of a structure
+  dim: M
+  unit: kg
+  home: M2/03-resonance
+- symbol: K
+  name: stiffness of a structure
+  dim: M T^-2
+  unit: N/m
+  home: M2/03-resonance
+- symbol: m_\mathrm{d}
+  name: mass of a tuned mass damper
+  dim: M
+  unit: kg
+  home: M2/03-resonance
+- symbol: k_\mathrm{d}
+  name: stiffness of the spring of a tuned mass damper
+  dim: M T^-2
+  unit: N/m
+  home: M2/03-resonance
+- symbol: b_\mathrm{d}
+  name: drag constant of the dashpot of a tuned mass damper
+  dim: M T^-1
+  unit: kg/s
+  home: M2/03-resonance
+- symbol: r
+  name: ratio of the mass of a damper to the modal mass
+  dim: 1
+  unit: 1
+  home: M2/03-resonance
+- symbol: b_\mathrm{w}
+  name: sideways drag constant that a walker gives a swaying deck
+  dim: M T^-1
+  unit: kg/s
+  home: M2/03-resonance
+- symbol: N_\mathrm{L}
+  name: number of walkers that makes a deck sway
+  dim: 1
+  unit: 1
+  home: M2/03-resonance
+- symbol: \gamma_\mathrm{eff}
+  name: effective damping rate of a mode with a load
+  dim: T^-1
+  unit: 1/s
+  home: M2/03-resonance
 
 # Chapter 6, The wave equation
 - symbol: k

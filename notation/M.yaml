@@ -467,6 +467,78 @@ symbols:
     concept: resonance-width
     volume: M2/03-resonance
     local: false
+  - latex: X_\mathrm{g}
+    macro: ""
+    meaning: the amplitude of the motion of the ground
+    concept: ""
+    volume: M2/03-resonance
+    local: false
+  - latex: Z
+    macro: ""
+    meaning: the amplitude of the mass of a seismometer relative to its case
+    concept: ""
+    volume: M2/03-resonance
+    local: true
+  - latex: T
+    macro: ""
+    meaning: the transmissibility of a mount
+    concept: ""
+    volume: M2/03-resonance
+    local: true
+  - latex: M
+    macro: ""
+    meaning: the modal mass of a structure
+    concept: ""
+    volume: M2/03-resonance
+    local: true
+  - latex: K
+    macro: ""
+    meaning: the stiffness of a structure
+    concept: ""
+    volume: M2/03-resonance
+    local: true
+  - latex: m_\mathrm{d}
+    macro: ""
+    meaning: the mass of a tuned mass damper
+    concept: tuned-mass-damper
+    volume: M2/03-resonance
+    local: true
+  - latex: k_\mathrm{d}
+    macro: ""
+    meaning: the stiffness of the spring of a tuned mass damper
+    concept: tuned-mass-damper
+    volume: M2/03-resonance
+    local: true
+  - latex: b_\mathrm{d}
+    macro: ""
+    meaning: the drag constant of the dashpot of a tuned mass damper
+    concept: tuned-mass-damper
+    volume: M2/03-resonance
+    local: true
+  - latex: r
+    macro: ""
+    meaning: the ratio of the mass of a damper to the modal mass
+    concept: tuned-mass-damper
+    volume: M2/03-resonance
+    local: true
+  - latex: b_\mathrm{w}
+    macro: ""
+    meaning: the sideways drag constant that a walker gives a swaying deck
+    concept: ""
+    volume: M2/03-resonance
+    local: true
+  - latex: N_\mathrm{L}
+    macro: ""
+    meaning: the number of walkers that makes a deck sway
+    concept: ""
+    volume: M2/03-resonance
+    local: true
+  - latex: \gamma_\mathrm{eff}
+    macro: ""
+    meaning: the effective damping rate of a mode with a load
+    concept: ""
+    volume: M2/03-resonance
+    local: true
   # M2 Oscillations and Waves, chapter 8
   - latex: F_\mathrm{T}
     macro: ""

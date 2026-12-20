@@ -1,0 +1,8 @@
+# The labels of figs/M2/m2-03-millennium.py in Vietnamese.
+'$\gamma_\mathrm{eff}/2\omega_0\;(\mathrm{\%})$': '$\gamma_\mathrm{eff}/2\omega_0\;(\mathrm{\%})$'
+'A model graph of the effective damping ratio in per cent, from minus 1 to 1, against the number of walkers on the span, from 0 to 200, for three sideways modes of the Millennium Bridge. Each mode starts at 0.7 per cent with no walkers and falls along a straight line. The line of the first central mode crosses zero at 36 walkers, the north mode at 68 and the south mode at 75. Below zero, in a shaded region, a sway grows by itself. A dashed vertical line at 165 walkers marks where the sway of the north span took off in a crowd test.': 'Đồ thị mô hình của tỉ số tắt dần hiệu dụng tính theo phần trăm, từ âm 1 đến 1, theo số người đi bộ trên nhịp, từ 0 đến 200, cho ba mode ngang của cầu Thiên niên kỉ. Mỗi mode bắt đầu ở 0,7 phần trăm khi không có người đi bộ và giảm theo một đường thẳng. Đường của mode thứ nhất của nhịp giữa cắt số không ở 36 người đi bộ, mode của nhịp bắc ở 68 và mode của nhịp nam ở 75. Dưới số không, trong một vùng tô, một sự đung đưa tự lớn lên. Một đường thẳng đứng nét đứt ở 165 người đi bộ đánh dấu chỗ sự đung đưa của nhịp bắc bùng lên trong một phép thử với đám đông.'
+'CL1': 'CL1'
+'NL1': 'NL1'
+'SL1': 'SL1'
+'test, north span': 'phép thử, nhịp bắc'
+'the sway grows': 'sự đung đưa lớn dần'
