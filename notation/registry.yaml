@@ -36,6 +36,9 @@ symbols:
   - latex: '\eta'
     meaning: the viscosity of a fluid
     volume: E1
+    local:
+      - scope: M2/06-wave-equation
+        meaning: the variable x + vt
   - latex: 'e_1'
     macro: 'e_1'
     meaning: the apparent charge of a drop from Stokes's law
@@ -49,6 +52,8 @@ symbols:
         meaning: the wave number, 2 pi over the wavelength
       - scope: E1/11-inductance-ac
         meaning: the fraction of the flux of the primary that passes through the secondary
+      - scope: M2/06-wave-equation
+        meaning: the wave number
   - latex: '\varepsilon_0'
     macro: '\varepsilon_0'
     meaning: the vacuum permittivity
@@ -211,6 +216,8 @@ symbols:
     local:
       - scope: E1/07-magnetic-field
         meaning: the width of a strip
+      - scope: M2/06-wave-equation
+        meaning: the half-width of a plucked string
   - latex: 't'
     meaning: time
     volume: E1
@@ -307,6 +314,8 @@ symbols:
     local:
       - scope: E1/13-em-waves
         meaning: the wavelength
+      - scope: M2/06-wave-equation
+        meaning: the wavelength
   - latex: '\mathbf{k}'
     macro: '\mathbf{k}'
     meaning: the wave vector
@@ -318,6 +327,9 @@ symbols:
   - latex: 'u'
     meaning: the energy per volume of the electric and magnetic fields
     volume: E1
+    local:
+      - scope: M2/06-wave-equation
+        meaning: the speed given to a struck string
   - latex: '\mathbf{S}'
     macro: '\mathbf{S}'
     meaning: the Poynting vector
@@ -478,6 +490,8 @@ symbols:
         meaning: a root of the characteristic equation of an oscillator
       - scope: E1/07-magnetic-field
         meaning: the sensitivity of a Hall sensor
+      - scope: M2/06-wave-equation
+        meaning: the displacement of a coil along a spring
   - latex: 'R_\mathrm{c}'
     macro: 'R_\mathrm{c}'
     meaning: the critical resistance 2\sqrt{L/C}
@@ -610,6 +624,8 @@ symbols:
     local:
       - scope: E1/10-faraday-law
         meaning: the magnetic moment of a magnet
+      - scope: M2/06-wave-equation
+        meaning: the mass per length of a string
   - latex: 'm_\mathrm{s}'
     macro: 'm_\mathrm{s}'
     meaning: the mass of a spring
@@ -640,7 +656,56 @@ symbols:
     macro: '\kappa'
     meaning: the constant of the envelope under quadratic drag
     volume: M2
+    local:
+      - scope: M2/06-wave-equation
+        meaning: the spring constant of one link of a chain
   - latex: 'm_\mathrm{a}'
     macro: 'm_\mathrm{a}'
     meaning: the added mass of a body in a fluid
+    volume: M2
+  # M2 Oscillations and Waves, chapter 6
+  - latex: 'a'
+    meaning: the spacing of the beads of a chain
+    volume: M2
+  - latex: 'y'
+    meaning: the displacement of a string at a place and a time
+    volume: M2
+  - latex: 'v'
+    meaning: the wave speed
+    volume: M2
+  - latex: 'F_\mathrm{T}'
+    macro: 'F_\mathrm{T}'
+    meaning: the tension of a string
+    volume: M2
+  - latex: 'k_\mathrm{s}'
+    macro: 'k_\mathrm{s}'
+    meaning: the spring constant of a whole spring
+    volume: M2
+  - latex: 'Y'
+    meaning: Young's modulus
+    volume: M2
+  - latex: 'A_\mathrm{c}'
+    macro: 'A_\mathrm{c}'
+    meaning: the area of the cross-section of a rod or a wire
+    volume: M2
+  - latex: '\xi'
+    meaning: the variable x - vt
+    volume: M2
+  - latex: 'y_0'
+    macro: 'y_0'
+    meaning: the shape of a string at the start
+    volume: M2
+  - latex: 'u_0'
+    macro: 'u_0'
+    meaning: the velocity of a string at the start
+    volume: M2
+  - latex: 'h'
+    meaning: the height of a plucked string
+    volume: M2
+  - latex: '\ell'
+    meaning: the half-length of the struck part of a string
+    volume: M2
+  - latex: '\tilde{y}'
+    macro: '\tilde{y}'
+    meaning: the complex amplitude of a wave
     volume: M2

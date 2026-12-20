@@ -1,0 +1,7 @@
+title: The wave equation
+budget: 26
+concepts: [continuum-limit, wave-equation, wave-speed, transverse-wave, longitudinal-wave, dalembert-solution, harmonic-wave, wavelength]
+figures: [m2-06-opening, m2-06-predict, m2-06-chain-limit, m2-06-second-difference, m2-06-chain-dispersion, m2-06-chain-pulse, m2-06-chain-sim, m2-06-string-piece, m2-06-speed-tension, m2-06-two-kinds, m2-06-travel, m2-06-pluck-split, m2-06-hit, m2-06-characteristics, m2-06-snapshot-history, m2-06-piece-motion, m2-06-pass-through, m2-06-large-pluck, m2-06-whip, m2-06-exr-read, m2-06-exr-meet]
+sims: [chain]
+data: []
+sources: [dalembert1747, krehl1998, mcmillen2003, french1971waves, georgi1993, ling2016]

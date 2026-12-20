@@ -1,0 +1,7 @@
+# The labels of figs/M2/m2-06-second-difference.py in Vietnamese.
+'gap': 'độ lệch'
+'net force 0': 'hợp lực bằng 0'
+'net force up': 'hợp lực hướng lên'
+'(a)~the bead above the chord': '(a)~hạt ở phía trên dây cung'
+'(b)~the pulls of the neighbours': '(b)~lực kéo của các hạt bên cạnh'
+'(a) A curve that bends down with three beads on it, a distance a apart. A dashed chord joins the two outer beads and passes below the middle bead; a brace marks the gap between the middle bead and the midpoint of the chord. (b) Two short pieces of string with three beads each. On the straight piece the middle bead lies on the line of its neighbours and the net force on it is zero. On the piece that bends up the middle bead lies below its neighbours and the net force on it points up.': '(a) Một đường cong cong xuống với ba hạt trên nó, cách nhau một khoảng a. Một dây cung nét đứt nối hai hạt ngoài và đi qua phía dưới hạt giữa; một dấu ngoặc đánh dấu khoảng cách giữa hạt giữa và trung điểm của dây cung. (b) Hai đoạn dây ngắn, mỗi đoạn có ba hạt. Trên đoạn thẳng, hạt giữa nằm trên đường thẳng nối hai hạt bên cạnh và hợp lực tác dụng lên nó bằng không. Trên đoạn cong lên, hạt giữa nằm thấp hơn hai hạt bên cạnh và hợp lực tác dụng lên nó hướng lên.'

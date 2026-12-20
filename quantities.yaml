@@ -721,6 +721,128 @@
   unit: J
   home: M2/02-damping
 
+# Chapter 6, The wave equation
+- symbol: k
+  name: wave number
+  dim: L^-1
+  unit: rad/m
+  home: M2/06-wave-equation
+- symbol: \lambda
+  name: wavelength
+  dim: L
+  unit: m
+  home: M2/06-wave-equation
+- symbol: \mu
+  name: mass per length of a string
+  dim: M L^-1
+  unit: kg/m
+  home: M2/06-wave-equation
+- symbol: \kappa
+  name: spring constant of one link of a chain
+  dim: M T^-2
+  unit: N/m
+  home: M2/06-wave-equation
+- symbol: a
+  name: spacing of the beads of a chain
+  dim: L
+  unit: m
+  home: M2/06-wave-equation
+- symbol: A
+  name: amplitude of a wave
+  dim: L
+  unit: m
+  home: M2/06-wave-equation
+- symbol: w
+  name: half-width of a pulse
+  dim: L
+  unit: m
+  home: M2/06-wave-equation
+- symbol: h
+  name: height of a plucked string
+  dim: L
+  unit: m
+  home: M2/06-wave-equation
+- symbol: \ell
+  name: half-length of the struck part of a string
+  dim: L
+  unit: m
+  home: M2/06-wave-equation
+- symbol: u
+  name: speed given to a struck string
+  dim: L T^-1
+  unit: m/s
+  home: M2/06-wave-equation
+- symbol: u_0
+  name: velocity of a string at the start, a function of x
+  dim: L T^-1
+  unit: m/s
+  home: M2/06-wave-equation
+- symbol: y_0
+  name: shape of a string at the start
+  dim: L
+  unit: m
+  home: M2/06-wave-equation
+- symbol: s
+  name: displacement of a coil along a spring
+  dim: L
+  unit: m
+  home: M2/06-wave-equation
+- symbol: M
+  name: mass of a spring or a string
+  dim: M
+  unit: kg
+  home: M2/06-wave-equation
+- symbol: L
+  name: length of a string, a spring or a rod
+  dim: L
+  unit: m
+  home: M2/06-wave-equation
+- symbol: k_\mathrm{s}
+  name: spring constant of a whole spring
+  dim: M T^-2
+  unit: N/m
+  home: M2/06-wave-equation
+- symbol: Y
+  name: Young's modulus
+  dim: M L^-1 T^-2
+  unit: Pa
+  home: M2/06-wave-equation
+- symbol: A_\mathrm{c}
+  name: area of the cross-section of a rod or a wire
+  dim: L^2
+  unit: m^2
+  home: M2/06-wave-equation
+- symbol: \xi
+  name: variable x - vt of d'Alembert's solution
+  dim: L
+  unit: m
+  home: M2/06-wave-equation
+- symbol: \eta
+  name: variable x + vt of d'Alembert's solution
+  dim: L
+  unit: m
+  home: M2/06-wave-equation
+- symbol: \theta
+  name: angle of a string to the x axis
+  dim: 1
+  unit: rad
+  home: M2/06-wave-equation
+- symbol: d
+  name: diameter of a wire
+  dim: L
+  unit: m
+  home: M2/06-wave-equation
+- symbol: N
+  name: number of beads of a chain
+  dim: 1
+  unit: 1
+  home: M2/06-wave-equation
+- symbol: j
+  name: number of a bead of a chain
+  dim: 1
+  unit: 1
+  home: M2/06-wave-equation
+
 # Chapter 8, Standing waves and Fourier series
 - symbol: F_\mathrm{T}
   name: tension of a string
