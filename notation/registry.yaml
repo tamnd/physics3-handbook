@@ -29,6 +29,8 @@ symbols:
         meaning: the number of turns of a coil
       - scope: E1/08-sources-of-field
         meaning: the number of turns of a coil or a toroid
+      - scope: E1/10-faraday-law
+        meaning: the number of turns of a coil
       - scope: E1/11-inductance-ac
         meaning: the number of turns of a coil
   - latex: '\eta'
@@ -195,6 +197,9 @@ symbols:
   - latex: 'm'
     meaning: 'the magnetic moment of a loop, $IA$'
     volume: E1
+    local:
+      - scope: E1/10-faraday-law
+        meaning: the mass of a rod or a loop
   - latex: '\Gamma'
     macro: '\Gamma'
     meaning: the circulation round a closed curve
@@ -332,6 +337,9 @@ symbols:
     macro: '\Phi_B'
     meaning: the magnetic flux through all the turns of a coil
     volume: E1
+    local:
+      - scope: E1/10-faraday-law
+        meaning: the magnetic flux through a surface
   - latex: '\Phi_1'
     macro: '\Phi_1'
     meaning: the magnetic flux through one turn
@@ -355,6 +363,8 @@ symbols:
     concept: lr-circuit
     volume: E1
     local:
+      - scope: E1/10-faraday-law
+        meaning: a time constant
       - scope: M2
         meaning: the decay time of the energy of an oscillator
   - latex: 'I_\mathrm{f}'

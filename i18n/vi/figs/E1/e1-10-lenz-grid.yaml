@@ -1,0 +1,11 @@
+# The labels of figs/E1/e1-10-lenz-grid.py in Vietnamese.
+'$I$': '$I$'
+'N': 'N'
+'S': 'S'
+'$\mathbf{v}$': '$\mathbf{v}$'
+'$\mathbf{B}_\mathrm{ind}$': '$\mathbf{B}_\mathrm{ind}$'
+'(a)~N comes near': '(a)~N lại gần'
+'(b)~N goes away': '(b)~N ra xa'
+'(c)~S comes near': '(c)~S lại gần'
+'(d)~S goes away': '(d)~S ra xa'
+'Four panels in a grid. In each, a bar magnet hangs upright above a flat ring of wire, on its axis. In the first two the north pole is at the bottom, in the last two the south pole. An arrow beside the magnet shows it move down toward the ring in the first and third panels and up away from it in the second and fourth. A current arrow I goes round each ring. A dashed arrow on the axis for the induced field points up, down, down and up in the four panels.': 'Bốn hình xếp thành lưới. Trong mỗi hình, một thanh nam châm treo thẳng đứng phía trên một vòng dây phẳng, trên trục của vòng. Ở hai hình đầu cực bắc ở dưới, ở hai hình sau là cực nam. Một mũi tên bên cạnh nam châm cho thấy nó đi xuống lại gần vòng ở hình thứ nhất và thứ ba, và đi lên ra xa vòng ở hình thứ hai và thứ tư. Một mũi tên dòng điện I chạy quanh mỗi vòng. Một mũi tên nét đứt trên trục chỉ từ trường cảm ứng hướng lên, xuống, xuống và lên trong bốn hình.'

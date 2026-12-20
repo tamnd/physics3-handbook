@@ -1,0 +1,10 @@
+# The labels of figs/E1/e1-10-generator.py in Vietnamese.
+'$\theta$': '$\theta$'
+'N': 'N'
+'S': 'S'
+'$\mathbf{B}$': '$\mathbf{B}$'
+'$\hat{\mathbf{n}}$': '$\hat{\mathbf{n}}$'
+'$\omega$': '$\omega$'
+'slip rings': 'vành khuyên'
+'brushes': 'chổi quét'
+'A sketch of an AC generator. A north pole block on the left and a south pole block on the right have a field B pointing from left to right between them. A rectangular coil in the gap turns about a vertical axis, with a curved arrow omega at the top. Its normal n makes the angle theta with B. Below the coil, two slip rings on the shaft touch two brushes, which join a lamp outside.': 'Hình vẽ một máy phát điện xoay chiều. Một khối cực bắc ở bên trái và một khối cực nam ở bên phải tạo ra từ trường B hướng từ trái sang phải giữa chúng. Một cuộn dây hình chữ nhật trong khe quay quanh một trục thẳng đứng, với một mũi tên cong omega ở phía trên. Pháp tuyến n của nó hợp với B góc theta. Bên dưới cuộn dây, hai vành khuyên trên trục quay tiếp xúc với hai chổi quét, nối với một bóng đèn bên ngoài.'

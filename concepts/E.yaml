@@ -691,3 +691,51 @@
     vi: lực kháng từ
   home: E1/09-magnetism-in-matter/04-mmt-ferro
   prerequisites: [hysteresis]
+- id: electromagnetic-induction
+  term:
+    en: electromagnetic induction
+    vi: cảm ứng điện từ
+  home: E1/10-faraday-law/01-far-induction
+  prerequisites: [electric-current]
+- id: magnetic-flux
+  term:
+    en: magnetic flux
+    vi: từ thông
+  home: E1/10-faraday-law/01-far-induction
+  prerequisites: [electric-flux]
+- id: faradays-law
+  term:
+    en: Faraday's law
+    vi: định luật Faraday
+  home: E1/10-faraday-law/01-far-induction
+  prerequisites: [magnetic-flux, electromagnetic-induction]
+- id: lenzs-law
+  term:
+    en: Lenz's law
+    vi: định luật Lenz
+  forms:
+    en: [Lenz's rule]
+  home: E1/10-faraday-law/02-far-lenz
+  prerequisites: [faradays-law]
+- id: motional-emf
+  term:
+    en: motional emf
+    vi: suất điện động chuyển động
+  home: E1/10-faraday-law/03-far-motional
+  prerequisites: [faradays-law]
+- id: generator
+  term:
+    en: generator
+    vi: máy phát điện
+  forms:
+    en: [generators]
+  home: E1/10-faraday-law/03-far-motional
+  prerequisites: [faradays-law]
+- id: induced-electric-field
+  term:
+    en: induced electric field
+    vi: điện trường xoáy
+  forms:
+    en: [induced electric fields]
+  home: E1/10-faraday-law/04-far-induced-field
+  prerequisites: [faradays-law, electric-field]

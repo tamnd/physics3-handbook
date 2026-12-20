@@ -1229,6 +1229,81 @@
 
 # E1 Electricity and Magnetism, chapter 11
 
+- symbol: \mathcal{E}
+  name: electromotive force (emf)
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: E1/10-faraday-law
+- symbol: \Phi_B
+  name: magnetic flux
+  dim: M L^2 T^-2 I^-1
+  unit: Wb
+  home: E1/10-faraday-law
+- symbol: I
+  name: electric current
+  dim: I
+  unit: A
+  home: E1/10-faraday-law
+- symbol: R
+  name: resistance
+  dim: M L^2 T^-3 I^-2
+  unit: ohm
+  home: E1/10-faraday-law
+- symbol: N
+  name: number of turns of a coil
+  dim: 1
+  unit: 1
+  home: E1/10-faraday-law
+- symbol: \tau
+  name: time constant
+  dim: T
+  unit: s
+  home: E1/10-faraday-law
+- symbol: n
+  name: number of turns per length
+  dim: L^-1
+  unit: m^-1
+  home: E1/10-faraday-law
+- symbol: a
+  name: side of a square loop
+  dim: L
+  unit: m
+  home: E1/10-faraday-law
+- symbol: L
+  name: length of a rod
+  dim: L
+  unit: m
+  home: E1/10-faraday-law
+- symbol: p
+  name: momentum
+  dim: M L T^-1
+  unit: kg m/s
+  home: E1/10-faraday-law
+- symbol: m
+  name: mass
+  dim: M
+  unit: kg
+  home: E1/10-faraday-law
+- symbol: K
+  name: kinetic energy
+  dim: M L^2 T^-2
+  unit: J
+  home: E1/10-faraday-law
+- symbol: c
+  name: speed of light
+  dim: L T^-1
+  unit: m/s
+  home: E1/10-faraday-law
+- symbol: \omega
+  name: angular speed of a coil
+  dim: T^-1
+  unit: rad/s
+  home: E1/10-faraday-law
+- symbol: P
+  name: power
+  dim: M L^2 T^-3
+  unit: W
+  home: E1/10-faraday-law
 - symbol: L
   name: self-inductance
   dim: M L^2 T^-2 I^-2

@@ -1,0 +1,9 @@
+# The labels of figs/E1/e1-10-rod-rails.py in Vietnamese.
+'$\mathbf{B}$': '$\mathbf{B}$'
+'$R$': '$R$'
+'$I$': '$I$'
+'$\mathbf{v}$': '$\mathbf{v}$'
+'$\mathbf{F}$': '$\mathbf{F}$'
+'$\ell$': '$\ell$'
+'$x$': '$x$'
+'A top view of two horizontal rails joined at the left end by a resistor R. A vertical rod lies across the rails and moves to the right at the speed v. Crosses show a uniform field into the page, and the area of the circuit between the resistor and the rod is shaded. Current arrows go up the rod, left along the upper rail, down through the resistor and right along the lower rail. A force F on the rod points to the left. The rail spacing is marked l and the distance from the resistor to the rod x.': 'Hình nhìn từ trên xuống của hai thanh ray nằm ngang được nối ở đầu bên trái bằng một điện trở R. Một thanh kim loại thẳng đứng nằm vắt ngang hai thanh ray và chuyển động sang phải với tốc độ v. Các dấu chéo chỉ một từ trường đều hướng vào trang, và diện tích của mạch giữa điện trở và thanh kim loại được tô màu. Các mũi tên dòng điện đi lên trong thanh kim loại, sang trái dọc thanh ray trên, đi xuống qua điện trở và sang phải dọc thanh ray dưới. Một lực F lên thanh kim loại hướng sang trái. Khoảng cách giữa hai thanh ray được ghi là l và khoảng cách từ điện trở tới thanh kim loại là x.'
