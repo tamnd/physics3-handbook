@@ -1,7 +1,7 @@
 ---
 title: Phép thử Mặt Trăng
 source: content/M1-mechanics/11-gravitation/01-moon-test.md
-source_hash: "189e0a8e"
+source_hash: "0abb3e13"
 translator: agent:m1ch11
 reviewed_by: ""
 ---
@@ -12,9 +12,13 @@ Quỹ đạo của Mặt Trăng gần như là một đường tròn. Vì thế 
 
 ## Gia tốc của Mặt Trăng
 
-Khoảng cách trung bình từ tâm Trái Đất đến tâm Mặt Trăng là $r = \qty{3.844e8}{m}$ [@williams2024]. Mặt Trăng đi hết một vòng quanh Trái Đất, đo so với các ngôi sao, trong $T = \qty{27.3217}{d}$. Đó là [tháng thiên văn]{.idx}. Tháng của các tuần trăng, từ một lần trăng non đến lần sau, dài hơn, bằng 29,5 ngày. Lí do là trong cùng thời gian đó Trái Đất chuyển động trên quỹ đạo của chính nó, nên Mặt Trời không phải là một mốc cố định. Với tháng thiên văn, @eq:moon-acceleration cho
+Khoảng cách trung bình từ tâm Trái Đất đến tâm Mặt Trăng là $r = \qty{3.844e8}{m}$ [@williams2024]. Mặt Trăng đi hết một vòng quanh Trái Đất, đo so với các ngôi sao, trong $T = \qty{27.3217}{d}$. Đó là [tháng thiên văn]{.idx}. Tháng của các tuần trăng, từ một lần trăng non đến lần sau, dài hơn, bằng 29,5 ngày. Lí do là trong cùng thời gian đó Trái Đất chuyển động trên quỹ đạo của chính nó, nên Mặt Trời không phải là một mốc cố định. @fig:sidereal-month minh hoạ điều này. Với tháng thiên văn, @eq:moon-acceleration cho
 $$ a_\text{Moon} = \frac{4\pi^2 \times \qty{3.844e8}{m}}{(\qty{27.3217}{d})^2} = \qty{2.72e-3}{m/s^2} . $$
 Đó là một gia tốc nhỏ. Xét một vật lúc đầu không có vận tốc theo phương nối với Trái Đất. Trong một phút, nó rơi về phía Trái Đất một quãng $\tfrac12 a t^2 = \qty{4.90}{m}$, chính là khoảng hở trên @fig:moon-falls.
+
+::: figure fig:sidereal-month {fig=m1-11-sidereal-month width=0.85 alt="A view from above, not to scale: the Sun in the middle, and an arc of the orbit of the Earth. At t = 0 the Moon lies between the Earth and the Sun: a new Moon. After 27.3 days the Earth has moved 26.9 degrees along its orbit. The Moon points again to the same far star, but it is not yet on the line to the Sun: it must turn 26.9 degrees more. The next new Moon comes after 29.5 days."}
+Tháng thiên văn và tháng của các tuần trăng, nhìn từ trên xuống, không theo tỉ lệ. Trong 27,3 ngày, Mặt Trăng quay một vòng so với các ngôi sao, nhưng trong cùng thời gian đó Trái Đất đi được $26{,}9^\circ$ trên quỹ đạo của nó. Mặt Trăng phải quay thêm $26{,}9^\circ$ nữa mới lại nằm giữa Trái Đất và Mặt Trời, nên lần trăng non tiếp theo đến sau 29,5 ngày.
+:::
 
 Gia tốc của một quả táo gần mặt đất là $g$, khoảng \qty{9.8}{m/s^2}. Tỉ số của hai gia tốc là
 $$ \frac{g}{a_\text{Moon}} \approx 3600 . $$
@@ -44,7 +48,11 @@ Hai giá trị sai khác nhau chưa đến một phần trăm.
 *Kiểm tra.* Tỉ số $g/a$ phải gần bằng $60^2 = 3600$. Ở đây nó bằng $9{,}80/0{,}00271 = 3{,}62 \times 10^3$.
 :::
 
-Vì sao các giá trị không khớp nhau hoàn toàn? Số liệu chính xác đến nhiều chữ số, tốt hơn mức một phần trăm rất nhiều. Lí do là Trái Đất không đứng yên. Mặt Trăng hút Trái Đất như Trái Đất hút Mặt Trăng, và cả hai chuyển động quanh khối tâm chung của chúng. Chương 12 cho thấy khi đó gia tốc của Mặt Trăng so với Trái Đất là $G(M + m)/r^2$. Ở đây $m$ là khối lượng của Mặt Trăng, bằng một phần tám mươi mốt khối lượng Trái Đất. Điều đó làm giá trị dự đoán tăng thêm 1,2 phần trăm. Mặt Trời cũng hút cả hai vật, và nó làm quỹ đạo của Mặt Trăng thay đổi một chút. Newton biết cả hai hiệu chỉnh này và đã bàn về chúng trong *Principia*.
+Vì sao các giá trị không khớp nhau hoàn toàn? Số liệu chính xác đến nhiều chữ số, tốt hơn mức một phần trăm rất nhiều. Lí do là Trái Đất không đứng yên. Mặt Trăng hút Trái Đất như Trái Đất hút Mặt Trăng, và cả hai chuyển động quanh khối tâm chung của chúng. Chương 12 cho thấy khi đó gia tốc của Mặt Trăng so với Trái Đất là $G(M + m)/r^2$. Ở đây $m$ là khối lượng của Mặt Trăng, bằng một phần tám mươi mốt khối lượng Trái Đất. Điều đó làm giá trị dự đoán tăng thêm 1,2 phần trăm. Mặt Trời cũng hút cả hai vật, và nó làm quỹ đạo của Mặt Trăng thay đổi một chút. Newton biết cả hai hiệu chỉnh này và đã bàn về chúng trong *Principia*. @fig:moon-test-correction cho thấy giá trị đo được và hai giá trị dự đoán.
+
+::: figure fig:moon-test-correction {fig=m1-11-moon-test-correction width=1.0 alt="(a) The Earth as a disc, with the common centre of mass C of the Earth and the Moon inside it, 4670 kilometres from the centre of the Earth. A dashed circle about C is the path of the centre of the Earth. The Moon is to the right, at 60.3 Earth radii, not to scale. (b) Three values of the acceleration of the Moon, in units of 0.001 metres per second squared: measured from the orbit, 2.723; predicted with the Earth fixed, GM over r squared, 2.698, 0.9 percent low; predicted with the Earth free to move, G times M plus m over r squared, 2.731, 1.2 percent higher and 0.3 percent above the measured value."}
+Vì sao phép thử Mặt Trăng không khớp hoàn toàn. (a) Trái Đất và Mặt Trăng cùng chuyển động quanh khối tâm chung C. Điểm này cách tâm Trái Đất 4670 km, nằm bên trong Trái Đất. (b) Giá trị dự đoán $GM/r^2$ nhỏ hơn 0,9 phần trăm so với gia tốc đo được $4\pi^2 r/T^2$. Giá trị dự đoán $G(M + m)/r^2$ lớn hơn 1,2 phần trăm, cao hơn giá trị đo được 0,3 phần trăm. Phần lớn chênh lệch còn lại đến từ lực hút của Mặt Trời.
+:::
 
 ## Định luật nghịch đảo bình phương từ số liệu
 

@@ -1,7 +1,7 @@
 ---
 title: Cân Trái Đất
 source: content/M1-mechanics/11-gravitation/06-cavendish.md
-source_hash: "dddc509e"
+source_hash: "3bae0d08"
 translator: agent:m1ch11
 reviewed_by: ""
 ---
@@ -33,16 +33,24 @@ rồi giải ra $G$:
 $$ G = \frac{2\pi^2 L r^2\,\theta}{M\,T^2} . $$ {#eq:cavendish-g}
 :::
 
-Khối lượng $m$ của các quả cầu nhỏ bị triệt tiêu, cũng như khối lượng của một vật rơi bị triệt tiêu khỏi gia tốc của nó. @eq:cavendish-g bỏ qua hai hiệu ứng nhỏ hơn mà Cavendish đã hiệu chỉnh: lực hút của mỗi quả cầu lớn lên quả cầu nhỏ ở đầu xa của thanh, và lực hút của các quả cầu lớn lên thanh và vỏ hộp.
+Khối lượng $m$ của các quả cầu nhỏ bị triệt tiêu, cũng như khối lượng của một vật rơi bị triệt tiêu khỏi gia tốc của nó. @eq:cavendish-g bỏ qua hai hiệu ứng nhỏ hơn mà Cavendish đã hiệu chỉnh: lực hút của mỗi quả cầu lớn lên quả cầu nhỏ ở đầu xa của thanh, và lực hút của các quả cầu lớn lên thanh và vỏ hộp. @fig:cavendish-far-ball vẽ hiệu ứng thứ nhất theo đúng tỉ lệ.
+
+::: figure fig:cavendish-far-ball {fig=m1-11-cavendish-far-ball width=1 alt="A plan of the torsion balance to scale: a rod 1.86 metres long with a small ball at each end. A large ball sits 0.225 metres from each small ball, on opposite sides. An arrow at each small ball points to the near large ball, at right angles to the rod. A dashed line goes from the left small ball to the far large ball, 1.87 metres away, at 6.9 degrees to the rod. A short arrow along it marks the far pull, 0.014 F."}
+Sơ đồ nhìn từ trên xuống của chiếc cân trong @ex:cavendish-twist, đúng tỉ lệ: thanh có $L = \qty{1.86}{m}$, các quả cầu nhỏ đường kính \qty{5}{cm} và các quả cầu lớn đường kính \qty{30}{cm}, và $r = \qty{0.225}{m}$. Mỗi quả cầu lớn hút quả cầu nhỏ ở gần nó với lực $F$ vuông góc với thanh. Nó cũng hút quả cầu nhỏ ở đầu xa, cách một khoảng $d = \qty{1.87}{m}$. Lực hút ở xa này bằng $(r/d)^2F = 0{,}014F$, hợp với thanh một góc $6{,}9^\circ$. Chỉ thành phần vuông góc với thanh của nó, $(r/d)^3F$, tạo ra mômen lực, theo chiều ngược lại. Vì thế lực hút ở xa làm mômen lực nhỏ đi 0,17 phần trăm. Các mũi tên cho hướng, không cho độ lớn.
+:::
 
 ::: example ex:cavendish-twist (Thanh quay được bao xa)
 Lấy các số liệu cỡ chiếc cân của Cavendish: $L = \qty{1.86}{m}$, $r = \qty{0.225}{m}$, $M = \qty{158}{kg}$, và chu kì $T = \qty{420}{s}$, tức 7 phút. Tìm độ lệch $\theta$ mà @eq:cavendish-g dự đoán với $G = \const[3]{G}$, và quãng đường mà một đầu thanh dịch chuyển.
 
 *Lời giải.* Giải @eq:cavendish-g ra $\theta$:
 $$ \theta = \frac{G M T^2}{2\pi^2 L r^2} = \qty{1.00e-3}{rad} , $$
-khoảng $0{,}06^\circ$. Đầu thanh, cách sợi dây $L/2$, dịch chuyển một đoạn $s = \theta L/2 = \qty{0.93}{mm}$.
+khoảng $0{,}06^\circ$. Đầu thanh, cách sợi dây $L/2$, dịch chuyển một đoạn $s = \theta L/2 = \qty{0.93}{mm}$. @fig:cavendish-swing cho thấy thanh chuyển động thế nào với các số liệu này.
 
 *Kiểm tra.* Một dịch chuyển chưa đến một milimét ở đầu một thanh dài gần hai mét là nhỏ, nhưng không khó đọc bằng một thang chia và một kính thiên văn. Chu kì dài làm điều này khả thi: theo @eq:cavendish-g, $\theta$ tăng theo $T^2$, nên một sợi dây mềm hơn cho độ lệch lớn hơn. Cái giá phải trả là thanh cần nhiều phút mới ổn định, và trong thời gian đó các dòng không khí nhỏ hay sự thay đổi nhiệt độ làm nó dịch chuyển.
+:::
+
+::: figure fig:cavendish-swing {fig=m1-11-cavendish-swing width=1 alt="A graph of the angle of the rod, in milliradians, against the time in minutes. Before time zero the rod rests at plus 1. At time zero the large balls move to the other side. The rod then swings between plus 1 and minus 3, about a new rest position at minus 1, with a period of 7 minutes. Dashed lines mark the two rest positions, 2 theta apart."}
+Góc quay của thanh theo thời gian, với các số liệu của @ex:cavendish-twist: $\theta = \qty{1.00e-3}{rad}$ và $T = \qty{420}{s}$. Trước $t = 0$, thanh đứng yên ở $+\theta$. Tại $t = 0$, các quả cầu lớn được chuyển sang phía bên kia, và vị trí cân bằng chuyển đến $-\theta$. Thanh dao động quanh vị trí cân bằng mới, giữa $+\theta$ và $-3\theta$. Điểm giữa của các điểm quay đầu cho vị trí cân bằng, và thời gian giữa hai đỉnh liên tiếp cho $T$. Độ biến thiên của vị trí cân bằng là $2\theta$. Hình vẽ bỏ qua sự tắt dần của dao động.
 :::
 
 ## Khối lượng riêng của Trái Đất

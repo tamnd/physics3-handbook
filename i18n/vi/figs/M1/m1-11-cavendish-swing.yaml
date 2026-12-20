@@ -1,0 +1,6 @@
+# The labels of figs/M1/m1-11-cavendish-swing.py in Vietnamese.
+'first rest position': 'vị trí cân bằng đầu'
+'new rest position': 'vị trí cân bằng mới'
+'large balls moved': 'chuyển các quả cầu lớn'
+'A graph of the angle of the rod, in milliradians, against the time in minutes. Before time zero the rod rests at plus 1. At time zero the large balls move to the other side. The rod then swings between plus 1 and minus 3, about a new rest position at minus 1, with a period of 7 minutes. Dashed lines mark the two rest positions, 2 theta apart.': 'Đồ thị góc quay của thanh, tính bằng miliradian, theo thời gian tính bằng phút. Trước thời điểm không, thanh đứng yên ở cộng 1. Tại thời điểm không, các quả cầu lớn được chuyển sang phía bên kia. Sau đó thanh dao động giữa cộng 1 và trừ 3, quanh một vị trí cân bằng mới ở trừ 1, với chu kì 7 phút. Các đường nét đứt đánh dấu hai vị trí cân bằng, cách nhau 2 theta.'
+'$\theta/\mathrm{mrad}$': '$\theta/\mathrm{mrad}$'

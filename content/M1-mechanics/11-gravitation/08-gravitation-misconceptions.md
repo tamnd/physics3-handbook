@@ -29,5 +29,9 @@ The Earth and the orbit of the International Space Station, \qty{420}{km} above 
 :::
 
 ::: misconception mis:earth-pulls-moon-harder (The Earth pulls the Moon harder than the Moon pulls the Earth)
-"The Earth is 81 times as heavy as the Moon, so its pull on the Moon is larger." The two pulls are an interaction pair of the third law. So they have the same size, $GM_\oplus m_\text{M}/r^2$ (@law:gravitation, @sec:law-of-gravitation). Their effects differ: the same force gives the Moon an acceleration 81 times that of the Earth, because the Moon has 81 times less mass. The Earth does move, on a small circle about the centre of mass of the pair (Chapter 12).
+"The Earth is 81 times as heavy as the Moon, so its pull on the Moon is larger." The two pulls are an interaction pair of the third law. So they have the same size, $GM_\oplus m_\text{M}/r^2$ (@law:gravitation, @sec:law-of-gravitation). Their effects differ: the same force gives the Moon an acceleration 81 times that of the Earth, because the Moon has 81 times less mass. @fig:earth-moon-pair shows the wrong picture and the right one. The Earth does move, on a small circle about the centre of mass of the pair (Chapter 12).
+:::
+
+::: figure fig:earth-moon-pair {fig=m1-11-earth-moon-pair width=1 alt="Two rows, each with the Earth on the left and the smaller Moon on the right. (a) Wrong: a long arrow on the Moon toward the Earth and a short arrow on the Earth toward the Moon. (b) Right: the two arrows F have the same length. Under the Moon its acceleration is 2.70 times 10 to the minus 3 metres per second squared, and under the Earth 3.32 times 10 to the minus 5, 81 times less."}
+The pulls between the Earth and the Moon, wrong and right. The sizes of the two bodies are to scale; the distance is not. (a) Wrong: the pull on the Moon drawn larger. (b) Right: the two pulls are an interaction pair of the same size, $F = GM_\oplus m_\text{M}/r^2 = \qty{1.98e20}{N}$. The same force gives the Moon an acceleration 81 times that of the Earth.
 :::
