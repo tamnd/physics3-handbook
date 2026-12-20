@@ -849,6 +849,56 @@ entries:
     vi: tinh vân
     home: M1
     source: university textbooks
+  # M2, chapter 6
+  - en: wavelength
+    vi: bước sóng
+    home: M2
+    source: GDPT 2018
+  - en: wave speed
+    vi: tốc độ truyền sóng
+    home: M2
+    source: GDPT 2018
+  - en: transverse wave
+    vi: sóng ngang
+    home: M2
+    source: GDPT 2018
+  - en: longitudinal wave
+    vi: sóng dọc
+    home: M2
+    source: GDPT 2018
+  - en: harmonic wave
+    vi: sóng điều hoà
+    home: M2
+    source: university textbooks
+    note: a wave whose shape is a cosine
+  - en: continuum limit
+    vi: giới hạn liên tục
+    home: M2
+    source: university textbooks
+    note: the limit of a chain of beads whose spacing goes to zero
+  - en: "d'Alembert's solution"
+    vi: "nghiệm d'Alembert"
+    home: M2
+    source: university textbooks
+  - en: wave number
+    vi: số sóng
+    home: M2
+    source: university textbooks
+    note: k = 2 pi/lambda, in rad/m
+  - en: mass per length
+    vi: mật độ khối lượng dài
+    home: M2
+    source: university textbooks
+    note: mu of a string, in kg/m
+  - en: second difference
+    vi: sai phân bậc hai
+    home: M2
+    source: university textbooks
+  - en: characteristics
+    vi: đường đặc trưng
+    home: M2
+    source: university textbooks
+    note: the lines x - vt = const and x + vt = const of the wave equation
   # M2, chapter 10
   - en: dispersion
     vi: tán sắc

@@ -1,0 +1,4 @@
+# The labels of figs/M2/m2-06-exr-read.py in Vietnamese.
+'(a)~at $t = 0$': '(a)~tại $t = 0$'
+'(b)~at $x = 0$': '(b)~tại $x = 0$'
+'(a) The displacement y in centimetres against the place x in metres at the time zero, from 0 to 1.6 metres, with a fine grid. A sine curve starts at zero, rises to 1.5 centimetres at 0.2 metres, and repeats every 0.8 metres. (b) The displacement at the place zero against the time t in seconds, from 0 to 0.4 seconds. A sine curve starts at zero, rises to 1.5 centimetres at 0.05 seconds, and repeats every 0.2 seconds.': '(a) Độ dịch chuyển y tính bằng xentimét theo vị trí x tính bằng mét tại thời điểm không, từ 0 đến 1,6 mét, với một lưới mịn. Một đường sin bắt đầu tại không, tăng tới 1,5 xentimét tại 0,2 mét, và lặp lại sau mỗi 0,8 mét. (b) Độ dịch chuyển tại vị trí không theo thời gian t tính bằng giây, từ 0 đến 0,4 giây. Một đường sin bắt đầu tại không, tăng tới 1,5 xentimét tại 0,05 giây, và lặp lại sau mỗi 0,2 giây.'

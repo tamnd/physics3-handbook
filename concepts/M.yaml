@@ -1241,31 +1241,34 @@
 - id: continuum-limit
   term:
     en: continuum limit
-  home: M2/06-wave-equation
+    vi: giới hạn liên tục
+  home: M2/06-wave-equation/01-weq-continuum
   prerequisites: [stiffness-matrix]
 - id: wave-equation
   term:
     en: wave equation
     vi: phương trình sóng
-  home: M2/06-wave-equation
+  home: M2/06-wave-equation/01-weq-continuum
   prerequisites: [continuum-limit, tension]
 - id: wave-speed
   term:
     en: wave speed
     vi: tốc độ truyền sóng
-  home: M2/06-wave-equation
+  home: M2/06-wave-equation/02-weq-string
   prerequisites: [wave-equation]
 - id: dalembert-solution
   term:
     en: "d'Alembert's solution"
-  home: M2/06-wave-equation
+    vi: "nghiệm d'Alembert"
+  home: M2/06-wave-equation/03-weq-dalembert
   prerequisites: [wave-equation]
 - id: harmonic-wave
   term:
     en: harmonic wave
+    vi: sóng điều hoà
   forms:
     en: [harmonic waves]
-  home: M2/06-wave-equation
+  home: M2/06-wave-equation/04-weq-harmonic
   prerequisites: [wave-equation, wave-number]
 - id: wavelength
   term:
@@ -1273,7 +1276,7 @@
     vi: bước sóng
   forms:
     en: [wavelengths]
-  home: M2/06-wave-equation
+  home: M2/06-wave-equation/04-weq-harmonic
   prerequisites: [harmonic-wave]
 - id: transverse-wave
   term:
@@ -1281,7 +1284,7 @@
     vi: sóng ngang
   forms:
     en: [transverse waves]
-  home: M2/06-wave-equation
+  home: M2/06-wave-equation/02-weq-string
   prerequisites: [wave-speed]
 - id: longitudinal-wave
   term:
@@ -1289,7 +1292,7 @@
     vi: sóng dọc
   forms:
     en: [longitudinal waves]
-  home: M2/06-wave-equation
+  home: M2/06-wave-equation/02-weq-string
   prerequisites: [wave-speed]
 - id: wave-energy-density
   term:

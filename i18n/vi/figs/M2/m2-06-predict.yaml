@@ -1,0 +1,8 @@
+# The labels of figs/M2/m2-06-predict.py in Vietnamese.
+'tall': 'cao'
+'low': 'thấp'
+'slow': 'chậm'
+'fast': 'nhanh'
+'(a)~two heights': '(a)~hai độ cao'
+'(b)~two shakes': '(b)~hai lần rung'
+'Two drawings of a rope that ends at a wall on the right. (a) A tall pulse and a low pulse of the same width on the same rope, both moving to the right. (b) Two ropes whose left ends were moved up and down once, one slowly and one quickly; the slow motion made a wide pulse and the quick motion a narrow one.': 'Hai hình vẽ một sợi dây có đầu bên phải gắn vào tường. (a) Một xung cao và một xung thấp có cùng bề rộng trên cùng một sợi dây, cả hai chuyển động sang phải. (b) Hai sợi dây có đầu bên trái được đưa lên xuống một lần, một lần chậm và một lần nhanh; chuyển động chậm tạo ra một xung rộng và chuyển động nhanh tạo ra một xung hẹp.'

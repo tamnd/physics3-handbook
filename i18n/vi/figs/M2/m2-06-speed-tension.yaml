@@ -1,0 +1,5 @@
+# The labels of figs/M2/m2-06-speed-tension.py in Vietnamese.
+'guitar string': 'dây đàn ghi ta'
+'lab rope': 'dây thực hành'
+'heavy rope': 'dây nặng'
+'A graph of the wave speed against the tension, both on logarithmic scales from 1 to 1000 newtons and from 1 to 3000 metres per second. Three parallel straight lines rise to the right: the guitar string at the top, the lab rope in the middle, and the heavy rope at the bottom. A dot on the top line marks the guitar string at 70 newtons, and a dot on the bottom line marks the heavy rope at 10 metres per second.': 'Đồ thị tốc độ truyền sóng theo lực căng, cả hai trên thang lôga, từ 1 đến 1000 niutơn và từ 1 đến 3000 mét trên giây. Ba đường thẳng song song đi lên về bên phải: dây đàn ghi ta ở trên cùng, dây thừng của bài thực hành ở giữa, và dây thừng nặng ở dưới cùng. Một chấm trên đường trên cùng đánh dấu dây đàn ghi ta ở 70 niutơn, và một chấm trên đường dưới cùng đánh dấu dây thừng nặng ở 10 mét trên giây.'
