@@ -8,9 +8,13 @@ The orbit of the Moon is almost a circle. So @eq:moon-acceleration gives the acc
 
 ## The acceleration of the Moon
 
-The mean distance from the centre of the Earth to the centre of the Moon is $r = \qty{3.844e8}{m}$ [@williams2024]. The Moon goes once around the Earth, measured against the stars, in $T = \qty{27.3217}{d}$. This is the [sidereal month]{.idx}. The month of the phases, from one new Moon to the next, is longer, 29.5 days. The reason is that the Earth moves along its own orbit in the same time, so the Sun is no fixed mark. With the sidereal month, @eq:moon-acceleration gives
+The mean distance from the centre of the Earth to the centre of the Moon is $r = \qty{3.844e8}{m}$ [@williams2024]. The Moon goes once around the Earth, measured against the stars, in $T = \qty{27.3217}{d}$. This is the [sidereal month]{.idx}. The month of the phases, from one new Moon to the next, is longer, 29.5 days. The reason is that the Earth moves along its own orbit in the same time, so the Sun is no fixed mark. @fig:sidereal-month shows this. With the sidereal month, @eq:moon-acceleration gives
 $$ a_\text{Moon} = \frac{4\pi^2 \times \qty{3.844e8}{m}}{(\qty{27.3217}{d})^2} = \qty{2.72e-3}{m/s^2} . $$
 That is a small acceleration. In one minute, a body that starts with no velocity along the line to the Earth falls $\tfrac12 a t^2 = \qty{4.90}{m}$ toward it, the gap of @fig:moon-falls.
+
+::: figure fig:sidereal-month {fig=m1-11-sidereal-month width=0.85 alt="A view from above, not to scale: the Sun in the middle, and an arc of the orbit of the Earth. At t = 0 the Moon lies between the Earth and the Sun: a new Moon. After 27.3 days the Earth has moved 26.9 degrees along its orbit. The Moon points again to the same far star, but it is not yet on the line to the Sun: it must turn 26.9 degrees more. The next new Moon comes after 29.5 days."}
+The sidereal month and the month of the phases, seen from above and not to scale. In 27.3 days the Moon turns once relative to the stars, but in the same time the Earth moves $26.9^\circ$ along its orbit. The Moon must turn $26.9^\circ$ more before it is again between the Earth and the Sun, so the next new Moon comes after 29.5 days.
+:::
 
 The acceleration of an apple near the ground is $g$, about \qty{9.8}{m/s^2}. The ratio of the two accelerations is
 $$ \frac{g}{a_\text{Moon}} \approx 3600 . $$
@@ -40,7 +44,11 @@ The two values differ by less than one percent.
 *Check.* The ratio $g/a$ must be close to $60^2 = 3600$. Here it is $9.80/0.00271 = 3.62 \times 10^3$.
 :::
 
-Why do the values not agree exactly? The data are good to many more digits than one percent. The reason is that the Earth does not stay at rest. The Moon pulls the Earth as the Earth pulls the Moon, and both move around their common centre of mass. Chapter 12 shows that the acceleration of the Moon relative to the Earth is then $G(M + m)/r^2$, where $m$ is the mass of the Moon, one eighty-first of the mass of the Earth. That raises the prediction by 1.2 percent. The Sun pulls both bodies too, and it changes the orbit of the Moon a little. Newton knew both corrections and discussed them in the *Principia*.
+Why do the values not agree exactly? The data are good to many more digits than one percent. The reason is that the Earth does not stay at rest. The Moon pulls the Earth as the Earth pulls the Moon, and both move around their common centre of mass. Chapter 12 shows that the acceleration of the Moon relative to the Earth is then $G(M + m)/r^2$, where $m$ is the mass of the Moon, one eighty-first of the mass of the Earth. That raises the prediction by 1.2 percent. The Sun pulls both bodies too, and it changes the orbit of the Moon a little. Newton knew both corrections and discussed them in the *Principia*. @fig:moon-test-correction shows the measured value and the two predictions.
+
+::: figure fig:moon-test-correction {fig=m1-11-moon-test-correction width=1.0 alt="(a) The Earth as a disc, with the common centre of mass C of the Earth and the Moon inside it, 4670 kilometres from the centre of the Earth. A dashed circle about C is the path of the centre of the Earth. The Moon is to the right, at 60.3 Earth radii, not to scale. (b) Three values of the acceleration of the Moon, in units of 0.001 metres per second squared: measured from the orbit, 2.723; predicted with the Earth fixed, GM over r squared, 2.698, 0.9 percent low; predicted with the Earth free to move, G times M plus m over r squared, 2.731, 1.2 percent higher and 0.3 percent above the measured value."}
+Why the Moon test does not agree exactly. (a) The Earth and the Moon both move around their common centre of mass C. It is 4670 km from the centre of the Earth, inside the Earth. (b) The prediction $GM/r^2$ is 0.9 percent less than the measured acceleration $4\pi^2 r/T^2$. The prediction $G(M + m)/r^2$ is 1.2 percent larger, 0.3 percent above the measured value. Most of the remaining difference comes from the pull of the Sun.
+:::
 
 ## The inverse square from the data
 

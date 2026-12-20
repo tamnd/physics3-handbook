@@ -1,0 +1,9 @@
+# The labels of figs/M1/m1-11-sidereal-month.py in Vietnamese.
+'Sun': 'Mặt Trời'
+'Earth': 'Trái Đất'
+'Moon': 'Mặt Trăng'
+'new Moon': 'trăng non'
+'to a far star': 'tới một ngôi sao xa'
+'to the same star': 'tới cùng ngôi sao đó'
+'not to scale': 'không theo tỉ lệ'
+'A view from above, not to scale: the Sun in the middle, and an arc of the orbit of the Earth. At t = 0 the Moon lies between the Earth and the Sun: a new Moon. After 27.3 days the Earth has moved 26.9 degrees along its orbit. The Moon points again to the same far star, but it is not yet on the line to the Sun: it must turn 26.9 degrees more. The next new Moon comes after 29.5 days.': 'Nhìn từ trên xuống, không theo tỉ lệ: Mặt Trời ở giữa, và một cung quỹ đạo của Trái Đất. Lúc t = 0, Mặt Trăng nằm giữa Trái Đất và Mặt Trời: trăng non. Sau 27,3 ngày, Trái Đất đã đi được 26,9 độ trên quỹ đạo của nó. Mặt Trăng lại hướng về cùng ngôi sao xa đó, nhưng nó chưa nằm trên đường thẳng tới Mặt Trời: nó phải quay thêm 26,9 độ. Lần trăng non tiếp theo đến sau 29,5 ngày.'

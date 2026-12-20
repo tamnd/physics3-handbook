@@ -1,7 +1,7 @@
 ---
 title: Định lý vỏ cầu
 source: content/M1-mechanics/11-gravitation/03-shell-theorem.md
-source_hash: "93652798"
+source_hash: "16550a97"
 translator: agent:m1ch11
 reviewed_by: ""
 ---
@@ -105,7 +105,11 @@ $$ F_x = -\frac{m g_\text{s}}{R}\,x . $$ {#eq:tunnel-force}
 $$ \omega = \sqrt{\frac{g_\text{s}}{R}} , \qquad T = 2\pi\sqrt{\frac{R}{g_\text{s}}} . $$ {#eq:tunnel-period}
 Lực hút lớn nhất ở hai đầu đường hầm và bằng không ở tâm. Quả bóng tăng tốc suốt quãng đường đến tâm, đi qua tâm với tốc độ lớn nhất, rồi chậm dần và dừng lại ở đầu bên kia. Sau đó nó quay trở lại. Không có ma sát, nó chuyển động qua lại mãi mãi.
 
-Một đường hầm không đi qua tâm cũng cho cùng chu kì. Gọi $d$ là khoảng cách từ tâm đến đường hầm, và $x$ là vị trí dọc theo đường hầm tính từ điểm giữa của nó. Trường hướng về tâm với độ lớn $g_\text{s} r/R$. Thành phần của nó dọc theo đường hầm là $g_\text{s} (r/R)(x/r) = g_\text{s} x/R$, giống như trong @eq:tunnel-force. Thành đường hầm chịu thành phần vuông góc với đường hầm. Vậy mọi đường hầm thẳng xuyên qua một Trái Đất đồng nhất đều cho cùng một thời gian đi qua, dù chúng dài hay ngắn. @fig:tunnel-through-earth vẽ một đường hầm như vậy.
+Một đường hầm không đi qua tâm cũng cho cùng chu kì. Gọi $d$ là khoảng cách từ tâm đến đường hầm, và $x$ là vị trí dọc theo đường hầm tính từ điểm giữa của nó. Trường hướng về tâm với độ lớn $g_\text{s} r/R$. Thành phần của nó dọc theo đường hầm là $g_\text{s} (r/R)(x/r) = g_\text{s} x/R$, giống như trong @eq:tunnel-force. @fig:tunnel-components vẽ hai thành phần của trường. Thành đường hầm chịu thành phần vuông góc với đường hầm. Vậy mọi đường hầm thẳng xuyên qua một Trái Đất đồng nhất đều cho cùng một thời gian đi qua, dù chúng dài hay ngắn. @fig:tunnel-through-earth vẽ một đường hầm như vậy.
+
+::: figure fig:tunnel-components {fig=m1-11-tunnel-components width=1.0 alt="(a) A cross-section of the Earth with a straight tunnel at the distance d above the centre O. A ball at the point P in the tunnel, at the distance x from the middle M of the tunnel and r from the centre. The field at P, g s r over R, points to the centre. Drawn with the length R for g s, it is the arrow from P to O, the sum of the arrow from P to M along the tunnel, g s x over R, and the arrow from M to O across it, g s d over R. (b) A graph of the position along the tunnel, in units of R, against the time in minutes, for three tunnels at d = 0, 0.6 R and 0.8 R. The three cosine curves have different heights, but each reaches the far end after 42.2 minutes."}
+Trường hấp dẫn trong một đường hầm không đi qua tâm. (a) Trường tại P hướng về tâm O. Thành phần của nó dọc theo đường hầm, $g_\text{s} x/R$, chỉ phụ thuộc vào khoảng cách $x$ tới điểm giữa M, giống như trong một đường hầm qua tâm. Thành đường hầm chịu thành phần vuông góc với đường hầm. (b) Vị trí dọc theo đường hầm theo thời gian, cho ba đường hầm. Biên độ khác nhau, nhưng mỗi quả bóng đều đến đầu bên kia sau 42,2 phút.
+:::
 
 ::: example ex:tunnel-period (Đường hầm xuyên qua một Trái Đất đồng nhất)
 Xét một Trái Đất đồng nhất với $R = \qty{6.371e6}{m}$ và $g_\text{s} = \qty{9.82}{m/s^2}$. Tìm thời gian rơi qua đường hầm và tốc độ tại tâm.

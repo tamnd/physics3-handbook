@@ -29,16 +29,24 @@ and solve for $G$:
 $$ G = \frac{2\pi^2 L r^2\,\theta}{M\,T^2} . $$ {#eq:cavendish-g}
 :::
 
-The mass $m$ of the small balls drops out, as the mass of a falling body drops out of its acceleration. @eq:cavendish-g leaves out two smaller effects, and Cavendish corrected for both. The first is the pull of each large ball on the small ball at the far end of the rod. The second is the pull of the large balls on the rod and its case.
+The mass $m$ of the small balls drops out, as the mass of a falling body drops out of its acceleration. @eq:cavendish-g leaves out two smaller effects, and Cavendish corrected for both. The first is the pull of each large ball on the small ball at the far end of the rod. The second is the pull of the large balls on the rod and its case. @fig:cavendish-far-ball shows the first effect to scale.
+
+::: figure fig:cavendish-far-ball {fig=m1-11-cavendish-far-ball width=1 alt="A plan of the torsion balance to scale: a rod 1.86 metres long with a small ball at each end. A large ball sits 0.225 metres from each small ball, on opposite sides. An arrow at each small ball points to the near large ball, at right angles to the rod. A dashed line goes from the left small ball to the far large ball, 1.87 metres away, at 6.9 degrees to the rod. A short arrow along it marks the far pull, 0.014 F."}
+The plan of the balance of @ex:cavendish-twist, to scale: the rod with $L = \qty{1.86}{m}$, small balls \qty{5}{cm} and large balls \qty{30}{cm} across, and $r = \qty{0.225}{m}$. Each large ball pulls the near small ball with $F$ at right angles to the rod. It also pulls the small ball at the far end, at the distance $d = \qty{1.87}{m}$. This far pull is $(r/d)^2F = 0.014F$, at $6.9^\circ$ to the rod. Only its part at right angles to the rod, $(r/d)^3F$, makes a torque, in the other sense. So the far pull makes the torque smaller by 0.17 percent. The arrows show directions, not sizes.
+:::
 
 ::: example ex:cavendish-twist (How far the rod turns)
 Take numbers of the size of the balance of Cavendish: $L = \qty{1.86}{m}$, $r = \qty{0.225}{m}$, $M = \qty{158}{kg}$, and the period $T = \qty{420}{s}$, that is 7 minutes. Find the deflection $\theta$ that @eq:cavendish-g predicts with $G = \const[3]{G}$, and the distance that an end of the rod moves.
 
 *Solution.* Solve @eq:cavendish-g for $\theta$:
 $$ \theta = \frac{G M T^2}{2\pi^2 L r^2} = \qty{1.00e-3}{rad} , $$
-about $0.06^\circ$. The end of the rod, at $L/2$ from the wire, moves by $s = \theta L/2 = \qty{0.93}{mm}$.
+about $0.06^\circ$. The end of the rod, at $L/2$ from the wire, moves by $s = \theta L/2 = \qty{0.93}{mm}$. @fig:cavendish-swing shows how the rod moves with these numbers.
 
 *Check.* A turn of less than a millimetre at the end of a rod of nearly two metres is small but not hard to read with a scale and a telescope. The long period makes it possible: by @eq:cavendish-g, $\theta$ grows as $T^2$, so a weaker wire gives a larger deflection. The price is that the rod needs many minutes to settle, and small currents of air or changes of temperature move it in that time.
+:::
+
+::: figure fig:cavendish-swing {fig=m1-11-cavendish-swing width=1 alt="A graph of the angle of the rod, in milliradians, against the time in minutes. Before time zero the rod rests at plus 1. At time zero the large balls move to the other side. The rod then swings between plus 1 and minus 3, about a new rest position at minus 1, with a period of 7 minutes. Dashed lines mark the two rest positions, 2 theta apart."}
+The angle of the rod against the time, for the numbers of @ex:cavendish-twist: $\theta = \qty{1.00e-3}{rad}$ and $T = \qty{420}{s}$. Before $t = 0$ the rod rests at $+\theta$. At $t = 0$ the large balls move to the other side, and the rest position moves to $-\theta$. The rod swings about the new rest position, between $+\theta$ and $-3\theta$. The middle of the turning points gives the rest position, and the time between two peaks gives $T$. The change of the rest position is $2\theta$. The drawing leaves out the damping of the swings.
 :::
 
 ## The density of the Earth

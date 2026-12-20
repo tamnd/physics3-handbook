@@ -1,0 +1,7 @@
+# The labels of figs/M1/m1-11-escape-directions.py in Vietnamese.
+'planet': 'hành tinh'
+'up': 'thẳng lên'
+'sideways': 'sang ngang'
+'$v_\text{esc}$': '$v_\text{esc}$'
+'$v/v_\text{esc}(R)$': '$v/v_\text{esc}(R)$'
+'(a) A planet as a disc of radius R, and three paths that start at the top of it with the escape speed: one straight up, one at 45 degrees from the vertical and one sideways. The path straight up is a straight line; the other two curve to the right and away from the planet. None comes back. (b) A graph of the speed, in units of the escape speed at the ground, against the distance from the centre, from R to 3 R. The speeds on the three paths lie on one curve, the square root of R over r, which falls to 0.577 at 3 R.': '(a) Một hành tinh vẽ như một hình tròn bán kính R, và ba quỹ đạo bắt đầu ở đỉnh của nó với tốc độ vũ trụ cấp II: một thẳng lên, một nghiêng 45 độ so với phương thẳng đứng và một sang ngang. Quỹ đạo thẳng lên là một đường thẳng; hai quỹ đạo kia cong sang phải và rời xa hành tinh. Không quỹ đạo nào quay lại. (b) Đồ thị tốc độ, theo đơn vị tốc độ vũ trụ cấp II ở mặt đất, theo khoảng cách tới tâm, từ R đến 3 R. Tốc độ trên cả ba quỹ đạo nằm trên cùng một đường cong, căn bậc hai của R chia r, giảm xuống 0,577 ở 3 R.'

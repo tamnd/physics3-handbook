@@ -1,7 +1,7 @@
 ---
 title: Những quan niệm sai về lực hấp dẫn
 source: content/M1-mechanics/11-gravitation/08-gravitation-misconceptions.md
-source_hash: "1269ffe5"
+source_hash: "68dbb2da"
 translator: agent:m1ch11
 reviewed_by: ""
 ---
@@ -33,5 +33,9 @@ Trái Đất và quỹ đạo của Trạm Vũ trụ Quốc tế, cao \qty{420}{
 :::
 
 ::: misconception mis:earth-pulls-moon-harder (Trái Đất hút Mặt Trăng mạnh hơn Mặt Trăng hút Trái Đất)
-"Trái Đất nặng gấp 81 lần Mặt Trăng, nên lực hút của nó lên Mặt Trăng lớn hơn." Hai lực hút là một cặp lực tương tác của định luật 3 Newton, nên chúng có cùng độ lớn, $GM_\oplus m_\text{M}/r^2$ (@law:gravitation, @sec:law-of-gravitation). Tác dụng của chúng thì khác nhau: cùng một lực truyền cho Mặt Trăng một gia tốc gấp 81 lần gia tốc của Trái Đất, vì khối lượng của Mặt Trăng nhỏ hơn 81 lần. Trái Đất cũng chuyển động, trên một đường tròn nhỏ quanh khối tâm của cặp (Chương 12).
+"Trái Đất nặng gấp 81 lần Mặt Trăng, nên lực hút của nó lên Mặt Trăng lớn hơn." Hai lực hút là một cặp lực tương tác của định luật 3 Newton, nên chúng có cùng độ lớn, $GM_\oplus m_\text{M}/r^2$ (@law:gravitation, @sec:law-of-gravitation). Tác dụng của chúng thì khác nhau: cùng một lực truyền cho Mặt Trăng một gia tốc gấp 81 lần gia tốc của Trái Đất, vì khối lượng của Mặt Trăng nhỏ hơn 81 lần. @fig:earth-moon-pair vẽ hình sai và hình đúng. Trái Đất cũng chuyển động, trên một đường tròn nhỏ quanh khối tâm của cặp (Chương 12).
+:::
+
+::: figure fig:earth-moon-pair {fig=m1-11-earth-moon-pair width=1 alt="Two rows, each with the Earth on the left and the smaller Moon on the right. (a) Wrong: a long arrow on the Moon toward the Earth and a short arrow on the Earth toward the Moon. (b) Right: the two arrows F have the same length. Under the Moon its acceleration is 2.70 times 10 to the minus 3 metres per second squared, and under the Earth 3.32 times 10 to the minus 5, 81 times less."}
+Lực hút giữa Trái Đất và Mặt Trăng, vẽ sai và vẽ đúng. Kích thước của hai vật đúng tỉ lệ; khoảng cách thì không. (a) Sai: lực hút lên Mặt Trăng được vẽ lớn hơn. (b) Đúng: hai lực hút là một cặp lực tương tác có cùng độ lớn, $F = GM_\oplus m_\text{M}/r^2 = \qty{1.98e20}{N}$. Cùng một lực đó truyền cho Mặt Trăng một gia tốc gấp 81 lần gia tốc của Trái Đất.
 :::

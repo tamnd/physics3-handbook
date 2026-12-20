@@ -1,7 +1,7 @@
 ---
 title: g trên Trái Đất thật
 source: content/M1-mechanics/11-gravitation/05-g-on-the-earth.md
-source_hash: "cb585101"
+source_hash: "28669341"
 translator: agent:m1ch11
 reviewed_by: ""
 ---
@@ -36,7 +36,11 @@ Trường $g = g_\text{s}R^2/(R + h)^2$ theo độ cao $h$ so với mặt đất
 
 Trái Đất quay một vòng trong một [ngày thiên văn]{.idx key="ngày sao"}, với tốc độ góc $\omega = \qty{7.292115e-5}{rad/s}$. Một vật đứng yên trên mặt đất ở vĩ độ $\lambda$ chuyển động trên một đường tròn bán kính $R\cos\lambda$ quanh trục quay. Nó có gia tốc $\omega^2 R\cos\lambda$ hướng về trục, và một phần lực hút của hấp dẫn phải gây ra gia tốc đó. Phần còn lại là lực mà một lực kế đo được, và là gia tốc rơi tự do mà một con lắc đo được so với mặt đất. Vậy $g$ đo được bằng trường hấp dẫn trừ đi gia tốc hướng tâm tại nơi đó, theo phép trừ vectơ. Ở xích đạo, hai vectơ nằm trên cùng một đường thẳng, và $g$ nhỏ hơn một lượng
 $$ \omega^2 R_\text{eq} = \qty{0.0339}{m/s^2} , $$
-với $R_\text{eq} = \const[4]{R_E}$. Ở hai cực, đường tròn có bán kính bằng không, và chuyển động quay không làm thay đổi gì. Ở giữa, gia tốc hướng tâm hướng về trục quay, không hướng về tâm, nên $g$ đo được không hướng đúng về tâm Trái Đất. Trên một Trái Đất tròn đang quay, dây dọi sẽ lệch khỏi đường thẳng hướng về tâm một góc đến khoảng $0{,}1^\circ$. Chương 13 xét cùng hiệu ứng này trong một hệ quy chiếu quay cùng Trái Đất.
+với $R_\text{eq} = \const[4]{R_E}$. Ở hai cực, đường tròn có bán kính bằng không, và chuyển động quay không làm thay đổi gì. Ở giữa, gia tốc hướng tâm hướng về trục quay, không hướng về tâm, nên $g$ đo được không hướng đúng về tâm Trái Đất. Trên một Trái Đất tròn đang quay, dây dọi sẽ lệch khỏi đường thẳng hướng về tâm một góc đến khoảng $0{,}1^\circ$. @fig:plumb-line-tilt vẽ góc lệch này. Chương 13 xét cùng hiệu ứng này trong một hệ quy chiếu quay cùng Trái Đất.
+
+::: figure fig:plumb-line-tilt {fig=m1-11-plumb-line-tilt width=1.0 alt="(a) A cross-section of the Earth with its axis, and a point P at the latitude 45 degrees. At P an arrow g 0, the field of gravity, points to the centre O. A short arrow points from P to the axis: the centripetal acceleration, drawn 100 times too long. The measured g, the field minus the centripetal acceleration, points a little away from O, and its line meets the axis below O. (b) A graph of the angle between the measured g and the line to the centre against the latitude: zero at the equator and at the poles, and largest, 0.099 degrees, at 45 degrees."}
+Hướng của $g$ đo được trên một Trái Đất tròn đang quay. (a) Ở vĩ độ $45^\circ$, trường hấp dẫn $\mathbf{g}_0$ hướng về tâm O. Vectơ $\mathbf{g}$ đo được bằng $\mathbf{g}_0$ trừ đi gia tốc hướng tâm $\omega^2 R\cos\lambda$, được vẽ dài gấp 100 lần. Dây dọi dọc theo $\mathbf{g}$ cắt trục quay ở dưới O. (b) Góc $\delta$ giữa $\mathbf{g}$ và đường thẳng tới tâm bằng không ở xích đạo và ở hai cực, và lớn nhất, $0{,}099^\circ$, ở gần $45^\circ$.
+:::
 
 Chuyển động quay cũng tạo nên hình dạng của Trái Đất. Qua hàng triệu năm, đất đá chảy rất chậm, như một chất lỏng đặc, và Trái Đất có dạng một quả cầu dẹt. Bán kính của nó ở xích đạo là \qty{6378.137}{km} và ở hai cực là \qty{6356.752}{km}, nhỏ hơn \qty{21}{km} [@moritz2000]. Ở hai cực, bạn đứng gần tâm hơn, nên $g$ lớn hơn. Mặt biển nằm theo một mặt có thế không đổi, thế của hấp dẫn và chuyển động quay gộp lại, và dạng cầu dẹt này gần với mặt đó.
 

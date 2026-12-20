@@ -1,7 +1,7 @@
 ---
 title: Thế năng hấp dẫn
 source: content/M1-mechanics/11-gravitation/04-gravitational-potential-energy.md
-source_hash: "a09144be"
+source_hash: "3c9de43e"
 translator: agent:m1ch11
 reviewed_by: ""
 ---
@@ -99,8 +99,11 @@ Vậy vật thoát ra được khi tốc độ của nó ít nhất bằng
 $$ v_\text{esc} = \sqrt{\frac{2GM}{r}} . $$ {#eq:escape-speed}
 :::
 
-Tốc độ nhỏ nhất này là **tốc độ vũ trụ cấp II** ứng với khoảng cách $r$, còn gọi là tốc độ thoát. Nó không phụ thuộc vào khối lượng của vật, cũng không phụ thuộc vào hướng của vận tốc, vì năng lượng không phụ thuộc vào cả hai. Một vật ném thẳng lên với tốc độ $v_\text{esc}$ và một vật ném ngang với tốc độ $v_\text{esc}$ đều thoát ra, nếu đường đi theo phương ngang không chạm mặt đất. Đường đi của chúng khác nhau. Vật ném thẳng lên đi ra xa trên một đường thẳng. Chương 12 chứng tỏ rằng vật ném ngang chuyển động trên một parabol, và một vật có năng lượng nhỏ hơn thì chuyển động trên một đường elip. Tốc độ thoát bằng $\sqrt2$ lần tốc độ của quỹ đạo tròn ở cùng $r$. Ở sát mặt đất, tốc độ quỹ đạo tròn đó là $\sqrt{g_\text{s}R_\oplus}$, như ở @sec:law-of-gravitation.
+Tốc độ nhỏ nhất này là **tốc độ vũ trụ cấp II** ứng với khoảng cách $r$, còn gọi là tốc độ thoát. Nó không phụ thuộc vào khối lượng của vật, cũng không phụ thuộc vào hướng của vận tốc, vì năng lượng không phụ thuộc vào cả hai. Một vật ném thẳng lên với tốc độ $v_\text{esc}$ và một vật ném ngang với tốc độ $v_\text{esc}$ đều thoát ra, nếu đường đi theo phương ngang không chạm mặt đất. Đường đi của chúng khác nhau. @fig:escape-directions vẽ ba đường đi như vậy. Vật ném thẳng lên đi ra xa trên một đường thẳng. Chương 12 chứng tỏ rằng vật ném ngang chuyển động trên một parabol, và một vật có năng lượng nhỏ hơn thì chuyển động trên một đường elip. Tốc độ thoát bằng $\sqrt2$ lần tốc độ của quỹ đạo tròn ở cùng $r$. Ở sát mặt đất, tốc độ quỹ đạo tròn đó là $\sqrt{g_\text{s}R_\oplus}$, như ở @sec:law-of-gravitation.
 
+::: figure fig:escape-directions {fig=m1-11-escape-directions width=1.0 alt="(a) A planet as a disc of radius R, and three paths that start at the top of it with the escape speed: one straight up, one at 45 degrees from the vertical and one sideways. The path straight up is a straight line; the other two curve to the right and away from the planet. None comes back. (b) A graph of the speed, in units of the escape speed at the ground, against the distance from the centre, from R to 3 R. The speeds on the three paths lie on one curve, the square root of R over r, which falls to 0.577 at 3 R."}
+Ba vật rời đỉnh một hành tinh với tốc độ vũ trụ cấp II: thẳng lên, nghiêng $45^\circ$ so với phương thẳng đứng, và sang ngang. (a) Đường đi của chúng khác nhau, nhưng không vật nào quay lại. (b) Năng lượng không phụ thuộc vào hướng, nên ở mỗi khoảng cách $r$ ba vật có cùng tốc độ, $v_\text{esc}\sqrt{R/r}$. Ở mỗi khoảng cách, ba kí hiệu nằm chồng lên nhau.
+:::
 
 ::: example ex:escape-earth-moon (Tốc độ thoát khỏi Trái Đất và khỏi Mặt Trăng)
 Tìm tốc độ thoát từ bề mặt Trái Đất, với $M = \qty{5.972e24}{kg}$ và $R = \qty{6.371e6}{m}$, và từ bề mặt Mặt Trăng, với $M_\text{M} = \qty{7.35e22}{kg}$ và $R_\text{M} = \qty{1.737e6}{m}$.
