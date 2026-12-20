@@ -1,0 +1,3 @@
+# The labels of figs/E1/e1-11-rms.py in Vietnamese.
+'A graph against time over two periods. A cosine curve swings between minus 1 and plus 1. Its square is a curve that swings between 0 and 1 at twice the rate and is never negative. A dotted horizontal line at 0.5 is the mean of the square, and a dashed horizontal line at 0.707 is its square root, the RMS value.': 'Một đồ thị theo thời gian trong hai chu kì. Một đường côsin dao động giữa trừ 1 và cộng 1. Bình phương của nó là một đường dao động giữa 0 và 1 với tốc độ gấp đôi và không bao giờ âm. Một đường ngang chấm chấm tại 0,5 là giá trị trung bình của bình phương, và một đường ngang nét đứt tại 0,707 là căn bậc hai của nó, giá trị hiệu dụng.'
+'mean': 'trung bình'

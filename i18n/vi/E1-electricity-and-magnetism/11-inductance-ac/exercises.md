@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/E1-electricity-and-magnetism/11-inductance-ac/exercises.md
-source_hash: "32805b54"
+source_hash: "cb738fd6"
 translator: agent
 reviewed_by: ""
 ---
@@ -100,4 +100,58 @@ Một máy hiện sóng cho thấy điện áp của tụ điện trong một m�
 
 ::: exercise exr:lac-critical {level=3 kind=derivation}
 (a) Chứng tỏ rằng $q = (A + Bt)e^{-\omega_0t}$ là nghiệm của @eq:lac-rlc-ode khi $\gamma = \omega_0$. (b) Tìm $A$ và $B$ với điện tích $q_0$ và không có dòng điện tại $t = 0$. (c) Lấy mạch của @ex:lac-ringing với $R = R_\mathrm{c}$. Điện tích cần bao lâu để giảm xuống 1 phần trăm của $q_0$? So sánh với thời gian mà đường bao của mạch có $R = \qty{2.0}{\Omega}$ cần để giảm xuống 1 phần trăm.
+:::
+
+## Mạch điện xoay chiều và công suất
+
+::: exercise exr:lac-reactance-match {level=1 kind=computation}
+Một cuộn dây $\qty{25}{mH}$ và một tụ điện $\qty{10}{\mu F}$ được mắc nối tiếp. (a) Ở tần số nào thì hai phần tử có cùng điện kháng, và điện kháng đó bằng bao nhiêu? (b) Tìm từng điện kháng ở tần số gấp đôi. Khi đó cặp phần tử hoạt động giống một cuộn dây hơn hay giống một tụ điện hơn?
+:::
+
+::: exercise exr:lac-voltmeters {level=1 kind=computation}
+Ba vôn kế xoay chiều mắc vào điện trở, cuộn dây và tụ điện của một mạch nối tiếp chỉ $\qty{6.0}{V}$, $\qty{15}{V}$ và $\qty{7.0}{V}$, như @fig:lac-exr-voltmeters. (a) Tìm điện áp hiệu dụng của nguồn. (b) Tìm hệ số công suất. (c) Tần số của nguồn cao hơn hay thấp hơn tần số cộng hưởng của mạch?
+:::
+
+::: figure fig:lac-exr-voltmeters {fig=e1-11-exr-voltmeters width=0.7}
+Một mạch RLC nối tiếp với một nguồn xoay chiều và ba vôn kế (@exr:lac-voltmeters). Mỗi vôn kế chỉ một giá trị hiệu dụng.
+:::
+
+::: exercise exr:lac-scope {level=2 kind=data}
+Một cuộn dây có độ tự cảm và điện trở chưa biết được một nguồn $\qty{500}{Hz}$ kích thích. Một máy hiện sóng cho thấy điện áp của nguồn và dòng điện, @fig:lac-exr-scope. (a) Đọc hai biên độ, và tìm $|Z|$. (b) Đọc thời gian từ một đỉnh của điện áp tới đỉnh kế tiếp của dòng điện, và tìm $\varphi$. Dòng điện sớm pha hay trễ pha? (c) Tìm điện trở và độ tự cảm của cuộn dây.
+:::
+
+::: figure fig:lac-exr-scope {fig=e1-11-exr-scope width=0.8}
+Màn hình của một máy hiện sóng (@exr:lac-scope): điện áp $V$ của nguồn (nét liền, thang bên trái) và dòng điện $I$ (đường màu, thang bên phải), theo thời gian.
+:::
+
+::: exercise exr:lac-filter {level=2 kind=derivation}
+Một điện trở $R$ và một tụ điện $C$ mắc nối tiếp tạo thành một bộ lọc, @fig:lac-exr-filter. Điện áp vào $V_\mathrm{in}$ kích thích cặp phần tử, và điện áp ra $V_\mathrm{out}$ là điện áp giữa hai bản tụ điện, không có gì nối vào lối ra. (a) Dùng tổng trở để chứng tỏ rằng tỉ số các biên độ là $V_\mathrm{out}/V_\mathrm{in} = 1/\sqrt{1 + (\omega RC)^2}$. (b) Lấy $R = \qty{1.6}{k\Omega}$ và $C = \qty{100}{nF}$. Ở tần số nào thì tỉ số bằng $1/\sqrt{2}$? (c) Tìm tỉ số ở $\qty{10}{kHz}$. Bộ lọc cho những tín hiệu nào đi qua?
+:::
+
+::: figure fig:lac-exr-filter {fig=e1-11-exr-filter width=0.6}
+Một bộ lọc gồm một điện trở và một tụ điện (@exr:lac-filter). Điện áp ra là điện áp giữa hai bản tụ điện.
+:::
+
+::: exercise exr:lac-station {level=2 kind=context}
+Một máy thu thanh được dò tới một đài ở $\qty{1000}{kHz}$ bằng một mạch nối tiếp có $Q = 60$. (a) Với cùng một tín hiệu, một đài ở $\qty{1009}{kHz}$ cho dòng điện bằng bao nhiêu phần dòng điện của đài cần thu? (b) Hệ số phẩm chất bằng bao nhiêu thì phần đó giảm còn một nửa?
+:::
+
+::: exercise exr:lac-rms-shapes {level=2 kind=derivation}
+(a) Một sóng vuông chuyển qua lại giữa $+V_0$ và $-V_0$, với thời gian bằng nhau ở mỗi mức. Tìm giá trị hiệu dụng của nó. (b) Một sóng tam giác tăng đều từ $-V_0$ tới $+V_0$ rồi giảm trở lại trong cùng thời gian. Tìm giá trị hiệu dụng của nó. (c) Một đồng hồ vạn năng rẻ tiền lấy trung bình của $|V|$ rồi nhân với $\pi/(2\sqrt{2}) = 1{,}11$, cho giá trị hiệu dụng đúng với một sóng sin. Nó chỉ bao nhiêu với sóng vuông của (a), và sai bao nhiêu phần trăm?
+:::
+
+::: exercise exr:lac-charger {level=1 kind=computation}
+Một máy biến áp hạ điện lưới $\qty{230}{V}$ xuống $\qty{12}{V}$ cho một bóng đèn $\qty{24}{W}$. Coi máy biến áp là lí tưởng. (a) Tìm tỉ số vòng dây $N_1/N_2$. (b) Tìm các cường độ dòng điện hiệu dụng trong cuộn thứ cấp và trong cuộn sơ cấp.
+:::
+
+::: exercise exr:lac-lab-mutual {level=2 kind=data}
+Dùng kết quả của bạn ở @sec:lac-transformer-lab, hoặc kết quả của lần chạy mô phỏng: $k = 0{,}955$, $L_1 = \qty{1.19}{mH}$ cho cuộn sơ cấp 200 vòng và $L_2 = \qty{4.74}{mH}$ cho cuộn thứ cấp 400 vòng. (a) Từ thông qua mỗi vòng của cuộn thứ cấp bằng $k$ lần từ thông qua một vòng của cuộn sơ cấp. Chứng tỏ rằng $M = kN_2L_1/N_1$, và rằng nó bằng $k\sqrt{L_1L_2}$ khi $L_2 = (N_2/N_1)^2L_1$. (b) Tìm $M$. (c) Trong lần chạy, dòng điện của cuộn sơ cấp có giá trị hiệu dụng $\qty{14.60}{mA}$ ở $\qty{400}{Hz}$. Tìm suất điện động hiệu dụng của toàn bộ cuộn thứ cấp, và so sánh nó với số đo $\qty{83.1}{mV}$.
+:::
+
+::: exercise exr:lac-lab-tune {level=1 kind=data}
+Dùng $L_2$ của bạn ở @sec:lac-transformer-lab, hoặc $L_2 = \qty{4.74}{mH}$ của lần chạy mô phỏng. (a) Tụ điện nào mắc song song với cuộn thứ cấp đặt đỉnh ở $\qty{1.00}{kHz}$? (b) Tụ điện nào làm được điều đó với cuộn sơ cấp, $L_1 = \qty{1.19}{mH}$?
+:::
+
+::: exercise exr:lac-parallel-peak {level=3 kind=derivation}
+Trong phần thứ hai của bài thực hành, cuộn dây có độ tự cảm $L$ và điện trở dây $r$, và nó mắc song song với $C$. (a) Viết tổng trở của cặp phần tử, với $r + i\omega L$ cho cuộn dây. (b) Chứng tỏ rằng tại $\omega_0 = 1/\sqrt{LC}$, và khi $\omega_0L \gg r$, tổng trở gần bằng $L/(rC)$, một điện trở thuần. (c) Tìm nó với $L = \qty{4.74}{mH}$, $r = \qty{2.4}{\Omega}$ và $C = \qty{10.3}{\mu F}$. Khi đó phần nào của điện áp của điện thoại nằm trên cặp phần tử, với $R_\mathrm{f} = \qty{1.0}{k\Omega}$?
 :::

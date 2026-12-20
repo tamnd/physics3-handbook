@@ -140,7 +140,7 @@ $$ \frac{V_2}{V_1} = \frac{N_2}{N_1} . $$ {#eq:lac-transformer}
 An ideal transformer. A primary coil of $N_1$ turns on the left side of a closed iron core is joined to a source of alternating voltage $V_1$. A secondary coil of $N_2$ turns on the right side is joined to a load. The dashed loop is the flux $\Phi_1$ in the core, the same through each turn of both coils.
 :::
 
-Chapter 10 found this ratio from Faraday's law. Here it is the case of two coils that share all their flux: in @sec:lac-energy we see that this is the largest mutual inductance that two coils can have. A transformer works only with a changing current, so it needs an alternating voltage. A later section of this chapter adds the losses in the wire and in the iron.
+Chapter 10 found this ratio from Faraday's law. Here it is the case of two coils that share all their flux: in @sec:lac-energy we see that this is the largest mutual inductance that two coils can have. A transformer works only with a changing current, so it needs an alternating voltage. @sec:lac-power adds the losses in the wire and in the iron.
 
 ::: check chk:lac-inductance
 1. The current in a coil of $\qty{25}{mH}$ grows at $\qty{40}{A/s}$. Find the voltage across the coil. Is the end where the current goes in at the higher or at the lower potential?

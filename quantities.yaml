@@ -1543,3 +1543,43 @@
   dim: M
   unit: kg
   home: E1/11-inductance-ac
+- symbol: Z
+  name: impedance
+  dim: M L^2 T^-3 I^-2
+  unit: '\Omega'
+  home: E1/11-inductance-ac
+- symbol: X
+  name: reactance
+  dim: M L^2 T^-3 I^-2
+  unit: '\Omega'
+  home: E1/11-inductance-ac
+- symbol: '\varphi'
+  name: phase lag of the current behind the voltage
+  dim: 1
+  unit: rad
+  home: E1/11-inductance-ac
+- symbol: '\Delta\omega'
+  name: bandwidth of a resonance
+  dim: T^-1
+  unit: rad/s
+  home: E1/11-inductance-ac
+- symbol: x
+  name: ratio of the driving frequency to the resonance frequency
+  dim: 1
+  unit: 1
+  home: E1/11-inductance-ac
+- symbol: p
+  name: power at each moment
+  dim: M L^2 T^-3
+  unit: W
+  home: E1/11-inductance-ac
+- symbol: P
+  name: mean power
+  dim: M L^2 T^-3
+  unit: W
+  home: E1/11-inductance-ac
+- symbol: k
+  name: fraction of the flux of the primary that passes through the secondary
+  dim: 1
+  unit: 1
+  home: E1/11-inductance-ac

@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E1-electricity-and-magnetism/11-inductance-ac/solutions.md
-source_hash: "64b23805"
+source_hash: "bffbe112"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,6 +37,24 @@ reviewed_by: ""
 1. Năng lượng của tụ điện bằng một nửa $q_0^2/(2C)$, nên $q^2 = q_0^2/2$ và $q = q_0/\sqrt2 = 0{,}71\,q_0$.
 2. Toàn bộ năng lượng nằm trong từ trường của cuộn dây. Dòng điện lớn nhất tại thời điểm đó.
 3. $R = 2\sqrt{L/C} = 2\sqrt{\qty{0.050}{H}/\qty{2.0e-6}{F}} = \qty{316}{\Omega}$.
+:::
+
+::: answer chk:lac-ac
+1. Điện kháng của một cuộn dây tỉ lệ với $\omega$, nên nó bằng $4 \times \qty{40}{\Omega} = \qty{160}{\Omega}$. Điện kháng của một tụ điện tỉ lệ với $1/\omega$, nên nó bằng $\qty{40}{\Omega}/4 = \qty{10}{\Omega}$.
+2. Dưới tần số cộng hưởng $1/(\omega C) > \omega L$, nên $X < 0$ và $\varphi < 0$: dòng điện sớm pha so với nguồn.
+3. Tần số cộng hưởng $1/\sqrt{LC}$ không chứa $R$, nên nó không đổi. Độ rộng dải $R/L$ tăng gấp đôi, và dòng điện cực đại $V_0/R$ giảm còn một nửa.
+:::
+
+::: answer chk:lac-power
+1. $I_\mathrm{rms} = P/V_\mathrm{rms} = \qty{2000}{W}/\qty{230}{V} = \qty{8.7}{A}$, và biên độ lớn gấp $\sqrt{2}$ lần, $\qty{12}{A}$.
+2. Điện áp của cuộn dây sớm pha hơn dòng điện một phần tư chu kì, nên $p = VI$ dương trong một phần tư chu kì và âm trong phần tư kế tiếp. Cuộn dây tích năng lượng trong từ trường của nó rồi trả lại, và trung bình của $p$ bằng không.
+3. $P = V_\mathrm{rms}I_\mathrm{rms}\cos\varphi = \qty{120}{V}\times\qty{2.0}{A}\times0.50 = \qty{120}{W}$. Với $\cos\varphi = 0{,}50$, $\varphi = 60^\circ$, và công suất phản kháng là $\qty{240}{V.A}\times\sin 60^\circ = \qty{210}{V.A}$.
+:::
+
+::: answer chk:lac-lab
+1. Dòng điện của cuộn sơ cấp quyết định cả hai điện áp: $V_1$ và $V_2$ đều tỉ lệ với nó. Tỉ số của chúng phụ thuộc vào số vòng, sự liên kết và các thành phần của $Z_1$, không phụ thuộc vào dòng điện.
+2. Nhỏ hơn. Từ trường của một chiếc đinh tỏa ra khỏi hai bên của nó, nên các vòng nằm bên cạnh nhận ít từ thông của cuộn sơ cấp hơn các vòng quấn chồng lên nó. Một $k$ nhỏ hơn cho một hệ số góc nhỏ hơn.
+3. Điện áp trên cặp phần tử bằng phần $Z/(Z + R_\mathrm{f})$ của điện áp của điện thoại. Nếu $R_\mathrm{f}$ nhỏ so với $|Z|$, phần đó sẽ gần bằng 1 ở mọi tần số, và sẽ không thấy đỉnh nào. Với $\qty{10}{\mu F}$ ở $\qty{200}{Hz}$, $|Z|$ vào khoảng $\qty{6}{\Omega}$, nên $\qty{1.0}{k\Omega}$ là lớn.
 :::
 
 ## Bài tập
@@ -203,4 +221,112 @@ Cuộn dây tích trữ $\tfrac12 LI^2 = \tfrac12 \times \qty{0.20}{H} \times (\
 
 ::: hint exr:lac-critical
 (a) Chia @eq:lac-rlc-ode cho $L$ và đặt $\gamma = \omega_0$: $\ddot{q} + 2\omega_0\dot{q} + \omega_0^2q = 0$. Tính $\dot{q}$ và $\ddot{q}$, và gom các số hạng không có $t$ và các số hạng có $t$. Mỗi nhóm phải bằng không. (b) Tại $t = 0$, $q = A$ và $\dot{q} = B - \omega_0A$. (c) Giải $(1 + x)e^{-x} = 0{,}01$ theo $x = \omega_0t$ bằng cách thử: $x$ nằm giữa 6 và 7. Đường bao giảm xuống 1 phần trăm khi $\gamma t = \ln 100$.
+:::
+
+::: answer exr:lac-reactance-match
+(a) $\qty{318}{Hz}$, khi cả hai đều bằng $\qty{50}{\Omega}$. (b) $X_L = \qty{100}{\Omega}$ và $X_C = \qty{25}{\Omega}$: cặp phần tử hoạt động như một cuộn dây.
+:::
+
+::: solution exr:lac-reactance-match
+(a) $\omega L = 1/(\omega C)$ cho $\omega = 1/\sqrt{LC} = 1/\sqrt{\qty{25e-3}{H}\times\qty{1.0e-5}{F}} = \qty{2000}{rad/s}$, nên $f = \qty{318}{Hz}$. Tại đó $X_L = \omega L = \qty{2000}{rad/s}\times\qty{25e-3}{H} = \qty{50}{\Omega}$, và $X_C$ cũng vậy.
+
+(b) Ở tần số gấp đôi, $X_L$ tăng gấp đôi thành $\qty{100}{\Omega}$ và $X_C$ giảm một nửa còn $\qty{25}{\Omega}$. Điện kháng tổng $X = X_L - X_C = \qty{75}{\Omega}$ dương, nên cặp phần tử hoạt động như một cuộn dây $X/\omega = \qty{18.8}{mH}$.
+:::
+
+::: answer exr:lac-voltmeters
+(a) $\qty{10}{V}$. (b) 0,60. (c) Cao hơn.
+:::
+
+::: solution exr:lac-voltmeters
+(a) Điện áp của điện trở cùng pha với dòng điện, còn điện áp của cuộn dây và của tụ điện sớm pha và trễ pha một phần tư chu kì. Vậy phasor của cuộn dây và của tụ điện ngược hướng nhau, vuông góc với phasor của điện trở. Các giá trị hiệu dụng cộng với nhau theo cùng cách: $V = \sqrt{(\qty{6.0}{V})^2 + (\qty{15}{V} - \qty{7.0}{V})^2} = \qty{10}{V}$.
+
+(b) $\cos\varphi = V_R/V = 6{,}0/10 = 0{,}60$.
+
+(c) $V_L = I X_L$ và $V_C = I X_C$ với cùng một dòng điện, nên $X_L > X_C$. Điện kháng của cuộn dây lớn hơn khi tần số cao hơn tần số cộng hưởng.
+:::
+
+::: answer exr:lac-scope
+(a) $\qty{2.0}{V}$ và $\qty{40}{mA}$, nên $|Z| = \qty{50}{\Omega}$. (b) $45^\circ$, và dòng điện trễ pha. (c) $R = \qty{35}{\Omega}$ và $L = \qty{11}{mH}$.
+:::
+
+::: solution exr:lac-scope
+(a) Điện áp dao động giữa $\pm\qty{2.0}{V}$ và dòng điện giữa $\pm\qty{40}{mA}$, nên $|Z| = V_0/I_0 = \qty{2.0}{V}/\qty{0.040}{A} = \qty{50}{\Omega}$.
+
+(b) Chu kì ở $\qty{500}{Hz}$ là $\qty{2.0}{ms}$. Dòng điện đạt đỉnh $\qty{0.25}{ms}$ sau điện áp, tức một phần tám chu kì, nên $\varphi = 360^\circ/8 = 45^\circ$. Dòng điện tới sau, nên nó trễ pha, đúng như trong một cuộn dây.
+
+(c) $R = |Z|\cos\varphi = \qty{35.4}{\Omega}$ và $X_L = |Z|\sin\varphi = \qty{35.4}{\Omega}$. Khi đó $L = X_L/\omega = \qty{35.4}{\Omega}/(2\pi\times\qty{500}{Hz}) = \qty{11}{mH}$.
+:::
+
+::: answer exr:lac-filter
+(a) Xem lời giải. (b) $\qty{995}{Hz}$. (c) 0,099: bộ lọc cho tần số thấp đi qua và chặn tần số cao.
+:::
+
+::: solution exr:lac-filter
+(a) Cùng một dòng điện chạy qua $R$ và $C$, nên $\hat{V}_\mathrm{in} = \hat{I}(R + 1/(i\omega C))$ và $\hat{V}_\mathrm{out} = \hat{I}/(i\omega C)$. Tỉ số là $1/(1 + i\omega RC)$, và độ lớn của nó là $1/\sqrt{1 + (\omega RC)^2}$.
+
+(b) Tỉ số bằng $1/\sqrt{2}$ khi $\omega RC = 1$, nên $f = 1/(2\pi RC) = 1/(2\pi\times\qty{1600}{\Omega}\times\qty{1.0e-7}{F}) = \qty{995}{Hz}$.
+
+(c) Ở $\qty{10}{kHz}$, $\omega RC = 10{,}05$, và tỉ số là $1/\sqrt{1 + 101} = 0{,}099$. Bộ lọc cho các tín hiệu thấp hơn nhiều so với $\qty{1}{kHz}$ đi qua và chặn các tín hiệu cao hơn nhiều: nó là một bộ lọc thông thấp.
+:::
+
+::: answer exr:lac-station
+(a) 0,68. (b) $Q = 97$.
+:::
+
+::: solution exr:lac-station
+(a) Với $x = 1009/1000$, $x - 1/x = 1{,}009 - 0{,}99108 = 0{,}01792$. Khi đó $Q(x - 1/x) = 1{,}075$, và @eq:lac-resonance cho $1/\sqrt{1 + 1{,}075^2} = 0{,}68$.
+
+(b) Phần đó bằng một nửa khi $1 + Q^2(x - 1/x)^2 = 4$, nên $Q = \sqrt{3}/0{,}01792 = 97$.
+:::
+
+::: answer exr:lac-rms-shapes
+(a) $V_0$. (b) $V_0/\sqrt{3} = 0{,}577\,V_0$. (c) $1{,}11\,V_0$, cao hơn 11 phần trăm.
+:::
+
+::: solution exr:lac-rms-shapes
+(a) $V^2 = V_0^2$ ở mọi thời điểm, nên trung bình bình phương là $V_0^2$ và giá trị hiệu dụng là $V_0$.
+
+(b) Trong một lần tăng, $V$ đi đều từ $-V_0$ tới $V_0$, nên với $u = V/V_0$, trung bình của $u^2$ là $\tfrac12\int_{-1}^{1}u^2\,\mathrm{d}u = 1/3$. Lần giảm cho cùng kết quả. Vậy $V_\mathrm{rms} = V_0/\sqrt{3}$.
+
+(c) Trung bình của $|V|$ là $V_0$, nên đồng hồ chỉ $1{,}11\,V_0$, cao hơn 11 phần trăm so với giá trị hiệu dụng thật $V_0$. Một đồng hồ ghi "true RMS" tính trung bình bình phương, và không mắc sai số này.
+:::
+
+::: answer exr:lac-charger
+(a) 19,2. (b) $\qty{2.0}{A}$ trong cuộn thứ cấp và $\qty{0.104}{A}$ trong cuộn sơ cấp.
+:::
+
+::: solution exr:lac-charger
+(a) @eq:lac-transformer cho $N_1/N_2 = V_1/V_2 = \qty{230}{V}/\qty{12}{V} = 19{,}2$.
+
+(b) $I_2 = P/V_2 = \qty{24}{W}/\qty{12}{V} = \qty{2.0}{A}$. Máy biến áp lí tưởng không mất công suất, nên $I_1 = P/V_1 = \qty{24}{W}/\qty{230}{V} = \qty{0.104}{A}$, bằng $I_2N_2/N_1$, như @eq:lac-transformer-current cho biết.
+:::
+
+::: answer exr:lac-lab-mutual
+(a) Xem lời giải. (b) $\qty{2.27}{mH}$. (c) $\qty{83.3}{mV}$, cao hơn số đo 0,2 phần trăm.
+:::
+
+::: solution exr:lac-lab-mutual
+(a) Một dòng điện $I_1$ cho mỗi vòng của cuộn sơ cấp từ thông $\Phi_1 = L_1I_1/N_1$. Khi đó mỗi vòng của cuộn thứ cấp có $k\Phi_1$, nên cuộn thứ cấp có từ thông $N_2k\Phi_1 = kN_2L_1I_1/N_1$, và $M = kN_2L_1/N_1$. Với $L_2 = (N_2/N_1)^2L_1$, $\sqrt{L_1L_2} = N_2L_1/N_1$, nên $M = k\sqrt{L_1L_2}$.
+
+(b) $M = 0{,}955\times\sqrt{\qty{1.19}{mH}\times\qty{4.74}{mH}} = \qty{2.27}{mH}$.
+
+(c) Suất điện động là $\omega MI = 2\pi\times\qty{400}{Hz}\times\qty{2.27e-3}{H}\times\qty{14.60e-3}{A} = \qty{83.3}{mV}$. Số đo là $\qty{83.1}{mV}$. Hai giá trị khớp nhau, như phải thế: $k$ được tìm từ chính các số đo này, nên đây là một phép kiểm tra số học, không phải một phép thử mới.
+:::
+
+::: answer exr:lac-lab-tune
+(a) $\qty{5.34}{\mu F}$. (b) $\qty{21.3}{\mu F}$.
+:::
+
+::: solution exr:lac-lab-tune
+(a) Từ $f_0 = 1/(2\pi\sqrt{LC})$, $C = 1/(4\pi^2f_0^2L) = 1/(4\pi^2\times(\qty{1000}{Hz})^2\times\qty{4.74e-3}{H}) = \qty{5.34}{\mu F}$.
+
+(b) Với $L_1 = \qty{1.19e-3}{H}$, $C = \qty{21.3}{\mu F}$, gấp bốn lần, vì $L_1$ bằng một phần tư $L_2$.
+:::
+
+::: answer exr:lac-parallel-peak
+(a) $Z = (r + i\omega L)/(1 - \omega^2LC + i\omega rC)$. (b) Xem gợi ý. (c) $\qty{192}{\Omega}$, và 0,16 điện áp của điện thoại.
+:::
+
+::: hint exr:lac-parallel-peak
+(a) Cộng các nghịch đảo: $1/Z = 1/(r + i\omega L) + i\omega C$. (b) Tại $\omega_0$, $1 - \omega_0^2LC = 0$, nên $Z = (r + i\omega_0L)/(i\omega_0rC)$. Khi $\omega_0L \gg r$, tử số gần bằng $i\omega_0L$. (c) $L/(rC) = \qty{4.74e-3}{H}/(\qty{2.4}{\Omega}\times\qty{10.3e-6}{F})$. Phần đó là $Z/(Z + R_\mathrm{f})$. Lần chạy mô phỏng của bài thực hành cho cùng phần đó tại đỉnh của nó.
 :::

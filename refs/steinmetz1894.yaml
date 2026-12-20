@@ -1,0 +1,10 @@
+key: steinmetz1894
+type: inproceedings
+authors: [Charles Proteus Steinmetz]
+title: Complex quantities and their use in electrical engineering
+booktitle: Proceedings of the International Electrical Congress held in the city of Chicago, August 21st to 25th, 1893
+publisher: American Institute of Electrical Engineers
+year: 1894
+pages: 33-74
+open: false
+note: Steinmetz writes each alternating current and voltage as a complex number, and the coil and the capacitor as imaginary resistances, so that the rules of direct currents hold for alternating ones. The paper was read at the congress in 1893 and printed in 1894. Chapter 11 of E1 uses it for the history of phasors and complex impedance.

@@ -1,0 +1,5 @@
+# The labels of figs/E1/e1-11-driven.py in Vietnamese.
+'(a)~the circuit': '(a)~mạch điện'
+'(b)~voltages at resonance': '(b)~các điện áp khi cộng hưởng'
+'Two panels. The first is a circuit loop: an alternating source, a circle with a wave in it, on the left; a resistor R along the top; a coil L down the right side; and a capacitor C along the bottom. An arrow I shows the current. The second is a bar chart of the amplitudes of the voltages at resonance: the source and the resistor each 1 volt, the coil and the capacitor each 10 volts.': 'Hai hình. Hình thứ nhất là một vòng mạch: một nguồn xoay chiều, một hình tròn có một sóng bên trong, ở bên trái; một điện trở R dọc theo cạnh trên; một cuộn dây L ở cạnh phải; và một tụ điện C dọc theo cạnh dưới. Một mũi tên I chỉ dòng điện. Hình thứ hai là một biểu đồ cột của biên độ các điện áp khi cộng hưởng: nguồn và điện trở mỗi cái 1 vôn, cuộn dây và tụ điện mỗi cái 10 vôn.'
+'amplitude (V)': 'biên độ (V)'

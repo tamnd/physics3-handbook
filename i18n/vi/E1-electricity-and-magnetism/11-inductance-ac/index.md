@@ -1,7 +1,7 @@
 ---
 title: Độ tự cảm và mạch điện xoay chiều
 source: content/E1-electricity-and-magnetism/11-inductance-ac/index.md
-source_hash: "1f953d0a"
+source_hash: "c5baf7c5"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Bây giờ hãy xoay núm của một chiếc đài cũ. Không khí quanh bạn
 
 Câu hỏi của chương này là: vì sao một cuộn dây chống lại sự thay đổi dòng điện của nó, và làm thế nào một chiếc đài chọn được một đài trong nhiều đài?
 
-Câu trả lời cho cả hai phần là cùng một định luật, định luật Faraday của Chương 10, áp dụng cho từ trường của một cuộn dây đi qua chính cuộn dây đó. Trong @sec:lac-inductance, ta đo hiệu ứng này bằng một con số, độ tự cảm, và tính nó cho một vài cuộn dây. Trong @sec:lac-lr, ta thấy dòng điện của một cuộn dây tăng lên và tắt dần, và vì sao nó sinh ra tia lửa điện. Trong @sec:lac-energy, ta tìm năng lượng mà cuộn dây tích trữ trong từ trường của nó. Trong @sec:lac-lc, một cuộn dây và một tụ điện chuyển năng lượng này qua lại, như một vật nặng gắn vào lò xo, và một điện trở làm dao động tắt dần. Một mục sau của chương này kích thích một mạch như vậy bằng một điện áp xoay chiều và tìm ra hiện tượng cộng hưởng dùng để dò đài.
+Câu trả lời cho cả hai phần là cùng một định luật, định luật Faraday của Chương 10, áp dụng cho từ trường của một cuộn dây đi qua chính cuộn dây đó. Trong @sec:lac-inductance, ta đo hiệu ứng này bằng một con số, độ tự cảm, và tính nó cho một vài cuộn dây. Trong @sec:lac-lr, ta thấy dòng điện của một cuộn dây tăng lên và tắt dần, và vì sao nó sinh ra tia lửa điện. Trong @sec:lac-energy, ta tìm năng lượng mà cuộn dây tích trữ trong từ trường của nó. Trong @sec:lac-lc, một cuộn dây và một tụ điện chuyển năng lượng này qua lại, như một vật nặng gắn vào lò xo, và một điện trở làm dao động tắt dần. Trong @sec:lac-ac, một điện áp xoay chiều kích thích một mạch như vậy, và ta tìm ra hiện tượng cộng hưởng dùng để dò đài. @sec:lac-power tìm công suất của một mạch điện xoay chiều, và vì sao lưới điện truyền tải nó ở điện áp cao. Trong bài thực hành của @sec:lac-transformer-lab, bạn quấn một máy biến áp trên một chiếc đinh và điều hưởng một cuộn dây bằng một tụ điện.
 
 ## Mục tiêu
 

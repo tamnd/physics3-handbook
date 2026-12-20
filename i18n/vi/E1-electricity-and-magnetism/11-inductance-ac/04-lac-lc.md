@@ -1,7 +1,7 @@
 ---
 title: Mạch LC và mạch RLC
 source: content/E1-electricity-and-magnetism/11-inductance-ac/04-lac-lc.md
-source_hash: "f1fd63fe"
+source_hash: "b920cfe1"
 translator: agent
 reviewed_by: ""
 ---
@@ -101,9 +101,9 @@ Hai giá trị của $s$ trong @eq:lac-rlc-roots trên mặt phẳng phức, the
 
 Một mạch cộng hưởng tốt dao động nhiều lần trước khi dao động tắt hẳn. Một con số đo điều này. Hệ số phẩm chất của một mạch RLC nối tiếp là
 $$ Q = \frac{\omega_0}{2\gamma} = \frac{\omega_0L}{R} . $$ {#eq:lac-q}
-Nó là một số thuần tuý. Tập M2, Dao động và sóng, cho hệ số phẩm chất của mọi vật dao động tắt dần, và ở đây ta dùng dạng của nó cho mạch điện.
+Nó là một số thuần tuý. @sec:dmp-energy-q định nghĩa hệ số phẩm chất của mọi vật dao động tắt dần bằng @eq:dmp-q. Ở đó $\gamma$ là tốc độ giảm của năng lượng, gấp đôi $\gamma$ của mạch điện, nên hai dạng này trùng nhau.
 
-Khi tắt dần yếu, $Q \gg 1$, năng lượng tỉ lệ với bình phương biên độ, nên nó giảm theo $e^{-2\gamma t}$. Trong một chu kì $2\pi/\omega_0$, nó mất một phần $2\gamma\times2\pi/\omega_0 = 2\pi/Q$. Vậy $Q$ bằng $2\pi$ nhân với tỉ số giữa năng lượng tích trữ và năng lượng mất đi trong một chu kì. Biên độ giảm đi $e$ lần trong thời gian $1/\gamma$, tức là $Q/\pi$ chu kì. Một mạch có $Q = 100$ dao động khoảng 30 chu kì, và một mạch có $Q = 0{,}5$ là tắt dần tới hạn. Một mục sau của chương này cho thấy cùng hệ số $Q$ đó quyết định một mạch được kích thích chọn một tần số sắc nét đến mức nào.
+Khi tắt dần yếu, $Q \gg 1$, năng lượng tỉ lệ với bình phương biên độ, nên nó giảm theo $e^{-2\gamma t}$. Trong một chu kì $2\pi/\omega_0$, nó mất một phần $2\gamma\times2\pi/\omega_0 = 2\pi/Q$. Vậy $Q$ bằng $2\pi$ nhân với tỉ số giữa năng lượng tích trữ và năng lượng mất đi trong một chu kì, đúng dạng @eq:dmp-q-energy áp dụng cho mọi vật dao động tắt dần yếu. Biên độ giảm đi $e$ lần trong thời gian $1/\gamma$, tức là $Q/\pi$ chu kì. Một mạch có $Q = 100$ dao động khoảng 30 chu kì, và một mạch có $Q = 0{,}5$ là tắt dần tới hạn. @sec:lac-ac cho thấy cùng hệ số $Q$ đó quyết định một mạch được kích thích chọn một tần số sắc nét đến mức nào.
 
 ::: example ex:lac-ringing (Một mạch dao động)
 Một cuộn dây $L = \qty{10}{mH}$ có điện trở $R = \qty{2.0}{\Omega}$ được nối với một tụ điện đã tích điện $C = \qty{1.0}{\mu F}$. Tìm tần số, hệ số tắt dần, hệ số phẩm chất, và điện trở làm cho mạch tắt dần tới hạn.

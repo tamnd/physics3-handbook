@@ -1,7 +1,7 @@
 ---
 title: Độ tự cảm
 source: content/E1-electricity-and-magnetism/11-inductance-ac/01-lac-inductance.md
-source_hash: "5061d32f"
+source_hash: "34d63584"
 translator: agent
 reviewed_by: ""
 ---
@@ -144,7 +144,7 @@ $$ \frac{V_2}{V_1} = \frac{N_2}{N_1} . $$ {#eq:lac-transformer}
 Một máy biến áp lí tưởng. Một cuộn sơ cấp gồm $N_1$ vòng ở cạnh trái của một lõi sắt kín được nối với một nguồn điện áp xoay chiều $V_1$. Một cuộn thứ cấp gồm $N_2$ vòng ở cạnh phải được nối với một tải. Vòng nét đứt là từ thông $\Phi_1$ trong lõi, như nhau qua mỗi vòng của cả hai cuộn.
 :::
 
-Chương 10 đã tìm ra tỉ số này từ định luật Faraday. Ở đây nó là trường hợp hai cuộn dây có chung toàn bộ từ thông: trong @sec:lac-energy, ta thấy rằng đây là hệ số hỗ cảm lớn nhất mà hai cuộn dây có thể có. Một máy biến áp chỉ hoạt động với một dòng điện biến thiên, nên nó cần một điện áp xoay chiều. Một mục sau của chương này thêm vào các hao phí trong dây quấn và trong lõi sắt.
+Chương 10 đã tìm ra tỉ số này từ định luật Faraday. Ở đây nó là trường hợp hai cuộn dây có chung toàn bộ từ thông: trong @sec:lac-energy, ta thấy rằng đây là hệ số hỗ cảm lớn nhất mà hai cuộn dây có thể có. Một máy biến áp chỉ hoạt động với một dòng điện biến thiên, nên nó cần một điện áp xoay chiều. @sec:lac-power thêm vào các hao phí trong dây quấn và trong lõi sắt.
 
 ::: check chk:lac-inductance
 1. Dòng điện trong một cuộn dây $\qty{25}{mH}$ tăng với tốc độ $\qty{40}{A/s}$. Tìm điện áp giữa hai đầu cuộn dây. Đầu mà dòng điện đi vào có điện thế cao hơn hay thấp hơn?

@@ -1,0 +1,5 @@
+# The labels of figs/E1/e1-11-ac-elements.py in Vietnamese.
+'(a)~resistor': '(a)~điện trở'
+'(b)~coil': '(b)~cuộn dây'
+'(c)~capacitor': '(c)~tụ điện'
+'Three graphs of a voltage and a current, each over its amplitude, against time over one period, from 0 to 1.5. For a resistor the two cosine curves lie on top of each other. For a coil the voltage curve peaks at 0.75 and the current at 1, so the voltage is a quarter of a period ahead. For a capacitor the current peaks at 0.75 and the voltage at 1, so the current is a quarter of a period ahead.': 'Ba đồ thị của một điện áp và một dòng điện, mỗi đại lượng chia cho biên độ của nó, theo thời gian trong một chu kì, từ 0 tới 1,5. Với một điện trở, hai đường côsin nằm chồng lên nhau. Với một cuộn dây, đường điện áp đạt đỉnh tại 0,75 và đường dòng điện tại 1, nên điện áp sớm một phần tư chu kì. Với một tụ điện, dòng điện đạt đỉnh tại 0,75 và điện áp tại 1, nên dòng điện sớm một phần tư chu kì.'

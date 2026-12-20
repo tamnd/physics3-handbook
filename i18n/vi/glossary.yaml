@@ -1374,6 +1374,34 @@ entries:
     vi: mạch RLC
     home: E1
     source: GDPT 2018
+  - en: reactance
+    vi: điện kháng
+    home: E1
+    source: university textbooks
+    note: the reactance of a coil is cảm kháng and of a capacitor dung kháng, as in the school books
+  - en: phasor
+    vi: phasor
+    home: E1
+    source: university textbooks
+    note: the school books draw the same arrow as a vectơ quay in a giản đồ Fresnel
+    kept: true
+  - en: impedance
+    vi: tổng trở
+    home: E1
+    source: university textbooks
+    note: trở kháng is also in use
+  - en: electrical resonance
+    vi: cộng hưởng điện
+    home: E1
+    source: university textbooks
+  - en: RMS value
+    vi: giá trị hiệu dụng
+    home: E1
+    source: university textbooks
+  - en: power factor
+    vi: hệ số công suất
+    home: E1
+    source: university textbooks
   # M2
   - en: damping
     vi: sự tắt dần

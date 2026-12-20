@@ -47,6 +47,8 @@ symbols:
     local:
       - scope: E1/13-em-waves
         meaning: the wave number, 2 pi over the wavelength
+      - scope: E1/11-inductance-ac
+        meaning: the fraction of the flux of the primary that passes through the secondary
   - latex: '\varepsilon_0'
     macro: '\varepsilon_0'
     meaning: the vacuum permittivity
@@ -412,6 +414,69 @@ symbols:
     meaning: the critical resistance 2\sqrt{L/C}
     concept: rlc-circuit
     volume: E1
+  - latex: 'X_L'
+    macro: 'X_L'
+    meaning: the reactance of a coil
+    concept: reactance
+    volume: E1
+  - latex: 'X_C'
+    macro: 'X_C'
+    meaning: the reactance of a capacitor
+    concept: reactance
+    volume: E1
+  - latex: 'X'
+    meaning: the reactance \omega L - 1/(\omega C) of a series circuit
+    concept: reactance
+    volume: E1
+  - latex: 'Z'
+    meaning: the complex impedance
+    concept: impedance
+    volume: E1
+  - latex: '\hat{V}'
+    macro: '\hat{V}'
+    meaning: the phasor of a voltage
+    concept: phasor
+    volume: E1
+  - latex: '\hat{I}'
+    macro: '\hat{I}'
+    meaning: the phasor of a current
+    concept: phasor
+    volume: E1
+  - latex: 'V_0'
+    macro: 'V_0'
+    meaning: the amplitude of a voltage
+    volume: E1
+  - latex: 'I_0'
+    macro: 'I_0'
+    meaning: the amplitude of a current
+    volume: E1
+  - latex: '\omega_\pm'
+    macro: '\omega_\pm'
+    meaning: the half-power points of a resonance
+    concept: resonance-electric
+    volume: E1
+  - latex: '\Delta\omega'
+    macro: '\Delta\omega'
+    meaning: the bandwidth of a resonance
+    concept: resonance-electric
+    volume: E1
+  - latex: 'p'
+    meaning: the power at each moment
+    volume: E1
+  - latex: 'P'
+    meaning: the mean power
+    concept: power
+    volume: E1
+  - latex: 'V_\mathrm{rms}'
+    macro: 'V_\mathrm{rms}'
+    meaning: the RMS value of a voltage
+    concept: rms-value
+    volume: E1
+  - latex: 'I_\mathrm{rms}'
+    macro: 'I_\mathrm{rms}'
+    meaning: the RMS value of a current
+    concept: rms-value
+    volume: E1
   # M2 Oscillations and Waves, chapter 1
   - latex: '\Delta'
     meaning: the stretch of a hanging spring at rest
@@ -424,6 +489,9 @@ symbols:
     meaning: the phase constant
     concept: phase-constant
     volume: M2
+    local:
+      - scope: E1/11-inductance-ac
+        meaning: the phase by which the current lags the voltage
   - latex: 'S'
     meaning: the coefficient of the sine term
     volume: M2
