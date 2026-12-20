@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: các mode của một sợi dây xâu hạt"
 source: content/M2-oscillations-and-waves/05-many-oscillators/06-chn-beaded-string.md
-source_hash: "64c6ebe6"
+source_hash: "28385456"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Gọi $\theta = mg/F_\mathrm{T}$. Khi đứng yên, mỗi hạt cân bằng dư�
 $$ s = 4.5\,a\,\frac{mg}{F_\mathrm{T}}, \qquad \Delta L = 8.75\,a\,\theta^2 = 0.432\,\frac{s^2}{a}. $$ {#eq:chn-lab-sag}
 :::
 
-Ở \qty{2.4}{N}, góc là $\theta = \qty{0.202}{N}/\qty{2.4}{N} = \qty{0.084}{rad}$. Các đoạn dốc nhất có độ dốc \qty{0.21}{rad}, khoảng $12^\circ$, và hạt giữa treo thấp $s = \qty{7.6}{cm}$ (@fig:chn-lab-sag). Với các góc dưới \qty{0.21}{rad}, sin và góc khác nhau không quá 1 phần trăm, nên mô hình chuỗi vẫn đúng. Nhưng độ võng chưa đủ nhỏ để bỏ qua. Sợi dây dài hơn $D$ một đoạn $\Delta L = \qty{1.2}{cm}$, và độ giãn thêm này làm lực căng tăng khoảng 3 phần trăm và các tần số tăng 1,5 phần trăm. Vì vậy bạn đo độ võng và hiệu chỉnh lực căng.
+Ở \qty{2.4}{N}, góc là $\theta = \qty{0.202}{N}/\qty{2.4}{N} = \qty{0.084}{rad}$. Các đoạn dốc nhất có độ dốc \qty{0.21}{rad}, khoảng $12^\circ$, và hạt giữa treo thấp $s = \qty{7.6}{cm}$ (@fig:chn-lab-sag). Với các góc dưới \qty{0.21}{rad}, sin và góc khác nhau không quá 1 phần trăm, nên mô hình chuỗi vẫn đúng. Nhưng độ võng chưa đủ nhỏ để bỏ qua. Sợi dây dài hơn $D$ một đoạn $\Delta L = \qty{1.2}{cm}$, và độ giãn thêm này làm lực căng tăng khoảng 3 phần trăm và các tần số tăng 1,5 phần trăm. Đến lượt nó, lực căng lớn hơn làm độ võng nhỏ đi một chút, còn \qty{7.4}{cm}. Vì vậy bạn đo độ võng và hiệu chỉnh lực căng.
 
 ::: figure fig:chn-lab-sag {fig=m2-05-lab-sag width=1}
 Sợi dây khi đứng yên, với tỉ lệ theo phương thẳng đứng gấp ba lần tỉ lệ theo phương nằm ngang. Độ dốc thay đổi một lượng $\theta = mg/F_\mathrm{T}$ tại mỗi hạt, nên sáu đoạn dây có các độ dốc $2.5\theta$, $1.5\theta$ và $0.5\theta$ cùng các ảnh đối xứng của chúng. Hình nhỏ cho thấy các lực tác dụng lên hạt 1: trọng lượng của nó và lực kéo của hai đoạn dây.

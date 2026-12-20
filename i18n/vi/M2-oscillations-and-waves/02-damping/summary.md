@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 - Mọi dao động tử thật đều mất năng lượng cho các lực chống lại chuyển động của nó: ma sát, lực cản của không khí hay dầu, âm thanh mà nó phát ra. Sự mất năng lượng này là sự tắt dần. Nếu mỗi lần dao động giữ lại cùng một tỉ lệ biên độ của lần trước, biên độ giảm theo hàm mũ, và $\ln A$ theo thời gian là một đường thẳng.
-- Lực cản của không khí lên một vật dao động hiếm khi tỉ lệ bậc nhất với tốc độ. Dù vậy lực cản bậc nhất $-b\dot{x}$ vẫn là mô hình chuẩn: nó khớp với bộ giảm chấn dầu, phanh dòng điện xoáy và điện trở, nó giữ cho phương trình tuyến tính, và nó mô tả trung bình qua một chu kì mọi sự mất mát yếu.
+- Lực cản của không khí lên một vật dao động hiếm khi tỉ lệ bậc nhất với tốc độ. Dù vậy lực cản bậc nhất $-b\dot{x}$ vẫn là mô hình chuẩn: nó khớp với bộ giảm chấn dầu, phanh dòng điện Foucault và điện trở, nó giữ cho phương trình tuyến tính, và nó mô tả trung bình qua một chu kì mọi sự mất mát yếu.
 - Với lực cản bậc nhất, phương trình chuyển động là $m\ddot{x} + b\dot{x} + kx = 0$, hay $\ddot{x} + \gamma\dot{x} + \omega_0^2x = 0$, với hệ số tắt dần $\gamma = b/m$ và $\omega_0 = \sqrt{k/m}$.
 - Phép thử $x = e^{st}$ biến phương trình thành $s^2 + \gamma s + \omega_0^2 = 0$, có các nghiệm $s_\pm = -\gamma/2 \pm \sqrt{\gamma^2/4 - \omega_0^2}$.
 - Với $\gamma < 2\omega_0$ (tắt dần yếu), các nghiệm là số phức, và $x = Ae^{-\gamma t/2}\cos(\omega_\mathrm{d}t - \varphi)$ với $\omega_\mathrm{d} = \sqrt{\omega_0^2 - \gamma^2/4}$. Các đường cong $\pm Ae^{-\gamma t/2}$ là đường bao. Các nghiệm nằm trên đường tròn $|s| = \omega_0$.
