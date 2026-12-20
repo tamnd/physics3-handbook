@@ -1102,6 +1102,21 @@
   dim: L
   unit: m
   home: M2/07-travelling-waves
+- symbol: A
+  name: amplitude of a wave
+  dim: L
+  unit: m
+  home: M2/07-travelling-waves
+- symbol: \lambda
+  name: wavelength
+  dim: L
+  unit: m
+  home: M2/07-travelling-waves
+- symbol: \mu
+  name: mass per length of a string
+  dim: M L^-1
+  unit: kg/m
+  home: M2/07-travelling-waves
 
 # Chapter 8, Standing waves and Fourier series
 - symbol: F_\mathrm{T}
