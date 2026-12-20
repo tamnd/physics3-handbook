@@ -1,8 +1,8 @@
 title: Many coupled oscillators
-budget: 28
+budget: 48
 concepts: [dispersion-relation, wave-number, cut-off-frequency, aliasing, mode-superposition]
-figures: [m2-05-opening, m2-05-predict, m2-05-chain, m2-05-matrix-grid, m2-05-modes-n3, m2-05-beaded-string, m2-05-shapes, m2-05-sine-identity, m2-05-modes-n10, m2-05-omega-n, m2-05-wave-number, m2-05-dispersion, m2-05-above-cutoff, m2-05-long-wave, m2-05-aliasing, m2-05-orthogonality, m2-05-middle-start, m2-05-pluck-energy, m2-05-pluck-motion, m2-05-mirror, m2-05-ring, m2-05-diatomic, m2-05-exr-shape, m2-05-exr-spectrum, m2-05-exr-energy]
+figures: [m2-05-opening, m2-05-predict, m2-05-chain, m2-05-matrix-grid, m2-05-modes-n3, m2-05-beaded-string, m2-05-shapes, m2-05-sine-identity, m2-05-modes-n10, m2-05-omega-n, m2-05-wave-number, m2-05-dispersion, m2-05-above-cutoff, m2-05-long-wave, m2-05-aliasing, m2-05-orthogonality, m2-05-middle-start, m2-05-pluck-energy, m2-05-pluck-motion, m2-05-mirror, m2-05-ring, m2-05-diatomic, m2-05-lab-setup, m2-05-lab-sag, m2-05-lab-energy, m2-05-lab-calibration, m2-05-lab-track, m2-05-lab-results, m2-05-lab-shapes, m2-05-mis-short-waves, m2-05-exr-shape, m2-05-exr-spectrum, m2-05-exr-heavy-middle, m2-05-exr-dispersion-read, m2-05-exr-energy, m2-05-exr-ringdown]
 interactive: [chn-modes, chn-pluck, chn-dispersion-limit, chn-aliasing]
 sims: [chain]
-data: []
+data: [chn-beaded-string]
 sources: [french1971waves, georgi1993, fitzpatrick2018, brillouin1946, born1912, kittel2005]

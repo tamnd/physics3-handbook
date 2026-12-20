@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/M2-oscillations-and-waves/05-many-oscillators/exercises.md
-source_hash: "4f302c1e"
+source_hash: "bb906338"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -38,6 +38,14 @@ Một học sinh buộc sáu đai ốc \qty{8.0}{g} lên một sợi dây, cách
 Sáu tần số đo được của @exr:chn-spectrum theo số thứ tự mode, với các thanh sai số.
 :::
 
+::: exercise exr:chn-heavy-middle {level=2 kind=derivation}
+Ba hạt nằm cách nhau $a$ trên một sợi dây có lực căng $F_\mathrm{T}$ giữa hai cái cột. Hai hạt ngoài có khối lượng $m$, và hạt giữa có khối lượng $2m$ (@fig:chn-exr-heavy-middle). Gọi $\kappa = F_\mathrm{T}/a$ và $\omega_0 = \sqrt{\kappa/m}$. (a) Chứng tỏ rằng dao động của hạt 1 và hạt 3 ngược pha, với hạt 2 đứng yên, là một mode, và tìm tần số của nó. (b) Dùng tính đối xứng gương của @sec:chn-symmetry để tìm hai mode còn lại và tần số của chúng. (c) So sánh ba tần số với ba tần số của ba hạt bằng nhau có khối lượng $m$. Giải thích vì sao một trong số chúng không thay đổi.
+:::
+
+::: figure fig:chn-exr-heavy-middle {fig=m2-05-exr-heavy-middle width=0.75}
+Ba hạt trên một sợi dây giữa hai cái cột, cách nhau $a$ (@exr:chn-heavy-middle). Hạt giữa có khối lượng gấp đôi hai hạt ngoài.
+:::
+
 ## Hệ thức tán sắc
 
 ::: exercise exr:chn-metal {level=1 kind=estimation}
@@ -50,6 +58,14 @@ Các hạt nằm cách nhau \qty{5.0}{cm} trên một sợi dây với $\omega_0
 
 ::: exercise exr:chn-evanescent {level=3 kind=derivation}
 Đầu của một chuỗi dài được lắc với $\omega = 2.1\,\omega_0$, hơi cao hơn tần số cắt. (a) Tìm tỉ số $r$ của biên độ dao động của hai vật kề nhau. (b) Cách đầu bao nhiêu vật thì biên độ giảm xuống \qty{1}{\%} biên độ của đầu? (c) Chứng tỏ rằng $r$ tiến tới 1 khi $\omega$ tiến tới tần số cắt từ phía trên, và giải thích điều gì xảy ra với một nguồn kích thích hơi cao hơn tần số cắt.
+:::
+
+::: exercise exr:chn-dispersion-read {level=2 kind=data}
+Một phòng thí nghiệm giảng dạy có mười một xe trượt trên một đệm không khí, cách nhau \qty{0.20}{m}, nối với nhau bằng mười hai lò xo giống nhau. Hai lò xo ở hai đầu được gắn vào hai đầu của đệm, cách nhau $L = \qty{2.40}{m}$. @fig:chn-exr-dispersion-read cho thấy các tần số góc đo được của mười một mode theo $k_n = n\pi/L$. (a) Tìm tốc độ $v$ của các sóng dài từ hai điểm đầu tiên. (b) Tìm $\omega_0$ từ $v$ và @eq:chn-long-wave. Dự đoán tần số cắt và số sóng tại đó. (c) Tìm $\omega_6$ từ @eq:chn-dispersion, và so sánh nó với đồ thị.
+:::
+
+::: figure fig:chn-exr-dispersion-read {fig=m2-05-exr-dispersion-read width=0.75}
+Các tần số góc của mười một mode của một chuỗi xe trượt theo số sóng, với thanh sai số của chúng (@exr:chn-dispersion-read).
 :::
 
 ::: exercise exr:chn-pendulum-row {level=2 kind=context}
@@ -76,4 +92,18 @@ Bốn vật giống nhau trên một đường ray tròn được nối thành m
 
 ::: exercise exr:chn-building {level=3 kind=context}
 Một tòa nhà cao lắc lư như một chuỗi các tầng. Mô hình hóa một tòa nhà mười tầng thành mười vật nặng \qty{1.0e6}{kg} nối với nhau bằng các lò xo \qty{2.0e9}{N/m}, với lò xo thấp nhất gắn vào mặt đất và tầng trên cùng tự do. (a) Viết phương trình của tầng trên cùng, và chứng tỏ rằng một đầu tự do tương đương với $y_{N+1} = y_N$. (b) Chứng tỏ rằng các dạng sin khớp khi $\theta = (2n - 1)\pi/(2N + 1)$, và tìm $\omega_n$. (c) Tìm tần số của mode thấp nhất, và so sánh nó với quy tắc của các kĩ sư, khoảng $10/N$ hertz cho $N$ tầng.
+:::
+
+## Bài thực hành
+
+::: exercise exr:chn-ringdown {level=1 kind=data}
+Một học sinh quay phim dao động tự do của mode 2 của bốn hạt trên một sợi dây, như trong bài thực hành ở @sec:chn-beaded-string. Các hạt có khối lượng \qty{15}{g} và nằm cách nhau \qty{15}{cm}. @fig:chn-exr-ringdown cho thấy đường đi của hạt 1. (a) Tìm $f_2$ từ hai cực đại được đánh dấu, cách nhau 10 dao động. (b) Tìm $\omega_0$ bằng @eq:chn-omega-n với $N = 4$. (c) Tìm lực căng của sợi dây.
+:::
+
+::: figure fig:chn-exr-ringdown {fig=m2-05-exr-ringdown width=1}
+Đường đi của hạt 1 trong dao động tự do của mode 2 của bốn hạt (@exr:chn-ringdown). Hai cực đại được đánh dấu cách nhau 10 dao động.
+:::
+
+::: exercise exr:chn-hand-drive {level=3 kind=context}
+Giả sử tay bạn không thể kích thích sợi dây của @sec:chn-beaded-string nhanh hơn \qty{5.0}{Hz}, nên mode 5, ở \qty{7.5}{Hz}, nằm ngoài tầm. (a) Bạn phải giảm lực căng của sợi dây tới bao nhiêu để $f_5 = \qty{5.0}{Hz}$? (b) Tìm góc $mg/F_\mathrm{T}$ và độ võng của hạt giữa ở lực căng này bằng @eq:chn-lab-sag. Mô hình chuỗi còn đúng không? (c) Chứng tỏ rằng $mg/F_\mathrm{T} = g/(a\omega_0^2)$. Dùng nó để thiết kế một chuỗi gồm chính năm hạt đó với $f_5 = \qty{5.0}{Hz}$ và góc của bài thực hành, \qty{0.081}{rad}.
 :::

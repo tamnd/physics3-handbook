@@ -77,6 +77,14 @@ $\kappa = \qty{20}{N}/\qty{0.10}{m} = \qty{200}{N/m}$, and $\omega_0 = \sqrt{\qt
 (a) $nf_1$ would be 4.6, 9.2, 13.8, 18.4, 23.0 and \qty{27.6}{Hz}. From mode 3 on the measured values are far below, more than the error of \qty{0.2}{Hz}: $f_6$ is \qty{27}{\%} low. (b) By @eq:chn-omega-n, $f_n = (\omega_0/\pi)\sin(n\pi/14)$ for $N = 6$. The values $\sin(n\pi/14)$ are 0.223, 0.434, 0.623, 0.782, 0.901 and 0.975. The best line through the origin has the slope $\sum f_ns_n/\sum s_n^2 = \qty{20.5}{Hz}$, where $s_n$ is the sine, and the points lie within \qty{0.15}{Hz} of it. So $\omega_0 = \pi \times \qty{20.5}{Hz} = \qty{64.6}{rad/s}$. (c) $\kappa = m\omega_0^2 = \qty{0.0080}{kg} \times (\qty{64.6}{rad/s})^2 = \qty{33.3}{N/m}$, and $F_\mathrm{T} = \kappa a = \qty{4.0}{N}$.
 :::
 
+::: answer exr:chn-heavy-middle
+(a) $\omega = \sqrt2\,\omega_0 = 1.414\,\omega_0$. (b) With $y_1 = y_3$: $\omega = 0.618\,\omega_0$ with $y_2 = 1.618\,y_1$, and $\omega = 1.618\,\omega_0$ with $y_2 = -0.618\,y_1$. (c) Three equal beads have $0.765\,\omega_0$, $1.414\,\omega_0$ and $1.848\,\omega_0$. The mode with bead 2 at rest does not change.
+:::
+
+::: solution exr:chn-heavy-middle
+(a) With $y_2 = 0$ and $y_3 = -y_1$, bead 1 obeys $m\ddot y_1 = \kappa(y_2 - 2y_1) = -2\kappa y_1$, so $\omega^2 = 2\kappa/m$. Bead 2 feels the force $\kappa(y_1 - 2y_2 + y_3) = 0$, so it stays at rest, and bead 3 mirrors bead 1. (b) A symmetric mode has $y_1 = y_3 = A\cos\omega t$ and $y_2 = B\cos\omega t$. Let $s = \omega^2/\omega_0^2$. Bead 1 gives $sA = 2A - B$, and bead 2, of mass $2m$, gives $2sB = 2B - 2A$. So $B = (2 - s)A$ and $s(2 - s) = 1 - s$, that is $s^2 - 3s + 1 = 0$. The roots are $s = (3 \mp \sqrt5)/2 = 0.382$ and 2.618. Then $\omega = 0.618\,\omega_0$ with $B = 1.618A$, and $\omega = 1.618\,\omega_0$ with $B = -0.618A$. (c) By @eq:chn-omega-n with $N = 3$, $\omega_n = 2\omega_0\sin(n\pi/8)$: $0.765\,\omega_0$, $1.414\,\omega_0$ and $1.848\,\omega_0$. The heavy middle bead lowers both symmetric modes. In the antisymmetric mode it does not move, so its mass does not matter.
+:::
+
 ::: answer exr:chn-metal
 About \qty{5e12}{Hz}, some $10^8$ times the highest frequency that you can hear.
 :::
@@ -99,6 +107,14 @@ Long waves move at $v = a\omega_0$ (@eq:chn-long-wave), so $\omega_0 = v/a$ and 
 
 ::: hint exr:chn-evanescent
 Put $y_j = A(-r)^j\cos\omega t$ into @eq:chn-chain as in @sec:chn-dispersion, and solve $r^2 - (\omega^2/\omega_0^2 - 2)\,r + 1 = 0$. The swing of block $n$ is $r^n$ times the swing of the end. For (c), the product of the two roots is 1, and they meet at $r = 1$ when $\omega = 2\omega_0$.
+:::
+
+::: answer exr:chn-dispersion-read
+(a) $v = \qty{0.80}{m/s}$. (b) $\omega_0 = \qty{4.0}{rad/s}$. The cut-off is \qty{8.0}{rad/s}, at $k = \pi/a = \qty{15.7}{rad/m}$. (c) $\omega_6 = \qty{5.7}{rad/s}$, which agrees with the plot within its error bar.
+:::
+
+::: solution exr:chn-dispersion-read
+(a) $k_1 = \pi/\qty{2.40}{m} = \qty{1.31}{rad/m}$ and $k_2 = \qty{2.62}{rad/m}$. The points give $\omega_1/k_1 = \qty{1.04}{rad/s}/\qty{1.31}{rad/m} = \qty{0.795}{m/s}$ and $\omega_2/k_2 = \qty{2.09}{rad/s}/\qty{2.62}{rad/m} = \qty{0.798}{m/s}$, so $v = \qty{0.80}{m/s}$. (b) $\omega_0 = v/a = \qty{4.0}{rad/s}$, so the cut-off is $2\omega_0 = \qty{8.0}{rad/s}$, at $k = \pi/a = \qty{15.7}{rad/m}$. This would be mode 12, which a chain of eleven gliders does not have. (c) $k_6 = \qty{7.85}{rad/m}$ and $k_6a/2 = \pi/4$, so $\omega_6 = 2 \times \qty{4.0}{rad/s} \times \sin 45^\circ = \qty{5.7}{rad/s}$. The plot shows \qty{5.68}{rad/s}.
 :::
 
 ::: answer exr:chn-pendulum-row
@@ -139,4 +155,20 @@ Put $y_j = A(-r)^j\cos\omega t$ into @eq:chn-chain as in @sec:chn-dispersion, an
 
 ::: hint exr:chn-building
 The top floor has a spring only below it, so $m\ddot y_N = -\kappa(y_N - y_{N-1})$. Compare it with @eq:chn-chain for $j = N$. With $u_j = \sin j\theta$ the condition $u_{N+1} = u_N$ needs $\sin(N + 1)\theta = \sin N\theta$, which holds when $(N + 1)\theta = \pi - N\theta$. For (c), $\omega_0 = \sqrt{\kappa/m} = \qty{44.7}{rad/s}$ and $N = 10$.
+:::
+
+::: answer exr:chn-ringdown
+(a) $f_2 = \qty{6.85}{Hz}$. (b) $\omega_0 = \qty{36.6}{rad/s}$. (c) $F_\mathrm{T} = \qty{3.0}{N}$.
+:::
+
+::: solution exr:chn-ringdown
+(a) The two maxima lie at \qty{0.20}{s} and \qty{1.66}{s}, so 10 swings take \qty{1.46}{s}. Then $f_2 = 10/\qty{1.46}{s} = \qty{6.85}{Hz}$, and $\omega_2 = 2\pi f_2 = \qty{43.0}{rad/s}$. (b) For $N = 4$, $\omega_2 = 2\omega_0\sin(2\pi/10) = 1.176\,\omega_0$, so $\omega_0 = \qty{36.6}{rad/s}$. (c) $\omega_0^2 = \kappa/m = F_\mathrm{T}/(ma)$, so $F_\mathrm{T} = ma\,\omega_0^2 = \qty{0.015}{kg} \times \qty{0.15}{m} \times (\qty{36.6}{rad/s})^2 = \qty{3.0}{N}$.
+:::
+
+::: answer exr:chn-hand-drive
+(a) $F_\mathrm{T} = \qty{1.1}{N}$. (b) $mg/F_\mathrm{T} = \qty{0.18}{rad}$ and $s = \qty{17}{cm}$. The steepest pieces have the slope \qty{0.46}{rad}, and the sag raises the tension by about 30 percent, so the chain model fails. (c) The same beads at the same tension, \qty{2.5}{N}, with the spacing $a = \qty{0.46}{m}$, so the clamps are \qty{2.7}{m} apart.
+:::
+
+::: hint exr:chn-hand-drive
+(a) For the same beads and spacing, $f_n$ grows as $\sqrt{F_\mathrm{T}}$, and the lab measured $f_5 = \qty{7.51}{Hz}$ at \qty{2.48}{N}. (b) Compare the steepest slope, $2.5\,mg/F_\mathrm{T}$, with the \qty{0.21}{rad} of the lab. Find $\Delta L$ and the rise of the tension $k_\mathrm{b}\Delta L$. (c) Eliminate $F_\mathrm{T}/m$ between $\theta = mg/F_\mathrm{T}$ and $\omega_0^2 = F_\mathrm{T}/(ma)$. For $f_5 = \qty{5.0}{Hz}$, $\omega_0 = \pi f_5/\sin 75^\circ = \qty{16.3}{rad/s}$. A larger spacing lowers $\omega_0$ and keeps the angle.
 :::

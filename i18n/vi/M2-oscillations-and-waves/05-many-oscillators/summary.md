@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/M2-oscillations-and-waves/05-many-oscillators/summary.md
-source_hash: "7b3d2cc6"
+source_hash: "fa722454"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -16,6 +16,7 @@ reviewed_by: ""
 - Tính trực giao. $\sum_j u_{nj}u_{n'j} = 0$ khi $n \ne n'$, và bằng $(N + 1)/2$ khi $n = n'$ (@eq:chn-orthogonal, @eq:chn-norm).
 - Tổng các mode. Mọi chuyển động là $y_j = \sum_n q_n(t)\,u_{nj}$ (@eq:chn-superposition), với $q_n = \frac{2}{N + 1}\sum_j u_{nj}y_j$ (@eq:chn-coefficients). Năng lượng là tổng các năng lượng mode $E_n$, không có số hạng chéo (@eq:chn-mode-energy). Gảy hạt 5 của 20 hạt đặt \qty{52}{\%} năng lượng vào mode 1, và 14 mode giữ \qty{99}{\%}.
 - Tính đối xứng. Lật gương chuỗi, và mode $n$ nhân với $(-1)^{n + 1}$ (@eq:chn-mirror): một cách bắt đầu đối xứng chỉ kích thích các mode lẻ. Một vòng $N$ vật nặng có $k = 2\pi p/(Na)$ (@eq:chn-ring) và hai mode cho hầu hết các tần số. Một chuỗi gồm các vật nặng $m$ và $2m$ có một khe không có mode nào giữa $\omega_0$ và $1.414\,\omega_0$.
+- Bài thực hành. Năm hạt \qty{20.6}{g} nằm cách nhau \qty{20}{cm} trên một sợi dây chun, được kẹp ở hai điểm cách nhau \qty{1.20}{m}. Trọng lượng của chúng làm sợi dây võng \qty{7}{cm} và làm lực căng tăng 3 phần trăm (@eq:chn-lab-sag). Trong các số đọc mô phỏng, năm tần số khớp với @eq:chn-omega-n trong phạm vi một độ bất định. Mode 5 thấp hơn đường thẳng của sợi dây trơn 27 phần trăm: hệ thức tán sắc, đo được (@sec:chn-beaded-string).
 
 ## Kí hiệu
 

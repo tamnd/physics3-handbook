@@ -1,7 +1,7 @@
 ---
 title: Phương pháp ma trận
 source: content/M2-oscillations-and-waves/05-many-oscillators/01-chn-matrix.md
-source_hash: "39faf8d5"
+source_hash: "db16b929"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -83,7 +83,7 @@ Cùng các phương trình đó mô tả một sợi dây mang các hạt (@fig:
 
 Đoạn dây giữa hạt $j$ và hạt $j + 1$ tạo một góc nhỏ với đường nối hai cột, với độ dốc $(y_{j+1} - y_j)/a$. Với góc nhỏ, thành phần ngang của lực kéo của nó lên hạt $j$ là lực căng nhân với độ dốc, $F_\mathrm{T}(y_{j+1} - y_j)/a$. Đoạn bên trái kéo với lực $-F_\mathrm{T}(y_j - y_{j-1})/a$. Vậy hạt $j$ tuân theo @eq:chn-chain với
 $$ \kappa = \frac{F_\mathrm{T}}{a}. $$ {#eq:chn-string-kappa}
-Lực căng không thay đổi ở bậc nhất theo các góc nhỏ, nên mỗi đoạn dây hoạt động như một lò xo có độ cứng $F_\mathrm{T}/a$ đối với chuyển động ngang. Hai cột là hai đầu cố định của @eq:chn-fixed-ends. Bài thực hành của chương này dùng một sợi dây xâu hạt, vì bạn có thể nhìn thấy các mode của nó.
+Lực căng không thay đổi ở bậc nhất theo các góc nhỏ, nên mỗi đoạn dây hoạt động như một lò xo có độ cứng $F_\mathrm{T}/a$ đối với chuyển động ngang. Hai cột là hai đầu cố định của @eq:chn-fixed-ends. Bài thực hành ở @sec:chn-beaded-string dùng một sợi dây xâu hạt, vì bạn có thể nhìn thấy các mode của nó.
 
 ::: figure fig:chn-beaded-string {fig=m2-05-beaded-string width=1}
 (a) Một sợi dây có lực căng $F_\mathrm{T}$ giữa hai cột mang $N$ hạt khối lượng $m$, cách nhau một khoảng $a$. (b) Hạt $j$, với các lực kéo của hai đoạn dây ở hai bên. Mỗi lực kéo có độ lớn $F_\mathrm{T}$, và thành phần ngang của nó bằng $F_\mathrm{T}$ nhân với độ dốc của đoạn dây đó. Các độ dịch chuyển ngang được vẽ lớn hơn nhiều so với trong chuyển động.

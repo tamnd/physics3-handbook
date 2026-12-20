@@ -606,12 +606,6 @@ symbols:
     concept: ""
     volume: M2/08-standing-waves
     local: true
-  - latex: E_n
-    macro: ""
-    meaning: energy of the mode n of a string
-    concept: ""
-    volume: M2/08-standing-waves
-    local: true
   - latex: \theta
     macro: ""
     meaning: pluck point as an angle, pi d/L
@@ -1117,7 +1111,7 @@ symbols:
     local: false
   - latex: E_n
     macro: ""
-    meaning: energy of mode n of a chain
+    meaning: energy of normal mode n, of a chain (Chapter 5) or of a string (Chapter 8)
     concept: ""
     volume: M2/05-many-oscillators
-    local: true
+    local: false
