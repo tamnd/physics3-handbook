@@ -1,0 +1,6 @@
+# The labels of figs/M2/m2-07-exr-whip.py in Vietnamese.
+'handle': 'cán'
+'tip': 'đầu mút'
+'(a)~the whip': '(a)~chiếc roi'
+'(b)~the mass per length': '(b)~khối lượng dài'
+'(a) A whip drawn from a handle on the left to a fine tip on the right, 2 metres long. It is thick at the handle and thins smoothly toward the tip. A small bump on the whip near the handle has an arrow toward the tip. (b) A graph of the mass per length, on a log scale from 0.001 to 0.1 kilograms per metre, against the distance from the handle, from 0 to 2 metres: a straight line that falls from 0.1 at the handle to 0.001 at the tip.': '(a) Một chiếc roi vẽ từ cán bên trái tới một đầu mút nhỏ bên phải, dài 2 mét. Nó dày ở cán và mảnh dần đều về phía đầu mút. Một chỗ nhô nhỏ trên roi gần cán có một mũi tên hướng về đầu mút. (b) Đồ thị khối lượng dài, trên thang lôga từ 0,001 đến 0,1 kilôgam trên mét, theo khoảng cách từ cán, từ 0 đến 2 mét: một đường thẳng đi xuống từ 0,1 ở cán tới 0,001 ở đầu mút.'

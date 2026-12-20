@@ -1,7 +1,7 @@
 title: Travelling waves and energy
 budget: 26
 concepts: [wave-energy-density, wave-power, intensity, mechanical-impedance, reflection-coefficient, transmission-coefficient, impedance-matching]
-figures: [m2-07-opening, m2-07-predict, m2-07-stretch-piece, m2-07-energy-pulse, m2-07-energy-harmonic, m2-07-end-force, m2-07-power-scaling, m2-07-drive-end, m2-07-join-pulses, m2-07-rt-ratio, m2-07-energy-fractions, m2-07-fixed-end, m2-07-free-end, m2-07-dashpot-end, m2-07-ultrasound-gel, m2-07-quarter-layer, m2-07-gradual]
+figures: [m2-07-opening, m2-07-predict, m2-07-stretch-piece, m2-07-energy-pulse, m2-07-energy-harmonic, m2-07-end-force, m2-07-power-scaling, m2-07-drive-end, m2-07-join-pulses, m2-07-rt-ratio, m2-07-energy-fractions, m2-07-fixed-end, m2-07-free-end, m2-07-dashpot-end, m2-07-ultrasound-gel, m2-07-quarter-layer, m2-07-gradual, m2-07-lab-setup, m2-07-lab-fit, m2-07-exr-power, m2-07-exr-sketch, m2-07-exr-middle, m2-07-exr-sphere, m2-07-exr-whip, m2-07-exr-ring, m2-07-exr-pulse]
 sims: [join, string]
 data: []
 sources: [webster1919, desilets1978, french1971waves, georgi1993, pierce2019]

@@ -13,6 +13,7 @@ title: Summary
 - A transmitted pulse keeps its duration, so its length changes in the ratio of the speeds.
 - Sound has the impedance $\rho vA_\mathrm{c}$. Air and tissue differ by a factor of 4000, so only one part in a thousand of the power crosses; a gel of nearly the impedance of tissue passes 0.998.
 - A layer with $Z_2 = \sqrt{Z_1Z_3}$ and the thickness $\lambda_2/4$ cancels the reflection at one frequency. A change of the impedance spread over a wavelength or more reflects little at all short wavelengths, as in the bell of a trumpet.
+- At a join of two real ropes the measured heights include the loss of the rope on the way to the marks. The ratio $\mathcal{R}/\mathcal{T}$ does not depend on this loss, and it gives $Z_2/Z_1 = 1 - 2\mathcal{R}/\mathcal{T}$.
 
 ## Symbols
 

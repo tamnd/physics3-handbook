@@ -47,6 +47,12 @@ title: Solutions
 4. The echoes of a gradual change cancel for each wavelength shorter than the change. A quarter-wave layer needs a trip across and back of half a period, which holds for one frequency.
 :::
 
+::: answer chk:trw-rope-join
+1. In the first and the third rows. The pulse goes from a light cord into the clothesline, so $Z_2 > Z_1$ and $\mathcal{R} < 0$.
+2. The reflected and the transmitted pulse each move \qty{1.60}{m} more than the incident pulse. If the rope makes each height smaller by the same factor, the factor cancels in $h_\mathrm{r}/h_\mathrm{t}$.
+3. With the predicted value, $0.50 \times 1.33^2 = 0.88$. With the measured value, $0.50 \times 1.28^2 = 0.82$. The measured pulse lost energy on its path of \qty{1.60}{m}, and $0.82/0.88 = 0.93$, near $0.96^2 = 0.92$.
+:::
+
 ## Exercises
 
 ::: answer exr:trw-wire
@@ -119,4 +125,72 @@ Differentiate $u$ by the chain rule, and use $\partial^2 y/\partial x\,\partial 
 
 ::: solution exr:trw-underwater
 (a) $4(412)(1.48 \times 10^{6})/(1.48 \times 10^{6} + 412)^2 = 1.11 \times 10^{-3}$. (b) $10\log_{10}(1.11 \times 10^{-3}) = -29.5$, so the sound in the water is about 30 decibels weaker. The rest of the power reflects back into the air, and almost all the sound stays above the surface.
+:::
+
+::: answer exr:trw-power-history
+(a) \qty{0.125}{s}, so $f = \qty{4.0}{Hz}$. (b) \qty{0.50}{W} and \qty{0.25}{W}. (c) \qty{2.0}{cm}. (d) \qty{0.013}{J/m}.
+:::
+
+::: solution exr:trw-power-history
+(a) The graph has four peaks in \qty{0.50}{s}, so the power has the period \qty{0.125}{s}. The power goes as the square of a sine, and it has two peaks in each period of the wave. So the wave has the period \qty{0.25}{s} and $f = \qty{4.0}{Hz}$. (b) The largest power is about \qty{0.50}{W}. The mean of the square of a sine is one half, so the mean power is \qty{0.25}{W}. (c) $Z = \sqrt{(\qty{40}{N})(\qty{0.10}{kg/m})} = \qty{2.0}{kg/s}$ and $\omega = 2\pi(\qty{4.0}{Hz}) = \qty{25.1}{rad/s}$. The largest power is $Z\omega^2A^2$, so $A = \sqrt{(\qty{0.50}{W})/((\qty{2.0}{kg/s})(\qty{25.1}{rad/s})^2)} = \qty{0.020}{m}$. (d) $v = \sqrt{(\qty{40}{N})/(\qty{0.10}{kg/m})} = \qty{20}{m/s}$. By @eq:trw-power-u, $\langle u \rangle = (\qty{0.25}{W})/(\qty{20}{m/s}) = \qty{0.013}{J/m}$.
+:::
+
+::: answer exr:trw-sketch-join
+(a) $\mathcal{R} = -0.5$ and $\mathcal{T} = 0.5$. (b) An inverted pulse of depth \qty{2.0}{cm} and width \qty{0.60}{m} with its centre at \qty{-0.60}{m}, and an upright pulse of height \qty{2.0}{cm} and width \qty{0.20}{m} with its centre at \qty{0.20}{m}. (c) 0.25 and 0.75 of the energy.
+:::
+
+::: solution exr:trw-sketch-join
+(a) At one tension $Z_2/Z_1 = \sqrt{9} = 3$, so $\mathcal{R} = (1 - 3)/(1 + 3) = -0.5$ and $\mathcal{T} = 2/(1 + 3) = 0.5$. (b) The incident pulse has the height \qty{4.0}{cm} and the width \qty{0.60}{m}, and its centre is at \qty{-0.90}{m}. Its centre moves \qty{1.50}{m} on the light string. The reflected pulse is the mirror image of this path, so its centre is at \qty{-0.60}{m}. It is upside down, \qty{2.0}{cm} deep and \qty{0.60}{m} wide. The centre of the transmitted pulse reaches the join after \qty{0.90}{m} of the path. In the time of the last \qty{0.60}{m} on the light string, it moves a third of this distance on the heavy string, so its centre is at \qty{0.20}{m}. It is \qty{2.0}{cm} high and a third as wide, \qty{0.20}{m}. (c) The energy of a triangular pulse is $2F_\mathrm{T}h^2/\ell$, where $\ell$ is half its width. The reflected pulse has half the height and the same width, so it carries $0.5^2 = 0.25$ of the energy. The transmitted pulse has half the height and a third of the width, so it carries $0.5^2 \times 3 = 0.75$. The sum is 1.
+:::
+
+::: answer exr:trw-middle
+(a) \qty{-1.5}{cm} back and \qty{1.5}{cm} into the heavy piece. (b) \qty{2.25}{cm} to the right and \qty{1.125}{cm} to the left. (c) \qty{0.10}{s} later and \qty{3.0}{m} apart. (d) 0.25, 0.5625 and 0.1406, and 0.0469 in the heavy piece.
+:::
+
+::: solution exr:trw-middle
+(a) $Z_2/Z_1 = 3$, so at the first join $\mathcal{R} = -0.5$ and $\mathcal{T} = 0.5$. The pulse that comes back is \qty{1.5}{cm} deep, and the pulse in the heavy piece is \qty{1.5}{cm} high. (b) From the heavy piece into the light string $Z_2/Z_1 = 1/3$, so $\mathcal{R} = (1 - 1/3)/(1 + 1/3) = 0.5$ and $\mathcal{T} = 2/(1 + 1/3) = 1.5$. At the second join $1.5 \times \qty{1.5}{cm} = \qty{2.25}{cm}$ leaves to the right, and $0.5 \times \qty{1.5}{cm} = \qty{0.75}{cm}$ goes back. At the first join $1.5 \times \qty{0.75}{cm} = \qty{1.125}{cm}$ leaves to the left, upright, and \qty{0.375}{cm} goes back into the heavy piece. (c) The wave speed in the heavy piece is $(\qty{30}{m/s})/3 = \qty{10}{m/s}$. The trip across and back takes $2(\qty{0.50}{m})/(\qty{10}{m/s}) = \qty{0.10}{s}$. In this time the first pulse moves $(\qty{30}{m/s})(\qty{0.10}{s}) = \qty{3.0}{m}$. (d) Each pulse lasts the same time, so its energy is proportional to $Zh^2$. The incident pulse has $Z_1(\qty{3.0}{cm})^2$. The fractions are $(1.5/3.0)^2 = 0.25$, $(2.25/3.0)^2 = 0.5625$ and $(1.125/3.0)^2 = 0.1406$. In the heavy piece $3 \times (0.375/3.0)^2 = 0.0469$ stays. The sum is 1.
+:::
+
+::: answer exr:trw-speaker
+(b) \qty{8.0e-3}{W/m^2} and \qty{8.8e-4}{W/m^2}. (c) \qty{4.4e-8}{W}. (d) The area through which the power flows does not grow.
+:::
+
+::: solution exr:trw-speaker
+(a) The same power crosses each sphere around the source, because the air keeps the energy. The area of a sphere is $4\pi r^2$. In @fig:trw-exr-sphere the part of the sound between the lines covers four times the area on the sphere of radius $2r$, so the intensity there is a quarter. (b) $I = P/(4\pi r^2)$ gives $(\qty{0.10}{W})/(4\pi(\qty{1.0}{m})^2) = \qty{8.0e-3}{W/m^2}$ and $(\qty{0.10}{W})/(4\pi(\qty{3.0}{m})^2) = \qty{8.8e-4}{W/m^2}$. (c) $(\qty{8.8e-4}{W/m^2})(\qty{0.50e-4}{m^2}) = \qty{4.4e-8}{W}$. (d) In a tube the power flows through the same area at each distance. If the walls and the air keep the energy, the intensity stays the same along the tube. In a real tube it falls slowly, because of the losses at the walls.
+:::
+
+::: answer exr:trw-whip
+(a) \qty{22.4}{m/s} and \qty{2.24}{kg/s} at the handle, \qty{224}{m/s} and \qty{0.224}{kg/s} at the tip. (b) 3.16. (c) \qty{63}{m/s}, and a ratio of about \num{8.7e4}. (d) \qty{1.1}{m} and \qty{11}{m}.
+:::
+
+::: solution exr:trw-whip
+(a) $v = \sqrt{F_\mathrm{T}/\mu}$ and $Z = \sqrt{F_\mathrm{T}\mu}$. At the handle $v = \sqrt{(\qty{50}{N})/(\qty{0.10}{kg/m})} = \qty{22.4}{m/s}$ and $Z = \sqrt{(\qty{50}{N})(\qty{0.10}{kg/m})} = \qty{2.24}{kg/s}$. At the tip $v = \qty{224}{m/s}$ and $Z = \qty{0.224}{kg/s}$. (b) The mean power is $\tfrac12 Z\omega^2A^2$, and $\omega$ is the same along the whip. If the power is the same at each point, $ZA^2$ is the same, so $A$ is proportional to $Z^{-1/2}$. The ratio is $\sqrt{2.24/0.224} = \sqrt{10} = 3.16$. (c) The power is $Zw^2$, so the velocity $w$ also goes as $Z^{-1/2}$. The tip moves at $3.16 \times \qty{20}{m/s} = \qty{63}{m/s}$. For \qty{343}{m/s} the velocity must grow by $343/20 = 17.2$. Then $Z$ must fall by $17.2^2 = 294$, and $\mu$ by $294^2 = \num{8.7e4}$. (d) The length is $v\tau$: $(\qty{22.4}{m/s})(\qty{0.05}{s}) = \qty{1.1}{m}$ at the handle and \qty{11}{m} at the tip. Near the tip the pulse is longer than the whole whip, so the change of $\mu$ along the pulse is not slow, and part of the pulse reflects. The model of a slow change fails there.
+:::
+
+::: answer exr:trw-ring-mass
+(c) At low frequencies the ring moves as a free end, with $\mathcal{R} = 1$. At high frequencies it hardly moves, and it acts as a fixed end, with $\mathcal{R} = -1$. (d) $\omega = \qty{100}{rad/s}$, $f = \qty{15.9}{Hz}$.
+:::
+
+::: hint exr:trw-ring-mass
+The string pulls the ring along the string. Its part across the pole is $-F_\mathrm{T}$ times the slope. For the waves, $\partial/\partial x$ becomes $\mp ik$, and $F_\mathrm{T}k = Z\omega$.
+:::
+
+::: solution exr:trw-ring-mass
+(a) The pole is smooth, so it pushes the ring only along $x$. Across the pole only the string pulls on the ring. The string lies to the left of the ring, so its pull across the pole is $-F_\mathrm{T}\,\partial y/\partial x$. This gives $m\,\mathrm{d}^2y/\mathrm{d}t^2 = -F_\mathrm{T}\,\partial y/\partial x$ at $x = 0$. (b) At $x = 0$, $y = \operatorname{Re}((a + b)e^{i\omega t})$ and $\partial y/\partial x = \operatorname{Re}(ik(b - a)e^{i\omega t})$. The equation of (a) gives $-m\omega^2(a + b) = iF_\mathrm{T}k(a - b) = iZ\omega(a - b)$. Divide by $-\omega$ and collect the terms: $b(iZ - m\omega) = a(iZ + m\omega)$. Multiply the top and the bottom by $-i$: $\mathcal{R} = b/a = (Z - i\omega m)/(Z + i\omega m)$. The top and the bottom are complex conjugates, so they have the same size, and $|\mathcal{R}| = 1$. No energy goes past the ring. (c) For $\omega m \ll Z$, $\mathcal{R} \to 1$, as at a free end. The ring is too light to resist the string. For $\omega m \gg Z$, $\mathcal{R} \to -1$, as at a fixed end. The ring is too heavy to follow the string. Between them the reflected wave has the full height and a shift of phase. (d) $\mathcal{R} = -i$ when $Z - i\omega m = -i(Z + i\omega m) = \omega m - iZ$, so $\omega m = Z$. Then $\omega = (\qty{0.20}{kg/s})/(\qty{2.0e-3}{kg}) = \qty{100}{rad/s}$ and $f = \qty{15.9}{Hz}$.
+:::
+
+::: answer exr:trw-lab-thin
+(a) Measured 0.17 and 1.12, predicted 0.17 and 1.17. (b) 0.95. (c) 0.70 and \qty{0.0098}{kg/m}. (d) 0.92.
+:::
+
+::: solution exr:trw-lab-thin
+(a) $\mathcal{R} = 6.8/41.0 = 0.17$ and $\mathcal{T} = 46.1/41.0 = 1.12$. The scale gives $Z_2/Z_1 = \sqrt{0.0100/0.0200} = 0.71$, so $\mathcal{R} = (1 - 0.71)/(1 + 0.71) = 0.17$ and $\mathcal{T} = 2/(1 + 0.71) = 1.17$. (b) $\mathcal{T} - \mathcal{R} = 1.12 - 0.17 = 0.95$. The four runs of the lab give 0.95 to 0.97, so this run shows the same loss. (c) $Z_2/Z_1 = 1 - 2(0.17/1.12) = 0.70$. Then $\mu_2 = 0.70^2 \times \qty{0.0200}{kg/m} = \qty{0.0098}{kg/m}$, against \qty{0.0100}{kg/m} from the scale. (d) $0.17^2 + 0.71 \times 1.12^2 = 0.92$. The join keeps the energy. The pulses lose about 4 percent of their height on the path of \qty{1.60}{m} between the marks, and $0.96^2 = 0.92$.
+:::
+
+::: answer exr:trw-pulse-points
+(a) $+0.050$, 0 and $-0.10$. (b) \qty{1.0}{m/s} down, at rest, and \qty{2.0}{m/s} up. (c) \qty{0.050}{J/m} and \qty{1.0}{W}, zero, and \qty{0.20}{J/m} and \qty{4.0}{W}.
+:::
+
+::: solution exr:trw-pulse-points
+(a) The line at $P_1$ rises \qty{1}{cm} over \qty{0.20}{m}, so the slope is $+0.050$. The crest has the slope 0. The line at $P_3$ falls \qty{2}{cm} over \qty{0.20}{m}, so the slope is $-0.10$. (b) $v = \sqrt{(\qty{20}{N})/(\qty{0.050}{kg/m})} = \qty{20}{m/s}$. For a pulse $y = f(x - vt)$ that moves to the right, the velocity is $w = \partial y/\partial t = -v\,\partial y/\partial x$ (@sec:trw-power). At $P_1$, $w = -(\qty{20}{m/s})(0.050) = \qty{-1.0}{m/s}$, so the rope moves down. At the crest $w = 0$. At $P_3$, $w = \qty{2.0}{m/s}$, up. The front of the pulse rises and its back falls. (c) By @eq:trw-energy-equal, $u = F_\mathrm{T}(\partial y/\partial x)^2$, and by @eq:trw-power-u, $P = vu$. At $P_1$, $u = (\qty{20}{N})(0.050)^2 = \qty{0.050}{J/m}$ and $P = \qty{1.0}{W}$. At the crest both are zero. At $P_3$, $u = (\qty{20}{N})(0.10)^2 = \qty{0.20}{J/m}$ and $P = \qty{4.0}{W}$. (d) $Z = \sqrt{(\qty{20}{N})(\qty{0.050}{kg/m})} = \qty{1.0}{kg/s}$. $Zw^2$ gives \qty{1.0}{W} at $P_1$ and \qty{4.0}{W} at $P_3$, as in (c).
 :::
