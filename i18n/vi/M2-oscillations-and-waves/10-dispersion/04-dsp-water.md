@@ -1,7 +1,7 @@
 ---
 title: Sóng nước
 source: content/M2-oscillations-and-waves/10-dispersion/04-dsp-water.md
-source_hash: "16cbb5f2"
+source_hash: "d0530607"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
@@ -63,6 +63,10 @@ $$ v_\mathrm{p} = \frac{\omega}{k} = \sqrt{\frac{g}{k}}, \qquad v_\mathrm{g} = \
 Với sóng mao dẫn, $\omega = \sqrt{\gamma_\mathrm{s}/\rho}\,k^{3/2}$. Khi đó
 $$ v_\mathrm{p} = \sqrt{\frac{\gamma_\mathrm{s}k}{\rho}}, \qquad v_\mathrm{g} = \frac{3}{2}\sqrt{\frac{\gamma_\mathrm{s}}{\rho}}\,k^{1/2} = \frac{3}{2}\,v_\mathrm{p}. $$ {#eq:dsp-capillary-group}
 Cả hai kết quả là trường hợp riêng của một quy tắc: nếu $\omega \propto k^p$ thì $v_\mathrm{g} = p\,v_\mathrm{p}$.
+:::
+
+::: lean der:dsp-gravity-group
+Lean kiểm tra quy tắc ở dòng cuối: với $k > 0$ và mọi $c$ và $p$ thực, hàm $ck^p$ có đạo hàm $p\,(ck^p/k)$, nên $v_\mathrm{g} = p\,v_\mathrm{p}$. Nó cũng kiểm tra trực tiếp @eq:dsp-gravity-group: với $g > 0$, đạo hàm của $\sqrt{gk}$ là $\sqrt{gk}/(2k)$. Sóng mao dẫn là quy tắc với $p = 3/2$.
 :::
 
 Vậy một nhóm sóng trọng lực đi với tốc độ bằng một nửa tốc độ của các đỉnh sóng trong nó. Trong một nhóm sóng tạo ra khi ném hòn đá xuống hồ, các đỉnh sóng mới xuất hiện ở phía sau nhóm, chạy về phía trước xuyên qua nhóm rồi biến mất ở phía trước. Một nhóm sóng mao dẫn thì ngược lại: các đỉnh sóng xuất hiện ở phía trước và chạy lùi về sau. @sec:dsp-swell-speed dùng @eq:dsp-gravity-group cho sóng lừng của đại dương.

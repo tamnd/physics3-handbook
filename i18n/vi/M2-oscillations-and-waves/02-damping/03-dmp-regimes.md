@@ -1,7 +1,7 @@
 ---
 title: Tắt dần yếu, tới hạn và mạnh
 source: content/M2-oscillations-and-waves/02-damping/03-dmp-regimes.md
-source_hash: "9b902d05"
+source_hash: "9b078df5"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,6 +31,10 @@ $$ \ddot{x} + 2\omega_0\dot{x} + \omega_0^2x = D\left(-2\omega_0 + \omega_0^2t +
 Vậy $te^{-\omega_0t}$ là một nghiệm thứ hai, và mọi chuyển động khi tắt dần tới hạn có dạng
 $$ x(t) = (C + Dt)\,e^{-\omega_0t} . $$ {#eq:dmp-critical}
 Khi thả không vận tốc đầu từ $x_0$, $C = x_0$ và $D = \omega_0x_0$, nên $x = x_0(1 + \omega_0t)\,e^{-\omega_0t}$.
+:::
+
+::: lean der:dmp-critical
+Lean kiểm tra rằng $x(t) = (C + Dt)\,e^{-\omega_0t}$ là nghiệm của $\ddot{x} + 2\omega_0\dot{x} + \omega_0^2x = 0$ tại mọi thời điểm, với mọi $C$, $D$ và $\omega_0$ thực. Nó cũng kiểm tra rằng $x = x_0(1 + \omega_0t)\,e^{-\omega_0t}$ có $x(0) = x_0$ và $\dot{x}(0) = 0$. Lean không kiểm tra rằng mọi chuyển động tắt dần tới hạn đều có dạng @eq:dmp-critical.
 :::
 
 @fig:dmp-regimes cho thấy ba chế độ từ cùng một trạng thái ban đầu. Khi tắt dần yếu, vật đi qua số không rồi quay lại. Khi tắt dần mạnh, vật trở về từ từ: tại $\gamma = 5\omega_0$, nó vẫn còn 9 % độ dời ban đầu lúc $t = 12/\omega_0$. Tắt dần tới hạn trở về sớm nhất trong ba chế độ, và nó không bao giờ đi qua số không.

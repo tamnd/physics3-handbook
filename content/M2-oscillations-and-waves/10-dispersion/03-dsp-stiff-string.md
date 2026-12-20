@@ -57,6 +57,10 @@ $$ \frac{f_n}{n f_1} = \sqrt{\frac{1 + Bn^2}{1 + B}} \approx 1 + \frac{B}{2}\lef
 where the last step uses $\sqrt{1 + \epsilon} \approx 1 + \epsilon/2$ for small $\epsilon$ and keeps only the first order in $B$. It holds while $Bn^2 \ll 1$.
 :::
 
+::: lean der:dsp-overtones
+Lean checks @eq:dsp-overtones and the exact form of @eq:dsp-overtone-ratio, for $v > 0$, $L > 0$, $\beta \ge 0$ and each mode $n \ge 1$. It takes $f_n = \omega_n/(2\pi)$ with $\omega_n^2 = v^2k_n^2 + \beta k_n^4$ and $k_n = n\pi/L$. Lean does not check the approximation for small $B$, or @eq:dsp-inharmonicity for a round wire.
+:::
+
 The number $B$ is the inharmonicity of the string. For $B = 0$ the overtones are exact multiples of $f_1$. For $B > 0$ overtone $n$ is sharp by the fraction $B(n^2 - 1)/2$, and this grows as $n^2$. Musicians measure small ratios of frequency in cents: one cent is $1/1200$ of an octave, so a ratio $r$ is $1200\log_2 r$ cents. For small $B$, overtone $n$ is sharp by about $865.6\,B(n^2 - 1)$ cents. @fig:dsp-stiff-partials shows the ratio of @eq:dsp-overtone-ratio for three values of $B$. By @eq:dsp-inharmonicity, $B$ grows as $d^4$ and falls as $L^2$. Short, thick strings are the most inharmonic. They are at the top of the piano, and in small pianos.
 
 ::: figure fig:dsp-stiff-partials {fig=m2-10-stiff-partials width=1.0}

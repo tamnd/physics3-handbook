@@ -29,6 +29,10 @@ $$ x(t) = (C + Dt)\,e^{-\omega_0t} . $$ {#eq:dmp-critical}
 From rest at $x_0$, $C = x_0$ and $D = \omega_0x_0$, so $x = x_0(1 + \omega_0t)\,e^{-\omega_0t}$.
 :::
 
+::: lean der:dmp-critical
+Lean checks that $x(t) = (C + Dt)\,e^{-\omega_0t}$ solves $\ddot{x} + 2\omega_0\dot{x} + \omega_0^2x = 0$ at each time, for all real $C$, $D$ and $\omega_0$. It also checks that $x = x_0(1 + \omega_0t)\,e^{-\omega_0t}$ has $x(0) = x_0$ and $\dot{x}(0) = 0$. Lean does not check that every motion at critical damping has the form @eq:dmp-critical.
+:::
+
 @fig:dmp-regimes shows the three regimes from the same start. The weak damping swings through zero and back. The strong damping creeps: at $\gamma = 5\omega_0$ it still has 9 % of its start at $t = 12/\omega_0$. Critical damping comes back first of the three, and it never crosses zero.
 
 ::: figure fig:dmp-regimes {fig=m2-02-regimes width=1 interactive=dmp-regimes}

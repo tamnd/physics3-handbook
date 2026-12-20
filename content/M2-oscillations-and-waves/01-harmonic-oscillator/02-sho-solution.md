@@ -55,6 +55,10 @@ $$ E_d(t) = \tfrac12 m\dot{d}^2 + \tfrac12 k d^2 . $$
 Its derivative is $\dot{E}_d = m\dot{d}\ddot{d} + kd\dot{d} = \dot{d}\,(m\ddot{d} + kd) = 0$ at each time. A function with the derivative zero at each time is constant, by the mean value theorem. So $E_d(t) = E_d(0) = 0$ for all $t$. But $E_d$ is a sum of two terms that are never negative, and the sum is zero only when both are zero. So $d(t) = 0$ for all $t$, and $x_1 = x_2$.
 :::
 
+::: lean der:sho-uniqueness
+Lean checks this derivation for two motions on a line, with the mass $m > 0$ and the spring constant $k > 0$. Each motion has a position, a velocity and an acceleration, each the derivative of the one before, and each obeys the second law with the force $-kx$. If the two motions have the same position and the same velocity at $t = 0$, then Lean shows $x_1(t) = x_2(t)$ at each time. For the step from the derivative zero to a constant function, Lean uses a theorem of Mathlib that comes from the mean value theorem.
+:::
+
 Now every solution of @eq:sho has the form @eq:sho-solution. Take any solution, and read its $x_0$ and $v_0$ at $t = 0$. @eq:sho-initial gives an $A$ and a $\varphi$, and the cosine with these numbers has the same start. By @der:sho-uniqueness the two are the same motion. The same idea is the uniqueness theorem for linear differential equations of Math 3.0 (math3:N4). It is also the reason why mechanics can predict at all: the position and the velocity now fix the whole future of the oscillator.
 
 The phase plane shows this as a picture. Plot the state of the oscillator, the pair $(x, \dot{x})$, as a point, as in @fig:sho-phase-plane. As time goes on, the point moves. By @eq:sho-solution, $x = A\cos(\omega_0 t - \varphi)$ and $\dot{x}/\omega_0 = -A\sin(\omega_0 t - \varphi)$, so the point moves on the ellipse $x^2/A^2 + \dot{x}^2/(\omega_0 A)^2 = 1$, clockwise, once in each period. Each state lies on one ellipse, so the paths of two different motions never cross. The ellipses are the curves of constant energy, as @sec:sho-energy shows.

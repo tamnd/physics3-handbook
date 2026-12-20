@@ -14,6 +14,10 @@ $$ U = \int_0^I LI'\,\mathrm{d}I' = \frac12 LI^2 . $$ {#eq:lac-inductor-energy}
 The energy depends only on the current at the end, and not on how fast the current grew.
 :::
 
+::: lean der:lac-inductor-energy
+Lean checks the integral of @eq:lac-inductor-energy, $\int_0^I LI'\,\mathrm{d}I' = \tfrac12 LI^2$, for any real $L$ and $I$, with the integral of Mathlib. The step from the power $LI\,\mathrm{d}I/\mathrm{d}t$ to this integral is not in Lean.
+:::
+
 @fig:lac-lr-energy shows the balance of power in an LR circuit. At first all the work of the battery goes into the coil. At the end all of it heats the resistor. The area between the two curves is $\tfrac12 LI_\mathrm{f}^2$. When the current falls, $\mathrm{d}I/\mathrm{d}t$ is negative and the coil gives energy back to the circuit. In @eq:lac-lr-fall the resistor takes all of it as heat.
 
 ::: figure fig:lac-lr-energy {fig=e1-11-lr-energy width=0.8}

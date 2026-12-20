@@ -1,7 +1,7 @@
 ---
 title: Hiệu ứng Doppler
 source: content/M2-oscillations-and-waves/11-waves-in-space/04-wsp-doppler.md
-source_hash: "6c341eb1"
+source_hash: "f5bfd579"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
@@ -43,6 +43,10 @@ nên
 $$ t_n = \frac{D + nT(v - v_\mathrm{src})}{v + v_\mathrm{obs}}. $$
 Thời gian giữa hai đỉnh sóng tới người quan sát là $t_{n+1} - t_n = T(v - v_\mathrm{src})/(v + v_\mathrm{obs})$, như nhau với mọi $n$. Nghịch đảo của nó là tần số mà người quan sát đo được:
 $$ f' = f\,\frac{v + v_\mathrm{obs}}{v - v_\mathrm{src}}. $$ {#eq:wsp-doppler}
+:::
+
+::: lean der:wsp-doppler
+Lean kiểm tra phép suy ra này với $T > 0$, $\lvert v_\mathrm{src}\rvert < v$ và $v_\mathrm{obs} > -v$. Với mỗi đỉnh sóng $n$, nó chỉ ra rằng đỉnh sóng gặp người quan sát tại thời điểm $t$ đúng khi $t = t_n$. Nó chỉ ra rằng $t_{n+1} - t_n = T(v - v_\mathrm{src})/(v + v_\mathrm{obs})$ với mọi $n$, rằng thời gian này dương, và nghịch đảo của nó là @eq:wsp-doppler với $f = 1/T$.
 :::
 
 Với $v_\mathrm{obs} = 0$, đây là trường hợp nguồn chuyển động, và với $v_\mathrm{src} = 0$ là người quan sát chuyển động. Chuyển động lại gần nhau làm tăng tần số, và chuyển động ra xa nhau làm giảm nó. Khoảng cách $D$ biến mất: độ dịch phụ thuộc vào các tốc độ, không phụ thuộc vào nguồn ở xa bao nhiêu. @fig:wsp-doppler-ratio so sánh hai trường hợp. Với các tốc độ nhỏ hơn nhiều so với $v$, chúng trùng nhau: cả hai cho $f' \approx f(1 + u/v)$ với một tốc độ $u$ hướng về phía bên kia. Với các tốc độ lớn hơn, chúng khác nhau. Một nguồn đi tới với $v/2$ làm tần số tăng gấp đôi, nhưng một người quan sát đi tới với $v/2$ chỉ làm nó tăng thêm một nửa. Khi tốc độ của một nguồn đang đi tới tiến gần $v$, tần số tăng lên không giới hạn. Một người quan sát đi ra xa với tốc độ $v$ không nghe thấy gì, vì không đỉnh sóng nào đuổi kịp.

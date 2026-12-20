@@ -1,7 +1,7 @@
 ---
 title: Dây cứng
 source: content/M2-oscillations-and-waves/10-dispersion/03-dsp-stiff-string.md
-source_hash: "f9e53b50"
+source_hash: "2addd628"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
@@ -59,6 +59,10 @@ $$ B = \frac{\pi^3 Y d^4}{64\,F_\mathrm{T}L^2}. $$ {#eq:dsp-inharmonicity}
 Tần số cơ bản là $f_1 = (v/2L)\sqrt{1 + B}$. Chia hai biểu thức:
 $$ \frac{f_n}{n f_1} = \sqrt{\frac{1 + Bn^2}{1 + B}} \approx 1 + \frac{B}{2}\left(n^2 - 1\right), $$ {#eq:dsp-overtone-ratio}
 trong đó bước cuối dùng $\sqrt{1 + \epsilon} \approx 1 + \epsilon/2$ với $\epsilon$ nhỏ và chỉ giữ bậc nhất theo $B$. Nó đúng khi $Bn^2 \ll 1$.
+:::
+
+::: lean der:dsp-overtones
+Lean kiểm tra @eq:dsp-overtones và dạng chính xác của @eq:dsp-overtone-ratio, với $v > 0$, $L > 0$, $\beta \ge 0$ và mọi mode $n \ge 1$. Nó lấy $f_n = \omega_n/(2\pi)$ với $\omega_n^2 = v^2k_n^2 + \beta k_n^4$ và $k_n = n\pi/L$. Lean không kiểm tra phép gần đúng cho $B$ nhỏ, hay @eq:dsp-inharmonicity cho một dây tròn.
 :::
 
 Số $B$ là độ bất điều hoà của dây. Khi $B = 0$, các họa âm là bội đúng của $f_1$. Khi $B > 0$, họa âm $n$ cao hơn một phần $B(n^2 - 1)/2$, và phần này tăng theo $n^2$. Nhạc sĩ đo các tỉ số tần số nhỏ bằng cent: một cent là $1/1200$ quãng tám, nên tỉ số $r$ bằng $1200\log_2 r$ cent. Với $B$ nhỏ, họa âm $n$ cao hơn khoảng $865{,}6\,B(n^2 - 1)$ cent. @fig:dsp-stiff-partials vẽ tỉ số của @eq:dsp-overtone-ratio với ba giá trị của $B$. Theo @eq:dsp-inharmonicity, $B$ tăng theo $d^4$ và giảm theo $L^2$. Dây ngắn và dày bất điều hoà nhiều nhất. Chúng nằm ở đầu cao của đàn piano, và trong những cây đàn nhỏ.

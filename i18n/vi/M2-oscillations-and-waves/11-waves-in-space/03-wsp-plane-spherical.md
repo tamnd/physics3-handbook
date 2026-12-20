@@ -1,7 +1,7 @@
 ---
 title: Sóng phẳng và sóng cầu
 source: content/M2-oscillations-and-waves/11-waves-in-space/03-wsp-plane-spherical.md
-source_hash: "797f4969"
+source_hash: "96f8abf0"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
@@ -58,6 +58,10 @@ $$ \frac{\partial^2 u}{\partial t^2} = v^2\,\frac{\partial^2 u}{\partial r^2}, $
 là phương trình sóng trên một đường thẳng, với $r$ thay cho $x$. Theo nghiệm của d'Alembert trong Chương 6, $u = f(r - vt)$ là một nghiệm với mọi hàm $f$ có đạo hàm cấp hai. Vậy
 $$ \psi(r, t) = \frac{f(r - vt)}{r} $$ {#eq:wsp-spherical-wave}
 là nghiệm của phương trình sóng trong ba chiều tại mọi điểm trừ nguồn, $r = 0$. Đó là một sóng đi ra từ nguồn với tốc độ $v$. Nghiệm $g(r + vt)/r$ đi vào phía nguồn, và một nguồn ở ngoài trời không tạo ra nó.
+:::
+
+::: lean der:wsp-spherical-wave
+Lean kiểm tra rằng $\psi$ của @eq:wsp-spherical-wave thoả mãn @eq:wsp-wave-3d tại mọi điểm có $r > 0$ và tại mọi thời điểm. Nó lấy các đạo hàm cấp hai theo $t$, $x$, $y$ và $z$ lần lượt từng cái. Nó giả thiết rằng $f$ có đạo hàm $f'$ tại mọi điểm và $f'$ có đạo hàm $f''$ tại mọi điểm.
 :::
 
 Hình dạng của sóng, tức hàm $f$, đi ra mà không đổi. Độ cao của nó giảm theo $1/r$. @fig:wsp-spherical-pulse theo dõi một xung ngắn, một tiếng vỗ tay, ở ba thời điểm: khi khoảng cách tăng gấp đôi, độ cao giảm một nửa, nhưng $r\psi$ giữ nguyên hình dạng. Ở xa nguồn, mặt sóng là một mặt cầu rất lớn, và một mảnh nhỏ của nó gần như phẳng. Ở đó sóng cầu trông như một sóng phẳng với $\mathbf{k}$ dọc theo đường thẳng từ nguồn. @fig:wsp-spherical-wavefronts cho thấy điều này với một sóng có một tần số, $f(s) = C\cos(ks)$, cho

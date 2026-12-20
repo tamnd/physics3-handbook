@@ -1,7 +1,7 @@
 ---
 title: Màng
 source: content/M2-oscillations-and-waves/11-waves-in-space/01-wsp-membrane.md
-source_hash: "3d87f37c"
+source_hash: "a69c4dd7"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
@@ -48,6 +48,10 @@ Số hạng thứ nhất chỉ phụ thuộc vào $x$ và số hạng thứ hai 
 $$ X'' = -k_x^2 X, \qquad Y'' = -k_y^2 Y, \qquad k_x^2 + k_y^2 = \frac{\omega^2}{v^2}. $$
 Phương trình thứ nhất là phương trình của một sợi dây. Với $X(0) = 0$, nghiệm của nó là $X = \sin k_x x$. (Một hằng số dương thay cho $-k_x^2$ cho một hàm tăng, không thể bằng không ở cả hai đầu.) Điều kiện $X(L_x) = 0$ đòi hỏi $k_x L_x = m\pi$ với $m = 1, 2, 3, \dots$, và tương tự $k_y L_y = n\pi$ với $n = 1, 2, 3, \dots$. Các mode là
 $$ z_{mn} = A\sin\frac{m\pi x}{L_x}\,\sin\frac{n\pi y}{L_y}\,\cos\omega_{mn} t, \qquad \omega_{mn} = v\pi\sqrt{\left(\frac{m}{L_x}\right)^2 + \left(\frac{n}{L_y}\right)^2}. $$ {#eq:wsp-rect-modes}
+:::
+
+::: lean der:wsp-rect-modes
+Lean kiểm tra rằng mỗi mode của @eq:wsp-rect-modes là nghiệm của @eq:wsp-membrane, và nó bằng không trên bốn cạnh $x = 0$, $x = L_x$, $y = 0$ và $y = L_y$. Nó giả thiết $\sigma \ne 0$, $v^2 = S/\sigma$, $L_x \ne 0$ và $L_y \ne 0$, và kết quả đúng với mọi số tự nhiên $m$ và $n$ và mọi $A$ thực. Lean không kiểm tra phép tách biến, nên nó không chỉ ra rằng không có mode nào khác.
 :::
 
 Bước này được gọi là phương pháp tách biến. Nó biến một phương trình hai biến thành hai phương trình, mỗi phương trình một biến, và mỗi phương trình là phương trình của một sợi dây mà ta đã biết. Math 3.0 trình bày phương pháp này một cách tổng quát (math3:N9). Tần số của các mode là $f_{mn} = \omega_{mn}/(2\pi)$:

@@ -71,6 +71,10 @@ So the current is $I = I_0\cos(\omega t - \varphi)$, with
 $$ I_0 = \frac{V_0}{\sqrt{R^2 + \left(\omega L - 1/(\omega C)\right)^2}} . $$ {#eq:lac-i0}
 :::
 
+::: lean der:lac-driven
+Lean checks this derivation for $R > 0$ and $\omega \ne 0$. It assumes that the complex number $\hat{q}$ obeys $(-\omega^2L + i\omega R + 1/C)\hat{q} = V_0$. From this it shows that $q = \mathrm{Re}[\hat{q}\,e^{i\omega t}]$ solves @eq:lac-driven-ode at each time, that $i\omega\hat{q} = V_0/Z$ with $Z$ of @eq:lac-z-series, that $|Z| = \sqrt{R^2 + X^2}$, and that $|\hat{I}| = |V_0|/\sqrt{R^2 + X^2}$, as in @eq:lac-i0. Lean does not check the angle $\varphi$.
+:::
+
 The current falls behind the source by the angle $\varphi$. Above the frequency where $X = 0$ the coil wins, $\varphi$ is positive, and the current lags. Below it the capacitor wins, $\varphi$ is negative, and the current leads. @fig:lac-z-plane shows $Z$ as an arrow in the complex plane. As $\omega$ grows, its tip moves up the line $\mathrm{Re}\,Z = R$.
 
 ::: figure fig:lac-z-plane {fig=e1-11-z-plane width=0.6}
@@ -81,7 +85,15 @@ The impedance $Z$ of the circuit of @ex:lac-driven in the complex plane, at $\qt
 
 The amplitude of the current, @eq:lac-i0, is largest when $X = 0$, that is when $\omega L = 1/(\omega C)$. This happens at
 $$ \omega_0 = \frac{1}{\sqrt{LC}} , $$
-the frequency of the free LC circuit of @eq:lac-lc-omega. The large response of a system driven at its own frequency is called resonance, and in a circuit it is **electrical resonance**. At resonance the voltages of the coil and the capacitor cancel, $Z = R$, the current is $V_0/R$, and it is in step with the source. The voltage of the capacitor then has the amplitude
+the frequency of the free LC circuit of @eq:lac-lc-omega.
+
+::: derivation der:lac-z-minimum (The smallest impedance)
+Keep $R > 0$, $L > 0$ and $C > 0$ fixed, and let $\omega > 0$ change. Only $X = \omega L - 1/(\omega C)$ depends on $\omega$, and $X^2 \ge 0$, so
+$$ |Z| = \sqrt{R^2 + X^2} \ge \sqrt{R^2} = R , $$
+with equality exactly when $X = 0$. So @eq:lac-i0 gives $I_0 = V_0/|Z| \le V_0/R$, again with equality exactly when $X = 0$. Multiply $\omega L = 1/(\omega C)$ by $\omega/L$. Then $\omega^2 = 1/(LC)$, and its only positive root is $\omega_0 = 1/\sqrt{LC}$.
+:::
+
+The large response of a system driven at its own frequency is called resonance, and in a circuit it is **electrical resonance**. At resonance the voltages of the coil and the capacitor cancel, $Z = R$, the current is $V_0/R$, and it is in step with the source. The voltage of the capacitor then has the amplitude
 $$ V_{C} = \frac{I_0}{\omega_0C} = \frac{V_0}{R}\,\omega_0L = QV_0 , $$ {#eq:lac-vc-res}
 with $Q = \omega_0L/R$ from @eq:lac-q. A circuit with $Q = 100$ has a hundred times the voltage of the source across its capacitor.
 

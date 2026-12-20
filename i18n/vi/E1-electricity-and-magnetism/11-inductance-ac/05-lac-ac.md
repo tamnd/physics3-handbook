@@ -1,7 +1,7 @@
 ---
 title: Mạch điện xoay chiều và tổng trở
 source: content/E1-electricity-and-magnetism/11-inductance-ac/05-lac-ac.md
-source_hash: "3b14e6b5"
+source_hash: "ccfffa79"
 translator: agent
 reviewed_by: ""
 ---
@@ -73,6 +73,10 @@ Vậy dòng điện là $I = I_0\cos(\omega t - \varphi)$, với
 $$ I_0 = \frac{V_0}{\sqrt{R^2 + \left(\omega L - 1/(\omega C)\right)^2}} . $$ {#eq:lac-i0}
 :::
 
+::: lean der:lac-driven
+Lean kiểm tra phép suy ra này với $R > 0$ và $\omega \ne 0$. Nó giả thiết rằng số phức $\hat{q}$ thoả mãn $(-\omega^2L + i\omega R + 1/C)\hat{q} = V_0$. Từ đó nó chỉ ra rằng $q = \mathrm{Re}[\hat{q}\,e^{i\omega t}]$ là nghiệm của @eq:lac-driven-ode tại mọi thời điểm, rằng $i\omega\hat{q} = V_0/Z$ với $Z$ của @eq:lac-z-series, rằng $|Z| = \sqrt{R^2 + X^2}$, và $|\hat{I}| = |V_0|/\sqrt{R^2 + X^2}$, như trong @eq:lac-i0. Lean không kiểm tra góc $\varphi$.
+:::
+
 Dòng điện trễ pha so với nguồn một góc $\varphi$. Ở trên tần số mà tại đó $X = 0$, cuộn dây chiếm ưu thế, $\varphi$ dương, và dòng điện trễ pha. Ở dưới tần số đó, tụ điện chiếm ưu thế, $\varphi$ âm, và dòng điện sớm pha. @fig:lac-z-plane biểu diễn $Z$ thành một mũi tên trong mặt phẳng phức. Khi $\omega$ tăng, đầu mũi tên đi lên dọc theo đường $\mathrm{Re}\,Z = R$.
 
 ::: figure fig:lac-z-plane {fig=e1-11-z-plane width=0.6}
@@ -83,7 +87,15 @@ Tổng trở $Z$ của mạch trong @ex:lac-driven trên mặt phẳng phức, �
 
 Biên độ của dòng điện, @eq:lac-i0, lớn nhất khi $X = 0$, tức là khi $\omega L = 1/(\omega C)$. Điều này xảy ra tại
 $$ \omega_0 = \frac{1}{\sqrt{LC}} , $$
-tần số của mạch LC tự do trong @eq:lac-lc-omega. Đáp ứng lớn của một hệ được kích thích ở chính tần số của nó gọi là cộng hưởng, và trong một mạch điện, đó là **cộng hưởng điện**. Khi cộng hưởng, điện áp của cuộn dây và của tụ điện triệt tiêu nhau, $Z = R$, dòng điện bằng $V_0/R$, và nó cùng pha với nguồn. Khi đó điện áp của tụ điện có biên độ
+tần số của mạch LC tự do trong @eq:lac-lc-omega.
+
+::: derivation der:lac-z-minimum (Tổng trở nhỏ nhất)
+Giữ $R > 0$, $L > 0$ và $C > 0$ cố định, và cho $\omega > 0$ thay đổi. Chỉ có $X = \omega L - 1/(\omega C)$ phụ thuộc vào $\omega$, và $X^2 \ge 0$, nên
+$$ |Z| = \sqrt{R^2 + X^2} \ge \sqrt{R^2} = R , $$
+với dấu bằng đúng khi $X = 0$. Vậy @eq:lac-i0 cho $I_0 = V_0/|Z| \le V_0/R$, cũng với dấu bằng đúng khi $X = 0$. Nhân $\omega L = 1/(\omega C)$ với $\omega/L$. Khi đó $\omega^2 = 1/(LC)$, và nghiệm dương duy nhất của nó là $\omega_0 = 1/\sqrt{LC}$.
+:::
+
+Đáp ứng lớn của một hệ được kích thích ở chính tần số của nó gọi là cộng hưởng, và trong một mạch điện, đó là **cộng hưởng điện**. Khi cộng hưởng, điện áp của cuộn dây và của tụ điện triệt tiêu nhau, $Z = R$, dòng điện bằng $V_0/R$, và nó cùng pha với nguồn. Khi đó điện áp của tụ điện có biên độ
 $$ V_{C} = \frac{I_0}{\omega_0C} = \frac{V_0}{R}\,\omega_0L = QV_0 , $$ {#eq:lac-vc-res}
 với $Q = \omega_0L/R$ từ @eq:lac-q. Một mạch có $Q = 100$ có điện áp trên tụ điện gấp một trăm lần điện áp của nguồn.
 

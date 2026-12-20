@@ -1,7 +1,7 @@
 ---
 title: Sóng lừng và vệt sóng sau tàu
 source: content/M2-oscillations-and-waves/10-dispersion/05-dsp-swell-wake.md
-source_hash: "4c61f9ef"
+source_hash: "d30621a7"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
@@ -114,6 +114,11 @@ Giả sử thuyền ở điểm $O$ tại thời điểm $0$ và ở $B$ tại t
 
 *Bước 3: mép của vệt sóng.* Sóng phát ra tại mọi điểm trước đó cũng xử sự như vậy, với mọi đường tròn tỉ lệ với khoảng cách tính ngược từ $B$. Vậy năng lượng lấp đầy hình nón đỉnh $B$ tiếp xúc với tất cả các đường tròn nhỏ. Nửa góc $\theta_\mathrm{K}$ của nó thoả mãn
 $$ \sin\theta_\mathrm{K} = \frac{Ut/4}{3Ut/4} = \frac{1}{3}, \qquad \theta_\mathrm{K} = \arcsin\frac{1}{3} = 19.47^\circ. $$ {#eq:dsp-kelvin-angle}
+:::
+
+::: lean der:dsp-kelvin-angle
+<!-- phb:allow U002 O, B, P and E are points, and OB is a segment -->
+Lean kiểm tra kết quả của các Bước 2 và 3 trong toạ độ. Nó đặt $B$ ở gốc và $O$ ở $(-D, 0)$, với $D = Ut > 0$, và năng lượng của sóng $\theta$ ở điểm $E = O + \tfrac12 D\cos\theta\,(\cos\theta, \sin\theta)$ của Bước 2. Với mọi $\theta$, nó chỉ ra $3\lvert E_y\rvert \le \lvert BE\rvert$, nên đường từ $B$ tới $E$ hợp với đường đi một góc không quá $\arcsin(1/3)$. Nó cũng chỉ ra rằng có một $\theta$ cho dấu bằng. Bước 1 và $v_\mathrm{g} = v_\mathrm{p}/2$ là giả thiết trong Lean: chúng cho điểm $E$.
 :::
 
 ::: figure fig:dsp-kelvin-construction {fig=m2-10-kelvin-construction width=0.8}

@@ -17,6 +17,10 @@ The energy never grows, and it falls at the rate at which the drag force does wo
 $$ E \approx E_0\,e^{-\gamma t} . $$ {#eq:dmp-energy-decay}
 :::
 
+::: lean der:dmp-energy-loss
+Lean checks the exact part of this derivation for any motion on a line that obeys the second law with the force $-kx - b\dot{x}$. It shows that $E$ has the derivative $-b\dot{x}^2$ at each time, and that for $b \ge 0$ the energy never grows: $E(t_2) \le E(t_1)$ when $t_1 \le t_2$. The mean over a cycle and @eq:dmp-energy-decay are approximations for weak damping, and Lean does not check them.
+:::
+
 The energy falls at the rate $\gamma$, twice the rate $\gamma/2$ of the amplitude, because $E$ is proportional to the square of the amplitude. The time
 $$ \tau = \frac{1}{\gamma} $$ {#eq:dmp-tau}
 is the decay time of the energy: in the time $\tau$ the energy falls by the factor $e$. @fig:dmp-energy-log shows the exact energy on a logarithmic scale. It falls in steps, fast where the block moves fast and not at all at the turning points, where $\dot{x} = 0$. Averaged over the steps it follows the straight line of @eq:dmp-energy-decay.

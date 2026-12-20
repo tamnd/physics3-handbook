@@ -1,7 +1,7 @@
 ---
 title: Dao động tử tắt dần
 source: content/M2-oscillations-and-waves/02-damping/02-dmp-equation.md
-source_hash: "4f3ad77b"
+source_hash: "2f6663e6"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,6 +40,10 @@ $$ s^2 + \gamma s + \omega_0^2 = 0 . $$ {#eq:dmp-characteristic}
 Đây là phương trình đặc trưng của dao động tử. Các nghiệm của nó là
 $$ s_\pm = -\frac{\gamma}{2} \pm \sqrt{\frac{\gamma^2}{4} - \omega_0^2} . $$ {#eq:dmp-roots}
 Khi hai nghiệm khác nhau, mọi nghiệm của phương trình chuyển động là $x = C_+e^{s_+t} + C_-e^{s_-t}$, với $C_\pm$ được xác định bởi $x(0)$ và $\dot{x}(0)$.
+:::
+
+::: lean der:dmp-roots
+Lean kiểm tra phép suy ra này với số phức. Với $\gamma$ và $\omega_0$ thực, một số phức $C \ne 0$ và một số phức $s$, nó chỉ ra rằng $x(t) = Ce^{st}$ là nghiệm của @eq:dmp-standard tại mọi thời điểm thực đúng khi $s^2 + \gamma s + \omega_0^2 = 0$. Lean lấy đạo hàm của chính $x$. Nó không kiểm tra câu cuối, rằng mọi nghiệm là tổng của hai hàm mũ.
 :::
 
 Dấu của biểu thức dưới căn chia chuyển động thành ba trường hợp. Nếu $\gamma < 2\omega_0$, sự tắt dần là yếu, và các nghiệm là số phức. Nếu $\gamma > 2\omega_0$, nó là mạnh, và cả hai nghiệm đều thực và âm. Nếu $\gamma = 2\omega_0$, hai nghiệm bằng nhau. @sec:dmp-regimes xét cả ba trường hợp. Ở đây ta xét trường hợp yếu, trường hợp của chiếc xích đu và cây đàn guitar.

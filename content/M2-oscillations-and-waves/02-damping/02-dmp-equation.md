@@ -38,6 +38,10 @@ $$ s_\pm = -\frac{\gamma}{2} \pm \sqrt{\frac{\gamma^2}{4} - \omega_0^2} . $$ {#e
 When the two roots differ, every solution is $x = C_+e^{s_+t} + C_-e^{s_-t}$, with $C_\pm$ fixed by $x(0)$ and $\dot{x}(0)$.
 :::
 
+::: lean der:dmp-roots
+Lean checks this derivation with complex numbers. For real $\gamma$ and $\omega_0$, a complex $C \ne 0$ and a complex $s$, it shows that $x(t) = Ce^{st}$ solves @eq:dmp-standard at each real time exactly when $s^2 + \gamma s + \omega_0^2 = 0$. Lean takes the derivatives of $x$ itself. It does not check the last sentence, that every solution is a sum of the two exponentials.
+:::
+
 The sign under the square root splits the motion into three cases. If $\gamma < 2\omega_0$, the damping is weak, and the roots are complex. If $\gamma > 2\omega_0$, it is strong, and both roots are real and negative. If $\gamma = 2\omega_0$, the two roots are equal. @sec:dmp-regimes treats all three. Here we take the weak case, the one of the swing and the guitar.
 
 ## Weak damping
