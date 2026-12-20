@@ -26,6 +26,10 @@ At which displacement is the kinetic energy of an oscillator three times its pot
 Write $2\cos\omega t + 3\cos(\omega t - \pi/3)$ as one cosine, first by adding the complex amplitudes and then with @eq:sho-cs. Draw the arrows.
 :::
 
+::: exercise exr:sho-lab-predict {level=1 kind=data}
+Use your result of @lab:sho-phone-spring, or the simulated values $k = \qty{24.13}{N/m}$ and $m_\mathrm{eff} = \qty{16.8}{g}$. (a) Predict the period with \qty{300}{g} of water in the bag, so that $m = \qty{0.505}{kg}$. (b) A reader leaves out $m_\mathrm{eff}$ and finds $k = 4\pi^2 m/T^2$ from the first row of the table only. What does the reader get, and by how much is it wrong? (c) The spring has the mass \qty{45}{g}. Which intercept of the line of @fig:sho-lab-fit does @eq:sho-spring-mass predict? Compare it with the intercept of the fit.
+:::
+
 ::: exercise exr:sho-two-springs {level=2 kind=derivation}
 A block of mass $m$ is joined to two springs with the constants $k_1$ and $k_2$ in the two ways of @fig:sho-exr-springs. (a) Show that between two walls the block oscillates with $\omega_0^2 = (k_1 + k_2)/m$, whatever the stretch of the springs at rest. (b) Show that end to end the two springs act as one spring with $1/k = 1/k_1 + 1/k_2$. (c) Take $m = \qty{0.40}{kg}$, $k_1 = \qty{30}{N/m}$ and $k_2 = \qty{50}{N/m}$, and find both periods.
 :::
@@ -88,6 +92,10 @@ How much water must you pour into the wine bottle of @sec:sho-examples to make i
 
 ::: exercise exr:sho-cubic {level=2 kind=derivation}
 A body of mass $m$ moves under the force $F_x = -k_3 x^3$, with no linear part. (a) Use units to show that its period has the form $T = C\sqrt{m/k_3}/A$, with a pure number $C$. (b) The body is let go from rest at $x = A$, and then from $x = 2A$. Compare the periods and the largest speeds. (c) Sketch the energy well, and explain from it why a larger swing takes less time here and more time for a pendulum.
+:::
+
+::: exercise exr:sho-lab-band {level=2 kind=data}
+Use the table of the band in @sec:sho-phone-spring, or your own readings. (a) For the first and the last rows, compute $4\pi^2 m/T^2$ and $mg/x$. (b) The simulated band has the force $F = (\qty{15}{N/m})x + (\qty{400}{N/m^3})x^3$. Find $\mathrm{d}F/\mathrm{d}x$ at the two stretches, and compare it with the two results of (a). (c) Use (b) to explain why the period grows by only 12 percent while the load grows by the factor 2.2.
 :::
 
 ::: exercise exr:sho-virial {level=3 kind=derivation}

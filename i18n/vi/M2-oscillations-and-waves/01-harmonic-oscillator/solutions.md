@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/M2-oscillations-and-waves/01-harmonic-oscillator/solutions.md
-source_hash: "c63b23ab"
+source_hash: "4840893f"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
@@ -46,6 +46,12 @@ reviewed_by: ""
 3. Thể tích còn một nửa làm $\omega_0$ tăng $\sqrt{2}$ lần, theo @eq:sho-bottle: nốt nhạc gần \qty{153}{Hz}.
 :::
 
+::: answer chk:sho-phone-spring
+1. Tung độ gốc là một số nhỏ, \qty{0.0275}{s^2}, tìm được bằng cách kéo dài đường thẳng từ tải nhẹ nhất, \qty{0.205}{kg}, về đến trục. Một thay đổi nhỏ của hệ số góc làm dời đầu mút của một phép ngoại suy dài như vậy đi nhiều. Hệ số góc dùng toàn bộ khoảng của các tải.
+2. Nếu độ cứng như cũ, hệ số góc không đổi. Đường thẳng dời lên: nó gặp trục tại $-m_\mathrm{eff} = \qty{-40}{g}$, nên tung độ gốc tăng lên khoảng \qty{0.065}{s^2}.
+3. Trọng lượng của lò xo làm nó giãn cùng một đoạn khi không có tải và với mỗi tải. Độ giãn được đo từ vị trí khi không có tải, nên nó chỉ tính tải. Khối lượng của lò xo chỉ có vai trò khi lò xo chuyển động.
+:::
+
 ## Bài tập
 
 ::: answer exr:sho-read-graph
@@ -86,6 +92,14 @@ $4{,}36\cos(\omega t - 0{,}639)$, với pha ban đầu $36{,}6^\circ$.
 
 ::: solution exr:sho-arrows
 Các biên độ phức là $2$ và $3e^{-i\pi/3} = 1{,}5 - 2{,}598i$. Tổng của chúng là $\tilde{x} = 3{,}5 - 2{,}598i$, có độ lớn $A = \sqrt{3{,}5^2 + 2{,}598^2} = 4{,}36$ và góc $-0{,}639$, nên $\varphi = 0{,}639$. Với @eq:sho-cs: $C = 2 + 3\cos(\pi/3) = 3{,}5$ và $S = 3\sin(\pi/3) = 2{,}598$, cùng những con số đó. Khi vẽ nối đuôi nhau, các mũi tên độ dài 2 và 3 tạo góc $120^\circ$ tại chỗ nối, nên định lí côsin cho $A^2 = 4 + 9 + 2 \cdot 2 \cdot 3\cos 60^\circ = 19$.
+:::
+
+::: answer exr:sho-lab-predict
+(a) $T = \qty{0.924}{s}$. (b) $k = \qty{22.3}{N/m}$, nhỏ hơn 8 phần trăm. (c) \qty{0.0245}{s^2}, trong phạm vi một sai số chuẩn của tung độ gốc của phép khớp.
+:::
+
+::: solution exr:sho-lab-predict
+(a) $T = 2\pi\sqrt{(\qty{0.505}{kg} + \qty{0.0168}{kg})/(\qty{24.13}{N/m})} = 2\pi\sqrt{\qty{0.02163}{s^2}} = \qty{0.924}{s}$. Tải này nằm ngoài khoảng của bảng, nên dự đoán cũng kiểm tra đường thẳng ở ngoài số liệu của nó. (b) $k = 4\pi^2(\qty{0.205}{kg})/(\qty{0.603}{s})^2 = \qty{22.3}{N/m}$. Khối lượng thật sự chuyển động là $m + m_\mathrm{eff}$, lớn hơn theo tỉ lệ $m_\mathrm{eff}/m = 0{,}082$, nên kết quả nhỏ hơn khoảng 8 phần trăm. (c) Theo @eq:sho-lab-line tung độ gốc là $(4\pi^2/k)(m_\mathrm{s}/3) = (\qty{1.636}{s^2/kg})(\qty{0.015}{kg}) = \qty{0.0245}{s^2}$. Phép khớp cho \qty{0.0275}{s^2} với sai số chuẩn \qty{0.0063}{s^2}, nên hai giá trị khác nhau nửa sai số chuẩn.
 :::
 
 ::: answer exr:sho-two-springs
@@ -174,6 +188,14 @@ Theo @eq:sho-bottle, $f \propto 1/\sqrt{V}$ khi cổ chai không đổi. Để �
 
 ::: solution exr:sho-cubic
 (a) Đơn vị của $k_3$ là $\mathrm{N/m^3} = \mathrm{kg/(m^2\,s^2)}$. Đặt $T = m^a k_3^b A^c$. Kilôgam cho $a + b = 0$, giây cho $-2b = 1$, và mét cho $-2b + c = 0$. Vậy $b = -\tfrac12$, $a = \tfrac12$ và $c = -1$: $T = C\sqrt{m/k_3}/A$. (b) Biên độ gấp đôi làm chu kì giảm một nửa. Năng lượng là $\tfrac14 k_3 A^4$, toàn bộ là động năng ở vị trí giữa, nên tốc độ lớn nhất là $A^2\sqrt{k_3/(2m)}$, lớn gấp bốn lần khi xuất phát từ $2A$. (c) Giếng $U = \tfrac14 k_3 x^4$ phẳng ở gần đáy và dốc ở hai bên. Một dao động lớn hơn chạm tới các thành dốc, nơi lực mạnh, và bị đẩy lại nhanh. Giếng của một con lắc, $mgL(1 - \cos\theta)$, phẳng hơn parabol của nó ở các góc lớn, nên một dao động lớn bị đẩy lại chậm và mất nhiều thời gian hơn.
+:::
+
+::: answer exr:sho-lab-band
+(a) Hàng thứ nhất: \qty{28.0}{N/m} và \qty{19.5}{N/m}. Hàng cuối: \qty{49.1}{N/m} và \qty{26.3}{N/m}. (b) $\mathrm{d}F/\mathrm{d}x = \qty{27.7}{N/m}$ và \qty{49.7}{N/m}, gần với $4\pi^2 m/T^2$. (c) Tải tăng 2,22 lần và độ cứng tăng 1,79 lần, nên $T$ tăng $\sqrt{2{,}22/1{,}79} = 1{,}11$ lần.
+:::
+
+::: solution exr:sho-lab-band
+(a) Hàng thứ nhất: $4\pi^2(\qty{0.205}{kg})/(\qty{0.538}{s})^2 = \qty{28.0}{N/m}$, và $(\qty{0.205}{kg})\const{g}/(\qty{0.103}{m}) = \qty{19.5}{N/m}$. Hàng cuối: $4\pi^2(\qty{0.455}{kg})/(\qty{0.605}{s})^2 = \qty{49.1}{N/m}$, và $(\qty{0.455}{kg})\const{g}/(\qty{0.170}{m}) = \qty{26.3}{N/m}$. (b) $\mathrm{d}F/\mathrm{d}x = \qty{15}{N/m} + 3(\qty{400}{N/m^3})x^2$. Tại $x = \qty{0.103}{m}$ nó bằng \qty{27.7}{N/m}, và tại $x = \qty{0.170}{m}$ nó bằng \qty{49.7}{N/m}. Các giá trị này khớp với $4\pi^2 m/T^2$ trong khoảng 1 phần trăm, cỡ sai số của lần chạy, và không khớp với $mg/x$. Một dao động nhỏ quanh vị trí cân bằng cảm nhận độ dốc của đường cong lực tại đó. (c) Với một dao động nhỏ, $T = 2\pi\sqrt{m/(\mathrm{d}F/\mathrm{d}x)}$. Từ hàng thứ nhất đến hàng cuối, $m$ tăng $0{,}455/0{,}205 = 2{,}22$ lần và $\mathrm{d}F/\mathrm{d}x$ tăng $49{,}7/27{,}7 = 1{,}79$ lần. Vậy $T$ tăng $\sqrt{2{,}22/1{,}79} = 1{,}11$ lần, gần với tỉ số $0{,}605/0{,}538 = 1{,}12$ của bảng. Trên một lò xo tuyến tính, $T$ sẽ tăng $\sqrt{2{,}22} = 1{,}49$ lần, trừ đi ảnh hưởng nhỏ của $m_\mathrm{eff}$.
 :::
 
 ::: answer exr:sho-virial

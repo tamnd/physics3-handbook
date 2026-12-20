@@ -42,6 +42,12 @@ title: Solutions
 3. Half the volume raises $\omega_0$ by $\sqrt{2}$, by @eq:sho-bottle: the note is near \qty{153}{Hz}.
 :::
 
+::: answer chk:sho-phone-spring
+1. The intercept is a small number, \qty{0.0275}{s^2}, found by drawing the line back from the lightest load, \qty{0.205}{kg}, to the axis. A small change in the slope moves the end of such a long extrapolation by a large amount. The slope uses the whole range of the loads.
+2. If its constant is the same, the slope does not change. The line moves up: it meets the axis at $-m_\mathrm{eff} = \qty{-40}{g}$, so the intercept grows to about \qty{0.065}{s^2}.
+3. The weight of the spring stretches it by the same amount with no load and with each load. The stretch is measured from the position with no load, so it counts the load only. The mass of the spring matters only when the spring moves.
+:::
+
 ## Exercises
 
 ::: answer exr:sho-read-graph
@@ -82,6 +88,14 @@ $4.36\cos(\omega t - 0.639)$, with the phase constant $36.6^\circ$.
 
 ::: solution exr:sho-arrows
 The complex amplitudes are $2$ and $3e^{-i\pi/3} = 1.5 - 2.598i$. Their sum is $\tilde{x} = 3.5 - 2.598i$, with the size $A = \sqrt{3.5^2 + 2.598^2} = 4.36$ and the angle $-0.639$, so $\varphi = 0.639$. With @eq:sho-cs: $C = 2 + 3\cos(\pi/3) = 3.5$ and $S = 3\sin(\pi/3) = 2.598$, the same numbers. Drawn tip to tail, the arrows of size 2 and 3 make the angle $120^\circ$ at the joint, so the law of cosines gives $A^2 = 4 + 9 + 2 \cdot 2 \cdot 3\cos 60^\circ = 19$.
+:::
+
+::: answer exr:sho-lab-predict
+(a) $T = \qty{0.924}{s}$. (b) $k = \qty{22.3}{N/m}$, 8 percent too small. (c) \qty{0.0245}{s^2}, within one standard error of the intercept of the fit.
+:::
+
+::: solution exr:sho-lab-predict
+(a) $T = 2\pi\sqrt{(\qty{0.505}{kg} + \qty{0.0168}{kg})/(\qty{24.13}{N/m})} = 2\pi\sqrt{\qty{0.02163}{s^2}} = \qty{0.924}{s}$. The load is outside the range of the table, so the prediction also tests the straight line beyond its data. (b) $k = 4\pi^2(\qty{0.205}{kg})/(\qty{0.603}{s})^2 = \qty{22.3}{N/m}$. The true mass that moves is $m + m_\mathrm{eff}$, larger by the fraction $m_\mathrm{eff}/m = 0.082$, so the result is too small by about 8 percent. (c) By @eq:sho-lab-line the intercept is $(4\pi^2/k)(m_\mathrm{s}/3) = (\qty{1.636}{s^2/kg})(\qty{0.015}{kg}) = \qty{0.0245}{s^2}$. The fit gives \qty{0.0275}{s^2} with a standard error of \qty{0.0063}{s^2}, so the two differ by half a standard error.
 :::
 
 ::: answer exr:sho-two-springs
@@ -170,6 +184,14 @@ By @eq:sho-bottle, $f \propto 1/\sqrt{V}$ when the neck does not change. To go f
 
 ::: solution exr:sho-cubic
 (a) The units of $k_3$ are $\mathrm{N/m^3} = \mathrm{kg/(m^2\,s^2)}$. Let $T = m^a k_3^b A^c$. The kilograms give $a + b = 0$, the seconds give $-2b = 1$, and the metres give $-2b + c = 0$. So $b = -\tfrac12$, $a = \tfrac12$ and $c = -1$: $T = C\sqrt{m/k_3}/A$. (b) Twice the amplitude halves the period. The energy is $\tfrac14 k_3 A^4$, all kinetic in the middle, so the largest speed is $A^2\sqrt{k_3/(2m)}$, four times larger from $2A$. (c) The well $U = \tfrac14 k_3 x^4$ is flat near the bottom and steep at the sides. A larger swing reaches the steep walls, where the force is strong, and is turned back fast. The well of a pendulum, $mgL(1 - \cos\theta)$, is flatter than its parabola at large angles, so a large swing is turned back slowly and takes longer.
+:::
+
+::: answer exr:sho-lab-band
+(a) First row: \qty{28.0}{N/m} and \qty{19.5}{N/m}. Last row: \qty{49.1}{N/m} and \qty{26.3}{N/m}. (b) $\mathrm{d}F/\mathrm{d}x = \qty{27.7}{N/m}$ and \qty{49.7}{N/m}, close to $4\pi^2 m/T^2$. (c) The load grows by 2.22 and the stiffness by 1.79, so $T$ grows by $\sqrt{2.22/1.79} = 1.11$.
+:::
+
+::: solution exr:sho-lab-band
+(a) First row: $4\pi^2(\qty{0.205}{kg})/(\qty{0.538}{s})^2 = \qty{28.0}{N/m}$, and $(\qty{0.205}{kg})\const{g}/(\qty{0.103}{m}) = \qty{19.5}{N/m}$. Last row: $4\pi^2(\qty{0.455}{kg})/(\qty{0.605}{s})^2 = \qty{49.1}{N/m}$, and $(\qty{0.455}{kg})\const{g}/(\qty{0.170}{m}) = \qty{26.3}{N/m}$. (b) $\mathrm{d}F/\mathrm{d}x = \qty{15}{N/m} + 3(\qty{400}{N/m^3})x^2$. At $x = \qty{0.103}{m}$ it is \qty{27.7}{N/m}, and at $x = \qty{0.170}{m}$ it is \qty{49.7}{N/m}. These agree with $4\pi^2 m/T^2$ to about 1 percent, the size of the errors of the run, and not with $mg/x$. A small swing about the position of rest feels the slope of the force curve there. (c) For a small swing, $T = 2\pi\sqrt{m/(\mathrm{d}F/\mathrm{d}x)}$. From the first row to the last, $m$ grows by the factor $0.455/0.205 = 2.22$ and $\mathrm{d}F/\mathrm{d}x$ by the factor $49.7/27.7 = 1.79$. So $T$ grows by $\sqrt{2.22/1.79} = 1.11$, close to the ratio $0.605/0.538 = 1.12$ of the table. On a linear spring, $T$ would grow by $\sqrt{2.22} = 1.49$, less the small effect of $m_\mathrm{eff}$.
 :::
 
 ::: answer exr:sho-virial
