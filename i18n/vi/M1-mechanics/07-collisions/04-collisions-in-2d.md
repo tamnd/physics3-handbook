@@ -33,6 +33,10 @@ $$ \mathbf{v}_{1\mathrm{f}} \cdot \mathbf{v}_{2\mathrm{f}} = 0 . $$ {#eq:right-a
 Tích vô hướng của hai vectơ bằng không khi một trong hai vectơ bằng không hoặc khi chúng vuông góc với nhau. Vậy có hai trường hợp. Trong một va chạm trực diện, vật 1 dừng lại và vật 2 nhận vận tốc của nó, như trong @sec:collisions-in-1d. Trong mọi va chạm khác, hai vật rời đi theo hai hướng hợp với nhau góc $90^\circ$.
 :::
 
+::: lean der:equal-masses-right-angle
+Lean kiểm tra @eq:right-angle cho các vận tốc trong một không gian có số chiều bất kì. Một vật khối lượng $m \ne 0$ có vận tốc $\mathbf{v}_{1\mathrm{i}}$ va chạm với một vật cùng khối lượng đang đứng yên. Nếu tổng động lượng và tổng động năng sau va chạm bằng các giá trị trước va chạm, thì $\mathbf{v}_{1\mathrm{f}} \cdot \mathbf{v}_{2\mathrm{f}} = 0$. Hai trường hợp, va chạm trực diện và góc vuông, là cách văn bản đọc giá trị không này. Chúng không thuộc phát biểu trong Lean.
+:::
+
 Vậy câu trả lời cho câu hỏi Dự đoán là $90^\circ$, và nó không phụ thuộc vào việc quả bóng thứ nhất đập lệch tâm bao xa. Độ lệch quyết định góc vuông được chia thế nào giữa hai đường đi. Một cú đập gần như trực diện đẩy quả bóng thứ hai đi gần như thẳng về phía trước, nhanh, và quả bóng thứ nhất đi gần như sang ngang, chậm. Một cú đập sượt chỉ làm quả bóng thứ nhất rẽ một chút và đẩy quả bóng thứ hai đi gần như sang ngang, chậm. Tổng hai góc so với đường đi ban đầu luôn bằng $90^\circ$. Ba vận tốc của @eq:equal-masses-2d tạo thành một tam giác vuông có cạnh huyền là $\mathbf{v}_{1\mathrm{i}}$, như @fig:billiards-90-degrees cho thấy.
 
 ::: figure fig:billiards-90-degrees {fig=m1-07-billiards-90-degrees width=1}

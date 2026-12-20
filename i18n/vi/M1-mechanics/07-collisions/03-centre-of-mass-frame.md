@@ -52,6 +52,10 @@ Kết hợp với @eq:k-cm-rel, động năng của hai vật trong hệ phòng 
 $$ K = \tfrac12 M v_\mathrm{cm}^2 + \tfrac12 \mu v_\text{rel}^2 . $$ {#eq:k-cm-mu}
 :::
 
+::: lean der:k-cm-mu
+Lean kiểm tra @eq:k-cm-mu cho các vận tốc trong một không gian có số chiều bất kì, với $M = m_1 + m_2 \ne 0$, $\mathbf{v}_\mathrm{cm} = (m_1\mathbf{v}_1 + m_2\mathbf{v}_2)/M$, $\mu = m_1m_2/M$ và $v_\text{rel} = \lvert\mathbf{v}_1 - \mathbf{v}_2\rvert$. Mỗi động năng là $\tfrac12 m\lvert\mathbf{v}\rvert^2$, như trong @def:kinetic-energy. Lean không đi qua hệ quy chiếu khối tâm: nó viết mỗi bình phương thành một tích vô hướng rồi khai triển.
+:::
+
 Với các xe của @ex:elastic-two-carts, $\mu = 2{,}0 \times 1{,}0/3{,}0\,\mathrm{kg} = \qty{0.667}{kg}$ và $v_\text{rel} = \qty{3.0}{m/s}$. Vậy $K_\text{rel} = \tfrac12 \times 0{,}667 \times 3{,}0^2\,\mathrm{J} = \qty{3.0}{J}$, và $K_\mathrm{cm} = \tfrac12 \times 3{,}0 \times 2{,}0^2\,\mathrm{J} = \qty{6.0}{J}$. Tổng của chúng là \qty{9.0}{J} của ví dụ.
 
 ## Va chạm nhìn từ khối tâm

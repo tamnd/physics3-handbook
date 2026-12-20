@@ -91,6 +91,10 @@ $$ v_{1\mathrm{f}} = \frac{(m_1 - m_2)\,v_{1\mathrm{i}} + 2m_2 v_{2\mathrm{i}}}{
 Vậy hai định luật bảo toàn có đúng hai nghiệm: các vật không chạm nhau, hoặc chúng va chạm như @eq:elastic-1d cho biết.
 :::
 
+::: lean der:elastic-1d
+Lean kiểm tra kết quả của phép suy ra này trên một đường thẳng, với các khối lượng $m_1 > 0$ và $m_2 > 0$. Các vận tốc cuối có động lượng và động năng của lúc đầu khi và chỉ khi $v_{1\mathrm{f}} = v_{1\mathrm{i}}$ và $v_{2\mathrm{f}} = v_{2\mathrm{i}}$, hoặc các vận tốc cuối là các vận tốc của @eq:elastic-1d. Vậy trong Lean, hai định luật bảo toàn cũng có đúng hai nghiệm, và cả hai nghiệm đều tuân theo hai định luật đó.
+:::
+
 @eq:relative-velocity-reverses là dạng hữu ích. Trong một va chạm đàn hồi, vận tốc tương đối của các vật đổi chiều: sau va chạm chúng rời xa nhau nhanh đúng bằng tốc độ chúng lại gần nhau trước va chạm. @fig:relative-velocity-reverses cho thấy điều này trên đồ thị vị trí theo thời gian.
 
 @fig:elastic-energy-ellipse biểu diễn hai nghiệm bằng hình vẽ. Mỗi cặp vận tốc cuối $(v_{1\mathrm{f}}, v_{2\mathrm{f}})$ là một điểm của một mặt phẳng. Định luật bảo toàn động lượng cho phép các điểm của một đường thẳng, và định luật bảo toàn năng lượng cho phép các điểm của một elip. Đường thẳng cắt elip tại hai điểm. Một điểm là trạng thái ban đầu, và điểm kia là kết quả của va chạm.

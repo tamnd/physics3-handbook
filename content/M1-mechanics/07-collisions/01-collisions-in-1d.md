@@ -87,6 +87,10 @@ $$ v_{1\mathrm{f}} = \frac{(m_1 - m_2)\,v_{1\mathrm{i}} + 2m_2 v_{2\mathrm{i}}}{
 So the two conservation laws have exactly two solutions: the bodies miss, or they collide as @eq:elastic-1d says.
 :::
 
+::: lean der:elastic-1d
+Lean checks the result of this derivation on a line, for masses $m_1 > 0$ and $m_2 > 0$. The final velocities have the momentum and the kinetic energy of the start if and only if $v_{1\mathrm{f}} = v_{1\mathrm{i}}$ and $v_{2\mathrm{f}} = v_{2\mathrm{i}}$, or the final velocities are those of @eq:elastic-1d. So in Lean too the two conservation laws have exactly two solutions, and both solutions obey the two laws.
+:::
+
 @eq:relative-velocity-reverses is the useful form. In an elastic collision the relative velocity of the bodies reverses: they move apart after the collision as fast as they came together before it. @fig:relative-velocity-reverses shows this on a graph of position against time.
 
 @fig:elastic-energy-ellipse shows the two solutions as a picture. Each pair of final velocities $(v_{1\mathrm{f}}, v_{2\mathrm{f}})$ is a point of a plane. The momentum law allows the points of a straight line, and the energy law allows the points of an ellipse. The line cuts the ellipse in two points. One is the start, and the other is the result of the collision.
