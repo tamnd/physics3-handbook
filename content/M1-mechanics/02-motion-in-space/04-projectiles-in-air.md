@@ -89,7 +89,7 @@ We show the first fact for a ball thrown straight up to the height $H$. Run the 
 The second fact comes mainly from the horizontal motion. The air slows $v_x$ at all times, so on the way down the ball moves forward more slowly than on the way up. In @fig:drag-asymmetry the top of the path lies beyond the middle of the range, and the ball comes down at 71°, steeper than the 45° of the launch.
 
 ::: figure fig:drag-asymmetry {fig=m1-02-drag-asymmetry width=0.9}
-The table tennis ball of @ex:table-tennis-golf, at intervals of $\qty{0.1}{s}$. It rises for $\qty{0.75}{s}$ and falls for $\qty{1.00}{s}$. The top is at $x = \qty{5.9}{m}$, which is 62 percent of the range. The dots are closest just after the top, and they stay close together to the end, where the ball comes down at 71° below the horizontal at $\qty{7.0}{m/s}$, not far below $v_t$.
+The table tennis ball of @ex:table-tennis-golf, at intervals of $\qty{0.1}{s}$. It rises for $\qty{0.75}{s}$ and falls for $\qty{1.00}{s}$. The top is at $x = \qty{5.9}{m}$, which is 62 percent of the range. The dots are closest a little after the top, and they stay close together to the end, where the ball comes down at 71° below the horizontal at $\qty{7.0}{m/s}$, not far below $v_t$.
 :::
 
 ## The best angle is less than 45° {#sec:best-angle}

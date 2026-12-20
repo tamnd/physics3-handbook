@@ -1,7 +1,7 @@
 ---
 title: Chuyển động ném trong không khí
 source: content/M1-mechanics/02-motion-in-space/04-projectiles-in-air.md
-source_hash: "ffc534fa"
+source_hash: "cd4626c7"
 translator: agent:m1ch02
 reviewed_by: ""
 ---
