@@ -1,7 +1,7 @@
 ---
 title: "Thí nghiệm: một nam châm trong một ống"
 source: content/E1-electricity-and-magnetism/10-faraday-law/07-far-pipe-lab.md
-source_hash: "7d469910"
+source_hash: "10ec6cba"
 translator: agent:m1ch07
 reviewed_by: ""
 ---
@@ -48,7 +48,11 @@ Dự đoán cho thí nghiệm. Tốc độ giới hạn của nam châm trong @e
 
 ## Độ bất định
 
-Sai số lớn nhất của một lần đo nằm ở lúc bắt đầu: tiếng gõ bút và lúc thả nam châm không xảy ra cùng một thời điểm. Bước 6 đo sai số này. Một độ chênh $\qty{0.1}{s}$ là một phần trăm của một lần rơi $\qty{9}{s}$, nên thời gian trong các ống kim loại ít nhạy với nó hơn nhiều so với rơi tự do. Mười lần đo làm trung bình hoá đi một phần sai số đó. Sai số tiếp theo nằm ở $w$. Một thành ống $\qty{1.0}{mm}$ đo bằng thước kẻ chính xác tới $\qty{0.2}{mm}$ có sai số 20 phần trăm, lớn hơn mọi sai số khác. Một thước cặp giảm nó xuống còn vài phần trăm. Độ dẫn điện của hợp kim là sai số cuối cùng: nếu người bán không nói tên hợp kim, dự đoán là một khoảng, không phải một giá trị.
+Sai số lớn nhất của một lần đo nằm ở lúc bắt đầu: tiếng gõ bút và lúc thả nam châm không xảy ra cùng một thời điểm. Bước 6 đo sai số này. Một độ chênh $\qty{0.1}{s}$ là một phần trăm của một lần rơi $\qty{9}{s}$, nên thời gian trong các ống kim loại ít nhạy với nó hơn nhiều so với rơi tự do. Mười lần đo làm trung bình hoá đi một phần sai số đó. Sai số tiếp theo nằm ở $w$. Một thành ống $\qty{1.0}{mm}$ đo bằng thước kẻ chính xác tới $\qty{0.2}{mm}$ có sai số 20 phần trăm, lớn hơn mọi sai số khác. Một thước cặp giảm nó xuống còn vài phần trăm. Độ dẫn điện của hợp kim là sai số cuối cùng: nếu người bán không nói tên hợp kim, dự đoán là một khoảng, không phải một giá trị (@fig:far-lab-times).
+
+::: figure fig:far-lab-times {fig=e1-10-lab-times width=1}
+Một ví dụ tính toán của phần phân tích, không phải một phép đo. Mô hình của @ex:far-pipe-speed cho các thời gian, và mỗi lần đo có một sai số ngẫu nhiên \qty{0.10}{s} lúc bắt đầu. (a) Mười lần đo trong mỗi ống dài \qty{1.00}{m}. Đường thẳng là giá trị trung bình, và dải là giá trị trung bình cộng hoặc trừ $s/\sqrt{10}$. Với ống đồng, giá trị trung bình là \qty{9.19}{s}, với độ bất định \qty{0.04}{s}. Với nhôm 6063, nó là \qty{6.00}{s}, với độ bất định \qty{0.02}{s}. (b) Tỉ số các tốc độ, $1{,}531 \pm 0{,}008$, so với các dự đoán cho hợp kim 6063 và 6061. Mỗi dải là sai số của dự đoán khi đo thành ống bằng thước cặp tới 3 phần trăm. Với thước kẻ, sai số của dự đoán là 28 phần trăm, và hai dải chồng lên nhau.
+:::
 
 Một nam châm chạm vào thành ống sẽ cọ vào nó và rơi chậm hơn. Nếu thời gian của một ống chênh nhau hơn vài phần trăm giữa các lần đo, hãy kiểm tra xem nam châm có bị nghiêng hay quá rộng không. Đừng thử một ống thép: nam châm dính vào nó.
 

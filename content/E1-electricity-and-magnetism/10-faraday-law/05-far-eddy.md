@@ -42,7 +42,11 @@ $$ v_\text{t} = \frac{1024}{45}\,\frac{Mga^4}{\sigma w\mu_0^2\mu^2} = \frac{1024
 The magnet reaches this speed within a few millimetres, so it takes about $\qty{1.0}{m}/\qty{0.11}{m/s} \approx \qty{9}{s}$ to fall through the pipe. Through a plastic pipe it falls in $\qty{0.45}{s}$, twenty times faster. The model treats the magnet as a point, but this magnet is as long as the pipe is wide, so the estimate is good only to a factor of about two. The form of the answer is better than the number: the speed goes as $1/(\sigma w)$ for the same magnet and the same bore. The lab of this chapter tests this with a copper and an aluminium pipe.
 :::
 
-The terminal speed does not depend on the length of the pipe, and it is reached quickly. The time constant is the terminal speed divided by $g$, about $\qty{11}{ms}$ here, as for the falling loop of @exr:far-falling-loop. A strong magnet makes a small terminal speed, as $1/\mu^2$: the stronger the magnet, the larger the eddy currents and the slower the fall.
+The terminal speed does not depend on the length of the pipe, and it is reached quickly. The time constant is the terminal speed divided by $g$, about $\qty{11}{ms}$ here (@fig:far-pipe-start), as for the falling loop of @exr:far-falling-loop. A strong magnet makes a small terminal speed, as $1/\mu^2$: the stronger the magnet, the larger the eddy currents and the slower the fall.
+
+::: figure fig:far-pipe-start {fig=e1-10-pipe-start width=1}
+The start of the fall of the magnet of @ex:far-pipe-speed in the copper pipe, from rest (computed). (a) The speed reaches 63 percent of $v_\text{t} = \qty{0.109}{m/s}$ after one time constant, $\tau = \qty{11}{ms}$, and 99 percent after $5\tau = \qty{56}{ms}$. The dashed line is a free fall. (b) The distance fallen. At $5\tau$ the magnet has fallen \qty{4.8}{mm}. After that it moves along the dashed line, \qty{11}{ms} behind a magnet that moves at $v_\text{t}$ from the start. In a fall of \qty{9}{s} through a pipe of \qty{1}{m}, this delay is about 0.1 percent.
+:::
 
 ## Induction cooking and metal detectors
 

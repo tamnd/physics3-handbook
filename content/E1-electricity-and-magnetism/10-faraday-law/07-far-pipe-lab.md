@@ -44,7 +44,11 @@ The prediction for the lab. The terminal speed of the magnet of @ex:far-pipe-spe
 
 ## The uncertainty
 
-The largest error of a single run is in the start: the tap of the pen and the release of the magnet are not at the same instant. Step 6 measures this error. A difference of $\qty{0.1}{s}$ is one percent of a fall of $\qty{9}{s}$, so the times in the metal pipes are much less sensitive to it than the free fall. The ten runs average part of it out. The next error is in $w$. A wall of $\qty{1.0}{mm}$ measured with a ruler to $\qty{0.2}{mm}$ has an error of 20 percent, larger than everything else. A caliper reduces it to a few percent. The conductivity of the alloy is the last error: if the seller does not name the alloy, the prediction has a range, not a value.
+The largest error of a single run is in the start: the tap of the pen and the release of the magnet are not at the same instant. Step 6 measures this error. A difference of $\qty{0.1}{s}$ is one percent of a fall of $\qty{9}{s}$, so the times in the metal pipes are much less sensitive to it than the free fall. The ten runs average part of it out. The next error is in $w$. A wall of $\qty{1.0}{mm}$ measured with a ruler to $\qty{0.2}{mm}$ has an error of 20 percent, larger than everything else. A caliper reduces it to a few percent. The conductivity of the alloy is the last error: if the seller does not name the alloy, the prediction has a range, not a value (@fig:far-lab-times).
+
+::: figure fig:far-lab-times {fig=e1-10-lab-times width=1}
+A computed example of the analysis, not a measurement. The model of @ex:far-pipe-speed gives the times, and each run has a random error of \qty{0.10}{s} from the start. (a) Ten runs in each pipe of \qty{1.00}{m}. The line is the mean, and the band is the mean plus or minus $s/\sqrt{10}$. For copper the mean is \qty{9.19}{s}, with the uncertainty \qty{0.04}{s}. For aluminium 6063 it is \qty{6.00}{s}, with the uncertainty \qty{0.02}{s}. (b) The ratio of the speeds, $1.531 \pm 0.008$, against the predictions for the alloys 6063 and 6061. Each band is the error of the prediction when a caliper measures the walls to 3 percent. With a ruler the error of the prediction is 28 percent, and the two bands overlap.
+:::
 
 A magnet that touches the wall rubs on it and falls more slowly. If the times of one pipe differ by more than a few percent from run to run, check that the magnet is not tilted or too wide. Do not try a steel pipe: the magnet sticks to it.
 

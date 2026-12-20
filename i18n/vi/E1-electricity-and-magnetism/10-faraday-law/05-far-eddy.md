@@ -1,7 +1,7 @@
 ---
 title: Dòng điện Foucault
 source: content/E1-electricity-and-magnetism/10-faraday-law/05-far-eddy.md
-source_hash: "76cdae51"
+source_hash: "e693d0b6"
 translator: agent:m1ch07
 reviewed_by: ""
 ---
@@ -46,7 +46,11 @@ $$ v_\text{t} = \frac{1024}{45}\,\frac{Mga^4}{\sigma w\mu_0^2\mu^2} = \frac{1024
 Nam châm đạt tốc độ này chỉ trong vài milimét, nên nó mất khoảng $\qty{1.0}{m}/\qty{0.11}{m/s} \approx \qty{9}{s}$ để rơi hết ống. Qua một ống nhựa, nó rơi trong $\qty{0.45}{s}$, nhanh hơn hai mươi lần. Mô hình coi nam châm là một điểm, nhưng nam châm này dài bằng đường kính ống, nên ước lượng chỉ đúng trong khoảng một thừa số hai. Dạng của câu trả lời đáng tin hơn con số: với cùng nam châm và cùng lòng ống, tốc độ tỉ lệ với $1/(\sigma w)$. Bài thực hành của chương này kiểm tra điều đó với một ống đồng và một ống nhôm.
 :::
 
-Tốc độ giới hạn không phụ thuộc vào chiều dài của ống, và nó đạt được rất nhanh. Hằng số thời gian bằng tốc độ giới hạn chia cho $g$, ở đây khoảng $\qty{11}{ms}$, như với vòng rơi của @exr:far-falling-loop. Một nam châm mạnh cho một tốc độ giới hạn nhỏ, theo $1/\mu^2$: nam châm càng mạnh, các dòng điện Foucault càng lớn và nam châm rơi càng chậm.
+Tốc độ giới hạn không phụ thuộc vào chiều dài của ống, và nó đạt được rất nhanh. Hằng số thời gian bằng tốc độ giới hạn chia cho $g$, ở đây khoảng $\qty{11}{ms}$ (@fig:far-pipe-start), như với vòng rơi của @exr:far-falling-loop. Một nam châm mạnh cho một tốc độ giới hạn nhỏ, theo $1/\mu^2$: nam châm càng mạnh, các dòng điện Foucault càng lớn và nam châm rơi càng chậm.
+
+::: figure fig:far-pipe-start {fig=e1-10-pipe-start width=1}
+Lúc bắt đầu rơi của nam châm trong @ex:far-pipe-speed qua ống đồng, từ trạng thái nghỉ (tính toán). (a) Tốc độ đạt 63 phần trăm của $v_\text{t} = \qty{0.109}{m/s}$ sau một hằng số thời gian, $\tau = \qty{11}{ms}$, và 99 phần trăm sau $5\tau = \qty{56}{ms}$. Đường nét đứt là sự rơi tự do. (b) Quãng đường đã rơi. Tại $5\tau$ nam châm đã rơi \qty{4.8}{mm}. Sau đó nó chuyển động dọc theo đường nét đứt, chậm \qty{11}{ms} so với một nam châm chuyển động với $v_\text{t}$ ngay từ đầu. Trong một lần rơi \qty{9}{s} qua một ống dài \qty{1}{m}, độ chậm này khoảng 0,1 phần trăm.
+:::
 
 ## Bếp từ và máy dò kim loại
 

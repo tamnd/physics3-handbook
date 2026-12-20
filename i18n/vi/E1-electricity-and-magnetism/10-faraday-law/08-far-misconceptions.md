@@ -1,7 +1,7 @@
 ---
 title: Quan niệm sai
 source: content/E1-electricity-and-magnetism/10-faraday-law/08-far-misconceptions.md
-source_hash: "e36f7efd"
+source_hash: "8ba414bc"
 translator: agent:m1ch07
 reviewed_by: ""
 ---
@@ -21,7 +21,11 @@ Lực từ tác dụng lên một điện tích chuyển động vuông góc v�
 :::
 
 ::: misconception mis:far-voltmeter (Một vôn kế mắc giữa hai điểm trong một từ trường biến thiên đo một điện áp xác định)
-Trong một từ trường biến thiên, điện trường có rôta, @eq:far-curl, và tích phân đường của nó giữa hai điểm phụ thuộc vào đường đi (@sec:far-induced-field). Không có điện thế, nên không có một điện áp duy nhất giữa hai điểm. Một [vôn kế]{.idx sub="trong từ trường biến thiên"} đo tích phân đường dọc theo chính các dây đo của nó và mạch. Hai vôn kế nối vào cùng hai điểm, với các dây đo nằm ở hai bên của một ống dây có dòng điện biến thiên, chỉ các giá trị khác nhau. Hiệu số là suất điện động của vòng mà hai bộ dây đo tạo thành, $-\mathrm{d}\Phi_B/\mathrm{d}t$ của từ thông qua vòng đó.
+Trong một từ trường biến thiên, điện trường có rôta, @eq:far-curl, và tích phân đường của nó giữa hai điểm phụ thuộc vào đường đi (@sec:far-induced-field). Không có điện thế, nên không có một điện áp duy nhất giữa hai điểm. Một [vôn kế]{.idx sub="trong từ trường biến thiên"} đo tích phân đường dọc theo chính các dây đo của nó và mạch. Hai vôn kế nối vào cùng hai điểm, với các dây đo nằm ở hai bên của một ống dây có dòng điện biến thiên, chỉ các giá trị khác nhau, @fig:far-two-voltmeters. Hiệu số là suất điện động của vòng mà hai bộ dây đo tạo thành, $-\mathrm{d}\Phi_B/\mathrm{d}t$ của từ thông qua vòng đó.
+:::
+
+::: figure fig:far-two-voltmeters {fig=e1-10-two-voltmeters width=0.8}
+Hai vôn kế nối vào cùng hai điểm $P$ và $Q$ (không theo tỉ lệ). Mỗi vôn kế có dây dương nối vào $P$. Từ thông của một ống dây tăng với tốc độ \qty{1.0}{V}, và một vòng có hai điện trở bao quanh nó. Dòng điện trong vòng là $\qty{1.0}{V}/\qty{1000}{\ohm} = \qty{1.0}{mA}$. Vôn kế bên trái và $R_1$ tạo thành một vòng không có từ thông biến thiên bên trong, nên vôn kế bên trái chỉ điện áp dọc theo $R_1$, \qty{-0.10}{V}. Vôn kế bên phải chỉ điện áp dọc theo $R_2$, \qty{0.90}{V}. Hiệu số, \qty{1.0}{V}, là suất điện động dọc theo vòng mà các dây đo của hai vôn kế tạo thành.
 :::
 
 ::: misconception mis:far-pipe-magnetic (Một nam châm rơi chậm trong một ống đồng vì đồng hút nam châm)

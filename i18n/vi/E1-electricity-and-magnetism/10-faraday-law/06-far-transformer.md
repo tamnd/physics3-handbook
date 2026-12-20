@@ -1,7 +1,7 @@
 ---
 title: Máy biến áp
 source: content/E1-electricity-and-magnetism/10-faraday-law/06-far-transformer.md
-source_hash: "94847462"
+source_hash: "63bd86cd"
 translator: agent:m1ch07
 reviewed_by: ""
 ---
@@ -34,12 +34,16 @@ Một máy biến áp thực mất một phần năng lượng. Từ thông bi�
 
 ## Lưới điện
 
-Vì sao lại tải điện ở \qty{400}{kV}? Một đường dây truyền công suất $P = VI$, và điện trở $R$ của nó tiêu hao công suất $I^2R = P^2R/V^2$. Với cùng một công suất, điện áp gấp mười lần có nghĩa là dòng điện bằng một phần mười và hao phí bằng một phần trăm.
+Vì sao lại tải điện ở \qty{400}{kV}? Một đường dây truyền công suất $P = VI$, và điện trở $R$ của nó tiêu hao công suất $I^2R = P^2R/V^2$. Với cùng một công suất, điện áp gấp mười lần có nghĩa là dòng điện bằng một phần mười và hao phí bằng một phần trăm, @fig:far-loss-voltage.
 
 ::: estimate est:far-grid (Đường dây tải điện ở hai điện áp)
 Một đường dây có điện trở $R = \qty{10}{\ohm}$, cỡ $\qty{300}{km}$ cáp nhôm dày, tải $P = \qty{500}{MW}$, công suất của một nhà máy điện lớn. Ở $V = \qty{400}{kV}$, dòng điện là $I = P/V = \qty{1.25e3}{A}$, và đường dây tiêu hao
 $$ I^2R = (\qty{1.25e3}{A})^2 \times \qty{10}{\ohm} = \qty{16}{MW} , $$
 khoảng ba phần trăm công suất. Ở $\qty{20}{kV}$, điện áp của máy phát điện, dòng điện sẽ lớn gấp 20 lần và hao phí lớn gấp 400 lần, $\qty{6.3}{GW}$: lớn hơn cả công suất mà đường dây tải. Đường dây không thể hoạt động ở điện áp đó.
+:::
+
+::: figure fig:far-loss-voltage {fig=e1-10-loss-voltage width=0.8}
+Hao phí trên đường dây trong @est:far-grid, với $R = \qty{10}{\ohm}$ và $P = \qty{500}{MW}$, tính theo phần trăm công suất, theo điện áp. Cả hai thang đều là thang lôgarit. Hao phí $PR/V^2$ giảm 100 lần khi điện áp tăng 10 lần. Nó là 3,1 phần trăm ở \qty{400}{kV}, 41 phần trăm ở \qty{110}{kV} và 1250 phần trăm ở \qty{20}{kV}. Trong dải tô màu, công thức cho một hao phí lớn hơn công suất, điều mà không đường dây nào tải được. Dải này bắt đầu tại $V = \sqrt{PR} = \qty{71}{kV}$.
 :::
 
 Vì vậy [lưới điện]{.idx} tăng điện áp ở nhà máy điện và giảm điện áp trở lại ở gần người dùng, qua nhiều bậc, @fig:far-grid. Vào những năm 1880, [Thomas Edison]{.idx key="Edison, Thomas"} xây dựng các mạng điện dùng dòng điện một chiều ở khoảng \qty{110}{V}, các mạng này phải ở gần người dùng. Các mạng điện dùng dòng điện xoay chiều và máy biến áp, do George Westinghouse xây dựng với các bằng sáng chế của Nikola Tesla và những người khác, có thể truyền điện đi xa, và tới những năm 1890 dòng điện xoay chiều đã thắng. Ngày nay các đường dây dài nhất tải dòng điện một chiều ở điện áp tới khoảng \qty{1100}{kV}, vì nó hao phí ít hơn trên một đường cáp dài. Ở mỗi đầu của một đường dây như vậy, các bộ biến đổi điện tử đổi dòng xoay chiều thành dòng một chiều và ngược lại, và vẫn là các máy biến áp tạo ra điện áp cao.

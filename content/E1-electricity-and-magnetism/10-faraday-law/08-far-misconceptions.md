@@ -17,7 +17,11 @@ The magnetic force on a moving charge is at right angles to its velocity, so it 
 :::
 
 ::: misconception mis:far-voltmeter (A voltmeter across two points in a changing field measures one definite voltage)
-In a changing magnetic field the electric field has a curl, @eq:far-curl, and its line integral between two points depends on the path (@sec:far-induced-field). There is no potential, so there is no single voltage between the two points. A [voltmeter]{.idx sub="in a changing magnetic field"} measures the line integral along its own leads and the circuit. Two voltmeters joined to the same two points, with their leads on the two sides of a solenoid with a changing current, read different values. The difference is the emf of the loop that the two sets of leads make, $-\mathrm{d}\Phi_B/\mathrm{d}t$ of the flux in the loop.
+In a changing magnetic field the electric field has a curl, @eq:far-curl, and its line integral between two points depends on the path (@sec:far-induced-field). There is no potential, so there is no single voltage between the two points. A [voltmeter]{.idx sub="in a changing magnetic field"} measures the line integral along its own leads and the circuit. Two voltmeters joined to the same two points, with their leads on the two sides of a solenoid with a changing current, read different values, @fig:far-two-voltmeters. The difference is the emf of the loop that the two sets of leads make, $-\mathrm{d}\Phi_B/\mathrm{d}t$ of the flux in the loop.
+:::
+
+::: figure fig:far-two-voltmeters {fig=e1-10-two-voltmeters width=0.8}
+Two voltmeters on the same two points $P$ and $Q$ (not to scale). Each meter has its positive lead on $P$. The flux of a solenoid grows at the rate \qty{1.0}{V}, and a ring with two resistors goes round it. The current in the ring is $\qty{1.0}{V}/\qty{1000}{\ohm} = \qty{1.0}{mA}$. The left meter and $R_1$ make a loop with no changing flux in it, so the left meter reads the voltage along $R_1$, \qty{-0.10}{V}. The right meter reads the voltage along $R_2$, \qty{0.90}{V}. The difference, \qty{1.0}{V}, is the emf round the loop that the leads of the two meters make.
 :::
 
 ::: misconception mis:far-pipe-magnetic (A magnet falls slowly in a copper pipe because copper attracts magnets)

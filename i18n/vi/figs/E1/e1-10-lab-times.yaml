@@ -1,0 +1,8 @@
+# The labels of figs/E1/e1-10-lab-times.py in Vietnamese.
+'copper': 'đồng'
+'$\text{run}$': '$\text{lần đo}$'
+'Al 6063': 'nhôm 6063'
+'(a)~times': '(a)~thời gian'
+'$v_\text{Al}/v_\text{Cu}$': '$v_\text{Al}/v_\text{Cu}$'
+'(b)~ratio': '(b)~tỉ số'
+'Two graphs. (a) The times of ten runs for each pipe, plotted against the number of the run, from 1 to 10. The copper times scatter between about 9.0 and 9.4 seconds about a mean of 9.19, with a narrow band of plus or minus 0.04. The aluminium times scatter about a mean of 6.00 with a band of plus or minus 0.02. (b) The ratio of the speeds, 1.531 with a small error bar, lies inside the shaded band of the prediction for aluminium 6063 at 1.53 and far below the band for 6061 at 1.96.': 'Hai đồ thị. (a) Thời gian của mười lần đo cho mỗi ống, vẽ theo số thứ tự lần đo, từ 1 đến 10. Thời gian của ống đồng phân tán trong khoảng từ 9,0 đến 9,4 giây quanh giá trị trung bình 9,19, với một dải hẹp cộng trừ 0,04. Thời gian của ống nhôm phân tán quanh giá trị trung bình 6,00 với một dải cộng trừ 0,02. (b) Tỉ số các tốc độ, 1,531 với một thanh sai số nhỏ, nằm trong dải tô màu của dự đoán cho nhôm 6063 tại 1,53 và ở xa bên dưới dải cho 6061 tại 1,96.'
