@@ -1,0 +1,29 @@
+source: content/M2-oscillations-and-waves/volume.yaml
+source_hash: "fbd0b421"
+translator: agent
+reviewed_by: ""
+code: M2
+title: Dao động và sóng
+description: >-
+  Gần như mọi hệ ở gần vị trí cân bằng đều dao động: một cây cầu, một dây đàn guitar, một phân tử, không khí trong một cái chai. Trong cuốn sách này bạn học một phương pháp cho tất cả các hệ đó: bạn viết các chuyển động nhỏ thành tổng của các mode chuẩn. Rồi bạn cho số dao động tử tăng lên, và bạn tìm thấy sóng. Bạn đo mỗi ý tưởng bằng điện thoại của mình, vốn là một micro, một loa và một gia tốc kế tốt. Cuối sách, bạn đo các mode của một chuỗi hạt cườm, thấy phương trình sóng xuất hiện từ chúng, và đọc phổ giọng nói của chính mình.
+slug: oscillations-and-waves
+level: undergraduate
+year: 1
+budget: 360
+prerequisites: [M1]
+math3: [A1]
+units: SI
+status: draft
+chapters:
+  - 01-harmonic-oscillator
+  - 02-damping
+  - 03-resonance
+  - 04-coupled-oscillators
+  - 05-many-oscillators
+  - 06-wave-equation
+  - 07-travelling-waves
+  - 08-standing-waves
+  - 09-fourier-analysis
+  - 10-dispersion
+  - 11-waves-in-space
+  - 12-interference

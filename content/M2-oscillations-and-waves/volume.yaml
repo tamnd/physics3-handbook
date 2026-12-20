@@ -1,0 +1,26 @@
+code: M2
+title: Oscillations and Waves
+description: >-
+  Almost every system near equilibrium oscillates: a bridge, a guitar string, a molecule, the air in a bottle. In this volume you learn one method for all of them: you write the small motions as a sum of normal modes. Then you let the number of oscillators grow, and you find waves. You measure each idea with your phone, which is a good microphone, speaker and accelerometer. At the end you measure the modes of a chain of beads, see the wave equation come out of them, and read the spectrum of your own voice.
+slug: oscillations-and-waves
+level: undergraduate
+year: 1
+budget: 360
+prerequisites: [M1]
+math3: [A1]
+units: SI
+status: draft
+# lean_lib: M2 waits until physics3-lean exports lean/book.json (phb check gives L005 without it).
+chapters:
+  - 01-harmonic-oscillator
+  - 02-damping
+  - 03-resonance
+  - 04-coupled-oscillators
+  - 05-many-oscillators
+  - 06-wave-equation
+  - 07-travelling-waves
+  - 08-standing-waves
+  - 09-fourier-analysis
+  - 10-dispersion
+  - 11-waves-in-space
+  - 12-interference
