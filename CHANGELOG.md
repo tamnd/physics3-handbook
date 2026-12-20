@@ -29,6 +29,7 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ### Changed
 
+- The page budget of E1 chapter 10 (Faraday's law) is now 60 pages, its measured 59 pages rounded up to an even number, and the E1 volume goes from 756 to 758 pages, in `content/` and in `i18n/vi/`. Section 2.3 of `docs/plan/volumes/E1.md` gives the reason. The figures stay.
 - The page budget of M2 chapter 11 (Waves in two and three dimensions) is now 42 pages, the pages of the draft build of the complete chapter, and the M2 volume budget is now 440 pages (406 before; the plan already gave 40 pages to chapter 2), in `content/` and in `i18n/vi/`. Section 2.3 of `docs/plan/volumes/M2.md` gives the reason. The figures and the lab stay; only repetition is cut.
 - The page budget of E1 chapter 7 (The magnetic field) is now 62 pages, the pages that `phb` counts for the complete chapter, and the E1 volume goes from 748 to 756 pages, in `content/` and in `i18n/vi/`. Section 2.3 of `docs/plan/volumes/E1.md` gives the reason.
 - The page budget of M2 chapter 10 (Dispersion) is now 44 pages, the pages that `phb` counts for the complete chapter, and the M2 volume goes from 386 to 406 pages, in `content/` and in `i18n/vi/`. Section 2.3 of `docs/plan/volumes/M2.md` gives the reason. The figures stay; only repetition is cut.
