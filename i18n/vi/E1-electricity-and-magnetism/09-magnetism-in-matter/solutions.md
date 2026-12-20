@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E1-electricity-and-magnetism/09-magnetism-in-matter/solutions.md
-source_hash: "0de750e9"
+source_hash: "347b0fad"
 translator: agent:e1ch03
 reviewed_by: ""
 ---
@@ -127,7 +127,7 @@ Như trong @ex:mmt-frog, thể tích triệt tiêu: $B\,|\mathrm{d}B/\mathrm{d}z
 :::
 
 ::: solution exr:mmt-lab-moment
-(a) Tăng gấp đôi $z$ phải chia $B$ cho $2^3 = 8$. Các số đọc cho $370/46 = 8{,}0$. (b) Từ @eq:mmt-dipole-axis, $m = 2\pi z^3 B/\mu_0 = 2\pi \times (\qty{0.060}{m})^3 \times \qty{3.70e-4}{T}/\mu_0 = \qty{0.40}{A.m^2}$. (c) Thể tích là $\qty{3.93e-7}{m^3}$ (@ex:mmt-ndfeb), nên $M = m/V = \qty{1.02e6}{A/m}$ và $\mu_0 M = \qty{1.28}{T}$, gần với cảm ứng từ dư của NdFeB. (d) $m$ tỉ lệ với $z^3$, nên một sai số tương đối $\qty{5}{mm}/\qty{60}{mm} = 8$ % của $z$ cho cỡ $3 \times 8 = 25$ % của $m$. Số đọc tại $\qty{12}{cm}$ cho $m$ với sai số do $z$ bằng một nửa, nhưng ở đó nền ảnh hưởng nhiều hơn.
+(a) Tăng gấp đôi $z$ phải chia $B$ cho $2^3 = 8$. Các số đọc cho $370/46 = 8{,}0$. (b) Từ @eq:mmt-dipole-axis, $m = 2\pi z^3 B/\mu_0 = 2\pi \times (\qty{0.060}{m})^3 \times \qty{3.70e-4}{T}/\mu_0 = \qty{0.40}{A.m^2}$. (c) Thể tích là $\qty{3.93e-7}{m^3}$ (@ex:mmt-ndfeb), nên $M = m/V = \qty{1.02e6}{A/m}$ và $\mu_0 M = \qty{1.28}{T}$, gần với cảm ứng từ dư của NdFeB. (d) $m$ tỉ lệ với $z^3$, nên một sai số tương đối $\qty{5}{mm}/\qty{60}{mm} = 8{,}3$ % của $z$ cho cỡ $3 \times 8{,}3 = 25$ % của $m$. Số đọc tại $\qty{12}{cm}$ cho $m$ với sai số do $z$ bằng một nửa, nhưng ở đó nền ảnh hưởng nhiều hơn.
 :::
 
 ::: answer exr:mmt-loop-area

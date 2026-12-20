@@ -53,7 +53,7 @@ title: Solutions
 :::
 
 ::: answer chk:efl-can-meter
-1. $\sin\theta$ is in proportion to $E^2$, so to $Q^2$. It becomes $4 \times 0.174 = 0.69$, and $\theta = 44^\circ$.
+1. $\sin\theta$ is in proportion to $E^2$, so to $Q^2$. It becomes $4 \times 0.174 = 0.696$, and $\theta = 44^\circ$.
 2. $2n = -2$.
 3. The model gives $\sin\theta$ in proportion to $E^2$. The angle $\theta$ itself is in proportion to $E^2$ only for small angles, where $\sin\theta \approx \theta$. At $57^\circ$ the two differ by 19 %.
 :::

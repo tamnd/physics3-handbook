@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E1-electricity-and-magnetism/07-magnetic-field/solutions.md
-source_hash: "9647cdfd"
+source_hash: "965abc26"
 translator: agent
 reviewed_by: ""
 ---
@@ -81,7 +81,7 @@ theo đơn vị $\qty{1e5}{T m/s}$. Nhân với $e = \const[4]{e}$: $\mathbf{F} 
 
 (c) $\mathbf{v}\cdot(\mathbf{v}\times\mathbf{B}) = 2{,}0 \times 0{,}90 + 3{,}0 \times (-0{,}60) + 0 = 0$ và $\mathbf{B}\cdot(\mathbf{v}\times\mathbf{B}) = 0 - 0{,}40 \times 0{,}60 + 0{,}30 \times 0{,}80 = 0$.
 
-(d) $v = \qty{3.61e5}{m/s}$, $B = \qty{0.50}{T}$ và $\mathbf{v}\cdot\mathbf{B} = \qty{1.2e5}{T m/s}$, nên $\cos\theta = 1{,}2/(3{,}61 \times 0{,}50) = 0{,}666$ và $\theta = 48^\circ$. Khi đó $evB\sin\theta = \const[4]{e} \times \qty{3.61e5}{m/s} \times \qty{0.50}{T} \times 0{,}746 = \qty{2.2e-14}{N}$, đúng như trên.
+(d) $v = \qty{3.61e5}{m/s}$, $B = \qty{0.50}{T}$ và $\mathbf{v}\cdot\mathbf{B} = \qty{1.2e5}{T m/s}$, nên $\cos\theta = 1{,}2/(\sqrt{13} \times 0{,}50) = 0{,}666$ và $\theta = 48^\circ$. Khi đó $evB\sin\theta = \const[4]{e} \times \qty{3.61e5}{m/s} \times \qty{0.50}{T} \times 0{,}746 = \qty{2.2e-14}{N}$, đúng như trên.
 :::
 
 ::: answer exr:mag-crt

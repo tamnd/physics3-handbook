@@ -123,7 +123,7 @@ As in @ex:mmt-frog, the volume cancels: $B\,|\mathrm{d}B/\mathrm{d}z| = \mu_0\rh
 :::
 
 ::: solution exr:mmt-lab-moment
-(a) Doubling $z$ should divide $B$ by $2^3 = 8$. The readings give $370/46 = 8.0$. (b) From @eq:mmt-dipole-axis, $m = 2\pi z^3 B/\mu_0 = 2\pi \times (\qty{0.060}{m})^3 \times \qty{3.70e-4}{T}/\mu_0 = \qty{0.40}{A.m^2}$. (c) The volume is $\qty{3.93e-7}{m^3}$ (@ex:mmt-ndfeb), so $M = m/V = \qty{1.02e6}{A/m}$ and $\mu_0 M = \qty{1.28}{T}$, close to the remanence of NdFeB. (d) $m$ is proportional to $z^3$, so a relative error of $\qty{5}{mm}/\qty{60}{mm} = 8$ % in $z$ gives about $3 \times 8 = 25$ % in $m$. The reading at $\qty{12}{cm}$ gives $m$ with half that error from $z$, but the background matters more there.
+(a) Doubling $z$ should divide $B$ by $2^3 = 8$. The readings give $370/46 = 8.0$. (b) From @eq:mmt-dipole-axis, $m = 2\pi z^3 B/\mu_0 = 2\pi \times (\qty{0.060}{m})^3 \times \qty{3.70e-4}{T}/\mu_0 = \qty{0.40}{A.m^2}$. (c) The volume is $\qty{3.93e-7}{m^3}$ (@ex:mmt-ndfeb), so $M = m/V = \qty{1.02e6}{A/m}$ and $\mu_0 M = \qty{1.28}{T}$, close to the remanence of NdFeB. (d) $m$ is proportional to $z^3$, so a relative error of $\qty{5}{mm}/\qty{60}{mm} = 8.3$ % in $z$ gives about $3 \times 8.3 = 25$ % in $m$. The reading at $\qty{12}{cm}$ gives $m$ with half that error from $z$, but the background matters more there.
 :::
 
 ::: answer exr:mmt-loop-area
