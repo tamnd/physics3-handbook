@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E1-electricity-and-magnetism/05-capacitors/solutions.md
-source_hash: "8656d42b"
+source_hash: "e6b93b3c"
 translator: agent:e1ch02
 reviewed_by: ""
 ---

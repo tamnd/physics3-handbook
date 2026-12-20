@@ -6,6 +6,6 @@ sims: []
 data: [thomson1897]
 sources: [purcell2013, griffiths2017, feynman1964, clough1973, hoy1979, thomson1897]
 source: content/E1-electricity-and-magnetism/02-electric-field/chapter.yaml
-source_hash: "d3f4d2c8"
+source_hash: "c786f11f"
 translator: agent:e1ch02
 reviewed_by: ""

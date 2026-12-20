@@ -6,6 +6,6 @@ sims: [laplace]
 data: [maryott1951]
 sources: [purcell2013, griffiths2017, feynman1964, michaelson1977, faraday1838, maryott1951]
 source: content/E1-electricity-and-magnetism/05-capacitors/chapter.yaml
-source_hash: "131d9b1d"
+source_hash: "cfee0a5d"
 translator: agent:e1ch02
 reviewed_by: ""

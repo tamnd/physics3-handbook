@@ -6,6 +6,6 @@ sims: [laplace]
 data: []
 sources: [purcell2013, griffiths2017, feynman1964, green1828, vandegraaff1933, marshall2001, rakov2003, hariharan2019, mohr2025, krane1988, meitner1939, richardson1911, young1954, riba2018, knoll2000, schael2013, kittel2005]
 source: content/E1-electricity-and-magnetism/04-potential/chapter.yaml
-source_hash: "d0b43535"
+source_hash: "3294f304"
 translator: agent
 reviewed_by: ""
