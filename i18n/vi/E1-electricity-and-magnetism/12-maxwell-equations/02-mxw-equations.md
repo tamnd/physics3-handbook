@@ -1,7 +1,7 @@
 ---
 title: Bốn phương trình
 source: content/E1-electricity-and-magnetism/12-maxwell-equations/02-mxw-equations.md
-source_hash: "f0242fc6"
+source_hash: "88de066e"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Với dòng điện dịch, bốn định luật mô tả mọi điện trườn
 
 Mỗi định luật nói về một mặt kín $S$ hoặc một vòng kín $C$. Gọi $Q_\text{enc}$ là điện tích bên trong $S$, $I_\text{enc}$ là dòng điện tích đi qua một mặt có bờ $C$, còn $\Phi_E$ và $\Phi_B$ là thông lượng điện trường và thông lượng từ qua mặt đó. Pháp tuyến của một mặt kín hướng ra ngoài, và pháp tuyến của một mặt hở đi theo chiều đi quanh bờ của nó theo quy tắc bàn tay phải.
 
-::: law law:mxw-maxwell (Các phương trình Maxwell ở dạng tích phân) {lean="none: các định luật thực nghiệm; bằng chứng cho từng phương trình được liệt kê ở cuối mục này"}
+::: law law:mxw-maxwell (Các phương trình Maxwell ở dạng tích phân) {evidence=xp:mxw-weber-kohlrausch lean="none: các định luật thực nghiệm; bằng chứng cho từng phương trình được liệt kê ở cuối mục này"}
 $$ \oint_S \mathbf{E}\cdot\mathrm{d}\mathbf{A} = \frac{Q_\text{enc}}{\varepsilon_0} , $$ {#eq:mxw-int-gauss}
 $$ \oint_S \mathbf{B}\cdot\mathrm{d}\mathbf{A} = 0 , $$ {#eq:mxw-int-no-monopole}
 $$ \oint_C \mathbf{E}\cdot\mathrm{d}\boldsymbol{\ell} = -\frac{\mathrm{d}\Phi_B}{\mathrm{d}t} , $$ {#eq:mxw-int-faraday}
@@ -98,7 +98,7 @@ Trong một miền không có điện tích và không có dòng điện, trư�
 
 *Ampère-Maxwell.* Thành phần duy nhất của $\nabla\times\mathbf{B}$ là $-\partial B_y/\partial z = kB_0\sin(kz - \omega t)$, dọc theo $x$. Với $\mathbf{J} = 0$, vế phải là $\mu_0\varepsilon_0\,\partial E_x/\partial t = \mu_0\varepsilon_0\omega E_0\sin(kz - \omega t)$. Hai vế bằng nhau nếu $kB_0 = \mu_0\varepsilon_0\omega E_0$.
 
-*Kết quả.* Điều kiện thứ nhất cho $E_0/B_0 = \omega/k$, và điều kiện thứ hai cho $E_0/B_0 = k/(\mu_0\varepsilon_0\omega)$. Cho hai biểu thức bằng nhau: $(\omega/k)^2 = 1/(\mu_0\varepsilon_0)$. Hình dạng của trường di chuyển dọc theo $z$ với tốc độ $\omega/k = 1/\sqrt{\mu_0\varepsilon_0} = \const[3]{c}$, và $E_0 = cB_0$. Chương 13 bắt đầu từ kết quả này.
+*Kết quả.* Điều kiện thứ nhất cho $E_0/B_0 = \omega/k$, và điều kiện thứ hai cho $E_0/B_0 = k/(\mu_0\varepsilon_0\omega)$. Cho hai biểu thức bằng nhau: $(\omega/k)^2 = 1/(\mu_0\varepsilon_0)$. Hình dạng của trường di chuyển dọc theo $z$ với tốc độ $\omega/k = 1/\sqrt{\mu_0\varepsilon_0} = \const[3]{c}$, và $E_0 = cB_0$. Đây chỉ là một phép kiểm tra rằng các phương trình cho phép một hình dạng như vậy. Chương 13 xây dựng sóng đầy đủ từ đó, với năng lượng, động lượng và các nguồn của nó.
 :::
 
 ::: check chk:mxw-differential
@@ -118,7 +118,7 @@ Một phép thử cho mỗi phương trình. (a) Định luật Gauss: hai vỏ 
 - Định luật Gauss suy ra từ định luật tỉ lệ nghịch với bình phương khoảng cách của Coulomb (@sec:gau-law). Williams, Faller và Hill không thấy trường nào bên trong một vỏ mang điện, nên định luật đúng với độ chính xác tốt hơn một phần $10^{15}$ (@xp:gau-williams). Thùng đá của Faraday ở Chương 3 (@lab:gau-ice-pail) kiểm chứng định luật trên bàn.
 - Không có từ tích. Mỗi nam châm từng bị cắt đều cho hai nam châm, mỗi nam châm có hai cực. Các cuộc tìm kiếm trong tia vũ trụ, trong đá cổ và ở các máy va chạm hạt chưa tìm thấy hạt nào có từ tích. Một máy dò đã thấy một sự kiện vào năm 1982 trông giống một hạt như thế [@cabrera1982], và chưa có máy dò nào thấy sự kiện thứ hai.
 - Định luật Faraday. Mỗi máy phát điện và máy biến áp đều kiểm chứng nó. Trong bài thí nghiệm tại nhà của Chương 10, một nam châm rơi chậm qua một ống đồng, vì các dòng điện mà thông lượng biến thiên của nó tạo ra trong ống đẩy lên nó.
-- Định luật Ampère-Maxwell. Số hạng dòng điện được kiểm chứng bằng từ trường của một cuộn dây và bằng lực giữa các cuộn dây của cân dòng điện (@xp:bsv-current-balance). Số hạng dịch được kiểm chứng bằng từ trường bên trong một tụ điện đang nạp (@sec:mxw-displacement) và bằng sự tồn tại của sóng điện từ, mà Hertz tạo ra năm 1888 (Chương 13).
+- Định luật Ampère-Maxwell. Số hạng dòng điện được kiểm chứng bằng từ trường của một cuộn dây và bằng lực giữa các cuộn dây của cân dòng điện (@xp:bsv-current-balance). Số hạng dịch được kiểm chứng bằng từ trường bên trong một tụ điện đang nạp (@xp:mxw-bartlett-corle) và bằng sự tồn tại của sóng điện từ, mà Hertz tạo ra năm 1888 (Chương 13). Các phương trình cho các sóng này tốc độ $1/\sqrt{\mu_0\varepsilon_0}$, và các phép đo chỉ dùng điện tích và dòng điện cho tốc độ ánh sáng ứng với nó (@xp:mxw-weber-kohlrausch, @lab:mxw-speed-of-light).
 
 ::: remark rem:mxw-limits (Nơi các phương trình dừng lại)
 Các phương trình đúng với mọi trường của tập này, từ một quả bóng bay đến một đường dây tải điện. Chúng đúng ở cùng dạng cho sóng vô tuyến và cho ánh sáng, và cùng với lực Lorentz, chúng đúng chính xác trong thuyết tương đối hẹp, tức R1 trong bản đồ của Physics 3.0. Chúng không còn đúng ở nơi trường đến theo từng lượng tử: với từng photon riêng lẻ, với ánh sáng của một nguyên tử, với những trường mạnh đến mức tạo ra các cặp hạt. Điện động lực học lượng tử giữ các phương trình Maxwell làm giới hạn khi có nhiều photon, và Q1 bắt đầu trên con đường đó.

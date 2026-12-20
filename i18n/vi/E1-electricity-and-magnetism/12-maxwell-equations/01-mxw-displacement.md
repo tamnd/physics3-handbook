@@ -1,7 +1,7 @@
 ---
 title: Dòng điện dịch
 source: content/E1-electricity-and-magnetism/12-maxwell-equations/01-mxw-displacement.md
-source_hash: "331de89b"
+source_hash: "c61158fb"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ $$ I_d = \varepsilon_0\frac{\mathrm{d}\Phi_E}{\mathrm{d}t} , \qquad \Phi_E = \in
 Mật độ của nó là $\mathbf{J}_d = \varepsilon_0\,\partial\mathbf{E}/\partial t$, sao cho $I_d$ là thông lượng của $\mathbf{J}_d$ qua $S$. Đơn vị của nó là ampe: $\varepsilon_0$ tính bằng $\mathrm{C^2/(N\,m^2)}$ nhân với một thông lượng tính bằng $\mathrm{N\,m^2/C}$ trên giây cho C/s.
 :::
 
-::: law law:mxw-ampere-maxwell (Định luật Ampère-Maxwell) {lean="none: một định luật thực nghiệm; bằng chứng là từ trường giữa hai bản và các sóng của Chương 13"}
+::: law law:mxw-ampere-maxwell (Định luật Ampère-Maxwell) {evidence=xp:mxw-bartlett-corle lean="none: một định luật thực nghiệm; bằng chứng là từ trường giữa hai bản và các sóng của Chương 13"}
 Với một vòng kín $C$ và một mặt $S$ bất kì có bờ $C$,
 $$ \oint_C \mathbf{B}\cdot\mathrm{d}\boldsymbol{\ell} = \mu_0 I_\text{enc} + \mu_0\varepsilon_0\frac{\mathrm{d}\Phi_E}{\mathrm{d}t} , $$ {#eq:mxw-ampere-maxwell}
 trong đó $I_\text{enc}$ là dòng điện tích và $\Phi_E$ là thông lượng điện qua $S$.
@@ -115,7 +115,13 @@ $$ B = \frac{\mu_0 I_d}{2\pi R} = \frac{\const[3]{mu_0} \times \qty{0.99e-3}{A}}
 Từ trường của Trái Đất, khoảng \qty{50}{\mu T}, lớn hơn 25 000 lần. Từ trường ở mép không phụ thuộc vào khe: nó là từ trường của dòng điện trong dây ở cùng khoảng cách.
 :::
 
-Từ trường này nhỏ, nên khó kiểm tra trực tiếp. Năm 1985, Bartlett và Corle đo từ trường bên trong một tụ điện tròn, mỏng trong khi nó đang nạp. Họ thấy rằng từ trường tăng tỉ lệ với khoảng cách đến trục, như @eq:mxw-b-inside nói, và hệ số góc đo được khớp với tiên đoán trong phạm vi 5 % [@bartlett1985]. Bằng chứng mạnh nhất cho dòng điện dịch đến sớm hơn và ít trực tiếp hơn: các sóng của Chương 13, vốn chỉ tồn tại nhờ nó.
+Từ trường này nhỏ, nên khó kiểm tra trực tiếp.
+
+::: experiment xp:mxw-bartlett-corle (Từ trường bên trong một tụ điện đang nạp)
+Năm 1985, Bartlett và Corle đo từ trường bên trong một tụ điện tròn, mỏng trong khi nó đang nạp. Họ thấy rằng từ trường tăng tỉ lệ với khoảng cách đến trục, như @eq:mxw-b-inside nói, và hệ số góc đo được khớp với tiên đoán trong phạm vi 5 phần trăm [@bartlett1985].
+:::
+
+Bằng chứng mạnh nhất cho dòng điện dịch đến sớm hơn và ít trực tiếp hơn: các sóng của Chương 13, vốn chỉ tồn tại nhờ nó.
 
 ::: check chk:mxw-field-between
 1. Một dòng điện \qty{0.50}{A} nạp một tụ điện có bản tròn bán kính \qty{5.0}{cm}. Tìm $B$ trong mặt phẳng giữa tại \qty{2.5}{cm} và tại \qty{10}{cm} tính từ trục.

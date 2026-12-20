@@ -1,0 +1,13 @@
+key: michelson1880
+type: article
+authors: [A. A. Michelson]
+title: "Experimental Determination of the Velocity of Light, Made at the U.S. Naval Academy, Annapolis"
+journal: Astronomical Papers Prepared for the Use of the American Ephemeris and Nautical Almanac
+volume: 1
+number: 3
+year: 1880
+pages: "109-145"
+open: true
+url: https://www.gutenberg.org/ebooks/11753
+accessed: 2026-12-20
+note: Rotating mirror with a base of about 600 m, measured in air in 1879 and reduced to vacuum. The result was 299944 km/s in vacuum with a limiting error of 51 km/s, which includes estimated systematic errors.
