@@ -1,0 +1,12 @@
+title: Nhiều dao động tử liên kết
+budget: 28
+concepts: [dispersion-relation, wave-number, cut-off-frequency, aliasing, mode-superposition]
+figures: [m2-05-opening, m2-05-predict, m2-05-chain, m2-05-matrix-grid, m2-05-modes-n3, m2-05-beaded-string, m2-05-shapes, m2-05-sine-identity, m2-05-modes-n10, m2-05-omega-n, m2-05-wave-number, m2-05-dispersion, m2-05-above-cutoff, m2-05-long-wave, m2-05-aliasing, m2-05-orthogonality, m2-05-middle-start, m2-05-pluck-energy, m2-05-pluck-motion, m2-05-mirror, m2-05-ring, m2-05-diatomic, m2-05-exr-shape, m2-05-exr-spectrum, m2-05-exr-energy]
+interactive: [chn-modes, chn-pluck, chn-dispersion-limit, chn-aliasing]
+sims: [chain]
+data: []
+sources: [french1971waves, georgi1993, fitzpatrick2018, brillouin1946, born1912, kittel2005]
+source: content/M2-oscillations-and-waves/05-many-oscillators/chapter.yaml
+source_hash: "ce6d4def"
+translator: agent:e1ch02
+reviewed_by: ""

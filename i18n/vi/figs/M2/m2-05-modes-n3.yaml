@@ -1,0 +1,5 @@
+# The labels of figs/M2/m2-05-modes-n3.py in Vietnamese.
+'(a)~mode 1, $\omega_1 = 0.765\,\omega_0$': '(a)~mode 1, $\omega_1 = 0.765\,\omega_0$'
+'(b)~mode 2, $\omega_2 = 1.414\,\omega_0$': '(b)~mode 2, $\omega_2 = 1.414\,\omega_0$'
+'(c)~mode 3, $\omega_3 = 1.848\,\omega_0$': '(c)~mode 3, $\omega_3 = 1.848\,\omega_0$'
+'Three bar charts, one for each mode of a chain of three blocks, with a short wall mark at each end. Mode 1, at 0.765 omega 0: three bars up, the middle one 1.41 times as tall as the outer ones. Mode 2, at 1.414 omega 0: the left bar up, the middle bar zero, the right bar down. Mode 3, at 1.848 omega 0: the outer bars up and the middle bar down, 1.41 times as long.': 'Ba biểu đồ cột, một cho mỗi mode của một chuỗi ba vật, với một vạch tường ngắn ở mỗi đầu. Mode 1, ở 0,765 omega 0: ba cột hướng lên, cột giữa cao gấp 1,41 lần hai cột ngoài. Mode 2, ở 1,414 omega 0: cột trái hướng lên, cột giữa bằng không, cột phải hướng xuống. Mode 3, ở 1,848 omega 0: hai cột ngoài hướng lên và cột giữa hướng xuống, dài gấp 1,41 lần.'

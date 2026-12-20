@@ -1,0 +1,4 @@
+# The labels of figs/M2/m2-05-orthogonality.py in Vietnamese.
+'(a)~mode 1': '(a)~mode 1'
+'(b)~mode 2': '(b)~mode 2'
+'Four bar charts of five bars each. a, mode 1: five bars up, 0.5, 0.87, 1, 0.87, 0.5. b, mode 2: two bars up of 0.87, a zero bar in the middle, two bars down of 0.87. c, the products of a and b: 0.43 and 0.75 up, zero, 0.75 and 0.43 down; the sum is 0. d, the squares of mode 1: 0.25, 0.75, 1, 0.75, 0.25, all up; the sum is 3.': 'Bốn biểu đồ cột, mỗi biểu đồ năm cột. a, mode 1: năm cột hướng lên, 0,5, 0,87, 1, 0,87, 0,5. b, mode 2: hai cột hướng lên bằng 0,87, một cột bằng không ở giữa, hai cột hướng xuống bằng 0,87. c, tích của a và b: 0,43 và 0,75 hướng lên, không, 0,75 và 0,43 hướng xuống; tổng bằng 0. d, bình phương của mode 1: 0,25, 0,75, 1, 0,75, 0,25, đều hướng lên; tổng bằng 3.'

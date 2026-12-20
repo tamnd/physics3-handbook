@@ -1,0 +1,3 @@
+# The labels of figs/M2/m2-05-matrix-grid.py in Vietnamese.
+'row 4': 'hàng 4'
+'A grid of 8 by 8 squares, with the numbers 1 to 8 for the rows on the left and for the columns at the top. The squares on the diagonal hold 2 and are shaded. The squares just left and just right of the diagonal hold minus 1. All the other squares are empty. Row 4 is outlined, with minus 1, 2 and minus 1 in the columns 3, 4 and 5.': 'Một lưới 8 nhân 8 ô vuông, với các số 1 đến 8 cho các hàng ở bên trái và cho các cột ở phía trên. Các ô trên đường chéo chứa 2 và được tô màu. Các ô ngay bên trái và ngay bên phải đường chéo chứa trừ 1. Mọi ô khác để trống. Hàng 4 được viền, với trừ 1, 2 và trừ 1 ở các cột 3, 4 và 5.'
