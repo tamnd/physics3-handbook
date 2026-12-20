@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="115.26pt" height="187.04pt" viewBox="0 0 115.26 187.04">
 <!-- figure m1-13-exr-cannon-ball from figs/M1/m1-13-exr-cannon-ball.py, function cannon; fig:exr-cannon-ball -->
-<metadata id="m3-figure">{"name": "m1-13-exr-cannon-ball", "source": "figs/M1/m1-13-exr-cannon-ball.py", "function": "cannon", "labels": ["fig:exr-cannon-ball"], "sha256": "63543db79df6c12d47e56e2d64bc23c14005064f4b78e15c744fa5ade77ec660", "alt": "A map seen from above with north up. A gun at the bottom fires a shell north along a dashed line 20 kilometres long to a target at the top. A small arrow near the target points east, to the right, marked with a question mark."}</metadata>
+<metadata id="m3-figure">{"name": "m1-13-exr-cannon-ball", "source": "figs/M1/m1-13-exr-cannon-ball.py", "function": "cannon", "labels": ["fig:exr-cannon-ball"], "sha256": "2bbacd30c70f72891f07b742fc083219fd3dd3feacb1f14cfd064f438acb5d36", "alt": "A map seen from above with north up. A gun at the bottom fires a shell north along a dashed line 20 kilometres long to a target at the top. A small arrow near the target points east, to the right, marked with a question mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
