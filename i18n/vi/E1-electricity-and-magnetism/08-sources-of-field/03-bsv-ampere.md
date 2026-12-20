@@ -1,7 +1,7 @@
 ---
 title: Định luật Ampère
 source: content/E1-electricity-and-magnetism/08-sources-of-field/03-bsv-ampere.md
-source_hash: "5e7675a0"
+source_hash: "eafe8792"
 translator: agent:e1ch08
 reviewed_by: ""
 ---
@@ -70,7 +70,7 @@ Một dây đồng bán kính \qty{1.0}{mm} mang dòng điện \qty{10}{A}. Hãy
 $$ B = \frac{\mu_0 I}{2\pi a} = \frac{\const{mu_0} \times \qty{10}{A}}{2\pi \times \qty{1.0e-3}{m}} = \qty{2.0e-3}{T} . $$
 Tại $r = a/2$, @eq:bsv-thick-wire cho một nửa giá trị này, $\qty{1.0}{mT}$.
 
-*Kiểm tra.* $\qty{2}{mT}$ là 40 lần từ trường Trái Đất, tại bề mặt của một dây điện thông thường trong nhà. Từ trường giảm nhanh theo khoảng cách: ở \qty{5}{cm} nó bằng $\qty{40}{\micro T}$, như trong @ex:bsv-wire-compass.
+*Kiểm tra.* $\qty{2}{mT}$ là 40 lần từ trường Trái Đất, tại bề mặt của một dây điện thông thường trong nhà. Từ trường giảm nhanh theo khoảng cách: ở \qty{5}{cm} nó bằng $\qty{40}{\mu T}$, như trong @ex:bsv-wire-compass.
 :::
 
 ## Ống dây

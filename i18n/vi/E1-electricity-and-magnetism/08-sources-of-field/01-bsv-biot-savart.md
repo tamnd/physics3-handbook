@@ -1,7 +1,7 @@
 ---
 title: Định luật Biot-Savart
 source: content/E1-electricity-and-magnetism/08-sources-of-field/01-bsv-biot-savart.md
-source_hash: "8428b53d"
+source_hash: "dbcecf15"
 translator: agent:e1ch08
 reviewed_by: ""
 ---
@@ -75,13 +75,13 @@ Từ trường tại điểm giữa của một dây thẳng dài $L$, theo đơ
 :::
 
 ::: example ex:bsv-wire-compass (Một dây dẫn phía trên la bàn)
-Một dây thẳng dài chạy theo hướng bắc nam, cao \qty{5.0}{cm} phía trên một chiếc la bàn, và mang dòng điện \qty{10}{A} về phía bắc. Thành phần nằm ngang của từ trường Trái Đất là \qty{20}{\micro T} về phía bắc, như ở Trung Âu. Kim la bàn chỉ hướng nào?
+Một dây thẳng dài chạy theo hướng bắc nam, cao \qty{5.0}{cm} phía trên một chiếc la bàn, và mang dòng điện \qty{10}{A} về phía bắc. Thành phần nằm ngang của từ trường Trái Đất là \qty{20}{\mu T} về phía bắc, như ở Trung Âu. Kim la bàn chỉ hướng nào?
 
 *Ước lượng.* $\mu_0/(2\pi)$ bằng $2 \times 10^{-7}$ theo đơn vị SI. Với $I/r = 200$, từ trường của dây vào khoảng $4 \times 10^{-5}\ \mathrm{T}$, gấp đôi từ trường của Trái Đất, nên kim quay hơn $45^\circ$.
 
 *Lời giải.* Phía dưới dây, từ trường của dây nằm ngang và vuông góc với dây, nên nó hướng về phía đông hoặc phía tây. Hướng ngón cái phải về phía bắc theo dòng điện. Bên dưới dây, các ngón tay chỉ về phía tây. Độ lớn là
 $$ B_w = \frac{\mu_0 I}{2\pi r} = \frac{\const{mu_0} \times \qty{10}{A}}{2\pi \times \qty{0.050}{m}} = \qty{4.0e-5}{T} . $$
-Kim la bàn nằm theo từ trường nằm ngang tổng, $\qty{20}{\micro T}$ về phía bắc cộng $\qty{40}{\micro T}$ về phía tây. Góc của nó tính từ hướng bắc về phía tây là
+Kim la bàn nằm theo từ trường nằm ngang tổng, $\qty{20}{\mu T}$ về phía bắc cộng $\qty{40}{\mu T}$ về phía tây. Góc của nó tính từ hướng bắc về phía tây là
 $$ \theta = \arctan\frac{40}{20} = 63^\circ . $$
 
 *Kiểm tra.* Chiều quay phù hợp với điều Oersted đã thấy: kim quay để nằm ngang qua dây. Khi đảo chiều dòng điện, kim quay $63^\circ$ về phía đông. @fig:bsv-wire-compass cho thấy các vectơ.
@@ -109,11 +109,11 @@ $$ B_0 = \frac{\mu_0 I}{2R} . $$ {#eq:bsv-loop-centre}
 Một cuộn dây gồm $N$ vòng quấn sát nhau cho từ trường gấp $N$ lần từ trường của một vòng. Chiều của từ trường theo một quy tắc bàn tay phải thứ hai: khum các ngón tay theo dòng điện, ngón cái chỉ chiều của $\mathbf{B}$ tại tâm.
 
 ::: example ex:bsv-loop-centre (Tâm của một vòng dây)
-Một vòng dây bán kính \qty{10}{cm} mang dòng điện \qty{1.0}{A}. Hãy tìm từ trường tại tâm của nó. Dòng điện phải lớn bao nhiêu để có từ trường bằng từ trường Trái Đất, khoảng \qty{50}{\micro T}?
+Một vòng dây bán kính \qty{10}{cm} mang dòng điện \qty{1.0}{A}. Hãy tìm từ trường tại tâm của nó. Dòng điện phải lớn bao nhiêu để có từ trường bằng từ trường Trái Đất, khoảng \qty{50}{\mu T}?
 
 *Lời giải.* Theo @eq:bsv-loop-centre,
 $$ B_0 = \frac{\mu_0 I}{2R} = \frac{\const{mu_0} \times \qty{1.0}{A}}{2 \times \qty{0.10}{m}} = \qty{6.3e-6}{T} . $$
-Đó là $\qty{6.3}{\micro T}$, khoảng một phần tám từ trường Trái Đất. Từ trường tỉ lệ với dòng điện, nên một từ trường $\qty{50}{\micro T}$ cần khoảng $\qty{8}{A}$ trong một vòng, hoặc $\qty{0.08}{A}$ trong một cuộn dây 100 vòng.
+Đó là $\qty{6.3}{\mu T}$, khoảng một phần tám từ trường Trái Đất. Từ trường tỉ lệ với dòng điện, nên một từ trường $\qty{50}{\mu T}$ cần khoảng $\qty{8}{A}$ trong một vòng, hoặc $\qty{0.08}{A}$ trong một cuộn dây 100 vòng.
 
 *Kiểm tra.* Một vòng dây bán kính $R$ cho tại tâm của nó từ trường gấp $\pi$ lần từ trường của một dây dài tại khoảng cách $R$, $\mu_0 I/(2\pi R)$. Mọi phần tử của vòng dây đều cách tâm một khoảng $R$ và vuông góc với bán kính, còn phần lớn một dây dài thì ở xa.
 :::
@@ -123,8 +123,8 @@ $$ B_0 = \frac{\mu_0 I}{2R} = \frac{\const{mu_0} \times \qty{1.0}{A}}{2 \times \
 ::: example ex:bsv-coil-axis (Một cuộn dây 100 vòng)
 Một cuộn dây dẹt 100 vòng có bán kính \qty{10}{cm} và mang dòng điện \qty{1.0}{A}. Hãy tìm từ trường tại tâm của nó, và trên trục của nó cách tâm \qty{10}{cm}.
 
-*Lời giải.* Từ trường tại tâm gấp 100 lần từ trường của @ex:bsv-loop-centre: $B_0 = N\mu_0 I/(2R) = \qty{628}{\micro T}$. Tại $z = R$, @eq:bsv-loop-axis cho
-$$ B = B_0\,\frac{R^3}{\left(R^2 + R^2\right)^{3/2}} = \frac{B_0}{2^{3/2}} = 0.354\,B_0 = \qty{222}{\micro T} . $$
+*Lời giải.* Từ trường tại tâm gấp 100 lần từ trường của @ex:bsv-loop-centre: $B_0 = N\mu_0 I/(2R) = \qty{628}{\mu T}$. Tại $z = R$, @eq:bsv-loop-axis cho
+$$ B = B_0\,\frac{R^3}{\left(R^2 + R^2\right)^{3/2}} = \frac{B_0}{2^{3/2}} = 0.354\,B_0 = \qty{222}{\mu T} . $$
 
 *Kiểm tra.* Tại $z = R$, mỗi phần tử ở xa gấp $\sqrt{2}$ lần so với khi ở tâm, điều này chia từ trường của nó cho 2, và chỉ phần $\sin 45^\circ = 1/\sqrt{2}$ của nó nằm dọc theo trục. Hai thừa số đó cho $1/2^{3/2}$.
 :::
@@ -149,7 +149,7 @@ Có một chỗ mà lưỡng cực điện và lưỡng cực từ khác nhau. G
 
 ::: check chk:bsv-biot-savart
 1. Một phần tử dòng điện hướng theo $+x$. Từ trường của nó tại một điểm trên trục $+y$ có hướng nào? Tại một điểm trên trục $+x$?
-2. Ở khoảng cách bao xa đến một dây dài mang dòng điện \qty{1.0}{A} thì từ trường bằng \qty{1.0}{\micro T}?
+2. Ở khoảng cách bao xa đến một dây dài mang dòng điện \qty{1.0}{A} thì từ trường bằng \qty{1.0}{\mu T}?
 3. Một vòng dây bán kính $R$ và một dây dài ở khoảng cách $R$ mang cùng một dòng điện. Cái nào cho từ trường mạnh hơn tại tâm vòng dây, và mạnh hơn bao nhiêu lần?
 4. Bạn tăng gấp đôi bán kính của một vòng dây và giữ nguyên dòng điện. Từ trường tại tâm thay đổi bao nhiêu lần? Ở xa trên trục thì sao?
 :::

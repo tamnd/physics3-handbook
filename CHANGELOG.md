@@ -13,6 +13,10 @@ All notable changes to the handbook are recorded in this file. The versions foll
 - `sims/E1/rc`, the charge and the discharge of a capacitor through a resistor by RK4, with a step source and a square-wave source: its tests check it against V0 (1 - e^{-t/RC}), the energy split (half of the work of the source to the capacitor and half to the resistor) and the steady state of the square wave. Its output has the voltage, the current and the energies for E1 chapter 6 and the Arduino RC lab.
 - `scripts/prebuild.sh` builds the books of main into the book store of phb, so that a release takes them from the store. `docs/releasing.md` says when and where to run it.
 
+### Fixed
+
+- E1 chapter 8 writes the microtesla as `\mu T` in `\qty{}{}`, in English and Vietnamese. phb cannot read `\micro T`, so it left the macro as it was and the build of E1 stopped in Tectonic.
+
 ## [0.1.4] - 2026-12-20
 
 ### Added

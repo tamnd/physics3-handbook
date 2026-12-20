@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E1-electricity-and-magnetism/08-sources-of-field/solutions.md
-source_hash: "199a9c2b"
+source_hash: "29b6e8eb"
 translator: agent:e1ch08
 reviewed_by: ""
 ---
@@ -86,7 +86,7 @@ Một từ trường cần có đive bằng không. (a) $\nabla\cdot\mathbf{B} =
 :::
 
 ::: answer exr:bsv-hairpin
-(b) \qty{129}{\micro T}, vuông góc với mặt phẳng của kẹp tóc.
+(b) \qty{129}{\mu T}, vuông góc với mặt phẳng của kẹp tóc.
 :::
 
 ::: solution exr:bsv-hairpin
@@ -94,7 +94,7 @@ Một từ trường cần có đive bằng không. (a) $\nabla\cdot\mathbf{B} =
 :::
 
 ::: answer exr:bsv-square-loop
-\qty{11.3}{\micro T}. Đường tròn nội tiếp cho \qty{12.6}{\micro T}, và đường tròn ngoại tiếp cho \qty{8.9}{\micro T}.
+\qty{11.3}{\mu T}. Đường tròn nội tiếp cho \qty{12.6}{\mu T}, và đường tròn ngoại tiếp cho \qty{8.9}{\mu T}.
 :::
 
 ::: solution exr:bsv-square-loop
@@ -102,11 +102,11 @@ Mỗi cạnh cách tâm $a/2$ và được nhìn dưới các góc $\beta = \pm 
 :::
 
 ::: answer exr:bsv-two-wires
-\qty{80}{\micro T} tại M và \qty{20}{\micro T} tại P. Cả hai từ trường đều vuông góc với đường nối hai dây và cùng hướng.
+\qty{80}{\mu T} tại M và \qty{20}{\mu T} tại P. Cả hai từ trường đều vuông góc với đường nối hai dây và cùng hướng.
 :::
 
 ::: solution exr:bsv-two-wires
-Tại M mỗi dây cách \qty{5.0}{cm} và cho $\mu_0 I/(2\pi r) = \qty{40}{\micro T}$. Với các dòng điện ngược chiều, hai từ trường cùng hướng ở giữa hai dây, vuông góc với đường nối chúng, nên $B = \qty{80}{\micro T}$. Tại P mỗi dây cách \qty{10}{cm} và cho \qty{20}{\micro T}, vuông góc với đường nối dây đó với P. Hai đường này hợp với đường MP các góc $\pm 30^\circ$, nên hai từ trường hợp với đường nối hai dây các góc $\pm 60^\circ$. Các thành phần dọc theo đường nối hai dây triệt tiêu nhau, và các thành phần dọc theo MP cộng lại: $2 \times \qty{20}{\micro T} \times \cos 60^\circ = \qty{20}{\micro T}$, dọc theo MP.
+Tại M mỗi dây cách \qty{5.0}{cm} và cho $\mu_0 I/(2\pi r) = \qty{40}{\mu T}$. Với các dòng điện ngược chiều, hai từ trường cùng hướng ở giữa hai dây, vuông góc với đường nối chúng, nên $B = \qty{80}{\mu T}$. Tại P mỗi dây cách \qty{10}{cm} và cho \qty{20}{\mu T}, vuông góc với đường nối dây đó với P. Hai đường này hợp với đường MP các góc $\pm 30^\circ$, nên hai từ trường hợp với đường nối hai dây các góc $\pm 60^\circ$. Các thành phần dọc theo đường nối hai dây triệt tiêu nhau, và các thành phần dọc theo MP cộng lại: $2 \times \qty{20}{\mu T} \times \cos 60^\circ = \qty{20}{\mu T}$, dọc theo MP.
 :::
 
 ::: answer exr:bsv-ampere-balance
@@ -118,7 +118,7 @@ Từ @eq:bsv-parallel-force với $I_1 = I_2 = I$, $I^2 = 2\pi d F/(\mu_0 L) = 2
 :::
 
 ::: answer exr:bsv-coax
-$B = \mu_0 I r/(2\pi a^2)$ với $r < a$, $\mu_0 I/(2\pi r)$ với $a < r < b$, và 0 với $r > b$. Tại \qty{2.0}{mm}, \qty{200}{\micro T}. Tại \qty{5.0}{mm}, bằng không.
+$B = \mu_0 I r/(2\pi a^2)$ với $r < a$, $\mu_0 I/(2\pi r)$ với $a < r < b$, và 0 với $r > b$. Tại \qty{2.0}{mm}, \qty{200}{\mu T}. Tại \qty{5.0}{mm}, bằng không.
 :::
 
 ::: solution exr:bsv-coax
@@ -142,11 +142,11 @@ Trên trục của một lưỡng cực, @eq:bsv-dipole-axis cho $B = \mu_0 m/(2
 :::
 
 ::: answer exr:bsv-cable
-Khoảng \qty{4}{\micro T}, bằng một phần mười từ trường của một dây đơn, \qty{40}{\micro T}.
+Khoảng \qty{4}{\mu T}, bằng một phần mười từ trường của một dây đơn, \qty{40}{\mu T}.
 :::
 
 ::: solution exr:bsv-cable
-Hai dây ở cách điểm đó $r - d/2$ và $r + d/2$, với các dòng điện ngược chiều, nên các từ trường trừ nhau: $B = \frac{\mu_0 I}{2\pi}\left(\frac{1}{r - d/2} - \frac{1}{r + d/2}\right) \approx \frac{\mu_0 I d}{2\pi r^2}$. Với $d = \qty{5}{mm}$ và $r = \qty{5}{cm}$, giá trị này là $\qty{40}{\micro T} \times d/r = \qty{4}{\micro T}$. Từ trường của cặp dây giảm theo $1/r^2$, không phải $1/r$, nên nó nhỏ ở cách đó một khoảng ngắn. Dây điện mang dòng đi và dòng về cạnh nhau để giữ từ trường của chúng nhỏ, để chúng không làm nhiễu la bàn, cảm biến và các mạch điện khác.
+Hai dây ở cách điểm đó $r - d/2$ và $r + d/2$, với các dòng điện ngược chiều, nên các từ trường trừ nhau: $B = \frac{\mu_0 I}{2\pi}\left(\frac{1}{r - d/2} - \frac{1}{r + d/2}\right) \approx \frac{\mu_0 I d}{2\pi r^2}$. Với $d = \qty{5}{mm}$ và $r = \qty{5}{cm}$, giá trị này là $\qty{40}{\mu T} \times d/r = \qty{4}{\mu T}$. Từ trường của cặp dây giảm theo $1/r^2$, không phải $1/r$, nên nó nhỏ ở cách đó một khoảng ngắn. Dây điện mang dòng đi và dòng về cạnh nhau để giữ từ trường của chúng nhỏ, để chúng không làm nhiễu la bàn, cảm biến và các mạch điện khác.
 :::
 
 ::: answer exr:bsv-loop-axis-max
