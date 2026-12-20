@@ -6,7 +6,7 @@ translator: agent:m1ch12
 reviewed_by: ""
 ---
 
-Các phương trình Maxwell chứa hai hằng số. $\varepsilon_0$ đến từ lực giữa các điện tích đứng yên, và $\mu_0$ đến từ lực giữa các dòng điện. Trong @sec:mxw-conservation, tổ hợp $1/\sqrt{\mu_0\varepsilon_0}$ xuất hiện như một tốc độ. Năm 1856, trước khi Maxwell viết các phương trình của ông, Wilhelm Weber và Rudolf Kohlrausch đã đo tốc độ này bằng một bình Leyden, một quả cầu lớn và một điện kế. Trong mục này, chúng ta xem họ đã đo gì, đọc số liệu của họ, và theo bước đi mà Maxwell rút ra từ con số của họ.
+Các phương trình Maxwell chứa hai hằng số. $\varepsilon_0$ đến từ lực giữa các điện tích đứng yên, và $\mu_0$ đến từ lực giữa các dòng điện. Trong @sec:mxw-conservation, tổ hợp $1/\sqrt{\mu_0\varepsilon_0}$ xuất hiện như một tốc độ. Năm 1856, trước khi Maxwell viết các phương trình của ông, Wilhelm Weber và Rudolf Kohlrausch đã đo tốc độ này bằng một bình Leyden, một quả cầu lớn và một [điện kế]{.idx}. Trong mục này, chúng ta xem họ đã đo gì, đọc số liệu của họ, và theo bước đi mà Maxwell rút ra từ con số của họ.
 
 ## Hai cách đo một điện tích
 
@@ -87,7 +87,7 @@ Sau Maxwell, cả hai loại phép đo tiếp tục, và @fig:mxw-c-history theo
 Các phép đo tốc độ ánh sáng và tỉ số của các đơn vị từ 1849 đến 1983, trên trục logarit của độ bất định tương đối. Các chấm đặc cho độ bất định mà tác giả công bố; Fizeau không công bố. Các vòng tròn rỗng cho mỗi giá trị cách giá trị chính xác ngày nay bao xa. Chỗ vòng tròn nằm trên chấm, độ bất định đã công bố là quá nhỏ. Trước khoảng năm 1940, các độ bất định đã công bố là sai số lớn nhất hoặc độ lệch trung bình, không phải sai số chuẩn.
 :::
 
-Hãy nhìn các vòng tròn rỗng trong @fig:mxw-c-history. Cho đến năm 1950, phần lớn chúng nằm trên chấm của mình: các giá trị cách sự thật xa hơn tác giả nghĩ. Giá trị của Rosa và Dorsey thấp chủ yếu vì ohm quốc tế năm 1907, mà phép đo của họ dùng, về sau được thấy là lệch khoảng 0,05 phần trăm. Thanh sai số của họ không tính sai số này. Weber và Kohlrausch không công bố độ bất định, nên chấm của họ là sai số chuẩn của năm lần đo. Những sai số chung bị che giấu như vậy là phần khó nhất của một phép đo, vào năm 1856 cũng như ngày nay.
+Hãy nhìn các vòng tròn rỗng trong @fig:mxw-c-history. Cho đến năm 1950, phần lớn chúng nằm trên chấm của mình: các giá trị cách sự thật xa hơn tác giả nghĩ. Giá trị của [Rosa]{.idx key="Rosa, E. B."} và [Dorsey]{.idx key="Dorsey, N. E."} thấp chủ yếu vì ohm quốc tế năm 1907, mà phép đo của họ dùng, về sau được thấy là lệch khoảng 0,05 phần trăm. Thanh sai số của họ không tính sai số này. Weber và Kohlrausch không công bố độ bất định, nên chấm của họ là sai số chuẩn của năm lần đo. Những sai số chung bị che giấu như vậy là phần khó nhất của một phép đo, vào năm 1856 cũng như ngày nay.
 
 ::: check chk:mxw-wk
 1. Trong lần đo 3, $\varphi = 0{,}0074952$. Tìm $\tau$ và $E/\tau$ theo m/s.

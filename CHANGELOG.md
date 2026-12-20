@@ -8,6 +8,10 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 - F3 chapter 2, "Derivatives and series" (en, vi): eight sections on rates and finite differences, Taylor series, the small parameter, the error of a truncated series, the period of a pendulum at large amplitude and the harmonic approximation near a minimum, with 9 worked examples, 7 checks, the lab `lab:ser-big-swing` on the period of a large swing, 6 misconceptions, 21 exercises with their solutions and a summary. It has 34 figures, `examples/F3/pendperiod` for the period of a pendulum by the arithmetic-geometric mean, with its tests, the F3 quantities of the chapter in `quantities.yaml`, its entries in `notation/registry.yaml`, the homes of small-parameter, leading-order and harmonic-approximation at their sections, the references nima2000, taylor1715, dyson1952, fan2023 and cox1984, the Vietnamese translation of the chapter and its figure labels, and 15 terms of the chapter in the Vietnamese glossary.
 
+### Fixed
+
+- The Vietnamese text of E1 chapters 4, 5, 7, 10 and 12 has the 18 index marks that it lacked, so each file has as many marks as the English: Marshall, Stolzenburg, Peek's law, William Thomson, the absolute electrometer, the Van Allen belts, n-type, p-type, the Faraday disc, Westinghouse, Tesla, the mechanical model of the vacuum, Hertz, Dirac, special relativity, the galvanometer, Rosa and Dorsey. The text does not change.
+
 ### Changed
 
 - M2 ch10 `05-dsp-swell-wake.md`: an N001 allow for the two group velocities of the swell example, whose period in brackets is the argument of $v_\mathrm{g}$. It replaces the N002 allow that #528 removed.
