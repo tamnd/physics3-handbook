@@ -85,3 +85,17 @@ A jet flies level at the height $h = \qty{2.0}{km}$ at Mach 1.5, as in @fig:wsp-
 ::: figure fig:wsp-exr-jet-boom {fig=m2-11-exr-jet-boom width=0.9}
 The jet of @exr:wsp-sonic-boom and one edge of its Mach cone, at the instant when the cone reaches the observer $O$.
 :::
+
+## The lab
+
+::: exercise exr:wsp-lab-semitone {level=2 kind=data}
+In run 2 of the simulated readings of @lab:wsp-doppler-swing, phone B heard $f'_\mathrm{max} = \qty{4074.8}{Hz}$ and $f'_\mathrm{min} = \qty{3929.4}{Hz}$. Take $v = \qty{340}{m/s}$. (a) Find the ratio $f'_\mathrm{max}/f'_\mathrm{min}$, and the interval in semitones. One semitone is the ratio $2^{1/12}$. (b) How fast must the phone move for the interval to be one semitone? (c) About how long would one turn take at that speed with $\ell = \qty{1.50}{m}$? Take $\cos\theta_\mathrm{c} \approx 1$. Is it a safe speed to turn at? (d) A friend says that a tone of $\qty{8000}{Hz}$ would make the shift easier to hear and easier to measure. Is she right on each point?
+:::
+
+::: exercise exr:wsp-lab-one-phone {level=2 kind=derivation}
+In the version of @lab:wsp-doppler-swing with one phone, a speaker at rest plays the tone $f$, and the phone in the pouch records it while it moves on the circle at the speed $u$. (a) Show that $f'_\mathrm{max} = f(v + u)/v$ and $f'_\mathrm{min} = f(v - u)/v$. Show that the first formula of @eq:wsp-lab-speed still gives $u$, but that $f$ is now the mean $(f'_\mathrm{max} + f'_\mathrm{min})/2$. (b) Take $u = \qty{6.18}{m/s}$, $f = \qty{4000.6}{Hz}$ and $v = \qty{340}{m/s}$. Find $f'_\mathrm{max}$ and $f'_\mathrm{min}$ for the moving observer, and for the moving source of the lab. (c) Show that the two pairs differ by the same amount, about $f u^2/v^2$. The readings have an uncertainty of about $\qty{0.5}{Hz}$ for the mean of five values. Can the lab tell whether the source or the observer moves? Test your answer on run 2 of the simulated readings.
+:::
+
+::: exercise exr:wsp-lab-inside {level=3 kind=derivation}
+The lab of @lab:wsp-doppler-swing puts phone B outside the circle. This problem shows why. The phone on the cord moves at the speed $u$ on a circle of radius $r$ round the point $O$. Phone B is at rest at the distance $D$ from $O$, in the plane of the circle. Only a thought experiment puts phone B inside the circle: never stand or put anything there. (a) You hold phone B at $O$. What does it hear? (b) Show that the part of the velocity along the line from the phone to phone B has the largest size $u$ when $D > r$, and $uD/r$ when $D < r$. (c) Find $f'_\mathrm{max}$ for phone B at $D = r/2$, for the run 2 of the lab, with $u = \qty{6.18}{m/s}$, $f = \qty{4000.6}{Hz}$ and $v = \qty{340}{m/s}$.
+:::

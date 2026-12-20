@@ -1,0 +1,4 @@
+# The labels of figs/M2/m2-11-mis-car-level.py in Vietnamese.
+'(a)~the pitch': '(a)~độ cao của âm'
+'(b)~the loudness': '(b)~độ to'
+'Two graphs against time from minus 6 to 3 seconds, for a car that passes at 10 metres. Left: the frequency heard stays near 438 hertz while the car comes, falls a little, then drops to about 370 hertz in about a second around the pass. It never rises. Right: the level of the sound rises steadily by about 26 decibels while the car comes, peaks at the pass and falls after it.': 'Hai đồ thị theo thời gian từ trừ 6 tới 3 giây, cho một chiếc xe đi qua ở khoảng cách 10 mét. Bên trái: tần số nghe được giữ gần 438 héc khi xe tới, giảm một chút, rồi tụt xuống khoảng 370 héc trong khoảng một giây quanh lúc xe đi qua. Nó không bao giờ tăng. Bên phải: mức âm tăng đều khoảng 26 đêxiben khi xe tới, đạt cực đại lúc xe đi qua và giảm sau đó.'

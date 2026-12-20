@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/M2-oscillations-and-waves/11-waves-in-space/solutions.md
-source_hash: "b5707905"
+source_hash: "162620f8"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
@@ -150,4 +150,28 @@ Với tổng, $z_+ = XY(6 - 4X^2 - 4Y^2)$. Bên trong hình vuông $X > 0$ và $
 
 ::: solution exr:wsp-sonic-boom
 (a) Theo @eq:wsp-mach-angle, $\sin\theta_\mathrm{M} = v/v_\mathrm{src} = 1/1{,}5$, nên $\theta_\mathrm{M} = 41{,}8^\circ$. (b) Mép của nón chạy từ máy bay tới bạn, dưới đường bay một góc $\theta_\mathrm{M}$, nên $\tan\theta_\mathrm{M} = h/x$ và $x = h/\tan\theta_\mathrm{M} = \qty{2.0}{km}/0{,}894 = \qty{2.24}{km}$. (c) Máy bay bay với tốc độ $v_\mathrm{src} = 1{,}5 \times \qty{343}{m/s} = \qty{514.5}{m/s}$, nên nó đi hết $x$ trong thời gian $t = x/v_\mathrm{src} = \qty{4.35}{s}$. Bạn không nghe thấy gì cho tới lúc đó, dù máy bay đã bay qua trên đầu bạn từ $\qty{4.35}{s}$ trước.
+:::
+
+::: answer exr:wsp-lab-semitone
+(a) $1{,}0370$, tức 0,63 nửa cung. (b) $\qty{9.82}{m/s}$. (c) Khoảng $\qty{0.96}{s}$: nhanh hơn một vòng mỗi giây, như vậy không an toàn. (d) Quãng mà tai nghe vẫn như cũ, nhưng độ dịch tính bằng héc tăng gấp đôi và tốc độ suy ra từ các số đọc chính xác gấp đôi.
+:::
+
+::: solution exr:wsp-lab-semitone
+(a) Tỉ số là $4074{,}8/3929{,}4 = 1{,}0370$. Tính theo nửa cung, nó là $12\log_2 1{,}0370 = 0{,}63$. (b) Tỉ số là $(v + u)/(v - u)$, nên $u = v(\rho - 1)/(\rho + 1)$ với $\rho = 2^{1/12} = 1{,}05946$. Vậy $u = \qty{340}{m/s} \times 0{,}05946/2{,}05946 = \qty{9.82}{m/s}$. (c) Với $\cos\theta_\mathrm{c} \approx 1$, $T = 2\pi\ell/u = 2\pi \times \qty{1.50}{m}/\qty{9.82}{m/s} = \qty{0.96}{s}$. Tính cả góc của sợi dây, một vòng mất $\qty{0.95}{s}$. Nhanh hơn một vòng mỗi giây, bạn sẽ sớm chóng mặt và sợi dây kéo với lực khoảng $\qty{16}{N}$ lên một điện thoại $\qty{0.25}{kg}$: hãy giữ các lần đo chậm hơn của bài thực hành. (d) Tỉ số $(v + u)/(v - u)$ không phụ thuộc vào $f$, nên tai nghe cùng một quãng. Cô ấy sai ở điểm đó. Nhưng hiệu $f'_\mathrm{max} - f'_\mathrm{min}$ là $\qty{291}{Hz}$ thay vì $\qty{145}{Hz}$, trong khi một số đọc vẫn có sai số khoảng $\qty{1.5}{Hz}$. Theo @eq:wsp-lab-speed, sai số của $u_\mathrm{D}$ do các số đọc khi đó chỉ còn một nửa. Cô ấy đúng ở điểm đó.
+:::
+
+::: answer exr:wsp-lab-one-phone
+(b) Người quan sát chuyển động: $\qty{4073.3}{Hz}$ và $\qty{3927.9}{Hz}$. Nguồn chuyển động: $\qty{4074.7}{Hz}$ và $\qty{3929.2}{Hz}$. (c) Cả hai giá trị cao hơn $\qty{1.3}{Hz}$ khi nguồn chuyển động. Chỉ một phép đo riêng của $f$ chính xác hơn khoảng $\qty{1}{Hz}$ mới phân biệt được hai trường hợp; lần đo 2 khớp với nguồn chuyển động.
+:::
+
+::: solution exr:wsp-lab-one-phone
+(a) Tại hai điểm của @fig:wsp-lab-setup (a), người quan sát chuyển động về phía loa hoặc ra xa loa với tốc độ $u$, và nguồn đứng yên. @eq:wsp-doppler với $v_\mathrm{src} = 0$ và $v_\mathrm{obs} = \pm u$ cho $f'_\mathrm{max} = f(v + u)/v$ và $f'_\mathrm{min} = f(v - u)/v$. Khi đó $f'_\mathrm{max} - f'_\mathrm{min} = 2fu/v$ và $f'_\mathrm{max} + f'_\mathrm{min} = 2f$. Tỉ số của hai đẳng thức là $u/v$, chính là công thức thứ nhất của @eq:wsp-lab-speed, và đẳng thức thứ hai cho $f = (f'_\mathrm{max} + f'_\mathrm{min})/2$. (b) Với người quan sát, $f(v + u)/v = 4000{,}6 \times 346{,}18/340 = \qty{4073.3}{Hz}$ và $f(v - u)/v = \qty{3927.9}{Hz}$. Với nguồn, $fv/(v - u) = \qty{4074.7}{Hz}$ và $fv/(v + u) = \qty{3929.2}{Hz}$. (c) Với nguồn, $fv/(v \mp u) = f(v \pm u)v/(v^2 - u^2)$. Vậy nguồn cho các giá trị của một người quan sát nghe âm $f/(1 - u^2/v^2) \approx f(1 + u^2/v^2)$, cao hơn $fu^2/v^2 = \qty{1.3}{Hz}$. Cả hai giá trị cùng tăng $\qty{1.3}{Hz}$, nên dạng số đọc giống như một người quan sát chuyển động với một âm cao hơn một chút. Chỉ $f$, đo khi hai điện thoại đứng yên, mới phân biệt được hai trường hợp. Ở lần đo 2, trung bình của $f'_\mathrm{max}$ và $f'_\mathrm{min}$ là $\qty{4002.1}{Hz}$, cao hơn số đọc khi đứng yên $\qty{1.5}{Hz}$, còn công thức thứ hai của @eq:wsp-lab-speed cho $\qty{4000.8}{Hz}$, gần với số đọc đó. Trung bình có độ bất định khoảng $\qty{0.5}{Hz}$, nên nó cách giá trị của người quan sát chuyển động ba lần độ bất định và nằm trong độ bất định quanh giá trị của nguồn chuyển động. Các số đọc nghiêng về nguồn chuyển động, nhưng không nhiều.
+:::
+
+::: answer exr:wsp-lab-inside
+(a) Luôn là âm $f$, không có độ dịch. (b) Xem gợi ý. (c) $\qty{4037.3}{Hz}$.
+:::
+
+::: hint exr:wsp-lab-inside
+(a) Vận tốc hướng thế nào so với đường từ điện thoại tới $O$? (b) Đặt $O$ ở gốc toạ độ, điện thoại B tại $(D, 0)$ và điện thoại tại $r(\cos\alpha, \sin\alpha)$ với vận tốc $u(-\sin\alpha, \cos\alpha)$. Chứng minh rằng phần của vận tốc hướng về điện thoại B là $-uD\sin\alpha/s$, với $s^2 = r^2 + D^2 - 2rD\cos\alpha$ là bình phương khoảng cách giữa chúng. Tìm giá trị lớn nhất của $\sin^2\alpha/s^2$ như một hàm của $c = \cos\alpha$: đạo hàm bằng không khi $rDc^2 - (r^2 + D^2)c + rD = 0$, nên $c = r/D$ hoặc $c = D/r$. Lấy nghiệm có $|c| \le 1$. (c) Dùng @eq:wsp-doppler với tốc độ $uD/r$.
 :::

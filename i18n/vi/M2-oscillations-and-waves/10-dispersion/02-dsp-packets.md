@@ -1,7 +1,7 @@
 ---
 title: Bó sóng và sự loe rộng
 source: content/M2-oscillations-and-waves/10-dispersion/02-dsp-packets.md
-source_hash: "e9ccbc3e"
+source_hash: "c7ad9d3c"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
@@ -82,6 +82,8 @@ Hãy đọc @eq:dsp-packet-width.
 - Khi $t \gg t_\mathrm{s}$, độ rộng tăng tỉ lệ với thời gian, $w \approx 2|\omega''|t/w_0$. Điều này có một ý nghĩa đơn giản. Dải số sóng có nửa độ rộng $2/w_0$, nên các vận tốc nhóm trong bó sóng khác $v_\mathrm{g}$ tới khoảng $|\omega''| \times 2/w_0$. Sau một thời gian dài, mỗi phần của bó sóng đã chuyển động với vận tốc nhóm riêng của nó, và các phần trải ra trên một đoạn $2|\omega''|t/w_0$.
 - Một bó sóng hẹp có dải rộng, nên nó loe rộng nhanh hơn: $t_\mathrm{s}$ tăng theo $w_0^2$. Về sau, bó sóng lúc đầu hẹp nhất lại là bó rộng nhất.
 - Độ cao giảm theo $\sqrt{w_0/w}$, nên bình phương độ cao nhân với độ rộng không đổi. Năng lượng của bó sóng không mất đi; cùng một năng lượng trải ra trên một đoạn dài hơn.
+
+Mô phỏng `packet` (sims/M2/packet) kiểm tra @eq:dsp-packet-width mà không dùng chuỗi Taylor. Nó cho một bó sóng Gauss chuyển động với $\omega(k)$ chính xác của bốn môi trường, mỗi môi trường được đổi thang sao cho $k_0 = 1$ và $\omega(k_0) = 1$, và với $w_0 = 14{,}1$, hơn hai bước sóng một chút. Sau thời gian 200, khoảng 32 chu kì, độ rộng đã tăng theo hệ số 2,688 trên một sợi dây cứng, trong khi @eq:dsp-packet-width cho 2,693, và theo hệ số 1,121 trên nước sâu, trong khi công thức cho 1,118. Tâm của bó sóng chuyển động với trung bình của vận tốc nhóm trên cả dải, và trung bình này khác $v_\mathrm{g}$ tại $k_0$ nhiều nhất 0,2 phần trăm.
 
 ## Bao lâu thì một bó sóng loe rộng {#sec:dsp-spreading-time}
 

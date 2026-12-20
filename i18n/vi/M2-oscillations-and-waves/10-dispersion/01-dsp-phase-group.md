@@ -1,7 +1,7 @@
 ---
 title: Vận tốc pha và vận tốc nhóm
 source: content/M2-oscillations-and-waves/10-dispersion/01-dsp-phase-group.md
-source_hash: "7a10056c"
+source_hash: "2ee0006e"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
@@ -96,6 +96,8 @@ Hãy đọc ba vùng của đồ thị.
 - Sóng ngắn nhất, $k = \pi/a$ và $\lambda = 2a$. Mỗi hạt chuyển động ngược chiều với hai hạt bên cạnh, như ở @fig:dsp-chain-model (c). Vận tốc pha là $2a\sqrt{\kappa/m}/\pi$, nhưng vận tốc nhóm là $a\sqrt{\kappa/m}\cos(\pi/2) = 0$. Hình ảnh đó là một sóng dừng, và không có năng lượng nào truyền dọc theo chuỗi.
 
 Tần số góc lớn nhất là $2\sqrt{\kappa/m}$. Kích thích một đầu chuỗi nhanh hơn thế thì không có sóng nào truyền đi: các hạt gần nguồn kích thích rung lên, và chuyển động tắt dần dọc theo chuỗi.
+
+Mô phỏng `chain` (sims/M2/chain) kích thích một đầu của một chuỗi 400 hạt theo cách đó. Trong hệ đơn vị với $m = \kappa = a = 1$, tần số cắt là $\qty{2}{rad/s}$. Ở $\qty{1}{rad/s}$, mặt đầu của sóng chuyển động với 0,835 khoảng cách hạt mỗi giây, gần với vận tốc nhóm 0,866 từ @eq:dsp-chain-velocities. Ở $\qty{2.5}{rad/s}$, không có mặt đầu nào chuyển động dọc theo chuỗi: biên độ giảm theo hệ số 0,25 từ mỗi hạt sang hạt kế tiếp, và mỗi hạt chuyển động ngược chiều với các hạt bên cạnh.
 
 ::: example ex:dsp-beads (Sóng trên một sợi dây xâu đai ốc)
 Một sợi dây mang các đai ốc khối lượng $m = \qty{10}{g}$, cứ $a = \qty{10}{cm}$ một cái, và được căng với lực căng $F_\mathrm{T} = \qty{20}{N}$, như ở Chương 5. (a) Tìm tần số cao nhất có thể truyền dọc theo sợi dây. (b) Tìm vận tốc pha và vận tốc nhóm của sóng có bước sóng $\lambda = \qty{40}{cm}$. (c) So sánh chúng với tốc độ trên một sợi dây có cùng khối lượng trên một đơn vị dài nhưng không có hạt. @fig:dsp-beads-example vẽ hệ thức tán sắc.

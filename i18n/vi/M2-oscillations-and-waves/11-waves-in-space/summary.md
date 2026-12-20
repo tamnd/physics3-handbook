@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/M2-oscillations-and-waves/11-waves-in-space/summary.md
-source_hash: "c731630c"
+source_hash: "3c0949ff"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
@@ -17,6 +17,7 @@ reviewed_by: ""
 - Hiệu ứng Doppler. Với các tốc độ đo so với không khí, và mỗi tốc độ dương khi hướng về phía bên kia, người quan sát đo được $f' = f(v + v_\mathrm{obs})/(v - v_\mathrm{src})$ (@eq:wsp-doppler). Nguồn chuyển động làm đổi bước sóng trong không khí; người quan sát chuyển động gặp các đỉnh sóng thường hơn. Vì vậy hai độ dịch khác nhau ở cùng một tốc độ. Còi $\qty{400}{Hz}$ trên một ô tô chạy $\qty{30}{m/s}$ nghe thành $\qty{438.3}{Hz}$ khi xe đến và $\qty{367.8}{Hz}$ khi xe đi.
 - Ô tô chạy ngang qua. Chỉ phần vận tốc dọc theo đường ngắm mới có tác dụng (@eq:wsp-doppler-angle). Cao độ gần như không đổi khi xe đến và khi xe đi, và nó giảm trong lúc xe chạy ngang qua. Độ dịch phụ thuộc vào góc, không phụ thuộc vào khoảng cách.
 - Nón Mach. Một nguồn nhanh hơn sóng của chính nó kéo theo một hình nón có nửa góc $\theta_\mathrm{M}$ với $\sin\theta_\mathrm{M} = v/v_\mathrm{src}$ (@eq:wsp-mach-angle). Ở Mach 2 nửa góc là $\qty{30.0}{°}$. Người nghe nghe tiếng nổ siêu thanh khi hình nón đi qua, trong suốt thời gian máy bay bay nhanh hơn âm.
+- Thực hành. Một điện thoại chuyển động trên một đường tròn quanh bạn được một điện thoại ở ngoài đường tròn nghe ở $f'_\mathrm{max} = fv/(v - u)$ và $f'_\mathrm{min} = fv/(v + u)$, nên $u = v(f'_\mathrm{max} - f'_\mathrm{min})/(f'_\mathrm{max} + f'_\mathrm{min})$ (@eq:wsp-lab-speed). Trong số đọc mô phỏng, tốc độ này khớp với $2\pi r/T$ trong phạm vi 3 phần trăm ở mỗi lần đo, và nó chính xác hơn năm lần.
 
 | Kí hiệu | Ý nghĩa | Đơn vị | Mục |
 | --- | --- | --- | --- |
@@ -34,3 +35,5 @@ reviewed_by: ""
 | $v_\mathrm{src}$, $v_\mathrm{obs}$ | tốc độ của nguồn và của người quan sát so với không khí, dương khi hướng về phía bên kia | m/s | @sec:wsp-both-moving |
 | $f'$ | tần số mà người quan sát đo được | Hz | @sec:wsp-both-moving |
 | $\theta_\mathrm{M}$ | nửa góc của nón Mach | ° | @sec:wsp-shock-cone |
+| $f'_\mathrm{max}$, $f'_\mathrm{min}$ | tần số lớn nhất và nhỏ nhất nghe được từ điện thoại trên sợi dây | Hz | @lab:wsp-doppler-swing |
+| $u_\mathrm{D}$, $u_\mathrm{circ}$ | tốc độ của điện thoại suy ra từ độ dịch và từ $2\pi r/T$ | m/s | @lab:wsp-doppler-swing |

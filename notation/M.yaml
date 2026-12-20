@@ -576,3 +576,27 @@ symbols:
     concept: "mach-cone"
     volume: M2/11-waves-in-space
     local: false
+  - latex: f'_\mathrm{max}, f'_\mathrm{min}
+    macro: ""
+    meaning: largest and smallest frequency heard in the lab of a phone on a cord
+    concept: ""
+    volume: M2/11-waves-in-space
+    local: true
+  - latex: u_\mathrm{D}
+    macro: ""
+    meaning: speed of the phone on the cord from the Doppler shift
+    concept: ""
+    volume: M2/11-waves-in-space
+    local: true
+  - latex: u_\mathrm{circ}
+    macro: ""
+    meaning: speed of the phone on the cord from the radius and the period
+    concept: ""
+    volume: M2/11-waves-in-space
+    local: true
+  - latex: \theta_\mathrm{c}
+    macro: ""
+    meaning: angle of the cord below the horizontal in the lab of a phone on a cord
+    concept: ""
+    volume: M2/11-waves-in-space
+    local: true

@@ -147,3 +147,27 @@ For the sum, $z_+ = XY(6 - 4X^2 - 4Y^2)$. Inside the square $X > 0$ and $Y > 0$,
 ::: solution exr:wsp-sonic-boom
 (a) By @eq:wsp-mach-angle, $\sin\theta_\mathrm{M} = v/v_\mathrm{src} = 1/1.5$, so $\theta_\mathrm{M} = 41.8^\circ$. (b) The edge of the cone runs from the jet to you at the angle $\theta_\mathrm{M}$ below the flight path, so $\tan\theta_\mathrm{M} = h/x$ and $x = h/\tan\theta_\mathrm{M} = \qty{2.0}{km}/0.894 = \qty{2.24}{km}$. (c) The jet flies at $v_\mathrm{src} = 1.5 \times \qty{343}{m/s} = \qty{514.5}{m/s}$, so it covers $x$ in $t = x/v_\mathrm{src} = \qty{4.35}{s}$. You hear nothing until then, even though the jet passed above you $\qty{4.35}{s}$ before.
 :::
+
+::: answer exr:wsp-lab-semitone
+(a) $1.0370$, or 0.63 semitone. (b) $\qty{9.82}{m/s}$. (c) About $\qty{0.96}{s}$: faster than one turn each second, which is not safe. (d) The interval to the ear stays the same, but the shift in hertz doubles and the speed from the readings becomes twice as precise.
+:::
+
+::: solution exr:wsp-lab-semitone
+(a) The ratio is $4074.8/3929.4 = 1.0370$. In semitones it is $12\log_2 1.0370 = 0.63$. (b) The ratio is $(v + u)/(v - u)$, so $u = v(\rho - 1)/(\rho + 1)$ with $\rho = 2^{1/12} = 1.05946$. Then $u = \qty{340}{m/s} \times 0.05946/2.05946 = \qty{9.82}{m/s}$. (c) With $\cos\theta_\mathrm{c} \approx 1$, $T = 2\pi\ell/u = 2\pi \times \qty{1.50}{m}/\qty{9.82}{m/s} = \qty{0.96}{s}$. With the angle of the cord the turn takes $\qty{0.95}{s}$. Faster than one turn each second, you soon feel dizzy and the cord pulls with about $\qty{16}{N}$ on a phone of $\qty{0.25}{kg}$: keep to the slower runs of the lab. (d) The ratio $(v + u)/(v - u)$ does not depend on $f$, so the ear hears the same interval. She is wrong on that point. But the difference $f'_\mathrm{max} - f'_\mathrm{min}$ is $\qty{291}{Hz}$ in place of $\qty{145}{Hz}$, while a reading still has an error of about $\qty{1.5}{Hz}$. By @eq:wsp-lab-speed the error of $u_\mathrm{D}$ from the readings is then half as large. She is right on that point.
+:::
+
+::: answer exr:wsp-lab-one-phone
+(b) Moving observer: $\qty{4073.3}{Hz}$ and $\qty{3927.9}{Hz}$. Moving source: $\qty{4074.7}{Hz}$ and $\qty{3929.2}{Hz}$. (c) Both values are $\qty{1.3}{Hz}$ higher for the moving source. Only a separate measurement of $f$ to better than about $\qty{1}{Hz}$ tells the two cases apart; run 2 fits the moving source.
+:::
+
+::: solution exr:wsp-lab-one-phone
+(a) At the two points of @fig:wsp-lab-setup (a) the observer moves toward the speaker or away from it at the speed $u$, and the source is at rest. @eq:wsp-doppler with $v_\mathrm{src} = 0$ and $v_\mathrm{obs} = \pm u$ gives $f'_\mathrm{max} = f(v + u)/v$ and $f'_\mathrm{min} = f(v - u)/v$. Then $f'_\mathrm{max} - f'_\mathrm{min} = 2fu/v$ and $f'_\mathrm{max} + f'_\mathrm{min} = 2f$. The ratio of the two is $u/v$, the first formula of @eq:wsp-lab-speed, and the second gives $f = (f'_\mathrm{max} + f'_\mathrm{min})/2$. (b) For the observer, $f(v + u)/v = 4000.6 \times 346.18/340 = \qty{4073.3}{Hz}$ and $f(v - u)/v = \qty{3927.9}{Hz}$. For the source, $fv/(v - u) = \qty{4074.7}{Hz}$ and $fv/(v + u) = \qty{3929.2}{Hz}$. (c) For the source, $fv/(v \mp u) = f(v \pm u)v/(v^2 - u^2)$. So the source gives the values of an observer that hears the tone $f/(1 - u^2/v^2) \approx f(1 + u^2/v^2)$, higher by $fu^2/v^2 = \qty{1.3}{Hz}$. Both values move up by $\qty{1.3}{Hz}$, so the pattern looks like a moving observer with a slightly higher tone. Only $f$, measured with the phones at rest, can tell the two apart. In run 2, the mean of $f'_\mathrm{max}$ and $f'_\mathrm{min}$ is $\qty{4002.1}{Hz}$, $\qty{1.5}{Hz}$ above the reading at rest, and the second formula of @eq:wsp-lab-speed gives $\qty{4000.8}{Hz}$, close to it. The mean has an uncertainty of about $\qty{0.5}{Hz}$, so it lies three times its uncertainty from the value of a moving observer and within it from the value of a moving source. The readings favour the moving source, but not by much.
+:::
+
+::: answer exr:wsp-lab-inside
+(a) The tone $f$ at all times, with no shift. (b) See the hint. (c) $\qty{4037.3}{Hz}$.
+:::
+
+::: hint exr:wsp-lab-inside
+(a) Which way does the velocity point, relative to the line from the phone to $O$? (b) Put $O$ at the origin, phone B at $(D, 0)$ and the phone at $r(\cos\alpha, \sin\alpha)$ with the velocity $u(-\sin\alpha, \cos\alpha)$. Show that the part of the velocity toward phone B is $-uD\sin\alpha/s$, where $s^2 = r^2 + D^2 - 2rD\cos\alpha$ is the square of the distance between them. Find the largest value of $\sin^2\alpha/s^2$ as a function of $c = \cos\alpha$: the derivative is zero when $rDc^2 - (r^2 + D^2)c + rD = 0$, so $c = r/D$ or $c = D/r$. Take the root with $|c| \le 1$. (c) Use @eq:wsp-doppler with the speed $uD/r$.
+:::

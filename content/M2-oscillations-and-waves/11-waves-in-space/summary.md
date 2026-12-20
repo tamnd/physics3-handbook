@@ -13,6 +13,7 @@ title: Summary
 - The Doppler effect. With the speeds measured relative to the air, and each speed positive toward the other one, the observer measures $f' = f(v + v_\mathrm{obs})/(v - v_\mathrm{src})$ (@eq:wsp-doppler). A moving source changes the wavelength in the air; a moving observer meets the crests more often. So the two shifts differ at the same speed. A horn of $\qty{400}{Hz}$ on a car at $\qty{30}{m/s}$ sounds at $\qty{438.3}{Hz}$ as the car comes and at $\qty{367.8}{Hz}$ as it goes.
 - A passing car. Only the part of the velocity along the line of sight counts (@eq:wsp-doppler-angle). The pitch stays nearly constant while the car comes and while it goes, and it falls during the pass. The shift depends on the angle, not on the distance.
 - The Mach cone. A source faster than its waves trails a cone of half-angle $\theta_\mathrm{M}$ with $\sin\theta_\mathrm{M} = v/v_\mathrm{src}$ (@eq:wsp-mach-angle). At Mach 2 the half-angle is $\qty{30.0}{°}$. A listener hears the sonic boom when the cone passes, for as long as the jet flies faster than sound.
+- The lab. A phone that moves on a circle round you is heard by a phone outside the circle at $f'_\mathrm{max} = fv/(v - u)$ and $f'_\mathrm{min} = fv/(v + u)$, so $u = v(f'_\mathrm{max} - f'_\mathrm{min})/(f'_\mathrm{max} + f'_\mathrm{min})$ (@eq:wsp-lab-speed). In the simulated readings this speed agrees with $2\pi r/T$ within 3 percent in each run, and it is five times more precise.
 
 | Symbol | Meaning | Unit | Section |
 | --- | --- | --- | --- |
@@ -30,3 +31,5 @@ title: Summary
 | $v_\mathrm{src}$, $v_\mathrm{obs}$ | the speeds of the source and of the observer relative to the air, positive toward the other one | m/s | @sec:wsp-both-moving |
 | $f'$ | the frequency that the observer measures | Hz | @sec:wsp-both-moving |
 | $\theta_\mathrm{M}$ | the half-angle of the Mach cone | ° | @sec:wsp-shock-cone |
+| $f'_\mathrm{max}$, $f'_\mathrm{min}$ | the largest and the smallest frequency heard from the phone on a cord | Hz | @lab:wsp-doppler-swing |
+| $u_\mathrm{D}$, $u_\mathrm{circ}$ | the speed of the phone from the shift and from $2\pi r/T$ | m/s | @lab:wsp-doppler-swing |
