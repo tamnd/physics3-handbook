@@ -730,6 +730,41 @@
   dim: M L^2 T^-2
   unit: J
   home: M2/02-damping
+- symbol: F_0
+  name: amplitude of a driving force
+  dim: M L T^-2
+  unit: N
+  home: M2/03-resonance
+- symbol: \delta
+  name: phase lag of the motion behind the drive
+  dim: 1
+  unit: rad
+  home: M2/03-resonance
+- symbol: u
+  name: drive frequency in units of the natural frequency
+  dim: 1
+  unit: 1
+  home: M2/03-resonance
+- symbol: \langle P\rangle
+  name: mean power that a drive gives to an oscillator
+  dim: M L^2 T^-3
+  unit: W
+  home: M2/03-resonance
+- symbol: P_\mathrm{max}
+  name: mean power of a drive at the natural frequency
+  dim: M L^2 T^-3
+  unit: W
+  home: M2/03-resonance
+- symbol: \omega_\pm
+  name: half-power points of a resonance
+  dim: T^-1
+  unit: rad/s
+  home: M2/03-resonance
+- symbol: \Delta\omega
+  name: full width of a resonance at half power
+  dim: T^-1
+  unit: rad/s
+  home: M2/03-resonance
 
 # Chapter 6, The wave equation
 - symbol: k

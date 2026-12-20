@@ -1,0 +1,5 @@
+# The labels of figs/M2/m2-03-sharp-slow.py in Vietnamese.
+'$\text{envelope}/A$': '$\text{đường bao}/A$'
+'(a)~the width': '(a)~độ rộng'
+'(b)~the time to respond': '(b)~thời gian đáp ứng'
+'Two graphs. The first shows the power curves of two oscillators with the same natural frequency, a broad one for Q equal to 5 and a narrow one, four times narrower, for Q equal to 20. The second shows how the amplitude of each grows toward its steady value after the drive is switched on at resonance. The broad one reaches 63 per cent after 1.6 periods, the narrow one only after 6.4 periods.': 'Hai đồ thị. Đồ thị thứ nhất vẽ đường cong công suất của hai dao động tử có cùng tần số riêng, một đường rộng với Q bằng 5 và một đường hẹp hơn bốn lần với Q bằng 20. Đồ thị thứ hai cho thấy biên độ của mỗi dao động tử lớn dần tới giá trị ổn định sau khi lực cưỡng bức ở tần số cộng hưởng được bật lên. Dao động tử rộng đạt 63 phần trăm sau 1,6 chu kì, dao động tử hẹp phải sau 6,4 chu kì.'

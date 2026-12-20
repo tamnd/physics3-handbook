@@ -73,7 +73,7 @@ A swing halves its amplitude in 10 swings. Find $\Lambda$, $Q$ and the fraction 
 
 In 10 swings the amplitude is multiplied by $e^{-10\Lambda} = 1/2$, so
 $$ \Lambda = \frac{\ln 2}{10} = 0.0693 , \qquad Q \approx \frac{\pi}{\Lambda} = 45.3 . $$
-Each swing keeps $e^{-\Lambda} = 0.933$ of the amplitude before it, and $0.933^2 = 0.871$ of the energy. So it loses 12.9 % of its energy in each swing, while @eq:dmp-q-energy gives $2\pi/Q = 13.9\,\%$. The difference is the $\pi/Q$ of the approximation. A swing of length $\qty{2.5}{m}$ has the period $T = 2\pi\sqrt{L/\const{g}} = \qty{3.17}{s}$, so its energy decay time is $\tau = Q/\omega_0 = QT/2\pi = \qty{22.9}{s}$.
+Each swing keeps $e^{-\Lambda} = 0.933$ of the amplitude before it, and $0.933^2 = 0.871$ of the energy. So it loses 12.9 % of its energy in each swing, while @eq:dmp-q-energy gives $2\pi/Q = 13.9\,\%$. The difference is the $\pi/Q$ of the approximation. A swing of length $L = \qty{2.5}{m}$ has the period $T = 2\pi\sqrt{L/\const{g}} = \qty{3.17}{s}$, so its energy decay time is $\tau = Q/\omega_0 = QT/2\pi = \qty{22.9}{s}$.
 :::
 
 ::: example ex:dmp-guitar (How long a guitar note lasts)
@@ -91,7 +91,7 @@ A note at $\qty{196}{Hz}$ with $Q = 1000$. (a) The band between the envelopes of
 ::: example ex:dmp-quartz (A quartz tuning fork)
 The crystal of a quartz watch is a small tuning fork that vibrates at $\qty{32768}{Hz}$, which is $2^{15}$ cycles per second. In its sealed can, with no air, Friedt and Carry measured $Q \approx 10^4$; with the can opened, about $10^3$ [@friedt2007]. Find the decay time of the energy in vacuum, and the shift of the frequency by the damping in air.
 
-In vacuum, $\gamma = \omega_0/Q = 2\pi \times \qty{32768}{Hz}/10^4 = \qty{20.6}{1/s}$, so $\tau = \qty{48.6}{ms}$. The amplitude falls to $e^{-\pi}$ in $Q$ cycles, $10^4/\qty{32768}{Hz} = \qty{0.305}{s}$. In air, @eq:dmp-shift gives the shift $f_0/8Q^2 = \qty{0.0041}{Hz}$. The measured frequency falls by $\qty{13}{Hz}$, to $\qty{32755}{Hz}$, when the can is opened [@friedt2007]. That is three thousand times more than the damping can explain. Friedt and Carry trace both changes to the viscous interaction of the prongs with the air [@friedt2007]. The air that moves with the prongs adds to their mass, and a heavier oscillator has a lower frequency.
+In vacuum, $\gamma = \omega_0/Q = 2\pi \times \qty{32768}{Hz}/10^4 = \qty{20.6}{1/s}$, so $\tau = \qty{48.6}{ms}$. The amplitude falls to $e^{-\pi}$ in $Q$ cycles, $10^4/\qty{32768}{Hz} = \qty{0.305}{s}$. In air, with $f_0 = \qty{32768}{Hz}$ and $Q = 10^3$, @eq:dmp-shift gives the shift $f_0/8Q^2 = \qty{0.0041}{Hz}$. The measured frequency falls by $\qty{13}{Hz}$, to $\qty{32755}{Hz}$, when the can is opened [@friedt2007]. That is three thousand times more than the damping can explain. Friedt and Carry trace both changes to the viscous interaction of the prongs with the air [@friedt2007]. The air that moves with the prongs adds to their mass, and a heavier oscillator has a lower frequency.
 :::
 
 ## The quality factors of real oscillators
@@ -117,9 +117,9 @@ The values span ten powers of ten. A car is tuned near $Q = 1$ so that it bounce
 $Q$ belongs to the whole oscillator, not only to its material. The fork has one $Q$ in its can and another in air, and a string has one $Q$ on a guitar and another on a steel bar.
 
 ::: estimate est:dmp-clock (The energy that keeps a clock going)
-A tall case clock runs for 8 days while a weight of $\qty{4}{kg}$ sinks $\qty{1.2}{m}$, say. Its pendulum beats seconds, so its period is $\qty{2}{s}$ and its length $L = \const{g}T^2/4\pi^2 = \qty{0.994}{m}$. Take a bob of $\qty{1}{kg}$ swinging $3^\circ$ to each side. What $Q$ must the pendulum have at least?
+A tall case clock runs for 8 days while a weight of $\qty{4}{kg}$ sinks $\qty{1.2}{m}$, say. Its pendulum beats seconds, so its period is $T = \qty{2}{s}$ and its length $L = \const{g}T^2/4\pi^2 = \qty{0.994}{m}$. Take a bob of $\qty{1}{kg}$ swinging $3^\circ$ to each side. What $Q$ must the pendulum have at least?
 
-The weight gives the power $P = mgh/t = (\qty{4}{kg})\const{g}(\qty{1.2}{m})/(8 \times \qty{86400}{s}) = \qty{6.8e-5}{W}$, or $\qty{1.36e-4}{J}$ in each period of 2 s. The pendulum holds $E = mgL(1 - \cos 3^\circ) = \qty{0.0134}{J}$. Some of the power goes to the friction of the gears, so the pendulum itself loses at most $\Delta E = \qty{1.36e-4}{J}$ per cycle, and by @eq:dmp-q-energy
+The weight gives the power $P = mgh/t = (\qty{4}{kg})\const{g}(\qty{1.2}{m})/(8 \times \qty{86400}{s}) = \qty{6.8e-5}{W}$, or $\qty{1.36e-4}{J}$ in each period of 2 s. With $m = \qty{1}{kg}$ and $L = \qty{0.994}{m}$, the pendulum holds $E = m\const{g}L(1 - \cos 3^\circ) = \qty{0.0134}{J}$. Some of the power goes to the friction of the gears, so the pendulum itself loses at most $\Delta E = \qty{1.36e-4}{J}$ per cycle, and by @eq:dmp-q-energy
 $$ Q \ge 2\pi\,\frac{\qty{0.0134}{J}}{\qty{1.36e-4}{J}} = 620 . $$
 A pendulum that rubs at its pivot or drags a large bob through the air cannot keep a clock going on so little power.
 :::

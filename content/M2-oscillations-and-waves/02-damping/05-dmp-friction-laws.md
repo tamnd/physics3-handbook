@@ -21,7 +21,7 @@ Three facts follow from @eq:dmp-coulomb-step, and each one differs from linear d
 ::: example ex:dmp-coulomb-block (A block that stops)
 A block of $\qty{0.50}{kg}$ on a spring of $k = \qty{20}{N/m}$ slides on a table with $\mu_k = 0.020$. It is released from rest at $\qty{10}{cm}$. Where does it stop, and when?
 
-*Solution.* The friction is $F_\mathrm{f} = \mu_k mg = 0.020 \times \qty{0.50}{kg} \times \const{g} = \qty{0.098}{N}$, so $x_\mathrm{f} = F_\mathrm{f}/k = \qty{0.49}{cm}$. Each half swing takes \qty{0.98}{cm} off the turning point: 10.00, 9.02, 8.04 cm, and so on, alternately on the two sides. The ninth turning point is \qty{1.17}{cm} from equilibrium, outside the dead zone, so the block moves on. The tenth is \qty{0.19}{cm} from equilibrium, inside the dead zone, and the block stops there. Ten half swings take $5T$, with $T = 2\pi\sqrt{m/k} = \qty{0.99}{s}$, so it stops after \qty{5.0}{s}.
+*Solution.* The friction is $F_\mathrm{f} = \mu_k mg = 0.020 \times \qty{0.50}{kg} \times \const{g} = \qty{0.098}{N}$, so $x_\mathrm{f} = F_\mathrm{f}/k = \qty{0.49}{cm}$. Each half swing takes \qty{0.98}{cm} off the turning point: 10.00, 9.02, 8.04 cm, and so on, alternately on the two sides. The ninth turning point is \qty{1.17}{cm} from equilibrium, outside the dead zone, so the block moves on. The tenth is \qty{0.19}{cm} from equilibrium, inside the dead zone, and the block stops there. Ten half swings take $5T$, with $T = 2\pi\sqrt{m/k} = \qty{0.99}{s}$ for $m = \qty{0.50}{kg}$ and $k = \qty{20}{N/m}$, so it stops after \qty{5.0}{s}.
 
 *Check.* A block with linear drag would never stop, and its last swings would be too small to see. Here the motion ends at a definite instant, \qty{2}{mm} from equilibrium, as @fig:dmp-coulomb shows.
 :::

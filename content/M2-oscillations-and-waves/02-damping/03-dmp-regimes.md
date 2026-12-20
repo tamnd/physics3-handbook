@@ -80,7 +80,7 @@ A car of $\qty{1200}{kg}$ sits on four springs that act together as $k = \qty{80
 
 With no damping, $\omega_0 = \sqrt{k/m} = \sqrt{\qty{8.0e4}{N/m}/\qty{1200}{kg}} = \qty{8.16}{rad/s}$, so $f_0 = \qty{1.30}{Hz}$. By @eq:dmp-critical-b,
 $$ b_\mathrm{c} = 2\sqrt{km} = 2\sqrt{\qty{8.0e4}{N/m} \times \qty{1200}{kg}} = \qty{1.96e4}{kg/s} . $$
-At 0.3 of this, $b = \qty{5.88e3}{kg/s}$ and $\gamma = b/m = \qty{4.90}{1/s}$. Then $\omega_\mathrm{d} = \sqrt{\omega_0^2 - \gamma^2/4} = \qty{7.79}{rad/s}$, and $T_\mathrm{d} = \qty{0.807}{s}$. Pushed down and let go, the body passes its rest position and overshoots, at $t = T_\mathrm{d}/2$, by
+At 0.3 of this, $b = \qty{5.88e3}{kg/s}$, and with $m = \qty{1200}{kg}$ the damping rate is $\gamma = b/m = \qty{4.90}{1/s}$. Then $\omega_\mathrm{d} = \sqrt{\omega_0^2 - \gamma^2/4} = \qty{7.79}{rad/s}$, and $T_\mathrm{d} = \qty{0.807}{s}$. Pushed down and let go, the body passes its rest position and overshoots, at $t = T_\mathrm{d}/2$, by
 $$ e^{-\gamma T_\mathrm{d}/4} = e^{-0.988} = 0.37 $$
 of the push, as @fig:dmp-car-model shows. The next overshoot is $0.37^2 = 0.14$ of the push, so the car settles after about one bounce.
 :::

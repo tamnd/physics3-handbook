@@ -1,0 +1,4 @@
+# The labels of figs/M2/m2-03-lorentzian.py in Vietnamese.
+'$\text{Lorentzian}$': '$\text{đường Lorentz}$'
+'$\text{exact}$': '$\text{chính xác}$'
+'Two graphs of the mean power against the drive frequency, each with the exact curve and a dashed Lorentzian of the same peak at 1 and the same width. For Q equal to 2 the exact curve is lopsided: it starts at zero at zero frequency, rises more slowly than the Lorentzian on the left and falls more slowly on the right. For Q equal to 10 the two curves are hard to tell apart.': 'Hai đồ thị công suất trung bình theo tần số cưỡng bức, mỗi đồ thị có đường cong chính xác và một đường Lorentz nét đứt có cùng đỉnh tại 1 và cùng độ rộng. Với Q bằng 2, đường cong chính xác bị lệch: nó bắt đầu tại không ở tần số không, dâng lên chậm hơn đường Lorentz ở bên trái và giảm chậm hơn ở bên phải. Với Q bằng 10, khó phân biệt hai đường cong.'

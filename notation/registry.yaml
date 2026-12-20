@@ -328,6 +328,8 @@ symbols:
     meaning: the energy per volume of the electric and magnetic fields
     volume: E1
     local:
+      - scope: M2/03-resonance
+        meaning: the drive frequency in units of the natural frequency
       - scope: M2/06-wave-equation
         meaning: the speed given to a struck string
   - latex: '\mathbf{S}'
@@ -546,6 +548,9 @@ symbols:
     meaning: the bandwidth of a resonance
     concept: resonance-electric
     volume: E1
+    local:
+      - scope: M2
+        meaning: the full width of a resonance at half power
   - latex: 'p'
     meaning: the power at each moment
     volume: E1
@@ -662,6 +667,25 @@ symbols:
   - latex: 'm_\mathrm{a}'
     macro: 'm_\mathrm{a}'
     meaning: the added mass of a body in a fluid
+    volume: M2
+  # M2 Oscillations and Waves, chapter 3
+  - latex: 'F_0'
+    macro: 'F_0'
+    meaning: the amplitude of a driving force
+    concept: driven-oscillator
+    volume: M2
+  - latex: '\delta'
+    macro: '\delta'
+    meaning: the phase lag of the motion behind the drive
+    concept: phase-lag
+    volume: M2
+  - latex: '\langle P\rangle'
+    macro: '\langle P\rangle'
+    meaning: the mean power that a drive gives to an oscillator
+    volume: M2
+  - latex: 'P_\mathrm{max}'
+    macro: 'P_\mathrm{max}'
+    meaning: the mean power of a drive at the natural frequency
     volume: M2
   # M2 Oscillations and Waves, chapter 6
   - latex: 'a'
