@@ -44,13 +44,13 @@ def reduced(pa, pb):
     pa.label(F2 * r, "m_2", pos="above", gap=3, color="accent")
     pa.point((0, 0), r=1.8, hollow=True)
     pa.label((0, 0), "C", pos="below left", size="footnotesize")
-    pa.caption = "two bodies about C"
+    pa.caption = "two bodies about $C$"
     o = ellipse(A, E)
     pb.path(o, color="accent", width=style.CURVE)
     pb.point((0, 0), r=2.8)
     pb.label((0, 0), r"GM", pos="below", size="footnotesize")
     r = position(A, E, FRACS[2])
-    pb.arrow((0, 0), r, color="ink", label=r"\mathbf{r}", pos="left", at=0.6)
+    pb.arrow((0, 0), r, color="ink", label=r"\mathbf{r}", pos="above", at=0.6)
     pb.point(r, r=2.4, color="accent")
     pb.label(r, r"\mu", pos="left", color="accent", gap=4)
     pb.caption = "one body of mass $\\mu$"

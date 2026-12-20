@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="209.64pt" height="234.07pt" viewBox="0 0 209.64 234.07">
 <!-- figure m1-12-launch-family from figs/M1/m1-12-launch-family.py, function launch_family; fig:launch-family -->
-<metadata id="m3-figure">{"name": "m1-12-launch-family", "source": "figs/M1/m1-12-launch-family.py", "function": "launch_family", "labels": ["fig:launch-family"], "sha256": "86852ce9a226e905bfce728eacabc46c6512d2dc9cefd3686fdb24d8d8ac1b2c", "alt": "Five orbits that all pass through one launch point above a central dot, where the velocity is horizontal. The slowest launch gives a small ellipse that dips close to the centre, the circular speed gives a circle, faster launches give larger ellipses that reach far below the centre, and a dashed open curve shows the parabola of escape at the square root of two times the circular speed."}</metadata>
+<metadata id="m3-figure">{"name": "m1-12-launch-family", "source": "figs/M1/m1-12-launch-family.py", "function": "launch_family", "labels": ["fig:launch-family"], "sha256": "3fbde9e14186c04c689ecbcfcd816e49427c5ad5737d770331cb8e81ee0d5ff9", "alt": "Five orbits that all pass through one launch point above a central dot, where the velocity is horizontal. The slowest launch gives a small ellipse that dips close to the centre, the circular speed gives a circle, faster launches give larger ellipses that reach far below the centre, and a dashed open curve shows the parabola of escape at the square root of two times the circular speed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -81,10 +81,10 @@
 <path fill="#1f2328" d="M 107.41 62.32 C 107.41 60.79 106.16 59.54 104.63 59.54 C 103.09 59.54 101.85 60.79 101.85 62.32 C 101.85 63.85 103.09 65.1 104.63 65.1 C 106.16 65.1 107.41 63.85 107.41 62.32 Z M 107.41 62.32 "/>
 <path fill="#1f2328" d="M 106.61 18.05 C 106.61 16.95 105.72 16.06 104.63 16.06 C 103.53 16.06 102.64 16.95 102.64 18.05 C 102.64 19.14 103.53 20.03 104.63 20.03 C 105.72 20.03 106.61 19.14 106.61 18.05 Z M 106.61 18.05 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="108.517" y="65.212"/>
+<use xlink:href="#glyph-0-0" x="87.484" y="58.99"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="114.42" y="65.212"/>
+<use xlink:href="#glyph-0-1" x="93.387" y="58.99"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="94.93" y="41.175"/>
@@ -158,16 +158,16 @@
 <use xlink:href="#glyph-0-10" x="115.217" y="216.502"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-3" x="10.458" y="88.879"/>
+<use xlink:href="#glyph-0-3" x="8.877" y="39.224"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-5" x="17.254" y="88.879"/>
+<use xlink:href="#glyph-0-5" x="15.673" y="39.224"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-13" x="25.53" y="89.571"/>
+<use xlink:href="#glyph-0-13" x="23.949" y="39.916"/>
 </g>
-<path fill="none" stroke-width="0.359" stroke="#4b5563" stroke-miterlimit="10" d="M -99.61 76.75 L -95.44 76.75 " transform="matrix(0.996, 0, 0, -0.996, 130.163, 158.044)"/>
+<path fill="none" stroke-width="0.359" stroke="#4b5563" stroke-miterlimit="10" d="M -99.61 76.75 L -95.44 76.75 " transform="matrix(0.996, 0, 0, -0.996, 128.582, 108.39)"/>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-12" x="30.951" y="88.879"/>
+<use xlink:href="#glyph-0-12" x="29.37" y="39.224"/>
 </g>
 </svg>

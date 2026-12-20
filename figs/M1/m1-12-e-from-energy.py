@@ -30,4 +30,4 @@ def e_from_energy(c):
     c.point((0, 1), r=1.8, color="accent")
     c.label((-0.92, 0.1), "circle", pos="right", size="scriptsize", math=False)
     c.label((-0.66, 0.36), "ellipses", pos="right", size="scriptsize", math=False)
-    c.label((0.5, 0.94), "hyperbolas", pos="below", size="scriptsize", math=False)
+    c.label((0.45, 1.0), "hyperbolas", pos="above right", size="scriptsize", math=False)

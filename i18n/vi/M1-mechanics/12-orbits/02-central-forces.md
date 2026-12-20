@@ -1,7 +1,7 @@
 ---
 title: Lực xuyên tâm
 source: content/M1-mechanics/12-orbits/02-central-forces.md
-source_hash: "b76caa04"
+source_hash: "558f4a9a"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -53,7 +53,7 @@ $$ \mathbf{v} = \dot r\,\hat{\mathbf{r}} + r\dot\theta\,\hat{\boldsymbol\theta},
 $$ \mathbf{a} = \left( \ddot r - r\dot\theta^2 \right) \hat{\mathbf{r}} + \left( 2\dot r\dot\theta + r\ddot\theta \right) \hat{\boldsymbol\theta}. $$ {#eq:polar-acceleration}
 Thành phần xuyên tâm của vận tốc, $\dot r$, cho biết vật ra xa $O$ nhanh đến mức nào. Thành phần ngang, $r\dot\theta$, cho biết vật đi vòng quanh $O$ nhanh đến mức nào. Trong gia tốc, số hạng $-r\dot\theta^2$ là gia tốc hướng tâm của Chương 2, và thành phần ngang bằng $(1/r)\,\mathrm{d}(r^2\dot\theta)/\mathrm{d}t$, như bạn có thể kiểm tra bằng quy tắc đạo hàm của tích. @fig:polar-velocity (a) vẽ hai thành phần của $\mathbf{v}$.
 
-::: figure fig:polar-velocity {fig=m1-12-polar-velocity width=0.9 alt="Two panels. Left: an arrow r from the centre O to the body at angle theta, two short unit arrows at the body, one outward and one at right angles to it, and the velocity v split into a radial part and a transverse part drawn as a dashed rectangle; a force arrow F points back to O. Right: a thin shaded triangle with its tip at O, sides of length r, and a small angle d theta; the far side has length r d theta."}
+::: figure fig:polar-velocity {fig=m1-12-polar-velocity width=0.9 alt="Two panels. Left: an arrow r from the centre O to the body at angle theta, two short arrows at the body, the radial part and the transverse part of the velocity v, and v as the diagonal of the dashed rectangle that they make; a force arrow F points back to O. Right: a thin shaded triangle with its tip at O, sides of length r, and a small angle d theta; the far side has length r d theta."}
 (a) Vận tốc của vật trong tọa độ cực: thành phần xuyên tâm $\dot r\,\hat{\mathbf{r}}$ và thành phần ngang $r\dot\theta\,\hat{\boldsymbol\theta}$ cộng lại thành $\mathbf{v}$. Lực $\mathbf{F}$ hướng về $O$. (b) Trong một khoảng thời gian ngắn $\mathrm{d}t$, bán kính quay một góc $\mathrm{d}\theta$ và quét một tam giác hẹp có đáy $r$ và chiều cao $r\,\mathrm{d}\theta$, diện tích $\mathrm{d}A = \tfrac12 r^2\,\mathrm{d}\theta$.
 :::
 

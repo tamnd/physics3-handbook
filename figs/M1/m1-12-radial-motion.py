@@ -9,7 +9,7 @@ equation and checks the least and the largest value.
 import numpy as np
 from _m1_12 import ellipse, position
 
-from phb.figlib import FULL, figure, style
+from phb.figlib import figure, style
 
 A, E = 1.0, 0.5
 TS = np.linspace(0, 2, 401)
@@ -21,7 +21,7 @@ ALT = ("Two panels. Left: a graph of r against t, a wave that stays between two 
        "touching the inner circle at one point and the outer circle at the opposite point.")
 
 
-@figure("m1-12-radial-motion", size=(FULL, 2.3), panels=2, share=False, ratios=(1.3, 1), alt=ALT)
+@figure("m1-12-radial-motion", size=(4.75, 2.1), panels=2, share=False, ratios=(1.3, 1), alt=ALT)
 def radial_motion(pa, pb):
     pa.aspect = "auto"
     pa.view(-0.15, 2.35, -0.2, 1.75)

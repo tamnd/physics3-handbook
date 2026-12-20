@@ -7,7 +7,7 @@ angles to r and to v.
 
 import numpy as np
 
-from phb.figlib import WIDE, figure, style, tint
+from phb.figlib import figure, style, tint
 
 R = np.array([1.3, 0.5, 0.0])
 V = np.array([-0.45, 0.95, 0.0])
@@ -20,7 +20,7 @@ ALT = ("A tilted plane seen in perspective, with the centre O on it. An arrow r 
        "stands up from O at right angles to the plane.")
 
 
-@figure("m1-12-central-force-plane", size=(WIDE, 2.4), view=(-60, 22), alt=ALT)
+@figure("m1-12-central-force-plane", size=(3.7, 2.1), view=(-60, 22), alt=ALT)
 def plane(c):
     s = 1.9
     corners = [(-s, -s, 0), (s, -s, 0), (s, s, 0), (-s, s, 0)]

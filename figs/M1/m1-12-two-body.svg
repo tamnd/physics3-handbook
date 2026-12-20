@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.34pt" height="154.42pt" viewBox="0 0 296.34 154.42">
 <!-- figure m1-12-two-body from figs/M1/m1-12-two-body.py, function two_body; fig:two-body -->
-<metadata id="m3-figure">{"name": "m1-12-two-body", "source": "figs/M1/m1-12-two-body.py", "function": "two_body", "labels": ["fig:two-body"], "sha256": "40d897e68b4ea014bcc76ca07209d81b5eef35edffd858dac2bfbec1cf50f1a4", "alt": "Two dots, body 1 (larger) and body 2, with arrows from an origin O to each of them, labelled r1 and r2. An arrow r goes from body 1 to body 2. The centre of mass C lies on the line between them, closer to body 1, with the arrow R from O. Two short arrows show the forces: on body 1 toward body 2, and on body 2 toward body 1."}</metadata>
+<metadata id="m3-figure">{"name": "m1-12-two-body", "source": "figs/M1/m1-12-two-body.py", "function": "two_body", "labels": ["fig:two-body"], "sha256": "21bf6cd36bb75f4be59b09033d4d19bbfdde19ac9aebf9e6f57b8d2650d60313", "alt": "Two dots, body 1 (larger) and body 2, with arrows from an origin O to each of them, labelled r1 and r2. An arrow r goes from body 1 to body 2. The centre of mass C lies on the line between them, closer to body 1, with the arrow R from O. Two short arrows show the forces: on body 1 toward body 2, and on body 2 toward body 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -70,7 +70,7 @@
 <use xlink:href="#glyph-1-1" x="110.307" y="78.712"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-1-0" x="225.614" y="64.817"/>
+<use xlink:href="#glyph-1-0" x="191.982" y="66.33"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-2" x="126.354" y="15.418"/>

@@ -7,7 +7,7 @@ checks the place and the depth of each minimum.
 
 import numpy as np
 
-from phb.figlib import WIDE, figure, style
+from phb.figlib import figure, style
 
 LS = [0.7, 1.0, 1.3]
 for L in LS:
@@ -20,16 +20,16 @@ ALT = ("A graph of the effective potential against r for four values of L. For L
        "out and the higher the minimum.")
 
 
-@figure("m1-12-ueff-family", size=(WIDE, 2.6), aspect="auto", alt=ALT)
+@figure("m1-12-ueff-family", size=(4.0, 2.5), aspect="auto", alt=ALT)
 def ueff_family(c):
     c.view(-0.25, 4.6, -1.35, 0.95)
     c.axes(0, 4.2, -1.2, 0.8, xlabel="r", ylabel=r"U_\mathrm{eff}", xticks=(1, 2, 3, 4), yticks=(), over=0.15)
     c.function(lambda r: -1 / r, 0.84, 4.2, color="muted", width=style.VECTOR, dash="dashed")
-    c.label((1.2, -1 / 1.2), "L=0", pos="right", size="footnotesize", color="muted")
+    c.label((2.8, -1 / 2.8), "L=0", pos="below right", size="footnotesize", color="muted")
     for L, k in zip(LS, (0.55, 0.25, 0.0)):
         f = lambda r, L=L: L * L / (2 * r * r) - 1 / r       # noqa: E731
         r_lo = L * L / (1 + np.sqrt(1 + 2 * L * L * 0.8))
         c.function(f, r_lo, 4.2, color="accent", width=style.CURVE if L == 1.0 else style.VECTOR)
         c.point((L * L, -1 / (2 * L * L)), r=1.6, color="accent")
-        c.label((L * L, -1 / (2 * L * L)), f"L={L:g}", pos="below" if L < 0.9 else "below right" if L < 1.2 else "above right",
+        c.label((L * L, -1 / (2 * L * L)), f"L={L:g}", pos="below" if L < 0.9 else "below left" if L < 1.2 else "above right",
                 size="footnotesize")

@@ -4,7 +4,7 @@
 The program sims/M1/hohmann integrates the flight by velocity Verlet: one turn of the low orbit, the first burn
 Delta v_1 = 2.426 km/s at the perigee, the half ellipse of the transfer (a_t = 24421 km, 18990 s = 5.3 h), the second
 burn Delta v_2 = 1.467 km/s at the apogee, and one turn of the geostationary orbit. The figure draws the path of the
-program, the Earth to scale (radius 6371 km), and the two burns as arrows of length 5000 km for each km/s. It reads
+program, the Earth to scale (radius 6378 km), and the two burns as arrows of length 5000 km for each km/s. It reads
 sims/M1/hohmann/out and checks the burns, the time and the apogee against the numbers of the example.
 """
 
@@ -12,12 +12,13 @@ import json
 import os
 
 import numpy as np
+from _m1_12 import R_E
 
 from phb.figlib import HALF, figure, style, tint
 from phb.figlib import physics as ph
 
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "sims", "M1", "hohmann", "out")
-EARTH = 6371.0          # km
+EARTH = R_E / 1e3        # km, IAU 2015
 SCALE = 5000.0          # km of arrow for each km/s of burn
 
 ALT = ("The Earth to scale at the centre, with a circle close outside it for the low orbit 300 km up and a large "

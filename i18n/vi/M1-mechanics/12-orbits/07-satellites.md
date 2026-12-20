@@ -1,7 +1,7 @@
 ---
 title: Vệ tinh của Trái Đất
 source: content/M1-mechanics/12-orbits/07-satellites.md
-source_hash: "2efb3883"
+source_hash: "7e7460cb"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -55,7 +55,7 @@ Vết trên mặt đất của Trạm Vũ trụ Quốc tế qua ba vòng, trên 
 
 Các vệ tinh của [Hệ thống Định vị Toàn cầu]{.idx} bay quanh Trái Đất hai vòng trong mỗi ngày sao. Với $T = 43\,082\ \mathrm{s}$, @eq:kepler-third-law cho $a = 26\,562\ \mathrm{km}$, độ cao $20\,184\ \mathrm{km}$, và tốc độ $3{,}87\ \mathrm{km/s}$. Mỗi vệ tinh mang một đồng hồ nguyên tử và phát đi thời gian. Một máy thu tìm khoảng cách đến mỗi vệ tinh từ thời gian tín hiệu đi đến. Ánh sáng đi $30\ \mathrm{cm}$ trong một nano giây, nên sai số một micro giây của một đồng hồ là sai số 300 m của vị trí.
 
-Ở đây cơ học Newton không đủ. Hai hiệu ứng của thuyết tương đối làm thay đổi nhịp của các đồng hồ trên vệ tinh. Đồng hồ chuyển động chạy chậm, theo tỉ lệ $v^2/(2c^2)$, tức là $7{,}21\ \mathrm{\mu s}$ một ngày ở tốc độ $3{,}874\ \mathrm{km/s}$. Đồng hồ ở cao hơn trong trường hấp dẫn của Trái Đất chạy nhanh, theo tỉ lệ $GM_\oplus(1/R_\oplus - 1/a)/c^2$, tức là $45{,}65\ \mathrm{\mu s}$ một ngày. Hiệu ứng tổng cộng là một đồng hồ trên vệ tinh nhanh hơn một đồng hồ trên mặt đất khoảng $38\ \mathrm{\mu s}$ mỗi ngày. Nếu không hiệu chỉnh, sai số vị trí sẽ tăng hơn 11 km mỗi ngày. Các đồng hồ được chỉnh để chạy chậm đúng lượng này trước khi phóng [@ashby2003]. Tập R1 suy ra cả hai hiệu ứng. Bản thân quỹ đạo, với chu kì và độ cao của nó, hoàn toàn là cơ học Newton.
+Ở đây cơ học Newton không đủ. Hai hiệu ứng của thuyết tương đối làm thay đổi nhịp của các đồng hồ trên vệ tinh. Đồng hồ chuyển động chạy chậm, theo tỉ lệ $v^2/(2c^2)$, tức là $7{,}21\ \mathrm{\mu s}$ một ngày ở tốc độ $3{,}874\ \mathrm{km/s}$. Đồng hồ ở cao hơn trong trường hấp dẫn của Trái Đất chạy nhanh, theo tỉ lệ $GM_\oplus(1/R_\oplus - 1/a)/c^2$, tức là $45{,}65\ \mathrm{\mu s}$ một ngày. Hiệu ứng tổng cộng là một đồng hồ trên vệ tinh nhanh hơn một đồng hồ trên mặt đất khoảng $38\ \mathrm{\mu s}$ mỗi ngày. Nếu không hiệu chỉnh, sai số vị trí sẽ tăng hơn 11 km mỗi ngày. Các đồng hồ được chỉnh để chạy chậm đúng lượng này trước khi phóng [@ashby2003]. Tập R1 suy ra hiệu ứng thứ nhất, và Tập R2 suy ra hiệu ứng thứ hai. Bản thân quỹ đạo, với chu kì và độ cao của nó, hoàn toàn là cơ học Newton.
 
 ::: check chk:satellites
 1. Một vệ tinh bay đúng 16 vòng một ngày trên một quỹ đạo tròn. Tìm độ cao của nó so với xích đạo.

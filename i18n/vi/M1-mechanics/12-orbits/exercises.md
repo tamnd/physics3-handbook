@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/M1-mechanics/12-orbits/exercises.md
-source_hash: "969120c1"
+source_hash: "8ec19600"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Ganymede, vệ tinh lớn nhất của Sao Mộc, chuyển động trên một q
 Sao Thủy đến gần Mặt Trời nhất ở $0{,}3075\ \mathrm{au}$ tại điểm cận nhật và ra xa nhất ở $0{,}4667\ \mathrm{au}$ tại điểm viễn nhật, như trên @fig:exr-mercury-apsides. Tìm (a) $a$ và $e$, (b) $b$ và $p$, (c) tỉ số $v_p/v_a$ của tốc độ tại hai điểm đó, và (d) chu kì của nó tính bằng ngày. Ở câu (d), dùng định luật III với $a$ thay cho $r$.
 :::
 
-::: figure fig:exr-mercury-apsides {fig=m1-12-exr-mercury-apsides width=0.5 alt="An ellipse that is visibly not a circle. The Sun sits on the long axis, to the right of the centre. Dashed lines along the axis mark the short distance r_p from the Sun to the right end and the long distance r_a from the Sun to the left end."}
+::: figure fig:exr-mercury-apsides {fig=m1-12-exr-mercury-apsides width=0.5 alt="An ellipse that is close to a circle. The Sun sits on the long axis, to the right of the centre. Dashed lines along the axis mark the short distance r_p from the Sun to the right end and the long distance r_a from the Sun to the left end."}
 Quỹ đạo của Sao Thủy trong @exr:mercury-apsides, vẽ đúng tỉ lệ. Mặt Trời $S$ ở một tiêu điểm, và $C$ là tâm của elip.
 :::
 

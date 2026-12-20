@@ -11,7 +11,7 @@ import math
 import numpy as np
 from _m1_12 import conic
 
-from phb.figlib import FULL, figure, style
+from phb.figlib import figure, style
 
 P, E = 1.0, 0.5
 TH = np.linspace(0, 2 * math.pi, 401)
@@ -24,7 +24,7 @@ ALT = ("Two panels. Left: a graph of u against theta from 0 to 2 pi, a cosine wa
        "closest point on the right at theta = 0 and the farthest on the left at theta = pi.")
 
 
-@figure("m1-12-binet-substitution", size=(FULL, 2.2), panels=2, share=False, ratios=(1.25, 1), alt=ALT)
+@figure("m1-12-binet-substitution", size=(4.7, 2.0), panels=2, share=False, ratios=(1.25, 1), alt=ALT)
 def binet(pa, pb):
     pa.aspect = "auto"
     pa.view(-0.4, 7.1, -0.25, 1.85)
@@ -36,7 +36,7 @@ def binet(pa, pb):
     pa.caption = "$u = (1 + e\\cos\\theta)/p$"
     pb.path(conic(P, E), color="accent", width=style.CURVE)
     pb.point((0, 0), r=2.4)
-    pb.segment((-2.1, 0), (0.85, 0), color="muted", width=style.CONSTR)
+    pb.segment((-P / (1 - E), 0), (P / (1 + E), 0), color="muted", width=style.CONSTR)
     pb.point((P / (1 + E), 0), r=1.8)
     pb.label((P / (1 + E), 0), r"\theta=0", pos="right", size="footnotesize")
     pb.point((-P / (1 - E), 0), r=1.8)

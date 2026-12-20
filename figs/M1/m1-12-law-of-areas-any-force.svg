@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="354.21pt" height="141.05pt" viewBox="0 0 354.21 141.05">
 <!-- figure m1-12-law-of-areas-any-force from figs/M1/m1-12-law-of-areas-any-force.py, function any_force; fig:law-of-areas-any-force -->
-<metadata id="m3-figure">{"name": "m1-12-law-of-areas-any-force", "source": "figs/M1/m1-12-law-of-areas-any-force.py", "function": "any_force", "labels": ["fig:law-of-areas-any-force"], "sha256": "29db57fc16756605472717d81194fe5c1c61bcfb0e0a0fb049875e99ad529916", "alt": "Two orbits with dots at equal steps of time. Left: an ellipse with the centre of force at a focus near the right end; two shaded slices from the focus have the same area. Right: an ellipse with the centre of force at its centre, the orbit of a body on a spring; two shaded slices from the centre also have the same area."}</metadata>
+<metadata id="m3-figure">{"name": "m1-12-law-of-areas-any-force", "source": "figs/M1/m1-12-law-of-areas-any-force.py", "function": "any_force", "labels": ["fig:law-of-areas-any-force"], "sha256": "77cc999756e9c67c38e90fd4ee500ce95f79ba2138ae5e4275cdff272150cd2b", "alt": "Two orbits with dots at equal steps of time. Left: an ellipse with the centre of force at a focus near the right end; two shaded slices from the focus have the same area. Right: an ellipse with the centre of force at its centre, the orbit of a body on a spring; two shaded slices from the centre also have the same area."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -125,18 +125,18 @@
 <path fill="#1f2328" d="M 119.94 99.99 C 119.94 99.23 119.32 98.61 118.55 98.61 C 117.79 98.61 117.17 99.23 117.17 99.99 C 117.17 100.76 117.79 101.38 118.55 101.38 C 119.32 101.38 119.94 100.76 119.94 99.99 Z M 119.94 99.99 "/>
 <path fill="#1f2328" d="M 116.68 61.19 C 116.68 59.77 115.53 58.62 114.11 58.62 C 112.68 58.62 111.53 59.77 111.53 61.19 C 111.53 62.61 112.68 63.77 114.11 63.77 C 115.53 63.77 116.68 62.61 116.68 61.19 Z M 116.68 61.19 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="76.736" y="73.975"/>
+<use xlink:href="#glyph-0-0" x="78.031" y="79.86"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="84.377" y="73.975"/>
+<use xlink:href="#glyph-0-1" x="85.673" y="79.86"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="92.82" y="73.975"/>
-<use xlink:href="#glyph-0-3" x="96.962" y="73.975"/>
-<use xlink:href="#glyph-0-4" x="101.638" y="73.975"/>
+<use xlink:href="#glyph-0-2" x="94.116" y="79.86"/>
+<use xlink:href="#glyph-0-3" x="98.257" y="79.86"/>
+<use xlink:href="#glyph-0-4" x="102.933" y="79.86"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="105.028" y="70.635"/>
+<use xlink:href="#glyph-1-0" x="106.323" y="76.52"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="10.5" y="132.711"/>

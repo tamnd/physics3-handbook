@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.04pt" height="193.4pt" viewBox="0 0 369.04 193.4">
 <!-- figure m1-12-opening-mars-ellipse from figs/M1/m1-12-opening-mars-ellipse.py, function opening; fig:opening-mars-ellipse -->
-<metadata id="m3-figure">{"name": "m1-12-opening-mars-ellipse", "source": "figs/M1/m1-12-opening-mars-ellipse.py", "function": "opening", "labels": ["fig:opening-mars-ellipse"], "sha256": "a70eb97e337a0f30fb283099c374c5c9740430867b62d59afa6cd4828ab60f18", "alt": "Two panels. Left: four nested closed paths around the Sun, the orbits of Mercury, Venus, the Earth and Mars, drawn from measured positions. Right: only the orbit of Mars, with twelve dots at equal steps of time; the dots are farther apart near the Sun. The Sun sits at a focus, away from the centre of the ellipse, and two shaded slices of one time step each, a long thin one and a short wide one, have the same area."}</metadata>
+<metadata id="m3-figure">{"name": "m1-12-opening-mars-ellipse", "source": "figs/M1/m1-12-opening-mars-ellipse.py", "function": "opening", "labels": ["fig:opening-mars-ellipse"], "sha256": "8b704bcba85a244d31fffe8373d9978d22b0a5760dae5048ac2939c450eed0ce", "alt": "Two panels. Left: four nested closed paths around the Sun, the orbits of Mercury, Venus, the Earth and Mars, drawn from measured positions. Right: only the orbit of Mars, with twelve dots at equal steps of time; the dots are farther apart near the Sun. The Sun sits at a focus, away from the centre of the ellipse, and two shaded slices of one time step each, a long thin one and a short wide one, have the same area."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -121,39 +121,39 @@
 <use xlink:href="#glyph-0-0" x="79.446" y="90.423"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="71.955" y="99.103"/>
-<use xlink:href="#glyph-1-1" x="79.455" y="99.103"/>
-<use xlink:href="#glyph-1-2" x="83.45" y="99.103"/>
+<use xlink:href="#glyph-1-0" x="71.955" y="117.782"/>
+<use xlink:href="#glyph-1-1" x="79.455" y="117.782"/>
+<use xlink:href="#glyph-1-2" x="83.45" y="117.782"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-3" x="86.713" y="99.103"/>
-<use xlink:href="#glyph-1-4" x="90.539" y="99.103"/>
-<use xlink:href="#glyph-1-2" x="95.285" y="99.103"/>
+<use xlink:href="#glyph-1-3" x="86.713" y="117.782"/>
+<use xlink:href="#glyph-1-4" x="90.539" y="117.782"/>
+<use xlink:href="#glyph-1-2" x="95.285" y="117.782"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-5" x="98.735" y="99.103"/>
+<use xlink:href="#glyph-1-5" x="98.735" y="117.782"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-6" x="76.554" y="118.535"/>
+<use xlink:href="#glyph-1-6" x="76.554" y="132.127"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="81.667" y="118.535"/>
-<use xlink:href="#glyph-1-7" x="85.663" y="118.535"/>
-<use xlink:href="#glyph-1-4" x="90.507" y="118.535"/>
-<use xlink:href="#glyph-1-8" x="95.254" y="118.535"/>
+<use xlink:href="#glyph-1-1" x="81.667" y="132.127"/>
+<use xlink:href="#glyph-1-7" x="85.663" y="132.127"/>
+<use xlink:href="#glyph-1-4" x="90.507" y="132.127"/>
+<use xlink:href="#glyph-1-8" x="95.254" y="132.127"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-9" x="77.636" y="132.849"/>
-<use xlink:href="#glyph-1-10" x="82.615" y="132.849"/>
-<use xlink:href="#glyph-1-2" x="86.7" y="132.849"/>
-<use xlink:href="#glyph-1-11" x="90.025" y="132.849"/>
-<use xlink:href="#glyph-1-12" x="92.849" y="132.849"/>
+<use xlink:href="#glyph-1-9" x="77.636" y="148.872"/>
+<use xlink:href="#glyph-1-10" x="82.615" y="148.872"/>
+<use xlink:href="#glyph-1-2" x="86.7" y="148.872"/>
+<use xlink:href="#glyph-1-11" x="90.025" y="148.872"/>
+<use xlink:href="#glyph-1-12" x="92.849" y="148.872"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-1-0" x="78.449" y="152.035"/>
-<use xlink:href="#glyph-1-10" x="85.949" y="152.035"/>
-<use xlink:href="#glyph-1-2" x="90.034" y="152.035"/>
-<use xlink:href="#glyph-1-8" x="93.359" y="152.035"/>
+<use xlink:href="#glyph-1-0" x="78.449" y="168.058"/>
+<use xlink:href="#glyph-1-10" x="85.949" y="168.058"/>
+<use xlink:href="#glyph-1-2" x="90.034" y="168.058"/>
+<use xlink:href="#glyph-1-8" x="93.359" y="168.058"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="137.647" y="162.191"/>
