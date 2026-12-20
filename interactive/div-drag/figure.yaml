@@ -1,0 +1,68 @@
+# E1, chapter 3, fig:gau-div-signs. The reader moves a small square box through three fields in a plane and sets its
+# side, and reads the net flux out of the box in each field. At the start values, the centre (0, 0) and the side 0.6,
+# it is the still picture, figs/E1/e1-03-div-signs.py.
+inputs:
+  - key: x0
+    label:
+      en: "Centre of the box, <var>x</var>"
+      vi: "Tâm của hộp, <var>x</var>"
+    min: -0.6
+    max: 0.6
+    step: 0.05
+    start: 0
+  - key: y0
+    label:
+      en: "Centre of the box, <var>y</var>"
+      vi: "Tâm của hộp, <var>y</var>"
+    min: -0.6
+    max: 0.6
+    step: 0.05
+    start: 0
+  - key: s
+    label:
+      en: "Side of the box, <var>s</var>"
+      vi: "Cạnh của hộp, <var>s</var>"
+    min: 0.2
+    max: 0.8
+    step: 0.05
+    start: 0.6
+readout:
+  - key: area
+    label:
+      en: "area <var>s</var><sup>2</sup>"
+      vi: "diện tích <var>s</var><sup>2</sup>"
+    unit: ""
+    digits: 3
+  - key: fa
+    label:
+      en: "flux out (a)"
+      vi: "thông lượng ra (a)"
+    unit: ""
+    digits: 3
+  - key: fb
+    label:
+      en: "flux out (b)"
+      vi: "thông lượng ra (b)"
+    unit: ""
+    digits: 3
+  - key: fc
+    label:
+      en: "flux out (c)"
+      vi: "thông lượng ra (c)"
+    unit: ""
+    digits: 3
+say:
+  box:
+    en: "The box has the area {area}. Wherever it is, the net flux out is the divergence times the area. It is {fa} in (a), zero in (b) and {fc} in (c)."
+    vi: "Hộp có diện tích {area}. Dù hộp ở đâu, thông lượng toàn phần đi ra bằng divergence nhân diện tích. Nó bằng {fa} trong (a), bằng không trong (b) và bằng {fc} trong (c)."
+# The caption: the divergence is +2 in (a), 0 in (b) and -0.4 in (c). The flux out is a sum over the four sides, as
+# in the still program; for the box of side 0.6 it is 2 x 0.36 = 0.72, 0 and -0.4 x 0.36 = -0.144, at any centre.
+checks:
+  - in: {x0: 0, y0: 0, s: 0.6}
+    out: {area: 0.36, fa: 0.72, fb: 0, fc: -0.144, say: box}
+  - in: {x0: 0.6, y0: -0.6, s: 0.6}
+    out: {area: 0.36, fa: 0.72, fb: 0, fc: -0.144, say: box}
+  - in: {x0: -0.6, y0: 0.6, s: 0.8}
+    out: {area: 0.64, fa: 1.28, fb: 0, fc: -0.256}
+  - in: {x0: 0.25, y0: 0.5, s: 0.2}
+    out: {area: 0.04, fa: 0.08, fb: 0, fc: -0.016}

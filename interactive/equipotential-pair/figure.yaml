@@ -1,0 +1,65 @@
+# E1, chapter 4, fig:pot-eq-pair. The reader sets the right charge of each panel: in (a) a positive charge beside +q,
+# in (b) a negative charge beside +2q. The figure draws the equipotentials and the field lines, the level through the
+# point where the field is zero in (a), and the level V = 0 in (b). At the start values, +q and -q, it is the still
+# picture, figs/E1/e1-04-eq-pair.py.
+inputs:
+  - key: qa
+    label:
+      en: "Right charge in (a), in units of <var>q</var>"
+      vi: "Điện tích bên phải trong (a), theo đơn vị <var>q</var>"
+    min: 0.25
+    max: 4
+    step: 0.25
+    start: 1
+  - key: qb
+    label:
+      en: "Right charge in (b), in units of <var>q</var>"
+      vi: "Điện tích bên phải trong (b), theo đơn vị <var>q</var>"
+    min: -4
+    max: -0.25
+    step: 0.25
+    start: -1
+readout:
+  - key: xa
+    label:
+      en: "(a) <var>E</var> = 0 at <var>x</var>"
+      vi: "(a) <var>E</var> = 0 tại <var>x</var>"
+    unit: ""
+    digits: 2
+  - key: Va
+    label:
+      en: "(a) <var>V</var> there"
+      vi: "(a) <var>V</var> tại đó"
+    unit: "<var>kq</var>"
+    digits: 2
+  - key: xb
+    label:
+      en: "(b) centre of <var>V</var> = 0"
+      vi: "(b) tâm của <var>V</var> = 0"
+    unit: ""
+    digits: 2
+  - key: rb
+    label:
+      en: "(b) radius of <var>V</var> = 0"
+      vi: "(b) bán kính của <var>V</var> = 0"
+    unit: ""
+    digits: 2
+say:
+  right:
+    en: "In (a) the field is zero at the point {xa} of the axis. The equipotential through that point crosses itself. In (b) the equipotential of zero potential is a circle of radius {rb} round the right charge."
+    vi: "Trong (a), điện trường bằng không tại điểm {xa} trên trục. Đường đẳng thế đi qua điểm đó tự cắt chính nó. Trong (b), đường đẳng thế có điện thế bằng không là một đường tròn bán kính {rb} bao quanh điện tích bên phải."
+  line:
+    en: "In (a) the field is zero at the point {xa} of the axis. The equipotential through that point crosses itself. In (b) the two charges are equal and opposite, so the equipotential of zero potential is the straight line midway between them."
+    vi: "Trong (a), điện trường bằng không tại điểm {xa} trên trục. Đường đẳng thế đi qua điểm đó tự cắt chính nó. Trong (b), hai điện tích bằng nhau và trái dấu, nên đường đẳng thế có điện thế bằng không là đường thẳng ở chính giữa chúng."
+  left:
+    en: "In (a) the field is zero at the point {xa} of the axis. The equipotential through that point crosses itself. In (b) the right charge is the larger one, so the equipotential of zero potential is a circle of radius {rb} round the left charge."
+    vi: "Trong (a), điện trường bằng không tại điểm {xa} trên trục. Đường đẳng thế đi qua điểm đó tự cắt chính nó. Trong (b), điện tích bên phải lớn hơn, nên đường đẳng thế có điện thế bằng không là một đường tròn bán kính {rb} bao quanh điện tích bên trái."
+# The still program: in (a) V = 2 kq at the midpoint, where E = 0; in (b) V = 0 on the circle with the centre 5/3 and
+# the radius 4/3. With 4q on the right the zero of (a) is at -1/3, where V = 4.5 kq.
+checks:
+  - in: {qa: 1, qb: -1}
+    out: {xa: 0, Va: 2, xb: 1.6666666666666667, rb: 1.3333333333333333, say: right}
+  - in: {qa: 4, qb: -2}
+    out: {xa: -0.3333333333333333, Va: 4.5, xb: null, rb: null, say: line}
+  - in: {qa: 0.25, qb: -4}
+    out: {xa: 0.3333333333333333, Va: 1.125, xb: -1.6666666666666667, rb: 1.3333333333333333, say: left}

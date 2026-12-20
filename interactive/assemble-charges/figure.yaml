@@ -1,0 +1,48 @@
+# E1, chapter 4, fig:pot-assemble. The reader sets the third charge q3 of ex:pot-assemble. The figure brings the
+# three charges in from far away, one at a time, and gives the work of each step; their sum is the energy of the
+# set. At the start value, q3 = -2.0 nC, it is the still picture, figs/E1/e1-04-assemble.py.
+inputs:
+  - key: q3
+    label:
+      en: "Third charge, <var>q</var><sub>3</sub>"
+      vi: "Điện tích thứ ba, <var>q</var><sub>3</sub>"
+    min: -4
+    max: 4
+    step: 0.5
+    start: -2
+readout:
+  - key: q3
+    label: "<var>q</var><sub>3</sub>"
+    unit: "nC"
+    digits: 1
+  - key: W2
+    label: "<var>W</var><sub>2</sub>"
+    unit: "µJ"
+    digits: 2
+  - key: W3
+    label: "<var>W</var><sub>3</sub>"
+    unit: "µJ"
+    digits: 2
+  - key: U
+    label: "<var>U</var>"
+    unit: "µJ"
+    digits: 2
+say:
+  bound:
+    en: "The third charge costs {W3} microjoules, and the energy of the set is {U} microjoules. It is negative, so the set is bound."
+    vi: "Điện tích thứ ba tốn {W3} micrôjun, và năng lượng của hệ là {U} micrôjun. Nó âm, nên hệ là một hệ liên kết."
+  zero:
+    en: "The third charge costs {W3} microjoules, and the energy of the set is zero. The charges come apart with no work."
+    vi: "Điện tích thứ ba tốn {W3} micrôjun, và năng lượng của hệ bằng không. Các điện tích tách ra mà không cần công."
+  free:
+    en: "The third charge costs {W3} microjoules, and the energy of the set is {U} microjoules. It is positive, so the charges fly apart if you let them go."
+    vi: "Điện tích thứ ba tốn {W3} micrôjun, và năng lượng của hệ là {U} micrôjun. Nó dương, nên các điện tích bay ra xa nhau nếu bạn thả chúng."
+# The numbers of ex:pot-assemble: each pair has k q^2/a = 0.360 uJ (3.60e-7 J), so W2 = +0.36 uJ, W3 = -0.72 uJ and
+# U = -0.36 uJ. With q3 = -1.0 nC the energy is zero, and with q3 = +2.0 nC it is three pairs, +1.08 uJ.
+checks:
+  - in: {q3: -2}
+    out: {q3: -2, W1: 0, W2: 0.3595020714468319, W3: -0.7190041428936638, U: -0.3595020714468319, say: bound}
+  - in: {q3: -1}
+    out: {W3: -0.3595020714468319, U: 0, say: zero}
+  - in: {q3: 2}
+    out: {U: 1.0785062143404955, say: free}

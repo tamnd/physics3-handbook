@@ -1,0 +1,45 @@
+# E1, chapter 3, fig:gau-area-vector. The reader turns a flat patch in a uniform field and reads the flux through it,
+# as a fraction of EA. At the start value, 40 degrees, it is the still picture, figs/E1/e1-03-area-vector.py.
+inputs:
+  - key: theta
+    label:
+      en: "Angle of the normal to the field, <var>θ</var>"
+      vi: "Góc giữa pháp tuyến và điện trường, <var>θ</var>"
+    min: 0
+    max: 180
+    step: 1
+    start: 40
+readout:
+  - key: theta
+    label: "<var>θ</var>"
+    unit: "°"
+    digits: 0
+  - key: ratio
+    label: "Φ<sub><var>E</var></sub>/(<var>EA</var>)"
+    unit: ""
+    digits: 3
+say:
+  out:
+    en: "The field crosses the patch in the direction of the normal, so the flux is positive. It is {ratio} times the field times the area."
+    vi: "Điện trường đi qua mảnh theo chiều của pháp tuyến, nên thông lượng dương. Nó bằng {ratio} lần tích của điện trường và diện tích."
+  along:
+    en: "The field runs along the patch and does not cross it, so the flux is zero."
+    vi: "Điện trường chạy dọc theo mảnh và không đi qua nó, nên thông lượng bằng không."
+  in:
+    en: "The field crosses the patch against the normal, so the flux is negative. It is {ratio} times the field times the area."
+    vi: "Điện trường đi qua mảnh ngược chiều pháp tuyến, nên thông lượng âm. Nó bằng {ratio} lần tích của điện trường và diện tích."
+# The marks of panel (b): the flux over EA is cos(theta), 1 at 0, 0.5 at 60, 0 at 90, -0.5 at 120 and -1 at 180
+# degrees; at the start, 40 degrees, it is 0.766.
+checks:
+  - in: {theta: 40}
+    out: {theta: 40, ratio: 0.766044443118978, say: out}
+  - in: {theta: 0}
+    out: {ratio: 1, say: out}
+  - in: {theta: 60}
+    out: {ratio: 0.5, say: out}
+  - in: {theta: 90}
+    out: {ratio: 0, say: along}
+  - in: {theta: 120}
+    out: {ratio: -0.5, say: in}
+  - in: {theta: 180}
+    out: {ratio: -1, say: in}

@@ -1,0 +1,59 @@
+# E1, chapter 4, fig:pot-ring-disc. The reader moves a point along the axis of the ring of ex:pot-ring and the disc of
+# ex:pot-disc, both with Q = 10 nC. The figure marks the potential of each in (a) and the field in (b) at that point.
+# At the start value, z = 10 cm, it is the still picture, figs/E1/e1-04-ring-disc.py.
+inputs:
+  - key: z
+    label:
+      en: "Distance along the axis, <var>z</var>, in cm"
+      vi: "Khoảng cách dọc theo trục, <var>z</var>, tính bằng cm"
+    min: 0
+    max: 30
+    step: 0.5
+    start: 10
+readout:
+  - key: z
+    label: "<var>z</var>, tính bằng cm"
+    digits: 1
+  - key: Vr
+    label:
+      en: "<var>V</var> of the ring"
+      vi: "<var>V</var> của vòng"
+    unit: "kV"
+    digits: 3
+  - key: Vd
+    label:
+      en: "<var>V</var> of the disc"
+      vi: "<var>V</var> của đĩa"
+    unit: "kV"
+    digits: 3
+  - key: Er
+    label:
+      en: "<var>E</var><sub><var>z</var></sub> of the ring"
+      vi: "<var>E</var><sub><var>z</var></sub> của vòng"
+    unit: "kV/m"
+    digits: 2
+  - key: Ed
+    label:
+      en: "<var>E</var><sub><var>z</var></sub> of the disc"
+      vi: "<var>E</var><sub><var>z</var></sub> của đĩa"
+    unit: "kV/m"
+    digits: 2
+say:
+  centre:
+    en: "At the centre both potentials are {Vr} kilovolts. The field of the ring is zero there, and the field of the disc is {Ed} kilovolts per metre."
+    vi: "Tại tâm, cả hai điện thế đều bằng {Vr} kilôvôn. Điện trường của vòng tại đó bằng không, còn điện trường của đĩa là {Ed} kilôvôn trên mét."
+  axis:
+    en: "At {z} centimetres the ring gives {Vr} kilovolts and the disc {Vd} kilovolts. Their fields are {Er} and {Ed} kilovolts per metre."
+    vi: "Tại {z} xentimét, vòng cho {Vr} kilôvôn và đĩa cho {Vd} kilôvôn. Điện trường của chúng là {Er} và {Ed} kilôvôn trên mét."
+  far:
+    en: "At {z} centimetres the ring gives {Vr} kilovolts and the disc {Vd} kilovolts. Both are close to the potential of a point charge, {Vp} kilovolts."
+    vi: "Tại {z} xentimét, vòng cho {Vr} kilôvôn và đĩa cho {Vd} kilôvôn. Cả hai đều gần với điện thế của một điện tích điểm, {Vp} kilôvôn."
+# The numbers of the caption and the still program: both potentials are 1.80 kV (1.7975) at the centre; at z = 10 cm
+# the ring gives 804 V and the disc 745 V, and the field of the ring is 6.4 kV/m; the disc starts at 17.97 kV/m.
+checks:
+  - in: {z: 10}
+    out: {z: 10, Vr: 0.8038710698071023, Vd: 0.744553168472496, Er: 6.430968558456818, say: axis}
+  - in: {z: 0}
+    out: {Vr: 1.7975103572341595, Vd: 1.7975103572341595, Er: 0, Ed: 17.975103572341595, say: centre}
+  - in: {z: 30}
+    out: {say: far}

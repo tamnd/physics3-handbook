@@ -1,0 +1,61 @@
+# E1, chapter 4, fig:pot-relax-steps. The reader sets the number of Jacobi sweeps of relaxation by hand on a box of
+# 3 x 3 free nodes, top side at 100 V. The figure shows the start, the grid before and after the last sweep, and the
+# solution. At the start value, 2 sweeps, it is the still picture, figs/E1/e1-04-relax-steps.py.
+inputs:
+  - key: n
+    label:
+      en: "Number of sweeps, <var>n</var>"
+      vi: "Số lượt quét, <var>n</var>"
+    min: 1
+    max: 25
+    step: 1
+    start: 2
+readout:
+  - key: n
+    label: "<var>n</var>"
+    unit: ""
+    digits: 0
+  - key: top
+    label:
+      en: "top middle node"
+      vi: "nút giữa hàng trên"
+    unit: "V"
+    digits: 2
+  - key: centre
+    label:
+      en: "centre node"
+      vi: "nút giữa"
+    unit: "V"
+    digits: 2
+  - key: err
+    label:
+      en: "largest distance from the solution"
+      vi: "độ lệch lớn nhất so với nghiệm"
+    unit: "V"
+    digits: 3
+say:
+  far:
+    en: "After {n} sweeps the centre node is at {centre} volts. Some node is still {err} volts from its final value."
+    vi: "Sau {n} lượt quét, nút giữa ở {centre} vôn. Vẫn còn nút cách giá trị cuối cùng của nó {err} vôn."
+  half:
+    en: "After {n} sweeps the centre node is at {centre} volts. Every node is within 0.5 volts of its final value."
+    vi: "Sau {n} lượt quét, nút giữa ở {centre} vôn. Mọi nút cách giá trị cuối cùng của nó chưa tới 0,5 vôn."
+  close:
+    en: "After {n} sweeps the centre node is at {centre} volts. Every node is within 0.05 volts of its final value."
+    vi: "Sau {n} lượt quét, nút giữa ở {centre} vôn. Mọi nút cách giá trị cuối cùng của nó chưa tới 0,05 vôn."
+# The numbers of ex:pot-relax-hand: 25 V in the top row after one sweep; 37.5 V at the top middle and 6.25 V in the
+# middle row after two; within 0.5 V of the solution after 13 sweeps and within 0.05 V after 19. The solution has
+# 1475/28 = 52.68 V at the top middle and 25 V at the centre.
+checks:
+  - in: {n: 1}
+    out: {n: 1, top: 25, centre: 0, say: far}
+  - in: {n: 2}
+    out: {top: 37.5, centre: 6.25, err: 18.75, say: far}
+  - in: {n: 12}
+    out: {say: far}
+  - in: {n: 13}
+    out: {err: 0.390625, say: half}
+  - in: {n: 18}
+    out: {say: half}
+  - in: {n: 19}
+    out: {err: 0.048828125, say: close}
