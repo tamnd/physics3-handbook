@@ -1,7 +1,7 @@
 ---
 title: Điện trường cảm ứng
 source: content/E1-electricity-and-magnetism/10-faraday-law/04-far-induced-field.md
-source_hash: "9376d548"
+source_hash: "82aba340"
 translator: agent:m1ch07
 reviewed_by: ""
 ---
@@ -70,7 +70,11 @@ $$ E = \frac{R^2}{2r}\,\frac{\mathrm{d}B}{\mathrm{d}t} = \frac{(\qty{0.050}{m})^
 
 @eq:far-integral đúng với mọi đường cong kín, kể cả một đường nhỏ. Theo định lí Stokes (math3:N2, Chương 15), công của $\mathbf{E}$ quanh một vòng nhỏ bằng thành phần của rôta $\nabla\times\mathbf{E}$ dọc theo pháp tuyến của vòng, nhân với diện tích của vòng. Từ thông qua vòng nhỏ bằng thành phần của $\mathbf{B}$ dọc theo pháp tuyến, nhân với diện tích. Vậy với mọi điểm và mọi hướng của pháp tuyến,
 $$ \nabla\times\mathbf{E} = -\frac{\partial\mathbf{B}}{\partial t} . $$ {#eq:far-curl}
-Đây là định luật Faraday ở [dạng cục bộ]{.idx key="định luật Faraday!dạng cục bộ"}. Ở đâu từ trường biến thiên, điện trường cuộn xoáy quanh sự biến thiên đó. Ở đâu $\mathbf{B}$ không đổi, $\nabla\times\mathbf{E} = \mathbf{0}$, như trong @eq:pot-curl của Chương 4: tĩnh điện học là trường hợp các trường không biến thiên. Đạo hàm riêng $\partial/\partial t$ được lấy tại một điểm cố định. Bên ngoài ống dây của @ex:far-solenoid, $\mathbf{B}$ bằng không và không biến thiên, nên rôta của $\mathbf{E}$ ở đó bằng không, mặc dù $\mathbf{E}$ đi vòng theo những đường tròn. Bạn có thể kiểm tra: một trường giảm theo $1/r$ quanh một trục không có rôta, trừ trên trục. Tương tự, một xoáy nước có tốc độ giảm theo $1/r$ không làm quay một bánh guồng nhỏ nổi trong nó. Lưu số đến từ từ thông ở giữa.
+Đây là định luật Faraday ở [dạng cục bộ]{.idx key="định luật Faraday!dạng cục bộ"}. Ở đâu từ trường biến thiên, điện trường cuộn xoáy quanh sự biến thiên đó. Ở đâu $\mathbf{B}$ không đổi, $\nabla\times\mathbf{E} = \mathbf{0}$, như trong @eq:pot-curl của Chương 4: tĩnh điện học là trường hợp các trường không biến thiên. Đạo hàm riêng $\partial/\partial t$ được lấy tại một điểm cố định. Bên ngoài ống dây của @ex:far-solenoid, $\mathbf{B}$ bằng không và không biến thiên, nên rôta của $\mathbf{E}$ ở đó bằng không, mặc dù $\mathbf{E}$ đi vòng theo những đường tròn. Bạn có thể kiểm tra: một trường giảm theo $1/r$ quanh một trục không có rôta, trừ trên trục, @fig:far-wedge-loops. Tương tự, một xoáy nước có tốc độ giảm theo $1/r$ không làm quay một bánh guồng nhỏ nổi trong nó. Lưu số đến từ từ thông ở giữa.
+
+::: figure fig:far-wedge-loops {fig=e1-10-wedge-loops width=0.8}
+Công của điện trường cảm ứng trong @ex:far-solenoid dọc theo hai vòng kín, mỗi vòng là một hình quạt $45^\circ$, vẽ đúng tỉ lệ. Điện trường vuông góc với các cạnh thẳng, nên chỉ các cung cho công. Bên trong ống dây, giữa \qty{2}{cm} và \qty{4}{cm} tính từ trục, cung ngoài cho công lớn hơn cung trong. Công tổng, \qty{5.9}{\mu V}, bằng tốc độ biến thiên của từ thông qua hình quạt. Bên ngoài, giữa \qty{6}{cm} và \qty{10}{cm}, điện trường trên cung trong lớn hơn, nhưng cung ngắn hơn theo cùng tỉ số đó. Hai cung cho cùng một công, và công tổng bằng không: rôta của $\mathbf{E}$ bằng không ở nơi $\mathbf{B}$ không biến thiên.
+:::
 
 ## Betatron
 

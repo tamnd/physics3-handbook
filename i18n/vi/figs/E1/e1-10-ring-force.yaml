@@ -1,0 +1,5 @@
+# The labels of figs/E1/e1-10-ring-force.py in Vietnamese.
+'(a)~currents': '(a)~dòng điện'
+'mean': 'trung bình'
+'(b)~force': '(b)~lực'
+'Two graphs against the time t over one period of 20 ms. (a) The current in the coil is a cosine. The emf of the ring is a sine, a quarter period later. The current in the ring follows the emf 2.5 ms later. (b) The force on the ring away from the coil. For a ring with no lag it swings equally up and down about 0, between minus 0.5 and 0.5. For a lag of 45 degrees it swings between minus 0.10 and 0.60 about a mean of 0.25, and it pushes for three quarters of the time.': 'Hai đồ thị theo thời gian t trong một chu kì 20 ms. (a) Dòng điện trong cuộn dây là một hàm côsin. Suất điện động của vòng dây là một hàm sin, chậm hơn một phần tư chu kì. Dòng điện trong vòng dây theo sau suất điện động 2,5 ms. (b) Lực tác dụng lên vòng dây theo chiều ra xa cuộn dây. Với vòng dây không có độ trễ, lực dao động đều lên xuống quanh 0, giữa âm 0,5 và 0,5. Với độ trễ 45 độ, lực dao động giữa âm 0,10 và 0,60 quanh giá trị trung bình 0,25, và nó đẩy trong ba phần tư thời gian.'

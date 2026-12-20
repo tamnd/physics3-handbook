@@ -1,0 +1,4 @@
+# The labels of figs/E1/e1-10-ring-pass.py in Vietnamese.
+'comes near': 'tiến lại gần'
+'goes away': 'đi ra xa'
+'A graph against v t over a, from minus 3 to 3, where t = 0 is the instant when the magnet is at the centre of the ring. The current in the ring, in units of its peak, is a negative pulse with its peak at minus one half, then a positive pulse with its peak at one half. The force on the magnet against its motion, in units of its peak, has two positive bumps at the same two times and is zero at t = 0.': 'Một đồ thị theo v t chia a, từ âm 3 đến 3, với t = 0 là thời điểm nam châm ở tâm của vòng dây. Dòng điện trong vòng dây, tính theo đơn vị giá trị đỉnh của nó, là một xung âm với đỉnh tại âm một nửa, rồi một xung dương với đỉnh tại một nửa. Lực tác dụng lên nam châm ngược chiều chuyển động, tính theo đơn vị giá trị đỉnh của nó, có hai bướu dương tại cùng hai thời điểm đó và bằng không tại t = 0.'

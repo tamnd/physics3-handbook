@@ -1,7 +1,7 @@
 ---
 title: Định luật Lenz
 source: content/E1-electricity-and-magnetism/10-faraday-law/02-far-lenz.md
-source_hash: "7734b773"
+source_hash: "d6799e7f"
 translator: agent:m1ch07
 reviewed_by: ""
 ---
@@ -49,7 +49,11 @@ Vì sao dòng điện cảm ứng phải chống lại sự biến thiên? Giả
 
 Với dấu thật, bạn phải thực hiện công để đẩy nam châm về phía vòng, ngược lại lực đẩy của vòng, và để kéo nó ra xa, ngược lại lực hút của vòng. Công đó trở thành nhiệt trong vòng. Trong @sec:far-motional, ta theo dõi năng lượng từng bước cho một thanh trượt trên hai thanh ray, và thấy rằng công của lực đẩy bằng nhiệt lượng, tới từng jun. Dấu trừ của định luật Faraday chính là sự bảo toàn năng lượng.
 
-Bây giờ hãy quay lại [nam châm trong ống đồng]{.idx}, @fig:far-opening. Thành ống là một chồng các vòng đồng. Bên dưới nam châm đang rơi, từ thông qua mỗi vòng tăng, và dòng điện cảm ứng tạo ra một từ trường đẩy nam châm lên. Bên trên nam châm, từ thông qua mỗi vòng giảm, và dòng điện cảm ứng tạo ra một từ trường kéo nam châm lên. Cả hai vòng dòng điện đều chống lại sự rơi. Nam châm rơi càng nhanh, từ thông biến thiên càng nhanh, các dòng điện càng lớn, và lực càng lớn. Khi lực bằng trọng lượng của nam châm, nam châm rơi với tốc độ không đổi, [tốc độ giới hạn]{.idx sub="của nam châm trong ống"} của nó. Khi đó toàn bộ thế năng mà nó mất đi trở thành nhiệt trong đồng. Trong một ống nhựa không có dòng điện chạy, và nam châm rơi tự do. Trong một ống đồng có một khe xẻ dọc chiều dài, các dòng điện không thể chạy vòng quanh ống, và nam châm rơi gần như tự do. Một mục sau của chương này tính tốc độ giới hạn, và bài thực hành của chương đo nó.
+Bây giờ hãy quay lại [nam châm trong ống đồng]{.idx}, @fig:far-opening. Thành ống là một chồng các vòng đồng. Bên dưới nam châm đang rơi, từ thông qua mỗi vòng tăng, và dòng điện cảm ứng tạo ra một từ trường đẩy nam châm lên. Bên trên nam châm, từ thông qua mỗi vòng giảm, và dòng điện cảm ứng tạo ra một từ trường kéo nam châm lên. Cả hai vòng dòng điện đều chống lại sự rơi, @fig:far-ring-pass. Nam châm rơi càng nhanh, từ thông biến thiên càng nhanh, các dòng điện càng lớn, và lực càng lớn. Khi lực bằng trọng lượng của nam châm, nam châm rơi với tốc độ không đổi, [tốc độ giới hạn]{.idx sub="của nam châm trong ống"} của nó. Khi đó toàn bộ thế năng mà nó mất đi trở thành nhiệt trong đồng. Trong một ống nhựa không có dòng điện chạy, và nam châm rơi tự do. Trong một ống đồng có một khe xẻ dọc chiều dài, các dòng điện không thể chạy vòng quanh ống, và nam châm rơi gần như tự do. Một mục sau của chương này tính tốc độ giới hạn, và bài thực hành của chương đo nó.
+
+::: figure fig:far-ring-pass {fig=e1-10-ring-pass width=0.8}
+Một nam châm nhỏ chuyển động với tốc độ không đổi $v$ dọc theo trục của một vòng dây bán kính $a$ (tính toán, bỏ qua độ tự cảm của vòng). Thời gian $t$ bằng không khi nam châm ở tâm của vòng. Dòng điện $I$ trong vòng đổi chiều tại $t = 0$. Lực $F$ tác dụng lên nam châm tỉ lệ với $I^2$, nên nó luôn ngược chiều chuyển động, và nó bằng không tại tâm. Cả hai đạt đỉnh tại $vt = \pm a/2$.
+:::
 
 ## Vòng nhảy
 
@@ -59,7 +63,11 @@ Năm 1887, [Elihu Thomson]{.idx key="Thomson, Elihu"} trình diễn một dạng
 Vòng nhảy (không theo tỉ lệ). Một cuộn dây đặt trên một lõi sắt dài và nối với một nguồn xoay chiều qua một công tắc. (a) Khi công tắc đóng, một vòng nhôm trên lõi nhảy lên: dòng điện cảm ứng của nó chạy ngược chiều dòng điện trong cuộn dây, và các dòng điện ngược chiều thì đẩy nhau. (b) Một vòng bị cắt hở không có dòng điện chạy vòng quanh, và nó nằm yên.
 :::
 
-Với một nguồn xoay chiều, dòng điện trong cuộn dây đổi chiều 100 lần mỗi giây. Vòng vẫn chịu một lực trung bình hướng ra xa cuộn dây: nó lơ lửng phía trên cuộn dây trong khi dòng điện chạy, và nó nóng lên. Vòng lơ lửng là do một chi tiết về thời gian. Dòng điện trong vòng trễ một chút so với suất điện động của nó, và điều này làm cho lực đẩy của cuộn dây lớn hơn lực hút, tính trung bình. Chương 11 giải thích độ trễ này.
+Với một nguồn xoay chiều, dòng điện trong cuộn dây đổi chiều 100 lần mỗi giây. Vòng vẫn chịu một lực trung bình hướng ra xa cuộn dây: nó lơ lửng phía trên cuộn dây trong khi dòng điện chạy, và nó nóng lên. Vòng lơ lửng là do một chi tiết về thời gian. Dòng điện trong vòng trễ so với suất điện động của nó, và điều này làm cho lực đẩy của cuộn dây lớn hơn lực hút, tính trung bình, @fig:far-ring-force. Chương 11 giải thích độ trễ này.
+
+::: figure fig:far-ring-force {fig=e1-10-ring-force width=1}
+Lực tác dụng lên một vòng đặt trên một cuộn dây xoay chiều \qty{50}{Hz} (tính toán). (a) Dòng điện $I_1$ trong cuộn dây, suất điện động $\mathcal{E}_2$ của vòng và dòng điện $I_2$ trong vòng, mỗi đại lượng tính theo đơn vị là đỉnh của nó. Độ tự cảm của vòng làm $I_2$ trễ so với $\mathcal{E}_2$, ở đây một góc $45^\circ$, tức \qty{2.5}{ms}. (b) Lực tác dụng lên vòng hướng ra xa cuộn dây, theo đơn vị là một lực $F_0$ phụ thuộc vào cuộn dây và vòng. Khi không có độ trễ, $\varphi = 0$, lực đẩy và lực hút bằng nhau, và lực trung bình bằng không. Với độ trễ $45^\circ$, cuộn dây đẩy trong ba phần tư mỗi chu kì, và lực trung bình là $0{,}25F_0$, hướng ra xa cuộn dây.
+:::
 
 ::: check chk:far-lenz
 1. Cực nam của một nam châm chuyển động ra xa một vòng dọc theo trục của nó, như trong @fig:far-lenz-grid(d). Nhìn từ phía nam châm, dòng điện trong vòng chạy cùng chiều hay ngược chiều kim đồng hồ?

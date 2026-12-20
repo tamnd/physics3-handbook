@@ -30,12 +30,16 @@ A real transformer loses some energy. The changing flux makes [eddy currents]{.i
 
 ## The grid
 
-Why carry the power at \qty{400}{kV}? A line delivers the power $P = VI$, and its resistance $R$ takes the power $I^2R = P^2R/V^2$. For the same power, ten times the voltage means a tenth of the current and a hundredth of the loss.
+Why carry the power at \qty{400}{kV}? A line delivers the power $P = VI$, and its resistance $R$ takes the power $I^2R = P^2R/V^2$. For the same power, ten times the voltage means a tenth of the current and a hundredth of the loss, @fig:far-loss-voltage.
 
 ::: estimate est:far-grid (Power lines at two voltages)
 A line of resistance $R = \qty{10}{\ohm}$, about $\qty{300}{km}$ of a thick aluminium cable, carries $P = \qty{500}{MW}$, the output of a large power station. At $V = \qty{400}{kV}$ the current is $I = P/V = \qty{1.25e3}{A}$, and the line takes
 $$ I^2R = (\qty{1.25e3}{A})^2 \times \qty{10}{\ohm} = \qty{16}{MW} , $$
 about three percent of the power. At $\qty{20}{kV}$, the voltage of the generator, the current would be 20 times as large and the loss 400 times as large, $\qty{6.3}{GW}$: more than the power that the line carries. The line cannot work at that voltage.
+:::
+
+::: figure fig:far-loss-voltage {fig=e1-10-loss-voltage width=0.8}
+The loss in the line of @est:far-grid, with $R = \qty{10}{\ohm}$ and $P = \qty{500}{MW}$, in percent of the power, against the voltage. Both scales are logarithmic. The loss $PR/V^2$ falls by a factor of 100 for each factor of 10 in the voltage. It is 3.1 percent at \qty{400}{kV}, 41 percent at \qty{110}{kV} and 1250 percent at \qty{20}{kV}. In the shaded band the formula gives a loss larger than the power, which no line can carry. The band starts at $V = \sqrt{PR} = \qty{71}{kV}$.
 :::
 
 So the [grid]{.idx key="power grid"} steps the voltage up at the power station and down again near the users, in several steps, @fig:far-grid. In the 1880s [Thomas Edison]{.idx key="Edison, Thomas"} built power networks with direct current at about \qty{110}{V}, which had to be near their users. Networks with AC and transformers, built by [George Westinghouse]{.idx key="Westinghouse, George"} with the patents of [Nikola Tesla]{.idx key="Tesla, Nikola"} and others, could send the power far, and by the 1890s AC had won. Today the longest lines carry direct current at voltages up to about \qty{1100}{kV}, which loses less in a long cable. At each end of such a line, electronic converters change AC to DC and back, and transformers still make the high voltage.

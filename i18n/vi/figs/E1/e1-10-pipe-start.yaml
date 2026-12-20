@@ -1,0 +1,5 @@
+# The labels of figs/E1/e1-10-pipe-start.py in Vietnamese.
+'free fall': 'rơi tự do'
+'(a)~speed': '(a)~tốc độ'
+'(b)~distance': '(b)~quãng đường'
+'Two graphs against the time t from 0 to 60 milliseconds after the magnet is let go. (a) The speed rises from 0 and levels off at the terminal speed of 0.109 metres per second. It reaches 63 percent of it at 11 milliseconds, while a free fall goes on along a steep straight line. (b) The distance fallen, in millimetres, curves up and then runs along a straight line that meets the time axis at 11 milliseconds. At 56 milliseconds the magnet has fallen 4.8 millimetres.': 'Hai đồ thị theo thời gian t từ 0 đến 60 mili giây sau khi thả nam châm. (a) Tốc độ tăng từ 0 và tiến tới tốc độ giới hạn 0,109 mét trên giây. Nó đạt 63 phần trăm tốc độ đó tại 11 mili giây, trong khi một vật rơi tự do đi tiếp theo một đường thẳng dốc. (b) Quãng đường rơi, tính bằng milimét, cong lên rồi chạy theo một đường thẳng cắt trục thời gian tại 11 mili giây. Tại 56 mili giây nam châm đã rơi được 4,8 milimét.'
