@@ -9,6 +9,7 @@ budget: 758
 prerequisites: [M1]
 math3: [N2]
 units: SI
+lean_lib: E1
 status: draft  # an open reference is R010, a warning; the field goes at the minor release of E1
 chapters:
   - 01-charge

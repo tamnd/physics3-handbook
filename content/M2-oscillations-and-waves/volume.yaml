@@ -10,7 +10,7 @@ prerequisites: [M1]
 math3: [A1]
 units: SI
 status: draft
-# lean_lib: M2 waits until physics3-lean exports lean/book.json (phb check gives L005 without it).
+lean_lib: M2
 chapters:
   - 01-harmonic-oscillator
   - 02-damping
