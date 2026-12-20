@@ -1,0 +1,182 @@
+{
+  "tone_sample_rate_Hz": 1024,
+  "tone_samples": 1024,
+  "resolution_Hz": 1,
+  "fft_against_dft": 7.647499869036501e-13,
+  "inverse_error": 3.3312749931897588e-15,
+  "parseval_error": 2.1094237467877974e-15,
+  "on_bin_peak": 0.9999999999999992,
+  "on_bin_largest_other": 1.2663554185236873e-14,
+  "off_bin_peak_rect": 0.638304782288351,
+  "off_bin_peak_hann": 0.8488263954008729,
+  "leakage_20_bins_rect": 0.017892991036194104,
+  "leakage_20_bins_hann": 0.00004306582552622149,
+  "alias_sample_rate_Hz": 400,
+  "alias_max_error_Hz": 0,
+  "alias_of_300_Hz": 100,
+  "cos_f_against_fs_minus_f": 3.7281289166912757e-13,
+  "burst_cycles": [
+    3,
+    10,
+    30
+  ],
+  "burst_length_s": [
+    0.03,
+    0.1,
+    0.3
+  ],
+  "burst_first_zero_Hz": [
+    33.33333333332075,
+    10.00000000001603,
+    3.333333333333343
+  ],
+  "burst_length_times_zero": [
+    0.9999999999996225,
+    1.000000000001603,
+    1.0000000000000029
+  ],
+  "decay_gamma_per_s": 2,
+  "decay_fwhm_Hz": 0.636621817594559,
+  "decay_fwhm_exact_Hz": 0.6366197723675814,
+  "decay_q": 157.07912804158136,
+  "tide_file": "../data/M1/boston-tide-2025/extract/hourly.csv",
+  "tide_hours": 744,
+  "tide_mean_m": 0.07158736559139785,
+  "tide_resolution_cpd": 0.03225806451612903,
+  "tide_parseval_error": 2.220446049250313e-15,
+  "tide_peaks": [
+    {
+      "window": "rect",
+      "f_cpd": 0.9297885840940567,
+      "period_h": 25.812319499904913,
+      "amplitude_m": 0.1375595306228471,
+      "constituent": "O1",
+      "constituent_f_cpd": 0.9295357,
+      "constituent_period_h": 25.819341849914963
+    },
+    {
+      "window": "rect",
+      "f_cpd": 1.00070915785016,
+      "period_h": 23.98299227275945,
+      "amplitude_m": 0.1905881196072175,
+      "constituent": "K1",
+      "constituent_f_cpd": 1.0027379,
+      "constituent_period_h": 23.934469815093255
+    },
+    {
+      "window": "rect",
+      "f_cpd": 1.8209233921582406,
+      "period_h": 13.180126140042672,
+      "amplitude_m": 0.13663481768924224,
+      "constituent": "",
+      "constituent_f_cpd": 0,
+      "constituent_period_h": 0
+    },
+    {
+      "window": "rect",
+      "f_cpd": 1.853206216505309,
+      "period_h": 12.95052854142595,
+      "amplitude_m": 0.1594012770157853,
+      "constituent": "",
+      "constituent_f_cpd": 0,
+      "constituent_period_h": 0
+    },
+    {
+      "window": "rect",
+      "f_cpd": 1.8869120861086073,
+      "period_h": 12.719193531424867,
+      "amplitude_m": 0.3408415344072917,
+      "constituent": "N2",
+      "constituent_f_cpd": 1.895982,
+      "constituent_period_h": 12.658348022291351
+    },
+    {
+      "window": "rect",
+      "f_cpd": 1.9315521856350752,
+      "period_h": 12.425240269710361,
+      "amplitude_m": 1.3334128948206008,
+      "constituent": "M2",
+      "constituent_f_cpd": 1.9322736,
+      "constituent_period_h": 12.420601306150433
+    },
+    {
+      "window": "rect",
+      "f_cpd": 1.9756433252984464,
+      "period_h": 12.147941732536408,
+      "amplitude_m": 0.23759074257082521,
+      "constituent": "",
+      "constituent_f_cpd": 0,
+      "constituent_period_h": 0
+    },
+    {
+      "window": "rect",
+      "f_cpd": 2.008824477539707,
+      "period_h": 11.947285722739611,
+      "amplitude_m": 0.332193899225514,
+      "constituent": "S2",
+      "constituent_f_cpd": 2,
+      "constituent_period_h": 12
+    },
+    {
+      "window": "rect",
+      "f_cpd": 2.044586304393838,
+      "period_h": 11.73831593629662,
+      "amplitude_m": 0.16929200309588413,
+      "constituent": "",
+      "constituent_f_cpd": 0,
+      "constituent_period_h": 0
+    },
+    {
+      "window": "rect",
+      "f_cpd": 2.07725224724114,
+      "period_h": 11.553724412562367,
+      "amplitude_m": 0.12852344389179682,
+      "constituent": "",
+      "constituent_f_cpd": 0,
+      "constituent_period_h": 0
+    },
+    {
+      "window": "rect",
+      "f_cpd": 2.1097298769787938,
+      "period_h": 11.375863925465582,
+      "amplitude_m": 0.10025569443151006,
+      "constituent": "",
+      "constituent_f_cpd": 0,
+      "constituent_period_h": 0
+    },
+    {
+      "window": "hann",
+      "f_cpd": 0.9340742301723852,
+      "period_h": 25.69388944128215,
+      "amplitude_m": 0.13179985381162915,
+      "constituent": "O1",
+      "constituent_f_cpd": 0.9295357,
+      "constituent_period_h": 25.819341849914963
+    },
+    {
+      "window": "hann",
+      "f_cpd": 1.0007775272670856,
+      "period_h": 23.981353843485063,
+      "amplitude_m": 0.18107038423639168,
+      "constituent": "K1",
+      "constituent_f_cpd": 1.0027379,
+      "constituent_period_h": 23.934469815093255
+    },
+    {
+      "window": "hann",
+      "f_cpd": 1.9318275730890873,
+      "period_h": 12.423469016762619,
+      "amplitude_m": 1.3348122197931804,
+      "constituent": "M2",
+      "constituent_f_cpd": 1.9322736,
+      "constituent_period_h": 12.420601306150433
+    }
+  ],
+  "tide_rect_at_constituents_m": [
+    0.1375492896590238,
+    0.18927183857562835,
+    0.24611853731228575,
+    1.3322946127630981,
+    0.24834634851568396
+  ]
+}
