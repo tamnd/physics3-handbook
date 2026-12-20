@@ -1,7 +1,7 @@
 ---
 title: Tỉ số của các đơn vị
 source: content/E1-electricity-and-magnetism/12-maxwell-equations/05-mxw-weber-kohlrausch.md
-source_hash: "2460fb6c"
+source_hash: "17ea9583"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -10,7 +10,11 @@ Các phương trình Maxwell chứa hai hằng số. $\varepsilon_0$ đến từ
 
 ## Hai cách đo một điện tích
 
-Vào những năm 1850, người ta có hai cách đo một điện tích. Cách thứ nhất dùng lực giữa các điện tích đứng yên, như ở Chương 1. Đơn vị tĩnh điện của điện tích là điện tích đẩy một điện tích bằng nó ở cách \qty{1}{mm} với một đơn vị lực. Cách thứ hai dùng tác dụng từ của một điện tích chuyển động. Đơn vị từ của dòng điện được xác định bằng lực mà dòng điện tạo ra, và một dòng điện một đơn vị từ chạy trong \qty{1}{s} mang một đơn vị từ của điện tích. [Weber]{.idx key="Weber, Wilhelm"} và [Kohlrausch]{.idx key="Kohlrausch, Rudolf"} hỏi một đơn vị từ của điện tích chứa bao nhiêu [đơn vị tĩnh điện]{.idx}.
+Vào những năm 1850, người ta có hai cách đo một điện tích. Cách thứ nhất dùng lực giữa các điện tích đứng yên, như ở Chương 1. Đơn vị tĩnh điện của điện tích là điện tích đẩy một điện tích bằng nó ở cách \qty{1}{mm} với một đơn vị lực. Cách thứ hai dùng tác dụng từ của một điện tích chuyển động. Đơn vị từ của dòng điện được xác định bằng lực mà dòng điện tạo ra, và một dòng điện một đơn vị từ chạy trong \qty{1}{s} mang một đơn vị từ của điện tích. @fig:mxw-two-units cho thấy hai cách này. [Weber]{.idx key="Weber, Wilhelm"} và [Kohlrausch]{.idx key="Kohlrausch, Rudolf"} hỏi một đơn vị từ của điện tích chứa bao nhiêu [đơn vị tĩnh điện]{.idx}.
+
+::: figure fig:mxw-two-units {fig=e1-12-two-units width=1}
+Một điện tích, hai đơn vị. (a) Đứng yên: hai điện tích bằng nhau ở khoảng cách $r$ đẩy nhau, và lực xác định đơn vị tĩnh điện. (b) Chuyển động: hai dây dẫn có dòng điện bằng nhau hút nhau, lực xác định đơn vị từ của dòng điện, và điện tích chạy qua trong thời gian $t$ là $q_\mathrm{m} = I_\mathrm{m}t$.
+:::
 
 ::: derivation der:mxw-units-ratio (Tỉ số của hai đơn vị là một tốc độ)
 Trong SI, hai điện tích $q$ ở khoảng cách $r$ đẩy nhau với lực $F = q^2/(4\pi\varepsilon_0 r^2)$. Hệ tĩnh điện viết cùng lực đó là $F = q_\mathrm{s}^2/r^2$, không có hằng số. Vậy con số đo điện tích trong hệ đó là
@@ -71,7 +75,11 @@ Năm 1861, Maxwell thấy rằng sóng trong mô hình trường của ông sẽ
 | Ánh sáng, Foucault, 1862 | 298 000 000 |
 | Tỉ số của các đơn vị, Weber và Kohlrausch, 1856 | 310 740 000 |
 
-Ông viết về phép đo điện: "Ánh sáng chỉ được dùng trong thí nghiệm để nhìn các dụng cụ." Hai loại phép đo khớp với nhau tốt như các phép đo ánh sáng khớp với nhau. Maxwell rút ra kết luận: "ánh sáng là một nhiễu loạn điện từ lan truyền qua trường theo các định luật điện từ." Chương 13 làm cho điều này chính xác.
+Ông viết về phép đo điện: "Ánh sáng chỉ được dùng trong thí nghiệm để nhìn các dụng cụ." Hai loại phép đo khớp với nhau tốt như các phép đo ánh sáng khớp với nhau (@fig:mxw-maxwell-1865). Maxwell rút ra kết luận: "ánh sáng là một nhiễu loạn điện từ lan truyền qua trường theo các định luật điện từ." Chương 13 làm cho điều này chính xác.
+
+::: figure fig:mxw-maxwell-1865 {fig=e1-12-maxwell-1865 width=0.8}
+Bảng trong bài báo năm 1865 của Maxwell, vẽ thành đồ thị. Ba phép đo ánh sáng trải rộng khoảng 6 phần trăm, và tỉ số các đơn vị của Weber và Kohlrausch nằm giữa chúng. Bảng không cho độ bất định; thanh sai số trên tỉ số là sai số chuẩn của năm lần đo (@fig:mxw-wk-runs). Đường nét đứt là giá trị chính xác ngày nay của $c$.
+:::
 
 Sau Maxwell, cả hai loại phép đo tiếp tục, và @fig:mxw-c-history theo dõi chúng. Ánh sáng được đo thời gian trên một quãng đường đã biết, bằng một bánh xe răng cưa rồi bằng các gương quay [@fizeau1849; @foucault1862; @michelson1880; @michelson1935]. Tỉ số của các đơn vị được đo bằng các tụ điện có điện dung tính được từ hình dạng của chúng [@rosa1907]. Sau năm 1945, các phương pháp vi sóng thay thế [@essen1950; @froome1958]. Năm 1972, tần số và bước sóng của một tia laser được đo riêng, cho $c$ với độ chính xác bốn phần tỉ [@evenson1972]. Khi đó giá trị tốt nhất bị giới hạn bởi chính [mét]{.idx key="mét!định nghĩa của"}. Vì vậy năm 1983 mét được định nghĩa từ giây và tốc độ ánh sáng, và $c = \qty{299792458}{m/s}$ trở thành chính xác [@cgpm1983].
 

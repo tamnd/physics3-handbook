@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="277.36pt" height="150.11pt" viewBox="0 0 277.36 150.11">
 <!-- figure e1-12-b-profile from figs/E1/e1-12-b-profile.py, function b_profile; fig:mxw-b-profile -->
-<metadata id="m3-figure">{"name": "e1-12-b-profile", "source": "figs/E1/e1-12-b-profile.py", "function": "b_profile", "labels": ["fig:mxw-b-profile"], "sha256": "12e17b871215b5d0a56e9151be04ba1a7a49f41fc70c93f7ad5e7886208f4885", "alt": "A graph of the magnetic field in the middle plane of a charging capacitor against the distance from the axis, in units of the radius of the plates. The field rises in a straight line from zero at the axis to 1 at the edge of the plates, then falls as one over r. A dashed curve, the field of the wire, is above it inside and joins it outside. Dots mark P1 at half the radius and P2 at twice the radius, both with the field one half."}</metadata>
+<metadata id="m3-figure">{"name": "e1-12-b-profile", "source": "figs/E1/e1-12-b-profile.py", "function": "b_profile", "labels": ["fig:mxw-b-profile"], "sha256": "4cf4b7f2dbbfb1631651488eca37d683c6d1562c5d6baa082eb81bf6612791aa", "alt": "A graph of the magnetic field in the middle plane of a charging capacitor against the distance from the axis, in units of the radius of the plates. The field rises in a straight line from zero at the axis to 1 at the edge of the plates, then falls as one over r. A dashed curve, the field of the wire, is above it inside and joins it outside. Dots mark P1 at half the radius and P2 at twice the radius, both with the field one half."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

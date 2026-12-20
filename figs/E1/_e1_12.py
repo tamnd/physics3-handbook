@@ -96,3 +96,55 @@ def arrow_field(c, f, xs, ys, scale, color="ink", skip=None):
                 continue
             c.arrow((x - scale * u / 2, y - scale * v / 2), (x + scale * u / 2, y + scale * v / 2), color=color,
                     width=style.CTRL)
+
+
+def box(c, center, w, h, lines, color="ink", tone=0.9, gap=0.17, size="footnotesize"):
+    """A box with round corners at center, w by h, holding lines of text from top to bottom. Each line is a pair
+    (kind, words): kind "math" for a formula, "text" for words."""
+    x, y = center
+    c.rounded_rect(x - w / 2, y - h / 2, x + w / 2, y + h / 2, 0.06, color=color, width=style.CTRL,
+                   fill=tint("muted" if color == "ink" else color, tone))
+    y0 = y + gap * (len(lines) - 1) / 2
+    for k, (kind, words) in enumerate(lines):
+        p = (x, y0 - k * gap)
+        if kind == "math":
+            c.label(p, words, pos="center", size=size)
+        else:
+            c.text(p, words, size=size)
+
+
+def blob(center, r, wobble=0.1, n=3, turn=0.0, m=181):
+    """The points of a closed curve round center: the radius r(1 + wobble cos(n t + turn)), anticlockwise."""
+    t = np.linspace(0, 2 * math.pi, m)
+    rr = r * (1 + wobble * np.cos(n * t + turn))
+    return np.stack([center[0] + rr * np.cos(t), center[1] + rr * np.sin(t)], axis=1)
+
+
+def outward_normal(pts, i):
+    """The unit outward normal at the point i of an anticlockwise closed curve."""
+    d = pts[(i + 1) % (len(pts) - 1)] - pts[i - 1]
+    nrm = np.array([d[1], -d[0]])
+    return nrm / np.hypot(*nrm)
+
+
+def hloop(c, center, r, k=0.35, color="ink", width=style.VECTOR, dash="solid", back_dash=None, fill=None):
+    """A horizontal circle of radius r seen from a little above: an ellipse with the vertical semi-axis k r. The
+    back half (above the centre) can have its own dash; fill shades the inside."""
+    x, y = center
+    if fill:
+        t = np.linspace(0, 2 * math.pi, 121)
+        c.path(np.stack([x + r * np.cos(t), y + k * r * np.sin(t)], axis=1), color=fill, width=0.1, closed=True,
+               fill=tint(fill, 0.82))
+    t = np.linspace(math.pi, 2 * math.pi, 61)
+    c.path(np.stack([x + r * np.cos(t), y + k * r * np.sin(t)], axis=1), color=color, width=width, dash=dash)
+    t = np.linspace(0, math.pi, 61)
+    c.path(np.stack([x + r * np.cos(t), y + k * r * np.sin(t)], axis=1), color=color, width=width,
+           dash=back_dash or dash)
+
+
+def hloop_arrow(c, center, r, angle, k=0.35, ccw=True, color="ink", width=style.VECTOR, span=16):
+    """An arrow head on the ellipse of hloop at the angle (degrees), anticlockwise as seen from above when ccw."""
+    a0, a1 = (angle - span / 2, angle + span / 2) if ccw else (angle + span / 2, angle - span / 2)
+    t = np.radians(np.linspace(a0, a1, 8))
+    pts = np.stack([center[0] + r * np.cos(t), center[1] + k * r * np.sin(t)], axis=1)
+    c.path(pts, color=color, width=width, arrow="->")

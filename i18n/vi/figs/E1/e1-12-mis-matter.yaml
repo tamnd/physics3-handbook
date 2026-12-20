@@ -1,0 +1,6 @@
+# The labels of figs/E1/e1-12-mis-matter.py in Vietnamese.
+'the laws: every material': 'các định luật: mọi vật liệu'
+'the model: one material': 'mô hình: một vật liệu'
+the fields E and B: các trường E và B
+? 'A diagram of three boxes. The left box, the laws for every material, lists the four equations in matter: the divergence of D is the free charge density, the divergence of B is zero, the curl of E is minus the rate of change of B, and the curl of H is the free current density plus the rate of change of D. The right box, the model for one material, lists D equal to kappa epsilon nought E, B equal to mu r mu nought H, and J free equal to sigma E. Arrows from both boxes lead to a third box below: the fields E and B.'
+: 'Một sơ đồ gồm ba hộp. Hộp bên trái, các định luật cho mọi vật liệu, ghi bốn phương trình trong vật chất: divergence của D bằng mật độ điện tích tự do, divergence của B bằng không, rôta của E bằng trừ tốc độ biến thiên của B, và rôta của H bằng mật độ dòng điện tự do cộng tốc độ biến thiên của D. Hộp bên phải, mô hình cho một vật liệu, ghi D bằng kappa epsilon không E, B bằng muy r muy không H, và J tự do bằng sigma E. Các mũi tên từ cả hai hộp dẫn tới hộp thứ ba ở dưới: các trường E và B.'

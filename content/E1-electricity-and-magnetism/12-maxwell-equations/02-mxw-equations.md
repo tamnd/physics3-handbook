@@ -26,7 +26,27 @@ $$ \oint_C \mathbf{B}\cdot\mathrm{d}\boldsymbol{\ell} = \mu_0 I_\text{enc} + \mu
 The four equations as pictures. (a) Gauss's law: field lines of $\mathbf{E}$ leave a closed surface round a positive charge. (b) No magnetic charge: the lines of $\mathbf{B}$ of a bar magnet are closed, and as many enter a closed surface as leave it. (c) Faraday's law: a magnetic field that grows makes an electric field that circles it, in the direction of the minus sign. (d) The Ampère-Maxwell law: a current, or an electric field that grows, makes a magnetic field that circles it. On the site each picture is a tab with its equation and the experiment that tests it.
 :::
 
+For the two laws of closed surfaces only what is inside counts. In @fig:mxw-gauss-surface (a) each line of $\mathbf{E}$ from the charge crosses the surface once, outward. In (b) the charge is outside: each line that enters the surface also leaves it, and the flux is zero. Lines of $\mathbf{B}$ have no ends, so every line of $\mathbf{B}$ is of the second kind, wherever the surface is (@fig:mxw-no-monopole).
+
+::: figure fig:mxw-gauss-surface {fig=e1-12-gauss-surface width=1}
+Gauss's law on a closed surface $S$ of any shape, with its outward normals $\mathrm{d}\mathbf{A}$. (a) The charge is inside: every line of $\mathbf{E}$ leaves through $S$, and the flux is $Q/\varepsilon_0$. (b) The charge is outside: each line that crosses $S$ goes in once and out once, and the flux is zero.
+:::
+
+::: figure fig:mxw-no-monopole {fig=e1-12-no-monopole width=1}
+No magnetic charge. (a) The lines of $\mathbf{B}$ round a wire are closed circles. Each circle that enters the closed surface $S$ also leaves it, so the flux out of $S$ is zero. (b) A magnetic charge would send lines of $\mathbf{B}$ out through every closed surface round it. None has been found.
+:::
+
 The minus sign in (c) and the plus sign in (d) differ. A growing $\mathbf{B}$ makes an $\mathbf{E}$ that circles it in the left-hand sense, as Lenz's law of Chapter 10 says. A growing $\mathbf{E}$ makes a $\mathbf{B}$ that circles it in the right-hand sense, like the field of a current in the same direction. Chapter 13 shows that this difference in sign is what makes the fields travel as a wave.
+
+@fig:mxw-faraday-loop and @fig:mxw-ampere-loop draw the two laws of loops in space. The normal $\hat{\mathbf{n}}$ of the surface goes with the direction round $C$ by the right-hand rule. Any surface with the edge $C$ gives the same flux of $\mathbf{B}$: a flat surface and a bag on $C$ close a region, and by the second law no flux of $\mathbf{B}$ leaves it. For the Ampère-Maxwell law, @eq:mxw-same-sum gives the same freedom to the sum of the current and the displacement current.
+
+::: figure fig:mxw-faraday-loop {fig=e1-12-faraday-loop width=1}
+Faraday's law on a loop $C$, seen from a little above. A uniform $\mathbf{B}$ points up and grows, and $\mathbf{E}$ goes round $C$ against the direction of the right-hand rule: the minus sign. (a) A flat surface on $C$, with its normal $\hat{\mathbf{n}}$. (b) A bag on the same $C$: the same lines of $\mathbf{B}$ cross it, so the flux is the same.
+:::
+
+::: figure fig:mxw-ampere-loop {fig=e1-12-ampere-loop width=1}
+The Ampère-Maxwell law on a loop $C$ with a flat surface. (a) A current $I$ goes up through the surface, and $\mathbf{B}$ goes round $C$ by the right-hand rule. (b) No current, but a growing $\mathbf{E}$ points up through the surface, and $\mathbf{B}$ goes round $C$ in the same sense: the plus sign of the law.
+:::
 
 The fields act on charges through the Lorentz force (@law:mag-lorentz). A charge $q$ with the velocity $\mathbf{v}$ feels
 $$ \mathbf{F} = q(\mathbf{E} + \mathbf{v}\times\mathbf{B}) . $$ {#eq:mxw-lorentz}

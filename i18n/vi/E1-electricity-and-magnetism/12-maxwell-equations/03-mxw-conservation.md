@@ -1,7 +1,7 @@
 ---
 title: Những gì các phương trình chứa đựng
 source: content/E1-electricity-and-magnetism/12-maxwell-equations/03-mxw-conservation.md
-source_hash: "e40593cd"
+source_hash: "85d8f096"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -65,7 +65,11 @@ Hãy đếm các phương trình. Hai phương trình rôta cho biết $\mathbf{
 - Lấy divergence của định luật Faraday. Vế trái bằng không theo @eq:mxw-div-curl, nên $\partial(\nabla\cdot\mathbf{B})/\partial t = 0$. Nếu $\nabla\cdot\mathbf{B} = 0$ tại một thời điểm, nó vẫn bằng không về sau.
 - Lấy divergence của định luật Ampère-Maxwell và dùng @eq:mxw-continuity: $\partial(\nabla\cdot\mathbf{E} - \rho/\varepsilon_0)/\partial t = 0$. Nếu định luật Gauss đúng tại một thời điểm và điện tích được bảo toàn, thì định luật Gauss đúng tại mọi thời điểm.
 
-Vậy hai phương trình divergence là các điều kiện ban đầu, còn hai phương trình rôta đưa các trường tiến lên theo thời gian. Sáu thành phần của $\mathbf{E}$ và $\mathbf{B}$ có sáu phương trình chuyển động, là các thành phần của hai phương trình rôta, giống như một hệ cơ học có sáu tọa độ có sáu phương trình Newton. Đây là cách máy tính giải các phương trình: nó cho hai phương trình rôta tiến từng bước theo thời gian, và khi đó các phương trình divergence tự chúng vẫn đúng.
+Vậy hai phương trình divergence là các điều kiện ban đầu, còn hai phương trình rôta đưa các trường tiến lên theo thời gian. Sáu thành phần của $\mathbf{E}$ và $\mathbf{B}$ có sáu phương trình chuyển động, là các thành phần của hai phương trình rôta, giống như một hệ cơ học có sáu tọa độ có sáu phương trình Newton. Đây là cách máy tính giải các phương trình: nó cho hai phương trình rôta tiến từng bước theo thời gian, và khi đó các phương trình divergence tự chúng vẫn đúng, như @fig:mxw-steps cho thấy.
+
+::: figure fig:mxw-steps {fig=e1-12-steps width=1}
+Vai trò của bốn phương trình. Lúc bắt đầu $t_0$, các trường phải thỏa mãn hai phương trình divergence. Hai phương trình rôta cho tốc độ biến thiên của $\mathbf{E}$ và $\mathbf{B}$, và đưa các trường tới $t_1$ và $t_2$. Nếu điện tích được bảo toàn, các phương trình divergence vẫn đúng ở mỗi thời điểm sau đó.
+:::
 
 ## Khi không có điện tích: $\mathbf{E}$ và $\mathbf{B}$ gần như như nhau
 

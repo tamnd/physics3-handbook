@@ -1,7 +1,7 @@
 ---
 title: Dòng điện dịch
 source: content/E1-electricity-and-magnetism/12-maxwell-equations/01-mxw-displacement.md
-source_hash: "e140a495"
+source_hash: "092c2b83"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -113,6 +113,12 @@ $$ B = \frac{\mu_0 I_d}{2\pi R} = \frac{\const[3]{mu_0} \times \qty{0.99e-3}{A}}
 *Kiểm tra đơn vị.* $\mathrm{N/A^2} \times \mathrm{A}/\mathrm{m} = \mathrm{N/(A\,m)} = \mathrm{T}$.
 
 Từ trường của Trái Đất, khoảng \qty{50}{\mu T}, lớn hơn 25 000 lần. Từ trường ở mép không phụ thuộc vào khe: nó là từ trường của dòng điện trong dây ở cùng khoảng cách.
+:::
+
+Một mạch điện thực không giữ tốc độ này cố định. Hãy nạp tụ điện của @ex:mxw-one-nanofarad từ một pin \qty{10}{V} qua một điện trở \qty{10}{k\ohm}. Hằng số thời gian là $\tau = \qty{10}{k\ohm} \times \qty{0.99}{nF} = \qty{9.9}{\mu s}$, và hiệu điện thế bắt đầu tăng với tốc độ $\qty{10}{V}/\qty{9.9}{\mu s} = \qty{1.0e6}{V/s}$, đúng tốc độ của ví dụ. @fig:mxw-rc cho thấy dòng điện dịch trong khe bằng dòng điện trong dây ở mọi thời điểm. Cả hai giảm về không khi tụ điện đầy, và từ trường giữa hai bản giảm theo chúng.
+
+::: figure fig:mxw-rc {fig=e1-12-rc width=1}
+Tụ điện của @ex:mxw-one-nanofarad, được nạp từ một pin qua một điện trở. (a) Tiếp tuyến nét đứt ở lúc bắt đầu đạt tới hiệu điện thế của pin sau một hằng số thời gian $\tau$. (b) Hãy nhìn các vòng tròn: dòng điện dịch $C\,\mathrm{d}V/\mathrm{d}t$ trong khe nằm trên đường cong của dòng điện trong dây ở mọi thời điểm, và cả hai cùng giảm.
 :::
 
 Từ trường này nhỏ, nên khó kiểm tra trực tiếp.

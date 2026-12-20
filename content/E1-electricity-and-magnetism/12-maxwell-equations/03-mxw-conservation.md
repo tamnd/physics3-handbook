@@ -61,7 +61,11 @@ Count the equations. The two curl equations tell how $\mathbf{E}$ and $\mathbf{B
 - Take the divergence of Faraday's law. The left side is zero by @eq:mxw-div-curl, so $\partial(\nabla\cdot\mathbf{B})/\partial t = 0$. If $\nabla\cdot\mathbf{B} = 0$ at one time, it stays zero.
 - Take the divergence of the Ampère-Maxwell law and use @eq:mxw-continuity: $\partial(\nabla\cdot\mathbf{E} - \rho/\varepsilon_0)/\partial t = 0$. If Gauss's law holds at one time and charge is conserved, Gauss's law holds at all times.
 
-So the two divergence equations are conditions on the start, and the two curl equations carry the fields forward. The six components of $\mathbf{E}$ and $\mathbf{B}$ have six equations of motion, the components of the two curl equations, as a mechanical system with six coordinates has six equations of Newton. This is how a computer solves the equations: it steps the two curl equations forward in time, and the divergence equations then stay true by themselves.
+So the two divergence equations are conditions on the start, and the two curl equations carry the fields forward. The six components of $\mathbf{E}$ and $\mathbf{B}$ have six equations of motion, the components of the two curl equations, as a mechanical system with six coordinates has six equations of Newton. This is how a computer solves the equations: it steps the two curl equations forward in time, and the divergence equations then stay true by themselves, as @fig:mxw-steps shows.
+
+::: figure fig:mxw-steps {fig=e1-12-steps width=1}
+The roles of the four equations. At the start $t_0$ the fields must meet the two divergence equations. The two curl equations give the rates of change of $\mathbf{E}$ and $\mathbf{B}$ and carry the fields to $t_1$ and $t_2$. If charge is conserved, the divergence equations stay true at each later time.
+:::
 
 ## Without charges: $\mathbf{E}$ and $\mathbf{B}$ almost alike
 

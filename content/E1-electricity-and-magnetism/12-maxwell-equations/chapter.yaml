@@ -1,7 +1,7 @@
 title: Maxwell's equations
-budget: 24
+budget: 62
 concepts: [displacement-current, ampere-maxwell-law, maxwells-equations, polarization-current]
-figures: [e1-12-opening, e1-12-predict, e1-12-closed, e1-12-cup, e1-12-charging, e1-12-b-profile, e1-12-ratio, e1-12-four, e1-12-curl, e1-12-evidence, e1-12-continuity, e1-12-leaking, e1-12-exr-closed-plate, e1-12-exr-fields, e1-12-exr-wire-end, e1-12-pol-current, e1-12-d-and-e, e1-12-leaky, e1-12-wk-apparatus, e1-12-wk-runs, e1-12-c-history, e1-12-lab-budget, e1-12-exr-dielectric, e1-12-exr-bound, e1-12-exr-leaky]
+figures: [e1-12-opening, e1-12-predict, e1-12-closed, e1-12-cup, e1-12-charging, e1-12-b-profile, e1-12-ratio, e1-12-four, e1-12-curl, e1-12-evidence, e1-12-continuity, e1-12-leaking, e1-12-exr-closed-plate, e1-12-exr-fields, e1-12-exr-wire-end, e1-12-pol-current, e1-12-d-and-e, e1-12-leaky, e1-12-wk-apparatus, e1-12-wk-runs, e1-12-c-history, e1-12-lab-budget, e1-12-exr-dielectric, e1-12-exr-bound, e1-12-exr-leaky, e1-12-rc, e1-12-gauss-surface, e1-12-no-monopole, e1-12-faraday-loop, e1-12-ampere-loop, e1-12-steps, e1-12-bound-density, e1-12-mag-current, e1-12-two-units, e1-12-maxwell-1865, e1-12-lab-setup, e1-12-squares, e1-12-mis-charges, e1-12-mis-everywhere, e1-12-mis-matter, e1-12-mis-independent, e1-12-mis-c-defined]
 sims: []
 data: [weber-kohlrausch1856]
 sources: [maxwell1865, bartlett1985, cabrera1982, purcell2013, griffiths2017, feynman1964, weber1856, assis2003, fizeau1849, foucault1862, michelson1880, rosa1907, michelson1935, essen1950, froome1958, evenson1972, cgpm1983]
