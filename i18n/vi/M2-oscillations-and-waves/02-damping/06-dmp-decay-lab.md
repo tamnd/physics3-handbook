@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: một con lắc trong không khí và trong nước"
 source: content/M2-oscillations-and-waves/02-damping/06-dmp-decay-lab.md
-source_hash: "3dd016fc"
+source_hash: "219e59d5"
 translator: agent
 reviewed_by: ""
 ---
@@ -63,7 +63,7 @@ Một trăm lần đưa kéo dài \qty{200.61}{s}, nên $T = \qty{2.006}{s}$, ch
 Số đo mô phỏng của bài thực hành, không phải một phép đo. (a) Biên độ của chai trong không khí ở mỗi cực đại trong 101 cực đại ở phía thả. (b) Biên độ của chai trong nước ở mỗi điểm quay đầu trong 13 điểm, ở cả hai phía. Chú ý các thang thời gian khác nhau.
 :::
 
-Cả 101 điểm của lần chạy trong không khí, khớp bằng một đường thẳng $\ln A$ theo $t$, cho hệ số góc $\qty{-2.544e-3}{1/s}$, với sai số chuẩn $\qty{0.012e-3}{1/s}$. Mỗi điểm có trọng số theo sai số riêng của nó, $0{,}8/A$ trong $\ln A$. Theo @eq:dmp-underdamped, hệ số góc là $-\gamma/2$, nên $\gamma = \qty{5.09e-3}{1/s}$. Với $\omega_0 = 2\pi/T = \qty{3.132}{rad/s}$, @eq:dmp-q cho
+Cả 101 điểm của lần chạy trong không khí, khớp bằng một đường thẳng $\ln A$ theo $t$ trên @fig:dmp-lab-air (a), cho hệ số góc $\qty{-2.544e-3}{1/s}$, với sai số chuẩn $\qty{0.012e-3}{1/s}$. Mỗi điểm có trọng số theo sai số riêng của nó, $0{,}8/A$ trong $\ln A$. Theo @eq:dmp-underdamped, hệ số góc là $-\gamma/2$, nên $\gamma = \qty{5.09e-3}{1/s}$. Với $\omega_0 = 2\pi/T = \qty{3.132}{rad/s}$, @eq:dmp-q cho
 $$ Q = \frac{\omega_0}{\gamma} = \frac{\qty{3.132}{rad/s}}{\qty{5.09e-3}{1/s}} \approx 620 . $$
 Năng lượng giảm còn $1/e$ trong $\tau = 1/\gamma = \qty{196}{s}$, khoảng 100 lần đưa. Con lắc mất 1 % năng lượng trong mỗi lần đưa.
 

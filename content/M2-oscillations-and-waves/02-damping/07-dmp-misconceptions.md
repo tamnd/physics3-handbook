@@ -4,8 +4,8 @@ title: Misconceptions
 
 Five wrong ideas about damping are common, also among students who can solve the problems of this chapter. Each one below comes with the evidence against it.
 
-::: misconception mis:dmp-period-changes (Damping changes the period a lot)
-Damping makes the swings smaller, but it hardly makes them slower. By @eq:dmp-shift the period grows only by the fraction $1/8Q^2$: 0.1 percent for $Q = 10$, and 3 percent even for $Q = 2$ (@sec:dmp-equation). Dry friction does not change the period at all, because each half swing is half a cycle of the free oscillator (@sec:dmp-friction-laws). The period changes a lot only close to critical damping, where there are hardly any swings to time. In the lab of @sec:dmp-decay-lab the period in water is 80 percent longer than in air, but the cause is the buoyancy and the added mass of the water. The damping adds only about half a percent.
+::: misconception mis:dmp-period-changes (Damping makes the period much longer)
+Damping makes the swings smaller, but it hardly makes them slower. By @eq:dmp-shift the period grows only by the fraction $1/8Q^2$: 0.1 percent for $Q = 10$, and 3 percent even for $Q = 2$ (@sec:dmp-equation). Dry friction does not change the period at all, because each half swing is half a cycle of the free oscillator (@sec:dmp-friction-laws). The period grows by much only close to critical damping, where there are hardly any swings to time. In the lab of @sec:dmp-decay-lab the period in water is 80 percent longer than in air, but the cause is the buoyancy and the added mass of the water. The damping adds only about half a percent.
 :::
 
 ::: misconception mis:dmp-heavy-bob (A heavier bob stops sooner because it has more friction)

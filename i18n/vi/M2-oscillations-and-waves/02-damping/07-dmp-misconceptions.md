@@ -1,15 +1,15 @@
 ---
 title: Các quan niệm sai
 source: content/M2-oscillations-and-waves/02-damping/07-dmp-misconceptions.md
-source_hash: "d48441bf"
+source_hash: "8d1bd5ea"
 translator: agent
 reviewed_by: ""
 ---
 
 Có năm quan niệm sai về sự tắt dần hay gặp, cả ở những học sinh giải được các bài tập của chương này. Mỗi quan niệm dưới đây đi kèm bằng chứng chống lại nó.
 
-::: misconception mis:dmp-period-changes (Sự tắt dần làm chu kì thay đổi nhiều)
-Sự tắt dần làm các lần đưa nhỏ đi, nhưng hầu như không làm chúng chậm đi. Theo @eq:dmp-shift, chu kì chỉ tăng thêm một phần $1/8Q^2$: 0,1 % với $Q = 10$, và 3 % ngay cả với $Q = 2$ (@sec:dmp-equation). Ma sát khô hoàn toàn không làm thay đổi chu kì, vì mỗi nửa lần dao động là nửa chu kì của dao động tử tự do (@sec:dmp-friction-laws). Chu kì chỉ thay đổi nhiều khi gần tắt dần tới hạn, nơi hầu như không còn lần đưa nào để đo thời gian. Trong bài thực hành của @sec:dmp-decay-lab, chu kì trong nước dài hơn trong không khí 80 %, nhưng nguyên nhân là lực đẩy Archimedes và khối lượng kèm theo của nước. Sự tắt dần chỉ thêm khoảng nửa phần trăm.
+::: misconception mis:dmp-period-changes (Sự tắt dần làm chu kì dài hơn nhiều)
+Sự tắt dần làm các lần đưa nhỏ đi, nhưng hầu như không làm chúng chậm đi. Theo @eq:dmp-shift, chu kì chỉ tăng thêm một phần $1/8Q^2$: 0,1 % với $Q = 10$, và 3 % ngay cả với $Q = 2$ (@sec:dmp-equation). Ma sát khô hoàn toàn không làm thay đổi chu kì, vì mỗi nửa lần dao động là nửa chu kì của dao động tử tự do (@sec:dmp-friction-laws). Chu kì chỉ tăng nhiều khi gần tắt dần tới hạn, nơi hầu như không còn lần đưa nào để đo thời gian. Trong bài thực hành của @sec:dmp-decay-lab, chu kì trong nước dài hơn trong không khí 80 %, nhưng nguyên nhân là lực đẩy Archimedes và khối lượng kèm theo của nước. Sự tắt dần chỉ thêm khoảng nửa phần trăm.
 :::
 
 ::: misconception mis:dmp-heavy-bob (Quả nặng nặng hơn dừng sớm hơn vì nó chịu nhiều ma sát hơn)

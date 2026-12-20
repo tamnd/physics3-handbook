@@ -59,7 +59,7 @@ One hundred swings take \qty{200.61}{s}, so $T = \qty{2.006}{s}$, the period $2\
 Simulated readings of the lab, not a measurement. (a) The amplitude of the bottle in air at each of 101 maxima on the side of the release. (b) The amplitude of the bottle in water at each of 13 turning points, on both sides. Note the different scales of time.
 :::
 
-All 101 points of the run in air, fitted by a straight line of $\ln A$ against $t$, give the slope $\qty{-2.544e-3}{1/s}$, with a standard error of $\qty{0.012e-3}{1/s}$. Each point has the weight of its own error, $0.8/A$ in $\ln A$. By @eq:dmp-underdamped the slope is $-\gamma/2$, so $\gamma = \qty{5.09e-3}{1/s}$. With $\omega_0 = 2\pi/T = \qty{3.132}{rad/s}$, @eq:dmp-q gives
+All 101 points of the run in air, fitted by a straight line of $\ln A$ against $t$ in @fig:dmp-lab-air (a), give the slope $\qty{-2.544e-3}{1/s}$, with a standard error of $\qty{0.012e-3}{1/s}$. Each point has the weight of its own error, $0.8/A$ in $\ln A$. By @eq:dmp-underdamped the slope is $-\gamma/2$, so $\gamma = \qty{5.09e-3}{1/s}$. With $\omega_0 = 2\pi/T = \qty{3.132}{rad/s}$, @eq:dmp-q gives
 $$ Q = \frac{\omega_0}{\gamma} = \frac{\qty{3.132}{rad/s}}{\qty{5.09e-3}{1/s}} \approx 620 . $$
 The energy falls to $1/e$ in $\tau = 1/\gamma = \qty{196}{s}$, about 100 swings. The pendulum loses 1 percent of its energy in each swing.
 

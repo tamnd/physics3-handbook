@@ -1078,6 +1078,24 @@
     vi: giảm lượng lôga
   home: M2/02-damping/04-dmp-energy-q
   prerequisites: [damped-oscillator]
+- id: dry-friction
+  term:
+    en: dry friction
+    vi: ma sát khô
+  home: M2/02-damping/05-dmp-friction-laws
+  prerequisites: [kinetic-friction, damped-oscillator]
+- id: dead-zone
+  term:
+    en: dead zone
+    vi: vùng chết
+  home: M2/02-damping/05-dmp-friction-laws
+  prerequisites: [dry-friction, static-friction]
+- id: added-mass
+  term:
+    en: added mass
+    vi: khối lượng kèm theo
+  home: M2/02-damping/06-dmp-decay-lab
+  prerequisites: [drag-force, simple-harmonic-motion]
 - id: underdamped-motion
   term:
     en: underdamped motion

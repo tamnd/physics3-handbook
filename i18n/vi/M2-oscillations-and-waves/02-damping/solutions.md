@@ -260,7 +260,7 @@ Cùng một lực cản lên một vật khối lượng $m$ cho hệ số tắt
 :::
 
 ::: hint exr:dmp-lab-water-period
-Giải @eq:dmp-lab-period theo $m_\mathrm{a}$, với $\rho V = \qty{0.50}{kg}$. Ở (b), khối lượng kèm giữ nguyên, vì nó phụ thuộc vào hình dạng và thể tích của chai chứ không phụ thuộc vào thứ ở bên trong. Ở (c), so sánh $m_\mathrm{a}$ và $\rho V$ với $m$ trong @eq:dmp-lab-period, và nhớ rằng không khí loãng hơn nước 800 lần.
+Giải @eq:dmp-lab-period theo $m_\mathrm{a}$, với $\rho V = \qty{0.50}{kg}$. Ở (b), khối lượng kèm theo giữ nguyên, vì nó phụ thuộc vào hình dạng và thể tích của chai chứ không phụ thuộc vào thứ ở bên trong. Ở (c), so sánh $m_\mathrm{a}$ và $\rho V$ với $m$ trong @eq:dmp-lab-period, và nhớ rằng không khí loãng hơn nước 800 lần.
 :::
 
 ::: answer exr:dmp-lab-mixed

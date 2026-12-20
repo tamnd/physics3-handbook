@@ -123,7 +123,7 @@ Dùng các số đo mô phỏng của lần chạy trong không khí, tệp `ext
 :::
 
 ::: exercise exr:dmp-lab-water-period {level=3 kind=context}
-Một bạn đọc làm một lần chạy thật của @lab:dmp-pendulum-decay với một chai có $m = \qty{0.950}{kg}$ và $V = \qty{0.50}{L}$. Chị đo được $T = \qty{2.01}{s}$ trong không khí và $T_\mathrm{w} = \qty{3.40}{s}$ trong nước. (a) Tìm khối lượng kèm $m_\mathrm{a}$ và tỉ số $m_\mathrm{a}/\rho V$. So sánh nó với các giá trị của một quả cầu và của một hình trụ dài. (b) Chị đổ đầy cùng chiếc chai đó bằng bi chì tới $\qty{3.0}{kg}$. Chị chờ đợi chu kì trong nước là bao nhiêu? (c) Vì sao nước ít ảnh hưởng hơn tới một quả nặng nặng hơn? Điều đó có ý nghĩa gì với một đồng hồ quả lắc, có quả nặng dao động trong không khí?
+Một bạn đọc làm một lần chạy thật của @lab:dmp-pendulum-decay với một chai có $m = \qty{0.950}{kg}$ và $V = \qty{0.50}{L}$. Chị đo được $T = \qty{2.01}{s}$ trong không khí và $T_\mathrm{w} = \qty{3.40}{s}$ trong nước. (a) Tìm khối lượng kèm theo $m_\mathrm{a}$ và tỉ số $m_\mathrm{a}/\rho V$. So sánh nó với các giá trị của một quả cầu và của một hình trụ dài. (b) Chị đổ đầy cùng chiếc chai đó bằng bi chì tới $\qty{3.0}{kg}$. Chị chờ đợi chu kì trong nước là bao nhiêu? (c) Vì sao nước ít ảnh hưởng hơn tới một quả nặng nặng hơn? Điều đó có ý nghĩa gì với một đồng hồ quả lắc, có quả nặng dao động trong không khí?
 :::
 
 ::: exercise exr:dmp-lab-mixed {level=3 kind=data}
