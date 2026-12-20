@@ -176,7 +176,7 @@ $$ E = \frac{q}{4\pi\kappa\varepsilon_0 r^2} = \frac{\qty{1.0e-9}{C}}{4\pi \time
 :::
 
 ::: answer exr:mxw-gaussian-units
-<!-- phb:allow U008 the speed of light in cm/s, the unit of the Gaussian system, where \const prints m/s -->
+<!-- phb:allow U008 the speed of light in cm/s, the unit of the Gaussian system -->
 (a) and (b) See the solution. (c) $2.998 \times 10^{10}$ cm/s, the speed of light; the mean of 1856 is $3.108 \times 10^{10}$ cm/s.
 :::
 
