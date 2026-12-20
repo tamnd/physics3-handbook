@@ -25,7 +25,11 @@ On an equipotential the force has no part along the surface, so a charge can mov
 :::
 
 ::: misconception mis:pot-high-voltage (A high voltage is always dangerous)
-A high potential needs charge (@sec:pot-potential), and the harm comes from the energy and the current. The dome of a school Van de Graaff generator at \qty{300}{kV} holds a few microcoulombs and less than a joule (@exr:pot-dome-spark). A spark from it hurts, but it carries too little charge and energy to harm a healthy person. The rubbed balloon of @ex:chg-balloon-data, with \qty{0.33}{µC} on a radius of \qty{12}{cm}, is at about \qty{25}{kV}. A [mains socket]{.idx key="mains!danger of"} at a few hundred volts can kill, because it keeps driving a current through the body for as long as the contact lasts. A high voltage is dangerous when a source can keep the current going.
+A high potential needs charge (@sec:pot-potential), and the harm comes from the energy and the current. The dome of a school Van de Graaff generator at \qty{300}{kV} holds a few microcoulombs and less than a joule (@exr:pot-dome-spark). A spark from it hurts, but it carries too little charge and energy to harm a healthy person. The rubbed balloon of @ex:chg-balloon-data, with \qty{0.33}{µC} on a radius of \qty{12}{cm}, is at about \qty{25}{kV}. A [mains socket]{.idx key="mains!danger of"} at a few hundred volts can kill, because it keeps driving a current through the body for as long as the contact lasts. @fig:pot-mis-spark compares the two sources through the same resistance. A high voltage is dangerous when a source can keep the current going.
+:::
+
+::: figure fig:pot-mis-spark {fig=e1-04-mis-spark width=0.95}
+A spark from the dome of @exr:pot-dome-spark (colour) and the mains at \qty{230}{V} (dashed). In this model each source is joined at $t = 0$ to a resistance of \qty{1.0}{k\Omega} that stands for the body, and the resistance of the spark and of the skin is left out. (a) The current. The spark starts at \qty{300}{A}, but the dome holds only \qty{5.0}{\mu C}, so the current is gone before \qty{1}{\mu s}. The mains keeps \qty{0.23}{A} going. (b) The energy given to the body. The spark gives its \qty{0.75}{J} and then stops. The mains gives the same energy by \qty{14}{ms} and \qty{53}{J} in each second.
 :::
 
 ::: misconception mis:pot-battery-charge (A battery stores charge)
