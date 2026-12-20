@@ -1,0 +1,6 @@
+# The labels of figs/E1/e1-12-exr-fields.py in Vietnamese.
+(a)~$(x, -y)$: (a)~$(x, -y)$
+(b)~$(-y, x)$: (b)~$(-y, x)$
+(c)~$(x, y)$: (c)~$(x, y)$
+? 'Three panels of arrows on a square grid. (a) The field x, minus y: arrows come in along the y axis and go out along the x axis, like a saddle. (b) The field minus y, x: arrows go round the origin anticlockwise. (c) The field x, y: arrows point straight out from the origin. In each panel the arrows grow with the distance from the origin.'
+: 'Ba hình gồm các mũi tên trên một lưới vuông. (a) Trường x, trừ y: các mũi tên đi vào dọc theo trục y và đi ra dọc theo trục x, như một yên ngựa. (b) Trường trừ y, x: các mũi tên đi quanh gốc ngược chiều kim đồng hồ. (c) Trường x, y: các mũi tên hướng thẳng ra từ gốc. Trong mỗi hình, các mũi tên dài thêm theo khoảng cách đến gốc.'

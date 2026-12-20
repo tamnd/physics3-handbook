@@ -1,0 +1,7 @@
+title: Maxwell's equations
+budget: 24
+concepts: [displacement-current, ampere-maxwell-law, maxwells-equations]
+figures: [e1-12-opening, e1-12-predict, e1-12-closed, e1-12-cup, e1-12-charging, e1-12-b-profile, e1-12-ratio, e1-12-four, e1-12-curl, e1-12-evidence, e1-12-continuity, e1-12-leaking, e1-12-exr-closed-plate, e1-12-exr-fields, e1-12-exr-wire-end]
+sims: []
+data: []
+sources: [maxwell1865, bartlett1985, cabrera1982, purcell2013, griffiths2017, feynman1964]

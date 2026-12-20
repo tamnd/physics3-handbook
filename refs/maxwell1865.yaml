@@ -1,0 +1,11 @@
+key: maxwell1865
+type: article
+authors: [J. Clerk Maxwell]
+title: "A Dynamical Theory of the Electromagnetic Field"
+journal: Philosophical Transactions of the Royal Society of London
+volume: 155
+year: 1865
+pages: "459-512"
+doi: 10.1098/rstl.1865.0008
+open: true
+note: The paper that states the equations of the field with the displacement current, without the mechanical model of 1861 and 1862, and that predicts electromagnetic waves at the speed of light.
