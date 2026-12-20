@@ -1,7 +1,7 @@
 ---
 title: Mạch LC và mạch RLC
 source: content/E1-electricity-and-magnetism/11-inductance-ac/04-lac-lc.md
-source_hash: "b920cfe1"
+source_hash: "5ba5cb60"
 translator: agent
 reviewed_by: ""
 ---

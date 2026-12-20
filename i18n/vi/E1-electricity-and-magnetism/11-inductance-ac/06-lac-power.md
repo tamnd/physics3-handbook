@@ -1,7 +1,7 @@
 ---
 title: Công suất trong mạch điện xoay chiều
 source: content/E1-electricity-and-magnetism/11-inductance-ac/06-lac-power.md
-source_hash: "843f0a50"
+source_hash: "621112f6"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ Công suất $p = VI$ của một phần tử tại mỗi thời điểm (nét m
 ## Hệ số công suất
 
 ::: derivation der:lac-power (Công suất trung bình của một mạch điện xoay chiều)
-Cho nguồn có $V = V_0\cos(\omega t)$ và đẩy dòng điện $I = I_0\cos(\omega t - \varphi)$. Với $\cos a\cos b = \tfrac12[\cos(a - b) + \cos(a + b)]$,
+Cho nguồn có $V = V_0\cos(\omega t)$ và đẩy dòng điện $I = I_0\cos(\omega t - \varphi)$. Với $\cos\alpha\cos\beta = \tfrac12[\cos(\alpha - \beta) + \cos(\alpha + \beta)]$,
 $$ p = V_0I_0\cos(\omega t)\cos(\omega t - \varphi) = \frac{V_0I_0}{2}\left[\cos\varphi + \cos(2\omega t - \varphi)\right] . $$
 Số hạng thứ hai có trung bình bằng không. Vậy công suất trung bình là
 $$ P = \frac{V_0I_0}{2}\cos\varphi = V_\mathrm{rms}I_\mathrm{rms}\cos\varphi . $$ {#eq:lac-power}
@@ -79,7 +79,7 @@ Lưới điện dùng máy biến áp để truyền công suất ở điện á
 ::: example ex:lac-line (Vì sao lưới điện dùng điện áp cao)
 Một nhà máy điện đưa $\qty{10}{MW}$ vào một đường dây có điện trở tổng cộng $\qty{5.0}{\Omega}$, với dòng điện cùng pha với điện áp. Tìm công suất mất trên đường dây khi điện áp hiệu dụng là $\qty{10}{kV}$, và khi nó là $\qty{400}{kV}$.
 
-Ở $\qty{10}{kV}$, dòng điện là $P/V = \qty{1000}{A}$, và đường dây mất
+Ở $\qty{10}{kV}$, dòng điện là $P/V = \qty{10}{MW}/\qty{10}{kV} = \qty{1000}{A}$, và đường dây mất
 $$ RI^2 = \qty{5.0}{\Omega}\times(\qty{1000}{A})^2 = \qty{5.0}{MW} , $$
 tức là một nửa công suất. Ở $\qty{400}{kV}$, dòng điện là $\qty{25}{A}$, và đường dây mất
 $$ RI^2 = \qty{5.0}{\Omega}\times(\qty{25}{A})^2 = \qty{3.1}{kW} , $$

@@ -1,7 +1,7 @@
 ---
 title: Mạch điện xoay chiều và tổng trở
 source: content/E1-electricity-and-magnetism/11-inductance-ac/05-lac-ac.md
-source_hash: "644e0fb5"
+source_hash: "fa91e081"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,7 +39,6 @@ Cảm kháng $X_L = \omega L$ của một cuộn dây $\qty{10}{mH}$ và dung kh
 ## Phasor
 
 Một tín hiệu $A\cos(\omega t + \varphi)$ có hai con số, biên độ $A$ và pha $\varphi$, vì mọi tín hiệu trong một mạch đều có chung tần số của nguồn. Một số phức cũng chứa hai con số. Với $e^{i\theta} = \cos\theta + i\sin\theta$ (math3:N1, Chương 16),
-<!-- phb:allow U002 i is the imaginary unit -->
 $$ A\cos(\omega t + \varphi) = \mathrm{Re}\left[A e^{i\varphi}\,e^{i\omega t}\right] . $$ {#eq:lac-phasor}
 Số phức $Ae^{i\varphi}$ là **phasor** của tín hiệu. Vẽ nó thành một mũi tên dài $A$ hợp góc $\varphi$, và cho mũi tên quay với tốc độ góc $\omega$: hình chiếu của nó lên trục thực là tín hiệu, @fig:lac-phasors (a). Ta viết phasor của một dòng điện là $\hat{I}$ và của một điện áp là $\hat{V}$.
 
@@ -66,7 +65,6 @@ Mắc một điện trở, một cuộn dây và một tụ điện nối tiếp
 ::: derivation der:lac-driven (Dòng điện của một mạch RLC được kích thích)
 Quy tắc vòng của @eq:lac-rlc-ode có thêm điện áp của nguồn ở vế phải:
 $$ L\frac{\mathrm{d}^2q}{\mathrm{d}t^2} + R\frac{\mathrm{d}q}{\mathrm{d}t} + \frac{q}{C} = V_0\cos(\omega t) . $$ {#eq:lac-driven-ode}
-<!-- phb:allow U002 i is the imaginary unit -->
 Tìm một nghiệm ổn định với tần số của nguồn, $q = \mathrm{Re}[\hat{q}\,e^{i\omega t}]$. Mỗi đạo hàm nhân phasor với $i\omega$, và nguồn có phasor $V_0$, nên $(-\omega^2L + i\omega R + 1/C)\hat{q} = V_0$. Dòng điện là $\hat{I} = i\omega\hat{q}$. Chia cho $i\omega$:
 $$ \hat{I} = \frac{V_0}{Z} , \qquad Z = R + i\omega L + \frac{1}{i\omega C} = R + i\left(\omega L - \frac{1}{\omega C}\right) . $$ {#eq:lac-z-series}
 Đây là tổng của ba tổng trở trong @eq:lac-impedances, đúng như quy tắc cho các phần tử nối tiếp. Viết $X = \omega L - 1/(\omega C)$. Độ lớn và góc của $Z$ là
@@ -123,7 +121,7 @@ $$ X_C = \frac{1}{\omega C} = \qty{79.6}{\Omega} . $$
 Vậy $X = \qty{46.1}{\Omega}$, và @eq:lac-z-size cho
 $$ |Z| = \sqrt{R^2 + X^2} = \qty{47.2}{\Omega} , $$
 $$ \varphi = \arctan\frac{X}{R} = 77.8^\circ , $$
-$$ I_0 = \frac{V_0}{|Z|} = \qty{21.2}{mA} . $$
+$$ I_0 = \frac{V_0}{|Z|} = \frac{\qty{1.0}{V}}{\qty{47.2}{\Omega}} = \qty{21.2}{mA} . $$
 Biên độ các điện áp là $V_R = I_0R = \qty{0.212}{V}$, $V_L = I_0X_L = \qty{2.66}{V}$ và $V_C = I_0X_C = \qty{1.69}{V}$. Cộng lại được $\qty{4.56}{V}$, lớn hơn nhiều so với $\qty{1.0}{V}$ của nguồn. Các điện áp không cùng pha, nên chỉ các phasor của chúng mới cộng được, @fig:lac-phasors (b). Ta có $\sqrt{0{,}212^2 + (2{,}66 - 1{,}69)^2} = 0{,}99$, tức là $\qty{1.0}{V}$ trong phạm vi độ chính xác của số liệu. Lệch $\qty{0.41}{kHz}$ lên trên $f_0$ đã làm dòng điện giảm còn một phần năm.
 :::
 

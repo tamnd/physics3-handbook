@@ -76,7 +76,6 @@ and $\omega_0 = 1/\sqrt{LC}$. The equation becomes $\ddot{q} + 2\gamma\dot{q} + 
 $$ s = -\gamma \pm \sqrt{\gamma^2 - \omega_0^2} . $$ {#eq:lac-rlc-roots}
 The sum of the two exponentials, each with a constant, is the general solution. There are three cases.
 
-<!-- phb:allow U002 i is the imaginary unit -->
 Under damped, $\gamma < \omega_0$. The square root is imaginary, and $s = -\gamma \pm i\omega_\mathrm{d}$ with $\omega_\mathrm{d} = \sqrt{\omega_0^2 - \gamma^2}$. With $e^{i\theta} = \cos\theta + i\sin\theta$ (math3:N1, Chapter 16), the real solutions are
 $$ q = q_0e^{-\gamma t}\cos(\omega_\mathrm{d}t + \varphi) , $$
 an oscillation whose amplitude falls as $e^{-\gamma t}$. The constants $q_0$ and $\varphi$ come from the charge and the current at $t = 0$.

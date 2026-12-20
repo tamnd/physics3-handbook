@@ -33,7 +33,7 @@ The power $p = VI$ of one part at each moment (colour), over $V_0I_0$, against $
 ## The power factor
 
 ::: derivation der:lac-power (The mean power of an AC circuit)
-Let the source have $V = V_0\cos(\omega t)$ and drive the current $I = I_0\cos(\omega t - \varphi)$. With $\cos a\cos b = \tfrac12[\cos(a - b) + \cos(a + b)]$,
+Let the source have $V = V_0\cos(\omega t)$ and drive the current $I = I_0\cos(\omega t - \varphi)$. With $\cos\alpha\cos\beta = \tfrac12[\cos(\alpha - \beta) + \cos(\alpha + \beta)]$,
 $$ p = V_0I_0\cos(\omega t)\cos(\omega t - \varphi) = \frac{V_0I_0}{2}\left[\cos\varphi + \cos(2\omega t - \varphi)\right] . $$
 The second term has the mean zero. So the mean power is
 $$ P = \frac{V_0I_0}{2}\cos\varphi = V_\mathrm{rms}I_\mathrm{rms}\cos\varphi . $$ {#eq:lac-power}
@@ -75,7 +75,7 @@ The grid uses transformers to carry power at high voltage, @fig:lac-transmission
 ::: example ex:lac-line (Why the grid uses high voltage)
 A power station sends $\qty{10}{MW}$ into a line with a total resistance of $\qty{5.0}{\Omega}$, with the current in step with the voltage. Find the power lost in the line when the RMS voltage is $\qty{10}{kV}$, and when it is $\qty{400}{kV}$.
 
-At $\qty{10}{kV}$ the current is $P/V = \qty{1000}{A}$, and the line loses
+At $\qty{10}{kV}$ the current is $P/V = \qty{10}{MW}/\qty{10}{kV} = \qty{1000}{A}$, and the line loses
 $$ RI^2 = \qty{5.0}{\Omega}\times(\qty{1000}{A})^2 = \qty{5.0}{MW} , $$
 half of the power. At $\qty{400}{kV}$ the current is $\qty{25}{A}$, and the line loses
 $$ RI^2 = \qty{5.0}{\Omega}\times(\qty{25}{A})^2 = \qty{3.1}{kW} , $$

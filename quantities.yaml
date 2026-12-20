@@ -1558,11 +1558,6 @@
   dim: 1
   unit: rad
   home: E1/11-inductance-ac
-- symbol: '\Delta\omega'
-  name: bandwidth of a resonance
-  dim: T^-1
-  unit: rad/s
-  home: E1/11-inductance-ac
 - symbol: x
   name: ratio of the driving frequency to the resonance frequency
   dim: 1

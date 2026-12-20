@@ -119,7 +119,7 @@ $$ X_C = \frac{1}{\omega C} = \qty{79.6}{\Omega} . $$
 So $X = \qty{46.1}{\Omega}$, and @eq:lac-z-size gives
 $$ |Z| = \sqrt{R^2 + X^2} = \qty{47.2}{\Omega} , $$
 $$ \varphi = \arctan\frac{X}{R} = 77.8^\circ , $$
-$$ I_0 = \frac{V_0}{|Z|} = \qty{21.2}{mA} . $$
+$$ I_0 = \frac{V_0}{|Z|} = \frac{\qty{1.0}{V}}{\qty{47.2}{\Omega}} = \qty{21.2}{mA} . $$
 The amplitudes of the voltages are $V_R = I_0R = \qty{0.212}{V}$, $V_L = I_0X_L = \qty{2.66}{V}$ and $V_C = I_0X_C = \qty{1.69}{V}$. They add to $\qty{4.56}{V}$, much more than the $\qty{1.0}{V}$ of the source. The voltages are not in step, and only their phasors add, @fig:lac-phasors (b): $\sqrt{0.212^2 + (2.66 - 1.69)^2} = 0.99$, which is $\qty{1.0}{V}$ to the precision of the data. A step of $\qty{0.41}{kHz}$ above $f_0$ has cut the current to a fifth.
 :::
 

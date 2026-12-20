@@ -1,2 +1,4 @@
 # The labels of figs/E1/e1-11-exr-filter.py in Vietnamese.
+'$V_\mathrm{in}$': '$V_\mathrm{in}$'
+'$V_\mathrm{out}$': '$V_\mathrm{out}$'
 'A circuit with two input terminals on the left, marked V in, and two output terminals on the right, marked V out. A resistor R runs along the top from the upper input terminal to the upper output terminal. A capacitor C joins the top wire to the bottom wire just before the output, so the output is the voltage across the capacitor.': 'Một mạch điện với hai cực vào ở bên trái, ghi V in, và hai cực ra ở bên phải, ghi V out. Một điện trở R chạy dọc cạnh trên từ cực vào phía trên tới cực ra phía trên. Một tụ điện C nối dây trên với dây dưới ngay trước lối ra, nên điện áp ra là điện áp trên tụ điện.'
