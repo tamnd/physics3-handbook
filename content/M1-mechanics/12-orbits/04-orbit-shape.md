@@ -102,7 +102,7 @@ Orbits launched sideways at the distance $r_0$ from the centre with the speed $k
 :::
 
 ::: example ex:launch-orbit (A satellite launched too fast)
-The upper stage of a rocket puts a satellite at 300 km above the ground, moving horizontally at 8.5 km/s. Find the eccentricity of the orbit, the height of its apoapsis and its period. Use $GM_\oplus = \const{GM_E}$ and $R_\oplus = 6378.1\ \mathrm{km}$.
+The upper stage of a rocket puts a satellite at 300 km above the ground, moving horizontally at 8.5 km/s. Find the eccentricity of the orbit, the height of its apoapsis and its period. Use $GM_\oplus = \const{GM_E}$ and $R_\oplus = \const{R_E}$.
 
 The launch distance is $r_0 = 6678.1\ \mathrm{km}$, and the circular speed there is $v_c = \sqrt{GM_\oplus/r_0} = 7.7258\ \mathrm{km/s}$. So $k = 8.5/7.7258 = 1.1002$ and $k^2 = 1.2105$. By @eq:launch-orbit, $e = k^2 - 1 = 0.2105$ and $a = r_0/(2 - k^2) = 6678.1\ \mathrm{km}/0.789\,53 = 8458\ \mathrm{km}$. The launch point is the periapsis. The apoapsis is at $r_a = a(1 + e) = 10\,238\ \mathrm{km}$, which is 3860 km above the ground. With $a$ in place of $r$ in @law:kepler-third-circular, the period is $T = 2\pi\sqrt{a^3/GM_\oplus} = 7742\ \mathrm{s} = 129.0\ \mathrm{min}$, against 90.5 min for the circle at 300 km. Ten percent too much speed raises the far side of the orbit by more than 3500 km.
 :::

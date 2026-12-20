@@ -1,7 +1,7 @@
 ---
 title: Hằng số và dữ liệu
 source: content/M1-mechanics/00-front/04-m1-constants.md
-source_hash: "95c2d77c"
+source_hash: "4b2eb209"
 translator: agent
 reviewed_by: ""
 ---

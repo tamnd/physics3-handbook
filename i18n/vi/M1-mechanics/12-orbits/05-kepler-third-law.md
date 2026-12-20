@@ -1,7 +1,7 @@
 ---
 title: Hai vật và định luật III
 source: content/M1-mechanics/12-orbits/05-kepler-third-law.md
-source_hash: "914c9079"
+source_hash: "dca642d7"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -78,11 +78,11 @@ Tiếp theo là Sao Mộc, từ các vệ tinh của nó. Callisto, vệ tinh l�
 [Các sao đôi]{.idx key="sao đôi"} là trường hợp thứ ba. Hai ngôi sao đi quanh khối tâm chung của chúng, và kính thiên văn có thể theo dõi cả hai. Chu kì và kích thước của quỹ đạo tương đối cho tổng các khối lượng theo @eq:kepler-third-law. Kích thước của hai quỹ đạo quanh $C$ cho tỉ số các khối lượng, vì theo @eq:two-body-positions chúng tỉ lệ theo $m_2 : m_1$. Hai điều này cùng nhau cho từng khối lượng. Phần lớn những gì ta biết về khối lượng của các ngôi sao đến từ những cặp như vậy.
 
 ::: example ex:binary-masses (Cân một sao đôi)
-Một sao đôi có quỹ đạo tương đối với $a = 20\ \mathrm{au}$ và chu kì $T = 50$ năm. Ngôi sao sáng hơn chuyển động trên một elip quanh khối tâm chung, lớn bằng một nửa elip của ngôi sao mờ hơn. Tìm hai khối lượng theo đơn vị khối lượng Mặt Trời.
+Một sao đôi có quỹ đạo tương đối với $a = 20\ \mathrm{au}$ và chu kì $T = \qty{50}{yr}$. Ngôi sao sáng hơn chuyển động trên một elip quanh khối tâm chung, lớn bằng một nửa elip của ngôi sao mờ hơn. Tìm hai khối lượng theo đơn vị khối lượng Mặt Trời.
 
 Đo $a$ bằng đơn vị thiên văn và $T$ bằng năm. Với Trái Đất quanh Mặt Trời, $a = 1$ và $T = 1$, nên $4\pi^2/(GM_\odot) = 1$ trong các đơn vị này, và @eq:kepler-third-law có dạng
 $$ \frac{m_1 + m_2}{M_\odot} = \frac{a^3}{T^2}. $$
-Điều này cho $m_1 + m_2 = 8000/2500 = 3{,}2\,M_\odot$. Ngôi sao sáng hơn có quỹ đạo nhỏ hơn, nên nó nặng hơn, với $m_1/m_2 = 2$. Khi đó $m_1 = 2{,}13\,M_\odot$ và $m_2 = 1{,}07\,M_\odot$.
+Điều này cho $(m_1 + m_2)/M_\odot = 20^3/50^2 = 3{,}2$, nên $m_1 + m_2 = 3{,}2\,M_\odot$. Ngôi sao sáng hơn có quỹ đạo nhỏ hơn, nên nó nặng hơn, với $m_1/m_2 = 2$. Khi đó $m_1 = 2{,}13\,M_\odot$ và $m_2 = 1{,}07\,M_\odot$.
 :::
 
 ::: check chk:orbit-third-law

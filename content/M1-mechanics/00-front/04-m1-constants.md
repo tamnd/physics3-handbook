@@ -33,6 +33,7 @@ A problem gives the value of $g$ that it uses. When it does not, use 9.81 m/s².
 ## Numbers
 
 - Each number has its SI unit, with a space between the number and the unit: 9.81 m/s², 384 400 km. Groups of three digits have a space, not a comma.
+<!-- phb:allow U008 an example of a result with its uncertainty, not the constant g_n -->
 - A measured result has its standard uncertainty. The volume writes it in brackets after the last digits: 9.807(3) m/s² means 9.807 m/s² with a standard uncertainty of 0.003 m/s². The uncertainty has one or two significant digits, and the result stops at the same place.
 - A worked example keeps all the digits until the end and rounds once, at the last step.
 - A result is compared with an accepted value by its distance from that value in units of its uncertainty $u$, as @fig:m1-compare shows. Within 2 $u$, the two agree. Beyond 3 $u$, look for an error in the method before you claim a new result.

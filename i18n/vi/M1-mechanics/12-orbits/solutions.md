@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/M1-mechanics/12-orbits/solutions.md
-source_hash: "1b37437e"
+source_hash: "9b13d70b"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ reviewed_by: ""
 
 ::: answer chk:effective-potential
 1. Nó có hai điểm quay lui, nên nó bị giữ lại, với $r_p = 2R$ và $r_a = 6R$. Bán trục lớn là $a = (r_p + r_a)/2 = 4R$.
-2. Tại $r = 6378{,}1\ \mathrm{km} + 1000\ \mathrm{km} = 7378{,}1\ \mathrm{km}$, $v_c = \sqrt{GM_\oplus/r} = 7{,}350\ \mathrm{km/s}$, và $T = 2\pi r/v_c = 6307\ \mathrm{s} = 105{,}1\ \mathrm{min}$.
+2. Tại $r = R_\oplus + 1000\ \mathrm{km} = 7378{,}1\ \mathrm{km}$, $v_c = \sqrt{GM_\oplus/r} = 7{,}350\ \mathrm{km/s}$, và $T = 2\pi r/v_c = 6307\ \mathrm{s} = 105{,}1\ \mathrm{min}$.
 3. Trên một đường tròn, $mv^2/r = GMm/r^2$, nên động năng là $\tfrac12 mv^2 = GMm/(2r)$. Thế năng là $U = -GMm/r$, nên động năng bằng $-\tfrac12 U$ và năng lượng toàn phần bằng $U - \tfrac12 U = \tfrac12 U$.
 4. Với $L = 0$ không có hàng rào, và vật chuyển động trên một đường thẳng qua tâm. Nó đi lên đến khoảng cách $GMm/(-E)$, dừng lại ở đó trong một khoảnh khắc rồi rơi trở lại về phía tâm. @eq:bound-orbit trở thành đẳng thức tại điểm cao nhất đó, nơi $\dot r = 0$ và động năng bằng không.
 :::
@@ -96,7 +96,7 @@ Vật đi được cùng một quãng đường $v\,\Delta t$ trong mỗi bướ
 :::
 
 ::: solution exr:earth-areal-rate
-(a) Trong một năm, đoạn thẳng quét hết cả hình tròn, có diện tích $\pi r^2 = 7{,}031 \times 10^{22}\ \mathrm{m^2}$. Một năm có $365{,}26 \times 86\,400 = 3{,}156 \times 10^7\ \mathrm{s}$, nên tốc độ quét là $2{,}228 \times 10^{15}\ \mathrm{m^2/s}$. (b) $\tfrac12 \times 1{,}496 \times 10^{11} \times 2{,}978 \times 10^4 = 2{,}228 \times 10^{15}\ \mathrm{m^2/s}$. (c) Theo @eq:areal-velocity, $L = 2m\,\mathrm{d}A/\mathrm{d}t = 2 \times 5{,}97 \times 10^{24} \times 2{,}228 \times 10^{15} = 2{,}66 \times 10^{40}\ \mathrm{kg\,m^2/s}$.
+(a) Trong một năm, đoạn thẳng quét hết cả hình tròn, có diện tích $\pi r^2 = 7{,}031 \times 10^{22}\ \mathrm{m^2}$. Một năm có $365{,}26 \times 86\,400 = 3{,}156 \times 10^7\ \mathrm{s}$, nên tốc độ quét là $2{,}228 \times 10^{15}\ \mathrm{m^2/s}$. (b) $\tfrac12 rv = \tfrac12 \times \const[4]{au} \times \qty{2.978e4}{m/s} = \qty{2.228e15}{m^2/s}$. (c) Theo @eq:areal-velocity, $L = 2m\,\mathrm{d}A/\mathrm{d}t = 2 \times 5{,}97 \times 10^{24} \times 2{,}228 \times 10^{15} = 2{,}66 \times 10^{40}\ \mathrm{kg\,m^2/s}$.
 :::
 
 ::: answer exr:comet-bound

@@ -1,7 +1,7 @@
 ---
 title: Hình dạng của quỹ đạo
 source: content/M1-mechanics/12-orbits/04-orbit-shape.md
-source_hash: "8046cc66"
+source_hash: "8787da1c"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -106,7 +106,7 @@ Các quỹ đạo được phóng theo phương ngang tại khoảng cách $r_0$
 :::
 
 ::: example ex:launch-orbit (Một vệ tinh được phóng quá nhanh)
-Tầng trên của một tên lửa đưa một vệ tinh đến độ cao 300 km so với mặt đất, chuyển động theo phương ngang với tốc độ 8,5 km/s. Tìm tâm sai của quỹ đạo, độ cao của điểm viễn tâm và chu kì của nó. Dùng $GM_\oplus = \const{GM_E}$ và $R_\oplus = 6378{,}1\ \mathrm{km}$.
+Tầng trên của một tên lửa đưa một vệ tinh đến độ cao 300 km so với mặt đất, chuyển động theo phương ngang với tốc độ 8,5 km/s. Tìm tâm sai của quỹ đạo, độ cao của điểm viễn tâm và chu kì của nó. Dùng $GM_\oplus = \const{GM_E}$ và $R_\oplus = \const{R_E}$.
 
 Khoảng cách phóng là $r_0 = 6678{,}1\ \mathrm{km}$, và tốc độ quỹ đạo tròn ở đó là $v_c = \sqrt{GM_\oplus/r_0} = 7{,}7258\ \mathrm{km/s}$. Vậy $k = 8{,}5/7{,}7258 = 1{,}1002$ và $k^2 = 1{,}2105$. Theo @eq:launch-orbit, $e = k^2 - 1 = 0{,}2105$ và $a = r_0/(2 - k^2) = 6678{,}1\ \mathrm{km}/0{,}789\,53 = 8458\ \mathrm{km}$. Điểm phóng là điểm cận tâm. Điểm viễn tâm ở $r_a = a(1 + e) = 10\,238\ \mathrm{km}$, tức là ở độ cao 3860 km so với mặt đất. Thay $r$ bằng $a$ trong @law:kepler-third-circular, chu kì là $T = 2\pi\sqrt{a^3/GM_\oplus} = 7742\ \mathrm{s} = 129{,}0\ \mathrm{min}$, so với 90,5 phút của quỹ đạo tròn ở độ cao 300 km. Tốc độ thừa mười phần trăm nâng phía xa của quỹ đạo lên hơn 3500 km.
 :::
