@@ -1,7 +1,7 @@
 ---
 title: Chuyển động ném
 source: content/M1-mechanics/02-motion-in-space/03-projectiles.md
-source_hash: "b204695c"
+source_hash: "ed37d11c"
 translator: agent:m1ch02
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Một quả bóng rời khỏi bàn tay hay mặt bàn chuyển động trên m�
 **Chuyển động ném** là chuyển động của một vật có gia tốc bằng vectơ không đổi $\mathbf{g}$, có độ lớn $g$ và hướng xuống. Một vật chuyển động ném gọi là [vật bị ném]{.idx}.
 :::
 
-Một quả bóng bị ném không hoàn toàn là một vật bị ném theo nghĩa này. Không khí đẩy lên nó, Trái Đất quay bên dưới nó, và $\mathbf{g}$ thay đổi một chút từ nơi này sang nơi khác. Định nghĩa mô tả một mô hình, và ta phải nói rõ mô hình đúng ở đâu.
+Một quả bóng bị ném không hoàn toàn là một vật bị ném theo nghĩa này. Không khí đẩy vào nó, Trái Đất quay bên dưới nó, và $\mathbf{g}$ thay đổi một chút từ nơi này sang nơi khác. Định nghĩa mô tả một mô hình, và ta phải nói rõ mô hình đúng ở đâu.
 
 ::: model mod:projectile (Mô hình chuyển động ném và giới hạn của nó)
 Mô hình đưa ra bốn giả thiết.
@@ -45,7 +45,7 @@ $$ v_x(t) = v_0\cos\theta, \qquad v_y(t) = v_0\sin\theta - g t. $$ {#eq:projecti
 Một quả bóng ném với $\qty{12}{m/s}$ theo góc 55°, cứ $\qty{0.2}{s}$ có một chấm. Bóng của quả bóng trên trục $x$ đi được cùng một đoạn trong mỗi bước. Bóng trên trục $y$ chậm dần, dừng lại ở đỉnh rồi quay về, như một quả bóng ném thẳng lên với $v_0\sin\theta$.
 :::
 
-Bây giờ ta có thể trả lời câu hỏi Dự đoán ở đầu chương. Một quả bóng ném ngang có $\theta = 0$, nên $y(t) = -\tfrac12 g t^2$, và biểu thức này không chứa $v_0$. Từ mặt bàn cao $\qty{0.80}{m}$, quả bóng chạm sàn sau $t = \sqrt{2 \times \qty{0.80}{m}/g} = \qty{0.40}{s}$, với mọi tốc độ ngang. Với $\qty{4.0}{m/s}$, nó đi được $x = \qty{4.0}{m/s} \times \qty{0.404}{s} = \qty{1.6}{m}$, xa gấp đôi so với $\qty{2.0}{m/s}$ và trong cùng thời gian.
+Bây giờ ta có thể trả lời câu hỏi Dự đoán ở đầu chương. Một quả bóng ném ngang có $\theta = 0$, nên $y(t) = -\tfrac12 g t^2$, và biểu thức này không chứa $v_0$. Từ mặt bàn cao $\qty{0.80}{m}$, quả bóng chạm sàn sau $t = \sqrt{2 \times \qty{0.80}{m}/g} = \qty{0.40}{s}$, với mọi tốc độ ngang. Với $\qty{4.0}{m/s}$, nó đi được $x = \qty{4.0}{m/s} \times \qty{0.40}{s} = \qty{1.6}{m}$, xa gấp đôi so với $\qty{2.0}{m/s}$ và trong cùng thời gian.
 
 ## Đường đi là một parabol
 
@@ -104,7 +104,7 @@ Bạn ném một quả bóng với $\qty{15}{m/s}$ vào một mục tiêu cách 
 
 Hệ số là $gx^2/(2v_0^2) = \const{g} \times (\qty{12}{m})^2/(2 \times (\qty{15}{m/s})^2) = \qty{3.139}{m}$. Với các độ dài tính bằng mét, @eq:aim-quadratic trở thành $3{,}139\tan^2\theta - 12\tan\theta + 8{,}139 = 0$. Công thức nghiệm cho $\tan\theta = (12 \pm \sqrt{144 - 4 \times 3{,}139 \times 8{,}139})/(2 \times 3{,}139) = (12 \pm 6{,}465)/6{,}278$.
 
-Các nghiệm là $\tan\theta = 2{,}941$ và $\tan\theta = 0{,}8816$, nên $\theta = 71{,}2^\circ$ hoặc $\theta = 41{,}4^\circ$. @fig:target-two-angles cho thấy hai đường đi. Đường đi thấp mất $t = x/(v_0\cos\theta) = \qty{12}{m}/(\qty{15}{m/s} \times \cos 41.4^\circ) = \qty{1.07}{s}$ và đến nơi một chút sau điểm cao nhất của nó. Đường đi cao mất $\qty{2.49}{s}$ và rơi dốc xuống mục tiêu. Một cầu thủ cần vượt qua hậu vệ chọn đường đi thấp; một cầu thủ cần vượt qua một bức tường chọn đường đi cao.
+Các nghiệm là $\tan\theta = 2{,}941$ và $\tan\theta = 0{,}8816$, nên $\theta = 71{,}2^\circ$ hoặc $\theta = 41{,}4^\circ$. @fig:target-two-angles cho thấy hai đường đi. Đường đi thấp mất $t = x/(v_0\cos\theta) = \qty{12}{m}/(\qty{15}{m/s} \times \cos 41{,}4^\circ) = \qty{1.07}{s}$ và đến nơi một chút sau điểm cao nhất của nó. Đường đi cao mất $\qty{2.49}{s}$ và rơi dốc xuống mục tiêu. Một cầu thủ cần vượt qua hậu vệ chọn đường đi thấp; một cầu thủ cần vượt qua một bức tường chọn đường đi cao.
 :::
 
 ::: figure fig:target-two-angles {fig=m1-02-target-two-angles width=0.6}
@@ -129,7 +129,7 @@ Quả bóng của @ex:ball-off-table, vẽ theo tỉ lệ. Nó chạm sàn cách
 
 ## Đường bao của mọi đường đi {#sec:envelope}
 
-Giữ cố định tốc độ $v_0$ và thay đổi góc. Vật bị ném có thể đến được những điểm nào? Mục tiêu của @ex:target-angle có thể bị ném trúng khi @eq:aim-quadratic có nghiệm thực, tức là khi biệt thức của nó không âm:
+Giữ cố định tốc độ $v_0$ và thay đổi góc. Vật bị ném có thể đến được những điểm nào? Một mục tiêu $(x, y)$, như ở @ex:target-angle, có thể bị ném trúng khi @eq:aim-quadratic có nghiệm thực, tức là khi biệt thức của nó không âm:
 
 $$ x^2 - 4\,\frac{gx^2}{2v_0^2}\left(y + \frac{gx^2}{2v_0^2}\right) \geq 0 \quad\Longleftrightarrow\quad y \leq \frac{v_0^2}{2g} - \frac{g}{2v_0^2}\,x^2. $$ {#eq:safety-envelope}
 
@@ -155,7 +155,7 @@ $$ d = A\sqrt{h}. $$ {#eq:galileo-model}
 Tờ 116v của Galilei vẽ lại từ các con số của nó, theo tỉ lệ tính bằng punti. Quả cầu rời mặt bàn cao 828 punti theo phương ngang sau khi đi xuống độ cao $h$, và chạm sàn ở khoảng cách $d$ ghi trên sàn. Các đường liền và đứt nét xen kẽ từ đường đi này sang đường đi kế tiếp.
 :::
 
-Một phép thử cần một độ bất định, và Galilei không cho độ bất định nào. Ta ước lượng nó từ độ tản mát của các điểm. [Đường bình phương tối thiểu]{.idx key="đường bình phương tối thiểu"} đi qua gốc tọa độ có $A = \sum d_i\sqrt{h_i}/\sum h_i = 47{,}09$ punti$^{1/2}$. Các phần dư $d_i - A\sqrt{h_i}$ là $-16$, $+19$, $-4$, $-15$ và $+11$ punti, và độ lệch chuẩn của chúng, với 4 bậc tự do, là 15 punti, khoảng 1,2 phần trăm của $d$. Khi đó độ bất định của $A$ là $15/\sqrt{\sum h_i} = 0{,}26$ punti$^{1/2}$, nên $A = 47{,}09(26)$ punti$^{1/2}$. @fig:galileo-fit cho thấy đường khớp với các vạch sai số 15 punti và các phần dư. Các phần dư không có xu hướng nào, nên quy luật $\sqrt{h}$ mô tả số liệu chính xác đến 1 hoặc 2 phần trăm.
+Một phép thử cần một độ bất định, và Galilei không cho độ bất định nào. Ta ước lượng nó từ độ tản mát của các điểm. [Đường bình phương tối thiểu]{.idx key="đường bình phương tối thiểu"} đi qua gốc tọa độ có $A = \sum d_i\sqrt{h_i}/\sum h_i = 47{,}09$ punti$^{1/2}$. Các phần dư $d_i - A\sqrt{h_i}$ là $-16$, $+19$, $-4$, $-15$ và $+11$ punti, và độ lệch chuẩn của chúng, với 4 bậc tự do, là 15,4 punti, khoảng 1,2 phần trăm của $d$. Khi đó độ bất định của $A$ là $15{,}4/\sqrt{\sum h_i} = 0{,}26$ punti$^{1/2}$, nên $A = 47{,}09(26)$ punti$^{1/2}$. @fig:galileo-fit cho thấy đường khớp với các vạch sai số 15 punti và các phần dư. Các phần dư không có xu hướng nào, nên quy luật $\sqrt{h}$ mô tả số liệu chính xác đến 1 hoặc 2 phần trăm.
 
 ::: figure fig:galileo-fit {fig=m1-02-galileo-fit width=1}
 Các khoảng cách của Galilei theo $\sqrt{h}$ với đường khớp $d = A\sqrt{h}$ (liền nét), và đường của một quả cầu lăn không trượt, $d = 2\sqrt{5hH/7}$ (đứt nét). Các vạch sai số, 15 punti, là độ tản mát của các phần dư; Galilei không ghi độ bất định nào. (b) Các phần dư.

@@ -36,7 +36,7 @@ def car(c):
     return b
 
 
-@figure("m1-02-rain-on-car", size=(FULL, 2.4), panels=2, alt=ALT)
+@figure("m1-02-rain-on-car", size=(FULL - 0.5, 2.4), panels=2, alt=ALT)
 def rain(a, b):
     car(a)
     for x, y in DROPS:
@@ -52,5 +52,5 @@ def rain(a, b):
     tip = ph.tip_to_tail(b, p, [(0, -K * VR), (-K * VC, 0)],
                          labels=[r"\mathbf{v}_\mathrm{R}", r"-\mathbf{v}_\mathrm{C}"], total=r"\mathbf{v}_\mathrm{RC}")
     assert np.allclose(tip, (-K * VC, -K * VR))
-    b.angle(p, p + tip, p + (0, -1), label=r"\beta", r=14)
+    b.angle(p, p + tip, p + (0, -1), label=r"\beta", r=10)
     b.caption = "frame of the car"

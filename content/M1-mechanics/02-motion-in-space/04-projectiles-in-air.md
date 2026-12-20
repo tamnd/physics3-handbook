@@ -22,10 +22,10 @@ Chapter 4 finds the terminal speed of a ball of mass $m$ and diameter $d$ under 
 
 $$ v_t = \sqrt{\frac{2mg}{C_\mathrm{D}\,\rho_\text{air}\,A}}. $$ {#eq:terminal-speed-ball}
 
-For a smooth ball, $C_\mathrm{D}$ is near $0.5$ over a wide range of speeds, and it falls sharply above a critical speed [@achenbach1972]. The dimples of a golf ball move this fall to a lower speed, and a spinning ball also gets a push across its path [@bearman1976]. We use $C_\mathrm{D} = 0.5$ and $\rho_\text{air} = 1.2$ kg/m³ for all the balls of this section.
+For a smooth ball, $C_\mathrm{D}$ is near $0.5$ over a wide range of speeds, and it falls sharply above a critical speed [@achenbach1972]. The dimples of a golf ball move this fall to a lower speed, and a spinning ball also gets a push across its path [@bearman1976]. We use $C_\mathrm{D} = 0.5$ and $\rho_\text{air} = \qty{1.2}{kg/m^3}$ for all the balls of this section.
 
 ::: estimate est:when-air-matters (When does the air matter?)
-Under quadratic drag the air gives a ball at the speed $v$ the acceleration $g\,(v/v_t)^2$, so the ratio of the air part to $g$ is $(v/v_t)^2$. The air changes the range by a fraction of about this size.
+Under quadratic drag the air gives a ball at the speed $v$ the acceleration $g\,(v/v_t)^2$, so the ratio of the air part to $g$ is $(v/v_t)^2$. When this ratio is small, the air changes the range by a fraction of about this size.
 
 A glass marble $\qty{16}{mm}$ across has a mass near $\qty{5.4}{g}$. Then @eq:terminal-speed-ball gives $v_t \approx \qty{30}{m/s}$. At $\qty{2}{m/s}$, as in @lab:galileo-ramp, the ratio is $(2/30)^2 \approx 0.004$, and the vacuum model holds. A table tennis ball has $m = \qty{2.7}{g}$ and $d = \qty{40}{mm}$ [@ittf2022], so $v_t = \qty{8.4}{m/s}$. At $\qty{20}{m/s}$ the air part is $(20/8.4)^2 \approx 6$ times $g$ at the launch, and the vacuum model fails.
 
@@ -66,10 +66,10 @@ $$ a_x = -\frac{g}{v_t^2}\,v\,v_x, \qquad a_y = -g - \frac{g}{v_t^2}\,v\,v_y, \q
 
 Each component now contains the speed $v$, and $v$ contains both components. The horizontal motion depends on the vertical motion, and the result of @sec:independent-components fails. These equations have no solution in terms of the usual functions, so we solve them with a computer.
 
-The state of the ball is the four numbers $(x, y, v_x, v_y)$, and @eq:quadratic-drag-components gives their rates of change. A numerical method moves the state forward in small time steps $\Delta t$. Our figures use the fourth-order [Runge-Kutta method]{.idx} with $\Delta t = \qty{1}{ms}$ (math3:N1, Chapter 13). We test it in two ways. With no drag, it gives the parabola of @eq:projectile-path to $10^{-6}$ m. When we halve the step, the range of the table tennis ball changes by less than $10^{-7}$ m. @fig:quadratic-drag-paths shows the paths for three terminal speeds.
+The state of the ball is the four numbers $(x, y, v_x, v_y)$, and @eq:quadratic-drag-components gives their rates of change. A numerical method moves the state forward in small time steps $\Delta t$. Our figures use the fourth-order [Runge-Kutta method]{.idx} with $\Delta t = \qty{1}{ms}$ (math3:N1, Chapter 13). We test it in two ways. With no drag, it gives the parabola of @eq:projectile-path to \qty{1e-6}{m}. When we halve the step, the range of the table tennis ball changes by only \qty{2e-7}{m}. @fig:quadratic-drag-paths shows the paths for three terminal speeds.
 
 ::: figure fig:quadratic-drag-paths {fig=m1-02-quadratic-drag-paths interactive=quadratic-drag-paths width=0.9}
-Paths under quadratic drag at $\qty{20}{m/s}$ and 45°, and in vacuum (dashed). The terminal speeds are $\qty{32.4}{m/s}$ (a golf ball), $\qty{16}{m/s}$ and $\qty{8.4}{m/s}$ (a table tennis ball). A dot marks the top of each path. As the drag grows, the top moves forward and the fall becomes steeper.
+Paths under quadratic drag at $\qty{20}{m/s}$ and 45°, and in vacuum (dashed). The terminal speeds are $\qty{32.4}{m/s}$ (a golf ball), $\qty{16}{m/s}$ and $\qty{8.4}{m/s}$ (a table tennis ball). A dot marks the top of each path. As the drag grows, the top moves to a larger fraction of the range, from 53 to 62 percent, and the fall becomes steeper.
 :::
 
 ::: example ex:table-tennis-golf (A table tennis ball and a golf ball)
@@ -86,10 +86,10 @@ In vacuum the path is a parabola with a vertical axis, and the descent is the mi
 
 We show the first fact for a ball thrown straight up to the height $H$. Run the rise backward in time. It becomes a motion from rest at the top down to the ground. On the way up the air and gravity both point down, so the size of the acceleration is at least $g$. On the way down the air points up, so the size is at most $g$. From rest, a body with the larger acceleration covers $H$ in a shorter time. So the rise takes less time than the fall.
 
-The second fact comes from the horizontal motion. The air slows $v_x$ at all times, so the ball moves forward more slowly in the second half of its flight than in the first. The top of the path lies beyond the middle of the range, and the ball comes down at a steeper angle than it went up.
+The second fact comes mainly from the horizontal motion. The air slows $v_x$ at all times, so on the way down the ball moves forward more slowly than on the way up. In @fig:drag-asymmetry the top of the path lies beyond the middle of the range, and the ball comes down at 71°, steeper than the 45° of the launch.
 
 ::: figure fig:drag-asymmetry {fig=m1-02-drag-asymmetry width=0.9}
-The table tennis ball of @ex:table-tennis-golf, at intervals of $\qty{0.1}{s}$. It rises for $\qty{0.75}{s}$ and falls for $\qty{1.00}{s}$. The top is at $x = \qty{5.9}{m}$, which is 62 percent of the range. The dots are close together near the end, where the ball comes down at 71° below the horizontal at $\qty{7.0}{m/s}$, not far below $v_t$.
+The table tennis ball of @ex:table-tennis-golf, at intervals of $\qty{0.1}{s}$. It rises for $\qty{0.75}{s}$ and falls for $\qty{1.00}{s}$. The top is at $x = \qty{5.9}{m}$, which is 62 percent of the range. The dots are closest a little after the top, and they stay close together to the end, where the ball comes down at 71° below the horizontal at $\qty{7.0}{m/s}$, not far below $v_t$.
 :::
 
 ## The best angle is less than 45° {#sec:best-angle}

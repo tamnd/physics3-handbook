@@ -41,6 +41,6 @@ def velocity_tangent(c):
         q = r(T0 + dt)
         c.arrow(p, q, color="ink", width=0.6, dash="dashed" if k else "solid")
         c.point(q, None, r=1.3)
-    c.label((p + r(T0 + DTS[0])) / 2, r"\Delta\mathbf{r}", pos="above left")
+    c.label((p + r(T0 + DTS[0])) / 2, r"\Delta\mathbf{r}", pos="below")
     c.arrow(p, p + 0.9 * v(T0), color="accent", width=1.2, label=r"\mathbf{v}", pos="above")
     c.point(p, None)

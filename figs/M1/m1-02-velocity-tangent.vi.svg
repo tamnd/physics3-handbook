@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.16pt" height="126.95pt" viewBox="0 0 302.16 126.95">
 <!-- figure m1-02-velocity-tangent from figs/M1/m1-02-velocity-tangent.py, function velocity_tangent; fig:velocity-tangent -->
-<metadata id="m3-figure">{"name": "m1-02-velocity-tangent", "source": "figs/M1/m1-02-velocity-tangent.py", "function": "velocity_tangent", "labels": ["fig:velocity-tangent"], "sha256": "abb0695d7c0a7a5d480b86faf440b114bf3f8b9aa8c89ae843b3c02bfa313633", "alt": "A curved path with the origin O below it. Arrows from O to two points on the path are the position vectors r(t) and r(t + Delta t). Three chords go from the first point to later points, nearer each time. The velocity arrow at the first point lies along the tangent, the limit of the chords."}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-velocity-tangent", "source": "figs/M1/m1-02-velocity-tangent.py", "function": "velocity_tangent", "labels": ["fig:velocity-tangent"], "sha256": "87674997bae64581b308ae6702bc93cdd329a590cc613cd2706e57659b208b38", "alt": "A curved path with the origin O below it. Arrows from O to two points on the path are the position vectors r(t) and r(t + Delta t). Three chords go from the first point to later points, nearer each time. The velocity arrow at the first point lies along the tangent, the limit of the chords."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -95,10 +95,10 @@
 <use xlink:href="#glyph-0-3" x="152.772" y="67.755"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="120.113" y="25.001"/>
+<use xlink:href="#glyph-0-5" x="128.114" y="38.012"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="125.8" y="25.001"/>
+<use xlink:href="#glyph-1-0" x="133.801" y="38.012"/>
 </g>
 <g fill="#a1381b">
 <use xlink:href="#glyph-1-1" x="112.725" y="7.527"/>

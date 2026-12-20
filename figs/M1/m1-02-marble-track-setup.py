@@ -5,6 +5,8 @@ piece at the edge of a table. A marble released at the height h above the table 
 falls the height H to a sheet of paper on the floor, where it lands at the distance d. A phone films the edge.
 """
 
+import math
+
 from phb.figlib import WIDE, figure
 
 ALT = ("Not to scale. A ruler track slopes down from a pile of books onto a table and ends level at the table edge. "
@@ -21,16 +23,18 @@ def setup(c):
     for x in (-5.8, -0.2):
         c.segment((x, Ht - 0.15), (x, 0), color="ink", width=0.8)
     for k in range(3):
-        c.polygon([(-5.6, Ht + 0.3 * k), (-4.2, Ht + 0.3 * k), (-4.2, Ht + 0.3 * (k + 1)), (-5.6, Ht + 0.3 * (k + 1))],
+        c.polygon([(-5.9, Ht + 0.3 * k), (-4.7, Ht + 0.3 * k), (-4.7, Ht + 0.3 * (k + 1)), (-5.9, Ht + 0.3 * (k + 1))],
                   color="muted", width=0.5)
-    top = (-4.4, Ht + 0.9)
+    top = (-4.8, Ht + 0.9)
     c.segment(top, (-1.0, Ht + 0.05), color="ink", width=1.0)
     c.segment((-1.0, Ht + 0.05), (0, Ht + 0.05), color="ink", width=1.0)
-    m = (-3.9, Ht + 0.9 - 0.5 * 0.85 / 3.4 * 1 + 0.2)
+    slope = 0.85 / 3.8
+    xm = -3.8                # the marble rests on the track: its centre is r / cos(alpha) above the track
+    m = (xm, Ht + 0.9 - slope * (xm - top[0]) + 0.12 * math.hypot(1.0, slope))
     c.circle(m, 0.12, color="accent", width=0.6, fill="accent!45")
     c.helper((m[0], m[1] - 0.12), (m[0], Ht))
-    c.arrow((m[0] - 0.35, Ht), (m[0] - 0.35, m[1] - 0.12), color="ink", width=0.5, both=True)
-    c.label((m[0] - 0.35, (Ht + m[1]) / 2), "h", pos="left")
+    c.arrow((m[0] - 0.55, Ht), (m[0] - 0.55, m[1] - 0.12), color="ink", width=0.5, both=True)
+    c.label((m[0] - 0.55, (Ht + m[1] - 0.12) / 2), "h", pos="right")
     xs = [0.1 * k for k in range(0, 41)]
     d = 4.0
     c.curve([(x, Ht + 0.05 - (Ht + 0.05) * (x / d) ** 2) for x in xs], color="accent", dash="dashed")

@@ -1,7 +1,7 @@
 ---
 title: Vectơ vận tốc và vectơ gia tốc
 source: content/M1-mechanics/02-motion-in-space/02-velocity-and-acceleration-vectors.md
-source_hash: "44bf5434"
+source_hash: "5c0b20cb"
 translator: agent:m1ch02
 reviewed_by: ""
 ---
@@ -50,7 +50,7 @@ Trên một đường thẳng, gia tốc làm thay đổi tốc độ. Trên m�
 Tại một điểm của một đường đi trơn, đường tròn khớp nhất với đường đi có tâm nằm ở phía trong của khúc cong, trên pháp tuyến của đường đi. **Bán kính cong** $\rho$ là bán kính của đường tròn này. Khi hướng của tiếp tuyến quay một góc nhỏ $\mathrm{d}\psi$ trên độ dài cung $\mathrm{d}s$, thì $\rho = \mathrm{d}s/\mathrm{d}\psi$.
 :::
 
-Một đường thẳng có $\rho = \infty$, và một đường tròn bán kính $R$ có $\rho = R$ tại mọi điểm. @fig:curvature-circle cho thấy một đường đi có bán kính cong nhỏ ở chỗ nó cong gấp và bán kính cong lớn ở chỗ nó cong thoải. Trong chương này $\rho$ là bán kính cong; từ Chương 4 trở đi, $\rho$ là khối lượng riêng. Vectơ đơn vị $\hat{\mathbf{n}}$ là pháp tuyến của đường đi, hướng từ điểm đó về tâm của đường tròn.
+Một đường thẳng có $\rho = \infty$, và một đường tròn bán kính $R$ có $\rho = R$ tại mọi điểm. @fig:curvature-circle cho thấy một đường đi có bán kính cong nhỏ ở chỗ nó cong gấp và bán kính cong lớn ở chỗ nó cong thoải. Trong chương này, $\rho$ không có chỉ số dưới là bán kính cong, còn $\rho_\text{air}$ ở @sec:projectiles-in-air là khối lượng riêng của không khí. Từ Chương 4 trở đi, $\rho$ là khối lượng riêng. Vectơ đơn vị $\hat{\mathbf{n}}$ là pháp tuyến của đường đi, hướng từ điểm đó về tâm của đường tròn.
 
 ::: figure fig:curvature-circle {fig=m1-02-curvature-circle width=0.8}
 Đường tròn khớp nhất với đường đi tại hai điểm. Ở chỗ đường đi cong gấp, đường tròn nhỏ, $\rho_1 = 2$ đơn vị; ở chỗ nó cong thoải, đường tròn lớn, $\rho_2 = 4{,}2$ đơn vị. Mỗi tâm nằm ở phía trong của khúc cong.

@@ -24,7 +24,7 @@ trong đó $\hat{\mathbf{x}}$, $\hat{\mathbf{y}}$ và $\hat{\mathbf{z}}$ là cá
 Vectơ vị trí $\mathbf{r}$ của điểm $P$ là mũi tên từ gốc tọa độ $O$ đến $P$. Các đường đứt nét cho các thành phần $x$, $y$ và $z$ của nó. Các mũi tên ngắn tại $O$ là các vectơ đơn vị, mỗi vectơ dài 1.
 :::
 
-Vectơ $\mathbf{r}$ và bộ số $(x, y, z)$ là hai cách nhìn một vật. Bạn tính toán với bộ số và bạn nhìn vào mũi tên. Math 3.0 xây dựng cả hai cách nhìn với chứng minh đầy đủ (math3:A1, Chương 1, và math3:S23, Chương 1 và 2). Ở đây ta dùng các quy tắc về tổng, bội và độ dài, và không chứng minh lại chúng.
+Vectơ $\mathbf{r}$ và bộ số $(x, y, z)$ là hai cách nhìn cùng một đối tượng. Bạn tính toán với bộ số và bạn nhìn vào mũi tên. Math 3.0 xây dựng cả hai cách nhìn với chứng minh đầy đủ (math3:A1, Chương 1, và math3:S23, Chương 1 và 2). Ở đây ta dùng các quy tắc về tổng, bội và độ dài, và không chứng minh lại chúng.
 
 ## Độ dịch chuyển
 

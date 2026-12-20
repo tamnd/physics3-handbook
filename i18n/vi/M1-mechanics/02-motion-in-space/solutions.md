@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/M1-mechanics/02-motion-in-space/solutions.md
-source_hash: "73a2219b"
+source_hash: "2491ff48"
 translator: agent:m1ch02
 reviewed_by: ""
 ---
@@ -74,7 +74,7 @@ $\mathbf{v} = (3{,}0\,t;\ 4{,}0;\ -0{,}60\,t^2)\ \mathrm{m/s}$ và $\mathbf{a} =
 :::
 
 ::: solution exr:velocity-from-position
-Theo @prop:vector-derivative, lấy đạo hàm từng thành phần: $\mathbf{v} = 3{,}0\,t\,\hat{\mathbf{x}} + 4{,}0\,\hat{\mathbf{y}} - 0{,}60\,t^2\,\hat{\mathbf{z}}$ và $\mathbf{a} = 3{,}0\,\hat{\mathbf{x}} - 1{,}2\,t\,\hat{\mathbf{z}}$. Tại $t = \qty{2.0}{s}$, $\mathbf{v} = (6{,}0;\ 4{,}0;\ -2{,}4)\ \mathrm{m/s}$ với $v = \sqrt{36 + 16 + 5{,}76}\ \mathrm{m/s} = \qty{7.60}{m/s}$, và $\mathbf{a} = (3{,}0;\ 0;\ -2{,}4)\ \mathrm{m/s^2}$ với $a = \sqrt{9 + 5{,}76}\ \mathrm{m/s^2} = \qty{3.84}{m/s^2}$. Khi đó $\mathbf{a} \cdot \mathbf{v} = 18 + 5{,}76 = 23{,}8$ m²/s³ $> 0$. Vì $\mathrm{d}(v^2)/\mathrm{d}t = 2\,\mathbf{a} \cdot \mathbf{v}$, tốc độ tăng: $a_\parallel = 23{,}76/7{,}60$ m/s² $= \qty{3.13}{m/s^2}$.
+Theo @prop:vector-derivative, lấy đạo hàm từng thành phần: $\mathbf{v} = 3{,}0\,t\,\hat{\mathbf{x}} + 4{,}0\,\hat{\mathbf{y}} - 0{,}60\,t^2\,\hat{\mathbf{z}}$ và $\mathbf{a} = 3{,}0\,\hat{\mathbf{x}} - 1{,}2\,t\,\hat{\mathbf{z}}$. Tại $t = \qty{2.0}{s}$, $\mathbf{v} = (6{,}0;\ 4{,}0;\ -2{,}4)\ \mathrm{m/s}$ với $v = \sqrt{36 + 16 + 5{,}76}\ \mathrm{m/s} = \qty{7.60}{m/s}$, và $\mathbf{a} = (3{,}0;\ 0;\ -2{,}4)\ \mathrm{m/s^2}$ với $a = \sqrt{9 + 5{,}76}\ \mathrm{m/s^2} = \qty{3.84}{m/s^2}$. Khi đó $\mathbf{a} \cdot \mathbf{v} = (18 + 5{,}76)\ \mathrm{m^2/s^3} = \qty{23.8}{m^2/s^3} > 0$. Vì $v^2 = \mathbf{v} \cdot \mathbf{v}$, quy tắc đạo hàm của tích cho $2v\,\mathrm{d}v/\mathrm{d}t = 2\,\mathbf{a} \cdot \mathbf{v}$. Vậy tốc độ tăng, với tốc độ biến thiên $a_\parallel = \mathbf{a} \cdot \mathbf{v}/v = \qty{23.76}{m^2/s^3}/\qty{7.60}{m/s} = \qty{3.13}{m/s^2}$.
 :::
 
 ::: answer exr:air-one-percent
@@ -94,11 +94,11 @@ Tần số là $f = 1400/\qty{60}{s} = \qty{23.33}{Hz}$. Khi đó $\omega = 2\pi
 :::
 
 ::: answer exr:plane-crosswind
-Hướng mũi lệch $12{,}4^\circ$ về phía tây so với hướng bắc. Tốc độ so với mặt đất là $\qty{68.4}{m/s}$, và chuyến bay mất $\qty{4.39e3}{s}$, khoảng 73 phút.
+Hướng mũi lệch $8{,}7^\circ$ về phía tây so với hướng bắc. Tốc độ so với mặt đất là $\qty{58.6}{m/s}$, và chuyến bay mất $\qty{5.12e3}{s}$, khoảng 85 phút.
 :::
 
 ::: solution exr:plane-crosswind
-Lấy $\hat{\mathbf{x}}$ hướng đông và $\hat{\mathbf{y}}$ hướng bắc. Máy bay hướng mũi lệch một góc $\phi$ về phía tây so với hướng bắc, nên vận tốc của nó so với không khí là $\qty{70}{m/s} \times (-\sin\phi;\ \cos\phi)$. Vận tốc của nó so với mặt đất cộng thêm gió, $(\qty{15}{m/s};\ 0)$, theo @eq:relative-velocity. Để bay thẳng về phía bắc, phần hướng đông bằng không: $\sin\phi = 15/70 = 0{,}214$, nên $\phi = 12{,}4^\circ$. Tốc độ so với mặt đất là $\sqrt{(\qty{70}{m/s})^2 - (\qty{15}{m/s})^2} = \qty{68.4}{m/s}$, và chuyến bay mất $\qty{300}{km}/\qty{68.4}{m/s} = \qty{4.39e3}{s}$, tức 73,1 phút. Gió làm mất khoảng 2 phần trăm tốc độ, và mũi máy bay hướng hơi ngược gió.
+Lấy $\hat{\mathbf{x}}$ hướng đông và $\hat{\mathbf{y}}$ hướng bắc. Gió thổi về phía đông nam, nên vận tốc của gió là $\qty{15}{m/s} \times (\cos 45^\circ;\ -\sin 45^\circ) = (10{,}61;\ -10{,}61)\ \mathrm{m/s}$. Máy bay hướng mũi lệch một góc $\phi$ về phía tây so với hướng bắc, nên vận tốc của nó so với không khí là $\qty{70}{m/s} \times (-\sin\phi;\ \cos\phi)$. Vận tốc của nó so với mặt đất cộng thêm gió, theo @eq:relative-velocity. Để bay thẳng về phía bắc, phần hướng đông bằng không: $\sin\phi = 10{,}61/70 = 0{,}152$, nên $\phi = 8{,}7^\circ$. Tốc độ so với mặt đất là phần hướng bắc, $\qty{70}{m/s} \times \cos 8{,}7^\circ - \qty{10.61}{m/s} = \qty{69.19}{m/s} - \qty{10.61}{m/s} = \qty{58.6}{m/s}$, và chuyến bay mất $\qty{300}{km}/\qty{58.6}{m/s} = \qty{5.12e3}{s}$, tức 85,3 phút. Gió làm mất 16 phần trăm tốc độ. Việc quay mũi máy bay chỉ làm mất khoảng 1 phần trăm; phần còn lại là do thành phần của gió thổi ngược chiều máy bay, điều mà dòng nước của @ex:boat-river không có.
 :::
 
 ::: answer exr:clear-the-wall
@@ -210,7 +210,7 @@ Phần của $\mathbf{a}$ hướng về tâm là $v^2/r = \qty{4.0}{m/s^2} \time
 :::
 
 ::: answer exr:best-angle-height
-Với $\qty{13}{m/s}$ từ độ cao $\qty{2.0}{m}$: 42,0°, với tầm xa $\qty{19.1}{m}$. Ở 45°, tầm xa là $\qty{19.0}{m}$, ít hơn $\qty{0.08}{m}$.
+Với $\qty{13}{m/s}$ từ độ cao $\qty{2.0}{m}$: 42,0°, với tầm xa $\qty{19.1}{m}$. Ở 45°, tầm xa là $\qty{19.0}{m}$, ít hơn $\qty{0.09}{m}$.
 :::
 
 ::: hint exr:best-angle-height

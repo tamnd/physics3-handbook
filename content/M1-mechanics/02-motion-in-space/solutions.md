@@ -70,7 +70,7 @@ $\mathbf{v} = (3.0\,t, 4.0, -0.60\,t^2)\ \mathrm{m/s}$ and $\mathbf{a} = (3.0, 0
 :::
 
 ::: solution exr:velocity-from-position
-By @prop:vector-derivative, differentiate each component: $\mathbf{v} = 3.0\,t\,\hat{\mathbf{x}} + 4.0\,\hat{\mathbf{y}} - 0.60\,t^2\,\hat{\mathbf{z}}$ and $\mathbf{a} = 3.0\,\hat{\mathbf{x}} - 1.2\,t\,\hat{\mathbf{z}}$. At $t = \qty{2.0}{s}$, $\mathbf{v} = (6.0, 4.0, -2.4)\ \mathrm{m/s}$ with $v = \sqrt{36 + 16 + 5.76}\ \mathrm{m/s} = \qty{7.60}{m/s}$, and $\mathbf{a} = (3.0, 0, -2.4)\ \mathrm{m/s^2}$ with $a = \sqrt{9 + 5.76}\ \mathrm{m/s^2} = \qty{3.84}{m/s^2}$. Then $\mathbf{a} \cdot \mathbf{v} = 18 + 5.76 = 23.8$ m²/s³ $> 0$. Since $\mathrm{d}(v^2)/\mathrm{d}t = 2\,\mathbf{a} \cdot \mathbf{v}$, the speed grows: $a_\parallel = 23.76/7.60$ m/s² $= \qty{3.13}{m/s^2}$.
+By @prop:vector-derivative, differentiate each component: $\mathbf{v} = 3.0\,t\,\hat{\mathbf{x}} + 4.0\,\hat{\mathbf{y}} - 0.60\,t^2\,\hat{\mathbf{z}}$ and $\mathbf{a} = 3.0\,\hat{\mathbf{x}} - 1.2\,t\,\hat{\mathbf{z}}$. At $t = \qty{2.0}{s}$, $\mathbf{v} = (6.0, 4.0, -2.4)\ \mathrm{m/s}$ with $v = \sqrt{36 + 16 + 5.76}\ \mathrm{m/s} = \qty{7.60}{m/s}$, and $\mathbf{a} = (3.0, 0, -2.4)\ \mathrm{m/s^2}$ with $a = \sqrt{9 + 5.76}\ \mathrm{m/s^2} = \qty{3.84}{m/s^2}$. Then $\mathbf{a} \cdot \mathbf{v} = (18 + 5.76)\ \mathrm{m^2/s^3} = \qty{23.8}{m^2/s^3} > 0$. Since $v^2 = \mathbf{v} \cdot \mathbf{v}$, the product rule gives $2v\,\mathrm{d}v/\mathrm{d}t = 2\,\mathbf{a} \cdot \mathbf{v}$. So the speed grows, at the rate $a_\parallel = \mathbf{a} \cdot \mathbf{v}/v = \qty{23.76}{m^2/s^3}/\qty{7.60}{m/s} = \qty{3.13}{m/s^2}$.
 :::
 
 ::: answer exr:air-one-percent
@@ -90,11 +90,11 @@ The frequency is $f = 1400/\qty{60}{s} = \qty{23.33}{Hz}$. Then $\omega = 2\pi f
 :::
 
 ::: answer exr:plane-crosswind
-Head $12.4^\circ$ west of north. The speed relative to the ground is $\qty{68.4}{m/s}$, and the flight takes $\qty{4.39e3}{s}$, about 73 minutes.
+Head $8.7^\circ$ west of north. The speed relative to the ground is $\qty{58.6}{m/s}$, and the flight takes $\qty{5.12e3}{s}$, about 85 minutes.
 :::
 
 ::: solution exr:plane-crosswind
-Take $\hat{\mathbf{x}}$ east and $\hat{\mathbf{y}}$ north. The plane heads at the angle $\phi$ west of north, so its velocity relative to the air is $\qty{70}{m/s} \times (-\sin\phi, \cos\phi)$. Its velocity relative to the ground adds the wind, $(\qty{15}{m/s}, 0)$, by @eq:relative-velocity. For a path due north the east part is zero: $\sin\phi = 15/70 = 0.214$, so $\phi = 12.4^\circ$. The speed relative to the ground is $\sqrt{(\qty{70}{m/s})^2 - (\qty{15}{m/s})^2} = \qty{68.4}{m/s}$, and the flight takes $\qty{300}{km}/\qty{68.4}{m/s} = \qty{4.39e3}{s}$, or 73.1 minutes. The wind costs about 2 percent of the speed, and the nose of the plane points a little into the wind.
+Take $\hat{\mathbf{x}}$ east and $\hat{\mathbf{y}}$ north. The wind blows toward the south-east, so its velocity is $\qty{15}{m/s} \times (\cos 45^\circ, -\sin 45^\circ) = (10.61, -10.61)\ \mathrm{m/s}$. The plane heads at the angle $\phi$ west of north, so its velocity relative to the air is $\qty{70}{m/s} \times (-\sin\phi, \cos\phi)$. Its velocity relative to the ground adds the wind, by @eq:relative-velocity. For a path due north the east part is zero: $\sin\phi = 10.61/70 = 0.152$, so $\phi = 8.7^\circ$. The speed relative to the ground is the north part, $\qty{70}{m/s} \times \cos 8.7^\circ - \qty{10.61}{m/s} = \qty{69.19}{m/s} - \qty{10.61}{m/s} = \qty{58.6}{m/s}$, and the flight takes $\qty{300}{km}/\qty{58.6}{m/s} = \qty{5.12e3}{s}$, or 85.3 minutes. The wind costs 16 percent of the speed. The turn of the nose costs only about 1 percent; the rest is the part of the wind that blows against the plane, which the current of @ex:boat-river does not have.
 :::
 
 ::: answer exr:clear-the-wall
@@ -206,7 +206,7 @@ The part of $\mathbf{a}$ toward the centre is $v^2/r = \qty{4.0}{m/s^2} \times \
 :::
 
 ::: answer exr:best-angle-height
-For $\qty{13}{m/s}$ from $\qty{2.0}{m}$: 42.0°, with a range of $\qty{19.1}{m}$. At 45° the range is $\qty{19.0}{m}$, $\qty{0.08}{m}$ less.
+For $\qty{13}{m/s}$ from $\qty{2.0}{m}$: 42.0°, with a range of $\qty{19.1}{m}$. At 45° the range is $\qty{19.0}{m}$, $\qty{0.09}{m}$ less.
 :::
 
 ::: hint exr:best-angle-height

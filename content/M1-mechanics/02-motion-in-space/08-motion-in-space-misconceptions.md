@@ -37,7 +37,7 @@ A curved tube on a table, seen from above. The ball leaves the end of the tube o
 
 *Why it seems right.* A ball thrown straight up does stop at the top. A slanting throw seems to be the same.
 
-*The physics.* At the top only the vertical part of the velocity is zero. The horizontal part $v_0\cos\theta$ stays the same through the whole flight, as @sec:independent-components shows, so the ball moves sideways at the top. Even for a ball thrown straight up, the acceleration is $\mathbf{g}$ at the top: the velocity is zero for an instant, but it changes, from up to down. If the acceleration were zero there, the ball would stay at the top.
+*The physics.* At the top only the vertical part of the velocity is zero. When air does not matter, the horizontal part $v_0\cos\theta$ stays the same through the whole flight, as @sec:independent-components shows, so the ball moves sideways at the top. Even for a ball thrown straight up, the acceleration is $\mathbf{g}$ at the top: the velocity is zero for an instant, but it changes, from up to down. If the acceleration were zero there, the ball would stay at the top.
 :::
 
 ::: misconception mis:no-acceleration-circle (Uniform circular motion has no acceleration)

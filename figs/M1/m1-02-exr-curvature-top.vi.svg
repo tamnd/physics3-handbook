@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="204.77pt" height="115.03pt" viewBox="0 0 204.77 115.03">
 <!-- figure m1-02-exr-curvature-top from figs/M1/m1-02-exr-curvature-top.py, function curvature_top; fig:exr-curvature-top -->
-<metadata id="m3-figure">{"name": "m1-02-exr-curvature-top", "source": "figs/M1/m1-02-exr-curvature-top.py", "function": "curvature_top", "labels": ["fig:exr-curvature-top"], "sha256": "ad757bb6f3f4fc95e00f4879b90f25654190694c69098586d48eb71b356175d5", "alt": "A tall parabolic path. At its top a dashed circle fits the path, with its centre below the top. A radius of the circle is marked rho. At the top the velocity points to the right and g points down, toward the centre."}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-exr-curvature-top", "source": "figs/M1/m1-02-exr-curvature-top.py", "function": "curvature_top", "labels": ["fig:exr-curvature-top"], "sha256": "36091cd84da496357fd77d6a0b3b0c516eea306bf4d3efe728d0294f86b3f443", "alt": "A tall parabolic path. At its top a dashed circle fits the path, with its centre below the top. A radius of the circle is marked rho. At the top the velocity points to the right and g points down, toward the centre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -65,7 +65,7 @@
 <g clip-path="url(#clip-2)">
 <path fill="none" stroke-width="0.697" stroke="#a1381b" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 154.04 -65.25 C 154.04 -37.28 131.36 -14.6 103.38 -14.6 C 75.41 -14.6 52.72 -37.28 52.72 -65.25 C 52.72 -93.23 75.41 -115.91 103.38 -115.91 C 131.36 -115.91 154.04 -93.23 154.04 -65.25 Z M 154.04 -65.25 " transform="matrix(0.992, 0, 0, -0.992, -1.357, -3.193)"/>
 </g>
-<path fill="none" stroke-width="0.598" stroke="#a1381b" stroke-miterlimit="10" d="M 103.38 -65.25 L 144.88 -94.31 " transform="matrix(0.992, 0, 0, -0.992, -1.357, -3.193)"/>
+<path fill="none" stroke-width="0.598" stroke="#a1381b" stroke-miterlimit="10" d="M 103.38 -65.25 L 147.26 -39.94 " transform="matrix(0.992, 0, 0, -0.992, -1.357, -3.193)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 103.38 -14.6 L 125.4 -14.6 " transform="matrix(0.992, 0, 0, -0.992, -1.357, -3.193)"/>
 <path fill="#1f2328" stroke-width="0.794" stroke="#1f2328" stroke-miterlimit="10" d="M 3.53 0 L 1.32 0.81 L 2.06 0 L 1.32 -0.81 Z M 3.53 0 " transform="matrix(0.992, 0, 0, -0.992, 121.149, 11.283)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 103.38 -14.6 L 103.38 -29.16 " transform="matrix(0.992, 0, 0, -0.992, -1.357, -3.193)"/>
@@ -74,7 +74,7 @@
 <path fill="#1f2328" stroke-width="0.794" stroke="#1f2328" stroke-miterlimit="10" d="M 3.53 0 L 1.31 0.81 L 2.06 0 L 1.32 -0.81 Z M 3.53 0 " transform="matrix(0.495, -0.859, -0.859, -0.495, 24.144, 69.323)"/>
 <path fill="#1f2328" d="M 102.54 61.52 C 102.54 60.75 101.92 60.13 101.16 60.13 C 100.39 60.13 99.78 60.75 99.78 61.52 C 99.78 62.28 100.39 62.9 101.16 62.9 C 101.92 62.9 102.54 62.28 102.54 61.52 Z M 102.54 61.52 "/>
 <g fill="#a1381b">
-<use xlink:href="#glyph-0-0" x="124.962" y="70.621"/>
+<use xlink:href="#glyph-0-0" x="126.142" y="56.106"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="123.46" y="7.333"/>

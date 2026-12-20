@@ -40,7 +40,7 @@ ALT = ("Two panels. Left: ten points of the acceleration a, from about 4 to 25 m
 def plot(a, b):
     ph.plot_frame(a, 0, 330, 0, 30, x=r"\omega^2", xunit=r"rad^2/s^2", y="a", yunit=r"m/s^2",
                   xticks=(0, 100, 200, 300), yticks=(0, 10, 20, 30))
-    ph.fit_line(a, FIT, 0, 330, label=r"a = r\,\omega^2 + c", at=0.55, pos="above left")
+    ph.fit_line(a, FIT, 0, 330, label=r"a = r\,\omega^2 + c", at=0.6, pos="below right")
     ph.errorbars(a, W2, A, S)
     a.caption = "data and weighted fit"
     ph.plot_frame(b, 0, 330, -2, 2, x=r"\omega^2", y=r"a - a_\text{fit}", yunit=r"m/s^2",

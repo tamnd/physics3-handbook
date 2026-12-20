@@ -38,4 +38,4 @@ def polar_unit(c):
     c.arrow(p, p + RH, color="accent", width=1.1, label=r"\hat{\mathbf{r}}", pos="right")
     c.arrow(p, p + TH_HAT, color="accent", width=1.1, label=r"\hat{\boldsymbol{\theta}}", pos="above")
     c.right_angle(p, p + RH, p + TH_HAT)
-    c.point(p, "P", pos="below right")
+    c.point(p, "P", pos="right")

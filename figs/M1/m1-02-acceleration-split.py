@@ -35,7 +35,7 @@ def acceleration_split(c):
     n_hat = np.array([0.0, 1.0])
     c.helper(p, ctr)
     c.point(ctr, None, r=1.2)
-    c.label(ctr, r"\rho", pos="right")
+    c.label((p + ctr) / 2, r"\rho", pos="right")
     c.arrow(p, p + 1.3 * t_hat, color="ink", width=0.9, label=r"\mathbf{v}", pos="below")
     pa = p + S * AT * t_hat
     pn = p + S * AN * n_hat

@@ -46,7 +46,7 @@ On a line the acceleration changes the speed. On a curve it can also change the 
 At a point of a smooth path, the circle that fits the path best has its centre on the inner side of the bend, on the normal to the path. The **radius of curvature** $\rho$ is the radius of this circle. When the direction of the tangent turns by a small angle $\mathrm{d}\psi$ over the arc length $\mathrm{d}s$, then $\rho = \mathrm{d}s/\mathrm{d}\psi$.
 :::
 
-A straight line has $\rho = \infty$, and a circle of radius $R$ has $\rho = R$ at every point. @fig:curvature-circle shows a path with a small radius of curvature where it bends sharply and a large one where it bends gently. In this chapter $\rho$ is the radius of curvature; from Chapter 4 on, $\rho$ is the density. The unit vector $\hat{\mathbf{n}}$ is the normal to the path, from the point toward the centre of the circle.
+A straight line has $\rho = \infty$, and a circle of radius $R$ has $\rho = R$ at every point. @fig:curvature-circle shows a path with a small radius of curvature where it bends sharply and a large one where it bends gently. In this chapter $\rho$ with no subscript is the radius of curvature, and $\rho_\text{air}$ in @sec:projectiles-in-air is the density of the air. From Chapter 4 on, $\rho$ is the density. The unit vector $\hat{\mathbf{n}}$ is the normal to the path, from the point toward the centre of the circle.
 
 ::: figure fig:curvature-circle {fig=m1-02-curvature-circle width=0.8}
 The circle that fits the path best at two points. Where the path bends sharply the circle is small, $\rho_1 = 2$ units; where it bends gently the circle is large, $\rho_2 = 4.2$ units. Each centre lies on the inner side of the bend.

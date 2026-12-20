@@ -41,7 +41,7 @@ In vector form, $\mathbf{r}(t) = \mathbf{v}_0 t + \tfrac12\mathbf{g}t^2$. The ho
 A ball thrown at $\qty{12}{m/s}$ at 55°, with a dot every $\qty{0.2}{s}$. The shadow of the ball on the $x$ axis moves the same distance in each step. The shadow on the $y$ axis slows down, stops at the top and comes back, as a ball thrown straight up at $v_0\sin\theta$.
 :::
 
-Now we can answer the Predict question of the opening. A ball thrown horizontally has $\theta = 0$, so $y(t) = -\tfrac12 g t^2$, and this does not contain $v_0$. From a table $\qty{0.80}{m}$ high the ball reaches the floor after $t = \sqrt{2 \times \qty{0.80}{m}/g} = \qty{0.40}{s}$, at any horizontal speed. At $\qty{4.0}{m/s}$ it goes $x = \qty{4.0}{m/s} \times \qty{0.404}{s} = \qty{1.6}{m}$, twice as far as at $\qty{2.0}{m/s}$ and in the same time.
+Now we can answer the Predict question of the opening. A ball thrown horizontally has $\theta = 0$, so $y(t) = -\tfrac12 g t^2$, and this does not contain $v_0$. From a table $\qty{0.80}{m}$ high the ball reaches the floor after $t = \sqrt{2 \times \qty{0.80}{m}/g} = \qty{0.40}{s}$, at any horizontal speed. At $\qty{4.0}{m/s}$ it goes $x = \qty{4.0}{m/s} \times \qty{0.40}{s} = \qty{1.6}{m}$, twice as far as at $\qty{2.0}{m/s}$ and in the same time.
 
 ## The path is a parabola
 
@@ -125,7 +125,7 @@ The ball of @ex:ball-off-table, to scale. It lands $\qty{0.685}{m}$ from the tab
 
 ## The envelope of all paths {#sec:envelope}
 
-Fix the speed $v_0$ and change the angle. Which points can the projectile reach? The target of @ex:target-angle can be hit when @eq:aim-quadratic has a real root, that is when its discriminant is not negative:
+Fix the speed $v_0$ and change the angle. Which points can the projectile reach? A target $(x, y)$, as in @ex:target-angle, can be hit when @eq:aim-quadratic has a real root, that is when its discriminant is not negative:
 
 $$ x^2 - 4\,\frac{gx^2}{2v_0^2}\left(y + \frac{gx^2}{2v_0^2}\right) \geq 0 \quad\Longleftrightarrow\quad y \leq \frac{v_0^2}{2g} - \frac{g}{2v_0^2}\,x^2. $$ {#eq:safety-envelope}
 
@@ -152,7 +152,7 @@ $$ d = A\sqrt{h}. $$ {#eq:galileo-model}
 Galileo's folio 116v redrawn from its numbers, to scale in punti. The ball leaves a table 828 punti high horizontally after it descends the height $h$, and it lands at the distance $d$ marked on the floor. Solid and dashed lines alternate from one path to the next.
 :::
 
-A test needs an uncertainty, and Galileo gave none. We estimate it from the scatter of the points. The [least-squares line]{.idx} through the origin has $A = \sum d_i\sqrt{h_i}/\sum h_i = 47.09$ punti$^{1/2}$. The residuals $d_i - A\sqrt{h_i}$ are $-16$, $+19$, $-4$, $-15$ and $+11$ punti, and their standard deviation, with 4 degrees of freedom, is 15 punti, about 1.2 percent of $d$. Then the uncertainty of $A$ is $15/\sqrt{\sum h_i} = 0.26$ punti$^{1/2}$, so $A = 47.09(26)$ punti$^{1/2}$. @fig:galileo-fit shows the fit with error bars of 15 punti and the residuals. The residuals have no trend, so the $\sqrt{h}$ law describes the data to 1 or 2 percent.
+A test needs an uncertainty, and Galileo gave none. We estimate it from the scatter of the points. The [least-squares line]{.idx} through the origin has $A = \sum d_i\sqrt{h_i}/\sum h_i = 47.09$ punti$^{1/2}$. The residuals $d_i - A\sqrt{h_i}$ are $-16$, $+19$, $-4$, $-15$ and $+11$ punti, and their standard deviation, with 4 degrees of freedom, is 15.4 punti, about 1.2 percent of $d$. Then the uncertainty of $A$ is $15.4/\sqrt{\sum h_i} = 0.26$ punti$^{1/2}$, so $A = 47.09(26)$ punti$^{1/2}$. @fig:galileo-fit shows the fit with error bars of 15 punti and the residuals. The residuals have no trend, so the $\sqrt{h}$ law describes the data to 1 or 2 percent.
 
 ::: figure fig:galileo-fit {fig=m1-02-galileo-fit width=1}
 Galileo's distances against $\sqrt{h}$ with the fit $d = A\sqrt{h}$ (solid), and the line of a sphere that rolls without slipping, $d = 2\sqrt{5hH/7}$ (dashed). The error bars, 15 punti, are the scatter of the residuals; Galileo recorded no uncertainty. (b) The residuals.

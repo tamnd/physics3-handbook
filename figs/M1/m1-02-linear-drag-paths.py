@@ -25,7 +25,7 @@ ALT = ("A dashed parabola from the origin lands near 41 m. Three solid paths sta
        "near its end. Two vertical dotted lines mark the limits that the two shortest paths approach.")
 
 
-@figure("m1-02-linear-drag-paths", size=(FULL, 2.2), alt=ALT)
+@figure("m1-02-linear-drag-paths", size=(FULL - 0.5, 2.2), alt=ALT)
 def linear_paths(c):
     c.axes(0, 44, 0, 11.5, xlabel=r"x\ \mathrm{(m)}", ylabel=r"y\ \mathrm{(m)}", xticks=range(0, 45, 10),
            yticks=(0, 5, 10), over=1.5)

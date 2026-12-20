@@ -41,4 +41,4 @@ def hose(c):
     c.arrow((D + 2.0, 0), (D + 2.0, SILL), color="ink", width=0.5, both=True)
     c.label((D + 2.0, SILL / 2), r"10\ \mathrm{m}", pos="right")
     c.arrow((1.0, 0), (1.0, H0), color="ink", width=0.5, both=True)
-    c.label((1.0, H0 / 2), r"1.0\ \mathrm{m}", pos="right", size="footnotesize")
+    c.label((1.0, H0 / 2), r"1.0\ \mathrm{m}", pos="right")

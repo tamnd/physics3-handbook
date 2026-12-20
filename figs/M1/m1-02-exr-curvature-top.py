@@ -33,9 +33,9 @@ def curvature_top(c):
     c.curve(path, color="ink", width=0.9)
     c.circle((XTOP, YTOP - RHO), RHO, color="accent", dash="dashed", width=0.7)
     c.point((XTOP, YTOP - RHO), None, r=1.4)
-    ex, ey = math.cos(math.radians(-35)), math.sin(math.radians(-35))
+    ex, ey = math.cos(math.radians(30)), math.sin(math.radians(30))
     c.segment((XTOP, YTOP - RHO), (XTOP + RHO * ex, YTOP - RHO + RHO * ey), color="accent", width=0.6)
-    c.label((XTOP + 0.5 * RHO * ex, YTOP - RHO + 0.5 * RHO * ey), r"\rho", pos="above right", color="accent")
+    c.label((XTOP + 0.5 * RHO * ex, YTOP - RHO + 0.5 * RHO * ey), r"\rho", pos="below right", color="accent")
     c.vector((XTOP, YTOP), (5.0, 0.0), color="ink", label=r"\mathbf{v}", pos="above")
     c.vector((XTOP, YTOP), (0.0, -3.5), color="ink", label=r"\mathbf{g}", pos="left")
     c.vector((0, 0), (0.25 * VX, 0.25 * V0 * math.sin(math.radians(TH))), color="ink", label=r"\mathbf{v}_0",

@@ -32,7 +32,7 @@ The drum of a washing machine has a radius of $\qty{0.25}{m}$ and turns 1400 tim
 :::
 
 ::: exercise exr:plane-crosswind {level=1 kind=computation}
-A small plane flies at $\qty{70}{m/s}$ relative to the air. The wind blows toward the east at $\qty{15}{m/s}$. The pilot wants to fly due north to a town $\qty{300}{km}$ away. In which direction must the plane head? Find its speed relative to the ground and the time of the flight.
+A small plane flies at $\qty{70}{m/s}$ relative to the air. The wind blows toward the south-east at $\qty{15}{m/s}$. The pilot wants to fly due north to a town $\qty{300}{km}$ away. In which direction must the plane head? Find its speed relative to the ground and the time of the flight.
 :::
 
 ::: exercise exr:clear-the-wall {level=2 kind=computation}
