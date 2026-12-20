@@ -1,0 +1,5 @@
+# The labels of figs/M2/m2-02-opening.py in Vietnamese.
+'Three graphs, one above the other, with one time axis from 0 to 20 seconds. Top: a swing oscillates with a period of about 3 seconds, and its swings shrink slowly, to about two thirds after 20 seconds. Middle: a guitar string at 196 hertz, drawn as a shaded band between two curves that close in; the band is almost gone after 5 seconds. Bottom: a car body after a bump bounces once or twice and is still after about 1.5 seconds.': 'Ba đồ thị xếp chồng lên nhau, chung một trục thời gian từ 0 đến 20 giây. Trên cùng: một chiếc xích đu dao động với chu kì khoảng 3 giây, và các lần đưa của nó nhỏ dần chậm, còn khoảng hai phần ba sau 20 giây. Giữa: một dây đàn guitar ở 196 héc, vẽ thành một dải tô màu giữa hai đường cong khép dần; dải gần như biến mất sau 5 giây. Dưới cùng: thân một chiếc ô tô sau một ổ gà nhún một hai lần rồi đứng yên sau khoảng 1,5 giây.'
+'a car after a bump': 'một chiếc ô tô sau một ổ gà'
+'a guitar string, 196 Hz': 'một dây đàn guitar, 196 Hz'
+'a swing': 'một chiếc xích đu'

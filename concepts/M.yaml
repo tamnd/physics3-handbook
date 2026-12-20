@@ -1050,55 +1050,59 @@
   term:
     en: damping
     vi: sự tắt dần
-  home: M2/02-damping
+  home: M2/02-damping/01-dmp-decay
   prerequisites: [simple-harmonic-motion, drag-force]
 - id: damped-oscillator
   term:
     en: damped oscillator
+    vi: dao động tử tắt dần
   forms:
     en: [damped oscillators]
-  home: M2/02-damping
+  home: M2/02-damping/02-dmp-equation
   prerequisites: [simple-harmonic-motion, drag-force]
 - id: damping-rate
   term:
     en: damping rate
-  home: M2/02-damping
+    vi: hệ số tắt dần
+  home: M2/02-damping/02-dmp-equation
   prerequisites: [damped-oscillator]
 - id: quality-factor
   term:
     en: quality factor
     vi: hệ số phẩm chất
-  home: M2/02-damping
+  home: M2/02-damping/04-dmp-energy-q
   prerequisites: [damping-rate, angular-frequency]
 - id: logarithmic-decrement
   term:
     en: logarithmic decrement
-  home: M2/02-damping
+    vi: giảm lượng lôga
+  home: M2/02-damping/04-dmp-energy-q
   prerequisites: [damped-oscillator]
 - id: underdamped-motion
   term:
     en: underdamped motion
     vi: tắt dần yếu
-  home: M2/02-damping
+  home: M2/02-damping/03-dmp-regimes
   prerequisites: [damped-oscillator]
 - id: critical-damping
   term:
     en: critical damping
     vi: tắt dần tới hạn
-  home: M2/02-damping
+  home: M2/02-damping/03-dmp-regimes
   prerequisites: [damped-oscillator]
 - id: overdamped-motion
   term:
     en: overdamped motion
     vi: tắt dần mạnh
-  home: M2/02-damping
+  home: M2/02-damping/03-dmp-regimes
   prerequisites: [damped-oscillator]
 - id: envelope
   term:
     en: envelope
+    vi: đường bao
   forms:
     en: [envelopes]
-  home: M2/02-damping
+  home: M2/02-damping/02-dmp-equation
   prerequisites: [damped-oscillator]
 - id: driven-oscillator
   term:

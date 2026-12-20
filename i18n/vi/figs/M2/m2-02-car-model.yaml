@@ -1,0 +1,5 @@
+# The labels of figs/M2/m2-02-car-model.py in Vietnamese.
+'(a)~a quarter of the car': '(a)~một phần tư chiếc xe'
+'(b)~the bounce test': '(b)~phép thử nhún'
+'Two panels. The first shows a block, a quarter of a car body, held above a wheel on the road by a coil spring and a damper side by side. The second is a graph of the displacement of the body against time from 0 to 2 seconds after it is pushed down and let go. For the real car the curve passes zero, overshoots to minus 0.37 at 0.4 seconds, and settles after one bounce. For critical damping it returns to zero without crossing.': 'Hai hình. Hình thứ nhất là một khối, một phần tư thân xe, được giữ phía trên một bánh xe trên mặt đường bởi một lò xo xoắn và một bộ giảm chấn đặt cạnh nhau. Hình thứ hai là đồ thị độ dời của thân xe theo thời gian từ 0 đến 2 giây sau khi thân xe bị ấn xuống rồi thả ra. Với chiếc xe thật, đường cong đi qua 0, vọt lố tới âm 0,37 ở 0,4 giây, và yên lại sau một lần nhún. Với tắt dần tới hạn, nó trở về 0 mà không cắt qua.'
+'critical': 'tới hạn'

@@ -1,0 +1,4 @@
+# The labels of figs/M2/m2-02-dashpot-fbd.py in Vietnamese.
+'(a)~the model': '(a)~mô hình'
+'(b)~the forces along the table': '(b)~các lực dọc theo mặt bàn'
+'Two drawings. The first shows a block on a table, joined to a wall on the left by a spring above and a dashpot below, a piston in a cylinder of oil. A dashed line marks the position of equilibrium, and an arrow marks the displacement x of the block to the right of it. The second shows the block alone with its velocity v to the right and two forces to the left: the spring force minus k x and the drag force minus b v.': 'Hai hình vẽ. Hình thứ nhất là một khối trên mặt bàn, nối với bức tường bên trái bởi một lò xo ở trên và một bộ giảm chấn ở dưới, gồm một pít-tông trong một xi lanh dầu. Một đường nét đứt đánh dấu vị trí cân bằng, và một mũi tên đánh dấu độ dời x của khối về bên phải vị trí đó. Hình thứ hai vẽ riêng khối với vận tốc v hướng sang phải và hai lực hướng sang trái: lực lò xo âm k x và lực cản âm b v.'

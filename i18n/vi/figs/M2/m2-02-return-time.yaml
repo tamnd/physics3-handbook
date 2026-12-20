@@ -1,0 +1,5 @@
+# The labels of figs/M2/m2-02-return-time.py in Vietnamese.
+'$\text{critical: } 5.83$': '$\text{tới hạn: } 5.83$'
+'A graph of the settling time, in units of one over omega zero, against gamma over omega zero from 0 to 6. On the left, for weak damping, the time starts above the top of the graph and falls in steps as the damping grows, to a sharp minimum of about 3.6 near gamma equal to 1.56 omega zero. It then jumps up to 5.8 at critical damping, gamma equal to 2 omega zero, and from there it rises steadily to about 23 at gamma equal to 6 omega zero. The region left of critical damping is shaded and marked overshoot.': 'Đồ thị thời gian ổn định, tính theo đơn vị một trên omega không, theo gamma chia omega không từ 0 đến 6. Bên trái, với tắt dần yếu, thời gian bắt đầu ở trên mép trên của đồ thị và giảm theo bậc khi tắt dần tăng, tới một cực tiểu nhọn khoảng 3,6 gần gamma bằng 1,56 omega không. Sau đó nó nhảy lên 5,8 ở tắt dần tới hạn, gamma bằng 2 omega không, và từ đó tăng đều tới khoảng 23 ở gamma bằng 6 omega không. Vùng bên trái tắt dần tới hạn được tô màu và ghi là vọt lố.'
+'no overshoot': 'không vọt lố'
+'overshoot': 'vọt lố'

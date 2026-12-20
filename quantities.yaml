@@ -635,6 +635,76 @@
   dim: L^3
   unit: m^3
   home: M2/01-harmonic-oscillator
+- symbol: \gamma
+  name: damping rate
+  dim: T^-1
+  unit: 1/s
+  home: M2/02-damping
+- symbol: \omega_\mathrm{d}
+  name: angular frequency of a damped oscillator
+  dim: T^-1
+  unit: rad/s
+  home: M2/02-damping
+- symbol: T_\mathrm{d}
+  name: period of a damped oscillator
+  dim: T
+  unit: s
+  home: M2/02-damping
+- symbol: b_\mathrm{c}
+  name: drag constant of critical damping
+  dim: M T^-1
+  unit: kg/s
+  home: M2/02-damping
+- symbol: Q
+  name: quality factor
+  dim: 1
+  unit: 1
+  home: M2/02-damping
+- symbol: \tau
+  name: decay time of the energy of an oscillator
+  dim: T
+  unit: s
+  home: M2/02-damping
+- symbol: \Lambda
+  name: logarithmic decrement
+  dim: 1
+  unit: 1
+  home: M2/02-damping
+- symbol: A
+  name: amplitude of an oscillation
+  dim: L
+  unit: m
+  home: M2/02-damping
+- symbol: L
+  name: length of a pendulum
+  dim: L
+  unit: m
+  home: M2/02-damping
+- symbol: s
+  name: root of the characteristic equation
+  dim: T^-1
+  unit: 1/s
+  home: M2/02-damping
+- symbol: C
+  name: constant of a solution, a displacement
+  dim: L
+  unit: m
+  home: M2/02-damping
+- symbol: D
+  name: constant of a solution, a speed
+  dim: L T^-1
+  unit: m/s
+  home: M2/02-damping
+- symbol: \varphi
+  name: phase constant
+  dim: 1
+  unit: rad
+  home: M2/02-damping
+- symbol: E_0
+  name: energy of an oscillator at the start
+  dim: M L^2 T^-2
+  unit: J
+  home: M2/02-damping
 
 # Chapter 10, Dispersion
 - symbol: k

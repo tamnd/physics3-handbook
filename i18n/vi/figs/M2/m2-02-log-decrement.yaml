@@ -1,0 +1,5 @@
+# The labels of figs/M2/m2-02-log-decrement.py in Vietnamese.
+'$\text{slope } {-\Lambda}$': '$\text{hệ số góc } {-\Lambda}$'
+'(a)~the maxima': '(a)~các cực đại'
+'(b)~$\ln x_n$ against $n$': '(b)~$\ln x_n$ theo $n$'
+'Two graphs. The first shows a damped oscillation over five periods with a dot on each maximum, the first ones labelled x 1 and x 2, each smaller than the one before by the same factor. The second shows the logarithm of each maximum against its number n: the dots lie on a straight line that falls by 0.39 for each step.': 'Hai đồ thị. Đồ thị thứ nhất là một dao động tắt dần trong năm chu kì với một chấm ở mỗi cực đại, hai cực đại đầu được ghi x 1 và x 2, mỗi cực đại nhỏ hơn cực đại trước theo cùng một tỉ số. Đồ thị thứ hai là lôga của mỗi cực đại theo số thứ tự n của nó: các chấm nằm trên một đường thẳng giảm 0,39 sau mỗi bước.'

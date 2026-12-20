@@ -1,0 +1,12 @@
+# The labels of figs/M2/m2-02-door-closer.py in Vietnamese.
+'(a)~the closer': '(a)~bộ đóng cửa'
+'(b)~the angle of the door': '(b)~góc của cánh cửa'
+'Two panels. The first is a cut through a door closer: a long cylinder full of oil, a piston in it driven by a toothed wheel on the arm of the door, a coil spring on the right side of the piston, and a narrow channel with a screw valve that joins the two sides. The second is a graph of the angle of the door against time, from 90 degrees. With too little damping the angle reaches 0, the frame, at speed. With critical damping it reaches 0 smoothly. With too much damping it falls slowly.': 'Hai hình. Hình thứ nhất là mặt cắt của một bộ đóng cửa: một xi lanh dài chứa đầy dầu, trong đó có một pít-tông được một bánh răng trên cần cửa đẩy, một lò xo xoắn ở bên phải pít-tông, và một rãnh hẹp có van vít nối hai phía. Hình thứ hai là đồ thị góc của cánh cửa theo thời gian, bắt đầu từ 90 độ. Khi tắt dần quá ít, góc về tới 0, tức khung cửa, với tốc độ lớn. Khi tắt dần tới hạn, góc về tới 0 một cách êm. Khi tắt dần quá nhiều, góc giảm chậm.'
+'critical': 'tới hạn'
+'oil': 'dầu'
+'pinion': 'bánh răng'
+'piston': 'pít-tông'
+'slam': 'đóng sầm'
+'spring': 'lò xo'
+'too strong': 'quá mạnh'
+'valve': 'van'
