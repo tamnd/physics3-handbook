@@ -307,6 +307,70 @@
     en: [farads]
   home: E1/05-capacitors/03-cap-capacitance
   prerequisites: [capacitance]
+- id: dielectric
+  term:
+    en: dielectric
+    vi: điện môi
+  forms:
+    en: [dielectrics]
+  home: E1/05-capacitors/06-cap-dielectrics
+  prerequisites: [insulator, capacitor]
+- id: dielectric-constant
+  term:
+    en: dielectric constant
+    vi: hằng số điện môi
+  forms:
+    en: [dielectric constants]
+  home: E1/05-capacitors/06-cap-dielectrics
+  prerequisites: [dielectric, capacitance]
+- id: non-polar-molecule
+  term:
+    en: non-polar molecule
+    vi: phân tử không phân cực
+  forms:
+    en: [non-polar molecules]
+  home: E1/05-capacitors/06-cap-dielectrics
+  prerequisites: [dielectric, dipole-moment]
+- id: polar-molecule
+  term:
+    en: polar molecule
+    vi: phân tử phân cực
+  forms:
+    en: [polar molecules]
+  home: E1/05-capacitors/06-cap-dielectrics
+  prerequisites: [dielectric, dipole-moment]
+- id: polarization-density
+  term:
+    en: polarization density
+    vi: vectơ phân cực điện môi
+  home: E1/05-capacitors/06-cap-dielectrics
+  prerequisites: [dipole-moment, dielectric]
+- id: bound-charge
+  term:
+    en: bound charge
+    vi: điện tích liên kết
+  forms:
+    en: [bound charges]
+  home: E1/05-capacitors/06-cap-dielectrics
+  prerequisites: [polarization-density]
+- id: electric-susceptibility
+  term:
+    en: electric susceptibility
+    vi: độ cảm điện
+  home: E1/05-capacitors/06-cap-dielectrics
+  prerequisites: [polarization-density, dielectric-constant]
+- id: electric-displacement
+  term:
+    en: electric displacement
+    vi: vectơ cảm ứng điện
+  home: E1/05-capacitors/06-cap-dielectrics
+  prerequisites: [polarization-density, bound-charge]
+- id: dielectric-strength
+  term:
+    en: dielectric strength
+    vi: độ bền điện
+  home: E1/05-capacitors/06-cap-dielectrics
+  prerequisites: [dielectric, dielectric-breakdown]
 - id: electric-current
   term:
     en: electric current

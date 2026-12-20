@@ -39,6 +39,26 @@ title: Solutions
 4. The plate of one capacitor and the plate of the other that the wire between them joins make one isolated conductor. It starts with no charge, and no charge can reach it. So when one of its plates has $-Q$, the other has $+Q$.
 :::
 
+::: answer chk:cap-energy
+1. $U = \tfrac12 CV^2 = \tfrac12 \times \qty{10e-6}{F} \times (\qty{12}{V})^2 = \qty{0.72}{mJ}$. The battery gave $QV = \qty{1.44}{mJ}$, twice as much.
+2. By a factor of 4.
+3. $Q$ stays the same, $C$ halves, so $V$ doubles. $E = Q/(\varepsilon_0 A)$ stays the same. $U = Q^2/(2C)$ doubles.
+4. $E = \qty{100}{V}/\qty{1.0e-3}{m} = \qty{100}{kV/m}$, so $u_E = \tfrac12 \times \const[3]{epsilon_0} \times (\qty{100}{kV/m})^2 = \qty{0.044}{J/m^3}$.
+:::
+
+::: answer chk:cap-dielectrics
+1. $C = \kappa C_0 = 20.7 \times \qty{100}{pF} = \qty{2.07}{nF}$.
+2. $P = \varepsilon_0\chi_e E = \const[3]{epsilon_0} \times 4.0 \times \qty{2.0e4}{V/m} = \qty{7.1e-7}{C/m^2}$, and $D = \kappa\varepsilon_0 E = 5.0 \times \const[3]{epsilon_0} \times \qty{2.0e4}{V/m} = \qty{8.9e-7}{C/m^2}$.
+3. Water molecules are polar. A field turns them against the thermal motion, which grows with the temperature, so fewer line up. Benzene molecules are non-polar: the field only stretches them, and the stretch does not depend on the temperature.
+4. By @eq:cap-layers, $C = \varepsilon_0 A/(d/2 + d/8) = 1.6\,C_0$.
+:::
+
+::: answer chk:cap-epsilon0-lab
+1. The meter, the leads and the edges are in parallel with the plates, and their capacitance hardly changes with the gap. So they add the same amount to each reading.
+2. $d = \qty{2.5}{mm}$ and $A/d = \qty{16.0}{m}$, so $C = \qty{8.88}{pF/m} \times \qty{16.0}{m} + \qty{20}{pF} = \qty{162}{pF}$.
+3. Her $t$ is 4 % smaller, so each $A/d$ is 4 % larger and her slope 4 % smaller: $\varepsilon_0 = \qty{8.52e-12}{F/m}$. Her $\kappa$ does not change, because $t$ cancels in it.
+:::
+
 ## Problems
 
 ::: answer exr:cap-van-de-graaff
@@ -126,3 +146,75 @@ Water has the density \qty{1000}{kg/m^3}, so the volume is \qty{0.070}{m^3} and 
 ::: solution exr:cap-series-rating
 In series the two capacitors carry the same charge, so the voltages go as $1/C$: the \qty{1.0}{µF} capacitor takes four times the voltage of the \qty{4.0}{µF} one, that is $4/5$ of the total. It reaches its rating first, at a total of $\qty{50}{V} \times 5/4 = \qty{62.5}{V}$, when the other one has only \qty{12.5}{V}. The sum of the ratings, \qty{100}{V}, is safe only for two equal capacitors. Makers of high-voltage banks put a large resistor across each capacitor to share the voltage evenly.
 :::
+
+::: answer exr:cap-supercap
+(a) $Q = \qty{27}{C}$, $U = \qty{36}{J}$. (b) \qty{3.7}{m}. (c) About 5.6.
+:::
+
+::: solution exr:cap-supercap
+(a) $Q = CV = \qty{10}{F} \times \qty{2.7}{V} = \qty{27}{C}$, and $U = \tfrac12 CV^2 = \tfrac12 \times \qty{10}{F} \times (\qty{2.7}{V})^2 = \qty{36.5}{J}$.
+
+(b) $h = U/(mg) = \qty{36.5}{J}/(\qty{1.0}{kg} \times \const{g}) = \qty{3.7}{m}$.
+
+(c) $\qty{36.5}{J}/\qty{6.53}{J} = 5.6$. The supercapacitor holds 680 times the charge of the flash capacitor, but at a voltage 120 times lower. The energy goes as $QV$, so it holds only a few times more.
+:::
+
+::: answer exr:cap-constant-v
+(a) $-\tfrac14 C_0V^2$. (b) $\tfrac12 C_0V$ flows back, and the battery takes back $\tfrac12 C_0V^2$. (c) $+\tfrac14 C_0V^2$.
+:::
+
+::: solution exr:cap-constant-v
+(a) At the gap $2d$ the capacitance is $C_0/2$. The energy goes from $\tfrac12 C_0V^2$ to $\tfrac14 C_0V^2$, a change of $-\tfrac14 C_0V^2$.
+
+(b) The charge goes from $C_0V$ to $\tfrac12 C_0V$. The charge $\tfrac12 C_0V$ flows back into the battery against its voltage $V$, and charges it with the energy $\tfrac12 C_0V^2$.
+
+(c) Energy is conserved: your work equals the change of the energy of the capacitor plus the energy that the battery takes, $-\tfrac14 C_0V^2 + \tfrac12 C_0V^2 = \tfrac14 C_0V^2$. From the force,
+$$ W = \int_d^{2d} \frac{\varepsilon_0 A V^2}{2x^2}\,\mathrm{d}x = \frac{\varepsilon_0 A V^2}{2}\left(\frac1d - \frac1{2d}\right) = \frac{\varepsilon_0 A V^2}{4d} = \frac14 C_0V^2 . $$
+
+(d) The plates attract, so you pull against the force and do positive work. Your work and the energy that the capacitor loses both go into the battery.
+:::
+
+::: answer exr:cap-cable-plastic
+\qty{108}{pF/m}.
+:::
+
+::: solution exr:cap-cable-plastic
+The plastic fills the space between the conductors, so $C = \kappa C_0$: $2.3 \times 2\pi \times \const[3]{epsilon_0}/1.18 = \qty{108}{pF/m}$. Real thin cables are near \qty{100}{pF/m}, as @ex:cap-coax said.
+:::
+
+::: answer exr:cap-side-slab
+(a) $C = 2.0\,C_0$. (b) The same field; three times the free charge per area over the slab. (c) That slab gives $1.5\,C_0$.
+:::
+
+::: solution exr:cap-side-slab
+(a) Each plate is one conductor, so both halves have the same voltage $V$ across them: they are in parallel. Each half has half the area, so $C = \kappa C_0/2 + C_0/2 = (\kappa + 1)C_0/2 = 2.0\,C_0$.
+
+(b) In both halves $E = V/d$. Over the slab the free charge per area is $D = \kappa\varepsilon_0 E$, three times the $\varepsilon_0 E$ over the air. The free charge gathers where the slab is, because the bound charge of the slab cancels part of its field.
+
+(c) A slab of $\kappa = 3.0$ in half the gap gives, by @eq:cap-layers, $C = \varepsilon_0 A/(d/2 + d/6) = 1.5\,C_0$. The same amount of material gives more capacitance side by side than in a layer.
+:::
+
+::: answer exr:cap-slab-pull
+(b) $F = \tfrac12 V^2 (\kappa - 1)\varepsilon_0 w/d$, pulling the slab in. (c) \qty{8.9e-4}{N}.
+:::
+
+::: hint exr:cap-slab-pull
+(a) The part with the slab and the part with air are in parallel: $C = \kappa\varepsilon_0 wx/d + \varepsilon_0 w(L - x)/d = \varepsilon_0 w\,(L + (\kappa - 1)x)/d$.
+
+(b) With $Q$ fixed, $U = Q^2/(2C)$. The force along $x$ is
+$$ F = -\frac{\mathrm{d}U}{\mathrm{d}x} = \frac{Q^2}{2C^2}\,\frac{\mathrm{d}C}{\mathrm{d}x} = \frac12 V^2\,\frac{(\kappa - 1)\varepsilon_0 w}{d} . $$
+It is positive, so it pulls the slab in, for each $\kappa > 1$. The force comes from the field at the edge of the plates, which @eq:cap-plates neglects; the energy finds it without a model of that field.
+
+(c) $F = \tfrac12 \times (\qty{1.0e3}{V})^2 \times 2.0 \times \const[3]{epsilon_0} \times \qty{0.10}{m}/\qty{1.0e-3}{m} = \qty{8.9e-4}{N}$, the weight of about \qty{0.09}{g}.
+:::
+
+::: answer exr:cap-lab-unweighted
+(a) Slope $\qty{8.66(13)}{pF/m}$, intercept $\qty{23(3)}{pF}$.
+:::
+
+::: solution exr:cap-lab-unweighted
+(a) The least-squares line without weights has the slope \qty{8.66}{pF/m} and the intercept \qty{23.5}{pF}. The scatter of the points about it gives the errors \qty{0.13}{pF/m} and \qty{3.1}{pF}.
+
+(b) Without weights, the reading at the gap of \qty{1.0}{mm} counts as much as the others, although its error of \qty{17.6}{pF} is twelve times the error at \qty{4.0}{mm}. The error from the scatter only says how far these five points happen to lie from their line. Here the five points happen to lie within \qty{3.4}{pF} of their line. That is far less than the error of \qty{17.6}{pF} of the point at \qty{1.0}{mm}, so the error from the scatter is too small. The weighted fit uses the errors that we know from the gaps, and its $\chi^2$ of 3.3 for 3 degrees of freedom shows that they are about right. Trust the weighted fit: its slope of \qty{8.88(30)}{pF/m} agrees with the CODATA value, while the unweighted slope is 1.5 of its own errors away.
+:::
+

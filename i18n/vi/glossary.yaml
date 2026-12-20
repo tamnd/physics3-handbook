@@ -1006,6 +1006,61 @@ entries:
     vi: điện dung tương đương
     home: E1
     source: GDPT 2018
+  - en: dielectric
+    vi: điện môi
+    home: E1
+    source: university textbooks
+  - en: dielectric constant
+    vi: hằng số điện môi
+    home: E1
+    source: university textbooks
+    note: The symbol is ε in the school books; the handbook writes κ.
+  - en: non-polar molecule
+    vi: phân tử không phân cực
+    home: E1
+    source: university textbooks
+  - en: polar molecule
+    vi: phân tử phân cực
+    home: E1
+    source: university textbooks
+  - en: polarization density
+    vi: vectơ phân cực điện môi
+    home: E1
+    source: university textbooks
+    note: The dipole moment per volume, P.
+  - en: bound charge
+    vi: điện tích liên kết
+    home: E1
+    source: university textbooks
+  - en: electric susceptibility
+    vi: độ cảm điện
+    home: E1
+    source: university textbooks
+    note: Also hệ số phân cực điện môi.
+  - en: electric displacement
+    vi: vectơ cảm ứng điện
+    home: E1
+    source: university textbooks
+    note: Also độ dịch chuyển điện.
+  - en: dielectric strength
+    vi: độ bền điện
+    home: E1
+    source: university textbooks
+    note: The field at which an insulator breaks down.
+  - en: stray capacitance
+    vi: điện dung ký sinh
+    home: E1
+    source: university textbooks
+  - en: residual
+    vi: phần dư
+    home: E1
+    source: university textbooks
+    note: of a fit, the reading minus the fitted line
+  - en: relative permittivity
+    vi: độ điện thẩm tương đối
+    home: E1
+    source: university textbooks
+    note: another name of the dielectric constant
   - en: electric current
     vi: dòng điện
     home: E1

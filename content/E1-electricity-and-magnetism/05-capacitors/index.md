@@ -18,7 +18,7 @@ After this chapter you can:
 - compute the capacitance of plates, spheres and coaxial cylinders, and combine capacitors in series and in parallel;
 - compute the energy of a capacitor from its charge and from its field, and show that the two agree;
 - explain polarization at the scale of molecules, define $\mathbf{P}$, $\mathbf{D}$ and $\kappa$, and compute the field in a dielectric;
-- measure $\varepsilon_0$ to about 10 % with kitchen foil and a multimeter.
+- measure $\varepsilon_0$ to about 5 % with kitchen foil and a multimeter.
 
 ## Are you ready?
 
@@ -37,4 +37,4 @@ The answers are in the solutions at the end of the chapter.
 Two metal plates, joined to a battery, with a plastic sheet that fills half of the gap.
 :::
 
-@fig:cap-predict shows two metal plates joined to a battery. You slide a sheet of plastic into the gap between them. Write down your answers before you read on. Does the charge on the plates go up, go down or stay the same? Does the field between the plates change? Now disconnect the battery first and slide the sheet in again: what happens to the potential difference? The section on dielectrics answers these questions.
+@fig:cap-predict shows two metal plates joined to a battery. You slide a sheet of plastic into the gap between them. Write down your answers before you read on. Does the charge on the plates go up, go down or stay the same? Does the field between the plates change? Now disconnect the battery first and slide the sheet in again: what happens to the potential difference? @sec:cap-dielectrics answers these questions in @ex:cap-predict.

@@ -1,0 +1,10 @@
+key: maryott1951
+type: report
+authors: [Arthur A. Maryott, Edgar R. Smith]
+title: Table of Dielectric Constants of Pure Liquids
+publisher: National Bureau of Standards
+year: 1951
+number: Circular 514
+url: https://nvlpubs.nist.gov/nistpubs/Legacy/circ/nbscircular514.pdf
+open: true
+note: A table of the static dielectric constants of about 800 pure liquids, from the measurements published before 1951, with a chosen value and its change with temperature for each; a work of the United States government in the public domain. E1 Chapter 5 takes eleven liquids, eight of them the standard liquids of Part A at 20 C and 25 C. Data set data/E1/maryott1951.

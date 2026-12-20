@@ -806,3 +806,23 @@
   dim: 1
   unit: 1
   home: E1/04-potential
+- symbol: \kappa
+  name: dielectric constant
+  dim: 1
+  unit: 1
+  home: E1
+- symbol: P
+  name: polarization density, the dipole moment per volume
+  dim: I T L^-2
+  unit: C/m^2
+  home: E1/05-capacitors
+- symbol: \chi_e
+  name: electric susceptibility
+  dim: 1
+  unit: 1
+  home: E1/05-capacitors
+- symbol: D
+  name: electric displacement
+  dim: I T L^-2
+  unit: C/m^2
+  home: E1/05-capacitors

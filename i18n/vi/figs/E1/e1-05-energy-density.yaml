@@ -1,0 +1,10 @@
+# The labels of figs/E1/e1-05-energy-density.py in Vietnamese.
+'wire': 'dây'
+'tube': 'ống'
+'part inside r': 'phần bên trong r'
+'$0.45$': '$0{,}45$'
+'$0.81$': '$0{,}81$'
+'$1.47$': '$1{,}47$'
+'$0.5$': '$0{,}5$'
+'$0.09$': '$0{,}09$'
+'Two parts. Left: two horizontal plates, plus Q above and minus Q below, with field arrows pointing down and an even tint between them, labelled u E equals one half epsilon zero E squared. Right: a graph against the radius r in millimetres, from the wire at 0.45 to the tube at 1.47. A solid curve falls from 1 at the wire to 0.09 at the tube. A dashed curve rises from 0 to 1, and passes one half at 0.81 millimetres.': 'Hai phần. Bên trái: hai bản nằm ngang, cộng Q ở trên và trừ Q ở dưới, với các mũi tên điện trường hướng xuống và màu tô đều giữa chúng, ghi u E bằng một nửa epsilon không nhân E bình phương. Bên phải: đồ thị theo bán kính r tính bằng milimét, từ dây ở 0,45 tới ống ở 1,47. Một đường liền giảm từ 1 ở dây xuống 0,09 ở ống. Một đường nét đứt tăng từ 0 tới 1, và đi qua một nửa ở 0,81 milimét.'

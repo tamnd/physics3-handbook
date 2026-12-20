@@ -1,0 +1,12 @@
+liquid,formula,polar,kappa_20C,kappa_25C,part,page_printed
+cyclohexane,C6H12,no,2.023,2.015,A,1
+carbon tetrachloride,CCl4,no,2.238,2.228,A,1
+benzene,C6H6,no,2.284,2.274,A,1
+chlorobenzene,C6H5Cl,yes,5.708,5.621,A,1
+"1,2-dichloroethane",C2H4Cl2,yes,10.65,10.36,A,1
+acetone,C3H6O,yes,,20.7,C,10
+ethanol,C2H6O,yes,,24.30,C,8
+methanol,CH4O,yes,33.62,32.63,A,1
+nitrobenzene,C6H5NO2,yes,35.74,34.82,A,1
+glycerol,C3H8O3,yes,,42.5,C,11
+water,H2O,yes,80.37,78.54,A,1

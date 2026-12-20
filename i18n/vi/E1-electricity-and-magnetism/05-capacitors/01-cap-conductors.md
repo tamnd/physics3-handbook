@@ -1,7 +1,7 @@
 ---
 title: Vật dẫn ở trạng thái cân bằng
 source: content/E1-electricity-and-magnetism/05-capacitors/01-cap-conductors.md
-source_hash: "f370da81"
+source_hash: "a9054349"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ Hai quả cầu kim loại có bán kính $R_1$ và $R_2$ ở xa nhau, và một
 $$ \frac{\sigma_1}{\sigma_2} = \frac{R_2}{R_1} , \qquad E_i = \frac{\sigma_i}{\varepsilon_0} = \frac{V}{R_i} . $$ {#eq:cap-two-spheres}
 :::
 
-Quả cầu nhỏ mang ít điện tích hơn, nhưng điện tích của nó dày đặc hơn, và điện trường tại bề mặt của nó mạnh hơn (@fig:cap-two-spheres). Một mũi nhọn trên một vật dẫn tác dụng giống như một quả cầu nhỏ. @fig:cap-sharp-point cho thấy một ví dụ được tính toán: các đường sức điện rời bề mặt theo phương vuông góc, và chúng dồn sít lại ở đầu hẹp.
+Quả cầu nhỏ mang ít điện tích hơn, nhưng điện tích của nó dày đặc hơn, và điện trường tại bề mặt của nó mạnh hơn (@fig:cap-two-spheres). Một mũi nhọn trên một vật dẫn tác dụng giống như một quả cầu nhỏ. @fig:cap-sharp-point cho thấy một ví dụ được tính toán: các đường sức điện rời bề mặt theo phương vuông góc, và chúng dồn sít lại ở đầu hẹp. @sec:pot-laplace tính một mũi nhọn như vậy và thấy điện trường tại đầu mũi lớn gấp 3,6 lần điện trường tại mặt sau tròn của nó (@fig:pot-sharp-point).
 
 ::: figure fig:cap-two-spheres {fig=e1-05-two-spheres width=0.8}
 Hai quả cầu có bán kính $R_1 = R$ và $R_2 = 3R$, ở xa nhau và nối với nhau bằng một dây dẫn mảnh. Chúng có cùng điện thế. Quả cầu lớn có điện tích gấp ba, nhưng quả cầu nhỏ có mật độ điện mặt gấp ba và điện trường tại bề mặt gấp ba, như các mũi tên cho thấy.

@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/E1-electricity-and-magnetism/05-capacitors/exercises.md
-source_hash: "dae82035"
+source_hash: "53f3aaf8"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -67,3 +67,42 @@ Một mạng gồm bốn tụ điện (@exr:cap-network2).
 ::: exercise exr:cap-series-rating {level=2 kind=context}
 Bạn có hai tụ điện \qty{1.0}{µF} và \qty{4.0}{µF}. Mỗi tụ có hiệu điện thế định mức \qty{50}{V}, là hiệu điện thế lớn nhất mà nó chịu được. Bạn ghép chúng nối tiếp để làm một tụ điện cho hiệu điện thế cao hơn. Hiệu điện thế lớn nhất mà bạn có thể đặt vào cặp tụ bằng bao nhiêu? Vì sao nó không phải là \qty{100}{V}?
 :::
+
+## Năng lượng
+
+::: exercise exr:cap-supercap {level=1 kind=computation}
+Một siêu tụ điện \qty{10}{F} có hiệu điện thế định mức \qty{2.7}{V}. (a) Tìm điện tích và năng lượng của nó ở hiệu điện thế định mức. (b) Năng lượng này có thể nâng một vật khối lượng \qty{1.0}{kg} lên độ cao bao nhiêu? (c) Nó có thể cho bao nhiêu lần chớp đèn như trong @ex:cap-flash?
+:::
+
+::: exercise exr:cap-constant-v {level=2 kind=derivation}
+Hai bản có diện tích $A$ cách nhau một khoảng $d$ vẫn được nối với một nguồn điện có hiệu điện thế $V$ trong khi bạn kéo chúng ra từ từ tới khoảng cách $2d$ (@fig:cap-exr-constant-v). Đặt $C_0 = \varepsilon_0 A/d$. (a) Tìm độ biến thiên năng lượng của tụ điện. (b) Bao nhiêu điện tích chạy ngược về nguồn, và nguồn nhận lại bao nhiêu năng lượng? (c) Tìm công mà bạn thực hiện, từ các phần (a) và (b), và một lần nữa từ lực $F = \varepsilon_0 A V^2/(2x^2)$ ở khoảng cách $x$. (d) Vì sao công của bạn dương, trong khi năng lượng của tụ điện giảm?
+:::
+
+::: figure fig:cap-exr-constant-v {fig=e1-05-exr-constant-v width=0.6}
+Hai bản được kéo ra từ khoảng cách $d$ tới $2d$ trong khi một nguồn điện giữ hiệu điện thế giữa chúng bằng $V$ (@exr:cap-constant-v).
+:::
+
+## Điện môi
+
+::: exercise exr:cap-cable-plastic {level=1 kind=computation}
+Cáp mảnh của @ex:cap-coax được lấp đầy bằng một chất nhựa có $\kappa = 2{,}3$. Tìm điện dung trên mỗi mét của nó.
+:::
+
+::: exercise exr:cap-side-slab {level=2 kind=computation}
+Một tấm có $\kappa = 3{,}0$ lấp đầy nửa bên trái diện tích của hai bản, từ bản này tới bản kia; nửa bên phải là không khí (@fig:cap-exr-side-slab). Điện dung khi chỉ có không khí là $C_0$. (a) Chứng tỏ rằng hai nửa hoạt động như hai tụ điện ghép song song, và tìm $C/C_0$. (b) So sánh điện trường và điện tích tự do trên mỗi đơn vị diện tích ở hai nửa. (c) So sánh với một tấm có cùng $\kappa$ lấp đầy nửa khe trên toàn bộ diện tích, như trong @ex:cap-predict.
+:::
+
+::: figure fig:cap-exr-side-slab {fig=e1-05-exr-side-slab width=0.6}
+Một tấm lấp đầy một nửa diện tích của tụ điện, từ bản này tới bản kia (@exr:cap-side-slab).
+:::
+
+::: exercise exr:cap-slab-pull {level=3 kind=derivation}
+Hai bản hình chữ nhật có chiều rộng $w$, chiều dài $L$ và khoảng cách $d$. Một tấm có hằng số điện môi $\kappa$, dày bằng khe và rộng bằng các bản, được đẩy vào một đoạn $x$ dọc theo $L$. (a) Chứng tỏ rằng $C = \varepsilon_0 w\,(L + (\kappa - 1)x)/d$, nếu bỏ qua các mép. (b) Với điện tích $Q$ không đổi, tìm lực tác dụng lên tấm từ $U = Q^2/(2C)$, và chứng tỏ rằng nó bằng $\tfrac12 V^2\,\mathrm{d}C/\mathrm{d}x$, trong đó $V$ là hiệu điện thế ứng với $x$ đó. Lực hướng về phía nào? (c) Tìm lực khi $w = \qty{10}{cm}$, $d = \qty{1.0}{mm}$, $\kappa = 3{,}0$ và $V = \qty{1.0}{kV}$.
+:::
+
+## Thí nghiệm
+
+::: exercise exr:cap-lab-unweighted {level=2 kind=data}
+Khớp một đường thẳng với năm số đọc trong bảng của @sec:cap-epsilon0-lab bằng phương pháp bình phương tối thiểu không có trọng số. (a) Tìm hệ số góc và tung độ gốc, với sai số của chúng suy từ độ phân tán của các điểm. (b) Hệ số góc này xa giá trị CODATA hơn hệ số góc có trọng số, nhưng sai số của nó lại nhỏ hơn. Giải thích vì sao, và cho biết bạn tin phép khớp nào.
+:::
+

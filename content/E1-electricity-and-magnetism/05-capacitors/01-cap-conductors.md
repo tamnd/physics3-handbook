@@ -32,7 +32,7 @@ Two metal spheres of radii $R_1$ and $R_2$ are far apart, and a long thin wire j
 $$ \frac{\sigma_1}{\sigma_2} = \frac{R_2}{R_1} , \qquad E_i = \frac{\sigma_i}{\varepsilon_0} = \frac{V}{R_i} . $$ {#eq:cap-two-spheres}
 :::
 
-The small sphere carries less charge, but its charge is denser, and the field at its surface is stronger (@fig:cap-two-spheres). A sharp point on a conductor acts like a small sphere. @fig:cap-sharp-point shows a computed example: the field lines leave the surface at right angles, and they crowd together at the narrow end.
+The small sphere carries less charge, but its charge is denser, and the field at its surface is stronger (@fig:cap-two-spheres). A sharp point on a conductor acts like a small sphere. @fig:cap-sharp-point shows a computed example: the field lines leave the surface at right angles, and they crowd together at the narrow end. @sec:pot-laplace computes such a point and finds the field at its tip 3.6 times the field at its round back (@fig:pot-sharp-point).
 
 ::: figure fig:cap-two-spheres {fig=e1-05-two-spheres width=0.8}
 Two spheres of radii $R_1 = R$ and $R_2 = 3R$, far apart and joined by a thin wire. They have the same potential. The large sphere has three times the charge, but the small sphere has three times the surface density and three times the field at its surface, as the arrows show.

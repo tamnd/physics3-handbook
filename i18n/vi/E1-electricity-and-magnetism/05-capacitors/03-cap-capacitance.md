@@ -1,7 +1,7 @@
 ---
 title: Điện dung
 source: content/E1-electricity-and-magnetism/05-capacitors/03-cap-capacitance.md
-source_hash: "a7a1ad4d"
+source_hash: "9148abe9"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -58,7 +58,7 @@ $$ V = \int_a^b \frac{\lambda}{2\pi\varepsilon_0 r}\,\mathrm{d}r = \frac{\lambda
 ::: example ex:cap-coax (Điện dung của một cáp đồng trục mảnh)
 Một cáp đồng trục mảnh có $a = \qty{0.45}{mm}$ và $b = \qty{1.47}{mm}$. Tìm điện dung trên mỗi mét của nó khi giữa hai vật dẫn là không khí.
 
-$\ln(b/a) = 1{,}18$, nên $C/l = 2\pi \times \const[3]{epsilon_0}/1{,}18 = \qty{47}{pF/m}$. Điện dung chỉ tăng theo lôgarit của tỉ số các bán kính: một cáp dày gấp đôi, với cùng tỉ số, có cùng điện dung trên mỗi mét. Các cáp thật có một lớp nhựa giữa hai vật dẫn, làm giá trị này tăng khoảng 2 lần, như mục về điện môi cho thấy.
+$\ln(b/a) = 1{,}18$, nên $C/l = 2\pi \times \const[3]{epsilon_0}/1{,}18 = \qty{47}{pF/m}$. Điện dung chỉ tăng theo lôgarit của tỉ số các bán kính: một cáp dày gấp đôi, với cùng tỉ số, có cùng điện dung trên mỗi mét. Các cáp thật có một lớp nhựa giữa hai vật dẫn, làm giá trị này tăng khoảng 2 lần, như @sec:cap-dielectrics cho thấy.
 :::
 
 ## Hiệu ứng bờ

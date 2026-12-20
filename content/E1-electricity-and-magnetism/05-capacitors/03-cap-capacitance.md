@@ -54,7 +54,7 @@ $$ V = \int_a^b \frac{\lambda}{2\pi\varepsilon_0 r}\,\mathrm{d}r = \frac{\lambda
 ::: example ex:cap-coax (The capacitance of a thin coaxial cable)
 A thin coaxial cable has $a = \qty{0.45}{mm}$ and $b = \qty{1.47}{mm}$. Find its capacitance per metre with air between the conductors.
 
-$\ln(b/a) = 1.18$, so $C/l = 2\pi \times \const[3]{epsilon_0}/1.18 = \qty{47}{pF/m}$. The capacitance grows only with the logarithm of the ratio of the radii: a cable twice as thick, with the same ratio, has the same capacitance per metre. Real cables have a plastic between the conductors, which raises this value by a factor of about 2, as the section on dielectrics shows.
+$\ln(b/a) = 1.18$, so $C/l = 2\pi \times \const[3]{epsilon_0}/1.18 = \qty{47}{pF/m}$. The capacitance grows only with the logarithm of the ratio of the radii: a cable twice as thick, with the same ratio, has the same capacitance per metre. Real cables have a plastic between the conductors, which raises this value by a factor of about 2, as @sec:cap-dielectrics shows.
 :::
 
 ## Edge effects

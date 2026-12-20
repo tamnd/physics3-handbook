@@ -1,0 +1,9 @@
+# The labels of figs/E1/e1-05-lab-setup.py in Vietnamese.
+'from above': 'nhìn từ trên'
+'foil': 'lá nhôm'
+'book': 'sách'
+'from the side (gap drawn 10 times larger)': 'nhìn từ bên (khe vẽ lớn gấp 10 lần)'
+'spacer': 'miếng đệm'
+'multimeter': 'đồng hồ vạn năng'
+'$20.0\ \mathrm{cm}$': '$20{,}0\ \mathrm{cm}$'
+'Two views. Left, from above: a square board with a smaller square of foil in its middle, a tab on the right edge of the foil, and a small stack of paper at each corner of the board, outside the foil; the foil is marked 20.0 centimetres on a side. Right, from the side: the lower board with its foil, the paper stacks at both ends, a gap d, the upper board with its foil underneath, and a book on top. A lead runs from the tab of each foil to a multimeter below.': 'Hai hình chiếu. Bên trái, nhìn từ trên: một tấm ván vuông với một hình vuông lá nhôm nhỏ hơn ở giữa, một tai trên cạnh phải của lá nhôm, và một chồng giấy nhỏ ở mỗi góc ván, bên ngoài lá nhôm; lá nhôm được ghi 20,0 xentimét mỗi cạnh. Bên phải, nhìn từ bên: tấm ván dưới với lá nhôm của nó, các chồng giấy ở hai đầu, một khe d, tấm ván trên với lá nhôm ở mặt dưới, và một quyển sách ở trên cùng. Một dây đo chạy từ tai của mỗi lá nhôm tới một đồng hồ vạn năng ở dưới.'

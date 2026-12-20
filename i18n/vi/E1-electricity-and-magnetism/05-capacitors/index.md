@@ -1,7 +1,7 @@
 ---
 title: Vật dẫn, tụ điện và điện môi
 source: content/E1-electricity-and-magnetism/05-capacitors/index.md
-source_hash: "43b3e4c3"
+source_hash: "4c00844b"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Sau chương này, bạn có thể:
 - tính điện dung của các bản phẳng, các quả cầu và các hình trụ đồng trục, và ghép các tụ điện nối tiếp và song song;
 - tính năng lượng của một tụ điện từ điện tích của nó và từ điện trường của nó, và chứng tỏ rằng hai kết quả bằng nhau;
 - giải thích sự phân cực ở thang phân tử, định nghĩa $\mathbf{P}$, $\mathbf{D}$ và $\kappa$, và tính điện trường trong một chất điện môi;
-- đo $\varepsilon_0$ với sai số khoảng 10 % bằng giấy nhôm nhà bếp và một đồng hồ vạn năng.
+- đo $\varepsilon_0$ với sai số khoảng 5 % bằng giấy nhôm nhà bếp và một đồng hồ vạn năng.
 
 ## Bạn đã sẵn sàng chưa?
 
@@ -41,4 +41,4 @@ Sau chương này, bạn có thể:
 Hai bản kim loại nối với một nguồn điện, với một tấm nhựa lấp đầy một nửa khe hở.
 :::
 
-@fig:cap-predict cho thấy hai bản kim loại nối với một nguồn điện. Bạn đẩy một tấm nhựa vào khe hở giữa hai bản. Hãy ghi lại câu trả lời của bạn trước khi đọc tiếp. Điện tích trên các bản tăng lên, giảm xuống hay giữ nguyên? Điện trường giữa hai bản có thay đổi không? Bây giờ hãy ngắt nguồn điện trước rồi đẩy tấm nhựa vào lần nữa: hiệu điện thế thay đổi thế nào? Mục về điện môi trả lời các câu hỏi này.
+@fig:cap-predict cho thấy hai bản kim loại nối với một nguồn điện. Bạn đẩy một tấm nhựa vào khe hở giữa hai bản. Hãy ghi lại câu trả lời của bạn trước khi đọc tiếp. Điện tích trên các bản tăng lên, giảm xuống hay giữ nguyên? Điện trường giữa hai bản có thay đổi không? Bây giờ hãy ngắt nguồn điện trước rồi đẩy tấm nhựa vào lần nữa: hiệu điện thế thay đổi thế nào? @sec:cap-dielectrics trả lời các câu hỏi này trong @ex:cap-predict.
