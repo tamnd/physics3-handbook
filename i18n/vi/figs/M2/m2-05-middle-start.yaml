@@ -1,0 +1,5 @@
+# The labels of figs/M2/m2-05-middle-start.py in Vietnamese.
+'(a)~the start': '(a)~lúc đầu'
+'(b)~modes 1, 3, 5': '(b)~các mode 1, 3, 5'
+'(c)~energy': '(c)~năng lượng'
+'Three bar charts for a chain of five masses. a: one bar of height y 0 at block 3, and zero at the other blocks. b: at each block three thin bars side by side, for the modes 1, 3 and 5, with the amplitudes one third of y 0, minus one third and one third. At blocks 1, 2, 4 and 5 they cancel; at block 3 they are all up and add to y 0. c: the share of the energy in the modes 1 to 5: 4.5 percent, 0, 33.3 percent, 0 and 62.2 percent.': 'Ba biểu đồ cột cho một chuỗi năm vật. a: một cột cao y 0 ở vật 3, và bằng không ở các vật khác. b: ở mỗi vật ba cột mảnh cạnh nhau, cho các mode 1, 3 và 5, với các biên độ một phần ba y 0, trừ một phần ba và một phần ba. Ở các vật 1, 2, 4 và 5 chúng triệt tiêu nhau; ở vật 3 chúng đều hướng lên và cộng lại thành y 0. c: phần năng lượng trong các mode 1 đến 5: 4,5 phần trăm, 0, 33,3 phần trăm, 0 và 62,2 phần trăm.'

@@ -1,0 +1,5 @@
+# The labels of figs/M2/m2-05-diatomic.py in Vietnamese.
+'gap': 'khe'
+'lower branch': 'nhánh dưới'
+'upper branch': 'nhánh trên'
+'A graph of omega over omega 0, from 0 to 1.8, against k a from minus pi over 2 to pi over 2, the edges of the zone of a cell 2 a long. The lower branch rises from 0 at the centre to 1 at both edges. The upper branch starts at 1.732 at the centre and falls to 1.414 at both edges. Dots lie on both branches, twenty on each. A shaded band between 1 and 1.414, the gap, holds no dot. A dashed curve, the uniform chain of masses m, rises from 0 to 1.414 at the edges, above the lower branch.': 'Đồ thị omega chia omega 0, từ 0 đến 1,8, theo k a từ trừ pi chia 2 đến pi chia 2, các biên của vùng ứng với một ô dài 2 a. Nhánh dưới đi lên từ 0 ở giữa tới 1 ở cả hai biên. Nhánh trên bắt đầu ở 1,732 ở giữa và đi xuống tới 1,414 ở cả hai biên. Các chấm nằm trên cả hai nhánh, hai mươi chấm trên mỗi nhánh. Một dải tô màu giữa 1 và 1,414, khe, không có chấm nào. Một đường cong nét đứt, chuỗi đồng nhất gồm các vật khối lượng m, đi lên từ 0 tới 1,414 ở các biên, ở trên nhánh dưới.'

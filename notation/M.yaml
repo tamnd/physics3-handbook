@@ -909,3 +909,58 @@ symbols:
     concept: ""
     volume: M2/04-coupled-oscillators
     local: true
+  # M2 Oscillations and Waves, chapter 5
+  - latex: y_j
+    macro: ""
+    meaning: displacement of block j of a chain from equilibrium
+    concept: ""
+    volume: M2/05-many-oscillators
+    local: false
+  - latex: \kappa
+    macro: ""
+    meaning: spring constant of one link of a chain
+    concept: ""
+    volume: M2/05-many-oscillators
+    local: true
+  - latex: N
+    macro: ""
+    meaning: number of masses of a chain
+    concept: ""
+    volume: M2/05-many-oscillators
+    local: true
+  - latex: \mathbf{u}
+    macro: ""
+    meaning: shape of a normal mode of a chain; the spacing is a, so the shape is not written \mathbf{a} as in chapter 4
+    concept: ""
+    volume: M2/05-many-oscillators
+    local: true
+  - latex: u_{nj}
+    macro: ""
+    meaning: displacement of block j in the shape of mode n
+    concept: ""
+    volume: M2/05-many-oscillators
+    local: true
+  - latex: L
+    macro: ""
+    meaning: length of a chain from one fixed end to the other, (N + 1)a
+    concept: ""
+    volume: M2/05-many-oscillators
+    local: true
+  - latex: \omega_\mathrm{max}
+    macro: ""
+    meaning: cut-off angular frequency of a chain
+    concept: cut-off-frequency
+    volume: M2/05-many-oscillators
+    local: false
+  - latex: q_n
+    macro: ""
+    meaning: normal coordinate of mode n
+    concept: mode-superposition
+    volume: M2/05-many-oscillators
+    local: false
+  - latex: E_n
+    macro: ""
+    meaning: energy of mode n of a chain
+    concept: ""
+    volume: M2/05-many-oscillators
+    local: true

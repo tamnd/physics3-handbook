@@ -1069,6 +1069,24 @@ entries:
     home: M2
     source: university textbooks
     note: the place of the near crossing is chỗ giao cắt; giả giao cắt is also in use
+  # M2, many coupled oscillators (chapter 5)
+  - en: dispersion relation
+    vi: hệ thức tán sắc
+    home: M2
+    source: university textbooks
+  - en: cut-off frequency
+    vi: tần số cắt
+    home: M2
+    source: university textbooks
+  - en: aliasing
+    vi: sự chồng phổ
+    home: M2
+    source: university textbooks
+    note: the English word aliasing is also in use in signal processing
+  - en: superposition of modes
+    vi: chồng chất các mode
+    home: M2
+    source: university textbooks
   # M2, chapter 12
   - en: interference
     vi: giao thoa

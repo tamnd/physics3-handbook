@@ -1,0 +1,8 @@
+key: brillouin1946
+type: book
+authors: [Léon Brillouin]
+title: "Wave Propagation in Periodic Structures: Electric Filters and Crystal Lattices"
+publisher: McGraw-Hill
+year: 1946
+open: false
+note: The classic book on waves in periodic structures, reprinted by Dover in 1953. Its first chapter tells the history of the chain of masses from Newton and the Bernoullis to Lagrange, Kelvin and the electric filters. Its later chapters give the dispersion relation of the one-dimensional lattice, the cut-off, the repeat of the wave numbers and the lattice of two kinds of masses. M2 Chapter 5 follows it for the chain.

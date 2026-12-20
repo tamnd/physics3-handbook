@@ -33,6 +33,8 @@ symbols:
         meaning: the number of turns of a coil
       - scope: E1/11-inductance-ac
         meaning: the number of turns of a coil
+      - scope: M2/05-many-oscillators
+        meaning: the number of masses of a chain
   - latex: '\eta'
     meaning: the viscosity of a fluid
     volume: E1
@@ -53,6 +55,8 @@ symbols:
       - scope: E1/11-inductance-ac
         meaning: the fraction of the flux of the primary that passes through the secondary
       - scope: M2/06-wave-equation
+        meaning: the wave number
+      - scope: M2/05-many-oscillators
         meaning: the wave number
   - latex: '\varepsilon_0'
     macro: '\varepsilon_0'
@@ -416,6 +420,8 @@ symbols:
     local:
       - scope: E1/07-magnetic-field
         meaning: the angular momentum of a charge on an orbit
+      - scope: M2/05-many-oscillators
+        meaning: the length of a chain from one fixed end to the other
   - latex: '\Phi_B'
     macro: '\Phi_B'
     meaning: the magnetic flux through all the turns of a coil
@@ -664,6 +670,8 @@ symbols:
     local:
       - scope: M2/06-wave-equation
         meaning: the spring constant of one link of a chain
+      - scope: M2/05-many-oscillators
+        meaning: the spring constant of one link of a chain
   - latex: 'm_\mathrm{a}'
     macro: 'm_\mathrm{a}'
     meaning: the added mass of a body in a fluid
@@ -841,3 +849,34 @@ symbols:
     local:
       - scope: M2/04-coupled-oscillators
         meaning: the shape of a normal mode
+  # M2 Oscillations and Waves, chapter 5
+  - latex: 'y_j'
+    macro: 'y_j'
+    meaning: the displacement of block j of a chain from equilibrium
+    volume: M2
+  - latex: '\mathbf{u}'
+    macro: '\mathbf{u}'
+    meaning: the shape of a normal mode of a chain
+    volume: M2
+  - latex: 'u_{nj}'
+    macro: 'u_{nj}'
+    meaning: the displacement of block j in the shape of mode n
+    volume: M2
+  - latex: '\omega_n'
+    macro: '\omega_n'
+    meaning: the angular frequency of normal mode n
+    volume: M2
+  - latex: '\omega_\mathrm{max}'
+    macro: '\omega_\mathrm{max}'
+    meaning: the cut-off angular frequency of a chain
+    concept: cut-off-frequency
+    volume: M2
+  - latex: 'q_n'
+    macro: 'q_n'
+    meaning: the normal coordinate of mode n
+    concept: mode-superposition
+    volume: M2
+  - latex: 'E_n'
+    macro: 'E_n'
+    meaning: the energy of mode n
+    volume: M2
