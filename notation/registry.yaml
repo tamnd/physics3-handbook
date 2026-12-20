@@ -304,6 +304,8 @@ symbols:
     local:
       - scope: E1/09-magnetism-in-matter
         meaning: the Curie constant
+      - scope: M2/01-harmonic-oscillator
+        meaning: the coefficient of the cosine term
   # E1 Electricity and Magnetism, chapter 11
   - latex: 'L'
     meaning: the self-inductance of a coil
@@ -350,6 +352,9 @@ symbols:
     meaning: the angular frequency 1/\sqrt{LC} of an LC circuit
     concept: lc-circuit
     volume: E1
+    local:
+      - scope: M2
+        meaning: the natural angular frequency
   - latex: '\gamma'
     macro: '\gamma'
     meaning: the damping rate R/(2L) of an RLC circuit
@@ -368,3 +373,53 @@ symbols:
     meaning: the critical resistance 2\sqrt{L/C}
     concept: rlc-circuit
     volume: E1
+  # M2 Oscillations and Waves, chapter 1
+  - latex: '\Delta'
+    meaning: the stretch of a hanging spring at rest
+    volume: M2
+  - latex: 'A'
+    meaning: the amplitude
+    concept: amplitude
+    volume: M2
+  - latex: '\varphi'
+    meaning: the phase constant
+    concept: phase-constant
+    volume: M2
+  - latex: 'S'
+    meaning: the coefficient of the sine term
+    volume: M2
+  - latex: 'x_0'
+    macro: 'x_0'
+    meaning: the position at t = 0
+    volume: M2
+  - latex: 'v_0'
+    macro: 'v_0'
+    meaning: the velocity at t = 0
+    volume: M2
+  - latex: 'E'
+    meaning: the energy of the oscillator
+    volume: M2
+  - latex: '\langle g \rangle'
+    macro: '\langle g \rangle'
+    meaning: the mean of g over one period
+    volume: M2
+  - latex: '\tilde{x}'
+    macro: '\tilde{x}'
+    meaning: the complex amplitude
+    concept: complex-amplitude
+    volume: M2
+  - latex: 'T_0'
+    macro: 'T_0'
+    meaning: the period of a pendulum at small amplitude
+    volume: M2
+  - latex: '\theta_0'
+    macro: '\theta_0'
+    meaning: the amplitude of a pendulum
+    volume: M2
+  - latex: 'r_\mathrm{g}'
+    macro: 'r_\mathrm{g}'
+    meaning: the radius of gyration
+    volume: M2
+  - latex: '\mu'
+    meaning: the reduced mass
+    volume: M2
