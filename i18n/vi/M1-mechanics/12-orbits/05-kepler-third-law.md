@@ -1,7 +1,7 @@
 ---
 title: Hai vật và định luật III
 source: content/M1-mechanics/12-orbits/05-kepler-third-law.md
-source_hash: "4a8996d4"
+source_hash: "914c9079"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -65,7 +65,7 @@ Lean kiểm tra phần đại số của phép suy ra này. Nó xét một elip 
 
 Mặt Trăng là phép thử thứ nhất. Với $m_\text{Moon}/M_\oplus = 0{,}0123$, chu kì của Mục 12.1 giảm theo hệ số $1/\sqrt{1{,}0123}$, từ 27,45 ngày xuống 27,28 ngày. Chu kì đo được là 27,32 ngày. Khoảng chênh giảm từ 0,5 phần trăm xuống 0,14 phần trăm. Phần còn lại chủ yếu do Mặt Trời, vốn kéo Trái Đất và Mặt Trăng với những lực khác nhau.
 
-Các hành tinh là phép thử thứ hai. Trên @fig:t2-a3-planets (b), các dấu rỗng cho $1 + m/M_\odot$, với $m$ là khối lượng của hành tinh và của các hành tinh bên trong quỹ đạo của nó. Với Sao Thổ, Sao Thiên Vương và Sao Hải Vương, số liệu khớp với các dấu này trong phạm vi một hoặc hai thanh sai số. Với Sao Mộc, số liệu cho $1 + (0{,}60 \pm 0{,}06) \times 10^{-3}$, trong khi dấu rỗng của nó ở $1 + 0{,}96 \times 10^{-3}$. Dấu và độ lớn khớp nhau, nhưng số liệu thấp hơn quá một phần ba. Định luật hai vật bỏ qua các hành tinh khác. Sao Thổ kéo Sao Mộc với lực bằng tới 4 phần vạn lực kéo của Mặt Trời. Một mô hình máy tính của Mặt Trời, Sao Mộc và Sao Thổ, bắt đầu từ các vị trí của Horizons và đo theo cùng cách, cho giá trị của số liệu là 0,60. Khi bỏ Sao Thổ ra, cùng mô hình đó cho dấu rỗng. Vậy lực kéo của Sao Thổ gây ra khoảng chênh, theo hai cách. Lực kéo trung bình của Sao Thổ, trải đều quanh quỹ đạo của nó, hướng ra ngoài và bớt đi một chút lực kéo của Mặt Trời. Điều này làm giá trị giảm 0,14 phần nghìn ở mọi lúc. Phần còn lại đến từ cách đo $a$. Sao Thổ làm hình dạng quỹ đạo của Sao Mộc thay đổi chậm, và nửa tổng của khoảng cách nhỏ nhất và lớn nhất khi đó không phải là $a$ của định luật ở độ chính xác này. Trong mô hình, mỗi khoảng 1000 năm từ năm 1525 đến năm 11525 cho một giá trị giữa 0,57 và 0,93 phần nghìn.
+Các hành tinh là phép thử thứ hai. Trên @fig:t2-a3-planets (b), các dấu rỗng cho $1 + m/M_\odot$, với $m$ là khối lượng của hành tinh và của các hành tinh bên trong quỹ đạo của nó. Với Sao Thổ, Sao Thiên Vương và Sao Hải Vương, số liệu khớp với các dấu này trong phạm vi một hoặc hai thanh sai số. Với Sao Mộc, số liệu cho $1 + (0{,}60 \pm 0{,}06) \times 10^{-3}$, trong khi dấu rỗng của nó ở $1 + 0{,}96 \times 10^{-3}$. Dấu và độ lớn khớp nhau, nhưng số liệu thấp hơn quá một phần ba. Định luật hai vật bỏ qua các hành tinh khác. Sao Thổ kéo Sao Mộc với lực bằng tới 6 phần vạn lực kéo của Mặt Trời. Một mô hình máy tính của Mặt Trời, Sao Mộc và Sao Thổ, bắt đầu từ các vị trí của Horizons và đo theo cùng cách, cho giá trị của số liệu là 0,60. Khi bỏ Sao Thổ ra, cùng mô hình đó cho dấu rỗng. Vậy lực kéo của Sao Thổ gây ra khoảng chênh, theo hai cách. Lực kéo trung bình của Sao Thổ, trải đều quanh quỹ đạo của nó, hướng ra ngoài và bớt đi một chút lực kéo của Mặt Trời. Điều này làm giá trị giảm khoảng 0,05 phần nghìn ở mọi lúc. Phần còn lại đến từ cách đo $a$. Sao Thổ làm hình dạng quỹ đạo của Sao Mộc thay đổi chậm, và nửa tổng của khoảng cách nhỏ nhất và lớn nhất khi đó không phải là $a$ của định luật ở độ chính xác này. Trong mô hình, mỗi khoảng 1000 năm từ năm 1525 đến năm 11525 cho một giá trị giữa 0,57 và 0,93 phần nghìn.
 
 ## Cân Mặt Trời, các hành tinh và các ngôi sao {#sec:weighing}
 
