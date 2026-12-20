@@ -9,10 +9,10 @@ from phb.figlib import FULL, figure, style, tint
 
 from _m1_13 import Frame, RANGE_MOON, RANGE_SUN, SYNODIC
 
-ALT = ("Left: the Earth with the Sun to the left and the Moon on the right, in one line; the two bulges lie along the same "
-       "line and add. Middle: the Moon a quarter of the way round, at right angles to the line to the Sun; the bulges "
-       "lie across each other and partly cancel. Right: the range of the tide over a month goes up and down twice, "
-       "from about 0.79 metres at new and full moon to 0.29 metres at the quarters.")
+ALT = ("Left: the Earth with the Sun to the left and the Moon on the right, in one line; the two bulges lie along "
+       "the same line and add. Middle: the Moon a quarter of the way round, at right angles to the line to the Sun; "
+       "the bulges lie across each other and partly cancel. Right: the range of the tide over a month goes up and down "
+       "twice, from about 0.79 metres at new and full moon to 0.29 metres at the quarters.")
 
 
 def oval(c, ang, e, k):
@@ -28,8 +28,8 @@ def scene(c, moon_ang):
     oval(c, moon_ang, 0.32, 0.82)
     oval(c, 0.0, 0.15, 0.7)
     c.circle((0, 0), 0.75, color="ink", width=style.VECTOR, fill=tint("muted", 0.8))
-    c.arrow((-2.7, 0.0), (-1.75, 0.0), color="ink", width=style.CTRL)
-    c.label((-2.25, 0.0), "Sun", pos="above", math=False, gap=3)
+    c.arrow((-3.0, 0.0), (-2.05, 0.0), color="ink", width=style.CTRL)
+    c.label((-2.55, 0.0), "Sun", pos="above", math=False, gap=3)
     m = (2.1 * math.cos(moon_ang), 2.1 * math.sin(moon_ang))
     c.circle(m, 0.17, color="ink", width=style.VECTOR, fill=tint("muted", 0.55))
     c.label(m, "Moon", pos="below" if moon_ang == 0 else "right", math=False, gap=9)
@@ -45,7 +45,7 @@ def springneap(a, b, c):
     a.caption = "spring tide"
     scene(b, math.pi / 2)
     b.caption = "neap tide"
-    f = Frame(c, (0, SYNODIC), (0, 0.9), (0.0, 0.0, 4.0, 2.3))
+    f = Frame(c, (0, SYNODIC), (0, 1.0), (0.0, 0.0, 4.0, 2.3))
     f.axes(xlabel="t\\,(\\mathrm{d})", ylabel="\\text{range}\\,(\\mathrm{m})", xticks=[0, 7, 14, 21, 28],
            yticks=[0.2, 0.4, 0.6, 0.8])
     c.curve(f.fn(lambda t: total(2 * math.pi * t / SYNODIC), 0, SYNODIC, 300))

@@ -1,6 +1,7 @@
 """M1, Chapter 13, fig:foucault-rate-vs-latitude. The rate Omega sin(lambda) at which the plane of a Foucault pendulum
 turns, in degrees an hour, against the latitude, positive (clockwise seen from above) in the north. The points mark
-Paris (48.85 N), Hanoi (21.03 N), Ho Chi Minh City (10.78 N, printed 10.8 in the text) and Sydney (33.9 S)."""
+Paris (48.85 N), Hanoi (21.03 N), Ho Chi Minh City (10.78 N, 2.813 degrees an hour, once in 127.97 h) and
+Sydney (33.9 S)."""
 
 from phb.figlib import figure
 

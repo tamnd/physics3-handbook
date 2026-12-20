@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/M1-mechanics/13-accelerated-frames/summary.md
-source_hash: d1ef21c1
+source_hash: "f2e3aa5b"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Ba loại hệ quy chiếu có gia tốc. (a) Một hệ quy chiếu chuyển đ
 - Trọng lực trên Trái Đất đang quay. Gia tốc rơi tự do trên mặt đất là $\mathbf{g} = \mathbf{g}_0 - \boldsymbol{\Omega} \times (\boldsymbol{\Omega} \times \mathbf{r})$ (@eq:effective-gravity). Ở xích đạo, phần li tâm là $\Omega^2 R = \qty{0.0339}{m/s^2}$, bằng 1/289 của $g$. Dây dọi lệch khỏi đường nối tới tâm một góc $(\Omega^2R/2g_0)\sin 2\lambda$, lớn nhất $0{,}099^\circ$ ở $45^\circ$ (@eq:plumb-deviation). Cũng lực đó đã làm Trái Đất dẹt: bán kính xích đạo của nó dài hơn bán kính cực 21,4 km. Nước trong một cái xô đang quay có hình dạng $z = \Omega^2\rho^2/2g$ (@eq:paraboloid).
 - Lực Coriolis trên mặt đất. Với $x$ hướng đông, $y$ hướng bắc và $z$ hướng lên, $-2\boldsymbol{\Omega} \times \mathbf{v}'$ có các thành phần của @eq:coriolis-local. Nó đẩy một vật chuyển động trên mặt đất sang phải ở nửa bắc của Trái Đất và sang trái ở nửa nam, với $2\Omega v'\sin\lambda$. Một hòn đá thả từ độ cao 100 m chạm đất lệch 2,2 cm về phía đông ở xích đạo (@eq:eastward-deflection). Gió đi vòng quanh một vùng áp thấp, vì với chúng tỉ số của @eq:rossby-number vào khoảng 0,1. Trong một bồn rửa, tỉ số đó khoảng 3000, nên lực Coriolis không quyết định chiều xoáy của nước.
 - Con lắc Foucault. Mặt phẳng dao động của nó quay với tốc độ $\Omega\sin\lambda$ (@eq:foucault-rate), theo chiều kim đồng hồ ở bắc bán cầu: $15{,}04^\circ$ mỗi giờ ở hai cực, $11{,}33^\circ$ ở Paris, $5{,}40^\circ$ ở Hà Nội và không quay ở xích đạo.
-- Giới hạn của cơ học Newton. Gần $c$, động lượng là $\gamma m\mathbf{v}$ (@eq:lorentz-factor), và các electron ở 0,5 MeV chuyển động với $0{,}86c$, không phải $1{,}40c$ như theo Newton. Các đồng hồ GPS nhanh thêm 38,5 µs mỗi ngày do thuyết tương đối. Điểm cận nhật của Sao Thủy quay nhiều hơn 43 giây cung mỗi thế kỉ so với lực hấp dẫn Newton. Trong một nguyên tử, bước sóng $h/(mv)$ lớn bằng nguyên tử. Trong miền của nó, cơ học Newton đúng đến độ chính xác đã nêu: đến 5 phần $10^{15}$ cho động lượng của một ô tô.
+- Giới hạn của cơ học Newton. Gần $c$, động lượng là $\gamma m\mathbf{v}$ (@eq:lorentz-factor), và các electron ở 0,5 MeV chuyển động với $0{,}86c$, không phải $1{,}40c$ như theo Newton. Các đồng hồ GPS nhanh thêm 38,5 µs mỗi ngày do thuyết tương đối. Điểm cận nhật của Sao Thủy quay nhiều hơn 43 giây cung mỗi thế kỉ so với lực hấp dẫn Newton. Trong nguyên tử hiđrô, bước sóng $h/(mv)$ của electron gấp ba lần kích thước của nguyên tử. Trong miền của nó, sai số của cơ học Newton nhỏ như các con số của @sec:newton-domain: 5 phần $10^{15}$ cho động lượng của một ô tô.
 - Các bài thực hành. Một viên bi lăn thẳng qua trục của một bàn xoay chuyển động, trong hệ quy chiếu của bàn xoay, trên một đường cong với $\kappa = 2\Omega/v$ (@eq:marble-curvature). Bộ số liệu mẫu cho tỉ số $1{,}02 \pm 0{,}03$, và $0{,}99 \pm 0{,}03$ khi khử độ lệch hệ thống của phép khớp. Các giới hạn của $\eta$ đã giảm $0{,}51 \pm 0{,}07$ bậc độ lớn mỗi thập kỉ từ năm 1922, và chưa phép thử nào tìm thấy sự khác biệt.
 
 | Kí hiệu | Ý nghĩa | Đơn vị | Mục |

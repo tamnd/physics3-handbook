@@ -9,7 +9,7 @@ The inertial force $-m\mathbf{A}$ has a property that the forces of springs, str
 Close yourself in a box with no windows. In @fig:einstein-elevator (a) the box stands at rest on the ground. You let a ball go, and it falls to the floor with the acceleration $g$. In @fig:einstein-elevator (b) the box is far from all stars and planets, and a rocket under it speeds it up at $g$. You let the ball go. No force acts on the ball now, so it keeps the velocity that the box had at that instant. The floor speeds up toward it, and in the frame of the box the ball falls with the acceleration $g$. A light ball and a heavy ball, a ball of wood and a ball of lead, all fall in the same way in both boxes.
 
 ::: figure fig:einstein-elevator {fig=m1-13-einstein-elevator width=0.8}
-Two closed boxes. (a) At rest on the Earth, in the gravity $\mathbf{g}$. (b) Far out in space, speeding up at $g$ with the acceleration $\mathbf{A}$. In each box a ball is let go, and the dots show it at steps of 0.1 s. The patterns are the same: no experiment with falling bodies tells the two boxes apart.
+Two closed boxes. (a) At rest on the Earth, in the gravity $\mathbf{g}$. (b) Far out in space, speeding up at $g$ with the acceleration $\mathbf{A}$. In each box a ball is let go, and the dots show it at steps of \qty{0.1}{s}. The patterns are the same: no experiment with falling bodies tells the two boxes apart.
 :::
 
 The equation of motion in the box shows why. In the box at rest on the Earth, the ball feels its weight $m\mathbf{g}$. In the box in space, by @eq:linear-inertial-force, it feels the inertial force $-m\mathbf{A}$. With $\mathbf{A} = -\mathbf{g}$ the two forces are the same, $m\mathbf{g}$, for every mass. A scale on the floor reads the same, and the accelerometer of a phone reads the same. In 1907 [Albert Einstein]{.idx key="Einstein, Albert"} asked if any experiment at all, with falling bodies or with light or with clocks, could tell the two boxes apart [@will2014]. His answer was no, and he made it a principle.
@@ -33,7 +33,7 @@ The **equivalence principle** states that in a small region of space and for a s
 The principle rests on one fact about the world: all bodies fall with the same acceleration. Its weak form says only this fact, and it is a law that experiments test.
 
 ::: experiment xp:microscope (MICROSCOPE)
-The satellite [MICROSCOPE]{.idx} of the French space agency CNES orbited the Earth at 710 km from 2016 to 2018. It carried two hollow cylinders with the same axis, an inner one of a platinum alloy and an outer one of a titanium alloy, as @fig:microscope-satellite shows. Both fell around the Earth with the satellite. Electrodes held each cylinder at the centre of its cage and measured the force that they needed. If the Earth pulled one alloy a little harder than the other, the two forces would differ by a signal at a known frequency, set by the orbit and the spin of the satellite. Small thrusters cancelled the drag of the thin air on the satellite. A second pair of cylinders, both of platinum alloy, served as a control. In about three months of data with the titanium and platinum pair, the relative difference of the accelerations of the two alloys was $\eta = (-1.5 \pm 2.7) \times 10^{-15}$, with the statistical and the systematic errors added in quadrature [@touboul2022]. That is zero within its uncertainty.
+The satellite [MICROSCOPE]{.idx} of the French space agency CNES orbited the Earth at \qty{710}{km} from 2016 to 2018. It carried two hollow cylinders with the same axis, an inner one of a platinum alloy and an outer one of a titanium alloy, as @fig:microscope-satellite shows. Both fell around the Earth with the satellite. Electrodes held each cylinder at the centre of its cage and measured the force that they needed. If the Earth pulled one alloy a little harder than the other, the two forces would differ by a signal at a known frequency, set by the orbit and the spin of the satellite. Small thrusters cancelled the drag of the thin air on the satellite. A second pair of cylinders, both of platinum alloy, served as a control. In about three months of data with the titanium and platinum pair, the relative difference of the accelerations of the two alloys was $\eta = (-1.5 \pm 2.7) \times 10^{-15}$, with the statistical and the systematic errors added in quadrature [@touboul2022]. That is zero within its uncertainty.
 :::
 
 ::: law law:weak-equivalence (The weak equivalence principle) {evidence=xp:microscope lean="none: an empirical law; the evidence is the experiment xp:microscope and the data lab lab:equivalence-tests"}
@@ -41,7 +41,7 @@ At the same place, all bodies on which no force other than gravity acts fall wit
 :::
 
 ::: figure fig:microscope-satellite {fig=m1-13-microscope-satellite width=0.8}
-The test of MICROSCOPE [@touboul2022]. (a) The orbit at 710 km above the ground, to scale, with the acceleration of free fall $\mathbf{g}$ at the satellite. (b) A cut along the axis of the two test masses: a cylinder of platinum alloy inside a cylinder of titanium alloy. The drawing is not to scale.
+The test of MICROSCOPE [@touboul2022]. (a) The orbit at \qty{710}{km} above the ground, to scale, with the acceleration of free fall $\mathbf{g}$ at the satellite. (b) A cut along the axis of the two test masses: a cylinder of platinum alloy inside a cylinder of titanium alloy. The drawing is not to scale.
 :::
 
 The tests measure the relative difference of the accelerations $a_1$ and $a_2$ of two bodies at the same place,
@@ -55,7 +55,7 @@ The bound on $|\eta|$ against the year of the test, on a log scale. Newton compa
 In 335 years the bound fell by a factor of about $10^{11}$. Newton could see a difference of one part in a thousand in the periods of his pendulums. MICROSCOPE could see one of a few parts in $10^{15}$. No test has found a difference.
 
 ::: estimate est:microscope (The signal that MICROSCOPE looked for)
-At the height of 710 km, the acceleration of free fall is $g_\mathrm{orb} = \qty{7.9}{m/s^2}$, by the law of gravitation of Chapter 11. A difference at the level $\eta = \qty{1e-15}{}$ gives the two cylinders the difference of acceleration
+At the height of \qty{710}{km}, the acceleration of free fall is $g_\mathrm{orb} = \qty{7.9}{m/s^2}$, by the law of gravitation of Chapter 11. A difference at the level $\eta = \qty{1e-15}{}$ gives the two cylinders the difference of acceleration
 $$ \Delta a = \eta\, g_\mathrm{orb} \sim \qty{8e-15}{m/s^2}. $$
 If no force held the cylinders, this difference would move one cylinder by $\tfrac12\Delta a\,t^2$ relative to the other. In a quarter of an orbit, $t = \qty{1.5e3}{s}$, that is
 $$ \tfrac12 \Delta a\, t^2 \sim \qty{1e-8}{m}, $$
@@ -73,6 +73,6 @@ What no choice of frame can remove is the change of gravity from point to point.
 ::: check chk:equivalence-principle
 1. An astronaut in a closed cabin feels her normal weight. Can she tell if the cabin stands on the Earth or speeds up at $g$ far from all stars, by watching falling bodies? By watching the drift of a dropped ball over a long time across a large cabin?
 2. A torsion balance test gives $\eta = (2 \pm 3) \times 10^{-13}$. Is this a violation of the equivalence principle? What bound on $|\eta|$ does it give, at about 95 percent?
-3. A ball of lead and a ball of wood are dropped together from 50 m. If $\eta$ were $10^{-3}$, about the bound of Newton, how far apart would they land in height?
+3. A ball of lead and a ball of wood are dropped together from \qty{50}{m}. If $\eta$ were $10^{-3}$, about the bound of Newton, how far apart would they land in height?
 4. Why does a candle flame in a freely falling box become a sphere?
 :::

@@ -3,8 +3,8 @@ lines of constant pressure are circles round the low. (a) With no rotation the a
 push of the pressure. (b) A model of a parcel of air, in drawing units: a push of constant size P = 1 toward the
 centre, the Coriolis acceleration f = 2 Omega sin(lambda) = 3 to the right of the velocity, and a friction k = 1.5
 times the velocity. Each parcel starts at rest on the outer circle; it turns to the right, goes round the low
-anticlockwise and slowly spirals in. At one point the push of the pressure (in) and the Coriolis force (out) are
-drawn."""
+anticlockwise and slowly spirals in. At one point the push of the pressure (in) and the Coriolis force (at right
+angles to the velocity, mostly out) are drawn."""
 
 import math
 
@@ -67,10 +67,15 @@ def winds(a, b):
         i = len(pts) * 2 // 3
         b.arrow(pts[i - 3], pts[i], color="accent", width=style.VECTOR)
     pts = paths[0]
-    q = pts[len(pts) // 2]
+    i = next(j for j, p in enumerate(pts) if math.hypot(*p) < 1.7)
+    q = pts[i]
     r = math.hypot(*q)
     u = (q[0] / r, q[1] / r)
-    b.arrow(q, add(q, u, -0.5), color="muted", width=1.2, label="\\text{pressure}", pos="right", at=0.5)
-    b.arrow(q, add(q, u, 0.5), color="accent", width=1.2, label="\\text{Coriolis}", pos="right")
+    vx, vy = pts[i + 1][0] - q[0], pts[i + 1][1] - q[1]
+    s = math.hypot(vx, vy)
+    n = (vy / s, -vx / s)                                        # to the right of the velocity
+    assert n[0] * u[0] + n[1] * u[1] > 0.8                       # mostly out, away from the low
+    b.arrow(q, add(q, u, -0.45), color="muted", width=1.2, label="\\text{pressure}", pos="right")
+    b.arrow(q, add(q, n, 0.5), color="accent", width=1.2, label="\\text{Coriolis}", pos="right")
     b.point(q, r=1.8)
     b.caption = "northern half of the Earth"

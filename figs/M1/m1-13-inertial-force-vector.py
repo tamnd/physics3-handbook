@@ -1,14 +1,14 @@
 """M1, Chapter 13, fig:inertial-force-vector. The position of a body in an inertial frame S and in a frame S' whose
 origin moves with the acceleration A and whose axes keep their directions."""
 
-from phb.figlib import WIDE, figure, style
+from phb.figlib import figure, style
 
 ALT = ("Two sets of axes. The axes of S have their origin O at the lower left. The axes of S' are parallel to them, "
        "with the origin O' up and to the right. An arrow R goes from O to O', an arrow r from O to a body P, and an "
        "arrow r' from O' to P, so that r is R plus r'. An arrow A at O' shows the acceleration of the frame S'.")
 
 
-@figure("m1-13-inertial-force-vector", size=(WIDE, 2.3), alt=ALT)
+@figure("m1-13-inertial-force-vector", size=(3.2, 2.0), alt=ALT)
 def vectors(c):
     O, Op, P = (0.0, 0.0), (3.2, 1.0), (2.2, 2.6)
     for o, name in ((O, "S"), (Op, "S'")):

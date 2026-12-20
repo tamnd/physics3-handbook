@@ -7,7 +7,7 @@ This chapter has two labs. In the first you roll a marble past the axis of a tur
 ::: lab lab:rotating-marble (A marble seen from a turntable) {kind=home kit=phone}
 *Goal.* Film one motion in two frames: the frame of the room and the frame of a turntable. Measure the curvature of the path in the turning frame and compare it with $2\Omega/v$, the value that the Coriolis force gives near the axis. Then measure the centrifugal acceleration $\Omega^2 r$ with the sensors of a phone.
 
-*Kit.* A turntable for the kitchen table, a lazy Susan, about 30 cm across or more. A clear sheet of acrylic plastic, about 50 cm square and at least 4 mm thick. Two piles of books of the same height, 20 to 25 cm, to hold the sheet. A glass marble. Two phones: phone A films at 120 frames per second or more, and phone B can be any phone, on a stand or a pile of books. Tape, a marker pen and a ruler. The free program Tracker, or any program that gives the position of a point in each frame of a video. The free app phyphox for the second part.
+*Kit.* A turntable for the kitchen table, a lazy Susan, about 30 cm across. A clear sheet of acrylic plastic, at least 4 mm thick and about 20 cm wider than the turntable: 50 cm square for a turntable of 30 cm. Two piles of books of the same height, 20 to 25 cm, to hold the sheet. A glass marble. Two phones: phone A films at 120 frames per second or more, and phone B can be any phone, on a stand or a pile of books. Tape, a marker pen and a ruler. The free program Tracker, or any program that gives the position of a point in each frame of a video. The free app phyphox for the second part.
 
 *Set-up.* @fig:marble-turntable-setup shows the set-up.
 
@@ -31,7 +31,7 @@ The set-up of the lab, from the side. A clear sheet lies on two piles of books o
 
 *Analysis.*
 
-1. In the video of phone B, find the time of 3 turns of the tape mark with the frame numbers. The rate of the turn is $\Omega = 3 \times 2\pi$ divided by that time. Track the marble over 20 cm, and fit a straight line to $x(t)$ for its speed $v$.
+1. In the video of phone B, find the time of 3 turns of the tape mark with the frame numbers. The rate of the turn is $\Omega = 3 \times 2\pi$ divided by that time. Track the marble over 20 cm centred on the cross, and fit a straight line to $x(t)$ for its speed $v$.
 2. The camera of phone A looks up, so its video is a mirror image. Flip it left to right in Tracker before you track the marble. Then the turntable turns anticlockwise in the video too.
 3. In the video of phone A, set the scale with the two dots and the frame rate to 120 frames per second. Track the marble while it is within 4 cm of the cross.
 4. Put the points into a spreadsheet. Turn the axes so that the line from the first point to the last point lies along $x'$, and fit the parabola $y' = c_0 + c_1x' + c_2x'^2$, with LINEST or the fit of your program. The curvature of the path is $\kappa = 2|c_2|$, and the program gives its uncertainty.
@@ -47,7 +47,7 @@ $$ \kappa = \frac{2\Omega}{v}. $$ {#eq:marble-curvature}
 Run 4 of the sample record: the turntable turns anticlockwise at 1.92 rad/s, and the marble rolls at 0.28 m/s. (a) In the frame of the room, from phone B, the marble moves on a straight line, one dot each 1/30 s. (b) In the frame of the turntable, from phone A, after the flip, the same dots lie on a curve that bends to the right. The grey disc is the window, within 4 cm of the axis, and the dashed curve is the fitted parabola.
 :::
 
-*A sample record.* The table gives five runs. The record is computed from a model of such runs. In the model the marble rolls on a straight line and slows by $\qty{0.02}{m/s^2}$. The camera films at 120 frames per second, with an error of 1 mm in each position. Each uncertainty is one standard uncertainty.
+*A sample record.* The table gives five runs. The record is computed from a model of such runs. In the model the marble rolls on a straight line and slows by $\qty{0.02}{m/s^2}$. The camera films at 120 frames per second, with an error of 1 mm in each position. Each uncertainty is one standard uncertainty. The ratio is computed before the rounding, so it can differ by 0.01 from the ratio of the printed values.
 
 | Run | $\Omega$ (rad/s) | $v$ (m/s) | $\kappa$ (1/m) | $2\Omega/v$ (1/m) | Ratio |
 | --- | --- | --- | --- | --- | --- |
@@ -57,9 +57,9 @@ Run 4 of the sample record: the turntable turns anticlockwise at 1.92 rad/s, and
 | 4 | 1.92 | 0.28 | $14.4 \pm 0.7$ | 13.7 | 1.05 |
 | 5 | 2.17 | 0.39 | $11.8 \pm 0.9$ | 11.1 | 1.06 |
 
-The ratios scatter about 1 by about their uncertainties, near 0.08. Their mean, with each run weighted by its uncertainty, is $1.02 \pm 0.03$. @fig:marble-curvature-results (a) plots $\kappa$ against $2\Omega/v$. The points lie on the line of slope 1, so the record agrees with the Coriolis force: the curvature grows with the rate of the turn and falls with the speed, as @eq:marble-curvature says.
+The ratios scatter about 1 by about their uncertainties, near 0.08. Their mean, with each run weighted by the inverse square of its uncertainty, is $1.02 \pm 0.03$. @fig:marble-curvature-results (a) plots $\kappa$ against $2\Omega/v$. The points lie on the line of slope 1, so the record agrees with the Coriolis force: the curvature grows with the rate of the turn and falls with the speed, as @eq:marble-curvature says.
 
-The fit of a parabola over 4 cm is not exact. The path is not a parabola, and the centrifugal force and the slowing of the marble bend it a little more. The model gives a bias of $+2$ to $+5$ percent for these runs, with a mean of 3 percent. With the bias removed, the mean ratio is $0.99 \pm 0.03$.
+The fit of a parabola within 4 cm of the axis is not exact. The path is not a parabola, and the centrifugal force and the slowing of the marble bend it a little more. The model gives a bias of $+2$ to $+5$ percent for these runs, with a mean of 3 percent. With the bias removed, the mean ratio is $0.99 \pm 0.03$.
 
 ::: figure fig:marble-curvature-results {fig=m1-13-marble-curvature-results width=1.0}
 (a) The curvature $\kappa$ of the path in the frame of the turntable against $2\Omega/v$, for the five runs of the sample record, with error bars of one standard uncertainty. The line has the slope 1. (b) The centrifugal acceleration from phyphox against $\Omega^2$, for phone A at 0.12 m from the axis. The fitted line through the origin has the slope $r = 0.122 \pm 0.001$ m.
@@ -97,11 +97,11 @@ Turn the turntable slowly, at one turn in 2.5 s or slower, and never with a moto
 3. From the slope, find by how many orders of magnitude the bound has fallen in each decade, with the uncertainty of the fit.
 4. Look at the residuals of the fit. Which tests lie far from the line?
 
-*Results.* The pulls are 1.3 for Roll, Krotkov and Dicke, 0.17 for Eöt-Wash, $-0.62$ for lunar laser ranging, and $-0.08$ and $-0.56$ for the two results of MICROSCOPE. None is beyond 2, so no test found a difference. @fig:equivalence-pulls (b) shows them. The fit gives the slope $-0.051 \pm 0.007$ in $\log_{10}$ each year: the bound has fallen by $0.51 \pm 0.07$ orders of magnitude each decade, a factor of about 3 each decade for a century. The residuals scatter by about half an order of magnitude. Braginsky and Panov lie an order of magnitude below the line, and Eöt-Wash in 2008 and lunar laser ranging in 2012 lie above it. @fig:equivalence-pulls (a) shows the fit. A bound has no error bar, so the fit gives each test the same weight, and the uncertainty of the slope comes from the scatter of the residuals. The line describes the trend of the past; it is not a law, and it does not predict the next test.
+*Results.* The pulls are 1.3 for Roll, Krotkov and Dicke, 0.17 for Eöt-Wash, $-0.62$ for lunar laser ranging, and $-0.08$ and $-0.56$ for the two results of MICROSCOPE. None is beyond 2, so no test found a difference. @fig:equivalence-pulls (b) shows them. The fit gives the slope $-0.051 \pm 0.007$ in $\log_{10}$ each year: the bound has fallen by $0.51 \pm 0.07$ orders of magnitude each decade, a factor of about 3 each decade for a century. The residuals scatter by about half an order of magnitude. Braginsky and Panov lie an order of magnitude below the line, and Eöt-Wash in 2008 and lunar laser ranging in 2012 lie above it. @fig:equivalence-pulls (a) shows the fit. A bound has no error bar, so the fit gives each test the same weight, and the uncertainty of the slope comes from the scatter of the residuals.
 
 ::: figure fig:equivalence-pulls {fig=m1-13-equivalence-pulls width=1.0}
 (a) The bound on $|\eta|$ against the year, on a log scale, from 1922 to 2022, with the fitted line. Its slope is $-0.51 \pm 0.07$ orders of magnitude each decade. (b) The pull $\eta/\sigma$ of the five tests that measured $\eta$, with the band from $-2$ to $2$ shaded. All five lie in the band.
 :::
 
-*Doubts.* The bounds are not of one kind. Some papers give a bound at about 95 percent and others give $\eta$ and $\sigma$, and our bound $|\eta| + 2\sigma$ only roughly matches the first kind. The bounds of the papers before 1964 have no stated uncertainty, so the fit treats all points with equal weight. The tests compare different pairs of materials, and a theory that broke the equivalence principle could act on one pair and not on another. Lunar laser ranging tests the fall of the Earth and the Moon, which differ also in their gravitational energy. A straight line through seven tests over a century is a description, not a law: the next step depends on new satellites, and nobody can say when they will fly.
+*Doubts.* The bounds are not of one kind. Some papers give a bound at about 95 percent and others give $\eta$ and $\sigma$, and our bound $|\eta| + 2\sigma$ only roughly matches the first kind. The tests of 1922 and 1972 give only a bound, with no stated uncertainty. The tests compare different pairs of materials, and a theory that broke the equivalence principle could act on one pair and not on another. Lunar laser ranging tests the fall of the Earth and the Moon, which differ also in their gravitational energy. A straight line through seven tests over a century is a description, not a law: the next step depends on new satellites, and nobody can say when they will fly.
 :::

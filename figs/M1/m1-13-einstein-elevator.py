@@ -34,4 +34,4 @@ def elevator(a, b):
               width=style.CTRL)
     b.arrow((2.7, 1.2), (2.7, 2.0), color="accent", label="\\mathbf{A}", pos="right")
     b.text((1.1, -1.2), "far from any planet", pos="center", color="mutedtext")
-    b.caption = "speeding up at g in space"
+    b.caption = "speeding up at $g$ in space"

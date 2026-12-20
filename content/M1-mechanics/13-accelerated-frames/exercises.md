@@ -109,7 +109,7 @@ A round bucket of radius $\qty{0.15}{m}$ holds water to the height 0.10 m. It tu
 ## The Coriolis force
 
 ::: exercise exr:foucault-latitude {level=1 kind=computation}
-(a) At what rate does the plane of a Foucault pendulum turn in Hanoi, at the latitude $21.03^\circ$ north? How long does it take to turn once? (b) Find the rate at your own latitude. (c) At what latitude does the plane turn once in 48 hours? Take the sidereal day as 23.934 h.
+(a) At what rate does the plane of a Foucault pendulum turn in Da Nang, at the latitude $16.05^\circ$ north? How long does it take to turn once? (b) Find the rate at your own latitude. (c) At what latitude does the plane turn once in 48 hours? Take the sidereal day as 23.934 h.
 :::
 
 ::: exercise exr:cannon-ball {level=2 kind=computation}

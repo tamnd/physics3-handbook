@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="138.96pt" height="179.74pt" viewBox="0 0 138.96 179.74">
 <!-- figure m1-13-predict-tower-drop from figs/M1/m1-13-predict-tower-drop.py, function predict; fig:predict-tower-drop -->
-<metadata id="m3-figure">{"name": "m1-13-predict-tower-drop", "source": "figs/M1/m1-13-predict-tower-drop.py", "function": "predict", "labels": ["fig:predict-tower-drop"], "sha256": "c3838ca2e11164512db1cc49525c914338b89129944cd3179f06f93a583dffe2", "alt": "A tall tower on level ground, with west on the left and east on the right. A stone is let go from rest at the top. Three marks on the ground at the foot of the tower ask where it lands: a little to the west, straight below, or a little to the east."}</metadata>
+<metadata id="m3-figure">{"name": "m1-13-predict-tower-drop", "source": "figs/M1/m1-13-predict-tower-drop.py", "function": "predict", "labels": ["fig:predict-tower-drop"], "sha256": "f4a103a72793c77c9b15b53a7dacaf769133bdc15915e47b3d163d9221372727", "alt": "A tall tower on level ground, with west on the left and east on the right. A stone is let go from rest at the top. Three marks on the ground at the foot of the tower ask where it lands: a little to the west, straight below, or a little to the east."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -59,19 +59,19 @@
 <path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 140.09 -162.2 L 135.33 -166.94 " transform="matrix(0.999, 0, 0, -0.999, -24.005, 2.391)"/>
 <path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 149.98 -162.2 L 145.22 -166.94 " transform="matrix(0.999, 0, 0, -0.999, -24.005, 2.391)"/>
 <path fill="#e9eaec" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 67.89 -162.2 L 73.81 -3.97 L 89.63 -3.97 L 89.63 -162.2 Z M 67.89 -162.2 " transform="matrix(0.999, 0, 0, -0.999, -24.005, 2.391)"/>
-<path fill="#d9afa4" stroke-width="0.797" stroke="#a1381b" stroke-miterlimit="10" d="M 100.74 -3.97 C 100.74 -1.78 98.97 0 96.78 0 C 94.58 0 92.81 -1.78 92.81 -3.97 C 92.81 -6.16 94.58 -7.94 96.78 -7.94 C 98.97 -7.94 100.74 -6.16 100.74 -3.97 Z M 100.74 -3.97 " transform="matrix(0.999, 0, 0, -0.999, -24.005, 2.391)"/>
-<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 96.78 -9.89 L 96.78 -160.22 " transform="matrix(0.999, 0, 0, -0.999, -24.005, 2.391)"/>
-<path fill="none" stroke-width="0.797" stroke="#a1381b" stroke-miterlimit="10" d="M 77.27 -162.2 L 82.23 -162.2 " transform="matrix(0.999, 0, 0, -0.999, -24.005, 2.391)"/>
-<path fill="none" stroke-width="0.797" stroke="#a1381b" stroke-miterlimit="10" d="M 94.28 -162.2 L 99.27 -162.2 " transform="matrix(0.999, 0, 0, -0.999, -24.005, 2.391)"/>
-<path fill="none" stroke-width="0.797" stroke="#a1381b" stroke-miterlimit="10" d="M 111.29 -162.2 L 116.28 -162.2 " transform="matrix(0.999, 0, 0, -0.999, -24.005, 2.391)"/>
+<path fill="#d9afa4" stroke-width="0.797" stroke="#a1381b" stroke-miterlimit="10" d="M 108.65 -3.97 C 108.65 -1.78 106.88 0 104.68 0 C 102.49 0 100.72 -1.78 100.72 -3.97 C 100.72 -6.16 102.49 -7.94 104.68 -7.94 C 106.88 -7.94 108.65 -6.16 108.65 -3.97 Z M 108.65 -3.97 " transform="matrix(0.999, 0, 0, -0.999, -24.005, 2.391)"/>
+<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 104.68 -9.89 L 104.68 -160.22 " transform="matrix(0.999, 0, 0, -0.999, -24.005, 2.391)"/>
+<path fill="none" stroke-width="0.797" stroke="#a1381b" stroke-miterlimit="10" d="M 92.69 -162.2 L 97.68 -162.2 " transform="matrix(0.999, 0, 0, -0.999, -24.005, 2.391)"/>
+<path fill="none" stroke-width="0.797" stroke="#a1381b" stroke-miterlimit="10" d="M 102.19 -162.2 L 107.18 -162.2 " transform="matrix(0.999, 0, 0, -0.999, -24.005, 2.391)"/>
+<path fill="none" stroke-width="0.797" stroke="#a1381b" stroke-miterlimit="10" d="M 111.69 -162.2 L 116.67 -162.2 " transform="matrix(0.999, 0, 0, -0.999, -24.005, 2.391)"/>
 <g fill="#a1381b">
-<use xlink:href="#glyph-0-0" x="53.7" y="175.911"/>
+<use xlink:href="#glyph-0-0" x="69.099" y="175.911"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-0-0" x="70.684" y="175.911"/>
+<use xlink:href="#glyph-0-0" x="78.581" y="175.911"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-0-0" x="87.667" y="175.911"/>
+<use xlink:href="#glyph-0-0" x="88.063" y="175.911"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-0-1" x="5.681" y="153.067"/>
@@ -90,17 +90,17 @@
 <use xlink:href="#glyph-0-4" x="125.186" y="153.076"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="91.108" y="88.426"/>
+<use xlink:href="#glyph-1-0" x="88.362" y="88.426"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="98.038" y="88.426"/>
+<use xlink:href="#glyph-1-1" x="95.292" y="88.426"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="106.329" y="88.426"/>
-<use xlink:href="#glyph-1-3" x="110.492" y="88.426"/>
-<use xlink:href="#glyph-1-3" x="114.655" y="88.426"/>
+<use xlink:href="#glyph-1-2" x="103.583" y="88.426"/>
+<use xlink:href="#glyph-1-3" x="107.746" y="88.426"/>
+<use xlink:href="#glyph-1-3" x="111.91" y="88.426"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-6" x="121.062" y="88.426"/>
+<use xlink:href="#glyph-0-6" x="118.317" y="88.426"/>
 </g>
 </svg>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.11pt" height="177.87pt" viewBox="0 0 301.11 177.87">
 <!-- figure m1-13-newton-domain-map from figs/M1/m1-13-newton-domain-map.py, function domain; fig:newton-domain-map -->
-<metadata id="m3-figure">{"name": "m1-13-newton-domain-map", "source": "figs/M1/m1-13-newton-domain-map.py", "function": "domain", "labels": ["fig:newton-domain-map"], "sha256": "6127b8aacdc7a9b0fe5bb014f858553f9900c47ecb8e8215b978803213ac5a81", "alt": "A map with the size of a body on the horizontal axis, from a millionth of a millionth of a metre to a hundred million metres, and its speed on the vertical axis, from a micrometre a second to the speed of light, both on logarithmic scales. A band at the top, just below the speed of light, is marked relativity. A steep line on the left, the quantum boundary, cuts off a region marked quantum for small and slow bodies. A dashed line, less steep, is the same boundary for an electron. The large region at the lower right is marked Newtonian mechanics. In it lie a car, a GPS satellite and Mercury. The electrons of a television tube lie in the band of relativity, and an electron in hydrogen lies to the left of the dashed line for an electron, where quantum mechanics is needed."}</metadata>
+<metadata id="m3-figure">{"name": "m1-13-newton-domain-map", "source": "figs/M1/m1-13-newton-domain-map.py", "function": "domain", "labels": ["fig:newton-domain-map"], "sha256": "79234440c4e6afc1ff899714215419c0000c9036d6c6c3697df54e5c4b2744bb", "alt": "A map with the size of a body on the horizontal axis, from a millionth of a millionth of a metre to a hundred million metres, and its speed on the vertical axis, from a micrometre a second to the speed of light, both on logarithmic scales. A band at the top, just below the speed of light, is marked relativity. A steep line on the left, the quantum boundary, cuts off a region marked quantum for small and slow bodies. A dashed line, less steep, is the same boundary for an electron. The large region at the lower right is marked Newtonian mechanics. In it lie a car, a GPS satellite and Mercury. The electrons of a television tube lie in the band of relativity, and an electron in hydrogen lies to the left of the dashed line for an electron, where quantum mechanics is needed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -313,22 +313,22 @@
 <use xlink:href="#glyph-0-7" x="266.126" y="21.692"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-5" x="175.794" y="26.853"/>
-<use xlink:href="#glyph-1-9" x="178.619" y="26.853"/>
-<use xlink:href="#glyph-1-11" x="183.367" y="26.853"/>
-<use xlink:href="#glyph-1-8" x="187.845" y="26.853"/>
-<use xlink:href="#glyph-1-12" x="192.691" y="26.853"/>
+<use xlink:href="#glyph-1-5" x="199.62" y="26.853"/>
+<use xlink:href="#glyph-1-9" x="202.445" y="26.853"/>
+<use xlink:href="#glyph-1-11" x="207.193" y="26.853"/>
+<use xlink:href="#glyph-1-8" x="211.672" y="26.853"/>
+<use xlink:href="#glyph-1-12" x="216.517" y="26.853"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-13" x="199.396" y="26.853"/>
-<use xlink:href="#glyph-1-14" x="203.92" y="26.853"/>
-<use xlink:href="#glyph-1-15" x="208.425" y="26.853"/>
+<use xlink:href="#glyph-1-13" x="223.222" y="26.853"/>
+<use xlink:href="#glyph-1-14" x="227.746" y="26.853"/>
+<use xlink:href="#glyph-1-15" x="232.251" y="26.853"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-5" x="213.083" y="26.853"/>
-<use xlink:href="#glyph-1-16" x="215.908" y="26.853"/>
-<use xlink:href="#glyph-1-8" x="218.331" y="26.853"/>
-<use xlink:href="#glyph-1-17" x="223.176" y="26.853"/>
+<use xlink:href="#glyph-1-5" x="236.909" y="26.853"/>
+<use xlink:href="#glyph-1-16" x="239.734" y="26.853"/>
+<use xlink:href="#glyph-1-8" x="242.157" y="26.853"/>
+<use xlink:href="#glyph-1-17" x="247.002" y="26.853"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-3" x="24.531" y="120.357"/>
@@ -396,23 +396,23 @@
 <use xlink:href="#glyph-1-31" x="253.819" y="68.176"/>
 <use xlink:href="#glyph-1-32" x="258.566" y="68.176"/>
 </g>
-<path fill="#ffffff" fill-opacity="0.85" d="M 183.47 28.09 L 136.37 28.09 C 135.82 28.09 135.38 28.53 135.38 29.08 L 135.38 36.43 C 135.38 36.98 135.82 37.42 136.37 37.42 L 183.47 37.42 C 184.02 37.42 184.46 36.98 184.46 36.43 L 184.46 29.08 C 184.46 28.53 184.02 28.09 183.47 28.09 Z M 183.47 28.09 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 155.76 20.25 L 108.66 20.25 C 108.11 20.25 107.67 20.7 107.67 21.24 L 107.67 28.59 C 107.67 29.14 108.11 29.59 108.66 29.59 L 155.76 29.59 C 156.31 29.59 156.75 29.14 156.75 28.59 L 156.75 21.24 C 156.75 20.7 156.31 20.25 155.76 20.25 Z M 155.76 20.25 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-13" x="136.868" y="35.815"/>
-<use xlink:href="#glyph-1-33" x="141.391" y="35.815"/>
-<use xlink:href="#glyph-1-8" x="145.387" y="35.815"/>
+<use xlink:href="#glyph-1-13" x="109.159" y="27.981"/>
+<use xlink:href="#glyph-1-33" x="113.683" y="27.981"/>
+<use xlink:href="#glyph-1-8" x="117.679" y="27.981"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-17" x="152.468" y="35.815"/>
-<use xlink:href="#glyph-1-34" x="157.277" y="35.815"/>
-<use xlink:href="#glyph-1-8" x="159.7" y="35.815"/>
-<use xlink:href="#glyph-1-17" x="164.546" y="35.815"/>
+<use xlink:href="#glyph-1-17" x="124.76" y="27.981"/>
+<use xlink:href="#glyph-1-34" x="129.569" y="27.981"/>
+<use xlink:href="#glyph-1-8" x="131.992" y="27.981"/>
+<use xlink:href="#glyph-1-17" x="136.837" y="27.981"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-30" x="171.59" y="35.815"/>
+<use xlink:href="#glyph-1-30" x="143.882" y="27.981"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-35" x="177.142" y="35.815"/>
+<use xlink:href="#glyph-1-35" x="149.434" y="27.981"/>
 </g>
 <path fill="#ffffff" fill-opacity="0.85" d="M 126.13 35.21 L 51.51 35.21 C 50.96 35.21 50.51 35.66 50.51 36.21 L 50.51 45.57 C 50.51 46.12 50.96 46.56 51.51 46.56 L 126.13 46.56 C 126.68 46.56 127.12 46.12 127.12 45.57 L 127.12 36.21 C 127.12 35.66 126.68 35.21 126.13 35.21 Z M 126.13 35.21 "/>
 <g fill="#1f2328">

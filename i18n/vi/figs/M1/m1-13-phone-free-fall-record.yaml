@@ -1,6 +1,6 @@
 # The labels of figs/M1/m1-13-phone-free-fall-record.py in Vietnamese.
 '$\text{reading}\ (\mathrm{m/s^2})$': '$\text{số chỉ}\ (\mathrm{m/s^2})$'
-'held': 'cầm trên tay'
+'held': 'cầm tay'
 'free fall': 'rơi tự do'
 'on the cushion': 'trên đệm'
 '$0.2$': '$0{,}2$'
@@ -10,4 +10,5 @@
 '$1.2$': '$1{,}2$'
 '$1.4$': '$1{,}4$'
 '$1.6$': '$1{,}6$'
-'The reading of a phone accelerometer against time. While the phone is held, it reads about 9.8. During the fall of 0.45 seconds it reads zero. When the phone lands on the cushion the reading jumps to a peak of about 77 and then settles back at 9.8 as the phone comes to rest.': 'Số chỉ của gia tốc kế trong điện thoại theo thời gian. Khi điện thoại được cầm trên tay, nó chỉ khoảng 9,8. Trong lúc rơi 0,45 giây nó chỉ không. Khi điện thoại chạm đệm, số chỉ vọt lên một đỉnh khoảng 77 rồi trở về 9,8 khi điện thoại nằm yên.'
+'in the air': 'trên không'
+'The reading of a phone accelerometer against time. While the phone is held, it reads about 9.8. During the fall of 0.45 seconds it reads zero. When the phone lands on the cushion the reading jumps to a peak of about 77. The phone bounces: it leaves the cushion and reads zero for about a third of a second, and then it lands again with a smaller peak of about 30.': 'Số chỉ của gia tốc kế trong điện thoại theo thời gian. Khi điện thoại được cầm trên tay, nó chỉ khoảng 9,8. Trong lúc rơi 0,45 giây nó chỉ không. Khi điện thoại chạm đệm, số chỉ vọt lên một đỉnh khoảng 77. Điện thoại nảy lên: nó rời khỏi đệm và chỉ không trong khoảng một phần ba giây, rồi rơi xuống đệm lần nữa với một đỉnh nhỏ hơn, khoảng 30.'

@@ -32,9 +32,9 @@ def derivative(c):
     c.arrow3(o, (0, 0, 1.9), color="ink", label="\\boldsymbol{\\Omega}", pos="left")
     c.arrow3(o, tip(P0), color="ink", label="\\mathbf{Q}(t)", pos="below right")
     c.segment3(o, tip(P0 + DP), color="muted", width=style.VECTOR, arrow=True)
-    c.label(tip(P0 + DP), "\\mathbf{Q}(t+dt)", pos="right", color="mutedtext")
+    c.label(tip(P0 + DP), "\\mathbf{Q}(t+\\mathrm{d}t)", pos="right", color="mutedtext")
     c.arrow3(tip(P0), tip(P0 + DP), color="accent", width=1.2)
-    c.label((tip(P0) + tip(P0 + DP)) / 2, "(\\boldsymbol{\\Omega}\\times\\mathbf{Q})\\,dt", pos="above left",
+    c.label((tip(P0) + tip(P0 + DP)) / 2, "(\\boldsymbol{\\Omega}\\times\\mathbf{Q})\\,\\mathrm{d}t", pos="above",
             color="accent")
     c.angle(o, tip(P0), (0, 0, 1.0), "\\alpha", r=16)
     c.point(o)

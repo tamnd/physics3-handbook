@@ -75,7 +75,8 @@ def paths(a, b):
     table(b)
     b.circle((0, 0), S * LAB_WIN, color=None, fill=tint("muted", 0.7))
     b.label((0, 0), "\\times", pos="center", size="footnotesize")
-    b.curve([(S * x, S * y) for x, y in fitted_parabola()], color="ink", width=style.VECTOR, dash="dashed")
     for p in dots:
         b.point((S * p[3], S * p[4]), color="accent", r=1.5)
+    b.curve([(S * x, S * y) for x, y in fitted_parabola()], color="ink", width=style.VECTOR, dash="dashed",
+            layer=3)                                                 # over the dots (layer MARK)
     b.caption = "frame of the turntable"

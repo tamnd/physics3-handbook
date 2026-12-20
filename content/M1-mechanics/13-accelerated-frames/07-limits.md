@@ -36,10 +36,10 @@ The satellites of the [Global Positioning System]{.idx} carry [atomic clocks]{.i
 
 A clock that moves at the speed $v$ runs slow by the part $v^2/2c^2$ (Volume R1). A clock that is higher in the gravity of the Earth runs fast (Volume R2). Take a clock at the distance $r$ from the centre and a clock on the ground at the distance $R$. The higher clock gains the part $(GM_E/c^2)(1/R - 1/r)$. The two parts are
 
-$$ -\frac{v^2}{2c^2} \qquad\text{and}\qquad \frac{GM_E}{c^2}\left(\frac{1}{R} - \frac{1}{r}\right). $$ {#eq:gps-rates}
+$$ -\frac{v^2}{2c^2} ,\qquad \frac{GM_E}{c^2}\left(\frac{1}{R} - \frac{1}{r}\right). $$ {#eq:gps-rates}
 
 ::: example ex:gps-clocks (The clocks of GPS)
-A GPS satellite moves on a circle of radius $r = \qty{26560}{km}$ at the speed $v = \qty{3874}{m/s}$. By how much does its clock gain or lose each day, compared with a clock on the ground? Take $GM_E = \const{GM_E}$ and the mean radius of the Earth $R = \qty{6371}{km}$, and neglect the turn of the Earth.
+A GPS satellite moves on a circle of radius $r = \qty{26560}{km}$ at the speed $v = \qty{3874}{m/s}$. By how much does its clock gain or lose each day, compared with a clock on the ground? Take $GM_E = \const{GM_E}$, so that with $G = \const[5]{G}$ the mass of the Earth is $M_E = \qty{5.9722e24}{kg}$. Take the mean radius of the Earth $R = \qty{6371}{km}$, and neglect the turn of the Earth.
 
 *Solution.* The speed makes the clock lose, by @eq:gps-rates,
 
@@ -51,7 +51,7 @@ $$ \frac{GM_E}{c^2}\left(\frac{1}{R} - \frac{1}{r}\right) \times \qty{86400}{s} 
 
 The net gain is $45.72 - 7.21 = 38.51$, that is 38.5 µs a day.
 
-*Check.* In 38.5 µs light moves 11.5 km. A receiver that used clocks with this error would be wrong by kilometres within a day. Ashby's full model, with the turn of the Earth and its flat shape, gives 38.6 µs a day [@ashby2003]. The clocks of GPS are set before the launch to run slow by 4.465 parts in $10^{10}$, which removes it.
+*Check.* In 38.5 µs light moves 11.5 km. A receiver that used clocks with this error would be wrong by kilometres within a day. Ashby's full model, with the turn of the Earth and its flat shape, gives 38.6 µs a day [@ashby2003]. The clocks of GPS are set before the launch to run slow by 4.465 parts in $10^{10}$, which removes this gain.
 :::
 
 @fig:gps-clocks shows the two parts and their sum. The corrections are parts in $10^{10}$, but a system that measures distances to metres with signals at the speed of light needs them. Each position from GPS depends on relativity.
@@ -80,7 +80,7 @@ In gravity, the small number that measures the error of Newtonian mechanics is $
 
 Newtonian mechanics with the electric force could give an atom of hydrogen: an electron on an orbit around a proton, as a planet around the Sun. But an electron that moves on a curve radiates light (Volume E1). It would lose its energy and spiral into the proton in about $1.6 \times 10^{-11}$ s. Atoms are stable, so the model is wrong.
 
-Quantum mechanics (Volume Q1) gives each body a wavelength $h/(m v)$, with $h$ the Planck constant. An electron in hydrogen moves at about $v = \qty{2.19e6}{m/s}$, so its wavelength is $\qty{3.3e-10}{m}$, the size of the atom itself. The wave cannot be neglected, and the idea of a path fails. For a car of 1000 kg at 30 m/s the wavelength is $\qty{2.2e-38}{m}$, far smaller than a proton. For all bodies that we can see, the waves do not show.
+Quantum mechanics (Volume Q1) gives each body a wavelength $h/(m v)$, with $h$ the Planck constant. An electron in hydrogen moves at about $v = \qty{2.19e6}{m/s}$, so its wavelength is $\qty{3.3e-10}{m}$, three times the diameter of the atom, $\qty{1.06e-10}{m}$. The wave cannot be neglected, and the idea of a path fails. For a car of 1000 kg at 30 m/s the wavelength is $\qty{2.2e-38}{m}$, far smaller than a proton. For all bodies that we can see, the waves do not show.
 
 ## What Newtonian mechanics gets right {#sec:newton-domain}
 
@@ -92,7 +92,7 @@ Newtonian mechanics is not wrong. It is the limit of relativity when $v/c$ and $
 | A GPS satellite | $GM_E/(rc^2)$ | $1.7 \times 10^{-10}$ |
 | Mercury | $GM_\odot/(rc^2)$ | $2.5 \times 10^{-8}$ |
 | An electron at 25 keV | $\gamma - 1$ | $0.049$ |
-| An electron in hydrogen | wavelength / size of the atom | about 1 |
+| An electron in hydrogen | wavelength / size of the atom | about 3 |
 
 ::: figure fig:newton-domain-map {fig=m1-13-newton-domain-map width=0.8}
 A map of the speed of a body against its size, both on log scales. Newtonian mechanics holds in the large region at the lower right, away from the speed of light and from the size of atoms. Relativity is needed near $c$, at the top, and quantum mechanics for small and slow bodies, at the left. The quantum boundary, for a body of the density of water, is where the wavelength $h/(mv)$ equals the size. The dashed line is the same boundary for an electron, where its wavelength $h/(m_e v)$ equals the size; the electron in hydrogen lies to the left of it. The points mark a car, a GPS satellite, Mercury, the electrons of a television tube and an electron in hydrogen.

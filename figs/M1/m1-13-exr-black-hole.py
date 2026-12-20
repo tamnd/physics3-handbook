@@ -19,7 +19,7 @@ def hole(c):
     c.segment((x0 + 1.2, 0.0), (x0 + 0.85, 0.3), color="ink", width=style.CURVE)
     c.segment((x0 + 1.2, 0.0), (x0 + 0.85, -0.3), color="ink", width=style.CURVE)
     c.brace((x0, -0.45), (0.0, -0.45), "r = 1000\\ \\mathrm{km}")
-    c.brace((x0 + 1.71, 0.45), (x0, 0.45), "2.0\\ \\mathrm{m}")
+    c.brace((x0, 0.45), (x0 + 1.71, 0.45), "2.0\\ \\mathrm{m}")
     c.text((0.0, 0.5), "black hole", pos="center")
     c.text((3.0, 0.35), "not to scale", color="mutedtext")
     c.helper((0.25, 0.0), (x0 - 0.1, 0.0))

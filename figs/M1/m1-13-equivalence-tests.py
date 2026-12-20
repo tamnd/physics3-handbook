@@ -20,7 +20,7 @@ NAMES = {"newton1687": "Newton", "eotvos1922": "E\\\"otv\\\"os", "roll1964": "Ro
          "braginsky1972": "Braginsky, Panov", "schlamminger2008": "E\\\"ot-Wash",
          "williams2012": "lunar laser ranging", "touboul2017": "MICROSCOPE 2017", "touboul2022": "MICROSCOPE 2022"}
 SIDE = {"newton1687": "right", "eotvos1922": "right", "roll1964": "left", "braginsky1972": "left",
-        "schlamminger2008": "below left", "williams2012": "right", "touboul2017": "left", "touboul2022": "right"}
+        "schlamminger2008": "above", "williams2012": "below left", "touboul2017": "right", "touboul2022": "below"}
 
 
 def rows():

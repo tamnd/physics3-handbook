@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/M1-mechanics/13-accelerated-frames/exercises.md
-source_hash: "f6678126"
+source_hash: "8c449329"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
@@ -50,7 +50,7 @@ Dùng @ex:moon-sun-tides. Một người khối lượng 70 kg đứng trên m�
 Một nhà du hành cao 2,0 m rơi chân trước về phía một lỗ đen 10 lần khối lượng Mặt Trời, như trong @fig:exr-black-hole. Lấy $GM_\odot = \const[4]{GM_sun}$. (a) Tìm hiệu gia tốc giữa chân và đầu của bà khi chân cách tâm 1000 km, theo đơn vị $g$. (b) Ở khoảng cách nào tới tâm thì hiệu này bằng $g$? (c) Bán kính chân trời của lỗ đen là $r_s = 2GM/c^2$. Tìm nó. (d) Tìm cùng hiệu đó tại chân trời của một lỗ đen $4 \times 10^6$ lần khối lượng Mặt Trời, như lỗ đen ở tâm thiên hà của chúng ta. Dùng @eq:tidal-acceleration của Newton cho mọi câu; với câu (d) nó chỉ cho bậc độ lớn.
 :::
 
-::: figure fig:exr-black-hole {fig=m1-13-exr-black-hole width=0.9 alt="Một chấm đen, lỗ đen, ở bên trái. Xa về bên phải, một nhà du hành nằm dọc theo đường thẳng tới lỗ đen, chân hướng về nó. Một dấu ngoặc đánh dấu khoảng cách r từ tâm lỗ đen đến chân, và một dấu ngoặc khác đánh dấu chiều cao 2 mét từ chân đến đầu. Không theo tỷ lệ."}
+::: figure fig:exr-black-hole {fig=m1-13-exr-black-hole width=0.9 alt="Một chấm đen, lỗ đen, ở bên trái. Xa về bên phải, một nhà du hành nằm dọc theo đường thẳng tới lỗ đen, chân hướng về nó. Một dấu ngoặc đánh dấu khoảng cách r từ tâm lỗ đen đến chân, và một dấu ngoặc khác đánh dấu chiều cao 2 mét từ chân đến đầu. Không theo tỉ lệ."}
 Nhà du hành của @exr:black-hole. Không theo tỉ lệ.
 :::
 
@@ -113,7 +113,7 @@ Một cái xô tròn bán kính $\qty{0.15}{m}$ chứa nước tới độ cao 0
 ## Lực Coriolis
 
 ::: exercise exr:foucault-latitude {level=1 kind=computation}
-(a) Ở Hà Nội, vĩ độ $21{,}03^\circ$ bắc, mặt phẳng dao động của một con lắc Foucault quay với tốc độ nào? Nó cần bao lâu để quay một vòng? (b) Tìm tốc độ đó ở vĩ độ của chính bạn. (c) Ở vĩ độ nào thì mặt phẳng quay một vòng trong 48 giờ? Lấy ngày sao là 23,934 h.
+(a) Ở Đà Nẵng, vĩ độ $16{,}05^\circ$ bắc, mặt phẳng dao động của một con lắc Foucault quay với tốc độ nào? Nó cần bao lâu để quay một vòng? (b) Tìm tốc độ đó ở vĩ độ của chính bạn. (c) Ở vĩ độ nào thì mặt phẳng quay một vòng trong 48 giờ? Lấy ngày sao là 23,934 h.
 :::
 
 ::: exercise exr:cannon-ball {level=2 kind=computation}

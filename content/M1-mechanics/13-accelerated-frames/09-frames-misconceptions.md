@@ -29,7 +29,7 @@ A stone turns on a string, seen from above. (a) In the frame of the ground, the 
 
 *Why it seems right.* Far away, gravity is weaker. The pictures show people and tools that float, as if nothing pulled them.
 
-*The physics.* The station flies about 400 km above the ground, and there gravity is 88 percent of its value on the ground. The station and everything in it fall freely around the Earth together. In the frame of the station, which falls, the inertial force cancels gravity, as in @sec:einstein-box. So nothing presses the astronauts to the floor. Gravity is there: without it the station would fly off along a straight line. A person in a lift whose cable breaks floats in the same way, for a short time, at the surface of the Earth.
+*The physics.* The station flies about 420 km above the ground, and there gravity is 88 percent of its value on the ground. The station and everything in it fall freely around the Earth together. In the frame of the station, which falls, the inertial force cancels gravity, as in @sec:einstein-box. So nothing presses the astronauts to the floor. Gravity is there: without it the station would fly off along a straight line. A person in a lift whose cable breaks floats in the same way, for a short time, at the surface of the Earth.
 :::
 
 ::: misconception mis:sink-coriolis (The Coriolis force sets the turn of the water in a sink)
@@ -37,7 +37,7 @@ A stone turns on a string, seen from above. (a) In the frame of the ground, the 
 
 *Why it seems right.* Storms do turn this way, for this reason. Guides at the equator show tourists water that turns one way north of a line and the other way south of it.
 
-*The physics.* @sec:sink-myth finds the Coriolis acceleration in a sink: about $\qty{1e-5}{m/s^2}$, thousands of times smaller than the accelerations of the motions left from the filling and of the shape of the basin. A sink drains either way. The Coriolis effect shows only in a large round tank that rests for a day before it drains slowly. Storms are thousands of kilometres across and last for days, so the Coriolis force wins there. The show at the equator works by the way the guide pours the water and turns the basin.
+*The physics.* @sec:sink-myth finds the Coriolis acceleration in a sink: about $\qty{1e-5}{m/s^2}$, hundreds or thousands of times smaller than the accelerations of the motions left from the filling and of the shape of the basin. A sink drains either way. The Coriolis effect shows only in a large round tank that rests for a day before it drains slowly. Storms are thousands of kilometres across and last for days, so the Coriolis force wins there. The show at the equator works by the way the guide pours the water and turns the basin.
 :::
 
 ::: misconception mis:one-bulge (The Moon makes only one bulge of water)
@@ -53,5 +53,5 @@ A stone turns on a string, seen from above. (a) In the frame of the ground, the 
 
 *Why it seems right.* The theories of the twentieth century do give different answers, and they win each test where the answers differ. Books often say that Einstein "overthrew" Newton.
 
-*The physics.* Newtonian mechanics is the limit of relativity for speeds small next to $c$ and for weak gravity, and the limit of quantum mechanics for bodies much larger than their wavelength. @sec:newton-domain gives the size of its errors. They are 5 parts in $10^{15}$ for the momentum of a car, a few parts in $10^{10}$ for clocks in orbit, and 43 arcseconds a century in the orbit of Mercury. Inside its domain it is correct to the stated precision, and engineers and astronomers use it every day. Outside its domain, near $c$ and at the size of atoms, it fails, and the new theories take over.
+*The physics.* Newtonian mechanics is the limit of relativity for speeds small next to $c$ and for weak gravity, and the limit of quantum mechanics for bodies much larger than their wavelength. @sec:newton-domain gives the size of its errors. They are 5 parts in $10^{15}$ for the momentum of a car, a few parts in $10^{10}$ for clocks in orbit, and 43 arcseconds a century in the orbit of Mercury. Inside its domain its errors are this small, and engineers and astronomers use it every day. Outside its domain, near $c$ and at the size of atoms, it fails, and the new theories take over.
 :::

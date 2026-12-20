@@ -9,9 +9,10 @@ from phb.figlib import WIDE, figure, style, tint
 
 from _m1_13 import tidal_acc
 
-ALT = ("Left: the Earth and, close by on the right, the Moon. Below the Earth, three arrows point toward the Moon, one for the "
-       "side of the Earth nearest the Moon, one for the centre and one for the far side, each starting under its "
-       "point; the arrow of the near side is the longest and that of the far side the shortest. Right: the Earth with small arrows at points round it. On the line toward the Moon the arrows "
+ALT = ("Left: the Earth and, close by on the right, the Moon. Below the Earth, three arrows point toward the Moon, "
+       "one for the side of the Earth nearest the Moon, one for the centre and one for the far side, each starting "
+       "under its point; the arrow of the near side is the longest and that of the far side the shortest. Right: "
+       "the Earth with small arrows at points round it. On the line toward the Moon the arrows "
        "point outward, away from the centre, on both sides; at the top and the bottom they point inward, half as "
        "long. The pattern stretches the Earth along the line to the Moon and squeezes it across.")
 
@@ -42,6 +43,6 @@ def field(a, b):
             t = tidal_acc(p, k=s)
             b.arrow(p, (p[0] + t[0], p[1] + t[1]), color="accent", width=1.0)
     b.point((0, 0), r=2.0)
-    b.arrow((1.35, -1.2), (1.95, -1.2), color="ink", width=style.CTRL)
-    b.text((1.65, -1.42), "to the Moon")
+    b.arrow((1.35, -1.12), (1.95, -1.12), color="ink", width=style.CTRL)
+    b.text((1.65, -1.47), "to the Moon")
     b.caption = "the tidal field"

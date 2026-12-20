@@ -6,13 +6,13 @@ The ground is a rotating frame. It turns with the Earth at $\Omega = \qty{7.292e
 
 ## Gravity in the frame of the Earth {#sec:effective-gravity}
 
-Take the Earth as a sphere of radius $R$, and let $\mathbf{g}_0$ be the pull of its gravity at the surface, toward the centre. A point at the latitude $\lambda$ is at the distance $\rho = R\cos\lambda$ from the axis. By Section 13.4, a body at rest there feels the centrifugal force $m\Omega^2\rho$, straight away from the axis. In the frame of the ground the body falls freely with the acceleration
+Take the Earth as a sphere of radius $R$, and let $\mathbf{g}_0$ be the pull of its gravity per unit mass at the surface, toward the centre. A point at the latitude $\lambda$ is at the distance $\rho = R\cos\lambda$ from the axis. By Section 13.4, a body at rest there feels the centrifugal force $m\Omega^2\rho$, straight away from the axis. In the frame of the ground the body falls freely with the acceleration
 
 $$ \mathbf{g} = \mathbf{g}_0 - \boldsymbol{\Omega} \times (\boldsymbol{\Omega} \times \mathbf{r}). $$ {#eq:effective-gravity}
 
-This $\mathbf{g}$ is the free fall that we measure on the ground. A plumb line hangs along it, a scale reads $m g$, and the surface of still water is at right angles to it. No experiment on the ground can measure the two parts of $\mathbf{g}$ apart, because both are proportional to the mass (Section 13.2). In this book $g$ is always this sum.
+This $\mathbf{g}$ is the free fall that we measure on the ground. A plumb line hangs along it, a scale reads $m g$, and the surface of still water is at right angles to it. No experiment with a body at rest on the ground can measure the two parts of $\mathbf{g}$ apart, because both are proportional to the mass (Section 13.2). In this book $g$ is always this sum.
 
-@fig:effective-g-earth shows the two parts at the latitude $45^\circ$. The centrifugal part has the size $\Omega^2 R\cos\lambda$. Its part along the vertical, $\Omega^2 R\cos^2\lambda$, makes $g$ smaller. Its part along the ground, $\Omega^2 R\cos\lambda\sin\lambda$, points toward the equator and tilts $\mathbf{g}$. The tilt is small, so the angle $\delta$ between the plumb line and the line to the centre of the Earth is the ratio of the two parts:
+@fig:effective-g-earth shows the two parts at the latitude $45^\circ$. The centrifugal part has the size $\Omega^2 R\cos\lambda$. Its part along the vertical, $\Omega^2 R\cos^2\lambda$, makes $g$ smaller. Its part along the ground, $\Omega^2 R\cos\lambda\sin\lambda$, points toward the equator and tilts $\mathbf{g}$. The tilt is small, so the angle $\delta$ between the plumb line and the line to the centre of the Earth is the ratio of the part along the ground to $g_0$:
 
 $$ \delta = \frac{\Omega^2 R}{2 g_0}\sin 2\lambda. $$ {#eq:plumb-deviation}
 
@@ -63,10 +63,10 @@ $$ h = \frac{\Omega^2 R^2}{2g} = \qty{11.0}{km}. $$
 In this model the radius at the equator is 11.0 km longer than the radius at the poles: 1 part in 578. Newton did not put all the mass at the centre. He took an Earth of liquid of the same density all through, and its own flat shape adds to the effect. He found 1 part in 230. The measured value is between the two: the equatorial radius is 21.4 km longer than the polar radius, 1 part in 298 [@moritz2000]. @fig:flattening-models compares the three. The real Earth is denser near its centre than near its surface, so it is between Huygens's Earth with all its mass at the centre and Newton's Earth of one density.
 
 ::: figure fig:flattening-models {fig=m1-13-flattening-models width=0.6}
-The difference between the equatorial and the polar radius of the Earth. Huygens's model puts all the mass at the centre and gives 11.0 km. Newton's model, a liquid of one density, gives 27.6 km. The measured value is 21.4 km [@moritz2000]. The real Earth is denser near its centre, so it is between the two models.
+The difference between the equatorial and the polar radius of the Earth. Huygens's model puts all the mass at the centre and gives 11.0 km. Newton's model, a liquid of one density, gives 27.6 km. The measured value is 21.4 km [@moritz2000].
 :::
 
-The flat shape and the tilt of the plumb line are one effect. A plumb line is at right angles to the sea, and the sea is at right angles to $\mathbf{g}$. So on the real Earth the plumb line is at right angles to the surface of the sea, and the tilt of @eq:plumb-deviation is the angle between that surface and a sphere.
+The flat shape and the tilt of the plumb line are one effect. A plumb line is at right angles to the sea, and the sea is at right angles to $\mathbf{g}$. So on the real Earth the plumb line is at right angles to the surface of the sea, and the tilt of the plumb line is the angle between that surface and a sphere. On the real Earth this angle is $0.19^\circ$ at $45^\circ$. This is about two times the $0.099^\circ$ of @eq:plumb-deviation, because the flat shape also tilts the pull of gravity.
 
 ## The water in a turning bucket {#sec:bucket}
 
