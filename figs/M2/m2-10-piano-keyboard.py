@@ -12,7 +12,7 @@ from _m2_10b import B_STULOV, B_young, SEMI
 
 ALT = ("The inharmonicity B on a logarithmic scale against the note, from the D an octave below middle C to the C "
        "three octaves above it. A straight line, Young's summary of measured pianos, rises from 0.00035 at middle C "
-       "and doubles every eight semitones, to about 0.0058 at the top C. Three dots computed from the wire data of a "
+       "and doubles every eight semitones, to about 0.0078 at the top C. Three dots computed from the wire data of a "
        "small grand piano lie close to the line at A4 and A5; the dot at D3, below middle C, is near 0.00027.")
 
 TOP = 36

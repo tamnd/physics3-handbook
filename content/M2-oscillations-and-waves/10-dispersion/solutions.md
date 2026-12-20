@@ -154,3 +154,27 @@ Each octave is wider than 2 by the sharpness of the second partial of its lower 
 ::: hint exr:dsp-wake-photo
 (a) The crests across the track keep pace with the boat, so $v_\mathrm{p} = U$ and $\lambda = 2\pi U^2/g$ (@eq:dsp-kelvin-pace with $\theta = 0$). Solve for $U$. (b) Look for $U$ in @eq:dsp-kelvin-angle. (c) The distance grows as $U^2$. Compare $U$ with $\sqrt{gL}$ for $L = \qty{5}{m}$, before and after: Rabaud and Moisy found the narrow wakes when $U/\sqrt{gL}$ is more than about $0.5$.
 :::
+
+::: answer exr:dsp-tray-depth
+(a) $0.9955$. (b) $\lambda = \qty{5.15}{cm}$. (c) $\qty{5.7}{Hz}$; below about $\qty{6}{Hz}$.
+:::
+
+::: solution exr:dsp-tray-depth
+(a) $kh = 2\pi h/\lambda = 2\pi \times 1.5/3.09 = 3.05$, and $\tanh 3.05 = 0.9955$. By @eq:dsp-water, $\omega$ changes by the factor $\sqrt{0.9955} = 0.9978$, about 0.2 percent. (b) $\tanh(kh) = 0.95$ at $kh = 1.832$, so $k = 1.832/\qty{0.015}{m} = \qty{122.1}{rad/m}$ and $\lambda = 2\pi/k = \qty{5.15}{cm}$. (c) $gk = \qty{1198}{s^{-2}}$ and $\gamma_\mathrm{s}k^3/\rho = \qty{0.0728}{N/m} \times (\qty{122.1}{rad/m})^3/\qty{998}{kg/m^3} = \qty{133}{s^{-2}}$. So $\omega^2 = 0.95 \times \qty{1331}{s^{-2}} = \qty{1264}{s^{-2}}$, $\omega = \qty{35.6}{rad/s}$ and $f = \omega/(2\pi) = \qty{5.7}{Hz}$. Below about $\qty{6}{Hz}$ the water of the lab is no longer deep for the ripples, and the lab must use the full relation with $\tanh(kh)$.
+:::
+
+::: answer exr:dsp-ripple-strobe
+(a) In one frame each crest moves one wavelength. (b) $\qty{0.84}{cm/s}$, away from the tip. (c) $\qty{0.88}{cm/s}$, toward the tip.
+:::
+
+::: solution exr:dsp-ripple-strobe
+(a) The time between two frames is one thirtieth of a second, one period of the tone. In one period each crest moves one wavelength, to the place of the next crest. So each frame shows the same pattern, and the ripples look still. (b) Between two frames the tone goes through $31/30$ periods, so each crest moves $\lambda + \lambda/30$. The eye follows the nearest crest, which seems to move only $\lambda/30$ in each frame, away from the tip. In one second, 30 frames, it seems to move $\lambda = \qty{0.84}{cm}$: the crests seem to move outward at $\qty{0.84}{cm/s}$. The true speed is $f\lambda = \qty{0.26}{m/s}$, 31 times larger. (c) Now each crest moves $\lambda - \lambda/30$ between frames, so the nearest crest seems to move $\lambda/30$ back in each frame. The crests seem to move toward the tip at $\qty{0.88}{cm/s}$.
+:::
+
+::: answer exr:dsp-ripple-soap
+(a) $\gamma_\mathrm{s} = \qty{0.0303}{N/m}$, 42 percent of the value for clean water. (b) $\lambda_\mathrm{c} = \qty{1.11}{cm}$ and $v_\mathrm{min} = \qty{0.186}{m/s}$, against $\qty{1.76}{cm}$ and $\qty{0.227}{m/s}$. (c) The error of $\gamma_\mathrm{s}$ is about 7 percent at $\qty{30}{Hz}$ and about 13 percent at $\qty{8}{Hz}$.
+:::
+
+::: solution exr:dsp-ripple-soap
+(a) $k = 2\pi/\qty{0.0066}{m} = \qty{952}{rad/m}$ and $\omega = 2\pi \times \qty{30}{Hz} = \qty{188.5}{rad/s}$, so $\omega^2/k = \qty{37.32}{m/s^2}$. By @eq:dsp-lab-line, $\gamma_\mathrm{s}/\rho = (\omega^2/k - g)/k^2 = (\qty{37.32}{m/s^2} - \qty{9.81}{m/s^2})/(\qty{952}{rad/m})^2 = \qty{3.04e-5}{m^3/s^2}$, and $\gamma_\mathrm{s} = \qty{998}{kg/m^3} \times \qty{3.04e-5}{m^3/s^2} = \qty{0.0303}{N/m}$. This is 42 percent of the $\qty{0.0722}{N/m}$ of the lab. (b) By @eq:dsp-crossover, $\lambda_\mathrm{c} = 2\pi\sqrt{\gamma_\mathrm{s}/(\rho g)} = \qty{1.11}{cm}$, and by @eq:dsp-min-speed, $v_\mathrm{min} = (4g\gamma_\mathrm{s}/\rho)^{1/4} = \qty{0.186}{m/s}$. The slowest ripples are shorter and slower than the $\qty{1.76}{cm}$ and $\qty{0.227}{m/s}$ of the lab. (c) Write $y = \omega^2/k$, which is in proportion to $\lambda$ at a fixed $f$. Then $\gamma_\mathrm{s} = \rho(y - g)/k^2$, and an error $\delta$ in $\lambda$ gives the error $\left(y/(y - g) + 2\right)\delta$ in $\gamma_\mathrm{s}$. At $\qty{30}{Hz}$, $y/(y - g) = 37.3/27.5 = 1.36$, so the error is $3.4 \times 2 = 7$ percent. At $\qty{8}{Hz}$ in clean water, $y = \qty{12.43}{m/s^2}$ and $y/(y - g) = 12.43/2.62 = 4.7$, so the error is $6.7 \times 2 = 13$ percent. At low frequencies gravity sets most of the speed, and the small part that comes from surface tension is hard to measure.
+:::

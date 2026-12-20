@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/M2-oscillations-and-waves/10-dispersion/exercises.md
-source_hash: "a8cf6ae1"
+source_hash: "5a2731c8"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
@@ -94,4 +94,18 @@ Dùng sóng lừng tại phao 46086 của @ex:dsp-swell-buoy. Trên đường kh
 
 ::: figure fig:dsp-exr-wake-photo {fig=m2-10-exr-wake-photo width=0.85 alt="Hình nhìn từ trên xuống các sóng phía sau một chiếc thuyền đi sang phải trên nước sâu. Các đỉnh sóng cong lấp đầy một hình nêm phía sau thuyền. Trên đường đi, các đỉnh sóng ngang đường đi cách nhau 8,0 mét. Một thước tỉ lệ chỉ 10 mét."}
 Vệt sóng sau chiếc thuyền của @exr:dsp-wake-photo, nhìn từ trên xuống (hình tính toán, không phải ảnh chụp). Thước chỉ $\qty{10}{m}$.
+:::
+
+## Thực hành
+
+::: exercise exr:dsp-tray-depth {level=1 kind=computation}
+Bài thực hành gợn sóng của @sec:dsp-ripple-lab dùng nước sâu $\qty{1.5}{cm}$ và coi nước là sâu đối với gợn sóng. (a) Tìm $\tanh(kh)$ cho gợn sóng dài nhất của bộ số liệu mẫu, $\lambda = \qty{3.09}{cm}$. (b) Tìm bước sóng mà tại đó $\tanh(kh) = 0{,}95$. (c) Tìm tần số của sóng đó từ @eq:dsp-water, với $\tanh(kh) = 0{,}95$. Dưới khoảng tần số nào thì bài thực hành phải dùng hệ thức đầy đủ?
+:::
+
+::: exercise exr:dsp-ripple-strobe {level=2 kind=computation}
+Một điện thoại quay phim gợn sóng của bài thực hành với 30 khung hình mỗi giây. (a) Âm có tần số $\qty{30}{Hz}$. Giải thích vì sao gợn sóng trông như đứng yên trong video. (b) Âm có tần số $\qty{31}{Hz}$, và gợn sóng có $\lambda = \qty{0.84}{cm}$. Các đỉnh sóng trông như chạy nhanh bao nhiêu trong video, và theo chiều nào? (c) Trả lời cùng câu hỏi đó cho $\qty{29}{Hz}$, khi $\lambda = \qty{0.88}{cm}$.
+:::
+
+::: exercise exr:dsp-ripple-soap {level=2 kind=data}
+Phép khớp bộ số liệu mẫu của @lab:dsp-ripples cho $\gamma_\mathrm{s} = \qty{0.0722}{N/m}$ với nước sạch. Sau đó một giọt nước rửa bát rơi vào khay, và gợn sóng ở $\qty{30}{Hz}$ có $\lambda = \qty{0.66}{cm}$ thay vì $\qty{0.85}{cm}$. (a) Dùng @eq:dsp-lab-line với $g = \const{g}$ để tìm sức căng mặt ngoài mới. (b) Tìm bước sóng và tốc độ của các gợn sóng chậm nhất lúc này, và so sánh chúng với kết quả của bài thực hành cho nước sạch. (c) Mỗi bước sóng có sai số 2 phần trăm. Chứng tỏ rằng âm $\qty{30}{Hz}$ cho $\gamma_\mathrm{s}$ chính xác hơn khoảng hai lần so với một âm $\qty{8}{Hz}$.
 :::

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="177.51pt" viewBox="0 0 372.43 177.51">
 <!-- figure m2-10-piano-keyboard from figs/M2/m2-10-piano-keyboard.py, function keyboard; no label -->
-<metadata id="m3-figure">{"name": "m2-10-piano-keyboard", "source": "figs/M2/m2-10-piano-keyboard.py", "function": "keyboard", "labels": [], "sha256": "9bd68402ffc1d79a7476895cd0d01e22d86f93b9e1332a9876adbcf2e94cb3b9", "alt": "The inharmonicity B on a logarithmic scale against the note, from the D an octave below middle C to the C three octaves above it. A straight line, Young's summary of measured pianos, rises from 0.00035 at middle C and doubles every eight semitones, to about 0.0058 at the top C. Three dots computed from the wire data of a small grand piano lie close to the line at A4 and A5; the dot at D3, below middle C, is near 0.00027."}</metadata>
+<metadata id="m3-figure">{"name": "m2-10-piano-keyboard", "source": "figs/M2/m2-10-piano-keyboard.py", "function": "keyboard", "labels": [], "sha256": "deeb625dd2772ac48782af6d8497e3b650adef452435393d9f516c4d168ae8df", "alt": "The inharmonicity B on a logarithmic scale against the note, from the D an octave below middle C to the C three octaves above it. A straight line, Young's summary of measured pianos, rises from 0.00035 at middle C and doubles every eight semitones, to about 0.0078 at the top C. Three dots computed from the wire data of a small grand piano lie close to the line at A4 and A5; the dot at D3, below middle C, is near 0.00027."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
