@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E1-electricity-and-magnetism/12-maxwell-equations/solutions.md
-source_hash: "0c309197"
+source_hash: "c27e107b"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -180,7 +180,7 @@ $$ E = \frac{q}{4\pi\kappa\varepsilon_0 r^2} = \frac{\qty{1.0e-9}{C}}{4\pi \time
 :::
 
 ::: answer exr:mxw-gaussian-units
-<!-- phb:allow U008 the ratio of 1856 in cm/s, the unit of the Gaussian system -->
+<!-- phb:allow U008 the speed of light in cm/s, the unit of the Gaussian system, where \const prints m/s -->
 (a) và (b) Xem lời giải. (c) $2{,}998 \times 10^{10}$ cm/s, tốc độ ánh sáng; giá trị trung bình năm 1856 là $3{,}108 \times 10^{10}$ cm/s.
 :::
 
