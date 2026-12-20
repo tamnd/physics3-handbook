@@ -6,6 +6,6 @@ sims: []
 data: [nhtsa-crash-pulse]
 sources: [kleppner2014, morin2008, french1971, feynman1963, rcdb2026, joule1845, joule1850, rahman1964, martin1998, wilson2020, nhtsa10146, lawson1987, lindsey2009]
 source: content/M1-mechanics/06-work-and-energy/chapter.yaml
-source_hash: "329b89f8"
+source_hash: "6f14a74f"
 translator: agent:m1ch06
 reviewed_by: ""

@@ -6,6 +6,6 @@ sims: []
 data: [saturn-v-as506]
 sources: [kleppner2014, morin2008, french1971, feynman1963, ling2016, newton1999, wallis1669, williams2024, pitjeva2009, msfc1969, tsiolkovsky1965]
 source: content/M1-mechanics/05-momentum/chapter.yaml
-source_hash: "a156c0fc"
+source_hash: "643dd466"
 translator: agent:m1ch05
 reviewed_by: ""

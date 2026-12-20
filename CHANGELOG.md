@@ -39,6 +39,7 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ### Fixed
 
+- M1, Vietnamese: the `source_hash` of the `chapter.yaml` of chapters 2, 3, 5, 6, 8, 9 and 10 is the hash of the English file again. The only change in English since the old hashes was the page budget, which the Vietnamese files already had.
 - M2 chapter 10, the piano example: Young's value of B at middle C is printed as 3.47e-4 (it was 3.5e-4), so his rule gives the printed results from the printed input: 2.1e-3 at A5 (2.2e-3 from the wire data, about 2 percent apart) and 9.8e-4 at C5. The octave problem now gives 10.7 cents (10.6 before), in English and Vietnamese.
 - E1, Vietnamese: the `source_hash` of six files (the `chapter.yaml` of chapters 2, 3, 4, 5 and 8, and `05/solutions`) is the hash of the English file again. The Vietnamese files already had the new page budgets and the `\mu\mathrm{F}` of the solutions, so only the hash was behind.
 - E1 chapter 13, Vietnamese: the `source_hash` of `chapter.yaml` is the hash of the English file again. The English file changed only its budget, from 28 to 52 pages, and the Vietnamese file already had the new budget.

@@ -6,6 +6,6 @@ sims: [top]
 data: [iers-lod]
 sources: [kleppner2014, morin2008, feynman1963, ling2016, kepler1609, newton1999, sbdb2026, yoder1995, capitaine2003, stephenson2016, williams2016, iers-eop20c04, jones1970, kushner1989, shapiro1962, trefethen1965, petit2010, gross2015]
 source: content/M1-mechanics/09-angular-momentum/chapter.yaml
-source_hash: "15691581"
+source_hash: "8e7b33ee"
 translator: agent:m1ch09
 reviewed_by: ""
