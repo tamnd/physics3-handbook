@@ -31,6 +31,6 @@ def vs_speed(c):
     c.curve(f.fn(lambda u: e(10 ** u), -2, 2), color="accent")
     c.point(f(0, 0.8), r=2.2)
     c.segment(f(-2, 0.8), f(0, 0.8), color="muted", width=style.CONSTR, dash="dashed")
-    c.label(f(0.9, e(10 ** 0.9)), r"1 - e \propto v^{1/5}", pos="above right", gap=4)
+    c.label(f(0.9, e(10 ** 0.9)), r"1 - e \propto v^{1/5}", pos="above right", gap=4, halo=True)
     c.curve([f(-2, 1.0), f(2, 1.0)], color="muted", width=style.CONSTR, dash="dashed")
     c.text(f(-1.3, 0.97), "elastic", pos="center")

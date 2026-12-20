@@ -3,7 +3,7 @@ title: Collisions
 ---
 
 ::: figure fig:opening-bounce-sound {fig=m1-07-opening-bounce-sound width=1}
-(a) The sound of a ball that bounces on a hard floor, as a phone records it. Each bounce makes a click. The clicks come closer and closer together and stop after about \qty{4}{s}. (b) The time between one click and the next, against the number of the bounce. Each time is the same fraction, 0.85, of the time before it, so the points fall on a geometric series. The record is computed from a model of a ball with $e = 0.85$ dropped from \qty{0.50}{m}; the lab of this chapter gives you a record of your own.
+(a) The sound of a ball that bounces on a hard floor, as a phone records it. Each bounce makes a click. The clicks come closer and closer together and stop after about \qty{4}{s}. (b) The time between one click and the next, against the number of the bounce. Each time is the same fraction, 0.85, of the time before it, so the times make a geometric series. The vertical scale is logarithmic, so the points lie on a straight line. The record is computed from a model of a ball with $e = 0.85$ dropped from \qty{0.50}{m}; the lab of this chapter gives you a record of your own.
 :::
 
 Drop a ball on a hard floor and listen. The ball bounces with a click, rises, falls and clicks again. Each bounce is lower than the one before, and the clicks come faster and faster, like a drum roll that speeds up. After a few seconds the ball lies still. A phone with the app phyphox records the clicks and gives the time of each one, as in @fig:opening-bounce-sound.

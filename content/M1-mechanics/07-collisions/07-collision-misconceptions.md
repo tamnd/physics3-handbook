@@ -21,7 +21,7 @@ A soft ball and a hard ball dropped from the same height onto a hard floor. (a) 
 :::
 
 ::: misconception mis:conserved-for-each-body (Each body keeps its momentum)
-"Momentum is conserved, so the ball keeps its momentum when it bounces off the wall." Many students apply the conservation laws to one body [@singh2003]. Momentum is conserved for a system on which the net external force is zero. A ball that bounces off a wall changes its momentum by $2mv$. The wall, held by the Earth, takes the opposite change. A person on ice who is hit by a ball that bounces back moves off faster than if the ball had stuck to them. See @sec:collisions-in-1d.
+"Momentum is conserved, so the ball keeps its momentum when it bounces off the wall." Many students apply the conservation laws to one body [@singh2003]. Momentum is conserved for a system on which the net external force is zero. A ball that bounces straight back off a wall at the same speed changes its momentum by $2mv$. The wall, held by the Earth, takes the opposite change. A person on ice who is hit by a ball that bounces back moves off faster than if the ball had stuck to them. See @sec:collisions-in-1d.
 :::
 
 ::: misconception mis:bounce-same-force (A ball that bounces pushes as hard as one that sticks)

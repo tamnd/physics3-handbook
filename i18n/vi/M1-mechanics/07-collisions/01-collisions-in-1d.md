@@ -1,7 +1,7 @@
 ---
 title: Va chạm trong một chiều
 source: content/M1-mechanics/07-collisions/01-collisions-in-1d.md
-source_hash: "491630f0"
+source_hash: "2036c2c3"
 translator: agent:m1ch07
 reviewed_by: ""
 ---
@@ -42,13 +42,13 @@ Một va chạm là một **va chạm mềm** khi các vật dính vào nhau và
 
 Từ "đàn hồi" không có nghĩa là các vật mềm hay co giãn được. Một viên bi thép rơi trên một tấm thép nảy lên gần như cao bằng độ cao nó đã rơi, và va chạm của nó gần như đàn hồi. Một cục bột nhào mềm hoàn toàn không nảy lên. Trong mỗi va chạm thực của các vật lớn, một phần động năng bị mất. Va chạm đàn hồi là một giới hạn mà một số va chạm tiến gần đến. Va chạm của các nguyên tử khí hiếm ở nhiệt độ phòng là đàn hồi. Năng lượng của một va chạm như vậy quá nhỏ để thay đổi trạng thái của các electron trong nguyên tử, và nguyên tử không có chuyển động bên trong nào khác.
 
-Động năng cũng có thể tăng lên trong một va chạm. Điều này xảy ra khi các vật có năng lượng tích trữ mà sự tiếp xúc giải phóng ra, như một lò xo bị nén đặt giữa hai xe. Một va chạm như vậy là một vụ nổ diễn ra theo thứ tự ngược lại. Ta không xét nó ở đây, nhưng @eq:momentum-1d cũng đúng với nó.
+Động năng cũng có thể tăng lên trong một va chạm. Điều này xảy ra khi các vật có năng lượng tích trữ mà sự tiếp xúc giải phóng ra, như một lò xo bị nén đặt giữa hai xe. Một va chạm như vậy một phần là một vụ nổ. Ta không xét nó ở đây, nhưng @eq:momentum-1d cũng đúng với nó.
 
 ## Các vật dính vào nhau
 
 Trong một va chạm mềm, $v_{1\mathrm{f}} = v_{2\mathrm{f}} = v_\mathrm{f}$. Khi đó @eq:momentum-1d chỉ còn một ẩn số, và
 $$ v_\mathrm{f} = \frac{m_1 v_{1\mathrm{i}} + m_2 v_{2\mathrm{i}}}{m_1 + m_2} . $$ {#eq:sticky}
-Đây là vận tốc của khối tâm của hai vật (@eq:cm-motion). Khối tâm chuyển động với vận tốc không đổi qua suốt va chạm, và sau va chạm, hai vật chuyển động cùng với nó.
+Đây là vận tốc của khối tâm của hai vật (@eq:p-equals-mv). Khối tâm chuyển động với vận tốc không đổi qua suốt va chạm (@eq:cm-motion), và sau va chạm, hai vật chuyển động cùng với nó.
 
 Khi vật 2 đứng yên trước va chạm, $v_\mathrm{f} = m_1 v_{1\mathrm{i}}/(m_1 + m_2)$. Tỉ số của động năng sau và trước va chạm là
 $$ \frac{K_\mathrm{f}}{K_\mathrm{i}} = \frac{\tfrac12 (m_1 + m_2) v_\mathrm{f}^2}{\tfrac12 m_1 v_{1\mathrm{i}}^2} = \frac{m_1}{m_1 + m_2} . $$ {#eq:sticky-energy-ratio}
@@ -65,7 +65,7 @@ Một ô tô \qty{1200}{kg} chuyển động với tốc độ \qty{15.0}{m/s} (
 
 *Lời giải.* Theo @eq:sticky,
 $$ v_\mathrm{f} = \frac{1200 \times 15.0}{1200 + 1500}\,\mathrm{m/s} = \qty{6.67}{m/s} . $$
-Động năng trước va chạm là $\tfrac12 \times 1200 \times 15{,}0^2\,\mathrm{J} = \qty{135}{kJ}$, và sau va chạm là $\tfrac12 \times 2700 \times 6{,}67^2\,\mathrm{J} = \qty{60.0}{kJ}$. Va chạm biến $\qty{75.0}{kJ}$ thành các dạng khác. Đó là phần $1500/2700 = 5/9$ của @eq:sticky-energy-ratio.
+Động năng trước va chạm là $\tfrac12 \times 1200 \times 15{,}0^2\,\mathrm{J} = \qty{135}{kJ}$, và sau va chạm là $\tfrac12 \times 2700 \times 6{,}667^2\,\mathrm{J} = \qty{60.0}{kJ}$. Va chạm biến $\qty{75.0}{kJ}$ thành các dạng khác. Đó là phần $1500/2700 = 5/9$ của @eq:sticky-energy-ratio.
 
 *Kiểm tra.* Động lượng trước va chạm là $\qty{18\,000}{kg m/s}$ và sau va chạm là $2700 \times 6{,}67\,\mathrm{kg\,m/s} = \qty{18\,000}{kg m/s}$. Không có động lượng nào bị mất. \qty{75}{kJ} đi vào sự biến dạng kim loại của cả hai xe, vào nhiệt và vào âm thanh. @fig:car-crash-sticky cho thấy bảng cân đối.
 :::
@@ -132,7 +132,7 @@ $$ \frac{v_{1\mathrm{f}}}{v_{1\mathrm{i}}} = \frac{1 - q}{1 + q} , \qquad \frac{
 Các vận tốc sau một va chạm đàn hồi, tính theo đơn vị là vận tốc $v_{1\mathrm{i}}$ của vật 1, khi vật 2 đứng yên trước va chạm. Tỉ số khối lượng $m_2/m_1$ được vẽ trên thang logarit. Vật 1 tiếp tục chuyển động khi $m_2 < m_1$, dừng lại khi hai khối lượng bằng nhau, và nảy ngược lại khi $m_2 > m_1$. Vật 2 luôn chuyển động về phía trước, với tốc độ từ 0 đến hai lần $v_{1\mathrm{i}}$.
 :::
 
-Một vật nặng hơn va vào một vật nhẹ hơn đang đứng yên luôn tiếp tục chuyển động về phía trước, còn một vật nhẹ hơn thì nảy ngược lại. Như vậy vật nặng không "thắng" vì đẩy mạnh hơn. Các lực tác dụng lên hai vật bằng nhau và ngược chiều tại mỗi thời điểm. Chỉ gia tốc của chúng là khác nhau.
+Trong một va chạm đàn hồi, một vật nặng hơn va vào một vật nhẹ hơn đang đứng yên luôn tiếp tục chuyển động về phía trước, còn một vật nhẹ hơn thì nảy ngược lại. Như vậy vật nặng không "thắng" vì đẩy mạnh hơn. Các lực tác dụng lên hai vật bằng nhau và ngược chiều tại mỗi thời điểm. Chỉ gia tốc của chúng là khác nhau.
 
 ::: check chk:collisions-1d
 1. Một xe \qty{2.0}{kg} chuyển động với tốc độ \qty{3.0}{m/s} va vào một xe \qty{1.0}{kg} đang đứng yên, và hai xe dính vào nhau. Tìm tốc độ của chúng sau va chạm và phần động năng mà va chạm biến thành các dạng khác.

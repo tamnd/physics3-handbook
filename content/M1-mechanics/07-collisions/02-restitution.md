@@ -64,7 +64,7 @@ $$ \tau_n = \frac{2e^n v_0}{g} = 2e^n t_0 $$ {#eq:bounce-intervals}
 and hits the floor again. Each time between two bounces is the fraction $e$ of the time before.
 :::
 
-The times make a [geometric series]{.idx}, and their logarithms lie on a straight line against $n$, with slope $\ln e$. @fig:restitution-geometric shows this. You can find $e$ from any two neighbouring times. A phone can time a click to about \qty{1}{ms}. The times between clicks are a few tenths of a second, so each ratio has an uncertainty of about 0.5 percent. The air changes each time of flight by a small fraction, and the fractions nearly cancel in the ratio of two neighbouring times. So the times give $e$ better than the heights. The home lab of this chapter uses this method.
+The times make a [geometric series]{.idx}, and their logarithms lie on a straight line against $n$, with slope $\ln e$. @fig:restitution-geometric shows this. You can find $e$ from any two neighbouring times. A phone can time a click to about \qty{1}{ms}. The times between clicks are a few tenths of a second, so each ratio has an uncertainty of about 0.5 percent. The air changes each time of flight by a small fraction. In the ratio of two neighbouring times these fractions partly cancel, so the times give $e$ better than the heights. The home lab of this chapter uses this method.
 
 ::: figure fig:restitution-geometric {fig=m1-07-restitution-geometric width=1}
 The times $\tau_n$ between the bounces of @fig:bounce-heights against the number $n$ of the bounce, on a log scale. The points lie on a straight line with slope $\ln e$ per bounce. A ball with a smaller $e$ gives a steeper line; the line for $e = 0.60$ is shown for comparison.
@@ -83,13 +83,12 @@ A ball with $e = 0.80$ is dropped from $h_0 = \qty{1.00}{m}$. How long does it b
 
 *Estimate.* The first fall takes about half a second. The factor $(1 + e)/(1 - e) = 9$, so the ball bounces for about \qty{4}{s}.
 
-*Solution.* With $g = \const{g}$, the first fall takes $t_0 = \sqrt{2h_0/g} = \qty{0.452}{s}$, and by @eq:total-bounce-time
-<!-- phb:allow N002 0.452 s is the rounded t_0; with the unrounded 0.4515 s the time is 4.06 s -->
-$$ T = 0.452\,\mathrm{s} \times \frac{1.80}{0.20} = \qty{4.06}{s} . $$
+*Solution.* With $g = \const{g}$, the first fall takes $t_0 = \sqrt{2h_0/g} = \qty{0.4515}{s}$, and by @eq:total-bounce-time
+$$ T = 0.4515\,\mathrm{s} \times \frac{1.80}{0.20} = \qty{4.06}{s} . $$
 The heights are $h_0, e^2 h_0, e^4 h_0, \dots$, and the ball travels each bounce height twice, up and down. The total path is
 $$ h_0 + 2h_0\,\frac{e^2}{1 - e^2} = h_0\,\frac{1 + e^2}{1 - e^2} = 1.00\,\mathrm{m} \times \frac{1.64}{0.36} = \qty{4.56}{m} . $$
 
-*Check.* The first bounce takes $2 \times 0.80 \times 0.452\,\mathrm{s} = \qty{0.72}{s}$, and the time is mostly in the first few bounces. After 16 bounces the bounce height is $0.64^{16} \times 1.00\,\mathrm{m} = \qty{0.8}{mm}$, and the remaining time is only $0.80^{16} \times 4.06\,\mathrm{s} \approx \qty{0.1}{s}$.
+*Check.* The first bounce takes $2 \times 0.80 \times 0.4515\,\mathrm{s} = \qty{0.72}{s}$, and the time is mostly in the first few bounces. After 16 bounces the bounce height is $0.64^{16} \times 1.00\,\mathrm{m} = \qty{0.8}{mm}$, and the remaining time is only $\sum_{n \ge 16} \tau_n = 2 \times 0.80^{16} \times 0.4515\,\mathrm{s}/0.20 = \qty{0.13}{s}$.
 :::
 
 The model breaks down for the last bounces, before the infinite number is reached. A real ball is in contact with the floor for a few milliseconds at each bounce. When the time of flight becomes as short as this, the ball no longer flies between bounces: it rattles on the floor and then lies still. The model gives the total time well all the same, because the last bounces take so little of it.
@@ -101,7 +100,7 @@ The coefficient of restitution is a property of the collision, not a constant of
 - *The materials of both bodies.* A ball keeps its $e$ only on a floor that is hard and heavy. On a carpet or on a thin board that bends, more energy goes into the floor.
 - *The speed of the collision.* At higher speeds the bodies bend more, and more of the work goes into internal energy. For most balls $e$ falls slowly as the speed of the collision grows. @fig:restitution-vs-speed shows the shape of this fall for a simple model of a ball.
 - *The temperature.* A cold [squash ball]{.idx} hardly bounces. Players warm it up by hitting it for a few minutes before a game, and its $e$ goes up.
-- *The air pressure in a ball.* The rules of tennis allow a second kind of ball for play at high altitude, where the air is thin [@itf2024]. Its bounce height must be from \qty{121.92}{cm} to \qty{134.62}{cm}.
+- *The air pressure in a ball.* Most tennis balls hold air at a pressure above that of the air outside. Where the air is thin, at high altitude, the difference is larger and the ball bounces higher. So the rules of tennis allow a second kind of ball for play at high altitude [@itf2024]. Its bounce height in the test must be from \qty{121.92}{cm} to \qty{134.62}{cm}.
 
 ::: figure fig:restitution-vs-speed {fig=m1-07-restitution-vs-speed width=1}
 The coefficient of restitution of a ball against the speed of the collision, in a model of a soft ball whose material resists fast changes of shape [@brilliantov1996]. At small speeds $1 - e$ grows as the fifth root of the speed. The curve is drawn for a ball with $e = 0.80$ at \qty{1}{m/s}; the shape, not the values, is the result of the model. A real ball needs its own measurements.

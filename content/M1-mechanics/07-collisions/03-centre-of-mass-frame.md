@@ -98,7 +98,7 @@ into other forms. That is the kinetic energy of each car at \qty{50}{km/h}, twic
 (a) Two equal cars at \qty{50}{km/h} each collide head on and stop. (b) One car hits a rigid wall at \qty{50}{km/h}. (c) One car hits a rigid wall at \qty{100}{km/h}. The bars give the kinetic energy that each car must lose, in units of $\tfrac12 mv^2$ at \qty{50}{km/h}: 1, 1 and 4. A wall that does not move acts like the mirror image of the car.
 :::
 
-The wall in @fig:head-on-vs-wall is a mirror. In the head-on collision of two equal cars, the middle plane between them does not move, by symmetry, and no part of either car crosses it. So each car meets something like a rigid wall at the middle plane. This argument is only as good as the symmetry: when the cars have different masses or different stiffness, the lighter or softer car takes more of the damage.
+In the head-on collision of two equal cars, the middle plane between them does not move, by symmetry, and no part of either car crosses it. So each car meets something like a rigid wall at the middle plane. This argument is only as good as the symmetry: when the cars have different masses or different stiffness, the lighter or softer car takes more of the damage.
 
 ## Two bodies as one
 
@@ -126,8 +126,8 @@ The mass of the Moon is $m_M/M_E = 0.0123000371$ of the mass of the Earth [@pitj
 *Estimate.* The Moon is about 1 percent of the mass of the Earth, so $\mu$ is about 1 percent less than the mass of the Moon. The period changes by about half of that.
 
 *Solution.* $m_M = 0.0123000371\,M_E = \qty{7.346e22}{kg}$, and
-$$ \mu = \frac{m_M}{1 + m_M/M_E} = \qty{7.256e22}{kg} , $$
-1.2 percent less than $m_M$. Gravity gives $\mathbf{F} = -G M_E m_M\,\mathbf{r}/r^3$, and @eq:two-body divided by $\mu$ gives $\ddot{\mathbf{r}} = -G(M_E + m_M)\,\mathbf{r}/r^3$. On a circle of radius $r$ the acceleration is $4\pi^2 r/T^2$ toward the centre (Chapter 3), so
+$$ \mu = \frac{m_M}{1 + m_M/M_E} = \qty{7.257e22}{kg} , $$
+1.2 percent less than $m_M$. Gravity gives $\mathbf{F} = -G M_E m_M\,\mathbf{r}/r^3$, and @eq:two-body divided by $\mu$ gives $\ddot{\mathbf{r}} = -G(M_E + m_M)\,\mathbf{r}/r^3$. On a circle of radius $r$ the acceleration is $4\pi^2 r/T^2$ toward the centre (@sec:circular-motion), so
 $$ T = 2\pi\sqrt{\frac{r^3}{G M_E (1 + m_M/M_E)}} = \qty{2.357e6}{s} . $$
 
 *Check.* The result is \qty{27.28}{d}. The measured period of the Moon relative to the stars is \qty{27.32}{d}. A model that keeps the Earth fixed, with only $GM_E$, gives \qty{27.45}{d}. The motion of the Earth about the centre of mass brings the model to within 0.15 percent of the measurement. The pull of the Sun accounts for most of the rest. Chapter 12 uses the same step for the planets.

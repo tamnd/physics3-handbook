@@ -1,13 +1,13 @@
 ---
 title: Va chạm
 source: content/M1-mechanics/07-collisions/index.md
-source_hash: "7bd678ea"
+source_hash: "37093477"
 translator: agent:m1ch07
 reviewed_by: ""
 ---
 
 ::: figure fig:opening-bounce-sound {fig=m1-07-opening-bounce-sound width=1}
-(a) Âm thanh của một quả bóng nảy trên sàn cứng, do một điện thoại ghi lại. Mỗi lần nảy tạo ra một tiếng tách. Các tiếng tách đến ngày càng sát nhau và dừng lại sau khoảng \qty{4}{s}. (b) Khoảng thời gian giữa một tiếng tách và tiếng tách tiếp theo, theo số thứ tự của lần nảy. Mỗi khoảng thời gian bằng cùng một phần, 0,85, của khoảng thời gian trước nó, nên các điểm nằm trên một cấp số nhân. Bản ghi được tính từ mô hình một quả bóng có $e = 0{,}85$ thả từ độ cao \qty{0.50}{m}; bài thí nghiệm của chương này cho bạn một bản ghi của chính bạn.
+(a) Âm thanh của một quả bóng nảy trên sàn cứng, do một điện thoại ghi lại. Mỗi lần nảy tạo ra một tiếng tách. Các tiếng tách đến ngày càng sát nhau và dừng lại sau khoảng \qty{4}{s}. (b) Khoảng thời gian giữa một tiếng tách và tiếng tách tiếp theo, theo số thứ tự của lần nảy. Mỗi khoảng thời gian bằng cùng một phần, 0,85, của khoảng thời gian trước nó, nên các khoảng thời gian lập thành một cấp số nhân. Trục đứng có thang logarit, nên các điểm nằm trên một đường thẳng. Bản ghi được tính từ mô hình một quả bóng có $e = 0{,}85$ thả từ độ cao \qty{0.50}{m}; bài thí nghiệm của chương này cho bạn một bản ghi của chính bạn.
 :::
 
 Hãy thả một quả bóng xuống sàn cứng và lắng nghe. Quả bóng nảy lên với một tiếng tách, bay lên, rơi xuống và lại kêu tách. Mỗi lần nảy thấp hơn lần trước, và các tiếng tách đến ngày càng nhanh, như một hồi trống dồn dập dần. Sau vài giây, quả bóng nằm yên. Một điện thoại có ứng dụng phyphox ghi lại các tiếng tách và cho thời điểm của từng tiếng, như trên @fig:opening-bounce-sound.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.43pt" height="164.91pt" viewBox="0 0 378.43 164.91">
 <!-- figure m1-07-gravity-assist-frames from figs/M1/m1-07-gravity-assist-frames.py, function assist; fig:gravity-assist-frames -->
-<metadata id="m3-figure">{"name": "m1-07-gravity-assist-frames", "source": "figs/M1/m1-07-gravity-assist-frames.py", "function": "assist", "labels": ["fig:gravity-assist-frames"], "sha256": "6a787038580656871b30b1c6d729612e319b4a075fa8a4e31850c3953435b9d2", "alt": "Two panels. (a) In the frame of Jupiter, a probe comes up from below, passes close to Jupiter on a curved path and leaves to the right. Its velocity turns by 90 degrees, from u upward to u prime to the right, with the same length. (b) In the frame of the Sun, vector sums start at one point. The velocity U of Jupiter points to the right. Before the pass, U plus u points up and to the right and has 16.45 kilometres per second. After the pass, U plus u prime points to the right and has 23.06 kilometres per second, so it is longer."}</metadata>
+<metadata id="m3-figure">{"name": "m1-07-gravity-assist-frames", "source": "figs/M1/m1-07-gravity-assist-frames.py", "function": "assist", "labels": ["fig:gravity-assist-frames"], "sha256": "abbe195d1902eb266c64a2538ea0976eeeac17140082bd774e111a0325188c02", "alt": "Two panels. (a) In the frame of Jupiter, a probe comes up from below, passes close to Jupiter on a curved path and leaves to the right. Its velocity turns by 90 degrees, from u upward to u prime to the right, with the same length. (b) In the frame of the Sun, vector sums start at one point. The velocity U of Jupiter points to the right. Before the pass, U plus u points up and to the right and has 16.45 kilometres per second. After the pass, U plus u prime points to the right and has 23.06 kilometres per second, so it is longer."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -185,21 +185,21 @@
 <use xlink:href="#glyph-1-0" x="217.32" y="52.967"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-3-1" x="243.322" y="55.273"/>
-<use xlink:href="#glyph-3-2" x="247.485" y="55.273"/>
-<use xlink:href="#glyph-3-3" x="251.648" y="55.273"/>
-<use xlink:href="#glyph-3-4" x="253.618" y="55.273"/>
-<use xlink:href="#glyph-3-5" x="257.781" y="55.273"/>
+<use xlink:href="#glyph-3-1" x="223.254" y="70.642"/>
+<use xlink:href="#glyph-3-2" x="227.417" y="70.642"/>
+<use xlink:href="#glyph-3-3" x="231.58" y="70.642"/>
+<use xlink:href="#glyph-3-4" x="233.549" y="70.642"/>
+<use xlink:href="#glyph-3-5" x="237.713" y="70.642"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-0-10" x="264.182" y="55.273"/>
-<use xlink:href="#glyph-0-11" x="268.766" y="55.273"/>
+<use xlink:href="#glyph-0-10" x="244.114" y="70.642"/>
+<use xlink:href="#glyph-0-11" x="248.698" y="70.642"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-3-6" x="275.839" y="55.273"/>
+<use xlink:href="#glyph-3-6" x="255.77" y="70.642"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-0-12" x="280.539" y="55.273"/>
+<use xlink:href="#glyph-0-12" x="260.471" y="70.642"/>
 </g>
 <g fill="#a1381b">
 <use xlink:href="#glyph-1-1" x="296.112" y="128.241"/>

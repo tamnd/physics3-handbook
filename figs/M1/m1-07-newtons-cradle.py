@@ -27,8 +27,8 @@ KV = 0.5    # drawing units per v
 
 
 def mv(x, what):
-    """x m v or x m v^2 as math: 1/2 as a fraction, 1 left out."""
-    return (r"\tfrac12 " if x == 0.5 else "" if x == 1 else rf"{x:g}\, ") + what
+    """x m v or x m v^2 as math: 1/2 as a fraction (drawn at the full size of the label), 1 left out."""
+    return (r"\frac{1}{2} " if x == 0.5 else "" if x == 1 else rf"{x:g}\, ") + what
 
 
 def hang(c, i, shift, fill, dashed=False):
@@ -71,4 +71,7 @@ def cradle(a, b, c):
         else:
             ph.force(cv, (x1, y), (KV * uout, 0), "v", pos="above")
         cv.label((4 * R, -R - 0.12), rf"p{{:}}\ {mv(pin, 'm v')} \to {mv(pout, 'm v')}", pos="below", gap=2)
-        cv.label((4 * R, -R - 0.55), rf"K{{:}}\ {mv(kin, 'm v^2')} \to {mv(kout, 'm v^2')}", pos="below", gap=2)
+        k = rf"K{{:}}\ {mv(kin, 'm v^2')} \to {mv(kout, 'm v^2')}"
+        if r"\frac" not in k:   # the same height as the K line of (a), so that the three panels line up
+            k = r"\vphantom{\frac{1}{2}}" + k
+        cv.label((4 * R, -R - 0.55), k, pos="below", gap=2)

@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/M1-mechanics/07-collisions/exercises.md
-source_hash: "a00a7c01"
+source_hash: "e3d8d470"
 translator: agent:m1ch07
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ Lấy $g = \const{g}$. Ghi mỗi đáp số với số chữ số có nghĩa c�
 ## Va chạm trên một đường thẳng
 
 ::: exercise exr:sticky-wagons {level=1 kind=computation}
-Một toa xe lửa \qty{20}{t} lăn với tốc độ \qty{2.0}{m/s} vào một toa \qty{30}{t} đang đứng yên, như @fig:exr-sticky-wagons cho thấy. Các khớp nối móc chặt vào nhau và hai toa cùng chuyển động tiếp. (a) Hai toa chuyển động với tốc độ bao nhiêu? (b) Việc móc nối biến bao nhiêu động năng thành các dạng năng lượng khác? (c) Năng lượng đó đi đâu?
+Một toa xe lửa \qty{20}{t} lăn với tốc độ \qty{2.0}{m/s} vào một toa \qty{30}{t} đang đứng yên, như @fig:exr-sticky-wagons cho thấy. Các khớp nối móc chặt vào nhau và hai toa cùng chuyển động tiếp. (a) Hai toa chuyển động với tốc độ bao nhiêu? (b) Việc móc nối biến bao nhiêu động năng thành các dạng năng lượng khác? (c) Năng lượng đó đi đâu? (d) Bây giờ toa \qty{30}{t} lăn với tốc độ \qty{2.0}{m/s} vào toa \qty{20}{t} đang đứng yên. Lúc này việc móc nối biến bao nhiêu động năng thành các dạng năng lượng khác? Hãy giải thích kết quả bằng khối lượng rút gọn.
 :::
 
 ::: figure fig:exr-sticky-wagons {fig=m1-07-exr-sticky-wagons width=1}
@@ -61,7 +61,7 @@ Một quả bóng được thả từ độ cao \qty{1.50}{m} nảy lên đến 
 :::
 
 ::: exercise exr:click-times {level=2 kind=data}
-Một điện thoại đặt trên sàn lát gạch ghi lại các tiếng gõ của một quả bóng nảy sau khi được thả. Ứng dụng cho các thời điểm của bảy tiếng gõ đầu tiên, tính bằng giây, kể từ tiếng thứ nhất: 0,000; 0,521; 0,969; 1,354; 1,686; 1,971 và 2,215. @fig:exr-click-times cho thấy các thời điểm đó. (a) Tìm sáu khoảng thời gian giữa các tiếng gõ và năm tỉ số của các khoảng thời gian kề nhau. (b) Tìm $e$, cùng với độ bất định chuẩn của giá trị trung bình của nó. (c) Quả bóng được thả từ độ cao bao nhiêu? (d) Nếu mô hình đúng đến cùng, quả bóng đứng yên sau tiếng gõ đầu tiên bao lâu?
+Một điện thoại đặt trên sàn lát gạch ghi lại các tiếng gõ của một quả bóng nảy sau khi được thả. Ứng dụng cho các thời điểm của bảy tiếng gõ đầu tiên, tính bằng giây, kể từ tiếng thứ nhất: 0,000; 0,521; 0,969; 1,354; 1,686; 1,971 và 2,215. @fig:exr-click-times cho thấy các thời điểm đó. (a) Tìm sáu khoảng thời gian giữa các tiếng gõ và năm tỉ số của các khoảng thời gian kề nhau. (b) Tìm $e$ bằng giá trị trung bình an toàn hơn của @lab:bounce-restitution, chỉ dùng khoảng thời gian đầu tiên và khoảng thời gian cuối cùng giữa các tiếng gõ. Mỗi thời điểm tiếng gõ có độ bất định khoảng \qty{1}{ms}. Độ bất định của $e$ bằng bao nhiêu? (c) Quả bóng được thả từ độ cao bao nhiêu? (d) Nếu mô hình đúng đến cùng, quả bóng đứng yên sau tiếng gõ đầu tiên bao lâu?
 :::
 
 ::: figure fig:exr-click-times {fig=m1-07-exr-click-times width=1}
@@ -103,7 +103,7 @@ Một hạt alpha đập vào một proton đứng yên trong một va chạm đ
 ## Va chạm thực tế
 
 ::: exercise exr:ballistic-pendulum-energy {level=1 kind=computation}
-Một viên đạn $\qty{5.0}{g}$ đập vào khối gỗ của một con lắc đạn đạo, nặng $\qty{1.50}{kg}$, và nằm lại trong đó. Khối gỗ đung đưa lên cao $\qty{8.0}{cm}$. (a) Viên đạn đã bay nhanh đến đâu? (b) Bao nhiêu động năng bị biến thành các dạng khác trong va chạm? (c) Một học sinh viết $\tfrac12 m v^2 = (m + M)\,g h$. Bạn ấy nhận được tốc độ nào, và sai ở đâu?
+Một viên đạn $\qty{5.0}{g}$ đập vào khối gỗ của một con lắc đạn đạo, nặng $\qty{1.50}{kg}$, và nằm lại trong đó. Khối gỗ đung đưa lên cao $\qty{8.0}{cm}$. (a) Viên đạn đã bay nhanh đến đâu? (b) Bao nhiêu động năng bị biến thành các dạng khác trong va chạm? (c) Một viên đạn thứ hai cùng loại, với cùng tốc độ, xuyên qua một khối gỗ giống hệt nặng $\qty{1.50}{kg}$ và ra khỏi khối gỗ với tốc độ $\qty{100}{m/s}$. Khối gỗ này đung đưa lên cao bao nhiêu? Lúc này bao nhiêu phần động năng của viên đạn bị biến thành các dạng khác?
 :::
 
 ::: exercise exr:phone-drop {level=1 kind=context}

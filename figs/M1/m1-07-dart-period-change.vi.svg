@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="215.86pt" height="173.09pt" viewBox="0 0 215.86 173.09">
 <!-- figure m1-07-dart-period-change from figs/M1/m1-07-dart-period-change.py, function period; fig:dart-period-change -->
-<metadata id="m3-figure">{"name": "m1-07-dart-period-change", "source": "figs/M1/m1-07-dart-period-change.py", "function": "period", "labels": ["fig:dart-period-change"], "sha256": "f29342851f8626f2925c9764a2695b75bfba669e675991315c6215145d56ba9d", "alt": "A graph of the orbit period P of Dimorphos in hours, before and after the DART impact. Before, the period is 11.921 hours, with an error bar too short to see. After, it is 11.372 hours, with an error bar of 0.017 hours. An arrow between them marks the fall of 33.0 minutes. A dashed level at 11.766 hours, labelled beta equal to 1, shows the period that the push of DART would give with no ejecta."}</metadata>
+<metadata id="m3-figure">{"name": "m1-07-dart-period-change", "source": "figs/M1/m1-07-dart-period-change.py", "function": "period", "labels": ["fig:dart-period-change"], "sha256": "b3ca1c39f50aff464290c03bca035ed87f94f8fefbf4ca9254a22e4fe3a5a35b", "alt": "A graph of the orbit period P of Dimorphos in hours, before and after the DART impact. Before, the period is 11.921 hours, with an error bar too short to see. After, it is 11.372 hours, with an error bar of 0.017 hours. An arrow between them marks the fall of 33.0 minutes. A dashed level at 11.766 hours, labelled beta equal to 1, shows the period that the push of DART would give with no ejecta."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -240,23 +240,24 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="177.344" y="137.672"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 174.68 97.99 L 115.23 97.99 C 114.69 97.99 114.25 98.43 114.25 98.98 L 114.25 107.02 C 114.25 107.57 114.69 108.02 115.23 108.02 L 174.68 108.02 C 175.23 108.02 175.67 107.57 175.67 107.02 L 175.67 98.98 C 175.67 98.43 175.23 97.99 174.68 97.99 Z M 174.68 97.99 "/>
 <g fill="#a1381b">
-<use xlink:href="#glyph-1-13" x="115.731" y="88.875"/>
-<use xlink:href="#glyph-1-0" x="121.404" y="88.875"/>
+<use xlink:href="#glyph-1-13" x="115.731" y="105.343"/>
+<use xlink:href="#glyph-1-0" x="121.404" y="105.343"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-1-4" x="129.209" y="88.875"/>
+<use xlink:href="#glyph-1-4" x="129.209" y="105.343"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-1-14" x="137.468" y="88.875"/>
-<use xlink:href="#glyph-1-9" x="143.248" y="88.875"/>
-<use xlink:href="#glyph-1-9" x="147.396" y="88.875"/>
-<use xlink:href="#glyph-1-6" x="151.543" y="88.875"/>
-<use xlink:href="#glyph-1-12" x="153.505" y="88.875"/>
+<use xlink:href="#glyph-1-14" x="137.468" y="105.343"/>
+<use xlink:href="#glyph-1-9" x="143.248" y="105.343"/>
+<use xlink:href="#glyph-1-9" x="147.396" y="105.343"/>
+<use xlink:href="#glyph-1-6" x="151.543" y="105.343"/>
+<use xlink:href="#glyph-1-12" x="153.505" y="105.343"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-2-9" x="159.888" y="88.875"/>
-<use xlink:href="#glyph-2-10" x="166.935" y="88.875"/>
-<use xlink:href="#glyph-2-11" x="169.352" y="88.875"/>
+<use xlink:href="#glyph-2-9" x="159.888" y="105.343"/>
+<use xlink:href="#glyph-2-10" x="166.935" y="105.343"/>
+<use xlink:href="#glyph-2-11" x="169.352" y="105.343"/>
 </g>
 </svg>

@@ -1,7 +1,7 @@
 ---
 title: Hệ số phục hồi
 source: content/M1-mechanics/07-collisions/02-restitution.md
-source_hash: "9eb1cd1b"
+source_hash: "f23e3e82"
 translator: agent:m1ch07
 reviewed_by: ""
 ---
@@ -68,7 +68,7 @@ $$ \tau_n = \frac{2e^n v_0}{g} = 2e^n t_0 $$ {#eq:bounce-intervals}
 rồi lại chạm sàn. Mỗi khoảng thời gian giữa hai lần nảy bằng phần $e$ của khoảng thời gian trước đó.
 :::
 
-Các khoảng thời gian tạo thành một [cấp số nhân]{.idx}, và logarit của chúng nằm trên một đường thẳng theo $n$, với hệ số góc $\ln e$. @fig:restitution-geometric cho thấy điều này. Bạn có thể tìm $e$ từ hai khoảng thời gian liền kề bất kì. Một chiếc điện thoại có thể ghi thời điểm của một tiếng cạch với độ chính xác khoảng \qty{1}{ms}. Các khoảng thời gian giữa các tiếng cạch dài vài phần mười giây, nên mỗi tỉ số có độ bất định khoảng 0,5 phần trăm. Không khí làm mỗi thời gian bay thay đổi một phần nhỏ, và các phần này gần như triệt tiêu nhau trong tỉ số của hai khoảng thời gian liền kề. Vì vậy các khoảng thời gian cho $e$ tốt hơn các độ cao. Bài thực hành tại nhà của chương này dùng phương pháp này.
+Các khoảng thời gian tạo thành một [cấp số nhân]{.idx}, và logarit của chúng nằm trên một đường thẳng theo $n$, với hệ số góc $\ln e$. @fig:restitution-geometric cho thấy điều này. Bạn có thể tìm $e$ từ hai khoảng thời gian liền kề bất kì. Một chiếc điện thoại có thể ghi thời điểm của một tiếng cạch với độ chính xác khoảng \qty{1}{ms}. Các khoảng thời gian giữa các tiếng cạch dài vài phần mười giây, nên mỗi tỉ số có độ bất định khoảng 0,5 phần trăm. Không khí làm mỗi thời gian bay thay đổi một phần nhỏ. Trong tỉ số của hai khoảng thời gian liền kề, các phần này triệt tiêu nhau một phần, nên các khoảng thời gian cho $e$ tốt hơn các độ cao. Bài thực hành tại nhà của chương này dùng phương pháp này.
 
 ::: figure fig:restitution-geometric {fig=m1-07-restitution-geometric width=1}
 Các khoảng thời gian $\tau_n$ giữa các lần nảy trong @fig:bounce-heights theo số thứ tự $n$ của lần nảy, trên thang logarit. Các điểm nằm trên một đường thẳng với hệ số góc $\ln e$ cho mỗi lần nảy. Một quả bóng có $e$ nhỏ hơn cho một đường dốc hơn; đường ứng với $e = 0{,}60$ được vẽ để so sánh.
@@ -87,12 +87,12 @@ Một quả bóng có $e = 0{,}80$ được thả từ độ cao $h_0 = \qty{1.0
 
 *Ước lượng.* Lần rơi đầu tiên mất khoảng nửa giây. Thừa số $(1 + e)/(1 - e) = 9$, nên quả bóng nảy trong khoảng \qty{4}{s}.
 
-*Lời giải.* Với $g = \const{g}$, lần rơi đầu tiên mất $t_0 = \sqrt{2h_0/g} = \qty{0.452}{s}$, và theo @eq:total-bounce-time
-$$ T = 0.452\,\mathrm{s} \times \frac{1.80}{0.20} = \qty{4.06}{s} . $$
+*Lời giải.* Với $g = \const{g}$, lần rơi đầu tiên mất $t_0 = \sqrt{2h_0/g} = \qty{0.4515}{s}$, và theo @eq:total-bounce-time
+$$ T = 0.4515\,\mathrm{s} \times \frac{1.80}{0.20} = \qty{4.06}{s} . $$
 Các độ cao là $h_0, e^2 h_0, e^4 h_0, \dots$, và quả bóng đi qua mỗi độ cao nảy hai lần, lên và xuống. Tổng quãng đường là
 $$ h_0 + 2h_0\,\frac{e^2}{1 - e^2} = h_0\,\frac{1 + e^2}{1 - e^2} = 1.00\,\mathrm{m} \times \frac{1.64}{0.36} = \qty{4.56}{m} . $$
 
-*Kiểm tra.* Lần nảy đầu tiên mất $2 \times 0{,}80 \times 0{,}452\,\mathrm{s} = \qty{0.72}{s}$, và phần lớn thời gian nằm ở vài lần nảy đầu tiên. Sau 16 lần nảy, độ cao nảy là $0{,}64^{16} \times 1{,}00\,\mathrm{m} = \qty{0.8}{mm}$, và thời gian còn lại chỉ là $0{,}80^{16} \times 4{,}06\,\mathrm{s} \approx \qty{0.1}{s}$.
+*Kiểm tra.* Lần nảy đầu tiên mất $2 \times 0{,}80 \times 0{,}4515\,\mathrm{s} = \qty{0.72}{s}$, và phần lớn thời gian nằm ở vài lần nảy đầu tiên. Sau 16 lần nảy, độ cao nảy là $0{,}64^{16} \times 1{,}00\,\mathrm{m} = \qty{0.8}{mm}$, và thời gian còn lại chỉ là $\sum_{n \ge 16} \tau_n = 2 \times 0{,}80^{16} \times 0{,}4515\,\mathrm{s}/0{,}20 = \qty{0.13}{s}$.
 :::
 
 Mô hình không còn đúng với những lần nảy cuối cùng, trước khi đạt tới vô số lần nảy. Một quả bóng thật tiếp xúc với sàn trong vài mili giây ở mỗi lần nảy. Khi thời gian bay trở nên ngắn cỡ đó, quả bóng không còn bay giữa các lần nảy nữa: nó rung lạch cạch trên sàn rồi nằm yên. Dù vậy mô hình vẫn cho tổng thời gian khá đúng, vì những lần nảy cuối chiếm rất ít thời gian.
@@ -104,7 +104,7 @@ Hệ số phục hồi là một tính chất của va chạm, không phải m�
 - *Vật liệu của cả hai vật.* Một quả bóng chỉ giữ được $e$ của nó trên một nền cứng và nặng. Trên thảm hoặc trên một tấm ván mỏng bị uốn cong, nhiều năng lượng hơn đi vào sàn.
 - *Tốc độ va chạm.* Ở tốc độ cao hơn, các vật biến dạng nhiều hơn, và phần công chuyển thành nội năng lớn hơn. Với phần lớn các quả bóng, $e$ giảm chậm khi tốc độ va chạm tăng. @fig:restitution-vs-speed cho thấy dạng của sự giảm này trong một mô hình đơn giản của quả bóng.
 - *Nhiệt độ.* Một quả [bóng squash]{.idx} lạnh hầu như không nảy. Người chơi làm ấm bóng bằng cách đánh nó trong vài phút trước trận đấu, và $e$ của nó tăng lên.
-- *Áp suất không khí trong quả bóng.* Luật quần vợt cho phép một loại bóng thứ hai để chơi ở độ cao lớn, nơi không khí loãng [@itf2024]. Độ cao nảy của loại bóng này phải từ \qty{121.92}{cm} đến \qty{134.62}{cm}.
+- *Áp suất không khí trong quả bóng.* Phần lớn các quả bóng quần vợt chứa không khí ở áp suất cao hơn áp suất của không khí bên ngoài. Ở nơi không khí loãng, trên độ cao lớn, chênh lệch này lớn hơn và quả bóng nảy cao hơn. Vì vậy luật quần vợt cho phép một loại bóng thứ hai để chơi ở độ cao lớn [@itf2024]. Trong phép thử, độ cao nảy của loại bóng này phải từ \qty{121.92}{cm} đến \qty{134.62}{cm}.
 
 ::: figure fig:restitution-vs-speed {fig=m1-07-restitution-vs-speed width=1}
 Hệ số phục hồi của một quả bóng theo tốc độ va chạm, trong một mô hình quả bóng mềm có vật liệu cản trở những thay đổi hình dạng nhanh [@brilliantov1996]. Ở tốc độ nhỏ, $1 - e$ tăng theo căn bậc năm của tốc độ. Đường cong được vẽ cho một quả bóng có $e = 0{,}80$ ở \qty{1}{m/s}; kết quả của mô hình là dạng của đường cong, chứ không phải các giá trị. Một quả bóng thật cần được đo riêng.

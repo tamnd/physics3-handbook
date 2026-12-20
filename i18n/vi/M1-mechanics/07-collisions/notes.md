@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/M1-mechanics/07-collisions/notes.md
-source_hash: "3df5b92d"
+source_hash: "8af323bf"
 translator: agent:m1ch07
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Con lắc Newton, món đồ chơi để bàn của @fig:newtons-cradle, cho th�
 Con lắc Newton. (a) Một quả cầu lắc vào và một quả cầu lắc ra ở đầu kia. (b) Hai quả cầu vào, hai quả cầu ra. (c) Điều mà động lượng cho phép nhưng năng lượng cấm: một quả cầu ra với tốc độ gấp đôi. Động năng của nó sẽ gấp đôi động năng của hai quả cầu đi vào.
 :::
 
-Khối lượng rút gọn có mặt ở khắp nơi trong vật lí phân tử và nguyên tử. Dao động của một phân tử hai nguyên tử có tần số $\sqrt{k/\mu}$, với $k$ là độ cứng của liên kết. Vì vậy, cùng phân tử đó với một đồng vị nặng hơn sẽ dao động chậm hơn, và các vạch hồng ngoại của nó dịch chuyển. Các vạch của deuterium trong @exr:deuterium-line là một ví dụ khác.
+Khối lượng rút gọn có mặt ở khắp nơi trong vật lí phân tử và nguyên tử. Dao động của một phân tử hai nguyên tử có tần số góc $\sqrt{k/\mu}$, với $k$ là độ cứng của liên kết. Vì vậy, cùng phân tử đó với một đồng vị nặng hơn sẽ dao động chậm hơn, và các vạch hồng ngoại của nó dịch chuyển. Các vạch của deuterium trong @exr:deuterium-line là một ví dụ khác.
 
 ## Kiến thức này dẫn tới đâu
 

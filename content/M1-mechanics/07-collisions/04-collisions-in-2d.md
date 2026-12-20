@@ -8,7 +8,7 @@ On a [billiard table]{.idx}, on an [air table]{.idx} or in a gas, the bodies do 
 
 Momentum is a vector, and with no external force the total momentum does not change (Chapter 5). For two bodies in a plane,
 $$ m_1\mathbf{v}_{1\mathrm{i}} + m_2\mathbf{v}_{2\mathrm{i}} = m_1\mathbf{v}_{1\mathrm{f}} + m_2\mathbf{v}_{2\mathrm{f}} . $$ {#eq:momentum-2d}
-This is one equation for each component, $x$ and $y$. In an elastic collision the kinetic energy gives a third equation. After the collision there are four unknowns, the two components of each final velocity. So three equations are one too few. The fourth piece of information is how the bodies meet: how far off centre the first one hits. If an experiment measures one angle after the collision, the equations give the rest.
+This is one equation for each component, $x$ and $y$. In an elastic collision the kinetic energy gives a third equation. After the collision there are four unknowns, the two components of each final velocity. So three equations are one too few. The fourth piece of information is how the bodies meet: how far off centre the first one hits. If an experiment measures the angle of the struck body after the collision, the equations give the rest. The angle of the first body is not always enough: when the first body is the heavier one, two paths fit that angle.
 
 @fig:two-d-momentum-triangle shows @eq:momentum-2d as a drawing for a body that hits a body at rest. The momentum $\mathbf{p}_{1\mathrm{i}}$ before the collision is the sum of the two momenta after it, so the three arrows make a triangle.
 
@@ -73,7 +73,7 @@ An [alpha particle]{.idx}, of mass $m_\alpha = \qty{6.645e-27}{kg}$, hits an ele
 $$ \sin\theta_\text{max} = \frac{m_e}{m_\alpha} = 1.371 \times 10^{-4} , $$
 so $\theta_\text{max} = \qty{1.371e-4}{rad}$, or $0.0079^\circ$.
 
-*Check.* A bowling ball that hits a ping pong ball does not turn either. In 1909 [Geiger and Marsden]{.idx key="Geiger and Marsden experiment"} sent alpha particles through a thin gold foil, and a few of them came back. Electrons cannot turn an alpha particle by more than $0.008^\circ$, so something in the atom is much heavier than an alpha particle. Rutherford found it in 1911: the small, heavy nucleus.
+*Check.* A bowling ball that hits a ping pong ball does not turn either. In 1909 [Geiger and Marsden]{.idx key="Geiger and Marsden experiment"} sent alpha particles through a thin gold foil, and a few of them came back. Electrons cannot turn an alpha particle by more than $0.008^\circ$, so something in the atom is heavier than an alpha particle. Rutherford found it in 1911: the small, heavy nucleus.
 :::
 
 ## Hard discs and the impact parameter
@@ -108,9 +108,9 @@ A billiard ball at $v = \qty{2.0}{m/s}$ hits a ball of the same mass and size at
 *Estimate.* The hit is half way between head on and grazing, so each ball takes a fair share of the speed.
 
 *Solution.* Here $d$ is the diameter, twice the radius, so $b/d = 0.5$. By @eq:contact-angle, $\alpha = 30^\circ$. Ball 2 leaves along the line of the centres at $30^\circ$, and ball 1 at $\theta_1 = 60^\circ$ on the other side, since $\cos\theta_1 = b/d = 0.5$. The speeds follow from the right triangle of @fig:billiards-90-degrees:
-$$ v_{1\mathrm{f}} = v\cos 60^\circ = \qty{1.0}{m/s} , \qquad v_{2\mathrm{f}} = v\cos 30^\circ = \qty{1.73}{m/s} . $$
+$$ v_{1\mathrm{f}} = v\cos 60^\circ = \qty{1.0}{m/s} , \qquad v_{2\mathrm{f}} = v\cos 30^\circ = \sqrt{3}\,\mathrm{m/s} = \qty{1.73}{m/s} . $$
 
-*Check.* Along the first direction, $1.0\cos 60^\circ + 1.73\cos 30^\circ = 0.50 + 1.50 = 2.0$, in $\mathrm{m/s}$. Across it, $1.0\sin 60^\circ - 1.73\sin 30^\circ = 0.866 - 0.866 = 0$. The squares of the speeds add up: $1.0 + 3.0 = 4.0 = 2.0^2$, so the kinetic energy is the same.
+*Check.* Along the first direction, $1.0\cos 60^\circ + \sqrt{3}\cos 30^\circ = 0.50 + 1.50 = 2.0$, in $\mathrm{m/s}$. Across it, $1.0\sin 60^\circ - \sqrt{3}\sin 30^\circ = 0.866 - 0.866 = 0$. The squares of the speeds add up: $1.0 + 3.0 = 4.0 = 2.0^2$, so the kinetic energy is the same.
 :::
 
 ## Many bodies
@@ -127,7 +127,7 @@ Thirty equal hard discs in a square box whose edges wrap around, with their velo
 The discs of @fig:collide-snapshot over time. (a) The two components of the total momentum: they stay the same to the rounding error of the computer, for $e = 1$ and for $e = 0.9$. (b) The total kinetic energy divided by its value at the start: it stays at 1 for $e = 1$ and falls for $e = 0.9$, more slowly as the discs slow down and collide less often.
 :::
 
-Two things change and two do not. The momentum of the crowd stays. The energy stays when $e = 1$. But the speeds of single discs spread out: the crowd moves from equal speeds to a wide spread of speeds and then stays near that spread. This spread of speeds is the start of the kinetic theory of gases in Volume T3.
+Some things change and some do not. The momentum of the crowd stays. The energy stays when $e = 1$. But the speeds of single discs spread out: the crowd moves from equal speeds to a wide spread of speeds and then stays near that spread. This spread of speeds is the start of the kinetic theory of gases in Volume T3.
 
 ::: check chk:collisions-2d
 1. A puck of $\qty{0.20}{kg}$ at $\qty{3.0}{m/s}$ along $x$ hits a puck of $\qty{0.20}{kg}$ at rest. After the collision the first puck moves at $\qty{1.5}{m/s}$ at $60^\circ$ to the $x$ axis. Find the velocity of the second puck.

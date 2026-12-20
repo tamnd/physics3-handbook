@@ -1,7 +1,7 @@
 ---
 title: Hệ quy chiếu khối tâm
 source: content/M1-mechanics/07-collisions/03-centre-of-mass-frame.md
-source_hash: "d74a9d0c"
+source_hash: "705a9525"
 translator: agent:m1ch07
 reviewed_by: ""
 ---
@@ -102,7 +102,7 @@ thành các dạng khác. Đó là hai lần động năng của mỗi xe ở \q
 (a) Hai ô tô giống nhau, mỗi chiếc chạy \qty{50}{km/h}, va chạm trực diện và dừng lại. (b) Một ô tô đâm vào một bức tường cứng ở \qty{50}{km/h}. (c) Một ô tô đâm vào một bức tường cứng ở \qty{100}{km/h}. Các cột cho biết động năng mà mỗi xe phải mất, tính theo đơn vị $\tfrac12 mv^2$ ở \qty{50}{km/h}: 1, 1 và 4. Một bức tường không chuyển động tác dụng như ảnh qua gương của chiếc xe.
 :::
 
-Bức tường trong @fig:head-on-vs-wall là một tấm gương. Trong va chạm trực diện của hai ô tô giống nhau, theo tính đối xứng, mặt phẳng ở giữa hai xe không chuyển động, và không phần nào của mỗi xe vượt qua mặt phẳng đó. Vậy mỗi xe gặp một thứ giống như một bức tường cứng tại mặt phẳng giữa. Lập luận này chỉ đúng chừng nào tính đối xứng còn đúng: khi các xe có khối lượng khác nhau hoặc độ cứng khác nhau, xe nhẹ hơn hoặc mềm hơn chịu nhiều hư hại hơn.
+Trong va chạm trực diện của hai ô tô giống nhau, theo tính đối xứng, mặt phẳng ở giữa hai xe không chuyển động, và không phần nào của mỗi xe vượt qua mặt phẳng đó. Vậy mỗi xe gặp một thứ giống như một bức tường cứng tại mặt phẳng giữa. Lập luận này chỉ đúng chừng nào tính đối xứng còn đúng: khi các xe có khối lượng khác nhau hoặc độ cứng khác nhau, xe nhẹ hơn hoặc mềm hơn chịu nhiều hư hại hơn.
 
 ## Hai vật như một vật
 
@@ -130,8 +130,8 @@ Khối lượng của Mặt Trăng bằng $m_M/M_E = 0{,}0123000371$ lần khố
 *Ước lượng.* Mặt Trăng có khối lượng khoảng 1 phần trăm khối lượng Trái Đất, nên $\mu$ nhỏ hơn khối lượng Mặt Trăng khoảng 1 phần trăm. Chu kì thay đổi khoảng một nửa mức đó.
 
 *Lời giải.* $m_M = 0{,}0123000371\,M_E = \qty{7.346e22}{kg}$, và
-$$ \mu = \frac{m_M}{1 + m_M/M_E} = \qty{7.256e22}{kg} , $$
-nhỏ hơn $m_M$ 1,2 phần trăm. Lực hấp dẫn cho $\mathbf{F} = -G M_E m_M\,\mathbf{r}/r^3$, và chia @eq:two-body cho $\mu$ ta được $\ddot{\mathbf{r}} = -G(M_E + m_M)\,\mathbf{r}/r^3$. Trên một đường tròn bán kính $r$, gia tốc bằng $4\pi^2 r/T^2$ và hướng vào tâm (Chương 3), nên
+$$ \mu = \frac{m_M}{1 + m_M/M_E} = \qty{7.257e22}{kg} , $$
+nhỏ hơn $m_M$ 1,2 phần trăm. Lực hấp dẫn cho $\mathbf{F} = -G M_E m_M\,\mathbf{r}/r^3$, và chia @eq:two-body cho $\mu$ ta được $\ddot{\mathbf{r}} = -G(M_E + m_M)\,\mathbf{r}/r^3$. Trên một đường tròn bán kính $r$, gia tốc bằng $4\pi^2 r/T^2$ và hướng vào tâm (@sec:circular-motion), nên
 $$ T = 2\pi\sqrt{\frac{r^3}{G M_E (1 + m_M/M_E)}} = \qty{2.357e6}{s} . $$
 
 *Kiểm tra.* Kết quả là \qty{27.28}{d}. Chu kì đo được của Mặt Trăng so với các ngôi sao là \qty{27.32}{d}. Một mô hình giữ Trái Đất cố định, chỉ với $GM_E$, cho \qty{27.45}{d}. Chuyển động của Trái Đất quanh khối tâm đưa mô hình về sai khác không quá 0,15 phần trăm so với phép đo. Lực hút của Mặt Trời giải thích phần lớn sai khác còn lại. Chương 12 dùng cùng bước này cho các hành tinh.

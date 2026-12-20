@@ -1,7 +1,7 @@
 ---
 title: "Thí nghiệm: quả bóng nảy và vụ va chạm DART"
 source: content/M1-mechanics/07-collisions/06-collision-labs.md
-source_hash: "f2e8c722"
+source_hash: "762392b2"
 translator: agent:m1ch07
 reviewed_by: ""
 ---
@@ -53,7 +53,7 @@ Chu kì quỹ đạo của Dimorphos quanh Didymos trước và sau vụ va ch�
 
 *Phương pháp.* (1) Tìm độ biến thiên chu kì $\Delta P$ tính bằng phút. (2) Tìm tốc độ quỹ đạo $v = 2\pi a/P$, nếu quỹ đạo là một đường tròn. (3) Với một cú đẩy nhỏ $\Delta v$ dọc theo quỹ đạo, chu kì thay đổi một lượng cho bởi
 $$ \frac{\Delta P}{P} = 3\,\frac{\Delta v}{v} . $$ {#eq:period-change-push}
-Điều này suy ra từ hai kết quả của Chương 12. Năng lượng của một quỹ đạo chỉ phụ thuộc vào bán trục lớn của nó, $E = -GMm/(2a)$, nên $mv\,\Delta v = \Delta E = GMm\,\Delta a/(2a^2)$ và $\Delta a/a = 2\Delta v/v$ trên một đường tròn, nơi $v^2 = GM/a$. Và $P^2$ tỉ lệ với $a^3$, nên $\Delta P/P = \tfrac32 \Delta a/a$. Dùng hệ thức đó để tìm $\Delta v$. (4) Tìm khối lượng của Dimorphos từ thể tích của nó, $\qty{1.87e6}{m^3}$, với khối lượng riêng \qty{2400}{kg/m^3}. Sau đó tìm độ biến thiên $\Delta v_0 = mU_T/M$ khi không có vật chất bắn ra, và $\beta = \Delta v/\Delta v_0$ theo @eq:momentum-enhancement.
+Điều này suy ra từ hai kết quả của Chương 12. Năng lượng của một quỹ đạo chỉ phụ thuộc vào bán trục lớn của nó, $E = -GMm/(2a)$, nên $mv\,\Delta v = \Delta E = GMm\,\Delta a/(2a^2)$ và $\Delta a/a = 2\Delta v/v$ trên một đường tròn, nơi $v^2 = GM/a$. Ở đây $M$ là khối lượng của Didymos. Và $P^2$ tỉ lệ với $a^3$, nên $\Delta P/P = \tfrac32 \Delta a/a$. Dùng hệ thức đó để tìm $\Delta v$. (4) Tìm khối lượng $M$ của Dimorphos từ thể tích của nó, $\qty{1.87e6}{m^3}$, với khối lượng riêng \qty{2400}{kg/m^3}. Sau đó tìm độ biến thiên $\Delta v_0 = mU_T/M$ khi không có vật chất bắn ra, và $\beta = \Delta v/\Delta v_0$ theo @eq:momentum-enhancement.
 
 *Phân tích.* Chu kì giảm $\Delta P = \qty{32.97}{min}$, trên tổng \qty{715.3}{min}. Tốc độ quỹ đạo là $v = \qty{0.1766}{m/s}$, chưa tới \qty{18}{cm} mỗi giây. Theo @eq:period-change-push, $\Delta v = v\,\Delta P/(3P) = \qty{2.71}{mm/s}$. Độ bất định của nó chủ yếu đến từ $a$: độ bất định tương đối của $a$ là 2,9 phần trăm, và của $\Delta P$ là 1,0 phần trăm ở mức một độ lệch chuẩn. Kết hợp lại, chúng cho $\Delta v = \qty{2.71}{mm/s} \pm \qty{0.08}{mm/s}$. Phân tích đầy đủ của @cheng2023, có tính đến hình dạng của hai tiểu hành tinh, cho $\qty{2.70}{mm/s} \pm \qty{0.10}{mm/s}$.
 

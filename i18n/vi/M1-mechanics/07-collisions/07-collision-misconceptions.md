@@ -1,7 +1,7 @@
 ---
 title: Những quan niệm sai về va chạm
 source: content/M1-mechanics/07-collisions/07-collision-misconceptions.md
-source_hash: "ab4c2f71"
+source_hash: "5ffa2006"
 translator: agent:m1ch07
 reviewed_by: ""
 ---
@@ -21,11 +21,11 @@ Một quả bóng mềm và một quả bóng cứng được thả từ cùng m
 :::
 
 ::: misconception mis:sticky-loses-momentum (Một va chạm mềm làm mất động lượng)
-"Hai xe dính vào nhau và chậm lại, nên động lượng bị mất." Cặp xe chuyển động chậm hơn chiếc xe nhanh hơn lúc trước, nhưng nó có khối lượng lớn hơn. Động lượng toàn phần $m_1 v_1 + m_2 v_2$ như nhau đúng hoàn toàn trước và sau mọi va chạm không có ngoại lực, đàn hồi hay không, theo @eq:momentum-1d. Điều mà một va chạm mềm làm mất là động năng. Lỗi ngược lại cũng hay gặp: trong con lắc đạn đạo, động lượng của khối gỗ và viên đạn không được bảo toàn trong lúc lắc lên, vì dây treo và trọng lực kéo chúng. Xem @sec:real-collisions.
+"Hai xe dính vào nhau và chậm lại, nên động lượng bị mất." Cặp xe chuyển động chậm hơn chiếc xe nhanh hơn lúc trước, nhưng nó có khối lượng lớn hơn. Động lượng toàn phần $m_1 v_1 + m_2 v_2$ hoàn toàn như nhau trước và sau mọi va chạm không có ngoại lực, đàn hồi hay không, theo @eq:momentum-1d. Điều mà một va chạm mềm làm mất là động năng. Lỗi ngược lại cũng hay gặp: trong con lắc đạn đạo, động lượng của khối gỗ và viên đạn không được bảo toàn trong lúc lắc lên, vì dây treo và trọng lực kéo chúng. Xem @sec:real-collisions.
 :::
 
 ::: misconception mis:conserved-for-each-body (Mỗi vật giữ động lượng của nó)
-"Động lượng được bảo toàn, nên quả bóng giữ động lượng của nó khi nảy ra khỏi tường." Nhiều sinh viên áp dụng các định luật bảo toàn cho một vật [@singh2003]. Động lượng được bảo toàn cho một hệ mà tổng ngoại lực tác dụng lên nó bằng không. Một quả bóng nảy ra khỏi tường thay đổi động lượng một lượng $2mv$. Bức tường, được Trái Đất giữ, nhận thay đổi ngược lại. Một người đứng trên băng bị một quả bóng nảy ngược lại đập vào sẽ trượt đi nhanh hơn so với khi quả bóng dính vào người đó. Xem @sec:collisions-in-1d.
+"Động lượng được bảo toàn, nên quả bóng giữ động lượng của nó khi nảy ra khỏi tường." Nhiều sinh viên áp dụng các định luật bảo toàn cho một vật [@singh2003]. Động lượng được bảo toàn cho một hệ mà tổng ngoại lực tác dụng lên nó bằng không. Một quả bóng nảy thẳng ngược lại khỏi tường với cùng tốc độ thay đổi động lượng một lượng $2mv$. Bức tường, được Trái Đất giữ, nhận thay đổi ngược lại. Một người đứng trên băng bị một quả bóng nảy ngược lại đập vào sẽ trượt đi nhanh hơn so với khi quả bóng dính vào người đó. Xem @sec:collisions-in-1d.
 :::
 
 ::: misconception mis:bounce-same-force (Một quả bóng nảy lại đẩy mạnh như một quả bóng dính lại)

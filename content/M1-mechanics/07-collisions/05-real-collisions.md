@@ -55,7 +55,7 @@ By @eq:sticky-energy-ratio the part of the kinetic energy that is left after the
 $$ \frac{m}{m + M} = 0.0050 . $$
 Only 0.50 percent of the kinetic energy of the bullet is left. The rest warms and deforms the bullet and the wood.
 
-*Check.* With only the conservation of energy we would get $v = \sqrt{2(m + M)gh/m} = \qty{14}{m/s}$, far too slow for a bullet. The answer of \qty{199}{m/s} is the speed of a slow air gun pellet or a fast arrow: reasonable.
+*Check.* With only the conservation of energy we would get $v = \sqrt{2(m + M)gh/m} = \qty{14}{m/s}$, far too slow for a bullet. The answer of \qty{199}{m/s} is the speed of an air gun pellet: reasonable.
 :::
 
 ## The gravity assist
@@ -91,7 +91,7 @@ $$ \Delta K = \tfrac12 m (v_\mathrm{f}^2 - v_\mathrm{i}^2) = \qty{1.306e11}{J} .
 *Check.* The energy comes from Jupiter. The momentum of the probe changes by $m\,\Delta\mathbf{u}$, of size $m u\sqrt{2}$, and Jupiter, of mass $M = \qty{1.898e27}{kg}$, takes the opposite change. Its speed changes by $\Delta V = \sqrt{2}\,m u/M = \qty{7.5e-21}{m/s}$. This is far too small to measure, but the energy of Jupiter changes by $M\,\mathbf{U} \cdot \Delta\mathbf{V}$. The angle between $\mathbf{U}$ and $\Delta\mathbf{V}$ is $135^\circ$, so this change is $\qty{-1.306e11}{J}$, the energy that the probe gains. To turn by $90^\circ$ at this speed, the probe passes at about 7.3 times the radius of Jupiter from its centre, on a hyperbola (Chapter 12, @sec:conic-kinds).
 :::
 
-A probe can also lose speed in a gravity assist, if it passes behind the planet in the other sense. Probes to Mercury do this to fall closer to the Sun. The two [Voyager probes]{.idx key="Voyager"}, launched in 1977, used Jupiter and Saturn to reach the outer planets much sooner than their rockets could have taken them without help.
+A probe can also lose speed in a gravity assist, if it passes in front of the planet, so that its path turns the other way. Probes to Mercury do this to fall closer to the Sun. The two [Voyager probes]{.idx key="Voyager"}, launched in 1977, used Jupiter and Saturn to reach the outer planets much sooner than their rockets could have taken them without help.
 
 ## A spacecraft hits an asteroid
 
@@ -124,7 +124,7 @@ $$ \beta = \frac{M\,\Delta v_T}{m U_T} = 3.51 . $$
 *Check.* The full analysis of @cheng2023 takes the measured direction of the ejecta and the shapes of both asteroids into account. Its value of $\beta$ for the same density is 3.61, with an uncertainty of about 0.2. The simple model is close. The ejecta carried about two and a half times as much momentum as DART itself. The density of Dimorphos is not known well, and $\beta$ grows with it: @lab:dart and @exr:dart-density explore this.
 :::
 
-A $\beta$ much larger than 1 is good news for the [defence of the Earth]{.idx key="planetary defence"}: a spacecraft can push a loose, rubble-like asteroid much harder than its own momentum suggests. The change of \qty{2.7}{mm/s} looks tiny, but it changed the orbit of Dimorphos around Didymos by more than half an hour, and telescopes on the Earth measured the change [@thomas2023]. @lab:dart uses this measurement.
+A $\beta$ much larger than 1 is good news for the [defence of the Earth]{.idx key="planetary defence"}: a spacecraft can push a loose, rubble-like asteroid much harder than its own momentum suggests. The change of \qty{2.7}{mm/s} looks tiny, but it changed the period of the orbit of Dimorphos around Didymos by more than half an hour, and telescopes on the Earth measured the change [@thomas2023]. @lab:dart uses this measurement.
 
 ::: check chk:real-collisions
 1. A ball of $\qty{0.16}{kg}$ hits a bat at $\qty{40}{m/s}$ and leaves at $\qty{50}{m/s}$ the other way. The contact lasts $\qty{1.0}{ms}$. Find the mean force.

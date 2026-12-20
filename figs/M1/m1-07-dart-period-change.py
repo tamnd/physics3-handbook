@@ -50,4 +50,4 @@ def period(c):
     c.segment(f(1.08, P0), f(1.5, P0), color="muted", width=style.CONSTR)
     c.arrow(f(1.5, P0), f(1.5, P1), color="accent", width=style.CURVE)
     c.segment(f(1.5, P1), f(1.92, P1), color="muted", width=style.CONSTR)
-    c.label(f(1.5, (P0 + P1) / 2 - 0.05), rf"\Delta P = {DP:.1f}\ \mathrm{{min}}", pos="right", color="accent")
+    c.label(f(1.5, 11.5), rf"\Delta P = {DP:.1f}\ \mathrm{{min}}", pos="right", color="accent", halo=True)

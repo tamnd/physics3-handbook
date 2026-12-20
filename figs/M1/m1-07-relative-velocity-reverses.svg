@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="260.05pt" height="178.28pt" viewBox="0 0 260.05 178.28">
 <!-- figure m1-07-relative-velocity-reverses from figs/M1/m1-07-relative-velocity-reverses.py, function xt; fig:relative-velocity-reverses -->
-<metadata id="m3-figure">{"name": "m1-07-relative-velocity-reverses", "source": "figs/M1/m1-07-relative-velocity-reverses.py", "function": "xt", "labels": ["fig:relative-velocity-reverses"], "sha256": "cd0f09841feb05df9d9a38bebce3d1d8a94a3a9c8a29c3a66cf5e43a2f1e980b", "alt": "A graph of position in metres against time in seconds, from minus 1 to 1 second. The collision is at the origin. Before it, cart 1 moves along a line of slope 3 and cart 2 stays at zero. After it, cart 1 moves along a line of slope 1 and cart 2 along a line of slope 4. A dashed straight line of slope 2 through the origin is the centre of mass. Vertical marks show the gap between the carts, which closes at 3.0 and opens at 3.0 metres per second."}</metadata>
+<metadata id="m3-figure">{"name": "m1-07-relative-velocity-reverses", "source": "figs/M1/m1-07-relative-velocity-reverses.py", "function": "xt", "labels": ["fig:relative-velocity-reverses"], "sha256": "b9d9dd9030b2d9d7aa3cc701fe49d24ed50e9deb195898f6e5fa7e4d13fd27ac", "alt": "A graph of position in metres against time in seconds, from minus 1 to 1 second. The collision is at the origin. Before it, cart 1 moves along a line of slope 3 and cart 2 stays at zero. After it, cart 1 moves along a line of slope 1 and cart 2 along a line of slope 4. A dashed straight line of slope 2 through the origin is the centre of mass. Vertical marks show the gap between the carts, which closes at 3.0 and opens at 3.0 metres per second."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -236,18 +236,19 @@
 <use xlink:href="#glyph-0-5" x="206.494" y="97.287"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-2" x="186.735" y="33.222"/>
-<use xlink:href="#glyph-1-3" x="190.557" y="33.222"/>
-<use xlink:href="#glyph-1-4" x="194.639" y="33.222"/>
-<use xlink:href="#glyph-1-5" x="197.961" y="33.222"/>
+<use xlink:href="#glyph-1-2" x="173.127" y="36.356"/>
+<use xlink:href="#glyph-1-3" x="176.949" y="36.356"/>
+<use xlink:href="#glyph-1-4" x="181.031" y="36.356"/>
+<use xlink:href="#glyph-1-5" x="184.353" y="36.356"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-0-10" x="203.015" y="33.222"/>
+<use xlink:href="#glyph-0-10" x="189.407" y="36.356"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-1-6" x="230.559" y="62.686"/>
 <use xlink:href="#glyph-1-7" x="236.328" y="62.686"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 102.39 62.48 L 27.06 62.48 C 26.51 62.48 26.07 62.93 26.07 63.47 L 26.07 72.82 C 26.07 73.37 26.51 73.82 27.06 73.82 L 102.39 73.82 C 102.95 73.82 103.39 73.37 103.39 72.82 L 103.39 63.47 C 103.39 62.93 102.95 62.48 102.39 62.48 Z M 102.39 62.48 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-8" x="27.554" y="70.203"/>
 <use xlink:href="#glyph-1-3" x="32.019" y="70.203"/>
@@ -275,6 +276,7 @@
 <use xlink:href="#glyph-1-16" x="95.531" y="70.203"/>
 <use xlink:href="#glyph-1-0" x="98.416" y="70.203"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 201.6 123.33 L 126.39 123.33 C 125.84 123.33 125.39 123.77 125.39 124.32 L 125.39 133.21 C 125.39 133.76 125.84 134.2 126.39 134.2 L 201.6 134.2 C 202.15 134.2 202.59 133.76 202.59 133.21 L 202.59 124.32 C 202.59 123.77 202.15 123.33 201.6 123.33 Z M 201.6 123.33 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-8" x="126.883" y="130.586"/>
 <use xlink:href="#glyph-1-3" x="131.348" y="130.586"/>

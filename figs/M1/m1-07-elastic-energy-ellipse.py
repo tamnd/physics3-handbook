@@ -28,13 +28,18 @@ def ellipse(c):
     s = 0.55
     f = Frame(c, (-3.6, 5.4), (-4.7, 5.6), (0, 0, 9.0 * s, 10.3 * s))
     f.axes(xlabel=r"v_{1\mathrm{f}}\ (\mathrm{m/s})", ylabel=r"v_{2\mathrm{f}}\ (\mathrm{m/s})",
-           xticks=(-3, -2, -1, 1, 2, 3), yticks=(-4, -2, 2, 4), xat=0, yat=0, over=0.3, grid=False)
+           xticks=(-3, -2, -1, 1, 2, 3), yticks=(-4, -2, 2, 4), xat=0, yat=0, over=0.3, grid=False,
+           xticklabels=["", "-2", "-1", "1", "2", ""], yticklabels=["", "-2", "2", "4"])   # no number where the ellipse crosses
     c.curve([f(A * math.cos(t * 2 * math.pi / 240), B * math.sin(t * 2 * math.pi / 240)) for t in range(241)],
             color="accent")
     c.curve([f(x, P - M1 * x) for x in (0.4, 3.6)], color="ink", width=style.VECTOR)
-    for (x, y), lab, pos in (((3.0, 0.0), r"\text{no collision}", "above right"), ((1.0, 4.0), r"\text{elastic}", "right"),
-                             ((2.0, 2.0), r"\text{perfectly inelastic}", "right")):
+    for (x, y), lab, pos in (((3.0, 0.0), r"\text{no collision}", "above right"),
+                             ((1.0, 4.0), r"\text{elastic}", "above right")):
         c.point(f(x, y), r=2.2)
         c.label(f(x, y), lab, pos=pos, gap=3)
+    # the point (2, 2) lies close inside the ellipse: its label goes outside, on a short leader
+    c.point(f(2.0, 2.0), r=2.2)
+    c.segment(f(2.1, 2.05), f(3.2, 2.6), color="muted", width=style.CONSTR)
+    c.label(f(3.2, 2.6), r"\text{perfectly inelastic}", pos="right", gap=2)
     c.label(f(-2.0, 4.6), r"K = 9.0\ \mathrm{J}", pos="left", color="accent")
     c.label(f(3.3, -1.6), r"p = 6.0\ \mathrm{kg\,m/s}", pos="right")

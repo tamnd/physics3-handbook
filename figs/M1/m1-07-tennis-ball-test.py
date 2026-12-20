@@ -28,7 +28,8 @@ def test(c):
     c.segment((x, 0), (x, 270 * S), color="ink", width=style.AXIS)
     for cm in range(0, 260, 50):
         c.tick((x, cm * S), (1, 0), length=3)
-        c.label((x, cm * S), str(cm), pos="left", size="footnotesize", gap=2.6, tick=True)
+        if cm:                                   # no 0 on the floor line
+            c.label((x, cm * S), str(cm), pos="left", size="footnotesize", gap=2.6, tick=True)
     c.label((x, 270 * S), r"\mathrm{cm}", pos="above", gap=2)
     c.polygon([(x, LO * S), (4.2, LO * S), (4.2, HIGH * S), (x, HIGH * S)], fill=tint("accent", 0.8), color="accent",
               width=style.CTRL)
@@ -37,9 +38,10 @@ def test(c):
     c.segment((0, HI * S), (1.2, HI * S), color="muted", width=style.CONSTR, dash="dashed")
     c.text((1.45, HI * S + r), "drop from 254 cm", pos="right")
     c.arrow((1.2, HI * S - 0.1), (1.6, 0.25), color="muted", width=style.CTRL, dash="dashed")
-    c.arrow((1.7, 0.25), (2.4, (LO + HIGH) / 2 * S - 0.1), color="muted", width=style.CTRL, dash="dashed")
+    # both heights are measured to the bottom of the ball, as in the rules
+    c.arrow((1.7, 0.25), (2.45, (LO + HIGH) / 2 * S - 0.03), color="muted", width=style.CTRL, dash="dashed")
     ball(c, (1.65, r), r, fill=tint("muted", 0.6))
-    ball(c, (2.6, (LO + HIGH) / 2 * S), r, fill=tint("muted", 0.6))
-    c.label((4.2, HIGH * S), r"147.32", pos="right", gap=2)
-    c.label((4.2, LO * S), r"134.62", pos="right", gap=2)
+    ball(c, (2.6, (LO + HIGH) / 2 * S + r), r, fill=tint("muted", 0.6))
+    c.label((4.2, HIGH * S), r"147.32", pos="above right", gap=1.5)
+    c.label((4.2, LO * S), r"134.62", pos="below right", gap=1.5)
     c.label((5.4, (LO + HIGH) / 2 * S), r"0.728 \le e \le 0.762", pos="right")
