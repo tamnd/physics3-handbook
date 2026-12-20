@@ -176,6 +176,19 @@ angle of a string to the x axis: góc của sợi dây so với trục x
 diameter of a wire: đường kính của một sợi dây kim loại
 number of beads of a chain: số hạt của một chuỗi
 number of a bead of a chain: số thứ tự của một hạt của chuỗi
+energy per length of a wave: năng lượng trên một đơn vị dài của sóng
+kinetic energy per length of a wave: động năng trên một đơn vị dài của sóng
+potential energy per length of a wave: thế năng trên một đơn vị dài của sóng
+velocity of a point of a string along y: vận tốc của một điểm của sợi dây theo phương y
+power carried by a wave past a point: công suất mà sóng mang qua một điểm
+intensity of a wave, power per area: cường độ sóng, công suất trên một đơn vị diện tích
+area that a wave crosses: diện tích mà sóng đi qua
+mechanical impedance of a string or a rod: trở kháng cơ học của sợi dây hoặc thanh
+reflection coefficient of a join: hệ số phản xạ của một chỗ nối
+transmission coefficient of a join: hệ số truyền qua của một chỗ nối
+constant of a dashpot at the end of a string: hằng số của bộ giảm chấn ở đầu sợi dây
+reflection coefficient at one face of a layer: hệ số phản xạ ở một mặt của một lớp
+thickness of a matching layer: bề dày của một lớp phối hợp
 tension of a string: lực căng của sợi dây
 frequency of the mode n: tần số của mode n
 kinetic energy per length of a string: động năng trên một đơn vị chiều dài của sợi dây

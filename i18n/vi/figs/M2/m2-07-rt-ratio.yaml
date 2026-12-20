@@ -1,0 +1,4 @@
+# The labels of figs/M2/m2-07-rt-ratio.py in Vietnamese.
+'toward a free end': 'về phía đầu tự do'
+'toward a fixed end': 'về phía đầu cố định'
+'A graph of two curves against the impedance ratio Z2 over Z1 on a log scale from 0.1 to 10. The transmission coefficient falls from about 1.8 at 0.1 through 1 at a ratio of 1 to about 0.2 at 10. The reflection coefficient falls from about 0.8 at 0.1 through 0 at a ratio of 1 to about minus 0.8 at 10. Two dots at a ratio of 2 mark minus one third and two thirds.': 'Đồ thị hai đường cong theo tỉ số trở kháng Z2 chia Z1 trên thang lôga từ 0,1 đến 10. Hệ số truyền qua giảm từ khoảng 1,8 tại 0,1, qua 1 tại tỉ số 1, tới khoảng 0,2 tại 10. Hệ số phản xạ giảm từ khoảng 0,8 tại 0,1, qua 0 tại tỉ số 1, tới khoảng trừ 0,8 tại 10. Hai chấm tại tỉ số 2 đánh dấu trừ một phần ba và hai phần ba.'

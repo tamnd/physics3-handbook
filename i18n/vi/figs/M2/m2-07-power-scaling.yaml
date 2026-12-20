@@ -1,0 +1,4 @@
+# The labels of figs/M2/m2-07-power-scaling.py in Vietnamese.
+'(a)~at 5.0 Hz': '(a)~ở 5,0 Hz'
+'(b)~at 1.0 cm': '(b)~ở 1,0 cm'
+'Two graphs of the power of a wave on a rope. (a) Power from 0 to 0.6 watts against the amplitude from 0 to 2 centimetres at 5 hertz: a parabola through the origin. (b) Power against the frequency from 0 to 10 hertz at an amplitude of 1 centimetre: the same parabola. A dot on each curve marks 1 centimetre, 5 hertz and 0.14 watts.': 'Hai đồ thị công suất của một sóng trên dây thừng. (a) Công suất từ 0 đến 0,6 oát theo biên độ từ 0 đến 2 xentimét ở 5 héc: một parabol qua gốc. (b) Công suất theo tần số từ 0 đến 10 héc ở biên độ 1 xentimét: cùng một parabol. Một chấm trên mỗi đường cong đánh dấu 1 xentimét, 5 héc và 0,14 oát.'

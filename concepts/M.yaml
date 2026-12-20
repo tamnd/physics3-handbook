@@ -1312,42 +1312,48 @@
 - id: wave-energy-density
   term:
     en: energy per length of a wave
-  home: M2/07-travelling-waves
+    vi: mật độ năng lượng dài của sóng
+  home: M2/07-travelling-waves/01-trw-energy
   prerequisites: [harmonic-wave, kinetic-energy, potential-energy]
 - id: wave-power
   term:
     en: power of a wave
-  home: M2/07-travelling-waves
+    vi: công suất của sóng
+  home: M2/07-travelling-waves/02-trw-power
   prerequisites: [wave-energy-density, power]
 - id: intensity
   term:
     en: intensity
-  home: M2/07-travelling-waves
+    vi: cường độ sóng
+  home: M2/07-travelling-waves/02-trw-power
   prerequisites: [wave-power]
 - id: mechanical-impedance
   term:
     en: mechanical impedance
     vi: trở kháng cơ học
-  home: M2/07-travelling-waves
+  home: M2/07-travelling-waves/03-trw-impedance
   prerequisites: [wave-speed]
 - id: reflection-coefficient
   term:
     en: reflection coefficient
+    vi: hệ số phản xạ
   forms:
     en: [reflection coefficients]
-  home: M2/07-travelling-waves
+  home: M2/07-travelling-waves/04-trw-reflection
   prerequisites: [mechanical-impedance]
 - id: transmission-coefficient
   term:
     en: transmission coefficient
+    vi: hệ số truyền qua
   forms:
     en: [transmission coefficients]
-  home: M2/07-travelling-waves
+  home: M2/07-travelling-waves/04-trw-reflection
   prerequisites: [mechanical-impedance]
 - id: impedance-matching
   term:
     en: impedance matching
-  home: M2/07-travelling-waves
+    vi: phối hợp trở kháng
+  home: M2/07-travelling-waves/05-trw-matching
   prerequisites: [reflection-coefficient]
 - id: standing-wave
   term:

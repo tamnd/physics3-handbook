@@ -159,6 +159,8 @@ symbols:
     local:
       - scope: E1/07-magnetic-field
         meaning: the radius of the circle of a charge in a uniform magnetic field
+      - scope: M2/07-travelling-waves
+        meaning: the reflection coefficient at one face of a layer
   - latex: 'T'
     meaning: a period
     volume: E1
@@ -186,6 +188,8 @@ symbols:
     local:
       - scope: E1/07-magnetic-field
         meaning: the pitch of a helix
+      - scope: M2/07-travelling-waves
+        meaning: the thickness of a matching layer
   - latex: 'I'
     meaning: the electric current
     concept: electric-current
@@ -193,6 +197,8 @@ symbols:
     local:
       - scope: E1/13-em-waves
         meaning: the intensity of a wave, the mean power per area
+      - scope: M2/07-travelling-waves
+        meaning: the intensity of a wave
   - latex: '\mathrm{d}\boldsymbol{\ell}'
     macro: '\mathrm{d}\boldsymbol{\ell}'
     meaning: a short piece of wire, in the direction of the current
@@ -222,6 +228,8 @@ symbols:
         meaning: the width of a strip
       - scope: M2/06-wave-equation
         meaning: the half-width of a plucked string
+      - scope: M2/07-travelling-waves
+        meaning: the velocity of a point of a string along $y$
   - latex: 't'
     meaning: time
     volume: E1
@@ -597,6 +605,9 @@ symbols:
   - latex: 'S'
     meaning: the coefficient of the sine term
     volume: M2
+    local:
+      - scope: M2/07-travelling-waves
+        meaning: the area that a wave crosses
   - latex: 'x_0'
     macro: 'x_0'
     meaning: the position at t = 0
@@ -740,6 +751,32 @@ symbols:
   - latex: '\tilde{y}'
     macro: '\tilde{y}'
     meaning: the complex amplitude of a wave
+    volume: M2
+  # M2 Oscillations and Waves, chapter 7
+  - latex: 'u_K'
+    macro: 'u_K'
+    meaning: the kinetic energy per length of a wave
+    volume: M2
+  - latex: 'u_U'
+    macro: 'u_U'
+    meaning: the potential energy per length of a wave
+    volume: M2
+  - latex: 's_0'
+    macro: 's_0'
+    meaning: the amplitude of the displacement in a longitudinal wave
+    volume: M2
+  - latex: '\mathcal{R}'
+    macro: '\mathcal{R}'
+    meaning: the reflection coefficient of a join
+    concept: reflection-coefficient
+    volume: M2
+  - latex: '\mathcal{T}'
+    macro: '\mathcal{T}'
+    meaning: the transmission coefficient of a join
+    concept: transmission-coefficient
+    volume: M2
+  - latex: 'b'
+    meaning: the constant of a dashpot at the end of a string
     volume: M2
   # M2 Oscillations and Waves, chapter 4
   - latex: 'x_1'
