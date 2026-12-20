@@ -1,7 +1,7 @@
 ---
 title: Năng lượng quỹ đạo
 source: content/M1-mechanics/12-orbits/06-orbital-energy.md
-source_hash: "969cb19e"
+source_hash: "086f7a83"
 translator: agent:m1ch12
 reviewed_by: ""
 ---

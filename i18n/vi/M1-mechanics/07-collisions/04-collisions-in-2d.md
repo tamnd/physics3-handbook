@@ -1,7 +1,7 @@
 ---
 title: Va chạm trong hai chiều
 source: content/M1-mechanics/07-collisions/04-collisions-in-2d.md
-source_hash: "9e165e51"
+source_hash: "a11a1cda"
 translator: agent:m1ch07
 reviewed_by: ""
 ---
