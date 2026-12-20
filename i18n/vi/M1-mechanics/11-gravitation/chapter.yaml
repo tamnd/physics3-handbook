@@ -1,11 +1,12 @@
 title: Vạn vật hấp dẫn
-budget: 44
+# Ngân sách là cỡ của chương hoàn chỉnh (50,8 trang ngày 2026-12-21, làm tròn lên số chẵn): bài duyệt thêm 10 hình, và các hình được giữ lại (quy tắc của #390).
+budget: 52
 concepts: [moon-test, universal-gravitation, gravitational-constant, gravitational-field, equivalence-of-masses, shell-theorem, gravitational-potential-energy, gravitational-potential, escape-speed, torsion-balance]
 figures: [m1-11-opening-moon-falls, m1-11-predict-tunnel, m1-11-sidereal-month, m1-11-moon-test-numbers, m1-11-moon-test-correction, m1-11-inverse-square-check, m1-11-force-pair-gravity, m1-11-superposition-three-masses, m1-11-field-arrows-earth, m1-11-field-lines-two-bodies, m1-11-equivalence-teaser, m1-11-newtons-cannon, m1-11-shell-ring-slicing, m1-11-shell-field-vs-r, m1-11-inside-shell-cones, m1-11-field-inside-earth, m1-11-tunnel-components, m1-11-tunnel-through-earth, m1-11-work-integral-steps, m1-11-u-of-r, m1-11-potential-well-earth, m1-11-escape-directions, m1-11-escape-speed-bodies, m1-11-g-vs-height, m1-11-plumb-line-tilt, m1-11-g-vs-latitude, m1-11-gravity-anomaly, m1-11-torsion-balance, m1-11-cavendish-far-ball, m1-11-cavendish-swing, m1-11-cavendish-29-values, m1-11-pendulum-lab, m1-11-phone-gyro-record, m1-11-cavendish-wire-means, m1-11-misconception-no-gravity-in-orbit, m1-11-earth-moon-pair, m1-11-summary-gravitation]
 sims: []
 data: [cavendish-1798]
 sources: [kleppner2014, morin2008, feynman1963, newton1999, westfall1973, mohr2025, williams2024, horizons2026, touboul2022, dziewonski1981, cavendish1798, stigler1977, moritz2000, staacks2018, williams2026]
 source: content/M1-mechanics/11-gravitation/chapter.yaml
-source_hash: "78d53eba"
+source_hash: "a552bc45"
 translator: agent:m1ch11
 reviewed_by: ""
