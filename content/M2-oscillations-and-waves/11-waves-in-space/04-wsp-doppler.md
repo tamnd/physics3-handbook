@@ -89,6 +89,10 @@ Far before the car arrives, $\theta \approx 0$ and $f' = \qty{438.3}{Hz}$. Far a
 
 Two common errors disappear here. First, the pitch of a car that comes nearer does not rise. It stays near $\qty{438}{Hz}$ while the car is far away, and it falls only during the pass. What rises is the loudness. Second, the shift does not depend on the distance. It depends on the angle. The closest distance $d$ only sets how long the fall takes: about $2d/v_\mathrm{src}$, so $\qty{0.2}{s}$ at $\qty{3}{m}$ and $\qty{2}{s}$ at $\qty{30}{m}$.
 
+::: simulation sim:wsp-doppler (Counting crests) {sim=doppler}
+The program `sims/M2/doppler` does not use @eq:wsp-doppler. It sends one crest in each period, lets each crest grow at the speed of sound round the point where the source was, and finds when each crest meets the listener. The frequency heard is one over the time between two crests. For the car of @ex:wsp-car-horn it gives \qty{438.3387}{Hz} and \qty{367.8284}{Hz}, and on a line it agrees with @eq:wsp-doppler to $6 \times 10^{-14}$. For a car that passes at a distance it agrees with @eq:wsp-doppler-angle to $2 \times 10^{-6}$, and the fall from $\theta = 45^\circ$ to $135^\circ$ takes \qty{0.2000}{s} at \qty{3}{m} and \qty{2.0000}{s} at \qty{30}{m}. A wind of $\qty{15}{m/s}$ gives no shift. At Mach 2 the region that the crests have reached ends on a cone of half angle $30.0000^\circ$, as @eq:wsp-mach-angle says. The program also does the analysis of @lab:wsp-doppler-swing and gives each number of its table.
+:::
+
 ## The shock cone {#sec:wsp-shock-cone}
 
 @eq:wsp-doppler fails when the source moves faster than its own waves, $v_\mathrm{src} > v$. Then no crest gets ahead of the source. @fig:wsp-mach-cone shows the crests at one instant. The crest sent a time $t$ ago is a sphere of radius $vt$ round the point where the source was then, a distance $v_\mathrm{src}t$ behind the source. All these spheres touch one cone with its tip at the source. This cone is the **Mach cone**. The crests pile up on it into a thin [shock wave]{.idx}. The radius $vt$ meets the cone at a right angle, so the half angle $\theta_\mathrm{M}$ of the cone obeys

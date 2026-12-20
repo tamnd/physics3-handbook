@@ -1,7 +1,7 @@
 ---
 title: Hiệu ứng Doppler
 source: content/M2-oscillations-and-waves/11-waves-in-space/04-wsp-doppler.md
-source_hash: "f054019e"
+source_hash: "343af49e"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
@@ -92,6 +92,10 @@ Rất lâu trước khi xe tới, $\theta \approx 0$ và $f' = \qty{438.3}{Hz}$.
 :::
 
 Hai lỗi thường gặp biến mất ở đây. Thứ nhất, độ cao tiếng còi của một chiếc xe đang lại gần không tăng lên. Nó ở gần $\qty{438}{Hz}$ khi xe còn xa, và chỉ tụt xuống khi xe đi qua. Thứ tăng lên là độ to. Thứ hai, độ dịch không phụ thuộc vào khoảng cách. Nó phụ thuộc vào góc. Khoảng cách gần nhất $d$ chỉ quyết định đoạn tụt kéo dài bao lâu: khoảng $2d/v_\mathrm{src}$, tức $\qty{0.2}{s}$ ở $\qty{3}{m}$ và $\qty{2}{s}$ ở $\qty{30}{m}$.
+
+::: simulation sim:wsp-doppler (Đếm các đỉnh sóng) {sim=doppler}
+Chương trình `sims/M2/doppler` không dùng @eq:wsp-doppler. Nó phát một đỉnh sóng trong mỗi chu kì, cho mỗi đỉnh sóng lớn dần với tốc độ âm quanh điểm mà nguồn đã ở, và tìm lúc mỗi đỉnh sóng gặp người nghe. Tần số nghe được bằng một chia cho thời gian giữa hai đỉnh sóng. Với chiếc xe của @ex:wsp-car-horn, nó cho \qty{438.3387}{Hz} và \qty{367.8284}{Hz}, và trên một đường thẳng nó khớp với @eq:wsp-doppler tới $6 \times 10^{-14}$. Với một chiếc xe đi qua ở một khoảng cách, nó khớp với @eq:wsp-doppler-angle tới $2 \times 10^{-6}$, và độ tụt từ $\theta = 45^\circ$ tới $135^\circ$ kéo dài \qty{0.2000}{s} ở \qty{3}{m} và \qty{2.0000}{s} ở \qty{30}{m}. Một cơn gió $\qty{15}{m/s}$ không gây ra độ dịch nào. Ở Mach 2, vùng mà các đỉnh sóng đã tới kết thúc trên một nón có nửa góc $30{,}0000^\circ$, như @eq:wsp-mach-angle cho biết. Chương trình cũng làm phần phân tích của @lab:wsp-doppler-swing và cho lại từng số trong bảng của nó.
+:::
 
 ## Nón sóng xung kích {#sec:wsp-shock-cone}
 
