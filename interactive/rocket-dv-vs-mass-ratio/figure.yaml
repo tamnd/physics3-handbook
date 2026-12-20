@@ -1,0 +1,62 @@
+# M1, chapter 5, fig:rocket-dv-vs-mass-ratio. The final speed of a rocket of n equal stages against the ratio of its
+# start mass to its payload, on a log scale; a tenth of the mass of each stage is tanks and engines. The reader sets
+# the exhaust speed u, the mass ratio and the number of stages. At the start values, u = 2.6 km/s, the curves are
+# those of the still picture, figs/M1/m1-05-rocket-dv-vs-mass-ratio.py, with the two stages in red.
+inputs:
+  - key: u
+    label:
+      en: "Exhaust speed, <var>u</var> (km/s)"
+      vi: "Tốc độ phụt, <var>u</var> (km/s)"
+    min: 1.5
+    max: 4.5
+    step: 0.1
+    start: 2.6
+  - key: lg
+    label:
+      en: "Mass ratio, log<sub>10</sub>(<var>m</var><sub>0</sub>/<var>m</var><sub>pay</sub>)"
+      vi: "Tỉ số khối lượng, log<sub>10</sub>(<var>m</var><sub>0</sub>/<var>m</var><sub>pay</sub>)"
+    min: 0.05
+    max: 3
+    step: 0.05
+    start: 2
+  - key: n
+    label:
+      en: "Stages, <var>n</var>"
+      vi: "Số tầng, <var>n</var>"
+    min: 1
+    max: 3
+    step: 1
+    start: 2
+readout:
+  - key: x
+    label: "<var>m</var><sub>0</sub>/<var>m</var><sub>pay</sub>"
+    digits: 1
+  - key: dv
+    label: "Δ<var>v</var>"
+    unit: "km/s"
+    digits: 2
+  - key: ideal
+    label: "<var>u</var> ln(<var>m</var><sub>0</sub>/<var>m</var><sub>pay</sub>)"
+    unit: "km/s"
+    digits: 2
+say:
+  one:
+    en: "One stage reaches {dv} km/s. However large the mass ratio, it never passes {lim} km/s, because it carries its empty tanks and engines to the end."
+    vi: "Một tầng đạt {dv} km/s. Dù tỉ số khối lượng lớn bao nhiêu, nó không bao giờ vượt quá {lim} km/s, vì nó mang bồn chứa và động cơ rỗng tới cuối."
+  many:
+    en: "{n} stages reach {dv} km/s, {gain} km/s more than one stage with the same mass ratio, because each stage drops its empty tanks."
+    vi: "{n} tầng đạt {dv} km/s, hơn một tầng có cùng tỉ số khối lượng {gain} km/s, vì mỗi tầng bỏ lại bồn chứa rỗng của nó."
+# staged_dv() of figs/M1/_m1_05.py: for u = 2.6 km/s and the mass ratio 100, one, two and three stages reach 5.763,
+# 8.636 and 9.551 km/s; one stage never passes u ln 10 = 6.0 km/s (5.963 km/s at the mass ratio 1000); the dashed line
+# is the rocket equation, u ln(m0/m_pay).
+checks:
+  - in: {u: 2.6, lg: 2, n: 1}
+    out: {x: 100, dv: 5.762659231557783, ideal: 11.97344248356904, lim: 5.98672124178452, say: one}
+  - in: {u: 2.6, lg: 2, n: 2}
+    out: {dv: 8.635802275472585, gain: 2.8731430439148022, say: many}
+  - in: {u: 2.6, lg: 2, n: 3}
+    out: {dv: 9.551245802454684, say: many}
+  - in: {u: 2.6, lg: 3, n: 1}
+    out: {dv: 5.963425914218692}
+  - in: {u: 2.6, lg: 0.5, n: 1}
+    out: {x: 3.1622776601683795, dv: 2.484400029574543}

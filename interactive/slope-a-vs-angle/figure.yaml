@@ -1,0 +1,67 @@
+# M1, chapter 4, fig:slope-a-vs-angle. The acceleration of a block released from rest on a slope, against the angle
+# of the slope. The reader tilts the slope and sets mu_s and mu_k: the block stays at rest up to tan(theta) = mu_s,
+# then slides with a = g (sin(theta) - mu_k cos(theta)). At the start values, mu_s = 0.50 and mu_k = 0.40, the curves
+# are those of the still picture, figs/M1/m1-04-slope-a-vs-angle.py.
+inputs:
+  - key: th
+    label:
+      en: "Angle of the slope, <var>θ</var> (°)"
+      vi: "Góc nghiêng, <var>θ</var> (°)"
+    min: 0
+    max: 90
+    step: 1
+    start: 35
+  - key: mus
+    label:
+      en: "Static coefficient, <var>μ</var><sub><var>s</var></sub>"
+      vi: "Hệ số ma sát nghỉ, <var>μ</var><sub><var>s</var></sub>"
+    min: 0
+    max: 1
+    step: 0.05
+    start: 0.5
+  - key: muk
+    label:
+      en: "Kinetic coefficient, <var>μ</var><sub><var>k</var></sub>"
+      vi: "Hệ số ma sát trượt, <var>μ</var><sub><var>k</var></sub>"
+    min: 0
+    max: 1
+    step: 0.05
+    start: 0.4
+readout:
+  - key: ths
+    label: "arctan <var>μ</var><sub><var>s</var></sub>"
+    unit: "°"
+    digits: 1
+  - key: a
+    label: "<var>a</var>"
+    unit: "m/s<sup>2</sup>"
+    digits: 2
+  - key: afree
+    label:
+      en: "<var>a</var> with no friction"
+      vi: "<var>a</var> khi không ma sát"
+    unit: "m/s<sup>2</sup>"
+    digits: 2
+say:
+  rest:
+    en: "The block stays at rest. Up to {ths}° static friction can hold it, however heavy the block is."
+    vi: "Vật nằm yên. Cho tới {ths}°, lực ma sát nghỉ giữ được nó, dù vật nặng bao nhiêu."
+  slides:
+    en: "The block slides with an acceleration of {a} m/s². Kinetic friction takes {loss} m/s² away from the {afree} m/s² of a slope with no friction."
+    vi: "Vật trượt với gia tốc {a} m/s². Lực ma sát trượt bớt đi {loss} m/s² so với {afree} m/s² của mặt nghiêng không ma sát."
+  capped:
+    en: "For a real pair of surfaces the kinetic coefficient is not larger than the static one, so the figure takes it equal to the static one. Then the acceleration has no jump: it rises from zero at {ths}°."
+    vi: "Với một cặp bề mặt thật, hệ số ma sát trượt không lớn hơn hệ số ma sát nghỉ, nên hình lấy nó bằng hệ số ma sát nghỉ. Khi đó gia tốc không nhảy: nó tăng từ không ở {ths}°."
+# The caption, with g = 9.81 m/s^2: at rest up to arctan 0.50 = 26.6 degrees; past that angle a = g (sin - 0.40 cos),
+# which starts at 0.88 m/s^2 (a0). At 35 degrees a = 2.41 m/s^2; with no friction a = g sin(theta), g at 90 degrees.
+checks:
+  - in: {th: 35, mus: 0.5, muk: 0.4}
+    out: {ths: 26.56505117707799, a0: 0.8774330743709174, a: 2.4124322188137577, afree: 5.626784840603762, loss: 3.2143526217900042, say: slides}
+  - in: {th: 26, mus: 0.5, muk: 0.4}
+    out: {a: 0, say: rest}
+  - in: {th: 60, mus: 0.5, muk: 0.4}
+    out: {a: 6.533709211125342}
+  - in: {th: 90, mus: 0, muk: 0}
+    out: {ths: 0, a: 9.81, afree: 9.81, say: slides}
+  - in: {th: 30, mus: 0.7, muk: 0.9}
+    out: {ths: 34.99202019855866, a0: 0, a: 0, say: capped}

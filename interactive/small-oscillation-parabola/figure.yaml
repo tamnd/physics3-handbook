@@ -1,0 +1,71 @@
+# M1, chapter 6, fig:small-oscillation-parabola. The body of ex:cubic-equilibria, m = 0.50 kg, in the well
+# U(x) = U0 (s^3 - 3 s) and in the parabola that fits its bottom at x0 = 1.0 m. The reader sets the amplitude A of
+# the motion in the parabola, which fixes the energy E = U(x0) + 1/2 U''(x0) A^2, and moves the time t; both bodies
+# start at rest at their right turning points. At the start values, A = 1 m and E = E_b = 1 J, the line and the
+# turning points are those of E_b in the still picture figs/M1/m1-06-small-oscillation-parabola.py.
+inputs:
+  - key: A
+    label:
+      en: "Amplitude in the parabola, <var>A</var> (m)"
+      vi: "Biên độ trong parabol, <var>A</var> (m)"
+    min: 0.05
+    max: 1.15
+    step: 0.05
+    start: 1
+  - key: t
+    label:
+      en: "Time, <var>t</var> (s)"
+      vi: "Thời gian, <var>t</var> (s)"
+    min: 0
+    max: 4
+    step: 0.01
+    start: 0
+readout:
+  - key: E
+    label: "<var>E</var>"
+    unit: "J"
+    digits: 2
+  - key: tw
+    label:
+      en: "period in the well"
+      vi: "chu kì trong hố thế"
+    unit: "s"
+    digits: 2
+  - key: tp
+    label:
+      en: "period in the parabola, 2π/<var>ω</var>"
+      vi: "chu kì trong parabol, 2π/<var>ω</var>"
+    unit: "s"
+    digits: 2
+say:
+  near:
+    en: "The turning points of the well and of the parabola nearly agree, and the periods differ by less than one percent. The body moves as on a spring."
+    vi: "Các điểm quay lui của hố thế và của parabol gần như trùng nhau, và hai chu kì lệch nhau chưa tới một phần trăm. Vật chuyển động như trên một lò xo."
+  close:
+    en: "The turning points of the well and of the parabola nearly agree, and the period in the well is only {dpr} percent longer. The motion is nearly that of a spring."
+    vi: "Các điểm quay lui của hố thế và của parabol gần như trùng nhau, và chu kì trong hố thế chỉ dài hơn {dpr} phần trăm. Chuyển động gần như của một lò xo."
+  apart:
+    en: "The well reaches {wl} m further left than the parabola and {wr} m less far right. Its period is {dpr} percent longer, so the motion is no longer that of a spring."
+    vi: "Hố thế kéo dài sang trái hơn parabol {wl} m và sang phải kém {wr} m. Chu kì của nó dài hơn {dpr} phần trăm, nên chuyển động không còn là của một lò xo."
+checks:
+  # E_b = 1 J: the roots of s^3 - 3 s = 1 in the well are 2 cos 20° and 2 cos 260°; the parabola turns at 0 and 2 m;
+  # omega = sqrt((6.0 J/m^2)/(0.50 kg)) = 3.5 rad/s
+  - in: {A: 1, t: 0}
+    out: {E: 1, x1: -0.34729635533386066, x2: 1.8793852415718166, p1: 0, p2: 2, om: 3.4641016151377544, tp: 1.8137993642342178, tw: 2.1775514262375673, dpr: 20, xw: 1.8793852415718166, xp: 2, say: apart}
+  # E = 0: the turning points x = 0 and x = sqrt(3) b = 1.7 m of the example
+  - in: {A: 0.816496580927726, t: 0}
+    out: {E: 0, x1: 0, x2: 1.7320508075688772, tw: 1.9923328995834917, dpr: 10}
+  # E_a = -1.7 J, A = sqrt(0.1) m: the turning points agree to 0.03 m. The periods 2.1776 s, 1.9923 s and 1.8335 s
+  # agree to 1e-11 with RK4 runs of m x'' = -U'(x) from rest at x2
+  - in: {A: 0.31622776601683794, t: 0}
+    out: {E: -1.7, x1: 0.664450332476969, x2: 1.3014453381024096, p1: 0.683772233983162, p2: 1.316227766016838, wl: 0.01932190150619295, wr: 0.014782427914428409, tw: 1.8334919361759776, dpr: 1, say: close}
+  # half a period in the well brings the body to its left turning point; the parabola by its closed form
+  - in: {A: 1, t: 1.0887757131187837}
+    out: {xw: -0.34729635533386066}
+  - in: {A: 1, t: 2}
+    out: {xp: 1.7990889914773196}
+  # a small amplitude: the motion of a spring
+  - in: {A: 0.3, t: 0}
+    out: {E: -1.73, tw: 1.8314472733927134, say: near}
+  - in: {A: 0.65, t: 0}
+    out: {dpr: 5, say: apart}
