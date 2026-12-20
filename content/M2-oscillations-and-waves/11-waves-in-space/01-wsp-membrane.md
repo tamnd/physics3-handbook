@@ -2,7 +2,7 @@
 title: The membrane
 ---
 
-A drum head, the skin of a soap bubble and the sheet of a trampoline have one thing in common. Each is a thin sheet, pulled tight at its edges. A **membrane** is such a sheet: it is so thin that its stiffness does not matter, and only the pull of its tension brings it back when it is pushed out of its plane. A membrane is the string of Chapter 6 with one more dimension. This section writes its wave equation, solves it for a rectangle, and finds the patterns of its modes.
+A [drum head]{.idx key="drum!head"}, the skin of a [soap bubble]{.idx key="soap film"} and the sheet of a trampoline have one thing in common. Each is a thin sheet, pulled tight at its edges. A **membrane** is such a sheet: it is so thin that its stiffness does not matter, and only the pull of its tension brings it back when it is pushed out of its plane. A membrane is the string of Chapter 6 with one more dimension. This section writes its wave equation, solves it for a rectangle, and finds the patterns of its modes.
 
 ## The forces on a patch {#sec:wsp-membrane-forces}
 
@@ -23,11 +23,11 @@ Divide by $\mathrm{d}x\,\mathrm{d}y$:
 $$ \sigma\,\frac{\partial^2 z}{\partial t^2} = S\,\nabla^2 z, \qquad \nabla^2 z = \frac{\partial^2 z}{\partial x^2} + \frac{\partial^2 z}{\partial y^2}. $$ {#eq:wsp-membrane}
 :::
 
-The symbol $\nabla^2$, read "del squared", is the Laplacian: the sum of the second derivatives in all the directions of space. @eq:wsp-membrane has the same form as the wave equation of a string, $\mu\,\partial^2 y/\partial t^2 = F_\mathrm{T}\,\partial^2 y/\partial x^2$. The mass per area takes the place of the mass per length, the tension per length takes the place of the tension, and the Laplacian takes the place of the second derivative. So we expect waves with the speed
+The symbol $\nabla^2$, read "del squared", is the [Laplacian]{.idx}: the sum of the second derivatives in all the directions of space. @eq:wsp-membrane has the same form as the wave equation of a string, $\mu\,\partial^2 y/\partial t^2 = F_\mathrm{T}\,\partial^2 y/\partial x^2$. The mass per area takes the place of the mass per length, the tension per length takes the place of the tension, and the Laplacian takes the place of the second derivative. So we expect waves with the speed
 $$ v = \sqrt{\frac{S}{\sigma}}. $$ {#eq:wsp-membrane-speed}
 Test it with a wave that travels in any direction in the plane, $z = A\cos(k_x x + k_y y - \omega t)$. Each derivative in $x$ brings down $k_x$, so $\partial^2 z/\partial x^2 = -k_x^2 z$, and in the same way $\partial^2 z/\partial y^2 = -k_y^2 z$ and $\partial^2 z/\partial t^2 = -\omega^2 z$. @eq:wsp-membrane then says $\sigma\omega^2 = S(k_x^2 + k_y^2)$, or $\omega = v\sqrt{k_x^2 + k_y^2}$. The wave number is $k = \sqrt{k_x^2 + k_y^2}$, so $\omega = vk$, as on a string. A wave on a membrane has the speed $v$ in every direction.
 
-A drum head of Mylar plastic $\qty{0.25}{mm}$ thick has $\sigma \approx \qty{0.35}{kg/m^2}$. Pulled at $S = \qty{2000}{N/m}$, it carries waves at about $\qty{76}{m/s}$. The model leaves out three things. A real sheet has some stiffness, which matters for a metal plate: a plate is not a membrane, and the Chladni plates of @fig:wsp-opening follow another equation. The air on both sides moves with the membrane and adds to its mass. And a large displacement stretches the membrane and changes $S$.
+A drum head of [Mylar]{.idx} plastic $\qty{0.25}{mm}$ thick has $\sigma \approx \qty{0.35}{kg/m^2}$. Pulled at $S = \qty{2000}{N/m}$, it carries waves at about $\qty{76}{m/s}$. The model leaves out three things. A real sheet has some stiffness, which matters for a metal plate: a plate is not a membrane, and the [Chladni plates]{.idx key="Chladni plate"} of @fig:wsp-opening follow another equation. The air on both sides moves with the membrane and adds to its mass. And a large displacement stretches the membrane and changes $S$.
 
 ## The rectangular membrane {#sec:wsp-rect}
 
@@ -50,7 +50,7 @@ $$ z_{mn} = A\sin\frac{m\pi x}{L_x}\,\sin\frac{n\pi y}{L_y}\,\cos\omega_{mn} t, 
 Lean checks that each mode of @eq:wsp-rect-modes solves @eq:wsp-membrane, and that it is zero on the four edges $x = 0$, $x = L_x$, $y = 0$ and $y = L_y$. It assumes $\sigma \ne 0$, $v^2 = S/\sigma$, $L_x \ne 0$ and $L_y \ne 0$, and it holds for all natural numbers $m$ and $n$ and all real $A$. Lean does not check the separation of variables, so it does not show that there are no other modes.
 :::
 
-This step is called separation of variables. It turns one equation in two variables into two equations in one variable each, and each of them is the equation of a string that we already know. Math 3.0 treats the method in general (math3:N9). The frequencies of the modes are $f_{mn} = \omega_{mn}/(2\pi)$:
+This step is called [separation of variables]{.idx}. It turns one equation in two variables into two equations in one variable each, and each of them is the equation of a string that we already know. Math 3.0 treats the method in general (math3:N9). The frequencies of the modes are $f_{mn} = \omega_{mn}/(2\pi)$:
 $$ f_{mn} = \frac{v}{2}\sqrt{\left(\frac{m}{L_x}\right)^2 + \left(\frac{n}{L_y}\right)^2}. $$ {#eq:wsp-rect-frequencies}
 The lowest mode is (1, 1): the whole membrane moves up and down together. Its frequency grows when either side gets shorter, as the pitch of a string rises when it gets shorter.
 
@@ -79,7 +79,7 @@ The ratios to the lowest mode are $f_{21}/f_{11} = 1.442$, $f_{12}/f_{11} = 1.70
 
 ## The square and its degenerate modes {#sec:wsp-square}
 
-Make the frame a square, $L_x = L_y = L$. Then @eq:wsp-rect-frequencies becomes $f_{mn} = (v/2L)\sqrt{m^2 + n^2}$, and the modes (2, 1) and (1, 2) have the same frequency, $(v/2L)\sqrt{5}$. Two or more modes with one frequency are called degenerate. The same happens for every pair $(m, n)$ and $(n, m)$ with $m \ne n$.
+Make the frame a square, $L_x = L_y = L$. Then @eq:wsp-rect-frequencies becomes $f_{mn} = (v/2L)\sqrt{m^2 + n^2}$, and the modes (2, 1) and (1, 2) have the same frequency, $(v/2L)\sqrt{5}$. Two or more modes with one frequency are called [degenerate]{.idx key="modes!degenerate"}. The same happens for every pair $(m, n)$ and $(n, m)$ with $m \ne n$.
 
 Degenerate modes bring something new. @eq:wsp-membrane is linear, so the sum of two solutions is a solution. If the two solutions are modes with the same $\omega$, both swing as $\cos\omega t$, and their sum swings as $\cos\omega t$ too. So any mixture $a\,z_{21} + b\,z_{12}$ is also a mode of the square, with the same frequency, and it has its own nodal lines. Take $a = b$ and use $\sin 2u = 2\sin u\cos u$ (with the square as $0 < x, y < 1$, in units of $L$):
 $$ \sin 2\pi x\,\sin\pi y + \sin\pi x\,\sin 2\pi y = 2\sin\pi x\,\sin\pi y\,(\cos\pi x + \cos\pi y). $$

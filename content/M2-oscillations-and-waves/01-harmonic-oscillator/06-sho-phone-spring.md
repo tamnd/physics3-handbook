@@ -24,9 +24,9 @@ $$ T^2 = \frac{4\pi^2}{k}\,m + \frac{4\pi^2}{k}\,m_\mathrm{eff} . $$ {#eq:sho-la
 Plot $T^2$ against the hanging mass $m$. If the spring obeys Hooke's law, the points lie on a straight line. The slope is $4\pi^2/k$, and the line meets the axis $T^2 = 0$ at $m = -m_\mathrm{eff}$. The method needs no value of $m_\mathrm{eff}$ in advance, and it does not need to know which part of the load is the phone. The notes give the exact theory, which changes @eq:sho-spring-mass by less than 2 percent for the spring of this lab.
 
 ::: lab lab:sho-phone-spring (A phone on a spring) {kind=home kit=phone}
-*Goal.* Measure the period of a phone on a spring at six loads. From a straight line through $T^2$ against $m$, find the spring constant to about 1 percent and the effective mass of the spring. Compare the spring constant with the value from the stretch at rest.
+*Goal.* Measure the period of a phone on a spring at six loads. From a straight line through $T^2$ against $m$, find the spring constant to about 1 percent and the [effective mass]{.idx key="spring!effective mass of"} of the spring. Compare the spring constant with the value from the stretch at rest.
 
-*Kit.* A phone with the free app phyphox [@staacks2018]. A soft steel spring that stretches by 5 to \qty{20}{cm} under the weight of the phone, such as a spring from a toy or from a hardware shop. A zip bag that holds the phone, a second zip bag for water, a strong clip or a hook of bent wire, and tape. A kitchen scale that reads to \qty{1}{g}. A tape measure. A hook or a strong screw under a shelf or in a door frame, and a cushion on the floor below.
+*Kit.* A phone with the free app [phyphox]{.idx} [@staacks2018]. A soft steel spring that stretches by 5 to \qty{20}{cm} under the weight of the phone, such as a spring from a toy or from a hardware shop. A zip bag that holds the phone, a second zip bag for water, a strong clip or a hook of bent wire, and tape. A [kitchen scale]{.idx} that reads to \qty{1}{g}. A tape measure. A hook or a strong screw under a shelf or in a door frame, and a cushion on the floor below.
 
 *Steps.*
 
@@ -67,17 +67,17 @@ The two standard errors give $k = (24.13 \pm 0.27)$ N/m and $m_\mathrm{eff} = (1
 Simulated readings of the lab, not a measurement. (a) The square of the period against the hanging mass, with the straight line that fits best, drawn back to the point where it meets the mass axis. (b) The residuals, the differences between the points and the line, with the same error bars.
 :::
 
-A straight line can fit six points well and still be the wrong model. The residuals in @fig:sho-lab-fit (b) test this. They lie on both sides of zero with no pattern, and the largest is about twice its error bar. If the spring got stiffer or softer as it stretched, the residuals would make a curve: negative at the two ends and positive in the middle, or the reverse. The second part of the lab shows such a curve in its extreme form.
+A straight line can fit six points well and still be the wrong model. The [residuals]{.idx key="residual"} in @fig:sho-lab-fit (b) test this. They lie on both sides of zero with no pattern, and the largest is about twice its error bar. If the spring got stiffer or softer as it stretched, the residuals would make a curve: negative at the two ends and positive in the middle, or the reverse. The second part of the lab shows such a curve in its extreme form.
 
 ## Static and dynamic
 
-The stretch at rest gives a second value of $k$. At rest $kx = mg$, so a plot of the stretch against $m$ is a straight line with the slope $g/k$. The simulated stretches give the slope \qty{0.404}{m/kg}, with a standard error of \qty{0.005}{m/kg}, so $k = \const{g}/(\qty{0.404}{m/kg}) = \qty{24.3}{N/m}$, with a standard error of \qty{0.3}{N/m}. The two methods agree to within their errors. They do not measure the same thing. The static method compares the force with the stretch. The dynamic method compares the force with the acceleration, through the period. Their agreement tests Hooke's law and Newton's second law together.
+The stretch at rest gives a second value of $k$. At rest $kx = mg$, so a plot of the stretch against $m$ is a straight line with the slope $g/k$. The simulated stretches give the slope \qty{0.404}{m/kg}, with a standard error of \qty{0.005}{m/kg}, so $k = \const{g}/(\qty{0.404}{m/kg}) = \qty{24.3}{N/m}$, with a standard error of \qty{0.3}{N/m}. The two methods agree to within their errors. They do not measure the same thing. The [static method]{.idx key="spring constant!static method"} compares the force with the stretch. The [dynamic method]{.idx key="spring constant!dynamic method"} compares the force with the acceleration, through the period. Their agreement tests Hooke's law and Newton's second law together.
 
 Each method has its own weak point. The static method needs the stretch, and a tape measure beside a spring is hard to read to better than \qty{1}{mm}: that is more than 1 percent of the smallest stretch. The dynamic method needs no length at all, and the phone gives the period to a few milliseconds. On the other hand, the static method needs no correction for the mass of the spring, because the weight of the spring is there with no load and with every load.
 
 ## The uncertainty
 
-The slope gives $k$ to 1.1 percent. The masses add little: the kitchen scale reads to \qty{1}{g}, which is 0.5 percent of the smallest load and less for the others. A systematic error in the scale changes all the loads by the same fraction and changes $k$ by that fraction. The intercept is harder to measure. It is the small difference between $T^2$ and a long extrapolation, so $m_\mathrm{eff}$ comes out with an error of 23 percent. To measure it better, add lighter loads, closer to the axis, or use a heavier spring. If you leave $m_\mathrm{eff}$ out and divide $4\pi^2 m$ by $T^2$ for one load, the error in $k$ is the ratio $m_\mathrm{eff}/m$, which is 8 percent for the first row.
+The slope gives $k$ to 1.1 percent. The masses add little: the kitchen scale reads to \qty{1}{g}, which is 0.5 percent of the smallest load and less for the others. A [systematic error]{.idx key="error!systematic"} in the scale changes all the loads by the same fraction and changes $k$ by that fraction. The intercept is harder to measure. It is the small difference between $T^2$ and a long extrapolation, so $m_\mathrm{eff}$ comes out with an error of 23 percent. To measure it better, add lighter loads, closer to the axis, or use a heavier spring. If you leave $m_\mathrm{eff}$ out and divide $4\pi^2 m$ by $T^2$ for one load, the error in $k$ is the ratio $m_\mathrm{eff}/m$, which is 8 percent for the first row.
 
 ::: lab lab:sho-band (A rubber band in place of the spring) {kind=home kit=phone}
 *Goal.* Repeat the first part with a rubber band and see how a restoring force that is not linear changes the results.
@@ -87,7 +87,7 @@ The slope gives $k$ to 1.1 percent. The masses add little: the kitchen scale rea
 *Steps.*
 
 1. Hang the chain of bands from the hook in place of the spring, and read the position of its lower end with no load.
-2. Hang the first load, wait one minute, and read the stretch. Rubber creeps: its stretch grows slowly for some time after the load goes on.
+2. Hang the first load, wait one minute, and read the stretch. [Rubber creeps]{.idx key="creep of rubber"}: its stretch grows slowly for some time after the load goes on.
 3. Measure the period as in steps 4 to 6 of the first part, with a swing of about \qty{1}{cm}.
 4. Add water in the same steps as in the first part, and repeat. Go only up, to larger loads. Rubber does not come back along the same curve when the load comes off.
 

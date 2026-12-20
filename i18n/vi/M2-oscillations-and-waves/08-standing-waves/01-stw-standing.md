@@ -1,7 +1,7 @@
 ---
 title: Sóng dừng
 source: content/M2-oscillations-and-waves/08-standing-waves/01-stw-standing.md
-source_hash: "ebbb71e1"
+source_hash: "00c3e537"
 translator: agent:e1ch03
 reviewed_by: ""
 ---
@@ -40,13 +40,13 @@ Kiểm tra đơn vị: $(\mathrm{m/s})/\mathrm{m} = \mathrm{1/s}$. Mỗi bụng 
 
 Sợi dây thừng buộc vào tay nắm cửa tự tạo ra sóng dừng của nó, chỉ với một nguồn. Chương 7 đã tìm ra rằng một sóng trên dây phản xạ tại một đầu cố định thì bị lộn ngược và giữ nguyên biên độ. Vậy sóng tới và sóng phản xạ là hai sóng có cùng biên độ chạy ngược chiều nhau, đúng là tình huống của @eq:stw-standing. Đặt đầu cố định tại $x = 0$, và cho sóng tới $A\cos(\omega t + kx)$ đi tới từ bên phải. Đầu dây không chuyển động, nên sóng phản xạ phải triệt tiêu sóng tới tại $x = 0$ ở mọi thời điểm. Sóng phản xạ là $-A\cos(\omega t - kx)$, và tổng là
 $$ y = A\cos(\omega t + kx) - A\cos(\omega t - kx) = -2A\sin(kx)\sin(\omega t) . $$ {#eq:stw-standing-fixed}
-Đây lại là một sóng dừng, lần này có một nút ở đầu cố định, tại $x = 0$, và các nút khác tại $x = \lambda/2, \lambda, \dots$. @fig:stw-fixed-end vẽ hai sóng và tổng của chúng. Một đầu tự do, chẳng hạn một vòng nhẹ trượt trên một cây cột nhẵn, phản xạ sóng mà không lộn ngược, và khi đó @eq:stw-standing áp dụng được với một bụng ở đầu dây.
+Đây lại là một sóng dừng, lần này có một nút ở [đầu cố định]{.idx key="dây!đầu cố định"}, tại $x = 0$, và các nút khác tại $x = \lambda/2, \lambda, \dots$. @fig:stw-fixed-end vẽ hai sóng và tổng của chúng. Một [đầu tự do]{.idx key="dây!đầu tự do"}, chẳng hạn một vòng nhẹ trượt trên một cây cột nhẵn, phản xạ sóng mà không lộn ngược, và khi đó @eq:stw-standing áp dụng được với một bụng ở đầu dây.
 
 ::: figure fig:stw-fixed-end {fig=m2-08-fixed-end width=0.9}
 Một sóng (màu nhấn) đi tới từ bên phải về phía một sợi dây buộc vào tường tại $x = 0$, và sóng phản xạ của nó (nét đứt màu xám) chạy ra xa tường, bị lộn ngược. Tổng của chúng (màu mực) bằng không tại tường ở mọi thời điểm. Hãy nhìn xem các không điểm khác của tổng nằm ở đâu.
 :::
 
-Đầu dây không nhất thiết phản xạ toàn bộ sóng. Khi nó hấp thụ một phần năng lượng, sóng phản xạ nhỏ hơn sóng tới. Khi đó tổng là một sóng dừng cộng với một sóng chạy nhỏ, và những điểm chuyển động ít nhất vẫn chuyển động một chút. Tỉ số giữa biên độ lớn nhất và biên độ nhỏ nhất dọc theo dây cho biết đầu dây phản xạ bao nhiêu phần của sóng. Các kĩ sư dùng tỉ số này để kiểm tra một sợi cáp hay một cái loa kèn.
+Đầu dây không nhất thiết phản xạ toàn bộ sóng. Khi nó hấp thụ một phần năng lượng, [sóng phản xạ]{.idx key="sóng!phản xạ"} nhỏ hơn sóng tới. Khi đó tổng là một sóng dừng cộng với một sóng chạy nhỏ, và những điểm chuyển động ít nhất vẫn chuyển động một chút. [Tỉ số giữa biên độ lớn nhất và biên độ nhỏ nhất]{.idx key="tỉ số sóng dừng"} dọc theo dây cho biết đầu dây phản xạ bao nhiêu phần của sóng. Các kĩ sư dùng tỉ số này để kiểm tra một sợi cáp hay một cái loa kèn.
 
 ## Năng lượng của sóng dừng {#sec:stw-energy}
 

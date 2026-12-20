@@ -2,7 +2,7 @@
 title: The modes of a string
 ---
 
-A guitar string is held at the nut and at the bridge. Neither end can move, so each end must be a node of any standing wave on the string. Only a few wavelengths fit this condition, and so only a few frequencies are possible. This section finds them, and finds that they are whole-number multiples of the lowest one.
+A guitar string is held at the [nut]{.idx key="guitar!nut"} and at the bridge. Neither end can move, so each end must be a node of any standing wave on the string. Only a few wavelengths fit this condition, and so only a few frequencies are possible. This section finds them, and finds that they are whole-number multiples of the lowest one.
 
 ## The condition at the two ends {#sec:stw-fixed-ends}
 
@@ -59,10 +59,10 @@ The first three modes of a chain of five beads (dots, joined by straight pieces 
 
 ## Frets and natural harmonics {#sec:stw-frets}
 
-A guitarist changes the note by pressing the string against a fret, which makes the moving part of the string shorter. The tension and the mass per length stay the same, so $f_1$ is proportional to $1/L$. Western music divides the octave, the factor 2, into twelve equal steps called semitones, so each step multiplies the frequency by $2^{1/12} = 1.0595$. To raise the note by $m$ semitones the moving length must be $L_m = L\,2^{-m/12}$.
+A guitarist changes the note by pressing the string against a [fret]{.idx key="fret"}, which makes the moving part of the string shorter. The tension and the mass per length stay the same, so $f_1$ is proportional to $1/L$. Western music divides the [octave]{.idx key="octave"}, the factor 2, into twelve equal steps called semitones, so each step multiplies the frequency by $2^{1/12} = 1.0595$. To raise the note by $m$ semitones the moving length must be $L_m = L\,2^{-m/12}$.
 
 ::: example ex:stw-frets (Where the frets go)
-A guitar has the length $L = \qty{0.650}{m}$ from the nut to the bridge. Estimate first: each semitone shortens the string by about 6 percent, so the first fret is about \qty{40}{mm} from the nut. In detail, the moving lengths for one, seven and twelve semitones are
+A guitar has the length $L = \qty{0.650}{m}$ from the nut to the bridge. Estimate first: each [semitone]{.idx key="semitone"} shortens the string by about 6 percent, so the first fret is about \qty{40}{mm} from the nut. In detail, the moving lengths for one, seven and twelve semitones are
 $$ L_1 = L\,2^{-1/12} = \qty{0.6135}{m}, \qquad L_7 = L\,2^{-7/12} = \qty{0.4338}{m}, \qquad L_{12} = L\,2^{-12/12} = \qty{0.3250}{m} . $$
 So the first fret is \qty{36.5}{mm} from the nut, the seventh fret \qty{216.2}{mm}, and the twelfth fret \qty{325.0}{mm}, half way to the bridge. The spaces between the frets shrink by the same factor $2^{-1/12}$ at each step, which @fig:stw-frets shows to scale.
 :::
@@ -71,9 +71,9 @@ So the first fret is \qty{36.5}{mm} from the nut, the seventh fret \qty{216.2}{m
 The neck of a guitar with the length \qty{0.650}{m} from the nut to the bridge, with the first twelve frets to scale. The arrows show the moving length for the open string, the seventh fret and the twelfth fret. Look at how the spaces between the frets change along the neck.
 :::
 
-The seventh fret gives the ratio $2^{7/12} = 1.498$, close to $3/2$. The note there, a fifth above the open string, has its second harmonic at $2 \times 1.498 f_1 \approx 3f_1$, on the third harmonic of the open string. Two notes whose harmonics fall on each other sound smooth together, and this is the reason why the fifth is the most common step in music after the octave.
+The seventh fret gives the ratio $2^{7/12} = 1.498$, close to $3/2$. The note there, a [fifth]{.idx key="fifth (music)"} above the open string, has its second harmonic at $2 \times 1.498 f_1 \approx 3f_1$, on the third harmonic of the open string. Two notes whose harmonics fall on each other sound smooth together, and this is the reason why the fifth is the most common step in music after the octave.
 
-A guitarist can also play a note without pressing the string to a fret. Touch the string lightly at its middle and pluck it. The finger stops any motion at the middle, so only the modes with a node at $x = L/2$ go on: $n = 2, 4, 6, \dots$. The note is an octave above the open string and sounds pure. A light touch at $L/3$ leaves the modes $3, 6, 9, \dots$, a note at $3f_1$. These notes are the natural harmonics of the string, and @fig:stw-natural shows how the finger picks them.
+A guitarist can also play a note without pressing the string to a fret. Touch the string lightly at its middle and pluck it. The finger stops any motion at the middle, so only the modes with a node at $x = L/2$ go on: $n = 2, 4, 6, \dots$. The note is an octave above the open string and sounds pure. A light touch at $L/3$ leaves the modes $3, 6, 9, \dots$, a note at $3f_1$. These notes are the [natural harmonics]{.idx key="harmonic!natural"} of the string, and @fig:stw-natural shows how the finger picks them.
 
 ::: figure fig:stw-natural {fig=m2-08-natural width=1}
 A light touch at $L/3$ (the finger mark). The mode 1 must move at the finger, so the touch stops it (dashed). The modes 3 and 6 have a node at the finger and keep swinging. Find the next mode that survives.

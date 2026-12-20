@@ -2,7 +2,7 @@
 title: Misconceptions
 ---
 
-Five wrong ideas about damping are common, also among students who can solve the problems of this chapter. Each one below comes with the evidence against it.
+Five [wrong ideas]{.idx key="misconceptions!about damping"} about damping are common, also among students who can solve the problems of this chapter. Each one below comes with the evidence against it.
 
 ::: misconception mis:dmp-period-changes (Damping makes the period much longer)
 Damping makes the swings smaller, but it hardly makes them slower. By @eq:dmp-shift the period grows only by the fraction $1/8Q^2$: 0.1 percent for $Q = 10$, and 3 percent even for $Q = 2$ (@sec:dmp-equation). Dry friction does not change the period at all, because each half swing is half a cycle of the free oscillator (@sec:dmp-friction-laws). The period grows by much only close to critical damping, where there are hardly any swings to time. In the lab of @sec:dmp-decay-lab the period in water is 80 percent longer than in air, but the cause is the buoyancy and the added mass of the water. The damping adds only about half a percent.
@@ -13,7 +13,7 @@ The drag of a fluid depends on the size, the shape and the speed of a body, not 
 :::
 
 ::: misconception mis:dmp-critical-strongest (Critical damping is the strongest damping)
-Critical damping is the border between the motions with and without swings, $\gamma = 2\omega_0$, not the most damping that is possible (@sec:dmp-regimes). An oscillator can have any damping above it. With more, it creeps back more slowly, at the rate $\omega_0^2/\gamma$ when $\gamma \gg \omega_0$, as @fig:dmp-return-time shows. The word "critical" means "at the border", as in the critical point of a liquid. What is special about critical damping is that it gives the fastest return to rest with no overshoot.
+Critical damping is the border between the motions with and without swings, $\gamma = 2\omega_0$, not the most damping that is possible (@sec:dmp-regimes). An oscillator can have any damping above it. With more, it creeps back more slowly, at the rate $\omega_0^2/\gamma$ when $\gamma \gg \omega_0$, as @fig:dmp-return-time shows. The word "critical" means "at the border", as in the [critical point]{.idx key="critical point of a liquid"} of a liquid. What is special about critical damping is that it gives the fastest return to rest with no overshoot.
 :::
 
 ::: misconception mis:dmp-same-amount (The amplitude falls by the same amount in each swing, in every system)

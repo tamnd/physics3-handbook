@@ -14,13 +14,13 @@ Here $v$ is the speed of the wave. For sound it is the measured speed of sound, 
 
 ## Plane waves and the wave vector {#sec:wsp-plane-waves}
 
-Choose a direction, the unit vector $\hat{\mathbf{n}}$, and a wave number $k$. Their product is the wave vector $\mathbf{k} = k\hat{\mathbf{n}}$. The wave
+Choose a direction, the unit vector $\hat{\mathbf{n}}$, and a wave number $k$. Their product is the [wave vector]{.idx} $\mathbf{k} = k\hat{\mathbf{n}}$. The wave
 
 $$ \psi = A\cos(\omega t - \mathbf{k}\cdot\mathbf{r}), \qquad \omega = v|\mathbf{k}|, $$ {#eq:wsp-plane-wave}
 
 is a plane wave. Each second derivative in space brings down a factor: $\partial^2\psi/\partial x^2 = -k_x^2\psi$, and the same for $y$ and $z$. So $\nabla^2\psi = -|\mathbf{k}|^2\psi$, while $\partial^2\psi/\partial t^2 = -\omega^2\psi$. The two sides of @eq:wsp-wave-3d are equal when $\omega = v|\mathbf{k}|$, the same relation as for a string.
 
-The value of $\psi$ depends on $\mathbf{r}$ only through $\mathbf{k}\cdot\mathbf{r}$, that is, through the part of $\mathbf{r}$ along $\hat{\mathbf{n}}$. So the points of one crest lie on a plane at right angles to $\mathbf{k}$, and the next crest is one wavelength $\lambda = 2\pi/|\mathbf{k}|$ farther along $\hat{\mathbf{n}}$. @fig:wsp-plane-wavefronts shows a cut through the crests. A surface on which the phase $\omega t - \mathbf{k}\cdot\mathbf{r}$ has one value is a wavefront. As $t$ grows, each wavefront moves along $\hat{\mathbf{n}}$ at the speed $v$. Along any line the wave is a wave on a string. Along $\hat{\mathbf{n}}$ the crests are $\lambda$ apart. Along another direction they are farther apart.
+The value of $\psi$ depends on $\mathbf{r}$ only through $\mathbf{k}\cdot\mathbf{r}$, that is, through the part of $\mathbf{r}$ along $\hat{\mathbf{n}}$. So the points of one crest lie on a plane at right angles to $\mathbf{k}$, and the next crest is one wavelength $\lambda = 2\pi/|\mathbf{k}|$ farther along $\hat{\mathbf{n}}$. @fig:wsp-plane-wavefronts shows a cut through the crests. A surface on which the phase $\omega t - \mathbf{k}\cdot\mathbf{r}$ has one value is a [wavefront]{.idx}. As $t$ grows, each wavefront moves along $\hat{\mathbf{n}}$ at the speed $v$. Along any line the wave is a wave on a string. Along $\hat{\mathbf{n}}$ the crests are $\lambda$ apart. Along another direction they are farther apart.
 
 ::: figure fig:wsp-plane-wavefronts {fig=m2-11-plane-wavefronts width=0.8}
 The crests of a plane wave are planes at right angles to $\mathbf{k}$, one wavelength apart. All points $P$ on one crest have the same part of $\mathbf{r}$ along $\mathbf{k}$, so they have the same phase. The grey crests show the wave a quarter period later: each crest has moved along $\mathbf{k}$.
@@ -95,7 +95,7 @@ A small speaker sends out the sound power $P = \qty{1.00}{W}$ evenly in all dire
 
 $$ I_1 = \frac{P}{4\pi r_1^2} = \qty{0.0796}{W/m^2}, \qquad I_2 = \frac{P}{4\pi r_2^2} = \qty{7.96e-4}{W/m^2}. $$
 
-*Check.* The distance is ten times larger, so the intensity is a hundred times smaller, and the amplitude of the pressure is ten times smaller. A sound of $\qty{1}{W}$ is loud: Volume M6 puts these intensities on the decibel scale. The faintest sound that the ear hears at $\qty{1}{kHz}$ has about $I_0 = \qty{1e-12}{W/m^2}$. If only the inverse square law acted, the speaker would reach this intensity only at $r = \sqrt{P/(4\pi I_0)} = \qty{282}{km}$. Nobody hears a speaker that far away, so something else must remove the sound. The next part says what.
+*Check.* The distance is ten times larger, so the intensity is a hundred times smaller, and the amplitude of the pressure is ten times smaller. A sound of $\qty{1}{W}$ is loud: Volume M6 puts these intensities on the [decibel]{.idx} scale. The [faintest sound that the ear hears]{.idx key="threshold of hearing"} at $\qty{1}{kHz}$ has about $I_0 = \qty{1e-12}{W/m^2}$. If only the inverse square law acted, the speaker would reach this intensity only at $r = \sqrt{P/(4\pi I_0)} = \qty{282}{km}$. Nobody hears a speaker that far away, so something else must remove the sound. The next part says what.
 :::
 
 ## The limits of the inverse square law {#sec:wsp-inverse-square-limits}
@@ -111,7 +111,7 @@ The intensity at the distance $r$ from a source of $\qty{1}{W}$, on scales of th
 - *Reflections.* A wall or the ground sends a part of the sound back. A speaker on hard ground sends its power into a half space, so $I = P/(2\pi r^2)$. In a room the sound reflects many times and fills the room nearly evenly. This reflected sound does not fall with $r$; its level depends on how much the walls absorb [@pierce2019]. In @fig:wsp-intensity-loglog the walls absorb as much as an open window of $\qty{75}{m^2}$. Beyond $\qty{1.2}{m}$ the reflected sound is louder than the direct sound, and a talker sounds equally loud everywhere in the room.
 - *Absorption.* The air turns a small part of the sound into heat on each metre of the path. Then $I = P e^{-\alpha r}/(4\pi r^2)$, and the absorption coefficient $\alpha$ grows quickly with the frequency. Here $\alpha$ is local to this chapter; it is not the angular acceleration of Volume M1. In air at $\qty{20}{°C}$ and a relative humidity of $\qty{50}{%}$, the standard values give $\alpha = \qty{1.07e-3}{m^{-1}}$ at $\qty{1}{kHz}$: half of the intensity is lost to heat in about $\qty{650}{m}$. At $\qty{8}{kHz}$, $\alpha = \qty{0.0242}{m^{-1}}$, and half is lost in $\qty{29}{m}$ [@iso1993]. This is why far thunder is a low rumble: its high notes do not arrive.
 
-So the inverse square law is the rule for the energy of a small source in open air, between the near field and the distance where absorption takes over. It also holds for the light of a star and for the radiation of a small antenna, as Volume E3 shows, for the same reason: the energy crosses each sphere.
+So the inverse square law is the rule for the energy of a small source in open air, between the [near field]{.idx} and the distance where absorption takes over. It also holds for the light of a star and for the radiation of a small antenna, as Volume E3 shows, for the same reason: the energy crosses each sphere.
 
 ::: check chk:wsp-plane-spherical
 1. A plane wave of sound has $\mathbf{k} = \qty{(0, 0, -20)}{rad/m}$. In which direction does it travel, and what is its wavelength?

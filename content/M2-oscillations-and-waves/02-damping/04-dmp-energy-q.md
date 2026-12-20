@@ -23,7 +23,7 @@ Lean checks the exact part of this derivation for any motion on a line that obey
 
 The energy falls at the rate $\gamma$, twice the rate $\gamma/2$ of the amplitude, because $E$ is proportional to the square of the amplitude. The time
 $$ \tau = \frac{1}{\gamma} $$ {#eq:dmp-tau}
-is the decay time of the energy: in the time $\tau$ the energy falls by the factor $e$. @fig:dmp-energy-log shows the exact energy on a logarithmic scale. It falls in steps, fast where the block moves fast and not at all at the turning points, where $\dot{x} = 0$. Averaged over the steps it follows the straight line of @eq:dmp-energy-decay.
+is the [decay time]{.idx key="decay time!of the energy"} of the energy: in the time $\tau$ the energy falls by the factor $e$. @fig:dmp-energy-log shows the exact energy on a logarithmic scale. It falls in steps, fast where the block moves fast and not at all at the turning points, where $\dot{x} = 0$. Averaged over the steps it follows the straight line of @eq:dmp-energy-decay.
 
 ::: figure fig:dmp-energy-log {fig=m2-02-energy-log width=1}
 The energy of a damped oscillator with $\gamma = \omega_0/10$, released from rest, on a logarithmic scale against $t/T_0$, with $T_0 = 2\pi/\omega_0$. The solid curve is the exact $E = \tfrac12 m\dot{x}^2 + \tfrac12 kx^2$. The dashed line is $E_0e^{-\gamma t}$. At $t = \tau = 1/\gamma = 1.59\,T_0$ the energy has fallen to $E_0/e$.
@@ -49,7 +49,7 @@ Second, measure the energy lost in one cycle. At the turning points $\dot{x} = 0
 $$ \frac{\Delta E}{E} = 1 - e^{-\gamma T_\mathrm{d}} \approx \gamma T_\mathrm{d} \approx \frac{2\pi\gamma}{\omega_0} = \frac{2\pi}{Q} . $$
 So for weak damping
 $$ Q \approx 2\pi\,\frac{E}{\Delta E} , $$ {#eq:dmp-q-energy}
-$2\pi$ times the energy stored over the energy lost in one cycle, @fig:dmp-q-slice. This form needs no drag constant. It gives $Q$ for any oscillator whose loss per cycle is small, whatever the loss is. The loss can be the internal friction of a string, the sound that a bell sends into the air, or the resistance of a circuit. The approximation keeps the first term of $e^{-u} \approx 1 - u$. The next term makes $2\pi E/\Delta E$ larger than $Q$ by about $\pi$, so the rule is good to about $\pi/Q$.
+$2\pi$ times the energy stored over the energy lost in one cycle, @fig:dmp-q-slice. This form needs no drag constant. It gives $Q$ for any oscillator whose loss per cycle is small, whatever the loss is. The loss can be the [internal friction]{.idx} of a string, the sound that a bell sends into the air, or the resistance of a circuit. The approximation keeps the first term of $e^{-u} \approx 1 - u$. The next term makes $2\pi E/\Delta E$ larger than $Q$ by about $\pi$, so the rule is good to about $\pi/Q$.
 
 ::: figure fig:dmp-q-slice {fig=m2-02-q-slice width=1 interactive=dmp-energy-loss}
 The energy at the start of each of eight cycles of an oscillator with $Q = 50$. The dark top of each bar is the energy lost in that cycle. The fraction is the same in every cycle, $\Delta E/E = 0.118$, close to $2\pi/Q = 0.126$.
@@ -85,7 +85,7 @@ The open G string of a guitar sounds at $\qty{196}{Hz}$. Take $Q = 1000$. How lo
 
 The damping rate is $\gamma = \omega_0/Q = 2\pi \times \qty{196}{Hz}/1000 = \qty{1.23}{1/s}$, so $\tau = \qty{0.812}{s}$, and the amplitude falls by the factor $e$ in $2\tau = \qty{1.62}{s}$. The energy falls by $10^6$ when $e^{-\gamma t} = 10^{-6}$:
 $$ t = \frac{\ln 10^6}{\gamma} = \frac{13.8}{\qty{1.23}{1/s}} = \qty{11.2}{s} , $$
-about 2200 cycles. A factor of $10^6$ in energy is a fall of 60 decibels, @fig:dmp-guitar-decay. The decibel, ten times the logarithm to base 10 of a ratio of powers, has its home in Volume M6. On a decibel scale an exponential decay is a straight line, falling here at 5.35 decibels per second.
+about 2200 cycles. A factor of $10^6$ in energy is a fall of 60 decibels, @fig:dmp-guitar-decay. The [decibel]{.idx}, ten times the logarithm to base 10 of a ratio of powers, has its home in Volume M6. On a decibel scale an exponential decay is a straight line, falling here at 5.35 decibels per second.
 :::
 
 ::: figure fig:dmp-guitar-decay {fig=m2-02-guitar-decay width=1}
@@ -93,7 +93,7 @@ A note at $\qty{196}{Hz}$ with $Q = 1000$. (a) The band between the envelopes of
 :::
 
 ::: example ex:dmp-quartz (A quartz tuning fork)
-The crystal of a quartz watch is a small tuning fork that vibrates at $\qty{32768}{Hz}$, which is $2^{15}$ cycles per second. In its sealed can, with no air, Friedt and Carry measured $Q \approx 10^4$; with the can opened, about $10^3$ [@friedt2007]. Find the decay time of the energy in vacuum, and the shift of the frequency by the damping in air.
+The crystal of a [quartz watch]{.idx key="quartz tuning fork"} is a small tuning fork that vibrates at $\qty{32768}{Hz}$, which is $2^{15}$ cycles per second. In its sealed can, with no air, [Friedt]{.idx key="Friedt, J.-M."} and [Carry]{.idx key="Carry, É."} measured $Q \approx 10^4$; with the can opened, about $10^3$ [@friedt2007]. Find the decay time of the energy in vacuum, and the shift of the frequency by the damping in air.
 
 In vacuum, $\gamma = \omega_0/Q = 2\pi \times \qty{32768}{Hz}/10^4 = \qty{20.6}{1/s}$, so $\tau = \qty{48.6}{ms}$. The amplitude falls to $e^{-\pi}$ in $Q$ cycles, $10^4/\qty{32768}{Hz} = \qty{0.305}{s}$. In air, with $f_0 = \qty{32768}{Hz}$ and $Q = 10^3$, @eq:dmp-shift gives the shift $f_0/8Q^2 = \qty{0.0041}{Hz}$. The measured frequency falls by $\qty{13}{Hz}$, to $\qty{32755}{Hz}$, when the can is opened [@friedt2007]. That is three thousand times more than the damping can explain. Friedt and Carry trace both changes to the viscous interaction of the prongs with the air [@friedt2007]. The air that moves with the prongs adds to their mass, and a heavier oscillator has a lower frequency.
 :::
@@ -116,12 +116,12 @@ In vacuum, $\gamma = \omega_0/Q = 2\pi \times \qty{32768}{Hz}/10^4 = \qty{20.6}{
 Quality factors of real oscillators on a logarithmic scale, from a door closer at critical damping to a superconducting cavity.
 :::
 
-The values span ten powers of ten. A car is tuned near $Q = 1$ so that it bounces only once. The mirrors of the Advanced LIGO gravitational wave detectors hang on fibres of fused silica, and each fibre vibrates like a violin string. Cumming and his colleagues measured $Q$ up to $2 \times 10^9$ for these modes [@cumming2020]. At $\qty{500}{Hz}$ such a $Q$ means an energy decay time $\tau = Q/\omega_0 = \qty{6.4e5}{s}$, more than a week. A high $Q$ crowds the thermal motion of each fibre into a narrow band of frequency round its modes, and leaves the other frequencies quieter. Chapter 3 shows why. The superconducting cavities built for the TESLA accelerator hold a microwave field at $\qty{1.3}{GHz}$ with $Q$ of at least $5 \times 10^9$ [@aune2000]. With no power fed in, a field in such a cavity would ring for $\tau = \qty{0.61}{s}$, almost a billion cycles.
+The values span ten powers of ten. A car is tuned near $Q = 1$ so that it bounces only once. The mirrors of the [Advanced LIGO]{.idx key="LIGO"} gravitational wave detectors hang on fibres of [fused silica]{.idx}, and each fibre vibrates like a violin string. [Cumming]{.idx key="Cumming, A. V."} and his colleagues measured $Q$ up to $2 \times 10^9$ for these modes [@cumming2020]. At $\qty{500}{Hz}$ such a $Q$ means an energy decay time $\tau = Q/\omega_0 = \qty{6.4e5}{s}$, more than a week. A high $Q$ crowds the thermal motion of each fibre into a narrow band of frequency round its modes, and leaves the other frequencies quieter. Chapter 3 shows why. The [superconducting cavities]{.idx key="superconducting cavity"} built for the [TESLA accelerator]{.idx} hold a microwave field at $\qty{1.3}{GHz}$ with $Q$ of at least $5 \times 10^9$ [@aune2000]. With no power fed in, a field in such a cavity would ring for $\tau = \qty{0.61}{s}$, almost a billion cycles.
 
 $Q$ belongs to the whole oscillator, not only to its material. The fork has one $Q$ in its can and another in air, and a string has one $Q$ on a guitar and another on a steel bar.
 
 ::: estimate est:dmp-clock (The energy that keeps a clock going)
-A tall case clock runs for 8 days while a weight of $\qty{4}{kg}$ sinks $\qty{1.2}{m}$, say. Its pendulum beats seconds, so its period is $T = \qty{2}{s}$ and its length $L = \const{g}T^2/4\pi^2 = \qty{0.994}{m}$. Take a bob of $\qty{1}{kg}$ swinging $3^\circ$ to each side. What $Q$ must the pendulum have at least?
+A [tall case clock]{.idx key="pendulum clock"} runs for 8 days while a weight of $\qty{4}{kg}$ sinks $\qty{1.2}{m}$, say. Its pendulum beats seconds, so its period is $T = \qty{2}{s}$ and its length $L = \const{g}T^2/4\pi^2 = \qty{0.994}{m}$. Take a bob of $\qty{1}{kg}$ swinging $3^\circ$ to each side. What $Q$ must the pendulum have at least?
 
 The weight gives the power $P = mgh/t = (\qty{4}{kg})\const{g}(\qty{1.2}{m})/(8 \times \qty{86400}{s}) = \qty{6.8e-5}{W}$, or $\qty{1.36e-4}{J}$ in each period of 2 s. With $m = \qty{1}{kg}$ and $L = \qty{0.994}{m}$, the pendulum holds $E = m\const{g}L(1 - \cos 3^\circ) = \qty{0.0134}{J}$. Some of the power goes to the friction of the gears, so the pendulum itself loses at most $\Delta E = \qty{1.36e-4}{J}$ per cycle, and by @eq:dmp-q-energy
 $$ Q \ge 2\pi\,\frac{\qty{0.0134}{J}}{\qty{1.36e-4}{J}} = 620 . $$

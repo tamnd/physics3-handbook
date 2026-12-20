@@ -1,12 +1,12 @@
 ---
 title: Các quan niệm sai
 source: content/M2-oscillations-and-waves/06-wave-equation/07-weq-misconceptions.md
-source_hash: "cc133643"
+source_hash: "d0f2a66c"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
 
-Năm ý tưởng sai về sóng trên một sợi dây là phổ biến, cả ở những sinh viên giải được các bài toán của chương này. Mỗi ý tưởng dưới đây đi kèm với bằng chứng chống lại nó.
+Năm [ý tưởng sai]{.idx key="quan niệm sai!về sóng trên một sợi dây"} về sóng trên một sợi dây là phổ biến, cả ở những sinh viên giải được các bài toán của chương này. Mỗi ý tưởng dưới đây đi kèm với bằng chứng chống lại nó.
 
 ::: misconception mis:weq-shake-harder (Rung mạnh hơn hay nhanh hơn thì xung đi nhanh hơn)
 Tốc độ của một xung là $\sqrt{F_\mathrm{T}/\mu}$, và cả độ cao lẫn bề rộng của xung đều không có mặt trong đó (@eq:weq-speed). Một cú rung nhanh tạo ra một xung hẹp, và một cú rung lớn tạo ra một xung cao, nhưng cả hai chuyển động với cùng một tốc độ trên cùng một sợi dây (@sec:weq-dalembert, @fig:weq-predict). Chỉ sợi dây quyết định tốc độ: kéo nó căng hơn, hoặc dùng một sợi dây nhẹ hơn. Bước 8 của @lab:weq-pulse-speed kiểm tra điều này. Quy tắc này chỉ sai với một cú gảy lớn đến mức lực căng tăng theo nó (@sec:weq-linearity).

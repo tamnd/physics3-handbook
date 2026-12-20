@@ -1,12 +1,12 @@
 ---
 title: Sóng nước
 source: content/M2-oscillations-and-waves/10-dispersion/04-dsp-water.md
-source_hash: "d0530607"
+source_hash: "7b61ea20"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
 
-Sóng trên mặt nước là loại sóng tán sắc quen thuộc nhất. Một đợt sóng lừng dài trên đại dương chạy nhanh hơn một con sóng ngắn do gió, và gợn sóng từ một giọt mưa lan ra theo cách mà sóng trên dây không bao giờ có. Có hai lực kéo một mặt nước bị nâng lên trở về phẳng: trọng lực, và sức căng mặt ngoài $\gamma_\mathrm{s}$ của nước. Trên nước có độ sâu $h$, sóng có số sóng $k$ có tần số góc
+Sóng trên mặt nước là loại sóng tán sắc quen thuộc nhất. Một đợt sóng lừng dài trên đại dương chạy nhanh hơn một con sóng ngắn do gió, và gợn sóng từ một giọt mưa lan ra theo cách mà sóng trên dây không bao giờ có. Có hai lực kéo một mặt nước bị nâng lên trở về phẳng: trọng lực, và [sức căng mặt ngoài]{.idx} $\gamma_\mathrm{s}$ của nước. Trên nước có độ sâu $h$, sóng có số sóng $k$ có tần số góc
 $$ \omega^2 = \left(g k + \frac{\gamma_\mathrm{s} k^3}{\rho}\right)\tanh(k h), $$ {#eq:dsp-water}
 trong đó $\rho$ là khối lượng riêng của nước và $g = \const{g}$ [@lighthill2001]. Ở đây ta phát biểu hệ thức này mà không chứng minh. Việc suy ra nó cần đến dòng chảy của nước bên dưới sóng, và tập M5 (Cơ học chất lưu) sẽ suy ra nó. Trong mục này ta dùng nó như một hệ thức tán sắc cho trước và đọc ra vật lí từ nó. Với nước ở $\qty{20}{°C}$ ta lấy $\gamma_\mathrm{s} = \qty{0.0728}{N/m}$ và $\rho = \qty{998}{kg/m^3}$.
 
@@ -21,7 +21,7 @@ $$ \omega^2 = g k + \frac{\gamma_\mathrm{s} k^3}{\rho} \qquad (kh \gg 1). $$ {#e
 Thừa số độ sâu $\tanh(kh)$ của @eq:dsp-water. Đường nét đứt là $kh$, dạng cho nước nông; đường chấm chấm là 1, dạng cho nước sâu. Điểm đánh dấu là $h = \lambda/2$.
 :::
 
-Với sóng dài trên nước nông, $kh \ll 1$, và $\tanh(kh) \approx kh$. Sóng dài có $k$ nhỏ, nên số hạng sức căng mặt ngoài cũng nhỏ. Khi đó $\omega^2 = g h k^2$, và
+Với sóng dài trên [nước nông]{.idx key="sóng nước!nước nông"}, $kh \ll 1$, và $\tanh(kh) \approx kh$. Sóng dài có $k$ nhỏ, nên số hạng sức căng mặt ngoài cũng nhỏ. Khi đó $\omega^2 = g h k^2$, và
 $$ \omega = \sqrt{g h}\,k, \qquad v_\mathrm{p} = v_\mathrm{g} = \sqrt{g h} \qquad (kh \ll 1). $$ {#eq:dsp-shallow}
 Đây là hệ thức $\omega = vk$ của Chương 6, không có tán sắc. Mọi sóng dài trên nước nông chạy cùng một tốc độ, và tốc độ đó chỉ phụ thuộc vào độ sâu. Tại $kh = 0{,}3$, tức $h = \lambda/21$, thừa số $\tanh(kh)/(kh)$ bằng $0{,}971$, nên tốc độ chỉ lệch khỏi $\sqrt{gh}$ 1,5 phần trăm. "Nông" là tuỳ theo sóng: đại dương là nước nông đối với một sóng dài hàng trăm kilômét.
 
@@ -51,7 +51,7 @@ Các loại sóng nước theo bước sóng và độ sâu. Dải tô đậm n�
 
 Ở nước sâu, @eq:dsp-water-deep có hai số hạng. Số hạng trọng lực $gk$ thắng thế khi $k$ nhỏ, còn số hạng sức căng mặt ngoài $\gamma_\mathrm{s}k^3/\rho$ thắng thế khi $k$ lớn. Chúng bằng nhau tại
 $$ k_\mathrm{c} = \sqrt{\frac{\rho g}{\gamma_\mathrm{s}}} = \qty{367}{rad/m}, \qquad \lambda_\mathrm{c} = 2\pi\sqrt{\frac{\gamma_\mathrm{s}}{\rho g}} = \qty{1.71}{cm}. $$ {#eq:dsp-crossover}
-Sóng dài hơn $\lambda_\mathrm{c}$ nhiều là sóng trọng lực, với $\omega^2 = gk$. **Sóng mao dẫn** là sóng nước ngắn hơn $\lambda_\mathrm{c}$ nhiều, nên chính sức căng mặt ngoài, chứ không phải trọng lực, kéo mặt nước trở lại. Với nó $\omega^2 = \gamma_\mathrm{s}k^3/\rho$. Những [gợn sóng]{.idx} nhỏ mà gió nhẹ tạo ra trên mặt ao, và các vòng tròn quanh một giọt nước rơi, là sóng mao dẫn. @fig:dsp-water-relation vẽ @eq:dsp-water trên thang logarit, ở đó mỗi giới hạn là một đường thẳng.
+Sóng dài hơn $\lambda_\mathrm{c}$ nhiều là [sóng trọng lực]{.idx key="sóng nước!sóng trọng lực"}, với $\omega^2 = gk$. **Sóng mao dẫn** là sóng nước ngắn hơn $\lambda_\mathrm{c}$ nhiều, nên chính sức căng mặt ngoài, chứ không phải trọng lực, kéo mặt nước trở lại. Với nó $\omega^2 = \gamma_\mathrm{s}k^3/\rho$. Những [gợn sóng]{.idx} nhỏ mà gió nhẹ tạo ra trên mặt ao, và các vòng tròn quanh một giọt nước rơi, là sóng mao dẫn. @fig:dsp-water-relation vẽ @eq:dsp-water trên thang logarit, ở đó mỗi giới hạn là một đường thẳng.
 
 ::: figure fig:dsp-water-relation {fig=m2-10-water-relation width=0.9 interactive=dsp-water-relation}
 @eq:dsp-water cho nước sâu $\qty{10}{m}$, trên thang logarit. Đường chấm chấm là dạng nước nông @eq:dsp-shallow, đường nét đứt là dạng nước sâu @eq:dsp-water-deep. Hệ số góc của đường cong là 1 với nước nông, $1/2$ với sóng trọng lực và $3/2$ với sóng mao dẫn.
@@ -84,7 +84,7 @@ $$ v_\mathrm{p} = \frac{\omega}{k} = \qty{15.6}{m/s}, \qquad v_\mathrm{g} = \fra
 
 ## Những sóng nước chậm nhất {#sec:dsp-min-speed}
 
-Vận tốc pha của sóng trọng lực giảm khi $k$ tăng, còn vận tốc pha của sóng mao dẫn thì tăng. Vì vậy vận tốc pha trên nước sâu có một giá trị nhỏ nhất ở giữa hai vùng. @fig:dsp-water-speeds vẽ cả hai vận tốc theo bước sóng.
+Vận tốc pha của sóng trọng lực giảm khi $k$ tăng, còn vận tốc pha của sóng mao dẫn thì tăng. Vì vậy vận tốc pha trên nước sâu có một [giá trị nhỏ nhất]{.idx key="vận tốc pha!nhỏ nhất, của sóng nước"} ở giữa hai vùng. @fig:dsp-water-speeds vẽ cả hai vận tốc theo bước sóng.
 
 ::: figure fig:dsp-water-speeds {fig=m2-10-water-speeds width=0.9}
 Vận tốc pha và vận tốc nhóm trên nước sâu, @eq:dsp-water-deep, theo bước sóng trên thang logarit. Vận tốc pha có giá trị nhỏ nhất tại $\lambda_\mathrm{c} = \qty{1.71}{cm}$, nơi hai đường cong cắt nhau.

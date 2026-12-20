@@ -1,7 +1,7 @@
 ---
 title: Dao động tử ở khắp nơi
 source: content/M2-oscillations-and-waves/01-harmonic-oscillator/05-sho-examples.md
-source_hash: "d0dc96e9"
+source_hash: "96199f9f"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Một **con lắc đơn** là một vật nhỏ và nặng treo trên một sợ
 
 Hai lực tác dụng lên quả nặng: lực căng $F_\mathrm{T}$ của sợi dây và trọng lượng $mg$ (@fig:sho-pendulum). Lực căng hướng dọc theo sợi dây, vuông góc với cung, nên nó không làm quả nặng nhanh lên dọc theo cung. Trọng lượng có thành phần $mg\sin\theta$ dọc theo cung, hướng về điểm thấp nhất. Định luật hai Newton dọc theo cung cho $m\ddot{s} = -mg\sin\theta$, hay
 $$ \ddot{\theta} = -\frac{g}{L}\sin\theta . $$ {#eq:sho-pendulum}
-Phương trình này không tuyến tính, vì có $\sin\theta$. Với các góc nhỏ $\sin\theta \approx \theta$, với sai số dưới 1 phần trăm cho các góc dưới $14^\circ$. Khi đó @eq:sho-pendulum trở thành @eq:sho với
+Phương trình này không tuyến tính, vì có $\sin\theta$. Với các [góc nhỏ]{.idx key="gần đúng góc nhỏ"} $\sin\theta \approx \theta$, với sai số dưới 1 phần trăm cho các góc dưới $14^\circ$. Khi đó @eq:sho-pendulum trở thành @eq:sho với
 $$ \omega_0 = \sqrt{\frac{g}{L}} , \qquad T_0 = 2\pi\sqrt{\frac{L}{g}} . $$ {#eq:sho-pendulum-period}
 Khối lượng triệt tiêu, vì cùng một khối lượng có mặt trong trọng lượng và trong $m\ddot{s}$. Chương 13 của M1 giải thích vì sao hai khối lượng này bằng nhau. Một con lắc dài \qty{0.994}{m} có $T_0 = \qty{2.000}{s}$: mỗi lần lắc từ bên này sang bên kia mất một giây.
 
@@ -35,7 +35,7 @@ Một con lắc dài \qty{1.000}{m} được thả từ $5^\circ$, rồi từ $6
 
 *Lời giải.* Chu kì cho góc nhỏ là $T_0 = 2\pi\sqrt{(\qty{1.000}{m})/\const{g}} = \qty{2.006}{s}$. Tại $5^\circ = \qty{0.0873}{rad}$, @eq:sho-pendulum-correction thêm $\theta_0^2/16 = 4{,}8 \times 10^{-4}$, nên $T = \qty{2.007}{s}$, dài hơn \qty{1}{ms}. Tại $60^\circ = \qty{1.047}{rad}$, chuỗi thêm $0{,}0685$ và cho $T = \qty{2.144}{s}$. Tích phân chính xác cho hệ số $1{,}0732$ và $T = \qty{2.153}{s}$, dài hơn $T_0$ 7 phần trăm.
 
-*Kiểm tra.* Tại $60^\circ$ chuỗi thấp hơn 0,4 phần trăm, vì các số hạng mà nó bỏ qua đều dương. Một đồng hồ quả lắc có biên độ gần $5^\circ$ mà biên độ thay đổi $0{,}1^\circ$ sẽ có chu kì thay đổi $\theta_0\,\Delta\theta_0/8 = 1{,}9 \times 10^{-5}$, tức là \qty{1.6}{s} trong một ngày. Vì lí do này, các thợ đồng hồ giữ cho biên độ nhỏ và không đổi.
+*Kiểm tra.* Tại $60^\circ$ chuỗi thấp hơn 0,4 phần trăm, vì các số hạng mà nó bỏ qua đều dương. Một [đồng hồ quả lắc]{.idx} có biên độ gần $5^\circ$ mà biên độ thay đổi $0{,}1^\circ$ sẽ có chu kì thay đổi $\theta_0\,\Delta\theta_0/8 = 1{,}9 \times 10^{-5}$, tức là \qty{1.6}{s} trong một ngày. Vì lí do này, các thợ đồng hồ giữ cho biên độ nhỏ và không đổi.
 :::
 
 ## Con lắc vật lí
@@ -48,9 +48,9 @@ Một **con lắc vật lí** là một vật rắn lắc quanh một trục n�
 
 Trọng lượng đặt tại khối tâm và có mômen lực $-mgd\sin\theta$ đối với trục. Theo @eq:tau-i-alpha của Chương 8 của M1, $I\ddot{\theta} = -mgd\sin\theta$. Với các góc nhỏ,
 $$ \omega_0 = \sqrt{\frac{mgd}{I}} , \qquad T = 2\pi\sqrt{\frac{I}{mgd}} . $$ {#eq:sho-physical-pendulum}
-Viết mômen quán tính đối với khối tâm là $mr_\mathrm{g}^2$, trong đó $r_\mathrm{g}$ là bán kính quán tính (@eq:radius-of-gyration). Định lí trục song song @eq:parallel-axis cho $I = m(r_\mathrm{g}^2 + d^2)$, và
+Viết mômen quán tính đối với khối tâm là $mr_\mathrm{g}^2$, trong đó $r_\mathrm{g}$ là [bán kính quán tính]{.idx} (@eq:radius-of-gyration). [Định lí trục song song]{.idx key="định lí trục song song"} @eq:parallel-axis cho $I = m(r_\mathrm{g}^2 + d^2)$, và
 $$ T = 2\pi\sqrt{\frac{d^2 + r_\mathrm{g}^2}{gd}} . $$
-Đây là công thức mà con lắc điện thoại của @lab:phone-pendulum-g đã dùng. Vật lắc như một con lắc đơn có chiều dài $d + r_\mathrm{g}^2/d$. Chiều dài này không đổi khi thay $d$ bằng $r_\mathrm{g}^2/d$. Vậy một vật treo ở phía bên kia khối tâm của nó, cách khối tâm một khoảng $r_\mathrm{g}^2/d$, lắc với cùng chu kì. Huygens đã tìm ra điều này năm 1673 [@huygens1986].
+Đây là công thức mà con lắc điện thoại của @lab:phone-pendulum-g đã dùng. Vật lắc như một con lắc đơn có chiều dài $d + r_\mathrm{g}^2/d$. Chiều dài này không đổi khi thay $d$ bằng $r_\mathrm{g}^2/d$. Vậy một vật treo ở phía bên kia khối tâm của nó, cách khối tâm một khoảng $r_\mathrm{g}^2/d$, lắc với cùng chu kì. [Huygens]{.idx key="Huygens, Christiaan"} đã tìm ra điều này năm 1673 [@huygens1986].
 
 ::: example ex:sho-ruler (Một cây thước trên một cái đinh)
 Một cây thước mét đồng chất treo trên một cái đinh qua một lỗ cách một đầu \qty{1}{cm}, nên $d = \qty{0.49}{m}$. Tìm chu kì của nó với các dao động nhỏ. Lỗ phải ở đâu để chu kì ngắn nhất?
@@ -64,7 +64,7 @@ Chiều dài $d + r_\mathrm{g}^2/d$ nhỏ nhất tại $d = r_\mathrm{g} = (\qty
 
 ## Một vật nổi
 
-Một cái chai có một ít cát bên trong nổi thẳng đứng trong nước. Ấn nó xuống một chút rồi thả ra: nó nhấp nhô. Coi cái chai là một hình trụ đáy phẳng có tiết diện $A_\mathrm{w}$, nổi cân bằng với độ sâu $h$ dưới nước (@fig:sho-floating). Theo nguyên lí Archimedes, nước đẩy lên bằng trọng lượng của phần nước mà vật chiếm chỗ. Khi cân bằng, lực đẩy này bằng trọng lượng, nên $m = \rho_\mathrm{w} A_\mathrm{w} h$, trong đó $\rho_\mathrm{w}$ là khối lượng riêng của nước. Ấn vật xuống thêm một đoạn $x$. Nó chiếm chỗ thêm thể tích $A_\mathrm{w}x$, và nước đẩy lên thêm một lực $\rho_\mathrm{w} g A_\mathrm{w} x$. Đây là một lực kéo về tuyến tính với $k = \rho_\mathrm{w} g A_\mathrm{w}$. Vậy
+Một cái chai có một ít cát bên trong [nổi thẳng đứng]{.idx key="vật nổi"} trong nước. Ấn nó xuống một chút rồi thả ra: nó nhấp nhô. Coi cái chai là một hình trụ đáy phẳng có tiết diện $A_\mathrm{w}$, nổi cân bằng với độ sâu $h$ dưới nước (@fig:sho-floating). Theo [nguyên lí Archimedes]{.idx}, nước đẩy lên bằng trọng lượng của phần nước mà vật chiếm chỗ. Khi cân bằng, lực đẩy này bằng trọng lượng, nên $m = \rho_\mathrm{w} A_\mathrm{w} h$, trong đó $\rho_\mathrm{w}$ là khối lượng riêng của nước. Ấn vật xuống thêm một đoạn $x$. Nó chiếm chỗ thêm thể tích $A_\mathrm{w}x$, và nước đẩy lên thêm một lực $\rho_\mathrm{w} g A_\mathrm{w} x$. Đây là một lực kéo về tuyến tính với $k = \rho_\mathrm{w} g A_\mathrm{w}$. Vậy
 $$ \omega_0^2 = \frac{k}{m} = \frac{\rho_\mathrm{w} g A_\mathrm{w}}{\rho_\mathrm{w} A_\mathrm{w} h} = \frac{g}{h} , \qquad T = 2\pi\sqrt{\frac{h}{g}} . $$ {#eq:sho-floating}
 Vật nhấp nhô như một con lắc có chiều dài bằng độ sâu của nó trong nước. Một cái chai có \qty{10}{cm} chiều dài dưới nước nhấp nhô với $T = \qty{0.63}{s}$. Mô hình bỏ qua phần nước chuyển động cùng vật và các sóng mà vật tạo ra. Cả hai làm chu kì thực dài hơn một chút, và các sóng mang năng lượng của nó đi.
 
@@ -85,20 +85,20 @@ $$ T = 2\pi\sqrt{\frac{\pi R}{4g}} = 2\pi\sqrt{\frac{\pi \times \qty{0.15}{m}}{4
 
 Thổi ngang qua miệng một cái chai rỗng, nó phát ra một nốt trầm. Không khí trong cổ chai chuyển động ra vào như một cái nút. Không khí trong thân chai đóng vai trò lò xo của nó (@fig:sho-bottle). Gọi tiết diện của cổ chai là $A_\mathrm{n}$ và chiều dài là $\ell$, và thể tích của chai là $V$. Cái nút có khối lượng $m = \rho A_\mathrm{n}\ell$, trong đó $\rho$ là khối lượng riêng của không khí. Khi cái nút đi vào chai một đoạn $x$, thể tích của không khí bên trong giảm $A_\mathrm{n}x$. Sự nén diễn ra nhanh, nên không khí không có thời gian trao đổi nhiệt với thuỷ tinh. Khi đó áp suất tăng $\Delta p = \gamma p_0 A_\mathrm{n}x/V$, trong đó $p_0$ là áp suất của không khí và $\gamma = 1{,}40$ với không khí; tập sách về nhiệt động lực học dẫn ra quy tắc này. Áp suất tăng thêm đẩy cái nút ra với lực $A_\mathrm{n}\Delta p$, nên $k = \gamma p_0 A_\mathrm{n}^2/V$, và
 $$ \omega_0^2 = \frac{k}{m} = \frac{\gamma p_0}{\rho}\,\frac{A_\mathrm{n}}{V\ell} = v^2\,\frac{A_\mathrm{n}}{V\ell} . $$ {#eq:sho-bottle}
-Ở đây $v = \sqrt{\gamma p_0/\rho}$ là tốc độ âm trong không khí, mà Tập M6 dẫn ra. Giá trị đo được của nó là \qty{343}{m/s} ở \qty{20}{°C}.
+Ở đây $v = \sqrt{\gamma p_0/\rho}$ là [tốc độ âm]{.idx} trong không khí, mà Tập M6 dẫn ra. Giá trị đo được của nó là \qty{343}{m/s} ở \qty{20}{°C}.
 
 ::: figure fig:sho-bottle {fig=m2-01-bottle width=1}
 (a) Một cái chai như một dao động tử: nút không khí trong cổ chai là khối lượng, và không khí trong thân chai là lò xo. (b) Cùng dao động tử đó vẽ như một vật trên một lò xo.
 :::
 
-Với một chai rượu vang \qty{750}{mL} có cổ chai bán kính \qty{0.95}{cm} và dài \qty{8}{cm}, lấy $\ell = \qty{9.6}{cm}$. Cái nút dài hơn cổ chai một chút, vì một ít không khí bên ngoài mỗi đầu chuyển động cùng nó. Khi đó @eq:sho-bottle cho $\omega_0 = (\qty{343}{m/s})\sqrt{(\qty{2.84e-4}{m^2})/((\qty{7.5e-4}{m^3})(\qty{0.096}{m}))} = \qty{681}{rad/s}$, và $f = \qty{108}{Hz}$. Rót nước vào chai, nốt nhạc cao lên, vì $V$ nhỏ đi. Một cái chai dùng theo cách này là một bộ cộng hưởng Helmholtz.
+Với một chai rượu vang \qty{750}{mL} có cổ chai bán kính \qty{0.95}{cm} và dài \qty{8}{cm}, lấy $\ell = \qty{9.6}{cm}$. Cái nút dài hơn cổ chai một chút, vì một ít không khí bên ngoài mỗi đầu chuyển động cùng nó. Khi đó @eq:sho-bottle cho $\omega_0 = (\qty{343}{m/s})\sqrt{(\qty{2.84e-4}{m^2})/((\qty{7.5e-4}{m^3})(\qty{0.096}{m}))} = \qty{681}{rad/s}$, và $f = \qty{108}{Hz}$. Rót nước vào chai, nốt nhạc cao lên, vì $V$ nhỏ đi. Một cái chai dùng theo cách này là một [bộ cộng hưởng Helmholtz]{.idx}.
 
 ## Hai nguyên tử
 
-Các nguyên tử của một phân tử nằm ở đáy của một giếng thế năng. Chương 6 của M1 đã tìm dao động của hai nguyên tử argon trong giếng Lennard-Jones (@ex:lennard-jones-frequency), với khối lượng rút gọn của Chương 7 của M1 (@eq:reduced-mass). Cùng phương pháp này dùng được cho mọi phân tử hai nguyên tử, với độ cong của giếng thế làm độ cứng.
+Các nguyên tử của một phân tử nằm ở đáy của một giếng thế năng. Chương 6 của M1 đã tìm dao động của hai nguyên tử argon trong [giếng Lennard-Jones]{.idx key="thế Lennard-Jones"} (@ex:lennard-jones-frequency), với [khối lượng rút gọn]{.idx} của Chương 7 của M1 (@eq:reduced-mass). Cùng phương pháp này dùng được cho mọi phân tử hai nguyên tử, với độ cong của giếng thế làm độ cứng.
 
 ::: example ex:sho-hcl (Dao động của một phân tử HCl)
-Một phân tử hiđrô clorua là một nguyên tử hiđrô \qty{1.0078}{u} liên kết với một nguyên tử clo \qty{34.969}{u}. Phổ hồng ngoại của phân tử cho thấy giếng thế của nó có độ cong $k = \qty{516}{N/m}$ tại đáy [@huber1979]. Tìm tần số góc của các dao động nhỏ, và bước sóng của ánh sáng có cùng tần số.
+Một phân tử [hiđrô clorua]{.idx} là một nguyên tử hiđrô \qty{1.0078}{u} liên kết với một nguyên tử clo \qty{34.969}{u}. [Phổ hồng ngoại]{.idx key="phổ hồng ngoại"} của phân tử cho thấy giếng thế của nó có độ cong $k = \qty{516}{N/m}$ tại đáy [@huber1979]. Tìm tần số góc của các dao động nhỏ, và bước sóng của ánh sáng có cùng tần số.
 
 *Lời giải.* Khoảng cách giữa hai nguyên tử thay đổi như một vật có khối lượng rút gọn $\mu = m_1 m_2/(m_1 + m_2) = (\qty{1.0078}{u})(\qty{34.969}{u})/(\qty{35.977}{u}) = \qty{0.97956}{u} = \qty{1.6266e-27}{kg}$. Vậy
 $$ \omega_0 = \sqrt{\frac{k}{\mu}} = \sqrt{\frac{\qty{516}{N/m}}{\qty{1.6266e-27}{kg}}} = \qty{5.63e14}{rad/s} , \qquad f = \frac{\omega_0}{2\pi} = \qty{8.96e13}{Hz} . $$
@@ -113,7 +113,7 @@ Thế năng của hai nguyên tử HCl theo khoảng cách giữa chúng. Đư�
 
 ## Một mạch điện
 
-Chương 11 của E1 tìm ra cùng phương trình cho một mạch gồm một cuộn cảm và một tụ điện. Điện tích trên tụ điện tuân theo một phương trình có dạng @eq:sho. Độ tự cảm của cuộn cảm đóng vai trò của khối lượng, và nghịch đảo của điện dung đóng vai trò của độ cứng. Vậy điện tích dao động, năng lượng chuyển qua lại giữa tụ điện và cuộn cảm, và mọi kết quả của chương này đều đúng cho mạch đó.
+Chương 11 của E1 tìm ra cùng phương trình cho một [mạch gồm một cuộn cảm và một tụ điện]{.idx key="mạch LC"}. Điện tích trên tụ điện tuân theo một phương trình có dạng @eq:sho. Độ tự cảm của cuộn cảm đóng vai trò của khối lượng, và nghịch đảo của điện dung đóng vai trò của độ cứng. Vậy điện tích dao động, năng lượng chuyển qua lại giữa tụ điện và cuộn cảm, và mọi kết quả của chương này đều đúng cho mạch đó.
 
 | Hệ | Toạ độ | Quán tính | Độ cứng | $\omega_0^2$ |
 | --- | --- | --- | --- | --- |

@@ -1,7 +1,7 @@
 ---
 title: Các phương trình của hai dao động tử liên kết
 source: content/M2-oscillations-and-waves/04-coupled-oscillators/01-cpl-equations.md
-source_hash: "00645669"
+source_hash: "4b8a6904"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -11,9 +11,9 @@ Chương 1 đã nghiên cứu một vật nặng gắn vào một lò xo. Phươ
 ## Hai vật và ba lò xo
 
 ::: model mod:cpl-two-masses (Hai vật và ba lò xo)
-Hai vật khối lượng $m$ chuyển động trên một đường ray thẳng nằm ngang giữa hai bức tường cố định (@fig:cpl-three-springs). Một lò xo hằng số $k$ nối mỗi vật với bức tường của nó, và một lò xo hằng số $k_\mathrm{c}$, lò xo liên kết, nối hai vật với nhau. Ở vị trí cân bằng, không lò xo nào kéo một vật. Các giả thiết là:
+Hai vật khối lượng $m$ chuyển động trên một đường ray thẳng nằm ngang giữa hai bức tường cố định (@fig:cpl-three-springs). Một lò xo hằng số $k$ nối mỗi vật với bức tường của nó, và một lò xo hằng số $k_\mathrm{c}$, [lò xo liên kết]{.idx}, nối hai vật với nhau. Ở vị trí cân bằng, không lò xo nào kéo một vật. Các giả thiết là:
 
-- mỗi lò xo tuân theo định luật Hooke (@eq:hooke) với các độ giãn trong chuyển động;
+- mỗi lò xo tuân theo [định luật Hooke]{.idx} (@eq:hooke) với các độ giãn trong chuyển động;
 - các lò xo không có khối lượng, và không có ma sát và lực cản;
 - các vật chỉ chuyển động dọc theo đường ray, nên một tọa độ cho vị trí của mỗi vật.
 :::
@@ -22,7 +22,7 @@ Hai vật khối lượng $m$ chuyển động trên một đường ray thẳng
 (a) Hai vật khối lượng $m$ giữa hai bức tường, nối với nhau bằng ba lò xo. Hai lò xo ngoài có hằng số $k$, và lò xo giữa có hằng số $k_\mathrm{c}$. Các độ dời $x_1$ và $x_2$ được đo từ vị trí cân bằng, cả hai dương về bên phải. (b) Các lực nằm ngang tác dụng lên mỗi vật khi $x_2 > x_1 > 0$. Lò xo giữa bị giãn một đoạn $x_2 - x_1$, và nó kéo hai vật lại gần nhau.
 :::
 
-Gọi $x_1$ và $x_2$ là độ dời của hai vật khỏi vị trí cân bằng của chúng, cả hai dương về bên phải. Lò xo trái bị giãn một đoạn $x_1$, và nó kéo vật 1 về bên trái với lực $-kx_1$. Lò xo giữa bị giãn một đoạn $x_2 - x_1$. Nó kéo vật 1 về bên phải với lực $k_\mathrm{c}(x_2 - x_1)$, và kéo vật 2 về bên trái với lực có cùng độ lớn (định luật III Newton). Lò xo phải bị nén một đoạn $x_2$, và nó đẩy vật 2 về bên trái với lực $-kx_2$. Vậy định luật II Newton cho mỗi vật cho
+Gọi $x_1$ và $x_2$ là độ dời của hai vật khỏi vị trí cân bằng của chúng, cả hai dương về bên phải. Lò xo trái bị giãn một đoạn $x_1$, và nó kéo vật 1 về bên trái với lực $-kx_1$. Lò xo giữa bị giãn một đoạn $x_2 - x_1$. Nó kéo vật 1 về bên phải với lực $k_\mathrm{c}(x_2 - x_1)$, và kéo vật 2 về bên trái với lực có cùng độ lớn ([định luật III Newton]{.idx key="định luật 3 Newton"}). Lò xo phải bị nén một đoạn $x_2$, và nó đẩy vật 2 về bên trái với lực $-kx_2$. Vậy định luật II Newton cho mỗi vật cho
 $$ m\ddot x_1 = -kx_1 + k_\mathrm{c}(x_2 - x_1), \qquad m\ddot x_2 = -kx_2 - k_\mathrm{c}(x_2 - x_1). $$ {#eq:cpl-equations}
 
 Đây là các phương trình chuyển động của hệ. Gia tốc của vật 1 phụ thuộc vào $x_2$, và gia tốc của vật 2 phụ thuộc vào $x_1$, qua các số hạng chứa $k_\mathrm{c}$. Khi $k_\mathrm{c} = 0$, mỗi phương trình lại là @eq:oscillator, và mỗi vật dao động với $\omega_0 = \sqrt{k/m}$, dù vật kia làm gì.
@@ -44,7 +44,7 @@ Khi đó hai con lắc giống nhau nối bằng một lò xo yếu hằng số 
 Ba cặp liên kết có cùng các phương trình. (a) Hai con lắc nối với nhau bằng một lò xo yếu. (b) Hai chai treo bằng chỉ trên một sợi dây chùng: khi một chai lắc, nó kéo sợi dây, và sợi dây kéo sợi chỉ kia sang ngang. (c) Mô hình chung của cả hai: hai vật, với một lò xo ngoài $k = mg/L$ cho mỗi con lắc và một lò xo liên kết $k_\mathrm{c}$.
 :::
 
-Trong mọi trường hợp của @fig:cpl-spring-pendulums, liên kết là yếu khi $k_\mathrm{c} \ll k$. Khi đó, trong một lần lắc, mỗi dao động tử chuyển động gần như khi nó ở một mình, và liên kết chỉ có tác dụng qua nhiều lần lắc. Các chai trong phần mở đầu có liên kết yếu. Các vật trong các ví dụ sau có liên kết mạnh hơn, để các hiệu ứng dễ thấy trên đồ thị.
+Trong mọi trường hợp của @fig:cpl-spring-pendulums, liên kết là yếu khi $k_\mathrm{c} \ll k$. Khi đó, trong một lần lắc, mỗi dao động tử chuyển động gần như khi nó ở một mình, và liên kết chỉ có tác dụng qua nhiều lần lắc. Các chai trong phần mở đầu có [liên kết yếu]{.idx key="liên kết!yếu"}. Các vật trong các ví dụ sau có liên kết mạnh hơn, để các hiệu ứng dễ thấy trên đồ thị.
 
 ::: check chk:cpl-pendulum-k
 Một quả nặng \qty{0.30}{kg} treo trên một sợi chỉ dài \qty{0.80}{m}. Tìm hằng số lò xo $mg/L$ của con lắc này với dao động nhỏ, và tần số góc của nó.

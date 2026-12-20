@@ -1,7 +1,7 @@
 ---
 title: Những định luật ma sát khác
 source: content/M2-oscillations-and-waves/02-damping/05-dmp-friction-laws.md
-source_hash: "e3ec6fc4"
+source_hash: "8b71e863"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Lực cản $-b\dot{x}$ của @sec:dmp-equation lấy đi cùng một tỉ lệ 
 
 ## Ma sát khô
 
-Đặt vật của @fig:dmp-dashpot-fbd lên một mặt bàn không nhẵn, và bỏ bộ giảm chấn đi. Khi vật trượt, mặt bàn đẩy nó bằng lực ma sát trượt của M1, Chương 4, một lực có độ lớn $F_\mathrm{f} = \mu_k mg$ ngược chiều vận tốc. Độ lớn của nó không phụ thuộc tốc độ, chỉ chiều của nó phụ thuộc chiều chuyển động. Sự mất năng lượng kiểu này gọi là **ma sát khô**, hay ma sát Coulomb. Ta lấy hệ số ma sát nghỉ bằng $\mu_k$, để vật đứng yên ở bất cứ chỗ nào lò xo kéo nó bằng một lực nhỏ hơn $F_\mathrm{f}$.
+Đặt vật của @fig:dmp-dashpot-fbd lên một mặt bàn không nhẵn, và bỏ bộ giảm chấn đi. Khi vật trượt, mặt bàn đẩy nó bằng [lực ma sát trượt]{.idx key="ma sát!trượt"} của M1, Chương 4, một lực có độ lớn $F_\mathrm{f} = \mu_k mg$ ngược chiều vận tốc. Độ lớn của nó không phụ thuộc tốc độ, chỉ chiều của nó phụ thuộc chiều chuyển động. Sự mất năng lượng kiểu này gọi là **ma sát khô**, hay [ma sát Coulomb]{.idx key="ma sát!Coulomb"}. Ta lấy hệ số ma sát nghỉ bằng $\mu_k$, để vật đứng yên ở bất cứ chỗ nào lò xo kéo nó bằng một lực nhỏ hơn $F_\mathrm{f}$.
 
 ::: derivation der:dmp-coulomb (Sự tắt dần khi có ma sát khô)
 Cho vật bắt đầu đứng yên ở $x = A_0$, bên phải vị trí cân bằng, với $kA_0 > F_\mathrm{f}$. Vật chuyển động sang trái, nên lực ma sát hướng sang phải, và định luật II Newton có dạng
@@ -65,7 +65,7 @@ Ba lực lấy năng lượng của một chu kì tỉ lệ với những lũy t
 
 Quy tắc đằng sau bảng này là tổng quát. Nếu năng lượng mất trong một chu kì tăng theo $A^p$, thì phần năng lượng mất trong một chu kì tăng theo $A^{p-2}$, và $Q = 2\pi E/\Delta E$ biến thiên theo $A^{2-p}$. Chỉ lực cản bậc nhất, $p = 2$, cho một $Q$ không phụ thuộc biên độ. Với ma sát khô, lần đưa lớn có $Q$ lớn hơn, còn với lực cản bậc hai thì lần đưa lớn có $Q$ nhỏ hơn. Với vật của @ex:dmp-coulomb-block, $2\pi E/\Delta E = \pi A/4x_\mathrm{f}$ bằng 16 lúc đầu và chỉ bằng 3 khi biên độ là \qty{2}{cm}. Vậy một giá trị $Q$ duy nhất chỉ mô tả một bản ghi tắt dần khi sự mất năng lượng là bậc nhất, hoặc trong một khoảng biên độ đủ hẹp để $Q$ gần như không đổi.
 
-Đây là phép thử mà @sec:dmp-decay đã hứa. @fig:dmp-friction-kinds cho thấy ba sự tắt dần từ cùng một điểm xuất phát. Đo biên độ của mỗi lần đưa, và vẽ $A$, $\ln A$ và $1/A$ theo thời gian. Đồ thị nào là đường thẳng thì gọi tên lực, như @fig:dmp-friction-tests cho thấy. Ở một dao động tử thật, hai hoặc ba lực cùng tác dụng, và khi đó không đồ thị nào là đường thẳng. Lelas và Pezer cho đường bao khi cả ba loại lực yếu cùng tác dụng [@lelas2025]. Ở bậc nhất, tốc độ tắt dần là một tổng, $\mathrm{d}A/\mathrm{d}t = -2F_\mathrm{f}\omega_0/\pi k - \gamma A/2 - \kappa A^2$. Mỗi số hạng thắng thế trong một khoảng khác nhau: lực cản bậc hai ở biên độ lớn, lực cản bậc nhất ở khoảng giữa và ma sát khô ở cuối. Bài thực hành trong @sec:dmp-decay-lab dùng tổng này.
+Đây là phép thử mà @sec:dmp-decay đã hứa. @fig:dmp-friction-kinds cho thấy ba sự tắt dần từ cùng một điểm xuất phát. Đo biên độ của mỗi lần đưa, và vẽ $A$, $\ln A$ và $1/A$ theo thời gian. Đồ thị nào là đường thẳng thì gọi tên lực, như @fig:dmp-friction-tests cho thấy. Ở một dao động tử thật, hai hoặc ba lực cùng tác dụng, và khi đó không đồ thị nào là đường thẳng. [Lelas]{.idx key="Lelas, K."} và [Pezer]{.idx key="Pezer, R."} cho đường bao khi cả ba loại lực yếu cùng tác dụng [@lelas2025]. Ở bậc nhất, tốc độ tắt dần là một tổng, $\mathrm{d}A/\mathrm{d}t = -2F_\mathrm{f}\omega_0/\pi k - \gamma A/2 - \kappa A^2$. Mỗi số hạng thắng thế trong một khoảng khác nhau: lực cản bậc hai ở biên độ lớn, lực cản bậc nhất ở khoảng giữa và ma sát khô ở cuối. Bài thực hành trong @sec:dmp-decay-lab dùng tổng này.
 
 ::: figure fig:dmp-friction-kinds {fig=m2-02-friction-kinds width=1 interactive=dmp-friction-kinds}
 Cùng một dao động tử, $T = \qty{1}{s}$, được thả không vận tốc đầu ở $x_0$ dưới ba loại ma sát. Mỗi loại được chọn để lúc đầu biên độ giảm cùng một tốc độ, $0{,}1\,x_0$ mỗi giây. (a) Ma sát khô: một đường bao thẳng, và chuyển động dừng lại sau khoảng \qty{10}{s}. (b) Lực cản bậc nhất: một đường bao hàm mũ. (c) Lực cản bậc hai: một đường bao lúc đầu giảm nhanh rồi mỗi lúc một chậm hơn. Trong hình động, người đọc chọn lực và độ mạnh của nó.
@@ -76,7 +76,7 @@ Các điểm quay đầu của @fig:dmp-friction-kinds, mỗi nửa lần dao đ
 :::
 
 ::: simulation sim:dmp-damped (Một dao động tử tắt dần) {sim=damped}
-Chương trình tích phân phương trình chuyển động bằng phương pháp Runge-Kutta bậc 4, với 1000 bước trong mỗi chu kì, từ trạng thái nghỉ ở $x_0$. Nó được kiểm tra với các nghiệm chính xác trong ba chế độ của @sec:dmp-regimes. Nó cũng cho lại đúng số chu kì $\sqrt{Q^2 - 1/4}$ mà sau đó biên độ giảm đi $e^{-\pi}$ lần, và các điểm quay đầu khi có ma sát khô, mỗi điểm gần tâm hơn điểm trước $2x_\mathrm{f}$. Bạn chọn $\gamma/\omega_0$, vị trí ban đầu, ma sát khô và lực cản bậc hai, và bạn thấy ba đường bao của mục này.
+Chương trình tích phân phương trình chuyển động bằng [phương pháp Runge-Kutta]{.idx} bậc 4, với 1000 bước trong mỗi chu kì, từ trạng thái nghỉ ở $x_0$. Nó được kiểm tra với các nghiệm chính xác trong ba chế độ của @sec:dmp-regimes. Nó cũng cho lại đúng số chu kì $\sqrt{Q^2 - 1/4}$ mà sau đó biên độ giảm đi $e^{-\pi}$ lần, và các điểm quay đầu khi có ma sát khô, mỗi điểm gần tâm hơn điểm trước $2x_\mathrm{f}$. Bạn chọn $\gamma/\omega_0$, vị trí ban đầu, ma sát khô và lực cản bậc hai, và bạn thấy ba đường bao của mục này.
 :::
 
 ::: check chk:dmp-friction-laws

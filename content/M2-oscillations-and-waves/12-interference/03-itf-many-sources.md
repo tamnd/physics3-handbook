@@ -2,7 +2,7 @@
 title: Many sources
 ---
 
-Two sources give broad loud and quiet regions. Many sources in a line give something new: a narrow beam. Column speakers in a hall, the antennas of a radar and the base stations of a mobile phone network all use this effect. This section adds the waves of $N$ sources with the rotating arrows of Chapter 1. The arrows form a polygon, and the polygon gives one formula for the intensity in every direction. The same formula shows how a phase step between the sources turns the beam without any moving part.
+Two sources give broad loud and quiet regions. Many sources in a line give something new: a narrow beam. [Column speakers]{.idx key="speaker!column"} in a hall, the antennas of a [radar]{.idx key="radar!phased array"} and the base stations of a mobile phone network all use this effect. This section adds the waves of $N$ sources with the rotating arrows of Chapter 1. The arrows form a polygon, and the polygon gives one formula for the intensity in every direction. The same formula shows how a phase step between the sources turns the beam without any moving part.
 
 ## N sources in a line {#sec:itf-many-line}
 
@@ -99,9 +99,9 @@ $$ \sin\theta_0 = \frac{\phi_0}{k d} . $$ {#eq:itf-steer}
 
 The beam turns toward the end of the line whose sources are the most delayed. In that direction their paths are shorter, so their late waves catch up with the others. A delay of $\phi_0$ in phase is a delay $\Delta t = \phi_0/\omega$ in time. With @eq:itf-steer, $\Delta t = d\sin\theta_0/v$: the time that the wave needs to travel the extra path $d\sin\theta_0$. @fig:itf-phased-array shows the same result with wavefronts. Each source sends its spherical wave a little later than the one below it. So the wavefront that touches all the waves is tilted, and it moves in the direction $\theta_0$.
 
-A line of sources whose beam is turned by phase steps or time delays is a **phased array**. A computer can change the delays at any time, so the beam can jump from one direction to another. Radar stations use phased arrays to follow many aircraft at the same time. The base stations of 5G mobile networks use them to send a separate beam to each phone. Flat antennas for satellite internet use them to follow satellites that cross the sky, with no motor. The probes of medical ultrasound steer and focus sound in the body in the same way.
+A line of sources whose beam is turned by phase steps or time delays is a **phased array**. A computer can change the delays at any time, so the beam can jump from one direction to another. Radar stations use phased arrays to follow many aircraft at the same time. The base stations of [5G]{.idx key="5G network"} mobile networks use them to send a separate beam to each phone. Flat antennas for [satellite internet]{.idx} use them to follow satellites that cross the sky, with no motor. The probes of [medical ultrasound]{.idx key="ultrasound, medical"} steer and focus sound in the body in the same way.
 
-Steering has a limit. The array also has main peaks where $\phi = \pm 2\pi$. For a beam steered to $\theta_0 > 0$ the nearest one is at $\phi = -2\pi$, that is at $\sin\theta = \sin\theta_0 - \lambda/d$. It is a second beam, a grating lobe, as strong as the main beam. It does not appear when $\sin\theta_0 - \lambda/d < -1$, that is when
+Steering has a limit. The array also has main peaks where $\phi = \pm 2\pi$. For a beam steered to $\theta_0 > 0$ the nearest one is at $\phi = -2\pi$, that is at $\sin\theta = \sin\theta_0 - \lambda/d$. It is a second beam, a [grating lobe]{.idx}, as strong as the main beam. It does not appear when $\sin\theta_0 - \lambda/d < -1$, that is when
 
 $$ d < \frac{\lambda}{1 + \sin\theta_0} . $$ {#eq:itf-grating}
 

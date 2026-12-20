@@ -15,7 +15,7 @@ $$ x_1 = -x_2 = A\cos(\omega_2 t - \varphi_2), \qquad \omega_2 = \sqrt{\frac{k +
 The same result comes from @eq:cpl-equations. Put $x_2 = -x_1$ in the first equation: $m\ddot x_1 = -kx_1 - 2k_\mathrm{c}x_1$. The second equation then gives the same thing with the opposite sign. Mode 2 has the higher frequency, because the coupling spring adds to the restoring force on each block. @fig:cpl-mode-arrows draws the two modes.
 
 ::: definition def:cpl-normal-mode (Normal mode)
-A **normal mode** of a system of coupled oscillators is a motion in which every part oscillates with the same angular frequency and the same phase constant, up to a sign. The ratio of the displacements stays constant during the motion. The angular frequency $\omega_n$ of mode $n$ is the normal frequency of that mode.
+A **normal mode** of a system of coupled oscillators is a motion in which every part oscillates with the same angular frequency and the same phase constant, up to a sign. The ratio of the displacements stays constant during the motion. The angular frequency $\omega_n$ of mode $n$ is the [normal frequency]{.idx} of that mode.
 :::
 
 ::: figure fig:cpl-mode-arrows {fig=m2-04-mode-arrows width=1}
@@ -75,13 +75,13 @@ Both blocks start at rest. Which of these starts gives a pure normal mode? For t
 
 ## The plane of the two displacements
 
-A motion of the two blocks is a path of the point $(x_1, x_2)$ in a plane, the configuration space of the system. In this plane, mode 1 moves the point on the line $x_2 = x_1$, and mode 2 moves it on the line $x_2 = -x_1$. These two lines are the axes of the normal coordinates. They are the axes $x_1$ and $x_2$ turned by $45^\circ$ (@fig:cpl-normal-axes). The distance of the point along the axis of mode 1 is $(x_1 + x_2)/\sqrt2 = q_1/\sqrt2$. So the normal coordinates are the coordinates along the turned axes, multiplied by $\sqrt2$.
+A motion of the two blocks is a path of the point $(x_1, x_2)$ in a plane, the [configuration space]{.idx} of the system. In this plane, mode 1 moves the point on the line $x_2 = x_1$, and mode 2 moves it on the line $x_2 = -x_1$. These two lines are the axes of the normal coordinates. They are the axes $x_1$ and $x_2$ turned by $45^\circ$ (@fig:cpl-normal-axes). The distance of the point along the axis of mode 1 is $(x_1 + x_2)/\sqrt2 = q_1/\sqrt2$. So the normal coordinates are the coordinates along the turned axes, multiplied by $\sqrt2$.
 
 ::: figure fig:cpl-normal-axes {fig=m2-04-normal-axes width=0.8}
 The plane of the displacements $x_1$ and $x_2$. The axes of the normal coordinates are the two diagonals. A point $P$ has the coordinates $(x_1, x_2)$ on the first axes, and $(q_1/\sqrt2, q_2/\sqrt2)$ on the turned axes.
 :::
 
-@fig:cpl-config-space draws the path of the point for the start of the last example. The point moves on a curve that fills a square with its sides along the diagonals. Along the axis of mode 1 it oscillates with $\omega_1$, and along the axis of mode 2 with $\omega_2$. The curve is a Lissajous figure. It never closes on itself, unless $\omega_2/\omega_1$ is a ratio of whole numbers.
+@fig:cpl-config-space draws the path of the point for the start of the last example. The point moves on a curve that fills a square with its sides along the diagonals. Along the axis of mode 1 it oscillates with $\omega_1$, and along the axis of mode 2 with $\omega_2$. The curve is a [Lissajous figure]{.idx}. It never closes on itself, unless $\omega_2/\omega_1$ is a ratio of whole numbers.
 
 ::: figure fig:cpl-config-space {fig=m2-04-config-space width=1 interactive=cpl-config-space}
 The path of the point $(x_1, x_2)$ for the blocks of @ex:cpl-modes, when block 1 starts at \qty{2}{cm} and block 2 at zero, both at rest. (a) The first \qty{1.7}{s}: the point leaves the axis $x_1$ and turns toward the axis $x_2$. (b) The first \qty{20}{s}: the path fills the square $|q_1| \le \qty{2}{cm}$, $|q_2| \le \qty{2}{cm}$, with its corners on the axes.

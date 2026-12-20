@@ -1,12 +1,12 @@
 ---
 title: Từ chuỗi hạt đến sợi dây
 source: content/M2-oscillations-and-waves/06-wave-equation/01-weq-continuum.md
-source_hash: "28919255"
+source_hash: "2f28ecac"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
 
-Một sợi dây là một chuỗi hạt có khoảng cách quá nhỏ để nhìn thấy. Mục này lấy phương trình của chuỗi từ Chương 5 và cho khoảng cách tiến tới không. Phương trình của từng hạt trở thành một phương trình cho cả sợi dây, và hệ thức tán sắc của chuỗi trở thành một đường thẳng.
+Một sợi dây là một chuỗi hạt có khoảng cách quá nhỏ để nhìn thấy. Mục này lấy phương trình của chuỗi từ Chương 5 và cho khoảng cách tiến tới không. Phương trình của từng hạt trở thành một phương trình cho cả sợi dây, và [hệ thức tán sắc]{.idx} của chuỗi trở thành một đường thẳng.
 
 ## Chuỗi hạt với khoảng cách nhỏ
 
@@ -14,7 +14,7 @@ Chương 5 đã nghiên cứu một chuỗi hạt khối lượng $m$, cách nha
 $$ m\,\frac{\mathrm{d}^2 y_j}{\mathrm{d}t^2} = \kappa\,(y_{j+1} - y_j) - \kappa\,(y_j - y_{j-1}) = \kappa\,(y_{j+1} - 2y_j + y_{j-1}) . $$ {#eq:weq-chain}
 Cùng phương trình đó đúng cho các hạt buộc trên một sợi dây nhẹ có lực căng $F_\mathrm{T}$, với các chuyển động nhỏ sang bên. Đoạn dây từ hạt $j$ tới hạt $j+1$ kéo hạt $j$ theo phương của chính đoạn dây đó. Với độ dốc nhỏ, phần sang bên của lực kéo là $F_\mathrm{T}$ nhân với độ dốc $(y_{j+1} - y_j)/a$. Vậy mỗi đoạn dây tác dụng như một liên kết với $\kappa = F_\mathrm{T}/a$.
 
-Bây giờ hãy làm cho các hạt nhỏ hơn và gần nhau hơn, như trong @fig:weq-chain-limit. Giữ nguyên chiều dài $L$ của sợi dây và tổng khối lượng $M$ của nó. Với $N$ hạt, mỗi hạt có khối lượng $m = M/N$, và khoảng cách vào khoảng $a = L/N$. Hai tổ hợp không đổi khi $N$ tăng. Một là mật độ khối lượng dài
+Bây giờ hãy làm cho các hạt nhỏ hơn và gần nhau hơn, như trong @fig:weq-chain-limit. Giữ nguyên chiều dài $L$ của sợi dây và tổng khối lượng $M$ của nó. Với $N$ hạt, mỗi hạt có khối lượng $m = M/N$, và khoảng cách vào khoảng $a = L/N$. Hai tổ hợp không đổi khi $N$ tăng. Một là [mật độ khối lượng dài]{.idx}
 $$ \mu = \frac{m}{a} , $$
 tính bằng kilôgam trên mét. Tổ hợp kia là tích $\kappa a$. Với sợi dây xâu hạt, $\kappa a = F_\mathrm{T}$, tức là lực căng, không đổi khi ta thêm hạt. Với một lò xo cắt thành $N$ phần, mỗi phần cứng gấp $N$ lần cả lò xo, nên một lần nữa $\kappa a$ không đổi (@sec:weq-string trở lại điều này). Các hạt nhẹ đi, các liên kết cứng thêm, và khoảng cách tiến tới không. Giới hạn của một chuỗi trong đó $m$ và $a$ tiến tới không với $m/a$ và $\kappa a$ cố định là **giới hạn liên tục**.
 
@@ -24,7 +24,7 @@ Các sợi dây xâu hạt với 8, 16 và 48 hạt trên cùng một chiều d�
 
 ## Sai phân bậc hai trở thành đạo hàm bậc hai
 
-Giả sử các độ dịch chuyển của các hạt nằm trên một đường cong trơn $y(x)$ tại một thời điểm, sao cho $y_j = y(ja)$. Vế phải của @eq:weq-chain chứa sai phân bậc hai $y_{j+1} - 2y_j + y_{j-1}$ của ba hạt cạnh nhau. Chương 1 của M1 đã gặp cùng tổ hợp này theo thời gian: sai phân bậc hai của ba vị trí, chia cho $\Delta t^2$, cho gia tốc (@eq:second-difference). Ở đây bước là theo không gian. Chuỗi Taylor của $y$ quanh $x = ja$ cho
+Giả sử các độ dịch chuyển của các hạt nằm trên một đường cong trơn $y(x)$ tại một thời điểm, sao cho $y_j = y(ja)$. Vế phải của @eq:weq-chain chứa [sai phân bậc hai]{.idx} $y_{j+1} - 2y_j + y_{j-1}$ của ba hạt cạnh nhau. Chương 1 của M1 đã gặp cùng tổ hợp này theo thời gian: sai phân bậc hai của ba vị trí, chia cho $\Delta t^2$, cho gia tốc (@eq:second-difference). Ở đây bước là theo không gian. [Chuỗi Taylor]{.idx key="chuỗi Taylor"} của $y$ quanh $x = ja$ cho
 $$ y(x \pm a) = y(x) \pm a\,y'(x) + \frac{a^2}{2}\,y''(x) \pm \frac{a^3}{6}\,y'''(x) + \frac{a^4}{24}\,y''''(x) \pm \dots $$
 Cộng hai chuỗi và trừ đi $2y(x)$. Các số hạng lẻ triệt tiêu, và
 $$ y_{j+1} - 2y_j + y_{j-1} = a^2\,y''(x) + \frac{a^4}{12}\,y''''(x) + \dots $$ {#eq:weq-second-difference}
@@ -40,7 +40,7 @@ Vậy hợp lực kéo $\kappa(y_{j+1} - 2y_j + y_{j-1})$ của hai liên kết 
 
 ## Phương trình sóng
 
-Độ dịch chuyển của một sợi dây phụ thuộc vào hai biến: vị trí $x$ dọc theo dây và thời gian $t$. Ta viết nó là $y(x, t)$. Tốc độ biến thiên của nó theo $t$ tại một $x$ cố định là đạo hàm riêng $\partial y/\partial t$ (math3:N2). Đó là vận tốc sang bên của đoạn dây tại $x$, và $\partial^2 y/\partial t^2$ là gia tốc của đoạn đó. Tốc độ biến thiên theo $x$ tại một $t$ cố định là $\partial y/\partial x$, độ dốc của sợi dây trong một ảnh chụp tức thời. Khi đó $\partial^2 y/\partial x^2$ đo độ cong của dây.
+Độ dịch chuyển của một sợi dây phụ thuộc vào hai biến: vị trí $x$ dọc theo dây và thời gian $t$. Ta viết nó là $y(x, t)$. Tốc độ biến thiên của nó theo $t$ tại một $x$ cố định là [đạo hàm riêng]{.idx} $\partial y/\partial t$ (math3:N2). Đó là vận tốc sang bên của đoạn dây tại $x$, và $\partial^2 y/\partial t^2$ là gia tốc của đoạn đó. Tốc độ biến thiên theo $x$ tại một $t$ cố định là $\partial y/\partial x$, độ dốc của sợi dây trong một ảnh chụp tức thời. Khi đó $\partial^2 y/\partial x^2$ đo độ cong của dây.
 
 ::: derivation der:weq-continuum (Từ chuỗi hạt đến phương trình sóng)
 Viết @eq:weq-chain cho hạt tại $x = ja$, với $y_j(t) = y(x, t)$. Gia tốc của nó là $\partial^2 y/\partial t^2$, và theo @eq:weq-second-difference, sai phân bậc hai bằng $a^2\,\partial^2 y/\partial x^2$ cộng các số hạng chứa $a^4$ và bậc cao hơn. Chia cả hai vế cho $a$:
@@ -72,14 +72,14 @@ trong đó bước cuối dùng $\sin u \approx u - u^3/6$ với $u$ nhỏ. Són
 (a) Hệ thức tán sắc của các chuỗi có khoảng cách $a$, $a/2$ và $a/4$ và cùng $v$, mỗi đường tới hết miền của nó, và đường thẳng $\omega = vk$ của sợi dây (nét đứt). (b) Tốc độ $\omega/k$ của một sóng điều hoà trên một chuỗi, tính theo phần của $v$, theo $a/\lambda$. Hãy nhìn đường cong rời khỏi 1 chậm thế nào.
 :::
 
-Một xung là tổng của các sóng điều hoà có nhiều bước sóng (Chương 9 chỉ ra cách làm). Trên một chuỗi, các sóng ngắn trong nó chuyển động chậm hơn các sóng dài, nên xung thay đổi hình dạng khi nó chạy. @fig:weq-chain-pulse cho thấy kết quả. Trên chuỗi thưa, xung thấp đi và để lại một dãy gợn sóng ngắn phía sau. Trên chuỗi dày, nó gần như giống trên sợi dây. Chương 10 nghiên cứu sự lan rộng này, được gọi là tán sắc.
+Một xung là tổng của các sóng điều hoà có nhiều bước sóng (Chương 9 chỉ ra cách làm). Trên một chuỗi, các sóng ngắn trong nó chuyển động chậm hơn các sóng dài, nên xung thay đổi hình dạng khi nó chạy. @fig:weq-chain-pulse cho thấy kết quả. Trên chuỗi thưa, xung thấp đi và để lại một dãy gợn sóng ngắn phía sau. Trên chuỗi dày, nó gần như giống trên sợi dây. Chương 10 nghiên cứu sự lan rộng này, được gọi là [tán sắc]{.idx}.
 
 ::: figure fig:weq-chain-pulse {fig=m2-06-chain-pulse width=1}
 Một xung trơn có nửa bề rộng $w$ sau khi nó đi được quãng đường $10w$, trên một chuỗi thưa có khoảng cách $a = w$ và trên một chuỗi dày có $a = w/4$, tính từng hạt một từ @eq:weq-chain. Đường cong nét đứt là cùng xung đó trên một sợi dây. Hãy so sánh độ cao của mỗi xung với đường cong nét đứt, và nhìn phía sau xung trên chuỗi thưa.
 :::
 
 ::: simulation sim:weq-chain (Các mode của một chuỗi N hạt) {sim=chain}
-Chương trình `sims/M2/chain` tìm các mode chuẩn của một chuỗi $N$ hạt có hai đầu cố định. Nó lấy các trị riêng của ma trận của chuỗi bằng các phép quay Jacobi, và nó khớp với công thức chính xác của Chương 5 tới $3 \times 10^{-14}$ của $\sqrt{\kappa/m}$. Một sợi dây có cùng chiều dài $L = (N + 1)a$, cùng khối lượng và cùng lực căng có các mode $\omega_n = n\pi v/L$ (Chương 8 suy ra chúng). Với mode 1, tỉ số của chuỗi so với sợi dây là 0,97450 với $N = 3$, 0,99660 với $N = 10$ và 0,99984 với $N = 50$. Với mode 3, nó là 0,78421, 0,96969 và 0,99858. Hình dạng các mode của chuỗi là các hình sin của sợi dây, lấy tại các hạt.
+Chương trình `sims/M2/chain` tìm các mode chuẩn của một chuỗi $N$ hạt có hai đầu cố định. Nó lấy các trị riêng của ma trận của chuỗi bằng các [phép quay Jacobi]{.idx key="phép quay Jacobi"}, và nó khớp với công thức chính xác của Chương 5 tới $3 \times 10^{-14}$ của $\sqrt{\kappa/m}$. Một sợi dây có cùng chiều dài $L = (N + 1)a$, cùng khối lượng và cùng lực căng có các mode $\omega_n = n\pi v/L$ (Chương 8 suy ra chúng). Với mode 1, tỉ số của chuỗi so với sợi dây là 0,97450 với $N = 3$, 0,99660 với $N = 10$ và 0,99984 với $N = 50$. Với mode 3, nó là 0,78421, 0,96969 và 0,99858. Hình dạng các mode của chuỗi là các hình sin của sợi dây, lấy tại các hạt.
 :::
 
 @fig:weq-chain-sim vẽ các số này. Mode $n$ có $n$ nửa bước sóng trên sợi dây, nên $ka = n\pi/(N + 1)$, và @eq:weq-chain-speed dự đoán tỉ số $1 - (n\pi/(N + 1))^2/24$. Với $N = 10$ và $n = 1$, nó bằng $1 - (\pi/11)^2/24 = 0{,}99660$, giá trị của chương trình. Mode 3 có số sóng gấp ba, nên phần thiếu hụt của nó lớn gấp chín lần. Chuỗi hạt là một sợi dây đối với các mode dài của nó. Các mode ngắn của nó không bao giờ đạt tới sợi dây: mode cao nhất của một chuỗi ở gần $2\sqrt{\kappa/m}$, trong khi một sợi dây có các mode với mọi tần số.

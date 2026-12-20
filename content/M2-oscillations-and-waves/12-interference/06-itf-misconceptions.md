@@ -2,12 +2,12 @@
 title: Misconceptions
 ---
 
-Each block below states a common wrong idea, says why it seems right, and gives the physics that replaces it.
+Each block below states a common [wrong idea]{.idx key="misconceptions!about interference"}, says why it seems right, and gives the physics that replaces it.
 
 ::: misconception mis:itf-energy-destroyed (At a quiet spot the energy is destroyed)
 *The idea.* Two waves meet at a quiet spot and cancel. The energy of the two waves at that spot is gone, so interference destroys energy.
 
-*Why it seems right.* At the quiet spot the air does not move, and air that does not move has no energy of sound. Headphones that cancel noise also seem to remove sound.
+*Why it seems right.* At the quiet spot the air does not move, and air that does not move has no energy of sound. [Headphones that cancel noise]{.idx key="noise-cancelling headphones"} also seem to remove sound.
 
 *The physics.* Interference moves energy from one place to another, and it does not destroy it. On a loud line the intensity is $4I_1$, twice the sum of the two sources, as @sec:itf-energy shows. The mean of $4I_1\cos^2(\phi/2)$ over a full cycle of $\phi$ is $2I_1$, so over a region with many loud and quiet lines the intensities of the two sources add. @fig:itf-far-intensity shows the loud peaks that take the energy of the quiet directions. When the sources are closer than about a wavelength, the sum over all directions can differ from $2I_1$. Then each source pushes against the pressure of the other, and the power that the sources give out changes, as @exr:itf-energy-sphere shows. The energy is still conserved, because the amplifier then gives out more or less power. A headphone that cancels noise makes a quiet place only in the small space at your ear, and does not remove the sound from the room.
 :::

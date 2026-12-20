@@ -36,13 +36,13 @@ The units check: $(\mathrm{m/s})/\mathrm{m} = \mathrm{1/s}$. Each antinode swing
 
 The rope on the door handle makes its standing wave by itself, with one source. Chapter 7 found that a wave on a string reflects at a fixed end, upside down and with the same amplitude. So the incident wave and the reflected wave are two waves of the same amplitude that move in opposite directions, which is the situation of @eq:stw-standing. Put the fixed end at $x = 0$, and let the incident wave $A\cos(\omega t + kx)$ come in from the right. The end does not move, so the reflected wave must cancel the incident wave at $x = 0$ at every time. It is $-A\cos(\omega t - kx)$, and the sum is
 $$ y = A\cos(\omega t + kx) - A\cos(\omega t - kx) = -2A\sin(kx)\sin(\omega t) . $$ {#eq:stw-standing-fixed}
-This is again a standing wave, now with a node at the fixed end, at $x = 0$, and further nodes at $x = \lambda/2, \lambda, \dots$. @fig:stw-fixed-end shows the two waves and their sum. A free end, such as a light ring that slides on a smooth pole, reflects a wave the right way up, and then @eq:stw-standing applies with an antinode at the end.
+This is again a standing wave, now with a node at the [fixed end]{.idx key="string!fixed end"}, at $x = 0$, and further nodes at $x = \lambda/2, \lambda, \dots$. @fig:stw-fixed-end shows the two waves and their sum. A [free end]{.idx key="string!free end"}, such as a light ring that slides on a smooth pole, reflects a wave the right way up, and then @eq:stw-standing applies with an antinode at the end.
 
 ::: figure fig:stw-fixed-end {fig=m2-08-fixed-end width=0.9}
 A wave (accent) comes in from the right toward a string tied to a wall at $x = 0$, and its reflection (grey dashed) moves away from the wall, upside down. Their sum (ink) is zero at the wall at every time. Look at where the other zeros of the sum are.
 :::
 
-The end does not have to reflect all of the wave. When it takes up part of the energy, the reflected wave is smaller than the incident wave. Then the sum is a standing wave plus a small travelling wave, and the points of smallest motion still move a little. The ratio of the largest to the smallest amplitude along the string measures how much of the wave the end reflects. Engineers use this ratio to test a cable or a horn.
+The end does not have to reflect all of the wave. When it takes up part of the energy, the [reflected wave]{.idx key="wave!reflected"} is smaller than the incident wave. Then the sum is a standing wave plus a small travelling wave, and the points of smallest motion still move a little. The [ratio of the largest to the smallest amplitude]{.idx key="standing wave ratio"} along the string measures how much of the wave the end reflects. Engineers use this ratio to test a cable or a horn.
 
 ## The energy of a standing wave {#sec:stw-energy}
 

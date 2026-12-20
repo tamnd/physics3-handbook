@@ -10,7 +10,7 @@ Two waves give an endless chain of groups. A real pulse is one group: a short bu
 A **wave packet** is a wave whose amplitude is large only in a limited region of space. It is a sum of harmonic waves with wave numbers in a band around a central wave number $k_0$.
 :::
 
-The simplest packet to compute has the shape of a bell curve, a Gaussian. At $t = 0$, with the peak height $y_0$, it is
+The simplest packet to compute has the shape of a bell curve, a [Gaussian]{.idx key="wave packet!Gaussian"}. At $t = 0$, with the peak height $y_0$, it is
 $$ y(x, 0) = y_0e^{-x^2/w^2}\cos(k_0x). $$ {#eq:dsp-gauss-packet}
 The cosine is the carrier, with the wavelength $2\pi/k_0$. The Gaussian factor is the envelope. Its peak is at $x = 0$, and at $x = \pm w$ it has fallen to $1/e = 0.37$ of its peak value. So $w$ is the half-width of the envelope at the level $1/e$. This book uses this width for every packet.
 
@@ -36,7 +36,7 @@ The whole question of this section is what @eq:dsp-packet does as $t$ grows.
 
 ## The peak moves at the group velocity {#sec:dsp-packet-peak}
 
-The amplitudes are large only for $k$ near $k_0$. Near $k_0$ write the dispersion relation as a Taylor series (math3:N1):
+The amplitudes are large only for $k$ near $k_0$. Near $k_0$ write the dispersion relation as a [Taylor series]{.idx} (math3:N1):
 $$ \omega(k) \approx \omega(k_0) + v_\mathrm{g}\,(k - k_0) + \tfrac{1}{2}\,\omega''\,(k - k_0)^2, $$ {#eq:dsp-taylor}
 where $v_\mathrm{g}$ and $\omega'' = \mathrm{d}^2\omega/\mathrm{d}k^2$ are taken at $k_0$. @fig:dsp-taylor shows the curve and its first two approximations.
 

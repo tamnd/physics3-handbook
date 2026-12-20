@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: hai con lắc liên kết"
 source: content/M2-oscillations-and-waves/04-coupled-oscillators/06-cpl-coupled-pendulums.md
-source_hash: "fe7cd301"
+source_hash: "6a77629e"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -23,14 +23,14 @@ Trong mode 1, $u_1 = u_2$, và phần giữa không kéo. Sự cân bằng của
 $$ \omega_1 = \sqrt{\frac{g}{L + h}}, \qquad \omega_2 = \sqrt{\frac{g}{L + hd/D}}, \qquad \varepsilon = \frac{\omega_2^2 - \omega_1^2}{2\omega_1^2} = \frac{(D - d)\,h}{2(LD + hd)} . $$ {#eq:cpl-lab-modes}
 :::
 
-Công thức cuối suy ra từ $k = m\omega_1^2$ và $k + 2k_\mathrm{c} = m\omega_2^2$. Khối lượng của các chai bị triệt tiêu: một chai nặng hơn kéo sợi dây căng hơn theo cùng một hệ số. Độ chùng $h$ quyết định liên kết. Một sợi dây căng, với $h$ nhỏ, cho liên kết yếu, và một sợi dây không chùng thì không cho liên kết nào, vì các nút buộc của nó không thể chuyển động. Dời hai nút buộc ra xa nhau làm $D - d$ nhỏ đi, và trên một sợi dây có chiều dài cố định nó cũng làm $h$ nhỏ đi, nên liên kết giảm nhanh. Mô hình bỏ qua khối lượng của sợi dây, kích thước của các chai và lực cản của không khí. Các kí hiệu $u_1$, $u_2$, $H$, $D$, $d$, $h$ và $S$ chỉ dùng trong bài thực hành này.
+Công thức cuối suy ra từ $k = m\omega_1^2$ và $k + 2k_\mathrm{c} = m\omega_2^2$. Khối lượng của các chai bị triệt tiêu: một chai nặng hơn kéo sợi dây căng hơn theo cùng một hệ số. [Độ chùng]{.idx key="độ chùng của sợi dây"} $h$ quyết định liên kết. Một sợi dây căng, với $h$ nhỏ, cho liên kết yếu, và một sợi dây không chùng thì không cho liên kết nào, vì các nút buộc của nó không thể chuyển động. Dời hai nút buộc ra xa nhau làm $D - d$ nhỏ đi, và trên một sợi dây có chiều dài cố định nó cũng làm $h$ nhỏ đi, nên liên kết giảm nhanh. Mô hình bỏ qua khối lượng của sợi dây, kích thước của các chai và lực cản của không khí. Các kí hiệu $u_1$, $u_2$, $H$, $D$, $d$, $h$ và $S$ chỉ dùng trong bài thực hành này.
 
 Với một sợi dây không giãn, độ chùng suy ra từ các chiều dài. Gọi $S$ là chiều dài của sợi dây giữa hai chỗ buộc. Mỗi đoạn ngoài của sợi dây dài $(S - d)/2$ và trải ngang $(D - d)/2$, nên $h = \sqrt{((S - d)/2)^2 - ((D - d)/2)^2}$. Với lần đo của @fig:cpl-lab-setup, với $L = \qty{0.50}{m}$, $D = \qty{1.20}{m}$, $S = \qty{1.22}{m}$ và $d = \qty{0.50}{m}$, công thức này cho $h = \sqrt{0.36^2 - 0.35^2}\ \mathrm{m} = \qty{8.43}{cm}$. Với $g = \qty{9.81}{m/s^2}$, @eq:cpl-lab-modes khi đó cho $\omega_1 = \qty{4.098}{rad/s}$, $\omega_2 = \qty{4.282}{rad/s}$ và $\varepsilon = 0.046$. @eq:cpl-beat-period cho $T_\mathrm{b} = \qty{34.1}{s}$, khoảng 23 dao động.
 
 ::: lab lab:cpl-coupled-pendulums (Hai con lắc liên kết) {kind=home kit=phone}
 *Mục tiêu.* Đo tần số của hai mode chuẩn và chu kì phách của hai cái chai trên một sợi dây, với năm khoảng cách $d$ giữa hai sợi chỉ. So sánh chu kì phách với $2\pi/(\omega_2 - \omega_1)$ từ các mode và với mô hình @eq:cpl-lab-modes.
 
-*Dụng cụ.* Hai chai nhựa \qty{0.5}{L} có nắp, đổ đầy nước tới miệng để không có không khí chuyển động bên trong. Một cân nhà bếp. Khoảng \qty{1.6}{m} dây bện chịu được \qty{20}{kg} trở lên, và \qty{1.5}{m} chỉ chắc hoặc dây câu cá. Hai chiếc ghế có lưng cao bằng nhau, gần \qty{1}{m}, và một chồng sách ít nhất \qty{5}{kg} cho mỗi mặt ghế. Một thước dây. Một cái thước hoặc một cái que dài khoảng \qty{60}{cm}. Một điện thoại quay phim 30 khung hình mỗi giây, và một cái giá hoặc một chồng sách để đặt nó. Chương trình miễn phí Tracker trên máy tính, hoặc một trình xem video chạy được từng khung hình. Một túi \qty{5}{kg}, chẳng hạn túi gạo, để thử sợi dây.
+*Dụng cụ.* Hai chai nhựa \qty{0.5}{L} có nắp, đổ đầy nước tới miệng để không có không khí chuyển động bên trong. Một [cân nhà bếp]{.idx}. Khoảng \qty{1.6}{m} dây bện chịu được \qty{20}{kg} trở lên, và \qty{1.5}{m} chỉ chắc hoặc dây câu cá. Hai chiếc ghế có lưng cao bằng nhau, gần \qty{1}{m}, và một chồng sách ít nhất \qty{5}{kg} cho mỗi mặt ghế. Một thước dây. Một cái thước hoặc một cái que dài khoảng \qty{60}{cm}. Một điện thoại quay phim 30 khung hình mỗi giây, và một cái giá hoặc một chồng sách để đặt nó. Chương trình miễn phí [Tracker]{.idx} trên máy tính, hoặc một trình xem video chạy được từng khung hình. Một túi \qty{5}{kg}, chẳng hạn túi gạo, để thử sợi dây.
 
 *Bố trí.*
 
@@ -38,7 +38,7 @@ Với một sợi dây không giãn, độ chùng suy ra từ các chiều dài.
 2. Đặt hai chiếc ghế quay lưng vào nhau, với thanh trên cùng của hai lưng ghế cách nhau \qty{1.20}{m}, và đặt sách lên mặt ghế. Sợi dây kéo mỗi ghế vào trong với lực tới \qty{26}{N}, bằng trọng lượng của \qty{2.6}{kg}.
 3. Buộc sợi dây vào hai thanh trên cùng, sao cho đoạn dây giữa hai chỗ buộc dài hơn khoảng cách $D$ của chúng khoảng \qty{2}{cm}. Đo $D$ giữa hai nút buộc trên hai thanh.
 4. Treo túi \qty{5}{kg} vào giữa sợi dây trong một phút, rồi kiểm tra các nút buộc và hai chiếc ghế. Tháo túi ra.
-5. Buộc một sợi chỉ vào cổ mỗi chai. Buộc đầu kia vào sợi dây bằng nút thòng lọng kép, một nút trượt dọc theo sợi dây khi bạn đẩy nó và giữ chắc dưới trọng lượng của chai.
+5. Buộc một sợi chỉ vào cổ mỗi chai. Buộc đầu kia vào sợi dây bằng [nút thòng lọng kép]{.idx}, một nút trượt dọc theo sợi dây khi bạn đẩy nó và giữ chắc dưới trọng lượng của chai.
 6. Làm cho chiều dài $L$ từ sợi dây tới giữa mỗi chai bằng \qty{0.50}{m}. Hai chiều dài phải khác nhau không quá \qty{2}{mm}. Một chênh lệch \qty{1}{cm} làm hai chai lệch tần số 1 phần trăm, bằng liên kết yếu nhất, và khi đó năng lượng không còn truyền hết (@sec:cpl-examples).
 7. Đặt điện thoại trên giá cách giữa sợi dây khoảng \qty{1.5}{m}, ở độ cao của các chai. Nó phải nhìn sợi dây nghiêng khoảng $45^\circ$ và thấy cả hai chai cạnh nhau, như trong @fig:cpl-lab-setup (b). Các thời gian không cần thang đo, nên góc nhìn không quan trọng.
 
@@ -65,7 +65,7 @@ Chặn cả hai chiếc ghế bằng sách trước khi bạn buộc sợi dây,
 
 ## Các số đọc
 
-*Số đọc mô phỏng.* Bảng cho các số đọc mô phỏng của năm lần đo, không phải một phép đo. Chương trình của bộ dữ liệu `cpl-coupled-pendulums` tính chúng từ @eq:cpl-lab-modes, với $L = \qty{0.50}{m}$, $D = \qty{1.20}{m}$, $S = \qty{1.22}{m}$, $g = \qty{9.81}{m/s^2}$ và độ chùng của sợi dây không giãn, không làm tròn. Nó cộng thêm một sai số ngẫu nhiên \qty{1.5}{mm} vào mỗi độ chùng, một sai số \qty{0.03}{s} vào mỗi thời gian của 20 dao động, và một sai số \qty{0.5}{s} vào mỗi thời điểm đứng yên. Một lần đo thật nên thay thế chúng, và các nghi vấn của chương đề nghị một lần đo như vậy. Hãy tự làm các lần đo của bạn và dùng số liệu của chính bạn.
+*Số đọc mô phỏng.* Bảng cho các số đọc mô phỏng của năm lần đo, không phải một phép đo. Chương trình của bộ dữ liệu `cpl-coupled-pendulums` tính chúng từ @eq:cpl-lab-modes, với $L = \qty{0.50}{m}$, $D = \qty{1.20}{m}$, $S = \qty{1.22}{m}$, $g = \qty{9.81}{m/s^2}$ và độ chùng của sợi dây không giãn, không làm tròn. Nó cộng thêm một [sai số ngẫu nhiên]{.idx key="sai số!ngẫu nhiên"} \qty{1.5}{mm} vào mỗi độ chùng, một sai số \qty{0.03}{s} vào mỗi thời gian của 20 dao động, và một sai số \qty{0.5}{s} vào mỗi thời điểm đứng yên. Một lần đo thật nên thay thế chúng, và các nghi vấn của chương đề nghị một lần đo như vậy. Hãy tự làm các lần đo của bạn và dùng số liệu của chính bạn.
 
 | $d$ (m) | $h$ (cm) | $t_{20}$, mode 1 (s) | $t_{20}$, mode 2 (s) | các thời điểm đứng yên của chai 1 (s) |
 | --- | --- | --- | --- | --- |
@@ -97,7 +97,7 @@ Phân tích cho bảng này. Các số trong ngoặc là độ bất định ở
 | 0,65 | 4,132 | 4,268 | 48,3(4) | 46,1(20) | 47,5(8) |
 | 0,80 | 4,173 | 4,251 | 77,9(4) | 80,9(61) | 78,4(16) |
 
-Giá trị đo của $\omega_1$ khớp với $\sqrt{g/(L + h)}$ trong phạm vi 0,2 phần trăm ở cả năm lần đo, nên mode 1 là một con lắc dài $L + h$. Ở mỗi lần đo, ba cột của chu kì phách khác nhau khoảng một độ bất định tổng hợp hoặc ít hơn (@fig:cpl-lab-results). Chu kì phách tăng từ \qty{20}{s} tới \qty{78}{s} khi các nút buộc dời ra xa nhau, và tỉ số liên kết của mô hình giảm từ 0,081 xuống 0,020. Mỗi lần đo đều cho thấy sự truyền trọn vẹn: chai 1 đứng yên mỗi lần, ngay cả với liên kết yếu nhất.
+Giá trị đo của $\omega_1$ khớp với $\sqrt{g/(L + h)}$ trong phạm vi 0,2 phần trăm ở cả năm lần đo, nên mode 1 là một con lắc dài $L + h$. Ở mỗi lần đo, ba cột của chu kì phách khác nhau khoảng một [độ bất định tổng hợp]{.idx key="độ bất định!tổng hợp"} hoặc ít hơn (@fig:cpl-lab-results). Chu kì phách tăng từ \qty{20}{s} tới \qty{78}{s} khi các nút buộc dời ra xa nhau, và tỉ số liên kết của mô hình giảm từ 0,081 xuống 0,020. Mỗi lần đo đều cho thấy sự truyền trọn vẹn: chai 1 đứng yên mỗi lần, ngay cả với liên kết yếu nhất.
 
 ::: figure fig:cpl-lab-results {fig=m2-04-lab-results width=1}
 Kết quả của các lần đo mô phỏng, không phải một phép đo. (a) Chu kì phách theo khoảng cách $d$ giữa hai sợi chỉ. Đường liền là mô hình @eq:cpl-lab-modes cho sợi dây dài $S = \qty{1.22}{m}$. (b) Chu kì phách từ các thời điểm đứng yên theo $2\pi/(\omega_2 - \omega_1)$ từ hai mode riêng. Đường nét đứt đánh dấu các giá trị bằng nhau. Các thanh sai số của (b) lớn nhanh về bên phải.
@@ -111,4 +111,4 @@ Mô hình có ba sai số mà các số đọc mô phỏng không cho thấy. M�
 
 *Bản ghi của bạn.* Lập hai bảng và vẽ hai đồ thị. Nếu $T_\mathrm{b}$ từ các thời điểm đứng yên và $2\pi/(\omega_2 - \omega_1)$ khác nhau nhiều hơn độ bất định của chúng, hãy kiểm tra cách bắt đầu các mode riêng. Một lần bắt đầu không thuần cho thấy một sự thay đổi chậm của các biên độ trên video, và khi đó hai thời gian của 20 dao động của nó trộn lẫn hai tần số.
 
-*Một điện thoại và không có máy tính.* Cho điện thoại vào một túi zip và treo nó thay cho chai 2. Thêm nước vào chai 1 hoặc rót bớt ra, cho đến khi chai và túi có điện thoại có cùng khối lượng. Ghi gia tốc bằng phyphox. Độ lớn các dao động của điện thoại tăng và giảm trên đồ thị theo chu kì phách, và bạn đọc các thời điểm đứng yên của điện thoại từ đồ thị. Cho chai bắt đầu dao động, không phải điện thoại.
+*Một điện thoại và không có máy tính.* Cho điện thoại vào một túi zip và treo nó thay cho chai 2. Thêm nước vào chai 1 hoặc rót bớt ra, cho đến khi chai và túi có điện thoại có cùng khối lượng. Ghi gia tốc bằng [phyphox]{.idx}. Độ lớn các dao động của điện thoại tăng và giảm trên đồ thị theo chu kì phách, và bạn đọc các thời điểm đứng yên của điện thoại từ đồ thị. Cho chai bắt đầu dao động, không phải điện thoại.

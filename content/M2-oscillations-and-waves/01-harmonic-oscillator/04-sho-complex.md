@@ -6,7 +6,7 @@ The circle of reference turns an oscillation into a point that goes round a circ
 
 ## Arrows that turn
 
-A complex number $z = a + ib$, with $i^2 = -1$, is a point of the plane, or an arrow from the origin to that point (math3:S23). Its size is $|z| = \sqrt{a^2 + b^2}$. Euler's formula
+A [complex number]{.idx} $z = a + ib$, with $i^2 = -1$, is a point of the plane, or an arrow from the origin to that point (math3:S23). Its size is $|z| = \sqrt{a^2 + b^2}$. [Euler's formula]{.idx}
 $$ e^{i\theta} = \cos\theta + i\sin\theta $$
 gives the arrow of size 1 at the angle $\theta$ from the real axis. Each complex number can be written as $z = |z|e^{i\theta}$. Products are easy in this form: to multiply by $e^{i\alpha}$ is to turn the arrow by the angle $\alpha$. In particular, $i = e^{i\pi/2}$, so to multiply by $i$ is to turn by a quarter of a turn, counterclockwise.
 
@@ -26,7 +26,7 @@ The arrow $\tilde{x}e^{i\omega_0 t}$ in the complex plane. At $t = 0$ it is $\ti
 
 ## Derivatives become products
 
-The derivative of a complex function of a real time is found part by part: if $z(t) = a(t) + ib(t)$, then $\dot{z} = \dot{a} + i\dot{b}$. So the real part of the derivative is the derivative of the real part.
+The derivative of a complex function of a real time is found part by part: if $z(t) = a(t) + ib(t)$, then $\dot{z} = \dot{a} + i\dot{b}$. So the [real part]{.idx key="complex number!real part"} of the derivative is the derivative of the real part.
 
 ::: derivation der:sho-complex-derivative (The derivative of a turning arrow)
 Let $z(t) = \tilde{x}e^{i\omega_0 t}$, with $\tilde{x} = Ae^{-i\varphi}$, so that $z = A\cos(\omega_0 t - \varphi) + iA\sin(\omega_0 t - \varphi)$. Differentiate each part:

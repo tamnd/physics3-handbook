@@ -1,17 +1,17 @@
 ---
 title: Thực hành
 source: content/M2-oscillations-and-waves/10-dispersion/06-dsp-ripple-lab.md
-source_hash: "aca460d6"
+source_hash: "41942411"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
 
-Chương này có hai bài thực hành. Trong bài thứ nhất, bạn tạo gợn sóng trong một khay thuỷ tinh bằng một cái loa nhỏ và đo tốc độ của chúng theo bước sóng. Các gợn sóng đủ ngắn để cả sức căng mặt ngoài lẫn trọng lực đều có vai trò, nên bạn thấy tốc độ nhỏ nhất của @sec:dsp-min-speed ngay trong bếp nhà mình. Bảng và các đồ thị của bài thực hành thứ nhất cho thấy số đọc mô phỏng, không phải một phép đo. Trong bài thứ hai, bạn đọc sóng lừng của một cơn bão ở xa trong số liệu phao của @sec:dsp-swell-buoy và kiểm tra xem khoảng cách phụ thuộc bao nhiêu vào cách bạn đọc đường gờ.
+Chương này có hai bài thực hành. Trong bài thứ nhất, bạn tạo gợn sóng trong một khay thuỷ tinh bằng một cái [loa nhỏ]{.idx key="loa"} và đo tốc độ của chúng theo bước sóng. Các gợn sóng đủ ngắn để cả sức căng mặt ngoài lẫn trọng lực đều có vai trò, nên bạn thấy tốc độ nhỏ nhất của @sec:dsp-min-speed ngay trong bếp nhà mình. Bảng và các đồ thị của bài thực hành thứ nhất cho thấy số đọc mô phỏng, không phải một phép đo. Trong bài thứ hai, bạn đọc sóng lừng của một cơn bão ở xa trong số liệu phao của @sec:dsp-swell-buoy và kiểm tra xem khoảng cách phụ thuộc bao nhiêu vào cách bạn đọc đường gờ.
 
 ::: lab lab:dsp-ripples (Tốc độ của gợn sóng) {kind=home kit=kitchen}
 *Mục tiêu.* Đo bước sóng $\lambda$ của gợn sóng trên mặt nước ở nhiều tần số $f$ từ $\qty{8}{Hz}$ đến $\qty{60}{Hz}$. Vẽ vận tốc pha $v_\mathrm{p} = f\lambda$ theo $\lambda$ và so sánh với hệ thức của @eq:dsp-water. Tìm sức căng mặt ngoài của nước bạn dùng và tốc độ nhỏ nhất của gợn sóng.
 
-*Dụng cụ.* Một khay nướng bằng thuỷ tinh, cỡ $\qty{20}{cm}$ nhân $\qty{30}{cm}$, và một tờ giấy trắng lót dưới khay. Nước máy. Một cái loa nhỏ, đường kính 5 đến 10 cm, có bộ khuếch đại, ví dụ một chiếc trong cặp loa máy tính có nguồn, và một dây cáp nối với điện thoại. Một ứng dụng phát âm miễn phí trên điện thoại, ví dụ phyphox. Một ống hút có khớp gập và một ít băng dính. Màng bọc thực phẩm. Một ngọn đèn nhỏ hoặc đèn pin của một điện thoại thứ hai, và một chồng sách hoặc một giá đỡ để giữ nó cao khoảng $\qty{1}{m}$ trên tờ giấy. Một cây thước và một thước dây. Một điện thoại có camera.
+*Dụng cụ.* Một khay nướng bằng thuỷ tinh, cỡ $\qty{20}{cm}$ nhân $\qty{30}{cm}$, và một tờ giấy trắng lót dưới khay. Nước máy. Một cái loa nhỏ, đường kính 5 đến 10 cm, có bộ khuếch đại, ví dụ một chiếc trong cặp loa máy tính có nguồn, và một dây cáp nối với điện thoại. Một ứng dụng phát âm miễn phí trên điện thoại, ví dụ [phyphox]{.idx}. Một ống hút có khớp gập và một ít băng dính. Màng bọc thực phẩm. Một ngọn đèn nhỏ hoặc đèn pin của một điện thoại thứ hai, và một chồng sách hoặc một giá đỡ để giữ nó cao khoảng $\qty{1}{m}$ trên tờ giấy. Một cây thước và một thước dây. Một điện thoại có camera.
 
 *Bố trí.* @fig:dsp-lab-setup vẽ cách bố trí.
 

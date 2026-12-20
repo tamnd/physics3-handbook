@@ -1,7 +1,7 @@
 ---
 title: Sóng điều hoà
 source: content/M2-oscillations-and-waves/06-wave-equation/04-weq-harmonic.md
-source_hash: "f143c0b4"
+source_hash: "a0ab6a9c"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
@@ -12,11 +12,11 @@ Hãy đưa đầu của một sợi dây dài lên xuống theo dao động đi�
 
 Lấy một hàm côsin làm $f$ trong @eq:weq-general. Kết quả là
 $$ y(x, t) = A\cos(\omega t - kx - \varphi) . $$ {#eq:weq-harmonic}
-Đây là một **sóng điều hoà** truyền theo chiều $+x$. Biên độ $A$, tần số góc $\omega$ và pha ban đầu $\varphi$ có ý nghĩa như trong Chương 1. Số mới là số sóng $k$ của Chương 5, tính bằng radian trên mét.
+Đây là một **sóng điều hoà** truyền theo chiều $+x$. Biên độ $A$, tần số góc $\omega$ và pha ban đầu $\varphi$ có ý nghĩa như trong Chương 1. Số mới là [số sóng]{.idx} $k$ của Chương 5, tính bằng radian trên mét.
 
-Hãy nhìn sóng theo hai cách, như trong @fig:weq-snapshot-history. Một ảnh chụp tức thời cố định $t$ và vẽ $y$ theo $x$. Nó là một đường côsin lặp lại khi $kx$ tăng thêm $2\pi$. Khoảng cách từ một đỉnh sóng tới đỉnh kế tiếp là **bước sóng**
+Hãy nhìn sóng theo hai cách, như trong @fig:weq-snapshot-history. Một [ảnh chụp tức thời]{.idx key="ảnh chụp tức thời của sóng"} cố định $t$ và vẽ $y$ theo $x$. Nó là một đường côsin lặp lại khi $kx$ tăng thêm $2\pi$. Khoảng cách từ một đỉnh sóng tới đỉnh kế tiếp là **bước sóng**
 $$ \lambda = \frac{2\pi}{k} . $$
-Một đồ thị diễn biến theo thời gian cố định $x$ và vẽ $y$ theo $t$. Nó là một đường côsin lặp lại khi $\omega t$ tăng thêm $2\pi$, sau một chu kì $T = 2\pi/\omega$. Mỗi điểm của sợi dây dao động điều hoà, với cùng biên độ và tần số như bàn tay.
+Một [đồ thị diễn biến theo thời gian]{.idx key="đồ thị diễn biến của sóng"} cố định $x$ và vẽ $y$ theo $t$. Nó là một đường côsin lặp lại khi $\omega t$ tăng thêm $2\pi$, sau một chu kì $T = 2\pi/\omega$. Mỗi điểm của sợi dây dao động điều hoà, với cùng biên độ và tần số như bàn tay.
 
 ::: figure fig:weq-snapshot-history {fig=m2-06-snapshot-history width=1 interactive=weq-snapshot-history}
 (a) Một ảnh chụp tức thời của một sóng điều hoà: $y$ theo $x$ tại một thời điểm. (b) Diễn biến theo thời gian của cùng sóng đó: $y$ theo $t$ tại một vị trí. Hai đồ thị có cùng hình dạng. Hãy đọc bước sóng từ đồ thị này và chu kì từ đồ thị kia.
@@ -56,7 +56,7 @@ Một đạo hàm theo $t$ nhân $e^{i(\omega t - kx)}$ với $i\omega$, và m�
 $$ \omega^2 = v^2 k^2 . $$
 Đây là hệ thức tán sắc của sợi dây, tìm được trong một dòng. Nó là một đường thẳng, $\omega = vk$, với mọi $k$. Vậy mọi sóng điều hoà trên một sợi dây lí tưởng chuyển động với cùng một tốc độ, và một xung, vốn là tổng của chúng, giữ nguyên hình dạng. Chuỗi hạt của @sec:weq-continuum không có tính chất này, và Chương 10 nghiên cứu các môi trường không có nó.
 
-Vật lí lượng tử (Q1) và quang học (E3) viết một sóng truyền theo chiều $+x$ là $e^{i(kx - \omega t)}$. Đây là liên hợp phức của $e^{i(\omega t - kx)}$, và các phần thực bằng nhau, $\cos(kx - \omega t) = \cos(\omega t - kx)$. Hai dạng mô tả cùng một sóng. Với dạng kia, một đạo hàm theo thời gian nhân với $-i\omega$, nên dấu của một số phần ảo thay đổi. Hãy kiểm tra xem một cuốn sách dùng dạng nào trước khi bạn chép một công thức có $i$ trong đó.
+Vật lí lượng tử (Q1) và quang học (E3) viết một sóng truyền theo chiều $+x$ là $e^{i(kx - \omega t)}$. Đây là [liên hợp phức]{.idx} của $e^{i(\omega t - kx)}$, và các phần thực bằng nhau, $\cos(kx - \omega t) = \cos(\omega t - kx)$. Hai dạng mô tả cùng một sóng. Với dạng kia, một đạo hàm theo thời gian nhân với $-i\omega$, nên dấu của một số phần ảo thay đổi. Hãy kiểm tra xem một cuốn sách dùng dạng nào trước khi bạn chép một công thức có $i$ trong đó.
 
 ::: check chk:weq-harmonic
 1. Một sóng trên một sợi dây là $y = (\qty{0.030}{m})\cos((\qty{20}{rad/s})\,t - (\qty{5.0}{rad/m})\,x)$. Tìm bước sóng, chu kì, tốc độ và chiều truyền của nó.

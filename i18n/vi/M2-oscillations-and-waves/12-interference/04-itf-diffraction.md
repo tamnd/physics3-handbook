@@ -1,16 +1,16 @@
 ---
 title: Nhiễu xạ
 source: content/M2-oscillations-and-waves/12-interference/04-itf-diffraction.md
-source_hash: "3fb0f15a"
+source_hash: "7367b55d"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
 
-Bạn nghe được một người nói chuyện ở phòng bên qua một cánh cửa mở, nhưng bạn không nhìn thấy người đó. Sóng biển vào một bến cảng qua cửa cảng rồi tới được các cầu tàu phía sau đê chắn sóng. Ánh sáng từ cửa sổ tạo trên sàn một vệt sáng có mép sắc nét. Cả ba là sóng đi qua một khe hở. Chúng xử sự khác nhau vì bước sóng của chúng so với khe hở khác nhau. Mục này coi một khe hở là một dãy gồm rất nhiều nguồn, và dùng kết quả của @sec:itf-many-sum để tìm xem sóng lan rộng bao nhiêu phía sau khe.
+Bạn nghe được một người nói chuyện ở phòng bên qua một cánh cửa mở, nhưng bạn không nhìn thấy người đó. Sóng biển vào một [bến cảng]{.idx} qua cửa cảng rồi tới được các cầu tàu phía sau [đê chắn sóng]{.idx}. Ánh sáng từ cửa sổ tạo trên sàn một vệt sáng có mép sắc nét. Cả ba là sóng đi qua một khe hở. Chúng xử sự khác nhau vì bước sóng của chúng so với khe hở khác nhau. Mục này coi một khe hở là một dãy gồm rất nhiều nguồn, và dùng kết quả của @sec:itf-many-sum để tìm xem sóng lan rộng bao nhiêu phía sau khe.
 
 ## Nguyên lí Huygens {#sec:itf-huygens}
 
-Năm 1690, Christiaan Huygens đưa ra một quy tắc dựng mỗi mặt sóng mới từ mặt sóng trước nó [@huygens1690]. **Nguyên lí Huygens** phát biểu: mỗi điểm của một mặt sóng đóng vai trò một nguồn nhỏ. Nó phát về phía trước một sóng cầu nhỏ, gọi là sóng con, có tần số và pha của sóng tại điểm đó (@sec:wsp-spherical-waves). Sau thời gian $t$, mỗi sóng con có bán kính $vt$. Mặt sóng mới là mặt tiếp xúc với mọi sóng con, tức là đường bao của chúng.
+Năm 1690, [Christiaan Huygens]{.idx key="Huygens, Christiaan"} đưa ra một quy tắc dựng mỗi mặt sóng mới từ mặt sóng trước nó [@huygens1690]. **Nguyên lí Huygens** phát biểu: mỗi điểm của một mặt sóng đóng vai trò một nguồn nhỏ. Nó phát về phía trước một sóng cầu nhỏ, gọi là [sóng con]{.idx key="nguyên lí Huygens!sóng con"}, có tần số và pha của sóng tại điểm đó (@sec:wsp-spherical-waves). Sau thời gian $t$, mỗi sóng con có bán kính $vt$. Mặt sóng mới là mặt tiếp xúc với mọi sóng con, tức là đường bao của chúng.
 
 @fig:itf-huygens-gap vẽ quy tắc này cho một mặt sóng phẳng trong không gian mở. Sóng con của mọi điểm có cùng bán kính, nên đường bao của chúng là một mặt phẳng, xa thêm một đoạn $vt$. Sóng đi thẳng, và không lan sang hai bên. Một sóng con riêng lẻ lan ra mọi phía. Về phía bên, mỗi sóng con bị các sóng con của những điểm bên cạnh triệt tiêu, vì chúng tới với đủ mọi pha.
 
@@ -20,7 +20,7 @@ Bây giờ đặt một bức tường có một khe hở trên đường đi c�
 Cách dựng Huygens. Nhìn đường bao của các sóng con: trong không gian mở nó là một mặt phẳng, còn phía sau một khe hở nó uốn quanh các mép khe.
 :::
 
-Quy tắc của Huygens, như đã phát biểu, có một chỗ sai. Một sóng con lan cả về phía sau lẫn phía trước, nhưng trong không gian mở không có sóng nào chạy ngược lại từ một mặt sóng. Ta chỉ dùng nửa phía trước của mỗi sóng con. Lí thuyết đầy đủ của Fresnel và Kirchhoff, trong Tập E3 (Quang học), loại bỏ sóng ngược và cho độ mạnh của mỗi sóng con theo từng hướng. Ở đây ta coi mỗi sóng con mạnh như nhau theo mọi hướng về phía trước. Lí thuyết đầy đủ làm độ mạnh này thay đổi chậm theo góc, và không làm dịch chuyển các số không tìm được dưới đây.
+Quy tắc của Huygens, như đã phát biểu, có một chỗ sai. Một sóng con lan cả về phía sau lẫn phía trước, nhưng trong không gian mở không có sóng nào chạy ngược lại từ một mặt sóng. Ta chỉ dùng nửa phía trước của mỗi sóng con. Lí thuyết đầy đủ của [Fresnel]{.idx key="Fresnel, Augustin-Jean"} và [Kirchhoff]{.idx key="Kirchhoff, Gustav"}, trong Tập E3 (Quang học), loại bỏ sóng ngược và cho độ mạnh của mỗi sóng con theo từng hướng. Ở đây ta coi mỗi sóng con mạnh như nhau theo mọi hướng về phía trước. Lí thuyết đầy đủ làm độ mạnh này thay đổi chậm theo góc, và không làm dịch chuyển các số không tìm được dưới đây.
 
 ## Khe hở như nhiều nguồn {#sec:itf-gap}
 
@@ -48,7 +48,7 @@ $$ \sin\theta = \frac{\lambda}{a} . $$ {#eq:itf-gap-zero}
 
 Theo cách nhìn đa giác, rất nhiều mũi tên ngắn của khe tạo thành một cung trơn. Tại số không đầu tiên, cung khép lại thành một đường tròn đầy đủ: các sóng từ hai mép lệch nhau đúng một bước sóng.
 
-Sự lan của sóng ra ngoài các mép của một khe hay một vật cản, vào vùng mà các tia thẳng để lại trong bóng tối, là **nhiễu xạ**. @eq:itf-gap-zero đo mức nhiễu xạ. Phía sau một khe rộng vài bước sóng, sóng tạo thành một chùm, và chùm lan ra tới góc cỡ $\lambda/a$ mỗi bên. Bên ngoài chùm trung tâm có các đỉnh phụ. Đỉnh cao nhất trong số đó có cường độ bằng $0{,}047$ cường độ của đỉnh trung tâm.
+Sự lan của sóng ra ngoài các mép của một khe hay một vật cản, vào vùng mà các tia thẳng để lại trong bóng tối, là **nhiễu xạ**. @eq:itf-gap-zero đo mức nhiễu xạ. Phía sau một khe rộng vài bước sóng, sóng tạo thành một chùm, và chùm lan ra tới góc cỡ $\lambda/a$ mỗi bên. Bên ngoài chùm trung tâm có các đỉnh phụ. Đỉnh cao nhất trong số đó có cường độ bằng $0{,}047$ cường độ của [đỉnh trung tâm]{.idx key="nhiễu xạ!đỉnh trung tâm"}.
 
 Một khe hẹp hơn một bước sóng xử sự theo cách khác. Khi $a < \lambda$, @eq:itf-gap-zero cần $\sin\theta > 1$, nên không có số không nào. Khi đó sóng lan ra mọi hướng phía sau khe. Với $a = 0{,}5\lambda$, tại $\theta = \qty{90}{°}$, $\Phi/2 = \pi/2$ và @eq:itf-gap-intensity cho $I = (2/\pi)^2 I_0 = 0{,}41 I_0$. Một khe nhỏ không chặn được sóng: nó biến khe thành một nguồn mới phát ra một sóng lan rộng. @fig:itf-gap-pattern so sánh ba trường hợp.
 
@@ -104,7 +104,7 @@ Với âm $\qty{1}{kHz}$, $\lambda = \qty{0.343}{m}$, ở $L = \qty{10}{m}$ phí
 
 Ánh sáng cũng là sóng, với bước sóng từ khoảng $\qty{0.4}{\mu m}$ đến $\qty{0.7}{\mu m}$. Năm 1804, Thomas Young mô tả các vân sáng và tối bên trong và bên cạnh bóng của một tấm bìa hẹp, và ông giải thích chúng bằng giao thoa [@young1804]. Các khe hở trong đời sống hằng ngày, một cửa sổ hay một cánh cửa, rộng hơn các bước sóng này khoảng một triệu lần. Vì vậy theo @eq:itf-gap-zero, ánh sáng đi qua chúng với độ lan cỡ một phần triệu radian, và nó có vẻ truyền theo đường thẳng. Để thấy nhiễu xạ của ánh sáng, ta cần một khe chỉ rộng vài bước sóng.
 
-Lấy một khe rộng $a = \qty{0.10}{mm}$ và ánh sáng đỏ của một laser, $\lambda = \qty{633}{nm}$. Ánh sáng tới khe dưới dạng sóng phẳng, thẳng góc. Một màn đặt cách khe $L = \qty{2.0}{m}$, xa hơn rất nhiều so với $a^2/\lambda = \qty{1.6}{cm}$. Các chỗ tối đầu tiên ở
+Lấy một khe rộng $a = \qty{0.10}{mm}$ và ánh sáng đỏ của một [laser]{.idx}, $\lambda = \qty{633}{nm}$. Ánh sáng tới khe dưới dạng sóng phẳng, thẳng góc. Một màn đặt cách khe $L = \qty{2.0}{m}$, xa hơn rất nhiều so với $a^2/\lambda = \qty{1.6}{cm}$. Các chỗ tối đầu tiên ở
 
 $$ \sin\theta = \frac{\lambda}{a} = \frac{\qty{633}{nm}}{\qty{0.10}{mm}} = 0.00633, \qquad \theta = \qty{0.363}{°} . $$
 

@@ -1,12 +1,12 @@
 ---
 title: Âm sắc
 source: content/M2-oscillations-and-waves/08-standing-waves/05-stw-timbre.md
-source_hash: "4c0ecb59"
+source_hash: "efd48ffc"
 translator: agent:e1ch03
 reviewed_by: ""
 ---
 
-Một cây guitar và một cây đàn piano có thể chơi cùng một nốt, với cùng độ to, mà người nghe vẫn phân biệt được đâu là đàn nào. Độ cao như nhau vì cả hai âm đều lặp lại với cùng một chu kì. Điều khác nhau là phần đóng góp của mỗi hoạ âm trong âm. Mục này tìm các phần đóng góp đó cho một dây được gảy và một dây được gõ, và trả lời câu hỏi ở @fig:stw-predict.
+Một cây guitar và một cây [đàn piano]{.idx} có thể chơi cùng một nốt, với cùng [độ to]{.idx}, mà người nghe vẫn phân biệt được đâu là đàn nào. [Độ cao]{.idx key="độ cao (của âm)"} như nhau vì cả hai âm đều lặp lại với cùng một chu kì. Điều khác nhau là phần đóng góp của mỗi hoạ âm trong âm. Mục này tìm các phần đóng góp đó cho một dây được gảy và một dây được gõ, và trả lời câu hỏi ở @fig:stw-predict.
 
 ## Chuyển động của một dây được gảy {#sec:stw-pluck-motion}
 
@@ -68,7 +68,7 @@ $$ E = \frac{F_\mathrm{T} h^2 L}{2d(L - d)} = \qty{3.03}{mJ} . $$
 
 Tai nghe một âm tuần hoàn thành một nốt duy nhất ở độ cao $f_1$, chứ không phải một hợp âm, và nghe phần đóng góp của các hoạ âm thành màu sắc của nốt. Một âm có phần lớn năng lượng ở âm cơ bản nghe mềm và tròn, như tiếng sáo hay một lần gảy ở chính giữa dây. Một âm có các hoạ âm cao mạnh nghe sáng, như khi gảy bằng miếng gảy gần ngựa đàn.
 
-Dây đàn piano được gõ, chứ không được gảy. Trước khi búa đập vào, dây thẳng và đứng yên; búa đẩy một cú ngắn gần một điểm. Với một búa hẹp, tốc độ của các mode sau cú đẩy theo thừa số $\sin(n\pi d/L)$, không có thừa số $1/n^2$, nên $E_n$ theo $\sin^2(n\pi d/L)$ và không giảm theo $n$. Búa thật được bọc nỉ và tiếp xúc với dây trong khoảng một mili giây. Nó không thể đẩy dây theo các mode có chu kì ngắn hơn nhiều so với thời gian tiếp xúc, và các mode cao nhất vẫn yếu. @fig:stw-pluck-strike so sánh phần năng lượng của một lần gảy và một cú gõ hẹp tại cùng một điểm. Helmholtz nhận thấy rằng những người làm đàn piano đặt búa tại khoảng từ một phần bảy đến một phần chín chiều dài dây, để các hoạ âm thứ bảy và thứ chín, vốn không khớp với thang âm, trở nên yếu [@helmholtz1885; @fletcher1998].
+Dây đàn piano được gõ, chứ không được gảy. Trước khi [búa]{.idx key="đàn piano!búa"} đập vào, dây thẳng và đứng yên; búa đẩy một cú ngắn gần một điểm. Với một búa hẹp, tốc độ của các mode sau cú đẩy theo thừa số $\sin(n\pi d/L)$, không có thừa số $1/n^2$, nên $E_n$ theo $\sin^2(n\pi d/L)$ và không giảm theo $n$. Búa thật được bọc nỉ và tiếp xúc với dây trong khoảng một mili giây. Nó không thể đẩy dây theo các mode có chu kì ngắn hơn nhiều so với thời gian tiếp xúc, và các mode cao nhất vẫn yếu. @fig:stw-pluck-strike so sánh phần năng lượng của một lần gảy và một cú gõ hẹp tại cùng một điểm. [Helmholtz]{.idx key="Helmholtz, Hermann von"} nhận thấy rằng những người làm đàn piano đặt búa tại khoảng từ một phần bảy đến một phần chín chiều dài dây, để các hoạ âm thứ bảy và thứ chín, vốn không khớp với thang âm, trở nên yếu [@helmholtz1885; @fletcher1998].
 
 ::: figure fig:stw-pluck-strike {fig=m2-08-pluck-strike width=1}
 Phần năng lượng $E_n/E$ của 16 mode đầu tiên với (a) một lần gảy và (b) một cú gõ hẹp, cả hai tại $d = L/7$. Một cú gõ hẹp cho các mode cao nhiều năng lượng như các mode thấp, nên với nó các phần được tính theo năng lượng trong 16 mode này. Các vòng tròn rỗng đánh dấu các mode vắng mặt 7 và 14. Hãy so sánh các phần năng lượng giảm nhanh đến đâu trong hai hình.

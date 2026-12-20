@@ -2,7 +2,7 @@
 title: Misconceptions
 ---
 
-Five wrong ideas about waves on a string are common, also among students who can solve the problems of this chapter. Each one below comes with the evidence against it.
+Five [wrong ideas]{.idx key="misconceptions!about waves on a string"} about waves on a string are common, also among students who can solve the problems of this chapter. Each one below comes with the evidence against it.
 
 ::: misconception mis:weq-shake-harder (A harder or a faster shake makes a faster pulse)
 The speed of a pulse is $\sqrt{F_\mathrm{T}/\mu}$, and neither the height nor the width of the pulse is in it (@eq:weq-speed). A quick shake makes a narrow pulse, and a large shake makes a tall pulse, but both move at the same speed on the same rope (@sec:weq-dalembert, @fig:weq-predict). Only the rope sets the speed: pull it tighter, or use a lighter rope. Step 8 of @lab:weq-pulse-speed tests this. The rule fails only for a pluck so large that the tension rises with it (@sec:weq-linearity).

@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: điện thoại trên một lò xo"
 source: content/M2-oscillations-and-waves/01-harmonic-oscillator/06-sho-phone-spring.md
-source_hash: "e6a12589"
+source_hash: "9429db0c"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
@@ -28,9 +28,9 @@ $$ T^2 = \frac{4\pi^2}{k}\,m + \frac{4\pi^2}{k}\,m_\mathrm{eff} . $$ {#eq:sho-la
 Vẽ $T^2$ theo khối lượng treo $m$. Nếu lò xo tuân theo định luật Hooke, các điểm nằm trên một đường thẳng. Hệ số góc là $4\pi^2/k$, và đường thẳng gặp trục $T^2 = 0$ tại $m = -m_\mathrm{eff}$. Phương pháp này không cần biết trước giá trị của $m_\mathrm{eff}$, và cũng không cần biết phần nào của tải là điện thoại. Phần ghi chú đưa ra lí thuyết chính xác, lí thuyết này làm thay đổi @eq:sho-spring-mass ít hơn 2 phần trăm đối với lò xo của bài thực hành này.
 
 ::: lab lab:sho-phone-spring (Điện thoại trên một lò xo) {kind=home kit=phone}
-*Mục tiêu.* Đo chu kì của một điện thoại trên một lò xo ở sáu tải. Từ một đường thẳng qua $T^2$ theo $m$, tìm độ cứng của lò xo với sai số khoảng 1 phần trăm và khối lượng hiệu dụng của lò xo. So sánh độ cứng với giá trị tìm được từ độ giãn khi cân bằng.
+*Mục tiêu.* Đo chu kì của một điện thoại trên một lò xo ở sáu tải. Từ một đường thẳng qua $T^2$ theo $m$, tìm độ cứng của lò xo với sai số khoảng 1 phần trăm và [khối lượng hiệu dụng]{.idx key="lò xo!khối lượng hiệu dụng của"} của lò xo. So sánh độ cứng với giá trị tìm được từ độ giãn khi cân bằng.
 
-*Dụng cụ.* Một điện thoại có ứng dụng miễn phí phyphox [@staacks2018]. Một lò xo thép mềm giãn từ 5 đến \qty{20}{cm} dưới trọng lượng của điện thoại, chẳng hạn một lò xo của đồ chơi hoặc mua ở cửa hàng kim khí. Một túi zip vừa điện thoại, một túi zip thứ hai để đựng nước, một cái kẹp chắc hoặc một cái móc bằng dây thép uốn, và băng dính. Một cân nhà bếp đọc đến \qty{1}{g}. Một thước dây. Một cái móc hoặc một cái vít chắc dưới một cái giá hoặc trên khung cửa, và một cái gối trên sàn bên dưới.
+*Dụng cụ.* Một điện thoại có ứng dụng miễn phí [phyphox]{.idx} [@staacks2018]. Một lò xo thép mềm giãn từ 5 đến \qty{20}{cm} dưới trọng lượng của điện thoại, chẳng hạn một lò xo của đồ chơi hoặc mua ở cửa hàng kim khí. Một túi zip vừa điện thoại, một túi zip thứ hai để đựng nước, một cái kẹp chắc hoặc một cái móc bằng dây thép uốn, và băng dính. Một [cân nhà bếp]{.idx} đọc đến \qty{1}{g}. Một thước dây. Một cái móc hoặc một cái vít chắc dưới một cái giá hoặc trên khung cửa, và một cái gối trên sàn bên dưới.
 
 *Các bước.*
 
@@ -71,17 +71,17 @@ Hai sai số chuẩn cho $k = (24{,}13 \pm 0{,}27)$ N/m và $m_\mathrm{eff} = (1
 Số đọc mô phỏng của bài thực hành, không phải một phép đo. (a) Bình phương chu kì theo khối lượng treo, với đường thẳng khớp nhất, kéo dài về đến điểm nó gặp trục khối lượng. (b) Các phần dư, hiệu giữa các điểm và đường thẳng, với cùng các thanh sai số.
 :::
 
-Một đường thẳng có thể khớp tốt với sáu điểm mà vẫn là một mô hình sai. Các phần dư trong @fig:sho-lab-fit (b) kiểm tra điều này. Chúng nằm ở cả hai phía của số không, không theo quy luật nào, và phần dư lớn nhất khoảng hai lần thanh sai số của nó. Nếu lò xo cứng hơn hoặc mềm hơn khi giãn ra, các phần dư sẽ tạo thành một đường cong: âm ở hai đầu và dương ở giữa, hoặc ngược lại. Phần thứ hai của bài thực hành cho thấy một đường cong như vậy ở dạng rõ rệt nhất.
+Một đường thẳng có thể khớp tốt với sáu điểm mà vẫn là một mô hình sai. Các [phần dư]{.idx key="phần dư"} trong @fig:sho-lab-fit (b) kiểm tra điều này. Chúng nằm ở cả hai phía của số không, không theo quy luật nào, và phần dư lớn nhất khoảng hai lần thanh sai số của nó. Nếu lò xo cứng hơn hoặc mềm hơn khi giãn ra, các phần dư sẽ tạo thành một đường cong: âm ở hai đầu và dương ở giữa, hoặc ngược lại. Phần thứ hai của bài thực hành cho thấy một đường cong như vậy ở dạng rõ rệt nhất.
 
 ## Tĩnh và động
 
-Độ giãn khi cân bằng cho một giá trị thứ hai của $k$. Khi cân bằng $kx = mg$, nên đồ thị của độ giãn theo $m$ là một đường thẳng với hệ số góc $g/k$. Các độ giãn mô phỏng cho hệ số góc \qty{0.404}{m/kg}, với sai số chuẩn \qty{0.005}{m/kg}, nên $k = \const{g}/(\qty{0.404}{m/kg}) = \qty{24.3}{N/m}$, với sai số chuẩn \qty{0.3}{N/m}. Hai phương pháp khớp nhau trong phạm vi sai số của chúng. Chúng không đo cùng một thứ. Phương pháp tĩnh so sánh lực với độ giãn. Phương pháp động so sánh lực với gia tốc, thông qua chu kì. Sự phù hợp của chúng kiểm tra định luật Hooke và định luật II Newton cùng một lúc.
+Độ giãn khi cân bằng cho một giá trị thứ hai của $k$. Khi cân bằng $kx = mg$, nên đồ thị của độ giãn theo $m$ là một đường thẳng với hệ số góc $g/k$. Các độ giãn mô phỏng cho hệ số góc \qty{0.404}{m/kg}, với sai số chuẩn \qty{0.005}{m/kg}, nên $k = \const{g}/(\qty{0.404}{m/kg}) = \qty{24.3}{N/m}$, với sai số chuẩn \qty{0.3}{N/m}. Hai phương pháp khớp nhau trong phạm vi sai số của chúng. Chúng không đo cùng một thứ. [Phương pháp tĩnh]{.idx key="độ cứng!phương pháp tĩnh"} so sánh lực với độ giãn. [Phương pháp động]{.idx key="độ cứng!phương pháp động"} so sánh lực với gia tốc, thông qua chu kì. Sự phù hợp của chúng kiểm tra định luật Hooke và định luật II Newton cùng một lúc.
 
 Mỗi phương pháp có điểm yếu riêng. Phương pháp tĩnh cần độ giãn, và một thước dây bên cạnh lò xo khó đọc chính xác hơn \qty{1}{mm}: đó là hơn 1 phần trăm của độ giãn nhỏ nhất. Phương pháp động không cần đo độ dài nào cả, và điện thoại cho chu kì chính xác đến vài mili giây. Mặt khác, phương pháp tĩnh không cần hiệu chỉnh khối lượng của lò xo, vì trọng lượng của lò xo có mặt cả khi không có tải và với mọi tải.
 
 ## Độ bất định
 
-Hệ số góc cho $k$ với sai số 1,1 phần trăm. Các khối lượng góp thêm rất ít: cân nhà bếp đọc đến \qty{1}{g}, tức là 0,5 phần trăm của tải nhỏ nhất và ít hơn với các tải khác. Một sai số hệ thống của cân làm thay đổi mọi tải theo cùng một tỉ lệ và làm thay đổi $k$ theo tỉ lệ đó. Tung độ gốc khó đo hơn. Nó là hiệu nhỏ giữa $T^2$ và một phép ngoại suy dài, nên $m_\mathrm{eff}$ có sai số 23 phần trăm. Để đo nó tốt hơn, hãy thêm các tải nhẹ hơn, gần trục hơn, hoặc dùng một lò xo nặng hơn. Nếu bạn bỏ qua $m_\mathrm{eff}$ và chia $4\pi^2 m$ cho $T^2$ với một tải, sai số của $k$ bằng tỉ số $m_\mathrm{eff}/m$, tức là 8 phần trăm với hàng thứ nhất.
+Hệ số góc cho $k$ với sai số 1,1 phần trăm. Các khối lượng góp thêm rất ít: cân nhà bếp đọc đến \qty{1}{g}, tức là 0,5 phần trăm của tải nhỏ nhất và ít hơn với các tải khác. Một [sai số hệ thống]{.idx key="sai số!hệ thống"} của cân làm thay đổi mọi tải theo cùng một tỉ lệ và làm thay đổi $k$ theo tỉ lệ đó. Tung độ gốc khó đo hơn. Nó là hiệu nhỏ giữa $T^2$ và một phép ngoại suy dài, nên $m_\mathrm{eff}$ có sai số 23 phần trăm. Để đo nó tốt hơn, hãy thêm các tải nhẹ hơn, gần trục hơn, hoặc dùng một lò xo nặng hơn. Nếu bạn bỏ qua $m_\mathrm{eff}$ và chia $4\pi^2 m$ cho $T^2$ với một tải, sai số của $k$ bằng tỉ số $m_\mathrm{eff}/m$, tức là 8 phần trăm với hàng thứ nhất.
 
 ::: lab lab:sho-band (Một dây chun thay cho lò xo) {kind=home kit=phone}
 *Mục tiêu.* Lặp lại phần thứ nhất với một dây chun và xem một lực kéo về không tuyến tính làm thay đổi các kết quả như thế nào.
@@ -91,7 +91,7 @@ Hệ số góc cho $k$ với sai số 1,1 phần trăm. Các khối lượng gó
 *Các bước.*
 
 1. Treo chuỗi dây chun vào móc thay cho lò xo, và đọc vị trí đầu dưới của nó khi không có tải.
-2. Treo tải thứ nhất, chờ một phút, và đọc độ giãn. Cao su bị rão: độ giãn của nó tăng chậm trong một thời gian sau khi treo tải.
+2. Treo tải thứ nhất, chờ một phút, và đọc độ giãn. [Cao su bị rão]{.idx key="sự rão của cao su"}: độ giãn của nó tăng chậm trong một thời gian sau khi treo tải.
 3. Đo chu kì như trong các bước 4 đến 6 của phần thứ nhất, với dao động khoảng \qty{1}{cm}.
 4. Thêm nước theo cùng các bước như trong phần thứ nhất, và lặp lại. Chỉ đi lên, tới các tải lớn hơn. Cao su không trở lại theo cùng một đường cong khi bỏ tải ra.
 

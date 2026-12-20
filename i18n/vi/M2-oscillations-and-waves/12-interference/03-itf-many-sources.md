@@ -1,12 +1,12 @@
 ---
 title: Nhiều nguồn
 source: content/M2-oscillations-and-waves/12-interference/03-itf-many-sources.md
-source_hash: "a711fdbd"
+source_hash: "24fe669d"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
 
-Hai nguồn cho các vùng to và vùng nhỏ rộng. Nhiều nguồn xếp trên một đường thẳng cho một điều mới: một chùm sóng hẹp. Loa cột trong hội trường, ăng ten của rađa và trạm gốc của mạng điện thoại di động đều dùng hiệu ứng này. Mục này cộng sóng của $N$ nguồn bằng các mũi tên quay của Chương 1. Các mũi tên tạo thành một đa giác, và đa giác cho một công thức duy nhất của cường độ theo mọi hướng. Cùng công thức đó cho thấy một bước pha giữa các nguồn quay chùm sóng mà không cần bộ phận nào chuyển động.
+Hai nguồn cho các vùng to và vùng nhỏ rộng. Nhiều nguồn xếp trên một đường thẳng cho một điều mới: một chùm sóng hẹp. [Loa cột]{.idx key="loa!loa cột"} trong hội trường, ăng ten của [rađa]{.idx key="rađa!mảng pha"} và trạm gốc của mạng điện thoại di động đều dùng hiệu ứng này. Mục này cộng sóng của $N$ nguồn bằng các mũi tên quay của Chương 1. Các mũi tên tạo thành một đa giác, và đa giác cho một công thức duy nhất của cường độ theo mọi hướng. Cùng công thức đó cho thấy một bước pha giữa các nguồn quay chùm sóng mà không cần bộ phận nào chuyển động.
 
 ## N nguồn trên một đường thẳng {#sec:itf-many-line}
 
@@ -103,9 +103,9 @@ $$ \sin\theta_0 = \frac{\phi_0}{k d} . $$ {#eq:itf-steer}
 
 Chùm sóng quay về phía đầu dãy có các nguồn bị trễ nhiều nhất. Theo hướng đó đường đi của chúng ngắn hơn, nên sóng muộn của chúng đuổi kịp các sóng khác. Trễ pha $\phi_0$ là trễ thời gian $\Delta t = \phi_0/\omega$. Với @eq:itf-steer, $\Delta t = d\sin\theta_0/v$: thời gian sóng cần để đi hết đoạn đường thêm $d\sin\theta_0$. @fig:itf-phased-array cho cùng kết quả bằng các mặt sóng. Mỗi nguồn phát sóng cầu của nó muộn hơn nguồn bên dưới một chút. Vì vậy mặt sóng tiếp xúc với mọi sóng đó bị nghiêng, và nó chuyển động theo hướng $\theta_0$.
 
-Một dãy nguồn có chùm sóng được quay bằng các bước pha hay các độ trễ thời gian là một **mảng pha**. Máy tính có thể đổi các độ trễ bất cứ lúc nào, nên chùm sóng có thể nhảy từ hướng này sang hướng khác. Các trạm rađa dùng mảng pha để theo dõi nhiều máy bay cùng lúc. Trạm gốc của mạng di động 5G dùng chúng để gửi một chùm riêng tới mỗi điện thoại. Ăng ten phẳng cho internet vệ tinh dùng chúng để bám theo các vệ tinh bay ngang bầu trời, không cần động cơ. Đầu dò siêu âm y tế cũng lái và hội tụ âm trong cơ thể theo cách đó.
+Một dãy nguồn có chùm sóng được quay bằng các bước pha hay các độ trễ thời gian là một **mảng pha**. Máy tính có thể đổi các độ trễ bất cứ lúc nào, nên chùm sóng có thể nhảy từ hướng này sang hướng khác. Các trạm rađa dùng mảng pha để theo dõi nhiều máy bay cùng lúc. Trạm gốc của [mạng di động 5G]{.idx key="mạng 5G"} dùng chúng để gửi một chùm riêng tới mỗi điện thoại. Ăng ten phẳng cho [internet vệ tinh]{.idx} dùng chúng để bám theo các vệ tinh bay ngang bầu trời, không cần động cơ. [Đầu dò siêu âm y tế]{.idx key="siêu âm y tế"} cũng lái và hội tụ âm trong cơ thể theo cách đó.
 
-Việc lái chùm có một giới hạn. Mảng còn có các đỉnh chính ở chỗ $\phi = \pm 2\pi$. Với chùm được lái tới $\theta_0 > 0$, đỉnh gần nhất ở $\phi = -2\pi$, tức là ở $\sin\theta = \sin\theta_0 - \lambda/d$. Đó là một chùm thứ hai, một búp cách tử, mạnh bằng chùm chính. Nó không xuất hiện khi $\sin\theta_0 - \lambda/d < -1$, tức là khi
+Việc lái chùm có một giới hạn. Mảng còn có các đỉnh chính ở chỗ $\phi = \pm 2\pi$. Với chùm được lái tới $\theta_0 > 0$, đỉnh gần nhất ở $\phi = -2\pi$, tức là ở $\sin\theta = \sin\theta_0 - \lambda/d$. Đó là một chùm thứ hai, một [búp cách tử]{.idx}, mạnh bằng chùm chính. Nó không xuất hiện khi $\sin\theta_0 - \lambda/d < -1$, tức là khi
 
 $$ d < \frac{\lambda}{1 + \sin\theta_0} . $$ {#eq:itf-grating}
 

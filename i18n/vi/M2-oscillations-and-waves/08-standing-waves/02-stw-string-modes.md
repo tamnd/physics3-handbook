@@ -1,12 +1,12 @@
 ---
 title: Các mode của dây
 source: content/M2-oscillations-and-waves/08-standing-waves/02-stw-string-modes.md
-source_hash: "1a5babd1"
+source_hash: "9cfc54ec"
 translator: agent:e1ch03
 reviewed_by: ""
 ---
 
-Một dây đàn guitar được giữ ở lược đàn và ở ngựa đàn. Không đầu nào chuyển động được, nên mỗi đầu phải là một nút của bất kì sóng dừng nào trên dây. Chỉ một số ít bước sóng thoả mãn điều kiện này, và vì thế chỉ một số ít tần số là có thể. Mục này tìm các tần số đó, và thấy rằng chúng là bội nguyên của tần số thấp nhất.
+Một dây đàn guitar được giữ ở [lược đàn]{.idx key="đàn guitar!lược đàn"} và ở ngựa đàn. Không đầu nào chuyển động được, nên mỗi đầu phải là một nút của bất kì sóng dừng nào trên dây. Chỉ một số ít bước sóng thoả mãn điều kiện này, và vì thế chỉ một số ít tần số là có thể. Mục này tìm các tần số đó, và thấy rằng chúng là bội nguyên của tần số thấp nhất.
 
 ## Điều kiện ở hai đầu {#sec:stw-fixed-ends}
 
@@ -63,7 +63,7 @@ Ba mode đầu tiên của một chuỗi năm hạt (các chấm, nối với nh
 
 ## Phím đàn và hoạ âm tự nhiên {#sec:stw-frets}
 
-Người chơi guitar đổi nốt bằng cách bấm dây xuống một phím đàn, làm phần dây dao động ngắn lại. Lực căng và khối lượng trên một đơn vị chiều dài giữ nguyên, nên $f_1$ tỉ lệ với $1/L$. Âm nhạc phương Tây chia quãng tám, tức tỉ số 2, thành mười hai bậc bằng nhau gọi là nửa cung, nên mỗi bậc nhân tần số với $2^{1/12} = 1{,}0595$. Để nâng nốt lên $m$ nửa cung, chiều dài phần dây dao động phải là $L_m = L\,2^{-m/12}$.
+Người chơi guitar đổi nốt bằng cách bấm dây xuống một [phím đàn]{.idx key="phím đàn"}, làm phần dây dao động ngắn lại. Lực căng và khối lượng trên một đơn vị chiều dài giữ nguyên, nên $f_1$ tỉ lệ với $1/L$. Âm nhạc phương Tây chia [quãng tám]{.idx}, tức tỉ số 2, thành mười hai bậc bằng nhau gọi là [nửa cung]{.idx}, nên mỗi bậc nhân tần số với $2^{1/12} = 1{,}0595$. Để nâng nốt lên $m$ nửa cung, chiều dài phần dây dao động phải là $L_m = L\,2^{-m/12}$.
 
 ::: example ex:stw-frets (Các phím đàn nằm ở đâu)
 Một cây đàn guitar có chiều dài $L = \qty{0.650}{m}$ từ lược đàn đến ngựa đàn. Trước hết hãy ước lượng: mỗi nửa cung làm dây ngắn đi khoảng 6 phần trăm, nên phím thứ nhất cách lược đàn khoảng \qty{40}{mm}. Tính chi tiết, chiều dài phần dây dao động ứng với một, bảy và mười hai nửa cung là
@@ -75,9 +75,9 @@ Vậy phím thứ nhất cách lược đàn \qty{36.5}{mm}, phím thứ bảy \
 Cần của một cây đàn guitar có chiều dài \qty{0.650}{m} từ lược đàn đến ngựa đàn, với mười hai phím đầu tiên vẽ đúng tỉ lệ. Các mũi tên chỉ chiều dài phần dây dao động khi để dây buông, khi bấm phím thứ bảy và khi bấm phím thứ mười hai. Hãy nhìn xem khoảng cách giữa các phím thay đổi thế nào dọc theo cần đàn.
 :::
 
-Phím thứ bảy cho tỉ số $2^{7/12} = 1{,}498$, gần bằng $3/2$. Nốt ở đó, cao hơn dây buông một quãng năm, có hoạ âm thứ hai tại $2 \times 1{,}498 f_1 \approx 3f_1$, trùng với hoạ âm thứ ba của dây buông. Hai nốt có các hoạ âm trùng nhau nghe êm tai khi vang cùng nhau, và đó là lí do quãng năm là bậc phổ biến nhất trong âm nhạc sau quãng tám.
+Phím thứ bảy cho tỉ số $2^{7/12} = 1{,}498$, gần bằng $3/2$. Nốt ở đó, cao hơn dây buông một [quãng năm]{.idx key="quãng năm (âm nhạc)"}, có hoạ âm thứ hai tại $2 \times 1{,}498 f_1 \approx 3f_1$, trùng với hoạ âm thứ ba của dây buông. Hai nốt có các hoạ âm trùng nhau nghe êm tai khi vang cùng nhau, và đó là lí do quãng năm là bậc phổ biến nhất trong âm nhạc sau quãng tám.
 
-Người chơi guitar cũng có thể chơi một nốt mà không bấm dây xuống phím. Hãy chạm nhẹ vào điểm giữa của dây rồi gảy. Ngón tay chặn mọi chuyển động tại điểm giữa, nên chỉ những mode có nút tại $x = L/2$ tiếp tục dao động: $n = 2, 4, 6, \dots$. Nốt nghe được cao hơn dây buông một quãng tám và nghe trong trẻo. Chạm nhẹ tại $L/3$ thì còn lại các mode $3, 6, 9, \dots$, cho một nốt ở $3f_1$. Các nốt này là các hoạ âm tự nhiên của dây, và @fig:stw-natural cho thấy ngón tay chọn ra chúng như thế nào.
+Người chơi guitar cũng có thể chơi một nốt mà không bấm dây xuống phím. Hãy chạm nhẹ vào điểm giữa của dây rồi gảy. Ngón tay chặn mọi chuyển động tại điểm giữa, nên chỉ những mode có nút tại $x = L/2$ tiếp tục dao động: $n = 2, 4, 6, \dots$. Nốt nghe được cao hơn dây buông một quãng tám và nghe trong trẻo. Chạm nhẹ tại $L/3$ thì còn lại các mode $3, 6, 9, \dots$, cho một nốt ở $3f_1$. Các nốt này là các [hoạ âm tự nhiên]{.idx key="hoạ âm!tự nhiên"} của dây, và @fig:stw-natural cho thấy ngón tay chọn ra chúng như thế nào.
 
 ::: figure fig:stw-natural {fig=m2-08-natural width=1}
 Chạm nhẹ tại $L/3$ (dấu ngón tay). Mode 1 phải chuyển động tại chỗ ngón tay, nên cái chạm làm nó tắt (nét đứt). Mode 3 và mode 6 có nút tại chỗ ngón tay và tiếp tục dao động. Hãy tìm mode tiếp theo còn tồn tại.

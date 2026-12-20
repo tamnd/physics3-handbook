@@ -1,24 +1,24 @@
 ---
 title: "Thực hành: các đường âm nhỏ của hai cái loa"
 source: content/M2-oscillations-and-waves/12-interference/05-itf-speaker-lab.md
-source_hash: "0ea818d4"
+source_hash: "55e65417"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
 
-Hai cái loa phát cùng một âm đều, và bạn đi qua trước chúng theo một đường thẳng. Âm thanh nhỏ đi rồi to trở lại nhiều lần. Trong bài thực hành này, bạn đánh dấu các chỗ âm nhỏ trên đường đó và so sánh chúng với quy tắc của @eq:itf-loud-quiet. Vị trí của chúng cho bước sóng, và bước sóng cùng tần số cho tốc độ âm. Các bảng và đồ thị của bài thực hành này là số đọc mô phỏng, không phải một phép đo.
+Hai cái loa phát cùng một âm đều, và bạn đi qua trước chúng theo một đường thẳng. Âm thanh nhỏ đi rồi to trở lại nhiều lần. Trong bài thực hành này, bạn đánh dấu các chỗ âm nhỏ trên đường đó và so sánh chúng với quy tắc của @eq:itf-loud-quiet. Vị trí của chúng cho bước sóng, và bước sóng cùng tần số cho tốc độ âm. Các bảng và đồ thị của bài thực hành này là [số đọc mô phỏng]{.idx}, không phải một phép đo.
 
 ::: lab lab:itf-two-speakers (Các đường âm nhỏ của hai cái loa) {kind=home kit=phone}
 *Mục tiêu.* Tìm các chỗ âm nhỏ dọc theo một đường thẳng song song với hai cái loa phát cùng một âm. So sánh vị trí của chúng với @eq:itf-loud-quiet, và từ đó tìm bước sóng $\lambda$ và tốc độ âm $v$.
 
-*Dụng cụ.* Điện thoại A có một ứng dụng phát âm, ví dụ ứng dụng miễn phí phyphox. Một cặp loa nhỏ có nguồn trên cùng một dây, như loa máy tính có bộ khuếch đại khoảng $\qty{3}{W}$ cho mỗi loa và màng loa chịu được $\qty{3}{W}$ trở lên. Chỉ cấp điện cho loa từ pin, từ một sạc dự phòng USB hoặc từ một cục sạc USB $\qty{5}{V}$ cắm tường. Thêm một bộ chuyển nếu điện thoại A không có lỗ cắm tai nghe. Điện thoại B có phyphox, để đo biên độ của âm. Một thước dây dài từ $\qty{5}{m}$ trở lên, một sợi dây thừng dài khoảng $\qty{8}{m}$, sáu vật đánh dấu nhỏ như kẹp phơi quần áo, và một cái bàn. Một nhiệt kế, hoặc nhiệt độ từ bản tin thời tiết. Một khoảng đất trống và phẳng ngoài trời, rộng ít nhất $\qty{10}{m}$ và xa các bức tường.
+*Dụng cụ.* Điện thoại A có một ứng dụng phát âm, ví dụ ứng dụng miễn phí [phyphox]{.idx}. Một cặp loa nhỏ có nguồn trên cùng một dây, như loa máy tính có bộ khuếch đại khoảng $\qty{3}{W}$ cho mỗi loa và màng loa chịu được $\qty{3}{W}$ trở lên. Chỉ cấp điện cho loa từ pin, từ một sạc dự phòng USB hoặc từ một cục sạc USB $\qty{5}{V}$ cắm tường. Thêm một bộ chuyển nếu điện thoại A không có lỗ cắm tai nghe. Điện thoại B có phyphox, để đo biên độ của âm. Một thước dây dài từ $\qty{5}{m}$ trở lên, một sợi dây thừng dài khoảng $\qty{8}{m}$, sáu vật đánh dấu nhỏ như kẹp phơi quần áo, và một cái bàn. Một nhiệt kế, hoặc nhiệt độ từ bản tin thời tiết. Một khoảng đất trống và phẳng ngoài trời, rộng ít nhất $\qty{10}{m}$ và xa các bức tường.
 
 Một điện thoại phải phát cho cả hai loa. Hai điện thoại phát cùng một tệp âm thanh không giữ được hiệu pha cố định, vì đồng hồ của chúng khác nhau một chút (@exr:itf-phone-clocks), và hình ảnh giao thoa của chúng dịch chuyển. Một điện thoại và một dây cho hai loa cùng một tín hiệu, nên hai nguồn là kết hợp (@sec:itf-coherence).
 
 *Lắp đặt.* @fig:itf-lab-setup vẽ cách lắp đặt theo đúng tỉ lệ.
 
 1. Đặt cái bàn trên bãi cỏ. Đặt hai loa lên bàn cạnh nhau, mặt trước của chúng trên một đường thẳng và cả hai quay về cùng một phía. Dời chúng ra xa nhau cho tới khi tâm của hai màng loa cách nhau $d = \qty{0.50}{m}$. Đo $d$ chính xác tới $\qty{5}{mm}$.
-2. Nối hai loa với điện thoại A. Đặt bộ phát âm ở $f = \qty{2000}{Hz}$, và đặt nút cân bằng của loa, nếu có, ở giữa. Bắt đầu với âm lượng của điện thoại A và của loa ở mức nhỏ, rồi tăng từ từ. Âm phải rõ ở $\qty{2}{m}$, nhưng không to hơn tiếng nói bình thường. Với máy đo mức âm của phyphox trên điện thoại B, mức âm ở $\qty{1}{m}$ trước loa phải luôn dưới 70 dB. Điện thoại chỉ cho mức này chính xác đến vài decibel, nên hãy giữ mức âm thấp hơn giới hạn khá nhiều.
+2. Nối hai loa với điện thoại A. Đặt [bộ phát âm]{.idx} ở $f = \qty{2000}{Hz}$, và đặt nút cân bằng của loa, nếu có, ở giữa. Bắt đầu với âm lượng của điện thoại A và của loa ở mức nhỏ, rồi tăng từ từ. Âm phải rõ ở $\qty{2}{m}$, nhưng không to hơn tiếng nói bình thường. Với [máy đo mức âm]{.idx} của phyphox trên điện thoại B, mức âm ở $\qty{1}{m}$ trước loa phải luôn dưới 70 dB. Điện thoại chỉ cho mức này chính xác đến vài decibel, nên hãy giữ mức âm thấp hơn giới hạn khá nhiều.
 3. Căng sợi dây thừng trên mặt đất trước cái bàn, song song với đường nối hai loa và cách nó $L = \qty{2.00}{m}$. Đánh dấu điểm $O'$ trên dây thừng, ngay trước điểm giữa hai loa. Đặt thước dây dọc theo dây thừng với số không ở $O'$. Vị trí trên dây thừng là $y$, dương về phía loa $S_1$, như trong @eq:itf-hyperbola.
 4. Đọc nhiệt độ $\theta$ của không khí. Tốc độ âm trong không khí khô là $\qty{331}{m/s}$ ở $\qty{0}{°C}$ và tăng $\qty{0.60}{m/s}$ cho mỗi độ [@cramer1993]. Ở $\qty{20}{°C}$, điều này cho $v = \qty{343.0}{m/s}$ và $\lambda = v/f = \qty{0.1715}{m}$.
 

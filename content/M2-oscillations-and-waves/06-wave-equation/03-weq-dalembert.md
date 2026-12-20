@@ -2,7 +2,7 @@
 title: d'Alembert's solution
 ---
 
-The wave equation has a simple general solution: any shape that moves to the right at $v$, plus any shape that moves to the left at $v$. This section shows that these are all the solutions, and finds the two shapes from the shape and the velocity of the string at one time. The method gives the motion of a plucked string and of a struck string with no more than a pencil.
+The wave equation has a simple general solution: any shape that moves to the right at $v$, plus any shape that moves to the left at $v$. This section shows that these are all the solutions, and finds the two shapes from the shape and the velocity of the string at one time. The method gives the motion of a [plucked string]{.idx key="string!plucked"} and of a [struck string]{.idx key="string!struck"} with no more than a pencil.
 
 ## Shapes that move
 
@@ -52,7 +52,7 @@ $$ g(x) = \frac{1}{2}\,y_0(x) + \frac{1}{2v}\int_0^x u_0(x')\,\mathrm{d}x' + \fr
 Put $x + vt$ into $g$ and $x - vt$ into $f$, and add. The constants cancel, and the two integrals join into one integral from $x - vt$ to $x + vt$.
 :::
 
-The result is d'Alembert's formula,
+The result is [d'Alembert's formula]{.idx},
 $$ y(x, t) = \frac{1}{2}\left[y_0(x - vt) + y_0(x + vt)\right] + \frac{1}{2v}\int_{x - vt}^{x + vt} u_0(x')\,\mathrm{d}x' . $$ {#eq:weq-dalembert}
 It holds on a string so long that its ends play no part. Chapter 7 adds the ends. The first term says that the shape at the start splits into two halves, one moving each way. The second term says that the velocity at the start builds up a displacement from all the points within the distance $vt$.
 
@@ -74,7 +74,7 @@ A long rope carries waves at $v = \qty{10}{m/s}$. Its middle is pulled up into a
 
 ## A struck string
 
-Now let the string be straight at the start, and give a part of it a velocity, as a piano hammer does. Let $y_0 = 0$, and let $u_0 = u$ for $|x| < \ell$ and zero elsewhere. Only the integral of @eq:weq-dalembert is left. It is $u/(2v)$ times the length of the part of the interval from $x - vt$ to $x + vt$ that lies inside $|x| < \ell$.
+Now let the string be straight at the start, and give a part of it a velocity, as a [piano hammer]{.idx key="piano!hammer"} does. Let $y_0 = 0$, and let $u_0 = u$ for $|x| < \ell$ and zero elsewhere. Only the integral of @eq:weq-dalembert is left. It is $u/(2v)$ times the length of the part of the interval from $x - vt$ to $x + vt$ that lies inside $|x| < \ell$.
 
 At the middle, $x = 0$, the interval is $2vt$ long and lies inside the struck part until $vt = \ell$. So the middle rises at the steady speed $u$: $y(0, t) = (u/2v) \times 2vt = ut$. After $vt = \ell$ the interval holds the whole struck part, of length $2\ell$, and $y(0, t) = u\ell/v$ for all later times. @fig:weq-hit shows the result. A flat top at the height $u\ell/v$ widens to both sides at the speed $v$, and ramps of width $2\ell$ join it to the string at rest. The string does not come back down. A string so long that its ends play no part keeps the displacement that the hammer gave it.
 
@@ -84,7 +84,7 @@ A straight string at rest whose middle part, of length $2\ell$, is given the upw
 
 ## Where a signal can reach
 
-The lines $x - vt = \text{constant}$ in the plane of $x$ and $t$ are the paths along which $f$ keeps its value. The lines $x + vt = \text{constant}$ do the same for $g$. They are the characteristics of the wave equation.
+The lines $x - vt = \text{constant}$ in the plane of $x$ and $t$ are the paths along which $f$ keeps its value. The lines $x + vt = \text{constant}$ do the same for $g$. They are the [characteristics]{.idx key="characteristics of the wave equation"} of the wave equation.
 
 @eq:weq-dalembert says that $y(x_0, t_0)$ needs $y_0$ at the two points $x_0 \pm vt_0$ and $u_0$ between them, and nothing else (@fig:weq-characteristics (a)). In the other direction, a disturbance in a short piece near $x_1$ reaches the point $x$ only after the time $|x - x_1|/v$ (@fig:weq-characteristics (b)). No signal moves along the string faster than $v$. A tug on one end of a long rope is felt at the other end only after the time $L/v$, and not at once as in the ideal rope of M1, which has no mass.
 

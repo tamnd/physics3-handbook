@@ -2,13 +2,13 @@
 title: Amplitude, frequency and phase
 ---
 
-The solution of @eq:sho is a cosine with three numbers in it. This section names the three numbers, finds them from the start of the motion, and gives a proof that there is no other solution. Then it draws the solution in two pictures that the rest of the volume uses: the circle of reference and the phase plane.
+The solution of @eq:sho is a cosine with three numbers in it. This section names the three numbers, finds them from the start of the motion, and gives a proof that there is no other solution. Then it draws the solution in two pictures that the rest of the volume uses: the circle of reference and the [phase plane]{.idx}.
 
 ## Three numbers
 
 Write the solution of M1 with the natural angular frequency:
 $$ x(t) = A\cos(\omega_0 t - \varphi) . $$ {#eq:sho-solution}
-The **amplitude** $A$ is the largest displacement. We always take $A \ge 0$, so the body moves between $x = -A$ and $x = +A$. The argument $\omega_0 t - \varphi$ of the cosine is the phase of the motion. It grows by $2\pi$ in each period, so the motion repeats after $T = 2\pi/\omega_0$. The rate $\omega_0$ at which the phase grows is the **angular frequency**, in radians per second. It is $2\pi$ times the frequency $f = 1/T$:
+The **amplitude** $A$ is the largest displacement. We always take $A \ge 0$, so the body moves between $x = -A$ and $x = +A$. The argument $\omega_0 t - \varphi$ of the cosine is the [phase]{.idx} of the motion. It grows by $2\pi$ in each period, so the motion repeats after $T = 2\pi/\omega_0$. The rate $\omega_0$ at which the phase grows is the **angular frequency**, in radians per second. It is $2\pi$ times the frequency $f = 1/T$:
 $$ \omega_0 = 2\pi f = \frac{2\pi}{T} . $$
 The **phase constant** $\varphi$ fixes where in its cycle the motion is at $t = 0$. The cosine has its largest value when its argument is zero, so the body reaches $x = +A$ at $t = \varphi/\omega_0$, and again one period later. @fig:sho-reading-a-curve shows how to read the three numbers from a graph.
 
@@ -52,14 +52,14 @@ M1 showed that @eq:sho-solution is a solution. It did not show that every soluti
 ::: derivation der:sho-uniqueness (One start gives one motion)
 Let $x_1(t)$ and $x_2(t)$ both solve $m\ddot{x} = -kx$, with $x_1(0) = x_2(0)$ and $\dot{x}_1(0) = \dot{x}_2(0)$. Their difference $d = x_1 - x_2$ solves the same equation, because the equation is linear: $m\ddot{d} = m\ddot{x}_1 - m\ddot{x}_2 = -kx_1 + kx_2 = -kd$. At $t = 0$, $d = 0$ and $\dot{d} = 0$. Now form the energy of the difference,
 $$ E_d(t) = \tfrac12 m\dot{d}^2 + \tfrac12 k d^2 . $$
-Its derivative is $\dot{E}_d = m\dot{d}\ddot{d} + kd\dot{d} = \dot{d}\,(m\ddot{d} + kd) = 0$ at each time. A function with the derivative zero at each time is constant, by the mean value theorem. So $E_d(t) = E_d(0) = 0$ for all $t$. But $E_d$ is a sum of two terms that are never negative, and the sum is zero only when both are zero. So $d(t) = 0$ for all $t$, and $x_1 = x_2$.
+Its derivative is $\dot{E}_d = m\dot{d}\ddot{d} + kd\dot{d} = \dot{d}\,(m\ddot{d} + kd) = 0$ at each time. A function with the derivative zero at each time is constant, by the [mean value theorem]{.idx}. So $E_d(t) = E_d(0) = 0$ for all $t$. But $E_d$ is a sum of two terms that are never negative, and the sum is zero only when both are zero. So $d(t) = 0$ for all $t$, and $x_1 = x_2$.
 :::
 
 ::: lean der:sho-uniqueness
 Lean checks this derivation for two motions on a line, with the mass $m > 0$ and the spring constant $k > 0$. Each motion has a position, a velocity and an acceleration, each the derivative of the one before, and each obeys the second law with the force $-kx$. If the two motions have the same position and the same velocity at $t = 0$, then Lean shows $x_1(t) = x_2(t)$ at each time. For the step from the derivative zero to a constant function, Lean uses a theorem of Mathlib that comes from the mean value theorem.
 :::
 
-Now every solution of @eq:sho has the form @eq:sho-solution. Take any solution, and read its $x_0$ and $v_0$ at $t = 0$. @eq:sho-initial gives an $A$ and a $\varphi$, and the cosine with these numbers has the same start. By @der:sho-uniqueness the two are the same motion. The same idea is the uniqueness theorem for linear differential equations of Math 3.0 (math3:N4). It is also the reason why mechanics can predict at all: the position and the velocity now fix the whole future of the oscillator.
+Now every solution of @eq:sho has the form @eq:sho-solution. Take any solution, and read its $x_0$ and $v_0$ at $t = 0$. @eq:sho-initial gives an $A$ and a $\varphi$, and the cosine with these numbers has the same start. By @der:sho-uniqueness the two are the same motion. The same idea is the [uniqueness theorem]{.idx} for linear differential equations of Math 3.0 (math3:N4). It is also the reason why mechanics can predict at all: the position and the velocity now fix the whole future of the oscillator.
 
 The phase plane shows this as a picture. Plot the state of the oscillator, the pair $(x, \dot{x})$, as a point, as in @fig:sho-phase-plane. As time goes on, the point moves. By @eq:sho-solution, $x = A\cos(\omega_0 t - \varphi)$ and $\dot{x}/\omega_0 = -A\sin(\omega_0 t - \varphi)$, so the point moves on the ellipse $x^2/A^2 + \dot{x}^2/(\omega_0 A)^2 = 1$, clockwise, once in each period. Each state lies on one ellipse, so the paths of two different motions never cross. The ellipses are the curves of constant energy, as @sec:sho-energy shows.
 
@@ -75,13 +75,13 @@ Let a point $P$ move counterclockwise on a circle of radius $A$ with the constan
 (a) The point $P$ turns on the circle of reference at the angular velocity $\omega_0$, and its shadow $Q$ moves on the $x$ axis. The arrows at $P$ are its velocity and its acceleration; the arrows at $Q$ are their parts along $x$. (b) The position of the shadow against time. On the site, the reader sets $A$, $\omega_0$ and $\varphi$ with sliders and watches the shadow draw the curve.
 :::
 
-The circle gives the velocity and the acceleration with no calculus. The point $P$ has the speed $A\omega_0$, along the tangent of the circle. Its acceleration is the centripetal acceleration of M1 Chapter 2, $A\omega_0^2$, toward the centre (@eq:centripetal-acceleration). The shadow has the $x$ parts of both:
+The circle gives the velocity and the acceleration with no calculus. The point $P$ has the speed $A\omega_0$, along the tangent of the circle. Its acceleration is the [centripetal acceleration]{.idx} of M1 Chapter 2, $A\omega_0^2$, toward the centre (@eq:centripetal-acceleration). The shadow has the $x$ parts of both:
 $$ \dot{x} = -A\omega_0\sin(\omega_0 t - \varphi) , \qquad \ddot{x} = -A\omega_0^2\cos(\omega_0 t - \varphi) = -\omega_0^2 x . $$ {#eq:sho-velocity}
 These are the derivatives of @eq:sho-solution, as they must be.
 
 ## Velocity and acceleration
 
-Write the velocity as a cosine: $-\sin u = \cos(u + \pi/2)$, so $\dot{x} = A\omega_0\cos(\omega_0 t - \varphi + \pi/2)$. The velocity is an oscillation with the same angular frequency, the amplitude $A\omega_0$, and a phase that is ahead of the phase of $x$ by $\pi/2$. It reaches its crest a quarter period before $x$ does. Two oscillations a quarter period apart are in phase quadrature. The acceleration is $-\omega_0^2 x$: it is ahead of $x$ by $\pi$, half a period, so it is always opposite to the displacement. @fig:sho-xva shows the three curves.
+Write the velocity as a cosine: $-\sin u = \cos(u + \pi/2)$, so $\dot{x} = A\omega_0\cos(\omega_0 t - \varphi + \pi/2)$. The velocity is an oscillation with the same angular frequency, the amplitude $A\omega_0$, and a phase that is ahead of the phase of $x$ by $\pi/2$. It reaches its crest a quarter period before $x$ does. Two oscillations a quarter period apart are in [phase quadrature]{.idx}. The acceleration is $-\omega_0^2 x$: it is ahead of $x$ by $\pi$, half a period, so it is always opposite to the displacement. @fig:sho-xva shows the three curves.
 
 ::: figure fig:sho-xva {fig=m2-01-xva width=0.9}
 The position, the velocity and the acceleration of one oscillator against time, on one time axis. The dashed lines mark a turning point and a pass through the middle. At a turning point the speed is zero and the acceleration is largest; in the middle the speed is largest and the acceleration is zero.

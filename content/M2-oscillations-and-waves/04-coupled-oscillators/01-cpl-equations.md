@@ -7,9 +7,9 @@ Chapter 1 studied one mass on one spring. Its equation $m\ddot x = -kx$ (@eq:osc
 ## Two blocks and three springs
 
 ::: model mod:cpl-two-masses (Two blocks and three springs)
-Two blocks of mass $m$ move on a straight horizontal track between two fixed walls (@fig:cpl-three-springs). A spring of constant $k$ joins each block to its wall, and a spring of constant $k_\mathrm{c}$, the coupling spring, joins the two blocks. At equilibrium no spring pulls on a block. The assumptions are:
+Two blocks of mass $m$ move on a straight horizontal track between two fixed walls (@fig:cpl-three-springs). A spring of constant $k$ joins each block to its wall, and a spring of constant $k_\mathrm{c}$, the [coupling spring]{.idx}, joins the two blocks. At equilibrium no spring pulls on a block. The assumptions are:
 
-- each spring obeys Hooke's law (@eq:hooke) for the stretches of the motion;
+- each spring obeys [Hooke's law]{.idx} (@eq:hooke) for the stretches of the motion;
 - the springs have no mass, and there is no friction and no drag;
 - the blocks move only along the track, so one coordinate gives the position of each block.
 :::
@@ -18,7 +18,7 @@ Two blocks of mass $m$ move on a straight horizontal track between two fixed wal
 (a) Two blocks of mass $m$ between two walls, joined by three springs. The outer springs have the constant $k$, and the middle spring has the constant $k_\mathrm{c}$. The displacements $x_1$ and $x_2$ are measured from equilibrium, both positive to the right. (b) The horizontal forces on each block when $x_2 > x_1 > 0$. The middle spring is stretched by $x_2 - x_1$, and it pulls the two blocks toward each other.
 :::
 
-Let $x_1$ and $x_2$ be the displacements of the blocks from their places at equilibrium, both positive to the right. The left spring is stretched by $x_1$, and it pulls block 1 to the left with the force $-kx_1$. The middle spring is stretched by $x_2 - x_1$. It pulls block 1 to the right with $k_\mathrm{c}(x_2 - x_1)$, and block 2 to the left with the same force (Newton's third law). The right spring is compressed by $x_2$, and it pushes block 2 to the left with $-kx_2$. So Newton's second law for each block gives
+Let $x_1$ and $x_2$ be the displacements of the blocks from their places at equilibrium, both positive to the right. The left spring is stretched by $x_1$, and it pulls block 1 to the left with the force $-kx_1$. The middle spring is stretched by $x_2 - x_1$. It pulls block 1 to the right with $k_\mathrm{c}(x_2 - x_1)$, and block 2 to the left with the same force ([Newton's third law]{.idx}). The right spring is compressed by $x_2$, and it pushes block 2 to the left with $-kx_2$. So Newton's second law for each block gives
 $$ m\ddot x_1 = -kx_1 + k_\mathrm{c}(x_2 - x_1), \qquad m\ddot x_2 = -kx_2 - k_\mathrm{c}(x_2 - x_1). $$ {#eq:cpl-equations}
 
 These are the equations of motion of the system. The acceleration of block 1 depends on $x_2$, and the acceleration of block 2 depends on $x_1$, through the terms in $k_\mathrm{c}$. When $k_\mathrm{c} = 0$, each equation is @eq:oscillator again, and each block swings with $\omega_0 = \sqrt{k/m}$ whatever the other block does.
@@ -40,7 +40,7 @@ Two equal pendulums joined by a weak spring of constant $k_\mathrm{c}$ (@fig:cpl
 Three coupled pairs with the same equations. (a) Two pendulums joined by a weak spring. (b) Two bottles on threads hung from one slack string: when one bottle swings, it pulls the string, and the string pulls the other thread sideways. (c) The model of both: two blocks, with an outer spring $k = mg/L$ for each pendulum and a coupling spring $k_\mathrm{c}$.
 :::
 
-In all the cases of @fig:cpl-spring-pendulums, the coupling is weak when $k_\mathrm{c} \ll k$. Then each oscillator moves almost as if it were by itself over one swing, and the coupling acts only over many swings. The bottles of the opening have weak coupling. The blocks of the next examples have a stronger coupling, so that the effects are easy to see on a plot.
+In all the cases of @fig:cpl-spring-pendulums, the coupling is weak when $k_\mathrm{c} \ll k$. Then each oscillator moves almost as if it were by itself over one swing, and the coupling acts only over many swings. The bottles of the opening have [weak coupling]{.idx key="coupling!weak"}. The blocks of the next examples have a stronger coupling, so that the effects are easy to see on a plot.
 
 ::: check chk:cpl-pendulum-k
 A bob of \qty{0.30}{kg} hangs on a thread of \qty{0.80}{m}. Find the spring constant $mg/L$ of this pendulum for small swings, and its angular frequency.

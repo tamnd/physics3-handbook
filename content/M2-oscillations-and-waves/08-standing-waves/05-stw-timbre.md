@@ -2,7 +2,7 @@
 title: Timbre
 ---
 
-A guitar and a piano can play the same note, at the same loudness, and a listener still knows which is which. The pitch is the same because both sounds repeat with the same period. What differs is the share of each harmonic in the sound. This section finds those shares for a plucked string and a struck string, and answers the question of @fig:stw-predict.
+A guitar and a [piano]{.idx} can play the same note, at the same [loudness]{.idx}, and a listener still knows which is which. The [pitch]{.idx} is the same because both sounds repeat with the same period. What differs is the share of each harmonic in the sound. This section finds those shares for a plucked string and a struck string, and answers the question of @fig:stw-predict.
 
 ## The motion of a plucked string {#sec:stw-pluck-motion}
 
@@ -64,7 +64,7 @@ The **timbre** of a musical sound is the quality that tells two sounds of the sa
 
 The ear hears a periodic sound as one note at the pitch $f_1$, not as a chord, and it hears the shares of the harmonics as the colour of the note. A sound with most of its energy in the fundamental sounds soft and round, like a flute or a pluck at the middle of a string. A sound with strong high harmonics sounds bright, like a pluck with a pick near the bridge.
 
-A piano string is struck, not plucked. Before the hammer hits, the string is straight and at rest; the hammer gives a short push near one point. For a narrow hammer the speeds of the modes after the push follow the factor $\sin(n\pi d/L)$, with no factor $1/n^2$, so $E_n$ follows $\sin^2(n\pi d/L)$ and does not fall with $n$. A real hammer is covered with felt and stays in contact for about a millisecond. It cannot push the string in modes whose period is much shorter than the contact time, and the highest modes stay weak. @fig:stw-pluck-strike compares the shares of a pluck and of a narrow strike at the same point. Helmholtz noted that piano makers placed the hammer at one seventh to one ninth of the length, so that the seventh and ninth harmonics, which do not fit the musical scale, are weak [@helmholtz1885; @fletcher1998].
+A piano string is struck, not plucked. Before the [hammer]{.idx key="piano!hammer"} hits, the string is straight and at rest; the hammer gives a short push near one point. For a narrow hammer the speeds of the modes after the push follow the factor $\sin(n\pi d/L)$, with no factor $1/n^2$, so $E_n$ follows $\sin^2(n\pi d/L)$ and does not fall with $n$. A real hammer is covered with felt and stays in contact for about a millisecond. It cannot push the string in modes whose period is much shorter than the contact time, and the highest modes stay weak. @fig:stw-pluck-strike compares the shares of a pluck and of a narrow strike at the same point. [Helmholtz]{.idx key="Helmholtz, Hermann von"} noted that piano makers placed the hammer at one seventh to one ninth of the length, so that the seventh and ninth harmonics, which do not fit the musical scale, are weak [@helmholtz1885; @fletcher1998].
 
 ::: figure fig:stw-pluck-strike {fig=m2-08-pluck-strike width=1}
 The share $E_n/E$ of the first 16 modes for (a) a pluck and (b) a narrow strike, both at $d = L/7$. A narrow strike gives the high modes as much energy as the low ones, so for it the shares are of the energy in these 16 modes. Open circles mark the missing modes 7 and 14. Compare how fast the shares fall in the two panels.

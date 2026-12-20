@@ -16,7 +16,7 @@ $$ y_0(x) = \sum_{n=1}^{\infty} b_n\sin\frac{n\pi x}{L} . $$ {#eq:stw-sine-serie
 The numbers $b_n$ are the **Fourier coefficients** of $y_0$. They have the units of $y_0$.
 :::
 
-Each term is zero at $x = 0$ and at $x = L$, so the sum fits a string with fixed ends. Daniel Bernoulli wrote the motion of a string as a sum of modes in 1753, and Euler did not believe that a sum of smooth sines could make a shape with a corner. Fourier showed in his work on heat, sent to the Paris Academy in 1807 and printed in 1822, how to compute the coefficients of any shape [@fourier1822]. The proof that the sum gives back the shape came later; the statement is at the end of this section.
+Each term is zero at $x = 0$ and at $x = L$, so the sum fits a string with fixed ends. [Daniel Bernoulli]{.idx key="Bernoulli, Daniel"} wrote the motion of a string as a sum of modes in 1753, and [Euler]{.idx key="Euler, Leonhard"} did not believe that a sum of smooth sines could make a shape with a corner. [Fourier]{.idx key="Fourier, Joseph"} showed in his work on heat, sent to the [Paris Academy]{.idx} in 1807 and printed in 1822, how to compute the coefficients of any shape [@fourier1822]. The proof that the sum gives back the shape came later; the statement is at the end of this section.
 
 ## Orthogonality {#sec:stw-orthogonality}
 
@@ -74,9 +74,9 @@ The partial sums of the series of a string plucked at one fifth of its length (a
 
 A string cannot have a jump, but a signal can, and Chapter 9 needs such signals. The simplest one is a constant, $y_0(x) = h$ for $0 < x < L$. The series of @eq:stw-sine-series is zero at both ends, so near each end it must climb from $0$ to $h$ in a short distance. @eq:stw-coefficients gives
 $$ b_n = \frac{2h}{L}\int_0^L \sin\frac{n\pi x}{L}\,\mathrm{d}x = \frac{2h}{n\pi}\left(1 - \cos n\pi\right) = \begin{cases} 4h/(n\pi) & n \text{ odd} , \\ 0 & n \text{ even} . \end{cases} $$ {#eq:stw-square-coefficients}
-Outside the interval, the series repeats the shape upside down: it is $-h$ for $-L < x < 0$, and so on. So the series is a square wave, which jumps from $-h$ to $h$ at each end of the string. Its coefficients fall only like $1/n$, more slowly than those of the pluck.
+Outside the interval, the series repeats the shape upside down: it is $-h$ for $-L < x < 0$, and so on. So the series is a [square wave]{.idx}, which jumps from $-h$ to $h$ at each end of the string. Its coefficients fall only like $1/n$, more slowly than those of the pluck.
 
-@fig:stw-square-partial shows the partial sums $S_N(x) = \sum_{n=1}^{N} b_n\sin(n\pi x/L)$ for $N = 1, 3, 9, 27$. In the middle they settle on $h$. Near each jump they overshoot. As $N$ grows, the overshoot moves closer to the jump and gets narrower, but it does not get lower. Its height tends to about 9 percent of the jump, $0.179h$ above $h$ for the jump of $2h$. This is the **Gibbs phenomenon**. Wilbraham found it in 1848 [@wilbraham1848], and Gibbs described it again in 1899 [@gibbs1899]. @fig:stw-gibbs-zoom looks at the jump through a magnifying glass.
+@fig:stw-square-partial shows the partial sums $S_N(x) = \sum_{n=1}^{N} b_n\sin(n\pi x/L)$ for $N = 1, 3, 9, 27$. In the middle they settle on $h$. Near each jump they overshoot. As $N$ grows, the overshoot moves closer to the jump and gets narrower, but it does not get lower. Its height tends to about 9 percent of the jump, $0.179h$ above $h$ for the jump of $2h$. This is the **Gibbs phenomenon**. [Wilbraham]{.idx key="Wilbraham, Henry"} found it in 1848 [@wilbraham1848], and [Gibbs]{.idx key="Gibbs, J. Willard"} described it again in 1899 [@gibbs1899]. @fig:stw-gibbs-zoom looks at the jump through a magnifying glass.
 
 ::: figure fig:stw-square-partial {fig=m2-08-square-partial width=1 interactive=stw-fourier-partial}
 The partial sums $S_N$ of the series of the constant $h$ on $[0, L]$, for $N = 1$, $3$, $9$ and $27$ (accent), on the square wave that the series repeats (grey dashed). Look at the height of the first peak next to each jump.
@@ -96,7 +96,7 @@ The theorem that settles the question is proved in Math 3.0 (math3:N8). We state
 Let $y_0$ be piecewise smooth on $[0, L]$: $y_0$ and $y_0'$ are continuous except at a finite number of points, where they have finite limits from each side.
 
 - At each point $x$ with $0 < x < L$ where $y_0$ is continuous, the series @eq:stw-sine-series converges to $y_0(x)$. At a jump it converges to the mean of the two limits, $\tfrac12\left[y_0(x^-) + y_0(x^+)\right]$.
-- When $y_0$ is also continuous on $[0, L]$ and $y_0(0) = y_0(L) = 0$, the convergence is uniform: the largest error over the whole interval tends to zero, and there is no overshoot.
+- When $y_0$ is also continuous on $[0, L]$ and $y_0(0) = y_0(L) = 0$, the convergence is [uniform]{.idx key="convergence!uniform"}: the largest error over the whole interval tends to zero, and there is no overshoot.
 - The coefficients fall like $1/n$ when the shape (or its repeated, upside-down copy) has a jump, like $1/n^2$ when it has a corner, and faster when it is smoother.
 :::
 

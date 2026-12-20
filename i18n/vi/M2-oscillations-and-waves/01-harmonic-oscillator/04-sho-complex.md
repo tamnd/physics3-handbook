@@ -1,7 +1,7 @@
 ---
 title: Biên độ phức
 source: content/M2-oscillations-and-waves/01-harmonic-oscillator/04-sho-complex.md
-source_hash: "9bd4b0b7"
+source_hash: "b2843082"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Những mũi tên quay
 
-Một số phức $z = a + ib$, với $i^2 = -1$, là một điểm của mặt phẳng, hay một mũi tên từ gốc toạ độ đến điểm đó (math3:S23). Độ lớn của nó là $|z| = \sqrt{a^2 + b^2}$. Công thức Euler
+Một [số phức]{.idx} $z = a + ib$, với $i^2 = -1$, là một điểm của mặt phẳng, hay một mũi tên từ gốc toạ độ đến điểm đó (math3:S23). Độ lớn của nó là $|z| = \sqrt{a^2 + b^2}$. [Công thức Euler]{.idx key="công thức Euler"}
 $$ e^{i\theta} = \cos\theta + i\sin\theta $$
 cho mũi tên có độ lớn 1 hợp với trục thực một góc $\theta$. Mỗi số phức có thể được viết là $z = |z|e^{i\theta}$. Ở dạng này các phép nhân rất dễ: nhân với $e^{i\alpha}$ là quay mũi tên một góc $\alpha$. Đặc biệt, $i = e^{i\pi/2}$, nên nhân với $i$ là quay một phần tư vòng, ngược chiều kim đồng hồ.
 
@@ -30,7 +30,7 @@ Mũi tên $\tilde{x}e^{i\omega_0 t}$ trong mặt phẳng phức. Tại $t = 0$ n
 
 ## Đạo hàm trở thành phép nhân
 
-Đạo hàm của một hàm phức theo thời gian thực được tìm theo từng phần: nếu $z(t) = a(t) + ib(t)$ thì $\dot{z} = \dot{a} + i\dot{b}$. Vậy phần thực của đạo hàm là đạo hàm của phần thực.
+Đạo hàm của một hàm phức theo thời gian thực được tìm theo từng phần: nếu $z(t) = a(t) + ib(t)$ thì $\dot{z} = \dot{a} + i\dot{b}$. Vậy [phần thực]{.idx key="số phức!phần thực"} của đạo hàm là đạo hàm của phần thực.
 
 ::: derivation der:sho-complex-derivative (Đạo hàm của một mũi tên quay)
 Cho $z(t) = \tilde{x}e^{i\omega_0 t}$, với $\tilde{x} = Ae^{-i\varphi}$, sao cho $z = A\cos(\omega_0 t - \varphi) + iA\sin(\omega_0 t - \varphi)$. Lấy đạo hàm từng phần:

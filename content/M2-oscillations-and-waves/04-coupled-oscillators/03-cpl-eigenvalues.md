@@ -12,7 +12,7 @@ Put the displacements in a column $\mathbf{x} = (x_1, x_2)$. Then the two equati
 $$ \mathsf{M}\ddot{\mathbf{x}} = -\mathsf{K}\mathbf{x}, \qquad \mathsf{M} = \begin{pmatrix} m_1 & 0 \\ 0 & m_2 \end{pmatrix}, \qquad \mathsf{K} = \begin{pmatrix} k_1 + k_\mathrm{c} & -k_\mathrm{c} \\ -k_\mathrm{c} & k_2 + k_\mathrm{c} \end{pmatrix}. $$ {#eq:cpl-matrix}
 
 ::: definition def:cpl-stiffness-matrix (Stiffness matrix and mass matrix)
-For a system of coupled masses with the displacements $\mathbf{x}$, the **stiffness matrix** $\mathsf{K}$ gives the forces of the springs, $\mathbf{F} = -\mathsf{K}\mathbf{x}$. Its entry $\mathsf{K}_{ij}$ is the force on mass $i$, with the sign changed, when mass $j$ moves by a unit distance and the other masses stay at equilibrium. The mass matrix $\mathsf{M}$ has the masses on its diagonal. The equation of motion is $\mathsf{M}\ddot{\mathbf{x}} = -\mathsf{K}\mathbf{x}$.
+For a system of coupled masses with the displacements $\mathbf{x}$, the **stiffness matrix** $\mathsf{K}$ gives the forces of the springs, $\mathbf{F} = -\mathsf{K}\mathbf{x}$. Its entry $\mathsf{K}_{ij}$ is the force on mass $i$, with the sign changed, when mass $j$ moves by a unit distance and the other masses stay at equilibrium. The [mass matrix]{.idx} $\mathsf{M}$ has the masses on its diagonal. The equation of motion is $\mathsf{M}\ddot{\mathbf{x}} = -\mathsf{K}\mathbf{x}$.
 :::
 
 The letters $\mathsf{K}$ and $\mathsf{M}$ are in sans serif type, as matrices are in Math 3.0 A1 Linear Algebra. The italic letters $K$ and $M$ keep their meanings of M1: a kinetic energy and a mass.
@@ -30,9 +30,9 @@ $$ \mathbf{x}(t) = \mathbf{a}\cos(\omega t - \varphi), $$
 where the column $\mathbf{a} = (a_1, a_2)$ gives the shape of the mode: the ratio of the two amplitudes, and their signs. Then $\ddot{\mathbf{x}} = -\omega^2\mathbf{x}$, and @eq:cpl-matrix becomes $-\omega^2\mathsf{M}\mathbf{a}\cos(\omega t - \varphi) = -\mathsf{K}\mathbf{a}\cos(\omega t - \varphi)$ at all times, so
 $$ (\mathsf{K} - \omega^2\mathsf{M})\,\mathbf{a} = \mathbf{0}. $$ {#eq:cpl-eigen}
 
-This is a pair of linear equations for $a_1$ and $a_2$, with no term on the right. The answer $\mathbf{a} = \mathbf{0}$ always works, but it is no motion. A set of linear equations with a square matrix has an answer other than zero only when the determinant of the matrix is zero (Math 3.0 A1 Linear Algebra). So the normal frequencies are the roots of
+This is a pair of linear equations for $a_1$ and $a_2$, with no term on the right. The answer $\mathbf{a} = \mathbf{0}$ always works, but it is no motion. A set of linear equations with a square matrix has an answer other than zero only when the [determinant]{.idx} of the matrix is zero (Math 3.0 A1 Linear Algebra). So the normal frequencies are the roots of
 $$ \det(\mathsf{K} - \omega^2\mathsf{M}) = 0. $$ {#eq:cpl-det}
-For two masses, @eq:cpl-det is a quadratic equation in $\omega^2$, with two roots $\omega_1^2$ and $\omega_2^2$. For each root, @eq:cpl-eigen gives the ratio $a_2/a_1$, the shape of that mode. When all masses are equal, $\mathsf{M} = m\mathsf{I}$, and @eq:cpl-eigen reads $\mathsf{K}\mathbf{a} = m\omega^2\mathbf{a}$. Then the shapes are the eigenvectors of $\mathsf{K}$, and $m\omega^2$ are its eigenvalues.
+For two masses, @eq:cpl-det is a quadratic equation in $\omega^2$, with two roots $\omega_1^2$ and $\omega_2^2$. For each root, @eq:cpl-eigen gives the ratio $a_2/a_1$, the shape of that mode. When all masses are equal, $\mathsf{M} = m\mathsf{I}$, and @eq:cpl-eigen reads $\mathsf{K}\mathbf{a} = m\omega^2\mathbf{a}$. Then the shapes are the [eigenvectors]{.idx key="eigenvector"} of $\mathsf{K}$, and $m\omega^2$ are its [eigenvalues]{.idx key="eigenvalue"}.
 
 ::: derivation der:cpl-eigen (The modes of the symmetric system as eigenvectors)
 For two equal blocks with equal outer springs, $\mathsf{M} = m\mathsf{I}$, and
@@ -68,7 +68,7 @@ In both modes the heavy block and the light block move with the same frequency. 
 
 ## The modes are orthogonal
 
-The shapes of the modes are orthogonal in another sense. Weight each product by the mass of its block: $a_1 b_1 m_1 + a_2 b_2 m_2 = (1)(1)(1) + (1.366)(-0.366)(2) = 0$. In matrices, $\mathbf{a}^\mathsf{T}\mathsf{M}\mathbf{b} = 0$. This is true for any two modes with different frequencies.
+The shapes of the modes are [orthogonal]{.idx key="orthogonality!of normal modes"} in another sense. Weight each product by the mass of its block: $a_1 b_1 m_1 + a_2 b_2 m_2 = (1)(1)(1) + (1.366)(-0.366)(2) = 0$. In matrices, $\mathbf{a}^\mathsf{T}\mathsf{M}\mathbf{b} = 0$. This is true for any two modes with different frequencies.
 
 ::: derivation der:cpl-orthogonal (The modes are orthogonal with the weight of the masses)
 Let $\mathbf{a}$ and $\mathbf{b}$ be the shapes of two modes, with $\mathsf{K}\mathbf{a} = \omega_1^2\mathsf{M}\mathbf{a}$ and $\mathsf{K}\mathbf{b} = \omega_2^2\mathsf{M}\mathbf{b}$. Multiply the first equation on the left by $\mathbf{b}^\mathsf{T}$ and the second by $\mathbf{a}^\mathsf{T}$:
@@ -86,13 +86,13 @@ The shapes of the two modes of @ex:cpl-unequal, $\mathbf{a} = (1, 1.37)$ and $\m
 
 The orthogonality gives the amplitudes of the modes at once. Let the blocks start at rest at $\mathbf{x}(0)$. Then $\mathbf{x}(t) = c_1\mathbf{a}\cos\omega_1 t + c_2\mathbf{b}\cos\omega_2 t$, and at $t = 0$, $\mathbf{x}(0) = c_1\mathbf{a} + c_2\mathbf{b}$. Multiply on the left by $\mathbf{a}^\mathsf{T}\mathsf{M}$. The term in $\mathbf{b}$ goes to zero, and
 $$ c_1 = \frac{\mathbf{a}^\mathsf{T}\mathsf{M}\,\mathbf{x}(0)}{\mathbf{a}^\mathsf{T}\mathsf{M}\mathbf{a}}, \qquad c_2 = \frac{\mathbf{b}^\mathsf{T}\mathsf{M}\,\mathbf{x}(0)}{\mathbf{b}^\mathsf{T}\mathsf{M}\mathbf{b}}. $$ {#eq:cpl-coefficients}
-This is how a Fourier coefficient is found in Chapter 8, with a sum over many masses in place of two.
+This is how a [Fourier coefficient]{.idx} is found in Chapter 8, with a sum over many masses in place of two.
 
 ::: check chk:cpl-coefficients
 The blocks of @ex:cpl-unequal start at rest with $x_1 = 0$ and $x_2 = \qty{1.0}{cm}$. Find $c_1$ and $c_2$ from @eq:cpl-coefficients, and check that $c_1\mathbf{a} + c_2\mathbf{b} = \mathbf{x}(0)$.
 :::
 
-The method of this section does not depend on the number of masses. For $N$ masses, $\mathsf{K}$ and $\mathsf{M}$ are $N \times N$ matrices, @eq:cpl-det has $N$ roots, and there are $N$ normal modes, orthogonal with the weight of the masses. Chapter 5 finds them for a chain of equal masses. M3 Analytical Mechanics writes $\mathsf{K}$ and $\mathsf{M}$ from the potential and the kinetic energy of any system near a stable equilibrium, with angles and other coordinates in place of displacements.
+The method of this section does not depend on the number of masses. For $N$ masses, $\mathsf{K}$ and $\mathsf{M}$ are $N \times N$ matrices, @eq:cpl-det has $N$ roots, and there are $N$ normal modes, orthogonal with the weight of the masses. Chapter 5 finds them for a chain of equal masses. M3 Analytical Mechanics writes $\mathsf{K}$ and $\mathsf{M}$ from the potential and the kinetic energy of any system near a [stable equilibrium]{.idx key="equilibrium!stable"}, with angles and other coordinates in place of displacements.
 
 ::: simulation sim:cpl-chain (Normal modes from the matrices) {sim=chain}
 The program `chain` finds the normal modes of masses joined by springs as the eigenvalues and the eigenvectors of a matrix made from $\mathsf{K}$ and $\mathsf{M}$. It also moves the masses, both as a sum of modes and step by step. Its test with two equal masses gives $\sqrt{k/m}$ in phase and $\sqrt{(k + 2k_\mathrm{c})/m}$ in opposite phase, to the round-off of the computer. You set the masses, the spring constants and the number of masses. Chapter 5 uses the same program for chains of many masses.

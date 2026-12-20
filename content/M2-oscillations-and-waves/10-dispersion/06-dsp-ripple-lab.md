@@ -2,12 +2,12 @@
 title: Lab
 ---
 
-This chapter has two labs. In the first you make ripples in a glass dish with a small loudspeaker and measure their speed against their wavelength. The ripples are short enough that surface tension and gravity both matter, so you see the smallest speed of @sec:dsp-min-speed in your own kitchen. The table and the graphs of the first lab show simulated readings, not a measurement. In the second you read the swell of a far storm in the buoy record of @sec:dsp-swell-buoy and test how much the distance depends on the way you read the ridge.
+This chapter has two labs. In the first you make ripples in a glass dish with a [small loudspeaker]{.idx key="speaker"} and measure their speed against their wavelength. The ripples are short enough that surface tension and gravity both matter, so you see the smallest speed of @sec:dsp-min-speed in your own kitchen. The table and the graphs of the first lab show simulated readings, not a measurement. In the second you read the swell of a far storm in the buoy record of @sec:dsp-swell-buoy and test how much the distance depends on the way you read the ridge.
 
 ::: lab lab:dsp-ripples (The speed of ripples) {kind=home kit=kitchen}
 *Goal.* Measure the wavelength $\lambda$ of ripples on water at several frequencies $f$ from $\qty{8}{Hz}$ to $\qty{60}{Hz}$. Plot the phase velocity $v_\mathrm{p} = f\lambda$ against $\lambda$ and compare it with the relation of @eq:dsp-water. Find the surface tension of your water and the smallest speed of the ripples.
 
-*Kit.* A glass baking dish, about $\qty{20}{cm}$ by $\qty{30}{cm}$, and a sheet of white paper under it. Water from the tap. A small loudspeaker, 5 to 10 cm across, with an amplifier, for example one of a pair of powered computer speakers, and a cable from a phone. A free tone generator app on the phone, for example phyphox. A bendy drinking straw and some tape. Plastic food wrap. A small lamp or the torch of a second phone, and a pile of books or a stand to hold it about $\qty{1}{m}$ above the paper. A ruler and a tape measure. A phone camera.
+*Kit.* A glass baking dish, about $\qty{20}{cm}$ by $\qty{30}{cm}$, and a sheet of white paper under it. Water from the tap. A small loudspeaker, 5 to 10 cm across, with an amplifier, for example one of a pair of powered computer speakers, and a cable from a phone. A free tone generator app on the phone, for example [phyphox]{.idx}. A bendy drinking straw and some tape. Plastic food wrap. A small lamp or the torch of a second phone, and a pile of books or a stand to hold it about $\qty{1}{m}$ above the paper. A ruler and a tape measure. A phone camera.
 
 *Set-up.* @fig:dsp-lab-setup shows the set-up.
 

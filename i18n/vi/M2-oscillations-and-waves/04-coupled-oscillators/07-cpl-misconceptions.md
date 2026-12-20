@@ -1,12 +1,12 @@
 ---
 title: Các quan niệm sai
 source: content/M2-oscillations-and-waves/04-coupled-oscillators/07-cpl-misconceptions.md
-source_hash: "9d34d014"
+source_hash: "9e9557a3"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
 
-Năm ý sai về các dao động tử liên kết là phổ biến, kể cả ở những học sinh giải được các bài tập của chương này. Mỗi ý dưới đây đi kèm với bằng chứng chống lại nó.
+Năm [ý sai]{.idx key="quan niệm sai!về dao động tử liên kết"} về các dao động tử liên kết là phổ biến, kể cả ở những học sinh giải được các bài tập của chương này. Mỗi ý dưới đây đi kèm với bằng chứng chống lại nó.
 
 ::: misconception mis:cpl-energy-lost (Các con lắc dừng rồi lại chạy vì năng lượng bị mất đi rồi lại có lại)
 Khi con lắc 1 đứng yên, năng lượng của nó không mất đi. Nó ở trong con lắc 2, con lắc đang lắc mạnh nhất vào lúc đó. Theo @eq:cpl-beat-energy, tổng $E_1 + E_2$ giữ không đổi trong một chu kì phách, nếu bỏ qua năng lượng nhỏ của liên kết và sự mất mát chậm vào không khí (@sec:cpl-beats). Năng lượng của mỗi mode chuẩn cũng không đổi (@eq:cpl-mode-energy). Hãy quan sát cả hai chai trong bài thực hành của @sec:cpl-coupled-pendulums: một chai chỉ yên lặng khi chai kia lắc mạnh nhất.
@@ -21,7 +21,7 @@ Một liên kết yếu cho một tác dụng chậm, không phải một tác d
 :::
 
 ::: misconception mis:cpl-beat-frequency (Phách là một tần số thứ ba trong chuyển động)
-Chuyển động của con lắc 1 chỉ chứa hai tần số của mode, $\omega_1$ và $\omega_2$ (@eq:cpl-beats). Sự tăng giảm chậm của biên độ của nó là hai mode đi vào và ra khỏi sự đồng pha. Một tổng của hai tần số gần nhau trông như một dao động nhanh với $\bar\omega$ cùng một đường bao chậm (@sec:cpl-beats). Một phổ của $x_1(t)$ cho hai đỉnh, ở $\omega_1$ và $\omega_2$, và không có gì ở $\omega_2 - \omega_1$. Với âm thanh, tai nghe đường bao như một tiếng rung nhịp, nhưng không khí chỉ mang hai âm (@fig:cpl-sound-beats).
+Chuyển động của con lắc 1 chỉ chứa hai tần số của mode, $\omega_1$ và $\omega_2$ (@eq:cpl-beats). Sự tăng giảm chậm của biên độ của nó là hai mode đi vào và ra khỏi sự đồng pha. Một tổng của hai tần số gần nhau trông như một dao động nhanh với $\bar\omega$ cùng một đường bao chậm (@sec:cpl-beats). Một [phổ]{.idx} của $x_1(t)$ cho hai đỉnh, ở $\omega_1$ và $\omega_2$, và không có gì ở $\omega_2 - \omega_1$. Với âm thanh, tai nghe đường bao như một tiếng rung nhịp, nhưng không khí chỉ mang hai âm (@fig:cpl-sound-beats).
 :::
 
 ::: misconception mis:cpl-one-frequency (Hai con lắc giống nhau có liên kết thì có một tần số)

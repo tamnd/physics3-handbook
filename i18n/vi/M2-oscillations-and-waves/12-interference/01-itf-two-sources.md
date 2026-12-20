@@ -1,12 +1,12 @@
 ---
 title: Hai nguồn
 source: content/M2-oscillations-and-waves/12-interference/01-itf-two-sources.md
-source_hash: "a4710791"
+source_hash: "7527ddf2"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
 
-Hai cái loa phát cùng một âm. Hãy đi dọc theo một đường thẳng trước chúng, và âm thanh lúc to lúc nhỏ: có những chỗ âm to và những chỗ âm nhỏ. Mục này tìm xem các chỗ đó ở đâu. Cả hai sóng tới mỗi điểm, và nguyên lí chồng chất (@sec:weq-linearity) cộng chúng lại. Tổng của chúng phụ thuộc vào quãng đường mà mỗi sóng đã đi. Kết quả là một hình ảnh cố định gồm các đường âm to và các đường âm nhỏ, và một công thức cho cường độ tại mỗi điểm. Phần cuối cho thấy các chỗ âm nhỏ không phá huỷ năng lượng.
+Hai cái loa phát cùng một âm. Hãy đi dọc theo một đường thẳng trước chúng, và âm thanh lúc to lúc nhỏ: có những chỗ âm to và những chỗ âm nhỏ. Mục này tìm xem các chỗ đó ở đâu. Cả hai sóng tới mỗi điểm, và [nguyên lí chồng chất]{.idx key="chồng chất, nguyên lí"} (@sec:weq-linearity) cộng chúng lại. Tổng của chúng phụ thuộc vào quãng đường mà mỗi sóng đã đi. Kết quả là một hình ảnh cố định gồm các đường âm to và các đường âm nhỏ, và một công thức cho cường độ tại mỗi điểm. Phần cuối cho thấy các chỗ âm nhỏ không phá huỷ năng lượng.
 
 ## Hiệu đường đi {#sec:itf-path-difference}
 
@@ -34,13 +34,13 @@ Một chỗ âm nhỏ chỉ im lặng hẳn khi hai biên độ bằng nhau. Ph�
 
 ## Các đường âm to và các đường âm nhỏ {#sec:itf-hyperbolas}
 
-Mọi điểm có cùng một giá trị $\Delta$ nằm trên một đường cong. Trên đường đó, hiệu các khoảng cách tới hai điểm cố định không đổi. Đây chính là định nghĩa của một hypebol nhận hai nguồn làm hai tiêu điểm. Trong không gian, mặt ứng với một giá trị $\Delta$ là mặt mà hypebol này tạo ra khi quay quanh đường thẳng $S_1 S_2$. Trong mỗi mặt phẳng đi qua hai nguồn, nó là một hypebol. Giá trị $\Delta = 0$ cho một đường thẳng, đường trung trực. Đặt $O$ ở gốc toạ độ, trục $x$ dọc theo đường trung trực và $S_1$ tại $(0, d/2)$; khi đó nhánh ở phía $S_1$ là
+Mọi điểm có cùng một giá trị $\Delta$ nằm trên một đường cong. Trên đường đó, hiệu các khoảng cách tới hai điểm cố định không đổi. Đây chính là định nghĩa của một [hypebol]{.idx key="hypebol!của các điểm yên lặng"} nhận hai nguồn làm hai tiêu điểm. Trong không gian, mặt ứng với một giá trị $\Delta$ là mặt mà hypebol này tạo ra khi quay quanh đường thẳng $S_1 S_2$. Trong mỗi mặt phẳng đi qua hai nguồn, nó là một hypebol. Giá trị $\Delta = 0$ cho một đường thẳng, đường trung trực. Đặt $O$ ở gốc toạ độ, trục $x$ dọc theo đường trung trực và $S_1$ tại $(0, d/2)$; khi đó nhánh ở phía $S_1$ là
 
 $$ \frac{y^2}{(\Delta/2)^2} - \frac{x^2}{d^2/4 - \Delta^2/4} = 1, \qquad y > 0. $$ {#eq:itf-hyperbola}
 
 Độ lớn của $\Delta$ không bao giờ vượt quá $d$, vì một cạnh của tam giác $S_1 S_2 P$ không bao giờ dài hơn tổng hai cạnh kia. Vậy số đường âm to và đường âm nhỏ là hữu hạn. Một đường âm to có $|n| \le d/\lambda$. Hai nguồn cách nhau chưa tới nửa bước sóng thì không có đường âm nhỏ nào.
 
-@fig:itf-two-sources cho thấy hình ảnh giao thoa của hai loa trong @ex:itf-two-speakers. Hình bên trái là tổng của hai sóng tại một thời điểm. Một khay gợn sóng cho thấy cùng hình ảnh đó trên mặt nước: hai cần rung gõ nhẹ vào mặt nước cùng pha, và một ngọn đèn phía trên khay chiếu các đỉnh sóng thành những vạch sáng lên một màn bên dưới. Các vòng sóng của hai cần rung cắt nhau. Dọc theo một số đường cong, một đỉnh sóng của hệ này luôn gặp một hõm sóng của hệ kia, và nước ở đó không dao động. Đó là các đường âm nhỏ, và chúng toả ra từ khoảng giữa hai cần rung. Hình bên phải cho thấy cường độ trung bình, đại lượng mà micrô hay tai đo được.
+@fig:itf-two-sources cho thấy hình ảnh giao thoa của hai loa trong @ex:itf-two-speakers. Hình bên trái là tổng của hai sóng tại một thời điểm. Một [khay gợn sóng]{.idx} cho thấy cùng hình ảnh đó trên mặt nước: hai cần rung gõ nhẹ vào mặt nước cùng pha, và một ngọn đèn phía trên khay chiếu các đỉnh sóng thành những vạch sáng lên một màn bên dưới. Các vòng sóng của hai cần rung cắt nhau. Dọc theo một số đường cong, một đỉnh sóng của hệ này luôn gặp một hõm sóng của hệ kia, và nước ở đó không dao động. Đó là các đường âm nhỏ, và chúng toả ra từ khoảng giữa hai cần rung. Hình bên phải cho thấy cường độ trung bình, đại lượng mà micrô hay tai đo được.
 
 ::: figure fig:itf-two-sources {fig=m2-12-two-sources width=1 interactive=itf-two-sources}
 Hai nguồn cùng pha, nhìn từ trên xuống. (a) Hãy tìm các đường cong ở đó đỉnh sóng (màu đỏ) của sóng này gặp hõm sóng (màu xám) của sóng kia, và mặt nước giữ phẳng. (b) Hãy đi theo một đường âm nhỏ đứt nét hay một đường âm to liền nét ra xa các nguồn: mỗi đường là một hypebol, và ở xa mỗi đường trở thành một đường thẳng. Trong hình động, hãy kéo các nguồn hay thay đổi $\lambda$, và quan sát các đường dịch chuyển.
