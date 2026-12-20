@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/M1-mechanics/13-accelerated-frames/solutions.md
-source_hash: "e171fd2f"
+source_hash: "5652753a"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
@@ -221,7 +221,7 @@ Các thành phần của lực theo cùng quy tắc: $F_x = F'_x C - F'_y S$ và
 :::
 
 ::: solution exr:football-kick
-(a) Quả bóng rời chân với tốc độ nằm ngang $v'_y$ và tốc độ thẳng đứng $v'_z$, cả hai bằng $25\cos 45^\circ\ \mathrm{m/s} = 17{,}68\ \mathrm{m/s}$. Nó bay trong $T = 2v'_z/g = 3{,}60\ \mathrm{s}$ và rơi cách $17{,}68 \times 3{,}60\ \mathrm{m} = 63{,}7\ \mathrm{m}$. (b) Như trong @exr:cannon-ball, chuyển động nằm ngang cho $\Omega v'_y T^2\sin\lambda = 7{,}292 \times 10^{-5} \times 17{,}68 \times 12{,}99 \times 0{,}7071\ \mathrm{m} = 11{,}8\ \mathrm{mm}$ về phía đông, và chuyển động thẳng đứng cho $\Omega\cos\lambda\,g T^3/6 = 3{,}9\ \mathrm{mm}$ về phía tây. (c) Độ lệch tổng khoảng 8 mm về phía đông, nhỏ hơn một phần mười kích thước quả bóng. Một cơn gió nhẹ hay một sai sót nhỏ của bàn chân làm quả bóng lệch hàng mét. Lực Coriolis không giúp gì cho cầu thủ.
+(a) Quả bóng rời chân với tốc độ nằm ngang $v'_y$ và tốc độ thẳng đứng $v'_z$, cả hai bằng $25\cos 45^\circ\ \mathrm{m/s} = 17{,}68\ \mathrm{m/s}$. Nó bay trong $T = 2v'_z/g = 3{,}604\ \mathrm{s}$ và rơi cách $17{,}68 \times 3{,}604\ \mathrm{m} = 63{,}7\ \mathrm{m}$. (b) Như trong @exr:cannon-ball, chuyển động nằm ngang cho $\Omega v'_y T^2\sin\lambda = 7{,}292 \times 10^{-5} \times 17{,}68 \times 12{,}99 \times 0{,}7071\ \mathrm{m} = 11{,}8\ \mathrm{mm}$ về phía đông, và chuyển động thẳng đứng cho $\Omega\cos\lambda\,g T^3/6 = 3{,}9\ \mathrm{mm}$ về phía tây. (c) Độ lệch tổng khoảng 8 mm về phía đông, nhỏ hơn một phần mười kích thước quả bóng. Một cơn gió nhẹ hay một sai sót nhỏ của bàn chân làm quả bóng lệch hàng mét. Lực Coriolis không giúp gì cho cầu thủ.
 :::
 
 ::: answer exr:foucault-no-coriolis

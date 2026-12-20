@@ -217,7 +217,7 @@ The force has the same rule between its parts: $F_x = F'_x C - F'_y S$ and $F_y 
 :::
 
 ::: solution exr:football-kick
-(a) The ball leaves with the horizontal speed $v'_y$ and the vertical speed $v'_z$, both $25\cos 45^\circ\ \mathrm{m/s} = 17.68\ \mathrm{m/s}$. It flies for $T = 2v'_z/g = 3.60\ \mathrm{s}$ and lands $17.68 \times 3.60\ \mathrm{m} = 63.7\ \mathrm{m}$ away. (b) As in @exr:cannon-ball, the horizontal motion gives $\Omega v'_y T^2\sin\lambda = 7.292 \times 10^{-5} \times 17.68 \times 12.99 \times 0.7071\ \mathrm{m} = 11.8\ \mathrm{mm}$ east, and the vertical motion gives $\Omega\cos\lambda\,g T^3/6 = 3.9\ \mathrm{mm}$ west. (c) The net deflection is about 8 mm to the east, less than a tenth of the size of the ball. A light wind or a small error of the foot moves the ball by metres. The Coriolis force is of no use to the player.
+(a) The ball leaves with the horizontal speed $v'_y$ and the vertical speed $v'_z$, both $25\cos 45^\circ\ \mathrm{m/s} = 17.68\ \mathrm{m/s}$. It flies for $T = 2v'_z/g = 3.604\ \mathrm{s}$ and lands $17.68 \times 3.604\ \mathrm{m} = 63.7\ \mathrm{m}$ away. (b) As in @exr:cannon-ball, the horizontal motion gives $\Omega v'_y T^2\sin\lambda = 7.292 \times 10^{-5} \times 17.68 \times 12.99 \times 0.7071\ \mathrm{m} = 11.8\ \mathrm{mm}$ east, and the vertical motion gives $\Omega\cos\lambda\,g T^3/6 = 3.9\ \mathrm{mm}$ west. (c) The net deflection is about 8 mm to the east, less than a tenth of the size of the ball. A light wind or a small error of the foot moves the ball by metres. The Coriolis force is of no use to the player.
 :::
 
 ::: answer exr:foucault-no-coriolis
