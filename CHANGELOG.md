@@ -20,6 +20,7 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ### Changed
 
+- The page budget of M2 chapter 10 (Dispersion) is now 44 pages, the pages that `phb` counts for the complete chapter, and the M2 volume goes from 386 to 406 pages, in `content/` and in `i18n/vi/`. Section 2.3 of `docs/plan/volumes/M2.md` gives the reason. The figures stay; only repetition is cut.
 - The page budgets of M1 and E1 come from the measured pages: each complete chapter has the pages of its last build rounded up to an even number, and each chapter that is not complete has its first budget times 1.8 (or its measured pages, if they are more). M1 goes from 480 to 710 pages and E1 from 460 to 748, in `content/` and in `i18n/vi/`. Sections 2.3 of `docs/plan/volumes/M1.md` and `E1.md` give the reason. `phb check` gives no B001 fault now.
 
 ## [0.1.5] - 2026-12-20

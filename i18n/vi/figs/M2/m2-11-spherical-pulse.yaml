@@ -1,0 +1,4 @@
+# The labels of figs/M2/m2-11-spherical-pulse.py in Vietnamese.
+'(a)~the pulse': '(a)~xung'
+'(b)~r times the pulse': '(b)~r nhân xung'
+'Two graphs against r. Left: three bumps of the same width with their peaks at r equal to 1, 2 and 4; the heights are 1, one half and one quarter, on a dashed grey curve one over r. Right: r times psi for the same three moments; the three bumps are the same, all of height 1.': 'Hai đồ thị theo r. Bên trái: ba bướu cùng bề rộng có đỉnh ở r bằng 1, 2 và 4; độ cao là 1, một nửa và một phần tư, nằm trên một đường cong đứt nét màu xám một trên r. Bên phải: r nhân psi ở cùng ba thời điểm; ba bướu giống hệt nhau, đều cao 1.'

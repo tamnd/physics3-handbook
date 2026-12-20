@@ -1,0 +1,7 @@
+# The labels of figs/M2/m2-11-doppler-ratio.py in Vietnamese.
+'car': 'xe'
+'moving source': 'nguồn chuyển động'
+'moving observer': 'người quan sát chuyển động'
+'moving apart': 'ra xa nhau'
+'moving closer': 'lại gần nhau'
+'A graph of f prime over f against u over v from minus 1 to 1. The curve for a moving source rises slowly on the left and steeply on the right, toward infinity at u equal to v, and passes 2 at one half. The straight line for a moving observer passes 1.5 at one half and 0 at minus 1. Both pass through 1 at zero with the same slope. A key at the top left names the two lines. A thin vertical line marks the car of the worked example at 0.0875.': 'Đồ thị f phẩy trên f theo u trên v từ trừ 1 tới 1. Đường cong cho nguồn chuyển động tăng chậm ở bên trái và dốc ở bên phải, tiến tới vô cùng khi u bằng v, và đi qua 2 ở một nửa. Đường thẳng cho người quan sát chuyển động đi qua 1,5 ở một nửa và 0 ở trừ 1. Cả hai đi qua 1 ở không với cùng hệ số góc. Một chú giải ở góc trên bên trái gọi tên hai đường. Một đường thẳng đứng mảnh đánh dấu chiếc xe của ví dụ ở 0,0875.'

@@ -882,6 +882,39 @@ entries:
     vi: vệt sóng sau tàu
     home: M2
     source: university textbooks
+  # M2, chapter 11
+  - en: membrane
+    vi: màng
+    home: M2
+    source: university textbooks
+  - en: nodal line
+    vi: đường nút
+    home: M2
+    source: university textbooks
+  - en: spherical wave
+    vi: sóng cầu
+    home: M2
+    source: university textbooks
+  - en: wavefront
+    vi: mặt sóng
+    home: M2
+    source: university textbooks
+  - en: inverse square law of intensity
+    vi: định luật nghịch đảo bình phương của cường độ
+    home: M2
+    source: university textbooks
+  - en: Doppler effect
+    vi: hiệu ứng Doppler
+    home: M2
+    source: university textbooks
+  - en: Mach cone
+    vi: nón Mach
+    home: M2
+    source: university textbooks
+  - en: Bessel function
+    vi: hàm Bessel
+    home: M2
+    source: university textbooks
   # E1
   - en: electric charge
     vi: điện tích

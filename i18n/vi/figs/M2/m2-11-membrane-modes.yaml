@@ -1,0 +1,4 @@
+# The labels of figs/M2/m2-11-membrane-modes.py in Vietnamese.
+'(a)~rectangle, $(2, 1)$': '(a)~hình chữ nhật, $(2, 1)$'
+'(b)~circle, $(1, 1)$': '(b)~hình tròn, $(1, 1)$'
+'Two membranes drawn in space at the moment of largest displacement. Left: a rectangle in the mode (2, 1). One half bulges up and is tinted red, the other half dips down and is grey, and the line between them, across the middle of the long side, stays still. Right: a circular membrane in the mode (1, 1). One half bulges up and the other dips down, and the diameter between them stays still.': 'Hai màng vẽ trong không gian ở lúc độ dịch chuyển lớn nhất. Trái: một hình chữ nhật ở mode (2, 1). Một nửa phồng lên và tô màu đỏ, nửa kia lõm xuống và tô màu xám, và đường giữa chúng, cắt ngang chính giữa cạnh dài, đứng yên. Phải: một màng tròn ở mode (1, 1). Một nửa phồng lên và nửa kia lõm xuống, và đường kính giữa chúng đứng yên.'

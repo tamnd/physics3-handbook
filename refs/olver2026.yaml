@@ -1,0 +1,9 @@
+key: olver2026
+type: web
+authors: [F. W. J. Olver, A. B. Olde Daalhuis, D. W. Lozier, B. I. Schneider, R. F. Boisvert, C. W. Clark, B. R. Miller, B. V. Saunders, H. S. Cohl, M. A. McClain]
+title: NIST Digital Library of Mathematical Functions, Section 10.21, Zeros of Bessel functions
+url: https://dlmf.nist.gov/10.21
+year: 2026
+accessed: 2026-12-20
+open: true
+note: The zeros j_mn of the Bessel functions, their interlacing and McMahon's expansion for large n (equation 10.21.19). Release 1.2.8 of 2026-09-15. Chapter 11 of M2 takes the table of zeros of a drum from it, checked against the power series.

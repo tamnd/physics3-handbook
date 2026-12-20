@@ -1,0 +1,4 @@
+# The labels of figs/M2/m2-11-doppler-signs.py in Vietnamese.
+'$v_\mathrm{obs} > 0$': '$v_\mathrm{obs} > 0$'
+'air at rest': 'không khí đứng yên'
+'A source S on the left and an observer O on the right on one line. An arrow v src from S points right, toward O, and an arrow v obs from O points left, toward S. The words say that each speed is positive toward the other and is measured relative to the air.': 'Một nguồn S ở bên trái và một người quan sát O ở bên phải trên cùng một đường thẳng. Một mũi tên v src từ S chỉ sang phải, về phía O, và một mũi tên v obs từ O chỉ sang trái, về phía S. Dòng chữ cho biết mỗi tốc độ là dương khi hướng về phía bên kia và được đo so với không khí.'

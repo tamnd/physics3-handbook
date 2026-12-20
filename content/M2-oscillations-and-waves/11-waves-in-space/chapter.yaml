@@ -1,0 +1,7 @@
+title: Waves in two and three dimensions
+budget: 24
+concepts: [membrane, nodal-line, spherical-wave, inverse-square-law-of-intensity, doppler-effect, mach-cone]
+figures: [m2-11-opening, m2-11-predict-overtones, m2-11-membrane-patch, m2-11-rect-modes, m2-11-membrane-modes, m2-11-square-degenerate, m2-11-bessel, m2-11-drum-modes, m2-11-drum-vs-string, m2-11-tabla-timpani, m2-11-plane-wavefronts, m2-11-spherical-pulse, m2-11-spherical-wavefronts, m2-11-energy-spheres, m2-11-intensity-loglog, m2-11-doppler-source, m2-11-doppler-observer, m2-11-doppler-signs, m2-11-doppler-ratio, m2-11-car-pass, m2-11-mach-cone, m2-11-exr-square-13, m2-11-exr-drum-pattern, m2-11-exr-two-meters, m2-11-exr-bat-wall, m2-11-exr-jet-boom]
+sims: []
+data: []
+sources: [chladni1787, rayleigh1877, olver2026, raman1934, fletcher1998, cramer1993, pierce2019, iso1993, doppler1842, buysballot1845]

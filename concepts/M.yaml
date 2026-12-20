@@ -1473,14 +1473,15 @@
     vi: màng
   forms:
     en: [membranes]
-  home: M2/11-waves-in-space
+  home: M2/11-waves-in-space/01-wsp-membrane
   prerequisites: [wave-equation]
 - id: nodal-line
   term:
     en: nodal line
+    vi: đường nút
   forms:
     en: [nodal lines]
-  home: M2/11-waves-in-space
+  home: M2/11-waves-in-space/01-wsp-membrane
   prerequisites: [membrane, node]
 - id: spherical-wave
   term:
@@ -1488,23 +1489,25 @@
     vi: sóng cầu
   forms:
     en: [spherical waves]
-  home: M2/11-waves-in-space
+  home: M2/11-waves-in-space/03-wsp-plane-spherical
   prerequisites: [wave-equation, intensity]
 - id: inverse-square-law-of-intensity
   term:
     en: inverse square law of intensity
-  home: M2/11-waves-in-space
+    vi: định luật nghịch đảo bình phương của cường độ
+  home: M2/11-waves-in-space/03-wsp-plane-spherical
   prerequisites: [spherical-wave]
 - id: doppler-effect
   term:
     en: Doppler effect
     vi: hiệu ứng Doppler
-  home: M2/11-waves-in-space
+  home: M2/11-waves-in-space/04-wsp-doppler
   prerequisites: [wave-speed]
 - id: mach-cone
   term:
     en: Mach cone
-  home: M2/11-waves-in-space
+    vi: nón Mach
+  home: M2/11-waves-in-space/04-wsp-doppler
   prerequisites: [doppler-effect]
 - id: interference
   term:

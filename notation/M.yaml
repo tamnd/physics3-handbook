@@ -488,3 +488,76 @@ symbols:
     concept: ""
     volume: M2/10-dispersion
     local: true
+  # M2 Oscillations and Waves, chapter 11
+  - latex: \sigma
+    macro: ""
+    meaning: mass per area of a membrane
+    concept: "membrane"
+    volume: M2/11-waves-in-space
+    local: true
+  - latex: S
+    macro: ""
+    meaning: tension per length of a membrane; not the frame S of M1
+    concept: "membrane"
+    volume: M2/11-waves-in-space
+    local: true
+  - latex: L_x
+    macro: ""
+    meaning: side of a rectangular membrane along x
+    concept: ""
+    volume: M2/11-waves-in-space
+    local: true
+  - latex: L_y
+    macro: ""
+    meaning: side of a rectangular membrane along y
+    concept: ""
+    volume: M2/11-waves-in-space
+    local: true
+  - latex: R
+    macro: ""
+    meaning: radius of a circular membrane
+    concept: ""
+    volume: M2/11-waves-in-space
+    local: true
+  - latex: j_{mn}
+    macro: ""
+    meaning: zero number n of the Bessel function J_m
+    concept: ""
+    volume: M2/11-waves-in-space
+    local: true
+  - latex: \mathbf{k}
+    macro: ""
+    meaning: wave vector, k times the direction of travel
+    concept: ""
+    volume: M2/11-waves-in-space
+    local: false
+  - latex: \alpha
+    macro: ""
+    meaning: absorption coefficient of sound in air; not the angular acceleration of M1
+    concept: ""
+    volume: M2/11-waves-in-space
+    local: true
+  - latex: v_\mathrm{src}
+    macro: ""
+    meaning: speed of a source relative to the medium, positive toward the observer
+    concept: "doppler-effect"
+    volume: M2/11-waves-in-space
+    local: false
+  - latex: v_\mathrm{obs}
+    macro: ""
+    meaning: speed of an observer relative to the medium, positive toward the source
+    concept: "doppler-effect"
+    volume: M2/11-waves-in-space
+    local: false
+  - latex: 'f'''
+    macro: ""
+    meaning: frequency that the observer measures
+    concept: "doppler-effect"
+    volume: M2/11-waves-in-space
+    local: false
+  - latex: \theta_\mathrm{M}
+    macro: ""
+    meaning: Mach angle, the half-angle of a Mach cone
+    concept: "mach-cone"
+    volume: M2/11-waves-in-space
+    local: false
