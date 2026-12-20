@@ -651,3 +651,43 @@
     en: [RLC circuits]
   home: E1/11-inductance-ac/04-lac-lc
   prerequisites: [lc-circuit, resistance]
+- id: ferromagnetism
+  term:
+    en: ferromagnetism
+    vi: tính sắt từ
+  forms:
+    en: [ferromagnetic, ferromagnet]
+  home: E1/09-magnetism-in-matter/04-mmt-ferro
+  prerequisites: [paramagnetism, magnetization]
+- id: curie-temperature
+  term:
+    en: Curie temperature
+    vi: nhiệt độ Curie
+  home: E1/09-magnetism-in-matter/04-mmt-ferro
+  prerequisites: [ferromagnetism]
+- id: magnetic-domain
+  term:
+    en: magnetic domain
+    vi: đômen từ
+  forms:
+    en: [magnetic domains]
+  home: E1/09-magnetism-in-matter/04-mmt-ferro
+  prerequisites: [ferromagnetism]
+- id: hysteresis
+  term:
+    en: hysteresis
+    vi: từ trễ
+  home: E1/09-magnetism-in-matter/04-mmt-ferro
+  prerequisites: [ferromagnetism, magnetic-field-strength]
+- id: remanence
+  term:
+    en: remanence
+    vi: cảm ứng từ dư
+  home: E1/09-magnetism-in-matter/04-mmt-ferro
+  prerequisites: [hysteresis]
+- id: coercivity
+  term:
+    en: coercivity
+    vi: lực kháng từ
+  home: E1/09-magnetism-in-matter/04-mmt-ferro
+  prerequisites: [hysteresis]

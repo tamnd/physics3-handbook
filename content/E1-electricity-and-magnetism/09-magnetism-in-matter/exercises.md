@@ -49,3 +49,23 @@ In the two-state model of @der:mmt-curie, take moments of one Bohr magneton. (a)
 ::: figure fig:mmt-exr-two-state {fig=e1-09-exr-two-state width=0.6}
 The mean moment along the field in the two-state model, $\tanh x$, and Curie's law, the dashed line $x$. The dots are at $x = 1.68$.
 :::
+
+::: exercise exr:mmt-lab-moment {level=2 kind=data}
+Suppose that in @lab:mmt-magnet-moment you read, after you subtract the background, $\qty{370}{\mu T}$ at $z = \qty{6.0}{cm}$ and $\qty{46}{\mu T}$ at $z = \qty{12.0}{cm}$, the mean of the two faces. (a) Do the two readings agree with a fall as $1/z^3$? (b) Find $m$ from the reading at $\qty{6.0}{cm}$. (c) The magnet is a disc of diameter $\qty{10}{mm}$ and thickness $\qty{5.0}{mm}$. Find $M$ and $\mu_0 M$. (d) The place of the sensor is uncertain by $\qty{5}{mm}$. How uncertain is $m$? Use your own readings instead if you did the lab.
+:::
+
+::: exercise exr:mmt-loop-area {level=2 kind=computation}
+@fig:mmt-exr-loop-area shows a model of the hysteresis loop of a steel, drawn on a grid. Estimate the area of the loop by counting squares, and find the energy that turns into heat in each cubic metre of the steel per cycle. How much power does a core of $\qty{2.0}{kg}$ of this steel, with density $\qty{7650}{kg/m^3}$, lose at 50 cycles per second?
+:::
+
+::: figure fig:mmt-exr-loop-area {fig=e1-09-exr-loop-area width=1}
+A model of the hysteresis loop of a steel, on a grid of squares $\qty{20}{A/m}$ wide and $\qty{0.25}{T}$ high. It is a model, not a measurement.
+:::
+
+::: exercise exr:mmt-gap-design {level=2 kind=computation}
+In the electromagnet of @ex:mmt-gap, which gap gives $B = \qty{0.50}{T}$ with the same coil and current? Which current gives $\qty{0.50}{T}$ with the gap of $\qty{2.0}{mm}$?
+:::
+
+::: exercise exr:mmt-ring-magnet {level=3 kind=derivation}
+A permanent magnet in the shape of a ring of mean length $\ell$ has a thin gap of width $g$ and no coil. Its magnetization $M$ is fixed. Use Ampère's law for $\mathbf{H}$ with no free current, and the fact that the same $B$ crosses the ring and the gap, to show that the field in the gap is $B = \mu_0 M\,\ell/(\ell + g)$ and that $H$ in the magnet is $-M g/(\ell + g)$. What happens to $H$ in the magnet as the gap grows?
+:::

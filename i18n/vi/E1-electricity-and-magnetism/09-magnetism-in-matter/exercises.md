@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/E1-electricity-and-magnetism/09-magnetism-in-matter/exercises.md
-source_hash: "5cb71bf9"
+source_hash: "bfc2b126"
 translator: agent:e1ch03
 reviewed_by: ""
 ---
@@ -52,4 +52,24 @@ Trong mô hình hai trạng thái của @der:mmt-curie, lấy các mômen bằng
 
 ::: figure fig:mmt-exr-two-state {fig=e1-09-exr-two-state width=0.6}
 Mômen trung bình dọc theo từ trường trong mô hình hai trạng thái, $\tanh x$, và định luật Curie, đường nét đứt $x$. Các chấm ở $x = 1{,}68$.
+:::
+
+::: exercise exr:mmt-lab-moment {level=2 kind=data}
+Giả sử trong @lab:mmt-magnet-moment bạn đọc được, sau khi trừ nền, $\qty{370}{\mu T}$ tại $z = \qty{6.0}{cm}$ và $\qty{46}{\mu T}$ tại $z = \qty{12.0}{cm}$, là trung bình của hai mặt. (a) Hai số đọc có phù hợp với sự giảm theo $1/z^3$ không? (b) Tìm $m$ từ số đọc tại $\qty{6.0}{cm}$. (c) Nam châm là một đĩa đường kính $\qty{10}{mm}$ và dày $\qty{5.0}{mm}$. Tìm $M$ và $\mu_0 M$. (d) Vị trí của cảm biến không chắc chắn trong phạm vi $\qty{5}{mm}$. $m$ không chắc chắn đến mức nào? Hãy dùng số đọc của chính bạn nếu bạn đã làm thí nghiệm.
+:::
+
+::: exercise exr:mmt-loop-area {level=2 kind=computation}
+@fig:mmt-exr-loop-area cho thấy một mô hình chu trình từ trễ của một loại thép, vẽ trên một lưới. Ước lượng diện tích của chu trình bằng cách đếm ô vuông, và tìm năng lượng biến thành nhiệt trong mỗi mét khối thép mỗi chu kì. Một lõi $\qty{2.0}{kg}$ bằng thép này, với khối lượng riêng $\qty{7650}{kg/m^3}$, tổn hao bao nhiêu công suất ở 50 chu kì mỗi giây?
+:::
+
+::: figure fig:mmt-exr-loop-area {fig=e1-09-exr-loop-area width=1}
+Một mô hình chu trình từ trễ của một loại thép, trên một lưới ô vuông rộng $\qty{20}{A/m}$ và cao $\qty{0.25}{T}$. Đây là một mô hình, không phải một phép đo.
+:::
+
+::: exercise exr:mmt-gap-design {level=2 kind=computation}
+Trong nam châm điện của @ex:mmt-gap, khe nào cho $B = \qty{0.50}{T}$ với cùng cuộn dây và dòng điện? Dòng điện nào cho $\qty{0.50}{T}$ với khe $\qty{2.0}{mm}$?
+:::
+
+::: exercise exr:mmt-ring-magnet {level=3 kind=derivation}
+Một nam châm vĩnh cửu hình vòng xuyến có chiều dài trung bình $\ell$ có một khe mỏng rộng $g$ và không có cuộn dây. Độ từ hoá $M$ của nó cố định. Dùng định luật Ampère cho $\mathbf{H}$ khi không có dòng điện tự do, và việc cùng một $B$ đi qua vòng xuyến và khe, để chứng tỏ rằng từ trường trong khe là $B = \mu_0 M\,\ell/(\ell + g)$ và $H$ trong nam châm là $-M g/(\ell + g)$. $H$ trong nam châm thay đổi thế nào khi khe rộng ra?
 :::

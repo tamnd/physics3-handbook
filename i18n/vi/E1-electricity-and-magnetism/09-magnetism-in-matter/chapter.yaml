@@ -1,11 +1,11 @@
 title: Từ tính của vật chất
 budget: 44
-concepts: [magnetization, bound-current, magnetic-field-strength, magnetic-susceptibility, relative-permeability, diamagnetism, paramagnetism]
-figures: [e1-09-opening, e1-09-predict, e1-09-orbit, e1-09-stern-gerlach, e1-09-shells, e1-09-dipole-fall, e1-09-loop-bar, e1-09-many-loops, e1-09-rod-current, e1-09-disc-magnet, e1-09-ampere-m, e1-09-bhm, e1-09-rod-solenoid, e1-09-chi-scale, e1-09-dia-orbit, e1-09-curie, e1-09-grape-force, e1-09-frog, e1-09-exr-toroid, e1-09-exr-orientation, e1-09-exr-lox, e1-09-exr-two-state]
+concepts: [magnetization, bound-current, magnetic-field-strength, magnetic-susceptibility, relative-permeability, diamagnetism, paramagnetism, ferromagnetism, curie-temperature, magnetic-domain, hysteresis, remanence, coercivity]
+figures: [e1-09-opening, e1-09-predict, e1-09-orbit, e1-09-stern-gerlach, e1-09-shells, e1-09-dipole-fall, e1-09-loop-bar, e1-09-many-loops, e1-09-rod-current, e1-09-disc-magnet, e1-09-ampere-m, e1-09-bhm, e1-09-rod-solenoid, e1-09-chi-scale, e1-09-dia-orbit, e1-09-curie, e1-09-grape-force, e1-09-frog, e1-09-exr-toroid, e1-09-exr-orientation, e1-09-exr-lox, e1-09-exr-two-state, e1-09-curie-temp, e1-09-domains, e1-09-hysteresis, e1-09-loop-domains, e1-09-soft-hard, e1-09-circuit, e1-09-lab-setup, e1-09-mis-cut, e1-09-exr-loop-area]
 sims: []
 data: []
 sources: [berry1997, coey2010, curie1895, feynman1964, gerlach1922, griffiths2017, kittel2005, purcell2013, vanleeuwen1921]
 source: content/E1-electricity-and-magnetism/09-magnetism-in-matter/chapter.yaml
-source_hash: "824b98e7"
+source_hash: "85b0fa6e"
 translator: agent:e1ch03
 reviewed_by: ""

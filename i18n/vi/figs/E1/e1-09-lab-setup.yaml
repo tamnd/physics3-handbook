@@ -1,0 +1,10 @@
+# The labels of figs/E1/e1-09-lab-setup.py in Vietnamese.
+'sensor': 'cảm biến'
+'phone': 'điện thoại'
+'ruler': 'thước'
+'magnet': 'nam châm'
+'(a)~the set-up': '(a)~cách bố trí'
+'field of the Earth': 'từ trường Trái Đất'
+'slope $-3$': 'hệ số góc $-3$'
+'(b)~the prediction': '(b)~dự đoán'
+'(a) Seen from above: a phone lies flat, with a small square that marks its magnetic sensor near the top. A ruler runs from the sensor to the right, and a disc magnet stands on its edge on the ruler with its axis along the ruler. The distance z runs from the centre of the magnet to the sensor. (b) Log-log axes of the field against the distance from 5 to 20 centimetres: a straight line of slope minus 3, from 640 microtesla to 10 microtesla, above a band below 50 microtesla marked as the field of the Earth.': '(a) Nhìn từ trên xuống: một điện thoại nằm phẳng, với một hình vuông nhỏ đánh dấu cảm biến từ của nó gần phía trên. Một cây thước chạy từ cảm biến sang phải, và một nam châm đĩa dựng trên cạnh của nó trên thước với trục dọc theo thước. Khoảng cách z chạy từ tâm nam châm đến cảm biến. (b) Hệ trục log-log của từ trường theo khoảng cách từ 5 đến 20 xentimét: một đường thẳng có hệ số góc âm 3, từ 640 microtesla đến 10 microtesla, phía trên một dải dưới 50 microtesla được ghi là từ trường của Trái Đất.'

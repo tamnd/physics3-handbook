@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E1-electricity-and-magnetism/09-magnetism-in-matter/solutions.md
-source_hash: "b1f90347"
+source_hash: "0de750e9"
 translator: agent:e1ch03
 reviewed_by: ""
 ---
@@ -35,6 +35,19 @@ reviewed_by: ""
 2. Từ trường làm nhanh hơn các quỹ đạo có mômen ngược hướng với nó và làm chậm đi các quỹ đạo có mômen cùng hướng với nó, nên trong cả hai trường hợp, độ thay đổi của mômen đều ngược hướng với từ trường.
 3. $\chi_m = 3{,}0 \times 10^{-4} \times 300/100 = 9{,}0 \times 10^{-4}$.
 4. Không về cực nào cả. Lực phụ thuộc vào $B\,\mathrm{d}B/\mathrm{d}z$, đại lượng không phụ thuộc vào dấu của $\mathbf{B}$. Vật di chuyển ra khỏi vùng từ trường mạnh gần cực nào cũng vậy.
+:::
+
+::: answer chk:mmt-ferro
+1. Trên nhiệt độ Curie của nó, $\qty{627}{K}$.
+2. Không: $B = B_\mathrm{r}$, cảm ứng từ dư, vẫn còn. Cho một dòng điện ngược chiều qua cuộn dây, sao cho $H = -H_\mathrm{c}$, lực kháng từ, rồi tắt nó từ từ. Để khử hoàn toàn độ từ hoá, cho sắt đi qua các chu trình nhỏ dần với một dòng điện xoay chiều giảm về không.
+3. $g = \qty{0.10}{mm}$: theo @eq:mmt-circuit mẫu số $\ell/\mu_r + g$ tăng gấp đôi.
+4. Bên trong một nam châm không có dòng điện tự do, $\mathbf{H}$ ngược hướng với $\mathbf{M}$ (@fig:mmt-bhm). Một vật liệu từ mềm, với lực kháng từ nhỏ, sẽ mất độ từ hoá do $H$ ngược này. Một vật liệu từ cứng có lực kháng từ lớn hơn $H$ ngược đó, nên nó giữ được độ từ hoá.
+:::
+
+::: answer chk:mmt-lab
+1. Nền, phần lớn là từ trường của Trái Đất, cộng vào số đọc khi một mặt hướng về điện thoại và trừ vào độ lớn của số đọc khi mặt kia hướng về điện thoại. Trung bình của hai độ lớn loại bỏ phần lớn sai số của một nền bị trừ không chính xác.
+2. Hai trong các lí do sau: sai số của $z$, lớn hơn ở khoảng cách ngắn, vì vị trí của cảm biến không chắc chắn; gần nam châm từ trường chưa phải là từ trường lưỡng cực (@fig:mmt-dipole-fall); ở khoảng cách lớn nền, thay đổi khi bạn di chuyển, là một phần lớn của số đọc.
+3. Từ $B = \mu_0 m/(2\pi z^3)$, $z^3 = \mu_0 m/(2\pi B) = \qty{1.6e-3}{m^3}$, nên $z = \qty{11.7}{cm}$.
 :::
 
 ## Bài tập
@@ -107,4 +120,42 @@ Như trong @ex:mmt-frog, thể tích triệt tiêu: $B\,|\mathrm{d}B/\mathrm{d}z
 
 ::: solution exr:mmt-two-state
 (a) $\mu_\mathrm{B} \times \qty{5}{T} = \qty{4.64e-23}{J}$. Ở $\qty{300}{K}$, $k_\mathrm{B}T = \qty{4.14e-21}{J}$, nên $x = 0{,}0112$, và $\tanh x$ bằng $x$ đến bốn chữ số. Ở $\qty{2}{K}$, $k_\mathrm{B}T = \qty{2.76e-23}{J}$, nên $x = 1{,}68$ và $\tanh x = 0{,}933$: trung bình, 93 % các mômen hướng theo từ trường. (b) Định luật Curie cho $\langle m_z\rangle = mx$, ở đây bằng $1{,}68\,m$, lớn hơn cả mômen đầy đủ. Giá trị thật là $0{,}933\,m$, nên định luật cho giá trị lớn gấp $1{,}68/0{,}933 = 1{,}8$ lần. (c) Đường thẳng $x$ tăng không giới hạn; $\tanh x$ uốn cong và tiến tới 1, vì không mômen nào có thể hướng theo từ trường hơn mức hoàn toàn. Khi gần như mọi mômen đã thẳng hàng, một từ trường mạnh hơn hay một nhiệt độ thấp hơn hầu như không thêm được gì: độ từ hoá bão hoà ở $nm$.
+:::
+
+::: answer exr:mmt-lab-moment
+(a) Có: tỉ số là 8,0, và $2^3 = 8$. (b) $m = \qty{0.40}{A.m^2}$. (c) $M = \qty{1.02e6}{A/m}$, $\mu_0 M = \qty{1.28}{T}$. (d) Cỡ 25 %.
+:::
+
+::: solution exr:mmt-lab-moment
+(a) Tăng gấp đôi $z$ phải chia $B$ cho $2^3 = 8$. Các số đọc cho $370/46 = 8{,}0$. (b) Từ @eq:mmt-dipole-axis, $m = 2\pi z^3 B/\mu_0 = 2\pi \times (\qty{0.060}{m})^3 \times \qty{3.70e-4}{T}/\mu_0 = \qty{0.40}{A.m^2}$. (c) Thể tích là $\qty{3.93e-7}{m^3}$ (@ex:mmt-ndfeb), nên $M = m/V = \qty{1.02e6}{A/m}$ và $\mu_0 M = \qty{1.28}{T}$, gần với cảm ứng từ dư của NdFeB. (d) $m$ tỉ lệ với $z^3$, nên một sai số tương đối $\qty{5}{mm}/\qty{60}{mm} = 8$ % của $z$ cho cỡ $3 \times 8 = 25$ % của $m$. Số đọc tại $\qty{12}{cm}$ cho $m$ với sai số do $z$ bằng một nửa, nhưng ở đó nền ảnh hưởng nhiều hơn.
+:::
+
+::: answer exr:mmt-loop-area
+Cỡ 48 ô vuông, nên cỡ $\qty{240}{J/m^3}$ mỗi chu kì; cỡ $\qty{3}{W}$.
+:::
+
+::: solution exr:mmt-loop-area
+Một ô của lưới rộng $\qty{20}{A/m}$ và cao $\qty{0.25}{T}$, nên diện tích của nó là $\qty{20}{A/m} \times \qty{0.25}{T} = \qty{5}{J/m^3}$, vì $\mathrm{T\,A/m} = \mathrm{J/m^3}$. Chu trình phủ cỡ 48 ô: nó rộng cỡ $\qty{80}{A/m}$, 4 ô, và cao $\qty{3.0}{T}$, 12 ô, với các góc được bo tròn. Theo @eq:mmt-loop-loss, diện tích của nó là năng lượng biến thành nhiệt mỗi chu kì: $W/V \approx 48 \times \qty{5}{J/m^3} = \qty{240}{J/m^3}$. Lõi có thể tích $\qty{2.0}{kg}/\qty{7650}{kg/m^3} = \qty{2.61e-4}{m^3}$, nên nó tổn hao $\qty{240}{J/m^3} \times \qty{2.61e-4}{m^3} = \qty{0.063}{J}$ mỗi chu kì, và ở 50 chu kì mỗi giây
+$$ P = 50 \times \qty{0.063}{J} = \qty{3.1}{W} . $$
+Con số này cỡ $\qty{1.6}{W}$ cho mỗi kilôgam. Kết quả đếm của bạn có thể khác vài ô; mọi đáp số từ 2,8 đến 3,4 W đều tốt.
+:::
+
+::: answer exr:mmt-gap-design
+$g = \qty{0.35}{mm}$; $I = \qty{2.1}{A}$.
+:::
+
+::: solution exr:mmt-gap-design
+Từ @eq:mmt-circuit, $\ell/\mu_r + g = \mu_0 NI/B = \mu_0 \times \qty{200}{A}/\qty{0.50}{T} = \qty{5.03e-4}{m}$. Với $\ell/\mu_r = \qty{1.5e-4}{m}$, $g = \qty{3.5e-4}{m} = \qty{0.35}{mm}$. Với $g = \qty{2.0}{mm}$, $I = B(\ell/\mu_r + g)/(\mu_0 N) = \qty{0.50}{T} \times \qty{2.15e-3}{m}/(\mu_0 \times 400) = \qty{2.1}{A}$. Cả hai đáp số đều giữ $\mu_r = 2000$, điều này hợp lí ở $\qty{0.5}{T}$, thấp hơn nhiều so với độ bão hoà.
+:::
+
+::: answer exr:mmt-ring-magnet
+$B = \mu_0 M\ell/(\ell + g)$ và $H = -Mg/(\ell + g)$. Khi khe rộng ra, $H$ trong nam châm ngược hướng với $M$ và độ lớn của nó tăng dần về $M$.
+:::
+
+::: hint exr:mmt-ring-magnet
+Viết $H$ trong nam châm là $B/\mu_0 - M$ và $H$ trong khe là $B/\mu_0$. Khi không có dòng điện tự do, tích phân đường của $\mathbf{H}$ quanh vòng xuyến bằng không.
+:::
+
+::: solution exr:mmt-ring-magnet
+Trong nam châm, @eq:mmt-h-field cho $H_\mathrm{m} = B/\mu_0 - M$; trong khe, $H_\mathrm{g} = B/\mu_0$. Không có dòng điện tự do, nên định luật Ampère cho $\mathbf{H}$ quanh vòng xuyến cho $H_\mathrm{m}\ell + H_\mathrm{g}g = 0$, hay $(B/\mu_0 - M)\ell + Bg/\mu_0 = 0$. Vậy $B = \mu_0 M\ell/(\ell + g)$, và $H_\mathrm{m} = M\ell/(\ell + g) - M = -Mg/(\ell + g)$. Khi không có khe, $H_\mathrm{m} = 0$ và $B = \mu_0 M$, như trong một thanh dài. Khi khe rộng ra, $H$ ngược trong nam châm tăng. Một nam châm có lực kháng từ nhỏ hơn $H$ này sẽ mất độ từ hoá: đó là lí do một nam châm từ mềm không thể là nam châm vĩnh cửu với một khe hở, và vì sao các nam châm hình móng ngựa bằng thép thời trước được cất giữ với một thanh sắt đặt ngang qua hai cực.
 :::

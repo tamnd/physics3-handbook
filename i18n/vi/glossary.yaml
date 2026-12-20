@@ -1341,6 +1341,38 @@ entries:
     vi: mạch RLC
     home: E1
     source: GDPT 2018
+  - en: ferromagnetism
+    vi: tính sắt từ
+    home: E1
+    source: university textbooks
+  - en: Curie temperature
+    vi: nhiệt độ Curie
+    home: E1
+    source: university textbooks
+  - en: magnetic domain
+    vi: đômen từ
+    home: E1
+    source: university textbooks
+  - en: hysteresis
+    vi: từ trễ
+    home: E1
+    source: university textbooks
+  - en: remanence
+    vi: cảm ứng từ dư
+    home: E1
+    source: university textbooks
+  - en: coercivity
+    vi: lực kháng từ
+    home: E1
+    source: university textbooks
+  - en: exchange interaction
+    vi: tương tác trao đổi
+    home: E1
+    source: university textbooks
+  - en: magnetic circuit
+    vi: mạch từ
+    home: E1
+    source: university textbooks
   # T1
   - en: temperature
     vi: nhiệt độ

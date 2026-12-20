@@ -1130,6 +1130,21 @@
   dim: M L^-1 T^-2
   unit: Pa
   home: E1/09-magnetism-in-matter
+- symbol: g
+  name: width of the gap in a magnetic circuit
+  dim: L
+  unit: m
+  home: E1/09-magnetism-in-matter
+- symbol: P
+  name: power lost as heat in a core
+  dim: M L^2 T^-3
+  unit: W
+  home: E1/09-magnetism-in-matter
+- symbol: L
+  name: angular momentum of an orbit or a spin
+  dim: M L^2 T^-1
+  unit: kg m^2/s
+  home: E1/09-magnetism-in-matter
 
 
 # E1 Electricity and Magnetism, chapter 11
