@@ -1,0 +1,73 @@
+{
+  "sigma": 10,
+  "k0": 1,
+  "t_end": 200,
+  "points": 4096,
+  "dx": 0.25,
+  "media": [
+    {
+      "medium": "line",
+      "phase_velocity": 1,
+      "group_velocity": 1,
+      "group_velocity_mean": 1,
+      "curvature": 0,
+      "centre_speed": 0.9999999999999989,
+      "peak_speed": 1.0000000000000049,
+      "crest_speed": 1.0000000000000009,
+      "width_0": 7.0710678118654835,
+      "width_end": 7.071067811870106,
+      "width_exact": 7.0710678118654835,
+      "width_quadratic": 7.071067811865475,
+      "centre_error": 3.126388037344441e-13,
+      "width_error": 6.679989894564642e-12
+    },
+    {
+      "medium": "lattice",
+      "phase_velocity": 1,
+      "group_velocity": 0.7853981633974484,
+      "group_velocity_mean": 0.7841879141327103,
+      "curvature": -0.6168502750680849,
+      "centre_speed": 0.7841879141327095,
+      "peak_speed": 0.785896873341491,
+      "crest_speed": 0.9965725571035995,
+      "width_0": 7.0710678118654835,
+      "width_end": 11.224242328592839,
+      "width_exact": 11.2242423285925,
+      "width_quadratic": 11.229463583373622,
+      "centre_error": 5.400124791776761e-13,
+      "width_error": 5.346834086594754e-12
+    },
+    {
+      "medium": "stiff",
+      "phase_velocity": 1,
+      "group_velocity": 1.5,
+      "group_velocity_mean": 1.5009448297681445,
+      "curvature": 1.25,
+      "centre_speed": 1.5009448297681462,
+      "peak_speed": 1.4986236580592907,
+      "crest_speed": 1.0047423660948054,
+      "width_0": 7.0710678118654835,
+      "width_end": 19.010389734385253,
+      "width_exact": 19.01038973438649,
+      "width_quadratic": 19.039432764659768,
+      "centre_error": 7.389644451905042e-13,
+      "width_error": 9.414691248821327e-12
+    },
+    {
+      "medium": "water",
+      "phase_velocity": 1,
+      "group_velocity": 0.5,
+      "group_velocity_mean": 0.5009479721109104,
+      "curvature": -0.25,
+      "centre_speed": 0.5009479721109099,
+      "peak_speed": 0.5011089857563118,
+      "crest_speed": 0.9941665660395979,
+      "width_0": 7.0710678118654835,
+      "width_end": 7.925566669859984,
+      "width_exact": 7.925566669858349,
+      "width_quadratic": 7.905694150420948,
+      "centre_error": 1.7053025658242404e-13,
+      "width_error": 2.0179413695586845e-12
+    }
+  ]
+}
