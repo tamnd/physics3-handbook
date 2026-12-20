@@ -179,3 +179,35 @@ Write $I/I_1 = |\sum_j e^{-ij\phi}|^2$ as the product of the sum and its complex
 ::: hint exr:itf-gap-halfwidth
 (a) Put $x = \Phi/2$. Half power means $\sin x/x = 1/\sqrt{2}$. The root between 0 and $\pi$ is $x = 1.392$. Then use $\Phi = ka\sin\theta = 2\pi(a/\lambda)\sin\theta$. (b) Use the result of (a) with $a = Nd$. For the agreement, look at the phase step near the beam: it is small, so the eight arrows lie close to a smooth arc, as the many short arrows of a gap do.
 :::
+
+::: answer exr:itf-lab-thermometer
+(a) $\qty{15}{°C}$, with an uncertainty of $\qty{7}{°C}$. (b) Yes: $\qty{20}{°C}$ lies inside the range from 8 to $\qty{22}{°C}$. (c) To about $\qty{1}{mm}$. This is not enough: the positions and $L$ by themselves give about $\qty{2}{°C}$.
+:::
+
+::: solution exr:itf-lab-thermometer
+(a) The speed is $\qty{9}{m/s}$ above $\qty{331}{m/s}$, and each degree adds $\qty{0.60}{m/s}$, so the temperature is $9/0.60 = 15$ degrees above $\qty{0}{°C}$, that is $\qty{15}{°C}$. The uncertainty of $\qty{4}{m/s}$ gives $4/0.60 = 6.7$ degrees, so about $\qty{7}{°C}$. (b) The range is from 8 to $\qty{22}{°C}$, and $\qty{20}{°C}$ lies inside it. The two values agree. (c) One degree is $\qty{0.60}{m/s}$, so $v$ must be known to $\qty{0.60}{m/s}$, and $\lambda = v/f$ to $\qty{0.60}{m/s}/\qty{2000}{Hz} = \qty{0.0003}{m}$. The part from $d$ is proportional to the error of $d$: $\qty{5}{mm} \times 0.0003/0.0017 = \qty{0.9}{mm}$. So $d$ must be known to about $\qty{1}{mm}$. But the positions and $L$ by themselves give $\qty{0.0006}{m}$ on $\lambda$, that is $(\qty{0.0006}{m})(\qty{2000}{Hz}) = \qty{1.2}{m/s}$ on $v$, or 2 degrees. So you must also measure the positions and $L$ better, or use more quiet places. The lab is a poor thermometer, but a good test of @eq:itf-loud-quiet.
+:::
+
+::: answer exr:itf-lab-reversed
+(a) $\Delta = n\lambda$, with $n = 0, \pm 1, \pm 2$. (b) $y = 0$, $\qty{0.735}{m}$ and $\qty{1.893}{m}$. (c) Plot $\Delta$ against $n$ in place of $n + \frac{1}{2}$, with $n = 1$ and 2. The slope is again $\lambda$.
+:::
+
+::: solution exr:itf-lab-reversed
+(a) Opposite phase adds $\pi$ to the phase difference of the two waves at each point. A crest of one wave then meets a trough of the other where the paths are equal, so the quiet places have $\Delta = n\lambda$ and the loud places $\Delta = (n + \frac{1}{2})\lambda$. The value of $|\Delta|$ is less than $d = 2.92\lambda$, so $n = 0, \pm 1, \pm 2$. (b) The quiet place with $n = 0$ is $O'$, at $y = 0$. For $n = 1$, $\Delta/2 = \qty{0.08575}{m}$, so $d^2/4 - \Delta^2/4 = \qty{0.0625}{m^2} - \qty{0.00735}{m^2} = \qty{0.05515}{m^2}$. With $x = L$ in @eq:itf-hyperbola,
+
+$$ y = \frac{\Delta}{2}\sqrt{1 + \frac{L^2}{d^2/4 - \Delta^2/4}} = (\qty{0.08575}{m})\sqrt{1 + 72.53} = \qty{0.735}{m}. $$
+
+For $n = 2$, $\Delta/2 = \qty{0.1715}{m}$, $d^2/4 - \Delta^2/4 = \qty{0.0625}{m^2} - \qty{0.02941}{m^2} = \qty{0.03309}{m^2}$, and $y = (\qty{0.1715}{m})\sqrt{1 + 120.9} = \qty{1.893}{m}$. (c) Use $n$ in place of $n + \frac{1}{2}$. The point at $O'$ has $\Delta = 0$ for every $\lambda$, so it does not help the fit. The best line through the origin has the slope $\lambda = \sum \Delta_n n/\sum n^2$, with $n = 1$ and 2.
+:::
+
+::: answer exr:itf-lab-low-tone
+(a) $\qty{343}{Hz}$. (b) $\qty{393}{Hz}$. (c) $y = \qty{2.50}{m}$. The far-away rule gives $\qty{2.49}{m}$, $\qty{1}{cm}$ less.
+:::
+
+::: solution exr:itf-lab-low-tone
+(a) A quiet line needs $\Delta = \lambda/2$ somewhere, and $\Delta$ is always less than $d$. So $\lambda/2 < d$, that is $f > v/(2d) = (\qty{343.0}{m/s})/(\qty{1.00}{m}) = \qty{343}{Hz}$. (b) On the rope, $\Delta$ is largest at the ends. By @eq:itf-lab-delta at $y = \qty{3.6}{m}$,
+
+$$ \Delta = \sqrt{(\qty{2.00}{m})^2 + (\qty{3.85}{m})^2} - \sqrt{(\qty{2.00}{m})^2 + (\qty{3.35}{m})^2} = \qty{4.3385}{m} - \qty{3.9016}{m} = \qty{0.4369}{m}. $$
+
+The quiet place reaches the end of the rope when $\lambda/2 = \qty{0.4369}{m}$, that is at $f = v/(2\Delta) = (\qty{343.0}{m/s})/(\qty{0.8738}{m}) = \qty{393}{Hz}$. (c) At $\qty{440}{Hz}$, $\lambda = \qty{0.7795}{m}$ and $\Delta = \lambda/2$, so $\Delta/2 = \qty{0.1949}{m}$ and $d^2/4 - \Delta^2/4 = \qty{0.0625}{m^2} - \qty{0.0380}{m^2} = \qty{0.0245}{m^2}$. By @eq:itf-hyperbola with $x = L$, $y = (\qty{0.1949}{m})\sqrt{1 + (\qty{4.00}{m^2})/(\qty{0.0245}{m^2})} = (\qty{0.1949}{m})(12.82) = \qty{2.50}{m}$. The far-away rule gives $\sin\theta = \lambda/(2d) = 0.7795$, so $\tan\theta = 0.7795/\sqrt{1 - 0.7795^2} = 1.245$ and $y = L\tan\theta = \qty{2.49}{m}$. The two differ by $\qty{1}{cm}$.
+:::

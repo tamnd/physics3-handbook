@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/M2-oscillations-and-waves/10-dispersion/solutions.md
-source_hash: "5e8792f9"
+source_hash: "57917175"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
@@ -120,11 +120,11 @@ với $2\sinh x\cosh x = \sinh 2x$. (b) Khi $kh \gg 1$, $\sinh(2kh) \approx e^{2
 :::
 
 ::: answer exr:dsp-octave-stretch
-Khoảng 11 cent (10,6 cent).
+Khoảng 11 cent (10,7 cent).
 :::
 
 ::: hint exr:dsp-octave-stretch
-Mỗi quãng tám rộng hơn 2 một lượng bằng độ cao lên của họa âm thứ hai của nốt thấp, $865{,}6 \times 3B$ cent khi $B$ nhỏ. Tìm $B$ cho C4, C5 và C6 (cao hơn C4 lần lượt 0, 12 và 24 nửa cung) theo quy tắc của Young, rồi cộng ba độ giãn lại. Bạn sẽ được khoảng 0,9; 2,5 và 7,2 cent.
+Mỗi quãng tám rộng hơn 2 một lượng bằng độ cao lên của họa âm thứ hai của nốt thấp, $865{,}6 \times 3B$ cent khi $B$ nhỏ. Tìm $B$ cho C4, C5 và C6 (cao hơn C4 lần lượt 0, 12 và 24 nửa cung) theo quy tắc của Young, rồi cộng ba độ giãn lại. Bạn sẽ được khoảng 0,90; 2,55 và 7,21 cent.
 :::
 
 ::: answer exr:dsp-swell-sixteen

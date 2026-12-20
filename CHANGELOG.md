@@ -32,12 +32,14 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ### Fixed
 
+- M2 chapter 10, the piano example: Young's value of B at middle C is printed as 3.47e-4 (it was 3.5e-4), so his rule gives the printed results from the printed input: 2.1e-3 at A5 (2.2e-3 from the wire data, about 2 percent apart) and 9.8e-4 at C5. The octave problem now gives 10.7 cents (10.6 before), in English and Vietnamese.
 - M1 chapters 7 and 12, Vietnamese: the `source_hash` of five files (`07/01`, `07/03`, `07/04`, `12/06` and `12/summary`) is the hash of the English file again. The Lean boxes of the last pull request changed both texts in the same way but left the old hashes, so the files showed as behind English.
 - E1 chapter 8, the coil lab: the field on the axis of the coil falls fastest near z = R/2, by about 8 µT for each millimetre, not near z = R by 9 µT. The hint of the last exercise gives the series value 0.305 R and the exact value 0.314 R. The README of `sims/E1/biot-savart` gives the best 1 percent region as 0.502 R, the value in its summary.json.
 - E1 chapter 5, the solutions: three formulas wrote the micro sign as a raw character in `\mathrm{µF}`. KaTeX rejects it in strict mode, so the site showed the source text. They now use `\mu\mathrm{F}`, in English and Vietnamese.
 
 ### Changed
 
+- The page budget of M2 chapter 12 (Superposition and interference) is now 44 pages, the pages of the draft build of the complete chapter, and the M2 volume budget is now 530 pages (510 before), in `content/` and in `i18n/vi/`. Section 2.3 of `docs/plan/volumes/M2.md` gives the reason. The lab of chapter 12 in the plan now uses one phone that drives two speakers, because two phones are not coherent.
 - The page budget of E1 chapter 10 (Faraday's law) is now 60 pages, its measured 59 pages rounded up to an even number, and the E1 volume goes from 756 to 758 pages, in `content/` and in `i18n/vi/`. Section 2.3 of `docs/plan/volumes/E1.md` gives the reason. The figures stay.
 - `docs/quality.md`, section 1: the check Math, S012 of phb v0.1.4: a character in math that KaTeX does not take with the strict settings of the site, as the µ of `\mathrm{µF}`, is a fault.
 - The page budget of M2 chapter 11 (Waves in two and three dimensions) is now 42 pages, the pages of the draft build of the complete chapter, and the M2 volume budget is now 440 pages (406 before; the plan already gave 40 pages to chapter 2), in `content/` and in `i18n/vi/`. Section 2.3 of `docs/plan/volumes/M2.md` gives the reason. The figures and the lab stay; only repetition is cut.

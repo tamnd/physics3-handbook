@@ -63,7 +63,7 @@ The path of the tsunami of @exr:dsp-tsunami-shelf, not to scale.
 :::
 
 ::: exercise exr:dsp-octave-stretch {level=3 kind=estimation}
-A tuner starts from an exact C4 and tunes C5, C6 and C7 in turn, each by pure octaves: the fundamental of the upper note meets the second partial of the lower note. Use the rule of Young (@ex:dsp-piano-inharmonicity), $B = 3.5 \times 10^{-4}$ at C4 and twice as large every eight semitones. Estimate by how many cents C7 lies above eight times the frequency of C4.
+A tuner starts from an exact C4 and tunes C5, C6 and C7 in turn, each by pure octaves: the fundamental of the upper note meets the second partial of the lower note. Use the rule of Young (@ex:dsp-piano-inharmonicity), $B = 3.47 \times 10^{-4}$ at C4 and twice as large every eight semitones. Estimate by how many cents C7 lies above eight times the frequency of C4.
 :::
 
 ## Swell and wakes

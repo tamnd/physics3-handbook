@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/M2-oscillations-and-waves/12-interference/solutions.md
-source_hash: "2b66ec58"
+source_hash: "b5d42152"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
@@ -182,4 +182,36 @@ Viết $I/I_1 = |\sum_j e^{-ij\phi}|^2$ thành tích của tổng với liên h�
 
 ::: hint exr:itf-gap-halfwidth
 (a) Đặt $x = \Phi/2$. Nửa công suất nghĩa là $\sin x/x = 1/\sqrt{2}$. Nghiệm giữa 0 và $\pi$ là $x = 1{,}392$. Sau đó dùng $\Phi = ka\sin\theta = 2\pi(a/\lambda)\sin\theta$. (b) Dùng kết quả của (a) với $a = Nd$. Để giải thích sự khớp nhau, xét bước pha gần chùm sóng: nó nhỏ, nên tám mũi tên nằm gần một cung trơn, như nhiều mũi tên ngắn của một khe.
+:::
+
+::: answer exr:itf-lab-thermometer
+(a) $\qty{15}{°C}$, với độ bất định $\qty{7}{°C}$. (b) Có: $\qty{20}{°C}$ nằm trong khoảng từ 8 tới $\qty{22}{°C}$. (c) Tới khoảng $\qty{1}{mm}$. Như thế chưa đủ: riêng các vị trí và $L$ đã cho khoảng $\qty{2}{°C}$.
+:::
+
+::: solution exr:itf-lab-thermometer
+(a) Tốc độ lớn hơn $\qty{331}{m/s}$ là $\qty{9}{m/s}$, và mỗi độ thêm $\qty{0.60}{m/s}$, nên nhiệt độ cao hơn $\qty{0}{°C}$ là $9/0{,}60 = 15$ độ, tức là $\qty{15}{°C}$. Độ bất định $\qty{4}{m/s}$ cho $4/0{,}60 = 6{,}7$ độ, nên khoảng $\qty{7}{°C}$. (b) Khoảng giá trị là từ 8 tới $\qty{22}{°C}$, và $\qty{20}{°C}$ nằm trong đó. Hai giá trị phù hợp nhau. (c) Một độ là $\qty{0.60}{m/s}$, nên phải biết $v$ chính xác tới $\qty{0.60}{m/s}$, và $\lambda = v/f$ tới $\qty{0.60}{m/s}/\qty{2000}{Hz} = \qty{0.0003}{m}$. Phần do $d$ tỉ lệ với sai số của $d$: $\qty{5}{mm} \times 0{,}0003/0{,}0017 = \qty{0.9}{mm}$. Vậy phải biết $d$ chính xác tới khoảng $\qty{1}{mm}$. Nhưng riêng các vị trí và $L$ đã cho $\qty{0.0006}{m}$ trên $\lambda$, tức là $(\qty{0.0006}{m})(\qty{2000}{Hz}) = \qty{1.2}{m/s}$ trên $v$, hay 2 độ. Vậy bạn cũng phải đo các vị trí và $L$ tốt hơn, hoặc dùng nhiều chỗ âm nhỏ hơn. Bài thực hành là một nhiệt kế kém, nhưng là một phép thử tốt của @eq:itf-loud-quiet.
+:::
+
+::: answer exr:itf-lab-reversed
+(a) $\Delta = n\lambda$, với $n = 0, \pm 1, \pm 2$. (b) $y = 0$, $\qty{0.735}{m}$ và $\qty{1.893}{m}$. (c) Vẽ $\Delta$ theo $n$ thay cho $n + \frac{1}{2}$, với $n = 1$ và 2. Hệ số góc vẫn là $\lambda$.
+:::
+
+::: solution exr:itf-lab-reversed
+(a) Ngược pha thêm $\pi$ vào hiệu pha của hai sóng tại mỗi điểm. Khi đó một đỉnh của sóng này gặp một hõm của sóng kia ở nơi hai đường đi bằng nhau, nên các chỗ âm nhỏ có $\Delta = n\lambda$ và các chỗ âm to có $\Delta = (n + \frac{1}{2})\lambda$. Giá trị của $|\Delta|$ nhỏ hơn $d = 2{,}92\lambda$, nên $n = 0, \pm 1, \pm 2$. (b) Chỗ âm nhỏ với $n = 0$ là $O'$, ở $y = 0$. Với $n = 1$, $\Delta/2 = \qty{0.08575}{m}$, nên $d^2/4 - \Delta^2/4 = \qty{0.0625}{m^2} - \qty{0.00735}{m^2} = \qty{0.05515}{m^2}$. Với $x = L$ trong @eq:itf-hyperbola,
+
+$$ y = \frac{\Delta}{2}\sqrt{1 + \frac{L^2}{d^2/4 - \Delta^2/4}} = (\qty{0.08575}{m})\sqrt{1 + 72.53} = \qty{0.735}{m}. $$
+
+Với $n = 2$, $\Delta/2 = \qty{0.1715}{m}$, $d^2/4 - \Delta^2/4 = \qty{0.0625}{m^2} - \qty{0.02941}{m^2} = \qty{0.03309}{m^2}$, và $y = (\qty{0.1715}{m})\sqrt{1 + 120{,}9} = \qty{1.893}{m}$. (c) Dùng $n$ thay cho $n + \frac{1}{2}$. Điểm tại $O'$ có $\Delta = 0$ với mọi $\lambda$, nên nó không giúp gì cho việc khớp đường thẳng. Đường thẳng tốt nhất qua gốc toạ độ có hệ số góc $\lambda = \sum \Delta_n n/\sum n^2$, với $n = 1$ và 2.
+:::
+
+::: answer exr:itf-lab-low-tone
+(a) $\qty{343}{Hz}$. (b) $\qty{393}{Hz}$. (c) $y = \qty{2.50}{m}$. Quy tắc ở xa cho $\qty{2.49}{m}$, ít hơn $\qty{1}{cm}$.
+:::
+
+::: solution exr:itf-lab-low-tone
+(a) Một đường âm nhỏ cần $\Delta = \lambda/2$ ở đâu đó, và $\Delta$ luôn nhỏ hơn $d$. Vậy $\lambda/2 < d$, tức là $f > v/(2d) = (\qty{343.0}{m/s})/(\qty{1.00}{m}) = \qty{343}{Hz}$. (b) Trên dây thừng, $\Delta$ lớn nhất ở hai đầu. Theo @eq:itf-lab-delta tại $y = \qty{3.6}{m}$,
+
+$$ \Delta = \sqrt{(\qty{2.00}{m})^2 + (\qty{3.85}{m})^2} - \sqrt{(\qty{2.00}{m})^2 + (\qty{3.35}{m})^2} = \qty{4.3385}{m} - \qty{3.9016}{m} = \qty{0.4369}{m}. $$
+
+Chỗ âm nhỏ tới đầu dây thừng khi $\lambda/2 = \qty{0.4369}{m}$, tức là ở $f = v/(2\Delta) = (\qty{343.0}{m/s})/(\qty{0.8738}{m}) = \qty{393}{Hz}$. (c) Ở $\qty{440}{Hz}$, $\lambda = \qty{0.7795}{m}$ và $\Delta = \lambda/2$, nên $\Delta/2 = \qty{0.1949}{m}$ và $d^2/4 - \Delta^2/4 = \qty{0.0625}{m^2} - \qty{0.0380}{m^2} = \qty{0.0245}{m^2}$. Theo @eq:itf-hyperbola với $x = L$, $y = (\qty{0.1949}{m})\sqrt{1 + (\qty{4.00}{m^2})/(\qty{0.0245}{m^2})} = (\qty{0.1949}{m})(12{,}82) = \qty{2.50}{m}$. Quy tắc ở xa cho $\sin\theta = \lambda/(2d) = 0{,}7795$, nên $\tan\theta = 0{,}7795/\sqrt{1 - 0{,}7795^2} = 1{,}245$ và $y = L\tan\theta = \qty{2.49}{m}$. Hai giá trị khác nhau $\qty{1}{cm}$.
 :::

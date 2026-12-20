@@ -1,7 +1,7 @@
 ---
 title: Chồng chất và giao thoa
 source: content/M2-oscillations-and-waves/12-interference/index.md
-source_hash: "d4d6cb31"
+source_hash: "ea0928c7"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Với âm thanh cũng vậy. Hai cái loa phát cùng một âm đều đặn l�
 
 Quy tắc đứng sau tất cả những điều này là nguyên lí chồng chất. Khi hai sóng gặp nhau trong một môi trường tuân theo một phương trình sóng tuyến tính, độ dời tại mỗi điểm bằng tổng của hai độ dời. Tổng của hai sóng có thể lớn hơn từng sóng, hoặc có thể bằng không. Chương này tìm xem mỗi trường hợp xảy ra ở đâu. Câu trả lời phụ thuộc vào một độ dài duy nhất: hiệu khoảng cách từ điểm đang xét tới hai nguồn.
 
-Mục 12.1 cộng sóng của hai nguồn và tìm các chỗ to và các chỗ nhỏ. Mục 12.2 hỏi khi nào hình ảnh giao thoa đứng yên, và giải thích vì sao hai cây vĩ cầm hay hai ngọn đèn không tạo ra các đường im lặng. Mục 12.3 cộng sóng của nhiều nguồn trên một đường thẳng, cho ra các chùm hẹp của cột loa và của ăng ten ra đa. Mục 12.4 coi một khe hở trên tường như một dãy nhiều nguồn, và giải thích vì sao âm thanh vòng qua cửa ra vào và vì sao một sóng loe rộng ra sau khi đi qua một lỗ hẹp. Trong bài thực hành, bạn tìm các chỗ im lặng giữa hai điện thoại phát cùng một âm.
+Mục 12.1 cộng sóng của hai nguồn và tìm các chỗ to và các chỗ nhỏ. Mục 12.2 hỏi khi nào hình ảnh giao thoa đứng yên, và giải thích vì sao hai cây vĩ cầm hay hai ngọn đèn không tạo ra các đường im lặng. Mục 12.3 cộng sóng của nhiều nguồn trên một đường thẳng, cho ra các chùm hẹp của cột loa và của ăng ten ra đa. Mục 12.4 coi một khe hở trên tường như một dãy nhiều nguồn, và giải thích vì sao âm thanh vòng qua cửa ra vào và vì sao một sóng loe rộng ra sau khi đi qua một lỗ hẹp. Trong bài thực hành, một điện thoại cho hai cái loa phát cùng một âm. Bạn tìm các chỗ âm nhỏ trước hai loa, và vị trí của chúng cho tốc độ âm.
 
 ## Mục tiêu
 

@@ -12,7 +12,7 @@ The same thing happens with sound. Two speakers that play the same steady tone f
 
 The rule behind all of this is superposition. When two waves meet in a medium that obeys a linear wave equation, the displacement at each point is the sum of the two displacements. The sum of two waves can be larger than each of them, or it can be zero. This chapter finds where each case happens. The answer depends on one length, the difference of the distances from the point to the two sources.
 
-Section 12.1 adds the waves of two sources and finds the loud and the quiet places. Section 12.2 asks when the pattern stays still, and shows why two violins or two lamps do not make quiet lines. Section 12.3 adds the waves of many sources in a line, which gives the narrow beams of speaker columns and of the antennas of radar. Section 12.4 treats a gap in a wall as a row of many sources, and explains why sound bends round a door and why a wave spreads after it passes a narrow opening. In the lab you find the quiet places between two phones that play the same tone.
+Section 12.1 adds the waves of two sources and finds the loud and the quiet places. Section 12.2 asks when the pattern stays still, and shows why two violins or two lamps do not make quiet lines. Section 12.3 adds the waves of many sources in a line, which gives the narrow beams of speaker columns and of the antennas of radar. Section 12.4 treats a gap in a wall as a row of many sources, and explains why sound bends round a door and why a wave spreads after it passes a narrow opening. In the lab, one phone drives two speakers with one tone. You find the quiet places in front of them, and their positions give the speed of sound.
 
 ## Goals
 
