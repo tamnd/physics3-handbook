@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/M2-oscillations-and-waves/03-resonance/summary.md
-source_hash: "f0ab8ad8"
+source_hash: "efbfddbb"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,13 @@ reviewed_by: ""
 - Một âm thoa đồng hồ thạch anh ở $\qty{32768}{Hz}$ có độ rộng khoảng $\qty{1.2}{Hz}$ trong chân không, $Q \approx 2{,}7\times10^4$, và khoảng $\qty{4.3}{Hz}$ trong không khí.
 - Khi được bật lên tại cộng hưởng từ trạng thái nghỉ, chuyển động lớn dần bên trong đường bao $Q(F_0/k)(1 - e^{-\gamma t/2})$ và đạt 63 % biên độ ổn định tại $t = 2Q/\omega_0$. Ngoài cộng hưởng, quá trình quá độ tạo phách với trạng thái ổn định ở tần số $|\omega - \omega_\mathrm{d}|$ trước khi tắt đi.
 - Một cộng hưởng nhọn là một cộng hưởng chậm: độ rộng nhân với thời gian tắt dần của năng lượng là $\Delta\omega\,\tau = 1$. Một chiếc li rượu có $Q = 1000$ ở $\qty{800}{Hz}$ có độ rộng $\qty{0.8}{Hz}$ và cần khoảng $\qty{0.4}{s}$ để đáp ứng.
+- Một máy đo địa chấn là một dao động tử cưỡng bức trong một cái vỏ trên mặt đất đang chuyển động: $Z/X_\mathrm{g} = u^2/\sqrt{(1 - u^2)^2 + u^2/Q^2}$. Xa phía trên cộng hưởng, nó ghi lại độ dời của mặt đất, xa phía dưới thì ghi gia tốc. Tắt dần tới $Q \approx 0{,}7$ giữ cho cả hai phía phẳng.
+- Gần cộng hưởng, độ trễ là $\delta \approx \pi/2 + 2Q(u - 1)$. Một đồng hồ thạch anh có $Q = 2{,}7\times10^4$ biến một sai số pha $\qty{0.01}{rad}$ thành một sai số tần số chỉ $1{,}85\times10^{-7}$.
+- Một cỗ máy trên các giá đỡ mềm truyền tới sàn phần $T = \sqrt{1 + u^2/Q^2}/\sqrt{(1 - u^2)^2 + u^2/Q^2}$ của lực của nó. Các giá đỡ chỉ cách li khi $u > \sqrt2$, nên $f_0$ phải thấp hơn nhiều so với tần số chạy.
+- Một bộ giảm chấn khối lượng điều hưởng có tỉ số khối lượng $r$ và không có bộ giảm chấn nhớt tách cộng hưởng thành hai đỉnh ở $u^2 = 1 + r/2 \pm \sqrt{r + r^2/4}$. Với cách điều hưởng và sự tắt dần của Den Hartog, cả hai đỉnh đều thấp: với $r = 0{,}02$ và $Q = 50$, chuyển động lớn nhất giảm đi gần 6 lần.
+- Người đi bộ trên một mặt cầu đang đung đưa đẩy cùng pha với vận tốc của nó và làm hệ số tắt dần giảm xuống $\gamma_\mathrm{eff} = \gamma - Nb_\mathrm{w}/2M$. Khi có hơn $N_\mathrm{L} = 2M\gamma/b_\mathrm{w}$ người đi bộ, sự đung đưa tự lớn lên. Với nhịp phía bắc của Cầu Thiên niên kỉ, $N_\mathrm{L} = 68$.
+- Cầu Tacoma Narrows hỏng vì sự rung lắc khí đàn hồi, không phải vì cộng hưởng: gió ổn định cho chuyển động xoắn một sự tắt dần âm, và cây cầu quyết định tần số.
+- Tiếng ngân của một chiếc li cho $Q = \pi f_0/|s|$ từ hệ số góc $s = -\gamma/2$ của $\ln a$ theo $t$, và lần quét cho $Q = f_0/\Delta f$. Các số đo mô phỏng của bài thực hành, tạo ra với $Q = 900$, cho $905 \pm 5$ và $905 \pm 13$.
 
 ## Kí hiệu
 
@@ -33,3 +40,12 @@ reviewed_by: ""
 | $P_\mathrm{max}$ | công suất trung bình tại $\omega_0$ | @sec:rsn-power |
 | $\omega_\pm$ | các điểm nửa công suất | @sec:rsn-power |
 | $\Delta\omega$ | độ rộng toàn phần của một cộng hưởng ở nửa công suất | @sec:rsn-power |
+| $X_\mathrm{g}$ | biên độ chuyển động của mặt đất | @sec:rsn-applications |
+| $Z$ | biên độ của vật nặng trong máy đo địa chấn so với vỏ | @sec:rsn-applications |
+| $T$ | hệ số truyền của một giá đỡ | @sec:rsn-applications |
+| $M$, $K$ | khối lượng mode và độ cứng của một công trình | @sec:rsn-applications |
+| $m_\mathrm{d}$, $k_\mathrm{d}$, $b_\mathrm{d}$ | vật nặng, lò xo và bộ giảm chấn của một bộ giảm chấn khối lượng điều hưởng | @sec:rsn-applications |
+| $r$ | tỉ số khối lượng $m_\mathrm{d}/M$ | @sec:rsn-applications |
+| $b_\mathrm{w}$ | hệ số cản ngang của một người đi bộ, mang dấu ngược | @sec:rsn-applications |
+| $\gamma_\mathrm{eff}$ | hệ số tắt dần của một mode khi có người đi bộ trên đó | @sec:rsn-applications |
+| $N_\mathrm{L}$ | số người đi bộ mà ở đó sự đung đưa tự bắt đầu | @sec:rsn-applications |

@@ -71,3 +71,45 @@ The start of a driven oscillator with $f_0 = \qty{1.00}{Hz}$ and $Q = 25$, at re
 ::: exercise exr:rsn-sweep {level=3 kind=estimation}
 To record a resonance curve, you sweep the frequency of a tone slowly through the resonance and record the amplitude. If the sweep is too fast, the oscillator has no time to reach its steady state, and the curve comes out lower and wider than it should. (a) Estimate the fastest sweep rate, in Hz/s, that still gives the steady curve, in terms of $\Delta f$ only. (b) Apply it to a wine glass with $f_0 = \qty{800}{Hz}$ and $Q = 1000$. How long does a sweep from $\qty{790}{Hz}$ to $\qty{810}{Hz}$ take at a safe rate?
 :::
+
+## Resonance in use and in failure
+
+::: exercise exr:rsn-seismometer {level=1 kind=computation}
+A geophone, a small seismometer for surveys, has $f_0 = \qty{4.5}{Hz}$ and $Q = 0.70$. The ground moves with the amplitude $X_\mathrm{g} = \qty{1.0}{\mu m}$. (a) Find the amplitude $Z$ of the motion in the case at $\qty{20}{Hz}$. (b) Find $Z$ at $\qty{2.0}{Hz}$. (c) At $\qty{2.0}{Hz}$, find the amplitude of the acceleration of the ground, and check $Z$ against $a/\omega_0^2$.
+:::
+
+::: exercise exr:rsn-quartz-drift {level=1 kind=computation}
+The circuit of a quartz watch has a phase error of $\qty{0.005}{rad}$. (a) For the fork in its can, with $Q = 2.7\times10^4$, by what fraction is the frequency off, and how many seconds does the watch gain or lose in 30 days? (b) Repeat for the fork in room air, with $Q = 7600$.
+:::
+
+::: exercise exr:rsn-mount {level=2 kind=computation}
+A fan of mass $m = \qty{12}{kg}$ runs at 1500 turns a minute and stands on four equal rubber feet. At most 5 % of its shaking force may reach the floor. (a) The feet have $Q = 10$. What is the highest natural frequency $f_0$ that the fan on its feet may have? (b) Find the stiffness of each foot and the sag of the fan under its weight. (c) Without damping, what $f_0$ would do? (d) As the fan starts, it passes through $f_0$. What fraction of its force reaches the floor then?
+:::
+
+::: exercise exr:rsn-read-split {level=2 kind=computation}
+@fig:rsn-exr-split shows the response of a floor with $f_\mathrm{s} = \qty{2.00}{Hz}$ to a shaker, on its own and with a tuned mass damper that has no dashpot. (a) Read the frequencies $f_-$ and $f_+$ of the two peaks, and check that $f_-f_+ = f_\mathrm{s}^2$. (b) Use @eq:rsn-tmd-split to find the mass ratio $r$ from $(f_+^2 - f_-^2)/f_\mathrm{s}^2$. (c) The modal mass of the floor is $\qty{20}{t}$. What is the mass of the damper?
+:::
+
+::: figure fig:rsn-exr-split {fig=m2-03-exr-split width=1}
+The amplitude of a floor driven by a shaker, in units of $F_0/K$, against the frequency of the shaker: on its own (dashed) and with a tuned mass damper that has no dashpot (solid) (@exr:rsn-read-split).
+:::
+
+::: exercise exr:rsn-footbridge {level=2 kind=computation}
+A new footbridge has a sideways mode at $f = \qty{0.9}{Hz}$ with the modal mass $M = \qty{60}{t}$ and the damping ratio $b/b_\mathrm{c} = 0.005$. Take $b_\mathrm{w} = \qty{300}{N\,s/m}$ for each walker. (a) How many walkers can cross at once before the mode becomes unstable? (b) The bridge must carry 600 walkers. What damping ratio must dampers give it? (c) What is $Q$ then?
+:::
+
+::: exercise exr:rsn-flutter {level=3 kind=estimation}
+On 7 November 1940 the twist of the Tacoma Narrows bridge, at $\qty{0.20}{Hz}$, grew to $35^\circ$ each way within minutes. Suppose it grew steadily from $1^\circ$ to $35^\circ$ in about $\qty{5}{min}$. (a) Estimate the rate at which the amplitude grew, and the fraction by which it grew in each cycle. (b) Estimate the effective damping rate $\gamma_\mathrm{eff}$ of the twisting mode. (c) How do the answers change if the growth took $\qty{2}{min}$?
+:::
+
+## Lab: the resonance of a wine glass
+
+::: exercise exr:rsn-glass-data {level=2 kind=data}
+The data set `rsn-glass-resonance` also has the ring of a second glass after a tap, in `second.csv`. Like the rest of the data set, these are simulated readings, not a measurement. The tap gave the spectrum its peak at $\qty{1240}{Hz}$. The table gives the amplitude every $\qty{0.1}{s}$.
+
+| $t$ (s) | 0.0 | 0.1 | 0.2 | 0.3 | 0.4 | 0.5 | 0.6 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| $a$ | 0.9754 | 0.5685 | 0.3310 | 0.1806 | 0.1064 | 0.0620 | 0.0352 |
+
+(a) Plot $\ln a$ against $t$, and find the slope of the best straight line. (b) Find $Q$ and the full width $\Delta f$ of the resonance of this glass. (c) How fast may a continuous sweep through its resonance go?
+:::

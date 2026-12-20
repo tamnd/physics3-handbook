@@ -1,0 +1,9 @@
+# The labels of figs/M2/m2-03-tmd.py in Vietnamese.
+'(a) A drawing of a block, the structure, joined to a wall on the left by a spring and a dashpot and pushed to and fro by a force on a short post. A smaller block, the damper, sits to its right and is joined to it by its own spring and dashpot. (b) A graph of the amplitude of the structure, from 0 to 60, against the drive frequency over the natural frequency of the structure, from 0.8 to 1.2. With no damper, a dotted spike reaches 50 at 1. With a damper that has no dashpot, a dashed curve falls to zero at 1 and has two tall peaks on either side, near 0.93 and 1.07. With the best damper, a solid curve has two low, broad humps below 9.': '(a) Hình vẽ một khối, công trình, nối với một bức tường bên trái bằng một lò xo và một bộ giảm chấn và bị một lực trên một cái cọc ngắn đẩy qua đẩy lại. Một khối nhỏ hơn, bộ giảm chấn khối lượng, nằm bên phải nó và nối với nó bằng lò xo và bộ giảm chấn của riêng mình. (b) Đồ thị biên độ của công trình, từ 0 đến 60, theo tỉ số giữa tần số cưỡng bức và tần số riêng của công trình, từ 0,8 đến 1,2. Khi không có bộ giảm chấn khối lượng, một đỉnh nhọn chấm chấm đạt 50 ở 1. Với một bộ giảm chấn khối lượng không có bộ giảm chấn nhớt, một đường cong nét đứt giảm về không ở 1 và có hai đỉnh cao ở hai bên, gần 0,93 và 1,07. Với bộ giảm chấn khối lượng tốt nhất, một đường cong nét liền có hai bướu thấp và rộng dưới 9.'
+'(a)~the model': '(a)~mô hình'
+'(b)~the response of the structure': '(b)~đáp ứng của công trình'
+'best damper': 'bộ giảm chấn khối lượng tốt nhất'
+'damper': 'khối giảm chấn'
+'no damper': 'không có bộ giảm chấn khối lượng'
+'no dashpot': 'không có bộ giảm chấn nhớt'
+'structure': 'công trình'

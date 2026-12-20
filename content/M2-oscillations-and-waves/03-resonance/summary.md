@@ -15,6 +15,13 @@ title: Summary
 - A quartz watch fork at $\qty{32768}{Hz}$ has a width of about $\qty{1.2}{Hz}$ in vacuum, $Q \approx 2.7\times10^4$, and about $\qty{4.3}{Hz}$ in air.
 - Switched on at resonance from rest, the motion grows inside the envelope $Q(F_0/k)(1 - e^{-\gamma t/2})$ and reaches 63 % of the steady amplitude at $t = 2Q/\omega_0$. Off resonance the transient beats with the steady state at $|\omega - \omega_\mathrm{d}|$ before it dies away.
 - A sharp resonance is a slow one: the width times the decay time of the energy is $\Delta\omega\,\tau = 1$. A wine glass with $Q = 1000$ at $\qty{800}{Hz}$ has a width of $\qty{0.8}{Hz}$ and needs about $\qty{0.4}{s}$ to respond.
+- A seismometer is a driven oscillator in a case on the moving ground: $Z/X_\mathrm{g} = u^2/\sqrt{(1 - u^2)^2 + u^2/Q^2}$. Far above its resonance it records the displacement of the ground, far below it the acceleration. Damping to $Q \approx 0.7$ keeps both sides flat.
+- Near resonance the lag is $\delta \approx \pi/2 + 2Q(u - 1)$. A quartz watch with $Q = 2.7\times10^4$ turns a phase error of $\qty{0.01}{rad}$ into a frequency error of only $1.85\times10^{-7}$.
+- A machine on soft mounts passes the fraction $T = \sqrt{1 + u^2/Q^2}/\sqrt{(1 - u^2)^2 + u^2/Q^2}$ of its force to the floor. The mounts isolate only above $u = \sqrt2$, so $f_0$ must lie well below the running frequency.
+- A tuned mass damper of mass ratio $r$ with no dashpot splits the resonance into two peaks at $u^2 = 1 + r/2 \pm \sqrt{r + r^2/4}$. With the tuning and the damping of Den Hartog both peaks are low: for $r = 0.02$ and $Q = 50$ the largest motion falls by a factor of nearly 6.
+- Walkers on a swaying deck push in step with its velocity and lower the damping rate to $\gamma_\mathrm{eff} = \gamma - Nb_\mathrm{w}/2M$. Above $N_\mathrm{L} = 2M\gamma/b_\mathrm{w}$ walkers the sway grows by itself. For the north span of the Millennium Bridge $N_\mathrm{L} = 68$.
+- The Tacoma Narrows bridge failed by flutter, not by resonance: the steady wind gave the twist a negative damping, and the bridge set the frequency.
+- The ring of a glass gives $Q = \pi f_0/|s|$ from the slope $s = -\gamma/2$ of $\ln a$ against $t$, and the sweep gives $Q = f_0/\Delta f$. The simulated readings of the lab, made with $Q = 900$, give $905 \pm 5$ and $905 \pm 13$.
 
 ## Symbols
 
@@ -29,3 +36,12 @@ title: Summary
 | $P_\mathrm{max}$ | the mean power at $\omega_0$ | @sec:rsn-power |
 | $\omega_\pm$ | the half-power points | @sec:rsn-power |
 | $\Delta\omega$ | the full width of a resonance at half power | @sec:rsn-power |
+| $X_\mathrm{g}$ | the amplitude of the motion of the ground | @sec:rsn-applications |
+| $Z$ | the amplitude of a seismometer's mass relative to its case | @sec:rsn-applications |
+| $T$ | the transmissibility of a mount | @sec:rsn-applications |
+| $M$, $K$ | the modal mass and the stiffness of a structure | @sec:rsn-applications |
+| $m_\mathrm{d}$, $k_\mathrm{d}$, $b_\mathrm{d}$ | the mass, spring and dashpot of a tuned mass damper | @sec:rsn-applications |
+| $r$ | the mass ratio $m_\mathrm{d}/M$ | @sec:rsn-applications |
+| $b_\mathrm{w}$ | the sideways drag constant of one walker, with the wrong sign | @sec:rsn-applications |
+| $\gamma_\mathrm{eff}$ | the damping rate of a mode with the walkers on it | @sec:rsn-applications |
+| $N_\mathrm{L}$ | the number of walkers at which a sway starts by itself | @sec:rsn-applications |

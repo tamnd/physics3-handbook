@@ -1,0 +1,11 @@
+key: strogatz2005
+type: article
+authors: [Steven H. Strogatz, Daniel M. Abrams, Allan McRobie, Bruno Eckhardt, Edward Ott]
+title: Crowd synchrony on the Millennium Bridge
+journal: Nature
+volume: 438
+year: 2005
+pages: 43-44
+doi: 10.1038/438043a
+open: false
+note: A model of the Millennium Bridge in which the deck is a damped oscillator and each walker is a phase oscillator that is pulled toward the sway. Below a critical crowd the walkers stay out of step and the deck is still; above it the sway and the lock-in of the walkers start together. The model also gives the lateral force of the crowd proportional to the velocity of the deck, as the engineers measured.

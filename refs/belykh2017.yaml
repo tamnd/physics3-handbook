@@ -1,0 +1,13 @@
+key: belykh2017
+type: article
+authors: [Igor Belykh, Russell Jeter, Vladimir Belykh]
+title: Foot force models of crowd dynamics on a wobbly bridge
+journal: Science Advances
+volume: 3
+number: 11
+year: 2017
+pages: e1701512
+doi: 10.1126/sciadv.1701512
+url: https://arxiv.org/abs/1610.05366
+open: true
+note: Models of the lateral foot force of walkers on a swaying bridge, built from the inverted pendulum model of walking. The paper takes the onset of the sway of the Millennium Bridge at a critical crowd of about 165 walkers, from the crowd test of the engineers, and finds that the sway may start before the walkers lock in step.

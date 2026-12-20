@@ -1,0 +1,4 @@
+# The labels of figs/M2/m2-03-exr-split.py in Vietnamese.
+'A graph of the amplitude of a floor, from 0 to 60, against the frequency of the shaker, from 1.5 to 2.5 hertz, on a grid of 0.05 hertz and 5 units. A dashed curve, the floor on its own, has one spike of 50 at 2.0 hertz. A solid curve, the floor with a damper, falls to zero at 2.0 hertz and has two spikes, one of about 56 a little below 1.8 hertz and one of about 45 a little above 2.2 hertz.': 'Đồ thị biên độ của một sàn nhà, từ 0 đến 60, theo tần số của máy rung, từ 1,5 đến 2,5 hertz, trên một lưới 0,05 hertz và 5 đơn vị. Một đường cong nét đứt, sàn một mình, có một đỉnh nhọn 50 ở 2,0 hertz. Một đường cong nét liền, sàn có bộ giảm chấn khối lượng, giảm về không ở 2,0 hertz và có hai đỉnh nhọn, một đỉnh khoảng 56 hơi dưới 1,8 hertz và một đỉnh khoảng 45 hơi trên 2,2 hertz.'
+'floor on its own': 'sàn một mình'
+'with the damper': 'có bộ giảm chấn khối lượng'

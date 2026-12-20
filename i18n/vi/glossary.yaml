@@ -1812,6 +1812,11 @@ entries:
     home: M2
     source: university textbooks
     note: the curve of a resonance near its peak
+  - en: tuned mass damper
+    vi: bộ giảm chấn khối lượng điều hưởng
+    home: M2
+    source: university textbooks
+    note: a small mass on a spring and a dashpot, tuned to a mode of a structure
   - en: ferromagnetism
     vi: tính sắt từ
     home: E1

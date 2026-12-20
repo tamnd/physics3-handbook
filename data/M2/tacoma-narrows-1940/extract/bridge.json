@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "fuller2000",
+  "billah1991"
+ ],
+ "opened": "1940-07-01",
+ "failed": "1940-11-07, shortly after 11:00",
+ "main_span_ft": 2800,
+ "width_ft": 39,
+ "girder_depth_ft": 8,
+ "vertical_modes_before_november": "0 to 8 nodes between the towers; the most common had no node, 8 a minute, up to 2 ft",
+ "wind_and_motion": "motions of several feet in a wind of 3 or 4 miles an hour, and none at times in 35 miles an hour",
+ "vortex_shedding_hz_on_7_november": 1.0,
+ "vortex_shedding_note": "Billah and Scanlan estimate about 1 Hz, five times the frequency of the twisting",
+ "columns": {
+  "when": "date and time",
+  "motion": "vertical or torsion",
+  "segments": "segments of the main span",
+  "per_minute": "vibrations a minute",
+  "f_hz": "frequency in Hz, per_minute/60",
+  "size": "height from top to bottom (ft) or twist each way (deg)",
+  "size_unit": "ft or deg",
+  "wind_mph": "wind in miles an hour",
+  "source": "key of the source"
+ },
+ "rows": 4
+}

@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/M2-oscillations-and-waves/03-resonance/solutions.md
-source_hash: "95ae7c83"
+source_hash: "cc5af1b6"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,6 +43,12 @@ reviewed_by: ""
 1. $2Q/\omega_0 = 200/(2\pi \times \qty{50}{Hz}) = \qty{0.64}{s}$.
 2. $1/(\qty{1.00}{Hz} - \qty{0.95}{Hz}) = \qty{20}{s}$.
 3. Khoảng $1/\Delta f = \qty{0.5}{s}$.
+:::
+
+::: answer chk:rsn-applications
+1. Độ dời: $u = 5$, và @eq:rsn-seismometer cho $Z/X_\mathrm{g} = 0{,}9995$.
+2. Không. Với $u = \qty{25}{Hz}/\qty{20}{Hz} = 1{,}25$, nhỏ hơn $\sqrt2$, @eq:rsn-transmissibility cho $T > 1$: 1,78 khi tắt dần yếu, 1,17 ngay cả với $Q = 1$. Các giá đỡ truyền đi lực lớn hơn lực mà máy bơm tạo ra.
+3. Nó tách cộng hưởng thành hai đỉnh ở hai phía của $\omega_0$, cao như đỉnh cũ (@eq:rsn-tmd-split). Một lực cưỡng bức lệch khỏi $\omega_0$ vài phần trăm sẽ gặp một trong hai đỉnh. Cần một bộ giảm chấn nhớt trong bộ giảm chấn khối lượng để làm cả hai đỉnh thấp xuống.
 :::
 
 ## Bài tập
@@ -184,4 +190,84 @@ Viết $x = A\cos(\omega t - \delta)$ và $v = -\omega A\sin(\omega t - \delta)$
 
 ::: hint exr:rsn-sweep
 Lần quét với tốc độ $r$ dành thời gian $\Delta f/r$ bên trong độ rộng của cộng hưởng. So sánh nó với thời gian $2Q/\omega_0 = 1/(\pi\Delta f)$ mà biên độ cần để lớn lên, @eq:rsn-rise-time.
+:::
+
+::: answer exr:rsn-seismometer
+(a) $Z = \qty{1.00}{\mu m}$. (b) $Z = \qty{0.193}{\mu m}$. (c) $\qty{1.58e-4}{m/s^2}$; $a/\omega_0^2 = \qty{0.198}{\mu m}$.
+:::
+
+::: solution exr:rsn-seismometer
+(a) $u = \qty{20}{Hz}/\qty{4.5}{Hz} = 4{,}44$. Theo @eq:rsn-seismometer với $Q = 0{,}70$, $Z/X_\mathrm{g} = 19{,}75/\sqrt{18{,}75^2 + 40{,}3} = 0{,}998$, nên $Z = \qty{1.00}{\mu m}$. Máy thu địa chấn ghi lại độ dời của mặt đất.
+
+(b) $u = \qty{2.0}{Hz}/\qty{4.5}{Hz} = 0{,}444$, nên $u^2 = 0{,}198$, và $Z/X_\mathrm{g} = 0{,}198/\sqrt{0{,}802^2 + 0{,}403} = 0{,}193$. Vậy $Z = \qty{0.193}{\mu m}$.
+
+(c) Mặt đất có gia tốc $\omega^2X_\mathrm{g} = (2\pi\times\qty{2.0}{Hz})^2\times\qty{1.0e-6}{m} = \qty{1.58e-4}{m/s^2}$. Chia cho $\omega_0^2 = (2\pi\times\qty{4.5}{Hz})^2 = \qty{799}{1/s^2}$, nó cho $\qty{0.198}{\mu m}$, sai khác với (b) không quá 3 %. Dưới cộng hưởng, máy thu địa chấn làm việc như một gia tốc kế.
+:::
+
+::: answer exr:rsn-quartz-drift
+(a) $9{,}26\times10^{-8}$; $\qty{0.24}{s}$. (b) $3{,}29\times10^{-7}$; $\qty{0.85}{s}$.
+:::
+
+::: solution exr:rsn-quartz-drift
+(a) Theo @eq:rsn-quartz-phase, phần lệch là $u - 1 = 0{,}005/(2\times2{,}7\times10^4) = 9{,}26\times10^{-8}$. Trong 30 ngày, tức $\qty{2.59e6}{s}$, đồng hồ lệch $9{,}26\times10^{-8}\times\qty{2.59e6}{s} = \qty{0.24}{s}$.
+
+(b) Với $Q = 7600$, phần lệch là $0{,}005/(2\times7600) = 3{,}29\times10^{-7}$, và đồng hồ lệch $\qty{0.85}{s}$ trong 30 ngày, gấp ba lần rưỡi. Một chiếc đồng hồ trong không khí sẽ cần một mạch điện tốt hơn.
+:::
+
+::: answer exr:rsn-mount
+(a) $u = 4{,}82$, nên $f_0 = \qty{5.19}{Hz}$. (b) $\qty{3.19e3}{N/m}$ mỗi chân; độ lún $\qty{0.92}{cm}$. (c) $u = \sqrt{21}$, nên $f_0 = \qty{5.46}{Hz}$. (d) $T = 10{,}05$, gấp mười lần lực.
+:::
+
+::: solution exr:rsn-mount
+(a) Cái quạt chạy ở $\qty{25}{Hz}$. Ta cần $T \le 0{,}05$ trong @eq:rsn-transmissibility với $Q = 10$. $T$ giảm khi $u$ tăng, và giải $T = 0{,}05$ bằng cách thử dần cho $u = 4{,}82$. Vậy $f_0 \le \qty{25}{Hz}/4{,}82 = \qty{5.19}{Hz}$.
+
+(b) Độ cứng tổng là $k = m(2\pi f_0)^2 = \qty{12}{kg}\times(2\pi\times\qty{5.19}{Hz})^2 = \qty{1.28e4}{N/m}$, hay $\qty{3.19e3}{N/m}$ cho mỗi chân trong bốn chân. Độ lún là $m\const{g}/k = \qty{0.92}{cm}$.
+
+(c) Khi không có tắt dần, $T = 1/(u^2 - 1) = 0{,}05$ cho $u^2 = 21$, $u = 4{,}58$ và $f_0 = \qty{5.46}{Hz}$. Sự tắt dần của cao su đòi hỏi một giá đỡ mềm hơn một chút.
+
+(d) Ở $u = 1$, @eq:rsn-transmissibility cho $T = Q\sqrt{1 + 1/Q^2} = 10{,}05$. Khi cái quạt đi qua $\qty{5.19}{Hz}$, sàn chịu gấp mười lần lực của nó, nhưng lực của sự mất cân bằng ở tốc độ thấp đó chỉ bằng $(5{,}19/25)^2 = 4$ % lực ở tốc độ tối đa.
+:::
+
+::: answer exr:rsn-read-split
+(a) $f_- = \qty{1.79}{Hz}$, $f_+ = \qty{2.24}{Hz}$; $f_-f_+ = \qty{4.01}{Hz^2}$. (b) $r = 0{,}05$. (c) $\qty{1.0}{t}$.
+:::
+
+::: solution exr:rsn-read-split
+(a) Các đỉnh ở $\qty{1.79}{Hz}$ và $\qty{2.24}{Hz}$. Tích của chúng là $\qty{4.01}{Hz^2}$, so với $f_\mathrm{s}^2 = \qty{4.00}{Hz^2}$. Đây là $u_+^2u_-^2 = 1$ của @eq:rsn-tmd-split.
+
+(b) Theo @eq:rsn-tmd-split, $u_+^2 - u_-^2 = 2\sqrt{r + r^2/4}$. Từ các số đọc, $(2{,}24^2 - 1{,}79^2)/2{,}00^2 = 0{,}453$, nên $\sqrt{r + r^2/4} = 0{,}227$ và $r + r^2/4 = 0{,}0514$. Vì $r^2/4$ nhỏ, $r \approx 0{,}051$, khoảng 0,05. Hình được vẽ với $r = 0{,}05$, cho các đỉnh ở 1,789 và $\qty{2.236}{Hz}$.
+
+(c) $m_\mathrm{d} = rM = 0{,}05\times\qty{20}{t} = \qty{1.0}{t}$.
+:::
+
+::: answer exr:rsn-footbridge
+(a) 22 người đi bộ. (b) $b/b_\mathrm{c} = 0{,}13$. (c) $Q = 3{,}8$.
+:::
+
+::: solution exr:rsn-footbridge
+(a) Hệ số tắt dần là $\gamma = 4\pi f(b/b_\mathrm{c}) = 4\pi\times\qty{0.9}{Hz}\times0{,}005 = \qty{0.0565}{1/s}$. Theo @eq:rsn-walkers-limit, $N_\mathrm{L} = 2M\gamma/b_\mathrm{w} = 2\times\qty{6.0e4}{kg}\times\qty{0.0565}{1/s}/\qty{300}{N\,s/m} = 22{,}6$. Vậy 22 người đi bộ là an toàn, và người thứ 23 làm mode mất ổn định.
+
+(b) Giải @eq:rsn-walkers-limit để tìm tỉ số tắt dần với $N_\mathrm{L} = 600$: $b/b_\mathrm{c} = N_\mathrm{L}b_\mathrm{w}/8\pi fM = 600\times\qty{300}{N\,s/m}/(8\pi\times\qty{0.9}{Hz}\times\qty{6.0e4}{kg}) = 0{,}133$, bằng 13 % của tắt dần tới hạn, gấp 27 lần cây cầu trần.
+
+(c) $Q = 1/(2\times0{,}133) = 3{,}8$. Cây cầu phải trở thành một dao động tử kém, như Cầu Thiên niên kỉ với các bộ giảm chấn của nó.
+:::
+
+::: answer exr:rsn-flutter
+(a) Khoảng $\qty{0.012}{1/s}$, 6 % mỗi chu kì. (b) $\gamma_\mathrm{eff} \approx \qty{-0.024}{1/s}$. (c) $\qty{0.030}{1/s}$, 16 % mỗi chu kì, $\gamma_\mathrm{eff} \approx \qty{-0.06}{1/s}$.
+:::
+
+::: hint exr:rsn-flutter
+Một chuyển động tự do có biên độ $e^{-\gamma_\mathrm{eff}t/2}$, nên một chuyển động lớn dần có $\gamma_\mathrm{eff}$ âm. Sự lớn lên của nó từ $1^\circ$ tới $35^\circ$ trong thời gian $t$ cho tốc độ $\ln35/t$. Một chu kì ở $\qty{0.20}{Hz}$ kéo dài $\qty{5}{s}$.
+:::
+
+::: answer exr:rsn-glass-data
+(a) Hệ số góc khoảng $\qty{-5.5}{1/s}$. (b) $Q \approx 700$ và $\Delta f \approx \qty{1.8}{Hz}$. (c) Chậm hơn nhiều so với $\pi\Delta f^2 \approx \qty{10}{Hz/s}$.
+:::
+
+::: solution exr:rsn-glass-data
+(a) Các giá trị của $\ln a$ là $-0{,}025$, $-0{,}565$, $-1{,}106$, $-1{,}711$, $-2{,}241$, $-2{,}781$ và $-3{,}347$, và chúng nằm trên một đường thẳng. Đường thẳng khớp tốt nhất qua bảy điểm này có hệ số góc $\qty{-5.55}{1/s}$. Riêng hai điểm đầu cuối cho $(-3{,}347 + 0{,}025)/\qty{0.6}{s} = \qty{-5.54}{1/s}$.
+
+(b) Hệ số góc bằng $-\gamma/2$, nên, như trong bài thực hành, $Q = \pi f_0/|\text{slope}| = \pi\times\qty{1240}{Hz}/\qty{5.55}{1/s} = 702$, trong đó slope là hệ số góc. Độ rộng là $\Delta f = f_0/Q = \qty{1.77}{Hz}$. 13 số đo của bộ dữ liệu cho hệ số góc $\qty{-5.53}{1/s}$ và $Q = 704$. Mô hình tạo ra các số đo đã đặt vào $Q = 700$.
+
+(c) Theo @exr:rsn-sweep, lần quét phải chậm hơn nhiều so với $\pi\Delta f^2 = \pi\times(\qty{1.77}{Hz})^2 = \qty{9.8}{Hz/s}$. Chiếc li này có cộng hưởng rộng hơn chiếc li của bài thực hành và có thể được quét nhanh gấp bốn lần.
 :::
