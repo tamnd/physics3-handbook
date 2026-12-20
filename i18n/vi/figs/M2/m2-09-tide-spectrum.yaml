@@ -1,0 +1,6 @@
+# The labels of figs/M2/m2-09-tide-spectrum.py in Vietnamese.
+'(a)~the record': '(a)~bản ghi'
+'$f\;(\mathrm{\text{cycles/day}})$': '$f\;(\mathrm{\text{chu kì/ngày}})$'
+'$\text{amplitude}\;(\mathrm{m})$': '$\text{biên độ}\;(\mathrm{m})$'
+'(b)~its spectrum': '(b)~phổ của nó'
+'(a) The sea level at Boston over the 31 days of January 2025, rising and falling about twice a day by up to 2 metres, with the range growing and shrinking over two weeks. (b) Its spectrum from 0 to 2.5 cycles per day. A tall peak of about 1.3 metres stands near 1.93 cycles per day, labelled M2, and two small peaks near 0.93 and 1.0 cycles per day, labelled O1 and K1. The grey spectrum without a window has many side lobes around the big peak; the Hann spectrum is smooth away from the peaks.': '(a) Mực nước biển ở Boston trong 31 ngày của tháng 1 năm 2025, lên xuống khoảng hai lần mỗi ngày tới 2 mét, với biên độ triều lớn lên và nhỏ đi trong hai tuần. (b) Phổ của nó từ 0 đến 2,5 chu kì mỗi ngày. Một đỉnh cao khoảng 1,3 mét gần 1,93 chu kì mỗi ngày, ghi M2, và hai đỉnh nhỏ gần 0,93 và 1,0 chu kì mỗi ngày, ghi O1 và K1. Phổ màu xám không có cửa sổ có nhiều búp phụ quanh đỉnh lớn; phổ Hann trơn ở xa các đỉnh.'

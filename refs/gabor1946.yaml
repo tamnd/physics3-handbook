@@ -1,0 +1,12 @@
+key: gabor1946
+type: article
+authors: [Dennis Gabor]
+title: "Theory of Communication. Part 1: The Analysis of Information"
+journal: "Journal of the Institution of Electrical Engineers, Part III: Radio and Communication Engineering"
+volume: 93
+number: 26
+year: 1946
+pages: 429-441
+doi: 10.1049/ji-3-2.1946.0074
+open: false
+note: Shows that the rms duration and the rms bandwidth of a signal have a product of at least 1/(4 pi), with equality for a Gaussian pulse, and draws the plane of time and frequency. M2 Chapter 9 uses it for the uncertainty relation of signals.

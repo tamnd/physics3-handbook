@@ -209,6 +209,16 @@ whole number (an index): số nguyên (một chỉ số)
 angle in a product formula of sines: góc trong một công thức tích của các sin
 amplitude of the mode n: biên độ của mode n
 phase constant of the mode n: pha ban đầu của mode n
+signal, taken as a pure number: tín hiệu, coi là một số thuần tuý
+complex Fourier coefficient of the harmonic n: hệ số Fourier phức của hoạ âm n
+Fourier transform of a signal: biến đổi Fourier của một tín hiệu
+discrete Fourier transform at the bin j: biến đổi Fourier rời rạc tại ô j
+amplitude of a signal: biên độ của một tín hiệu
+energy of a signal, the integral of its square over time: năng lượng của một tín hiệu, tích phân bình phương của nó theo thời gian
+root mean square duration of a signal: độ dài căn quân phương của một tín hiệu
+root mean square bandwidth of a signal: độ rộng dải căn quân phương của một tín hiệu
+number of samples of a record: số mẫu của một bản ghi
+weight of the sample n in a window: trọng số của mẫu n trong một cửa sổ
 spacing of the masses of a chain: khoảng cách giữa các hạt của chuỗi
 width of a wave packet: độ rộng của bó sóng
 bending coefficient of a stiff string: hệ số uốn của dây cứng

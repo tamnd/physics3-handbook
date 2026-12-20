@@ -1,0 +1,5 @@
+# The labels of figs/M2/m2-09-parseval.py in Vietnamese.
+'$\text{share}$': '$\text{phần}$'
+'$\text{each harmonic}$': '$\text{từng hoạ âm}$'
+'$\text{all up to } n$': '$\text{tất cả đến } n$'
+'Bars at the odd harmonics 1 to 15 of a square wave. The bar of the fundamental reaches 0.81, the bar of the third harmonic 0.09, and the others are smaller still. Dots joined by a line show the running total: 0.81, 0.90, 0.93, 0.95, and then slowly closer to the dashed line at 1.': 'Các cột tại các hoạ âm lẻ 1 đến 15 của một sóng vuông. Cột của hoạ âm cơ bản cao 0,81, cột của hoạ âm thứ ba 0,09, và các cột khác còn nhỏ hơn. Các chấm nối bằng một đường cho tổng cộng dồn: 0,81, 0,90, 0,93, 0,95, rồi tiến chậm dần tới đường nét đứt ở 1.'

@@ -1,0 +1,4 @@
+# The labels of figs/M2/m2-09-lorentzian.py in Vietnamese.
+'(a)~the envelopes': '(a)~các đường bao'
+'(b)~the power spectra': '(b)~các phổ công suất'
+'(a) Two shaded bands that shrink with time from 1 to 0 over 1.5 seconds, the envelopes of two notes; the one that decays faster is gone after half a second. (b) The power spectra of the two notes from 97 to 103 hertz, each a peak at 100 hertz with height 1. The slow note gives a narrow peak, 0.64 hertz wide at half height; the fast note gives a peak three times wider, 1.91 hertz. Dots computed by the simulation lie on the narrow peak.': '(a) Hai dải tô màu co lại theo thời gian từ 1 về 0 trong 1,5 giây, các đường bao của hai nốt; nốt tắt nhanh hơn mất hẳn sau nửa giây. (b) Phổ công suất của hai nốt từ 97 đến 103 héc, mỗi phổ là một đỉnh tại 100 héc cao 1. Nốt tắt chậm cho một đỉnh hẹp, rộng 0,64 héc ở nửa chiều cao; nốt tắt nhanh cho một đỉnh rộng gấp ba, 1,91 héc. Các chấm do mô phỏng tính nằm trên đỉnh hẹp.'

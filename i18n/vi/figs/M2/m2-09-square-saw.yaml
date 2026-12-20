@@ -1,0 +1,4 @@
+# The labels of figs/M2/m2-09-square-saw.py in Vietnamese.
+'(a)~the square wave': '(a)~sóng vuông'
+'(b)~the sawtooth': '(b)~sóng răng cưa'
+'Top: a square wave and a sawtooth over two periods. Bottom: their spectra as bars at whole multiples of the fundamental frequency, from minus 9 to 9, with no bar at 0. The bars are the same on both sides of 0. The square wave has bars only at the odd multiples, falling as 1 over n from about 0.64. The sawtooth has bars at every multiple, falling as 1 over n from about 0.32.': 'Trên: một sóng vuông và một sóng răng cưa trong hai chu kì. Dưới: phổ của chúng là các cột tại các bội nguyên của tần số cơ bản, từ âm 9 đến 9, không có cột tại 0. Các cột giống nhau ở hai bên của 0. Sóng vuông chỉ có cột tại các bội lẻ, giảm như 1 chia n từ khoảng 0,64. Sóng răng cưa có cột tại mọi bội, giảm như 1 chia n từ khoảng 0,32.'

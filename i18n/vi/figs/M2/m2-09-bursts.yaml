@@ -1,0 +1,7 @@
+# The labels of figs/M2/m2-09-bursts.py in Vietnamese.
+'$3\ \text{cycles}$': '$3\ \text{chu kì}$'
+'$10\ \text{cycles}$': '$10\ \text{chu kì}$'
+'$30\ \text{cycles}$': '$30\ \text{chu kì}$'
+'(a)~the bursts': '(a)~các đoạn âm'
+'(b)~their spectra': '(b)~phổ của chúng'
+'Three rows. On the left, bursts of a tone of 100 hertz with 3, 10 and 30 cycles, 0.03, 0.1 and 0.3 seconds long. On the right, the spectrum of each burst from 0 to 200 hertz, a peak at 100 hertz with smaller side lobes. The peak of the shortest burst is the widest, with its first zeros 33 hertz on each side; the peak of the longest burst is the narrowest, with its first zeros 3.3 hertz on each side.': 'Ba hàng. Bên trái, các đoạn âm của một âm 100 héc với 3, 10 và 30 chu kì, dài 0,03, 0,1 và 0,3 giây. Bên phải, phổ của mỗi đoạn âm từ 0 đến 200 héc, một đỉnh tại 100 héc với các búp phụ nhỏ hơn. Đỉnh của đoạn âm ngắn nhất rộng nhất, với các điểm không đầu tiên cách 33 héc ở mỗi bên; đỉnh của đoạn âm dài nhất hẹp nhất, với các điểm không đầu tiên cách 3,3 héc ở mỗi bên.'

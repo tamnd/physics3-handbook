@@ -1,0 +1,7 @@
+# The labels of figs/M2/m2-09-widths.py in Vietnamese.
+'$\text{Gaussian}$': '$\text{Gauss}$'
+'$\text{exponential}$': '$\text{hàm mũ}$'
+'$\text{Hann}$': '$\text{Hann}$'
+'$\text{forbidden}$': '$\text{bị cấm}$'
+'(b)~the bound': '(b)~cận'
+'(a) Three pulses with the same rms width of 1 millisecond: a Gaussian bell, a sharp peak that falls off exponentially on both sides, and a smooth Hann pulse that ends at plus and minus 3.5 milliseconds. (b) A plot with the time width from 0.1 to 10 milliseconds across and the frequency width from 10 to 1000 hertz up, both on log scales. A straight falling line marks the product 1 over 4 pi; the shaded region below it is forbidden. A Gaussian sits on the line; an exponential pulse and a Hann pulse sit above it.': '(a) Ba xung có cùng độ rộng căn quân phương 1 mili giây: một chuông Gauss, một đỉnh nhọn giảm theo hàm mũ ở hai bên, và một xung Hann trơn kết thúc tại cộng và trừ 3,5 mili giây. (b) Một đồ thị với độ rộng thời gian từ 0,1 đến 10 mili giây theo chiều ngang và độ rộng tần số từ 10 đến 1000 héc theo chiều đứng, cả hai theo thang logarit. Một đường thẳng đi xuống đánh dấu tích bằng 1 chia 4 pi; miền tô màu bên dưới nó bị cấm. Một xung Gauss nằm trên đường; một xung hàm mũ và một xung Hann nằm phía trên.'

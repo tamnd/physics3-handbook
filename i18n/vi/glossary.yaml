@@ -1143,6 +1143,46 @@ entries:
     vi: chồng chất các mode
     home: M2
     source: university textbooks
+  # M2, Fourier analysis (chapter 9)
+  - en: spectrum
+    vi: phổ
+    home: M2
+    source: university textbooks
+  - en: complex Fourier series
+    vi: chuỗi Fourier phức
+    home: M2
+    source: university textbooks
+  - en: Fourier transform
+    vi: biến đổi Fourier
+    home: M2
+    source: university textbooks
+  - en: time-frequency uncertainty relation
+    vi: hệ thức bất định thời gian và tần số
+    home: M2
+    source: university textbooks
+  - en: discrete Fourier transform
+    vi: biến đổi Fourier rời rạc
+    home: M2
+    source: university textbooks
+    note: the short form is DFT, and the fast algorithm is FFT, as in English
+  - en: Nyquist frequency
+    vi: tần số Nyquist
+    home: M2
+    source: university textbooks
+  - en: spectral leakage
+    vi: rò rỉ phổ
+    home: M2
+    source: university textbooks
+  - en: spectrogram
+    vi: phổ đồ
+    home: M2
+    source: university textbooks
+    note: ảnh phổ is also in use
+  - en: formant
+    vi: formant
+    home: M2
+    source: university textbooks
+    note: the word is kept, as in Vietnamese phonetics; đỉnh cộng hưởng is the plain description
   # M2, chapter 12
   - en: interference
     vi: giao thoa

@@ -1,0 +1,12 @@
+key: cooley1965
+type: article
+authors: [James W. Cooley, John W. Tukey]
+title: "An Algorithm for the Machine Calculation of Complex Fourier Series"
+journal: Mathematics of Computation
+volume: 19
+number: 90
+year: 1965
+pages: 297-301
+doi: 10.1090/S0025-5718-1965-0178586-1
+open: true
+note: The fast Fourier transform, which computes the discrete transform of N points in about N log N operations. M2 Chapter 9 uses it for the cost of the FFT.

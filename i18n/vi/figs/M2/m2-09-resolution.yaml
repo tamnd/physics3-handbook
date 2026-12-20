@@ -1,0 +1,7 @@
+# The labels of figs/M2/m2-09-resolution.py in Vietnamese.
+'$f\;(\mathrm{\text{bins}})$': '$f\;(\mathrm{\text{ô}})$'
+'$\text{level}\;(\mathrm{dB})$': '$\text{mức}\;(\mathrm{dB})$'
+'(a)~1.1 bins apart': '(a)~cách nhau 1,1 ô'
+'(b)~2.1 bins apart': '(b)~cách nhau 2,1 ô'
+'(c)~3.1 bins apart': '(c)~cách nhau 3,1 ô'
+'Three plots, for two tones 1.1, 2.1 and 3.1 bins apart, of level in decibels from minus 40 to 0 against frequency in bins. Each plot has two curves. When the tones have equal sizes, they make one broad peak at 1.1 bins and two peaks at 2.1 and 3.1 bins. When the second tone is 16.5 decibels weaker, it makes no peak of its own at 1.1 bins, a small peak at 2.1 bins and a clear peak at 3.1 bins.': 'Ba đồ thị, cho hai âm cách nhau 1,1, 2,1 và 3,1 ô, của mức tính bằng đềxiben từ âm 40 đến 0 theo tần số tính bằng ô. Mỗi đồ thị có hai đường cong. Khi hai âm có độ lớn bằng nhau, chúng tạo một đỉnh rộng ở 1,1 ô và hai đỉnh ở 2,1 và 3,1 ô. Khi âm thứ hai yếu hơn 16,5 đềxiben, nó không tạo đỉnh riêng ở 1,1 ô, tạo một đỉnh nhỏ ở 2,1 ô và một đỉnh rõ ở 3,1 ô.'

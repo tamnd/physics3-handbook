@@ -1,0 +1,5 @@
+# The labels of figs/M2/m2-09-whistle-guitar.py in Vietnamese.
+'$\text{level}\;(\mathrm{dB})$': '$\text{mức}\;(\mathrm{dB})$'
+'(a)~a whistle': '(a)~tiếng huýt sáo'
+'(b)~a guitar string': '(b)~một dây guitar'
+'(a) A whistle: a smooth sine wave with 18 cycles over 18 milliseconds, and a spectrum with a single line at 1 kilohertz. (b) A guitar string: a wave that jumps up for a fifth of each period and sits low for the rest, repeating every 9.1 milliseconds, and a spectrum of many lines 110 hertz apart that slowly get shorter, with gaps at 550, 1100, 1650 and 2200 hertz.': '(a) Một tiếng huýt sáo: một sóng sin trơn với 18 chu kì trong 18 mili giây, và một phổ chỉ có một vạch tại 1 kilôhéc. (b) Một dây guitar: một sóng nhảy lên trong một phần năm mỗi chu kì và nằm thấp trong phần còn lại, lặp lại sau mỗi 9,1 mili giây, và một phổ có nhiều vạch cách nhau 110 héc ngắn dần, với các chỗ trống tại 550, 1100, 1650 và 2200 héc.'

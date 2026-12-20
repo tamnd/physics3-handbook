@@ -1422,7 +1422,8 @@
 - id: complex-fourier-series
   term:
     en: complex Fourier series
-  home: M2/09-fourier-analysis
+    vi: chuỗi Fourier phức
+  home: M2/09-fourier-analysis/01-fou-complex-series
   prerequisites: [fourier-series, complex-amplitude]
 - id: spectrum
   term:
@@ -1430,47 +1431,53 @@
     vi: phổ
   forms:
     en: [spectra]
-  home: M2/09-fourier-analysis
+  home: M2/09-fourier-analysis/01-fou-complex-series
   prerequisites: [complex-fourier-series]
 - id: fourier-transform
   term:
     en: Fourier transform
     vi: biến đổi Fourier
-  home: M2/09-fourier-analysis
+  home: M2/09-fourier-analysis/02-fou-transform
   prerequisites: [complex-fourier-series]
 - id: time-frequency-uncertainty
   term:
     en: time-frequency uncertainty relation
-  home: M2/09-fourier-analysis
+    vi: hệ thức bất định thời gian và tần số
+  home: M2/09-fourier-analysis/03-fou-uncertainty
   prerequisites: [fourier-transform]
 - id: discrete-fourier-transform
   term:
     en: discrete Fourier transform
-  home: M2/09-fourier-analysis
+    vi: biến đổi Fourier rời rạc
+  home: M2/09-fourier-analysis/04-fou-dft
   prerequisites: [fourier-transform, sample-rate]
 - id: nyquist-frequency
   term:
     en: Nyquist frequency
-  home: M2/09-fourier-analysis
+    vi: tần số Nyquist
+  home: M2/09-fourier-analysis/04-fou-dft
   prerequisites: [discrete-fourier-transform, aliasing]
 - id: spectral-leakage
   term:
     en: spectral leakage
-  home: M2/09-fourier-analysis
+    vi: rò rỉ phổ
+  home: M2/09-fourier-analysis/04-fou-dft
   prerequisites: [discrete-fourier-transform]
 - id: spectrogram
   term:
     en: spectrogram
+    vi: phổ đồ
   forms:
     en: [spectrograms]
-  home: M2/09-fourier-analysis
+  home: M2/09-fourier-analysis/05-fou-spectra
   prerequisites: [spectrum]
 - id: formant
   term:
     en: formant
+    vi: formant
   forms:
     en: [formants]
-  home: M2/09-fourier-analysis
+  home: M2/09-fourier-analysis/05-fou-spectra
   prerequisites: [spectrum]
 - id: dispersion
   term:
