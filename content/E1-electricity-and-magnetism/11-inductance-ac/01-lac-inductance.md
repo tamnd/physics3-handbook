@@ -18,7 +18,7 @@ $$ L = \frac{\Phi_B}{I} . $$ {#eq:lac-inductance}
 It depends on the shape and the size of the coil, and not on the current. Its unit is the **henry**, $\qty{1}{H} = \qty{1}{Wb/A} = \qty{1}{V s/A}$.
 :::
 
-The unit honours Joseph Henry, who saw the effect in 1832 [@henry1832]. Coils in electronics range from about $\qty{1}{\mu H}$ to about $\qty{1}{H}$. A core of iron makes the inductance of a coil much larger. It also makes the flux grow less than in proportion to the current at large currents (Chapter 9), so then $L$ depends on $I$. In this chapter $L$ is a constant.
+The unit honours Joseph Henry, who saw the effect in 1832 [@henry1832]. Coils in electronics range from about $\qty{1}{\mu H}$ to about $\qty{1}{H}$. A core of iron makes the inductance of a coil much larger. It also makes the flux grow less than in proportion to the current at large currents (@sec:mmt-ferro), so then $L$ depends on $I$. In this chapter $L$ is a constant.
 
 ## The voltage of a coil
 

@@ -1,7 +1,7 @@
 ---
 title: Độ tự cảm
 source: content/E1-electricity-and-magnetism/11-inductance-ac/01-lac-inductance.md
-source_hash: "abce0209"
+source_hash: "2076abb9"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ $$ L = \frac{\Phi_B}{I} . $$ {#eq:lac-inductance}
 Nó phụ thuộc vào hình dạng và kích thước của cuộn dây, không phụ thuộc vào dòng điện. Đơn vị của nó là **henry**, $\qty{1}{H} = \qty{1}{Wb/A} = \qty{1}{V s/A}$.
 :::
 
-Đơn vị này được đặt theo tên Joseph Henry, người đã thấy hiệu ứng này năm 1832 [@henry1832]. Các cuộn dây trong điện tử học có độ tự cảm từ khoảng $\qty{1}{\mu H}$ đến khoảng $\qty{1}{H}$. Một lõi sắt làm độ tự cảm của một cuộn dây lớn hơn nhiều. Nó cũng làm từ thông tăng chậm hơn tỉ lệ với dòng điện khi dòng điện lớn (Chương 9), nên khi đó $L$ phụ thuộc vào $I$. Trong chương này, $L$ là một hằng số.
+Đơn vị này được đặt theo tên Joseph Henry, người đã thấy hiệu ứng này năm 1832 [@henry1832]. Các cuộn dây trong điện tử học có độ tự cảm từ khoảng $\qty{1}{\mu H}$ đến khoảng $\qty{1}{H}$. Một lõi sắt làm độ tự cảm của một cuộn dây lớn hơn nhiều. Nó cũng làm từ thông tăng chậm hơn tỉ lệ với dòng điện khi dòng điện lớn (@sec:mmt-ferro), nên khi đó $L$ phụ thuộc vào $I$. Trong chương này, $L$ là một hằng số.
 
 ## Điện áp của một cuộn dây
 
