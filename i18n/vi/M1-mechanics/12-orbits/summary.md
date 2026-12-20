@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/M1-mechanics/12-orbits/summary.md
-source_hash: "2b07f472"
+source_hash: "9ad70aa7"
 translator: agent:m1ch12
 reviewed_by: ""
 ---

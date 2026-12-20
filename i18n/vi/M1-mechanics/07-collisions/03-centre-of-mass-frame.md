@@ -1,7 +1,7 @@
 ---
 title: Hệ quy chiếu khối tâm
 source: content/M1-mechanics/07-collisions/03-centre-of-mass-frame.md
-source_hash: "55561bfe"
+source_hash: "bf48ffe2"
 translator: agent:m1ch07
 reviewed_by: ""
 ---
