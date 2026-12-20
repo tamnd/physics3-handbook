@@ -35,7 +35,11 @@ $$ a_\text{Cor} = 2\Omega v'\sin\lambda = \qty{3.09e-3}{m/s^2}. $$
 
 That is $3.15 \times 10^{-4}$ of $g$, to the right of the motion. The road must push the car to the west with a force of friction $m a_\text{Cor}$ to keep it on the straight line.
 
-*Check.* With no friction, on ice, the car would move on a circle to the right with the radius $v'^2/a_\text{Cor} = \qty{291}{km}$. The bend is far smaller than the bends of any road.
+*Check.* With no friction, on ice, the car would move on a circle to the right with the radius $v'^2/a_\text{Cor} = \qty{291}{km}$. The bend is far smaller than the bends of any road. @fig:car-coriolis shows the two cases.
+:::
+
+::: figure fig:car-coriolis {fig=m1-13-car-coriolis width=1.0 alt="Two panels seen from above, north up and east to the right. Left: a car on a straight road that runs north, with its velocity v prime up the page. On the car, the Coriolis force m a Cor points east, to the right, and the friction of the road, of the same size, points west; a Cor is 3.09 times 10 to the minus 3 metres per second squared. Right: on ice the car would turn to the right on a circle of radius 291 kilometres, clockwise, drawn to scale with a bar of 100 kilometres; the straight road is a dashed line along the start of the circle."}
+The car of @ex:car-coriolis, which drives north at 30 m/s at the latitude $45^\circ$, seen from above. (a) On the road, the Coriolis force $m a_\text{Cor}$ points east. The friction of the road points west and has the same size. The arrows are not to scale: $a_\text{Cor} = \qty{3.09e-3}{m/s^2}$. (b) On ice, with no friction, the car would turn to the right on a circle of radius 291 km, drawn to scale.
 :::
 
 ## A falling stone {#sec:falling-body}

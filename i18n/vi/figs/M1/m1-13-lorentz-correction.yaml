@@ -1,0 +1,13 @@
+# The labels of figs/M1/m1-13-lorentz-correction.py in Vietnamese.
+'$\text{car}$': '$\text{ô tô}$'
+'$\text{GPS}$': '$\text{GPS}$'
+'$\text{TV tube}$': '$\text{đèn hình TV}$'
+'$\text{relativity}$': '$\text{tương đối tính}$'
+'$\text{Bertozzi}$': '$\text{Bertozzi}$'
+'$0.1\,c$': '$0{,}1\,c$'
+'$0.25$': '$0{,}25$'
+'$0.5$': '$0{,}5$'
+'$0.75$': '$0{,}75$'
+'(a)~log scales': '(a)~thang logarit'
+'(b)~linear scales': '(b)~thang tuyến tính'
+'Two graphs of gamma minus 1 against the speed as a part of the speed of light. Left, both on logarithmic scales, the speed from 10 to the minus 8 to 1: gamma minus 1 and v squared over 2 c squared lie on one straight line, with points for a car near 10 to the minus 15, a GPS satellite near 10 to the minus 10, an electron at 0.1 c and the electron of a television tube. Right, on linear scales from 0 to 1: the solid curve of relativity stays near the dashed curve v squared over 2 c squared up to about 0.3, then bends up and rises without bound near the dashed line at 1. Points mark the television tube and an electron of Bertozzi at 0.86 c.': 'Hai đồ thị của gamma trừ 1 theo tốc độ tính theo phần của tốc độ ánh sáng. Bên trái, cả hai trên thang logarit, tốc độ từ 10 mũ trừ 8 đến 1: gamma trừ 1 và v bình phương chia 2 c bình phương nằm trên cùng một đường thẳng, với các điểm cho một ô tô gần 10 mũ trừ 15, một vệ tinh GPS gần 10 mũ trừ 10, một electron ở 0,1 c và electron của một đèn hình TV. Bên phải, trên thang tuyến tính từ 0 đến 1: đường liền nét của thuyết tương đối ở gần đường nét đứt v bình phương chia 2 c bình phương cho đến khoảng 0,3, rồi uốn lên và tăng không giới hạn gần đường nét đứt tại 1. Các điểm đánh dấu đèn hình TV và một electron của Bertozzi ở 0,86 c.'

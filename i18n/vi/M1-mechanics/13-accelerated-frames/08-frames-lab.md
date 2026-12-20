@@ -1,7 +1,7 @@
 ---
 title: Thực hành
 source: content/M1-mechanics/13-accelerated-frames/08-frames-lab.md
-source_hash: "7f6cd7f6"
+source_hash: "deee6cfd"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
@@ -45,10 +45,14 @@ Cách bố trí bài thực hành, nhìn từ bên cạnh. Một tấm nhựa tr
 
 $$ \kappa = \frac{2\Omega}{v}. $$ {#eq:marble-curvature}
 
-@fig:marble-turntable-paths vẽ lần lăn 4 của bộ số liệu mẫu dưới đây trong hai hệ quy chiếu.
+@fig:marble-turntable-paths vẽ lần lăn 4 của bộ số liệu mẫu dưới đây trong hai hệ quy chiếu. @fig:marble-coriolis-balance vẽ hai lực quán tính ở gần trục cho lần lăn này.
 
 ::: figure fig:marble-turntable-paths {fig=m1-13-marble-turntable-paths width=1.0}
 Lần lăn 4 của bộ số liệu mẫu: bàn xoay quay ngược chiều kim đồng hồ với 1,92 rad/s, và viên bi lăn với 0,28 m/s. (a) Trong hệ quy chiếu của căn phòng, từ điện thoại B, viên bi chuyển động trên một đường thẳng, mỗi 1/30 s một chấm. (b) Trong hệ quy chiếu của bàn xoay, từ điện thoại A, sau khi lật ảnh, cùng các chấm đó nằm trên một đường cong rẽ sang phải. Đĩa xám là cửa sổ, trong phạm vi 4 cm quanh trục, và đường cong nét đứt là parabol đã khớp.
+:::
+
+::: figure fig:marble-coriolis-balance {fig=m1-13-marble-coriolis-balance width=1.0 alt="Two panels. Left: the frame of the turntable seen from above, with a cross at the axis, a grey disc of 4 centimetres around it and a curved arrow Omega, anticlockwise. The path of the marble passes over the axis from left to right and bends to the right, clockwise. At the axis the velocity v points right, the Coriolis acceleration 2 Omega v points down, at right angles to it, toward the centre of the circle of the path, and a dashed line of length 1 over kappa, equal to v over 2 Omega, 7.3 centimetres, joins them. Right: a graph of the accelerations against the distance from the axis, from 0 to 4 centimetres. The Coriolis acceleration is a level line at 1.08 metres per second squared; the centrifugal acceleration, Omega squared r, rises from 0 to 0.15."}
+Lần lăn 4 của bộ số liệu mẫu, với $\Omega = \qty{1.92}{rad/s}$ và $v = \qty{0.28}{m/s}$, trong hệ quy chiếu của bàn xoay. (a) Gia tốc Coriolis $2\Omega v$ vuông góc với vận tốc. Nó chỉ về tâm của đường tròn của đường đi, ở khoảng cách $1/\kappa = v/2\Omega = \qty{7.3}{cm}$. (b) Trong cửa sổ, gia tốc Coriolis bằng \qty{1.08}{m/s^2}. Gia tốc li tâm $\Omega^2 r$ tăng từ 0 ở trục đến \qty{0.15}{m/s^2} ở \qty{4}{cm}. Vì thế ở gần trục, lực Coriolis làm cong đường đi.
 :::
 
 *Một bộ số liệu mẫu.* Bảng cho năm lần lăn. Số liệu được tính từ một mô hình của những lần lăn như vậy. Trong mô hình, viên bi lăn trên một đường thẳng và chậm dần với $\qty{0.02}{m/s^2}$. Máy quay phim với 120 hình mỗi giây, với sai số 1 mm ở mỗi vị trí. Mỗi độ bất định là một độ bất định chuẩn. Tỉ số được tính trước khi làm tròn, nên nó có thể khác tỉ số của các giá trị in trong bảng 0,01.
@@ -69,7 +73,11 @@ Phép khớp một parabol trong phạm vi 4 cm quanh trục không chính xác.
 (a) Độ cong $\kappa$ của đường đi trong hệ quy chiếu của bàn xoay theo $2\Omega/v$, cho năm lần lăn của bộ số liệu mẫu, với các thanh sai số bằng một độ bất định chuẩn. Đường thẳng có độ dốc 1. (b) Gia tốc li tâm từ phyphox theo $\Omega^2$, với điện thoại A cách trục 0,12 m. Đường thẳng khớp qua gốc tọa độ có độ dốc $r = 0{,}122 \pm 0{,}001$ m.
 :::
 
-*Gia tốc li tâm.* Điện thoại A không thể vừa quay phim vừa chạy phyphox, nên hãy đo gia tốc li tâm trong những lần quay riêng. Đặt điện thoại A ngửa mặt lên trên bàn xoay với điểm giữa của nó cách trục 0,12 m, và dán chặt nó. Bắt đầu thí nghiệm "Centripetal acceleration" (gia tốc hướng tâm) của phyphox. Nó đọc tốc độ quay từ con quay hồi chuyển và gia tốc hướng về trục từ gia tốc kế. Xoay bàn xoay với năm tốc độ đều, mỗi tốc độ vài vòng. Một độ nghiêng nhỏ của bàn xoay làm số chỉ dao động một lần mỗi vòng, nên hãy lấy trung bình trên những vòng trọn vẹn. Vẽ gia tốc theo $\Omega^2$, như trong @fig:marble-curvature-results (b), và khớp một đường thẳng qua gốc tọa độ. Độ dốc của nó là khoảng cách $r$ từ cảm biến tới trục. Trong bộ số liệu mẫu, các tốc độ quay từ 0,80 đến 2,40 rad/s, các gia tốc từ 0,074 đến 0,698 m/s², và độ dốc là $r = 0{,}122 \pm 0{,}001$ m. Giá trị này phù hợp với 0,12 m đo bằng thước: gia tốc kế không nhất thiết nằm ở giữa điện thoại.
+*Gia tốc li tâm.* Điện thoại A không thể vừa quay phim vừa chạy phyphox, nên hãy đo gia tốc li tâm trong những lần quay riêng. Đặt điện thoại A ngửa mặt lên trên bàn xoay với điểm giữa của nó cách trục 0,12 m, và dán chặt nó. @fig:phone-turntable-tilt vẽ cách bố trí này. Bắt đầu thí nghiệm "Centripetal acceleration" (gia tốc hướng tâm) của phyphox. Nó đọc tốc độ quay từ con quay hồi chuyển và gia tốc hướng về trục từ gia tốc kế. Xoay bàn xoay với năm tốc độ đều, mỗi tốc độ vài vòng. Một độ nghiêng nhỏ của bàn xoay làm số chỉ dao động một lần mỗi vòng, nên hãy lấy trung bình trên những vòng trọn vẹn. Vẽ gia tốc theo $\Omega^2$, như trong @fig:marble-curvature-results (b), và khớp một đường thẳng qua gốc tọa độ. Độ dốc của nó là khoảng cách $r$ từ cảm biến tới trục. Trong bộ số liệu mẫu, các tốc độ quay từ 0,80 đến 2,40 rad/s, các gia tốc từ 0,074 đến 0,698 m/s², và độ dốc là $r = 0{,}122 \pm 0{,}001$ m. Giá trị này phù hợp với 0,12 m đo bằng thước: gia tốc kế không nhất thiết nằm ở giữa điện thoại.
+
+::: figure fig:phone-turntable-tilt {fig=m1-13-phone-turntable-tilt width=1.0 alt="Two panels. Left: a turntable seen from above, with a cross at the axis and a curved arrow Omega, anticlockwise. Phone A lies on it with its middle at r equal to 0.12 metres from the axis; an arrow from the middle of the phone points to the axis, Omega squared r. Right: a cut through the axis of a turntable that is tilted, with the tilt alpha drawn far too large, down to the right. The phone on the low side reads a long arrow toward the axis, Omega squared r plus g sine alpha; the same phone half a turn later, drawn dashed on the high side, reads a short arrow, Omega squared r minus g sine alpha."}
+Điện thoại A trên bàn xoay. (a) Nhìn từ trên xuống, đúng tỉ lệ. Điểm giữa của điện thoại cách trục 0,12 m. Con quay hồi chuyển đọc $\Omega$, và gia tốc kế đọc $\Omega^2 r$ hướng về trục. (b) Mặt cắt qua trục của một bàn xoay bị nghiêng. Độ nghiêng $\alpha$ được vẽ lớn hơn rất nhiều so với thực tế. Ở phía thấp, điện thoại đọc $\Omega^2 r + g\sin\alpha$ hướng về trục. Nửa vòng sau, ở phía cao, nó đọc $\Omega^2 r - g\sin\alpha$. Trung bình trên những vòng trọn vẹn là $\Omega^2 r$.
+:::
 
 *Số liệu của bạn.* Lập bảng các lần lăn của bạn. Các tỉ số của bạn có phân tán quanh 1 trong phạm vi độ bất định của chúng không? Nếu mọi tỉ số của bạn đều lớn hơn 1, hãy xem lại cửa sổ: một cửa sổ lớn hơn cho độ lệch hệ thống lớn hơn. Nếu các đường đi của bạn hoàn toàn không cong, hãy kiểm tra xem tấm nhựa có chạm vào bàn xoay không. Lưu ý rằng viên bi phải lăn trên tấm nhựa chứ không phải trên chính bàn xoay. Một quả cầu lăn trên một mặt bàn đang quay bị ma sát của mặt bàn đẩy, và nó chuyển động trên những đường tròn với tốc độ góc chỉ $2\Omega/7$ trong hệ quy chiếu của căn phòng. Đó là một chuyển động khác, và không phải chuyển động của bài thực hành này.
 

@@ -1,7 +1,7 @@
 ---
 title: Lực Coriolis
 source: content/M1-mechanics/13-accelerated-frames/06-coriolis-force.md
-source_hash: "c96ef5e1"
+source_hash: "7c6e92f1"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
@@ -39,7 +39,11 @@ $$ a_\text{Cor} = 2\Omega v'\sin\lambda = \qty{3.09e-3}{m/s^2}. $$
 
 Đó là $3{,}15 \times 10^{-4}$ của $g$, về bên phải hướng chuyển động. Mặt đường phải đẩy ô tô về phía tây bằng một lực ma sát $m a_\text{Cor}$ để giữ nó trên đường thẳng.
 
-*Kiểm tra.* Không có ma sát, trên mặt băng, ô tô sẽ chuyển động trên một đường tròn về bên phải với bán kính $v'^2/a_\text{Cor} = \qty{291}{km}$. Độ cong này nhỏ hơn rất nhiều so với các khúc cua của bất kì con đường nào.
+*Kiểm tra.* Không có ma sát, trên mặt băng, ô tô sẽ chuyển động trên một đường tròn về bên phải với bán kính $v'^2/a_\text{Cor} = \qty{291}{km}$. Độ cong này nhỏ hơn rất nhiều so với các khúc cua của bất kì con đường nào. @fig:car-coriolis vẽ hai trường hợp này.
+:::
+
+::: figure fig:car-coriolis {fig=m1-13-car-coriolis width=1.0 alt="Two panels seen from above, north up and east to the right. Left: a car on a straight road that runs north, with its velocity v prime up the page. On the car, the Coriolis force m a Cor points east, to the right, and the friction of the road, of the same size, points west; a Cor is 3.09 times 10 to the minus 3 metres per second squared. Right: on ice the car would turn to the right on a circle of radius 291 kilometres, clockwise, drawn to scale with a bar of 100 kilometres; the straight road is a dashed line along the start of the circle."}
+Ô tô của @ex:car-coriolis, chạy về phía bắc với 30 m/s ở vĩ độ $45^\circ$, nhìn từ trên xuống. (a) Trên mặt đường, lực Coriolis $m a_\text{Cor}$ chỉ về phía đông. Lực ma sát của mặt đường chỉ về phía tây và có cùng độ lớn. Các mũi tên không đúng tỉ lệ: $a_\text{Cor} = \qty{3.09e-3}{m/s^2}$. (b) Trên mặt băng, không có ma sát, ô tô sẽ rẽ sang phải trên một đường tròn bán kính 291 km, vẽ đúng tỉ lệ.
 :::
 
 ## Một hòn đá rơi {#sec:falling-body}

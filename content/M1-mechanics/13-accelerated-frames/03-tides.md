@@ -39,7 +39,11 @@ $$ a_M = 2GM_M R/d_M^3 = \qty{1.10e-6}{m/s^2}, $$
 $$ a_S = 2GM_S R/d_S^3 = \qty{5.06e-7}{m/s^2}. $$
 The ratio is $a_M/a_S = 2.18$. With $g = \const{g}$, the tide of the Moon is $a_M/g = \qty{1.12e-7}{}$ of the gravity of the Earth.
 
-*Check.* The Moon wins the tides though the Sun pulls the Earth 180 times harder. A difference of one part in $10^7$ in the weight of a body is below what a kitchen scale can see. The sea feels the tides because the horizontal part of the tidal force pushes on a whole ocean, over thousands of kilometres.
+*Check.* The Moon wins the tides though the Sun pulls the Earth 180 times harder. @fig:moon-sun-pulls draws the two comparisons. A difference of one part in $10^7$ in the weight of a body is below what a kitchen scale can see. The sea feels the tides because the horizontal part of the tidal force pushes on a whole ocean, over thousands of kilometres.
+:::
+
+::: figure fig:moon-sun-pulls {fig=m1-13-moon-sun-pulls width=1.0 alt="Two bar charts, each with a bar for the Moon and a bar for the Sun. Left: the pull at the centre of the Earth, in units of ten to the minus 3 metres per second squared. The Sun gives 5.93 and the Moon 0.033, a bar too thin to see. Right: the tidal acceleration at the surface, in units of ten to the minus 7 metres per second squared. The Moon gives 11.0 and the Sun 5.06, about half as much."}
+The numbers of @ex:moon-sun-tides. (a) The pull per unit mass of the Moon and of the Sun at the centre of the Earth, $GM/d^2$. The Sun pulls about 180 times harder, and the bar of the Moon is too thin to see. (b) The tidal acceleration of each at the surface of the Earth, $2GMR/d^3$, on the line to the body. The Moon gives 2.18 times more.
 :::
 
 ## Two bulges {#sec:two-bulges}

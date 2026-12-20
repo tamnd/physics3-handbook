@@ -1,0 +1,8 @@
+# The labels of figs/M1/m1-13-phone-turntable-tilt.py in Vietnamese.
+'$\text{phone A}$': '$\text{điện thoại A}$'
+'$r = 0.12\ \mathrm{m}$': '$r = 0{,}12\ \mathrm{m}$'
+'$\text{low side}$': '$\text{phía thấp}$'
+'$\text{high side}$': '$\text{phía cao}$'
+'(a)~from above': '(a)~nhìn từ trên xuống'
+'(b)~a cut through the axis': '(b)~mặt cắt qua trục'
+'Two panels. Left: a turntable seen from above, with a cross at the axis and a curved arrow Omega, anticlockwise. Phone A lies on it with its middle at r equal to 0.12 metres from the axis; an arrow from the middle of the phone points to the axis, Omega squared r. Right: a cut through the axis of a turntable that is tilted, with the tilt alpha drawn far too large, down to the right. The phone on the low side reads a long arrow toward the axis, Omega squared r plus g sine alpha; the same phone half a turn later, drawn dashed on the high side, reads a short arrow, Omega squared r minus g sine alpha.': 'Hai hình. Bên trái: một bàn xoay nhìn từ trên xuống, với một dấu chữ thập tại trục và một mũi tên cong Omega, ngược chiều kim đồng hồ. Điện thoại A nằm trên nó với điểm giữa ở r bằng 0,12 mét tính từ trục; một mũi tên từ điểm giữa của điện thoại chỉ về trục, Omega bình phương r. Bên phải: một mặt cắt qua trục của một bàn xoay bị nghiêng, với góc nghiêng alpha vẽ lớn hơn rất nhiều, thấp dần sang phải. Điện thoại ở phía thấp đọc một mũi tên dài hướng về trục, Omega bình phương r cộng g sin alpha; cũng điện thoại đó nửa vòng sau, vẽ nét đứt ở phía cao, đọc một mũi tên ngắn, Omega bình phương r trừ g sin alpha.'

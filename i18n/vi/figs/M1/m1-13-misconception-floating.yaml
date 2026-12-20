@@ -1,0 +1,9 @@
+# The labels of figs/M1/m1-13-misconception-floating.py in Vietnamese.
+'Earth': 'Trái Đất'
+'$\text{with no gravity}$': '$\text{khi không có trọng lực}$'
+'$\text{orbit}$': '$\text{quỹ đạo}$'
+'$g = 0.88\,g_\text{ground}$': '$g = 0{,}88\,g_\text{mặt đất}$'
+'$\text{to the Earth}$': '$\text{về phía Trái Đất}$'
+'(a)~frame of the Earth': '(a)~hệ quy chiếu Trái Đất'
+'(b)~frame of the station': '(b)~hệ quy chiếu của trạm'
+'Two panels. Left: the Earth as a disc and the orbit of the space station close outside it, 420 kilometres up, to scale. At the station an arrow g points to the centre of the Earth, with g equal to 0.88 of g on the ground. A grey dashed line leaves the station along the tangent: with no gravity the station would fly off on it. Right: the cabin of the station with an astronaut who floats above the floor. On the astronaut the weight m g points down and the inertial force minus m A, of the same size, points up; the push of the floor F N is zero.': 'Hai hình. Bên trái: Trái Đất là một đĩa tròn và quỹ đạo của trạm vũ trụ ngay bên ngoài nó, ở độ cao 420 kilômét, đúng tỉ lệ. Tại trạm, một mũi tên g chỉ về tâm Trái Đất, với g bằng 0,88 lần g ở mặt đất. Một đường nét đứt màu xám rời trạm dọc theo tiếp tuyến: khi không có trọng lực, trạm sẽ bay đi theo đường này. Bên phải: khoang của trạm với một nhà du hành lơ lửng trên sàn. Trên nhà du hành, trọng lượng m g chỉ xuống dưới và lực quán tính trừ m A, cùng độ lớn, chỉ lên trên; lực đẩy của sàn F N bằng không.'

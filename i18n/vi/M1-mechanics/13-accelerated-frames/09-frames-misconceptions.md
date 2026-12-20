@@ -1,7 +1,7 @@
 ---
 title: Quan niệm sai
 source: content/M1-mechanics/13-accelerated-frames/09-frames-misconceptions.md
-source_hash: "9358e1b6"
+source_hash: "e2c49315"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
@@ -33,7 +33,11 @@ Một hòn đá quay trên một sợi dây, nhìn từ trên xuống. (a) Trong
 
 *Vì sao có vẻ đúng.* Ở xa, trọng lực yếu hơn. Các bức ảnh cho thấy người và dụng cụ lơ lửng, như thể không có gì kéo chúng.
 
-*Vật lí.* Trạm bay ở độ cao khoảng 420 km so với mặt đất, và ở đó trọng lực bằng 88 phần trăm giá trị của nó ở mặt đất. Trạm và mọi thứ trong nó cùng rơi tự do quanh Trái Đất. Trong hệ quy chiếu của trạm, một hệ đang rơi, lực quán tính triệt tiêu trọng lực, như trong @sec:einstein-box. Vì thế không có gì ép các nhà du hành xuống sàn. Trọng lực vẫn có ở đó: không có nó, trạm sẽ bay đi theo một đường thẳng. Một người trong thang máy bị đứt cáp cũng lơ lửng như vậy, trong một thời gian ngắn, ở ngay bề mặt Trái Đất.
+*Vật lí.* Trạm bay ở độ cao khoảng 420 km so với mặt đất, và ở đó trọng lực bằng 88 phần trăm giá trị của nó ở mặt đất. Trạm và mọi thứ trong nó cùng rơi tự do quanh Trái Đất. Trong hệ quy chiếu của trạm, một hệ đang rơi, lực quán tính triệt tiêu trọng lực, như trong @sec:einstein-box. Vì thế không có gì ép các nhà du hành xuống sàn. Trọng lực vẫn có ở đó: không có nó, trạm sẽ bay đi theo một đường thẳng. Một người trong thang máy bị đứt cáp cũng lơ lửng như vậy, trong một thời gian ngắn, ở ngay bề mặt Trái Đất. @fig:misconception-floating vẽ hai hệ quy chiếu.
+:::
+
+::: figure fig:misconception-floating {fig=m1-13-misconception-floating width=1.0 alt="Two panels. Left: the Earth as a disc and the orbit of the space station close outside it, 420 kilometres up, to scale. At the station an arrow g points to the centre of the Earth, with g equal to 0.88 of g on the ground. A grey dashed line leaves the station along the tangent: with no gravity the station would fly off on it. Right: the cabin of the station with an astronaut who floats above the floor. On the astronaut the weight m g points down and the inertial force minus m A, of the same size, points up; the push of the floor F N is zero."}
+(a) Hệ quy chiếu của Trái Đất, đúng tỉ lệ. Ở độ cao 420 km, trọng lực bằng 0,88 giá trị của nó ở mặt đất, và nó uốn đường đi của trạm thành quỹ đạo. Khi không có trọng lực, trạm sẽ bay đi theo tiếp tuyến. (b) Hệ quy chiếu của trạm, một hệ rơi với gia tốc $A = g$. Trọng lượng $m g$ và lực quán tính $-m A$ triệt tiêu nhau. Sàn không đẩy, $F_N = 0$, và nhà du hành lơ lửng.
 :::
 
 ::: misconception mis:sink-coriolis (Lực Coriolis quyết định chiều xoáy của nước trong bồn rửa)

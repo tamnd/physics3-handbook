@@ -1,0 +1,6 @@
+# The labels of figs/M1/m1-13-moon-sun-pulls.py in Vietnamese.
+'Moon': 'Mặt Trăng'
+'Sun': 'Mặt Trời'
+'(a)~the pull at the centre': '(a)~lực hút ở tâm'
+'(b)~the tidal acceleration at the surface': '(b)~gia tốc thủy triều ở bề mặt'
+'Two bar charts, each with a bar for the Moon and a bar for the Sun. Left: the pull at the centre of the Earth, in units of ten to the minus 3 metres per second squared. The Sun gives 5.93 and the Moon 0.033, a bar too thin to see. Right: the tidal acceleration at the surface, in units of ten to the minus 7 metres per second squared. The Moon gives 11.0 and the Sun 5.06, about half as much.': 'Hai biểu đồ cột, mỗi biểu đồ có một cột cho Mặt Trăng và một cột cho Mặt Trời. Bên trái: lực hút ở tâm Trái Đất, theo đơn vị mười mũ trừ 3 mét trên giây bình phương. Mặt Trời cho 5,93 và Mặt Trăng cho 0,033, một cột quá mảnh để thấy. Bên phải: gia tốc thủy triều ở bề mặt, theo đơn vị mười mũ trừ 7 mét trên giây bình phương. Mặt Trăng cho 11,0 và Mặt Trời cho 5,06, khoảng một nửa.'

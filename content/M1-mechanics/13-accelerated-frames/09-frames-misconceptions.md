@@ -29,7 +29,11 @@ A stone turns on a string, seen from above. (a) In the frame of the ground, the 
 
 *Why it seems right.* Far away, gravity is weaker. The pictures show people and tools that float, as if nothing pulled them.
 
-*The physics.* The station flies about 420 km above the ground, and there gravity is 88 percent of its value on the ground. The station and everything in it fall freely around the Earth together. In the frame of the station, which falls, the inertial force cancels gravity, as in @sec:einstein-box. So nothing presses the astronauts to the floor. Gravity is there: without it the station would fly off along a straight line. A person in a lift whose cable breaks floats in the same way, for a short time, at the surface of the Earth.
+*The physics.* The station flies about 420 km above the ground, and there gravity is 88 percent of its value on the ground. The station and everything in it fall freely around the Earth together. In the frame of the station, which falls, the inertial force cancels gravity, as in @sec:einstein-box. So nothing presses the astronauts to the floor. Gravity is there: without it the station would fly off along a straight line. A person in a lift whose cable breaks floats in the same way, for a short time, at the surface of the Earth. @fig:misconception-floating shows the two frames.
+:::
+
+::: figure fig:misconception-floating {fig=m1-13-misconception-floating width=1.0 alt="Two panels. Left: the Earth as a disc and the orbit of the space station close outside it, 420 kilometres up, to scale. At the station an arrow g points to the centre of the Earth, with g equal to 0.88 of g on the ground. A grey dashed line leaves the station along the tangent: with no gravity the station would fly off on it. Right: the cabin of the station with an astronaut who floats above the floor. On the astronaut the weight m g points down and the inertial force minus m A, of the same size, points up; the push of the floor F N is zero."}
+(a) The frame of the Earth, to scale. At 420 km gravity is 0.88 of its value on the ground, and it bends the path of the station into the orbit. With no gravity the station would fly off along the tangent. (b) The frame of the station, which falls with the acceleration $A = g$. The weight $m g$ and the inertial force $-m A$ cancel. The floor does not push, $F_N = 0$, and the astronaut floats.
 :::
 
 ::: misconception mis:sink-coriolis (The Coriolis force sets the turn of the water in a sink)
