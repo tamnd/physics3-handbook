@@ -89,7 +89,11 @@ Both are a good fraction of $g$: you can see them on a turntable. At the equator
 $$ a_{\text{cf},E} = \Omega_E^2 R = \qty{0.0339}{m/s^2}, $$
 which is 0.35 percent of $g$.
 
-*Check.* The rates differ by a factor $3.491/(7.292 \times 10^{-5}) = 4.8 \times 10^4$. The radius of the Earth makes up much of it for the centrifugal term. For the Coriolis term it does not: a body that moves at 0.40 m/s on the ground feels only $2\Omega_E v' = \qty{5.8e-5}{m/s^2}$.
+*Check.* The rates differ by a factor $3.491/(7.292 \times 10^{-5}) = 4.8 \times 10^4$. The radius of the Earth makes up much of it for the centrifugal term. For the Coriolis term it does not: a body that moves at 0.40 m/s on the ground feels only $2\Omega_E v' = \qty{5.8e-5}{m/s^2}$. @fig:turntable-earth-terms compares the four accelerations with $g$.
+:::
+
+::: figure fig:turntable-earth-terms {fig=m1-13-turntable-earth-terms width=1.0 alt="Left: a record turntable seen from above, turning clockwise. A puck on it at 0.15 metres from the axis slides outward. Two arrows on the puck, to scale: the centrifugal acceleration, 1.83 metres per second squared, points out, and the Coriolis acceleration, 2.79, points to the left of the motion. Right: five bars on a log scale. The top bar is g, 9.81. On the turntable the two accelerations are 1.83 and 2.79. On the Earth the centrifugal one is 0.0339 and the Coriolis one 0.000058."}
+(a) The puck of @ex:turntable-earth-terms on a record turntable, seen from above. The turntable turns clockwise, as a record player does, so the Coriolis force pushes the puck to the left of its motion. The arrows of the two accelerations are to scale. (b) The four accelerations and $g$ on a log scale. On the turntable both are a good fraction of $g$. On the Earth the Coriolis acceleration of a slow body is less than $10^{-5}$ of $g$.
 :::
 
 ## A ball on a merry-go-round

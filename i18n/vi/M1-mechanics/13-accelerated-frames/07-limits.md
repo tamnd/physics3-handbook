@@ -1,7 +1,7 @@
 ---
 title: Giới hạn của cơ học Newton
 source: content/M1-mechanics/13-accelerated-frames/07-limits.md
-source_hash: "9812ec00"
+source_hash: "e110a699"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
@@ -25,7 +25,11 @@ $$ \gamma - 1 = \frac{v^2}{2c^2} = 5.0 \times 10^{-15}. $$
 
 Với electron, $v^2/c^2 = 0{,}01$, và @eq:lorentz-factor cho $\gamma = 1/\sqrt{0{,}99} = 1{,}00504$. Động lượng của nó lớn hơn $m v$ 0,5 phần trăm.
 
-*Kiểm tra.* Không đồng hồ tốc độ hay cái cân nào thấy được một phần $10^{15}$, nên với ô tô, động lượng của Newton là chính xác cho mọi mục đích. Ở $0{,}1c$, electron chuyển động với $\qty{3.0e7}{m/s}$, và phần hiệu chỉnh vẫn nhỏ. Nó tăng nhanh khi gần $c$.
+*Kiểm tra.* Không đồng hồ tốc độ hay cái cân nào thấy được một phần $10^{15}$, nên với ô tô, động lượng của Newton là chính xác cho mọi mục đích. Ở $0{,}1c$, electron chuyển động với $\qty{3.0e7}{m/s}$, và phần hiệu chỉnh vẫn nhỏ. Nó tăng nhanh khi gần $c$. @fig:lorentz-correction vẽ $\gamma - 1$ theo tốc độ.
+:::
+
+::: figure fig:lorentz-correction {fig=m1-13-lorentz-correction width=1.0 alt="Two graphs of gamma minus 1 against the speed as a part of the speed of light. Left, both on logarithmic scales, the speed from 10 to the minus 8 to 1: gamma minus 1 and v squared over 2 c squared lie on one straight line, with points for a car near 10 to the minus 15, a GPS satellite near 10 to the minus 10, an electron at 0.1 c and the electron of a television tube. Right, on linear scales from 0 to 1: the solid curve of relativity stays near the dashed curve v squared over 2 c squared up to about 0.3, then bends up and rises without bound near the dashed line at 1. Points mark the television tube and an electron of Bertozzi at 0.86 c."}
+Phần hiệu chỉnh $\gamma - 1$ cho động lượng của Newton theo tốc độ $v/c$. (a) Trên thang logarit, $\gamma - 1$ bằng $v^2/2c^2$ với các vật chậm: ô tô của @ex:momentum-correction, một vệ tinh GPS, electron ở $0{,}1c$ và electron của một đèn hình tivi. (b) Trên thang tuyến tính, đường cong của thuyết tương đối rời khỏi $v^2/2c^2$ khi tốc độ lớn hơn khoảng $0{,}3c$ và tăng không giới hạn khi gần $c$. Các điểm là đèn hình tivi, ở $0{,}302c$, và một electron của Bertozzi ở 0,5 MeV, ở $0{,}86c$.
 :::
 
 Electron dễ dàng đạt tới những tốc độ như vậy. Trong đèn hình của một chiếc tivi cũ, một hiệu điện thế 25 kV cho mỗi electron động năng 25 keV. Công thức $K = \tfrac12 m v^2$ của Newton khi đó cho $v = 0{,}313c$. Thuyết tương đối cho $\gamma = 1{,}0489$ và $v = 0{,}302c$, nên tốc độ theo Newton lớn quá 3,6 phần trăm. Năm 1964, William Bertozzi đo tốc độ của các electron từ một máy gia tốc bằng thời gian chúng bay qua 8,4 m [@bertozzi1964]. Ở 0,5 MeV, công thức của Newton cho $1{,}40c$, và ở 15 MeV nó cho $7{,}66c$. Các tốc độ đo được là khoảng $0{,}86c$ và gần bằng $c$, đúng như thuyết tương đối nói. @fig:electron-speed vẽ hai đường cong.

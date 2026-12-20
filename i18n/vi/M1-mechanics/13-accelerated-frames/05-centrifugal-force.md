@@ -1,7 +1,7 @@
 ---
 title: Lực quán tính li tâm trên Trái Đất
 source: content/M1-mechanics/13-accelerated-frames/05-centrifugal-force.md
-source_hash: "9210d99b"
+source_hash: "ad01d910"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
@@ -102,7 +102,11 @@ Một mặt paraboloid là hình dạng của một gương tốt. Nó gửi m�
 
 $$ \ell = \frac{g}{2\Omega^2}. $$
 
-Các nhà thiên văn dùng điều này. Một đĩa thủy ngân quay một vòng trong 8,5 s có $\Omega = \qty{0.739}{rad/s}$ và tiêu cự $\qty{8.98}{m}$. Kính thiên văn Large Zenith Telescope ở Canada có một gương như vậy, rộng 6 m, với tiêu cự 9,0 m. Gương chỉ có thể nhìn thẳng lên trên, dọc theo $\mathbf{g}$, và nó không thể dõi theo một ngôi sao. Nó nhìn dải bầu trời mà sự quay của Trái Đất mang qua phía trên nó.
+Các nhà thiên văn dùng điều này. Một đĩa thủy ngân quay một vòng trong 8,5 s có $\Omega = \qty{0.739}{rad/s}$ và tiêu cự $\qty{8.98}{m}$. Kính thiên văn Large Zenith Telescope ở Canada có một gương như vậy, rộng 6 m, với tiêu cự 9,0 m. Gương chỉ có thể nhìn thẳng lên trên, dọc theo $\mathbf{g}$, và nó không thể dõi theo một ngôi sao. Nó nhìn dải bầu trời mà sự quay của Trái Đất mang qua phía trên nó. @fig:liquid-mirror vẽ gương này và tiêu cự của nó.
+
+::: figure fig:liquid-mirror {fig=m1-13-liquid-mirror width=1.0 alt="Left: a dish of mercury 6 metres across, cut through its axis and drawn to scale. Its surface is a shallow bowl. Vertical rays of light come down, reflect from the surface and all meet at the focus F, 8.98 metres above the centre. Right: the focal length against the time of one turn, a curve that grows as the square of the time, from 0 to about 18 metres at 12 seconds. A dot marks 8.5 seconds and 8.98 metres."}
+(a) Một đĩa thủy ngân rộng 6 m quay một vòng trong 8,5 s, cắt qua trục của nó và vẽ đúng tỉ lệ. Mép đĩa chỉ cao hơn tâm 0,25 m. Các tia sáng song song với trục phản xạ trên mặt thủy ngân và đều đi qua tiêu điểm $F$, cao \qty{8.98}{m} phía trên tâm. (b) Tiêu cự $\ell = g/(2\Omega^2) = gT^2/(8\pi^2)$ theo thời gian $T$ của một vòng quay. Nó tăng theo $T^2$.
+:::
 
 ::: check chk:centrifugal-force
 1. Ở những vĩ độ nào thì dây dọi chỉ đúng vào tâm của một Trái Đất tròn?

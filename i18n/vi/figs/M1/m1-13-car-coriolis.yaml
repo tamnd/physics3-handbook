@@ -1,0 +1,11 @@
+# The labels of figs/M1/m1-13-car-coriolis.py in Vietnamese.
+'$\text{N}$': '$\text{B}$'
+'$\text{E}$': '$\text{Đ}$'
+'$\text{Coriolis}$': '$\text{Coriolis}$'
+'$m a_\text{Cor}$': '$m a_\text{Cor}$'
+'$\text{friction}$': '$\text{ma sát}$'
+'$\text{road}$': '$\text{mặt đường}$'
+'$a_\text{Cor} = 3.09\times 10^{-3}\ \mathrm{m/s^2}$': '$a_\text{Cor} = 3{,}09\times 10^{-3}\ \mathrm{m/s^2}$'
+'(a)~on the road': '(a)~trên mặt đường'
+'(b)~on ice, with no friction': '(b)~trên mặt băng, không có ma sát'
+'Two panels seen from above, north up and east to the right. Left: a car on a straight road that runs north, with its velocity v prime up the page. On the car, the Coriolis force m a Cor points east, to the right, and the friction of the road, of the same size, points west; a Cor is 3.09 times 10 to the minus 3 metres per second squared. Right: on ice the car would turn to the right on a circle of radius 291 kilometres, clockwise, drawn to scale with a bar of 100 kilometres; the straight road is a dashed line along the start of the circle.': 'Hai hình nhìn từ trên xuống, phía bắc ở trên và phía đông ở bên phải. Bên trái: một ô tô trên một con đường thẳng chạy về phía bắc, với vận tốc v phẩy hướng lên trên trang. Trên ô tô, lực Coriolis m a Cor chỉ về phía đông, sang bên phải, và lực ma sát của mặt đường, cùng độ lớn, chỉ về phía tây; a Cor bằng 3,09 nhân 10 mũ trừ 3 mét trên giây bình phương. Bên phải: trên mặt băng ô tô sẽ rẽ sang phải trên một đường tròn bán kính 291 kilômét, theo chiều kim đồng hồ, vẽ đúng tỉ lệ với một thanh 100 kilômét; con đường thẳng là một đường nét đứt dọc theo đoạn đầu của đường tròn.'

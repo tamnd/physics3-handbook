@@ -98,7 +98,11 @@ A paraboloid is the shape of a good mirror. It sends all the rays of light that 
 
 $$ \ell = \frac{g}{2\Omega^2}. $$
 
-Astronomers use it. A dish of mercury that turns once in 8.5 s has $\Omega = \qty{0.739}{rad/s}$ and the focal length $\qty{8.98}{m}$. The Large Zenith Telescope in Canada had such a mirror, 6 m across, with a focal length of 9.0 m. The mirror can only look straight up, along $\mathbf{g}$, and it cannot follow a star. It sees the strip of sky that the turn of the Earth carries over it.
+Astronomers use it. A dish of mercury that turns once in 8.5 s has $\Omega = \qty{0.739}{rad/s}$ and the focal length $\qty{8.98}{m}$. The Large Zenith Telescope in Canada had such a mirror, 6 m across, with a focal length of 9.0 m. The mirror can only look straight up, along $\mathbf{g}$, and it cannot follow a star. It sees the strip of sky that the turn of the Earth carries over it. @fig:liquid-mirror shows the mirror and its focal length.
+
+::: figure fig:liquid-mirror {fig=m1-13-liquid-mirror width=1.0 alt="Left: a dish of mercury 6 metres across, cut through its axis and drawn to scale. Its surface is a shallow bowl. Vertical rays of light come down, reflect from the surface and all meet at the focus F, 8.98 metres above the centre. Right: the focal length against the time of one turn, a curve that grows as the square of the time, from 0 to about 18 metres at 12 seconds. A dot marks 8.5 seconds and 8.98 metres."}
+(a) A dish of mercury 6 m across that turns once in 8.5 s, cut through its axis and drawn to scale. Its edge is only 0.25 m above its centre. Rays parallel to the axis reflect from the surface and all pass through the focus $F$, \qty{8.98}{m} above the centre. (b) The focal length $\ell = g/(2\Omega^2) = gT^2/(8\pi^2)$ against the time $T$ of one turn. It grows as $T^2$.
+:::
 
 ::: check chk:centrifugal-force
 1. At which latitudes does a plumb line point exactly at the centre of a round Earth?
