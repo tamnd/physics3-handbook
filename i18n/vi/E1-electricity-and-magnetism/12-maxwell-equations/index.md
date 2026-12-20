@@ -1,7 +1,7 @@
 ---
 title: Các phương trình Maxwell
 source: content/E1-electricity-and-magnetism/12-maxwell-equations/index.md
-source_hash: "83f5cdb0"
+source_hash: "a1c11690"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -22,6 +22,8 @@ Sau chương này, bạn có thể:
 - tính dòng điện dịch và từ trường giữa hai bản của một tụ điện đang nạp, và ước lượng độ lớn của dòng điện dịch trong một kim loại;
 - viết bốn phương trình Maxwell ở dạng tích phân và dạng vi phân, cùng với lực Lorentz, và nêu một thí nghiệm kiểm tra mỗi phương trình;
 - suy ra sự bảo toàn điện tích ở dạng $\partial\rho/\partial t + \nabla\cdot\mathbf{J} = 0$ từ các phương trình, và giải thích vì sao bốn phương trình không độc lập với nhau.
+- viết các phương trình trong vật chất với các trường $\mathbf{D}$ và $\mathbf{H}$, tìm điện tích liên kết và dòng điện phân cực, và tìm thời gian để một vật liệu dẫn điện kém mất điện tích của nó;
+- giải thích cách Weber và Kohlrausch tìm ra $1/\sqrt{\mu_0\varepsilon_0}$ từ một điện tích được đo bằng hai đơn vị, phân tích năm lần đo của họ, và tìm tốc độ ánh sáng cùng với độ bất định của nó từ hai bài thực hành của tập này.
 
 ## Bạn đã sẵn sàng chưa?
 

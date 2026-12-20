@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/E1-electricity-and-magnetism/12-maxwell-equations/summary.md
-source_hash: "e8e92c1c"
+source_hash: "a17d020b"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -16,3 +16,8 @@ reviewed_by: ""
 - Bảo toàn điện tích. Divergence của một rôta bằng không (@eq:mxw-div-curl), nên các phương trình cho $\partial\rho/\partial t + \nabla\cdot\mathbf{J} = 0$ (@eq:mxw-continuity). Nếu không có dòng điện dịch, điện tích không bao giờ có thể dồn lại.
 - Không phải bốn định luật độc lập. Các phương trình rôta đưa các trường tiến lên theo thời gian. Chúng giữ cho các phương trình divergence luôn đúng, một khi các phương trình này đúng lúc ban đầu.
 - Tính đối xứng. Khi không có điện tích, phép thay $\mathbf{E} \to c\mathbf{B}$ và $\mathbf{B} \to -\mathbf{E}/c$ giữ nguyên các phương trình, với $c = 1/\sqrt{\mu_0\varepsilon_0} = \const[4]{c}$.
+- Điện tích liên kết trong vật chất. Một độ phân cực $\mathbf{P}$ để lại mật độ điện tích liên kết $-\nabla\cdot\mathbf{P}$ (@eq:mxw-bound-density), và khi nó thay đổi, điện tích liên kết chuyển động thành dòng điện phân cực $\partial\mathbf{P}/\partial t$ (@eq:mxw-polarization-current).
+- Các phương trình trong vật chất. Với $\mathbf{D} = \varepsilon_0\mathbf{E} + \mathbf{P}$ và $\mathbf{H} = \mathbf{B}/\mu_0 - \mathbf{M}$, ta có $\nabla\cdot\mathbf{D} = \rho_\mathrm{f}$ và $\nabla\times\mathbf{H} = \mathbf{J}_\mathrm{f} + \partial\mathbf{D}/\partial t$ (@eq:mxw-matter-gauss, @eq:mxw-matter-ampere). Đó vẫn là các phương trình cũ, với các điện tích liên kết được tính trong $\mathbf{D}$ và $\mathbf{H}$. Các liên hệ $\mathbf{D} = \kappa\varepsilon_0\mathbf{E}$, $\mathbf{B} = \mu_\mathrm{r}\mu_0\mathbf{H}$ và $\mathbf{J}_\mathrm{f} = \sigma\mathbf{E}$ là các mô hình của một vật liệu (@eq:mxw-linear).
+- Một tụ điện rò. Điện tích trong một vật liệu giảm dần với thời gian $\tau = \kappa\varepsilon_0/\sigma$ (@eq:mxw-relaxation): khoảng một phút với thủy tinh, \qty{1.4e-10}{s} với nước biển. Dòng điện tự do và dòng điện dịch triệt tiêu nhau, nên dòng rò không tạo ra từ trường.
+- Tỉ số của các đơn vị. Một điện tích được đo bằng lực giữa các điện tích đứng yên và bằng tác dụng từ của nó cho tỉ số $1/\sqrt{\mu_0\varepsilon_0}$, một tốc độ (@eq:mxw-units-ratio). Năm 1856, Weber và Kohlrausch tìm được \qty{3.108(44)e8}{m/s} (@ex:mxw-wk-speed), lớn hơn $c$ 3,7 phần trăm, và Maxwell thấy rằng đó là tốc độ ánh sáng.
+- Bài thực hành. $\varepsilon_0$ từ tụ điện lá kim loại và $\mu_0$ từ một cuộn dây cho $c_\text{lab} = \qty{3.00(6)e8}{m/s}$ (@ex:mxw-c-lab). Độ bất định tương đối bằng một nửa căn bậc hai của tổng bình phương hai độ bất định tương đối (@eq:mxw-c-uncertainty).

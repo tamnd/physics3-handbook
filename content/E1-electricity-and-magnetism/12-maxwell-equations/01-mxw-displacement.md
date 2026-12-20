@@ -44,7 +44,7 @@ $$ I_d = \varepsilon_0\frac{\mathrm{d}\Phi_E}{\mathrm{d}t} , \qquad \Phi_E = \in
 Its density is $\mathbf{J}_d = \varepsilon_0\,\partial\mathbf{E}/\partial t$, so that $I_d$ is the flux of $\mathbf{J}_d$ through $S$. Its unit is the ampere: $\varepsilon_0$ in $\mathrm{C^2/(N\,m^2)}$ times a flux in $\mathrm{N\,m^2/C}$ per second gives C/s.
 :::
 
-::: law law:mxw-ampere-maxwell (The Ampère-Maxwell law) {lean="none: an empirical law; the evidence is the field between the plates and the waves of Chapter 13"}
+::: law law:mxw-ampere-maxwell (The Ampère-Maxwell law) {evidence=xp:mxw-bartlett-corle lean="none: an empirical law; the evidence is the field between the plates and the waves of Chapter 13"}
 For a closed loop $C$ and any surface $S$ with the edge $C$,
 $$ \oint_C \mathbf{B}\cdot\mathrm{d}\boldsymbol{\ell} = \mu_0 I_\text{enc} + \mu_0\varepsilon_0\frac{\mathrm{d}\Phi_E}{\mathrm{d}t} , $$ {#eq:mxw-ampere-maxwell}
 where $I_\text{enc}$ is the current of charges and $\Phi_E$ is the electric flux through $S$.
@@ -111,7 +111,13 @@ $$ B = \frac{\mu_0 I_d}{2\pi R} = \frac{\const[3]{mu_0} \times \qty{0.99e-3}{A}}
 The field of the Earth, about \qty{50}{\mu T}, is 25 000 times larger. The field at the edge does not depend on the gap: it is the field of the current in the wire at the same distance.
 :::
 
-The field is small, so a direct test is hard. In 1985 Bartlett and Corle measured the magnetic field inside a thin, round capacitor while it charged. They found that the field grows in proportion to the distance from the axis, as @eq:mxw-b-inside says, and the measured slope agreed with the prediction within 5 % [@bartlett1985]. The strongest evidence for the displacement current came earlier and is less direct: the waves of Chapter 13, which exist only because of it.
+The field is small, so a direct test is hard.
+
+::: experiment xp:mxw-bartlett-corle (The field inside a charging capacitor)
+In 1985 Bartlett and Corle measured the magnetic field inside a thin, round capacitor while it charged. They found that the field grows in proportion to the distance from the axis, as @eq:mxw-b-inside says, and the measured slope agreed with the prediction within 5 percent [@bartlett1985].
+:::
+
+The strongest evidence for the displacement current came earlier and is less direct: the waves of Chapter 13, which exist only because of it.
 
 ::: check chk:mxw-field-between
 1. A current of \qty{0.50}{A} charges a capacitor with round plates of radius \qty{5.0}{cm}. Find $B$ in the middle plane at \qty{2.5}{cm} and at \qty{10}{cm} from the axis.

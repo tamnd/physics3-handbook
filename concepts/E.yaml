@@ -867,3 +867,9 @@
     en: [transformers]
   home: E1/10-faraday-law/06-far-transformer
   prerequisites: [faradays-law]
+- id: polarization-current
+  term:
+    en: polarization current
+    vi: dòng điện phân cực
+  home: E1/12-maxwell-equations/04-mxw-matter
+  prerequisites: [polarization-density, electric-current]

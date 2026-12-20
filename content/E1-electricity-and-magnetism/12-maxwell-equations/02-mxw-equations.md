@@ -8,7 +8,7 @@ With the displacement current, four laws describe every electric and magnetic fi
 
 Each law is about a closed surface $S$ or a closed loop $C$. Let $Q_\text{enc}$ be the charge inside $S$, $I_\text{enc}$ the current of charges through a surface with the edge $C$, and $\Phi_E$ and $\Phi_B$ the electric and magnetic flux through that surface. The normal of a closed surface points out, and the normal of an open surface goes with the direction round its edge by the right-hand rule.
 
-::: law law:mxw-maxwell (The equations of Maxwell in integral form) {lean="none: empirical laws; the evidence for each equation is listed at the end of this section"}
+::: law law:mxw-maxwell (The equations of Maxwell in integral form) {evidence=xp:mxw-weber-kohlrausch lean="none: empirical laws; the evidence for each equation is listed at the end of this section"}
 $$ \oint_S \mathbf{E}\cdot\mathrm{d}\mathbf{A} = \frac{Q_\text{enc}}{\varepsilon_0} , $$ {#eq:mxw-int-gauss}
 $$ \oint_S \mathbf{B}\cdot\mathrm{d}\mathbf{A} = 0 , $$ {#eq:mxw-int-no-monopole}
 $$ \oint_C \mathbf{E}\cdot\mathrm{d}\boldsymbol{\ell} = -\frac{\mathrm{d}\Phi_B}{\mathrm{d}t} , $$ {#eq:mxw-int-faraday}
@@ -97,7 +97,7 @@ In a region with no charges and no currents, the field is $\mathbf{E} = E_0\cos(
 <!-- phb:allow U004 k is the wave number in 1/m, so kz - ωt is a pure number -->
 *Ampère-Maxwell.* The only component of $\nabla\times\mathbf{B}$ is $-\partial B_y/\partial z = kB_0\sin(kz - \omega t)$, along $x$. With $\mathbf{J} = 0$ the right side is $\mu_0\varepsilon_0\,\partial E_x/\partial t = \mu_0\varepsilon_0\omega E_0\sin(kz - \omega t)$. They agree if $kB_0 = \mu_0\varepsilon_0\omega E_0$.
 
-*Result.* The first condition gives $E_0/B_0 = \omega/k$, and the second gives $E_0/B_0 = k/(\mu_0\varepsilon_0\omega)$. Set the two equal: $(\omega/k)^2 = 1/(\mu_0\varepsilon_0)$. The pattern moves along $z$ at the speed $\omega/k = 1/\sqrt{\mu_0\varepsilon_0} = \const[3]{c}$, and $E_0 = cB_0$. Chapter 13 starts from this result.
+*Result.* The first condition gives $E_0/B_0 = \omega/k$, and the second gives $E_0/B_0 = k/(\mu_0\varepsilon_0\omega)$. Set the two equal: $(\omega/k)^2 = 1/(\mu_0\varepsilon_0)$. The pattern moves along $z$ at the speed $\omega/k = 1/\sqrt{\mu_0\varepsilon_0} = \const[3]{c}$, and $E_0 = cB_0$. This is only a check that the equations allow such a pattern. Chapter 13 builds the full wave from it, with its energy, its momentum and its sources.
 :::
 
 ::: check chk:mxw-differential
@@ -117,7 +117,7 @@ One test of each equation. (a) Gauss's law: two metal shells, one inside the oth
 - Gauss's law follows from the inverse square law of Coulomb (@sec:gau-law). Williams, Faller and Hill found no field inside a charged shell, so the law holds to better than one part in $10^{15}$ (@xp:gau-williams). The ice pail of Chapter 3 (@lab:gau-ice-pail) tests the law on a desk.
 - No magnetic charge. Every magnet that has been cut has given two magnets, each with two poles. Searches in cosmic rays, in old rocks and at particle colliders have found no particle with a magnetic charge. One detector saw one event in 1982 that looked like such a particle [@cabrera1982], and no detector has seen a second one.
 - Faraday's law. Every generator and transformer tests it. In the home lab of Chapter 10 a magnet falls slowly through a copper pipe, because the currents that its changing flux makes in the pipe push on it.
-- The Ampère-Maxwell law. The current term is tested by the field of a coil and by the force between the coils of the current balance (@xp:bsv-current-balance). The displacement term is tested by the field inside a charging capacitor (@sec:mxw-displacement) and by the existence of electromagnetic waves, which Hertz made in 1888 (Chapter 13).
+- The Ampère-Maxwell law. The current term is tested by the field of a coil and by the force between the coils of the current balance (@xp:bsv-current-balance). The displacement term is tested by the field inside a charging capacitor (@xp:mxw-bartlett-corle) and by the existence of electromagnetic waves, which Hertz made in 1888 (Chapter 13). The equations give these waves the speed $1/\sqrt{\mu_0\varepsilon_0}$, and measurements with only charges and currents give the speed of light for it (@xp:mxw-weber-kohlrausch, @lab:mxw-speed-of-light).
 
 ::: remark rem:mxw-limits (Where the equations stop)
 The equations hold for all the fields of this volume, from a balloon to a power line. They hold in the same form for a radio wave and for light, and with the Lorentz force they are exact in special relativity, R1 in the map of Physics 3.0. They fail where the field comes in quanta: for single photons, for the light of one atom, for fields so strong that they make pairs of particles. Quantum electrodynamics keeps the equations of Maxwell as the limit for many photons, and Q1 starts on that road.

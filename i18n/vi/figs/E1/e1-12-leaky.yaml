@@ -1,0 +1,7 @@
+# The labels of figs/E1/e1-12-leaky.py in Vietnamese.
+(a)~a leaky capacitor: (a)~một tụ điện rò
+(b)~the charge decays: (b)~điện tích giảm dần
++Q: +Q
+−Q: −Q
+? 'Two panels. (a) A charged capacitor on its own, its gap filled with a shaded material that conducts a little. At four heights two arrows of the same length lie side by side: one in ink points from the positive plate to the negative plate, the current density, and one in the accent points back, the rate of change of D. A note says that B is zero. (b) A graph of the charge, as a fraction of its first value, against the time in units of tau. It falls from 1 along an exponential curve, and a dot marks the value 1 over e at one tau.'
+: 'Hai hình. (a) Một tụ điện đã tích điện đứng riêng, khe của nó chứa đầy một vật liệu tô bóng dẫn điện yếu. Ở bốn độ cao có hai mũi tên dài bằng nhau nằm cạnh nhau: một mũi tên màu mực chỉ từ bản dương sang bản âm, là mật độ dòng điện, và một mũi tên màu nhấn chỉ ngược lại, là tốc độ biến thiên của D. Một ghi chú nói rằng B bằng không. (b) Đồ thị của điện tích, tính theo phần của giá trị ban đầu, theo thời gian tính bằng đơn vị tau. Nó giảm từ 1 theo một đường hàm mũ, và một chấm đánh dấu giá trị 1 chia e tại một tau.'

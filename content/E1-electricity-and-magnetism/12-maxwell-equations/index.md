@@ -18,6 +18,8 @@ After this chapter you can:
 - compute the displacement current and the magnetic field between the plates of a charging capacitor, and estimate the size of the displacement current in a metal;
 - write the four equations of Maxwell in integral and in differential form, with the Lorentz force, and name an experiment that tests each one;
 - derive the conservation of charge in the form $\partial\rho/\partial t + \nabla\cdot\mathbf{J} = 0$ from the equations, and say why the four equations are not independent.
+- write the equations in matter with the fields $\mathbf{D}$ and $\mathbf{H}$, find the bound charge and the polarization current, and find the time in which a material that conducts a little loses its charge;
+- explain how Weber and Kohlrausch found $1/\sqrt{\mu_0\varepsilon_0}$ from one charge measured in two units, analyse their five runs, and find the speed of light with its uncertainty from two labs of this volume.
 
 ## Are you ready?
 

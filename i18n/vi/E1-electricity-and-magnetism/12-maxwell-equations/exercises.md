@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/E1-electricity-and-magnetism/12-maxwell-equations/exercises.md
-source_hash: "e7538f27"
+source_hash: "1f9022b8"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -60,4 +60,56 @@ $$ B = \frac{\mu_0 I}{4\pi s}\left(1 - \frac{z}{\sqrt{z^2 + s^2}}\right) . $$
 
 ::: figure fig:mxw-exr-wire-end {fig=e1-12-exr-wire-end width=0.6}
 Một dây kết thúc trên một quả cầu nhỏ và nạp điện cho nó (@exr:mxw-wire-end). Một đường tròn bán kính $s$ ở độ cao $z$ bao quanh trục, và đĩa phẳng bên trong nó là mặt được chọn.
+:::
+
+## Các phương trình trong vật chất
+
+::: exercise exr:mxw-dielectric-ac {level=1 kind=computation}
+Một tụ điện màng \qty{1.0}{\mu F} có lớp polypropylen giữa các lá kim loại, với $\kappa = 2{,}2$. Nó được nối với lưới điện, \qty{230}{V} hiệu dụng ở \qty{50}{Hz} (@fig:mxw-exr-dielectric). (a) Tìm dòng điện hiệu dụng trong các dây. (b) Tìm dòng điện dịch hiệu dụng trong màng, và tách nó thành phần $\varepsilon_0\,\partial E/\partial t$ và dòng điện phân cực. (c) Lấy màng ra và giữ các lá ở nguyên chỗ cũ. Tìm điện dung mới và dòng điện mới.
+:::
+
+::: figure fig:mxw-exr-dielectric {fig=e1-12-exr-dielectric width=0.6}
+Một tụ điện có một màng nhựa trong khe, được nối với lưới điện (@exr:mxw-dielectric-ac). Trong màng, dòng điện dịch là tổng của điện trường biến thiên và dòng điện phân cực.
+:::
+
+::: exercise exr:mxw-bound-slab {level=2 kind=derivation}
+Một tấm điện môi chiếm khoảng không gian từ $x = 0$ đến $x = L$ và có các mặt diện tích $A$. Vectơ phân cực của nó tăng dần theo bề dày, $\mathbf{P} = P_0\,(x/L)\,\hat{\mathbf{x}}$ (@fig:mxw-exr-bound). (a) Tìm mật độ điện tích liên kết bên trong tấm. (b) Tìm điện tích liên kết trên một đơn vị diện tích ở mỗi mặt. (c) Chứng tỏ rằng tổng điện tích liên kết của tấm bằng không. (d) Tìm các điện tích liên kết với $P_0 = \qty{3.0e-6}{C/m^2}$, $L = \qty{2.0}{mm}$ và $A = \qty{1.0}{cm^2}$.
+:::
+
+::: figure fig:mxw-exr-bound {fig=e1-12-exr-bound width=0.6}
+Một tấm có vectơ phân cực tăng từ không ở mặt trái đến $P_0$ ở mặt phải (@exr:mxw-bound-slab).
+:::
+
+::: exercise exr:mxw-leaky-film {level=1 kind=computation}
+Một tụ điện có màng nhựa với $\kappa = 3{,}0$ được nạp đến \qty{9.0}{V} rồi ngắt khỏi nguồn. Một vôn kế gần như không lấy dòng điện theo dõi hiệu điện thế của nó, giảm dần như trong @fig:mxw-exr-leaky. (a) Đọc hằng số thời gian $\tau$ từ đồ thị. (b) Tìm độ dẫn điện của màng. (c) Một tụ điện có diện tích gấp đôi, với cùng loại màng, có cho $\tau$ khác không? (d) Tìm hiệu điện thế sau \qty{2.0}{h}.
+:::
+
+::: figure fig:mxw-exr-leaky {fig=e1-12-exr-leaky width=0.6}
+Hiệu điện thế giữa hai bản của một tụ điện màng đã nạp và được ngắt khỏi nguồn, theo thời gian (@exr:mxw-leaky-film). Dấu chấm đánh dấu điểm mà hiệu điện thế đã giảm còn $1/e$ giá trị ban đầu của nó.
+:::
+
+::: exercise exr:mxw-linear-bound {level=2 kind=derivation}
+(a) Chứng tỏ rằng trong một vật liệu có $\mathbf{D} = \kappa\varepsilon_0\mathbf{E}$, vectơ phân cực là $\mathbf{P} = (1 - 1/\kappa)\,\mathbf{D}$. (b) Chứng tỏ rằng trong một vật liệu đồng nhất loại này, mật độ điện tích liên kết là $\rho_\mathrm{b} = -(1 - 1/\kappa)\,\rho_\mathrm{f}$. Vậy điện tích liên kết chỉ xuất hiện bên trong ở nơi có điện tích tự do. (c) Một quả cầu nhỏ mang điện tích tự do \qty{1.0}{nC} nằm trong một bể dầu lớn với $\kappa = 2{,}2$. Tìm điện tích liên kết trên lớp dầu sát quả cầu, và điện trường cách tâm quả cầu \qty{5.0}{cm}.
+:::
+
+## Tỉ số của các đơn vị và bài thực hành
+
+::: exercise exr:mxw-wk-run {level=1 kind=data}
+Dùng bộ dữ liệu `weber-kohlrausch1856` (bảng trong @sec:mxw-weber-kohlrausch). (a) Với lần đo 5, $E = 49{,}66 \times 10^6$ đơn vị và $\varphi = 0{,}0075962$. Tìm $\tau$, rồi $E/\tau$ theo m/s, và nó cách $c$ bao nhiêu phần trăm. (b) Lần đo 2 cho giá trị lớn nhất. Bỏ nó ra và tìm giá trị trung bình của bốn lần đo còn lại, sai số chuẩn của nó, và số lần sai số chuẩn giữa giá trị trung bình và $c$. (c) Bỏ lần đo 2 ra có hợp lí không? Nêu một lí do.
+:::
+
+::: exercise exr:mxw-gaussian-units {level=2 kind=computation}
+Hệ centimét-gam-giây có hai đơn vị của @der:mxw-units-ratio, với centimét thay cho milimét và gam thay cho miligam. Đơn vị lực là đyn, \qty{1e-5}{N}. (a) Chứng tỏ rằng \qty{1}{C} bằng $2{,}998 \times 10^9$ đơn vị tĩnh điện của điện tích. (b) Chứng tỏ rằng \qty{1}{C} bằng $0{,}1$ đơn vị từ của điện tích. (c) Tìm tỉ số của hai số, kèm đơn vị của nó, và so sánh nó với giá trị trung bình của Weber và Kohlrausch.
+:::
+
+::: exercise exr:mxw-lab-student {level=1 kind=computation}
+Một học sinh làm @lab:mxw-speed-of-light với kết quả của chính mình: $\varepsilon_0 = \qty{9.2(5)e-12}{F/m}$ từ tụ điện lá nhôm và $\mu_0 = \qty{1.27(3)e-6}{T m/A}$ từ từ trường của một cuộn dây. (a) Tìm $c_\text{lab}$. (b) Tìm độ bất định của nó bằng @eq:mxw-c-uncertainty. (c) Nó cách giá trị chính xác bao nhiêu lần độ bất định? Nó có phù hợp không?
+:::
+
+::: exercise exr:mxw-eps0-from-mu0 {level=2 kind=computation}
+Từ năm 2019, $\mu_0$ được đo và $\varepsilon_0 = 1/(\mu_0 c^2)$ suy ra từ nó. (a) Dùng cân cuộn dây của Chương 8, $\mu_0 = \qty{1.262e-6}{T m/A}$ với 4,0 phần trăm (@lab:bsv-coil-balance), và giá trị chính xác của $c$ để tìm $\varepsilon_0$ kèm độ bất định của nó. (b) So sánh nó với kết quả của tụ điện lá nhôm, $\qty{8.88e-12}{F/m}$ với 4,0 phần trăm (@lab:cap-epsilon0): chúng cách nhau bao nhiêu lần độ bất định tổng hợp? (c) Vì sao phép so sánh ở (b) là một phép kiểm tra các phương trình Maxwell?
+:::
+
+::: exercise exr:mxw-wk-galvanometer {level=3 kind=estimation}
+Giả sử toàn bộ khoảng chênh giữa giá trị trung bình của Weber và Kohlrausch, $\qty{3.108e8}{m/s}$, và $c$ đến từ một sai số duy nhất trong hằng số $A$ của điện kế của họ. (a) Lẽ ra $A$ phải lớn hơn hay nhỏ hơn, và bao nhiêu phần trăm? (b) Giải thích vì sao độ phân tán của năm lần đo không thể cho thấy sai số này. (c) Nêu một đại lượng khác của thí nghiệm đi vào cả năm lần đo theo cùng một cách.
 :::

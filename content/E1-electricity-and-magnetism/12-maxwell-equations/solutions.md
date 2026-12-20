@@ -42,6 +42,24 @@ title: Solutions
 3. Zero. The current of charges $I$ goes out and the displacement current $I$ goes in.
 :::
 
+::: answer chk:mxw-matter
+1. $\rho_\mathrm{b} = -\nabla\cdot\mathbf{P} = -\partial P_x/\partial x = \qty{-2.0e-6}{C/m^3}$.
+2. The fraction is $1 - 1/\kappa = 6/7$, or 86 percent.
+3. No. They are counted inside $\mathbf{D}$ and $\mathbf{H}$, and their effect comes back through the ties of @eq:mxw-linear, in the values of $\kappa$ and $\mu_\mathrm{r}$.
+:::
+
+::: answer chk:mxw-wk
+1. $\tau = \qty{0.020915}{s} \times 0.0074952 = \qty{1.568e-4}{s}$, and $E/\tau = 49.70 \times 10^6/\qty{1.568e-4}{s} = 3.170 \times 10^{11}$ mm/s, or \qty{3.170e8}{m/s}.
+2. The kick of the needle measures the whole charge only if all of it passes before the needle has moved much. Then the needle starts its swing with an angular velocity set only by the charge, and how the current varied in the short discharge does not matter.
+3. Yes. It tests whether the constant $1/\sqrt{\mu_0\varepsilon_0}$ of the forces between charges and currents is the speed of light, which is what the equations of Maxwell say.
+:::
+
+::: answer chk:mxw-c-lab
+1. $\tfrac12\sqrt{6^2 + 2^2}$ percent $= 3.2$ percent.
+2. $c_\text{lab}$ goes as $\varepsilon_0^{-1/2}$, so it is too small by the factor $1.10^{-1/2} = 0.953$: about 5 percent low, half of the error of $\varepsilon_0$.
+3. The two errors come from separate labs, so they are independent. Each can have either sign, and they partly cancel as often as they add. The variance of a sum of independent errors is the sum of their variances.
+:::
+
 ## Problems
 
 ::: answer exr:mxw-mains-capacitor
@@ -115,4 +133,77 @@ The experiments of the time used steady or slowly changing currents in metal wir
 
 ::: hint exr:mxw-wire-end
 Use the circle of radius $s$ at the height $z$ and the flat disc inside it, with the normal along $+z$. By symmetry $B$ is the same all round the circle. The field of the ball is $Q/(4\pi\varepsilon_0 r^2)$, outward. Through the disc it gives the flux $(Q/2\varepsilon_0)(1 - \cos\alpha)$ times a sign, where $\alpha$ is the half angle of the cone from the ball to the circle, $\cos\alpha = |z|/\sqrt{z^2 + s^2}$. For $z > 0$ no wire crosses the disc and only the displacement current counts. For $z < 0$ the wire crosses the disc, and the flux through the disc points down.
+:::
+
+::: answer exr:mxw-dielectric-ac
+(a) \qty{72}{mA}. (b) \qty{72}{mA}: \qty{33}{mA} from the changing field and \qty{39}{mA} of polarization current. (c) \qty{0.45}{\mu F} and \qty{33}{mA}.
+:::
+
+::: solution exr:mxw-dielectric-ac
+(a) $I = \omega C V = 2\pi \times \qty{50}{Hz} \times \qty{1.0e-6}{F} \times \qty{230}{V} = \qty{72}{mA}$ rms. (b) The flux of $\partial\mathbf{D}/\partial t$ through the film equals the current in the wires, \qty{72}{mA}. With $D = \kappa\varepsilon_0 E$, the part $\varepsilon_0\,\partial E/\partial t$ is the fraction $1/\kappa$ of it, \qty{33}{mA}, and the polarization current is the rest, $(1 - 1/\kappa) \times \qty{72}{mA} = \qty{39}{mA}$, as in @ex:mxw-dielectric-gap. (c) Without the film $C$ falls to $\qty{1.0}{\mu F}/2.2 = \qty{0.45}{\mu F}$, and the current to \qty{33}{mA}. The field between the foils at a given voltage is the same as before, so the vacuum part of the current is unchanged; only the polarization current is gone.
+:::
+
+::: answer exr:mxw-bound-slab
+(a) $\rho_\mathrm{b} = -P_0/L$. (b) Zero on the face at $x = 0$ and $+P_0$ on the face at $x = L$. (c) $-P_0 A + P_0 A = 0$. (d) $\rho_\mathrm{b} = \qty{-1.5e-3}{C/m^3}$; \qty{-3.0e-10}{C} inside and \qty{+3.0e-10}{C} on the right face.
+:::
+
+::: solution exr:mxw-bound-slab
+(a) By @eq:mxw-bound-density, $\rho_\mathrm{b} = -\nabla\cdot\mathbf{P} = -\mathrm{d}(P_0 x/L)/\mathrm{d}x = -P_0/L$, the same everywhere in the slab. (b) The bound charge per area on a face is $\mathbf{P}\cdot\hat{\mathbf{n}}$ with the outward normal (@eq:cap-bound). At $x = 0$, $\mathbf{P} = 0$, so the face has no bound charge. At $x = L$, $\hat{\mathbf{n}} = \hat{\mathbf{x}}$ and the charge per area is $P_0$. (c) The charge inside is $\rho_\mathrm{b} A L = -P_0 A$, and the charge on the right face is $P_0 A$. The sum is zero, as it must be for a slab that was neutral before it was polarized. (d) $\rho_\mathrm{b} = -\qty{3.0e-6}{C/m^2}/\qty{2.0e-3}{m} = \qty{-1.5e-3}{C/m^3}$. The charge inside is $-P_0 A = -\qty{3.0e-6}{C/m^2} \times \qty{1.0e-4}{m^2} = \qty{-3.0e-10}{C}$, and the right face carries \qty{+3.0e-10}{C}.
+:::
+
+::: answer exr:mxw-leaky-film
+(a) $\tau = \qty{40}{min}$. (b) $\sigma = \qty{1.1e-14}{S/m}$. (c) No. (d) \qty{0.45}{V}.
+:::
+
+::: solution exr:mxw-leaky-film
+(a) The voltage is proportional to the charge, so it falls as $e^{-t/\tau}$. It reaches $\qty{9.0}{V}/e = \qty{3.3}{V}$ at the dot, at \qty{40}{min}, so $\tau = \qty{40}{min} = \qty{2.4e3}{s}$. (b) By @eq:mxw-relaxation, $\sigma = \kappa\varepsilon_0/\tau = 3.0 \times \const[3]{epsilon_0}/\qty{2.4e3}{s} = \qty{1.1e-14}{S/m}$. (c) No. The area and the gap cancel in $\tau = \kappa\varepsilon_0/\sigma$: twice the area doubles both the capacitance and the leak current. (d) \qty{2.0}{h} is $3\tau$, so $V = \qty{9.0}{V} \times e^{-3} = \qty{0.45}{V}$.
+:::
+
+::: answer exr:mxw-linear-bound
+(a) and (b) See the solution. (c) The bound charge is \qty{-0.55}{nC}, and $E = \qty{1.6e3}{V/m}$.
+:::
+
+::: solution exr:mxw-linear-bound
+(a) From $\mathbf{D} = \varepsilon_0\mathbf{E} + \mathbf{P}$ and $\varepsilon_0\mathbf{E} = \mathbf{D}/\kappa$, $\mathbf{P} = \mathbf{D} - \mathbf{D}/\kappa = (1 - 1/\kappa)\,\mathbf{D}$. (b) In a uniform material $\kappa$ is the same everywhere, so $\rho_\mathrm{b} = -\nabla\cdot\mathbf{P} = -(1 - 1/\kappa)\,\nabla\cdot\mathbf{D} = -(1 - 1/\kappa)\,\rho_\mathrm{f}$ by @eq:mxw-matter-gauss. Where there is no free charge there is no bound charge inside; the bound charge sits on surfaces, where $\kappa$ jumps, and next to the free charge. (c) The oil next to the ball holds the bound charge $-(1 - 1/2.2) \times \qty{1.0}{nC} = \qty{-0.55}{nC}$, so the total charge inside a sphere round the ball is $q/\kappa$. Gauss's law for $\mathbf{D}$ gives $D = q/(4\pi r^2)$, so
+$$ E = \frac{q}{4\pi\kappa\varepsilon_0 r^2} = \frac{\qty{1.0e-9}{C}}{4\pi \times 2.2 \times \const[3]{epsilon_0} \times (\qty{0.050}{m})^2} = \qty{1.6e3}{V/m} . $$
+:::
+
+::: answer exr:mxw-wk-run
+(a) $\tau = \qty{1.589e-4}{s}$ and $E/\tau = \qty{3.125e8}{m/s}$, 4.2 percent above $c$. (b) The mean is $\qty{3.078e8}{m/s}$ with the standard error $\qty{0.041e8}{m/s}$, 1.9 standard errors above $c$. (c) No, unless a fault in run 2 is found that does not depend on its result.
+:::
+
+::: solution exr:mxw-wk-run
+(a) $\tau = A\varphi = \qty{0.020915}{s} \times 0.0075962 = \qty{1.589e-4}{s}$. Then $E/\tau = 49.66 \times 10^6/\qty{1.589e-4}{s} = 3.125 \times 10^{11}$ mm/s $= \qty{3.125e8}{m/s}$, which is $(3.125 - 2.998)/2.998 = 4.2$ percent above $c$. (b) The other four values are 3.020, 3.170, 2.997 and 3.125, in units of $10^8$ m/s. Their mean is 3.078 and their standard deviation 0.083, so the standard error is $0.083/\sqrt4 = 0.041$. The mean is $(3.078 - 2.998)/0.041 = 1.9$ standard errors above $c$. (c) Not on the ground that it is far from $c$. A run may be left out only for a fault found in the run itself, such as a slip in the reading, and the rule must not depend on the answer we hope for. Without run 2 the mean still lies above $c$, so the shared error of @ex:mxw-wk-speed does not go away.
+:::
+
+::: answer exr:mxw-gaussian-units
+(a) and (b) See the solution. (c) $2.998 \times 10^{10}$ cm/s, the speed of light; the mean of 1856 is $3.108 \times 10^{10}$ cm/s.
+:::
+
+::: solution exr:mxw-gaussian-units
+(a) By @der:mxw-units-ratio the electrostatic number of \qty{1}{C} is $q_\mathrm{s} = q/\sqrt{4\pi\varepsilon_0} = 1/\sqrt{\qty{1.1127e-10}{F/m}} = 9.480 \times 10^4\ \mathrm{N^{1/2}\,m}$. With $\qty{1}{N} = 10^5$ dyn, $\mathrm{N^{1/2}} = 316.2\ \mathrm{dyn^{1/2}}$, and $\qty{1}{m} = 100$ cm, this is $9.480 \times 10^4 \times 316.2 \times 100 = 2.998 \times 10^9\ \mathrm{dyn^{1/2}\,cm}$. (b) The magnetic number is $q_\mathrm{m} = q\sqrt{\mu_0/(4\pi)} = \qty{1}{C} \times \sqrt{\qty{1.000e-7}{N/A^2}} = 3.162 \times 10^{-4}\ \mathrm{N^{1/2}\,s}$, which is $3.162 \times 10^{-4} \times 316.2 = 0.1000\ \mathrm{dyn^{1/2}\,s}$. (c) The ratio is $2.998 \times 10^9/0.1000 = 2.998 \times 10^{10}$ in $\mathrm{cm/s}$, the speed of light in the units of the system. The mean of 1856 is $3.108 \times 10^{10}$ cm/s.
+:::
+
+::: answer exr:mxw-lab-student
+(a) $c_\text{lab} = \qty{2.93e8}{m/s}$. (b) 3.0 percent, so $c_\text{lab} = \qty{2.93(9)e8}{m/s}$. (c) 0.8 uncertainties below; it agrees.
+:::
+
+::: solution exr:mxw-lab-student
+(a) $\mu_0\varepsilon_0 = \qty{1.27e-6}{T m/A} \times \qty{9.2e-12}{F/m} = \qty{1.168e-17}{s^2/m^2}$, so $c_\text{lab} = 1/\sqrt{\qty{1.168e-17}{s^2/m^2}} = \qty{2.93e8}{m/s}$. (b) $u_\varepsilon = 0.5/9.2 = 0.054$ and $u_\mu = 0.03/1.27 = 0.024$, so $\delta c/c = \tfrac12\sqrt{0.054^2 + 0.024^2} = 0.030$ and $\delta c = \qty{0.09e8}{m/s}$. (c) With the unrounded values, $(2.998 - 2.926)/0.087 = 0.8$. The exact value lies inside one uncertainty, so the result agrees with it.
+:::
+
+::: answer exr:mxw-eps0-from-mu0
+(a) $\varepsilon_0 = \qty{8.8(4)e-12}{F/m}$. (b) 0.13 combined uncertainties. (c) See the solution.
+:::
+
+::: solution exr:mxw-eps0-from-mu0
+(a) $\varepsilon_0 = 1/(\mu_0 c^2) = 1/(\qty{1.262e-6}{T m/A} \times (\qty{2.998e8}{m/s})^2) = \qty{8.82e-12}{F/m}$. The value of $c$ is exact, so the relative uncertainty is that of $\mu_0$, 4.0 percent, or $\qty{0.35e-12}{F/m}$. (b) The foil gave $\qty{8.88e-12}{F/m}$ with $\qty{0.36e-12}{F/m}$. The difference is $\qty{0.06e-12}{F/m}$, and the combined uncertainty is $\sqrt{0.35^2 + 0.36^2} \times 10^{-12} = \qty{0.50e-12}{F/m}$, so they are 0.13 combined uncertainties apart. (c) The foil measured $\varepsilon_0$ from charges at rest, and the balance measured $\mu_0$ from currents. The value of (a) uses the speed of light as well. The equations of Maxwell say that $\mu_0\varepsilon_0 c^2 = 1$, so the agreement of the two numbers tests them, as @lab:mxw-speed-of-light does.
+:::
+
+::: answer exr:mxw-wk-galvanometer
+(a) Larger, by about 3.7 percent. (b) and (c) See the hint.
+:::
+
+::: hint exr:mxw-wk-galvanometer
+$\tau = A\varphi$, so every value of $E/\tau$ is proportional to $1/A$, and the same factor changes all five runs. The standard error comes from the differences between the runs, which a common factor does not change. Look for the other numbers that enter every run once: the share of the charge that the large ball takes, and the constant of the torsion balance.
 :::

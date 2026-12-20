@@ -1,0 +1,11 @@
+key: weber1856
+type: article
+authors: [Wilhelm Weber, Rudolf Kohlrausch]
+title: "Ueber die Elektricitätsmenge, welche bei galvanischen Strömen durch den Querschnitt der Kette fliesst"
+journal: Annalen der Physik und Chemie
+volume: 99
+year: 1856
+pages: 10-25
+doi: 10.1002/andp.18561750903
+open: false
+note: Volume 99 of Poggendorff's Annalen is volume 175 of Annalen der Physik. The short report of the measurement of the charge that a unit current carries each second, in electrostatic measure. Five discharges of a Leyden jar through a galvanometer give the ratio of the units as a speed, 3.107e8 m/s in modern terms. An English translation is the appendix of assis2003. E1 Chapter 12 uses it in sec:mxw-weber-kohlrausch and the data set weber-kohlrausch1856.

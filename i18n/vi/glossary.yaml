@@ -1742,6 +1742,10 @@ entries:
     vi: máy biến áp
     home: E1
     source: GDPT 2018
+  - en: polarization current
+    vi: dòng điện phân cực
+    home: E1
+    source: university textbooks
   # T1
   - en: temperature
     vi: nhiệt độ

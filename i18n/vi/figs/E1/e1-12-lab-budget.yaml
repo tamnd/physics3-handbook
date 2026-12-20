@@ -1,0 +1,14 @@
+# The labels of figs/E1/e1-12-lab-budget.py in Vietnamese.
+(a)~the budget: (a)~bảng phân bổ
+(b)~three values of c: (b)~ba giá trị của c
+$\varepsilon_0$: $\varepsilon_0$
+$\mu_0\ \text{coil}$: $\mu_0\ \text{cuộn dây}$
+$\mu_0\ \text{balance}$: $\mu_0\ \text{cân}$
+$\text{total, coil}$: $\text{tổng, cuộn dây}$
+$\text{total, balance}$: $\text{tổng, cân}$
+$\text{share}$: $\text{phần}$
+$\text{coil}$: $\text{cuộn dây}$
+$\text{balance}$: $\text{cân}$
+$\text{1856}$: $\text{1856}$
+? 'Two panels. (a) A bar chart of the share of the uncertainty of the lab value of c, in percent. Epsilon nought adds 2.0, mu nought from the coil field adds 0.8, and mu nought from the current balance adds 2.0. Two total bars give 2.15 percent for the pair with the coil field and 2.83 percent for the pair with the balance. (b) Three values of c with error bars, in units of 10 to the 8 metres per second: the lab with the coil field, 2.998 plus or minus 0.065, the lab with the balance, 2.987 plus or minus 0.085, and Weber and Kohlrausch, 3.108 plus or minus 0.044. A dashed line marks the exact value 2.998. Both lab bars cross it; the bar of Weber and Kohlrausch does not.'
+: 'Hai hình. (a) Biểu đồ cột về phần đóng góp vào độ bất định của giá trị c đo trong phòng thí nghiệm, tính bằng phần trăm. Epsilon không góp 2,0, mu không từ từ trường của cuộn dây góp 0,8, và mu không từ cân dòng điện góp 2,0. Hai cột tổng cho 2,15 phần trăm với cặp dùng từ trường cuộn dây và 2,83 phần trăm với cặp dùng cân. (b) Ba giá trị của c với thanh sai số, tính bằng 10 mũ 8 mét trên giây: bài thực hành với từ trường cuộn dây, 2,998 cộng trừ 0,065, bài thực hành với cân, 2,987 cộng trừ 0,085, và Weber và Kohlrausch, 3,108 cộng trừ 0,044. Một đường nét đứt đánh dấu giá trị chính xác 2,998. Cả hai thanh của phòng thí nghiệm cắt qua nó; thanh của Weber và Kohlrausch thì không.'
