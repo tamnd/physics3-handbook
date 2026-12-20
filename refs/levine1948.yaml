@@ -1,0 +1,12 @@
+key: levine1948
+type: article
+authors: [Harold Levine, Julian Schwinger]
+title: On the radiation of sound from an unflanged circular pipe
+journal: Physical Review
+volume: 73
+number: 4
+year: 1948
+pages: 383-406
+doi: 10.1103/PhysRev.73.383
+open: false
+note: Solves the reflection of sound at the open end of a thin pipe, and finds the end correction 0.6133 times the radius at low frequency. M2 Chapter 8 uses it for the end correction of a tube.

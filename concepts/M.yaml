@@ -1337,7 +1337,7 @@
     vi: sóng dừng
   forms:
     en: [standing waves]
-  home: M2/08-standing-waves
+  home: M2/08-standing-waves/01-stw-standing
   prerequisites: [harmonic-wave]
 - id: node
   term:
@@ -1345,7 +1345,7 @@
     vi: nút
   forms:
     en: [nodes]
-  home: M2/08-standing-waves
+  home: M2/08-standing-waves/01-stw-standing
   prerequisites: [standing-wave]
 - id: antinode
   term:
@@ -1353,7 +1353,7 @@
     vi: bụng
   forms:
     en: [antinodes]
-  home: M2/08-standing-waves
+  home: M2/08-standing-waves/01-stw-standing
   prerequisites: [standing-wave]
 - id: harmonic
   term:
@@ -1361,36 +1361,39 @@
     vi: hoạ âm
   forms:
     en: [harmonics]
-  home: M2/08-standing-waves
+  home: M2/08-standing-waves/02-stw-string-modes
   prerequisites: [standing-wave]
 - id: fundamental-frequency
   term:
     en: fundamental frequency
-  home: M2/08-standing-waves
+    vi: tần số cơ bản
+  home: M2/08-standing-waves/02-stw-string-modes
   prerequisites: [standing-wave]
 - id: fourier-series
   term:
     en: Fourier series
     vi: chuỗi Fourier
-  home: M2/08-standing-waves
+  home: M2/08-standing-waves/04-stw-fourier-series
   prerequisites: [normal-mode, harmonic]
 - id: fourier-coefficient
   term:
     en: Fourier coefficient
+    vi: hệ số Fourier
   forms:
     en: [Fourier coefficients]
-  home: M2/08-standing-waves
+  home: M2/08-standing-waves/04-stw-fourier-series
   prerequisites: [fourier-series]
 - id: gibbs-phenomenon
   term:
     en: Gibbs phenomenon
-  home: M2/08-standing-waves
+    vi: hiện tượng Gibbs
+  home: M2/08-standing-waves/04-stw-fourier-series
   prerequisites: [fourier-series]
 - id: timbre
   term:
     en: timbre
     vi: âm sắc
-  home: M2/08-standing-waves
+  home: M2/08-standing-waves/05-stw-timbre
   prerequisites: [harmonic]
 - id: complex-fourier-series
   term:

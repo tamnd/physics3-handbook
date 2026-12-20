@@ -1,0 +1,5 @@
+# The labels of figs/M2/m2-08-natural.py in Vietnamese.
+'mode 1: stopped by the finger': 'mode 1: bị ngón tay chặn'
+'mode 3: keeps swinging': 'mode 3: vẫn dao động'
+'mode 6: keeps swinging': 'mode 6: vẫn dao động'
+'Three rows with the same string and a finger mark at one third of its length. Top: the first mode, drawn dashed and grey, would have to move under the finger, so it is stopped. Middle: the third mode has a node under the finger and keeps swinging. Bottom: the sixth mode also has a node there.': 'Ba hàng với cùng một dây và một dấu ngón tay ở một phần ba chiều dài. Trên cùng: mode thứ nhất, vẽ nét đứt màu xám, sẽ phải chuyển động dưới ngón tay, nên nó bị chặn. Giữa: mode thứ ba có một nút dưới ngón tay và vẫn dao động. Dưới cùng: mode thứ sáu cũng có một nút ở đó.'

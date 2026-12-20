@@ -424,6 +424,85 @@ symbols:
     meaning: the added mass of a body in a fluid
     volume: M2/02-damping
     local: false
+  # M2 Oscillations and Waves, chapter 8
+  - latex: F_\mathrm{T}
+    macro: ""
+    meaning: tension of a string
+    concept: ""
+    volume: M2/08-standing-waves
+    local: false
+  - latex: f_n
+    macro: ""
+    meaning: frequency of the mode n of a string or a tube
+    concept: harmonic
+    volume: M2/08-standing-waves
+    local: false
+  - latex: f_1
+    macro: ""
+    meaning: fundamental frequency
+    concept: fundamental-frequency
+    volume: M2/08-standing-waves
+    local: false
+  - latex: u_K
+    macro: ""
+    meaning: kinetic energy per length of a string
+    concept: ""
+    volume: M2/08-standing-waves
+    local: true
+  - latex: u_U
+    macro: ""
+    meaning: potential energy per length of a string
+    concept: ""
+    volume: M2/08-standing-waves
+    local: true
+  - latex: r
+    macro: ""
+    meaning: radius of a tube
+    concept: ""
+    volume: M2/08-standing-waves
+    local: true
+  - latex: L_\mathrm{eff}
+    macro: ""
+    meaning: effective length of a tube, the length plus the end corrections
+    concept: ""
+    volume: M2/08-standing-waves
+    local: true
+  - latex: b_n
+    macro: ""
+    meaning: Fourier coefficient of the mode n in a sine series
+    concept: fourier-coefficient
+    volume: M2/08-standing-waves
+    local: false
+  - latex: S_N
+    macro: ""
+    meaning: partial sum of a Fourier series, with the terms up to n = N
+    concept: fourier-series
+    volume: M2/08-standing-waves
+    local: false
+  - latex: d
+    macro: ""
+    meaning: distance from the end of a string to the pluck or strike point
+    concept: ""
+    volume: M2/08-standing-waves
+    local: true
+  - latex: h
+    macro: ""
+    meaning: height of a pluck
+    concept: ""
+    volume: M2/08-standing-waves
+    local: true
+  - latex: E_n
+    macro: ""
+    meaning: energy of the mode n of a string
+    concept: ""
+    volume: M2/08-standing-waves
+    local: true
+  - latex: \theta
+    macro: ""
+    meaning: pluck point as an angle, pi d/L
+    concept: ""
+    volume: M2/08-standing-waves
+    local: true
   # M2 Oscillations and Waves, chapter 10
   - latex: k
     macro: ""

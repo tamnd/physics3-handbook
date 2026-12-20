@@ -1,0 +1,4 @@
+# The labels of figs/M2/m2-08-orthogonality.py in Vietnamese.
+'(a)~modes 1 and 2': '(a)~mode 1 và 2'
+'(b)~mode 2 with itself': '(b)~mode 2 với chính nó'
+'Two graphs over the length of a string. Left: the first two modes as thin curves and their product as a thick curve, which is above the axis over the first half and below it over the second half; the two shaded areas are equal, so the total is zero. Right: the second mode and its square, which never goes below the axis; its shaded area is half the length.': 'Hai đồ thị trên chiều dài của một dây. Bên trái: hai mode đầu tiên vẽ bằng nét mảnh và tích của chúng vẽ bằng nét đậm, nằm trên trục ở nửa đầu và dưới trục ở nửa sau; hai diện tích tô bóng bằng nhau, nên tổng bằng không. Bên phải: mode thứ hai và bình phương của nó, không bao giờ xuống dưới trục; diện tích tô bóng của nó bằng một nửa chiều dài.'
