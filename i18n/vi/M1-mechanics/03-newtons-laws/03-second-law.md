@@ -1,7 +1,7 @@
 ---
 title: Định luật 2
 source: content/M1-mechanics/03-newtons-laws/03-second-law.md
-source_hash: "bfea0208"
+source_hash: "f7be5e47"
 translator: agent:m1ch03
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ $$ \mathbf{F}_\text{net} = m\mathbf{a}. $$ {#eq:second-law}
 Phát biểu trên là **định luật 2 Newton**. Đây là một phương trình vectơ, nên nó đúng cho từng thành phần: $F_{\text{net},x} = ma_x$, $F_{\text{net},y} = ma_y$ và $F_{\text{net},z} = ma_z$. Gia tốc cùng hướng với hợp lực, không phải cùng hướng với vận tốc. Một quả bóng ném lên có vận tốc hướng lên và hợp lực hướng xuống, nên tốc độ của nó giảm.
 
 ::: lean law:newton-second
-Lean phát biểu định luật 2 như một định nghĩa: một vật khối lượng $m$ tuân theo định luật này dưới hợp lực $\mathbf{F}_\text{net}(t)$ khi $\mathbf{F}_\text{net}(t) = m\mathbf{a}(t)$ tại mỗi thời điểm. Ở đây $\mathbf{a}$ là đạo hàm của vận tốc, và $\mathbf{v}$ là đạo hàm của vị trí. Một định luật không phải một định lý, nên Lean không có gì để chứng minh ở đây. Lean dùng phát biểu này làm giả thiết của định luật 1 và của @prop:zero-force-motion. Các thí nghiệm, như @lab:cart-second-law, kiểm tra xem tự nhiên có tuân theo định luật này không.
+Lean phát biểu định luật 2 như một định nghĩa: một vật khối lượng $m$ tuân theo định luật này dưới hợp lực $\mathbf{F}_\text{net}(t)$ khi $\mathbf{F}_\text{net}(t) = m\mathbf{a}(t)$ tại mỗi thời điểm. Ở đây $\mathbf{a}$ là đạo hàm của vận tốc, và $\mathbf{v}$ là đạo hàm của vị trí. Một định luật không phải một định lý, nên Lean không có gì để chứng minh ở đây. Lean dùng phát biểu này làm giả thiết của định luật 1 và của @prop:zero-force-motion. Với mệnh đề này, Lean kiểm tra một chứng minh bằng định lý của Mathlib rằng một hàm có đạo hàm bằng không là hằng số. Trên một đường thẳng, Lean cũng chứng tỏ rằng một chuyển động như vậy là một hạt tự do của Physlib (ClassicalMechanics.FreeParticle). Các thí nghiệm, như @lab:cart-second-law, kiểm tra xem tự nhiên có tuân theo định luật này không.
 :::
 
 Định luật này xác định đơn vị lực từ các đơn vị khối lượng, độ dài và thời gian.
@@ -88,10 +88,6 @@ Nếu $\mathbf{F}_\text{net} = \mathbf{0}$ tại mọi thời điểm, thì $\ma
 
 ::: proof
 Từ @eq:second-law, $m\,\mathrm{d}\mathbf{v}/\mathrm{d}t = \mathbf{0}$ với $m > 0$, nên mỗi thành phần của $\mathbf{v}$ có đạo hàm bằng không và là hằng số: $\mathbf{v}(t) = \mathbf{v}_0$. Khi đó mỗi thành phần của $\mathbf{r}$ có đạo hàm không đổi $\mathbf{v}_0$, và định lý giá trị trung bình cho $\mathbf{r}(t) - \mathbf{r}_0 = \mathbf{v}_0 t$.
-:::
-
-::: lean prop:zero-force-motion
-Lean kiểm tra một chứng minh của mệnh đề này cho một vật khối lượng $m > 0$ tuân theo định luật 2 với hợp lực bằng không tại mọi thời điểm. Chứng minh đi theo chứng minh ở trên: gia tốc bằng không, nên vận tốc không đổi, và khi đó $\mathbf{r}(t) = \mathbf{r}_0 + \mathbf{v}_0 t$. Lean không tách các vectơ thành các thành phần. Nó dùng định lý của Mathlib rằng một hàm có đạo hàm bằng không là hằng số, một dạng của định lý giá trị trung bình. Trên một đường thẳng, Lean cũng chứng tỏ rằng một chuyển động như vậy là một hạt tự do của Physlib (ClassicalMechanics.FreeParticle), tuân theo định luật 2 của Physlib khi không có lực.
 :::
 
 Mệnh đề này không biến định luật 1 thành một trường hợp riêng của định luật 2. Định luật 2 chỉ đúng trong các hệ quy chiếu quán tính, và chính định luật 1 cho ta biết đó là những hệ nào.

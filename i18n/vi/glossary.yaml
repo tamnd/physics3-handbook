@@ -310,6 +310,36 @@ entries:
     home: M1
     source: GDPT 2018
     note: of a fluid on a moving body
+  - en: interaction pair
+    vi: cặp lực tương tác
+    home: M1
+    source: university textbooks
+    note: the two forces of the third law, one on each of the two bodies
+  - en: partner of a force
+    vi: lực cùng cặp với
+    home: M1
+    source: university textbooks
+    note: the other force of the interaction pair, as in "lực cùng cặp với trọng lượng"
+  - en: rider
+    vi: gia trọng
+    home: M1
+    source: university textbooks
+    note: a small added mass that sits on one body of an Atwood machine
+  - en: drag area
+    vi: diện tích cản
+    home: M1
+    source: university textbooks
+    note: the product C_D A of the drag coefficient and the frontal area
+  - en: midpoint method
+    vi: phương pháp điểm giữa
+    home: M1
+    source: university textbooks
+    note: a step of a numerical solution that uses the rate at the middle of the step
+  - en: sensor offset
+    vi: độ lệch cảm biến
+    home: M1
+    source: university textbooks
+    note: the reading of a sensor when the true value is zero; độ lệch của cảm biến in full
   # M1, conservation laws
   - en: momentum
     vi: động lượng
