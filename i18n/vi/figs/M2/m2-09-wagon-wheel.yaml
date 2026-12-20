@@ -1,0 +1,5 @@
+# The labels of figs/M2/m2-09-wagon-wheel.py in Vietnamese.
+'$\text{frame 1}$': '$\text{khung 1}$'
+'$\text{frame 2}$': '$\text{khung 2}$'
+'$\text{frame 3}$': '$\text{khung 3}$'
+'Three frames of a wheel with four spokes, one spoke drawn in colour. From frame to frame the coloured spoke turns 80 degrees counterclockwise. In frames 2 and 3 a grey copy of the first spokes is drawn, and a short arrow shows that the nearest spoke sits 10 and then 20 degrees clockwise of a first spoke, so the wheel seems to turn backward by 10 degrees a frame.': 'Ba khung hình của một bánh xe có bốn nan hoa, một nan được vẽ màu. Từ khung này sang khung kia nan màu quay 80 độ ngược chiều kim đồng hồ. Trong các khung 2 và 3 có vẽ một bản sao màu xám của các nan ban đầu, và một mũi tên ngắn cho thấy nan gần nhất nằm lệch 10 rồi 20 độ theo chiều kim đồng hồ so với một nan ban đầu, nên bánh xe có vẻ quay ngược 10 độ mỗi khung.'

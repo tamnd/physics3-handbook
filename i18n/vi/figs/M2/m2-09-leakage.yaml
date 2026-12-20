@@ -1,0 +1,7 @@
+# The labels of figs/M2/m2-09-leakage.py in Vietnamese.
+'$\text{level}\;(\mathrm{dB})$': '$\text{mức}\;(\mathrm{dB})$'
+'(a)~on a bin': '(a)~đúng một ô'
+'$\text{no window}$': '$\text{không cửa sổ}$'
+'$\text{Hann}$': '$\text{Hann}$'
+'(b)~between two bins': '(b)~giữa hai ô'
+'Two plots of level in decibels from minus 100 to 0 against frequency from 80 to 120 hertz, one dot for each bin. (a) A tone on a bin: one dot at 0 decibels at 100 hertz, all others below the bottom. (b) A tone half way between two bins. With no window, the dots fall slowly from about minus 4 decibels at the peak to about minus 35 decibels 20 bins away. With the Hann window, the dots fall fast, below minus 80 decibels 20 bins away.': 'Hai đồ thị của mức tính bằng đềxiben, từ âm 100 đến 0, theo tần số từ 80 đến 120 héc, mỗi ô một chấm. (a) Một âm đúng trên một ô: một chấm ở 0 đềxiben tại 100 héc, mọi chấm khác ở dưới đáy. (b) Một âm ở giữa hai ô. Không có cửa sổ, các chấm giảm chậm từ khoảng âm 4 đềxiben ở đỉnh tới khoảng âm 35 đềxiben ở cách 20 ô. Với cửa sổ Hann, các chấm giảm nhanh, xuống dưới âm 80 đềxiben ở cách 20 ô.'

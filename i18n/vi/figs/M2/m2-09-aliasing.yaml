@@ -1,0 +1,5 @@
+# The labels of figs/M2/m2-09-aliasing.py in Vietnamese.
+'(a)~one set of samples': '(a)~một bộ mẫu'
+'$f_{\text{seen}}\;(\mathrm{Hz})$': '$f_{\text{thấy}}\;(\mathrm{Hz})$'
+'(b)~the frequency seen': '(b)~tần số thấy được'
+'(a) A fast wave of 300 hertz and a slow wave of 100 hertz over 20 milliseconds. Dots taken 400 times a second lie on both waves, so the samples cannot tell them apart. (b) The frequency seen against the true frequency from 0 to 800 hertz: a zigzag that rises from 0 to 200 hertz, falls back to 0 at 400 hertz, rises again to 200 at 600 and falls to 0 at 800. Dots from the simulation lie on the zigzag. A dashed line marks the Nyquist frequency of 200 hertz.': '(a) Một sóng nhanh 300 héc và một sóng chậm 100 héc trong 20 mili giây. Các chấm lấy 400 lần mỗi giây nằm trên cả hai sóng, nên các mẫu không phân biệt được hai sóng. (b) Tần số thấy được theo tần số thật từ 0 đến 800 héc: một đường gấp khúc tăng từ 0 lên 200 héc, giảm về 0 tại 400 héc, lại tăng lên 200 tại 600 và giảm về 0 tại 800. Các chấm từ mô phỏng nằm trên đường gấp khúc. Một đường nét đứt đánh dấu tần số Nyquist 200 héc.'

@@ -1,0 +1,9 @@
+key: fant1960
+type: book
+authors: [Gunnar Fant]
+title: Acoustic Theory of Speech Production
+publisher: Mouton
+address: The Hague
+year: 1960
+open: false
+note: The source and filter model of speech, in which the spectrum of a vowel is the spectrum of the pulses of the vocal folds times the gain of the vocal tract, with its formants. M2 Chapter 9 uses it for the voice.

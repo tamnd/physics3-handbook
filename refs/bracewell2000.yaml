@@ -1,0 +1,11 @@
+key: bracewell2000
+type: book
+authors: [Ronald N. Bracewell]
+title: The Fourier Transform and Its Applications
+edition: 3
+publisher: McGraw-Hill
+address: Boston
+year: 2000
+isbn: 0-07-303938-1
+open: false
+note: The transform of the rectangle, the Gaussian and the decaying exponential, the theorem of Rayleigh and Plancherel, and sampling. M2 Chapter 9 uses it for the transform pairs.

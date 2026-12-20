@@ -1,0 +1,4 @@
+# The labels of figs/M2/m2-09-pulse-train.py in Vietnamese.
+'(a)~the pulses': '(a)~các xung'
+'(b)~the spectrum, $T c_n$': '(b)~phổ, $T c_n$'
+'Three rows. On the left, a train of rectangular pulses of the same width, with the pulses 2, 4 and 8 widths apart from the top row to the bottom row. On the right, the spectrum of each train as bars under the same dashed curve, which has its peak at zero frequency and its first zeros at plus and minus one over the width. From row to row the bars come twice as close together, and in the last row they almost fill the curve.': 'Ba hàng. Bên trái, một chuỗi xung chữ nhật cùng độ rộng, các xung cách nhau 2, 4 và 8 lần độ rộng từ hàng trên xuống hàng dưới. Bên phải, phổ của mỗi chuỗi là các cột dưới cùng một đường cong nét đứt, có đỉnh tại tần số không và các điểm không đầu tiên tại cộng và trừ một chia cho độ rộng. Từ hàng này sang hàng kia các cột sát nhau gấp đôi, và ở hàng cuối chúng gần như lấp đầy đường cong.'

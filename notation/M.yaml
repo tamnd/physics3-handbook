@@ -630,6 +630,91 @@ symbols:
     concept: ""
     volume: M2/08-standing-waves
     local: true
+  # M2 Oscillations and Waves, chapter 9
+  - latex: c_n
+    macro: ""
+    meaning: complex Fourier coefficient of the harmonic n
+    concept: complex-fourier-series
+    volume: M2/09-fourier-analysis
+    local: false
+  - latex: \omega_1
+    macro: ""
+    meaning: angular frequency of the fundamental of a periodic signal, 2 pi/T
+    concept: complex-fourier-series
+    volume: M2/09-fourier-analysis
+    local: false
+  - latex: X(f)
+    macro: ""
+    meaning: Fourier transform of the signal x(t)
+    concept: fourier-transform
+    volume: M2/09-fourier-analysis
+    local: false
+  - latex: X_j
+    macro: ""
+    meaning: discrete Fourier transform of N samples at the bin j
+    concept: discrete-fourier-transform
+    volume: M2/09-fourier-analysis
+    local: false
+  - latex: f_\mathrm{s}
+    macro: ""
+    meaning: sample rate
+    concept: sample-rate
+    volume: M2/09-fourier-analysis
+    local: false
+  - latex: \Delta t
+    macro: ""
+    meaning: time between two samples, 1/f_s
+    concept: sample-rate
+    volume: M2/09-fourier-analysis
+    local: false
+  - latex: \sigma_t
+    macro: ""
+    meaning: rms duration of a signal, the standard deviation of t with the weight |x|^2
+    concept: time-frequency-uncertainty
+    volume: M2/09-fourier-analysis
+    local: true
+  - latex: \sigma_f
+    macro: ""
+    meaning: rms bandwidth of a signal, the standard deviation of f with the weight |X|^2
+    concept: time-frequency-uncertainty
+    volume: M2/09-fourier-analysis
+    local: true
+  - latex: t_w
+    macro: ""
+    meaning: full duration of a burst or a window
+    concept: ""
+    volume: M2/09-fourier-analysis
+    local: true
+  - latex: f_w
+    macro: ""
+    meaning: full width of the peak of a spectrum
+    concept: ""
+    volume: M2/09-fourier-analysis
+    local: true
+  - latex: t_0
+    macro: ""
+    meaning: width of a Gaussian pulse
+    concept: ""
+    volume: M2/09-fourier-analysis
+    local: true
+  - latex: \delta f
+    macro: ""
+    meaning: bin width of a discrete Fourier transform, 1/(N Delta t)
+    concept: discrete-fourier-transform
+    volume: M2/09-fourier-analysis
+    local: true
+  - latex: N
+    macro: ""
+    meaning: number of samples
+    concept: discrete-fourier-transform
+    volume: M2/09-fourier-analysis
+    local: true
+  - latex: w_n
+    macro: ""
+    meaning: window applied to the sample n
+    concept: spectral-leakage
+    volume: M2/09-fourier-analysis
+    local: true
   - latex: t_j
     macro: ""
     meaning: the time (2j - 1)/(4f) in which sound crosses 2j - 1 quarter wavelengths

@@ -1,0 +1,2 @@
+# The labels of figs/M2/m2-09-sampling.py in Vietnamese.
+'A smooth wavy curve over a record, and 16 dots on it at equal steps in time. Vertical lines join each dot to the axis. The step between two dots is marked Delta t, and the length of the whole record, 16 steps, is marked N Delta t.': 'Một đường cong lượn sóng trơn trên một bản ghi, và 16 chấm trên đó cách đều nhau theo thời gian. Các đường thẳng đứng nối mỗi chấm với trục. Bước giữa hai chấm được ghi là Delta t, và độ dài của cả bản ghi, 16 bước, được ghi là N Delta t.'

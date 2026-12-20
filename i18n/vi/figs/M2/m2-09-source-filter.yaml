@@ -1,0 +1,6 @@
+# The labels of figs/M2/m2-09-source-filter.py in Vietnamese.
+'$\text{level}\;(\mathrm{dB})$': '$\text{mức}\;(\mathrm{dB})$'
+'(a)~the source': '(a)~nguồn'
+'(b)~the filter': '(b)~bộ lọc'
+'(c)~the sound': '(c)~âm phát ra'
+'Three plots of level in decibels against frequency from 0 to 4 kilohertz. (a) The source: lines every 120 hertz whose heights fall slowly with frequency. (b) The filter: a smooth curve with three humps, at about 0.7, 1.1 and 2.4 kilohertz. (c) The sound: lines every 120 hertz again, now tallest near the three humps, with the humps drawn dashed over them.': 'Ba đồ thị của mức tính bằng đềxiben theo tần số từ 0 đến 4 kilôhéc. (a) Nguồn: các vạch cách nhau 120 héc có chiều cao giảm chậm theo tần số. (b) Bộ lọc: một đường cong trơn có ba bướu, ở khoảng 0,7, 1,1 và 2,4 kilôhéc. (c) Âm phát ra: lại các vạch cách nhau 120 héc, giờ cao nhất gần ba bướu, với các bướu vẽ nét đứt bên trên.'

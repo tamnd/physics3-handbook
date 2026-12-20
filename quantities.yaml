@@ -1147,6 +1147,68 @@
   unit: rad
   home: M2/08-standing-waves
 
+# Chapter 9, Fourier analysis of signals
+- symbol: x
+  name: signal, taken as a pure number
+  dim: 1
+  unit: 1
+  home: M2/09-fourier-analysis
+- symbol: c_n
+  name: complex Fourier coefficient of the harmonic n
+  dim: 1
+  unit: 1
+  home: M2/09-fourier-analysis
+- symbol: X
+  name: Fourier transform of a signal
+  dim: T
+  unit: s
+  home: M2/09-fourier-analysis
+- symbol: X_j
+  name: discrete Fourier transform at the bin j
+  dim: 1
+  unit: 1
+  home: M2/09-fourier-analysis
+- symbol: A
+  name: amplitude of a signal
+  dim: 1
+  unit: 1
+  home: M2/09-fourier-analysis
+- symbol: E
+  name: energy of a signal, the integral of its square over time
+  dim: T
+  unit: s
+  home: M2/09-fourier-analysis
+- symbol: \sigma_t
+  name: root mean square duration of a signal
+  dim: T
+  unit: s
+  home: M2/09-fourier-analysis
+- symbol: \sigma_f
+  name: root mean square bandwidth of a signal
+  dim: T^-1
+  unit: Hz
+  home: M2/09-fourier-analysis
+- symbol: N
+  name: number of samples of a record
+  dim: 1
+  unit: 1
+  home: M2/09-fourier-analysis
+- symbol: w_n
+  name: weight of the sample n in a window
+  dim: 1
+  unit: 1
+  home: M2/09-fourier-analysis
+- symbol: m
+  name: whole number (an index)
+  dim: 1
+  unit: 1
+  home: M2/09-fourier-analysis
+- symbol: j
+  name: whole number (an index)
+  dim: 1
+  unit: 1
+  home: M2/09-fourier-analysis
+
 # Chapter 10, Dispersion
 - symbol: k
   name: wave number

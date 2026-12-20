@@ -1,0 +1,4 @@
+# The labels of figs/M2/m2-09-predict.py in Vietnamese.
+'$(a)~4\ \text{cycles}$': '$(a)~4\ \text{chu kì}$'
+'$(b)~40\ \text{cycles}$': '$(b)~40\ \text{chu kì}$'
+'Two short sounds drawn on the same time axis, from 0 to 100 milliseconds. (a) A burst of four cycles of a tone, about 9 milliseconds long, at the start of the axis. (b) A burst of forty cycles of the same tone, about 91 milliseconds long, that fills most of the axis.': 'Hai âm ngắn vẽ trên cùng một trục thời gian, từ 0 đến 100 mili giây. (a) Một đoạn âm bốn chu kì của một âm, dài khoảng 9 mili giây, ở đầu trục. (b) Một đoạn âm bốn mươi chu kì của cùng âm đó, dài khoảng 91 mili giây, chiếm gần hết trục.'
