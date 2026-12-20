@@ -695,6 +695,21 @@
   dim: L T^-1
   unit: m/s
   home: M2/02-damping
+- symbol: B
+  name: coefficient of quadratic drag, \tfrac12 C_\mathrm{D}\rho S
+  dim: M L^-1
+  unit: kg/m
+  home: M2/02-damping
+- symbol: S
+  name: area of a body seen along its motion
+  dim: L^2
+  unit: m^2
+  home: M2/02-damping
+- symbol: \kappa
+  name: constant of the envelope under quadratic drag
+  dim: L^-1 T^-1
+  unit: 1/(m s)
+  home: M2/02-damping
 - symbol: \varphi
   name: phase constant
   dim: 1

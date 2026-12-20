@@ -1,0 +1,6 @@
+# The labels of figs/M2/m2-02-lab-air.py in Vietnamese.
+'$\text{slope } {-\gamma/2}$': '$\text{hệ số góc } {-\gamma/2}$'
+'(a)~$\ln A$ and the line': '(a)~$\ln A$ và đường thẳng'
+'$\text{residual} \times 1000$': '$\text{phần dư} \times 1000$'
+'(b)~the residuals': '(b)~các phần dư'
+'Simulated readings. (a) A graph of the natural logarithm of the amplitude in millimetres, from 4.4 to 5.1, against time in seconds, from 0 to 210. The 101 dots lie close to a falling straight line, from about 5.0 at the start to about 4.5 at 200 seconds. (b) A graph of the residuals in thousandths, from minus 40 to 40, against the same time. Small dots scatter about zero. Larger dots, the means of ten swings, lie above zero at the start and at the end and below zero in the middle, so they form a shallow bow.': 'Số đo mô phỏng. (a) Đồ thị lôga tự nhiên của biên độ theo milimét, từ 4,4 đến 5,1, theo thời gian theo giây, từ 0 đến 210. 101 chấm nằm sát một đường thẳng đi xuống, từ khoảng 5,0 lúc đầu tới khoảng 4,5 ở 200 giây. (b) Đồ thị các phần dư theo phần nghìn, từ âm 40 đến 40, theo cùng thời gian đó. Các chấm nhỏ tản mát quanh 0. Các chấm lớn hơn, là trung bình của mười lần đưa, nằm trên 0 ở đầu và ở cuối và dưới 0 ở giữa, nên chúng tạo thành một đường võng nông.'

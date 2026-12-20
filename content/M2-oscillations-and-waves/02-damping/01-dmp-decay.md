@@ -12,7 +12,7 @@ Watch a swing after the last push, and note the amplitude of each swing, the lar
 The amplitude of a swing that keeps the same fraction, 0.933, of its amplitude in each swing, computed from that rule. (a) The amplitude $A_n$ of swing $n$, as a fraction of the first: it halves every 10 swings. (b) The same points on a logarithmic scale lie on a straight line.
 :::
 
-A quantity that falls by the same fraction in each equal step of time falls exponentially, as the charge of a capacitor or the number of nuclei of a radioactive sample does. On a logarithmic scale an exponential is a straight line, @fig:dmp-swing-peaks(b). So the first test of a record of a decay is to plot the logarithm of the amplitude against time. A straight line says that the oscillator loses a fixed fraction of its amplitude in each swing. A curve that bends says that it does not, and a later section of this chapter looks at the forces that make it bend.
+A quantity that falls by the same fraction in each equal step of time falls exponentially, as the charge of a capacitor or the number of nuclei of a radioactive sample does. On a logarithmic scale an exponential is a straight line, @fig:dmp-swing-peaks(b). So the first test of a record of a decay is to plot the logarithm of the amplitude against time. A straight line says that the oscillator loses a fixed fraction of its amplitude in each swing. A curve that bends says that it does not, and @sec:dmp-friction-laws looks at the forces that make it bend.
 
 ## Which force takes the energy?
 
@@ -22,7 +22,7 @@ So the drag of air on a swinging body is seldom linear in the speed. Still, in t
 $$ F = -bv , $$ {#eq:dmp-linear-drag}
 for three reasons. First, several real losses do follow it. A body that moves slowly in oil or honey feels linear drag. A copper plate that moves past a magnet feels a braking force proportional to its speed at low speed, from the currents that the motion drives in it. A resistor in a circuit takes energy at a rate set by the square of the current, as linear drag does with the square of the speed. E1, Chapter 11, uses this chapter for that reason. The shock absorber of a car is built to give a force that grows about linearly with the speed of its piston [@slaski2011]. Second, a force that is linear in $v$ keeps the equation of motion linear, and we can solve it exactly. Third, many weak losses of other kinds, such as the internal friction of a string, act on average like a linear drag over each cycle, as @sec:dmp-energy-q shows.
 
-The model has a test that you can carry out. Linear damping makes the amplitude fall by the same fraction in each swing, as in @fig:dmp-swing-peaks. Friction at a pivot and quadratic drag do not, and the lab of this chapter uses this difference to tell them apart in a real pendulum.
+The model has a test that you can carry out. Linear damping makes the amplitude fall by the same fraction in each swing, as in @fig:dmp-swing-peaks. Friction at a pivot and quadratic drag do not, and @lab:dmp-pendulum-decay uses this difference to tell them apart in a real pendulum.
 
 ::: check chk:dmp-decay
 1. A swing keeps 0.90 of its amplitude in each swing. What fraction of the first amplitude is left after 5 swings?

@@ -1,0 +1,5 @@
+# The labels of figs/M2/m2-02-exr-which-law.py in Vietnamese.
+'$\text{record 1}$': '$\text{bản ghi 1}$'
+'$\text{record 2}$': '$\text{bản ghi 2}$'
+'$\text{record 3}$': '$\text{bản ghi 3}$'
+'A graph of amplitude in millimetres, from 0 to 100, against time in seconds, from 0 to 40. Three sets of five dots, joined by thin lines, all start at 100 millimetres. Record 1 falls in a straight line to 20 at 40 seconds. Record 2 falls fast at first and then slowly, to 33 at 40 seconds. Record 3 falls between them, to 24 at 40 seconds.': 'Đồ thị biên độ theo milimét, từ 0 đến 100, theo thời gian theo giây, từ 0 đến 40. Ba bộ, mỗi bộ năm chấm, nối với nhau bằng các đường mảnh, đều bắt đầu tại 100 milimét. Bản ghi 1 giảm theo một đường thẳng tới 20 ở 40 giây. Bản ghi 2 lúc đầu giảm nhanh rồi chậm dần, tới 33 ở 40 giây. Bản ghi 3 giảm ở giữa hai bản ghi kia, tới 24 ở 40 giây.'

@@ -1,7 +1,7 @@
 ---
 title: Sự tắt dần
 source: content/M2-oscillations-and-waves/02-damping/index.md
-source_hash: "bf64d827"
+source_hash: "5e38838f"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Ba dao động tắt dần, trên cùng một trục thời gian dài 20 s. Mộ
 
 Câu hỏi của chương này là: vì sao một chiếc xích đu dừng lại, và làm sao một con số có thể cho biết nó dừng nhanh đến đâu?
 
-Trong @sec:dmp-decay, ta xem bản ghi của một chiếc xích đu đang tắt dần và các lực cản của M1, Chương 4, là những lực lấy năng lượng của nó. Trong @sec:dmp-equation, ta thêm một lực cản tỉ lệ với vận tốc vào dao động tử của Chương 1 và giải phương trình mới bằng một hàm mũ có số mũ phức. Trong @sec:dmp-regimes, ta tìm ra ba kiểu chuyển động: một sự tắt dần chậm với nhiều lần dao động, một sự trở về từ từ không dao động lần nào, và ranh giới giữa hai kiểu đó. Ta thấy vì sao bộ đóng cửa tự động và hệ thống treo của ô tô được chỉnh gần ranh giới đó. Trong @sec:dmp-energy-q, ta theo dõi năng lượng và tìm ra con số mà câu hỏi đòi hỏi, hệ số phẩm chất $Q$. Nó đếm số lần dao động mà một dao động tử thực hiện trước khi mất phần lớn năng lượng, từ dưới 1 với bộ đóng cửa tới vài tỉ với các gương của một máy dò sóng hấp dẫn.
+Trong @sec:dmp-decay, ta xem bản ghi của một chiếc xích đu đang tắt dần và các lực cản của M1, Chương 4, là những lực lấy năng lượng của nó. Trong @sec:dmp-equation, ta thêm một lực cản tỉ lệ với vận tốc vào dao động tử của Chương 1 và giải phương trình mới bằng một hàm mũ có số mũ phức. Trong @sec:dmp-regimes, ta tìm ra ba kiểu chuyển động: một sự tắt dần chậm với nhiều lần dao động, một sự trở về từ từ không dao động lần nào, và ranh giới giữa hai kiểu đó. Ta thấy vì sao bộ đóng cửa tự động và hệ thống treo của ô tô được chỉnh gần ranh giới đó. Trong @sec:dmp-energy-q, ta theo dõi năng lượng và tìm ra con số mà câu hỏi đòi hỏi, hệ số phẩm chất $Q$. Nó đếm số lần dao động mà một dao động tử thực hiện trước khi mất phần lớn năng lượng, từ dưới 1 với bộ đóng cửa tới vài tỉ với các gương của một máy dò sóng hấp dẫn. Trong @sec:dmp-friction-laws, ta chuyển sang ma sát khô và lực cản bậc hai, là những lực không lấy cùng một tỉ lệ trong mỗi lần đưa, và tìm cách dùng hình dạng của một bản ghi tắt dần để gọi tên lực. Trong @sec:dmp-decay-lab, một chai cát dao động trong không khí và trong nước, và các bản ghi tắt dần của nó cho thấy cả hai định luật. @sec:dmp-misconceptions gom lại năm quan niệm sai về sự tắt dần.
 
 ## Mục tiêu
 
@@ -23,6 +23,8 @@ Trong @sec:dmp-decay, ta xem bản ghi của một chiếc xích đu đang tắt
 - Chọn độ tắt dần cho một bộ đóng cửa hay một đồng hồ đo, và giải thích lựa chọn đó.
 - Tìm năng lượng mất đi trong mỗi chu kì, và liên hệ nó với $Q$.
 - Dùng giảm lượng lôga để đọc $\gamma$ và $Q$ từ các cực đại của một bản ghi.
+- Phân biệt lực cản bậc nhất, ma sát khô và lực cản bậc hai từ hình dạng của một bản ghi tắt dần, và tìm hằng số của mỗi loại.
+- Đo sự tắt dần của một con lắc trong không khí và trong nước, và tìm $Q$ và hệ số cản của nó.
 
 ## Kiến thức cần có
 
@@ -46,3 +48,4 @@ Trước khi đọc tiếp, hãy viết ra câu trả lời của bạn. Bạn s
 1. Bạn thêm lực cản cho một vật gắn lò xo, mỗi lúc một nhiều hơn. Nó có trở về vị trí cân bằng mỗi lúc một nhanh hơn không, hay có một độ tắt dần tốt nhất?
 2. Một chiếc xích đu mất một phần tư năng lượng trong mỗi lần đưa. Nó có mất một phần tư biên độ trong mỗi lần đưa không?
 3. Sự tắt dần làm các dao động nhỏ đi. Nó có làm chúng chậm đi không, và chậm đi bao nhiêu?
+4. Một vật gắn lò xo trượt trên một mặt bàn có ma sát. Nó có dao động mãi với những lần đưa mỗi lúc một nhỏ hơn không, hay nó dừng lại?

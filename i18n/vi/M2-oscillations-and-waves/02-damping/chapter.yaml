@@ -1,11 +1,11 @@
 title: Sự tắt dần
-budget: 24
-concepts: [damping, damped-oscillator, damping-rate, envelope, underdamped-motion, critical-damping, overdamped-motion, quality-factor, logarithmic-decrement]
-figures: [m2-02-car-model, m2-02-dashpot-fbd, m2-02-door-closer, m2-02-energy-log, m2-02-exr-bounce, m2-02-exr-cross, m2-02-exr-roots, m2-02-exr-trace, m2-02-guitar-decay, m2-02-log-decrement, m2-02-opening, m2-02-phase-plane, m2-02-q-family, m2-02-q-scale, m2-02-q-slice, m2-02-regimes, m2-02-return-time, m2-02-root-locus, m2-02-swing-peaks, m2-02-underdamped]
-sims: []
-data: []
-sources: [french1971waves, rayleigh1877, ling2016, friedt2007, cumming2020, aune2000, slaski2011]
+budget: 40
+concepts: [damping, damped-oscillator, damping-rate, envelope, underdamped-motion, critical-damping, overdamped-motion, quality-factor, logarithmic-decrement, dry-friction, dead-zone, added-mass]
+figures: [m2-02-car-model, m2-02-coulomb, m2-02-dashpot-fbd, m2-02-door-closer, m2-02-energy-log, m2-02-exr-bounce, m2-02-exr-coulomb, m2-02-exr-cross, m2-02-exr-lab-mixed, m2-02-exr-roots, m2-02-exr-trace, m2-02-exr-which-law, m2-02-friction-kinds, m2-02-friction-tests, m2-02-guitar-decay, m2-02-lab-air, m2-02-lab-setup, m2-02-lab-traces, m2-02-lab-water, m2-02-log-decrement, m2-02-opening, m2-02-phase-plane, m2-02-q-family, m2-02-q-scale, m2-02-q-slice, m2-02-regimes, m2-02-return-time, m2-02-root-locus, m2-02-swing-peaks, m2-02-underdamped]
+sims: [damped]
+data: [dmp-pendulum-decay]
+sources: [french1971waves, rayleigh1877, ling2016, friedt2007, cumming2020, aune2000, slaski2011, marchewka2004, lelas2025, nelson1986]
 source: content/M2-oscillations-and-waves/02-damping/chapter.yaml
-source_hash: "9610eb49"
+source_hash: "25924d03"
 translator: agent
 reviewed_by: ""

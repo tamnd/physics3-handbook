@@ -10,7 +10,7 @@ Push a child on a swing and then stop pushing. The swing goes on for a minute or
 
 The question of this chapter is: why does a swing stop, and how can one number say how fast?
 
-In @sec:dmp-decay we look at the record of a swing that dies away and at the drag forces of M1, Chapter 4, which take its energy. In @sec:dmp-equation we add a drag force proportional to the velocity to the oscillator of Chapter 1 and solve the new equation with an exponential of a complex exponent. In @sec:dmp-regimes we find three kinds of motion: a slow decay with many swings, a creep with none, and the border between them. We see why a door closer and a car suspension are tuned near that border. In @sec:dmp-energy-q we follow the energy and find the number that the question asks for, the quality factor $Q$. It counts the swings that an oscillator makes before it loses most of its energy, from below 1 for a door closer to some billions for the mirrors of a gravitational wave detector.
+In @sec:dmp-decay we look at the record of a swing that dies away and at the drag forces of M1, Chapter 4, which take its energy. In @sec:dmp-equation we add a drag force proportional to the velocity to the oscillator of Chapter 1 and solve the new equation with an exponential of a complex exponent. In @sec:dmp-regimes we find three kinds of motion: a slow decay with many swings, a creep with none, and the border between them. We see why a door closer and a car suspension are tuned near that border. In @sec:dmp-energy-q we follow the energy and find the number that the question asks for, the quality factor $Q$. It counts the swings that an oscillator makes before it loses most of its energy, from below 1 for a door closer to some billions for the mirrors of a gravitational wave detector. In @sec:dmp-friction-laws we turn to dry friction and quadratic drag, which do not take the same fraction in each swing, and find how the shape of a decay names the force. In @sec:dmp-decay-lab a bottle of sand swings in air and in water, and its decays show both laws. @sec:dmp-misconceptions collects five wrong ideas about damping.
 
 ## Goals
 
@@ -19,6 +19,8 @@ In @sec:dmp-decay we look at the record of a swing that dies away and at the dra
 - Choose the damping of a door closer or a meter, and explain the choice.
 - Find the energy lost in each cycle, and relate it to $Q$.
 - Use the logarithmic decrement to read $\gamma$ and $Q$ from the maxima of a trace.
+- Tell linear drag, dry friction and quadratic drag apart from the shape of a decay, and find the constant of each.
+- Measure the decay of a pendulum in air and in water, and find its $Q$ and its drag coefficient.
 
 ## Prerequisites
 
@@ -42,3 +44,4 @@ Before you read on, write down your answers. You check them in the chapter.
 1. You add more and more damping to a mass on a spring. Does it come back to rest faster and faster, or is there a best amount of damping?
 2. A swing loses a quarter of its energy in each swing. Does it lose a quarter of its amplitude in each swing too?
 3. Damping makes the swings smaller. Does it also make them slower, and by how much?
+4. A block on a spring slides on a table with friction. Does it swing forever with smaller and smaller swings, or does it stop?

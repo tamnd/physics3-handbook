@@ -409,6 +409,21 @@ symbols:
     concept: logarithmic-decrement
     volume: M2/02-damping
     local: false
+  - latex: x_\mathrm{f}
+    macro: ""
+    meaning: the half width of the dead zone of dry friction
+    volume: M2/02-damping
+    local: true
+  - latex: \kappa
+    macro: ""
+    meaning: the constant of the envelope under quadratic drag
+    volume: M2/02-damping
+    local: true
+  - latex: m_\mathrm{a}
+    macro: ""
+    meaning: the added mass of a body in a fluid
+    volume: M2/02-damping
+    local: false
   # M2 Oscillations and Waves, chapter 10
   - latex: k
     macro: ""

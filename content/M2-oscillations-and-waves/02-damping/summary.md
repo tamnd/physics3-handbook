@@ -15,6 +15,10 @@ title: Summary
 - The quality factor is $Q = \omega_0/\gamma = \omega_0\tau$. In $Q$ cycles the amplitude falls to $e^{-\pi} = 4.3\,\%$. For weak damping $Q \approx 2\pi E/\Delta E$, where $\Delta E$ is the energy lost in one cycle, good to about $\pi/Q$.
 - The logarithmic decrement is $\Lambda = \ln(x_n/x_{n+1}) = \gamma T_\mathrm{d}/2 \approx \pi/Q$. A straight-line fit of $\ln x_n$ against $n$ gives it from a whole trace.
 - $Q$ ranges from 0.5 for a door closer and 1.7 for a car to $10^4$ for a quartz fork in vacuum. It reaches $2 \times 10^9$ for the fibres of a LIGO mirror and $5 \times 10^9$ for a superconducting cavity. It belongs to the whole oscillator, not only to its material.
+- Dry friction of constant size $F_\mathrm{f}$ takes the same amount, $2F_\mathrm{f}/k$, off each turning point. The envelope is a straight line, the period does not change, and the motion stops in the dead zone $|x| \le x_\mathrm{f} = F_\mathrm{f}/k$ after a finite number of swings.
+- Quadratic drag $-B\dot{x}|\dot{x}|$ takes $\tfrac83 B\omega_0^2A^3$ in a cycle. Then $\mathrm{d}A/\mathrm{d}t = -\kappa A^2$ with $\kappa = 4B\omega_0/3\pi m$, and $1/A = 1/A_0 + \kappa t$: each halving of the amplitude takes twice as long as the one before.
+- A loss per cycle that grows as $A^p$ gives $Q \propto A^{2-p}$. Only linear drag has a $Q$ that does not depend on the amplitude. A straight line on a plot of $A$, $\ln A$ or $1/A$ against time names the force: dry friction, linear drag or quadratic drag.
+- In the lab, simulated readings of a bottle of sand on a thread give $Q \approx 620$ in air, with a small quadratic part that the residuals reveal. In water $1/A$ is straight, and the slope gives $C_\mathrm{D} \approx 1.3$. The period in water is 1.8 times longer, from the buoyancy and the added mass of the water.
 
 ## Symbols
 
@@ -27,3 +31,6 @@ title: Summary
 | $\tau$ | the decay time of the energy of an oscillator | @sec:dmp-energy-q |
 | $Q$ | the quality factor of an oscillator | @sec:dmp-energy-q |
 | $\Lambda$ | the logarithmic decrement | @sec:dmp-energy-q |
+| $x_\mathrm{f}$ | the half width of the dead zone of dry friction, $F_\mathrm{f}/k$ | @sec:dmp-friction-laws |
+| $\kappa$ | the constant of the envelope under quadratic drag | @sec:dmp-friction-laws |
+| $m_\mathrm{a}$ | the added mass of a body in a fluid | @sec:dmp-decay-lab |
