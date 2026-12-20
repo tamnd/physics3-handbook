@@ -47,7 +47,7 @@ title: Solutions
 :::
 
 ::: answer chk:satellites
-1. The period is $T = 86\,400\ \mathrm{s}/16 = 5400\ \mathrm{s}$. The third law gives $a = (GM_\oplus T^2/4\pi^2)^{1/3} = 6653\ \mathrm{km}$, so the height is $6653\ \mathrm{km} - 6378\ \mathrm{km} = 274\ \mathrm{km}$ above the equator.
+1. The period is $T = 86\,400\ \mathrm{s}/16 = 5400\ \mathrm{s}$. The third law gives $a = (GM_\oplus T^2/4\pi^2)^{1/3} = 6653\ \mathrm{km}$, so the height is $6653\ \mathrm{km} - 6378\ \mathrm{km} = 275\ \mathrm{km}$ above the equator.
 2. The plane of every orbit passes through the centre of the Earth. A satellite above London, at $51.5^\circ$ north, would need an orbit whose plane is tilted, and it would then move north and south once in each turn. Only an orbit in the plane of the equator can keep a satellite above one point.
 3. A burn along the motion stays in the plane of the orbit, so $i$ and $\Omega$ stay the same. The burn changes $a$ and $e$, and with them the place of the periapsis $\omega$ and the anomaly of the station.
 4. An orbit with $i = 98^\circ$ reaches the latitude $180^\circ - 98^\circ = 82^\circ$, north and south. The satellite passes over every latitude from $82^\circ$ south to $82^\circ$ north, nearly the whole Earth.
@@ -64,11 +64,11 @@ As in @ex:mars-period, $T = T_\oplus (a/a_\oplus)^{3/2}$. Here $0.7233^{3/2} = 0
 :::
 
 ::: answer exr:ganymede-jupiter
-(a) $GM = 1.266 \times 10^{17}\ \mathrm{m^3/s^2}$. (b) $M = 1.896 \times 10^{27}\ \mathrm{kg}$. (c) About 318 times the mass of the Earth.
+(a) $GM = 1.2655 \times 10^{17}\ \mathrm{m^3/s^2}$. (b) $M = 1.896 \times 10^{27}\ \mathrm{kg}$. (c) About 318 times the mass of the Earth.
 :::
 
 ::: solution exr:ganymede-jupiter
-(a) In SI units $r = 1.070 \times 10^9\ \mathrm{m}$ and $T = 7.155 \times 86\,400\ \mathrm{s} = 6.182 \times 10^5\ \mathrm{s}$. Then $GM = \frac{4\pi^2 r^3}{T^2} = \frac{39.48 \times 1.225 \times 10^{27}}{3.822 \times 10^{11}} = 1.266 \times 10^{17}\ \mathrm{m^3/s^2}$. (b) $M = GM/G = 1.896 \times 10^{27}\ \mathrm{kg}$. The value from the tracking of spacecraft is $1.898 \times 10^{27}\ \mathrm{kg}$ [@horizons2026]. The gap of 0.1 percent is inside the rounding of $r$ to four digits, which enters as $r^3$. (c) $1.896 \times 10^{27}/5.972 \times 10^{24} = 317.5$.
+(a) In SI units $r = 1.070 \times 10^9\ \mathrm{m}$ and $T = 7.155 \times 86\,400\ \mathrm{s} = 6.182 \times 10^5\ \mathrm{s}$. Then $GM = \frac{4\pi^2 r^3}{T^2} = 1.2655 \times 10^{17}\ \mathrm{m^3/s^2}$. (b) $M = GM/G = 1.896 \times 10^{27}\ \mathrm{kg}$. The value from the tracking of spacecraft is $1.898 \times 10^{27}\ \mathrm{kg}$ [@horizons2026]. The gap of 0.1 percent is inside the rounding of $r$ to four digits, which enters as $r^3$. (c) $1.896 \times 10^{27}/5.972 \times 10^{24} = 317.5$.
 :::
 
 ::: answer exr:mercury-apsides
@@ -96,13 +96,13 @@ The body moves the same distance $v\,\Delta t$ in each step, so each triangle ha
 :::
 
 ::: answer exr:comet-bound
-(a) $E/m = -1.34 \times 10^7\ \mathrm{J/kg}$, so the comet is bound. (b) $1.12\ \mathrm{au}$ and $65\ \mathrm{au}$. (c) $a = 33.2\ \mathrm{au}$, $e = 0.966$ and $T = 191$ years.
+(a) $E/m = -1.335 \times 10^7\ \mathrm{J/kg}$, so the comet is bound. (b) $1.12\ \mathrm{au}$ and $65\ \mathrm{au}$. (c) $a = 33.2\ \mathrm{au}$, $e = 0.966$ and $T = 191$ years.
 :::
 
 ::: solution exr:comet-bound
-(a) $r = 2.244 \times 10^{11}\ \mathrm{m}$. The kinetic term is $\tfrac12 v^2 = 5.780 \times 10^8\ \mathrm{J/kg}$ and the potential term is $-GM_\odot/r = -5.914 \times 10^8\ \mathrm{J/kg}$. Their sum is $E/m = -1.34 \times 10^7\ \mathrm{J/kg}$. It is negative, so by @der:bound-orbit the comet does not escape. The sum is a small difference of two large terms: a speed only 1.2 percent higher makes it positive.
+(a) $r = 2.244 \times 10^{11}\ \mathrm{m}$. The kinetic term is $\tfrac12 v^2 = 5.7800 \times 10^8\ \mathrm{J/kg}$ and the potential term is $-GM_\odot/r = -5.9135 \times 10^8\ \mathrm{J/kg}$. Their sum is $E/m = -1.335 \times 10^7\ \mathrm{J/kg}$. It is negative, so by @der:bound-orbit the comet does not escape. The sum is a small difference of two large terms: a speed only 1.2 percent higher makes it positive.
 
-(b) Only the part of $\mathbf{v}$ across the radius counts for $L$: $L/m = rv\sin 60° = 6.607 \times 10^{15}\ \mathrm{m^2/s}$. Divide @eq:turning-points by $m$ and solve the quadratic in $r$. The roots are $1.674 \times 10^{11}\ \mathrm{m} = 1.12\ \mathrm{au}$ and $9.77 \times 10^{12}\ \mathrm{m} = 65.3\ \mathrm{au}$. Because $E$ is a small difference of large terms, the greatest distance carries only about two good digits.
+(b) Only the part of $\mathbf{v}$ across the radius counts for $L$: $L/m = rv\sin 60° = 6.607 \times 10^{15}\ \mathrm{m^2/s}$. Divide @eq:turning-points by $m$ and solve the quadratic in $r$. The roots are $1.673 \times 10^{11}\ \mathrm{m} = 1.12\ \mathrm{au}$ and $9.77 \times 10^{12}\ \mathrm{m} = 65.3\ \mathrm{au}$. Because $E$ is a small difference of large terms, the greatest distance carries only about two good digits.
 
 (c) $a = (r_p + r_a)/2 = 33.2\ \mathrm{au}$ and $e = (r_a - r_p)/(r_a + r_p) = 0.966$. The third law with $a$ gives $T = 33.2^{3/2} = 191$ years. The comet goes out past the orbit of Neptune, like a comet of the family of Halley (@fig:halley).
 :::
@@ -112,13 +112,13 @@ $F(r) = -L^2/(mpr^2)$: an attraction toward the focus that falls as $1/r^2$, for
 :::
 
 ::: solution exr:conic-force-law
-On the orbit $u = 1/r = (1 + e\cos\theta)/p$, so $u'' = -e\cos\theta/p$ and $u'' + u = 1/p$. The Binet equation then says $-m f/(L^2u^2) = 1/p$, so
+On the orbit $u = 1/r = (1 + e\cos\theta)/p$, so $u'' = -e\cos\theta/p$ and $u'' + u = 1/p$. The Binet equation then says $-m F/(L^2u^2) = 1/p$, so
 $$ F = -\frac{L^2u^2}{mp} = -\frac{L^2}{mp\,r^2}. $$
 The eccentricity drops out. Every conic about a focus, the circle, the ellipse, the parabola and the hyperbola, needs the same inverse square law. With $p = L^2/(GMm^2)$ from @eq:orbit, $F = -GMm/r^2$, which is gravity. Newton's Proposition 11 is this result for the ellipse [@newton1687].
 :::
 
 ::: answer exr:eccentricity-vector-satellite
-(a) $\mathbf{e} = (0.0684, -0.1370)$, so $e = 0.153$, and the periapsis is at $-63.5°$ from the $x$ axis. (b) $p = 7479\ \mathrm{km}$, $r_p = 6486\ \mathrm{km}$ and $r_a = 8831\ \mathrm{km}$. (c) No: the periapsis is only 115 km above the ground.
+(a) $\mathbf{e} = (0.0684, -0.1370)$, so $e = 0.153$, and the periapsis is at $-63.5°$ from the $x$ axis. (b) $p = 7479\ \mathrm{km}$, $r_p = 6486\ \mathrm{km}$ and $r_a = 8831\ \mathrm{km}$. (c) No: the periapsis is only 108 km above the ground.
 :::
 
 ::: solution exr:eccentricity-vector-satellite
@@ -126,7 +126,7 @@ The eccentricity drops out. Every conic about a focus, the circle, the ellipse, 
 
 (b) $p = h^2/GM_\oplus = 7479\ \mathrm{km}$. Then $r_p = p/(1 + e) = 6486\ \mathrm{km}$ and $r_a = p/(1 - e) = 8831\ \mathrm{km}$.
 
-(c) $r_p - R_\oplus = 115\ \mathrm{km}$. The satellite dips into the thick air once per orbit and loses energy there each time. Its orbit decays fast, and it comes down soon.
+(c) $r_p - R_\oplus = 108\ \mathrm{km}$. The satellite dips into the thick air once per orbit and loses energy there each time. Its orbit decays fast, and it comes down soon.
 :::
 
 ::: answer exr:hyperbola-turn
@@ -174,15 +174,15 @@ The angle in a half circle is a right angle (Thales). With $u = \sec\theta/(2R)$
 :::
 
 ::: answer exr:phobos-mars
-(a) $GM = 4.283 \times 10^{13}\ \mathrm{m^3/s^2}$ and $M = 6.418 \times 10^{23}\ \mathrm{kg}$, about 0.107 of the mass of the Earth. (b) $r = 20\,430\ \mathrm{km}$, about 6.0 radii of Mars. (c) Phobos is inside it, at 2.8 radii of Mars. It rises in the west and sets in the east.
+(a) $GM = 4.283 \times 10^{13}\ \mathrm{m^3/s^2}$ and $M = 6.417 \times 10^{23}\ \mathrm{kg}$, about 0.107 of the mass of the Earth. (b) $r = 20\,430\ \mathrm{km}$, about 6.0 radii of Mars. (c) Phobos is inside it, at 2.8 radii of Mars. It rises in the west and sets in the east.
 :::
 
 ::: solution exr:phobos-mars
-(a) @eq:kepler-third-circular gives $GM = 4\pi^2a^3/T^2 = 4\pi^2 (9.379 \times 10^6\ \mathrm{m})^3/(27\,576\ \mathrm{s})^2 = 4.283 \times 10^{13}\ \mathrm{m^3/s^2}$. Divide by $G = \const[4]{G}$ to get $M = 6.418 \times 10^{23}\ \mathrm{kg}$.
+(a) @eq:kepler-third-circular gives $GM = 4\pi^2a^3/T^2 = 4\pi^2 (9.379 \times 10^6\ \mathrm{m})^3/(27\,576\ \mathrm{s})^2 = 4.283 \times 10^{13}\ \mathrm{m^3/s^2}$. Divide by $G = \const[4]{G}$ to get $M = 6.417 \times 10^{23}\ \mathrm{kg}$.
 
 (b) A moon that stays above one point goes around once in each turn of Mars, $T = 88\,643\ \mathrm{s}$. Then $r = (GMT^2/4\pi^2)^{1/3} = 2.043 \times 10^7\ \mathrm{m} = 20\,430\ \mathrm{km}$. The radius of Mars is $3396\ \mathrm{km}$, so this is 6.0 radii of Mars.
 
-(c) Phobos is at $9379\ \mathrm{km}$, 2.8 radii of Mars, well inside that orbit. So it goes around faster than Mars turns, and it overtakes the ground below it. Seen from Mars it rises in the west and sets in the east, against the motion of the Sun and the stars. It goes around the sky once in $1/(1/27\,576 - 1/88\,643)\ \mathrm{s} = 40\,040\ \mathrm{s}$, about 11 hours.
+(c) Phobos is at $9379\ \mathrm{km}$, 2.8 radii of Mars, well inside that orbit. So it goes around faster than Mars turns, and it overtakes the ground below it. Seen from Mars it rises in the west and sets in the east, against the motion of the Sun and the stars. It goes around the sky once in $1/(1/27\,576 - 1/88\,643)\ \mathrm{s} = 40\,030\ \mathrm{s}$, about 11 hours.
 :::
 
 ::: answer exr:binary-speeds

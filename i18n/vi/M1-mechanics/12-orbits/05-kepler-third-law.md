@@ -1,7 +1,7 @@
 ---
 title: Hai vật và định luật III
 source: content/M1-mechanics/12-orbits/05-kepler-third-law.md
-source_hash: "dca642d7"
+source_hash: "575d53f7"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Hai vật với $m_1 = 2m_2$ trên các quỹ đạo có $e = 0{,}5$. (a) Trong 
 
 ## Khối tâm ở đâu {#sec:barycentre}
 
-Các nhà thiên văn gọi khối tâm của một hệ thiên thể là [khối tâm chung]{.idx} của hệ. Với Trái Đất và Mặt Trăng, tỉ số khối lượng là $m_\text{Moon}/M_\oplus = 0{,}012\,300$ [@prsa2016]. Theo @eq:two-body-positions, tâm Trái Đất cách khối tâm chung một khoảng $a\,m_\text{Moon}/M$, bằng $4671\ \mathrm{km}$ với $a = 384\,400\ \mathrm{km}$. Điểm này nằm trong lòng Trái Đất, ở ba phần tư đường từ tâm ra bề mặt. Trái Đất lắc quanh điểm này mỗi tháng một lần. Với Mặt Trời và Sao Mộc, khoảng cách đó là $1{,}07$ bán kính Mặt Trời, ngay bên ngoài bề mặt của nó. @fig:barycentre vẽ cả hai trường hợp đúng tỉ lệ.
+Các nhà thiên văn gọi khối tâm của một hệ thiên thể là [khối tâm chung]{.idx} của hệ. Với Trái Đất và Mặt Trăng, tỉ số khối lượng là $m_\text{Moon}/M_\oplus = 0{,}012\,300$ [@pitjeva2009]. Theo @eq:two-body-positions, tâm Trái Đất cách khối tâm chung một khoảng $a\,m_\text{Moon}/M$, bằng $4671\ \mathrm{km}$ với $a = 384\,400\ \mathrm{km}$. Điểm này nằm trong lòng Trái Đất, ở ba phần tư đường từ tâm ra bề mặt. Trái Đất lắc quanh điểm này mỗi tháng một lần. Với Mặt Trời và Sao Mộc, khoảng cách đó là $1{,}07$ bán kính Mặt Trời, ngay bên ngoài bề mặt của nó. @fig:barycentre vẽ cả hai trường hợp đúng tỉ lệ.
 
 ::: figure fig:barycentre {fig=m1-12-barycentre width=1.0 alt="Two panels. Left: a circle for the Earth with a cross at its centre and a small open dot about three quarters of the way to the surface: the centre of mass of the Earth and the Moon. Right: a circle for the Sun with the centre of mass of the Sun and Jupiter a little outside its edge."}
 Khối tâm chung $C$ của hai cặp, đúng tỉ lệ. (a) Trái Đất và Mặt Trăng: $C$ cách tâm Trái Đất $4671\ \mathrm{km}$, nằm bên trong Trái Đất. (b) Mặt Trời và Sao Mộc: $C$ cách tâm Mặt Trời 1,07 bán kính Mặt Trời, ngay bên ngoài bề mặt. Các đường nét đứt chỉ về phía vật nhỏ hơn, nằm xa ngoài hình vẽ.
@@ -63,7 +63,7 @@ Lean kiểm tra phần đại số của phép suy ra này. Nó xét một elip 
 
 @eq:kepler-third-law là định luật III Kepler cho các elip, với $a$ thay cho bán kính của @eq:kepler-third-circular. Chu kì chỉ phụ thuộc vào $a$, không phụ thuộc vào $e$. Một đường tròn và một elip dài hẹp có cùng $a$ thì đi hết trong cùng một thời gian. Định luật chứa tổng các khối lượng. Với một hành tinh, $T^2/a^3 = 4\pi^2/(GM_\odot(1 + m/M_\odot))$, nên tỉ số $4\pi^2a^3/(T^2GM_\odot)$ của @fig:t2-a3-planets bằng $1 + m/M_\odot$ chứ không bằng 1.
 
-Mặt Trăng là phép thử thứ nhất. Với $m_\text{Moon}/M_\oplus = 0{,}0123$, chu kì của Mục 12.1 giảm theo hệ số $1/\sqrt{1{,}0123}$, từ 27,45 ngày xuống 27,28 ngày. Chu kì đo được là 27,32 ngày. Khoảng chênh giảm từ 0,5 phần trăm xuống 0,14 phần trăm. Phần còn lại chủ yếu do Mặt Trời, vốn kéo Trái Đất và Mặt Trăng với những lực khác nhau.
+Mặt Trăng là phép thử thứ nhất. Với $m_\text{Moon}/M_\oplus = 0{,}0123$, chu kì của Mục 12.1 giảm theo hệ số $1/\sqrt{1{,}0123}$, từ 27,45 ngày xuống 27,28 ngày. Chu kì đo được là 27,32 ngày. Khoảng chênh giảm từ 0,5 phần trăm xuống 0,15 phần trăm. Phần còn lại chủ yếu do Mặt Trời, vốn kéo Trái Đất và Mặt Trăng với những lực khác nhau.
 
 Các hành tinh là phép thử thứ hai. Trên @fig:t2-a3-planets (b), các dấu rỗng cho $1 + m/M_\odot$, với $m$ là khối lượng của hành tinh và của các hành tinh bên trong quỹ đạo của nó. Với Sao Thổ, Sao Thiên Vương và Sao Hải Vương, số liệu khớp với các dấu này trong phạm vi một hoặc hai thanh sai số. Với Sao Mộc, số liệu cho $1 + (0{,}60 \pm 0{,}06) \times 10^{-3}$, trong khi dấu rỗng của nó ở $1 + 0{,}96 \times 10^{-3}$. Dấu và độ lớn khớp nhau, nhưng số liệu thấp hơn quá một phần ba. Định luật hai vật bỏ qua các hành tinh khác. Sao Thổ kéo Sao Mộc với lực bằng tới 6 phần vạn lực kéo của Mặt Trời. Một mô hình máy tính của Mặt Trời, Sao Mộc và Sao Thổ, bắt đầu từ các vị trí của Horizons và đo theo cùng cách, cho giá trị của số liệu là 0,60. Khi bỏ Sao Thổ ra, cùng mô hình đó cho dấu rỗng. Vậy lực kéo của Sao Thổ gây ra khoảng chênh, theo hai cách. Lực kéo trung bình của Sao Thổ, trải đều quanh quỹ đạo của nó, hướng ra ngoài và bớt đi một chút lực kéo của Mặt Trời. Điều này làm giá trị giảm khoảng 0,05 phần nghìn ở mọi lúc. Phần còn lại đến từ cách đo $a$. Sao Thổ làm hình dạng quỹ đạo của Sao Mộc thay đổi chậm, và nửa tổng của khoảng cách nhỏ nhất và lớn nhất khi đó không phải là $a$ của định luật ở độ chính xác này. Trong mô hình, mỗi khoảng 1000 năm từ năm 1525 đến năm 11525 cho một giá trị giữa 0,57 và 0,93 phần nghìn.
 

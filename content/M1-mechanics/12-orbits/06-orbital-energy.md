@@ -43,7 +43,7 @@ Take $E \ge 0$ and $L \ne 0$. By @eq:effective-potential, $U_\text{eff}(r) < 0$ 
 $$ v_\text{esc} = \sqrt2\,v_c. $$ {#eq:escape-circular}
 :::
 
-Escape is a condition on the energy, not on the aim. At the surface of the Earth the escape speed is $11.19\ \mathrm{km/s}$. The International Space Station moves at $7.66\ \mathrm{km/s}$ at $r = 6795\ \mathrm{km}$, where the escape speed is $10.83\ \mathrm{km/s}$. A craft that leaves the station needs only $3.17\ \mathrm{km/s}$ more, along its motion. In speed, the step into orbit is most of the way to escape.
+Escape is a condition on the energy, not on the aim. At the surface of the Earth the escape speed is $11.18\ \mathrm{km/s}$. The International Space Station moves at $7.66\ \mathrm{km/s}$ at $r = 6795\ \mathrm{km}$, where the escape speed is $10.83\ \mathrm{km/s}$. A craft that leaves the station needs only $3.17\ \mathrm{km/s}$ more, along its motion. In speed, the step into orbit is most of the way to escape.
 
 The same rule holds around the Sun. At $1\ \mathrm{au}$ the escape speed from the Sun is $42.1\ \mathrm{km/s}$. The Earth already moves at $29.8\ \mathrm{km/s}$. A probe that leaves the Earth along the motion of the Earth needs only $12.3\ \mathrm{km/s}$ more, relative to the Earth and far from it, to leave the Solar System.
 
@@ -73,7 +73,7 @@ The second burn is the smaller one, although the craft is slowest at $A$. There 
 The transfer of @ex:hohmann-geo to scale, from a run of the program sims/M1/hohmann. The craft goes once around the low orbit and makes the first burn of $2.426\ \mathrm{km/s}$. It coasts for $18\,990\ \mathrm{s}$ along the half ellipse, and it makes the second burn of $1.467\ \mathrm{km/s}$ at $42\,164\ \mathrm{km}$. The lengths of the arrows are in proportion to the burns.
 :::
 
-The same two burns take a probe from the Earth to Mars, with the Sun as the centre and the circles of radius $1\ \mathrm{au}$ and $1.524\ \mathrm{au}$. @eq:hohmann gives $\Delta v_1 = 2.94\ \mathrm{km/s}$ and $\Delta v_2 = 2.65\ \mathrm{km/s}$, relative to the circular speeds around the Sun. The flight takes 259 days. Mars must be at the end of the ellipse when the probe gets there. In 259 days Mars moves through $136^\circ$ of its orbit, so at the launch it must be $44^\circ$ ahead of the Earth. That happens once in each synodic period of 780 days. This is why missions to Mars leave in windows about 26 months apart.
+The same two burns take a probe from the Earth to Mars, with the Sun as the centre and the circles of radius $1\ \mathrm{au}$ and $1.524\ \mathrm{au}$. @eq:hohmann gives $\Delta v_1 = 2.95\ \mathrm{km/s}$ and $\Delta v_2 = 2.65\ \mathrm{km/s}$, relative to the circular speeds around the Sun. The flight takes 259 days. Mars must be at the end of the ellipse when the probe gets there. In 259 days Mars moves through $136^\circ$ of its orbit, so at the launch it must be $44^\circ$ ahead of the Earth. That happens once in each synodic period of 780 days. This is why missions to Mars leave in windows about 26 months apart.
 
 ## To catch up, slow down {#sec:catch-up}
 

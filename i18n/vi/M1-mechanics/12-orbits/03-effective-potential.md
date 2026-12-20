@@ -1,7 +1,7 @@
 ---
 title: Thế năng hiệu dụng
 source: content/M1-mechanics/12-orbits/03-effective-potential.md
-source_hash: "a3948e0f"
+source_hash: "eb0d8c12"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Góc $\theta$ đã biến mất. Còn lại các hằng số $E$ và $L$, và bi
 
 @eq:radial-energy có dạng năng lượng của một hạt trên một đường thẳng, $\tfrac12 m\dot r^2 + U_\text{eff}(r)$, với thế năng
 $$ U_\text{eff}(r) = \frac{L^2}{2mr^2} - \frac{GMm}{r}. $$ {#eq:effective-potential}
-Đây là **thế năng hiệu dụng** của quỹ đạo. Nó có hai số hạng. Số hạng thứ hai là lực hút của hấp dẫn. Số hạng thứ nhất là động năng của chuyển động quanh tâm, viết thành hàm của $r$ khi $L$ cố định. Nó tăng không giới hạn khi $r \to 0$. Một vật có $L \ne 0$ không thể đến được tâm, vì ở gần tâm nó sẽ cần một động năng theo phương ngang lớn hơn năng lượng mà nó có. Ta gọi số hạng này là hàng rào động lượng góc. @fig:effective-potential vẽ hai số hạng và tổng của chúng.
+Đây là **thế năng hiệu dụng** của quỹ đạo. Nó có hai số hạng. Số hạng thứ hai là lực hút của hấp dẫn. Số hạng thứ nhất là động năng của chuyển động quanh tâm, viết thành hàm của $r$ khi $L$ cố định. Khi $r \to 0$, nó tăng theo $1/r^2$, nhanh hơn số hạng thứ hai giảm theo $-1/r$. Vì vậy $U_\text{eff}$ vượt lên trên mọi năng lượng $E$, và một vật có $L \ne 0$ không thể đến được tâm. Ta gọi số hạng thứ nhất là hàng rào động lượng góc. @fig:effective-potential vẽ hai số hạng và tổng của chúng.
 
 ::: figure fig:effective-potential {fig=m1-12-effective-potential width=0.85 interactive=effective-potential alt="A graph of energy against distance r. A solid curve, the effective potential, falls steeply from the top, reaches a minimum at r0 and rises slowly toward zero. Two dashed curves show its parts: a positive one that grows near r = 0 and a negative one. Four horizontal lines show energies: a positive one that meets the curve once, the zero line that meets it once, a negative one that meets it twice at r_p and r_a, and the line through the minimum."}
 Thế năng hiệu dụng $U_\text{eff}$ (nét liền) là tổng của hàng rào $L^2/(2mr^2)$ và lực hút $-GMm/r$ (nét đứt). Bốn mức năng lượng cho bốn loại quỹ đạo. Với $E > 0$ và $E = 0$, vật có một điểm quay lui và đi ra xa vô cùng. Với $E_\text{min} < E < 0$, nó chuyển động giữa hai điểm quay lui $r_p$ và $r_a$. Với $E = E_\text{min}$, nó luôn ở $r_0$, trên một đường tròn. Trên trang web, bạn kéo đường năng lượng và chọn $L$; các điểm quay lui di chuyển, và một hình thứ hai vẽ quỹ đạo.
@@ -62,15 +62,15 @@ Một quỹ đạo liên kết với $e = 0{,}5$. (a) Khoảng cách $r$ theo th
 :::
 
 ::: example ex:turning-points (Các điểm quay lui của một vệ tinh)
-Một vệ tinh ở cách tâm Trái Đất $r = 8000\ \mathrm{km}$, có tốc độ $v = 7{,}4\ \mathrm{km/s}$ hướng lên trên phương ngang một góc $10^\circ$. Tìm khoảng cách nhỏ nhất và lớn nhất của quỹ đạo, và độ cao tương ứng của nó so với mặt đất. Dùng $GM_\oplus = \const{GM_E}$ và $R_\oplus = 6378\ \mathrm{km}$.
+Một vệ tinh ở cách tâm Trái Đất $r = 8000\ \mathrm{km}$, có tốc độ $v = 7{,}4\ \mathrm{km/s}$ hướng lên trên phương ngang một góc $10^\circ$. Tìm khoảng cách nhỏ nhất và lớn nhất của quỹ đạo, và độ cao tương ứng của nó so với mặt đất. Dùng $GM_\oplus = \const{GM_E}$ và $R_\oplus = \const[4]{R_E}$.
 
 Tính cho một đơn vị khối lượng. Năng lượng trên một đơn vị khối lượng là
 $$ \frac{E}{m} = \frac{v^2}{2} - \frac{GM_\oplus}{r}, $$
-tức là $2{,}738 \times 10^7\ \mathrm{J/kg} - 4{,}983 \times 10^7\ \mathrm{J/kg} = -2{,}2445 \times 10^7\ \mathrm{J/kg}$. Nó âm, nên quỹ đạo là quỹ đạo liên kết. Chỉ thành phần nằm ngang của vận tốc tạo ra động lượng góc: $L/m = r v\cos 10^\circ = 8{,}0 \times 10^6\ \mathrm{m} \times 7288\ \mathrm{m/s} = 5{,}830 \times 10^{10}\ \mathrm{m^2/s}$.
+tức là $2{,}7380 \times 10^7\ \mathrm{J/kg} - 4{,}9825 \times 10^7\ \mathrm{J/kg} = -2{,}2445 \times 10^7\ \mathrm{J/kg}$. Nó âm, nên quỹ đạo là quỹ đạo liên kết. Chỉ thành phần nằm ngang của vận tốc tạo ra động lượng góc: $L/m = r v\cos 10^\circ = 8{,}0 \times 10^6\ \mathrm{m} \times 7287{,}6\ \mathrm{m/s} = 5{,}8301 \times 10^{10}\ \mathrm{m^2/s}$.
 
 Chia @eq:turning-points cho $m$ và giải phương trình bậc hai:
 $$ r = \frac{-GM_\oplus \pm \sqrt{(GM_\oplus)^2 + 2(E/m)(L/m)^2}}{2E/m}. $$
-Căn bậc hai bằng $7{,}939 \times 10^{13}\ \mathrm{m^3/s^2}$, và hai nghiệm là $r_p = 7111\ \mathrm{km}$ và $r_a = 10\,648\ \mathrm{km}$. Các độ cao là $733\ \mathrm{km}$ và $4270\ \mathrm{km}$. Vệ tinh không bao giờ xuống thấp hơn 733 km, nên nó không gặp không khí.
+Hai số hạng dưới dấu căn gần triệt tiêu nhau, nên hãy giữ năm chữ số trong $E/m$ và $L/m$. Căn bậc hai bằng $7{,}938 \times 10^{13}\ \mathrm{m^3/s^2}$, và hai nghiệm là $r_p = 7111\ \mathrm{km}$ và $r_a = 10\,648\ \mathrm{km}$. Các độ cao là $733\ \mathrm{km}$ và $4270\ \mathrm{km}$. Vệ tinh không bao giờ xuống thấp hơn 733 km, nơi không khí rất loãng, nên lực cản lên nó nhỏ.
 
 Để kiểm tra, @eq:bound-orbit cho $r \le GM_\oplus/(-E/m) = 17\,759\ \mathrm{km}$, đúng bằng $r_p + r_a$, như phải thế: tổng hai nghiệm của phương trình bậc hai là $-GMm/E$.
 :::
@@ -102,7 +102,7 @@ $$ v_c = \sqrt{\frac{GM}{R}}. $$ {#eq:circular-speed}
 
 Đường tròn có ổn định không? Hãy cho vật một cú đẩy nhỏ theo phương xuyên tâm. Giếng thế trong @fig:effective-potential có cực tiểu tại $r_0$, nên vật lăn trở lại và dao động quanh $r_0$, như một viên bi trong cái bát. Đường tròn là ổn định. Độ cong của đáy giếng cho tần số của dao động xuyên tâm. Lấy đạo hàm $U_\text{eff}$ hai lần và dùng $L^2 = GMm^2r_0$:
 $$ U_\text{eff}''(r_0) = \frac{3L^2}{mr_0^4} - \frac{2GMm}{r_0^3} = \frac{GMm}{r_0^3}. $$
-Một vật khối lượng $m$ trong một giếng có độ cong $U''$ dao động với tần số góc $\kappa$, trong đó $\kappa^2 = U''/m$ (Chương 4), nên $\kappa^2 = GM/r_0^3 = \omega^2$. Dao động xuyên tâm có cùng chu kì với chuyển động trên quỹ đạo. Mỗi vòng, vật ở gần tâm nhất một lần, tại cùng một góc, nên quỹ đạo bị nhiễu nhẹ vẫn khép kín. Đó là dấu hiệu đầu tiên của đường elip. Với một lực giảm nhanh hơn hoặc chậm hơn $1/r^2$ một chút, hai chu kì khác nhau một chút, và điểm gần tâm nhất dịch đi một chút sau mỗi vòng. Một bài tập của chương tính điều này.
+Một vật khối lượng $m$ trong một giếng có độ cong $U''$ dao động với tần số góc $\kappa$, trong đó $\kappa^2 = U''/m$ (Chương 6), nên $\kappa^2 = GM/r_0^3 = \omega^2$. Dao động xuyên tâm có cùng chu kì với chuyển động trên quỹ đạo. Mỗi vòng, vật ở gần tâm nhất một lần, tại cùng một góc, nên quỹ đạo bị nhiễu nhẹ vẫn khép kín. Đó là dấu hiệu đầu tiên của đường elip. Với một lực giảm nhanh hơn hoặc chậm hơn $1/r^2$ một chút, hai chu kì khác nhau một chút, và điểm gần tâm nhất dịch đi một chút sau mỗi vòng. Mục 12.4 vẽ một quỹ đạo như vậy trong @fig:precession.
 
 @fig:ueff-family cho thấy giếng thế phụ thuộc vào $L$ như thế nào. Với động lượng góc lớn hơn, hàng rào đẩy cực tiểu ra một $r_0$ lớn hơn và làm giếng nông hơn. Với $L = 0$ không có hàng rào và không có giếng: vật rơi vào tâm.
 

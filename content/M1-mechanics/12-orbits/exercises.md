@@ -2,7 +2,7 @@
 title: Problems
 ---
 
-Take $G = \const[4]{G}$, $GM_\odot = \const[4]{GM_sun}$, $GM_\oplus = \const[4]{GM_E}$, $R_\oplus = 6371\ \mathrm{km}$ and $1\ \mathrm{au} = \const[4]{au}$, unless a problem says otherwise. Treat the central body as fixed, as in @mod:kepler-problem.
+Take $G = \const[4]{G}$, $GM_\odot = \const[4]{GM_sun}$, $GM_\oplus = \const[4]{GM_E}$, $R_\oplus = \const[4]{R_E}$ and $1\ \mathrm{au} = \const[4]{au}$, unless a problem says otherwise. Treat the central body as fixed, as in @mod:kepler-problem.
 
 ## Kepler's laws
 

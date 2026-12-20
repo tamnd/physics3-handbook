@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/M1-mechanics/12-orbits/solutions.md
-source_hash: "9b13d70b"
+source_hash: "1d237e85"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:satellites
-1. Chu kì là $T = 86\,400\ \mathrm{s}/16 = 5400\ \mathrm{s}$. Định luật thứ ba cho $a = (GM_\oplus T^2/4\pi^2)^{1/3} = 6653\ \mathrm{km}$, nên độ cao là $6653\ \mathrm{km} - 6378\ \mathrm{km} = 274\ \mathrm{km}$ so với xích đạo.
+1. Chu kì là $T = 86\,400\ \mathrm{s}/16 = 5400\ \mathrm{s}$. Định luật thứ ba cho $a = (GM_\oplus T^2/4\pi^2)^{1/3} = 6653\ \mathrm{km}$, nên độ cao là $6653\ \mathrm{km} - 6378\ \mathrm{km} = 275\ \mathrm{km}$ so với xích đạo.
 2. Mặt phẳng của mọi quỹ đạo đều đi qua tâm Trái Đất. Một vệ tinh trên bầu trời London, ở vĩ độ $51{,}5^\circ$ bắc, sẽ cần một quỹ đạo có mặt phẳng nghiêng, và khi đó nó sẽ đi lên phía bắc và xuống phía nam một lần trong mỗi vòng. Chỉ một quỹ đạo trong mặt phẳng xích đạo mới giữ được một vệ tinh ở yên trên một điểm.
 3. Một lần đốt dọc theo chuyển động nằm trong mặt phẳng quỹ đạo, nên $i$ và $\Omega$ giữ nguyên. Lần đốt thay đổi $a$ và $e$, và cùng với chúng là vị trí của điểm cận tâm $\omega$ và dị thường của trạm.
 4. Một quỹ đạo với $i = 98^\circ$ đạt đến vĩ độ $180^\circ - 98^\circ = 82^\circ$, bắc và nam. Vệ tinh bay qua mọi vĩ độ từ $82^\circ$ nam đến $82^\circ$ bắc, gần như toàn bộ Trái Đất.
@@ -68,11 +68,11 @@ Như trong @ex:mars-period, $T = T_\oplus (a/a_\oplus)^{3/2}$. Ở đây $0{,}72
 :::
 
 ::: answer exr:ganymede-jupiter
-(a) $GM = 1{,}266 \times 10^{17}\ \mathrm{m^3/s^2}$. (b) $M = 1{,}896 \times 10^{27}\ \mathrm{kg}$. (c) Khoảng 318 lần khối lượng Trái Đất.
+(a) $GM = 1{,}2655 \times 10^{17}\ \mathrm{m^3/s^2}$. (b) $M = 1{,}896 \times 10^{27}\ \mathrm{kg}$. (c) Khoảng 318 lần khối lượng Trái Đất.
 :::
 
 ::: solution exr:ganymede-jupiter
-(a) Trong hệ SI, $r = 1{,}070 \times 10^9\ \mathrm{m}$ và $T = 7{,}155 \times 86\,400\ \mathrm{s} = 6{,}182 \times 10^5\ \mathrm{s}$. Khi đó $GM = \frac{4\pi^2 r^3}{T^2} = \frac{39{,}48 \times 1{,}225 \times 10^{27}}{3{,}822 \times 10^{11}} = 1{,}266 \times 10^{17}\ \mathrm{m^3/s^2}$. (b) $M = GM/G = 1{,}896 \times 10^{27}\ \mathrm{kg}$. Giá trị từ việc theo dõi các tàu vũ trụ là $1{,}898 \times 10^{27}\ \mathrm{kg}$ [@horizons2026]. Khoảng chênh 0,1 phần trăm nằm trong sai số làm tròn $r$ đến bốn chữ số, vì $r$ có mặt dưới dạng $r^3$. (c) $1{,}896 \times 10^{27}/5{,}972 \times 10^{24} = 317{,}5$.
+(a) Trong hệ SI, $r = 1{,}070 \times 10^9\ \mathrm{m}$ và $T = 7{,}155 \times 86\,400\ \mathrm{s} = 6{,}182 \times 10^5\ \mathrm{s}$. Khi đó $GM = \frac{4\pi^2 r^3}{T^2} = 1{,}2655 \times 10^{17}\ \mathrm{m^3/s^2}$. (b) $M = GM/G = 1{,}896 \times 10^{27}\ \mathrm{kg}$. Giá trị từ việc theo dõi các tàu vũ trụ là $1{,}898 \times 10^{27}\ \mathrm{kg}$ [@horizons2026]. Khoảng chênh 0,1 phần trăm nằm trong sai số làm tròn $r$ đến bốn chữ số, vì $r$ có mặt dưới dạng $r^3$. (c) $1{,}896 \times 10^{27}/5{,}972 \times 10^{24} = 317{,}5$.
 :::
 
 ::: answer exr:mercury-apsides
@@ -100,13 +100,13 @@ Vật đi được cùng một quãng đường $v\,\Delta t$ trong mỗi bướ
 :::
 
 ::: answer exr:comet-bound
-(a) $E/m = -1{,}34 \times 10^7\ \mathrm{J/kg}$, nên sao chổi bị giữ lại. (b) $1{,}12\ \mathrm{au}$ và $65\ \mathrm{au}$. (c) $a = 33{,}2\ \mathrm{au}$, $e = 0{,}966$ và $T = 191$ năm.
+(a) $E/m = -1{,}335 \times 10^7\ \mathrm{J/kg}$, nên sao chổi bị giữ lại. (b) $1{,}12\ \mathrm{au}$ và $65\ \mathrm{au}$. (c) $a = 33{,}2\ \mathrm{au}$, $e = 0{,}966$ và $T = 191$ năm.
 :::
 
 ::: solution exr:comet-bound
-(a) $r = 2{,}244 \times 10^{11}\ \mathrm{m}$. Số hạng động năng là $\tfrac12 v^2 = 5{,}780 \times 10^8\ \mathrm{J/kg}$ và số hạng thế năng là $-GM_\odot/r = -5{,}914 \times 10^8\ \mathrm{J/kg}$. Tổng của chúng là $E/m = -1{,}34 \times 10^7\ \mathrm{J/kg}$. Nó âm, nên theo @der:bound-orbit sao chổi không thoát ra được. Tổng này là hiệu nhỏ của hai số hạng lớn: chỉ cần tốc độ lớn hơn 1,2 phần trăm là nó thành dương.
+(a) $r = 2{,}244 \times 10^{11}\ \mathrm{m}$. Số hạng động năng là $\tfrac12 v^2 = 5{,}7800 \times 10^8\ \mathrm{J/kg}$ và số hạng thế năng là $-GM_\odot/r = -5{,}9135 \times 10^8\ \mathrm{J/kg}$. Tổng của chúng là $E/m = -1{,}335 \times 10^7\ \mathrm{J/kg}$. Nó âm, nên theo @der:bound-orbit sao chổi không thoát ra được. Tổng này là hiệu nhỏ của hai số hạng lớn: chỉ cần tốc độ lớn hơn 1,2 phần trăm là nó thành dương.
 
-(b) Chỉ thành phần của $\mathbf{v}$ vuông góc với bán kính mới góp vào $L$: $L/m = rv\sin 60° = 6{,}607 \times 10^{15}\ \mathrm{m^2/s}$. Chia @eq:turning-points cho $m$ và giải phương trình bậc hai theo $r$. Hai nghiệm là $1{,}674 \times 10^{11}\ \mathrm{m} = 1{,}12\ \mathrm{au}$ và $9{,}77 \times 10^{12}\ \mathrm{m} = 65{,}3\ \mathrm{au}$. Vì $E$ là hiệu nhỏ của hai số hạng lớn, khoảng cách lớn nhất chỉ có khoảng hai chữ số đáng tin.
+(b) Chỉ thành phần của $\mathbf{v}$ vuông góc với bán kính mới góp vào $L$: $L/m = rv\sin 60° = 6{,}607 \times 10^{15}\ \mathrm{m^2/s}$. Chia @eq:turning-points cho $m$ và giải phương trình bậc hai theo $r$. Hai nghiệm là $1{,}673 \times 10^{11}\ \mathrm{m} = 1{,}12\ \mathrm{au}$ và $9{,}77 \times 10^{12}\ \mathrm{m} = 65{,}3\ \mathrm{au}$. Vì $E$ là hiệu nhỏ của hai số hạng lớn, khoảng cách lớn nhất chỉ có khoảng hai chữ số đáng tin.
 
 (c) $a = (r_p + r_a)/2 = 33{,}2\ \mathrm{au}$ và $e = (r_a - r_p)/(r_a + r_p) = 0{,}966$. Định luật III với $a$ cho $T = 33{,}2^{3/2} = 191$ năm. Sao chổi đi ra xa hơn quỹ đạo của Sao Hải Vương, như một sao chổi họ Halley (@fig:halley).
 :::
@@ -116,13 +116,13 @@ $F(r) = -L^2/(mpr^2)$: một lực hút về tiêu điểm, giảm theo $1/r^2$,
 :::
 
 ::: solution exr:conic-force-law
-Trên quỹ đạo, $u = 1/r = (1 + e\cos\theta)/p$, nên $u'' = -e\cos\theta/p$ và $u'' + u = 1/p$. Khi đó phương trình Binet cho $-m f/(L^2u^2) = 1/p$, nên
+Trên quỹ đạo, $u = 1/r = (1 + e\cos\theta)/p$, nên $u'' = -e\cos\theta/p$ và $u'' + u = 1/p$. Khi đó phương trình Binet cho $-m F/(L^2u^2) = 1/p$, nên
 $$ F = -\frac{L^2u^2}{mp} = -\frac{L^2}{mp\,r^2}. $$
 Tâm sai không còn trong kết quả. Mọi đường conic quanh một tiêu điểm, đường tròn, elip, parabol và hypebol, đều cần cùng một định luật nghịch đảo bình phương. Với $p = L^2/(GMm^2)$ từ @eq:orbit, $F = -GMm/r^2$, chính là lực hấp dẫn. Mệnh đề 11 của Newton là kết quả này cho elip [@newton1687].
 :::
 
 ::: answer exr:eccentricity-vector-satellite
-(a) $\mathbf{e} = (0{,}0684; -0{,}1370)$, nên $e = 0{,}153$, và điểm cận tâm ở góc $-63{,}5°$ so với trục $x$. (b) $p = 7479\ \mathrm{km}$, $r_p = 6486\ \mathrm{km}$ và $r_a = 8831\ \mathrm{km}$. (c) Không: điểm cận tâm chỉ cao 115 km so với mặt đất.
+(a) $\mathbf{e} = (0{,}0684; -0{,}1370)$, nên $e = 0{,}153$, và điểm cận tâm ở góc $-63{,}5°$ so với trục $x$. (b) $p = 7479\ \mathrm{km}$, $r_p = 6486\ \mathrm{km}$ và $r_a = 8831\ \mathrm{km}$. (c) Không: điểm cận tâm chỉ cao 108 km so với mặt đất.
 :::
 
 ::: solution exr:eccentricity-vector-satellite
@@ -130,7 +130,7 @@ Tâm sai không còn trong kết quả. Mọi đường conic quanh một tiêu 
 
 (b) $p = h^2/GM_\oplus = 7479\ \mathrm{km}$. Khi đó $r_p = p/(1 + e) = 6486\ \mathrm{km}$ và $r_a = p/(1 - e) = 8831\ \mathrm{km}$.
 
-(c) $r_p - R_\oplus = 115\ \mathrm{km}$. Mỗi vòng, vệ tinh đi vào lớp không khí dày một lần và mất năng lượng ở đó. Quỹ đạo của nó suy giảm nhanh, và nó sớm rơi xuống.
+(c) $r_p - R_\oplus = 108\ \mathrm{km}$. Mỗi vòng, vệ tinh đi vào lớp không khí dày một lần và mất năng lượng ở đó. Quỹ đạo của nó suy giảm nhanh, và nó sớm rơi xuống.
 :::
 
 ::: answer exr:hyperbola-turn
@@ -178,15 +178,15 @@ Góc nội tiếp chắn nửa đường tròn là góc vuông (Thales). Với $
 :::
 
 ::: answer exr:phobos-mars
-(a) $GM = 4{,}283 \times 10^{13}\ \mathrm{m^3/s^2}$ và $M = 6{,}418 \times 10^{23}\ \mathrm{kg}$, khoảng 0,107 khối lượng Trái Đất. (b) $r = 20\,430\ \mathrm{km}$, khoảng 6,0 bán kính Sao Hỏa. (c) Phobos ở bên trong, tại 2,8 bán kính Sao Hỏa. Nó mọc ở phía tây và lặn ở phía đông.
+(a) $GM = 4{,}283 \times 10^{13}\ \mathrm{m^3/s^2}$ và $M = 6{,}417 \times 10^{23}\ \mathrm{kg}$, khoảng 0,107 khối lượng Trái Đất. (b) $r = 20\,430\ \mathrm{km}$, khoảng 6,0 bán kính Sao Hỏa. (c) Phobos ở bên trong, tại 2,8 bán kính Sao Hỏa. Nó mọc ở phía tây và lặn ở phía đông.
 :::
 
 ::: solution exr:phobos-mars
-(a) @eq:kepler-third-circular cho $GM = 4\pi^2a^3/T^2 = 4\pi^2 (9{,}379 \times 10^6\ \mathrm{m})^3/(27\,576\ \mathrm{s})^2 = 4{,}283 \times 10^{13}\ \mathrm{m^3/s^2}$. Chia cho $G = \const[4]{G}$ để được $M = 6{,}418 \times 10^{23}\ \mathrm{kg}$.
+(a) @eq:kepler-third-circular cho $GM = 4\pi^2a^3/T^2 = 4\pi^2 (9{,}379 \times 10^6\ \mathrm{m})^3/(27\,576\ \mathrm{s})^2 = 4{,}283 \times 10^{13}\ \mathrm{m^3/s^2}$. Chia cho $G = \const[4]{G}$ để được $M = 6{,}417 \times 10^{23}\ \mathrm{kg}$.
 
 (b) Một vệ tinh ở yên trên một điểm đi một vòng trong mỗi vòng tự quay của Sao Hỏa, $T = 88\,643\ \mathrm{s}$. Khi đó $r = (GMT^2/4\pi^2)^{1/3} = 2{,}043 \times 10^7\ \mathrm{m} = 20\,430\ \mathrm{km}$. Bán kính Sao Hỏa là $3396\ \mathrm{km}$, nên đây là 6,0 bán kính Sao Hỏa.
 
-(c) Phobos ở $9379\ \mathrm{km}$, 2,8 bán kính Sao Hỏa, nằm sâu bên trong quỹ đạo đó. Vậy nó quay nhanh hơn Sao Hỏa tự quay, và nó vượt qua mặt đất bên dưới. Nhìn từ Sao Hỏa, nó mọc ở phía tây và lặn ở phía đông, ngược với chuyển động của Mặt Trời và các ngôi sao. Nó đi hết một vòng bầu trời trong $1/(1/27\,576 - 1/88\,643)\ \mathrm{s} = 40\,040\ \mathrm{s}$, khoảng 11 giờ.
+(c) Phobos ở $9379\ \mathrm{km}$, 2,8 bán kính Sao Hỏa, nằm sâu bên trong quỹ đạo đó. Vậy nó quay nhanh hơn Sao Hỏa tự quay, và nó vượt qua mặt đất bên dưới. Nhìn từ Sao Hỏa, nó mọc ở phía tây và lặn ở phía đông, ngược với chuyển động của Mặt Trời và các ngôi sao. Nó đi hết một vòng bầu trời trong $1/(1/27\,576 - 1/88\,643)\ \mathrm{s} = 40\,030\ \mathrm{s}$, khoảng 11 giờ.
 :::
 
 ::: answer exr:binary-speeds

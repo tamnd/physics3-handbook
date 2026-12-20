@@ -24,7 +24,7 @@ The angle $\theta$ has gone. The constants $E$ and $L$ remain, and the only vari
 
 @eq:radial-energy has the form of the energy of a particle on a line, $\tfrac12 m\dot r^2 + U_\text{eff}(r)$, with the potential energy
 $$ U_\text{eff}(r) = \frac{L^2}{2mr^2} - \frac{GMm}{r}. $$ {#eq:effective-potential}
-This is the **effective potential** of the orbit. It has two terms. The second is the pull of gravity. The first is the kinetic energy of the motion around the centre, written as a function of $r$ with $L$ fixed. It grows without limit as $r \to 0$. A body with $L \ne 0$ cannot reach the centre, because near the centre it would need more transverse kinetic energy than it has energy. We call this term the barrier of angular momentum. @fig:effective-potential draws the two terms and their sum.
+This is the **effective potential** of the orbit. It has two terms. The second is the pull of gravity. The first is the kinetic energy of the motion around the centre, written as a function of $r$ with $L$ fixed. As $r \to 0$ it grows like $1/r^2$, faster than the second term falls like $-1/r$. So $U_\text{eff}$ rises above every energy $E$, and a body with $L \ne 0$ cannot reach the centre. We call the first term the barrier of angular momentum. @fig:effective-potential draws the two terms and their sum.
 
 ::: figure fig:effective-potential {fig=m1-12-effective-potential width=0.85 interactive=effective-potential alt="A graph of energy against distance r. A solid curve, the effective potential, falls steeply from the top, reaches a minimum at r0 and rises slowly toward zero. Two dashed curves show its parts: a positive one that grows near r = 0 and a negative one. Four horizontal lines show energies: a positive one that meets the curve once, the zero line that meets it once, a negative one that meets it twice at r_p and r_a, and the line through the minimum."}
 The effective potential $U_\text{eff}$ (solid) is the sum of the barrier $L^2/(2mr^2)$ and the pull $-GMm/r$ (dashed). Four levels of energy give four kinds of orbit. For $E > 0$ and $E = 0$ the body has one turning point and goes out to infinity. For $E_\text{min} < E < 0$ it moves between the turning points $r_p$ and $r_a$. For $E = E_\text{min}$ it stays at $r_0$, on a circle. On the web page you drag the energy line and set $L$; the turning points move, and a second panel draws the orbit.
@@ -58,15 +58,15 @@ A bound orbit with $e = 0.5$. (a) The distance $r$ against the time $t$ over two
 :::
 
 ::: example ex:turning-points (The turning points of a satellite)
-A satellite is at $r = 8000\ \mathrm{km}$ from the centre of the Earth, with the speed $v = 7.4\ \mathrm{km/s}$ at $10^\circ$ above the horizontal. Find the least and the largest distances of its orbit, and its heights above the ground. Use $GM_\oplus = \const{GM_E}$ and $R_\oplus = 6378\ \mathrm{km}$.
+A satellite is at $r = 8000\ \mathrm{km}$ from the centre of the Earth, with the speed $v = 7.4\ \mathrm{km/s}$ at $10^\circ$ above the horizontal. Find the least and the largest distances of its orbit, and its heights above the ground. Use $GM_\oplus = \const{GM_E}$ and $R_\oplus = \const[4]{R_E}$.
 
 Work per unit mass. The energy per unit mass is
 $$ \frac{E}{m} = \frac{v^2}{2} - \frac{GM_\oplus}{r}, $$
-which is $2.738 \times 10^7\ \mathrm{J/kg} - 4.983 \times 10^7\ \mathrm{J/kg} = -2.2445 \times 10^7\ \mathrm{J/kg}$. It is negative, so the orbit is bound. Only the horizontal part of the velocity gives angular momentum: $L/m = r v\cos 10^\circ = 8.0 \times 10^6\ \mathrm{m} \times 7288\ \mathrm{m/s} = 5.830 \times 10^{10}\ \mathrm{m^2/s}$.
+which is $2.7380 \times 10^7\ \mathrm{J/kg} - 4.9825 \times 10^7\ \mathrm{J/kg} = -2.2445 \times 10^7\ \mathrm{J/kg}$. It is negative, so the orbit is bound. Only the horizontal part of the velocity gives angular momentum: $L/m = r v\cos 10^\circ = 8.0 \times 10^6\ \mathrm{m} \times 7287.6\ \mathrm{m/s} = 5.8301 \times 10^{10}\ \mathrm{m^2/s}$.
 
 Divide @eq:turning-points by $m$ and solve the quadratic:
 $$ r = \frac{-GM_\oplus \pm \sqrt{(GM_\oplus)^2 + 2(E/m)(L/m)^2}}{2E/m}. $$
-The square root is $7.939 \times 10^{13}\ \mathrm{m^3/s^2}$, and the two roots are $r_p = 7111\ \mathrm{km}$ and $r_a = 10\,648\ \mathrm{km}$. The heights are $733\ \mathrm{km}$ and $4270\ \mathrm{km}$. The satellite never comes below 733 km, so it does not meet the air.
+The two terms under the root nearly cancel, so keep five figures in $E/m$ and $L/m$. The square root is $7.938 \times 10^{13}\ \mathrm{m^3/s^2}$, and the two roots are $r_p = 7111\ \mathrm{km}$ and $r_a = 10\,648\ \mathrm{km}$. The heights are $733\ \mathrm{km}$ and $4270\ \mathrm{km}$. The satellite never comes below 733 km, where the air is very thin, so the drag on it is small.
 
 As a check, @eq:bound-orbit gives $r \le GM_\oplus/(-E/m) = 17\,759\ \mathrm{km}$, which is $r_p + r_a$, as it must be: the sum of the roots of the quadratic is $-GMm/E$.
 :::
@@ -98,7 +98,7 @@ At the surface of the Earth the circular speed is $\sqrt{GM_\oplus/R_\oplus} = 7
 
 Is the circle stable? Give the body a small radial kick. The well of @fig:effective-potential has a minimum at $r_0$, so the body rolls back and oscillates about $r_0$, like a ball in a bowl. The circle is stable. The curvature of the bottom gives the frequency of the radial oscillation. Differentiate $U_\text{eff}$ twice and use $L^2 = GMm^2r_0$:
 $$ U_\text{eff}''(r_0) = \frac{3L^2}{mr_0^4} - \frac{2GMm}{r_0^3} = \frac{GMm}{r_0^3}. $$
-A mass $m$ in a well of curvature $U''$ oscillates with the angular frequency $\kappa$, where $\kappa^2 = U''/m$ (Chapter 4), so $\kappa^2 = GM/r_0^3 = \omega^2$. The radial oscillation has the same period as the orbit. The body is nearest the centre once in each turn, at the same angle each time, so the slightly disturbed orbit closes on itself. That is a first hint of the ellipse. For a force that falls a little faster or a little slower than $1/r^2$, the two periods differ a little, and the point of nearest approach moves around a little in each turn. A problem of the chapter works this out.
+A mass $m$ in a well of curvature $U''$ oscillates with the angular frequency $\kappa$, where $\kappa^2 = U''/m$ (Chapter 6), so $\kappa^2 = GM/r_0^3 = \omega^2$. The radial oscillation has the same period as the orbit. The body is nearest the centre once in each turn, at the same angle each time, so the slightly disturbed orbit closes on itself. That is a first hint of the ellipse. For a force that falls a little faster or a little slower than $1/r^2$, the two periods differ a little, and the point of nearest approach moves around a little in each turn. Section 12.4 shows such an orbit in @fig:precession.
 
 @fig:ueff-family shows how the well depends on $L$. With more angular momentum, the barrier pushes the minimum out to a larger $r_0$ and makes it shallower. With $L = 0$ there is no barrier and no well: the body falls into the centre.
 

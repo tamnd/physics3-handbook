@@ -1,7 +1,7 @@
 ---
 title: Vệ tinh của Trái Đất
 source: content/M1-mechanics/12-orbits/07-satellites.md
-source_hash: "0e8d616e"
+source_hash: "2efb3883"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -45,17 +45,17 @@ Cần bao nhiêu con số để xác định một quỹ đạo? Chuyển độn
 
 Các yếu tố của ISS trong @ex:iss-orbit thuộc loại này, với chuyển động trung bình thay cho $a$. Lực lượng Vũ trụ Hoa Kì khớp các yếu tố như vậy với dữ liệu theo dõi của hàng nghìn vật thể và công bố chúng. Phép khớp dùng một mô hình có độ dẹt của Trái Đất và lực cản của không khí, nên các yếu tố là giá trị trung bình theo mô hình đó, không phải các yếu tố chính xác của một quỹ đạo Kepler. Giá trị $a$ suy ra từ chuyển động trung bình chính xác đến khoảng 10 km, cỡ dao động mà độ dẹt của Trái Đất gây ra cho $a$ trong mỗi vòng.
 
-@fig:iss-ground-track cho thấy ý nghĩa của các yếu tố trên mặt đất. Trạm di chuyển giữa vĩ độ $51{,}6^\circ$ bắc và nam, bằng độ nghiêng của quỹ đạo. Trong một vòng 92,9 min, Trái Đất quay $23{,}3^\circ$ bên dưới quỹ đạo, nên mỗi lượt bay cắt xích đạo xa hơn về phía tây $23{,}3^\circ$ so với lượt trước. Chỗ phình của Trái Đất cũng làm mặt phẳng quỹ đạo quay chậm, khoảng $5^\circ$ một ngày với trạm, nên các lượt bay không lặp lại từ ngày này sang ngày khác.
+@fig:iss-ground-track cho thấy ý nghĩa của các yếu tố trên mặt đất. Trạm di chuyển giữa vĩ độ $51{,}6^\circ$ bắc và nam, bằng độ nghiêng của quỹ đạo. Trong một vòng 92,9 min, Trái Đất quay $23{,}3^\circ$ bên dưới quỹ đạo. Chỗ phình của Trái Đất cũng làm mặt phẳng quỹ đạo quay chậm về phía tây, khoảng $5^\circ$ một ngày với trạm, tức là $0{,}3^\circ$ trong mỗi vòng. Vậy mỗi lượt bay cắt xích đạo xa hơn về phía tây khoảng $23{,}6^\circ$ so với lượt trước.
 
 ::: figure fig:iss-ground-track {fig=m1-12-iss-ground-track width=1.0 interactive=iss-ground-track alt="A map of latitude against longitude, from minus 180 to 180 degrees and from minus 90 to 90 degrees. A coloured wavy line, the track of the station, goes three times between the dashed lines at 51.6 degrees north and south. Each wave starts on the equator a little to the west of the one before; numbers 1, 2 and 3 mark the three crossings of the equator going north, and a short arrow shows the shift of 23.3 degrees."}
-Vết trên mặt đất của Trạm Vũ trụ Quốc tế qua ba vòng, trên một bản đồ kinh độ và vĩ độ. Hình dùng chu kì và độ nghiêng từ các yếu tố của ngày 16 tháng 12 năm 2026, và lượt bay đầu tiên bắt đầu tại một điểm nút lên ở kinh độ 0. Vết nằm giữa các vĩ độ $\pm 51{,}6^\circ$ (nét đứt). Mỗi lượt bay cắt xích đạo xa hơn về phía tây $23{,}3^\circ$ so với lượt trước. Trên trang web, trạm di chuyển dọc theo vết, và bạn có thể đặt độ nghiêng và độ cao để xem vết thay đổi thế nào.
+Vết trên mặt đất của Trạm Vũ trụ Quốc tế qua ba vòng, trên một bản đồ kinh độ và vĩ độ. Hình dùng chu kì và độ nghiêng từ các yếu tố của ngày 16 tháng 12 năm 2026, và lượt bay đầu tiên bắt đầu tại một điểm nút lên ở kinh độ 0. Hình bỏ qua sự quay chậm của mặt phẳng quỹ đạo. Vết nằm giữa các vĩ độ $\pm 51{,}6^\circ$ (nét đứt). Mỗi lượt bay cắt xích đạo xa hơn về phía tây $23{,}3^\circ$ so với lượt trước. Trên trang web, trạm di chuyển dọc theo vết, và bạn có thể đặt độ nghiêng và độ cao để xem vết thay đổi thế nào.
 :::
 
 ## Vệ tinh dẫn đường và bước sang thuyết tương đối {#sec:gps}
 
 Các vệ tinh của [Hệ thống Định vị Toàn cầu]{.idx} bay quanh Trái Đất hai vòng trong mỗi ngày sao. Với $T = 43\,082\ \mathrm{s}$, @eq:kepler-third-law cho $a = 26\,562\ \mathrm{km}$, độ cao $20\,184\ \mathrm{km}$, và tốc độ $3{,}87\ \mathrm{km/s}$. Mỗi vệ tinh mang một đồng hồ nguyên tử và phát đi thời gian. Một máy thu tìm khoảng cách đến mỗi vệ tinh từ thời gian tín hiệu đi đến. Ánh sáng đi $30\ \mathrm{cm}$ trong một nano giây, nên sai số một micro giây của một đồng hồ là sai số 300 m của vị trí.
 
-Ở đây cơ học Newton không đủ. Hai hiệu ứng của thuyết tương đối làm thay đổi nhịp của các đồng hồ trên vệ tinh. Đồng hồ chuyển động chạy chậm, theo tỉ lệ $v^2/(2c^2)$, khoảng $7\ \mathrm{\mu s}$ một ngày ở tốc độ $3{,}87\ \mathrm{km/s}$. Đồng hồ ở cao hơn trong trường hấp dẫn của Trái Đất chạy nhanh, theo tỉ lệ $GM_\oplus(1/R_\oplus - 1/a)/c^2$, khoảng $46\ \mathrm{\mu s}$ một ngày. Hiệu ứng tổng cộng là một đồng hồ trên vệ tinh nhanh hơn một đồng hồ trên mặt đất khoảng $38\ \mathrm{\mu s}$ mỗi ngày. Nếu không hiệu chỉnh, sai số vị trí sẽ tăng khoảng 11 km mỗi ngày. Các đồng hồ được chỉnh để chạy chậm đúng lượng này trước khi phóng [@ashby2003]. Tập R1 suy ra cả hai hiệu ứng. Bản thân quỹ đạo, với chu kì và độ cao của nó, hoàn toàn là cơ học Newton.
+Ở đây cơ học Newton không đủ. Hai hiệu ứng của thuyết tương đối làm thay đổi nhịp của các đồng hồ trên vệ tinh. Đồng hồ chuyển động chạy chậm, theo tỉ lệ $v^2/(2c^2)$, tức là $7{,}21\ \mathrm{\mu s}$ một ngày ở tốc độ $3{,}874\ \mathrm{km/s}$. Đồng hồ ở cao hơn trong trường hấp dẫn của Trái Đất chạy nhanh, theo tỉ lệ $GM_\oplus(1/R_\oplus - 1/a)/c^2$, tức là $45{,}65\ \mathrm{\mu s}$ một ngày. Hiệu ứng tổng cộng là một đồng hồ trên vệ tinh nhanh hơn một đồng hồ trên mặt đất khoảng $38\ \mathrm{\mu s}$ mỗi ngày. Nếu không hiệu chỉnh, sai số vị trí sẽ tăng hơn 11 km mỗi ngày. Các đồng hồ được chỉnh để chạy chậm đúng lượng này trước khi phóng [@ashby2003]. Tập R1 suy ra cả hai hiệu ứng. Bản thân quỹ đạo, với chu kì và độ cao của nó, hoàn toàn là cơ học Newton.
 
 ::: check chk:satellites
 1. Một vệ tinh bay đúng 16 vòng một ngày trên một quỹ đạo tròn. Tìm độ cao của nó so với xích đạo.

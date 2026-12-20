@@ -1,7 +1,7 @@
 ---
 title: Năng lượng quỹ đạo
 source: content/M1-mechanics/12-orbits/06-orbital-energy.md
-source_hash: "086f7a83"
+source_hash: "64e30318"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Bây giờ thay @eq:orbit-energy-axis vào năng lượng $\tfrac12 mv^2 - GMm/r
 $$ v^2 = GM\left( \frac{2}{r} - \frac{1}{a} \right). $$ {#eq:vis-viva}
 :::
 
-Đây là **phương trình vis-viva**. Tên này là tiếng Latin, nghĩa là "lực sống", tên cũ của $mv^2$. Nó cho tốc độ ở mỗi khoảng cách $r$ của một quỹ đạo chỉ từ $a$. Trên một đường tròn, $r = a$ và nó cho $v^2 = GM/a$, tốc độ trên quỹ đạo tròn. Ở điểm cận tâm và điểm viễn tâm, nó cho hai tốc độ cực trị. Sao chổi Halley có $q = 0{,}575\ \mathrm{au}$ và $a = 17{,}93\ \mathrm{au}$. @eq:vis-viva cho $55{,}1\ \mathrm{km/s}$ ở điểm cận nhật và $0{,}90\ \mathrm{km/s}$ ở điểm viễn nhật. Tỉ số hai tốc độ là $61$, bằng tỉ số các khoảng cách, đúng như định luật diện tích đòi hỏi.
+Đây là **phương trình vis-viva**. Tên này là tiếng Latin, nghĩa là "lực sống", tên cũ của $mv^2$. Nó cho tốc độ ở mỗi khoảng cách $r$ của một quỹ đạo chỉ từ $a$. Trên một đường tròn, $r = a$ và nó cho $v^2 = GM/a$, tốc độ quỹ đạo tròn. Ở điểm cận tâm và điểm viễn tâm, nó cho hai tốc độ cực trị. Sao chổi Halley có $q = 0{,}575\ \mathrm{au}$ và $a = 17{,}93\ \mathrm{au}$. @eq:vis-viva cho $55{,}1\ \mathrm{km/s}$ ở điểm cận nhật và $0{,}90\ \mathrm{km/s}$ ở điểm viễn nhật. Tỉ số hai tốc độ là $61$, bằng tỉ số các khoảng cách, đúng như định luật diện tích đòi hỏi.
 
 Trước khi dùng các công thức này, hãy kiểm tra đơn vị của chúng. Một công thức vật lí có đơn vị sai thì sai, dù các con số của nó thế nào.
 
@@ -47,7 +47,7 @@ Xét $E \ge 0$ và $L \ne 0$. Theo @eq:effective-potential, $U_\text{eff}(r) < 0
 $$ v_\text{esc} = \sqrt2\,v_c. $$ {#eq:escape-circular}
 :::
 
-Thoát là một điều kiện về năng lượng, không phải về hướng ngắm. Ở bề mặt Trái Đất, tốc độ thoát là $11{,}19\ \mathrm{km/s}$. Trạm Vũ trụ Quốc tế chuyển động với tốc độ $7{,}66\ \mathrm{km/s}$ ở $r = 6795\ \mathrm{km}$, nơi tốc độ thoát là $10{,}83\ \mathrm{km/s}$. Một tàu rời trạm chỉ cần thêm $3{,}17\ \mathrm{km/s}$ theo chiều chuyển động. Xét về tốc độ, bước lên quỹ đạo đã là phần lớn quãng đường đến lúc thoát.
+Thoát là một điều kiện về năng lượng, không phải về hướng ngắm. Ở bề mặt Trái Đất, tốc độ thoát là $11{,}18\ \mathrm{km/s}$. Trạm Vũ trụ Quốc tế chuyển động với tốc độ $7{,}66\ \mathrm{km/s}$ ở $r = 6795\ \mathrm{km}$, nơi tốc độ thoát là $10{,}83\ \mathrm{km/s}$. Một tàu rời trạm chỉ cần thêm $3{,}17\ \mathrm{km/s}$ theo chiều chuyển động. Xét về tốc độ, bước lên quỹ đạo đã là phần lớn quãng đường đến lúc thoát.
 
 Quy tắc này cũng đúng quanh Mặt Trời. Ở $1\ \mathrm{au}$, tốc độ thoát khỏi Mặt Trời là $42{,}1\ \mathrm{km/s}$. Trái Đất đã chuyển động với tốc độ $29{,}8\ \mathrm{km/s}$. Một tàu thăm dò rời Trái Đất theo chiều chuyển động của Trái Đất chỉ cần thêm $12{,}3\ \mathrm{km/s}$, so với Trái Đất và ở xa nó, để rời Hệ Mặt Trời.
 
@@ -59,25 +59,25 @@ Một vệ tinh trên một đường tròn bán kính $r_1$ phải chuyển san
 Một quỹ đạo chuyển Hohmann từ một đường tròn bán kính $r_1$ sang một đường tròn bán kính $r_2 = 2{,}5\,r_1$. Một lần đốt $\Delta v_1$ theo chiều chuyển động tại $P$ đưa tàu lên elip chuyển (tô màu), có điểm cận tâm $P$ và điểm viễn tâm $A$. Nửa vòng sau, lần đốt thứ hai $\Delta v_2$ tại $A$ lại biến quỹ đạo thành đường tròn. Trên trang web, bạn đặt $r_2/r_1$; elip, hai lần đốt và thời gian bay thay đổi theo.
 :::
 
-Elip chuyển có $r_p = r_1$ và $r_a = r_2$, nên bán trục lớn của nó là $a_t = (r_1 + r_2)/2$. Phương trình vis-viva cho tốc độ của nó tại $P$ và $A$. Các tốc độ trên quỹ đạo tròn là $\sqrt{GM/r_1}$ và $\sqrt{GM/r_2}$. Hai lần đốt bù các hiệu số:
+Elip chuyển có $r_p = r_1$ và $r_a = r_2$, nên bán trục lớn của nó là $a_t = (r_1 + r_2)/2$. Phương trình vis-viva cho tốc độ của nó tại $P$ và $A$. Các tốc độ quỹ đạo tròn là $\sqrt{GM/r_1}$ và $\sqrt{GM/r_2}$. Hai lần đốt bù các hiệu số:
 $$ \Delta v_1 = \sqrt{\frac{GM}{r_1}}\left( \sqrt{\frac{2r_2}{r_1 + r_2}} - 1 \right), \qquad \Delta v_2 = \sqrt{\frac{GM}{r_2}}\left( 1 - \sqrt{\frac{2r_1}{r_1 + r_2}} \right). $$ {#eq:hohmann}
 Cả hai lần đốt đều theo chiều chuyển động. Chuyến bay kéo dài nửa chu kì của elip, $t = \pi\sqrt{a_t^3/(GM)}$.
 
 ::: example ex:hohmann-geo (Từ một quỹ đạo thấp lên quỹ đạo địa tĩnh)
 Một vệ tinh ở trên một đường tròn cao 300 km so với mặt đất, tại $r_1 = 6678\ \mathrm{km}$. Nó phải lên quỹ đạo địa tĩnh của Mục 12.7, tại $r_2 = 42\,164\ \mathrm{km}$. Tìm hai lần đốt và thời gian bay. Dùng $GM_\oplus = \const[4]{GM_E}$.
 
-Các tốc độ trên quỹ đạo tròn là $7{,}726\ \mathrm{km/s}$ và $3{,}075\ \mathrm{km/s}$. Elip chuyển có $a_t = 24\,421\ \mathrm{km}$. @eq:vis-viva cho các tốc độ của nó:
+Các tốc độ quỹ đạo tròn là $7{,}726\ \mathrm{km/s}$ và $3{,}075\ \mathrm{km/s}$. Elip chuyển có $a_t = 24\,421\ \mathrm{km}$. @eq:vis-viva cho các tốc độ của nó:
 $$ v_P = \sqrt{GM_\oplus\left( \frac{2}{r_1} - \frac{1}{a_t} \right)}, \qquad v_A = \sqrt{GM_\oplus\left( \frac{2}{r_2} - \frac{1}{a_t} \right)}, $$
 bằng $10{,}152\ \mathrm{km/s}$ và $1{,}608\ \mathrm{km/s}$. Vậy $\Delta v_1 = 2{,}426\ \mathrm{km/s}$, $\Delta v_2 = 1{,}467\ \mathrm{km/s}$, và tổng là $3{,}893\ \mathrm{km/s}$. Chuyến bay kéo dài $\pi\sqrt{a_t^3/(GM_\oplus)} = 18\,990\ \mathrm{s}$, tức 5,3 giờ. @fig:hohmann-geo vẽ chuyến bay theo đúng tỉ lệ.
 
-Lần đốt thứ hai nhỏ hơn, dù tàu chậm nhất tại $A$. Ở đó tốc độ trên quỹ đạo tròn cũng nhỏ. Một lần phóng thật lên quỹ đạo địa tĩnh còn phải xoay mặt phẳng quỹ đạo về mặt phẳng xích đạo, và việc này tốn thêm.
+Lần đốt thứ hai nhỏ hơn, dù tàu chậm nhất tại $A$. Ở đó tốc độ quỹ đạo tròn cũng nhỏ. Một lần phóng thật lên quỹ đạo địa tĩnh còn phải xoay mặt phẳng quỹ đạo về mặt phẳng xích đạo, và việc này tốn thêm.
 :::
 
 ::: figure fig:hohmann-geo {fig=m1-12-hohmann-geo width=0.5 alt="The Earth to scale at the centre, with a circle close outside it for the low orbit 300 km up and a large circle, more than six times as wide, for the geostationary orbit. A half ellipse in colour goes from the right side of the low orbit, over the top, to the left side of the large circle. An arrow along the orbit at the start of the half ellipse is the first burn, Delta v_1, and a shorter arrow at its end is the second burn, Delta v_2."}
 Quỹ đạo chuyển của @ex:hohmann-geo theo đúng tỉ lệ, từ một lần chạy của chương trình sims/M1/hohmann. Tàu đi một vòng trên quỹ đạo thấp và thực hiện lần đốt thứ nhất $2{,}426\ \mathrm{km/s}$. Nó bay tự do $18\,990\ \mathrm{s}$ trên nửa elip, và thực hiện lần đốt thứ hai $1{,}467\ \mathrm{km/s}$ tại $42\,164\ \mathrm{km}$. Độ dài của các mũi tên tỉ lệ với các lần đốt.
 :::
 
-Cũng hai lần đốt ấy đưa một tàu thăm dò từ Trái Đất đến Sao Hỏa, với Mặt Trời là tâm và các đường tròn bán kính $1\ \mathrm{au}$ và $1{,}524\ \mathrm{au}$. @eq:hohmann cho $\Delta v_1 = 2{,}94\ \mathrm{km/s}$ và $\Delta v_2 = 2{,}65\ \mathrm{km/s}$, so với các tốc độ trên quỹ đạo tròn quanh Mặt Trời. Chuyến bay kéo dài 259 ngày. Sao Hỏa phải ở đầu kia của elip khi tàu đến đó. Trong 259 ngày, Sao Hỏa đi được $136^\circ$ trên quỹ đạo của nó, nên lúc phóng nó phải ở trước Trái Đất $44^\circ$. Điều đó xảy ra một lần trong mỗi chu kì giao hội 780 ngày. Đó là lí do các sứ mệnh đến Sao Hỏa khởi hành trong những cửa sổ cách nhau khoảng 26 tháng.
+Cũng hai lần đốt ấy đưa một tàu thăm dò từ Trái Đất đến Sao Hỏa, với Mặt Trời là tâm và các đường tròn bán kính $1\ \mathrm{au}$ và $1{,}524\ \mathrm{au}$. @eq:hohmann cho $\Delta v_1 = 2{,}95\ \mathrm{km/s}$ và $\Delta v_2 = 2{,}65\ \mathrm{km/s}$, so với các tốc độ quỹ đạo tròn quanh Mặt Trời. Chuyến bay kéo dài 259 ngày. Sao Hỏa phải ở đầu kia của elip khi tàu đến đó. Trong 259 ngày, Sao Hỏa đi được $136^\circ$ trên quỹ đạo của nó, nên lúc phóng nó phải ở trước Trái Đất $44^\circ$. Điều đó xảy ra một lần trong mỗi chu kì giao hội 780 ngày. Đó là lí do các sứ mệnh đến Sao Hỏa khởi hành trong những cửa sổ cách nhau khoảng 26 tháng.
 
 ## Muốn đuổi kịp, hãy chạy chậm lại {#sec:catch-up}
 
@@ -92,14 +92,14 @@ Muốn đuổi kịp, hãy đốt về phía sau. Quỹ đạo mới nhỏ hơn,
 ::: example ex:catch-up (Thu hẹp khoảng cách 50 km)
 Một tàu chở hàng ở trên quỹ đạo tròn $r = 6778\ \mathrm{km}$, ở sau một trạm vũ trụ $50\ \mathrm{km}$ trên cùng quỹ đạo. Nó phải gặp trạm sau một vòng. Tìm lần đốt.
 
-Tốc độ trên quỹ đạo tròn là $v = \sqrt{GM_\oplus/r} = 7{,}669\ \mathrm{km/s}$, và chu kì là $T = 5553{,}5\ \mathrm{s}$. Trạm đi 50 km trong $6{,}52\ \mathrm{s}$, nên quỹ đạo chỉnh pha phải có chu kì $T' = T - 6{,}52\ \mathrm{s}$. Theo @eq:kepler-third-law, $a \propto T^{2/3}$, nên
+Tốc độ quỹ đạo tròn là $v = \sqrt{GM_\oplus/r} = 7{,}669\ \mathrm{km/s}$, và chu kì là $T = 5553{,}5\ \mathrm{s}$. Trạm đi 50 km trong $6{,}52\ \mathrm{s}$, nên quỹ đạo chỉnh pha phải có chu kì $T' = T - 6{,}52\ \mathrm{s}$. Theo @eq:kepler-third-law, $a \propto T^{2/3}$, nên
 $$ a' = r\left( \frac{T'}{T} \right)^{2/3}, $$
 nhỏ hơn $r$ một lượng $5{,}31\ \mathrm{km}$. Với @eq:vis-viva tại điểm đốt, tốc độ ở đó là $v' = \sqrt{GM_\oplus(2/r - 1/a')}$, nhỏ hơn $v$ một lượng $3{,}0\ \mathrm{m/s}$. Vậy tàu đốt về phía sau $3{,}0\ \mathrm{m/s}$, nửa vòng sau thì xuống thấp hơn đường tròn $10{,}6\ \mathrm{km}$, và gặp trạm sau một vòng. Ở đó nó đốt về phía trước $3{,}0\ \mathrm{m/s}$.
 :::
 
 ::: check chk:orbital-energy
 1. Hai vệ tinh có cùng $a$. Một vệ tinh ở trên một đường tròn, vệ tinh kia trên một elip với $e = 0{,}5$. Vệ tinh nào có năng lượng lớn hơn? Vệ tinh nào có chu kì dài hơn?
-2. Một vật ở $r = a$ trên một elip. Chứng tỏ rằng tốc độ của nó ở đó bằng tốc độ trên quỹ đạo tròn tại $r = a$, dù $e$ bằng bao nhiêu.
+2. Một vật ở $r = a$ trên một elip. Chứng tỏ rằng tốc độ của nó ở đó bằng tốc độ quỹ đạo tròn tại $r = a$, dù $e$ bằng bao nhiêu.
 3. Tìm tốc độ thoát từ bề mặt Mặt Trăng, với $GM = 4{,}905 \times 10^{12}\ \mathrm{m^3/s^2}$ và $R = 1737\ \mathrm{km}$.
 4. Một quỹ đạo chuyển Hohmann đi vào trong, từ $r_2$ đến $r_1 < r_2$. Hai lần đốt là về phía trước hay về phía sau?
 :::

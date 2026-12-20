@@ -1,7 +1,7 @@
 ---
 title: Các định luật Kepler
 source: content/M1-mechanics/12-orbits/01-keplers-laws.md
-source_hash: "07600352"
+source_hash: "c6e52670"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -57,7 +57,7 @@ Với quỹ đạo, ta đo từ tiêu điểm, không đo từ tâm. Đặt vậ
 $$ r = \frac{p}{1 + e\cos\theta}, \qquad p = a(1 - e^2). $$ {#eq:ellipse-polar}
 Tại $\theta = 0$, phương trình cho $r_p = p/(1 + e)$, tại $\theta = \pi$ nó cho $r_a = p/(1 - e)$, và tại $\theta = \pm\pi/2$ nó cho $r = p$. math3:S24, Chương 5 và 7, suy ra @eq:ellipse-polar từ định nghĩa với hai tiêu điểm. Ở Mục 12.4, cũng phương trình này được rút ra từ định luật II Newton.
 
-Sao Hỏa cho thấy việc nhận ra elip khó đến mức nào. Với quỹ đạo của nó ngày 1 tháng 1 năm 2025, Horizons cho $r_p = 1{,}3814\ \mathrm{au}$ và $r_a = 1{,}6661\ \mathrm{au}$. Vậy $a = (r_p + r_a)/2 = 1{,}5237\ \mathrm{au}$ và $e = (r_a - r_p)/(r_a + r_p) = 0{,}0934$. Elip bị dẹt một lượng $1 - b/a = 1 - \sqrt{1 - e^2} = 0{,}0044$, chưa đến nửa phần trăm, mà mắt không thể thấy trong @fig:opening-mars-ellipse. Nhưng Mặt Trời lệch khỏi tâm một khoảng $ae = 0{,}142\ \mathrm{au}$, bằng 9 phần trăm của $a$. Độ lệch của tiêu điểm là bậc nhất theo $e$, còn độ dẹt là bậc hai. Vì thế một đường tròn có Mặt Trời dời khỏi tâm đã khớp rất gần với số liệu của Tycho, nhưng vẫn sai khác 8 phút góc.
+Sao Hỏa cho thấy việc nhận ra elip khó đến mức nào. Với quỹ đạo của nó ngày 1 tháng 1 năm 2025, Horizons cho $r_p = 1{,}381\,37\ \mathrm{au}$ và $r_a = 1{,}666\,10\ \mathrm{au}$. Vậy $a = (r_p + r_a)/2 = 1{,}5237\ \mathrm{au}$ và $e = (r_a - r_p)/(r_a + r_p) = 0{,}0934$. Elip bị dẹt một lượng $1 - b/a = 1 - \sqrt{1 - e^2} = 0{,}0044$, chưa đến nửa phần trăm, mà mắt không thể thấy trong @fig:opening-mars-ellipse. Nhưng Mặt Trời lệch khỏi tâm một khoảng $ae = 0{,}142\ \mathrm{au}$, bằng 9 phần trăm của $a$. Độ lệch của tiêu điểm là bậc nhất theo $e$, còn độ dẹt là bậc hai. Vì thế một đường tròn có Mặt Trời dời khỏi tâm đã khớp rất gần với số liệu của Tycho, nhưng vẫn sai khác 8 phút góc.
 
 ## Định luật III trong số liệu {#sec:third-law-data}
 
@@ -67,7 +67,7 @@ Giá trị $a$ của các hành tinh trải rộng 78 lần, và giá trị $T$ 
 Định luật III Kepler cho tám hành tinh, từ các vị trí của JPL Horizons [@park2021; @horizons2026]. (a) Chu kì theo bán trục lớn trên các thang logarit; đường nét đứt có hệ số góc 3/2. (b) Phần còn dư: đại lượng $4\pi^2a^3/(T^2 \cdot GM_\odot) - 1$, tính bằng phần nghìn. Các thanh sai số là một sai số chuẩn của giá trị trung bình trên khoảng thời gian của số liệu. Các hành tinh vòng trong nằm trên giá trị không. Các hành tinh khổng lồ nằm trên giá trị không từ 0,6 đến 1,7 phần nghìn. Mỗi điểm rỗng cho khối lượng của hành tinh và của các hành tinh nằm bên trong quỹ đạo của nó, tính theo khối lượng của Mặt Trời. Sao Thổ, Sao Thiên Vương và Sao Hải Vương nằm gần điểm rỗng của chúng, còn Sao Mộc nằm dưới điểm rỗng của nó.
 :::
 
-Hệ số góc của đường khớp là 1,4998. Hình (b) xem xét kĩ hơn. Với mỗi hành tinh, nó tính $4\pi^2 a^3/T^2$, mà theo @eq:kepler-third-circular chính là $GM$ của Mặt Trời, rồi chia cho giá trị $GM_\odot = \const{GM_sun}$ của IAU [@prsa2016]. Từ Sao Thủy đến Sao Hỏa, tỉ số này bằng 1, sai khác không quá $2 \times 10^{-5}$. Với Sao Mộc, nó bằng $1 + (0{,}60 \pm 0{,}06) \times 10^{-3}$, cách 1 mười lần sai số chuẩn. Định luật III đúng cho mọi hành tinh đến hai phần nghìn, và số liệu thấy một sai lệch nhỏ với các hành tinh khổng lồ. Mục 12.5 tìm ra nguyên nhân: Sao Mộc có khối lượng khoảng một phần nghìn khối lượng Mặt Trời, và định luật chỉ có $M$ bỏ qua khối lượng này. Khối lượng của Sao Mộc dự đoán 0,96 phần nghìn, còn số liệu cho 0,60. Lực hút của các hành tinh khác, mà định luật cũng bỏ qua, có ảnh hưởng ở mức này.
+Hệ số góc của đường khớp là 1,4998. Hình (b) xem xét kĩ hơn. Với mỗi hành tinh, nó tính $4\pi^2 a^3/T^2$, mà theo @eq:kepler-third-circular chính là $GM$ của Mặt Trời, rồi chia cho giá trị $GM_\odot = \const{GM_sun}$ của IAU [@prsa2016]. Từ Sao Thủy đến Sao Hỏa, tỉ số này bằng 1, sai khác không quá $2 \times 10^{-5}$. Với Sao Mộc, nó bằng $1 + (0{,}60 \pm 0{,}06) \times 10^{-3}$, cách 1 mười lần sai số chuẩn. Định luật III đúng cho mọi hành tinh đến hai phần nghìn, và số liệu thấy một sai lệch nhỏ với các hành tinh khổng lồ. Mục 12.5 tìm ra nguyên nhân: Sao Mộc có khối lượng khoảng một phần nghìn khối lượng Mặt Trời, và định luật chỉ có $M$ bỏ qua khối lượng này. Khối lượng của Sao Mộc và của bốn hành tinh vòng trong dự đoán 0,96 phần nghìn, còn số liệu cho 0,60. Lực hút của các hành tinh khác, mà định luật cũng bỏ qua, có ảnh hưởng ở mức này.
 
 ::: example ex:mars-period (Chu kì của Sao Hỏa từ quỹ đạo của nó)
 Trái Đất có $a_\oplus = 1{,}000\,00\ \mathrm{au}$ và $T_\oplus = 365{,}256\ \mathrm{d}$. Sao Hỏa có $a = 1{,}523\,69\ \mathrm{au}$. Tìm chu kì của Sao Hỏa từ định luật III, và so sánh với giá trị đo được 686,98 ngày.

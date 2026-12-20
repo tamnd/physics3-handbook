@@ -1,12 +1,12 @@
 ---
 title: Bài tập
 source: content/M1-mechanics/12-orbits/exercises.md
-source_hash: "6e1aac58"
+source_hash: "969120c1"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
 
-Lấy $G = \const[4]{G}$, $GM_\odot = \const[4]{GM_sun}$, $GM_\oplus = \const[4]{GM_E}$, $R_\oplus = 6371\ \mathrm{km}$ và $1\ \mathrm{au} = \const[4]{au}$, trừ khi bài cho khác. Coi vật trung tâm là đứng yên, như trong @mod:kepler-problem.
+Lấy $G = \const[4]{G}$, $GM_\odot = \const[4]{GM_sun}$, $GM_\oplus = \const[4]{GM_E}$, $R_\oplus = \const[4]{R_E}$ và $1\ \mathrm{au} = \const[4]{au}$, trừ khi bài cho khác. Coi vật trung tâm là đứng yên, như trong @mod:kepler-problem.
 
 ## Các định luật Kepler
 

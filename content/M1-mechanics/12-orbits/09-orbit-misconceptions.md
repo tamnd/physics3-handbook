@@ -9,7 +9,7 @@ Orbits are far from daily life, and the pictures that people use for them come f
 
 *Why it seems right.* On the ground every moving thing stops unless something pushes it, because friction and the air take away its motion.
 
-*The physics.* No force is needed along the motion. With no force a body moves on a straight line at a constant speed. Gravity is the only force on a satellite, and it points at the centre of the Earth, at right angles to the motion on a circle. So it bends the path and does not change the speed. The satellite falls all the time, and the ground curves away under it as fast as it falls. This is the circular orbit of @sec:circular-orbits. An engine is needed only to replace what the thin air takes away, as for the station of @sec:iss.
+*The physics.* No force is needed along the motion. With no force a body moves on a straight line at a constant speed. Above the air, gravity is the only force on a satellite, and it points at the centre of the Earth, at right angles to the motion on a circle. So it bends the path and does not change the speed. The satellite falls all the time, and the ground curves away under it as fast as it falls. This is the circular orbit of @sec:circular-orbits. An engine is needed only to replace what the thin air takes away, as for the station of @sec:iss.
 :::
 
 ::: misconception mis:orbit-weightless (There is no gravity on the space station)
@@ -17,7 +17,7 @@ Orbits are far from daily life, and the pictures that people use for them come f
 
 *Why it seems right.* The crew float, and the films say "zero gravity".
 
-*The physics.* At the height of the station, 417 km, gravity is $8.63\ \mathrm{m/s^2}$, 88 percent of its value on the ground. Without it the station would fly off on a straight line. The crew float because they and the station fall together with the same acceleration, so the floor does not push on them. You feel the same for a moment at the top of a jump. See @sec:iss.
+*The physics.* At the height of the station, 417 km, gravity is $8.63\ \mathrm{m/s^2}$, 88 percent of its value on the ground. Without it the station would fly off on a straight line. The crew float because they and the station fall together with the same acceleration, so the floor does not push on them. You feel the same during a jump, while your feet are off the ground. See @sec:iss.
 :::
 
 ::: misconception mis:seasons-distance (The seasons come from the distance to the Sun)
