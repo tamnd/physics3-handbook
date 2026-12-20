@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/M2-oscillations-and-waves/08-standing-waves/exercises.md
-source_hash: "14b81303"
+source_hash: "32b96884"
 translator: agent:e1ch03
 reviewed_by: ""
 ---
@@ -84,4 +84,30 @@ Một sợi dây bị một thanh phẳng đẩy lệch sang bên, nên có hìn
 
 ::: figure fig:stw-exr-pluck-shape {fig=m2-08-exr-pluck-shape width=0.9}
 Hình dạng của sợi dây ở @exr:stw-two-corners lúc được thả ra.
+:::
+
+## Bài thực hành và dữ liệu
+
+::: exercise exr:stw-lab-heavier-bottle {level=1 kind=computation}
+Trong số đo mô phỏng của @lab:stw-string-tube, sợi dây với một chai $\qty{1.046}{kg}$ cho hệ số góc $f_1 = \qty{77.14}{Hz}$. Bạn treo một chai $\qty{2.05}{kg}$ vào cùng sợi dây đó, với cùng chiều dài $L$. (a) Dự đoán $f_1$ mới và tần số của bốn múi. (b) Cái loa chỉ rung sợi dây tốt dưới $\qty{500}{Hz}$. Bây giờ bạn thấy được bao nhiêu mode, và với chai nhẹ thì bao nhiêu?
+:::
+
+::: exercise exr:stw-lab-loop-count {level=2 kind=data}
+Một học sinh làm phần một của @lab:stw-string-tube với một sợi dây giống sợi dây của số đo mô phỏng, với $L = \qty{0.600}{m}$, và không thấy mode có một múi. Học sinh đánh số các mode từ mode đầu tiên thấy được, như ở @fig:stw-exr-loop-count: $n = 1, 2, 3, 4, 5$ tại $f = 154, 231, 309, 386, 463$ Hz. (a) Khớp một đường thẳng với năm điểm, và tìm hệ số góc và tung độ gốc của nó. (b) Tung độ gốc cho bạn biết điều gì? (c) Tìm $v$ với số múi đúng. Tìm thêm $v$ mà học sinh nhận được từ một đường thẳng bị ép đi qua gốc, và so sánh.
+:::
+
+::: figure fig:stw-exr-loop-count {fig=m2-08-exr-loop-count width=0.6}
+Các tần số của @exr:stw-lab-loop-count theo các số mà học sinh gán cho các mode.
+:::
+
+::: exercise exr:stw-lab-one-tone {level=3 kind=derivation}
+Phần hai của @lab:stw-string-tube tìm phần hiệu chỉnh đầu ống từ một phép khớp với mười hai chiều dài. Về nguyên tắc, một âm là đủ. (a) Từ @eq:stw-lab-tube, chứng tỏ rằng hai chiều dài kêu to đầu tiên ở một âm cho $\Delta L = (L_2 - 3L_1)/2$. (b) Tìm $\Delta L$ từ số đo mô phỏng ở $\qty{1000}{Hz}$ và ở $\qty{1800}{Hz}$. (c) Mỗi chiều dài có sai số $\qty{2}{mm}$. Tìm độ bất định của $\Delta L$ từ một âm, và so sánh hai giá trị với phép khớp, $\Delta L = \qty{7.9(10)}{mm}$.
+:::
+
+::: exercise exr:stw-cold-tube {level=2 kind=data}
+Bạn làm lại phần hai của @lab:stw-string-tube trong một nhà để xe ở $\qty{5}{°C}$, với âm $\qty{1000}{Hz}$. Dùng tệp `extract/speed.csv` của bộ dữ liệu `speed-of-sound-air`. (a) Tìm hiệu $L_2 - L_1$ dự kiến ở độ ẩm 50 phần trăm, và so sánh nó với hiệu ở $\qty{22}{°C}$. (b) Nhiệt độ phải thay đổi bao nhiêu độ để $L_2 - L_1$ dịch đi $\qty{1}{mm}$? Cái ống của bài thực hành, với sai số $\qty{2}{mm}$ trên mỗi chiều dài, có dùng làm nhiệt kế được không? (c) Tìm hiệu giữa tốc độ trong không khí khô và trong không khí có độ ẩm 100 phần trăm, ở $\qty{5}{°C}$ và ở $\qty{30}{°C}$. Vì sao độ ẩm quan trọng hơn trong không khí ấm?
+:::
+
+::: exercise exr:stw-lab-guitar-check {level=2 kind=context}
+Dây đàn guitar của @ex:stw-guitar có $\mu = \qty{0.40}{g/m}$, và nó được lên dây bằng lực căng. (a) Một cân nhà bếp đọc đến $\qty{1}{g}$ cân một đoạn $\qty{2.0}{m}$ của dây này. Điều đó cho độ bất định bao nhiêu với $\mu$, và với tốc độ $\sqrt{F_\mathrm{T}/\mu}$? (b) Bạn cần một đoạn dài bao nhiêu để biết $\mu$ đến 2 phần trăm, như với sợi dây của bài thực hành? (c) Hãy đề xuất một cách tìm $\mu$ của dây đàn bằng phương pháp của phần một của bài thực hành, và nói những đại lượng nào bạn phải đo.
 :::

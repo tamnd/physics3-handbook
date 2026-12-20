@@ -1,7 +1,7 @@
 ---
 title: Chuỗi Fourier
 source: content/M2-oscillations-and-waves/08-standing-waves/04-stw-fourier-series.md
-source_hash: "a8b73733"
+source_hash: "b0f2c23b"
 translator: agent:e1ch03
 reviewed_by: ""
 ---
@@ -108,6 +108,10 @@ Mọi hình dạng mà một sợi dây thật có thể có đều liên tục 
 
 ::: figure fig:stw-coefficient-decay {fig=m2-08-coefficient-decay width=0.8}
 Độ lớn của các hệ số Fourier $\lvert b_n\rvert / h$ theo $n$, trên các trục logarit, với sóng vuông (màu nhấn) và với lần gảy ở chính giữa (màu mực), cùng các đường $1/n$ và $1/n^2$ (nét đứt). Hãy so sánh các độ dốc.
+:::
+
+::: simulation sim:stw-series (Tổng riêng và chỗ vọt lố) {sim=series}
+Chương trình `sims/M2/series` cộng chuỗi sin của sóng vuông và của lần gảy trên một dây dài 1 có hai đầu cố định, rồi so sánh các tổng riêng với các hình dạng. Với sóng vuông, đỉnh đầu tiên của tổng đến hoạ âm $n$ nằm tại $x = 1/(n + 1)$. Chỗ vọt lố bằng $0{,}137$ bước nhảy khi $n = 1$, $0{,}0912$ khi $n = 9$ và $0{,}0895$ khi $n = 199$ và $n = 999$. Giới hạn là $(2\,\mathrm{Si}(\pi)/\pi - 1)/2 = 0{,}0895$, trong đó $\mathrm{Si}(\pi) = 1{,}8519$ là tích phân sin. Sai số căn quân phương trên cả dây vẫn giảm: nó bằng $0{,}0450$ khi $n = 199$ và $0{,}0201$ khi $n = 999$, giảm $2{,}24 = \sqrt{999/199}$ lần. Vậy chuỗi hội tụ theo trung bình, như $n^{-1/2}$, nhưng không hội tụ đều gần bước nhảy. Trên $0{,}1 \le x \le 0{,}9$, xa các bước nhảy, sai số lớn nhất giảm gần như $1/n$, từ $0{,}0989$ khi $n = 20$ xuống $0{,}00206$ khi $n = 1000$. Với lần gảy tại $x = 0{,}2$, sai số lớn nhất nằm ở góc nhọn, bằng $0{,}0316$ khi $n = 20$ và $0{,}000633$ khi $n = 1000$. Với $10^6$ hoạ âm, @eq:stw-parseval cho $1{,}999999189$ với sóng vuông, so với giá trị đúng $2$, và phần đuôi còn thiếu vào khoảng $8/(\pi^2 n) = 8{,}1 \times 10^{-7}$. Hãy đổi các hoạ âm của các tổng bằng cờ `-square` và điểm gảy bằng `-p`.
 :::
 
 ## Đẳng thức Parseval {#sec:stw-parseval}

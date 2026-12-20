@@ -546,6 +546,24 @@ symbols:
     concept: ""
     volume: M2/08-standing-waves
     local: true
+  - latex: \Delta L
+    macro: ""
+    meaning: the end correction of a tube, found by the fit of the lab
+    concept: ""
+    volume: M2/08-standing-waves
+    local: true
+  - latex: L_j
+    macro: ""
+    meaning: the length of the air column at the j-th loud length of the lab
+    concept: ""
+    volume: M2/08-standing-waves
+    local: true
+  - latex: t_j
+    macro: ""
+    meaning: the time (2j - 1)/(4f) in which sound crosses 2j - 1 quarter wavelengths
+    concept: ""
+    volume: M2/08-standing-waves
+    local: true
   # M2 Oscillations and Waves, chapter 10
   - latex: k
     macro: ""
