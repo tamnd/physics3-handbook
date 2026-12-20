@@ -1,0 +1,83 @@
+{
+  "sound_speed_m_per_s": 343,
+  "horn_Hz": 400,
+  "car_m_per_s": 30,
+  "car_approach_Hz": 438.33865814694667,
+  "car_recede_Hz": 367.8284182305602,
+  "car_drop_Hz": 70.51023991638647,
+  "car_ratio": 1.191693290734784,
+  "driver_toward_parked_car_Hz": 434.98542274052545,
+  "line_max_rel_error": 5.684341886080802e-14,
+  "wind_Hz": 400.0000000000085,
+  "ratio_source_half_v": 2,
+  "ratio_observer_half_v": 1.5000000000000213,
+  "car_distances_m": [
+    3,
+    10,
+    30
+  ],
+  "car_fall_s": [
+    0.20003124755382046,
+    0.6666729029494403,
+    2.0000031249920784
+  ],
+  "car_angle_max_rel_error": 0.0000020358989285540474,
+  "mach_half_front_spacing": 0.5,
+  "mach_half_back_spacing": 1.5,
+  "mach_two_angle_deg": 30.000000000000004,
+  "mach_1_2_angle_deg": 56.44269023807929,
+  "lab": [
+    {
+      "period_s": 1.78,
+      "droop_deg": 31.660001863457868,
+      "radius_m": 1.276766600105091,
+      "u_circ_m_per_s": 4.506832102515698,
+      "u_circ_uncertainty_m_per_s": 0.22576631648455814,
+      "f_max_Hz": 4053,
+      "f_max_uncertainty_Hz": 0.7071067811865476,
+      "f_min_Hz": 3949,
+      "f_min_uncertainty_Hz": 0.8366600265340755,
+      "f_Hz": 4000.324168957761,
+      "u_D_m_per_s": 4.418895276180955,
+      "u_D_uncertainty_m_per_s": 0.04918746204524752
+    },
+    {
+      "period_s": 1.46,
+      "droop_deg": 20.678337517686717,
+      "radius_m": 1.40336640947496,
+      "u_circ_m_per_s": 6.039459729179753,
+      "u_circ_uncertainty_m_per_s": 0.2534001550880848,
+      "f_max_Hz": 4074.8,
+      "f_max_uncertainty_Hz": 0.7999999999999999,
+      "f_min_Hz": 3929.4,
+      "f_min_uncertainty_Hz": 0.39999999999999997,
+      "f_Hz": 4000.779370830314,
+      "u_D_m_per_s": 6.176257464830967,
+      "u_D_uncertainty_m_per_s": 0.04344734098403271
+    },
+    {
+      "period_s": 1.19,
+      "droop_deg": 13.567533573753906,
+      "radius_m": 1.4581411303124152,
+      "u_circ_m_per_s": 7.698967164515295,
+      "u_circ_uncertainty_m_per_s": 0.307638371887955,
+      "f_max_Hz": 4093,
+      "f_max_uncertainty_Hz": 0.31622776601683794,
+      "f_min_Hz": 3911.8,
+      "f_min_uncertainty_Hz": 0.7348469228349535,
+      "f_Hz": 4000.3491405156906,
+      "u_D_m_per_s": 7.696382170697574,
+      "u_D_uncertainty_m_per_s": 0.04392049434377493
+    }
+  ],
+  "trace_speed_m_per_s": 6.0928456762898255,
+  "trace_f_max_Hz": 4073.5994451549477,
+  "trace_f_min_Hz": 3930.1708184458253,
+  "trace_f_max_exact_Hz": 4073.5994493886597,
+  "trace_f_min_exact_Hz": 3930.170811078355,
+  "trace_fall_s": 0.5594163078828285,
+  "trace_rise_s": 0.8906156049260034,
+  "one_phone_u_D_m_per_s": 6.092845104892227,
+  "one_phone_f_Hz": 3999.3152850186634,
+  "one_phone_mean_Hz": 4000.600002316515
+}
