@@ -21,12 +21,12 @@ S = 3.0
 @figure("e1-02-dipole-nonuniform", size=(WIDE, 1.6), alt=ALT)
 def nonuniform(c):
     c.view(-1.2, 4.6, -1.15, 1.15)
-    for k in range(16):
-        t = 2 * np.pi * (k + 0.5) / 16
+    for k in range(12):            # 12 evenly spaced lines; the one at k = 0 runs through the dipole
+        t = 2 * np.pi * k / 12
         d = np.array([np.cos(t), np.sin(t)])
         c.segment(0.3 * d, 6 * d, color="light", width=0.6)
-    c.segment((0.3, 0), (4.6, 0), color="light", width=0.6)
-    charge(c, (0, 0), 1, r=0.2, label="Q", pos="below left")
+    charge(c, (0, 0), 1, r=0.2)
+    c.label((0, 0), "Q", pos="below left", gap=12, halo=True)
     c.segment((XM, 0), (XP, 0), color="ink", width=0.8)
     charge(c, (XM, 0), -1, r=0.12)
     charge(c, (XP, 0), 1, r=0.12)

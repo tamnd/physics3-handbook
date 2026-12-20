@@ -1,7 +1,7 @@
 ---
 title: Điện trường
 source: content/E1-electricity-and-magnetism/02-electric-field/index.md
-source_hash: "b07f3df5"
+source_hash: "6a09c06f"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Các đường sức điện của một điện tích $+2q$ và một điện t
 
 Trong một bảo tàng khoa học, một em bé đặt tay lên vòm kim loại của một máy phát tĩnh điện đã tích điện, và tóc em dựng đứng lên, xòe ra. Không có gì chạm vào tóc, nhưng mỗi sợi tóc đều chịu một lực. Một quả bóng bay nhiễm điện hút những mẩu giấy nhỏ cách nó vài xentimét, và một đám mây giông hút các điện tích trong mặt đất ở bên dưới cách một kilômét. Ở Chương 1, định luật Coulomb cho độ lớn và hướng của lực giữa hai điện tích. Định luật đó không nói một điện tích ở chỗ này đẩy được một điện tích ở chỗ kia qua khoảng không bằng cách nào, cũng không nói lực đẩy đến nhanh đến đâu khi một điện tích chuyển động.
 
-Chương này đưa ra câu trả lời của vật lí hiện đại. Mỗi điện tích làm thay đổi không gian xung quanh nó: nó tạo ra một điện trường ở đó. Một điện tích thứ hai chịu tác dụng của điện trường tại chính chỗ của nó, và chỉ tại chỗ đó. @fig:efl-opening là một bản đồ điện trường của hai điện tích. Các đường bắt đầu trên điện tích dương và kết thúc trên điện tích âm, chúng không bao giờ cắt nhau, và ở chỗ chúng nằm sít nhau thì điện trường mạnh. Bạn có thể tính bản đồ này từ định luật Coulomb, và đọc từ bản đồ hướng của lực tác dụng lên một điện tích nhỏ cũng như chỗ điện trường bằng không.
+Chương này đưa ra câu trả lời của vật lí hiện đại. Mỗi điện tích làm thay đổi không gian xung quanh nó: nó tạo ra một điện trường ở đó. Một điện tích thứ hai chịu tác dụng của điện trường tại chính chỗ của nó, và chỉ tại chỗ đó. @fig:efl-opening là một bản đồ điện trường của hai điện tích. Các đường bắt đầu trên điện tích dương. Chúng kết thúc trên điện tích âm hoặc đi ra rất xa, chúng không bao giờ cắt nhau, và ở chỗ chúng nằm sít nhau thì điện trường mạnh. Bạn có thể tính bản đồ này từ định luật Coulomb, và đọc từ bản đồ hướng của lực tác dụng lên một điện tích nhỏ cũng như chỗ điện trường bằng không.
 
 Lúc đầu, điện trường là một cách để sắp xếp việc tính lực. Về sau trong chương, điện trường có đời sống riêng của nó: khi một điện tích chuyển động, sự thay đổi của điện trường của nó truyền ra xa với tốc độ ánh sáng, nên trong một khoảng thời gian ngắn, điện trường tại một điểm ở xa vẫn còn cho thấy chỗ cũ của điện tích. Ở Chương 13, những thay đổi truyền đi đó của điện trường chính là ánh sáng.
 
@@ -22,9 +22,9 @@ Sau chương này, bạn có thể:
 
 - định nghĩa điện trường là lực tác dụng lên một đơn vị điện tích thử, và tính điện trường của một hệ điện tích điểm bằng nguyên lí chồng chất;
 - vẽ và đọc bản đồ đường sức điện, và dùng mật độ của các đường làm hình ảnh cho độ mạnh của điện trường;
-- tính điện trường của một lưỡng cực, một đường thẳng, một vòng tròn, một đĩa và một mặt phẳng bằng tích phân, và kiểm tra mỗi kết quả trong các trường hợp giới hạn của nó;
+- tính điện trường của một lưỡng cực bằng nguyên lí chồng chất và điện trường của một đường thẳng, một vòng tròn, một đĩa và một mặt phẳng bằng tích phân, và kiểm tra mỗi kết quả trong các trường hợp giới hạn của nó;
 - tính chuyển động của một điện tích trong điện trường đều, cùng mômen lực và năng lượng của một lưỡng cực trong điện trường;
-- ước lượng điện trường mà tại đó không khí bị đánh thủng, và dùng nó để giải thích tia lửa điện từ tay nắm cửa;
+- dùng điện trường mà tại đó không khí bị đánh thủng để ước lượng điện tích tạo ra tia lửa điện từ tay nắm cửa;
 - đo cách điện trường của một quả bóng bay nhiễm điện giảm theo khoảng cách, bằng một dụng cụ đo làm từ vỏ lon nước ngọt.
 
 ## Bạn đã sẵn sàng chưa?

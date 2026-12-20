@@ -1,7 +1,7 @@
 ---
 title: Điện tích trong điện trường
 source: content/E1-electricity-and-magnetism/02-electric-field/05-efl-motion.md
-source_hash: "1df9519a"
+source_hash: "cf9870fb"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -23,11 +23,11 @@ Một điện tích dương đi vào điện trường đều giữa hai bản v
 ::: derivation der:efl-parabola (Quỹ đạo của điện tích trong điện trường đều)
 Lấy trục $x$ theo vận tốc ban đầu $v_0$ và trục $y$ theo $\mathbf{E}$, và bắt đầu tính thời gian khi điện tích đi vào điện trường tại gốc tọa độ. Các phương trình chuyển động là $m\ddot{x} = 0$ và $m\ddot{y} = qE$, với $x = y = 0$, $\dot{x} = v_0$ và $\dot{y} = 0$ tại $t = 0$. Nghiệm của chúng là $x = v_0 t$ và $y = qEt^2/(2m)$ (math3:N1, Chương 17). Thay $t = x/v_0$ vào $y$:
 $$ y = \frac{qE}{2mv_0^2}\,x^2 . $$ {#eq:efl-parabola}
-Sau hai bản có chiều dài $l$, tại thời điểm $t = l/v_0$, điện tích có tốc độ theo phương ngang $v_y = qEl/(mv_0)$. Vận tốc của nó hợp với trục $x$ góc $\theta$, với
+Sau hai bản có chiều dài $l$, tại thời điểm $t = l/v_0$, điện tích có tốc độ theo phương $y$ là $v_y = qEl/(mv_0)$. Vận tốc của nó hợp với trục $x$ góc $\theta$, với
 $$ \tan\theta = \frac{v_y}{v_0} = \frac{qEl}{mv_0^2} . $$ {#eq:efl-deflection}
 :::
 
-Độ lệch tăng theo $q/m$ và giảm theo động năng $\tfrac12 mv_0^2$: một hạt nhanh hoặc nặng bị lệch ít hơn. Sau hai bản, quỹ đạo là đường thẳng, và đường thẳng này, kéo dài ngược lại, cắt trục $x$ tại $x = l/2$, điểm giữa của hai bản. Trọng lực không đóng vai trò gì: với một electron trong điện trường $10^4\ \mathrm{N/C}$, lực $eE$ lớn khoảng $2 \times 10^{14}$ lần trọng lượng của nó.
+Độ lệch tăng theo $q/m$ và giảm theo $1/v_0^2$: một hạt nhanh hoặc nặng bị lệch ít hơn. Với động năng $K = \tfrac12 mv_0^2$, @eq:efl-deflection trở thành $\tan\theta = qEl/(2K)$: ở cùng một động năng, khối lượng không còn xuất hiện trong công thức. Sau hai bản, quỹ đạo là đường thẳng, và đường thẳng này, kéo dài ngược lại, cắt trục $x$ tại $x = l/2$, điểm giữa của hai bản. Trọng lực không đóng vai trò gì: với một electron trong điện trường $10^4\ \mathrm{N/C}$, lực $eE$ lớn khoảng $2 \times 10^{14}$ lần trọng lượng của nó.
 
 ## Ống tia âm cực
 
@@ -57,9 +57,9 @@ Năm 1897 chưa ai biết [tia âm cực]{.idx} là gì. Một số nhà vật l
 Ống của Thomson (theo Hình 2 của ông, không đúng tỉ lệ). Tia từ catôt C đi qua các khe ở anôt A và nút B, rồi đi giữa hai bản D và E. Khi chỉ có điện trường, tia cong về phía bản dương (nét đứt). Các cuộn dây bên ngoài ống thêm một từ trường $\mathbf{B}$ trên cùng chiều dài đó, được chỉnh để tia lại đi thẳng.
 :::
 
-Độ lệch @eq:efl-deflection cho $\theta \approx (e/m)El/v^2$ với góc nhỏ, nhưng Thomson không biết $v$. Vì vậy ông thêm một từ trường trên cùng chiều dài đó, và chỉnh nó cho đến khi vết sáng trở về giữa. Chương 7 cho thấy một từ trường $B$ vuông góc với tia đẩy chúng bằng lực $evB$. Khi hai lực cân bằng, $eE = evB$ và $v = E/B$. Thay $v$ này vào độ lệch:
+Độ lệch @eq:efl-deflection cho $\theta \approx (e/m)El/v^2$ với góc nhỏ, nhưng Thomson không biết $v$. Vì vậy ông thêm một từ trường trên cùng chiều dài đó, và chỉnh nó cho đến khi vết sáng trở về giữa. Chương 7 cho thấy một từ trường $B$ vuông góc với tia tác dụng lên tia một lực $evB$. Khi hai lực cân bằng, $eE = evB$ và $v = E/B$. Thay $v$ này vào độ lệch:
 $$ \frac{m}{e} = \frac{B^2 l}{E\theta} . $$ {#eq:efl-thomson}
-Thomson tìm được tốc độ khoảng $\qty{3e7}{m/s}$ và $m/e \approx \qty{1.3e-11}{kg/C}$, với cùng một giá trị khi trong ống có không khí, hiđrô hay cacbon điôxit. Giá trị hiện nay là $\qty{5.69e-12}{kg/C}$. Kết quả của ông lớn gấp 2,3 lần, nhưng có đúng bậc độ lớn. Ion hiđrô trong điện phân có $m/e = \qty{1.04e-8}{kg/C}$, lớn hơn khoảng một nghìn lần. Thomson kết luận rằng tia gồm những hạt nhẹ hơn nhiều so với nguyên tử, hoặc có điện tích lớn hơn nhiều, và chúng như nhau trong mọi chất khí. Những hạt này là electron. @exr:efl-thomson dùng bảng số liệu của ông.
+Thomson tìm được tốc độ khoảng $\qty{3e7}{m/s}$ và $m/e \approx \qty{1.3e-11}{kg/C}$, với cùng một giá trị khi trong ống có không khí, hiđrô hay cacbon điôxit. Giá trị hiện nay là $\qty{5.69e-12}{kg/C}$. Kết quả của ông lớn gấp 2,3 lần giá trị này, nhưng có đúng bậc độ lớn. Ion hiđrô trong điện phân có $m/e = \qty{1.04e-8}{kg/C}$, lớn hơn khoảng một nghìn lần. Thomson kết luận rằng tia gồm những hạt nhẹ hơn nhiều so với nguyên tử, hoặc có điện tích lớn hơn nhiều, và chúng như nhau trong mọi chất khí. Những hạt này là electron. @exr:efl-thomson dùng bảng số liệu của ông.
 
 ::: check chk:efl-motion
 1. Một proton và một electron bắt đầu từ trạng thái nghỉ trong cùng một điện trường đều. So sánh độ lớn và hướng của gia tốc của chúng.

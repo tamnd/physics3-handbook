@@ -1,14 +1,14 @@
 ---
 title: Tóm tắt
 source: content/E1-electricity-and-magnetism/02-electric-field/summary.md
-source_hash: "28e7aec0"
+source_hash: "8aa0db8f"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
 
 - Điện trường. Một điện tích làm thay đổi không gian quanh nó: nó tạo ra một điện trường ở đó. Điện trường tại một điểm là lực tác dụng lên một điện tích thử nhỏ $q_0$ tại điểm đó, chia cho $q_0$: $\mathbf{E} = \mathbf{F}/q_0$, đo bằng N/C (@def:efl-field). Một điện tích $q$ tại điểm đó chịu lực $\mathbf{F} = q\mathbf{E}$, cùng chiều $\mathbf{E}$ khi $q > 0$ và ngược chiều khi $q < 0$.
 - Điện tích điểm. Một điện tích điểm $q$ cho $\mathbf{E} = kq\,\hat{\mathbf{r}}/r^2$ (@eq:efl-point), hướng ra xa điện tích dương và hướng vào điện tích âm. Điện trường của nhiều điện tích cộng lại theo quy tắc cộng vectơ (@eq:efl-superposition). Tại trung điểm của hai điện tích $\pm \qty{5.0}{nC}$ cách nhau \qty{10}{cm}, hai điện trường cộng lại thành $\qty{3.6e4}{N/C}$.
-- Mạnh đến đâu. Điện trường trong tự nhiên đi từ khoảng 100 N/C khi trời quang tới $\qty{5e11}{N/C}$ tại vị trí của electron trong nguyên tử hiđrô. Không khí bị đánh thủng ở khoảng $\qty{3e6}{N/C}$, và một tia lửa điện phóng qua.
+- Mạnh đến đâu. Điện trường trong tự nhiên đi từ khoảng \qty{100}{N/C} khi trời quang tới $\qty{5e11}{N/C}$ tại vị trí của electron trong nguyên tử hiđrô và khoảng $\qty{2e21}{N/C}$ tại bề mặt hạt nhân urani. Không khí bị đánh thủng ở khoảng $\qty{3e6}{N/C}$, và một tia lửa điện phóng qua.
 - Đường sức điện. Một đường sức điện đi theo hướng của $\mathbf{E}$ tại mỗi điểm (@def:efl-field-line). Các đường sức bắt đầu trên các điện tích dương và kết thúc trên các điện tích âm hoặc đi ra rất xa. Số đường tỉ lệ với điện tích, chúng không bao giờ cắt nhau ở chỗ $\mathbf{E} \neq 0$, và mật độ của chúng cho biết độ mạnh của điện trường. Máy tính vẽ chúng bằng cách giải $\mathrm{d}\mathbf{r}/\mathrm{d}s = \mathbf{E}/|\mathbf{E}|$ (@eq:efl-line-ode).
 - Lưỡng cực. Hai điện tích $\pm q$ cách nhau $d$ có mômen lưỡng cực điện $\mathbf{p} = q\mathbf{d}$, hướng từ $-q$ tới $+q$ (@def:efl-dipole). Ở xa, điện trường bằng $2kp/r^3$ trên trục, cùng chiều $\mathbf{p}$, và $kp/r^3$ trên đường trung trực, ngược chiều $\mathbf{p}$ (@eq:efl-dipole-far). Tại $5d$, các giới hạn này sai khác điện trường đúng không quá 2 %. Một phân tử nước là một lưỡng cực với $p = \qty{6.2e-30}{C m}$.
 - Điện tích phân bố liên tục. Chia vật thành các phần nhỏ $\mathrm{d}q = \lambda\,\mathrm{d}l$, $\sigma\,\mathrm{d}A$ hoặc $\rho\,\mathrm{d}V$, rồi lấy tích phân điện trường của các phần đó (@eq:efl-continuous). Dùng tính đối xứng để bỏ các thành phần triệt tiêu nhau, và kiểm tra kết quả ở xa và ở gần.

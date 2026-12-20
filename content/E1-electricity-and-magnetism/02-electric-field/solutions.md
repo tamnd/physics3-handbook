@@ -93,16 +93,6 @@ $$ E = \frac{m_e g}{e} = \frac{9.11 \times 10^{-31} \times 9.81}{1.60 \times 10^
 The force on the electron must point up. The electron is negative, so the field points down. The fair-weather field is $2 \times 10^{12}$ times larger. In the problems of this chapter, the weight of an electron or a proton is much too small to matter.
 :::
 
-::: answer exr:efl-balloon
-About $\qty{5}{µC}$, or $3 \times 10^{13}$ extra electrons.
-:::
-
-::: solution exr:efl-balloon
-The field at the surface of the balloon is $kQ/r^2$. Air breaks down when this field reaches $E_b = \qty{3e6}{N/C}$, so the largest charge is
-$$ Q = \frac{E_b r^2}{k} = \frac{3 \times 10^6 \times 0.12^2}{8.99 \times 10^9}\ \mathrm{C} = \qty{5e-6}{C} , $$
-or $Q/e = 3 \times 10^{13}$ electrons. A real balloon holds less: the rubber is an insulator, so the charge stays on the side that you rubbed, and the field there is larger than the field of a charge spread evenly.
-:::
-
 ::: answer exr:efl-read-map
 (a) Both are positive. (b) $q_A/q_B = 3$. (c) Between the charges, at $0.37$ of $AB$ from $B$.
 :::
@@ -113,16 +103,6 @@ or $Q/e = 3 \times 10^{13}$ electrons. A real balloon holds less: the rubber is 
 (b) Eighteen lines leave $A$ and six leave $B$. The number of lines is in proportion to the charge, so $q_A/q_B = 18/6 = 3$.
 
 (c) Between two charges of the same sign, the fields have opposite directions, so the zero is between them, where the lines of the two charges turn away from each other. Let the zero be at the distance $s$ from $B$, with $AB = 1$. Then $3/(1 - s)^2 = 1/s^2$, so $1 - s = \sqrt3\,s$ and $s = 1/(1 + \sqrt3) = 0.37$. The zero is closer to the smaller charge.
-:::
-
-::: answer exr:efl-water
-$\qty{8.9e8}{N/C}$ on the axis and $\qty{4.4e8}{N/C}$ on the bisector. The distance is 13 times $p/e$.
-:::
-
-::: solution exr:efl-water
-On the axis,
-$$ E = \frac{2kp}{r^3} = \frac{2 \times 8.99 \times 10^9 \times 6.2 \times 10^{-30}}{(0.50 \times 10^{-9})^3}\ \mathrm{N/C} = \qty{8.9e8}{N/C} , $$
-along $\mathbf{p}$. On the bisector the field is half as large, $\qty{4.4e8}{N/C}$, against $\mathbf{p}$. The distance $p/e = \qty{0.039}{nm}$ is the distance of two charges $\pm e$ with the same dipole moment. At 0.50 nm we are 13 times this distance away, and @fig:efl-dipole-error shows that the far-field formulas are then good to better than 1 %. In water the next molecule is only about 0.3 nm away, where the shape of the charge cloud of the molecule matters as well.
 :::
 
 ::: answer exr:efl-quadrupole
@@ -199,12 +179,12 @@ The offset on the screen is $(eEl/m_e v_0^2)(l/2 + D)$, in proportion to $E$. To
 :::
 
 ::: answer exr:efl-inkjet
-(a) $9.4 \times 10^5$ electrons. (b) \qty{0.50}{mm}. (c) $\qty{4.9}{µm}$, 1 % of the deflection: gravity hardly matters.
+(a) $9.4 \times 10^5$ missing electrons. (b) \qty{0.50}{mm}. (c) $\qty{4.9}{µm}$, 1 % of the deflection: gravity hardly matters.
 :::
 
 ::: solution exr:efl-inkjet
 <!-- phb:allow U008 the number of electrons is the charge divided by the rounded value of e -->
-(a) $1.5 \times 10^{-13}/(1.60 \times 10^{-19}) = 9.4 \times 10^5$.
+(a) The charge is positive, so the drop has lost electrons: $1.5 \times 10^{-13}/(1.60 \times 10^{-19}) = 9.4 \times 10^5$ of them.
 
 (b) The mass of the drop is $\rho\,\tfrac43\pi r^3 = 1000 \times \tfrac43\pi (30 \times 10^{-6})^3\ \mathrm{kg} = \qty{1.13e-10}{kg}$, and its acceleration is $a = qE/m = 1.5 \times 10^{-13} \times 1.0 \times 10^6/(1.13 \times 10^{-10})\ \mathrm{m/s^2} = \qty{1.33e3}{m/s^2}$. It spends $t = 0.010/20\ \mathrm{s} = \qty{5.0e-4}{s}$ between the plates and leaves them $\tfrac12 at^2 = \qty{0.17}{mm}$ off its path, with $\tan\theta = at/v_0 = 0.033$. On the next \qty{1.0}{cm} it moves $\qty{0.33}{mm}$ more, so it lands $\qty{0.50}{mm}$ from its straight path.
 
@@ -220,7 +200,7 @@ The offset on the screen is $(eEl/m_e v_0^2)(l/2 + D)$, in proportion to $E$. To
 $$ \frac{m}{e} = \frac{B^2 l}{E\theta} = \frac{(5.5 \times 10^{-4})^2 \times 0.05}{1.5 \times 10^4 \times 0.0727}\ \mathrm{kg/C} = \qty{1.39e-11}{kg/C} . $$
 The other runs give the speeds 2.78, 2.27, 2.38, 2.17, 3.6 and $\qty{2.78e7}{m/s}$ and the values of the answer. Thomson printed 1.3, 1.1, 1.2, 1.5, 1.5, 1.3 and $\qty{1.1e-11}{kg/C}$. For four of the runs his printed value differs from the formula by 6 to 8 %. The printed paper has the same inputs [@thomson1897]. He rounded his readings for the table: inputs within that rounding give all his printed results.
 
-(b) The mean is $\qty{1.32e-11}{kg/C}$. The standard deviation of the seven values is $\qty{0.22e-11}{kg/C}$, 17 %, and the standard error of the mean is $0.22 \times 10^{-11}/\sqrt7 = \qty{0.085e-11}{kg/C}$.
+(b) The mean is $\qty{1.32e-11}{kg/C}$. The standard deviation of the seven values is $\qty{0.225e-11}{kg/C}$, 17 %, and the standard error of the mean is $0.225 \times 10^{-11}/\sqrt7 = \qty{0.085e-11}{kg/C}$.
 
 (c) The mean is $2.3$ times $\qty{5.686e-12}{kg/C}$, and the difference is $(1.32 - 0.57) \times 10^{-11}/(0.085 \times 10^{-11}) = 9$ standard errors. Scatter cannot explain this. All the runs share an error of the method: for example, Thomson took the magnetic and the electric field to act over the same length $l$, and he measured the magnetic field at one place. Such an error moves all the runs the same way. His result still settled the main question: $m/e$ is about a thousand times smaller than for the hydrogen ion, and it does not depend on the gas.
 :::
@@ -257,7 +237,7 @@ The other runs give the speeds 2.78, 2.27, 2.38, 2.17, 3.6 and $\qty{2.78e7}{m/s
 ::: solution exr:efl-can-result
 (a) Solve @eq:efl-can-meter for $E$:
 <!-- phb:allow U008 the chain of numbers uses the rounded value of epsilon_0, with the unit at the end -->
-$$ E = \sqrt{\frac{\rho_A g \sin\theta}{2\varepsilon_0}} = \sqrt{\frac{0.424 \times 0.342}{2 \times 8.85 \times 10^{-12}}}\ \mathrm{N/C} = \qty{9.0e4}{N/C} . $$
+$$ E = \sqrt{\frac{\rho_A g \sin\theta}{2\varepsilon_0}} = \sqrt{\frac{0.42 \times 0.342}{2 \times 8.85 \times 10^{-12}}}\ \mathrm{N/C} = \qty{9.0e4}{N/C} . $$
 
 <!-- phb:allow U008 the number of electrons is the charge divided by the rounded value of e -->
 (b) For a point charge, $E = kQ/r^2$, so $Q = Er^2/k = 9.0 \times 10^4 \times 0.20^2/(8.99 \times 10^9)\ \mathrm{C} = \qty{4.0e-7}{C}$. This is $4.0 \times 10^{-7}/(1.60 \times 10^{-19}) = 2.5 \times 10^{12}$ extra electrons. The other readings give values from 3.8 to $\qty{4.4e-7}{C}$.

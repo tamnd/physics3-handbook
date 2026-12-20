@@ -35,13 +35,13 @@ The field of (a) a positive and (b) a negative point charge, as arrows on a grid
 :::
 
 ::: example ex:efl-proton (The field of a proton at the Bohr radius)
-In the hydrogen atom the electron is about $a_0 = \const[3]{a_0}$ from the proton. What field does the proton make at that distance, and what force does it put on the electron?
+In the hydrogen atom the electron is about $a_0 = \const[4]{a_0}$ from the proton. What field does the proton make at that distance, and what force does it put on the electron?
 
 The proton has the charge $e = \const[4]{e}$. By @eq:efl-point,
 <!-- phb:allow U008,N002 the chain of numbers uses the rounded values of e and a_0, with the unit at the end; the result keeps the digits of the full values of k, e and a_0 -->
 $$ E = \frac{k e}{a_0^2} = \frac{8.988 \times 10^9 \times 1.602 \times 10^{-19}}{(5.292 \times 10^{-11})^2}\ \mathrm{N/C} = \qty{5.14e11}{N/C} . $$
 <!-- phb:allow N001 e and E have their values in the example just before -->
-The field points away from the proton. The electron has the charge $-e$, so by @eq:efl-force the force on it points toward the proton, with the size $eE = \qty{8.24e-8}{N}$. This is the force of Coulomb's law between the two particles: the field gives the same answer in two steps.
+The field points away from the proton. The electron has the charge $-e$, so by @eq:efl-force the force on it points toward the proton, with the size $eE = ke^2/a_0^2 = \qty{8.24e-8}{N}$. This is the force of Coulomb's law between the two particles: the field gives the same answer in two steps.
 :::
 
 ## Superposition
@@ -59,7 +59,7 @@ A charge of $+\qty{5.0}{nC}$ and a charge of $-\qty{5.0}{nC}$ are \qty{10}{cm} a
 
 Each charge is \qty{5.0}{cm} from M, so each field has the size
 $$ E_1 = E_2 = \frac{k q}{r^2} = \frac{8.99 \times 10^9 \times 5.0 \times 10^{-9}}{0.050^2}\ \mathrm{N/C} = \qty{1.80e4}{N/C} . $$
-The field of the positive charge points away from it, toward the negative charge. The field of the negative charge points toward the negative charge. The two fields point the same way, so they add: $E = \qty{3.6e4}{N/C}$, toward the negative charge. The field at M is not zero. The two charges have opposite signs, so their fields at M point the same way; two charges of the same sign would give zero. @fig:efl-midway shows the two fields at M, and the field at the other points of the axis.
+The field of the positive charge points away from it, toward the negative charge. The field of the negative charge points toward the negative charge. The two fields point the same way, so they add: $E = \qty{3.6e4}{N/C}$, toward the negative charge. So the field at M is not zero, although the two charges have the same size. @fig:efl-midway shows the two fields at M, and the field at the other points of the axis.
 :::
 
 ::: figure fig:efl-midway {fig=e1-02-midway width=0.8}
@@ -75,10 +75,10 @@ Top: at the midpoint of $+\qty{5.0}{nC}$ and $-\qty{5.0}{nC}$, both fields point
 
 ## How strong are fields?
 
-@fig:efl-field-ladder places some fields on one scale. The field \qty{1}{m} from a charge of 1 nC is 9.0 N/C. On a [fair day]{.idx key="fair-weather field"} the air near the ground has a field of about 100 N/C, which points down [@feynman1964, Chapter 9]. The field of the proton at the electron of a hydrogen atom is $\qty{5e11}{N/C}$, and at the surface of a uranium nucleus the field is about $\qty{2e21}{N/C}$. Fields span more than twenty powers of ten.
+@fig:efl-field-ladder places some fields on one scale. The field \qty{1}{m} from a charge of \qty{1}{nC} is \qty{9.0}{N/C}. On a [fair day]{.idx key="fair-weather field"} the air near the ground has a field of about \qty{100}{N/C}, which points down [@feynman1964, Chapter 9]. The field of the proton at the electron of a hydrogen atom is $\qty{5e11}{N/C}$, and at the surface of a uranium nucleus the field is about $\qty{2e21}{N/C}$. Fields span more than twenty powers of ten.
 
 ::: figure fig:efl-field-ladder {fig=e1-02-field-ladder width=1}
-Electric fields on a scale of powers of ten. The field \qty{1}{m} from 1 nC, the field of the proton in a hydrogen atom and the field at the surface of a uranium nucleus are computed with @eq:efl-point. The fair-weather field and the field at which air breaks down are measured values.
+Electric fields on a scale of powers of ten. The field \qty{1}{m} from \qty{1}{nC}, the field of the proton in a hydrogen atom and the field at the surface of a uranium nucleus are computed with @eq:efl-point. The fair-weather field and the field at which air breaks down are measured values.
 :::
 
 One value on the scale limits the fields that you can make in air. Air is a good insulator because it has almost no free charges. A few free electrons are always present, made by [cosmic rays]{.idx} and by the natural radioactivity of the ground. A field accelerates such an electron between its collisions with the molecules of the air. Above about $\qty{3e6}{N/C}$ in dry air at sea level [@purcell2013], an electron gains enough energy between two collisions to knock an electron out of a molecule. Now two electrons are free, then four, then eight. The air becomes a conductor, and the charges flow through it as a [spark]{.idx}. This is **dielectric breakdown**: an insulator that conducts because the field in it is too strong. The light of the spark comes from the molecules that the electrons hit.
@@ -86,7 +86,7 @@ One value on the scale limits the fields that you can make in air. Air is a good
 ::: estimate est:efl-spark (How much charge makes a spark?)
 On a dry day you walk across a carpet and touch a metal door handle. A spark jumps from your knuckle when it is a few millimetres from the handle. As a crude model, treat the knuckle as a sphere of radius $R = \qty{1}{cm}$ with a charge $Q$ on it. Chapter 3 shows that outside a charged sphere the field is the field of a point charge at its centre, so at the surface $E = kQ/R^2$. The air breaks down when $E$ reaches $\qty{3e6}{N/C}$, at the charge
 $$ Q = \frac{E R^2}{k} = \frac{3 \times 10^6 \times (0.01)^2}{8.99 \times 10^9}\ \mathrm{C} \approx \qty{3e-8}{C} , $$
-about 30 nC, or $2 \times 10^{11}$ extra electrons. For the same charge, the field at the surface grows as $1/R^2$: a sharp point of radius \qty{1}{mm} needs only one hundredth of this charge. The handle makes the field in the small gap even stronger, because it pulls charges of the other sign to its near side. This is why the spark jumps from the point of a knuckle when it comes near the handle, and why lightning rods are pointed. Chapter 4 completes the estimate with the voltage of your body.
+about \qty{30}{nC}, or $2 \times 10^{11}$ extra electrons. For the same charge, the field at the surface grows as $1/R^2$: a sharp point of radius \qty{1}{mm} needs only one hundredth of this charge. The handle makes the field in the small gap even stronger, because it pulls charges of the other sign to its near side. This is why the spark jumps from the point of a knuckle when it comes near the handle, and why lightning rods are pointed. Chapter 4 completes the estimate with the voltage of your body.
 :::
 
 ## A field carries the news
@@ -96,5 +96,5 @@ So far the field is a way to compute a force in two steps. If the charges never 
 @fig:efl-news shows how. A charge sat at rest at A, and at the time $t = 0$ it started to move to the right. At a later time $t$, the news of the start has reached the points within the distance $ct$ of A. Beyond that circle the field is still the field of a charge at rest at A. Inside it, the field points away from the present place B of the charge. In the thin shell between, the field lines bend sharply to join the two patterns. The kink moves out at the speed $c$. In Chapter 13 you find that such a travelling kink is light, and that it carries energy and momentum from the charge to distant charges. A field that carries energy is more than a rule for computing forces: it is a physical thing, which exists at each point whether a test charge is there or not.
 
 ::: figure fig:efl-news {fig=e1-02-news width=1}
-A charge at rest at A started to move at $t = 0$, and is now at B. Outside the dashed circle of radius $ct$ about A, the news of the start has not arrived, and the field lines still point away from A. Inside, they point away from B. In the thin shell between the circles each line bends to join its two parts, and this kink moves outward at the speed of light. The drawing is for a speed $v = c/4$, so that the kinks show; it keeps the angle of each line, which is right for speeds much less than $c$ [@purcell2013, Chapter 5].
+A charge at rest at A started to move at $t = 0$, and is now at B. Outside the dashed circle of radius $ct$ about A, the field lines still point away from A. Inside, they point away from B. In the thin shell between the circles the lines kink. The drawing is for a speed $v = c/4$, so that the kinks show; it keeps the angle of each line, which is right for speeds much less than $c$ [@purcell2013, Chapter 5].
 :::

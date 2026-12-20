@@ -13,7 +13,7 @@ A **field line** is a curve that has the direction of the electric field at each
 A [map of field lines]{.idx key="field line!map of"} follows these rules.
 
 1. At each point, the line is tangent to $\mathbf{E}$. The force on a positive charge at that point is along the line, in the direction of the arrow.
-2. Lines start on positive charges and end on negative charges. When the charges are not equal, the extra lines start or end far away.
+2. Lines start on positive charges and end on negative charges. When the net charge is not zero, the extra lines start or end far away.
 3. The number of lines that start or end on a charge is in proportion to the size of the charge.
 4. Where the lines are close together the field is strong, and where they are far apart it is weak.
 5. Two lines never cross. At each point the field has one direction, so only one line can go through it. The only exception is a point where $\mathbf{E} = 0$, which has no direction.
@@ -36,7 +36,7 @@ Two charges of the same size and opposite sign give the pattern of @fig:efl-line
 The field lines of $+q$ and $-q$. All 16 lines that leave $+q$ end on $-q$. Between the charges the lines are dense and the field is strong.
 :::
 
-Two equal positive charges give a different pattern (@fig:efl-lines-like). No line goes from one charge to the other. The lines between the charges turn away from each other, and the field is zero at the midpoint, where the fields of the two charges have the same size and opposite directions. The lines of the opening figure (@fig:efl-opening) show a mix of both patterns. Half of the lines of $+2q$ end on $-q$; the other half go away to large distances. Far from the pair, at distances much larger than the distance between the charges, the lines are straight again, and the map looks like the map of one charge $+q$, the net charge.
+Two equal positive charges give a different pattern (@fig:efl-lines-like). No line goes from one charge to the other. The lines between the charges turn away from each other, and the field is zero at the midpoint, where the fields of the two charges have the same size and opposite directions. The lines of the opening figure (@fig:efl-opening) show a mix of both patterns. Far from the pair, at distances much larger than the distance between the charges, the lines are straight again, and the map looks like the map of one charge $+q$, the net charge.
 
 ::: figure fig:efl-lines-like {fig=e1-02-lines-like width=0.8}
 The field lines of two equal positive charges. No line joins the charges. At the open circle midway between them the field is zero. The lines that leave the charges toward each other turn away from it, up and down.
@@ -48,7 +48,7 @@ With more charges the maps get richer, but the rules stay the same. @fig:efl-lin
 Four charges on the corners of a square. (a) Four equal positive charges: the field is zero at the centre. (b) Charges of alternating sign: each line goes from a positive charge to one of its negative neighbours.
 :::
 
-@fig:efl-lines-near-line puts a positive charge above a long line of negative charge. Near the point charge the lines are almost straight, as for a charge on its own. Further away they bend down and end on the line. Far along the line, away from the point charge, the lines come straight down onto the line at right angles, as for a long line of charge on its own (@sec:efl-continuous).
+@fig:efl-lines-near-line puts a positive charge above a long line of negative charge. Near the point charge the lines are almost straight, as for a charge on its own. Further away they bend down and end on the line. Far along the line, away from the point charge, the lines come onto the line at right angles, from above and from below, as for a long line of charge on its own (@sec:efl-continuous).
 
 ::: figure fig:efl-lines-near-line {fig=e1-02-lines-near-line width=0.8}
 A positive point charge above a long line of negative charge, which the program models as an evenly charged segment. The lines from $+q$ bend down and end on the line. Further along the line, lines come onto it at right angles from above and from below.
@@ -64,7 +64,7 @@ It falls as $1/r^2$, the same as the field $E = kq/r^2$. A sphere of twice the r
 The same lines of a charge $q$ cross a sphere of radius $r$ and a sphere of radius $2r$. A cone of lines that crosses the area $A$ on the inner sphere crosses the area $4A$ on the outer one. The density of the lines falls by 4, as the field does.
 :::
 
-This counting holds for any set of charges, because the field of each charge falls as $1/r^2$ and the fields add. It is the start of Gauss's law in Chapter 3: the number of lines that leave a closed surface measures the charge inside it. You can use it already to read a map. In @fig:efl-opening, 24 lines leave $+2q$ and 12 end on $-q$. Twelve lines of the net charge $+q$ go away to large distances, as rule 2 says.
+This counting holds for any set of charges, because the field of each charge falls as $1/r^2$ and the fields add. It is the start of Gauss's law in Chapter 3: the number of lines that leave a closed surface, less the number that enter it, measures the charge inside. You can use it already to read a map. In @fig:efl-opening, 24 lines leave $+2q$ and 12 end on $-q$. Twelve lines of the net charge $+q$ go away to large distances, as rule 2 says.
 
 ::: check chk:efl-lines
 1. Can a field line start on a negative charge?
@@ -77,7 +77,7 @@ This counting holds for any set of charges, because the field of each charge fal
 
 Field lines are a good picture, but a picture with limits.
 
-- A map on paper shows the lines in one plane. In space the lines of a point charge spread over a sphere, and their density falls as $1/r^2$. In the plane of the page the same lines spread over a circle, and their density in the page falls as $1/r$. So the density on the page shows where the field is strong and where it is weak, but not by the right factor. In @fig:efl-opening the count of lines on each charge is right because the program starts the lines evenly in angle. In this case half the lines of $+2q$ in the plane end on $-q$, as half its lines in space do. In other maps the counts in the plane and in space differ.
-- A field line is not the path of a charge. A charge at rest starts to move along the line through its place, because its acceleration has the direction of $\mathbf{E}$. Once it moves, its velocity points along its path, and the force bends the path. Where the line curves, the charge leaves it. The section on charges in a field, later in this chapter, treats the motion.
+- A map on paper shows the lines in one plane. In space the lines of a point charge spread over a sphere, and their density falls as $1/r^2$. In the plane of the page the same lines spread over a circle, and their density in the page falls as $1/r$. So the density on the page shows where the field is strong and where it is weak, but not by the right factor. In @fig:efl-opening the count of 12 lines on $-q$ is still right. The lines that end on $-q$ leave $+2q$ at less than $90^\circ$ from the direction of $-q$: that is half of the directions in the plane, and also half of the directions in space. In other maps the counts in the plane and in space differ.
+- A field line is not the path of a charge. A charge at rest starts to move along the line through its place, because its acceleration has the direction of $\mathbf{E}$. Once it moves, its velocity points along its path, and the force bends the path. Where the line curves, the charge leaves it. @sec:efl-motion treats the motion.
 - The field exists between the lines too. A map with 12 lines and a map with 24 lines show the same field. The number of lines is a choice of the person who draws them.
 - At a point where $\mathbf{E} = 0$, such as the midpoint of @fig:efl-lines-like, the field has no direction, and lines can meet there.

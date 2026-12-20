@@ -1,7 +1,7 @@
 ---
 title: Lưỡng cực trong điện trường
 source: content/E1-electricity-and-magnetism/02-electric-field/06-efl-dipole-in-field.md
-source_hash: "e883846a"
+source_hash: "f6d8cb1b"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -44,9 +44,9 @@ $$ F_z = q\left[E(z + d) - E(z)\right] \approx p\,\frac{\mathrm{d}E}{\mathrm{d}z
 Một lưỡng cực trong điện trường của một điện tích dương $Q$, với $\mathbf{p}$ cùng chiều $\mathbf{E}$. Lực hút $F_-$ lên điện tích gần hơn lớn hơn lực đẩy $F_+$ lên điện tích xa hơn, nên lực tổng hợp hướng về phía điện trường mạnh hơn.
 :::
 
-Điện trường quay lưỡng cực theo phương của nó rồi kéo lưỡng cực về phía điện trường mạnh hơn. Đây là lí do một chiếc lược tích điện hút được các mẩu giấy và làm cong một dòng nước nhỏ: điện trường trước hết sắp xếp hoặc tạo ra các lưỡng cực, rồi kéo chúng. Gần một ion, điện trường mạnh và thay đổi nhanh. Một ion natri $\mathrm{Na}^+$ cách một phân tử nước 0,50 nm tạo ra ở đó điện trường $ke/r^2 = \qty{5.8e9}{N/C}$, và năng lượng $pE = \qty{3.6e-20}{J}$ bằng 8,6 lần $k_B T$. Ở đây điện trường thắng các va chạm: trong nước, mỗi ion giữ quanh nó một lớp vỏ gồm các phân tử quay về phía nó. Lớp vỏ này là lí do muối tan được.
+Điện trường quay lưỡng cực theo phương của nó rồi kéo lưỡng cực về phía điện trường mạnh hơn. Đây là lí do một chiếc lược tích điện hút được các mẩu giấy và làm cong một dòng nước nhỏ: điện trường trước hết sắp xếp hoặc tạo ra các lưỡng cực, rồi kéo chúng. Gần một ion, điện trường mạnh và thay đổi nhanh. Một ion natri $\mathrm{Na}^+$ cách một phân tử nước \qty{0.50}{nm} tạo ra ở đó điện trường $ke/r^2 = \qty{5.8e9}{N/C}$, và năng lượng $pE = \qty{3.6e-20}{J}$ bằng khoảng 9 lần $k_B T$. Ở đây điện trường thắng các va chạm: trong nước, mỗi ion giữ quanh nó một lớp vỏ gồm các phân tử quay về phía nó. Lớp vỏ này là lí do muối tan được.
 
-[Lò vi sóng]{.idx key="lò vi sóng"} dùng mômen lực này. Điện trường của nó đổi chiều qua lại $2{,}45 \times 10^9$ lần mỗi giây, và các lưỡng cực nước trong thức ăn cố quay theo. Chúng va vào các phân tử bên cạnh khi quay, và năng lượng của điện trường biến thành nhiệt. Chương 13 mô tả sóng trong lò.
+[Lò vi sóng]{.idx key="lò vi sóng"} dùng mômen lực này. Điện trường của nó dao động qua lại $2{,}45 \times 10^9$ lần mỗi giây, và các lưỡng cực nước trong thức ăn cố quay theo. Chúng va vào các phân tử bên cạnh khi quay, và năng lượng của điện trường biến thành nhiệt. Chương 13 mô tả sóng trong lò.
 
 ::: check chk:efl-dipole-in-field
 1. Lực tổng hợp lên một lưỡng cực trong điện trường đều bằng bao nhiêu? Mômen lực bằng bao nhiêu khi $\mathbf{p}$ cùng chiều $\mathbf{E}$?

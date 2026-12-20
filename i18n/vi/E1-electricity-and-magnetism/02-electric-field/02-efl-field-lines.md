@@ -1,7 +1,7 @@
 ---
 title: Đường sức điện
 source: content/E1-electricity-and-magnetism/02-electric-field/02-efl-field-lines.md
-source_hash: "d45cb7f9"
+source_hash: "964aecce"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Một **đường sức điện** là một đường cong có hướng của đ
 Một [bản đồ đường sức điện]{.idx key="đường sức điện!bản đồ"} tuân theo các quy tắc sau.
 
 1. Tại mỗi điểm, đường sức tiếp tuyến với $\mathbf{E}$. Lực tác dụng lên một điện tích dương tại điểm đó nằm dọc theo đường sức, theo chiều của mũi tên.
-2. Các đường sức bắt đầu trên các điện tích dương và kết thúc trên các điện tích âm. Khi các điện tích không bằng nhau, các đường thừa bắt đầu hoặc kết thúc ở rất xa.
+2. Các đường sức bắt đầu trên các điện tích dương và kết thúc trên các điện tích âm. Khi điện tích tổng khác không, các đường thừa bắt đầu hoặc kết thúc ở rất xa.
 3. Số đường sức bắt đầu hoặc kết thúc trên một điện tích tỉ lệ với độ lớn của điện tích đó.
 4. Ở chỗ các đường sức sít nhau, điện trường mạnh, và ở chỗ chúng thưa nhau, điện trường yếu.
 5. Hai đường sức không bao giờ cắt nhau. Tại mỗi điểm, điện trường có một hướng, nên chỉ một đường sức đi qua được điểm đó. Ngoại lệ duy nhất là một điểm có $\mathbf{E} = 0$, tại đó điện trường không có hướng.
@@ -40,7 +40,7 @@ Hai điện tích có cùng độ lớn và trái dấu cho dạng đường s�
 Các đường sức điện của $+q$ và $-q$. Tất cả 16 đường đi ra từ $+q$ đều kết thúc trên $-q$. Giữa hai điện tích, các đường dày và điện trường mạnh.
 :::
 
-Hai điện tích dương bằng nhau cho một dạng khác (@fig:efl-lines-like). Không có đường nào đi từ điện tích này sang điện tích kia. Các đường ở giữa hai điện tích rẽ ra xa nhau, và điện trường bằng không tại trung điểm, nơi điện trường của hai điện tích có cùng độ lớn và ngược chiều. Các đường của hình mở đầu (@fig:efl-opening) cho một sự pha trộn của cả hai dạng. Một nửa số đường của $+2q$ kết thúc trên $-q$; nửa còn lại đi ra rất xa. Ở xa cặp điện tích, tại những khoảng cách lớn hơn nhiều so với khoảng cách giữa hai điện tích, các đường lại thẳng, và bản đồ giống bản đồ của một điện tích $+q$, tức là điện tích tổng.
+Hai điện tích dương bằng nhau cho một dạng khác (@fig:efl-lines-like). Không có đường nào đi từ điện tích này sang điện tích kia. Các đường ở giữa hai điện tích rẽ ra xa nhau, và điện trường bằng không tại trung điểm, nơi điện trường của hai điện tích có cùng độ lớn và ngược chiều. Các đường của hình mở đầu (@fig:efl-opening) cho một sự pha trộn của cả hai dạng. Ở xa cặp điện tích, tại những khoảng cách lớn hơn nhiều so với khoảng cách giữa hai điện tích, các đường lại thẳng, và bản đồ giống bản đồ của một điện tích $+q$, tức là điện tích tổng.
 
 ::: figure fig:efl-lines-like {fig=e1-02-lines-like width=0.8}
 Các đường sức điện của hai điện tích dương bằng nhau. Không có đường nào nối hai điện tích. Tại vòng tròn rỗng ở giữa hai điện tích, điện trường bằng không. Các đường đi ra từ hai điện tích về phía nhau rẽ ra xa điểm đó, lên trên và xuống dưới.
@@ -52,7 +52,7 @@ Với nhiều điện tích hơn, các bản đồ phong phú hơn, nhưng các 
 Bốn điện tích tại bốn đỉnh của một hình vuông. (a) Bốn điện tích dương bằng nhau: điện trường tại tâm bằng không. (b) Các điện tích có dấu xen kẽ: mỗi đường đi từ một điện tích dương tới một trong hai điện tích âm kề nó.
 :::
 
-@fig:efl-lines-near-line đặt một điện tích dương phía trên một đường dài mang điện tích âm. Ở gần điện tích điểm, các đường gần như thẳng, như với một điện tích đứng riêng. Ở xa hơn, chúng cong xuống và kết thúc trên đường điện tích. Ở xa dọc theo đường điện tích, cách xa điện tích điểm, các đường đi thẳng xuống đường điện tích và vuông góc với nó, như với một đường điện tích dài đứng riêng (@sec:efl-continuous).
+@fig:efl-lines-near-line đặt một điện tích dương phía trên một đường dài mang điện tích âm. Ở gần điện tích điểm, các đường gần như thẳng, như với một điện tích đứng riêng. Ở xa hơn, chúng cong xuống và kết thúc trên đường điện tích. Ở xa dọc theo đường điện tích, cách xa điện tích điểm, các đường đi tới đường điện tích theo phương vuông góc, từ phía trên và từ phía dưới, như với một đường điện tích dài đứng riêng (@sec:efl-continuous).
 
 ::: figure fig:efl-lines-near-line {fig=e1-02-lines-near-line width=0.8}
 Một điện tích điểm dương phía trên một đường dài mang điện tích âm, mà chương trình mô hình hóa bằng một đoạn thẳng tích điện đều. Các đường đi ra từ $+q$ cong xuống và kết thúc trên đường điện tích. Ở xa hơn dọc theo đường điện tích, các đường đi tới nó theo phương vuông góc, từ phía trên và từ phía dưới.
@@ -68,7 +68,7 @@ Số này giảm theo $1/r^2$, giống như điện trường $E = kq/r^2$. Mộ
 Vẫn những đường sức của một điện tích $q$ cắt một mặt cầu bán kính $r$ và một mặt cầu bán kính $2r$. Một hình nón các đường cắt diện tích $A$ trên mặt cầu trong thì cắt diện tích $4A$ trên mặt cầu ngoài. Mật độ các đường giảm 4 lần, như điện trường.
 :::
 
-Cách đếm này đúng với mọi tập hợp điện tích, vì điện trường của mỗi điện tích giảm theo $1/r^2$ và các điện trường cộng lại. Đó là điểm khởi đầu của định luật Gauss ở Chương 3: số đường đi ra khỏi một mặt kín đo điện tích bên trong mặt đó. Bạn đã có thể dùng nó để đọc một bản đồ. Trong @fig:efl-opening, 24 đường đi ra từ $+2q$ và 12 đường kết thúc trên $-q$. Mười hai đường của điện tích tổng $+q$ đi ra rất xa, như quy tắc 2 nói.
+Cách đếm này đúng với mọi tập hợp điện tích, vì điện trường của mỗi điện tích giảm theo $1/r^2$ và các điện trường cộng lại. Đó là điểm khởi đầu của định luật Gauss ở Chương 3: số đường đi ra khỏi một mặt kín, trừ đi số đường đi vào mặt đó, đo điện tích bên trong. Bạn đã có thể dùng nó để đọc một bản đồ. Trong @fig:efl-opening, 24 đường đi ra từ $+2q$ và 12 đường kết thúc trên $-q$. Mười hai đường của điện tích tổng $+q$ đi ra rất xa, như quy tắc 2 nói.
 
 ::: check chk:efl-lines
 1. Một đường sức điện có thể bắt đầu trên một điện tích âm không?
@@ -81,7 +81,7 @@ Cách đếm này đúng với mọi tập hợp điện tích, vì điện trư
 
 Đường sức điện là một hình ảnh tốt, nhưng là một hình ảnh có giới hạn.
 
-- Một bản đồ trên giấy cho các đường trong một mặt phẳng. Trong không gian, các đường của một điện tích điểm trải ra trên một mặt cầu, và mật độ của chúng giảm theo $1/r^2$. Trong mặt phẳng của trang giấy, cũng những đường đó trải ra trên một đường tròn, và mật độ của chúng trên trang giấy giảm theo $1/r$. Vậy mật độ trên trang giấy cho biết chỗ nào điện trường mạnh và chỗ nào yếu, nhưng không theo đúng hệ số. Trong @fig:efl-opening, số đường trên mỗi điện tích là đúng vì chương trình bắt đầu các đường đều theo góc, và trong trường hợp này một nửa số đường của $+2q$ trong mặt phẳng kết thúc trên $-q$, như một nửa số đường của nó trong không gian. Trong các bản đồ khác, số đường trong mặt phẳng và trong không gian khác nhau.
-- Một đường sức điện không phải là quỹ đạo của một điện tích. Một điện tích đứng yên bắt đầu chuyển động dọc theo đường sức đi qua vị trí của nó, vì gia tốc của nó có hướng của $\mathbf{E}$. Khi nó đã chuyển động, vận tốc của nó hướng dọc theo quỹ đạo, và lực làm cong quỹ đạo. Ở chỗ đường sức cong, điện tích rời khỏi đường sức. Mục về điện tích trong điện trường, ở phần sau của chương này, xét chuyển động đó.
+- Một bản đồ trên giấy cho các đường trong một mặt phẳng. Trong không gian, các đường của một điện tích điểm trải ra trên một mặt cầu, và mật độ của chúng giảm theo $1/r^2$. Trong mặt phẳng của trang giấy, cũng những đường đó trải ra trên một đường tròn, và mật độ của chúng trên trang giấy giảm theo $1/r$. Vậy mật độ trên trang giấy cho biết chỗ nào điện trường mạnh và chỗ nào yếu, nhưng không theo đúng hệ số. Trong @fig:efl-opening, con số 12 đường trên $-q$ vẫn đúng. Các đường kết thúc trên $-q$ rời $+2q$ theo những hướng lệch dưới $90^\circ$ so với hướng về phía $-q$: đó là một nửa số hướng trong mặt phẳng, và cũng là một nửa số hướng trong không gian. Trong các bản đồ khác, số đường trong mặt phẳng và trong không gian khác nhau.
+- Một đường sức điện không phải là quỹ đạo của một điện tích. Một điện tích đứng yên bắt đầu chuyển động dọc theo đường sức đi qua vị trí của nó, vì gia tốc của nó có hướng của $\mathbf{E}$. Khi nó đã chuyển động, vận tốc của nó hướng dọc theo quỹ đạo, và lực làm cong quỹ đạo. Ở chỗ đường sức cong, điện tích rời khỏi đường sức. @sec:efl-motion xét chuyển động đó.
 - Điện trường có cả ở giữa các đường sức. Một bản đồ 12 đường và một bản đồ 24 đường cho cùng một điện trường. Số đường là lựa chọn của người vẽ.
 - Tại một điểm có $\mathbf{E} = 0$, như trung điểm của @fig:efl-lines-like, điện trường không có hướng, và các đường có thể gặp nhau tại đó.

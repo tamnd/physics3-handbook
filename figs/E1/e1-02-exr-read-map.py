@@ -25,5 +25,5 @@ def readmap(c):
     c.view(*BOX)
     draw_lines(c, paths, heads=(0.25,), clip=BOX)
     for name, (_, p) in zip("AB", CHARGES):
-        c.circle(p, 0.16, color="ink", fill="light", width=0.8, layer=3)
-        c.label(p, name, pos="above left", gap=7, halo=True)
+        c.circle(p, 0.19, color="ink", fill="light", width=0.8, layer=3)
+        c.label(p, name, pos="center", gap=0)

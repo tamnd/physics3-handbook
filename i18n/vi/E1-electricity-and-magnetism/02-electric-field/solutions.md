@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E1-electricity-and-magnetism/02-electric-field/solutions.md
-source_hash: "d440195e"
+source_hash: "ca8a8616"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -96,16 +96,6 @@ $$ E = \frac{m_e g}{e} = \frac{9.11 \times 10^{-31} \times 9.81}{1.60 \times 10^
 Lực tác dụng lên electron phải hướng lên. Electron mang điện âm, nên điện trường hướng xuống. Điện trường lúc trời quang lớn hơn $2 \times 10^{12}$ lần. Trong các bài toán của chương này, trọng lượng của một electron hay một proton quá nhỏ để có ảnh hưởng.
 :::
 
-::: answer exr:efl-balloon
-Khoảng $\qty{5}{µC}$, tức $3 \times 10^{13}$ electron thừa.
-:::
-
-::: solution exr:efl-balloon
-Điện trường tại bề mặt quả bóng là $kQ/r^2$. Không khí bị đánh thủng khi điện trường này đạt $E_b = \qty{3e6}{N/C}$, nên điện tích lớn nhất là
-$$ Q = \frac{E_b r^2}{k} = \frac{3 \times 10^6 \times 0.12^2}{8.99 \times 10^9}\ \mathrm{C} = \qty{5e-6}{C} , $$
-tức $Q/e = 3 \times 10^{13}$ electron. Một quả bóng thật giữ được ít hơn: cao su là chất cách điện, nên điện tích nằm lại ở phía bạn đã cọ xát, và điện trường ở đó lớn hơn điện trường của một điện tích phân bố đều.
-:::
-
 ::: answer exr:efl-read-map
 (a) Cả hai đều dương. (b) $q_A/q_B = 3$. (c) Giữa hai điện tích, cách $B$ một khoảng bằng $0{,}37$ của $AB$.
 :::
@@ -116,16 +106,6 @@ tức $Q/e = 3 \times 10^{13}$ electron. Một quả bóng thật giữ được
 (b) Mười tám đường sức rời khỏi $A$ và sáu đường rời khỏi $B$. Số đường sức tỉ lệ với điện tích, nên $q_A/q_B = 18/6 = 3$.
 
 (c) Giữa hai điện tích cùng dấu, hai điện trường ngược hướng, nên điểm có điện trường bằng không nằm giữa chúng, tại chỗ các đường sức của hai điện tích quay ra xa nhau. Gọi khoảng cách từ điểm đó đến $B$ là $s$, với $AB = 1$. Khi đó $3/(1 - s)^2 = 1/s^2$, nên $1 - s = \sqrt3\,s$ và $s = 1/(1 + \sqrt3) = 0{,}37$. Điểm này gần điện tích nhỏ hơn.
-:::
-
-::: answer exr:efl-water
-$\qty{8.9e8}{N/C}$ trên trục và $\qty{4.4e8}{N/C}$ trên đường trung trực. Khoảng cách này bằng 13 lần $p/e$.
-:::
-
-::: solution exr:efl-water
-Trên trục,
-$$ E = \frac{2kp}{r^3} = \frac{2 \times 8.99 \times 10^9 \times 6.2 \times 10^{-30}}{(0.50 \times 10^{-9})^3}\ \mathrm{N/C} = \qty{8.9e8}{N/C} , $$
-cùng hướng với $\mathbf{p}$. Trên đường trung trực, điện trường lớn bằng một nửa, $\qty{4.4e8}{N/C}$, ngược hướng với $\mathbf{p}$. Khoảng cách $p/e = \qty{0.039}{nm}$ là khoảng cách giữa hai điện tích $\pm e$ có cùng mômen lưỡng cực. Tại 0,50 nm, ta ở xa gấp 13 lần khoảng cách này, và @fig:efl-dipole-error cho thấy khi đó các công thức trường ở xa đúng với sai số nhỏ hơn 1 %. Trong nước, phân tử bên cạnh chỉ cách khoảng 0,3 nm, và ở đó hình dạng của đám mây điện tích của phân tử cũng có ảnh hưởng.
 :::
 
 ::: answer exr:efl-quadrupole
@@ -201,11 +181,11 @@ $\qty{3.7e4}{N/C}$.
 :::
 
 ::: answer exr:efl-inkjet
-(a) $9{,}4 \times 10^5$ electron. (b) \qty{0.50}{mm}. (c) $\qty{4.9}{µm}$, bằng 1 % của độ lệch: trọng lực hầu như không quan trọng.
+(a) Thiếu $9{,}4 \times 10^5$ electron. (b) \qty{0.50}{mm}. (c) $\qty{4.9}{µm}$, bằng 1 % của độ lệch: trọng lực hầu như không quan trọng.
 :::
 
 ::: solution exr:efl-inkjet
-(a) $1{,}5 \times 10^{-13}/(1{,}60 \times 10^{-19}) = 9{,}4 \times 10^5$.
+(a) Điện tích dương, nên giọt mực đã mất electron: $1{,}5 \times 10^{-13}/(1{,}60 \times 10^{-19}) = 9{,}4 \times 10^5$ electron.
 
 (b) Khối lượng của giọt mực là $\rho\,\tfrac43\pi r^3 = 1000 \times \tfrac43\pi (30 \times 10^{-6})^3\ \mathrm{kg} = \qty{1.13e-10}{kg}$, và gia tốc của nó là $a = qE/m = 1{,}5 \times 10^{-13} \times 1{,}0 \times 10^6/(1{,}13 \times 10^{-10})\ \mathrm{m/s^2} = \qty{1.33e3}{m/s^2}$. Nó ở giữa hai bản trong thời gian $t = 0{,}010/20\ \mathrm{s} = \qty{5.0e-4}{s}$ và rời hai bản cách đường đi ban đầu $\tfrac12 at^2 = \qty{0.17}{mm}$, với $\tan\theta = at/v_0 = 0{,}033$. Trên \qty{1.0}{cm} tiếp theo nó dịch thêm $\qty{0.33}{mm}$, nên nó đến giấy cách đường thẳng ban đầu $\qty{0.50}{mm}$.
 
@@ -221,7 +201,7 @@ $\qty{3.7e4}{N/C}$.
 $$ \frac{m}{e} = \frac{B^2 l}{E\theta} = \frac{(5.5 \times 10^{-4})^2 \times 0.05}{1.5 \times 10^4 \times 0.0727}\ \mathrm{kg/C} = \qty{1.39e-11}{kg/C} . $$
 Các lần đo khác cho tốc độ 2,78, 2,27, 2,38, 2,17, 3,6 và $\qty{2.78e7}{m/s}$ và các giá trị của đáp số. Thomson đã in 1,3, 1,1, 1,2, 1,5, 1,5, 1,3 và $\qty{1.1e-11}{kg/C}$. Với bốn lần đo, giá trị ông in khác giá trị tính theo công thức từ 6 đến 8 %. Bài báo in có cùng các số liệu đầu vào [@thomson1897]. Ông đã làm tròn các số đọc khi in bảng: các số liệu đầu vào nằm trong khoảng làm tròn đó cho đúng mọi kết quả ông in.
 
-(b) Giá trị trung bình là $\qty{1.32e-11}{kg/C}$. Độ lệch chuẩn của bảy giá trị là $\qty{0.22e-11}{kg/C}$, tức 17 %, và sai số chuẩn của giá trị trung bình là $0{,}22 \times 10^{-11}/\sqrt7 = \qty{0.085e-11}{kg/C}$.
+(b) Giá trị trung bình là $\qty{1.32e-11}{kg/C}$. Độ lệch chuẩn của bảy giá trị là $\qty{0.225e-11}{kg/C}$, tức 17 %, và sai số chuẩn của giá trị trung bình là $0{,}225 \times 10^{-11}/\sqrt7 = \qty{0.085e-11}{kg/C}$.
 
 (c) Giá trị trung bình bằng $2{,}3$ lần $\qty{5.686e-12}{kg/C}$, và độ chênh lệch là $(1{,}32 - 0{,}57) \times 10^{-11}/(0{,}085 \times 10^{-11}) = 9$ sai số chuẩn. Độ phân tán không thể giải thích điều này. Mọi lần đo có chung một sai số của phương pháp: chẳng hạn, Thomson coi từ trường và điện trường tác dụng trên cùng một chiều dài $l$, và ông đo từ trường tại một chỗ. Một sai số như vậy làm mọi lần đo lệch về cùng một phía. Kết quả của ông vẫn trả lời được câu hỏi chính: $m/e$ nhỏ hơn khoảng một nghìn lần so với ion hiđrô, và nó không phụ thuộc vào chất khí.
 :::
@@ -256,7 +236,7 @@ Các lần đo khác cho tốc độ 2,78, 2,27, 2,38, 2,17, 3,6 và $\qty{2.78e
 
 ::: solution exr:efl-can-result
 (a) Giải @eq:efl-can-meter để tìm $E$:
-$$ E = \sqrt{\frac{\rho_A g \sin\theta}{2\varepsilon_0}} = \sqrt{\frac{0.424 \times 0.342}{2 \times 8.85 \times 10^{-12}}}\ \mathrm{N/C} = \qty{9.0e4}{N/C} . $$
+$$ E = \sqrt{\frac{\rho_A g \sin\theta}{2\varepsilon_0}} = \sqrt{\frac{0.42 \times 0.342}{2 \times 8.85 \times 10^{-12}}}\ \mathrm{N/C} = \qty{9.0e4}{N/C} . $$
 
 (b) Với một điện tích điểm, $E = kQ/r^2$, nên $Q = Er^2/k = 9{,}0 \times 10^4 \times 0{,}20^2/(8{,}99 \times 10^9)\ \mathrm{C} = \qty{4.0e-7}{C}$. Đó là $4{,}0 \times 10^{-7}/(1{,}60 \times 10^{-19}) = 2{,}5 \times 10^{12}$ electron thừa. Các số đo khác cho giá trị từ 3,8 đến $\qty{4.4e-7}{C}$.
 

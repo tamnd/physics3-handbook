@@ -15,6 +15,7 @@ ALT = ("A ring of charge seen at a slant, with its axis drawn horizontally throu
        "cancel, and their parts along the axis add.")
 
 R, Z = 1.6, 3.0
+DE = 1.0      # the drawn length of each dE
 
 
 @figure("e1-02-ring-axis", size=(WIDE, 2.4), alt=ALT)
@@ -33,7 +34,7 @@ def ring(c):
         c.path([(0.0, sign * R - 0.12 * sign), (0.0, sign * R + 0.12 * sign)], color="ink", width=4.0, layer=3)
         c.segment(e, p, color="muted", width=0.4)
         d = (p - e) / np.linalg.norm(p - e)
-        v = 1.3 * d
+        v = DE * d
         c.arrow(p, p + v, label=r"\mathrm{d}\mathbf{E}", pos="below right" if sign > 0 else "above right")
         c.helper(p + np.array([v[0], 0.0]), p + v)
     c.label((0.0, R), r"\mathrm{d}q", pos="above left", gap=4)
@@ -42,5 +43,6 @@ def ring(c):
     c.label((Z / 2, R / 2), "r", pos="above right", gap=2)
     c.brace((Z, -0.1), (0.05, -0.1), label="z")
     c.angle(p, (0.0, R), (0.0, 0.0), label=r"\alpha", r=24)
-    c.arrow(p + np.array([0.0, 0.0]), p + np.array([2 * 1.3 * Z / math.hypot(Z, R), 0.0]) * 0.8, color="accent",
-            width=1.2)
+    # the sum of the two drawn arrows: the parts across the axis cancel and the parts along it add
+    c.arrow(p, p + np.array([2 * v[0], 0.0]), color="accent", width=1.2)
+    assert abs(2 * v[0] - 2 * DE * Z / math.hypot(Z, R)) < 1e-12

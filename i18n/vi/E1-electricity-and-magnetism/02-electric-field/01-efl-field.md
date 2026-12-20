@@ -1,7 +1,7 @@
 ---
 title: Điện trường của một điện tích
 source: content/E1-electricity-and-magnetism/02-electric-field/01-efl-field.md
-source_hash: "6dcdaf2d"
+source_hash: "ccaba7b2"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -39,11 +39,11 @@ $$ \mathbf{E} = \frac{k q}{r^2}\,\hat{\mathbf{r}} = \frac{1}{4\pi\varepsilon_0}\
 :::
 
 ::: example ex:efl-proton (Điện trường của prôtôn tại bán kính Bohr)
-Trong nguyên tử hiđrô, electron cách prôtôn khoảng $a_0 = \const[3]{a_0}$. Prôtôn tạo ra điện trường bao nhiêu ở khoảng cách đó, và tác dụng lực bao nhiêu lên electron?
+Trong nguyên tử hiđrô, electron cách prôtôn khoảng $a_0 = \const[4]{a_0}$. Prôtôn tạo ra điện trường bao nhiêu ở khoảng cách đó, và tác dụng lực bao nhiêu lên electron?
 
 Prôtôn có điện tích $e = \const[4]{e}$. Theo @eq:efl-point,
 $$ E = \frac{k e}{a_0^2} = \frac{8.988 \times 10^9 \times 1.602 \times 10^{-19}}{(5.292 \times 10^{-11})^2}\ \mathrm{N/C} = \qty{5.14e11}{N/C} . $$
-Điện trường hướng ra xa prôtôn. Electron có điện tích $-e$, nên theo @eq:efl-force lực tác dụng lên nó hướng về phía prôtôn, với độ lớn $eE = \qty{8.24e-8}{N}$. Đây chính là lực của định luật Coulomb giữa hai hạt: điện trường cho cùng một câu trả lời qua hai bước.
+Điện trường hướng ra xa prôtôn. Electron có điện tích $-e$, nên theo @eq:efl-force lực tác dụng lên nó hướng về phía prôtôn, với độ lớn $eE = ke^2/a_0^2 = \qty{8.24e-8}{N}$. Đây chính là lực của định luật Coulomb giữa hai hạt: điện trường cho cùng một câu trả lời qua hai bước.
 :::
 
 ## Nguyên lí chồng chất
@@ -61,7 +61,7 @@ Một điện tích $+\qty{5.0}{nC}$ và một điện tích $-\qty{5.0}{nC}$ c�
 
 Mỗi điện tích cách M \qty{5.0}{cm}, nên mỗi điện trường có độ lớn
 $$ E_1 = E_2 = \frac{k q}{r^2} = \frac{8.99 \times 10^9 \times 5.0 \times 10^{-9}}{0.050^2}\ \mathrm{N/C} = \qty{1.80e4}{N/C} . $$
-Điện trường của điện tích dương hướng ra xa nó, tức về phía điện tích âm. Điện trường của điện tích âm hướng về phía điện tích âm. Hai điện trường cùng hướng, nên chúng cộng vào nhau: $E = \qty{3.6e4}{N/C}$, hướng về phía điện tích âm. Điện trường tại M không bằng không. Hai điện tích trái dấu, nên điện trường của chúng tại M cùng hướng; hai điện tích cùng dấu thì sẽ cho điện trường bằng không. @fig:efl-midway cho thấy hai điện trường tại M, và điện trường tại các điểm khác trên trục.
+Điện trường của điện tích dương hướng ra xa nó, tức về phía điện tích âm. Điện trường của điện tích âm hướng về phía điện tích âm. Hai điện trường cùng hướng, nên chúng cộng vào nhau: $E = \qty{3.6e4}{N/C}$, hướng về phía điện tích âm. Vậy điện trường tại M không bằng không, dù hai điện tích có cùng độ lớn. @fig:efl-midway cho thấy hai điện trường tại M, và điện trường tại các điểm khác trên trục.
 :::
 
 ::: figure fig:efl-midway {fig=e1-02-midway width=0.8}
@@ -77,10 +77,10 @@ Trên: tại trung điểm của $+\qty{5.0}{nC}$ và $-\qty{5.0}{nC}$, cả hai
 
 ## Điện trường mạnh đến đâu?
 
-@fig:efl-field-ladder đặt một số điện trường lên cùng một thang. Điện trường cách một điện tích 1 nC một khoảng \qty{1}{m} là 9,0 N/C. Vào một [ngày đẹp trời]{.idx key="điện trường khi trời quang"}, không khí gần mặt đất có điện trường khoảng 100 N/C, hướng xuống dưới [@feynman1964, Chapter 9]. Điện trường của prôtôn tại chỗ electron trong nguyên tử hiđrô là $\qty{5e11}{N/C}$, và tại bề mặt một hạt nhân urani điện trường vào khoảng $\qty{2e21}{N/C}$. Các điện trường trải dài trên hơn hai mươi lũy thừa của mười.
+@fig:efl-field-ladder đặt một số điện trường lên cùng một thang. Điện trường cách một điện tích \qty{1}{nC} một khoảng \qty{1}{m} là \qty{9.0}{N/C}. Vào một [ngày đẹp trời]{.idx key="điện trường khi trời quang"}, không khí gần mặt đất có điện trường khoảng \qty{100}{N/C}, hướng xuống dưới [@feynman1964, Chapter 9]. Điện trường của prôtôn tại chỗ electron trong nguyên tử hiđrô là $\qty{5e11}{N/C}$, và tại bề mặt một hạt nhân urani điện trường vào khoảng $\qty{2e21}{N/C}$. Các điện trường trải dài trên hơn hai mươi lũy thừa của mười.
 
 ::: figure fig:efl-field-ladder {fig=e1-02-field-ladder width=1}
-Các điện trường trên một thang lũy thừa của mười. Điện trường cách 1 nC một khoảng \qty{1}{m}, điện trường của prôtôn trong nguyên tử hiđrô và điện trường tại bề mặt hạt nhân urani được tính bằng @eq:efl-point; điện trường của khí quyển lúc trời quang và điện trường mà tại đó không khí bị đánh thủng là các giá trị đo được.
+Các điện trường trên một thang lũy thừa của mười. Điện trường cách \qty{1}{nC} một khoảng \qty{1}{m}, điện trường của prôtôn trong nguyên tử hiđrô và điện trường tại bề mặt hạt nhân urani được tính bằng @eq:efl-point; điện trường của khí quyển lúc trời quang và điện trường mà tại đó không khí bị đánh thủng là các giá trị đo được.
 :::
 
 Một giá trị trên thang giới hạn các điện trường mà bạn có thể tạo ra trong không khí. Không khí là một chất cách điện tốt vì nó hầu như không có điện tích tự do. Luôn có một vài electron tự do, do các [tia vũ trụ]{.idx} và sự phóng xạ tự nhiên của mặt đất tạo ra. Điện trường làm một electron như vậy tăng tốc giữa các lần nó va chạm với các phân tử không khí. Trên khoảng $\qty{3e6}{N/C}$ trong không khí khô ở mực nước biển [@purcell2013], một electron thu đủ năng lượng giữa hai lần va chạm để bứt một electron ra khỏi một phân tử. Bây giờ có hai electron tự do, rồi bốn, rồi tám. Không khí trở thành chất dẫn điện, và các điện tích chạy qua nó thành một [tia lửa điện]{.idx}. Đây là hiện tượng **đánh thủng điện môi**: một chất cách điện dẫn điện vì điện trường trong nó quá mạnh. Ánh sáng của tia lửa điện phát ra từ các phân tử bị các electron va vào.
@@ -88,7 +88,7 @@ Một giá trị trên thang giới hạn các điện trường mà bạn có t
 ::: estimate est:efl-spark (Cần bao nhiêu điện tích để tạo ra tia lửa điện?)
 Vào một ngày khô, bạn đi qua một tấm thảm rồi chạm vào tay nắm cửa bằng kim loại. Một tia lửa điện phóng ra từ khớp ngón tay của bạn khi nó cách tay nắm vài milimét. Với một mô hình thô, hãy coi khớp ngón tay là một quả cầu bán kính $R = \qty{1}{cm}$ mang điện tích $Q$. Chương 3 chỉ ra rằng ở bên ngoài một quả cầu nhiễm điện, điện trường là điện trường của một điện tích điểm đặt tại tâm quả cầu, nên tại bề mặt $E = kQ/R^2$. Không khí bị đánh thủng khi $E$ đạt $\qty{3e6}{N/C}$, ứng với điện tích
 $$ Q = \frac{E R^2}{k} = \frac{3 \times 10^6 \times (0.01)^2}{8.99 \times 10^9}\ \mathrm{C} \approx \qty{3e-8}{C} , $$
-khoảng 30 nC, tức $2 \times 10^{11}$ electron thừa. Với cùng một điện tích, điện trường tại bề mặt tăng theo $1/R^2$: một mũi nhọn bán kính \qty{1}{mm} chỉ cần một phần trăm điện tích này. Tay nắm cửa làm điện trường trong khe hở nhỏ còn mạnh hơn nữa, vì nó hút các điện tích trái dấu về phía gần của nó. Đó là lí do tia lửa điện phóng ra từ chỗ nhô của khớp ngón tay khi nó đến gần tay nắm, và lí do các cột thu lôi có đầu nhọn. Chương 4 hoàn thành ước lượng này với hiệu điện thế của cơ thể bạn.
+khoảng \qty{30}{nC}, tức $2 \times 10^{11}$ electron thừa. Với cùng một điện tích, điện trường tại bề mặt tăng theo $1/R^2$: một mũi nhọn bán kính \qty{1}{mm} chỉ cần một phần trăm điện tích này. Tay nắm cửa làm điện trường trong khe hở nhỏ còn mạnh hơn nữa, vì nó hút các điện tích trái dấu về phía gần của nó. Đó là lí do tia lửa điện phóng ra từ chỗ nhô của khớp ngón tay khi nó đến gần tay nắm, và lí do các cột thu lôi có đầu nhọn. Chương 4 hoàn thành ước lượng này với hiệu điện thế của cơ thể bạn.
 :::
 
 ## Điện trường mang tin tức
@@ -98,5 +98,5 @@ Cho đến đây, điện trường là một cách để tính lực qua hai b�
 @fig:efl-news cho thấy điều đó diễn ra như thế nào. Một điện tích nằm yên tại A, và tại thời điểm $t = 0$ nó bắt đầu chuyển động sang phải. Tại một thời điểm $t$ sau đó, tin tức về sự khởi động đã đến được các điểm nằm trong khoảng cách $ct$ tính từ A. Bên ngoài vòng tròn đó, điện trường vẫn là điện trường của một điện tích nằm yên tại A. Bên trong vòng tròn, điện trường hướng ra xa vị trí hiện tại B của điện tích. Trong lớp vỏ mỏng ở giữa, các đường sức điện bị bẻ gấp để nối hai hình dạng với nhau. Chỗ gấp khúc này truyền ra ngoài với tốc độ $c$. Ở Chương 13, bạn thấy rằng một chỗ gấp khúc truyền đi như vậy là ánh sáng, và nó mang năng lượng và động lượng từ điện tích đến các điện tích ở xa. Một điện trường mang năng lượng thì không chỉ là một quy tắc để tính lực: nó là một thực thể vật lí, tồn tại tại mỗi điểm dù có điện tích thử ở đó hay không.
 
 ::: figure fig:efl-news {fig=e1-02-news width=1}
-Một điện tích nằm yên tại A bắt đầu chuyển động tại $t = 0$, và bây giờ ở B. Bên ngoài vòng tròn nét đứt bán kính $ct$ tâm A, tin tức về sự khởi động chưa đến, và các đường sức điện vẫn hướng ra xa A. Bên trong, chúng hướng ra xa B. Trong lớp vỏ mỏng giữa hai vòng tròn, mỗi đường bị bẻ gấp để nối hai phần của nó, và chỗ gấp khúc này truyền ra ngoài với tốc độ ánh sáng. Hình vẽ ứng với tốc độ $v = c/4$ để các chỗ gấp khúc hiện rõ; hình giữ góc của mỗi đường, điều này đúng với các tốc độ nhỏ hơn nhiều so với $c$ [@purcell2013, Chapter 5].
+Một điện tích nằm yên tại A bắt đầu chuyển động tại $t = 0$, và bây giờ ở B. Bên ngoài vòng tròn nét đứt bán kính $ct$ tâm A, các đường sức điện vẫn hướng ra xa A. Bên trong, chúng hướng ra xa B. Trong lớp vỏ mỏng giữa hai vòng tròn, các đường bị gấp khúc. Hình vẽ ứng với tốc độ $v = c/4$ để các chỗ gấp khúc hiện rõ; hình giữ góc của mỗi đường, điều này đúng với các tốc độ nhỏ hơn nhiều so với $c$ [@purcell2013, Chapter 5].
 :::

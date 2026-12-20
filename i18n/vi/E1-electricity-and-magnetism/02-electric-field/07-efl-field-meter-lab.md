@@ -1,7 +1,7 @@
 ---
 title: "Thí nghiệm: máy đo điện trường bằng vỏ lon"
 source: content/E1-electricity-and-magnetism/02-electric-field/07-efl-field-meter-lab.md
-source_hash: "a54604a3"
+source_hash: "ed06ae7b"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -56,7 +56,7 @@ Kết quả này phù hợp với $n = -2$ trong phạm vi một [sai số chu�
 Các số đo mô phỏng của máy đo bằng vỏ lon, $\sin\theta$ theo $r$ trên trục log-log, với các thanh sai số cho sai số đọc $2^\circ$. Đường bình phương tối thiểu có hệ số góc $-3{,}9$, nên điện trường giảm theo $r^{-1{,}95}$.
 :::
 
-Các thanh sai số không như nhau. Sai số đọc $2^\circ$ bằng 2 % của $\sin\theta$ tại $57^\circ$, nhưng bằng 33 % tại $6^\circ$. Vì vậy các điểm xa cho bạn ít thông tin, và phép khớp gán cho mỗi điểm trọng số $1/\sigma^2$ (math3:P2, Chương 10) dựa vào các điểm gần. Nó cho hệ số góc $-4{,}10 \pm 0{,}23$, và cùng một kết luận. Để đo tốt hơn, hãy dùng một lá nhẹ hơn, chẳng hạn một dải lá kim loại mỏng bán ở các cửa hàng đồ thủ công, để các điểm xa cho góc lớn hơn.
+Các thanh sai số không như nhau. Sai số đọc $2^\circ$ bằng 2 % của $\sin\theta$ tại $57^\circ$, nhưng bằng 33 % tại $6^\circ$. Vì vậy các điểm xa cho bạn ít thông tin. Phép khớp gán cho mỗi điểm trọng số $1/(\delta y)^2$, với $\delta y$ là thanh sai số của điểm đó, dựa vào các điểm gần (math3:P2, Chương 10). Nó cho hệ số góc $-4{,}09 \pm 0{,}23$, và cùng một kết luận. Để đo tốt hơn, hãy dùng một lá nhẹ hơn, chẳng hạn một dải lá kim loại mỏng bán ở các cửa hàng đồ thủ công, để các điểm xa cho góc lớn hơn.
 
 ::: check chk:efl-can-meter
 1. Với các số đo của bảng, quả bóng có điện tích gấp đôi. Bạn dự đoán góc bao nhiêu tại \qty{24}{cm}?

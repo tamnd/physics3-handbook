@@ -32,10 +32,12 @@ def midway(c):
     c.view(-17.5, 21.5, -12.5, 17.5)
     y0 = 13.0
     c.segment((-15, y0), (15, y0), color="muted", width=0.4)
-    charge(c, (-5, y0), 1, r=0.9, label=r"+5.0\ \mathrm{nC}", pos="above")
-    charge(c, (5, y0), -1, r=0.9, label=r"-5.0\ \mathrm{nC}", pos="above")
-    c.arrow((0, y0 + 0.9), (3.6, y0 + 0.9), label=r"\mathbf{E}_+", pos="above")
-    c.arrow((0, y0 - 0.9), (3.6, y0 - 0.9), label=r"\mathbf{E}_-", pos="below")
+    charge(c, (-5, y0), 1, r=0.9)
+    charge(c, (5, y0), -1, r=0.9)
+    c.label((-5, y0), r"+5.0\ \mathrm{nC}", pos="above", gap=12, halo=True)
+    c.label((5, y0), r"-5.0\ \mathrm{nC}", pos="above", gap=12, halo=True)
+    c.arrow((0, y0 + 0.9), (3.6, y0 + 0.9), label=r"\mathbf{E}_+", pos="above", at=0.35)
+    c.arrow((0, y0 - 0.9), (3.6, y0 - 0.9), label=r"\mathbf{E}_-", pos="below", at=0.35)
     c.point((0, y0), color="ink")
     f = Frame(c, (-15, 15), (-10, 10), (-15, -11, 15, 9))
     f.axes(xlabel=r"x\ (\mathrm{cm})", ylabel=r"E_x\ (10^4\ \mathrm{N/C})", xticks=[-15, -10, -5, 0, 5, 10, 15],

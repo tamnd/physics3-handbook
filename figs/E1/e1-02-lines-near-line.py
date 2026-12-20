@@ -86,5 +86,5 @@ def nearline(c):
     paths = compute()
     c.view(*BOX)
     draw_lines(c, paths, heads=(0.5,), clip=BOX)
-    c.segment((BOX[0] - 0.2, 0.0), (BOX[1] + 0.2, 0.0), color="ink", width=1.6, layer=3)
+    c.segment((BOX[0], 0.0), (BOX[1], 0.0), color="ink", width=1.6, layer=3)
     charge(c, Q, 1, r=0.14, label="+q", pos="above right")

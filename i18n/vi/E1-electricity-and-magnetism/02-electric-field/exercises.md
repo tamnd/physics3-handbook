@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/E1-electricity-and-magnetism/02-electric-field/exercises.md
-source_hash: "c34a88f7"
+source_hash: "a0bf8445"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -26,10 +26,6 @@ Một điện tích $+4q$ đặt tại $x = 0$ và một điện tích $-q$ đ�
 Điện trường nào giữ một electron đứng yên, cân bằng với trọng lượng của nó? Cho biết độ lớn và hướng của điện trường đó, và so sánh với điện trường lúc trời quang, khoảng 100 N/C. Kết quả cho bạn biết gì về trọng lực trong các bài toán của chương này?
 :::
 
-::: exercise exr:efl-balloon {level=1 kind=estimation}
-Bạn cọ xát một quả bóng bay bán kính \qty{12}{cm} lên tóc. Không khí bị đánh thủng khi điện trường đạt khoảng $\qty{3e6}{N/C}$. Ước lượng điện tích lớn nhất mà quả bóng có thể giữ trước khi tia lửa điện phóng ra từ nó, và số electron thừa trên quả bóng. Coi quả bóng như một điện tích điểm đặt tại tâm của nó, như Chương 3 chứng minh cho một quả cầu.
-:::
-
 ## Đường sức điện
 
 ::: exercise exr:efl-read-map {level=1 kind=context}
@@ -42,12 +38,8 @@ Một bản đồ đường sức điện được tính toán của hai điện
 
 ## Lưỡng cực
 
-::: exercise exr:efl-water {level=1 kind=computation}
-Một phân tử nước có mômen lưỡng cực $p = \qty{6.2e-30}{C m}$. Dùng các công thức trường ở xa để tìm điện trường của nó tại khoảng cách 0,50 nm tính từ tâm, trên trục và trên đường trung trực. Khoảng cách này có đủ lớn để dùng các công thức trường ở xa không? So sánh nó với khoảng cách $p/e$.
-:::
-
 ::: exercise exr:efl-quadrupole {level=2 kind=derivation}
-Đặt $+q$ tại $z = d$, $-2q$ tại $z = 0$ và $+q$ tại $z = -d$. Điện tích tổng bằng không, và mômen lưỡng cực cũng bằng không, vì cách sắp xếp này là hai lưỡng cực đặt quay lưng vào nhau. Chứng tỏ rằng ở xa trên trục $z$, tại $z \gg d$, điện trường là $E_z \approx 6kqd^2/z^4$. Điện trường này giảm như thế nào so với điện trường của một điện tích điểm và của một lưỡng cực?
+Đặt $+q$ tại $z = d$, $-2q$ tại $z = 0$ và $+q$ tại $z = -d$. Điện tích tổng bằng không, và mômen lưỡng cực điện cũng bằng không, vì cách sắp xếp này là hai lưỡng cực đặt quay lưng vào nhau. Chứng tỏ rằng ở xa trên trục $z$, tại $z \gg d$, điện trường là $E_z \approx 6kqd^2/z^4$. Điện trường này giảm như thế nào so với điện trường của một điện tích điểm và của một lưỡng cực?
 :::
 
 ## Điện tích phân bố liên tục
@@ -111,7 +103,7 @@ Một gauss cho $B = 10^{-4}\ \mathrm{T}$, và một đơn vị của $F$ bằng
 ## Lưỡng cực trong điện trường
 
 ::: exercise exr:efl-dipole-flip {level=1 kind=computation}
-Một phân tử có mômen lưỡng cực $p = \qty{5.0e-30}{C m}$. (a) Tìm mômen lực lên nó và năng lượng của nó khi nó hợp góc $45^\circ$ với điện trường $\qty{2.0e6}{N/C}$. (b) Công nào quay nó từ cùng chiều điện trường sang ngược chiều? (c) Trong điện trường nào công này bằng $k_B T = \qty{4.1e-21}{J}$? Điện trường trong không khí có thể đạt giá trị này không?
+Một phân tử có mômen lưỡng cực điện $p = \qty{5.0e-30}{C m}$. (a) Tìm mômen lực lên nó và năng lượng của nó khi nó hợp góc $45^\circ$ với điện trường $\qty{2.0e6}{N/C}$. (b) Công nào quay nó từ cùng chiều điện trường sang ngược chiều? (c) Trong điện trường nào công này bằng $k_B T = \qty{4.1e-21}{J}$? Điện trường trong không khí có thể đạt giá trị này không?
 :::
 
 ::: exercise exr:efl-dipole-oscillation {level=3 kind=derivation}
