@@ -39,7 +39,7 @@ Two steel balls of $m_1 = \qty{1.00}{kg}$ and $m_2 = \qty{1.00}{kg}$ lie with th
 $$ F = \frac{G m_1 m_2}{r^2} = \qty{6.67e-9}{N} . $$
 The weight of one ball is about \qty{9.8}{N}, more than a thousand million times larger.
 
-*Check.* The force is the weight of a grain of dust of about $\qty{6.8e-10}{kg}$, less than a microgram. You cannot feel it. Cavendish measured forces of this size with the balance of @sec:cavendish.
+*Check.* The force is the weight of a grain of dust of about $\qty{6.8e-10}{kg}$, less than a microgram. You cannot feel it. Cavendish measured forces only about 20 times larger, with the balance of @sec:cavendish.
 :::
 
 Gravity is the weakest force that you know. It rules the motion of planets and stars for two reasons. Every mass attracts every other mass, so the pulls of all the parts of a large body add up. And large bodies carry almost no net electric charge, so the much stronger electric forces between their parts cancel.
@@ -68,13 +68,13 @@ Its unit is $\mathrm{N/kg}$, which is the same as $\mathrm{m/s^2}$.
 
 The test body must be small, so that it does not move the other masses. The field of one point mass $M$ at the origin is
 $$ \mathbf{g}(\mathbf{r}) = -\frac{GM}{r^2}\,\hat{\mathbf{r}} , $$ {#eq:field-point-mass}
-where $\hat{\mathbf{r}}$ points from the origin to the point. The field points toward the mass and falls as $1/r^2$. @fig:field-arrows-earth shows it around the Earth. Near the ground, over a few kilometres, the field is almost the same at every point. That is the uniform field $g$ of Chapters 1 to 6.
+where $\hat{\mathbf{r}}$ points from the origin to the point. The field points toward the mass and falls as $1/r^2$. @fig:field-arrows-earth shows it around the Earth. Near the ground, over a few kilometres, the field is almost the same at every point. That is the uniform field $g$ of Chapters 1 to 10.
 
 ::: figure fig:field-arrows-earth {fig=m1-11-field-arrows-earth width=0.9}
 The gravitational field of the Earth. (a) At each point of a grid the arrow points to the centre of the Earth, and its length falls as $1/r^2$. (b) In a box \qty{10}{km} wide at the ground the arrows are almost parallel and of one length: the field is close to uniform. At the sides of the box they lean in by only about $0.05^\circ$.
 :::
 
-A body in free fall has the acceleration $\mathbf{g}$, whatever its mass. At the surface of the Earth the size of the field is $GM_\oplus/R_\oplus^2$. So the measured $g$ and the radius of the Earth give the product $GM_\oplus$ to many digits. To get the mass $M_\oplus$ by itself you need $G$, and that is the experiment of Cavendish in @sec:cavendish.
+A body in free fall has the acceleration $\mathbf{g}$, whatever its mass. If the Earth is a ball, the size of the field at its surface is $GM_\oplus/R_\oplus^2$. So the measured $g$ and the radius of the Earth give the product $GM_\oplus$, after small corrections for the rotation and the shape of the Earth (@sec:g-on-the-earth). To get the mass $M_\oplus$ by itself you need $G$, and that is the experiment of Cavendish in @sec:cavendish.
 
 The field of many masses is the sum of their fields. Near the Earth and the Moon the two fields point in opposite directions on the line between the bodies, and at one point they cancel. @fig:field-lines-two-bodies shows the field of the pair.
 
@@ -112,7 +112,7 @@ Einstein took this equality as the start of a new theory of gravity. Chapter 13 
 
 ## Newton's cannon
 
-Newton joined the fall of an apple and the orbit of the Moon in one picture. Put a [cannon]{.idx key="Newton's cannon"} on a high mountain and fire a ball horizontally. The ball falls toward the Earth as it moves. A faster ball lands farther away. At one speed the ground curves away under the ball as fast as the ball falls, and the ball never lands. It goes around the Earth on a circle: it is in orbit. @fig:newtons-cannon shows the paths for five speeds, computed with the law of gravitation.
+Newton joined the fall of an apple and the orbit of the Moon in one picture. Put a [cannon]{.idx key="Newton's cannon"} on a high mountain and fire a ball horizontally. There is no air. The ball falls toward the Earth as it moves. A faster ball lands farther away. At one speed the ground curves away under the ball as fast as the ball falls, and the ball never lands. It goes around the Earth on a circle: it is in orbit. @fig:newtons-cannon shows the paths for five speeds, computed with the law of gravitation.
 
 ::: figure fig:newtons-cannon {fig=m1-11-newtons-cannon width=0.85 interactive=newtons-cannon}
 Newton's cannon on a mountain far higher than any real one, so that the paths are easy to see. The paths are for five launch speeds, in units of the speed $v_\text{c}$ of the circular orbit at the top. At $0.6\,v_\text{c}$ and $0.8\,v_\text{c}$ the ball hits the ground. At $v_\text{c}$ it goes around on a circle. At $1.1\,v_\text{c}$ the path is an ellipse. At $1.5\,v_\text{c}$ the ball escapes.

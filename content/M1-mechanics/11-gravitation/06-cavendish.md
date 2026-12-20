@@ -2,7 +2,7 @@
 title: Weighing the Earth
 ---
 
-The field at the surface of the Earth gives the product $GM_\oplus = g_\text{s}R_\oplus^2$, and the orbits of satellites give it to many digits. To find the mass $M_\oplus$ by itself, or the [mean density of the Earth]{.idx key="density of the Earth"}, we must know $G$. Then we must measure the pull between two bodies of known mass in a laboratory. @ex:two-balls showed that this pull is about a thousand millionth of the weight of the bodies. [Henry Cavendish]{.idx key="Cavendish, Henry"} measured it in 1798 with a balance that [John Michell]{.idx key="Michell, John"} had designed and built [@cavendish1798]. This section explains his balance, finds $G$ from it, and tells why $G$ is still the least well known of the fundamental constants.
+The field at the surface of the Earth gives the product $GM_\oplus = g_\text{s}R_\oplus^2$, and the orbits of satellites give it to many digits. To find the mass $M_\oplus$ by itself, or the [mean density of the Earth]{.idx key="density of the Earth"}, we must know $G$. To find $G$, we must measure the pull between two bodies of known mass in a laboratory. @ex:two-balls showed that this pull is about a thousand millionth of the weight of the bodies. [Henry Cavendish]{.idx key="Cavendish, Henry"} measured it in 1798 with a balance that [John Michell]{.idx key="Michell, John"} had designed and built [@cavendish1798]. This section explains his balance, finds $G$ from it, and tells why $G$ is still the least well known of the fundamental constants.
 
 ## The torsion balance
 

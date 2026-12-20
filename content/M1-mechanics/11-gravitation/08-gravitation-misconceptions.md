@@ -21,7 +21,7 @@ The Earth and the orbit of the International Space Station, \qty{420}{km} above 
 :::
 
 ::: misconception mis:heavier-pulled-harder (Heavier bodies fall faster in a vacuum)
-"A heavy ball falls faster than a light one, because the Earth pulls it harder." The Earth does pull the heavy ball harder, in proportion to its mass. The heavy ball also needs a force larger in the same proportion to get the same acceleration. The two masses are equal (@sec:law-of-gravitation), so they cancel, and all bodies fall with the acceleration $\mathbf{g}$ when the air does not matter. In air, a light body with a large surface falls more slowly because of the drag of Chapter 4, not because of gravity.
+"A heavy ball falls faster than a light one, because the Earth pulls it harder." The Earth does pull the heavy ball harder, in proportion to its mass. The heavy ball also needs a force larger in the same proportion to get the same acceleration. The gravitational mass and the inertial mass of a body are equal (@sec:law-of-gravitation), so they cancel, and all bodies fall with the acceleration $\mathbf{g}$ when the air does not matter. In air, a light body with a large surface falls more slowly because of the drag of Chapter 4, not because of gravity.
 :::
 
 ::: misconception mis:g-is-constant (g is the same everywhere on the Earth)

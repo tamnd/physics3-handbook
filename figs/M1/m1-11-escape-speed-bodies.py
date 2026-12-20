@@ -27,9 +27,9 @@ ALT = ("A bar chart of the escape speed from the surface, in kilometres per seco
 @figure("m1-11-escape-speed-bodies", size=(WIDE, 2.6), alt=ALT)
 def bodies(c):
     n = len(BODIES)
-    F = Frame(c, (1, 100), (n + 0.2, 0.3), (0, 0, 3.0, 2.2), logx=True)
-    F.axes(xlabel=r"v_\text{esc} / (\mathrm{km/s})", xticks=[1, 10, 100], xticklabels=["1", "10", "100"],
-           yticks=[], over=0.2, xlabelpos="below")
+    F = Frame(c, (1, 100), (n + 0.6, 0.3), (0, 0, 3.0, 2.2), logx=True)
+    F.axes(xlabel="", xticks=[1, 10, 100], xticklabels=["1", "10", "100"], yticks=[], over=0.2)
+    c.label((1.5, -0.24), r"v_\text{esc} / (\mathrm{km/s})", pos="below", gap=2)     # closer to the ticks than xlabelpos="below"
     for x in (2, 3, 5, 20, 30, 50):
         X = F(x, 1)[0]
         c.path([(X, 0), (X, 2.2)], color="light", width=style.GRID, layer=0)

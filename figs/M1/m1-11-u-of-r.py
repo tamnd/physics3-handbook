@@ -27,6 +27,6 @@ def u_of_r(c):
     c.helper(F(1, -1), F(2, -1))
     c.point(F(2, -0.5), color="accent")
     c.point(F(2, 0), color="ink")
-    c.brace(F(2.05, -0.5), F(2.05, -1), r"\tfrac12", size="small")
+    c.brace(F(2.05, -0.5), F(2.05, -1), r"1/2", size="small")
     c.text(F(2.4, 0.15), r"tangent: $mg_\text{s}h$", pos="right", size="small")
     c.label(F(4.0, -0.25), r"-\frac{GMm}{r}", pos="below", color="accent", size="small")

@@ -1,7 +1,7 @@
 ---
 title: Những quan niệm sai về lực hấp dẫn
 source: content/M1-mechanics/11-gravitation/08-gravitation-misconceptions.md
-source_hash: "051a7f51"
+source_hash: "1269ffe5"
 translator: agent:m1ch11
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Lực hấp dẫn là lực mà ai cũng biết đầu tiên, và đời sống hằng ngày gán cho nó một số tính chất sai. Mỗi khung dưới đây nêu tên một quan niệm mà nhiều bạn đọc mang theo khi đến với chương này, nói vì sao nó sai và chỉ ra chỗ trong bài giải quyết nó.
 
 ::: misconception mis:no-gravity-in-orbit (Trên quỹ đạo không có lực hấp dẫn)
-"Các nhà du hành vũ trụ lơ lửng vì trên đó không có lực hấp dẫn." Ở độ cao của Trạm Vũ trụ Quốc tế (ISS), trường bằng 0,88 giá trị của nó ở mặt đất (@ex:g-at-iss), như @fig:misconception-no-gravity-in-orbit cho thấy. Chính lực hấp dẫn giữ trạm trên quỹ đạo: không có nó, trạm sẽ đi ra xa theo một đường thẳng. Các nhà du hành lơ lửng vì họ và trạm cùng rơi với một gia tốc $\mathbf{g}$, nên không có gì ép họ vào sàn. Một người trong thang máy bị đứt cáp cũng sẽ lơ lửng như vậy, trong một thời gian ngắn. Xem @sec:law-of-gravitation và Chương 13.
+"Các nhà du hành vũ trụ lơ lửng vì trên đó không có lực hấp dẫn." Ở độ cao của Trạm Vũ trụ Quốc tế (ISS), trường bằng 0,88 giá trị của nó ở mặt đất (@ex:g-at-iss), như @fig:misconception-no-gravity-in-orbit cho thấy. Chính lực hấp dẫn giữ trạm trên quỹ đạo: không có nó, trạm sẽ đi ra xa theo một đường thẳng. Các nhà du hành lơ lửng vì họ và trạm cùng rơi với cùng một gia tốc $\mathbf{g}$, nên không có gì ép họ vào sàn. Một người trong thang máy bị đứt cáp cũng sẽ lơ lửng như vậy, trong một thời gian ngắn. Xem @sec:law-of-gravitation và Chương 13.
 :::
 
 ::: figure fig:misconception-no-gravity-in-orbit {fig=m1-11-misconception-no-gravity-in-orbit width=0.85}
@@ -25,7 +25,7 @@ Trái Đất và quỹ đạo của Trạm Vũ trụ Quốc tế, cao \qty{420}{
 :::
 
 ::: misconception mis:heavier-pulled-harder (Trong chân không, vật nặng hơn rơi nhanh hơn)
-"Một quả bóng nặng rơi nhanh hơn một quả bóng nhẹ, vì Trái Đất hút nó mạnh hơn." Trái Đất đúng là hút quả bóng nặng mạnh hơn, tỉ lệ với khối lượng của nó. Nhưng quả bóng nặng cũng cần một lực lớn hơn theo cùng tỉ lệ đó để có cùng gia tốc. Hai khối lượng này bằng nhau (@sec:law-of-gravitation), nên chúng triệt tiêu nhau, và mọi vật rơi với gia tốc $\mathbf{g}$ khi không khí không đáng kể. Trong không khí, một vật nhẹ có bề mặt lớn rơi chậm hơn là do lực cản của Chương 4, không phải do lực hấp dẫn.
+"Một quả bóng nặng rơi nhanh hơn một quả bóng nhẹ, vì Trái Đất hút nó mạnh hơn." Trái Đất đúng là hút quả bóng nặng mạnh hơn, tỉ lệ với khối lượng của nó. Nhưng quả bóng nặng cũng cần một lực lớn hơn theo cùng tỉ lệ đó để có cùng gia tốc. Khối lượng hấp dẫn và khối lượng quán tính của một vật bằng nhau (@sec:law-of-gravitation), nên chúng triệt tiêu nhau, và mọi vật rơi với gia tốc $\mathbf{g}$ khi không khí không đáng kể. Trong không khí, một vật nhẹ có bề mặt lớn rơi chậm hơn là do lực cản của Chương 4, không phải do lực hấp dẫn.
 :::
 
 ::: misconception mis:g-is-constant (g như nhau ở mọi nơi trên Trái Đất)

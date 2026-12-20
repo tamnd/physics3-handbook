@@ -1,7 +1,7 @@
 ---
 title: Định lý vỏ cầu
 source: content/M1-mechanics/11-gravitation/03-shell-theorem.md
-source_hash: "b5a9fd64"
+source_hash: "93652798"
 translator: agent:m1ch11
 reviewed_by: ""
 ---
@@ -91,7 +91,7 @@ trong đó $g_\text{s} = GM/R^2$ là trường tại bề mặt. Bên trong mộ
 
 Trái Đất không đồng nhất. Khối lượng riêng trung bình của nó là \qty{5513}{kg/m^3}, nhưng đất đá ở bề mặt chỉ có khoảng \qty{2700}{kg/m^3}. Các sóng động đất truyền qua Trái Đất cho thấy khối lượng riêng tăng theo độ sâu. Chúng cũng cho thấy khối lượng riêng nhảy vọt tại ranh giới của lõi sắt, cách tâm \qty{3480}{km}. [Mô hình tham chiếu sơ bộ của Trái Đất]{.idx key="mô hình tham chiếu sơ bộ của Trái Đất"}, PREM, cho khối lượng riêng như một hàm của $r$ [@dziewonski1981]. Với @eq:field-inside-ball, ta có thể tìm $g(r)$ từ đó: cộng khối lượng của các vỏ để có $m(r)$, rồi chia cho $r^2$.
 
-@fig:field-inside-earth cho thấy kết quả. Trường không giảm khi ta đi xuống từ bề mặt. Nó giữ ở gần \qty{10}{m/s^2} suốt lớp phủ và đạt giá trị lớn nhất, \qty{10.7}{m/s^2}, ở mặt trên của lõi. Lí do là lõi có khối lượng riêng lớn. Lõi chứa 33 phần trăm khối lượng của Trái Đất trong 16 phần trăm thể tích của nó. Khi ta đi xuống qua lớp phủ, $r^2$ giảm nhanh hơn $m(r)$, nên trường tăng một chút. Chỉ khi vào trong lõi, trường mới giảm dần về không tại tâm.
+@fig:field-inside-earth cho thấy kết quả. Trường không giảm khi ta đi xuống từ bề mặt. Nó giữ ở gần \qty{10}{m/s^2} suốt lớp phủ và đạt giá trị lớn nhất, \qty{10.7}{m/s^2}, ở mặt trên của lõi. Lí do là lõi có khối lượng riêng lớn. Lõi chứa 32 phần trăm khối lượng của Trái Đất trong 16 phần trăm thể tích của nó. Khi ta đi xuống qua lớp phủ, $r^2$ giảm nhanh hơn $m(r)$, nên trường tăng một chút. Chỉ khi vào trong lõi, trường mới giảm dần về không tại tâm.
 
 ::: figure fig:field-inside-earth {fig=m1-11-field-inside-earth width=0.9}
 Trường $g$ theo khoảng cách $r$ đến tâm Trái Đất. Nét đứt: một quả cầu đồng nhất có khối lượng và bán kính của Trái Đất, với @eq:field-uniform-ball ở bên trong. Nét liền: khối lượng riêng của PREM [@dziewonski1981] đưa vào @eq:field-inside-ball. Bên ngoài Trái Đất, hai đường trùng nhau và bằng $GM_\oplus/r^2$. Đỉnh của PREM, \qty{10.7}{m/s^2}, nằm ở ranh giới giữa lõi và lớp phủ.
@@ -119,7 +119,7 @@ $$ v = \omega R = \sqrt{g_\text{s} R} = \qty{7.91e3}{m/s} . $$
 :::
 
 ::: figure fig:tunnel-through-earth {fig=m1-11-tunnel-through-earth width=1 interactive=tunnel-through-earth}
-Một quả bóng được thả vào một đường hầm xuyên qua Trái Đất, không có ma sát. (a) Một đường hầm cách tâm một khoảng $d$. Các chấm cho vị trí của quả bóng ở những thời điểm cách đều nhau $T/16$, trong một Trái Đất đồng nhất: dày ở gần hai đầu, nơi quả bóng chậm, và thưa ở giữa. (b) Vị trí $x$ dọc theo một đường hầm đi qua tâm, tính theo đơn vị $R$, theo thời gian. Với một Trái Đất đồng nhất, quả bóng đến phía bên kia sau 42,2 phút. Với Trái Đất của PREM, nó đến sau 38,2 phút, vì trường vẫn lớn ở rất sâu dưới bề mặt.
+Một quả bóng được thả vào một đường hầm xuyên qua Trái Đất, không có ma sát. (a) Một đường hầm cách tâm một khoảng $d$. Các chấm cho vị trí của quả bóng ở những thời điểm cách đều nhau $T/16$, trong một Trái Đất đồng nhất: dày ở gần hai đầu, nơi quả bóng chậm, và thưa ở giữa. (b) Vị trí $x$ dọc theo một đường hầm đi qua tâm, tính theo đơn vị $R$, theo thời gian. Với một Trái Đất đồng nhất, quả bóng đến phía bên kia sau 42,2 phút. Với Trái Đất của PREM, nó đến sau 38,2 phút.
 :::
 
 Trái Đất thật cho thời gian ngắn hơn. Với trường của PREM, lực hút vẫn gây gia tốc gần \qty{10}{m/s^2} ở rất sâu, nên quả bóng được tăng tốc nhiều hơn. Một máy tính giải chuyển động theo từng bước thời gian, với trường của @eq:field-inside-ball. Nó cho thấy quả bóng đến phía bên kia sau 38,2 phút và đi qua tâm với tốc độ \qty{9.9}{km/s}.

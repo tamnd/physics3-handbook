@@ -1,7 +1,7 @@
 ---
 title: Thế năng hấp dẫn
 source: content/M1-mechanics/11-gravitation/04-gravitational-potential-energy.md
-source_hash: "9edd9328"
+source_hash: "a09144be"
 translator: agent:m1ch11
 reviewed_by: ""
 ---
@@ -57,7 +57,7 @@ Tìm độ biến thiên của thế năng khi một vật $m = \qty{1.00}{kg}$ 
 $$ \Delta U = \frac{GMm\,h}{R\,(R + h)} = \qty{3.87e6}{J} . $$
 Trường tại bề mặt là $g_\text{s} = GM/R^2 = \qty{9.82}{m/s^2}$, và công thức của Chương 6 cho $m g_\text{s} h = \qty{4.12e6}{J}$.
 
-*Kiểm tra.* Tỉ số là $4{,}12/3{,}87 = 1{,}07$, gần với $1 + h/R = 1{,}066$, như @eq:mgh-series cho biết. Ở đây công thức $mgh$ cho kết quả quá lớn, vì trường ở trên cao yếu hơn $g_\text{s}$. Để đưa vật lên một quỹ đạo ở độ cao này còn cần thêm năng lượng cho tốc độ của nó; Chương 12 tính phần năng lượng đó.
+*Kiểm tra.* Tỉ số của hai kết quả là $m g_\text{s} h/\Delta U = (R + h)/R = 1 + h/R = 1{,}066$, nên sai số của $mgh$ vào khoảng $h/R$, như @eq:mgh-series cho biết. Các kết quả đã làm tròn cho $4{,}12/3{,}87 = 1{,}06$. Ở đây công thức $mgh$ cho kết quả quá lớn, vì trường ở trên cao yếu hơn $g_\text{s}$. Để đưa vật lên một quỹ đạo ở độ cao này còn cần thêm năng lượng cho tốc độ của nó; Chương 12 tính phần năng lượng đó.
 :::
 
 ## Thế hấp dẫn
@@ -78,7 +78,7 @@ Trường suy ra được từ thế. Dọc theo một đường thẳng, trư�
 $$ \mathbf{g} = -\nabla\Phi = -\left(\frac{\partial\Phi}{\partial x}, \frac{\partial\Phi}{\partial y}, \frac{\partial\Phi}{\partial z}\right) . $$ {#eq:field-from-potential}
 Đây là quy tắc của một trường thế trong math3:N2, Chương 12. Các mặt có $\Phi$ không đổi là các mặt đẳng thế. Trường vuông góc với chúng và hướng về phía $\Phi$ thấp hơn. Với một quả cầu, chúng là các mặt cầu đồng tâm với quả cầu. Mặt biển lặng là một mặt đẳng thế của lực hấp dẫn và chuyển động quay của Trái Đất gộp lại, như @sec:g-on-the-earth giải thích.
 
-Bên trong một quả cầu, thế không bằng $-GM/r$. Với một quả cầu đồng nhất bán kính $R$, lấy tích phân trường $g = GMr/R^3$ của @eq:field-uniform-ball từ tâm ra đến bề mặt, và khớp với giá trị $-GM/R$ tại đó:
+Bên trong một quả cầu, thế không bằng $-GM/r$. Với một quả cầu đồng nhất bán kính $R$, lấy tích phân trường $g = GMr/R^3$ của @eq:field-uniform-ball từ $r$ ra đến bề mặt, và khớp với giá trị $-GM/R$ tại đó:
 $$ \Phi(r) = -\frac{GM}{2R^3}\left(3R^2 - r^2\right), \qquad r \le R . $$ {#eq:potential-uniform-ball}
 Tại tâm, $\Phi = -\tfrac32\,GM/R$. Một quả bóng thả vào đường hầm của @fig:tunnel-through-earth mất thế năng $m\,GM/(2R)$ trên đường đến tâm. Vậy nó đến tâm với $\tfrac12 v^2 = GM/(2R)$, tức là $v = \sqrt{GM/R} = \sqrt{g_\text{s}R}$, khoảng \qty{7.9}{km/s}. Đây chính là tốc độ lớn nhất của dao động ở @sec:shell-theorem, giờ được tìm lại từ năng lượng.
 
@@ -99,7 +99,7 @@ Vậy vật thoát ra được khi tốc độ của nó ít nhất bằng
 $$ v_\text{esc} = \sqrt{\frac{2GM}{r}} . $$ {#eq:escape-speed}
 :::
 
-Tốc độ nhỏ nhất này là **tốc độ vũ trụ cấp II** ứng với khoảng cách $r$, còn gọi là tốc độ thoát. Nó không phụ thuộc vào khối lượng của vật, cũng không phụ thuộc vào hướng của vận tốc, vì năng lượng không phụ thuộc vào cả hai. Một vật ném thẳng lên với tốc độ $v_\text{esc}$ và một vật ném ngang với tốc độ $v_\text{esc}$ đều thoát ra, nếu đường đi theo phương ngang không chạm mặt đất. Đường đi của chúng khác nhau; Chương 12 chứng tỏ rằng cả hai đều là parabol, và một vật có năng lượng nhỏ hơn thì chuyển động trên một đường elip. Tốc độ thoát bằng $\sqrt2$ lần tốc độ của quỹ đạo tròn ở cùng $r$. Ở sát mặt đất, tốc độ quỹ đạo tròn đó là $\sqrt{g_\text{s}R_\oplus}$, như ở @sec:law-of-gravitation.
+Tốc độ nhỏ nhất này là **tốc độ vũ trụ cấp II** ứng với khoảng cách $r$, còn gọi là tốc độ thoát. Nó không phụ thuộc vào khối lượng của vật, cũng không phụ thuộc vào hướng của vận tốc, vì năng lượng không phụ thuộc vào cả hai. Một vật ném thẳng lên với tốc độ $v_\text{esc}$ và một vật ném ngang với tốc độ $v_\text{esc}$ đều thoát ra, nếu đường đi theo phương ngang không chạm mặt đất. Đường đi của chúng khác nhau. Vật ném thẳng lên đi ra xa trên một đường thẳng. Chương 12 chứng tỏ rằng vật ném ngang chuyển động trên một parabol, và một vật có năng lượng nhỏ hơn thì chuyển động trên một đường elip. Tốc độ thoát bằng $\sqrt2$ lần tốc độ của quỹ đạo tròn ở cùng $r$. Ở sát mặt đất, tốc độ quỹ đạo tròn đó là $\sqrt{g_\text{s}R_\oplus}$, như ở @sec:law-of-gravitation.
 
 
 ::: example ex:escape-earth-moon (Tốc độ thoát khỏi Trái Đất và khỏi Mặt Trăng)

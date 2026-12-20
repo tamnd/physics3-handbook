@@ -1,7 +1,7 @@
 ---
 title: "Thí nghiệm: g từ một con lắc điện thoại, và số liệu của Cavendish"
 source: content/M1-mechanics/11-gravitation/07-gravitation-labs.md
-source_hash: "b941c2a1"
+source_hash: "3e1e4459"
 translator: agent:m1ch11
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ Vậy hãy vẽ đồ thị $T^2L$ theo $L^2$, như trên @fig:pendulum-lab. Kh�
 
 *Phương pháp.* (1) Vẽ đồ thị 29 giá trị theo đúng thứ tự, như trên @fig:cavendish-29-values. (2) Tìm giá trị trung bình $\bar\rho$, độ lệch chuẩn $s$ và độ bất định chuẩn của giá trị trung bình, $u = s/\sqrt{29}$. (3) Làm như vậy cho sáu giá trị đầu và cho 23 giá trị sau. Hiệu của hai giá trị trung bình có lớn hơn độ bất định $\sqrt{u_1^2 + u_2^2}$ của nó không? (4) Giá trị nhỏ nhất, 4,88, nằm xa các giá trị khác. Nó cách giá trị trung bình bao nhiêu độ lệch chuẩn? Tìm giá trị trung bình và trung vị khi có nó và khi bỏ nó đi. (5) Tìm $G$ từ $\bar\rho$ theo @eq:density-earth, với $g_\text{s} = \const{g}$ và $R = \qty{6.371e6}{m}$, cùng độ bất định của nó.
 
-*Phân tích.* Bạn sẽ tìm được $\bar\rho = 5{,}448$, $s = 0{,}221$ và $u = 0{,}041$. Sáu giá trị đầu có giá trị trung bình 5,31 với $u = 0{,}12$, và 23 giá trị sau có 5,48 với $u = 0{,}04$. Hiệu số, 0,17, bằng 1,4 lần độ bất định của nó: một dấu hiệu cho thấy sợi dây đầu tiên cho các giá trị thấp hơn, nhưng chưa phải là một bằng chứng rõ ràng. Giá trị 4,88 thấp hơn giá trị trung bình 2,6 độ lệch chuẩn. Khi bỏ nó đi, giá trị trung bình là 5,468; trung vị, 5,46, hầu như không đổi. Khối lượng riêng trung bình cho $G = \qty{6.75e-11}{m^3 kg^-1 s^-2}$ với độ bất định $\qty{0.05e-11}{m^3 kg^-1 s^-2}$, như trong @ex:g-from-cavendish.
+*Phân tích.* Bạn sẽ tìm được $\bar\rho = 5{,}448$, $s = 0{,}221$ và $u = 0{,}041$. Sáu giá trị đầu có giá trị trung bình 5,312 với $u = 0{,}120$, và 23 giá trị sau có 5,483 với $u = 0{,}040$. Hiệu số, 0,171, bằng 1,4 lần độ bất định của nó, 0,126: một dấu hiệu cho thấy sợi dây đầu tiên cho các giá trị thấp hơn, nhưng chưa phải là một bằng chứng rõ ràng. Giá trị 4,88 thấp hơn giá trị trung bình 2,6 độ lệch chuẩn. Khi bỏ nó đi, giá trị trung bình là 5,468, và trung vị chỉ đổi từ 5,46 thành 5,465. Khối lượng riêng trung bình cho $G = \qty{6.75e-11}{m^3 kg^-1 s^-2}$ với độ bất định $\qty{0.05e-11}{m^3 kg^-1 s^-2}$, như trong @ex:g-from-cavendish.
 
 *So sánh.* Khối lượng riêng ngày nay, \qty{5513}{kg/m^3}, lớn hơn giá trị trung bình của Cavendish 1,6 độ bất định chuẩn, và $G$ của ông lớn hơn $\const[3]{G}$ 1,1 phần trăm. Trong phạm vi phân tán của chính số liệu của mình, Cavendish đã cân Trái Đất đúng. Cavendish công bố giá trị trung bình là 5,48. Hãy tìm một thay đổi duy nhất trong 29 số cho giá trị trung bình này. Rồi so sánh: khoảng cách giữa 5,448 và 5,48 lớn hay nhỏ so với $u$?
 :::

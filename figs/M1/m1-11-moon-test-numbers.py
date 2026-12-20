@@ -28,10 +28,11 @@ def numbers(c):
     for x in range(10, 61, 10):
         c.tick((x * S, 0), (0, 1), length=2.5, color="muted")
     c.label((30 * S, 0), r"r = 60.3\,R", pos="below", gap=5)
-    c.label(E, r"\text{Earth, radius } R", pos="below", gap=8)
-    c.text(M, "Moon", pos="below", size="small", gap=8)
-    c.arrow((S, 0.95), (S, 0.35), color="accent", width=style.CURVE)
-    c.label((S, 0.95), r"g = 9.81\ \mathrm{m/s^2}", pos="above", color="accent")
-    c.arrow((M[0], 0.95), (M[0], 0.35), color="accent", width=style.CURVE)
-    c.label((M[0], 0.95), r"a = 4\pi^2 r/T^2 = 2.72\times 10^{-3}\ \mathrm{m/s^2}", pos="above left", color="accent")
-    c.label((30 * S, 0.55), r"\frac{g}{a} = 3600 \qquad \left(\frac{r}{R}\right)^2 = 3640", pos="center")
+    c.label((-S, 0), r"\text{Earth, radius } R", pos="below right", gap=8)
+    c.text((M[0] + 0.03, 0), "Moon", pos="below left", size="small", gap=8)
+    # both accelerations point to the centre of the Earth: down onto the Earth at the ground, along the line at the Moon
+    c.arrow((0, 0.8), (0, S + 0.03), color="accent", width=style.CURVE)
+    c.label((0, 0.8), r"g = 9.81\ \mathrm{m/s^2}", pos="above", color="accent")
+    c.arrow((M[0] - 0.04, 0), (M[0] - 0.7, 0), color="accent", width=style.CURVE)
+    c.label((M[0], 0.07), r"a = 4\pi^2 r/T^2 = 2.72\times 10^{-3}\ \mathrm{m/s^2}", pos="above left", color="accent")
+    c.label((30 * S, 0.7), r"\frac{g}{a} = 3600 \qquad \left(\frac{r}{R}\right)^2 = 3640", pos="center")

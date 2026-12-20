@@ -1,7 +1,7 @@
 ---
 title: Định luật hấp dẫn
 source: content/M1-mechanics/11-gravitation/02-law-of-gravitation.md
-source_hash: "acf8b8b0"
+source_hash: "7a979114"
 translator: agent:m1ch11
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ Hai quả cầu thép $m_1 = \qty{1.00}{kg}$ và $m_2 = \qty{1.00}{kg}$ nằm v�
 $$ F = \frac{G m_1 m_2}{r^2} = \qty{6.67e-9}{N} . $$
 Trọng lượng của một quả cầu vào khoảng \qty{9.8}{N}, lớn hơn lực này hơn một tỉ lần.
 
-*Kiểm tra.* Lực này bằng trọng lượng của một hạt bụi khoảng $\qty{6.8e-10}{kg}$, chưa đến một microgam. Bạn không thể cảm nhận được nó. Cavendish đã đo những lực cỡ này bằng chiếc cân của @sec:cavendish.
+*Kiểm tra.* Lực này bằng trọng lượng của một hạt bụi khoảng $\qty{6.8e-10}{kg}$, chưa đến một microgam. Bạn không thể cảm nhận được nó. Cavendish đã đo những lực chỉ lớn hơn lực này khoảng 20 lần, bằng chiếc cân của @sec:cavendish.
 :::
 
 Lực hấp dẫn là lực yếu nhất mà bạn biết. Nó chi phối chuyển động của các hành tinh và các ngôi sao vì hai lí do. Mỗi khối lượng hút mọi khối lượng khác, nên lực hút của tất cả các phần của một vật lớn cộng dồn lại. Và các vật lớn hầu như không mang điện tích tổng cộng, nên các lực điện mạnh hơn nhiều giữa các phần của chúng triệt tiêu nhau.
@@ -72,13 +72,13 @@ $$ \mathbf{g}(\mathbf{r}) = \frac{\mathbf{F}}{m} . $$ {#eq:gravitational-field}
 
 Vật thử phải nhỏ, để nó không làm các khối lượng khác dịch chuyển. Trường của một chất điểm $M$ đặt ở gốc tọa độ là
 $$ \mathbf{g}(\mathbf{r}) = -\frac{GM}{r^2}\,\hat{\mathbf{r}} , $$ {#eq:field-point-mass}
-trong đó $\hat{\mathbf{r}}$ hướng từ gốc tọa độ đến điểm đang xét. Trường hướng về khối lượng và giảm theo $1/r^2$. @fig:field-arrows-earth vẽ trường này quanh Trái Đất. Gần mặt đất, trong phạm vi vài kilômét, trường gần như như nhau tại mọi điểm. Đó là trường đều $g$ của các Chương 1 đến 6.
+trong đó $\hat{\mathbf{r}}$ hướng từ gốc tọa độ đến điểm đang xét. Trường hướng về khối lượng và giảm theo $1/r^2$. @fig:field-arrows-earth vẽ trường này quanh Trái Đất. Gần mặt đất, trong phạm vi vài kilômét, trường gần như như nhau tại mọi điểm. Đó là trường đều $g$ của các Chương 1 đến 10.
 
 ::: figure fig:field-arrows-earth {fig=m1-11-field-arrows-earth width=0.9}
 Trường hấp dẫn của Trái Đất. (a) Tại mỗi điểm của một lưới, mũi tên hướng về tâm Trái Đất, và độ dài của nó giảm theo $1/r^2$. (b) Trong một hộp rộng \qty{10}{km} ở mặt đất, các mũi tên gần như song song và dài bằng nhau: trường gần như đều. Ở hai cạnh của hộp, chúng chỉ nghiêng vào trong khoảng $0{,}05^\circ$.
 :::
 
-Một vật rơi tự do có gia tốc $\mathbf{g}$, dù khối lượng của nó bằng bao nhiêu. Ở bề mặt Trái Đất, độ lớn của trường là $GM_\oplus/R_\oplus^2$. Vì thế giá trị $g$ đo được và bán kính Trái Đất cho tích $GM_\oplus$ với nhiều chữ số. Để có riêng khối lượng $M_\oplus$, bạn cần $G$, và đó là thí nghiệm của Cavendish ở @sec:cavendish.
+Một vật rơi tự do có gia tốc $\mathbf{g}$, dù khối lượng của nó bằng bao nhiêu. Nếu Trái Đất là một quả cầu, độ lớn của trường ở bề mặt của nó là $GM_\oplus/R_\oplus^2$. Vì thế giá trị $g$ đo được và bán kính Trái Đất cho tích $GM_\oplus$, sau những hiệu chỉnh nhỏ do sự quay và hình dạng của Trái Đất (@sec:g-on-the-earth). Để có riêng khối lượng $M_\oplus$, bạn cần $G$, và đó là thí nghiệm của Cavendish ở @sec:cavendish.
 
 Trường của nhiều khối lượng là tổng các trường của chúng. Gần Trái Đất và Mặt Trăng, trên đường thẳng nối hai vật, hai trường hướng ngược chiều nhau, và tại một điểm chúng triệt tiêu nhau. @fig:field-lines-two-bodies vẽ trường của cặp vật này.
 
@@ -116,7 +116,7 @@ Einstein lấy sự bằng nhau này làm điểm xuất phát của một lí t
 
 ## Khẩu pháo của Newton
 
-Newton gộp sự rơi của một quả táo và quỹ đạo của Mặt Trăng vào một bức tranh. Đặt một [khẩu pháo]{.idx key="khẩu pháo của Newton"} trên một ngọn núi cao và bắn một viên đạn theo phương ngang. Viên đạn rơi về phía Trái Đất trong khi nó chuyển động. Một viên đạn nhanh hơn rơi xuống đất ở xa hơn. Ở một tốc độ nào đó, mặt đất cong xuống dưới viên đạn nhanh đúng bằng viên đạn rơi, và viên đạn không bao giờ chạm đất. Nó đi vòng quanh Trái Đất trên một đường tròn: nó ở trên quỹ đạo. @fig:newtons-cannon vẽ các đường đi ứng với năm tốc độ, được tính bằng định luật hấp dẫn.
+Newton gộp sự rơi của một quả táo và quỹ đạo của Mặt Trăng vào một bức tranh. Đặt một [khẩu pháo]{.idx key="khẩu pháo của Newton"} trên một ngọn núi cao và bắn một viên đạn theo phương ngang. Giả sử không có không khí. Viên đạn rơi về phía Trái Đất trong khi nó chuyển động. Một viên đạn nhanh hơn rơi xuống đất ở xa hơn. Ở một tốc độ nào đó, mặt đất cong xuống dưới viên đạn nhanh đúng bằng viên đạn rơi, và viên đạn không bao giờ chạm đất. Nó đi vòng quanh Trái Đất trên một đường tròn: nó ở trên quỹ đạo. @fig:newtons-cannon vẽ các đường đi ứng với năm tốc độ, được tính bằng định luật hấp dẫn.
 
 ::: figure fig:newtons-cannon {fig=m1-11-newtons-cannon width=0.85 interactive=newtons-cannon}
 Khẩu pháo của Newton trên một ngọn núi cao hơn nhiều so với mọi ngọn núi thật, để dễ thấy các đường đi. Các đường đi ứng với năm tốc độ bắn, tính theo đơn vị tốc độ $v_\text{c}$ của quỹ đạo tròn ở đỉnh núi. Ở $0{,}6\,v_\text{c}$ và $0{,}8\,v_\text{c}$, viên đạn chạm đất. Ở $v_\text{c}$, nó đi vòng quanh trên một đường tròn. Ở $1{,}1\,v_\text{c}$, đường đi là một elip. Ở $1{,}5\,v_\text{c}$, viên đạn thoát ra xa.

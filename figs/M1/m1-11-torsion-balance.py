@@ -33,7 +33,8 @@ def balance(a, b):
     a.segment((0, 1.6), (0, 1.75), color="ink", width=style.VECTOR)
     X = H + 0.36                           # the large balls, beside the small ones, from a frame
     for s in (-1, 1):
-        a.segment((0, 1.45), (s * X, 1.45), color="muted", width=style.VECTOR)
+        a.segment((s * 0.3, 1.6), (s * 0.3, 1.45), color="muted", width=style.VECTOR)   # the frame hangs from the support
+        a.segment((s * 0.3, 1.45), (s * X, 1.45), color="muted", width=style.VECTOR)
         a.segment((s * X, 1.45), (s * X, 0.88), color="muted", width=style.VECTOR)
         ball(a, (s * X, 0.6), 0.28, color="accent", k=0.6)
     a.label((X, 0.6), "M", pos="center", size="small")

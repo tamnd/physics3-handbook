@@ -34,9 +34,9 @@ def lab(a, b):
     a.polygon([(-0.9, 2.0), (0.9, 2.0), (0.9, 2.12), (-0.9, 2.12)], fill=tint("muted", 0.5), color="ink",
               width=style.VECTOR)
     a.text((0, 2.12), "fixed support", pos="above", size="small")
-    top1, top2, knot = (-0.6, 2.0), (0.6, 2.0), (0, 0.75)
-    a.segment(top1, knot, color="ink", width=style.VECTOR)
-    a.segment(top2, knot, color="ink", width=style.VECTOR)
+    top1, top2 = (-0.6, 2.0), (0.6, 2.0)
+    a.segment(top1, (-0.15, 0.75), color="ink", width=style.VECTOR)     # taped to the upper corners of the case
+    a.segment(top2, (0.15, 0.75), color="ink", width=style.VECTOR)
     a.rounded_rect(-0.16, 0.35, 0.16, 0.75, 0.04, color="ink", width=style.VECTOR, fill=tint("accent", 0.6))
     a.point((0, 0.55), color="ink", r=1.4)
     a.text((0.16, 0.55), "phone", pos="right", size="small")

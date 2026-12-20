@@ -53,7 +53,7 @@ A small asteroid is a ball of radius \qty{5.0}{km} and density \qty{2000}{kg/m^3
 :::
 
 ::: exercise exr:mgh-first-term {level=2 kind=derivation}
-(a) Show from @eq:gravitational-potential-energy that the potential energy of a body of mass $m$ at the height $h$ above the surface of a planet, relative to the surface, is $mg_\text{s}h/(1 + h/R)$. (b) Show that $mg_\text{s}h$ is the first term of its series in $h/R$, and find the second term. (c) Up to what height is $mg_\text{s}h$ correct to 1 percent on the Earth, with $R_\oplus = \qty{6371}{km}$?
+A ball is thrown straight up from the surface of a planet of radius $R$ with the speed $v_0$, with no air. With the potential energy $mg_\text{s}h$ of Chapter 6 it rises to the height $h_0 = v_0^2/(2g_\text{s})$. (a) Use @eq:gravitational-potential-energy to show that it rises to $h = h_0/(1 - h_0/R)$. (b) Show that $h_0$ is the first term of the series of $h$ in $h_0/R$, and find the second term. (c) Up to what speed $v_0$ is $h_0$ correct to 1 percent on the Earth, with $R_\oplus = \qty{6371}{km}$ and $g_\text{s} = \qty{9.82}{m/s^2}$? Compare this speed with the escape speed.
 :::
 
 ::: exercise exr:potential-inside-ball {level=3 kind=derivation}
@@ -63,7 +63,7 @@ A small asteroid is a ball of radius \qty{5.0}{km} and density \qty{2000}{kg/m^3
 ## g on the real Earth and the weighing of the Earth
 
 ::: exercise exr:plane-weight {level=2 kind=context}
-A passenger of \qty{70}{kg} stands on a bathroom scale on the ground, and then on the same scale in a plane that flies level at a constant speed \qty{10}{km} above the ground. Leave out the rotation of the Earth. (a) By how many newtons is her weight smaller in the plane? (b) By how many kilograms does the reading of the scale fall? (c) Could she see the change on a bathroom scale that reads to \qty{0.1}{kg}?
+A passenger of \qty{70}{kg} stands on a bathroom scale on the ground, and then on the same scale in a plane that flies level at a constant speed \qty{10}{km} above the ground. Leave out the rotation of the Earth and the curve of the path of the plane. (a) By how many newtons is her weight smaller in the plane? (b) By how many kilograms does the reading of the scale fall? (c) Could she see the change on a bathroom scale that reads to \qty{0.1}{kg}?
 :::
 
 ::: exercise exr:pendulum-clock {level=2 kind=context}

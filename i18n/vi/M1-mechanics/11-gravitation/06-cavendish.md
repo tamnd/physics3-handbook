@@ -1,12 +1,12 @@
 ---
 title: Cân Trái Đất
 source: content/M1-mechanics/11-gravitation/06-cavendish.md
-source_hash: "fde16ac1"
+source_hash: "dddc509e"
 translator: agent:m1ch11
 reviewed_by: ""
 ---
 
-Trường tại mặt đất cho tích $GM_\oplus = g_\text{s}R_\oplus^2$, và quỹ đạo của các vệ tinh cho tích này với rất nhiều chữ số. Muốn tìm riêng khối lượng $M_\oplus$, hay [khối lượng riêng trung bình của Trái Đất]{.idx key="khối lượng riêng của Trái Đất"}, ta phải biết $G$. Khi đó ta phải đo lực hút giữa hai vật có khối lượng đã biết trong phòng thí nghiệm. @ex:two-balls đã cho thấy lực hút này chỉ vào khoảng một phần tỉ trọng lượng của các vật. [Henry Cavendish]{.idx key="Cavendish, Henry"} đã đo nó vào năm 1798 bằng một chiếc cân do [John Michell]{.idx key="Michell, John"} thiết kế và chế tạo [@cavendish1798]. Mục này giải thích chiếc cân của ông, tìm $G$ từ nó, và cho biết vì sao đến nay $G$ vẫn là hằng số cơ bản được biết kém chính xác nhất.
+Trường tại mặt đất cho tích $GM_\oplus = g_\text{s}R_\oplus^2$, và quỹ đạo của các vệ tinh cho tích này với rất nhiều chữ số. Muốn tìm riêng khối lượng $M_\oplus$, hay [khối lượng riêng trung bình của Trái Đất]{.idx key="khối lượng riêng của Trái Đất"}, ta phải biết $G$. Để tìm $G$, ta phải đo lực hút giữa hai vật có khối lượng đã biết trong phòng thí nghiệm. @ex:two-balls đã cho thấy lực hút này chỉ vào khoảng một phần tỉ trọng lượng của các vật. [Henry Cavendish]{.idx key="Cavendish, Henry"} đã đo nó vào năm 1798 bằng một chiếc cân do [John Michell]{.idx key="Michell, John"} thiết kế và chế tạo [@cavendish1798]. Mục này giải thích chiếc cân của ông, tìm $G$ từ nó, và cho biết vì sao đến nay $G$ vẫn là hằng số cơ bản được biết kém chính xác nhất.
 
 ## Cân xoắn
 

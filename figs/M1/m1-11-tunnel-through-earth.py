@@ -69,4 +69,4 @@ def tunnel(a, b):
     b.path(F.fn(lambda t: math.cos(W * t * 60), 0, T_UNI / 120), color="muted", width=style.VECTOR, dash="dashed")
     b.curve([F(t / 60, x / RS[-1]) for t, x in RUN[::20]] + [F(T_PREM / 60, -1)], color="accent")
     b.text(F(30, 0.5), "uniform: 42.2 min", pos="right", size="small", color="mutedtext")
-    b.text(F(24, -0.9), "PREM: 38.2 min", pos="left", size="small", color="accent")
+    b.text(F(24, -0.72), "PREM: 38.2 min", pos="left", size="small", color="accent")
