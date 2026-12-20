@@ -29,6 +29,6 @@ def teaser(c):
                   color="ink", width=style.CTRL)
         c.path([(0.35, y), (0.55, y + 0.04), (0.75, y)], color="accent", width=style.VECTOR)
         c.helper((-0.1, y), (0.3, y))
-        c.label((0.8, y), f"{t:.1f}" + r"\ \mathrm{s}", pos="right", size="footnotesize", tick=True)
+        c.label((0.8, y), f"{t:.1f}" + r"\ \mathrm{s}", pos="right", size="small", tick=True)
     c.text((-0.3, H + 0.08), "hammer", pos="above", size="small")
     c.text((0.55, H + 0.08), "feather", pos="above", size="small")

@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/M1-mechanics/11-gravitation/exercises.md
-source_hash: "23c4b0ab"
+source_hash: "62bcf934"
 translator: agent:m1ch11
 reviewed_by: ""
 ---
@@ -57,7 +57,7 @@ Một tiểu hành tinh nhỏ là một quả cầu bán kính \qty{5.0}{km} và
 :::
 
 ::: exercise exr:mgh-first-term {level=2 kind=derivation}
-(a) Từ @eq:gravitational-potential-energy, chứng tỏ rằng thế năng của một vật khối lượng $m$ ở độ cao $h$ trên bề mặt một hành tinh, so với bề mặt, là $mg_\text{s}h/(1 + h/R)$. (b) Chứng tỏ rằng $mg_\text{s}h$ là số hạng đầu tiên trong chuỗi của nó theo $h/R$, và tìm số hạng thứ hai. (c) Trên Trái Đất, với $R_\oplus = \qty{6371}{km}$, $mg_\text{s}h$ đúng đến 1 phần trăm cho tới độ cao nào?
+Một quả bóng được ném thẳng đứng lên từ bề mặt của một hành tinh bán kính $R$ với tốc độ $v_0$, không có không khí. Với thế năng $mg_\text{s}h$ của Chương 6, nó lên đến độ cao $h_0 = v_0^2/(2g_\text{s})$. (a) Dùng @eq:gravitational-potential-energy để chứng tỏ rằng nó lên đến độ cao $h = h_0/(1 - h_0/R)$. (b) Chứng tỏ rằng $h_0$ là số hạng đầu tiên trong chuỗi của $h$ theo $h_0/R$, và tìm số hạng thứ hai. (c) Trên Trái Đất, với $R_\oplus = \qty{6371}{km}$ và $g_\text{s} = \qty{9.82}{m/s^2}$, $h_0$ đúng đến 1 phần trăm cho tới tốc độ $v_0$ nào? So sánh tốc độ này với tốc độ vũ trụ cấp II.
 :::
 
 ::: exercise exr:potential-inside-ball {level=3 kind=derivation}
@@ -67,7 +67,7 @@ Một tiểu hành tinh nhỏ là một quả cầu bán kính \qty{5.0}{km} và
 ## g trên Trái Đất thật và phép cân Trái Đất
 
 ::: exercise exr:plane-weight {level=2 kind=context}
-Một hành khách \qty{70}{kg} đứng trên một cái cân sức khỏe trên mặt đất. Sau đó cô ấy đứng trên cùng cái cân đó trong một máy bay bay ngang với tốc độ không đổi ở độ cao \qty{10}{km} so với mặt đất. Bỏ qua sự quay của Trái Đất. (a) Trọng lượng của cô ấy trong máy bay nhỏ hơn bao nhiêu niutơn? (b) Số chỉ của cân giảm bao nhiêu kilôgam? (c) Cô ấy có thể thấy sự thay đổi này trên một cái cân sức khỏe đọc được đến \qty{0.1}{kg} không?
+Một hành khách \qty{70}{kg} đứng trên một cái cân sức khỏe trên mặt đất. Sau đó cô ấy đứng trên cùng cái cân đó trong một máy bay bay ngang với tốc độ không đổi ở độ cao \qty{10}{km} so với mặt đất. Bỏ qua sự quay của Trái Đất và độ cong của đường bay. (a) Trọng lượng của cô ấy trong máy bay nhỏ hơn bao nhiêu niutơn? (b) Số chỉ của cân giảm bao nhiêu kilôgam? (c) Cô ấy có thể thấy sự thay đổi này trên một cái cân sức khỏe đọc được đến \qty{0.1}{kg} không?
 :::
 
 ::: exercise exr:pendulum-clock {level=2 kind=context}

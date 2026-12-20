@@ -62,7 +62,7 @@ title: Solutions
 ::: solution exr:earth-moon-force
 (a) $F = GM_\oplus m/r^2 = \qty{1.99e20}{N}$, with the masses and the distance of the problem.
 
-(b) The Moon has $a = F/m = \qty{2.70e-3}{m/s^2}$, the value of the Moon test. The Earth has $a = F/M_\oplus = \qty{3.33e-5}{m/s^2}$, 81 times smaller.
+(b) The Moon has $a = F/m = \qty{2.70e-3}{m/s^2}$, close to the value of the Moon test. The Earth has $a = F/M_\oplus = \qty{3.33e-5}{m/s^2}$, 81 times smaller.
 
 (c) By the third law the force of the Earth on the Moon and the force of the Moon on the Earth have the same size. The Moon moves more because its mass is smaller.
 :::
@@ -178,15 +178,15 @@ At $r = R$, $M = 4\pi\rho_0R^3(1/3 - 1/4) = \pi\rho_0R^3/3$.
 :::
 
 ::: answer exr:mgh-first-term
-(b) The second term is $-mg_\text{s}h^2/R$. (c) Up to about \qty{64}{km}.
+(b) The second term is $h_0^2/R$. (c) Up to about \qty{1.12}{km/s}, a tenth of the escape speed.
 :::
 
 ::: solution exr:mgh-first-term
-(a) $\Delta U = GMm/R - GMm/(R + h) = GMm\,h/(R(R + h))$. With $g_\text{s} = GM/R^2$ this is $mg_\text{s}h\,R/(R + h) = mg_\text{s}h/(1 + h/R)$.
+(a) The energy @eq:energy-gravity is constant. The ball starts at $r = R$ with the speed $v_0$ and stops at $r = R + h$. So $\tfrac12 v_0^2 = GM/R - GM/(R + h) = g_\text{s}R\,h/(R + h)$, with $g_\text{s} = GM/R^2$. Divide by $g_\text{s}$: $h_0 = Rh/(R + h)$. Then $h(R - h_0) = h_0R$, and $h = h_0/(1 - h_0/R)$. This holds for $h_0 < R$, that is for $v_0$ below the escape speed $\sqrt{2g_\text{s}R}$.
 
-(b) For $h < R$, $1/(1 + h/R) = 1 - h/R + h^2/R^2 - \cdots$. So $\Delta U = mg_\text{s}h - mg_\text{s}h^2/R + \cdots$. The first term is the potential energy of Chapter 6. The second is the correction.
+(b) For $h_0 < R$, $1/(1 - h_0/R) = 1 + h_0/R + h_0^2/R^2 + \cdots$. So $h = h_0 + h_0^2/R + \cdots$. The first term is the height from $mg_\text{s}h$. The second is the correction. It is positive, because the field above the ground is weaker than $g_\text{s}$.
 
-(c) The relative error of $mg_\text{s}h$ is about $h/R$. It is 1 percent at $h = 0.01R_\oplus$, about \qty{64}{km}.
+(c) The relative error of $h_0$ is $(h - h_0)/h = h_0/R$. It is 1 percent at $h_0 = 0.01R_\oplus = \qty{63.7}{km}$, so $v_0 = \sqrt{2g_\text{s}h_0} = \qty{1.12}{km/s}$. Then $v_0^2 = 0.01 \times 2g_\text{s}R_\oplus$, so $v_0$ is a tenth of the escape speed, \qty{11.2}{km/s}.
 :::
 
 ::: answer exr:potential-inside-ball
@@ -202,11 +202,11 @@ At $r = R$, $M = 4\pi\rho_0R^3(1/3 - 1/4) = \pi\rho_0R^3/3$.
 :::
 
 ::: solution exr:plane-weight
-(a) By @eq:g-height-linear the field at $h = \qty{1.0e4}{m}$ is smaller by the fraction $2h/R_\oplus = 0.0031$. The weight on the ground is $mg = \qty{70}{kg} \times \const{g} = \qty{687}{N}$, so the weight in the plane is smaller by $0.0031 \times 687\ \mathrm{N} = \qty{2.2}{N}$.
+(a) By @eq:g-height-linear the field at $h = \qty{1.0e4}{m}$ is smaller by the fraction $2h/R_\oplus = 0.00314$. The weight on the ground is $mg = \qty{70}{kg} \times \const{g} = \qty{687}{N}$, so the weight in the plane is smaller by $0.00314 \times 687\ \mathrm{N} = \qty{2.2}{N}$.
 
-(b) The scale shows the force divided by the standard $g$, so the reading falls by $0.0031 \times 70\ \mathrm{kg} = \qty{0.22}{kg}$.
+(b) The scale shows the force divided by the standard $g$, so the reading falls by $0.00314 \times 70\ \mathrm{kg} = \qty{0.22}{kg}$.
 
-(c) The change is twice the step of the scale. So a scale on the floor of a plane in calm air could show it. In real flight each small bump of the air changes the reading by more. When the plane accelerates up or down, the scale measures the force of the floor, not the weight (Chapter 4, apparent weight).
+(c) The change is twice the step of the scale. So a scale on the floor of a plane in calm air could show it. In real flight each small bump of the air changes the reading by more. When the plane accelerates up or down, the scale measures the force of the floor, not the weight (Chapter 4, apparent weight). Even in level flight the path of the plane curves with the surface of the Earth. At \qty{250}{m/s} its centripetal acceleration $v^2/(R_\oplus + h)$ is \qty{0.0098}{m/s^2}, and that lowers the reading by another \qty{0.07}{kg}.
 :::
 
 ::: answer exr:pendulum-clock
@@ -214,9 +214,9 @@ At $r = R$, $M = 4\pi\rho_0R^3(1/3 - 1/4) = \pi\rho_0R^3/3$.
 :::
 
 ::: solution exr:pendulum-clock
-(a) At $21.0^\circ$, $\sin^2\lambda = 0.1284$ and $\sin^2 2\lambda = 0.448$, so $g = \qty{9.787}{m/s^2}$. At $59.9^\circ$, $\sin^2\lambda = 0.7487$ and $\sin^2 2\lambda = 0.752$, so $g = \qty{9.819}{m/s^2}$.
+(a) At $21.0^\circ$, $\sin^2\lambda = 0.1284$ and $\sin^2 2\lambda = 0.448$, so $g = \qty{9.787}{m/s^2}$. At $59.9^\circ$, $\sin^2\lambda = 0.7485$ and $\sin^2 2\lambda = 0.753$, so $g = \qty{9.819}{m/s^2}$.
 
-(b) $g$ is larger in Oslo by the fraction $0.032/9.787 = 0.0033$. The period of a pendulum is $T = 2\pi\sqrt{L/g}$, so it is shorter by half that fraction, 0.0016. The clock counts swings, so it runs fast. In one day it gains $0.0016 \times \qty{86400}{s}$, about \qty{142}{s}.
+(b) $g$ is larger in Oslo by the fraction $0.0321/9.787 = 0.00328$. The period of a pendulum is $T = 2\pi\sqrt{L/g}$, so it is shorter by half that fraction, 0.00164. The clock counts swings, so it runs fast. In one day it gains $0.00164 \times \qty{86400}{s}$, about \qty{142}{s}.
 
 (c) The period stays the same if $L/g$ stays the same, so the pendulum must be longer by the same fraction as $g$, 0.33 percent. For a pendulum near \qty{1}{m} long that is about \qty{3}{mm}.
 :::
@@ -230,13 +230,13 @@ The mass of the ball is $M = \tfrac43\pi R^3\rho$, about $\tfrac43\pi\times 10^9
 :::
 
 ::: answer exr:cavendish-wires
-(a) First six: 5.31, $u = 0.12$. Last 23: 5.48, $u = 0.040$. (b) No: the difference 0.17 is 1.4 times its uncertainty 0.13.
+(a) First six: 5.31, $u = 0.12$. Last 23: 5.48, $u = 0.040$. (b) No: the difference 0.171 is 1.4 times its uncertainty 0.126.
 :::
 
 ::: solution exr:cavendish-wires
 (a) The first six values have the mean 5.312 and the standard deviation 0.293, so $u_1 = 0.293/\sqrt6 = 0.12$. The last 23 have the mean 5.483 and the standard deviation 0.190, so $u_2 = 0.190/\sqrt{23} = 0.040$.
 
-(b) The difference is $5.483 - 5.312 = 0.17$, with the uncertainty $\sqrt{u_1^2 + u_2^2} = 0.13$. It is 1.4 times its uncertainty, less than twice. The data do not show that the first wire gave different values.
+(b) The difference is $5.483 - 5.312 = 0.171$, with the uncertainty $\sqrt{u_1^2 + u_2^2} = 0.126$. It is 1.4 times its uncertainty, less than twice. The data do not show that the first wire gave different values.
 
 (c) All 29: nothing in the data shows that the first six are wrong, and more values give a smaller $u$; the mean is 5.448(41). The last 23: the apparatus changed, and an unknown error of the first wire could be in the first six; the mean is 5.483(40). Both are defensible if you state the choice before you look at the result. The value of today, 5.513, lies within one uncertainty of the mean of the last 23 and 1.6 uncertainties from the mean of all 29.
 :::
@@ -248,7 +248,7 @@ The mass of the ball is $M = \tfrac43\pi R^3\rho$, about $\tfrac43\pi\times 10^9
 ::: solution exr:lab-g-result
 (a) By @eq:phone-pendulum-line the slope is $b = 4\pi^2/g$, so $g = 4\pi^2/b = \qty{9.786}{m/s^2}$. The relative uncertainty of $g$ is that of $b$, $0.004/4.034 = 0.10$ percent, so $u = \qty{0.010}{m/s^2}$.
 
-(b) At $21.0^\circ$, @eq:normal-gravity gives \qty{9.7870}{m/s^2} at sea level. The height of \qty{15}{m} takes off $15 \times \qty{3.086e-6}{m/s^2} = \qty{0.00005}{m/s^2}$, so the normal gravity is \qty{9.787}{m/s^2}. The difference is \qty{0.001}{m/s^2}, a tenth of $u$. The lab agrees with the formula.
+(b) At $21.0^\circ$, @eq:normal-gravity gives \qty{9.7870}{m/s^2} at sea level. The height of \qty{15}{m} takes off $15 \times \qty{3.086e-6}{m/s^2} = \qty{0.00005}{m/s^2}$, so the normal gravity is \qty{9.787}{m/s^2}. The difference is less than \qty{0.001}{m/s^2}, less than a tenth of $u$. The lab agrees with the formula.
 
 (c) At the amplitude $\theta_0 = 5^\circ = 0.087$ rad the period is longer by $\theta_0^2/16 = 0.05$ percent, and $T^2$ by 0.1 percent. So the $g$ of the lab is too small by at most 0.1 percent, \qty{0.009}{m/s^2}. The amplitude falls during the 20 swings, so the true effect is smaller. It is close to the uncertainty of (a), so a careful reader would start the swings at a smaller amplitude or correct for it.
 :::

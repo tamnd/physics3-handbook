@@ -45,9 +45,9 @@ def steps(c):
     A, B = xy(*pts[0]), xy(*pts[-1])
     c.point(A, "A", pos="left")
     c.point(B, "B", pos="right")
-    c.helper((0, 0), A)
+    c.helper(xy(0.09, pts[0][1]), A)
     c.label((A[0] / 2, A[1] / 2), "r_A", pos="left", size="small")
-    c.helper((0, 0), B)
+    c.helper(xy(0.09, pts[-1][1]), B)
     c.label((B[0] / 2, B[1] / 2), "r_B", pos="below", size="small")
     r3, t3 = pts[3]
     r4, t4 = pts[4]

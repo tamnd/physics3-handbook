@@ -53,7 +53,7 @@ Find the change of the potential energy when a body of $m = \qty{1.00}{kg}$ goes
 $$ \Delta U = \frac{GMm\,h}{R\,(R + h)} = \qty{3.87e6}{J} . $$
 The field at the surface is $g_\text{s} = GM/R^2 = \qty{9.82}{m/s^2}$, and the formula of Chapter 6 gives $m g_\text{s} h = \qty{4.12e6}{J}$.
 
-*Check.* The ratio is $4.12/3.87 = 1.07$, close to $1 + h/R = 1.066$, as @eq:mgh-series says. The formula $mgh$ is too large here because the field above the ground is weaker than $g_\text{s}$. To put the body on an orbit at this height takes more energy again, for its speed; Chapter 12 finds it.
+*Check.* The ratio of the two results is $m g_\text{s} h/\Delta U = (R + h)/R = 1 + h/R = 1.066$, so the error of $mgh$ is about $h/R$, as @eq:mgh-series says. The rounded results give $4.12/3.87 = 1.06$. The formula $mgh$ is too large here because the field above the ground is weaker than $g_\text{s}$. To put the body on an orbit at this height takes more energy again, for its speed; Chapter 12 finds it.
 :::
 
 ## The gravitational potential
@@ -74,7 +74,7 @@ The field follows from the potential. Along a line the field is the negative of 
 $$ \mathbf{g} = -\nabla\Phi = -\left(\frac{\partial\Phi}{\partial x}, \frac{\partial\Phi}{\partial y}, \frac{\partial\Phi}{\partial z}\right) . $$ {#eq:field-from-potential}
 This is the rule of a conservative field in math3:N2, Chapter 12. The surfaces of constant $\Phi$ are the equipotential surfaces. The field is at right angles to them and points toward lower $\Phi$. For one ball they are spheres about its centre. The surface of a calm sea is an equipotential surface, of gravity and of the rotation of the Earth together, as @sec:g-on-the-earth explains.
 
-Inside a ball the potential is not $-GM/r$. For a uniform ball of radius $R$, integrate the field $g = GMr/R^3$ of @eq:field-uniform-ball from the centre out to the surface, and match the value $-GM/R$ there:
+Inside a ball the potential is not $-GM/r$. For a uniform ball of radius $R$, integrate the field $g = GMr/R^3$ of @eq:field-uniform-ball from $r$ out to the surface, and match the value $-GM/R$ there:
 $$ \Phi(r) = -\frac{GM}{2R^3}\left(3R^2 - r^2\right), \qquad r \le R . $$ {#eq:potential-uniform-ball}
 At the centre $\Phi = -\tfrac32\,GM/R$. A ball dropped into the tunnel of @fig:tunnel-through-earth loses the potential energy $m\,GM/(2R)$ on its way to the centre. So it reaches the centre with $\tfrac12 v^2 = GM/(2R)$, that is $v = \sqrt{GM/R} = \sqrt{g_\text{s}R}$, about \qty{7.9}{km/s}. This is the largest speed of the oscillation of @sec:shell-theorem, found now from the energy.
 
@@ -95,7 +95,7 @@ So the body escapes when its speed is at least
 $$ v_\text{esc} = \sqrt{\frac{2GM}{r}} . $$ {#eq:escape-speed}
 :::
 
-This least speed is the **escape speed** from the distance $r$. It does not depend on the mass of the body, nor on the direction of the velocity, because the energy has neither. A body thrown up at $v_\text{esc}$ and a body thrown sideways at $v_\text{esc}$ both escape, if the sideways path does not hit the ground. Their paths differ; Chapter 12 shows that both are parabolas, and that a body with less energy moves on an ellipse. The escape speed is $\sqrt2$ times the speed of a circular orbit at the same $r$, which was $\sqrt{g_\text{s}R_\oplus}$ close above the ground in @sec:law-of-gravitation.
+This least speed is the **escape speed** from the distance $r$. It does not depend on the mass of the body, nor on the direction of the velocity, because the energy has neither. A body thrown up at $v_\text{esc}$ and a body thrown sideways at $v_\text{esc}$ both escape, if the sideways path does not hit the ground. Their paths differ. The body thrown up moves out on a straight line. Chapter 12 shows that the body thrown sideways moves on a parabola, and that a body with less energy moves on an ellipse. The escape speed is $\sqrt2$ times the speed of a circular orbit at the same $r$, which was $\sqrt{g_\text{s}R_\oplus}$ close above the ground in @sec:law-of-gravitation.
 
 
 ::: example ex:escape-earth-moon (The escape speed from the Earth and from the Moon)

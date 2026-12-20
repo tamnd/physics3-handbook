@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.82pt" height="160.71pt" viewBox="0 0 371.82 160.71">
 <!-- figure m1-11-tunnel-through-earth from figs/M1/m1-11-tunnel-through-earth.py, function tunnel; fig:tunnel-through-earth -->
-<metadata id="m3-figure">{"name": "m1-11-tunnel-through-earth", "source": "figs/M1/m1-11-tunnel-through-earth.py", "function": "tunnel", "labels": ["fig:tunnel-through-earth"], "sha256": "7a815440b97141d6ef5431b51b755571b4b0b0230571530e9c4ab9dfbb9f3986", "alt": "(a) A cross-section of the Earth with a straight tunnel that does not pass through the centre. Dots along the tunnel show the ball at equal times: close together near the ends, where it is slow, and far apart in the middle, where it is fast. (b) A graph of the position along a tunnel through the centre against time, in minutes. For a uniform Earth the curve is a cosine that reaches the far side after 42.2 minutes. For the PREM model of the Earth the ball arrives earlier, after 38.2 minutes."}</metadata>
+<metadata id="m3-figure">{"name": "m1-11-tunnel-through-earth", "source": "figs/M1/m1-11-tunnel-through-earth.py", "function": "tunnel", "labels": ["fig:tunnel-through-earth"], "sha256": "422ebb545eb96fe36470e9f06eab42aead3d4138dcf5173686f0db157b0717f3", "alt": "(a) A cross-section of the Earth with a straight tunnel that does not pass through the centre. Dots along the tunnel show the ball at equal times: close together near the ends, where it is slow, and far apart in the middle, where it is fast. (b) A graph of the position along a tunnel through the centre against time, in minutes. For a uniform Earth the curve is a cosine that reaches the far side after 42.2 minutes. For the PREM model of the Earth the ball arrives earlier, after 38.2 minutes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -222,22 +222,22 @@
 <use xlink:href="#glyph-1-5" x="343.89" y="53.843"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-1-14" x="196.859" y="118.278"/>
-<use xlink:href="#glyph-1-15" x="201.701" y="118.278"/>
-<use xlink:href="#glyph-1-16" x="206.955" y="118.278"/>
-<use xlink:href="#glyph-1-17" x="211.94" y="118.278"/>
-<use xlink:href="#glyph-1-10" x="219.449" y="118.278"/>
+<use xlink:href="#glyph-1-14" x="196.859" y="109.959"/>
+<use xlink:href="#glyph-1-15" x="201.701" y="109.959"/>
+<use xlink:href="#glyph-1-16" x="206.955" y="109.959"/>
+<use xlink:href="#glyph-1-17" x="211.94" y="109.959"/>
+<use xlink:href="#glyph-1-10" x="219.449" y="109.959"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-1-18" x="223.799" y="118.278"/>
-<use xlink:href="#glyph-1-19" x="227.961" y="118.278"/>
-<use xlink:href="#glyph-1-13" x="232.123" y="118.278"/>
-<use xlink:href="#glyph-1-12" x="234.092" y="118.278"/>
+<use xlink:href="#glyph-1-18" x="223.799" y="109.959"/>
+<use xlink:href="#glyph-1-19" x="227.961" y="109.959"/>
+<use xlink:href="#glyph-1-13" x="232.123" y="109.959"/>
+<use xlink:href="#glyph-1-12" x="234.092" y="109.959"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-1-3" x="240.491" y="118.278"/>
-<use xlink:href="#glyph-1-4" x="247.562" y="118.278"/>
-<use xlink:href="#glyph-1-5" x="249.987" y="118.278"/>
+<use xlink:href="#glyph-1-3" x="240.491" y="109.959"/>
+<use xlink:href="#glyph-1-4" x="247.562" y="109.959"/>
+<use xlink:href="#glyph-1-5" x="249.987" y="109.959"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="264.336" y="153.293"/>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="282.72pt" height="171.48pt" viewBox="0 0 282.72 171.48">
 <!-- figure m1-11-field-arrows-earth from figs/M1/m1-11-field-arrows-earth.py, function arrows; fig:field-arrows-earth -->
-<metadata id="m3-figure">{"name": "m1-11-field-arrows-earth", "source": "figs/M1/m1-11-field-arrows-earth.py", "function": "arrows", "labels": ["fig:field-arrows-earth"], "sha256": "22c7e2eae16535db1f33183e9c310a645d548395e5b11a24eeefbd068dc19015", "alt": "(a) The Earth as a disc, with field arrows on a grid of points outside it. Each arrow points to the centre of the Earth; the arrows near the Earth are long and those far away are short, as the inverse square of the distance. (b) A box 10 kilometres wide at the ground, with arrows of the same length that all point down: near the ground the field is almost uniform."}</metadata>
+<metadata id="m3-figure">{"name": "m1-11-field-arrows-earth", "source": "figs/M1/m1-11-field-arrows-earth.py", "function": "arrows", "labels": ["fig:field-arrows-earth"], "sha256": "2b34a3761bdd083f68e721d39b5e513da4d263ca93e01bed185ae7af1505de34", "alt": "(a) The Earth as a disc, with field arrows on a grid of points outside it. Each arrow points to the centre of the Earth; the arrows near the Earth are long and those far away are short, as the inverse square of the distance. (b) A box 10 kilometres wide at the ground, with arrows of the same length that all point down: near the ground the field is almost uniform."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -283,13 +283,12 @@
 <use xlink:href="#glyph-1-2" x="79.986" y="163.843"/>
 </g>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 205.26 -92.16 L 278.71 -92.16 " transform="matrix(0.997, 0, 0, -0.997, -9.226, 4.478)"/>
-<path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 211.38 -92.16 L 206.79 -96.75 " transform="matrix(0.997, 0, 0, -0.997, -9.226, 4.478)"/>
-<path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 223.63 -92.16 L 219.04 -96.75 " transform="matrix(0.997, 0, 0, -0.997, -9.226, 4.478)"/>
-<path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 235.87 -92.16 L 231.28 -96.75 " transform="matrix(0.997, 0, 0, -0.997, -9.226, 4.478)"/>
-<path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 248.12 -92.16 L 243.53 -96.75 " transform="matrix(0.997, 0, 0, -0.997, -9.226, 4.478)"/>
-<path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 260.34 -92.16 L 255.77 -96.75 " transform="matrix(0.997, 0, 0, -0.997, -9.226, 4.478)"/>
-<path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 272.58 -92.16 L 267.99 -96.75 " transform="matrix(0.997, 0, 0, -0.997, -9.226, 4.478)"/>
-<path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 284.83 -92.16 L 280.24 -96.75 " transform="matrix(0.997, 0, 0, -0.997, -9.226, 4.478)"/>
+<path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 212.91 -92.16 L 208.32 -96.75 " transform="matrix(0.997, 0, 0, -0.997, -9.226, 4.478)"/>
+<path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 225.16 -92.16 L 220.56 -96.75 " transform="matrix(0.997, 0, 0, -0.997, -9.226, 4.478)"/>
+<path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 237.4 -92.16 L 232.81 -96.75 " transform="matrix(0.997, 0, 0, -0.997, -9.226, 4.478)"/>
+<path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 249.65 -92.16 L 245.06 -96.75 " transform="matrix(0.997, 0, 0, -0.997, -9.226, 4.478)"/>
+<path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 261.87 -92.16 L 257.3 -96.75 " transform="matrix(0.997, 0, 0, -0.997, -9.226, 4.478)"/>
+<path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 274.11 -92.16 L 269.52 -96.75 " transform="matrix(0.997, 0, 0, -0.997, -9.226, 4.478)"/>
 <path fill="none" stroke-width="0.797" stroke="#a1381b" stroke-miterlimit="10" d="M 211.38 -73.82 L 211.38 -84.73 " transform="matrix(0.997, 0, 0, -0.997, -9.226, 4.478)"/>
 <path fill="#a1381b" stroke-width="0.794" stroke="#a1381b" stroke-miterlimit="10" d="M 3.53 0 L 1.31 0.81 L 2.06 0 L 1.31 -0.81 Z M 3.53 0 " transform="matrix(0, 0.997, 0.997, 0, 201.517, 87.089)"/>
 <path fill="none" stroke-width="0.797" stroke="#a1381b" stroke-miterlimit="10" d="M 211.38 -53.92 L 211.38 -64.85 " transform="matrix(0.997, 0, 0, -0.997, -9.226, 4.478)"/>

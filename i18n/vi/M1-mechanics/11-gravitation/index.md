@@ -1,7 +1,7 @@
 ---
 title: Vạn vật hấp dẫn
 source: content/M1-mechanics/11-gravitation/index.md
-source_hash: "cf086910"
+source_hash: "2e7d36f6"
 translator: agent:m1ch11
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Vì sao Mặt Trăng không rơi xuống? Câu trả lời quen thuộc là: nó
 
 Một quả táo gần mặt đất rơi \qty{4.9}{m} trong giây đầu tiên. Mặt Trăng rơi cùng quãng đường đó trong một phút, tức 60 giây. Quãng đường rơi tăng theo bình phương thời gian, nên gia tốc của Mặt Trăng nhỏ hơn gia tốc của quả táo $60^2 = 3600$ lần. Mặt Trăng cũng ở xa tâm Trái Đất hơn quả táo khoảng 60 lần. Newton thấy rằng hai con số này khớp nhau nếu lực hút của Trái Đất giảm theo nghịch đảo bình phương khoảng cách. Khi đó lực kéo quả táo rơi xuống và lực giữ Mặt Trăng trên quỹ đạo là một lực.
 
-Chương này bắt đầu từ phép thử đó. Chương phát biểu định luật hấp dẫn của Newton cho hai chất điểm, và tìm trường của một vật lớn dưới dạng tổng các lực hút của các phần của nó. Chương chứng tỏ rằng một vật hình cầu hút như thể toàn bộ khối lượng của nó tập trung ở tâm, và tìm trường bên trong Trái Đất. Chương suy ra thế năng $-GMm/r$ và tốc độ nhỏ nhất mà một vật cần để thoát khỏi một hành tinh. Chương giải thích vì sao $g$ thay đổi theo vị trí trên Trái Đất. Chương cũng kể Cavendish đã cân Trái Đất vào năm 1798 như thế nào, với hai quả cầu chì và một sợi dây mảnh.
+Chương này bắt đầu từ phép thử đó. Chương phát biểu định luật hấp dẫn của Newton cho hai chất điểm, và tìm trường của một vật lớn dưới dạng tổng các lực hút của các phần của nó. Chương chứng tỏ rằng một vật hình cầu hút như thể toàn bộ khối lượng của nó tập trung ở tâm, và tìm trường bên trong Trái Đất. Chương suy ra thế năng $-GMm/r$ và tốc độ nhỏ nhất mà một vật cần để thoát khỏi một hành tinh. Chương giải thích vì sao $g$ thay đổi theo vị trí trên Trái Đất. Chương cũng kể Cavendish đã cân Trái Đất vào năm 1798 như thế nào, với bốn quả cầu chì và một sợi dây mảnh.
 
 ## Mục tiêu
 

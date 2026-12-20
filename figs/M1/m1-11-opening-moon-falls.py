@@ -41,7 +41,7 @@ def moon_falls(c):
     ball(c, A, 0.13, color="muted", k=0.5)
     ball(c, B, 0.13, color="muted", k=0.5)
     ball(c, T, 0.13, color="muted", k=0.85, dash="dashed")
-    c.text((A[0] - 0.2, A[1]), "Moon now", pos="left", size="small")
+    c.text((A[0] - 0.1, A[1] + 0.08), "Moon now", pos="above left", size="small")
     c.text(B, "after 1 min", pos="below right", size="small", gap=7)
     c.arrow(T, (B[0] + 0.05 * (T[0] - B[0]), B[1] + 0.05 * (T[1] - B[1])), color="accent", width=style.CURVE)
     mid = ((T[0] + B[0]) / 2, (T[1] + B[1]) / 2)

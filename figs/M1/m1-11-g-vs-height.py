@@ -36,6 +36,6 @@ def height(c):
     for name, h in ORBITS:
         c.point(F(h, g(h)), color="accent", r=2.2)
     c.label(F(420, g(420)), r"\text{ISS: } 8.63", pos="right", size="small", gap=6)
-    c.label(F(20200, g(20200)), r"\text{GPS: } 0.56", pos="above", size="small", gap=16)
+    c.label(F(20200, g(20200)), r"\text{GPS: } 0.56", pos="above", size="small", gap=12)
     c.label(F(35786, g(35786)), r"\text{geostationary: } 0.22", pos="above left", size="small", gap=5)
-    c.label(F(R / 2, 0), r"1 - 2h/R", pos="above right", size="small", gap=4)
+    c.label(F(R / 2, 0), r"g_\text{s}(1 - 2h/R)", pos="above right", size="small", gap=4)

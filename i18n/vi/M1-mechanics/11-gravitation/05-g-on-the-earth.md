@@ -1,12 +1,12 @@
 ---
 title: g trên Trái Đất thật
 source: content/M1-mechanics/11-gravitation/05-g-on-the-earth.md
-source_hash: "e6351043"
+source_hash: "cb585101"
 translator: agent:m1ch11
 reviewed_by: ""
 ---
 
-Các Chương 1 đến 6 dùng một con số, $g = \const{g}$, cho gia tốc rơi tự do ở mọi nơi. Một con lắc tốt đo bằng điện thoại, hay một trọng lực kế, cho thấy $g$ thay đổi từ nơi này sang nơi khác. Nó giảm theo độ cao. Ở hai cực, nó lớn hơn ở xích đạo khoảng \qty{0.05}{m/s^2}, vì Trái Đất quay và không tròn. Nó cũng thay đổi một chút ở gần một khối đá đặc hay một hang động. Mục này tìm độ lớn của từng hiệu ứng.
+Các Chương 1 đến 10 dùng một con số, $g = \const{g}$, cho gia tốc rơi tự do ở mọi nơi. Một con lắc tốt đo bằng điện thoại, hay một trọng lực kế, cho thấy $g$ thay đổi từ nơi này sang nơi khác. Nó giảm theo độ cao. Ở hai cực, nó lớn hơn ở xích đạo khoảng \qty{0.05}{m/s^2}, vì Trái Đất quay và không tròn. Nó cũng thay đổi một chút ở gần một khối đá đặc hay một hang động. Mục này tìm độ lớn của từng hiệu ứng.
 
 ## g giảm theo độ cao
 
@@ -57,7 +57,7 @@ $$ g_{45} = 9.780327 \times (1 + 0.0026512 - 0.0000058)\ \mathrm{m/s^2} = \qty{9
 @fig:g-vs-latitude vẽ @eq:normal-gravity và phần của nó do chuyển động quay gây ra.
 
 ::: figure fig:g-vs-latitude {fig=m1-11-g-vs-latitude width=0.85}
-Trọng lực chuẩn $g$ ở mực nước biển theo vĩ độ $\lambda$, từ công thức của Hệ quy chiếu Trắc địa 1980 [@moritz2000]. Nó tăng từ \qty{9.780}{m/s^2} ở xích đạo đến \qty{9.832}{m/s^2} ở hai cực. Đường nét đứt là giá trị ở cực trừ đi thành phần theo phương thẳng đứng của gia tốc hướng tâm, $\omega^2R\cos^2\lambda$. Khoảng cách giữa hai đường là hiệu ứng của dạng cầu dẹt.
+Trọng lực chuẩn $g$ ở mực nước biển theo vĩ độ $\lambda$, từ công thức của Hệ quy chiếu Trắc địa 1980 [@moritz2000]. Nó tăng từ \qty{9.780}{m/s^2} ở xích đạo đến \qty{9.832}{m/s^2} ở hai cực. Đường nét đứt là giá trị ở cực trừ đi thành phần theo phương thẳng đứng của gia tốc hướng tâm, $\omega^2R_\text{eq}\cos^2\lambda$. Khoảng cách giữa hai đường là hiệu ứng của dạng cầu dẹt.
 :::
 
 ## Các khối lượng cục bộ và phép đo trọng lực

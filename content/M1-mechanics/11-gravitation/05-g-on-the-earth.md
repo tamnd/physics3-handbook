@@ -2,7 +2,7 @@
 title: g on the real Earth
 ---
 
-Chapters 1 to 6 used one number, $g = \const{g}$, for the acceleration of free fall at every place. A good phone pendulum or a gravimeter shows that $g$ changes from place to place. It falls with the height. It is about \qty{0.05}{m/s^2} larger at the poles than at the equator, because the Earth turns and is not round. And it changes a little near a dense rock or a cave. This section finds the size of each effect.
+Chapters 1 to 10 used one number, $g = \const{g}$, for the acceleration of free fall at every place. A good phone pendulum or a gravimeter shows that $g$ changes from place to place. It falls with the height. It is about \qty{0.05}{m/s^2} larger at the poles than at the equator, because the Earth turns and is not round. And it changes a little near a dense rock or a cave. This section finds the size of each effect.
 
 ## g falls with the height
 
@@ -53,7 +53,7 @@ At the poles $\sin^2\lambda = 1$ and $\sin 2\lambda = 0$, so $g = 9.780327 \time
 @fig:g-vs-latitude draws @eq:normal-gravity and the part of it that comes from the rotation.
 
 ::: figure fig:g-vs-latitude {fig=m1-11-g-vs-latitude width=0.85}
-The normal gravity $g$ at sea level against the latitude $\lambda$, from the formula of the Geodetic Reference System 1980 [@moritz2000]. It grows from \qty{9.780}{m/s^2} at the equator to \qty{9.832}{m/s^2} at the poles. The dashed curve is the value at the poles minus the part of the centripetal acceleration along the vertical, $\omega^2R\cos^2\lambda$. The gap between the two curves is the effect of the flattened shape.
+The normal gravity $g$ at sea level against the latitude $\lambda$, from the formula of the Geodetic Reference System 1980 [@moritz2000]. It grows from \qty{9.780}{m/s^2} at the equator to \qty{9.832}{m/s^2} at the poles. The dashed curve is the value at the poles minus the part of the centripetal acceleration along the vertical, $\omega^2R_\text{eq}\cos^2\lambda$. The gap between the two curves is the effect of the flattened shape.
 :::
 
 ## Local masses and gravimetry

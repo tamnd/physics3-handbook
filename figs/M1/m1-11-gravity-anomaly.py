@@ -7,7 +7,7 @@ import math
 
 from _m1_11 import G, Frame, ball
 
-from phb.figlib import FULL, figure, style
+from phb.figlib import figure, style
 
 A, DRHO, D = 100.0, 1000.0, 200.0
 DM = 4 / 3 * math.pi * A ** 3 * DRHO
@@ -27,7 +27,7 @@ ALT = ("(a) A graph of the extra gravity along a line on the ground, from 600 me
        "its centre 200 metres below the surface, right under the peak.")
 
 
-@figure("m1-11-gravity-anomaly", size=(FULL, 2.2), panels=2, ratios=(1.25, 1.0), share=False, alt=ALT)
+@figure("m1-11-gravity-anomaly", size=(4.5, 2.2), panels=2, ratios=(1.25, 1.0), share=False, alt=ALT)
 def anomaly(a, b):
     F = Frame(a, (-600, 600), (0, 8), (0, 0, 3.0, 1.9))
     F.axes(xlabel=r"x / \mathrm{m}", ylabel=r"\Delta g / (10^{-6}\,\mathrm{m/s^2})",

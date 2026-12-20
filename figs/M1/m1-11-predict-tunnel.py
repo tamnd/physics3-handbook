@@ -16,5 +16,6 @@ def predict(c):
     ball(c, (0, 1.12), 0.1, color="accent", k=0.4)
     c.point((0, 0), color="ink", r=1.4)
     c.text((0.12, 0.0), "centre: ?", pos="right", size="small")
-    c.text((0.12, 0.5), "halfway: ?", pos="right", size="small")
+    c.helper((0.08, 0.5), (1.1, 0.5))
+    c.text((1.1, 0.5), "halfway: ?", pos="right", size="small", gap=3)
     c.text((0.12, 1.12), "drop here", pos="right", size="small")

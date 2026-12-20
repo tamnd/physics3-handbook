@@ -1,4 +1,4 @@
-"""M1, Chapter 11, fig:field-two-bodies. The field of the Earth and the Moon together, from the sum of the two
+"""M1, Chapter 11, fig:field-lines-two-bodies. The field of the Earth and the Moon together, from the sum of the two
 inverse-square fields, with the mass ratio 81.30 and the distance d = 384 400 km. (a) The direction of the field on a
 grid in the plane of the two bodies (arrows of one length; the bodies are drawn large). (b) The component g_x along
 the line from the Earth to the Moon: it is zero at 0.900 d, 346 000 km from the Earth."""
@@ -40,7 +40,7 @@ def two(a, b):
     for i in range(15):
         for j in range(7):
             x, y = -0.12 + 1.26 * i / 14, -0.42 + 0.84 * j / 6
-            if math.hypot(x, y) < 0.09 or (math.hypot(x, y) < 0.16 and y < 0) or math.hypot(x - 1, y) < 0.05 or (abs(y) < 1e-9 and x > 1.0):
+            if math.hypot(x, y) < 0.09 or (math.hypot(x, y) < 0.21 and y < 0) or math.hypot(x - 1, y) < 0.05 or (abs(y) < 1e-9 and x > 1.0):
                 continue
             gx, gy = field(x, y)
             g = math.hypot(gx, gy)

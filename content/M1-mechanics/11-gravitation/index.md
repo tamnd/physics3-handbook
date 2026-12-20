@@ -10,7 +10,7 @@ Why does the Moon not fall down? The usual answer is that it does fall. A body t
 
 An apple near the ground falls \qty{4.9}{m} in its first second. The Moon falls the same distance in one minute, 60 seconds. A distance of fall grows as the square of the time, so the acceleration of the Moon is $60^2 = 3600$ times smaller than that of the apple. The Moon is also about 60 times farther from the centre of the Earth than the apple is. Newton saw that the two numbers agree if the pull of the Earth falls as the inverse square of the distance. Then the force that pulls the apple down and the force that holds the Moon on its orbit are one force.
 
-This chapter starts from that test. It states Newton's law of gravitation for two point masses, and finds the field of a large body as the sum of the pulls of its parts. It shows that a round body pulls as if all its mass were at its centre, and finds the field inside the Earth. It derives the potential energy $-GMm/r$ and the least speed that a body needs to escape from a planet. It explains why $g$ changes with the place on the Earth, and how Cavendish weighed the Earth in 1798 with two lead balls and a thin wire.
+This chapter starts from that test. It states Newton's law of gravitation for two point masses, and finds the field of a large body as the sum of the pulls of its parts. It shows that a round body pulls as if all its mass were at its centre, and finds the field inside the Earth. It derives the potential energy $-GMm/r$ and the least speed that a body needs to escape from a planet. It explains why $g$ changes with the place on the Earth, and how Cavendish weighed the Earth in 1798 with four lead balls and a thin wire.
 
 ## Goals
 

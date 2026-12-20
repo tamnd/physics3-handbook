@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.71pt" height="168.3pt" viewBox="0 0 361.71 168.3">
 <!-- figure m1-11-pendulum-lab from figs/M1/m1-11-pendulum-lab.py, function lab; fig:pendulum-lab -->
-<metadata id="m3-figure">{"name": "m1-11-pendulum-lab", "source": "figs/M1/m1-11-pendulum-lab.py", "function": "lab", "labels": ["fig:pendulum-lab"], "sha256": "16f222f9244985c8a0303b32e0d78f10b7c8cf433622ba87bebe620d24d3a839", "alt": "(a) A drawing of the set-up: a bar fixed at the top, two strings that go down in a V to a phone, and a cushion on the floor below. L is the height from the bar down to the centre of the phone. (b) A graph of T squared times L against L squared, with five points on a straight line from L squared 0.16 to 1 square metre. The slope of the line is 4 pi squared over g. The points are computed, not measured."}</metadata>
+<metadata id="m3-figure">{"name": "m1-11-pendulum-lab", "source": "figs/M1/m1-11-pendulum-lab.py", "function": "lab", "labels": ["fig:pendulum-lab"], "sha256": "3c33075a4408f9002bb6a95a668ec32ee3a9c2565c7763c79b189cb0e16ef79e", "alt": "(a) A drawing of the set-up: a bar fixed at the top, two strings that go down in a V to a phone, and a cushion on the floor below. L is the height from the bar down to the centre of the phone. (b) A graph of T squared times L against L squared, with five points on a straight line from L squared 0.16 to 1 square metre. The slope of the line is 4 pi squared over g. The points are computed, not measured."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -148,8 +148,8 @@
 </clipPath>
 </defs>
 <path fill="#b5b8bf" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 25.82 -20.83 L 119.14 -20.83 L 119.14 -14.6 L 25.82 -14.6 Z M 25.82 -20.83 " transform="matrix(0.996, 0, 0, -0.996, -15.553, 1.307)"/>
-<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 41.36 -20.83 L 72.48 -85.64 " transform="matrix(0.996, 0, 0, -0.996, -15.553, 1.307)"/>
-<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 103.58 -20.83 L 72.48 -85.64 " transform="matrix(0.996, 0, 0, -0.996, -15.553, 1.307)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 41.36 -20.83 L 64.69 -85.64 " transform="matrix(0.996, 0, 0, -0.996, -15.553, 1.307)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 103.58 -20.83 L 80.25 -85.64 " transform="matrix(0.996, 0, 0, -0.996, -15.553, 1.307)"/>
 <path fill="#d9afa4" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 78.69 -106.38 L 79.23 -106.3 L 79.74 -106.1 L 80.17 -105.76 L 80.5 -105.34 L 80.7 -104.83 L 80.76 -104.29 L 80.76 -87.71 L 80.7 -87.17 L 80.5 -86.69 L 80.17 -86.23 L 79.74 -85.92 L 79.23 -85.72 L 78.69 -85.64 L 66.25 -85.64 L 65.71 -85.72 L 65.23 -85.92 L 64.8 -86.23 L 64.46 -86.69 L 64.26 -87.17 L 64.18 -87.71 L 64.18 -104.29 L 64.26 -104.83 L 64.46 -105.34 L 64.8 -105.76 L 65.23 -106.1 L 65.71 -106.3 L 66.25 -106.38 Z M 78.69 -106.38 " transform="matrix(0.996, 0, 0, -0.996, -15.553, 1.307)"/>
 <path fill="#e1e3e6" stroke-width="0.797" stroke="#6b7280" stroke-miterlimit="10" d="M 99.44 -132.3 L 100.52 -132.15 L 101.51 -131.75 L 102.36 -131.08 L 103.04 -130.22 L 103.44 -129.23 L 103.58 -128.16 L 103.58 -126.09 L 103.44 -125.01 L 103.04 -123.99 L 102.36 -123.14 L 101.51 -122.49 L 100.52 -122.06 L 99.44 -121.92 L 45.53 -121.92 L 44.45 -122.06 L 43.46 -122.49 L 42.58 -123.14 L 41.93 -123.99 L 41.5 -125.01 L 41.36 -126.09 L 41.36 -128.16 L 41.5 -129.23 L 41.93 -130.22 L 42.58 -131.08 L 43.46 -131.75 L 44.45 -132.15 L 45.53 -132.3 Z M 99.44 -132.3 " transform="matrix(0.996, 0, 0, -0.996, -15.553, 1.307)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 28.41 -23.67 L 28.41 -93.17 " transform="matrix(0.996, 0, 0, -0.996, -15.553, 1.307)"/>

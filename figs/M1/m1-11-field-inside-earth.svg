@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="279.75pt" height="171.98pt" viewBox="0 0 279.75 171.98">
 <!-- figure m1-11-field-inside-earth from figs/M1/m1-11-field-inside-earth.py, function inside; fig:field-inside-earth -->
-<metadata id="m3-figure">{"name": "m1-11-field-inside-earth", "source": "figs/M1/m1-11-field-inside-earth.py", "function": "inside", "labels": ["fig:field-inside-earth"], "sha256": "34041b4cc395b367866b3aaef1eb1321118132192c11ab963a384b0a010c7886", "alt": "A graph of the field of gravity against the distance from the centre of the Earth, from 0 to 12 000 kilometres. For a uniform Earth the field grows in a straight line from zero at the centre to 9.82 metres per second squared at the surface, then falls as the inverse square. For the measured Earth model PREM the field grows faster, to a peak of 10.7 at the boundary of the core, 3480 kilometres from the centre, stays near 10 through the mantle, and joins the other curve at the surface."}</metadata>
+<metadata id="m3-figure">{"name": "m1-11-field-inside-earth", "source": "figs/M1/m1-11-field-inside-earth.py", "function": "inside", "labels": ["fig:field-inside-earth"], "sha256": "5170af215ac9750d8c3f9494597c098ad2dc72c16058b6153d44b9bd660c5782", "alt": "A graph of the field of gravity against the distance from the centre of the Earth, from 0 to 12 000 kilometres. For a uniform Earth the field grows in a straight line from zero at the centre to 9.82 metres per second squared at the surface, then falls as the inverse square. For the measured Earth model PREM the field grows faster, to a peak of 10.7 at the boundary of the core, 3480 kilometres from the centre, stays near 10 through the mantle, and joins the other curve at the surface."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -270,10 +270,10 @@
 <use xlink:href="#glyph-1-5" x="142.147" y="26.309"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-1-14" x="31.214" y="60.305"/>
-<use xlink:href="#glyph-1-15" x="36.06" y="60.305"/>
-<use xlink:href="#glyph-1-16" x="41.319" y="60.305"/>
-<use xlink:href="#glyph-1-17" x="46.308" y="60.305"/>
+<use xlink:href="#glyph-1-14" x="52.338" y="98.766"/>
+<use xlink:href="#glyph-1-15" x="57.184" y="98.766"/>
+<use xlink:href="#glyph-1-16" x="62.443" y="98.766"/>
+<use xlink:href="#glyph-1-17" x="67.433" y="98.766"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-1-12" x="85.644" y="110.259"/>

@@ -32,14 +32,14 @@ assert f"{W2A:.4f}" == "0.0339" and f"{spin_only(0) - normal(0):.3f}" == "0.018"
 
 ALT = ("A graph of the gravity at sea level against the latitude, from 0 degrees at the equator to 90 degrees at the "
        "poles. The solid curve grows from 9.780 metres per second squared at the equator to 9.832 at the poles, "
-       "fastest near 45 degrees. A dashed curve, the value at the poles minus the effect of the rotation alone, "
+       "fastest near 45 degrees. A dashed curve, the value at the poles minus only the effect of the rotation, "
        "starts at 9.798 at the equator and meets the solid curve at the poles. The gap of 0.018 at the equator is "
        "the effect of the flattened shape; the rest, 0.034, is the effect of the rotation.")
 
 
 @figure("m1-11-g-vs-latitude", size=(WIDE, 2.3), alt=ALT)
 def latitude(c):
-    F = Frame(c, (0, 90), (9.775, 9.835), (0, 0, 3.4, 1.9))
+    F = Frame(c, (0, 90), (9.770, 9.835), (0, 0, 3.4, 1.9))
     F.axes(xlabel=r"\lambda / {}^\circ", ylabel=r"g / (\mathrm{m/s^2})", xticks=[0, 15, 30, 45, 60, 75, 90],
            yticks=[9.78, 9.79, 9.80, 9.81, 9.82, 9.83], yticklabels=["9.78", "9.79", "9.80", "9.81", "9.82", "9.83"],
            over=0.25)
@@ -47,10 +47,10 @@ def latitude(c):
     c.curve(F.fn(normal, 0, 90), color="accent")
     c.point(F(0, normal(0)), color="accent")
     c.point(F(90, G_POLE), color="accent")
-    c.label(F(20, 9.7795), r"9.780", pos="right", size="small", gap=0)
+    c.label(F(0.5, normal(0)), r"9.780", pos="below right", size="small", gap=2)
     c.label(F(90, G_POLE), r"9.832", pos="below", size="small", gap=6)
     c.arrow(F(4, normal(0)), F(4, spin_only(0)), color="ink", width=style.VECTOR, both=True)
-    c.text(F(5, (normal(0) + spin_only(0)) / 2), "shape", pos="right", size="small")
+    c.text(F(5, 9.7925), "shape", pos="right", size="small")
     c.arrow(F(10, spin_only(10)), F(10, G_POLE), color="mutedtext", width=style.VECTOR, both=True)
     c.text(F(11, 9.822), "rotation", pos="right", size="small", color="mutedtext")
     c.helper(F(0, G_POLE), F(90, G_POLE))

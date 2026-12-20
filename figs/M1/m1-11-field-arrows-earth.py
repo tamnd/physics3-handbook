@@ -33,9 +33,9 @@ def arrows(a, b):
             L = min(L0 * (1.6 / r) ** 2, L0)
             a.arrow((x, y), (x - L * x / r, y - L * y / r), color="accent", width=style.VECTOR)
     b.segment((-1.2, 0), (1.2, 0), color="ink", width=style.VECTOR)
-    for i in range(7):
-        xx = -1.2 + 0.4 * i
-        b.segment((xx + 0.2, 0), (xx + 0.05, -0.15), color="muted", width=style.CONSTR)
+    for i in range(6):
+        xx = -1.1 + 0.4 * i
+        b.segment((xx + 0.15, 0), (xx, -0.15), color="muted", width=style.CONSTR)
     for i in range(5):
         for j in range(3):
             b.arrow((-1.0 + 0.5 * i, 0.6 + 0.65 * j), (-1.0 + 0.5 * i, 0.15 + 0.65 * j), color="accent",
