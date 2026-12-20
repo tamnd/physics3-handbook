@@ -109,8 +109,8 @@ func (s String) Energy(a, b []float64) (kin, pot float64) {
 }
 
 // Extend gives the value at any x of the shape f on [0, L] continued past the ends: as an odd function about a fixed
-// end and as an even function about a free end, with the period 2L (both ends alike) or 4L (one of each). The
-// travelling wave F(x - C t) with this F solves the wave equation with the end conditions.
+// end and as an even function about a free end, with the period 2L (both ends alike) or 4L (one of each). With
+// this F, (F(x - C t) + F(x + C t))/2 solves the wave equation with the end conditions for a start at rest.
 func Extend(f func(float64) float64, L float64, left, right End) func(float64) float64 {
 	return func(x float64) float64 {
 		sign := 1.0
