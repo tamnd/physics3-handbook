@@ -1,3 +1,5 @@
 # The labels of figs/M2/m2-10-beads-example.py in Vietnamese.
 '$\text{no beads}$': '$\text{dây không hạt}$'
 'The angular frequency against the wave number for a cord with nuts of 10 grams every 10 centimetres, at the tensions 10, 20 and 40 newtons. Each curve rises and becomes flat at 31.4 radians per metre; a higher tension gives a higher curve. On the 20 newton curve, the point for a wavelength of 40 centimetres is at 200 radians per second, with its chord and its tangent. A dotted straight line shows a cord with no beads.': 'Tần số góc theo số sóng của một sợi dây có gắn đai ốc 10 gam, cứ 10 xentimét một cái, với lực căng 10, 20 và 40 niutơn. Mỗi đường cong đi lên rồi nằm ngang tại 31,4 radian trên mét; lực căng lớn hơn cho đường cong cao hơn. Trên đường 20 niutơn, điểm ứng với bước sóng 40 xentimét nằm ở 200 radian trên giây, cùng với dây cung và tiếp tuyến của nó. Một đường thẳng chấm chấm biểu diễn sợi dây không có hạt.'
+'$k\;(\mathrm{rad/m})$': '$k\;(\mathrm{rad/m})$'
+'$\omega\;(\mathrm{rad/s})$': '$\omega\;(\mathrm{rad/s})$'

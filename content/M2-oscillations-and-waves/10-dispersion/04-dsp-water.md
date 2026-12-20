@@ -30,7 +30,7 @@ An earthquake under the sea lifts the floor of an ocean $\qty{4000}{m}$ deep, an
 $$ v = \sqrt{g h} = \sqrt{\qty{9.81}{m/s^2} \times \qty{4000}{m}} = \qty{198}{m/s} = \qty{713}{km/h}. $$
 With the period $T = \qty{1200}{s}$, the wavelength is $\lambda = vT = \qty{238}{km}$, and $kh = 2\pi h/\lambda = 0.106$.
 
-*Check.* $kh \ll 1$, so the assumption holds: the full @eq:dsp-water changes the speed by the factor $\sqrt{\tanh(kh)/(kh)} = 0.998$. Near the coast the wave slows down: $\qty{31.3}{m/s}$ at a depth of $\qty{100}{m}$ and $\qty{9.9}{m/s}$ at $\qty{10}{m}$. The back of the wave, still in deeper water, catches up with the front, and the wave grows tall.
+*Check.* $kh \ll 1$, so the assumption holds: the full @eq:dsp-water changes the speed by the factor $\sqrt{\tanh(kh)/(kh)} = 0.998$. Near the coast the wave slows down, as @fig:dsp-tsunami-depth shows: $\qty{31.3}{m/s}$ at a depth of $\qty{100}{m}$ and $\qty{9.9}{m/s}$ at $\qty{10}{m}$. The back of the wave, still in deeper water, catches up with the front, and the wave grows tall.
 :::
 
 ::: figure fig:dsp-tsunami-depth {fig=m2-10-tsunami-depth width=0.9}

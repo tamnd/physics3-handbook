@@ -36,7 +36,7 @@ A short packet starts at $x = 0$ at $t = 0$. Long after, it has spread into a lo
 
 ## The stiff string and water waves
 
-::: exercise exr:dsp-guitar-B {level=1 kind=computation}
+::: exercise exr:dsp-guitar-string {level=1 kind=computation}
 The high E string of a steel-string guitar is a plain steel wire of diameter $d = \qty{0.25}{mm}$ and length $L = \qty{0.648}{m}$, tuned to $f_1 = \qty{329.6}{Hz}$. Take $\rho = \qty{7860}{kg/m^3}$ and $Y = \qty{2.0e11}{Pa}$. (a) Find the mass per length, the wave speed and the tension. (b) Find $B$ from @eq:dsp-inharmonicity. (c) By how many cents is the 10th partial sharp of $10f_1$? Compare $B$ with the A4 string of a piano in @ex:dsp-piano-inharmonicity.
 :::
 

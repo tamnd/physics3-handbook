@@ -18,7 +18,7 @@ on the wire. Here $Y$ is Young's modulus of the material, and $I_\text{area}$ is
 
 Add this force to the tension force of Chapter 6. Newton's second law for a short piece of the wire, per length, is then
 $$ \mu\,\frac{\partial^2 y}{\partial t^2} = F_\mathrm{T}\,\frac{\partial^2 y}{\partial x^2} - Y I_\text{area}\,\frac{\partial^4 y}{\partial x^4}. $$ {#eq:dsp-stiff-wave}
-A **stiff string** is a string whose wire resists bending, so that its motion obeys @eq:dsp-stiff-wave and not the wave equation alone.
+A **stiff string** is a string whose wire resists bending, so that its motion obeys @eq:dsp-stiff-wave and not only the wave equation.
 
 ::: derivation der:dsp-stiff-dispersion (The dispersion relation of a stiff string)
 Try a travelling wave $y = A\cos(\omega t - kx)$ in @eq:dsp-stiff-wave. Each derivative in $t$ gives a factor $\omega$, and each derivative in $x$ gives a factor $k$, with the signs

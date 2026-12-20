@@ -77,11 +77,11 @@ With $\lambda = \qty{10}{cm}$, $k_0 = 2\pi/\lambda = \qty{62.8}{rad/m}$ and $\om
 (a) Near a wave number $k_\ast$, $\phi(k) \approx \phi(k_\ast) + \phi'(k_\ast)(k - k_\ast)$ with $\phi'(k) = x - v_\mathrm{g}(k)\,t$. Where $\phi'$ is not zero, the phase turns through many cycles across the band when $x$ and $t$ are large, and the waves cancel. Only the waves near $\phi'(k) = 0$, that is $v_\mathrm{g}(k) = x/t$, add in step. In words: each wave number has travelled at its own group velocity from the start. (b) On deep water $v_\mathrm{g} = g/(2\omega) = gT/(4\pi)$. Put $v_\mathrm{g} = D/t$. (c) At $\qty{53.4}{h}$ the formula gives $\qty{20.0}{s}$, which checks it.
 :::
 
-::: answer exr:dsp-guitar-B
+::: answer exr:dsp-guitar-string
 (a) $\mu = \qty{3.86e-4}{kg/m}$, $v = \qty{427}{m/s}$, $F_\mathrm{T} = \qty{70.4}{N}$. (b) $B = 1.3 \times 10^{-5}$. (c) 1.1 cents. The guitar string has about 56 times less inharmonicity than the A4 string of the piano.
 :::
 
-::: solution exr:dsp-guitar-B
+::: solution exr:dsp-guitar-string
 (a) $\mu = \rho\pi d^2/4 = \qty{7860}{kg/m^3} \times \pi \times (\qty{0.25e-3}{m})^2/4 = \qty{3.86e-4}{kg/m}$. The fundamental has half a wavelength on the string, so $v = 2Lf_1 = 2 \times \qty{0.648}{m} \times \qty{329.6}{Hz} = \qty{427}{m/s}$, and $F_\mathrm{T} = \mu v^2 = \qty{70.4}{N}$. (b) By @eq:dsp-inharmonicity,
 $$ B = \frac{\pi^3 Y d^4}{64\,F_\mathrm{T}L^2} = \frac{\pi^3 \times \qty{2.0e11}{Pa} \times (\qty{0.25e-3}{m})^4}{64 \times \qty{70.4}{N} \times (\qty{0.648}{m})^2} = 1.28 \times 10^{-5}. $$
 (c) By @eq:dsp-overtone-ratio the 10th partial is sharp by the fraction $B(n^2 - 1)/2 = 6.3 \times 10^{-4}$, which is $865.6 \times B \times 99 = 1.1$ cents. That is too small to hear. The piano string of A4 has $B = 7.2 \times 10^{-4}$, about 56 times more: its wire is almost four times as thick, and $B$ grows as $d^4$.

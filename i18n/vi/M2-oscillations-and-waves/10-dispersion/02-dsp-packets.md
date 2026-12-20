@@ -1,7 +1,7 @@
 ---
 title: Bó sóng và sự loe rộng
 source: content/M2-oscillations-and-waves/10-dispersion/02-dsp-packets.md
-source_hash: "72f6b0ec"
+source_hash: "e9ccbc3e"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Hàm cosin là sóng mang, có bước sóng $2\pi/k_0$. Thừa số Gauss là �
 
 Bó sóng là tổng của các sóng điều hòa $\cos(kx)$, với biên độ $A(k)$ cho mỗi số sóng. Chương 9 đã viết một tổng như vậy bằng các hàm mũ phức, và ở đây tổng trở thành một tích phân theo $k$:
 $$ y(x, 0) = \mathrm{Re}\int_{-\infty}^{\infty} A(k)\,e^{ikx}\,\mathrm{d}k, \qquad A(k) = \frac{w}{2\sqrt{\pi}}\,e^{-(k - k_0)^2w^2/4}. $$ {#eq:dsp-gauss-spectrum}
-Các biên độ cũng tạo thành một hàm Gauss, có tâm tại $k_0$. Phép suy luận @der:dsp-packet-spreading dưới đây tính tích phân này; tại $t = 0$ nó cho lại @eq:dsp-gauss-packet. @fig:dsp-packet-sum cộng chín sóng như vậy bằng tay và cho thấy tổng của chúng đã gần với bó sóng.
+Các biên độ cũng tạo thành một hàm Gauss, có tâm tại $k_0$. @der:dsp-packet-spreading dưới đây tính tích phân này; tại $t = 0$ nó cho lại @eq:dsp-gauss-packet. @fig:dsp-packet-sum cộng chín sóng như vậy bằng tay và cho thấy tổng của chúng đã gần với bó sóng.
 
 ::: figure fig:dsp-packet-sum {fig=m2-10-packet-sum width=1}
 Một bó sóng dựng từ chín sóng. (a) Biên độ của các sóng theo hàm Gauss ở @eq:dsp-gauss-spectrum. (b) Chín sóng, mỗi sóng với biên độ của nó, và tổng của chúng. Các sóng cùng pha gần $x = 0$ và lệch pha ở xa hơn. Đường bao nét đứt là bó sóng gồm tất cả các số sóng trong dải.

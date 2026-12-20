@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/M2-oscillations-and-waves/10-dispersion/exercises.md
-source_hash: "489d4fe6"
+source_hash: "a8cf6ae1"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ Một bó sóng ngắn xuất phát tại $x = 0$ lúc $t = 0$. Rất lâu sau, 
 
 ## Dây cứng và sóng nước
 
-::: exercise exr:dsp-guitar-B {level=1 kind=computation}
+::: exercise exr:dsp-guitar-string {level=1 kind=computation}
 Dây Mi cao của một cây đàn guitar dây thép là một dây thép trơn có đường kính $d = \qty{0.25}{mm}$ và chiều dài $L = \qty{0.648}{m}$, được lên dây ở $f_1 = \qty{329.6}{Hz}$. Lấy $\rho = \qty{7860}{kg/m^3}$ và $Y = \qty{2.0e11}{Pa}$. (a) Tìm khối lượng trên một đơn vị chiều dài, tốc độ sóng và lực căng. (b) Tìm $B$ từ @eq:dsp-inharmonicity. (c) Họa âm thứ 10 cao hơn $10f_1$ bao nhiêu cent? So sánh $B$ với dây A4 của đàn piano ở @ex:dsp-piano-inharmonicity.
 :::
 

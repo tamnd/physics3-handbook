@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/M2-oscillations-and-waves/10-dispersion/solutions.md
-source_hash: "86a98a9b"
+source_hash: "2241563e"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
@@ -81,11 +81,11 @@ Với $\lambda = \qty{10}{cm}$, $k_0 = 2\pi/\lambda = \qty{62.8}{rad/m}$ và $\o
 (a) Gần một số sóng $k_\ast$, $\phi(k) \approx \phi(k_\ast) + \phi'(k_\ast)(k - k_\ast)$ với $\phi'(k) = x - v_\mathrm{g}(k)\,t$. Ở chỗ $\phi'$ khác không, khi $x$ và $t$ lớn, pha quay qua nhiều chu kì trên cả dải, và các sóng triệt tiêu nhau. Chỉ các sóng gần $\phi'(k) = 0$, tức là $v_\mathrm{g}(k) = x/t$, mới cộng cùng pha. Nói cách khác: mỗi số sóng đã đi với vận tốc nhóm riêng của nó kể từ lúc xuất phát. (b) Trên nước sâu $v_\mathrm{g} = g/(2\omega) = gT/(4\pi)$. Đặt $v_\mathrm{g} = D/t$. (c) Lúc $\qty{53.4}{h}$, công thức cho $\qty{20.0}{s}$, điều đó kiểm tra lại nó.
 :::
 
-::: answer exr:dsp-guitar-B
+::: answer exr:dsp-guitar-string
 (a) $\mu = \qty{3.86e-4}{kg/m}$, $v = \qty{427}{m/s}$, $F_\mathrm{T} = \qty{70.4}{N}$. (b) $B = 1{,}3 \times 10^{-5}$. (c) 1,1 cent. Dây guitar có độ bất điều hoà nhỏ hơn dây A4 của đàn piano khoảng 56 lần.
 :::
 
-::: solution exr:dsp-guitar-B
+::: solution exr:dsp-guitar-string
 (a) $\mu = \rho\pi d^2/4 = \qty{7860}{kg/m^3} \times \pi \times (\qty{0.25e-3}{m})^2/4 = \qty{3.86e-4}{kg/m}$. Âm cơ bản có nửa bước sóng trên dây, nên $v = 2Lf_1 = 2 \times \qty{0.648}{m} \times \qty{329.6}{Hz} = \qty{427}{m/s}$, và $F_\mathrm{T} = \mu v^2 = \qty{70.4}{N}$. (b) Theo @eq:dsp-inharmonicity,
 $$ B = \frac{\pi^3 Y d^4}{64\,F_\mathrm{T}L^2} = \frac{\pi^3 \times \qty{2.0e11}{Pa} \times (\qty{0.25e-3}{m})^4}{64 \times \qty{70.4}{N} \times (\qty{0.648}{m})^2} = 1.28 \times 10^{-5}. $$
 (c) Theo @eq:dsp-overtone-ratio, họa âm thứ 10 cao hơn một phần $B(n^2 - 1)/2 = 6{,}3 \times 10^{-4}$, tức $865{,}6 \times B \times 99 = 1{,}1$ cent. Mức này quá nhỏ để tai nghe được. Dây A4 của đàn piano có $B = 7{,}2 \times 10^{-4}$, lớn hơn khoảng 56 lần: dây của nó dày gần gấp bốn, và $B$ tăng theo $d^4$.

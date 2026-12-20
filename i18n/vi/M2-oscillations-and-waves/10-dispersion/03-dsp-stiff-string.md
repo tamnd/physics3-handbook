@@ -1,7 +1,7 @@
 ---
 title: Dây cứng
 source: content/M2-oscillations-and-waves/10-dispersion/03-dsp-stiff-string.md
-source_hash: "180615d5"
+source_hash: "be70f925"
 translator: agent:m1ch13
 reviewed_by: ""
 ---

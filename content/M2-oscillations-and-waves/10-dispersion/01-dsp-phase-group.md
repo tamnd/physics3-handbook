@@ -71,7 +71,7 @@ Three cases follow from the shape of the graph:
 
 Chapter 5 found the dispersion relation of a long chain of beads of mass $m$, a distance $a$ apart, joined by links of spring constant $\kappa$:
 $$ \omega = 2\sqrt{\frac{\kappa}{m}}\,\left|\sin\frac{ka}{2}\right|. $$ {#eq:dsp-chain}
-@fig:dsp-chain-model shows the chain and two of its waves. A cord stretched to the tension $F_\mathrm{T}$, with beads tied on it, behaves in the same way for small sideways motions. The sideways force of one length of cord on a bead is $F_\mathrm{T}$ times the slope of that length, and the slope is the difference of the sideways positions of the two beads divided by $a$. So each length acts as a spring with $\kappa = F_\mathrm{T}/a$.
+@fig:dsp-chain-model shows the chain and two of its waves. A cord stretched to the tension $F_\mathrm{T}$, with beads tied on it, behaves in the same way for small sideways motions. The sideways force of one length of cord on a bead is $F_\mathrm{T}$ times the slope of that length. The slope is the difference of the sideways positions of the two beads divided by $a$. So each length acts as a spring with $\kappa = F_\mathrm{T}/a$.
 
 ::: figure fig:dsp-chain-model {fig=m2-10-chain-model width=1}
 (a) The chain of beads: masses $m$ a distance $a$ apart, joined by links of spring constant $\kappa$. (b) A wave of wavelength $4a$ on a beaded cord, at one time. The beads move across the cord, and the dashed sine curve through them is the wave. (c) The shortest wave, $\lambda = 2a$: each bead moves opposite to its neighbours.

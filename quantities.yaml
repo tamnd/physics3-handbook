@@ -697,6 +697,46 @@
   dim: L
   unit: m
   home: M2/10-dispersion
+- symbol: L
+  name: length of a string
+  dim: L
+  unit: m
+  home: M2/10-dispersion
+- symbol: I_\text{area}
+  name: area moment of the cross section of a wire
+  dim: L^4
+  unit: m^4
+  home: M2/10-dispersion
+- symbol: q
+  name: offset of the wave number from the centre of a packet
+  dim: L^-1
+  unit: rad/m
+  home: M2/10-dispersion
+- symbol: \xi
+  name: distance from the moving centre of a packet
+  dim: L
+  unit: m
+  home: M2/10-dispersion
+- symbol: \omega''
+  name: second derivative of the dispersion relation
+  dim: L^2 T^-1
+  unit: m^2/s
+  home: M2/10-dispersion
+- symbol: \alpha
+  name: complex width parameter of a spreading packet, (w_0^2 + 2i omega'' t)/4
+  dim: L^2
+  unit: m^2
+  home: M2/10-dispersion
+- symbol: U
+  name: speed of a boat
+  dim: L T^-1
+  unit: m/s
+  home: M2/10-dispersion
+- symbol: \dot{f}
+  name: rate of rise of the swell frequency at a buoy
+  dim: T^-2
+  unit: Hz/s
+  home: M2/10-dispersion
 
 # E1 Electricity and Magnetism
 

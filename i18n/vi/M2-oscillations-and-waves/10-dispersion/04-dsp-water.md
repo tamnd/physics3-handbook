@@ -1,7 +1,7 @@
 ---
 title: Sóng nước
 source: content/M2-oscillations-and-waves/10-dispersion/04-dsp-water.md
-source_hash: "3f6dc029"
+source_hash: "de806cc4"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Một trận động đất dưới biển nâng đáy của một đại dươn
 $$ v = \sqrt{g h} = \sqrt{\qty{9.81}{m/s^2} \times \qty{4000}{m}} = \qty{198}{m/s} = \qty{713}{km/h}. $$
 Với chu kì $T = \qty{1200}{s}$, bước sóng là $\lambda = vT = \qty{238}{km}$, và $kh = 2\pi h/\lambda = 0{,}106$.
 
-*Kiểm tra.* $kh \ll 1$, nên giả thiết đúng: @eq:dsp-water đầy đủ chỉ làm tốc độ thay đổi theo thừa số $\sqrt{\tanh(kh)/(kh)} = 0{,}998$. Gần bờ sóng chậm lại: $\qty{31.3}{m/s}$ ở độ sâu $\qty{100}{m}$ và $\qty{9.9}{m/s}$ ở $\qty{10}{m}$. Phần sau của sóng, vẫn ở chỗ nước sâu hơn, đuổi kịp phần trước, và sóng dâng cao lên.
+*Kiểm tra.* $kh \ll 1$, nên giả thiết đúng: @eq:dsp-water đầy đủ chỉ làm tốc độ thay đổi theo thừa số $\sqrt{\tanh(kh)/(kh)} = 0{,}998$. Gần bờ sóng chậm lại, như @fig:dsp-tsunami-depth cho thấy: $\qty{31.3}{m/s}$ ở độ sâu $\qty{100}{m}$ và $\qty{9.9}{m/s}$ ở $\qty{10}{m}$. Phần sau của sóng, vẫn ở chỗ nước sâu hơn, đuổi kịp phần trước, và sóng dâng cao lên.
 :::
 
 ::: figure fig:dsp-tsunami-depth {fig=m2-10-tsunami-depth width=0.9}

@@ -1,7 +1,7 @@
 ---
 title: Sóng lừng và vệt sóng sau tàu
 source: content/M2-oscillations-and-waves/10-dispersion/05-dsp-swell-wake.md
-source_hash: "d5966e03"
+source_hash: "2bc3d715"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
@@ -116,7 +116,7 @@ $$ \sin\theta_\mathrm{K} = \frac{Ut/4}{3Ut/4} = \frac{1}{3}, \qquad \theta_\math
 Cách dựng góc Kelvin. Thuyền đã đi từ $O$ tới $B$. Một sóng phát ra tại $O$ theo góc $\theta$ có đỉnh tại $P$, trên đường tròn nét đứt đường kính $OB$, và đường đỉnh sóng đi qua $B$. Năng lượng của nó mới chỉ ở $E$, giữa đường tới $P$. Với mọi $\theta$, các điểm $E$ nằm trên đường tròn nhỏ, và hai đường thẳng từ $B$ tiếp xúc với đường tròn đó là hai mép của vệt sóng.
 :::
 
-Cần ghi nhớ: $19{,}47^\circ$ là **nửa góc**, giữa đường đi và một mép. Góc toàn phần của vệt sóng, từ mép này sang mép kia, là $2\theta_\mathrm{K} = 38{,}9^\circ$, khoảng $39^\circ$. Tốc độ $U$ bị triệt tiêu trong @eq:dsp-kelvin-angle. Trên nước sâu, một con vịt, một chiếc xuồng và một con tàu đều tạo ra vệt sóng có cùng một góc. Thuyền nhanh hơn tạo ra một bản phóng to của cùng hình sóng, lớn theo $U^2$, với cùng góc đó, như @fig:dsp-kelvin-wake cho thấy. Góc này chỉ đến từ thừa số $\tfrac12$ trong $v_\mathrm{g} = v_\mathrm{p}/2$, dấu hiệu đặc trưng của tán sắc ở nước sâu.
+Cần ghi nhớ: $19{,}47^\circ$ là *nửa góc*, giữa đường đi và một mép. Góc toàn phần của vệt sóng, từ mép này sang mép kia, là $2\theta_\mathrm{K} = 38{,}9^\circ$, khoảng $39^\circ$. Tốc độ $U$ bị triệt tiêu trong @eq:dsp-kelvin-angle. Trên nước sâu, một con vịt, một chiếc xuồng và một con tàu đều tạo ra vệt sóng có cùng một góc. Thuyền nhanh hơn tạo ra một bản phóng to của cùng hình sóng, lớn theo $U^2$, với cùng góc đó, như @fig:dsp-kelvin-wake cho thấy. Góc này chỉ đến từ thừa số $\tfrac12$ trong $v_\mathrm{g} = v_\mathrm{p}/2$, dấu hiệu đặc trưng của tán sắc ở nước sâu.
 
 ::: figure fig:dsp-kelvin-wake {fig=m2-10-kelvin-wake width=0.95 interactive=dsp-wake}
 Các đỉnh sóng của vệt sóng Kelvin trên nước sâu, tính bằng phương pháp pha dừng và vẽ cùng một tỉ lệ. Trái: thuyền chạy $\qty{5}{m/s}$; các đỉnh sóng ngang đường đi cách nhau $\qty{16}{m}$. Phải: ở $\qty{10}{m/s}$ chúng cách nhau $\qty{64}{m}$, và cả hình sóng lớn gấp bốn lần. Nửa góc là $19{,}47^\circ$ trong cả hai hình, tức góc toàn phần khoảng $39^\circ$.

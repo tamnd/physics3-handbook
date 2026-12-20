@@ -16,7 +16,7 @@ The cosine is the carrier, with the wavelength $2\pi/k_0$. The Gaussian factor i
 
 The packet is a sum of the harmonic waves $\cos(kx)$, with the amplitude $A(k)$ for each wave number. Chapter 9 wrote such a sum with complex exponentials, and here the sum becomes an integral over $k$:
 $$ y(x, 0) = \mathrm{Re}\int_{-\infty}^{\infty} A(k)\,e^{ikx}\,\mathrm{d}k, \qquad A(k) = \frac{w}{2\sqrt{\pi}}\,e^{-(k - k_0)^2w^2/4}. $$ {#eq:dsp-gauss-spectrum}
-The amplitudes form a Gaussian too, centred on $k_0$. Derivation @der:dsp-packet-spreading below does the integral; at $t = 0$ it gives @eq:dsp-gauss-packet back. @fig:dsp-packet-sum adds nine of these waves by hand and shows that their sum is already close to the packet.
+The amplitudes form a Gaussian too, centred on $k_0$. @der:dsp-packet-spreading below does the integral; at $t = 0$ it gives @eq:dsp-gauss-packet back. @fig:dsp-packet-sum adds nine of these waves by hand and shows that their sum is already close to the packet.
 
 ::: figure fig:dsp-packet-sum {fig=m2-10-packet-sum width=1}
 A packet built from nine waves. (a) The amplitudes of the waves follow the Gaussian of @eq:dsp-gauss-spectrum. (b) The nine waves, each with its amplitude, and their sum. The waves are in step near $x = 0$ and out of step further away. The dashed envelope is the packet made of all the wave numbers in the band.

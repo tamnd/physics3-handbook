@@ -5,3 +5,5 @@
 '$\text{deep}$': '$\text{nước sâu}$'
 '$\lambda = 1.71\ \mathrm{cm}$': '$\lambda = 1{,}71\ \mathrm{cm}$'
 'The angular frequency of water waves against the wave number, both on logarithmic scales, for water 10 metres deep. At small wave numbers the curve is a straight line of slope 1: long waves feel the bottom and all move at the same speed. Past a wave number of about one over the depth the curve bends to a slope of one half: these are gravity waves in deep water. Past 367 radians per metre, a wavelength of 1.71 centimetres, it bends up to a slope of three halves: these are capillary waves.': 'Tần số góc của sóng nước theo số sóng, cả hai trên thang logarit, với nước sâu 10 mét. Ở số sóng nhỏ, đường cong là đường thẳng có hệ số góc 1: sóng dài cảm nhận được đáy và mọi sóng đi cùng một tốc độ. Khi số sóng vượt quá khoảng một chia cho độ sâu, đường cong uốn xuống hệ số góc một nửa: đó là sóng trọng lực trên nước sâu. Khi số sóng vượt quá 367 radian trên mét, tức bước sóng 1,71 xentimét, đường cong uốn lên hệ số góc ba phần hai: đó là sóng mao dẫn.'
+'$k\;(\mathrm{rad/m})$': '$k\;(\mathrm{rad/m})$'
+'$\omega\;(\mathrm{rad/s})$': '$\omega\;(\mathrm{rad/s})$'
