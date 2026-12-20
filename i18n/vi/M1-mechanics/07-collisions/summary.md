@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/M1-mechanics/07-collisions/summary.md
-source_hash: "45d1302f"
+source_hash: "ac7da9db"
 translator: agent:m1ch07
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ reviewed_by: ""
 - Hệ quy chiếu khối tâm. Trong hệ quy chiếu khối tâm, hai vật có động lượng bằng nhau và ngược chiều, $\pm\mu v_\text{rel}$, với khối lượng rút gọn $\mu = m_1 m_2/(m_1 + m_2)$ (@eq:reduced-mass). Động năng bằng $\tfrac12 Mv_\mathrm{cm}^2 + \tfrac12 \mu v_\text{rel}^2$ (@eq:k-cm-mu). Một va chạm đàn hồi làm đổi chiều các vận tốc trong hệ quy chiếu này (@eq:elastic-cm). Một va chạm có hệ số $e$ biến $(1 - e^2)\,\tfrac12 \mu v_\text{rel}^2$ thành các dạng khác (@eq:energy-loss-e), và không va chạm nào có thể biến nhiều hơn $\tfrac12 \mu v_\text{rel}^2$.
 - Hai vật như một vật. Khoảng cách giữa hai vật chỉ tác dụng lên nhau biến đổi như chuyển động của một vật duy nhất có khối lượng $\mu$ dưới tác dụng của cùng lực đó (@eq:two-body). Điều này cho dao động của một phân tử và tháng của Mặt Trăng.
 - Va chạm trong mặt phẳng. Động lượng cho một phương trình cho mỗi thành phần (@eq:momentum-2d), và ba động lượng tạo thành một tam giác. Hai vật có khối lượng bằng nhau, một vật đứng yên, rời khỏi một va chạm đàn hồi theo hai hướng vuông góc, trừ khi va chạm là trực diện (@eq:right-angle).
-- Giản đồ vận tốc. Trong hệ quy chiếu khối tâm, một va chạm đàn hồi chỉ làm quay các vận tốc, một góc bằng góc tán xạ $\theta'$. Khi vật 2 đứng yên và vật 1 tới với tốc độ $v$, trong hệ phòng thí nghiệm vận tốc cuối của vật 1 có đầu mút nằm trên một đường tròn bán kính $m_2 v/M$ quanh đầu mút của $\mathbf{v}_\mathrm{cm}$ (@eq:velocity-diagram). Một vật nặng va vào một vật nhẹ chỉ lệch hướng nhiều nhất một góc $\theta_\text{max}$, với $\sin\theta_\text{max} = m_2/m_1$ (@eq:max-scattering-angle). Với các đĩa cứng nhẵn, tham số va chạm $b$ xác định góc: $\cos(\theta'/2) = b/d$ (@eq:hard-disc-angle).
+- Giản đồ vận tốc. Trong hệ quy chiếu khối tâm, một va chạm đàn hồi chỉ làm quay các vận tốc, một góc bằng góc tán xạ $\theta'$. Cho vật 2 đứng yên và vật 1 tới với tốc độ $v$. Khi đó, trong hệ phòng thí nghiệm vận tốc cuối của vật 1 có đầu mút nằm trên một đường tròn bán kính $m_2 v/M$ quanh đầu mút của $\mathbf{v}_\mathrm{cm}$ (@eq:velocity-diagram). Một vật nặng va vào một vật nhẹ chỉ lệch hướng nhiều nhất một góc $\theta_\text{max}$, với $\sin\theta_\text{max} = m_2/m_1$ (@eq:max-scattering-angle). Với các đĩa cứng nhẵn, tham số va chạm $b$ xác định góc: $\cos(\theta'/2) = b/d$ (@eq:hard-disc-angle).
 - Va chạm thực. Lực tiếp xúc lớn hơn trọng lượng hàng trăm lần, nên có thể bỏ qua ngoại lực trong một va chạm ngắn. Lực trung bình bằng xung lượng chia cho thời gian tiếp xúc (@eq:mean-contact-force). Con lắc đạn đạo giữ động lượng trong va chạm và giữ cơ năng trong lúc lắc lên (@eq:ballistic-pendulum).
 - Trợ lực hấp dẫn. Một lần tàu thăm dò bay qua một hành tinh là một va chạm đàn hồi trong hệ quy chiếu của hành tinh. Trong hệ quy chiếu của Mặt Trời, tàu thăm dò có thể nhận thêm tốc độ lên tới hai lần tốc độ của hành tinh (@eq:gravity-assist-head-on), và hành tinh mất đi cùng lượng năng lượng đó.
 - Cú va chạm của DART. Nhờ lực giật lùi của vật chất bắn ra, tiểu hành tinh Dimorphos nhận được động lượng khoảng 3,5 lần động lượng của DART (@eq:momentum-enhancement). Cú đẩy được suy ra từ sự thay đổi đo được của chu kì quỹ đạo, $\Delta P/P = 3\Delta v/v$ (@eq:period-change-push).

@@ -126,7 +126,7 @@ The mass of the Moon is $m_M/M_E = 0.0123000371$ of the mass of the Earth [@pitj
 *Estimate.* The Moon is about 1 percent of the mass of the Earth, so $\mu$ is about 1 percent less than the mass of the Moon. The period changes by about half of that.
 
 *Solution.* $m_M = 0.0123000371\,M_E = \qty{7.346e22}{kg}$, and
-$$ \mu = \frac{m_M}{1 + m_M/M_E} = \qty{7.257e22}{kg} , $$
+$$ \mu = \frac{m_M}{1 + m_M/M_E} = \qty{7.26e22}{kg} , $$
 1.2 percent less than $m_M$. Gravity gives $\mathbf{F} = -G M_E m_M\,\mathbf{r}/r^3$, and @eq:two-body divided by $\mu$ gives $\ddot{\mathbf{r}} = -G(M_E + m_M)\,\mathbf{r}/r^3$. On a circle of radius $r$ the acceleration is $4\pi^2 r/T^2$ toward the centre (@sec:circular-motion), so
 $$ T = 2\pi\sqrt{\frac{r^3}{G M_E (1 + m_M/M_E)}} = \qty{2.357e6}{s} . $$
 

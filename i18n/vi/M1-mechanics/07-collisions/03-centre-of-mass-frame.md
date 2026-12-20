@@ -1,7 +1,7 @@
 ---
 title: Hệ quy chiếu khối tâm
 source: content/M1-mechanics/07-collisions/03-centre-of-mass-frame.md
-source_hash: "705a9525"
+source_hash: "55561bfe"
 translator: agent:m1ch07
 reviewed_by: ""
 ---
@@ -130,7 +130,7 @@ Khối lượng của Mặt Trăng bằng $m_M/M_E = 0{,}0123000371$ lần khố
 *Ước lượng.* Mặt Trăng có khối lượng khoảng 1 phần trăm khối lượng Trái Đất, nên $\mu$ nhỏ hơn khối lượng Mặt Trăng khoảng 1 phần trăm. Chu kì thay đổi khoảng một nửa mức đó.
 
 *Lời giải.* $m_M = 0{,}0123000371\,M_E = \qty{7.346e22}{kg}$, và
-$$ \mu = \frac{m_M}{1 + m_M/M_E} = \qty{7.257e22}{kg} , $$
+$$ \mu = \frac{m_M}{1 + m_M/M_E} = \qty{7.26e22}{kg} , $$
 nhỏ hơn $m_M$ 1,2 phần trăm. Lực hấp dẫn cho $\mathbf{F} = -G M_E m_M\,\mathbf{r}/r^3$, và chia @eq:two-body cho $\mu$ ta được $\ddot{\mathbf{r}} = -G(M_E + m_M)\,\mathbf{r}/r^3$. Trên một đường tròn bán kính $r$, gia tốc bằng $4\pi^2 r/T^2$ và hướng vào tâm (@sec:circular-motion), nên
 $$ T = 2\pi\sqrt{\frac{r^3}{G M_E (1 + m_M/M_E)}} = \qty{2.357e6}{s} . $$
 

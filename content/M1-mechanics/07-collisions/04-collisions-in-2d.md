@@ -85,10 +85,8 @@ The **impact parameter** $b$ of a collision is the distance between the line alo
 :::
 
 Let the discs have the radii $R_1$ and $R_2$, and let $d = R_1 + R_2$. They touch only if $b < d$. At the moment of contact their centres are the distance $d$ apart, and the line through the centres makes the angle $\alpha$ with the velocity of body 1, where
-<!-- phb:allow U003 d is the distance between the centres, not a differential -->
 $$ \sin\alpha = \frac{b}{d} , $$ {#eq:contact-angle}
 as @fig:impact-parameter-discs shows. Smooth discs push each other only along the line of the centres. In the centre-of-mass frame the component of each velocity along that line reverses, and the component across it stays the same, as for a ball that bounces off a wall. Each velocity is reflected in the plane of contact. The angle between the incoming velocity and the line of centres is $\alpha$, so the velocity turns by $180^\circ - 2\alpha$:
-<!-- phb:allow U003 d is the distance between the centres, not a differential -->
 $$ \theta' = 180^\circ - 2\alpha , \qquad \cos\frac{\theta'}{2} = \frac{b}{d} . $$ {#eq:hard-disc-angle}
 A head-on hit, $b = 0$, gives $\theta' = 180^\circ$: the bodies come straight back in the centre-of-mass frame. A grazing hit, $b \to d$, gives $\theta' \to 0$. Body 2 is pushed along the line of the centres, so it leaves the lab at the angle $\alpha$ to the first direction. This agrees with $\theta_2 = (180^\circ - \theta')/2$.
 
