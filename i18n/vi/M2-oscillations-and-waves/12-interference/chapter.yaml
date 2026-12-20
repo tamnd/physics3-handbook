@@ -1,0 +1,11 @@
+title: Chồng chất và giao thoa
+budget: 24
+concepts: [interference, path-difference, constructive-interference, destructive-interference, coherence, phased-array, huygens-principle, diffraction]
+figures: [m2-12-opening, m2-12-predict-loudness, m2-12-two-paths, m2-12-two-sources, m2-12-far-geometry, m2-12-far-intensity, m2-12-asymptotes, m2-12-phasor-two, m2-12-opposite, m2-12-two-tones, m2-12-incoherent, m2-12-phasor-polygon, m2-12-array-pattern, m2-12-line-array, m2-12-phased-array, m2-12-huygens-gap, m2-12-gap-pattern, m2-12-door, m2-12-harbour, m2-12-slit-light, m2-12-exr-ripple, m2-12-exr-stage, m2-12-exr-record, m2-12-exr-three-phasors, m2-12-exr-column, m2-12-exr-ripple-gap]
+sims: []
+data: []
+sources: [young1804, huygens1690, cramer1993, pierce2019, french1971waves, feynman1963, georgi1993]
+source: content/M2-oscillations-and-waves/12-interference/chapter.yaml
+source_hash: "685aeeef"
+translator: agent:m1ch13
+reviewed_by: ""

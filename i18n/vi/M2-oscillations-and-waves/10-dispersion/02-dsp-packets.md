@@ -1,7 +1,7 @@
 ---
 title: Bó sóng và sự loe rộng
 source: content/M2-oscillations-and-waves/10-dispersion/02-dsp-packets.md
-source_hash: "a3d4f8ff"
+source_hash: "f6aefb4f"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
@@ -14,13 +14,12 @@ Hai sóng cho một chuỗi nhóm sóng kéo dài vô tận. Một xung thực l
 Một **bó sóng** là một sóng có biên độ chỉ lớn trong một vùng không gian giới hạn. Nó là tổng của các sóng điều hòa có số sóng nằm trong một dải quanh một số sóng trung tâm $k_0$.
 :::
 
-Bó sóng dễ tính nhất có dạng một đường hình chuông, một hàm Gauss. Tại $t = 0$ nó là
-<!-- phb:allow U003 the packet is drawn with a peak of 1 in any unit of length -->
-$$ y(x, 0) = e^{-x^2/w^2}\cos(k_0x). $$ {#eq:dsp-gauss-packet}
+Bó sóng dễ tính nhất có dạng một đường hình chuông, một hàm Gauss. Tại $t = 0$, với độ cao đỉnh $y_0$, nó là
+$$ y(x, 0) = y_0e^{-x^2/w^2}\cos(k_0x). $$ {#eq:dsp-gauss-packet}
 Hàm cosin là sóng mang, có bước sóng $2\pi/k_0$. Thừa số Gauss là đường bao. Đỉnh của nó ở $x = 0$, và tại $x = \pm w$ nó đã giảm còn $1/e = 0{,}37$ giá trị cực đại. Vậy $w$ là nửa độ rộng của đường bao ở mức $1/e$. Cuốn sách này dùng độ rộng này cho mọi bó sóng.
 
 Bó sóng là tổng của các sóng điều hòa $\cos(kx)$, với biên độ $A(k)$ cho mỗi số sóng. Chương 9 đã viết một tổng như vậy bằng các hàm mũ phức, và ở đây tổng trở thành một tích phân theo $k$:
-$$ y(x, 0) = \mathrm{Re}\int_{-\infty}^{\infty} A(k)\,e^{ikx}\,\mathrm{d}k, \qquad A(k) = \frac{w}{2\sqrt{\pi}}\,e^{-(k - k_0)^2w^2/4}. $$ {#eq:dsp-gauss-spectrum}
+$$ y(x, 0) = \mathrm{Re}\int_{-\infty}^{\infty} A(k)\,e^{ikx}\,\mathrm{d}k, \qquad A(k) = \frac{y_0w}{2\sqrt{\pi}}\,e^{-(k - k_0)^2w^2/4}. $$ {#eq:dsp-gauss-spectrum}
 Các biên độ cũng tạo thành một hàm Gauss, có tâm tại $k_0$. @der:dsp-packet-spreading dưới đây tính tích phân này; tại $t = 0$ nó cho lại @eq:dsp-gauss-packet. @fig:dsp-packet-sum cộng chín sóng như vậy bằng tay và cho thấy tổng của chúng đã gần với bó sóng.
 
 ::: figure fig:dsp-packet-sum {fig=m2-10-packet-sum width=1}
@@ -65,16 +64,16 @@ Số hạng bậc hai của @eq:dsp-taylor làm thay đổi hình dạng của �
 Dùng @eq:dsp-taylor với cả ba số hạng và $q = k - k_0$. Pha của mỗi sóng là
 $$ kx - \omega(k)t = k_0x - \omega(k_0)t + q\,(x - v_\mathrm{g}t) - \tfrac{1}{2}\,\omega''t\,q^2. $$
 Thay biểu thức này và $A(k)$ ở @eq:dsp-gauss-spectrum, với $w = w_0$, vào @eq:dsp-packet, rồi đưa thừa số không phụ thuộc vào $q$ ra ngoài. Với $\xi = x - v_\mathrm{g}t$, khoảng cách tới tâm đang chuyển động,
-$$ y = \mathrm{Re}\left[e^{i(k_0x - \omega(k_0)t)}\,\frac{w_0}{2\sqrt{\pi}}\int_{-\infty}^{\infty} e^{-\alpha q^2 + iq\xi}\,\mathrm{d}q\right], \qquad \alpha = \frac{w_0^2 + 2i\omega''t}{4}. $$
+$$ y = \mathrm{Re}\left[e^{i(k_0x - \omega(k_0)t)}\,\frac{y_0w_0}{2\sqrt{\pi}}\int_{-\infty}^{\infty} e^{-\alpha q^2 + iq\xi}\,\mathrm{d}q\right], \qquad \alpha = \frac{w_0^2 + 2i\omega''t}{4}. $$
 Hai số hạng chứa $q^2$ đã được gộp lại thành $\alpha q^2$. Tích phân là một tích phân Gauss:
 $$ \int_{-\infty}^{\infty} e^{-\alpha q^2 + iq\xi}\,\mathrm{d}q = \sqrt{\frac{\pi}{\alpha}}\;e^{-\xi^2/(4\alpha)}. $$
-Kết quả quen thuộc này vẫn đúng khi $\alpha$ là số phức, miễn là phần thực của $\alpha$ dương, như ở đây. Thừa số phía trước trở thành $(w_0/(2\sqrt{\pi}))\sqrt{4\pi/(w_0^2 + 2i\omega''t)}$, nên
-$$ y = \mathrm{Re}\left[e^{i(k_0x - \omega(k_0)t)}\,\frac{w_0}{\sqrt{w_0^2 + 2i\omega''t}}\,\exp\left(-\frac{\xi^2}{w_0^2 + 2i\omega''t}\right)\right]. $$
+Kết quả quen thuộc này vẫn đúng khi $\alpha$ là số phức, miễn là phần thực của $\alpha$ dương, như ở đây. Thừa số phía trước trở thành $(y_0w_0/(2\sqrt{\pi}))\sqrt{4\pi/(w_0^2 + 2i\omega''t)}$, nên
+$$ y = \mathrm{Re}\left[e^{i(k_0x - \omega(k_0)t)}\,\frac{y_0w_0}{\sqrt{w_0^2 + 2i\omega''t}}\,\exp\left(-\frac{\xi^2}{w_0^2 + 2i\omega''t}\right)\right]. $$
 Tại $t = 0$ biểu thức này là @eq:dsp-gauss-packet, điều đó kiểm tra lại các biên độ ở @eq:dsp-gauss-spectrum. Đường bao là độ lớn của số phức trong ngoặc. Độ lớn của $e^{z}$ là $e^{\mathrm{Re}\,z}$, và
 $$ \mathrm{Re}\,\frac{1}{w_0^2 + 2i\omega''t} = \frac{w_0^2}{w_0^4 + 4\omega''^2t^2}. $$
 Vậy đường bao là một hàm Gauss $e^{-\xi^2/w^2}$ với
 $$ w^2 = \frac{w_0^4 + 4\omega''^2t^2}{w_0^2}, \qquad\text{that is}\qquad w(t) = w_0\sqrt{1 + \left(\frac{t}{t_\mathrm{s}}\right)^2}, \quad t_\mathrm{s} = \frac{w_0^2}{2|\omega''|}. $$ {#eq:dsp-packet-width}
-Độ lớn của $w_0^2 + 2i\omega''t$ là $\sqrt{w_0^4 + 4\omega''^2t^2} = w_0w$, nên độ cao của đường bao tại tâm là $w_0/\sqrt{w_0w} = \sqrt{w_0/w}$.
+Độ lớn của $w_0^2 + 2i\omega''t$ là $\sqrt{w_0^4 + 4\omega''^2t^2} = w_0w$, nên độ cao của đường bao tại tâm là $y_0w_0/\sqrt{w_0w} = y_0\sqrt{w_0/w}$.
 :::
 
 Hãy đọc @eq:dsp-packet-width.

@@ -806,6 +806,66 @@ symbols:
     meaning: length of a pendulum
     concept: ""
     volume: M2/04-coupled-oscillators
+  # M2 Oscillations and Waves, chapter 12
+  - latex: d
+    macro: ""
+    meaning: distance between two sources or two slits; spacing of an array
+    concept: "interference"
+    volume: M2/12-interference
+    local: false
+  - latex: \Delta
+    macro: ""
+    meaning: path difference r_2 - r_1 of two waves
+    concept: "path-difference"
+    volume: M2/12-interference
+    local: false
+  - latex: \theta
+    macro: ""
+    meaning: angle of a direction from the perpendicular bisector of the sources
+    concept: ""
+    volume: M2/12-interference
+    local: true
+  - latex: \phi
+    macro: ""
+    meaning: phase difference of two waves at a point, or phase step of an array; not the phase constant \varphi
+    concept: "interference"
+    volume: M2/12-interference
+    local: true
+  - latex: I_1
+    macro: ""
+    meaning: intensity of one source by itself at the point
+    concept: ""
+    volume: M2/12-interference
+    local: true
+  - latex: N
+    macro: ""
+    meaning: number of sources of an array; N was the number of masses of a chain in Chapter 5
+    concept: "phased-array"
+    volume: M2/12-interference
+    local: true
+  - latex: a
+    macro: ""
+    meaning: width of a gap; a was the spacing of a chain in Chapter 5
+    concept: "diffraction"
+    volume: M2/12-interference
+    local: true
+  - latex: \phi_0
+    macro: ""
+    meaning: phase step that steers an array
+    concept: "phased-array"
+    volume: M2/12-interference
+    local: true
+  - latex: \theta_0
+    macro: ""
+    meaning: angle of the beam of a steered array
+    concept: "phased-array"
+    volume: M2/12-interference
+    local: true
+  - latex: \Phi
+    macro: ""
+    meaning: phase difference across a whole gap, k a sin(theta); not the gravitational potential of M1
+    concept: "diffraction"
+    volume: M2/12-interference
     local: true
   - latex: u_1, u_2
     macro: ""

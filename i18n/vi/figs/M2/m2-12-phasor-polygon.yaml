@@ -1,0 +1,4 @@
+# The labels of figs/M2/m2-12-phasor-polygon.py in Vietnamese.
+'sum': 'tổng'
+'sum = 0': 'tổng = 0'
+'Three panels of five equal arrows placed head to tail, with the sum in red from the tail of the first to the head of the last. Left, for a phase step of zero: the five arrows lie on one straight line and the sum is five arrows long. Middle, for a step of 36 degrees: the chain bends round half a circle and the sum is its diameter, about 3.2 arrows long. Right, for a step of 72 degrees: the chain closes into a regular pentagon and the sum is zero.': 'Ba hình, mỗi hình gồm năm mũi tên bằng nhau đặt nối đuôi nhau, với tổng màu đỏ đi từ đuôi mũi tên đầu tới đầu mũi tên cuối. Bên trái, với bước pha bằng không: năm mũi tên nằm trên một đường thẳng và tổng dài bằng năm mũi tên. Ở giữa, với bước 36 độ: chuỗi mũi tên uốn theo nửa đường tròn và tổng là đường kính của nó, dài khoảng 3,2 mũi tên. Bên phải, với bước 72 độ: chuỗi khép lại thành một ngũ giác đều và tổng bằng không.'

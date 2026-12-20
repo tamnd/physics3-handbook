@@ -1270,6 +1270,58 @@
   dim: L^-1
   unit: 1/m
   home: M2/04-coupled-oscillators
+# Chapter 12, Superposition and interference
+- symbol: d
+  name: distance between two sources or two slits
+  dim: L
+  unit: m
+  home: M2/12-interference
+- symbol: \Delta
+  name: path difference of two waves, r_2 - r_1
+  dim: L
+  unit: m
+  home: M2/12-interference
+- symbol: \theta
+  name: angle of a direction from the perpendicular bisector of the sources
+  dim: 1
+  unit: rad
+  home: M2/12-interference
+- symbol: \phi
+  name: phase difference of two waves at a point; phase step of an array
+  dim: 1
+  unit: rad
+  home: M2/12-interference
+- symbol: I_1
+  name: intensity of one source by itself
+  dim: M T^-3
+  unit: W/m^2
+  home: M2/12-interference
+- symbol: N
+  name: number of sources of an array
+  dim: 1
+  unit: 1
+  home: M2/12-interference
+- symbol: a
+  name: width of a gap
+  dim: L
+  unit: m
+  home: M2/12-interference
+- symbol: \phi_0
+  name: phase step that steers an array
+  dim: 1
+  unit: rad
+  home: M2/12-interference
+- symbol: \theta_0
+  name: angle of the beam of a steered array
+  dim: 1
+  unit: rad
+  home: M2/12-interference
+- symbol: \Phi
+  name: phase difference across a whole gap, k a sin(theta)
+  dim: 1
+  unit: rad
+  home: M2/12-interference
+
 
 # E1 Electricity and Magnetism
 

@@ -1069,6 +1069,46 @@ entries:
     home: M2
     source: university textbooks
     note: the place of the near crossing is chỗ giao cắt; giả giao cắt is also in use
+  # M2, chapter 12
+  - en: interference
+    vi: giao thoa
+    home: M2
+    source: GDPT 2018
+  - en: path difference
+    vi: hiệu đường đi
+    home: M2
+    source: GDPT 2018
+  - en: constructive interference
+    vi: giao thoa tăng cường
+    home: M2
+    source: university textbooks
+    note: the school books speak of the points of a cực đại giao thoa
+  - en: destructive interference
+    vi: giao thoa triệt tiêu
+    home: M2
+    source: university textbooks
+    note: the school books speak of the points of a cực tiểu giao thoa
+  - en: coherence
+    vi: tính kết hợp
+    home: M2
+    source: university textbooks
+  - en: coherent sources
+    vi: nguồn kết hợp
+    home: M2
+    source: GDPT 2018
+  - en: phased array
+    vi: mảng pha
+    home: M2
+    source: university textbooks
+    note: an antenna of this kind is an ăng ten mảng pha
+  - en: "Huygens' principle"
+    vi: nguyên lí Huygens
+    home: M2
+    source: university textbooks
+  - en: diffraction
+    vi: nhiễu xạ
+    home: M2
+    source: GDPT 2018
   # E1
   - en: electric charge
     vi: điện tích
