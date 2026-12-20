@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/M2-oscillations-and-waves/01-harmonic-oscillator/solutions.md
-source_hash: "4840893f"
+source_hash: "3e5b64ef"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
@@ -71,11 +71,11 @@ Theo @eq:sho-sag, $T = 2\pi\sqrt{(\qty{0.12}{m})/\const{g}} = \qty{0.695}{s}$. K
 :::
 
 ::: answer exr:sho-start
-$A = \qty{5.15}{cm}$, $\varphi = \qty{1.97}{rad}$ ($112{,}9^\circ$), và $x = A$ lần đầu tại $t = \qty{0.311}{s}$.
+$A = \qty{5.15}{cm}$ và $\varphi = \qty{1.97}{rad}$ ($112{,}9^\circ$). Khối ở $x = -A$ \qty{0.185}{s} trước $t = 0$, và đi qua $x = 0$ tại $t = \qty{0.063}{s}$. Tốc độ lớn nhất của nó là \qty{0.326}{m/s}.
 :::
 
 ::: solution exr:sho-start
-$\omega_0 = \sqrt{(\qty{8.0}{N/m})/(\qty{0.20}{kg})} = \qty{6.32}{rad/s}$. Khi đó $C = x_0 = \qty{-2.0}{cm}$ và $S = v_0/\omega_0 = \qty{4.74}{cm}$. Theo @eq:sho-initial, $A = \sqrt{(\qty{2.0}{cm})^2 + (\qty{4.74}{cm})^2} = \qty{5.15}{cm}$. Ở đây $C < 0$ và $S > 0$, nên $\varphi$ nằm giữa $\pi/2$ và $\pi$: $\cos\varphi = -2{,}0/5{,}15$ cho $\varphi = \qty{1.97}{rad}$. Khối ở $x = A$ tại $t = \varphi/\omega_0 = \qty{0.311}{s}$. Năng lượng lúc đầu là $\tfrac12 kx_0^2 + \tfrac12 mv_0^2 = \qty{0.0016}{J} + \qty{0.0090}{J} = \qty{0.0106}{J}$, và $\tfrac12 kA^2 = \tfrac12(\qty{8.0}{N/m})(\qty{0.0515}{m})^2 = \qty{0.0106}{J}$.
+$\omega_0 = \sqrt{(\qty{8.0}{N/m})/(\qty{0.20}{kg})} = \qty{6.32}{rad/s}$. Khi đó $C = x_0 = \qty{-2.0}{cm}$ và $S = v_0/\omega_0 = \qty{4.74}{cm}$. Theo @eq:sho-initial, $A = \sqrt{(\qty{2.0}{cm})^2 + (\qty{4.74}{cm})^2} = \qty{5.15}{cm}$. Ở đây $C < 0$ và $S > 0$, nên $\varphi$ nằm giữa $\pi/2$ và $\pi$: $\cos\varphi = -2{,}0/5{,}15$ cho $\varphi = \qty{1.97}{rad}$. Pha của chuyển động là $\omega_0 t - \varphi$, và nó tăng theo thời gian. Khối ở $x = -A$ khi pha bằng $-\pi$, tại $t = (\varphi - \pi)/\omega_0 = (1{,}97 - 3{,}14)/(\qty{6.32}{rad/s}) = \qty{-0.185}{s}$, tức là \qty{0.185}{s} trước $t = 0$. Khối đi qua $x = 0$ theo chiều $+x$ khi pha bằng $-\pi/2$, tại $t = (1{,}97 - 1{,}57)/(\qty{6.32}{rad/s}) = \qty{0.063}{s}$. Tốc độ lớn nhất là $A\omega_0 = \qty{0.326}{m/s}$ tại $x = 0$, tính từ $A$ và $\omega_0$ với thêm một chữ số. Năng lượng lúc đầu là $\tfrac12 kx_0^2 + \tfrac12 mv_0^2 = \qty{0.0016}{J} + \qty{0.0090}{J} = \qty{0.0106}{J}$. Ở vị trí giữa, toàn bộ năng lượng là động năng: $\tfrac12 m v_\mathrm{max}^2 = \tfrac12(\qty{0.20}{kg})(\qty{0.326}{m/s})^2 = \qty{0.0106}{J}$.
 :::
 
 ::: answer exr:sho-energy-share
@@ -151,11 +151,11 @@ Khối nổi với phần $600/1000$ chiều cao của nó ở dưới nước, 
 :::
 
 ::: answer exr:sho-space-scale
-Cái ghế có khối lượng \qty{12.4}{kg} và nhà du hành \qty{65.2}{kg}.
+Cái ghế có khối lượng \qty{12.4}{kg} và nhà du hành \qty{65.3}{kg}.
 :::
 
 ::: solution exr:sho-space-scale
-Từ $T = 2\pi\sqrt{m/k}$ ta có $m = kT^2/(4\pi^2)$. Cái ghế trống có $m = (\qty{606}{N/m})(\qty{0.90}{s})^2/(4\pi^2) = \qty{12.4}{kg}$. Khi có nhà du hành, $(\qty{606}{N/m})(\qty{2.25}{s})^2/(4\pi^2) = \qty{77.7}{kg}$, nên cô có khối lượng \qty{65.2}{kg}. Phương pháp này đo quán tính, không đo trọng lượng, nên nó dùng được khi không có trọng lực. Nếu cô dịch chuyển so với ghế, cơ thể cô là một khối lượng thứ hai gắn vào một lò xo thứ hai, các phần mềm của cơ thể. Khi đó chuyển động không còn là một dao động với một chu kì, và khối lượng mà công thức cho là sai.
+Từ $T = 2\pi\sqrt{m/k}$ ta có $m = kT^2/(4\pi^2)$. Cái ghế trống có $m = (\qty{606}{N/m})(\qty{0.90}{s})^2/(4\pi^2) = \qty{12.4}{kg}$. Khi có nhà du hành, $(\qty{606}{N/m})(\qty{2.25}{s})^2/(4\pi^2) = \qty{77.7}{kg}$, nên cô có khối lượng \qty{65.3}{kg}. Phương pháp này đo quán tính, không đo trọng lượng, nên nó dùng được khi không có trọng lực. Nếu cô dịch chuyển so với ghế, cơ thể cô là một khối lượng thứ hai gắn vào một lò xo thứ hai, các phần mềm của cơ thể. Khi đó chuyển động không còn là một dao động với một chu kì, và khối lượng mà công thức cho là sai.
 :::
 
 ::: answer exr:sho-isotope

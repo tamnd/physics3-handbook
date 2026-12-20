@@ -33,12 +33,12 @@ def tunnel(c):
     c.segment(o, (-R * math.cos(math.radians(40)), R * math.sin(math.radians(40))), color="ink", width=style.CTRL)
     c.label((-0.5 * R * math.cos(math.radians(40)), 0.5 * R * math.sin(math.radians(40))), "R", pos="above right")
     c.segment(o, p, color="muted", width=style.CTRL, dash="dashed")
-    c.label((S / 2, -B / 2), "r", pos="below left", gap=2)
+    c.label((0.3 * S, -0.3 * B), "r", pos="above right", gap=2)
     c.segment(o, m, color="muted", width=style.CONSTR, dash="dotted")
     c.segment((0, -B - 0.2), (S, -B - 0.2), color="ink", width=style.CTRL, arrow="<->")
     c.label((S / 2, -B - 0.2), "s", pos="below", gap=2)
     ph.ball(c, p, r=0.07, fill="ink", k=0.86)
-    k = 0.75
+    k = 0.45
     v = (-S * k, B * k)
     ph.force(c, p, v, None, kind="weight")
     ph.components(c, p, v, labels=(None, None), axis=0, color=ph.FORCES["weight"])

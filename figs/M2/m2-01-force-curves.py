@@ -20,7 +20,7 @@ ALT = ("A graph of the restoring force, divided by its slope at zero, against th
 @figure("m2-01-force-curves", size=(FULL, 2.6), alt=ALT)
 def force_curves(c):
     f = ph.Frame(c, (-XM, XM), (-2.2, 2.2), box=(0, 0, 6.4, 3.4))
-    f.axes("x", "F/k", xticks=[-1.5, -1, -0.5, 0, 0.5, 1, 1.5], yticks=[-2, -1, 0, 1, 2], xat=0, yat=0)
+    f.axes("x", "F/k", xticks=[-1.5, -1, -0.5, 0.5, 1, 1.5], yticks=[-2, -1, 1, 2], xat=0, yat=0)
     f.curve(lambda x: -x, -XM, XM, color="muted", width=style.CTRL, dash="dashed")
     f.curve(lambda x: -x, -1.2, 1.2, color="series1")
     f.curve(lambda x: -(x + 0.4 * x ** 3), -1.25, 1.25, color="series2", dash="dashed")

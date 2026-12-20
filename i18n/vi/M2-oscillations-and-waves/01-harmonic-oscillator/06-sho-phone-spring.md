@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: điện thoại trên một lò xo"
 source: content/M2-oscillations-and-waves/01-harmonic-oscillator/06-sho-phone-spring.md
-source_hash: "9429db0c"
+source_hash: "48215a00"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
@@ -71,7 +71,7 @@ Hai sai số chuẩn cho $k = (24{,}13 \pm 0{,}27)$ N/m và $m_\mathrm{eff} = (1
 Số đọc mô phỏng của bài thực hành, không phải một phép đo. (a) Bình phương chu kì theo khối lượng treo, với đường thẳng khớp nhất, kéo dài về đến điểm nó gặp trục khối lượng. (b) Các phần dư, hiệu giữa các điểm và đường thẳng, với cùng các thanh sai số.
 :::
 
-Một đường thẳng có thể khớp tốt với sáu điểm mà vẫn là một mô hình sai. Các [phần dư]{.idx key="phần dư"} trong @fig:sho-lab-fit (b) kiểm tra điều này. Chúng nằm ở cả hai phía của số không, không theo quy luật nào, và phần dư lớn nhất khoảng hai lần thanh sai số của nó. Nếu lò xo cứng hơn hoặc mềm hơn khi giãn ra, các phần dư sẽ tạo thành một đường cong: âm ở hai đầu và dương ở giữa, hoặc ngược lại. Phần thứ hai của bài thực hành cho thấy một đường cong như vậy ở dạng rõ rệt nhất.
+Một đường thẳng có thể khớp tốt với sáu điểm mà vẫn là một mô hình sai. Các [phần dư]{.idx key="phần dư"} trong @fig:sho-lab-fit (b) kiểm tra điều này. Chúng nằm ở cả hai phía của số không, không theo quy luật nào, và phần dư lớn nhất khoảng 1,6 lần thanh sai số của nó. Nếu lò xo cứng hơn hoặc mềm hơn khi giãn ra, các phần dư sẽ tạo thành một đường cong: âm ở hai đầu và dương ở giữa, hoặc ngược lại. Phần thứ hai của bài thực hành cho thấy một đường cong như vậy ở dạng rõ rệt nhất.
 
 ## Tĩnh và động
 

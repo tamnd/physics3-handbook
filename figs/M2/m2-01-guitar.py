@@ -36,6 +36,6 @@ def guitar(c):
         d = (s * math.cos(TH), -math.sin(TH))
         ph.force(c, m, (F * d[0], F * d[1]), "F_\\mathrm{T}", kind="tension", pos="above" if s < 0 else "above")
         c.arrow(m, (m[0] + F * d[0], m[1]), color="series4", width=style.CTRL, dash="dashed")
-    c.arrow((m[0] + 0.12, m[1]), (m[0] + 0.12, m[1] - 2 * F * math.sin(TH)), color="series4", width=style.VECTOR,
-            label="2F_\\mathrm{T}\\sin\\theta", pos="right")
+    c.arrow((m[0] + 0.12, m[1]), (m[0] + 0.12, m[1] - 2 * F * math.sin(TH)), color="series4", width=style.VECTOR)
+    c.label((m[0] + 0.12, m[1] - F * math.sin(TH)), "2F_\\mathrm{T}\\sin\\theta", pos="right", color="series4", gap=3)
     ph.dimension(c, (0, -0.55), (L, -0.55), "L")

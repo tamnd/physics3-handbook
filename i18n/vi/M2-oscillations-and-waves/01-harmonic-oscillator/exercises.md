@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/M2-oscillations-and-waves/01-harmonic-oscillator/exercises.md
-source_hash: "ce815254"
+source_hash: "1c74cd24"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Một em bé đứng yên trên một tấm bạt nhún, tấm bạt võng xuố
 :::
 
 ::: exercise exr:sho-start {level=1 kind=computation}
-Một khối \qty{0.20}{kg} gắn vào một lò xo có $k = \qty{8.0}{N/m}$ ở $x_0 = \qty{-2.0}{cm}$ tại $t = 0$ và chuyển động với $v_0 = \qty{0.30}{m/s}$ về phía $+x$. Tìm biên độ, pha ban đầu và thời điểm đầu tiên khối ở $x = A$. Kiểm tra biên độ bằng năng lượng.
+Một khối \qty{0.20}{kg} gắn vào một lò xo có $k = \qty{8.0}{N/m}$ đi qua $x_0 = \qty{-2.0}{cm}$ tại $t = 0$, chuyển động về phía $+x$ với $v_0 = \qty{0.30}{m/s}$. Tìm biên độ và pha ban đầu. Trước $t = 0$ bao lâu thì khối ở điểm quay lui $x = -A$? Khi nào khối đi qua vị trí giữa $x = 0$ lần đầu? Tìm tốc độ lớn nhất của khối, và kiểm tra nó bằng năng lượng.
 :::
 
 ::: exercise exr:sho-energy-share {level=1 kind=computation}

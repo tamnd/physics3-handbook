@@ -67,7 +67,7 @@ The two standard errors give $k = (24.13 \pm 0.27)$ N/m and $m_\mathrm{eff} = (1
 Simulated readings of the lab, not a measurement. (a) The square of the period against the hanging mass, with the straight line that fits best, drawn back to the point where it meets the mass axis. (b) The residuals, the differences between the points and the line, with the same error bars.
 :::
 
-A straight line can fit six points well and still be the wrong model. The [residuals]{.idx key="residual"} in @fig:sho-lab-fit (b) test this. They lie on both sides of zero with no pattern, and the largest is about twice its error bar. If the spring got stiffer or softer as it stretched, the residuals would make a curve: negative at the two ends and positive in the middle, or the reverse. The second part of the lab shows such a curve in its extreme form.
+A straight line can fit six points well and still be the wrong model. The [residuals]{.idx key="residual"} in @fig:sho-lab-fit (b) test this. They lie on both sides of zero with no pattern, and the largest is about 1.6 times its error bar. If the spring got stiffer or softer as it stretched, the residuals would make a curve: negative at the two ends and positive in the middle, or the reverse. The second part of the lab shows such a curve in its extreme form.
 
 ## Static and dynamic
 

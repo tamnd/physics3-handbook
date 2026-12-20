@@ -2,8 +2,8 @@
 
 (a) T^2 against the hanging mass m, with error bars of 2 T sigma_T (sigma_T = 2 ms), and the straight line that fits
 best (equal weights): slope 1.636 s^2/kg, intercept 0.0275 s^2. The line is drawn back to T^2 = 0, which it meets at
-m = -m_eff = -16.8 g, from @eq:sho-lab-line. (b) The residuals, T^2 minus the line, in ms^2 (1 ms^2 = 0.001 s^2),
-with the same error bars. They scatter on both sides of zero with no trend, and none is more than about twice its
+m = -m_eff = -16.8 g, from @eq:sho-lab-line. (b) The residuals, T^2 minus the line, in units of 10^-3 s^2,
+with the same error bars. They scatter on both sides of zero with no trend, and the largest is about 1.6 times its
 error bar.
 """
 
@@ -19,7 +19,7 @@ ALT = ("Simulated readings, not a measurement. (a) A graph of the square of the 
        "kilograms, from 0 to 0.5. Six points with short error bars lie close to a straight line that rises from "
        "about 0.36 at 0.2 kilograms to about 0.77 at 0.46 kilograms. The line is drawn back to the left until it "
        "meets the mass axis a little to the left of zero, at minus m eff. (b) A graph of the residuals in "
-       "millisecond squared, from minus 8 to 8, against the same masses. The six points with their error bars lie "
+       "units of 0.001 seconds squared, from minus 8 to 8, against the same masses. The six points with their error bars lie "
        "on both sides of the zero line, between about minus 4.5 and plus 5.5, with no pattern.")
 
 
@@ -35,7 +35,7 @@ def labfit(a, b):
     a.caption = "the period squared"
 
     g = ph.Frame(b, (0.15, 0.5), (-8, 8), box=(0, 0, 3.0, 2.1))
-    g.axes("m", "T^2 - \\text{line}", "kg", "ms^2", xticks=[0.2, 0.3, 0.4, 0.5], yticks=[-8, -4, 0, 4, 8],
+    g.axes("m", "T^2 - \\text{line}", "kg", "10^{-3}\\,s^2", xticks=[0.2, 0.3, 0.4, 0.5], yticks=[-8, -4, 0, 4, 8],
            xat=-8, grid=False)
     b.segment(g(0.15, 0), g(0.5, 0), color="accent", width=style.CTRL)
     g.errorbars(M, RES * 1000, yerr=SIG_T2 * 1000)

@@ -47,7 +47,7 @@ $$ \langle\cos^2(\omega_0 t - \varphi)\rangle = \langle\sin^2(\omega_0 t - \varp
 
 So the mean kinetic energy equals the mean potential energy, and each is half the total:
 $$ \langle K \rangle = \langle U \rangle = \tfrac12 E = \tfrac14 kA^2 . $$ {#eq:sho-mean-energy}
-Thermal physics uses this result for the atoms of a solid, where each atom is a small oscillator. It is a property of the parabola. For a well with $U \propto x^4$, a body spends more time near the steep walls, and the same kind of calculation gives $\langle K \rangle = 2\langle U \rangle$. The equal shares of @eq:sho-mean-energy are one more mark of a linear force.
+Thermal physics uses this result for the atoms of a solid, where each atom is a small oscillator. It is a property of the parabola. For a well with $U \propto x^4$, the bottom is flat and the walls are steep, so a body spends most of its time where $U$ is small. The same kind of calculation gives $\langle K \rangle = 2\langle U \rangle$. The equal shares of @eq:sho-mean-energy are one more mark of a linear force.
 
 ## The energy diagram
 
@@ -68,7 +68,7 @@ This is a linear restoring force with $k = 4F_\mathrm{T}/L = 4 \times (\qty{101}
 :::
 
 ::: figure fig:sho-guitar {fig=m2-01-guitar width=0.9}
-A string with fixed ends, pulled at its middle by $y$ to the side. The two halves pull on the middle with the tension along each half; their parts along the string cancel, and their parts across it add. The sideways scale is stretched for clarity.
+A string with fixed ends, pulled at its middle by $y$ to the side. The two halves pull on the middle with the tension along each half; their parts along the line between the ends cancel, and their parts across that line add. The sideways scale is stretched for clarity.
 :::
 
 ::: check chk:sho-energy

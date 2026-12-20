@@ -38,7 +38,7 @@ $$ \dot{x} = \operatorname{Re}\left(i\omega_0\tilde{x}\,e^{i\omega_0 t}\right) ,
 Each time derivative multiplies the complex amplitude by $i\omega_0$. In the plane, multiplying by $i\omega_0$ stretches the arrow by $\omega_0$ and turns it by a quarter turn. So the velocity arrow is a quarter turn ahead of the position arrow, and the acceleration arrow is half a turn ahead, pointing the other way (@fig:sho-complex-derivs). This is the phase quadrature of @fig:sho-xva, in one picture.
 
 ::: figure fig:sho-complex-derivs {fig=m2-01-complex-derivs width=0.75}
-The complex amplitudes of the position, the velocity and the acceleration, drawn for $\omega_0 = 1.5$ in units of the time. Each derivative stretches the arrow by $\omega_0$ and turns it by a quarter turn counterclockwise. All three arrows turn together at $\omega_0$, and the shadows on the real axis are $x$, $\dot{x}$ and $\ddot{x}$.
+The complex amplitudes of the position, the velocity and the acceleration, drawn for $\omega_0 = 1.5$ per unit of time. Each derivative stretches the arrow by $\omega_0$ and turns it by a quarter turn counterclockwise. All three arrows turn together at $\omega_0$, and the shadows on the real axis are $x$, $\dot{x}$ and $\ddot{x}$.
 :::
 
 Now put the trial $x = \operatorname{Re}(\tilde{x}e^{i\omega t})$ with an unknown $\omega$ into $\ddot{x} = -\omega_0^2 x$. The two sides are the real parts of $-\omega^2\tilde{x}e^{i\omega t}$ and of $-\omega_0^2\tilde{x}e^{i\omega t}$. They agree at all times when $\omega^2 = \omega_0^2$, for every $\tilde{x}$. The differential equation has become one line of algebra. With damping (Chapter 2) and a drive (Chapter 3), the same step gives the answer in a few lines, where the real form takes a page.

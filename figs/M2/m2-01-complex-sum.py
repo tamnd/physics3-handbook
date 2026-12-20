@@ -44,7 +44,8 @@ def csum(a, b):
 
     f = ph.Frame(b, (0, 2 * math.pi), (-5.4, 5.4), box=(0, 0, 4.8, 2.6))
     f.axes("\\omega t", "x", xticks=[0, math.pi / 2, math.pi, 3 * math.pi / 2, 2 * math.pi],
-           xticklabels=["0", "\\pi/2", "\\pi", "3\\pi/2", "2\\pi"], yticks=[-5, -3, 0, 3, 5], xat=0)
+           xticklabels=["0", "\\pi/2", "\\pi", "3\\pi/2", "2\\pi"], yticks=[-5, -3, 0, 3, 5], xat=-5.4)
+    b.segment(f(0, 0), f(2 * math.pi, 0), color="muted", width=style.CTRL)
     f.curve(lambda u: 3 * math.cos(u), 0, 2 * math.pi, color="series1", width=style.VECTOR)
     f.curve(lambda u: 4 * math.sin(u), 0, 2 * math.pi, color="series2", width=style.VECTOR, dash=DASH["series2"])
     f.curve(lambda u: A * math.cos(u - PHI), 0, 2 * math.pi, color="series3", dash=DASH["series3"])

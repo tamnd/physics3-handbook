@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="198.16pt" height="198.16pt" viewBox="0 0 198.16 198.16">
 <!-- figure m2-01-exr-tunnel from figs/M2/m2-01-exr-tunnel.py, function tunnel; fig:sho-exr-tunnel -->
-<metadata id="m3-figure">{"name": "m2-01-exr-tunnel", "source": "figs/M2/m2-01-exr-tunnel.py", "function": "tunnel", "labels": ["fig:sho-exr-tunnel"], "sha256": "2a59d56ae2c6ad1c3a8078cc4e0057681c885ecf27fb487018a083829143a3f0", "alt": "A circle for the Earth with its centre O and its radius R. A straight tunnel crosses it below the centre, along a chord. A small ball in the tunnel is at the distance s from the middle of the tunnel and at the distance r from O. An arrow from the ball points toward O, and dashed lines split it into a part along the tunnel, toward its middle, and a part across it."}</metadata>
+<metadata id="m3-figure">{"name": "m2-01-exr-tunnel", "source": "figs/M2/m2-01-exr-tunnel.py", "function": "tunnel", "labels": ["fig:sho-exr-tunnel"], "sha256": "aa2f5967690daf6666b3c0316cdb9a1e38c3c9bd8d13826472f68a91ea68e832", "alt": "A circle for the Earth with its centre O and its radius R. A straight tunnel crosses it below the centre, along a chord. A small ball in the tunnel is at the distance s from the middle of the tunnel and at the distance r from O. An arrow from the ball points toward O, and dashed lines split it into a part along the tunnel, toward its middle, and a part across it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -36,14 +36,14 @@
 <path fill="#1f2328" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 3.4 0 L 0.82 0.94 L 1.68 0 L 0.82 -0.94 Z M 3.4 0 " transform="matrix(-0.996, 0, 0, 0.996, 102.782, 154.099)"/>
 <path fill="#1f2328" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 3.4 0 L 0.83 0.94 L 1.68 0 L 0.83 -0.94 Z M 3.4 0 " transform="matrix(0.996, 0, 0, -0.996, 140.361, 154.099)"/>
 <path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 165.69 -137.28 C 165.69 -134.42 163.37 -132.1 160.5 -132.1 C 157.63 -132.1 155.31 -134.42 155.31 -137.28 C 155.31 -140.15 157.63 -142.47 160.5 -142.47 C 163.37 -142.47 165.69 -140.15 165.69 -137.28 Z M 165.69 -137.28 " transform="matrix(0.996, 0, 0, -0.996, -15.345, 2.604)"/>
-<path fill="none" stroke-width="1.096" stroke="#1d4ed8" stroke-miterlimit="10" d="M 160.5 -137.28 L 128.35 -108.78 " transform="matrix(0.996, 0, 0, -0.996, -15.345, 2.604)"/>
-<path fill="#1d4ed8" stroke-width="0.889" stroke="#1d4ed8" stroke-miterlimit="10" d="M 3.96 0 L 1.47 0.91 L 2.31 0 L 1.47 -0.91 Z M 3.96 0 " transform="matrix(-0.745, -0.661, -0.661, 0.745, 114.023, 112.305)"/>
-<path fill="none" stroke-width="0.797" stroke="#1d4ed8" stroke-miterlimit="10" d="M 160.5 -137.28 L 128.81 -137.28 " transform="matrix(0.996, 0, 0, -0.996, -15.345, 2.604)"/>
-<path fill="#1d4ed8" stroke-width="0.794" stroke="#1d4ed8" stroke-miterlimit="10" d="M 3.53 0 L 1.32 0.81 L 2.06 0 L 1.32 -0.81 Z M 3.53 0 " transform="matrix(-0.996, 0, 0, 0.996, 114.78, 139.308)"/>
-<path fill="none" stroke-width="0.797" stroke="#1d4ed8" stroke-miterlimit="10" d="M 160.5 -137.28 L 160.5 -109.51 " transform="matrix(0.996, 0, 0, -0.996, -15.345, 2.604)"/>
-<path fill="#1d4ed8" stroke-width="0.794" stroke="#1d4ed8" stroke-miterlimit="10" d="M 3.53 0 L 1.32 0.81 L 2.06 0 L 1.32 -0.81 Z M 3.53 0 " transform="matrix(0, -0.996, -0.996, 0, 144.478, 113.506)"/>
-<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 125.97 -137.28 L 125.97 -106.67 " transform="matrix(0.996, 0, 0, -0.996, -15.345, 2.604)"/>
-<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 160.5 -106.67 L 125.97 -106.67 " transform="matrix(0.996, 0, 0, -0.996, -15.345, 2.604)"/>
+<path fill="none" stroke-width="1.096" stroke="#1d4ed8" stroke-miterlimit="10" d="M 160.5 -137.28 L 142.16 -121.02 " transform="matrix(0.996, 0, 0, -0.996, -15.345, 2.604)"/>
+<path fill="#1d4ed8" stroke-width="0.889" stroke="#1d4ed8" stroke-miterlimit="10" d="M 3.96 0 L 1.47 0.91 L 2.31 0 L 1.47 -0.91 Z M 3.96 0 " transform="matrix(-0.745, -0.66, -0.66, 0.745, 127.771, 124.498)"/>
+<path fill="none" stroke-width="0.797" stroke="#1d4ed8" stroke-miterlimit="10" d="M 160.5 -137.28 L 142.61 -137.28 " transform="matrix(0.996, 0, 0, -0.996, -15.345, 2.604)"/>
+<path fill="#1d4ed8" stroke-width="0.794" stroke="#1d4ed8" stroke-miterlimit="10" d="M 3.53 0 L 1.32 0.81 L 2.06 0 L 1.32 -0.81 Z M 3.53 0 " transform="matrix(-0.996, 0, 0, 0.996, 128.526, 139.308)"/>
+<path fill="none" stroke-width="0.797" stroke="#1d4ed8" stroke-miterlimit="10" d="M 160.5 -137.28 L 160.5 -121.75 " transform="matrix(0.996, 0, 0, -0.996, -15.345, 2.604)"/>
+<path fill="#1d4ed8" stroke-width="0.794" stroke="#1d4ed8" stroke-miterlimit="10" d="M 3.53 0 L 1.31 0.81 L 2.06 0 L 1.31 -0.81 Z M 3.53 0 " transform="matrix(0, -0.996, -0.996, 0, 144.478, 125.7)"/>
+<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 139.78 -137.28 L 139.78 -118.91 " transform="matrix(0.996, 0, 0, -0.996, -15.345, 2.604)"/>
+<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 160.5 -118.91 L 139.78 -118.91 " transform="matrix(0.996, 0, 0, -0.996, -15.345, 2.604)"/>
 <path fill="#1f2328" d="M 100.35 98.66 C 100.35 97.73 99.6 96.98 98.66 96.98 C 97.73 96.98 96.98 97.73 96.98 98.66 C 96.98 99.59 97.73 100.35 98.66 100.35 C 99.6 100.35 100.35 99.59 100.35 98.66 Z M 100.35 98.66 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="95.723" y="93.611"/>
@@ -52,7 +52,7 @@
 <use xlink:href="#glyph-0-1" x="65.096" y="64.481"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="115.095" y="126.002"/>
+<use xlink:href="#glyph-0-2" x="115.481" y="107.697"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="119.959" y="161.682"/>
