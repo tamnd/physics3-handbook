@@ -152,6 +152,18 @@ mean power that a drive gives to an oscillator: công suất trung bình mà l�
 mean power of a drive at the natural frequency: công suất trung bình của lực cưỡng bức tại tần số riêng
 half-power points of a resonance: các điểm nửa công suất của một cộng hưởng
 full width of a resonance at half power: độ rộng toàn phần của một cộng hưởng ở nửa công suất
+amplitude of the motion of the ground: biên độ chuyển động của mặt đất
+amplitude of the mass of a seismometer relative to its case: biên độ của vật nặng trong máy đo địa chấn so với vỏ
+transmissibility of a mount: hệ số truyền của một giá đỡ
+modal mass of a structure: khối lượng mode của một công trình
+stiffness of a structure: độ cứng của một công trình
+mass of a tuned mass damper: khối lượng của bộ giảm chấn khối lượng điều hưởng
+stiffness of the spring of a tuned mass damper: độ cứng của lò xo của bộ giảm chấn khối lượng điều hưởng
+drag constant of the dashpot of a tuned mass damper: hệ số cản của bộ giảm chấn nhớt của bộ giảm chấn khối lượng điều hưởng
+ratio of the mass of a damper to the modal mass: tỉ số giữa khối lượng của bộ giảm chấn và khối lượng mode
+sideways drag constant that a walker gives a swaying deck: hệ số cản ngang mà một người đi bộ tạo cho mặt cầu đang đung đưa
+number of walkers that makes a deck sway: số người đi bộ làm mặt cầu đung đưa
+effective damping rate of a mode with a load: hệ số tắt dần hiệu dụng của một mode có tải
 wave number: số sóng
 wavelength: bước sóng
 mass per length of a string: khối lượng trên một đơn vị dài của sợi dây
