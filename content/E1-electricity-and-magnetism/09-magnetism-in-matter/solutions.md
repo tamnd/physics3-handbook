@@ -33,6 +33,19 @@ title: Solutions
 4. Neither. The force depends on $B\,\mathrm{d}B/\mathrm{d}z$, which does not depend on the sign of $\mathbf{B}$. The body moves out of the strong field near either pole.
 :::
 
+::: answer chk:mmt-ferro
+1. Above its Curie temperature, $\qty{627}{K}$.
+2. No: $B = B_\mathrm{r}$, the remanence, stays. Drive a reverse current through the coil, so that $H = -H_\mathrm{c}$, the coercivity, and then switch it off slowly. To remove the magnetization completely, take the iron round smaller and smaller loops with an alternating current that falls to zero.
+3. $g = \qty{0.10}{mm}$: by @eq:mmt-circuit the denominator $\ell/\mu_r + g$ doubles.
+4. Inside a magnet with no free current, $\mathbf{H}$ points against $\mathbf{M}$ (@fig:mmt-bhm). A soft material, with a small coercivity, would lose its magnetization to this reverse $H$. A hard material has a coercivity larger than the reverse $H$, so it keeps its magnetization.
+:::
+
+::: answer chk:mmt-lab
+1. The background, mostly the field of the Earth, adds to the reading with one face toward the phone and subtracts from the size of the reading with the other face. The mean of the two sizes removes most of the error of a background that you subtracted badly.
+2. Any two of these: the error in $z$, which is larger at short distances, because the place of the sensor is uncertain; near the magnet the field is not yet the dipole field (@fig:mmt-dipole-fall); at large distances the background, which changes as you move, is a large part of the reading.
+3. From $B = \mu_0 m/(2\pi z^3)$, $z^3 = \mu_0 m/(2\pi B) = \qty{1.6e-3}{m^3}$, so $z = \qty{11.7}{cm}$.
+:::
+
 ## Exercises
 
 ::: answer exr:mmt-coil-moment
@@ -103,4 +116,42 @@ As in @ex:mmt-frog, the volume cancels: $B\,|\mathrm{d}B/\mathrm{d}z| = \mu_0\rh
 
 ::: solution exr:mmt-two-state
 (a) $\mu_\mathrm{B} \times \qty{5}{T} = \qty{4.64e-23}{J}$. At $\qty{300}{K}$, $k_\mathrm{B}T = \qty{4.14e-21}{J}$, so $x = 0.0112$, and $\tanh x$ equals $x$ to four figures. At $\qty{2}{K}$, $k_\mathrm{B}T = \qty{2.76e-23}{J}$, so $x = 1.68$ and $\tanh x = 0.933$: 93 % of the moments point along the field, on average. (b) Curie's law gives $\langle m_z\rangle = mx$, which here is $1.68\,m$, more than the full moment. The true value is $0.933\,m$, so the law overstates it by $1.68/0.933 = 1.8$. (c) The line $x$ grows without limit; $\tanh x$ bends over and approaches 1, because no moment can point more than fully along the field. Once nearly all moments are lined up, a stronger field or a lower temperature adds almost nothing: the magnetization saturates at $nm$.
+:::
+
+::: answer exr:mmt-lab-moment
+(a) Yes: the ratio is 8.0, and $2^3 = 8$. (b) $m = \qty{0.40}{A.m^2}$. (c) $M = \qty{1.02e6}{A/m}$, $\mu_0 M = \qty{1.28}{T}$. (d) About 25 %.
+:::
+
+::: solution exr:mmt-lab-moment
+(a) Doubling $z$ should divide $B$ by $2^3 = 8$. The readings give $370/46 = 8.0$. (b) From @eq:mmt-dipole-axis, $m = 2\pi z^3 B/\mu_0 = 2\pi \times (\qty{0.060}{m})^3 \times \qty{3.70e-4}{T}/\mu_0 = \qty{0.40}{A.m^2}$. (c) The volume is $\qty{3.93e-7}{m^3}$ (@ex:mmt-ndfeb), so $M = m/V = \qty{1.02e6}{A/m}$ and $\mu_0 M = \qty{1.28}{T}$, close to the remanence of NdFeB. (d) $m$ is proportional to $z^3$, so a relative error of $\qty{5}{mm}/\qty{60}{mm} = 8$ % in $z$ gives about $3 \times 8 = 25$ % in $m$. The reading at $\qty{12}{cm}$ gives $m$ with half that error from $z$, but the background matters more there.
+:::
+
+::: answer exr:mmt-loop-area
+About 48 squares, so about $\qty{240}{J/m^3}$ per cycle; about $\qty{3}{W}$.
+:::
+
+::: solution exr:mmt-loop-area
+One square of the grid is $\qty{20}{A/m}$ wide and $\qty{0.25}{T}$ high, so its area is $\qty{20}{A/m} \times \qty{0.25}{T} = \qty{5}{J/m^3}$, since $\mathrm{T\,A/m} = \mathrm{J/m^3}$. The loop covers about 48 squares: it is about $\qty{80}{A/m}$ wide, 4 squares, and $\qty{3.0}{T}$ high, 12 squares, with its corners rounded. By @eq:mmt-loop-loss, its area is the energy that turns into heat per cycle: $W/V \approx 48 \times \qty{5}{J/m^3} = \qty{240}{J/m^3}$. The core has the volume $\qty{2.0}{kg}/\qty{7650}{kg/m^3} = \qty{2.61e-4}{m^3}$, so it loses $\qty{240}{J/m^3} \times \qty{2.61e-4}{m^3} = \qty{0.063}{J}$ per cycle, and at 50 cycles per second
+$$ P = 50 \times \qty{0.063}{J} = \qty{3.1}{W} . $$
+This is about $\qty{1.6}{W}$ for each kilogram. Your count can differ by a few squares; any answer from 2.8 to 3.4 W is good.
+:::
+
+::: answer exr:mmt-gap-design
+$g = \qty{0.35}{mm}$; $I = \qty{2.1}{A}$.
+:::
+
+::: solution exr:mmt-gap-design
+From @eq:mmt-circuit, $\ell/\mu_r + g = \mu_0 NI/B = \mu_0 \times \qty{200}{A}/\qty{0.50}{T} = \qty{5.03e-4}{m}$. With $\ell/\mu_r = \qty{1.5e-4}{m}$, $g = \qty{3.5e-4}{m} = \qty{0.35}{mm}$. With $g = \qty{2.0}{mm}$, $I = B(\ell/\mu_r + g)/(\mu_0 N) = \qty{0.50}{T} \times \qty{2.15e-3}{m}/(\mu_0 \times 400) = \qty{2.1}{A}$. Both answers keep $\mu_r = 2000$, which is reasonable at $\qty{0.5}{T}$, well below saturation.
+:::
+
+::: answer exr:mmt-ring-magnet
+$B = \mu_0 M\ell/(\ell + g)$ and $H = -Mg/(\ell + g)$. As the gap grows, $H$ in the magnet points against $M$ and its size grows toward $M$.
+:::
+
+::: hint exr:mmt-ring-magnet
+Write $H$ in the magnet as $B/\mu_0 - M$ and $H$ in the gap as $B/\mu_0$. With no free current, the line integral of $\mathbf{H}$ round the ring is zero.
+:::
+
+::: solution exr:mmt-ring-magnet
+In the magnet, @eq:mmt-h-field gives $H_\mathrm{m} = B/\mu_0 - M$; in the gap, $H_\mathrm{g} = B/\mu_0$. There is no free current, so Ampère's law for $\mathbf{H}$ round the ring gives $H_\mathrm{m}\ell + H_\mathrm{g}g = 0$, or $(B/\mu_0 - M)\ell + Bg/\mu_0 = 0$. So $B = \mu_0 M\ell/(\ell + g)$, and $H_\mathrm{m} = M\ell/(\ell + g) - M = -Mg/(\ell + g)$. With no gap, $H_\mathrm{m} = 0$ and $B = \mu_0 M$, as in a long rod. As the gap grows, the reverse $H$ in the magnet grows. A magnet whose coercivity is smaller than this $H$ loses its magnetization: this is why a soft magnet cannot be a permanent magnet with an open gap, and why horseshoe magnets of old steel were kept with an iron bar across their poles.
 :::

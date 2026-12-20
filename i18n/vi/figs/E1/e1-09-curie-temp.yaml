@@ -1,0 +1,11 @@
+# The labels of figs/E1/e1-09-curie-temp.py in Vietnamese.
+'paramagnet': 'thuận từ'
+'ferromagnet': 'sắt từ'
+'(a)~a model': '(a)~một mô hình'
+'cobalt': 'coban'
+'iron': 'sắt'
+'nickel': 'niken'
+'gadolinium': 'gadolini'
+'room temperature': 'nhiệt độ phòng'
+'(b)~four Curie temperatures': '(b)~bốn nhiệt độ Curie'
+'(a) The magnetization at saturation as a fraction of its value at zero temperature, against T over T C, from the mean-field model. It stays near 1 up to about half of T C, then falls steeply to zero at T C, and is zero above. (b) A temperature axis from 0 to 1500 kelvin with the Curie temperatures of gadolinium, 292, nickel, 627, iron, 1043, and cobalt, 1388, and room temperature, 293, marked.': '(a) Độ từ hoá bão hoà tính theo phần của giá trị ở nhiệt độ không, theo T chia T C, từ mô hình trường trung bình. Nó giữ gần 1 cho đến khoảng một nửa T C, rồi giảm dốc về không tại T C, và bằng không ở trên đó. (b) Một trục nhiệt độ từ 0 đến 1500 kelvin với các nhiệt độ Curie của gadolini, 292, niken, 627, sắt, 1043, và coban, 1388, và nhiệt độ phòng, 293, được đánh dấu.'

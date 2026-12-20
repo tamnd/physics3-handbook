@@ -1,0 +1,6 @@
+# The labels of figs/E1/e1-09-soft-hard.py in Vietnamese.
+'hard': 'cứng'
+'soft': 'mềm'
+'(a)~both loops': '(a)~cả hai chu trình'
+'(b)~the soft loop, stretched': '(b)~chu trình mềm, giãn ra'
+'(a) Two loops of mu 0 M against H, with H from minus 2 to plus 2 million amperes per metre. The hard loop is almost a rectangle that crosses the H axis at plus and minus one million. The soft loop looks like a vertical step at H = 0. (b) The soft loop on its own, with H from minus 2000 to plus 2000 amperes per metre: a narrow loop that crosses the H axis at plus and minus 100.': '(a) Hai chu trình của mu 0 M theo H, với H từ âm 2 đến cộng 2 triệu ampe trên mét. Chu trình cứng gần như một hình chữ nhật cắt trục H tại cộng và trừ một triệu. Chu trình mềm trông như một bậc thẳng đứng tại H = 0. (b) Chỉ riêng chu trình mềm, với H từ âm 2000 đến cộng 2000 ampe trên mét: một chu trình hẹp cắt trục H tại cộng và trừ 100.'

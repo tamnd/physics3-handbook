@@ -306,6 +306,21 @@ symbols:
         meaning: the Curie constant
       - scope: M2/01-harmonic-oscillator
         meaning: the coefficient of the cosine term
+  - latex: 'T_\mathrm{C}'
+    macro: 'T_\mathrm{C}'
+    meaning: the Curie temperature
+    concept: curie-temperature
+    volume: E1
+  - latex: 'B_\mathrm{r}'
+    macro: 'B_\mathrm{r}'
+    meaning: the remanence
+    concept: remanence
+    volume: E1
+  - latex: 'H_\mathrm{c}'
+    macro: 'H_\mathrm{c}'
+    meaning: the coercivity
+    concept: coercivity
+    volume: E1
   # E1 Electricity and Magnetism, chapter 11
   - latex: 'L'
     meaning: the self-inductance of a coil

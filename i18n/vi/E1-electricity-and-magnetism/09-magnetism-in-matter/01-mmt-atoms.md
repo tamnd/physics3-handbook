@@ -1,7 +1,7 @@
 ---
 title: Nguyên tử là những nam châm
 source: content/E1-electricity-and-magnetism/09-magnetism-in-matter/01-mmt-atoms.md
-source_hash: "0f1bd35e"
+source_hash: "ad075341"
 translator: agent:e1ch03
 reviewed_by: ""
 ---
@@ -68,19 +68,11 @@ Các electron ngoài cùng của ba nguyên tử tự do, mỗi ô là một qu�
 
 ## Từ trường của một lưỡng cực từ
 
-Một vòng dòng điện nhỏ, và do đó một nguyên tử hay một nam châm nhỏ, là một lưỡng cực từ. Ở xa nó, từ trường chỉ phụ thuộc vào mômen $\mathbf{m}$, không phụ thuộc vào hình dạng.
-
-::: derivation der:mmt-dipole-axis (Từ trường trên trục của một vòng dây nhỏ) {lean="none: physics3-lean chưa phát biểu giới hạn xa của từ trường của một vòng dây; đã được đề nghị"}
-Một vòng dây tròn bán kính $a$ mang dòng $I$ có từ trường trên trục, tại khoảng cách $z$ tính từ tâm (@eq:bsv-loop-axis),
-$$ B = \frac{\mu_0 I a^2}{2\left(a^2 + z^2\right)^{3/2}} . $$
-Ở xa vòng dây, $z \gg a$, nên $a^2 + z^2$ gần bằng $z^2$, và từ trường trở thành $\mu_0 I a^2/(2z^3)$. Với mômen $m = I\pi a^2$ của vòng dây,
+Một vòng dòng điện nhỏ, và do đó một nguyên tử hay một nam châm nhỏ, là một lưỡng cực từ. @sec:bsv-biot-savart đã tìm từ trường ở xa của nó, và ở đây chỉ cần các kết quả. Trên trục, tại khoảng cách $z$, @eq:bsv-dipole-axis cho
 $$ B = \frac{\mu_0 m}{2\pi z^3} . $$ {#eq:mmt-dipole-axis}
-Từ trường giảm theo nghịch đảo lập phương của khoảng cách, và nó chỉ phụ thuộc vào $I$ và $a$ qua $m$.
-:::
-
-Ngoài trục, từ trường ở xa của một vòng dây nhỏ có cùng dạng với điện trường của một lưỡng cực điện, @eq:efl-dipole-far, khi thay $\mathbf{p}/\varepsilon_0$ bằng $\mu_0\mathbf{m}$:
+Tại khoảng cách $r$ theo một hướng bất kì, @eq:bsv-dipole viết dưới dạng vectơ là
 $$ \mathbf{B} = \frac{\mu_0}{4\pi r^3}\left[3(\mathbf{m}\cdot\hat{\mathbf{r}})\,\hat{\mathbf{r}} - \mathbf{m}\right] . $$ {#eq:mmt-dipole-field}
-E4 suy ra nó từ thế vectơ. Trên trục nó cho @eq:mmt-dipole-axis. Trong mặt phẳng giữa, nơi $\mathbf{m}\cdot\hat{\mathbf{r}}$ bằng không, nó cho độ lớn bằng một nửa và hướng ngược với $\mathbf{m}$. @fig:mmt-dipole-fall cho thấy các đường sức và kiểm tra công thức với từ trường chính xác của một vòng dây.
+Từ trường chỉ phụ thuộc vào vòng dây qua $\mathbf{m}$, nên một nguyên tử, một cuộn dây và một nam châm nhỏ có cùng mômen thì có cùng từ trường ở xa. Trong mặt phẳng giữa, nơi $\mathbf{m}\cdot\hat{\mathbf{r}}$ bằng không, từ trường có độ lớn bằng một nửa giá trị trên trục và hướng ngược với $\mathbf{m}$. @fig:mmt-dipole-fall cho thấy các đường sức và kiểm tra công thức với từ trường chính xác của một vòng dây.
 
 ::: figure fig:mmt-dipole-fall {fig=e1-09-dipole-fall width=1 interactive=dipole-drag}
 (a) Các đường sức của một nam châm nhỏ có mômen $\mathbf{m}$ ở tâm, theo @eq:mmt-dipole-field. Tại điểm $P$, ở khoảng cách $r$ và góc $\theta$ so với trục, từ trường có phần $B_r$ dọc theo $\hat{\mathbf{r}}$ và phần $B_\theta$ vuông góc với nó, vẽ theo tỉ lệ; $\mathbf{B}$ là tổng của chúng. (b) Từ trường chính xác của một vòng dây bán kính $a$ trên trục và trong mặt phẳng giữa, tính bằng số, theo khoảng cách trên các trục log-log. Các đường nét đứt là từ trường lưỡng cực, hai đường có hệ số góc $-3$. Từ $7a$ trở đi, từ trường chính xác trên trục sai khác từ trường lưỡng cực không quá 3 %.

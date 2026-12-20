@@ -1,0 +1,4 @@
+# The labels of figs/E1/e1-09-hysteresis.py in Vietnamese.
+'first curve': 'đường cong ban đầu'
+'saturation': 'bão hoà'
+'A closed loop of B against H, wide in the middle and pinched at both ends where the iron saturates. A dashed curve starts at the origin and rises to the upper right tip of the loop. The loop crosses the vertical axis at plus and minus B r, and the horizontal axis at plus and minus H c. Arrows show that the loop is traced against the clock.': 'Một chu trình khép kín của B theo H, rộng ở giữa và thắt lại ở hai đầu, nơi sắt bão hoà. Một đường cong nét đứt bắt đầu tại gốc toạ độ và đi lên đến đỉnh trên bên phải của chu trình. Chu trình cắt trục đứng tại cộng và trừ B r, và cắt trục ngang tại cộng và trừ H c. Các mũi tên cho thấy chu trình được đi ngược chiều kim đồng hồ.'

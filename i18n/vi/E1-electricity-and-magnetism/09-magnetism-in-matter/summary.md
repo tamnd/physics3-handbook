@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/E1-electricity-and-magnetism/09-magnetism-in-matter/summary.md
-source_hash: "90711d36"
+source_hash: "e5f9ef62"
 translator: agent:e1ch03
 reviewed_by: ""
 ---
@@ -14,6 +14,12 @@ reviewed_by: ""
 - Trong một vật liệu tuyến tính, $\mathbf{M} = \chi_m\mathbf{H}$ và $\mathbf{B} = \mu_0\mu_r\mathbf{H}$ với $\mu_r = 1 + \chi_m$. Các vật liệu nghịch từ có $\chi_m$ cỡ $-10^{-5}$. Các vật liệu thuận từ có $\chi_m$ dương và nhỏ, từ cỡ $10^{-6}$ với khí ôxi đến vài phần nghìn với ôxi lỏng. Sắt non có $\mu_r$ cỡ vài nghìn.
 - Nghịch từ là phản ứng của mọi quỹ đạo với từ trường: từ trường làm thay đổi tốc độ của mỗi quỹ đạo sao cho mômen của nó thay đổi ngược hướng với từ trường. Thuận từ là sự sắp hàng của các mômen của nguyên tử chống lại sự hỗn loạn của nhiệt. Khi $mB \ll k_\mathrm{B}T$, nó tuân theo định luật Curie, $\chi_m = C/T$.
 - Một vật liệu trong từ trường không đều chịu lực $(\chi_m V/\mu_0)\,B\,\mathrm{d}B/\mathrm{d}z$. Chất thuận từ đi vào vùng từ trường mạnh và chất nghịch từ đi ra khỏi vùng đó. Một từ trường có $B\,\mathrm{d}B/\mathrm{d}z$ cỡ $\qty{1.4e3}{T^2/m}$ nâng được nước, và do đó nâng được một con ếch.
+- Trong một chất sắt từ, tương tác trao đổi, đến từ cơ học lượng tử, làm các mômen của các nguyên tử lân cận xếp thẳng hàng. Từ trường của một nguyên tử lân cận quá yếu để làm việc này. Trên nhiệt độ Curie trật tự này mất đi và vật liệu là thuận từ.
+- Một mẩu sắt được chia thành các đômen, mỗi đômen bị từ hoá đến bão hoà. Một từ trường từ hoá mẩu sắt bằng cách dịch chuyển các vách giữa các đômen và, trong từ trường mạnh, bằng cách làm quay các mômen.
+- Độ từ hoá của một chất sắt từ phụ thuộc vào lịch sử của nó. Chu trình của $B$ theo $H$ có một cảm ứng từ dư, giá trị $B$ còn lại tại $H = 0$, và một lực kháng từ, giá trị $H$ ngược đưa $B$ về không. Diện tích của chu trình là năng lượng tổn hao trên một đơn vị thể tích trong một chu kì.
+- Một vật liệu từ mềm có chu trình hẹp và hợp với máy biến áp và nam châm điện. Một vật liệu từ cứng có lực kháng từ lớn và hợp với nam châm vĩnh cửu; NdFeB có lực kháng từ cỡ $\qty{1e6}{A/m}$.
+- Trong một mạch từ bằng sắt chiều dài $\ell$ có một khe $g$ và một cuộn dây $NI$ ampe vòng, $B = \mu_0 NI/(\ell/\mu_r + g)$. Một khe chỉ một phần của milimét có thể chiếm phần lớn số ampe vòng.
+- Từ kế của điện thoại và một nam châm NdFeB nhỏ cho thấy định luật $1/z^3$ và cho mômen và độ từ hoá của nam châm.
 
 ## Kí hiệu
 
@@ -27,3 +33,6 @@ reviewed_by: ""
 | $\chi_m$ | độ cảm từ | @sec:mmt-magnetization |
 | $\mu_r$ | độ từ thẩm tỉ đối | @sec:mmt-magnetization |
 | $C$ | hằng số Curie | @sec:mmt-dia-para |
+| $T_\mathrm{C}$ | nhiệt độ Curie | @sec:mmt-ferro |
+| $B_\mathrm{r}$ | cảm ứng từ dư | @sec:mmt-ferro |
+| $H_\mathrm{c}$ | lực kháng từ | @sec:mmt-ferro |

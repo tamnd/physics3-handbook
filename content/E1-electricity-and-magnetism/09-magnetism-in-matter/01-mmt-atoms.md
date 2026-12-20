@@ -64,19 +64,11 @@ This also explains why most matter is not magnetic at all in the everyday sense.
 
 ## The field of a magnetic dipole
 
-A small current loop, and so an atom or a small magnet, is a magnetic dipole. Far from it, its field depends only on its moment $\mathbf{m}$, not on its shape.
-
-::: derivation der:mmt-dipole-axis (The field on the axis of a small loop) {lean="none: physics3-lean does not state the far limit of the field of a loop yet; it is asked for"}
-A circular loop of radius $a$ with the current $I$ has the field on its axis, at the distance $z$ from its centre (@eq:bsv-loop-axis),
-$$ B = \frac{\mu_0 I a^2}{2\left(a^2 + z^2\right)^{3/2}} . $$
-Far from the loop, $z \gg a$, so $a^2 + z^2$ is close to $z^2$, and the field becomes $\mu_0 I a^2/(2z^3)$. With the moment $m = I\pi a^2$ of the loop,
+A small current loop, and so an atom or a small magnet, is a magnetic dipole. @sec:bsv-biot-savart found its far field, and only the results are needed here. On the axis, at the distance $z$, @eq:bsv-dipole-axis gives
 $$ B = \frac{\mu_0 m}{2\pi z^3} . $$ {#eq:mmt-dipole-axis}
-The field falls as the inverse cube of the distance, and it depends on $I$ and $a$ only through $m$.
-:::
-
-Off the axis, the field of a small loop far away has the same form as the field of an electric dipole, @eq:efl-dipole-far, with $\mathbf{p}/\varepsilon_0$ replaced by $\mu_0\mathbf{m}$:
+At the distance $r$ in any direction, @eq:bsv-dipole written with vectors is
 $$ \mathbf{B} = \frac{\mu_0}{4\pi r^3}\left[3(\mathbf{m}\cdot\hat{\mathbf{r}})\,\hat{\mathbf{r}} - \mathbf{m}\right] . $$ {#eq:mmt-dipole-field}
-E4 derives it from the vector potential. On the axis it gives @eq:mmt-dipole-axis. In the middle plane, where $\mathbf{m}\cdot\hat{\mathbf{r}}$ is zero, it gives half that size and points against $\mathbf{m}$. @fig:mmt-dipole-fall shows the field lines and checks the formula against the exact field of a loop.
+The field depends on the loop only through $\mathbf{m}$, so an atom, a coil and a small magnet with the same moment have the same far field. In the middle plane, where $\mathbf{m}\cdot\hat{\mathbf{r}}$ is zero, the field is half the size on the axis and points against $\mathbf{m}$. @fig:mmt-dipole-fall shows the field lines and checks the formula against the exact field of a loop.
 
 ::: figure fig:mmt-dipole-fall {fig=e1-09-dipole-fall width=1 interactive=dipole-drag}
 (a) The field lines of a small magnet with the moment $\mathbf{m}$ at the centre, from @eq:mmt-dipole-field. At the point $P$, at the distance $r$ and the angle $\theta$ from the axis, the field has the part $B_r$ along $\hat{\mathbf{r}}$ and the part $B_\theta$ across it, drawn to scale; $\mathbf{B}$ is their sum. (b) The exact field of a loop of radius $a$ on its axis and in its middle plane, computed numerically, against the distance on log-log axes. The dashed lines are the dipole fields, two lines of slope $-3$. From $7a$ on, the exact field on the axis is within 3 % of the dipole field.
