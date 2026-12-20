@@ -973,3 +973,51 @@
     vi: hiệu ứng Joule
   home: E1/06-current/03-cur-emf
   prerequisites: [resistance, power]
+- id: junction-rule
+  term:
+    en: junction rule
+    vi: quy tắc nút
+  home: E1/06-current/04-cur-circuits
+  prerequisites: [continuity-equation, steady-current]
+- id: loop-rule
+  term:
+    en: loop rule
+    vi: quy tắc vòng
+  home: E1/06-current/04-cur-circuits
+  prerequisites: [electric-potential, electromotive-force]
+- id: equivalent-resistance
+  term:
+    en: equivalent resistance
+    vi: điện trở tương đương
+  home: E1/06-current/04-cur-circuits
+  prerequisites: [resistance]
+- id: voltage-divider
+  term:
+    en: voltage divider
+    vi: mạch chia điện áp
+  home: E1/06-current/04-cur-circuits
+  prerequisites: [equivalent-resistance]
+- id: ammeter
+  term:
+    en: ammeter
+    vi: ampe kế
+  home: E1/06-current/04-cur-circuits
+  prerequisites: [electric-current, resistance]
+- id: voltmeter
+  term:
+    en: voltmeter
+    vi: vôn kế
+  home: E1/06-current/04-cur-circuits
+  prerequisites: [electric-potential, resistance]
+- id: time-constant
+  term:
+    en: time constant
+    vi: hằng số thời gian
+  home: E1/06-current/05-cur-rc
+  prerequisites: [capacitance, resistance]
+- id: low-pass-filter
+  term:
+    en: low-pass filter
+    vi: bộ lọc thông thấp
+  home: E1/06-current/05-cur-rc
+  prerequisites: [time-constant]

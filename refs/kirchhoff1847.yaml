@@ -1,0 +1,12 @@
+key: kirchhoff1847
+type: article
+authors: [Gustav Robert Kirchhoff]
+title: Ueber die Auflösung der Gleichungen, auf welche man bei der Untersuchung der linearen Vertheilung galvanischer Ströme geführt wird
+journal: Annalen der Physik
+volume: 148
+number: 12
+pages: 497-508
+year: 1847
+doi: 10.1002/andp.18471481202
+open: false
+note: Kirchhoff showed that the equations of a network of wires have exactly one solution, and wrote it with sums over the trees of the network, a method that later became part of graph theory.

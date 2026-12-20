@@ -1,12 +1,12 @@
 ---
 title: Dòng điện
 source: content/E1-electricity-and-magnetism/06-current/01-cur-current.md
-source_hash: "c8660f49"
+source_hash: "7cbb02ee"
 translator: agent
 reviewed_by: ""
 ---
 
-Trong bốn chương đầu, các điện tích đứng yên. Trong một vật dẫn điện đứng yên, các điện tích tự do dịch chuyển cho tới khi điện trường bên trong bằng không, và rồi chúng dừng lại (Chương 1). Một cục pin ngăn điều đó. Nó giữ một hiệu điện thế giữa hai đầu của một dây dẫn, nên điện trường trong dây khác không, và các điện tích tự do chuyển động liên tục. Trong mục này, ta đo chuyển động đó: bao nhiêu điện tích đi qua, và các điện tích đi nhanh đến đâu.
+Trong bốn chương đầu, các điện tích đứng yên. Trong một vật dẫn điện đứng yên, các điện tích tự do dịch chuyển cho tới khi điện trường bên trong bằng không, và rồi chúng dừng lại (@sec:gau-conductors). Một cục pin ngăn điều đó. Nó giữ một hiệu điện thế giữa hai đầu của một dây dẫn, nên điện trường trong dây khác không, và các điện tích tự do chuyển động liên tục. Trong mục này, ta đo chuyển động đó: bao nhiêu điện tích đi qua, và các điện tích đi nhanh đến đâu.
 
 ## Điện tích đi qua một mặt
 
@@ -76,9 +76,9 @@ Sự trôi chậm vì $n$ lớn. Mỗi milimét khối đồng chứa khoảng $
 
 Nếu các electron cần nhiều giờ mới tới bóng đèn, vì sao bóng đèn sáng ngay? Vì dây dẫn đã đầy electron sẵn, từ đầu này đến đầu kia. Khi bạn đóng công tắc, các electron trong bóng đèn bắt đầu chuyển động gần như cùng lúc với các electron ở gần cục pin. Hãy nghĩ tới một ống nước tưới vườn đã đầy nước. Khi bạn mở vòi, nước chảy ra ở đầu kia ngay lập tức. Đó không phải là phần nước vừa đi vào ở vòi một lúc trước.
 
-Cái đi nhanh là điện trường. Khi công tắc đóng, các điện tích ở cục pin dịch chuyển một chút. Điều này làm thay đổi điện trường ở gần chúng, các điện tích xa hơn một chút dọc theo dây dịch chuyển, và cứ thế tiếp tục. Tín hiệu của sự thay đổi chạy dọc theo dây dưới dạng một sóng điện từ, với tốc độ gần bằng tốc độ ánh sáng: khoảng hai phần ba $c$ trong một sợi cáp điển hình. Chương 13 giải thích tốc độ này. Sau một vài lần thời gian tín hiệu đi hết một vòng mạch, cỡ vài nano giây với một mạch dài một mét, những điện tích nhỏ đã tụ lại trên bề mặt dây dẫn, và điện trường của chúng hướng dọc theo dây tại mỗi điểm, kể cả ở các chỗ uốn cong. Điện trường này làm cho các hạt tải điện trôi ở mọi nơi trong mạch.
+Cái đi nhanh là điện trường. Khi công tắc đóng, các điện tích ở cục pin dịch chuyển một chút. Điều này làm thay đổi điện trường ở gần chúng, các điện tích xa hơn một chút dọc theo dây dịch chuyển, và cứ thế tiếp tục. Tín hiệu của sự thay đổi chạy dọc theo dây dưới dạng một sóng điện từ, với tốc độ gần bằng tốc độ ánh sáng: khoảng hai phần ba $c$ trong một sợi cáp điển hình. Chương 13 tìm tốc độ của một sóng như vậy, và cho thấy tốc độ này nhỏ hơn trong một vật liệu, chẳng hạn lớp cách điện của một dây cáp. Sau một vài lần thời gian tín hiệu đi hết một vòng mạch, cỡ vài nanô giây với một mạch dài một mét, những điện tích nhỏ đã tụ lại trên bề mặt dây dẫn, và điện trường của chúng hướng dọc theo dây tại mỗi điểm, kể cả ở các chỗ uốn cong. Điện trường này làm cho các hạt tải điện trôi ở mọi nơi trong mạch.
 
-Có một điểm mới ở đây. Ở Chương 1, điện trường bên trong một vật dẫn điện bằng không. Điều đó chỉ đúng khi các điện tích đứng yên. Trong một dây dẫn có dòng điện, các điện tích chuyển động, và có một điện trường dọc theo dây. Với đồng, điện trường này nhỏ: với $\qty{1}{A}$ trong $\qty{1}{mm^2}$, nó vào khoảng $\qty{0.017}{V/m}$, như @sec:cur-ohm cho thấy.
+Có một điểm mới ở đây. Ở @sec:gau-conductors, điện trường bên trong một vật dẫn điện bằng không. Điều đó chỉ đúng khi các điện tích đứng yên. Trong một dây dẫn có dòng điện, các điện tích chuyển động, và có một điện trường dọc theo dây. Với đồng, điện trường này nhỏ: với $\qty{1}{A}$ trong $\qty{1}{mm^2}$, nó vào khoảng $\qty{0.017}{V/m}$, như @sec:cur-ohm cho thấy.
 
 @fig:cur-speeds so sánh bốn tốc độ trong dây đồng của @ex:cur-drift-copper. Chuyển động hỗn loạn của các electron tự do thì nhanh. Vật lí cổ điển cho tốc độ trung bình $\sqrt{3k_\mathrm{B}T/m}$ ở nhiệt độ $T$, khoảng $\qty{1.2e5}{m/s}$ ở $\qty{20}{°C}$. Vật lí lượng tử cho một tốc độ còn lớn hơn, tốc độ Fermi, khoảng $\qty{1.6e6}{m/s}$ với đồng; các tập về vật lí lượng tử sẽ chứng minh điều này. Sự trôi chậm hơn chuyển động hỗn loạn trên một tỉ lần, còn tín hiệu thì nhanh hơn chuyển động hỗn loạn một trăm lần.
 

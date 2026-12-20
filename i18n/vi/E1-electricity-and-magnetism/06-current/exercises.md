@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/E1-electricity-and-magnetism/06-current/exercises.md
-source_hash: "30eef938"
+source_hash: "111177b3"
 translator: agent
 reviewed_by: ""
 ---
@@ -68,4 +68,40 @@ Dùng bản ghi mẫu của @lab:cur-cell-resistance, với $\mathcal{E} = \qty{
 
 ::: exercise exr:cur-two-loads {level=3 kind=derivation}
 Một nguồn có suất điện động $\mathcal{E}$ và điện trở trong $r$. (a) Chứng minh rằng hai tải khác nhau $R_1$ và $R_2$ nhận cùng một công suất từ nguồn khi và chỉ khi $R_1R_2 = r^2$. (b) Một nguồn có $r = \qty{2.0}{Ω}$ cung cấp $\qty{8.0}{W}$ cho một tải $\qty{1.0}{Ω}$. Tải nào khác nhận cùng công suất đó? (c) Tìm $\mathcal{E}$, và hiệu suất ứng với mỗi tải.
+:::
+
+## Mạch điện
+
+::: exercise exr:cur-network {level=1 kind=computation}
+Một điện trở $R_1 = \qty{6.0}{Ω}$ mắc nối tiếp với một cặp điện trở mắc song song, $R_2 = \qty{12}{Ω}$ và $R_3 = \qty{4.0}{Ω}$. Mạng này được nối với một nguồn lí tưởng $\qty{12}{V}$. Tìm (a) điện trở tương đương, (b) cường độ dòng điện do nguồn cung cấp, (c) cường độ dòng điện và công suất của mỗi điện trở.
+:::
+
+::: exercise exr:cur-meter-design {level=2 kind=context}
+Cuộn dây quay của một đồng hồ đo cũ lệch hết thang đo khi có dòng điện $\qty{1.0}{mA}$, và điện trở của nó là $\qty{50}{Ω}$. (a) Điện trở nào, mắc song song với cuộn dây, biến nó thành một ampe kế có thang đo $\qty{1.0}{A}$? (b) Điện trở nào, mắc nối tiếp với cuộn dây, biến nó thành một vôn kế có thang đo $\qty{10}{V}$? (c) Tìm điện trở của mỗi dụng cụ đo, và cho biết vì sao mỗi giá trị đó phù hợp với công dụng của nó.
+:::
+
+::: exercise exr:cur-bridge {level=2 kind=derivation}
+Trong một cầu Wheatstone, $R_1$ và $R_2$ mắc nối tiếp vào hai cực của một nguồn, và $R_3$ và $R_4$ mắc nối tiếp vào hai cực của cùng nguồn đó. Một đồng hồ đo nhạy nối điểm giữa $R_1$ và $R_2$ với điểm giữa $R_3$ và $R_4$. (a) Chứng minh rằng không có dòng điện chạy qua đồng hồ khi và chỉ khi $R_1/R_2 = R_3/R_4$. (b) Với $R_1 = \qty{100}{Ω}$, $R_2 = \qty{150}{Ω}$ và $R_3 = \qty{220}{Ω}$, giá trị $R_4$ nào làm cầu cân bằng? (c) Vì sao sự cân bằng không phụ thuộc vào suất điện động của nguồn, hay vào điện trở của đồng hồ?
+:::
+
+::: exercise exr:cur-mixed-cells {level=3 kind=computation}
+Một pin mới có $\mathcal{E}_1 = \qty{1.60}{V}$ và $r_1 = \qty{0.20}{Ω}$ và một pin cũ có $\mathcal{E}_2 = \qty{1.45}{V}$ và $r_2 = \qty{0.80}{Ω}$ được mắc song song, cực dương nối với cực dương, và cấp điện cho một bóng đèn $\qty{2.0}{Ω}$. (a) Dùng các quy tắc của Kirchhoff để tìm cường độ dòng điện qua mỗi pin và qua bóng đèn. (b) Bây giờ bỏ bóng đèn ra. Dòng điện nào chạy vòng quanh hai pin, và nó lãng phí công suất bao nhiêu? (c) Vì sao bạn không được dùng lẫn pin cũ và pin mới trong một đèn pin?
+:::
+
+## Mạch RC
+
+::: exercise exr:cur-wiper {level=1 kind=context}
+Thời gian trễ của cần gạt nước ô tô được đặt bởi một tụ điện $\qty{47}{\mu F}$ nạp điện qua một điện trở $\qty{100}{kΩ}$. Cần gạt chuyển động khi tụ điện đạt tới một nửa suất điện động. (a) Tìm hằng số thời gian. (b) Tìm thời gian trễ. (c) Điện trở nào cho thời gian trễ $\qty{10}{s}$?
+:::
+
+::: exercise exr:cur-rc-record {level=2 kind=data}
+Dùng bản ghi mẫu của @lab:cur-rc-discharge, với $C = \qty{107}{\mu F}$. (a) Tìm $RC$ chỉ từ hai số đọc tại $t = 0$ và $t = \qty{2.0}{s}$. Vì sao phép khớp của thí nghiệm là một cách làm tốt hơn? (b) Tìm thời gian để hiệu điện thế giảm một nửa, và kiểm tra nó bằng bảng số liệu. (c) Tìm năng lượng của tụ điện tại $t = 0$ và tại $t = \qty{1.0}{s}$. Phần chênh lệch đã đi đâu?
+:::
+
+::: exercise exr:cur-rc-steps {level=3 kind=derivation}
+(a) Một tụ điện $C$ có hiệu điện thế $V_a$. Tại $t = 0$, nó được nối qua một điện trở $R$ với một nguồn có suất điện động $V_b$. Chứng minh rằng nhiệt lượng toả ra trong điện trở, cho tới khi tụ điện đạt tới $V_b$, bằng $\frac12 C(V_b - V_a)^2$. (b) Một tụ điện được nạp từ không tới $\mathcal{E}$ theo hai bước: trước hết với một nguồn $\mathcal{E}/2$, sau đó với một nguồn $\mathcal{E}$. Tìm tổng nhiệt lượng, và so sánh nó với @eq:cur-rc-heat. (c) Chứng minh rằng với $N$ bước bằng nhau, nhiệt lượng bằng $\frac12 C\mathcal{E}^2/N$. Điều này cho biết gì về một cách nạp điện cho tụ điện với ít hao phí?
+:::
+
+::: exercise exr:cur-pwm {level=2 kind=computation}
+Một chân của một vi điều khiển chuyển giữa $\qty{0}{V}$ và $\qty{5.0}{V}$ với tần số $\qty{490}{Hz}$, với thời gian bật và tắt bằng nhau. Nó cấp điện cho một tụ điện $\qty{10}{\mu F}$ qua một điện trở $\qty{10}{kΩ}$, như một bộ lọc thông thấp. (a) Tìm hằng số thời gian và chu kì $T_\mathrm{p}$. (b) Dùng @eq:cur-rc-square để tìm hiệu điện thế cao nhất và thấp nhất của tụ điện ở trạng thái ổn định. (c) So sánh độ thay đổi trong mỗi chu kì với phép gần đúng $V_0T_\mathrm{p}/(4RC)$ của @sec:cur-rc.
 :::

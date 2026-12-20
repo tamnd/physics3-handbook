@@ -2,7 +2,7 @@
 title: Electric current
 ---
 
-In the first four chapters the charges were at rest. In a conductor at rest the free charges move until the field inside is zero, and then they stop (Chapter 1). A battery stops this. It keeps a potential difference between the two ends of a wire, so the field inside the wire is not zero, and the free charges move all the time. In this section we measure this motion: how much charge passes, and how fast the charges go.
+In the first four chapters the charges were at rest. In a conductor at rest the free charges move until the field inside is zero, and then they stop (@sec:gau-conductors). A battery stops this. It keeps a potential difference between the two ends of a wire, so the field inside the wire is not zero, and the free charges move all the time. In this section we measure this motion: how much charge passes, and how fast the charges go.
 
 ## Charge that crosses a surface
 
@@ -72,9 +72,9 @@ The drift is slow because $n$ is large. Each cubic millimetre of copper holds ab
 
 If the electrons need hours to reach the lamp, why does the lamp light at once? Because the wire is already full of electrons, from end to end. When you close the switch, the electrons in the lamp start to move almost at the same instant as those near the battery. Think of a garden hose that is full of water. When you open the tap, water comes out of the far end at once. It is not the water that entered at the tap a moment before.
 
-What moves fast is the field. When the switch closes, the charges at the battery move a little. This changes the field near them, the charges a little further along the wire move, and so on. The signal of the change runs along the wire as an electromagnetic wave, at a speed near that of light: about two thirds of $c$ in a typical cable. Chapter 13 explains this speed. After a few times the travel time of the signal round the loop, a few nanoseconds for a loop of one metre, small charges have collected on the surface of the wire, and their field points along the wire at each point, also round the bends. This field drives the drift everywhere in the loop.
+What moves fast is the field. When the switch closes, the charges at the battery move a little. This changes the field near them, the charges a little further along the wire move, and so on. The signal of the change runs along the wire as an electromagnetic wave, at a speed near that of light: about two thirds of $c$ in a typical cable. Chapter 13 finds the speed of such a wave, and shows that it is smaller in a material, such as the insulation of a cable. After a few times the travel time of the signal round the loop, a few nanoseconds for a loop of one metre, small charges have collected on the surface of the wire, and their field points along the wire at each point, also round the bends. This field drives the drift everywhere in the loop.
 
-There is a point here that is new. In Chapter 1 the field inside a conductor was zero. That holds only when the charges are at rest. In a wire that carries a current the charges move, and there is a field along the wire. For copper this field is small: for $\qty{1}{A}$ in $\qty{1}{mm^2}$ it is about $\qty{0.017}{V/m}$, as @sec:cur-ohm shows.
+There is a point here that is new. In @sec:gau-conductors the field inside a conductor was zero. That holds only when the charges are at rest. In a wire that carries a current the charges move, and there is a field along the wire. For copper this field is small: for $\qty{1}{A}$ in $\qty{1}{mm^2}$ it is about $\qty{0.017}{V/m}$, as @sec:cur-ohm shows.
 
 @fig:cur-speeds compares four speeds in the copper wire of @ex:cur-drift-copper. The random motion of the free electrons is fast. Classical physics gives a mean speed of $\sqrt{3k_\mathrm{B}T/m}$ at the temperature $T$, about $\qty{1.2e5}{m/s}$ at $\qty{20}{°C}$. Quantum physics gives a still larger speed, the Fermi speed, about $\qty{1.6e6}{m/s}$ for copper, which the quantum physics volumes derive. The drift is more than a billion times slower than the random motion, and the signal is a hundred times faster.
 

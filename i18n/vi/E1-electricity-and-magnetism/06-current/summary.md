@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/E1-electricity-and-magnetism/06-current/summary.md
-source_hash: "e787aa7d"
+source_hash: "269bd751"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,10 @@ reviewed_by: ""
 - Điện trở suất của một kim loại tăng khoảng 0,4 phần trăm cho mỗi kelvin ở gần nhiệt độ phòng. Ở nhiệt độ thấp, nó giảm tới một giá trị dư do các tạp chất quyết định. Thuỷ ngân và nhiều kim loại khác mất hoàn toàn điện trở dưới một nhiệt độ tới hạn: chúng trở thành chất siêu dẫn.
 - Một nguồn có suất điện động $\mathcal{E}$ thực hiện công $\mathcal{E}$ lên mỗi đơn vị điện tích mà nó dịch chuyển qua bên trong nó, bằng một lực không phải là lực điện. Một nguồn thật là một suất điện động mắc nối tiếp với một điện trở trong $r$. Với một tải $R$, $I = \mathcal{E}/(R + r)$, và hiệu điện thế giữa hai cực là $V = \mathcal{E} - Ir$.
 - Một dòng điện $I$ đi qua một độ giảm điện thế $V$ cho công suất $P = IV$. Trong một điện trở, công suất này bằng $I^2R = V^2/R$, và toàn bộ biến thành nhiệt. Một nguồn cho công suất lớn nhất khi tải có $R = r$, nhưng khi đó nó lãng phí một nửa; các hệ thống điện thật làm việc với $R \gg r$.
+- Quy tắc nút của Kirchhoff nói rằng tổng các dòng điện đi vào một nút bằng tổng các dòng điện đi ra khỏi nút đó; đó là sự bảo toàn điện tích. Quy tắc vòng của ông nói rằng dọc theo một mạch vòng bất kì, tổng các suất điện động bằng tổng các độ giảm thế $IR$; đó là sự bảo toàn năng lượng. Cùng nhau, chúng cho mọi dòng điện của một mạng, và nghiệm là duy nhất.
+- Các điện trở mắc nối tiếp cộng lại, $R_\text{eq} = R_1 + R_2$; khi mắc song song thì nghịch đảo của chúng cộng lại, $1/R_\text{eq} = 1/R_1 + 1/R_2$. Một mạch chia điện áp cho $V_\text{out} = V_\text{in}R_2/(R_1 + R_2)$ khi không có tải nào lấy dòng điện từ nó. Ampe kế mắc nối tiếp và cần một điện trở nhỏ; vôn kế mắc song song và cần một điện trở lớn.
+- Một tụ điện $C$ nạp điện qua một điện trở $R$ theo $V_C = \mathcal{E}(1 - e^{-t/RC})$, và phóng điện theo $V_C = V_0e^{-t/RC}$. Hằng số thời gian $RC$ là thời gian để đạt 63 % của độ thay đổi; sau $5RC$, độ thay đổi đã hoàn tất với sai lệch dưới 1 %.
+- Trong quá trình nạp điện, nguồn cung cấp $C\mathcal{E}^2$: một nửa đi vào tụ điện và một nửa biến thành nhiệt trong điện trở, dù $R$ có giá trị bao nhiêu. Với một sóng vuông nhanh hơn $RC$ rất nhiều, tụ điện giữ gần hiệu điện thế trung bình: mạch là một bộ lọc thông thấp.
 
 ## Kí hiệu
 
@@ -39,3 +43,10 @@ reviewed_by: ""
 | $V$ | hiệu điện thế, hay hiệu điện thế giữa hai cực của một nguồn | @sec:cur-emf |
 | $P$ | công suất | @sec:cur-emf |
 | $\eta$ | hiệu suất | @sec:cur-emf |
+| $R_\text{eq}$ | điện trở tương đương của một mạng | @sec:cur-circuits |
+| $V_\text{in}$, $V_\text{out}$ | hiệu điện thế vào và hiệu điện thế ra của một mạch chia điện áp | @sec:cur-circuits |
+| $C$ | điện dung | @sec:cur-rc |
+| $Q$ | điện tích của một tụ điện | @sec:cur-rc |
+| $V_C$ | hiệu điện thế của một tụ điện | @sec:cur-rc |
+| $RC$ | hằng số thời gian của một mạch | @sec:cur-rc |
+| $T_\mathrm{p}$ | chu kì của một sóng vuông | @sec:cur-rc |

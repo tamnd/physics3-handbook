@@ -1,0 +1,6 @@
+# The labels of figs/E1/e1-06-rc-energy.py in Vietnamese.
+'$\text{energy}\;(\mathrm{mJ})$': '$\text{năng lượng}\;(\mathrm{mJ})$'
+'work of the source': 'công của nguồn'
+'$\text{heat in } R$': '$\text{nhiệt trên } R$'
+'$\text{energy in } C$': '$\text{năng lượng trong } C$'
+'A graph of three energies, in millijoules, against the time from 0 to 6 seconds. The work of the source rises from zero towards a dashed line at 2.5 millijoules. The heat in the resistor and the energy in the capacitor both rise towards a dashed line at 1.25 millijoules, but the heat rises faster at first. At t equal to RC, 1 second, dots mark 1.08 millijoules for the heat and 0.50 millijoules for the capacitor.': 'Một đồ thị của ba năng lượng, tính bằng milijun, theo thời gian từ 0 tới 6 giây. Công của nguồn tăng từ không về phía một đường nét đứt ở 2,5 milijun. Nhiệt trên điện trở và năng lượng trong tụ điện đều tăng về phía một đường nét đứt ở 1,25 milijun, nhưng lúc đầu nhiệt tăng nhanh hơn. Tại t bằng RC, 1 giây, các chấm đánh dấu 1,08 milijun cho nhiệt và 0,50 milijun cho tụ điện.'

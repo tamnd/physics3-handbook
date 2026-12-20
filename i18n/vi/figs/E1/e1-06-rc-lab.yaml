@@ -1,0 +1,6 @@
+# The labels of figs/E1/e1-06-rc-lab.py in Vietnamese.
+'board': 'bo mạch'
+'$R = 10\ \text{kΩ}$': '$R = 10\ \text{kΩ}$'
+'$C = 100\ \text{µF}$': '$C = 100\ \text{µF}$'
+'stripe': 'vạch'
+'A circuit. On the left is a box for the microcontroller board, with three pins on its right edge: A0 at the top, 7 in the middle and GND at the bottom. A resistor R of 10 kilohms goes from pin 7 to a junction. From the junction a capacitor C of 100 microfarads goes down to a wire back to GND; its plus lead is at the top, and its lower lead, the negative one, is marked by the stripe. A wire from the junction goes up and back to A0, which reads the voltage of the capacitor.': 'Một mạch điện. Bên trái là một hộp chỉ bo mạch vi điều khiển, với ba chân ở cạnh phải: A0 ở trên, 7 ở giữa và GND ở dưới. Một điện trở R 10 kilôôm đi từ chân 7 tới một nút. Từ nút, một tụ điện C 100 micrôfara đi xuống một dây trở về GND; chân dương của nó ở trên, và chân dưới, chân âm, được đánh dấu bằng vạch. Một dây từ nút đi lên và trở về A0, chân này đọc điện áp của tụ điện.'

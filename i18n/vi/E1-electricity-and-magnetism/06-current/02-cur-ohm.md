@@ -1,7 +1,7 @@
 ---
 title: Định luật Ohm và điện trở suất
 source: content/E1-electricity-and-magnetism/06-current/02-cur-ohm.md
-source_hash: "aae40f08"
+source_hash: "6162e325"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Một bộ pin giữ một hiệu điện thế $V$ giữa hai đầu một dây
 Năm 1826, Georg Simon Ohm, một giáo viên toán và vật lí ở Cologne, thực hiện những phép đo cẩn thận đầu tiên về dòng điện theo chiều dài của dây dẫn [@ohm1826]. Các bộ pin thời đó, những chồng đĩa kẽm và đồng ngâm trong axit, không cho một dòng điện ổn định. Vì vậy ông dùng một cặp nhiệt điện, một thanh bitmut nối với đồng, một mối hàn nhúng trong nước sôi và mối hàn kia trong nước đá. Một cặp nhiệt điện cho một điện áp nhỏ, và điện áp này giữ ổn định chừng nào hai nhiệt độ còn giữ nguyên.
 
 ::: experiment xp:cur-ohm (Các dây dẫn của Ohm)
-Ohm lần lượt mắc tám dây đồng có chiều dài $x$ khác nhau vào giữa hai đầu cặp nhiệt điện của mình [@ohm1826]. Phía trên mỗi dây, ông treo một kim nam châm vào một sợi dây xoắn mảnh. Dòng điện trong dây làm kim quay đi, và Ohm vặn đầu sợi dây xoắn ngược lại cho đến khi kim trở về vị trí ban đầu. Góc $X$ của đầu dây xoắn đo lực của dòng điện tác dụng lên kim, và lực này tỉ lệ với dòng điện (Chương 7 cho biết vì sao). Cả tám số đọc đều khớp với một công thức,
+Ohm lần lượt mắc tám dây đồng có chiều dài $x$ khác nhau vào giữa hai đầu cặp nhiệt điện của mình [@ohm1826]. Phía trên mỗi dây, ông treo một kim nam châm vào một sợi dây xoắn mảnh. Dòng điện trong dây làm kim quay đi, và Ohm vặn đầu sợi dây xoắn ngược lại cho đến khi kim trở về vị trí ban đầu. Góc $X$ của đầu dây xoắn đo lực của dòng điện tác dụng lên kim, và lực này tỉ lệ với dòng điện (Chương 7 và Chương 8 cho biết vì sao). Cả tám số đọc đều khớp với một công thức,
 $$ X = \frac{a}{b + x} , $$
 với hai hằng số $a$ và $b$. Khi ông thay đổi nhiệt độ của các mối hàn, $a$ thay đổi nhưng $b$ giữ nguyên. Năm sau, ông trình bày lí thuyết trong một cuốn sách [@ohm1827].
 :::
@@ -68,7 +68,7 @@ Bảng sau cho điện trở suất của ba kim loại ở gần nhiệt độ 
 
 | Kim loại | $\rho$ ở $\qty{293}{K}$ ($10^{-8}\ \mathrm{Ω\,m}$) | Độ bất định |
 | --- | --- | --- |
-| đồng | 1,679 | 0,5 % |
+| đồng | 1,678 | 0,5 % |
 | nhôm | 2,65 | 1 % |
 | vonfram | 5,28 | 3 % |
 
@@ -116,20 +116,20 @@ Vận tốc trôi tỉ lệ với điện trường, nên mô hình cho ta đị
 ::: estimate est:cur-drude-time (Thời gian giữa hai lần va chạm trong đồng)
 @eq:cur-drude-sigma cho $\tau = m/(ne^2\rho)$. Với đồng ở nhiệt độ phòng, lấy $n = \qty{8.47e28}{m^-3}$ từ @ex:cur-drift-copper,
 $$ \tau = \frac{\const[4]{m_e}}{\qty{8.47e28}{m^-3} \times (\const[4]{e})^2 \times \qty{1.68e-8}{Ω m}} = \qty{2.5e-14}{s} . $$
-Một electron va chạm khoảng $4 \times 10^{13}$ lần mỗi giây. Trong thời gian $\tau$, tốc độ ngẫu nhiên cổ điển $\qty{1.2e5}{m/s}$ đưa nó đi được quãng đường $\ell = v\tau = \qty{2.9}{nm}$, tức quãng đường tự do trung bình. Các nguyên tử đồng cách nhau khoảng $\qty{0.23}{nm}$, nên giữa hai lần va chạm electron đi qua khoảng 13 nguyên tử.
+Một electron va chạm khoảng $4 \times 10^{13}$ lần mỗi giây. Trong thời gian $\tau$, tốc độ ngẫu nhiên cổ điển $\qty{1.2e5}{m/s}$ đưa nó đi được quãng đường $\ell = v\tau = \qty{3.0}{nm}$, tức quãng đường tự do trung bình. Các nguyên tử đồng cách nhau khoảng $\qty{0.23}{nm}$, nên giữa hai lần va chạm electron đi qua khoảng 13 nguyên tử.
 :::
 
 Mô hình cho đúng cỡ của $\tau$, và với Drude, một quãng đường tự do trung bình dài vài nguyên tử trông có vẻ hợp lí. Nhưng mô hình sai ở hai điểm.
 
 Thứ nhất là nhiệt độ. Trong một chất khí cổ điển, tốc độ ngẫu nhiên tăng theo $\sqrt{T}$. Nếu các electron va vào các ion thì quãng đường tự do trung bình không phụ thuộc vào $T$, nên $\tau = \ell/v$ giảm theo $1/\sqrt{T}$, và điện trở suất phải tăng theo $\sqrt{T}$. Số liệu trên @fig:cur-resistivity-copper cho thấy trên khoảng $\qty{150}{K}$, điện trở suất của đồng tăng gần như tỉ lệ với $T$, chứ không phải với $\sqrt{T}$.
 
-Thứ hai là quãng đường tự do trung bình. Vật lí lượng tử cho các electron tốc độ Fermi, khoảng $\qty{1.6e6}{m/s}$, và tốc độ này không phụ thuộc vào nhiệt độ. Với tốc độ đó, $\ell = \qty{1.6e6}{m/s} \times \qty{2.5e-14}{s} = \qty{39}{nm}$, khoảng 170 nguyên tử. Các electron không va vào mọi ion. Vật lí lượng tử chỉ ra rằng một sóng electron đi qua một mạng ion hoàn hảo và đứng yên mà không có va chạm nào. Nó chỉ bị tán xạ bởi dao động của các ion, mà số dao động tăng theo $T$, và bởi các khuyết tật và nguyên tử lạ. Điều này giải thích đường thẳng trên @fig:cur-resistivity-copper. Các tập về vật lí lượng tử sẽ trình bày vấn đề này. Mô hình Drude vẫn hữu ích: nó cho đúng dạng của định luật Ohm, và @eq:cur-drude-sigma với một giá trị $\tau$ đo được là điểm xuất phát của lí thuyết kim loại [@ashcroft1976].
+Thứ hai là quãng đường tự do trung bình. Vật lí lượng tử cho các electron tốc độ Fermi, khoảng $\qty{1.6e6}{m/s}$, và tốc độ này không phụ thuộc vào nhiệt độ. Với tốc độ đó, $\ell = \qty{1.6e6}{m/s} \times \qty{2.5e-14}{s} = \qty{40}{nm}$, khoảng 170 nguyên tử. Các electron không va vào mọi ion. Vật lí lượng tử chỉ ra rằng một sóng electron đi qua một mạng ion hoàn hảo và đứng yên mà không có va chạm nào. Nó chỉ bị tán xạ bởi dao động của các ion, mà số dao động tăng theo $T$, và bởi các khuyết tật và nguyên tử lạ. Điều này giải thích đường thẳng trên @fig:cur-resistivity-copper. Các tập về vật lí lượng tử sẽ trình bày vấn đề này. Mô hình Drude vẫn hữu ích: nó cho đúng dạng của định luật Ohm, và @eq:cur-drude-sigma với một giá trị $\tau$ đo được là điểm xuất phát của lí thuyết kim loại [@ashcroft1976].
 
 ## Điện trở suất và nhiệt độ
 
-@fig:cur-resistivity-copper cho điện trở suất của đồng từ $\qty{1}{K}$ đến nhiệt độ nóng chảy, theo bảng tham chiếu của Matula [@matula1979]. Gần nhiệt độ phòng, đường cong gần với một đường thẳng. Trong một khoảng vài chục kenvin, ta viết
+@fig:cur-resistivity-copper cho điện trở suất của đồng từ $\qty{1}{K}$ đến nhiệt độ nóng chảy, theo bảng tham chiếu của Matula [@matula1979]. Gần nhiệt độ phòng, đường cong gần với một đường thẳng. Trong một khoảng vài chục kelvin, ta viết
 $$ \rho(T) = \rho_0\,[1 + \alpha\,(T - T_0)] , $$ {#eq:cur-alpha}
-trong đó $\rho_0$ là điện trở suất ở một nhiệt độ tham chiếu $T_0$, thường là $\qty{293}{K}$ ($\qty{20}{°C}$), và $\alpha$ là hệ số nhiệt của điện trở suất. Làm khớp có trọng số một đường thẳng với năm giá trị của bảng từ $\qty{250}{K}$ đến $\qty{350}{K}$, ta được $\alpha = \qty{4.0e-3}{1/K}$ cho đồng. Điện trở suất của đồng tăng 0,4 % cho mỗi kenvin.
+trong đó $\rho_0$ là điện trở suất ở một nhiệt độ tham chiếu $T_0$, thường là $\qty{293}{K}$ ($\qty{20}{°C}$), và $\alpha$ là hệ số nhiệt của điện trở suất. Làm khớp có trọng số một đường thẳng với năm giá trị của bảng từ $\qty{250}{K}$ đến $\qty{350}{K}$, ta được $\alpha = \qty{4.0e-3}{1/K}$ cho đồng. Điện trở suất của đồng tăng 0,4 % cho mỗi kelvin.
 
 ::: figure fig:cur-resistivity-copper {fig=e1-06-resistivity-copper width=1}
 Điện trở suất của đồng theo nhiệt độ, theo các giá trị tham chiếu của Matula [@matula1979], cùng độ bất định của chúng. (a) Thang tuyến tính, từ $\qty{0}{K}$ đến nhiệt độ nóng chảy. Trên khoảng $\qty{150}{K}$, đường cong gần với một đường thẳng. Đường nét đứt là đường làm khớp gần nhiệt độ phòng cho giá trị $\alpha$. (b) Thang logarit, từ $\qty{1}{K}$. Dưới khoảng $\qty{10}{K}$, điện trở suất thôi giảm, dừng ở giá trị dư $\qty{2.0e-11}{Ω m}$ của mẫu này. Ở giữa, nó giảm rất dốc.
@@ -168,7 +168,7 @@ Thang logarit của @fig:cur-resistivity-copper(b) cho thấy điều gì xảy 
 4. Dùng @eq:cur-alpha với giá trị $\alpha$ của bạn để dự đoán điện trở suất của đồng ở $\qty{1000}{K}$ và của vonfram ở $\qty{2600}{K}$. So sánh với các bảng.
 5. Với đồng, vẽ đồ thị $\log\rho$ theo $\log T$. Tìm hệ số góc trong khoảng từ $\qty{20}{K}$ đến $\qty{40}{K}$ sau khi trừ đi giá trị dư $\qty{2.0e-11}{Ω m}$.
 
-*Kết quả.* Các đường làm khớp cho $\alpha = \qty{4.0e-3}{1/K}$ với đồng, $\qty{4.4e-3}{1/K}$ với nhôm và $\qty{4.3e-3}{1/K}$ với vonfram. Ba giá trị này gần nhau, và đều lớn hơn một chút so với $1/\qty{293}{K} = \qty{3.4e-3}{1/K}$, giá trị ứng với một điện trở suất tỉ lệ đúng với $T$. Đường thẳng của đồng chạm không ở gần $\qty{45}{K}$, chứ không phải ở $\qty{0}{K}$: dưới khoảng $\qty{150}{K}$, đường cong thật uốn xa khỏi đường thẳng. Với đồng ở $\qty{1000}{K}$, đường thẳng cho $\qty{6.4e-8}{Ω m}$, còn bảng cho $\qty{6.86e-8}{Ω m}$, lớn hơn 7 %. Với vonfram ở $\qty{2600}{K}$, đường thẳng cho $\qty{57e-8}{Ω m}$, còn bảng cho $\qty{79e-8}{Ω m}$: đường thẳng thấp hơn 28 %. Vậy @eq:cur-alpha chỉ tốt ở gần nhiệt độ phòng. Tỉ số giữa các giá trị của vonfram ở $\qty{2600}{K}$ và $\qty{293}{K}$ là 15. Một bóng đèn có điện trở $\qty{20}{Ω}$ khi nóng có dây tóc khoảng $\qty{1.3}{Ω}$ khi nguội, và ngay lúc bật, nó lấy dòng điện gấp 15 lần dòng điện bình thường. Đó là lí do bóng đèn thường hỏng đúng lúc được bật. Hệ số góc log-log của đồng trong khoảng từ $\qty{20}{K}$ đến $\qty{40}{K}$ là 4,8, gần với định luật $T^5$ mà lí thuyết lượng tử về dao động của các ion đưa ra.
+*Kết quả.* Các đường làm khớp cho $\alpha = \qty{4.0e-3}{1/K}$ với đồng, $\qty{4.4e-3}{1/K}$ với nhôm và $\qty{4.3e-3}{1/K}$ với vonfram. Ba giá trị này gần nhau, và đều lớn hơn một chút so với $1/\qty{293}{K} = \qty{3.4e-3}{1/K}$, giá trị ứng với một điện trở suất tỉ lệ đúng với $T$. Đường thẳng của đồng chạm không ở gần $\qty{45}{K}$, chứ không phải ở $\qty{0}{K}$: dưới khoảng $\qty{150}{K}$, đường cong thật uốn xa khỏi đường thẳng. Với đồng ở $\qty{1000}{K}$, đường thẳng cho $\qty{6.4e-8}{Ω m}$, còn bảng cho $\qty{6.86e-8}{Ω m}$, lớn hơn 7 %. Với vonfram ở $\qty{2600}{K}$, đường thẳng cho $\qty{58e-8}{Ω m}$, còn bảng cho $\qty{79e-8}{Ω m}$: đường thẳng thấp hơn 27 %. Vậy @eq:cur-alpha chỉ tốt ở gần nhiệt độ phòng. Tỉ số giữa các giá trị của vonfram ở $\qty{2600}{K}$ và $\qty{293}{K}$ là 15. Một bóng đèn có điện trở $\qty{20}{Ω}$ khi nóng có dây tóc khoảng $\qty{1.3}{Ω}$ khi nguội, và ngay lúc bật, nó lấy dòng điện gấp 15 lần dòng điện bình thường. Đó là lí do bóng đèn thường hỏng đúng lúc được bật. Hệ số góc log-log của đồng trong khoảng từ $\qty{20}{K}$ đến $\qty{40}{K}$ là 4,8, gần với định luật $T^5$ mà lí thuyết lượng tử về dao động của các ion đưa ra.
 
 *Điều còn ngờ.* Đây là các giá trị khuyến nghị, không phải các phép đo riêng lẻ. Mỗi giá trị lấy từ một đường cong trơn đi qua số liệu của nhiều phòng thí nghiệm, và độ bất định của nó là đánh giá của các tác giả. Dưới khoảng $\qty{100}{K}$, điện trở suất phụ thuộc vào độ tinh khiết của mẫu, nên các giá trị thấp trong bảng của đồng chỉ đúng cho đồng có độ tinh khiết cao. Một sợi dây mua ở cửa hàng có giá trị dư lớn hơn mười hay một trăm lần.
 :::

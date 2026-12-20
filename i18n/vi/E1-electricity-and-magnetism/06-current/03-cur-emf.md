@@ -67,7 +67,7 @@ $$ P = I^2 R = \frac{V^2}{R} . $$ {#eq:cur-joule}
 @eq:cur-power đúng cho mọi phần của mạch: một điện trở, một động cơ, một pin đang được sạc. @eq:cur-joule chỉ đúng cho điện trở. Trong một điện trở, công của điện trường không được giữ lại thành động năng của các electron. Theo mô hình Drude, ở mỗi va chạm các electron trao năng lượng này cho các ion, các ion dao động mạnh hơn, và kim loại nóng lên. Nhiệt lượng này là **hiệu ứng Joule**, theo tên James Prescott Joule, người năm 1841 đã phát hiện rằng nó tăng theo bình phương của cường độ dòng điện [@joule1841]. Nó làm nóng ấm đun nước và lò nướng bánh mì, nó làm dây tóc bóng đèn phát sáng, và nó là phần hao phí trên mọi dây dẫn của đường dây tải điện.
 
 ::: example ex:cur-kettle (Một ấm đun nước điện)
-Một ấm đun nước lấy công suất $\qty{2.0}{kW}$ từ lưới điện $\qty{230}{V}$. Tìm (a) cường độ dòng điện qua ấm, (b) điện trở của dây đốt, (c) thời gian để đun $\qty{1.0}{kg}$ nước từ $\qty{20}{°C}$ lên $\qty{100}{°C}$, nếu toàn bộ nhiệt lượng đi vào nước. Mỗi kilôgam nước cần $\qty{4.18e3}{J}$ để nóng thêm một kenvin.
+Một ấm đun nước lấy công suất $\qty{2.0}{kW}$ từ lưới điện $\qty{230}{V}$. Tìm (a) cường độ dòng điện qua ấm, (b) điện trở của dây đốt, (c) thời gian để đun $\qty{1.0}{kg}$ nước từ $\qty{20}{°C}$ lên $\qty{100}{°C}$, nếu toàn bộ nhiệt lượng đi vào nước. Mỗi kilôgam nước cần $\qty{4.18e3}{J}$ để nóng thêm một kelvin.
 
 (a) Theo @eq:cur-power, $I = P/V = \qty{2.0e3}{W}/\qty{230}{V} = \qty{8.7}{A}$.
 

@@ -1,0 +1,8 @@
+# The labels of figs/E1/e1-06-divider.py in Vietnamese.
+'$V_\text{in}$': '$V_\text{in}$'
+'$V_\text{out}$': '$V_\text{out}$'
+'$V_\text{out}\;(\mathrm{V})$': '$V_\text{out}\;(\mathrm{V})$'
+'$\text{no load}$': '$\text{không tải}$'
+'(a)~the divider': '(a)~mạch chia điện áp'
+'(b)~output against the load': '(b)~điện áp ra theo tải'
+'Two panels. The first is a circuit: two input terminals with the voltage V in, and between them the resistors R1 and R2 in series. Two output terminals take the voltage V out across R2, and a load resistor R L, drawn in grey, can be joined across them. The second panel is a graph of V out against the load resistance, from 1 kilohm to 10 megohms on a logarithmic scale. The curve rises from 0.75 volts at 1 kilohm, passes 3.0 volts at 10 kilohms, and comes near the dashed line at 4.5 volts, the output with no load, above about 500 kilohms.': 'Hai hình. Hình thứ nhất là một mạch điện: hai cực vào với điện áp V in, và giữa chúng là hai điện trở R1 và R2 mắc nối tiếp. Hai cực ra lấy điện áp V out trên R2, và một điện trở tải R L, vẽ màu xám, có thể nối vào hai cực đó. Hình thứ hai là đồ thị của V out theo điện trở tải, từ 1 kilôôm tới 10 megaôm trên thang logarit. Đường cong tăng từ 0,75 vôn tại 1 kilôôm, qua 3,0 vôn tại 10 kilôôm, và tiến gần đường nét đứt ở 4,5 vôn, điện áp ra khi không có tải, khi tải lớn hơn khoảng 500 kilôôm.'
