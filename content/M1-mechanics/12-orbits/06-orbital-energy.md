@@ -30,6 +30,10 @@ Before you use these formulas, check their units. A formula of physics that has 
 From $F = Gm_1m_2/r^2$, the constant $G$ has the unit $\mathrm{N\,m^2/kg^2} = \mathrm{m^3\,kg^{-1}\,s^{-2}}$. So $GM$ has the unit $\mathrm{m^3/s^2}$. Then $a^3/(GM)$ has the unit $\mathrm{s^2}$, the square of a time, as in @eq:kepler-third-law. And $GM/r$ has the unit $\mathrm{m^2/s^2}$, the square of a speed, as in @eq:circular-speed and @eq:vis-viva.
 :::
 
+::: lean der:orbit-units
+Lean checks this derivation with the dimensions length L, mass M and time T of Physlib. A force times an area over the square of a mass, $(\mathrm{M\,L\,T^{-2}})\,\mathrm{L^2}/\mathrm{M^2}$, has the dimension $\mathrm{L^3\,M^{-1}\,T^{-2}}$ of $G$. Times a mass, this is $\mathrm{L^3\,T^{-2}}$, the dimension of $GM$. A length cubed over that is $\mathrm{T^2}$, and $\mathrm{L^3\,T^{-2}}$ over a length is $(\mathrm{L/T})^2$. Lean works with dimensions, not with SI units, so the names $\mathrm{N}$, $\mathrm{m}$, $\mathrm{kg}$ and $\mathrm{s}$ are not in its statement.
+:::
+
 ## Escape {#sec:escape}
 
 In Section 12.3 an orbit with $E < 0$ is bound, and an orbit with $E \ge 0$ goes out to infinity. With $E = \tfrac12 mv^2 - GMm/r$, the condition $E \ge 0$ is $v^2 \ge 2GM/r$. This is the escape speed $v_\text{esc} = \sqrt{2GM/r}$ of @der:escape-speed in Chapter 11. The effective potential shows why it holds for every direction of launch, as long as the path does not hit the body.

@@ -29,6 +29,10 @@ $$ \mathbf{v}_{1\mathrm{f}} \cdot \mathbf{v}_{2\mathrm{f}} = 0 . $$ {#eq:right-a
 A dot product of two vectors is zero when one of them is zero or when they are at a right angle. So there are two cases. In a head-on collision body 1 stops and body 2 takes its velocity, as in @sec:collisions-in-1d. In every other collision the two bodies leave at $90^\circ$ to each other.
 :::
 
+::: lean der:equal-masses-right-angle
+Lean checks @eq:right-angle for velocities in a space of any dimension. A body of mass $m \ne 0$ with the velocity $\mathbf{v}_{1\mathrm{i}}$ hits a body of the same mass at rest. If the total momentum and the total kinetic energy after the collision are those before it, then $\mathbf{v}_{1\mathrm{f}} \cdot \mathbf{v}_{2\mathrm{f}} = 0$. The two cases, a head-on collision and a right angle, are the reading of this zero in the text. They are not part of the statement in Lean.
+:::
+
 So the answer to the Predict box is $90^\circ$, and it does not depend on how far off centre the first ball hits. The offset sets how the right angle is shared between the two paths. A hit that is nearly head on sends the second ball nearly straight ahead, fast, and the first ball off nearly sideways, slowly. A grazing hit turns the first ball by only a little and pushes the second ball off nearly sideways, slowly. The sum of the two angles to the first path is always $90^\circ$. The three velocities of @eq:equal-masses-2d make a right triangle with $\mathbf{v}_{1\mathrm{i}}$ as its long side, as @fig:billiards-90-degrees shows.
 
 ::: figure fig:billiards-90-degrees {fig=m1-07-billiards-90-degrees width=1}

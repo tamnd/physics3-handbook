@@ -48,6 +48,10 @@ With @eq:k-cm-rel, the kinetic energy of the two bodies in the lab is
 $$ K = \tfrac12 M v_\mathrm{cm}^2 + \tfrac12 \mu v_\text{rel}^2 . $$ {#eq:k-cm-mu}
 :::
 
+::: lean der:k-cm-mu
+Lean checks @eq:k-cm-mu for velocities in a space of any dimension, with $M = m_1 + m_2 \ne 0$, $\mathbf{v}_\mathrm{cm} = (m_1\mathbf{v}_1 + m_2\mathbf{v}_2)/M$, $\mu = m_1m_2/M$ and $v_\text{rel} = \lvert\mathbf{v}_1 - \mathbf{v}_2\rvert$. Each kinetic energy is $\tfrac12 m\lvert\mathbf{v}\rvert^2$, as in @def:kinetic-energy. Lean does not go through the centre-of-mass frame: it writes each square as a dot product and expands it.
+:::
+
 For the carts of @ex:elastic-two-carts, $\mu = 2.0 \times 1.0/3.0\,\mathrm{kg} = \qty{0.667}{kg}$ and $v_\text{rel} = \qty{3.0}{m/s}$. So $K_\text{rel} = \tfrac12 \times 0.667 \times 3.0^2\,\mathrm{J} = \qty{3.0}{J}$, and $K_\mathrm{cm} = \tfrac12 \times 3.0 \times 2.0^2\,\mathrm{J} = \qty{6.0}{J}$. The sum is the \qty{9.0}{J} of the example.
 
 ## Collisions seen from the centre of mass

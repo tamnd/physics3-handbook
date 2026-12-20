@@ -6,6 +6,7 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ### Added
 
+- Lean boxes in M1 chapter 7 for `der:elastic-1d`, `der:k-cm-mu` and `der:equal-masses-right-angle`, and in chapter 12 for `der:orbit-units` again, from physics3-lean v0.0.7 (en, vi).
 - `lean/book.json` from physics3-lean v0.0.7, with 53 ties of M1: the elastic collision on a line, the kinetic energy of the centre of mass and of the relative motion, and the right angle after a collision of equal masses of chapter 7, the units of the orbit formulas of chapter 12 again, and the ties of v0.0.6. `EDITION` pins physics3-lean v0.0.7 (commit eecece7).
 - `sims/E1/rlc`, a driven series RLC circuit by RK4: its tests check the steady amplitude and phase against V0/|Z| and atan((omega L - 1/(omega C))/R), the half-power points, the width R/L and Q, and the free decay. Its output has the resonance curves and the phase for Q = 2, 10 and 50, the build-up at resonance and the free decay for E1 chapter 11.
 - E1 chapter 8 notes give the results of `sims/E1/biot-savart`: the field of the loop and of a finite solenoid, the region of a Helmholtz pair within 1 and 0.1 percent of the centre field, and the spacing d = 1.116 R that makes the 1 percent region longest, in English and Vietnamese.

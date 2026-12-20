@@ -34,6 +34,10 @@ Trước khi dùng các công thức này, hãy kiểm tra đơn vị của chú
 Từ $F = Gm_1m_2/r^2$, hằng số $G$ có đơn vị $\mathrm{N\,m^2/kg^2} = \mathrm{m^3\,kg^{-1}\,s^{-2}}$. Vậy $GM$ có đơn vị $\mathrm{m^3/s^2}$. Khi đó $a^3/(GM)$ có đơn vị $\mathrm{s^2}$, bình phương của một thời gian, như trong @eq:kepler-third-law. Và $GM/r$ có đơn vị $\mathrm{m^2/s^2}$, bình phương của một tốc độ, như trong @eq:circular-speed và @eq:vis-viva.
 :::
 
+::: lean der:orbit-units
+Lean kiểm tra phép suy ra này với các thứ nguyên độ dài L, khối lượng M và thời gian T của Physlib. Một lực nhân với một diện tích rồi chia cho bình phương của một khối lượng, $(\mathrm{M\,L\,T^{-2}})\,\mathrm{L^2}/\mathrm{M^2}$, có thứ nguyên $\mathrm{L^3\,M^{-1}\,T^{-2}}$ của $G$. Nhân với một khối lượng, ta được $\mathrm{L^3\,T^{-2}}$, thứ nguyên của $GM$. Lập phương của một độ dài chia cho thứ nguyên đó là $\mathrm{T^2}$, và $\mathrm{L^3\,T^{-2}}$ chia cho một độ dài là $(\mathrm{L/T})^2$. Lean làm việc với thứ nguyên, không làm việc với đơn vị SI, nên các tên $\mathrm{N}$, $\mathrm{m}$, $\mathrm{kg}$ và $\mathrm{s}$ không có trong phát biểu của nó.
+:::
+
 ## Thoát {#sec:escape}
 
 Ở Mục 12.3, một quỹ đạo với $E < 0$ là quỹ đạo liên kết, và một quỹ đạo với $E \ge 0$ đi ra xa vô cùng. Với $E = \tfrac12 mv^2 - GMm/r$, điều kiện $E \ge 0$ là $v^2 \ge 2GM/r$. Đây là tốc độ thoát $v_\text{esc} = \sqrt{2GM/r}$ của @der:escape-speed ở Chương 11. Thế năng hiệu dụng cho thấy vì sao điều kiện này đúng với mọi hướng phóng, miễn là đường đi không đâm vào vật ở tâm.
