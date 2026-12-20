@@ -1,0 +1,9 @@
+key: iso1993
+type: standard
+title: "Acoustics: Attenuation of sound during propagation outdoors, Part 1: Calculation of the absorption of sound by the atmosphere"
+publisher: International Organization for Standardization
+year: 1993
+number: ISO 9613-1:1993
+url: https://www.iso.org/standard/17426.html
+open: false
+note: The standard formulas for the absorption of sound by air against frequency, temperature and humidity. Chapter 11 takes from them the absorption coefficients at 1 kHz and 8 kHz in air at 20 degrees Celsius and 50 percent humidity.

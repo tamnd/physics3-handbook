@@ -1,0 +1,5 @@
+# The labels of figs/M2/m2-11-doppler-observer.py in Vietnamese.
+'observer at rest': 'người quan sát đứng yên'
+'observer moving toward the source': 'người quan sát đi về phía nguồn'
+'crests': 'các đỉnh sóng'
+'A graph of position x against time t. Parallel grey lines rising to the right are the crests that move away from a source at x equal to 0 at the speed v. A horizontal line is an observer at rest; dots mark the crests it meets, one each period. A line that slopes down is an observer who moves toward the source at half the speed of sound; its dots, where it meets the crests, are closer together in time.': 'Đồ thị vị trí x theo thời gian t. Các đường song song màu xám đi lên về bên phải là các đỉnh sóng đi ra xa một nguồn ở x bằng 0 với tốc độ v. Một đường nằm ngang là một người quan sát đứng yên; các chấm đánh dấu các đỉnh sóng mà người đó gặp, mỗi chu kì một lần. Một đường đi xuống là một người quan sát đi về phía nguồn với nửa tốc độ âm; các chấm của người đó, nơi người đó gặp các đỉnh sóng, gần nhau hơn về thời gian.'

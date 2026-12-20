@@ -1,0 +1,6 @@
+# The labels of figs/M2/m2-11-opening.py in Vietnamese.
+'(a)~Chladni figures, $f_1 < f_2 < f_3 < f_4$': '(a)~Hình Chladni, $f_1 < f_2 < f_3 < f_4$'
+'(b)~a horn passing at 30 m/s': '(b)~còi xe chạy qua ở 30 m/s'
+'coming': 'đang tới'
+'going': 'đang đi xa'
+'Left: four square plates seen from above, with sand on them. Each plate vibrates at one frequency, and the sand gathers along the lines that do not move. The patterns get finer as the frequency rises, from two simple lines to a lace of curves. Right: the computed frequency heard from the 400 hertz horn of a car that passes at 30 metres per second, 10 metres away, against time. The frequency is near 438 hertz while the car comes, drops quickly as it passes, and is near 368 hertz as it goes away.': 'Trái: bốn tấm vuông nhìn từ trên xuống, có rắc cát. Mỗi tấm dao động ở một tần số, và cát tụ lại dọc các đường không chuyển động. Tần số càng cao thì hình càng mịn, từ hai đường đơn giản tới một mạng đường cong. Phải: tần số tính được nghe từ còi 400 héc của một ô tô chạy qua với tốc độ 30 mét trên giây, cách người nghe 10 mét, theo thời gian. Tần số gần 438 héc khi xe tới, giảm nhanh khi xe đi qua, và gần 368 héc khi xe đi xa.'

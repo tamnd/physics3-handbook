@@ -1,0 +1,4 @@
+# The labels of figs/M2/m2-11-predict-overtones.py in Vietnamese.
+'(a)~a string': '(a)~một sợi dây'
+'(b)~a drum': '(b)~một cái trống'
+'Two spectra side by side, frequency from 0 to 450 hertz. Left, a string: four equal spikes at 100, 200, 300 and 400 hertz. Right, a drum: one spike at 100 hertz, and a question mark where the next frequency should go.': 'Hai phổ đặt cạnh nhau, tần số từ 0 tới 450 héc. Trái, một sợi dây: bốn vạch bằng nhau ở 100, 200, 300 và 400 héc. Phải, một cái trống: một vạch ở 100 héc, và một dấu hỏi ở chỗ tần số tiếp theo sẽ nằm.'

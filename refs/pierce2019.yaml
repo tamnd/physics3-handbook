@@ -1,0 +1,11 @@
+key: pierce2019
+type: book
+authors: [Allan D. Pierce]
+title: "Acoustics: An Introduction to Its Physical Principles and Applications"
+edition: 3
+publisher: Springer
+year: 2019
+isbn: 978-3-030-11213-4
+doi: 10.1007/978-3-030-11214-1
+open: false
+note: A graduate text of acoustics. Chapter 11 uses its treatment of the sound of a point source and of the reflected sound in a room, where the level depends on the absorption of the walls.

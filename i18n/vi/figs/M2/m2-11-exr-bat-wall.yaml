@@ -1,0 +1,6 @@
+# The labels of figs/M2/m2-11-exr-bat-wall.py in Vietnamese.
+'bat': 'dơi'
+'call': 'tiếng kêu'
+'echo': 'tiếng vọng'
+'wall': 'tường'
+'A bat at the left flies to the right toward a vertical wall with the speed 5.0 metres per second. Arcs of the call spread to the right from the bat toward the wall. Arcs of the echo come back to the left from the wall toward the bat.': 'Một con dơi ở bên trái bay sang phải về phía một bức tường thẳng đứng với tốc độ 5,0 mét trên giây. Các cung của tiếng kêu lan sang phải từ con dơi về phía bức tường. Các cung của tiếng vọng quay lại sang trái từ bức tường về phía con dơi.'

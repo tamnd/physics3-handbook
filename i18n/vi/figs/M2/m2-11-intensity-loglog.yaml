@@ -1,0 +1,6 @@
+# The labels of figs/M2/m2-11-intensity-loglog.py in Vietnamese.
+'slope -2': 'hệ số góc -2'
+'line source 10 m long': 'nguồn thẳng dài 10 m'
+'room': 'căn phòng'
+'absorption, 8 kHz': 'hấp thụ, 8 kHz'
+'A graph of intensity against distance, both on logarithmic scales from 0.1 to 1000 metres and from 10 to the minus 8 to 10 watts per square metre. A straight line of slope minus 2 is the inverse square law for 1 watt, with points at 1 metre and 10 metres. A dashed curve for a line source 10 metres long lies below it close to the source with a slope of minus 1 and joins it far away. A dotted curve for a room flattens out beyond about 1 metre. A dash dot curve for absorption at 8 kilohertz bends down below the line beyond about 50 metres.': 'Đồ thị cường độ theo khoảng cách, cả hai theo thang logarit, từ 0,1 tới 1000 mét và từ 10 mũ trừ 8 tới 10 oát trên mét vuông. Một đường thẳng có hệ số góc trừ 2 là định luật nghịch đảo bình phương cho 1 oát, với các điểm ở 1 mét và 10 mét. Một đường cong đứt nét cho một nguồn thẳng dài 10 mét nằm dưới nó ở gần nguồn với hệ số góc trừ 1 và nhập vào nó ở xa. Một đường cong chấm chấm cho một căn phòng nằm ngang ra từ khoảng 1 mét trở đi. Một đường cong gạch chấm cho sự hấp thụ ở 8 kilohéc uốn xuống dưới đường thẳng từ khoảng 50 mét trở đi.'

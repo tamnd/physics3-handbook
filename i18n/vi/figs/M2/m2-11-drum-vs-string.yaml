@@ -1,0 +1,4 @@
+# The labels of figs/M2/m2-11-drum-vs-string.py in Vietnamese.
+'string': 'dây'
+'drum': 'trống'
+'Two rows of spikes on one scale of frequency divided by the lowest frequency, from 0 to 4. Top row, a string: spikes at exactly 1, 2, 3 and 4, on the dotted lines of the whole numbers. Bottom row, a drum: spikes at 1, 1.59, 2.14, 2.30, 2.65, 2.92, 3.16, 3.50, 3.60 and 3.65. Only the first sits on a whole number, and above 3 the spikes crowd together.': 'Hai hàng vạch trên cùng một thang tần số chia cho tần số thấp nhất, từ 0 tới 4. Hàng trên, một sợi dây: các vạch đúng ở 1, 2, 3 và 4, trên các đường chấm của các số nguyên. Hàng dưới, một cái trống: các vạch ở 1, 1,59, 2,14, 2,30, 2,65, 2,92, 3,16, 3,50, 3,60 và 3,65. Chỉ vạch đầu tiên nằm trên một số nguyên, và trên 3 các vạch dồn sát vào nhau.'

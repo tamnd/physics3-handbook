@@ -818,6 +818,90 @@
   dim: M
   unit: kg
   home: M2/01-harmonic-oscillator
+
+# Chapter 11, Waves in two and three dimensions
+- symbol: k
+  name: wave number
+  dim: L^-1
+  unit: rad/m
+  home: M2/11-waves-in-space
+- symbol: \lambda
+  name: wavelength
+  dim: L
+  unit: m
+  home: M2/11-waves-in-space
+- symbol: \mu
+  name: mass per length of a string
+  dim: M L^-1
+  unit: kg/m
+  home: M2/11-waves-in-space
+- symbol: A
+  name: amplitude of a wave
+  dim: L
+  unit: m
+  home: M2/11-waves-in-space
+- symbol: \sigma
+  name: mass per area of a membrane
+  dim: M L^-2
+  unit: kg/m^2
+  home: M2/11-waves-in-space
+- symbol: S
+  name: tension per length of a membrane
+  dim: M T^-2
+  unit: N/m
+  home: M2/11-waves-in-space
+- symbol: L_x
+  name: length of a side of a rectangular membrane
+  dim: L
+  unit: m
+  home: M2/11-waves-in-space
+- symbol: L_y
+  name: length of a side of a rectangular membrane
+  dim: L
+  unit: m
+  home: M2/11-waves-in-space
+- symbol: R
+  name: radius of a circular membrane
+  dim: L
+  unit: m
+  home: M2/11-waves-in-space
+- symbol: I
+  name: intensity of a wave, power per area
+  dim: M T^-3
+  unit: W/m^2
+  home: M2/11-waves-in-space
+- symbol: P
+  name: power carried by a wave
+  dim: M L^2 T^-3
+  unit: W
+  home: M2/11-waves-in-space
+- symbol: v_\mathrm{src}
+  name: speed of a source
+  dim: L T^-1
+  unit: m/s
+  home: M2/11-waves-in-space
+- symbol: v_\mathrm{obs}
+  name: speed of an observer
+  dim: L T^-1
+  unit: m/s
+  home: M2/11-waves-in-space
+- symbol: f'
+  name: frequency that the observer measures
+  dim: T^-1
+  unit: Hz
+  home: M2/11-waves-in-space
+- symbol: \alpha
+  name: absorption coefficient of sound in air
+  dim: L^-1
+  unit: 1/m
+  home: M2/11-waves-in-space
+- symbol: \theta_\mathrm{M}
+  name: Mach angle
+  dim: 1
+  unit: rad
+  home: M2/11-waves-in-space
+
+
 # E1 Electricity and Magnetism
 
 - symbol: q
