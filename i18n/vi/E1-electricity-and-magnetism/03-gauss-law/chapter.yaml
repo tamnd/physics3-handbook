@@ -6,6 +6,6 @@ sims: []
 data: [carnegie-curve]
 sources: [chapman2015, dziewonski1981, faraday1843, feynman1964, griffiths2017, harrison2013, purcell2013, williams1971]
 source: content/E1-electricity-and-magnetism/03-gauss-law/chapter.yaml
-source_hash: "93fd31c2"
+source_hash: "18fd5008"
 translator: agent:e1ch03
 reviewed_by: ""
