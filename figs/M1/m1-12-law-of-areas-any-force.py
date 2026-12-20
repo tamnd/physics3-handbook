@@ -48,7 +48,7 @@ def any_force(pa, pb):
     for k in range(16):
         pa.point(position(A, E, k / 16), r=1.4)
     pa.point((0, 0), r=2.6)
-    pa.label((-0.04, -0.04), r"F \propto 1/r^2", pos="below left", size="footnotesize")
+    pa.label((-0.02, -0.13), r"F \propto 1/r^2", pos="below left", size="footnotesize")
     pa.caption = "gravity: centre of force at a focus"
 
     pb.view(-1.2, 1.2, -0.9, 0.9)

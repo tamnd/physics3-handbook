@@ -1,0 +1,5 @@
+# The labels of figs/M1/m1-12-same-period.py in Vietnamese.
+'(a)~the same $a$': '(a)~cùng $a$'
+'(b)~the area swept': '(b)~diện tích quét được'
+'$\text{area}$': '$\text{diện tích}$'
+'Two panels. Left: a circle and a long thin ellipse around the same focus F, with the same semi-major axis a. Twelve dots on each mark equal steps of time; on the ellipse they are far apart near F and crowded at the far end. Right: the area swept from F against the time; two straight lines from zero, the one of the circle steeper and reaching pi a squared, the one of the ellipse reaching pi a b, both at the same time T.': 'Hai hình. Bên trái: một đường tròn và một elip dài hẹp quanh cùng một tiêu điểm F, có cùng bán trục lớn a. Mười hai chấm trên mỗi quỹ đạo đánh dấu các bước thời gian bằng nhau; trên elip các chấm thưa ở gần F và dày ở đầu xa. Bên phải: diện tích quét được từ F theo thời gian; hai đường thẳng đi từ không, đường của đường tròn dốc hơn và đạt tới pi a bình phương, đường của elip đạt tới pi a b, cả hai tại cùng một thời điểm T.'

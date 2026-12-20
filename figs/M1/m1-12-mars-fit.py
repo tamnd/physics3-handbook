@@ -15,6 +15,7 @@ from _m1_12 import AU
 from _m1_12_mars import fit_orbit, mars
 
 from phb.figlib import FULL, figure, style
+from phb.figlib.tikz import MARK
 
 T, X = mars()
 R = np.linalg.norm(X, axis=1)
@@ -49,7 +50,7 @@ def mars_fit(pa, pb):
         pa.point((x * k, y), r=0.8, color="accent")
     th = np.radians(np.linspace(0, 360, 361))
     pa.path(np.column_stack([np.linspace(0, 360, 361) * k, C[0] + C[1] * np.cos(th) + C[2] * np.sin(th)]),
-            color="ink", width=style.CTRL)
+            color="ink", width=style.CTRL, layer=MARK)          # over the dots, which hide a line below them
     pa.caption = "the fit"
 
     pb.view(2018.3, 2025.6, -25, 22)

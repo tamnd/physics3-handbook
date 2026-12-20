@@ -1,0 +1,6 @@
+# The labels of figs/M1/m1-12-gravity-at-height.py in Vietnamese.
+'station': 'trạm'
+'(a)~gravity against height': '(a)~gia tốc rơi tự do theo độ cao'
+'Earth': 'Trái Đất'
+'(b)~falling together': '(b)~cùng rơi'
+'Two panels. Left: a graph of the acceleration of free fall against the height, from 0 to 2000 km. The coloured curve falls slowly from 9.80 metres per second squared on the ground; at the station, 417 km up, a dot marks 8.63, far from zero. Right: the station as a box with a person floating inside, not touching the floor. Arrows of the same length, labelled g, point down from both toward the Earth, a curved line below. An arrow v along the motion points to the side, and a label says F_N = 0.': 'Hai hình. Bên trái: đồ thị gia tốc rơi tự do theo độ cao, từ 0 đến 2000 km. Đường tô màu giảm chậm từ 9,80 mét trên giây bình phương ở mặt đất; tại trạm, cao 417 km, một chấm ghi 8,63, khác xa không. Bên phải: trạm là một hộp với một người lơ lửng bên trong, không chạm sàn. Các mũi tên dài bằng nhau, ghi g, hướng xuống từ cả hai về phía Trái Đất, một đường cong ở dưới. Một mũi tên v dọc theo chuyển động hướng sang bên, và một nhãn ghi F_N = 0.'

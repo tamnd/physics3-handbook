@@ -1,0 +1,6 @@
+# The labels of figs/M1/m1-12-mars-areas.py in Vietnamese.
+'$\text{year}$': '$\text{năm}$'
+'$\text{value}/\text{mean}$': '$\text{giá trị}/\text{trung bình}$'
+'(a)~speed and area': '(a)~tốc độ và diện tích'
+'(b)~the area, enlarged': '(b)~diện tích, phóng to'
+'Two graphs against the year from 2019 to 2025. Left: the speed of Mars and the area swept in each 5 days, each divided by its mean. The speed rises and falls three times between about 0.91 and 1.10; the area is a flat line at 1. Right: the small changes of the area, in parts in 100 000. The dots follow smooth waves between about minus 12 and plus 11, lowest once in each orbit.': 'Hai đồ thị theo năm từ 2019 đến 2025. Bên trái: tốc độ của Sao Hỏa và diện tích quét trong mỗi 5 ngày, mỗi đại lượng chia cho giá trị trung bình của nó. Tốc độ tăng và giảm ba lần trong khoảng từ 0,91 đến 1,10; diện tích là một đường phẳng tại 1. Bên phải: những thay đổi nhỏ của diện tích, tính bằng phần trên 100 000. Các chấm đi theo những sóng trơn trong khoảng từ âm 12 đến 11, thấp nhất một lần trong mỗi vòng quỹ đạo.'

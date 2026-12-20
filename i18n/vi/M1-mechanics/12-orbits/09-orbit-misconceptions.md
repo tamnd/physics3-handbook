@@ -1,7 +1,7 @@
 ---
 title: Những quan niệm sai về quỹ đạo
 source: content/M1-mechanics/12-orbits/09-orbit-misconceptions.md
-source_hash: "b104a54f"
+source_hash: "3e51bd00"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Quỹ đạo ở xa đời sống hằng ngày, và những hình ảnh mà ngư
 
 *Vì sao nó có vẻ đúng.* Trên mặt đất, mọi vật chuyển động đều dừng lại nếu không có gì đẩy nó, vì ma sát và không khí lấy đi chuyển động của nó.
 
-*Vật lí.* Không cần lực nào dọc theo chuyển động. Khi không có lực, một vật chuyển động trên một đường thẳng với tốc độ không đổi. Trọng lực là lực duy nhất tác dụng lên vệ tinh, và nó hướng vào tâm Trái Đất, vuông góc với chuyển động trên một đường tròn. Vậy nó làm cong đường đi và không làm thay đổi tốc độ. Vệ tinh luôn luôn rơi, và mặt đất cong đi bên dưới nó nhanh đúng bằng tốc độ nó rơi. Đây là quỹ đạo tròn của @sec:circular-orbits. Chỉ cần động cơ để bù phần mà không khí loãng lấy đi, như với trạm của @sec:iss.
+*Vật lí.* Không cần lực nào dọc theo chuyển động. Khi không có lực, một vật chuyển động trên một đường thẳng với tốc độ không đổi. Ở trên lớp không khí, trọng lực là lực duy nhất tác dụng lên vệ tinh, và nó hướng vào tâm Trái Đất, vuông góc với chuyển động trên một đường tròn. Vậy nó làm cong đường đi và không làm thay đổi tốc độ. Vệ tinh luôn luôn rơi, và mặt đất cong đi bên dưới nó nhanh đúng bằng tốc độ nó rơi. Đây là quỹ đạo tròn của @sec:circular-orbits. Chỉ cần động cơ để bù phần mà không khí loãng lấy đi, như với trạm của @sec:iss.
 :::
 
 ::: misconception mis:orbit-weightless (Trên trạm vũ trụ không có trọng lực)
@@ -21,7 +21,11 @@ Quỹ đạo ở xa đời sống hằng ngày, và những hình ảnh mà ngư
 
 *Vì sao nó có vẻ đúng.* Phi hành đoàn lơ lửng, và phim ảnh nói "không trọng lực".
 
-*Vật lí.* Ở độ cao của trạm, 417 km, trọng trường là $8{,}63\ \mathrm{m/s^2}$, bằng 88 phần trăm giá trị trên mặt đất. Không có nó, trạm sẽ bay đi theo một đường thẳng. Phi hành đoàn lơ lửng vì họ và trạm cùng rơi với cùng một gia tốc, nên sàn không tác dụng lực lên họ. Bạn cảm thấy điều tương tự trong một khoảnh khắc ở đỉnh của một cú nhảy. Xem @sec:iss.
+*Vật lí.* Ở độ cao của trạm, 417 km, trọng trường là $8{,}63\ \mathrm{m/s^2}$, bằng 88 phần trăm giá trị trên mặt đất. Không có nó, trạm sẽ bay đi theo một đường thẳng. Phi hành đoàn lơ lửng vì họ và trạm cùng rơi với cùng một gia tốc, nên sàn không tác dụng lực lên họ. Bạn cảm thấy điều tương tự trong một cú nhảy, khi chân bạn rời khỏi mặt đất. Xem @sec:iss. @fig:gravity-at-height cho thấy trọng lực theo độ cao, và trạm cùng phi hành đoàn khi họ rơi.
+:::
+
+::: figure fig:gravity-at-height {fig=m1-12-gravity-at-height width=1.0 alt="Two panels. Left: a graph of the acceleration of free fall against the height, from 0 to 2000 km. The coloured curve falls slowly from 9.80 metres per second squared on the ground; at the station, 417 km up, a dot marks 8.63, far from zero. Right: the station as a box with a person floating inside, not touching the floor. Arrows of the same length, labelled g, point down from both toward the Earth, a curved line below. An arrow v along the motion points to the side, and a label says F_N = 0."}
+Trọng lực ở độ cao của trạm vũ trụ. (a) Gia tốc rơi tự do $g = GM_\oplus/(R_\oplus + h)^2$ theo độ cao $h$ so với mặt đất. Tại trạm, $h = 417\ \mathrm{km}$, nó bằng $8{,}63\ \mathrm{m/s^2}$, 88 phần trăm của $9{,}80\ \mathrm{m/s^2}$ trên mặt đất. (b) Trạm và phi hành đoàn rơi về phía Trái Đất với cùng một gia tốc $\mathbf{g}$, nên sàn không đẩy lên phi hành đoàn: $F_N = 0$. Tốc độ $\mathbf{v}$ của họ dọc theo quỹ đạo giữ cho họ không chạm tới mặt đất.
 :::
 
 ::: misconception mis:seasons-distance (Các mùa là do khoảng cách đến Mặt Trời)
@@ -29,7 +33,11 @@ Quỹ đạo ở xa đời sống hằng ngày, và những hình ảnh mà ngư
 
 *Vì sao nó có vẻ đúng.* Gần đống lửa thì ấm hơn ở xa, và hình vẽ quỹ đạo của Trái Đất thường vẽ nó thành một elip dài.
 
-*Vật lí.* Quỹ đạo của Trái Đất có $e = 0{,}0167$. Khoảng cách của nó đến Mặt Trời chỉ thay đổi 3,4 phần trăm, và ánh sáng Mặt Trời thay đổi khoảng 7 phần trăm. Trái Đất gần Mặt Trời nhất vào đầu tháng Giêng, trong mùa đông ở bắc bán cầu và mùa hè ở nam bán cầu, và hai nửa Trái Đất có các mùa vào những thời điểm ngược nhau. Các mùa đến từ độ nghiêng $23{,}4^\circ$ của trục Trái Đất, làm thay đổi độ cao của Mặt Trời trên bầu trời và độ dài của ngày. Khoảng cách chỉ làm mùa xuân và mùa hè ở bắc bán cầu cộng lại dài hơn mùa thu và mùa đông 7,5 ngày, theo định luật diện tích: xem @est:seasons trong @sec:law-of-areas.
+*Vật lí.* Quỹ đạo của Trái Đất có $e = 0{,}0167$. Khoảng cách của nó đến Mặt Trời chỉ thay đổi 3,4 phần trăm, và ánh sáng Mặt Trời thay đổi khoảng 7 phần trăm. Trái Đất gần Mặt Trời nhất vào đầu tháng Giêng, trong mùa đông ở bắc bán cầu và mùa hè ở nam bán cầu, và hai nửa Trái Đất có các mùa vào những thời điểm ngược nhau. Các mùa đến từ độ nghiêng $23{,}4^\circ$ của trục Trái Đất, làm thay đổi độ cao của Mặt Trời trên bầu trời và độ dài của ngày. Khoảng cách chỉ làm mùa xuân và mùa hè ở bắc bán cầu cộng lại dài hơn mùa thu và mùa đông 7,5 ngày, theo định luật diện tích: xem @est:seasons trong @sec:law-of-areas. @fig:seasons so sánh quan niệm với quỹ đạo đúng tỉ lệ và cho thấy độ nghiêng của trục.
+:::
+
+::: figure fig:seasons {fig=m1-12-seasons width=1.0 alt="Three panels. Left: a long ellipse in grey with the Sun near its right end; the near point is marked summer and the far point winter. Middle: the orbit of the Earth to scale, a coloured curve that looks like a circle, with the Sun almost at its centre; the January point is 0.983 au from the Sun and the July point 1.017 au. Right: the Earth in January and in July on either side of the Sun, not to scale. Its axis leans by 23.4 degrees the same way in both places: away from the Sun in January and toward it in July."}
+Các mùa và quỹ đạo của Trái Đất. (a) Quan niệm: một elip dài, ở đây vẽ với $e = 0{,}6$, có mùa hè ở điểm gần và mùa đông ở điểm xa. (b) Quỹ đạo của Trái Đất đúng tỉ lệ, $e = 0{,}0167$. Nó trông như một đường tròn, với Mặt Trời $S$ gần như ở tâm. Trái Đất cách Mặt Trời $0{,}983\ \mathrm{au}$ vào đầu tháng Giêng và $1{,}017\ \mathrm{au}$ vào đầu tháng Bảy. (c) Nguyên nhân của các mùa, không đúng tỉ lệ. Trục của Trái Đất giữ nguyên hướng trong không gian, nghiêng $23{,}4^\circ$ so với pháp tuyến của mặt phẳng quỹ đạo. Vào tháng Giêng đầu bắc của trục nghiêng ra xa Mặt Trời, và ở bắc bán cầu là mùa đông. Vào tháng Bảy nó nghiêng về phía Mặt Trời, và ở bắc bán cầu là mùa hè.
 :::
 
 ::: misconception mis:sun-at-centre (Mặt Trời ở tâm quỹ đạo)

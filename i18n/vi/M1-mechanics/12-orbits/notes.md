@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/M1-mechanics/12-orbits/notes.md
-source_hash: "a363096b"
+source_hash: "1e7bcd82"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -20,13 +20,13 @@ Chứng minh định luật diện tích của Newton, Mệnh đề 1 của Quy�
 
 ## Ứng dụng ngày nay
 
-- Mỗi vệ tinh GPS đi hai vòng quanh Trái Đất trong một ngày sao, với $T = 43\,082\ \mathrm{s}$. Định luật III cho bán kính quỹ đạo $a = (GM_\oplus T^2/4\pi^2)^{1/3} = 26\,560\ \mathrm{km}$, cao khoảng 20 200 km so với mặt đất. Máy thu tính vị trí của từng vệ tinh từ các yếu tố quỹ đạo mà vệ tinh phát xuống, gồm $a$, $e$ và các góc của chương này, cùng với những hiệu chỉnh nhỏ.
+- Mỗi vệ tinh GPS đi hai vòng quanh Trái Đất trong một ngày sao, trên quỹ đạo bán kính $26\,562\ \mathrm{km}$ mà @sec:gps tìm được từ định luật III. Máy thu tính vị trí của từng vệ tinh từ các yếu tố quỹ đạo mà vệ tinh phát xuống, gồm $a$, $e$ và các góc của chương này, cùng với những hiệu chỉnh nhỏ.
 - Năm 1995, Michel Mayor và Didier Queloz thấy ngôi sao 51 Pegasi lúc tiến lại gần ta, lúc lùi ra xa, với chu kì 4,2293 ngày và tốc độ khoảng 59 m/s [@mayor1995]. Định luật III, cùng với khối lượng của ngôi sao, đặt hành tinh của nó ở khoảng 0,05 au, chưa đến một phần bảy khoảng cách từ Sao Thủy đến Mặt Trời. Từ đó, hàng nghìn hành tinh của các ngôi sao khác đã được tìm thấy bằng cùng phương pháp này, và bằng sự mờ đi của ngôi sao khi một hành tinh đi ngang qua nó.
 - Gần như mọi khối lượng trong hệ Mặt Trời đều tìm được từ một quỹ đạo và định luật III: khối lượng Mặt Trời từ các hành tinh, khối lượng Sao Mộc từ các vệ tinh của nó (@exr:ganymede-jupiter), và khối lượng một tiểu hành tinh từ một tàu vũ trụ bay ngang qua hay bay quanh nó.
 
 ## Đi tiếp đến đâu
 
-Các mục 12.5 đến 12.7 dùng năng lượng của quỹ đạo cho định luật III với hai vật, cho sự thoát, cho việc chuyển từ quỹ đạo này sang quỹ đạo khác và cho các vệ tinh của Trái Đất. Chương 13 xét các hệ quy chiếu quay. Một người quan sát quay cùng vật thấy một lực li tâm $m\dot\theta^2 r = L^2/(mr^3)$, chính là lực ứng với số hạng $L^2/(2mr^2)$ trong thế năng hiệu dụng. Tập M3 (Cơ học giải tích) suy ra $\mathbf{L}$ không đổi và vectơ tâm sai không đổi từ các đối xứng của bài toán Kepler, bằng định lí Noether và phương pháp Hamilton và Jacobi. Tập M9 (Cơ học thiên thể và Động lực học du hành vũ trụ) thêm lực hút của các hành tinh khác và khớp quỹ đạo với số liệu theo dõi. Trong Tập Q2 (Cơ học lượng tử), cùng thế năng hiệu dụng đó, với $L^2$ thay bằng $\ell(\ell+1)\hbar^2$, cho các mức năng lượng của nguyên tử hiđrô. Ở đó vectơ tâm sai giải thích vì sao các mức có $\ell$ khác nhau và cùng $n$ có cùng năng lượng. Trong Tập R2 (Thuyết tương đối rộng), thế năng hiệu dụng có thêm một số hạng theo $1/r^3$, và elip quay chậm; với Sao Thủy góc quay là 43″ mỗi thế kỉ.
+Các mục 12.5 đến 12.7 cho vật trung tâm chuyển động, điều này đưa cả hai khối lượng vào định luật III. Các mục này cũng dùng năng lượng của quỹ đạo cho sự thoát, cho việc chuyển từ quỹ đạo này sang quỹ đạo khác và cho các vệ tinh của Trái Đất. Chương 13 xét các hệ quy chiếu quay. Một người quan sát quay cùng vật thấy một lực li tâm $m\dot\theta^2 r = L^2/(mr^3)$, chính là lực ứng với số hạng $L^2/(2mr^2)$ trong thế năng hiệu dụng. Tập M3 (Cơ học giải tích) suy ra $\mathbf{L}$ không đổi và vectơ tâm sai không đổi từ các đối xứng của bài toán Kepler, bằng định lí Noether và phương pháp Hamilton và Jacobi. Tập M9 (Cơ học thiên thể và Động lực học du hành vũ trụ) thêm lực hút của các hành tinh khác và khớp quỹ đạo với số liệu theo dõi. Trong Tập Q2 (Cơ học lượng tử), cùng thế năng hiệu dụng đó, với $L^2$ thay bằng $\ell(\ell+1)\hbar^2$, cho các mức năng lượng của nguyên tử hiđrô. Ở đó vectơ tâm sai giải thích vì sao các mức có $\ell$ khác nhau và cùng $n$ có cùng năng lượng. Trong Tập R2 (Thuyết tương đối rộng), thế năng hiệu dụng có thêm một số hạng theo $1/r^3$, và elip quay chậm; với Sao Thủy góc quay là 43″ mỗi thế kỉ.
 
 ## Sách tham khảo khác
 

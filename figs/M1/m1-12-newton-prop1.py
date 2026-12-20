@@ -9,7 +9,7 @@ SBC and SCD have equal areas.
 
 import numpy as np
 
-from phb.figlib import FULL, figure, style
+from phb.figlib import figure, style
 
 S = np.array([0.0, 0.0])
 A = np.array([-2.2, 1.0])
@@ -34,7 +34,7 @@ ALT = ("A point S near the bottom. A broken path of three straight steps, A to B
        "shaded and have equal areas.")
 
 
-@figure("m1-12-newton-prop1", size=(FULL, 2.4), alt=ALT)
+@figure("m1-12-newton-prop1", size=(4.75, 2.2), alt=ALT)
 def newton_prop1(c):
     for (p, q), k in (((A, B), 0.72), ((B, C), 0.85), ((C, D), 0.72)):
         c.region([S, p, q], color="accent", k=k)

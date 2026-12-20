@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="173.98pt" height="141.93pt" viewBox="0 0 173.98 141.93">
 <!-- figure m1-12-e-from-energy from figs/M1/m1-12-e-from-energy.py, function e_from_energy; fig:e-from-energy -->
-<metadata id="m3-figure">{"name": "m1-12-e-from-energy", "source": "figs/M1/m1-12-e-from-energy.py", "function": "e_from_energy", "labels": ["fig:e-from-energy"], "sha256": "5b283b50a18cb6b18cf2be1b848d65095bf67c4cf68ef360661e6313b33d215c", "alt": "A graph of the eccentricity against the energy. It starts at zero at the least energy, rises to one at zero energy and goes on rising above one. Below one the orbits are ellipses, at one a parabola, above one hyperbolas."}</metadata>
+<metadata id="m3-figure">{"name": "m1-12-e-from-energy", "source": "figs/M1/m1-12-e-from-energy.py", "function": "e_from_energy", "labels": ["fig:e-from-energy"], "sha256": "4b560bd92936859e87ef5e0cdb4ae816a53af176314437ff2adff19619110bbb", "alt": "A graph of the eccentricity against the energy. It starts at zero at the least energy, rises to one at zero energy and goes on rising above one. Below one the orbits are ellipses, at one a parabola, above one hyperbolas."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -160,21 +160,21 @@
 <use xlink:href="#glyph-3-13" x="71.008" y="95.2"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-8" x="83.775" y="65.54"/>
-<use xlink:href="#glyph-3-9" x="87.611" y="65.54"/>
-<use xlink:href="#glyph-3-8" x="91.706" y="65.54"/>
+<use xlink:href="#glyph-3-8" x="106.169" y="46.152"/>
+<use xlink:href="#glyph-3-9" x="110.004" y="46.152"/>
+<use xlink:href="#glyph-3-8" x="114.1" y="46.152"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-14" x="97.783" y="65.54"/>
-<use xlink:href="#glyph-3-15" x="102.604" y="65.54"/>
-<use xlink:href="#glyph-3-13" x="107.219" y="65.54"/>
+<use xlink:href="#glyph-3-14" x="120.176" y="46.152"/>
+<use xlink:href="#glyph-3-15" x="124.998" y="46.152"/>
+<use xlink:href="#glyph-3-13" x="129.613" y="46.152"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-10" x="111.933" y="65.54"/>
-<use xlink:href="#glyph-3-16" x="115.939" y="65.54"/>
+<use xlink:href="#glyph-3-10" x="134.327" y="46.152"/>
+<use xlink:href="#glyph-3-16" x="138.333" y="46.152"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-17" x="120.447" y="65.54"/>
-<use xlink:href="#glyph-3-11" x="124.964" y="65.54"/>
+<use xlink:href="#glyph-3-17" x="142.841" y="46.152"/>
+<use xlink:href="#glyph-3-11" x="147.358" y="46.152"/>
 </g>
 </svg>

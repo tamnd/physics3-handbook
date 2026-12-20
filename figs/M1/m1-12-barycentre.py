@@ -27,14 +27,15 @@ ALT = ("Two panels. Left: a circle for the Earth with a cross at its centre and 
 def barycentre(pa, pb):
     for c, rad, d, body, other in ((pa, R_E, D_EM, "Earth", "Moon"), (pb, R_SUN, D_SJ, "Sun", "Jupiter")):
         x = d / rad
-        c.view(-1.3, 2.25, -1.2, 1.2)
+        c.view(-1.15, 2.9, -1.15, 1.15)
         c.circle((0, 0), 1.0, color="ink", width=style.CURVE, fill=None)
         c.segment((-0.06, 0), (0.06, 0), width=style.AXIS)
         c.segment((0, -0.06), (0, 0.06), width=style.AXIS)
-        c.arrow((x, 0), (2.2, 0), color="muted", width=style.CTRL, dash="dashed")
-        c.text((2.2, 0.06), "toward the Moon" if other == "Moon" else "toward Jupiter", pos="above left", size="scriptsize")
+        c.arrow((x, 0), (2.8, 0), color="muted", width=style.CTRL, dash="dashed")
+        c.text((1.08, 0.06), "toward the Moon" if other == "Moon" else "toward Jupiter", pos="above right",
+               size="scriptsize")
         c.point((x, 0), r=2.2, hollow=True, color="accent")
-        c.text((x + 0.04, -0.08), "C", pos="below right", size="footnotesize", color="accent")
+        c.label((x, 0), "C", pos="below right", size="footnotesize", color="accent")
         c.brace((0, 0.06), (x, 0.06), label="", amplitude=3.0)
         c.label((x / 2, 0.2), r"\mathrm{%.0f\ km}" % (d / 1e3) if body == "Earth" else r"1.07\,R_\odot",
                 pos="above", size="footnotesize")

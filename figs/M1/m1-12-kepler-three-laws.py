@@ -64,6 +64,6 @@ def kepler_three_laws(pa, pb, pc):
     pc.segment((0, 0), (3.8, 3.8), color="muted", width=style.CONSTR, dash="dashed")
     for (x, y), n in zip(PTS, INNER):
         pc.point((x, y), r=1.8, color="accent")
-    pc.label(PTS[3], "Mars", pos="right", size="scriptsize", math=False)
+    pc.label(PTS[3], "Mars", pos="left", size="scriptsize", math=False)
     pc.label(PTS[2], "Earth", pos="below right", size="scriptsize", math=False)
     pc.caption = r"$T^2 \propto a^3$"

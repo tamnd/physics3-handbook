@@ -11,7 +11,7 @@ import math
 
 import numpy as np
 
-from phb.figlib import FULL, figure, style
+from phb.figlib import figure, style
 
 
 def ueff(r):
@@ -35,7 +35,7 @@ ALT = ("A graph of energy against distance r. A solid curve, the effective poten
        "through the minimum.")
 
 
-@figure("m1-12-effective-potential", size=(FULL, 3.1), aspect="auto", alt=ALT)
+@figure("m1-12-effective-potential", size=(4.45, 2.9), aspect="auto", alt=ALT)
 def effective_potential(c):
     c.view(X0 - 0.3, X1 + 0.5, Y0 - 0.12, Y1 + 0.15)
     c.axes(X0, X1, Y0, Y1, xlabel="r", ylabel="U", xticks=(), yticks=(), over=0.2)

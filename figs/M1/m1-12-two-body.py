@@ -29,7 +29,7 @@ def two_body(c):
     c.arrow(o, R1, color="muted", label=r"\mathbf{r}_1", pos="left", at=0.55)
     c.arrow(o, R2, color="muted", label=r"\mathbf{r}_2", pos="below", at=0.55)
     c.arrow(o, C, color="ink", width=style.CTRL, dash="dashed", label=r"\mathbf{R}", pos="below right", at=0.7)
-    c.arrow(R1, R2, color="accent", width=style.CURVE, label=r"\mathbf{r}", pos="above right", at=0.72)
+    c.arrow(R1, R2, color="accent", width=style.CURVE, label=r"\mathbf{r}", pos="below left", at=0.6)
     c.arrow(R1 + N, R1 + N + 0.85 * U, color="ink", width=style.CURVE, label=r"\mathbf{F}_{12}", pos="above", at=1.0)
     c.arrow(R2 + N, R2 + N - 0.85 * U, color="ink", width=style.CURVE, label=r"\mathbf{F}_{21}", pos="above", at=1.0)
     c.point(R1, r=4.2, color="ink")

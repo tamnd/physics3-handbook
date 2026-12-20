@@ -41,7 +41,7 @@ def launch_family(c):
     par = par[(par[:, 1] > -3.75) & (np.abs(par[:, 0]) < 2.25)]
     c.path(par, color="muted", width=style.VECTOR, dash="dashed")
     c.point((0, 0), r=2.8)
-    c.label((0, 0), "GM", pos="right", size="footnotesize")
+    c.label((0, 0), "GM", pos="above left", size="footnotesize")
     c.segment((0, 0), (0, 1), color="muted", width=style.CONSTR, dash="dashed")
     c.label((0, 0.5), "r_0", pos="left", size="footnotesize")
     c.arrow((0, 1), (0.55, 1), width=style.CURVE, label=r"k v_c", pos="above")
@@ -50,4 +50,4 @@ def launch_family(c):
         a, e = launch(k)
         low = 1 - 2 * a if k < 1 else -a * (1 + e)
         c.label((0, low), f"k={k:g}", pos="above" if k > 1.2 or k < 0.8 else "below", size="scriptsize")
-    c.label((-2.2, -0.35), r"k=\sqrt{2}", pos="below right", size="scriptsize", color="muted")
+    c.label((-2.25, 0.6), r"k=\sqrt{2}", pos="right", size="scriptsize", color="muted")

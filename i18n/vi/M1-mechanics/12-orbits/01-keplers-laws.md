@@ -1,7 +1,7 @@
 ---
 title: Các định luật Kepler
 source: content/M1-mechanics/12-orbits/01-keplers-laws.md
-source_hash: "07600352"
+source_hash: "277fcfd2"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -50,14 +50,22 @@ là **tâm sai**. Đường tròn có $e = 0$, còn một elip dài và hẹp c�
 Các phần của một quỹ đạo elip, ở đây với $e = 0{,}6$. Vật hút ở tiêu điểm $F$, và $F'$ là tiêu điểm để trống. $C$ là tâm, $a$ là bán trục lớn, $b$ là bán trục nhỏ, và $ae$ là khoảng cách từ tâm đến một tiêu điểm. Điểm gần nhất cách $F$ một khoảng $r_p = a(1 - e)$, và điểm xa nhất cách $F$ một khoảng $r_a = a(1 + e)$. Tham số tiêu $p$ là khoảng cách từ $F$ đến quỹ đạo theo phương vuông góc với trục lớn. Một điểm của quỹ đạo ở khoảng cách $r$ và góc $\theta$ tính từ $F$.
 :::
 
-Điểm của quỹ đạo gần tiêu điểm nhất là [điểm cận tâm]{.idx}, ở khoảng cách $r_p = a - c = a(1 - e)$. Điểm xa nhất là [điểm viễn tâm]{.idx}, ở $r_a = a(1 + e)$. Với quỹ đạo quanh Mặt Trời, chúng là [điểm cận nhật]{.idx} và [điểm viễn nhật]{.idx}. Tại đầu mút của trục nhỏ, khoảng cách đến hai tiêu điểm bằng nhau, nên mỗi khoảng cách bằng $a$, và định lí Pythagoras cho $b^2 + c^2 = a^2$:
+Điểm của quỹ đạo gần tiêu điểm nhất là [điểm cận tâm]{.idx}, ở khoảng cách $r_p = a - c = a(1 - e)$. Điểm xa nhất là [điểm viễn tâm]{.idx}, ở $r_a = a(1 + e)$. Với quỹ đạo quanh Mặt Trời, chúng là [điểm cận nhật]{.idx} và [điểm viễn nhật]{.idx}. Tại đầu mút của trục nhỏ, khoảng cách đến hai tiêu điểm bằng nhau, nên mỗi khoảng cách bằng $a$, và định lí Pythagoras cho $b^2 + c^2 = a^2$ (@fig:ellipse-string):
 $$ b = a\sqrt{1 - e^2}. $$ {#eq:semi-minor-axis}
+
+::: figure fig:ellipse-string {fig=m1-12-ellipse-string width=1.0 alt="Two panels with the same ellipse and its two foci F and F'. Left: a string goes from F' to a point Q of the ellipse and on to F; the two parts r' and r add up to 2a. Right: at the top end B of the minor axis the two parts of the string are equal, each of length a; with the centre C they make a right triangle with the sides b, c and a, so b squared plus c squared is a squared."}
+Vẽ một elip bằng một sợi dây và hai cái đinh ghim, ở đây với $e = 0{,}6$. (a) Một sợi dây dài $2a$ có hai đầu buộc ở hai đinh ghim $F'$ và $F$, và một cây bút chì ở $Q$ giữ cho dây căng. Hai phần $r'$ và $r$ của sợi dây có tổng bằng $2a$ tại mọi điểm của elip. (b) Tại đầu mút $B$ của trục nhỏ, hai phần bằng nhau, nên mỗi phần bằng $a$. Tâm $C$, tiêu điểm $F$ và $B$ tạo thành một tam giác vuông có các cạnh $c = ae$, $b$ và $a$. Vậy $b^2 + c^2 = a^2$.
+:::
 
 Với quỹ đạo, ta đo từ tiêu điểm, không đo từ tâm. Đặt vật hút ở gốc tọa độ, và đo góc $\theta$ từ hướng của điểm cận tâm. Khi đó elip là
 $$ r = \frac{p}{1 + e\cos\theta}, \qquad p = a(1 - e^2). $$ {#eq:ellipse-polar}
 Tại $\theta = 0$, phương trình cho $r_p = p/(1 + e)$, tại $\theta = \pi$ nó cho $r_a = p/(1 - e)$, và tại $\theta = \pm\pi/2$ nó cho $r = p$. math3:S24, Chương 5 và 7, suy ra @eq:ellipse-polar từ định nghĩa với hai tiêu điểm. Ở Mục 12.4, cũng phương trình này được rút ra từ định luật II Newton.
 
-Sao Hỏa cho thấy việc nhận ra elip khó đến mức nào. Với quỹ đạo của nó ngày 1 tháng 1 năm 2025, Horizons cho $r_p = 1{,}3814\ \mathrm{au}$ và $r_a = 1{,}6661\ \mathrm{au}$. Vậy $a = (r_p + r_a)/2 = 1{,}5237\ \mathrm{au}$ và $e = (r_a - r_p)/(r_a + r_p) = 0{,}0934$. Elip bị dẹt một lượng $1 - b/a = 1 - \sqrt{1 - e^2} = 0{,}0044$, chưa đến nửa phần trăm, mà mắt không thể thấy trong @fig:opening-mars-ellipse. Nhưng Mặt Trời lệch khỏi tâm một khoảng $ae = 0{,}142\ \mathrm{au}$, bằng 9 phần trăm của $a$. Độ lệch của tiêu điểm là bậc nhất theo $e$, còn độ dẹt là bậc hai. Vì thế một đường tròn có Mặt Trời dời khỏi tâm đã khớp rất gần với số liệu của Tycho, nhưng vẫn sai khác 8 phút góc.
+Sao Hỏa cho thấy việc nhận ra elip khó đến mức nào. Với quỹ đạo của nó ngày 1 tháng 1 năm 2025, Horizons cho $r_p = 1{,}381\,37\ \mathrm{au}$ và $r_a = 1{,}666\,10\ \mathrm{au}$. Vậy $a = (r_p + r_a)/2 = 1{,}5237\ \mathrm{au}$ và $e = (r_a - r_p)/(r_a + r_p) = 0{,}0934$. Elip bị dẹt một lượng $1 - b/a = 1 - \sqrt{1 - e^2} = 0{,}0044$, chưa đến nửa phần trăm, mà mắt không thể thấy trong @fig:opening-mars-ellipse. Nhưng Mặt Trời lệch khỏi tâm một khoảng $ae = 0{,}142\ \mathrm{au}$, bằng 9 phần trăm của $a$. Độ lệch của tiêu điểm là bậc nhất theo $e$, còn độ dẹt là bậc hai. Vì thế một đường tròn có Mặt Trời dời khỏi tâm đã khớp rất gần với số liệu của Tycho, nhưng vẫn sai khác 8 phút góc. @fig:focus-offset vẽ độ lệch và độ dẹt theo $e$.
+
+::: figure fig:focus-offset {fig=m1-12-focus-offset width=1.0 alt="Two graphs against the eccentricity e. Two curves: c over a, the offset of the focus, a straight line equal to e; and 1 minus b over a, the flattening, which stays well below the line and rises steeply only near e = 1. Left: linear scales from 0 to 1. Right: logarithmic scales, where the offset is a line of slope 1 and the flattening is close to a line of slope 2 for small e. A dashed line marks Mars at e = 0.0934: offset 0.0934, flattening 0.0044."}
+Độ lệch của tiêu điểm và độ dẹt của một elip theo tâm sai $e$ của nó. Tiêu điểm lệch khỏi tâm một khoảng $c/a = e$. Elip bị dẹt một lượng $1 - b/a = 1 - \sqrt{1 - e^2}$, gần bằng $e^2/2$ khi $e$ nhỏ. (a) Trên thang tuyến tính, độ dẹt luôn nhỏ hơn hẳn độ lệch, và chỉ tăng nhanh khi gần $e = 1$. (b) Trên thang lôgarit, độ lệch là một đường thẳng có hệ số góc 1, và khi $e$ nhỏ, độ dẹt gần với một đường thẳng có hệ số góc 2. Đường nét đứt là Sao Hỏa, với $e = 0{,}0934$: độ lệch là 0,0934 và độ dẹt là 0,0044.
+:::
 
 ## Định luật III trong số liệu {#sec:third-law-data}
 
@@ -67,7 +75,7 @@ Giá trị $a$ của các hành tinh trải rộng 78 lần, và giá trị $T$ 
 Định luật III Kepler cho tám hành tinh, từ các vị trí của JPL Horizons [@park2021; @horizons2026]. (a) Chu kì theo bán trục lớn trên các thang logarit; đường nét đứt có hệ số góc 3/2. (b) Phần còn dư: đại lượng $4\pi^2a^3/(T^2 \cdot GM_\odot) - 1$, tính bằng phần nghìn. Các thanh sai số là một sai số chuẩn của giá trị trung bình trên khoảng thời gian của số liệu. Các hành tinh vòng trong nằm trên giá trị không. Các hành tinh khổng lồ nằm trên giá trị không từ 0,6 đến 1,7 phần nghìn. Mỗi điểm rỗng cho khối lượng của hành tinh và của các hành tinh nằm bên trong quỹ đạo của nó, tính theo khối lượng của Mặt Trời. Sao Thổ, Sao Thiên Vương và Sao Hải Vương nằm gần điểm rỗng của chúng, còn Sao Mộc nằm dưới điểm rỗng của nó.
 :::
 
-Hệ số góc của đường khớp là 1,4998. Hình (b) xem xét kĩ hơn. Với mỗi hành tinh, nó tính $4\pi^2 a^3/T^2$, mà theo @eq:kepler-third-circular chính là $GM$ của Mặt Trời, rồi chia cho giá trị $GM_\odot = \const{GM_sun}$ của IAU [@prsa2016]. Từ Sao Thủy đến Sao Hỏa, tỉ số này bằng 1, sai khác không quá $2 \times 10^{-5}$. Với Sao Mộc, nó bằng $1 + (0{,}60 \pm 0{,}06) \times 10^{-3}$, cách 1 mười lần sai số chuẩn. Định luật III đúng cho mọi hành tinh đến hai phần nghìn, và số liệu thấy một sai lệch nhỏ với các hành tinh khổng lồ. Mục 12.5 tìm ra nguyên nhân: Sao Mộc có khối lượng khoảng một phần nghìn khối lượng Mặt Trời, và định luật chỉ có $M$ bỏ qua khối lượng này. Khối lượng của Sao Mộc dự đoán 0,96 phần nghìn, còn số liệu cho 0,60. Lực hút của các hành tinh khác, mà định luật cũng bỏ qua, có ảnh hưởng ở mức này.
+Hệ số góc của đường khớp là 1,4998. Hình (b) xem xét kĩ hơn. Với mỗi hành tinh, nó tính $4\pi^2 a^3/T^2$, mà theo @eq:kepler-third-circular chính là $GM$ của Mặt Trời, rồi chia cho giá trị $GM_\odot = \const{GM_sun}$ của IAU [@prsa2016]. Từ Sao Thủy đến Sao Hỏa, tỉ số này bằng 1, sai khác không quá $2 \times 10^{-5}$. Với Sao Mộc, nó bằng $1 + (0{,}60 \pm 0{,}06) \times 10^{-3}$, cách 1 mười lần sai số chuẩn. Định luật III đúng cho mọi hành tinh đến hai phần nghìn, và số liệu thấy một sai lệch nhỏ với các hành tinh khổng lồ. Mục 12.5 tìm ra nguyên nhân: Sao Mộc có khối lượng khoảng một phần nghìn khối lượng Mặt Trời, và định luật chỉ có $M$ bỏ qua khối lượng này. Khối lượng của Sao Mộc và của bốn hành tinh vòng trong dự đoán 0,96 phần nghìn, còn số liệu cho 0,60. Lực hút của các hành tinh khác, mà định luật cũng bỏ qua, có ảnh hưởng ở mức này.
 
 ::: example ex:mars-period (Chu kì của Sao Hỏa từ quỹ đạo của nó)
 Trái Đất có $a_\oplus = 1{,}000\,00\ \mathrm{au}$ và $T_\oplus = 365{,}256\ \mathrm{d}$. Sao Hỏa có $a = 1{,}523\,69\ \mathrm{au}$. Tìm chu kì của Sao Hỏa từ định luật III, và so sánh với giá trị đo được 686,98 ngày.

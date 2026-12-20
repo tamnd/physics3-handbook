@@ -51,8 +51,8 @@ XL = ["0.5", "1", "2", "5", "10", "20"]
 def t2_a3(pa, pb):
     pa.view(-0.75, 1.75, -1.05, 2.6)
     pa.axes(-0.6, 1.5, -0.8, 2.3, xlabel=r"a\ (\mathrm{au})", ylabel=r"T\ (\mathrm{yr})", xticks=XT,
-            xticklabels=XL, yticks=(-0.5, 0, 1, 2), yticklabels=["0.3", "1", "10", "100"], origin=(-0.6, -0.8),
-            over=0.12)
+            xticklabels=XL, yticks=(math.log10(0.3), 0, 1, 2), yticklabels=["0.3", "1", "10", "100"],
+            origin=(-0.6, -0.8), over=0.12)
     pa.function(lambda x: 1.5 * x, -0.55, 1.55, color="muted", width=style.CONSTR, dash="dashed")
     for x, y in zip(LA, LT):
         pa.point((x, y), r=1.8, color="accent")

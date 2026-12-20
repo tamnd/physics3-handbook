@@ -2,7 +2,7 @@
 
 (a) The paths of Mercury, Venus, the Earth and Mars in the plane of the ecliptic over one orbit each, from the
 heliocentric positions of DE441 in _m1_12_data.py (the last full orbit before 2025). (b) Only the path of Mars,
-at about the same scale: twelve positions at equal steps of time (one twelfth of the period), the Sun at the
+on a smaller scale: twelve positions at equal steps of time (one twelfth of the period), the Sun at the
 focus S, the empty centre C of the ellipse, and two shaded sectors of one step each, near perihelion and near aphelion.
 The program fits the ellipse to the data points (focus at the Sun) and checks that the two sectors have equal areas to 1 %.
 """
@@ -58,10 +58,10 @@ def opening(pa, pb):
         j = int(np.argmin(np.abs((ang - deg + 180) % 360 - 180)))
         assert abs(ang[j] - deg) < 3   # the dot is a measured point of the drawn path, so it sits on the orbit
         pa.point(o[j], r=2.2)
-    pa.text((0.0, -0.2), "Mercury", size="scriptsize")
-    pa.text((0.0, -0.58), "Venus", size="scriptsize")
-    pa.text((0.0, -0.87), "Earth", size="scriptsize")
-    pa.text((0.0, -1.27), "Mars", size="scriptsize", color="accent")
+    pa.text((0.0, -0.585), "Mercury", size="scriptsize")
+    pa.text((0.0, -0.86), "Venus", size="scriptsize")
+    pa.text((0.0, -1.2), "Earth", size="scriptsize")
+    pa.text((0.0, -1.6), "Mars", size="scriptsize", color="accent")
     pa.segment((1.0, -1.62), (1.5, -1.62), width=style.AXIS)
     pa.label((1.25, -1.62), r"0.5\ \mathrm{au}", pos="above", size="scriptsize")
     pa.caption = "the inner planets"

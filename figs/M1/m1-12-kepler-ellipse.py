@@ -44,5 +44,5 @@ def equal_areas(c):
     c.label(position(A, E, 0.0) * 0.55, r"A_1", pos="center", size="footnotesize")
     c.label(position(A, E, 0.25) * 0.6, r"A_2", pos="center", size="footnotesize")
     c.label(position(A, E, 0.5) * 0.6, r"A_3", pos="center", size="footnotesize")
-    c.text((0.25, -0.62), "fast near the focus", pos="below", size="scriptsize")
-    c.text((-1.45, -0.62), "slow far away", pos="below", size="scriptsize")
+    c.text((0.1, -0.86), "fast near the focus", pos="below", size="scriptsize")
+    c.text((-1.4, -0.86), "slow far away", pos="below", size="scriptsize")

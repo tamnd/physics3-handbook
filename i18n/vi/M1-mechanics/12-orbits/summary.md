@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/M1-mechanics/12-orbits/summary.md
-source_hash: "9ad70aa7"
+source_hash: "dd7bfcfc"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ reviewed_by: ""
 - Năng lượng và tốc độ. Năng lượng của một quỹ đạo xác định bán trục lớn của nó, $E = -GMm/(2a)$ (@eq:orbit-energy-axis), và phương trình vis-viva $v^2 = GM(2/r - 1/a)$ cho tốc độ ở mỗi điểm (@eq:vis-viva). Một quỹ đạo có $E \ge 0$ thì thoát, và từ một đường tròn, tốc độ thoát là $\sqrt2\,v_c$ (@eq:escape-circular).
 - Chuyển giữa các quỹ đạo. Một quỹ đạo chuyển Hohmann đi từ một đường tròn sang đường tròn khác trên nửa elip tiếp xúc với cả hai, với hai lần đốt (@eq:hohmann). Để đuổi kịp một tàu ở phía trước trên cùng đường tròn, bạn đốt về phía sau: quỹ đạo thấp hơn có chu kì ngắn hơn.
 - Vệ tinh. ISS ở cao 417 km, với chu kì 92,9 min và tốc độ 7,66 km/s (@ex:iss-orbit). Lực cản hạ thấp nó và làm nó nhanh hơn. Một vệ tinh địa tĩnh ở trên một đường tròn trong mặt phẳng xích đạo tại $a = 42\,164\ \mathrm{km}$. Sáu yếu tố quỹ đạo xác định một quỹ đạo: $a$, $e$, $i$, $\Omega$, $\omega$ và dị thường trung bình tại kỉ nguyên. Đồng hồ của GPS cần những hiệu chỉnh từ thuyết tương đối khoảng $38\ \mathrm{\mu s}$ mỗi ngày.
-- Các thí nghiệm. Một chai treo trên dây quét những diện tích bằng nhau quanh điểm nghỉ của nó, với điểm nghỉ ở tâm của elip, như với lực $-k\mathbf{r}$ (@lab:spherical-pendulum). Một elip khớp với ba vòng quỹ đạo của Sao Hỏa từ JPL Horizons cho $a = 1{,}523\,69\ \mathrm{au}$ và $e = 0{,}093\,40 \pm 0{,}000\,04$ (@lab:mars-orbit). Phần dư 9200 km đến từ lực kéo của các hành tinh khác.
+- Các thí nghiệm. Một chai treo trên dây quét những diện tích bằng nhau quanh điểm nghỉ của nó, với điểm nghỉ ở tâm của elip, như với lực $-k\mathbf{r}$ (@lab:spherical-pendulum). Một elip khớp với ba vòng quỹ đạo của Sao Hỏa từ JPL Horizons cho $a = 1{,}523\,69\ \mathrm{au}$ và $e = 0{,}093\,40 \pm 0{,}000\,04$ (@lab:mars-orbit). Phần dư, 9200 km theo căn quân phương, đến từ lực kéo của các hành tinh khác.
 - Lean kiểm tra gì. physics3-lean kiểm tra @der:kepler-second-law, @der:effective-potential và @der:kepler-first-law trong @mod:kepler-problem. Nó coi là cho trước rằng chuyển động nằm trong một mặt phẳng và vật không bao giờ ở tại tâm. Chương này suy ra mặt phẳng đó từ $\mathbf{L}$ không đổi. Nó cũng kiểm tra phần đại số của @der:kepler-third-law, với diện tích $\pi ab$ của elip là một giả thiết. Và nó kiểm tra các thứ nguyên của @der:orbit-units.
 
 | Kí hiệu | Ý nghĩa | Đơn vị | Mục |

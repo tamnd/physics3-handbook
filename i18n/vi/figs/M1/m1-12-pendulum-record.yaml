@@ -1,0 +1,6 @@
+# The labels of figs/M1/m1-12-pendulum-record.py in Vietnamese.
+'$\text{area}/(\pi AB/10)$': '$\text{diện tích}/(\pi AB/10)$'
+'(a)~the area per tenth of a period': '(a)~diện tích mỗi phần mười chu kì'
+'$\text{turn per period}\ (^\circ)$': '$\text{góc quay mỗi chu kì}\ (^\circ)$'
+'(b)~the turn of the long axis': '(b)~góc quay của trục dài'
+'Two graphs against the product A B of the semi-axes, from 0 to 160 square centimetres, for the four loops of the lab. Left: the measured area per tenth of a period divided by pi A B over 10, with error bars; the four points lie on the dashed line at 1, within their bars. Right: the turn of the long axis in each period, in degrees; a straight line from the origin, the theory, rises to about 4.4 degrees, and the four points lie on it.': 'Hai đồ thị theo tích A B của các bán trục, từ 0 đến 160 xentimét vuông, cho bốn vòng của thí nghiệm. Bên trái: diện tích đo được mỗi phần mười chu kì chia cho pi A B trên 10, với các thanh sai số; bốn điểm nằm trên đường nét đứt tại 1, trong phạm vi thanh sai số của chúng. Bên phải: góc quay của trục dài trong mỗi chu kì, tính bằng độ; một đường thẳng từ gốc tọa độ, lí thuyết, tăng đến khoảng 4,4 độ, và bốn điểm nằm trên nó.'

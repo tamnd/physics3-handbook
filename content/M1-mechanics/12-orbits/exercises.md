@@ -2,7 +2,7 @@
 title: Problems
 ---
 
-Take $G = \const[4]{G}$, $GM_\odot = \const[4]{GM_sun}$, $GM_\oplus = \const[4]{GM_E}$, $R_\oplus = 6371\ \mathrm{km}$ and $1\ \mathrm{au} = \const[4]{au}$, unless a problem says otherwise. Treat the central body as fixed, as in @mod:kepler-problem.
+Take $G = \const[4]{G}$, $GM_\odot = \const[4]{GM_sun}$, $GM_\oplus = \const[4]{GM_E}$, $R_\oplus = \const[4]{R_E}$ and $1\ \mathrm{au} = \const[4]{au}$, unless a problem says otherwise. Treat the central body as fixed, as in @mod:kepler-problem.
 
 ## Kepler's laws
 
@@ -18,7 +18,7 @@ Ganymede, the largest moon of Jupiter, moves on a nearly circular orbit of radiu
 Mercury comes to $0.3075\ \mathrm{au}$ from the Sun at perihelion and goes out to $0.4667\ \mathrm{au}$ at aphelion, as in @fig:exr-mercury-apsides. Find (a) $a$ and $e$, (b) $b$ and $p$, (c) the ratio $v_p/v_a$ of its speeds at the two points, and (d) its period in days. For (d), use the third law with $a$ in place of $r$.
 :::
 
-::: figure fig:exr-mercury-apsides {fig=m1-12-exr-mercury-apsides width=0.5 alt="An ellipse that is visibly not a circle. The Sun sits on the long axis, to the right of the centre. Dashed lines along the axis mark the short distance r_p from the Sun to the right end and the long distance r_a from the Sun to the left end."}
+::: figure fig:exr-mercury-apsides {fig=m1-12-exr-mercury-apsides width=0.5 alt="An ellipse that is close to a circle. The Sun sits on the long axis, to the right of the centre. Dashed lines along the axis mark the short distance r_p from the Sun to the right end and the long distance r_a from the Sun to the left end."}
 The orbit of Mercury of @exr:mercury-apsides, to scale. The Sun $S$ is at a focus, and $C$ is the centre of the ellipse.
 :::
 

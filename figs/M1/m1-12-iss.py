@@ -30,7 +30,7 @@ def iss(pa, pb):
     pa.circle((0, 0), re, color="ink", width=style.VECTOR, fill=tint("muted", 0.85))
     pa.circle((0, 0), a, color="accent", width=style.CURVE)
     pa.text((0, 0), "Earth", size="footnotesize")
-    pa.rounded_rect(-0.6, re - 0.45, 0.6, re + 0.75, 0.05, color="muted", width=style.CONSTR, dash="dashed")
+    pa.rounded_rect(-0.31, re - 0.17, 0.33, re + 0.64, 0.04, color="muted", width=style.CONSTR, dash="dashed")
     pa.caption = "to scale"
     # (b): x along the ground in km, y the height in km
     pb.view(-310, 330, -170, 640)
