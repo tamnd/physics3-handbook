@@ -1,0 +1,5 @@
+# The labels of figs/E1/e1-11-power-curves.py in Vietnamese.
+'(a)~resistor': '(a)~điện trở'
+'(b)~coil': '(b)~cuộn dây'
+'(c)~lag $60^\circ$': '(c)~trễ pha $60^\circ$'
+'Three graphs against time over one and a half periods, each with a voltage, a current and the power, their product. For a resistor the power is a curve between 0 and 1 that never goes negative, with a mean of one half. For a coil the power swings between minus one half and plus one half at twice the frequency, and its mean is zero. For a current that lags the voltage by 60 degrees the power is mostly positive with short negative parts, and its mean is one quarter.': 'Ba đồ thị theo thời gian trong một chu kì rưỡi, mỗi đồ thị có một điện áp, một dòng điện và công suất, tích của chúng. Với một điện trở, công suất là một đường giữa 0 và 1 không bao giờ âm, với giá trị trung bình một nửa. Với một cuộn dây, công suất dao động giữa trừ một nửa và cộng một nửa với tần số gấp đôi, và giá trị trung bình của nó bằng không. Với một dòng điện trễ pha 60 độ so với điện áp, công suất phần lớn dương với những đoạn âm ngắn, và giá trị trung bình của nó là một phần tư.'

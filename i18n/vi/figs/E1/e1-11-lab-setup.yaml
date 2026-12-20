@@ -1,0 +1,10 @@
+# The labels of figs/E1/e1-11-lab-setup.py in Vietnamese.
+'(a)~the nail transformer': '(a)~máy biến áp đinh'
+'(b)~the LC circuit': '(b)~mạch LC'
+'0': '0'
+'100': '100'
+'200': '200'
+'400': '400'
+'50': '50'
+'Two panels. The first shows an iron nail lying across, with its head on the left and its point on the right. Over the middle half of the nail are two shaded bands, the primary coil next to the nail and the secondary over it. Wires come up from the secondary: its start, its taps at 50, 100 and 200 turns, and its end at 400 turns. The voltage V 2 is read between the start and a tap. Two wires come down from the ends of the primary to a loop with the phone, drawn as an alternating source, and a resistor R s. The voltage V 1 is read across the primary and V R across the resistor. The second panel is a circuit: the phone, a resistor R f, and then a coil L 2, a capacitor C and a voltmeter side by side in parallel.': 'Hai hình. Hình thứ nhất cho thấy một chiếc đinh sắt nằm ngang, đầu đinh ở bên trái và mũi đinh ở bên phải. Trên nửa giữa của đinh có hai dải tô màu, cuộn sơ cấp sát đinh và cuộn thứ cấp bên ngoài nó. Các dây đi lên từ cuộn thứ cấp: đầu của nó, các điểm rẽ tại 50, 100 và 200 vòng, và cuối của nó tại 400 vòng. Điện áp V 2 được đo giữa đầu cuộn và một điểm rẽ. Hai dây đi xuống từ hai đầu cuộn sơ cấp tới một vòng mạch có điện thoại, vẽ như một nguồn xoay chiều, và một điện trở R s. Điện áp V 1 được đo trên cuộn sơ cấp và V R trên điện trở. Hình thứ hai là một mạch điện: điện thoại, một điện trở R f, rồi một cuộn dây L 2, một tụ điện C và một vôn kế cạnh nhau, mắc song song.'
+'phone': 'điện thoại'

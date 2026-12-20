@@ -35,6 +35,24 @@ title: Solutions
 3. $R = 2\sqrt{L/C} = 2\sqrt{\qty{0.050}{H}/\qty{2.0e-6}{F}} = \qty{316}{\Omega}$.
 :::
 
+::: answer chk:lac-ac
+1. The reactance of a coil is proportional to $\omega$, so it is $4 \times \qty{40}{\Omega} = \qty{160}{\Omega}$. The reactance of a capacitor is proportional to $1/\omega$, so it is $\qty{40}{\Omega}/4 = \qty{10}{\Omega}$.
+2. Below resonance $1/(\omega C) > \omega L$, so $X < 0$ and $\varphi < 0$: the current leads the source.
+3. The resonance frequency $1/\sqrt{LC}$ has no $R$ in it, so it stays the same. The bandwidth $R/L$ doubles, and the peak current $V_0/R$ falls to one half.
+:::
+
+::: answer chk:lac-power
+1. $I_\mathrm{rms} = P/V_\mathrm{rms} = \qty{2000}{W}/\qty{230}{V} = \qty{8.7}{A}$, and the amplitude is $\sqrt{2}$ times as large, $\qty{12}{A}$.
+2. The voltage of the coil is a quarter of a period ahead of the current, so $p = VI$ is positive for a quarter of a period and negative for the next. The coil stores energy in its field and then gives it back, and the mean of $p$ is zero.
+3. $P = V_\mathrm{rms}I_\mathrm{rms}\cos\varphi = \qty{120}{V}\times\qty{2.0}{A}\times0.50 = \qty{120}{W}$. With $\cos\varphi = 0.50$, $\varphi = 60^\circ$, and the reactive power is $\qty{240}{V.A}\times\sin 60^\circ = \qty{210}{V.A}$.
+:::
+
+::: answer chk:lac-lab
+1. The current of the primary sets both voltages: $V_1$ and $V_2$ are each proportional to it. Their ratio depends on the turns, the coupling and the parts of $Z_1$, not on the current.
+2. Smaller. The field of a nail spreads out of its sides, so less of the flux of the primary reaches turns that sit beside it than turns wound over it. A smaller $k$ gives a smaller slope.
+3. The voltage across the pair is the fraction $Z/(Z + R_\mathrm{f})$ of the voltage of the phone. If $R_\mathrm{f}$ were small compared with $|Z|$, the fraction would be near 1 at every frequency, and there would be no peak to see. With $\qty{10}{\mu F}$ at $\qty{200}{Hz}$, $|Z|$ is about $\qty{6}{\Omega}$, so $\qty{1.0}{k\Omega}$ is large.
+:::
+
 ## Problems
 
 ::: answer exr:lac-coil-design
@@ -200,4 +218,114 @@ The coil stores $\tfrac12 LI^2 = \tfrac12 \times \qty{0.20}{H} \times (\qty{1.0}
 
 ::: hint exr:lac-critical
 (a) Divide @eq:lac-rlc-ode by $L$ and set $\gamma = \omega_0$: $\ddot{q} + 2\omega_0\dot{q} + \omega_0^2q = 0$. Compute $\dot{q}$ and $\ddot{q}$, and collect the terms without $t$ and the terms with $t$. Each group must give zero. (b) At $t = 0$, $q = A$ and $\dot{q} = B - \omega_0A$. (c) Solve $(1 + x)e^{-x} = 0.01$ for $x = \omega_0t$ by trial: $x$ is between 6 and 7. The envelope falls to 1 percent when $\gamma t = \ln 100$.
+:::
+
+::: answer exr:lac-reactance-match
+(a) $\qty{318}{Hz}$, where both are $\qty{50}{\Omega}$. (b) $X_L = \qty{100}{\Omega}$ and $X_C = \qty{25}{\Omega}$: the pair acts as a coil.
+:::
+
+::: solution exr:lac-reactance-match
+(a) $\omega L = 1/(\omega C)$ gives $\omega = 1/\sqrt{LC} = 1/\sqrt{\qty{25e-3}{H}\times\qty{1.0e-5}{F}} = \qty{2000}{rad/s}$, so $f = \qty{318}{Hz}$. There $X_L = \omega L = \qty{2000}{rad/s}\times\qty{25e-3}{H} = \qty{50}{\Omega}$, and $X_C$ is the same.
+
+(b) At twice the frequency $X_L$ doubles to $\qty{100}{\Omega}$ and $X_C$ halves to $\qty{25}{\Omega}$. The total reactance $X = X_L - X_C = \qty{75}{\Omega}$ is positive, so the pair acts as a coil of $X/\omega = \qty{18.8}{mH}$.
+:::
+
+::: answer exr:lac-voltmeters
+(a) $\qty{10}{V}$. (b) 0.60. (c) Above.
+:::
+
+::: solution exr:lac-voltmeters
+(a) The voltage of the resistor is in step with the current, and the voltages of the coil and the capacitor are a quarter period ahead and behind. So the phasors of the coil and the capacitor point in opposite directions, at right angles to the phasor of the resistor. The RMS values add in the same way: $V = \sqrt{(\qty{6.0}{V})^2 + (\qty{15}{V} - \qty{7.0}{V})^2} = \qty{10}{V}$.
+
+(b) $\cos\varphi = V_R/V = 6.0/10 = 0.60$.
+
+(c) $V_L = I X_L$ and $V_C = I X_C$ with the same current, so $X_L > X_C$. The reactance of the coil wins above the resonance frequency.
+:::
+
+::: answer exr:lac-scope
+(a) $\qty{2.0}{V}$ and $\qty{40}{mA}$, so $|Z| = \qty{50}{\Omega}$. (b) $45^\circ$, and the current lags. (c) $R = \qty{35}{\Omega}$ and $L = \qty{11}{mH}$.
+:::
+
+::: solution exr:lac-scope
+(a) The voltage swings between $\pm\qty{2.0}{V}$ and the current between $\pm\qty{40}{mA}$, so $|Z| = V_0/I_0 = \qty{2.0}{V}/\qty{0.040}{A} = \qty{50}{\Omega}$.
+
+(b) The period at $\qty{500}{Hz}$ is $\qty{2.0}{ms}$. The current peaks $\qty{0.25}{ms}$ after the voltage, an eighth of a period, so $\varphi = 360^\circ/8 = 45^\circ$. The current comes later, so it lags, as it must in a coil.
+
+(c) $R = |Z|\cos\varphi = \qty{35.4}{\Omega}$ and $X_L = |Z|\sin\varphi = \qty{35.4}{\Omega}$. Then $L = X_L/\omega = \qty{35.4}{\Omega}/(2\pi\times\qty{500}{Hz}) = \qty{11}{mH}$.
+:::
+
+::: answer exr:lac-filter
+(a) See the solution. (b) $\qty{995}{Hz}$. (c) 0.099: the filter passes low frequencies and cuts high ones.
+:::
+
+::: solution exr:lac-filter
+(a) The same current flows through $R$ and $C$, so $\hat{V}_\mathrm{in} = \hat{I}(R + 1/(i\omega C))$ and $\hat{V}_\mathrm{out} = \hat{I}/(i\omega C)$. The ratio is $1/(1 + i\omega RC)$, and its size is $1/\sqrt{1 + (\omega RC)^2}$.
+
+(b) The ratio is $1/\sqrt{2}$ when $\omega RC = 1$, so $f = 1/(2\pi RC) = 1/(2\pi\times\qty{1600}{\Omega}\times\qty{1.0e-7}{F}) = \qty{995}{Hz}$.
+
+(c) At $\qty{10}{kHz}$, $\omega RC = 10.05$, and the ratio is $1/\sqrt{1 + 101} = 0.099$. The filter passes signals well below $\qty{1}{kHz}$ and cuts those well above it: it is a low-pass filter.
+:::
+
+::: answer exr:lac-station
+(a) 0.68. (b) $Q = 97$.
+:::
+
+::: solution exr:lac-station
+(a) With $x = 1009/1000$, $x - 1/x = 1.009 - 0.99108 = 0.01792$. Then $Q(x - 1/x) = 1.075$, and @eq:lac-resonance gives $1/\sqrt{1 + 1.075^2} = 0.68$.
+
+(b) The fraction is one half when $1 + Q^2(x - 1/x)^2 = 4$, so $Q = \sqrt{3}/0.01792 = 97$.
+:::
+
+::: answer exr:lac-rms-shapes
+(a) $V_0$. (b) $V_0/\sqrt{3} = 0.577\,V_0$. (c) $1.11\,V_0$, 11 percent too high.
+:::
+
+::: solution exr:lac-rms-shapes
+(a) $V^2 = V_0^2$ at every moment, so the mean square is $V_0^2$ and the RMS value is $V_0$.
+
+(b) Over a rise, $V$ goes at a steady rate from $-V_0$ to $V_0$, so with $u = V/V_0$ the mean of $u^2$ is $\tfrac12\int_{-1}^{1}u^2\,\mathrm{d}u = 1/3$. The fall gives the same. So $V_\mathrm{rms} = V_0/\sqrt{3}$.
+
+(c) The mean of $|V|$ is $V_0$, so the meter shows $1.11\,V_0$, 11 percent above the true RMS value $V_0$. A meter marked "true RMS" computes the mean square, and has no such error.
+:::
+
+::: answer exr:lac-real-transformer
+(a) $\qty{52.9}{W}$ into the primary and $\qty{50.6}{W}$ in the lamp. (b) 95.7 percent, and $\qty{2.3}{W}$ of heat. (c) The heating of the copper grows with the square of the current. The eddy currents and the hysteresis stay about the same.
+:::
+
+::: solution exr:lac-real-transformer
+(a) The mean power into the primary is $P_1 = V_1I_1\cos\varphi = \qty{230}{V}\times\qty{0.250}{A}\times0.92 = \qty{52.9}{W}$. The lamp is a resistor, so its current is in step with its voltage, and it takes $P_2 = \qty{11.5}{V}\times\qty{4.40}{A} = \qty{50.6}{W}$.
+
+(b) The efficiency is $P_2/P_1 = \qty{50.6}{W}/\qty{52.9}{W} = 0.957$, or 95.7 percent. The rest, $\qty{52.9}{W} - \qty{50.6}{W} = \qty{2.3}{W}$, heats the windings and the core.
+
+(c) The copper loss is $RI^2$ in each winding, so it grows with the square of the current of the lamp. The eddy currents and the hysteresis come from the changing flux in the core. The mains voltage sets this flux, since $V_1 \approx N_1\,\mathrm{d}\Phi/\mathrm{d}t$, so these losses stay about the same with the lamp on or off. This is why a charger left in the socket with nothing joined to it still warms a little.
+:::
+
+::: answer exr:lac-lab-mutual
+(a) See the solution. (b) $\qty{2.27}{mH}$. (c) $\qty{83.3}{mV}$, 0.2 percent above the reading.
+:::
+
+::: solution exr:lac-lab-mutual
+(a) A current $I_1$ gives each turn of the primary the flux $\Phi_1 = L_1I_1/N_1$. Each turn of the secondary then has $k\Phi_1$, so the secondary has the flux $N_2k\Phi_1 = kN_2L_1I_1/N_1$, and $M = kN_2L_1/N_1$. With $L_2 = (N_2/N_1)^2L_1$, $\sqrt{L_1L_2} = N_2L_1/N_1$, so $M = k\sqrt{L_1L_2}$.
+
+(b) $M = 0.955\times\sqrt{\qty{1.19}{mH}\times\qty{4.74}{mH}} = \qty{2.27}{mH}$.
+
+(c) The emf is $\omega MI = 2\pi\times\qty{400}{Hz}\times\qty{2.27e-3}{H}\times\qty{14.60e-3}{A} = \qty{83.3}{mV}$. The reading is $\qty{83.1}{mV}$. The two agree, as they should: $k$ came from these readings, so this is a check of the arithmetic, not a new test.
+:::
+
+::: answer exr:lac-lab-tune
+(a) $\qty{5.34}{\mu F}$. (b) $\qty{21.3}{\mu F}$.
+:::
+
+::: solution exr:lac-lab-tune
+(a) From $f_0 = 1/(2\pi\sqrt{LC})$, $C = 1/(4\pi^2f_0^2L) = 1/(4\pi^2\times(\qty{1000}{Hz})^2\times\qty{4.74e-3}{H}) = \qty{5.34}{\mu F}$.
+
+(b) With $L_1 = \qty{1.19e-3}{H}$, $C = \qty{21.3}{\mu F}$, four times as much, since $L_1$ is a quarter of $L_2$.
+:::
+
+::: answer exr:lac-parallel-peak
+(a) $Z = (r + i\omega L)/(1 - \omega^2LC + i\omega rC)$. (b) See the hint. (c) $\qty{192}{\Omega}$, and 0.16 of the voltage of the phone.
+:::
+
+::: hint exr:lac-parallel-peak
+(a) Add the reciprocals: $1/Z = 1/(r + i\omega L) + i\omega C$. (b) At $\omega_0$, $1 - \omega_0^2LC = 0$, so $Z = (r + i\omega_0L)/(i\omega_0rC)$. For $\omega_0L \gg r$ the top is close to $i\omega_0L$. (c) $L/(rC) = \qty{4.74e-3}{H}/(\qty{2.4}{\Omega}\times\qty{10.3e-6}{F})$. The fraction is $Z/(Z + R_\mathrm{f})$. The simulated run of the lab gives the same fraction at its peak.
 :::

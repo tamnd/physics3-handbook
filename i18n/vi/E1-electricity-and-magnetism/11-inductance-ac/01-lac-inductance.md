@@ -1,7 +1,7 @@
 ---
 title: Độ tự cảm
 source: content/E1-electricity-and-magnetism/11-inductance-ac/01-lac-inductance.md
-source_hash: "5061d32f"
+source_hash: "800f6d12"
 translator: agent
 reviewed_by: ""
 ---
@@ -135,16 +135,7 @@ Khi $I_1$ tăng với tốc độ $\qty{100}{A/s}$, @eq:lac-mutual-emf cho một
 Một ống dây dài 1 gồm $N_1$ vòng trên chiều dài $\ell$, cắt dọc theo trục, và một cuộn ngắn 2 gồm $N_2$ vòng, bán kính $r_2$, ở giữa nó. Bên trong cuộn dài, từ trường $\mathbf{B}_1$ là đều, nên từ thông qua mỗi vòng của cuộn 2 là $B_1\pi r_2^2$.
 :::
 
-## Máy biến áp lí tưởng
-
-Quấn hai cuộn dây trên cùng một vòng sắt kín, như trong @fig:lac-transformer. Sắt dẫn gần như toàn bộ từ thông của mỗi cuộn đi qua cuộn kia, nên mỗi vòng của cả hai cuộn có cùng từ thông $\Phi_1$. Cuộn 1 có $N_1$ vòng và cuộn 2 có $N_2$ vòng. Theo định luật Faraday, các suất điện động là $\mathcal{E}_1 = -N_1\,\mathrm{d}\Phi_1/\mathrm{d}t$ và $\mathcal{E}_2 = -N_2\,\mathrm{d}\Phi_1/\mathrm{d}t$. Khi dây quấn không có điện trở, điện áp ở hai đầu bằng suất điện động, không kể dấu, nên
-$$ \frac{V_2}{V_1} = \frac{N_2}{N_1} . $$ {#eq:lac-transformer}
-
-::: figure fig:lac-transformer {fig=e1-11-transformer width=0.8}
-Một máy biến áp lí tưởng. Một cuộn sơ cấp gồm $N_1$ vòng ở cạnh trái của một lõi sắt kín được nối với một nguồn điện áp xoay chiều $V_1$. Một cuộn thứ cấp gồm $N_2$ vòng ở cạnh phải được nối với một tải. Vòng nét đứt là từ thông $\Phi_1$ trong lõi, như nhau qua mỗi vòng của cả hai cuộn.
-:::
-
-Chương 10 đã tìm ra tỉ số này từ định luật Faraday. Ở đây nó là trường hợp hai cuộn dây có chung toàn bộ từ thông: trong @sec:lac-energy, ta thấy rằng đây là hệ số hỗ cảm lớn nhất mà hai cuộn dây có thể có. Một máy biến áp chỉ hoạt động với một dòng điện biến thiên, nên nó cần một điện áp xoay chiều. Một mục sau của chương này thêm vào các hao phí trong dây quấn và trong lõi sắt.
+Chương 10 đã chỉ ra rằng một máy biến áp lí tưởng, gồm hai cuộn dây trên cùng một vòng sắt kín có chung toàn bộ từ thông, có tỉ số điện áp $V_2/V_1 = N_2/N_1$. Theo ngôn ngữ của mục này, hai cuộn dây của nó có hệ số hỗ cảm lớn nhất mà hai cuộn dây có thể có, như @sec:lac-energy cho thấy. @sec:lac-power thêm vào các hao phí của một máy biến áp thật.
 
 ::: check chk:lac-inductance
 1. Dòng điện trong một cuộn dây $\qty{25}{mH}$ tăng với tốc độ $\qty{40}{A/s}$. Tìm điện áp giữa hai đầu cuộn dây. Đầu mà dòng điện đi vào có điện thế cao hơn hay thấp hơn?

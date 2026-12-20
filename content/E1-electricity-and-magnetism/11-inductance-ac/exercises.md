@@ -97,3 +97,57 @@ The voltage of the capacitor of a ringing RLC circuit, over its first value (@ex
 ::: exercise exr:lac-critical {level=3 kind=derivation}
 (a) Show that $q = (A + Bt)e^{-\omega_0t}$ solves @eq:lac-rlc-ode when $\gamma = \omega_0$. (b) Find $A$ and $B$ for the charge $q_0$ and no current at $t = 0$. (c) Take the circuit of @ex:lac-ringing with $R = R_\mathrm{c}$. How long does the charge take to fall to 1 percent of $q_0$? Compare with the time that the envelope of the circuit with $R = \qty{2.0}{\Omega}$ takes to fall to 1 percent.
 :::
+
+## AC circuits and power
+
+::: exercise exr:lac-reactance-match {level=1 kind=computation}
+A coil of $\qty{25}{mH}$ and a capacitor of $\qty{10}{\mu F}$ are joined in series. (a) At what frequency do the two have the same reactance, and what is it? (b) Find each reactance at twice that frequency. Does the pair then act more as a coil or as a capacitor?
+:::
+
+::: exercise exr:lac-voltmeters {level=1 kind=computation}
+Three AC voltmeters across the resistor, the coil and the capacitor of a series circuit read $\qty{6.0}{V}$, $\qty{15}{V}$ and $\qty{7.0}{V}$, as @fig:lac-exr-voltmeters shows. (a) Find the RMS voltage of the source. (b) Find the power factor. (c) Is the frequency of the source above or below the resonance frequency of the circuit?
+:::
+
+::: figure fig:lac-exr-voltmeters {fig=e1-11-exr-voltmeters width=0.7}
+A series RLC circuit with an alternating source and three voltmeters (@exr:lac-voltmeters). Each meter shows an RMS value.
+:::
+
+::: exercise exr:lac-scope {level=2 kind=data}
+A coil with an unknown inductance and resistance is driven by a source at $\qty{500}{Hz}$. An oscilloscope shows the voltage of the source and the current, @fig:lac-exr-scope. (a) Read the two amplitudes, and find $|Z|$. (b) Read the time from a peak of the voltage to the next peak of the current, and find $\varphi$. Does the current lead or lag? (c) Find the resistance and the inductance of the coil.
+:::
+
+::: figure fig:lac-exr-scope {fig=e1-11-exr-scope width=0.8}
+The screen of an oscilloscope (@exr:lac-scope): the voltage $V$ of the source (solid, left scale) and the current $I$ (colour, right scale), against the time.
+:::
+
+::: exercise exr:lac-filter {level=2 kind=derivation}
+A resistor $R$ and a capacitor $C$ in series make a filter, @fig:lac-exr-filter. The input voltage $V_\mathrm{in}$ drives the pair, and the output $V_\mathrm{out}$ is the voltage across the capacitor, with nothing joined to the output. (a) Use impedances to show that the amplitudes have the ratio $V_\mathrm{out}/V_\mathrm{in} = 1/\sqrt{1 + (\omega RC)^2}$. (b) Take $R = \qty{1.6}{k\Omega}$ and $C = \qty{100}{nF}$. At what frequency is the ratio $1/\sqrt{2}$? (c) Find the ratio at $\qty{10}{kHz}$. Which signals does the filter pass?
+:::
+
+::: figure fig:lac-exr-filter {fig=e1-11-exr-filter width=0.6}
+A filter of a resistor and a capacitor (@exr:lac-filter). The output is the voltage across the capacitor.
+:::
+
+::: exercise exr:lac-station {level=2 kind=context}
+A radio is tuned to a station at $\qty{1000}{kHz}$ with a series circuit of $Q = 60$. (a) What fraction of the current of the wanted station does a station at $\qty{1009}{kHz}$ give, for the same signal? (b) What quality factor would cut that fraction to one half?
+:::
+
+::: exercise exr:lac-rms-shapes {level=2 kind=derivation}
+(a) A square wave switches between $+V_0$ and $-V_0$, with equal times at each. Find its RMS value. (b) A triangle wave rises at a steady rate from $-V_0$ to $+V_0$ and falls back in the same time. Find its RMS value. (c) A cheap multimeter takes the mean of $|V|$ and multiplies it by $\pi/(2\sqrt{2}) = 1.11$, which gives the right RMS value for a sine wave. What does it show for the square wave of (a), and by how many percent is it wrong?
+:::
+
+::: exercise exr:lac-real-transformer {level=2 kind=computation}
+A transformer lowers the mains of $\qty{230}{V}$ for a lamp. It takes $\qty{0.250}{A}$ RMS from the mains with a power factor of 0.92, and it gives $\qty{4.40}{A}$ RMS at $\qty{11.5}{V}$ RMS to the lamp, a resistor. (a) Find the mean power that goes into the primary, and the mean power that the lamp takes. (b) Find the efficiency of the transformer, and the power that heats it. (c) Which losses of @sec:lac-power grow with the current of the lamp, and which stay about the same when the lamp is off?
+:::
+
+::: exercise exr:lac-lab-mutual {level=2 kind=data}
+Use your results of @sec:lac-transformer-lab, or those of the simulated run: $k = 0.955$, $L_1 = \qty{1.19}{mH}$ for the primary of 200 turns and $L_2 = \qty{4.74}{mH}$ for the secondary of 400 turns. (a) The flux through each turn of the secondary is $k$ times the flux through a turn of the primary. Show that $M = kN_2L_1/N_1$, and that this is $k\sqrt{L_1L_2}$ when $L_2 = (N_2/N_1)^2L_1$. (b) Find $M$. (c) In the run, the current of the primary was $\qty{14.60}{mA}$ RMS at $\qty{400}{Hz}$. Find the RMS emf of the whole secondary, and compare it with the reading of $\qty{83.1}{mV}$.
+:::
+
+::: exercise exr:lac-lab-tune {level=1 kind=data}
+Use your $L_2$ of @sec:lac-transformer-lab, or $L_2 = \qty{4.74}{mH}$ of the simulated run. (a) What capacitor in parallel with the secondary puts the peak at $\qty{1.00}{kHz}$? (b) What capacitor does the same with the primary, $L_1 = \qty{1.19}{mH}$?
+:::
+
+::: exercise exr:lac-parallel-peak {level=3 kind=derivation}
+In the second part of the lab, the coil has the inductance $L$ and the wire resistance $r$, and it is in parallel with $C$. (a) Write the impedance of the pair, with $r + i\omega L$ for the coil. (b) Show that at $\omega_0 = 1/\sqrt{LC}$, and for $\omega_0L \gg r$, the impedance is close to $L/(rC)$, a pure resistance. (c) Find it for $L = \qty{4.74}{mH}$, $r = \qty{2.4}{\Omega}$ and $C = \qty{10.3}{\mu F}$. What fraction of the voltage of the phone is then across the pair, with $R_\mathrm{f} = \qty{1.0}{k\Omega}$?
+:::

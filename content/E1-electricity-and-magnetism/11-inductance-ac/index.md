@@ -12,7 +12,7 @@ Now turn the dial of an old radio. The air round you carries the signals of many
 
 The question of this chapter is: why does a coil resist a change of its current, and how does a radio pick one station out of many?
 
-The answer to both parts is the same law, Faraday's law of Chapter 10, applied to the field of a coil through the coil itself. In @sec:lac-inductance we measure this effect with one number, the inductance, and compute it for a few coils. In @sec:lac-lr we see the current of a coil grow and die away, and why it sparks. In @sec:lac-energy we find the energy that the coil stores in its magnetic field. In @sec:lac-lc a coil and a capacitor pass this energy to and fro, as a mass on a spring does, and a resistance makes the swing die away. A later section of this chapter drives such a circuit with an alternating voltage and finds the resonance that tunes the radio.
+The answer to both parts is the same law, Faraday's law of Chapter 10, applied to the field of a coil through the coil itself. In @sec:lac-inductance we measure this effect with one number, the inductance, and compute it for a few coils. In @sec:lac-lr we see the current of a coil grow and die away, and why it sparks. In @sec:lac-energy we find the energy that the coil stores in its magnetic field. In @sec:lac-lc a coil and a capacitor pass this energy to and fro, as a mass on a spring does, and a resistance makes the swing die away. In @sec:lac-ac an alternating voltage drives such a circuit, and we find the resonance that tunes the radio. @sec:lac-power finds the power of an AC circuit, and why the grid carries it at high voltage. In the lab of @sec:lac-transformer-lab you wind a transformer on a nail and tune a coil with a capacitor.
 
 ## Goals
 

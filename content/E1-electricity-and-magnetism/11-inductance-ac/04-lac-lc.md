@@ -76,7 +76,6 @@ and $\omega_0 = 1/\sqrt{LC}$. The equation becomes $\ddot{q} + 2\gamma\dot{q} + 
 $$ s = -\gamma \pm \sqrt{\gamma^2 - \omega_0^2} . $$ {#eq:lac-rlc-roots}
 The sum of the two exponentials, each with a constant, is the general solution. There are three cases.
 
-<!-- phb:allow U002 i is the imaginary unit -->
 Under damped, $\gamma < \omega_0$. The square root is imaginary, and $s = -\gamma \pm i\omega_\mathrm{d}$ with $\omega_\mathrm{d} = \sqrt{\omega_0^2 - \gamma^2}$. With $e^{i\theta} = \cos\theta + i\sin\theta$ (math3:N1, Chapter 16), the real solutions are
 $$ q = q_0e^{-\gamma t}\cos(\omega_\mathrm{d}t + \varphi) , $$
 an oscillation whose amplitude falls as $e^{-\gamma t}$. The constants $q_0$ and $\varphi$ come from the charge and the current at $t = 0$.
@@ -100,9 +99,9 @@ The two values of $s$ in @eq:lac-rlc-roots in the complex plane, in units of $\o
 
 A good tuned circuit swings many times before the swing dies away. One number measures this. The quality factor of a series RLC circuit is
 $$ Q = \frac{\omega_0}{2\gamma} = \frac{\omega_0L}{R} . $$ {#eq:lac-q}
-It is a pure number. Volume M2, Oscillations and Waves, gives the quality factor of every damped oscillator, and here we use its form for the circuit.
+It is a pure number. @sec:dmp-energy-q defines the quality factor of every damped oscillator by @eq:dmp-q. Its $\gamma$ is the rate at which the energy falls, twice the $\gamma$ of the circuit, so the two forms agree.
 
-For light damping, $Q \gg 1$, the energy is proportional to the square of the amplitude, so it falls as $e^{-2\gamma t}$. In one period $2\pi/\omega_0$ it loses the fraction $2\gamma\times2\pi/\omega_0 = 2\pi/Q$. So $Q$ is $2\pi$ times the energy stored over the energy lost in one cycle. The amplitude falls by the factor $e$ in the time $1/\gamma$, which is $Q/\pi$ cycles. A circuit with $Q = 100$ rings for about 30 cycles, and a circuit with $Q = 0.5$ is critically damped. A later section of this chapter shows that the same $Q$ sets how sharply a driven circuit picks one frequency.
+For light damping, $Q \gg 1$, the energy is proportional to the square of the amplitude, so it falls as $e^{-2\gamma t}$. In one period $2\pi/\omega_0$ it loses the fraction $2\gamma\times2\pi/\omega_0 = 2\pi/Q$. So $Q$ is $2\pi$ times the energy stored over the energy lost in one cycle, the form @eq:dmp-q-energy that holds for every weakly damped oscillator. The amplitude falls by the factor $e$ in the time $1/\gamma$, which is $Q/\pi$ cycles. A circuit with $Q = 100$ rings for about 30 cycles, and a circuit with $Q = 0.5$ is critically damped. @sec:lac-ac shows that the same $Q$ sets how sharply a driven circuit picks one frequency.
 
 ::: example ex:lac-ringing (A ringing circuit)
 A coil of $L = \qty{10}{mH}$ with a resistance of $R = \qty{2.0}{\Omega}$ is joined to a charged capacitor of $C = \qty{1.0}{\mu F}$. Find the frequency, the damping rate, the quality factor, and the resistance that makes the circuit critically damped.

@@ -1,0 +1,4 @@
+# The labels of figs/E1/e1-11-lab-ratio.py in Vietnamese.
+'A graph of the ratio of the secondary voltage to the primary voltage against the turns ratio, from 0 to 2.2 on both axes. Four points at turns ratios 0.25, 0.5, 1 and 2, with small error bars, lie on a straight solid line through the origin of slope 0.896. A dashed line of slope 1, the ideal transformer, lies a little above them.': 'Một đồ thị của tỉ số điện áp thứ cấp và điện áp sơ cấp theo tỉ số vòng dây, từ 0 tới 2,2 trên cả hai trục. Bốn điểm tại tỉ số vòng 0,25, 0,5, 1 và 2, với các thanh sai số nhỏ, nằm trên một đường thẳng liền qua gốc có hệ số góc 0,896. Một đường nét đứt có hệ số góc 1, máy biến áp lí tưởng, nằm hơi cao hơn chúng.'
+'slope 0.896': 'hệ số góc 0,896'
+'slope 1': 'hệ số góc 1'

@@ -1,11 +1,11 @@
 title: Độ tự cảm và mạch điện xoay chiều
 budget: 62
-concepts: [inductance, self-inductance, henry, mutual-inductance, lr-circuit, magnetic-energy-density, lc-circuit, rlc-circuit]
-figures: [e1-11-opening, e1-11-predict, e1-11-self-flux, e1-11-inductor-sign, e1-11-solenoid, e1-11-toroid, e1-11-mutual, e1-11-coaxial, e1-11-transformer, e1-11-lr-circuit, e1-11-lr-curves, e1-11-lamps, e1-11-flyback, e1-11-lr-energy, e1-11-energy-density, e1-11-two-orders, e1-11-lc-cycle, e1-11-lc-curves, e1-11-radio-tuning, e1-11-rlc-regimes, e1-11-roots, e1-11-rlc-decay, e1-11-exr-coax, e1-11-exr-series-coils, e1-11-exr-lr-record, e1-11-exr-switch, e1-11-exr-ring]
+concepts: [inductance, self-inductance, henry, mutual-inductance, lr-circuit, magnetic-energy-density, lc-circuit, rlc-circuit, reactance, phasor, impedance, resonance-electric, rms-value, power-factor]
+figures: [e1-11-opening, e1-11-predict, e1-11-self-flux, e1-11-inductor-sign, e1-11-solenoid, e1-11-toroid, e1-11-mutual, e1-11-coaxial, e1-11-lr-circuit, e1-11-lr-curves, e1-11-lamps, e1-11-flyback, e1-11-lr-energy, e1-11-energy-density, e1-11-two-orders, e1-11-lc-cycle, e1-11-lc-curves, e1-11-radio-tuning, e1-11-rlc-regimes, e1-11-roots, e1-11-rlc-decay, e1-11-exr-coax, e1-11-exr-series-coils, e1-11-exr-lr-record, e1-11-exr-switch, e1-11-exr-ring, e1-11-ac-elements, e1-11-reactance, e1-11-phasors, e1-11-driven, e1-11-z-plane, e1-11-resonance, e1-11-rms, e1-11-power-curves, e1-11-power-triangle, e1-11-lab-setup, e1-11-lab-ratio, e1-11-lab-lc, e1-11-exr-voltmeters, e1-11-exr-scope, e1-11-exr-filter]
 sims: []
 data: []
-sources: [purcell2013, griffiths2017, feynman1964, henry1832, nagaoka1909, horowitz2015, itu1975, thomson1853]
+sources: [purcell2013, griffiths2017, feynman1964, henry1832, nagaoka1909, horowitz2015, itu1975, thomson1853, steinmetz1894]
 source: content/E1-electricity-and-magnetism/11-inductance-ac/chapter.yaml
-source_hash: "aafb7130"
+source_hash: "5e77431b"
 translator: agent
 reviewed_by: ""

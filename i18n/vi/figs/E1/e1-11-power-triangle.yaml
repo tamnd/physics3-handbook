@@ -1,0 +1,5 @@
+# The labels of figs/E1/e1-11-power-triangle.py in Vietnamese.
+'A right triangle drawn to scale. The bottom side, 1500 watts, is the mean power. The vertical side on the right, 1125 volt amperes, is the reactive power. The long side from the bottom left corner, 1875 volt amperes, is the apparent power. The angle phi at the bottom left corner is 36.9 degrees.': 'Một tam giác vuông vẽ đúng tỉ lệ. Cạnh dưới, 1500 oát, là công suất trung bình. Cạnh dọc bên phải, 1125 vôn ampe, là công suất phản kháng. Cạnh dài từ góc dưới bên trái, 1875 vôn ampe, là công suất biểu kiến. Góc phi tại góc dưới bên trái là 36,9 độ.'
+'apparent power': 'công suất biểu kiến'
+'mean power': 'công suất trung bình'
+'reactive power': 'công suất phản kháng'

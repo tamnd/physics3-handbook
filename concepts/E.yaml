@@ -739,3 +739,47 @@
     en: [induced electric fields]
   home: E1/10-faraday-law/04-far-induced-field
   prerequisites: [faradays-law, electric-field]
+- id: reactance
+  term:
+    en: reactance
+    vi: điện kháng
+  forms:
+    en: [reactances]
+  home: E1/11-inductance-ac/05-lac-ac
+  prerequisites: [inductance, capacitance, angular-frequency]
+- id: phasor
+  term:
+    en: phasor
+    vi: phasor
+  forms:
+    en: [phasors]
+  home: E1/11-inductance-ac/05-lac-ac
+  prerequisites: [amplitude, phase-constant]
+- id: impedance
+  term:
+    en: impedance
+    vi: tổng trở
+  forms:
+    en: [impedances]
+  home: E1/11-inductance-ac/05-lac-ac
+  prerequisites: [phasor, reactance, resistance]
+- id: resonance-electric
+  term:
+    en: electrical resonance
+    vi: cộng hưởng điện
+  home: E1/11-inductance-ac/05-lac-ac
+  prerequisites: [rlc-circuit, impedance, resonance]
+- id: rms-value
+  term:
+    en: RMS value
+    vi: giá trị hiệu dụng
+  forms:
+    en: [RMS values]
+  home: E1/11-inductance-ac/06-lac-power
+  prerequisites: [amplitude, power]
+- id: power-factor
+  term:
+    en: power factor
+    vi: hệ số công suất
+  home: E1/11-inductance-ac/06-lac-power
+  prerequisites: [rms-value, impedance, power]

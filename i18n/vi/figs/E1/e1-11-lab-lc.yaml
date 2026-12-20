@@ -1,0 +1,3 @@
+# The labels of figs/E1/e1-11-lab-lc.py in Vietnamese.
+'A graph of the square of the peak frequency in kilohertz squared, from 0 to 1.4, against one over the capacitance in inverse microfarads, from 0 to 0.25. Four points with small error bars lie on a straight line through the origin of slope 5.35.': 'Một đồ thị của bình phương tần số đỉnh tính bằng kilohertz bình phương, từ 0 tới 1,4, theo một chia cho điện dung tính bằng một trên microfara, từ 0 tới 0,25. Bốn điểm với các thanh sai số nhỏ nằm trên một đường thẳng qua gốc có hệ số góc 5,35.'
+'slope 5.35 H$^{-1}$': 'hệ số góc 5,35 H$^{-1}$'
