@@ -5,7 +5,7 @@
 # Each entry has these fields:
 #
 #   symbol: the symbol as the text writes it in math, as v, E_\mathrm{k} or \omega
-#   name:   the name of the quantity
+#   name:   the name of the quantity, in plain words with no formula; i18n/vi/quantities.yaml gives it in Vietnamese
 #   dim:    the dimension in the seven base dimensions of ISO 80000, as M L^2 T^-2; 1 for a pure number
 #           L length, M mass, T time, I electric current, Θ temperature, N amount of substance, J luminous intensity
 #   unit:   the SI unit in the form of \qty{}{}, as m/s or J/(kg K); 1 or rad for a pure number
@@ -279,7 +279,7 @@
   unit: s
   home: M1/04-everyday-forces
 - symbol: B
-  name: coefficient of quadratic drag, \tfrac12 C_\mathrm{D}\rho A
+  name: coefficient of quadratic drag
   dim: M L^-1
   unit: kg/m
   home: M1/04-everyday-forces
@@ -349,7 +349,7 @@
   unit: kg
   home: M1/07-collisions
 - symbol: q
-  name: mass ratio m_2/m_1 of two colliding bodies
+  name: mass ratio of two colliding bodies
   dim: 1
   unit: 1
   home: M1/07-collisions
@@ -489,7 +489,7 @@
   unit: m
   home: M1/12-orbits
 - symbol: u
-  name: inverse distance 1/r in the Binet equation
+  name: inverse distance in the Binet equation
   dim: L^-1
   unit: 1/m
   home: M1/12-orbits
@@ -499,7 +499,7 @@
   unit: 1
   home: M1/12-orbits
 - symbol: C
-  name: coefficient of the cosine term of u = 1/r, and the fit coefficients C_0, C_1, C_2 of the Mars lab
+  name: coefficient of the cosine term of the inverse distance; a fit coefficient of the Mars lab
   dim: L^-1
   unit: 1/m
   home: M1/12-orbits
@@ -601,12 +601,12 @@
   unit: m
   home: M2/01-harmonic-oscillator
 - symbol: i
-  name: imaginary unit, with i^2 = -1
+  name: imaginary unit
   dim: 1
   unit: 1
   home: M2/01-harmonic-oscillator
 - symbol: u
-  name: phase of an oscillation, u = \omega_0 t - \varphi
+  name: phase of an oscillation
   dim: 1
   unit: rad
   home: M2/01-harmonic-oscillator
@@ -706,7 +706,7 @@
   unit: m/s
   home: M2/02-damping
 - symbol: B
-  name: coefficient of quadratic drag, \tfrac12 C_\mathrm{D}\rho S
+  name: coefficient of quadratic drag
   dim: M L^-1
   unit: kg/m
   home: M2/02-damping
@@ -945,7 +945,7 @@
   unit: J
   home: M2/08-standing-waves
 - symbol: \theta
-  name: pluck point as an angle, \pi d/L
+  name: pluck point as an angle, pi d/L
   dim: 1
   unit: rad
   home: M2/08-standing-waves
@@ -1107,7 +1107,7 @@
   unit: m^2/s
   home: M2/10-dispersion
 - symbol: \alpha
-  name: complex width parameter of a spreading packet, (w_0^2 + 2i omega'' t)/4
+  name: complex width parameter of a spreading packet
   dim: L^2
   unit: m^2
   home: M2/10-dispersion
@@ -1706,7 +1706,7 @@
   unit: m^3
   home: E1/09-magnetism-in-matter
 - symbol: x
-  name: the ratio mB/(k_B T) of the magnetic energy of a moment to the thermal energy
+  name: ratio of the magnetic energy of a moment to the thermal energy
   dim: 1
   unit: 1
   home: E1/09-magnetism-in-matter

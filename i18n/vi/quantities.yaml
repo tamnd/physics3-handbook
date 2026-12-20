@@ -1,0 +1,351 @@
+# The Vietnamese names of the quantities of quantities.yaml (docs/languages.md, section 4).
+# The table of the quantities in the back matter (::: quantities, docs/content-format.md, section 6) takes the name
+# of a quantity from here: the key is the English name in quantities.yaml, the value is the Vietnamese name.
+# The names use the terms of the glossary (i18n/vi/glossary.yaml) and of the Vietnamese text of the volumes, so that
+# the table and the text agree. A name that is not here comes from the glossary, else it stays in English in italics.
+# Keep the order of quantities.yaml, and change a key here in the same pull request as the name in quantities.yaml.
+
+# M1 Mechanics
+
+time: thời gian
+position on an axis: vị trí trên một trục
+position on a second axis: vị trí trên trục thứ hai
+position on a third axis: vị trí trên trục thứ ba
+position vector; distance from a centre: vectơ vị trí; khoảng cách tới một tâm
+distance along a path: quãng đường dọc theo đường đi
+distance: khoảng cách
+height: độ cao
+length: chiều dài
+velocity; speed: vận tốc; tốc độ
+velocity before an event: vận tốc trước một sự kiện
+acceleration: gia tốc
+acceleration of free fall: gia tốc rơi tự do
+angle: góc
+angle; the direction of a tangent, or an angle of an orbit: góc; hướng của một tiếp tuyến, hoặc một góc của quỹ đạo
+angular velocity; angular frequency: vận tốc góc; tần số góc
+period: chu kì
+frequency: tần số
+mass: khối lượng
+mass of a large body: khối lượng của một vật lớn
+force: lực
+normal force: phản lực pháp tuyến
+coefficient of friction: hệ số ma sát
+spring constant: độ cứng
+coefficient of linear drag: hệ số của lực cản bậc nhất
+drag coefficient: hệ số cản
+area: diện tích
+volume: thể tích
+density: khối lượng riêng
+momentum: động lượng
+impulse: xung lượng
+work: công
+energy: năng lượng
+kinetic energy: động năng
+potential energy: thế năng
+power: công suất
+coefficient of restitution: hệ số phục hồi
+angular acceleration: gia tốc góc
+torque: mômen lực
+moment of inertia: mômen quán tính
+radius: bán kính
+angular momentum: mômen động lượng
+gravitational potential: thế hấp dẫn
+latitude: vĩ độ
+height of a drop: độ cao thả rơi
+radius of curvature of a path: bán kính cong của đường đi
+density of the air: khối lượng riêng của không khí
+angle of the rain from the vertical: góc của mưa so với phương thẳng đứng
+time constant: hằng số thời gian
+coefficient of quadratic drag: hệ số của lực cản bậc hai
+viscosity of a fluid: độ nhớt của chất lưu
+length of a string: chiều dài của sợi dây
+angle of a string to the vertical: góc của sợi dây so với phương thẳng đứng
+x coordinate of the centre of mass: tọa độ x của khối tâm
+y coordinate of the centre of mass: tọa độ y của khối tâm
+length of a rod: chiều dài của thanh
+mass per unit length: khối lượng trên một đơn vị dài
+mass per unit area: khối lượng trên một đơn vị diện tích
+velocity of the mass that joins or leaves a body: vận tốc của phần khối lượng nhập vào hoặc rời khỏi một vật
+depth of a potential well: độ sâu của giếng thế
+size of a molecule in the Lennard-Jones potential: kích thước của phân tử trong thế Lennard-Jones
+coefficient of rolling resistance: hệ số cản lăn
+reduced mass: khối lượng rút gọn
+mass ratio of two colliding bodies: tỉ số khối lượng của hai vật va chạm
+number of a bounce: số thứ tự của lần nảy
+time between two bounces: khoảng thời gian giữa hai lần nảy
+time of flight between two bounces: thời gian bay giữa hai lần nảy
+impact parameter, the distance of the first path from the centre of the target: tham số va chạm, khoảng cách từ đường đi ban đầu tới tâm của vật bia
+distance between the centres of two discs at contact: khoảng cách giữa tâm của hai đĩa khi chạm nhau
+angle between the line of the centres and the first direction: góc giữa đường nối tâm và hướng ban đầu
+speed of the block of a ballistic pendulum after the collision: tốc độ của khối gỗ của con lắc đạn đạo sau va chạm
+speed of a planet or of an impactor in the frame of the Sun or of the target: tốc độ của một hành tinh hoặc của vật va chạm trong hệ quy chiếu của Mặt Trời hoặc của vật bia
+momentum enhancement factor of a kinetic impact: hệ số khuếch đại động lượng của một va chạm động năng
+orbit period of Dimorphos: chu kì quỹ đạo của Dimorphos
+radius of gyration: bán kính quán tính
+width of a plate: chiều rộng của tấm
+number of teeth of a gear: số răng của bánh răng
+force of a hinge on a body: lực của bản lề lên một vật
+place of a person along a ladder, as a fraction of its length from the foot: vị trí của người trên thang, tính theo phần chiều dài của thang từ chân thang
+width of the base of a box: chiều rộng của đáy hộp
+number of books at the top of a stack: số cuốn sách ở đỉnh một chồng sách
+angle at the field point in the shell theorem: góc tại điểm xét trường trong định lý vỏ cầu
+torsion constant of a wire: hằng số xoắn của sợi dây
+length of the rod of a torsion balance or of a pendulum: chiều dài của thanh cân xoắn hoặc của con lắc
+semi-major axis of an orbit: bán trục lớn của quỹ đạo
+eccentricity of an orbit: tâm sai của quỹ đạo
+semi-minor axis of an orbit: bán trục nhỏ của quỹ đạo
+angular momentum per unit mass, L/m, of a body on an orbit: mômen động lượng trên một đơn vị khối lượng, L/m, của một vật trên quỹ đạo
+semi-latus rectum of an orbit: tham số tiêu của quỹ đạo
+inverse distance in the Binet equation: nghịch đảo khoảng cách trong phương trình Binet
+coefficient of the equatorial bulge in the gravity field of a planet: hệ số của chỗ phình xích đạo trong trường hấp dẫn của một hành tinh
+coefficient of the cosine term of the inverse distance; a fit coefficient of the Mars lab: hệ số của số hạng cosin của nghịch đảo khoảng cách; một hệ số khớp của bài thực hành Sao Hỏa
+distance along a turning shaft from the body to a bearing, or between the two bearings: khoảng cách dọc theo trục quay từ vật tới một ổ trục, hoặc giữa hai ổ trục
+ratio of the spin rates after and before a change of shape: tỉ số tốc độ quay sau và trước khi đổi hình dạng
+launch speed as a fraction of the circular speed: tốc độ phóng tính theo phần của tốc độ vũ trụ cấp I
+angle of the periapsis from the axis: góc của điểm cận tâm so với trục
+angular velocity of a rotating frame: vận tốc góc của hệ quy chiếu quay
+relative difference of the free-fall accelerations of two bodies: hiệu tương đối của gia tốc rơi tự do của hai vật
+acceleration of a frame: gia tốc của hệ quy chiếu
+distance from the axis of rotation: khoảng cách tới trục quay
+height of the equilibrium tide: độ cao của thủy triều cân bằng
+length of a pendulum or a strap: chiều dài của con lắc hoặc của quai treo
+angle between the plumb line and the line to the centre of the Earth: góc giữa dây dọi và đường nối tới tâm Trái Đất
+Lorentz factor: hệ số Lorentz
+curvature of a path: độ cong của đường đi
+
+# M2 Oscillations and waves
+
+amplitude of an oscillation: biên độ dao động
+area of a floating body at the water line: tiết diện của vật nổi tại mặt nước
+area of the cross-section of the neck of a bottle: tiết diện của cổ chai
+coefficient of the cosine term of an oscillation: hệ số của số hạng cosin của dao động
+coefficient of the sine term of an oscillation: hệ số của số hạng sin của dao động
+stretch of a hanging spring at rest: độ giãn của lò xo treo khi cân bằng
+imaginary unit: đơn vị ảo
+phase of an oscillation: pha của dao động
+length of a pendulum, a rod or a string: chiều dài của con lắc, thanh hoặc sợi dây
+length of the neck of a bottle or of a column of liquid: chiều dài của cổ chai hoặc của cột chất lỏng
+wavelength of light: bước sóng ánh sáng
+ratio of the heat capacities of a gas: tỉ số nhiệt dung của chất khí
+pressure of the air: áp suất của không khí
+density of a fluid: khối lượng riêng của chất lưu
+volume of the air in a bottle: thể tích không khí trong chai
+damping rate: hệ số tắt dần
+angular frequency of a damped oscillator: tần số góc của một dao động tử tắt dần
+period of a damped oscillator: chu kì của một dao động tử tắt dần
+drag constant of critical damping: hệ số cản khi tắt dần tới hạn
+quality factor: hệ số phẩm chất
+decay time of the energy of an oscillator: thời gian tắt dần của năng lượng của một dao động tử
+logarithmic decrement: giảm lượng lôga
+length of a pendulum: chiều dài của con lắc
+root of the characteristic equation: nghiệm của phương trình đặc trưng
+constant of a solution, a displacement: hằng số của một nghiệm, một độ dịch chuyển
+constant of a solution, a speed: hằng số của một nghiệm, một tốc độ
+area of a body seen along its motion: diện tích của vật nhìn theo phương chuyển động
+constant of the envelope under quadratic drag: hằng số của đường bao khi có lực cản bậc hai
+phase constant: pha ban đầu
+energy of an oscillator at the start: năng lượng ban đầu của một dao động tử
+amplitude of a driving force: biên độ của lực cưỡng bức
+phase lag of the motion behind the drive: độ trễ pha của chuyển động so với lực cưỡng bức
+drive frequency in units of the natural frequency: tần số cưỡng bức theo đơn vị tần số riêng
+mean power that a drive gives to an oscillator: công suất trung bình mà lực cưỡng bức truyền cho dao động tử
+mean power of a drive at the natural frequency: công suất trung bình của lực cưỡng bức tại tần số riêng
+half-power points of a resonance: các điểm nửa công suất của một cộng hưởng
+full width of a resonance at half power: độ rộng toàn phần của một cộng hưởng ở nửa công suất
+wave number: số sóng
+wavelength: bước sóng
+mass per length of a string: khối lượng trên một đơn vị dài của sợi dây
+spring constant of one link of a chain: độ cứng của một mối nối của chuỗi
+spacing of the beads of a chain: khoảng cách giữa các hạt của một chuỗi
+amplitude of a wave: biên độ sóng
+half-width of a pulse: nửa bề rộng của một xung
+height of a plucked string: độ cao của một dây bị gảy
+half-length of the struck part of a string: nửa chiều dài của phần bị gõ của sợi dây
+speed given to a struck string: tốc độ truyền cho một dây bị gõ
+velocity of a string at the start, a function of x: vận tốc của sợi dây lúc đầu, một hàm của x
+shape of a string at the start: hình dạng của sợi dây lúc đầu
+displacement of a coil along a spring: độ dịch chuyển của một vòng dọc theo lò xo
+mass of a spring or a string: khối lượng của lò xo hoặc sợi dây
+length of a string, a spring or a rod: chiều dài của sợi dây, lò xo hoặc thanh
+spring constant of a whole spring: độ cứng của cả lò xo
+Young's modulus: suất Young
+area of the cross-section of a rod or a wire: diện tích tiết diện của một thanh hoặc một sợi dây kim loại
+variable x - vt of d'Alembert's solution: biến x - vt của nghiệm d'Alembert
+variable x + vt of d'Alembert's solution: biến x + vt của nghiệm d'Alembert
+angle of a string to the x axis: góc của sợi dây so với trục x
+diameter of a wire: đường kính của một sợi dây kim loại
+number of beads of a chain: số hạt của một chuỗi
+number of a bead of a chain: số thứ tự của một hạt của chuỗi
+tension of a string: lực căng của sợi dây
+frequency of the mode n: tần số của mode n
+kinetic energy per length of a string: động năng trên một đơn vị chiều dài của sợi dây
+potential energy per length of a string: thế năng trên một đơn vị chiều dài của sợi dây
+radius of a tube: bán kính của một ống
+effective length of a tube, with the end correction: chiều dài hiệu dụng của một ống, có tính hiệu chỉnh đầu ống
+Fourier coefficient of the mode n (here a displacement): hệ số Fourier của mode n (ở đây là một độ dịch chuyển)
+partial sum of a Fourier series (here a displacement): tổng riêng của một chuỗi Fourier (ở đây là một độ dịch chuyển)
+distance from the end of a string to the pluck or strike point: khoảng cách từ đầu dây tới điểm gảy hoặc gõ
+height of a pluck: độ cao của một cú gảy
+energy of the mode n of a string: năng lượng của mode n của sợi dây
+pluck point as an angle, pi d/L: điểm gảy biểu diễn dưới dạng góc, pi d/L
+length of a string or a tube: chiều dài của sợi dây hoặc ống
+wave number of the mode n: số sóng của mode n
+wavelength of the mode n: bước sóng của mode n
+angular frequency of the mode n: tần số góc của mode n
+whole number (an index): số nguyên (một chỉ số)
+angle in a product formula of sines: góc trong một công thức tích của các sin
+amplitude of the mode n: biên độ của mode n
+phase constant of the mode n: pha ban đầu của mode n
+spacing of the masses of a chain: khoảng cách giữa các hạt của chuỗi
+width of a wave packet: độ rộng của bó sóng
+bending coefficient of a stiff string: hệ số uốn của dây cứng
+inharmonicity of a stiff string: độ bất điều hoà của dây cứng
+surface tension: sức căng mặt ngoài
+distance from a storm to a buoy: khoảng cách từ cơn bão tới phao
+area moment of the cross section of a wire: mômen diện tích của tiết diện dây
+offset of the wave number from the centre of a packet: độ lệch của số sóng so với tâm của bó sóng
+distance from the moving centre of a packet: khoảng cách tới tâm đang chuyển động của bó sóng
+second derivative of the dispersion relation: đạo hàm bậc hai của hệ thức tán sắc
+complex width parameter of a spreading packet: tham số độ rộng phức của bó sóng đang loe rộng
+speed of a boat: tốc độ của tàu
+rate of rise of the swell frequency at a buoy: tốc độ tăng của tần số sóng lừng tại phao
+effective mass of a spring, the part of its mass that moves with the load: khối lượng hiệu dụng của lò xo, phần khối lượng của lò xo chuyển động cùng với tải
+mass of a spring: khối lượng của lò xo
+mass per area of a membrane: khối lượng trên một đơn vị diện tích của màng
+tension per length of a membrane: lực căng trên một đơn vị dài của màng
+length of a side of a rectangular membrane: chiều dài một cạnh của màng chữ nhật
+radius of a circular membrane: bán kính của màng tròn
+intensity of a wave, power per area: cường độ sóng, công suất trên một đơn vị diện tích
+power carried by a wave: công suất do sóng truyền đi
+speed of a source: tốc độ của nguồn
+speed of an observer: tốc độ của người quan sát
+frequency that the observer measures: tần số mà người quan sát đo được
+absorption coefficient of sound in air: hệ số hấp thụ âm của không khí
+Mach angle: góc Mach, nửa góc của nón Mach
+largest frequency heard in the lab of a phone on a cord: tần số lớn nhất nghe được trong bài thực hành điện thoại trên dây
+smallest frequency heard in the lab of a phone on a cord: tần số nhỏ nhất nghe được trong bài thực hành điện thoại trên dây
+speed of the phone on the cord from the Doppler shift: tốc độ của điện thoại trên dây tính từ độ dịch Doppler
+speed of the phone on the cord from the radius and the period, 2 pi r/T: tốc độ của điện thoại trên dây tính từ bán kính và chu kì, 2 pi r/T
+angle of the cord below the horizontal: góc của dây dưới phương ngang
+spring constant of a coupling spring: độ cứng của lò xo liên kết
+normal coordinate: tọa độ chuẩn
+stiffness matrix: ma trận độ cứng
+mass matrix: ma trận khối lượng
+coupling ratio k_c/k of two oscillators: tỉ số liên kết k_c/k của hai dao động tử
+wave number of a line of a spectrum, 1/wavelength: số sóng của một vạch phổ, 1/bước sóng
+
+# E1 Electricity and magnetism
+
+electric charge: điện tích
+electric charge of a body: điện tích của một vật
+elementary charge: điện tích nguyên tố
+Coulomb constant: hằng số Coulomb
+number of elementary charges: số điện tích nguyên tố
+apparent charge of a drop: điện tích biểu kiến của một giọt
+change of the exponent of the force law: độ lệch của số mũ của định luật lực
+electric field: điện trường
+electric dipole moment: mômen lưỡng cực điện
+linear charge density: mật độ điện tích dài
+surface charge density: mật độ điện tích mặt
+volume charge density: mật độ điện tích khối
+angle between a field line and an axis: góc giữa một đường sức và một trục
+length of a charged rod: chiều dài của thanh tích điện
+length along a line of charge: độ dài dọc theo một dây tích điện
+magnetic field: từ trường
+distance from the deflection plates to the screen: khoảng cách từ các bản làm lệch tới màn
+mass per unit area of a foil: khối lượng trên một đơn vị diện tích của một lá mỏng
+temperature: nhiệt độ
+electric flux: thông lượng điện trường
+solid angle: góc khối
+side of a cube; inner radius; radius of a disc: cạnh của hình lập phương; bán kính trong; bán kính của đĩa
+outer radius of a shell or a tube: bán kính ngoài của vỏ hoặc ống
+rate at which a field grows with the distance: tốc độ tăng của trường theo khoảng cách
+electric potential: điện thế
+electric potential energy: thế năng điện
+breakdown field of air: điện trường đánh thủng của không khí
+electric current: dòng điện
+magnetic moment of a current loop: mômen từ của một vòng dòng điện
+number of turns on each metre of a solenoid: số vòng trên mỗi mét của ống dây
+number of turns of a coil: số vòng của cuộn dây
+current density: mật độ dòng điện
+current on each metre of width of a sheet: dòng điện trên mỗi mét chiều rộng của tấm
+length of a wire or a solenoid: chiều dài của dây dẫn hoặc ống dây
+circulation of a field round a closed curve: lưu số của trường quanh một đường cong kín
+angle seen from a point to an end of a wire: góc nhìn từ một điểm tới một đầu dây
+length of a side of an Amperian rectangle: chiều dài một cạnh của hình chữ nhật Ampère
+rate of change of a field with position: tốc độ biến thiên của trường theo vị trí
+speed of light in vacuum: tốc độ ánh sáng trong chân không
+angular frequency of a wave: tần số góc của sóng
+amplitude of the electric field of a wave: biên độ điện trường của sóng
+amplitude of the magnetic field of a wave: biên độ từ trường của sóng
+energy per volume of the electric and magnetic fields: năng lượng trên một đơn vị thể tích của điện trường và từ trường
+size of the Poynting vector: độ lớn của vectơ Poynting
+intensity of a wave: cường độ sóng
+capacitance: điện dung
+energy density of the electric field: mật độ năng lượng điện trường
+magnetic dipole moment: mômen lưỡng cực từ
+magnetization: độ từ hoá
+magnetic field strength: cường độ từ trường
+current per length of a surface current: dòng điện trên một đơn vị dài của dòng điện mặt
+magnetic susceptibility: độ cảm từ
+relative permeability: độ từ thẩm tỉ đối
+number of atoms, molecules or electrons per volume: số nguyên tử, phân tử hoặc electron trong một đơn vị thể tích
+radius of a coil: bán kính của cuộn dây
+number of charge carriers per volume: số hạt tải điện trong một đơn vị thể tích
+area of the cross-section of a wire: tiết diện của dây dẫn
+drift speed of the charge carriers: tốc độ trôi của hạt tải điện
+over-relaxation factor: hệ số hồi phục quá mức
+dielectric constant: hằng số điện môi
+polarization density, the dipole moment per volume: vectơ phân cực điện môi, mômen lưỡng cực trên một đơn vị thể tích
+electric susceptibility: độ cảm điện
+electric displacement: vectơ cảm ứng điện
+Curie constant: hằng số Curie
+radius of a loop, an orbit or a disc: bán kính của một vòng dây, một quỹ đạo hoặc một đĩa
+mass density: khối lượng riêng
+volume of a body or a region of matter: thể tích của một vật hoặc một vùng vật chất
+ratio of the magnetic energy of a moment to the thermal energy: tỉ số giữa năng lượng từ của một mômen và năng lượng nhiệt
+pressure of a gas: áp suất của chất khí
+width of the gap in a magnetic circuit: độ rộng của khe trong mạch từ
+power lost as heat in a core: công suất hao phí thành nhiệt trong lõi
+angular momentum of an orbit or a spin: mômen động lượng quỹ đạo hoặc mômen động lượng riêng
+electromotive force (emf): suất điện động
+magnetic flux: từ thông
+resistance: điện trở
+number of turns per length: số vòng trên mỗi mét
+side of a square loop: cạnh của một vòng dây hình vuông
+speed of light: tốc độ ánh sáng
+angular speed of a coil: tốc độ góc của cuộn dây
+self-inductance: độ tự cảm
+mutual inductance: hệ số hỗ cảm
+final current of an LR circuit: dòng điện cuối của mạch RL
+critical resistance: điện trở tới hạn
+magnetic flux through one turn: từ thông qua một vòng dây
+number of turns: số vòng dây
+quality factor of a resonant circuit: hệ số phẩm chất của mạch cộng hưởng
+energy density of the magnetic field: mật độ năng lượng từ trường
+complex rate: tốc độ phức
+time to 90 percent of the final current: thời gian để đạt 90 phần trăm dòng điện cuối
+potential difference: hiệu điện thế
+inner radius: bán kính trong
+outer radius: bán kính ngoài
+natural angular frequency: tần số góc riêng
+angular frequency of a damped swing: tần số góc của dao động tắt dần
+natural frequency: tần số riêng
+magnetic moment of a magnet: mômen từ của một nam châm
+electrical conductivity: độ dẫn điện
+wall thickness of a pipe: độ dày thành ống
+mass of a magnet: khối lượng của một nam châm
+thickness of a plate: độ dày của một tấm
+impedance: tổng trở
+reactance: điện kháng
+phase lag of the current behind the voltage: góc mà dòng điện trễ pha so với điện áp
+ratio of the driving frequency to the resonance frequency: tỉ số của tần số kích thích và tần số cộng hưởng
+power at each moment: công suất tức thời
+mean power: công suất trung bình
+fraction of the flux of the primary that passes through the secondary: phần từ thông của cuộn sơ cấp đi qua cuộn thứ cấp
+torsion constant of the spring of a meter: hằng số xoắn của lò xo của một đồng hồ đo
+width of a strip: bề rộng của một dải
+thickness of a strip: bề dày của một dải
+horizontal part of the magnetic field of the Earth: phần nằm ngang của từ trường Trái Đất
+downward part of the magnetic field of the Earth: phần hướng xuống của từ trường Trái Đất
+sensitivity of a Hall sensor: độ nhạy của một cảm biến Hall
