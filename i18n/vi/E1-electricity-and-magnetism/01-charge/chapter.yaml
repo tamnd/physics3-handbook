@@ -4,8 +4,8 @@ concepts: [electric-charge, triboelectric-effect, charge-conservation, elementar
 figures: [e1-01-opening, e1-01-tape-test, e1-01-triboelectric, e1-01-atom-rub, e1-01-pair-beta, e1-01-millikan-apparatus, e1-01-drop-forces, e1-01-drop46, e1-01-millikan-fit, e1-01-millikan-hist, e1-01-conductor-insulator, e1-01-contact, e1-01-induction, e1-01-two-spheres, e1-01-electroscope, e1-01-polarization, e1-01-torsion-balance, e1-01-coulomb-data, e1-01-coulomb-vector, e1-01-bead, e1-01-electric-gravity, e1-01-superposition, e1-01-right-angle, e1-01-line-equilibrium, e1-01-square, e1-01-ring, e1-01-shell-test, e1-01-exponent-bounds, e1-01-balloon-setup, e1-01-balloon-fbd, e1-01-neutral-not-empty, e1-01-ground-flow, e1-01-exr-tape, e1-01-exr-electroscope, e1-01-exr-triangle, e1-01-exr-pith, e1-01-exr-square, e1-01-exr-three, e1-01-exr-balloon]
 sims: []
 data: [millikan1913]
-sources: [purcell2013, griffiths2017, millikan1913, coulomb1785, cavendish1879, williams1971, tu2005, lacks2019, kellstrom1935]
+sources: [purcell2013, griffiths2017, millikan1913, coulomb1785, cavendish1879, williams1971, tu2005, lacks2019, kellstrom1935, agostini2015, bressi2011, baumann1988, bartlett1970, plimpton1936, mohr2025]
 source: content/E1-electricity-and-magnetism/01-charge/chapter.yaml
-source_hash: "6251fa97"
+source_hash: "3799be70"
 translator: agent
 reviewed_by: ""

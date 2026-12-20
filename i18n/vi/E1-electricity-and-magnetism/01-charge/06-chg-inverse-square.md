@@ -1,7 +1,7 @@
 ---
 title: Chúng ta biết luật bình phương nghịch đảo chính xác đến đâu?
 source: content/E1-electricity-and-magnetism/01-charge/06-chg-inverse-square.md
-source_hash: "cbb77a78"
+source_hash: "901ca04f"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Khoảng năm 1773, [Henry Cavendish]{.idx key="Cavendish, Henry"} giữ cố đ
 Phép thử không của Cavendish. (a) Nối quả cầu trong với quả cầu ngoài và làm quả cầu ngoài tích điện. (b) Bỏ dây nối. (c) Mở quả cầu ngoài: quả cầu trong không có điện tích. Với định luật tỉ lệ nghịch với bình phương khoảng cách, nó phải không có điện tích. Với $1/r^{2+\epsilon}$, nó sẽ có một điện tích tăng theo $\epsilon$.
 :::
 
-Vì sao phép thử này kiểm tra được số mũ? Ở Chương 3, bạn chứng minh rằng với một định luật tỉ lệ nghịch đúng với bình phương khoảng cách, các điện tích trên một vỏ dẫn điện kín hoàn toàn không tác dụng lực lên một điện tích bên trong nó. Lực đẩy của phần vỏ ở gần và của phần vỏ ở xa triệt tiêu nhau đúng hoàn toàn. Nhìn từ bên trong, diện tích của một mảnh ở phía xa tăng theo $r^2$, còn lực của nó giảm theo $1/r^2$. Với bất kì số mũ nào khác, chúng không triệt tiêu nhau. Khi đó điện tích trên quả cầu ngoài sẽ đẩy hoặc hút điện tích theo sợi dây sang quả cầu trong, và quả cầu trong sẽ giữ lại một ít điện tích khi dây bị cắt. Cavendish không thấy điện tích nào, và từ độ nhạy của điện nghiệm, ông kết luận rằng $|\epsilon| < 1/50$ [@cavendish1879].
+Vì sao phép thử này kiểm tra được số mũ? Ở Chương 3, bạn chứng minh rằng với một định luật tỉ lệ nghịch đúng với bình phương khoảng cách, các điện tích trên một vỏ dẫn điện kín hoàn toàn không tác dụng lực lên một điện tích bên trong nó. Lực đẩy của phần vỏ ở gần và của phần vỏ ở xa triệt tiêu nhau đúng hoàn toàn. Nhìn từ bên trong, mảnh vỏ mà một hình nón hẹp cắt ra ở phía xa có diện tích tăng theo $r^2$, còn lực của nó giảm theo $1/r^2$. Với bất kì số mũ nào khác, chúng không triệt tiêu nhau. Khi đó điện tích trên quả cầu ngoài sẽ đẩy hoặc hút điện tích theo sợi dây sang quả cầu trong, và quả cầu trong sẽ giữ lại một ít điện tích khi dây bị cắt. Cavendish không thấy điện tích nào, và từ độ nhạy của điện nghiệm, ông kết luận rằng $|\epsilon| < 1/50$ [@cavendish1879].
 
 Cavendish không bao giờ công bố công trình này. Một thế kỉ sau, James Clerk Maxwell tìm thấy nó trong giấy tờ của ông, công bố nó năm 1879, và lặp lại phép thử với dụng cụ tốt hơn: Maxwell tìm được $|\epsilon| < 1/21600$ [@cavendish1879].
 
@@ -31,7 +31,7 @@ Cận trên của $|\epsilon|$ trong $1/r^{2+\epsilon}$ từ các phép thử kh
 Vậy số mũ trong định luật Coulomb khác 2 không quá $10^{-15}$, ở thang phòng thí nghiệm. [Định luật tỉ lệ nghịch với bình phương khoảng cách]{.idx key="định luật nghịch đảo bình phương"} là một trong những định luật được kiểm chứng tốt nhất của vật lí.
 
 ::: remark rem:chg-photon-mass (Nơi định luật có thể sai)
-Một số mũ đúng bằng 2 gắn với một sự thật về ánh sáng. Nếu photon có một khối lượng nhỏ, lực điện sẽ giảm nhanh hơn $1/r^2$ ở khoảng cách lớn. Chương 13 cho thấy các phép thử của mục này trở thành các cận cho [khối lượng photon]{.idx key="photon!khối lượng của"} như thế nào [@tu2005]. Ở khoảng cách ngắn, bên trong nguyên tử và hạt nhân, vật lí lượng tử làm thay đổi định luật, và các cuốn sách về vật lí lượng tử và vật lí hạt sẽ trình bày điều đó. Với mọi khoảng cách trong cuốn sách này, từ nguyên tử đến đường dây tải điện, định luật Coulomb nghiệm đúng.
+Một số mũ đúng bằng 2 gắn với một sự thật về ánh sáng. Nếu photon có một khối lượng nhỏ, lực điện sẽ giảm nhanh hơn $1/r^2$ ở khoảng cách lớn. Vì vậy, các phép thử của mục này cũng cho các cận trên của [khối lượng photon]{.idx key="photon!khối lượng của"} [@tu2005]. Ở khoảng cách rất ngắn, nhỏ hơn nhiều so với nguyên tử, vật lí lượng tử làm thay đổi định luật, và các cuốn sách về vật lí lượng tử và vật lí hạt sẽ trình bày điều đó. Với mọi khoảng cách trong cuốn sách này, từ nguyên tử đến đường dây tải điện, định luật Coulomb nghiệm đúng.
 :::
 
 ::: check chk:chg-inverse-square

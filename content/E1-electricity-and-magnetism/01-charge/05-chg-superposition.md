@@ -102,7 +102,7 @@ The forces on one corner of the square. By symmetry the sum lies along the diago
 Symmetry saves work. Before you compute, ask which parts of the forces must cancel. In @ex:chg-square, the arrangement does not change when you reflect it in the diagonal through the corner, so the net force cannot point to either side of that diagonal.
 
 ::: example ex:chg-ring (A ring of charges)
-$N$ equal charges $q$ sit evenly on a ring of radius $R$ in the $xy$ plane, with its centre at the origin. A charge $Q$ is on the axis of the ring at height $z$. Find the force on $Q$.
+$N \ge 2$ equal charges $q$ sit evenly on a ring of radius $R$ in the $xy$ plane, with its centre at the origin. A charge $Q$ is on the axis of the ring at height $z$. Find the force on $Q$.
 
 Each ring charge is at distance $\sqrt{R^2 + z^2}$ from $Q$, so each pushes with the same size $k qQ/(R^2 + z^2)$, along the line from the ring charge to $Q$, @fig:chg-ring. Each force has a part along the axis and a part sideways, away from the axis. When $N$ is even, each ring charge has a partner on the other side of the ring, and their sideways parts cancel. When $N$ is odd, the sideways parts still add to zero, by the symmetry of a turn of the ring by $360^\circ/N$. The axial part of each force is its size times $z / \sqrt{R^2 + z^2}$. So
 

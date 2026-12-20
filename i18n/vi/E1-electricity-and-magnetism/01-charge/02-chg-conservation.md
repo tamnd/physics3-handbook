@@ -1,7 +1,7 @@
 ---
 title: Điện tích được bảo toàn và có đơn vị nhỏ nhất
 source: content/E1-electricity-and-magnetism/01-charge/02-chg-conservation.md
-source_hash: "c0ad8de2"
+source_hash: "0a8a1717"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Trong một [hệ cô lập]{.idx}, tổng điện tích, tức là tổng của
 Hai phép thử sự bảo toàn điện tích. (a) Một tia gamma không mang điện tạo ra một electron và một positron ở gần một hạt nhân. Trong từ trường, vết của chúng cong theo hai hướng ngược nhau, vì điện tích của chúng là $-e$ và $+e$. (b) Một neutron tự do phân rã thành một proton, một electron và một phản neutrino. Trong cả hai trường hợp, tổng điện tích bằng không trước và sau quá trình.
 :::
 
-Một tia gamma, tức là một photon không mang điện, có thể biến thành một electron và một positron. Electron có điện tích $-e$ và positron có điện tích $+e$, nên tổng bằng không cả trước và sau. Một neutron tự do, không mang điện, sống trung bình khoảng một phần tư giờ rồi phân rã thành một proton ($+e$), một electron ($-e$) và một phản neutrino (không mang điện). Tổng lại bằng không. Một quá trình vi phạm sự bảo toàn điện tích sẽ là, chẳng hạn, một electron phân rã thành các hạt không mang điện. [Máy dò Borexino]{.idx key="Borexino"} theo dõi các electron trong hàng tấn chất lỏng suốt nhiều năm và không thấy phân rã nào như vậy. Nếu electron có phân rã, thời gian sống trung bình của nó dài hơn $\qty{6.6e28}{yr}$ [@agostini2015], khoảng $5 \times 10^{18}$ lần tuổi của vũ trụ.
+Một tia gamma, tức là một photon không mang điện, có thể biến thành một electron và một positron. Electron có điện tích $-e$ và positron có điện tích $+e$, nên tổng bằng không cả trước và sau. Một neutron tự do, không mang điện, sống trung bình khoảng một phần tư giờ rồi phân rã thành một proton ($+e$), một electron ($-e$) và một phản neutrino (không mang điện). Tổng lại bằng không. Một quá trình vi phạm sự bảo toàn điện tích sẽ là, chẳng hạn, một electron phân rã thành các hạt không mang điện. [Máy dò Borexino]{.idx key="Borexino"} theo dõi các electron trong hàng tấn chất lỏng suốt nhiều năm và không thấy phân rã nào như vậy. Nếu electron phân rã thành một neutrino và một photon, thời gian sống trung bình của nó dài hơn $\qty{6.6e28}{yr}$ [@agostini2015], khoảng $5 \times 10^{18}$ lần tuổi của vũ trụ.
 
 ## Điện tích có đơn vị nhỏ nhất
 
@@ -68,7 +68,7 @@ Làm sao chúng ta biết điện tích có đơn vị nhỏ nhất, và đơn v
 Dụng cụ của Millikan, vẽ đơn giản hoá từ hình vẽ của ông. Các giọt từ bình phun rơi qua một lỗ ở bản trên. Đèn làm mỗi giọt thành một điểm sáng trong kính hiển vi. Khi khoá ngắt, giọt rơi xuống; khi hai bản ở hiệu điện thế khoảng $\qty{3400}{V}$, giọt đi lên. Tia X thỉnh thoảng làm thay đổi điện tích của giọt. Hai bản cách nhau $\qty{16.00}{mm}$.
 :::
 
-Một bình phun tạo ra một làn sương dầu mịn phía trên hai bản kim loại nằm ngang. Vài giọt rơi qua một lỗ nhỏ vào khoảng giữa hai bản, và việc phun làm một số giọt tích điện. Millikan quan sát một giọt qua kính hiển vi và bấm giờ bằng đồng hồ bấm giây khi giọt đi giữa hai sợi chữ thập cách nhau khoảng $\qty{1}{cm}$. Khi không có hiệu điện thế trên hai bản, giọt rơi xuống. Với hiệu điện thế $V$ giữa hai bản cách nhau $d$, một giọt có điện tích $q$ chịu một lực điện hướng lên $qV/d$ (Chương 2 và 4 cho thấy vì sao), và một giọt mang điện âm đi lên. Millikan cho cùng một giọt rơi xuống rồi đi lên hết lần này đến lần khác, trong nhiều giờ.
+Một bình phun tạo ra một làn sương dầu mịn phía trên hai bản kim loại nằm ngang. Vài giọt rơi qua một lỗ nhỏ vào khoảng giữa hai bản, và việc phun làm một số giọt tích điện. Millikan quan sát một giọt qua kính hiển vi và bấm giờ bằng đồng hồ bấm giây khi giọt đi giữa hai sợi chữ thập cách nhau khoảng $\qty{1}{cm}$. Khi không có hiệu điện thế trên hai bản, giọt rơi xuống. Với hiệu điện thế $V$ giữa hai bản cách nhau $d$, một giọt có điện tích $q$ chịu một lực điện có độ lớn $qV/d$ (Chương 2 và 4 cho thấy vì sao). Nếu bản trên và giọt mang điện trái dấu, lực này hướng lên, và với hiệu điện thế đủ lớn, giọt đi lên. Millikan cho cùng một giọt rơi xuống rồi đi lên hết lần này đến lần khác, trong nhiều giờ.
 
 Một giọt nhỏ xíu đạt tốc độ không đổi gần như ngay lập tức, vì lực cản của không khí tăng theo tốc độ. Với một quả cầu nhỏ bán kính $a$ trong không khí có độ nhớt $\eta$, lực cản ở tốc độ $v$ là $6\pi\eta a v$ ([định luật Stokes]{.idx}). @fig:chg-drop-forces cho thấy các lực.
 
@@ -76,7 +76,7 @@ Một giọt nhỏ xíu đạt tốc độ không đổi gần như ngay lập t
 Các lực tác dụng lên một giọt. (a) Rơi xuống khi hai bản không có điện: lực cản cân bằng trọng lượng. (b) Đi lên khi hai bản có điện: lực điện cân bằng trọng lượng và lực cản, lúc này hướng xuống. Ở tốc độ không đổi, hợp lực bằng không trong cả hai trường hợp.
 :::
 
-Ở tốc độ rơi không đổi $v_1$, lực cản cân bằng trọng lượng $mg$ (trừ đi lực đẩy nhỏ của không khí). Ở tốc độ đi lên không đổi $v_2$, lực điện cân bằng trọng lượng và lực cản, lúc này hướng xuống:
+Ở tốc độ rơi không đổi $v_1$, lực cản cân bằng trọng lượng $mg$ (trừ đi lực đẩy Archimedes nhỏ của không khí). Ở tốc độ đi lên không đổi $v_2$, lực điện cân bằng trọng lượng và lực cản, lúc này hướng xuống:
 
 $$
 mg = 6\pi\eta a v_1, \qquad \frac{qV}{d} = mg + 6\pi\eta a v_2.
@@ -108,7 +108,7 @@ Khi đó $q$ trong @eq:chg-drop-charge tỉ lệ với $\eta a$, và $a$ tỉ l�
 
 ## Bảng XX: giá trị của e
 
-Định luật Stokes không chính xác với những giọt nhỏ nhất. Bán kính của chúng, khoảng một đến sáu micromét, không lớn hơn bao nhiêu so với quãng đường một phân tử không khí đi được giữa hai lần va chạm, và ở áp suất $p$ thấp, quãng đường này tăng lên. Khi đó giọt trượt qua không khí một chút, và lực cản nhỏ hơn $6\pi\eta a v$. Millikan dùng những giọt có nhiều kích thước khác nhau và không khí ở nhiều áp suất khác nhau. Với mỗi giọt, ông tính một điện tích biểu kiến $e_1$ bằng định luật Stokes. Ông thấy rằng $e_1^{2/3}$ nằm trên một đường thẳng khi vẽ theo $1/(pa)$:
+Định luật Stokes không chính xác với những giọt nhỏ nhất. Bán kính của chúng, từ khoảng nửa micromét đến sáu micromét, không lớn hơn bao nhiêu so với quãng đường một phân tử không khí đi được giữa hai lần va chạm, và ở áp suất $p$ thấp, quãng đường này tăng lên. Khi đó giọt trượt qua không khí một chút, và lực cản nhỏ hơn $6\pi\eta a v$. Millikan dùng những giọt có nhiều kích thước khác nhau và không khí ở nhiều áp suất khác nhau. Với mỗi giọt, ông tính một điện tích biểu kiến $e_1$ bằng định luật Stokes. Ông thấy rằng $e_1^{2/3}$ nằm trên một đường thẳng khi vẽ theo $1/(pa)$:
 
 $$
 e_1^{2/3} = e^{2/3} \left( 1 + \frac{b}{pa} \right),

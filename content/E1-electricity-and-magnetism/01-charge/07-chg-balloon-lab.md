@@ -13,7 +13,7 @@ The set-up. Two equal balloons hang from one point. After rubbing, each thread m
 
 *Steps.*
 
-1. Blow up the two balloons to the same size and tie them. Weigh each one on the scale. The scale reads the weight of the rubber less the [buoyancy]{.idx key="buoyancy!of air"} of the air; that is the downward force you need.
+1. Blow up the two balloons to the same size and tie them. Weigh each one on the scale. The reading $m$ gives $mg$, the weight of the balloon less the [buoyancy]{.idx key="buoyancy!of air"} of the air. This is the net downward force on the balloon in the room, and that is the force you need.
 2. Tie a thread to each balloon and tape the two free ends to one point under a shelf, so that the balloons hang side by side and touch. Measure $L$, the distance from the point of support to the centre of each balloon.
 3. Rub each balloon over its whole surface with the wool, the same number of strokes for both. Let them hang. They push each other apart and settle.
 4. Hold the ruler behind the balloons, in their plane, and take a photo from at least $\qty{2}{m}$ away, at the height of the centres. Read $d$, the distance between the centres, from the photo.
@@ -26,10 +26,10 @@ Balloons and their pieces can choke a small child: keep them away from young chi
 
 ## The analysis
 
-Each balloon is at rest, so the three forces on it add to zero, @fig:chg-balloon-fbd. The vertical part of the tension holds the weight, $T\cos\theta = mg$. The horizontal part balances the electric push, $T\sin\theta = F$. Divide the second equation by the first:
+Each balloon is at rest, so the three forces on it add to zero, @fig:chg-balloon-fbd. The vertical part of the tension holds the weight, $F_T\cos\theta = mg$. The horizontal part balances the electric push, $F_T\sin\theta = F$. Divide the second equation by the first:
 
-::: figure fig:chg-balloon-fbd {fig=e1-01-balloon-fbd width=1 alt="Left: the free-body diagram of the right balloon, with the tension T along the thread at angle theta to the vertical, the weight mg straight down, and the electric force F horizontal to the right. Right: the three forces drawn tip to tail form a closed right triangle, with mg vertical, F horizontal and T as the hypotenuse, and the angle theta between T and the vertical."}
-(a) The forces on the right balloon: the tension $T$ of the thread, the weight $mg$ and the Coulomb push $F$ of the other balloon. (b) At rest the three forces add to zero, so they form a closed triangle, and $\tan\theta = F/(mg)$.
+::: figure fig:chg-balloon-fbd {fig=e1-01-balloon-fbd width=1 alt="Left: the free-body diagram of the right balloon, with the tension F_T along the thread at angle theta to the vertical, the weight mg straight down, and the electric force F horizontal to the right. Right: the three forces drawn tip to tail form a closed right triangle, with mg vertical, F horizontal and F_T as the hypotenuse, and the angle theta between F_T and the vertical."}
+(a) The forces on the right balloon: the tension $F_T$ of the thread, the weight $mg$ and the Coulomb push $F$ of the other balloon. (b) At rest the three forces add to zero, so they form a closed triangle, and $\tan\theta = F/(mg)$.
 :::
 
 $$
@@ -66,11 +66,11 @@ $$ {#eq:chg-balloon-error}
 
 With $\delta d = \qty{1}{cm}$, $\delta m = \qty{0.1}{g}$ and $\delta L = \qty{1}{cm}$, the three terms are 3.8, 1.7 and 0.5 percent, and $\delta q / q$ is about 4 percent.
 
-The model is a larger source of error. The charge is not at the centre of each balloon: it sits on the rubbed rubber. The two charges push each other to the far sides, so the real distance between the charges is larger than $d$. Each balloon also polarizes the other a little (@sec:chg-conductors), and charge leaks away during the trial. The scatter of your five trials shows how much the rubbing changes from one trial to the next. Together these limit the result to about 20 percent. Report $q$ as the mean of your trials, with the larger of the two uncertainties.
+The model is a larger source of error. The charge is not at the centre of each balloon: it sits on the rubbed rubber, and it cannot move over the rubber. But each balloon can turn on its thread until its more charged side faces away from the other balloon, so the real distance between the charges can be larger than $d$. Each balloon also polarizes the other a little (@sec:chg-conductors), and charge leaks away during the trial. The scatter of your five trials shows how much the rubbing changes from one trial to the next. Together these limit the result to about 20 percent. Report $q$ as the mean of your trials, with the larger of the two uncertainties.
 
 ## A check with air
 
-Is $\qty{0.33}{µC}$ reasonable? Air stops being an insulator when the charge on a surface is too dense: [sparks]{.idx key="spark"} jump. For dry air this happens near $\qty{2.7e-5}{C/m^2}$ (Chapter 4 explains the number). A balloon of radius $\qty{12}{cm}$ has a surface of $4\pi r^2 = \qty{0.18}{m^2}$, so it can hold at most about $\qty{4.9}{µC}$. The measured charge is 7 percent of that limit, and the rubbed part of the balloon holds it, so the charge on the rubbed side is denser than the mean but below the limit. The result passes the check.
+Is $\qty{0.33}{µC}$ reasonable? Air stops being an insulator when the charge on a surface is too dense: [sparks]{.idx key="spark"} jump. For dry air this happens near $\qty{2.7e-5}{C/m^2}$ (Chapter 2 explains the number). A balloon of radius $\qty{12}{cm}$ has a surface of $4\pi r^2 = \qty{0.18}{m^2}$, so it can hold at most about $\qty{4.9}{µC}$. The measured charge is 7 percent of that limit. Even if all of it sat on a quarter of the surface, its density would be only about 27 percent of the limit. The result passes the check.
 
 ::: check chk:chg-balloon-lab
 1. In @ex:chg-balloon-data, the balloons get twice the charge. Does $d$ double? Use $q \approx \sqrt{mg/(2kL)}\, d^{3/2}$.

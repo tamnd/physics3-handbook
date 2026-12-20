@@ -1,7 +1,7 @@
 ---
 title: Nguyên lí chồng chất
 source: content/E1-electricity-and-magnetism/01-charge/05-chg-superposition.md
-source_hash: "769ba0e3"
+source_hash: "30ce6009"
 translator: agent
 reviewed_by: ""
 ---
@@ -101,7 +101,7 @@ Các lực tác dụng lên một đỉnh của hình vuông. Do tính đối x�
 Tính đối xứng giúp bớt công tính toán. Trước khi tính, hãy hỏi phần nào của các lực phải triệt tiêu. Trong @ex:chg-square, cách sắp xếp không thay đổi khi lấy đối xứng qua đường chéo đi qua đỉnh đang xét, nên hợp lực không thể lệch về phía nào của đường chéo đó.
 
 ::: example ex:chg-ring (Một vòng điện tích)
-$N$ điện tích bằng nhau $q$ đặt cách đều trên một vòng tròn bán kính $R$ trong mặt phẳng $xy$, tâm tại gốc toạ độ. Một điện tích $Q$ nằm trên trục của vòng ở độ cao $z$. Tìm lực tác dụng lên $Q$.
+$N \ge 2$ điện tích bằng nhau $q$ đặt cách đều trên một vòng tròn bán kính $R$ trong mặt phẳng $xy$, tâm tại gốc toạ độ. Một điện tích $Q$ nằm trên trục của vòng ở độ cao $z$. Tìm lực tác dụng lên $Q$.
 
 Mỗi điện tích trên vòng cách $Q$ một khoảng $\sqrt{R^2 + z^2}$, nên mỗi điện tích đẩy với cùng độ lớn $k qQ/(R^2 + z^2)$, dọc theo đường thẳng từ điện tích đó đến $Q$, @fig:chg-ring. Mỗi lực có một thành phần dọc theo trục và một thành phần nằm ngang, hướng ra xa trục. Khi $N$ chẵn, mỗi điện tích trên vòng có một điện tích đối xứng ở phía bên kia vòng, và các thành phần nằm ngang của chúng triệt tiêu nhau. Khi $N$ lẻ, tổng các thành phần nằm ngang vẫn bằng không, do tính đối xứng khi quay vòng một góc $360^\circ/N$. Thành phần dọc trục của mỗi lực bằng độ lớn của lực nhân với $z / \sqrt{R^2 + z^2}$. Vậy
 

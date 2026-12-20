@@ -15,7 +15,7 @@ from phb.figlib import FULL, figure, style
 R = 0.75
 N = 4          # the electrons pushed to the far side, and the plus signs left behind
 NROD = 6
-YG = -1.75     # the top of the ground symbol
+YG = -1.45     # the top of the ground symbol
 
 
 def arc_pts(n, r, a0, a1):
@@ -42,7 +42,7 @@ def stage(c, rod_on=True, plus=NEAR, minus=FAR, wire=False, flow=False):
     sphere(c, (0, 0), R, stand=0.85)
     if rod_on:
         rod(c, -2.7, -0.2, -1.05, 0.2, -1, n=NROD)
-    c.path([(-2.75, 0.9), (1.95, YG - 0.4)], color=None)     # the same frame in each panel
+    c.path([(-2.75, 0.9), (1.95, YG - 0.3)], color=None)     # the same frame in each panel
     for p in plus:
         sign(c, p, 1)
     for p in minus:
@@ -61,7 +61,7 @@ ALT = ("Four panels of a metal sphere on an insulating stand and a negative rod.
        "positive charge spreads over the whole sphere.")
 
 
-@figure("e1-01-induction", size=(FULL, 2.6), panels=4, cols=2, alt=ALT)
+@figure("e1-01-induction", size=(FULL, 3.6), panels=4, cols=2, alt=ALT)
 def induction(a, b, c, d):
     stage(a)
     a.caption = "rod near"

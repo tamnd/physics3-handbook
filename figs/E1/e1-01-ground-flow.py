@@ -24,7 +24,7 @@ def panel(c, s):
     """s is the sign of the rod; the electrons in the wire move down for a negative rod and up for a positive rod."""
     rod(c, -1.75, -0.11, -0.25, 0.11, s, n=5)
     sphere(c, C, R, stand=1.0)
-    ring_signs(c, C, R - 0.13, 4, -s, a0=135, a1=225)       # induced charge on the near side, opposite to the rod
+    ring_signs(c, C, R - 0.13, 3, -s, a0=125, a1=235)       # induced charge on the near side, opposite to the rod
     c.path([(C[0] + R, 0.0), (XW, 0.0), (XW, YG)], color="ink", width=style.CTRL)
     ground(c, (XW, YG))
     down = s < 0

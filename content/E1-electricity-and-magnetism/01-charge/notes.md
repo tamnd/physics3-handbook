@@ -14,8 +14,8 @@ Since the revision of the SI in 2019, the elementary charge is exact, and the co
 
 ## Where it goes
 
-Chapter 2 replaces the force between two charges by the electric field, which a charge makes at every point of space. Chapter 3 derives the result that the test of Cavendish relies on: a closed conducting shell has no field inside, a consequence of Gauss's law and the inverse square. Chapter 4 explains the breakdown of air in @sec:chg-balloon-lab. Chapter 13 turns the bounds of @sec:chg-inverse-square into bounds on the mass of the photon. Contact charging, the physics of the triboelectric series, is a field of research of its own [@lacks2019].
+Chapter 2 replaces the force between two charges by the electric field, which a charge makes at every point of space. Chapter 3 derives the result that the test of Cavendish relies on: a closed conducting shell has no field inside, a consequence of Gauss's law and the inverse square. Chapter 2 explains the breakdown of air that @sec:chg-balloon-lab uses. Contact charging, the physics of the triboelectric series, is a field of research of its own [@lacks2019].
 
 ## Other books
 
-Purcell and Morin [@purcell2013] treat charge, conservation and Coulomb's law in their Chapter 1 at the level of this volume, with more on the invariance of charge. Griffiths [@griffiths2017] starts from Coulomb's law and the field in his Chapter 2, at a level a little above this one. Tu, Luo and Gillies [@tu2005] review all the tests of the inverse square law.
+Purcell and Morin [@purcell2013] treat charge, conservation and Coulomb's law in their Chapter 1 at the level of this volume, with more on the invariance of charge. Griffiths [@griffiths2017] starts from Coulomb's law and the field in his Chapter 2, at a level a little above this one. Tu, Luo and Gillies [@tu2005] review all the tests of the inverse square law, and turn their bounds into bounds on the mass of the photon.

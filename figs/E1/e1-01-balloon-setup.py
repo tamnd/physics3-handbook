@@ -38,7 +38,7 @@ def balloon(c, p, r, signs=True):
     if signs:
         for a in (30, 100, 170, 240, 310):
             t = math.radians(a)
-            sign(c, (p[0] + 0.62 * r * math.cos(t), p[1] + 0.62 * r * math.sin(t)), -1, size="tiny")
+            sign(c, (p[0] + 0.62 * r * math.cos(t), p[1] + 0.62 * r * math.sin(t)), -1, size="small")
 
 
 def ruler(c, x0, x1, y, h=0.22):

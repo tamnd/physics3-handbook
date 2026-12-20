@@ -1,8 +1,8 @@
 """E1, Chapter 1, fig:chg-two-spheres. Induction with two spheres that touch, with no ground.
 
-A positive rod near the left sphere. (a) The spheres touch: four electrons gather on the near side of the left sphere,
-and four plus signs are left on the far side of the right sphere. (b) The spheres are pulled apart with the rod in
-place. (c) The rod is taken away: each sphere keeps its charge, spread over it, four minus signs on the left and four
+A positive rod near the left sphere. (a) The spheres touch: three electrons gather on the near side of the left sphere,
+and three plus signs are left on the far side of the right sphere. (b) The spheres are pulled apart with the rod in
+place. (c) The rod is taken away: each sphere keeps its charge, spread over it, three minus signs on the left and three
 plus signs on the right, equal and opposite.
 """
 
@@ -13,7 +13,7 @@ from _e1_01 import rod, sign, sphere
 from phb.figlib import FULL, figure
 
 R = 0.6
-N = 4
+N = 3
 
 
 def arc_pts(c0, n, r, a0, a1):
@@ -26,14 +26,14 @@ def stage(c, gap, rod_on=True, spread=False):
     sphere(c, left, R, stand=0.8)
     sphere(c, right, R, stand=0.8)
     if rod_on:
-        rod(c, -1.85, -0.17, -0.75, 0.17, 1, n=4)
+        rod(c, -1.85, -0.17, -0.75, 0.17, 1, n=3)
     c.path([(-1.9, R + 0.05), (4 * R + 0.9 + 0.05, -R - 0.85)], color=None)   # the same frame in each panel
     if spread:
-        minus = arc_pts(left, N, 0.72 * R, 45, 405)
-        plus = arc_pts(right, N, 0.72 * R, 45, 405)
+        minus = arc_pts(left, N, 0.72 * R, 30, 390)
+        plus = arc_pts(right, N, 0.72 * R, 30, 390)
     else:
-        minus = arc_pts(left, N, 0.72 * R, 130, 230)
-        plus = arc_pts(right, N, 0.72 * R, -50, 50)
+        minus = arc_pts(left, N, 0.72 * R, 105, 255)
+        plus = arc_pts(right, N, 0.72 * R, -75, 75)
     for p in minus:
         sign(c, p, -1)
     for p in plus:
