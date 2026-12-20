@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/M2-oscillations-and-waves/07-travelling-waves/summary.md
-source_hash: "6c30f05c"
+source_hash: "c7192d56"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
@@ -17,6 +17,7 @@ reviewed_by: ""
 - Một xung truyền qua giữ nguyên khoảng thời gian của nó, nên chiều dài của nó thay đổi theo tỉ số của các tốc độ.
 - Âm thanh có trở kháng $\rho vA_\mathrm{c}$. Không khí và mô cơ thể khác nhau một thừa số 4000, nên chỉ một phần nghìn công suất đi qua; một lớp gel có trở kháng gần bằng của mô cho đi qua 0,998.
 - Một lớp có $Z_2 = \sqrt{Z_1Z_3}$ và độ dày $\lambda_2/4$ triệt tiêu sự phản xạ ở một tần số. Một sự thay đổi của trở kháng trải trên một bước sóng hoặc dài hơn phản xạ rất ít ở mọi bước sóng ngắn, như trong cái loa của một chiếc kèn trumpet.
+- Tại một chỗ nối của hai sợi dây thật, các độ cao đo được bao gồm sự mất mát của sợi dây trên đường tới các dấu. Tỉ số $\mathcal{R}/\mathcal{T}$ không phụ thuộc vào sự mất mát này, và nó cho $Z_2/Z_1 = 1 - 2\mathcal{R}/\mathcal{T}$.
 
 ## Kí hiệu
 

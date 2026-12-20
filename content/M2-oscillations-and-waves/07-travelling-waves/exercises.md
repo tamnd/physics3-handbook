@@ -35,3 +35,63 @@ $$ \frac{\partial u}{\partial t} + \frac{\partial P}{\partial x} = 0 . $$
 ::: exercise exr:trw-underwater {level=1 kind=context}
 A person shouts beside a quiet lake, and a swimmer under the water hears almost nothing. Air has $\rho v = \qty{412}{kg/(m^2 s)}$ and water \qty{1.48e6}{kg/(m^2 s)}. (a) Find the fraction of the power of the sound that crosses into the water at right angles. (b) The level of a sound in decibels is $10\log_{10}$ of the ratio of two powers. By how many decibels is the sound weaker in the water below the surface than in the air above it, for the same area?
 :::
+
+::: exercise exr:trw-power-history {level=1 kind=data}
+A harmonic wave moves along a long rope of \qty{0.10}{kg/m} at the tension \qty{40}{N}. A sensor finds the power that crosses one point of the rope, and @fig:trw-exr-power shows it over half a second. (a) Read the period of the power from the graph. What is the frequency of the wave? (b) Read the largest power, and find the mean power. (c) Find the amplitude of the wave. (d) Find the mean energy per length of the rope.
+:::
+
+::: figure fig:trw-exr-power {fig=m2-07-exr-power width=0.8}
+The power that a harmonic wave carries past one point of a rope, against time. The grid helps you read the graph.
+:::
+
+::: exercise exr:trw-sketch-join {level=1 kind=computation}
+In @fig:trw-exr-sketch a triangular pulse moves to the right along a light string toward a join with a string of 9 times the mass per length, at the same tension. (a) Find $\mathcal{R}$ and $\mathcal{T}$. (b) Draw the string at the time when the centre of the incident pulse would be at $x = \qty{0.60}{m}$ if the light string went on. Give the height, the width and the place of each pulse. (c) Use the energy of a triangular pulse from @exr:trw-triangle to check that the two pulses of (b) carry the energy of the incident pulse.
+:::
+
+::: figure fig:trw-exr-sketch {fig=m2-07-exr-sketch width=1}
+A triangular pulse on a light string at $t = 0$, moving toward the join with a heavy string at $x = 0$. Each square of the grid is \qty{0.10}{m} wide and \qty{1}{cm} high.
+:::
+
+::: exercise exr:trw-middle {level=2 kind=computation}
+A long light string has a piece of heavy string, of length $L = \qty{0.50}{m}$ and 9 times the mass per length, in its middle (@fig:trw-exr-middle). The whole string has one tension, and waves move at \qty{30}{m/s} on the light string. A short pulse of the height \qty{3.0}{cm} comes from the left. (a) Find the heights of the pulse that comes back from the first join and of the pulse that goes into the heavy piece. (b) Follow the pulse in the heavy piece to the second join and back to the first join. Find the heights of the pulse that leaves to the right and of the second pulse that leaves to the left. (c) How long after the first pulse does the second pulse leave to the left, and how far apart are they on the light string? (d) Find the fraction of the energy that each of the three pulses of (a) and (b) carries away, and the fraction that is still in the heavy piece.
+:::
+
+::: figure fig:trw-exr-middle {fig=m2-07-exr-middle width=1}
+A light string with a heavy piece of length $L$ in its middle, and a pulse that comes from the left.
+:::
+
+::: exercise exr:trw-speaker {level=1 kind=computation}
+A small source sends sound out evenly in all directions with the power \qty{0.10}{W}. Take the air to lose no energy. (a) Use @fig:trw-exr-sphere to explain why the intensity falls as $1/r^2$ with the distance $r$ from the source. (b) Find the intensity at \qty{1.0}{m} and at \qty{3.0}{m}. (c) The opening of an ear has the area \qty{0.50}{cm^2}. Find the power that enters it at \qty{3.0}{m}. (d) Ships once had speaking tubes between the bridge and the engine room. Why does the sound in a long tube of constant area not become weaker as $1/r^2$?
+:::
+
+::: figure fig:trw-exr-sphere {fig=m2-07-exr-sphere width=0.6}
+A small source at the centre of two spheres of radius $r$ and $2r$. The lines from the source mark the same part of the sound on each sphere.
+:::
+
+::: exercise exr:trw-whip {level=2 kind=context}
+A whip tapers along its length of \qty{2.0}{m}, from \qty{0.10}{kg/m} at the handle to \qty{0.0010}{kg/m} at the tip (@fig:trw-exr-whip). Take the tension as \qty{50}{N} along the whole whip, and the change as so slow that no wave comes back. (a) Find the wave speed and the impedance at the handle and at the tip. (b) A wave carries the same power past each point. Show that its amplitude grows as $Z^{-1/2}$, and find the ratio of its amplitude at the tip to that at the handle. (c) The hand moves the handle at \qty{20}{m/s} across the whip. Find the velocity of the tip across the whip. What ratio of the masses per length would make the tip as fast as sound, \qty{343}{m/s}? (d) A pulse from the hand lasts \qty{0.05}{s}. Find its length at the handle and at the tip, and say where the model of a slow change fails.
+:::
+
+::: figure fig:trw-exr-whip {fig=m2-07-exr-whip width=1}
+(a) A whip and a pulse that moves along it toward the tip. (b) The mass per length of the whip against the distance from the handle, on a log scale.
+:::
+
+::: exercise exr:trw-ring-mass {level=3 kind=derivation}
+A string with the impedance $Z$ ends at a ring of mass $m$ that slides along a smooth pole, as in @fig:trw-exr-ring. The string lies along $x < 0$, and the ring is at $x = 0$. (a) Show that the motion of the ring obeys $m\,\mathrm{d}^2y/\mathrm{d}t^2 = -F_\mathrm{T}\,\partial y/\partial x$ at $x = 0$. (b) A harmonic wave $\operatorname{Re}(a\,e^{i(\omega t - kx)})$ comes from the left, and the reflected wave is $\operatorname{Re}(b\,e^{i(\omega t + kx)})$. Show that $\mathcal{R} = b/a = (Z - i\omega m)/(Z + i\omega m)$, and that $|\mathcal{R}| = 1$. (c) What does the ring do at low and at high frequencies? Compare with the free and the fixed end. (d) For $Z = \qty{0.20}{kg/s}$ and $m = \qty{2.0}{g}$, find the frequency at which $\mathcal{R} = -i$.
+:::
+
+::: figure fig:trw-exr-ring {fig=m2-07-exr-ring width=0.6}
+A string that ends at a ring of mass $m$ on a smooth pole. The tension pulls the ring along the string.
+:::
+
+::: exercise exr:trw-lab-thin {level=2 kind=data}
+Use the simulated readings of @lab:trw-rope-join, or your own. In a fifth run a pulse goes from the light cord, \qty{0.0200}{kg/m}, into the thin cord, \qty{0.0100}{kg/m}. The mean heights are $h_\mathrm{i} = \qty{41.0}{mm}$, $h_\mathrm{r} = \qty{6.8}{mm}$ and $h_\mathrm{t} = \qty{46.1}{mm}$. (a) Find the measured $\mathcal{R}$ and $\mathcal{T}$, and the predicted values from the kitchen scale. (b) Find $\mathcal{T} - \mathcal{R}$, and compare it with the four runs of the lab. (c) Use @eq:trw-lab-ratio to find $Z_2/Z_1$ and the mass per length of the thin cord. Compare it with the kitchen scale. (d) Find $\mathcal{R}^2 + (Z_2/Z_1)\,\mathcal{T}^2$ with the measured values, and explain the result.
+:::
+
+::: exercise exr:trw-pulse-points {level=2 kind=computation}
+@fig:trw-exr-pulse shows a pulse on a rope of \qty{0.050}{kg/m} at the tension \qty{20}{N}, at one instant. The pulse moves to the right. The two straight lines touch the string at the points $P_1$ and $P_3$, and $P_2$ is the crest. (a) Read the slope of the string at the three points. (b) Find the velocity of the rope at each point, and say whether it moves up or down. (c) Find the energy per length and the power at each point. (d) Check the powers with $P = Zw^2$.
+:::
+
+::: figure fig:trw-exr-pulse {fig=m2-07-exr-pulse width=1}
+A pulse on a rope at one instant, with the lines that touch it at $P_1$ and $P_3$. Each square of the grid is \qty{0.10}{m} wide and \qty{1}{cm} high.
+:::

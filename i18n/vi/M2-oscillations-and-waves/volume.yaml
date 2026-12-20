@@ -1,5 +1,5 @@
 source: content/M2-oscillations-and-waves/volume.yaml
-source_hash: "41b90118"
+source_hash: "21b63262"
 translator: agent
 reviewed_by: ""
 code: M2
@@ -9,7 +9,7 @@ description: >-
 slug: oscillations-and-waves
 level: undergraduate
 year: 1
-budget: 550
+budget: 568
 prerequisites: [M1]
 math3: [A1]
 units: SI

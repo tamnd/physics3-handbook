@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/M2-oscillations-and-waves/07-travelling-waves/solutions.md
-source_hash: "ba07b5c8"
+source_hash: "df88175e"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
@@ -49,6 +49,12 @@ reviewed_by: ""
 2. $\sqrt{(\qty{0.20}{kg/s})(\qty{0.80}{kg/s})} = \qty{0.40}{kg/s}$.
 3. Bước sóng trong lớp bây giờ là \qty{33.3}{mm}, nên lớp dày nửa bước sóng. Nó phản xạ 0,8, như khi không có lớp.
 4. Các tiếng vọng của một thay đổi từ từ triệt tiêu nhau với mọi bước sóng ngắn hơn sự thay đổi. Một lớp một phần tư bước sóng cần một lượt đi qua và quay lại mất nửa chu kì, điều này chỉ đúng với một tần số.
+:::
+
+::: answer chk:trw-rope-join
+1. Ở hàng thứ nhất và hàng thứ ba. Xung đi từ một dây nhẹ vào dây phơi, nên $Z_2 > Z_1$ và $\mathcal{R} < 0$.
+2. Xung phản xạ và xung truyền qua mỗi xung đi thêm \qty{1.60}{m} so với xung tới. Nếu sợi thừng làm mỗi độ cao nhỏ đi cùng một thừa số, thì thừa số đó triệt tiêu trong $h_\mathrm{r}/h_\mathrm{t}$.
+3. Với giá trị dự đoán, $0{,}50 \times 1{,}33^2 = 0{,}88$. Với giá trị đo được, $0{,}50 \times 1{,}28^2 = 0{,}82$. Xung đo được đã mất năng lượng trên quãng đường \qty{1.60}{m} của nó, và $0{,}82/0{,}88 = 0{,}93$, gần $0{,}96^2 = 0{,}92$.
 :::
 
 ## Bài tập
@@ -123,4 +129,72 @@ Lấy đạo hàm $u$ theo quy tắc đạo hàm hàm hợp, và dùng $\partial
 
 ::: solution exr:trw-underwater
 (a) $4(412)(1{,}48 \times 10^{6})/(1{,}48 \times 10^{6} + 412)^2 = 1{,}11 \times 10^{-3}$. (b) $10\log_{10}(1{,}11 \times 10^{-3}) = -29{,}5$, nên âm thanh trong nước yếu hơn khoảng 30 đêxiben. Phần công suất còn lại phản xạ trở lại không khí, và gần như toàn bộ âm thanh ở lại phía trên mặt nước.
+:::
+
+::: answer exr:trw-power-history
+(a) \qty{0.125}{s}, nên $f = \qty{4.0}{Hz}$. (b) \qty{0.50}{W} và \qty{0.25}{W}. (c) \qty{2.0}{cm}. (d) \qty{0.013}{J/m}.
+:::
+
+::: solution exr:trw-power-history
+(a) Đồ thị có bốn đỉnh trong \qty{0.50}{s}, nên công suất có chu kì \qty{0.125}{s}. Công suất biến đổi theo bình phương của một hàm sin, và nó có hai đỉnh trong mỗi chu kì của sóng. Vậy sóng có chu kì \qty{0.25}{s} và $f = \qty{4.0}{Hz}$. (b) Công suất lớn nhất vào khoảng \qty{0.50}{W}. Giá trị trung bình của bình phương một hàm sin là một nửa, nên công suất trung bình là \qty{0.25}{W}. (c) $Z = \sqrt{(\qty{40}{N})(\qty{0.10}{kg/m})} = \qty{2.0}{kg/s}$ và $\omega = 2\pi(\qty{4.0}{Hz}) = \qty{25.1}{rad/s}$. Công suất lớn nhất là $Z\omega^2A^2$, nên $A = \sqrt{(\qty{0.50}{W})/((\qty{2.0}{kg/s})(\qty{25.1}{rad/s})^2)} = \qty{0.020}{m}$. (d) $v = \sqrt{(\qty{40}{N})/(\qty{0.10}{kg/m})} = \qty{20}{m/s}$. Theo @eq:trw-power-u, $\langle u \rangle = (\qty{0.25}{W})/(\qty{20}{m/s}) = \qty{0.013}{J/m}$.
+:::
+
+::: answer exr:trw-sketch-join
+(a) $\mathcal{R} = -0{,}5$ và $\mathcal{T} = 0{,}5$. (b) Một xung lộn ngược sâu \qty{2.0}{cm} và rộng \qty{0.60}{m} với tâm tại \qty{-0.60}{m}, và một xung hướng lên cao \qty{2.0}{cm} và rộng \qty{0.20}{m} với tâm tại \qty{0.20}{m}. (c) 0,25 và 0,75 của năng lượng.
+:::
+
+::: solution exr:trw-sketch-join
+(a) Với cùng một lực căng, $Z_2/Z_1 = \sqrt{9} = 3$, nên $\mathcal{R} = (1 - 3)/(1 + 3) = -0{,}5$ và $\mathcal{T} = 2/(1 + 3) = 0{,}5$. (b) Xung tới có độ cao \qty{4.0}{cm} và độ rộng \qty{0.60}{m}, và tâm của nó ở \qty{-0.90}{m}. Tâm của nó đi được \qty{1.50}{m} trên sợi dây nhẹ. Xung phản xạ là ảnh qua gương của quãng đường này, nên tâm của nó ở \qty{-0.60}{m}. Nó lộn ngược, sâu \qty{2.0}{cm} và rộng \qty{0.60}{m}. Tâm của xung truyền qua tới chỗ nối sau \qty{0.90}{m} của quãng đường. Trong thời gian của \qty{0.60}{m} cuối trên sợi dây nhẹ, nó đi được một phần ba quãng đường này trên sợi dây nặng, nên tâm của nó ở \qty{0.20}{m}. Nó cao \qty{2.0}{cm} và rộng bằng một phần ba, \qty{0.20}{m}. (c) Năng lượng của một xung tam giác là $2F_\mathrm{T}h^2/\ell$, trong đó $\ell$ là nửa độ rộng của nó. Xung phản xạ có độ cao bằng một nửa và cùng độ rộng, nên nó mang $0{,}5^2 = 0{,}25$ của năng lượng. Xung truyền qua có độ cao bằng một nửa và độ rộng bằng một phần ba, nên nó mang $0{,}5^2 \times 3 = 0{,}75$. Tổng bằng 1.
+:::
+
+::: answer exr:trw-middle
+(a) \qty{-1.5}{cm} quay lại và \qty{1.5}{cm} vào đoạn nặng. (b) \qty{2.25}{cm} về bên phải và \qty{1.125}{cm} về bên trái. (c) Sau \qty{0.10}{s} và cách nhau \qty{3.0}{m}. (d) 0,25, 0,5625 và 0,1406, và 0,0469 trong đoạn nặng.
+:::
+
+::: solution exr:trw-middle
+(a) $Z_2/Z_1 = 3$, nên tại chỗ nối thứ nhất $\mathcal{R} = -0{,}5$ và $\mathcal{T} = 0{,}5$. Xung quay lại sâu \qty{1.5}{cm}, và xung trong đoạn nặng cao \qty{1.5}{cm}. (b) Từ đoạn nặng vào sợi dây nhẹ $Z_2/Z_1 = 1/3$, nên $\mathcal{R} = (1 - 1/3)/(1 + 1/3) = 0{,}5$ và $\mathcal{T} = 2/(1 + 1/3) = 1{,}5$. Tại chỗ nối thứ hai $1{,}5 \times \qty{1.5}{cm} = \qty{2.25}{cm}$ đi ra về bên phải, và $0{,}5 \times \qty{1.5}{cm} = \qty{0.75}{cm}$ quay lại. Tại chỗ nối thứ nhất $1{,}5 \times \qty{0.75}{cm} = \qty{1.125}{cm}$ đi ra về bên trái, hướng lên, và \qty{0.375}{cm} quay lại vào đoạn nặng. (c) Tốc độ truyền sóng trong đoạn nặng là $(\qty{30}{m/s})/3 = \qty{10}{m/s}$. Lượt đi qua và quay lại mất $2(\qty{0.50}{m})/(\qty{10}{m/s}) = \qty{0.10}{s}$. Trong thời gian này xung thứ nhất đi được $(\qty{30}{m/s})(\qty{0.10}{s}) = \qty{3.0}{m}$. (d) Mỗi xung kéo dài cùng một khoảng thời gian, nên năng lượng của nó tỉ lệ với $Zh^2$. Xung tới có $Z_1(\qty{3.0}{cm})^2$. Các phần năng lượng là $(1{,}5/3{,}0)^2 = 0{,}25$, $(2{,}25/3{,}0)^2 = 0{,}5625$ và $(1{,}125/3{,}0)^2 = 0{,}1406$. Trong đoạn nặng còn lại $3 \times (0{,}375/3{,}0)^2 = 0{,}0469$. Tổng bằng 1.
+:::
+
+::: answer exr:trw-speaker
+(b) \qty{8.0e-3}{W/m^2} và \qty{8.8e-4}{W/m^2}. (c) \qty{4.4e-8}{W}. (d) Diện tích mà công suất đi qua không tăng.
+:::
+
+::: solution exr:trw-speaker
+(a) Cùng một công suất đi qua mỗi mặt cầu quanh nguồn, vì không khí giữ năng lượng. Diện tích của một mặt cầu là $4\pi r^2$. Trong @fig:trw-exr-sphere, phần âm thanh giữa các đường thẳng phủ một diện tích gấp bốn lần trên mặt cầu bán kính $2r$, nên cường độ ở đó bằng một phần tư. (b) $I = P/(4\pi r^2)$ cho $(\qty{0.10}{W})/(4\pi(\qty{1.0}{m})^2) = \qty{8.0e-3}{W/m^2}$ và $(\qty{0.10}{W})/(4\pi(\qty{3.0}{m})^2) = \qty{8.8e-4}{W/m^2}$. (c) $(\qty{8.8e-4}{W/m^2})(\qty{0.50e-4}{m^2}) = \qty{4.4e-8}{W}$. (d) Trong một ống, công suất đi qua cùng một diện tích ở mỗi khoảng cách. Nếu thành ống và không khí giữ năng lượng, cường độ giữ nguyên dọc theo ống. Trong một ống thật nó giảm chậm, do các mất mát ở thành ống.
+:::
+
+::: answer exr:trw-whip
+(a) \qty{22.4}{m/s} và \qty{2.24}{kg/s} ở cán, \qty{224}{m/s} và \qty{0.224}{kg/s} ở ngọn. (b) 3,16. (c) \qty{63}{m/s}, và một tỉ số khoảng $8{,}7 \times 10^{4}$. (d) \qty{1.1}{m} và \qty{11}{m}.
+:::
+
+::: solution exr:trw-whip
+(a) $v = \sqrt{F_\mathrm{T}/\mu}$ và $Z = \sqrt{F_\mathrm{T}\mu}$. Ở cán $v = \sqrt{(\qty{50}{N})/(\qty{0.10}{kg/m})} = \qty{22.4}{m/s}$ và $Z = \sqrt{(\qty{50}{N})(\qty{0.10}{kg/m})} = \qty{2.24}{kg/s}$. Ở ngọn $v = \qty{224}{m/s}$ và $Z = \qty{0.224}{kg/s}$. (b) Công suất trung bình là $\tfrac12 Z\omega^2A^2$, và $\omega$ như nhau dọc theo roi. Nếu công suất như nhau tại mỗi điểm, $ZA^2$ như nhau, nên $A$ tỉ lệ với $Z^{-1/2}$. Tỉ số là $\sqrt{2{,}24/0{,}224} = \sqrt{10} = 3{,}16$. (c) Công suất là $Zw^2$, nên vận tốc $w$ cũng biến đổi theo $Z^{-1/2}$. Ngọn chuyển động với vận tốc $3{,}16 \times \qty{20}{m/s} = \qty{63}{m/s}$. Để đạt \qty{343}{m/s}, vận tốc phải tăng $343/20 = 17{,}2$ lần. Khi đó $Z$ phải giảm $17{,}2^2 = 294$ lần, và $\mu$ giảm $294^2 = 8{,}7 \times 10^{4}$ lần. (d) Chiều dài là $v\tau$: $(\qty{22.4}{m/s})(\qty{0.05}{s}) = \qty{1.1}{m}$ ở cán và \qty{11}{m} ở ngọn. Gần ngọn, xung dài hơn cả cái roi, nên sự thay đổi của $\mu$ dọc theo xung không chậm, và một phần của xung phản xạ. Mô hình thay đổi chậm không còn đúng ở đó.
+:::
+
+::: answer exr:trw-ring-mass
+(c) Ở tần số thấp vòng chuyển động như một đầu tự do, với $\mathcal{R} = 1$. Ở tần số cao nó gần như không chuyển động, và nó tác động như một đầu cố định, với $\mathcal{R} = -1$. (d) $\omega = \qty{100}{rad/s}$, $f = \qty{15.9}{Hz}$.
+:::
+
+::: hint exr:trw-ring-mass
+Sợi dây kéo vòng dọc theo sợi dây. Thành phần của lực kéo theo phương ngang qua cột bằng $-F_\mathrm{T}$ nhân với độ dốc. Với các sóng, $\partial/\partial x$ trở thành $\mp ik$, và $F_\mathrm{T}k = Z\omega$.
+:::
+
+::: solution exr:trw-ring-mass
+(a) Cột nhẵn, nên nó chỉ đẩy vòng dọc theo $x$. Theo phương ngang qua cột, chỉ có sợi dây kéo vòng. Sợi dây nằm bên trái vòng, nên lực kéo của nó theo phương ngang qua cột là $-F_\mathrm{T}\,\partial y/\partial x$. Điều này cho $m\,\mathrm{d}^2y/\mathrm{d}t^2 = -F_\mathrm{T}\,\partial y/\partial x$ tại $x = 0$. (b) Tại $x = 0$, $y = \operatorname{Re}((a + b)e^{i\omega t})$ và $\partial y/\partial x = \operatorname{Re}(ik(b - a)e^{i\omega t})$. Phương trình ở (a) cho $-m\omega^2(a + b) = iF_\mathrm{T}k(a - b) = iZ\omega(a - b)$. Chia cho $-\omega$ và gom các số hạng: $b(iZ - m\omega) = a(iZ + m\omega)$. Nhân cả tử và mẫu với $-i$: $\mathcal{R} = b/a = (Z - i\omega m)/(Z + i\omega m)$. Tử và mẫu là hai số phức liên hợp, nên chúng có cùng độ lớn, và $|\mathcal{R}| = 1$. Không có năng lượng nào đi qua vòng. (c) Với $\omega m \ll Z$, $\mathcal{R} \to 1$, như tại một đầu tự do. Vòng quá nhẹ để cản sợi dây. Với $\omega m \gg Z$, $\mathcal{R} \to -1$, như tại một đầu cố định. Vòng quá nặng để đi theo sợi dây. Ở giữa hai trường hợp đó, sóng phản xạ có đủ độ cao và một độ lệch pha. (d) $\mathcal{R} = -i$ khi $Z - i\omega m = -i(Z + i\omega m) = \omega m - iZ$, nên $\omega m = Z$. Khi đó $\omega = (\qty{0.20}{kg/s})/(\qty{2.0e-3}{kg}) = \qty{100}{rad/s}$ và $f = \qty{15.9}{Hz}$.
+:::
+
+::: answer exr:trw-lab-thin
+(a) Đo được 0,17 và 1,12, dự đoán 0,17 và 1,17. (b) 0,95. (c) 0,70 và \qty{0.0098}{kg/m}. (d) 0,92.
+:::
+
+::: solution exr:trw-lab-thin
+(a) $\mathcal{R} = 6{,}8/41{,}0 = 0{,}17$ và $\mathcal{T} = 46{,}1/41{,}0 = 1{,}12$. Cân cho $Z_2/Z_1 = \sqrt{0{,}0100/0{,}0200} = 0{,}71$, nên $\mathcal{R} = (1 - 0{,}71)/(1 + 0{,}71) = 0{,}17$ và $\mathcal{T} = 2/(1 + 0{,}71) = 1{,}17$. (b) $\mathcal{T} - \mathcal{R} = 1{,}12 - 0{,}17 = 0{,}95$. Bốn lần đo của bài thực hành cho 0,95 tới 0,97, nên lần đo này cho thấy cùng một mất mát. (c) $Z_2/Z_1 = 1 - 2(0{,}17/1{,}12) = 0{,}70$. Khi đó $\mu_2 = 0{,}70^2 \times \qty{0.0200}{kg/m} = \qty{0.0098}{kg/m}$, so với \qty{0.0100}{kg/m} từ cân. (d) $0{,}17^2 + 0{,}71 \times 1{,}12^2 = 0{,}92$. Chỗ nối giữ năng lượng. Các xung mất khoảng 4 phần trăm độ cao của chúng trên quãng đường \qty{1.60}{m} giữa các vạch, và $0{,}96^2 = 0{,}92$.
+:::
+
+::: answer exr:trw-pulse-points
+(a) $+0{,}050$, 0 và $-0{,}10$. (b) \qty{1.0}{m/s} đi xuống, đứng yên, và \qty{2.0}{m/s} đi lên. (c) \qty{0.050}{J/m} và \qty{1.0}{W}, bằng không, và \qty{0.20}{J/m} và \qty{4.0}{W}.
+:::
+
+::: solution exr:trw-pulse-points
+(a) Đường thẳng tại $P_1$ đi lên \qty{1}{cm} trên \qty{0.20}{m}, nên độ dốc là $+0{,}050$. Đỉnh có độ dốc 0. Đường thẳng tại $P_3$ đi xuống \qty{2}{cm} trên \qty{0.20}{m}, nên độ dốc là $-0{,}10$. (b) $v = \sqrt{(\qty{20}{N})/(\qty{0.050}{kg/m})} = \qty{20}{m/s}$. Với một xung $y = f(x - vt)$ chuyển động sang phải, vận tốc là $w = \partial y/\partial t = -v\,\partial y/\partial x$ (@sec:trw-power). Tại $P_1$, $w = -(\qty{20}{m/s})(0{,}050) = \qty{-1.0}{m/s}$, nên sợi thừng đi xuống. Tại đỉnh $w = 0$. Tại $P_3$, $w = \qty{2.0}{m/s}$, đi lên. Mặt trước của xung đi lên và mặt sau của nó đi xuống. (c) Theo @eq:trw-energy-equal, $u = F_\mathrm{T}(\partial y/\partial x)^2$, và theo @eq:trw-power-u, $P = vu$. Tại $P_1$, $u = (\qty{20}{N})(0{,}050)^2 = \qty{0.050}{J/m}$ và $P = \qty{1.0}{W}$. Tại đỉnh cả hai bằng không. Tại $P_3$, $u = (\qty{20}{N})(0{,}10)^2 = \qty{0.20}{J/m}$ và $P = \qty{4.0}{W}$. (d) $Z = \sqrt{(\qty{20}{N})(\qty{0.050}{kg/m})} = \qty{1.0}{kg/s}$. $Zw^2$ cho \qty{1.0}{W} tại $P_1$ và \qty{4.0}{W} tại $P_3$, như ở (c).
 :::
