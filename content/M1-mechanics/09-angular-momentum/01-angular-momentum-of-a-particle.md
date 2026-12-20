@@ -38,7 +38,7 @@ So a body does not need to turn to have angular momentum. It needs only to pass 
 
 The triangles of @fig:l-straight-line hold a rule that is true for any motion. In a short time $\mathrm{d}t$ the particle moves through $\mathbf{v}\,\mathrm{d}t$. The line from $O$ sweeps a thin triangle with the sides $\mathbf{r}$ and $\mathbf{v}\,\mathrm{d}t$. Its area is half the area of their parallelogram, $\mathrm{d}A = \tfrac12\lvert\mathbf{r}\times\mathbf{v}\rvert\,\mathrm{d}t$. With @eq:angular-momentum,
 $$ \frac{\mathrm{d}A}{\mathrm{d}t} = \frac{L}{2m} . $$ {#eq:area-rate}
-The rate at which the line from $O$ sweeps area is the angular momentum about $O$ divided by $2m$. @fig:area-swept shows the thin triangle on a curved path. When $L$ is constant, the line sweeps equal areas in equal times. Kepler found this rule for the planets, as Chapter 12 shows ([[law-of-areas>]]).
+The rate at which the line from $O$ sweeps area is the angular momentum about $O$ divided by $2m$. @fig:area-swept shows the thin triangle on a curved path. When $L$ is constant, the line [sweeps equal areas in equal times]{.idx key="law of areas!from angular momentum"}. Kepler found this rule for the planets, as Chapter 12 shows ([[law-of-areas>]]).
 
 ::: figure fig:area-swept {fig=m1-09-area-swept width=0.8}
 A particle on a curved path moves through $\mathbf{v}\,\mathrm{d}t$ in a short time $\mathrm{d}t$. The line from $O$ sweeps the thin shaded triangle with the sides $\mathbf{r}$ and $\mathbf{v}\,\mathrm{d}t$. Its area is $\tfrac12\lvert\mathbf{r}\times\mathbf{v}\rvert\,\mathrm{d}t = (L/2m)\,\mathrm{d}t$.
@@ -81,14 +81,14 @@ Two conditions of the derivation matter. The point $O$ is at rest in an inertial
 
 ## Central forces
 
-A force that always points along the line from the particle to $O$ has no lever arm about $O$. Its torque about $O$ is zero, because $\mathbf{r}\times\mathbf{F} = \mathbf{0}$ when $\mathbf{F}$ is parallel to $\mathbf{r}$. So the angular momentum about $O$ stays the same. The pull of the Sun on a planet and the pull of a string on a ball that turns about a fixed nail are such forces. Chapter 12 calls them central forces and derives the result for them as @der:angular-momentum-conservation. Because $\mathbf{L}$ stays fixed and $\mathbf{r}$ is always at right angles to $\mathbf{L}$, the orbit stays in one plane. Because $L$ stays fixed, the line from the Sun sweeps equal areas in equal times, by @eq:area-rate. @fig:kepler-areas-teaser shows the equal areas on the orbit of a comet.
+A force that always points along the line from the particle to $O$ has no lever arm about $O$. Its torque about $O$ is zero, because $\mathbf{r}\times\mathbf{F} = \mathbf{0}$ when $\mathbf{F}$ is parallel to $\mathbf{r}$. So the angular momentum about $O$ stays the same. The pull of the Sun on a planet and the pull of a string on a ball that turns about a fixed nail are such forces. Chapter 12 calls them [central forces]{.idx key="central force!and angular momentum"} and derives the result for them as @der:angular-momentum-conservation. Because $\mathbf{L}$ stays fixed and $\mathbf{r}$ is always at right angles to $\mathbf{L}$, the orbit stays in one plane. Because $L$ stays fixed, the line from the Sun sweeps equal areas in equal times, by @eq:area-rate. @fig:kepler-areas-teaser shows the equal areas on the orbit of a comet.
 
 ::: figure fig:kepler-areas-teaser {fig=m1-09-kepler-areas-teaser width=1}
 The orbit of comet Halley, drawn to scale from its elements, with its positions at twelve equal steps of time. Each shaded sector is swept in the same time, and the sectors have equal areas: long and thin far from the Sun, short and wide near it. The comet is about 61 times faster at its nearest point than at its farthest point. Chapter 12 derives the shape of the orbit.
 :::
 
 ::: example ex:halley-speeds (The fastest and the slowest point of a comet)
-Comet Halley comes to $r_\mathrm{p} = \qty{0.575}{au}$ from the Sun at its nearest point and goes out to $r_\mathrm{a} = \qty{35.3}{au}$ at its farthest point [@sbdb2026]. How much faster does it move at the nearest point than at the farthest point?
+[Comet Halley]{.idx key="comet!Halley"} comes to $r_\mathrm{p} = \qty{0.575}{au}$ from the Sun at its nearest point and goes out to $r_\mathrm{a} = \qty{35.3}{au}$ at its farthest point [@sbdb2026]. How much faster does it move at the nearest point than at the farthest point?
 
 *Estimate.* The comet comes about 60 times closer to the Sun, so it moves about 60 times faster.
 

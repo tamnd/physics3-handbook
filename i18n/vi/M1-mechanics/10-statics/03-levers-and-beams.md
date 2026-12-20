@@ -1,7 +1,7 @@
 ---
 title: Đòn bẩy, dầm và gối đỡ
 source: content/M1-mechanics/10-statics/03-levers-and-beams.md
-source_hash: "703fd9eb"
+source_hash: "dd0e8e88"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Một cái xà beng nâng một hòn đá nặng chỉ với một cú đẩy nh
 
 ## Định luật đòn bẩy
 
-Đòn bẩy là một thanh cứng quay quanh một điểm cố định, gọi là điểm tựa. Ấn xuống một đầu với lực $F_1$ tại khoảng cách $d_1$ tính từ điểm tựa, và đầu kia nâng một vật với lực $F_2$ tại khoảng cách $d_2$. Lấy mômen lực đối với điểm tựa. Lực của điểm tựa không có cánh tay đòn đối với điểm đó, và nếu trọng lượng của thanh nhỏ hoặc đặt tại điểm tựa, thì chỉ còn lại hai mômen lực.
+Đòn bẩy là một thanh cứng quay quanh một điểm cố định, gọi là [điểm tựa]{.idx}. Ấn xuống một đầu với lực $F_1$ tại khoảng cách $d_1$ tính từ điểm tựa, và đầu kia nâng một vật với lực $F_2$ tại khoảng cách $d_2$. Lấy mômen lực đối với điểm tựa. Lực của điểm tựa không có cánh tay đòn đối với điểm đó, và nếu trọng lượng của thanh nhỏ hoặc đặt tại điểm tựa, thì chỉ còn lại hai mômen lực.
 
 ::: derivation der:lever-law (Định luật đòn bẩy)
 Với một đòn bẩy đứng yên, khi các lực $F_1$ và $F_2$ vuông góc với thanh, phương trình mômen lực đối với điểm tựa là $F_1 d_1 - F_2 d_2 = 0$. Vậy
@@ -20,7 +20,7 @@ Nếu các lực không vuông góc với thanh, $d_1$ và $d_2$ là các cánh 
 
 **Định luật đòn bẩy** là @eq:lever-law: các lực tác dụng lên một đòn bẩy đứng yên tỉ lệ nghịch với cánh tay đòn của chúng. Một cánh tay đòn dài ở phía bạn và một cánh tay đòn ngắn ở phía vật cho một lực lớn lên vật. Đòn bẩy không cho không năng lượng. Khi thanh quay một góc nhỏ, đầu của bạn đi được quãng đường gấp $d_1/d_2$ lần quãng đường của vật, nên công $F_1 d_1\,\Delta\theta$ mà bạn thực hiện bằng công $F_2 d_2\,\Delta\theta$ thực hiện lên vật.
 
-@fig:lever-law cho thấy ba vị trí của điểm tựa. Ở cái xà beng hay cái bập bênh, điểm tựa nằm giữa hai lực. Ở xe cút kít, vật nằm giữa điểm tựa, tức trục bánh xe, và hai tay bạn, nên bạn nâng một lực nhỏ hơn trọng lượng của vật. Ở cái nhíp và ở cẳng tay bạn, lực tác dụng nằm giữa điểm tựa và vật, nên lực tác dụng lớn hơn trọng lượng của vật, và vật đi xa hơn và nhanh hơn điểm đặt lực.
+@fig:lever-law cho thấy ba vị trí của điểm tựa. Ở cái [xà beng]{.idx} hay cái bập bênh, điểm tựa nằm giữa hai lực. Ở [xe cút kít]{.idx}, vật nằm giữa điểm tựa, tức trục bánh xe, và hai tay bạn, nên bạn nâng một lực nhỏ hơn trọng lượng của vật. Ở cái nhíp và ở cẳng tay bạn, lực tác dụng nằm giữa điểm tựa và vật, nên lực tác dụng lớn hơn trọng lượng của vật, và vật đi xa hơn và nhanh hơn điểm đặt lực.
 
 ::: figure fig:lever-law {fig=m1-10-lever-law width=1}
 Ba đòn bẩy. (a) Một cái xà beng: điểm tựa nằm giữa lực tác dụng $F_1$ và tải $F_2$. (b) Một chiếc xe cút kít: vật nằm giữa điểm tựa, tức trục bánh xe, và lực tác dụng. (c) Cẳng tay: lực của cơ nằm giữa điểm tựa, tức khuỷu tay, và vật trong bàn tay. Trong mỗi hình nhỏ, các cánh tay đòn được vẽ theo một tỉ lệ và các lực theo một tỉ lệ khác, và $F_1 d_1 = F_2 d_2$. Các hình nhỏ (b) và (c) dùng các con số trong bài.
@@ -60,7 +60,7 @@ Một tấm ván $\qty{30}{kg}$ trên hai gối đỡ, với một người $\qt
 
 ## Dầm công xôn
 
-Một cái dầm chỉ được giữ ở một đầu là một dầm công xôn: một ban công, một cái kệ gắn tường, một tấm ván nhảy cầu. Nếu chỉ một gối đỡ giữ đầu dầm tại một điểm, dầm sẽ quay quanh điểm đó và rơi. Vì vậy một dầm công xôn cần một chỗ giữ tạo ra cả một mômen lực. Một tấm ván nhảy cầu làm điều này bằng hai gối đỡ đặt gần nhau: một bu lông ở đầu ván, kéo xuống, và một gối đỡ xa hơn một chút về phía trước, đẩy lên.
+Một cái dầm chỉ được giữ ở một đầu là một dầm [công xôn]{.idx}: một ban công, một cái kệ gắn tường, một tấm ván nhảy cầu. Nếu chỉ một gối đỡ giữ đầu dầm tại một điểm, dầm sẽ quay quanh điểm đó và rơi. Vì vậy một dầm công xôn cần một chỗ giữ tạo ra cả một mômen lực. Một tấm ván nhảy cầu làm điều này bằng hai gối đỡ đặt gần nhau: một bu lông ở đầu ván, kéo xuống, và một gối đỡ xa hơn một chút về phía trước, đẩy lên.
 
 ::: example ex:diving-board (Các lực tác dụng lên ván nhảy cầu)
 Một tấm ván nhảy cầu đồng chất dài $\qty{4.0}{m}$, có khối lượng $\qty{30}{kg}$. Một bu lông giữ đầu sau của ván xuống, và một gối đỡ cách đầu sau $\qty{1.2}{m}$ đỡ ván lên. Một người nhảy cầu $\qty{60}{kg}$ đứng ở đầu trước, như trên @fig:cantilever (a). Tìm lực của bu lông và của gối đỡ.
@@ -80,7 +80,7 @@ Một cái dầm ngàm vào tường cũng hoạt động theo cách đó, như 
 
 ## Cẳng tay
 
-Cẳng tay của bạn là một đòn bẩy loại ba, với khuỷu tay là điểm tựa. Cơ nhị đầu kéo cẳng tay lên tại một điểm cách khuỷu tay vài xentimét, còn vật trong bàn tay thì ở xa. Vì vậy cơ phải kéo mạnh hơn nhiều so với trọng lượng của vật.
+Cẳng tay của bạn là một đòn bẩy loại ba, với khuỷu tay là điểm tựa. [Cơ nhị đầu]{.idx key="cơ nhị đầu"} kéo [cẳng tay]{.idx} lên tại một điểm cách khuỷu tay vài xentimét, còn vật trong bàn tay thì ở xa. Vì vậy cơ phải kéo mạnh hơn nhiều so với trọng lượng của vật.
 
 ::: example ex:biceps (Lực của cơ nhị đầu)
 Bạn cầm một vật $\qty{5.0}{kg}$ trong tay, với cẳng tay nằm ngang và cánh tay trên thẳng đứng, như trên @fig:forearm. Lấy các giá trị điển hình của một người lớn. Cơ nhị đầu kéo thẳng lên tại điểm cách khớp khuỷu tay $\qty{4.0}{cm}$, và vật cách khuỷu tay $\qty{33}{cm}$. Cẳng tay và bàn tay có khối lượng $\qty{1.5}{kg}$, với trọng tâm cách khuỷu tay $\qty{17}{cm}$. Tìm lực của cơ nhị đầu và lực của cánh tay trên tác dụng lên cẳng tay tại khuỷu tay.
@@ -102,7 +102,7 @@ Một cơ kéo ở gần khớp thì yếu khi giữ vật, nhưng nó làm bàn
 
 ## Khung gồm các tam giác
 
-Giàn là một khung gồm các thanh thẳng nối với nhau ở hai đầu, như ở mái nhà, cần trục và nhiều cây cầu. Trong một mô hình đơn giản, mỗi nút là một chốt không tạo ra mômen lực, và các tải trọng chỉ tác dụng tại các nút. Khi đó mỗi thanh chỉ chịu lực ở hai đầu, và để thanh đứng yên, hai lực này phải bằng nhau, ngược chiều và nằm dọc theo thanh. Vậy mỗi thanh chịu kéo hoặc chịu nén dọc theo chiều dài của nó, và điều kiện cân bằng của mỗi nút, coi như một điểm, cho các lực trong các thanh.
+[Giàn]{.idx key="giàn"} là một khung gồm các thanh thẳng nối với nhau ở hai đầu, như ở mái nhà, cần trục và nhiều cây cầu. Trong một mô hình đơn giản, mỗi nút là một chốt không tạo ra mômen lực, và các tải trọng chỉ tác dụng tại các nút. Khi đó mỗi thanh chỉ chịu lực ở hai đầu, và để thanh đứng yên, hai lực này phải bằng nhau, ngược chiều và nằm dọc theo thanh. Vậy mỗi thanh chịu kéo hoặc chịu nén dọc theo chiều dài của nó, và điều kiện cân bằng của mỗi nút, coi như một điểm, cho các lực trong các thanh.
 
 ::: example ex:roof-truss (Các lực trong giàn mái)
 Hai thanh kèo của một mái nhà gặp nhau ở đỉnh, mỗi thanh hợp với phương ngang góc $30^\circ$, và một thanh giằng nằm ngang nối hai đầu dưới của chúng, như trên @fig:truss. Giàn đặt trên hai bức tường ở dưới hai góc dưới của nó. Một tải trọng $\qty{2.0}{kN}$ tác dụng tại nút đỉnh. Bỏ qua trọng lượng của các thanh. Tìm lực trong mỗi thanh kèo và trong thanh giằng.

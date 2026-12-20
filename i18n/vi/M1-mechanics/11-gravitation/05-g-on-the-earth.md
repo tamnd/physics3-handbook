@@ -1,7 +1,7 @@
 ---
 title: g trên Trái Đất thật
 source: content/M1-mechanics/11-gravitation/05-g-on-the-earth.md
-source_hash: "4066ab1c"
+source_hash: "e6351043"
 translator: agent:m1ch11
 reviewed_by: ""
 ---
@@ -34,13 +34,13 @@ Trường $g = g_\text{s}R^2/(R + h)^2$ theo độ cao $h$ so với mặt đất
 
 ## Chuyển động quay và hình dạng của Trái Đất
 
-Trái Đất quay một vòng trong một ngày thiên văn, với tốc độ góc $\omega = \qty{7.292115e-5}{rad/s}$. Một vật đứng yên trên mặt đất ở vĩ độ $\lambda$ chuyển động trên một đường tròn bán kính $R\cos\lambda$ quanh trục quay. Nó có gia tốc $\omega^2 R\cos\lambda$ hướng về trục, và một phần lực hút của hấp dẫn phải gây ra gia tốc đó. Phần còn lại là lực mà một lực kế đo được, và là gia tốc rơi tự do mà một con lắc đo được so với mặt đất. Vậy $g$ đo được bằng trường hấp dẫn trừ đi gia tốc hướng tâm tại nơi đó, theo phép trừ vectơ. Ở xích đạo, hai vectơ nằm trên cùng một đường thẳng, và $g$ nhỏ hơn một lượng
+Trái Đất quay một vòng trong một [ngày thiên văn]{.idx key="ngày sao"}, với tốc độ góc $\omega = \qty{7.292115e-5}{rad/s}$. Một vật đứng yên trên mặt đất ở vĩ độ $\lambda$ chuyển động trên một đường tròn bán kính $R\cos\lambda$ quanh trục quay. Nó có gia tốc $\omega^2 R\cos\lambda$ hướng về trục, và một phần lực hút của hấp dẫn phải gây ra gia tốc đó. Phần còn lại là lực mà một lực kế đo được, và là gia tốc rơi tự do mà một con lắc đo được so với mặt đất. Vậy $g$ đo được bằng trường hấp dẫn trừ đi gia tốc hướng tâm tại nơi đó, theo phép trừ vectơ. Ở xích đạo, hai vectơ nằm trên cùng một đường thẳng, và $g$ nhỏ hơn một lượng
 $$ \omega^2 R_\text{eq} = \qty{0.0339}{m/s^2} , $$
 với $R_\text{eq} = \const[4]{R_E}$. Ở hai cực, đường tròn có bán kính bằng không, và chuyển động quay không làm thay đổi gì. Ở giữa, gia tốc hướng tâm hướng về trục quay, không hướng về tâm, nên $g$ đo được không hướng đúng về tâm Trái Đất. Trên một Trái Đất tròn đang quay, dây dọi sẽ lệch khỏi đường thẳng hướng về tâm một góc đến khoảng $0{,}1^\circ$. Chương 13 xét cùng hiệu ứng này trong một hệ quy chiếu quay cùng Trái Đất.
 
 Chuyển động quay cũng tạo nên hình dạng của Trái Đất. Qua hàng triệu năm, đất đá chảy rất chậm, như một chất lỏng đặc, và Trái Đất có dạng một quả cầu dẹt. Bán kính của nó ở xích đạo là \qty{6378.137}{km} và ở hai cực là \qty{6356.752}{km}, nhỏ hơn \qty{21}{km} [@moritz2000]. Ở hai cực, bạn đứng gần tâm hơn, nên $g$ lớn hơn. Mặt biển nằm theo một mặt có thế không đổi, thế của hấp dẫn và chuyển động quay gộp lại, và dạng cầu dẹt này gần với mặt đó.
 
-Các nhà trắc địa gộp hai hiệu ứng vào trọng lực chuẩn của Hệ quy chiếu Trắc địa 1980, tức là trường của một Trái Đất dẹt đang quay [@moritz2000]. Ở mực nước biển và ở vĩ độ $\lambda$, một dạng rút gọn của nó là
+Các nhà trắc địa gộp hai hiệu ứng vào [trọng lực chuẩn]{.idx} của [Hệ quy chiếu Trắc địa 1980]{.idx}, tức là trường của một Trái Đất dẹt đang quay [@moritz2000]. Ở mực nước biển và ở vĩ độ $\lambda$, một dạng rút gọn của nó là
 $$ g(\lambda) = \qty{9.780327}{m/s^2} \left(1 + 0.0053024\sin^2\lambda - 0.0000058\sin^2 2\lambda\right) , $$ {#eq:normal-gravity}
 chính xác đến khoảng \qty{1e-6}{m/s^2}. Ở độ cao $h$, trừ đi $\qty{3.086e-6}{m/s^2} \times h$, với $h$ tính bằng mét. Chương 1 đã dùng công thức này cho bài thí nghiệm về rơi tự do.
 
@@ -87,7 +87,7 @@ $$ \Delta g = G\,\Delta M/d^2 = \qty{6.99e-6}{m/s^2} . $$
 
 Vì $g$ thay đổi từ nơi này sang nơi khác, một chuẩn cần một con số cố định. Gia tốc rơi tự do chuẩn là
 $$ g_\text{n} = \const{g_n} , $$
-chính xác, theo quy ước. Nó gần với trọng lực chuẩn ở mực nước biển tại vĩ độ $45^\circ$, \qty{9.806}{m/s^2}, nhưng nó không phải là kết quả đo ở một nơi nào. Nó định nghĩa những đơn vị như kilôgam lực và "g" mà phi công và kĩ sư dùng để nêu gia tốc. Với một vật đang rơi hay một trọng lượng, cuốn sách này dùng $\const{g}$, hoặc giá trị tại chỗ khi biết nơi đó.
+chính xác, theo quy ước. Nó gần với trọng lực chuẩn ở mực nước biển tại vĩ độ $45^\circ$, \qty{9.806}{m/s^2}, nhưng nó không phải là kết quả đo ở một nơi nào. Nó định nghĩa những đơn vị như [kilôgam lực]{.idx} và "g" mà phi công và kĩ sư dùng để nêu gia tốc. Với một vật đang rơi hay một trọng lượng, cuốn sách này dùng $\const{g}$, hoặc giá trị tại chỗ khi biết nơi đó.
 
 ::: check chk:g-on-the-earth
 1. $g$ thay đổi bao nhiêu khi bạn đi lên \qty{100}{m} trong một tòa nhà cao tầng?

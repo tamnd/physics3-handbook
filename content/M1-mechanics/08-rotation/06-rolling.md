@@ -21,9 +21,9 @@ The velocity of each point of a rolling body is the sum of two parts, as @fig:ro
 The velocities of four points of the rim of a rolling wheel. (a) The motion of the centre: all points move with $\mathbf{v}_\mathrm{cm}$. (b) The turn about the centre: each point of the rim moves with the speed $\omega R = v_\mathrm{cm}$ along the rim. (c) The sum: the contact point P is at rest, the top moves at $2v_\mathrm{cm}$, and each velocity is at right angles to the line from P.
 :::
 
-There is a shorter way to see the same result. At each instant, the body turns about the contact point P with the angular velocity $\omega$. Each point moves at right angles to the line from P, with the speed $\omega$ times its distance from P. The point P changes from instant to instant, but at each instant it is at rest.
+There is a shorter way to see the same result. At each instant, the body [turns about the contact point]{.idx key="contact point!of a rolling body"} P with the angular velocity $\omega$. Each point moves at right angles to the line from P, with the speed $\omega$ times its distance from P. The point P changes from instant to instant, but at each instant it is at rest.
 
-A point of the rim draws a curve called a cycloid, shown in @fig:cycloid. Let $\phi = \omega t$ be the angle through which the wheel has turned since the point was at the bottom. The centre is then at $x = R\phi$, and the point is at
+A point of the rim draws a curve called a [cycloid]{.idx}, shown in @fig:cycloid. Let $\phi = \omega t$ be the angle through which the wheel has turned since the point was at the bottom. The centre is then at $x = R\phi$, and the point is at
 $$ x = R(\phi - \sin\phi) , \qquad y = R(1 - \cos\phi) . $$
 At the bottom the point stops for an instant, and it leaves the ground straight up. It does not slide along the ground at any time.
 
@@ -39,7 +39,7 @@ with $\omega R = v_\mathrm{cm}$. The kinetic energy of a rolling body is the ene
 
 With $\omega = v_\mathrm{cm}/R$, the energy is
 $$ K = \tfrac12 Mv_\mathrm{cm}^2\left(1 + \frac{I_\mathrm{cm}}{MR^2}\right) . $$
-The ratio $I_\mathrm{cm}/MR^2$ depends only on the shape of the body, not on its mass or its size. It is $\tfrac25$ for a solid ball, $\tfrac12$ for a solid cylinder and 1 for a thin ring. The part of the energy in the turn is $(I_\mathrm{cm}/MR^2)/(1 + I_\mathrm{cm}/MR^2)$: $\tfrac27$ for a ball and $\tfrac12$ for a ring. @fig:rolling-energy-split shows the split for the four racers of the opening.
+The ratio $I_\mathrm{cm}/MR^2$ depends only on the shape of the body, not on its mass or its size. It is $\tfrac25$ for a solid ball, $\tfrac12$ for a solid cylinder and 1 for a thin ring. The part of the energy in the turn is $(I_\mathrm{cm}/MR^2)/(1 + I_\mathrm{cm}/MR^2)$: $\tfrac27$ for a ball and $\tfrac12$ for a ring. @fig:rolling-energy-split shows the split for the [four racers]{.idx key="rolling race"} of the opening.
 
 ::: figure fig:rolling-energy-split {fig=m1-08-rolling-energy-split width=1}
 The kinetic energy of the four racers at the end of the board, split into the energy of the motion of the centre (dark) and the energy of the turn (light). All four bodies have the same total energy per unit of mass, $gh$.
@@ -96,7 +96,7 @@ On a steeper slope the body slides and turns at the same time. A ring needs more
 
 The static friction does no work on the rolling body, because its point of action does not move. It takes no energy away. It only moves energy from the motion of the centre into the turn: it slows the centre and speeds up the turn by the same amount of energy. This is why the energy method of @der:rolling-acceleration gives the right answer.
 
-Real bodies lose a little energy as they roll. The body and the surface bend a little at the contact, and the bend uses some energy. This loss is called rolling resistance. For hard bodies on a hard board it is small, and @lab:rolling-race finds that it makes each time 1 to 3 percent longer.
+Real bodies lose a little energy as they roll. The body and the surface bend a little at the contact, and the bend uses some energy. This loss is called [rolling resistance]{.idx}. For hard bodies on a hard board it is small, and @lab:rolling-race finds that it makes each time 1 to 3 percent longer.
 
 ::: check chk:rolling
 1. A car moves at $\qty{20}{m/s}$. How fast does the top of a tyre move relative to the road? The bottom of the tyre?

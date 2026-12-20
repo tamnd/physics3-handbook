@@ -40,7 +40,7 @@ The model says that a brick has the same friction on its large face and on its n
 A brick of weight 20 N pulled at a constant speed on a board, with $\mu_k = 0.35$. (a) On its large face. (b) On its narrow face. The spring scale reads 7.0 N both times: the friction does not depend on the area of contact.
 :::
 
-The answer is that the area you see is not the area in contact. Bowden and Tabor showed in the 1940s that a surface that looks flat is rough on the scale of micrometres [@bowden2001]. Two such surfaces touch only at the tips of their highest bumps, as in @fig:rough-contact. The real area of contact is a small part of the area you see, often much less than 1 percent.
+The answer is that the area you see is not the area in contact. [Bowden and Tabor]{.idx} showed in the 1940s that a surface that looks flat is rough on the scale of micrometres [@bowden2001]. Two such surfaces touch only at the tips of their highest bumps, as in @fig:rough-contact. The [real area of contact]{.idx} is a small part of the area you see, often much less than 1 percent.
 
 ::: figure fig:rough-contact {fig=m1-04-rough-contact width=1.0}
 (a) A block on a table. (b) The surface of contact under a microscope, with the heights drawn larger than they are. The two surfaces touch at a few spots, and the gap between them is open everywhere else. The picture is a sketch, not a measured profile.
@@ -59,7 +59,7 @@ Pour dry sand onto a floor. It forms a cone, and the side of the cone always mak
 A grain on the side of the pile, @fig:repose-angle, has three forces on it: its weight, the normal force and static friction along the slope. Section 4.3 splits the weight into its parts along the slope and across it: $mg\sin\theta$ and $mg\cos\theta$. The grain stays where it is while $mg\sin\theta \le \mu_s\,mg\cos\theta$. At the steepest slope that holds, the two sides are equal, and the mass $m$ and $g$ cancel.
 
 ::: definition def:angle-of-repose (Angle of repose)
-The **angle of repose** $\theta_r$ of a body on a surface is the steepest angle of the surface at which the body stays at rest. In the model of dry friction
+The **angle of repose** $\theta_r$ of a body on a surface is the steepest angle of the surface at which the body stays at rest. In the model of [dry friction]{.idx key="friction!dry"}
 $$ \tan\theta_r = \mu_s. $$ {#eq:repose}
 :::
 
@@ -84,8 +84,8 @@ The mass cancels. A phone of twice the mass has twice the weight, but also twice
 The model of dry friction is a good first description for dry metal, wood, stone, plastic and paper. Even there the coefficients are not exact constants. For many materials $\mu_k$ changes by a few hundredths when the speed changes tenfold, and $\mu_s$ grows slowly with the time for which the surfaces rest in contact [@persson2000]. The model fails outright in several cases that matter in daily life and in engineering.
 
 - *Rubber.* A tyre or a shoe sole is soft. It flows into the bumps of the road, and its friction grows with the area of contact and changes with the speed and the temperature. Racing cars use wide tyres for this reason. A friction coefficient of rubber larger than 1 is common.
-- *Stick-slip.* For many pairs of surfaces the kinetic friction is larger at small speeds than at larger ones. Then the sliding is not smooth: the surfaces stick, slip, stick again. A violin bow on a string, a squeaking door and chalk on a board work in this way. The same stick-slip, on the scale of a fault in the crust of the Earth, makes earthquakes.
-- *Lubricants.* A film of oil or water keeps the two surfaces apart. Then friction depends on the speed and on the viscosity of the film, more than on $F_N$. Ice near its melting point is slippery because a thin layer of water or of loose molecules covers it; physicists still study how this layer forms.
+- *[Stick-slip]{.idx key="stick-slip"}.* For many pairs of surfaces the kinetic friction is larger at small speeds than at larger ones. Then the sliding is not smooth: the surfaces stick, slip, stick again. A violin bow on a string, a squeaking door and chalk on a board work in this way. The same stick-slip, on the scale of a fault in the crust of the Earth, makes earthquakes.
+- *[Lubricants]{.idx key="lubricant"}.* A film of oil or water keeps the two surfaces apart. Then friction depends on the speed and on the viscosity of the film, more than on $F_N$. Ice near its melting point is slippery because a thin layer of water or of loose molecules covers it; physicists still study how this layer forms.
 - *Clean surfaces in vacuum.* Two clean pieces of the same metal in vacuum can weld where they touch, and $\mu$ can grow far above 1.
 
 In each case the force still acts along the surface and against the slip, but the simple rules @eq:static-friction and @eq:kinetic-friction no longer give its size.

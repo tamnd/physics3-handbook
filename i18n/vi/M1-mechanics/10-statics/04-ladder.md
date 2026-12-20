@@ -1,7 +1,7 @@
 ---
 title: Cái thang và ma sát
 source: content/M1-mechanics/10-statics/04-ladder.md
-source_hash: "a23411b7"
+source_hash: "2a39af05"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ $$ \tan\theta_\text{min} = \frac{1 - \mu_w\mu_f}{2\mu_f} . $$ {#eq:ladder-slip}
 Khi góc lớn hơn $\theta_\text{min}$, cái thang cần ít ma sát hơn mức các giới hạn cho phép, và nó đứng yên. Nếu $\mu_w\mu_f \geq 1$, cái thang không trượt ở bất kì góc nào.
 :::
 
-Khi góc lớn hơn góc trượt, một cái thang có ma sát ở cả hai đầu có bốn lực chưa biết và ba phương trình, nên nó là siêu tĩnh (@def:statically-indeterminate). Hai lực ma sát có thể chia nhau tải trọng theo nhiều cách, và mô hình vật rắn không nói được cách nào. Tại thời điểm trượt, cả hai đạt giới hạn của chúng, và hai điều kiện đó xác định các lực. Đó là lí do phép suy luận có thể lấy cả hai lực ở giới hạn của chúng.
+Khi góc lớn hơn [góc trượt]{.idx key="thang!góc trượt"}, một cái thang có ma sát ở cả hai đầu có bốn lực chưa biết và ba phương trình, nên nó là siêu tĩnh (@def:statically-indeterminate). Hai lực ma sát có thể chia nhau tải trọng theo nhiều cách, và mô hình vật rắn không nói được cách nào. Tại thời điểm trượt, cả hai đạt giới hạn của chúng, và hai điều kiện đó xác định các lực. Đó là lí do phép suy luận có thể lấy cả hai lực ở giới hạn của chúng.
 
 Khối lượng $m$ và chiều dài $\ell$ triệt tiêu. Một cái thang nặng và một cái thang nhẹ, một cái thước và một cái thang dài, đều trượt ở cùng một góc khi ma sát như nhau. Phương trình này cũng không cần một cái thang đồng chất: nó chỉ cần trọng tâm ở điểm giữa. @fig:ladder-slip-angle-vs-mu biểu diễn @eq:ladder-slip. Ma sát ở sàn quan trọng nhất. Một bức tường nhẵn, $\mu_w = 0$, cho $\tan\theta_\text{min} = 1/(2\mu_f)$, và ma sát ở tường chỉ làm góc trượt giảm vài độ.
 
@@ -62,7 +62,7 @@ Cái thang và người thợ sơn ở @ex:ladder-climber. (a) Người thợ s�
 
 ## Một cái thước mét trên hai ngón tay
 
-Giữ một cái thước mét nằm ngang trên hai ngón trỏ, mỗi ngón ở gần một đầu, và di chuyển chậm hai ngón tay về phía nhau. Hai ngón tay không gặp nhau ở chỗ bạn muốn. Một ngón trượt trong khi ngón kia đứng yên, rồi chúng đổi vai trò, và chúng luôn gặp nhau ở dưới trọng tâm của cái thước, tại vạch $\qty{50}{cm}$.
+Giữ một cái [thước mét]{.idx key="thước mét trên hai ngón tay"} nằm ngang trên hai ngón trỏ, mỗi ngón ở gần một đầu, và di chuyển chậm hai ngón tay về phía nhau. Hai ngón tay không gặp nhau ở chỗ bạn muốn. Một ngón trượt trong khi ngón kia đứng yên, rồi chúng đổi vai trò, và chúng luôn gặp nhau ở dưới trọng tâm của cái thước, tại vạch $\qty{50}{cm}$.
 
 Phương trình mômen lực giải thích điều này. Gọi các khoảng cách từ hai ngón tay đến trọng tâm là $d_A$ và $d_B$. Các mômen lực đối với trọng tâm cho $F_A d_A = F_B d_B$, nên ngón tay gần điểm giữa hơn chịu nhiều trọng lượng hơn, $F_A = W d_B/(d_A + d_B)$. Lúc đầu cả hai ngón tay cùng đẩy vào trong, và ngón tay có phản lực pháp tuyến nhỏ hơn đạt giới hạn ma sát nghỉ trước. Vì vậy ngón tay ở xa điểm giữa hơn trượt. Lực ma sát trượt $\mu_k F_A$ của nó tăng khi nó đi vào trong, vì $F_A$ tăng. Ngón tay kia giữ cái thước bằng lực ma sát nghỉ, lực này phải cân bằng với $\mu_k F_A$, và nó giữ được cho đến khi $\mu_k F_A = \mu_s F_B$. Điều đó xảy ra khi $d_A = (\mu_k/\mu_s)\,d_B$. Khi đó ngón tay đang trượt dừng lại và ngón kia bắt đầu trượt. Mỗi lần đổi vai trò nhân khoảng cách với $\mu_k/\mu_s < 1$, nên hai ngón tay tiến dần vào điểm giữa từ hai phía. @fig:meter-stick-fingers cho thấy các bước với $\mu_s = 0{,}50$ và $\mu_k = 0{,}40$.
 

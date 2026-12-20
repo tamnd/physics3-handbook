@@ -1,7 +1,7 @@
 ---
 title: Bảo toàn động lượng
 source: content/M1-mechanics/05-momentum/02-conservation-of-momentum.md
-source_hash: "7fc78141"
+source_hash: "616eb550"
 translator: agent:m1ch05
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ Với hai xe ở đầu chương, xe A khối lượng $\qty{0.152}{kg}$ chạy 
 
 ## Hệ và biên của hệ
 
-Lập luận trên đúng với bất kì số vật nào. Trước hết ta chọn một *hệ*: một tập hợp các vật mà ta vẽ bên trong một đường biên, như trên @fig:isolated-system-boundary. Lực giữa hai vật của hệ là nội lực. Lực của một vật ở ngoài biên lên một vật ở trong biên là ngoại lực. Ta tự chọn hệ, và một cách chọn tốt làm bài toán trở nên dễ.
+Lập luận trên đúng với bất kì số vật nào. Trước hết ta chọn một *[hệ]{.idx key="hệ vật"}*: một tập hợp các vật mà ta vẽ bên trong một đường biên, như trên @fig:isolated-system-boundary. Lực giữa hai vật của hệ là nội lực. Lực của một vật ở ngoài biên lên một vật ở trong biên là ngoại lực. Ta tự chọn hệ, và một cách chọn tốt làm bài toán trở nên dễ.
 
 ::: figure fig:isolated-system-boundary {fig=m1-05-isolated-system-boundary width=1}
 Hệ gồm hai xe nằm trong một đường biên nét đứt. Lực mà hai xe tác dụng lên nhau là nội lực, và chúng triệt tiêu nhau từng cặp. Các trọng lực và các phản lực pháp tuyến của sàn là ngoại lực; trên sàn nằm ngang, tổng của chúng bằng không.

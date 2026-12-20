@@ -11,12 +11,12 @@ The **drag force** $\mathbf{F}_D$ on a body points against its velocity relative
 ::: model mod:drag (Linear and quadratic drag) {lean="none: two empirical models; the evidence is the raindrop data of Gunn and Kinzer and the filter lab"}
 For a small body that moves slowly, the drag is linear in the speed:
 $$ F_D = bv. $$ {#eq:drag-linear}
-For a sphere of diameter $d$ in a fluid of viscosity $\eta$, Stokes found $b = 3\pi\eta d$. For a large body that moves fast, the drag is quadratic in the speed:
+For a sphere of diameter $d$ in a fluid of [viscosity]{.idx} $\eta$, [Stokes]{.idx key="Stokes' law"} found $b = 3\pi\eta d$. For a large body that moves fast, the drag is quadratic in the speed:
 $$ F_D = \tfrac12 C_\mathrm{D}\rho A v^2. $$ {#eq:drag-quadratic}
-Here $\rho$ is the density of the fluid, $A$ is the area of the body seen from the front, and the drag coefficient $C_\mathrm{D}$ is a number that depends on the shape. For a sphere $C_\mathrm{D} \approx 0.47$, and for a person in free fall $C_\mathrm{D}$ is about 0.6 to 1. The models assume a body in a fluid at rest far from it, with a steady flow around it.
+Here $\rho$ is the density of the fluid, $A$ is the area of the body seen from the front, and the [drag coefficient]{.idx} $C_\mathrm{D}$ is a number that depends on the shape. For a sphere $C_\mathrm{D} \approx 0.47$, and for a person in free fall $C_\mathrm{D}$ is about 0.6 to 1. The models assume a body in a fluid at rest far from it, with a steady flow around it.
 :::
 
-The two laws come from two different processes. Linear drag comes from the viscosity of the fluid: the layers of fluid near the body slide past each other, and they resist the sliding, as honey does. Quadratic drag comes from the inertia of the fluid: each second the body pushes a mass of fluid $\rho A v$ to a speed of the order $v$, and this takes a force of the order $\rho A v^2$. @fig:stokes-vs-quadratic compares the two laws for a ball of 1 cm in air.
+The two laws come from two different processes. [Linear drag]{.idx} comes from the viscosity of the fluid: the layers of fluid near the body slide past each other, and they resist the sliding, as honey does. [Quadratic drag]{.idx} comes from the inertia of the fluid: each second the body pushes a fluid mass $\rho A v$ to a speed of the order $v$, and this takes a force of the order $\rho A v^2$. @fig:stokes-vs-quadratic compares the two laws for a ball of 1 cm in air.
 
 ::: figure fig:stokes-vs-quadratic {fig=m1-04-stokes-vs-quadratic width=0.85}
 The drag on a ball of diameter 1 cm in air, against the speed, on logarithmic axes. Linear (Stokes) drag $3\pi\eta d v$ has the slope 1, and quadratic drag $\tfrac12 C_\mathrm{D}\rho A v^2$ with $C_\mathrm{D} = 0.47$ has the slope 2. The two are equal at 7.7 cm/s. Above this speed quadratic drag is the larger of the two. It is the correct law only above about 1.5 m/s, where $\mathrm{Re}$ is more than $10^3$.
@@ -24,7 +24,7 @@ The drag on a ball of diameter 1 cm in air, against the speed, on logarithmic ax
 
 Which law applies? The ratio of quadratic to linear drag for a sphere is
 $$ \frac{\tfrac12 C_\mathrm{D}\rho\,(\pi d^2/4)\,v^2}{3\pi\eta d v} = \frac{C_\mathrm{D}}{24}\,\frac{\rho v d}{\eta}. $$
-The number $\mathrm{Re} = \rho v d/\eta$ is the Reynolds number. It has no unit, and it compares the inertia of the fluid with its viscosity. For $\mathrm{Re}$ much less than 1 the drag is linear. For $\mathrm{Re}$ from about $10^3$ to $10^5$ the drag is quadratic with a steady $C_\mathrm{D}$. In between, neither law is exact. @fig:reynolds-scale places some moving bodies on this scale. A bacterium lives at $\mathrm{Re} \approx 3 \times 10^{-5}$, where inertia does not count and it stops at once when it stops swimming. A cyclist, a ball and a car live at $\mathrm{Re}$ of $10^5$ to $10^6$, where drag is quadratic. Volume M5, on fluids, is the home of the Reynolds number and of the flow around bodies.
+The number $\mathrm{Re} = \rho v d/\eta$ is the [Reynolds number]{.idx}. It has no unit, and it compares the inertia of the fluid with its viscosity. For $\mathrm{Re}$ much less than 1 the drag is linear. For $\mathrm{Re}$ from about $10^3$ to $10^5$ the drag is quadratic with a steady $C_\mathrm{D}$. In between, neither law is exact. @fig:reynolds-scale places some moving bodies on this scale. A bacterium lives at $\mathrm{Re} \approx 3 \times 10^{-5}$, where inertia does not count and it stops at once when it stops swimming. A cyclist, a ball and a car live at $\mathrm{Re}$ of $10^5$ to $10^6$, where drag is quadratic. Volume M5, on fluids, is the home of the Reynolds number and of the flow around bodies.
 
 ::: figure fig:reynolds-scale {fig=m1-04-reynolds-scale width=1.0}
 Moving bodies on a logarithmic scale of the Reynolds number $\mathrm{Re} = \rho v d/\eta$. From left to right: a swimming bacterium ($3 \times 10^{-5}$), a drop of fog ($0.016$), a raindrop of 0.1 mm (1.8), a raindrop of 2 mm (860). Then a tennis ball at 30 m/s ($1.3 \times 10^5$), a cyclist ($3 \times 10^5$) and a plane in flight ($7 \times 10^7$). Linear drag holds at the left, quadratic drag in the middle and at the right.
@@ -62,7 +62,7 @@ The speed against time for a fall from rest with quadratic drag, @eq:fall-tanh, 
 For linear drag, the same equation with $bv$ in place of $Bv^2$ gives $v = v_t\,(1 - e^{-t/\tau})$ with $\tau = m/b$ and $v_t = g\tau$. Chapter 3 solved this equation for a constant force with linear drag.
 
 ::: example ex:skydiver (A skydiver and a raindrop)
-Find the terminal speed of a skydiver of 80 kg, with her gear, who falls flat with $C_\mathrm{D} = 0.60$ and $A = \qty{0.70}{m^2}$, in air of density $\qty{1.20}{kg/m^3}$. Then find the terminal speed of a raindrop of diameter $d = \qty{2.0}{mm}$, with the drag coefficient 0.50. Take $g = \const{g}$.
+Find the terminal speed of a [skydiver]{.idx} of 80 kg, with her gear, who falls flat with $C_\mathrm{D} = 0.60$ and $A = \qty{0.70}{m^2}$, in air of density $\qty{1.20}{kg/m^3}$. Then find the terminal speed of a raindrop of diameter $d = \qty{2.0}{mm}$, with the drag coefficient 0.50. Take $g = \const{g}$.
 
 @fig:ex-skydiver-fbd shows the two forces at the terminal speed: the weight down and the drag up, equal in size. For the skydiver, $C_\mathrm{D}A = 0.60 \times \qty{0.70}{m^2} = \qty{0.42}{m^2}$, and @eq:terminal-speed gives
 $$ v_t = \sqrt{\frac{2 \times \qty{80}{kg} \times \const{g}}{0.60 \times \qty{1.20}{kg/m^3} \times \qty{0.70}{m^2}}} = \qty{56}{m/s}, $$
@@ -79,7 +79,7 @@ Measured drops of this size fall at 6.5 m/s. The time scale is $v_t/g = \qty{0.6
 
 ## Raindrops
 
-In 1949 Ross Gunn and Gilbert Kinzer measured the terminal speed of water drops in still air, for diameters from 0.1 mm to 5.8 mm [@gunn1949]. They charged each drop and timed it as it fell through two rings that sensed the charge, after a fall long enough to reach the terminal speed. Their table is still the standard data. @fig:raindrop-vt compares it with the two laws of drag.
+In 1949 [Ross Gunn and Gilbert Kinzer]{.idx key="Gunn and Kinzer"} measured the terminal speed of water drops in still air, for diameters from 0.1 mm to 5.8 mm [@gunn1949]. They charged each drop and timed it as it fell through two rings that sensed the charge, after a fall long enough to reach the terminal speed. Their table is still the standard data. @fig:raindrop-vt compares it with the two laws of drag.
 
 ::: figure fig:raindrop-vt {fig=m1-04-raindrop-vt width=0.9}
 The terminal speed of water drops in still air at 20 °C and 1013 hPa against their diameter: the 34 values of Gunn and Kinzer [@gunn1949]. The error bars of 0.7 percent show the accuracy that the paper gives, and most are smaller than the dots. The models: linear (Stokes) drag, which fits only below 0.1 mm and rises off the graph, and quadratic drag with $C_\mathrm{D} = 0.5$, which fits within 2 percent from about 2 mm to 3 mm. Larger drops flatten as they fall, so their drag grows faster and the speed levels off at 9.2 m/s.

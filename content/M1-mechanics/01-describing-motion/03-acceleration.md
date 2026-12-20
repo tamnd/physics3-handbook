@@ -31,7 +31,7 @@ For the rule $d = \tfrac12 g t^2$ this [second difference]{.idx} is exactly $g$,
 
 ## The dot notation {#sec:dot-notation}
 
-Mechanics takes the derivative with respect to time so often that it has a short sign for it: a dot over the symbol. Two dots mean the second derivative.
+Mechanics takes the derivative with respect to time so often that it has a short sign for it: [a dot over the symbol]{.idx key="dot notation"}. Two dots mean the second derivative.
 $$ \dot x = \frac{\mathrm{d}x}{\mathrm{d}t}, \qquad \ddot x = \frac{\mathrm{d}^2 x}{\mathrm{d}t^2}, \qquad v = \dot x, \qquad a = \dot v = \ddot x. $$
 Isaac Newton used a dot in the same sense. A dot always means a derivative with respect to time, never with respect to a position. From now on this book uses the two forms side by side.
 

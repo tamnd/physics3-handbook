@@ -1,7 +1,7 @@
 ---
 title: Chuyển động tương đối
 source: content/M1-mechanics/02-motion-in-space/06-relative-motion.md
-source_hash: "860ffda0"
+source_hash: "8caea366"
 translator: agent:m1ch02
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Cho hệ S' chuyển động với vận tốc không đổi $\mathbf{v}_0$ so v
 $$ \mathbf{r}' = \mathbf{r} - \mathbf{v}_0 t, \qquad t' = t. $$ {#eq:galilean-transformation}
 :::
 
-Phương trình thứ hai nói rằng hai hệ quy chiếu có chung một thời gian: một đồng hồ trên tàu và một đồng hồ trên sân ga chỉ giống nhau. Newton coi điều này là hiển nhiên. Ở các tốc độ của cuốn sách này, sai số quá nhỏ để một chiếc điện thoại hay một đồng hồ bấm giờ thấy được. Thuyết tương đối thay thế @eq:galilean-transformation khi tốc độ tiến gần tốc độ ánh sáng.
+Phương trình thứ hai nói rằng hai hệ quy chiếu có chung một thời gian: một đồng hồ trên tàu và một đồng hồ trên sân ga chỉ giống nhau. Newton coi điều này là hiển nhiên. Ở các tốc độ của cuốn sách này, sai số quá nhỏ để một chiếc điện thoại hay một đồng hồ bấm giờ thấy được. [Thuyết tương đối]{.idx key="thuyết tương đối"} thay thế @eq:galilean-transformation khi tốc độ tiến gần tốc độ ánh sáng.
 
 ## Các vận tốc cộng với nhau {#sec:velocities-add}
 

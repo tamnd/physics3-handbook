@@ -1,7 +1,7 @@
 ---
 title: Lực trong chuyển động tròn
 source: content/M1-mechanics/04-everyday-forces/07-forces-in-circles.md
-source_hash: "2d4181f0"
+source_hash: "63729648"
 translator: agent:m1ch04
 reviewed_by: ""
 ---
@@ -26,13 +26,13 @@ Một ô tô chạy quanh một khúc cua phẳng bán kính $r$ với tốc đ�
 (a) Một ô tô trên khúc cua phẳng, nhìn từ trên xuống. Vận tốc $\mathbf{v}$ dọc theo mặt đường, và lực ma sát $\mathbf{F}_{f,s}$ của mặt đường hướng vào tâm khúc cua. (b) Giản đồ lực trong mặt phẳng thẳng đứng đi qua tâm: trọng lượng, phản lực pháp tuyến, và lực ma sát hướng vào tâm.
 :::
 
-Lực ma sát ở đây là ma sát nghỉ. Một lốp xe đang lăn không trượt trên mặt đường, cả sang ngang lẫn về phía trước, nên chỗ tiếp xúc của lốp đứng yên trên mặt đường trong lúc nó chạm đường. Lực ma sát nghỉ có thể lớn đến $\mu_s F_N = \mu_s mg$. Xe giữ được khúc cua khi $mv^2/r \le \mu_s mg$, và điều này cho tốc độ lớn nhất
+Lực ma sát ở đây là ma sát nghỉ. Một lốp xe đang lăn không trượt trên mặt đường, cả sang ngang lẫn về phía trước, nên [chỗ tiếp xúc của lốp]{.idx} đứng yên trên mặt đường trong lúc nó chạm đường. Lực ma sát nghỉ có thể lớn đến $\mu_s F_N = \mu_s mg$. Xe giữ được khúc cua khi $mv^2/r \le \mu_s mg$, và điều này cho tốc độ lớn nhất
 $$ v_\text{max} = \sqrt{\mu_s g r}. $$ {#eq:flat-curve-vmax}
 Khối lượng triệt tiêu: một xe tải và một xe con có cùng tốc độ lớn nhất trên cùng một khúc cua, nếu lốp của chúng có cùng $\mu_s$. Với khúc cua bán kính 100 m trên mặt đường khô có $\mu_s = 0{,}8$, ta có $v_\text{max} = \sqrt{0{,}8 \times \const{g} \times \qty{100}{m}} = \qty{28}{m/s}$, khoảng 100 km/h. Trên mặt băng, $\mu_s$ giảm xuống khoảng 0,1, và $v_\text{max}$ giảm $\sqrt{8} \approx 2{,}8$ lần. Một xe chạy nhanh hơn $v_\text{max}$ sẽ trượt, và lực ma sát trượt, nhỏ hơn, không thể đưa nó trở lại khúc cua.
 
 ## Khúc cua nghiêng
 
-Mặt đường có thể làm phản lực pháp tuyến nghiêng vào tâm. Trên một khúc cua nghiêng, mặt đường nghiêng về phía tâm một góc $\theta$, như trên @fig:banked-curve. Phản lực pháp tuyến vuông góc với mặt đường, nên nó nghiêng về phía tâm, và thành phần nằm ngang $F_N\sin\theta$ của nó hướng vào tâm.
+Mặt đường có thể làm phản lực pháp tuyến nghiêng vào tâm. Trên một [khúc cua nghiêng]{.idx}, mặt đường nghiêng về phía tâm một góc $\theta$, như trên @fig:banked-curve. Phản lực pháp tuyến vuông góc với mặt đường, nên nó nghiêng về phía tâm, và thành phần nằm ngang $F_N\sin\theta$ của nó hướng vào tâm.
 
 ::: figure fig:banked-curve {fig=m1-04-banked-curve width=1.0 interactive=banked-curve}
 Một ô tô trên khúc cua nghiêng góc $\theta = 10°$, bán kính 200 m, nhìn từ phía sau, tâm khúc cua ở bên trái. Giản đồ lực ở ba tốc độ. (a) Dưới tốc độ thiết kế, lực ma sát hướng lên dọc mặt nghiêng. (b) Ở tốc độ thiết kế 18,6 m/s, không cần lực ma sát. (c) Trên tốc độ thiết kế, lực ma sát hướng xuống dọc mặt nghiêng. Trong hình động, bạn chọn tốc độ và góc nghiêng, và lực ma sát thay đổi cả độ lớn lẫn chiều.
@@ -40,7 +40,7 @@ Một ô tô trên khúc cua nghiêng góc $\theta = 10°$, bán kính 200 m, nh
 
 Trước hết xét mặt đường không có ma sát. Các lực là trọng lượng và phản lực pháp tuyến. Theo phương thẳng đứng, $F_N\cos\theta = mg$. Theo phương hướng vào tâm, $F_N\sin\theta = mv^2/r$. Chia phương trình thứ hai cho phương trình thứ nhất:
 $$ \tan\theta = \frac{v^2}{gr}. $$ {#eq:banked-curve}
-Ở đúng tốc độ này, tốc độ thiết kế $v_d = \sqrt{gr\tan\theta}$, một ô tô có thể đi qua khúc cua ngay cả trên mặt băng. Các kĩ sư chọn góc nghiêng sao cho dòng xe trên đường cần ít lực ma sát.
+Ở đúng tốc độ này, [tốc độ thiết kế]{.idx} $v_d = \sqrt{gr\tan\theta}$, một ô tô có thể đi qua khúc cua ngay cả trên mặt băng. Các kĩ sư chọn góc nghiêng sao cho dòng xe trên đường cần ít lực ma sát.
 
 Ở tốc độ khác, lực ma sát bù phần chênh lệch. Dưới tốc độ thiết kế, riêng phản lực pháp tuyến cho lực hướng vào tâm quá lớn, và xe có xu hướng trượt xuống dọc mặt nghiêng. Khi đó lực ma sát nghỉ hướng lên dọc mặt nghiêng. Trên tốc độ thiết kế, phản lực pháp tuyến cho lực quá nhỏ, và lực ma sát hướng xuống dọc mặt nghiêng, về phía tâm. Gọi $F_f$ là lực ma sát hướng xuống dọc mặt nghiêng. Khi đó hai phương trình là $F_N\sin\theta + F_f\cos\theta = mv^2/r$ theo phương hướng vào tâm và $F_N\cos\theta - F_f\sin\theta = mg$ theo phương thẳng đứng. Nghiệm của chúng là
 $$ F_N = m\left(g\cos\theta + \frac{v^2}{r}\sin\theta\right), \qquad F_f = m\left(\frac{v^2}{r}\cos\theta - g\sin\theta\right). $$ {#eq:banked-friction}
@@ -62,7 +62,7 @@ Kiểm tra: tại $v = v_d$, $F_f = m(g\tan\theta\cos\theta - g\sin\theta) = 0$,
 
 ## Con lắc nón
 
-Buộc một quả bóng nhỏ vào một sợi dây dài $L$, rồi quay nó trên một đường tròn nằm ngang, sao cho sợi dây quét thành một mặt nón, lệch góc $\alpha$ so với phương thẳng đứng. @fig:conical-pendulum vẽ con lắc nón này. Hai lực tác dụng lên quả bóng: trọng lượng và lực căng của sợi dây. Lực căng là lực duy nhất có thành phần nằm ngang, $F_T\sin\alpha$, và thành phần này hướng vào tâm đường tròn, có bán kính $r = L\sin\alpha$.
+Buộc một quả bóng nhỏ vào một sợi dây dài $L$, rồi quay nó trên một đường tròn nằm ngang, sao cho sợi dây quét thành một mặt nón, lệch góc $\alpha$ so với phương thẳng đứng. @fig:conical-pendulum vẽ [con lắc nón]{.idx} này. Hai lực tác dụng lên quả bóng: trọng lượng và lực căng của sợi dây. Lực căng là lực duy nhất có thành phần nằm ngang, $F_T\sin\alpha$, và thành phần này hướng vào tâm đường tròn, có bán kính $r = L\sin\alpha$.
 
 ::: figure fig:conical-pendulum {fig=m1-04-conical-pendulum width=1.0}
 (a) Một con lắc nón: quả bóng treo trên sợi dây dài $L$ chuyển động trên đường tròn nằm ngang bán kính $r = L\sin\alpha$. (b) Giản đồ lực của quả bóng: trọng lượng và lực căng. Thành phần nằm ngang $F_T\sin\alpha$ của lực căng hướng vào tâm, còn thành phần thẳng đứng $F_T\cos\alpha$ giữ trọng lượng.
@@ -74,7 +74,7 @@ Chu kì không phụ thuộc vào khối lượng. Với $L = \qty{1.0}{m}$ và 
 
 ## Đỉnh của vòng nhào lộn
 
-Một toa tàu lượn đi quanh một vòng nhào lộn thẳng đứng bán kính $r$, ở mặt trong của đường ray. Ở đỉnh vòng, như trên @fig:loop-top, toa bị lộn ngược và tâm vòng ở bên dưới nó. Cả trọng lượng và phản lực pháp tuyến của đường ray đều hướng xuống, về phía tâm:
+Một toa tàu lượn đi quanh một [vòng nhào lộn thẳng đứng]{.idx} bán kính $r$, ở mặt trong của đường ray. Ở đỉnh vòng, như trên @fig:loop-top, toa bị lộn ngược và tâm vòng ở bên dưới nó. Cả trọng lượng và phản lực pháp tuyến của đường ray đều hướng xuống, về phía tâm:
 $$ F_N + mg = \frac{mv^2}{r}. $$ {#eq:loop-top}
 Đường ray chỉ có thể đẩy, nên $F_N \ge 0$. Toa bám đường ray khi $mv^2/r \ge mg$, tức là $v \ge \sqrt{gr}$. Ở tốc độ nhỏ nhất này, đường ray không tác dụng lực nào, và riêng trọng lượng là lực hướng tâm. Một toa chậm hơn sẽ rời đường ray và rơi vào phía trong.
 

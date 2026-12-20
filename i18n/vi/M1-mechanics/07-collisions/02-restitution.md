@@ -1,7 +1,7 @@
 ---
 title: Hệ số phục hồi
 source: content/M1-mechanics/07-collisions/02-restitution.md
-source_hash: "666e4013"
+source_hash: "9eb1cd1b"
 translator: agent:m1ch07
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ $$ e = -\frac{v_{2\mathrm{f}} - v_{1\mathrm{f}}}{v_{2\mathrm{i}} - v_{1\mathrm{i
 Đó là một số không có thứ nguyên, với $0 \le e \le 1$ trong một va chạm không có năng lượng tích trữ. Một va chạm đàn hồi có $e = 1$, và một va chạm mềm có $e = 0$.
 :::
 
-Dấu trừ làm cho $e$ dương: trước va chạm các vật lại gần nhau, còn sau va chạm chúng rời xa nhau, nên vận tốc tương đối đổi dấu. @fig:restitution-definition minh họa định nghĩa này. Số $e$ phụ thuộc vào cả hai vật cùng nhau, chứ không phụ thuộc vào riêng một vật. Một quả bóng quần vợt có một giá trị $e$ trên nền bê tông và một giá trị khác trên sân cỏ.
+Dấu trừ làm cho $e$ dương: trước va chạm các vật lại gần nhau, còn sau va chạm chúng rời xa nhau, nên vận tốc tương đối đổi dấu. @fig:restitution-definition minh họa định nghĩa này. Số $e$ phụ thuộc vào cả hai vật cùng nhau, chứ không phụ thuộc vào riêng một vật. Một quả [bóng quần vợt]{.idx} có một giá trị $e$ trên nền bê tông và một giá trị khác trên sân cỏ.
 
 ::: figure fig:restitution-definition {fig=m1-07-restitution-definition width=1}
 Hệ số phục hồi. Hình trên: trước va chạm, vật 1 chuyển động về phía vật 2, và khoảng cách giữa chúng thu hẹp với tốc độ $|v_{2\mathrm{i}} - v_{1\mathrm{i}}|$. Hình dưới: sau va chạm, khoảng cách giãn ra với tốc độ $|v_{2\mathrm{f}} - v_{1\mathrm{f}}|$. Tỉ số của hai tốc độ này là $e$.
@@ -68,7 +68,7 @@ $$ \tau_n = \frac{2e^n v_0}{g} = 2e^n t_0 $$ {#eq:bounce-intervals}
 rồi lại chạm sàn. Mỗi khoảng thời gian giữa hai lần nảy bằng phần $e$ của khoảng thời gian trước đó.
 :::
 
-Các khoảng thời gian tạo thành một cấp số nhân, và logarit của chúng nằm trên một đường thẳng theo $n$, với hệ số góc $\ln e$. @fig:restitution-geometric cho thấy điều này. Bạn có thể tìm $e$ từ hai khoảng thời gian liền kề bất kì. Một chiếc điện thoại có thể ghi thời điểm của một tiếng cạch với độ chính xác khoảng \qty{1}{ms}. Các khoảng thời gian giữa các tiếng cạch dài vài phần mười giây, nên mỗi tỉ số có độ bất định khoảng 0,5 phần trăm. Không khí làm mỗi thời gian bay thay đổi một phần nhỏ, và các phần này gần như triệt tiêu nhau trong tỉ số của hai khoảng thời gian liền kề. Vì vậy các khoảng thời gian cho $e$ tốt hơn các độ cao. Bài thực hành tại nhà của chương này dùng phương pháp này.
+Các khoảng thời gian tạo thành một [cấp số nhân]{.idx}, và logarit của chúng nằm trên một đường thẳng theo $n$, với hệ số góc $\ln e$. @fig:restitution-geometric cho thấy điều này. Bạn có thể tìm $e$ từ hai khoảng thời gian liền kề bất kì. Một chiếc điện thoại có thể ghi thời điểm của một tiếng cạch với độ chính xác khoảng \qty{1}{ms}. Các khoảng thời gian giữa các tiếng cạch dài vài phần mười giây, nên mỗi tỉ số có độ bất định khoảng 0,5 phần trăm. Không khí làm mỗi thời gian bay thay đổi một phần nhỏ, và các phần này gần như triệt tiêu nhau trong tỉ số của hai khoảng thời gian liền kề. Vì vậy các khoảng thời gian cho $e$ tốt hơn các độ cao. Bài thực hành tại nhà của chương này dùng phương pháp này.
 
 ::: figure fig:restitution-geometric {fig=m1-07-restitution-geometric width=1}
 Các khoảng thời gian $\tau_n$ giữa các lần nảy trong @fig:bounce-heights theo số thứ tự $n$ của lần nảy, trên thang logarit. Các điểm nằm trên một đường thẳng với hệ số góc $\ln e$ cho mỗi lần nảy. Một quả bóng có $e$ nhỏ hơn cho một đường dốc hơn; đường ứng với $e = 0{,}60$ được vẽ để so sánh.
@@ -103,7 +103,7 @@ Hệ số phục hồi là một tính chất của va chạm, không phải m�
 
 - *Vật liệu của cả hai vật.* Một quả bóng chỉ giữ được $e$ của nó trên một nền cứng và nặng. Trên thảm hoặc trên một tấm ván mỏng bị uốn cong, nhiều năng lượng hơn đi vào sàn.
 - *Tốc độ va chạm.* Ở tốc độ cao hơn, các vật biến dạng nhiều hơn, và phần công chuyển thành nội năng lớn hơn. Với phần lớn các quả bóng, $e$ giảm chậm khi tốc độ va chạm tăng. @fig:restitution-vs-speed cho thấy dạng của sự giảm này trong một mô hình đơn giản của quả bóng.
-- *Nhiệt độ.* Một quả bóng squash lạnh hầu như không nảy. Người chơi làm ấm bóng bằng cách đánh nó trong vài phút trước trận đấu, và $e$ của nó tăng lên.
+- *Nhiệt độ.* Một quả [bóng squash]{.idx} lạnh hầu như không nảy. Người chơi làm ấm bóng bằng cách đánh nó trong vài phút trước trận đấu, và $e$ của nó tăng lên.
 - *Áp suất không khí trong quả bóng.* Luật quần vợt cho phép một loại bóng thứ hai để chơi ở độ cao lớn, nơi không khí loãng [@itf2024]. Độ cao nảy của loại bóng này phải từ \qty{121.92}{cm} đến \qty{134.62}{cm}.
 
 ::: figure fig:restitution-vs-speed {fig=m1-07-restitution-vs-speed width=1}

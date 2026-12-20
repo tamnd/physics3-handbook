@@ -1,7 +1,7 @@
 ---
 title: Thủy triều
 source: content/M1-mechanics/13-accelerated-frames/03-tides.md
-source_hash: "f403f3ba"
+source_hash: "544fc5a8"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
@@ -60,7 +60,7 @@ Trái Đất quay một vòng mỗi ngày bên dưới hai chỗ phồng. Mặt 
 
 ## Triều cường và triều kém
 
-Mặt Trời tạo ra cặp chỗ phồng riêng của nó, cao khoảng một nửa, đi theo Mặt Trời. Vào lúc trăng non và trăng tròn, Mặt Trời, Trái Đất và Mặt Trăng nằm trên một đường thẳng, và hai cặp chỗ phồng cộng vào nhau. Độ lớn triều khi đó là tổng của hai độ lớn triều, 0,784 m: một triều cường. Vào lúc trăng thượng huyền và hạ huyền, Mặt Trăng cách Mặt Trời $90^\circ$, nước lớn của cặp này rơi vào nước ròng của cặp kia, và độ lớn triều là hiệu, 0,291 m: một triều kém. @fig:spring-neap vẽ hai trường hợp. Các pha của Mặt Trăng lặp lại sau mỗi 29,53 ngày, và triều cường đến vào lúc trăng non và trăng tròn. Vậy độ lớn triều tăng lên và giảm xuống hai lần trong một tháng, với chu kì 14,77 ngày.
+Mặt Trời tạo ra cặp chỗ phồng riêng của nó, cao khoảng một nửa, đi theo Mặt Trời. Vào lúc trăng non và trăng tròn, Mặt Trời, Trái Đất và Mặt Trăng nằm trên một đường thẳng, và hai cặp chỗ phồng cộng vào nhau. Độ lớn triều khi đó là tổng của hai độ lớn triều, 0,784 m: một [triều cường]{.idx}. Vào lúc trăng thượng huyền và hạ huyền, Mặt Trăng cách Mặt Trời $90^\circ$, nước lớn của cặp này rơi vào nước ròng của cặp kia, và độ lớn triều là hiệu, 0,291 m: một [triều kém]{.idx}. @fig:spring-neap vẽ hai trường hợp. Các pha của Mặt Trăng lặp lại sau mỗi 29,53 ngày, và triều cường đến vào lúc trăng non và trăng tròn. Vậy độ lớn triều tăng lên và giảm xuống hai lần trong một tháng, với chu kì 14,77 ngày.
 
 ::: figure fig:spring-neap {fig=m1-13-spring-neap width=1.0}
 (a) Triều cường: Mặt Trời, Trái Đất và Mặt Trăng trên một đường thẳng, lúc trăng non hoặc trăng tròn. Các chỗ phồng của Mặt Trăng và của Mặt Trời cộng vào nhau. (b) Triều kém: Mặt Trăng cách Mặt Trời $90^\circ$, lúc thượng huyền hoặc hạ huyền. Các chỗ phồng vuông góc với nhau và triệt tiêu nhau một phần. (c) Độ lớn triều của thủy triều cân bằng trong một tháng, từ 0,784 m lúc trăng non và trăng tròn đến 0,291 m lúc thượng huyền và hạ huyền. Các hình vẽ không theo tỉ lệ.
@@ -68,7 +68,7 @@ Mặt Trời tạo ra cặp chỗ phồng riêng của nó, cao khoảng một n
 
 ## Một trạm đo thủy triều thực
 
-Trạm đo thủy triều của NOAA ở cảng Boston đo độ cao mặt biển sau mỗi sáu phút [@noaa2026]. @fig:tide-gauge-record (a) vẽ các độ cao theo từng giờ của nó trong tháng 1 năm 2025. Các đường thẳng đứng đánh dấu các pha của Mặt Trăng theo Đài Thiên văn Hải quân Hoa Kỳ [@usno2026]: thượng huyền ngày 6 tháng 1, trăng tròn ngày 13 tháng 1, hạ huyền ngày 21 tháng 1 và trăng non ngày 29 tháng 1. @fig:tide-gauge-record (b) vẽ độ lớn triều của mỗi ngày Mặt Trăng: mực nước cao nhất trừ mực nước thấp nhất trong ngày đó.
+[Trạm đo thủy triều]{.idx key="trạm đo thủy triều"} của NOAA ở cảng Boston đo độ cao mặt biển sau mỗi sáu phút [@noaa2026]. @fig:tide-gauge-record (a) vẽ các độ cao theo từng giờ của nó trong tháng 1 năm 2025. Các đường thẳng đứng đánh dấu các pha của Mặt Trăng theo Đài Thiên văn Hải quân Hoa Kỳ [@usno2026]: thượng huyền ngày 6 tháng 1, trăng tròn ngày 13 tháng 1, hạ huyền ngày 21 tháng 1 và trăng non ngày 29 tháng 1. @fig:tide-gauge-record (b) vẽ độ lớn triều của mỗi ngày Mặt Trăng: mực nước cao nhất trừ mực nước thấp nhất trong ngày đó.
 
 ::: figure fig:tide-gauge-record {fig=m1-13-tide-gauge-record width=1.0}
 Thủy triều ở Boston trong tháng 1 năm 2025, theo các độ cao theo giờ đã được kiểm định của trạm NOAA 8443970 so với mực nước biển trung bình [@noaa2026]. Các đường nét đứt là các pha của Mặt Trăng [@usno2026]. (a) Độ cao mặt biển, theo từng giờ. (b) Độ lớn triều của mỗi ngày Mặt Trăng dài 24,84 h. Mực nước cao nhất và thấp nhất lấy từ một parabol qua ba số đo theo giờ tại mỗi cực trị. Độ bất định của mỗi độ lớn triều, từ độ tản mát của các số đo sáu phút, là từ 0,005 m đến 0,016 m, nhỏ hơn các chấm. Số liệu nằm trong bộ số liệu `boston-tide-2025`.
@@ -78,7 +78,7 @@ Bản ghi phù hợp với mô hình hai chỗ phồng ở hai điểm. Có hai 
 
 Bản ghi cũng không phù hợp với mô hình ở ba điểm. Thứ nhất, độ lớn triều ở Boston bằng khoảng năm lần độ lớn triều của thủy triều cân bằng. Thứ hai, hai lần triều kém khác nhau: 2,79 m và 2,16 m. Thứ ba, phần của Mặt Trời quá nhỏ. Khớp năm chu kì chính của thủy triều với bản ghi cho biên độ 1,33 m với chu kì 12,42 h của Mặt Trăng (M2) và 0,19 m với chu kì 12,00 h của Mặt Trời (S2). Tỉ số của chúng là 0,14. Trong thủy triều cân bằng, tỉ số này là $0{,}247/0{,}538 = 0{,}46$. Vậy đại dương ở Boston đáp ứng với Mặt Trăng mạnh hơn nhiều so với Mặt Trời, với cùng một loại lực. Phép khớp cần thêm ba chu kì nữa. Một chu kì, 12,66 h và 0,22 m (N2), đến từ sự thay đổi khoảng cách của Mặt Trăng trên quỹ đạo elip của nó. Mặt Trăng gần Trái Đất nhất vào ngày 8 tháng 1, gần lúc trăng thượng huyền, và xa nhất vào ngày 21 tháng 1, lúc trăng hạ huyền. Vì vậy N2 làm lần triều kém thứ nhất lớn hơn lần thứ hai. Hai chu kì gần một ngày (K1 và O1) đến từ độ nghiêng của quỹ đạo Mặt Trăng so với xích đạo, và chúng làm hai lần nước lớn trong một ngày không bằng nhau. Phần còn lại sau phép khớp có căn quân phương 0,15 m, do thời tiết và do các chu kì nhỏ hơn của thủy triều.
 
-Lí do là thủy triều cân bằng bỏ qua quán tính của nước và hình dạng của các đại dương. Theo thủy triều cân bằng, chỗ phồng sẽ di chuyển trên xích đạo với tốc độ $2\pi R/(24{,}84\ \mathrm{h}) = 448\ \mathrm{m/s}$. Một sóng dài trong một đại dương sâu 4 km truyền với tốc độ $\sqrt{gh} = 198\ \mathrm{m/s}$ (Tập M2). Nước không thể theo kịp, và các lục địa chặn đường của nó. Thủy triều thực là một dao động cưỡng bức của mỗi bồn đại dương, như Laplace lần đầu viết ra năm 1775. Vịnh Maine, cùng với vịnh Fundy, có một chu kì dao động riêng của nước lớn hơn 12,42 h một chút. Chu kì M2 gần với nó hơn chu kì S2, nên vịnh đáp ứng với M2 mạnh hơn, như một dao động tử cưỡng bức đáp ứng gần cộng hưởng (Tập M2). Thủy triều cân bằng cho các lực và các chu kì. Độ cao và thời điểm của thủy triều ở một cảng cần đến động lực học của đại dương ở đó, và một phép khớp với bản ghi của một trạm đo.
+Lí do là thủy triều cân bằng bỏ qua quán tính của nước và hình dạng của các đại dương. Theo thủy triều cân bằng, chỗ phồng sẽ di chuyển trên xích đạo với tốc độ $2\pi R/(24{,}84\ \mathrm{h}) = 448\ \mathrm{m/s}$. Một sóng dài trong một đại dương sâu 4 km truyền với tốc độ $\sqrt{gh} = 198\ \mathrm{m/s}$ (Tập M2). Nước không thể theo kịp, và các lục địa chặn đường của nó. Thủy triều thực là một dao động cưỡng bức của mỗi bồn đại dương, như [Laplace]{.idx} lần đầu viết ra năm 1775. Vịnh Maine, cùng với vịnh Fundy, có một chu kì dao động riêng của nước lớn hơn 12,42 h một chút. Chu kì M2 gần với nó hơn chu kì S2, nên vịnh đáp ứng với M2 mạnh hơn, như một dao động tử cưỡng bức đáp ứng gần cộng hưởng (Tập M2). Thủy triều cân bằng cho các lực và các chu kì. Độ cao và thời điểm của thủy triều ở một cảng cần đến động lực học của đại dương ở đó, và một phép khớp với bản ghi của một trạm đo.
 
 ::: check chk:tides
 1. Vì sao mỗi ngày có hai lần nước lớn chứ không phải một?

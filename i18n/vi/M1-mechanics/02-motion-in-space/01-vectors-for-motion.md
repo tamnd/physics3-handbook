@@ -1,7 +1,7 @@
 ---
 title: Vectơ cho chuyển động
 source: content/M1-mechanics/02-motion-in-space/01-vectors-for-motion.md
-source_hash: "2265f156"
+source_hash: "1b3a7e15"
 translator: agent:m1ch02
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ $$ \mathbf{r} = x\,\hat{\mathbf{x}} + y\,\hat{\mathbf{y}} + z\,\hat{\mathbf{z}},
 trong đó $\hat{\mathbf{x}}$, $\hat{\mathbf{y}}$ và $\hat{\mathbf{z}}$ là các vectơ đơn vị dọc theo các trục. Độ lớn của nó là khoảng cách từ $O$ đến $P$, $r = \lvert\mathbf{r}\rvert = \sqrt{x^2 + y^2 + z^2}$. Đơn vị SI của nó là mét.
 :::
 
-@fig:position-vector cho thấy các phần này. Một vectơ đơn vị có độ dài 1 và không có đơn vị: nó chỉ cho một hướng. Thành phần $x$ mang đơn vị, nên $x\,\hat{\mathbf{x}}$ là một mũi tên dài $\lvert x\rvert$ mét dọc theo trục $x$, hướng về phía trước khi $x > 0$ và về phía sau khi $x < 0$. Ba trục tạo thành một hệ thuận: quay các ngón tay phải từ $x$ sang $y$, ngón cái chỉ theo $z$. Trong tập này, trục $z$ hướng lên khi ta làm việc trong không gian. Với chuyển động trong một mặt phẳng thẳng đứng, ta chỉ dùng $x$ và $y$, và $y$ hướng lên.
+@fig:position-vector cho thấy các phần này. Một [vectơ đơn vị]{.idx} có độ dài 1 và không có đơn vị: nó chỉ cho một hướng. Thành phần $x$ mang đơn vị, nên $x\,\hat{\mathbf{x}}$ là một mũi tên dài $\lvert x\rvert$ mét dọc theo trục $x$, hướng về phía trước khi $x > 0$ và về phía sau khi $x < 0$. Ba trục tạo thành một hệ thuận: quay các ngón tay phải từ $x$ sang $y$, ngón cái chỉ theo $z$. Trong tập này, trục $z$ hướng lên khi ta làm việc trong không gian. Với chuyển động trong một mặt phẳng thẳng đứng, ta chỉ dùng $x$ và $y$, và $y$ hướng lên.
 
 ::: figure fig:position-vector {fig=m1-02-position-vector width=0.6}
 Vectơ vị trí $\mathbf{r}$ của điểm $P$ là mũi tên từ gốc tọa độ $O$ đến $P$. Các đường đứt nét cho các thành phần $x$, $y$ và $z$ của nó. Các mũi tên ngắn tại $O$ là các vectơ đơn vị, mỗi vectơ dài 1.

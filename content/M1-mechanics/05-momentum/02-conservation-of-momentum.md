@@ -33,7 +33,7 @@ For the cars of the opening, car A of $\qty{0.152}{kg}$ moves at $\qty{0.80}{m/s
 
 ## Systems and their boundary
 
-The argument works for any number of bodies. First we choose a *system*: a set of bodies that we draw inside a boundary, as in @fig:isolated-system-boundary. A force between two bodies of the system is an internal force. A force from a body outside the boundary on a body inside is an external force. The choice is ours, and a good choice makes the problem easy.
+The argument works for any number of bodies. First we choose a *[system]{.idx key="system of bodies"}*: a set of bodies that we draw inside a boundary, as in @fig:isolated-system-boundary. A force between two bodies of the system is an internal force. A force from a body outside the boundary on a body inside is an external force. The choice is ours, and a good choice makes the problem easy.
 
 ::: figure fig:isolated-system-boundary {fig=m1-05-isolated-system-boundary width=1}
 The system of two cars inside a dashed boundary. The forces of the cars on each other are internal, and they cancel in pairs. The weights and the normal forces of the floor are external; on a level floor they add to zero.

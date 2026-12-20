@@ -6,11 +6,11 @@ A point on a turning wheel, a phone in a salad spinner and the Moon on its orbit
 
 ## Plane polar coordinates {#sec:polar-coordinates}
 
-Put the origin at the centre of the circle and the $x$ and $y$ axes in its plane. A point $P$ of the plane has the distance $r = \lvert\mathbf{r}\rvert$ from the origin and the angle $\theta$ from the $x$ axis, measured counterclockwise. These are its plane polar coordinates, and
+Put the origin at the centre of the circle and the $x$ and $y$ axes in its plane. A point $P$ of the plane has the distance $r = \lvert\mathbf{r}\rvert$ from the origin and the angle $\theta$ from the $x$ axis, measured counterclockwise. These are its [plane polar coordinates]{.idx}, and
 
 $$ x = r\cos\theta, \qquad y = r\sin\theta. $$ {#eq:polar-to-cartesian}
 
-At $P$ we use two unit vectors. The radial unit vector $\hat{\mathbf{r}}$ points away from the origin. The angular unit vector $\hat{\boldsymbol{\theta}}$ points in the direction in which $P$ moves when $\theta$ increases and $r$ stays the same. In components,
+At $P$ we use two unit vectors. The [radial unit vector]{.idx key="unit vector!radial"} $\hat{\mathbf{r}}$ points away from the origin. The [angular unit vector]{.idx key="unit vector!angular"} $\hat{\boldsymbol{\theta}}$ points in the direction in which $P$ moves when $\theta$ increases and $r$ stays the same. In components,
 
 $$ \hat{\mathbf{r}} = \cos\theta\,\hat{\mathbf{x}} + \sin\theta\,\hat{\mathbf{y}}, \qquad \hat{\boldsymbol{\theta}} = -\sin\theta\,\hat{\mathbf{x}} + \cos\theta\,\hat{\mathbf{y}}. $$ {#eq:polar-unit-vectors}
 
@@ -56,7 +56,7 @@ The first part changes the distance from the origin, and the second part turns t
 A body moves on a circle about an axis, and $\theta$ is its angle about the axis. Its **angular velocity** is $\omega = \dot{\theta}$, in radians per second. The angular velocity vector $\boldsymbol{\omega}$ has the size $\lvert\dot{\theta}\rvert$ and points along the axis. Its direction follows the right-hand rule: when the fingers of your right hand curl in the direction of the motion, your thumb points along $\boldsymbol{\omega}$.
 :::
 
-For a counterclockwise motion in the $xy$ plane, $\boldsymbol{\omega} = \omega\,\hat{\mathbf{z}}$. In uniform circular motion $\omega$ is constant, and $\theta = \theta_0 + \omega t$. The body goes round once in the period $T = 2\pi/\omega$. The number of turns per second is the frequency $f = 1/T = \omega/(2\pi)$, in hertz (Hz). On a circle of radius $r$, the distance $r$ is constant, so @eq:velocity-polar gives $\mathbf{v} = r\omega\,\hat{\boldsymbol{\theta}}$ and the speed $v = \omega r$ that you met at school. In vector form $\mathbf{v} = \boldsymbol{\omega} \times \mathbf{r}$, when the origin is the centre of the circle.
+For a counterclockwise motion in the $xy$ plane, $\boldsymbol{\omega} = \omega\,\hat{\mathbf{z}}$. In uniform circular motion $\omega$ is constant, and $\theta = \theta_0 + \omega t$. The body goes round once in the [period]{.idx} $T = 2\pi/\omega$. The number of turns per second is the [frequency]{.idx} $f = 1/T = \omega/(2\pi)$, in hertz (Hz). On a circle of radius $r$, the distance $r$ is constant, so @eq:velocity-polar gives $\mathbf{v} = r\omega\,\hat{\boldsymbol{\theta}}$ and the speed $v = \omega r$ that you met at school. In vector form $\mathbf{v} = \boldsymbol{\omega} \times \mathbf{r}$, when the origin is the centre of the circle.
 
 ::: derivation der:centripetal-acceleration (The acceleration of uniform circular motion)
 A body moves on a circle of radius $r$ about the origin with constant $\omega$. Its velocity is $\mathbf{v} = r\omega\,\hat{\boldsymbol{\theta}}$, where $r$ and $\omega$ are constant. By @eq:polar-unit-derivatives, $\mathbf{a} = r\omega\,\mathrm{d}\hat{\boldsymbol{\theta}}/\mathrm{d}t = -r\omega^2\,\hat{\mathbf{r}}$. With $\mathbf{r} = r\,\hat{\mathbf{r}}$ and $v = \omega r$, this is
@@ -76,7 +76,7 @@ You can also find $v^2/r$ with no unit vectors. In a short time $\Delta t$ the b
 
 $$ a = \lim_{\Delta t \to 0}\frac{\lvert\Delta\mathbf{v}\rvert}{\Delta t} = v\,\frac{\mathrm{d}\theta}{\mathrm{d}t} = v\omega = \frac{v^2}{r}. $$ {#eq:velocity-triangle}
 
-As $\Delta t \to 0$, the base of the triangle becomes perpendicular to the velocity, and $\Delta\mathbf{v}$ points to the centre. Huygens and Newton found $v^2/r$ in the seventeenth century with arguments from the geometry of the circle (see the notes).
+As $\Delta t \to 0$, the base of the triangle becomes perpendicular to the velocity, and $\Delta\mathbf{v}$ points to the centre. [Huygens]{.idx} and Newton found $v^2/r$ in the seventeenth century with arguments from the geometry of the circle (see the notes).
 
 ::: figure fig:circular-velocity-triangle {fig=m1-02-circular-velocity-triangle width=0.9}
 Left: a body on a circle at two times, $\Delta t$ apart, with the velocities $\mathbf{v}_1$ and $\mathbf{v}_2$ of the same length. Right: the two velocities tail to tail. The angle between them is $\Delta\theta$, the same as the angle at the centre, and $\Delta\mathbf{v}$ points to the centre of the circle.

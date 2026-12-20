@@ -1,7 +1,7 @@
 ---
 title: Xung lượng và động lượng
 source: content/M1-mechanics/05-momentum/01-impulse-and-momentum.md
-source_hash: "c2578529"
+source_hash: "24438163"
 translator: agent:m1ch05
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ Một xe tải và một xe đạp lăn về phía bạn với cùng một tốc
 ::: definition def:momentum (Động lượng)
 **Động lượng** của một vật có khối lượng $m$ chuyển động với vận tốc $\mathbf{v}$ là vectơ
 $$ \mathbf{p} = m\mathbf{v}. $$ {#eq:momentum}
-Đơn vị SI của động lượng là kilôgam mét trên giây, kg m/s. Tổng động lượng của một hệ vật là tổng vectơ $\mathbf{p}_\text{tot} = \sum_i m_i\mathbf{v}_i$ của động lượng các vật trong hệ.
+Đơn vị SI của động lượng là kilôgam mét trên giây, kg m/s. [Tổng động lượng]{.idx key="tổng động lượng"} của một hệ vật là tổng vectơ $\mathbf{p}_\text{tot} = \sum_i m_i\mathbf{v}_i$ của động lượng các vật trong hệ.
 :::
 
 ::: lean def:momentum
@@ -59,7 +59,7 @@ Trong chuyển động một chiều, xung lượng là diện tích dưới đ�
 Lực của dây an toàn lên một người $\qty{75}{kg}$ trong một vụ đâm xe ở tốc độ $\qty{50}{km/h}$, mô tả bằng một xung trơn dài $\qty{0.10}{s}$. Phần diện tích tô màu là xung lượng, $\qty{1042}{N s}$. Hình chữ nhật nét đứt có cùng diện tích và cùng đáy; chiều cao của nó là lực trung bình, $\qty{10.4}{kN}$.
 :::
 
-*Lực trung bình* của một xung là lực không đổi cho cùng xung lượng trong cùng khoảng thời gian:
+*[Lực trung bình]{.idx key="lực trung bình"}* của một xung là lực không đổi cho cùng xung lượng trong cùng khoảng thời gian:
 $$ \mathbf{F}_\text{avg} = \frac{\mathbf{J}}{\Delta t} = \frac{\Delta\mathbf{p}}{\Delta t}. $$ {#eq:average-force}
 Trên @fig:force-time-crash, lực trung bình là chiều cao của hình chữ nhật có cùng diện tích với xung. Đỉnh của xung cao hơn giá trị trung bình. Với xung trơn trên hình, có dạng nửa chu kì hình sin, đỉnh bằng $\pi/2$ lần giá trị trung bình.
 
@@ -69,7 +69,7 @@ $$ F_\text{avg} = \frac{J}{\Delta t}. $$
 Thay số, $F_\text{avg} = \qty{10.75}{N s}/\qty{0.0080}{s} = \qty{1.3}{kN}$. Trọng lượng của quả bóng là $(\qty{0.43}{kg})(\const{g}) = \qty{4.2}{N}$, nên chân đẩy với lực gấp khoảng 320 lần trọng lượng quả bóng. Xung lượng của trọng lực trong lúc tiếp xúc là $(\qty{4.2}{N})(\qty{0.0080}{s}) = \qty{0.034}{N s}$, bằng 0,3 phần trăm của $J$, nên ta bỏ qua được trọng lực.
 :::
 
-Một bàn đo lực ghi đường cong lực theo thời gian dưới dạng một danh sách các mẫu. @fig:impulse-area cho một bản ghi như vậy của cú sút, cứ $\Delta t = \qty{0.5}{ms}$ một mẫu. Để tìm xung lượng, ta cộng diện tích các hình thang giữa các mẫu (math3:N1, Chương 10):
+Một [bàn đo lực]{.idx} ghi đường cong lực theo thời gian dưới dạng một danh sách các mẫu. @fig:impulse-area cho một bản ghi như vậy của cú sút, cứ $\Delta t = \qty{0.5}{ms}$ một mẫu. Để tìm xung lượng, ta cộng diện tích các hình thang giữa các mẫu (math3:N1, Chương 10):
 $$ J \approx \sum_k \frac{F_k + F_{k+1}}{2}\,\Delta t. $$ {#eq:trapezoid-impulse}
 Mỗi mẫu có độ bất định chuẩn $\qty{60}{N}$. Mỗi mẫu trong số 15 mẫu bên trong vào tổng với trọng số $\Delta t$, và sai số của chúng độc lập với nhau, nên độ bất định của $J$ là $\Delta t \cdot \qty{60}{N} \cdot \sqrt{15} = \qty{0.12}{N s}$. Bản ghi cho $J = (10{,}8 \pm 0{,}1)\,\mathrm{N\,s}$, phù hợp với $m v = \qty{10.75}{N s}$.
 
@@ -97,9 +97,9 @@ Quả bóng bật khỏi gậy. (a) Vận tốc trước và sau cú đánh. (b)
 
 Một ô tô chạy ở $\qty{50}{km/h}$, tức $\qty{13.9}{m/s}$, đâm vào tường. Một người $\qty{75}{kg}$ ngồi trong xe phải mất một động lượng $(\qty{75}{kg})(\qty{13.9}{m/s}) = \qty{1042}{kg m/s}$, dù xe và dây an toàn làm gì đi nữa. Xung lượng đã cố định. Ta chỉ chọn được khoảng thời gian xung lượng tác dụng, và theo @eq:average-force, thời gian dài hơn thì lực nhỏ hơn.
 
-Ô tô được thiết kế để kéo dài khoảng thời gian đó. Đầu xe bẹp vào hơn nửa mét (vùng hấp thụ va chạm), và dây an toàn giãn ra một chút. Cùng nhau, chúng làm thân người dừng lại trong khoảng $\qty{0.10}{s}$, như trên @fig:force-time-crash. Khi đó lực trung bình là $\qty{1042}{N s}/\qty{0.10}{s} = \qty{10.4}{kN}$, gấp khoảng 14 lần trọng lượng của người, và dây đai bản rộng trải lực này lên ngực và hông.
+Ô tô được thiết kế để kéo dài khoảng thời gian đó. Đầu xe bẹp vào hơn nửa mét ([vùng hấp thụ va chạm]{.idx}), và dây an toàn giãn ra một chút. Cùng nhau, chúng làm thân người dừng lại trong khoảng $\qty{0.10}{s}$, như trên @fig:force-time-crash. Khi đó lực trung bình là $\qty{1042}{N s}/\qty{0.10}{s} = \qty{10.4}{kN}$, gấp khoảng 14 lần trọng lượng của người, và dây đai bản rộng trải lực này lên ngực và hông.
 
-Dây an toàn không giữ đầu. Đầu có khối lượng khoảng $\qty{5}{kg}$, nên nó phải mất $\qty{69}{kg m/s}$. Nếu đầu đập vào vô lăng, nó dừng lại trong khoảng $\qty{6}{ms}$, và lực trung bình là $\qty{11.6}{kN}$. Túi khí làm đầu dừng lại trong khoảng $\qty{60}{ms}$, và lực trung bình giảm còn $\qty{1.16}{kN}$. @fig:airbag-curves cho hai xung này. Chúng có diện tích bằng nhau, và xung của túi khí thấp hơn mười lần và dài hơn mười lần. Cũng vì lí do đó mà bạn co gối khi tiếp đất sau một cú nhảy.
+Dây an toàn không giữ đầu. Đầu có khối lượng khoảng $\qty{5}{kg}$, nên nó phải mất $\qty{69}{kg m/s}$. Nếu đầu đập vào vô lăng, nó dừng lại trong khoảng $\qty{6}{ms}$, và lực trung bình là $\qty{11.6}{kN}$. [Túi khí]{.idx key="túi khí"} làm đầu dừng lại trong khoảng $\qty{60}{ms}$, và lực trung bình giảm còn $\qty{1.16}{kN}$. @fig:airbag-curves cho hai xung này. Chúng có diện tích bằng nhau, và xung của túi khí thấp hơn mười lần và dài hơn mười lần. Cũng vì lí do đó mà bạn co gối khi tiếp đất sau một cú nhảy.
 
 ::: figure fig:airbag-curves {fig=m1-05-airbag-curves width=1}
 Lực lên đầu của một người trong vụ đâm xe ở $\qty{50}{km/h}$: khi đập vào vô lăng (nét liền) và vào túi khí (nét đứt). Hai xung có cùng diện tích, $\qty{69}{N s}$, nên chúng cho đầu cùng một độ biến thiên động lượng. Túi khí kéo dài thời gian gấp 10 lần và chia lực cho 10.

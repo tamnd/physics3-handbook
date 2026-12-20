@@ -15,10 +15,10 @@ $$ \mathbf{a} = \mathbf{g} - \frac{g}{v_t}\,\mathbf{v} \quad \text{(linear drag)
 
 The constant $v_t$ is the terminal speed of the body (Chapter 4). A body that falls straight down at the speed $v_t$ has $\mathbf{a} = 0$, because the air cancels $\mathbf{g}$, and it keeps this speed.
 
-Linear drag holds for small bodies at low speed, such as a droplet of fog or a grain of pollen, where the air flows smoothly round the body. Quadratic drag holds for a ball in air at the speeds of a game. Neither law includes the spin of the body or a wind.
+[Linear drag]{.idx} holds for small bodies at low speed, such as a droplet of fog or a grain of pollen, where the air flows smoothly round the body. [Quadratic drag]{.idx} holds for a ball in air at the speeds of a game. Neither law includes the spin of the body or a wind.
 :::
 
-Chapter 4 finds the terminal speed of a ball of mass $m$ and diameter $d$ under quadratic drag. With the area $A = \pi d^2/4$ of its cross-section, the density $\rho_\text{air}$ of the air and the drag coefficient $C_\mathrm{D}$,
+Chapter 4 finds the terminal speed of a ball of mass $m$ and diameter $d$ under quadratic drag. With the area $A = \pi d^2/4$ of its cross-section, the density $\rho_\text{air}$ of the air and the [drag coefficient]{.idx} $C_\mathrm{D}$,
 
 $$ v_t = \sqrt{\frac{2mg}{C_\mathrm{D}\,\rho_\text{air}\,A}}. $$ {#eq:terminal-speed-ball}
 
@@ -66,7 +66,7 @@ $$ a_x = -\frac{g}{v_t^2}\,v\,v_x, \qquad a_y = -g - \frac{g}{v_t^2}\,v\,v_y, \q
 
 Each component now contains the speed $v$, and $v$ contains both components. The horizontal motion depends on the vertical motion, and the result of @sec:independent-components fails. These equations have no solution in terms of the usual functions, so we solve them with a computer.
 
-The state of the ball is the four numbers $(x, y, v_x, v_y)$, and @eq:quadratic-drag-components gives their rates of change. A numerical method moves the state forward in small time steps $\Delta t$. Our figures use the fourth-order Runge-Kutta method with $\Delta t = \qty{1}{ms}$ (math3:N1, Chapter 13). We test it in two ways. With no drag, it gives the parabola of @eq:projectile-path to $10^{-6}$ m. When we halve the step, the range of the table tennis ball changes by less than $10^{-7}$ m. @fig:quadratic-drag-paths shows the paths for three terminal speeds.
+The state of the ball is the four numbers $(x, y, v_x, v_y)$, and @eq:quadratic-drag-components gives their rates of change. A numerical method moves the state forward in small time steps $\Delta t$. Our figures use the fourth-order [Runge-Kutta method]{.idx} with $\Delta t = \qty{1}{ms}$ (math3:N1, Chapter 13). We test it in two ways. With no drag, it gives the parabola of @eq:projectile-path to $10^{-6}$ m. When we halve the step, the range of the table tennis ball changes by less than $10^{-7}$ m. @fig:quadratic-drag-paths shows the paths for three terminal speeds.
 
 ::: figure fig:quadratic-drag-paths {fig=m1-02-quadratic-drag-paths interactive=quadratic-drag-paths width=0.9}
 Paths under quadratic drag at $\qty{20}{m/s}$ and 45°, and in vacuum (dashed). The terminal speeds are $\qty{32.4}{m/s}$ (a golf ball), $\qty{16}{m/s}$ and $\qty{8.4}{m/s}$ (a table tennis ball). A dot marks the top of each path. As the drag grows, the top moves forward and the fall becomes steeper.

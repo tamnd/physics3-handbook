@@ -18,19 +18,19 @@ Here $\theta$ is in radians, and the radian is a pure number. So the unit of the
 
 Now add the work of all the forces on a rigid body on a fixed axis. The internal forces come in pairs along the lines between the particles, so their torques cancel, as in @der:tau-i-alpha. Their work cancels too, because the distances between the particles do not change. With @eq:tau-i-alpha, $\tau_{\text{ext},z} = I\,\mathrm{d}\omega/\mathrm{d}t$, and $\mathrm{d}\theta = \omega\,\mathrm{d}t$:
 $$ W_\text{ext} = \int \tau_{\text{ext},z}\,\mathrm{d}\theta = \int I\,\frac{\mathrm{d}\omega}{\mathrm{d}t}\,\omega\,\mathrm{d}t = \tfrac12 I\omega_2^2 - \tfrac12 I\omega_1^2 . $$ {#eq:work-energy-rotation}
-The work of the external torques on a rigid body on a fixed axis equals the change of its rotational kinetic energy. This is the work-energy theorem, @thm:work-energy, for the turn. It holds for a rigid body, because a body that bends or rubs inside can turn work into heat.
+The work of the external torques on a rigid body on a fixed axis equals the change of its rotational kinetic energy. This is the [work-energy theorem]{.idx sub="for rotation"}, @thm:work-energy, for the turn. It holds for a rigid body, because a body that bends or rubs inside can turn work into heat.
 
 ## Power
 
-Divide @eq:work-torque by the time $\mathrm{d}t$ of the small turn. The rate at which a torque does work on the body is
+Divide @eq:work-torque by the time $\mathrm{d}t$ of the small turn. [The rate at which a torque does work]{.idx key="power!of a torque"} on the body is
 $$ P = \frac{\mathrm{d}W}{\mathrm{d}t} = \tau\omega . $$ {#eq:power-torque}
 This is the rule $P = \mathbf{F}\cdot\mathbf{v}$ of @eq:power-force-velocity for the turn: the torque takes the place of the force and the angular velocity takes the place of the speed. An engine gives its power as a torque at a rate of turn. A car engine with a torque of $\qty{200}{N m}$ at 3000 rpm, which is $\qty{314}{rad/s}$, gives $\qty{200}{N m} \times \qty{314}{rad/s} = \qty{62.8}{kW}$.
 
 ## Gears
 
-Two gears in mesh, as in @fig:gears, turn in opposite senses. At the point of contact the teeth of the two gears move together, so the rims have the same speed: $\omega_1r_1 = \omega_2r_2$. The teeth are spaced equally on both gears, so the numbers of teeth $N_1$ and $N_2$ are in the ratio of the radii. Then
+Two [gears]{.idx key="gear"} in mesh, as in @fig:gears, turn in opposite senses. At the point of contact the teeth of the two gears move together, so the rims have the same speed: $\omega_1r_1 = \omega_2r_2$. The teeth are spaced equally on both gears, so the numbers of teeth $N_1$ and $N_2$ are in the ratio of the radii. Then
 $$ \frac{\omega_2}{\omega_1} = \frac{r_1}{r_2} = \frac{N_1}{N_2} . $$ {#eq:gear-ratio}
-At the contact the two gears push on each other with equal and opposite forces of size $F$, by the third law. The force on gear 1 has the torque $Fr_1$ about its axis, and the force on gear 2 has the torque $Fr_2$. So the torques are in the ratio of the radii, the inverse of the ratio of the angular velocities. The power that goes in is the power that comes out, $\tau_1\omega_1 = Fr_1\omega_1 = Fr_2\omega_2 = \tau_2\omega_2$, if no energy goes to friction. A small gear that drives a large one turns it slowly with a large torque. A large gear that drives a small one turns it fast with a small torque. A chain on two sprockets, as on a bicycle, acts in the same way, but the two sprockets turn in the same sense.
+At the contact the two gears push on each other with equal and opposite forces of size $F$, by the third law. The force on gear 1 has the torque $Fr_1$ about its axis, and the force on gear 2 has the torque $Fr_2$. So the torques are in the ratio of the radii, the inverse of the ratio of the angular velocities. The power that goes in is the power that comes out, $\tau_1\omega_1 = Fr_1\omega_1 = Fr_2\omega_2 = \tau_2\omega_2$, if no energy goes to friction. A small gear that drives a large one turns it slowly with a large torque. A large gear that drives a small one turns it fast with a small torque. A chain on two [sprockets]{.idx key="sprocket"}, as on a bicycle, acts in the same way, but the two sprockets turn in the same sense.
 
 ::: figure fig:gears {fig=m1-08-gears width=1}
 Two gears in mesh. The small gear 1, with radius $r_1$ and $N_1$ teeth, drives the large gear 2. At the contact the rims have the same speed $v$, and the gears push on each other with equal and opposite forces $\mathbf{F}$.
@@ -48,7 +48,7 @@ about $\qty{35}{km/h}$. With @eq:power-torque, the torque on the cranks is $\tau
 
 ## A flywheel stores energy
 
-A flywheel is a heavy wheel that stores energy as rotational kinetic energy. A motor speeds it up slowly with a small power, and the wheel gives the energy back fast when a machine needs it. Some buses and racing cars store the energy of braking in a flywheel and use it again to speed up. A potter's wheel and the flywheel of an engine use the same idea to keep their rate of turn steady.
+A [flywheel]{.idx} is a heavy wheel that stores energy as rotational kinetic energy. A motor speeds it up slowly with a small power, and the wheel gives the energy back fast when a machine needs it. Some buses and racing cars store the energy of braking in a flywheel and use it again to speed up. A potter's wheel and the flywheel of an engine use the same idea to keep their rate of turn steady.
 
 ::: example ex:flywheel (The energy of a flywheel)
 A flywheel is a uniform steel disc of mass $M = \qty{100}{kg}$ and radius $R = \qty{0.50}{m}$. A motor with the constant torque $\tau = \qty{50}{N m}$ speeds it up from rest to 3000 rpm. Ignore friction. Find the energy that the flywheel stores, the time and the number of turns that the motor needs, and the power of the motor at the end.

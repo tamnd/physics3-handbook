@@ -1,12 +1,12 @@
 ---
 title: Mặt phẳng nghiêng
 source: content/M1-mechanics/04-everyday-forces/03-slopes.md
-source_hash: "d0b6ae8c"
+source_hash: "e9ca58b0"
 translator: agent:m1ch04
 reviewed_by: ""
 ---
 
-Mặt phẳng nghiêng là chỗ đầu tiên mà các lực tác dụng lên vật không cùng nằm trên một trục. Trọng lượng hướng thẳng xuống, phản lực pháp tuyến vuông góc với mặt nghiêng, còn lực ma sát dọc theo mặt nghiêng. Phương pháp của Chương 3 vẫn dùng được, nhưng bạn phải chọn trục cẩn thận. Mục này giải bài toán khối gỗ trên mặt phẳng nghiêng khi có và khi không có ma sát, tìm góc kéo xe trượt tuyết tốt nhất, và hỏi cái gì giữ một chiếc ô tô đỗ trên dốc.
+[Mặt phẳng nghiêng]{.idx key="mặt phẳng nghiêng"} là chỗ đầu tiên mà các lực tác dụng lên vật không cùng nằm trên một trục. Trọng lượng hướng thẳng xuống, phản lực pháp tuyến vuông góc với mặt nghiêng, còn lực ma sát dọc theo mặt nghiêng. Phương pháp của Chương 3 vẫn dùng được, nhưng bạn phải chọn trục cẩn thận. Mục này giải bài toán khối gỗ trên mặt phẳng nghiêng khi có và khi không có ma sát, tìm góc kéo xe trượt tuyết tốt nhất, và hỏi cái gì giữ một chiếc ô tô đỗ trên dốc.
 
 ## Khối gỗ trên mặt phẳng nghiêng
 
@@ -28,7 +28,7 @@ Trọng lượng trên mặt phẳng nghiêng góc $\theta$, được phân tíc
 
 *Không có ma sát.* Trên mặt băng chỉ có trọng lượng và phản lực pháp tuyến. Định luật 2 Newton theo trục $y$ cho $F_N - mg\cos\theta = 0$, và theo trục $x$ cho $mg\sin\theta = m a_x$. Vậy
 $$ F_N = mg\cos\theta, \qquad a = g\sin\theta. $$ {#eq:slope-frictionless}
-Phản lực pháp tuyến nhỏ hơn trọng lượng, và càng nhỏ khi mặt nghiêng càng dốc. Gia tốc không phụ thuộc vào khối lượng. Galileo đã dùng kết quả này: một quả bóng lăn trên mặt nghiêng thoai thoải "rơi" đủ chậm để đo được thời gian. (Quả bóng lăn chậm hơn một chút so với khối gỗ trượt, vì một phần chuyển động của nó là chuyển động quay; Chương 8 cho hệ số này.)
+Phản lực pháp tuyến nhỏ hơn trọng lượng, và càng nhỏ khi mặt nghiêng càng dốc. Gia tốc không phụ thuộc vào khối lượng. [Galileo]{.idx} đã dùng kết quả này: một quả bóng lăn trên mặt nghiêng thoai thoải "rơi" đủ chậm để đo được thời gian. (Quả bóng lăn chậm hơn một chút so với khối gỗ trượt, vì một phần chuyển động của nó là chuyển động quay; Chương 8 cho hệ số này.)
 
 *Có ma sát, vật đứng yên.* Khối gỗ đứng yên khi $F_{f,s} = mg\sin\theta$ và $F_{f,s} \le \mu_s F_N = \mu_s mg\cos\theta$. Giống như ở Mục 4.2, điều này cho $\tan\theta \le \mu_s$.
 
@@ -60,7 +60,7 @@ Kiểm tra dấu: nếu không đẩy, khối gỗ sẽ chậm dần với gia t
 
 ## Xe trượt tuyết
 
-Bạn kéo một chiếc xe trượt tuyết trên mặt tuyết nằm ngang bằng một sợi dây. Nên kéo dây nằm ngang, hay chếch lên một góc nào đó? Sợi dây chếch lên làm hai việc. Thành phần nằm ngang của nó kéo xe về phía trước. Thành phần hướng lên của nó nâng bớt một phần trọng lượng khỏi mặt tuyết, nên phản lực pháp tuyến và lực ma sát giảm đi.
+Bạn kéo một chiếc [xe trượt tuyết]{.idx} trên mặt tuyết nằm ngang bằng một sợi dây. Nên kéo dây nằm ngang, hay chếch lên một góc nào đó? Sợi dây chếch lên làm hai việc. Thành phần nằm ngang của nó kéo xe về phía trước. Thành phần hướng lên của nó nâng bớt một phần trọng lượng khỏi mặt tuyết, nên phản lực pháp tuyến và lực ma sát giảm đi.
 
 Gọi $\phi$ là góc giữa dây và mặt tuyết, và cho xe chuyển động với tốc độ không đổi, tức là hợp lực bằng không. Với lực căng $F_T$ của dây:
 $$ F_N = mg - F_T\sin\phi, \qquad F_T\cos\phi = \mu_k F_N. $$

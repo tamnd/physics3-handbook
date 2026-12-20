@@ -1,12 +1,12 @@
 ---
 title: "Thí nghiệm: ghế xoay, và độ dài ngày"
 source: content/M1-mechanics/09-angular-momentum/07-angular-momentum-lab.md
-source_hash: "a4eaec4f"
+source_hash: "4c7df1a6"
 translator: agent:m1ch09
 reviewed_by: ""
 ---
 
-Hai bài thí nghiệm kiểm tra định luật bảo toàn mômen động lượng. Bài thứ nhất làm ở nhà: bạn ngồi trên một chiếc ghế xoay, hai tay cầm hai chai nước, rồi thu tay vào. Con quay hồi chuyển của điện thoại ghi lại tốc độ quay. Bạn tìm mômen quán tính của cơ thể mình từ hai loạt đo, rồi dự đoán kết quả của loạt đo thứ ba trước khi làm. Bài thứ hai là bài phân tích số liệu: bạn đọc chuỗi số liệu về độ dài ngày. Bạn tìm lượng mômen động lượng mà không khí lấy từ Trái Đất trong một năm và tốc độ Trái Đất quay chậm lại.
+Hai bài thí nghiệm kiểm tra định luật bảo toàn mômen động lượng. Bài thứ nhất làm ở nhà: bạn ngồi trên một chiếc [ghế xoay]{.idx}, hai tay cầm hai chai nước, rồi thu tay vào. Con quay hồi chuyển của điện thoại ghi lại tốc độ quay. Bạn tìm mômen quán tính của cơ thể mình từ hai loạt đo, rồi dự đoán kết quả của loạt đo thứ ba trước khi làm. Bài thứ hai là bài phân tích số liệu: bạn đọc chuỗi số liệu về độ dài ngày. Bạn tìm lượng mômen động lượng mà không khí lấy từ Trái Đất trong một năm và tốc độ Trái Đất quay chậm lại.
 
 ::: lab lab:swivel-chair (Ghế xoay và hai chai nước) {kind=home kit=phone}
 *Mục tiêu.* Đo vận tốc góc của một người ngồi trên ghế xoay trước và sau khi người đó thu tay vào. Dùng hai loạt đo để tìm mômen quán tính của ghế và người. Dự đoán tỉ số các vận tốc góc của loạt đo thứ ba, rồi kiểm tra dự đoán.

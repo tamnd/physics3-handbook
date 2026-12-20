@@ -1,7 +1,7 @@
 ---
 title: Mômen động lượng và năng lượng
 source: content/M1-mechanics/09-angular-momentum/03-angular-momentum-and-energy.md
-source_hash: "adb3cb5b"
+source_hash: "eb030911"
 translator: agent:m1ch09
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Vận động viên trượt băng ở @ex:skater-energy, với $L = \qty{33.0}{
 
 ## Va chạm với vật có trục quay
 
-Một viên đạn $\qty{10}{g}$ bay với tốc độ $\qty{400}{m/s}$ vuông góc vào một cánh cửa và cắm lại trong gỗ. Cánh cửa quay quanh bản lề. Cửa quay nhanh đến đâu? @fig:bullet-rod vẽ cánh cửa nhìn từ trên xuống.
+[Một viên đạn]{.idx key="va chạm!với vật có trục quay"} $\qty{10}{g}$ bay với tốc độ $\qty{400}{m/s}$ vuông góc vào một cánh cửa và cắm lại trong gỗ. Cánh cửa quay quanh bản lề. Cửa quay nhanh đến đâu? @fig:bullet-rod vẽ cánh cửa nhìn từ trên xuống.
 
 ::: figure fig:bullet-rod {fig=m1-09-bullet-rod width=1}
 Một cánh cửa nhìn từ trên xuống, bản lề ở $O$. (a) Một viên đạn khối lượng $m$ chạm cửa ở khoảng cách $d$ tính từ bản lề. (b) Sau va chạm, cánh cửa và viên đạn cùng quay với vận tốc góc $\omega$. Trong thời gian va chạm ngắn, bản lề đẩy cánh cửa bằng một lực lớn $\mathbf{F}_{\text{h}}$. Lực này đi qua $O$, nên không gây mômen lực đối với $O$, và mômen động lượng đối với $O$ trước và sau va chạm là như nhau.
@@ -58,7 +58,7 @@ Va chạm này là một va chạm mềm hoàn toàn thuộc loại đã gặp �
 
 ## Hai vật đẩy nhau
 
-Một bàn xoay nặng có thể quay quanh một trục thẳng đứng với ma sát nhỏ. Một người đứng ở mép bàn, lúc đầu cả hai đều đứng yên. Người đó bắt đầu đi dọc theo mép bàn. Bàn xoay quay theo chiều ngược lại, như @fig:turntable-walker cho thấy. Người và bàn đẩy nhau qua lực ma sát ở đế giày, và các lực này là nội lực. Trục không gây mômen lực đối với trục quay. Vì vậy $L_z$ toàn phần vẫn bằng không: mômen động lượng của người theo một chiều bằng và ngược với mômen động lượng của bàn.
+Một [bàn xoay]{.idx} nặng có thể quay quanh một trục thẳng đứng với ma sát nhỏ. Một người đứng ở mép bàn, lúc đầu cả hai đều đứng yên. Người đó bắt đầu đi dọc theo mép bàn. Bàn xoay quay theo chiều ngược lại, như @fig:turntable-walker cho thấy. Người và bàn đẩy nhau qua lực ma sát ở đế giày, và các lực này là nội lực. Trục không gây mômen lực đối với trục quay. Vì vậy $L_z$ toàn phần vẫn bằng không: mômen động lượng của người theo một chiều bằng và ngược với mômen động lượng của bàn.
 
 ::: figure fig:turntable-walker {fig=m1-09-turntable-walker width=1}
 Một người đi ngược chiều kim đồng hồ dọc theo mép một bàn xoay lúc đầu đứng yên. (a) Bàn xoay quay theo chiều kim đồng hồ, để mômen động lượng toàn phần vẫn bằng không. (b) Góc mà người và bàn quay được theo thời gian, so với mặt đất: mômen động lượng của chúng bằng nhau và ngược chiều tại mọi thời điểm. Sau một vòng so với bàn, người chỉ đi được hai phần ba vòng so với mặt đất.

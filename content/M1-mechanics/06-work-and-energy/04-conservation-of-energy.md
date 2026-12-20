@@ -7,7 +7,7 @@ We now have two results. The net work on a body changes its kinetic energy, by @
 ## The energy balance
 
 ::: derivation der:energy-balance (The energy balance of a body)
-Split the forces on a body into the conservative ones and the rest, the non-conservative forces such as friction, drag and the push of a hand. The net work splits in the same way: $W_\text{net} = W_\text{c} + W_\text{nc}$. The work of the conservative forces is $W_\text{c} = -\Delta U$, where $U$ is the sum of their potential energies. The work-energy theorem gives $\Delta K = -\Delta U + W_\text{nc}$, or
+Split the forces on a body into the conservative ones and the rest, the [non-conservative forces]{.idx key="non-conservative force"} such as friction, drag and the push of a hand. The net work splits in the same way: $W_\text{net} = W_\text{c} + W_\text{nc}$. The work of the conservative forces is $W_\text{c} = -\Delta U$, where $U$ is the sum of their potential energies. The work-energy theorem gives $\Delta K = -\Delta U + W_\text{nc}$, or
 $$ \Delta K + \Delta U = W_\text{nc} . $$ {#eq:energy-balance}
 :::
 
@@ -57,7 +57,7 @@ $$ v_B = \sqrt{v_A^2 + 2g(y_A - y_B)} = \sqrt{(\qty{3.0}{m/s})^2 + 2 \times \con
 
 ## The loop
 
-A coaster car or a small block slides around a vertical loop of radius $R$, as in @fig:loop-least-height. At the top of the loop the car is upside down. Both the weight and the normal force of the track point down, toward the centre. The car moves in a circle, so the net force toward the centre must be $mv^2/R$ (Chapter 4):
+A coaster car or a small block slides around a [vertical loop]{.idx sub="least height for a"} of radius $R$, as in @fig:loop-least-height. At the top of the loop the car is upside down. Both the weight and the normal force of the track point down, toward the centre. The car moves in a circle, so the net force toward the centre must be $mv^2/R$ (Chapter 4):
 $$ F_N + mg = \frac{mv^2}{R} . $$
 The track can push but not pull, so $F_N \ge 0$. The car stays on the track only if $v^2 \ge gR$ at the top. Energy tells you how high the start must be to give that speed.
 
@@ -87,7 +87,7 @@ A box of \qty{2.0}{kg} slides from rest down a ramp of height \qty{1.0}{m} at 30
 :::
 
 ::: example ex:coaster-gap (The gap below the line)
-In @fig:coaster-opening, the coaster Fury 325 has a drop of \qty{97.5}{m} and a top speed of \qty{152.9}{km/h}, or \qty{42.47}{m/s} [@rcdb2026]. What share of the energy of the drop do friction and the air take?
+In @fig:coaster-opening, the coaster [Fury 325]{.idx} has a drop of \qty{97.5}{m} and a top speed of \qty{152.9}{km/h}, or \qty{42.47}{m/s} [@rcdb2026]. What share of the energy of the drop do friction and the air take?
 
 *Solution.* Without friction, @eq:energy-conservation from rest gives $v = \sqrt{2gh} = \sqrt{2 \times \const{g} \times \qty{97.5}{m}} = \qty{43.7}{m/s}$. The ratio of the kinetic energy at the bottom to the drop in potential energy is
 $$ \frac{\tfrac12 mv^2}{mgh} = \frac{(\qty{42.47}{m/s})^2}{2 \times \const{g} \times \qty{97.5}{m}} = 0.94 . $$

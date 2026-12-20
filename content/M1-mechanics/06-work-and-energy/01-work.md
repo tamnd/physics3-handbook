@@ -13,7 +13,7 @@ You pull a sledge across flat snow with a rope, as in @fig:work-constant-force. 
 ::: definition def:work (Work of a constant force)
 A constant force $\mathbf{F}$ acts on a body while the body moves through the displacement $\Delta\mathbf{r}$. The **work** of the force on the body is the dot product
 $$ W = \mathbf{F}\cdot\Delta\mathbf{r} = F\,\lvert\Delta\mathbf{r}\rvert\cos\theta , $$ {#eq:work-constant}
-where $\theta$ is the angle between $\mathbf{F}$ and $\Delta\mathbf{r}$. The SI unit of work is the joule: $\qty{1}{J} = \qty{1}{N m} = \qty{1}{kg m^2/s^2}$.
+where $\theta$ is the angle between $\mathbf{F}$ and $\Delta\mathbf{r}$. The SI unit of work is the [joule]{.idx}: $\qty{1}{J} = \qty{1}{N m} = \qty{1}{kg m^2/s^2}$.
 :::
 
 The two forms of @eq:work-constant say the same thing. The dot product of math3:S23, Chapter 3, is the length of one vector times the length of the shadow of the other on it. So $W$ is the size of the displacement times the part $F\cos\theta$ of the force along it, or the size of the force times the part of the displacement along it. In components, $W = F_x\Delta x + F_y\Delta y + F_z\Delta z$.
@@ -24,7 +24,7 @@ Work is a number, not a vector, and it has a sign. @fig:work-sign shows the thre
 The sign of work. (a) A force with a part along the displacement does positive work. (b) A force at a right angle to the displacement does no work. (c) A force with a part against the displacement does negative work.
 :::
 
-The work belongs to one force and one body. A body with four forces on it has four works done on it, and their sum is the net work $W_\text{net}$. Since the dot product is linear, the net work is also the work of the net force when the forces are constant: $W_\text{net} = \mathbf{F}_\text{net}\cdot\Delta\mathbf{r}$.
+The work belongs to one force and one body. A body with four forces on it has four works done on it, and their sum is the [net work]{.idx} $W_\text{net}$. Since the dot product is linear, the net work is also the work of the net force when the forces are constant: $W_\text{net} = \mathbf{F}_\text{net}\cdot\Delta\mathbf{r}$.
 
 ::: example ex:sledge-work (The work on a sledge)
 You pull a sledge of mass $m = \qty{20}{kg}$ through $d = \qty{50}{m}$ across flat snow at a constant speed. The rope makes $\theta = 30^\circ$ with the snow, and $\mu_k = 0.10$. Find the tension and the work of each force.
@@ -43,7 +43,7 @@ The work of the tension is $W_T = F_T d\cos\theta = 21.4 \times 50 \times \qty{0
 Most forces change as the body moves. A spring pulls harder the more you stretch it, and a car on a hill feels its weight at a new angle to the road at each point. We cut the path into short pieces, small enough that the force is nearly constant on each piece. The work on the piece $\Delta\mathbf{r}_i$ is close to $\mathbf{F}_i\cdot\Delta\mathbf{r}_i$, and the work on the whole path is close to the sum. As the pieces shrink, the sum becomes an integral along the path.
 
 ::: definition def:work-line-integral (Work along a path)
-A force $\mathbf{F}(\mathbf{r})$ acts on a body that moves along a path $C$ from the point A to the point B. The work of the force is the line integral
+A force $\mathbf{F}(\mathbf{r})$ acts on a body that moves along a path $C$ from the point A to the point B. The work of the force is the [line integral]{.idx}
 $$ W_{A\to B} = \int_C \mathbf{F}\cdot\mathrm{d}\mathbf{r} = \int_C (F_x\,\mathrm{d}x + F_y\,\mathrm{d}y + F_z\,\mathrm{d}z) . $$ {#eq:work-line-integral}
 :::
 
@@ -82,7 +82,7 @@ Two paths from A to B in a vertical plane. On each short piece the weight does t
 
 ## The work of friction depends on the path
 
-Kinetic friction behaves in another way. Its size on a flat floor is $F_{f,k} = \mu_k F_N$, and it always points against the velocity. On each piece of the path it does the work $-F_{f,k}\,\lvert\mathrm{d}\mathbf{r}\rvert = -F_{f,k}\,\mathrm{d}s$, where $\mathrm{d}s$ is the length of the piece. When $F_{f,k}$ is the same at every point,
+[Kinetic friction]{.idx key="friction!work of"} behaves in another way. Its size on a flat floor is $F_{f,k} = \mu_k F_N$, and it always points against the velocity. On each piece of the path it does the work $-F_{f,k}\,\lvert\mathrm{d}\mathbf{r}\rvert = -F_{f,k}\,\mathrm{d}s$, where $\mathrm{d}s$ is the length of the piece. When $F_{f,k}$ is the same at every point,
 $$ W_f = -F_{f,k}\,s , $$ {#eq:work-friction}
 where $s$ is the distance travelled along the path, not the size of the displacement. @fig:work-friction-path shows a box pushed across a floor from A to B along two paths. The longer path costs more work against friction. A path that goes around and comes back to A has zero displacement, but friction still did negative work on every piece of it.
 

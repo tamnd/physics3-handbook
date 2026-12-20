@@ -1,7 +1,7 @@
 ---
 title: Thực hành
 source: content/M1-mechanics/05-momentum/07-momentum-lab.md
-source_hash: "c075a018"
+source_hash: "65405acf"
 translator: agent:m1ch05
 reviewed_by: ""
 ---
@@ -73,7 +73,7 @@ Dọn sạch sàn quanh đường chạy, và để đường chạy xa cầu th
 :::
 
 ::: lab lab:saturn-v (Tầng thứ nhất của Saturn V) {kind=data data=saturn-v-as506}
-*Mục tiêu.* Kiểm tra phương trình tên lửa trên tầng thứ nhất của AS-506, tên lửa Saturn V của Apollo 11, và tìm phần tốc độ bị mất do trọng lực và lực cản.
+*Mục tiêu.* Kiểm tra phương trình tên lửa trên tầng thứ nhất của [AS-506]{.idx}, tên lửa Saturn V của Apollo 11, và tìm phần tốc độ bị mất do trọng lực và lực cản.
 
 *Số liệu.* Số liệu lấy từ báo cáo đánh giá chuyến bay AS-506 do Trung tâm Bay Vũ trụ Marshall của NASA viết năm 1969 [@msfc1969]. Báo cáo là một tác phẩm của chính phủ Hoa Kỳ và thuộc phạm vi công cộng. Bộ số liệu `saturn-v-as506` (trong `data/M1/saturn-v-as506/`) chứa các số trong bảng dưới đây và các góc của quỹ đạo. Bộ số liệu cũng chứa lực đẩy, xung lượng riêng và lưu lượng của từng động cơ, kèm bảng của báo cáo cho mỗi số. Tốc độ đo trong hệ quy chiếu gắn với không gian của @sec:rocket-equation, lấy từ Table 4-2 của báo cáo. Khối lượng là tổng khối lượng thực của tên lửa, lấy từ Table 20-1.
 

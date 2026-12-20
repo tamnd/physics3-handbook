@@ -46,7 +46,7 @@ Gravity is the weakest force that you know. It rules the motion of planets and s
 
 ## Many bodies: the sum of the forces
 
-When several bodies pull one body, each pull follows @eq:gravitation as if the others were not there. The net force is the vector sum of the pulls. This is the principle of superposition. It is a fact of the data, not of logic: the pull of the Sun on the Moon does not change when the Earth is near. @fig:superposition-three-masses shows the sum for three point masses.
+When several bodies pull one body, each pull follows @eq:gravitation as if the others were not there. The net force is the vector sum of the pulls. This is the [principle of superposition]{.idx}. It is a fact of the data, not of logic: the pull of the Sun on the Moon does not change when the Earth is near. @fig:superposition-three-masses shows the sum for three point masses.
 
 ::: figure fig:superposition-three-masses {fig=m1-11-superposition-three-masses width=0.85}
 Three point masses $m$, $2m$ and $3m$ pull a test mass at P. Each arrow is the pull of one mass, $Gm_im_P/d_i^2$ toward it. On the right the three arrows are put tip to tail, and the net force goes from the start of the first arrow to the tip of the last.
@@ -112,7 +112,7 @@ Einstein took this equality as the start of a new theory of gravity. Chapter 13 
 
 ## Newton's cannon
 
-Newton joined the fall of an apple and the orbit of the Moon in one picture. Put a cannon on a high mountain and fire a ball horizontally. The ball falls toward the Earth as it moves. A faster ball lands farther away. At one speed the ground curves away under the ball as fast as the ball falls, and the ball never lands. It goes around the Earth on a circle: it is in orbit. @fig:newtons-cannon shows the paths for five speeds, computed with the law of gravitation.
+Newton joined the fall of an apple and the orbit of the Moon in one picture. Put a [cannon]{.idx key="Newton's cannon"} on a high mountain and fire a ball horizontally. The ball falls toward the Earth as it moves. A faster ball lands farther away. At one speed the ground curves away under the ball as fast as the ball falls, and the ball never lands. It goes around the Earth on a circle: it is in orbit. @fig:newtons-cannon shows the paths for five speeds, computed with the law of gravitation.
 
 ::: figure fig:newtons-cannon {fig=m1-11-newtons-cannon width=0.85 interactive=newtons-cannon}
 Newton's cannon on a mountain far higher than any real one, so that the paths are easy to see. The paths are for five launch speeds, in units of the speed $v_\text{c}$ of the circular orbit at the top. At $0.6\,v_\text{c}$ and $0.8\,v_\text{c}$ the ball hits the ground. At $v_\text{c}$ it goes around on a circle. At $1.1\,v_\text{c}$ the path is an ellipse. At $1.5\,v_\text{c}$ the ball escapes.

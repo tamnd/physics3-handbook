@@ -2,7 +2,7 @@
 title: Collisions in one dimension
 ---
 
-Two carts roll toward each other on a straight track, hit and move apart. Chapter 5 gave one rule for the collision: the total momentum is the same before and after it. But there are two speeds to find after the collision, and one equation cannot give two unknowns. This section adds the second rule for two cases, the collision in which the bodies stick and the collision in which no kinetic energy is lost.
+Two carts roll toward each other on a straight track, hit and move apart. Chapter 5 gave one rule for the [collision]{.idx sub="in one dimension"}: the total momentum is the same before and after it. But there are two speeds to find after the collision, and one equation cannot give two unknowns. This section adds the second rule for two cases, the collision in which the bodies stick and the collision in which no kinetic energy is lost.
 
 ## The model of a short collision
 
@@ -121,7 +121,7 @@ Put $v_{2\mathrm{i}} = 0$ in @eq:elastic-1d. With the mass ratio $q = m_2/m_1$,
 $$ \frac{v_{1\mathrm{f}}}{v_{1\mathrm{i}}} = \frac{1 - q}{1 + q} , \qquad \frac{v_{2\mathrm{f}}}{v_{1\mathrm{i}}} = \frac{2}{1 + q} . $$ {#eq:elastic-at-rest}
 @fig:elastic-1d-solution plots both. Three cases are worth remembering.
 
-- *Equal masses*, $q = 1$. The moving body stops, and the body at rest moves off with the full velocity. The bodies exchange their velocities. A head-on hit in billiards and the clicks of Newton's cradle work this way.
+- *Equal masses*, $q = 1$. The moving body stops, and the body at rest moves off with the full velocity. The bodies exchange their velocities. A head-on hit in billiards and the clicks of [Newton's cradle]{.idx} work this way.
 - *A heavy body hits a light one*, $q \to 0$. The heavy body goes on almost as before, and the light body moves off at almost $2v_{1\mathrm{i}}$. A bowling ball that hits a ping pong ball at rest sends it off at almost twice the speed of the bowling ball.
 - *A light body hits a heavy one*, $q \to \infty$. The heavy body hardly moves, and the light body bounces back with almost its full speed. A ball that hits a wall does this.
 

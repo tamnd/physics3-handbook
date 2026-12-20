@@ -1,12 +1,12 @@
 ---
 title: Các định luật Kepler
 source: content/M1-mechanics/12-orbits/01-keplers-laws.md
-source_hash: "b46ee57b"
+source_hash: "c576fa06"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
 
-Đường đi của một vật chuyển động quanh một vật khác dưới tác dụng của lực hấp dẫn là **quỹ đạo** của nó. Trong hai nghìn năm, các nhà thiên văn dựng quỹ đạo từ các đường tròn, và các đường tròn trên các đường tròn. Kepler cũng thử các đường tròn. Rồi ông bỏ ra sáu năm cho các vị trí của Sao Hỏa mà Tycho Brahe đã đo bằng mắt thường, chính xác đến khoảng 2 phút góc. Không đường tròn nào khớp với chúng. Một elip có Mặt Trời ở một tiêu điểm thì khớp [@kepler1609]. Từ các số liệu này, Kepler rút ra ba quy luật, mà ngày nay ta gọi là **các định luật Kepler**. Mục này phát biểu chúng như các định luật của số liệu. Phần còn lại của chương suy ra chúng từ các định luật Newton.
+Đường đi của một vật chuyển động quanh một vật khác dưới tác dụng của lực hấp dẫn là **quỹ đạo** của nó. Trong hai nghìn năm, các nhà thiên văn dựng quỹ đạo từ các đường tròn, và các đường tròn trên các đường tròn. Kepler cũng thử các đường tròn. Rồi ông bỏ ra sáu năm cho các vị trí của Sao Hỏa mà [Tycho Brahe]{.idx key="Brahe, Tycho"} đã đo bằng mắt thường, chính xác đến khoảng 2 phút góc. Không đường tròn nào khớp với chúng. Một elip có Mặt Trời ở một tiêu điểm thì khớp [@kepler1609]. Từ các số liệu này, Kepler rút ra ba quy luật, mà ngày nay ta gọi là **các định luật Kepler**. Mục này phát biểu chúng như các định luật của số liệu. Phần còn lại của chương suy ra chúng từ các định luật Newton.
 
 ## Ba định luật {#sec:three-laws}
 
@@ -42,7 +42,7 @@ Với mỗi hành tinh trong tám hành tinh, $a$ và $T$ là các giá trị tr
 
 ## Hình dạng của một elip {#sec:ellipse}
 
-Elip là tập hợp các điểm có tổng khoảng cách đến hai điểm cố định, gọi là hai tiêu điểm, bằng cùng một độ dài $2a$. Bạn có thể vẽ một elip bằng một vòng dây quấn quanh hai cái đinh ghim. Đường kính dài nhất, đi qua hai tiêu điểm, là trục lớn, có độ dài $2a$. Một nửa của nó, $a$, là **bán trục lớn**. Một nửa của đường kính ngắn nhất là bán trục nhỏ $b$. Mỗi tiêu điểm cách tâm một khoảng $c$, và tỉ số
+[Elip]{.idx key="elip"} là tập hợp các điểm có tổng khoảng cách đến hai điểm cố định, gọi là hai [tiêu điểm]{.idx}, bằng cùng một độ dài $2a$. Bạn có thể vẽ một elip bằng một vòng dây quấn quanh hai cái đinh ghim. Đường kính dài nhất, đi qua hai tiêu điểm, là trục lớn, có độ dài $2a$. Một nửa của nó, $a$, là **bán trục lớn**. Một nửa của đường kính ngắn nhất là [bán trục nhỏ]{.idx} $b$. Mỗi tiêu điểm cách tâm một khoảng $c$, và tỉ số
 $$ e = \frac{c}{a} $$ {#eq:eccentricity-def}
 là **tâm sai**. Đường tròn có $e = 0$, còn một elip dài và hẹp có $e$ gần bằng 1. @fig:ellipse-geometry ghi tên các phần của elip.
 
@@ -50,7 +50,7 @@ là **tâm sai**. Đường tròn có $e = 0$, còn một elip dài và hẹp c�
 Các phần của một quỹ đạo elip, ở đây với $e = 0{,}6$. Vật hút ở tiêu điểm $F$, và $F'$ là tiêu điểm để trống. $C$ là tâm, $a$ là bán trục lớn, $b$ là bán trục nhỏ, và $ae$ là khoảng cách từ tâm đến một tiêu điểm. Điểm gần nhất cách $F$ một khoảng $r_p = a(1 - e)$, và điểm xa nhất cách $F$ một khoảng $r_a = a(1 + e)$. Tham số tiêu $p$ là khoảng cách từ $F$ đến quỹ đạo theo phương vuông góc với trục lớn. Một điểm của quỹ đạo ở khoảng cách $r$ và góc $\theta$ tính từ $F$.
 :::
 
-Điểm của quỹ đạo gần tiêu điểm nhất là điểm cận tâm, ở khoảng cách $r_p = a - c = a(1 - e)$. Điểm xa nhất là điểm viễn tâm, ở $r_a = a(1 + e)$. Với quỹ đạo quanh Mặt Trời, chúng là điểm cận nhật và điểm viễn nhật. Tại đầu mút của trục nhỏ, khoảng cách đến hai tiêu điểm bằng nhau, nên mỗi khoảng cách bằng $a$, và định lí Pythagoras cho $b^2 + c^2 = a^2$:
+Điểm của quỹ đạo gần tiêu điểm nhất là [điểm cận tâm]{.idx}, ở khoảng cách $r_p = a - c = a(1 - e)$. Điểm xa nhất là [điểm viễn tâm]{.idx}, ở $r_a = a(1 + e)$. Với quỹ đạo quanh Mặt Trời, chúng là [điểm cận nhật]{.idx} và [điểm viễn nhật]{.idx}. Tại đầu mút của trục nhỏ, khoảng cách đến hai tiêu điểm bằng nhau, nên mỗi khoảng cách bằng $a$, và định lí Pythagoras cho $b^2 + c^2 = a^2$:
 $$ b = a\sqrt{1 - e^2}. $$ {#eq:semi-minor-axis}
 
 Với quỹ đạo, ta đo từ tiêu điểm, không đo từ tâm. Đặt vật hút ở gốc tọa độ, và đo góc $\theta$ từ hướng của điểm cận tâm. Khi đó elip là

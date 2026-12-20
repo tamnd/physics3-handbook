@@ -46,7 +46,7 @@ On the book there are two forces, $\mathbf{F}_g$ and $\mathbf{F}_N$. The book do
 
 ## The horse and the cart
 
-An old puzzle goes like this. A horse pulls a cart. By the third law, the cart pulls the horse back with a force of the same size. So the two forces cancel, and the horse can never start the cart. Where is the error?
+An old puzzle goes like this. [A horse pulls a cart]{.idx key="horse and cart"}. By the third law, the cart pulls the horse back with a force of the same size. So the two forces cancel, and the horse can never start the cart. Where is the error?
 
 The error is to add forces that act on two bodies. Draw one free-body diagram for each body, as in @fig:horse-and-cart. The cart feels the pull $F_T$ of the rope forward and a friction $F_f$ of the road back. The horse feels the pull $F_T$ of the rope back and the push $F_\text{h}$ of the ground on its hooves forward. The hooves push the ground back with $F_\text{h}$, and the ground pushes the horse forward with $F_\text{h}$: this is a third interaction pair.
 

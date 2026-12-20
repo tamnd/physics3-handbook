@@ -1,7 +1,7 @@
 ---
 title: Rơi tự do
 source: content/M1-mechanics/01-describing-motion/05-free-fall.md
-source_hash: "cc17f34a"
+source_hash: "6cfeaf06"
 translator: agent:m1ch01
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ Bạn có thể tìm dạng của thời gian rơi trước khi giải bất c�
 $$ t = C \sqrt{h/g}, $$
 với một số $C$ mà thứ nguyên không cho được. Các phương trình ở @sec:falls-and-throws cho $C = \sqrt{2}$. [Phân tích thứ nguyên]{.idx} cho dạng của một định luật và cho biết khối lượng không thể có mặt, nhưng nó không cho con số.
 
-Kết quả đó cũng nói rằng trong chân không, một cái búa và một chiếc lông chim rơi cùng nhau. Năm 1971, phi hành gia David Scott làm thí nghiệm này trên Mặt Trăng, nơi không có không khí, trong chuyến Apollo 15. Ông thả một cái búa và một chiếc lông chim ưng từ cùng một độ cao, và chúng chạm đất cùng một lúc. Trên Mặt Trăng $g$ vào khoảng $\qty{1.62}{m/s^2}$, nên rơi \qty{1.6}{m} mất $\sqrt{2 \times 1{,}6/1{,}62}\ \mathrm{s} = \qty{1.4}{s}$. Trên Trái Đất, cùng quãng rơi đó mất \qty{0.57}{s}. @fig:fall-time-vs-height vẽ $t = \sqrt{2h/g}$ cho Trái Đất và cho Mặt Trăng.
+Kết quả đó cũng nói rằng trong chân không, một cái búa và một chiếc lông chim rơi cùng nhau. Năm 1971, phi hành gia David Scott làm thí nghiệm này trên Mặt Trăng, nơi không có không khí, trong chuyến [Apollo 15]{.idx}. Ông thả một cái búa và một chiếc lông chim ưng từ cùng một độ cao, và chúng chạm đất cùng một lúc. Trên Mặt Trăng $g$ vào khoảng $\qty{1.62}{m/s^2}$, nên rơi \qty{1.6}{m} mất $\sqrt{2 \times 1{,}6/1{,}62}\ \mathrm{s} = \qty{1.4}{s}$. Trên Trái Đất, cùng quãng rơi đó mất \qty{0.57}{s}. @fig:fall-time-vs-height vẽ $t = \sqrt{2h/g}$ cho Trái Đất và cho Mặt Trăng.
 
 ::: figure fig:fall-time-vs-height {fig=m1-01-fall-time-vs-height width=0.8}
 Thời gian rơi từ trạng thái nghỉ theo độ cao, $t = \sqrt{2h/g}$, trên Trái Đất và trên Mặt Trăng. Các điểm là năm thời gian trung bình ở @sec:measuring-g. Độ cao gấp bốn lần thì thời gian gấp đôi. Thời gian không phụ thuộc vào khối lượng, nên một đường cong dùng được cho mọi vật trên mỗi thiên thể.
@@ -93,7 +93,7 @@ $$ \frac{\delta g}{g} = \sqrt{\left( \frac{\delta H}{H} \right)^2 + \left( 2\,\f
 Giá trị $g = 2H/t^2$ từ mỗi độ cao trong bảng, cùng độ bất định của nó. Đường nằm ngang là giá trị $g$ tại phòng thí nghiệm, $\qty{9.784}{m/s^2}$. Cả năm điểm đều nằm phía trên đường đó, và điểm cao nhất ứng với lần rơi ngắn nhất.
 :::
 
-Bây giờ hãy so sánh với giá trị tại chỗ. Phòng thí nghiệm ở Thái Lan, tại vĩ độ 16 độ và độ cao \qty{176}{m}, nơi công thức của @moritz2000 cho $g = \qty{9.784}{m/s^2}$. Cả năm giá trị đều quá cao, và hai giá trị tốt nhất cao hơn quá 10 lần độ bất định của chúng. Sai số ngẫu nhiên không gây ra điều đó. Các điểm cho thấy một quy luật: lần rơi ngắn nhất cho giá trị cao nhất, và hai lần rơi dài nhất cho các giá trị phù hợp với nhau. Đây là dấu hiệu của một [sai số hệ thống]{.idx}, một sai số như nhau ở mọi lần thả. Giả sử mỗi thời gian đo được đều ngắn đi cùng vài mili giây, hoặc mỗi độ cao đều dài thêm cùng vài xentimét. Khi đó sai số lớn nhất ở lần rơi ngắn nhất, như trên hình.
+Bây giờ hãy so sánh với giá trị tại chỗ. Phòng thí nghiệm ở Thái Lan, tại vĩ độ 16 độ và độ cao \qty{176}{m}, nơi công thức của @moritz2000 cho $g = \qty{9.784}{m/s^2}$. Cả năm giá trị đều quá cao, và hai giá trị tốt nhất cao hơn quá 10 lần độ bất định của chúng. [Sai số ngẫu nhiên]{.idx key="sai số ngẫu nhiên"} không gây ra điều đó. Các điểm cho thấy một quy luật: lần rơi ngắn nhất cho giá trị cao nhất, và hai lần rơi dài nhất cho các giá trị phù hợp với nhau. Đây là dấu hiệu của một [sai số hệ thống]{.idx}, một sai số như nhau ở mọi lần thả. Giả sử mỗi thời gian đo được đều ngắn đi cùng vài mili giây, hoặc mỗi độ cao đều dài thêm cùng vài xentimét. Khi đó sai số lớn nhất ở lần rơi ngắn nhất, như trên hình.
 
 Một cách phân tích tốt hơn để số liệu tự tìm ra sai số như vậy. Viết $H = \tfrac12 g t^2 + H_0$, trong đó hằng số $H_0$ chứa một sai số của độ cao như nhau ở mọi lần thả, chẳng hạn một độ cao đo từ một điểm sai. Khi đó $H$ là một đường thẳng theo $t^2$, với độ dốc $\tfrac12 g$. Một sai số không đổi làm dịch đường thẳng nhưng không thay đổi độ dốc của nó. Khớp bình phương tối thiểu năm điểm, mỗi điểm có cùng trọng số, cho
 $$ g = 9.81 \pm 0.37\ \mathrm{m/s^2}, \qquad H_0 = 5.0 \pm 3.8\ \mathrm{cm}. $$

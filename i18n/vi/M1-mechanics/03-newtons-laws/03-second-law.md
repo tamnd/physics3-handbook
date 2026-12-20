@@ -1,7 +1,7 @@
 ---
 title: Định luật 2
 source: content/M1-mechanics/03-newtons-laws/03-second-law.md
-source_hash: "a7c0a6b3"
+source_hash: "bfea0208"
 translator: agent:m1ch03
 reviewed_by: ""
 ---
@@ -74,7 +74,7 @@ Cái cân trong một thang máy đang đi lên nhanh dần. (a) Người, cái 
 
 Gia tốc là đạo hàm cấp hai của vị trí. Với một vật chuyển động dọc trục $x$, định luật 2 là
 $$ m\frac{\mathrm{d}^2x}{\mathrm{d}t^2} = F(t, x, v), \qquad v = \frac{\mathrm{d}x}{\mathrm{d}t}, $$ {#eq:equation-of-motion}
-trong đó $F$ là hợp lực. Lực có thể phụ thuộc vào thời gian (một cú đẩy yếu dần), vào vị trí (một lò xo) và vào vận tốc (lực cản của không khí). @eq:equation-of-motion là một phương trình vi phân cấp hai cho $x(t)$, gọi là phương trình chuyển động. Muốn giải nó cần thêm hai số: vị trí $x_0$ và vận tốc $v_0$ tại một thời điểm $t_0$. Với các lực trong tập này, mỗi cặp $(x_0, v_0)$ cho một và chỉ một chuyển động (math3:N1, Chương 17). Đó là ý nghĩa của việc cơ học Newton dự đoán: biết các lực và trạng thái lúc này, bạn biết chuyển động ở mọi thời điểm sau đó. Mục 3.6 giải phương trình này cho từng loại lực. @fig:initial-state cho thấy ba chuyển động dưới tác dụng của cùng một lực, trọng lượng của một quả bóng, từ cùng một $x_0$. Chỉ $v_0$ khác nhau, và ba chuyển động khác nhau.
+trong đó $F$ là hợp lực. Lực có thể phụ thuộc vào thời gian (một cú đẩy yếu dần), vào vị trí (một lò xo) và vào vận tốc (lực cản của không khí). @eq:equation-of-motion là một [phương trình vi phân]{.idx} cấp hai cho $x(t)$, gọi là [phương trình chuyển động]{.idx}. Muốn giải nó cần thêm hai số: vị trí $x_0$ và vận tốc $v_0$ tại một thời điểm $t_0$. Với các lực trong tập này, mỗi cặp $(x_0, v_0)$ cho một và chỉ một chuyển động (math3:N1, Chương 17). Đó là ý nghĩa của việc cơ học Newton dự đoán: biết các lực và trạng thái lúc này, bạn biết chuyển động ở mọi thời điểm sau đó. Mục 3.6 giải phương trình này cho từng loại lực. @fig:initial-state cho thấy ba chuyển động dưới tác dụng của cùng một lực, trọng lượng của một quả bóng, từ cùng một $x_0$. Chỉ $v_0$ khác nhau, và ba chuyển động khác nhau.
 
 ::: figure fig:initial-state {fig=m1-03-initial-state width=0.9}
 Độ cao $x$ của một quả bóng theo thời gian trong ba lần ném lên từ $x_0 = \qty{1.5}{m}$, với $v_0 = 0$, 4 và \qty{8}{m/s}, và $g = \const{g}$. Các đường nét đứt là các tiếp tuyến tại $t = 0$: hệ số góc của chúng là ba giá trị của $v_0$. Các quả bóng chạm đất sau \qty{0.55}{s}, \qty{1.09}{s} và \qty{1.80}{s}. Quả nhanh nhất lên tới \qty{4.76}{m}.
@@ -105,7 +105,7 @@ Phép thử định luật là một loạt phép đo $a$ theo $F$ với một k
 Định luật không còn đúng ở hai nơi, và cả hai đều nằm ngoài tập này.
 
 - **Tốc độ gần tốc độ ánh sáng.** Động lượng của một vật là $\gamma m\mathbf{v}$ với $\gamma = 1/\sqrt{1 - v^2/c^2}$, và lực là tốc độ biến đổi của động lượng này. Ở một phần mười tốc độ ánh sáng, $\gamma = 1{,}005$. Khi đó $m\mathbf{a}$ lệch khỏi lực 0,5 phần trăm với lực vuông góc với chuyển động và 1,5 phần trăm với lực dọc theo chuyển động, như @fig:relativity-error cho thấy. Với một ô tô chạy \qty{30}{m/s}, sai số khoảng 1 phần $10^{14}$. Nhóm tập R nghiên cứu các vật chuyển động nhanh.
-- **Nguyên tử.** Một êlectron trong nguyên tử không có quỹ đạo $x(t)$ nào để ta đặt vào @eq:equation-of-motion. Chuyển động của nó tuân theo cơ học lượng tử (tập Q1). Với một vật lớn, độ trải của vị trí lượng tử rất nhỏ, và vị trí trung bình tuân theo định luật Newton với độ chính xác cao (tập Q1).
+- **Nguyên tử.** Một êlectron trong nguyên tử không có quỹ đạo $x(t)$ nào để ta đặt vào @eq:equation-of-motion. Chuyển động của nó tuân theo [cơ học lượng tử]{.idx} (tập Q1). Với một vật lớn, độ trải của vị trí lượng tử rất nhỏ, và vị trí trung bình tuân theo định luật Newton với độ chính xác cao (tập Q1).
 
 ::: figure fig:relativity-error {fig=m1-03-relativity-error width=0.9 alt="Log-log plot of the relative error of F equals m a against the speed as a fraction of the speed of light, from ten to the minus eight to 0.9. Two straight lines rise with slope 2 and bend up near the speed of light. Marks show a car, a satellite in low orbit and the Earth on its orbit."}
 Sai số tương đối của $\mathbf{F}_\text{net} = m\mathbf{a}$ theo tốc độ $v/c$. Với lực vuông góc với chuyển động, sai số là $\gamma - 1$, và với lực dọc theo chuyển động, sai số là $\gamma^3 - 1$. Ở tốc độ thấp, cả hai tăng theo $v^2/c^2$. Một ô tô chạy \qty{30}{m/s}, một vệ tinh bay \qty{7.7}{km/s} và Trái Đất trên quỹ đạo với \qty{30}{km/s} đều ở rất xa dưới sai số của mọi phép đo trong tập này.

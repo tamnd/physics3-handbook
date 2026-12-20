@@ -10,7 +10,7 @@ In Newtonian mechanics the momentum of a body is $m\mathbf{v}$, and a steady for
 
 $$ \mathbf{p} = \gamma m\mathbf{v}, \qquad \gamma = \frac{1}{\sqrt{1 - v^2/c^2}}. $$ {#eq:lorentz-factor}
 
-The Lorentz factor $\gamma$ is 1 at rest and grows without bound as $v$ comes near $c$. So no body with mass reaches $c$. For a slow body, $\gamma - 1$ is about $v^2/2c^2$, and Newton's momentum is a good approximation.
+The [Lorentz factor]{.idx} $\gamma$ is 1 at rest and grows without bound as $v$ comes near $c$. So no body with mass reaches $c$. For a slow body, $\gamma - 1$ is about $v^2/2c^2$, and Newton's momentum is a good approximation.
 
 ::: example ex:momentum-correction (The correction to the momentum of a car and of an electron)
 Find $\gamma - 1$, the part by which the momentum of relativity is larger than $m v$, for a car at $v = \qty{30}{m/s}$ and for an electron at $v = 0.1c$.
@@ -32,7 +32,7 @@ The speed of an electron against its kinetic energy $K$, on a log scale from 1 k
 
 ## Clocks in orbit {#sec:gps-clocks}
 
-The satellites of the Global Positioning System carry atomic clocks. A receiver finds its position from the times at which the signals of four or more satellites arrive. An error of 1 ns in a time is an error of 30 cm in a distance, because light moves 30 cm in 1 ns. Newtonian mechanics has one time for all clocks. Relativity has two corrections to it.
+The satellites of the [Global Positioning System]{.idx} carry [atomic clocks]{.idx key="atomic clock"}. A receiver finds its position from the times at which the signals of four or more satellites arrive. An error of 1 ns in a time is an error of 30 cm in a distance, because light moves 30 cm in 1 ns. Newtonian mechanics has one time for all clocks. Relativity has two corrections to it.
 
 A clock that moves at the speed $v$ runs slow by the part $v^2/2c^2$ (Volume R1). A clock that is higher in the gravity of the Earth runs fast (Volume R2). Take a clock at the distance $r$ from the centre and a clock on the ground at the distance $R$. The higher clock gains the part $(GM_E/c^2)(1/R - 1/r)$. The two parts are
 
@@ -62,7 +62,7 @@ The daily gain of a GPS clock over a clock on the ground, in microseconds. The s
 
 ## The perihelion of Mercury {#sec:mercury}
 
-By Chapter 12, a planet that only the Sun pulls moves on an ellipse that does not turn. The other planets pull too, so the ellipse of each planet turns slowly. The point of the orbit nearest to the Sun, the perihelion, moves around the Sun. For Mercury, the measured turn is about 575 arcseconds a century relative to the stars. Newtonian gravity with the pulls of the other planets gives about 532. In 1859 Urbain Le Verrier found that the difference could not be explained. Today it is 43 arcseconds a century.
+By Chapter 12, a planet that only the Sun pulls moves on an ellipse that does not turn. The other planets pull too, so the ellipse of each planet turns slowly. The point of the orbit nearest to the Sun, the perihelion, moves around the Sun. For [Mercury]{.idx key="Mercury!perihelion of"}, the measured turn is about 575 arcseconds a century relative to the stars. Newtonian gravity with the pulls of the other planets gives about 532. In 1859 [Urbain Le Verrier]{.idx key="Le Verrier, Urbain"} found that the difference could not be explained. Today it is 43 arcseconds a century.
 
 General relativity (Volume R2) explains it. The orbit turns in each revolution by the angle
 
@@ -84,7 +84,7 @@ Quantum mechanics (Volume Q1) gives each body a wavelength $h/(m v)$, with $h$ t
 
 ## What Newtonian mechanics gets right {#sec:newton-domain}
 
-Newtonian mechanics is not wrong. It is the limit of relativity when $v/c$ and $GM/(rc^2)$ are small, and the limit of quantum mechanics when the wavelength $h/(mv)$ is small next to the size of the motion. In that domain its errors are as small as these numbers. @fig:newton-domain-map shows the domain on a map of speed against size.
+Newtonian mechanics is not wrong. It is the limit of relativity when $v/c$ and $GM/(rc^2)$ are small, and the limit of [quantum mechanics]{.idx} when the wavelength $h/(mv)$ is small next to the size of the motion. In that domain its errors are as small as these numbers. @fig:newton-domain-map shows the domain on a map of speed against size.
 
 | Case | Small number | Size |
 | --- | --- | --- |

@@ -16,7 +16,7 @@ For a body whose mass is spread out, the sum becomes an integral over the body, 
 Lean defines the centre of mass of a finite number of particles as $\frac{1}{M}\sum_i m_i\mathbf{r}_i$, as in @eq:centre-of-mass. The integral for a body whose mass is spread out is not in Lean.
 :::
 
-The centre of mass is a weighted average of the positions, with the masses as weights. Each component is an average of its own: $X = \sum_i m_i x_i / M$, and the same for $Y$ and $Z$. For two particles on the $x$ axis,
+The centre of mass is a [weighted average]{.idx} of the positions, with the masses as weights. Each component is an average of its own: $X = \sum_i m_i x_i / M$, and the same for $Y$ and $Z$. For two particles on the $x$ axis,
 $$ X = \frac{m_1 x_1 + m_2 x_2}{m_1 + m_2}. $$
 The point $X$ lies between $x_1$ and $x_2$. Its distances from the two particles are in the inverse ratio of the masses, $(X - x_1)/(x_2 - X) = m_2/m_1$, so it lies nearer the heavier one. In @fig:cm-two-masses, $m_2 = 3m_1$, and $X$ is three quarters of the way from $x_1$ to $x_2$.
 
@@ -32,7 +32,7 @@ With the numbers, $X = 0.0123 \times \qty{384400}{km}/1.0123 = \qty{4671}{km}$. 
 
 ## Bodies with mass spread out
 
-For a rod, a plate or a solid, we cut the body into small pieces of mass $\mathrm{d}m$ and add their positions with an integral. A rod along the $x$ axis has a mass per unit length $\lambda(x)$, so a piece of length $\mathrm{d}x$ has the mass $\mathrm{d}m = \lambda\,\mathrm{d}x$. A flat plate has a mass per unit area $\sigma$, and $\mathrm{d}m = \sigma\,\mathrm{d}A$.
+For a rod, a plate or a solid, we cut the body into small pieces of mass $\mathrm{d}m$ and add their positions with an integral. A rod along the $x$ axis has a [mass per unit length]{.idx} $\lambda(x)$, so a piece of length $\mathrm{d}x$ has the mass $\mathrm{d}m = \lambda\,\mathrm{d}x$. A flat plate has a mass per unit area $\sigma$, and $\mathrm{d}m = \sigma\,\mathrm{d}A$.
 
 ::: example ex:rod-cm (A rod that grows heavier)
 A rod of length $L$ has the mass per unit length $\lambda(x) = \lambda_0(1 + x/L)$, from $\lambda_0$ at one end to $2\lambda_0$ at the other, as in @fig:cm-rod-density. Its mass is
@@ -48,14 +48,14 @@ Top: the mass per unit length $\lambda$ of the rod grows from $\lambda_0$ to $2\
 
 A flat triangle of uniform $\sigma$ shows how to choose the pieces. Put its base of length $b$ on the $x$ axis and its top at the height $h$, as in @fig:cm-triangle. Cut it into thin strips parallel to the base. The strip at height $y$ has the width $b(1 - y/h)$ and the thickness $\mathrm{d}y$, so all its mass is at the height $y$, and
 $$ Y = \frac{\int_0^h y\,\sigma b(1 - y/h)\,\mathrm{d}y}{\int_0^h \sigma b(1 - y/h)\,\mathrm{d}y} = \frac{b h^2/6}{b h/2} = \frac{h}{3}. $$
-The centre of mass lies at one third of the height. The same argument with any side as the base puts it at one third of each height. It is the point where the three medians meet, because each median cuts every strip parallel to its side at the middle of the strip.
+The centre of mass lies at one third of the height. The same argument with any side as the base puts it at one third of each height. It is the point where the three [medians]{.idx key="median of a triangle"} meet, because each median cuts every strip parallel to its side at the middle of the strip.
 
 ::: figure fig:cm-triangle {fig=m1-05-cm-triangle width=1}
 A triangle cut into strips parallel to its base. Each strip has its mass at one height, so one integral over $y$ gives $Y = h/3$. The dashed lines are the medians; they meet at the centre of mass.
 :::
 
 ::: example ex:half-disc-cm (A half disc)
-A half disc of radius $R$ and uniform $\sigma$ lies above the $x$ axis. By symmetry $X = 0$. For $Y$ we use polar coordinates (math3:N2, Chapter 11): a small piece has the area $\mathrm{d}A = r\,\mathrm{d}r\,\mathrm{d}\theta$ and the height $y = r\sin\theta$, as in @fig:cm-half-disc. The mass is $M = \sigma\pi R^2/2$, and
+A [half disc]{.idx key="centre of mass!of a half disc"} of radius $R$ and uniform $\sigma$ lies above the $x$ axis. By symmetry $X = 0$. For $Y$ we use polar coordinates (math3:N2, Chapter 11): a small piece has the area $\mathrm{d}A = r\,\mathrm{d}r\,\mathrm{d}\theta$ and the height $y = r\sin\theta$, as in @fig:cm-half-disc. The mass is $M = \sigma\pi R^2/2$, and
 $$ \int y\,\mathrm{d}m = \sigma\int_0^\pi\int_0^R r\sin\theta\; r\,\mathrm{d}r\,\mathrm{d}\theta = \sigma\,\frac{R^3}{3}\int_0^\pi \sin\theta\,\mathrm{d}\theta = \frac{2}{3}\sigma R^3. $$
 So $Y = \frac{2}{3}\sigma R^3 \big/ \frac{1}{2}\sigma\pi R^2 = \frac{4R}{3\pi} \approx 0.424R$. The point is lower than $R/2$, because the half disc has more mass near its flat edge.
 :::
@@ -88,14 +88,14 @@ Lean checks the statement for a finite number of particles with the total mass $
 
 The internal forces can be as large and as complicated as they like: they do not move the centre of mass. The person on the skateboard of @fig:skater-throws-ball cannot move the centre of mass of the person and the ball by a throw. Once a diver leaves the board, no twist or tuck changes the parabola of the diver's centre of mass. Only the external forces, here gravity and a little air drag, decide it.
 
-A high jumper uses this. After take-off, the centre of mass follows a parabola that the jumper can no longer change. In the flop, the jumper arches the back over the bar, so that the head and the legs hang down on both sides. @fig:high-jumper-cm models the body as a uniform band bent into an arc of radius $\qty{0.5}{m}$ that turns through $170^\circ$. A uniform arc of radius $r$ and half angle $\alpha$ has its centre of mass on its axis at the distance $r\sin\alpha/\alpha$ from the centre of the arc (@exr:arc-cm asks for the proof). With $\alpha = 85^\circ$, the centre of mass lies $\qty{0.5}{m} - \qty{0.336}{m} = \qty{16.4}{cm}$ below the top of the arc. When the top of the arc passes $\qty{10}{cm}$ above the bar, the centre of mass is $\qty{6.4}{cm}$ below the bar, while each part of the body passes over the bar in turn. The jumper clears a bar higher than the top of the parabola.
+A [high jumper]{.idx} uses this. After take-off, the centre of mass follows a parabola that the jumper can no longer change. In the flop, the jumper arches the back over the bar, so that the head and the legs hang down on both sides. @fig:high-jumper-cm models the body as a uniform band bent into an arc of radius $\qty{0.5}{m}$ that turns through $170^\circ$. A uniform arc of radius $r$ and half angle $\alpha$ has its centre of mass on its axis at the distance $r\sin\alpha/\alpha$ from the centre of the arc (@exr:arc-cm asks for the proof). With $\alpha = 85^\circ$, the centre of mass lies $\qty{0.5}{m} - \qty{0.336}{m} = \qty{16.4}{cm}$ below the top of the arc. When the top of the arc passes $\qty{10}{cm}$ above the bar, the centre of mass is $\qty{6.4}{cm}$ below the bar, while each part of the body passes over the bar in turn. The jumper clears a bar higher than the top of the parabola.
 
 ::: figure fig:high-jumper-cm {fig=m1-05-high-jumper-cm width=1}
 A model of a high jumper in a flop over a bar at $\qty{2.0}{m}$: the body as a band bent around the bar, seen from the side, with the bar end on. Every part of the body passes over the bar, but the centre of mass passes $\qty{6.4}{cm}$ below it, on the dashed parabola.
 :::
 
 ::: example ex:shell-burst (A shell that bursts)
-A firework shell leaves the ground at $\qty{40}{m/s}$, $60^\circ$ above the horizontal. At the top of its path it bursts into two halves of equal mass. One half stops and falls straight down. Where does the other half land? Leave out the air.
+A [firework shell]{.idx} leaves the ground at $\qty{40}{m/s}$, $60^\circ$ above the horizontal. At the top of its path it bursts into two halves of equal mass. One half stops and falls straight down. Where does the other half land? Leave out the air.
 
 <!-- phb:allow N001,N002 g has the value 9.81 m/s^2 of the book; the x of the landing point of the centre of mass is a new value of x, after the x of the top of the path -->
 The components of the launch velocity are $v_x = \qty{20.0}{m/s}$ and $v_y = \qty{34.6}{m/s}$. The shell reaches the top at $t = v_y/g = \qty{3.53}{s}$, at $x = v_x t = \qty{70.6}{m}$ and the height $\qty{61.2}{m}$. Without the burst it would land at $R = 2v_x t = \qty{141}{m}$. The forces of the burst are internal, so by @der:cm-motion the centre of mass goes on along the same parabola and lands at $x = \qty{141}{m}$. Both halves start from the top with no vertical velocity, so they reach the ground at the same time as the centre of mass. The first half lands at $x = \qty{70.6}{m}$, and the centre of mass is midway between the halves, so the second half lands at $2(\qty{141.2}{m}) - \qty{70.6}{m} = \qty{212}{m}$. The momentum gives the same result: at the top the total momentum is $M v_x$, all of it in the second half, of mass $M/2$, which then moves at $2v_x = \qty{40}{m/s}$.

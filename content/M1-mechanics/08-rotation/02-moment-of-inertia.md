@@ -49,7 +49,7 @@ A real body is not a set of points. Its mass is spread over its volume. Cut it i
 $$ I = \int r^2\,\mathrm{d}m . $$ {#eq:moment-of-inertia-integral}
 To find the integral, we choose pieces in which all the mass is at the same distance from the axis, or nearly so. For a uniform body, the mass of a piece is the density times its length, area or volume. The symmetry of the body then tells us how to cut it.
 
-**A thin rod about its centre.** A uniform rod has the mass $M$ and the length $L$, and the axis passes through its centre at right angles to the rod. Put the $x$ axis along the rod, with $x = 0$ at the centre, as in @fig:i-rod-strips. A piece of length $\mathrm{d}x$ has the mass $\mathrm{d}m = (M/L)\,\mathrm{d}x$, and it is at the distance $|x|$ from the axis. So
+**A thin rod about its centre.** A [uniform rod]{.idx key="moment of inertia!of a thin rod"} has the mass $M$ and the length $L$, and the axis passes through its centre at right angles to the rod. Put the $x$ axis along the rod, with $x = 0$ at the centre, as in @fig:i-rod-strips. A piece of length $\mathrm{d}x$ has the mass $\mathrm{d}m = (M/L)\,\mathrm{d}x$, and it is at the distance $|x|$ from the axis. So
 <!-- phb:allow U004 the limits of the integral are lengths, not exponents -->
 $$ I = \int_{-L/2}^{L/2} x^2\,\frac{M}{L}\,\mathrm{d}x = \frac{M}{L}\left[\frac{x^3}{3}\right]_{-L/2}^{L/2} = \frac{1}{12}ML^2 . $$ {#eq:i-rod-centre}
 
@@ -57,10 +57,10 @@ $$ I = \int_{-L/2}^{L/2} x^2\,\frac{M}{L}\,\mathrm{d}x = \frac{M}{L}\left[\frac{
 A thin rod of length $L$ with its axis through the centre. The piece of length $\mathrm{d}x$ at the distance $x$ from the axis has the mass $(M/L)\,\mathrm{d}x$.
 :::
 
-**A thin ring about its axis.** All the mass of a thin ring of radius $R$ is at the distance $R$ from its axis. So $I = \int R^2\,\mathrm{d}m = R^2\int\mathrm{d}m = MR^2$. The same holds for a thin pipe about its axis: the length along the axis does not change the distances.
+**A thin ring about its axis.** All the mass of a [thin ring]{.idx key="moment of inertia!of a thin ring"} of radius $R$ is at the distance $R$ from its axis. So $I = \int R^2\,\mathrm{d}m = R^2\int\mathrm{d}m = MR^2$. The same holds for a thin pipe about its axis: the length along the axis does not change the distances.
 
 ::: example ex:disc-inertia (The moment of inertia of a disc)
-Find the moment of inertia of a uniform disc of mass $M$ and radius $R$ about the axis through its centre at right angles to the disc.
+Find the moment of inertia of a [uniform disc]{.idx key="moment of inertia!of a disc"} of mass $M$ and radius $R$ about the axis through its centre at right angles to the disc.
 
 *Solution.* Cut the disc into thin rings, as in @fig:i-disc-rings. All the mass of the ring of radius $r$ and width $\mathrm{d}r$ is at the distance $r$ from the axis.
 
@@ -74,7 +74,7 @@ $$ I = \int_0^R r^2\,\sigma\,2\pi r\,\mathrm{d}r = 2\pi\sigma\,\frac{R^4}{4} = \
 A disc of radius $R$ cut into thin rings. All the mass of the ring of radius $r$ and width $\mathrm{d}r$ is at the distance $r$ from the axis.
 :::
 
-**A thin spherical shell about a diameter.** A thin shell of mass $M$ and radius $R$ has its centre at the origin, as in @fig:i-sphere-shells (a). A piece $\mathrm{d}m$ at the point $(x, y, z)$ is at the distance $\sqrt{x^2 + y^2}$ from the $z$ axis, so $I_z = \int(x^2 + y^2)\,\mathrm{d}m$. In the same way, $I_x = \int(y^2 + z^2)\,\mathrm{d}m$ and $I_y = \int(x^2 + z^2)\,\mathrm{d}m$. The shell looks the same about each axis, so the three are equal. Add them:
+**A thin spherical shell about a diameter.** A [thin shell]{.idx key="moment of inertia!of a spherical shell"} of mass $M$ and radius $R$ has its centre at the origin, as in @fig:i-sphere-shells (a). A piece $\mathrm{d}m$ at the point $(x, y, z)$ is at the distance $\sqrt{x^2 + y^2}$ from the $z$ axis, so $I_z = \int(x^2 + y^2)\,\mathrm{d}m$. In the same way, $I_x = \int(y^2 + z^2)\,\mathrm{d}m$ and $I_y = \int(x^2 + z^2)\,\mathrm{d}m$. The shell looks the same about each axis, so the three are equal. Add them:
 $$ 3I = \int 2(x^2 + y^2 + z^2)\,\mathrm{d}m = 2R^2\int\mathrm{d}m = 2MR^2 , $$
 because each piece of the shell is at the distance $R$ from the centre. So $I = \tfrac23 MR^2$ for a thin shell about any diameter.
 
@@ -83,7 +83,7 @@ because each piece of the shell is at the distance $R$ from the centre. So $I = 
 :::
 
 ::: derivation der:ball-inertia (The moment of inertia of a solid ball)
-A uniform ball has the mass $M$, the radius $R$ and the density $\rho_m = M/(\tfrac43\pi R^3)$. Cut it into thin shells, as in @fig:i-sphere-shells (b). The shell of radius $r$ and thickness $\mathrm{d}r$ has the mass $\mathrm{d}m = \rho_m\,4\pi r^2\,\mathrm{d}r$. By the result for a thin shell, it adds $\tfrac23 r^2\,\mathrm{d}m$ to the moment of inertia about a diameter. So
+A [uniform ball]{.idx key="moment of inertia!of a solid ball"} has the mass $M$, the radius $R$ and the density $\rho_m = M/(\tfrac43\pi R^3)$. Cut it into thin shells, as in @fig:i-sphere-shells (b). The shell of radius $r$ and thickness $\mathrm{d}r$ has the mass $\mathrm{d}m = \rho_m\,4\pi r^2\,\mathrm{d}r$. By the result for a thin shell, it adds $\tfrac23 r^2\,\mathrm{d}m$ to the moment of inertia about a diameter. So
 $$ I = \int_0^R \tfrac23 r^2\,\rho_m\,4\pi r^2\,\mathrm{d}r = \frac{8\pi\rho_m}{3}\,\frac{R^5}{5} . $$
 Put in $\rho_m$:
 $$ I = \frac{8\pi}{15}\,\frac{3M}{4\pi R^3}\,R^5 = \frac25 MR^2 . $$ {#eq:i-ball}
@@ -114,7 +114,7 @@ For a disc, $k = \sqrt{1/2}\,R = 0.71R$: a ring of radius $0.71R$ with the mass 
 (a) A disc of radius $R$ and a thin ring of radius $k = 0.71R$ with the same mass and the same moment of inertia. (b) The ratio $k/R$ for five bodies. The Earth has the lowest value, because its mass is concentrated toward its centre.
 :::
 
-The Earth is a good test. If it had the same density everywhere, its moment of inertia about its axis would be $0.4MR^2$. But the iron core is much denser than the rock of the mantle. The model PREM of the inner Earth [@dziewonski1981] gives the density at each depth. The integral of @der:ball-inertia with this density gives $I = 0.331MR^2$, or $k = 0.575R$. Astronomers find nearly the same value from the flattening of the Earth and the slow precession of its axis, a subject of Chapter 9. So the moment of inertia tells us about the inside of the Earth, where no one can go.
+The [Earth]{.idx key="moment of inertia!of the Earth"} is a good test. If it had the same density everywhere, its moment of inertia about its axis would be $0.4MR^2$. But the iron core is much denser than the rock of the mantle. The model PREM of the inner Earth [@dziewonski1981] gives the density at each depth. The integral of @der:ball-inertia with this density gives $I = 0.331MR^2$, or $k = 0.575R$. Astronomers find nearly the same value from the flattening of the Earth and the slow precession of its axis, a subject of Chapter 9. So the moment of inertia tells us about the inside of the Earth, where no one can go.
 
 ::: check chk:moment-of-inertia
 1. Two small balls of $\qty{0.50}{kg}$ each sit at the ends of a light rod $\qty{0.60}{m}$ long. Find $I$ about an axis through the centre of the rod at right angles to it.

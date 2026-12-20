@@ -1,12 +1,12 @@
 ---
 title: Va chạm trong hai chiều
 source: content/M1-mechanics/07-collisions/04-collisions-in-2d.md
-source_hash: "ec4a489f"
+source_hash: "4c7606c2"
 translator: agent:m1ch07
 reviewed_by: ""
 ---
 
-Trên một bàn bi-a, trên một bàn đệm khí hay trong một chất khí, các vật không chuyển động trên một đường thẳng. Một quả bóng đập vào một quả khác hơi lệch tâm sẽ đẩy quả kia đi theo một góc và chính nó cũng rẽ hướng. Mục này mở rộng các quy luật trên đường thẳng ra mặt phẳng. Động lượng cho hai phương trình thay cho một, và hệ quy chiếu khối tâm cho một hình ảnh đơn giản của mỗi va chạm đàn hồi. Với những điều này, câu hỏi Dự đoán ở đầu chương có một câu trả lời ngắn.
+Trên một [bàn bi-a]{.idx}, trên một [bàn đệm khí]{.idx} hay trong một chất khí, các vật không chuyển động trên một đường thẳng. Một quả bóng đập vào một quả khác hơi lệch tâm sẽ đẩy quả kia đi theo một góc và chính nó cũng rẽ hướng. Mục này [mở rộng các quy luật trên đường thẳng ra mặt phẳng]{.idx key="va chạm!hai chiều"}. Động lượng cho hai phương trình thay cho một, và hệ quy chiếu khối tâm cho một hình ảnh đơn giản của mỗi va chạm đàn hồi. Với những điều này, câu hỏi Dự đoán ở đầu chương có một câu trả lời ngắn.
 
 ## Động lượng trong mặt phẳng
 
@@ -51,7 +51,7 @@ Trong hệ quy chiếu khối tâm, một va chạm đàn hồi cũng đơn gi�
 
 Bây giờ quay lại hệ phòng thí nghiệm, với vật 1 đập vào vật 2 đang đứng yên với vận tốc $\mathbf{v}$. Khối tâm chuyển động với $\mathbf{v}_\mathrm{cm} = m_1\mathbf{v}/M$, trong đó $M = m_1 + m_2$. Trong hệ quy chiếu khối tâm, vật 1 đến với tốc độ $v - v_\mathrm{cm} = m_2 v/M$ và rời đi với cùng tốc độ đó, theo một hướng quay đi một góc $\theta'$. Vận tốc của nó trong phòng thí nghiệm sau va chạm là
 $$ \mathbf{v}_{1\mathrm{f}} = \mathbf{v}_\mathrm{cm} + \mathbf{v}_{1\mathrm{f}}' , \qquad \lvert\mathbf{v}_{1\mathrm{f}}'\rvert = \frac{m_2}{M}\,v . $$ {#eq:velocity-diagram}
-Đầu mút của $\mathbf{v}_{1\mathrm{f}}$ nằm trên một đường tròn bán kính $m_2 v/M$ quanh đầu mút của $\mathbf{v}_\mathrm{cm}$. Đây là giản đồ vận tốc của @fig:velocity-diagram-cm. Mỗi góc $\theta'$ cho một điểm trên đường tròn.
+Đầu mút của $\mathbf{v}_{1\mathrm{f}}$ nằm trên một đường tròn bán kính $m_2 v/M$ quanh đầu mút của $\mathbf{v}_\mathrm{cm}$. Đây là [giản đồ vận tốc]{.idx} của @fig:velocity-diagram-cm. Mỗi góc $\theta'$ cho một điểm trên đường tròn.
 
 ::: figure fig:velocity-diagram-cm {fig=m1-07-velocity-diagram-cm width=1 interactive=velocity-diagram-cm}
 Giản đồ vận tốc của một va chạm đàn hồi với vật 2 đứng yên. Mũi tên $\mathbf{v}_\mathrm{cm}$ kết thúc tại tâm C của một đường tròn bán kính $m_2 v/M$. Vật 1 rời va chạm với một vận tốc có đầu mút nằm trên đường tròn, ở góc $\theta'$ so với hướng ban đầu khi nhìn từ C. (a) $m_1 < m_2$: đường tròn bao quanh điểm gốc của các mũi tên, và vật 1 có thể tán xạ theo mọi góc. (b) $m_1 = m_2$: đường tròn đi qua điểm gốc. (c) $m_1 > m_2$: điểm gốc nằm ngoài đường tròn, và góc tán xạ $\theta_1$ không thể vượt quá $\theta_\text{max}$.
@@ -69,7 +69,7 @@ Ba trường hợp của @fig:velocity-diagram-cm khác nhau ở vị trí của
 $$ \sin\theta_\text{max} = \frac{m_2 v/M}{m_1 v/M} = \frac{m_2}{m_1} . $$ {#eq:max-scattering-angle}
 
 ::: example ex:alpha-electron (Một hạt alpha đập vào một electron)
-Một hạt alpha, có khối lượng $m_\alpha = \qty{6.645e-27}{kg}$, đập vào một electron đứng yên. Lực giữa chúng chỉ tác dụng khi chúng ở gần nhau, nên va chạm là đàn hồi. Electron có thể làm hạt alpha lệch đi một góc lớn nhất bằng bao nhiêu?
+Một [hạt alpha]{.idx}, có khối lượng $m_\alpha = \qty{6.645e-27}{kg}$, đập vào một electron đứng yên. Lực giữa chúng chỉ tác dụng khi chúng ở gần nhau, nên va chạm là đàn hồi. Electron có thể làm hạt alpha lệch đi một góc lớn nhất bằng bao nhiêu?
 
 *Ước lượng.* Hạt alpha nặng hơn electron vài nghìn lần, nên góc này cỡ vài phần mười nghìn radian.
 
@@ -77,12 +77,12 @@ Một hạt alpha, có khối lượng $m_\alpha = \qty{6.645e-27}{kg}$, đập 
 $$ \sin\theta_\text{max} = \frac{m_e}{m_\alpha} = 1.371 \times 10^{-4} , $$
 nên $\theta_\text{max} = \qty{1.371e-4}{rad}$, tức $0{,}0079^\circ$.
 
-*Kiểm tra.* Một quả bóng bowling đập vào một quả bóng bàn cũng không rẽ hướng. Năm 1909, Geiger và Marsden bắn các hạt alpha qua một lá vàng mỏng, và một vài hạt bật trở lại. Các electron không thể làm hạt alpha lệch quá $0{,}008^\circ$, nên trong nguyên tử có một thứ nặng hơn hạt alpha rất nhiều. Rutherford tìm ra nó năm 1911: hạt nhân nhỏ và nặng.
+*Kiểm tra.* Một quả bóng bowling đập vào một quả bóng bàn cũng không rẽ hướng. Năm 1909, [Geiger và Marsden]{.idx key="thí nghiệm Geiger và Marsden"} bắn các hạt alpha qua một lá vàng mỏng, và một vài hạt bật trở lại. Các electron không thể làm hạt alpha lệch quá $0{,}008^\circ$, nên trong nguyên tử có một thứ nặng hơn hạt alpha rất nhiều. Rutherford tìm ra nó năm 1911: hạt nhân nhỏ và nặng.
 :::
 
 ## Đĩa cứng và tham số va chạm
 
-Điều gì quyết định góc $\theta'$? Với hai đĩa cứng nhẵn, hay hai quả bóng nhẵn, đó là độ lệch của cú đập.
+Điều gì quyết định góc $\theta'$? Với hai [đĩa cứng]{.idx} nhẵn, hay hai quả bóng nhẵn, đó là độ lệch của cú đập.
 
 ::: definition def:impact-parameter (Tham số va chạm)
 **Tham số va chạm** $b$ của một va chạm là khoảng cách giữa đường thẳng mà vật 1 chuyển động trên đó trước va chạm và đường thẳng song song đi qua tâm của vật 2.

@@ -1,7 +1,7 @@
 ---
 title: "Thí nghiệm: điện thoại trên tấm ván nghiêng và tờ lọc cà phê rơi"
 source: content/M1-mechanics/04-everyday-forces/08-friction-and-drag-labs.md
-source_hash: "25aab682"
+source_hash: "6155fbb9"
 translator: agent:m1ch04
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ Hai bài thí nghiệm ở nhà kiểm tra các mô hình của chương này. T
 ::: lab lab:friction-tilt (Điện thoại trên tấm ván nghiêng) {kind=home kit=phone}
 *Mục tiêu.* Đo hệ số ma sát nghỉ $\mu_s$ của một chiếc điện thoại có vỏ trên một tấm ván, cùng với độ bất định của nó, từ góc mà điện thoại bắt đầu trượt. Sau đó đo hệ số ma sát trượt $\mu_k$ từ video quay cú trượt, và so sánh hai hệ số.
 
-*Dụng cụ.* Một điện thoại có vỏ, cài ứng dụng miễn phí phyphox. Một tấm ván cứng và nhẵn dài khoảng $\qty{60}{cm}$, chẳng hạn một tấm kệ, và một tấm dài hơn, khoảng $\qty{1}{m}$. Một chồng sách, một thước dây và băng dính giấy. Một cái gối hoặc một chiếc khăn gấp lại. Một điện thoại thứ hai quay được 60 khung hình mỗi giây.
+*Dụng cụ.* Một điện thoại có vỏ, cài ứng dụng miễn phí [phyphox]{.idx}. Một tấm ván cứng và nhẵn dài khoảng $\qty{60}{cm}$, chẳng hạn một tấm kệ, và một tấm dài hơn, khoảng $\qty{1}{m}$. Một chồng sách, một thước dây và băng dính giấy. Một cái gối hoặc một chiếc khăn gấp lại. Một điện thoại thứ hai quay được 60 khung hình mỗi giây.
 
 ::: safety
 Điện thoại trượt khỏi đầu dưới của tấm ván. Đặt một cái gối hoặc một chiếc khăn gấp lại sát đầu đó, để điện thoại dừng trên một vật mềm, và làm thí nghiệm phía trên giường hoặc thảm. Nâng tấm ván chậm bằng cả hai tay. Không dùng tấm ván bị cong hoặc có dằm.

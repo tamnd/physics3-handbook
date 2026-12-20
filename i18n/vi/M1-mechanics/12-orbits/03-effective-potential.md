@@ -1,7 +1,7 @@
 ---
 title: Thế năng hiệu dụng
 source: content/M1-mechanics/12-orbits/03-effective-potential.md
-source_hash: "3c83ceb3"
+source_hash: "a3948e0f"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -55,7 +55,7 @@ $$ r \le \frac{GMm}{-E}. $$ {#eq:bound-orbit}
 Một vật có năng lượng âm không bao giờ đi xa tâm hơn khoảng cách này.
 :::
 
-Với một quỹ đạo có $L \ne 0$, giới hạn trong @eq:bound-orbit không đạt được, vì số hạng hàng rào cộng thêm vào năng lượng. Nó đạt được khi $L = 0$: một vật rơi thẳng xuống từ trạng thái nghỉ tại $r$ có $E = -GMm/r$. @fig:radial-motion vẽ một quỹ đạo liên kết dưới dạng một chuyển động theo $r$: nó dao động giữa $r_p$ và $r_a$ một lần trong mỗi vòng quanh tâm, nhanh ở gần $r_p$ và chậm ở gần $r_a$.
+Với một quỹ đạo có $L \ne 0$, giới hạn trong @eq:bound-orbit không đạt được, vì số hạng hàng rào cộng thêm vào năng lượng. Nó đạt được khi $L = 0$: một vật rơi thẳng xuống từ trạng thái nghỉ tại $r$ có $E = -GMm/r$. @fig:radial-motion vẽ một [quỹ đạo liên kết]{.idx key="quỹ đạo!liên kết"} dưới dạng một chuyển động theo $r$: nó dao động giữa $r_p$ và $r_a$ một lần trong mỗi vòng quanh tâm, nhanh ở gần $r_p$ và chậm ở gần $r_a$.
 
 ::: figure fig:radial-motion {fig=m1-12-radial-motion width=0.9 alt="Two panels. Left: a graph of r against t, a wave that stays between two dashed lines r_p and r_a; its dips are sharp and its tops are broad. Right: an ellipse between two dashed circles centred on the attracting body, touching the inner circle at one point and the outer circle at the opposite point."}
 Một quỹ đạo liên kết với $e = 0{,}5$. (a) Khoảng cách $r$ theo thời gian $t$ trong hai chu kì $T$. Nó dao động giữa hai điểm quay lui $r_p$ và $r_a$, với những chỗ trũng nhọn tại $r_p$, nơi vật chuyển động nhanh, và những đỉnh rộng tại $r_a$. (b) Cũng quỹ đạo đó trong mặt phẳng. Nó nằm trong vành khăn giữa hai đường tròn bán kính $r_p$ và $r_a$, và chạm mỗi đường tròn một lần trong mỗi vòng.

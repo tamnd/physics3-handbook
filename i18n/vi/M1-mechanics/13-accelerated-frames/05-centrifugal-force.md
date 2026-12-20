@@ -1,7 +1,7 @@
 ---
 title: Lực quán tính li tâm trên Trái Đất
 source: content/M1-mechanics/13-accelerated-frames/05-centrifugal-force.md
-source_hash: 9880333f
+source_hash: "18637764"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
@@ -74,7 +74,7 @@ Hình dẹt và độ nghiêng của dây dọi là một hiệu ứng. Dây d�
 
 ## Nước trong một cái xô đang quay {#sec:bucket}
 
-Đặt một xô nước lên một bàn xoay và quay nó đều với tốc độ $\Omega$ quanh trục của nó. Sau một phút, nước quay cùng cái xô, và mặt nước trở thành một cái lòng chảo. Trong hệ quy chiếu của cái xô, nước đứng yên. @fig:bucket-paraboloid vẽ các lực tác dụng lên một phần nhỏ của nước ở mặt. Phần nước đó cách trục một khoảng $\rho$. Các lực là trọng lượng $m g$ hướng xuống, lực quán tính li tâm $m\Omega^2\rho$ hướng ra ngoài, và lực đẩy của phần nước xung quanh. Lực đẩy của một chất lỏng đứng yên vuông góc với mặt của nó. Vì thế mặt nước vuông góc với tổng của trọng lượng và lực quán tính li tâm, và độ dốc của nó là
+Đặt một [xô nước]{.idx key="xô nước quay"} lên một bàn xoay và quay nó đều với tốc độ $\Omega$ quanh trục của nó. Sau một phút, nước quay cùng cái xô, và mặt nước trở thành một cái lòng chảo. Trong hệ quy chiếu của cái xô, nước đứng yên. @fig:bucket-paraboloid vẽ các lực tác dụng lên một phần nhỏ của nước ở mặt. Phần nước đó cách trục một khoảng $\rho$. Các lực là trọng lượng $m g$ hướng xuống, lực quán tính li tâm $m\Omega^2\rho$ hướng ra ngoài, và lực đẩy của phần nước xung quanh. Lực đẩy của một chất lỏng đứng yên vuông góc với mặt của nó. Vì thế mặt nước vuông góc với tổng của trọng lượng và lực quán tính li tâm, và độ dốc của nó là
 
 $$ \frac{\mathrm{d}z}{\mathrm{d}\rho} = \frac{\Omega^2\rho}{g}. $$
 

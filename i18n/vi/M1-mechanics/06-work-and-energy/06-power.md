@@ -1,7 +1,7 @@
 ---
 title: Công suất
 source: content/M1-mechanics/06-work-and-energy/06-power.md
-source_hash: "4db0ae3f"
+source_hash: "935d0cd6"
 translator: agent:m1ch06
 reviewed_by: ""
 ---
@@ -13,10 +13,10 @@ Hai người có cùng khối lượng leo cùng một cầu thang, một ngư�
 ::: definition def:power (Công suất)
 **Công suất** của một lực là tốc độ thực hiện công của lực đó:
 $$ P = \frac{\mathrm{d}W}{\mathrm{d}t} . $$ {#eq:power}
-Công suất trung bình trong khoảng thời gian $\Delta t$ là $W/\Delta t$. Đơn vị SI của công suất là oát: $\qty{1}{W} = \qty{1}{J/s}$.
+[Công suất trung bình]{.idx key="công suất trung bình"} trong khoảng thời gian $\Delta t$ là $W/\Delta t$. Đơn vị SI của công suất là [oát]{.idx}: $\qty{1}{W} = \qty{1}{J/s}$.
 :::
 
-Kilôoát giờ, đơn vị ghi trên hoá đơn tiền điện, là năng lượng ứng với công suất \qty{1000}{W} trong một giờ: $1\,\mathrm{kWh} = \qty{3.6e6}{J}$. Đó là một đơn vị năng lượng, không phải đơn vị công suất.
+[Kilôoát giờ]{.idx key="kilôoát giờ"}, đơn vị ghi trên hoá đơn tiền điện, là năng lượng ứng với công suất \qty{1000}{W} trong một giờ: $1\,\mathrm{kWh} = \qty{3.6e6}{J}$. Đó là một đơn vị năng lượng, không phải đơn vị công suất.
 
 ::: derivation der:power-force-velocity (Công suất tính từ lực và vận tốc)
 Trong một khoảng thời gian ngắn $\mathrm{d}t$, vật đi được độ dịch chuyển $\mathrm{d}\mathbf{r} = \mathbf{v}\,\mathrm{d}t$, và một lực $\mathbf{F}$ tác dụng lên vật thực hiện công $\mathrm{d}W = \mathbf{F}\cdot\mathrm{d}\mathbf{r}$ (@eq:work-line-integral). Chia cho $\mathrm{d}t$:
@@ -46,7 +46,7 @@ $$ P = \frac{mgh}{\Delta t} = \frac{\qty{1751}{J}}{\qty{3.5}{s}} = \qty{500}{W} 
 
 ## Công suất của người đi xe đạp
 
-Một người đi xe đạp trên đường bằng với tốc độ không đổi không nhận thêm động năng hay thế năng. Thế nhưng hai chân vẫn phải sinh công, vì có hai lực liên tục lấy đi năng lượng. Lực cản của không khí ở Chương 4 là $F_D = \tfrac12 C_\mathrm{D}\rho A v^2$. Lực cản lăn của lốp xe là $F_r = C_\text{rr}\,mg$, trong đó hệ số $C_\text{rr}$ phụ thuộc vào lốp và mặt đường. Hệ số này vào khoảng 0,005 với lốp xe đua trên mặt nhựa đường nhẵn [@wilson2020]. @fig:cyclist-power-vs-v cho thấy các lực này. Mỗi lực lấy đi năng lượng với tốc độ bằng lực nhân với tốc độ chuyển động, nên khi tốc độ không đổi, hai chân phải cung cấp
+Một [người đi xe đạp]{.idx sub="công suất của"} trên đường bằng với tốc độ không đổi không nhận thêm động năng hay thế năng. Thế nhưng hai chân vẫn phải sinh công, vì có hai lực liên tục lấy đi năng lượng. Lực cản của không khí ở Chương 4 là $F_D = \tfrac12 C_\mathrm{D}\rho A v^2$. [Lực cản lăn]{.idx key="lực cản lăn"} của lốp xe là $F_r = C_\text{rr}\,mg$, trong đó hệ số $C_\text{rr}$ phụ thuộc vào lốp và mặt đường. Hệ số này vào khoảng 0,005 với lốp xe đua trên mặt nhựa đường nhẵn [@wilson2020]. @fig:cyclist-power-vs-v cho thấy các lực này. Mỗi lực lấy đi năng lượng với tốc độ bằng lực nhân với tốc độ chuyển động, nên khi tốc độ không đổi, hai chân phải cung cấp
 $$ P = \left(\tfrac12 C_\mathrm{D}\rho A v^2 + C_\text{rr}\,mg\right) v . $$ {#eq:cyclist-power}
 Số hạng của lực cản tăng theo $v^3$. Tốc độ tăng gấp đôi thì công suất chống lại không khí tăng gấp tám. Các phép đo bằng máy đo công suất trên đường khớp với @eq:cyclist-power trong phạm vi vài phần trăm, khi thêm một số hạng cho động năng và một số hạng cho độ dốc [@martin1998].
 
@@ -66,7 +66,7 @@ Không khí lấy đi 86 phần trăm công suất này.
 
 ## Hiệu suất
 
-Một cỗ máy nhận công suất ở một dạng và cho ra công suất ở một dạng khác. Động cơ điện nhận công suất điện và cho ra công suất cơ học. Cơ bắp nhận công suất hoá học từ thức ăn và cho ra công suất cơ học. Cỗ máy không bao giờ cho ra nhiều hơn phần nó nhận vào. Phần còn lại trở thành nội năng, và cỗ máy nóng lên. Hiệu suất của cỗ máy là tỉ số giữa công suất nó cho ra và công suất nó nhận vào, $P_\text{out}/P_\text{in}$. Một động cơ điện lớn đạt hiệu suất hơn 90 phần trăm. Cơ bắp đạt khoảng 25 phần trăm [@wilson2020]. Vì thế người lái trong @ex:cyclist-power đốt thức ăn với công suất khoảng $\qty{280}{W}/0{,}25 = \qty{1.1}{kW}$. Một giờ đạp xe như vậy tiêu tốn khoảng \qty{4.0}{MJ}, gần 1000 calo thực phẩm.
+Một cỗ máy nhận công suất ở một dạng và cho ra công suất ở một dạng khác. Động cơ điện nhận công suất điện và cho ra công suất cơ học. Cơ bắp nhận công suất hoá học từ thức ăn và cho ra công suất cơ học. Cỗ máy không bao giờ cho ra nhiều hơn phần nó nhận vào. Phần còn lại trở thành nội năng, và cỗ máy nóng lên. [Hiệu suất]{.idx key="hiệu suất"} của cỗ máy là tỉ số giữa công suất nó cho ra và công suất nó nhận vào, $P_\text{out}/P_\text{in}$. Một động cơ điện lớn đạt hiệu suất hơn 90 phần trăm. Cơ bắp đạt khoảng 25 phần trăm [@wilson2020]. Vì thế người lái trong @ex:cyclist-power đốt thức ăn với công suất khoảng $\qty{280}{W}/0{,}25 = \qty{1.1}{kW}$. Một giờ đạp xe như vậy tiêu tốn khoảng \qty{4.0}{MJ}, gần 1000 calo thực phẩm.
 
 ::: check chk:power
 1. Một cần cẩu nâng một vật nặng \qty{500}{kg} với tốc độ không đổi \qty{0.40}{m/s}. Dây cáp cung cấp cho vật công suất bao nhiêu?

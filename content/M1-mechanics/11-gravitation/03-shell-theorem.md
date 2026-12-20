@@ -2,7 +2,7 @@
 title: The shell theorem
 ---
 
-The law of gravitation of @sec:law-of-gravitation is for point masses. The Earth is not a point. Its radius is \qty{6371}{km}, and an apple on the ground is much closer to some parts of the Earth than to others. Yet the Moon test used the distance from the centre of the Earth, as if all its mass were at the centre. This section shows that this is correct for a ball whose density depends only on the distance from its centre. Newton proved it in the Principia [@newton1999, Book 1, Propositions 70 to 76], and it took him years to find the proof.
+The law of gravitation of @sec:law-of-gravitation is for point masses. The Earth is not a point. Its radius is \qty{6371}{km}, and an apple on the ground is much closer to some parts of the Earth than to others. Yet the Moon test used the distance from the centre of the Earth, as if all its mass were at the centre. This section shows that this is correct for a ball whose density depends only on the distance from its centre. Newton proved it in the [Principia]{.idx} [@newton1999, Book 1, Propositions 70 to 76], and it took him years to find the proof.
 
 ## The field of a thin shell
 
@@ -56,7 +56,7 @@ Newton gave a short picture of the result inside. Put P anywhere inside the shel
 A thin double cone from a point P inside a shell. The near patch is small and close; the far patch is large and far. Their masses are in the ratio $r_1^2 : r_2^2$, and their pulls on P are equal and opposite.
 :::
 
-The two patches cut the shell at angles that are equal, because the chord through P makes the same angle with the shell at its two ends. That is why the areas are exactly in the ratio $r_1^2 : r_2^2$. The argument uses the inverse square law at one step: with a force like $1/r^3$ the near patch would win, and the field inside would not be zero.
+The two patches cut the shell at angles that are equal, because the chord through P makes the same angle with the shell at its two ends. That is why the areas are exactly in the ratio $r_1^2 : r_2^2$. The argument uses the [inverse square law]{.idx} at one step: with a force like $1/r^3$ the near patch would win, and the field inside would not be zero.
 
 ::: example ex:shell-field (The field of a shell outside and inside)
 A thin uniform spherical shell has the mass $M = \qty{5.00e3}{kg}$ and the radius $R = \qty{2.00}{m}$. Find the field at $r = \qty{3.00}{m}$ and at $r = \qty{1.00}{m}$ from its centre.
@@ -85,7 +85,7 @@ where $g_\text{s} = GM/R^2$ is the field at the surface. Inside a uniform ball t
 
 ## The field inside the Earth
 
-The Earth is not uniform. Its mean density is \qty{5513}{kg/m^3}, but the rocks at the surface have about \qty{2700}{kg/m^3}. The waves of earthquakes that pass through the Earth show that the density rises with depth, and that it jumps at the boundary of the iron core, \qty{3480}{km} from the centre. The Preliminary Reference Earth Model, PREM, gives the density as a function of $r$ [@dziewonski1981]. With @eq:field-inside-ball we can find $g(r)$ from it: add up the mass of the shells to get $m(r)$, and divide by $r^2$.
+The Earth is not uniform. Its mean density is \qty{5513}{kg/m^3}, but the rocks at the surface have about \qty{2700}{kg/m^3}. The waves of earthquakes that pass through the Earth show that the density rises with depth, and that it jumps at the boundary of the iron core, \qty{3480}{km} from the centre. The [Preliminary Reference Earth Model]{.idx}, PREM, gives the density as a function of $r$ [@dziewonski1981]. With @eq:field-inside-ball we can find $g(r)$ from it: add up the mass of the shells to get $m(r)$, and divide by $r^2$.
 
 @fig:field-inside-earth shows the result. The field does not fall as you go down from the surface. It stays near \qty{10}{m/s^2} through the mantle and reaches its largest value, \qty{10.7}{m/s^2}, at the top of the core. The reason is the dense core. It holds 33 percent of the mass of the Earth in 16 percent of its volume. As you go down through the mantle, $r^2$ gets smaller faster than $m(r)$, so the field grows a little. Only inside the core does the field fall to zero at the centre.
 
@@ -95,7 +95,7 @@ The field $g$ against the distance $r$ from the centre of the Earth. Dashed: a u
 
 ## The tunnel through the Earth
 
-Now we can answer the question of the opening. Dig a straight tunnel through the centre of the Earth and drop a ball into it, with no air and no friction. Let $x$ be the position of the ball along the tunnel, from the centre. For a uniform Earth, @eq:field-uniform-ball gives the force on the ball
+Now we can answer the question of the opening. Dig a straight [tunnel]{.idx key="tunnel through the Earth"} through the centre of the Earth and drop a ball into it, with no air and no friction. Let $x$ be the position of the ball along the tunnel, from the centre. For a uniform Earth, @eq:field-uniform-ball gives the force on the ball
 $$ F_x = -\frac{m g_\text{s}}{R}\,x . $$ {#eq:tunnel-force}
 This is the force of a spring with the constant $k = m g_\text{s}/R$, and the second law gives @eq:oscillator of Chapter 4. So by @der:oscillator-solution the ball moves in simple harmonic motion, $x = R\cos(\omega t)$ when it starts from rest at $x = R$, with the angular frequency $\omega = \sqrt{k/m}$ and the period
 $$ \omega = \sqrt{\frac{g_\text{s}}{R}} , \qquad T = 2\pi\sqrt{\frac{R}{g_\text{s}}} . $$ {#eq:tunnel-period}

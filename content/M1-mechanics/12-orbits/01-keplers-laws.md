@@ -2,7 +2,7 @@
 title: Kepler's laws
 ---
 
-The path of a body that moves around another body under gravity is its **orbit**. For two thousand years astronomers built orbits from circles, and circles on circles. Kepler tried circles too. Then he spent six years on the positions of Mars that Tycho Brahe had measured with the naked eye, to about 2 minutes of arc. No circle fitted them. An ellipse with the Sun at one focus did [@kepler1609]. From these data Kepler drew three rules, which we now call **Kepler's laws**. This section states them as laws of the data. The rest of the chapter derives them from Newton's laws.
+The path of a body that moves around another body under gravity is its **orbit**. For two thousand years astronomers built orbits from circles, and circles on circles. Kepler tried circles too. Then he spent six years on the positions of Mars that [Tycho Brahe]{.idx key="Brahe, Tycho"} had measured with the naked eye, to about 2 minutes of arc. No circle fitted them. An ellipse with the Sun at one focus did [@kepler1609]. From these data Kepler drew three rules, which we now call **Kepler's laws**. This section states them as laws of the data. The rest of the chapter derives them from Newton's laws.
 
 ## The three laws {#sec:three-laws}
 
@@ -38,7 +38,7 @@ For each of the eight planets, $a$ and $T$ are averages over many orbits, measur
 
 ## The shape of an ellipse {#sec:ellipse}
 
-An ellipse is the set of points whose distances to two fixed points, the foci, add up to the same length $2a$. You can draw one with a loop of string around two pins. The longest diameter, through the two foci, is the major axis, of length $2a$. Half of it, $a$, is the **semi-major axis**. Half of the shortest diameter is the semi-minor axis $b$. Each focus is at the distance $c$ from the centre, and the ratio
+An [ellipse]{.idx} is the set of points whose distances to two fixed points, the [foci]{.idx key="focus"}, add up to the same length $2a$. You can draw one with a loop of string around two pins. The longest diameter, through the two foci, is the major axis, of length $2a$. Half of it, $a$, is the **semi-major axis**. Half of the shortest diameter is the [semi-minor axis]{.idx} $b$. Each focus is at the distance $c$ from the centre, and the ratio
 $$ e = \frac{c}{a} $$ {#eq:eccentricity-def}
 is the **eccentricity**. A circle has $e = 0$, and a long, thin ellipse has $e$ close to 1. @fig:ellipse-geometry names the parts.
 
@@ -46,7 +46,7 @@ is the **eccentricity**. A circle has $e = 0$, and a long, thin ellipse has $e$ 
 The parts of an elliptical orbit, here with $e = 0.6$. The attracting body is at the focus $F$, and $F'$ is the empty focus. $C$ is the centre, $a$ the semi-major axis, $b$ the semi-minor axis, and $ae$ the distance from the centre to a focus. The nearest point is at $r_p = a(1 - e)$ from $F$ and the farthest at $r_a = a(1 + e)$. The semi-latus rectum $p$ is the distance from $F$ to the orbit at right angles to the major axis. A point of the orbit is at the distance $r$ and the angle $\theta$ from $F$.
 :::
 
-The point of the orbit nearest the focus is the periapsis, at the distance $r_p = a - c = a(1 - e)$. The farthest point is the apoapsis, at $r_a = a(1 + e)$. For an orbit around the Sun they are the perihelion and the aphelion. At the end of the minor axis, the distances to the two foci are equal, so each one is $a$, and Pythagoras gives $b^2 + c^2 = a^2$:
+The point of the orbit nearest the focus is the [periapsis]{.idx}, at the distance $r_p = a - c = a(1 - e)$. The farthest point is the [apoapsis]{.idx}, at $r_a = a(1 + e)$. For an orbit around the Sun they are the [perihelion]{.idx} and the [aphelion]{.idx}. At the end of the minor axis, the distances to the two foci are equal, so each one is $a$, and Pythagoras gives $b^2 + c^2 = a^2$:
 $$ b = a\sqrt{1 - e^2}. $$ {#eq:semi-minor-axis}
 
 For orbits we measure from the focus, not from the centre. Put the attracting body at the origin, and measure the angle $\theta$ from the direction of the periapsis. Then the ellipse is

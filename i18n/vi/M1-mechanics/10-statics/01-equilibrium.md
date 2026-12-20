@@ -1,7 +1,7 @@
 ---
 title: Cân bằng của vật rắn
 source: content/M1-mechanics/10-statics/01-equilibrium.md
-source_hash: "9db5c14b"
+source_hash: "6ff282cf"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Hai lực cùng độ lớn và ngược chiều tác dụng lên một cây th�
 
 Tác dụng làm quay của một lực là mômen lực của nó, đã gặp ở Chương 8. Chọn một điểm $O$, và gọi $\mathbf{r}$ là vectơ từ $O$ đến điểm đặt của lực $\mathbf{F}$. Mômen lực của $\mathbf{F}$ đối với $O$ là $\boldsymbol{\tau} = \mathbf{r}\times\mathbf{F}$. Trong chương này mọi lực đều nằm trong mặt phẳng $x$-$y$, nên mỗi mômen lực hướng theo trục $z$, và thành phần duy nhất của nó là
 $$ \tau_z = xF_y - yF_x . $$ {#eq:torque-plane}
-Độ lớn của nó là $Fd$, trong đó cánh tay đòn $d$ là khoảng cách từ $O$ đến giá của lực. Mômen lực có dấu dương khi lực làm vật quay ngược chiều kim đồng hồ quanh $O$, và có dấu âm khi lực làm vật quay theo chiều kim đồng hồ. Đơn vị là niutơn mét, N m. Một cặp lực bằng nhau và ngược chiều trên hai đường thẳng song song, như trên @fig:equilibrium-two-conditions (b), là một ngẫu lực. Hợp lực của nó bằng không và mômen lực của nó bằng $Fd$.
+Độ lớn của nó là $Fd$, trong đó cánh tay đòn $d$ là khoảng cách từ $O$ đến giá của lực. Mômen lực có dấu dương khi lực làm vật quay ngược chiều kim đồng hồ quanh $O$, và có dấu âm khi lực làm vật quay theo chiều kim đồng hồ. Đơn vị là niutơn mét, N m. Một cặp lực bằng nhau và ngược chiều trên hai đường thẳng song song, như trên @fig:equilibrium-two-conditions (b), là một [ngẫu lực]{.idx}. Hợp lực của nó bằng không và mômen lực của nó bằng $Fd$.
 
 ## Các điều kiện rút ra từ các định luật Newton
 
@@ -75,7 +75,7 @@ Các lực đều thẳng đứng, nên chỉ các khoảng cách theo phương 
 
 Khi mọi lực nằm trong một mặt phẳng, các phương trình vectơ của @def:static-equilibrium trở thành ba phương trình cho các con số:
 $$ \sum F_x = 0 , \qquad \sum F_y = 0 , \qquad \sum \tau_z = 0 \ \text{đối với một điểm.} $$ {#eq:three-equations}
-Ba phương trình có thể xác định nhiều nhất ba ẩn số: chẳng hạn độ lớn và hướng của lực tại một bản lề (hai con số) và lực căng của một sợi cáp. Bạn có thể thay một trong hai phương trình lực bằng một phương trình mômen lực đối với một điểm thứ hai, hoặc thay cả hai bằng các phương trình mômen lực đối với ba điểm không thẳng hàng. Hệ phương trình mới vẫn tương đương với @eq:three-equations, và thường giải nhanh hơn.
+Ba phương trình có thể xác định nhiều nhất ba ẩn số: chẳng hạn độ lớn và hướng của lực tại một [bản lề]{.idx} (hai con số) và lực căng của một sợi cáp. Bạn có thể thay một trong hai phương trình lực bằng một phương trình mômen lực đối với một điểm thứ hai, hoặc thay cả hai bằng các phương trình mômen lực đối với ba điểm không thẳng hàng. Hệ phương trình mới vẫn tương đương với @eq:three-equations, và thường giải nhanh hơn.
 
 ## Phương pháp
 

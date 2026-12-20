@@ -2,7 +2,7 @@
 title: Collisions in two dimensions
 ---
 
-On a billiard table, on an air table or in a gas, the bodies do not move on one line. A ball that hits another a little off centre sends it off at an angle and turns away itself. This section extends the rules of the line to the plane. Momentum gives two equations in place of one, and the centre-of-mass frame gives a simple picture of every elastic collision. With these, the question of the Predict box at the start of the chapter has a short answer.
+On a [billiard table]{.idx}, on an [air table]{.idx} or in a gas, the bodies do not move on one line. A ball that hits another a little off centre sends it off at an angle and turns away itself. This section [extends the rules of the line to the plane]{.idx key="collision!in two dimensions"}. Momentum gives two equations in place of one, and the centre-of-mass frame gives a simple picture of every elastic collision. With these, the question of the Predict box at the start of the chapter has a short answer.
 
 ## Momentum in a plane
 
@@ -47,7 +47,7 @@ In the centre-of-mass frame an elastic collision is simple in the plane too. The
 
 Now go back to the lab frame, for body 1 that hits body 2 at rest with the velocity $\mathbf{v}$. The centre of mass moves with $\mathbf{v}_\mathrm{cm} = m_1\mathbf{v}/M$, where $M = m_1 + m_2$. In the centre-of-mass frame body 1 comes in with the speed $v - v_\mathrm{cm} = m_2 v/M$ and leaves with the same speed, in a direction turned by $\theta'$. Its velocity in the lab after the collision is
 $$ \mathbf{v}_{1\mathrm{f}} = \mathbf{v}_\mathrm{cm} + \mathbf{v}_{1\mathrm{f}}' , \qquad \lvert\mathbf{v}_{1\mathrm{f}}'\rvert = \frac{m_2}{M}\,v . $$ {#eq:velocity-diagram}
-The tip of $\mathbf{v}_{1\mathrm{f}}$ lies on a circle of radius $m_2 v/M$ around the tip of $\mathbf{v}_\mathrm{cm}$. This is the velocity diagram of @fig:velocity-diagram-cm. Each angle $\theta'$ gives one point on the circle.
+The tip of $\mathbf{v}_{1\mathrm{f}}$ lies on a circle of radius $m_2 v/M$ around the tip of $\mathbf{v}_\mathrm{cm}$. This is the [velocity diagram]{.idx} of @fig:velocity-diagram-cm. Each angle $\theta'$ gives one point on the circle.
 
 ::: figure fig:velocity-diagram-cm {fig=m1-07-velocity-diagram-cm width=1 interactive=velocity-diagram-cm}
 The velocity diagram of an elastic collision with body 2 at rest. The arrow $\mathbf{v}_\mathrm{cm}$ ends at the centre C of a circle of radius $m_2 v/M$. Body 1 leaves the collision with a velocity whose tip lies on the circle, at the angle $\theta'$ from the first direction as seen from C. (a) $m_1 < m_2$: the circle encloses the start of the arrows, and body 1 can scatter at any angle. (b) $m_1 = m_2$: the circle passes through the start. (c) $m_1 > m_2$: the start lies outside the circle, and the scattering angle $\theta_1$ cannot exceed $\theta_\text{max}$.
@@ -65,7 +65,7 @@ The three cases of @fig:velocity-diagram-cm differ in where the start of the arr
 $$ \sin\theta_\text{max} = \frac{m_2 v/M}{m_1 v/M} = \frac{m_2}{m_1} . $$ {#eq:max-scattering-angle}
 
 ::: example ex:alpha-electron (An alpha particle hits an electron)
-An alpha particle, of mass $m_\alpha = \qty{6.645e-27}{kg}$, hits an electron at rest. The force between them acts only while they are close, so the collision is elastic. What is the largest angle by which the electron can turn the alpha particle?
+An [alpha particle]{.idx}, of mass $m_\alpha = \qty{6.645e-27}{kg}$, hits an electron at rest. The force between them acts only while they are close, so the collision is elastic. What is the largest angle by which the electron can turn the alpha particle?
 
 *Estimate.* The alpha particle is several thousand times heavier than the electron, so the angle is a few parts in ten thousand of a radian.
 
@@ -73,12 +73,12 @@ An alpha particle, of mass $m_\alpha = \qty{6.645e-27}{kg}$, hits an electron at
 $$ \sin\theta_\text{max} = \frac{m_e}{m_\alpha} = 1.371 \times 10^{-4} , $$
 so $\theta_\text{max} = \qty{1.371e-4}{rad}$, or $0.0079^\circ$.
 
-*Check.* A bowling ball that hits a ping pong ball does not turn either. In 1909 Geiger and Marsden sent alpha particles through a thin gold foil, and a few of them came back. Electrons cannot turn an alpha particle by more than $0.008^\circ$, so something in the atom is much heavier than an alpha particle. Rutherford found it in 1911: the small, heavy nucleus.
+*Check.* A bowling ball that hits a ping pong ball does not turn either. In 1909 [Geiger and Marsden]{.idx key="Geiger and Marsden experiment"} sent alpha particles through a thin gold foil, and a few of them came back. Electrons cannot turn an alpha particle by more than $0.008^\circ$, so something in the atom is much heavier than an alpha particle. Rutherford found it in 1911: the small, heavy nucleus.
 :::
 
 ## Hard discs and the impact parameter
 
-What sets the angle $\theta'$? For two smooth hard discs, or two smooth balls, it is the offset of the hit.
+What sets the angle $\theta'$? For two smooth [hard discs]{.idx key="hard disc"}, or two smooth balls, it is the offset of the hit.
 
 ::: definition def:impact-parameter (Impact parameter)
 The **impact parameter** $b$ of a collision is the distance between the line along which body 1 moves before the collision and the parallel line through the centre of body 2.

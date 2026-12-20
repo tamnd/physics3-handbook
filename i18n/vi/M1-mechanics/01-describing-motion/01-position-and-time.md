@@ -1,7 +1,7 @@
 ---
 title: Vị trí và thời gian
 source: content/M1-mechanics/01-describing-motion/01-position-and-time.md
-source_hash: "b349a92c"
+source_hash: "a6aa2492"
 translator: agent:m1ch01
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Trục cần được gắn vào một vật nào đó. Con đường, đường
 
 Một mô hình cho vị trí dưới dạng một hàm số, một công thức $x(t)$ mà bạn tính được tại mọi thời điểm. Một phép đo cho một danh sách. Máy quay ghi vị trí ở mỗi khung hình. Cổng quang ghi thời điểm vật đi qua mỗi mốc. Điện thoại ghi số đo cảm biến ở mỗi nhịp của đồng hồ bên trong nó. Mỗi dòng của danh sách có một thời điểm và một vị trí, $(t_i, x_i)$, và giữa hai dòng không có gì.
 
-Trận chung kết \qty{100}{m} của Giải vô địch thế giới năm 2009 ở Berlin là một chuyển động được đo rất kỹ. Usain Bolt thắng với thời gian \qty{9.58}{s}. Một nhóm chuyên gia cơ sinh học của liên đoàn điền kinh đo cuộc đua bằng video và hệ thống laser, và tìm thời điểm Bolt đi qua mỗi mốc \qty{10}{m}. Bảng dưới đây cho các thời điểm đó, tính từ tiếng súng xuất phát [@graubner2011].
+Trận chung kết \qty{100}{m} của Giải vô địch thế giới năm 2009 ở Berlin là một chuyển động được đo rất kỹ. [Usain Bolt]{.idx key="Bolt, Usain"} thắng với thời gian \qty{9.58}{s}. Một nhóm chuyên gia cơ sinh học của liên đoàn điền kinh đo cuộc đua bằng video và hệ thống laser, và tìm thời điểm Bolt đi qua mỗi mốc \qty{10}{m}. Bảng dưới đây cho các thời điểm đó, tính từ tiếng súng xuất phát [@graubner2011].
 
 | $x$ (m) | 0 | 10 | 20 | 30 | 40 | 50 | 60 | 70 | 80 | 90 | 100 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

@@ -1,7 +1,7 @@
 ---
 title: Khi L và ω khác phương
 source: content/M1-mechanics/09-angular-momentum/05-l-not-parallel-to-omega.md
-source_hash: "b32deec0"
+source_hash: "e9d1e7a3"
 translator: agent:m1ch09
 reviewed_by: ""
 ---
@@ -27,19 +27,19 @@ Hai vật khối lượng $m = \qty{0.50}{kg}$ ở cách tâm một thanh nhẹ 
 
 *Lời giải.* Thành phần của $\mathbf{L}$ vuông góc với trục là
 $$ L_\perp = 2mr^2\omega\sin\theta\cos\theta = 2\times\qty{0.50}{kg}\times(\qty{0.20}{m})^2\times\qty{20}{rad/s}\times0.866\times0.500 = \qty{0.346}{kg m^2/s} . $$
-Theo @eq:dl-dt-tilted, mômen lực là $\omega L_\perp = \qty{6.93}{N m}$. Hai lực của các ổ trục tạo thành một ngẫu lực có cánh tay đòn $b$, nên mỗi lực là $F = \omega L_\perp/b = \qty{23.1}{N}$.
+Theo @eq:dl-dt-tilted, mômen lực là $\omega L_\perp = \qty{6.93}{N m}$. Hai lực của các ổ trục tạo thành một [ngẫu lực]{.idx} có cánh tay đòn $b$, nên mỗi lực là $F = \omega L_\perp/b = \qty{23.1}{N}$.
 
 *Kiểm tra.* Lực này lớn hơn hai lần trọng lượng của quả tạ, $2mg = 2\times\qty{0.50}{kg}\times\const[3]{g_n} = \qty{9.81}{N}$. Nó tăng theo $\omega^2$: ở $\qty{100}{rad/s}$ nó lớn hơn $25$ lần, vào khoảng $\qty{580}{N}$.
 :::
 
 ## Tại sao phải cân bằng bánh xe
 
-Một bánh xe có thể mất cân bằng theo hai cách, như @fig:wheel-balance cho thấy. Khi mất cân bằng tĩnh, khối tâm không nằm trên trục. Đặt một bánh xe như vậy lên một trục quay tự do khi đứng yên, và nó quay cho đến khi phía nặng hơn ở dưới. Khi bánh xe quay, khối tâm của nó chuyển động trên một đường tròn nhỏ, và các ổ trục phải kéo nó vào trong bằng một lực quay cùng với bánh xe. Một khối lượng thừa $\qty{20}{g}$ ở cách trục $\qty{0.20}{m}$ của một bánh xe ô tô chạy với $\qty{100}{km/h}$ cần một lực khoảng $\qty{32}{N}$, lực này quay 14 vòng mỗi giây. Người lái cảm thấy nó qua sự rung của vô lăng.
+Một bánh xe có thể mất cân bằng theo hai cách, như @fig:wheel-balance cho thấy. Khi [mất cân bằng tĩnh]{.idx}, khối tâm không nằm trên trục. Đặt một bánh xe như vậy lên một trục quay tự do khi đứng yên, và nó quay cho đến khi phía nặng hơn ở dưới. Khi bánh xe quay, khối tâm của nó chuyển động trên một đường tròn nhỏ, và các ổ trục phải kéo nó vào trong bằng một lực quay cùng với bánh xe. Một khối lượng thừa $\qty{20}{g}$ ở cách trục $\qty{0.20}{m}$ của một bánh xe ô tô chạy với $\qty{100}{km/h}$ cần một lực khoảng $\qty{32}{N}$, lực này quay 14 vòng mỗi giây. Người lái cảm thấy nó qua sự rung của vô lăng.
 
-Khi mất cân bằng động, khối tâm nằm trên trục, nhưng khối lượng không đối xứng qua mặt phẳng của bánh xe. Hai chỗ nặng ở hai phía đối diện của trục, một chỗ gần mặt ngoài và một chỗ gần mặt trong, tác dụng như quả tạ nghiêng. Khi đứng yên, bánh xe nằm yên ở mọi vị trí, nên một phép thử khi đứng yên không cho thấy gì. Khi bánh xe quay, $\mathbf{L}$ không cùng phương với $\boldsymbol{\omega}$, và các ổ trục phải tạo ra mômen lực của @eq:dl-dt-tilted. Một cửa hàng lốp quay từng bánh xe trên một máy đo các lực tác dụng lên ổ trục của nó. Sau đó họ gắn các khối nhỏ từ $\qty{5}{g}$ đến $\qty{60}{g}$ vào mép trong và mép ngoài của vành. Cần hai mặt phẳng: một khối có thể đưa khối tâm về trục, nhưng không thể đồng thời làm $\mathbf{L}$ song song với $\boldsymbol{\omega}$.
+Khi [mất cân bằng động]{.idx}, khối tâm nằm trên trục, nhưng khối lượng không đối xứng qua mặt phẳng của bánh xe. Hai chỗ nặng ở hai phía đối diện của trục, một chỗ gần mặt ngoài và một chỗ gần mặt trong, tác dụng như quả tạ nghiêng. Khi đứng yên, bánh xe nằm yên ở mọi vị trí, nên một phép thử khi đứng yên không cho thấy gì. Khi bánh xe quay, $\mathbf{L}$ không cùng phương với $\boldsymbol{\omega}$, và các ổ trục phải tạo ra mômen lực của @eq:dl-dt-tilted. Một cửa hàng lốp quay từng bánh xe trên một máy đo các lực tác dụng lên ổ trục của nó. Sau đó họ gắn các khối nhỏ từ $\qty{5}{g}$ đến $\qty{60}{g}$ vào mép trong và mép ngoài của vành. Cần hai mặt phẳng: một khối có thể đưa khối tâm về trục, nhưng không thể đồng thời làm $\mathbf{L}$ song song với $\boldsymbol{\omega}$.
 
 ::: figure fig:wheel-balance {fig=m1-09-wheel-balance width=1}
 Hai kiểu mất cân bằng của một bánh xe. Khi mất cân bằng tĩnh (a), một khối lượng thêm trên vành làm khối tâm lệch khỏi trục. Khi đó các ổ trục phải kéo bánh xe bằng một lực $\mathbf{F}$ quay cùng với nó, và một khối lượng cân bằng ở phía đối diện làm mất lực này. Khi mất cân bằng động (b), hai khối lượng thêm gần hai mặt đối diện giữ khối tâm trên trục nhưng tác dụng như một quả tạ nghiêng. Hai khối lượng cân bằng, mỗi khối ở một mặt phẳng, làm mất mômen lực.
 :::
 
-Với một vật có hình dạng bất kì, mối liên hệ giữa $\mathbf{L}$ và $\boldsymbol{\omega}$ là một bảng chín số, gọi là tenxơ quán tính. Mỗi vật có ba trục vuông góc với nhau, gọi là các trục quán tính chính, mà đối với chúng $\mathbf{L}$ cùng phương với $\boldsymbol{\omega}$. Một bánh xe đã cân bằng quay quanh một trong các trục đó. Tập M3 trình bày tenxơ quán tính và chuyển động quay tự do của các vật có hình dạng bất kì.
+Với một vật có hình dạng bất kì, mối liên hệ giữa $\mathbf{L}$ và $\boldsymbol{\omega}$ là một bảng chín số, gọi là [tenxơ quán tính]{.idx}. Mỗi vật có ba trục vuông góc với nhau, gọi là các [trục quán tính chính]{.idx}, mà đối với chúng $\mathbf{L}$ cùng phương với $\boldsymbol{\omega}$. Một bánh xe đã cân bằng quay quanh một trong các trục đó. Tập M3 trình bày tenxơ quán tính và chuyển động quay tự do của các vật có hình dạng bất kì.

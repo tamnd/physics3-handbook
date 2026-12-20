@@ -1,16 +1,16 @@
 ---
 title: Số liệu từ cảm biến
 source: content/M1-mechanics/01-describing-motion/06-sensor-data.md
-source_hash: "79f611b0"
+source_hash: "7e612cee"
 translator: agent:m1ch01
 reviewed_by: ""
 ---
 
-Điện thoại không cho bạn hàm $a(t)$. Cảm biến của nó cho một danh sách các số, mỗi số ứng với một nhịp đồng hồ của nó, và mỗi số có một sai số. Ứng dụng phyphox đọc các danh sách này và hiển thị chúng thành đồ thị [@staacks2018]. Mục này biến đạo hàm và tích phân ở @sec:velocity và @sec:motion-from-acceleration thành các bước tính dùng được với những danh sách như vậy, và cho thấy các sai số tác động thế nào trong mỗi bước.
+Điện thoại không cho bạn hàm $a(t)$. Cảm biến của nó cho một danh sách các số, mỗi số ứng với một nhịp đồng hồ của nó, và mỗi số có một sai số. Ứng dụng [phyphox]{.idx} đọc các danh sách này và hiển thị chúng thành đồ thị [@staacks2018]. Mục này biến đạo hàm và tích phân ở @sec:velocity và @sec:motion-from-acceleration thành các bước tính dùng được với những danh sách như vậy, và cho thấy các sai số tác động thế nào trong mỗi bước.
 
 ## Lấy mẫu {#sec:sampling}
 
-Một cảm biến đo sau những bước thời gian bằng nhau. Bước $\Delta t$ là [khoảng lấy mẫu]{.idx}, và $f = 1/\Delta t$ là **tần số lấy mẫu**. Nhiều điện thoại đọc gia tốc kế với tần số khoảng \qty{400}{Hz}, nên $\Delta t = \qty{2.5}{ms}$. Một video 30 khung hình mỗi giây có $\Delta t = \qty{33}{ms}$, và một video quay chậm 240 khung hình mỗi giây có $\Delta t = \qty{4.2}{ms}$. Bản ghi của cảm biến là danh sách các cặp $(t_k, a_k)$ với $t_k = k\,\Delta t$.
+Một cảm biến đo sau những bước thời gian bằng nhau. Bước $\Delta t$ là [khoảng lấy mẫu]{.idx}, và $f = 1/\Delta t$ là **tần số lấy mẫu**. Nhiều điện thoại đọc [gia tốc kế]{.idx} với tần số khoảng \qty{400}{Hz}, nên $\Delta t = \qty{2.5}{ms}$. Một video 30 khung hình mỗi giây có $\Delta t = \qty{33}{ms}$, và một video quay chậm 240 khung hình mỗi giây có $\Delta t = \qty{4.2}{ms}$. Bản ghi của cảm biến là danh sách các cặp $(t_k, a_k)$ với $t_k = k\,\Delta t$.
 
 Tần số lấy mẫu giới hạn những gì bản ghi có thể cho thấy. Khi một chiếc điện thoại rơi xuống một tấm đệm, cú chạm kéo dài khoảng \qty{20}{ms}. Ở \qty{400}{Hz}, cảm biến đọc 8 mẫu trong cú chạm và vẽ được hình dạng của đỉnh. Ở \qty{50}{Hz}, nó đọc một mẫu trong cú chạm, thường ở xa đỉnh, và bản ghi cho thấy một gợn nhỏ thay cho một đỉnh cao. @fig:sampling-grid cho thấy hai trường hợp. Theo quy tắc, khoảng lấy mẫu phải ngắn hơn vài lần so với thay đổi nhanh nhất mà bạn muốn thấy.
 
@@ -60,7 +60,7 @@ Trục này đọc độ lệch không $\delta a = g \sin 0{,}3^\circ = \const{g
 Sai số của vị trí từ một bản ghi được tích phân hai lần, với độ lệch không đổi 0,01; 0,05 và $\qty{0.10}{m/s^2}$ và không có sai số nào khác. Mỗi đường cong là một parabol $\tfrac12\,\delta a\,t^2$. Trong phiên bản động, bạn đặt độ lệch và nhiễu, rồi quan sát quỹ đạo tích phân rời xa quỹ đạo thật.
 :::
 
-Sự trôi là lí do một chiếc điện thoại không thể tự định vị lâu dài bằng gia tốc kế của nó. Có ba cách khắc phục thường dùng. Thứ nhất, đo độ lệch khi điện thoại nằm yên trước chuyển động, và trừ nó khỏi mỗi mẫu. Thứ hai, dùng những thời điểm bạn biết vật đứng yên, chẳng hạn khi thang máy dừng ở một tầng. Tại đó bạn đặt vận tốc bằng không, và sự trôi bắt đầu lại từ không. Thứ ba, so sánh với một cảm biến thứ hai không bị trôi, như khí áp kế hay máy thu vệ tinh.
+Sự trôi là lí do một chiếc điện thoại không thể tự định vị lâu dài bằng gia tốc kế của nó. Có ba cách khắc phục thường dùng. Thứ nhất, đo độ lệch khi điện thoại nằm yên trước chuyển động, và trừ nó khỏi mỗi mẫu. Thứ hai, dùng những thời điểm bạn biết vật đứng yên, chẳng hạn khi thang máy dừng ở một tầng. Tại đó bạn đặt vận tốc bằng không, và sự trôi bắt đầu lại từ không. Thứ ba, so sánh với một cảm biến thứ hai không bị trôi, như [khí áp kế]{.idx} hay máy thu vệ tinh.
 
 ## Cảm biến thứ hai: khí áp kế {#sec:barometer}
 

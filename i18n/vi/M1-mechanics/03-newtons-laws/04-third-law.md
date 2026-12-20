@@ -1,7 +1,7 @@
 ---
 title: Định luật 3
 source: content/M1-mechanics/03-newtons-laws/04-third-law.md
-source_hash: "2598b49a"
+source_hash: "374c0748"
 translator: agent:m1ch03
 reviewed_by: ""
 ---
@@ -50,7 +50,7 @@ Lên quyển sách có hai lực, $\mathbf{F}_g$ và $\mathbf{F}_N$. Quyển sá
 
 ## Con ngựa và cỗ xe
 
-Có một câu đố cũ như sau. Một con ngựa kéo một cỗ xe. Theo định luật 3, cỗ xe kéo ngựa lại với một lực có cùng độ lớn. Vậy hai lực triệt tiêu nhau, và con ngựa không bao giờ kéo được cỗ xe đi. Sai ở đâu?
+Có một câu đố cũ như sau. [Một con ngựa kéo một cỗ xe]{.idx key="ngựa và cỗ xe"}. Theo định luật 3, cỗ xe kéo ngựa lại với một lực có cùng độ lớn. Vậy hai lực triệt tiêu nhau, và con ngựa không bao giờ kéo được cỗ xe đi. Sai ở đâu?
 
 Cái sai là cộng các lực tác dụng lên hai vật khác nhau. Hãy vẽ một giản đồ lực cho mỗi vật, như trên @fig:horse-and-cart. Cỗ xe chịu lực kéo $F_T$ của dây về phía trước và lực ma sát $F_f$ của mặt đường về phía sau. Con ngựa chịu lực kéo $F_T$ của dây về phía sau và lực đẩy $F_\text{h}$ của mặt đất lên móng về phía trước. Móng ngựa đẩy mặt đất về phía sau với $F_\text{h}$, và mặt đất đẩy con ngựa về phía trước với $F_\text{h}$: đây là cặp lực tương tác thứ ba.
 

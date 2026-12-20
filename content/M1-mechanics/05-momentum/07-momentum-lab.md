@@ -69,7 +69,7 @@ Clear the floor around the track, and keep it away from stairs. Do not stand on 
 :::
 
 ::: lab lab:saturn-v (The first stage of the Saturn V) {kind=data data=saturn-v-as506}
-*Goal.* Test the rocket equation on the first stage of AS-506, the Saturn V of Apollo 11, and find the speed lost to gravity and drag.
+*Goal.* Test the rocket equation on the first stage of [AS-506]{.idx}, the Saturn V of Apollo 11, and find the speed lost to gravity and drag.
 
 *Data.* The data come from the flight evaluation report of AS-506, written by the Marshall Space Flight Center of NASA in 1969 [@msfc1969]. The report is a work of the United States government and is in the public domain. The data set `saturn-v-as506` (in `data/M1/saturn-v-as506/`) holds the numbers of the table below and the angles of the path. It also holds the thrust, the specific impulse and the flow of each engine, with the table of the report that gives each one. The speeds are in the space-fixed frame of @sec:rocket-equation, from Table 4-2 of the report. The masses are the actual total masses of the vehicle, from Table 20-1.
 

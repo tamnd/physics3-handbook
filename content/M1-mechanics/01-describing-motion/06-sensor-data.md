@@ -2,11 +2,11 @@
 title: Numbers from a sensor
 ---
 
-A phone does not give you the function $a(t)$. Its sensor gives a list of numbers, one at each tick of its clock, and each number has an error. The app phyphox reads these lists and shows them as graphs [@staacks2018]. This section turns the derivative and the integral of @sec:velocity and @sec:motion-from-acceleration into steps that work on such lists, and it shows what the errors do in each step.
+A phone does not give you the function $a(t)$. Its sensor gives a list of numbers, one at each tick of its clock, and each number has an error. The app [phyphox]{.idx} reads these lists and shows them as graphs [@staacks2018]. This section turns the derivative and the integral of @sec:velocity and @sec:motion-from-acceleration into steps that work on such lists, and it shows what the errors do in each step.
 
 ## Sampling {#sec:sampling}
 
-A sensor measures at equal steps of time. The step $\Delta t$ is the [sample interval]{.idx}, and $f = 1/\Delta t$ is the **sample rate**. Many phones read the accelerometer at about \qty{400}{Hz}, so $\Delta t = \qty{2.5}{ms}$. A video at 30 frames per second has $\Delta t = \qty{33}{ms}$, and a slow-motion video at 240 frames per second has $\Delta t = \qty{4.2}{ms}$. The record of the sensor is the list of pairs $(t_k, a_k)$ with $t_k = k\,\Delta t$.
+A sensor measures at equal steps of time. The step $\Delta t$ is the [sample interval]{.idx}, and $f = 1/\Delta t$ is the **sample rate**. Many phones read the [accelerometer]{.idx} at about \qty{400}{Hz}, so $\Delta t = \qty{2.5}{ms}$. A video at 30 frames per second has $\Delta t = \qty{33}{ms}$, and a slow-motion video at 240 frames per second has $\Delta t = \qty{4.2}{ms}$. The record of the sensor is the list of pairs $(t_k, a_k)$ with $t_k = k\,\Delta t$.
 
 The sample rate limits what the record can show. The landing of a dropped phone on a cushion lasts about \qty{20}{ms}. At \qty{400}{Hz} the sensor reads 8 samples during the landing and draws the shape of the peak. At \qty{50}{Hz} it reads one sample during the landing, often far from the top of the peak, and the record shows a small bump instead of a tall peak. @fig:sampling-grid shows the two cases. As a rule, the sample interval must be several times shorter than the fastest change that you want to see.
 
@@ -58,7 +58,7 @@ The axis reads the offset $\delta a = g \sin 0.3^\circ = \const{g} \times 0.0052
 The error of the position from a twice-integrated record, for a constant offset of 0.01, 0.05 and $\qty{0.10}{m/s^2}$ and no other error. Each curve is a parabola $\tfrac12\,\delta a\,t^2$. In the moving version you set the offset and the noise and watch the integrated path leave the true path.
 :::
 
-The drift is why a phone cannot find its way with its accelerometer for long. There are three common cures. First, measure the offset with the phone at rest before the motion, and subtract it from each sample. Second, use the moments when you know that the body is at rest, for example when a lift stops at a floor. There you set the velocity to zero, and the drift starts again from zero. Third, compare with a second sensor that has no drift, such as a barometer or a satellite receiver.
+The drift is why a phone cannot find its way with its accelerometer for long. There are three common cures. First, measure the offset with the phone at rest before the motion, and subtract it from each sample. Second, use the moments when you know that the body is at rest, for example when a lift stops at a floor. There you set the velocity to zero, and the drift starts again from zero. Third, compare with a second sensor that has no drift, such as a [barometer]{.idx} or a satellite receiver.
 
 ## A second sensor: the barometer {#sec:barometer}
 

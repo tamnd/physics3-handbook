@@ -1,7 +1,7 @@
 ---
 title: Giản đồ năng lượng
 source: content/M1-mechanics/06-work-and-energy/05-energy-diagrams.md
-source_hash: "e55ab077"
+source_hash: "6d46775b"
 translator: agent:m1ch06
 reviewed_by: ""
 ---
@@ -18,26 +18,26 @@ Vế trái không thể âm. Vậy vật chỉ có thể ở những nơi có $U
 **Giản đồ năng lượng** của một vật chuyển động trên một đường thẳng là đồ thị thế năng $U(x)$ của vật, kèm một đường nằm ngang ở độ cao bằng cơ năng $E$ của vật.
 :::
 
-@fig:energy-diagram-general cho thấy một giản đồ năng lượng có một hố thế và một đồi thế. Tại mỗi $x$, khoảng cách từ đường cong lên đến đường nằm ngang chính là động năng trong @eq:kinetic-from-diagram. Ở nơi đường cong vượt lên trên đường nằm ngang, động năng sẽ phải âm, nên vật không thể đến đó.
+@fig:energy-diagram-general cho thấy một giản đồ năng lượng có một [hố thế]{.idx} và một đồi thế. Tại mỗi $x$, khoảng cách từ đường cong lên đến đường nằm ngang chính là động năng trong @eq:kinetic-from-diagram. Ở nơi đường cong vượt lên trên đường nằm ngang, động năng sẽ phải âm, nên vật không thể đến đó.
 
 ::: definition def:turning-point (Điểm quay lui)
 **Điểm quay lui** là một vị trí tại đó $U(x) = E$. Tại đó động năng bằng không và vật dừng lại trong một khoảnh khắc.
 :::
 
-Tại một điểm quay lui, lực $F_x = -\mathrm{d}U/\mathrm{d}x$ trong @eq:force-from-u hướng trở lại miền mà vật được phép chuyển động, vì $U$ tăng khi đi ra khỏi miền đó. Vậy vật quay lui. Giữa hai điểm quay lui, vật chuyển động qua lại mãi mãi, và ta gọi chuyển động đó là chuyển động bị giới hạn. Khi chỉ có một điểm quay lui, hoặc không có điểm nào, vật có thể đi ra xa vô cùng.
+Tại một điểm quay lui, lực $F_x = -\mathrm{d}U/\mathrm{d}x$ trong @eq:force-from-u hướng trở lại miền mà vật được phép chuyển động, vì $U$ tăng khi đi ra khỏi miền đó. Vậy vật quay lui. Giữa hai điểm quay lui, vật chuyển động qua lại mãi mãi, và ta gọi chuyển động đó là [chuyển động bị giới hạn]{.idx}. Khi chỉ có một điểm quay lui, hoặc không có điểm nào, vật có thể đi ra xa vô cùng.
 
 ::: figure fig:energy-diagram-general {fig=m1-06-energy-diagram-general width=1 interactive=energy-diagram-general}
 Một giản đồ năng lượng có một bức tường ở bên trái, một hố thế và một đồi thế. Với năng lượng $E_1$, vật chuyển động qua lại trong hố thế giữa hai điểm quay lui $x_1$ và $x_2$. Với $E_2$ có hai miền được phép: một vật ở trong hố thế thì ở lại trong đó, còn một vật đi đến từ bên phải thì quay lui tại $x_4$. Với $E_3$, cao hơn đỉnh đồi thế, vật vượt qua đồi và chỉ quay lui tại bức tường. Các dải tô màu là các miền được phép. Trên trang web, bạn kéo đường $E$. Các điểm quay lui di chuyển theo, và một quả bóng chuyển động trong hố thế.
 :::
 
-Giản đồ còn cho biết vật ở trong miền được phép nào. Với $E_2$ trên @fig:energy-diagram-general, cùng một năng lượng cho hai kiểu chuyển động. Trạng thái ban đầu quyết định kiểu nào xảy ra, vì vật không thể vượt qua đồi thế nằm giữa hai miền.
+Giản đồ còn cho biết vật ở trong [miền được phép]{.idx} nào. Với $E_2$ trên @fig:energy-diagram-general, cùng một năng lượng cho hai kiểu chuyển động. Trạng thái ban đầu quyết định kiểu nào xảy ra, vì vật không thể vượt qua đồi thế nằm giữa hai miền.
 
 ## Cân bằng và tính bền
 
 Lực bằng số đối của độ dốc của đường cong. Ở nơi đường cong đi xuống về bên phải, lực hướng sang phải. Vậy trên giản đồ, lực luôn hướng xuống dốc. Ở nơi độ dốc bằng không, không có lực, và một vật đứng yên tại đó sẽ đứng yên mãi. Một điểm $x_0$ như vậy là một vị trí cân bằng. Điều gì xảy ra sau một cú đẩy nhẹ phụ thuộc vào hình dạng của đường cong gần $x_0$, như @fig:u-second-derivative cho thấy.
 
 ::: definition def:stable-equilibrium (Cân bằng bền)
-Một vị trí cân bằng $x_0$, tại đó $U'(x_0) = 0$, là **cân bằng bền** nếu sau một cú đẩy nhẹ, vật luôn ở gần $x_0$. Cân bằng là không bền nếu một cú đẩy nhẹ có thể đưa vật đi xa.
+Một vị trí cân bằng $x_0$, tại đó $U'(x_0) = 0$, là **cân bằng bền** nếu sau một cú đẩy nhẹ, vật luôn ở gần $x_0$. Cân bằng là [không bền]{.idx key="cân bằng!không bền"} nếu một cú đẩy nhẹ có thể đưa vật đi xa.
 :::
 
 Hãy xét dấu của đạo hàm cấp hai. Nếu $U''(x_0) > 0$ thì $U$ có cực tiểu tại $x_0$. Ở mỗi phía, sườn dốc đi lên khi ra xa $x_0$, nên lực hướng về $x_0$. Một cú đẩy nhẹ cho vật một động năng nhỏ, nên đường năng lượng của vật nằm cao hơn đáy hố thế một chút. Các điểm quay lui ở gần $x_0$, và vật không thể thoát ra. Cân bằng là cân bằng bền. Nếu $U''(x_0) < 0$ thì $U$ có cực đại, lực ở mỗi phía hướng ra xa, và cân bằng là không bền. Nếu $U''(x_0) = 0$, phép thử này không cho kết luận gì, và bạn phải xét hình dạng của $U$ ở xa hơn. Một đoạn phẳng của $U$ cho cân bằng phiếm định: một vật bị đẩy tại đó tiếp tục chuyển động với tốc độ không đổi.
@@ -56,7 +56,7 @@ Một vật khối lượng $m = \qty{0.50}{kg}$ chuyển động dọc theo m�
 
 ## Dao động nhỏ
 
-Gần đáy của một hố thế trơn bất kì, đường cong trông giống một parabol. Định lí Taylor (math3:N1, Chương 9) làm cho điều này chính xác đến bậc hai, và parabol đó là thế năng của một lò xo.
+Gần đáy của một hố thế trơn bất kì, đường cong trông giống một parabol. [Định lí Taylor]{.idx key="định lí Taylor"} (math3:N1, Chương 9) làm cho điều này chính xác đến bậc hai, và parabol đó là thế năng của một lò xo.
 
 ::: derivation der:small-oscillations (Dao động nhỏ quanh một cực tiểu)
 Cho $x_0$ là một cực tiểu của $U$, với $U'(x_0) = 0$ và $U''(x_0) > 0$. Định lí Taylor cho
@@ -75,10 +75,10 @@ Hố thế $U(x)$ của @ex:cubic-equilibria (màu đen) và parabol $U(x_0) + \
 ::: model mod:lennard-jones (Thế Lennard-Jones)
 Hai nguyên tử của một khí hiếm ở khoảng cách $r$ có thế năng
 $$ U(r) = 4\varepsilon \left[ \left(\frac{\sigma}{r}\right)^{12} - \left(\frac{\sigma}{r}\right)^{6} \right] . $$ {#eq:lennard-jones}
-Số hạng chứa $r^{-12}$ là một bức tường dốc đứng: các nguyên tử đẩy nhau khi các đám mây electron của chúng chồng lên nhau. Số hạng chứa $r^{-6}$ là một lực hút yếu ở khoảng cách lớn hơn. Độ sâu $\varepsilon$ và kích thước $\sigma$ lấy từ các phép đo trên chất khí. Với argon, $\varepsilon = \qty{1.66e-21}{J}$, tức là $k_B \times \qty{120}{K}$, và $\sigma = \qty{0.34}{nm}$ [@rahman1964].
+Số hạng chứa $r^{-12}$ là một bức tường dốc đứng: các nguyên tử đẩy nhau khi các đám mây electron của chúng chồng lên nhau. Số hạng chứa $r^{-6}$ là một lực hút yếu ở khoảng cách lớn hơn. Độ sâu $\varepsilon$ và kích thước $\sigma$ lấy từ các phép đo trên chất khí. Với [argon]{.idx}, $\varepsilon = \qty{1.66e-21}{J}$, tức là $k_B \times \qty{120}{K}$, và $\sigma = \qty{0.34}{nm}$ [@rahman1964].
 :::
 
-@fig:lennard-jones cho thấy thế năng này và lực tương ứng. Cực tiểu nằm ở nơi $U'(r) = 0$. Điều kiện này cho $r_0 = 2^{1/6}\sigma$, độ dài liên kết, với $U(r_0) = -\varepsilon$. Khi $r < r_0$, lực đẩy hai nguyên tử ra xa nhau. Khi $r > r_0$, lực kéo chúng lại gần nhau.
+@fig:lennard-jones cho thấy thế năng này và lực tương ứng. Cực tiểu nằm ở nơi $U'(r) = 0$. Điều kiện này cho $r_0 = 2^{1/6}\sigma$, [độ dài liên kết]{.idx}, với $U(r_0) = -\varepsilon$. Khi $r < r_0$, lực đẩy hai nguyên tử ra xa nhau. Khi $r > r_0$, lực kéo chúng lại gần nhau.
 
 ::: figure fig:lennard-jones {fig=m1-06-lennard-jones width=1}
 (a) Thế Lennard-Jones của hai nguyên tử argon, tính theo đơn vị $\varepsilon$, theo khoảng cách giữa chúng tính theo đơn vị $\sigma$. Cực tiểu tại $r_0 = 2^{1/6}\sigma$ là độ dài liên kết, và độ sâu của nó là $\varepsilon$. Parabol nét đứt khớp với đáy hố thế. (b) Lực $F_r = -\mathrm{d}U/\mathrm{d}r$ tác dụng lên một nguyên tử, tính theo đơn vị $\varepsilon/\sigma$: dương, tức là lực đẩy, ở phía trong $r_0$, và âm, tức là lực kéo, ở phía ngoài.
@@ -109,7 +109,7 @@ $$ T = 2\int_{x_1}^{x_2} \frac{\mathrm{d}x}{\sqrt{2\,(E - U(x))/m}} . $$ {#eq:pe
 
 Tại các điểm quay lui, mẫu số bằng không, nhưng tích phân vẫn hữu hạn. Gần một điểm quay lui, $E - U$ tăng tỉ lệ với khoảng cách đến điểm đó, và $\int \mathrm{d}u/\sqrt{u}$ hội tụ. Tuy vậy, một chương trình tính tích phân này vẫn phải xử lí cẩn thận hai đầu mút, chẳng hạn bằng một phép đổi biến để khử căn bậc hai. Với một lò xo, $U = \tfrac12 kx^2$ và $E = \tfrac12 kA^2$, và @eq:period-integral cho
 $$ T = 2\sqrt{\frac{m}{k}}\int_{-A}^{A}\frac{\mathrm{d}x}{\sqrt{A^2 - x^2}} = 2\pi\sqrt{\frac{m}{k}} , $$
-như nhau với mọi biên độ $A$. Trong phần lớn các hố thế khác, chu kì phụ thuộc vào biên độ. Con lắc có chiều dài $L$ là một trường hợp như vậy. Động năng của nó là $\tfrac12 mL^2\dot\theta^2$, nên góc $\theta$ thay cho $x$, $mL^2$ thay cho $m$, và $U = mgL(1 - \cos\theta)$. Các bước tương tự cho
+như nhau với mọi biên độ $A$. Trong phần lớn các hố thế khác, chu kì phụ thuộc vào biên độ. [Con lắc]{.idx key="con lắc!chu kì ở biên độ lớn"} có chiều dài $L$ là một trường hợp như vậy. Động năng của nó là $\tfrac12 mL^2\dot\theta^2$, nên góc $\theta$ thay cho $x$, $mL^2$ thay cho $m$, và $U = mgL(1 - \cos\theta)$. Các bước tương tự cho
 $$ T = 4\sqrt{\frac{L}{2g}}\int_0^{\theta_0}\frac{\mathrm{d}\theta}{\sqrt{\cos\theta - \cos\theta_0}} , $$
 trong đó $\theta_0$ là biên độ. @fig:quadrature-period vẽ đồ thị của tích phân này. Ở $30^\circ$, chu kì dài hơn $2\pi\sqrt{L/g}$ 1,7 phần trăm, và ở $90^\circ$, chu kì dài hơn 18 phần trăm.
 

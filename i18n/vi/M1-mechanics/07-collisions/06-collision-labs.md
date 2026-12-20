@@ -1,7 +1,7 @@
 ---
 title: "Thí nghiệm: quả bóng nảy và vụ va chạm DART"
 source: content/M1-mechanics/07-collisions/06-collision-labs.md
-source_hash: "a394e6d8"
+source_hash: "f2e8c722"
 translator: agent:m1ch07
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ Hai bài thí nghiệm đo các va chạm. Bài thứ nhất là một thí nghi
 ::: lab lab:bounce-restitution (Lần nảy của quả bóng, nghe bằng tai) {kind=home kit=phone}
 *Mục tiêu.* Đo hệ số phục hồi $e$ của ba quả bóng trên một sàn cứng, và tìm xem $e$ thay đổi thế nào theo tốc độ va chạm.
 
-*Dụng cụ.* Một điện thoại có ứng dụng phyphox [@staacks2018]. Ba quả bóng nảy tốt, ví dụ một quả bóng quần vợt, một quả bóng golf và một quả bóng cao su cứng. Một thước dây và một sàn cứng, phẳng bằng đá, gạch lát hoặc bê tông. Một căn phòng yên tĩnh.
+*Dụng cụ.* Một điện thoại có ứng dụng [phyphox]{.idx} [@staacks2018]. Ba quả bóng nảy tốt, ví dụ một quả bóng quần vợt, một quả bóng golf và một quả bóng cao su cứng. Một thước dây và một sàn cứng, phẳng bằng đá, gạch lát hoặc bê tông. Một căn phòng yên tĩnh.
 
 ::: safety
 Dùng những quả bóng không thể vỡ, và không dùng bi thủy tinh hay bi thép trên sàn gạch. Dọn trống sàn quanh điểm thả, để không ai giẫm lên một quả bóng đang lăn. Thả quả bóng, đừng ném nó, và giữ mặt tránh xa phương nảy của quả bóng.

@@ -16,7 +16,7 @@ Two forces of the same size and opposite directions on a ruler, seen from above.
 
 The turning effect of a force is its torque, from Chapter 8. Take a point $O$, and let $\mathbf{r}$ be the vector from $O$ to the point where the force $\mathbf{F}$ acts. The torque of $\mathbf{F}$ about $O$ is $\boldsymbol{\tau} = \mathbf{r}\times\mathbf{F}$. In this chapter all forces lie in the $x$-$y$ plane, so each torque points along $z$, and its one component is
 $$ \tau_z = xF_y - yF_x . $$ {#eq:torque-plane}
-Its size is $Fd$, where the lever arm $d$ is the distance from $O$ to the line of the force. The sign is positive when the force turns the body counterclockwise about $O$, and negative when it turns it clockwise. The unit is the newton metre, N m. A pair of equal and opposite forces on two parallel lines, as in @fig:equilibrium-two-conditions (b), is a couple. Its net force is zero and its torque is $Fd$.
+Its size is $Fd$, where the lever arm $d$ is the distance from $O$ to the line of the force. The sign is positive when the force turns the body counterclockwise about $O$, and negative when it turns it clockwise. The unit is the newton metre, N m. A pair of equal and opposite forces on two parallel lines, as in @fig:equilibrium-two-conditions (b), is a [couple]{.idx}. Its net force is zero and its torque is $Fd$.
 
 ## The conditions from Newton's laws
 
@@ -71,7 +71,7 @@ The forces are vertical, so only the horizontal distances enter, and $Q$ gives t
 
 When all forces lie in one plane, the vector equations of @def:static-equilibrium become three equations for numbers:
 $$ \sum F_x = 0 , \qquad \sum F_y = 0 , \qquad \sum \tau_z = 0 \ \text{about one point.} $$ {#eq:three-equations}
-Three equations can fix at most three unknowns: the size and direction of the force at a hinge (two numbers) and the tension in a cable, for example. You may replace one of the force equations by a torque equation about a second point, or both by torques about three points that are not on one line. The set stays equivalent to @eq:three-equations, and it is often shorter to solve.
+Three equations can fix at most three unknowns: the size and direction of the force at a [hinge]{.idx} (two numbers) and the tension in a cable, for example. You may replace one of the force equations by a torque equation about a second point, or both by torques about three points that are not on one line. The set stays equivalent to @eq:three-equations, and it is often shorter to solve.
 
 ## The method
 

@@ -26,7 +26,7 @@ All the bodies of this book, except in the last part of this section, are in a u
 
 Hang a flat body, such as a piece of card, from a pin through a point $A$ near its edge, so that it can turn freely. It swings, and comes to rest. At rest the net torque about the pin is zero. Two forces act: the force of the pin, which has no torque about the pin, and the weight at the centre of gravity. So the weight must have no torque either, and its line must pass through the pin. The centre of gravity lies on the vertical line through $A$.
 
-Hang a plumb line, a thread with a small weight, from the same pin, and draw its line on the card. Then hang the card from a second point $B$, and draw the second line. The centre of gravity lies on both lines, so it is the point where they cross, as @fig:plumb-line-cg shows. A third hanging gives a third line through the same point, and that is a check of the work.
+Hang a [plumb line]{.idx}, a thread with a small weight, from the same pin, and draw its line on the card. Then hang the card from a second point $B$, and draw the second line. The centre of gravity lies on both lines, so it is the point where they cross, as @fig:plumb-line-cg shows. A third hanging gives a third line through the same point, and that is a check of the work.
 
 ::: figure fig:plumb-line-cg {fig=m1-10-plumb-line-cg width=1}
 A card of irregular shape hangs from a pin, first through the point $A$, then through the point $B$. Each time a plumb line marks the vertical through the pin. The two lines cross at the centre of gravity G. The shape and the point G are computed: G is the centroid of the polygon, and in each panel the card is turned until G is straight below the pin.
@@ -74,7 +74,7 @@ With $g(z) = g_0 R^2/(R + z)^2 \approx g_0(1 - 2z/R)$, where $R$ is the radius o
 A uniform tower in the field of the Earth, tilted, not to scale. The arrows show the weights of equal slices, which get shorter toward the top because the field gets weaker. The centre of mass CM is at half the height. The centre of gravity G, where the whole weight acts, is a little lower. For a tower of $\qty{830}{m}$ the gap is $\qty{1.8}{cm}$; the drawing makes it much larger.
 :::
 
-The gap is less than the width of a brick, so engineers ignore it. It matters for a long satellite in orbit. There the small difference of the weights at its two ends gives a torque, and this torque turns the satellite until its long axis points at the Earth. In a field that is not uniform the centre of gravity also depends on how the body is turned, so it is a useful point only when the field is nearly uniform.
+The gap is less than the width of a brick, so engineers ignore it. It matters for a long satellite in orbit. There the small difference of the weights at its two ends gives a torque, and this torque turns the satellite until its long axis points at the Earth. In a [field that is not uniform]{.idx key="centre of gravity!in a field that is not uniform"} the centre of gravity also depends on how the body is turned, so it is a useful point only when the field is nearly uniform.
 
 ::: check chk:centre-of-gravity
 1. Where is the centre of gravity of a uniform ring? Of a uniform L made of two equal rods?

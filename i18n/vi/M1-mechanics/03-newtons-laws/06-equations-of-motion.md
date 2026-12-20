@@ -1,12 +1,12 @@
 ---
 title: Giải phương trình chuyển động
 source: content/M1-mechanics/03-newtons-laws/06-equations-of-motion.md
-source_hash: "c1763798"
+source_hash: "4110cf88"
 translator: agent:m1ch03
 reviewed_by: ""
 ---
 
-Giản đồ lực và định luật 2 cho ta phương trình chuyển động @eq:equation-of-motion, $m\ddot{x} = F(t, x, v)$. Muốn dự đoán chuyển động, ta phải giải phương trình này. Có ba loại lực cho một phương trình giải được bằng tay: lực chỉ phụ thuộc thời gian, chỉ phụ thuộc vận tốc, hoặc chỉ phụ thuộc vị trí. Với mọi lực khác, máy tính đi từng bước nhỏ theo thời gian. Mục này giải ba trường hợp đó bằng tay, khớp một mô hình vận động viên chạy nước rút với một cuộc đua thật, rồi thực hiện những bước đầu tiên của một phương pháp số.
+Giản đồ lực và định luật 2 cho ta phương trình chuyển động @eq:equation-of-motion, $m\ddot{x} = F(t, x, v)$. Muốn dự đoán chuyển động, ta phải giải phương trình này. Có ba loại lực cho một phương trình giải được bằng tay: lực chỉ phụ thuộc thời gian, chỉ phụ thuộc vận tốc, hoặc chỉ phụ thuộc vị trí. Với mọi lực khác, máy tính đi từng bước nhỏ theo thời gian. Mục này giải ba trường hợp đó bằng tay, khớp một mô hình [vận động viên chạy nước rút]{.idx key="mô hình vận động viên chạy nước rút"} với một cuộc đua thật, rồi thực hiện những bước đầu tiên của một phương pháp số.
 
 ## Lực phụ thuộc thời gian
 
@@ -30,7 +30,7 @@ Một cú đá thật có lực lúc đầu tăng rồi giảm, trong khoảng \
 
 ## Lực phụ thuộc vận tốc
 
-Lực cản của không khí hay của nước phụ thuộc vận tốc. Khi lực là $F(v)$, định luật 2 là $m\,\mathrm{d}v/\mathrm{d}t = F(v)$. Đưa mọi $v$ về một vế và $t$ về vế kia, rồi lấy tích phân hai vế. Phương pháp này là phương pháp tách biến (math3:N1, Chương 17).
+[Lực cản]{.idx key="lực cản"} của không khí hay của nước phụ thuộc vận tốc. Khi lực là $F(v)$, định luật 2 là $m\,\mathrm{d}v/\mathrm{d}t = F(v)$. Đưa mọi $v$ về một vế và $t$ về vế kia, rồi lấy tích phân hai vế. Phương pháp này là phương pháp tách biến (math3:N1, Chương 17).
 
 ::: derivation der:linear-drag-velocity (Vận tốc dưới một lực không đổi và một lực cản tuyến tính)
 Một vật khối lượng $m$ bắt đầu chuyển động từ trạng thái nghỉ. Một lực không đổi $F_0$ đẩy nó, và một lực cản $bv$ giữ nó lại. Đặt $\tau = m/b$, để lực cản là $mv/\tau$. Định luật 2 là
@@ -99,7 +99,7 @@ Lực cản của không khí là $\tfrac{1}{2}C_\mathrm{D}\rho Av^2$ (Chương 
 
 Phần lớn các lực phụ thuộc đồng thời vào $t$, $x$ và $v$, và khi đó không có công thức nào giải được phương trình. Khi đó máy tính đi từng bước nhỏ theo thời gian. Kí hiệu $x_n$ và $v_n$ là vị trí và vận tốc tại $t_n = n\,\Delta t$, với bước $\Delta t$. Trong một bước ngắn, coi gia tốc và vận tốc là không đổi và bằng giá trị của chúng ở đầu bước:
 $$ v_{n+1} = v_n + a_n\,\Delta t, \qquad x_{n+1} = x_n + v_n\,\Delta t, \qquad a_n = \frac{F(t_n, x_n, v_n)}{m}. $$ {#eq:euler}
-Đây là phương pháp Euler (math3:N1, Chương 17). Mỗi bước chỉ dùng những gì ta biết ở đầu bước.
+Đây là [phương pháp Euler]{.idx} (math3:N1, Chương 17). Mỗi bước chỉ dùng những gì ta biết ở đầu bước.
 
 ::: example ex:euler-step (Một bước Euler bằng tay)
 Lấy một mô hình chạy nước rút đã làm tròn với $F/m = (\qty{10}{m/s^2}) - v/(\qty{1.0}{s})$, từ trạng thái nghỉ, và bước $\Delta t = \qty{0.1}{s}$. Thực hiện ba bước Euler và so sánh với @eq:linear-drag-v.
@@ -118,7 +118,7 @@ return State{
 }
 ```
 
-Phương pháp điểm giữa thực hiện bước với gia tốc và vận tốc ở giữa bước. Trước hết nó đi nửa bước bằng phương pháp Euler, rồi dùng các giá trị ở đó cho cả bước:
+[Phương pháp điểm giữa]{.idx key="phương pháp điểm giữa"} thực hiện bước với gia tốc và vận tốc ở giữa bước. Trước hết nó đi nửa bước bằng phương pháp Euler, rồi dùng các giá trị ở đó cho cả bước:
 
 ```go file=examples/M1/newton1d/newton1d.go region=midpoint
 a := f(s.T, s.X, s.V) / m

@@ -7,7 +7,7 @@ Two labs measure collisions. The first is a home lab: a phone listens to a ball 
 ::: lab lab:bounce-restitution (The bounce of a ball, by ear) {kind=home kit=phone}
 *Goal.* Measure the coefficient of restitution $e$ of three balls on a hard floor, and find how $e$ changes with the speed of impact.
 
-*Kit.* A phone with the app phyphox [@staacks2018]. Three balls that bounce well, for example a tennis ball, a golf ball and a hard rubber ball. A tape measure and a hard, flat floor of stone, tiles or concrete. A quiet room.
+*Kit.* A phone with the app [phyphox]{.idx} [@staacks2018]. Three balls that bounce well, for example a tennis ball, a golf ball and a hard rubber ball. A tape measure and a hard, flat floor of stone, tiles or concrete. A quiet room.
 
 ::: safety
 Use balls that cannot break, and no glass marbles or steel balls on tiles. Clear the floor around the drop point, so that nobody steps on a rolling ball. Drop the ball, do not throw it, and keep the face away from the line of the bounce.

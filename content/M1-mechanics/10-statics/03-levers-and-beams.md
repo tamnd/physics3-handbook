@@ -6,7 +6,7 @@ A crowbar lifts a heavy stone with a small push. A plank across a stream carries
 
 ## The law of the lever
 
-A lever is a rigid bar that turns about a fixed point, the fulcrum. Push down on one end with the force $F_1$ at the distance $d_1$ from the fulcrum, and the other end lifts a load with the force $F_2$ at the distance $d_2$. Take the torques about the fulcrum. The force of the fulcrum has no lever arm there, and if the weight of the bar is small or acts at the fulcrum, two torques are left.
+A lever is a rigid bar that turns about a fixed point, the [fulcrum]{.idx}. Push down on one end with the force $F_1$ at the distance $d_1$ from the fulcrum, and the other end lifts a load with the force $F_2$ at the distance $d_2$. Take the torques about the fulcrum. The force of the fulcrum has no lever arm there, and if the weight of the bar is small or acts at the fulcrum, two torques are left.
 
 ::: derivation der:lever-law (The law of the lever)
 For a lever at rest, with the forces $F_1$ and $F_2$ at a right angle to the bar, the torque equation about the fulcrum is $F_1 d_1 - F_2 d_2 = 0$. So
@@ -16,7 +16,7 @@ If the forces are not at a right angle to the bar, $d_1$ and $d_2$ are the lever
 
 The **law of the lever** is @eq:lever-law: the forces on a lever at rest are in the inverse ratio of their lever arms. A long arm on your side and a short arm on the side of the load give a large force on the load. The lever does not give energy for free. When the bar turns by a small angle, your end moves $d_1/d_2$ times as far as the load, so the work $F_1 d_1\,\Delta\theta$ that you do equals the work $F_2 d_2\,\Delta\theta$ done on the load.
 
-@fig:lever-law shows the three places of the fulcrum. In a crowbar or a see-saw the fulcrum lies between the two forces. In a wheelbarrow the load lies between the fulcrum, the axle, and your hands, so you lift less than the load. In tweezers and in your forearm the effort lies between the fulcrum and the load, so the effort is larger than the load, and the load moves farther and faster than the effort.
+@fig:lever-law shows the three places of the fulcrum. In a [crowbar]{.idx} or a see-saw the fulcrum lies between the two forces. In a [wheelbarrow]{.idx} the load lies between the fulcrum, the axle, and your hands, so you lift less than the load. In tweezers and in your forearm the effort lies between the fulcrum and the load, so the effort is larger than the load, and the load moves farther and faster than the effort.
 
 ::: figure fig:lever-law {fig=m1-10-lever-law width=1}
 Three levers. (a) A crowbar: the fulcrum is between the effort $F_1$ and the load $F_2$. (b) A wheelbarrow: the load is between the fulcrum, the axle, and the effort. (c) The forearm: the effort of the muscle is between the fulcrum, the elbow, and the load in the hand. In each panel the lever arms are to one scale and the forces to another, and $F_1 d_1 = F_2 d_2$. Panels (b) and (c) use the numbers of the text.
@@ -56,7 +56,7 @@ A plank of $\qty{30}{kg}$ on two supports, with a person of $\qty{60}{kg}$ at th
 
 ## The cantilever
 
-A beam held at one end only is a cantilever: a balcony, a shelf on a wall, a diving board. If a single support held the end at one point, the beam would turn about that point and fall. So a cantilever needs a holder that gives a torque too. A diving board does this with two supports close together: a bolt at the end, which pulls down, and a support a little farther out, which pushes up.
+A beam held at one end only is a [cantilever]{.idx}: a balcony, a shelf on a wall, a diving board. If a single support held the end at one point, the beam would turn about that point and fall. So a cantilever needs a holder that gives a torque too. A diving board does this with two supports close together: a bolt at the end, which pulls down, and a support a little farther out, which pushes up.
 
 ::: example ex:diving-board (The forces on a diving board)
 A uniform diving board is $\qty{4.0}{m}$ long and has a mass of $\qty{30}{kg}$. A bolt holds its back end down, and a support $\qty{1.2}{m}$ from the back end holds it up. A diver of $\qty{60}{kg}$ stands at the front end, as in @fig:cantilever (a). Find the forces of the bolt and of the support.
@@ -76,7 +76,7 @@ A beam built into a wall works the same way, as @fig:cantilever (b) shows. The w
 
 ## The forearm
 
-Your forearm is a lever of the third kind, with the elbow as the fulcrum. The biceps muscle pulls up on the forearm a few centimetres from the elbow, and the load in the hand is far out. So the muscle must pull much harder than the weight of the load.
+Your [forearm]{.idx} is a lever of the third kind, with the elbow as the fulcrum. The [biceps]{.idx} muscle pulls up on the forearm a few centimetres from the elbow, and the load in the hand is far out. So the muscle must pull much harder than the weight of the load.
 
 ::: example ex:biceps (The force of the biceps)
 You hold a load of $\qty{5.0}{kg}$ in your hand, with the forearm level and the upper arm vertical, as in @fig:forearm. Take typical values for an adult. The biceps pulls straight up at $\qty{4.0}{cm}$ from the joint of the elbow, and the load is $\qty{33}{cm}$ from the elbow. The forearm and the hand have a mass of $\qty{1.5}{kg}$, with their centre of gravity $\qty{17}{cm}$ from the elbow. Find the force of the biceps and the force of the upper arm on the forearm at the elbow.
@@ -98,7 +98,7 @@ A muscle that pulls near the joint is weak for holding a load, but it moves the 
 
 ## A frame of triangles
 
-A truss is a frame of straight members joined at their ends, as in roofs, cranes and many bridges. In a simple model each joint is a pin that cannot give a torque, and the loads act only at the joints. Then each member has forces only at its two ends, and for it to be at rest these must be equal, opposite and along the member. So each member is in tension or in compression along its length, and the equilibrium of each joint as a point gives the forces in the members.
+A [truss]{.idx} is a frame of straight members joined at their ends, as in roofs, cranes and many bridges. In a simple model each joint is a pin that cannot give a torque, and the loads act only at the joints. Then each member has forces only at its two ends, and for it to be at rest these must be equal, opposite and along the member. So each member is in tension or in compression along its length, and the equilibrium of each joint as a point gives the forces in the members.
 
 ::: example ex:roof-truss (The forces in a roof truss)
 Two rafters of a roof meet at the top at $30^\circ$ to the horizontal, and a level tie joins their lower ends, as in @fig:truss. The truss rests on two walls under its lower corners. A load of $\qty{2.0}{kN}$ acts at the top joint. Ignore the weight of the members. Find the force in each rafter and in the tie.

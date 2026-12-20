@@ -1,12 +1,12 @@
 ---
 title: Va chạm trong một chiều
 source: content/M1-mechanics/07-collisions/01-collisions-in-1d.md
-source_hash: "23e00060"
+source_hash: "491630f0"
 translator: agent:m1ch07
 reviewed_by: ""
 ---
 
-Hai xe lăn về phía nhau trên một đường ray thẳng, va vào nhau rồi rời xa nhau. Chương 5 đã cho một quy luật của va chạm: động lượng toàn phần như nhau trước và sau va chạm. Nhưng có hai tốc độ cần tìm sau va chạm, và một phương trình không thể cho hai ẩn số. Mục này bổ sung quy luật thứ hai cho hai trường hợp: va chạm trong đó các vật dính vào nhau, và va chạm trong đó không có động năng nào bị mất.
+Hai xe lăn về phía nhau trên một đường ray thẳng, va vào nhau rồi rời xa nhau. Chương 5 đã cho một quy luật của [va chạm]{.idx sub="một chiều"}: động lượng toàn phần như nhau trước và sau va chạm. Nhưng có hai tốc độ cần tìm sau va chạm, và một phương trình không thể cho hai ẩn số. Mục này bổ sung quy luật thứ hai cho hai trường hợp: va chạm trong đó các vật dính vào nhau, và va chạm trong đó không có động năng nào bị mất.
 
 ## Mô hình va chạm ngắn
 
@@ -124,7 +124,7 @@ Vị trí của các xe trong @ex:elastic-two-carts theo thời gian. Trước v
 $$ \frac{v_{1\mathrm{f}}}{v_{1\mathrm{i}}} = \frac{1 - q}{1 + q} , \qquad \frac{v_{2\mathrm{f}}}{v_{1\mathrm{i}}} = \frac{2}{1 + q} . $$ {#eq:elastic-at-rest}
 @fig:elastic-1d-solution vẽ đồ thị của cả hai. Có ba trường hợp đáng ghi nhớ.
 
-- *Khối lượng bằng nhau*, $q = 1$. Vật đang chuyển động dừng lại, và vật đang đứng yên chuyển động với toàn bộ vận tốc. Hai vật trao đổi vận tốc cho nhau. Một cú đánh trực diện trong bi-a và các tiếng lách cách của con lắc Newton diễn ra theo cách này.
+- *Khối lượng bằng nhau*, $q = 1$. Vật đang chuyển động dừng lại, và vật đang đứng yên chuyển động với toàn bộ vận tốc. Hai vật trao đổi vận tốc cho nhau. Một cú đánh trực diện trong bi-a và các tiếng lách cách của [con lắc Newton]{.idx} diễn ra theo cách này.
 - *Một vật nặng va vào một vật nhẹ*, $q \to 0$. Vật nặng tiếp tục chuyển động gần như trước, và vật nhẹ bay đi với tốc độ gần bằng $2v_{1\mathrm{i}}$. Một quả bóng bowling va vào một quả bóng bàn đang đứng yên làm quả bóng bàn bay đi với tốc độ gần gấp đôi tốc độ của quả bóng bowling.
 - *Một vật nhẹ va vào một vật nặng*, $q \to \infty$. Vật nặng hầu như không chuyển động, và vật nhẹ nảy ngược lại với gần như toàn bộ tốc độ của nó. Một quả bóng đập vào tường xảy ra như vậy.
 

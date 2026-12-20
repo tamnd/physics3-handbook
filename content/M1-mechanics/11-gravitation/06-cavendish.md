@@ -2,7 +2,7 @@
 title: Weighing the Earth
 ---
 
-The field at the surface of the Earth gives the product $GM_\oplus = g_\text{s}R_\oplus^2$, and the orbits of satellites give it to many digits. To find the mass $M_\oplus$ by itself, or the mean density of the Earth, we must know $G$. Then we must measure the pull between two bodies of known mass in a laboratory. @ex:two-balls showed that this pull is about a thousand millionth of the weight of the bodies. Henry Cavendish measured it in 1798 with a balance that John Michell had designed and built [@cavendish1798]. This section explains his balance, finds $G$ from it, and tells why $G$ is still the least well known of the fundamental constants.
+The field at the surface of the Earth gives the product $GM_\oplus = g_\text{s}R_\oplus^2$, and the orbits of satellites give it to many digits. To find the mass $M_\oplus$ by itself, or the [mean density of the Earth]{.idx key="density of the Earth"}, we must know $G$. Then we must measure the pull between two bodies of known mass in a laboratory. @ex:two-balls showed that this pull is about a thousand millionth of the weight of the bodies. [Henry Cavendish]{.idx key="Cavendish, Henry"} measured it in 1798 with a balance that [John Michell]{.idx key="Michell, John"} had designed and built [@cavendish1798]. This section explains his balance, finds $G$ from it, and tells why $G$ is still the least well known of the fundamental constants.
 
 ## The torsion balance
 
@@ -68,7 +68,7 @@ The 29 values are the data of @lab:cavendish.
 
 ## G today
 
-Since 1798 many laboratories have measured $G$, with torsion balances, with pendulums, with beams that tilt and with clouds of cold atoms in free fall. The CODATA adjustment of 2022 gives
+Since 1798 many laboratories have measured $G$, with torsion balances, with pendulums, with beams that tilt and with clouds of cold atoms in free fall. The [CODATA]{.idx} adjustment of 2022 gives
 $$ G = \const[full]{G} , $$
 a relative standard uncertainty of 2.2 parts in $10^5$ [@mohr2025]. The masses of the electron and the proton are known to about 3 parts in $10^{10}$, more than ten thousand times better. Three facts make $G$ hard to measure.
 

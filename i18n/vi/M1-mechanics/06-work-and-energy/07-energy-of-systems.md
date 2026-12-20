@@ -1,7 +1,7 @@
 ---
 title: Năng lượng của hệ
 source: content/M1-mechanics/06-work-and-energy/07-energy-of-systems.md
-source_hash: "fe5f4cbc"
+source_hash: "038b313f"
 translator: agent:m1ch06
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Số hạng ở giữa bằng không. Vậy
 $$ K = K_\mathrm{cm} + K_\text{rel} , \qquad K_\mathrm{cm} = \tfrac12 M v_\mathrm{cm}^2 , \qquad K_\text{rel} = \sum_i \tfrac12 m_i v_i'^2 . $$ {#eq:k-cm-rel}
 :::
 
-Động năng của một hệ bằng động năng của toàn bộ khối lượng chuyển động cùng khối tâm, cộng với động năng của chuyển động so với khối tâm. @fig:km-and-krel minh hoạ cách chia này cho hai xe.
+[Động năng của một hệ]{.idx key="động năng!của một hệ"} bằng động năng của toàn bộ khối lượng chuyển động cùng khối tâm, cộng với động năng của chuyển động so với khối tâm. @fig:km-and-krel minh hoạ cách chia này cho hai xe.
 
 ::: figure fig:km-and-krel {fig=m1-06-km-and-krel width=1}
 (a) Một xe \qty{1.0}{kg} chuyển động với tốc độ \qty{4.0}{m/s} về phía một xe \qty{3.0}{kg} đang đứng yên. Khối tâm chuyển động với tốc độ \qty{1.0}{m/s}. (b) Cũng hai xe đó nhìn từ khối tâm: chúng chuyển động về phía nhau với tốc độ \qty{3.0}{m/s} và \qty{1.0}{m/s}. (c) Các cột năng lượng: tổng $K = \qty{8.0}{J}$ được chia thành $K_\mathrm{cm} = \qty{2.0}{J}$ và $K_\text{rel} = \qty{6.0}{J}$.
@@ -74,9 +74,9 @@ Cú nhảy cho thấy một hệ có thể có năng lượng mà khối tâm c�
 $$ E_\text{sys} = K + U + E_\text{int} . $$ {#eq:energy-of-system}
 :::
 
-Hết thí nghiệm này đến thí nghiệm khác, từ bánh xe cánh khuấy của Joule đến thử nghiệm va chạm trong @lab:crash-pulse, đều cho cùng một kết quả. Năng lượng của một hệ chỉ thay đổi do công của các ngoại lực tác dụng lên hệ, và do nhiệt lượng truyền vào hệ, phần mà tập T1 sẽ bổ sung:
+Hết thí nghiệm này đến thí nghiệm khác, từ [bánh xe cánh khuấy của Joule]{.idx} đến thử nghiệm va chạm trong @lab:crash-pulse, đều cho cùng một kết quả. Năng lượng của một hệ chỉ thay đổi do công của các ngoại lực tác dụng lên hệ, và do [nhiệt lượng]{.idx} truyền vào hệ, phần mà tập T1 sẽ bổ sung:
 $$ \Delta E_\text{sys} = W_\text{ext} . $$ {#eq:energy-system-balance}
-Đó là sự bảo toàn năng lượng. Chọn người và Trái Đất làm hệ trong một cú nhảy. Khi đó $W_\text{ext}$ bằng không trong lúc đạp, nên $\Delta K + \Delta U = -\Delta E_\text{int}$. Năng lượng hoá học của cơ bắp giảm \qty{618}{J} và còn hơn thế nữa, vì cơ bắp cũng nóng lên.
+Đó là sự [bảo toàn năng lượng]{.idx}. Chọn người và Trái Đất làm hệ trong một cú nhảy. Khi đó $W_\text{ext}$ bằng không trong lúc đạp, nên $\Delta K + \Delta U = -\Delta E_\text{int}$. Năng lượng hoá học của cơ bắp giảm \qty{618}{J} và còn hơn thế nữa, vì cơ bắp cũng nóng lên.
 
 ## Năng lượng của lực ma sát đi đâu
 

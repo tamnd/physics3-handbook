@@ -1,7 +1,7 @@
 ---
 title: Chuyển động ném
 source: content/M1-mechanics/02-motion-in-space/03-projectiles.md
-source_hash: "6922651d"
+source_hash: "b204695c"
 translator: agent:m1ch02
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ Một quả bóng rời khỏi bàn tay hay mặt bàn chuyển động trên m�
 ## Mô hình {#sec:projectile-model}
 
 ::: definition def:projectile-motion (Chuyển động ném)
-**Chuyển động ném** là chuyển động của một vật có gia tốc bằng vectơ không đổi $\mathbf{g}$, có độ lớn $g$ và hướng xuống. Một vật chuyển động ném gọi là vật bị ném.
+**Chuyển động ném** là chuyển động của một vật có gia tốc bằng vectơ không đổi $\mathbf{g}$, có độ lớn $g$ và hướng xuống. Một vật chuyển động ném gọi là [vật bị ném]{.idx}.
 :::
 
 Một quả bóng bị ném không hoàn toàn là một vật bị ném theo nghĩa này. Không khí đẩy lên nó, Trái Đất quay bên dưới nó, và $\mathbf{g}$ thay đổi một chút từ nơi này sang nơi khác. Định nghĩa mô tả một mô hình, và ta phải nói rõ mô hình đúng ở đâu.
@@ -53,13 +53,13 @@ Khử $t$ trong @eq:projectile-position. Với $\cos\theta \neq 0$, $t = x/(v_0\
 
 $$ y = x\tan\theta - \frac{g}{2v_0^2\cos^2\theta}\,x^2. $$ {#eq:projectile-path}
 
-Đây là một parabol quay bề lõm xuống dưới, có trục thẳng đứng. @fig:projectile-parabola cho thấy ba đường đi với $\qty{20}{m/s}$. Trong sách trực tuyến, bạn có thể thay đổi góc ném và đọc tầm xa.
+Đây là một [parabol]{.idx} quay bề lõm xuống dưới, có trục thẳng đứng. @fig:projectile-parabola cho thấy ba đường đi với $\qty{20}{m/s}$. Trong sách trực tuyến, bạn có thể thay đổi góc ném và đọc tầm xa.
 
 ::: figure fig:projectile-parabola {fig=m1-02-projectile-parabola interactive=projectile width=0.9}
 Các đường đi với $\qty{20}{m/s}$ trong chân không, theo các góc 30°, 45° và 60°. Đường đi theo góc 45° đi xa nhất, $\qty{40.8}{m}$. Các đường đi theo góc 30° và 60° chạm đất tại cùng một điểm, cách $\qty{35.3}{m}$, nhưng đường đi theo góc 60° lên cao gấp ba lần.
 :::
 
-**Tầm xa** của một vật bị ném là khoảng cách theo phương ngang từ điểm ném đến điểm mà vật trở về độ cao của điểm ném. Cùng với độ cao và thời gian bay, nó suy ra từ @eq:projectile-position.
+**Tầm xa** của một vật bị ném là khoảng cách theo phương ngang từ điểm ném đến điểm mà vật trở về độ cao của điểm ném. Cùng với độ cao và [thời gian bay]{.idx}, nó suy ra từ @eq:projectile-position.
 
 ::: derivation der:projectile-range (Thời gian bay, tầm xa và độ cao)
 Một vật bị ném rời mặt đất phẳng với tốc độ $v_0$ theo góc $\theta$, với $0 < \theta < \pi/2$, và chạm đất ở cùng độ cao. Nó chạm đất khi $y = 0$ với $t > 0$. Theo @eq:projectile-position, $y = t\,(v_0\sin\theta - \tfrac12 g t)$, bằng không tại $t = 0$ và tại $t_\text{f} = 2v_0\sin\theta/g$, thời gian bay. Tầm xa là $R = x(t_\text{f}) = 2v_0^2\sin\theta\cos\theta/g = v_0^2\sin 2\theta/g$. Ở đỉnh $v_y = 0$, nên đỉnh ở thời điểm $t_\text{f}/2$, và độ cao lớn nhất là $y(t_\text{f}/2) = v_0^2\sin^2\theta/g - v_0^2\sin^2\theta/(2g)$. Gộp lại,
@@ -133,7 +133,7 @@ Giữ cố định tốc độ $v_0$ và thay đổi góc. Vật bị ném có t
 
 $$ x^2 - 4\,\frac{gx^2}{2v_0^2}\left(y + \frac{gx^2}{2v_0^2}\right) \geq 0 \quad\Longleftrightarrow\quad y \leq \frac{v_0^2}{2g} - \frac{g}{2v_0^2}\,x^2. $$ {#eq:safety-envelope}
 
-Đường cong ứng với dấu bằng là một parabol, đường bao của các đường đi, còn gọi là parabol an toàn. @fig:safety-envelope vẽ nó với $\qty{10}{m/s}$. Mỗi đường đi chạm nó tại một điểm, nơi hai nghiệm của @eq:aim-quadratic trùng nhau. Đỉnh của nó ở độ cao $v_0^2/(2g) = \qty{5.10}{m}$, độ cao của một quả bóng ném thẳng lên, và nó cắt mặt đất tại $v_0^2/g = \qty{10.2}{m}$, tầm xa lớn nhất. Một khán giả đứng ngoài parabol này an toàn trước một quả bóng ném với $\qty{10}{m/s}$, theo mọi góc. Cùng lập luận đó cho vùng mà các mảnh pháo hoa có thể đến, và @exr:envelope yêu cầu bạn tìm tiêu điểm của parabol.
+Đường cong ứng với dấu bằng là một parabol, [đường bao]{.idx} của các đường đi, còn gọi là [parabol an toàn]{.idx}. @fig:safety-envelope vẽ nó với $\qty{10}{m/s}$. Mỗi đường đi chạm nó tại một điểm, nơi hai nghiệm của @eq:aim-quadratic trùng nhau. Đỉnh của nó ở độ cao $v_0^2/(2g) = \qty{5.10}{m}$, độ cao của một quả bóng ném thẳng lên, và nó cắt mặt đất tại $v_0^2/g = \qty{10.2}{m}$, tầm xa lớn nhất. Một khán giả đứng ngoài parabol này an toàn trước một quả bóng ném với $\qty{10}{m/s}$, theo mọi góc. Cùng lập luận đó cho vùng mà các mảnh pháo hoa có thể đến, và @exr:envelope yêu cầu bạn tìm tiêu điểm của parabol.
 
 ::: figure fig:safety-envelope {fig=m1-02-safety-envelope width=0.85}
 Các đường đi với $\qty{10}{m/s}$ từ một điểm, theo các góc từ 10° đến 85° cách nhau 5°, cùng với đường bao của chúng (đứt nét), parabol an toàn. Không đường đi nào cắt qua nó.
@@ -141,7 +141,7 @@ Các đường đi với $\qty{10}{m/s}$ từ một điểm, theo các góc từ
 
 ## Phép thử của Galilei {#sec:galileo-folio}
 
-Galilei không có đồng hồ nào đo được một lần rơi $\qty{0.4}{s}$ chính xác đến 1 phần trăm. Ông tìm ra parabol theo một con đường khác. Một trang trong các ghi chép của ông về chuyển động là tờ 116v của bản thảo Ms. Gal. 72 ở Firenze. Trên đó, ông cho một quả cầu lăn xuống một mặt phẳng nghiêng từ một độ cao đo được $h$ rồi chạy lên một mặt bàn. Sau đó ông đo khoảng cách $d$ từ chân bàn đến điểm quả cầu chạm sàn [@drake1973; @naylor1976]. Đơn vị của ông là punto, khoảng $\qty{0.94}{mm}$. Drake đọc chiều cao của bàn là 828 punti, khoảng $\qty{0.78}{m}$. Trang này không ghi ngày; Drake xếp nó vào khoảng năm 1608.
+[Galilei]{.idx key="Galileo"} không có đồng hồ nào đo được một lần rơi $\qty{0.4}{s}$ chính xác đến 1 phần trăm. Ông tìm ra parabol theo một con đường khác. Một trang trong các ghi chép của ông về chuyển động là [tờ 116v]{.idx key="Galileo!tờ 116v"} của bản thảo Ms. Gal. 72 ở Firenze. Trên đó, ông cho một quả cầu lăn xuống một mặt phẳng nghiêng từ một độ cao đo được $h$ rồi chạy lên một mặt bàn. Sau đó ông đo khoảng cách $d$ từ chân bàn đến điểm quả cầu chạm sàn [@drake1973; @naylor1976]. Đơn vị của ông là punto, khoảng $\qty{0.94}{mm}$. Drake đọc chiều cao của bàn là 828 punti, khoảng $\qty{0.78}{m}$. Trang này không ghi ngày; Drake xếp nó vào khoảng năm 1608.
 
 | $h$ (punti) | 300 | 600 | 800 | 828 | 1000 |
 | --- | --- | --- | --- | --- | --- |
@@ -155,7 +155,7 @@ $$ d = A\sqrt{h}. $$ {#eq:galileo-model}
 Tờ 116v của Galilei vẽ lại từ các con số của nó, theo tỉ lệ tính bằng punti. Quả cầu rời mặt bàn cao 828 punti theo phương ngang sau khi đi xuống độ cao $h$, và chạm sàn ở khoảng cách $d$ ghi trên sàn. Các đường liền và đứt nét xen kẽ từ đường đi này sang đường đi kế tiếp.
 :::
 
-Một phép thử cần một độ bất định, và Galilei không cho độ bất định nào. Ta ước lượng nó từ độ tản mát của các điểm. Đường bình phương tối thiểu đi qua gốc tọa độ có $A = \sum d_i\sqrt{h_i}/\sum h_i = 47{,}09$ punti$^{1/2}$. Các phần dư $d_i - A\sqrt{h_i}$ là $-16$, $+19$, $-4$, $-15$ và $+11$ punti, và độ lệch chuẩn của chúng, với 4 bậc tự do, là 15 punti, khoảng 1,2 phần trăm của $d$. Khi đó độ bất định của $A$ là $15/\sqrt{\sum h_i} = 0{,}26$ punti$^{1/2}$, nên $A = 47{,}09(26)$ punti$^{1/2}$. @fig:galileo-fit cho thấy đường khớp với các vạch sai số 15 punti và các phần dư. Các phần dư không có xu hướng nào, nên quy luật $\sqrt{h}$ mô tả số liệu chính xác đến 1 hoặc 2 phần trăm.
+Một phép thử cần một độ bất định, và Galilei không cho độ bất định nào. Ta ước lượng nó từ độ tản mát của các điểm. [Đường bình phương tối thiểu]{.idx key="đường bình phương tối thiểu"} đi qua gốc tọa độ có $A = \sum d_i\sqrt{h_i}/\sum h_i = 47{,}09$ punti$^{1/2}$. Các phần dư $d_i - A\sqrt{h_i}$ là $-16$, $+19$, $-4$, $-15$ và $+11$ punti, và độ lệch chuẩn của chúng, với 4 bậc tự do, là 15 punti, khoảng 1,2 phần trăm của $d$. Khi đó độ bất định của $A$ là $15/\sqrt{\sum h_i} = 0{,}26$ punti$^{1/2}$, nên $A = 47{,}09(26)$ punti$^{1/2}$. @fig:galileo-fit cho thấy đường khớp với các vạch sai số 15 punti và các phần dư. Các phần dư không có xu hướng nào, nên quy luật $\sqrt{h}$ mô tả số liệu chính xác đến 1 hoặc 2 phần trăm.
 
 ::: figure fig:galileo-fit {fig=m1-02-galileo-fit width=1}
 Các khoảng cách của Galilei theo $\sqrt{h}$ với đường khớp $d = A\sqrt{h}$ (liền nét), và đường của một quả cầu lăn không trượt, $d = 2\sqrt{5hH/7}$ (đứt nét). Các vạch sai số, 15 punti, là độ tản mát của các phần dư; Galilei không ghi độ bất định nào. (b) Các phần dư.
@@ -174,7 +174,7 @@ Bố trí thí nghiệm, không theo tỉ lệ. Cây thước dốc từ chồng
 ::: lab lab:galileo-ramp (Mặt phẳng nghiêng của Galilei ở nhà) {kind=home kit=phone}
 Mục tiêu là đo $d$ theo $h$, kiểm tra $d \propto \sqrt{h}$, và so sánh $A$ của bạn với mô hình lăn $2\sqrt{5H/7}$.
 
-Bạn cần một cây thước có rãnh, hoặc hai cây thước dán cạnh nhau bằng băng dính để tạo thành một rãnh. Bạn cũng cần vài cuốn sách, một viên bi thủy tinh hoặc bi thép, một cái bàn, một thước dây, và vài tờ giấy cùng giấy than (hoặc một khay bột mì). Dây dọi là một sợi chỉ có buộc một đai ốc. Điện thoại phải quay được 120 hoặc 240 hình mỗi giây.
+Bạn cần một cây thước có rãnh, hoặc hai cây thước dán cạnh nhau bằng băng dính để tạo thành một rãnh. Bạn cũng cần vài cuốn sách, một viên bi thủy tinh hoặc bi thép, một cái bàn, một thước dây, và vài tờ giấy cùng giấy than (hoặc một khay bột mì). [Dây dọi]{.idx key="dây dọi"} là một sợi chỉ có buộc một đai ốc. Điện thoại phải quay được 120 hoặc 240 hình mỗi giây.
 
 ::: safety
 Bi trên sàn làm người ta trượt ngã: hãy đếm số bi trước và sau khi làm, và nhặt từng viên lên. Để bi xa tầm tay trẻ nhỏ, vì trẻ có thể nuốt chúng. Hãy chắc chắn rằng chồng sách không thể rơi khỏi bàn.

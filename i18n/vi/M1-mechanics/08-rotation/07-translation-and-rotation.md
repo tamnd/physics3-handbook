@@ -1,12 +1,12 @@
 ---
 title: Chuyển động tịnh tiến và chuyển động quay cùng lúc
 source: content/M1-mechanics/08-rotation/07-translation-and-rotation.md
-source_hash: "893e3890"
+source_hash: "29bd8631"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
 
-Một chiếc cờ lê bị ném đi lộn vòng trong không khí, và một con yo-yo quay tít khi rơi theo sợi dây của nó. Không vật nào quay quanh một trục cố định. Tuy vậy, chuyển động của mỗi vật lại đơn giản nếu ta nhìn nó theo đúng cách. Khối tâm chuyển động như một chất điểm, theo Chương 5, và vật quay quanh khối tâm của nó. Mục này cho thấy hai chuyển động tuân theo hai định luật riêng, và động năng tách thành hai phần riêng.
+Một chiếc cờ lê bị ném đi lộn vòng trong không khí, và một con [yo-yo]{.idx} quay tít khi rơi theo sợi dây của nó. Không vật nào quay quanh một trục cố định. Tuy vậy, chuyển động của mỗi vật lại đơn giản nếu ta nhìn nó theo đúng cách. Khối tâm chuyển động như một chất điểm, theo Chương 5, và vật quay quanh khối tâm của nó. Mục này cho thấy hai chuyển động tuân theo hai định luật riêng, và động năng tách thành hai phần riêng.
 
 ## Hai chuyển động của một vật rắn
 
@@ -22,7 +22,7 @@ Với một vật lăn, đây là @eq:rolling-energy. Nhưng @eq:kinetic-energy-
 
 ## Định luật quay đối với khối tâm
 
-Định luật $\tau = I\alpha$ của @eq:tau-i-alpha đúng với một trục cố định. Khối tâm của con yo-yo có gia tốc, nên trục của nó không cố định. Nhưng định luật vẫn đúng đối với trục đi qua khối tâm.
+Định luật $\tau = I\alpha$ của @eq:tau-i-alpha đúng với một trục cố định. Khối tâm của con yo-yo có gia tốc, nên trục của nó không cố định. Nhưng [định luật vẫn đúng đối với trục đi qua khối tâm]{.idx key="mômen lực!đối với khối tâm"}.
 
 ::: derivation der:tau-cm (Định luật quay đối với khối tâm)
 Với hạt $i$, định luật 2 là $m_i\mathbf{a}_i = \mathbf{F}_i + \sum_j \mathbf{F}_{ij}$, với ngoại lực $\mathbf{F}_i$ và các nội lực $\mathbf{F}_{ij}$. Nhân có hướng từ bên trái với $\mathbf{r}_i'$ và cộng trên mọi hạt:
@@ -55,10 +55,10 @@ Lực căng là $F_T = M(g - a) = \qty{0.050}{kg} \times (\const{g} - \qty{0.516
 (a) Một con yo-yo rơi khi dây của nó tháo ra khỏi trục bán kính $r$. (b) Giản đồ lực của nó: trọng lực $M\mathbf{g}$ tại tâm và lực căng $\mathbf{F}_T$ ở khoảng cách $r$ đến tâm.
 :::
 
-Ví dụ tiếp theo là một quả cầu bị trượt. Ở đây điểm tiếp xúc trượt, nên lực ma sát là ma sát trượt, và @eq:rolling-condition không đúng cho đến khi sự trượt dừng lại.
+Ví dụ tiếp theo là [một quả cầu bị trượt]{.idx key="sự trượt của quả cầu"}. Ở đây điểm tiếp xúc trượt, nên lực ma sát là ma sát trượt, và @eq:rolling-condition không đúng cho đến khi sự trượt dừng lại.
 
 ::: example ex:bowling-ball (Quả bóng bowling trượt rồi lăn)
-Một người chơi bowling ném một quả bóng bán kính $R = \qty{0.11}{m}$ dọc theo đường lăn với tốc độ $v_0 = \qty{8.0}{m/s}$, không có chuyển động quay. Quả bóng gần giống một quả cầu đặc đồng chất, và hệ số ma sát trượt giữa quả bóng và đường lăn là $\mu_k = \qty{0.10}{}$. Tìm thời điểm quả bóng bắt đầu lăn không trượt, quãng đường nó đã đi, và tốc độ của nó khi đó.
+Một [người chơi bowling ném một quả bóng]{.idx key="bóng bowling"} bán kính $R = \qty{0.11}{m}$ dọc theo đường lăn với tốc độ $v_0 = \qty{8.0}{m/s}$, không có chuyển động quay. Quả bóng gần giống một quả cầu đặc đồng chất, và hệ số ma sát trượt giữa quả bóng và đường lăn là $\mu_k = \qty{0.10}{}$. Tìm thời điểm quả bóng bắt đầu lăn không trượt, quãng đường nó đã đi, và tốc độ của nó khi đó.
 
 *Lời giải.* Lúc đầu, đáy của quả bóng trượt về phía trước trên đường lăn, nên lực ma sát trượt $F_f = \mu_kMg$ hướng về phía sau. Nó làm tâm chậm lại: theo @eq:cm-motion, $v = v_0 - \mu_kgt$. Mômen $F_fR$ của nó đối với tâm làm quả bóng quay nhanh dần: theo @eq:tau-cm, $\mu_kMgR = \tfrac25MR^2\alpha$, nên $\alpha = \tfrac52\mu_kg/R$ và $\omega R = \tfrac52\mu_kgt$. @fig:skid-to-roll cho thấy hai tốc độ này. Sự trượt dừng lại khi $v = \omega R$:
 $$ v_0 - \mu_kgt_1 = \tfrac52\mu_kgt_1 , \qquad t_1 = \frac{2v_0}{7\mu_kg} = \frac{2 \times \qty{8.0}{m/s}}{7 \times 0.10 \times \const{g}} = \qty{2.33}{s} . $$
@@ -80,7 +80,7 @@ Một quả bóng bowling $\qty{7}{kg}$ được đặt xuống không quay trê
 Ví dụ cuối cùng có một trục cố định, bản lề của một cây thước đang rơi. Bản lề đẩy lên cây thước, và ta tìm lực này từ chuyển động của khối tâm.
 
 ::: example ex:falling-stick (Cây thước rơi nhanh hơn hòn đá)
-Một cây thước mét khối lượng $M = \qty{0.10}{kg}$ và chiều dài $L = \qty{1.00}{m}$ quay trên một bản lề ở một đầu, như trong @fig:falling-stick. Bạn giữ nó nằm ngang rồi thả ra. Tìm gia tốc của đầu tự do và lực của bản lề tại thời điểm đầu tiên.
+Một [cây thước mét]{.idx key="cây thước rơi"} khối lượng $M = \qty{0.10}{kg}$ và chiều dài $L = \qty{1.00}{m}$ quay trên một bản lề ở một đầu, như trong @fig:falling-stick. Bạn giữ nó nằm ngang rồi thả ra. Tìm gia tốc của đầu tự do và lực của bản lề tại thời điểm đầu tiên.
 
 *Lời giải.* Trọng lực đặt tại tâm, cách bản lề $L/2$, và @eq:tau-i-alpha đối với bản lề cho $Mg\,L/2 = \tfrac13ML^2\alpha$. Vậy $\alpha = 3\const{g}/(2L) = \qty{14.7}{rad/s^2}$. Tại thời điểm đầu tiên $\omega = 0$, nên cây thước không có gia tốc hướng về bản lề. Đầu tự do có gia tốc $\alpha L = \tfrac32\const{g} = \qty{14.7}{m/s^2}$, hướng thẳng xuống. Tâm có gia tốc $\alpha L/2 = \tfrac34g$, và @eq:cm-motion cho lực $F$ của bản lề, hướng lên: $Mg - F = M\,\tfrac34g$, nên $F = \tfrac14M\const{g} = \qty{0.25}{N}$.
 

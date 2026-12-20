@@ -1,7 +1,7 @@
 ---
 title: Công
 source: content/M1-mechanics/06-work-and-energy/01-work.md
-source_hash: "476a1d62"
+source_hash: "950e4be8"
 translator: agent:m1ch06
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Bạn dùng một sợi dây kéo chiếc xe trượt tuyết trên mặt tuyế
 ::: definition def:work (Công của lực không đổi)
 Một lực không đổi $\mathbf{F}$ tác dụng lên một vật trong khi vật đi được độ dịch chuyển $\Delta\mathbf{r}$. **Công** của lực lên vật là tích vô hướng
 $$ W = \mathbf{F}\cdot\Delta\mathbf{r} = F\,\lvert\Delta\mathbf{r}\rvert\cos\theta , $$ {#eq:work-constant}
-trong đó $\theta$ là góc giữa $\mathbf{F}$ và $\Delta\mathbf{r}$. Đơn vị SI của công là jun: $\qty{1}{J} = \qty{1}{N m} = \qty{1}{kg m^2/s^2}$.
+trong đó $\theta$ là góc giữa $\mathbf{F}$ và $\Delta\mathbf{r}$. Đơn vị SI của công là [jun]{.idx}: $\qty{1}{J} = \qty{1}{N m} = \qty{1}{kg m^2/s^2}$.
 :::
 
 Hai dạng của @eq:work-constant nói cùng một điều. Tích vô hướng trong math3:S23, Chương 3, bằng độ dài của một vectơ nhân với độ dài cái bóng của vectơ kia trên nó. Vậy $W$ bằng độ lớn của độ dịch chuyển nhân với phần $F\cos\theta$ của lực dọc theo độ dịch chuyển, hoặc bằng độ lớn của lực nhân với phần của độ dịch chuyển dọc theo lực. Theo các thành phần, $W = F_x\Delta x + F_y\Delta y + F_z\Delta z$.
@@ -28,7 +28,7 @@ Công là một số, không phải một vectơ, và công có dấu. @fig:work
 Dấu của công. (a) Một lực có một phần dọc theo độ dịch chuyển thực hiện công dương. (b) Một lực vuông góc với độ dịch chuyển không thực hiện công. (c) Một lực có một phần ngược chiều độ dịch chuyển thực hiện công âm.
 :::
 
-Công gắn với một lực và một vật. Một vật chịu bốn lực thì có bốn công thực hiện lên nó, và tổng của chúng là công toàn phần $W_\text{net}$. Vì tích vô hướng có tính tuyến tính, khi các lực không đổi thì công toàn phần cũng là công của hợp lực: $W_\text{net} = \mathbf{F}_\text{net}\cdot\Delta\mathbf{r}$.
+Công gắn với một lực và một vật. Một vật chịu bốn lực thì có bốn công thực hiện lên nó, và tổng của chúng là [công toàn phần]{.idx} $W_\text{net}$. Vì tích vô hướng có tính tuyến tính, khi các lực không đổi thì công toàn phần cũng là công của hợp lực: $W_\text{net} = \mathbf{F}_\text{net}\cdot\Delta\mathbf{r}$.
 
 ::: example ex:sledge-work (Công lên chiếc xe trượt tuyết)
 Bạn kéo một chiếc xe trượt tuyết khối lượng $m = \qty{20}{kg}$ đi được $d = \qty{50}{m}$ trên mặt tuyết phẳng với tốc độ không đổi. Sợi dây hợp với mặt tuyết góc $\theta = 30^\circ$, và $\mu_k = 0{,}10$. Tìm lực căng và công của từng lực.
@@ -47,7 +47,7 @@ Công của lực căng là $W_T = F_T d\cos\theta = 21{,}4 \times 50 \times \qt
 Phần lớn các lực thay đổi khi vật chuyển động. Lò xo càng bị kéo dãn thì kéo lại càng mạnh, và một chiếc ô tô trên đường đồi chịu trọng lượng của nó theo một góc khác so với mặt đường tại mỗi điểm. Ta chia đường đi thành những đoạn ngắn, đủ nhỏ để lực gần như không đổi trên mỗi đoạn. Công trên đoạn $\Delta\mathbf{r}_i$ xấp xỉ bằng $\mathbf{F}_i\cdot\Delta\mathbf{r}_i$, và công trên toàn bộ đường đi xấp xỉ bằng tổng của các công đó. Khi các đoạn nhỏ dần, tổng trở thành một tích phân dọc theo đường đi.
 
 ::: definition def:work-line-integral (Công trên một đường đi)
-Một lực $\mathbf{F}(\mathbf{r})$ tác dụng lên một vật chuyển động dọc theo đường đi $C$ từ điểm A đến điểm B. Công của lực là tích phân đường
+Một lực $\mathbf{F}(\mathbf{r})$ tác dụng lên một vật chuyển động dọc theo đường đi $C$ từ điểm A đến điểm B. Công của lực là [tích phân đường]{.idx}
 $$ W_{A\to B} = \int_C \mathbf{F}\cdot\mathrm{d}\mathbf{r} = \int_C (F_x\,\mathrm{d}x + F_y\,\mathrm{d}y + F_z\,\mathrm{d}z) . $$ {#eq:work-line-integral}
 :::
 
@@ -85,7 +85,7 @@ Hai đường đi từ A đến B trong một mặt phẳng thẳng đứng. Tr�
 
 ## Công của lực ma sát phụ thuộc vào đường đi
 
-Lực ma sát trượt hành xử theo một cách khác. Trên sàn phẳng, độ lớn của nó là $F_{f,k} = \mu_k F_N$, và nó luôn hướng ngược chiều vận tốc. Trên mỗi đoạn của đường đi, nó thực hiện công $-F_{f,k}\,\lvert\mathrm{d}\mathbf{r}\rvert = -F_{f,k}\,\mathrm{d}s$, trong đó $\mathrm{d}s$ là chiều dài của đoạn. Khi $F_{f,k}$ như nhau tại mọi điểm,
+[Lực ma sát trượt]{.idx key="ma sát!công của"} hành xử theo một cách khác. Trên sàn phẳng, độ lớn của nó là $F_{f,k} = \mu_k F_N$, và nó luôn hướng ngược chiều vận tốc. Trên mỗi đoạn của đường đi, nó thực hiện công $-F_{f,k}\,\lvert\mathrm{d}\mathbf{r}\rvert = -F_{f,k}\,\mathrm{d}s$, trong đó $\mathrm{d}s$ là chiều dài của đoạn. Khi $F_{f,k}$ như nhau tại mọi điểm,
 $$ W_f = -F_{f,k}\,s , $$ {#eq:work-friction}
 trong đó $s$ là quãng đường đi được dọc theo đường đi, không phải độ lớn của độ dịch chuyển. @fig:work-friction-path cho thấy một cái hộp được đẩy trên sàn từ A đến B theo hai đường. Đường dài hơn tốn nhiều công chống lại ma sát hơn. Một đường đi vòng rồi trở về A có độ dịch chuyển bằng không, nhưng lực ma sát vẫn thực hiện công âm trên từng đoạn của nó.
 

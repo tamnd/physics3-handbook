@@ -1,7 +1,7 @@
 ---
 title: Trọng lượng và phản lực pháp tuyến
 source: content/M1-mechanics/04-everyday-forces/01-weight-and-normal-force.md
-source_hash: "edc179e2"
+source_hash: "ac71c143"
 translator: agent:m1ch04
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Một quyển sách nằm yên trên mặt bàn. Trọng lượng kéo nó xuố
 
 Làm sao mặt bàn biết phải đẩy mạnh đến mức nào? Mặt bàn không tuyệt đối cứng. Dưới quyển sách, mặt bàn bị uốn một chút, quá nhỏ để mắt thấy, và các nguyên tử ở bề mặt dịch lại gần các nguyên tử bên dưới. Mặt bàn bị uốn đẩy ngược lại, giống như một lò xo bị nén. Mặt bàn uốn cho đến khi lực đẩy của nó bằng đúng lực mà quyển sách cần để nằm yên. Một bề mặt cứng đạt lực đẩy này với một độ uốn nhỏ, một tấm đệm mềm thì với độ lún lớn, nhưng lực đẩy là như nhau.
 
-Vậy phản lực pháp tuyến không có công thức riêng. Nó là một lực liên kết: nó nhận giá trị vừa đủ để vật không lún vào bề mặt. Bạn tìm nó từ định luật 2 Newton, sau khi đã biết chuyển động. @fig:normal-adjusts cho ba trường hợp với một quyển sách 1,0 kg. Lần nào quyển sách cũng nằm yên, nên hợp lực bằng không, và phản lực pháp tuyến thay đổi theo từng trường hợp.
+Vậy phản lực pháp tuyến không có công thức riêng. Nó là một [lực liên kết]{.idx}: nó nhận giá trị vừa đủ để vật không lún vào bề mặt. Bạn tìm nó từ định luật 2 Newton, sau khi đã biết chuyển động. @fig:normal-adjusts cho ba trường hợp với một quyển sách 1,0 kg. Lần nào quyển sách cũng nằm yên, nên hợp lực bằng không, và phản lực pháp tuyến thay đổi theo từng trường hợp.
 
 ::: figure fig:normal-adjusts {fig=m1-04-normal-adjusts width=1.0}
 Phản lực pháp tuyến lên một quyển sách 1,0 kg nằm yên trên mặt bàn, vẽ theo tỉ lệ. (a) Không có lực nào khác: $F_N = F_g = \qty{9.81}{N}$. (b) Một bàn tay ấn xuống với lực 5,0 N: $F_N = \qty{14.81}{N}$. (c) Một sợi dây kéo lên với lực 5,0 N: $F_N = \qty{4.81}{N}$. Trọng lượng không đổi trong cả ba trường hợp.
@@ -52,13 +52,13 @@ Trọng lượng và phản lực pháp tuyến lên một quyển sách nằm y
 
 ## Trọng lượng biểu kiến
 
-Bạn không cảm thấy được trọng lượng của mình. Bạn cảm thấy lực của các bề mặt đỡ bạn: sàn nhà dưới bàn chân, chiếc ghế dưới cơ thể. Một chiếc cân sức khỏe cũng đo đúng điều đó. Lò xo bên trong cân bị nén bởi lực tác dụng lên mặt cân, và màn hình hiện lực này chia cho $g$, tính bằng kilôgam. Vậy cân đo phản lực pháp tuyến tác dụng lên bạn, chứ không đo trọng lượng của bạn.
+Bạn không cảm thấy được trọng lượng của mình. Bạn cảm thấy lực của các bề mặt đỡ bạn: sàn nhà dưới bàn chân, chiếc ghế dưới cơ thể. Một chiếc [cân sức khỏe]{.idx} cũng đo đúng điều đó. Lò xo bên trong cân bị nén bởi lực tác dụng lên mặt cân, và màn hình hiện lực này chia cho $g$, tính bằng kilôgam. Vậy cân đo phản lực pháp tuyến tác dụng lên bạn, chứ không đo trọng lượng của bạn.
 
 ::: definition def:apparent-weight (Trọng lượng biểu kiến)
 **Trọng lượng biểu kiến** của một vật là độ lớn của lực mà vật đỡ tác dụng để giữ vật đó. Với một vật đứng trên cân, đó là phản lực pháp tuyến $F_N$ của cân.
 :::
 
-Trong một căn phòng đứng yên, hai đại lượng này bằng nhau. Trong một thang máy có gia tốc thì không. Chọn trục $y$ hướng lên, và gọi gia tốc của thang máy là $a_y$. Các lực tác dụng lên bạn là trọng lượng $-mg$ và phản lực pháp tuyến $F_N$ của cân, nên định luật 2 Newton cho $F_N - mg = m a_y$, hay
+Trong một căn phòng đứng yên, hai đại lượng này bằng nhau. Trong một [thang máy]{.idx sub="trọng lượng biểu kiến trong"} có gia tốc thì không. Chọn trục $y$ hướng lên, và gọi gia tốc của thang máy là $a_y$. Các lực tác dụng lên bạn là trọng lượng $-mg$ và phản lực pháp tuyến $F_N$ của cân, nên định luật 2 Newton cho $F_N - mg = m a_y$, hay
 $$ F_N = m\,(g + a_y). $$ {#eq:apparent-weight}
 Khi thang máy đi lên nhanh dần, $a_y > 0$ và cân chỉ nhiều hơn khối lượng của bạn. Khi thang máy đi lên chậm dần, $a_y < 0$ và cân chỉ ít hơn. @fig:lift-scale cho bản ghi của một chuyến đi.
 

@@ -1,7 +1,7 @@
 ---
 title: Các đại lượng góc
 source: content/M1-mechanics/08-rotation/01-angular-quantities.md
-source_hash: "b99fcdf4"
+source_hash: "01a84a21"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Một vật rắn phẳng quay quanh một trục cố định đi qua O, vuông
 **Tọa độ góc** $\theta$ của một vật quay quanh một trục cố định là góc từ một đường mốc cố định đến một đường thẳng gắn với vật, cả hai đều vuông góc với trục. Ta chọn một chiều quay làm chiều dương, ngược chiều kim đồng hồ trong các hình của chương này, và ta đo $\theta$ bằng radian.
 :::
 
-Radian là đơn vị tự nhiên của góc. Trên đường tròn bán kính $r$, góc ở tâm $\theta$ chắn một cung có độ dài
+[Radian]{.idx key="radian"} là đơn vị tự nhiên của góc. Trên đường tròn bán kính $r$, góc ở tâm $\theta$ chắn một cung có độ dài
 $$ s = r\theta . $$ {#eq:arc-length}
 @eq:arc-length là định nghĩa của góc tính bằng radian: $\theta = s/r$. Một radian là góc có cung dài bằng bán kính, khoảng $\qty{57.3}{°}$, như @fig:radian cho thấy. Một vòng quay đầy đủ có cung $2\pi r$, nên bằng $2\pi$ rad. Radian là tỉ số của hai độ dài, nên nó không có thứ nguyên, và ta có thể bỏ đơn vị "rad" trong một tích. Góc tính bằng độ không tuân theo @eq:arc-length. Mọi công thức của chương này đều cần góc tính bằng radian.
 
@@ -38,7 +38,7 @@ $$ s = r\theta . $$ {#eq:arc-length}
 
 Vật quay, và góc của nó thay đổi theo thời gian. Vận tốc góc là tốc độ biến thiên của góc,
 $$ \omega = \frac{\mathrm{d}\theta}{\mathrm{d}t} , $$ {#eq:angular-velocity}
-tính bằng rad/s. Nó dương khi vật quay ngược chiều kim đồng hồ. Độ lớn $\lvert\omega\rvert$ của nó là tốc độ góc. Các kĩ sư thường cho tốc độ góc bằng số vòng mỗi phút (vòng/phút). Một vòng mỗi phút là $2\pi/\qty{60}{s} = \qty{0.105}{rad/s}$.
+tính bằng rad/s. Nó dương khi vật quay ngược chiều kim đồng hồ. Độ lớn $\lvert\omega\rvert$ của nó là [tốc độ góc]{.idx}. Các kĩ sư thường cho tốc độ góc bằng [số vòng mỗi phút (vòng/phút)]{.idx key="vòng/phút"}. Một vòng mỗi phút là $2\pi/\qty{60}{s} = \qty{0.105}{rad/s}$.
 
 ::: definition def:angular-acceleration (Gia tốc góc)
 **Gia tốc góc** của một vật quay quanh một trục cố định là tốc độ biến thiên của vận tốc góc của nó,
@@ -101,7 +101,7 @@ Một điểm P trên vành của một bánh xe quay ngược chiều kim đồ
 
 ## Vận tốc góc là một vectơ
 
-Một số có dấu là đủ cho chuyển động quay quanh một trục cố định. Trong không gian, bản thân trục có một hướng, và ta dùng một vectơ. Vectơ $\boldsymbol{\omega}$ hướng dọc theo trục, và độ lớn của nó là tốc độ góc. Chiều của nó cho bởi quy tắc bàn tay phải: khum các ngón tay của bàn tay phải theo chiều quay, ngón cái chỉ chiều của $\boldsymbol{\omega}$. Một bánh xe quay ngược chiều kim đồng hồ khi bạn nhìn từ trên xuống có $\boldsymbol{\omega}$ hướng lên, như @fig:right-hand-rule cho thấy.
+Một số có dấu là đủ cho chuyển động quay quanh một trục cố định. Trong không gian, bản thân trục có một hướng, và ta dùng một vectơ. Vectơ $\boldsymbol{\omega}$ hướng dọc theo trục, và độ lớn của nó là tốc độ góc. Chiều của nó cho bởi [quy tắc bàn tay phải]{.idx}: khum các ngón tay của bàn tay phải theo chiều quay, ngón cái chỉ chiều của $\boldsymbol{\omega}$. Một bánh xe quay ngược chiều kim đồng hồ khi bạn nhìn từ trên xuống có $\boldsymbol{\omega}$ hướng lên, như @fig:right-hand-rule cho thấy.
 
 ::: figure fig:right-hand-rule {fig=m1-08-right-hand-rule width=0.75}
 Chiều của vận tốc góc. (a) Nhìn từ trên xuống, đĩa quay ngược chiều kim đồng hồ, và $\boldsymbol{\omega}$ hướng lên. (b) Nhìn từ trên xuống, đĩa quay cùng chiều kim đồng hồ, và $\boldsymbol{\omega}$ hướng xuống.

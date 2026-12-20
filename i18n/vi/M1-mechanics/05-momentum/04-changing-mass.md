@@ -1,12 +1,12 @@
 ---
 title: Hệ có khối lượng thay đổi
 source: content/M1-mechanics/05-momentum/04-changing-mass.md
-source_hash: "c07ab32c"
+source_hash: "b7f4ce72"
 translator: agent:m1ch05
 reviewed_by: ""
 ---
 
-Cho đến đây, mỗi vật đều giữ nguyên khối lượng của nó. Nhiều vật không như vậy. Băng tải nhận thêm cát, một chiếc xe goòng hở miệng hứng đầy nước mưa, còn tên lửa thì vứt bỏ phần lớn khối lượng của nó chỉ trong vài phút. Định luật II $\mathrm{d}\mathbf{p}/\mathrm{d}t = \mathbf{F}_\text{net}$ đúng cho một tập hợp hạt cố định. Khi có hạt nhập vào vật hay rời khỏi vật, ta phải chọn tập hợp ấy thật cẩn thận. Một vật nhận thêm hay mất bớt khối lượng trong khi chuyển động là một **hệ có khối lượng thay đổi**. Mục này đưa ra một phương pháp chung cho mọi trường hợp như thế.
+Cho đến đây, mỗi vật đều giữ nguyên khối lượng của nó. Nhiều vật không như vậy. [Băng tải]{.idx key="băng tải"} nhận thêm cát, một chiếc xe goòng hở miệng hứng đầy nước mưa, còn tên lửa thì vứt bỏ phần lớn khối lượng của nó chỉ trong vài phút. Định luật II $\mathrm{d}\mathbf{p}/\mathrm{d}t = \mathbf{F}_\text{net}$ đúng cho một tập hợp hạt cố định. Khi có hạt nhập vào vật hay rời khỏi vật, ta phải chọn tập hợp ấy thật cẩn thận. Một vật nhận thêm hay mất bớt khối lượng trong khi chuyển động là một **hệ có khối lượng thay đổi**. Mục này đưa ra một phương pháp chung cho mọi trường hợp như thế.
 
 ## Cát rơi lên băng tải
 
@@ -16,7 +16,7 @@ Cát rơi thẳng đứng từ một phễu xuống băng tải, như trên @fig
 Cát rơi từ phễu xuống một băng tải chạy với tốc độ $v$. Mỗi hạt cát chạm băng mà không có vận tốc theo phương ngang, và băng phải đưa nó lên tốc độ $v$. Trong thời gian $\mathrm{d}t$ có một khối lượng $\dot{m}\,\mathrm{d}t$ rơi xuống, và động lượng theo phương ngang của hệ tăng thêm $\dot{m} v\,\mathrm{d}t$. Lực $F$ của động cơ cung cấp phần động lượng đó.
 :::
 
-Ta chọn hệ gồm băng, cát nằm trên băng, và lượng cát sẽ rơi xuống băng trong khoảng thời gian ngắn $\mathrm{d}t$ tiếp theo. Đây là một tập hợp hạt cố định, nên @eq:system-momentum áp dụng được cho nó. Giả sử cát rơi xuống với tốc độ $\dot{m}$, tính bằng kilôgam mỗi giây. Trong thời gian $\mathrm{d}t$, một khối lượng $\dot{m}\,\mathrm{d}t$ chuyển từ vận tốc ngang bằng không lên $v$. Phần còn lại của hệ giữ nguyên vận tốc. Vậy động lượng ngang của hệ tăng thêm $\dot{m} v\,\mathrm{d}t$. Ngoại lực duy nhất theo phương ngang là lực đẩy $F$ của động cơ qua các con lăn, nên $F\,\mathrm{d}t = \dot{m} v\,\mathrm{d}t$, và
+Ta chọn hệ gồm băng, cát nằm trên băng, và lượng cát sẽ rơi xuống băng trong khoảng thời gian ngắn $\mathrm{d}t$ tiếp theo. Đây là một [tập hợp hạt cố định]{.idx}, nên @eq:system-momentum áp dụng được cho nó. Giả sử cát rơi xuống với tốc độ $\dot{m}$, tính bằng kilôgam mỗi giây. Trong thời gian $\mathrm{d}t$, một khối lượng $\dot{m}\,\mathrm{d}t$ chuyển từ vận tốc ngang bằng không lên $v$. Phần còn lại của hệ giữ nguyên vận tốc. Vậy động lượng ngang của hệ tăng thêm $\dot{m} v\,\mathrm{d}t$. Ngoại lực duy nhất theo phương ngang là lực đẩy $F$ của động cơ qua các con lăn, nên $F\,\mathrm{d}t = \dot{m} v\,\mathrm{d}t$, và
 $$ F = \dot{m} v. $$ {#eq:belt-force}
 
 ::: example ex:conveyor-belt (Lực tác dụng lên băng tải)

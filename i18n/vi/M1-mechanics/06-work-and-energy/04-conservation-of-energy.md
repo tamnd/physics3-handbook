@@ -1,7 +1,7 @@
 ---
 title: Định luật bảo toàn cơ năng
 source: content/M1-mechanics/06-work-and-energy/04-conservation-of-energy.md
-source_hash: "d5d2a8b6"
+source_hash: "c011f717"
 translator: agent:m1ch06
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ Bây giờ ta có hai kết quả. Công toàn phần thực hiện lên một v
 ## Cân bằng năng lượng
 
 ::: derivation der:energy-balance (Cân bằng năng lượng của một vật)
-Chia các lực tác dụng lên vật thành các lực thế và phần còn lại, tức các lực không thế như lực ma sát, lực cản và lực đẩy của bàn tay. Công toàn phần cũng được chia theo cùng cách: $W_\text{net} = W_\text{c} + W_\text{nc}$. Công của các lực thế là $W_\text{c} = -\Delta U$, trong đó $U$ là tổng thế năng của chúng. Định lí động năng cho $\Delta K = -\Delta U + W_\text{nc}$, hay
+Chia các lực tác dụng lên vật thành các lực thế và phần còn lại, tức các [lực không thế]{.idx} như lực ma sát, lực cản và lực đẩy của bàn tay. Công toàn phần cũng được chia theo cùng cách: $W_\text{net} = W_\text{c} + W_\text{nc}$. Công của các lực thế là $W_\text{c} = -\Delta U$, trong đó $U$ là tổng thế năng của chúng. Định lí động năng cho $\Delta K = -\Delta U + W_\text{nc}$, hay
 $$ \Delta K + \Delta U = W_\text{nc} . $$ {#eq:energy-balance}
 :::
 
@@ -60,7 +60,7 @@ $$ v_B = \sqrt{v_A^2 + 2g(y_A - y_B)} = \sqrt{(\qty{3.0}{m/s})^2 + 2 \times \con
 
 ## Vòng nhào lộn
 
-Một toa tàu lượn hay một vật nhỏ trượt quanh một vòng nhào lộn thẳng đứng bán kính $R$, như trên @fig:loop-least-height. Ở đỉnh vòng, toa bị lộn ngược. Cả trọng lượng và phản lực pháp tuyến của đường ray đều hướng xuống, về phía tâm. Toa chuyển động tròn, nên hợp lực hướng vào tâm phải bằng $mv^2/R$ (Chương 4):
+Một toa tàu lượn hay một vật nhỏ trượt quanh một [vòng nhào lộn thẳng đứng]{.idx sub="độ cao nhỏ nhất cho"} bán kính $R$, như trên @fig:loop-least-height. Ở đỉnh vòng, toa bị lộn ngược. Cả trọng lượng và phản lực pháp tuyến của đường ray đều hướng xuống, về phía tâm. Toa chuyển động tròn, nên hợp lực hướng vào tâm phải bằng $mv^2/R$ (Chương 4):
 $$ F_N + mg = \frac{mv^2}{R} . $$
 Đường ray có thể đẩy nhưng không thể kéo, nên $F_N \ge 0$. Toa chỉ bám được đường ray khi $v^2 \ge gR$ ở đỉnh. Năng lượng cho bạn biết điểm xuất phát phải cao bao nhiêu để có tốc độ đó.
 
@@ -90,7 +90,7 @@ Một cái hộp \qty{2.0}{kg} trượt từ trạng thái nghỉ xuống một 
 :::
 
 ::: example ex:coaster-gap (Khoảng hụt dưới đường thẳng)
-Trên @fig:coaster-opening, tàu lượn Fury 325 có đoạn đổ dốc cao \qty{97.5}{m} và tốc độ lớn nhất \qty{152.9}{km/h}, tức \qty{42.47}{m/s} [@rcdb2026]. Lực ma sát và không khí lấy đi bao nhiêu phần năng lượng của đoạn đổ dốc?
+Trên @fig:coaster-opening, tàu lượn [Fury 325]{.idx} có đoạn đổ dốc cao \qty{97.5}{m} và tốc độ lớn nhất \qty{152.9}{km/h}, tức \qty{42.47}{m/s} [@rcdb2026]. Lực ma sát và không khí lấy đi bao nhiêu phần năng lượng của đoạn đổ dốc?
 
 *Lời giải.* Khi không có ma sát, @eq:energy-conservation với vật xuất phát từ trạng thái nghỉ cho $v = \sqrt{2gh} = \sqrt{2 \times \const{g} \times \qty{97.5}{m}} = \qty{43.7}{m/s}$. Tỉ số giữa động năng ở chân dốc và độ giảm thế năng là
 $$ \frac{\tfrac12 mv^2}{mgh} = \frac{(\qty{42.47}{m/s})^2}{2 \times \const{g} \times \qty{97.5}{m}} = 0.94 . $$

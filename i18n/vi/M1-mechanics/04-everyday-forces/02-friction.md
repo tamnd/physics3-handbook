@@ -1,7 +1,7 @@
 ---
 title: Lực ma sát
 source: content/M1-mechanics/04-everyday-forces/02-friction.md
-source_hash: "3facc4d3"
+source_hash: "a78eb371"
 translator: agent:m1ch04
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ Theo mô hình, một viên gạch chịu cùng lực ma sát khi nằm trên m�
 Một viên gạch trọng lượng 20 N được kéo với tốc độ không đổi trên một tấm ván, với $\mu_k = 0{,}35$. (a) Nằm trên mặt rộng. (b) Nằm trên mặt hẹp. Lực kế lò xo chỉ 7,0 N cả hai lần: lực ma sát không phụ thuộc vào diện tích tiếp xúc.
 :::
 
-Câu trả lời là diện tích bạn nhìn thấy không phải diện tích thực sự tiếp xúc. Vào những năm 1940, Bowden và Tabor đã chỉ ra rằng một bề mặt trông phẳng thực ra lại nhám ở thang micrômét [@bowden2001]. Hai bề mặt như vậy chỉ chạm nhau ở đỉnh của những chỗ gồ cao nhất, như trên @fig:rough-contact. Diện tích tiếp xúc thực chỉ là một phần nhỏ của diện tích nhìn thấy, thường nhỏ hơn nhiều so với 1 phần trăm.
+Câu trả lời là diện tích bạn nhìn thấy không phải diện tích thực sự tiếp xúc. Vào những năm 1940, [Bowden và Tabor]{.idx} đã chỉ ra rằng một bề mặt trông phẳng thực ra lại nhám ở thang micrômét [@bowden2001]. Hai bề mặt như vậy chỉ chạm nhau ở đỉnh của những chỗ gồ cao nhất, như trên @fig:rough-contact. [Diện tích tiếp xúc thực]{.idx key="diện tích tiếp xúc thực"} chỉ là một phần nhỏ của diện tích nhìn thấy, thường nhỏ hơn nhiều so với 1 phần trăm.
 
 ::: figure fig:rough-contact {fig=m1-04-rough-contact width=1.0}
 (a) Một khối gỗ trên mặt bàn. (b) Mặt tiếp xúc dưới kính hiển vi, với độ cao được vẽ phóng to. Hai bề mặt chỉ chạm nhau ở vài điểm, và ở mọi chỗ khác giữa chúng là khe hở. Hình là hình vẽ minh họa, không phải một mặt cắt đo được.
@@ -63,7 +63,7 @@ Tại mỗi điểm tiếp xúc, áp suất lớn đến mức đỉnh các ch�
 Một hạt cát trên sườn đống cát, @fig:repose-angle, chịu ba lực: trọng lượng, phản lực pháp tuyến và lực ma sát nghỉ dọc theo sườn dốc. Mục 4.3 phân tích trọng lượng thành thành phần dọc theo mặt dốc và thành phần vuông góc với mặt dốc: $mg\sin\theta$ và $mg\cos\theta$. Hạt cát nằm yên khi $mg\sin\theta \le \mu_s\,mg\cos\theta$. Ở độ dốc lớn nhất mà hạt cát còn đứng được, hai vế bằng nhau, và khối lượng $m$ cùng với $g$ triệt tiêu.
 
 ::: definition def:angle-of-repose (Góc nghỉ)
-**Góc nghỉ** $\theta_r$ của một vật trên một bề mặt là góc nghiêng lớn nhất của bề mặt mà vật vẫn còn nằm yên. Trong mô hình ma sát khô,
+**Góc nghỉ** $\theta_r$ của một vật trên một bề mặt là góc nghiêng lớn nhất của bề mặt mà vật vẫn còn nằm yên. Trong mô hình [ma sát khô]{.idx key="ma sát!khô"},
 $$ \tan\theta_r = \mu_s. $$ {#eq:repose}
 :::
 
@@ -88,8 +88,8 @@ Khối lượng triệt tiêu. Một điện thoại có khối lượng gấp �
 Mô hình ma sát khô là một mô tả ban đầu tốt cho kim loại, gỗ, đá, nhựa và giấy ở trạng thái khô. Ngay cả với chúng, các hệ số cũng không phải là hằng số chính xác. Với nhiều vật liệu, $\mu_k$ thay đổi ở chữ số thập phân thứ hai khi tốc độ thay đổi mười lần, và $\mu_s$ tăng chậm theo thời gian hai bề mặt nằm yên tiếp xúc với nhau [@persson2000]. Mô hình hoàn toàn sai trong một số trường hợp quan trọng trong đời sống và trong kỹ thuật.
 
 - *Cao su.* Lốp xe hay đế giày đều mềm. Cao su chảy vào các chỗ gồ ghề của mặt đường, và lực ma sát của nó tăng theo diện tích tiếp xúc, thay đổi theo tốc độ và nhiệt độ. Vì lý do này mà xe đua dùng lốp rộng. Cao su có hệ số ma sát lớn hơn 1 là chuyện bình thường.
-- *Dính và trượt.* Với nhiều cặp bề mặt, lực ma sát trượt ở tốc độ nhỏ lớn hơn ở tốc độ lớn. Khi đó sự trượt không êm: hai bề mặt dính lại, trượt đi, rồi lại dính. Vĩ kéo trên dây đàn violin, cánh cửa kêu cót két và viên phấn rít trên bảng đều hoạt động theo cách này. Cũng hiện tượng dính và trượt ấy, ở quy mô một đứt gãy trong vỏ Trái Đất, gây ra động đất.
-- *Chất bôi trơn.* Một lớp dầu hay nước ngăn cách hai bề mặt. Khi đó lực ma sát phụ thuộc vào tốc độ và độ nhớt của lớp chất lỏng nhiều hơn là vào $F_N$. Nước đá gần điểm nóng chảy trơn vì được phủ một lớp mỏng nước hoặc phân tử lỏng lẻo; các nhà vật lý vẫn đang nghiên cứu lớp này hình thành như thế nào.
+- *[Dính và trượt]{.idx key="dính và trượt"}.* Với nhiều cặp bề mặt, lực ma sát trượt ở tốc độ nhỏ lớn hơn ở tốc độ lớn. Khi đó sự trượt không êm: hai bề mặt dính lại, trượt đi, rồi lại dính. Vĩ kéo trên dây đàn violin, cánh cửa kêu cót két và viên phấn rít trên bảng đều hoạt động theo cách này. Cũng hiện tượng dính và trượt ấy, ở quy mô một đứt gãy trong vỏ Trái Đất, gây ra động đất.
+- *[Chất bôi trơn]{.idx key="chất bôi trơn"}.* Một lớp dầu hay nước ngăn cách hai bề mặt. Khi đó lực ma sát phụ thuộc vào tốc độ và độ nhớt của lớp chất lỏng nhiều hơn là vào $F_N$. Nước đá gần điểm nóng chảy trơn vì được phủ một lớp mỏng nước hoặc phân tử lỏng lẻo; các nhà vật lý vẫn đang nghiên cứu lớp này hình thành như thế nào.
 - *Bề mặt sạch trong chân không.* Hai miếng kim loại cùng loại, sạch, đặt trong chân không có thể hàn dính vào nhau ở chỗ chúng chạm nhau, và $\mu$ có thể lớn hơn 1 rất nhiều.
 
 Trong mỗi trường hợp, lực vẫn có phương dọc theo bề mặt và ngược chiều với sự trượt, nhưng các quy tắc đơn giản @eq:static-friction và @eq:kinetic-friction không còn cho đúng độ lớn của nó.

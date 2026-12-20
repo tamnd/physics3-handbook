@@ -12,7 +12,7 @@ $$ e = -\frac{v_{2\mathrm{f}} - v_{1\mathrm{f}}}{v_{2\mathrm{i}} - v_{1\mathrm{i
 It is a pure number, with $0 \le e \le 1$ in a collision without stored energy. An elastic collision has $e = 1$, and a perfectly inelastic collision has $e = 0$.
 :::
 
-The minus sign makes $e$ positive: before the collision the bodies come together, and after it they move apart, so the relative velocity changes its sign. @fig:restitution-definition shows the definition. The number $e$ depends on the two bodies together, not on one of them. A tennis ball has one value of $e$ on concrete and another on grass.
+The minus sign makes $e$ positive: before the collision the bodies come together, and after it they move apart, so the relative velocity changes its sign. @fig:restitution-definition shows the definition. The number $e$ depends on the two bodies together, not on one of them. A [tennis ball]{.idx} has one value of $e$ on concrete and another on grass.
 
 ::: figure fig:restitution-definition {fig=m1-07-restitution-definition width=1}
 The coefficient of restitution. Top: before the collision body 1 moves toward body 2, and the gap between them closes at the speed $|v_{2\mathrm{i}} - v_{1\mathrm{i}}|$. Bottom: after the collision the gap opens at the speed $|v_{2\mathrm{f}} - v_{1\mathrm{f}}|$. The ratio of the two speeds is $e$.
@@ -64,7 +64,7 @@ $$ \tau_n = \frac{2e^n v_0}{g} = 2e^n t_0 $$ {#eq:bounce-intervals}
 and hits the floor again. Each time between two bounces is the fraction $e$ of the time before.
 :::
 
-The times make a geometric series, and their logarithms lie on a straight line against $n$, with slope $\ln e$. @fig:restitution-geometric shows this. You can find $e$ from any two neighbouring times. A phone can time a click to about \qty{1}{ms}. The times between clicks are a few tenths of a second, so each ratio has an uncertainty of about 0.5 percent. The air changes each time of flight by a small fraction, and the fractions nearly cancel in the ratio of two neighbouring times. So the times give $e$ better than the heights. The home lab of this chapter uses this method.
+The times make a [geometric series]{.idx}, and their logarithms lie on a straight line against $n$, with slope $\ln e$. @fig:restitution-geometric shows this. You can find $e$ from any two neighbouring times. A phone can time a click to about \qty{1}{ms}. The times between clicks are a few tenths of a second, so each ratio has an uncertainty of about 0.5 percent. The air changes each time of flight by a small fraction, and the fractions nearly cancel in the ratio of two neighbouring times. So the times give $e$ better than the heights. The home lab of this chapter uses this method.
 
 ::: figure fig:restitution-geometric {fig=m1-07-restitution-geometric width=1}
 The times $\tau_n$ between the bounces of @fig:bounce-heights against the number $n$ of the bounce, on a log scale. The points lie on a straight line with slope $\ln e$ per bounce. A ball with a smaller $e$ gives a steeper line; the line for $e = 0.60$ is shown for comparison.
@@ -100,7 +100,7 @@ The coefficient of restitution is a property of the collision, not a constant of
 
 - *The materials of both bodies.* A ball keeps its $e$ only on a floor that is hard and heavy. On a carpet or on a thin board that bends, more energy goes into the floor.
 - *The speed of the collision.* At higher speeds the bodies bend more, and more of the work goes into internal energy. For most balls $e$ falls slowly as the speed of the collision grows. @fig:restitution-vs-speed shows the shape of this fall for a simple model of a ball.
-- *The temperature.* A cold squash ball hardly bounces. Players warm it up by hitting it for a few minutes before a game, and its $e$ goes up.
+- *The temperature.* A cold [squash ball]{.idx} hardly bounces. Players warm it up by hitting it for a few minutes before a game, and its $e$ goes up.
 - *The air pressure in a ball.* The rules of tennis allow a second kind of ball for play at high altitude, where the air is thin [@itf2024]. Its bounce height must be from \qty{121.92}{cm} to \qty{134.62}{cm}.
 
 ::: figure fig:restitution-vs-speed {fig=m1-07-restitution-vs-speed width=1}

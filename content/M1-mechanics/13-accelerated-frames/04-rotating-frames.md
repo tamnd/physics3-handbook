@@ -2,7 +2,7 @@
 title: Rotating frames
 ---
 
-The ground under your feet turns. The Earth makes one turn relative to the stars in a sidereal day of 86164 s, so it turns at $\Omega = 2\pi/86164\ \mathrm{s} = 7.292 \times 10^{-5}\ \mathrm{rad/s}$. A merry-go-round, a turntable and the drum of a washing machine turn much faster. In each of them the instruments, the people and the weather maps turn with the frame. This section finds the equation of motion in a frame that turns. The frame of Section 13.1 accelerated in a line and its axes kept their directions. Now the axes turn, and the rule for a derivative changes.
+The ground under your feet turns. The Earth makes one turn relative to the stars in a sidereal day of 86164 s, so it turns at $\Omega = 2\pi/86164\ \mathrm{s} = 7.292 \times 10^{-5}\ \mathrm{rad/s}$. A [merry-go-round]{.idx}, a turntable and the drum of a washing machine turn much faster. In each of them the instruments, the people and the weather maps turn with the frame. This section finds the equation of motion in a frame that turns. The frame of Section 13.1 accelerated in a line and its axes kept their directions. Now the axes turn, and the rule for a derivative changes.
 
 ## The derivative in a turning frame {#sec:rotating-derivative}
 

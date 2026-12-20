@@ -9,10 +9,10 @@ Two people of the same mass climb the same stairs, one in \qty{4}{s} and one in 
 ::: definition def:power (Power)
 The **power** of a force is the rate at which it does work:
 $$ P = \frac{\mathrm{d}W}{\mathrm{d}t} . $$ {#eq:power}
-The average power over a time $\Delta t$ is $W/\Delta t$. The SI unit of power is the watt: $\qty{1}{W} = \qty{1}{J/s}$.
+The [average power]{.idx} over a time $\Delta t$ is $W/\Delta t$. The SI unit of power is the [watt]{.idx}: $\qty{1}{W} = \qty{1}{J/s}$.
 :::
 
-A kilowatt-hour, the unit on an electricity bill, is the energy of \qty{1000}{W} for one hour: $1\,\mathrm{kWh} = \qty{3.6e6}{J}$. It is a unit of energy, not of power.
+A [kilowatt-hour]{.idx}, the unit on an electricity bill, is the energy of \qty{1000}{W} for one hour: $1\,\mathrm{kWh} = \qty{3.6e6}{J}$. It is a unit of energy, not of power.
 
 ::: derivation der:power-force-velocity (Power from force and velocity)
 In a short time $\mathrm{d}t$ a body moves by $\mathrm{d}\mathbf{r} = \mathbf{v}\,\mathrm{d}t$, and a force $\mathbf{F}$ on it does the work $\mathrm{d}W = \mathbf{F}\cdot\mathrm{d}\mathbf{r}$ (@eq:work-line-integral). Divide by $\mathrm{d}t$:
@@ -42,7 +42,7 @@ $$ P = \frac{mgh}{\Delta t} = \frac{\qty{1751}{J}}{\qty{3.5}{s}} = \qty{500}{W} 
 
 ## The power of a cyclist
 
-A cyclist on a level road at constant speed does not gain kinetic energy or potential energy. Yet the legs must work, because two forces take energy away all the time. The air drag of Chapter 4 is $F_D = \tfrac12 C_\mathrm{D}\rho A v^2$. The rolling resistance of the tyres is $F_r = C_\text{rr}\,mg$, where the coefficient $C_\text{rr}$ depends on the tyre and the road, about 0.005 for a racing tyre on smooth asphalt [@wilson2020]. @fig:cyclist-power-vs-v shows the forces. Each takes energy at the rate force times speed, so at constant speed the legs must supply
+A [cyclist]{.idx sub="power of a"} on a level road at constant speed does not gain kinetic energy or potential energy. Yet the legs must work, because two forces take energy away all the time. The air drag of Chapter 4 is $F_D = \tfrac12 C_\mathrm{D}\rho A v^2$. The [rolling resistance]{.idx} of the tyres is $F_r = C_\text{rr}\,mg$, where the coefficient $C_\text{rr}$ depends on the tyre and the road, about 0.005 for a racing tyre on smooth asphalt [@wilson2020]. @fig:cyclist-power-vs-v shows the forces. Each takes energy at the rate force times speed, so at constant speed the legs must supply
 $$ P = \left(\tfrac12 C_\mathrm{D}\rho A v^2 + C_\text{rr}\,mg\right) v . $$ {#eq:cyclist-power}
 The drag term grows as $v^3$. Twice the speed needs eight times the power against the air. Measurements with power meters on the road agree with @eq:cyclist-power to a few percent, once a term for the kinetic energy and one for the slope are added [@martin1998].
 
@@ -63,7 +63,7 @@ The air takes 86 percent of it.
 
 ## Efficiency
 
-A machine takes power in one form and gives it out in another. An electric motor takes electric power and gives mechanical power. The muscles take chemical power from food and give mechanical power. The machine never gives out more than it takes in. The rest becomes internal energy, and the machine warms up. The efficiency of the machine is the ratio of the power it gives to the power it takes, $P_\text{out}/P_\text{in}$. A large electric motor reaches more than 90 percent. The muscles reach about 25 percent [@wilson2020]. So the rider of @ex:cyclist-power burns food at about $\qty{280}{W}/0.25 = \qty{1.1}{kW}$. One hour of that ride uses about \qty{4.0}{MJ}, nearly 1000 food calories.
+A machine takes power in one form and gives it out in another. An electric motor takes electric power and gives mechanical power. The muscles take chemical power from food and give mechanical power. The machine never gives out more than it takes in. The rest becomes internal energy, and the machine warms up. The [efficiency]{.idx} of the machine is the ratio of the power it gives to the power it takes, $P_\text{out}/P_\text{in}$. A large electric motor reaches more than 90 percent. The muscles reach about 25 percent [@wilson2020]. So the rider of @ex:cyclist-power burns food at about $\qty{280}{W}/0.25 = \qty{1.1}{kW}$. One hour of that ride uses about \qty{4.0}{MJ}, nearly 1000 food calories.
 
 ::: check chk:power
 1. A crane lifts a load of \qty{500}{kg} at a constant \qty{0.40}{m/s}. What power does the cable give the load?

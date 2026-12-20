@@ -53,7 +53,7 @@ In a non-inertial frame, an **inertial force** is a term that the equation of mo
 
 An inertial force differs from the forces of Chapters 3 and 4 in three ways. No body exerts it, so it has no partner in the sense of Newton's third law. It is proportional to the mass of the body. And it vanishes when you change to an inertial frame. Some books call it a fictitious force or a pseudo force. The word "fictitious" does not mean that its effects are not real: the strap leans, and a passenger without a belt slides forward. It means that the force comes from the choice of the frame and not from another body.
 
-When $\mathbf{A}$ is constant, the inertial force $-m\mathbf{A}$ acts like an extra uniform gravity. In the braking bus the bob feels the effective gravity $\mathbf{g} - \mathbf{A}$, of size $\sqrt{g^2 + A^2}$, at the angle $\theta$ of @eq:bus-tilt from the vertical. The bob hangs along it, and it swings about it as a pendulum swings about the vertical.
+When $\mathbf{A}$ is constant, the inertial force $-m\mathbf{A}$ acts like an extra uniform gravity. In the braking bus the bob feels the [effective gravity]{.idx} $\mathbf{g} - \mathbf{A}$, of size $\sqrt{g^2 + A^2}$, at the angle $\theta$ of @eq:bus-tilt from the vertical. The bob hangs along it, and it swings about it as a pendulum swings about the vertical.
 
 ::: example ex:bus-pendulum (The strap in a braking bus)
 A bus brakes at $A = \qty{3.0}{m/s^2}$. A bob of mass $m = \qty{0.20}{kg}$ hangs on a string of length $L = \qty{0.30}{m}$ from the roof. With $g = \const{g}$, find the tilt of the string, its tension, and the period of small swings about the tilt.
@@ -96,7 +96,7 @@ which the scale shows as $m(g - A)/g = \qty{59.3}{kg}$.
 
 ## What an accelerometer measures {#sec:accelerometer}
 
-The accelerometer of a phone is a small proof mass on springs, in a case fixed to the phone. The phone measures how far the springs stretch. @fig:accelerometer-model shows a model with one spring along the vertical. In the frame of the case, which has the acceleration $\mathbf{a}$, the proof mass $m$ is at rest when the reading is steady. Three forces act on it: the force $\mathbf{F}_s$ of the spring, its weight $m\mathbf{g}$, and the inertial force $-m\mathbf{a}$. Their sum is zero, so
+The [accelerometer]{.idx} of a phone is a small proof mass on springs, in a case fixed to the phone. The phone measures how far the springs stretch. @fig:accelerometer-model shows a model with one spring along the vertical. In the frame of the case, which has the acceleration $\mathbf{a}$, the proof mass $m$ is at rest when the reading is steady. Three forces act on it: the force $\mathbf{F}_s$ of the spring, its weight $m\mathbf{g}$, and the inertial force $-m\mathbf{a}$. Their sum is zero, so
 $$ \frac{\mathbf{F}_s}{m} = \mathbf{a} - \mathbf{g}. $$ {#eq:accelerometer}
 The phone shows $\mathbf{F}_s/m$, the force of the spring per unit mass. That is not the acceleration $\mathbf{a}$ of the phone, but $\mathbf{a} - \mathbf{g}$.
 
@@ -116,7 +116,7 @@ The size of the reading of a phone accelerometer in a model of a drop. The phone
 
 So an accelerometer cannot tell gravity from acceleration. It cannot tell a phone at rest on the Earth from a phone in a rocket that speeds up at $g$ far from all stars. Section 13.2 makes this a principle. A phone that finds its way must know $\mathbf{g}$ at its place and subtract it. To find which way is down, a phone at rest uses the same fact the other way round: it reads $-\mathbf{g}$.
 
-The astronauts of the International Space Station (ISS) feel no weight. At its height of 420 km, gravity is not small. In @ex:iss-gravity it is 88 percent of its value at the ground. The station and the crew fall together around the Earth, and nothing pushes on a body inside it. Their proper acceleration is zero, as for a phone in free fall. The word "weightless" means this: no push of a floor, not no gravity.
+The astronauts of the International Space Station (ISS) feel no weight. At its height of 420 km, gravity is not small. In @ex:iss-gravity it is 88 percent of its value at the ground. The station and the crew fall together around the Earth, and nothing pushes on a body inside it. Their proper acceleration is zero, as for a phone in free fall. The word "[weightless]{.idx key="weightlessness"}" means this: no push of a floor, not no gravity.
 
 ::: example ex:iss-gravity (Gravity at the height of the ISS)
 The ISS orbits at $h = \qty{420}{km}$ above the ground. Take the radius of the Earth $R = \const{R_E}$ and the mass of the Earth $M = \qty{5.972e24}{kg}$ (Chapter 11), with $G = \const[4]{G}$. Find the acceleration of free fall $g_\mathrm{ISS}$ at that height, and compare it with $g = \const{g}$ at the ground.

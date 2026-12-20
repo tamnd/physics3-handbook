@@ -22,7 +22,7 @@ $$ \mathbf{F} = F(r)\,\hat{\mathbf{r}}. $$ {#eq:central-force}
 Here $\hat{\mathbf{r}} = \mathbf{r}/r$. The radial component $F(r)$ is negative for an attraction.
 :::
 
-Gravity in the Kepler problem is central, with $F(r) = -GMm/r^2$. A mass on a spring whose other end is fixed at $O$ feels the central force $F(r) = -kr$ (with the natural length of the spring set to zero). A force that is central about $O$ has no torque about $O$, because $\mathbf{r} \times \hat{\mathbf{r}} = \mathbf{0}$. Chapter 9 showed that the torque is the rate of change of the angular momentum. So the angular momentum is constant.
+Gravity in the [Kepler problem]{.idx} is central, with $F(r) = -GMm/r^2$. A mass on a spring whose other end is fixed at $O$ feels the central force $F(r) = -kr$ (with the natural length of the spring set to zero). A force that is central about $O$ has no torque about $O$, because $\mathbf{r} \times \hat{\mathbf{r}} = \mathbf{0}$. Chapter 9 showed that the torque is the rate of change of the angular momentum. So the angular momentum is constant.
 
 ::: derivation der:angular-momentum-conservation (The angular momentum of a body under a central force is constant)
 Take the angular momentum $\mathbf{L} = \mathbf{r} \times m\mathbf{v}$ about $O$ and differentiate it with the product rule:

@@ -1,7 +1,7 @@
 ---
 title: Lực và khối lượng
 source: content/M1-mechanics/03-newtons-laws/02-force-and-mass.md
-source_hash: "39fa53bc"
+source_hash: "3d14a9fe"
 translator: agent:m1ch03
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 
 Ở trường phổ thông, bạn đã gặp lực như một lực đẩy hay một lực kéo (S14, Chương 8). Một lực đẩy hay lực kéo luôn đến từ một vật thứ hai: bàn tay, sợi dây, mặt sàn, Trái Đất. Nó có độ lớn và có hướng. Ta đo nó bằng một lò xo, vì lò xo kéo càng mạnh thì giãn càng nhiều.
 
-Lấy một lò xo và đánh dấu chiều dài của nó khi không bị kéo. Khi độ giãn của lò xo có một giá trị định trước, chẳng hạn \qty{5.0}{cm}, ta gọi lực kéo của nó là một đơn vị lực. Bây giờ treo một vòng nhỏ vào hai lò xo như thế đặt cạnh nhau, mỗi lò xo cùng giãn \qty{5.0}{cm}. Lực kéo lên vòng là hai đơn vị. Với ba lò xo, lực kéo là ba đơn vị. Lực kế là một lò xo có độ giãn được khắc vạch theo các lực kéo như vậy, như trên @fig:spring-scale-calibration.
+Lấy một lò xo và đánh dấu chiều dài của nó khi không bị kéo. Khi độ giãn của lò xo có một giá trị định trước, chẳng hạn \qty{5.0}{cm}, ta gọi lực kéo của nó là một đơn vị lực. Bây giờ treo một vòng nhỏ vào hai lò xo như thế đặt cạnh nhau, mỗi lò xo cùng giãn \qty{5.0}{cm}. Lực kéo lên vòng là hai đơn vị. Với ba lò xo, lực kéo là ba đơn vị. [Lực kế]{.idx key="lực kế"} là một lò xo có độ giãn được khắc vạch theo các lực kéo như vậy, như trên @fig:spring-scale-calibration.
 
 ::: figure fig:spring-scale-calibration {fig=m1-03-spring-scale-calibration width=1 alt="Left: a scale spring pulls a ring down against one, two and three reference springs. Right: points of stretch against force from 0 to 5 units lie on a straight line through the origin, with small error bars."}
 Hiệu chuẩn một lực kế. (a) Lò xo của lực kế giữ một vòng nhỏ, ngược với $n$ lò xo mẫu, mỗi lò xo mẫu giãn đúng độ dài đơn vị của nó. (b) Độ giãn của lò xo lực kế theo $n$. Các điểm được tính cho một lò xo giãn \qty{2.0}{cm} cho mỗi đơn vị, với sai số \qty{2}{mm} ở mỗi lần đọc. Đường thẳng qua gốc nằm trong các thanh sai số, nên lò xo này tuyến tính trong khoảng đo này.
@@ -62,13 +62,13 @@ $$ m = m_0\,\frac{a_0}{a}. $$ {#eq:mass-ratio}
 
 Hai sự kiện thực nghiệm nữa làm cho khối lượng thành một đại lượng hữu ích. Thứ nhất, khối lượng có tính cộng được: hai xe buộc vào nhau có khối lượng $m_1 + m_2$. Thứ hai, khối lượng của một vật không đổi khi vật chuyển động với các tốc độ trong tập này. Ở tốc độ gần tốc độ ánh sáng, quy tắc đơn giản @eq:mass-ratio không còn đúng, và nhóm tập R xét trường hợp đó.
 
-Khối lượng trong @eq:mass-ratio là khối lượng quán tính. Một cái cân so sánh một tính chất khác: lực hút của Trái Đất lên hai vật, tức là khối lượng hấp dẫn. Mọi thí nghiệm đều thấy hai khối lượng này bằng nhau, đến khoảng một phần $10^{15}$ trong các phép thử tốt nhất. Chương 11 so sánh hai khối lượng này, và Chương 13 nêu các phép thử và ý nghĩa của chúng đối với các hệ quy chiếu.
+Khối lượng trong @eq:mass-ratio là [khối lượng quán tính]{.idx}. Một cái cân so sánh một tính chất khác: lực hút của Trái Đất lên hai vật, tức là [khối lượng hấp dẫn]{.idx}. Mọi thí nghiệm đều thấy hai khối lượng này bằng nhau, đến khoảng một phần $10^{15}$ trong các phép thử tốt nhất. Chương 11 so sánh hai khối lượng này, và Chương 13 nêu các phép thử và ý nghĩa của chúng đối với các hệ quy chiếu.
 
 ## Kilôgam
 
-Vật mẫu trong @eq:mass-ratio cần có khối lượng bằng một đơn vị. Từ năm 1889 đến năm 2019, kilôgam là khối lượng của một khối trụ kim loại bằng bạch kim và iriđi, cất giữ gần Paris. Các bản sao của nó lệch dần so với nó khoảng 50 microgam trong một thế kỷ, và không ai nói được khối nào đã thay đổi. Từ ngày 20 tháng 5 năm 2019, kilôgam được định nghĩa bằng một giá trị cố định của hằng số Planck $h$ [@bipm2019]. Trong định nghĩa đó, mét và giây cũng được cố định, nên có thể đo khối lượng ở bất kỳ phòng thí nghiệm nào đo được độ dài, thời gian và các đại lượng điện với đủ độ cẩn thận.
+Vật mẫu trong @eq:mass-ratio cần có khối lượng bằng một đơn vị. Từ năm 1889 đến năm 2019, [kilôgam]{.idx} là khối lượng của một khối trụ kim loại bằng bạch kim và iriđi, cất giữ gần Paris. Các bản sao của nó lệch dần so với nó khoảng 50 microgam trong một thế kỷ, và không ai nói được khối nào đã thay đổi. Từ ngày 20 tháng 5 năm 2019, kilôgam được định nghĩa bằng một giá trị cố định của [hằng số Planck]{.idx} $h$ [@bipm2019]. Trong định nghĩa đó, mét và giây cũng được cố định, nên có thể đo khối lượng ở bất kỳ phòng thí nghiệm nào đo được độ dài, thời gian và các đại lượng điện với đủ độ cẩn thận.
 
-Cân Kibble biến $h$ thành một khối lượng, như @fig:kibble-balance cho thấy. Ở chế độ thứ nhất, một cuộn dây đặt trong từ trường của một nam châm có dòng điện $I$ chạy qua. Lực từ tác dụng lên cuộn dây giữ cân bằng trọng lượng $mg$ của quả cân ở phía bên kia. Ở chế độ thứ hai, cuộn dây chuyển động qua cùng từ trường đó với tốc độ $v$, và giữa hai đầu cuộn dây xuất hiện một hiệu điện thế $U$. Từ trường và chiều dài dây triệt tiêu khi ghép hai chế độ, và
+[Cân Kibble]{.idx key="cân Kibble"} biến $h$ thành một khối lượng, như @fig:kibble-balance cho thấy. Ở chế độ thứ nhất, một cuộn dây đặt trong từ trường của một nam châm có dòng điện $I$ chạy qua. Lực từ tác dụng lên cuộn dây giữ cân bằng trọng lượng $mg$ của quả cân ở phía bên kia. Ở chế độ thứ hai, cuộn dây chuyển động qua cùng từ trường đó với tốc độ $v$, và giữa hai đầu cuộn dây xuất hiện một hiệu điện thế $U$. Từ trường và chiều dài dây triệt tiêu khi ghép hai chế độ, và
 $$ mgv = UI. $$ {#eq:kibble}
 Hiệu điện thế và cường độ dòng điện được đo dựa vào hai hiệu ứng lượng tử, hiệu ứng Josephson và hiệu ứng Hall lượng tử, mà các hằng số của chúng chứa $h$. Các cân tốt nhất đạt khoảng 1 phần $10^8$ [@robinson2016]. Chương 7 của tập E1 giải thích lực từ tác dụng lên cuộn dây.
 

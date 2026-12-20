@@ -22,13 +22,13 @@ A car drives around a flat curve of radius $r$ at the constant speed $v$. @fig:f
 (a) A car on a flat curve, seen from above. The velocity $\mathbf{v}$ is along the road, and the friction $\mathbf{F}_{f,s}$ of the road points to the centre of the curve. (b) The free-body diagram in the vertical plane through the centre: the weight, the normal force, and the friction toward the centre.
 :::
 
-The friction is static. A tyre that rolls does not slip on the road, sideways or forward, so its contact patch is at rest on the road for the moment it touches. Static friction can be as large as $\mu_s F_N = \mu_s mg$. The car holds the curve while $mv^2/r \le \mu_s mg$, which gives the largest speed
+The friction is static. A tyre that rolls does not slip on the road, sideways or forward, so its [contact patch]{.idx} is at rest on the road for the moment it touches. Static friction can be as large as $\mu_s F_N = \mu_s mg$. The car holds the curve while $mv^2/r \le \mu_s mg$, which gives the largest speed
 $$ v_\text{max} = \sqrt{\mu_s g r}. $$ {#eq:flat-curve-vmax}
 The mass cancels: a truck and a small car have the same top speed on the same curve, if their tyres have the same $\mu_s$. For a curve of radius 100 m on a dry road with $\mu_s = 0.8$, $v_\text{max} = \sqrt{0.8 \times \const{g} \times \qty{100}{m}} = \qty{28}{m/s}$, about 100 km/h. On ice $\mu_s$ falls to about 0.1, and $v_\text{max}$ falls by a factor of $\sqrt{8} \approx 2.8$. A car that goes faster than $v_\text{max}$ slides, and kinetic friction, which is smaller, cannot bring it back to the curve.
 
 ## A banked curve
 
-A road can turn the normal force toward the centre. On a banked curve the road tilts toward the centre by the angle $\theta$, as in @fig:banked-curve. The normal force is perpendicular to the road, so it leans toward the centre, and its horizontal part $F_N\sin\theta$ points to the centre.
+A road can turn the normal force toward the centre. On a [banked curve]{.idx} the road tilts toward the centre by the angle $\theta$, as in @fig:banked-curve. The normal force is perpendicular to the road, so it leans toward the centre, and its horizontal part $F_N\sin\theta$ points to the centre.
 
 ::: figure fig:banked-curve {fig=m1-04-banked-curve width=1.0 interactive=banked-curve}
 A car on a curve banked at $\theta = 10°$ with the radius 200 m, seen from behind, with the centre of the curve to the left. The free-body diagrams at three speeds. (a) Below the design speed, friction points up the bank. (b) At the design speed of 18.6 m/s, no friction is needed. (c) Above it, friction points down the bank. In the moving figure you set the speed and the bank angle, and the friction changes its size and its direction.
@@ -36,7 +36,7 @@ A car on a curve banked at $\theta = 10°$ with the radius 200 m, seen from behi
 
 First take a road with no friction. The forces are the weight and the normal force. Vertically, $F_N\cos\theta = mg$. Toward the centre, $F_N\sin\theta = mv^2/r$. Divide the second equation by the first:
 $$ \tan\theta = \frac{v^2}{gr}. $$ {#eq:banked-curve}
-At this one speed, the design speed $v_d = \sqrt{gr\tan\theta}$, a car can take the curve on ice. Engineers choose the bank angle so that the traffic of the road needs little friction.
+At this one speed, the [design speed]{.idx} $v_d = \sqrt{gr\tan\theta}$, a car can take the curve on ice. Engineers choose the bank angle so that the traffic of the road needs little friction.
 
 At another speed, friction makes up the difference. Below the design speed the normal force by itself gives too much force toward the centre, and the car tends to slide down the bank. Static friction then points up the bank. Above the design speed the normal force gives too little, and friction points down the bank, toward the centre. Let $F_f$ be the friction down the bank. The two equations are then $F_N\sin\theta + F_f\cos\theta = mv^2/r$ toward the centre and $F_N\cos\theta - F_f\sin\theta = mg$ vertically. Their solution is
 $$ F_N = m\left(g\cos\theta + \frac{v^2}{r}\sin\theta\right), \qquad F_f = m\left(\frac{v^2}{r}\cos\theta - g\sin\theta\right). $$ {#eq:banked-friction}
@@ -58,7 +58,7 @@ A check: at $v = v_d$, $F_f = m(g\tan\theta\cos\theta - g\sin\theta) = 0$, as it
 
 ## The conical pendulum
 
-Tie a small ball to a string of length $L$, and swing it in a horizontal circle, so that the string sweeps out a cone at the angle $\alpha$ from the vertical. @fig:conical-pendulum shows this conical pendulum. Two forces act on the ball: the weight and the tension of the string. The tension is the only force with a horizontal part, $F_T\sin\alpha$, and it points to the centre of the circle, which has the radius $r = L\sin\alpha$.
+Tie a small ball to a string of length $L$, and swing it in a horizontal circle, so that the string sweeps out a cone at the angle $\alpha$ from the vertical. @fig:conical-pendulum shows this [conical pendulum]{.idx}. Two forces act on the ball: the weight and the tension of the string. The tension is the only force with a horizontal part, $F_T\sin\alpha$, and it points to the centre of the circle, which has the radius $r = L\sin\alpha$.
 
 ::: figure fig:conical-pendulum {fig=m1-04-conical-pendulum width=1.0}
 (a) A conical pendulum: a ball on a string of length $L$ moves on a horizontal circle of radius $r = L\sin\alpha$. (b) The free-body diagram of the ball: the weight and the tension, whose horizontal part $F_T\sin\alpha$ points to the centre and whose vertical part $F_T\cos\alpha$ holds the weight.
@@ -70,7 +70,7 @@ The period does not depend on the mass. For $L = \qty{1.0}{m}$ and $\alpha = 30�
 
 ## The top of a loop
 
-A cart on a roller coaster goes around a vertical loop of radius $r$, on the inside of the track. At the top, as in @fig:loop-top, the cart is upside down and the centre of the loop is below it. Both the weight and the normal force of the track point down, toward the centre:
+A cart on a roller coaster goes around a [vertical loop]{.idx} of radius $r$, on the inside of the track. At the top, as in @fig:loop-top, the cart is upside down and the centre of the loop is below it. Both the weight and the normal force of the track point down, toward the centre:
 $$ F_N + mg = \frac{mv^2}{r}. $$ {#eq:loop-top}
 The track can only push, so $F_N \ge 0$. The cart stays on the track while $mv^2/r \ge mg$, that is $v \ge \sqrt{gr}$. At this least speed the track exerts no force, and the weight by itself is the centripetal force. A slower cart leaves the track and falls inward.
 

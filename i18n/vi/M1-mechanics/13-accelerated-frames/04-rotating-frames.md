@@ -1,12 +1,12 @@
 ---
 title: Hệ quy chiếu quay
 source: content/M1-mechanics/13-accelerated-frames/04-rotating-frames.md
-source_hash: "74915392"
+source_hash: "c6691d5d"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
 
-Mặt đất dưới chân bạn quay. Trái Đất quay một vòng so với các ngôi sao trong một ngày sao dài 86164 s, nên nó quay với $\Omega = 2\pi/86164\ \mathrm{s} = 7{,}292 \times 10^{-5}\ \mathrm{rad/s}$. Một vòng quay ngựa gỗ, một bàn xoay và lồng của một máy giặt quay nhanh hơn nhiều. Trong mỗi trường hợp, các dụng cụ đo, con người và các bản đồ thời tiết quay cùng hệ quy chiếu. Mục này tìm phương trình chuyển động trong một hệ quy chiếu quay. Hệ quy chiếu của Mục 13.1 có gia tốc theo một đường thẳng và các trục của nó giữ nguyên hướng. Bây giờ các trục quay, và quy tắc lấy đạo hàm thay đổi.
+Mặt đất dưới chân bạn quay. Trái Đất quay một vòng so với các ngôi sao trong một ngày sao dài 86164 s, nên nó quay với $\Omega = 2\pi/86164\ \mathrm{s} = 7{,}292 \times 10^{-5}\ \mathrm{rad/s}$. Một [vòng quay ngựa gỗ]{.idx}, một bàn xoay và lồng của một máy giặt quay nhanh hơn nhiều. Trong mỗi trường hợp, các dụng cụ đo, con người và các bản đồ thời tiết quay cùng hệ quy chiếu. Mục này tìm phương trình chuyển động trong một hệ quy chiếu quay. Hệ quy chiếu của Mục 13.1 có gia tốc theo một đường thẳng và các trục của nó giữ nguyên hướng. Bây giờ các trục quay, và quy tắc lấy đạo hàm thay đổi.
 
 ## Đạo hàm trong một hệ quy chiếu quay {#sec:rotating-derivative}
 

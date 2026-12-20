@@ -1,7 +1,7 @@
 ---
 title: Lực Coriolis
 source: content/M1-mechanics/13-accelerated-frames/06-coriolis-force.md
-source_hash: 3d8e5c15
+source_hash: "e5fd7603"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ $$ -2\boldsymbol{\Omega} \times \mathbf{v}' = 2\Omega\,\left(v'_y\sin\lambda - v
 
 - Một vật chuyển động trên mặt đất, với $v'_z = 0$, chịu gia tốc nằm ngang bằng $2\Omega\sin\lambda$ nhân với tốc độ của nó, vuông góc với vận tốc của nó. Ở nửa bắc của Trái Đất, nơi $\sin\lambda > 0$, gia tốc này hướng về bên phải hướng chuyển động. Ở nửa nam, nó hướng về bên trái. Ở xích đạo, nó bằng không.
 - Một vật đang rơi, với $v'_z < 0$, chịu một gia tốc hướng về phía đông, có độ lớn $2\Omega\cos\lambda\,|v'_z|$. Một vật đang đi lên bị đẩy về phía tây.
-- Một vật chuyển động về phía đông bị đẩy lên, và một vật chuyển động về phía tây bị đẩy xuống. Một con tàu đi về phía đông nhẹ hơn một chút so với một con tàu đi về phía tây. Eötvös đã giải thích hiệu ứng này trong các phép đo trọng lực trên biển, vào đầu thế kỉ XX.
+- Một vật chuyển động về phía đông bị đẩy lên, và một vật chuyển động về phía tây bị đẩy xuống. Một con tàu đi về phía đông nhẹ hơn một chút so với một con tàu đi về phía tây. [Eötvös]{.idx key="hiệu ứng Eötvös"} đã giải thích hiệu ứng này trong các phép đo trọng lực trên biển, vào đầu thế kỉ XX.
 
 Thành phần thẳng đứng chỉ làm trọng lượng thay đổi một chút. Các thành phần nằm ngang làm thay đổi đường đi.
 
@@ -70,11 +70,11 @@ Phần kiểm tra của ví dụ cho hướng nhưng không cho con số chính 
 Một hòn đá rơi từ một cái tháp ở xích đạo. (a) Trong hệ quy chiếu mặt đất, lực Coriolis đẩy nó về phía đông, và nó chạm đất về phía đông của chân dây dọi. (b) Trong hệ quy chiếu của các ngôi sao, nhìn từ phía trên Cực Bắc, cái tháp quay cùng Trái Đất. Hòn đá giữ nguyên mômen động lượng, quay nhanh hơn cái tháp khi rơi, và vượt lên trước. Không theo tỉ lệ: độ lệch là 2,2 cm với một tháp cao 100 m.
 :::
 
-Ferdinand Reich đã đo hiệu ứng này vào năm 1831. Ông thả các quả cầu rơi 158,5 m xuống một giếng mỏ ở Freiberg, xứ Sachsen, ở vĩ độ $50{,}9^\circ$. @eq:eastward-deflection cho 27,6 mm ở đó. Các lần thả riêng lẻ phân tán vài xentimét, vì không khí trong giếng, nên ông lấy trung bình của nhiều lần thả. Giá trị trung bình là khoảng 28 mm về phía đông. Một hiệu ứng thứ hai, nhỏ hơn nhiều, làm hòn đá lệch một chút về phía nam ở nửa bắc của Trái Đất. Nó có bậc $\Omega^2$, và ta bỏ qua nó.
+[Ferdinand Reich]{.idx key="Reich, Ferdinand"} đã đo hiệu ứng này vào năm 1831. Ông thả các quả cầu rơi 158,5 m xuống một giếng mỏ ở Freiberg, xứ Sachsen, ở vĩ độ $50{,}9^\circ$. @eq:eastward-deflection cho 27,6 mm ở đó. Các lần thả riêng lẻ phân tán vài xentimét, vì không khí trong giếng, nên ông lấy trung bình của nhiều lần thả. Giá trị trung bình là khoảng 28 mm về phía đông. Một hiệu ứng thứ hai, nhỏ hơn nhiều, làm hòn đá lệch một chút về phía nam ở nửa bắc của Trái Đất. Nó có bậc $\Omega^2$, và ta bỏ qua nó.
 
 ## Gió quanh một vùng áp thấp {#sec:winds}
 
-Không khí chảy từ nơi áp suất cao tới nơi áp suất thấp. Ở nửa bắc của Trái Đất, lực Coriolis làm nó rẽ sang phải. Vì thế không khí không chảy thẳng vào một vùng áp thấp. Nó rẽ sang bên phải đường đi của nó và đi quanh vùng áp thấp ngược chiều kim đồng hồ khi nhìn từ trên xuống, như trong @fig:coriolis-winds. Ở nửa nam, không khí đi quanh một vùng áp thấp theo chiều kim đồng hồ. Đó là chiều xoáy của mỗi cơn bão trên bản đồ thời tiết.
+Không khí chảy từ nơi áp suất cao tới nơi áp suất thấp. Ở nửa bắc của Trái Đất, lực Coriolis làm nó rẽ sang phải. Vì thế không khí không chảy thẳng vào một [vùng áp thấp]{.idx key="gió!quanh một vùng áp thấp"}. Nó rẽ sang bên phải đường đi của nó và đi quanh vùng áp thấp ngược chiều kim đồng hồ khi nhìn từ trên xuống, như trong @fig:coriolis-winds. Ở nửa nam, không khí đi quanh một vùng áp thấp theo chiều kim đồng hồ. Đó là chiều xoáy của mỗi cơn bão trên bản đồ thời tiết.
 
 ::: figure fig:coriolis-winds {fig=m1-13-coriolis-winds width=1.0}
 Không khí chảy về một vùng áp thấp ở nửa bắc của Trái Đất. (a) Nếu không có sự quay, không khí sẽ chảy thẳng vào, theo lực đẩy của áp suất (các mũi tên xám). (b) Lực Coriolis làm mỗi dòng rẽ sang phải. Không khí đi quanh vùng áp thấp ngược chiều kim đồng hồ và từ từ xoắn ốc vào trong. Gần mặt đất, ma sát làm nó xoắn vào nhanh hơn. Các đường đẳng áp là những đường tròn.
@@ -84,11 +84,11 @@ Khi nào lực Coriolis quan trọng? So sánh nó với gia tốc mà một dò
 
 $$ \frac{v^2/L}{2\Omega v\sin\lambda} = \frac{v}{2\Omega L\sin\lambda}, $$ {#eq:rossby-number}
 
-số Rossby. Với gió quanh một vùng áp thấp ở $45^\circ$, với $v = \qty{10}{m/s}$ và $L = \qty{1000}{km}$, tỉ số là 0,097. Lực Coriolis lớn gấp mười lần gia tốc rẽ của dòng chảy. Vì thế gió không thể chảy vào vùng áp thấp: nó thổi gần như dọc theo các đường đẳng áp, với lực đẩy của áp suất về phía vùng áp thấp cân bằng với lực Coriolis hướng ra xa nó. Sự cân bằng này đúng cho hầu hết các luồng gió phía trên mặt đất và cho các dòng hải lưu lớn.
+[số Rossby]{.idx}. Với gió quanh một vùng áp thấp ở $45^\circ$, với $v = \qty{10}{m/s}$ và $L = \qty{1000}{km}$, tỉ số là 0,097. Lực Coriolis lớn gấp mười lần gia tốc rẽ của dòng chảy. Vì thế gió không thể chảy vào vùng áp thấp: nó thổi gần như dọc theo các đường đẳng áp, với lực đẩy của áp suất về phía vùng áp thấp cân bằng với lực Coriolis hướng ra xa nó. Sự cân bằng này đúng cho hầu hết các luồng gió phía trên mặt đất và cho các dòng hải lưu lớn.
 
 ## Chuyện hoang đường về bồn rửa {#sec:sink-myth}
 
-Nhiều người nói rằng nước trong bồn rửa chảy xuống theo chiều ngược kim đồng hồ ở nửa bắc của Trái Đất và theo chiều kim đồng hồ ở nửa nam. Áp dụng @eq:rossby-number cho một bồn rửa. Nước chuyển động với tốc độ khoảng $v = \qty{0.1}{m/s}$ trên kích thước $L = \qty{0.3}{m}$, nên tỉ số khoảng 3200 ở $45^\circ$. Gia tốc Coriolis vào khoảng $\qty{1e-5}{m/s^2}$. Nước trong bồn vẫn còn chuyển động do lúc đổ nước vào, lòng bồn không tròn, và lỗ thoát không ở tâm. Mỗi điều đó cho những gia tốc lớn hơn hàng trăm hay hàng nghìn lần. @fig:sink-myth-numbers so sánh các độ lớn. Chiều xoáy trong một bồn rửa đến từ cách bạn đổ nước vào, và nó có thể là chiều nào cũng được.
+Nhiều người nói rằng nước trong [bồn rửa]{.idx} chảy xuống theo chiều ngược kim đồng hồ ở nửa bắc của Trái Đất và theo chiều kim đồng hồ ở nửa nam. Áp dụng @eq:rossby-number cho một bồn rửa. Nước chuyển động với tốc độ khoảng $v = \qty{0.1}{m/s}$ trên kích thước $L = \qty{0.3}{m}$, nên tỉ số khoảng 3200 ở $45^\circ$. Gia tốc Coriolis vào khoảng $\qty{1e-5}{m/s^2}$. Nước trong bồn vẫn còn chuyển động do lúc đổ nước vào, lòng bồn không tròn, và lỗ thoát không ở tâm. Mỗi điều đó cho những gia tốc lớn hơn hàng trăm hay hàng nghìn lần. @fig:sink-myth-numbers so sánh các độ lớn. Chiều xoáy trong một bồn rửa đến từ cách bạn đổ nước vào, và nó có thể là chiều nào cũng được.
 
 ::: figure fig:sink-myth-numbers {fig=m1-13-sink-myth-numbers width=1.0}
 Các gia tốc trong một bồn rửa và trong thời tiết, trên thang logarit, tính bằng m/s². Với bồn rửa, nước chuyển động 0,1 m/s trên 0,3 m; với thời tiết, gió 10 m/s quanh một vùng áp thấp rộng 1000 km; cả hai ở vĩ độ $45^\circ$. Trong bồn rửa, gia tốc $v^2/L$ của chỗ rẽ của dòng chảy lớn gấp 3200 lần gia tốc Coriolis. Trong thời tiết, gia tốc Coriolis lớn gấp mười lần $v^2/L$.
@@ -98,11 +98,11 @@ Hiệu ứng có thật, nhưng phải mất công mới thấy được. Năm 1
 
 ## Đạn pháo tầm xa {#sec:long-range-shells}
 
-Một quả đạn của khẩu pháo tầm xa bay khoảng một phút qua hàng chục kilômét. Lực Coriolis tác dụng lên nó suốt thời gian đó. Vận tốc nằm ngang hàng trăm mét trên giây cho một lực đẩy sang ngang, theo @eq:coriolis-local. Vận tốc thẳng đứng cho một lực đẩy về phía tây khi đi lên và về phía đông khi đi xuống. Với một quả đạn bay 60 s qua 20 km, chúng cộng lại thành hàng chục mét, và @exr:cannon-ball tìm được 44 m. Pháo thủ phải ngắm bù cho điều đó.
+Một quả đạn của [khẩu pháo tầm xa]{.idx key="đạn pháo tầm xa"} bay khoảng một phút qua hàng chục kilômét. Lực Coriolis tác dụng lên nó suốt thời gian đó. Vận tốc nằm ngang hàng trăm mét trên giây cho một lực đẩy sang ngang, theo @eq:coriolis-local. Vận tốc thẳng đứng cho một lực đẩy về phía tây khi đi lên và về phía đông khi đi xuống. Với một quả đạn bay 60 s qua 20 km, chúng cộng lại thành hàng chục mét, và @exr:cannon-ball tìm được 44 m. Pháo thủ phải ngắm bù cho điều đó.
 
 ## Con lắc Foucault {#sec:foucault}
 
-Năm 1851, Léon Foucault treo một quả cầu 28 kg trên một sợi dây dài 67 m từ mái vòm của điện Panthéon ở Paris. Nó dao động với chu kì 16,4 s, và trong một giờ mặt phẳng dao động của nó quay khoảng $11^\circ$, theo chiều kim đồng hồ khi nhìn từ trên xuống. Một **con lắc Foucault** là một con lắc dài có thể dao động trong bất kì mặt phẳng thẳng đứng nào. Mặt phẳng dao động của nó quay chậm so với mặt đất, vì mặt đất quay.
+Năm 1851, Léon Foucault treo một quả cầu 28 kg trên một sợi dây dài 67 m từ mái vòm của điện [Panthéon]{.idx} ở Paris. Nó dao động với chu kì 16,4 s, và trong một giờ mặt phẳng dao động của nó quay khoảng $11^\circ$, theo chiều kim đồng hồ khi nhìn từ trên xuống. Một **con lắc Foucault** là một con lắc dài có thể dao động trong bất kì mặt phẳng thẳng đứng nào. Mặt phẳng dao động của nó quay chậm so với mặt đất, vì mặt đất quay.
 
 Bắt đầu ở Cực Bắc. Trong hệ quy chiếu của các ngôi sao, các lực tác dụng lên quả cầu, trọng lượng của nó và lực căng của sợi dây, đều nằm trong mặt phẳng dao động. Vì thế không có gì làm mặt phẳng quay: nó đứng yên so với các ngôi sao, và Trái Đất quay bên dưới nó. Trong hệ quy chiếu mặt đất, mặt phẳng quay theo chiều kim đồng hồ, một vòng trong một ngày sao, với $15{,}04^\circ$ mỗi giờ. Ở xích đạo, trục Trái Đất nằm ngang. Thành phần nằm ngang của lực Coriolis trong @eq:coriolis-local bằng không ở đó, và mặt phẳng không quay. Ở vĩ độ $\lambda$, chỉ thành phần thẳng đứng $\Omega\sin\lambda$ của sự quay tác dụng lên dao động nằm ngang. Mặt phẳng quay theo chiều kim đồng hồ ở bắc bán cầu và ngược chiều kim đồng hồ ở nam bán cầu, với tốc độ
 

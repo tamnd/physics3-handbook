@@ -1,7 +1,7 @@
 ---
 title: Tuế sai
 source: content/M1-mechanics/09-angular-momentum/04-precession.md
-source_hash: "e1db6822"
+source_hash: "96e710da"
 translator: agent:m1ch09
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Giả sử bánh xe quay nhanh, để mômen động lượng đối với $O$ c
 $$ \mathrm{d}\mathbf{L} = \boldsymbol{\tau}\,\mathrm{d}t . $$
 Mômen lực nằm ngang và vuông góc với $\mathbf{L}$. Vì vậy $\mathrm{d}\mathbf{L}$ vuông góc với $\mathbf{L}$, và tới bậc nhất độ lớn của $\mathbf{L}$ không đổi. Đầu mút của $\mathbf{L}$ dịch sang ngang một đoạn $|\mathrm{d}\mathbf{L}| = Mgd\,\mathrm{d}t$, và $\mathbf{L}$ quay quanh phương thẳng đứng một góc
 $$ \mathrm{d}\phi = \frac{|\mathrm{d}\mathbf{L}|}{L} = \frac{Mgd\,\mathrm{d}t}{I\omega} . $$
-Tốc độ tuế sai là $\Omega = \mathrm{d}\phi/\mathrm{d}t$:
+[Tốc độ tuế sai]{.idx key="tuế sai!tốc độ"} là $\Omega = \mathrm{d}\phi/\mathrm{d}t$:
 $$ \Omega = \frac{Mgd}{I\omega} . $$ {#eq:precession-rate}
 Mômen lực quay cùng với trục và luôn vuông góc với trục. Vì vậy bước trên lặp lại ở mỗi thời điểm, và trục quay với tốc độ không đổi $\Omega$.
 :::
@@ -64,11 +64,11 @@ Phép suy ra cũng giả sử rằng trục bắt đầu tuế sai ngay lập t�
 
 ## Tuế sai của trục Trái Đất
 
-Trái Đất cũng là một con quay hồi chuyển. Trục của nó nghiêng $\qty{23.4}{°}$ so với đường thẳng vuông góc với mặt phẳng quỹ đạo. Chuyển động quay làm Trái Đất phình ra ở xích đạo: bán kính ở đó lớn hơn bán kính ở hai cực $\qty{21}{km}$. Mặt Trời và Mặt Trăng kéo phần phình gần chúng mạnh hơn phần phình ở phía xa. Các lực kéo này tạo ra một mômen lực có xu hướng đưa mặt phẳng xích đạo về mặt phẳng quỹ đạo. Mômen lực vuông góc với $\mathbf{L}$, nên trục không dựng đứng lên. Nó tuế sai trên một hình nón có nửa góc ở đỉnh $\qty{23.4}{°}$, ngược chiều với chiều quay của Trái Đất, như @fig:earth-precession cho thấy. Mặt Trăng góp khoảng hai phần ba mômen lực, vì nó ở gần hơn nhiều.
+[Trái Đất cũng là một con quay hồi chuyển]{.idx key="tuế sai!của trục Trái Đất"}. Trục của nó nghiêng $\qty{23.4}{°}$ so với đường thẳng vuông góc với mặt phẳng quỹ đạo. Chuyển động quay làm Trái Đất [phình ra ở xích đạo]{.idx key="phần phình ở xích đạo"}: bán kính ở đó lớn hơn bán kính ở hai cực $\qty{21}{km}$. Mặt Trời và Mặt Trăng kéo phần phình gần chúng mạnh hơn phần phình ở phía xa. Các lực kéo này tạo ra một mômen lực có xu hướng đưa mặt phẳng xích đạo về mặt phẳng quỹ đạo. Mômen lực vuông góc với $\mathbf{L}$, nên trục không dựng đứng lên. Nó tuế sai trên một hình nón có nửa góc ở đỉnh $\qty{23.4}{°}$, ngược chiều với chiều quay của Trái Đất, như @fig:earth-precession cho thấy. Mặt Trăng góp khoảng hai phần ba mômen lực, vì nó ở gần hơn nhiều.
 
-Tuế sai tổng quát là $\qty{5028.796}{″}$ trong một thế kỉ Julius gồm $\qty{36525}{d}$ [@capitaine2003]. Như vậy là $\qty{50.288}{″}$ mỗi năm, nên một vòng đầy đủ $\qty{1296000}{″}$ mất khoảng $\qty{25800}{yr}$. Tốc độ tuế sai là $\Omega = \qty{7.73e-12}{rad/s}$. Với $L = \qty{5.86e33}{kg m^2/s}$ từ @ex:earth-spin-l, mômen lực trung bình là $\Omega L\sin\qty{23.4}{°} = \qty{1.8e22}{N m}$. Mômen lực này lớn, nhưng mômen động lượng của Trái Đất còn lớn hơn nhiều, nên trục quay chậm.
+[Tuế sai tổng quát]{.idx key="tuế sai tổng quát"} là $\qty{5028.796}{″}$ trong một thế kỉ Julius gồm $\qty{36525}{d}$ [@capitaine2003]. Như vậy là $\qty{50.288}{″}$ mỗi năm, nên một vòng đầy đủ $\qty{1296000}{″}$ mất khoảng $\qty{25800}{yr}$. Tốc độ tuế sai là $\Omega = \qty{7.73e-12}{rad/s}$. Với $L = \qty{5.86e33}{kg m^2/s}$ từ @ex:earth-spin-l, mômen lực trung bình là $\Omega L\sin\qty{23.4}{°} = \qty{1.8e22}{N m}$. Mômen lực này lớn, nhưng mômen động lượng của Trái Đất còn lớn hơn nhiều, nên trục quay chậm.
 
-Hiện nay trục hướng cách sao Bắc Cực (Polaris) chưa đến $\qty{1}{°}$. Khi trục chuyển động trên hình nón của nó, cực trời chuyển động trên một đường tròn giữa các ngôi sao. Khoảng $\qty{12000}{yr}$ nữa trục sẽ hướng gần sao Chức Nữ (Vega), một trong những ngôi sao sáng nhất của bầu trời phương bắc, và Vega sẽ là sao cực. Hipparchus phát hiện ra tuế sai vào khoảng năm 130 trước Công nguyên: ông so sánh vị trí các ngôi sao ở thời của ông với các ghi chép khoảng $\qty{150}{yr}$ trước đó.
+Hiện nay trục hướng cách sao Bắc Cực ([Polaris]{.idx}) chưa đến $\qty{1}{°}$. Khi trục chuyển động trên hình nón của nó, cực trời chuyển động trên một đường tròn giữa các ngôi sao. Khoảng $\qty{12000}{yr}$ nữa trục sẽ hướng gần sao Chức Nữ (Vega), một trong những ngôi sao sáng nhất của bầu trời phương bắc, và Vega sẽ là sao cực. Hipparchus phát hiện ra tuế sai vào khoảng năm 130 trước Công nguyên: ông so sánh vị trí các ngôi sao ở thời của ông với các ghi chép khoảng $\qty{150}{yr}$ trước đó.
 
 ::: figure fig:earth-precession {fig=m1-09-earth-precession width=1}
 Tuế sai của trục Trái Đất, không theo tỉ lệ. Mặt Trời và Mặt Trăng kéo phần phình ở xích đạo. Mômen lực làm trục quay trên một hình nón có nửa góc ở đỉnh $\qty{23.4}{°}$ quanh đường thẳng vuông góc với quỹ đạo. Một vòng mất khoảng $\qty{25800}{yr}$. Cực bắc của bầu trời chuyển động trên một đường tròn giữa các ngôi sao: hiện nay nó ở gần sao Bắc Cực (Polaris), và khoảng $\qty{12000}{yr}$ nữa nó sẽ ở gần sao Chức Nữ (Vega).

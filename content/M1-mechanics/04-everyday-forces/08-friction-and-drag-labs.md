@@ -7,7 +7,7 @@ Two home labs test the models of this chapter. In the first you tilt a board und
 ::: lab lab:friction-tilt (A phone on a tilted board) {kind=home kit=phone}
 *Goal.* Measure the coefficient of static friction $\mu_s$ of a phone in its case on a board, with its uncertainty, from the angle at which the phone starts to slide. Then measure the coefficient of kinetic friction $\mu_k$ from a video of the slide, and compare the two.
 
-*Kit.* A phone in its case, with the free app phyphox. A stiff, smooth board of about $\qty{60}{cm}$, such as a shelf, and a longer one of about $\qty{1}{m}$. A pile of books, a tape measure and masking tape. A cushion or a folded towel. A second phone that films at 60 frames per second.
+*Kit.* A phone in its case, with the free app [phyphox]{.idx}. A stiff, smooth board of about $\qty{60}{cm}$, such as a shelf, and a longer one of about $\qty{1}{m}$. A pile of books, a tape measure and masking tape. A cushion or a folded towel. A second phone that films at 60 frames per second.
 
 ::: safety
 The phone slides off the lower end of the board. Put a cushion or a folded towel against that end, so that the phone stops on something soft, and work over a bed or a carpet. Lift the board slowly with both hands. Do not use a board that bends or has splinters.

@@ -1,7 +1,7 @@
 ---
 title: Những quan niệm sai về mômen động lượng
 source: content/M1-mechanics/09-angular-momentum/08-angular-momentum-misconceptions.md
-source_hash: "2fb8e061"
+source_hash: "2781696a"
 translator: agent:m1ch09
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Mômen động lượng khó hình dung hơn động lượng. Nó là một vectơ, nó phụ thuộc vào một điểm, và sự biến thiên của nó thường hướng theo một phương làm ta ngạc nhiên. Vì vậy ta dễ giữ những quan niệm dưới đây, ngay cạnh những công thức đúng. Mỗi khung nêu tên một quan niệm, nói vì sao nó sai và chỉ ra chỗ trong bài giải quyết nó.
 
 ::: misconception mis:l-needs-turning (Một vật phải quay thì mới có mômen động lượng)
-"Vật trượt chuyển động trên một đường thẳng, nên nó không có mômen động lượng." Mômen động lượng đối với một điểm $O$ là $\mathbf{r}\times\mathbf{p}$, và một quỹ đạo thẳng không làm nó bằng không. Một vật trượt đi qua $O$ ở khoảng cách $d$ có $L = d\,p$, và giá trị này không đổi trên suốt đường thẳng (@fig:l-straight-line). Ở điểm gần $O$ nhất, một vật trượt trên đường thẳng và một vật trượt trên đường tròn bán kính $d$ có cùng mômen động lượng đối với $O$, như @fig:misconception-l-needs-motion cho thấy. Mối liên hệ này cũng sai theo chiều ngược lại. Một con mèo đang rơi lúc đầu không có mômen động lượng, vậy mà nó vẫn lật mình được. Nó thay đổi hình dạng, và mômen động lượng toàn phần của nó luôn bằng không (@fig:cat-righting). @sec:angular-momentum-of-a-particle cho định nghĩa.
+"Vật trượt chuyển động trên một đường thẳng, nên nó không có mômen động lượng." Mômen động lượng đối với một điểm $O$ là $\mathbf{r}\times\mathbf{p}$, và một quỹ đạo thẳng không làm nó bằng không. Một vật trượt đi qua $O$ ở khoảng cách $d$ có $L = d\,p$, và giá trị này không đổi trên suốt đường thẳng (@fig:l-straight-line). Ở điểm gần $O$ nhất, một vật trượt trên đường thẳng và một vật trượt trên đường tròn bán kính $d$ có cùng mômen động lượng đối với $O$, như @fig:misconception-l-needs-motion cho thấy. Mối liên hệ này cũng sai theo chiều ngược lại. Một [con mèo đang rơi]{.idx key="mèo rơi"} lúc đầu không có mômen động lượng, vậy mà nó vẫn lật mình được. Nó thay đổi hình dạng, và mômen động lượng toàn phần của nó luôn bằng không (@fig:cat-righting). @sec:angular-momentum-of-a-particle cho định nghĩa.
 :::
 
 ::: figure fig:misconception-l-needs-motion {fig=m1-09-misconception-l-needs-motion width=1}
@@ -33,5 +33,5 @@ Một con mèo rơi khi đang ngửa bụng lên trên lật mình lại với m
 :::
 
 ::: misconception mis:coriolis-sink (Sự quay của Trái Đất quyết định chiều xoáy trong bồn rửa)
-"Ở bắc bán cầu nước chảy xuống lỗ thoát theo chiều ngược kim đồng hồ, còn ở nam bán cầu theo chiều kim đồng hồ." Sự quay của Trái Đất đúng là đẩy nước đang chuyển động sang ngang, nhưng trong một bồn rửa lực đẩy này quá yếu. Ở vĩ độ $\qty{45}{°}$, phần quay của Trái Đất quanh phương thẳng đứng vào khoảng $\qty{5e-5}{rad/s}$. Nước trong bồn giữ những dòng chảy nhỏ từ vòi trong nhiều phút, có thể cỡ $\qty{1}{mm/s}$ ở cách lỗ thoát $\qty{0.1}{m}$. Đó là một chuyển động quay $\qty{1e-2}{rad/s}$, lớn hơn hai trăm lần. Khi nước chảy vào lỗ thoát, mômen động lượng của nó gần như không đổi (@sec:conservation-of-angular-momentum), nên chuyển động quay nhỏ này lớn dần thành dòng xoáy. Cách bạn đổ nước vào bồn quyết định chiều xoáy. Trái Đất chỉ quyết định trong một bể rộng để yên suốt một ngày [@shapiro1962; @trefethen1965], và trong những cơn bão rộng hàng trăm kilômét. Chương 13 dẫn ra lực ngang này, lực Coriolis.
+"Ở bắc bán cầu nước chảy xuống lỗ thoát theo chiều ngược kim đồng hồ, còn ở nam bán cầu theo chiều kim đồng hồ." Sự quay của Trái Đất đúng là đẩy nước đang chuyển động sang ngang, nhưng trong một [bồn rửa]{.idx} lực đẩy này quá yếu. Ở vĩ độ $\qty{45}{°}$, phần quay của Trái Đất quanh phương thẳng đứng vào khoảng $\qty{5e-5}{rad/s}$. Nước trong bồn giữ những dòng chảy nhỏ từ vòi trong nhiều phút, có thể cỡ $\qty{1}{mm/s}$ ở cách lỗ thoát $\qty{0.1}{m}$. Đó là một chuyển động quay $\qty{1e-2}{rad/s}$, lớn hơn hai trăm lần. Khi nước chảy vào lỗ thoát, mômen động lượng của nó gần như không đổi (@sec:conservation-of-angular-momentum), nên chuyển động quay nhỏ này lớn dần thành dòng xoáy. Cách bạn đổ nước vào bồn quyết định chiều xoáy. Trái Đất chỉ quyết định trong một bể rộng để yên suốt một ngày [@shapiro1962; @trefethen1965], và trong những cơn bão rộng hàng trăm kilômét. Chương 13 dẫn ra lực ngang này, lực Coriolis.
 :::

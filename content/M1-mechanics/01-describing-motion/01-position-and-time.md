@@ -24,7 +24,7 @@ The axis needs something to stand on. The road, the track or the floor of the ro
 
 A model gives the position as a function, as a formula $x(t)$ that you can evaluate at any time. A measurement gives a list. A camera records the position at each frame. A timing gate records the time at each mark. A phone records its sensor at each tick of its clock. The list has a time and a position in each row, $(t_i, x_i)$, and nothing between the rows.
 
-The \qty{100}{m} final of the World Championships in Berlin in 2009 is a well-measured motion. Usain Bolt won it in \qty{9.58}{s}. A team of biomechanists of the athletics federation measured the race with video and laser systems and found the time at which Bolt passed each \qty{10}{m} mark. The table gives these times, counted from the gun [@graubner2011].
+The \qty{100}{m} final of the World Championships in Berlin in 2009 is a well-measured motion. [Usain Bolt]{.idx key="Bolt, Usain"} won it in \qty{9.58}{s}. A team of biomechanists of the athletics federation measured the race with video and laser systems and found the time at which Bolt passed each \qty{10}{m} mark. The table gives these times, counted from the gun [@graubner2011].
 
 | $x$ (m) | 0 | 10 | 20 | 30 | 40 | 50 | 60 | 70 | 80 | 90 | 100 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

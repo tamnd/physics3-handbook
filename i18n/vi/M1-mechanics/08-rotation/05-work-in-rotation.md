@@ -1,7 +1,7 @@
 ---
 title: Công và công suất trong chuyển động quay
 source: content/M1-mechanics/08-rotation/05-work-in-rotation.md
-source_hash: "a181cfb1"
+source_hash: "7ffdc16b"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -22,19 +22,19 @@ Công của một mômen lực là diện tích dưới đồ thị của $\tau$
 
 Bây giờ cộng công của mọi lực lên một vật rắn trên một trục cố định. Các nội lực đi thành từng cặp dọc theo đường nối các hạt, nên mômen của chúng triệt tiêu nhau, như trong @der:tau-i-alpha. Công của chúng cũng triệt tiêu, vì khoảng cách giữa các hạt không đổi. Với @eq:tau-i-alpha, $\tau_{\text{ext},z} = I\,\mathrm{d}\omega/\mathrm{d}t$, và $\mathrm{d}\theta = \omega\,\mathrm{d}t$:
 $$ W_\text{ext} = \int \tau_{\text{ext},z}\,\mathrm{d}\theta = \int I\,\frac{\mathrm{d}\omega}{\mathrm{d}t}\,\omega\,\mathrm{d}t = \tfrac12 I\omega_2^2 - \tfrac12 I\omega_1^2 . $$ {#eq:work-energy-rotation}
-Công của các mômen ngoại lực lên một vật rắn trên một trục cố định bằng độ biến thiên động năng quay của nó. Đây là định lí động năng, @thm:work-energy, cho chuyển động quay. Nó đúng cho vật rắn, vì một vật bị uốn hoặc có ma sát bên trong có thể biến công thành nhiệt.
+Công của các mômen ngoại lực lên một vật rắn trên một trục cố định bằng độ biến thiên động năng quay của nó. Đây là [định lí động năng]{.idx sub="cho chuyển động quay"}, @thm:work-energy, cho chuyển động quay. Nó đúng cho vật rắn, vì một vật bị uốn hoặc có ma sát bên trong có thể biến công thành nhiệt.
 
 ## Công suất
 
-Chia @eq:work-torque cho thời gian $\mathrm{d}t$ của góc quay nhỏ. Tốc độ mà một mômen lực sinh công lên vật là
+Chia @eq:work-torque cho thời gian $\mathrm{d}t$ của góc quay nhỏ. [Tốc độ mà một]{.idx key="công suất!của mômen lực"} mômen lực sinh công lên vật là
 $$ P = \frac{\mathrm{d}W}{\mathrm{d}t} = \tau\omega . $$ {#eq:power-torque}
 Đây là quy tắc $P = \mathbf{F}\cdot\mathbf{v}$ của @eq:power-force-velocity cho chuyển động quay: mômen lực thay cho lực và vận tốc góc thay cho tốc độ. Một động cơ cho công suất của nó dưới dạng một mômen lực ở một tốc độ quay. Một động cơ ô tô có mômen lực $\qty{200}{N m}$ ở 3000 vòng/phút, tức là $\qty{314}{rad/s}$, cho công suất $\qty{200}{N m} \times \qty{314}{rad/s} = \qty{62.8}{kW}$.
 
 ## Bánh răng
 
-Hai bánh răng ăn khớp nhau, như trong @fig:gears, quay ngược chiều nhau. Tại điểm tiếp xúc, răng của hai bánh chuyển động cùng nhau, nên vành của chúng có cùng tốc độ: $\omega_1r_1 = \omega_2r_2$. Các răng cách đều nhau trên cả hai bánh, nên số răng $N_1$ và $N_2$ tỉ lệ với bán kính. Khi đó
+Hai [bánh răng]{.idx} ăn khớp nhau, như trong @fig:gears, quay ngược chiều nhau. Tại điểm tiếp xúc, răng của hai bánh chuyển động cùng nhau, nên vành của chúng có cùng tốc độ: $\omega_1r_1 = \omega_2r_2$. Các răng cách đều nhau trên cả hai bánh, nên số răng $N_1$ và $N_2$ tỉ lệ với bán kính. Khi đó
 $$ \frac{\omega_2}{\omega_1} = \frac{r_1}{r_2} = \frac{N_1}{N_2} . $$ {#eq:gear-ratio}
-Tại chỗ tiếp xúc, hai bánh răng đẩy nhau bằng hai lực bằng nhau và ngược chiều, có độ lớn $F$, theo định luật 3. Lực lên bánh 1 có mômen $Fr_1$ đối với trục của nó, và lực lên bánh 2 có mômen $Fr_2$. Vậy các mômen lực tỉ lệ với bán kính, tức là tỉ lệ nghịch với các vận tốc góc. Công suất đi vào bằng công suất đi ra, $\tau_1\omega_1 = Fr_1\omega_1 = Fr_2\omega_2 = \tau_2\omega_2$, nếu không có năng lượng mất vào ma sát. Một bánh răng nhỏ kéo một bánh răng lớn làm nó quay chậm với mômen lực lớn. Một bánh răng lớn kéo một bánh răng nhỏ làm nó quay nhanh với mômen lực nhỏ. Một sợi xích trên hai đĩa xích, như ở xe đạp, tác dụng theo cùng cách, nhưng hai đĩa xích quay cùng chiều.
+Tại chỗ tiếp xúc, hai bánh răng đẩy nhau bằng hai lực bằng nhau và ngược chiều, có độ lớn $F$, theo định luật 3. Lực lên bánh 1 có mômen $Fr_1$ đối với trục của nó, và lực lên bánh 2 có mômen $Fr_2$. Vậy các mômen lực tỉ lệ với bán kính, tức là tỉ lệ nghịch với các vận tốc góc. Công suất đi vào bằng công suất đi ra, $\tau_1\omega_1 = Fr_1\omega_1 = Fr_2\omega_2 = \tau_2\omega_2$, nếu không có năng lượng mất vào ma sát. Một bánh răng nhỏ kéo một bánh răng lớn làm nó quay chậm với mômen lực lớn. Một bánh răng lớn kéo một bánh răng nhỏ làm nó quay nhanh với mômen lực nhỏ. Một sợi xích trên hai [đĩa xích]{.idx}, như ở xe đạp, tác dụng theo cùng cách, nhưng hai đĩa xích quay cùng chiều.
 
 ::: figure fig:gears {fig=m1-08-gears width=1}
 Hai bánh răng ăn khớp nhau. Bánh răng nhỏ 1, bán kính $r_1$ và có $N_1$ răng, kéo bánh răng lớn 2. Tại chỗ tiếp xúc, các vành có cùng tốc độ $v$, và hai bánh răng đẩy nhau bằng hai lực $\mathbf{F}$ bằng nhau và ngược chiều.
@@ -52,7 +52,7 @@ khoảng $\qty{35}{km/h}$. Với @eq:power-torque, mômen lực lên bàn đạp
 
 ## Bánh đà tích trữ năng lượng
 
-Bánh đà là một bánh xe nặng tích trữ năng lượng dưới dạng động năng quay. Một động cơ làm nó quay nhanh dần từ từ với công suất nhỏ, và bánh xe trả lại năng lượng rất nhanh khi một cỗ máy cần đến. Một số xe buýt và xe đua tích trữ năng lượng của lúc phanh trong một bánh đà và dùng lại nó để tăng tốc. Bàn xoay của thợ gốm và bánh đà của động cơ dùng cùng ý tưởng đó để giữ tốc độ quay ổn định.
+[Bánh đà]{.idx key="bánh đà"} là một bánh xe nặng tích trữ năng lượng dưới dạng động năng quay. Một động cơ làm nó quay nhanh dần từ từ với công suất nhỏ, và bánh xe trả lại năng lượng rất nhanh khi một cỗ máy cần đến. Một số xe buýt và xe đua tích trữ năng lượng của lúc phanh trong một bánh đà và dùng lại nó để tăng tốc. Bàn xoay của thợ gốm và bánh đà của động cơ dùng cùng ý tưởng đó để giữ tốc độ quay ổn định.
 
 ::: example ex:flywheel (Năng lượng của một bánh đà)
 Một bánh đà là một đĩa thép đồng chất khối lượng $M = \qty{100}{kg}$ và bán kính $R = \qty{0.50}{m}$. Một động cơ với mômen lực không đổi $\tau = \qty{50}{N m}$ làm nó quay nhanh dần từ trạng thái nghỉ đến 3000 vòng/phút. Bỏ qua ma sát. Tìm năng lượng mà bánh đà tích trữ, thời gian và số vòng mà động cơ cần, và công suất của động cơ lúc cuối.

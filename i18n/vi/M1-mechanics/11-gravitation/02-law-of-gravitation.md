@@ -1,7 +1,7 @@
 ---
 title: Định luật hấp dẫn
 source: content/M1-mechanics/11-gravitation/02-law-of-gravitation.md
-source_hash: "4ea0f3ed"
+source_hash: "acf8b8b0"
 translator: agent:m1ch11
 reviewed_by: ""
 ---
@@ -50,7 +50,7 @@ Lực hấp dẫn là lực yếu nhất mà bạn biết. Nó chi phối chuy�
 
 ## Nhiều vật: tổng các lực
 
-Khi nhiều vật cùng hút một vật, mỗi lực hút tuân theo @eq:gravitation như thể các vật kia không có mặt. Hợp lực là tổng vectơ của các lực hút. Đó là nguyên lí chồng chất. Đây là một sự thật của số liệu, không phải của lôgic: lực hút của Mặt Trời lên Mặt Trăng không thay đổi khi Trái Đất ở gần. @fig:superposition-three-masses vẽ tổng này cho ba chất điểm.
+Khi nhiều vật cùng hút một vật, mỗi lực hút tuân theo @eq:gravitation như thể các vật kia không có mặt. Hợp lực là tổng vectơ của các lực hút. Đó là [nguyên lí chồng chất]{.idx}. Đây là một sự thật của số liệu, không phải của lôgic: lực hút của Mặt Trời lên Mặt Trăng không thay đổi khi Trái Đất ở gần. @fig:superposition-three-masses vẽ tổng này cho ba chất điểm.
 
 ::: figure fig:superposition-three-masses {fig=m1-11-superposition-three-masses width=0.85}
 Ba chất điểm $m$, $2m$ và $3m$ hút một khối lượng thử tại P. Mỗi mũi tên là lực hút của một khối lượng, có độ lớn $Gm_im_P/d_i^2$ và hướng về khối lượng đó. Ở bên phải, ba mũi tên được đặt nối tiếp nhau, gốc mũi tên sau ở ngọn mũi tên trước. Hợp lực đi từ gốc của mũi tên đầu tiên đến ngọn của mũi tên cuối cùng.
@@ -116,7 +116,7 @@ Einstein lấy sự bằng nhau này làm điểm xuất phát của một lí t
 
 ## Khẩu pháo của Newton
 
-Newton gộp sự rơi của một quả táo và quỹ đạo của Mặt Trăng vào một bức tranh. Đặt một khẩu pháo trên một ngọn núi cao và bắn một viên đạn theo phương ngang. Viên đạn rơi về phía Trái Đất trong khi nó chuyển động. Một viên đạn nhanh hơn rơi xuống đất ở xa hơn. Ở một tốc độ nào đó, mặt đất cong xuống dưới viên đạn nhanh đúng bằng viên đạn rơi, và viên đạn không bao giờ chạm đất. Nó đi vòng quanh Trái Đất trên một đường tròn: nó ở trên quỹ đạo. @fig:newtons-cannon vẽ các đường đi ứng với năm tốc độ, được tính bằng định luật hấp dẫn.
+Newton gộp sự rơi của một quả táo và quỹ đạo của Mặt Trăng vào một bức tranh. Đặt một [khẩu pháo]{.idx key="khẩu pháo của Newton"} trên một ngọn núi cao và bắn một viên đạn theo phương ngang. Viên đạn rơi về phía Trái Đất trong khi nó chuyển động. Một viên đạn nhanh hơn rơi xuống đất ở xa hơn. Ở một tốc độ nào đó, mặt đất cong xuống dưới viên đạn nhanh đúng bằng viên đạn rơi, và viên đạn không bao giờ chạm đất. Nó đi vòng quanh Trái Đất trên một đường tròn: nó ở trên quỹ đạo. @fig:newtons-cannon vẽ các đường đi ứng với năm tốc độ, được tính bằng định luật hấp dẫn.
 
 ::: figure fig:newtons-cannon {fig=m1-11-newtons-cannon width=0.85 interactive=newtons-cannon}
 Khẩu pháo của Newton trên một ngọn núi cao hơn nhiều so với mọi ngọn núi thật, để dễ thấy các đường đi. Các đường đi ứng với năm tốc độ bắn, tính theo đơn vị tốc độ $v_\text{c}$ của quỹ đạo tròn ở đỉnh núi. Ở $0{,}6\,v_\text{c}$ và $0{,}8\,v_\text{c}$, viên đạn chạm đất. Ở $v_\text{c}$, nó đi vòng quanh trên một đường tròn. Ở $1{,}1\,v_\text{c}$, đường đi là một elip. Ở $1{,}5\,v_\text{c}$, viên đạn thoát ra xa.

@@ -1,7 +1,7 @@
 ---
 title: Lực căng, dây và ròng rọc
 source: content/M1-mechanics/04-everyday-forces/05-tension.md
-source_hash: "0f9d275f"
+source_hash: "aa2d20e0"
 translator: agent:m1ch04
 reviewed_by: ""
 ---
@@ -19,14 +19,14 @@ Hãy tưởng tượng cắt sợi dây tại một điểm. Tại đó hai ph�
 :::
 
 ::: model mod:ideal-rope (Dây lí tưởng) {lean="none: a model; a rope with mass is treated in the text"}
-Dây lí tưởng không có khối lượng, không giãn và uốn cong tự do. Nó kéo dọc theo chính nó, và lực căng tại mọi điểm trên dây đều như nhau, kể cả khi dây có gia tốc.
+[Dây lí tưởng]{.idx key="dây lí tưởng"} không có khối lượng, không giãn và uốn cong tự do. Nó kéo dọc theo chính nó, và lực căng tại mọi điểm trên dây đều như nhau, kể cả khi dây có gia tốc.
 :::
 
 Dây thật gần với mô hình này khi khối lượng của dây nhỏ so với khối lượng các vật mà nó kéo. Dây có khối lượng thì lực căng thay đổi dọc theo dây. Một sợi dây treo vào móc, như trong @fig:ideal-rope, tại mỗi điểm phải mang trọng lượng của phần dây bên dưới điểm đó. Lực căng của nó tăng từ không ở đầu tự do đến toàn bộ trọng lượng của dây ở đầu trên. Một sợi cáp dài của thang máy hay của hầm mỏ phải mang cả trọng lượng của chính nó lẫn tải, và điều này giới hạn chiều dài của một sợi cáp thép.
 
 ## Ròng rọc
 
-Ròng rọc lí tưởng không có khối lượng và quay không ma sát. Nó đổi hướng của dây và giữ nguyên lực căng. (Muốn chứng minh cần đến chuyển động quay của bánh xe, ở Chương 8. Một ròng rọc có khối lượng cần lực căng ở hai bên khác nhau để quay nhanh dần.) Chương 3 dùng một ròng rọc trong máy Atwood. Ở đây ta dùng ròng rọc để nâng một vật nặng bằng một lực nhỏ, như trong @fig:pulley-systems.
+[Ròng rọc lí tưởng]{.idx key="ròng rọc lí tưởng"} không có khối lượng và quay không ma sát. Nó đổi hướng của dây và giữ nguyên lực căng. (Muốn chứng minh cần đến chuyển động quay của bánh xe, ở Chương 8. Một ròng rọc có khối lượng cần lực căng ở hai bên khác nhau để quay nhanh dần.) Chương 3 dùng một ròng rọc trong máy Atwood. Ở đây ta dùng ròng rọc để nâng một vật nặng bằng một lực nhỏ, như trong @fig:pulley-systems.
 
 ::: figure fig:pulley-systems {fig=m1-04-pulley-systems width=1.0}
 Ba cách nâng đều một vật có trọng lượng $W$ bằng một dây lí tưởng. (a) Một ròng rọc cố định: lực kéo bằng $W$, chỉ có hướng của nó thay đổi. (b) Một ròng rọc chuyển động cùng vật: hai đoạn dây giữ vật, nên lực kéo bằng $W/2$. (c) Một palăng có bốn đoạn dây trên khối ròng rọc động: lực kéo bằng $W/4$. Bên dưới mỗi hình: giản đồ lực của khối ròng rọc động cùng vật.
@@ -34,7 +34,7 @@ Ba cách nâng đều một vật có trọng lượng $W$ bằng một dây lí
 
 Hãy nhìn khối ròng rọc động ở hình (c) của @fig:pulley-systems. Nó đi lên đều, nên hợp lực tác dụng lên nó bằng không. Bốn đoạn của cùng một dây lí tưởng giữ nó, và mỗi đoạn có lực căng $F_T$ của dây. Vậy $4F_T = W$, và bạn kéo bằng $W/4$. Với $n$ đoạn dây trên khối ròng rọc động, lực kéo bằng $W/n$. Một người thợ máy có thể nâng một động cơ ô tô 80 kg, nặng 785 N, chỉ với lực kéo 196 N.
 
-Palăng không cho không ai cái gì. Để nâng vật lên 1 m, mỗi đoạn trong bốn đoạn dây phải ngắn đi 1 m, nên bạn phải kéo 4 m dây qua tay. Một phần tư lực trên quãng đường gấp bốn: Chương 6 chỉ ra rằng công vẫn như nhau.
+[Palăng]{.idx key="palăng"} không cho không ai cái gì. Để nâng vật lên 1 m, mỗi đoạn trong bốn đoạn dây phải ngắn đi 1 m, nên bạn phải kéo 4 m dây qua tay. Một phần tư lực trên quãng đường gấp bốn: Chương 6 chỉ ra rằng công vẫn như nhau.
 
 ## Dây quấn quanh cọc
 
