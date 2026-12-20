@@ -9,6 +9,12 @@ title: Summary
 - In a uniform field a charge at a right angle to $\mathbf{B}$ moves on a circle of radius $r = mv/(|q|B) = p/(|q|B)$. The period $T = 2\pi m/(|q|B)$ and the cyclotron frequency $\omega_\mathrm{c} = |q|B/m$ do not depend on the speed. A velocity with a part along $\mathbf{B}$ gives a helix.
 - Crossed fields $\mathbf{E}$ and $\mathbf{B}$ let through, undeflected, only the speed $v = E/B$: a velocity selector. A mass spectrometer then sorts ions by the radius of their circles, and a cyclotron gives charges a kick at each half turn, in step with their constant period.
 - A wire with the current $I$ feels $\mathrm{d}\mathbf{F} = I\,\mathrm{d}\boldsymbol{\ell}\times\mathbf{B}$ on each piece. A straight wire of length $\ell$ in a uniform field feels $F = I\ell B\sin\theta$. A curved wire feels the same force as the straight wire between its ends, and a closed loop in a uniform field feels no net force.
+- A flat loop with the current $I$ and the area $A$ has the magnetic dipole moment $\mathbf{m} = IA\,\hat{\mathbf{n}}$, with $\hat{\mathbf{n}}$ by the right-hand rule; a coil of $N$ turns has $N$ times this. In a uniform field the loop feels the torque $\boldsymbol{\tau} = \mathbf{m}\times\mathbf{B}$ and has the energy $U = -\mathbf{m}\cdot\mathbf{B}$. The torque turns $\mathbf{m}$ toward $\mathbf{B}$, and the moment along the field is the stable position.
+- A motor reverses its current every half turn with a commutator, so the torque keeps one sign. A moving coil meter balances the torque $NIAB$ in a radial field against a spring, so its angle is proportional to the current.
+- An electron on an orbit is a small loop. Its moment and its angular momentum have the fixed ratio $m/L = e/(2m_\mathrm{e})$.
+- In a strip with a current across a field, the carriers are pushed to one edge, and the Hall voltage $V_\mathrm{H} = IB/(nqt)$ appears across the strip. Its sign gives the sign of the carriers, and its size gives their number $n$ per unit volume. Hall sensors, as in many phones, measure $\mathbf{B}$ this way.
+- The field of the Earth has a horizontal part $H$, which turns a compass, and a downward part $Z$. Its dip angle $I$ is given by $\tan I = Z/H$. A phone measures $H$ from the circle of its readings as it turns flat, and $Z$ from its readings screen up and screen down; the centre of the circle is the offset of the sensor.
+- The magnetic force does no work, also on a wire in a motor: the energy comes from the source of the current. A magnet does not push on a charge at rest. The magnetic north pole of the Earth is a south pole of its magnet.
 
 ## Symbols
 
@@ -26,3 +32,22 @@ title: Summary
 | $I$ | the current in a wire | @sec:mag-force-on-wire |
 | $\mathrm{d}\boldsymbol{\ell}$ | a short piece of wire, in the direction of the current | @sec:mag-force-on-wire |
 | $N$ | the number of turns of a coil | @sec:mag-force-on-wire |
+| $\mathbf{m}$ | the magnetic dipole moment of a loop | @sec:mag-torque |
+| $\boldsymbol{\tau}$ | the torque on a loop in a magnetic field | @sec:mag-torque |
+| $U$ | the potential energy of a magnetic dipole in a field | @sec:mag-torque |
+| $A$ | the area of a loop | @sec:mag-torque |
+| $\hat{\mathbf{n}}$ | the unit normal of the plane of a loop | @sec:mag-torque |
+| $k_\mathrm{t}$ | the torsion constant of a spring | @sec:mag-torque |
+| $\varphi$ | the angle through which the coil of a meter turns | @sec:mag-torque |
+| $L$ | the angular momentum of a charge on an orbit | @sec:mag-torque |
+| $V_\mathrm{H}$ | the Hall voltage | @sec:mag-hall |
+| $E_\mathrm{H}$ | the Hall field across a strip | @sec:mag-hall |
+| $w$ | the width of a strip | @sec:mag-hall |
+| $t$ | the thickness of a strip | @sec:mag-hall |
+| $n$ | the number of charge carriers per unit volume | @sec:mag-hall |
+| $v_\mathrm{d}$ | the drift speed of the charge carriers | @sec:mag-hall |
+| $s$ | the sensitivity of a Hall sensor | @sec:mag-earth-lab |
+| $H$ | the horizontal part of the field of the Earth | @sec:mag-earth-lab |
+| $Z$ | the downward part of the field of the Earth | @sec:mag-earth-lab |
+| $\mathbf{B}_0$ | the offset of the magnetic sensor of a phone | @sec:mag-earth-lab |
+| $\lambda_\mathrm{m}$ | the magnetic latitude | @sec:mag-earth-lab |

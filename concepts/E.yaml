@@ -423,6 +423,52 @@
     en: [velocity selectors]
   home: E1/07-magnetic-field/02-mag-motion
   prerequisites: [lorentz-force]
+- id: magnetic-dipole-moment
+  term:
+    en: magnetic dipole moment
+    vi: mômen lưỡng cực từ
+  forms:
+    en: [magnetic dipole moments]
+  home: E1/07-magnetic-field/04-mag-torque
+  prerequisites: [magnetic-field, electric-current]
+- id: commutator
+  term:
+    en: commutator
+    vi: bộ góp
+  forms:
+    en: [commutators]
+  home: E1/07-magnetic-field/04-mag-torque
+  prerequisites: [magnetic-dipole-moment]
+- id: galvanometer
+  term:
+    en: galvanometer
+    vi: điện kế
+  forms:
+    en: [galvanometers]
+  home: E1/07-magnetic-field/04-mag-torque
+  prerequisites: [magnetic-dipole-moment]
+- id: hall-effect
+  term:
+    en: Hall effect
+    vi: hiệu ứng Hall
+  home: E1/07-magnetic-field/05-mag-hall
+  prerequisites: [lorentz-force, electric-current]
+- id: hall-sensor
+  term:
+    en: Hall sensor
+    vi: cảm biến Hall
+  forms:
+    en: [Hall sensors]
+  home: E1/07-magnetic-field/05-mag-hall
+  prerequisites: [hall-effect]
+- id: magnetic-inclination
+  term:
+    en: dip angle
+    vi: góc từ khuynh
+  forms:
+    en: [dip angles, angle of dip]
+  home: E1/07-magnetic-field/06-mag-earth-lab
+  prerequisites: [magnetic-field]
 - id: current-element
   term:
     en: current element

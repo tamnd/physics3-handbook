@@ -1,0 +1,9 @@
+# The labels of figs/E1/e1-07-igrf-dip.py in Vietnamese.
+'dipole': 'lưỡng cực'
+'Reykjavik': 'Reykjavik'
+'Hanoi': 'Hà Nội'
+'HCMC': 'TP.HCM'
+'Nairobi': 'Nairobi'
+'Sao Paulo': 'São Paulo'
+'Hobart': 'Hobart'
+'A graph of the dip angle, from minus 90 to plus 90 degrees, against the magnetic latitude, from minus 60 to plus 75 degrees. A smooth S-shaped curve, the dip of a dipole field, rises steeply through zero at the magnetic equator and flattens toward 90 degrees at high latitudes. Fourteen dots, the model field at 14 cities, lie near the curve but up to about 14 degrees from it. Hanoi is at 12 degrees of magnetic latitude with a dip of 32 degrees, above the curve; Nairobi is below the curve.': 'Một đồ thị của góc từ khuynh, từ trừ 90 đến cộng 90 độ, theo vĩ độ từ, từ trừ 60 đến cộng 75 độ. Một đường cong trơn hình chữ S, góc từ khuynh của một từ trường lưỡng cực, tăng nhanh qua 0 tại xích đạo từ và thoải dần về phía 90 độ ở các vĩ độ cao. Mười bốn chấm, từ trường mô hình tại 14 thành phố, nằm gần đường cong nhưng cách nó đến khoảng 14 độ. Hà Nội ở vĩ độ từ 12 độ với góc từ khuynh 32 độ, nằm trên đường cong; Nairobi nằm dưới đường cong.'

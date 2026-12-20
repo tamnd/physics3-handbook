@@ -32,6 +32,20 @@ title: Solutions
 4. It cannot move off, because the net force on a closed loop in a uniform field is zero (@eq:mag-closed-loop). It can turn, because the forces on its sides can make a torque. The next section shows this.
 :::
 
+::: answer chk:mag-torque
+1. Up, out of the table, by the right-hand rule.
+2. The moment points up and $\mathbf{B}$ points north, so the torque $\mathbf{m}\times\mathbf{B}$ points west. The loop turns about an east-west axis until its moment points north: its north edge goes down and its south edge goes up.
+3. The torque $NIAB\sin\theta$ grows as $N$, so the coil of 20 turns feels twice the torque.
+4. Without a commutator the torque changes sign each time the moment passes the direction of $\mathbf{B}$. The coil swings about this position and stops there. The commutator reverses the current at this position, so that the torque keeps one sign.
+5. With a radial field the plane of the coil is along $\mathbf{B}$ at every angle, so the torque is $NIAB$ at every angle. The angle at which the spring stops the coil is then proportional to the current, and the scale is linear.
+:::
+
+::: answer chk:mag-hall
+1. The magnetic force on the carriers reverses, so they gather on the other edge, and the Hall voltage changes sign.
+2. The current is carried by positive charges, or behaves as if it were: holes, as in a p-type semiconductor or in aluminium.
+3. $V_\mathrm{H} = IB/(nqt)$ is large when $n$ and $t$ are small. A thin layer of a semiconductor has millions of times fewer carriers than copper, so its voltage is large enough to read. A thick piece of copper gives a few microvolts or less.
+:::
+
 ## Problems
 
 ::: answer exr:mag-directions
@@ -188,7 +202,7 @@ return x.Add(v.Scale(dt)), v
 
 (b) $a = F/m = \qty{0.30}{N}/\qty{0.050}{kg} = \qty{6.0}{m/s^2}$.
 
-(c) The largest friction force is $\mu mg = 0.40 \times \qty{0.050}{kg} \times \const{g} = \qty{0.20}{N}$. This is less than $\qty{0.30}{N}$, so the rod moves, with $a = (\qty{0.30}{N} - \qty{0.196}{N})/\qty{0.050}{kg} = \qty{2.1}{m/s^2}$. As it speeds up, a voltage is induced in the rod that makes the current smaller. Chapter 9 explains this.
+(c) The largest friction force is $\mu mg = 0.40 \times \qty{0.050}{kg} \times \const{g} = \qty{0.20}{N}$. This is less than $\qty{0.30}{N}$, so the rod moves, with $a = (\qty{0.30}{N} - \qty{0.196}{N})/\qty{0.050}{kg} = \qty{2.1}{m/s^2}$. As it speeds up, a voltage is induced in the rod that makes the current smaller. Chapter 10 explains this.
 :::
 
 ::: answer exr:mag-float-wire
@@ -233,4 +247,172 @@ Each piece of force points straight out from the centre.
 (b) One turn has the length $2\pi \times \qty{0.019}{m} = \qty{0.119}{m}$, so $N = \qty{2.08}{m}/\qty{0.119}{m} = 17.5$. Take 18 turns.
 
 (c) More turns make the coil heavier, so a part of the larger force only moves the larger mass, and the cone responds more slowly to high notes. The longer wire also has a larger resistance, so it turns more power into heat, and a larger inductance, which makes the current smaller at high frequencies. A coil with more turns is also taller, and its upper and lower turns leave the gap where the field is strong.
+:::
+
+::: answer exr:mag-any-loop
+(a) and (b) $\boldsymbol{\tau} = IA\,\hat{\mathbf{n}}\times\mathbf{B}$, the same as @eq:mag-torque. (c) The force is zero.
+:::
+
+::: hint exr:mag-any-loop
+In (b), each strip has the moment $I\,\mathrm{d}A\,\hat{\mathbf{n}}$ with the same $\hat{\mathbf{n}}$, and the areas of the strips add to $A$. In (c), each rectangle feels no net force in a uniform field.
+:::
+
+::: solution exr:mag-any-loop
+(a) Two neighbouring strips share one side. The current goes round both strips in the same sense, say anticlockwise. On the shared side, the strip on the left has its current going one way, and the strip on the right has it going the other way (@fig:mag-exr-any-loop). The two currents are equal and opposite, so on this side they add to zero, and so do the forces on them. What is left is the current on the outer sides, which make up the edge of the loop. So the strips together are the loop.
+
+(b) Each strip is a rectangle of area $\mathrm{d}A$, with the moment $I\,\mathrm{d}A\,\hat{\mathbf{n}}$, so by @der:mag-loop-torque the torque on it is $\mathrm{d}\boldsymbol{\tau} = I\,\mathrm{d}A\,\hat{\mathbf{n}}\times\mathbf{B}$. All the strips have the same $\hat{\mathbf{n}}$, so
+$$ \boldsymbol{\tau} = \sum I\,\mathrm{d}A\,\hat{\mathbf{n}}\times\mathbf{B} = I\Big(\sum \mathrm{d}A\Big)\hat{\mathbf{n}}\times\mathbf{B} = IA\,\hat{\mathbf{n}}\times\mathbf{B} . $$
+The ends of the strips are not exactly straight, but as the strips become thinner the error goes to zero.
+
+(c) Each rectangle is a closed loop in a uniform field, so the force on it is zero (@prop:mag-closed-loop), and the sum of zeros is zero.
+:::
+
+::: answer exr:mag-galvanometer
+(a) $0.52$ rad, or $30^\circ$. (b) $\qty{1.5e-4}{A}$, or $\qty{150}{\mu A}$. (c) $54^\circ$.
+:::
+
+::: solution exr:mag-galvanometer
+The area is $A = \qty{1.2e-2}{m} \times \qty{1.8e-2}{m} = \qty{2.16e-4}{m^2}$, so $NAB = 120 \times \qty{2.16e-4}{m^2} \times \qty{0.20}{T} = \qty{5.18e-3}{m^2 T}$.
+
+(a) By @eq:mag-galvanometer, $\varphi = NABI/k_\mathrm{t} = \qty{5.18e-3}{m^2 T} \times \qty{5.0e-5}{A}/\qty{5.0e-7}{N m/rad} = 0.52$ rad $= 30^\circ$.
+
+(b) $I = k_\mathrm{t}\varphi/(NAB) = \qty{5.0e-7}{N m/rad} \times (\pi/2)/\qty{5.18e-3}{m^2 T} = \qty{1.5e-4}{A}$.
+
+(c) The coil stops where $NIAB\cos\varphi = k_\mathrm{t}\varphi$, so $\varphi/\cos\varphi = NIAB/k_\mathrm{t} = \pi/2$. By trial, $\varphi = 0.93$ rad $= 54^\circ$, not $90^\circ$. The torque of the field becomes smaller as the coil turns, so equal steps of the current give smaller and smaller steps of the angle, and the scale is crowded at its top end. The coil never reaches $90^\circ$, where the torque of the field is zero.
+:::
+
+::: answer exr:mag-bohr-magneton
+(a) $\qty{9.274e-24}{J/T}$, which is $\mathrm{A\,m^2}$. (b) $\qty{1.85e-23}{J}$, or $\qty{1.16e-4}{eV}$. (c) $k_\mathrm{B}T = \qty{0.026}{eV}$, about 220 times more.
+:::
+
+::: solution exr:mag-bohr-magneton
+(a) $e\hbar/(2m_\mathrm{e}) = \const[4]{e} \times \const[4]{hbar}/(2 \times \const[4]{m_e}) = \qty{9.274e-24}{J/T}$. The unit is $\mathrm{C\,J\,s/kg}$. With $\qty{1}{T} = \qty{1}{N/(A m)}$, $\qty{1}{J/T} = \qty{1}{A m^2}$, the unit of a magnetic moment.
+
+(b) By @eq:mag-dipole-energy the energy goes from $-\mu_\mathrm{B}B$ to $+\mu_\mathrm{B}B$, so the work is $2\mu_\mathrm{B}B = \qty{1.85e-23}{J}$. Divided by $\const[4]{e}$, this is $\qty{1.16e-4}{eV}$.
+
+(c) $k_\mathrm{B}T = \const[4]{k_B} \times \qty{300}{K} = \qty{4.14e-21}{J} = \qty{0.0259}{eV}$, about 220 times more than the energy of (b). The collisions of the atoms turn their moments much more than the field does. A field of $\qty{1}{T}$ lines up only a small fraction of the moments at room temperature, so the magnetism of most materials is weak. Chapter 9 returns to this.
+:::
+
+::: answer exr:mag-spinning-ring
+(a) $I = Q\omega/(2\pi)$, so $m = I\pi R^2 = Q\omega R^2/2$. (b) $m/L = Q/(2M)$. (c) The same ratio as @eq:mag-orbit-moment, with $Q$ and $M$ for $e$ and $m_\mathrm{e}$.
+:::
+
+::: solution exr:mag-spinning-ring
+(a) The ring turns once in the time $2\pi/\omega$, and all its charge $Q$ passes a fixed point in this time, so the current is $I = Q\omega/(2\pi)$. The ring encloses the area $\pi R^2$, so $m = I\pi R^2 = Q\omega R^2/2$.
+
+(b) All the mass is at the distance $R$ from the axis, so the angular momentum is $L = MR^2\omega$, and $m/L = (Q\omega R^2/2)/(MR^2\omega) = Q/(2M)$.
+
+(c) For the electron, $Q = e$ and $M = m_\mathrm{e}$, which gives $e/(2m_\mathrm{e})$, the ratio of @eq:mag-orbit-moment. Both $m$ and $L$ grow as $R^2\omega$, so the radius and the speed cancel. The same ratio holds for any body whose charge and mass are spread in the same way, such as a spinning ball with its charge spread through it like its mass.
+:::
+
+::: answer exr:mag-compass-period
+(a) $T = 2\pi\sqrt{J/(mH)}$. (b) $\qty{0.82}{s}$. (c) $\qty{1.15}{s}$. (d) $H_1/H_2 = T_2^2/T_1^2$.
+:::
+
+::: hint exr:mag-compass-period
+In (a), use @eq:mag-torque with $\sin\theta \approx \theta$, and the equation of rotation $J\,\mathrm{d}^2\theta/\mathrm{d}t^2 = \tau$, which has the same form as the equation of a mass on a spring. In (b), take the needle as a thin rod about its centre, $J = ML^2/12$.
+:::
+
+::: solution exr:mag-compass-period
+(a) The moment of the needle points along the needle, at the angle $\theta$ from $\mathbf{H}$. By @eq:mag-torque the torque has the size $mH\sin\theta$ and turns the needle back toward the north, so $\tau = -mH\sin\theta \approx -mH\theta$ for a small angle. Then $J\,\mathrm{d}^2\theta/\mathrm{d}t^2 = -mH\theta$. This is the equation of simple harmonic motion with $\omega^2 = mH/J$, so the period is $T = 2\pi/\omega = 2\pi\sqrt{J/(mH)}$.
+
+(b) $J = ML^2/12 = \qty{7.0e-5}{kg} \times (\qty{0.030}{m})^2/12 = \qty{5.25e-9}{kg m^2}$. Then $mH = \qty{8.0e-3}{A m^2} \times \qty{38.8e-6}{T} = \qty{3.10e-7}{N m}$, and $T = 2\pi\sqrt{\qty{5.25e-9}{kg m^2}/\qty{3.10e-7}{N m}} = \qty{0.82}{s}$.
+
+(c) $T$ grows as $1/\sqrt{H}$, so in London $T = \qty{0.817}{s} \times \sqrt{38.8/19.6} = \qty{1.15}{s}$.
+
+(d) With the same needle, $J$ and $m$ are the same at both places, so $T^2H = 4\pi^2J/m$ is the same, and $H_1/H_2 = T_2^2/T_1^2$. Gauss did this in the 1830s, and then found $m$ too, so that he gave $H$ in absolute units. The method needs only a clock, as long as the needle keeps its moment.
+:::
+
+::: answer exr:mag-car-motor
+(a) About $\qty{4}{kN}$. (b) About $\qty{10}{m}$. (c) About $\qty{190}{kW}$.
+:::
+
+::: solution exr:mag-car-motor
+(a) The torque is the force at the rim times the radius, so $F \approx \qty{300}{N m}/\qty{0.08}{m} \approx \qty{4e3}{N}$, the weight of about 400 kilograms.
+
+(b) The wires are at a right angle to the field, so the force on a length $\ell$ of wire is $I\ell B$, and the total length is $\ell \approx F/(IB) = \qty{3750}{N}/(\qty{300}{A} \times \qty{1}{T}) \approx \qty{12}{m}$, about $\qty{10}{m}$ to one figure. Real motors have this much copper in their slots, in many turns.
+
+(c) $\omega = 2\pi \times 6000/(\qty{60}{s}) = \qty{628}{rad/s}$, and $P = \tau\omega = \qty{300}{N m} \times \qty{628}{rad/s} \approx \qty{1.9e5}{W}$, the power of a car of this size.
+:::
+
+::: answer exr:mag-hall-semiconductor
+(a) p-type. (b) $\qty{2.1e21}{m^-3}$. (c) $\qty{15}{m/s}$. (d) About $4 \times 10^7$ times fewer carriers, with a drift speed about $2 \times 10^4$ times larger.
+:::
+
+::: solution exr:mag-hall-semiconductor
+(a) Positive carriers, holes, make a p-type semiconductor.
+
+(b) From @eq:mag-hall-voltage, $n = IB/(etV_\mathrm{H}) = \qty{5.0e-3}{A} \times \qty{0.40}{T}/(\const[4]{e} \times \qty{5.0e-4}{m} \times \qty{0.012}{V}) = \qty{2.1e21}{m^-3}$.
+
+(c) In the steady state $E_\mathrm{H} = v_\mathrm{d}B$ with $E_\mathrm{H} = V_\mathrm{H}/w$, so $v_\mathrm{d} = V_\mathrm{H}/(wB) = \qty{0.012}{V}/(\qty{2.0e-3}{m} \times \qty{0.40}{T}) = \qty{15}{m/s}$.
+
+(d) $\qty{8.5e28}{m^-3}/\qty{2.1e21}{m^-3} = 4 \times 10^7$. The drift speed of @ex:mag-hall-copper is $\qty{7.3e-4}{m/s}$, so the carriers here drift $2 \times 10^4$ times faster, with a much smaller current. Few carriers must move fast to carry a current.
+:::
+
+::: answer exr:mag-hall-data
+(a) $\qty{-62.6}{mV/T}$. (b) Negative, $n = \qty{1.0e21}{m^-3}$. (c) See the solution.
+:::
+
+::: solution exr:mag-hall-data
+(a) A least-squares fit of a line gives the slope $\qty{-62.6(2)}{mV/T}$ and the intercept $\qty{0.31(5)}{mV}$.
+
+(b) The Hall voltage has the sign of the carriers, so they are negative: the germanium is n-type. By @eq:mag-hall-voltage the slope is $k = V_\mathrm{H}/B = I/(nqt)$, so $n = I/(|k|\,et) = \qty{0.0100}{A}/(\qty{0.0626}{V/T} \times \const[4]{e} \times \qty{1.0e-3}{m}) = \qty{1.0e21}{m^-3}$.
+
+(c) The current makes a voltage along the strip by Ohm's law. If one contact is a little ahead of the other along the strip, the voltmeter sees a small part of this voltage. It depends on the current and on the place of the contacts, not on $B$, so it shifts the whole line by the same amount. When the field is reversed, the Hall voltage changes sign but this part does not. Half the difference of the two readings is the Hall voltage, without this part.
+:::
+
+::: answer exr:mag-ss49e
+(a) $\qty{15}{mT}$. (b) $\qty{0.35}{mT}$; no, the field of the Earth is less than one step. (c) About $\qty{120}{mT}$.
+:::
+
+::: solution exr:mag-ss49e
+(a) $B = (\qty{2.71}{V} - \qty{2.50}{V})/(\qty{14}{mV/mT}) = \qty{210}{mV}/(\qty{14}{mV/mT}) = \qty{15}{mT}$.
+
+(b) $\qty{4.9}{mV}/(\qty{14}{mV/mT}) = \qty{0.35}{mT}$. The field of the Earth is between $\qty{0.025}{mT}$ and $\qty{0.065}{mT}$, a small fraction of one step, so the Arduino cannot see it. A multimeter that reads $\qty{0.1}{mV}$ sees steps of $\qty{7}{\mu T}$, enough to see the field of the Earth but not to measure it well.
+
+(c) $(\qty{4.2}{V} - \qty{2.50}{V})/(\qty{14}{mV/mT}) = \qty{120}{mT}$. A strong neodymium magnet gives more than this at its face, so the sensor reads its largest value there.
+:::
+
+::: answer exr:mag-circle-fit
+(b) $P = 52.8$, $Q = -16.2$ and $C = 743$, in the units of microtesla; so $a = \qty{26.4}{\mu T}$, $b = \qty{-8.1}{\mu T}$ and $H = \qty{38.8}{\mu T}$.
+:::
+
+::: hint exr:mag-circle-fit
+In (a), multiply out $(x - a)^2 + (y - b)^2 = H^2$. In (b), subtract the equations of the points in pairs to remove $C$. In (c), the unknowns enter the sum only to the first power inside the squares.
+:::
+
+::: solution exr:mag-circle-fit
+(a) $(x - a)^2 + (y - b)^2 = H^2$ gives $x^2 + y^2 = 2ax + 2by + (H^2 - a^2 - b^2)$.
+
+(b) In microtesla, the three points give
+$$ 4316.65 = 65.2P - 8.1Q + C , \quad 699.25 = 7.0P + 25.5Q + C , \quad 1787.89 = 7.0P - 41.7Q + C . $$
+The second minus the third gives $-1088.64 = 67.2Q$, so $Q = -16.2$. The first minus the second gives $3617.40 = 58.2P - 33.6Q = 58.2P + 544.32$, so $P = 52.80$. Then $C = 699.25 - 7.0 \times 52.80 + 25.5 \times 16.2 = 742.75$. So $a = P/2 = 26.4$, $b = Q/2 = -8.1$, and $H = \sqrt{C + a^2 + b^2} = \sqrt{742.75 + 696.96 + 65.61} = 38.8$.
+
+(c) The quantity $x^2 + y^2 - Px - Qy - C$ is linear in the unknowns $P$, $Q$ and $C$, as $y - kx - c$ is linear in the slope $k$ and the intercept $c$ of a line. The sum of its squares is a quadratic function of the unknowns, and its least value is where the three derivatives are zero. This gives three linear equations, solved in one step, as for a straight line. A fit in the unknowns $a$, $b$ and $H$ directly is not linear, and it needs a guess and repeated steps.
+
+(d) The extremes are the four points that the random scatter has pushed furthest out, so they make the circle too large. A fit uses all the points, and the scatter of each point goes in and out at random and cancels in the sum. With 600 points the fit of the lab gives $H$ within $\qty{0.05}{\mu T}$ of the true value, while the extremes give it $\qty{0.8}{\mu T}$ too large (@ex:mag-lab-analysis).
+:::
+
+::: answer exr:mag-igrf-dip
+(b) The dipole gives $22.6^\circ$ at Hanoi, $69.5^\circ$ at London and $-8.6^\circ$ at Nairobi; the model gives $31.9^\circ$, $66.5^\circ$ and $-22.5^\circ$. (c) Nairobi, by $13.9^\circ$.
+:::
+
+::: solution exr:mag-igrf-dip
+(a) $\tan I = Z/H = 2B_\mathrm{e}\sin\lambda_\mathrm{m}/(B_\mathrm{e}\cos\lambda_\mathrm{m}) = 2\tan\lambda_\mathrm{m}$.
+
+(b) Hanoi: $\lambda_\mathrm{m} = 11.73^\circ$, so $\tan I = 2 \times 0.2076 = 0.415$ and $I = 22.6^\circ$, against $31.9^\circ$. London: $\lambda_\mathrm{m} = 53.16^\circ$, $\tan I = 2 \times 1.337 = 2.67$ and $I = 69.5^\circ$, against $66.5^\circ$. Nairobi: $\lambda_\mathrm{m} = -4.33^\circ$, $\tan I = 2 \times (-0.0757) = -0.151$ and $I = -8.6^\circ$, against $-22.5^\circ$.
+
+(c) The differences for all 14 cities are in @fig:mag-igrf-dip. The largest is at Nairobi, $13.9^\circ$, and Sao Paulo and Cape Town differ by about $12^\circ$. The dipole gives the right sign and the rough size of the dip everywhere, so the field of the Earth is mostly a dipole. But differences of $10^\circ$ show that it has other parts too, of smaller scale, from the flow in the core. In the South Atlantic the field is also unusually weak: Sao Paulo has the smallest $B$ of the table, $\qty{22.8}{\mu T}$.
+:::
+
+::: answer exr:mag-declination
+(a) $\qty{0.44}{km}$ east. (b) $21.86^\circ$ to the east of the needle. (c) The declination changes from year to year.
+:::
+
+::: solution exr:mag-declination
+(a) She walks $\qty{2.0}{km}$ along a line $12.80^\circ$ east of the true north, so she ends $\qty{2.0}{km} \times \sin 12.80^\circ = \qty{0.44}{km}$ east of the true north line, and $\qty{2.0}{km} \times \cos 12.80^\circ = \qty{1.95}{km}$ north of her start.
+
+(b) A negative declination means that the needle points $21.86^\circ$ to the west of the true north. The true north is then $21.86^\circ$ to the east of the needle.
+
+(c) The field of the Earth changes slowly, because the flow in the core changes. The declination at a place changes by up to some tenths of a degree each year, so a map gives the declination for one year, often with its yearly change.
 :::

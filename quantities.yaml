@@ -1593,3 +1593,33 @@
   dim: 1
   unit: 1
   home: E1/11-inductance-ac
+- symbol: k_\mathrm{t}
+  name: torsion constant of the spring of a meter
+  dim: M L^2 T^-2
+  unit: N m/rad
+  home: E1/07-magnetic-field
+- symbol: w
+  name: width of a strip
+  dim: L
+  unit: m
+  home: E1/07-magnetic-field
+- symbol: t
+  name: thickness of a strip
+  dim: L
+  unit: m
+  home: E1/07-magnetic-field
+- symbol: H
+  name: horizontal part of the magnetic field of the Earth
+  dim: M T^-2 I^-1
+  unit: T
+  home: E1/07-magnetic-field
+- symbol: Z
+  name: downward part of the magnetic field of the Earth
+  dim: M T^-2 I^-1
+  unit: T
+  home: E1/07-magnetic-field
+- symbol: s
+  name: sensitivity of a Hall sensor
+  dim: L^2 T^-1
+  unit: V/T
+  home: E1/07-magnetic-field

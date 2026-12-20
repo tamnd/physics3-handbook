@@ -1,0 +1,8 @@
+key: ashcroft1976
+type: book
+authors: [Neil W. Ashcroft, N. David Mermin]
+title: "Solid State Physics"
+publisher: Holt, Rinehart and Winston
+year: 1976
+open: false
+note: The standard text on the electrons of a crystal. Chapter 1 gives the Drude model of a metal and a table of measured Hall coefficients, with the metals whose Hall voltage has the sign of positive carriers. E1 Chapter 7 cites it in its section on the Hall effect.
