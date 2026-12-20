@@ -8,6 +8,10 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 - `sims/E1/rlc`, a driven series RLC circuit by RK4: its tests check the steady amplitude and phase against V0/|Z| and atan((omega L - 1/(omega C))/R), the half-power points, the width R/L and Q, and the free decay. Its output has the resonance curves and the phase for Q = 2, 10 and 50, the build-up at resonance and the free decay for E1 chapter 11.
 
+### Changed
+
+- The page budgets of M1 and E1 come from the measured pages: each complete chapter has the pages of its last build rounded up to an even number, and each chapter that is not complete has its first budget times 1.8 (or its measured pages, if they are more). M1 goes from 480 to 710 pages and E1 from 460 to 748, in `content/` and in `i18n/vi/`. Sections 2.3 of `docs/plan/volumes/M1.md` and `E1.md` give the reason. `phb check` gives no B001 fault now.
+
 ## [0.1.5] - 2026-12-20
 
 ### Added

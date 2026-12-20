@@ -1,5 +1,5 @@
 title: Các định luật Newton
-budget: 34
+budget: 50
 concepts: [inertia, inertial-frame, newtons-first-law, force, mass, net-force, newtons-second-law, newton-unit, newtons-third-law, interaction-pair, free-body-diagram, internal-force, external-force, constraint]
 figures: [m1-03-opening-cart-tracks, m1-03-predict-cart, m1-03-ramps-thought-experiment, m1-03-air-track-coast, m1-03-inertial-and-not, m1-03-frame-accelerations, m1-03-spring-scale-calibration, m1-03-force-sum, m1-03-mass-by-acceleration, m1-03-kibble-balance, m1-03-car-braking-fbd, m1-03-lift-scale-fbd, m1-03-initial-state, m1-03-relativity-error, m1-03-magnet-and-nail, m1-03-third-law-pairs, m1-03-horse-and-cart, m1-03-walking-forces, m1-03-fbd-method, m1-03-fbd-block-on-table, m1-03-connected-blocks, m1-03-atwood-machine, m1-03-atwood-a-vs-mass-ratio, m1-03-force-of-t, m1-03-force-of-v, m1-03-sprinter-model, m1-03-sprinter-force, m1-03-euler-steps, m1-03-euler-error, m1-03-cart-lab-setup, m1-03-cart-acceleration-record, m1-03-cart-a-vs-force, m1-03-medallists-fit, m1-03-misconception-motion-needs-force, m1-03-fci-items, m1-03-summary-three-laws, m1-03-newton-principia-laws, m1-03-exr-two-forces, m1-03-exr-block-angle, m1-03-exr-lift-rope, m1-03-exr-three-blocks, m1-03-exr-atwood-rider, m1-03-exr-chain-table, m1-03-exr-tow-rope]
 sims: []
