@@ -849,6 +849,39 @@ entries:
     vi: tinh vân
     home: M1
     source: university textbooks
+  # M2, chapter 10
+  - en: dispersion
+    vi: tán sắc
+    home: M2
+    source: university textbooks
+  - en: phase velocity
+    vi: vận tốc pha
+    home: M2
+    source: university textbooks
+  - en: group velocity
+    vi: vận tốc nhóm
+    home: M2
+    source: university textbooks
+  - en: wave packet
+    vi: bó sóng
+    home: M2
+    source: university textbooks
+  - en: stiff string
+    vi: dây cứng
+    home: M2
+    source: university textbooks
+  - en: capillary wave
+    vi: sóng mao dẫn
+    home: M2
+    source: university textbooks
+  - en: swell
+    vi: sóng lừng
+    home: M2
+    source: university textbooks
+  - en: wake
+    vi: vệt sóng sau tàu
+    home: M2
+    source: university textbooks
   # E1
   - en: electric charge
     vi: điện tích

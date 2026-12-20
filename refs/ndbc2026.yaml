@@ -1,0 +1,10 @@
+key: ndbc2026
+type: web
+authors: [NOAA National Data Buoy Center]
+title: "Station 46086, San Clemente Basin, CA: historical spectral wave density data"
+publisher: National Oceanic and Atmospheric Administration
+year: 2026
+url: https://www.ndbc.noaa.gov/station_page.php?station=46086
+accessed: 2026-12-20
+open: true
+note: The wave buoy in the San Clemente Basin off southern California, with a wave spectrum every 30 minutes. M2 Chapter 10 uses the spectra of 26 to 30 November 2024 to find the distance to a far storm from the swell.

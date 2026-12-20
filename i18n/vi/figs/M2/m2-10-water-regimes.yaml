@@ -1,0 +1,9 @@
+# The labels of figs/M2/m2-10-water-regimes.py in Vietnamese.
+'$\text{deep water}$': '$\text{nước sâu}$'
+'$\text{shallow water}$': '$\text{nước nông}$'
+'$\text{capillary}$': '$\text{mao dẫn}$'
+'$\text{tsunami}$': '$\text{sóng thần}$'
+'$\text{swell, ocean}$': '$\text{sóng lừng, đại dương}$'
+'$\text{swell, beach}$': '$\text{sóng lừng, bờ biển}$'
+'$\text{ripple}$': '$\text{gợn sóng}$'
+'A map of water waves with the wavelength across, from 1 millimetre to 1000 kilometres, and the depth up, from 1 millimetre to 10 kilometres, both on logarithmic scales. A band from the lower left to the upper right separates deep water, above and to the left, from shallow water, below and to the right. A vertical line at 1.71 centimetres marks off capillary waves on the left. A tsunami over the ocean lies in the shallow region, a swell of 10 seconds over the ocean in the deep region, the same swell near a beach in the band between, and a ripple on a pond among the capillary waves.': 'Bản đồ các loại sóng nước, bước sóng theo phương ngang từ 1 milimét đến 1000 kilômét, độ sâu theo phương đứng từ 1 milimét đến 10 kilômét, cả hai trên thang logarit. Một dải đi từ góc dưới bên trái lên góc trên bên phải ngăn cách vùng nước sâu, ở phía trên bên trái, với vùng nước nông, ở phía dưới bên phải. Một đường thẳng đứng tại 1,71 xentimét tách riêng sóng mao dẫn ở bên trái. Sóng thần trên đại dương nằm trong vùng nước nông, sóng lừng chu kì 10 giây trên đại dương nằm trong vùng nước sâu, cũng sóng lừng đó gần bãi biển nằm trong dải ở giữa, và gợn sóng trên mặt ao nằm trong vùng sóng mao dẫn.'

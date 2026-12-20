@@ -1,0 +1,4 @@
+# The labels of figs/M2/m2-10-taylor.py in Vietnamese.
+'$\text{first order}$': '$\text{bậc nhất}$'
+'$\text{second order}$': '$\text{bậc hai}$'
+'A graph of the angular frequency against the wave number for deep water, a curve that rises and bends down. At the point k zero, a straight tangent line follows the curve only close to the point. A parabola, the second-order approximation, follows it over a wider range. A shaded band marks the wave numbers of a packet.': 'Đồ thị tần số góc theo số sóng của sóng nước sâu, một đường cong đi lên và uốn cong xuống. Tại điểm k không, tiếp tuyến thẳng chỉ bám theo đường cong ở gần điểm đó. Một parabol, phép gần đúng bậc hai, bám theo nó trên một khoảng rộng hơn. Một dải tô màu đánh dấu các số sóng của một bó sóng.'

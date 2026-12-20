@@ -1,0 +1,13 @@
+key: rabaud2013
+type: article
+authors: [Marc Rabaud, Frédéric Moisy]
+title: "Ship wakes: Kelvin or Mach angle?"
+journal: Physical Review Letters
+volume: 110
+number: 21
+year: 2013
+pages: "214503"
+doi: 10.1103/PhysRevLett.110.214503
+url: https://arxiv.org/abs/1304.2653
+open: true
+note: Airborne images of ship wakes show that the angle of the brightest waves becomes smaller than the Kelvin angle at high speed, about as 1/U, when the Froude number on the hull length is above about 0.5. M2 Chapter 10 uses it for the narrow wakes of fast boats.

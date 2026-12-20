@@ -1,0 +1,11 @@
+title: Tán sắc
+budget: 24
+concepts: [dispersion, phase-velocity, group-velocity, wave-packet, stiff-string, capillary-wave]
+figures: [m2-10-opening, m2-10-predict, m2-10-two-waves, m2-10-group-xt, m2-10-chord-tangent, m2-10-chain-model, m2-10-chain-velocities, m2-10-beads-example, m2-10-packet-sum, m2-10-packet-widths, m2-10-taylor, m2-10-packet-move, m2-10-spreading, m2-10-stiff-bending, m2-10-stiff-dispersion, m2-10-stiff-partials, m2-10-piano-keyboard, m2-10-piano-measured, m2-10-piano-stretch, m2-10-water-tanh, m2-10-tsunami-depth, m2-10-water-regimes, m2-10-water-relation, m2-10-water-speeds, m2-10-swell-speeds, m2-10-swell-sorting, m2-10-buoy-spectrogram, m2-10-buoy-fit, m2-10-kelvin-construction, m2-10-kelvin-wake, m2-10-exr-power-law, m2-10-exr-snapshots, m2-10-exr-partials, m2-10-exr-shelf, m2-10-exr-two-buoys, m2-10-exr-wake-photo]
+sims: []
+data: [ndbc-spectra]
+sources: [young1952, stulov2008, fletcher1962, fletcher1998, lighthill2001, munk1963, ndbc2026, kelvin1887, rabaud2013, french1971waves, georgi1993]
+source: content/M2-oscillations-and-waves/10-dispersion/chapter.yaml
+source_hash: "7e930ff5"
+translator: agent:m1ch13
+reviewed_by: ""

@@ -1,0 +1,4 @@
+# The labels of figs/M2/m2-10-packet-move.py in Vietnamese.
+'(a)~$\omega = vk$: no dispersion': '(a)~$\omega = vk$: không tán sắc'
+'(b)~deep water, $\omega = \sqrt{gk}$': '(b)~nước sâu, $\omega = \sqrt{gk}$'
+'Two sets of three snapshots of a packet of waves, at three equal steps of time, each snapshot further to the right. Top: when the angular frequency is proportional to the wave number, the packet keeps its shape. Bottom: on deep water the packet moves the same distance but grows wider and lower, and its waves are longer at the front than at the back.': 'Hai bộ, mỗi bộ ba ảnh chụp nhanh của một bó sóng tại ba thời điểm cách đều nhau, ảnh sau nằm xa hơn về bên phải. Trên: khi tần số góc tỉ lệ với số sóng, bó sóng giữ nguyên hình dạng. Dưới: trên nước sâu, bó sóng đi được cùng quãng đường nhưng rộng ra và thấp xuống, và các sóng ở phía trước dài hơn các sóng ở phía sau.'

@@ -1,0 +1,4 @@
+# The labels of figs/M2/m2-10-chord-tangent.py in Vietnamese.
+'$\text{chord: slope } v_\mathrm{p}$': '$\text{dây cung: độ dốc } v_\mathrm{p}$'
+'$\text{tangent: slope } v_\mathrm{g}$': '$\text{tiếp tuyến: độ dốc } v_\mathrm{g}$'
+'A graph of the angular frequency omega against the wave number k for the chain of beads. The curve rises from the origin, bends over and is flat at k equal to pi over a. At one point on the curve, a straight chord from the origin has the slope of the phase velocity, and the tangent line has the smaller slope of the group velocity.': 'Đồ thị tần số góc omega theo số sóng k của chuỗi hạt. Đường cong đi lên từ gốc tọa độ, uốn cong xuống và nằm ngang tại k bằng pi chia a. Tại một điểm trên đường cong, dây cung thẳng từ gốc tọa độ có độ dốc bằng vận tốc pha, còn tiếp tuyến có độ dốc nhỏ hơn, bằng vận tốc nhóm.'

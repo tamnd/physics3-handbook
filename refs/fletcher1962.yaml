@@ -1,0 +1,12 @@
+key: fletcher1962
+type: article
+authors: [Harvey Fletcher, E. Donnell Blackham, Richard Stratton]
+title: Quality of piano tones
+journal: The Journal of the Acoustical Society of America
+volume: 34
+number: 6
+year: 1962
+pages: 749-761
+doi: 10.1121/1.1918192
+open: false
+note: Measured frequencies of the partials of single piano notes, fitted with f_n = n f_0 (1 + B n^2)^(1/2). Table I gives 49 partials of A0 with B = 0.00053, and Table III 20 partials of G2 with B = 0.00015. M2 Chapter 10 uses both tables.

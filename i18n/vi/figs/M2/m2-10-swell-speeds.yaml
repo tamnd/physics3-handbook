@@ -1,0 +1,4 @@
+# The labels of figs/M2/m2-10-swell-speeds.py in Vietnamese.
+'(a)~crests and energy': '(a)~đỉnh sóng và năng lượng'
+'(b)~the wavelength': '(b)~bước sóng'
+'Left: two straight lines through the origin against the period of the waves, from 0 to 25 seconds. The upper line is the phase velocity and the lower line, half as steep, is the group velocity. At a period of 10 seconds the crests move at 15.6 metres per second and the energy at 7.8 metres per second. Right: the wavelength grows as the square of the period, from 156 metres at 10 seconds to 625 metres at 20 seconds.': 'Trái: hai đường thẳng qua gốc toạ độ, vẽ theo chu kì của sóng từ 0 đến 25 giây. Đường trên là vận tốc pha, đường dưới dốc bằng một nửa là vận tốc nhóm. Với chu kì 10 giây, đỉnh sóng chạy với tốc độ 15,6 mét trên giây còn năng lượng chạy với tốc độ 7,8 mét trên giây. Phải: bước sóng tăng theo bình phương của chu kì, từ 156 mét ở 10 giây đến 625 mét ở 20 giây.'

@@ -1,0 +1,5 @@
+# The labels of figs/M2/m2-10-stiff-dispersion.py in Vietnamese.
+'$\text{speed}$': '$\text{tốc độ}$'
+'(a)~the dispersion relation': '(a)~hệ thức tán sắc'
+'(b)~phase and group velocity': '(b)~vận tốc pha và vận tốc nhóm'
+'Left: the angular frequency against the wave number. For the ideal string it is a straight line through the origin. For the stiff string it starts on that line and then bends upward. Right: the phase velocity and the group velocity of the stiff string against the wave number. Both start at the speed v of the ideal string and grow; the group velocity grows faster and stays above the phase velocity.': 'Bên trái: tần số góc theo số sóng. Với dây lí tưởng, đó là một đường thẳng qua gốc toạ độ. Với dây cứng, đường cong bắt đầu trên đường thẳng đó rồi uốn lên. Bên phải: vận tốc pha và vận tốc nhóm của dây cứng theo số sóng. Cả hai bắt đầu từ tốc độ v của dây lí tưởng rồi tăng dần; vận tốc nhóm tăng nhanh hơn và luôn nằm trên vận tốc pha.'

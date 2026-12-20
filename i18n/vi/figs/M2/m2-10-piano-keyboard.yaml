@@ -1,0 +1,5 @@
+# The labels of figs/M2/m2-10-piano-keyboard.py in Vietnamese.
+'$\text{semitones from C4}$': '$\text{số nửa cung tính từ C4}$'
+'$3\times 10^{-4}$': '$3\times 10^{-4}$'
+'$\text{Young: } \times 2 \text{ every 8 semitones}$': '$\text{Young: } \times 2 \text{ sau mỗi 8 nửa cung}$'
+'The inharmonicity B on a logarithmic scale against the note, from the D an octave below middle C to the C three octaves above it. A straight line, Young''s summary of measured pianos, rises from 0.00035 at middle C and doubles every eight semitones, to about 0.0058 at the top C. Three dots computed from the wire data of a small grand piano lie close to the line at A4 and A5; the dot at D3, below middle C, is near 0.00027.': 'Độ bất điều hoà B trên thang logarit theo nốt nhạc, từ nốt Rê thấp hơn Đô giữa một quãng tám đến nốt Đô cao hơn Đô giữa ba quãng tám. Một đường thẳng, là tóm tắt của Young cho các đàn đã đo, đi lên từ 0,00035 ở Đô giữa và tăng gấp đôi sau mỗi tám nửa cung, đến khoảng 0,0058 ở nốt Đô trên cùng. Ba chấm tính từ số liệu dây của một đàn grand nhỏ nằm gần đường thẳng ở A4 và A5; chấm ở D3, dưới Đô giữa, ở gần 0,00027.'

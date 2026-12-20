@@ -1,0 +1,10 @@
+key: georgi1993
+type: book
+authors: [Howard Georgi]
+title: The Physics of Waves
+publisher: Prentice Hall
+year: 1993
+isbn: 0-13-665621-8
+url: https://www.people.fas.harvard.edu/~hgeorgi/onenew.pdf
+open: true
+note: A course on waves built on normal modes and symmetry, free online from the author. Its chapters on travelling waves and signals treat dispersion and wave packets in the style of M2.
