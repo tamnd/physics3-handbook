@@ -1,5 +1,5 @@
 title: Vật dẫn, tụ điện và điện môi
-budget: 34
+budget: 62
 concepts: [electrostatic-equilibrium, method-of-images, capacitor, capacitance, farad, dielectric, dielectric-constant, non-polar-molecule, polar-molecule, polarization-density, bound-charge, electric-susceptibility, electric-displacement, dielectric-strength]
 figures: [e1-05-opening, e1-05-predict, e1-05-boundary, e1-05-two-spheres, e1-05-sharp-point, e1-05-lightning-rod, e1-05-image-lines, e1-05-induced, e1-05-shapes, e1-05-rolled, e1-05-capacitor-fringe, e1-05-fringe-ratio, e1-05-series-parallel, e1-05-network, e1-05-charging, e1-05-energy-density, e1-05-force, e1-05-molecules, e1-05-kappa-liquids, e1-05-bound-charge, e1-05-slab-field, e1-05-dep-lines, e1-05-lab-setup, e1-05-lab-fit, e1-05-lab-residuals, e1-05-exr-two-spheres, e1-05-exr-image-ball, e1-05-exr-corner, e1-05-exr-network, e1-05-exr-constant-v, e1-05-exr-side-slab]
 sims: [laplace]

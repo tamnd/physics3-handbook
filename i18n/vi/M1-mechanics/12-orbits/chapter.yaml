@@ -1,5 +1,5 @@
 title: Quỹ đạo
-budget: 38
+budget: 54
 concepts: [orbit, keplers-laws, central-force, law-of-areas, effective-potential, binet-equation, conic-orbit, eccentricity, semi-major-axis, vis-viva-equation, hohmann-transfer, geostationary-orbit, orbital-elements]
 figures: [m1-12-opening-mars-ellipse, m1-12-kepler-three-laws, m1-12-ellipse-geometry, m1-12-t2-a3-planets, m1-12-central-force-plane, m1-12-polar-velocity, m1-12-law-of-areas-any-force, m1-12-kepler-ellipse, m1-12-apsides, m1-12-effective-potential, m1-12-radial-motion, m1-12-circular, m1-12-ueff-family, m1-12-binet-substitution, m1-12-conic-family, m1-12-conic-sections, m1-12-e-from-energy, m1-12-halley, m1-12-launch-family, m1-12-precession, m1-12-two-body, m1-12-reduced-mass-two-bodies, m1-12-barycentre, m1-12-hohmann-transfer, m1-12-hohmann-geo, m1-12-catch-up, m1-12-iss, m1-12-iss-ground-track, m1-12-spherical-pendulum, m1-12-mars-fit, m1-12-exr-mercury-apsides, m1-12-exr-free-body-areas, m1-12-exr-spring-orbit, m1-12-exr-hyperbola-turn, m1-12-exr-circle-through-centre, m1-12-exr-binary-star, m1-12-newton-prop1]
 sims: [precession, hohmann]

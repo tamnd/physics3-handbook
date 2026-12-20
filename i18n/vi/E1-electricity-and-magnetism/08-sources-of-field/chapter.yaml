@@ -3,7 +3,7 @@ source_hash: "8fbde6ad"
 translator: agent:e1ch08
 reviewed_by: ""
 title: Nguồn của từ trường
-budget: 32
+budget: 58
 concepts: [current-element, biot-savart-law, vacuum-permeability, circulation, amperes-law, amperian-loop, solenoid, toroid, curl-of-field, magnetic-monopole, helmholtz-coil]
 figures: [e1-08-opening, e1-08-predict, e1-08-element, e1-08-finite-wire, e1-08-wire-circles, e1-08-wire-loglog, e1-08-wire-compass, e1-08-loop-axis, e1-08-loop-axis-plot, e1-08-loop-dipole, e1-08-parallel-forces, e1-08-current-balance, e1-08-amperian-wire, e1-08-enclosed, e1-08-thick-wire, e1-08-solenoid, e1-08-solenoid-axis, e1-08-toroid, e1-08-symmetry-fails, e1-08-curl-square, e1-08-curl-fields, e1-08-stokes-tiles, e1-08-magnet-cut, e1-08-helmholtz-spacing, e1-08-helmholtz, e1-08-mri, e1-08-lab-setup, e1-08-lab-field, e1-08-lab-balance, e1-08-exr-hairpin, e1-08-exr-square-loop, e1-08-exr-two-wires, e1-08-exr-coax, e1-08-exr-sheet]
 sims: []

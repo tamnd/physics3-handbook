@@ -1,5 +1,5 @@
 title: The magnetic field
-budget: 30
+budget: 54
 concepts: [magnetic-field, lorentz-force, tesla, cyclotron-frequency, velocity-selector]
 figures: [e1-07-opening, e1-07-predict, e1-07-bar-magnet, e1-07-right-hand, e1-07-force-signs, e1-07-field-ladder, e1-07-circle, e1-07-radius-speed, e1-07-helix, e1-07-dipole-trap, e1-07-velocity-selector, e1-07-crossed-fields, e1-07-mass-spectrometer, e1-07-cyclotron, e1-07-jumping-wire, e1-07-wire-element, e1-07-balance, e1-07-curved-wire, e1-07-loop-uniform, e1-07-loudspeaker, e1-07-exr-directions, e1-07-exr-rails]
 sims: []

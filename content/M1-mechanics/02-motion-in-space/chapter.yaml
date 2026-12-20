@@ -1,5 +1,5 @@
 title: Motion in two and three dimensions
-budget: 36
+budget: 52
 concepts: [position-vector, projectile-motion, range-of-a-projectile, radius-of-curvature, uniform-circular-motion, angular-velocity, centripetal-acceleration, relative-velocity, galilean-transformation]
 figures: [m1-02-opening-two-balls, m1-02-position-vector, m1-02-components-two-axes, m1-02-displacement-sum, m1-02-velocity-tangent, m1-02-acceleration-split, m1-02-curvature-circle, m1-02-helix-ramp, m1-02-projectile-components, m1-02-projectile-parabola, m1-02-range-vs-angle, m1-02-same-range-pairs, m1-02-target-two-angles, m1-02-launch-from-height, m1-02-safety-envelope, m1-02-galileo-folio-116v, m1-02-galileo-fit, m1-02-marble-track-setup, m1-02-exr-wall, m1-02-exr-cliff, m1-02-exr-curvature-top, m1-02-exr-fire-hose, m1-02-linear-drag-paths, m1-02-quadratic-drag-paths, m1-02-drag-asymmetry, m1-02-best-angle-vs-drag, m1-02-polar-unit-vectors, m1-02-unit-vector-derivative, m1-02-circular-velocity-triangle, m1-02-circular-changing-speed, m1-02-exr-hammer, m1-02-exr-roundabout, m1-02-boat-river, m1-02-rain-on-car, m1-02-galilean-frames, m1-02-salad-spinner-setup, m1-02-spinner-a-vs-omega, m1-02-misconception-c-tube, m1-02-summary-vectors, m1-02-exr-rain-streaks]
 sims: [trajectory]
