@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E1-electricity-and-magnetism/02-electric-field/solutions.md
-source_hash: "2859dc81"
+source_hash: "3745b9f6"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -219,7 +219,7 @@ $\qty{3.7e4}{N/C}$.
 ::: solution exr:efl-thomson
 (a) Với lần đo đầu tiên, $B = \qty{5.5e-4}{T}$, $E = \qty{1.5e4}{N/C}$ và $\theta = 8/110 = 0{,}0727$. Khi đó $v = E/B = \qty{2.73e7}{m/s}$ và
 $$ \frac{m}{e} = \frac{B^2 l}{E\theta} = \frac{(5.5 \times 10^{-4})^2 \times 0.05}{1.5 \times 10^4 \times 0.0727}\ \mathrm{kg/C} = \qty{1.39e-11}{kg/C} . $$
-Các lần đo khác cho tốc độ 2,78, 2,27, 2,38, 2,17, 3,6 và $\qty{2.78e7}{m/s}$ và các giá trị của đáp số. Thomson đã in 1,3, 1,1, 1,2, 1,5, 1,5, 1,3 và $\qty{1.1e-11}{kg/C}$. Với bốn lần đo, giá trị ông in khác giá trị tính theo công thức từ 6 đến 8 %, có lẽ vì ông đã làm tròn các số liệu đầu vào của bảng.
+Các lần đo khác cho tốc độ 2,78, 2,27, 2,38, 2,17, 3,6 và $\qty{2.78e7}{m/s}$ và các giá trị của đáp số. Thomson đã in 1,3, 1,1, 1,2, 1,5, 1,5, 1,3 và $\qty{1.1e-11}{kg/C}$. Với bốn lần đo, giá trị ông in khác giá trị tính theo công thức từ 6 đến 8 %. Bài báo in có cùng các số liệu đầu vào [@thomson1897]. Ông đã làm tròn các số đọc khi in bảng: các số liệu đầu vào nằm trong khoảng làm tròn đó cho đúng mọi kết quả ông in.
 
 (b) Giá trị trung bình là $\qty{1.32e-11}{kg/C}$. Độ lệch chuẩn của bảy giá trị là $\qty{0.22e-11}{kg/C}$, tức 17 %, và sai số chuẩn của giá trị trung bình là $0{,}22 \times 10^{-11}/\sqrt7 = \qty{0.085e-11}{kg/C}$.
 

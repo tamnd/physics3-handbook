@@ -17,8 +17,9 @@ In SI units: 1 gauss = 1e-4 T, 1 abvolt/cm = 1e-6 V/m, 1 g/abcoulomb = 1e-4 kg/C
 
 The source of the transcription is the text of the paper on the Classic Chemistry pages of Carmen Giunta
 (Le Moyne College), which follows the printed paper. Two places in that text: in the last row of the
-electric table F is printed "1.x10^10"; the extract has 1.0e10, the value that the printed v and m/e of the
-row need. In the last row of tube 3, m/e is printed "1.0[sic]x10^-7"; the extract has 1.0e-7.
+electric table F is "1.x10^10"; the printed paper (page 309) has "1x10^10", so the extract has 1.0e10. In
+the last row of tube 3, m/e is printed "1.0[sic]x10^-7"; the extract has 1.0e-7. The seven rows of
+electric.csv agree with a scan of page 309 (see CITATION.md).
 
 Use:
     python3 -I fetch.py DIR
@@ -26,7 +27,9 @@ Use:
 The program downloads the page into DIR (a new, empty directory), compares its SHA-256 with SHA256SUMS
 (a web page can change, so a different hash is reported but is not an error), reads the two tables from
 the page and compares them with the extract, and checks that each row of electric.csv agrees with
-v = F/H and m/e = H^2 l/(F theta) to the two figures that Thomson printed.
+v = F/H and m/e = H^2 l/(F theta) within 10 %. Four rows differ by 6 to 8 %, because Thomson rounded the
+inputs that he printed: inputs within that rounding (H and F to 0.05, the numerator of theta to 0.25) give
+every printed m/e and v to the two figures of the table.
 """
 
 import csv

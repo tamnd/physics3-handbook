@@ -218,7 +218,7 @@ The offset on the screen is $(eEl/m_e v_0^2)(l/2 + D)$, in proportion to $E$. To
 ::: solution exr:efl-thomson
 (a) For the first run, $B = \qty{5.5e-4}{T}$, $E = \qty{1.5e4}{N/C}$ and $\theta = 8/110 = 0.0727$. Then $v = E/B = \qty{2.73e7}{m/s}$ and
 $$ \frac{m}{e} = \frac{B^2 l}{E\theta} = \frac{(5.5 \times 10^{-4})^2 \times 0.05}{1.5 \times 10^4 \times 0.0727}\ \mathrm{kg/C} = \qty{1.39e-11}{kg/C} . $$
-The other runs give the speeds 2.78, 2.27, 2.38, 2.17, 3.6 and $\qty{2.78e7}{m/s}$ and the values of the answer. Thomson printed 1.3, 1.1, 1.2, 1.5, 1.5, 1.3 and $\qty{1.1e-11}{kg/C}$. For four of the runs his printed value differs from the formula by 6 to 8 %, perhaps because he rounded the inputs of the table.
+The other runs give the speeds 2.78, 2.27, 2.38, 2.17, 3.6 and $\qty{2.78e7}{m/s}$ and the values of the answer. Thomson printed 1.3, 1.1, 1.2, 1.5, 1.5, 1.3 and $\qty{1.1e-11}{kg/C}$. For four of the runs his printed value differs from the formula by 6 to 8 %. The printed paper has the same inputs [@thomson1897]. He rounded his readings for the table: inputs within that rounding give all his printed results.
 
 (b) The mean is $\qty{1.32e-11}{kg/C}$. The standard deviation of the seven values is $\qty{0.22e-11}{kg/C}$, 17 %, and the standard error of the mean is $0.22 \times 10^{-11}/\sqrt7 = \qty{0.085e-11}{kg/C}$.
 
