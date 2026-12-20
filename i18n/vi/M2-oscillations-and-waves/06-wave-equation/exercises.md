@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/M2-oscillations-and-waves/06-wave-equation/exercises.md
-source_hash: "aa67aa31"
+source_hash: "f9415e93"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
@@ -48,6 +48,16 @@ Hai xung tam giác trên một sợi dây dài tại $t = 0$, một xung hướn
 
 ::: exercise exr:weq-sharp {level=2 kind=estimation}
 Một cú gảy mạnh làm tăng lực căng của một dây theo @eq:weq-tension-rise, nên cao độ tăng. (a) Hãy chỉ ra rằng một độ tăng nhỏ $\Delta F_\mathrm{T}$ làm tần số của dây tăng một phần $\Delta f/f = \Delta F_\mathrm{T}/(2F_\mathrm{T})$. (b) Bạn phải kéo điểm giữa của dây thép của @ex:weq-guitar lệch đi bao xa để nốt của nó cao hơn 1 phần trăm? (c) Một dây nylon của đàn ghi ta cổ điển có cùng chiều dài, $d = \qty{0.70}{mm}$, $Y = \qty{4.0}{GPa}$ và $F_\mathrm{T} = \qty{60}{N}$. Với cùng độ kéo lệch, cao độ của nó tăng một phần bao nhiêu? Dây nào giữ cao độ tốt hơn?
+:::
+
+::: exercise exr:weq-lab-weight {level=2 kind=data}
+Dùng các số đọc mô phỏng của @lab:weq-pulse-speed, hoặc số đọc của chính bạn. (a) Một người đọc không có cân hành lí và lấy lực căng bằng trọng lượng của tải. Với $\const{g}$, năm tải cho các trọng lượng 9,8; 19,6; 29,4; 39,2 và \qty{49.1}{N}. Đường thẳng khớp với $v^2$ theo các lực căng này có hệ số góc \qty{12.15}{m/kg}, với sai số chuẩn \qty{0.16}{m/kg}. Người đọc tìm được giá trị nào của $\mu$? So sánh nó với cân nhà bếp. (b) Tìm tỉ số giữa số đọc của cân hành lí và tải ở mỗi hàng của bảng. Nó cho bạn biết gì về cán chổi? (c) Đề xuất một thay đổi trong cách bố trí để lực căng bằng trọng lượng của tải.
+:::
+
+::: exercise exr:weq-grid-exact {level=2 kind=derivation}
+Một máy tính giải phương trình sóng trên một lưới gồm các điểm cách nhau $\Delta x$, tại các thời điểm cách nhau $\Delta t$, với quy tắc
+$$ y_j^{n+1} = 2y_j^n - y_j^{n-1} + \left(\frac{v\,\Delta t}{\Delta x}\right)^2\left(y_{j+1}^n - 2y_j^n + y_{j-1}^n\right) , $$
+trong đó $y_j^n$ là độ dịch chuyển của điểm $j$ ở bước $n$ (xem phần ghi chú của chương này). Lấy $v\,\Delta t = \Delta x$. (a) Chứng tỏ rằng quy tắc trở thành $y_j^{n+1} + y_j^{n-1} = y_{j+1}^n + y_{j-1}^n$. (b) Cho $y_j^n = f(j\,\Delta x - nv\,\Delta t)$ với một hàm $f$ bất kì. Chứng tỏ rằng nó thỏa mãn chính xác quy tắc của (a). Làm tương tự cho $g(j\,\Delta x + nv\,\Delta t)$. Điều này nói gì về sai số của lưới tại các điểm đó? (c) Một chương trình theo dõi một sợi dây có $v = \qty{100}{m/s}$ trên 200 ô dài tổng cộng \qty{1.0}{m}. Tìm bước thời gian lớn nhất để quy tắc ổn định.
 :::
 
 ::: exercise exr:weq-hammer-energy {level=3 kind=derivation}

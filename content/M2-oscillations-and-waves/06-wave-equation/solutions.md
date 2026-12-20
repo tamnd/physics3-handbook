@@ -45,6 +45,12 @@ title: Solutions
 3. $\sqrt{1.096} = 1.047$, so the speed rises by 4.7 percent.
 :::
 
+::: answer chk:weq-pulse-speed
+1. By @eq:weq-lab-line, $v^2$ is proportional to $F_\mathrm{T}$. Its plot is a straight line through the origin, which is easy to test and to fit. A plot of $v$ against $F_\mathrm{T}$ is a curve.
+2. Each tension is 2 percent too large, so each point moves 2 percent to the right. The slope falls by the factor $1/1.02$, and $\mu = 1/\text{slope}$ comes out 2 percent too large.
+3. $v = \sqrt{(\qty{40}{N})/(\qty{0.080}{kg/m})} = \qty{22.4}{m/s}$. The time is $(\qty{2.00}{m})/(\qty{22.4}{m/s}) = \qty{0.0893}{s}$, which is $0.0893 \times 240 = 21.4$ frames.
+:::
+
 ## Exercises
 
 ::: answer exr:weq-necklace
@@ -119,6 +125,22 @@ With $v = 2$, a solution must have $\partial^2 y/\partial t^2 = 4\,\partial^2 y/
 (a) The frequency is proportional to $v$, so to $F_\mathrm{T}^{1/2}$. For a small change, $\Delta f/f = \tfrac12\,\Delta F_\mathrm{T}/F_\mathrm{T}$. (b) A note 1 percent sharp needs $\Delta F_\mathrm{T} = 0.02 \times \qty{70}{N} = \qty{1.4}{N}$. With $YA_\mathrm{c} = \qty{1.414e4}{N}$ from @sec:weq-linearity, @eq:weq-tension-rise gives
 $$ h = L\sqrt{\frac{\Delta F_\mathrm{T}}{2YA_\mathrm{c}}} = \qty{0.65}{m} \times \sqrt{\frac{\qty{1.4}{N}}{2 \times \qty{1.414e4}{N}}} = \qty{4.6e-3}{m} . $$
 (c) For the nylon string $A_\mathrm{c} = \pi(\qty{0.70e-3}{m})^2/4 = \qty{3.85e-7}{m^2}$ and $YA_\mathrm{c} = \qty{4.0e9}{Pa} \times \qty{3.85e-7}{m^2} = \qty{1540}{N}$. The pull of \qty{4.6}{mm} gives $\Delta F_\mathrm{T} = \qty{1540}{N} \times 2 \times (\qty{4.6e-3}{m})^2/(\qty{0.65}{m})^2 = \qty{0.154}{N}$, which is 0.26 percent of \qty{60}{N}. The pitch rises by half of that, 0.13 percent. The rise is set by $YA_\mathrm{c}/F_\mathrm{T}$, which is 202 for the steel string and 26 for the nylon string. A soft string keeps its pitch better.
+:::
+
+::: answer exr:weq-lab-weight
+(a) $\mu = \qty{0.0823}{kg/m}$, 2.9 percent above the kitchen scale. (b) About 0.96 in each row. (c) A pulley that turns freely in place of the broom handle.
+:::
+
+::: solution exr:weq-lab-weight
+(a) $\mu = 1/(\qty{12.15}{m/kg}) = \qty{0.0823}{kg/m}$, with a standard error of $\qty{0.0823}{kg/m} \times 0.16/12.15 = \qty{0.0011}{kg/m}$. The kitchen scale gives \qty{0.0800}{kg/m}, which is 2.9 percent lower and about two standard errors away. Each tension is too large, so each point is too far to the right, and the slope is too small. (b) The ratios are $0.96/1.00 = 0.96$, $1.91/2.00 = 0.955$, $2.88/3.00 = 0.96$, $3.86/4.00 = 0.965$ and $4.80/5.00 = 0.96$. The tension in the level part is about 4 percent smaller than the weight at every load. Friction where the rope turns over the broom handle holds this part of the weight. A friction force that grows in proportion to the load changes all the tensions by the same fraction, so the points still lie on a line through the origin, and only the slope is wrong. A straight line does not show this error, and only a second measurement of $\mu$ finds it. (c) Lay the rope over a pulley that turns freely on its axle, such as the wheel of a clothesline. Then the tension is the same on both sides of the pulley, and equal to the weight of the load at rest.
+:::
+
+::: answer exr:weq-grid-exact
+(c) $\Delta t \le \qty{5.0e-5}{s}$.
+:::
+
+::: solution exr:weq-grid-exact
+(a) With $v\,\Delta t/\Delta x = 1$ the rule is $y_j^{n+1} = 2y_j^n - y_j^{n-1} + y_{j+1}^n - 2y_j^n + y_{j-1}^n$. The terms in $2y_j^n$ cancel, and $y_j^{n+1} + y_j^{n-1} = y_{j+1}^n + y_{j-1}^n$. (b) With $v\,\Delta t = \Delta x$, $f(j\,\Delta x - nv\,\Delta t) = f((j - n)\,\Delta x)$, which depends only on $j - n$. Write it $F_{j-n}$. The left side of (a) is $F_{j-n-1} + F_{j-n+1}$, and the right side is $F_{j+1-n} + F_{j-1-n}$, the same two terms. For $g$, the value depends only on $j + n$. Write it $G_{j+n}$. The left side is $G_{j+n+1} + G_{j+n-1}$, and the right side is $G_{j+1+n} + G_{j-1+n}$, again the same. The rule is linear, so the sum $f + g$ obeys it too. So the grid gives d'Alembert's solution at its points with no error at all, the result of @sim:weq-string. (c) $\Delta x = (\qty{1.0}{m})/200 = \qty{5.0e-3}{m}$, and $\Delta t \le \Delta x/v = (\qty{5.0e-3}{m})/(\qty{100}{m/s}) = \qty{5.0e-5}{s}$.
 :::
 
 ::: answer exr:weq-hammer-energy

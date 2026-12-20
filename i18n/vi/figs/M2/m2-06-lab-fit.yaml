@@ -1,0 +1,6 @@
+# The labels of figs/M2/m2-06-lab-fit.py in Vietnamese.
+'$\text{slope } 1/\mu$': '$\text{hệ số góc } 1/\mu$'
+'$v^2 - \text{line}\;(\mathrm{m^2/s^2})$': '$v^2 - \text{đường thẳng}\;(\mathrm{m^2/s^2})$'
+'(a)~the speed squared': '(a)~bình phương tốc độ'
+'(b)~the residuals': '(b)~các phần dư'
+'Simulated readings, not a measurement. (a) A graph of the speed squared, from 0 to 700 metres squared per second squared, against the tension, from 0 to 50 newtons. Five points with error bars that grow to the right lie on a straight line that starts at the origin and rises to about 600 at 47 newtons. A label gives the slope as 1 over mu. (b) A graph of the residuals, from minus 20 to 20, against the same tensions. The five points lie on both sides of the zero line, between about minus 8 and plus 6, each inside its error bar.': 'Số đọc mô phỏng, không phải một phép đo. (a) Đồ thị bình phương tốc độ, từ 0 đến 700 mét bình phương trên giây bình phương, theo lực căng, từ 0 đến 50 niutơn. Năm điểm với các thanh sai số dài dần về bên phải nằm trên một đường thẳng bắt đầu tại gốc và tăng tới khoảng 600 tại 47 niutơn. Một nhãn ghi hệ số góc là 1 chia mu. (b) Đồ thị các phần dư, từ trừ 20 đến 20, theo cùng các lực căng. Năm điểm nằm ở cả hai phía của đường không, trong khoảng từ trừ 8 đến cộng 6, mỗi điểm nằm trong thanh sai số của nó.'

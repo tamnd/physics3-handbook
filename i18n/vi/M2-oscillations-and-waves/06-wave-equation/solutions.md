@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/M2-oscillations-and-waves/06-wave-equation/solutions.md
-source_hash: "9cca28cb"
+source_hash: "58c42e58"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
@@ -47,6 +47,12 @@ reviewed_by: ""
 1. Toàn bộ là động năng. Sợi dây thẳng, nên nó không bị kéo giãn, nhưng các đoạn của nó chuyển động nhanh ở đó.
 2. Sai số là $1 - \cos\theta$ với $\tan\theta = 0{,}2$: $1 - 1/\sqrt{1{,}04} = 0{,}019$, tức 1,9 phần trăm.
 3. $\sqrt{1{,}096} = 1{,}047$, nên tốc độ tăng 4,7 phần trăm.
+:::
+
+::: answer chk:weq-pulse-speed
+1. Theo @eq:weq-lab-line, $v^2$ tỉ lệ với $F_\mathrm{T}$. Đồ thị của nó là một đường thẳng qua gốc, dễ kiểm tra và dễ khớp. Đồ thị của $v$ theo $F_\mathrm{T}$ là một đường cong.
+2. Mỗi lực căng lớn quá 2 phần trăm, nên mỗi điểm dịch sang phải 2 phần trăm. Hệ số góc giảm theo hệ số $1/1{,}02$, và $\mu = 1/\text{hệ số góc}$ lớn quá 2 phần trăm.
+3. $v = \sqrt{(\qty{40}{N})/(\qty{0.080}{kg/m})} = \qty{22.4}{m/s}$. Thời gian là $(\qty{2.00}{m})/(\qty{22.4}{m/s}) = \qty{0.0893}{s}$, tức là $0{,}0893 \times 240 = 21{,}4$ khung hình.
 :::
 
 ## Bài tập
@@ -123,6 +129,22 @@ Với $v = 2$, một nghiệm phải có $\partial^2 y/\partial t^2 = 4\,\partia
 (a) Tần số tỉ lệ với $v$, tức là với $F_\mathrm{T}^{1/2}$. Với một thay đổi nhỏ, $\Delta f/f = \tfrac12\,\Delta F_\mathrm{T}/F_\mathrm{T}$. (b) Một nốt cao hơn 1 phần trăm cần $\Delta F_\mathrm{T} = 0{,}02 \times \qty{70}{N} = \qty{1.4}{N}$. Với $YA_\mathrm{c} = \qty{1.414e4}{N}$ từ @sec:weq-linearity, @eq:weq-tension-rise cho
 $$ h = L\sqrt{\frac{\Delta F_\mathrm{T}}{2YA_\mathrm{c}}} = \qty{0.65}{m} \times \sqrt{\frac{\qty{1.4}{N}}{2 \times \qty{1.414e4}{N}}} = \qty{4.6e-3}{m} . $$
 (c) Với dây nylon $A_\mathrm{c} = \pi(\qty{0.70e-3}{m})^2/4 = \qty{3.85e-7}{m^2}$ và $YA_\mathrm{c} = \qty{4.0e9}{Pa} \times \qty{3.85e-7}{m^2} = \qty{1540}{N}$. Độ kéo lệch \qty{4.6}{mm} cho $\Delta F_\mathrm{T} = \qty{1540}{N} \times 2 \times (\qty{4.6e-3}{m})^2/(\qty{0.65}{m})^2 = \qty{0.154}{N}$, tức 0,26 phần trăm của \qty{60}{N}. Cao độ tăng một nửa số đó, 0,13 phần trăm. Độ tăng do $YA_\mathrm{c}/F_\mathrm{T}$ quyết định, bằng 202 với dây thép và 26 với dây nylon. Một dây mềm giữ cao độ tốt hơn.
+:::
+
+::: answer exr:weq-lab-weight
+(a) $\mu = \qty{0.0823}{kg/m}$, cao hơn cân nhà bếp 2,9 phần trăm. (b) Khoảng 0,96 ở mỗi hàng. (c) Một ròng rọc quay tự do thay cho cán chổi.
+:::
+
+::: solution exr:weq-lab-weight
+(a) $\mu = 1/(\qty{12.15}{m/kg}) = \qty{0.0823}{kg/m}$, với sai số chuẩn $\qty{0.0823}{kg/m} \times 0{,}16/12{,}15 = \qty{0.0011}{kg/m}$. Cân nhà bếp cho \qty{0.0800}{kg/m}, thấp hơn 2,9 phần trăm và cách khoảng hai sai số chuẩn. Mỗi lực căng quá lớn, nên mỗi điểm lệch quá xa về bên phải, và hệ số góc quá nhỏ. (b) Các tỉ số là $0{,}96/1{,}00 = 0{,}96$, $1{,}91/2{,}00 = 0{,}955$, $2{,}88/3{,}00 = 0{,}96$, $3{,}86/4{,}00 = 0{,}965$ và $4{,}80/5{,}00 = 0{,}96$. Lực căng trong đoạn dây nằm ngang nhỏ hơn trọng lượng khoảng 4 phần trăm ở mọi tải. Lực ma sát ở chỗ dây đổi hướng qua cán chổi giữ phần trọng lượng này. Một lực ma sát tăng tỉ lệ với tải làm thay đổi mọi lực căng theo cùng một tỉ lệ, nên các điểm vẫn nằm trên một đường thẳng qua gốc, và chỉ có hệ số góc là sai. Một đường thẳng không cho thấy sai số này, và chỉ một phép đo thứ hai của $\mu$ tìm ra nó. (c) Vắt dây qua một ròng rọc quay tự do trên trục của nó, chẳng hạn bánh xe của một dây phơi. Khi đó lực căng ở hai bên ròng rọc như nhau, và bằng trọng lượng của tải khi đứng yên.
+:::
+
+::: answer exr:weq-grid-exact
+(c) $\Delta t \le \qty{5.0e-5}{s}$.
+:::
+
+::: solution exr:weq-grid-exact
+(a) Với $v\,\Delta t/\Delta x = 1$, quy tắc là $y_j^{n+1} = 2y_j^n - y_j^{n-1} + y_{j+1}^n - 2y_j^n + y_{j-1}^n$. Các số hạng $2y_j^n$ triệt tiêu nhau, và $y_j^{n+1} + y_j^{n-1} = y_{j+1}^n + y_{j-1}^n$. (b) Với $v\,\Delta t = \Delta x$, $f(j\,\Delta x - nv\,\Delta t) = f((j - n)\,\Delta x)$, chỉ phụ thuộc vào $j - n$. Viết nó là $F_{j-n}$. Vế trái của (a) là $F_{j-n-1} + F_{j-n+1}$, và vế phải là $F_{j+1-n} + F_{j-1-n}$, cùng hai số hạng đó. Với $g$, giá trị chỉ phụ thuộc vào $j + n$. Viết nó là $G_{j+n}$. Vế trái là $G_{j+n+1} + G_{j+n-1}$, và vế phải là $G_{j+1+n} + G_{j-1+n}$, lại như nhau. Quy tắc là tuyến tính, nên tổng $f + g$ cũng thỏa mãn nó. Vậy lưới cho nghiệm d'Alembert tại các điểm của nó hoàn toàn không có sai số, là kết quả của @sim:weq-string. (c) $\Delta x = (\qty{1.0}{m})/200 = \qty{5.0e-3}{m}$, và $\Delta t \le \Delta x/v = (\qty{5.0e-3}{m})/(\qty{100}{m/s}) = \qty{5.0e-5}{s}$.
 :::
 
 ::: answer exr:weq-hammer-energy
