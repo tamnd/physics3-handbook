@@ -27,7 +27,7 @@ Seven beads on a cord between two posts, at the largest swing of one mode (@exr:
 :::
 
 ::: exercise exr:chn-spectrum {level=2 kind=data}
-A student ties six nuts of \qty{8.0}{g} on a cord, \qty{12}{cm} apart, and finds the frequencies of the six modes with a phone: 4.6, 8.9, 12.7, 16.2, 18.4 and \qty{20.1}{Hz}, each to $\pm\qty{0.2}{Hz}$ (@fig:chn-exr-spectrum). (a) Show that the data do not follow $f_n = nf_1$. (b) Plot $f_n$ against $\sin(n\pi/14)$, and find $\omega_0$ from the slope of a line through the origin. (c) Find the tension of the cord.
+A student ties six nuts of \qty{8.0}{g} on a cord, \qty{12}{cm} apart. With a phone the student finds the frequencies of the six modes: 4.6, 8.9, 12.7, 16.2, 18.4 and \qty{20.1}{Hz}, each to $\pm\qty{0.2}{Hz}$ (@fig:chn-exr-spectrum). (a) Show that the data do not follow $f_n = nf_1$. (b) Plot $f_n$ against $\sin(n\pi/14)$, and find $\omega_0$ from the slope of a line through the origin. (c) Find the tension of the cord.
 :::
 
 ::: figure fig:chn-exr-spectrum {fig=m2-05-exr-spectrum width=0.75}

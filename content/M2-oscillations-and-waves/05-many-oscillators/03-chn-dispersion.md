@@ -53,10 +53,10 @@ Ten nuts of \qty{10}{g} are tied \qty{10}{cm} apart on a cord with the tension \
 
 *Solution.* $\kappa = F_\mathrm{T}/a = \qty{200}{N/m}$ and $\omega_0 = \sqrt{\qty{200}{N/m}/\qty{0.010}{kg}} = \qty{141.4}{rad/s}$. So $v = a\omega_0 = \qty{14.1}{m/s}$. The ends are fixed, and @eq:chn-omega-n with $N = 10$ gives
 $$ f_1 = \frac{\omega_0}{\pi}\sin\frac{\pi}{22} = \qty{6.41}{Hz}, \qquad f_{10} = \frac{\omega_0}{\pi}\sin\frac{10\pi}{22} = \qty{44.6}{Hz}. $$
-A smooth cord of the same mass would give $f_1 = \qty{6.43}{Hz}$ and $f_{10} = 10f_1 = \qty{64.3}{Hz}$. The highest frequency is $2\omega_0/(2\pi) = \qty{45.0}{Hz}$. Mode 10 is \qty{1}{\%} below it.
+A smooth cord of the same mass per length would give $f_1 = \qty{6.43}{Hz}$ and $f_{10} = 10f_1 = \qty{64.3}{Hz}$. The highest frequency is $2\omega_0/(2\pi) = \qty{45.0}{Hz}$. Mode 10 is \qty{1}{\%} below it.
 :::
 
-@fig:chn-long-wave sets the frequencies of this cord beside those of the smooth cord. The low modes of the two agree, and the high modes of the chain fall below the straight line of the smooth cord. The program `chain` gives the ratio $\omega_1/(\pi v/L)$ as 0.97450 for three masses, 0.99660 for ten and 0.99984 for fifty, so a chain with more masses on the same length is closer to a string.
+@fig:chn-long-wave sets the frequencies of this cord beside those of the smooth cord. The low modes of the two agree, and the high modes of the chain fall below the straight line of the smooth cord. The program `chain` gives the ratio $\omega_1/(\pi v/L)$ as 0.97450 for three masses, 0.99660 for ten and 0.99984 for fifty. So a chain with more masses on the same length is closer to a string.
 
 ::: figure fig:chn-long-wave {fig=m2-05-long-wave width=1 interactive=chn-dispersion-limit}
 (a) The frequencies $f_n$ of the ten nuts of @ex:chn-ten-nuts (dots) and of a smooth cord with the same length, mass per length and tension (open circles on the straight line $nv/(2L)$). The dashed line marks the highest frequency, \qty{45.0}{Hz}. (b) The ratio $\omega_1/(\pi v/L)$ against $N$ from the program `chain`, for chains of the same length: it rises toward 1. On the site, a slider grows $N$ with the length fixed.
@@ -84,7 +84,7 @@ The cut-off sets the highest frequency of sound in a solid. The atoms of a cryst
 ::: example ex:chn-lattice (The highest frequency of a crystal)
 A model of a line of atoms has $m = \qty{1.0e-25}{kg}$, about 60 times the mass of a hydrogen atom, and $\kappa = \qty{10}{N/m}$. Find its cut-off frequency.
 
-*Estimate.* A light atom on a weak bond moves fast. One atom on one bond has $\sqrt{\kappa/m} = \sqrt{10^{26}}\,\mathrm{s^{-1}} = \qty{e13}{rad/s}$.
+*Estimate.* A light atom on a weak bond moves fast. One atom on one bond has $\sqrt{\kappa/m} = \sqrt{10^{26}}\,\mathrm{s^{-1}} = \qty{1e13}{rad/s}$.
 
 *Solution.* @eq:chn-cut-off gives $\omega_\mathrm{max} = 2\sqrt{\qty{10}{N/m}/\qty{1.0e-25}{kg}} = \qty{2.0e13}{rad/s}$, and $f_\mathrm{max} = \omega_\mathrm{max}/(2\pi) = \qty{3.2e12}{Hz}$, about 3 terahertz. Infrared light has frequencies of this size. No sound wave in the crystal can be faster, and C1 Solid State Physics measures such cut-offs in real crystals.
 :::

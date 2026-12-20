@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/M2-oscillations-and-waves/05-many-oscillators/exercises.md
-source_hash: "426966b2"
+source_hash: "4f302c1e"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ Bảy hạt trên một sợi dây giữa hai cột, tại dao động lớn nh�
 :::
 
 ::: exercise exr:chn-spectrum {level=2 kind=data}
-Một học sinh buộc sáu đai ốc \qty{8.0}{g} lên một sợi dây, cách nhau \qty{12}{cm}, và dùng điện thoại tìm tần số của sáu mode: 4,6; 8,9; 12,7; 16,2; 18,4 và \qty{20.1}{Hz}, mỗi giá trị với sai số $\pm\qty{0.2}{Hz}$ (@fig:chn-exr-spectrum). (a) Chứng tỏ rằng dữ liệu không theo $f_n = nf_1$. (b) Vẽ $f_n$ theo $\sin(n\pi/14)$, và tìm $\omega_0$ từ hệ số góc của một đường thẳng đi qua gốc. (c) Tìm lực căng của sợi dây.
+Một học sinh buộc sáu đai ốc \qty{8.0}{g} lên một sợi dây, cách nhau \qty{12}{cm}. Học sinh đó dùng điện thoại tìm tần số của sáu mode: 4,6; 8,9; 12,7; 16,2; 18,4 và \qty{20.1}{Hz}, mỗi giá trị với sai số $\pm\qty{0.2}{Hz}$ (@fig:chn-exr-spectrum). (a) Chứng tỏ rằng dữ liệu không theo $f_n = nf_1$. (b) Vẽ $f_n$ theo $\sin(n\pi/14)$, và tìm $\omega_0$ từ hệ số góc của một đường thẳng đi qua gốc. (c) Tìm lực căng của sợi dây.
 :::
 
 ::: figure fig:chn-exr-spectrum {fig=m2-05-exr-spectrum width=0.75}

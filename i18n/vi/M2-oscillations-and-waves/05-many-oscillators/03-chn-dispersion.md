@@ -1,7 +1,7 @@
 ---
 title: Hệ thức tán sắc của một mạng
 source: content/M2-oscillations-and-waves/05-many-oscillators/03-chn-dispersion.md
-source_hash: "d2be22f5"
+source_hash: "5adc9b6d"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -57,10 +57,10 @@ Mười đai ốc \qty{10}{g} được buộc cách nhau \qty{10}{cm} trên mộ
 
 *Lời giải.* $\kappa = F_\mathrm{T}/a = \qty{200}{N/m}$ và $\omega_0 = \sqrt{\qty{200}{N/m}/\qty{0.010}{kg}} = \qty{141.4}{rad/s}$. Vậy $v = a\omega_0 = \qty{14.1}{m/s}$. Hai đầu cố định, và @eq:chn-omega-n với $N = 10$ cho
 $$ f_1 = \frac{\omega_0}{\pi}\sin\frac{\pi}{22} = \qty{6.41}{Hz}, \qquad f_{10} = \frac{\omega_0}{\pi}\sin\frac{10\pi}{22} = \qty{44.6}{Hz}. $$
-Một sợi dây trơn cùng khối lượng sẽ cho $f_1 = \qty{6.43}{Hz}$ và $f_{10} = 10f_1 = \qty{64.3}{Hz}$. Tần số cao nhất là $2\omega_0/(2\pi) = \qty{45.0}{Hz}$. Mode 10 thấp hơn nó \qty{1}{\%}.
+Một sợi dây trơn có cùng khối lượng trên một đơn vị chiều dài sẽ cho $f_1 = \qty{6.43}{Hz}$ và $f_{10} = 10f_1 = \qty{64.3}{Hz}$. Tần số cao nhất là $2\omega_0/(2\pi) = \qty{45.0}{Hz}$. Mode 10 thấp hơn nó \qty{1}{\%}.
 :::
 
-@fig:chn-long-wave đặt các tần số của sợi dây này cạnh các tần số của sợi dây trơn. Các mode thấp của hai sợi dây khớp nhau, còn các mode cao của chuỗi rơi xuống dưới đường thẳng của sợi dây trơn. Chương trình `chain` cho tỉ số $\omega_1/(\pi v/L)$ bằng 0,97450 với ba vật nặng, 0,99660 với mười và 0,99984 với năm mươi, nên một chuỗi có nhiều vật nặng hơn trên cùng chiều dài thì gần một sợi dây hơn.
+@fig:chn-long-wave đặt các tần số của sợi dây này cạnh các tần số của sợi dây trơn. Các mode thấp của hai sợi dây khớp nhau, còn các mode cao của chuỗi rơi xuống dưới đường thẳng của sợi dây trơn. Chương trình `chain` cho tỉ số $\omega_1/(\pi v/L)$ bằng 0,97450 với ba vật nặng, 0,99660 với mười và 0,99984 với năm mươi. Vậy một chuỗi có nhiều vật nặng hơn trên cùng chiều dài thì gần một sợi dây hơn.
 
 ::: figure fig:chn-long-wave {fig=m2-05-long-wave width=1 interactive=chn-dispersion-limit}
 (a) Các tần số $f_n$ của mười đai ốc trong @ex:chn-ten-nuts (chấm) và của một sợi dây trơn có cùng chiều dài, khối lượng trên một đơn vị chiều dài và lực căng (vòng tròn rỗng trên đường thẳng $nv/(2L)$). Đường nét đứt đánh dấu tần số cao nhất, \qty{45.0}{Hz}. (b) Tỉ số $\omega_1/(\pi v/L)$ theo $N$ từ chương trình `chain`, cho các chuỗi có cùng chiều dài: nó tăng dần về 1. Trên trang web, một thanh trượt tăng $N$ với chiều dài giữ cố định.
@@ -88,7 +88,7 @@ Tần số cắt đặt ra tần số cao nhất của âm thanh trong một ch�
 ::: example ex:chn-lattice (Tần số cao nhất của một tinh thể)
 Một mô hình của một hàng nguyên tử có $m = \qty{1.0e-25}{kg}$, khoảng 60 lần khối lượng của một nguyên tử hiđrô, và $\kappa = \qty{10}{N/m}$. Tìm tần số cắt của nó.
 
-*Ước lượng.* Một nguyên tử nhẹ trên một liên kết yếu chuyển động nhanh. Một nguyên tử trên một liên kết có $\sqrt{\kappa/m} = \sqrt{10^{26}}\,\mathrm{s^{-1}} = \qty{e13}{rad/s}$.
+*Ước lượng.* Một nguyên tử nhẹ trên một liên kết yếu chuyển động nhanh. Một nguyên tử trên một liên kết có $\sqrt{\kappa/m} = \sqrt{10^{26}}\,\mathrm{s^{-1}} = \qty{1e13}{rad/s}$.
 
 *Lời giải.* @eq:chn-cut-off cho $\omega_\mathrm{max} = 2\sqrt{\qty{10}{N/m}/\qty{1.0e-25}{kg}} = \qty{2.0e13}{rad/s}$, và $f_\mathrm{max} = \omega_\mathrm{max}/(2\pi) = \qty{3.2e12}{Hz}$, khoảng 3 terahertz. Ánh sáng hồng ngoại có tần số cỡ này. Không sóng âm nào trong tinh thể có thể nhanh hơn, và tập C1 Vật lí chất rắn đo các tần số cắt như vậy trong các tinh thể thật.
 :::
