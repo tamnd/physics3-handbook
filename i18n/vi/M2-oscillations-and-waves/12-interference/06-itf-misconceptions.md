@@ -1,17 +1,17 @@
 ---
 title: Quan niệm sai
 source: content/M2-oscillations-and-waves/12-interference/06-itf-misconceptions.md
-source_hash: "7cfc8f9b"
+source_hash: "64b7fc9b"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
 
-Mỗi khối dưới đây nêu một quan niệm sai thường gặp, giải thích vì sao nó có vẻ đúng, và đưa ra kiến thức vật lí thay thế nó.
+Mỗi khối dưới đây nêu một [quan niệm sai]{.idx key="quan niệm sai!về giao thoa"} thường gặp, giải thích vì sao nó có vẻ đúng, và đưa ra kiến thức vật lí thay thế nó.
 
 ::: misconception mis:itf-energy-destroyed (Tại một chỗ âm nhỏ, năng lượng bị phá huỷ)
 *Quan niệm.* Hai sóng gặp nhau tại một chỗ âm nhỏ và triệt tiêu nhau. Năng lượng của hai sóng tại chỗ đó mất đi, nên giao thoa phá huỷ năng lượng.
 
-*Vì sao nó có vẻ đúng.* Tại chỗ âm nhỏ, không khí không chuyển động, và không khí không chuyển động thì không có năng lượng âm. Tai nghe chống ồn cũng có vẻ xoá bỏ âm thanh.
+*Vì sao nó có vẻ đúng.* Tại chỗ âm nhỏ, không khí không chuyển động, và không khí không chuyển động thì không có năng lượng âm. [Tai nghe chống ồn]{.idx key="tai nghe chống ồn"} cũng có vẻ xoá bỏ âm thanh.
 
 *Vật lí.* Giao thoa chuyển năng lượng từ chỗ này sang chỗ khác, chứ không phá huỷ nó. Trên một đường âm to, cường độ là $4I_1$, gấp đôi tổng của hai nguồn, như @sec:itf-energy cho thấy. Trung bình của $4I_1\cos^2(\phi/2)$ trên một chu kì đầy đủ của $\phi$ là $2I_1$, nên trên một vùng có nhiều đường âm to và âm nhỏ, cường độ của hai nguồn cộng lại. @fig:itf-far-intensity cho thấy các đỉnh âm to nhận năng lượng của các hướng âm nhỏ. Khi hai nguồn gần nhau hơn khoảng một bước sóng, tổng theo mọi hướng có thể khác $2I_1$. Khi đó mỗi nguồn đẩy ngược lại áp suất của nguồn kia, và công suất mà các nguồn phát ra thay đổi, như @exr:itf-energy-sphere cho thấy. Năng lượng vẫn được bảo toàn, vì khi đó bộ khuếch đại cấp ra công suất nhiều hơn hoặc ít hơn. Tai nghe chống ồn chỉ tạo ra một chỗ âm nhỏ trong khoảng không gian nhỏ ở tai bạn, và không xoá âm thanh khỏi căn phòng.
 :::

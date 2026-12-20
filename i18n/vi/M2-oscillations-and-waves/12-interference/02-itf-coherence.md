@@ -1,7 +1,7 @@
 ---
 title: Tính kết hợp
 source: content/M2-oscillations-and-waves/12-interference/02-itf-coherence.md
-source_hash: "3db2f4aa"
+source_hash: "fc3439e0"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ Bây giờ cho hai nguồn phát hai tần số hơi khác nhau, $f_1$ và $f_2$
 
 $$ \phi(t) = k\Delta - 2\pi(f_2 - f_1)\,t, $$ {#eq:itf-two-tones}
 
-với $\varphi_1 = \varphi_2$ tại $t = 0$. Hai số sóng cũng khác nhau một chút. Với hai tần số âm gần nhau, sự khác nhau này nhỏ ở gần các nguồn, và ta bỏ qua nó. Hình ảnh giao thoa của @eq:itf-two-intensity vẫn có ở mỗi thời điểm, nhưng nó dịch chuyển. Một đường âm to có $\Delta = n\lambda + (f_2 - f_1)\lambda t$. Trong thời gian $1/|f_2 - f_1|$, mỗi đường âm to dịch tới chỗ của đường kế tiếp. Tại một điểm cố định, âm đi từ to sang nhỏ rồi trở lại $|f_2 - f_1|$ lần mỗi giây. Đó là hiện tượng phách của @eq:cpl-beats, giờ được thấy tại mỗi điểm của hình ảnh giao thoa. @sec:dsp-two-waves đã trình bày cùng tổng của hai tần số gần nhau dưới dạng một hình ảnh dịch chuyển dọc một đường thẳng.
+với $\varphi_1 = \varphi_2$ tại $t = 0$. Hai số sóng cũng khác nhau một chút. Với hai tần số âm gần nhau, sự khác nhau này nhỏ ở gần các nguồn, và ta bỏ qua nó. Hình ảnh giao thoa của @eq:itf-two-intensity vẫn có ở mỗi thời điểm, nhưng nó dịch chuyển. Một đường âm to có $\Delta = n\lambda + (f_2 - f_1)\lambda t$. Trong thời gian $1/|f_2 - f_1|$, mỗi đường âm to dịch tới chỗ của đường kế tiếp. Tại một điểm cố định, âm đi từ to sang nhỏ rồi trở lại $|f_2 - f_1|$ lần mỗi giây. Đó là hiện tượng [phách]{.idx key="phách!trong hình giao thoa"} của @eq:cpl-beats, giờ được thấy tại mỗi điểm của hình ảnh giao thoa. @sec:dsp-two-waves đã trình bày cùng tổng của hai tần số gần nhau dưới dạng một hình ảnh dịch chuyển dọc một đường thẳng.
 
 ::: example ex:itf-violins (Hai cây vĩ cầm không cho hình ảnh giao thoa ổn định)
 Hai người chơi vĩ cầm đứng cách nhau $\qty{2.0}{m}$ trong một hội trường lớn. Cả hai lên dây theo $\qty{440}{Hz}$, nhưng người thứ hai chơi $\qty{441}{Hz}$. Lấy $v = \qty{343}{m/s}$, và bỏ qua tiếng vọng của hội trường. Hãy mô tả hình ảnh giao thoa, và tìm cường độ trung bình mà một người nghe nghe được.
@@ -65,7 +65,7 @@ Khi đó giá trị trung bình của @eq:itf-two-general là
 $$ \langle I\rangle = I_1 + I_2. $$ {#eq:itf-incoherent}
 :::
 
-Hai nguồn có độ lệch pha thay đổi ngẫu nhiên theo cách này là hai nguồn không kết hợp. Với các nguồn không kết hợp, các cường độ cộng với nhau, tại mọi điểm. @fig:itf-incoherent cho thấy bốn hình ảnh giao thoa của hai loa trong @ex:itf-two-speakers, mỗi hình ứng với một độ lệch pha ngẫu nhiên của các nguồn, và giá trị trung bình của nhiều hình như vậy. Mỗi hình có các góc âm to và âm nhỏ riêng, nhưng giá trị trung bình thì phẳng.
+Hai nguồn có độ lệch pha thay đổi ngẫu nhiên theo cách này là hai nguồn [không kết hợp]{.idx key="nguồn!không kết hợp"}. Với các nguồn không kết hợp, các cường độ cộng với nhau, tại mọi điểm. @fig:itf-incoherent cho thấy bốn hình ảnh giao thoa của hai loa trong @ex:itf-two-speakers, mỗi hình ứng với một [độ lệch pha ngẫu nhiên]{.idx key="độ lệch pha!ngẫu nhiên"} của các nguồn, và giá trị trung bình của nhiều hình như vậy. Mỗi hình có các góc âm to và âm nhỏ riêng, nhưng giá trị trung bình thì phẳng.
 
 ::: figure fig:itf-incoherent {fig=m2-12-incoherent width=1}
 Các nguồn không kết hợp. (a) Bốn hình ảnh giao thoa, mỗi hình ứng với một độ lệch pha ngẫu nhiên của các nguồn: các điểm không dịch chuyển. (b) Giá trị trung bình của chúng trên nhiều pha: hãy so sánh mức của nó với đường $I/I_1 = 2$.
@@ -77,7 +77,7 @@ Các nguồn không kết hợp. (a) Bốn hình ảnh giao thoa, mỗi hình �
 
 Cách tạo hai nguồn kết hợp là lấy một nguồn và tách nó ra. Một điện thoại điều khiển hai loa qua một dây chia. Mỗi thay đổi về pha hay tần số của điện thoại tới cả hai loa cùng một lúc, nên $\varphi_1 - \varphi_2$ không đổi. Khi đó các đường âm nhỏ của @ex:itf-two-speakers đứng yên một chỗ. Hai điện thoại phát cùng một tệp âm thanh thì gần như kết hợp, nhưng không hoàn toàn. Mỗi điện thoại có đồng hồ riêng, và hai đồng hồ không bao giờ khớp nhau hoàn toàn. Hai tần số khác nhau một chút, và hình ảnh giao thoa trôi chậm qua căn phòng, như trong @sec:itf-two-tones. Một bài tập ở cuối chương đo sự trôi này.
 
-Thomas Young đã dùng cùng ý tưởng đó cho ánh sáng [@young1804]. Ông cho một chùm ánh sáng mặt trời hẹp đi vào một căn phòng tối và đặt một tấm bìa mỏng vào chùm sáng. Ánh sáng đi qua hai bên tấm bìa đến từ cùng một nguồn, nên hai phần đó kết hợp. Trong bóng của tấm bìa, Young thấy các dải sáng và tối. Khi ông chặn ánh sáng ở một bên tấm bìa, các dải biến mất. Các dạng sau này của thí nghiệm chiếu sáng hai khe hẹp, hay hai lỗ nhỏ gần nhau, từ cùng một nguồn. Với ánh sáng đỏ có $\lambda = \qty{633}{nm}$, hai khe cách nhau $\qty{0.50}{mm}$ và một màn ở xa $\qty{2.0}{m}$, @eq:itf-far-angles cho các dải cách nhau $\lambda L/d = \qty{2.5}{mm}$, trong đó $L$ là khoảng cách tới màn và các góc nhỏ. Ánh sáng của hai ngọn đèn riêng rẽ không cho dải nào, vì lí do của @sec:itf-random-phases. Tập E3 Quang học trình bày thí nghiệm của Young và tính kết hợp của ánh sáng.
+[Thomas Young]{.idx key="Young, Thomas"} đã dùng cùng ý tưởng đó cho ánh sáng [@young1804]. Ông cho một chùm ánh sáng mặt trời hẹp đi vào một căn phòng tối và đặt một tấm bìa mỏng vào chùm sáng. Ánh sáng đi qua hai bên tấm bìa đến từ cùng một nguồn, nên hai phần đó kết hợp. Trong bóng của tấm bìa, Young thấy các dải sáng và tối. Khi ông chặn ánh sáng ở một bên tấm bìa, các dải biến mất. Các dạng sau này của thí nghiệm chiếu sáng hai khe hẹp, hay hai lỗ nhỏ gần nhau, từ cùng một nguồn. Với ánh sáng đỏ có $\lambda = \qty{633}{nm}$, hai khe cách nhau $\qty{0.50}{mm}$ và một màn ở xa $\qty{2.0}{m}$, @eq:itf-far-angles cho các dải cách nhau $\lambda L/d = \qty{2.5}{mm}$, trong đó $L$ là khoảng cách tới màn và các góc nhỏ. Ánh sáng của hai ngọn đèn riêng rẽ không cho dải nào, vì lí do của @sec:itf-random-phases. Tập E3 Quang học trình bày thí nghiệm của Young và tính kết hợp của ánh sáng.
 
 ::: check chk:itf-coherence
 1. Một bộ khuếch đại điều khiển hai loa, và hai dây của một loa bị đấu ngược. Ở xa trên đường trung trực, âm to hay nhỏ?

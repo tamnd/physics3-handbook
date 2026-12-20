@@ -1,7 +1,7 @@
 ---
 title: Các mode chuẩn
 source: content/M2-oscillations-and-waves/04-coupled-oscillators/02-cpl-normal-modes.md
-source_hash: "fbc3a76b"
+source_hash: "2ae6823e"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ $$ x_1 = -x_2 = A\cos(\omega_2 t - \varphi_2), \qquad \omega_2 = \sqrt{\frac{k +
 Cùng kết quả này suy ra từ @eq:cpl-equations. Thay $x_2 = -x_1$ vào phương trình thứ nhất: $m\ddot x_1 = -kx_1 - 2k_\mathrm{c}x_1$. Phương trình thứ hai khi đó cho cùng kết quả với dấu ngược lại. Mode 2 có tần số cao hơn, vì lò xo liên kết làm tăng lực hồi phục tác dụng lên mỗi vật. @fig:cpl-mode-arrows vẽ hai mode.
 
 ::: definition def:cpl-normal-mode (Mode chuẩn)
-Một **mode chuẩn** của một hệ dao động tử liên kết là một chuyển động trong đó mọi phần dao động với cùng một tần số góc và cùng một pha ban đầu, sai khác nhau tối đa một dấu. Tỉ số của các độ dời không đổi trong suốt chuyển động. Tần số góc $\omega_n$ của mode $n$ là tần số chuẩn của mode đó.
+Một **mode chuẩn** của một hệ dao động tử liên kết là một chuyển động trong đó mọi phần dao động với cùng một tần số góc và cùng một pha ban đầu, sai khác nhau tối đa một dấu. Tỉ số của các độ dời không đổi trong suốt chuyển động. Tần số góc $\omega_n$ của mode $n$ là [tần số chuẩn]{.idx} của mode đó.
 :::
 
 ::: figure fig:cpl-mode-arrows {fig=m2-04-mode-arrows width=1}
@@ -79,13 +79,13 @@ Cả hai vật bắt đầu ở trạng thái đứng yên. Điều kiện đầ
 
 ## Mặt phẳng của hai độ dời
 
-Một chuyển động của hai vật là một đường đi của điểm $(x_1, x_2)$ trong một mặt phẳng, không gian cấu hình của hệ. Trong mặt phẳng này, mode 1 làm điểm chuyển động trên đường thẳng $x_2 = x_1$, và mode 2 làm nó chuyển động trên đường thẳng $x_2 = -x_1$. Hai đường thẳng này là các trục của các tọa độ chuẩn. Chúng là các trục $x_1$ và $x_2$ quay đi $45^\circ$ (@fig:cpl-normal-axes). Khoảng cách của điểm dọc theo trục của mode 1 là $(x_1 + x_2)/\sqrt2 = q_1/\sqrt2$. Vậy các tọa độ chuẩn là các tọa độ dọc theo các trục đã quay, nhân với $\sqrt2$.
+Một chuyển động của hai vật là một đường đi của điểm $(x_1, x_2)$ trong một mặt phẳng, [không gian cấu hình]{.idx} của hệ. Trong mặt phẳng này, mode 1 làm điểm chuyển động trên đường thẳng $x_2 = x_1$, và mode 2 làm nó chuyển động trên đường thẳng $x_2 = -x_1$. Hai đường thẳng này là các trục của các tọa độ chuẩn. Chúng là các trục $x_1$ và $x_2$ quay đi $45^\circ$ (@fig:cpl-normal-axes). Khoảng cách của điểm dọc theo trục của mode 1 là $(x_1 + x_2)/\sqrt2 = q_1/\sqrt2$. Vậy các tọa độ chuẩn là các tọa độ dọc theo các trục đã quay, nhân với $\sqrt2$.
 
 ::: figure fig:cpl-normal-axes {fig=m2-04-normal-axes width=0.8}
 Mặt phẳng của các độ dời $x_1$ và $x_2$. Các trục của các tọa độ chuẩn là hai đường chéo. Một điểm $P$ có tọa độ $(x_1, x_2)$ trên các trục ban đầu, và $(q_1/\sqrt2, q_2/\sqrt2)$ trên các trục đã quay.
 :::
 
-@fig:cpl-config-space vẽ đường đi của điểm với điều kiện đầu của ví dụ vừa rồi. Điểm chuyển động trên một đường cong lấp đầy một hình vuông có các cạnh dọc theo các đường chéo. Dọc theo trục của mode 1, nó dao động với $\omega_1$, và dọc theo trục của mode 2, với $\omega_2$. Đường cong là một hình Lissajous. Nó không bao giờ khép kín, trừ khi $\omega_2/\omega_1$ là tỉ số của hai số nguyên.
+@fig:cpl-config-space vẽ đường đi của điểm với điều kiện đầu của ví dụ vừa rồi. Điểm chuyển động trên một đường cong lấp đầy một hình vuông có các cạnh dọc theo các đường chéo. Dọc theo trục của mode 1, nó dao động với $\omega_1$, và dọc theo trục của mode 2, với $\omega_2$. Đường cong là một [hình Lissajous]{.idx}. Nó không bao giờ khép kín, trừ khi $\omega_2/\omega_1$ là tỉ số của hai số nguyên.
 
 ::: figure fig:cpl-config-space {fig=m2-04-config-space width=1 interactive=cpl-config-space}
 Đường đi của điểm $(x_1, x_2)$ đối với hai vật của @ex:cpl-modes, khi vật 1 bắt đầu ở \qty{2}{cm} và vật 2 ở vị trí không, cả hai đứng yên. (a) \qty{1.7}{s} đầu tiên: điểm rời trục $x_1$ và quay dần về phía trục $x_2$. (b) \qty{20}{s} đầu tiên: đường đi lấp đầy hình vuông $|q_1| \le \qty{2}{cm}$, $|q_2| \le \qty{2}{cm}$, có các đỉnh nằm trên các trục.

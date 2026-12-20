@@ -1,16 +1,16 @@
 ---
 title: Dao động tử tắt dần
 source: content/M2-oscillations-and-waves/02-damping/02-dmp-equation.md
-source_hash: "2f6663e6"
+source_hash: "dfbdba41"
 translator: agent
 reviewed_by: ""
 ---
 
-Bây giờ ta thêm lực cản bậc nhất của @eq:dmp-linear-drag vào vật gắn lò xo và giải phương trình chuyển động mới. Phương pháp này, thử một hàm mũ có số mũ phức, dùng được cho mọi phương trình tuyến tính của tập này.
+Bây giờ ta thêm lực cản bậc nhất của @eq:dmp-linear-drag vào vật gắn lò xo và giải phương trình chuyển động mới. Phương pháp này, [thử một hàm mũ]{.idx key="nghiệm thử dạng hàm mũ"} có số mũ phức, dùng được cho mọi phương trình tuyến tính của tập này.
 
 ## Phương trình chuyển động
 
-@fig:dmp-dashpot-fbd cho thấy mô hình. Một khối khối lượng $m$ trượt trên mặt bàn không ma sát. Một lò xo độ cứng $k$ kéo nó về vị trí cân bằng, và một bộ giảm chấn, tức là một pít-tông trong một xi lanh dầu, cho lực cản $-b\dot{x}$. Khi khối ở bên phải vị trí cân bằng và đang chuyển động sang phải, cả hai lực đều hướng sang trái.
+@fig:dmp-dashpot-fbd cho thấy mô hình. Một khối khối lượng $m$ trượt trên mặt bàn không ma sát. Một lò xo độ cứng $k$ kéo nó về vị trí cân bằng, và một [bộ giảm chấn]{.idx}, tức là một pít-tông trong một xi lanh dầu, cho lực cản $-b\dot{x}$. Khi khối ở bên phải vị trí cân bằng và đang chuyển động sang phải, cả hai lực đều hướng sang trái.
 
 ::: figure fig:dmp-dashpot-fbd {fig=m2-02-dashpot-fbd width=1}
 (a) Một khối khối lượng $m$ nối với tường bằng một lò xo $k$ và một bộ giảm chấn $b$ đặt cạnh nhau; $x$ là độ dời của nó khỏi vị trí cân bằng. (b) Giản đồ lực của nó dọc theo mặt bàn, khi $x > 0$ và $v > 0$: lực lò xo $-kx$ và lực cản $-bv$. Trọng lực và phản lực pháp tuyến triệt tiêu nhau.
@@ -37,7 +37,7 @@ Thử $x = Ce^{st}$ trong @eq:dmp-standard, với $C$ là một độ dài khôn
 $$ (s^2 + \gamma s + \omega_0^2)\,Ce^{st} = 0 . $$
 Hàm mũ không bao giờ bằng không, nên với $C \ne 0$ hàm $Ce^{st}$ là nghiệm đúng khi
 $$ s^2 + \gamma s + \omega_0^2 = 0 . $$ {#eq:dmp-characteristic}
-Đây là phương trình đặc trưng của dao động tử. Các nghiệm của nó là
+Đây là [phương trình đặc trưng]{.idx} của dao động tử. Các nghiệm của nó là
 $$ s_\pm = -\frac{\gamma}{2} \pm \sqrt{\frac{\gamma^2}{4} - \omega_0^2} . $$ {#eq:dmp-roots}
 Khi hai nghiệm khác nhau, mọi nghiệm của phương trình chuyển động là $x = C_+e^{s_+t} + C_-e^{s_-t}$, với $C_\pm$ được xác định bởi $x(0)$ và $\dot{x}(0)$.
 :::

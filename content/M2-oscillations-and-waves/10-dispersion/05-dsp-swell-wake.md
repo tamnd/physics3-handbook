@@ -2,7 +2,7 @@
 title: Swell and wakes
 ---
 
-A storm far out at sea makes waves of many periods at once. Days later, long smooth waves reach a coast where the wind is calm. This is [swell]{.idx}. Surfers know that the first swell from a far storm has the longest period, and that the period gets shorter over the next days. A boat on a calm lake leaves a wake of a fixed shape, and the wake of a duck has the same angle as the wake of a ship. Both facts come from one property of deep water: the energy of the waves moves at half the speed of the crests. This section uses the deep-water relation $\omega^2 = gk$ of @sec:dsp-water. That section states the relation and does not derive it; Volume M5 (Fluid Mechanics) derives it from the flow of the water.
+A [storm]{.idx key="storm!swell from"} far out at sea makes waves of many periods at once. Days later, long smooth waves reach a coast where the wind is calm. This is [swell]{.idx}. Surfers know that the first swell from a far storm has the longest period, and that the period gets shorter over the next days. A boat on a calm lake leaves a wake of a fixed shape, and the wake of a duck has the same angle as the wake of a ship. Both facts come from one property of deep water: the energy of the waves moves at half the speed of the crests. This section uses the deep-water relation $\omega^2 = gk$ of @sec:dsp-water. That section states the relation and does not derive it; Volume M5 (Fluid Mechanics) derives it from the flow of the water.
 
 ## The group velocity of deep-water waves {#sec:dsp-swell-speed}
 
@@ -54,11 +54,11 @@ The frequency at the buoy rises on a straight line in time, with the slope $\dot
 
 For $D = \qty{3000}{km}$ the slope is $g/(4\pi D) = \qty{2.60e-7}{Hz/s}$, or $\qty{0.0225}{Hz}$ per day. A storm twice as far gives half the slope. The buoy needs no weather map. It only needs a clock and a spectrum.
 
-In 1963, Munk, Miller, Snodgrass and Barber used this rule [@munk1963]. They recorded the swell at San Clemente Island, off southern California, with a frequency resolution good enough to see the straight ridges. From the slopes and from the directions of the waves they traced the summer swell of California to winter storms of the Southern Hemisphere. Some of the storms were in the Indian Ocean, on the far side of the Earth.
+In 1963, [Munk]{.idx key="Munk, Walter H."}, [Miller]{.idx key="Miller, Gaylord R."}, [Snodgrass]{.idx key="Snodgrass, Frank E."} and [Barber]{.idx key="Barber, Norman F."} used this rule [@munk1963]. They recorded the swell at [San Clemente Island]{.idx}, off southern California, with a frequency resolution good enough to see the straight ridges. From the slopes and from the directions of the waves they traced the summer swell of California to winter storms of the Southern Hemisphere. Some of the storms were in the Indian Ocean, on the far side of the Earth.
 
 ## Swell at a real buoy {#sec:dsp-swell-buoy}
 
-The buoy 46086 of the US National Data Buoy Center floats in the San Clemente Basin, about $\qty{50}{km}$ from the island where Munk worked, over water $\qty{1862}{m}$ deep [@ndbc2026]. Every 30 minutes it measures the spectral density of the waves, the energy of the waves per unit frequency, in 47 frequency bands. The data set `data/M2/ndbc-spectra` of this book keeps five days of these spectra, from 26 to 30 November 2024, and the mean direction from which the swell comes. @fig:dsp-buoy-spectrogram shows the spectra as a map of time and frequency.
+The buoy 46086 of the US [National Data Buoy Center]{.idx} floats in the San Clemente Basin, about $\qty{50}{km}$ from the island where Munk worked, over water $\qty{1862}{m}$ deep [@ndbc2026]. Every 30 minutes it measures the [spectral density]{.idx} of the waves, the energy of the waves per unit frequency, in 47 frequency bands. The data set `data/M2/ndbc-spectra` of this book keeps five days of these spectra, from 26 to 30 November 2024, and the mean direction from which the swell comes. @fig:dsp-buoy-spectrogram shows the spectra as a map of time and frequency.
 
 ::: figure fig:dsp-buoy-spectrogram {fig=m2-10-buoy-spectrogram width=0.95}
 Measured wave spectra at buoy 46086, San Clemente Basin, California, from 26 November 2024, 00:00 UTC ($t = 0$) to the end of 30 November [@ndbc2026]. Each cell is the mean spectral density over one hour in one frequency band of the buoy; the darker the cell, the more energy. A ridge of swell appears near $\qty{0.05}{Hz}$ on 27 November and rises on a slant to about $\qty{0.07}{Hz}$. The dashed line is the fit of the ridge, and the dotted lines show the spread of the fit when the time window changes.
@@ -71,7 +71,7 @@ Fit a straight line to the ridge of @fig:dsp-buoy-fit from $t = \qty{36}{h}$ to 
 
 *Estimate.* The ridge climbs from about $\qty{0.052}{Hz}$ at $t = \qty{36}{h}$ to about $\qty{0.070}{Hz}$ at $t = \qty{102}{h}$: $\qty{0.018}{Hz}$ in 2.75 days, about $\qty{0.0065}{Hz}$ per day. That is $0.0065/0.0225 \approx 0.29$ of the slope for $\qty{3000}{km}$, so the storm is about $3000/0.29 \approx 10000$ km away.
 
-*Solution.* The least squares fit to the 132 points gives the slope $\dot{f} = \qty{7.81e-8}{Hz/s}$: the frequency rises by $\qty{0.0067}{Hz}$ each day. By @eq:dsp-swell-ridge,
+*Solution.* The [least squares]{.idx key="least squares fit"} fit to the 132 points gives the slope $\dot{f} = \qty{7.81e-8}{Hz/s}$: the frequency rises by $\qty{0.0067}{Hz}$ each day. By @eq:dsp-swell-ridge,
 $$ D = \frac{g}{4\pi \dot{f}} = \frac{\const{g}}{4\pi \times \qty{7.81e-8}{Hz/s}} = \qty{1.00e7}{m}. $$
 The scatter of the points about the line gives a standard uncertainty of only $\qty{200}{km}$. But the points are not independent, and the result depends on where the window starts and ends. With the start from $\qty{30}{h}$ to $\qty{42}{h}$ and the end from $\qty{90}{h}$ to $\qty{108}{h}$, the 20 fits give $D$ from $\qty{9200}{km}$ to $\qty{10600}{km}$. The line crosses $f = 0$ at $t_0 = \qty{-149}{h}$, and the 20 fits put $t_0$ between $\qty{-163}{h}$ and $\qty{-133}{h}$.
 
@@ -90,7 +90,7 @@ The model has limits. A real storm covers hundreds of kilometres and blows for a
 
 ## The Kelvin wake {#sec:dsp-kelvin}
 
-A boat moves at the steady speed $U$ over deep water. Seen from the boat, the wake does not change: it is a fixed pattern that travels with the boat. @fig:dsp-kelvin-wake shows it. This is the [Kelvin wake]{.idx}, after William Thomson, Lord Kelvin, who found its shape in 1887 [@kelvin1887].
+A boat moves at the steady speed $U$ over deep water. Seen from the boat, the wake does not change: it is a fixed pattern that travels with the boat. @fig:dsp-kelvin-wake shows it. This is the [Kelvin wake]{.idx}, after [William Thomson]{.idx key="Thomson, William"}, Lord Kelvin, who found its shape in 1887 [@kelvin1887].
 
 For a wave to keep its place in the pattern, its crests must keep pace with the boat. Take a plane wave whose crests move at the angle $\theta$ to the track of the boat. The boat moves along the track at $U$, and the part of its velocity at right angles to the crests is $U\cos\theta$. So the crests keep pace if
 $$ v_\mathrm{p} = U\cos\theta. $$ {#eq:dsp-kelvin-pace}
@@ -108,7 +108,7 @@ Let the boat be at the point $O$ at the time $0$ and at $B$ at the time $t$, so 
 <!-- phb:allow U002 O, B, P and E are points, and OB is a segment -->
 *Step 2: where the energy is.* The energy moves at $v_\mathrm{g} = v_\mathrm{p}/2$, so it is only at the point $E$ half way from $O$ to $P$, with $OE = \tfrac12 Ut\cos\theta$. As $\theta$ changes, $E$ moves on the circle with the diameter from $O$ to the mid-point of $OB$: a circle of radius $Ut/4$ whose centre is $3Ut/4$ behind $B$.
 
-*Step 3: the edge of the wake.* Waves made at all earlier points behave in the same way, with all circles in proportion to the distance back from $B$. So the energy fills the cone from $B$ that touches all the small circles. Its half-angle $\theta_\mathrm{K}$ has
+*Step 3: the edge of the wake.* Waves made at all earlier points behave in the same way, with all circles in proportion to the distance back from $B$. So the energy fills the cone from $B$ that touches all the small circles. Its [half-angle]{.idx key="Kelvin wake!half-angle"} $\theta_\mathrm{K}$ has
 $$ \sin\theta_\mathrm{K} = \frac{Ut/4}{3Ut/4} = \frac{1}{3}, \qquad \theta_\mathrm{K} = \arcsin\frac{1}{3} = 19.47^\circ. $$ {#eq:dsp-kelvin-angle}
 :::
 
@@ -127,7 +127,7 @@ Note well: $19.47^\circ$ is the *half-angle*, between the track and one edge. Th
 The crests of the Kelvin wake on deep water, computed by stationary phase and drawn at one scale. Left: a boat at $\qty{5}{m/s}$; the crests across the track are $\qty{16}{m}$ apart. Right: at $\qty{10}{m/s}$ they are $\qty{64}{m}$ apart, and the whole pattern is four times larger. The half-angle is $19.47^\circ$ in both, a full angle of about $39^\circ$.
 :::
 
-Two cases break the rule. In shallow water the relation of @sec:dsp-water is less dispersive, and the angle changes when $U$ comes near $\sqrt{gh}$. For fast boats, Rabaud and Moisy measured the wakes on airborne images [@rabaud2013]. When $U$ is more than about half of $\sqrt{gL}$, with $L$ the length of the hull, the brightest crests lie in a wedge narrower than the Kelvin wedge, with an angle that falls roughly as $1/U$. A hull of length $L$ makes only weak waves much longer than $L$, and at high speed these long waves are the ones that make the edge of the Kelvin wedge.
+Two cases break the rule. In shallow water the relation of @sec:dsp-water is less dispersive, and the angle changes when $U$ comes near $\sqrt{gh}$. For fast boats, [Rabaud]{.idx key="Rabaud, Marc"} and [Moisy]{.idx key="Moisy, Frédéric"} measured the wakes on airborne images [@rabaud2013]. When $U$ is more than about half of $\sqrt{gL}$, with $L$ the length of the hull, the brightest crests lie in a wedge narrower than the Kelvin wedge, with an angle that falls roughly as $1/U$. A hull of length $L$ makes only weak waves much longer than $L$, and at high speed these long waves are the ones that make the edge of the Kelvin wedge.
 
 ::: check chk:dsp-swell-wake
 1. A storm far away makes waves of $\qty{12}{s}$ and of $\qty{18}{s}$. Which arrive first at a coast, and why?

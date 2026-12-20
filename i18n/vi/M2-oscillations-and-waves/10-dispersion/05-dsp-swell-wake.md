@@ -1,12 +1,12 @@
 ---
 title: Sóng lừng và vệt sóng sau tàu
 source: content/M2-oscillations-and-waves/10-dispersion/05-dsp-swell-wake.md
-source_hash: "d30621a7"
+source_hash: "993b6c21"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
 
-Một cơn bão ở xa ngoài khơi tạo ra cùng lúc sóng của rất nhiều chu kì. Vài ngày sau, những con sóng dài và êm tràn tới một bờ biển nơi trời lặng gió. Đó là [sóng lừng]{.idx}. Người lướt sóng biết rằng đợt sóng lừng đầu tiên từ một cơn bão xa có chu kì dài nhất, và chu kì ngắn dần trong mấy ngày tiếp theo. Một chiếc thuyền trên mặt hồ lặng để lại phía sau một vệt sóng có hình dạng cố định, và vệt sóng sau một con vịt có cùng góc với vệt sóng sau một con tàu. Cả hai điều đó đều đến từ một tính chất của nước sâu: năng lượng của sóng chạy với tốc độ bằng một nửa tốc độ của đỉnh sóng. Mục này dùng hệ thức của nước sâu $\omega^2 = gk$ ở @sec:dsp-water. Mục đó chỉ phát biểu hệ thức chứ không chứng minh; tập M5 (Cơ học chất lưu) sẽ suy ra nó từ chuyển động của nước.
+Một [cơn bão]{.idx key="bão!sóng lừng từ"} ở xa ngoài khơi tạo ra cùng lúc sóng của rất nhiều chu kì. Vài ngày sau, những con sóng dài và êm tràn tới một bờ biển nơi trời lặng gió. Đó là [sóng lừng]{.idx}. Người lướt sóng biết rằng đợt sóng lừng đầu tiên từ một cơn bão xa có chu kì dài nhất, và chu kì ngắn dần trong mấy ngày tiếp theo. Một chiếc thuyền trên mặt hồ lặng để lại phía sau một vệt sóng có hình dạng cố định, và vệt sóng sau một con vịt có cùng góc với vệt sóng sau một con tàu. Cả hai điều đó đều đến từ một tính chất của nước sâu: năng lượng của sóng chạy với tốc độ bằng một nửa tốc độ của đỉnh sóng. Mục này dùng hệ thức của nước sâu $\omega^2 = gk$ ở @sec:dsp-water. Mục đó chỉ phát biểu hệ thức chứ không chứng minh; tập M5 (Cơ học chất lưu) sẽ suy ra nó từ chuyển động của nước.
 
 ## Vận tốc nhóm của sóng nước sâu {#sec:dsp-swell-speed}
 
@@ -58,11 +58,11 @@ Tần số tại phao tăng theo một đường thẳng theo thời gian, với
 
 Với $D = \qty{3000}{km}$, độ dốc là $g/(4\pi D) = \qty{2.60e-7}{Hz/s}$, tức $\qty{0.0225}{Hz}$ mỗi ngày. Một cơn bão xa gấp đôi cho độ dốc bằng một nửa. Phao không cần bản đồ thời tiết. Nó chỉ cần một chiếc đồng hồ và một phổ sóng.
 
-Năm 1963, Munk, Miller, Snodgrass và Barber đã dùng đúng quy tắc này [@munk1963]. Họ ghi sóng lừng tại đảo San Clemente, ngoài khơi miền nam California, với độ phân giải tần số đủ tốt để thấy các đường gờ thẳng. Từ độ dốc và từ hướng của sóng, họ lần ra rằng sóng lừng mùa hè ở California đến từ các cơn bão mùa đông ở Nam Bán Cầu. Một số cơn bão nằm ở Ấn Độ Dương, phía bên kia Trái Đất.
+Năm 1963, [Munk]{.idx key="Munk, Walter H."}, [Miller]{.idx key="Miller, Gaylord R."}, [Snodgrass]{.idx key="Snodgrass, Frank E."} và [Barber]{.idx key="Barber, Norman F."} đã dùng đúng quy tắc này [@munk1963]. Họ ghi sóng lừng tại [đảo San Clemente]{.idx}, ngoài khơi miền nam California, với độ phân giải tần số đủ tốt để thấy các đường gờ thẳng. Từ độ dốc và từ hướng của sóng, họ lần ra rằng sóng lừng mùa hè ở California đến từ các cơn bão mùa đông ở Nam Bán Cầu. Một số cơn bão nằm ở Ấn Độ Dương, phía bên kia Trái Đất.
 
 ## Sóng lừng tại một phao thật {#sec:dsp-swell-buoy}
 
-Phao 46086 của Trung tâm Dữ liệu Phao Quốc gia Hoa Kỳ (NDBC) nổi trên lòng chảo San Clemente, cách hòn đảo nơi Munk làm việc khoảng $\qty{50}{km}$, ở chỗ nước sâu $\qty{1862}{m}$ [@ndbc2026]. Cứ 30 phút, nó đo mật độ phổ của sóng, tức năng lượng sóng trên một đơn vị tần số, trong 47 dải tần số. Bộ dữ liệu `data/M2/ndbc-spectra` của cuốn sách này giữ năm ngày phổ sóng như vậy, từ ngày 26 đến ngày 30 tháng 11 năm 2024, cùng với hướng trung bình mà sóng lừng đi tới. @fig:dsp-buoy-spectrogram vẽ các phổ thành một bản đồ thời gian và tần số.
+Phao 46086 của [Trung tâm Dữ liệu Phao Quốc gia Hoa Kỳ]{.idx} (NDBC) nổi trên lòng chảo San Clemente, cách hòn đảo nơi Munk làm việc khoảng $\qty{50}{km}$, ở chỗ nước sâu $\qty{1862}{m}$ [@ndbc2026]. Cứ 30 phút, nó đo [mật độ phổ]{.idx} của sóng, tức năng lượng sóng trên một đơn vị tần số, trong 47 dải tần số. Bộ dữ liệu `data/M2/ndbc-spectra` của cuốn sách này giữ năm ngày phổ sóng như vậy, từ ngày 26 đến ngày 30 tháng 11 năm 2024, cùng với hướng trung bình mà sóng lừng đi tới. @fig:dsp-buoy-spectrogram vẽ các phổ thành một bản đồ thời gian và tần số.
 
 ::: figure fig:dsp-buoy-spectrogram {fig=m2-10-buoy-spectrogram width=0.95}
 Phổ sóng đo được tại phao 46086, lòng chảo San Clemente, California, từ 00:00 UTC ngày 26 tháng 11 năm 2024 ($t = 0$) đến hết ngày 30 tháng 11 [@ndbc2026]. Mỗi ô là mật độ phổ trung bình trong một giờ ở một dải tần số của phao; ô càng đậm thì năng lượng càng lớn. Một đường gờ sóng lừng xuất hiện gần $\qty{0.05}{Hz}$ vào ngày 27 tháng 11 rồi leo xiên lên tới khoảng $\qty{0.07}{Hz}$. Đường nét đứt là đường khớp của đường gờ, còn các đường chấm chấm cho thấy độ phân tán của phép khớp khi cửa sổ thời gian thay đổi.
@@ -75,7 +75,7 @@ Hãy khớp một đường thẳng với đường gờ trên @fig:dsp-buoy-fit
 
 *Ước lượng.* Đường gờ leo từ khoảng $\qty{0.052}{Hz}$ tại $t = \qty{36}{h}$ lên khoảng $\qty{0.070}{Hz}$ tại $t = \qty{102}{h}$: tăng $\qty{0.018}{Hz}$ trong 2,75 ngày, khoảng $\qty{0.0065}{Hz}$ mỗi ngày. Con số đó bằng $0{,}0065/0{,}0225 \approx 0{,}29$ độ dốc ứng với $\qty{3000}{km}$, nên cơn bão ở xa khoảng $3000/0{,}29 \approx 10000$ km.
 
-*Lời giải.* Phép khớp bình phương tối thiểu với 132 điểm cho độ dốc $\dot{f} = \qty{7.81e-8}{Hz/s}$: tần số tăng $\qty{0.0067}{Hz}$ mỗi ngày. Theo @eq:dsp-swell-ridge,
+*Lời giải.* Phép khớp [bình phương tối thiểu]{.idx key="khớp bình phương tối thiểu"} với 132 điểm cho độ dốc $\dot{f} = \qty{7.81e-8}{Hz/s}$: tần số tăng $\qty{0.0067}{Hz}$ mỗi ngày. Theo @eq:dsp-swell-ridge,
 $$ D = \frac{g}{4\pi \dot{f}} = \frac{\const{g}}{4\pi \times \qty{7.81e-8}{Hz/s}} = \qty{1.00e7}{m}. $$
 Độ tản mát của các điểm quanh đường thẳng cho độ bất định chuẩn chỉ $\qty{200}{km}$. Nhưng các điểm không độc lập với nhau, và kết quả phụ thuộc vào chỗ cửa sổ bắt đầu và kết thúc. Khi cho điểm đầu chạy từ $\qty{30}{h}$ đến $\qty{42}{h}$ và điểm cuối chạy từ $\qty{90}{h}$ đến $\qty{108}{h}$, 20 phép khớp cho $D$ từ $\qty{9200}{km}$ đến $\qty{10600}{km}$. Đường thẳng cắt $f = 0$ tại $t_0 = \qty{-149}{h}$, và 20 phép khớp đặt $t_0$ trong khoảng từ $\qty{-163}{h}$ đến $\qty{-133}{h}$.
 
@@ -94,7 +94,7 @@ Mô hình này có giới hạn. Một cơn bão thật trải rộng hàng tră
 
 ## Vệt sóng Kelvin {#sec:dsp-kelvin}
 
-Một chiếc thuyền chạy với tốc độ không đổi $U$ trên nước sâu. Nhìn từ thuyền, vệt sóng không thay đổi: nó là một hình cố định đi theo thuyền. @fig:dsp-kelvin-wake vẽ hình đó. Đây là [vệt sóng Kelvin]{.idx}, mang tên William Thomson, tức Lord Kelvin, người đã tìm ra hình dạng của nó năm 1887 [@kelvin1887].
+Một chiếc thuyền chạy với tốc độ không đổi $U$ trên nước sâu. Nhìn từ thuyền, vệt sóng không thay đổi: nó là một hình cố định đi theo thuyền. @fig:dsp-kelvin-wake vẽ hình đó. Đây là [vệt sóng Kelvin]{.idx}, mang tên [William Thomson]{.idx key="Thomson, William"}, tức Lord Kelvin, người đã tìm ra hình dạng của nó năm 1887 [@kelvin1887].
 
 Để một sóng giữ được chỗ của nó trong hình, đỉnh sóng phải theo kịp thuyền. Xét một sóng phẳng có đỉnh chuyển động theo góc $\theta$ so với đường đi của thuyền. Thuyền đi dọc đường đi với tốc độ $U$, và thành phần vận tốc của nó vuông góc với đỉnh sóng là $U\cos\theta$. Vậy đỉnh sóng theo kịp thuyền nếu
 $$ v_\mathrm{p} = U\cos\theta. $$ {#eq:dsp-kelvin-pace}
@@ -112,7 +112,7 @@ Giả sử thuyền ở điểm $O$ tại thời điểm $0$ và ở $B$ tại t
 <!-- phb:allow U002 O, B, P and E are points, and OB is a segment -->
 *Bước 2: năng lượng ở đâu.* Năng lượng chạy với $v_\mathrm{g} = v_\mathrm{p}/2$, nên nó mới chỉ tới điểm $E$ ở giữa $O$ và $P$, với $OE = \tfrac12 Ut\cos\theta$. Khi $\theta$ thay đổi, $E$ chạy trên đường tròn có đường kính từ $O$ tới trung điểm của $OB$: một đường tròn bán kính $Ut/4$ có tâm ở sau $B$ một khoảng $3Ut/4$.
 
-*Bước 3: mép của vệt sóng.* Sóng phát ra tại mọi điểm trước đó cũng xử sự như vậy, với mọi đường tròn tỉ lệ với khoảng cách tính ngược từ $B$. Vậy năng lượng lấp đầy hình nón đỉnh $B$ tiếp xúc với tất cả các đường tròn nhỏ. Nửa góc $\theta_\mathrm{K}$ của nó thoả mãn
+*Bước 3: mép của vệt sóng.* Sóng phát ra tại mọi điểm trước đó cũng xử sự như vậy, với mọi đường tròn tỉ lệ với khoảng cách tính ngược từ $B$. Vậy năng lượng lấp đầy hình nón đỉnh $B$ tiếp xúc với tất cả các đường tròn nhỏ. [Nửa góc]{.idx key="vệt sóng Kelvin!nửa góc"} $\theta_\mathrm{K}$ của nó thoả mãn
 $$ \sin\theta_\mathrm{K} = \frac{Ut/4}{3Ut/4} = \frac{1}{3}, \qquad \theta_\mathrm{K} = \arcsin\frac{1}{3} = 19.47^\circ. $$ {#eq:dsp-kelvin-angle}
 :::
 
@@ -131,7 +131,7 @@ Cần ghi nhớ: $19{,}47^\circ$ là *nửa góc*, giữa đường đi và mộ
 Các đỉnh sóng của vệt sóng Kelvin trên nước sâu, tính bằng phương pháp pha dừng và vẽ cùng một tỉ lệ. Trái: thuyền chạy $\qty{5}{m/s}$; các đỉnh sóng ngang đường đi cách nhau $\qty{16}{m}$. Phải: ở $\qty{10}{m/s}$ chúng cách nhau $\qty{64}{m}$, và cả hình sóng lớn gấp bốn lần. Nửa góc là $19{,}47^\circ$ trong cả hai hình, tức góc toàn phần khoảng $39^\circ$.
 :::
 
-Có hai trường hợp quy tắc này không còn đúng. Ở nước nông, hệ thức của @sec:dsp-water ít tán sắc hơn, và góc thay đổi khi $U$ tiến gần $\sqrt{gh}$. Với thuyền nhanh, Rabaud và Moisy đã đo các vệt sóng trên ảnh chụp từ trên không [@rabaud2013]. Khi $U$ lớn hơn khoảng một nửa $\sqrt{gL}$, với $L$ là chiều dài thân thuyền, các đỉnh sóng sáng nhất nằm trong một hình nêm hẹp hơn hình nêm Kelvin, với góc giảm gần đúng theo $1/U$. Thân thuyền dài $L$ chỉ tạo ra yếu ớt những sóng dài hơn $L$ rất nhiều, mà ở tốc độ cao chính những sóng dài này lại tạo nên mép của hình nêm Kelvin.
+Có hai trường hợp quy tắc này không còn đúng. Ở nước nông, hệ thức của @sec:dsp-water ít tán sắc hơn, và góc thay đổi khi $U$ tiến gần $\sqrt{gh}$. Với thuyền nhanh, [Rabaud]{.idx key="Rabaud, Marc"} và [Moisy]{.idx key="Moisy, Frédéric"} đã đo các vệt sóng trên ảnh chụp từ trên không [@rabaud2013]. Khi $U$ lớn hơn khoảng một nửa $\sqrt{gL}$, với $L$ là chiều dài thân thuyền, các đỉnh sóng sáng nhất nằm trong một hình nêm hẹp hơn hình nêm Kelvin, với góc giảm gần đúng theo $1/U$. Thân thuyền dài $L$ chỉ tạo ra yếu ớt những sóng dài hơn $L$ rất nhiều, mà ở tốc độ cao chính những sóng dài này lại tạo nên mép của hình nêm Kelvin.
 
 ::: check chk:dsp-swell-wake
 1. Một cơn bão ở xa tạo ra sóng chu kì $\qty{12}{s}$ và $\qty{18}{s}$. Sóng nào tới bờ trước, và vì sao?

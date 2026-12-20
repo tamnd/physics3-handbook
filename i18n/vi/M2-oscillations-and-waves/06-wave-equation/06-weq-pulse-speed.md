@@ -1,12 +1,12 @@
 ---
 title: "Thực hành: tốc độ của một xung"
 source: content/M2-oscillations-and-waves/06-wave-equation/06-weq-pulse-speed.md
-source_hash: "c9241ca6"
+source_hash: "9cb45190"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
 
-Bài thực hành này kiểm tra @eq:weq-speed trên một sợi dây thừng trong một căn phòng. Bạn tạo lực căng bằng một túi nước, đọc nó trên một cân hành lí, và đo thời gian một xung đi qua một khoảng cách đã đo bằng video quay chậm của một điện thoại. Năm lực căng cho năm tốc độ. Một đường thẳng qua $v^2$ theo $F_\mathrm{T}$ cho mật độ khối lượng dài của dây, đại lượng mà một cân nhà bếp cũng cho. Nếu dây là một dây lí tưởng, hai giá trị này trùng nhau. @fig:weq-lab-setup cho thấy cách bố trí. Các bảng và các đồ thị của mục này là số đọc mô phỏng, không phải một phép đo.
+Bài thực hành này kiểm tra @eq:weq-speed trên một sợi dây thừng trong một căn phòng. Bạn tạo lực căng bằng một túi nước, đọc nó trên một [cân hành lí]{.idx}, và đo thời gian một xung đi qua một khoảng cách đã đo bằng [video quay chậm]{.idx} của một điện thoại. Năm lực căng cho năm tốc độ. Một đường thẳng qua $v^2$ theo $F_\mathrm{T}$ cho mật độ khối lượng dài của dây, đại lượng mà một [cân nhà bếp]{.idx} cũng cho. Nếu dây là một dây lí tưởng, hai giá trị này trùng nhau. @fig:weq-lab-setup cho thấy cách bố trí. Các bảng và các đồ thị của mục này là số đọc mô phỏng, không phải một phép đo.
 
 ::: figure fig:weq-lab-setup {fig=m2-06-lab-setup width=1}
 (a) Cách bố trí, đúng tỉ lệ trừ cân hành lí, cán chổi và điện thoại. Dây chạy từ một cân hành lí trên tay nắm cửa qua một cán chổi đặt ngang trên lưng hai cái ghế, và một túi nước treo ở đầu dây. Hai dải băng dính trên sàn đánh dấu $A$ và $B$. (b) Đoạn dây giữa $A$ và $B$ trong ba khung hình của video, cách nhau 10 khung.
@@ -20,7 +20,7 @@ $$ v^2 = \frac{1}{\mu}\,F_\mathrm{T} . $$ {#eq:weq-lab-line}
 
 Hai phần của cách bố trí cần chú ý. Phần thứ nhất là lực căng. Trọng lượng của túi kéo đầu treo của dây, nhưng dây cọ vào cán chổi ở chỗ nó đổi hướng, và lực ma sát ở đó có thể giữ vài phần trăm của trọng lượng. Cân hành lí đọc lực căng của chính đoạn dây nằm ngang, nên bài thực hành dùng số đọc của nó. Phần thứ hai là độ võng. Đoạn dây nằm ngang võng xuống ở giữa một khoảng $\mu g L^2/(8F_\mathrm{T})$, với $L = \qty{4.0}{m}$ (@sec:weq-string). Ở tải nhỏ nhất của lần chạy dưới đây, khoảng này là $\qty{0.080}{kg/m} \times \const{g} \times (\qty{4.0}{m})^2/(8 \times \qty{9.4}{N}) = \qty{0.17}{m}$. Khi đó độ dốc của dây gần hai đầu là $4 \times \qty{0.17}{m}/\qty{4.0}{m} = 0{,}17$, đủ nhỏ cho @eq:weq-speed.
 
-Ở 240 khung hình mỗi giây, một khung kéo dài \qty{4.2}{ms}. Một xung với tốc độ \qty{20}{m/s} đi qua \qty{2.00}{m} trong \qty{0.10}{s}, tức là 24 khung. Nếu bạn đọc khung hình của mỗi lần đi qua với sai số nửa khung, thời gian của một xung có sai số tới một khung trong 20 đến 44 khung, tức 2 đến 5 phần trăm. Giá trị trung bình của năm xung có sai số ngẫu nhiên nhỏ hơn khoảng $\sqrt{5}$ lần, tức 1 đến 2 phần trăm.
+Ở 240 khung hình mỗi giây, một khung kéo dài \qty{4.2}{ms}. Một xung với tốc độ \qty{20}{m/s} đi qua \qty{2.00}{m} trong \qty{0.10}{s}, tức là 24 khung. Nếu bạn đọc khung hình của mỗi lần đi qua với sai số nửa khung, thời gian của một xung có sai số tới một khung trong 20 đến 44 khung, tức 2 đến 5 phần trăm. Giá trị trung bình của năm xung có [sai số ngẫu nhiên]{.idx key="sai số!ngẫu nhiên"} nhỏ hơn khoảng $\sqrt{5}$ lần, tức 1 đến 2 phần trăm.
 
 ::: lab lab:weq-pulse-speed (Tốc độ của một xung trên một sợi dây thừng) {kind=home kit=phone}
 *Mục tiêu.* Đo tốc độ của một xung trên một sợi dây thừng ở năm lực căng. Từ một đường thẳng qua $v^2$ theo $F_\mathrm{T}$, tìm mật độ khối lượng dài của dây với sai số khoảng 2 phần trăm, và so sánh nó với giá trị từ một cân nhà bếp.
@@ -58,7 +58,7 @@ Trong lần chạy mô phỏng, sợi dây có khối lượng \qty{0.400}{kg} c
 | 4,00 | 3,86 | 37,9 | 22,0 | 21,8 | 475 |
 | 5,00 | 4,80 | 47,1 | 19,6 | 24,5 | 600 |
 
-Ở hàng thứ nhất, $F_\mathrm{T} = \qty{0.96}{kg} \times \const{g} = \qty{9.4}{N}$, thời gian là $43{,}6/240 = \qty{0.182}{s}$, và $v = (\qty{2.00}{m})/(\qty{0.182}{s}) = \qty{11.0}{m/s}$. @fig:weq-lab-fit (a) cho thấy $v^2$ theo $F_\mathrm{T}$. Một sai số 1,5 phần trăm của $v$ cho một sai số 3 phần trăm của $v^2$, là các thanh sai số của hình. Đường thẳng khớp nhất có hệ số góc \qty{12.61}{m/kg}, với sai số chuẩn \qty{0.21}{m/kg}, và tung độ gốc \qty{0.6}{m^2/s^2}, với sai số chuẩn \qty{6.5}{m^2/s^2}. Đơn vị của hệ số góc là $(\mathrm{m^2/s^2})/\mathrm{N}$, tức là $\mathrm{m/kg}$, đơn vị của $1/\mu$. Theo @eq:weq-lab-line,
+Ở hàng thứ nhất, $F_\mathrm{T} = \qty{0.96}{kg} \times \const{g} = \qty{9.4}{N}$, thời gian là $43{,}6/240 = \qty{0.182}{s}$, và $v = (\qty{2.00}{m})/(\qty{0.182}{s}) = \qty{11.0}{m/s}$. @fig:weq-lab-fit (a) cho thấy $v^2$ theo $F_\mathrm{T}$. Một sai số 1,5 phần trăm của $v$ cho một sai số 3 phần trăm của $v^2$, là các thanh sai số của hình. Đường thẳng khớp nhất có hệ số góc \qty{12.61}{m/kg}, với [sai số chuẩn]{.idx key="sai số!chuẩn"} \qty{0.21}{m/kg}, và tung độ gốc \qty{0.6}{m^2/s^2}, với sai số chuẩn \qty{6.5}{m^2/s^2}. Đơn vị của hệ số góc là $(\mathrm{m^2/s^2})/\mathrm{N}$, tức là $\mathrm{m/kg}$, đơn vị của $1/\mu$. Theo @eq:weq-lab-line,
 $$ \mu = \frac{1}{\qty{12.61}{m/kg}} = \qty{0.0793}{kg/m} , $$
 với sai số chuẩn $\qty{0.0793}{kg/m} \times 0{,}21/12{,}61 = \qty{0.0013}{kg/m}$. Cân nhà bếp cho \qty{0.0800}{kg/m}, cách chưa đến một sai số chuẩn. Tung độ gốc nhỏ hơn sai số chuẩn của chính nó, nên đường thẳng đi qua gốc, đúng như @eq:weq-lab-line nói.
 
@@ -66,11 +66,11 @@ với sai số chuẩn $\qty{0.0793}{kg/m} \times 0{,}21/12{,}61 = \qty{0.0013}{
 Số đọc mô phỏng của bài thực hành, không phải một phép đo. (a) Bình phương tốc độ theo lực căng, với đường thẳng khớp nhất, kéo dài về đến lực căng bằng không. (b) Các phần dư, hiệu giữa các điểm và đường thẳng, với cùng các thanh sai số.
 :::
 
-Các phần dư trong @fig:weq-lab-fit (b) nằm ở cả hai phía của số không, mỗi phần dư nằm trong thanh sai số của nó, không theo quy luật nào. Nếu dây giãn ra dưới các tải lớn hơn, mật độ khối lượng dài của nó sẽ giảm, và các điểm cuối sẽ nằm phía trên đường thẳng. Nếu dây cứng, các điểm ở lực căng nhỏ sẽ nằm phía trên đường thẳng. Không có dấu hiệu nào như vậy. Bước 8 kiểm tra câu trả lời cho @fig:weq-predict. Nếu dây là một dây lí tưởng, xung nhỏ và xung lớn đi hết cùng một số khung hình, và xung rộng với xung hẹp cũng vậy, trong phạm vi sai số của phép đo thời gian.
+Các [phần dư]{.idx} trong @fig:weq-lab-fit (b) nằm ở cả hai phía của số không, mỗi phần dư nằm trong thanh sai số của nó, không theo quy luật nào. Nếu dây giãn ra dưới các tải lớn hơn, mật độ khối lượng dài của nó sẽ giảm, và các điểm cuối sẽ nằm phía trên đường thẳng. Nếu dây cứng, các điểm ở lực căng nhỏ sẽ nằm phía trên đường thẳng. Không có dấu hiệu nào như vậy. Bước 8 kiểm tra câu trả lời cho @fig:weq-predict. Nếu dây là một dây lí tưởng, xung nhỏ và xung lớn đi hết cùng một số khung hình, và xung rộng với xung hẹp cũng vậy, trong phạm vi sai số của phép đo thời gian.
 
 ## Độ bất định
 
-Hệ số góc cho $\mu$ với sai số 1,7 phần trăm. Ba sai số hệ thống có thể làm nó lệch thêm. Một cân hành lí có thể đọc cao hơn hoặc thấp hơn 1 hay 2 phần trăm. Điều này làm thay đổi mọi lực căng theo cùng một tỉ lệ, và $\mu$ theo tỉ lệ đó. Để kiểm tra cân, treo vào nó một chai đã cân trước trên cân nhà bếp. Cân đọc lực căng ở đầu dây, nhưng lực căng của một sợi dây võng nhỏ nhất ở điểm thấp nhất của nó, nhỏ hơn một lượng bằng $\mu g$ nhân với độ võng. Ở tải nhỏ nhất, lượng này là $\qty{0.080}{kg/m} \times \const{g} \times \qty{0.17}{m} = \qty{0.13}{N}$, tức 1,4 phần trăm của lực căng. Ở các tải lớn hơn độ võng nhỏ hơn, và tỉ lệ này giảm theo $1/F_\mathrm{T}^2$. Cuối cùng, cân nhà bếp cân sợi dây khi không có tải, còn một sợi dây bông giãn ra dưới lực căng. Để kiểm tra điều này, đánh dấu hai điểm cách nhau \qty{1}{m} trên dây khi không có tải, và đo lại chúng dưới tải lớn nhất.
+Hệ số góc cho $\mu$ với sai số 1,7 phần trăm. Ba [sai số hệ thống]{.idx key="sai số!hệ thống"} có thể làm nó lệch thêm. Một cân hành lí có thể đọc cao hơn hoặc thấp hơn 1 hay 2 phần trăm. Điều này làm thay đổi mọi lực căng theo cùng một tỉ lệ, và $\mu$ theo tỉ lệ đó. Để kiểm tra cân, treo vào nó một chai đã cân trước trên cân nhà bếp. Cân đọc lực căng ở đầu dây, nhưng lực căng của một sợi dây võng nhỏ nhất ở điểm thấp nhất của nó, nhỏ hơn một lượng bằng $\mu g$ nhân với độ võng. Ở tải nhỏ nhất, lượng này là $\qty{0.080}{kg/m} \times \const{g} \times \qty{0.17}{m} = \qty{0.13}{N}$, tức 1,4 phần trăm của lực căng. Ở các tải lớn hơn độ võng nhỏ hơn, và tỉ lệ này giảm theo $1/F_\mathrm{T}^2$. Cuối cùng, cân nhà bếp cân sợi dây khi không có tải, còn một sợi dây bông giãn ra dưới lực căng. Để kiểm tra điều này, đánh dấu hai điểm cách nhau \qty{1}{m} trên dây khi không có tải, và đo lại chúng dưới tải lớn nhất.
 
 ::: check chk:weq-pulse-speed
 1. Vì sao bài thực hành vẽ $v^2$, chứ không phải $v$, theo $F_\mathrm{T}$?

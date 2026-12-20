@@ -2,7 +2,7 @@
 title: Water waves
 ---
 
-Waves on water are the most familiar dispersive waves. A long ocean swell runs faster than a short wave of the wind, and a ripple from a raindrop spreads in a way that a wave on a string never does. Two forces pull a raised water surface back to flat: gravity, and the surface tension $\gamma_\mathrm{s}$ of the water. On water of depth $h$, waves of the wave number $k$ have the angular frequency
+Waves on water are the most familiar dispersive waves. A long ocean swell runs faster than a short wave of the wind, and a ripple from a raindrop spreads in a way that a wave on a string never does. Two forces pull a raised water surface back to flat: gravity, and the [surface tension]{.idx} $\gamma_\mathrm{s}$ of the water. On water of depth $h$, waves of the wave number $k$ have the angular frequency
 $$ \omega^2 = \left(g k + \frac{\gamma_\mathrm{s} k^3}{\rho}\right)\tanh(k h), $$ {#eq:dsp-water}
 where $\rho$ is the density of the water and $g = \const{g}$ [@lighthill2001]. We state this relation here and do not derive it. Its derivation needs the flow of the water under the waves, and Volume M5 (Fluid Mechanics) derives it. In this section we use it as a given dispersion relation and read the physics out of it. For water at $\qty{20}{°C}$ we take $\gamma_\mathrm{s} = \qty{0.0728}{N/m}$ and $\rho = \qty{998}{kg/m^3}$.
 
@@ -17,7 +17,7 @@ $$ \omega^2 = g k + \frac{\gamma_\mathrm{s} k^3}{\rho} \qquad (kh \gg 1). $$ {#e
 The depth factor $\tanh(kh)$ of @eq:dsp-water. The dashed line is $kh$, the form for shallow water; the dotted line is 1, the form for deep water. The point is $h = \lambda/2$.
 :::
 
-For a long wave on shallow water, $kh \ll 1$, and $\tanh(kh) \approx kh$. A long wave has a small $k$, so the term of surface tension is also small. Then $\omega^2 = g h k^2$, and
+For a long wave on [shallow water]{.idx key="water waves!shallow water"}, $kh \ll 1$, and $\tanh(kh) \approx kh$. A long wave has a small $k$, so the term of surface tension is also small. Then $\omega^2 = g h k^2$, and
 $$ \omega = \sqrt{g h}\,k, \qquad v_\mathrm{p} = v_\mathrm{g} = \sqrt{g h} \qquad (kh \ll 1). $$ {#eq:dsp-shallow}
 This is the relation $\omega = vk$ of Chapter 6, with no dispersion. All long waves on shallow water move at the same speed, and the speed depends only on the depth. At $kh = 0.3$, which is $h = \lambda/21$, the factor $\tanh(kh)/(kh)$ is $0.971$, so the speed differs from $\sqrt{gh}$ by only 1.5 percent. "Shallow" depends on the wave: the open ocean is shallow water for a wave that is hundreds of kilometres long.
 
@@ -47,7 +47,7 @@ The kinds of water waves by wavelength and depth. The shaded band lies between $
 
 In deep water, @eq:dsp-water-deep has two terms. The gravity term $gk$ wins for small $k$, and the term of surface tension $\gamma_\mathrm{s}k^3/\rho$ wins for large $k$. They are equal at
 $$ k_\mathrm{c} = \sqrt{\frac{\rho g}{\gamma_\mathrm{s}}} = \qty{367}{rad/m}, \qquad \lambda_\mathrm{c} = 2\pi\sqrt{\frac{\gamma_\mathrm{s}}{\rho g}} = \qty{1.71}{cm}. $$ {#eq:dsp-crossover}
-Waves much longer than $\lambda_\mathrm{c}$ are gravity waves, with $\omega^2 = gk$. A **capillary wave** is a water wave much shorter than $\lambda_\mathrm{c}$, so that surface tension, not gravity, pulls the surface back. For it $\omega^2 = \gamma_\mathrm{s}k^3/\rho$. The small [ripples]{.idx} that a light wind makes on a pond, and the rings round a falling drop, are capillary waves. @fig:dsp-water-relation shows @eq:dsp-water on logarithmic scales, where each limit is a straight line.
+Waves much longer than $\lambda_\mathrm{c}$ are [gravity waves]{.idx key="water waves!gravity"}, with $\omega^2 = gk$. A **capillary wave** is a water wave much shorter than $\lambda_\mathrm{c}$, so that surface tension, not gravity, pulls the surface back. For it $\omega^2 = \gamma_\mathrm{s}k^3/\rho$. The small [ripples]{.idx} that a light wind makes on a pond, and the rings round a falling drop, are capillary waves. @fig:dsp-water-relation shows @eq:dsp-water on logarithmic scales, where each limit is a straight line.
 
 ::: figure fig:dsp-water-relation {fig=m2-10-water-relation width=0.9 interactive=dsp-water-relation}
 @eq:dsp-water for water $\qty{10}{m}$ deep, on logarithmic scales. The dotted line is the shallow-water form @eq:dsp-shallow, and the dashed line is the deep-water form @eq:dsp-water-deep. The slope of the curve is 1 for shallow water, $1/2$ for gravity waves and $3/2$ for capillary waves.
@@ -80,7 +80,7 @@ $$ v_\mathrm{p} = \frac{\omega}{k} = \qty{15.6}{m/s}, \qquad v_\mathrm{g} = \fra
 
 ## The slowest water waves {#sec:dsp-min-speed}
 
-The phase velocity of gravity waves falls as $k$ grows, and the phase velocity of capillary waves rises. So the phase velocity in deep water has a least value between them. @fig:dsp-water-speeds shows both velocities against the wavelength.
+The phase velocity of gravity waves falls as $k$ grows, and the phase velocity of capillary waves rises. So the phase velocity in deep water has a [least value]{.idx key="phase velocity!least, of water waves"} between them. @fig:dsp-water-speeds shows both velocities against the wavelength.
 
 ::: figure fig:dsp-water-speeds {fig=m2-10-water-speeds width=0.9}
 The phase velocity and the group velocity on deep water, @eq:dsp-water-deep, against the wavelength on a logarithmic scale. The phase velocity has its least value at $\lambda_\mathrm{c} = \qty{1.71}{cm}$, where the two curves cross.

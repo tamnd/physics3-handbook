@@ -1,7 +1,7 @@
 ---
 title: Năng lượng
 source: content/M2-oscillations-and-waves/01-harmonic-oscillator/03-sho-energy.md
-source_hash: "495f8db0"
+source_hash: "9d3e2107"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ Tám thời điểm của một chu kì của một khối trên một lò xo, c
 
 ## Giá trị trung bình trong một chu kì
 
-Giá trị trung bình của một đại lượng $g(t)$ trong một chu kì là
+[Giá trị trung bình]{.idx key="giá trị trung bình trong một chu kì"} của một đại lượng $g(t)$ trong một chu kì là
 $$ \langle g \rangle = \frac{1}{T}\int_0^T g(t)\,\mathrm{d}t . $$
 Giá trị trung bình của $K$ và $U$ cần giá trị trung bình của $\cos^2$ và $\sin^2$.
 
@@ -55,20 +55,20 @@ Vật lí nhiệt dùng kết quả này cho các nguyên tử của một chấ
 
 ## Giản đồ năng lượng
 
-Chương 6 của M1 đọc chuyển động trong một giếng từ giản đồ năng lượng của nó (@der:small-oscillations và @fig:small-oscillation-parabola). Với dao động tử, giếng là parabol $U = \tfrac12 kx^2$, và năng lượng là một đường nằm ngang ở mức $\tfrac12 kA^2$ (@fig:sho-energy-well). Vật chỉ có thể ở nơi đường này nằm trên parabol, giữa các điểm quay lui $x = \pm A$. Tại mỗi $x$, khoảng cách giữa đường này và parabol là động năng. Các elip của @fig:sho-phase-plane là cùng ý tưởng đó trong mặt phẳng pha: $\tfrac12 m\dot{x}^2 + \tfrac12 kx^2 = E$ là phương trình của một elip, mỗi giá trị của $E$ một elip.
+Chương 6 của M1 đọc chuyển động trong một giếng từ [giản đồ năng lượng]{.idx} của nó (@der:small-oscillations và @fig:small-oscillation-parabola). Với dao động tử, giếng là parabol $U = \tfrac12 kx^2$, và năng lượng là một đường nằm ngang ở mức $\tfrac12 kA^2$ (@fig:sho-energy-well). Vật chỉ có thể ở nơi đường này nằm trên parabol, giữa các điểm quay lui $x = \pm A$. Tại mỗi $x$, khoảng cách giữa đường này và parabol là động năng. Các elip của @fig:sho-phase-plane là cùng ý tưởng đó trong mặt phẳng pha: $\tfrac12 m\dot{x}^2 + \tfrac12 kx^2 = E$ là phương trình của một elip, mỗi giá trị của $E$ một elip.
 
 ::: figure fig:sho-energy-well {fig=m2-01-energy-well width=0.8}
 Thế năng của một lò xo theo vị trí, và năng lượng toàn phần là một đường nằm ngang. Vật chuyển động giữa hai điểm nơi đường này cắt parabol. Tại vị trí $x$, thế năng là độ cao của parabol và động năng là khoảng cách phía trên nó.
 :::
 
 ::: example ex:sho-guitar (Năng lượng của một dây đàn được gảy)
-Dây trên cùng của một cây đàn ghita làm bằng thép, dày \qty{0.30}{mm}, dài \qty{0.648}{m} giữa hai đầu cố định và có lực căng $F_\mathrm{T} = \qty{101}{N}$. Một ngón tay kéo điểm giữa của dây sang một bên \qty{2.0}{mm} rồi thả ra. Hãy coi điểm giữa của dây là một vật trên một lò xo, và tìm năng lượng mà ngón tay truyền cho dây.
+Dây trên cùng của một [cây đàn ghita]{.idx key="đàn guitar!dây"} làm bằng thép, dày \qty{0.30}{mm}, dài \qty{0.648}{m} giữa hai đầu cố định và có lực căng $F_\mathrm{T} = \qty{101}{N}$. Một ngón tay kéo điểm giữa của dây sang một bên \qty{2.0}{mm} rồi thả ra. Hãy coi điểm giữa của dây là một vật trên một lò xo, và tìm năng lượng mà ngón tay truyền cho dây.
 
 *Lời giải.* Giả sử điểm giữa của một dây dài $L$ bị dời sang bên một đoạn $y$ (@fig:sho-guitar). Khi đó mỗi nửa dây tạo một góc nhỏ $\theta$ với đường nối hai đầu, với $\tan\theta = 2y/L$. Mỗi nửa kéo điểm giữa bằng lực căng $F_\mathrm{T}$ dọc theo chính nó, nên hai lực kéo cộng lại có thành phần $2F_\mathrm{T}\sin\theta$ hướng về đường nối hai đầu. Với một góc nhỏ $\sin\theta \approx \tan\theta = 2y/L$, và lực là
 $$ F = -\frac{4F_\mathrm{T}}{L}\,y . $$
 Đây là một lực kéo về tuyến tính với $k = 4F_\mathrm{T}/L = 4 \times (\qty{101}{N})/(\qty{0.648}{m}) = \qty{623}{N/m}$. Năng lượng là $\tfrac12 ky^2 = \tfrac12 (\qty{623}{N/m})(\qty{2.0e-3}{m})^2 = \qty{1.25e-3}{J}$.
 
-*Kiểm tra.* Ta đã giữ lực căng không đổi. Cú kéo làm dây giãn khoảng $2y^2/L = 2(\qty{2.0e-3}{m})^2/(\qty{0.648}{m}) = \qty{12}{\mu m}$. Thép có môđun Young khoảng \qty{200}{GPa}, nên độ giãn này làm lực căng của dây tăng khoảng \qty{0.3}{N}, tức 0,3 phần trăm. Mô hình tập trung cũng cho một tần số gần đúng. Dây có khối lượng \qty{0.36}{g}; nếu khoảng một nửa khối lượng đó chuyển động cùng điểm giữa, $\omega_0 = \sqrt{k/(\qty{0.18}{g})}$ cho $f = \qty{296}{Hz}$. Thực tế dây phát ra âm gần \qty{330}{Hz}. Một mô hình tập trung cho đúng bậc độ lớn và sai con số 10 phần trăm. Chương 8 xét dây như một sóng và tìm được giá trị chính xác.
+*Kiểm tra.* Ta đã giữ lực căng không đổi. Cú kéo làm dây giãn khoảng $2y^2/L = 2(\qty{2.0e-3}{m})^2/(\qty{0.648}{m}) = \qty{12}{\mu m}$. Thép có [môđun Young]{.idx} khoảng \qty{200}{GPa}, nên độ giãn này làm lực căng của dây tăng khoảng \qty{0.3}{N}, tức 0,3 phần trăm. [Mô hình tập trung]{.idx key="mô hình tập trung"} cũng cho một tần số gần đúng. Dây có khối lượng \qty{0.36}{g}; nếu khoảng một nửa khối lượng đó chuyển động cùng điểm giữa, $\omega_0 = \sqrt{k/(\qty{0.18}{g})}$ cho $f = \qty{296}{Hz}$. Thực tế dây phát ra âm gần \qty{330}{Hz}. Một mô hình tập trung cho đúng bậc độ lớn và sai con số 10 phần trăm. Chương 8 xét dây như một sóng và tìm được giá trị chính xác.
 :::
 
 ::: figure fig:sho-guitar {fig=m2-01-guitar width=0.9}

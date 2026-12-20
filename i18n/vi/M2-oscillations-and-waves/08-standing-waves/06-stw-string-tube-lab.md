@@ -1,12 +1,12 @@
 ---
 title: "Thực hành: sóng dừng và tốc độ âm"
 source: content/M2-oscillations-and-waves/08-standing-waves/06-stw-string-tube-lab.md
-source_hash: "f4637ab8"
+source_hash: "5b420bbf"
 translator: agent:e1ch03
 reviewed_by: ""
 ---
 
-Bài thực hành này kiểm tra hai kết quả chính của chương bằng những đồ vật trong bếp. Trong phần một, một chiếc loa nhỏ rung một sợi dây được một chai nước kéo căng. Ở một số tần số nhất định, sợi dây dao động thành các múi, và các tần số đó cho tốc độ của sóng trên dây, mà bạn so sánh với $\sqrt{F_\mathrm{T}/\mu}$ của Chương 6. Trong phần hai, một ống trong suốt đứng trong một xô nước, và một âm đều vang lên ở miệng ống. Ở một số chiều dài nhất định của cột không khí, ống kêu to, và các chiều dài đó cho tốc độ âm. Bạn so sánh nó với tốc độ mà công thức của Cramer cho ở nhiệt độ phòng của bạn. Các bảng và đồ thị của bài thực hành này là số đo mô phỏng, không phải một phép đo.
+Bài thực hành này kiểm tra hai kết quả chính của chương bằng những đồ vật trong bếp. Trong phần một, một chiếc [loa nhỏ]{.idx key="loa"} rung một sợi dây được một chai nước kéo căng. Ở một số tần số nhất định, sợi dây dao động thành các múi, và các tần số đó cho tốc độ của sóng trên dây, mà bạn so sánh với $\sqrt{F_\mathrm{T}/\mu}$ của Chương 6. Trong phần hai, một ống trong suốt đứng trong một xô nước, và một âm đều vang lên ở miệng ống. Ở một số chiều dài nhất định của cột không khí, ống kêu to, và các chiều dài đó cho tốc độ âm. Bạn so sánh nó với tốc độ mà công thức của [Cramer]{.idx key="Cramer, Owen"} cho ở nhiệt độ phòng của bạn. Các bảng và đồ thị của bài thực hành này là số đo mô phỏng, không phải một phép đo.
 
 ## Sợi dây và cái ống {#sec:stw-lab-models}
 
@@ -21,7 +21,7 @@ $$ L_j = vt_j - \Delta L . $$ {#eq:stw-lab-tube}
 ::: lab lab:stw-string-tube (Các múi trên một sợi dây và tốc độ âm trong một ống) {kind=home kit=phone}
 *Mục tiêu.* Phần một: tìm các tần số mà tại đó một sợi dây dao động thành $n = 1$ đến 6 múi, tìm $v$ từ chúng bằng @eq:stw-lab-string, và so sánh nó với $\sqrt{F_\mathrm{T}/\mu}$. Phần hai: tìm các chiều dài mà tại đó một ống trong nước kêu to với năm âm. Tìm tốc độ âm và phần hiệu chỉnh đầu ống từ chúng bằng @eq:stw-lab-tube, và so sánh tốc độ đó với bộ dữ liệu `speed-of-sound-air` ở nhiệt độ phòng.
 
-*Dụng cụ.* Một điện thoại có ứng dụng miễn phí phyphox, có bộ phát âm đặt được tần số chính xác đến \qty{1}{Hz}. Một chiếc loa nhỏ có dây cắm, như loa máy tính, chạy bằng pin hay bằng sạc dự phòng, đã tháo lưới để chạm được tới màng loa. Một que bông tai, một cái kẹp giấy và băng dính. Một cuộn dây nylon mảnh, như dây cước xây dựng. Một chai nhựa \qty{1}{L} đựng nước. Một cân nhà bếp đọc đến \qty{1}{g}. Một thước dây. Một cái kẹp vít nhỏ, hai cây bút chì và một chồng sách. Một ống nhựa trong dài khoảng \qty{30}{cm} với đường kính trong khoảng \qty{2.5}{cm}, mua ở cửa hàng vật liệu xây dựng. Một cái xô chứa được ít nhất \qty{30}{cm} nước. Một nhiệt kế, hoặc bộ điều nhiệt của phòng. Một cái khăn và kính bảo vệ mắt.
+*Dụng cụ.* Một điện thoại có ứng dụng miễn phí [phyphox]{.idx}, có [bộ phát âm]{.idx} đặt được tần số chính xác đến \qty{1}{Hz}. Một chiếc loa nhỏ có dây cắm, như loa máy tính, chạy bằng pin hay bằng sạc dự phòng, đã tháo lưới để chạm được tới màng loa. Một que bông tai, một cái kẹp giấy và băng dính. Một cuộn dây nylon mảnh, như dây cước xây dựng. Một chai nhựa \qty{1}{L} đựng nước. Một cân nhà bếp đọc đến \qty{1}{g}. Một thước dây. Một cái kẹp vít nhỏ, hai cây bút chì và một chồng sách. Một ống nhựa trong dài khoảng \qty{30}{cm} với đường kính trong khoảng \qty{2.5}{cm}, mua ở cửa hàng vật liệu xây dựng. Một cái xô chứa được ít nhất \qty{30}{cm} nước. Một nhiệt kế, hoặc bộ điều nhiệt của phòng. Một cái khăn và kính bảo vệ mắt.
 
 *Phần một, lắp đặt.* @fig:stw-lab-string-setup cho thấy cách lắp đặt theo đúng tỉ lệ.
 

@@ -1,7 +1,7 @@
 ---
 title: Phách và sự truyền năng lượng
 source: content/M2-oscillations-and-waves/04-coupled-oscillators/04-cpl-beats.md
-source_hash: "2675789e"
+source_hash: "cc47caa4"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Vậy chuyển động của hai khối là
 $$ x_1 = A\cos\!\Big(\frac{\omega_2 - \omega_1}{2}\,t\Big)\cos\bar\omega t, \qquad x_2 = A\sin\!\Big(\frac{\omega_2 - \omega_1}{2}\,t\Big)\sin\bar\omega t, \qquad \bar\omega = \frac{\omega_1 + \omega_2}{2}. $$ {#eq:cpl-beats}
 :::
 
-Khi hai tần số riêng gần nhau, mỗi dòng của @eq:cpl-beats là một dao động nhanh với tần số góc trung bình $\bar\omega$, nhân với một thừa số chậm. Thừa số chậm đóng vai trò một biên độ thay đổi theo thời gian, gọi là đường bao của chuyển động. Đường bao của khối 1 bắt đầu từ $A$ và giảm về không, trong khi đường bao của khối 2 bắt đầu từ không và tăng lên $A$. Sau đó hai khối đổi vai trò cho nhau. Sự trao đổi chậm chuyển động này được gọi là **phách**. @fig:cpl-beats cho thấy điều này với hai con lắc.
+Khi hai tần số riêng gần nhau, mỗi dòng của @eq:cpl-beats là một dao động nhanh với tần số góc trung bình $\bar\omega$, nhân với một thừa số chậm. Thừa số chậm đóng vai trò một biên độ thay đổi theo thời gian, gọi là [đường bao]{.idx} của chuyển động. Đường bao của khối 1 bắt đầu từ $A$ và giảm về không, trong khi đường bao của khối 2 bắt đầu từ không và tăng lên $A$. Sau đó hai khối đổi vai trò cho nhau. Sự trao đổi chậm chuyển động này được gọi là **phách**. @fig:cpl-beats cho thấy điều này với hai con lắc.
 
 ::: figure fig:cpl-beats {fig=m2-04-beats width=1}
 Phách của hai con lắc dài \qty{1.00}{m} với tỉ số liên kết $\varepsilon = 0.05$, khi con lắc 1 bắt đầu tại \qty{5}{cm} và con lắc 2 đứng yên. Các đường nét đứt là các đường bao $\pm A\cos\frac{(\omega_2 - \omega_1)t}{2}$ và $\pm A\sin\frac{(\omega_2 - \omega_1)t}{2}$. Một chu kì phách $T_\mathrm{b}$ được đánh dấu.
@@ -29,9 +29,9 @@ Phách của hai con lắc dài \qty{1.00}{m} với tỉ số liên kết $\vare
 
 ## Chu kì phách
 
-Đường bao của khối 1 là $|A\cos\frac12(\omega_2 - \omega_1)t|$. Nó về không rồi trở lại $A$ trong khoảng thời gian mà $\frac12(\omega_2 - \omega_1)t$ tăng thêm $\pi$. Khoảng thời gian này là chu kì phách:
+Đường bao của khối 1 là $|A\cos\frac12(\omega_2 - \omega_1)t|$. Nó về không rồi trở lại $A$ trong khoảng thời gian mà $\frac12(\omega_2 - \omega_1)t$ tăng thêm $\pi$. Khoảng thời gian này là [chu kì phách]{.idx}:
 $$ T_\mathrm{b} = \frac{2\pi}{\omega_2 - \omega_1}, \qquad f_\mathrm{b} = \frac{1}{T_\mathrm{b}} = f_2 - f_1 . $$ {#eq:cpl-beat-period}
-Tần số phách $f_\mathrm{b}$ là hiệu của hai tần số của các mode. Khối 1 đứng yên, và toàn bộ chuyển động nằm ở khối 2, tại $t = T_\mathrm{b}/2$, và lặp lại sau mỗi chu kì phách.
+[Tần số phách]{.idx key="tần số phách"} $f_\mathrm{b}$ là hiệu của hai tần số của các mode. Khối 1 đứng yên, và toàn bộ chuyển động nằm ở khối 2, tại $t = T_\mathrm{b}/2$, và lặp lại sau mỗi chu kì phách.
 
 Không khối nào dao động chỉ với $\omega_1$ hay chỉ với $\omega_2$. Mỗi khối dao động nhanh với $\bar\omega$, và độ lớn của các dao động thay đổi chậm. Tần số phách không phải là tần số thứ ba của chuyển động. Nó là nhịp mà hai mode đi vào và ra khỏi sự đồng pha. Tại $t = 0$, hai mode cộng nhau ở khối 1 và triệt tiêu nhau ở khối 2. Mode 2 nhanh hơn, nên nó vượt dần mode 1, và sau nửa chu kì phách nó đi trước nửa chu kì. Khi đó hai mode triệt tiêu nhau ở khối 1 và cộng nhau ở khối 2.
 
@@ -41,7 +41,7 @@ Các khối của @ex:cpl-modes có $\omega_1 = \qty{10.0}{rad/s}$ và $\omega_2
 $T_\mathrm{b} = 2\pi/(\omega_2 - \omega_1) = \qty{3.43}{s}$. Tần số góc trung bình là $\bar\omega = \qty{10.92}{rad/s}$, nên một dao động nhanh kéo dài $2\pi/\bar\omega = \qty{0.575}{s}$. Đường bao của khối 1 về không lần đầu tại $T_\mathrm{b}/2 = \qty{1.72}{s}$, sau khoảng 3 dao động. Tại thời điểm đó $x_1 = 0$, nhưng vận tốc của nó khác không: đạo hàm của @eq:cpl-beats cho $\dot x_1 = -A\,\frac12(\omega_2 - \omega_1)\cos\bar\omega t \approx \qty{-1.8}{cm/s}$. Giá trị này bằng \qty{8}{\%} tốc độ lớn nhất $A\bar\omega = \qty{22}{cm/s}$. Liên kết mạnh, nên thừa số chậm thay đổi một chút trong một dao động, và khối 1 không dừng hẳn.
 :::
 
-Liên kết càng yếu thì hai tần số càng gần nhau, và chu kì phách càng dài. Với liên kết yếu, $k_\mathrm{c} \ll k$, viết tỉ số liên kết của hai con lắc là $\varepsilon = k_\mathrm{c}/k = k_\mathrm{c}L/(mg)$. Khi đó $\omega_2 = \omega_1\sqrt{1 + 2\varepsilon} \approx \omega_1(1 + \varepsilon)$, và
+Liên kết càng yếu thì hai tần số càng gần nhau, và chu kì phách càng dài. Với liên kết yếu, $k_\mathrm{c} \ll k$, viết [tỉ số liên kết]{.idx} của hai con lắc là $\varepsilon = k_\mathrm{c}/k = k_\mathrm{c}L/(mg)$. Khi đó $\omega_2 = \omega_1\sqrt{1 + 2\varepsilon} \approx \omega_1(1 + \varepsilon)$, và
 $$ \omega_2 - \omega_1 \approx \varepsilon\,\omega_1, \qquad T_\mathrm{b} \approx \frac{T_0}{\varepsilon}, $$ {#eq:cpl-weak}
 trong đó $T_0 = 2\pi/\omega_1$ là chu kì của một con lắc đứng riêng. Một liên kết bằng một phần trăm cho chu kì phách khoảng một trăm dao động. Vậy một liên kết yếu có tác dụng lớn, nếu ta chờ đủ lâu. Toàn bộ năng lượng của con lắc 1 truyền sang con lắc 2, dù liên kết yếu đến đâu. Chỉ thời gian truyền phụ thuộc vào liên kết.
 
@@ -71,7 +71,7 @@ Năng lượng truyền từ con lắc 1 sang con lắc 2 và trở lại một 
 Các năng lượng $E_1$ và $E_2$ của hai con lắc ở @fig:cpl-beats theo thời gian, tính theo phần của năng lượng toàn phần $E$, trong hai chu kì phách. Đường nét đứt là tổng $E_1 + E_2$.
 :::
 
-Năng lượng truyền từ con lắc này sang con lắc kia bằng cách nào, khi mỗi con lắc tuân theo định luật Newton tại mỗi thời điểm? Lò xo liên kết thực hiện công lên mỗi con lắc. Lúc đầu, con lắc 2 đứng yên, và lò xo đẩy nó một chút ở mỗi dao động của con lắc 1, vào đúng những lúc làm dao động của nó lớn dần. Đây là sự cộng hưởng ở Chương 3: con lắc 2 được kích thích ở chính tần số của nó. Lực của lò xo lên con lắc 2 đi trước độ dời của nó một phần tư chu kì, như một lực kích thích ở cộng hưởng, nên lực này thực hiện công dương trong mỗi dao động. Sau đó con lắc 2 kéo ngược lại con lắc 1 và lấy năng lượng của nó. Khi chuyển động của con lắc 2 lớn và chuyển động của con lắc 1 bằng không, pha của lực đẩy đã đổi nửa chu kì, và sự truyền năng lượng đổi chiều.
+Năng lượng truyền từ con lắc này sang con lắc kia bằng cách nào, khi mỗi con lắc tuân theo định luật Newton tại mỗi thời điểm? Lò xo liên kết thực hiện công lên mỗi con lắc. Lúc đầu, con lắc 2 đứng yên, và lò xo đẩy nó một chút ở mỗi dao động của con lắc 1, vào đúng những lúc làm dao động của nó lớn dần. Đây là sự [cộng hưởng]{.idx} ở Chương 3: con lắc 2 được kích thích ở chính tần số của nó. Lực của lò xo lên con lắc 2 đi trước độ dời của nó một phần tư chu kì, như một lực kích thích ở cộng hưởng, nên lực này thực hiện công dương trong mỗi dao động. Sau đó con lắc 2 kéo ngược lại con lắc 1 và lấy năng lượng của nó. Khi chuyển động của con lắc 2 lớn và chuyển động của con lắc 1 bằng không, pha của lực đẩy đã đổi nửa chu kì, và sự truyền năng lượng đổi chiều.
 
 Trong các tọa độ chuẩn, không có gì thay đổi. Theo @eq:cpl-mode-energy, $E_{q_1}$ và $E_{q_2}$ không đổi, mỗi đại lượng bằng một nửa năng lượng toàn phần với điều kiện ban đầu này. Năng lượng di chuyển giữa các con lắc, nhưng không di chuyển giữa các mode. Phách chỉ sinh ra từ việc hai mode đi vào và ra khỏi sự đồng pha.
 
@@ -85,14 +85,14 @@ Trả lời ba câu hỏi dự đoán ở phần mở đầu của chương.
 
 ## Phách trong âm thanh
 
-Phách không cần liên kết. Mọi tổng của hai dao động có tần số gần nhau đều có phách. Hai nốt \qty{440}{Hz} và \qty{444}{Hz} chơi cùng lúc nghe như một nốt \qty{442}{Hz}, có độ to tăng và giảm bốn lần mỗi giây (@fig:cpl-sound-beats). Tai nghe đường bao như một nhịp đập chậm. Với âm thanh, @eq:cpl-beat-period cho tần số phách $f_\mathrm{b} = |f_2 - f_1|$, với dấu giá trị tuyệt đối vì nốt nào cũng có thể là nốt cao hơn.
+Phách không cần liên kết. Mọi tổng của hai dao động có tần số gần nhau đều có phách. Hai nốt \qty{440}{Hz} và \qty{444}{Hz} chơi cùng lúc nghe như một nốt \qty{442}{Hz}, có [độ to]{.idx} tăng và giảm bốn lần mỗi giây (@fig:cpl-sound-beats). Tai nghe đường bao như một nhịp đập chậm. Với âm thanh, @eq:cpl-beat-period cho tần số phách $f_\mathrm{b} = |f_2 - f_1|$, với dấu giá trị tuyệt đối vì nốt nào cũng có thể là nốt cao hơn.
 
 ::: figure fig:cpl-sound-beats {fig=m2-04-sound-beats width=1}
 Tổng của hai âm có biên độ bằng nhau ở \qty{440}{Hz} và \qty{444}{Hz}. (a) \qty{10}{ms} đầu tiên: tổng trông như một âm duy nhất. (b) Giây đầu tiên: đường bao tăng và giảm với chu kì phách $T_\mathrm{b} = \qty{0.25}{s}$.
 :::
 
 ::: example ex:cpl-guitar (Lên dây đàn ghita bằng phách)
-Dây La của một cây đàn ghita phải phát âm \qty{110}{Hz}. Một máy chỉnh âm phát một âm đúng \qty{110}{Hz}, và hai âm cùng nhau cho tần số phách \qty{0.50}{Hz}. Tìm các tần số có thể có của dây đàn, và nói cách tìm ra tần số nào là đúng.
+Dây La của một cây [đàn ghita]{.idx key="đàn guitar!lên dây bằng phách"} phải phát âm \qty{110}{Hz}. Một [máy chỉnh âm]{.idx} phát một âm đúng \qty{110}{Hz}, và hai âm cùng nhau cho tần số phách \qty{0.50}{Hz}. Tìm các tần số có thể có của dây đàn, và nói cách tìm ra tần số nào là đúng.
 
 Dây đàn có $f = \qty{110}{Hz} \pm f_\mathrm{b}$, nên là \qty{109.5}{Hz} hoặc \qty{110.5}{Hz}. Độ to tăng và giảm một lần trong $T_\mathrm{b} = 1/f_\mathrm{b} = \qty{2.0}{s}$. Sai số là $f_\mathrm{b}/(\qty{110}{Hz}) = \qty{0.45}{\%}$ của tần số. Để tìm dấu, lên dây căng hơn một chút, việc này làm tăng tần số của dây. Nếu phách chậm lại, dây đã bị thấp, ở \qty{109.5}{Hz}. Nếu phách nhanh hơn, dây đã bị cao. Người chơi đàn vặn khóa đàn cho đến khi hết phách.
 :::

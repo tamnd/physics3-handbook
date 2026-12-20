@@ -1,12 +1,12 @@
 ---
 title: Các quan niệm sai
 source: content/M2-oscillations-and-waves/01-harmonic-oscillator/07-sho-misconceptions.md
-source_hash: "c30a75bd"
+source_hash: "71fd7d7a"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
 
-Năm ý tưởng sai về dao động tử là phổ biến, cả ở những sinh viên giải được các bài toán của chương này. Mỗi ý tưởng dưới đây đi kèm với bằng chứng chống lại nó.
+Năm [ý tưởng sai]{.idx key="quan niệm sai!về dao động tử"} về dao động tử là phổ biến, cả ở những sinh viên giải được các bài toán của chương này. Mỗi ý tưởng dưới đây đi kèm với bằng chứng chống lại nó.
 
 ::: misconception mis:sho-larger-swing-longer (Dao động lớn hơn thì lâu hơn)
 Một dao động lớn hơn có quãng đường dài hơn, nhưng lực tại mỗi điểm cũng lớn hơn theo cùng tỉ lệ, và hai hiệu ứng triệt tiêu nhau. Trên một lò xo tuyến tính, chu kì hoàn toàn không phụ thuộc vào biên độ. Một lần kéo lớn gấp đôi cho cùng một đường cong cao gấp đôi, với các điểm không tại cùng các thời điểm (@fig:sho-scaling, @sec:sho-restoring-force). Ý tưởng này đúng với một con lắc, vì lực của nó không tuyến tính theo góc, nhưng hiệu ứng nhỏ: ở $60^\circ$ chu kì dài hơn 7 phần trăm so với một dao động nhỏ (@ex:sho-pendulum-60, @fig:sho-pendulum-amplitude).

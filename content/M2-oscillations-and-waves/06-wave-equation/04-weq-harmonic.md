@@ -8,11 +8,11 @@ Move the end of a long string up and down in simple harmonic motion, and keep do
 
 Take for $f$ in @eq:weq-general a cosine. The result is
 $$ y(x, t) = A\cos(\omega t - kx - \varphi) . $$ {#eq:weq-harmonic}
-This is a **harmonic wave** moving to $+x$. The amplitude $A$, the angular frequency $\omega$ and the phase constant $\varphi$ have the meanings of Chapter 1. The new number is the wave number $k$ of Chapter 5, in radians per metre.
+This is a **harmonic wave** moving to $+x$. The amplitude $A$, the angular frequency $\omega$ and the phase constant $\varphi$ have the meanings of Chapter 1. The new number is the [wave number]{.idx} $k$ of Chapter 5, in radians per metre.
 
-Look at the wave in two ways, as in @fig:weq-snapshot-history. A snapshot fixes $t$ and draws $y$ against $x$. It is a cosine that repeats when $kx$ grows by $2\pi$. The distance from one crest to the next is the **wavelength**
+Look at the wave in two ways, as in @fig:weq-snapshot-history. A [snapshot]{.idx key="snapshot of a wave"} fixes $t$ and draws $y$ against $x$. It is a cosine that repeats when $kx$ grows by $2\pi$. The distance from one crest to the next is the **wavelength**
 $$ \lambda = \frac{2\pi}{k} . $$
-A history fixes $x$ and draws $y$ against $t$. It is a cosine that repeats when $\omega t$ grows by $2\pi$, after the period $T = 2\pi/\omega$. Each point of the string moves in simple harmonic motion, with the same amplitude and frequency as the hand.
+A [history]{.idx key="history of a wave"} fixes $x$ and draws $y$ against $t$. It is a cosine that repeats when $\omega t$ grows by $2\pi$, after the period $T = 2\pi/\omega$. Each point of the string moves in simple harmonic motion, with the same amplitude and frequency as the hand.
 
 ::: figure fig:weq-snapshot-history {fig=m2-06-snapshot-history width=1 interactive=weq-snapshot-history}
 (a) A snapshot of a harmonic wave: $y$ against $x$ at one time. (b) A history of the same wave: $y$ against $t$ at one place. The two graphs have the same shape. Read the wavelength from one and the period from the other.
@@ -52,7 +52,7 @@ A derivative with respect to $t$ multiplies $e^{i(\omega t - kx)}$ by $i\omega$,
 $$ \omega^2 = v^2 k^2 . $$
 This is the dispersion relation of the string, found in one line. It is a straight line, $\omega = vk$, for every $k$. So all harmonic waves on an ideal string move at the same speed, and a pulse, which is a sum of them, keeps its shape. The chain of @sec:weq-continuum does not have this property, and Chapter 10 treats media that do not.
 
-Quantum physics (Q1) and optics (E3) write a wave to $+x$ as $e^{i(kx - \omega t)}$. This is the complex conjugate of $e^{i(\omega t - kx)}$, and the real parts are the same, $\cos(kx - \omega t) = \cos(\omega t - kx)$. The two forms describe the same wave. With the other form, a time derivative multiplies by $-i\omega$, so the signs of some imaginary parts change. Check which form a book uses before you copy a formula with $i$ in it.
+Quantum physics (Q1) and optics (E3) write a wave to $+x$ as $e^{i(kx - \omega t)}$. This is the [complex conjugate]{.idx} of $e^{i(\omega t - kx)}$, and the real parts are the same, $\cos(kx - \omega t) = \cos(\omega t - kx)$. The two forms describe the same wave. With the other form, a time derivative multiplies by $-i\omega$, so the signs of some imaginary parts change. Check which form a book uses before you copy a formula with $i$ in it.
 
 ::: check chk:weq-harmonic
 1. A wave on a string is $y = (\qty{0.030}{m})\cos((\qty{20}{rad/s})\,t - (\qty{5.0}{rad/m})\,x)$. Find its wavelength, its period, its speed and its direction.

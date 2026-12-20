@@ -7,7 +7,7 @@ A car at $\qty{30}{m/s}$ raises the pitch of its horn by about 10 percent while 
 ::: lab lab:wsp-doppler-swing (A phone on a cord) {kind=home kit=phone}
 *Goal.* Measure the largest and the smallest frequency that a fixed phone hears from a phone that moves on a circle. Find the speed $u_\mathrm{D}$ of the moving phone from the shift, and compare it with the speed $u_\mathrm{circ} = 2\pi r/T$ from the radius $r$ of the circle and the period $T$.
 
-*Kit.* Two phones with the free app phyphox. A padded pouch for a phone that closes with a zip. About $\qty{1.2}{m}$ of strong cord, for example braided nylon cord for $\qty{20}{kg}$ or more. A tape measure. A thermometer, or the temperature from a weather report. A box or a stool. A helper with a stopwatch, for example a third phone. An open space outdoors, such as a lawn, at least $\qty{8}{m}$ across.
+*Kit.* Two phones with the free app [phyphox]{.idx}. A padded pouch for a phone that closes with a zip. About $\qty{1.2}{m}$ of strong cord, for example braided nylon cord for $\qty{20}{kg}$ or more. A tape measure. A thermometer, or the temperature from a weather report. A box or a stool. A helper with a stopwatch, for example a third phone. An open space outdoors, such as a lawn, at least $\qty{8}{m}$ across.
 
 *Set-up.* @fig:wsp-lab-setup shows the set-up to scale.
 
@@ -51,7 +51,7 @@ Here $\theta_\mathrm{c}$, $u_\mathrm{D}$ and $u_\mathrm{circ}$ are local to this
 | 2 | 14.6 | 4076, 4075, 4073, 4073, 4077 | 3930, 3929, 3928, 3930, 3930 |
 | 3 | 11.9 | 4092, 4093, 4093, 4094, 4093 | 3910, 3914, 3911, 3913, 3911 |
 
-@fig:wsp-lab-spectrogram shows the spectrogram that phone B would show in run 2. Each column is the spectrum of a short piece of sound, and the dark band is the tone. @fig:wsp-lab-trace shows the same run as the app shows it: one frequency each $\qty{0.04}{s}$. The frequency goes up and down once in each turn. The fall from $f'_\mathrm{max}$ to $f'_\mathrm{min}$ takes $\qty{0.56}{s}$ and the rise takes $\qty{0.89}{s}$. After the point of $f'_\mathrm{max}$ the phone passes the near side of the circle, where the line of sight turns fast. After the point of $f'_\mathrm{min}$ it passes the far side, where the line of sight turns slowly.
+@fig:wsp-lab-spectrogram shows the [spectrogram]{.idx} that phone B would show in run 2. Each column is the spectrum of a short piece of sound, and the dark band is the tone. @fig:wsp-lab-trace shows the same run as the app shows it: one frequency each $\qty{0.04}{s}$. The frequency goes up and down once in each turn. The fall from $f'_\mathrm{max}$ to $f'_\mathrm{min}$ takes $\qty{0.56}{s}$ and the rise takes $\qty{0.89}{s}$. After the point of $f'_\mathrm{max}$ the phone passes the near side of the circle, where the line of sight turns fast. After the point of $f'_\mathrm{min}$ it passes the far side, where the line of sight turns slowly.
 
 ::: figure fig:wsp-lab-spectrogram {fig=m2-11-lab-spectrogram width=1.0}
 The spectrogram of run 2, computed from a simulated sound, not recorded. Darker means louder, in steps of 6 dB. The dashed lines are the largest and the smallest frequency of the model and the tone $f$. The band is wide because each column uses $\qty{0.128}{s}$ of sound.

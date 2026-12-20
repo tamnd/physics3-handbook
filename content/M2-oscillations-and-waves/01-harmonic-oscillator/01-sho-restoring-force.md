@@ -2,17 +2,17 @@
 title: The linear restoring force
 ---
 
-M1 Chapter 4 put a block of mass $m$ on a spring of constant $k$, on a level table with no friction (@fig:mass-on-spring). Hooke's law, @eq:hooke, gives the force $F_x = -kx$ when the spring is stretched by $x$, and Newton's second law then gives @eq:oscillator, $m\ddot{x} = -kx$. @der:oscillator-solution showed that $x = A\cos(\omega t - \varphi)$ solves this equation for every $A$ and every $\varphi$, with $\omega = \sqrt{k/m}$ (@eq:oscillator-omega). This chapter takes those results as known. It asks what they mean, how far they reach, and whether there are other solutions.
+M1 Chapter 4 put a block of mass $m$ on a spring of constant $k$, on a level table with no friction (@fig:mass-on-spring). [Hooke's law]{.idx}, @eq:hooke, gives the force $F_x = -kx$ when the spring is stretched by $x$, and Newton's second law then gives @eq:oscillator, $m\ddot{x} = -kx$. @der:oscillator-solution showed that $x = A\cos(\omega t - \varphi)$ solves this equation for every $A$ and every $\varphi$, with $\omega = \sqrt{k/m}$ (@eq:oscillator-omega). This chapter takes those results as known. It asks what they mean, how far they reach, and whether there are other solutions.
 
 ## Forces that pull back
 
-The force of the spring always points toward the position $x = 0$, where the block can stay at rest, and its size grows in proportion to the distance from that position. A force that pushes a body back toward a position of equilibrium is a **restoring force**. When its size is proportional to the displacement, it is a linear restoring force. The motion that a linear restoring force gives is **simple harmonic motion**. Divide @eq:oscillator by $m$:
+The force of the spring always points toward the position $x = 0$, where the block can stay at rest, and its size grows in proportion to the distance from that position. A force that pushes a body back toward a position of equilibrium is a **restoring force**. When its size is proportional to the displacement, it is a [linear restoring force]{.idx key="restoring force!linear"}. The motion that a linear restoring force gives is **simple harmonic motion**. Divide @eq:oscillator by $m$:
 $$ \ddot{x} = -\omega_0^2 x , \qquad \omega_0 = \sqrt{\frac{k}{m}} . $$ {#eq:sho}
-The equation says that the acceleration is proportional to the displacement and opposite to it. The constant $\omega_0$ is the natural angular frequency of the oscillator, the angular frequency with which it moves when nothing drives it. M1 wrote $\omega$ for it. This volume writes $\omega_0$, because Chapter 3 drives oscillators at other angular frequencies, and $\omega$ is the angular frequency of the drive there.
+The equation says that the acceleration is proportional to the displacement and opposite to it. The constant $\omega_0$ is the [natural angular frequency]{.idx} of the oscillator, the angular frequency with which it moves when nothing drives it. M1 wrote $\omega$ for it. This volume writes $\omega_0$, because Chapter 3 drives oscillators at other angular frequencies, and $\omega$ is the angular frequency of the drive there.
 
 Few real forces are exactly linear. But near a stable position of equilibrium, almost every restoring force is close to linear. @der:small-oscillations in M1 Chapter 6 showed why. Near a minimum $x_0$ of the potential energy $U$, the graph of $U$ is close to a parabola, so the force $-\mathrm{d}U/\mathrm{d}x$ is close to a straight line through $x_0$. The curvature of the potential at its minimum takes the place of $k$. So @eq:sho describes the small motions of almost every system near a stable equilibrium. That is why this chapter is the first chapter of a volume on oscillations and waves.
 
-@fig:sho-force-curves shows three restoring forces. The steel spring follows its straight line far out. The rubber band gets stiffer when it is stretched far, so its force grows faster than the line. The pendulum gets softer: its restoring force is $mg\sin\theta$, which grows slower than $\theta$. Near zero all three are straight lines, and for small motions all three are simple harmonic.
+@fig:sho-force-curves shows three restoring forces. The steel spring follows its straight line far out. The [rubber band]{.idx} gets stiffer when it is stretched far, so its force grows faster than the line. The pendulum gets softer: its restoring force is $mg\sin\theta$, which grows slower than $\theta$. Near zero all three are straight lines, and for small motions all three are simple harmonic.
 
 ::: figure fig:sho-force-curves {fig=m2-01-force-curves width=1}
 The restoring force against the displacement for three systems: a steel spring, a rubber band that holds a weight, and the weight of a pendulum bob along its arc. Each force is divided by its slope at zero, so the three curves have the same tangent there (dashed). Look at where each curve leaves the tangent, and in which direction.
@@ -43,7 +43,7 @@ A car of mass \qty{1200}{kg} rests on four springs that together have the consta
 
 *Solution.* By @eq:sho, $\omega_0 = \sqrt{k/m} = \sqrt{(\qty{8.0e4}{N/m})/(\qty{1200}{kg})} = \qty{8.16}{rad/s}$, so $T = 2\pi/\omega_0 = \qty{0.770}{s}$ and $f = 1/T = \qty{1.30}{Hz}$. The springs compress by $\Delta = mg/k = (\qty{1200}{kg})(\const{g})/(\qty{8.0e4}{N/m}) = \qty{0.147}{m}$. With the driver, $T = 2\pi\sqrt{(\qty{1280}{kg})/(\qty{8.0e4}{N/m})} = \qty{0.795}{s}$.
 
-*Check.* @eq:sho-sag gives $T = 2\pi\sqrt{(\qty{0.1472}{m})/\const{g}} = \qty{0.770}{s}$, the same. The driver adds 7 percent to the mass and about 3 percent to the period, because $T$ grows as $\sqrt{m}$. This model car bounces for ever after a bump. A real car has a shock absorber at each wheel, which takes the energy away; Chapter 2 is about such losses.
+*Check.* @eq:sho-sag gives $T = 2\pi\sqrt{(\qty{0.1472}{m})/\const{g}} = \qty{0.770}{s}$, the same. The driver adds 7 percent to the mass and about 3 percent to the period, because $T$ grows as $\sqrt{m}$. This model car bounces for ever after a bump. A real car has a [shock absorber]{.idx} at each wheel, which takes the energy away; Chapter 2 is about such losses.
 :::
 
 ::: figure fig:sho-car {fig=m2-01-car width=0.9}
@@ -60,7 +60,7 @@ The first argument uses the form of @eq:sho. Suppose that $x(t)$ solves it. Mult
 Two motions of the same oscillator, let go from rest at $x = A$ and at $x = 2A$. The large curve is the small one stretched up and down; it crosses zero at the same times.
 :::
 
-The second argument uses units. The period can depend only on $m$, $k$ and the amplitude $A$. The unit of $k$ is $\mathrm{N/m} = \mathrm{kg/s^2}$. The only product of powers of $m$ and $k$ with the unit of a time is $\sqrt{m/k}$. The amplitude is the only quantity with the unit metre, so no product of powers that contains it can be a time. So $T = C\sqrt{m/k}$, where $C$ is a pure number; the solution of M1 gives $C = 2\pi$.
+The second argument uses [units]{.idx key="dimensional analysis"}. The period can depend only on $m$, $k$ and the amplitude $A$. The unit of $k$ is $\mathrm{N/m} = \mathrm{kg/s^2}$. The only product of powers of $m$ and $k$ with the unit of a time is $\sqrt{m/k}$. The amplitude is the only quantity with the unit metre, so no product of powers that contains it can be a time. So $T = C\sqrt{m/k}$, where $C$ is a pure number; the solution of M1 gives $C = 2\pi$.
 
 Both arguments fail for a pendulum, and the failures are instructive. The equation of a pendulum contains $\sin\theta$, which is not linear in $\theta$. The amplitude of a pendulum is an angle, a pure number, and a pure number can enter the period through any function. For a spring with the force $-k_3 x^3$ the units argument gives an answer too. The constant $k_3$ has the unit $\mathrm{kg/(m^2\,s^2)}$, and the only time that $m$, $k_3$ and $A$ make is $\sqrt{m/k_3}/A$. A larger swing on such a spring takes less time.
 

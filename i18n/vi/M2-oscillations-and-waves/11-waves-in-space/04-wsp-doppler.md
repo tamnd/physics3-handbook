@@ -1,12 +1,12 @@
 ---
 title: Hiệu ứng Doppler
 source: content/M2-oscillations-and-waves/11-waves-in-space/04-wsp-doppler.md
-source_hash: "f5bfd579"
+source_hash: "f054019e"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
 
-Hãy đứng gần một con đường và nghe một chiếc ô tô bấm còi khi nó chạy qua. Độ cao của tiếng còi cao khi xe đang tới, và tụt xuống khi xe đi qua. Cái còi không thay đổi. Chuyển động của xe làm thay đổi tần số mà bạn nghe thấy. Khi nguồn hay người quan sát một sóng chuyển động, tần số mà người quan sát đo được không phải là tần số của nguồn. Sự thay đổi này là **hiệu ứng Doppler**. Christian Doppler đề xuất nó năm 1842, trong một bài báo về màu sắc của các sao đôi, cho ánh sáng và cho âm thanh [@doppler1842]. Ba năm sau, Buys Ballot kiểm tra nó với những người thổi kèn trên một toa tàu hở, trong khi các nhạc công đứng bên đường ray đánh giá độ cao của âm [@buysballot1845]. Mục này tìm độ dịch tần số cho một nguồn chuyển động, cho một người quan sát chuyển động và cho cả hai, rồi theo dõi chiếc xe chạy qua và một nguồn nhanh hơn âm thanh.
+Hãy đứng gần một con đường và nghe một chiếc ô tô bấm còi khi nó chạy qua. Độ cao của tiếng còi cao khi xe đang tới, và tụt xuống khi xe đi qua. Cái còi không thay đổi. Chuyển động của xe làm thay đổi tần số mà bạn nghe thấy. Khi nguồn hay người quan sát một sóng chuyển động, tần số mà người quan sát đo được không phải là tần số của nguồn. Sự thay đổi này là **hiệu ứng Doppler**. [Christian Doppler]{.idx key="Doppler, Christian"} đề xuất nó năm 1842, trong một bài báo về màu sắc của các sao đôi, cho ánh sáng và cho âm thanh [@doppler1842]. Ba năm sau, [Buys Ballot]{.idx key="Buys Ballot, C. H. D."} kiểm tra nó với những người thổi kèn trên một toa tàu hở, trong khi các nhạc công đứng bên đường ray đánh giá độ cao của âm [@buysballot1845]. Mục này tìm độ dịch tần số cho một nguồn chuyển động, cho một người quan sát chuyển động và cho cả hai, rồi theo dõi chiếc xe chạy qua và một nguồn nhanh hơn âm thanh.
 
 ## Nguồn chuyển động {#sec:wsp-moving-source}
 
@@ -61,7 +61,7 @@ Vì sao việc bên nào chuyển động lại quan trọng? Trong cơ học, c
 
 Gió cho thấy điều này. Cho nguồn và người quan sát đứng yên trên mặt đất trong khi gió thổi từ nguồn tới người quan sát với tốc độ $w$. Trong hệ quy chiếu của không khí, nguồn đi ra xa người quan sát với tốc độ $w$, nên $v_\mathrm{src} = -w$. Người quan sát đi về phía nguồn với tốc độ $w$, nên $v_\mathrm{obs} = w$. Khi đó @eq:wsp-doppler cho $f' = f(v + w)/(v + w) = f$: không có độ dịch. Có thể thấy điều này mà không cần công thức. Khoảng cách giữa nguồn và người quan sát không đổi, nên các đỉnh sóng không thể dồn lại giữa họ: chúng tới thường xuyên như khi chúng rời đi.
 
-Ánh sáng thì khác, vì nó không cần môi trường. Với ánh sáng, chỉ vận tốc của nguồn so với người quan sát là quan trọng. Tập R1 suy ra công thức Doppler của nó từ thuyết tương đối hẹp. Với các tốc độ nhỏ hơn nhiều so với tốc độ ánh sáng, nó cho cùng độ dịch bậc nhất, $f'/f \approx 1 + u/c$.
+Ánh sáng thì khác, vì nó không cần môi trường. Với ánh sáng, chỉ vận tốc của nguồn so với người quan sát là quan trọng. Tập R1 suy ra công thức Doppler của nó từ [thuyết tương đối hẹp]{.idx key="hiệu ứng Doppler!trong thuyết tương đối"}. Với các tốc độ nhỏ hơn nhiều so với tốc độ ánh sáng, nó cho cùng độ dịch bậc nhất, $f'/f \approx 1 + u/c$.
 
 ## Một chiếc xe chạy qua {#sec:wsp-passing-car}
 
@@ -95,11 +95,11 @@ Hai lỗi thường gặp biến mất ở đây. Thứ nhất, độ cao tiến
 
 ## Nón sóng xung kích {#sec:wsp-shock-cone}
 
-@eq:wsp-doppler không còn đúng khi nguồn chuyển động nhanh hơn chính sóng của nó, $v_\mathrm{src} > v$. Khi đó không đỉnh sóng nào vượt lên trước nguồn. @fig:wsp-mach-cone cho thấy các đỉnh sóng tại một thời điểm. Đỉnh sóng phát ra cách đây một thời gian $t$ là một mặt cầu bán kính $vt$ quanh điểm mà nguồn ở lúc đó, cách phía sau nguồn một khoảng $v_\mathrm{src}t$. Mọi mặt cầu này tiếp xúc với một hình nón có đỉnh tại nguồn. Hình nón này là **nón Mach**. Các đỉnh sóng dồn lại trên nó thành một sóng xung kích mỏng. Bán kính $vt$ gặp hình nón theo một góc vuông, nên nửa góc mở $\theta_\mathrm{M}$ của hình nón thỏa mãn
+@eq:wsp-doppler không còn đúng khi nguồn chuyển động nhanh hơn chính sóng của nó, $v_\mathrm{src} > v$. Khi đó không đỉnh sóng nào vượt lên trước nguồn. @fig:wsp-mach-cone cho thấy các đỉnh sóng tại một thời điểm. Đỉnh sóng phát ra cách đây một thời gian $t$ là một mặt cầu bán kính $vt$ quanh điểm mà nguồn ở lúc đó, cách phía sau nguồn một khoảng $v_\mathrm{src}t$. Mọi mặt cầu này tiếp xúc với một hình nón có đỉnh tại nguồn. Hình nón này là **nón Mach**. Các đỉnh sóng dồn lại trên nó thành một [sóng xung kích]{.idx} mỏng. Bán kính $vt$ gặp hình nón theo một góc vuông, nên nửa góc mở $\theta_\mathrm{M}$ của hình nón thỏa mãn
 
 $$ \sin\theta_\mathrm{M} = \frac{v}{v_\mathrm{src}}. $$ {#eq:wsp-mach-angle}
 
-Tỉ số $v_\mathrm{src}/v$ là số Mach của nguồn: một máy bay phản lực bay ở Mach 2 có tốc độ gấp đôi tốc độ âm. Nguồn càng nhanh, hình nón càng hẹp.
+Tỉ số $v_\mathrm{src}/v$ là [số Mach]{.idx} của nguồn: một máy bay phản lực bay ở Mach 2 có tốc độ gấp đôi tốc độ âm. Nguồn càng nhanh, hình nón càng hẹp.
 
 ::: figure fig:wsp-mach-cone {fig=m2-11-mach-cone width=0.9}
 Các đỉnh sóng của một nguồn ở Mach 2 tại một thời điểm. Mỗi đường tròn có tâm ở nơi nguồn đã ở khi nó phát đỉnh sóng đó. Hãy nhìn tam giác vuông của đường tròn lớn nhất: cạnh $vt$, cạnh $v_\mathrm{src}t$, và góc $\theta_\mathrm{M}$ tại nguồn.
@@ -115,11 +115,11 @@ $$ \theta_\mathrm{M} = \arcsin\frac{v}{v_\mathrm{src}} = \qty{30.0}{\degree}. $$
 *Kiểm tra.* Ở Mach 1, công thức cho $90^\circ$: hình nón mở thành một mặt phẳng vuông góc với chuyển động, và các đỉnh sóng dồn lại ngay trước nguồn. Ở các số Mach cao hơn, góc nhỏ dần về không.
 :::
 
-Trên mặt đất, nón của một máy bay phản lực quét qua mặt đất phía sau máy bay. Một người nghe thấy tiếng nổ siêu thanh khi hình nón đi qua, vào bất kì lúc nào máy bay còn bay nhanh hơn âm thanh, chứ không chỉ vào lúc nó vượt qua tốc độ âm. Tiếng quất của một cái roi và tiếng rít của một viên đạn là những nón sóng xung kích nhỏ. Hình chữ V của vệt sóng sau một con thuyền trông giống một nón Mach, nhưng không phải: sóng nước có tán sắc, như @sec:dsp-kelvin cho thấy, và vệt sóng của một con tàu giữ cùng một góc ở mọi tốc độ. Một hạt mang điện đi trong nước nhanh hơn ánh sáng đi trong nước tạo ra một hình nón ánh sáng xanh, ánh sáng Cherenkov, như Tập E3 kể lại.
+Trên mặt đất, nón của một máy bay phản lực quét qua mặt đất phía sau máy bay. Một người nghe thấy [tiếng nổ siêu thanh]{.idx} khi hình nón đi qua, vào bất kì lúc nào máy bay còn bay nhanh hơn âm thanh, chứ không chỉ vào lúc nó vượt qua tốc độ âm. Tiếng quất của một cái [roi]{.idx key="roi, tiếng quất của"} và tiếng rít của một viên đạn là những nón sóng xung kích nhỏ. Hình chữ V của vệt sóng sau một con thuyền trông giống một nón Mach, nhưng không phải: sóng nước có tán sắc, như @sec:dsp-kelvin cho thấy, và vệt sóng của một con tàu giữ cùng một góc ở mọi tốc độ. Một hạt mang điện đi trong nước nhanh hơn ánh sáng đi trong nước tạo ra một hình nón ánh sáng xanh, [ánh sáng Cherenkov]{.idx key="bức xạ Cherenkov"}, như Tập E3 kể lại.
 
 ## Hiệu ứng Doppler của ánh sáng {#sec:wsp-light-doppler}
 
-Ánh sáng cũng có hiệu ứng Doppler. Công thức của nó không phải là @eq:wsp-doppler, vì ánh sáng không có môi trường (@sec:wsp-medium-frame), nhưng với các tốc độ nhỏ, độ dịch là như nhau ở bậc nhất. Tập E3 dùng nó, và Tập R1 suy ra nó. Một súng radar đo tốc độ của một chiếc xe từ độ dịch của sóng vô tuyến mà xe phản xạ. Các nhà thiên văn đo tốc độ của một ngôi sao dọc theo đường ngắm từ độ dịch của các vạch trong quang phổ của nó, và ánh sáng của các thiên hà xa bị dịch về phía tần số thấp hơn, dấu hiệu đầu tiên cho thấy vũ trụ giãn nở.
+Ánh sáng cũng có hiệu ứng Doppler. Công thức của nó không phải là @eq:wsp-doppler, vì ánh sáng không có môi trường (@sec:wsp-medium-frame), nhưng với các tốc độ nhỏ, độ dịch là như nhau ở bậc nhất. Tập E3 dùng nó, và Tập R1 suy ra nó. Một [súng radar]{.idx} đo tốc độ của một chiếc xe từ độ dịch của sóng vô tuyến mà xe phản xạ. Các nhà thiên văn đo tốc độ của một ngôi sao dọc theo đường ngắm từ độ dịch của các vạch trong quang phổ của nó, và ánh sáng của các thiên hà xa bị dịch về phía tần số thấp hơn, dấu hiệu đầu tiên cho thấy vũ trụ giãn nở.
 
 Ví dụ của chính Doppler là sai. Ông nghĩ rằng màu sắc của các sao đôi là do chuyển động của chúng. Nhưng các ngôi sao chuyển động với tốc độ vài chục kilômét mỗi giây, nên $u/c$ vào khoảng $10^{-4}$, quá nhỏ để làm thay đổi một màu mà mắt thấy được. Hơn nữa, độ dịch làm dời toàn bộ quang phổ, kể cả vùng hồng ngoại và tử ngoại, nên một ngôi sao trắng vẫn trắng. Ý tưởng là đúng với âm thanh và, như máy quang phổ cho thấy vài thập kỉ sau, với ánh sáng.
 

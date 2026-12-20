@@ -2,7 +2,7 @@
 title: Misconceptions
 ---
 
-Each block below states a common wrong idea, says why it seems right, and gives the physics that replaces it.
+Each block below states a common [wrong idea]{.idx key="misconceptions!about waves in space"}, says why it seems right, and gives the physics that replaces it.
 
 ::: misconception mis:wsp-drum-harmonics (A drum has a fundamental and harmonics, as a string does)
 *The idea.* Every instrument has a lowest frequency and a series of harmonics at 2, 3 and 4 times that frequency. A drum is one more instrument, so its modes follow the same pattern.
@@ -25,7 +25,7 @@ A car with a horn of $\qty{400}{Hz}$ comes at $\qty{30}{m/s}$ and passes $\qty{1
 :::
 
 ::: misconception mis:wsp-shift-distance (The Doppler shift depends on the distance to the source)
-*The idea.* A source that is near gives a large Doppler shift, and a source that is far away gives a small one. The siren of an ambulance a kilometre away sounds almost at its own pitch.
+*The idea.* A source that is near gives a large Doppler shift, and a source that is far away gives a small one. The [siren]{.idx} of an ambulance a kilometre away sounds almost at its own pitch.
 
 *Why it seems right.* Near the source the shift changes fast, during the pass. Far away it seems to change less, and the sound is faint, so the shift is harder to notice.
 

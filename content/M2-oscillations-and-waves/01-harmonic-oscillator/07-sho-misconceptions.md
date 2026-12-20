@@ -2,7 +2,7 @@
 title: Misconceptions
 ---
 
-Five wrong ideas about the oscillator are common, also among students who can solve the problems of this chapter. Each one below comes with the evidence against it.
+Five [wrong ideas]{.idx key="misconceptions!about the oscillator"} about the oscillator are common, also among students who can solve the problems of this chapter. Each one below comes with the evidence against it.
 
 ::: misconception mis:sho-larger-swing-longer (A larger swing takes longer)
 A larger swing has a longer path, but the force at each point is larger in the same proportion, and the two effects cancel. On a linear spring the period does not depend on the amplitude at all. A pull twice as large gives the same curve twice as tall, with its zeros at the same times (@fig:sho-scaling, @sec:sho-restoring-force). The idea is right for a pendulum, whose force is not linear in the angle, but the effect is small: at $60^\circ$ the period is 7 percent longer than for a small swing (@ex:sho-pendulum-60, @fig:sho-pendulum-amplitude).

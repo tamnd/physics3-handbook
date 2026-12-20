@@ -1,12 +1,12 @@
 ---
 title: Màng
 source: content/M2-oscillations-and-waves/11-waves-in-space/01-wsp-membrane.md
-source_hash: "a69c4dd7"
+source_hash: "5c595350"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
 
-Một mặt trống, lớp vỏ của một bong bóng xà phòng và tấm lưới của một tấm bạt lò xo có một điểm chung. Mỗi thứ là một tấm mỏng, được kéo căng ở các mép. Một **màng** là một tấm như vậy: nó mỏng đến mức độ cứng của nó không đáng kể, và chỉ có lực kéo của lực căng đưa nó trở lại khi nó bị đẩy ra khỏi mặt phẳng của nó. Một màng là sợi dây của Chương 6 thêm một chiều. Mục này viết phương trình sóng của màng, giải nó cho một hình chữ nhật, và tìm hình dạng các mode của nó.
+Một [mặt trống]{.idx key="trống!mặt"}, lớp vỏ của một [bong bóng xà phòng]{.idx key="màng xà phòng"} và tấm lưới của một tấm bạt lò xo có một điểm chung. Mỗi thứ là một tấm mỏng, được kéo căng ở các mép. Một **màng** là một tấm như vậy: nó mỏng đến mức độ cứng của nó không đáng kể, và chỉ có lực kéo của lực căng đưa nó trở lại khi nó bị đẩy ra khỏi mặt phẳng của nó. Một màng là sợi dây của Chương 6 thêm một chiều. Mục này viết phương trình sóng của màng, giải nó cho một hình chữ nhật, và tìm hình dạng các mode của nó.
 
 ## Các lực tác dụng lên một mảnh màng {#sec:wsp-membrane-forces}
 
@@ -27,11 +27,11 @@ Chia cho $\mathrm{d}x\,\mathrm{d}y$:
 $$ \sigma\,\frac{\partial^2 z}{\partial t^2} = S\,\nabla^2 z, \qquad \nabla^2 z = \frac{\partial^2 z}{\partial x^2} + \frac{\partial^2 z}{\partial y^2}. $$ {#eq:wsp-membrane}
 :::
 
-Kí hiệu $\nabla^2$, đọc là "nabla bình phương", là toán tử Laplace: tổng các đạo hàm bậc hai theo mọi hướng của không gian. @eq:wsp-membrane có cùng dạng với phương trình sóng của một sợi dây, $\mu\,\partial^2 y/\partial t^2 = F_\mathrm{T}\,\partial^2 y/\partial x^2$. Khối lượng trên một đơn vị diện tích thay cho khối lượng trên một đơn vị dài, lực căng trên một đơn vị dài thay cho lực căng, và toán tử Laplace thay cho đạo hàm bậc hai. Vì vậy ta chờ đợi các sóng có tốc độ
+Kí hiệu $\nabla^2$, đọc là "nabla bình phương", là [toán tử Laplace]{.idx}: tổng các đạo hàm bậc hai theo mọi hướng của không gian. @eq:wsp-membrane có cùng dạng với phương trình sóng của một sợi dây, $\mu\,\partial^2 y/\partial t^2 = F_\mathrm{T}\,\partial^2 y/\partial x^2$. Khối lượng trên một đơn vị diện tích thay cho khối lượng trên một đơn vị dài, lực căng trên một đơn vị dài thay cho lực căng, và toán tử Laplace thay cho đạo hàm bậc hai. Vì vậy ta chờ đợi các sóng có tốc độ
 $$ v = \sqrt{\frac{S}{\sigma}}. $$ {#eq:wsp-membrane-speed}
 Hãy kiểm tra điều đó với một sóng truyền theo một hướng bất kì trong mặt phẳng, $z = A\cos(k_x x + k_y y - \omega t)$. Mỗi lần lấy đạo hàm theo $x$ lại đưa ra một thừa số $k_x$, nên $\partial^2 z/\partial x^2 = -k_x^2 z$, và tương tự $\partial^2 z/\partial y^2 = -k_y^2 z$ và $\partial^2 z/\partial t^2 = -\omega^2 z$. Khi đó @eq:wsp-membrane cho $\sigma\omega^2 = S(k_x^2 + k_y^2)$, hay $\omega = v\sqrt{k_x^2 + k_y^2}$. Số sóng là $k = \sqrt{k_x^2 + k_y^2}$, nên $\omega = vk$, như trên một sợi dây. Một sóng trên màng có tốc độ $v$ theo mọi hướng.
 
-Một mặt trống bằng chất dẻo Mylar dày $\qty{0.25}{mm}$ có $\sigma \approx \qty{0.35}{kg/m^2}$. Khi được kéo với $S = \qty{2000}{N/m}$, nó truyền sóng với tốc độ khoảng $\qty{76}{m/s}$. Mô hình bỏ qua ba điều. Một tấm thật có độ cứng nhất định, và điều này quan trọng với một tấm kim loại: một tấm kim loại không phải là một màng, và các tấm Chladni của @fig:wsp-opening tuân theo một phương trình khác. Không khí ở hai bên chuyển động cùng màng và làm tăng khối lượng của nó. Và một độ dời lớn làm màng giãn ra và làm thay đổi $S$.
+Một mặt trống bằng chất dẻo [Mylar]{.idx} dày $\qty{0.25}{mm}$ có $\sigma \approx \qty{0.35}{kg/m^2}$. Khi được kéo với $S = \qty{2000}{N/m}$, nó truyền sóng với tốc độ khoảng $\qty{76}{m/s}$. Mô hình bỏ qua ba điều. Một tấm thật có độ cứng nhất định, và điều này quan trọng với một tấm kim loại: một tấm kim loại không phải là một màng, và các [tấm Chladni]{.idx} của @fig:wsp-opening tuân theo một phương trình khác. Không khí ở hai bên chuyển động cùng màng và làm tăng khối lượng của nó. Và một độ dời lớn làm màng giãn ra và làm thay đổi $S$.
 
 ## Màng hình chữ nhật {#sec:wsp-rect}
 
@@ -54,7 +54,7 @@ $$ z_{mn} = A\sin\frac{m\pi x}{L_x}\,\sin\frac{n\pi y}{L_y}\,\cos\omega_{mn} t, 
 Lean kiểm tra rằng mỗi mode của @eq:wsp-rect-modes là nghiệm của @eq:wsp-membrane, và nó bằng không trên bốn cạnh $x = 0$, $x = L_x$, $y = 0$ và $y = L_y$. Nó giả thiết $\sigma \ne 0$, $v^2 = S/\sigma$, $L_x \ne 0$ và $L_y \ne 0$, và kết quả đúng với mọi số tự nhiên $m$ và $n$ và mọi $A$ thực. Lean không kiểm tra phép tách biến, nên nó không chỉ ra rằng không có mode nào khác.
 :::
 
-Bước này được gọi là phương pháp tách biến. Nó biến một phương trình hai biến thành hai phương trình, mỗi phương trình một biến, và mỗi phương trình là phương trình của một sợi dây mà ta đã biết. Math 3.0 trình bày phương pháp này một cách tổng quát (math3:N9). Tần số của các mode là $f_{mn} = \omega_{mn}/(2\pi)$:
+Bước này được gọi là [phương pháp tách biến]{.idx key="tách biến"}. Nó biến một phương trình hai biến thành hai phương trình, mỗi phương trình một biến, và mỗi phương trình là phương trình của một sợi dây mà ta đã biết. Math 3.0 trình bày phương pháp này một cách tổng quát (math3:N9). Tần số của các mode là $f_{mn} = \omega_{mn}/(2\pi)$:
 $$ f_{mn} = \frac{v}{2}\sqrt{\left(\frac{m}{L_x}\right)^2 + \left(\frac{n}{L_y}\right)^2}. $$ {#eq:wsp-rect-frequencies}
 Mode thấp nhất là (1, 1): cả màng chuyển động lên xuống cùng nhau. Tần số của nó tăng khi một trong hai cạnh ngắn đi, như cao độ của một sợi dây tăng khi dây ngắn đi.
 
@@ -83,7 +83,7 @@ Tỉ số so với mode thấp nhất là $f_{21}/f_{11} = 1{,}442$, $f_{12}/f_{
 
 ## Hình vuông và các mode suy biến của nó {#sec:wsp-square}
 
-Cho khung là một hình vuông, $L_x = L_y = L$. Khi đó @eq:wsp-rect-frequencies trở thành $f_{mn} = (v/2L)\sqrt{m^2 + n^2}$, và các mode (2, 1) và (1, 2) có cùng tần số, $(v/2L)\sqrt{5}$. Hai hay nhiều mode có cùng một tần số được gọi là suy biến. Điều này xảy ra với mọi cặp $(m, n)$ và $(n, m)$ với $m \ne n$.
+Cho khung là một hình vuông, $L_x = L_y = L$. Khi đó @eq:wsp-rect-frequencies trở thành $f_{mn} = (v/2L)\sqrt{m^2 + n^2}$, và các mode (2, 1) và (1, 2) có cùng tần số, $(v/2L)\sqrt{5}$. Hai hay nhiều mode có cùng một tần số được gọi là [suy biến]{.idx key="mode!suy biến"}. Điều này xảy ra với mọi cặp $(m, n)$ và $(n, m)$ với $m \ne n$.
 
 Các mode suy biến mang tới một điều mới. @eq:wsp-membrane là tuyến tính, nên tổng của hai nghiệm là một nghiệm. Nếu hai nghiệm là hai mode có cùng $\omega$, cả hai dao động theo $\cos\omega t$, và tổng của chúng cũng dao động theo $\cos\omega t$. Vậy mọi tổ hợp $a\,z_{21} + b\,z_{12}$ cũng là một mode của hình vuông, có cùng tần số, và nó có các đường nút riêng. Lấy $a = b$ và dùng $\sin 2u = 2\sin u\cos u$ (với hình vuông là $0 < x, y < 1$, theo đơn vị $L$):
 $$ \sin 2\pi x\,\sin\pi y + \sin\pi x\,\sin 2\pi y = 2\sin\pi x\,\sin\pi y\,(\cos\pi x + \cos\pi y). $$

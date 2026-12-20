@@ -1,7 +1,7 @@
 ---
 title: Tắt dần yếu, tới hạn và mạnh
 source: content/M2-oscillations-and-waves/02-damping/03-dmp-regimes.md
-source_hash: "9b078df5"
+source_hash: "0b910ceb"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Các nghiệm của @eq:dmp-roots cho ba kiểu chuyển động. Chúng có tê
 
 ## Ba chế độ
 
-Khi $\gamma < 2\omega_0$, các nghiệm là số phức, và chuyển động là @eq:dmp-underdamped: một dao động bên trong một đường bao co dần. Đây là chế độ **tắt dần yếu**. Một chiếc xích đu, một dây đàn guitar và một âm thoa đều tắt dần yếu.
+Khi $\gamma < 2\omega_0$, các nghiệm là số phức, và chuyển động là @eq:dmp-underdamped: một dao động bên trong một đường bao co dần. Đây là chế độ **tắt dần yếu**. Một chiếc xích đu, một dây đàn guitar và một [âm thoa]{.idx} đều tắt dần yếu.
 
 Khi $\gamma > 2\omega_0$, cả hai nghiệm đều thực và âm, và chuyển động là tổng của hai hàm mũ giảm,
 $$ x(t) = C_+e^{s_+t} + C_-e^{s_-t} , \qquad s_\pm = -\frac{\gamma}{2} \pm \sqrt{\frac{\gamma^2}{4} - \omega_0^2} . $$ {#eq:dmp-overdamped}
@@ -19,7 +19,7 @@ $$ x(t) = x_0\,\frac{s_-e^{s_+t} - s_+e^{s_-t}}{s_- - s_+} . $$
 
 Khi $\gamma = 2\omega_0$, hai nghiệm bằng nhau, $s_+ = s_- = -\omega_0$. Ranh giới này giữa hai chế độ là **tắt dần tới hạn**. Với $\gamma = b/m$ và $\omega_0 = \sqrt{k/m}$, giá trị tới hạn của hệ số cản là
 $$ b_\mathrm{c} = 2\sqrt{km} . $$ {#eq:dmp-critical-b}
-Tỉ số $b/b_\mathrm{c} = \gamma/2\omega_0$, gọi là tỉ số tắt dần, cho biết một dao động tử cách tắt dần tới hạn bao xa. Nó nhỏ hơn 1 khi tắt dần yếu và lớn hơn 1 khi tắt dần mạnh.
+Tỉ số $b/b_\mathrm{c} = \gamma/2\omega_0$, gọi là [tỉ số tắt dần]{.idx}, cho biết một dao động tử cách tắt dần tới hạn bao xa. Nó nhỏ hơn 1 khi tắt dần yếu và lớn hơn 1 khi tắt dần mạnh.
 
 Khi hai nghiệm bằng nhau, $e^{s_+t}$ và $e^{s_-t}$ là cùng một hàm, và ta cần một nghiệm thứ hai.
 
@@ -49,13 +49,13 @@ Hàm mũ nhanh tắt ngay, và chuyển động trở về từ từ với tốc
 
 ## Sự trở về nhanh nhất
 
-Sau bao lâu thì khối trở về? Nó không bao giờ tới đúng số không, nên ta hỏi khi nào nó vào một dải nhỏ quanh số không, chẳng hạn 2 % của $x_0$, và ở lại đó. Đây là thời gian ổn định $t_\mathrm{s}$. @fig:dmp-return-time vẽ nó theo $\gamma$, tính từ các nghiệm chính xác.
+Sau bao lâu thì khối trở về? Nó không bao giờ tới đúng số không, nên ta hỏi khi nào nó vào một dải nhỏ quanh số không, chẳng hạn 2 % của $x_0$, và ở lại đó. Đây là [thời gian ổn định]{.idx} $t_\mathrm{s}$. @fig:dmp-return-time vẽ nó theo $\gamma$, tính từ các nghiệm chính xác.
 
 ::: figure fig:dmp-return-time {fig=m2-02-return-time width=1}
 Thời gian ổn định $t_\mathrm{s}$, sau đó chuyển động thả không vận tốc đầu từ $x_0$ ở trong phạm vi 2 % của $x_0$ quanh số không, theo đơn vị $1/\omega_0$, theo $\gamma/\omega_0$. Tắt dần tới hạn ổn định tại $\omega_0t_\mathrm{s} = 5{,}83$, nhanh nhất trong các chuyển động không đi qua số không. Tắt dần yếu với $\gamma = 1{,}56\,\omega_0$ đi qua số không một lần, vọt lố 2 %, và ổn định tại $3{,}6$.
 :::
 
-Bên phải tắt dần tới hạn, thời gian tăng gần như tỉ lệ với $\gamma$, đúng như nghiệm chậm cho biết. Bên trái, khối đi qua số không, và thời gian nhảy xuống mỗi khi có ít hơn một lần dao động ra khỏi dải. Thời gian nhỏ nhất, $3{,}6/\omega_0$, ở $\gamma \approx 1{,}56\,\omega_0$, thấp hơn tới hạn một chút. Ở đó lần vọt lố đầu tiên lớn bằng dải. Vậy tắt dần tới hạn là sự trở về nhanh nhất không có vọt lố. Nếu cho phép một lần vọt lố lớn bằng dải, tắt dần ít hơn một chút sẽ nhanh hơn. Bảng cho $\omega_0t_\mathrm{s}$ khi thả không vận tốc đầu với ba độ rộng của dải, tính từ các nghiệm chính xác. Các giá trị tốt nhất nằm ở chỗ lần vọt lố bằng dải.
+Bên phải tắt dần tới hạn, thời gian tăng gần như tỉ lệ với $\gamma$, đúng như nghiệm chậm cho biết. Bên trái, khối đi qua số không, và thời gian nhảy xuống mỗi khi có ít hơn một lần dao động ra khỏi dải. Thời gian nhỏ nhất, $3{,}6/\omega_0$, ở $\gamma \approx 1{,}56\,\omega_0$, thấp hơn tới hạn một chút. Ở đó lần [vọt lố]{.idx} đầu tiên lớn bằng dải. Vậy tắt dần tới hạn là sự trở về nhanh nhất không có vọt lố. Nếu cho phép một lần vọt lố lớn bằng dải, tắt dần ít hơn một chút sẽ nhanh hơn. Bảng cho $\omega_0t_\mathrm{s}$ khi thả không vận tốc đầu với ba độ rộng của dải, tính từ các nghiệm chính xác. Các giá trị tốt nhất nằm ở chỗ lần vọt lố bằng dải.
 
 | Dải | $\gamma/\omega_0$ tốt nhất | $\omega_0t_\mathrm{s}$ tốt nhất | tới hạn | $\gamma = 0{,}5\,\omega_0$ | $\gamma = 4\omega_0$ |
 | --- | --- | --- | --- | --- | --- |
@@ -71,13 +71,13 @@ Mặt phẳng pha, $x/x_0$ theo phương ngang và $v/\omega_0x_0$ theo phương
 
 ## Bộ đóng cửa và ô tô
 
-Một bộ đóng cửa tự động, @fig:dmp-door-closer, là một dao động tử tắt dần mà vật nặng là cánh cửa. Một lò xo xoay cánh cửa đóng lại, và một pít-tông đẩy dầu qua một rãnh hẹp. Một van vít đặt độ rộng của rãnh, và do đó đặt độ tắt dần. Khi van mở quá rộng, cánh cửa tắt dần yếu: nó tới khung cửa với tốc độ lớn và sập mạnh. Khi van đóng quá chặt, nó đi từ từ rất lâu. Khi được chỉnh gần tắt dần tới hạn, nó đóng nhanh nhất có thể mà không sập. Khung cửa chặn cánh cửa tại số không, nên ở đây ngay cả một lần vọt lố nhỏ cũng là một cú sập, và mục tiêu là sự trở về nhanh nhất không có vọt lố.
+Một [bộ đóng cửa tự động]{.idx key="bộ đóng cửa"}, @fig:dmp-door-closer, là một dao động tử tắt dần mà vật nặng là cánh cửa. Một lò xo xoay cánh cửa đóng lại, và một pít-tông đẩy dầu qua một rãnh hẹp. Một van vít đặt độ rộng của rãnh, và do đó đặt độ tắt dần. Khi van mở quá rộng, cánh cửa tắt dần yếu: nó tới khung cửa với tốc độ lớn và sập mạnh. Khi van đóng quá chặt, nó đi từ từ rất lâu. Khi được chỉnh gần tắt dần tới hạn, nó đóng nhanh nhất có thể mà không sập. Khung cửa chặn cánh cửa tại số không, nên ở đây ngay cả một lần vọt lố nhỏ cũng là một cú sập, và mục tiêu là sự trở về nhanh nhất không có vọt lố.
 
 ::: figure fig:dmp-door-closer {fig=m2-02-door-closer width=1}
 (a) Mặt cắt của một bộ đóng cửa. Tay đòn của cánh cửa xoay một bánh răng nhỏ, bánh răng đẩy một pít-tông trong một xi lanh dầu, và một lò xo đẩy pít-tông trở lại. Một van đặt độ rộng của rãnh mà dầu chảy qua. (b) Góc của cánh cửa theo $\omega_0t$, từ $90^\circ$ ở trạng thái nghỉ, với $\gamma = 0{,}6\,\omega_0$ (cánh cửa sập vào khung), $\gamma = 2\omega_0$ (tới hạn) và $\gamma = 6\omega_0$ (quá mạnh).
 :::
 
-Một chiếc ô tô đặt trên bốn lò xo, và một bộ giảm xóc bên cạnh mỗi lò xo bơm dầu qua các van. @fig:dmp-car-model cho thấy mô hình của một góc xe.
+Một chiếc ô tô đặt trên bốn lò xo, và một [bộ giảm xóc]{.idx} bên cạnh mỗi lò xo bơm dầu qua các van. @fig:dmp-car-model cho thấy mô hình của một góc xe.
 
 ::: figure fig:dmp-car-model {fig=m2-02-car-model width=1}
 (a) Một phần tư chiếc ô tô: một phần tư thân xe trên một lò xo và một bộ giảm xóc phía trên một bánh xe. (b) Phép thử nảy: thân xe bị ấn xuống một đoạn $x_0$ rồi được thả ra. Với $b/b_\mathrm{c} = 0{,}3$, như ở ô tô con, nó vọt lố 37 % sau $\qty{0.40}{s}$ và ổn định sau một lần nảy. Với tắt dần tới hạn, nó không vọt lố.
@@ -93,9 +93,9 @@ $$ e^{-\gamma T_\mathrm{d}/4} = e^{-0.988} = 0.37 $$
 lần độ ấn, như @fig:dmp-car-model cho thấy. Lần vọt lố tiếp theo bằng $0{,}37^2 = 0{,}14$ lần độ ấn, nên chiếc xe ổn định sau khoảng một lần nảy.
 :::
 
-Vì sao không dùng tắt dần tới hạn? Một bộ giảm xóc cứng truyền mỗi chỗ xóc của mặt đường lên thân xe, còn một bộ mềm hơn cho xe đi êm hơn. Khảo sát của Ślaski cho giá trị khoảng 0,3 với ô tô con, gần 1 với xe đua, loại xe cần độ bám đường hơn là sự êm ái, và dưới 0,1 với một bộ giảm xóc đã mòn [@slaski2011]. Một bộ giảm xóc mòn dễ phát hiện bằng phép thử nảy: chiếc xe chòng chành hai hay ba lần trước khi dừng. Một bộ giảm xóc thật không phải là một bộ giảm chấn bậc nhất đúng nghĩa. Nó cản mạnh hơn khi bị kéo dãn so với khi bị nén, và lực của nó không tỉ lệ với tốc độ [@slaski2011]. Giá trị 0,3 là tỉ số tắt dần hiệu dụng của một mô hình bậc nhất khớp với nó.
+Vì sao không dùng tắt dần tới hạn? Một bộ giảm xóc cứng truyền mỗi chỗ xóc của mặt đường lên thân xe, còn một bộ mềm hơn cho xe đi êm hơn. Khảo sát của [Ślaski]{.idx key="Ślaski, Grzegorz"} cho giá trị khoảng 0,3 với ô tô con, gần 1 với xe đua, loại xe cần độ bám đường hơn là sự êm ái, và dưới 0,1 với một bộ giảm xóc đã mòn [@slaski2011]. Một bộ giảm xóc mòn dễ phát hiện bằng [phép thử nảy]{.idx}: chiếc xe chòng chành hai hay ba lần trước khi dừng. Một bộ giảm xóc thật không phải là một bộ giảm chấn bậc nhất đúng nghĩa. Nó cản mạnh hơn khi bị kéo dãn so với khi bị nén, và lực của nó không tỉ lệ với tốc độ [@slaski2011]. Giá trị 0,3 là tỉ số tắt dần hiệu dụng của một mô hình bậc nhất khớp với nó.
 
-Kim của một đồng hồ đo kim có cùng vấn đề với cánh cửa. Nó cần tới số chỉ của nó nhanh, không dao động quanh số chỉ, nên các đồng hồ đo được chế tạo gần tắt dần tới hạn, và @exr:dmp-meter hỏi điều đó có nghĩa là bao nhiêu giây.
+Kim của một [đồng hồ đo kim]{.idx key="đồng hồ đo!kim"} có cùng vấn đề với cánh cửa. Nó cần tới số chỉ của nó nhanh, không dao động quanh số chỉ, nên các đồng hồ đo được chế tạo gần tắt dần tới hạn, và @exr:dmp-meter hỏi điều đó có nghĩa là bao nhiêu giây.
 
 ::: check chk:dmp-regimes
 1. Một vật $\qty{2.0}{kg}$ treo vào một lò xo $\qty{50}{N/m}$. Tìm $b_\mathrm{c}$.

@@ -1,12 +1,12 @@
 ---
 title: Các quan niệm sai
 source: content/M2-oscillations-and-waves/08-standing-waves/07-stw-misconceptions.md
-source_hash: "480fe08f"
+source_hash: "97d166d7"
 translator: agent:e1ch03
 reviewed_by: ""
 ---
 
-Mỗi khối dưới đây nêu một ý tưởng sai hay gặp, giải thích vì sao nó có vẻ đúng, và đưa ra phần vật lí thay thế nó.
+Mỗi khối dưới đây nêu một [ý tưởng sai]{.idx key="quan niệm sai!về sóng dừng"} hay gặp, giải thích vì sao nó có vẻ đúng, và đưa ra phần vật lí thay thế nó.
 
 ::: misconception mis:stw-no-energy (Sóng dừng không di chuyển, nên nó không chứa năng lượng)
 *Quan niệm.* Một sóng chạy mang năng lượng dọc theo sợi dây, còn một sóng dừng đứng yên tại chỗ. Hình dạng của nó không chạy đi đâu cả, nên nó không có năng lượng, hoặc không có năng lượng nào làm được việc gì.
@@ -29,7 +29,7 @@ Mỗi khối dưới đây nêu một ý tưởng sai hay gặp, giải thích v
 
 *Vì sao có vẻ đúng.* Với một sợi dây, chiều dài đúng là quyết định nốt, và hai đầu sợi dây giống nhau. Một cái ống trông như nhau dù đầu của nó có bị bịt hay không.
 
-*Vật lí.* Đầu ống quyết định loại nút. Một đầu hở là một bụng của độ dịch chuyển, và một đầu kín là một nút của nó. Vì thế ống hở chứa các nửa bước sóng, theo @eq:stw-open-tube, còn ống kín chứa một số lẻ phần tư bước sóng, theo @eq:stw-closed-tube. Ống kín thấp hơn một quãng tám và chỉ có các hoạ âm lẻ. @fig:stw-flute-clarinet so sánh một cây sáo và một kèn clarinet cùng chiều dài. Trong @lab:stw-string-tube nước bịt kín ống. Chiều dài kêu to đầu tiên là một phần tư bước sóng trừ đi phần hiệu chỉnh đầu ống, không phải một nửa bước sóng.
+*Vật lí.* Đầu ống quyết định loại nút. Một đầu hở là một bụng của độ dịch chuyển, và một đầu kín là một nút của nó. Vì thế ống hở chứa các nửa bước sóng, theo @eq:stw-open-tube, còn ống kín chứa một số lẻ phần tư bước sóng, theo @eq:stw-closed-tube. Ống kín thấp hơn một quãng tám và chỉ có các hoạ âm lẻ. @fig:stw-flute-clarinet so sánh một cây sáo và một [kèn clarinet]{.idx} cùng chiều dài. Trong @lab:stw-string-tube nước bịt kín ống. Chiều dài kêu to đầu tiên là một phần tư bước sóng trừ đi phần hiệu chỉnh đầu ống, không phải một nửa bước sóng.
 :::
 
 ::: misconception mis:stw-body-harmonics (Các hoạ âm của một dây đàn guitar do thân đàn tạo ra)
@@ -41,9 +41,9 @@ Mỗi khối dưới đây nêu một ý tưởng sai hay gặp, giải thích v
 :::
 
 ::: misconception mis:stw-gibbs-vanishes (Đủ nhiều số hạng của một chuỗi Fourier sẽ xoá chỗ vọt lố ở một bước nhảy)
-*Quan niệm.* Một chuỗi Fourier hội tụ, nên với đủ nhiều số hạng, tổng riêng của nó khớp với hình dạng ở mọi nơi. Chỗ vọt lố gần một bước nhảy là một sai số mà thêm số hạng sẽ làm nhỏ tuỳ ý.
+*Quan niệm.* Một chuỗi Fourier hội tụ, nên với đủ nhiều số hạng, [tổng riêng]{.idx key="chuỗi Fourier!tổng riêng"} của nó khớp với hình dạng ở mọi nơi. Chỗ vọt lố gần một bước nhảy là một sai số mà thêm số hạng sẽ làm nhỏ tuỳ ý.
 
 *Vì sao có vẻ đúng.* Ở xa bước nhảy, các tổng riêng đúng là tiến về hình dạng, và sai số tại mỗi điểm cố định đúng là tiến về không. Nhiều số hạng hơn thường có nghĩa là một tổng tốt hơn.
 
-*Vật lí.* Gần một bước nhảy, tổng riêng vọt lố khoảng 9 phần trăm của bước nhảy, với bất kì số số hạng nào. Như @fig:stw-gibbs-zoom cho thấy, nhiều số hạng hơn làm chỗ vọt lố hẹp hơn và dời nó lại gần bước nhảy, nhưng không làm nó thấp hơn. Đây là hiện tượng Gibbs của @sec:stw-gibbs. Chuỗi vẫn hội tụ tại mỗi điểm, vì đỉnh vọt lố dời qua mọi điểm cố định. Sai số bình phương trung bình cũng tiến về không, vì chỗ vọt lố trở nên hẹp. Một hình dạng không có bước nhảy, như một lần gảy, không có vọt lố (@sec:stw-convergence).
+*Vật lí.* Gần một bước nhảy, tổng riêng vọt lố khoảng 9 phần trăm của bước nhảy, với bất kì số số hạng nào. Như @fig:stw-gibbs-zoom cho thấy, nhiều số hạng hơn làm chỗ vọt lố hẹp hơn và dời nó lại gần bước nhảy, nhưng không làm nó thấp hơn. Đây là hiện tượng Gibbs của @sec:stw-gibbs. Chuỗi vẫn hội tụ tại mỗi điểm, vì đỉnh vọt lố dời qua mọi điểm cố định. [Sai số bình phương trung bình]{.idx key="sai số!bình phương trung bình"} cũng tiến về không, vì chỗ vọt lố trở nên hẹp. Một hình dạng không có bước nhảy, như một lần gảy, không có vọt lố (@sec:stw-convergence).
 :::

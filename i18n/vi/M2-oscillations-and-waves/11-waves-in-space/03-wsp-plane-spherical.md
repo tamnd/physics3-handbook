@@ -1,7 +1,7 @@
 ---
 title: Sóng phẳng và sóng cầu
 source: content/M2-oscillations-and-waves/11-waves-in-space/03-wsp-plane-spherical.md
-source_hash: "96f8abf0"
+source_hash: "e0c18971"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
@@ -18,13 +18,13 @@ $$ \frac{\partial^2 \psi}{\partial t^2} = v^2 \nabla^2 \psi, \qquad \nabla^2 \ps
 
 ## Sóng phẳng và vectơ sóng {#sec:wsp-plane-waves}
 
-Chọn một hướng, vectơ đơn vị $\hat{\mathbf{n}}$, và một số sóng $k$. Tích của chúng là vectơ sóng $\mathbf{k} = k\hat{\mathbf{n}}$. Sóng
+Chọn một hướng, vectơ đơn vị $\hat{\mathbf{n}}$, và một số sóng $k$. Tích của chúng là [vectơ sóng]{.idx} $\mathbf{k} = k\hat{\mathbf{n}}$. Sóng
 
 $$ \psi = A\cos(\omega t - \mathbf{k}\cdot\mathbf{r}), \qquad \omega = v|\mathbf{k}|, $$ {#eq:wsp-plane-wave}
 
 là một sóng phẳng. Mỗi đạo hàm cấp hai theo không gian cho ra một thừa số: $\partial^2\psi/\partial x^2 = -k_x^2\psi$, và tương tự với $y$ và $z$. Vậy $\nabla^2\psi = -|\mathbf{k}|^2\psi$, còn $\partial^2\psi/\partial t^2 = -\omega^2\psi$. Hai vế của @eq:wsp-wave-3d bằng nhau khi $\omega = v|\mathbf{k}|$, cùng hệ thức như với một sợi dây.
 
-Giá trị của $\psi$ chỉ phụ thuộc vào $\mathbf{r}$ qua $\mathbf{k}\cdot\mathbf{r}$, tức là qua phần của $\mathbf{r}$ theo hướng $\hat{\mathbf{n}}$. Vậy các điểm của một đỉnh sóng nằm trên một mặt phẳng vuông góc với $\mathbf{k}$, và đỉnh sóng kế tiếp cách nó một bước sóng $\lambda = 2\pi/|\mathbf{k}|$ theo hướng $\hat{\mathbf{n}}$. @fig:wsp-plane-wavefronts cho thấy một mặt cắt qua các đỉnh sóng. Một mặt trên đó pha $\omega t - \mathbf{k}\cdot\mathbf{r}$ có cùng một giá trị là một mặt sóng. Khi $t$ tăng, mỗi mặt sóng chuyển động theo hướng $\hat{\mathbf{n}}$ với tốc độ $v$. Dọc theo một đường thẳng bất kì, sóng là một sóng trên dây. Theo hướng $\hat{\mathbf{n}}$, các đỉnh sóng cách nhau $\lambda$. Theo một hướng khác, chúng cách nhau xa hơn.
+Giá trị của $\psi$ chỉ phụ thuộc vào $\mathbf{r}$ qua $\mathbf{k}\cdot\mathbf{r}$, tức là qua phần của $\mathbf{r}$ theo hướng $\hat{\mathbf{n}}$. Vậy các điểm của một đỉnh sóng nằm trên một mặt phẳng vuông góc với $\mathbf{k}$, và đỉnh sóng kế tiếp cách nó một bước sóng $\lambda = 2\pi/|\mathbf{k}|$ theo hướng $\hat{\mathbf{n}}$. @fig:wsp-plane-wavefronts cho thấy một mặt cắt qua các đỉnh sóng. Một mặt trên đó pha $\omega t - \mathbf{k}\cdot\mathbf{r}$ có cùng một giá trị là một [mặt sóng]{.idx}. Khi $t$ tăng, mỗi mặt sóng chuyển động theo hướng $\hat{\mathbf{n}}$ với tốc độ $v$. Dọc theo một đường thẳng bất kì, sóng là một sóng trên dây. Theo hướng $\hat{\mathbf{n}}$, các đỉnh sóng cách nhau $\lambda$. Theo một hướng khác, chúng cách nhau xa hơn.
 
 ::: figure fig:wsp-plane-wavefronts {fig=m2-11-plane-wavefronts width=0.8}
 Các đỉnh của một sóng phẳng là các mặt phẳng vuông góc với $\mathbf{k}$, cách nhau một bước sóng. Mọi điểm $P$ trên một đỉnh sóng có cùng phần của $\mathbf{r}$ theo hướng $\mathbf{k}$, nên chúng có cùng pha. Các đỉnh sóng màu xám cho thấy sóng sau đó một phần tư chu kì: mỗi đỉnh sóng đã dời đi theo hướng $\mathbf{k}$.
@@ -99,7 +99,7 @@ Một loa nhỏ phát công suất âm $P = \qty{1.00}{W}$ đều theo mọi hư
 
 $$ I_1 = \frac{P}{4\pi r_1^2} = \qty{0.0796}{W/m^2}, \qquad I_2 = \frac{P}{4\pi r_2^2} = \qty{7.96e-4}{W/m^2}. $$
 
-*Kiểm tra.* Khoảng cách lớn hơn mười lần, nên cường độ nhỏ hơn một trăm lần, và biên độ áp suất nhỏ hơn mười lần. Một âm có công suất $\qty{1}{W}$ là to: Tập M6 đặt các cường độ này lên thang đêxiben. Âm nhỏ nhất mà tai nghe được ở $\qty{1}{kHz}$ có cường độ khoảng $I_0 = \qty{1e-12}{W/m^2}$. Chỉ theo định luật nghịch đảo bình phương, loa sẽ đạt cường độ này ở $r = \sqrt{P/(4\pi I_0)} = \qty{282}{km}$. Không ai nghe được một cái loa ở xa như vậy, nên phải có điều gì khác lấy mất âm thanh. Phần tiếp theo cho biết đó là gì.
+*Kiểm tra.* Khoảng cách lớn hơn mười lần, nên cường độ nhỏ hơn một trăm lần, và biên độ áp suất nhỏ hơn mười lần. Một âm có công suất $\qty{1}{W}$ là to: Tập M6 đặt các cường độ này lên thang [đêxiben]{.idx key="đềxiben"}. [Âm nhỏ nhất mà tai nghe được]{.idx key="ngưỡng nghe"} ở $\qty{1}{kHz}$ có cường độ khoảng $I_0 = \qty{1e-12}{W/m^2}$. Chỉ theo định luật nghịch đảo bình phương, loa sẽ đạt cường độ này ở $r = \sqrt{P/(4\pi I_0)} = \qty{282}{km}$. Không ai nghe được một cái loa ở xa như vậy, nên phải có điều gì khác lấy mất âm thanh. Phần tiếp theo cho biết đó là gì.
 :::
 
 ## Giới hạn của định luật nghịch đảo bình phương {#sec:wsp-inverse-square-limits}
@@ -115,7 +115,7 @@ Cường độ ở khoảng cách $r$ từ một nguồn $\qty{1}{W}$, trên tha
 - *Phản xạ.* Một bức tường hay mặt đất gửi một phần âm thanh trở lại. Một cái loa đặt trên nền cứng phát công suất của nó vào một nửa không gian, nên $I = P/(2\pi r^2)$. Trong một căn phòng, âm thanh phản xạ nhiều lần và lấp đầy căn phòng gần như đều. Âm phản xạ này không giảm theo $r$; mức của nó phụ thuộc vào việc các bức tường hấp thụ bao nhiêu [@pierce2019]. Trong @fig:wsp-intensity-loglog, các bức tường hấp thụ bằng một cửa sổ mở rộng $\qty{75}{m^2}$. Từ $\qty{1.2}{m}$ trở đi, âm phản xạ to hơn âm đi thẳng, và một người nói nghe to như nhau ở mọi chỗ trong phòng.
 - *Hấp thụ.* Không khí biến một phần nhỏ của âm thanh thành nhiệt trên mỗi mét đường đi. Khi đó $I = P e^{-\alpha r}/(4\pi r^2)$, và hệ số hấp thụ $\alpha$ tăng nhanh theo tần số. Ở đây $\alpha$ chỉ dùng trong chương này; nó không phải gia tốc góc của Tập M1. Trong không khí ở $\qty{20}{°C}$ với độ ẩm tương đối $\qty{50}{%}$, các giá trị chuẩn cho $\alpha = \qty{1.07e-3}{m^{-1}}$ ở $\qty{1}{kHz}$: một nửa cường độ bị biến thành nhiệt trên khoảng $\qty{650}{m}$. Ở $\qty{8}{kHz}$, $\alpha = \qty{0.0242}{m^{-1}}$, và một nửa mất đi trên $\qty{29}{m}$ [@iso1993]. Vì thế tiếng sấm ở xa là một tiếng ì ầm trầm: các nốt cao của nó không tới nơi.
 
-Vậy định luật nghịch đảo bình phương là quy luật về năng lượng của một nguồn nhỏ ở ngoài trời, giữa vùng trường gần và khoảng cách mà ở đó sự hấp thụ chiếm ưu thế. Nó cũng đúng cho ánh sáng của một ngôi sao và cho bức xạ của một ăngten nhỏ, như Tập E3 cho thấy, vì cùng một lí do: năng lượng đi qua mỗi mặt cầu.
+Vậy định luật nghịch đảo bình phương là quy luật về năng lượng của một nguồn nhỏ ở ngoài trời, giữa vùng [trường gần]{.idx} và khoảng cách mà ở đó sự hấp thụ chiếm ưu thế. Nó cũng đúng cho ánh sáng của một ngôi sao và cho bức xạ của một ăngten nhỏ, như Tập E3 cho thấy, vì cùng một lí do: năng lượng đi qua mỗi mặt cầu.
 
 ::: check chk:wsp-plane-spherical
 1. Một sóng âm phẳng có $\mathbf{k} = \qty{(0, 0, -20)}{rad/m}$. Nó truyền theo hướng nào, và bước sóng của nó là bao nhiêu?

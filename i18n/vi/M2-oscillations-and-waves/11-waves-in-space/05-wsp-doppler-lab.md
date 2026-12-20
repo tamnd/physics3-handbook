@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: một điện thoại trên sợi dây"
 source: content/M2-oscillations-and-waves/11-waves-in-space/05-wsp-doppler-lab.md
-source_hash: "bd3035c8"
+source_hash: "bb770899"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ Một chiếc ô tô chạy $\qty{30}{m/s}$ nâng độ cao tiếng còi của n
 ::: lab lab:wsp-doppler-swing (Một điện thoại trên sợi dây) {kind=home kit=phone}
 *Mục tiêu.* Đo tần số lớn nhất và nhỏ nhất mà một điện thoại đứng yên nghe được từ một điện thoại chuyển động trên một đường tròn. Tìm tốc độ $u_\mathrm{D}$ của điện thoại chuyển động từ độ dịch, và so sánh nó với tốc độ $u_\mathrm{circ} = 2\pi r/T$ suy ra từ bán kính $r$ của đường tròn và chu kì $T$.
 
-*Dụng cụ.* Hai điện thoại có ứng dụng miễn phí phyphox. Một túi đựng điện thoại có đệm, đóng bằng khoá kéo. Khoảng $\qty{1.2}{m}$ dây bền, ví dụ dây nylon bện chịu được $\qty{20}{kg}$ trở lên. Một thước dây. Một nhiệt kế, hoặc nhiệt độ từ bản tin thời tiết. Một cái hộp hoặc một cái ghế đẩu. Một người giúp có đồng hồ bấm giây, ví dụ một điện thoại thứ ba. Một khoảng trống ngoài trời, như một bãi cỏ, rộng ít nhất $\qty{8}{m}$.
+*Dụng cụ.* Hai điện thoại có ứng dụng miễn phí [phyphox]{.idx}. Một túi đựng điện thoại có đệm, đóng bằng khoá kéo. Khoảng $\qty{1.2}{m}$ dây bền, ví dụ dây nylon bện chịu được $\qty{20}{kg}$ trở lên. Một thước dây. Một nhiệt kế, hoặc nhiệt độ từ bản tin thời tiết. Một cái hộp hoặc một cái ghế đẩu. Một người giúp có đồng hồ bấm giây, ví dụ một điện thoại thứ ba. Một khoảng trống ngoài trời, như một bãi cỏ, rộng ít nhất $\qty{8}{m}$.
 
 *Bố trí.* @fig:wsp-lab-setup vẽ cách bố trí theo đúng tỉ lệ.
 
@@ -55,7 +55,7 @@ $$ \sin\theta_\mathrm{c} = \frac{gT^2}{4\pi^2\ell}, \qquad u_\mathrm{circ} = \fr
 | 2 | 14,6 | 4076; 4075; 4073; 4073; 4077 | 3930; 3929; 3928; 3930; 3930 |
 | 3 | 11,9 | 4092; 4093; 4093; 4094; 4093 | 3910; 3914; 3911; 3913; 3911 |
 
-@fig:wsp-lab-spectrogram cho phổ đồ mà điện thoại B sẽ hiện trong lần đo 2. Mỗi cột là phổ của một đoạn âm ngắn, và dải đậm là âm phát ra. @fig:wsp-lab-trace cho cùng lần đo đó như ứng dụng hiện: một tần số sau mỗi $\qty{0.04}{s}$. Tần số lên xuống một lần trong mỗi vòng. Sự giảm từ $f'_\mathrm{max}$ xuống $f'_\mathrm{min}$ mất $\qty{0.56}{s}$ còn sự tăng mất $\qty{0.89}{s}$. Sau điểm của $f'_\mathrm{max}$, điện thoại đi qua phía gần của đường tròn, nơi đường ngắm quay nhanh. Sau điểm của $f'_\mathrm{min}$, nó đi qua phía xa, nơi đường ngắm quay chậm.
+@fig:wsp-lab-spectrogram cho [phổ đồ]{.idx} mà điện thoại B sẽ hiện trong lần đo 2. Mỗi cột là phổ của một đoạn âm ngắn, và dải đậm là âm phát ra. @fig:wsp-lab-trace cho cùng lần đo đó như ứng dụng hiện: một tần số sau mỗi $\qty{0.04}{s}$. Tần số lên xuống một lần trong mỗi vòng. Sự giảm từ $f'_\mathrm{max}$ xuống $f'_\mathrm{min}$ mất $\qty{0.56}{s}$ còn sự tăng mất $\qty{0.89}{s}$. Sau điểm của $f'_\mathrm{max}$, điện thoại đi qua phía gần của đường tròn, nơi đường ngắm quay nhanh. Sau điểm của $f'_\mathrm{min}$, nó đi qua phía xa, nơi đường ngắm quay chậm.
 
 ::: figure fig:wsp-lab-spectrogram {fig=m2-11-lab-spectrogram width=1.0}
 Phổ đồ của lần đo 2, tính từ một âm mô phỏng, không phải ghi âm thật. Càng đậm càng to, theo các bậc 6 dB. Các đường nét đứt là tần số lớn nhất và nhỏ nhất của mô hình và âm $f$. Dải rộng vì mỗi cột dùng $\qty{0.128}{s}$ âm.

@@ -36,7 +36,7 @@ The kinetic energy, the potential energy and their sum against time, over two pe
 
 ## The means over a period
 
-The mean of a quantity $g(t)$ over one period is
+The [mean]{.idx key="mean over a period"} of a quantity $g(t)$ over one period is
 $$ \langle g \rangle = \frac{1}{T}\int_0^T g(t)\,\mathrm{d}t . $$
 The means of $K$ and $U$ need the means of $\cos^2$ and $\sin^2$.
 
@@ -51,20 +51,20 @@ Thermal physics uses this result for the atoms of a solid, where each atom is a 
 
 ## The energy diagram
 
-M1 Chapter 6 read the motion in a well from its energy diagram (@der:small-oscillations and @fig:small-oscillation-parabola). For the oscillator the well is the parabola $U = \tfrac12 kx^2$, and the energy is a horizontal line at $\tfrac12 kA^2$ (@fig:sho-energy-well). The body can be only where the line is above the parabola, between the turning points $x = \pm A$. At each $x$, the gap between the line and the parabola is the kinetic energy. The ellipses of @fig:sho-phase-plane are the same idea in the phase plane: $\tfrac12 m\dot{x}^2 + \tfrac12 kx^2 = E$ is the equation of an ellipse, one for each value of $E$.
+M1 Chapter 6 read the motion in a well from its [energy diagram]{.idx} (@der:small-oscillations and @fig:small-oscillation-parabola). For the oscillator the well is the parabola $U = \tfrac12 kx^2$, and the energy is a horizontal line at $\tfrac12 kA^2$ (@fig:sho-energy-well). The body can be only where the line is above the parabola, between the turning points $x = \pm A$. At each $x$, the gap between the line and the parabola is the kinetic energy. The ellipses of @fig:sho-phase-plane are the same idea in the phase plane: $\tfrac12 m\dot{x}^2 + \tfrac12 kx^2 = E$ is the equation of an ellipse, one for each value of $E$.
 
 ::: figure fig:sho-energy-well {fig=m2-01-energy-well width=0.8}
 The potential energy of a spring against the position, and the total energy as a horizontal line. The body moves between the two points where the line meets the parabola. At the position $x$, the potential energy is the height of the parabola and the kinetic energy is the gap above it.
 :::
 
 ::: example ex:sho-guitar (The energy of a plucked string)
-The top string of a guitar is steel, \qty{0.30}{mm} thick, with \qty{0.648}{m} between its fixed ends and the tension $F_\mathrm{T} = \qty{101}{N}$. A finger pulls its middle \qty{2.0}{mm} to one side and lets go. Treat the middle of the string as a body on a spring, and find the energy that the finger gives to the string.
+The top [string of a guitar]{.idx key="guitar!string"} is steel, \qty{0.30}{mm} thick, with \qty{0.648}{m} between its fixed ends and the tension $F_\mathrm{T} = \qty{101}{N}$. A finger pulls its middle \qty{2.0}{mm} to one side and lets go. Treat the middle of the string as a body on a spring, and find the energy that the finger gives to the string.
 
 *Solution.* Let the middle of a string of length $L$ be moved by $y$ to the side (@fig:sho-guitar). Each half of the string then makes a small angle $\theta$ with the line of the ends, with $\tan\theta = 2y/L$. Each half pulls on the middle with the tension $F_\mathrm{T}$ along itself, so the two pulls together have the part $2F_\mathrm{T}\sin\theta$ toward the line. For a small angle $\sin\theta \approx \tan\theta = 2y/L$, and the force is
 $$ F = -\frac{4F_\mathrm{T}}{L}\,y . $$
 This is a linear restoring force with $k = 4F_\mathrm{T}/L = 4 \times (\qty{101}{N})/(\qty{0.648}{m}) = \qty{623}{N/m}$. The energy is $\tfrac12 ky^2 = \tfrac12 (\qty{623}{N/m})(\qty{2.0e-3}{m})^2 = \qty{1.25e-3}{J}$.
 
-*Check.* We kept the tension constant. The pull stretches the string by about $2y^2/L = 2(\qty{2.0e-3}{m})^2/(\qty{0.648}{m}) = \qty{12}{\mu m}$. Steel has a Young's modulus of about \qty{200}{GPa}, so this stretch raises the tension of the wire by about \qty{0.3}{N}, 0.3 percent. The lumped model also gives a rough frequency. The string has the mass \qty{0.36}{g}; if about half of it moves with the middle, $\omega_0 = \sqrt{k/(\qty{0.18}{g})}$ gives $f = \qty{296}{Hz}$. The string in fact sounds near \qty{330}{Hz}. A lumped model gets the size right and the number wrong by 10 percent. Chapter 8 treats the string as a wave and gets the exact value.
+*Check.* We kept the tension constant. The pull stretches the string by about $2y^2/L = 2(\qty{2.0e-3}{m})^2/(\qty{0.648}{m}) = \qty{12}{\mu m}$. Steel has a [Young's modulus]{.idx} of about \qty{200}{GPa}, so this stretch raises the tension of the wire by about \qty{0.3}{N}, 0.3 percent. The [lumped model]{.idx} also gives a rough frequency. The string has the mass \qty{0.36}{g}; if about half of it moves with the middle, $\omega_0 = \sqrt{k/(\qty{0.18}{g})}$ gives $f = \qty{296}{Hz}$. The string in fact sounds near \qty{330}{Hz}. A lumped model gets the size right and the number wrong by 10 percent. Chapter 8 treats the string as a wave and gets the exact value.
 :::
 
 ::: figure fig:sho-guitar {fig=m2-01-guitar width=0.9}

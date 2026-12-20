@@ -2,7 +2,7 @@
 title: From the chain to the string
 ---
 
-A string is a chain of beads whose spacing is too small to see. This section takes the equation of the chain from Chapter 5 and lets the spacing go to zero. The equation of each bead becomes one equation for the whole string, and the dispersion relation of the chain becomes a straight line.
+A string is a chain of beads whose spacing is too small to see. This section takes the equation of the chain from Chapter 5 and lets the spacing go to zero. The equation of each bead becomes one equation for the whole string, and the [dispersion relation]{.idx} of the chain becomes a straight line.
 
 ## The chain with a small spacing
 
@@ -10,7 +10,7 @@ Chapter 5 studied a chain of beads of mass $m$, a distance $a$ apart, joined by 
 $$ m\,\frac{\mathrm{d}^2 y_j}{\mathrm{d}t^2} = \kappa\,(y_{j+1} - y_j) - \kappa\,(y_j - y_{j-1}) = \kappa\,(y_{j+1} - 2y_j + y_{j-1}) . $$ {#eq:weq-chain}
 The same equation holds for beads tied on a light cord with the tension $F_\mathrm{T}$, for small sideways motions. The length of cord from bead $j$ to bead $j+1$ pulls on bead $j$ along its own direction. For a small slope, the sideways part of the pull is $F_\mathrm{T}$ times the slope $(y_{j+1} - y_j)/a$. So each length of cord acts as a link with $\kappa = F_\mathrm{T}/a$.
 
-Now make the beads smaller and closer, as in @fig:weq-chain-limit. Keep the length $L$ of the string and its total mass $M$ the same. With $N$ beads, each bead has the mass $m = M/N$, and the spacing is about $a = L/N$. Two combinations stay the same as $N$ grows. One is the mass per length
+Now make the beads smaller and closer, as in @fig:weq-chain-limit. Keep the length $L$ of the string and its total mass $M$ the same. With $N$ beads, each bead has the mass $m = M/N$, and the spacing is about $a = L/N$. Two combinations stay the same as $N$ grows. One is the [mass per length]{.idx}
 $$ \mu = \frac{m}{a} , $$
 in kilograms per metre. The other is the product $\kappa a$. For the beaded cord, $\kappa a = F_\mathrm{T}$, the tension, which does not change when we add beads. For a spring cut into $N$ pieces, each piece is $N$ times as stiff as the whole spring, so again $\kappa a$ stays the same (@sec:weq-string returns to this). The beads get lighter, the links get stiffer, and the spacing goes to zero. The limit of a chain in which $m$ and $a$ go to zero with $m/a$ and $\kappa a$ fixed is the **continuum limit**.
 
@@ -20,7 +20,7 @@ Beaded strings with 8, 16 and 48 beads on the same length, with the same total m
 
 ## The second difference becomes a second derivative
 
-Let the displacements of the beads lie on a smooth curve $y(x)$ at one time, so that $y_j = y(ja)$. The right side of @eq:weq-chain contains the second difference $y_{j+1} - 2y_j + y_{j-1}$ of three neighbouring beads. M1 Chapter 1 met the same combination in time: the second difference of three positions, divided by $\Delta t^2$, gives the acceleration (@eq:second-difference). Here the step is in space. The Taylor series of $y$ about $x = ja$ gives
+Let the displacements of the beads lie on a smooth curve $y(x)$ at one time, so that $y_j = y(ja)$. The right side of @eq:weq-chain contains the [second difference]{.idx} $y_{j+1} - 2y_j + y_{j-1}$ of three neighbouring beads. M1 Chapter 1 met the same combination in time: the second difference of three positions, divided by $\Delta t^2$, gives the acceleration (@eq:second-difference). Here the step is in space. The [Taylor series]{.idx} of $y$ about $x = ja$ gives
 $$ y(x \pm a) = y(x) \pm a\,y'(x) + \frac{a^2}{2}\,y''(x) \pm \frac{a^3}{6}\,y'''(x) + \frac{a^4}{24}\,y''''(x) \pm \dots $$
 Add the two series and subtract $2y(x)$. The odd terms cancel, and
 <!-- phb:allow U003 the primes are derivatives with respect to x, so y'' is in 1/m and y'''' in 1/m^3 -->
@@ -37,7 +37,7 @@ So the net pull $\kappa(y_{j+1} - 2y_j + y_{j-1})$ of the two links always point
 
 ## The wave equation
 
-The displacement of a string depends on two variables: the place $x$ along the string and the time $t$. We write it $y(x, t)$. Its rate of change with $t$ at a fixed $x$ is the partial derivative $\partial y/\partial t$ (math3:N2). It is the sideways velocity of the piece of string at $x$, and $\partial^2 y/\partial t^2$ is its acceleration. The rate of change with $x$ at a fixed $t$ is $\partial y/\partial x$, the slope of the string in a snapshot. Then $\partial^2 y/\partial x^2$ measures how it bends.
+The displacement of a string depends on two variables: the place $x$ along the string and the time $t$. We write it $y(x, t)$. Its rate of change with $t$ at a fixed $x$ is the [partial derivative]{.idx} $\partial y/\partial t$ (math3:N2). It is the sideways velocity of the piece of string at $x$, and $\partial^2 y/\partial t^2$ is its acceleration. The rate of change with $x$ at a fixed $t$ is $\partial y/\partial x$, the slope of the string in a snapshot. Then $\partial^2 y/\partial x^2$ measures how it bends.
 
 ::: derivation der:weq-continuum (From the chain to the wave equation)
 Write @eq:weq-chain for the bead at $x = ja$, with $y_j(t) = y(x, t)$. Its acceleration is $\partial^2 y/\partial t^2$, and by @eq:weq-second-difference the second difference is $a^2\,\partial^2 y/\partial x^2$ plus terms in $a^4$ and higher. Divide both sides by $a$:
@@ -69,14 +69,14 @@ where the last step uses $\sin u \approx u - u^3/6$ for small $u$. Waves on a ch
 (a) The dispersion relation of chains with the spacings $a$, $a/2$ and $a/4$ and the same $v$, each up to the end of its range, and the line $\omega = vk$ of the string (dashed). (b) The speed $\omega/k$ of a harmonic wave on a chain, as a fraction of $v$, against $a/\lambda$. Look at how slowly the curve leaves 1.
 :::
 
-A pulse is a sum of harmonic waves of many wavelengths (Chapter 9 shows how). On a chain the short waves in it move more slowly than the long waves, so the pulse changes its shape as it runs. @fig:weq-chain-pulse shows the result. On the coarse chain the pulse gets lower and leaves a train of short wiggles behind it. On the fine chain it is almost the same as on the string. Chapter 10 treats this spreading, which is called dispersion.
+A pulse is a sum of harmonic waves of many wavelengths (Chapter 9 shows how). On a chain the short waves in it move more slowly than the long waves, so the pulse changes its shape as it runs. @fig:weq-chain-pulse shows the result. On the coarse chain the pulse gets lower and leaves a train of short wiggles behind it. On the fine chain it is almost the same as on the string. Chapter 10 treats this spreading, which is called [dispersion]{.idx}.
 
 ::: figure fig:weq-chain-pulse {fig=m2-06-chain-pulse width=1}
 A smooth pulse of half-width $w$ after it has run a distance $10w$, on a coarse chain with the spacing $a = w$ and on a fine chain with $a = w/4$, computed bead by bead from @eq:weq-chain. The dashed curve is the same pulse on a string. Compare the height of each pulse with the dashed curve, and look behind the coarse pulse.
 :::
 
 ::: simulation sim:weq-chain (The modes of a chain of N beads) {sim=chain}
-The program `sims/M2/chain` finds the normal modes of a chain of $N$ beads with fixed ends. It takes the eigenvalues of the matrix of the chain by Jacobi rotations, and it agrees with the exact formula of Chapter 5 to $3 \times 10^{-14}$ of $\sqrt{\kappa/m}$. A string of the same length $L = (N + 1)a$, mass and tension has the modes $\omega_n = n\pi v/L$ (Chapter 8 derives them). For mode 1 the ratio of the chain to the string is 0.97450 for $N = 3$, 0.99660 for $N = 10$ and 0.99984 for $N = 50$. For mode 3 it is 0.78421, 0.96969 and 0.99858. The mode shapes of the chain are the sine shapes of the string, taken at the beads.
+The program `sims/M2/chain` finds the normal modes of a chain of $N$ beads with fixed ends. It takes the eigenvalues of the matrix of the chain by [Jacobi rotations]{.idx key="Jacobi rotation"}, and it agrees with the exact formula of Chapter 5 to $3 \times 10^{-14}$ of $\sqrt{\kappa/m}$. A string of the same length $L = (N + 1)a$, mass and tension has the modes $\omega_n = n\pi v/L$ (Chapter 8 derives them). For mode 1 the ratio of the chain to the string is 0.97450 for $N = 3$, 0.99660 for $N = 10$ and 0.99984 for $N = 50$. For mode 3 it is 0.78421, 0.96969 and 0.99858. The mode shapes of the chain are the sine shapes of the string, taken at the beads.
 :::
 
 @fig:weq-chain-sim draws these numbers. Mode $n$ has $n$ half wavelengths on the string, so $ka = n\pi/(N + 1)$, and @eq:weq-chain-speed predicts the ratio $1 - (n\pi/(N + 1))^2/24$. For $N = 10$ and $n = 1$ this is $1 - (\pi/11)^2/24 = 0.99660$, the value of the program. Mode 3 has three times the wave number, so its shortfall is nine times as large. The chain is a string for its long modes. Its short modes never reach the string: the highest mode of a chain stays near $2\sqrt{\kappa/m}$, while a string has modes of every frequency.

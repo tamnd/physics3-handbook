@@ -2,11 +2,11 @@
 title: The damped oscillator
 ---
 
-We now add the linear drag of @eq:dmp-linear-drag to the mass on a spring and solve the new equation of motion. The method, a trial exponential with a complex exponent, works for every linear equation of this volume.
+We now add the linear drag of @eq:dmp-linear-drag to the mass on a spring and solve the new equation of motion. The method, a [trial exponential]{.idx key="exponential trial solution"} with a complex exponent, works for every linear equation of this volume.
 
 ## The equation of motion
 
-@fig:dmp-dashpot-fbd shows the model. A block of mass $m$ slides on a table with no friction. A spring of constant $k$ pulls it toward the position of equilibrium, and a dashpot, a piston in a cylinder of oil, gives the drag force $-b\dot{x}$. When the block is to the right of equilibrium and moves to the right, both forces point to the left.
+@fig:dmp-dashpot-fbd shows the model. A block of mass $m$ slides on a table with no friction. A spring of constant $k$ pulls it toward the position of equilibrium, and a [dashpot]{.idx}, a piston in a cylinder of oil, gives the drag force $-b\dot{x}$. When the block is to the right of equilibrium and moves to the right, both forces point to the left.
 
 ::: figure fig:dmp-dashpot-fbd {fig=m2-02-dashpot-fbd width=1}
 (a) A block of mass $m$ joined to a wall by a spring $k$ and a dashpot $b$ side by side; $x$ is its displacement from equilibrium. (b) Its free-body diagram along the table, when $x > 0$ and $v > 0$: the spring force $-kx$ and the drag force $-bv$. The weight and the normal force cancel.
@@ -33,7 +33,7 @@ Try $x = Ce^{st}$ in @eq:dmp-standard, with $C$ a constant length and $s$ a cons
 $$ (s^2 + \gamma s + \omega_0^2)\,Ce^{st} = 0 . $$
 The exponential is never zero, so for $C \ne 0$ the function $Ce^{st}$ is a solution exactly when
 $$ s^2 + \gamma s + \omega_0^2 = 0 . $$ {#eq:dmp-characteristic}
-This is the characteristic equation of the oscillator. Its roots are
+This is the [characteristic equation]{.idx} of the oscillator. Its roots are
 $$ s_\pm = -\frac{\gamma}{2} \pm \sqrt{\frac{\gamma^2}{4} - \omega_0^2} . $$ {#eq:dmp-roots}
 When the two roots differ, every solution is $x = C_+e^{s_+t} + C_-e^{s_-t}$, with $C_\pm$ fixed by $x(0)$ and $\dot{x}(0)$.
 :::

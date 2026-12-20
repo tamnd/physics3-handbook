@@ -2,7 +2,7 @@
 title: Phase and group velocity
 ---
 
-A harmonic wave $y = A\cos(\omega t - kx)$ has the amplitude $A$, the wave number $k = 2\pi/\lambda$, where $\lambda$ is the wavelength, and the angular frequency $\omega$. A medium does not carry every pair of $k$ and $\omega$. For each wave number it allows one angular frequency, and the rule $\omega(k)$ is the dispersion relation of the medium (Chapter 5). On a string with the tension $F_\mathrm{T}$ and the mass per length $\mu$, Chapter 6 found $\omega = vk$ with $v = \sqrt{F_\mathrm{T}/\mu}$: the graph of $\omega(k)$ is a straight line through the origin. On the chain of beads of Chapter 5 the graph bends. This section shows what the bend does to a wave.
+A harmonic wave $y = A\cos(\omega t - kx)$ has the amplitude $A$, the wave number $k = 2\pi/\lambda$, where $\lambda$ is the wavelength, and the angular frequency $\omega$. A medium does not carry every pair of $k$ and $\omega$. For each wave number it allows one angular frequency, and the rule $\omega(k)$ is the [dispersion relation]{.idx} of the medium (Chapter 5). On a string with the tension $F_\mathrm{T}$ and the mass per length $\mu$, Chapter 6 found $\omega = vk$ with $v = \sqrt{F_\mathrm{T}/\mu}$: the graph of $\omega(k)$ is a straight line through the origin. On the [chain of beads]{.idx key="chain of beads!dispersion of"} of Chapter 5 the graph bends. This section shows what the bend does to a wave.
 
 ## The speed of a crest {#sec:dsp-phase-velocity}
 
@@ -24,14 +24,14 @@ Add two harmonic waves with the same amplitude $A$ and the close wave numbers $k
 (a) Two waves with the wave numbers $k_1$ and $k_2$, close to each other. (b) Their sum at $t = 0$ (grey) and at a later time $t_1$ (red), with the envelope of the later sum (dashed). This example has $v_\mathrm{g} = v_\mathrm{p}/2$, as on deep water. Follow the crest that starts at the top of the middle group: at $t_1$ it is no longer at the top. On the web page you change the dispersion relation, and the crests and the envelope move at their two speeds.
 :::
 
-This is the picture of beats in Chapter 4, now in space instead of in time. The groups move, and the next derivation finds their speed.
+This is the picture of [beats]{.idx key="beats!in space"} in Chapter 4, now in space instead of in time. The groups move, and the next derivation finds their speed.
 
 ::: derivation der:dsp-group-velocity (The speed of the groups)
 The two waves are $y_1 = A\cos(\omega_1t - k_1x)$ and $y_2 = A\cos(\omega_2t - k_2x)$. Write their mean values and their differences as
 $$ \bar{k} = \frac{k_1 + k_2}{2}, \quad \bar{\omega} = \frac{\omega_1 + \omega_2}{2}, \quad \Delta k = k_2 - k_1, \quad \Delta\omega = \omega_2 - \omega_1. $$
 Chapter 4 used the identity that turns a sum of two cosines into a product: $\cos\theta_1 + \cos\theta_2$ is twice the cosine of half the difference times the cosine of half the sum. Here $\theta_1 = \omega_1t - k_1x$ and $\theta_2 = \omega_2t - k_2x$. Half their sum is $\bar{\omega}t - \bar{k}x$, and half their difference is $(\Delta k\,x - \Delta\omega\,t)/2$. The cosine is an even function, so the sign does not matter, and
 $$ y_1 + y_2 = 2A\cos\left(\frac{\Delta k\,x - \Delta\omega\,t}{2}\right)\cos(\bar{\omega}t - \bar{k}x). $$ {#eq:dsp-two-wave-sum}
-The second factor is the carrier: a harmonic wave with the mean wave number. Its crests move at $\bar{\omega}/\bar{k}$, which is the phase velocity at $\bar{k}$ when $\Delta k$ is small. The first factor changes slowly with $x$ because $\Delta k$ is small. It is the envelope, and it sets the height of the carrier at each place. The envelope depends on $x$ and $t$ only through the combination $\Delta k\,x - \Delta\omega\,t$. So a point of fixed height on the envelope, for example a node, keeps $\Delta k\,x - \Delta\omega\,t$ fixed, and it moves at the speed $\Delta\omega/\Delta k$.
+The second factor is the [carrier]{.idx key="wave packet!carrier"}: a harmonic wave with the mean wave number. Its crests move at $\bar{\omega}/\bar{k}$, which is the phase velocity at $\bar{k}$ when $\Delta k$ is small. The first factor changes slowly with $x$ because $\Delta k$ is small. It is the [envelope]{.idx key="wave packet!envelope"}, and it sets the height of the carrier at each place. The envelope depends on $x$ and $t$ only through the combination $\Delta k\,x - \Delta\omega\,t$. So a point of fixed height on the envelope, for example a node, keeps $\Delta k\,x - \Delta\omega\,t$ fixed, and it moves at the speed $\Delta\omega/\Delta k$.
 
 Now let $k_2$ come close to $k_1$. The ratio $\Delta\omega/\Delta k$ is the slope of the chord between two points of the graph of $\omega(k)$. As $\Delta k \to 0$ the chord becomes the tangent, and by the definition of the derivative the speed of the envelope becomes
 $$ v_\mathrm{g} = \frac{\mathrm{d}\omega}{\mathrm{d}k}. $$ {#eq:dsp-group-velocity}

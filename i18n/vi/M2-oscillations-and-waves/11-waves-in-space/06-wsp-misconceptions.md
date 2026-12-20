@@ -1,12 +1,12 @@
 ---
 title: Quan niệm sai
 source: content/M2-oscillations-and-waves/11-waves-in-space/06-wsp-misconceptions.md
-source_hash: "b13f1eb4"
+source_hash: "e352c0ee"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
 
-Mỗi khối dưới đây nêu một quan niệm sai thường gặp, giải thích vì sao nó có vẻ đúng, và đưa ra kiến thức vật lí thay thế nó.
+Mỗi khối dưới đây nêu một [quan niệm sai]{.idx key="quan niệm sai!về sóng trong không gian"} thường gặp, giải thích vì sao nó có vẻ đúng, và đưa ra kiến thức vật lí thay thế nó.
 
 ::: misconception mis:wsp-drum-harmonics (Cái trống có một âm cơ bản và các họa âm, như một sợi dây)
 *Quan niệm.* Mọi nhạc cụ đều có một tần số thấp nhất và một dãy họa âm ở 2, 3 và 4 lần tần số đó. Cái trống là thêm một nhạc cụ nữa, nên các mode của nó theo cùng quy luật đó.
@@ -29,7 +29,7 @@ Một ô tô có còi $\qty{400}{Hz}$ chạy tới với $\qty{30}{m/s}$ và đi
 :::
 
 ::: misconception mis:wsp-shift-distance (Độ dịch Doppler phụ thuộc vào khoảng cách tới nguồn)
-*Quan niệm.* Một nguồn ở gần cho một độ dịch Doppler lớn, và một nguồn ở xa cho một độ dịch nhỏ. Còi của một xe cứu thương cách một kilômét nghe gần như đúng cao độ riêng của nó.
+*Quan niệm.* Một nguồn ở gần cho một độ dịch Doppler lớn, và một nguồn ở xa cho một độ dịch nhỏ. [Còi]{.idx key="còi"} của một xe cứu thương cách một kilômét nghe gần như đúng cao độ riêng của nó.
 
 *Vì sao có vẻ đúng.* Gần nguồn, độ dịch thay đổi nhanh, trong lúc nguồn đi qua. Ở xa, nó có vẻ thay đổi ít hơn, và âm nhỏ, nên độ dịch khó nhận ra hơn.
 

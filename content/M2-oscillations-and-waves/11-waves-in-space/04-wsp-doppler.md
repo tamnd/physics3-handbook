@@ -2,7 +2,7 @@
 title: The Doppler effect
 ---
 
-Stand near a road and listen to a car that sounds its horn as it passes. The pitch is high while the car comes, and it drops as the car goes by. The horn does not change. The motion of the car changes the frequency that you hear. When the source or the observer of a wave moves, the frequency that the observer measures is not the frequency of the source. This change is the **Doppler effect**. Christian Doppler proposed it in 1842, in a paper on the colours of double stars, for light and for sound [@doppler1842]. Three years later Buys Ballot tested it with horn players on an open railway wagon, while musicians beside the track judged the pitch [@buysballot1845]. This section finds the shift for a moving source, for a moving observer and for both, and then follows the passing car and a source that is faster than sound.
+Stand near a road and listen to a car that sounds its horn as it passes. The pitch is high while the car comes, and it drops as the car goes by. The horn does not change. The motion of the car changes the frequency that you hear. When the source or the observer of a wave moves, the frequency that the observer measures is not the frequency of the source. This change is the **Doppler effect**. [Christian Doppler]{.idx key="Doppler, Christian"} proposed it in 1842, in a paper on the colours of double stars, for light and for sound [@doppler1842]. Three years later [Buys Ballot]{.idx key="Buys Ballot, C. H. D."} tested it with horn players on an open railway wagon, while musicians beside the track judged the pitch [@buysballot1845]. This section finds the shift for a moving source, for a moving observer and for both, and then follows the passing car and a source that is faster than sound.
 
 ## A moving source {#sec:wsp-moving-source}
 
@@ -57,7 +57,7 @@ Why does it matter which one moves? In mechanics only the relative velocity of t
 
 A wind shows this. Let the source and the observer stand still on the ground while the wind blows from the source to the observer at the speed $w$. In the frame of the air, the source moves away from the observer at $w$, so $v_\mathrm{src} = -w$. The observer moves toward the source at $w$, so $v_\mathrm{obs} = w$. Then @eq:wsp-doppler gives $f' = f(v + w)/(v + w) = f$: no shift. The same follows without a formula. The distance between the source and the observer does not change, so crests cannot pile up between them: they arrive as often as they leave.
 
-Light is different, because it needs no medium. For light, only the velocity of the source relative to the observer matters. Volume R1 derives its Doppler formula from special relativity. For speeds much smaller than the speed of light it gives the same first-order shift, $f'/f \approx 1 + u/c$.
+Light is different, because it needs no medium. For light, only the velocity of the source relative to the observer matters. Volume R1 derives its Doppler formula from [special relativity]{.idx key="Doppler effect!in relativity"}. For speeds much smaller than the speed of light it gives the same first-order shift, $f'/f \approx 1 + u/c$.
 
 ## A passing car {#sec:wsp-passing-car}
 
@@ -91,11 +91,11 @@ Two common errors disappear here. First, the pitch of a car that comes nearer do
 
 ## The shock cone {#sec:wsp-shock-cone}
 
-@eq:wsp-doppler fails when the source moves faster than its own waves, $v_\mathrm{src} > v$. Then no crest gets ahead of the source. @fig:wsp-mach-cone shows the crests at one instant. The crest sent a time $t$ ago is a sphere of radius $vt$ round the point where the source was then, a distance $v_\mathrm{src}t$ behind the source. All these spheres touch one cone with its tip at the source. This cone is the **Mach cone**. The crests pile up on it into a thin shock wave. The radius $vt$ meets the cone at a right angle, so the half angle $\theta_\mathrm{M}$ of the cone obeys
+@eq:wsp-doppler fails when the source moves faster than its own waves, $v_\mathrm{src} > v$. Then no crest gets ahead of the source. @fig:wsp-mach-cone shows the crests at one instant. The crest sent a time $t$ ago is a sphere of radius $vt$ round the point where the source was then, a distance $v_\mathrm{src}t$ behind the source. All these spheres touch one cone with its tip at the source. This cone is the **Mach cone**. The crests pile up on it into a thin [shock wave]{.idx}. The radius $vt$ meets the cone at a right angle, so the half angle $\theta_\mathrm{M}$ of the cone obeys
 
 $$ \sin\theta_\mathrm{M} = \frac{v}{v_\mathrm{src}}. $$ {#eq:wsp-mach-angle}
 
-The ratio $v_\mathrm{src}/v$ is the Mach number of the source: a jet at Mach 2 flies at twice the speed of sound. The faster the source, the narrower the cone.
+The ratio $v_\mathrm{src}/v$ is the [Mach number]{.idx} of the source: a jet at Mach 2 flies at twice the speed of sound. The faster the source, the narrower the cone.
 
 ::: figure fig:wsp-mach-cone {fig=m2-11-mach-cone width=0.9}
 The crests of a source at Mach 2 at one instant. Each circle is centred where the source was when it sent that crest. Look at the right triangle of the largest circle: the side $vt$, the side $v_\mathrm{src}t$, and the angle $\theta_\mathrm{M}$ at the source.
@@ -111,11 +111,11 @@ $$ \theta_\mathrm{M} = \arcsin\frac{v}{v_\mathrm{src}} = \qty{30.0}{\degree}. $$
 *Check.* At Mach 1 the formula gives $90^\circ$: the cone opens into a plane at right angles to the motion, and the crests pile up directly in front of the source. At higher Mach numbers the angle shrinks toward zero.
 :::
 
-On the ground, the cone of a jet sweeps over the land behind the jet. A listener hears a sonic boom when the cone passes over, at any time while the jet flies faster than sound, and not only at the moment it passes the speed of sound. The crack of a whip and the snap of a bullet are small shock cones. The V of the wake behind a boat looks like a Mach cone, but it is not one. Water waves are dispersive, as @sec:dsp-kelvin shows, and the wake of a ship keeps the same angle at each speed. A charged particle that moves through water faster than light moves in water makes a cone of blue light, the Cherenkov light, as Volume E3 tells.
+On the ground, the cone of a jet sweeps over the land behind the jet. A listener hears a [sonic boom]{.idx} when the cone passes over, at any time while the jet flies faster than sound, and not only at the moment it passes the speed of sound. The crack of a [whip]{.idx key="whip, crack of"} and the snap of a bullet are small shock cones. The V of the wake behind a boat looks like a Mach cone, but it is not one. Water waves are dispersive, as @sec:dsp-kelvin shows, and the wake of a ship keeps the same angle at each speed. A charged particle that moves through water faster than light moves in water makes a cone of blue light, the [Cherenkov light]{.idx key="Cherenkov radiation"}, as Volume E3 tells.
 
 ## The Doppler effect of light {#sec:wsp-light-doppler}
 
-Light also shows a Doppler effect. Its formula is not @eq:wsp-doppler, because light has no medium (@sec:wsp-medium-frame), but for small speeds the shift is the same to first order. Volume E3 uses it, and Volume R1 derives it. A radar gun measures the speed of a car from the shift of the radio waves that the car reflects. Astronomers measure the speed of a star along the line of sight from the shift of the lines in its spectrum. The light of far galaxies is shifted to lower frequencies, the first sign that the universe expands.
+Light also shows a Doppler effect. Its formula is not @eq:wsp-doppler, because light has no medium (@sec:wsp-medium-frame), but for small speeds the shift is the same to first order. Volume E3 uses it, and Volume R1 derives it. A [radar gun]{.idx} measures the speed of a car from the shift of the radio waves that the car reflects. Astronomers measure the speed of a star along the line of sight from the shift of the lines in its spectrum. The light of far galaxies is shifted to lower frequencies, the first sign that the universe expands.
 
 Doppler's own example was wrong. He thought that the colours of double stars came from their motion. But the stars move at tens of kilometres per second, so $u/c$ is about $10^{-4}$, far too small to change a colour that the eye sees. And the shift moves the whole spectrum, the infrared and the ultraviolet included, so a white star stays white. The idea was right for sound and, as the spectroscope showed a few decades later, for light.
 

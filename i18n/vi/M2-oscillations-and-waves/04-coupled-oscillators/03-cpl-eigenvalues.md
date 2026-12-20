@@ -1,7 +1,7 @@
 ---
 title: Bài toán trị riêng
 source: content/M2-oscillations-and-waves/04-coupled-oscillators/03-cpl-eigenvalues.md
-source_hash: "7f24294c"
+source_hash: "07b088f1"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Xếp các độ dời thành một cột $\mathbf{x} = (x_1, x_2)$. Khi đó ha
 $$ \mathsf{M}\ddot{\mathbf{x}} = -\mathsf{K}\mathbf{x}, \qquad \mathsf{M} = \begin{pmatrix} m_1 & 0 \\ 0 & m_2 \end{pmatrix}, \qquad \mathsf{K} = \begin{pmatrix} k_1 + k_\mathrm{c} & -k_\mathrm{c} \\ -k_\mathrm{c} & k_2 + k_\mathrm{c} \end{pmatrix}. $$ {#eq:cpl-matrix}
 
 ::: definition def:cpl-stiffness-matrix (Ma trận độ cứng và ma trận khối lượng)
-Với một hệ các vật liên kết có các độ dời $\mathbf{x}$, **ma trận độ cứng** $\mathsf{K}$ cho lực của các lò xo, $\mathbf{F} = -\mathsf{K}\mathbf{x}$. Phần tử $\mathsf{K}_{ij}$ của nó là lực lên vật $i$, đổi dấu, khi vật $j$ dời đi một đơn vị độ dài và các vật khác đứng yên ở vị trí cân bằng. Ma trận khối lượng $\mathsf{M}$ có các khối lượng trên đường chéo. Phương trình chuyển động là $\mathsf{M}\ddot{\mathbf{x}} = -\mathsf{K}\mathbf{x}$.
+Với một hệ các vật liên kết có các độ dời $\mathbf{x}$, **ma trận độ cứng** $\mathsf{K}$ cho lực của các lò xo, $\mathbf{F} = -\mathsf{K}\mathbf{x}$. Phần tử $\mathsf{K}_{ij}$ của nó là lực lên vật $i$, đổi dấu, khi vật $j$ dời đi một đơn vị độ dài và các vật khác đứng yên ở vị trí cân bằng. [Ma trận khối lượng]{.idx key="ma trận khối lượng"} $\mathsf{M}$ có các khối lượng trên đường chéo. Phương trình chuyển động là $\mathsf{M}\ddot{\mathbf{x}} = -\mathsf{K}\mathbf{x}$.
 :::
 
 Các chữ $\mathsf{K}$ và $\mathsf{M}$ được viết bằng kiểu chữ không chân, như các ma trận trong Math 3.0 A1 Đại số tuyến tính. Các chữ nghiêng $K$ và $M$ giữ nghĩa của chúng trong M1: một động năng và một khối lượng.
@@ -34,9 +34,9 @@ $$ \mathbf{x}(t) = \mathbf{a}\cos(\omega t - \varphi), $$
 trong đó cột $\mathbf{a} = (a_1, a_2)$ cho dạng của mode: tỉ số của hai biên độ và dấu của chúng. Khi đó $\ddot{\mathbf{x}} = -\omega^2\mathbf{x}$, và @eq:cpl-matrix trở thành $-\omega^2\mathsf{M}\mathbf{a}\cos(\omega t - \varphi) = -\mathsf{K}\mathbf{a}\cos(\omega t - \varphi)$ tại mọi thời điểm, nên
 $$ (\mathsf{K} - \omega^2\mathsf{M})\,\mathbf{a} = \mathbf{0}. $$ {#eq:cpl-eigen}
 
-Đây là một cặp phương trình tuyến tính cho $a_1$ và $a_2$, không có số hạng ở vế phải. Nghiệm $\mathbf{a} = \mathbf{0}$ luôn thỏa mãn, nhưng nó không phải là một chuyển động. Một hệ phương trình tuyến tính với một ma trận vuông có nghiệm khác không chỉ khi định thức của ma trận bằng không (Math 3.0 A1 Đại số tuyến tính). Vậy các tần số riêng là các nghiệm của
+Đây là một cặp phương trình tuyến tính cho $a_1$ và $a_2$, không có số hạng ở vế phải. Nghiệm $\mathbf{a} = \mathbf{0}$ luôn thỏa mãn, nhưng nó không phải là một chuyển động. Một hệ phương trình tuyến tính với một ma trận vuông có nghiệm khác không chỉ khi [định thức]{.idx} của ma trận bằng không (Math 3.0 A1 Đại số tuyến tính). Vậy các tần số riêng là các nghiệm của
 $$ \det(\mathsf{K} - \omega^2\mathsf{M}) = 0. $$ {#eq:cpl-det}
-Với hai vật, @eq:cpl-det là một phương trình bậc hai theo $\omega^2$, có hai nghiệm $\omega_1^2$ và $\omega_2^2$. Với mỗi nghiệm, @eq:cpl-eigen cho tỉ số $a_2/a_1$, tức là dạng của mode đó. Khi mọi khối lượng bằng nhau, $\mathsf{M} = m\mathsf{I}$, và @eq:cpl-eigen trở thành $\mathsf{K}\mathbf{a} = m\omega^2\mathbf{a}$. Khi đó các dạng mode là các vectơ riêng của $\mathsf{K}$, và các giá trị $m\omega^2$ là các trị riêng của nó.
+Với hai vật, @eq:cpl-det là một phương trình bậc hai theo $\omega^2$, có hai nghiệm $\omega_1^2$ và $\omega_2^2$. Với mỗi nghiệm, @eq:cpl-eigen cho tỉ số $a_2/a_1$, tức là dạng của mode đó. Khi mọi khối lượng bằng nhau, $\mathsf{M} = m\mathsf{I}$, và @eq:cpl-eigen trở thành $\mathsf{K}\mathbf{a} = m\omega^2\mathbf{a}$. Khi đó các dạng mode là các [vectơ riêng]{.idx} của $\mathsf{K}$, và các giá trị $m\omega^2$ là các [trị riêng]{.idx} của nó.
 
 ::: derivation der:cpl-eigen (Các mode của hệ đối xứng là các vectơ riêng)
 Với hai khối bằng nhau và hai lò xo ngoài bằng nhau, $\mathsf{M} = m\mathsf{I}$, và
@@ -72,7 +72,7 @@ Trong cả hai mode, khối nặng và khối nhẹ chuyển động với cùng
 
 ## Các mode trực giao với nhau
 
-Các dạng mode trực giao theo một nghĩa khác. Nhân mỗi tích với khối lượng của khối tương ứng: $a_1 b_1 m_1 + a_2 b_2 m_2 = (1)(1)(1) + (1.366)(-0.366)(2) = 0$. Viết bằng ma trận, $\mathbf{a}^\mathsf{T}\mathsf{M}\mathbf{b} = 0$. Điều này đúng cho hai mode bất kì có tần số khác nhau.
+Các dạng mode [trực giao]{.idx key="tính trực giao!của các mode chuẩn"} theo một nghĩa khác. Nhân mỗi tích với khối lượng của khối tương ứng: $a_1 b_1 m_1 + a_2 b_2 m_2 = (1)(1)(1) + (1.366)(-0.366)(2) = 0$. Viết bằng ma trận, $\mathbf{a}^\mathsf{T}\mathsf{M}\mathbf{b} = 0$. Điều này đúng cho hai mode bất kì có tần số khác nhau.
 
 ::: derivation der:cpl-orthogonal (Các mode trực giao với trọng số là các khối lượng)
 Cho $\mathbf{a}$ và $\mathbf{b}$ là dạng của hai mode, với $\mathsf{K}\mathbf{a} = \omega_1^2\mathsf{M}\mathbf{a}$ và $\mathsf{K}\mathbf{b} = \omega_2^2\mathsf{M}\mathbf{b}$. Nhân bên trái phương trình thứ nhất với $\mathbf{b}^\mathsf{T}$ và phương trình thứ hai với $\mathbf{a}^\mathsf{T}$:
@@ -90,13 +90,13 @@ Dạng của hai mode của @ex:cpl-unequal, $\mathbf{a} = (1, 1.37)$ và $\math
 
 Tính trực giao cho ngay biên độ của các mode. Cho các khối bắt đầu đứng yên tại $\mathbf{x}(0)$. Khi đó $\mathbf{x}(t) = c_1\mathbf{a}\cos\omega_1 t + c_2\mathbf{b}\cos\omega_2 t$, và tại $t = 0$, $\mathbf{x}(0) = c_1\mathbf{a} + c_2\mathbf{b}$. Nhân bên trái với $\mathbf{a}^\mathsf{T}\mathsf{M}$. Số hạng chứa $\mathbf{b}$ bằng không, và
 $$ c_1 = \frac{\mathbf{a}^\mathsf{T}\mathsf{M}\,\mathbf{x}(0)}{\mathbf{a}^\mathsf{T}\mathsf{M}\mathbf{a}}, \qquad c_2 = \frac{\mathbf{b}^\mathsf{T}\mathsf{M}\,\mathbf{x}(0)}{\mathbf{b}^\mathsf{T}\mathsf{M}\mathbf{b}}. $$ {#eq:cpl-coefficients}
-Chương 8 tìm một hệ số Fourier theo cách này, với một tổng trên nhiều vật thay cho hai vật.
+Chương 8 tìm một [hệ số Fourier]{.idx} theo cách này, với một tổng trên nhiều vật thay cho hai vật.
 
 ::: check chk:cpl-coefficients
 Các khối của @ex:cpl-unequal bắt đầu đứng yên với $x_1 = 0$ và $x_2 = \qty{1.0}{cm}$. Tìm $c_1$ và $c_2$ từ @eq:cpl-coefficients, và kiểm tra rằng $c_1\mathbf{a} + c_2\mathbf{b} = \mathbf{x}(0)$.
 :::
 
-Phương pháp của mục này không phụ thuộc vào số vật. Với $N$ vật, $\mathsf{K}$ và $\mathsf{M}$ là các ma trận $N \times N$, @eq:cpl-det có $N$ nghiệm, và có $N$ mode, trực giao với nhau với trọng số là các khối lượng. Chương 5 tìm các mode đó cho một chuỗi các vật bằng nhau. M3 Cơ học giải tích viết $\mathsf{K}$ và $\mathsf{M}$ từ thế năng và động năng của một hệ bất kì gần một vị trí cân bằng bền, với các góc và các tọa độ khác thay cho các độ dời.
+Phương pháp của mục này không phụ thuộc vào số vật. Với $N$ vật, $\mathsf{K}$ và $\mathsf{M}$ là các ma trận $N \times N$, @eq:cpl-det có $N$ nghiệm, và có $N$ mode, trực giao với nhau với trọng số là các khối lượng. Chương 5 tìm các mode đó cho một chuỗi các vật bằng nhau. M3 Cơ học giải tích viết $\mathsf{K}$ và $\mathsf{M}$ từ thế năng và động năng của một hệ bất kì gần một vị trí [cân bằng bền]{.idx key="cân bằng!bền"}, với các góc và các tọa độ khác thay cho các độ dời.
 
 ::: simulation sim:cpl-chain (Các mode chuẩn từ các ma trận) {sim=chain}
 Chương trình `chain` tìm các mode chuẩn của các vật nối bằng lò xo dưới dạng các trị riêng và các vectơ riêng của một ma trận lập từ $\mathsf{K}$ và $\mathsf{M}$. Chương trình cũng cho các vật chuyển động, vừa như một tổng các mode, vừa theo từng bước thời gian. Phép thử của nó với hai vật bằng nhau cho $\sqrt{k/m}$ khi cùng pha và $\sqrt{(k + 2k_\mathrm{c})/m}$ khi ngược pha, đúng tới sai số làm tròn của máy tính. Bạn chọn các khối lượng, các hằng số lò xo và số vật. Chương 5 dùng cùng chương trình này cho các chuỗi nhiều vật.

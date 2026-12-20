@@ -2,7 +2,7 @@
 title: Misconceptions
 ---
 
-Five wrong ideas about coupled oscillators are common, also among students who can solve the problems of this chapter. Each one below comes with the evidence against it.
+Five [wrong ideas]{.idx key="misconceptions!about coupled oscillators"} about coupled oscillators are common, also among students who can solve the problems of this chapter. Each one below comes with the evidence against it.
 
 ::: misconception mis:cpl-energy-lost (The pendulums stop and start because energy is lost and found)
 When pendulum 1 comes to rest, its energy has not gone. It is in pendulum 2, which swings most at that instant. By @eq:cpl-beat-energy the sum $E_1 + E_2$ stays the same over a beat period, apart from the small energy of the coupling and the slow loss to the air (@sec:cpl-beats). The energy of each normal mode is constant as well (@eq:cpl-mode-energy). Watch both bottles in the lab of @sec:cpl-coupled-pendulums: one is quiet only when the other swings most.
@@ -17,7 +17,7 @@ A weak coupling gives a slow effect, not a small one. By @eq:cpl-weak the beat p
 :::
 
 ::: misconception mis:cpl-beat-frequency (Beats are a third frequency in the motion)
-The motion of pendulum 1 contains only the two mode frequencies $\omega_1$ and $\omega_2$ (@eq:cpl-beats). The slow rise and fall of its amplitude is the two modes going into and out of step. A sum of two close frequencies looks like one fast oscillation at $\bar\omega$ with a slow envelope (@sec:cpl-beats). A spectrum of $x_1(t)$ shows two peaks, at $\omega_1$ and $\omega_2$, and nothing at $\omega_2 - \omega_1$. For sound the ear hears the envelope as a throb, but the air carries only the two tones (@fig:cpl-sound-beats).
+The motion of pendulum 1 contains only the two mode frequencies $\omega_1$ and $\omega_2$ (@eq:cpl-beats). The slow rise and fall of its amplitude is the two modes going into and out of step. A sum of two close frequencies looks like one fast oscillation at $\bar\omega$ with a slow envelope (@sec:cpl-beats). A [spectrum]{.idx} of $x_1(t)$ shows two peaks, at $\omega_1$ and $\omega_2$, and nothing at $\omega_2 - \omega_1$. For sound the ear hears the envelope as a throb, but the air carries only the two tones (@fig:cpl-sound-beats).
 :::
 
 ::: misconception mis:cpl-one-frequency (Two equal pendulums with a coupling have one frequency)

@@ -1,7 +1,7 @@
 ---
 title: Chuỗi Fourier
 source: content/M2-oscillations-and-waves/08-standing-waves/04-stw-fourier-series.md
-source_hash: "b0f2c23b"
+source_hash: "c27118cd"
 translator: agent:e1ch03
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ $$ y_0(x) = \sum_{n=1}^{\infty} b_n\sin\frac{n\pi x}{L} . $$ {#eq:stw-sine-serie
 Các số $b_n$ là các **hệ số Fourier** của $y_0$. Chúng có cùng đơn vị với $y_0$.
 :::
 
-Mỗi số hạng bằng không tại $x = 0$ và tại $x = L$, nên tổng này hợp với một sợi dây có hai đầu cố định. Năm 1753 Daniel Bernoulli viết chuyển động của dây thành một tổng các mode, còn Euler thì không tin rằng một tổng các hàm sin trơn lại có thể tạo ra một hình dạng có góc gãy. Trong công trình về nhiệt, gửi Viện Hàn lâm Paris năm 1807 và in năm 1822, Fourier chỉ ra cách tính các hệ số của một hình dạng bất kì [@fourier1822]. Chứng minh rằng tổng này cho lại đúng hình dạng ban đầu ra đời muộn hơn; phát biểu của nó nằm ở cuối mục này.
+Mỗi số hạng bằng không tại $x = 0$ và tại $x = L$, nên tổng này hợp với một sợi dây có hai đầu cố định. Năm 1753 [Daniel Bernoulli]{.idx key="Bernoulli, Daniel"} viết chuyển động của dây thành một tổng các mode, còn [Euler]{.idx key="Euler, Leonhard"} thì không tin rằng một tổng các hàm sin trơn lại có thể tạo ra một hình dạng có góc gãy. Trong công trình về nhiệt, gửi [Viện Hàn lâm Paris]{.idx} năm 1807 và in năm 1822, [Fourier]{.idx key="Fourier, Joseph"} chỉ ra cách tính các hệ số của một hình dạng bất kì [@fourier1822]. Chứng minh rằng tổng này cho lại đúng hình dạng ban đầu ra đời muộn hơn; phát biểu của nó nằm ở cuối mục này.
 
 ## Tính trực giao {#sec:stw-orthogonality}
 
@@ -78,9 +78,9 @@ Các tổng riêng của chuỗi của một sợi dây được gảy tại m�
 
 Một sợi dây không thể có bước nhảy, nhưng một tín hiệu thì có thể, và Chương 9 cần những tín hiệu như vậy. Tín hiệu đơn giản nhất là một hằng số, $y_0(x) = h$ với $0 < x < L$. Chuỗi ở @eq:stw-sine-series bằng không ở cả hai đầu, nên gần mỗi đầu nó phải leo từ $0$ lên $h$ trong một khoảng ngắn. @eq:stw-coefficients cho
 $$ b_n = \frac{2h}{L}\int_0^L \sin\frac{n\pi x}{L}\,\mathrm{d}x = \frac{2h}{n\pi}\left(1 - \cos n\pi\right) = \begin{cases} 4h/(n\pi) & n \text{ odd} , \\ 0 & n \text{ even} . \end{cases} $$ {#eq:stw-square-coefficients}
-Ngoài khoảng này, chuỗi lặp lại hình dạng theo kiểu lộn ngược: nó bằng $-h$ khi $-L < x < 0$, và cứ thế tiếp tục. Vậy chuỗi là một sóng vuông, nhảy từ $-h$ lên $h$ tại mỗi đầu dây. Các hệ số của nó chỉ giảm theo $1/n$, chậm hơn các hệ số của lần gảy.
+Ngoài khoảng này, chuỗi lặp lại hình dạng theo kiểu lộn ngược: nó bằng $-h$ khi $-L < x < 0$, và cứ thế tiếp tục. Vậy chuỗi là một [sóng vuông]{.idx}, nhảy từ $-h$ lên $h$ tại mỗi đầu dây. Các hệ số của nó chỉ giảm theo $1/n$, chậm hơn các hệ số của lần gảy.
 
-@fig:stw-square-partial vẽ các tổng riêng $S_N(x) = \sum_{n=1}^{N} b_n\sin(n\pi x/L)$ với $N = 1, 3, 9, 27$. Ở giữa, chúng ổn định quanh $h$. Gần mỗi bước nhảy, chúng vọt lố. Khi $N$ tăng, chỗ vọt lố dịch lại gần bước nhảy hơn và hẹp hơn, nhưng không thấp đi. Độ cao của nó tiến tới khoảng 9 phần trăm bước nhảy, tức là cao hơn $h$ một đoạn $0{,}179h$ với bước nhảy $2h$. Đây là **hiện tượng Gibbs**. Wilbraham tìm ra nó năm 1848 [@wilbraham1848], và Gibbs mô tả lại nó năm 1899 [@gibbs1899]. @fig:stw-gibbs-zoom nhìn bước nhảy qua một chiếc kính lúp.
+@fig:stw-square-partial vẽ các tổng riêng $S_N(x) = \sum_{n=1}^{N} b_n\sin(n\pi x/L)$ với $N = 1, 3, 9, 27$. Ở giữa, chúng ổn định quanh $h$. Gần mỗi bước nhảy, chúng vọt lố. Khi $N$ tăng, chỗ vọt lố dịch lại gần bước nhảy hơn và hẹp hơn, nhưng không thấp đi. Độ cao của nó tiến tới khoảng 9 phần trăm bước nhảy, tức là cao hơn $h$ một đoạn $0{,}179h$ với bước nhảy $2h$. Đây là **hiện tượng Gibbs**. [Wilbraham]{.idx key="Wilbraham, Henry"} tìm ra nó năm 1848 [@wilbraham1848], và [Gibbs]{.idx key="Gibbs, J. Willard"} mô tả lại nó năm 1899 [@gibbs1899]. @fig:stw-gibbs-zoom nhìn bước nhảy qua một chiếc kính lúp.
 
 ::: figure fig:stw-square-partial {fig=m2-08-square-partial width=1 interactive=stw-fourier-partial}
 Các tổng riêng $S_N$ của chuỗi của hằng số $h$ trên $[0, L]$, với $N = 1$, $3$, $9$ và $27$ (màu nhấn), trên sóng vuông mà chuỗi lặp lại (nét đứt màu xám). Hãy nhìn độ cao của đỉnh đầu tiên cạnh mỗi bước nhảy.
@@ -100,7 +100,7 @@ Chỗ vọt lố không có nghĩa là chuỗi thất bại. Tại mỗi điểm
 Cho $y_0$ trơn từng khúc trên $[0, L]$: $y_0$ và $y_0'$ liên tục, trừ tại một số hữu hạn điểm, nơi chúng có giới hạn hữu hạn từ mỗi phía.
 
 - Tại mỗi điểm $x$ với $0 < x < L$ mà $y_0$ liên tục, chuỗi @eq:stw-sine-series hội tụ về $y_0(x)$. Tại một bước nhảy, chuỗi hội tụ về trung bình của hai giới hạn, $\tfrac12\left[y_0(x^-) + y_0(x^+)\right]$.
-- Khi $y_0$ còn liên tục trên $[0, L]$ và $y_0(0) = y_0(L) = 0$, sự hội tụ là đều: sai số lớn nhất trên toàn khoảng tiến tới không, và không có vọt lố.
+- Khi $y_0$ còn liên tục trên $[0, L]$ và $y_0(0) = y_0(L) = 0$, [sự hội tụ là đều]{.idx key="hội tụ!đều"}: sai số lớn nhất trên toàn khoảng tiến tới không, và không có vọt lố.
 - Các hệ số giảm theo $1/n$ khi hình dạng (hoặc bản sao lộn ngược lặp lại của nó) có bước nhảy, theo $1/n^2$ khi nó có góc gãy, và nhanh hơn khi nó trơn hơn.
 :::
 

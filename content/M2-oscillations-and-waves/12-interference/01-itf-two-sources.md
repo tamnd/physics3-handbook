@@ -2,7 +2,7 @@
 title: Two sources
 ---
 
-Two speakers play the same tone. Walk along a line in front of them, and the sound rises and falls: there are loud places and quiet places. This section finds where they are. Both waves reach each point, and the principle of superposition (@sec:weq-linearity) adds them. Their sum depends on how far each wave has travelled. The result is a fixed pattern of loud lines and quiet lines, and a formula for the intensity at each point. The last part shows that the quiet places do not destroy energy.
+Two speakers play the same tone. Walk along a line in front of them, and the sound rises and falls: there are loud places and quiet places. This section finds where they are. Both waves reach each point, and the [principle of superposition]{.idx key="superposition, principle of"} (@sec:weq-linearity) adds them. Their sum depends on how far each wave has travelled. The result is a fixed pattern of loud lines and quiet lines, and a formula for the intensity at each point. The last part shows that the quiet places do not destroy energy.
 
 ## The path difference {#sec:itf-path-difference}
 
@@ -30,13 +30,13 @@ A quiet place is silent only when the two amplitudes are equal. The last part of
 
 ## Loud lines and quiet lines {#sec:itf-hyperbolas}
 
-All the points with one value of $\Delta$ lie on a curve. On it, the difference of the distances to two fixed points stays the same. This is the definition of a hyperbola with the two sources as its foci. In space, the surface of one $\Delta$ is the surface that this hyperbola makes when it turns about the line $S_1 S_2$. In each plane through the two sources it is a hyperbola. The value $\Delta = 0$ gives a straight line, the perpendicular bisector. With $O$ at the origin, the axis $x$ along the perpendicular bisector and $S_1$ at $(0, d/2)$, the branch on the side of $S_1$ is
+All the points with one value of $\Delta$ lie on a curve. On it, the difference of the distances to two fixed points stays the same. This is the definition of a [hyperbola]{.idx key="hyperbola!of quiet points"} with the two sources as its foci. In space, the surface of one $\Delta$ is the surface that this hyperbola makes when it turns about the line $S_1 S_2$. In each plane through the two sources it is a hyperbola. The value $\Delta = 0$ gives a straight line, the perpendicular bisector. With $O$ at the origin, the axis $x$ along the perpendicular bisector and $S_1$ at $(0, d/2)$, the branch on the side of $S_1$ is
 
 $$ \frac{y^2}{(\Delta/2)^2} - \frac{x^2}{d^2/4 - \Delta^2/4} = 1, \qquad y > 0. $$ {#eq:itf-hyperbola}
 
 The size of $\Delta$ can never exceed $d$, because one side of the triangle $S_1 S_2 P$ is never longer than the other two together. So the number of loud and quiet lines is finite. A loud line has $|n| \le d/\lambda$. For two sources less than half a wavelength apart there is no quiet line at all.
 
-@fig:itf-two-sources shows the pattern of the two speakers of @ex:itf-two-speakers. The left panel is a picture of the sum of the two waves at one instant. A ripple tank shows the same picture on water: two dippers tap the water in phase, and a lamp above the tank throws the crests as bright lines onto a screen below. The rings of the two dippers cross. Along some curves a crest of one set always meets a trough of the other, and the water there does not move. These are the quiet lines, and they fan out from between the dippers. The right panel shows the mean intensity, which a microphone or the ear measures.
+@fig:itf-two-sources shows the pattern of the two speakers of @ex:itf-two-speakers. The left panel is a picture of the sum of the two waves at one instant. A [ripple tank]{.idx} shows the same picture on water: two dippers tap the water in phase, and a lamp above the tank throws the crests as bright lines onto a screen below. The rings of the two dippers cross. Along some curves a crest of one set always meets a trough of the other, and the water there does not move. These are the quiet lines, and they fan out from between the dippers. The right panel shows the mean intensity, which a microphone or the ear measures.
 
 ::: figure fig:itf-two-sources {fig=m2-12-two-sources width=1 interactive=itf-two-sources}
 Two sources in phase, seen from above. (a) Look for the curves where the crests (red) of one wave meet the troughs (grey) of the other, and the water stays flat. (b) Follow a dashed quiet line or a solid loud line out from the sources: each is a hyperbola, and far away each becomes a straight line. In the moving figure, drag the sources or change $\lambda$, and watch the lines move.

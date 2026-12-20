@@ -1,12 +1,12 @@
 ---
 title: Vận tốc pha và vận tốc nhóm
 source: content/M2-oscillations-and-waves/10-dispersion/01-dsp-phase-group.md
-source_hash: "2ee0006e"
+source_hash: "3d3009ee"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
 
-Một sóng điều hòa $y = A\cos(\omega t - kx)$ có biên độ $A$, số sóng $k = 2\pi/\lambda$, với $\lambda$ là bước sóng, và tần số góc $\omega$. Một môi trường không cho phép mọi cặp $k$ và $\omega$. Với mỗi số sóng, nó chỉ cho phép một tần số góc, và quy tắc $\omega(k)$ là hệ thức tán sắc của môi trường (Chương 5). Trên một sợi dây có lực căng $F_\mathrm{T}$ và khối lượng trên một đơn vị dài $\mu$, Chương 6 đã tìm được $\omega = vk$ với $v = \sqrt{F_\mathrm{T}/\mu}$: đồ thị của $\omega(k)$ là một đường thẳng đi qua gốc tọa độ. Trên chuỗi hạt của Chương 5, đồ thị bị uốn cong. Mục này cho thấy chỗ uốn cong đó làm gì với một sóng.
+Một sóng điều hòa $y = A\cos(\omega t - kx)$ có biên độ $A$, số sóng $k = 2\pi/\lambda$, với $\lambda$ là bước sóng, và tần số góc $\omega$. Một môi trường không cho phép mọi cặp $k$ và $\omega$. Với mỗi số sóng, nó chỉ cho phép một tần số góc, và quy tắc $\omega(k)$ là [hệ thức tán sắc]{.idx} của môi trường (Chương 5). Trên một sợi dây có lực căng $F_\mathrm{T}$ và khối lượng trên một đơn vị dài $\mu$, Chương 6 đã tìm được $\omega = vk$ với $v = \sqrt{F_\mathrm{T}/\mu}$: đồ thị của $\omega(k)$ là một đường thẳng đi qua gốc tọa độ. Trên [chuỗi hạt]{.idx key="chuỗi hạt!tán sắc của"} của Chương 5, đồ thị bị uốn cong. Mục này cho thấy chỗ uốn cong đó làm gì với một sóng.
 
 ## Tốc độ của một đỉnh sóng {#sec:dsp-phase-velocity}
 
@@ -28,14 +28,14 @@ Cộng hai sóng điều hòa có cùng biên độ $A$ và các số sóng gầ
 (a) Hai sóng có số sóng $k_1$ và $k_2$ gần nhau. (b) Tổng của chúng tại $t = 0$ (xám) và tại một thời điểm sau $t_1$ (đỏ), cùng với đường bao của tổng lúc sau (nét đứt). Ví dụ này có $v_\mathrm{g} = v_\mathrm{p}/2$, như trên nước sâu. Hãy theo dõi đỉnh sóng lúc đầu nằm ở chỗ cao nhất của nhóm giữa: tại $t_1$ nó không còn ở chỗ cao nhất nữa. Trên trang web, bạn thay đổi hệ thức tán sắc, và các đỉnh sóng cùng đường bao chạy với hai tốc độ của chúng.
 :::
 
-Đây là hình ảnh của hiện tượng phách ở Chương 4, nay theo không gian thay vì theo thời gian. Các nhóm sóng chuyển động, và phép suy luận sau đây tìm tốc độ của chúng.
+Đây là hình ảnh của hiện tượng [phách]{.idx key="phách!trong không gian"} ở Chương 4, nay theo không gian thay vì theo thời gian. Các nhóm sóng chuyển động, và phép suy luận sau đây tìm tốc độ của chúng.
 
 ::: derivation der:dsp-group-velocity (Tốc độ của các nhóm sóng)
 Hai sóng là $y_1 = A\cos(\omega_1t - k_1x)$ và $y_2 = A\cos(\omega_2t - k_2x)$. Viết các giá trị trung bình và các hiệu của chúng là
 $$ \bar{k} = \frac{k_1 + k_2}{2}, \quad \bar{\omega} = \frac{\omega_1 + \omega_2}{2}, \quad \Delta k = k_2 - k_1, \quad \Delta\omega = \omega_2 - \omega_1. $$
 Chương 4 đã dùng đẳng thức biến tổng của hai cosin thành tích: $\cos\theta_1 + \cos\theta_2$ bằng hai lần cosin của nửa hiệu nhân với cosin của nửa tổng. Ở đây $\theta_1 = \omega_1t - k_1x$ và $\theta_2 = \omega_2t - k_2x$. Nửa tổng của chúng là $\bar{\omega}t - \bar{k}x$, và nửa hiệu là $(\Delta k\,x - \Delta\omega\,t)/2$. Hàm cosin là hàm chẵn nên dấu không quan trọng, và
 $$ y_1 + y_2 = 2A\cos\left(\frac{\Delta k\,x - \Delta\omega\,t}{2}\right)\cos(\bar{\omega}t - \bar{k}x). $$ {#eq:dsp-two-wave-sum}
-Thừa số thứ hai là sóng mang: một sóng điều hòa có số sóng trung bình. Các đỉnh của nó chạy với tốc độ $\bar{\omega}/\bar{k}$, chính là vận tốc pha tại $\bar{k}$ khi $\Delta k$ nhỏ. Thừa số thứ nhất thay đổi chậm theo $x$ vì $\Delta k$ nhỏ. Đó là đường bao, và nó quyết định độ cao của sóng mang tại mỗi chỗ. Đường bao chỉ phụ thuộc vào $x$ và $t$ qua tổ hợp $\Delta k\,x - \Delta\omega\,t$. Vậy một điểm có độ cao cố định trên đường bao, chẳng hạn một nút, giữ $\Delta k\,x - \Delta\omega\,t$ không đổi, và nó chuyển động với tốc độ $\Delta\omega/\Delta k$.
+Thừa số thứ hai là [sóng mang]{.idx key="bó sóng!sóng mang"}: một sóng điều hòa có số sóng trung bình. Các đỉnh của nó chạy với tốc độ $\bar{\omega}/\bar{k}$, chính là vận tốc pha tại $\bar{k}$ khi $\Delta k$ nhỏ. Thừa số thứ nhất thay đổi chậm theo $x$ vì $\Delta k$ nhỏ. Đó là [đường bao]{.idx key="bó sóng!đường bao"}, và nó quyết định độ cao của sóng mang tại mỗi chỗ. Đường bao chỉ phụ thuộc vào $x$ và $t$ qua tổ hợp $\Delta k\,x - \Delta\omega\,t$. Vậy một điểm có độ cao cố định trên đường bao, chẳng hạn một nút, giữ $\Delta k\,x - \Delta\omega\,t$ không đổi, và nó chuyển động với tốc độ $\Delta\omega/\Delta k$.
 
 Bây giờ cho $k_2$ tiến gần tới $k_1$. Tỉ số $\Delta\omega/\Delta k$ là độ dốc của dây cung nối hai điểm trên đồ thị của $\omega(k)$. Khi $\Delta k \to 0$, dây cung trở thành tiếp tuyến, và theo định nghĩa của đạo hàm, tốc độ của đường bao trở thành
 $$ v_\mathrm{g} = \frac{\mathrm{d}\omega}{\mathrm{d}k}. $$ {#eq:dsp-group-velocity}

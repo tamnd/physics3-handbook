@@ -1,12 +1,12 @@
 ---
 title: Nghiệm d'Alembert
 source: content/M2-oscillations-and-waves/06-wave-equation/03-weq-dalembert.md
-source_hash: "b02cd8f2"
+source_hash: "39dd6327"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
 
-Phương trình sóng có một nghiệm tổng quát đơn giản: một hình dạng bất kì chuyển động sang phải với tốc độ $v$, cộng một hình dạng bất kì chuyển động sang trái với tốc độ $v$. Mục này chỉ ra rằng đó là tất cả các nghiệm, và tìm hai hình dạng từ hình dạng và vận tốc của sợi dây tại một thời điểm. Phương pháp này cho chuyển động của một dây bị gảy và của một dây bị gõ mà không cần gì hơn một cây bút chì.
+Phương trình sóng có một nghiệm tổng quát đơn giản: một hình dạng bất kì chuyển động sang phải với tốc độ $v$, cộng một hình dạng bất kì chuyển động sang trái với tốc độ $v$. Mục này chỉ ra rằng đó là tất cả các nghiệm, và tìm hai hình dạng từ hình dạng và vận tốc của sợi dây tại một thời điểm. Phương pháp này cho chuyển động của một [dây bị gảy]{.idx key="dây!bị gảy"} và của một [dây bị gõ]{.idx key="dây!bị gõ"} mà không cần gì hơn một cây bút chì.
 
 ## Những hình dạng chuyển động
 
@@ -48,7 +48,7 @@ $$ g(x) = \frac{1}{2}\,y_0(x) + \frac{1}{2v}\int_0^x u_0(x')\,\mathrm{d}x' + \fr
 Thay $x + vt$ vào $g$ và $x - vt$ vào $f$, rồi cộng lại. Các hằng số triệt tiêu, và hai tích phân nối lại thành một tích phân từ $x - vt$ đến $x + vt$.
 :::
 
-Kết quả là công thức d'Alembert,
+Kết quả là [công thức d'Alembert]{.idx},
 $$ y(x, t) = \frac{1}{2}\left[y_0(x - vt) + y_0(x + vt)\right] + \frac{1}{2v}\int_{x - vt}^{x + vt} u_0(x')\,\mathrm{d}x' . $$ {#eq:weq-dalembert}
 Nó đúng trên một sợi dây dài tới mức các đầu của nó không có vai trò gì. Chương 7 thêm các đầu vào. Số hạng thứ nhất nói rằng hình dạng lúc đầu tách thành hai nửa, mỗi nửa chuyển động về một phía. Số hạng thứ hai nói rằng vận tốc lúc đầu tạo nên một độ dịch chuyển từ tất cả các điểm nằm trong khoảng cách $vt$.
 
@@ -70,7 +70,7 @@ Một sợi dây thừng dài truyền sóng với tốc độ $v = \qty{10}{m/s
 
 ## Một dây bị gõ
 
-Bây giờ cho sợi dây thẳng lúc đầu, và truyền cho một phần của nó một vận tốc, như búa của đàn piano làm. Đặt $y_0 = 0$, và $u_0 = u$ với $|x| < \ell$ và bằng không ở các chỗ khác. Chỉ còn lại tích phân của @eq:weq-dalembert. Nó bằng $u/(2v)$ nhân với chiều dài của phần khoảng từ $x - vt$ đến $x + vt$ nằm bên trong $|x| < \ell$.
+Bây giờ cho sợi dây thẳng lúc đầu, và truyền cho một phần của nó một vận tốc, như [búa của đàn piano]{.idx key="đàn piano!búa"} làm. Đặt $y_0 = 0$, và $u_0 = u$ với $|x| < \ell$ và bằng không ở các chỗ khác. Chỉ còn lại tích phân của @eq:weq-dalembert. Nó bằng $u/(2v)$ nhân với chiều dài của phần khoảng từ $x - vt$ đến $x + vt$ nằm bên trong $|x| < \ell$.
 
 Tại điểm giữa, $x = 0$, khoảng tích phân dài $2vt$ và nằm bên trong phần bị gõ cho tới khi $vt = \ell$. Vậy điểm giữa nâng lên với tốc độ không đổi $u$: $y(0, t) = (u/2v) \times 2vt = ut$. Sau khi $vt = \ell$, khoảng tích phân chứa cả phần bị gõ, dài $2\ell$, và $y(0, t) = u\ell/v$ với mọi thời điểm sau đó. @fig:weq-hit cho thấy kết quả. Một đỉnh phẳng ở độ cao $u\ell/v$ mở rộng về cả hai phía với tốc độ $v$, và các đoạn dốc có bề rộng $2\ell$ nối nó với phần dây đứng yên. Sợi dây không trở xuống. Một sợi dây dài tới mức các đầu của nó không có vai trò gì giữ lại độ dịch chuyển mà búa đã truyền cho nó.
 
@@ -80,7 +80,7 @@ Một sợi dây thẳng đứng yên có phần giữa, dài $2\ell$, được 
 
 ## Một tín hiệu có thể tới đâu
 
-Các đường thẳng $x - vt$ không đổi trong mặt phẳng của $x$ và $t$ là các đường mà dọc theo chúng $f$ giữ nguyên giá trị. Các đường thẳng $x + vt$ không đổi làm điều tương tự cho $g$. Chúng là các đường đặc trưng của phương trình sóng.
+Các đường thẳng $x - vt$ không đổi trong mặt phẳng của $x$ và $t$ là các đường mà dọc theo chúng $f$ giữ nguyên giá trị. Các đường thẳng $x + vt$ không đổi làm điều tương tự cho $g$. Chúng là các [đường đặc trưng]{.idx key="đường đặc trưng của phương trình sóng"} của phương trình sóng.
 
 @eq:weq-dalembert nói rằng $y(x_0, t_0)$ cần $y_0$ tại hai điểm $x_0 \pm vt_0$ và $u_0$ giữa chúng, và không cần gì khác (@fig:weq-characteristics (a)). Theo chiều ngược lại, một nhiễu động ở một đoạn ngắn gần $x_1$ tới điểm $x$ chỉ sau thời gian $|x - x_1|/v$ (@fig:weq-characteristics (b)). Không tín hiệu nào chuyển động dọc theo sợi dây nhanh hơn $v$. Một cú giật ở một đầu của một sợi dây thừng dài được cảm thấy ở đầu kia chỉ sau thời gian $L/v$, chứ không phải ngay lập tức như ở sợi dây lí tưởng của M1, vốn không có khối lượng.
 

@@ -1,18 +1,18 @@
 ---
 title: Biên độ, tần số và pha
 source: content/M2-oscillations-and-waves/01-harmonic-oscillator/02-sho-solution.md
-source_hash: "be60cd90"
+source_hash: "6fd9a65e"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
 
-Nghiệm của @eq:sho là một hàm côsin chứa ba con số. Mục này đặt tên cho ba con số đó, tìm chúng từ lúc bắt đầu của chuyển động, và chứng minh rằng không có nghiệm nào khác. Sau đó mục này vẽ nghiệm trong hai hình mà phần còn lại của tập sách dùng: đường tròn tham chiếu và mặt phẳng pha.
+Nghiệm của @eq:sho là một hàm côsin chứa ba con số. Mục này đặt tên cho ba con số đó, tìm chúng từ lúc bắt đầu của chuyển động, và chứng minh rằng không có nghiệm nào khác. Sau đó mục này vẽ nghiệm trong hai hình mà phần còn lại của tập sách dùng: đường tròn tham chiếu và [mặt phẳng pha]{.idx}.
 
 ## Ba con số
 
 Viết nghiệm của M1 với tần số góc riêng:
 $$ x(t) = A\cos(\omega_0 t - \varphi) . $$ {#eq:sho-solution}
-**Biên độ** $A$ là độ dịch chuyển lớn nhất. Ta luôn lấy $A \ge 0$, nên vật chuyển động giữa $x = -A$ và $x = +A$. Đối số $\omega_0 t - \varphi$ của hàm côsin là pha của chuyển động. Nó tăng thêm $2\pi$ trong mỗi chu kì, nên chuyển động lặp lại sau $T = 2\pi/\omega_0$. Tốc độ $\omega_0$ mà pha tăng là **tần số góc**, tính bằng radian trên giây. Nó bằng $2\pi$ lần tần số $f = 1/T$:
+**Biên độ** $A$ là độ dịch chuyển lớn nhất. Ta luôn lấy $A \ge 0$, nên vật chuyển động giữa $x = -A$ và $x = +A$. Đối số $\omega_0 t - \varphi$ của hàm côsin là [pha]{.idx} của chuyển động. Nó tăng thêm $2\pi$ trong mỗi chu kì, nên chuyển động lặp lại sau $T = 2\pi/\omega_0$. Tốc độ $\omega_0$ mà pha tăng là **tần số góc**, tính bằng radian trên giây. Nó bằng $2\pi$ lần tần số $f = 1/T$:
 $$ \omega_0 = 2\pi f = \frac{2\pi}{T} . $$
 **Pha ban đầu** $\varphi$ cho biết chuyển động đang ở đâu trong chu trình của nó tại $t = 0$. Hàm côsin có giá trị lớn nhất khi đối số của nó bằng không, nên vật đến $x = +A$ tại $t = \varphi/\omega_0$, và lại đến đó một chu kì sau. @fig:sho-reading-a-curve cho thấy cách đọc ba con số này từ một đồ thị.
 
@@ -56,14 +56,14 @@ M1 đã chỉ ra rằng @eq:sho-solution là một nghiệm. M1 không chỉ ra 
 ::: derivation der:sho-uniqueness (Một lúc bắt đầu cho một chuyển động)
 Giả sử $x_1(t)$ và $x_2(t)$ đều là nghiệm của $m\ddot{x} = -kx$, với $x_1(0) = x_2(0)$ và $\dot{x}_1(0) = \dot{x}_2(0)$. Hiệu của chúng $d = x_1 - x_2$ là nghiệm của cùng phương trình, vì phương trình là tuyến tính: $m\ddot{d} = m\ddot{x}_1 - m\ddot{x}_2 = -kx_1 + kx_2 = -kd$. Tại $t = 0$, $d = 0$ và $\dot{d} = 0$. Bây giờ hãy lập năng lượng của hiệu,
 $$ E_d(t) = \tfrac12 m\dot{d}^2 + \tfrac12 k d^2 . $$
-Đạo hàm của nó là $\dot{E}_d = m\dot{d}\ddot{d} + kd\dot{d} = \dot{d}\,(m\ddot{d} + kd) = 0$ tại mọi thời điểm. Một hàm có đạo hàm bằng không tại mọi thời điểm là một hằng số, theo định lí giá trị trung bình. Vậy $E_d(t) = E_d(0) = 0$ với mọi $t$. Nhưng $E_d$ là tổng của hai số hạng không bao giờ âm, và tổng bằng không chỉ khi cả hai bằng không. Vậy $d(t) = 0$ với mọi $t$, và $x_1 = x_2$.
+Đạo hàm của nó là $\dot{E}_d = m\dot{d}\ddot{d} + kd\dot{d} = \dot{d}\,(m\ddot{d} + kd) = 0$ tại mọi thời điểm. Một hàm có đạo hàm bằng không tại mọi thời điểm là một hằng số, theo [định lí giá trị trung bình]{.idx}. Vậy $E_d(t) = E_d(0) = 0$ với mọi $t$. Nhưng $E_d$ là tổng của hai số hạng không bao giờ âm, và tổng bằng không chỉ khi cả hai bằng không. Vậy $d(t) = 0$ với mọi $t$, và $x_1 = x_2$.
 :::
 
 ::: lean der:sho-uniqueness
 Lean kiểm tra phép suy ra này cho hai chuyển động trên một đường thẳng, với khối lượng $m > 0$ và độ cứng $k > 0$. Mỗi chuyển động có một vị trí, một vận tốc và một gia tốc, mỗi đại lượng là đạo hàm của đại lượng trước nó, và mỗi chuyển động tuân theo định luật 2 với lực $-kx$. Nếu hai chuyển động có cùng vị trí và cùng vận tốc tại $t = 0$, thì Lean chỉ ra $x_1(t) = x_2(t)$ tại mọi thời điểm. Cho bước từ đạo hàm bằng không tới một hàm hằng, Lean dùng một định lí của Mathlib suy ra từ định lí giá trị trung bình.
 :::
 
-Bây giờ mọi nghiệm của @eq:sho đều có dạng @eq:sho-solution. Lấy một nghiệm bất kì, và đọc $x_0$ và $v_0$ của nó tại $t = 0$. @eq:sho-initial cho một $A$ và một $\varphi$, và hàm côsin với các số này có cùng lúc bắt đầu. Theo @der:sho-uniqueness hai chuyển động là một. Cùng ý tưởng này là định lí duy nhất nghiệm cho các phương trình vi phân tuyến tính của Math 3.0 (math3:N4). Nó cũng là lí do cơ học có thể dự đoán được: vị trí và vận tốc lúc này xác định toàn bộ tương lai của dao động tử.
+Bây giờ mọi nghiệm của @eq:sho đều có dạng @eq:sho-solution. Lấy một nghiệm bất kì, và đọc $x_0$ và $v_0$ của nó tại $t = 0$. @eq:sho-initial cho một $A$ và một $\varphi$, và hàm côsin với các số này có cùng lúc bắt đầu. Theo @der:sho-uniqueness hai chuyển động là một. Cùng ý tưởng này là [định lí duy nhất nghiệm]{.idx key="định lí duy nhất"} cho các phương trình vi phân tuyến tính của Math 3.0 (math3:N4). Nó cũng là lí do cơ học có thể dự đoán được: vị trí và vận tốc lúc này xác định toàn bộ tương lai của dao động tử.
 
 Mặt phẳng pha cho thấy điều này bằng một hình. Hãy biểu diễn trạng thái của dao động tử, cặp $(x, \dot{x})$, bằng một điểm, như trong @fig:sho-phase-plane. Theo thời gian, điểm đó di chuyển. Theo @eq:sho-solution, $x = A\cos(\omega_0 t - \varphi)$ và $\dot{x}/\omega_0 = -A\sin(\omega_0 t - \varphi)$, nên điểm đó chạy trên elip $x^2/A^2 + \dot{x}^2/(\omega_0 A)^2 = 1$, theo chiều kim đồng hồ, mỗi chu kì một vòng. Mỗi trạng thái nằm trên một elip, nên đường đi của hai chuyển động khác nhau không bao giờ cắt nhau. Các elip là các đường năng lượng không đổi, như @sec:sho-energy chỉ ra.
 
@@ -79,13 +79,13 @@ Cho một điểm $P$ chuyển động ngược chiều kim đồng hồ trên m
 (a) Điểm $P$ quay trên đường tròn tham chiếu với tốc độ góc $\omega_0$, và hình chiếu $Q$ của nó chuyển động trên trục $x$. Các mũi tên tại $P$ là vận tốc và gia tốc của nó; các mũi tên tại $Q$ là thành phần của chúng theo $x$. (b) Vị trí của hình chiếu theo thời gian. Trên trang web, người đọc đặt $A$, $\omega_0$ và $\varphi$ bằng các thanh trượt và xem hình chiếu vẽ nên đường cong.
 :::
 
-Đường tròn cho vận tốc và gia tốc mà không cần giải tích. Điểm $P$ có tốc độ $A\omega_0$, theo tiếp tuyến của đường tròn. Gia tốc của nó là gia tốc hướng tâm của Chương 2 của M1, $A\omega_0^2$, hướng về tâm (@eq:centripetal-acceleration). Hình chiếu có thành phần theo $x$ của cả hai:
+Đường tròn cho vận tốc và gia tốc mà không cần giải tích. Điểm $P$ có tốc độ $A\omega_0$, theo tiếp tuyến của đường tròn. Gia tốc của nó là [gia tốc hướng tâm]{.idx} của Chương 2 của M1, $A\omega_0^2$, hướng về tâm (@eq:centripetal-acceleration). Hình chiếu có thành phần theo $x$ của cả hai:
 $$ \dot{x} = -A\omega_0\sin(\omega_0 t - \varphi) , \qquad \ddot{x} = -A\omega_0^2\cos(\omega_0 t - \varphi) = -\omega_0^2 x . $$ {#eq:sho-velocity}
 Đây là các đạo hàm của @eq:sho-solution, đúng như phải thế.
 
 ## Vận tốc và gia tốc
 
-Viết vận tốc dưới dạng một hàm côsin: $-\sin u = \cos(u + \pi/2)$, nên $\dot{x} = A\omega_0\cos(\omega_0 t - \varphi + \pi/2)$. Vận tốc là một dao động có cùng tần số góc, biên độ $A\omega_0$, và một pha sớm hơn pha của $x$ một lượng $\pi/2$. Nó đến đỉnh sớm hơn $x$ một phần tư chu kì. Hai dao động lệch nhau một phần tư chu kì là vuông pha. Gia tốc là $-\omega_0^2 x$: nó sớm hơn $x$ một lượng $\pi$, nửa chu kì, nên nó luôn ngược chiều với độ dịch chuyển. @fig:sho-xva cho thấy ba đường cong.
+Viết vận tốc dưới dạng một hàm côsin: $-\sin u = \cos(u + \pi/2)$, nên $\dot{x} = A\omega_0\cos(\omega_0 t - \varphi + \pi/2)$. Vận tốc là một dao động có cùng tần số góc, biên độ $A\omega_0$, và một pha sớm hơn pha của $x$ một lượng $\pi/2$. Nó đến đỉnh sớm hơn $x$ một phần tư chu kì. Hai dao động lệch nhau một phần tư chu kì là [vuông pha]{.idx}. Gia tốc là $-\omega_0^2 x$: nó sớm hơn $x$ một lượng $\pi$, nửa chu kì, nên nó luôn ngược chiều với độ dịch chuyển. @fig:sho-xva cho thấy ba đường cong.
 
 ::: figure fig:sho-xva {fig=m2-01-xva width=0.9}
 Vị trí, vận tốc và gia tốc của một dao động tử theo thời gian, trên cùng một trục thời gian. Các đường nét đứt đánh dấu một điểm quay lui và một lần đi qua vị trí giữa. Tại một điểm quay lui tốc độ bằng không và gia tốc lớn nhất; ở vị trí giữa tốc độ lớn nhất và gia tốc bằng không.

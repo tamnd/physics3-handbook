@@ -1,12 +1,12 @@
 ---
 title: Cái trống
 source: content/M2-oscillations-and-waves/11-waves-in-space/02-wsp-drum.md
-source_hash: "69988542"
+source_hash: "88cd35d1"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
 
-Phần lớn các cái trống đều tròn. Một màng tròn có cùng phương trình sóng với một hình chữ nhật, @eq:wsp-membrane, nhưng mép giữ nó là một đường tròn, và điều đó làm thay đổi các mode. Các đường nút của chúng trở thành những đường tròn và những đường kính, và các tần số của chúng đến từ các nghiệm của những hàm mới, các hàm Bessel. Mục này tìm các mode đó, giải thích vì sao chúng không tạo thành một dãy họa âm, và chỉ ra cách những người làm trống tabla và trống định âm dịch chúng về gần một dãy như vậy.
+Phần lớn các cái trống đều tròn. Một màng tròn có cùng phương trình sóng với một hình chữ nhật, @eq:wsp-membrane, nhưng mép giữ nó là một đường tròn, và điều đó làm thay đổi các mode. Các đường nút của chúng trở thành những đường tròn và những đường kính, và các tần số của chúng đến từ các nghiệm của những hàm mới, các [hàm Bessel]{.idx}. Mục này tìm các mode đó, giải thích vì sao chúng không tạo thành một dãy họa âm, và chỉ ra cách những người làm [trống tabla]{.idx} và [trống định âm]{.idx} dịch chúng về gần một dãy như vậy.
 
 ## Màng tròn {#sec:wsp-circle}
 
@@ -24,7 +24,7 @@ Các hàm Bessel $J_0$, $J_1$ và $J_2$, với các nghiệm của chúng đư�
 
 Vành được giữ chặt, nên $J_m(kR) = 0$. Gọi $j_{mn}$ là nghiệm dương thứ $n$ của $J_m$. Khi đó $kR = j_{mn}$, và vì $\omega = vk$,
 $$ \omega_{mn} = \frac{j_{mn}\,v}{R}, \qquad f_{mn} = \frac{j_{mn}\,v}{2\pi R}, \qquad v = \sqrt{\frac{S}{\sigma}}. $$ {#eq:wsp-drum-frequencies}
-Các mode của màng tròn là $z_{mn} = A\,J_m(j_{mn}r/R)\cos(m\theta)\cos\omega_{mn}t$. Đây là bảng các nghiệm mà chương này dùng. Các giá trị đến từ các hàm Bessel trên @fig:wsp-bessel, và một bảng các hàm toán học cho chúng với nhiều chữ số hơn [@olver2026]. Lord Rayleigh đã tìm ra các mode này của cái trống, và của hình chữ nhật ở Mục 11.1, trong cuốn sách về âm thanh của ông năm 1877 [@rayleigh1877, Chapter IX].
+Các mode của màng tròn là $z_{mn} = A\,J_m(j_{mn}r/R)\cos(m\theta)\cos\omega_{mn}t$. Đây là bảng các nghiệm mà chương này dùng. Các giá trị đến từ các hàm Bessel trên @fig:wsp-bessel, và một bảng các hàm toán học cho chúng với nhiều chữ số hơn [@olver2026]. [Lord Rayleigh]{.idx key="Rayleigh, Lord"} đã tìm ra các mode này của cái trống, và của hình chữ nhật ở Mục 11.1, trong cuốn sách về âm thanh của ông năm 1877 [@rayleigh1877, Chapter IX].
 
 | Mode $(m, n)$ | (0, 1) | (1, 1) | (2, 1) | (0, 2) | (3, 1) | (1, 2) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -80,7 +80,7 @@ Một âm có các tần số là bội nguyên của một tần số có cao �
 
 ## Trống tabla và trống định âm {#sec:wsp-tabla-timpani}
 
-Các nhạc công Ấn Độ đã tìm ra cách vượt qua điều này từ lâu. Chiếc trống bên tay phải của bộ tabla và trống mridanga có một miếng tròn màu đen ở giữa mặt trống. Miếng này là một hỗn hợp bột oxit sắt mịn với than, tinh bột và keo, được đắp thành nhiều lớp mỏng, dày nhất ở giữa. Năm 1934, C. V. Raman đã đo các mode của những mặt trống như vậy [@raman1934]. Miếng đắp làm tăng khối lượng gần tâm, nên nó hạ nhiều nhất những mode làm tâm chuyển động nhiều. Ở một mặt trống làm tốt, chín mode thấp nhất nhập lại thành năm âm ở 1, 2, 3, 4 và 5 lần tần số thấp nhất. Mode (1, 1) dịch tới hai lần tần số thấp nhất, (2, 1) và (0, 2) cùng dịch tới ba lần, (3, 1) và (1, 2) tới bốn lần, và (4, 1), (2, 2) và (0, 3) tới năm lần. @fig:wsp-tabla-timpani (a) cho thấy các dịch chuyển đó. Đây là các họa âm, và trống tabla có một cao độ rõ ràng, ngân vang.
+Các nhạc công Ấn Độ đã tìm ra cách vượt qua điều này từ lâu. Chiếc trống bên tay phải của bộ tabla và trống mridanga có một miếng tròn màu đen ở giữa mặt trống. Miếng này là một hỗn hợp bột oxit sắt mịn với than, tinh bột và keo, được đắp thành nhiều lớp mỏng, dày nhất ở giữa. Năm 1934, [C. V. Raman]{.idx key="Raman, C. V."} đã đo các mode của những mặt trống như vậy [@raman1934]. Miếng đắp làm tăng khối lượng gần tâm, nên nó hạ nhiều nhất những mode làm tâm chuyển động nhiều. Ở một mặt trống làm tốt, chín mode thấp nhất nhập lại thành năm âm ở 1, 2, 3, 4 và 5 lần tần số thấp nhất. Mode (1, 1) dịch tới hai lần tần số thấp nhất, (2, 1) và (0, 2) cùng dịch tới ba lần, (3, 1) và (1, 2) tới bốn lần, và (4, 1), (2, 2) và (0, 3) tới năm lần. @fig:wsp-tabla-timpani (a) cho thấy các dịch chuyển đó. Đây là các họa âm, và trống tabla có một cao độ rõ ràng, ngân vang.
 
 ::: figure fig:wsp-tabla-timpani {fig=m2-11-tabla-timpani width=1}
 Hai cách cho một cái trống một cao độ. (a) Chín mode thấp nhất của một mặt trống đều (trên) và của mặt trống có đắp của trống tabla, như Raman đã đo (dưới). Các đường nối mỗi mode với vị trí của nó ở mặt trống có đắp. (b) Các mode $(m, 1)$ của một màng lí tưởng (trên) và các mode đo được của một trống định âm (dưới), tính theo bội của mode (1, 1). Hãy nhìn các đường chấm: mặt trống có đắp và trống định âm đặt các mode của chúng gần các đường này.

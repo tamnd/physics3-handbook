@@ -1,12 +1,12 @@
 ---
 title: Quan niệm sai
 source: content/M2-oscillations-and-waves/10-dispersion/07-dsp-misconceptions.md
-source_hash: "e5abe99d"
+source_hash: "60a4fb10"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
 
-Mỗi khối dưới đây nêu một quan niệm sai thường gặp, giải thích vì sao nó có vẻ đúng, và đưa ra kiến thức vật lí thay thế nó.
+Mỗi khối dưới đây nêu một [quan niệm sai]{.idx key="quan niệm sai!về tán sắc"} thường gặp, giải thích vì sao nó có vẻ đúng, và đưa ra kiến thức vật lí thay thế nó.
 
 ::: misconception mis:dsp-energy-with-crests (Năng lượng của sóng chạy cùng các đỉnh sóng)
 *Quan niệm.* Một sóng mang năng lượng của nó về phía trước cùng với các đỉnh sóng. Nếu các đỉnh của một đợt sóng lừng chạy với tốc độ $\qty{15.6}{m/s}$, năng lượng tới bờ với tốc độ $\qty{15.6}{m/s}$.
@@ -19,7 +19,7 @@ Mỗi khối dưới đây nêu một quan niệm sai thường gặp, giải th
 ::: misconception mis:dsp-longer-faster (Sóng dài hơn luôn nhanh hơn)
 *Quan niệm.* Sóng dài trên mặt nước thì nhanh, sóng ngắn thì chậm. Vậy trong mọi môi trường, sóng dài hơn chạy nhanh hơn.
 
-*Vì sao có vẻ đúng.* Sóng lừng chu kì dài tới trước, và sóng thần, sóng dài nhất của biển, là sóng nhanh nhất. Trong chuỗi hạt của Chương 5, sóng ngắn cũng chậm hơn.
+*Vì sao có vẻ đúng.* Sóng lừng chu kì dài tới trước, và [sóng thần]{.idx}, sóng dài nhất của biển, là sóng nhanh nhất. Trong chuỗi hạt của Chương 5, sóng ngắn cũng chậm hơn.
 
 *Vật lí.* Điều đó phụ thuộc vào hệ thức tán sắc của môi trường. Với sóng trọng lực trên nước sâu, $v_\mathrm{p} = \sqrt{g/k}$, nên sóng dài hơn thì nhanh hơn. Với gợn sóng ngắn hơn $\qty{1.71}{cm}$, sức căng mặt ngoài thắng thế, và gợn sóng ngắn hơn thì nhanh hơn, như @sec:dsp-min-speed cho thấy và bài thực hành của @sec:dsp-ripple-lab đo được. Trên một sợi dây cứng, sóng ngắn cũng nhanh hơn sóng dài, theo @eq:dsp-stiff-string. Trên một sợi dây không có độ cứng uốn, mọi sóng có cùng tốc độ. Không có quy tắc nào đúng cho mọi môi trường: hãy tìm $\omega(k)$ và lấy độ dốc của nó.
 :::
@@ -27,7 +27,7 @@ Mỗi khối dưới đây nêu một quan niệm sai thường gặp, giải th
 ::: misconception mis:dsp-faster-boat-narrower (Thuyền nhanh hơn tạo vệt sóng hẹp hơn)
 *Quan niệm.* Một chiếc thuyền chậm để lại phía sau một chữ V rộng, còn một chiếc thuyền nhanh để lại một chữ V hẹp. Vậy có thể tìm tốc độ của thuyền từ góc của vệt sóng.
 
-*Vì sao có vẻ đúng.* Nón âm phía sau một máy bay siêu thanh quả thật hẹp lại khi máy bay bay nhanh hơn. Ảnh chụp các xuồng máy nhanh cũng thường cho thấy một chữ V hẹp.
+*Vì sao có vẻ đúng.* Nón âm phía sau một [máy bay siêu thanh]{.idx key="bay siêu thanh"} quả thật hẹp lại khi máy bay bay nhanh hơn. Ảnh chụp các xuồng máy nhanh cũng thường cho thấy một chữ V hẹp.
 
 *Vật lí.* Trên nước sâu, vệt sóng Kelvin có nửa góc $19{,}47^\circ$ và góc toàn phần khoảng $39^\circ$ ở mọi tốc độ, như @sec:dsp-kelvin cho thấy bằng @eq:dsp-kelvin-angle. Tốc độ $U$ bị triệt tiêu trong phép suy ra, vì vận tốc nhóm bằng một nửa vận tốc pha ở mọi bước sóng. Điều thay đổi theo tốc độ là kích thước của hình sóng: các đỉnh sóng ngang đường đi cách nhau $2\pi U^2/g$, nên tốc độ gấp đôi cho khoảng cách gấp bốn. Nón âm thì khác, vì âm trong không khí không tán sắc. Ảnh chụp các thuyền nhanh cho thấy một hiệu ứng có thật: khi $U$ lớn hơn khoảng $0{,}5\sqrt{gL}$, với $L$ là chiều dài thân thuyền, các đỉnh sóng sáng nhất nằm trong một hình nêm hẹp hơn [@rabaud2013]. Nhưng mép của hình nêm Kelvin không dịch chuyển.
 :::

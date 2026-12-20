@@ -1,7 +1,7 @@
 ---
 title: Phương trình sóng của một sợi dây
 source: content/M2-oscillations-and-waves/06-wave-equation/02-weq-string.md
-source_hash: "d855656d"
+source_hash: "2791b4d8"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Một đoạn dây nhỏ
 
-Ta lấy một sợi dây lí tưởng, với năm điều kiện. Nó uốn tự do, không có độ cứng riêng. Mật độ khối lượng dài $\mu$ của nó như nhau ở mọi nơi. Lực căng $F_\mathrm{T}$ của nó như nhau tại mọi điểm và không thay đổi khi sợi dây chuyển động. Các độ dốc của nó luôn nhỏ. Và ta bỏ qua trọng lực và không khí. Sợi dây lí tưởng của Chương 4 của M1 (@mod:ideal-rope) không có khối lượng. Ở đây khối lượng là điều cốt yếu: chính nó làm cho sợi dây cần thời gian để chuyển động.
+Ta lấy một sợi [dây lí tưởng]{.idx key="dây!lí tưởng"}, với năm điều kiện. Nó uốn tự do, không có độ cứng riêng. Mật độ khối lượng dài $\mu$ của nó như nhau ở mọi nơi. Lực căng $F_\mathrm{T}$ của nó như nhau tại mọi điểm và không thay đổi khi sợi dây chuyển động. Các độ dốc của nó luôn nhỏ. Và ta bỏ qua trọng lực và không khí. Sợi dây lí tưởng của Chương 4 của M1 (@mod:ideal-rope) không có khối lượng. Ở đây khối lượng là điều cốt yếu: chính nó làm cho sợi dây cần thời gian để chuyển động.
 
 ::: derivation der:weq-string (Phương trình sóng của một sợi dây)
 Cắt ra đoạn từ $x$ đến $x + \mathrm{d}x$ (@fig:weq-string-piece). Khối lượng của nó là $\mu\,\mathrm{d}x$. Phần dây bên phải kéo đầu phải của đoạn với lực $F_\mathrm{T}$ ở góc $\theta_2$ phía trên phương ngang. Phần dây bên trái kéo đầu trái của đoạn với lực $F_\mathrm{T}$, sang trái, ở góc $\theta_1$ phía dưới phương ngang.
@@ -35,7 +35,7 @@ $$ v = \sqrt{\frac{F_\mathrm{T}}{\mu}} . $$ {#eq:weq-speed}
 Bây giờ hãy trở lại câu hỏi thứ nhất của @fig:weq-predict. Tốc độ chỉ chứa $F_\mathrm{T}$ và $\mu$. Nó không chứa độ cao của xung. Có một cách thứ hai để thấy điều này. Nếu $y(x, t)$ là nghiệm của @eq:weq-string thì $2y(x, t)$ cũng vậy, vì cả hai vế đều tăng gấp đôi. Vậy một xung cao gấp đôi chuyển động theo cùng một cách, với cùng một tốc độ. Xung cao và xung thấp tới bức tường cùng lúc, miễn là các độ dốc của chúng luôn nhỏ.
 
 ::: example ex:weq-guitar (Tốc độ trên một dây đàn ghi ta)
-Một dây thép trơn của đàn ghi ta có đường kính $d = \qty{0.30}{mm}$ và lực căng $F_\mathrm{T} = \qty{70}{N}$. Khối lượng riêng của thép là $\rho = \qty{7.85e3}{kg/m^3}$. Tìm tốc độ của sóng trên dây, và thời gian một xung đi hết chiều dài dao động \qty{0.65}{m}.
+Một [dây thép trơn của đàn ghi ta]{.idx key="đàn guitar!dây"} có đường kính $d = \qty{0.30}{mm}$ và lực căng $F_\mathrm{T} = \qty{70}{N}$. Khối lượng riêng của thép là $\rho = \qty{7.85e3}{kg/m^3}$. Tìm tốc độ của sóng trên dây, và thời gian một xung đi hết chiều dài dao động \qty{0.65}{m}.
 
 *Lời giải.* Mật độ khối lượng dài bằng khối lượng riêng nhân với diện tích tiết diện:
 $$ \mu = \rho\,\frac{\pi d^2}{4} = \qty{7.85e3}{kg/m^3} \times \frac{\pi\,(\qty{0.30e-3}{m})^2}{4} = \qty{5.55e-4}{kg/m} . $$
@@ -46,7 +46,7 @@ Một xung đi hết chiều dài dao động trong $(\qty{0.65}{m})/(\qty{355}{
 *Kiểm tra.* Tốc độ này vào khoảng tốc độ âm trong không khí, nên một xung trên dây nhanh nhưng không vượt ngoài kinh nghiệm của ta. Chương 8 chỉ ra rằng dây phát âm ở tần số $v/(2L)$, ở đây là $(\qty{355}{m/s})/(\qty{1.30}{m}) = \qty{273}{Hz}$, một nốt ở giữa âm vực của đàn ghi ta.
 :::
 
-@fig:weq-speed-tension cho thấy @eq:weq-speed với ba sợi dây. Trên các thang lôga, mỗi đường là một đường thẳng có độ dốc $1/2$, vì $v$ tỉ lệ với $F_\mathrm{T}^{1/2}$. Các đường thẳng song song, và độ cao của chúng khác nhau một thừa số $1/\sqrt{\mu}$. Để tăng gấp đôi tốc độ trên một sợi dây, bạn cần lực căng gấp bốn.
+@fig:weq-speed-tension cho thấy @eq:weq-speed với ba sợi dây. Trên các [thang lôga]{.idx key="thang logarit"}, mỗi đường là một đường thẳng có độ dốc $1/2$, vì $v$ tỉ lệ với $F_\mathrm{T}^{1/2}$. Các đường thẳng song song, và độ cao của chúng khác nhau một thừa số $1/\sqrt{\mu}$. Để tăng gấp đôi tốc độ trên một sợi dây, bạn cần lực căng gấp bốn.
 
 ::: figure fig:weq-speed-tension {fig=m2-06-speed-tension width=0.75}
 Tốc độ truyền sóng theo lực căng của ba sợi dây, trên các thang lôga: dây đàn ghi ta bằng thép của @ex:weq-guitar, sợi dây thừng của bài thực hành và một sợi dây thừng nặng. Các chấm đánh dấu hai ví dụ mẫu. Hãy thấy rằng ba đường thẳng song song với nhau.
@@ -60,11 +60,11 @@ Một sợi dây thừng nặng có $\mu = \qty{0.20}{kg/m}$. Bạn muốn các 
 *Kiểm tra.* Trọng lượng của một cái túi \qty{2.0}{kg} là \qty{19.6}{N}, nên một túi nước treo ở đầu sợi dây vắt qua một thanh nhẵn cho lực căng vào khoảng này. Bài thực hành của chương này dùng cách đó.
 :::
 
-Cách suy ra đã bỏ qua trọng lực. Một sợi dây treo giữa hai điểm cố định bị võng, và điểm giữa của nó hạ xuống một đoạn $\mu g L^2/(8F_\mathrm{T})$ khi độ võng nhỏ. Với dây đàn ghi ta của @ex:weq-guitar, đoạn này là $\qty{5.55e-4}{kg/m} \times \const{g} \times (\qty{0.65}{m})^2/(8 \times \qty{70}{N}) = \qty{4.1e-6}{m}$. Ở đó trọng lực không đáng kể. Một sợi dây thừng \qty{5}{m} và \qty{1.0}{kg} với lực căng \qty{80}{N} võng \qty{7.7}{cm}, điều mà ta thấy được. Một sóng trên nó vẫn tuân theo @eq:weq-string miễn là độ võng nhỏ so với chiều dài, nhưng một sợi dây chùng thì không.
+Cách suy ra đã bỏ qua trọng lực. Một sợi dây treo giữa hai điểm cố định bị võng, và điểm giữa của nó hạ xuống một đoạn $\mu g L^2/(8F_\mathrm{T})$ khi [độ võng]{.idx key="độ chùng của sợi dây"} nhỏ. Với dây đàn ghi ta của @ex:weq-guitar, đoạn này là $\qty{5.55e-4}{kg/m} \times \const{g} \times (\qty{0.65}{m})^2/(8 \times \qty{70}{N}) = \qty{4.1e-6}{m}$. Ở đó trọng lực không đáng kể. Một sợi dây thừng \qty{5}{m} và \qty{1.0}{kg} với lực căng \qty{80}{N} võng \qty{7.7}{cm}, điều mà ta thấy được. Một sóng trên nó vẫn tuân theo @eq:weq-string miễn là độ võng nhỏ so với chiều dài, nhưng một sợi dây chùng thì không.
 
 ## Sóng dọc
 
-Một lò xo dài truyền một loại sóng thứ hai. Hãy đẩy một đầu dọc theo lò xo rồi để nó trở về. Một vùng mà các vòng dồn lại với nhau chạy dọc theo lò xo, như trong @fig:weq-two-kinds (b). Mỗi vòng chuyển động dọc theo lò xo, tiến lên một chút rồi lùi lại. Một sóng trong đó môi trường chuyển động dọc theo phương của sóng là một **sóng dọc**. Gọi $s(x, t)$ là độ dịch chuyển dọc theo lò xo của vòng có vị trí khi đứng yên là $x$.
+Một [lò xo dài]{.idx key="lò xo!sóng dọc trên"} truyền một loại sóng thứ hai. Hãy đẩy một đầu dọc theo lò xo rồi để nó trở về. Một vùng mà các vòng dồn lại với nhau chạy dọc theo lò xo, như trong @fig:weq-two-kinds (b). Mỗi vòng chuyển động dọc theo lò xo, tiến lên một chút rồi lùi lại. Một sóng trong đó môi trường chuyển động dọc theo phương của sóng là một **sóng dọc**. Gọi $s(x, t)$ là độ dịch chuyển dọc theo lò xo của vòng có vị trí khi đứng yên là $x$.
 
 ::: figure fig:weq-two-kinds {fig=m2-06-two-kinds width=1}
 Hai loại xung trên một lò xo dài, với một vạch cho mỗi vòng. (a) Các vòng chuyển động vuông góc với lò xo. (b) Các vòng chuyển động dọc theo lò xo. Hãy theo vòng được đánh dấu trong mỗi hình, và tìm chỗ các vòng dồn lại với nhau trong (b).
@@ -73,9 +73,9 @@ Hai loại xung trên một lò xo dài, với một vạch cho mỗi vòng. (a)
 Chuỗi hạt cho ngay phương trình của nó. Giả sử lò xo có khối lượng $M$, chiều dài $L$, và độ cứng của cả lò xo là $k_\mathrm{s}$. Cắt nó thành $N$ đoạn ngắn có chiều dài $a = L/N$. Mỗi đoạn là một hạt khối lượng $m = M/N$ và một liên kết. Một đoạn ngắn hơn $N$ lần giãn ít hơn $N$ lần dưới cùng một lực, nên độ cứng của nó là $\kappa = Nk_\mathrm{s}$. Lực của một liên kết bằng $\kappa$ nhân với độ biến thiên chiều dài của nó, $\kappa(s_{j+1} - s_j)$, nên mỗi hạt tuân theo @eq:weq-chain với $s$ thay cho $y$. Trong giới hạn liên tục, $\kappa a = k_\mathrm{s}L$ và $\mu = M/L$, và $s(x, t)$ tuân theo phương trình sóng với
 $$ v = \sqrt{\frac{\kappa a}{\mu}} = L\sqrt{\frac{k_\mathrm{s}}{M}} . $$ {#eq:weq-spring-speed}
 
-Một thanh cũng là một lò xo. Một đoạn thanh có chiều dài $a$, suất Young $Y$ và diện tích tiết diện $A_\mathrm{c}$, có độ cứng $\kappa = YA_\mathrm{c}/a$ và khối lượng $m = \rho A_\mathrm{c} a$. Khi đó $\kappa a = YA_\mathrm{c}$ và $\mu = \rho A_\mathrm{c}$, và diện tích bị triệt tiêu:
+Một thanh cũng là một lò xo. Một đoạn thanh có chiều dài $a$, [suất Young]{.idx key="môđun Young"} $Y$ và diện tích tiết diện $A_\mathrm{c}$, có độ cứng $\kappa = YA_\mathrm{c}/a$ và khối lượng $m = \rho A_\mathrm{c} a$. Khi đó $\kappa a = YA_\mathrm{c}$ và $\mu = \rho A_\mathrm{c}$, và diện tích bị triệt tiêu:
 $$ v = \sqrt{\frac{Y}{\rho}} . $$ {#eq:weq-rod-speed}
-Với thép, $Y = \qty{200}{GPa}$ và $\rho = \qty{7.85e3}{kg/m^3}$, nên $v = \sqrt{(\qty{2.00e11}{Pa})/(\qty{7.85e3}{kg/m^3})} = \qty{5050}{m/s}$, vào khoảng 15 lần tốc độ âm trong không khí. Âm trong không khí cũng là một sóng dọc. Chương 8 đo tốc độ của nó trong một ống, và M6 suy ra nó.
+Với thép, $Y = \qty{200}{GPa}$ và $\rho = \qty{7.85e3}{kg/m^3}$, nên $v = \sqrt{(\qty{2.00e11}{Pa})/(\qty{7.85e3}{kg/m^3})} = \qty{5050}{m/s}$, vào khoảng 15 lần [tốc độ âm trong không khí]{.idx key="tốc độ âm!trong không khí"}. Âm trong không khí cũng là một sóng dọc. Chương 8 đo tốc độ của nó trong một ống, và M6 suy ra nó.
 
 ::: example ex:weq-slinky-wave (Hai tốc độ của một lò xo mềm dài)
 Một lò xo mềm dài có khối lượng $M = \qty{0.20}{kg}$ và độ cứng $k_\mathrm{s} = \qty{1.0}{N/m}$. Nó nằm trên một sàn nhẵn, được kéo căng tới $L = \qty{4.0}{m}$. Chiều dài của nó khi không có tải nhỏ so với \qty{4.0}{m}. Tìm tốc độ của một xung dọc và của một xung ngang trên nó.

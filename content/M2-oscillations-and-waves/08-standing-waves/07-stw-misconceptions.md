@@ -2,7 +2,7 @@
 title: Misconceptions
 ---
 
-Each block below states a common wrong idea, says why it seems right, and gives the physics that replaces it.
+Each block below states a common [wrong idea]{.idx key="misconceptions!about standing waves"}, says why it seems right, and gives the physics that replaces it.
 
 ::: misconception mis:stw-no-energy (A standing wave does not move, so it holds no energy)
 *The idea.* A travelling wave carries energy along the string, but a standing wave stays in its place. Its shape does not run anywhere, so it has no energy, or none that can do anything.
@@ -25,7 +25,7 @@ Each block below states a common wrong idea, says why it seems right, and gives 
 
 *Why it seems right.* For a string the length does set the note, and both ends of a string are alike. A tube looks the same whether or not its end is closed.
 
-*The physics.* The end sets the kind of node. An open end is an antinode of the displacement, and a closed end is a node of it. So the open tube holds half wavelengths, by @eq:stw-open-tube, and the closed tube holds odd quarter wavelengths, by @eq:stw-closed-tube. The closed tube is an octave lower and has only the odd harmonics. @fig:stw-flute-clarinet compares a flute and a clarinet of the same length. In @lab:stw-string-tube the water closes the tube. The first loud length is a quarter wavelength less the end correction, not a half wavelength.
+*The physics.* The end sets the kind of node. An open end is an antinode of the displacement, and a closed end is a node of it. So the open tube holds half wavelengths, by @eq:stw-open-tube, and the closed tube holds odd quarter wavelengths, by @eq:stw-closed-tube. The closed tube is an octave lower and has only the odd harmonics. @fig:stw-flute-clarinet compares a flute and a [clarinet]{.idx} of the same length. In @lab:stw-string-tube the water closes the tube. The first loud length is a quarter wavelength less the end correction, not a half wavelength.
 :::
 
 ::: misconception mis:stw-body-harmonics (The harmonics of a guitar string are made by the body of the guitar)
@@ -37,9 +37,9 @@ Each block below states a common wrong idea, says why it seems right, and gives 
 :::
 
 ::: misconception mis:stw-gibbs-vanishes (Enough terms of a Fourier series remove the overshoot at a jump)
-*The idea.* A Fourier series converges, so with enough terms its partial sum matches the shape everywhere. The overshoot near a jump is an error that more terms make as small as you like.
+*The idea.* A Fourier series converges, so with enough terms its [partial sum]{.idx key="Fourier series!partial sum"} matches the shape everywhere. The overshoot near a jump is an error that more terms make as small as you like.
 
 *Why it seems right.* Away from the jump the partial sums do settle on the shape, and the error at each fixed point does go to zero. More terms usually mean a better sum.
 
-*The physics.* Near a jump the partial sum overshoots by about 9 percent of the jump, for any number of terms. As @fig:stw-gibbs-zoom shows, more terms make the overshoot narrower and move it closer to the jump, but not lower. This is the Gibbs phenomenon of @sec:stw-gibbs. The series still converges at each point, because the peak moves past every fixed point. The mean square error also goes to zero, because the overshoot gets narrow. A shape with no jump, such as a pluck, has no overshoot (@sec:stw-convergence).
+*The physics.* Near a jump the partial sum overshoots by about 9 percent of the jump, for any number of terms. As @fig:stw-gibbs-zoom shows, more terms make the overshoot narrower and move it closer to the jump, but not lower. This is the Gibbs phenomenon of @sec:stw-gibbs. The series still converges at each point, because the peak moves past every fixed point. The [mean square error]{.idx key="error!mean square"} also goes to zero, because the overshoot gets narrow. A shape with no jump, such as a pluck, has no overshoot (@sec:stw-convergence).
 :::

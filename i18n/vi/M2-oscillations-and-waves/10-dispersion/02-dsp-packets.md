@@ -1,7 +1,7 @@
 ---
 title: Bó sóng và sự loe rộng
 source: content/M2-oscillations-and-waves/10-dispersion/02-dsp-packets.md
-source_hash: "59aa228b"
+source_hash: "51adb1a8"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Hai sóng cho một chuỗi nhóm sóng kéo dài vô tận. Một xung thực l
 Một **bó sóng** là một sóng có biên độ chỉ lớn trong một vùng không gian giới hạn. Nó là tổng của các sóng điều hòa có số sóng nằm trong một dải quanh một số sóng trung tâm $k_0$.
 :::
 
-Bó sóng dễ tính nhất có dạng một đường hình chuông, một hàm Gauss. Tại $t = 0$, với độ cao đỉnh $y_0$, nó là
+Bó sóng dễ tính nhất có dạng một đường hình chuông, một [hàm Gauss]{.idx key="bó sóng!dạng Gauss"}. Tại $t = 0$, với độ cao đỉnh $y_0$, nó là
 $$ y(x, 0) = y_0e^{-x^2/w^2}\cos(k_0x). $$ {#eq:dsp-gauss-packet}
 Hàm cosin là sóng mang, có bước sóng $2\pi/k_0$. Thừa số Gauss là đường bao. Đỉnh của nó ở $x = 0$, và tại $x = \pm w$ nó đã giảm còn $1/e = 0{,}37$ giá trị cực đại. Vậy $w$ là nửa độ rộng của đường bao ở mức $1/e$. Cuốn sách này dùng độ rộng này cho mọi bó sóng.
 
@@ -40,7 +40,7 @@ Toàn bộ câu hỏi của mục này là @eq:dsp-packet thay đổi thế nào
 
 ## Đỉnh của bó sóng chuyển động với vận tốc nhóm {#sec:dsp-packet-peak}
 
-Các biên độ chỉ lớn khi $k$ gần $k_0$. Gần $k_0$, hãy viết hệ thức tán sắc thành chuỗi Taylor (math3:N1):
+Các biên độ chỉ lớn khi $k$ gần $k_0$. Gần $k_0$, hãy viết hệ thức tán sắc thành [chuỗi Taylor]{.idx} (math3:N1):
 $$ \omega(k) \approx \omega(k_0) + v_\mathrm{g}\,(k - k_0) + \tfrac{1}{2}\,\omega''\,(k - k_0)^2, $$ {#eq:dsp-taylor}
 trong đó $v_\mathrm{g}$ và $\omega'' = \mathrm{d}^2\omega/\mathrm{d}k^2$ lấy tại $k_0$. @fig:dsp-taylor vẽ đường cong và hai phép gần đúng đầu tiên của nó.
 

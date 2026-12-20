@@ -1,7 +1,7 @@
 ---
 title: Năng lượng và hệ số phẩm chất
 source: content/M2-oscillations-and-waves/02-damping/04-dmp-energy-q.md
-source_hash: "cab9b008"
+source_hash: "fc1c863d"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ Lean kiểm tra phần chính xác của phép suy ra này cho mọi chuyển đ
 
 Năng lượng giảm với tốc độ $\gamma$, gấp đôi tốc độ $\gamma/2$ của biên độ, vì $E$ tỉ lệ với bình phương biên độ. Thời gian
 $$ \tau = \frac{1}{\gamma} $$ {#eq:dmp-tau}
-là thời gian tắt dần của năng lượng: trong thời gian $\tau$, năng lượng giảm đi $e$ lần. @fig:dmp-energy-log cho thấy năng lượng chính xác trên thang logarit. Nó giảm theo từng bậc, nhanh ở chỗ khối chuyển động nhanh và không giảm chút nào tại các điểm quay đầu, nơi $\dot{x} = 0$. Lấy trung bình qua các bậc, nó đi theo đường thẳng của @eq:dmp-energy-decay.
+là [thời gian tắt dần]{.idx key="thời gian tắt dần!của năng lượng"} của năng lượng: trong thời gian $\tau$, năng lượng giảm đi $e$ lần. @fig:dmp-energy-log cho thấy năng lượng chính xác trên thang logarit. Nó giảm theo từng bậc, nhanh ở chỗ khối chuyển động nhanh và không giảm chút nào tại các điểm quay đầu, nơi $\dot{x} = 0$. Lấy trung bình qua các bậc, nó đi theo đường thẳng của @eq:dmp-energy-decay.
 
 ::: figure fig:dmp-energy-log {fig=m2-02-energy-log width=1}
 Năng lượng của một dao động tử tắt dần với $\gamma = \omega_0/10$, được thả không vận tốc đầu, trên thang logarit theo $t/T_0$, với $T_0 = 2\pi/\omega_0$. Đường liền là năng lượng chính xác $E = \tfrac12 m\dot{x}^2 + \tfrac12 kx^2$. Đường nét đứt là $E_0e^{-\gamma t}$. Tại $t = \tau = 1/\gamma = 1{,}59\,T_0$, năng lượng đã giảm còn $E_0/e$.
@@ -53,7 +53,7 @@ Thứ hai, đo năng lượng mất đi trong một chu kì. Tại các điểm 
 $$ \frac{\Delta E}{E} = 1 - e^{-\gamma T_\mathrm{d}} \approx \gamma T_\mathrm{d} \approx \frac{2\pi\gamma}{\omega_0} = \frac{2\pi}{Q} . $$
 Vậy khi tắt dần yếu
 $$ Q \approx 2\pi\,\frac{E}{\Delta E} , $$ {#eq:dmp-q-energy}
-tức là $2\pi$ nhân với tỉ số giữa năng lượng tích trữ và năng lượng mất đi trong một chu kì, @fig:dmp-q-slice. Dạng này không cần hệ số cản. Nó cho $Q$ của bất kì dao động tử nào có sự mất mát mỗi chu kì nhỏ, bất kể sự mất mát đó là gì. Sự mất mát có thể là nội ma sát của một dây đàn, âm thanh mà một cái chuông phát vào không khí, hay điện trở của một mạch điện. Phép gần đúng giữ số hạng đầu của $e^{-u} \approx 1 - u$. Số hạng tiếp theo làm $2\pi E/\Delta E$ lớn hơn $Q$ khoảng $\pi$, nên quy tắc này đúng tới khoảng $\pi/Q$.
+tức là $2\pi$ nhân với tỉ số giữa năng lượng tích trữ và năng lượng mất đi trong một chu kì, @fig:dmp-q-slice. Dạng này không cần hệ số cản. Nó cho $Q$ của bất kì dao động tử nào có sự mất mát mỗi chu kì nhỏ, bất kể sự mất mát đó là gì. Sự mất mát có thể là [nội ma sát]{.idx} của một dây đàn, âm thanh mà một cái chuông phát vào không khí, hay điện trở của một mạch điện. Phép gần đúng giữ số hạng đầu của $e^{-u} \approx 1 - u$. Số hạng tiếp theo làm $2\pi E/\Delta E$ lớn hơn $Q$ khoảng $\pi$, nên quy tắc này đúng tới khoảng $\pi/Q$.
 
 ::: figure fig:dmp-q-slice {fig=m2-02-q-slice width=1 interactive=dmp-energy-loss}
 Năng lượng ở đầu mỗi chu kì trong tám chu kì của một dao động tử có $Q = 50$. Phần đỉnh sẫm màu của mỗi cột là năng lượng mất đi trong chu kì đó. Tỉ lệ này như nhau ở mọi chu kì, $\Delta E/E = 0{,}118$, gần với $2\pi/Q = 0{,}126$.
@@ -89,7 +89,7 @@ Dây G buông của đàn guitar phát âm ở $\qty{196}{Hz}$. Lấy $Q = 1000$
 
 Hệ số tắt dần là $\gamma = \omega_0/Q = 2\pi \times \qty{196}{Hz}/1000 = \qty{1.23}{1/s}$, nên $\tau = \qty{0.812}{s}$, và biên độ giảm đi $e$ lần trong $2\tau = \qty{1.62}{s}$. Năng lượng giảm $10^6$ lần khi $e^{-\gamma t} = 10^{-6}$:
 $$ t = \frac{\ln 10^6}{\gamma} = \frac{13.8}{\qty{1.23}{1/s}} = \qty{11.2}{s} , $$
-khoảng 2200 chu kì. Năng lượng giảm $10^6$ lần là giảm 60 đềxiben, @fig:dmp-guitar-decay. Đềxiben, mười lần logarit cơ số 10 của một tỉ số công suất, có nhà ở Tập M6. Trên thang đềxiben, một sự tắt dần theo hàm mũ là một đường thẳng, ở đây giảm 5,35 đềxiben mỗi giây.
+khoảng 2200 chu kì. Năng lượng giảm $10^6$ lần là giảm 60 đềxiben, @fig:dmp-guitar-decay. [Đềxiben]{.idx key="đềxiben"}, mười lần logarit cơ số 10 của một tỉ số công suất, có nhà ở Tập M6. Trên thang đềxiben, một sự tắt dần theo hàm mũ là một đường thẳng, ở đây giảm 5,35 đềxiben mỗi giây.
 :::
 
 ::: figure fig:dmp-guitar-decay {fig=m2-02-guitar-decay width=1}
@@ -97,7 +97,7 @@ Một nốt ở $\qty{196}{Hz}$ với $Q = 1000$. (a) Dải nằm giữa các đ
 :::
 
 ::: example ex:dmp-quartz (Một âm thoa thạch anh)
-Tinh thể của một đồng hồ thạch anh là một âm thoa nhỏ dao động ở $\qty{32768}{Hz}$, tức là $2^{15}$ chu kì mỗi giây. Trong vỏ kín, không có không khí, Friedt và Carry đo được $Q \approx 10^4$; khi mở vỏ, khoảng $10^3$ [@friedt2007]. Tìm thời gian tắt dần của năng lượng trong chân không, và độ dịch tần số do sự tắt dần trong không khí.
+Tinh thể của một [đồng hồ thạch anh]{.idx key="âm thoa thạch anh"} là một âm thoa nhỏ dao động ở $\qty{32768}{Hz}$, tức là $2^{15}$ chu kì mỗi giây. Trong vỏ kín, không có không khí, [Friedt]{.idx key="Friedt, J.-M."} và [Carry]{.idx key="Carry, É."} đo được $Q \approx 10^4$; khi mở vỏ, khoảng $10^3$ [@friedt2007]. Tìm thời gian tắt dần của năng lượng trong chân không, và độ dịch tần số do sự tắt dần trong không khí.
 
 Trong chân không, $\gamma = \omega_0/Q = 2\pi \times \qty{32768}{Hz}/10^4 = \qty{20.6}{1/s}$, nên $\tau = \qty{48.6}{ms}$. Biên độ giảm còn $e^{-\pi}$ sau $Q$ chu kì, tức là $10^4/\qty{32768}{Hz} = \qty{0.305}{s}$. Trong không khí, với $f_0 = \qty{32768}{Hz}$ và $Q = 10^3$, @eq:dmp-shift cho độ dịch $f_0/8Q^2 = \qty{0.0041}{Hz}$. Tần số đo được giảm $\qty{13}{Hz}$, còn $\qty{32755}{Hz}$, khi mở vỏ [@friedt2007]. Như vậy lớn hơn ba nghìn lần so với mức sự tắt dần có thể giải thích. Friedt và Carry quy cả hai thay đổi cho tương tác nhớt của các nhánh âm thoa với không khí [@friedt2007]. Không khí chuyển động cùng các nhánh cộng thêm vào khối lượng của chúng, và một dao động tử nặng hơn có tần số thấp hơn.
 :::
@@ -120,12 +120,12 @@ Trong chân không, $\gamma = \omega_0/Q = 2\pi \times \qty{32768}{Hz}/10^4 = \q
 Hệ số phẩm chất của các dao động tử thật trên thang logarit, từ một bộ đóng cửa ở tắt dần tới hạn tới một hốc cộng hưởng siêu dẫn.
 :::
 
-Các giá trị trải qua mười bậc của mười. Một chiếc ô tô được chỉnh gần $Q = 1$ để nó chỉ nảy một lần. Các gương của các máy dò sóng hấp dẫn Advanced LIGO treo trên các sợi silica nóng chảy, và mỗi sợi dao động như một dây đàn vĩ cầm. Cumming và các cộng sự đo được $Q$ tới $2 \times 10^9$ cho các mode này [@cumming2020]. Ở $\qty{500}{Hz}$, một giá trị $Q$ như vậy có nghĩa là thời gian tắt dần năng lượng $\tau = Q/\omega_0 = \qty{6.4e5}{s}$, hơn một tuần. Một $Q$ cao dồn chuyển động nhiệt của mỗi sợi vào một dải tần hẹp quanh các mode của nó, và để các tần số khác yên tĩnh hơn. Chương 3 cho thấy vì sao. Các hốc cộng hưởng siêu dẫn chế tạo cho máy gia tốc TESLA giữ một trường vi ba ở $\qty{1.3}{GHz}$ với $Q$ ít nhất $5 \times 10^9$ [@aune2000]. Khi không được cấp năng lượng, một trường trong hốc như vậy sẽ ngân trong $\tau = \qty{0.61}{s}$, gần một tỉ chu kì.
+Các giá trị trải qua mười bậc của mười. Một chiếc ô tô được chỉnh gần $Q = 1$ để nó chỉ nảy một lần. Các gương của các máy dò sóng hấp dẫn [Advanced LIGO]{.idx key="LIGO"} treo trên các sợi [silica nóng chảy]{.idx}, và mỗi sợi dao động như một dây đàn vĩ cầm. [Cumming]{.idx key="Cumming, A. V."} và các cộng sự đo được $Q$ tới $2 \times 10^9$ cho các mode này [@cumming2020]. Ở $\qty{500}{Hz}$, một giá trị $Q$ như vậy có nghĩa là thời gian tắt dần năng lượng $\tau = Q/\omega_0 = \qty{6.4e5}{s}$, hơn một tuần. Một $Q$ cao dồn chuyển động nhiệt của mỗi sợi vào một dải tần hẹp quanh các mode của nó, và để các tần số khác yên tĩnh hơn. Chương 3 cho thấy vì sao. Các [hốc cộng hưởng siêu dẫn]{.idx key="hốc cộng hưởng siêu dẫn"} chế tạo cho [máy gia tốc TESLA]{.idx} giữ một trường vi ba ở $\qty{1.3}{GHz}$ với $Q$ ít nhất $5 \times 10^9$ [@aune2000]. Khi không được cấp năng lượng, một trường trong hốc như vậy sẽ ngân trong $\tau = \qty{0.61}{s}$, gần một tỉ chu kì.
 
 $Q$ thuộc về cả dao động tử, không chỉ thuộc về vật liệu của nó. Âm thoa có một giá trị $Q$ trong vỏ và một giá trị khác trong không khí, và một dây đàn có một giá trị $Q$ trên cây đàn guitar và một giá trị khác trên một thanh thép.
 
 ::: estimate est:dmp-clock (Năng lượng giữ cho một chiếc đồng hồ chạy)
-Một chiếc đồng hồ quả lắc đứng chạy trong 8 ngày trong khi một quả tạ $\qty{4}{kg}$ hạ xuống, chẳng hạn, $\qty{1.2}{m}$. Con lắc của nó gõ nhịp giây, nên chu kì của nó là $T = \qty{2}{s}$ và chiều dài của nó là $L = \const{g}T^2/4\pi^2 = \qty{0.994}{m}$. Lấy một quả nặng $\qty{1}{kg}$ dao động $3^\circ$ về mỗi phía. Con lắc phải có $Q$ ít nhất bằng bao nhiêu?
+Một chiếc [đồng hồ quả lắc đứng]{.idx key="đồng hồ quả lắc"} chạy trong 8 ngày trong khi một quả tạ $\qty{4}{kg}$ hạ xuống, chẳng hạn, $\qty{1.2}{m}$. Con lắc của nó gõ nhịp giây, nên chu kì của nó là $T = \qty{2}{s}$ và chiều dài của nó là $L = \const{g}T^2/4\pi^2 = \qty{0.994}{m}$. Lấy một quả nặng $\qty{1}{kg}$ dao động $3^\circ$ về mỗi phía. Con lắc phải có $Q$ ít nhất bằng bao nhiêu?
 
 Quả tạ cho công suất $P = mgh/t = (\qty{4}{kg})\const{g}(\qty{1.2}{m})/(8 \times \qty{86400}{s}) = \qty{6.8e-5}{W}$, tức là $\qty{1.36e-4}{J}$ trong mỗi chu kì 2 s. Với $m = \qty{1}{kg}$ và $L = \qty{0.994}{m}$, con lắc chứa $E = m\const{g}L(1 - \cos 3^\circ) = \qty{0.0134}{J}$. Một phần công suất dùng cho ma sát của các bánh răng, nên bản thân con lắc mất nhiều nhất $\Delta E = \qty{1.36e-4}{J}$ mỗi chu kì, và theo @eq:dmp-q-energy
 $$ Q \ge 2\pi\,\frac{\qty{0.0134}{J}}{\qty{1.36e-4}{J}} = 620 . $$

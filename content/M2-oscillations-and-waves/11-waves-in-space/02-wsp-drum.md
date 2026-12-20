@@ -2,7 +2,7 @@
 title: The drum
 ---
 
-Most drums are round. A circular membrane has the same wave equation as a rectangle, @eq:wsp-membrane, but the edge that holds it is a circle, and that changes the modes. Their nodal lines become circles and diameters, and their frequencies come from the zeros of new functions, the Bessel functions. This section finds them, explains why they do not form a harmonic series, and shows how the makers of the tabla and the timpani move them toward one.
+Most drums are round. A circular membrane has the same wave equation as a rectangle, @eq:wsp-membrane, but the edge that holds it is a circle, and that changes the modes. Their nodal lines become circles and diameters, and their frequencies come from the zeros of new functions, the [Bessel functions]{.idx key="Bessel function"}. This section finds them, explains why they do not form a harmonic series, and shows how the makers of the [tabla]{.idx} and the [timpani]{.idx} move them toward one.
 
 ## The circular membrane {#sec:wsp-circle}
 
@@ -20,7 +20,7 @@ The Bessel functions $J_0$, $J_1$ and $J_2$, with their zeros marked: $j_{mn}$ i
 
 The rim is fixed, so $J_m(kR) = 0$. Call $j_{mn}$ the $n$th positive zero of $J_m$. Then $kR = j_{mn}$, and since $\omega = vk$,
 $$ \omega_{mn} = \frac{j_{mn}\,v}{R}, \qquad f_{mn} = \frac{j_{mn}\,v}{2\pi R}, \qquad v = \sqrt{\frac{S}{\sigma}}. $$ {#eq:wsp-drum-frequencies}
-The modes of the circular membrane are $z_{mn} = A\,J_m(j_{mn}r/R)\cos(m\theta)\cos\omega_{mn}t$. Here is the table of the zeros that this chapter uses. The values come from the Bessel functions of @fig:wsp-bessel, and a table of mathematical functions gives them to many more digits [@olver2026]. Lord Rayleigh worked out these modes of the drum, and of the rectangle of Section 11.1, in his book on sound of 1877 [@rayleigh1877, Chapter IX].
+The modes of the circular membrane are $z_{mn} = A\,J_m(j_{mn}r/R)\cos(m\theta)\cos\omega_{mn}t$. Here is the table of the zeros that this chapter uses. The values come from the Bessel functions of @fig:wsp-bessel, and a table of mathematical functions gives them to many more digits [@olver2026]. [Lord Rayleigh]{.idx key="Rayleigh, Lord"} worked out these modes of the drum, and of the rectangle of Section 11.1, in his book on sound of 1877 [@rayleigh1877, Chapter IX].
 
 | Mode $(m, n)$ | (0, 1) | (1, 1) | (2, 1) | (0, 2) | (3, 1) | (1, 2) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -76,7 +76,7 @@ A sound whose frequencies are whole multiples of one frequency has a clear pitch
 
 ## The tabla and the timpani {#sec:wsp-tabla-timpani}
 
-Musicians in India found a way round this long ago. The right-hand drum of the tabla and the mridanga carries a round black patch at the centre of its head. The patch is a paste of fine iron oxide with charcoal, starch and gum, put on in many thin layers, thickest at the centre. In 1934 C. V. Raman measured the modes of such heads [@raman1934]. The patch adds mass near the centre, and so it lowers most the modes that move the centre much. In a well made head the nine lowest modes join into five tones at 1, 2, 3, 4 and 5 times the lowest one. The mode (1, 1) moves to twice the lowest, and (2, 1) and (0, 2) move together to three times. The modes (3, 1) and (1, 2) move to four times, and (4, 1), (2, 2) and (0, 3) to five times. @fig:wsp-tabla-timpani (a) shows the moves. These are harmonics, and the tabla has a clear, singing pitch.
+Musicians in India found a way round this long ago. The right-hand drum of the tabla and the mridanga carries a round black patch at the centre of its head. The patch is a paste of fine iron oxide with charcoal, starch and gum, put on in many thin layers, thickest at the centre. In 1934 [C. V. Raman]{.idx key="Raman, C. V."} measured the modes of such heads [@raman1934]. The patch adds mass near the centre, and so it lowers most the modes that move the centre much. In a well made head the nine lowest modes join into five tones at 1, 2, 3, 4 and 5 times the lowest one. The mode (1, 1) moves to twice the lowest, and (2, 1) and (0, 2) move together to three times. The modes (3, 1) and (1, 2) move to four times, and (4, 1), (2, 2) and (0, 3) to five times. @fig:wsp-tabla-timpani (a) shows the moves. These are harmonics, and the tabla has a clear, singing pitch.
 
 ::: figure fig:wsp-tabla-timpani {fig=m2-11-tabla-timpani width=1}
 Two ways to give a drum a pitch. (a) The nine lowest modes of a uniform head (top) and of the loaded head of a tabla, as Raman measured it (bottom). The lines join each mode to its place in the loaded head. (b) The modes $(m, 1)$ of an ideal membrane (top) and the measured modes of a kettledrum (bottom), as multiples of the mode (1, 1). Look at the dotted lines: the loaded head and the kettledrum put their modes close to them.

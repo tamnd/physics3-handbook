@@ -2,11 +2,11 @@
 title: Diffraction
 ---
 
-You hear a person who talks in the next room through an open door, but you do not see the person. Waves of the sea enter a harbour through its mouth and then reach the quays behind the breakwater. Light from a window makes a patch with sharp edges on the floor. All three are waves that pass a gap. They behave differently because their wavelengths compared with the gap are different. This section treats a gap as a line of many sources, and uses the result of @sec:itf-many-sum to find how much a wave spreads behind it.
+You hear a person who talks in the next room through an open door, but you do not see the person. Waves of the sea enter a [harbour]{.idx} through its mouth and then reach the quays behind the [breakwater]{.idx}. Light from a window makes a patch with sharp edges on the floor. All three are waves that pass a gap. They behave differently because their wavelengths compared with the gap are different. This section treats a gap as a line of many sources, and uses the result of @sec:itf-many-sum to find how much a wave spreads behind it.
 
 ## Huygens' principle {#sec:itf-huygens}
 
-In 1690 Christiaan Huygens gave a rule that builds each new wavefront from the one before it [@huygens1690]. **Huygens' principle** says: each point of a wavefront acts as a small source. It sends a small spherical wave forward, a wavelet, with the frequency and the phase of the wave at that point (@sec:wsp-spherical-waves). After a time $t$, each wavelet has the radius $vt$. The new wavefront is the surface that touches all the wavelets, their envelope.
+In 1690 [Christiaan Huygens]{.idx key="Huygens, Christiaan"} gave a rule that builds each new wavefront from the one before it [@huygens1690]. **Huygens' principle** says: each point of a wavefront acts as a small source. It sends a small spherical wave forward, a [wavelet]{.idx key="Huygens' principle!wavelet"}, with the frequency and the phase of the wave at that point (@sec:wsp-spherical-waves). After a time $t$, each wavelet has the radius $vt$. The new wavefront is the surface that touches all the wavelets, their envelope.
 
 @fig:itf-huygens-gap shows the rule for a plane wavefront in open space. The wavelets of all the points have the same radius, so their envelope is a plane, a distance $vt$ farther on. The wave goes straight on, and it does not spread sideways. A wavelet by itself spreads to all sides. To the side, each wavelet is cancelled by the wavelets of its neighbours, which arrive with all phases.
 
@@ -16,7 +16,7 @@ Now put a wall with a gap in the path of the plane wave. The wall stops the part
 Huygens' construction. Look at the envelope of the wavelets: in open space it is a plane, and behind a gap it curves round the edges of the gap.
 :::
 
-Huygens' rule, as stated, has one fault. A wavelet spreads backward as well as forward, but no wave runs back from a wavefront in open space. We use only the forward half of each wavelet. The full theory of Fresnel and Kirchhoff, in Volume E3 (Optics), removes the backward wave and gives the strength of each wavelet in each direction. Here we treat each wavelet as equally strong in all forward directions. The full theory changes this strength slowly with the angle, and it does not move the zeros found below.
+Huygens' rule, as stated, has one fault. A wavelet spreads backward as well as forward, but no wave runs back from a wavefront in open space. We use only the forward half of each wavelet. The full theory of [Fresnel]{.idx key="Fresnel, Augustin-Jean"} and [Kirchhoff]{.idx key="Kirchhoff, Gustav"}, in Volume E3 (Optics), removes the backward wave and gives the strength of each wavelet in each direction. Here we treat each wavelet as equally strong in all forward directions. The full theory changes this strength slowly with the angle, and it does not move the zeros found below.
 
 ## A gap as many sources {#sec:itf-gap}
 
@@ -44,7 +44,7 @@ $$ \sin\theta = \frac{\lambda}{a} . $$ {#eq:itf-gap-zero}
 
 In the polygon picture, the many short arrows of the gap form a smooth arc. At the first zero the arc closes into a full circle: the waves from the two edges differ by one full wavelength.
 
-The spread of a wave beyond the edges of a gap or an obstacle, into the region that straight rays would leave in shadow, is **diffraction**. @eq:itf-gap-zero measures it. Behind a gap several wavelengths wide, the wave forms a beam, and the beam spreads to an angle of about $\lambda/a$ on each side. Outside the central beam there are side peaks. The highest of them has $0.047$ of the intensity of the central peak.
+The spread of a wave beyond the edges of a gap or an obstacle, into the region that straight rays would leave in shadow, is **diffraction**. @eq:itf-gap-zero measures it. Behind a gap several wavelengths wide, the wave forms a beam, and the beam spreads to an angle of about $\lambda/a$ on each side. Outside the central beam there are side peaks. The highest of them has $0.047$ of the intensity of the [central peak]{.idx key="diffraction!central peak"}.
 
 A gap narrower than one wavelength behaves in another way. When $a < \lambda$, @eq:itf-gap-zero needs $\sin\theta > 1$, so there is no zero at all. The wave then spreads to every direction behind the gap. For $a = 0.5\lambda$, at $\theta = \qty{90}{°}$, $\Phi/2 = \pi/2$ and @eq:itf-gap-intensity gives $I = (2/\pi)^2 I_0 = 0.41 I_0$. A small gap does not stop a wave: it makes the gap into a new source of a wave that spreads out. @fig:itf-gap-pattern compares the three cases.
 
@@ -100,7 +100,7 @@ For sound of $\qty{1}{kHz}$, $\lambda = \qty{0.343}{m}$, at $L = \qty{10}{m}$ be
 
 Light is a wave too, with a wavelength of about $\qty{0.4}{\mu m}$ to $\qty{0.7}{\mu m}$. In 1804 Thomas Young described the bright and dark fringes in and beside the shadow of a narrow card, and he explained them by interference [@young1804]. The gaps of daily life, a window or a door, are about a million times wider than these wavelengths. So by @eq:itf-gap-zero, light passes them with a spread of the order of a millionth of a radian, and it seems to travel in straight lines. To see diffraction of light, we need a gap that is a small number of wavelengths wide.
 
-Take a slit $a = \qty{0.10}{mm}$ wide and the red light of a laser, $\lambda = \qty{633}{nm}$. The light arrives at the slit as a plane wave, head on. A screen is $L = \qty{2.0}{m}$ behind the slit, much farther than $a^2/\lambda = \qty{1.6}{cm}$. The first dark places are at
+Take a slit $a = \qty{0.10}{mm}$ wide and the red light of a [laser]{.idx}, $\lambda = \qty{633}{nm}$. The light arrives at the slit as a plane wave, head on. A screen is $L = \qty{2.0}{m}$ behind the slit, much farther than $a^2/\lambda = \qty{1.6}{cm}$. The first dark places are at
 
 $$ \sin\theta = \frac{\lambda}{a} = \frac{\qty{633}{nm}}{\qty{0.10}{mm}} = 0.00633, \qquad \theta = \qty{0.363}{°} . $$
 
