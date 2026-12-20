@@ -33,7 +33,7 @@ Một ô tô có còi $\qty{400}{Hz}$ chạy tới với $\qty{30}{m/s}$ và đi
 
 *Vì sao có vẻ đúng.* Gần nguồn, độ dịch thay đổi nhanh, trong lúc nguồn đi qua. Ở xa, nó có vẻ thay đổi ít hơn, và âm nhỏ, nên độ dịch khó nhận ra hơn.
 
-*Vật lí.* Khoảng cách $D$ triệt tiêu trong phép suy ra @eq:wsp-doppler ở @sec:wsp-both-moving. Độ dịch chỉ phụ thuộc vào các tốc độ dọc theo đường ngắm, nên một nguồn tiến thẳng tới với $v_\mathrm{src}$ cho cùng một độ dịch ở $\qty{1}{km}$ như ở $\qty{10}{m}$. Khoảng cách gần nhất của một nguồn đi ngang qua chỉ quyết định sự giảm của cao độ kéo dài bao lâu, như @fig:wsp-car-pass cho thấy. Bài thực hành @lab:wsp-doppler-swing dùng điều này: tần số lớn nhất và nhỏ nhất không phụ thuộc vào khoảng cách $D$ của điện thoại B, miễn là điện thoại B ở ngoài đường tròn.
+*Vật lí.* Khoảng cách $D$ triệt tiêu trong phép suy ra @eq:wsp-doppler ở @sec:wsp-both-moving. Độ dịch chỉ phụ thuộc vào các tốc độ dọc theo đường ngắm, nên một nguồn tiến thẳng tới với $v_\mathrm{src}$ cho cùng một độ dịch ở $\qty{1}{km}$ như ở $\qty{10}{m}$. Khoảng cách gần nhất của một nguồn đi ngang qua chỉ quyết định sự giảm của cao độ kéo dài bao lâu, như @fig:wsp-car-pass cho thấy. @lab:wsp-doppler-swing dùng điều này: tần số lớn nhất và nhỏ nhất không phụ thuộc vào khoảng cách $D$ của điện thoại B, miễn là điện thoại B ở ngoài đường tròn.
 :::
 
 ::: misconception mis:wsp-intensity-one-over-r (Cường độ âm giảm theo $1/r$)
@@ -49,5 +49,5 @@ Một ô tô có còi $\qty{400}{Hz}$ chạy tới với $\qty{30}{m/s}$ và đi
 
 *Vì sao có vẻ đúng.* Trong cơ học, chỉ vận tốc tương đối là quan trọng, như Tập M1 cho thấy. Với tốc độ nhỏ, hai độ dịch gần như bằng nhau, nên các âm hằng ngày không cho thấy sự khác nhau.
 
-*Vật lí.* Âm truyền qua không khí, và không khí là một hệ quy chiếu riêng, như @sec:wsp-medium-frame giải thích. Một nguồn chuyển động làm thay đổi bước sóng trong không khí, còn một người quan sát chuyển động thì không. Vậy @eq:wsp-doppler không đối xứng. Một nguồn tiến tới với $v/2$ làm tần số tăng gấp đôi, nhưng một người quan sát tiến tới với $v/2$ chỉ làm nó tăng thêm một nửa, như @fig:wsp-doppler-ratio cho thấy. Ở $\qty{30}{m/s}$, còi của @ex:wsp-car-horn cho $\qty{438.3}{Hz}$ khi ô tô chuyển động và $\qty{435.0}{Hz}$ khi người nghe chuyển động. Hai độ dịch khác nhau một số hạng cỡ $(u/v)^2$. Trong bài thực hành @lab:wsp-doppler-swing, số hạng này chỉ khoảng $\qty{1}{Hz}$, như @exr:wsp-lab-one-phone cho thấy.
+*Vật lí.* Âm truyền qua không khí, và không khí là một hệ quy chiếu riêng, như @sec:wsp-medium-frame giải thích. Một nguồn chuyển động làm thay đổi bước sóng trong không khí, còn một người quan sát chuyển động thì không. Vậy @eq:wsp-doppler không đối xứng. Một nguồn tiến tới với $v/2$ làm tần số tăng gấp đôi, nhưng một người quan sát tiến tới với $v/2$ chỉ làm nó tăng thêm một nửa, như @fig:wsp-doppler-ratio cho thấy. Ở $\qty{30}{m/s}$, còi của @ex:wsp-car-horn cho $\qty{438.3}{Hz}$ khi ô tô chuyển động và $\qty{435.0}{Hz}$ khi người nghe chuyển động. Hai độ dịch khác nhau một số hạng cỡ $(u/v)^2$. Trong @lab:wsp-doppler-swing, số hạng này chỉ khoảng $\qty{1}{Hz}$, như @exr:wsp-lab-one-phone cho thấy.
 :::

@@ -1,7 +1,7 @@
 ---
 title: Dây cứng
 source: content/M2-oscillations-and-waves/10-dispersion/03-dsp-stiff-string.md
-source_hash: "8176eff7"
+source_hash: "f9e53b50"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
@@ -77,10 +77,10 @@ $$ B = \frac{\pi^3 Y d^4}{64\,F_\mathrm{T}L^2} = 7.2 \times 10^{-4}. $$
 Theo @eq:dsp-overtone-ratio, họa âm 2 cao hơn theo tỉ số $1{,}00108$, tức $1{,}9$ cent, và họa âm 8 theo tỉ số $1{,}0224$, tức 38 cent. Như vậy là hơn một phần ba nửa cung.
 
 <!-- phb:allow N002 B here is the value of Young's measured rule or of the A5 string, not the B of the wire data of C4 -->
-Young đã đo các dây thép trơn của sáu cây đàn piano [@young1952]. Tại nốt Đô giữa (C4), ông thấy mode thứ hai cao hơn khoảng 1,2 cent so với mode của một dây không có độ cứng. Trong @eq:dsp-overtones điều này là $865{,}6\,B\,n^2 = 1{,}2$ cent với $n = 2$, nên $B = 3{,}5 \times 10^{-4}$ cho C4. Phía trên Đô giữa, ông thấy độ bất điều hoà tăng gấp đôi sau mỗi tám nửa cung. A4 cao hơn C4 chín nửa cung, nên quy tắc của ông cho $B = 3{,}5 \times 10^{-4} \times 2^{9/8} = 7{,}6 \times 10^{-4}$.
+Young đã đo các dây thép trơn của sáu cây đàn piano [@young1952]. Tại nốt Đô giữa (C4), ông thấy mode thứ hai cao hơn khoảng 1,2 cent so với mode của một dây không có độ cứng. Trong @eq:dsp-overtones điều này là $865{,}6\,B\,n^2 = 1{,}2$ cent với $n = 2$, nên $B = 3{,}47 \times 10^{-4}$ cho C4. Phía trên Đô giữa, ông thấy độ bất điều hoà tăng gấp đôi sau mỗi tám nửa cung. A4 cao hơn C4 chín nửa cung, nên quy tắc của ông cho $B = 3{,}47 \times 10^{-4} \times 2^{9/8} = 7{,}6 \times 10^{-4}$.
 
 <!-- phb:allow N002 B here is the value of Young's measured rule or of the A5 string, not the B of the wire data of C4 -->
-*Kiểm tra.* Số liệu dây cho $7{,}2 \times 10^{-4}$, còn quy tắc đo được cho $7{,}6 \times 10^{-4}$: hai giá trị khớp nhau trong khoảng 5 phần trăm. Lực căng cũng khớp với số liệu: $F_\mathrm{T} = \mu(2Lf_1)^2$ với $\mu = \rho\pi d^2/4$ cho $\qty{688}{N}$. Dây A5 của cùng cây đàn ($L = \qty{0.2083}{m}$, $d = \qty{0.900}{mm}$, $F_\mathrm{T} = \qty{672}{N}$) cho $B = 2{,}2 \times 10^{-3}$, còn quy tắc của Young cho $2{,}1 \times 10^{-3}$.
+*Kiểm tra.* Số liệu dây cho $7{,}2 \times 10^{-4}$, còn quy tắc đo được cho $7{,}6 \times 10^{-4}$: hai giá trị khớp nhau trong khoảng 5 phần trăm. Lực căng cũng khớp với số liệu: $F_\mathrm{T} = \mu(2Lf_1)^2$ với $\mu = \rho\pi d^2/4$ cho $\qty{688}{N}$. Dây A5 của cùng cây đàn ($L = \qty{0.2083}{m}$, $d = \qty{0.900}{mm}$, $F_\mathrm{T} = \qty{672}{N}$) cho $B = 2{,}2 \times 10^{-3}$, còn quy tắc của Young, $3{,}47 \times 10^{-4} \times 2^{21/8}$ cho 21 nửa cung trên C4, cho $2{,}1 \times 10^{-3}$. Hai giá trị khớp nhau trong khoảng 2 phần trăm.
 :::
 
 @fig:dsp-piano-keyboard đặt hai nguồn số liệu cạnh nhau trên toàn bàn phím. Quy tắc của Young là bản tóm tắt các cây đàn thật, không phải một định luật của tự nhiên, và phía dưới Đô giữa nó phụ thuộc vào cỡ của cây đàn. Với các dây quấn ở âm trầm, nơi dây đồng được quấn quanh một lõi thép, @eq:dsp-inharmonicity không dùng trực tiếp được. Dạng của @eq:dsp-overtones vẫn khớp với chúng, với $B$ tìm từ các họa âm đo được.
@@ -97,10 +97,10 @@ Các họa âm của nốt thấp nhất của một cây đàn piano đứng, A
 
 ## Quãng tám bị kéo giãn {#sec:dsp-stretch}
 
-Người lên dây đàn piano chỉnh một quãng tám bằng tai. Hai nốt cách nhau một quãng tám nghe trong trẻo khi giữa chúng không có phách nào. Họa âm thứ hai của nốt thấp và âm cơ bản của nốt cao có tần số gần nhau, và chúng tạo phách nếu lệch nhau. Vì vậy người lên dây chỉnh nốt cao theo họa âm thứ hai của nốt thấp, chứ không theo hai lần tần số cơ bản của nó. Với C4, $B = 3{,}5 \times 10^{-4}$, họa âm thứ hai cao hơn $865{,}6 \times B \times 3 = 0{,}9$ cent. Người lên dây chỉnh C5 cao hơn hai lần tần số của C4 là 0,9 cent. @fig:dsp-piano-stretch vẽ các họa âm của hai nốt trước và sau bước này.
+Người lên dây đàn piano chỉnh một quãng tám bằng tai. Hai nốt cách nhau một quãng tám nghe trong trẻo khi giữa chúng không có phách nào. Họa âm thứ hai của nốt thấp và âm cơ bản của nốt cao có tần số gần nhau, và chúng tạo phách nếu lệch nhau. Vì vậy người lên dây chỉnh nốt cao theo họa âm thứ hai của nốt thấp, chứ không theo hai lần tần số cơ bản của nó. Với C4, $B = 3{,}47 \times 10^{-4}$, họa âm thứ hai cao hơn $865{,}6 \times B \times 3 = 0{,}9$ cent. Người lên dây chỉnh C5 cao hơn hai lần tần số của C4 là 0,9 cent. @fig:dsp-piano-stretch vẽ các họa âm của hai nốt trước và sau bước này.
 
 ::: figure fig:dsp-piano-stretch {fig=m2-10-piano-stretch width=1.0}
-Các họa âm của C4 và C5 nằm gần nhau, tính bằng cent trên các bội đúng $2mf_1$ của C4. C4 có $B = 3{,}5 \times 10^{-4}$ và C5 có $B = 9{,}8 \times 10^{-4}$, theo quy tắc của Young. (a) C5 được chỉnh đúng gấp đôi C4. (b) C5 được nâng lên 0,9 cent, để họa âm thứ nhất của nó trùng với họa âm thứ hai của C4. Các cặp cao hơn vẫn lệch nhau vài cent, và người lên dây phải chọn cặp nào cho trong.
+Các họa âm của C4 và C5 nằm gần nhau, tính bằng cent trên các bội đúng $2mf_1$ của C4. C4 có $B = 3{,}47 \times 10^{-4}$ và C5 có $B = 9{,}8 \times 10^{-4}$, theo quy tắc của Young. (a) C5 được chỉnh đúng gấp đôi C4. (b) C5 được nâng lên 0,9 cent, để họa âm thứ nhất của nó trùng với họa âm thứ hai của C4. Các cặp cao hơn vẫn lệch nhau vài cent, và người lên dây phải chọn cặp nào cho trong.
 :::
 
 Sau đó người lên dây chỉnh C6 theo C5 theo cùng cách, và C5 có $B$ lớn hơn. Vì vậy độ giãn tăng dần từ quãng tám này sang quãng tám khác về phía đầu cao của bàn phím. Ở âm trầm người lên dây đi xuống, và mỗi nốt thấp hơn được chỉnh hơi non một chút. Một cây đàn piano được lên dây tốt có các quãng tám rộng hơn tỉ số đúng 2. Đây không phải lỗi của người lên dây. Đó là đáp án đúng cho những sợi dây không lí tưởng, và một cây đàn được chỉnh theo quãng tám đúng sẽ có phách ở mọi quãng tám. @exr:dsp-octave-stretch cộng dồn độ giãn qua ba quãng tám.

@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/M2-oscillations-and-waves/12-interference/exercises.md
-source_hash: "1774a8c4"
+source_hash: "add4e626"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
@@ -110,4 +110,18 @@ Một ngôi làng nằm trong một thung lũng, cách đỉnh một ngọn đ�
 
 ::: exercise exr:itf-gap-halfwidth {level=3 kind=derivation}
 (a) Chứng minh rằng cường độ sau một khe, @eq:itf-gap-intensity, giảm còn một nửa $I_0$ tại $\sin\theta = 0{,}443\,\lambda/a$. Bạn cần giải một phương trình bằng máy tính hoặc bằng cách thử. (b) Loa cột của @ex:itf-line-array dài $Nd = \qty{1.60}{m}$. Coi nó như một khe có độ rộng này, với $\lambda = \qty{0.343}{m}$. Ước lượng góc nửa công suất của nó, và so sánh với góc $\qty{5.5}{°}$ đã tìm cho tám loa riêng rẽ. Vì sao hai kết quả khớp nhau tốt như vậy?
+:::
+
+## Bài thực hành
+
+::: exercise exr:itf-lab-thermometer {level=2 kind=data}
+Số đọc mô phỏng của @lab:itf-two-speakers cho $v = \qty{340(4)}{m/s}$. Tốc độ âm trong không khí khô là $\qty{331}{m/s}$ ở $\qty{0}{°C}$ và tăng $\qty{0.60}{m/s}$ cho mỗi độ. (a) Tìm nhiệt độ của không khí từ bài thực hành, cùng độ bất định của nó. (b) Một nhiệt kế đọc được $\qty{20}{°C}$. Hai giá trị có phù hợp nhau không? (c) Bài thực hành nói rằng $\qty{5}{mm}$ trên $d$ cho $\qty{0.0017}{m}$ trên $\lambda$, và các vị trí cùng $L$ cho thêm $\qty{0.0006}{m}$. Phải đo $d$ chính xác tới mức nào để tìm được nhiệt độ chính xác tới $\qty{1}{°C}$? Như thế đã đủ chưa?
+:::
+
+::: exercise exr:itf-lab-reversed {level=2 kind=computation}
+Trong @lab:itf-two-speakers, dây của một cái loa bị đấu ngược, nên hai loa ngược pha. Mọi thứ khác như trong phần lắp đặt: $d = \qty{0.50}{m}$, $L = \qty{2.00}{m}$ và $\lambda = \qty{0.1715}{m}$. (a) Những hiệu đường đi nào bây giờ cho chỗ âm nhỏ? (b) Tìm mọi chỗ âm nhỏ trên dây thừng ở phía $S_1$, bằng @eq:itf-hyperbola. (c) Phải thay đổi đồ thị ở bước 3 của phần xử lí số liệu như thế nào?
+:::
+
+::: exercise exr:itf-lab-low-tone {level=2 kind=computation}
+Giữ cách lắp đặt của @lab:itf-two-speakers: $d = \qty{0.50}{m}$, $L = \qty{2.00}{m}$, một dây thừng từ $y = \qty{-3.6}{m}$ tới $y = \qty{3.6}{m}$, và $v = \qty{343.0}{m/s}$. (a) Tìm tần số thấp nhất cho một đường âm nhỏ ở bất kì đâu trước hai loa. (b) Tìm tần số thấp nhất cho một chỗ âm nhỏ trên dây thừng. (c) Ở $\qty{440}{Hz}$, tìm chỗ âm nhỏ ở phía $S_1$, và so sánh nó với quy tắc ở xa @eq:itf-far-angles.
 :::

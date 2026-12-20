@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/M2-oscillations-and-waves/10-dispersion/exercises.md
-source_hash: "8c73d14d"
+source_hash: "569abe0b"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
@@ -67,7 +67,7 @@ Một sóng thần có chu kì 20 phút xuất phát từ nguồn ở @fig:dsp-e
 :::
 
 ::: exercise exr:dsp-octave-stretch {level=3 kind=estimation}
-Một người lên dây bắt đầu từ một nốt C4 chính xác và lần lượt chỉnh C5, C6 và C7, mỗi lần theo quãng tám trong: âm cơ bản của nốt cao trùng với họa âm thứ hai của nốt thấp. Dùng quy tắc của Young (@ex:dsp-piano-inharmonicity), $B = 3{,}5 \times 10^{-4}$ tại C4 và gấp đôi sau mỗi tám nửa cung. Ước lượng C7 cao hơn tám lần tần số của C4 bao nhiêu cent.
+Một người lên dây bắt đầu từ một nốt C4 chính xác và lần lượt chỉnh C5, C6 và C7, mỗi lần theo quãng tám trong: âm cơ bản của nốt cao trùng với họa âm thứ hai của nốt thấp. Dùng quy tắc của Young (@ex:dsp-piano-inharmonicity), $B = 3{,}47 \times 10^{-4}$ tại C4 và gấp đôi sau mỗi tám nửa cung. Ước lượng C7 cao hơn tám lần tần số của C4 bao nhiêu cent.
 :::
 
 ## Sóng lừng và vệt sóng sau tàu

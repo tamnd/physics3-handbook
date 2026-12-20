@@ -116,11 +116,11 @@ with $2\sinh x\cosh x = \sinh 2x$. (b) For $kh \gg 1$, $\sinh(2kh) \approx e^{2k
 :::
 
 ::: answer exr:dsp-octave-stretch
-About 11 cents (10.6 cents).
+About 11 cents (10.7 cents).
 :::
 
 ::: hint exr:dsp-octave-stretch
-Each octave is wider than 2 by the sharpness of the second partial of its lower note, $865.6 \times 3B$ cents for small $B$. Find $B$ for C4, C5 and C6 (0, 12 and 24 semitones above C4) from the rule of Young, and add the three stretches. You should find about 0.9, 2.5 and 7.2 cents.
+Each octave is wider than 2 by the sharpness of the second partial of its lower note, $865.6 \times 3B$ cents for small $B$. Find $B$ for C4, C5 and C6 (0, 12 and 24 semitones above C4) from the rule of Young, and add the three stretches. You should find about 0.90, 2.55 and 7.21 cents.
 :::
 
 ::: answer exr:dsp-swell-sixteen

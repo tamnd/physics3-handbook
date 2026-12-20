@@ -107,3 +107,17 @@ A village lies in a valley, $L = \qty{2}{km}$ behind the top of a long hill, as 
 ::: exercise exr:itf-gap-halfwidth {level=3 kind=derivation}
 (a) Show that the intensity behind a gap, @eq:itf-gap-intensity, falls to half of $I_0$ at $\sin\theta = 0.443\,\lambda/a$. You need to solve one equation by computer or by trial. (b) The column speaker of @ex:itf-line-array is $Nd = \qty{1.60}{m}$ long. Treat it as a gap of this width, with $\lambda = \qty{0.343}{m}$. Estimate its half-power angle, and compare with the $\qty{5.5}{°}$ found for eight separate speakers. Why do the two agree so well?
 :::
+
+## The lab
+
+::: exercise exr:itf-lab-thermometer {level=2 kind=data}
+The simulated readings of @lab:itf-two-speakers give $v = \qty{340(4)}{m/s}$. The speed of sound in dry air is $\qty{331}{m/s}$ at $\qty{0}{°C}$ and grows by $\qty{0.60}{m/s}$ for each degree. (a) Find the temperature of the air from the lab, with its uncertainty. (b) A thermometer read $\qty{20}{°C}$. Do the two values agree? (c) The lab says that $\qty{5}{mm}$ on $d$ gives $\qty{0.0017}{m}$ on $\lambda$, and that the positions and $L$ give $\qty{0.0006}{m}$ more. How well must you measure $d$ to find the temperature to $\qty{1}{°C}$? Is this enough?
+:::
+
+::: exercise exr:itf-lab-reversed {level=2 kind=computation}
+In @lab:itf-two-speakers, the wires of one speaker are the wrong way round, so the two speakers are in opposite phase. All else is as in the set-up: $d = \qty{0.50}{m}$, $L = \qty{2.00}{m}$ and $\lambda = \qty{0.1715}{m}$. (a) Which path differences now give quiet places? (b) Find all the quiet places on the rope on the side of $S_1$, with @eq:itf-hyperbola. (c) How must you change the graph of step 3 of the analysis?
+:::
+
+::: exercise exr:itf-lab-low-tone {level=2 kind=computation}
+Keep the set-up of @lab:itf-two-speakers: $d = \qty{0.50}{m}$, $L = \qty{2.00}{m}$, a rope from $y = \qty{-3.6}{m}$ to $y = \qty{3.6}{m}$, and $v = \qty{343.0}{m/s}$. (a) Find the lowest frequency that gives a quiet line anywhere in front of the speakers. (b) Find the lowest frequency that gives a quiet place on the rope. (c) At $\qty{440}{Hz}$, find the quiet place on the side of $S_1$, and compare it with the far-away rule @eq:itf-far-angles.
+:::
