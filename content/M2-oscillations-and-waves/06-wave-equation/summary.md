@@ -14,6 +14,8 @@ title: Summary
 - In complex form a derivative in $t$ multiplies a wave by $i\omega$ and a derivative in $x$ by $-ik$. The wave equation then gives $\omega^2 = v^2k^2$, the dispersion relation of a string: all wavelengths move at one speed, so a pulse keeps its shape.
 - The wave equation is linear, so two waves add, and two pulses pass through each other unchanged.
 - The equation fails for large slopes, and earlier for a tension that rises with the amplitude: a steel string pulled \qty{10}{mm} aside has 9.6 percent more tension. The crack of a whip comes from a loop that runs into lighter and lighter cord and passes the speed of sound.
+- In the lab, the square of the speed of a pulse on a rope is a straight line through the origin against the tension. Its slope $1/\mu$ gave the mass per length to 1.7 percent, in agreement with a kitchen scale (simulated readings).
+- A harder or a faster shake does not make a faster pulse, a wave does not carry the string along, and two pulses that cancel for an instant keep their energy as kinetic energy.
 
 ## Symbols
 

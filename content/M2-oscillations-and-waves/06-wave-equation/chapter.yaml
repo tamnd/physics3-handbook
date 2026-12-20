@@ -1,7 +1,8 @@
 title: The wave equation
-budget: 26
+# The budget is the size of the complete chapter (45 pages on 2026-12-21, rounded up to even): it keeps the 24 figures and the lab, and the text cuts only repetition (#390).
+budget: 46
 concepts: [continuum-limit, wave-equation, wave-speed, transverse-wave, longitudinal-wave, dalembert-solution, harmonic-wave, wavelength]
-figures: [m2-06-opening, m2-06-predict, m2-06-chain-limit, m2-06-second-difference, m2-06-chain-dispersion, m2-06-chain-pulse, m2-06-chain-sim, m2-06-string-piece, m2-06-speed-tension, m2-06-two-kinds, m2-06-travel, m2-06-pluck-split, m2-06-hit, m2-06-characteristics, m2-06-snapshot-history, m2-06-piece-motion, m2-06-pass-through, m2-06-large-pluck, m2-06-whip, m2-06-exr-read, m2-06-exr-meet]
-sims: [chain]
+figures: [m2-06-opening, m2-06-predict, m2-06-chain-limit, m2-06-second-difference, m2-06-chain-dispersion, m2-06-chain-pulse, m2-06-chain-sim, m2-06-string-piece, m2-06-speed-tension, m2-06-two-kinds, m2-06-travel, m2-06-pluck-split, m2-06-hit, m2-06-characteristics, m2-06-snapshot-history, m2-06-piece-motion, m2-06-pass-through, m2-06-large-pluck, m2-06-whip, m2-06-lab-setup, m2-06-lab-fit, m2-06-misc-cancel, m2-06-exr-read, m2-06-exr-meet]
+sims: [chain, string]
 data: []
 sources: [dalembert1747, krehl1998, mcmillen2003, french1971waves, georgi1993, ling2016]

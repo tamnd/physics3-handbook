@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/M2-oscillations-and-waves/06-wave-equation/notes.md
-source_hash: "8d7117a1"
+source_hash: "32a7f227"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
@@ -21,6 +21,12 @@ Chương này coi sợi dây dài đến mức các đầu của nó không có 
 Để giải phương trình sóng trên máy tính, ta đi ngược từ sợi dây về chuỗi. Đặt các điểm cách nhau $\Delta x$, cho thời gian tăng từng bước $\Delta t$, và thay cả hai đạo hàm bậc hai bằng các sai phân bậc hai. Quy tắc cho bước tiếp theo là
 $$ y_j^{n+1} = 2y_j^n - y_j^{n-1} + \left(\frac{v\,\Delta t}{\Delta x}\right)^2\left(y_{j+1}^n - 2y_j^n + y_{j-1}^n\right) , $$
 trong đó $y_j^n$ là độ dịch chuyển của điểm $j$ ở bước $n$. Courant, Friedrichs và Lewy chỉ ra năm 1928 rằng quy tắc này chỉ ổn định khi $v\,\Delta t \le \Delta x$. Trong một bước, không tín hiệu nào được đi xa hơn một khoảng cách giữa hai điểm, là khoảng mà quy tắc nhìn thấy. Với $v\,\Delta t = \Delta x$ quy tắc cho chính xác nghiệm d'Alembert tại các điểm, vì khi đó các đường đặc trưng đi qua các điểm của lưới. Các hình của chương này theo dõi một xung trên chuỗi dùng phương trình của các hạt (@eq:weq-chain), với một bước thời gian nhỏ hơn nhiều so với chu kì của mode nhanh nhất.
+
+::: simulation sim:weq-string (Phương trình sóng trên một lưới) {sim=string}
+Chương trình `sims/M2/string` dùng quy tắc này trên một sợi dây dài $L$ với 200 ô, trong hệ đơn vị có $L = 1$ và $v = 1$. Nó bắt đầu với một xung đứng yên và so sánh lưới tại $t = 0{,}3$ với @eq:weq-dalembert. Với $v\,\Delta t/\Delta x = 1$, hai kết quả trùng nhau đến $1{,}1 \times 10^{-15}$ của độ cao xung, là sai số làm tròn của máy tính. Với $v\,\Delta t/\Delta x = 0{,}8$ và $0{,}5$, sai số lớn nhất là $1{,}2 \times 10^{-3}$ và $2{,}5 \times 10^{-3}$, và nó giảm theo $(\Delta x)^2$ trên các lưới mịn hơn. Năng lượng giữ không đổi đến $5 \times 10^{-15}$ khi $v\,\Delta t \le \Delta x$. Với $v\,\Delta t/\Delta x = 1{,}02$, sóng ngắn nhất của lưới tăng theo hệ số 1,4884 ở mỗi bước, và sau 400 bước độ dịch chuyển lớn nhất là $9 \times 10^{51}$.
+:::
+
+Vậy một bước thời gian nhỏ hơn không phải lúc nào cũng tốt hơn. Khi $v\,\Delta t < \Delta x$, các sóng ngắn của lưới chuyển động quá chậm, như trên chuỗi của @sec:weq-continuum, và chỉ $v\,\Delta t = \Delta x$ loại bỏ được sai số này. @exr:weq-grid-exact cho thấy vì sao.
 
 ## Khối lượng chính xác của một lò xo
 

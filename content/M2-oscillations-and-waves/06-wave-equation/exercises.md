@@ -46,6 +46,16 @@ Two triangular pulses on a long string at $t = 0$, an upward pulse that moves to
 A hard pluck raises the tension of a string by @eq:weq-tension-rise, so the pitch rises. (a) Show that a small rise $\Delta F_\mathrm{T}$ raises the frequency of the string by the fraction $\Delta f/f = \Delta F_\mathrm{T}/(2F_\mathrm{T})$. (b) How far must you pull the middle of the steel string of @ex:weq-guitar aside to make its note 1 percent sharp? (c) A nylon string of a classical guitar has the same length, $d = \qty{0.70}{mm}$, $Y = \qty{4.0}{GPa}$ and $F_\mathrm{T} = \qty{60}{N}$. By what fraction does its pitch rise for the same pull? Which string keeps its pitch better?
 :::
 
+::: exercise exr:weq-lab-weight {level=2 kind=data}
+Use the simulated readings of @lab:weq-pulse-speed, or your own. (a) A reader has no luggage scale and takes the tension to be the weight of the load. With $\const{g}$, the five loads give 9.8, 19.6, 29.4, 39.2 and \qty{49.1}{N}. The straight line that fits $v^2$ against these tensions has the slope \qty{12.15}{m/kg}, with a standard error of \qty{0.16}{m/kg}. What value of $\mu$ does the reader get? Compare it with the kitchen scale. (b) Find the ratio of the reading of the luggage scale to the load in each row of the table. What does it tell you about the broom handle? (c) Suggest a change to the set-up that makes the tension equal to the weight of the load.
+:::
+
+::: exercise exr:weq-grid-exact {level=2 kind=derivation}
+A computer solves the wave equation on a grid of points $\Delta x$ apart, at times $\Delta t$ apart, with the rule
+$$ y_j^{n+1} = 2y_j^n - y_j^{n-1} + \left(\frac{v\,\Delta t}{\Delta x}\right)^2\left(y_{j+1}^n - 2y_j^n + y_{j-1}^n\right) , $$
+where $y_j^n$ is the displacement of point $j$ at step $n$ (see the notes of this chapter). Take $v\,\Delta t = \Delta x$. (a) Show that the rule becomes $y_j^{n+1} + y_j^{n-1} = y_{j+1}^n + y_{j-1}^n$. (b) Let $y_j^n = f(j\,\Delta x - nv\,\Delta t)$ for any function $f$. Show that it obeys the rule of (a) exactly. Do the same for $g(j\,\Delta x + nv\,\Delta t)$. What does this say about the error of the grid at these points? (c) A program follows a string with $v = \qty{100}{m/s}$ on 200 cells over \qty{1.0}{m}. Find the largest time step for which the rule is stable.
+:::
+
 ::: exercise exr:weq-hammer-energy {level=3 kind=derivation}
 A string has the kinetic energy $\tfrac12\mu\,(\partial y/\partial t)^2$ per length, and the potential energy $\tfrac12 F_\mathrm{T}\,(\partial y/\partial x)^2$ per length, which is the work done to stretch it (Chapter 7 derives this). (a) Find the energy that the hammer of @fig:weq-hit gives the string. (b) Find the kinetic and the potential energy of the string at a late time, from the shape and the velocities of @chk:weq-dalembert. (c) Compare (a) and (b).
 :::

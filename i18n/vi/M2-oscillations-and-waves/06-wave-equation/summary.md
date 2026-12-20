@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/M2-oscillations-and-waves/06-wave-equation/summary.md
-source_hash: "c69d9324"
+source_hash: "19e5a9d2"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
@@ -18,6 +18,8 @@ reviewed_by: ""
 - Ở dạng phức, một đạo hàm theo $t$ nhân sóng với $i\omega$ và một đạo hàm theo $x$ nhân nó với $-ik$. Khi đó phương trình sóng cho $\omega^2 = v^2k^2$, hệ thức tán sắc của một sợi dây: mọi bước sóng chuyển động với cùng một tốc độ, nên một xung giữ nguyên hình dạng.
 - Phương trình sóng tuyến tính, nên hai sóng cộng lại với nhau, và hai xung đi xuyên qua nhau mà không thay đổi.
 - Phương trình không còn đúng với các độ dốc lớn, và sớm hơn nữa khi lực căng tăng theo biên độ: một dây thép bị kéo lệch \qty{10}{mm} có lực căng lớn hơn 9,6 phần trăm. Tiếng nổ của roi đến từ một vòng chạy vào phần dây ngày càng nhẹ và vượt qua tốc độ âm thanh.
+- Trong bài thực hành, bình phương tốc độ của một xung trên một sợi dây thừng là một đường thẳng qua gốc theo lực căng. Hệ số góc $1/\mu$ của nó cho mật độ khối lượng dài với sai số 1,7 phần trăm, phù hợp với một cân nhà bếp (số đọc mô phỏng).
+- Rung mạnh hơn hay nhanh hơn không làm xung đi nhanh hơn, sóng không mang sợi dây đi theo, và hai xung triệt tiêu nhau trong một khoảnh khắc vẫn giữ năng lượng của chúng dưới dạng động năng.
 
 ## Kí hiệu
 
