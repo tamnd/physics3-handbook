@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="326.03pt" height="178.7pt" viewBox="0 0 326.03 178.7">
 <!-- figure m2-02-exr-which-law from figs/M2/m2-02-exr-which-law.py, function exr_which_law; fig:dmp-exr-which-law -->
-<metadata id="m3-figure">{"name": "m2-02-exr-which-law", "source": "figs/M2/m2-02-exr-which-law.py", "function": "exr_which_law", "labels": ["fig:dmp-exr-which-law"], "sha256": "b148a6ce05fc105dc4d5744ae7863b6fc2c5040616108fbdd2f0b89b4f7b94d9", "alt": "A graph of amplitude in millimetres, from 0 to 100, against time in seconds, from 0 to 40. Three sets of five dots, joined by thin lines, all start at 100 millimetres. Record 1 falls in a straight line to 20 at 40 seconds. Record 2 falls fast at first and then slowly, to 33 at 40 seconds. Record 3 falls between them, to 24 at 40 seconds."}</metadata>
+<metadata id="m3-figure">{"name": "m2-02-exr-which-law", "source": "figs/M2/m2-02-exr-which-law.py", "function": "exr_which_law", "labels": ["fig:dmp-exr-which-law"], "sha256": "9ce2c32507c872679c87fade1a2156075f3077ba2e490b47b0560855fb40009d", "alt": "A graph of amplitude in millimetres, from 0 to 100, against time in seconds, from 0 to 40. Three sets of five dots, joined by thin lines, all start at 100 millimetres. Record 1 falls in a straight line to 20 at 40 seconds. Record 2 falls fast at first and then slowly, to 33 at 40 seconds. Record 3 falls between them, to 24 at 40 seconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -182,21 +182,21 @@
 <use xlink:href="#glyph-1-2" x="50.573" y="10.123"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-2-2" x="291.778" y="140.903"/>
+<use xlink:href="#glyph-2-2" x="290.619" y="148.596"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-2-3" x="295.041" y="140.903"/>
+<use xlink:href="#glyph-2-3" x="293.882" y="148.596"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-2-4" x="299.09" y="140.903"/>
-<use xlink:href="#glyph-2-5" x="302.917" y="140.903"/>
-<use xlink:href="#glyph-2-2" x="307.422" y="140.903"/>
+<use xlink:href="#glyph-2-4" x="297.931" y="148.596"/>
+<use xlink:href="#glyph-2-5" x="301.758" y="148.596"/>
+<use xlink:href="#glyph-2-2" x="306.263" y="148.596"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-2-6" x="310.685" y="140.903"/>
+<use xlink:href="#glyph-2-6" x="309.526" y="148.596"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-2-7" x="317.435" y="140.903"/>
+<use xlink:href="#glyph-2-7" x="316.276" y="148.596"/>
 </g>
 <g fill="#b45309">
 <use xlink:href="#glyph-2-2" x="291.778" y="122.448"/>

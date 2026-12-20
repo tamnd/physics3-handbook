@@ -51,7 +51,7 @@ def panel(c, yr, yticks, yname, fn, line, caption, names=False):
             f.point(tk, fn(ak), color=col, r=1.4)
     if names:
         for name, _, _, col in SERIES:
-            y = {"quadratic": 0.40, "linear": 0.26, "dry": 0.12}[name]
+            y = {"quadratic": 0.46, "linear": 0.285, "dry": 0.11}[name]
             c.label(f(0.4, y), "\\text{" + name + "}", pos="right", color=col, gap=0)
     c.caption = caption
 
