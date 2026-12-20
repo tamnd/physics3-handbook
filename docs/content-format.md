@@ -114,7 +114,7 @@ Each `.md` file starts with a front matter block with `title`. Then CommonMark w
 - **Inline math is `$...$`.** Display math is `$$...$$` on lines of its own.
 - **A numbered display has a label** after it on the same line: `$$ \mathbf{F} = m\mathbf{a} $$ {#eq:newton-second}`.
 - **Allowed environments inside math:** `aligned`, `cases`, `matrix`, `pmatrix`, `bmatrix`, `vmatrix`, `array`, `gathered`, `split`.
-- **Only the commands of the math table of `phb`,** so that the PDF and the EPUB agree. The macros of the notation registry are in the table.
+- **Only the commands of the math table of `phb`,** so that the PDF and the EPUB agree. The macros of the notation registry are in the table. Any other command is the fault S013 from physics3-agent v0.1.4 on, because the build of the site or of the PDF stops at it. The macros of `phb` (`\qty`, `\unit`, `\const`) are right, and so are the body of `\text{...}` and the arguments of `\qty`, `\unit` and `\const`.
 - **No `\text{}` with math inside.** No `\left` and `\right` pairs that span lines.
 
 ## 5. Block forms
