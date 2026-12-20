@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/M2-oscillations-and-waves/10-dispersion/solutions.md
-source_hash: "472dcf58"
+source_hash: "5e8792f9"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
@@ -116,7 +116,7 @@ với $2\sinh x\cosh x = \sinh 2x$. (b) Khi $kh \gg 1$, $\sinh(2kh) \approx e^{2
 :::
 
 ::: solution exr:dsp-tsunami-shelf
-(a) Ngoài đại dương $v = \sqrt{gh} = \qty{198}{m/s}$, nên thời gian là $\qty{3.0e6}{m}/\qty{198}{m/s} = \qty{1.51e4}{s} = \qty{4.21}{h}$. Trên thềm lục địa $v = \sqrt{\qty{9.81}{m/s^2} \times \qty{100}{m}} = \qty{31.3}{m/s}$, nên thời gian là $\qty{2.0e5}{m}/\qty{31.3}{m/s} = \qty{6.39e3}{s} = \qty{1.77}{h}$. Tổng cộng là $\qty{5.98}{h}$. $\qty{200}{km}$ cuối cùng chiếm 30 phần trăm thời gian. (b) Với $T = \qty{1200}{s}$, $\lambda = vT = \qty{238}{km}$ ngoài đại dương và $\qty{37.6}{km}$ trên thềm lục địa. Trên thềm lục địa $kh = 2\pi \times \qty{100}{m}/\qty{37.6}{km} = 0{,}017$, nên nó vẫn là sóng trên nước nông. (c) Nước ở mép thềm lục địa dao động lên xuống với một nhịp duy nhất, nên các đỉnh sóng tới mép và rời mép với cùng một nhịp: tần số không thể thay đổi. Khi đó $\lambda = vT$ co lại tỉ lệ với $v$, tức $\sqrt{4000/100} = 6{,}3$ lần.
+(a) Ngoài đại dương $v = \sqrt{gh} = \qty{198}{m/s}$, nên thời gian là $\qty{3.0e6}{m}/\qty{198}{m/s} = \qty{1.51e4}{s} = \qty{4.21}{h}$. Trên thềm lục địa $v = \sqrt{\const{g} \times \qty{100}{m}} = \qty{31.3}{m/s}$, nên thời gian là $\qty{2.0e5}{m}/\qty{31.3}{m/s} = \qty{6.39e3}{s} = \qty{1.77}{h}$. Tổng cộng là $\qty{5.98}{h}$. $\qty{200}{km}$ cuối cùng chiếm 30 phần trăm thời gian. (b) Với $T = \qty{1200}{s}$, $\lambda = vT = \qty{238}{km}$ ngoài đại dương và $\qty{37.6}{km}$ trên thềm lục địa. Trên thềm lục địa $kh = 2\pi \times \qty{100}{m}/\qty{37.6}{km} = 0{,}017$, nên nó vẫn là sóng trên nước nông. (c) Nước ở mép thềm lục địa dao động lên xuống với một nhịp duy nhất, nên các đỉnh sóng tới mép và rời mép với cùng một nhịp: tần số không thể thay đổi. Khi đó $\lambda = vT$ co lại tỉ lệ với $v$, tức $\sqrt{4000/100} = 6{,}3$ lần.
 :::
 
 ::: answer exr:dsp-octave-stretch
@@ -180,5 +180,5 @@ Mỗi quãng tám rộng hơn 2 một lượng bằng độ cao lên của họa
 :::
 
 ::: solution exr:dsp-ripple-soap
-(a) $k = 2\pi/\qty{0.0066}{m} = \qty{952}{rad/m}$ và $\omega = 2\pi \times \qty{30}{Hz} = \qty{188.5}{rad/s}$, nên $\omega^2/k = \qty{37.32}{m/s^2}$. Theo @eq:dsp-lab-line, $\gamma_\mathrm{s}/\rho = (\omega^2/k - g)/k^2 = (\qty{37.32}{m/s^2} - \qty{9.81}{m/s^2})/(\qty{952}{rad/m})^2 = \qty{3.04e-5}{m^3/s^2}$, và $\gamma_\mathrm{s} = \qty{998}{kg/m^3} \times \qty{3.04e-5}{m^3/s^2} = \qty{0.0303}{N/m}$. Giá trị này bằng 42 phần trăm của $\qty{0.0722}{N/m}$ trong bài thực hành. (b) Theo @eq:dsp-crossover, $\lambda_\mathrm{c} = 2\pi\sqrt{\gamma_\mathrm{s}/(\rho g)} = \qty{1.11}{cm}$, và theo @eq:dsp-min-speed, $v_\mathrm{min} = (4g\gamma_\mathrm{s}/\rho)^{1/4} = \qty{0.186}{m/s}$. Các gợn sóng chậm nhất ngắn hơn và chậm hơn so với $\qty{1.76}{cm}$ và $\qty{0.227}{m/s}$ của bài thực hành. (c) Đặt $y = \omega^2/k$, đại lượng này tỉ lệ với $\lambda$ ở một $f$ cố định. Khi đó $\gamma_\mathrm{s} = \rho(y - g)/k^2$, và một sai số $\delta$ của $\lambda$ cho sai số $\left(y/(y - g) + 2\right)\delta$ của $\gamma_\mathrm{s}$. Ở $\qty{30}{Hz}$, $y/(y - g) = 37{,}3/27{,}5 = 1{,}36$, nên sai số là $3{,}4 \times 2 = 7$ phần trăm. Ở $\qty{8}{Hz}$ trong nước sạch, $y = \qty{12.43}{m/s^2}$ và $y/(y - g) = 12{,}43/2{,}62 = 4{,}7$, nên sai số là $6{,}7 \times 2 = 13$ phần trăm. Ở tần số thấp, trọng lực quyết định phần lớn tốc độ, và phần nhỏ đến từ sức căng mặt ngoài thì khó đo.
+(a) $k = 2\pi/\qty{0.0066}{m} = \qty{952}{rad/m}$ và $\omega = 2\pi \times \qty{30}{Hz} = \qty{188.5}{rad/s}$, nên $\omega^2/k = \qty{37.32}{m/s^2}$. Theo @eq:dsp-lab-line, $\gamma_\mathrm{s}/\rho = (\omega^2/k - g)/k^2 = (\qty{37.32}{m/s^2} - \const{g})/(\qty{952}{rad/m})^2 = \qty{3.04e-5}{m^3/s^2}$, và $\gamma_\mathrm{s} = \qty{998}{kg/m^3} \times \qty{3.04e-5}{m^3/s^2} = \qty{0.0303}{N/m}$. Giá trị này bằng 42 phần trăm của $\qty{0.0722}{N/m}$ trong bài thực hành. (b) Theo @eq:dsp-crossover, $\lambda_\mathrm{c} = 2\pi\sqrt{\gamma_\mathrm{s}/(\rho g)} = \qty{1.11}{cm}$, và theo @eq:dsp-min-speed, $v_\mathrm{min} = (4g\gamma_\mathrm{s}/\rho)^{1/4} = \qty{0.186}{m/s}$. Các gợn sóng chậm nhất ngắn hơn và chậm hơn so với $\qty{1.76}{cm}$ và $\qty{0.227}{m/s}$ của bài thực hành. (c) Đặt $y = \omega^2/k$, đại lượng này tỉ lệ với $\lambda$ ở một $f$ cố định. Khi đó $\gamma_\mathrm{s} = \rho(y - g)/k^2$, và một sai số $\delta$ của $\lambda$ cho sai số $\left(y/(y - g) + 2\right)\delta$ của $\gamma_\mathrm{s}$. Ở $\qty{30}{Hz}$, $y/(y - g) = 37{,}3/27{,}5 = 1{,}36$, nên sai số là $3{,}4 \times 2 = 7$ phần trăm. Ở $\qty{8}{Hz}$ trong nước sạch, $y = \qty{12.43}{m/s^2}$ và $y/(y - g) = 12{,}43/2{,}62 = 4{,}7$, nên sai số là $6{,}7 \times 2 = 13$ phần trăm. Ở tần số thấp, trọng lực quyết định phần lớn tốc độ, và phần nhỏ đến từ sức căng mặt ngoài thì khó đo.
 :::

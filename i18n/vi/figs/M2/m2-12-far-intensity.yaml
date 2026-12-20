@@ -1,0 +1,5 @@
+# The labels of figs/M2/m2-12-far-intensity.py in Vietnamese.
+'$14.6^\circ$': '$14{,}6^\circ$'
+'$49.2^\circ$': '$49{,}2^\circ$'
+'$30.3^\circ$': '$30{,}3^\circ$'
+'A graph of the intensity over I1 against the angle theta from minus 90 to 90 degrees. The curve is 4 at 0 degrees, falls to 0 at 14.6 degrees, rises to 4 at 30.3 degrees, falls to 0 at 49.2 degrees and rises again toward the edge, the same on the negative side. A dashed grey line at 2 marks the sum of the two intensities. Rings on the axis mark the four quiet angles.': 'Đồ thị của cường độ chia cho I1 theo góc theta từ trừ 90 tới 90 độ. Đường cong bằng 4 tại 0 độ, giảm về 0 tại 14,6 độ, tăng lên 4 tại 30,3 độ, giảm về 0 tại 49,2 độ và lại tăng về phía mép, đối xứng ở phía âm. Một đường đứt nét màu xám tại 2 đánh dấu tổng cường độ của hai nguồn. Các vòng tròn nhỏ trên trục đánh dấu bốn góc âm nhỏ.'

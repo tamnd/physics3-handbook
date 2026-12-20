@@ -10,12 +10,12 @@ Two waves give an endless chain of groups. A real pulse is one group: a short bu
 A **wave packet** is a wave whose amplitude is large only in a limited region of space. It is a sum of harmonic waves with wave numbers in a band around a central wave number $k_0$.
 :::
 
-The simplest packet to compute has the shape of a bell curve, a Gaussian. At $t = 0$ it is
-$$ y(x, 0) = e^{-x^2/w^2}\cos(k_0x). $$ {#eq:dsp-gauss-packet}
+The simplest packet to compute has the shape of a bell curve, a Gaussian. At $t = 0$, with the peak height $y_0$, it is
+$$ y(x, 0) = y_0e^{-x^2/w^2}\cos(k_0x). $$ {#eq:dsp-gauss-packet}
 The cosine is the carrier, with the wavelength $2\pi/k_0$. The Gaussian factor is the envelope. Its peak is at $x = 0$, and at $x = \pm w$ it has fallen to $1/e = 0.37$ of its peak value. So $w$ is the half-width of the envelope at the level $1/e$. This book uses this width for every packet.
 
 The packet is a sum of the harmonic waves $\cos(kx)$, with the amplitude $A(k)$ for each wave number. Chapter 9 wrote such a sum with complex exponentials, and here the sum becomes an integral over $k$:
-$$ y(x, 0) = \mathrm{Re}\int_{-\infty}^{\infty} A(k)\,e^{ikx}\,\mathrm{d}k, \qquad A(k) = \frac{w}{2\sqrt{\pi}}\,e^{-(k - k_0)^2w^2/4}. $$ {#eq:dsp-gauss-spectrum}
+$$ y(x, 0) = \mathrm{Re}\int_{-\infty}^{\infty} A(k)\,e^{ikx}\,\mathrm{d}k, \qquad A(k) = \frac{y_0w}{2\sqrt{\pi}}\,e^{-(k - k_0)^2w^2/4}. $$ {#eq:dsp-gauss-spectrum}
 The amplitudes form a Gaussian too, centred on $k_0$. @der:dsp-packet-spreading below does the integral; at $t = 0$ it gives @eq:dsp-gauss-packet back. @fig:dsp-packet-sum adds nine of these waves by hand and shows that their sum is already close to the packet.
 
 ::: figure fig:dsp-packet-sum {fig=m2-10-packet-sum width=1}
@@ -60,16 +60,16 @@ The second-order term of @eq:dsp-taylor changes the shape of the envelope. For a
 Use @eq:dsp-taylor with all three terms and $q = k - k_0$. The phase of each wave is
 $$ kx - \omega(k)t = k_0x - \omega(k_0)t + q\,(x - v_\mathrm{g}t) - \tfrac{1}{2}\,\omega''t\,q^2. $$
 Put this and $A(k)$ of @eq:dsp-gauss-spectrum, with $w = w_0$, into @eq:dsp-packet, and take out the factor that does not depend on $q$. With $\xi = x - v_\mathrm{g}t$, the distance from the moving centre,
-$$ y = \mathrm{Re}\left[e^{i(k_0x - \omega(k_0)t)}\,\frac{w_0}{2\sqrt{\pi}}\int_{-\infty}^{\infty} e^{-\alpha q^2 + iq\xi}\,\mathrm{d}q\right], \qquad \alpha = \frac{w_0^2 + 2i\omega''t}{4}. $$
+$$ y = \mathrm{Re}\left[e^{i(k_0x - \omega(k_0)t)}\,\frac{y_0w_0}{2\sqrt{\pi}}\int_{-\infty}^{\infty} e^{-\alpha q^2 + iq\xi}\,\mathrm{d}q\right], \qquad \alpha = \frac{w_0^2 + 2i\omega''t}{4}. $$
 The two terms in $q^2$ have been put together into $\alpha q^2$. The integral is a Gaussian integral:
 $$ \int_{-\infty}^{\infty} e^{-\alpha q^2 + iq\xi}\,\mathrm{d}q = \sqrt{\frac{\pi}{\alpha}}\;e^{-\xi^2/(4\alpha)}. $$
-This standard result holds also for a complex $\alpha$, when the real part of $\alpha$ is positive, as it is here. The factor in front becomes $(w_0/(2\sqrt{\pi}))\sqrt{4\pi/(w_0^2 + 2i\omega''t)}$, so
-$$ y = \mathrm{Re}\left[e^{i(k_0x - \omega(k_0)t)}\,\frac{w_0}{\sqrt{w_0^2 + 2i\omega''t}}\,\exp\left(-\frac{\xi^2}{w_0^2 + 2i\omega''t}\right)\right]. $$
+This standard result holds also for a complex $\alpha$, when the real part of $\alpha$ is positive, as it is here. The factor in front becomes $(y_0w_0/(2\sqrt{\pi}))\sqrt{4\pi/(w_0^2 + 2i\omega''t)}$, so
+$$ y = \mathrm{Re}\left[e^{i(k_0x - \omega(k_0)t)}\,\frac{y_0w_0}{\sqrt{w_0^2 + 2i\omega''t}}\,\exp\left(-\frac{\xi^2}{w_0^2 + 2i\omega''t}\right)\right]. $$
 At $t = 0$ this is @eq:dsp-gauss-packet, which checks the amplitudes of @eq:dsp-gauss-spectrum. The envelope is the size of the complex number in the brackets. The size of $e^{z}$ is $e^{\mathrm{Re}\,z}$, and
 $$ \mathrm{Re}\,\frac{1}{w_0^2 + 2i\omega''t} = \frac{w_0^2}{w_0^4 + 4\omega''^2t^2}. $$
 So the envelope is a Gaussian $e^{-\xi^2/w^2}$ with
 $$ w^2 = \frac{w_0^4 + 4\omega''^2t^2}{w_0^2}, \qquad\text{that is}\qquad w(t) = w_0\sqrt{1 + \left(\frac{t}{t_\mathrm{s}}\right)^2}, \quad t_\mathrm{s} = \frac{w_0^2}{2|\omega''|}. $$ {#eq:dsp-packet-width}
-The size of $w_0^2 + 2i\omega''t$ is $\sqrt{w_0^4 + 4\omega''^2t^2} = w_0w$, so the height of the envelope at its centre is $w_0/\sqrt{w_0w} = \sqrt{w_0/w}$.
+The size of $w_0^2 + 2i\omega''t$ is $\sqrt{w_0^4 + 4\omega''^2t^2} = w_0w$, so the height of the envelope at its centre is $y_0w_0/\sqrt{w_0w} = y_0\sqrt{w_0/w}$.
 :::
 
 Read @eq:dsp-packet-width.
@@ -89,6 +89,7 @@ A group of swell with the period $T = \qty{10}{s}$ crosses deep water. At the st
 *Estimate.* As in @sec:dsp-phase-group, $\omega = 2\pi/T = \qty{0.628}{rad/s}$, $k_0 = \omega^2/g = \qty{0.04024}{rad/m}$ and $v_\mathrm{g} = \omega/(2k_0) = \qty{7.81}{m/s}$. The band of wave numbers is $k_0 \pm 2/w_0 = k_0 \pm \qty{0.0020}{rad/m}$. With $v_\mathrm{g} = \tfrac{1}{2}\sqrt{g/k}$, the group velocity at the two edges of the band is \qty{8.01}{m/s} and \qty{7.62}{m/s}, a difference of \qty{0.39}{m/s}. At that rate two parts of the group separate by $w_0$ in about $\qty{1000}{m}/(\qty{0.39}{m/s}) \approx \qty{2600}{s}$. So the width should change in an hour or two.
 
 *Solution.* (a) From $\omega = \sqrt{gk}$, $\mathrm{d}\omega/\mathrm{d}k = \tfrac{1}{2}g^{1/2}k^{-1/2}$ and $\omega'' = -\tfrac{1}{4}g^{1/2}k^{-3/2}$. At $k_0$,
+<!-- phb:allow N001 phb does not read |omega''|; the chain is checked by hand: 97.0 m^2/s and 5160 s -->
 $$ |\omega''| = \frac{1}{4}\sqrt{g}\,k_0^{-3/2} = \qty{97.0}{m^2/s}, \qquad t_\mathrm{s} = \frac{w_0^2}{2|\omega''|} = \frac{(\qty{1000}{m})^2}{2 \times \qty{97.0}{m^2/s}} = \qty{5160}{s} = \qty{1.43}{h}. $$
 (b) The width doubles at $t = \sqrt{3}\,t_\mathrm{s} = \qty{2.48}{h}$. In that time the group travels $v_\mathrm{g}t = \qty{7.81}{m/s} \times \qty{8930}{s} = \qty{69.7}{km}$.
 

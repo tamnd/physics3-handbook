@@ -1,0 +1,4 @@
+# The labels of figs/M2/m2-12-incoherent.py in Vietnamese.
+'(a)~four instants': '(a)~bốn thời điểm'
+'(b)~the mean of 20000': '(b)~trung bình của 20000'
+'Two graphs of the intensity over I1 against the angle theta from minus 90 to 90 degrees. Left: four thin curves, each between 0 and 4, with their peaks and zeros at different angles. Right: the mean of 20000 such curves, a red line that stays close to a dashed line at 2 at every angle.': 'Hai đồ thị của cường độ chia cho I1 theo góc theta từ trừ 90 tới 90 độ. Bên trái: bốn đường cong mảnh, mỗi đường nằm giữa 0 và 4, với các đỉnh và các điểm không ở những góc khác nhau. Bên phải: trung bình của 20000 đường cong như vậy, một đường màu đỏ luôn ở gần đường nét đứt tại 2 ở mọi góc.'

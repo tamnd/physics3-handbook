@@ -1548,45 +1548,49 @@
   term:
     en: interference
     vi: giao thoa
-  home: M2/12-interference
+  home: M2/12-interference/01-itf-two-sources
   prerequisites: [harmonic-wave]
 - id: path-difference
   term:
     en: path difference
     vi: hiệu đường đi
-  home: M2/12-interference
+  home: M2/12-interference/01-itf-two-sources
   prerequisites: [interference]
 - id: constructive-interference
   term:
     en: constructive interference
-  home: M2/12-interference
+    vi: giao thoa tăng cường
+  home: M2/12-interference/01-itf-two-sources
   prerequisites: [path-difference]
 - id: destructive-interference
   term:
     en: destructive interference
-  home: M2/12-interference
+    vi: giao thoa triệt tiêu
+  home: M2/12-interference/01-itf-two-sources
   prerequisites: [path-difference]
 - id: coherence
   term:
     en: coherence
-  home: M2/12-interference
+    vi: tính kết hợp
+  home: M2/12-interference/02-itf-coherence
   prerequisites: [interference]
 - id: phased-array
   term:
     en: phased array
+    vi: mảng pha
   forms:
     en: [phased arrays]
-  home: M2/12-interference
+  home: M2/12-interference/03-itf-many-sources
   prerequisites: [interference]
 - id: huygens-principle
   term:
     en: "Huygens' principle"
     vi: nguyên lí Huygens
-  home: M2/12-interference
+  home: M2/12-interference/04-itf-diffraction
   prerequisites: [spherical-wave]
 - id: diffraction
   term:
     en: diffraction
     vi: nhiễu xạ
-  home: M2/12-interference
+  home: M2/12-interference/04-itf-diffraction
   prerequisites: [huygens-principle]

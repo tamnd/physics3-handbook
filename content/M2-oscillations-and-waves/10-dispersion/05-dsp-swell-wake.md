@@ -34,6 +34,7 @@ A storm at $D = \qty{3000}{km}$ from a coast makes waves of all periods. When do
 *Estimate.* By the rule above, $v_\mathrm{g} \approx \qty{16}{m/s}$ for $\qty{20}{s}$, about $\qty{58}{km/h}$. That gives $3000/58 \approx 52$ hours, about two days.
 
 *Solution.* By @eq:dsp-swell-vg,
+<!-- phb:allow N002 the period in brackets is the argument of v_g, not a factor -->
 $$ v_\mathrm{g}(\qty{20}{s}) = \frac{gT}{4\pi} = \qty{15.61}{m/s}, \qquad v_\mathrm{g}(\qty{14}{s}) = \qty{10.93}{m/s}. $$
 By @eq:dsp-swell-arrival the travel times are
 $$ t_{20} = \frac{\qty{3.0e6}{m}}{\qty{15.61}{m/s}} = \qty{1.922e5}{s} = \qty{53.4}{h}, \qquad t_{14} = \frac{\qty{3.0e6}{m}}{\qty{10.93}{m/s}} = \qty{2.745e5}{s} = \qty{76.2}{h}. $$
@@ -70,8 +71,8 @@ Fit a straight line to the ridge of @fig:dsp-buoy-fit from $t = \qty{36}{h}$ to 
 
 *Estimate.* The ridge climbs from about $\qty{0.052}{Hz}$ at $t = \qty{36}{h}$ to about $\qty{0.070}{Hz}$ at $t = \qty{102}{h}$: $\qty{0.018}{Hz}$ in 2.75 days, about $\qty{0.0065}{Hz}$ per day. That is $0.0065/0.0225 \approx 0.29$ of the slope for $\qty{3000}{km}$, so the storm is about $3000/0.29 \approx 10000$ km away.
 
-*Solution.* The least squares fit to the 132 points gives the slope $\dot{f} = \qty{0.0067}{Hz}$ per day $= \qty{7.81e-8}{Hz/s}$. By @eq:dsp-swell-ridge,
-$$ D = \frac{g}{4\pi \dot{f}} = \frac{\qty{9.81}{m/s^2}}{4\pi \times \qty{7.81e-8}{Hz/s}} = \qty{1.00e7}{m}. $$
+*Solution.* The least squares fit to the 132 points gives the slope $\dot{f} = \qty{7.81e-8}{Hz/s}$: the frequency rises by $\qty{0.0067}{Hz}$ each day. By @eq:dsp-swell-ridge,
+$$ D = \frac{g}{4\pi \dot{f}} = \frac{\const{g}}{4\pi \times \qty{7.81e-8}{Hz/s}} = \qty{1.00e7}{m}. $$
 The scatter of the points about the line gives a standard uncertainty of only $\qty{200}{km}$. But the points are not independent, and the result depends on where the window starts and ends. With the start from $\qty{30}{h}$ to $\qty{42}{h}$ and the end from $\qty{90}{h}$ to $\qty{108}{h}$, the 20 fits give $D$ from $\qty{9200}{km}$ to $\qty{10600}{km}$. The line crosses $f = 0$ at $t_0 = \qty{-149}{h}$, and the 20 fits put $t_0$ between $\qty{-163}{h}$ and $\qty{-133}{h}$.
 
 The storm was $D = \qty{10000(700)}{km}$ from the buoy, and it made the swell on about 19 November 2024, give or take most of a day.
@@ -98,10 +99,13 @@ The waves straight behind the boat, with $\theta = 0$, have $v_\mathrm{p} = U$; 
 The energy of each wave moves at $v_\mathrm{g} = v_\mathrm{p}/2$, by @eq:dsp-deep-group. So the waves fill only a wedge behind the boat, and @fig:dsp-kelvin-construction finds its angle.
 
 ::: derivation der:dsp-kelvin-angle (The half-angle of the Kelvin wake)
+<!-- phb:allow U002 O, B, P and E are points, and OB is a segment -->
 Let the boat be at the point $O$ at the time $0$ and at $B$ at the time $t$, so $OB = Ut$. Take the wave made at $O$ whose crests move at the angle $\theta$ to the track.
 
+<!-- phb:allow U002 O, B, P and E are points, and OB is a segment -->
 *Step 1: where the crest is.* By @eq:dsp-kelvin-pace the crest moves $v_\mathrm{p}t = Ut\cos\theta$ from $O$, to the point $P$ with $OP = OB\cos\theta$. So the angle $OPB$ is a right angle, and $P$ is on the circle with the diameter $OB$. The crest line, at right angles to $OP$, passes through $B$: the crest is still attached to the boat.
 
+<!-- phb:allow U002 O, B, P and E are points, and OB is a segment -->
 *Step 2: where the energy is.* The energy moves at $v_\mathrm{g} = v_\mathrm{p}/2$, so it is only at the point $E$ half way from $O$ to $P$, with $OE = \tfrac12 Ut\cos\theta$. As $\theta$ changes, $E$ moves on the circle with the diameter from $O$ to the mid-point of $OB$: a circle of radius $Ut/4$ whose centre is $3Ut/4$ behind $B$.
 
 *Step 3: the edge of the wake.* Waves made at all earlier points behave in the same way, with all circles in proportion to the distance back from $B$. So the energy fills the cone from $B$ that touches all the small circles. Its half-angle $\theta_\mathrm{K}$ has

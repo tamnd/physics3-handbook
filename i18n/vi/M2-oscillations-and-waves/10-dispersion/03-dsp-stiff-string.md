@@ -1,7 +1,7 @@
 ---
 title: Dây cứng
 source: content/M2-oscillations-and-waves/10-dispersion/03-dsp-stiff-string.md
-source_hash: "be70f925"
+source_hash: "8176eff7"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
@@ -58,7 +58,7 @@ $$ f_n = n\,\frac{v}{2L}\sqrt{1 + Bn^2}, \qquad B = \frac{\pi^2\beta}{v^2L^2}. $
 $$ B = \frac{\pi^3 Y d^4}{64\,F_\mathrm{T}L^2}. $$ {#eq:dsp-inharmonicity}
 Tần số cơ bản là $f_1 = (v/2L)\sqrt{1 + B}$. Chia hai biểu thức:
 $$ \frac{f_n}{n f_1} = \sqrt{\frac{1 + Bn^2}{1 + B}} \approx 1 + \frac{B}{2}\left(n^2 - 1\right), $$ {#eq:dsp-overtone-ratio}
-trong đó bước cuối dùng $\sqrt{1 + x} \approx 1 + x/2$ với $x$ nhỏ và chỉ giữ bậc nhất theo $B$. Nó đúng khi $Bn^2 \ll 1$.
+trong đó bước cuối dùng $\sqrt{1 + \epsilon} \approx 1 + \epsilon/2$ với $\epsilon$ nhỏ và chỉ giữ bậc nhất theo $B$. Nó đúng khi $Bn^2 \ll 1$.
 :::
 
 Số $B$ là độ bất điều hoà của dây. Khi $B = 0$, các họa âm là bội đúng của $f_1$. Khi $B > 0$, họa âm $n$ cao hơn một phần $B(n^2 - 1)/2$, và phần này tăng theo $n^2$. Nhạc sĩ đo các tỉ số tần số nhỏ bằng cent: một cent là $1/1200$ quãng tám, nên tỉ số $r$ bằng $1200\log_2 r$ cent. Với $B$ nhỏ, họa âm $n$ cao hơn khoảng $865{,}6\,B(n^2 - 1)$ cent. @fig:dsp-stiff-partials vẽ tỉ số của @eq:dsp-overtone-ratio với ba giá trị của $B$. Theo @eq:dsp-inharmonicity, $B$ tăng theo $d^4$ và giảm theo $L^2$. Dây ngắn và dày bất điều hoà nhiều nhất. Chúng nằm ở đầu cao của đàn piano, và trong những cây đàn nhỏ.
@@ -76,8 +76,10 @@ Stulov cho số liệu dây của một cây đại dương cầm [@stulov2008, 
 $$ B = \frac{\pi^3 Y d^4}{64\,F_\mathrm{T}L^2} = 7.2 \times 10^{-4}. $$
 Theo @eq:dsp-overtone-ratio, họa âm 2 cao hơn theo tỉ số $1{,}00108$, tức $1{,}9$ cent, và họa âm 8 theo tỉ số $1{,}0224$, tức 38 cent. Như vậy là hơn một phần ba nửa cung.
 
+<!-- phb:allow N002 B here is the value of Young's measured rule or of the A5 string, not the B of the wire data of C4 -->
 Young đã đo các dây thép trơn của sáu cây đàn piano [@young1952]. Tại nốt Đô giữa (C4), ông thấy mode thứ hai cao hơn khoảng 1,2 cent so với mode của một dây không có độ cứng. Trong @eq:dsp-overtones điều này là $865{,}6\,B\,n^2 = 1{,}2$ cent với $n = 2$, nên $B = 3{,}5 \times 10^{-4}$ cho C4. Phía trên Đô giữa, ông thấy độ bất điều hoà tăng gấp đôi sau mỗi tám nửa cung. A4 cao hơn C4 chín nửa cung, nên quy tắc của ông cho $B = 3{,}5 \times 10^{-4} \times 2^{9/8} = 7{,}6 \times 10^{-4}$.
 
+<!-- phb:allow N002 B here is the value of Young's measured rule or of the A5 string, not the B of the wire data of C4 -->
 *Kiểm tra.* Số liệu dây cho $7{,}2 \times 10^{-4}$, còn quy tắc đo được cho $7{,}6 \times 10^{-4}$: hai giá trị khớp nhau trong khoảng 5 phần trăm. Lực căng cũng khớp với số liệu: $F_\mathrm{T} = \mu(2Lf_1)^2$ với $\mu = \rho\pi d^2/4$ cho $\qty{688}{N}$. Dây A5 của cùng cây đàn ($L = \qty{0.2083}{m}$, $d = \qty{0.900}{mm}$, $F_\mathrm{T} = \qty{672}{N}$) cho $B = 2{,}2 \times 10^{-3}$, còn quy tắc của Young cho $2{,}1 \times 10^{-3}$.
 :::
 

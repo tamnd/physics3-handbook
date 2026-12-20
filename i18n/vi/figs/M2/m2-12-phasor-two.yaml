@@ -1,0 +1,5 @@
+# The labels of figs/M2/m2-12-phasor-two.py in Vietnamese.
+'(a)~$\phi = 0,\ I = 4I_1$': '(a)~$\phi = 0;\ I = 4I_1$'
+'(b)~$\phi = \pi/2,\ I = 2I_1$': '(b)~$\phi = \pi/2;\ I = 2I_1$'
+'(c)~$\phi = \pi,\ I = 0$': '(c)~$\phi = \pi;\ I = 0$'
+'Three small drawings of two arrows of the same length, head to tail. In the first the two arrows point the same way and the red sum is twice as long. In the second the second arrow turns a quarter turn, and the red sum runs along the diagonal of a square. In the third the second arrow points back, and the sum is zero.': 'Ba hình nhỏ, mỗi hình có hai mũi tên cùng độ dài nối đầu với đuôi. Trong hình thứ nhất hai mũi tên cùng hướng và tổng màu đỏ dài gấp đôi. Trong hình thứ hai mũi tên thứ hai quay một phần tư vòng, và tổng màu đỏ chạy dọc đường chéo của một hình vuông. Trong hình thứ ba mũi tên thứ hai chỉ ngược lại, và tổng bằng không.'

@@ -1,7 +1,7 @@
 ---
 title: Sóng nước
 source: content/M2-oscillations-and-waves/10-dispersion/04-dsp-water.md
-source_hash: "de806cc4"
+source_hash: "16cbb5f2"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
@@ -28,10 +28,10 @@ $$ \omega = \sqrt{g h}\,k, \qquad v_\mathrm{p} = v_\mathrm{g} = \sqrt{g h} \qqua
 ::: example ex:dsp-tsunami (Tốc độ của sóng thần)
 Một trận động đất dưới biển nâng đáy của một đại dương sâu $\qty{4000}{m}$, và một sóng thần có chu kì khoảng 20 phút lan ra. Tìm tốc độ của nó, và kiểm tra rằng nó là sóng trên nước nông.
 
-*Ước lượng.* $gh \approx 10 \times 4000 = 40000$ tính bằng $\mathrm{m^2/s^2}$, nên $v \approx \qty{200}{m/s}$, bằng tốc độ của một máy bay chở khách.
+*Ước lượng.* $gh \approx \qty{10}{m/s^2} \times \qty{4000}{m} = \qty{40000}{m^2/s^2}$, nên $v \approx \qty{200}{m/s}$, bằng tốc độ của một máy bay chở khách.
 
 *Lời giải.* Giả sử nước nông. Theo @eq:dsp-shallow,
-$$ v = \sqrt{g h} = \sqrt{\qty{9.81}{m/s^2} \times \qty{4000}{m}} = \qty{198}{m/s} = \qty{713}{km/h}. $$
+$$ v = \sqrt{g h} = \sqrt{\const{g} \times \qty{4000}{m}} = \qty{198}{m/s} = \qty{713}{km/h}. $$
 Với chu kì $T = \qty{1200}{s}$, bước sóng là $\lambda = vT = \qty{238}{km}$, và $kh = 2\pi h/\lambda = 0{,}106$.
 
 *Kiểm tra.* $kh \ll 1$, nên giả thiết đúng: @eq:dsp-water đầy đủ chỉ làm tốc độ thay đổi theo thừa số $\sqrt{\tanh(kh)/(kh)} = 0{,}998$. Gần bờ sóng chậm lại, như @fig:dsp-tsunami-depth cho thấy: $\qty{31.3}{m/s}$ ở độ sâu $\qty{100}{m}$ và $\qty{9.9}{m/s}$ ở $\qty{10}{m}$. Phần sau của sóng, vẫn ở chỗ nước sâu hơn, đuổi kịp phần trước, và sóng dâng cao lên.
@@ -62,7 +62,7 @@ Với sóng trọng lực trên nước sâu, $\omega = \sqrt{gk}$. Khi đó
 $$ v_\mathrm{p} = \frac{\omega}{k} = \sqrt{\frac{g}{k}}, \qquad v_\mathrm{g} = \frac{\mathrm{d}\omega}{\mathrm{d}k} = \frac{1}{2}\sqrt{\frac{g}{k}} = \frac{v_\mathrm{p}}{2}. $$ {#eq:dsp-gravity-group}
 Với sóng mao dẫn, $\omega = \sqrt{\gamma_\mathrm{s}/\rho}\,k^{3/2}$. Khi đó
 $$ v_\mathrm{p} = \sqrt{\frac{\gamma_\mathrm{s}k}{\rho}}, \qquad v_\mathrm{g} = \frac{3}{2}\sqrt{\frac{\gamma_\mathrm{s}}{\rho}}\,k^{1/2} = \frac{3}{2}\,v_\mathrm{p}. $$ {#eq:dsp-capillary-group}
-Cả hai kết quả là trường hợp riêng của một quy tắc: nếu $\omega \propto k^a$ thì $v_\mathrm{g} = a\,v_\mathrm{p}$.
+Cả hai kết quả là trường hợp riêng của một quy tắc: nếu $\omega \propto k^p$ thì $v_\mathrm{g} = p\,v_\mathrm{p}$.
 :::
 
 Vậy một nhóm sóng trọng lực đi với tốc độ bằng một nửa tốc độ của các đỉnh sóng trong nó. Trong một nhóm sóng tạo ra khi ném hòn đá xuống hồ, các đỉnh sóng mới xuất hiện ở phía sau nhóm, chạy về phía trước xuyên qua nhóm rồi biến mất ở phía trước. Một nhóm sóng mao dẫn thì ngược lại: các đỉnh sóng xuất hiện ở phía trước và chạy lùi về sau. @sec:dsp-swell-speed dùng @eq:dsp-gravity-group cho sóng lừng của đại dương.
@@ -70,7 +70,7 @@ Vậy một nhóm sóng trọng lực đi với tốc độ bằng một nửa t
 ::: example ex:dsp-deep-swell (Sóng lừng chu kì 10 giây)
 Một đợt sóng lừng ngoài khơi có chu kì $T = \qty{10}{s}$. Tìm bước sóng, vận tốc pha và vận tốc nhóm của nó.
 
-*Ước lượng.* Với sóng trọng lực trên nước sâu, $v_\mathrm{p} = g/\omega = gT/(2\pi) \approx 10 \times 10/6 \approx \qty{16}{m/s}$.
+*Ước lượng.* Với sóng trọng lực trên nước sâu, $v_\mathrm{p} = g/\omega = gT/(2\pi) \approx \qty{10}{m/s^2} \times \qty{10}{s}/6 \approx \qty{16}{m/s}$.
 
 *Lời giải.* $\omega = 2\pi/T = \qty{0.628}{rad/s}$. Từ $\omega^2 = gk$, $k = \omega^2/g = \qty{0.0402}{rad/m}$, nên $\lambda = 2\pi/k = \qty{156}{m}$. Khi đó
 $$ v_\mathrm{p} = \frac{\omega}{k} = \qty{15.6}{m/s}, \qquad v_\mathrm{g} = \frac{v_\mathrm{p}}{2} = \qty{7.8}{m/s}. $$
@@ -99,13 +99,13 @@ Tại cực tiểu, vận tốc nhóm bằng vận tốc pha. Từ $\omega = k v
 ::: example ex:dsp-ripple-minimum (Gợn sóng chậm nhất)
 Tìm vận tốc pha nhỏ nhất của sóng trên nước sâu ở $\qty{20}{°C}$, bước sóng và tần số tương ứng.
 
-*Ước lượng.* $g\gamma_\mathrm{s}/\rho \approx 10 \times 0{,}07/1000 = 7 \times 10^{-4}$ tính bằng $\mathrm{m^3/s^4}$. Bốn lần giá trị này vào khoảng $3 \times 10^{-3}$, và căn bậc bốn của nó vào khoảng $0{,}23$. Vậy $v_\mathrm{min} \approx \qty{0.23}{m/s}$.
+*Ước lượng.* $g\gamma_\mathrm{s}/\rho \approx \qty{10}{m/s^2} \times \qty{0.07}{N/m}/(\qty{1000}{kg/m^3}) = \qty{7e-4}{m^3/s^4}$. Bốn lần giá trị này vào khoảng $3 \times 10^{-3}$, và căn bậc bốn của nó vào khoảng $0{,}23$. Vậy $v_\mathrm{min} \approx \qty{0.23}{m/s}$.
 
 *Lời giải.* Theo @eq:dsp-min-speed,
-$$ v_\mathrm{min} = \left(\frac{4 \times \qty{9.81}{m/s^2} \times \qty{0.0728}{N/m}}{\qty{998}{kg/m^3}}\right)^{1/4} = \qty{0.231}{m/s}. $$
+$$ v_\mathrm{min} = \left(\frac{4 \times \const{g} \times \qty{0.0728}{N/m}}{\qty{998}{kg/m^3}}\right)^{1/4} = \qty{0.231}{m/s}. $$
 Nó xảy ra tại $\lambda_\mathrm{c} = \qty{1.71}{cm}$, nên tần số là $f = v_\mathrm{min}/\lambda_\mathrm{c} = \qty{13.5}{Hz}$.
 
-*Kiểm tra.* Tại điểm này hai số hạng của $v_\mathrm{p}^2$ bằng nhau, mỗi số hạng bằng $g/k_\mathrm{c} = \qty{0.0268}{m^2/s^2}$, và $\sqrt{2 \times 0{,}0268} = 0{,}231$. Một que mảnh cắm yên trong dòng nước chảy chậm hơn $\qty{0.23}{m/s}$ không tạo ra hình sóng đứng yên nào, vì không sóng nước nào có thể đứng yên khi ngược một dòng chảy chậm như vậy. Trong dòng chảy nhanh hơn, que tạo ra sóng mao dẫn ngắn ở phía thượng lưu và sóng trọng lực dài ở phía hạ lưu.
+*Kiểm tra.* Tại điểm này hai số hạng của $v_\mathrm{p}^2$ bằng nhau, với $k_\mathrm{c} = \qty{367}{rad/m}$, mỗi số hạng bằng $g/k_\mathrm{c} = \qty{0.0268}{m^2/s^2}$, và $\sqrt{2 \times 0{,}0268} = 0{,}231$. Một que mảnh cắm yên trong dòng nước chảy chậm hơn $\qty{0.23}{m/s}$ không tạo ra hình sóng đứng yên nào, vì không sóng nước nào có thể đứng yên khi ngược một dòng chảy chậm như vậy. Trong dòng chảy nhanh hơn, que tạo ra sóng mao dẫn ngắn ở phía thượng lưu và sóng trọng lực dài ở phía hạ lưu.
 :::
 
 ::: check chk:dsp-water
