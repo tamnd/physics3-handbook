@@ -1,7 +1,7 @@
 ---
 title: Năng lượng của các điện tích và của trường
 source: content/E1-electricity-and-magnetism/04-potential/05-pot-energy.md
-source_hash: "7f561a70"
+source_hash: "a319d8e7"
 translator: agent
 reviewed_by: ""
 ---
@@ -59,7 +59,7 @@ Cục pin cho $\qty{1800}{C} \times \qty{9}{V} = \qty{1.6e4}{J}$, nhiều hơn m
 ::: estimate est:pot-electron-radius (Electron lớn cỡ nào?)
 Theo @eq:pot-shell-energy, năng lượng của một điện tích $e$ trên một mặt cầu tăng không giới hạn khi mặt cầu co lại. Một điện tích điểm sẽ có năng lượng vô hạn. Giả sử năng lượng nghỉ $m_\mathrm{e}c^2$ của electron là năng lượng điện của điện tích của nó trên một mặt cầu bán kính $r$. Bỏ qua một thừa số cỡ 1, $ke^2/r \approx m_\mathrm{e}c^2$, nên
 $$ r_\mathrm{e} = \frac{ke^2}{m_\mathrm{e}c^2} = \frac{\qty{1.440}{MeV fm}}{\qty{0.511}{MeV}} = \qty{2.82}{fm} , $$
-với $ke^2 = \qty{1.440}{MeV fm}$, một giá trị tiện dùng cho nguyên tử và hạt nhân. Độ dài này là bán kính cổ điển của electron, và CODATA cho nó bằng $\qty{2.8179e-15}{m}$ [@mohr2025]. Nó cho thang độ dài mà ở đó bức tranh cổ điển về electron không còn đúng. Các thí nghiệm tán xạ không thấy kích thước nào của electron, xuống tới những độ dài nhỏ hơn $r_\mathrm{e}$ rất nhiều. Tập E5 trở lại bài toán này, và lí thuyết trường lượng tử (Tập H2) xử lí năng lượng của electron theo một cách khác.
+với $ke^2 = \qty{1.440}{MeV fm}$, một giá trị tiện dùng cho nguyên tử và hạt nhân. Độ dài này là bán kính cổ điển của electron, và CODATA cho nó bằng $\qty{2.8179e-15}{m}$ [@mohr2025]. Nó cho thang độ dài mà ở đó bức tranh cổ điển về electron không còn đúng. Các va chạm giữa electron và positron ở máy gia tốc LEP không cho thấy kích thước nào của electron. Hiểu theo bán kính, chúng đặt bán kính đó dưới \qty{1.1e-19}{m}, nhỏ hơn $r_\mathrm{e}$ hơn hai mươi nghìn lần [@schael2013]. Tập E5 trở lại bài toán này, và lí thuyết trường lượng tử (Tập H2) xử lí năng lượng của electron theo một cách khác.
 :::
 
 ::: estimate est:pot-fission (Vì sao một hạt nhân urani tách đôi)

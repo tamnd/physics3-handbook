@@ -241,7 +241,7 @@ At the upper end $\sqrt{u^2 + y^2} = r_2$, and at the lower end it is $r_1$, whi
 :::
 
 ::: answer exr:pot-geiger
-(a) $\lambda = \qty{9.3e-9}{C/m}$. (b) $\qty{6.7e6}{V/m}$ at the wire and $\qty{1.7e4}{V/m}$ at the tube. (c) Out to $\qty{56}{\mu m}$ from the axis, a layer about $\qty{30}{\mu m}$ thick round the wire.
+(a) $\lambda = \qty{9.3e-9}{C/m}$. (b) $\qty{6.7e6}{V/m}$ at the wire and $\qty{1.7e4}{V/m}$ at the tube. (c) Out to $\qty{0.17}{mm}$ from the axis, a layer about $\qty{0.14}{mm}$ thick round the wire.
 :::
 
 ::: solution exr:pot-geiger
@@ -249,7 +249,7 @@ At the upper end $\sqrt{u^2 + y^2} = r_2$, and at the lower end it is $r_1$, whi
 $$ \lambda = \frac{\Delta V}{2k\ln(b/a)} = \frac{\qty{1000}{V}}{2 \times \qty{8.99e9}{N m^2/C^2} \times 5.99} = \qty{9.3e-9}{C/m} . $$
 (b) The field is $E = 2k\lambda/r = \Delta V/(r\ln(b/a))$. At the wire, $E = \qty{1000}{V}/(\qty{2.5e-5}{m} \times 5.99) = \qty{6.7e6}{V/m}$. At the tube, $E = \qty{1000}{V}/(\qty{0.010}{m} \times 5.99) = \qty{1.7e4}{V/m}$, 400 times less.
 
-(c) The field reaches $\qty{3e6}{V/m}$ at $r = \Delta V/(E\ln(b/a)) = \qty{1000}{V}/(\qty{3e6}{V/m} \times 5.99) = \qty{5.6e-5}{m}$. Only a thin layer round the wire, from $\qty{25}{\mu m}$ to $\qty{56}{\mu m}$, has the strong field. An electron set free anywhere in the tube drifts to this layer and starts a burst of new electrons there.
+(c) The field reaches $\qty{1e6}{V/m}$ at $r = \Delta V/(E\ln(b/a)) = \qty{1000}{V}/(\qty{1e6}{V/m} \times 5.99) = \qty{1.67e-4}{m}$. Only a thin layer round the wire, from $\qty{25}{\mu m}$ to $\qty{0.17}{mm}$, has the strong field. An electron set free anywhere in the tube drifts to this layer and starts a burst of new electrons there.
 
 (d) The field at the surface is $\Delta V/(a\ln(b/a))$. For a thin wire, $a$ is small and the field at its surface is large, while $\ln(b/a)$ grows only slowly. A rod of radius $\qty{2}{mm}$ would have a field of only $\qty{3e5}{V/m}$ at its surface at the same voltage.
 :::

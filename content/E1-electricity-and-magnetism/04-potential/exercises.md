@@ -83,7 +83,7 @@ $$ V = k\lambda\ln\frac{L/2 - x + r_2}{-L/2 - x + r_1} . $$
 :::
 
 ::: exercise exr:pot-geiger {level=2 kind=context}
-A Geiger counter is a metal tube of radius $b = \qty{1.0}{cm}$ filled with gas, with a thin wire of radius $a = \qty{25}{\mu m}$ along its axis. The wire is held $\qty{1000}{V}$ above the tube. (a) Use @eq:pot-line to find the charge per length on the wire. (b) Find the field at the surface of the wire and at the inner surface of the tube. (c) An electron set free in the gas gains enough energy to free more electrons only where the field is strong. Take $\qty{3e6}{V/m}$ as the threshold, and find how far from the axis this region reaches. (d) Why does the counter use a thin wire and not a thick rod?
+A Geiger counter is a metal tube of radius $b = \qty{1.0}{cm}$ filled with gas, with a thin wire of radius $a = \qty{25}{\mu m}$ along its axis. The wire is held $\qty{1000}{V}$ above the tube. (a) Use @eq:pot-line to find the charge per length on the wire. (b) Find the field at the surface of the wire and at the inner surface of the tube. (c) An electron set free in the gas gains enough energy to free more electrons only where the field is strong. Take $\qty{1e6}{V/m}$ as the threshold, the order of the value for common counter gases at atmospheric pressure [@knoll2000], and find how far from the axis this region reaches. (d) Why does the counter use a thin wire and not a thick rod?
 :::
 
 ## The energy of charges and fields
@@ -93,7 +93,7 @@ The charges $\qty{+3.0}{nC}$, $\qty{-2.0}{nC}$ and $\qty{+1.0}{nC}$ sit on the $
 :::
 
 ::: exercise exr:pot-ion-chain {level=3 kind=derivation}
-A long row of ions has the charges $+e$ and $-e$ in turn, at the distance $a$ from each neighbour. (a) Show that the potential at one ion due to all the others is $V = \mp(2ke/a)\left(1 - \tfrac12 + \tfrac13 - \tfrac14 + \dots\right)$, with the minus sign at a positive ion. (b) The sum in the bracket is $\ln 2$. Use @eq:pot-half-sum to find the energy per pair of ions. (c) Take $a = \qty{0.282}{nm}$, the distance in a crystal of salt, and give the result in electronvolts. (d) For the cubic crystal of salt the same sum gives $1.748$ in place of $2\ln 2$. Is the crystal bound more or less tightly than the row?
+A long row of ions has the charges $+e$ and $-e$ in turn, at the distance $a$ from each neighbour. (a) Show that the potential at one ion due to all the others is $V = \mp(2ke/a)\left(1 - \tfrac12 + \tfrac13 - \tfrac14 + \dots\right)$, with the minus sign at a positive ion. (b) The sum in the bracket is $\ln 2$. Use @eq:pot-half-sum to find the energy per pair of ions. (c) Take $a = \qty{0.282}{nm}$, the distance in a crystal of salt, and give the result in electronvolts. (d) For the cubic crystal of salt the same sum gives $1.748$ in place of $2\ln 2$ [@kittel2005]. Is the crystal bound more or less tightly than the row?
 :::
 
 ::: exercise exr:pot-ball-inside-energy {level=2 kind=derivation}
