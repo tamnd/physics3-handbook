@@ -93,3 +93,7 @@ The blocks of @ex:cpl-unequal start at rest with $x_1 = 0$ and $x_2 = \qty{1.0}{
 :::
 
 The method of this section does not depend on the number of masses. For $N$ masses, $\mathsf{K}$ and $\mathsf{M}$ are $N \times N$ matrices, @eq:cpl-det has $N$ roots, and there are $N$ normal modes, orthogonal with the weight of the masses. Chapter 5 finds them for a chain of equal masses. M3 Analytical Mechanics writes $\mathsf{K}$ and $\mathsf{M}$ from the potential and the kinetic energy of any system near a stable equilibrium, with angles and other coordinates in place of displacements.
+
+::: simulation sim:cpl-chain (Normal modes from the matrices) {sim=chain}
+The program `chain` finds the normal modes of masses joined by springs as the eigenvalues and the eigenvectors of a matrix made from $\mathsf{K}$ and $\mathsf{M}$. It also moves the masses, both as a sum of modes and step by step. Its test with two equal masses gives $\sqrt{k/m}$ in phase and $\sqrt{(k + 2k_\mathrm{c})/m}$ in opposite phase, to the round-off of the computer. You set the masses, the spring constants and the number of masses. Chapter 5 uses the same program for chains of many masses.
+:::

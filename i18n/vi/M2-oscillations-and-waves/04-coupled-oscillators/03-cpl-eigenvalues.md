@@ -1,7 +1,7 @@
 ---
 title: Bài toán trị riêng
 source: content/M2-oscillations-and-waves/04-coupled-oscillators/03-cpl-eigenvalues.md
-source_hash: "6ad4a70e"
+source_hash: "7f24294c"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -97,3 +97,7 @@ Các khối của @ex:cpl-unequal bắt đầu đứng yên với $x_1 = 0$ và 
 :::
 
 Phương pháp của mục này không phụ thuộc vào số vật. Với $N$ vật, $\mathsf{K}$ và $\mathsf{M}$ là các ma trận $N \times N$, @eq:cpl-det có $N$ nghiệm, và có $N$ mode, trực giao với nhau với trọng số là các khối lượng. Chương 5 tìm các mode đó cho một chuỗi các vật bằng nhau. M3 Cơ học giải tích viết $\mathsf{K}$ và $\mathsf{M}$ từ thế năng và động năng của một hệ bất kì gần một vị trí cân bằng bền, với các góc và các tọa độ khác thay cho các độ dời.
+
+::: simulation sim:cpl-chain (Các mode chuẩn từ các ma trận) {sim=chain}
+Chương trình `chain` tìm các mode chuẩn của các vật nối bằng lò xo dưới dạng các trị riêng và các vectơ riêng của một ma trận lập từ $\mathsf{K}$ và $\mathsf{M}$. Chương trình cũng cho các vật chuyển động, vừa như một tổng các mode, vừa theo từng bước thời gian. Phép thử của nó với hai vật bằng nhau cho $\sqrt{k/m}$ khi cùng pha và $\sqrt{(k + 2k_\mathrm{c})/m}$ khi ngược pha, đúng tới sai số làm tròn của máy tính. Bạn chọn các khối lượng, các hằng số lò xo và số vật. Chương 5 dùng cùng chương trình này cho các chuỗi nhiều vật.
+:::
