@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/M1-mechanics/12-orbits/notes.md
-source_hash: "2a45047a"
+source_hash: "1e7bcd82"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Chứng minh định luật diện tích của Newton, Mệnh đề 1 của Quy�
 
 ## Đi tiếp đến đâu
 
-Các mục 12.5 đến 12.7 cho vật trung tâm chuyển động, điều này đưa cả hai khối lượng vào định luật III, và dùng năng lượng của quỹ đạo cho sự thoát, cho việc chuyển từ quỹ đạo này sang quỹ đạo khác và cho các vệ tinh của Trái Đất. Chương 13 xét các hệ quy chiếu quay. Một người quan sát quay cùng vật thấy một lực li tâm $m\dot\theta^2 r = L^2/(mr^3)$, chính là lực ứng với số hạng $L^2/(2mr^2)$ trong thế năng hiệu dụng. Tập M3 (Cơ học giải tích) suy ra $\mathbf{L}$ không đổi và vectơ tâm sai không đổi từ các đối xứng của bài toán Kepler, bằng định lí Noether và phương pháp Hamilton và Jacobi. Tập M9 (Cơ học thiên thể và Động lực học du hành vũ trụ) thêm lực hút của các hành tinh khác và khớp quỹ đạo với số liệu theo dõi. Trong Tập Q2 (Cơ học lượng tử), cùng thế năng hiệu dụng đó, với $L^2$ thay bằng $\ell(\ell+1)\hbar^2$, cho các mức năng lượng của nguyên tử hiđrô. Ở đó vectơ tâm sai giải thích vì sao các mức có $\ell$ khác nhau và cùng $n$ có cùng năng lượng. Trong Tập R2 (Thuyết tương đối rộng), thế năng hiệu dụng có thêm một số hạng theo $1/r^3$, và elip quay chậm; với Sao Thủy góc quay là 43″ mỗi thế kỉ.
+Các mục 12.5 đến 12.7 cho vật trung tâm chuyển động, điều này đưa cả hai khối lượng vào định luật III. Các mục này cũng dùng năng lượng của quỹ đạo cho sự thoát, cho việc chuyển từ quỹ đạo này sang quỹ đạo khác và cho các vệ tinh của Trái Đất. Chương 13 xét các hệ quy chiếu quay. Một người quan sát quay cùng vật thấy một lực li tâm $m\dot\theta^2 r = L^2/(mr^3)$, chính là lực ứng với số hạng $L^2/(2mr^2)$ trong thế năng hiệu dụng. Tập M3 (Cơ học giải tích) suy ra $\mathbf{L}$ không đổi và vectơ tâm sai không đổi từ các đối xứng của bài toán Kepler, bằng định lí Noether và phương pháp Hamilton và Jacobi. Tập M9 (Cơ học thiên thể và Động lực học du hành vũ trụ) thêm lực hút của các hành tinh khác và khớp quỹ đạo với số liệu theo dõi. Trong Tập Q2 (Cơ học lượng tử), cùng thế năng hiệu dụng đó, với $L^2$ thay bằng $\ell(\ell+1)\hbar^2$, cho các mức năng lượng của nguyên tử hiđrô. Ở đó vectơ tâm sai giải thích vì sao các mức có $\ell$ khác nhau và cùng $n$ có cùng năng lượng. Trong Tập R2 (Thuyết tương đối rộng), thế năng hiệu dụng có thêm một số hạng theo $1/r^3$, và elip quay chậm; với Sao Thủy góc quay là 43″ mỗi thế kỉ.
 
 ## Sách tham khảo khác
 
