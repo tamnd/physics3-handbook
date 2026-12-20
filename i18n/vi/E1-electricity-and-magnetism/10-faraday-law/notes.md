@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/E1-electricity-and-magnetism/10-faraday-law/notes.md
-source_hash: "6531d991"
+source_hash: "a40d8f66"
 translator: agent:m1ch07
 reviewed_by: ""
 ---
@@ -16,9 +16,11 @@ Faraday không viết định luật của ông thành một phương trình. Ô
 
 Rolf Wideröe tìm ra quy tắc 2:1 của betatron trong luận án năm 1927 của ông, nhưng ống của ông không giữ được các electron. Donald Kerst chế tạo betatron đầu tiên hoạt động được ở Đại học Illinois năm 1940 [@kerst1941]. Các electron cũng phải được giữ theo phương thẳng đứng, nếu không chúng trôi dạt vào thành ống. Một từ trường yếu dần chậm theo bán kính làm được việc này, và Kerst cùng Robert Serber đã xây dựng lí thuyết của những chuyển động nhỏ này năm 1941.
 
+Năm 1824, François Arago phát hiện rằng một đĩa đồng quay bên dưới một kim la bàn kéo kim quay theo, và rằng một kim dao động phía trên một tấm đồng dừng lại sớm hơn. Không ai giải thích được "từ tính của chuyển động quay" này cho tới khi có định luật Faraday: đĩa mang các dòng điện Foucault. Năm 1855, Léon Foucault chỉ ra rằng một đĩa đồng quay giữa hai cực của một nam châm điện bị nóng lên, và rằng công cần để quay nó tăng lên khi bật nam châm. Trong tiếng Pháp, dòng điện xoáy đến nay vẫn được gọi là dòng điện Foucault.
+
 ## Ứng dụng ngày nay
 
-Gần như toàn bộ điện năng trên thế giới đến từ các máy phát điện: những cuộn dây và nam châm lớn được một tua bin quay với 50 hay 60 vòng mỗi giây, nhờ hơi nước, nước hay gió. Pin mặt trời là ngoại lệ chính. Cùng định luật đó hoạt động theo chiều ngược lại trong các cảm biến nhỏ. Bộ thu âm của một cây đàn ghita điện là một cuộn dây quấn quanh một nam châm, và một dây đàn bằng thép dao động gần nó làm từ thông biến thiên và tạo ra một suất điện động có tần số của nốt nhạc. Một micrô điện động là một cuộn dây gắn trên một màng rung trong từ trường của một nam châm. Một máy dò kim loại tạo ra một từ trường biến thiên trong lòng đất và cảm nhận từ trường của các dòng điện mà nó cảm ứng trong các mẩu kim loại. Một thẻ ngân hàng mà bạn giữ trên đầu đọc và một chiếc điện thoại trên đế sạc nhận năng lượng từ một từ trường biến thiên qua một cuộn dây phẳng. Các mục sau của chương này bổ sung dòng điện Foucault (dòng xoáy) của bếp từ và phanh từ, và các máy biến áp của lưới điện.
+Gần như toàn bộ điện năng trên thế giới đến từ các máy phát điện: những cuộn dây và nam châm lớn được một tua bin quay với 50 hay 60 vòng mỗi giây, nhờ hơi nước, nước hay gió. Pin mặt trời là ngoại lệ chính. Cùng định luật đó hoạt động theo chiều ngược lại trong các cảm biến nhỏ. Bộ thu âm của một cây đàn ghita điện là một cuộn dây quấn quanh một nam châm, và một dây đàn bằng thép dao động gần nó làm từ thông biến thiên và tạo ra một suất điện động có tần số của nốt nhạc. Một micrô điện động là một cuộn dây gắn trên một màng rung trong từ trường của một nam châm. Một máy dò kim loại tạo ra một từ trường biến thiên trong lòng đất và cảm nhận từ trường của các dòng điện mà nó cảm ứng trong các mẩu kim loại. Một thẻ ngân hàng mà bạn giữ trên đầu đọc và một chiếc điện thoại trên đế sạc nhận năng lượng từ một từ trường biến thiên qua một cuộn dây phẳng. Các mục sau của chương này bổ sung dòng điện Foucault (dòng xoáy) của bếp từ và phanh từ, và các máy biến áp của lưới điện. Phanh dòng điện Foucault làm chậm tàu hoả, xe tải và các toa tàu lượn siêu tốc mà không bị mòn, vì không có gì chạm vào nhau. Chúng không thể giữ một phương tiện đứng yên, vì lực giảm về không cùng với tốc độ, nên một phanh ma sát làm nốt phần cuối. Các nhà máy tách lon nhôm ra khỏi rác bằng một nam châm quay nhanh đặt dưới một băng chuyền, nam châm này hất các mảnh vật dẫn tốt ra khỏi băng chuyền.
 
 ## Các sách khác
 

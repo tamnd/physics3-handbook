@@ -36,6 +36,24 @@ title: Solutions
 3. No. Once round the circle, along the field, the work is $qE \times 2\pi r = q\pi r^2\,\mathrm{d}B/\mathrm{d}t$, which is not zero. The work of a conservative field round every closed path is zero (@eq:pot-loop).
 :::
 
+::: answer chk:far-eddy
+1. The swing makes eddy currents in the copper where it goes into and out of the gap, and they turn its kinetic energy into heat in the copper, $I^2R$. A plastic pendulum carries no currents, so it swings on and slows only by the friction of the air and the pivot.
+2. By @ex:far-pipe-speed, $v_\text{t}$ goes as $1/w$ for the same magnet and the same $a$, so the terminal speed falls to one half.
+3. Glass is an insulator. The changing field makes an induced electric field in it, but no current flows, so no heat is made.
+:::
+
+::: answer chk:far-transformer
+1. $V_\text{s} = \qty{230}{V} \times 50/1000 = \qty{11.5}{V}$. With the battery the current in the primary is steady, so the flux does not change and the secondary gives no voltage, except for a short pulse when the battery is joined or taken off.
+2. $I_\text{p} = \qty{5.0}{A} \times \qty{12}{V}/\qty{230}{V} = \qty{0.26}{A}$.
+3. The loss goes as $1/V^2$, so it falls to a quarter, $\qty{4.0}{MW}$.
+:::
+
+::: answer chk:far-pipe-lab
+1. The magnet reaches the terminal speed after a time of about $v_\text{t}/g = \qty{11}{ms}$, within about a millimetre of the top. It falls the rest of the pipe at the terminal speed.
+2. $v_\text{Al}/v_\text{Cu} = (\qty{4.9e7}{S/m} \times \qty{1.0}{mm})/(\qty{3.2e7}{S/m} \times \qty{1.5}{mm}) = 1.02$: the two pipes give almost the same speed.
+3. An error of $\qty{0.1}{s}$ is 22 percent of the free fall of $\qty{0.45}{s}$, but only 1 percent of a fall of $\qty{9}{s}$ in copper.
+:::
+
 ## Problems
 
 ::: answer exr:far-flux-tilt
@@ -224,4 +242,44 @@ The $z$ component of the curl is the first minus the second, which is zero. Outs
 
 ::: hint exr:far-betatron-ratio
 On the circle of radius $r_0$, @eq:far-integral gives $E \times 2\pi r_0 = \pi r_0^2\,\mathrm{d}B/\mathrm{d}t$. The force $eE$ along the orbit is the rate of change of the momentum. Add up from $B = 0$ to $B_0$. For (c), find the radius at which the field $B_0$ holds an electron of this momentum on a circle.
+:::
+
+::: answer exr:far-pipe-integral
+$v_\text{t} = \dfrac{1024}{45}\,\dfrac{Mga^4}{\sigma w\mu_0^2\mu^2}$.
+:::
+
+::: hint exr:far-pipe-integral
+The ring sees the magnet move, so $\mathrm{d}\Phi_B/\mathrm{d}t = v\,\mathrm{d}\Phi_B/\mathrm{d}z$, and the emf in a ring is $\tfrac32\mu_0\mu a^2 vz/(a^2 + z^2)^{5/2}$. The power is the square of the emf divided by the resistance of the ring. Put $z = ax$ in the integral: the total power is $P = 45\sigma wv^2\mu_0^2\mu^2/(1024a^4)$.
+:::
+
+::: answer exr:far-pipe-result
+(a) $v_\text{Al}/v_\text{Cu} = 1.63 \pm 0.01$. (b) $\sigma_\text{Al} = \qty{3.0e7}{S/m}$, near the alloy 6063. (c) $\mu = \qty{0.80}{A m^2}$.
+:::
+
+::: solution exr:far-pipe-result
+(a) The pipes have the same length, so the ratio of the speeds is the inverse ratio of the times: $9.1/5.6 = 1.63$. The uncertainties of the mean times are $\qty{0.15}{s}/\sqrt{10} = \qty{0.047}{s}$ and $\qty{0.12}{s}/\sqrt{10} = \qty{0.038}{s}$, or 0.52 percent and 0.68 percent. Together they give $\sqrt{0.52^2 + 0.68^2} = 0.85$ percent, so the ratio is $1.63 \pm 0.01$. The error in the start of each run and in $w$ is not in this number. (b) The walls and the bores are the same, so $\sigma_\text{Al} = \sigma_\text{Cu}/1.63 = \qty{3.0e7}{S/m}$. This is near the value $\qty{3.2e7}{S/m}$ of the alloy 6063, and far from the value $\qty{2.5e7}{S/m}$ of 6061. (c) The speed in copper is $\qty{1.00}{m}/\qty{9.1}{s} = \qty{0.110}{m/s}$. @ex:far-pipe-speed gives $\qty{0.109}{m/s}$ for $\mu = \qty{0.80}{A m^2}$, and $v_\text{t}$ goes as $1/\mu^2$. So $\mu = \qty{0.80}{A m^2} \times \sqrt{0.109/0.110} = \qty{0.80}{A m^2}$: the reader's magnet has the moment of the example, to within 1 percent.
+:::
+
+::: answer exr:far-doorbell
+(a) 60 turns. (b) $\qty{0.052}{A}$.
+:::
+
+::: solution exr:far-doorbell
+(a) By @eq:far-transformer, $N_\text{s} = 1150 \times \qty{12}{V}/\qty{230}{V} = 60$. (b) An ideal transformer loses no power, so $V_\text{p}I_\text{p} = V_\text{s}I_\text{s}$ and $I_\text{p} = \qty{1.0}{A} \times \qty{12}{V}/\qty{230}{V} = \qty{0.052}{A}$.
+:::
+
+::: answer exr:far-line-loss
+(a) $\qty{180}{A}$ and $\qty{17}{kW}$, 0.83 percent. (b) $\qty{8700}{A}$ and $\qty{38}{MW}$, which is more than the power sent.
+:::
+
+::: solution exr:far-line-loss
+(a) $I = \qty{2.0e6}{W}/\qty{11e3}{V} = \qty{182}{A}$, and the loss is $I^2R = (\qty{182}{A})^2 \times \qty{0.50}{\ohm} = \qty{1.65e4}{W}$, or 0.83 percent of $\qty{2.0}{MW}$. (b) $I = \qty{2.0e6}{W}/\qty{230}{V} = \qty{8.7e3}{A}$, and $I^2R = \qty{3.8e7}{W}$. The line cannot carry $\qty{2.0}{MW}$ at $\qty{230}{V}$: the voltage drop $IR = \qty{4300}{V}$ along the line is much larger than $\qty{230}{V}$. The loss goes as $I^2$, and for one power $I$ goes as $1/V$, so the loss goes as $1/V^2$. The transformer, which changes the voltage with almost no loss, makes the high voltage possible (@est:far-grid).
+:::
+
+::: answer exr:far-rails-program
+(a) $\tau = \qty{0.125}{s}$. At $t = \tau$ the program gives $v = \qty{0.733}{m/s}$ and the distance $\qty{0.158}{m}$, against the exact $\qty{0.736}{m/s}$ and $\qty{0.158}{m}$. At $\qty{1.0}{s}$ it gives $v = \qty{6.5e-4}{m/s}$ and $\qty{0.250}{m}$, against $\qty{6.7e-4}{m/s}$ and $\qty{0.250}{m}$. (b) The heat is $\qty{0.200}{J}$, equal to $\tfrac12mv_0^2$. (c) $\qty{0.50}{m/s}$, the terminal speed $FR/(B^2\ell^2)$.
+:::
+
+::: solution exr:far-rails-program
+(a) The time constant is $\tau = mR/(B^2\ell^2) = \qty{0.10}{kg} \times \qty{0.20}{\ohm}/[(\qty{0.80}{T})^2 \times (\qty{0.50}{m})^2] = \qty{0.125}{s}$. The program repeats $v \leftarrow v - (v/\tau)\Delta t$ and $x \leftarrow x + v\,\Delta t$. The exact values are $v = v_0e^{-t/\tau}$, which is $\qty{0.736}{m/s}$ at $t = \tau$ and $\qty{6.7e-4}{m/s}$ at $\qty{1.0}{s}$, and $x = v_0\tau(1 - e^{-t/\tau})$, which is $\qty{0.158}{m}$ and $\qty{0.250}{m}$. The Euler steps lose a fraction $\Delta t/\tau = 0.008$ of the speed in each step, a little more than the exact $1 - e^{-\Delta t/\tau}$, so the speed of the program is a little low. The error grows with the number of steps, to 3 percent of the small speed at $\qty{1.0}{s}$, and it falls in proportion to $\Delta t$. (b) The current is $B\ell v/R$, so the heat of a step is $(B\ell v)^2\Delta t/R$. The total is $\qty{0.200}{J}$, the kinetic energy $\tfrac12 \times \qty{0.10}{kg} \times (\qty{2.0}{m/s})^2$ at the start. (c) Newton's law becomes $m\,\mathrm{d}v/\mathrm{d}t = F - B^2\ell^2v/R$. The speed grows as $v_\text{t}(1 - e^{-t/\tau})$ to the terminal speed $v_\text{t} = FR/(B^2\ell^2) = \qty{0.40}{N} \times \qty{0.20}{\ohm}/\qty{0.16}{T^2 m^2} = \qty{0.50}{m/s}$, which it reaches within $10^{-3}$ percent after $\qty{1.0}{s}$, eight time constants. At that speed the magnetic force is equal to the pull, and the pull does work at the rate $\qty{0.20}{W}$, all of which becomes heat.
 :::

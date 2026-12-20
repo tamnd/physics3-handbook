@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/E1-electricity-and-magnetism/10-faraday-law/exercises.md
-source_hash: "8f188a8a"
+source_hash: "98dad7f1"
 translator: agent:m1ch07
 reviewed_by: ""
 ---
@@ -33,7 +33,11 @@ Trong một máy chụp cộng hưởng từ (MRI), các cuộn dây bật và t
 ## Định luật Lenz
 
 ::: exercise exr:far-wire-loop {level=1 kind=context}
-Một dây thẳng dài nằm trên mặt bàn, và một vòng dây hình vuông nằm trên mặt bàn ở bên phải nó, khi bạn nhìn xuống. Dòng điện trong dây thẳng chạy ra xa bạn và tăng lên. (a) Từ trường của dây hướng lên hay hướng xuống qua vòng? (b) Nhìn từ trên xuống, dòng điện cảm ứng chạy quanh vòng theo chiều nào? (c) Vòng bị kéo về phía dây hay bị đẩy ra xa dây?
+Một dây thẳng dài nằm trên mặt bàn, và một vòng dây hình vuông nằm trên mặt bàn ở bên phải nó, khi bạn nhìn xuống. Dòng điện trong dây thẳng chạy ra xa bạn và tăng lên. @fig:far-exr-wire-loop cho thấy cách bố trí, nhìn từ trên xuống. (a) Từ trường của dây hướng lên hay hướng xuống qua vòng? (b) Nhìn từ trên xuống, dòng điện cảm ứng chạy quanh vòng theo chiều nào? (c) Vòng bị kéo về phía dây hay bị đẩy ra xa dây?
+:::
+
+::: figure fig:far-exr-wire-loop {fig=e1-10-exr-wire-loop width=0.5}
+Một dây dẫn thẳng dài và một khung dây vuông nằm trên mặt bàn, nhìn từ trên xuống. Dòng điện $I$ trong dây chạy về phía đầu trang, ra xa bạn, và tăng dần (@exr:far-wire-loop).
 :::
 
 ::: exercise exr:far-falling-loop {level=3 kind=derivation}
@@ -92,4 +96,38 @@ Bên trong ống dây của @fig:far-solenoid-e, với $\mathbf{B}$ hướng the
 
 ::: exercise exr:far-betatron-ratio {level=3 kind=derivation}
 Giả sử từ trường của một betatron đều bên trong quỹ đạo, bằng từ trường $B_0$ tại quỹ đạo, và tăng từ không. (a) Dùng @eq:far-integral để tìm động lượng của một electron ở yên trên đường tròn bán kính $r_0$, theo $B_0$. (b) So sánh nó với động lượng $eB_0r_0$ mà từ trường tại quỹ đạo cần để giữ electron trên đường tròn đó. (c) Bán kính quỹ đạo thay đổi thế nào khi từ trường tăng?
+:::
+
+## Dòng điện Foucault
+
+::: exercise exr:far-pipe-integral (Lực cản tác dụng lên một nam châm trong một ống) {level=3 kind=derivation}
+Hãy rút ra thừa số $1024/45$ của @ex:far-pipe-speed, với hình học của @fig:far-exr-pipe-integral. Đặt nam châm, một lưỡng cực nhỏ có mômen $\mu$ dọc theo trục, tại $z = 0$, đang đi xuống với tốc độ $v$, và chia ống thành các vòng có bán kính $a$, độ dày $w$ và chiều cao $\mathrm{d}z$. (a) Dùng từ thông của một lưỡng cực nhỏ qua một vòng bán kính $a$ ở độ cao $z$, $\Phi_B = \mu_0\mu a^2/[2(a^2 + z^2)^{3/2}]$, để tìm suất điện động trong vòng. (b) Vòng có điện trở $2\pi a/(\sigma w\,\mathrm{d}z)$. Tìm công suất trong vòng, và cộng công suất của mọi vòng. Dùng $\int_{-\infty}^{\infty} x^2/(1 + x^2)^5\,\mathrm{d}x = 5\pi/128$. (c) Cho công suất bằng $Mgv$ và tìm $v_\text{t}$.
+:::
+
+::: figure fig:far-exr-pipe-integral {fig=e1-10-exr-pipe-integral width=0.5}
+Nam châm tại $z = 0$, đang đi xuống với tốc độ $v$, và một vòng của ống ở độ cao $z$, có bán kính $a$, độ dày $w$ và chiều cao $\mathrm{d}z$ (@exr:far-pipe-integral).
+:::
+
+::: exercise exr:far-pipe-result (Kết quả của thí nghiệm với ống) {level=2 kind=data}
+Dùng kết quả của bạn trong @lab:far-magnet-pipe, hoặc các thời gian mẫu sau, điển hình cho bài thực hành nhưng không phải là số đo thật. Hai ống dài $\qty{1.00}{m}$, có đường kính trong $\qty{15.0}{mm}$ và thành dày $\qty{1.0}{mm}$. Trong mười lần đo, nam châm rơi mất thời gian trung bình $\qty{9.1}{s}$ trong ống đồng, với độ lệch chuẩn $\qty{0.15}{s}$, và $\qty{5.6}{s}$ trong ống nhôm, với độ lệch chuẩn $\qty{0.12}{s}$. (a) Tìm tỉ số $v_\text{Al}/v_\text{Cu}$ và độ bất định của nó. (b) Lấy $\sigma_\text{Cu} = \qty{4.9e7}{S/m}$ và tìm độ dẫn điện của nhôm. Nó gần với hợp kim nào trong @fig:far-lab-ratio hơn? (c) Nam châm có khối lượng $\qty{5.9}{g}$. Dùng kết quả với ống đồng và @ex:far-pipe-speed để tìm mômen từ của nó.
+:::
+
+## Máy biến áp
+
+::: exercise exr:far-doorbell (Máy biến áp của chuông cửa) {level=1 kind=computation}
+Một chuông cửa cần $\qty{12}{V}$ từ điện lưới $\qty{230}{V}$. Cuộn sơ cấp của máy biến áp của nó có 1150 vòng. (a) Cuộn thứ cấp có bao nhiêu vòng? (b) Chuông lấy $\qty{1.0}{A}$. Tìm dòng điện trong cuộn sơ cấp của một máy biến áp lí tưởng.
+:::
+
+::: exercise exr:far-line-loss (Vì sao lưới điện dùng điện áp cao) {level=2 kind=computation}
+Một đường dây có điện trở $\qty{0.50}{\ohm}$ tải công suất $\qty{2.0}{MW}$ tới một thị trấn, @fig:far-exr-line-loss. (a) Tìm dòng điện và công suất hao phí trên đường dây nếu đường dây ở $\qty{11}{kV}$. Bao nhiêu phần công suất bị hao phí? (b) Làm lại như vậy ở $\qty{230}{V}$. Giải thích kết quả.
+:::
+
+::: figure fig:far-exr-line-loss {fig=e1-10-exr-line-loss width=0.8}
+Một trạm biến áp gửi công suất $\qty{2.0}{MW}$ tới một thị trấn qua một đường dây có điện trở $\qty{0.50}{\ohm}$. Dòng điện $I$ như nhau dọc theo đường dây, và đường dây biến $I^2R$ thành nhiệt (@exr:far-line-loss).
+:::
+
+## Tính toán
+
+::: exercise exr:far-rails-program (Thanh trên hai thanh ray bằng Go) {level=2 kind=computation}
+Một thanh có khối lượng $m = \qty{0.10}{kg}$ và chiều dài $\ell = \qty{0.50}{m}$ trượt không ma sát trên hai thanh ray nối qua một điện trở $R = \qty{0.20}{\ohm}$, trong từ trường $B = \qty{0.80}{T}$, như trong @fig:far-rod-rails. (a) Viết một chương trình Go tính từng bước định luật Newton $m\,\mathrm{d}v/\mathrm{d}t = -B^2\ell^2v/R$ bằng phương pháp Euler, từ $v_0 = \qty{2.0}{m/s}$, với bước $\Delta t = \qty{1}{ms}$. In ra $v$ và quãng đường tại $t = \qty{0.125}{s}$ và $t = \qty{1.0}{s}$, và so sánh chúng với @eq:far-coast. (b) Cộng nhiệt $I^2R\,\Delta t$ của mỗi bước, và so sánh tổng với động năng lúc đầu. (c) Bây giờ kéo thanh với lực không đổi $\qty{0.40}{N}$ từ trạng thái nghỉ. Tìm tốc độ sau $\qty{1.0}{s}$, và giải thích giá trị mà chương trình đạt tới.
 :::

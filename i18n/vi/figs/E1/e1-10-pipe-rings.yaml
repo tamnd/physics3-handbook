@@ -1,0 +1,11 @@
+# The labels of figs/E1/e1-10-pipe-rings.py in Vietnamese.
+'$\mu$': '$\mu$'
+'$\mathbf{v}$': '$\mathbf{v}$'
+'$I$': '$I$'
+'$a$': '$a$'
+'$w$': '$w$'
+'$-a/2$': '$-a/2$'
+'$a/2$': '$a/2$'
+'$J$': '$J$'
+'$z$': '$z$'
+'Left, a pipe cut open with a small magnet, north pole down, falling with velocity v at the centre. The radius a goes from the axis to the middle of the wall, of thickness w. A ring of current half a radius below the magnet goes counterclockwise seen from above, and one half a radius above it goes clockwise. Right, a graph of the current density J against the height z: positive below the magnet and negative above it, with its peaks at minus a over 2 and a over 2.': 'Bên trái, một ống được cắt dọc với một nam châm nhỏ ở giữa, cực bắc hướng xuống, đang rơi với vận tốc v. Bán kính a đi từ trục tới giữa thành ống, có độ dày w. Một vòng dòng điện ở dưới nam châm nửa bán kính chạy ngược chiều kim đồng hồ khi nhìn từ trên xuống, và một vòng ở trên nó nửa bán kính chạy cùng chiều kim đồng hồ. Bên phải, đồ thị mật độ dòng điện J theo độ cao z: dương ở dưới nam châm và âm ở trên nó, với các đỉnh tại âm a chia 2 và a chia 2.'

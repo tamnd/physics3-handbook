@@ -1,0 +1,8 @@
+# The labels of figs/E1/e1-10-exr-pipe-integral.py in Vietnamese.
+'$z$': '$z$'
+'$0$': '$0$'
+'$\mathbf{v}$': '$\mathbf{v}$'
+'$\mathrm{d}z$': '$\mathrm{d}z$'
+'$a$': '$a$'
+'$w$': '$w$'
+'A pipe cut open with a small magnet on its axis at z equal to 0, moving down with velocity v. The z axis points up the axis of the pipe. One ring of the wall at the height z is shaded; its radius a goes from the axis to the middle of the wall, its thickness is w and its height is d z.': 'Một ống được cắt dọc với một nam châm nhỏ trên trục của nó tại z bằng 0, đang chuyển động xuống với vận tốc v. Trục z hướng lên dọc theo trục của ống. Một vòng của thành ống tại độ cao z được tô màu; bán kính a của nó đi từ trục tới giữa thành ống, độ dày của nó là w và chiều cao của nó là d z.'

@@ -1,0 +1,8 @@
+# The labels of figs/E1/e1-10-exr-line-loss.py in Vietnamese.
+'substation': 'trạm biến áp'
+'town': 'thị trấn'
+'$R = 0.50\ \Omega$': '$R = 0{,}50\ \Omega$'
+'heat': 'nhiệt'
+'$I$': '$I$'
+'$2.0\ \mathrm{MW}$': '$2{,}0\ \mathrm{MW}$'
+'A box on the left marked substation and a box on the right marked town, joined by two long wires. The upper wire has a resistor R = 0.50 ohm, with wavy marks of heat above it. Arrows I point toward the town along the upper wire and back along the lower one. The town is marked 2.0 megawatts.': 'Một hộp bên trái ghi trạm biến áp và một hộp bên phải ghi thị trấn, nối với nhau bằng hai dây dài. Dây trên có một điện trở R = 0,50 ôm, với các vạch gợn sóng của nhiệt phía trên. Các mũi tên I chỉ về phía thị trấn dọc theo dây trên và quay về dọc theo dây dưới. Thị trấn được ghi 2,0 megaoát.'

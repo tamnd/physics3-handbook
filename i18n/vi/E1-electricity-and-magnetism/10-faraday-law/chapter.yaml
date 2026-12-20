@@ -1,11 +1,11 @@
 title: Định luật Faraday
 budget: 32
-concepts: [electromagnetic-induction, magnetic-flux, faradays-law, lenzs-law, motional-emf, generator, induced-electric-field]
-figures: [e1-10-opening, e1-10-predict, e1-10-faraday-ring, e1-10-magnet-coil, e1-10-flux-def, e1-10-flux-ways, e1-10-coil-pulse, e1-10-sign-rule, e1-10-lenz-grid, e1-10-jumping-ring, e1-10-lenz-energy, e1-10-rod-rails, e1-10-rod-charges, e1-10-rod-energy, e1-10-generator, e1-10-generator-emf, e1-10-solenoid-e, e1-10-e-vs-r, e1-10-curl-e, e1-10-betatron, e1-10-exr-square-loop, e1-10-exr-rotating-rod, e1-10-exr-falling-loop, e1-10-exr-flux-graph]
+concepts: [electromagnetic-induction, magnetic-flux, faradays-law, lenzs-law, motional-emf, generator, induced-electric-field, eddy-current, transformer]
+figures: [e1-10-opening, e1-10-predict, e1-10-faraday-ring, e1-10-magnet-coil, e1-10-flux-def, e1-10-flux-ways, e1-10-coil-pulse, e1-10-sign-rule, e1-10-lenz-grid, e1-10-jumping-ring, e1-10-lenz-energy, e1-10-rod-rails, e1-10-rod-charges, e1-10-rod-energy, e1-10-generator, e1-10-generator-emf, e1-10-solenoid-e, e1-10-e-vs-r, e1-10-curl-e, e1-10-betatron, e1-10-exr-square-loop, e1-10-exr-rotating-rod, e1-10-exr-falling-loop, e1-10-exr-flux-graph, e1-10-eddy-plate, e1-10-pipe-rings, e1-10-hob, e1-10-transformer, e1-10-grid, e1-10-lab-setup, e1-10-lab-ratio, e1-10-exr-wire-loop, e1-10-exr-pipe-integral, e1-10-exr-line-loss]
 sims: []
 data: []
-sources: [purcell2013, griffiths2017, feynman1964, faraday1832, lenz1834, kerst1941]
+sources: [purcell2013, griffiths2017, feynman1964, faraday1832, lenz1834, kerst1941, levin2006, staacks2018]
 source: content/E1-electricity-and-magnetism/10-faraday-law/chapter.yaml
-source_hash: "1accb4f6"
+source_hash: "6f4ba36d"
 translator: agent:m1ch07
 reviewed_by: ""

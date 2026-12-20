@@ -1,7 +1,7 @@
 ---
 title: Điện trường cảm ứng
 source: content/E1-electricity-and-magnetism/10-faraday-law/04-far-induced-field.md
-source_hash: "053a37d0"
+source_hash: "2f3d21ab"
 translator: agent:m1ch07
 reviewed_by: ""
 ---

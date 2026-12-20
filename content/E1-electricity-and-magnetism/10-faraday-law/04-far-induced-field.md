@@ -54,7 +54,6 @@ Inside, the field grows in proportion to the distance from the axis, as the spee
 A long solenoid of radius $R = \qty{5.0}{cm}$ has $n = \qty{1000}{m^-1}$, a thousand turns per metre. Its current grows at the steady rate of $\qty{10}{A/s}$. Find the induced field at $r = \qty{2.0}{cm}$ from the axis, at the winding, and at $\qty{10}{cm}$ from the axis.
 
 The field inside is $B = \mu_0 n I$ (Chapter 8), so it grows at the rate
-<!-- phb:allow N001 phb v0.1.1 reads the option [4] of the const macro as the key, and the result is checked by hand -->
 $$ \frac{\mathrm{d}B}{\mathrm{d}t} = \const[4]{mu_0} \times \qty{1000}{m^-1} \times \qty{10}{A/s} = \qty{0.0126}{T/s} . $$
 At $r = \qty{2.0}{cm}$, inside, @eq:far-e-inside gives
 $$ E = \frac{r}{2}\,\frac{\mathrm{d}B}{\mathrm{d}t} = \frac{\qty{0.020}{m}}{2} \times \qty{0.0126}{T/s} = \qty{1.3e-4}{V/m} . $$

@@ -851,3 +851,19 @@
     en: [equations of Maxwell]
   home: E1/12-maxwell-equations/02-mxw-equations
   prerequisites: [gauss-law, ampere-maxwell-law]
+- id: eddy-current
+  term:
+    en: eddy current
+    vi: dòng điện Foucault
+  forms:
+    en: [eddy currents]
+  home: E1/10-faraday-law/05-far-eddy
+  prerequisites: [faradays-law, lenzs-law]
+- id: transformer
+  term:
+    en: transformer
+    vi: máy biến áp
+  forms:
+    en: [transformers]
+  home: E1/10-faraday-law/06-far-transformer
+  prerequisites: [faradays-law]

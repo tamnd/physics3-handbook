@@ -1,7 +1,7 @@
 ---
 title: Định luật Faraday
 source: content/E1-electricity-and-magnetism/10-faraday-law/index.md
-source_hash: "df6dbc62"
+source_hash: "b531a6cd"
 translator: agent:m1ch07
 reviewed_by: ""
 ---
@@ -23,6 +23,8 @@ Câu trả lời là định luật mà Michael Faraday tìm ra năm 1831. Một
 - Phân biệt suất điện động chuyển động với suất điện động của một điện trường cảm ứng, và tính điện trường cảm ứng của một ống dây (solenoid) có dòng điện biến thiên.
 - Theo dõi năng lượng trong một mạch có dòng điện cảm ứng, từ công của lực đẩy tới nhiệt trong điện trở.
 - Giải thích máy phát điện xoay chiều và tính suất điện động của nó theo thời gian.
+- Giải thích dòng điện Foucault và máy biến áp, và tìm tốc độ giới hạn của một nam châm trong một ống kim loại.
+- Đo thời gian rơi của một nam châm trong hai ống bằng điện thoại, và so sánh tỉ số các tốc độ với dự đoán.
 
 ## Kiến thức cần có
 
