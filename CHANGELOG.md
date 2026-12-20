@@ -6,6 +6,7 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ### Added
 
+- The E1 back matter has the table of the constants that the volume uses (`99-back/02-e1-table-of-constants.md`, en and vi): each value is `\const[full]`, so the digits come from `constants.yaml`.
 - Nine terms of E1 chapter 7 in the Vietnamese glossary: declination, magnetic latitude, magnetic equator, north magnetic pole, hole, drift speed, brush, deflection and back electromotive force.
 - Lean boxes in M1 chapter 7 for `der:elastic-1d`, `der:k-cm-mu` and `der:equal-masses-right-angle`, and in chapter 12 for `der:orbit-units` again, from physics3-lean v0.0.7 (en, vi).
 - `lean/book.json` from physics3-lean v0.0.7, with 53 ties of M1: the elastic collision on a line, the kinetic energy of the centre of mass and of the relative motion, and the right angle after a collision of equal masses of chapter 7, the units of the orbit formulas of chapter 12 again, and the ties of v0.0.6. `EDITION` pins physics3-lean v0.0.7 (commit eecece7).
