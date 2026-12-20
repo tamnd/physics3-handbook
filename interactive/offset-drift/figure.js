@@ -77,7 +77,7 @@ phbFigure("offset-drift", (function () {
       var out = [frame(t)];
       REFS.forEach(function (d) {
         out.push(poly("alt", errors(d, 0), 50));
-        out.push(tx("num", X(TEND) + 3, Y(d * TEND * TEND / 2) + 3.5, t.num(d, 2)));
+        out.push(tx("num", X(TEND) + 7, Y(d * TEND * TEND / 2) + 3.5, t.num(d, 2)));   // clear of the live dot, r = 3, at X(TEND)
       });
       out.push(poly("path", errors(m.da, m.sigma), 5));
       out.push('<circle class="dot-a" cx="' + f(X(TEND)) + '" cy="' + f(Y(m.dx)) + '" r="3"/>');

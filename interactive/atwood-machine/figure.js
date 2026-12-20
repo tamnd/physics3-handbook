@@ -6,8 +6,8 @@
    picture, figs/M1/m1-03-free-body-diagrams.py; at the start values, 1.0 and 1.2 kg, the live pair is its first. */
 phbFigure("atwood-machine", (function () {
   var G = 9.81, PAIRS = [1.2, 2.0, 4.0];
-  var W = 360, H = 214, CX = 74, PY = 46, PR = 22;
-  var GX0 = 182, GK = 42, GY0 = 182, GF = 3.7;          // the graph: px per kg and px per N
+  var W = 360, H = 224, CX = 74, PY = 46, PR = 22;
+  var GX0 = 182, GK = 35, GY0 = 182, GF = 3.7;          // the graph: px per kg and px per N; it ends at GX(4.2) = 329
   function GX(m) { return GX0 + GK * m; }
   function GY(F) { return GY0 - GF * F; }
 
@@ -42,7 +42,7 @@ phbFigure("atwood-machine", (function () {
       for (k = 0; k < 9; k++) out.push(ln("tick", CX - 42 + 10 * k, 16, CX - 36 + 10 * k, 10));
       out.push(ln("line", CX, 16, CX, PY));
       out.push(circ("ground", CX, PY, PR), circ("dot", CX, PY, 1.8));
-      s1 = 22 * Math.sqrt(v.m1); s2 = 22 * Math.sqrt(v.m2);
+      s1 = 19 * Math.sqrt(v.m1); s2 = 19 * Math.sqrt(v.m2);   // at most 38 px, so two 4 kg blocks keep a gap
       y1 = PY + 60; y2 = PY + 78;
       out.push(ln("line", CX - PR, PY, CX - PR, y1), ln("line", CX + PR, PY, CX + PR, y2));
       out.push('<rect class="soft" x="' + f(CX - PR - s1 / 2) + '" y="' + f(y1) + '" width="' + f(s1) + '" height="' +
@@ -66,16 +66,22 @@ phbFigure("atwood-machine", (function () {
       out.push(tx("num", GX(0) - 4, GY0 + 3.5, "0", "end"));
       out.push(ln("axis", GX(0), GY0, GX(4.2), GY0), ln("axis", GX(0), GY0, GX(0), GY(42)));
       out.push(tx("lab", GX(0) - 22, 12, t.lang === "vi" ? "lực (N)" : "force (N)", "start"));
-      out.push(tx("lab", GX(4.2), GY0 + 26, sub("m", 2) + '<tspan dy="-3" dx="3">(kg)</tspan>', "end"));
+      out.push(tx("lab", GX(4.2), GY0 + 27, sub("m", 2) + '<tspan dy="-3" dx="3">(kg)</tspan>', "end"));
       out.push(ln("alt", GX(0), GY(v.m1 * G), GX(4.2), GY(v.m1 * G)));
       out.push(ln("alt", GX(0), GY(0), GX(Math.min(4.2, 42 / G)), GY(Math.min(4.2 * G, 42))));
       var pts = [];
       for (k = 0; k <= 84; k++) pts.push(f(GX(k * 0.05)) + "," + f(GY(atwood(v.m1, k * 0.05)[1])));
       out.push('<polyline class="path" points="' + pts.join(" ") + '"/>');
-      out.push(tx("lab", GX(0.08), GY(v.m1 * G) - 5, sub("m", 1) + '<tspan dy="-3" class="it">g</tspan>', "start"));
-      out.push(tx("lab", GX(3.75) - 6, GY(3.75 * G), sub("m", 2) + '<tspan dy="-3" class="it">g</tspan>', "end"));
-      out.push(tx("lab a", GX(4.2), GY(atwood(v.m1, 4.2)[1]) + (v.m1 > 2.5 ? 15 : -7),
-        '<tspan class="it" font-weight="700">F</tspan><tspan class="sub" dy="3">T</tspan>', "end"));
+      // the names of the three lines in the margin right of the plot, at the height where each line ends, pushed
+      // at least 13 px apart (from the top: m2 g, F_T, m1 g, an order that holds for every m1 up to 4.2 kg). Nothing
+      // else is drawn right of GX(4.2), so they stay clear for every pair of masses.
+      var names = [[GY(4.2 * G), sub("m", 2) + '<tspan dy="-3" dx="1" class="it">g</tspan>', "lab"],
+        [GY(atwood(v.m1, 4.2)[1]), '<tspan class="it" font-weight="700">F</tspan><tspan class="sub it" dy="3">T</tspan>', "lab a"],
+        [GY(v.m1 * G), sub("m", 1) + '<tspan dy="-3" dx="1" class="it">g</tspan>', "lab"]];
+      for (k = 1; k < 3; k++) names[k][0] = Math.max(names[k][0], names[k - 1][0] + 13);
+      if (names[2][0] > GY0 - 2) names[2][0] = GY0 - 2;
+      for (k = 1; k >= 0; k--) names[k][0] = Math.min(names[k][0], names[k + 1][0] - 13);
+      names.forEach(function (q) { out.push(tx(q[2], GX(4.2) + 4, q[0] + 3.5, q[1], "start")); });
       if (Math.abs(v.m1 - 1) < 1e-9) {
         PAIRS.forEach(function (q) {
           if (Math.abs(q - v.m2) < 1e-9) return;

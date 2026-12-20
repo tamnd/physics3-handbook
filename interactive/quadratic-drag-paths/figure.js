@@ -33,7 +33,10 @@ phbFigure("quadratic-drag-paths", (function () {
       if (i % 10 === 0) pts.push([s[0], s[1]]);
     }
   }
+  var PATHS = {};   // the paths met so far, by vt: the model and the drawing share one integration
+  function path(vt) { return PATHS[vt] || (PATHS[vt] = flight(vt)); }
   var REF = [flight(GOLF), flight(TT)];
+  var NAMES = {};   // the placed names for each slider value and language, so a drag back over a value is free
 
   function f(x) { return Number(x).toFixed(2); }
   function X(x) { return L + x / XM * (R - L); }
@@ -53,7 +56,7 @@ phbFigure("quadratic-drag-paths", (function () {
   return {
     view: "0 0 " + W + " " + H,
     model: function (v) {
-      var p = flight(v.vt);
+      var p = path(v.vt);
       return { vt: v.vt, R: p.range, H: p.top[1], frac: 100 * p.top[0] / p.range, T: p.time,
         say: "drag" };
     },
@@ -73,13 +76,99 @@ phbFigure("quadratic-drag-paths", (function () {
         var s = 2 * V0 * Math.sin(TH) / G * i / 80;
         vac.push([V0 * Math.cos(TH) * s, V0 * Math.sin(TH) * s - G * s * s / 2]);
       }
-      out.push(poly("alt", vac), tx("num", X(37), Y(9.6), vi ? "chân không" : "vacuum"));
-      out.push(poly("muted", REF[0].pts), tx("num", X(28.6), Y(4.6), vi ? "bóng golf" : "golf ball"));
-      out.push(poly("muted", REF[1].pts), tx("num", X(9.6), Y(2.4), vi ? "bóng bàn" : "table tennis ball"));
-      var p = flight(m.vt);
-      out.push(poly("path", p.pts));
+      var p = path(m.vt);
+      out.push(poly("alt", vac), poly("muted", REF[0].pts), poly("muted", REF[1].pts), poly("path", p.pts));
       out.push('<circle class="dot-a" cx="' + f(X(p.top[0])) + '" cy="' + f(Y(p.top[1])) + '" r="3"/>');
-      return out.join("");
+      // The names of the grey paths. The live path sweeps the space around them as vt changes, so each name goes at
+      // the free place nearest its own path (a place that no path comes within 2 px of, and where no other path is
+      // nearer), found on a grid of the pixels with summed areas; a long name that finds no place near its path is
+      // shortened or broken in two lines.
+      var key = t.lang + " " + m.vt;
+      if (NAMES[key]) return out.concat(NAMES[key]).join("");
+      var placed = [];
+      var busy = new Uint8Array(W * H), sum = new Int32Array((W + 1) * (H + 1)), x0, y0;
+      function mark(px, py, r) {
+        for (var yy = Math.max(0, Math.floor(py - r)); yy <= Math.min(H - 1, py + r); yy++) {
+          for (var xx = Math.max(0, Math.floor(px - r)); xx <= Math.min(W - 1, px + r); xx++) busy[yy * W + xx] = 1;
+        }
+      }
+      function trace(ps, r) {
+        for (var j = 1; j < ps.length; j++) {
+          var ax = X(ps[j - 1][0]), ay = Y(ps[j - 1][1]), bx = X(ps[j][0]), by = Y(ps[j][1]);
+          var n = Math.ceil(Math.max(Math.abs(bx - ax), Math.abs(by - ay))) + 1;
+          for (var k = 0; k <= n; k++) mark(ax + (bx - ax) * k / n, ay + (by - ay) * k / n, r);
+        }
+      }
+      function sums() {
+        for (var yy = 0; yy < H; yy++) {
+          for (var xx = 0, row = 0; xx < W; xx++) {
+            row += busy[yy * W + xx];
+            sum[(yy + 1) * (W + 1) + xx + 1] = sum[yy * (W + 1) + xx + 1] + row;
+          }
+        }
+      }
+      function free(b) {   // b = [x1, y1, x2, y2] in px, inside the plot
+        if (b[0] < L + 3 || b[2] > W - 2 || b[1] < 1 || b[3] > B - 2) return false;
+        var x1 = Math.floor(b[0]), y1 = Math.floor(b[1]), x2 = Math.ceil(b[2]), y2 = Math.ceil(b[3]), w = W + 1;
+        return sum[y2 * w + x2] - sum[y1 * w + x2] - sum[y2 * w + x1] + sum[y1 * w + x1] === 0;
+      }
+      function pix(ps) { return ps.map(function (q) { return [X(q[0]), Y(q[1])]; }); }
+      function dist(b, ps) {   // from a box to the nearest point of a path (in px, as an array of pixel points)
+        var d = 1e9;
+        for (var j = 0; j < ps.length; j++) {
+          var dx = Math.max(b[0] - ps[j][0], 0, ps[j][0] - b[2]), dy = Math.max(b[1] - ps[j][1], 0, ps[j][1] - b[3]);
+          d = Math.min(d, dx * dx + dy * dy);
+        }
+        return Math.sqrt(d);
+      }
+      [vac, REF[0].pts, REF[1].pts, p.pts, [p.top, p.top]].forEach(function (ps) { trace(ps, 2); });
+      for (x0 = L; x0 < L + 40; x0++) for (y0 = TOP - 9; y0 < TOP + 4; y0++) mark(x0, y0, 0);   // y (m)
+      sums();
+      function width(s) {   // of a name in the 10 px labels: narrow letters, wide ones and the rest
+        var w = 0;
+        for (var j = 0; j < s.length; j++) w += " iltfjr".indexOf(s[j]) >= 0 ? 3 : "mw".indexOf(s[j]) >= 0 ? 9.5 : 5.8;
+        return w;
+      }
+      // the free place for a name (a list of lines) nearest its path, and nearer it than the other paths (pass 0),
+      // within near px of it if near is given; or (pass 1) the free place nearest the path
+      function spot(lines, own, others, pass, near) {
+        var best = null, bd = near || 1e9, b, d, h = 11 * (lines.length - 1), ws = lines.map(width);
+        var w = Math.max.apply(null, ws);
+        function clear() {   // each line in its own box, so a short line can sit where the path closes in
+          return ws.every(function (wi, i) { return free([x0, y0 - 8 + 11 * i, x0 + wi, y0 + 2 + 11 * i]); });
+        }
+        for (y0 = 12; y0 + h <= B - 4; y0 += 2) {
+          for (x0 = L + 4; x0 + w <= W - 2; x0 += 2) {
+            b = [x0, y0 - 8, x0 + w, y0 + 2 + h];
+            if (!clear() || (d = dist(b, own)) >= bd) continue;
+            if (pass === 0 && !others.every(function (o) { return dist(b, o) > d; })) continue;
+            bd = d; best = b;
+          }
+        }
+        return best;
+      }
+      // a name: its first form that has a place close to its path (6 px, then 12 px), else its last form at the nearest free place
+      function name(forms, own, others) {
+        var best = null, s;
+        for (var r = 6; r <= 12 && !best; r += 6) {
+          for (var j = 0; j < forms.length && !best; j++) best = spot(s = [].concat(forms[j]), own, others, 0, r);
+        }
+        if (!best) best = spot(s, own, others, 0) || spot(s, own, others, 1);
+        if (best) {
+          placed.push(tx("num", best[0], best[1] + 8, s.map(function (line, i) {
+            return i ? '<tspan x="' + f(best[0]) + '" dy="11">' + line + "</tspan>" : line;
+          }).join("")));
+          for (x0 = Math.floor(best[0]); x0 <= best[2]; x0++) for (y0 = Math.floor(best[1]); y0 <= best[3]; y0++) mark(x0, y0, 2);
+          sums();
+        }
+      }
+      // the live path counts as another path, so that a name never reads as the name of the live path
+      var pv = pix(vac), pg = pix(REF[0].pts), pt = pix(REF[1].pts), pl = pix(p.pts);
+      name([vi ? "chân không" : "vacuum"], pv, [pg, pt, pl]);
+      name([vi ? "bóng golf" : "golf ball"], pg, [pv, pt, pl]);
+      name(vi ? ["bóng bàn", ["bóng", "bàn"]] : ["table tennis ball", "table tennis", ["table", "tennis"]], pt, [pv, pg, pl]);
+      NAMES[key] = placed;
+      return out.concat(placed).join("");
     },
   };
 })());

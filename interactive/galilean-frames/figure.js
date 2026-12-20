@@ -6,7 +6,7 @@
    person of height h/0.73 whose hand is at h, a ball of radius 0.05 m. At v0 = 3.0 m/s it is the still picture. */
 phbFigure("galilean-frames", (function () {
   var G = 9.81, HB = 1.25, DT = 0.1, R = 0.05, PH = HB / 0.73;
-  var W = 360, H = 134, S = 36, FY = 96;
+  var W = 360, H = 148, S = 36, FY = 110;
   var LX = 18 + 0.45 * S, RX = 18 + 2.9 * S + 22 + 0.5 * S;   // where x = 0 is in each panel
 
   function f(x) { return Number(x).toFixed(2); }
@@ -80,9 +80,10 @@ phbFigure("galilean-frames", (function () {
           '" r="2.4"/>');
       }
       if (v.v0 > 0) {
-        out.push(arrow("vel", RX + S * 0.6, FY - S * 1.98, RX + S * (0.6 + 0.3 * v.v0), FY - S * 1.98));
+        out.push(arrow("vel", RX + S * 0.6, FY - S * 2.5, RX + S * (0.6 + 0.3 * v.v0), FY - S * 2.5));
       }
-      out.push(tx("lab", RX + S * (0.7 + 0.3 * v.v0), FY - S * 1.98 + 4,
+      // above the roofs, 2.2 m, where no wall of a coach can cross it
+      out.push(tx("lab", RX + S * (0.7 + 0.3 * v.v0), FY - S * 2.5 + 4,
         '<tspan class="it" font-weight="700">v</tspan><tspan class="sub" dy="3">0</tspan><tspan dy="-3" dx="3">= ' +
         t.num(v.v0, 1) + " m/s</tspan>", "start"));
       out.push(tx("lab", RX + S * 2.0, H - 10, t.lang === "vi" ? "hệ quy chiếu của mặt đất, S" : "frame of the ground, S"));

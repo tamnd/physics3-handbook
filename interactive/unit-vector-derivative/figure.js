@@ -43,6 +43,10 @@ phbFigure("unit-vector-derivative", (function () {
       out.push('<circle class="muted" cx="' + CX + '" cy="' + CY + '" r="' + RAD * U + '"/>');
       out.push('<circle class="dot" cx="' + CX + '" cy="' + CY + '" r="1.6"/>');
       PLACES.forEach(function (deg) {
+        // the grey place from 40 degrees behind to 45 ahead of the live one gives way to it: the live labels reach
+        // about 32 degrees ahead (v), and the places are 90 degrees apart, so at most one is left out
+        var dd = ((deg - m.th) % 360 + 360) % 360;
+        if (dd <= 45 || dd >= 320) return;
         var b = basis(deg);
         out.push(arrow("muted", b.p, scale(b.r, LU), true), arrow("muted", b.p, scale(b.th, LU), true));
         out.push(arrow("muted", b.p, scale(b.th, LV), true), arrow("muted", b.p, scale(b.r, -LA), true));

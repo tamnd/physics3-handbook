@@ -39,12 +39,19 @@ phbFigure("ramps-thought-experiment", (function () {
     },
     draw: function (v, m, t) {
       var out = ['<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>'];
+      var xs = m.say === "stops" ? m.d * HH : null, tn = Math.tan(v.slope * Math.PI / 180);
       out.push(ln("ref", X(-RUN1), Y(HH), X(XMAX + 0.1), Y(HH)));
-      out.push(tx("lab", X(XMAX + 0.1), Y(HH) - 5, '<tspan class="it">h</tspan>', "end"));
+      // h over its line at the right end, or under it when the live stop point comes near; a little higher when the
+      // arrow of a ramp that goes on beyond the picture ends near the line
+      var hlow = xs !== null && X(xs) > X(XMAX + 0.1) - 30;
+      var hhigh = m.say === "far" && Math.abs(Y((XMAX + 0.05) * tn) - Y(HH)) < 8;
+      out.push(tx("lab", X(XMAX + 0.1), Y(HH) + (hlow ? 12 : hhigh ? -9 : -5), '<tspan class="it">h</tspan>', "end"));
       REFS.forEach(function (deg) {
         if (deg === v.slope) return;
         out.push(ramp("alt", deg));
-        out.push(tx("num", X(HH / Math.tan(deg * Math.PI / 180)), Y(HH) - 6, deg + "°"));
+        var xr = HH / Math.tan(deg * Math.PI / 180);
+        // the name of a grey ramp gives way to the live one when the two would touch
+        if (xs === null || Math.abs(X(xs) - X(xr)) >= 21) out.push(tx("num", X(xr), Y(HH) - 6, deg + "°"));
       });
       out.push(ln("line", X(-RUN1), Y(HH), X(0), Y(0)));
       out.push(ln("line", X(0), Y(0), X(XMAX), Y(0)));
@@ -52,21 +59,19 @@ phbFigure("ramps-thought-experiment", (function () {
       out.push(tx("lab", X(-RUN1) - 7, Y(HH) + 4, t.lang === "vi" ? "đầu" : "start", "end"));
       if (m.say === "never") {
         out.push(arrow("force", X(XMAX - 0.7), Y(0) - 9, X(XMAX), Y(0) - 9));
-        out.push(tx("lab a", X(XMAX - 0.35), Y(0) - 16, t.lang === "vi" ? "không bao giờ dừng" : "never stops"));
+        out.push(tx("lab a", X(XMAX), Y(0) - 16, t.lang === "vi" ? "không bao giờ dừng" : "never stops", "end"));
+      } else if (m.say === "far") {
+        // the ramp goes on beyond the picture; its angle is written near the right end, under the ramp when there is
+        // room above the track (3.6 degrees and up), else over it, under the grey 10 degree ramp
+        out.push(ramp("line", v.slope));
+        out.push(arrow("force", X(XMAX - 0.5), Y((XMAX - 0.5) * tn), X(XMAX + 0.05), Y((XMAX + 0.05) * tn)));
+        out.push(tx("lab", X(2.9), tn >= 0.063 ? Y(2.6 * tn) + 10 : Y(2.9 * tn) - 3, t.num(v.slope, 0) + "°", "end"));
+        out.push(tx("lab a", X(XMAX + 0.05), Y0 + 15, t.lang === "vi" ? "dừng xa hơn" : "stops farther on", "end"));
       } else {
         out.push(ramp("line", v.slope));
-        if (m.say === "far") out.push(tx("lab", X(0.75), Y(0) - 3, v.slope + "°", "start"));
-        if (m.say === "far") {
-          // the ramp goes on beyond the picture
-          var tn = Math.tan(v.slope * Math.PI / 180);
-          out.push(arrow("force", X(XMAX - 0.5), Y((XMAX - 0.5) * tn), X(XMAX + 0.05), Y((XMAX + 0.05) * tn)));
-          out.push(tx("lab a", X(XMAX + 0.05), Y0 + 15, t.lang === "vi" ? "dừng xa hơn" : "stops farther on", "end"));
-        } else {
-          var xs = m.d * HH;
-          out.push('<circle class="dot-a" cx="' + f(X(xs)) + '" cy="' + f(Y(HH)) + '" r="4"/>');
-          out.push(tx("lab", X(xs), Y(HH) - 8, v.slope + "°"));
-          out.push(ln("ref", X(xs), Y(HH), X(xs), Y(0)));
-        }
+        out.push('<circle class="dot-a" cx="' + f(X(xs)) + '" cy="' + f(Y(HH)) + '" r="4"/>');
+        out.push(tx("lab", X(xs), Y(HH) - 8, t.num(v.slope, 0) + "°"));
+        out.push(ln("ref", X(xs), Y(HH), X(xs), Y(0)));
       }
       return out.join("");
     },

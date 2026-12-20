@@ -40,9 +40,24 @@ phbFigure("xt-vt-at-stack", (function () {
   function Y(p, y) { return p.bot - (y - p.lo) / (p.hi - p.lo) * (p.bot - p.top); }
   function XT(xm) { return L + xm / XMAX * (R - L); }
 
+  // a vertical line at x in panel p, from its bottom up to top, with gaps where it would cross a number of the time
+  // axis or the name t (s) at the right end
+  function vline(c, p, x, top) {
+    var y0 = Y(p, 0), cuts = [], y = p.bot, out = [];
+    if ([T1, T2, T3].some(function (s) { return Math.abs(x - T(s)) < 10; })) cuts.push([y0 + 3, y0 + 16]);
+    if (x > R + 6 - 26) cuts.push([y0 - 15, y0 - 2]);
+    cuts.sort(function (c1, c2) { return c2[0] - c1[0]; });
+    cuts.forEach(function (q) {
+      if (q[1] < y) out.push(ln(c, x, y, x, Math.max(q[1], top)));
+      y = Math.min(y, q[0]);
+    });
+    if (y > top) out.push(ln(c, x, y, x, top));
+    return out.join("");
+  }
+
   function panel(p, name, unit, ticks, t) {
     var y0 = Y(p, 0), out = [];
-    [T1, T2, T3].forEach(function (s) { out.push(ln("grid", T(s), p.bot, T(s), p.top)); });
+    [T1, T2, T3].forEach(function (s) { out.push(vline("grid", p, T(s), p.top)); });
     ticks.forEach(function (y) {
       out.push(ln("grid", L, Y(p, y), R, Y(p, y)));
       out.push(tx("num", L - 5, Y(p, y) + 3.5, t.num(y, y % 1 ? 1 : 0).replace("-", "−"), "end"));
@@ -89,7 +104,7 @@ phbFigure("xt-vt-at-stack", (function () {
       [0, 20, 80, 105].forEach(function (xm) {
         out.push(ln("tick", XT(xm), TRACK, XT(xm), TRACK + 4), tx("num", XT(xm), TRACK + 14, String(xm), "middle"));
       });
-      out.push(tx("num", L - 8, TRACK + 4, '<tspan class="it">x</tspan> (m)', "end"));
+      out.push(tx("num", L - 12, TRACK + 4, '<tspan class="it">x</tspan> (m)', "end"));
       out.push(panel(PX, "x", "m", [20, 80, 105], t), panel(PV, "v", "m/s", [5, 10], t));
       out.push(panel(PA, "a", "m/s<tspan class=\"sup\" dy=\"-0.4em\">2</tspan><tspan dy=\"0.4em\">)</tspan>", [-2, 2.5], t)
         .replace("</tspan>)</text>", "</tspan></text>"));
@@ -97,7 +112,8 @@ phbFigure("xt-vt-at-stack", (function () {
       [[0, T1, A1], [T1, T2, 0], [T2, T3, A3]].forEach(function (s) {
         out.push(ln("path", T(s[0]), Y(PA, s[2]), T(s[1]), Y(PA, s[2])));
       });
-      out.push(ln("ref", T(m.t), PA.bot, T(m.t), PX.top - 4));
+      // the line of the time t in each panel, from its bottom to under its name
+      [PX, PV, PA].forEach(function (p) { out.push(vline("ref", p, T(m.t), p.top + 2)); });
       out.push(dot("dot", T(m.t), Y(PX, m.x), 3), dot("dot", T(m.t), Y(PV, m.v), 3), dot("dot", T(m.t), Y(PA, m.a), 3));
       out.push(car(m));
       return out.join("");

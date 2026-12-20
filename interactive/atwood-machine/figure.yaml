@@ -24,7 +24,7 @@ readout:
     unit: "m/s<sup>2</sup>"
     digits: 3
   - key: T
-    label: "<var>F</var><sub>T</sub>"
+    label: "<var>F</var><sub><var>T</var></sub>"
     unit: "N"
     digits: 2
   - key: w1
@@ -37,11 +37,11 @@ readout:
     digits: 2
 say:
   m2down:
-    en: "m₂ is heavier, so it goes down and m₁ goes up, with a = {a} m/s². The tension, {T} N, lies between the two weights."
-    vi: "m₂ nặng hơn, nên nó đi xuống và m₁ đi lên, với a = {a} m/s². Lực căng, {T} N, nằm giữa hai trọng lượng."
+    en: "The right block is heavier, so it goes down and the left block goes up, with an acceleration of {a} m/s². The tension, {T} N, lies between the two weights."
+    vi: "Vật bên phải nặng hơn, nên nó đi xuống và vật bên trái đi lên, với gia tốc {a} m/s². Lực căng, {T} N, nằm giữa hai trọng lượng."
   m1down:
-    en: "m₁ is heavier, so it goes down and m₂ goes up, with a = {a} m/s². The tension, {T} N, lies between the two weights."
-    vi: "m₁ nặng hơn, nên nó đi xuống và m₂ đi lên, với a = {a} m/s². Lực căng, {T} N, nằm giữa hai trọng lượng."
+    en: "The left block is heavier, so it goes down and the right block goes up, with an acceleration of {a} m/s². The tension, {T} N, lies between the two weights."
+    vi: "Vật bên trái nặng hơn, nên nó đi xuống và vật bên phải đi lên, với gia tốc {a} m/s². Lực căng, {T} N, nằm giữa hai trọng lượng."
   balanced:
     en: "The masses are equal. They do not accelerate, and the tension, {T} N, equals each weight."
     vi: "Hai khối lượng bằng nhau. Chúng không có gia tốc, và lực căng, {T} N, bằng mỗi trọng lượng."
