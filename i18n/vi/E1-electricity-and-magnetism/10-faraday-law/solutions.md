@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E1-electricity-and-magnetism/10-faraday-law/solutions.md
-source_hash: "7509cd43"
+source_hash: "b8516dbe"
 translator: agent:m1ch07
 reviewed_by: ""
 ---
@@ -38,6 +38,24 @@ reviewed_by: ""
 1. Bằng không. Với một dòng điện không đổi, từ trường $B$ không biến thiên, nên vế phải của @eq:far-integral bằng không với mọi đường cong.
 2. Tốc độ biến thiên là $\mathrm{d}B/\mathrm{d}t = \qty{0.0126}{T/s}$, như trong @ex:far-solenoid. Từ thông qua vòng là từ thông bên trong ống dây, nên suất điện động có độ lớn $\pi \times (\qty{0.050}{m})^2 \times \qty{0.0126}{T/s} = \qty{9.9e-5}{V}$. Nó không phụ thuộc vào bán kính của vòng, miễn là vòng bao quanh ống dây.
 3. Không. Khi đi một vòng quanh đường tròn, theo chiều của điện trường, công là $qE \times 2\pi r = q\pi r^2\,\mathrm{d}B/\mathrm{d}t$, khác không. Công của một trường thế trên mọi đường cong kín bằng không (@eq:pot-loop).
+:::
+
+::: answer chk:far-eddy
+1. Dao động tạo ra các dòng điện Foucault trong đồng ở chỗ nó đi vào và đi ra khỏi khe, và chúng biến động năng của nó thành nhiệt trong đồng, $I^2R$. Một con lắc bằng nhựa không mang dòng điện nào, nên nó tiếp tục dao động và chỉ chậm dần do ma sát của không khí và của trục quay.
+2. Theo @ex:far-pipe-speed, $v_\text{t}$ tỉ lệ với $1/w$ với cùng nam châm và cùng $a$, nên tốc độ giới hạn giảm còn một nửa.
+3. Thuỷ tinh là chất cách điện. Từ trường biến thiên tạo ra một điện trường cảm ứng trong nó, nhưng không có dòng điện nào chạy, nên không có nhiệt nào được tạo ra.
+:::
+
+::: answer chk:far-transformer
+1. $V_\text{s} = \qty{230}{V} \times 50/1000 = \qty{11.5}{V}$. Với ắc quy, dòng điện trong cuộn sơ cấp không đổi, nên từ thông không biến thiên và cuộn thứ cấp không cho điện áp nào, trừ một xung ngắn khi nối hoặc ngắt ắc quy.
+2. $I_\text{p} = \qty{5.0}{A} \times \qty{12}{V}/\qty{230}{V} = \qty{0.26}{A}$.
+3. Hao phí tỉ lệ với $1/V^2$, nên nó giảm còn một phần tư, $\qty{4.0}{MW}$.
+:::
+
+::: answer chk:far-pipe-lab
+1. Nam châm đạt tốc độ giới hạn sau một khoảng thời gian cỡ $v_\text{t}/g = \qty{11}{ms}$, trong vòng khoảng một milimét từ đầu trên. Nó rơi hết phần còn lại của ống với tốc độ giới hạn.
+2. $v_\text{Al}/v_\text{Cu} = (\qty{4.9e7}{S/m} \times \qty{1.0}{mm})/(\qty{3.2e7}{S/m} \times \qty{1.5}{mm}) = 1{,}02$: hai ống cho tốc độ gần như bằng nhau.
+3. Một sai số $\qty{0.1}{s}$ bằng 22 phần trăm của lần rơi tự do $\qty{0.45}{s}$, nhưng chỉ bằng 1 phần trăm của một lần rơi $\qty{9}{s}$ trong ống đồng.
 :::
 
 ## Bài tập
@@ -228,4 +246,44 @@ Thành phần $z$ của rôta bằng biểu thức thứ nhất trừ biểu th�
 
 ::: hint exr:far-betatron-ratio
 Trên đường tròn bán kính $r_0$, @eq:far-integral cho $E \times 2\pi r_0 = \pi r_0^2\,\mathrm{d}B/\mathrm{d}t$. Lực $eE$ dọc theo quỹ đạo bằng tốc độ biến thiên của động lượng. Cộng dồn từ $B = 0$ tới $B_0$. Với (c), hãy tìm bán kính mà tại đó từ trường $B_0$ giữ được một electron có động lượng này trên một đường tròn.
+:::
+
+::: answer exr:far-pipe-integral
+$v_\text{t} = \dfrac{1024}{45}\,\dfrac{Mga^4}{\sigma w\mu_0^2\mu^2}$.
+:::
+
+::: hint exr:far-pipe-integral
+Vòng thấy nam châm chuyển động, nên $\mathrm{d}\Phi_B/\mathrm{d}t = v\,\mathrm{d}\Phi_B/\mathrm{d}z$, và suất điện động trong một vòng là $\tfrac32\mu_0\mu a^2 vz/(a^2 + z^2)^{5/2}$. Công suất bằng bình phương suất điện động chia cho điện trở của vòng. Đặt $z = ax$ trong tích phân: tổng công suất là $P = 45\sigma wv^2\mu_0^2\mu^2/(1024a^4)$.
+:::
+
+::: answer exr:far-pipe-result
+(a) $v_\text{Al}/v_\text{Cu} = 1{,}63 \pm 0{,}01$. (b) $\sigma_\text{Al} = \qty{3.0e7}{S/m}$, gần với hợp kim 6063. (c) $\mu = \qty{0.80}{A m^2}$.
+:::
+
+::: solution exr:far-pipe-result
+(a) Hai ống có cùng chiều dài, nên tỉ số các tốc độ bằng nghịch đảo tỉ số các thời gian: $9{,}1/5{,}6 = 1{,}63$. Độ bất định của các thời gian trung bình là $\qty{0.15}{s}/\sqrt{10} = \qty{0.047}{s}$ và $\qty{0.12}{s}/\sqrt{10} = \qty{0.038}{s}$, tức 0,52 phần trăm và 0,68 phần trăm. Gộp lại, chúng cho $\sqrt{0{,}52^2 + 0{,}68^2} = 0{,}85$ phần trăm, nên tỉ số là $1{,}63 \pm 0{,}01$. Sai số ở lúc bắt đầu mỗi lần đo và sai số của $w$ không nằm trong con số này. (b) Thành ống và lòng ống như nhau, nên $\sigma_\text{Al} = \sigma_\text{Cu}/1{,}63 = \qty{3.0e7}{S/m}$. Giá trị này gần với giá trị $\qty{3.2e7}{S/m}$ của hợp kim 6063, và xa giá trị $\qty{2.5e7}{S/m}$ của 6061. (c) Tốc độ trong ống đồng là $\qty{1.00}{m}/\qty{9.1}{s} = \qty{0.110}{m/s}$. @ex:far-pipe-speed cho $\qty{0.109}{m/s}$ với $\mu = \qty{0.80}{A m^2}$, và $v_\text{t}$ tỉ lệ với $1/\mu^2$. Vậy $\mu = \qty{0.80}{A m^2} \times \sqrt{0{,}109/0{,}110} = \qty{0.80}{A m^2}$: nam châm của bạn đọc có mômen bằng mômen trong ví dụ, sai khác dưới 1 phần trăm.
+:::
+
+::: answer exr:far-doorbell
+(a) 60 vòng. (b) $\qty{0.052}{A}$.
+:::
+
+::: solution exr:far-doorbell
+(a) Theo @eq:far-transformer, $N_\text{s} = 1150 \times \qty{12}{V}/\qty{230}{V} = 60$. (b) Một máy biến áp lí tưởng không mất công suất, nên $V_\text{p}I_\text{p} = V_\text{s}I_\text{s}$ và $I_\text{p} = \qty{1.0}{A} \times \qty{12}{V}/\qty{230}{V} = \qty{0.052}{A}$.
+:::
+
+::: answer exr:far-line-loss
+(a) $\qty{180}{A}$ và $\qty{17}{kW}$, 0,83 phần trăm. (b) $\qty{8700}{A}$ và $\qty{38}{MW}$, lớn hơn cả công suất được gửi đi.
+:::
+
+::: solution exr:far-line-loss
+(a) $I = \qty{2.0e6}{W}/\qty{11e3}{V} = \qty{182}{A}$, và hao phí là $I^2R = (\qty{182}{A})^2 \times \qty{0.50}{\ohm} = \qty{1.65e4}{W}$, tức 0,83 phần trăm của $\qty{2.0}{MW}$. (b) $I = \qty{2.0e6}{W}/\qty{230}{V} = \qty{8.7e3}{A}$, và $I^2R = \qty{3.8e7}{W}$. Đường dây không thể tải $\qty{2.0}{MW}$ ở $\qty{230}{V}$: độ sụt áp $IR = \qty{4300}{V}$ dọc theo đường dây lớn hơn $\qty{230}{V}$ rất nhiều. Hao phí tỉ lệ với $I^2$, và với cùng một công suất thì $I$ tỉ lệ với $1/V$, nên hao phí tỉ lệ với $1/V^2$. Máy biến áp, thiết bị đổi điện áp gần như không hao phí, làm cho điện áp cao trở nên khả thi (@est:far-grid).
+:::
+
+::: answer exr:far-rails-program
+(a) $\tau = \qty{0.125}{s}$. Tại $t = \tau$, chương trình cho $v = \qty{0.733}{m/s}$ và quãng đường $\qty{0.158}{m}$, so với giá trị chính xác $\qty{0.736}{m/s}$ và $\qty{0.158}{m}$. Tại $\qty{1.0}{s}$, nó cho $v = \qty{6.5e-4}{m/s}$ và $\qty{0.250}{m}$, so với $\qty{6.7e-4}{m/s}$ và $\qty{0.250}{m}$. (b) Nhiệt là $\qty{0.200}{J}$, bằng $\tfrac12mv_0^2$. (c) $\qty{0.50}{m/s}$, tốc độ giới hạn $FR/(B^2\ell^2)$.
+:::
+
+::: solution exr:far-rails-program
+(a) Hằng số thời gian là $\tau = mR/(B^2\ell^2) = \qty{0.10}{kg} \times \qty{0.20}{\ohm}/[(\qty{0.80}{T})^2 \times (\qty{0.50}{m})^2] = \qty{0.125}{s}$. Chương trình lặp lại $v \leftarrow v - (v/\tau)\Delta t$ và $x \leftarrow x + v\,\Delta t$. Các giá trị chính xác là $v = v_0e^{-t/\tau}$, bằng $\qty{0.736}{m/s}$ tại $t = \tau$ và $\qty{6.7e-4}{m/s}$ tại $\qty{1.0}{s}$, và $x = v_0\tau(1 - e^{-t/\tau})$, bằng $\qty{0.158}{m}$ và $\qty{0.250}{m}$. Mỗi bước Euler làm mất một phần $\Delta t/\tau = 0{,}008$ của tốc độ, nhiều hơn một chút so với giá trị chính xác $1 - e^{-\Delta t/\tau}$, nên tốc độ của chương trình hơi thấp. Sai số tăng theo số bước, tới 3 phần trăm của tốc độ nhỏ tại $\qty{1.0}{s}$, và nó giảm tỉ lệ với $\Delta t$. (b) Dòng điện là $B\ell v/R$, nên nhiệt của một bước là $(B\ell v)^2\Delta t/R$. Tổng là $\qty{0.200}{J}$, bằng động năng $\tfrac12 \times \qty{0.10}{kg} \times (\qty{2.0}{m/s})^2$ lúc đầu. (c) Định luật Newton trở thành $m\,\mathrm{d}v/\mathrm{d}t = F - B^2\ell^2v/R$. Tốc độ tăng theo $v_\text{t}(1 - e^{-t/\tau})$ tới tốc độ giới hạn $v_\text{t} = FR/(B^2\ell^2) = \qty{0.40}{N} \times \qty{0.20}{\ohm}/\qty{0.16}{T^2 m^2} = \qty{0.50}{m/s}$, mà nó đạt tới với sai khác dưới $10^{-3}$ phần trăm sau $\qty{1.0}{s}$, tức tám hằng số thời gian. Ở tốc độ đó, lực từ bằng lực kéo, và lực kéo thực hiện công với tốc độ $\qty{0.20}{W}$, toàn bộ biến thành nhiệt.
 :::

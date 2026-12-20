@@ -381,6 +381,19 @@ symbols:
     meaning: the coercivity
     concept: coercivity
     volume: E1
+  # E1 Electricity and Magnetism, chapter 10
+  - latex: '\sigma'
+    macro: '\sigma'
+    meaning: the conductivity of a metal
+    volume: E1
+  - latex: 'N_\text{p}'
+    macro: 'N_\text{p}'
+    meaning: the number of turns of the primary coil of a transformer
+    volume: E1
+  - latex: 'N_\text{s}'
+    macro: 'N_\text{s}'
+    meaning: the number of turns of the secondary coil of a transformer
+    volume: E1
   # E1 Electricity and Magnetism, chapter 11
   - latex: 'L'
     meaning: the self-inductance of a coil
@@ -594,6 +607,9 @@ symbols:
   - latex: '\mu'
     meaning: the reduced mass
     volume: M2
+    local:
+      - scope: E1/10-faraday-law
+        meaning: the magnetic moment of a magnet
   - latex: 'm_\mathrm{s}'
     macro: 'm_\mathrm{s}'
     meaning: the mass of a spring

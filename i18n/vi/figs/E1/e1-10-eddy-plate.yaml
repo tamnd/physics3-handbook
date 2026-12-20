@@ -1,0 +1,8 @@
+# The labels of figs/E1/e1-10-eddy-plate.py in Vietnamese.
+'$\mathbf{v}$': '$\mathbf{v}$'
+'$\mathbf{B}$': '$\mathbf{B}$'
+'$I$': '$I$'
+'$\mathbf{F}$': '$\mathbf{F}$'
+'(a)~a solid plate': '(a)~tấm liền'
+'(b)~a plate with slots': '(b)~tấm có khe'
+'Two panels, top views of a copper plate moving to the right with velocity v through a square region of field into the page. (a) A solid plate carries two loops of current, counterclockwise where it enters the field and clockwise where it leaves it. Between them both currents point up, and the force F points left. (b) A plate with slots across it carries only small loops in its strips, and a short force arrow.': 'Hai hình, nhìn từ trên xuống một tấm đồng chuyển động sang phải với vận tốc v qua một vùng hình vuông có từ trường hướng vào trang. (a) Tấm liền có hai vòng dòng điện, ngược chiều kim đồng hồ ở chỗ tấm đi vào từ trường và cùng chiều kim đồng hồ ở chỗ nó đi ra. Giữa hai vòng cả hai dòng điện đều hướng lên, và lực F hướng sang trái. (b) Tấm có các khe cắt ngang chỉ có những vòng dòng điện nhỏ trong các dải của nó, và một mũi tên lực ngắn.'

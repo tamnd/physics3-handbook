@@ -19,6 +19,8 @@ The answer is the law that Michael Faraday found in 1831. A magnetic field that 
 - Tell motional emf from the emf of an induced electric field, and compute the induced field of a solenoid whose current changes.
 - Follow the energy in a circuit with an induced current, from the work of the push to the heat in the resistor.
 - Explain the AC generator and compute its emf against the time.
+- Explain eddy currents and the transformer, and find the terminal speed of a magnet in a metal pipe.
+- Time a magnet in two pipes with a phone, and compare the ratio of the speeds with the prediction.
 
 ## Prerequisites
 

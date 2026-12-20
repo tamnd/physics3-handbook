@@ -1,0 +1,11 @@
+# The labels of figs/E1/e1-10-transformer.py in Vietnamese.
+'$\Phi_B$': '$\Phi_B$'
+'$V_\text{p}$': '$V_\text{p}$'
+'$N_\text{p}$': '$N_\text{p}$'
+'primary': 'cuộn sơ cấp'
+'$V_\text{s}$': '$V_\text{s}$'
+'load': 'tải'
+'$N_\text{s}$': '$N_\text{s}$'
+'secondary': 'cuộn thứ cấp'
+'iron core': 'lõi sắt'
+'A square ring of iron. A primary coil of many turns on its left side joins an AC supply V p. A secondary coil of fewer turns on its right side joins a load V s. A dashed loop with arrows, labelled Phi B, goes round inside the iron through both coils.': 'Một khung sắt hình vuông. Một cuộn sơ cấp nhiều vòng ở cạnh trái nối với một nguồn xoay chiều V p. Một cuộn thứ cấp ít vòng hơn ở cạnh phải nối với một tải V s. Một vòng nét đứt có mũi tên, ghi Phi B, chạy vòng bên trong lõi sắt qua cả hai cuộn dây.'

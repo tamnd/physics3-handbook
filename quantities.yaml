@@ -1558,6 +1558,31 @@
   dim: M
   unit: kg
   home: E1/11-inductance-ac
+- symbol: \mu
+  name: magnetic moment of a magnet
+  dim: L^2 I
+  unit: A m^2
+  home: E1/10-faraday-law
+- symbol: \sigma
+  name: electrical conductivity
+  dim: M^-1 L^-3 T^3 I^2
+  unit: S/m
+  home: E1/10-faraday-law
+- symbol: w
+  name: wall thickness of a pipe
+  dim: L
+  unit: m
+  home: E1/10-faraday-law
+- symbol: M
+  name: mass of a magnet
+  dim: M
+  unit: kg
+  home: E1/10-faraday-law
+- symbol: d
+  name: thickness of a plate
+  dim: L
+  unit: m
+  home: E1/10-faraday-law
 - symbol: Z
   name: impedance
   dim: M L^2 T^-3 I^-2

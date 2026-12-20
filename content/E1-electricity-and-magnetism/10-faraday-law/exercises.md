@@ -29,7 +29,11 @@ In an MRI scanner, coils switch extra fields on and off fast. Suppose that the f
 ## Lenz's law
 
 ::: exercise exr:far-wire-loop {level=1 kind=context}
-A long straight wire lies on a table, and a square loop of wire lies on the table to the right of it, as you look down. The current in the straight wire flows away from you and grows. (a) Does the field of the wire point up or down through the loop? (b) Seen from above, which way does the induced current flow round the loop? (c) Is the loop pulled toward the wire or pushed away from it?
+A long straight wire lies on a table, and a square loop of wire lies on the table to the right of it, as you look down. The current in the straight wire flows away from you and grows. @fig:far-exr-wire-loop shows the set-up, seen from above. (a) Does the field of the wire point up or down through the loop? (b) Seen from above, which way does the induced current flow round the loop? (c) Is the loop pulled toward the wire or pushed away from it?
+:::
+
+::: figure fig:far-exr-wire-loop {fig=e1-10-exr-wire-loop width=0.5}
+A long straight wire and a square loop on a table, seen from above. The current $I$ in the wire flows up the page, away from you, and grows (@exr:far-wire-loop).
 :::
 
 ::: exercise exr:far-falling-loop {level=3 kind=derivation}
@@ -88,4 +92,38 @@ Inside the solenoid of @fig:far-solenoid-e, with $\mathbf{B}$ along $+z$ (out of
 
 ::: exercise exr:far-betatron-ratio {level=3 kind=derivation}
 Suppose that the field of a betatron were uniform inside the orbit, equal to the field $B_0$ at the orbit, and that it grew from zero. (a) Use @eq:far-integral to find the momentum of an electron that stays on the circle of radius $r_0$, in terms of $B_0$. (b) Compare it with the momentum $eB_0r_0$ that the field at the orbit needs to hold the electron on that circle. (c) What happens to the radius of the orbit as the field grows?
+:::
+
+## Eddy currents
+
+::: exercise exr:far-pipe-integral (The drag on a magnet in a pipe) {level=3 kind=derivation}
+Derive the factor $1024/45$ of @ex:far-pipe-speed, with the geometry of @fig:far-exr-pipe-integral. Put the magnet, a small dipole of moment $\mu$ along the axis, at $z = 0$, moving down at the speed $v$, and cut the pipe into rings of radius $a$, thickness $w$ and height $\mathrm{d}z$. (a) Use the flux of a small dipole through a ring of radius $a$ at the height $z$, $\Phi_B = \mu_0\mu a^2/[2(a^2 + z^2)^{3/2}]$, to find the emf in the ring. (b) The ring has the resistance $2\pi a/(\sigma w\,\mathrm{d}z)$. Find the power in it, and add the power of all the rings. Use $\int_{-\infty}^{\infty} x^2/(1 + x^2)^5\,\mathrm{d}x = 5\pi/128$. (c) Set the power equal to $Mgv$ and find $v_\text{t}$.
+:::
+
+::: figure fig:far-exr-pipe-integral {fig=e1-10-exr-pipe-integral width=0.5}
+The magnet at $z = 0$, moving down at $v$, and one ring of the pipe at the height $z$, of radius $a$, thickness $w$ and height $\mathrm{d}z$ (@exr:far-pipe-integral).
+:::
+
+::: exercise exr:far-pipe-result (The result of the pipe lab) {level=2 kind=data}
+Use your result of @lab:far-magnet-pipe, or these sample times, which are typical of the lab but were not measured. The two pipes are $\qty{1.00}{m}$ long, with the inner diameter $\qty{15.0}{mm}$ and walls of $\qty{1.0}{mm}$. In ten runs the magnet took a mean time of $\qty{9.1}{s}$ in the copper pipe, with the standard deviation $\qty{0.15}{s}$, and $\qty{5.6}{s}$ in the aluminium pipe, with the standard deviation $\qty{0.12}{s}$. (a) Find the ratio $v_\text{Al}/v_\text{Cu}$ and its uncertainty. (b) Take $\sigma_\text{Cu} = \qty{4.9e7}{S/m}$ and find the conductivity of the aluminium. Which alloy of @fig:far-lab-ratio is it nearer to? (c) The magnet has the mass $\qty{5.9}{g}$. Use the copper result and @ex:far-pipe-speed to find its magnetic moment.
+:::
+
+## The transformer
+
+::: exercise exr:far-doorbell (A doorbell transformer) {level=1 kind=computation}
+A doorbell needs $\qty{12}{V}$ from the mains at $\qty{230}{V}$. The primary coil of its transformer has 1150 turns. (a) How many turns has the secondary coil? (b) The bell takes $\qty{1.0}{A}$. Find the current in the primary coil of an ideal transformer.
+:::
+
+::: exercise exr:far-line-loss (Why the grid uses high voltage) {level=2 kind=computation}
+A line of resistance $\qty{0.50}{\ohm}$ carries the power $\qty{2.0}{MW}$ to a town, @fig:far-exr-line-loss. (a) Find the current and the power lost in the line if the line is at $\qty{11}{kV}$. What fraction of the power is lost? (b) Do the same at $\qty{230}{V}$. Explain the result.
+:::
+
+::: figure fig:far-exr-line-loss {fig=e1-10-exr-line-loss width=0.8}
+A substation sends the power $\qty{2.0}{MW}$ to a town through a line of resistance $\qty{0.50}{\ohm}$. The current $I$ is the same along the line, and the line turns $I^2R$ into heat (@exr:far-line-loss).
+:::
+
+## Computation
+
+::: exercise exr:far-rails-program (The rod on rails in Go) {level=2 kind=computation}
+A rod of mass $m = \qty{0.10}{kg}$ and length $\ell = \qty{0.50}{m}$ slides without friction on rails joined by a resistor $R = \qty{0.20}{\ohm}$, in the field $B = \qty{0.80}{T}$, as in @fig:far-rod-rails. (a) Write a Go program that steps Newton's law $m\,\mathrm{d}v/\mathrm{d}t = -B^2\ell^2v/R$ with the Euler method, from $v_0 = \qty{2.0}{m/s}$, with the step $\Delta t = \qty{1}{ms}$. Print $v$ and the distance at $t = \qty{0.125}{s}$ and $t = \qty{1.0}{s}$, and compare them with @eq:far-coast. (b) Add the heat $I^2R\,\Delta t$ of each step, and compare the total with the kinetic energy at the start. (c) Now pull the rod with the constant force $\qty{0.40}{N}$ from rest. Find the speed after $\qty{1.0}{s}$, and explain the value that the program reaches.
 :::

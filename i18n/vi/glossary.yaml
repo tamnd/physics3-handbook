@@ -1544,6 +1544,15 @@ entries:
     home: E1
     source: university textbooks
     note: hệ phương trình Maxwell is also in use
+  - en: eddy current
+    vi: dòng điện Foucault
+    home: E1
+    source: GDPT 2018
+    note: dòng điện xoáy is also in use
+  - en: transformer
+    vi: máy biến áp
+    home: E1
+    source: GDPT 2018
   # T1
   - en: temperature
     vi: nhiệt độ
