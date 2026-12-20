@@ -13,6 +13,7 @@ title: Summary
 - Beats in sound. Two tones of $f_1$ and $f_2$ sound as one tone whose loudness rises and falls $|f_2 - f_1|$ times a second. A musician tunes until the beats stop.
 - Molecules and pendulums. $\mathrm{CO_2}$ has stretch modes with $\omega_\mathrm{a}/\omega_\mathrm{s} = \sqrt{1 + 2m_\mathrm{O}/m_\mathrm{C}} = 1.92$ in the model and 1.76 in the spectrum. The double pendulum for small angles has $\omega = 0.765\,\omega_0$ and $1.848\,\omega_0$ (@eq:cpl-double-pendulum).
 - Avoided crossing. Tune one oscillator through the other, and the two normal frequencies come close but never cross; the smallest gap is set by the coupling (@eq:cpl-avoided). A weak coupling moves much energy only between oscillators with close frequencies.
+- The lab. Two bottles on threads of length $L$ hang from two knots on a cord, a distance $d$ apart, that sag by $h$. The cord makes mode 1 a pendulum of length $L + h$ and mode 2 one of length $L + hd/D$ (@eq:cpl-lab-modes). Moving the knots apart makes the coupling weaker. In the simulated readings the beat period grows from \qty{20}{s} to \qty{78}{s}, and the beats measure a weak coupling better than the two pure modes do.
 
 ## Symbols
 

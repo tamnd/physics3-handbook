@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/M2-oscillations-and-waves/04-coupled-oscillators/summary.md
-source_hash: "34302deb"
+source_hash: "5a22643f"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -16,7 +16,8 @@ reviewed_by: ""
 - Sự truyền năng lượng. Khi liên kết yếu, $E_1 \approx E\cos^2\frac12(\omega_2 - \omega_1)t$ và $E_2 \approx E\sin^2\frac12(\omega_2 - \omega_1)t$ (@eq:cpl-beat-energy). Liên kết kích thích dao động tử đang đứng yên ở chính tần số của nó, sớm pha một phần tư chu kì so với chuyển động của nó.
 - Phách trong âm thanh. Hai âm có tần số $f_1$ và $f_2$ nghe như một âm có độ to tăng giảm $|f_2 - f_1|$ lần mỗi giây. Người chơi nhạc lên dây cho đến khi hết phách.
 - Phân tử và con lắc. Trong mô hình, $\mathrm{CO_2}$ có các mode co giãn với $\omega_\mathrm{a}/\omega_\mathrm{s} = \sqrt{1 + 2m_\mathrm{O}/m_\mathrm{C}} = 1.92$, còn phổ cho 1,76. Con lắc kép với góc nhỏ có $\omega = 0.765\,\omega_0$ và $1.848\,\omega_0$ (@eq:cpl-double-pendulum).
-- Tránh giao nhau. Điều chỉnh một dao động tử đi qua dao động tử kia, hai tần số chuẩn đến gần nhau nhưng không bao giờ cắt nhau; khe hở nhỏ nhất do liên kết quyết định (@eq:cpl-avoided). Một liên kết yếu chỉ chuyển được nhiều năng lượng giữa các dao động tử có tần số gần nhau.
+- Tránh giao cắt. Điều chỉnh một dao động tử đi qua dao động tử kia, hai tần số chuẩn đến gần nhau nhưng không bao giờ cắt nhau; khe hở nhỏ nhất do liên kết quyết định (@eq:cpl-avoided). Một liên kết yếu chỉ chuyển được nhiều năng lượng giữa các dao động tử có tần số gần nhau.
+- Bài thực hành. Hai chai treo trên các sợi chỉ dài $L$ từ hai nút buộc trên một sợi dây, cách nhau $d$ và chùng xuống $h$. Sợi dây làm mode 1 thành một con lắc dài $L + h$ và mode 2 thành một con lắc dài $L + hd/D$ (@eq:cpl-lab-modes). Dời các nút buộc ra xa nhau làm liên kết yếu đi. Trong các số đọc mô phỏng, chu kì phách tăng từ \qty{20}{s} tới \qty{78}{s}, và phách đo một liên kết yếu tốt hơn hai mode riêng.
 
 ## Kí hiệu
 

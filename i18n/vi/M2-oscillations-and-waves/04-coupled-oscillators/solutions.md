@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/M2-oscillations-and-waves/04-coupled-oscillators/solutions.md
-source_hash: "8a86dd05"
+source_hash: "57477ee2"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -97,6 +97,26 @@ $\omega_1 = \sqrt{k/m} = \sqrt{(\qty{40}{N/m})/(\qty{0.25}{kg})} = \qty{12.6}{ra
 (c) Hàng thứ hai cho $-a_1 + (1 - \lambda)a_2 = 0$, nên $a_2/a_1 = 1/(1 - \lambda)$: bằng $1.618$ với mode chậm, khi hai vật chuyển động cùng chiều và vật dưới chuyển động nhiều hơn, và bằng $-0.618$ với mode nhanh, khi chúng chuyển động ngược chiều. Các số này là tỉ lệ vàng và nghịch đảo của nó.
 :::
 
+::: answer exr:cpl-spring-pendulums
+$\varepsilon = 0.016$, $\omega_1 = \qty{4.95}{rad/s}$, $\omega_2 = \qty{5.03}{rad/s}$, $T_\mathrm{b} = \qty{78}{s}$, khoảng 62 dao động.
+:::
+
+::: solution exr:cpl-spring-pendulums
+Mỗi con lắc tác dụng như một lò xo với $k = mg/L = (\qty{0.25}{kg})(\const{g})/(\qty{0.40}{m}) = \qty{6.13}{N/m}$, nên $\varepsilon = k_\mathrm{c}/k = 0.016$. Mode 1 là dao động của một con lắc, $\omega_1 = \sqrt{g/L} = \qty{4.95}{rad/s}$, và $\omega_2 = \omega_1\sqrt{1 + 2\varepsilon} = \qty{5.03}{rad/s}$. @eq:cpl-beat-period cho $T_\mathrm{b} = 2\pi/(\omega_2 - \omega_1) = \qty{78}{s}$. Một dao động mất $T_0 = 2\pi/\omega_1 = \qty{1.27}{s}$, nên một con lắc thực hiện khoảng $T_\mathrm{b}/T_0 = 62$ dao động trong một chu kì phách. @eq:cpl-weak cho cùng kết quả trong phạm vi 1 phần trăm.
+:::
+
+::: answer exr:cpl-config-read
+(a) Đường đi (a): chỉ mode 1. Đường đi (b): chỉ mode 2. Đường đi (c): cả hai mode. (b) \qty{3.0}{cm} và \qty{1.0}{cm}. (c) 0,13.
+:::
+
+::: solution exr:cpl-config-read
+(a) Đường đi (a) nằm trên đường chéo $x_2 = x_1$, nên $q_2 = 0$ ở mọi thời điểm: chỉ có mode 1. Đường đi (b) nằm trên $x_2 = -x_1$, nên $q_1 = 0$: chỉ có mode 2. Đường đi (c) phủ kín một miền, nên cả hai mode đều có mặt.
+
+(b) Đường đi (c) phủ kín một hình chữ nhật có các cạnh song song với các đường chéo. Các cạnh của nó nằm trên $x_1 + x_2 = \pm\qty{3.0}{cm}$ và $x_1 - x_2 = \pm\qty{1.0}{cm}$. Vậy $q_1$ biến đổi giữa $\pm\qty{3.0}{cm}$ và $q_2$ giữa $\pm\qty{1.0}{cm}$.
+
+(c) Tại một điểm quay lui của mỗi mode, @eq:cpl-mode-energy cho $E_{q_1} = \tfrac14 kq_1^2$ và $E_{q_2} = \tfrac14(k + 2k_\mathrm{c})q_2^2 = \tfrac14 k(1 + 2\varepsilon)q_2^2$. Phần năng lượng trong mode 2 là $1.4 \times 1.0^2/(3.0^2 + 1.4 \times 1.0^2) = 1.4/10.4 = 0.13$.
+:::
+
 ::: answer exr:cpl-unequal-springs
 (b) $\omega^2 = k/m$ và $(k + 2k_\mathrm{c})/m$. (c) $\omega^2 = k_1/m$ và $k_2/m$, của từng vật riêng rẽ.
 :::
@@ -167,10 +187,44 @@ Một phách trong \qty{5}{s} là $f_\mathrm{b} = \qty{0.2}{Hz}$. Người lên 
 (b) Theo @eq:cpl-mode-energy, $E \ge E_{q_2} \ge \tfrac14(k + 2k_\mathrm{c})q_2^2$. Vậy $U_\mathrm{c}/E \le \tfrac12 k_\mathrm{c}q_2^2/(\tfrac14(k + 2k_\mathrm{c})q_2^2) = 2k_\mathrm{c}/(k + 2k_\mathrm{c})$. Hai bất đẳng thức trở thành đẳng thức khi $E_{q_1} = 0$ và $\dot q_2 = 0$: một mode 2 thuần tại các thời điểm các vật ở độ dời lớn nhất.
 :::
 
+::: answer exr:cpl-damped-beats
+(a) $T_\mathrm{b} \approx \qty{40}{s}$, một dao động mất \qty{1.50}{s}, và các dao động lớn nhất khoảng 8,0, 6,4 và \qty{5.1}{cm}. (b) $Q \approx 380$. (c) $\varepsilon \approx 0.038$. (d) Sau khoảng 4,5 chu kì phách, \qty{180}{s}.
+:::
+
+::: solution exr:cpl-damped-beats
+(a) Dao động của con lắc tắt về không vào khoảng 20, 60 và \qty{100}{s}, nên $T_\mathrm{b} \approx \qty{40}{s}$. Có khoảng 27 dao động trong mỗi chu kì phách, nên một dao động mất $\qty{40}{s}/27 \approx \qty{1.50}{s}$. Các dao động lớn nhất ở 0, 40 và \qty{80}{s}.
+
+(b) Dao động lớn nhất giảm theo hệ số $6.4/8.0 = 0.80$ trong mỗi chu kì phách. Với sự tắt dần của Chương 2, biên độ giảm theo $e^{-\gamma t/2}$, nên $\gamma = 2\ln(1.25)/(\qty{40}{s}) = \qty{0.0112}{1/s}$. Với $\bar\omega = 2\pi/(\qty{1.50}{s}) = \qty{4.19}{rad/s}$, $Q = \bar\omega/\gamma \approx 380$. Phách và sự tắt dần không trộn lẫn nhau: mỗi mode tắt dần với cùng tốc độ, nên toàn bộ bản ghi tắt dần theo $e^{-\gamma t/2}$.
+
+(c) Theo @eq:cpl-weak, $\varepsilon \approx T_0/T_\mathrm{b} = \qty{1.50}{s}/\qty{40}{s} = 0.038$.
+
+(d) Biên độ giảm xuống $1/e$ tại $t = 2/\gamma = \qty{180}{s}$, sau khoảng 4,5 chu kì phách. Một liên kết yếu hơn, với chu kì phách dài hơn, sẽ cho ít phách hơn trước khi dao động tắt hẳn.
+:::
+
 ::: answer exr:cpl-co2-k
 $k = \qty{1.42e3}{N/m}$, nhỏ hơn \qty{15}{\%} so với \qty{1.68e3}{N/m} của dao động co giãn đối xứng.
 :::
 
 ::: solution exr:cpl-co2-k
 $f_\mathrm{a} = c\tilde\nu_\mathrm{a} = \qty{70.4}{THz}$. Theo @eq:cpl-co2, $k = m_\mathrm{O}(2\pi f_\mathrm{a})^2/(1 + 2m_\mathrm{O}/m_\mathrm{C})$, với $m_\mathrm{O} = \qty{2.66e-26}{kg}$ và $1 + 2m_\mathrm{O}/m_\mathrm{C} = 3.667$. Kết quả là $k = \qty{1.42e3}{N/m}$. Một độ cứng lò xo duy nhất không thể khớp cả hai dao động co giãn, nên mô hình bỏ sót một phần vật lí: liên kết trực tiếp giữa hai liên kết hóa học, và sự pha trộn của dao động co giãn đối xứng với dao động uốn.
+:::
+
+::: answer exr:cpl-avoided-data
+(a) Khoảng \qty{0.015}{Hz}, tại $L_\mathrm{b} = \qty{1.00}{m}$. (b) $\Omega_\mathrm{c} \approx \qty{0.55}{rad/s}$. (c) $\varepsilon \approx 0.03$.
+:::
+
+::: solution exr:cpl-avoided-data
+(a) Tại $L_\mathrm{b} = \qty{1.00}{m}$, nơi hai con lắc có cùng chiều dài, $f_+ \approx \qty{0.513}{Hz}$ và $f_- \approx \qty{0.498}{Hz}$, nên khe khoảng \qty{0.015}{Hz}. Ở những chỗ khác khe lớn hơn.
+
+(b) Ở khe nhỏ nhất $\Omega_\mathrm{a} = \Omega_\mathrm{b}$, và @eq:cpl-avoided cho $\omega_+^2 - \omega_-^2 = 2\Omega_\mathrm{c}^2$. Vậy $\Omega_\mathrm{c}^2 = \tfrac12(2\pi)^2(f_+^2 - f_-^2) = \qty{0.30}{rad^2/s^2}$, và $\Omega_\mathrm{c} \approx \qty{0.55}{rad/s}$. Khe là hiệu của hai số đọc gần nhau, nên kết quả này chính xác tới khoảng 15 phần trăm.
+
+(c) Ở khe nhỏ nhất $\omega_-^2 = \Omega_\mathrm{a}^2 - \Omega_\mathrm{c}^2 = k/m$, tần số của một con lắc đứng riêng. Vậy $\varepsilon = k_\mathrm{c}/k = \Omega_\mathrm{c}^2/\omega_-^2 = 0.30/(2\pi \times \qty{0.498}{Hz})^2 \approx 0.03$.
+:::
+
+::: answer exr:cpl-lab-design
+(a) $d \approx \qty{0.72}{m}$. (b) Các dao động tắt trong vài phút, và khi đó hai sợi chỉ phải bằng nhau trong phạm vi khoảng \qty{1}{mm}.
+:::
+
+::: hint exr:cpl-lab-design
+(a) Tìm $\omega_1$ từ @eq:cpl-lab-modes, cộng thêm $2\pi/T_\mathrm{b}$ để được $\omega_2$, và giải công thức của $\omega_2$ để tìm $d$. (b) So sánh năm phút với thời gian trong đó dao động của một chai trong không khí giảm xuống $1/e$, và dùng @eq:cpl-weak để tìm tỉ số liên kết. Hai sợi chỉ khác nhau một đoạn $\delta L$ làm hai chai lệch tần số khoảng $\delta L/2L$.
 :::

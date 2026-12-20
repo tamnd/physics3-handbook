@@ -1,7 +1,7 @@
 ---
 title: Phách và sự truyền năng lượng
 source: content/M2-oscillations-and-waves/04-coupled-oscillators/04-cpl-beats.md
-source_hash: "0c96fb76"
+source_hash: "2675789e"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ Hai con lắc giống nhau có chiều dài $L = \qty{1.00}{m}$ được nối b
 $\omega_1 = \sqrt{\const{g}/L} = \qty{3.132}{rad/s}$, và $\omega_2 = \omega_1\sqrt{1 + 2\varepsilon} = \qty{3.163}{rad/s}$. @eq:cpl-beat-period cho $T_\mathrm{b} = 2\pi/(\omega_2 - \omega_1) = \qty{202}{s}$, hơn ba phút. Chu kì của một con lắc là $T_0 = 2\pi/\omega_1 = \qty{2.006}{s}$, và @eq:cpl-weak cho $T_0/\varepsilon = \qty{201}{s}$, sai khác dưới \qty{0.5}{\%}. Trong một chu kì phách, mỗi con lắc dao động khoảng 100 lần.
 :::
 
-@fig:cpl-beat-vs-coupling vẽ chu kì phách theo tỉ số liên kết cho ba chiều dài. Trên các trục có thang logarit, các đường là đường thẳng có hệ số góc $-1$, như @eq:cpl-weak cho biết. Bài thí nghiệm của chương này đo đường thẳng đó cho hai cái chai treo trên một sợi dây.
+@fig:cpl-beat-vs-coupling vẽ chu kì phách theo tỉ số liên kết cho ba chiều dài. Trên các trục có thang logarit, các đường là đường thẳng có hệ số góc $-1$, như @eq:cpl-weak cho biết. Bài thí nghiệm của chương này (@sec:cpl-coupled-pendulums) đo đường thẳng đó cho hai cái chai treo trên một sợi dây.
 
 ::: figure fig:cpl-beat-vs-coupling {fig=m2-04-beat-vs-coupling width=1}
 Chu kì phách $T_\mathrm{b}$ của hai con lắc giống nhau theo tỉ số liên kết $\varepsilon$, với các chiều dài \qty{0.5}{m}, \qty{1}{m} và \qty{2}{m}, trên các thang logarit. Điểm đánh dấu là @ex:cpl-pendulums.

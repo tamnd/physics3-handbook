@@ -1,7 +1,7 @@
 ---
 title: Các phương trình của hai dao động tử liên kết
 source: content/M2-oscillations-and-waves/04-coupled-oscillators/01-cpl-equations.md
-source_hash: "317d361d"
+source_hash: "00645669"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Hai vật của @mod:cpl-two-masses có $k = \qty{20}{N/m}$ và $k_\mathrm{c} = 
 Các chai trong phần mở đầu là các con lắc, không phải các vật gắn vào lò xo. Với dao động nhỏ, chúng tuân theo cùng các phương trình. Một con lắc chiều dài $L$ với quả nặng khối lượng $m$, bị dời ngang một đoạn $x$, chịu một lực nằm ngang $-mg\sin\theta \approx -(mg/L)\,x$ từ trọng lực và sợi dây của nó (Chương 1). Đây là một lực Hooke với hằng số $mg/L$. Vậy với dao động nhỏ, con lắc là một dao động tử lò xo với
 $$ k \to \frac{mg}{L}, \qquad \omega_0 = \sqrt{\frac{g}{L}}. $$
 
-Khi đó hai con lắc giống nhau nối bằng một lò xo yếu hằng số $k_\mathrm{c}$ (@fig:cpl-spring-pendulums a) tuân theo @eq:cpl-equations với $k = mg/L$. Sợi dây chùng của phần mở đầu (@fig:cpl-spring-pendulums b) tác dụng theo cùng cách, nhưng nó không phải là một lò xo thật. Khi chai 1 lắc sang phải, sợi chỉ của nó kéo sợi dây sang phải tại nút buộc. Sợi dây khi đó kéo nút buộc của sợi chỉ 2 sang phải một chút, và đầu trên của con lắc thứ hai dời đi. Tác dụng lên chai 2 là một lực nằm ngang nhỏ, tăng theo $x_1 - x_2$. Vậy sợi dây đóng vai một lò xo liên kết, với hằng số $k_\mathrm{c}$ nhỏ khi sợi dây dài và chùng. Ta không tính $k_\mathrm{c}$ của sợi dây. Bài thí nghiệm của chương này đo nó qua chu kì phách.
+Khi đó hai con lắc giống nhau nối bằng một lò xo yếu hằng số $k_\mathrm{c}$ (@fig:cpl-spring-pendulums a) tuân theo @eq:cpl-equations với $k = mg/L$. Sợi dây chùng của phần mở đầu (@fig:cpl-spring-pendulums b) tác dụng theo cùng cách, nhưng nó không phải là một lò xo thật. Khi chai 1 lắc sang phải, sợi chỉ của nó kéo sợi dây sang phải tại nút buộc. Sợi dây khi đó kéo nút buộc của sợi chỉ 2 sang phải một chút, và đầu trên của con lắc thứ hai dời đi. Tác dụng lên chai 2 là một lực nằm ngang nhỏ, tăng theo $x_1 - x_2$. Vậy sợi dây đóng vai một lò xo liên kết, với hằng số $k_\mathrm{c}$ nhỏ khi sợi dây dài và chùng. Ta không tính $k_\mathrm{c}$ của sợi dây. Bài thí nghiệm của chương này (@sec:cpl-coupled-pendulums) đo nó qua chu kì phách.
 
 ::: figure fig:cpl-spring-pendulums {fig=m2-04-spring-pendulums width=1}
 Ba cặp liên kết có cùng các phương trình. (a) Hai con lắc nối với nhau bằng một lò xo yếu. (b) Hai chai treo bằng chỉ trên một sợi dây chùng: khi một chai lắc, nó kéo sợi dây, và sợi dây kéo sợi chỉ kia sang ngang. (c) Mô hình chung của cả hai: hai vật, với một lò xo ngoài $k = mg/L$ cho mỗi con lắc và một lò xo liên kết $k_\mathrm{c}$.

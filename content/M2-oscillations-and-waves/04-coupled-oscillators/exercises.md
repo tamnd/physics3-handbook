@@ -30,6 +30,18 @@ Two blocks of mass $m$ hang in a line from a ceiling: a spring $k$ holds the upp
 Two blocks that hang from two springs in a line (@exr:cpl-hanging).
 :::
 
+::: exercise exr:cpl-spring-pendulums {level=1 kind=computation}
+Two pendulums of length \qty{0.40}{m} with bobs of \qty{0.25}{kg} are joined by a weak spring with $k_\mathrm{c} = \qty{0.10}{N/m}$ between the bobs. Find the coupling ratio $\varepsilon$, the two normal angular frequencies and the beat period. How many swings does a pendulum make in one beat period?
+:::
+
+::: exercise exr:cpl-config-read {level=1 kind=data}
+@fig:cpl-exr-config shows three paths of two equal coupled blocks in the plane of $x_1$ and $x_2$, each over a long time. (a) For each path, say which normal modes are present. (b) For path (c), read the amplitudes of $q_1$ and $q_2$. (c) The coupling ratio is $\varepsilon = 0.20$. What fraction of the energy of path (c) is in mode 2?
+:::
+
+::: figure fig:cpl-exr-config {fig=m2-04-exr-config width=1}
+Three paths in the plane of $x_1$ and $x_2$, in cm (@exr:cpl-config-read). The dashed lines are the diagonals.
+:::
+
 ## The eigenvalue problem
 
 ::: exercise exr:cpl-unequal-springs {level=2 kind=derivation}
@@ -68,8 +80,32 @@ Each note in the middle of a piano has three strings, which a tuner tunes to one
 (a) For the start of @sec:cpl-beats, block 1 at $A$ and block 2 at rest, show that the energy of the coupling spring is never more than the fraction $k_\mathrm{c}/(k + k_\mathrm{c})$ of the total energy. (b) Show that for any start the fraction is never more than $2k_\mathrm{c}/(k + 2k_\mathrm{c})$. Which motion reaches this bound?
 :::
 
+::: exercise exr:cpl-damped-beats {level=2 kind=data}
+@fig:cpl-exr-damped is the record of one of two equal coupled pendulums in air, when only this pendulum starts to move. (a) Read the beat period, the period of the fast swings, and the largest swing in each of the first three beat periods. (b) Find the quality factor $Q$ of the pendulums from the fall of these largest swings. (c) Find the coupling ratio $\varepsilon$. (d) After how many beat periods has the swing fallen to $1/e$ of its start?
+:::
+
+::: figure fig:cpl-exr-damped {fig=m2-04-exr-damped width=1}
+The displacement $x_1$ of a pendulum in air against time, over \qty{120}{s} (@exr:cpl-damped-beats).
+:::
+
 ## Molecules
 
 ::: exercise exr:cpl-co2-k {level=1 kind=computation}
 Find the spring constant $k$ of the bonds of $\mathrm{CO_2}$ from the antisymmetric stretch at \qty{2349}{cm^-1} and @eq:cpl-co2, with $m_\mathrm{O} = \qty{16.0}{u}$ and $m_\mathrm{C} = \qty{12.0}{u}$. Compare it with the value from the symmetric stretch in @ex:cpl-co2. What does the difference tell you about the model?
+:::
+
+## Avoided crossing
+
+::: exercise exr:cpl-avoided-data {level=2 kind=data}
+Pendulum a has the length \qty{1.00}{m}. Pendulum b is joined to it by a weak spring, and its length $L_\mathrm{b}$ is changed in steps from 0.80 to \qty{1.20}{m}. @fig:cpl-exr-avoided gives the two normal frequencies $f_+$ and $f_-$ at each step. (a) Read the smallest gap between $f_+$ and $f_-$, and the length where it occurs. (b) Use @eq:cpl-avoided to find the coupling frequency $\Omega_\mathrm{c}$ from the two frequencies at the smallest gap. (c) Find the coupling ratio $\varepsilon = k_\mathrm{c}/k$ of the two pendulums when they have the same length.
+:::
+
+::: figure fig:cpl-exr-avoided {fig=m2-04-exr-avoided width=0.8}
+The two normal frequencies $f_+$ and $f_-$ of two pendulums against the length $L_\mathrm{b}$ of pendulum b (@exr:cpl-avoided-data).
+:::
+
+## The lab
+
+::: exercise exr:cpl-lab-design {level=3 kind=context}
+In the lab of @sec:cpl-coupled-pendulums, with $L = \qty{0.50}{m}$ and $D = \qty{1.20}{m}$, you want a beat period of \qty{60}{s}. Take the sag as $h = \qty{7.0}{cm}$ for all positions of the knots. (a) Which distance $d$ between the threads gives this beat period? (b) Give two reasons why a beat period of five minutes is a poor choice for this lab.
 :::

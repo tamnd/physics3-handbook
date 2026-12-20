@@ -47,7 +47,7 @@ Two equal pendulums of length $L = \qty{1.00}{m}$ are joined by a spring with $\
 $\omega_1 = \sqrt{\const{g}/L} = \qty{3.132}{rad/s}$, and $\omega_2 = \omega_1\sqrt{1 + 2\varepsilon} = \qty{3.163}{rad/s}$. @eq:cpl-beat-period gives $T_\mathrm{b} = 2\pi/(\omega_2 - \omega_1) = \qty{202}{s}$, more than three minutes. The period of one pendulum is $T_0 = 2\pi/\omega_1 = \qty{2.006}{s}$, and @eq:cpl-weak gives $T_0/\varepsilon = \qty{201}{s}$, within \qty{0.5}{\%}. In one beat period each pendulum makes about 100 swings.
 :::
 
-@fig:cpl-beat-vs-coupling plots the beat period against the coupling ratio for three lengths. On axes with logarithmic scales the lines are straight with slope $-1$, as @eq:cpl-weak says. The lab of this chapter measures this line for two bottles on a string.
+@fig:cpl-beat-vs-coupling plots the beat period against the coupling ratio for three lengths. On axes with logarithmic scales the lines are straight with slope $-1$, as @eq:cpl-weak says. The lab of this chapter (@sec:cpl-coupled-pendulums) measures this line for two bottles on a string.
 
 ::: figure fig:cpl-beat-vs-coupling {fig=m2-04-beat-vs-coupling width=1}
 The beat period $T_\mathrm{b}$ of two equal pendulums against the coupling ratio $\varepsilon$, for the lengths \qty{0.5}{m}, \qty{1}{m} and \qty{2}{m}, on logarithmic scales. The point marks @ex:cpl-pendulums.
