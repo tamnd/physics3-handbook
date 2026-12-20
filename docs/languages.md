@@ -65,6 +65,7 @@ reviewed_by: ""
 - **A mathematical term** (vector, derivative, eigenvalue) has its entry in the concept registry of Math 3.0. Use that term.
 - **Fix the terms of a volume before its Vietnamese text starts,** in one pull request that the reviewer of the language approves.
 - **Translators use the glossary** and do not choose their own terms.
+- **The names of the quantities.** The table of the quantities in the back matter (`::: quantities`, [content-format.md](content-format.md) section 6) takes the Vietnamese name of a quantity from `i18n/vi/quantities.yaml`, a map from the English name in `quantities.yaml` to the Vietnamese name, else from the glossary. A name in neither stays in English in italics.
 
 ## 5. What is shared and what is translated
 
