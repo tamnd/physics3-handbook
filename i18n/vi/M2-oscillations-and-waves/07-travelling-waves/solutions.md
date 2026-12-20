@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/M2-oscillations-and-waves/07-travelling-waves/solutions.md
-source_hash: "af2f278e"
+source_hash: "df88175e"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:trw-matching
-1. $4(\num{1.48e6})(\num{3.96e7})/(\num{1.48e6} + \num{3.96e7})^2 = 0{,}139$.
+1. $4(1{,}48 \times 10^{6})(3{,}96 \times 10^{7})/(1{,}48 \times 10^{6} + 3{,}96 \times 10^{7})^2 = 0{,}139$.
 2. $\sqrt{(\qty{0.20}{kg/s})(\qty{0.80}{kg/s})} = \qty{0.40}{kg/s}$.
 3. Bước sóng trong lớp bây giờ là \qty{33.3}{mm}, nên lớp dày nửa bước sóng. Nó phản xạ 0,8, như khi không có lớp.
 4. Các tiếng vọng của một thay đổi từ từ triệt tiêu nhau với mọi bước sóng ngắn hơn sự thay đổi. Một lớp một phần tư bước sóng cần một lượt đi qua và quay lại mất nửa chu kì, điều này chỉ đúng với một tần số.
@@ -108,7 +108,7 @@ Hạt chuyển động cùng sợi dây tại vị trí của nó, với vận t
 :::
 
 ::: solution exr:trw-probe
-(a) $4(\num{3.4e7})(\num{1.63e6})/(\num{3.4e7} + \num{1.63e6})^2 = 0{,}175$. (b) $\sqrt{(\num{3.4e7})(\num{1.63e6})}\ \mathrm{kg/(m^2\,s)} = \qty{7.44e6}{kg/(m^2 s)}$. (c) $\lambda = (\qty{2500}{m/s})/(\qty{5.0e6}{Hz}) = \qty{0.50}{mm}$, và lớp dày $\lambda/4 = \qty{0.125}{mm}$. (d) $((\num{3.4e7})(\num{1.63e6})^2)^{1/3}\ \mathrm{kg/(m^2\,s)} = \qty{4.49e6}{kg/(m^2 s)}$. Một lớp một phần tư bước sóng chỉ triệt tiêu tiếng vọng ở một tần số. Một xung ngắn là tổng của các sóng điều hoà trên một dải tần số (Chương 9). Vì vậy đầu dò cần một lớp cho cả dải đi qua tốt, dù nó không triệt tiêu tiếng vọng hoàn toàn ở một tần số nào.
+(a) $4(3{,}4 \times 10^{7})(1{,}63 \times 10^{6})/(3{,}4 \times 10^{7} + 1{,}63 \times 10^{6})^2 = 0{,}175$. (b) $\sqrt{(3{,}4 \times 10^{7})(1{,}63 \times 10^{6})}\ \mathrm{kg/(m^2\,s)} = \qty{7.44e6}{kg/(m^2 s)}$. (c) $\lambda = (\qty{2500}{m/s})/(\qty{5.0e6}{Hz}) = \qty{0.50}{mm}$, và lớp dày $\lambda/4 = \qty{0.125}{mm}$. (d) $((3{,}4 \times 10^{7})(1{,}63 \times 10^{6})^2)^{1/3}\ \mathrm{kg/(m^2\,s)} = \qty{4.49e6}{kg/(m^2 s)}$. Một lớp một phần tư bước sóng chỉ triệt tiêu tiếng vọng ở một tần số. Một xung ngắn là tổng của các sóng điều hoà trên một dải tần số (Chương 9). Vì vậy đầu dò cần một lớp cho cả dải đi qua tốt, dù nó không triệt tiêu tiếng vọng hoàn toàn ở một tần số nào.
 :::
 
 ::: answer exr:trw-local-energy
@@ -124,11 +124,11 @@ Lấy đạo hàm $u$ theo quy tắc đạo hàm hàm hợp, và dùng $\partial
 :::
 
 ::: answer exr:trw-underwater
-(a) \num{1.11e-3}. (b) Yếu hơn khoảng 30 đêxiben.
+(a) $1{,}11 \times 10^{-3}$. (b) Yếu hơn khoảng 30 đêxiben.
 :::
 
 ::: solution exr:trw-underwater
-(a) $4(412)(\num{1.48e6})/(\num{1.48e6} + 412)^2 = \num{1.11e-3}$. (b) $10\log_{10}(\num{1.11e-3}) = -29{,}5$, nên âm thanh trong nước yếu hơn khoảng 30 đêxiben. Phần công suất còn lại phản xạ trở lại không khí, và gần như toàn bộ âm thanh ở lại phía trên mặt nước.
+(a) $4(412)(1{,}48 \times 10^{6})/(1{,}48 \times 10^{6} + 412)^2 = 1{,}11 \times 10^{-3}$. (b) $10\log_{10}(1{,}11 \times 10^{-3}) = -29{,}5$, nên âm thanh trong nước yếu hơn khoảng 30 đêxiben. Phần công suất còn lại phản xạ trở lại không khí, và gần như toàn bộ âm thanh ở lại phía trên mặt nước.
 :::
 
 ::: answer exr:trw-power-history
