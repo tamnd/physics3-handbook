@@ -6,7 +6,11 @@ The equations of Maxwell contain two constants. $\varepsilon_0$ comes from the f
 
 ## Two ways to measure one charge
 
-In the 1850s a charge could be measured in two ways. The first way uses the force between charges at rest, as in Chapter 1: the electrostatic unit of charge is the charge that repels an equal charge \qty{1}{mm} away with the unit of force. The second way uses the magnetic effect of a moving charge. The magnetic unit of current is fixed by the force that the current makes, and a current of one magnetic unit that flows for \qty{1}{s} carries one magnetic unit of charge. Weber and Kohlrausch asked how many [electrostatic units]{.idx key="electrostatic unit"} there are in one magnetic unit of charge.
+In the 1850s a charge could be measured in two ways. The first way uses the force between charges at rest, as in Chapter 1: the electrostatic unit of charge is the charge that repels an equal charge \qty{1}{mm} away with the unit of force. The second way uses the magnetic effect of a moving charge. The magnetic unit of current is fixed by the force that the current makes, and a current of one magnetic unit that flows for \qty{1}{s} carries one magnetic unit of charge. @fig:mxw-two-units shows the two ways. Weber and Kohlrausch asked how many [electrostatic units]{.idx key="electrostatic unit"} there are in one magnetic unit of charge.
+
+::: figure fig:mxw-two-units {fig=e1-12-two-units width=1}
+One charge, two units. (a) At rest: two equal charges at the distance $r$ repel, and the force fixes the electrostatic unit. (b) In motion: two wires with equal currents attract, the force fixes the magnetic unit of current, and the charge that flows in the time $t$ is $q_\mathrm{m} = I_\mathrm{m}t$.
+:::
 
 ::: derivation der:mxw-units-ratio (The ratio of the two units is a speed)
 In SI, two charges $q$ at the distance $r$ repel with $F = q^2/(4\pi\varepsilon_0 r^2)$. The electrostatic system wrote the same force as $F = q_\mathrm{s}^2/r^2$, with no constant. So the number that measures the charge in that system is
@@ -67,7 +71,11 @@ In 1861 Maxwell found that waves in his model of the field would move at the spe
 | Light, Foucault, 1862 | 298 000 000 |
 | Ratio of the units, Weber and Kohlrausch, 1856 | 310 740 000 |
 
-He wrote of the electric measurement: "The only use made of light in the experiment was to see the instruments". The two kinds of measurement agreed as well as the measurements of light agreed with each other. Maxwell drew the conclusion: "light is an electromagnetic disturbance propagated through the field according to electromagnetic laws." Chapter 13 makes this precise.
+He wrote of the electric measurement: "The only use made of light in the experiment was to see the instruments". The two kinds of measurement agreed as well as the measurements of light agreed with each other (@fig:mxw-maxwell-1865). Maxwell drew the conclusion: "light is an electromagnetic disturbance propagated through the field according to electromagnetic laws." Chapter 13 makes this precise.
+
+::: figure fig:mxw-maxwell-1865 {fig=e1-12-maxwell-1865 width=0.8}
+The table of Maxwell's paper of 1865 as a graph. The three measurements of light spread over about 6 percent, and the ratio of the units of Weber and Kohlrausch lies among them. The table gives no uncertainties; the bar on the ratio is the standard error of the five runs (@fig:mxw-wk-runs). The dashed line is today's exact value of $c$.
+:::
 
 After Maxwell both kinds of measurement went on, and @fig:mxw-c-history follows them. Light was timed over a known path with a toothed wheel and then with turning mirrors [@fizeau1849; @foucault1862; @michelson1880; @michelson1935]. The ratio of the units was measured with capacitors whose capacitance could be computed from their shape [@rosa1907]. After 1945 microwave methods took over [@essen1950; @froome1958], and in 1972 the frequency and the wavelength of one laser were measured separately, which gave $c$ to four parts in a billion [@evenson1972]. The best value was then limited by the metre itself. So in 1983 the [metre]{.idx key="metre!definition of"} was defined from the second and the speed of light, and $c = \qty{299792458}{m/s}$ became exact [@cgpm1983].
 

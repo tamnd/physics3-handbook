@@ -1,0 +1,7 @@
+# The labels of figs/E1/e1-12-gauss-surface.py in Vietnamese.
+'(a)~charge inside: flux out': '(a)~điện tích ở trong: thông lượng ra'
+in: vào
+out: ra
+'(b)~charge outside: zero flux': '(b)~điện tích ở ngoài: thông lượng bằng không'
+? 'Two panels. (a) A positive charge sits inside a closed surface of an irregular, rounded shape, drawn dashed. Straight field lines of E leave the charge in all directions, and each one crosses the surface once, outward. Short arrows on the surface mark its outward normals dA. (b) The same charge sits to the left of a smaller closed surface. Some of its field lines pass through the surface: each one enters on the left side and leaves on the right side.'
+: 'Hai hình. (a) Một điện tích dương nằm trong một mặt kín có hình dạng tròn trịa nhưng không đều, vẽ bằng nét đứt. Các đường sức thẳng của E rời điện tích theo mọi hướng, và mỗi đường cắt mặt một lần, theo hướng ra ngoài. Các mũi tên ngắn trên mặt đánh dấu các pháp tuyến hướng ra ngoài dA của nó. (b) Cùng điện tích đó nằm bên trái một mặt kín nhỏ hơn. Một số đường sức của nó đi qua mặt: mỗi đường đi vào ở phía trái và đi ra ở phía phải.'

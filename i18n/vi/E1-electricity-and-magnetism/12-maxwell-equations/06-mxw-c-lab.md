@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: tốc độ ánh sáng trên bàn học"
 source: content/E1-electricity-and-magnetism/12-maxwell-equations/06-mxw-c-lab.md
-source_hash: "988896cb"
+source_hash: "9c41611a"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Weber và Kohlrausch tìm $1/\sqrt{\mu_0\varepsilon_0}$ từ một điện tích được đo theo hai cách. Bạn có thể tìm nó từ hai bài thực hành của tập này. Tụ điện lá nhôm của Chương 5 cho $\varepsilon_0$ từ một điện dung, và các cuộn dây của Chương 8 cho $\mu_0$ từ một từ trường hoặc một lực. Không bài nào dùng ánh sáng, và không bài nào đo một tốc độ.
 
 ::: lab lab:mxw-speed-of-light (Tốc độ ánh sáng từ hai bài thực hành trên bàn) {kind=home kit=maker}
-*Dụng cụ.* Kết quả $\varepsilon_0$ của bạn từ tụ điện lá nhôm (@lab:cap-epsilon0), kèm độ bất định của nó. Kết quả $\mu_0$ của bạn từ từ trường của một cuộn dây (@lab:bsv-coil-field) hoặc từ cân cuộn dây (@lab:bsv-coil-balance), cũng kèm độ bất định. Một máy tính bỏ túi.
+*Dụng cụ.* Kết quả $\varepsilon_0$ của bạn từ tụ điện lá nhôm (@lab:cap-epsilon0), kèm độ bất định của nó. Kết quả $\mu_0$ của bạn từ từ trường của một cuộn dây (@lab:bsv-coil-field) hoặc từ cân cuộn dây (@lab:bsv-coil-balance), cũng kèm độ bất định. Một máy tính bỏ túi. @fig:mxw-lab-setup nhắc lại hai cách bố trí.
 
 *Các bước.*
 
@@ -24,6 +24,10 @@ Bài thực hành này không dùng dụng cụ riêng nào. Nếu bạn làm l�
 :::
 :::
 
+::: figure fig:mxw-lab-setup {fig=e1-12-lab-setup width=1}
+Hai bài thực hành trên bàn, vẽ dưới dạng sơ đồ và không theo tỉ lệ. (a) Tụ điện lá nhôm của Chương 5: các miếng chêm gồm $N$ tờ giấy tạo khe $d = Nt$, và một đồng hồ đo $C$; hệ số góc của đường khớp cho $\varepsilon_0$. (b) Cuộn dây của Chương 8: một điện thoại trên trục đo từ trường ở khoảng cách $z$, và một ampe kế đo dòng điện; phép khớp cho $\mu_0$.
+:::
+
 ## Sự lan truyền của độ bất định
 
 Kết quả phụ thuộc vào hai đại lượng đầu vào qua các lũy thừa, $c_\text{lab} = \varepsilon_0^{-1/2}\mu_0^{-1/2}$. Với một tích các lũy thừa, độ bất định tương đối của kết quả suy ra từ độ bất định tương đối của các đầu vào. Ta dùng [phương pháp delta]{.idx} của thống kê (math3:P2, Chương 2).
@@ -32,6 +36,12 @@ Kết quả phụ thuộc vào hai đại lượng đầu vào qua các lũy th�
 Lấy logarit: $\ln c_\text{lab} = -\tfrac12\ln\varepsilon_0 - \tfrac12\ln\mu_0$. Một thay đổi nhỏ $\delta\varepsilon_0$ làm $\ln\varepsilon_0$ thay đổi $\delta\varepsilon_0/\varepsilon_0$, nên nó làm $\ln c_\text{lab}$, tức là thay đổi tương đối của $c_\text{lab}$, thay đổi $-\tfrac12 u_\varepsilon$. Tương tự, $\delta\mu_0$ làm nó thay đổi $-\tfrac12 u_\mu$. Hai bài thực hành tách biệt nhau, nên sai số của chúng độc lập, và các sai số độc lập cộng theo bình phương:
 $$ \frac{\delta c_\text{lab}}{c_\text{lab}} = \frac12\sqrt{u_\varepsilon^2 + u_\mu^2} . $$ {#eq:mxw-c-uncertainty}
 Căn bậc hai làm mỗi độ bất định tương đối giảm một nửa. Một tốc độ tính từ hai đầu vào, mỗi đầu vào biết đến 4 phần trăm, được biết đến 2,8 phần trăm.
+:::
+
+@fig:mxw-squares vẽ quy tắc này thành một tam giác vuông. Hai cạnh góc vuông là hai nửa, và cạnh huyền là kết quả, nên đầu vào lớn hơn quyết định phần lớn kết quả.
+
+::: figure fig:mxw-squares {fig=e1-12-squares width=1}
+@eq:mxw-c-uncertainty dưới dạng một tam giác vuông, tính bằng phần trăm và vẽ theo cùng một tỉ lệ. (a) Hai đầu vào bằng nhau: mỗi cạnh góc vuông góp phần như nhau. (b) Lá nhôm và cuộn dây của @ex:mxw-c-lab: cạnh góc vuông ngắn góp thêm rất ít, nên cạnh huyền gần bằng cạnh góc vuông dài.
 :::
 
 ## Phân tích

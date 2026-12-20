@@ -111,6 +111,12 @@ $$ B = \frac{\mu_0 I_d}{2\pi R} = \frac{\const[3]{mu_0} \times \qty{0.99e-3}{A}}
 The field of the Earth, about \qty{50}{\mu T}, is 25 000 times larger. The field at the edge does not depend on the gap: it is the field of the current in the wire at the same distance.
 :::
 
+A real circuit does not hold the rate fixed. Charge the capacitor of @ex:mxw-one-nanofarad from a cell of \qty{10}{V} through a resistor of \qty{10}{k\ohm}. The time constant is $\tau = \qty{10}{k\ohm} \times \qty{0.99}{nF} = \qty{9.9}{\mu s}$, and the voltage starts to rise at $\qty{10}{V}/\qty{9.9}{\mu s} = \qty{1.0e6}{V/s}$, the rate of the example. @fig:mxw-rc shows that the displacement current in the gap equals the current in the wire at every moment. Both fall to zero as the capacitor fills, and the magnetic field between the plates falls with them.
+
+::: figure fig:mxw-rc {fig=e1-12-rc width=1}
+The capacitor of @ex:mxw-one-nanofarad, charged from a cell through a resistor. (a) The dashed tangent at the start reaches the voltage of the cell after one time constant $\tau$. (b) Look at the circles: the displacement current $C\,\mathrm{d}V/\mathrm{d}t$ in the gap lies on the curve of the current in the wire at every moment, and both fall together.
+:::
+
 The field is small, so a direct test is hard.
 
 ::: experiment xp:mxw-bartlett-corle (The field inside a charging capacitor)

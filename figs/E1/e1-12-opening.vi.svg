@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="141.1pt" viewBox="0 0 378.1 141.1">
 <!-- figure e1-12-opening from figs/E1/e1-12-opening.py, function opening; fig:mxw-opening -->
-<metadata id="m3-figure">{"name": "e1-12-opening", "source": "figs/E1/e1-12-opening.py", "function": "opening", "labels": ["fig:mxw-opening"], "sha256": "c9d552edeebfc95868ae27b7fc7361d20c44a41bf9e8d0ddf31d78987e831c21", "alt": "A wire comes from the left and ends on the round left plate of a capacitor; a second wire leaves the right plate. An arrow on the wire marks the current I. A loop C goes round the wire. A shaded flat disc S1 fills the loop, and the wire passes through it. A second surface S2 starts on the same loop, runs to the right as a tube round the left plate, and closes with a flat disc in the gap between the plates. No wire passes through S2."}</metadata>
+<metadata id="m3-figure">{"name": "e1-12-opening", "source": "figs/E1/e1-12-opening.py", "function": "opening", "labels": ["fig:mxw-opening"], "sha256": "3cfcd8f3581014a058e85c8c52fc5f7e4d1fb47afa059e2b7d6cd1dd855283f3", "alt": "A wire comes from the left and ends on the round left plate of a capacitor; a second wire leaves the right plate. An arrow on the wire marks the current I. A loop C goes round the wire. A shaded flat disc S1 fills the loop, and the wire passes through it. A second surface S2 starts on the same loop, runs to the right as a tube round the left plate, and closes with a flat disc in the gap between the plates. No wire passes through S2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

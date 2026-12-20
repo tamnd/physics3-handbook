@@ -1,7 +1,7 @@
 ---
 title: Bốn phương trình
 source: content/E1-electricity-and-magnetism/12-maxwell-equations/02-mxw-equations.md
-source_hash: "db683445"
+source_hash: "05ff7cb8"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -30,7 +30,27 @@ $$ \oint_C \mathbf{B}\cdot\mathrm{d}\boldsymbol{\ell} = \mu_0 I_\text{enc} + \mu
 Bốn phương trình dưới dạng hình vẽ. (a) Định luật Gauss: các đường sức của $\mathbf{E}$ đi ra khỏi một mặt kín bao quanh một điện tích dương. (b) Không có từ tích: các đường sức của $\mathbf{B}$ của một thanh nam châm khép kín, và số đường đi vào một mặt kín bằng số đường đi ra. (c) Định luật Faraday: một từ trường tăng dần tạo ra một điện trường đi vòng quanh nó, theo chiều của dấu trừ. (d) Định luật Ampère-Maxwell: một dòng điện, hoặc một điện trường tăng dần, tạo ra một từ trường đi vòng quanh nó. Trên trang web, mỗi hình là một thẻ có phương trình của nó và thí nghiệm kiểm chứng nó.
 :::
 
+Với hai định luật về mặt kín, chỉ những gì ở bên trong mới đáng kể. Trong @fig:mxw-gauss-surface (a), mỗi đường sức của $\mathbf{E}$ từ điện tích cắt mặt một lần, theo hướng ra ngoài. Trong (b), điện tích ở bên ngoài: mỗi đường đi vào mặt cũng đi ra khỏi nó, và thông lượng bằng không. Các đường sức của $\mathbf{B}$ không có đầu mút, nên mọi đường sức của $\mathbf{B}$ đều thuộc loại thứ hai, dù mặt ở đâu (@fig:mxw-no-monopole).
+
+::: figure fig:mxw-gauss-surface {fig=e1-12-gauss-surface width=1}
+Định luật Gauss trên một mặt kín $S$ có hình dạng bất kì, với các pháp tuyến hướng ra ngoài $\mathrm{d}\mathbf{A}$. (a) Điện tích ở bên trong: mọi đường sức của $\mathbf{E}$ đi ra qua $S$, và thông lượng bằng $Q/\varepsilon_0$. (b) Điện tích ở bên ngoài: mỗi đường cắt $S$ đi vào một lần và đi ra một lần, và thông lượng bằng không.
+:::
+
+::: figure fig:mxw-no-monopole {fig=e1-12-no-monopole width=1}
+Không có từ tích. (a) Các đường sức của $\mathbf{B}$ quanh một dây dẫn là những đường tròn khép kín. Mỗi đường tròn đi vào mặt kín $S$ cũng đi ra khỏi nó, nên thông lượng ra khỏi $S$ bằng không. (b) Một từ tích sẽ gửi các đường sức của $\mathbf{B}$ ra ngoài qua mọi mặt kín bao quanh nó. Chưa ai tìm thấy từ tích nào.
+:::
+
 Dấu trừ trong (c) và dấu cộng trong (d) khác nhau. Một $\mathbf{B}$ tăng dần tạo ra một $\mathbf{E}$ đi vòng quanh nó theo chiều bàn tay trái, như định luật Lenz của Chương 10 nói. Một $\mathbf{E}$ tăng dần tạo ra một $\mathbf{B}$ đi vòng quanh nó theo chiều bàn tay phải, giống từ trường của một dòng điện cùng hướng. Chương 13 cho thấy chính sự khác dấu này làm cho các trường lan truyền thành sóng.
+
+@fig:mxw-faraday-loop và @fig:mxw-ampere-loop vẽ hai định luật về vòng trong không gian. Pháp tuyến $\hat{\mathbf{n}}$ của mặt gắn với chiều đi quanh $C$ theo quy tắc bàn tay phải. Mọi mặt có biên $C$ đều cho cùng một thông lượng của $\mathbf{B}$: một mặt phẳng và một cái túi trên $C$ bao kín một vùng, và theo định luật thứ hai, không có thông lượng nào của $\mathbf{B}$ ra khỏi vùng đó. Với định luật Ampère-Maxwell, @eq:mxw-same-sum cho cùng sự tự do đó đối với tổng của dòng điện và dòng điện dịch.
+
+::: figure fig:mxw-faraday-loop {fig=e1-12-faraday-loop width=1}
+Định luật Faraday trên một vòng $C$, nhìn từ hơi cao một chút. Một $\mathbf{B}$ đều hướng lên và tăng dần, và $\mathbf{E}$ đi quanh $C$ ngược chiều của quy tắc bàn tay phải: đó là dấu trừ. (a) Một mặt phẳng trên $C$, với pháp tuyến $\hat{\mathbf{n}}$ của nó. (b) Một cái túi trên cùng vòng $C$: cùng các đường sức của $\mathbf{B}$ cắt qua nó, nên thông lượng như nhau.
+:::
+
+::: figure fig:mxw-ampere-loop {fig=e1-12-ampere-loop width=1}
+Định luật Ampère-Maxwell trên một vòng $C$ với một mặt phẳng. (a) Một dòng điện $I$ đi lên qua mặt, và $\mathbf{B}$ đi quanh $C$ theo quy tắc bàn tay phải. (b) Không có dòng điện, nhưng một $\mathbf{E}$ tăng dần hướng lên qua mặt, và $\mathbf{B}$ đi quanh $C$ theo cùng chiều: đó là dấu cộng của định luật.
+:::
 
 Các trường tác dụng lên điện tích qua lực Lorentz (@law:mag-lorentz). Một điện tích $q$ có vận tốc $\mathbf{v}$ chịu lực
 $$ \mathbf{F} = q(\mathbf{E} + \mathbf{v}\times\mathbf{B}) . $$ {#eq:mxw-lorentz}

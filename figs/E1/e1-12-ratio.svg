@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.81pt" height="172.64pt" viewBox="0 0 300.81 172.64">
 <!-- figure e1-12-ratio from figs/E1/e1-12-ratio.py, function ratio; fig:mxw-ratio -->
-<metadata id="m3-figure">{"name": "e1-12-ratio", "source": "figs/E1/e1-12-ratio.py", "function": "ratio", "labels": ["fig:mxw-ratio"], "sha256": "39a8311663a5a4a57b6603f5e08957b154c0d7e35b3eac6e37b10bcf6a28ffaf", "alt": "A graph on logarithmic scales of the ratio of the displacement current to the current of charges, against the frequency from 1 hertz to 10 to the 12 hertz. Three straight parallel lines rise by one decade per decade. Window glass is above the line of ratio 1 at every frequency. Sea water crosses it near 1 gigahertz and is dashed above 10 gigahertz. Copper stays far below it, near 10 to the minus 6 even at 10 to the 12 hertz."}</metadata>
+<metadata id="m3-figure">{"name": "e1-12-ratio", "source": "figs/E1/e1-12-ratio.py", "function": "ratio", "labels": ["fig:mxw-ratio"], "sha256": "4d70ddfdeacec7f8bb32469ab3cb36d1ba9e2e444846edb9f09a856c6d73c191", "alt": "A graph on logarithmic scales of the ratio of the displacement current to the current of charges, against the frequency from 1 hertz to 10 to the 12 hertz. Three straight parallel lines rise by one decade per decade. Window glass is above the line of ratio 1 at every frequency. Sea water crosses it near 1 gigahertz and is dashed above 10 gigahertz. Copper stays far below it, near 10 to the minus 6 even at 10 to the 12 hertz."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

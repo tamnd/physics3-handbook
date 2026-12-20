@@ -6,7 +6,11 @@ The equations of @sec:mxw-equations hold everywhere, also inside glass, water an
 
 ## Bound charge and the polarization current
 
-Chapter 5 described a dielectric by its polarization $\mathbf{P}$, the dipole moment per volume (@def:cap-polarization). When a field polarizes a slab, the charges in each molecule shift a little, and [bound charge]{.idx} $\sigma_\mathrm{b} = \mathbf{P}\cdot\hat{\mathbf{n}}$ appears on each face (@eq:cap-bound). The same counting works for any closed surface in the material.
+Chapter 5 described a dielectric by its polarization $\mathbf{P}$, the dipole moment per volume (@def:cap-polarization). When a field polarizes a slab, the charges in each molecule shift a little, and [bound charge]{.idx} $\sigma_\mathrm{b} = \mathbf{P}\cdot\hat{\mathbf{n}}$ appears on each face (@eq:cap-bound). The same counting works for any closed surface in the material. Where $\mathbf{P}$ is the same everywhere, the bound charges of neighbouring molecules cancel inside, and charge is left only on the faces. Where $\mathbf{P}$ changes from place to place, they do not cancel, as @fig:mxw-bound-density shows.
+
+::: figure fig:mxw-bound-density {fig=e1-12-bound-density width=1}
+A polarized slab cut into four cells. Each cell has the bound charge $-P$ per area on its left face and $+P$ on its right face, and one sign stands for one unit. (a) For a uniform $\mathbf{P}$ the charges on the inner faces cancel. (b) For a $\mathbf{P}$ that grows to the right, each inner face keeps a negative charge: $\rho_\mathrm{b} = -\nabla\cdot\mathbf{P}$ is negative where $\mathbf{P}$ grows. The total is still zero.
+:::
 
 ::: derivation der:mxw-bound-density (The bound charge density and the polarization current)
 While the polarization builds up from zero to $\mathbf{P}$, the bound charge $\mathbf{P}\cdot\mathrm{d}\mathbf{A}$ crosses each small piece $\mathrm{d}\mathbf{A}$ of a surface, as on the face of the slab in Chapter 5. So the bound charge that leaves a closed surface $S$ is $\oint_S \mathbf{P}\cdot\mathrm{d}\mathbf{A}$. The volume $V$ inside was neutral at the start, so the bound charge left in it is
@@ -24,7 +28,11 @@ $\mathbf{J}_\mathrm{p}$ is the **polarization current**. It is a real flow of ch
 A dielectric between the plates of a capacitor that charges. (a) The molecules are dipoles, and each one stretches a little more while the field grows. (b) The bound charge on the faces of the slab grows, and the moving charges inside carry the polarization current $\partial\mathbf{P}/\partial t$ across every plane in the slab.
 :::
 
-Magnetic matter has [bound currents]{.idx key="bound current"} of its own. Chapter 9 describes a magnetized material by its magnetization $\mathbf{M}$, the magnetic moment per volume, and shows that its atomic current loops act on the field as a current with the density $\nabla\times\mathbf{M}$. The [divergence of a curl]{.idx key="divergence!of a curl"} is zero (@eq:mxw-div-curl), so this current moves no charge into or out of any region.
+Magnetic matter has [bound currents]{.idx key="bound current"} of its own. Chapter 9 describes a magnetized material by its magnetization $\mathbf{M}$, the magnetic moment per volume, and shows that its atomic current loops act on the field as a current with the density $\nabla\times\mathbf{M}$. The [divergence of a curl]{.idx key="divergence!of a curl"} is zero (@eq:mxw-div-curl), so this current moves no charge into or out of any region. @fig:mxw-mag-current shows where this current flows in a rod that is magnetized uniformly: the atomic loops cancel inside, and a current is left on the surface.
+
+::: figure fig:mxw-mag-current {fig=e1-12-mag-current width=1}
+The bound current of a magnetized rod. (a) In a cross-section, with $\mathbf{M}$ out of the page, the atomic currents of neighbouring cells run in opposite directions along each inner side and cancel. Round the edge nothing cancels. (b) The rod seen from the side: the bound current goes round its surface, as the current of a solenoid does. Inside a uniform $\mathbf{M}$ the curl is zero.
+:::
 
 ## Free charges and the fields D and H
 

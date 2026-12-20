@@ -1,0 +1,8 @@
+# The labels of figs/E1/e1-12-rc.py in Vietnamese.
+(a)~the voltage of the capacitor: (a)~hiệu điện thế của tụ điện
+$I\ \text{in the wire}$: $I\ \text{trong dây}$
+$I_d\ \text{in the gap}$: $I_d\ \text{trong khe}$
+$B_\text{edge}(0) = 2.0\ \mathrm{nT}$: $B_\text{mép}(0) = 2{,}0\ \mathrm{nT}$
+(b)~the two currents: (b)~hai dòng điện
+? 'Two graphs against the time in microseconds, from 0 to 40. (a) The voltage of the capacitor rises from 0 towards 10 volts and is near 10 after 40 microseconds. A dashed tangent at the start reaches 10 volts at the time constant, 9.9 microseconds. (b) The current in the wire falls from 1.0 milliampere towards zero, drawn as a curve. Open circles give the displacement current in the gap, computed from the voltage; they lie on the curve at every time. A note gives the magnetic field at the edge of the plates at the start: 2.0 nanotesla.'
+: 'Hai đồ thị theo thời gian tính bằng micrô giây, từ 0 đến 40. (a) Hiệu điện thế của tụ điện tăng từ 0 về phía 10 vôn và gần bằng 10 sau 40 micrô giây. Một tiếp tuyến nét đứt ở lúc bắt đầu đạt 10 vôn tại hằng số thời gian, 9,9 micrô giây. (b) Dòng điện trong dây giảm từ 1,0 miliampe về không, vẽ thành một đường cong. Các vòng tròn rỗng cho dòng điện dịch trong khe, tính từ hiệu điện thế; chúng nằm trên đường cong ở mọi thời điểm. Một ghi chú cho từ trường ở mép hai bản lúc bắt đầu: 2,0 nanôtesla.'

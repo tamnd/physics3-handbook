@@ -5,7 +5,7 @@ title: "Lab: the speed of light from the desk"
 Weber and Kohlrausch found $1/\sqrt{\mu_0\varepsilon_0}$ from one charge measured in two ways. You can find it from two labs of this volume. The foil capacitor of Chapter 5 gave $\varepsilon_0$ from a capacitance, and the coils of Chapter 8 gave $\mu_0$ from a magnetic field or a force. Neither lab used light, and neither measured a speed.
 
 ::: lab lab:mxw-speed-of-light (The speed of light from two desk labs) {kind=home kit=maker}
-*Kit.* Your result for $\varepsilon_0$ from the foil capacitor (@lab:cap-epsilon0) and your result for $\mu_0$ from the field of a coil (@lab:bsv-coil-field) or from the coil balance (@lab:bsv-coil-balance), each with its uncertainty. A calculator.
+*Kit.* Your result for $\varepsilon_0$ from the foil capacitor (@lab:cap-epsilon0) and your result for $\mu_0$ from the field of a coil (@lab:bsv-coil-field) or from the coil balance (@lab:bsv-coil-balance), each with its uncertainty. A calculator. @fig:mxw-lab-setup recalls the two set-ups.
 
 *Steps.*
 
@@ -20,6 +20,10 @@ This lab uses no apparatus of its own. If you repeat the two measurements, follo
 :::
 :::
 
+::: figure fig:mxw-lab-setup {fig=e1-12-lab-setup width=1}
+The two desk labs, drawn as diagrams and not to scale. (a) The foil capacitor of Chapter 5: spacers of $N$ sheets set the gap $d = Nt$, and a meter reads $C$; the slope of the fit gives $\varepsilon_0$. (b) The coil of Chapter 8: a phone on the axis reads the field at the distance $z$, and an ammeter reads the current; the fit gives $\mu_0$.
+:::
+
 ## The propagation of the uncertainty
 
 The result depends on the two inputs through powers, $c_\text{lab} = \varepsilon_0^{-1/2}\mu_0^{-1/2}$. For a product of powers, the relative uncertainty of the result is found from the relative uncertainties of the inputs, by the [delta method]{.idx} of statistics (math3:P2, Chapter 2).
@@ -28,6 +32,12 @@ The result depends on the two inputs through powers, $c_\text{lab} = \varepsilon
 Take the logarithm: $\ln c_\text{lab} = -\tfrac12\ln\varepsilon_0 - \tfrac12\ln\mu_0$. A small change $\delta\varepsilon_0$ changes $\ln\varepsilon_0$ by $\delta\varepsilon_0/\varepsilon_0$, so it changes $\ln c_\text{lab}$, which is the relative change of $c_\text{lab}$, by $-\tfrac12 u_\varepsilon$. In the same way $\delta\mu_0$ changes it by $-\tfrac12 u_\mu$. The two labs are separate, so their errors are independent, and independent errors add in squares:
 $$ \frac{\delta c_\text{lab}}{c_\text{lab}} = \frac12\sqrt{u_\varepsilon^2 + u_\mu^2} . $$ {#eq:mxw-c-uncertainty}
 The square root halves each relative uncertainty. A speed from two inputs that are each known to 4 percent is known to 2.8 percent.
+:::
+
+@fig:mxw-squares draws the rule as a right triangle. The legs are the two halves, and the hypotenuse is the result, so the larger input sets most of it.
+
+::: figure fig:mxw-squares {fig=e1-12-squares width=1}
+@eq:mxw-c-uncertainty as a right triangle, in percent and to one scale. (a) Two equal inputs: each leg counts the same. (b) The foil and the coil of @ex:mxw-c-lab: the short leg adds little, so the hypotenuse is close to the long leg.
 :::
 
 ## The analysis

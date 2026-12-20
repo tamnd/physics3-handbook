@@ -1,0 +1,6 @@
+# The labels of figs/E1/e1-12-steps.py in Vietnamese.
+the start: lúc bắt đầu
+still true: vẫn đúng
+curl: rôta
+? 'A row of three boxes for three times, t0, t1 and t2, along a time axis. The first box, the start, lists the two divergence equations: the divergence of E is rho over epsilon nought, and the divergence of B is zero. Arrows between the boxes are labelled with the two curl equations, which give the rates of change of E and B and carry the fields forward. The later boxes say that the two divergence equations are still true.'
+: 'Một hàng ba hộp cho ba thời điểm t0, t1 và t2, dọc theo một trục thời gian. Hộp đầu tiên, lúc bắt đầu, ghi hai phương trình divergence: divergence của E bằng rho chia epsilon không, và divergence của B bằng không. Các mũi tên giữa các hộp được ghi hai phương trình rôta, cho tốc độ biến thiên của E và B và đưa các trường về phía trước. Các hộp sau nói rằng hai phương trình divergence vẫn đúng.'

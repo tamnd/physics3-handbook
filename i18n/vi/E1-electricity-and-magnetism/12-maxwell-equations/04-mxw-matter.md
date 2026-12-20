@@ -1,7 +1,7 @@
 ---
 title: Các phương trình trong môi trường vật chất
 source: content/E1-electricity-and-magnetism/12-maxwell-equations/04-mxw-matter.md
-source_hash: "4def9aa0"
+source_hash: "f9acc2ef"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -10,7 +10,11 @@ Các phương trình của @sec:mxw-equations đúng ở mọi nơi, cả bên t
 
 ## Điện tích liên kết và dòng điện phân cực
 
-Chương 5 mô tả một điện môi bằng vectơ phân cực $\mathbf{P}$ của nó, tức mômen lưỡng cực trên một đơn vị thể tích (@def:cap-polarization). Khi một điện trường làm phân cực một tấm điện môi, các điện tích trong mỗi phân tử dịch đi một chút, và điện tích liên kết $\sigma_\mathrm{b} = \mathbf{P}\cdot\hat{\mathbf{n}}$ xuất hiện trên mỗi mặt (@eq:cap-bound). Cách đếm này cũng dùng được cho mọi mặt kín trong chất.
+Chương 5 mô tả một điện môi bằng vectơ phân cực $\mathbf{P}$ của nó, tức mômen lưỡng cực trên một đơn vị thể tích (@def:cap-polarization). Khi một điện trường làm phân cực một tấm điện môi, các điện tích trong mỗi phân tử dịch đi một chút, và điện tích liên kết $\sigma_\mathrm{b} = \mathbf{P}\cdot\hat{\mathbf{n}}$ xuất hiện trên mỗi mặt (@eq:cap-bound). Cách đếm này cũng dùng được cho mọi mặt kín trong chất. Ở nơi $\mathbf{P}$ như nhau khắp nơi, các điện tích liên kết của các phân tử cạnh nhau triệt tiêu nhau ở bên trong, và điện tích chỉ còn lại trên các mặt. Ở nơi $\mathbf{P}$ thay đổi từ chỗ này sang chỗ khác, chúng không triệt tiêu nhau, như @fig:mxw-bound-density cho thấy.
+
+::: figure fig:mxw-bound-density {fig=e1-12-bound-density width=1}
+Một tấm bị phân cực được chia thành bốn ô. Mỗi ô có điện tích liên kết $-P$ trên một đơn vị diện tích ở mặt trái và $+P$ ở mặt phải, và mỗi dấu ứng với một đơn vị. (a) Với $\mathbf{P}$ đều, các điện tích trên các mặt bên trong triệt tiêu nhau. (b) Với $\mathbf{P}$ tăng dần sang phải, mỗi mặt bên trong giữ một điện tích âm: $\rho_\mathrm{b} = -\nabla\cdot\mathbf{P}$ âm ở nơi $\mathbf{P}$ tăng. Tổng vẫn bằng không.
+:::
 
 ::: derivation der:mxw-bound-density (Mật độ điện tích liên kết và dòng điện phân cực)
 Trong lúc vectơ phân cực tăng từ không đến $\mathbf{P}$, điện tích liên kết $\mathbf{P}\cdot\mathrm{d}\mathbf{A}$ đi qua mỗi mảnh nhỏ $\mathrm{d}\mathbf{A}$ của một mặt, như trên mặt của tấm điện môi ở Chương 5. Vậy điện tích liên kết đi ra khỏi một mặt kín $S$ là $\oint_S \mathbf{P}\cdot\mathrm{d}\mathbf{A}$. Lúc đầu thể tích $V$ bên trong trung hoà, nên điện tích liên kết còn lại trong nó là
@@ -28,7 +32,11 @@ $\mathbf{J}_\mathrm{p}$ là **dòng điện phân cực**. Nó là một dòng �
 Một điện môi giữa hai bản của một tụ điện đang tích điện. (a) Các phân tử là các lưỡng cực, và mỗi phân tử giãn thêm một chút trong lúc điện trường tăng. (b) Điện tích liên kết trên các mặt của tấm điện môi tăng lên, và các điện tích chuyển động bên trong mang dòng điện phân cực $\partial\mathbf{P}/\partial t$ qua mọi mặt phẳng trong tấm.
 :::
 
-Chất từ có các [dòng điện liên kết]{.idx} của riêng nó. Chương 9 mô tả một chất bị từ hoá bằng vectơ từ hoá $\mathbf{M}$ của nó, tức mômen từ trên một đơn vị thể tích. Chương đó cũng chỉ ra rằng các vòng dòng điện nguyên tử của nó tác dụng lên từ trường như một dòng điện với mật độ $\nabla\times\mathbf{M}$. [Divergence của một rôta]{.idx key="divergence!của một rôta"} bằng không (@eq:mxw-div-curl), nên dòng điện này không đưa điện tích vào hay ra khỏi vùng nào.
+Chất từ có các [dòng điện liên kết]{.idx} của riêng nó. Chương 9 mô tả một chất bị từ hoá bằng vectơ từ hoá $\mathbf{M}$ của nó, tức mômen từ trên một đơn vị thể tích. Chương đó cũng chỉ ra rằng các vòng dòng điện nguyên tử của nó tác dụng lên từ trường như một dòng điện với mật độ $\nabla\times\mathbf{M}$. [Divergence của một rôta]{.idx key="divergence!của một rôta"} bằng không (@eq:mxw-div-curl), nên dòng điện này không đưa điện tích vào hay ra khỏi vùng nào. @fig:mxw-mag-current cho thấy dòng điện này chạy ở đâu trong một thanh bị từ hoá đều: các vòng nguyên tử triệt tiêu nhau ở bên trong, và một dòng điện còn lại trên bề mặt.
+
+::: figure fig:mxw-mag-current {fig=e1-12-mag-current width=1}
+Dòng điện liên kết của một thanh bị từ hoá. (a) Trong một mặt cắt ngang, với $\mathbf{M}$ hướng ra khỏi trang, các dòng điện nguyên tử của những ô cạnh nhau chạy ngược chiều nhau dọc theo mỗi cạnh bên trong và triệt tiêu nhau. Quanh mép thì không có gì triệt tiêu. (b) Thanh nhìn từ bên cạnh: dòng điện liên kết chạy quanh bề mặt của nó, như dòng điện của một ống dây. Bên trong một $\mathbf{M}$ đều, rôta bằng không.
+:::
 
 ## Điện tích tự do và các trường D và H
 
