@@ -1,0 +1,6 @@
+# trajectory -v0 20 -angle 45 -cd 0.5 -rho 1.2 -g 9.81 -dt 0.001 -vt-mid 16 -cda 0.0135 -filter-mass 0.001 -filter-rho 1.204 -height 2
+vt,range_rk4_m,range_exact_m,range_first_order_m
+100,34.182717,34.182718,33.086165
+40,27.240737,27.240738,21.553332
+20,20.019831,20.019831,2.331945
+10,12.696409,12.696410,-36.110829

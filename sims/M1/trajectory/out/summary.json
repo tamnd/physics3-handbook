@@ -1,0 +1,140 @@
+{
+  "g": 9.81,
+  "drag_coefficient": 0.5,
+  "air_density": 1.2,
+  "step_s": 0.001,
+  "launch_speed": 20,
+  "launch_angle_deg": 45,
+  "vacuum_range_m": 40.77471967380224,
+  "vacuum_time_s": 2.8832080782326095,
+  "vacuum_path_error_m": 9.823253321883385e-13,
+  "vacuum_range_error_m": 8.080901636731141e-7,
+  "half_step_range_change_m": 1.999687189169208e-7,
+  "balls": [
+    {
+      "name": "golf",
+      "mass_kg": 0.04593,
+      "diameter_m": 0.04267,
+      "terminal_speed": 32.40817053609151,
+      "range_m": 31.786685943297606,
+      "time_of_flight_s": 2.685223800879831,
+      "range_lost": 0.2204315272406261,
+      "rise_s": 1.303877918458918,
+      "fall_s": 1.381345882420913,
+      "top_x_m": 16.72271869223251,
+      "top_y_m": 8.859383681343594,
+      "top_fraction_of_range": 0.5260919216952401,
+      "landing_angle_deg": 51.2394864532337,
+      "landing_speed": 15.913506566233373,
+      "best_angle_deg": 43.083512967894784
+    },
+    {
+      "name": "table tennis",
+      "mass_kg": 0.0027,
+      "diameter_m": 0.04,
+      "terminal_speed": 8.382061180158328,
+      "range_m": 9.592568018028192,
+      "time_of_flight_s": 1.7522317738270539,
+      "range_lost": 0.7647422693578585,
+      "rise_s": 0.7472858002400371,
+      "fall_s": 1.0049459735870168,
+      "top_x_m": 5.923177814293806,
+      "top_y_m": 3.877828078077646,
+      "top_fraction_of_range": 0.6174757169468942,
+      "landing_angle_deg": 70.61398370733666,
+      "landing_speed": 7.010311566842305,
+      "best_angle_deg": 34.81399192672984
+    }
+  ],
+  "middle_terminal_speed": 16,
+  "middle_range_m": 19.928762704484186,
+  "middle_top_fraction": 0.5673817474339974,
+  "linear_terminal_speeds": [
+    100,
+    40,
+    20,
+    10
+  ],
+  "linear_range_rk4_m": [
+    34.18271723005082,
+    27.240737046538925,
+    20.019830634155642,
+    12.696409222047766
+  ],
+  "linear_range_exact_m": [
+    34.182717564476505,
+    27.24073761232396,
+    20.0198311627917,
+    12.696409503691013
+  ],
+  "linear_range_first_order_m": [
+    33.08616479851528,
+    21.553332485584846,
+    2.3319452973674517,
+    -36.11082907906734
+  ],
+  "linear_largest_error_m": 3.2962631506099255e-12,
+  "best_angle_slope_deg": 13.504744742356591,
+  "filter_cd_area_m2": 0.0135,
+  "filter_mass_kg": 0.001,
+  "filter_air_density": 1.204,
+  "drop_height_m": 2,
+  "filters": [
+    {
+      "filters": 1,
+      "mass_kg": 0.001,
+      "terminal_speed": 1.098675332460529,
+      "fall_time_s": 1.8980033193619787,
+      "fall_time_exact_s": 1.89800331935364,
+      "speed_after_1m_over_vt": 0.9999999563536929,
+      "landing_speed": 1.098675332460523,
+      "landing_speed_exact": 1.0986753324605247,
+      "fall_time_vacuum_s": 0.638550856814101
+    },
+    {
+      "filters": 2,
+      "mass_kg": 0.002,
+      "terminal_speed": 1.5537615558104492,
+      "fall_time_s": 1.396983238722201,
+      "fall_time_exact_s": 1.3969832387192644,
+      "speed_after_1m_over_vt": 0.9998522624706654,
+      "landing_speed": 1.5537614879944053,
+      "landing_speed_exact": 1.553761487994495,
+      "fall_time_vacuum_s": 0.638550856814101
+    },
+    {
+      "filters": 3,
+      "mass_kg": 0.003,
+      "terminal_speed": 1.9029614968442639,
+      "fall_time_s": 1.1854504000276604,
+      "fall_time_exact_s": 1.1854504000386081,
+      "speed_after_1m_over_vt": 0.9977795298555056,
+      "landing_speed": 1.902942773093628,
+      "landing_speed_exact": 1.9029427733399042,
+      "fall_time_vacuum_s": 0.638550856814101
+    },
+    {
+      "filters": 4,
+      "mass_kg": 0.004,
+      "terminal_speed": 2.197350664921058,
+      "fall_time_s": 1.0654291051834333,
+      "fall_time_exact_s": 1.0654291053439136,
+      "speed_after_1m_over_vt": 0.9913683709522239,
+      "landing_speed": 2.197026030594034,
+      "landing_speed_exact": 2.1970260337627407,
+      "fall_time_vacuum_s": 0.638550856814101
+    },
+    {
+      "filters": 5,
+      "mass_kg": 0.005,
+      "terminal_speed": 2.4567127285839243,
+      "fall_time_s": 0.9875864229894172,
+      "fall_time_exact_s": 0.9875864237164076,
+      "speed_after_1m_over_vt": 0.980437044960106,
+      "landing_speed": 2.4548682152425676,
+      "landing_speed_exact": 2.4548682295102386,
+      "fall_time_vacuum_s": 0.638550856814101
+    }
+  ],
+  "fall_largest_error_m_s": 1.0305667430543508e-10
+}
