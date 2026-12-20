@@ -1,16 +1,22 @@
 ---
 title: Bạn đã sẵn sàng chưa?
 source: content/M2-oscillations-and-waves/00-front/02-m2-are-you-ready.md
-source_hash: "8fe23152"
+source_hash: "f004444e"
 translator: agent
 reviewed_by: ""
 ---
 
-Bài kiểm tra này kiểm tra các kỹ năng mà cuốn sách dùng từ M1 Cơ học và từ Math 3.0. Bài có 15 câu hỏi. Hãy làm chúng với một cây bút chì, một máy tính bỏ túi và không có trợ giúp nào khác. Phần lớn mọi người cần khoảng 45 phút. Đáp án ở cuối sách, trong @sec:m2-answers, và mỗi đáp án nêu chương của M1 hoặc của Math 3.0 dạy kỹ năng đó.
+Bài kiểm tra này kiểm tra các kỹ năng mà cuốn sách dùng từ M1 Cơ học và từ Math 3.0. Bài có 15 câu hỏi. Hãy làm chúng với một cây bút chì, một máy tính bỏ túi và không có trợ giúp nào khác. Phần lớn mọi người cần khoảng 45 phút. Đáp án ở cuối sách, trong @sec:m2-answers, và mỗi đáp án nêu mục của M1 hoặc chương của Math 3.0 dạy kỹ năng đó.
 
-Nếu bạn làm đúng từ 12 câu trở lên, hãy bắt đầu với Chương 1. Nếu bạn làm sai một câu, hãy đọc chương mà đáp án của câu đó nêu, trước khi bạn đến chương của cuốn sách này cần nó. Các Câu 1 đến 5, 9 và 15 cần từ Chương 1 trở đi. Các Câu 6, 7 và 8 cần cho các Chương 2 và 3. Các Câu 10 và 11 cần cho Chương 4, Câu 12 cho Chương 5, Câu 13 cho Chương 6, và Câu 14 cho các Chương 8 và 9.
+Nếu bạn làm đúng từ 12 câu trở lên, hãy bắt đầu với Chương 1. Nếu bạn làm sai một câu, hãy đọc mục hoặc chương mà đáp án của câu đó nêu, trước khi bạn đến chương của cuốn sách này cần nó. Các Câu 1 đến 5, 9 và 15 cần từ Chương 1 trở đi. Các Câu 6, 7 và 8 cần cho các Chương 2 và 3. Các Câu 10 và 11 cần cho Chương 4, Câu 12 cho Chương 5, Câu 13 cho Chương 6, và Câu 14 cho các Chương 8 và 9.
 
 ## Lò xo và con lắc
+
+@fig:m2-ready-setups cho thấy các bố trí của Câu 1, 3 và 4.
+
+::: figure fig:m2-ready-setups {fig=m2-front-ready-setups width=1 alt="Three drawings. In the first, a block of 0.50 kilograms hangs at rest from a spring with spring constant 40 newtons per metre under a ceiling; a double arrow marks the stretch delta x. In the second, a small ball hangs on a string of length 0.80 metres from a ceiling and swings through a small angle theta. In the third, a spring of 200 newtons per metre fixed to a wall is pressed in by 0.10 metres, and a ball of 0.050 kilograms rests against its free end on a level floor."}
+Bố trí của ba câu hỏi, không theo tỉ lệ. (a) Một vật nặng đứng yên trên một lò xo, Câu 1. (b) Một con lắc đơn, Câu 3. (c) Một lò xo bị nén và một quả bóng, Câu 4.
+:::
 
 1. Một vật nặng $\qty{0.50}{kg}$ treo đứng yên dưới một lò xo có độ cứng $\qty{40}{N/m}$. Vật làm lò xo dãn ra bao nhiêu? Dùng $g = \qty{9.81}{m/s^2}$.
 2. Một vật nặng $\qty{0.20}{kg}$ gắn vào một lò xo có độ cứng $\qty{80}{N/m}$ dao động trên một mặt nằm ngang không ma sát. Kiểm tra rằng $x(t) = A\cos(\omega t)$ là nghiệm của $m\ddot{x} = -kx$, và tìm $\omega$ và chu kì.
@@ -19,7 +25,11 @@ Nếu bạn làm đúng từ 12 câu trở lên, hãy bắt đầu với Chươn
 ## Năng lượng
 
 4. Một lò xo có độ cứng $\qty{200}{N/m}$ bị nén $\qty{0.10}{m}$ rồi đẩy một quả bóng khối lượng $\qty{0.050}{kg}$ dọc theo một mặt nằm ngang không ma sát. Tìm tốc độ của quả bóng khi nó rời lò xo.
-5. Một hạt cườm khối lượng $\qty{0.10}{kg}$ chuyển động trên trục $x$ với thế năng $U(x) = U_0\left(1 - \cos(x/a)\right)$, trong đó $U_0 = \qty{2.0}{J}$ và $a = \qty{0.50}{m}$. Tìm vị trí cân bằng tại $x = 0$, đạo hàm cấp hai $U''(0)$, và chu kì của các dao động nhỏ quanh $x = 0$.
+5. Một hạt cườm khối lượng $\qty{0.10}{kg}$ chuyển động trên trục $x$ với thế năng $U(x) = U_0\left(1 - \cos(x/a)\right)$ của @fig:m2-ready-potential, trong đó $U_0 = \qty{2.0}{J}$ và $a = \qty{0.50}{m}$. Tìm vị trí cân bằng tại $x = 0$, đạo hàm cấp hai $U''(0)$, và chu kì của các dao động nhỏ quanh $x = 0$.
+
+::: figure fig:m2-ready-potential {fig=m2-front-ready-potential width=0.8 alt="A graph of the potential energy U in joules against x in metres, from minus 3.2 to 3.2 metres. The curve is a row of valleys: it is 0 at x equals 0, rises to 4 joules at plus and minus 1.57 metres, and falls to 0 again at plus and minus 3.14 metres. A bead sits at the bottom of the middle valley."}
+Thế năng $U(x) = U_0\left(1 - \cos(x/a)\right)$ của Câu 5, với hạt cườm đứng yên ở đáy một thung lũng.
+:::
 
 ## Phương trình vi phân
 
