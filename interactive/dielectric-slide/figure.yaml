@@ -1,0 +1,59 @@
+# E1, chapter 5, fig:cap-slab-field. A dielectric slab on the lower plate of a capacitor with the gap 3.0 mm and the
+# free charges +-5.0 µC/m^2 of ex:cap-glass. The reader sets the dielectric constant and the thickness of the slab.
+# At the start values, kappa = 3 and a slab of 2.0 mm that fills two thirds of the gap, the figure is the still
+# picture, figs/E1/e1-05-slab-field.py.
+inputs:
+  - key: kappa
+    label:
+      en: "Dielectric constant, <var>κ</var>"
+      vi: "Hằng số điện môi, <var>κ</var>"
+    min: 1
+    max: 10
+    step: 0.5
+    start: 3
+  - key: t
+    label:
+      en: "Thickness of the slab, <var>t</var>"
+      vi: "Bề dày của tấm, <var>t</var>"
+    min: 0.5
+    max: 3
+    step: 0.1
+    start: 2
+readout:
+  - key: E
+    label: "<var>E</var>"
+    unit: "kV/m"
+    digits: 1
+  - key: sb
+    label: "<var>σ</var><sub>b</sub>"
+    unit: "µC/m<sup>2</sup>"
+    digits: 2
+  - key: V
+    label: "<var>V</var>"
+    unit: "V"
+    digits: 0
+  - key: gain
+    label: "<var>C</var>/<var>C</var><sub>0</sub>"
+    unit: ""
+    digits: 2
+say:
+  slab:
+    en: "The bound charge cancels {sb} of the 5.0 µC/m² of free charge, so the field in the slab is {E} kV/m, against 565 kV/m in the air. The capacitance grows by the factor {gain}."
+    vi: "Điện tích liên kết triệt tiêu {sb} trong 5,0 µC/m² điện tích tự do, nên điện trường trong tấm là {E} kV/m, so với 565 kV/m trong không khí. Điện dung tăng lên {gain} lần."
+  vacuum:
+    en: "With κ equal to 1 the slab has no bound charge. The field is 565 kV/m in the whole gap, and the capacitance does not change."
+    vi: "Với κ bằng 1, tấm không có điện tích liên kết. Điện trường là 565 kV/m trong cả khe, và điện dung không đổi."
+# The text, ex:cap-glass: a gap of 3.0 mm, +-5.0 µC/m^2 and a glass slab with kappa = 6.0, 2.0 mm thick give
+# E0 = 5.65e5 V/m in the air, E = 9.41e4 V/m in the glass, sigma_b = 4.17 µC/m^2 (five sixths), V = 753 V and the
+# factor 2.25. The still picture, kappa = 3 in two thirds of the gap: E = E0/3 and sigma_b = 2 sigma/3. Exercise 4 of
+# chk:cap-dielectrics, kappa = 4 in half the gap: the factor 1.6. The values are the exact floats of the model; they
+# round to the printed numbers.
+checks:
+  - in: {kappa: 6, t: 2}
+    out: {E0: 564.7045333038401, E: 94.11742221730668, sb: 4.166666666666667, V: 752.9393777384535, gain: 2.25, say: slab}
+  - in: {kappa: 3, t: 2}
+    out: {E: 188.23484443461336, sb: 3.3333333333333344, gain: 1.8000000000000003, say: slab}
+  - in: {kappa: 4, t: 1.5}
+    out: {gain: 1.6}
+  - in: {kappa: 1, t: 2}
+    out: {E: 564.7045333038401, sb: 0, gain: 1, say: vacuum}

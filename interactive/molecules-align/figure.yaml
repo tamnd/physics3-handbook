@@ -1,0 +1,55 @@
+# E1, chapter 5, fig:cap-molecules and est:cap-alignment. A non-polar molecule and nine polar molecules (water), with
+# no field and in a field E at the temperature T. The reader sets E and T. At the start values, 1.0 MV/m and 293 K,
+# the figure is the still picture, figs/E1/e1-05-molecules.py; the readout gives the numbers of the estimate.
+inputs:
+  - key: E
+    label:
+      en: "Field, <var>E</var>"
+      vi: "Điện trường, <var>E</var>"
+    min: 0
+    max: 1.5
+    step: 0.1
+    start: 1
+  - key: T
+    label:
+      en: "Temperature, <var>T</var>"
+      vi: "Nhiệt độ, <var>T</var>"
+    min: 273
+    max: 373
+    step: 1
+    start: 293
+readout:
+  - key: pE
+    label: "<var>p</var><var>E</var>"
+    unit: "× 10<sup>−24</sup> J"
+    digits: 1
+  - key: kT
+    label: "<var>k</var><sub>B</sub><var>T</var>"
+    unit: "× 10<sup>−21</sup> J"
+    digits: 1
+  - key: ratio
+    label: "<var>k</var><sub>B</sub><var>T</var>/(<var>p</var><var>E</var>)"
+    unit: ""
+    digits: 0
+  - key: avg
+    label: "⟨cos <var>θ</var>⟩"
+    unit: "× 10<sup>−4</sup>"
+    digits: 1
+say:
+  field:
+    en: "The thermal energy is {ratio} times the energy that the field gives a water molecule. So the moments turn only a little: on average, {avg} parts in ten thousand of each moment lie along the field. The drawing shows the turn much larger than it is."
+    vi: "Năng lượng nhiệt lớn gấp {ratio} lần năng lượng mà điện trường cho một phân tử nước. Vì thế các mômen chỉ quay đi một chút: tính trung bình, {avg} phần mười nghìn của mỗi mômen nằm dọc theo điện trường. Hình vẽ cho thấy độ quay lớn hơn nhiều so với thực tế."
+  nofield:
+    en: "With no field the moments point in all directions, and their average is zero. The non-polar molecule has no moment."
+    vi: "Khi không có điện trường, các mômen hướng theo mọi phía, và trung bình của chúng bằng không. Phân tử không phân cực không có mômen."
+# The text, est:cap-alignment: water has p = 6.2e-30 C m, so pE = 6.2e-24 J at 1e6 V/m; k_B T = 4.0e-21 J at 293 K,
+# about 650 times larger. The mean of cos(theta) is the Langevin function of pE/(k_B T), about pE/(3 k_B T); it grows
+# in proportion to E and falls as T rises. T runs over liquid water, 273 to 373 K. The values are the exact floats of the model; they round to the printed
+# numbers.
+checks:
+  - in: {E: 1, T: 293}
+    out: {E: 1, T: 293, pE: 6.2, kT: 4.04530157, ratio: 652.4679951612903, avg: 5.10880661742065, say: field}
+  - in: {E: 1.5, T: 273}
+    out: {ratio: 405.2872870967742, avg: 8.224615196605429}
+  - in: {E: 0, T: 293}
+    out: {pE: 0, avg: 0, say: nofield}

@@ -1,0 +1,47 @@
+# E1, chapter 5, fig:cap-image-lines. A charge q = +5.0 nC at the height a above a grounded metal plane, with the
+# field lines of the charge and its image. The reader sets a. At the start value, 2.0 cm, the figure is the still
+# picture, figs/E1/e1-05-image-lines.py, where a is one unit of the drawing.
+inputs:
+  - key: a
+    label:
+      en: "Height of the charge, <var>a</var>"
+      vi: "Độ cao của điện tích, <var>a</var>"
+    min: 1
+    max: 3
+    step: 0.1
+    start: 2
+readout:
+  - key: a
+    label: "<var>a</var>"
+    unit: "cm"
+    digits: 1
+  - key: F
+    label: "<var>F</var>"
+    unit: "mN"
+    digits: 3
+  - key: sigma
+    label: "<var>σ</var>(0)"
+    unit: "µC/m<sup>2</sup>"
+    digits: 2
+  - key: rh
+    label: "√3 <var>a</var>"
+    unit: "cm"
+    digits: 2
+  - key: part
+    label:
+      en: "part within 2.0 cm"
+      vi: "phần trong 2,0 cm"
+    unit: ""
+    digits: 3
+say:
+  pull:
+    en: "The plane pulls the charge with a force of {F} mN. This is the force of the image at twice the height. Half of the induced charge lies within {rh} cm of the foot of the charge."
+    vi: "Mặt phẳng hút điện tích với lực {F} mN. Đó là lực của điện tích ảnh ở khoảng cách gấp đôi độ cao. Một nửa điện tích hưởng ứng nằm trong {rh} cm quanh chân của điện tích."
+# The text, chk:cap-images: for +5.0 nC at 2.0 cm, F = kq^2/(2a)^2 = 1.4e-4 N, the density at the foot is
+# -q/(2 pi a^2) = -2.0e-6 C/m^2, and the part of the induced charge within 2.0 cm is 1 - 1/sqrt(2) = 0.29. Half of it
+# lies within sqrt(3) a. The values are the exact floats of the model; they round to the printed numbers.
+checks:
+  - in: {a: 2}
+    out: {a: 2, F: 0.1404304966589187, sigma: -1.9894367886486912, rh: 3.4641016151377544, part: 0.29289321881345254, say: pull}
+  - in: {a: 1}
+    out: {F: 0.5617219866356749, sigma: -7.957747154594765, rh: 1.7320508075688772, part: 0.5527864045000421}

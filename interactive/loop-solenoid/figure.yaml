@@ -1,0 +1,52 @@
+# E1, chapter 8, fig:bsv-solenoid-axis. The field on the axis of a solenoid of radius R and length L. The reader
+# stretches the coil from one loop to a long solenoid; the number of turns grows with L, so the turns per metre n stay
+# the same. At the start value, L = 4R, the figure is the still picture, figs/E1/e1-08-solenoid-axis.py, with the
+# curves for L = R, 4R and 20R. The readout gives the field at the centre and at an end, and the centre field for the
+# n and I of ex:bsv-solenoid.
+inputs:
+  - key: L
+    label:
+      en: "Length, <var>L</var>/<var>R</var>"
+      vi: "Chiều dài, <var>L</var>/<var>R</var>"
+    min: 0.25
+    max: 20
+    step: 0.25
+    start: 4
+readout:
+  - key: B0
+    label:
+      en: "centre: <var>B</var>/<var>μ</var><sub>0</sub><var>n</var><var>I</var>"
+      vi: "tâm: <var>B</var>/<var>μ</var><sub>0</sub><var>n</var><var>I</var>"
+    digits: 3
+  - key: Bend
+    label:
+      en: "end: <var>B</var>/<var>μ</var><sub>0</sub><var>n</var><var>I</var>"
+      vi: "đầu ống: <var>B</var>/<var>μ</var><sub>0</sub><var>n</var><var>I</var>"
+    digits: 3
+  - key: Bt
+    label:
+      en: "1000 turns per metre, 2.0 A: centre <var>B</var>"
+      vi: "1000 vòng trên mét, 2,0 A: <var>B</var> ở tâm"
+    unit: "mT"
+    digits: 2
+say:
+  short:
+    en: "The coil is short, close to one loop. The field at the centre is only {B0} of μ0 n I, and at the ends it is {Bend} of μ0 n I."
+    vi: "Cuộn dây ngắn, gần như một vòng dây. Từ trường ở tâm chỉ bằng {B0} lần μ0 n I, và ở hai đầu bằng {Bend} lần μ0 n I."
+  mid:
+    en: "The solenoid is a few times longer than its radius. The field at the centre is {B0} of μ0 n I, and at the ends it is {Bend} of μ0 n I."
+    vi: "Ống dây dài gấp vài lần bán kính. Từ trường ở tâm bằng {B0} lần μ0 n I, và ở hai đầu bằng {Bend} lần μ0 n I."
+  long:
+    en: "The solenoid is long. Inside, the field is close to μ0 n I, and at the ends it falls to {Bend} of μ0 n I, close to one half."
+    vi: "Ống dây dài. Bên trong, từ trường gần bằng μ0 n I, và ở hai đầu giảm còn {Bend} lần μ0 n I, gần một nửa."
+# The still program: B = (cos beta_1 + cos beta_2)/2 in units of mu0 n I (solenoid_axis); at the centre
+# L/sqrt(L^2 + 4R^2), at an end L/(2 sqrt(L^2 + R^2)). The text: a low peak of 0.45 for L = R, a top near 0.89 for
+# L = 4R, more than 0.994 at the centre for L = 20R, and close to one half at the ends. mu0 n I = 2.5 mT for
+# n = 1000 turns per metre and I = 2.0 A. The values are the exact floats of the model.
+checks:
+  - in: {L: 4}
+    out: {B0: 0.8944271909999159, Bend: 0.48507125007266594, Bt: 2.2479407136362304, say: mid}
+  - in: {L: 1}
+    out: {B0: 0.4472135954999579, Bend: 0.35355339059327373, say: short}
+  - in: {L: 20}
+    out: {B0: 0.9950371902099892, Bend: 0.49937616943892227, Bt: 2.5008012211196773, say: long}
