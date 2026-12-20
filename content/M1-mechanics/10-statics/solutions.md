@@ -13,7 +13,7 @@ title: Solutions
 :::
 
 ::: answer chk:equilibrium
-1. No. The forces can add to zero and still give a torque. Two equal and opposite forces on the two ends of a steering wheel, with a third force of zero, are a couple: the wheel starts to turn.
+1. No. The forces can add to zero and still give a torque. Push a ruler of length $\ell$ at a right angle with $2F$ at one end, and pull it back with $F$ at its middle and $F$ at its other end. The forces add to zero, but their torques about the first end add to $\tfrac12 F\ell + F\ell = \tfrac32 F\ell$, so the ruler starts to turn.
 2. $H_x$ and $H_y$ act at the hinge, so their lever arm about the hinge is zero. The horizontal part of the tension acts along the rod, on a line through the hinge, so its lever arm is zero too.
 3. About the origin, $\tau_z = xF_y - yF_x = 3 \times 10 - 4 \times 0 = \qty{30}{N m}$. About $(3, 0)\ \mathrm{m}$ the position of the point of action is $(0, 4)\ \mathrm{m}$, so $\tau_z = 0 \times 10 - 4 \times 0 = 0$: the line of the force goes through that point.
 4. $W/2$ each. The beam and its supports are symmetric about the middle, so nothing can make one support carry more than the other. The property is that the centre of gravity of a uniform beam is at its middle.
@@ -136,19 +136,19 @@ In a low squat the line of the weight moves farther behind the knee, so the leve
 ::: solution exr:plank-roof
 (a) When the plank is about to tip, the roof pushes on it only at the edge. Let the plank stick out by $a$. Take the torques about the edge. The painter, at the outer end, has the lever arm $a$. The centre of gravity of the plank is at its middle, $\qty{1.0}{m}$ from the outer end, so its lever arm on the other side is $(\qty{1.0}{m} - a)$. At the limit, $\qty{70}{kg} \times g \times a = \qty{10}{kg} \times g \times (\qty{1.0}{m} - a)$, so $a = \tfrac{10}{80} \times \qty{1.0}{m} = \qty{0.13}{m}$ (\qty{12.5}{cm}).
 
-(b) A plank that sticks out only $\qty{12.5}{cm}$ is of no use to the painter, and on a longer overhang the plank tips as soon as the painter walks past the edge. Fix the inner end to the roof, or put a weight on it. A load of $M$ on the inner end, $\qty{1.0}{m}$ farther from the edge than the centre of gravity of the plank, makes a larger overhang safe. Better still, use a scaffold.
+(b) A plank that sticks out only $\qty{12.5}{cm}$ is of no use to the painter, and on a longer overhang the plank tips before the painter is $\qty{12.5}{cm}$ past the edge. Fix the inner end to the roof, or put a weight on it. A load of $M$ on the inner end, $\qty{1.0}{m}$ farther from the edge than the centre of gravity of the plank, makes a larger overhang safe. Better still, use a scaffold.
 :::
 
 ::: answer exr:fridge-tilt
-(a) $18^\circ$ ($18.4^\circ$). (b) No. (c) Larger.
+(a) $21^\circ$ ($21.3^\circ$). (b) No. (c) Larger.
 :::
 
 ::: solution exr:fridge-tilt
-(a) The fridge turns about its rear edge. It tips when its centre of gravity is above that edge, at $\tan\phi_\text{tip} = 0.60/1.80$ by @eq:tipping-angle, so $\phi_\text{tip} = 18^\circ$ ($18.4^\circ$).
+(a) The fridge turns about its rear edge. It tips when its centre of gravity is above that edge, at $\tan\phi_\text{tip} = 0.70/1.80$ by @eq:tipping-angle, so $\phi_\text{tip} = 21^\circ$ ($21.3^\circ$).
 
-(b) No. The angle depends on where the centre of gravity is, not on the mass. An empty fridge needs a smaller push to reach $18^\circ$, but it tips at the same angle.
+(b) No. The angle depends on where the centre of gravity is, not on the mass. An empty fridge needs a smaller push to reach $21^\circ$, but it tips at the same angle.
 
-(c) The rear edge is $\qty{0.30}{m}$ to the side of the centre of gravity at any height. With the centre of gravity at the height $y < \qty{0.90}{m}$, $\tan\phi_\text{tip} = \qty{0.30}{m}/y$ is larger, so the tipping angle is larger.
+(c) The rear edge is $\qty{0.35}{m}$ to the side of the centre of gravity at any height. With the centre of gravity at the height $y < \qty{0.90}{m}$, $\tan\phi_\text{tip} = \qty{0.35}{m}/y$ is larger, so the tipping angle is larger.
 :::
 
 ::: answer exr:ladder-person
@@ -168,7 +168,7 @@ so $F_w = \qty{240}{N}$. The horizontal forces give the friction of the floor, $
 :::
 
 ::: solution exr:crate-tip-or-slide
-(a) The crate stands square on the ramp, so in the frame of the crate the vertical is turned by $\alpha$. The vertical through the centre of gravity reaches the lower edge of the base when $\tan\alpha = (\qty{0.30}{m})/(\qty{0.60}{m}) = b/h$, as for a box tilted by $\alpha$ on a level floor. Past that angle the torque of the weight about the lower edge turns the crate over, and the normal force cannot stop it, because it acts inside the base. So the crate tips at $\alpha = \phi_\text{tip} = \arctan 0.50 = 26.6^\circ$.
+(a) The crate stands square on the ramp, so in the frame of the crate the vertical is turned by $\alpha$. The vertical through the centre of gravity reaches the lower edge of the base when $\tan\alpha = (\qty{0.30}{m})/(\qty{0.60}{m})$, half the width over half the height. This is $b/h$ of @eq:tipping-angle, as for a box tilted by $\alpha$ on a level floor. Past that angle the torque of the weight about the lower edge turns the crate over, and the normal force cannot stop it, because it acts inside the base. So the crate tips at $\alpha = \phi_\text{tip} = \arctan 0.50 = 26.6^\circ$.
 
 (b) A body on a ramp slides when $\tan\alpha > \mu_s$, as in @lab:friction-tilt. With $\mu_s = 0.40$ this happens at $\alpha = \arctan 0.40 = 21.8^\circ$, before the crate reaches $26.6^\circ$. So it slides first.
 
@@ -251,7 +251,7 @@ The force equation is $\int p\,\mathrm{d}A = W$. The term $kx$ adds to zero over
 :::
 
 ::: answer exr:cube-on-cylinder
-(a) See the hint. (b) $y''(0) = R - \tfrac12 a$, which is positive for $a < 2R$. (c) Not on the pencil, $\qty{2}{cm} > \qty{8}{mm}$; yes on the tin, $\qty{2}{cm} < \qty{7}{cm}$.
+(a) See the hint. (b) $y''(0) = R - \tfrac12 a$, which is positive for $a < 2R$. (c) Not on the pencil: $a = \qty{2}{cm}$ is larger than the diameter $2R = \qty{8}{mm}$. Yes on the tin: $\qty{2}{cm} < \qty{7}{cm}$.
 :::
 
 ::: hint exr:cube-on-cylinder

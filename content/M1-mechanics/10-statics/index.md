@@ -10,7 +10,7 @@ Lean a ruler against the side of a box, as @fig:opening-ladder-angles shows. Ste
 
 Nothing in this chapter moves, and that is its subject. A body at rest has an acceleration of zero, so Newton's laws give equations, not motion. The forces on the body must add to zero, and their turning effects, the torques, must add to zero too. In the plane these are three equations. With them you find the force in the cable of a sign, the load on each support of a bridge and the pull of the muscle in your arm. You also find the angle at which the ruler slips. The same equations show where they stop: a table with four legs has more unknown forces than equations, and the rigid body of this chapter cannot say how the legs share the load.
 
-The last question is whether a body at rest stays at rest after a small push. A box that you tilt a little falls back; a box that you tilt far falls over. The height of its centre of gravity decides which, through the energy diagram of Chapter 6. The leaning Tower of Pisa stood for eight centuries close to that limit.
+The last question is whether a body at rest stays at rest after a small push. A box that you tilt a little falls back; a box that you tilt far falls over. The height of its centre of gravity decides which, through the energy diagram of Chapter 6. The leaning Tower of Pisa leaned more and more for eight centuries. It came close to failure at a tilt far below the limit of a rigid tower, because the soil under it gave way.
 
 ## Goals
 

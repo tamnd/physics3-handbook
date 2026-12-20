@@ -52,7 +52,7 @@ def levers(c):
     c.text(((xa + xb) / 2, -1.05), "(a) crowbar", pos="center")
     # (b) the wheelbarrow: the load between the axle and the hands
     d1, d2, f2 = LEVERS["wheelbarrow"]
-    s, k = BAR / d1, 0.7 / f2
+    s, k = BAR / d1, 0.55 / f2
     f = 1.6
     xa, xb = f + d1 * s, f + d2 * s
     c.circle((f, -0.05), 0.12, color="ink", width=style.VECTOR, fill="white")
@@ -60,7 +60,7 @@ def levers(c):
     c.polygon([(f, 0.05), (xa, 0.05), (xa, 0.11), (f, 0.11)], fill=BODY, color="ink", width=style.VECTOR)
     c.polygon([(f + 0.1, 0.11), (f + 1.0, 0.11), (f + 1.1, 0.42), (f - 0.05, 0.42)], fill="light", color="ink",
               width=style.VECTOR)
-    force(c, (xb, 0.42), (0, -k * f2), "F_2", color=WEIGHT, pos="left")
+    force(c, (xb, 0.265), (0, -k * f2), "F_2", color=WEIGHT, pos="left")   # the weight of the load, from its centre
     force(c, (xa, 0.11), (0, k * F1["wheelbarrow"]), "F_1", color=PUSH, pos="left")
     arms(c, f, xa, xb, -0.15, d1, d2)
     c.text(((f + xa) / 2, -1.05), "(b) wheelbarrow", pos="center")
@@ -75,4 +75,4 @@ def levers(c):
     force(c, (xb, 0.05), (0, -k * f2), "F_2", color=WEIGHT, pos="right")
     arms(c, f, xa, xb, 0.05, d1, d2)
     c.text(((f + xb) / 2, -1.05), "(c) forearm", pos="center")
-    c.text((f, 0.09), "elbow", pos="above left", color="mutedtext")
+    c.text((f - 0.05, 0.03), "elbow", pos="below left", color="mutedtext")

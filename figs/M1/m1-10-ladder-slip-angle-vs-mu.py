@@ -32,9 +32,8 @@ def slip(c):
     c.text(f(1.0, RULE), "4 : 1", pos="right", color="mutedtext")
     for mw, col, dash in CURVES:
         c.curve(f.fn(lambda x: ladder_slip_deg(x, mw), 0.1, 1.0), color=col, dash=dash)
-    c.label(f(0.75, ladder_slip_deg(0.75, 0.0)), "\\mu_w = 0", pos="above right", color="accent")
-    c.label(f(0.62, ladder_slip_deg(0.62, 0.3)), "0.3", pos="below left", color="ink")
-    c.label(f(0.9, ladder_slip_deg(0.9, 0.6)), "0.6", pos="below left", color="mutedtext")
+    for (mw, col, _), lab in zip(CURVES, ("\\mu_w = 0", "0.3", "0.6")):   # at the right ends, clear of the curves
+        c.label(f(1.0, ladder_slip_deg(1.0, mw)), lab, pos="right", color=col)
     f.point(0.35, ladder_slip_deg(0.35, 0.3), color="ink", r=2.4)
     c.label(f(0.35, ladder_slip_deg(0.35, 0.3)), "52^\\circ", pos="above right")
     c.text(f(0.55, 68), "stays", pos="center", color="mutedtext")

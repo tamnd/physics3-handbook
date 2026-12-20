@@ -38,5 +38,5 @@ def margin(c):
         f.errbar(x, y, sy=s)
         f.point(x, y, color="ink", r=2.2)
     c.curve([f(1993.5, 0), f(2010, -RATE * (2010 - 1993.5))], color="accent", dash="dashed")
-    c.text(f(2004, -110), "trend of 1990", pos="below", color="accent")
+    c.text(f(2006.5, -110), "trend of 1990", pos="below", color="accent")
     c.label(f(2008.7, 1948), "1948''", pos="above left")

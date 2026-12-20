@@ -51,7 +51,7 @@ def energy(c):
                                          (-TIP, "accent", "26.6^\\circ"))):
         edge = (0.9 + i * 1.3, 0.0)
         box(c, edge, deg, col)
-        c.label((edge[0] - 0.3, -0.05), lab, pos="below", color=col)
+        c.label((edge[0] - 0.3, -0.14), lab, pos="below", color=col)   # below the hatch
     c.text((2.1, -0.55), "(a)", pos="center")
     # (b) the graph
     f = Frame(c, (0, 90), (0, 0.5), (4.9, 0.0, 7.7, 2.0))
@@ -62,6 +62,7 @@ def energy(c):
     c.curve([f(TIP, 0), f(TIP, y_cg(TIP))], color="muted", width=style.CONSTR, dash="dotted")
     c.label(f(TIP, y_cg(TIP)), "0.447", pos="above", color="accent")
     c.label(f(TIP, 0), "\\phi_\\text{tip}", pos="above right", color="mutedtext")
-    c.text(f(10, 0.1), "falls back", pos="center", color="mutedtext")
-    c.text(f(62, 0.1), "falls over", pos="center", color="mutedtext")
+    # the smaller size lets the words fit between the y axis and the dotted line
+    c.text(f(TIP / 2, 0.1), "falls back", pos="center", color="mutedtext", size="small")
+    c.text(f(62, 0.1), "falls over", pos="center", color="mutedtext", size="small")
     c.text((6.3, -0.55), "(b)", pos="center")

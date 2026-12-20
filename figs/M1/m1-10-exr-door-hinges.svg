@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="134.87pt" height="179.09pt" viewBox="0 0 134.87 179.09">
 <!-- figure m1-10-exr-door-hinges from figs/M1/m1-10-exr-door-hinges.py, function door; fig:exr-door-hinges -->
-<metadata id="m3-figure">{"name": "m1-10-exr-door-hinges", "source": "figs/M1/m1-10-exr-door-hinges.py", "function": "door", "labels": ["fig:exr-door-hinges"], "sha256": "543f2e2a49451b7cf830a3622a24d30967b377b50dc52b9291ed47c25c90075c", "alt": "A door seen from the front, hung on two hinges, 1 and 2, on its left edge, 1.60 metres apart; the door is 0.90 metres wide. An arrow points down from the centre of the door: its weight, 24 kilograms times g."}</metadata>
+<metadata id="m3-figure">{"name": "m1-10-exr-door-hinges", "source": "figs/M1/m1-10-exr-door-hinges.py", "function": "door", "labels": ["fig:exr-door-hinges"], "sha256": "1b69ac061f9368807fe4354af55f04a6abed84f494f84456b27a7384f63e0d72", "alt": "A door seen from the front, hung on two hinges, 1 and 2, on its left edge, 1.60 metres apart; the door is 0.90 metres wide. An arrow points down from the centre of the door: its weight, 24 kilograms times g."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -57,8 +57,8 @@
 <path fill="#ffffff" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 81.47 -80.93 C 81.47 -78.99 79.89 -77.42 77.95 -77.42 C 76.01 -77.42 74.44 -78.99 74.44 -80.93 C 74.44 -82.87 76.01 -84.44 77.95 -84.44 C 79.89 -84.44 81.47 -82.87 81.47 -80.93 Z M 81.47 -80.93 " transform="matrix(0.995, 0, 0, -0.995, -25.873, 2.183)"/>
 <path fill="#1f2328" stroke-width="0.1" stroke="#1f2328" stroke-miterlimit="10" d="M 77.95 -80.93 L 81.47 -80.93 L 81.44 -80.48 L 81.35 -80.02 L 81.19 -79.57 L 80.99 -79.17 L 80.73 -78.77 L 80.42 -78.44 L 80.08 -78.12 L 79.71 -77.87 L 79.29 -77.67 L 78.86 -77.53 L 78.41 -77.44 L 77.95 -77.42 Z M 77.95 -80.93 " transform="matrix(0.995, 0, 0, -0.995, -25.873, 2.183)"/>
 <path fill="#1f2328" stroke-width="0.1" stroke="#1f2328" stroke-miterlimit="10" d="M 77.95 -80.93 L 74.41 -80.93 L 74.47 -81.38 L 74.55 -81.84 L 74.7 -82.26 L 74.89 -82.69 L 75.15 -83.06 L 75.46 -83.39 L 75.8 -83.71 L 76.2 -83.96 L 76.59 -84.16 L 77.02 -84.33 L 77.47 -84.42 L 77.95 -84.44 Z M 77.95 -80.93 " transform="matrix(0.995, 0, 0, -0.995, -25.873, 2.183)"/>
-<path fill="none" stroke-width="1.196" stroke="#1d4ed8" stroke-miterlimit="10" d="M 77.95 -80.93 L 77.95 -135.6 " transform="matrix(0.995, 0, 0, -0.995, -25.873, 2.183)"/>
-<path fill="#1d4ed8" stroke-width="0.921" stroke="#1d4ed8" stroke-miterlimit="10" d="M 4.1 0 L 1.52 0.94 L 2.4 0 L 1.52 -0.94 Z M 4.1 0 " transform="matrix(0, 0.995, 0.995, 0, 51.687, 134.948)"/>
+<path fill="none" stroke-width="1.196" stroke="#1d4ed8" stroke-miterlimit="10" d="M 77.95 -80.93 L 77.95 -119.05 " transform="matrix(0.995, 0, 0, -0.995, -25.873, 2.183)"/>
+<path fill="#1d4ed8" stroke-width="0.921" stroke="#1d4ed8" stroke-miterlimit="10" d="M 4.1 0 L 1.53 0.94 L 2.39 0 L 1.53 -0.94 Z M 4.1 0 " transform="matrix(0, 0.995, 0.995, 0, 51.687, 118.477)"/>
 <path fill="none" stroke-width="0.498" stroke="#4b5563" stroke-miterlimit="10" d="M 48.84 -163.96 L 107.04 -163.96 " transform="matrix(0.995, 0, 0, -0.995, -25.873, 2.183)"/>
 <path fill="#4b5563" stroke-width="0.498" stroke="#4b5563" stroke-miterlimit="10" d="M 3.4 0 L 0.82 0.94 L 1.68 0 L 0.82 -0.93 Z M 3.4 0 " transform="matrix(-0.995, 0, 0, 0.995, 24.269, 165.312)"/>
 <path fill="#4b5563" stroke-width="0.498" stroke="#4b5563" stroke-miterlimit="10" d="M 3.4 0 L 0.83 0.93 L 1.68 0 L 0.83 -0.94 Z M 3.4 0 " transform="matrix(0.995, 0, 0, -0.995, 79.077, 165.312)"/>
@@ -74,10 +74,10 @@
 <use xlink:href="#glyph-0-1" x="3.746" y="141.428"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-0" x="55.544" y="141.277"/>
+<use xlink:href="#glyph-1-0" x="55.544" y="124.806"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-1" x="61.913" y="141.277"/>
+<use xlink:href="#glyph-1-1" x="61.913" y="124.806"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-1-2" x="40.216" y="174.61"/>

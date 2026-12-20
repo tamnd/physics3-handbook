@@ -37,7 +37,7 @@ def balance(c):
     g = phone(c, 0.0)
     pencil(c, g[0])
     force(c, (g[0], 2 * R + TH), (0, F), "\\mathbf{F}_N", color=NORMAL, pos="right")
-    force(c, g, (0, -F - 2 * R), "M\\mathbf{g}", color=WEIGHT, pos="right")
+    force(c, g, (0, -F), "M\\mathbf{g}", color=WEIGHT, pos="right")
     cg_mark(c, g, r=0.035)
     c.label(g, "G", pos="above left", gap=4)
     c.text((LEN / 2, -0.75), "(a)", pos="center")
@@ -47,11 +47,11 @@ def balance(c):
     e = g[0] - D
     pencil(c, e)
     force(c, (e, 2 * R + TH), (0, F), "\\mathbf{F}_N", color=NORMAL, pos="left")
-    force(c, g, (0, -F - 2 * R), "M\\mathbf{g}", color=WEIGHT, pos="right")
+    force(c, g, (0, -F), "M\\mathbf{g}", color=WEIGHT, pos="right")
     cg_mark(c, g, r=0.035)
     c.label(g, "G", pos="above right", gap=4)
-    dim(c, (e, -0.45), (g[0], -0.45), "d", off=(0, 0), pos="below")
-    c.segment((e, -0.02), (e, -0.5), color="muted", width=style.CONSTR, dash="dotted")
+    dim(c, (e, -0.3), (g[0], -0.3), "d", off=(0, 0), pos="below")
+    c.segment((e, -0.02), (e, -0.36), color="muted", width=style.CONSTR, dash="dotted")
     # the phone turns clockwise about the edge
     ctr = (e, 2 * R)
     c.arc(ctr, 0.62, 20, 60, color="mutedtext", width=style.VECTOR, arrow="<-")

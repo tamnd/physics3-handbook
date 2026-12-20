@@ -9,7 +9,7 @@ reviewed_by: ""
 Tĩnh học trông có vẻ đơn giản vì không có gì chuyển động, và chính điều đó làm cho một số ý tưởng sai dễ tồn tại. Các nghiên cứu về học sinh làm cân bằng các vật trên một điểm tựa cho thấy nhiều em dự đoán sự cân bằng từ khối lượng ở mỗi bên, và ít em dùng mômen lực để giải thích nó [@ortiz2005]. Mỗi khối dưới đây nêu một ý tưởng, nói vì sao nó sai và chỉ ra chỗ trong bài giải quyết nó.
 
 ::: misconception mis:equilibrium-no-forces (Một vật đứng yên thì không có lực nào tác dụng lên nó)
-"Quyển sách trên bàn không chuyển động, nên không có lực nào tác dụng lên nó." Một vật đứng yên có hợp lực bằng không, chứ không phải không có lực. Quyển sách chịu trọng lượng của nó và phản lực của mặt bàn, hai lực bằng nhau và ngược chiều. Tấm biển trong @ex:sign-cable có ba lực tác dụng lên thanh của nó, và không lực nào nhỏ. Sự cân bằng còn cần tổng mômen lực bằng không, và các lực có tổng bằng không vẫn có thể làm một vật quay, như ngẫu lực trên @fig:equilibrium-two-conditions. Xem @sec:equilibrium.
+"Quyển sách trên bàn không chuyển động, nên không có lực nào tác dụng lên nó." Một vật đứng yên có hợp lực bằng không, chứ không phải không có lực. Quyển sách chịu trọng lượng của nó và phản lực pháp tuyến của mặt bàn, hai lực bằng nhau và ngược chiều. Tấm biển trong @ex:sign-cable có ba lực tác dụng lên thanh của nó, và không lực nào nhỏ. Sự cân bằng còn cần tổng mômen lực bằng không, và các lực có tổng bằng không vẫn có thể làm một vật quay, như ngẫu lực trên @fig:equilibrium-two-conditions. Xem @sec:equilibrium.
 :::
 
 ::: misconception mis:cg-inside-body (Trọng tâm luôn nằm trong vật)

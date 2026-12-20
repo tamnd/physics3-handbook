@@ -1,7 +1,7 @@
 ---
 title: Đòn bẩy, dầm và gối đỡ
 source: content/M1-mechanics/10-statics/03-levers-and-beams.md
-source_hash: "dd0e8e88"
+source_hash: "ba97e441"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ Các phương trình của @ex:beam-two-loads là tuyến tính đối với cá
 
 Bây giờ cho một tải trọng di chuyển. Một tấm ván dài $\qty{4.0}{m}$, nặng $\qty{30}{kg}$, đặt trên hai gối đỡ cách đầu trái $\qty{0.50}{m}$ và $\qty{3.00}{m}$, nên có $\qty{1.00}{m}$ ván nhô ra bên phải. Một người $\qty{60}{kg}$ đi dọc theo tấm ván. Các mômen lực đối với từng gối đỡ cho mỗi lực dưới dạng một hàm bậc nhất của vị trí $x$ của người, như @fig:beam-two-supports cho thấy. Khi người đi qua gối đỡ bên phải, lực của gối đỡ bên trái giảm. Nó bằng không tại
 $$ x = \qty{3.00}{m} + \frac{\qty{30}{kg}}{\qty{60}{kg}} \times \qty{1.00}{m} = \qty{3.50}{m} . $$
-Quá điểm đó, gối đỡ bên trái sẽ phải kéo xuống, mà nó không thể làm được. Tấm ván lật quanh gối đỡ bên phải, và người ngã theo nó, khi còn cách đầu ván $\qty{0.50}{m}$.
+Tại điểm này, các mômen lực của người và của tấm ván đối với gối đỡ bên phải triệt tiêu nhau. Trọng lượng của tấm ván đặt tại điểm giữa của nó, cách gối đỡ đó $\qty{1.00}{m}$ về bên trái, còn người ở bên phải gối đỡ đó một khoảng $x - \qty{3.00}{m}$. Quá điểm đó, gối đỡ bên trái sẽ phải kéo xuống, mà nó không thể làm được. Tấm ván lật quanh gối đỡ bên phải, và người ngã theo nó, khi còn cách đầu ván $\qty{0.50}{m}$.
 
 ::: figure fig:beam-two-supports {fig=m1-10-beam-two-supports width=1 interactive=beam-two-supports}
 Một tấm ván $\qty{30}{kg}$ trên hai gối đỡ, với một người $\qty{60}{kg}$ ở vị trí $x$. (a) Tấm ván, với người ở ba vị trí. (b) Các lực $F_A$ và $F_B$ của các gối đỡ theo $x$. Chúng là các đường thẳng có tổng bằng hằng số $\qty{883}{N}$. $F_A$ bằng không tại $x = \qty{3.50}{m}$, nơi tấm ván bắt đầu lật. Trên trang web, bạn kéo người dọc theo tấm ván và theo dõi hai lực; quá $\qty{3.50}{m}$ thì tấm ván lật.
@@ -98,7 +98,7 @@ nên $F_m = \qty{467}{N}$. Riêng vật đã cần $\qty{405}{N}$, gấp $8{,}25
 (a) Xương cánh tay, cơ nhị đầu và một vật trong bàn tay, với cẳng tay nằm ngang. (b) Giản đồ lực của cẳng tay và bàn tay. Cơ kéo lên với lực $F_m$ tại điểm cách khuỷu tay $\qty{4.0}{cm}$, và lực của khớp $F_e$ tác dụng tại khuỷu tay. Trọng lượng của cẳng tay đặt tại $\qty{17}{cm}$, và trọng lượng của vật đặt tại $\qty{33}{cm}$. Các mũi tên được vẽ theo tỉ lệ; lực của cơ lớn hơn chín lần trọng lượng của vật.
 :::
 
-Một cơ kéo ở gần khớp thì yếu khi giữ vật, nhưng nó làm bàn tay đi xa gấp tám lần và nhanh gấp tám lần so với lúc cơ co ngắn lại. Các loài vật chạy hay ném đều tận dụng sự đánh đổi này. Lực lớn tại khớp là lí do sụn của khuỷu tay và của đầu gối bị mòn theo tuổi tác.
+Một cơ kéo ở gần khớp thì yếu khi giữ vật, nhưng bàn tay đi xa gấp tám lần và nhanh gấp tám lần so với độ co ngắn của cơ. Các loài vật chạy hay ném đều tận dụng sự đánh đổi này. Lực lớn tại khớp là một lí do khiến sụn của khuỷu tay và của đầu gối bị mòn theo tuổi tác.
 
 ## Khung gồm các tam giác
 

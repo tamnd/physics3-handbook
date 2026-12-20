@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.59pt" height="109.02pt" viewBox="0 0 377.59 109.02">
 <!-- figure m1-10-equilibrium-two-conditions from figs/M1/m1-10-equilibrium-two-conditions.py, function two_conditions; fig:equilibrium-two-conditions -->
-<metadata id="m3-figure">{"name": "m1-10-equilibrium-two-conditions", "source": "figs/M1/m1-10-equilibrium-two-conditions.py", "function": "two_conditions", "labels": ["fig:equilibrium-two-conditions"], "sha256": "32bfa904fe0c98a126239f17992f7cf975980e936b1b34887e3a5992d57a1dae", "alt": "Two drawings of a ruler seen from above. (a) Two equal arrows pull on the ends of the ruler along its axis, one to the left and one to the right; the ruler stays at rest. (b) An arrow pushes up at the right end of the ruler and an equal arrow pushes down at the left end. Dashed lines through the arrows are a distance d apart, and a curved arrow around the centre shows that the ruler turns counterclockwise."}</metadata>
+<metadata id="m3-figure">{"name": "m1-10-equilibrium-two-conditions", "source": "figs/M1/m1-10-equilibrium-two-conditions.py", "function": "two_conditions", "labels": ["fig:equilibrium-two-conditions"], "sha256": "f470ccdda300b2720fdf4c4bfe6845224f8827196334f64f9e82ff088ca719b6", "alt": "Two drawings of a ruler seen from above. (a) Two equal arrows pull on the ends of the ruler along its axis, one to the left and one to the right; the ruler stays at rest. (b) An arrow pushes up at the right end of the ruler and an equal arrow pushes down at the left end. Dashed lines through the arrows are a distance d apart, and a curved arrow around the centre shows that the ruler turns counterclockwise."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -61,6 +61,7 @@
 </clipPath>
 </defs>
 <path fill="#dddedf" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 50.63 -59.92 L 148.11 -59.92 L 148.11 -52.13 L 50.63 -52.13 Z M 50.63 -59.92 " transform="matrix(0.991, 0, 0, -0.991, -0.619, -0.878)"/>
+<path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 4.31 -56.04 L 194.4 -56.04 " transform="matrix(0.991, 0, 0, -0.991, -0.619, -0.878)"/>
 <path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 50.63 -56.04 L 17.36 -56.04 " transform="matrix(0.991, 0, 0, -0.991, -0.619, -0.878)"/>
 <path fill="#1f2328" d="M 14.66 54.66 L 17.21 55.6 L 16.35 54.66 L 17.21 53.73 Z M 14.66 54.66 "/>
 <g clip-path="url(#clip-0)">
@@ -68,8 +69,9 @@
 </g>
 <path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 148.11 -56.04 L 181.36 -56.04 " transform="matrix(0.991, 0, 0, -0.991, -0.619, -0.878)"/>
 <path fill="#1f2328" stroke-width="0.921" stroke="#1f2328" stroke-miterlimit="10" d="M 4.1 0 L 1.53 0.94 L 2.39 0 L 1.53 -0.94 Z M 4.1 0 " transform="matrix(0.991, 0, 0, -0.991, 176.976, 54.664)"/>
-<path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 4.31 -56.04 L 194.4 -56.04 " transform="matrix(0.991, 0, 0, -0.991, -0.619, -0.878)"/>
 <path fill="#dddedf" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 269.95 -59.92 L 367.43 -59.92 L 367.43 -52.13 L 269.95 -52.13 Z M 269.95 -59.92 " transform="matrix(0.991, 0, 0, -0.991, -0.619, -0.878)"/>
+<path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 269.95 -99.89 L 269.95 -12.16 " transform="matrix(0.991, 0, 0, -0.991, -0.619, -0.878)"/>
+<path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 367.43 -99.89 L 367.43 -12.16 " transform="matrix(0.991, 0, 0, -0.991, -0.619, -0.878)"/>
 <path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 367.43 -56.04 L 367.43 -22.77 " transform="matrix(0.991, 0, 0, -0.991, -0.619, -0.878)"/>
 <path fill="#1f2328" d="M 363.54 19.77 L 362.61 22.32 L 363.54 21.46 L 364.47 22.32 Z M 363.54 19.77 "/>
 <g clip-path="url(#clip-1)">
@@ -77,8 +79,6 @@
 </g>
 <path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 269.95 -56.04 L 269.95 -89.28 " transform="matrix(0.991, 0, 0, -0.991, -0.619, -0.878)"/>
 <path fill="#1f2328" stroke-width="0.921" stroke="#1f2328" stroke-miterlimit="10" d="M 4.1 0 L 1.53 0.94 L 2.39 0 L 1.53 -0.94 Z M 4.1 0 " transform="matrix(0, 0.991, 0.991, 0, 266.923, 85.466)"/>
-<path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 269.95 -99.89 L 269.95 -12.16 " transform="matrix(0.991, 0, 0, -0.991, -0.619, -0.878)"/>
-<path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 367.43 -99.89 L 367.43 -12.16 " transform="matrix(0.991, 0, 0, -0.991, -0.619, -0.878)"/>
 <path fill="none" stroke-width="0.498" stroke="#4b5563" stroke-miterlimit="10" d="M 272.53 -14.6 L 364.85 -14.6 " transform="matrix(0.991, 0, 0, -0.991, -0.619, -0.878)"/>
 <path fill="#4b5563" stroke-width="0.498" stroke="#4b5563" stroke-miterlimit="10" d="M 3.4 0 L 0.82 0.93 L 1.68 0 L 0.82 -0.93 Z M 3.4 0 " transform="matrix(-0.991, 0, 0, 0.991, 271.02, 13.59)"/>
 <path fill="#4b5563" stroke-width="0.498" stroke="#4b5563" stroke-miterlimit="10" d="M 3.4 0 L 0.82 0.93 L 1.68 0 L 0.82 -0.93 Z M 3.4 0 " transform="matrix(0.991, 0, 0, -0.991, 359.441, 13.59)"/>

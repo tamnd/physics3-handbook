@@ -4,7 +4,7 @@ with 1.57 kN, the support pushes up with 2.45 kN, the weights are 0.29 kN and 0.
 wall, 1.8 m out and 0.6 m in, with a load W at its end: the wall pushes up with 4W at its face and down with 3W at the
 inner end, from the torques about the face and the sum of the forces."""
 
-from _m1_10 import BODY, G, NORMAL, PUSH, WEIGHT, beam, cg_mark, dim, force, ground, person
+from _m1_10 import BODY, G, NORMAL, SUPPORT, WEIGHT, beam, cg_mark, dim, force, ground, person
 
 from phb.figlib import FULL, figure, style, tint
 
@@ -32,13 +32,13 @@ def cantilever(c):
     y = 0.55
     c.polygon([(-0.3, 0.0), (xs + 0.15, 0.0), (xs + 0.15, y - 0.18), (-0.3, y - 0.18)], fill=tint("ink", 0.9),
               color="ink", width=style.VECTOR)
-    ground(c, -0.4, x1 + 0.2, 0.0, step=0.2, depth=0.1)
+    ground(c, -0.4, x1 + 0.2, 0.0, step=0.2, depth=0.06)
     c.polygon([(xs - 0.07, y - 0.18), (xs + 0.07, y - 0.18), (xs, y - 0.07)], fill=tint("ink", 0.6), color="ink",
               width=style.VECTOR)
     c.segment((0.05, y - 0.18), (0.05, y - 0.07), color="ink", width=style.CURVE)
     beam(c, 0.0, x1, y, h=0.07, fill=BODY)
     person(c, (x1 - 0.1, y), h=0.6)
-    force(c, (0.05, y - 0.07), (0, -K * FBOLT), "1.57\\,\\mathrm{kN}", color=PUSH, pos="left")
+    force(c, (0.05, y - 0.07), (0, -K * FBOLT), "1.57\\,\\mathrm{kN}", color=SUPPORT, pos="left")
     force(c, (xs, y), (0, K * FSUP), "2.45\\,\\mathrm{kN}", color=NORMAL, pos="right")
     force(c, (x1 / 2, y - 0.035), (0, -K * MB * G), "0.29\\,\\mathrm{kN}", color=WEIGHT, pos="right")
     force(c, (x1 - 0.1, y - 0.07), (0, -K * MD * G), "0.59\\,\\mathrm{kN}", color=WEIGHT, pos="right")

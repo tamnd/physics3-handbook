@@ -50,8 +50,8 @@ def truss(c):
     pin(c, (0.0, -0.045), size=0.13, hatch=True)
     pin(c, (span, -0.045), size=0.13, hatch=True)
     force(c, add(t, (0, 0.6)), (0, -0.55), "2.0\\,\\mathrm{kN}", color=WEIGHT, pos="right", at=0.0)
-    force(c, (-0.25, -0.5), (0, 0.4), "1.0\\,\\mathrm{kN}", color=NORMAL, pos="left", at=0.0)
-    force(c, (span + 0.25, -0.5), (0, 0.4), "1.0\\,\\mathrm{kN}", color=NORMAL, pos="right", at=0.0)
+    force(c, (0.0, -0.72), (0, 0.4), "1.0\\,\\mathrm{kN}", color=NORMAL, pos="left", at=0.0)   # under the wall
+    force(c, (span, -0.72), (0, 0.4), "1.0\\,\\mathrm{kN}", color=NORMAL, pos="right", at=0.0)
     c.angle(a, b, t, label="30^\\circ", r=18)
     c.text((span / 2, -0.85), "(a)", pos="center")
     # (b) the top joint

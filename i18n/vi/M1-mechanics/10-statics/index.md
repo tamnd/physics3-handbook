@@ -1,7 +1,7 @@
 ---
 title: Tĩnh học
 source: content/M1-mechanics/10-statics/index.md
-source_hash: "1d401ebc"
+source_hash: "0aeaab3a"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Hãy dựa một cây thước vào thành một cái hộp, như @fig:opening-l
 
 Trong chương này không có gì chuyển động, và đó chính là chủ đề của chương. Một vật đứng yên có gia tốc bằng không, nên các định luật Newton cho ta các phương trình, chứ không cho chuyển động. Các lực tác dụng lên vật phải có tổng bằng không, và tác dụng làm quay của chúng, tức các mômen lực, cũng phải có tổng bằng không. Trong mặt phẳng, đó là ba phương trình. Với ba phương trình này, bạn tìm được lực trong sợi cáp giữ một tấm biển, tải trọng trên mỗi gối đỡ của một cây cầu và lực kéo của cơ trong cánh tay bạn. Bạn cũng tìm được góc mà tại đó cây thước bị trượt. Cũng các phương trình đó cho thấy chúng dừng lại ở đâu: một cái bàn bốn chân có nhiều lực chưa biết hơn số phương trình, và mô hình vật rắn của chương này không thể cho biết các chân chia nhau tải trọng như thế nào.
 
-Câu hỏi cuối cùng là một vật đang đứng yên có còn đứng yên sau một cú đẩy nhẹ hay không. Một cái hộp bị nghiêng ít sẽ ngả trở lại; một cái hộp bị nghiêng nhiều sẽ đổ. Độ cao của trọng tâm quyết định trường hợp nào xảy ra, thông qua giản đồ năng lượng của Chương 6. Tháp nghiêng Pisa đã đứng suốt tám thế kỉ ở gần giới hạn đó.
+Câu hỏi cuối cùng là một vật đang đứng yên có còn đứng yên sau một cú đẩy nhẹ hay không. Một cái hộp bị nghiêng ít sẽ ngả trở lại; một cái hộp bị nghiêng nhiều sẽ đổ. Độ cao của trọng tâm quyết định trường hợp nào xảy ra, thông qua giản đồ năng lượng của Chương 6. Tháp nghiêng Pisa nghiêng dần thêm suốt tám thế kỉ. Tháp đã gần sụp đổ ở một độ nghiêng thấp hơn nhiều so với giới hạn của một tòa tháp cứng, vì lớp đất dưới tháp bị lún.
 
 ## Mục tiêu
 

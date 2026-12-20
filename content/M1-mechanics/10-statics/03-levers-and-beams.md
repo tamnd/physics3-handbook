@@ -16,10 +16,10 @@ If the forces are not at a right angle to the bar, $d_1$ and $d_2$ are the lever
 
 The **law of the lever** is @eq:lever-law: the forces on a lever at rest are in the inverse ratio of their lever arms. A long arm on your side and a short arm on the side of the load give a large force on the load. The lever does not give energy for free. When the bar turns by a small angle, your end moves $d_1/d_2$ times as far as the load, so the work $F_1 d_1\,\Delta\theta$ that you do equals the work $F_2 d_2\,\Delta\theta$ done on the load.
 
-@fig:lever-law shows the three places of the fulcrum. In a [crowbar]{.idx} or a see-saw the fulcrum lies between the two forces. In a [wheelbarrow]{.idx} the load lies between the fulcrum, the axle, and your hands, so you lift less than the load. In tweezers and in your forearm the effort lies between the fulcrum and the load, so the effort is larger than the load, and the load moves farther and faster than the effort.
+@fig:lever-law shows the three places of the fulcrum. In a [crowbar]{.idx} or a see-saw the fulcrum lies between the two forces. In a [wheelbarrow]{.idx} the load lies between the fulcrum at the axle and your hands, so you lift less than the load. In tweezers and in your forearm the effort lies between the fulcrum and the load, so the effort is larger than the load, and the load moves farther and faster than the effort.
 
 ::: figure fig:lever-law {fig=m1-10-lever-law width=1}
-Three levers. (a) A crowbar: the fulcrum is between the effort $F_1$ and the load $F_2$. (b) A wheelbarrow: the load is between the fulcrum, the axle, and the effort. (c) The forearm: the effort of the muscle is between the fulcrum, the elbow, and the load in the hand. In each panel the lever arms are to one scale and the forces to another, and $F_1 d_1 = F_2 d_2$. Panels (b) and (c) use the numbers of the text.
+Three levers. (a) A crowbar: the fulcrum is between the effort $F_1$ and the load $F_2$. (b) A wheelbarrow: the load is between the fulcrum at the axle and the effort. (c) The forearm: the effort of the muscle is between the fulcrum at the elbow and the load in the hand. In each panel the lever arms are to one scale and the forces to another, and $F_1 d_1 = F_2 d_2$. Panels (b) and (c) use the numbers of the text.
 :::
 
 A wheelbarrow carries $\qty{60}{kg}$ of sand whose centre of gravity is $\qty{0.40}{m}$ in front of the axle, measured along the ground, and you hold the handles $\qty{1.30}{m}$ from the axle. Your hands lift $\qty{60}{kg} \times \const{g} \times \qty{0.40}{m}/\qty{1.30}{m} = \qty{181}{N}$, the weight of $\qty{18}{kg}$. The wheel carries the rest.
@@ -48,7 +48,7 @@ The equations of @ex:beam-two-loads are linear in the unknowns, as are all the e
 
 Now let one load move. A plank of $\qty{4.0}{m}$ and $\qty{30}{kg}$ rests on two supports at $\qty{0.50}{m}$ and $\qty{3.00}{m}$ from its left end, so that $\qty{1.00}{m}$ of it sticks out on the right. A person of $\qty{60}{kg}$ walks along it. The torques about each support give each force as a linear function of the position $x$ of the person, as @fig:beam-two-supports shows. As the person walks past the right support, the force of the left support falls. It reaches zero at
 $$ x = \qty{3.00}{m} + \frac{\qty{30}{kg}}{\qty{60}{kg}} \times \qty{1.00}{m} = \qty{3.50}{m} . $$
-Beyond that point the left support would have to pull down, and it cannot. The plank tips about the right support, and the person falls with it, $\qty{0.50}{m}$ before the end.
+At this point the torques of the person and of the plank about the right support cancel. The weight of the plank acts at its middle, $\qty{1.00}{m}$ to the left of that support, and the person is $x - \qty{3.00}{m}$ to the right of it. Beyond that point the left support would have to pull down, and it cannot. The plank tips about the right support, and the person falls with it, $\qty{0.50}{m}$ before the end.
 
 ::: figure fig:beam-two-supports {fig=m1-10-beam-two-supports width=1 interactive=beam-two-supports}
 A plank of $\qty{30}{kg}$ on two supports, with a person of $\qty{60}{kg}$ at the position $x$. (a) The plank, with the person at three positions. (b) The forces $F_A$ and $F_B$ of the supports against $x$. They are straight lines that add up to the constant $\qty{883}{N}$. $F_A$ reaches zero at $x = \qty{3.50}{m}$, where the plank starts to tip. On the site you drag the person along the plank and watch the two forces; past $\qty{3.50}{m}$ the plank tips.
@@ -94,7 +94,7 @@ so $F_m = \qty{467}{N}$. The load by itself would need $\qty{405}{N}$, $8.25$ ti
 (a) The bones of the arm, the biceps and a load in the hand, with the forearm level. (b) The free-body diagram of the forearm and the hand. The muscle pulls up with $F_m$ at $\qty{4.0}{cm}$ from the elbow, and the joint force $F_e$ acts at the elbow. The weight of the forearm acts at $\qty{17}{cm}$, and the weight of the load at $\qty{33}{cm}$. The arrows are to scale; the muscle force is more than nine times the weight of the load.
 :::
 
-A muscle that pulls near the joint is weak for holding a load, but it moves the hand eight times as far and as fast as it shortens. Animals that run or throw use this trade. The large joint force is why the cartilage of the elbow and of the knee wears out with age.
+A muscle that pulls near the joint is weak for holding a load, but it moves the hand eight times as far and as fast as it shortens. Animals that run or throw use this trade. The large joint force is one reason why the cartilage of the elbow and of the knee wears out with age.
 
 ## A frame of triangles
 

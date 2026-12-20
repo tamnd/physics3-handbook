@@ -1,14 +1,14 @@
 ---
 title: Ghi chú
 source: content/M1-mechanics/10-statics/notes.md
-source_hash: "7cbf224f"
+source_hash: "a77447e7"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
 
 ## Lịch sử
 
-Tĩnh học là phần lâu đời nhất của cơ học mà ngày nay đọc vẫn thấy là vật lí. Vào thế kỉ thứ ba trước Công nguyên, Archimedes ở Syracuse viết *On the Equilibrium of Planes*. Ông lấy làm tiên đề rằng các trọng lượng bằng nhau ở các khoảng cách bằng nhau thì cân bằng, còn các trọng lượng không bằng nhau ở các khoảng cách bằng nhau thì không, và từ đó ông chứng minh định luật đòn bẩy, @eq:lever-law. Trong cùng tác phẩm đó, ông tìm được trọng tâm của một tam giác và của một hình bình hành. Một tác giả đời sau, Pappus ở Alexandria, gán cho ông câu nói nổi tiếng “hãy cho tôi một chỗ đứng, tôi sẽ nâng cả Trái Đất”.
+Tĩnh học là phần lâu đời nhất của cơ học mà ngày nay đọc vẫn thấy là vật lí. Vào thế kỉ thứ ba trước Công nguyên, Archimedes ở Syracuse viết *On the Equilibrium of Planes*. Ông lấy làm tiên đề rằng các trọng lượng bằng nhau ở các khoảng cách bằng nhau thì cân bằng, còn các trọng lượng bằng nhau ở các khoảng cách không bằng nhau thì không, và từ đó ông chứng minh định luật đòn bẩy, @eq:lever-law. Trong cùng tác phẩm đó, ông tìm được trọng tâm của một tam giác và của một hình bình hành. Một tác giả đời sau, Pappus ở Alexandria, gán cho ông câu nói nổi tiếng “hãy cho tôi một chỗ đứng, tôi sẽ nâng cả Trái Đất”.
 
 Gần hai nghìn năm sau, năm 1586, kĩ sư người Flanders Simon Stevin xuất bản *De Beghinselen der Weeghconst*, tức những nguyên lí của nghệ thuật cân. Ông tìm lực giữ một vật trên một mặt dốc nhẵn bằng một thí nghiệm tưởng tượng. Một chuỗi hạt khép kín vắt qua một hình tam giác không tự quay, vì nếu nó quay thì nó sẽ quay mãi mãi. Từ đó ông rút ra định luật mặt phẳng nghiêng và một dạng ban đầu của quy tắc cộng lực như cộng vectơ. Ông thích lập luận này đến mức đặt hình vẽ chuỗi hạt lên trang bìa cuốn sách của mình. Bộ bài giảng Feynman kể lại câu chuyện và dùng lập luận này [@feynman1963, Chương 4]. Năm 1687, Pierre Varignon chứng minh rằng mômen của tổng các lực đặt tại một điểm bằng tổng các mômen của chúng, quy tắc nằm sau mỗi phương trình mômen lực của chương này.
 
@@ -16,7 +16,7 @@ Tháp Pisa cho thấy mô hình vật rắn đưa bạn đi được bao xa. Th�
 
 ## Ứng dụng ngày nay
 
-Mỗi tòa nhà, cây cầu và cần trục đều bắt đầu như một bài toán tĩnh học: các tải trọng, các lực đỡ và lực trong mỗi thanh, như trong @ex:beam-two-loads và @ex:roof-truss. Các kĩ sư thêm một hệ số an toàn rồi kiểm tra ứng suất trong mỗi thanh so với độ bền của vật liệu, như trên @fig:stress-strain. Bảng tải trọng trong cabin của mỗi cần trục được lập từ phương trình mômen lực của @exr:tower-crane. Trong y học và thể thao, các lực tác dụng lên khớp và cơ, như trong @ex:biceps và @exr:knee-squat, giải thích vì sao nâng vật khi lưng cong gây đau và cách thiết kế dụng cụ và ghế ngồi để giảm tải. Các robot đi bộ giữ điểm nằm dưới trọng tâm của chúng ở bên trong mặt chân đế của bàn chân, như trong @sec:stability. Các quy tắc an toàn cho thang, như quy tắc bốn trên một, đến từ @eq:ladder-climber với một khoảng an toàn lớn. Lí do là một người ở gần đỉnh cần nhiều ma sát nhất, và một sàn ướt hay bụi cho ít ma sát hơn nhiều so với một sàn khô. Xe buýt và xe tải được thử trên một bệ nghiêng sang bên, như trong @ex:bus-tipping, và các quy định về hàng hóa trên nóc xe đến từ góc lật.
+Mỗi tòa nhà, cây cầu và cần trục đều bắt đầu như một bài toán tĩnh học: các tải trọng, các lực đỡ và lực trong mỗi thanh, như trong @ex:beam-two-loads và @ex:roof-truss. Các kĩ sư thêm một hệ số an toàn rồi kiểm tra ứng suất trong mỗi thanh so với độ bền của vật liệu, như trên @fig:stress-strain. Bảng tải trọng trong cabin của mỗi cần trục được lập từ phương trình mômen lực của @exr:tower-crane. Trong y học và thể thao, các lực tác dụng lên khớp và cơ, như trong @ex:biceps và @exr:knee-squat, giải thích vì sao nâng vật khi lưng cong gây đau và cách thiết kế dụng cụ và ghế ngồi để giảm tải. Các robot đi bộ chậm giữ điểm nằm dưới trọng tâm của chúng ở bên trong mặt chân đế của bàn chân, như trong @sec:stability. Các quy tắc an toàn cho thang, như quy tắc bốn trên một, đến từ @eq:ladder-climber với một khoảng an toàn lớn. Lí do là một người ở gần đỉnh cần nhiều ma sát nhất, và một sàn ướt hay bụi cho ít ma sát hơn nhiều so với một sàn khô. Xe buýt và xe tải được thử trên một bệ nghiêng sang bên, như trong @ex:bus-tipping, và các quy định về hàng hóa trên nóc xe đến từ góc lật.
 
 ## Các sách khác
 

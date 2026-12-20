@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/M1-mechanics/10-statics/exercises.md
-source_hash: "a3aba8da"
+source_hash: "b40676b8"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
@@ -71,7 +71,7 @@ Một người thợ sơn muốn đứng ở đầu ngoài của một tấm vá
 ## Thang, sự lật và tính bền của cân bằng
 
 ::: exercise exr:fridge-tilt {level=1 kind=computation}
-Một tủ lạnh đầy đồ có chiều sâu $\qty{0.60}{m}$ và chiều cao $\qty{1.80}{m}$, có trọng tâm ở tâm của nó. Bạn nghiêng nó ra sau lên cạnh sau để đặt một xe đẩy xuống dưới. (a) Ở góc nghiêng nào thì nó lật ra sau? (b) Góc đó có thay đổi không nếu bạn lấy thức ăn ra, để khối lượng giảm nhưng trọng tâm vẫn ở tâm? (c) Động cơ ở đáy làm trọng tâm thấp hơn tâm. Điều này làm góc lật lớn hơn hay nhỏ hơn?
+Một tủ lạnh đầy đồ có chiều sâu $\qty{0.70}{m}$ và chiều cao $\qty{1.80}{m}$, có trọng tâm ở tâm của nó. Bạn nghiêng nó ra sau lên cạnh sau để đặt một xe đẩy xuống dưới. (a) Ở góc nghiêng nào thì nó lật ra sau? (b) Góc đó có thay đổi không nếu bạn lấy thức ăn ra, để khối lượng giảm nhưng trọng tâm vẫn ở tâm? (c) Động cơ ở đáy làm trọng tâm thấp hơn tâm. Điều này làm góc lật lớn hơn hay nhỏ hơn?
 :::
 
 ::: exercise exr:ladder-person {level=2 kind=computation}

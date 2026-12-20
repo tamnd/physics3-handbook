@@ -7,7 +7,7 @@ from _m1_10 import WEIGHT, add, cg_mark, ground, polar
 
 from phb.figlib import HALF, figure, style, tint
 
-H, R_DRAW, N, TILT = 2.4, 1.5, 8, 14.0   # height in units of the drawing, R in units of H, slices, tilt in degrees
+H, R_DRAW, N, TILT = 2.4, 1.5, 7, 14.0   # height in units of the drawing, R in units of H, slices, tilt in degrees
 
 
 def zcg(h, r, n=20000):
@@ -27,8 +27,8 @@ assert abs(100 * (1 - (R_EARTH / (R_EARTH + H_REAL)) ** 2) - 0.026) < 0.0005
 ZG = zcg(H, R_DRAW * H)
 assert ZG < H / 2
 
-ALT = ("A tall uniform tower, tilted a little to the right, on the ground. Eight arrows point straight down from the "
-       "middles of eight equal slices of the tower; they get shorter toward the top. A mark CM is at half the "
+ALT = ("A tall uniform tower, tilted a little to the right, on the ground. Seven arrows point straight down from the "
+       "middles of seven equal slices of the tower; they get shorter toward the top. A mark CM is at half the "
        "height of the tower and a mark G is a little lower on its axis. A note says the drawing is not to scale.")
 
 
@@ -36,7 +36,6 @@ ALT = ("A tall uniform tower, tilted a little to the right, on the ground. Eight
 def tower(c):
     w = 0.45
     u = polar(1, 90 - TILT)                 # along the axis of the tower
-    n = polar(1, -TILT)                     # across it, to the right
     foot = (0.0, 0.0)
     ground(c, -0.9, 1.6, 0.0, step=0.2, depth=0.12)
     a, b = add(foot, polar(-w / 2, -TILT)), add(foot, polar(w / 2, -TILT))
@@ -49,13 +48,14 @@ def tower(c):
         z = H * (i + 0.5) / N
         g = (R_DRAW * H) ** 2 / (R_DRAW * H + z) ** 2
         p = add(foot, (u[0] * z, u[1] * z))
-        c.arrow(add(p, (0, 0.13 * g)), add(p, (0, -0.13 * g)), color=WEIGHT, width=style.VECTOR)
+        c.arrow(p, add(p, (0, -0.2 * g)), color=WEIGHT, width=style.VECTOR)
     cm = (u[0] * H / 2, u[1] * H / 2)
     gp = (u[0] * ZG, u[1] * ZG)
+    e = (w / 2 / u[1], 0.0)                # level leaders to the right face, not along the slice lines
     c.point(cm, r=2.0)
-    c.label(add(cm, (n[0] * w / 2, n[1] * w / 2)), "\\mathrm{CM}", pos="right")
-    c.segment(cm, add(cm, (n[0] * w / 2, n[1] * w / 2)), color="muted", width=style.CONSTR)
+    c.segment(cm, add(cm, e), color="muted", width=style.CONSTR)
+    c.label(add(cm, e), "\\mathrm{CM}", pos="right")
     cg_mark(c, gp, r=0.05)
-    c.segment(gp, add(gp, (n[0] * w / 2, n[1] * w / 2)), color="muted", width=style.CONSTR)
-    c.label(add(gp, (n[0] * w / 2, n[1] * w / 2)), "G", pos="right")
+    c.segment(gp, add(gp, e), color="muted", width=style.CONSTR)
+    c.label(add(gp, e), "G", pos="right")
     c.text((0.35, -0.35), "not to scale", pos="center", color="mutedtext")

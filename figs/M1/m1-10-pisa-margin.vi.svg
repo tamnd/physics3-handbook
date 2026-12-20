@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.48pt" height="164.12pt" viewBox="0 0 356.48 164.12">
 <!-- figure m1-10-pisa-margin from figs/M1/m1-10-pisa-margin.py, function margin; fig:pisa-margin -->
-<metadata id="m3-figure">{"name": "m1-10-pisa-margin", "source": "figs/M1/m1-10-pisa-margin.py", "function": "margin", "labels": ["fig:pisa-margin"], "sha256": "662eb4647fbb08f49e3b5c89eb7a0e7d99b3c153f5f8099bed7d9f734db62c8b", "alt": "A graph of the reduction of the tilt of the Tower of Pisa toward the north, in arc seconds from -400 to 2200, against the year from 1990 to 2010. Shaded bands mark the works: a narrow band in 1993 for the lead, a narrow band in 1999 for the first stage of soil removal, a wide band from 2000 to 2001 for the full soil removal, and a narrow band in 2002 for the drainage. Dots with small error bars are at 0 in mid 1993, 60 at the start of 1994, 1880 in mid 2002 and 1948 in 2008. A thin line joins the dots. A dashed line falls slowly below zero from 1993: the trend of 1990, a growth of the tilt of 6 arc seconds a year."}</metadata>
+<metadata id="m3-figure">{"name": "m1-10-pisa-margin", "source": "figs/M1/m1-10-pisa-margin.py", "function": "margin", "labels": ["fig:pisa-margin"], "sha256": "c11786b932627499864b51aa6dcbb9eec0e4813239b86e0c7f20571c770617ba", "alt": "A graph of the reduction of the tilt of the Tower of Pisa toward the north, in arc seconds from -400 to 2200, against the year from 1990 to 2010. Shaded bands mark the works: a narrow band in 1993 for the lead, a narrow band in 1999 for the first stage of soil removal, a wide band from 2000 to 2001 for the full soil removal, and a narrow band in 2002 for the drainage. Dots with small error bars are at 0 in mid 1993, 60 at the start of 1994, 1880 in mid 2002 and 1948 in 2008. A thin line joins the dots. A dashed line falls slowly below zero from 1993: the trend of 1990, a growth of the tilt of 6 arc seconds a year."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -242,26 +242,26 @@
 <use xlink:href="#glyph-0-14" x="187.895" y="24.582"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-0-15" x="188.271" y="146.744"/>
-<use xlink:href="#glyph-0-16" x="192.641" y="146.744"/>
+<use xlink:href="#glyph-0-15" x="223.826" y="146.744"/>
+<use xlink:href="#glyph-0-16" x="228.196" y="146.744"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-0-9" x="199.607" y="146.744"/>
-<use xlink:href="#glyph-0-17" x="204.405" y="146.744"/>
-<use xlink:href="#glyph-0-18" x="209.141" y="146.744"/>
-<use xlink:href="#glyph-0-0" x="213.609" y="146.744"/>
-<use xlink:href="#glyph-0-5" x="218.443" y="146.744"/>
+<use xlink:href="#glyph-0-9" x="235.162" y="146.744"/>
+<use xlink:href="#glyph-0-17" x="239.96" y="146.744"/>
+<use xlink:href="#glyph-0-18" x="244.696" y="146.744"/>
+<use xlink:href="#glyph-0-0" x="249.164" y="146.744"/>
+<use xlink:href="#glyph-0-5" x="253.998" y="146.744"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-0-0" x="225.132" y="146.744"/>
-<use xlink:href="#glyph-0-1" x="229.966" y="146.744"/>
-<use xlink:href="#glyph-0-2" x="234.041" y="146.744"/>
+<use xlink:href="#glyph-0-0" x="260.687" y="146.744"/>
+<use xlink:href="#glyph-0-1" x="265.52" y="146.744"/>
+<use xlink:href="#glyph-0-2" x="269.596" y="146.744"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-0-19" x="243.317" y="146.744"/>
-<use xlink:href="#glyph-0-20" x="247.464" y="146.744"/>
-<use xlink:href="#glyph-0-20" x="251.611" y="146.744"/>
-<use xlink:href="#glyph-0-21" x="255.758" y="146.744"/>
+<use xlink:href="#glyph-0-19" x="278.871" y="146.744"/>
+<use xlink:href="#glyph-0-20" x="283.019" y="146.744"/>
+<use xlink:href="#glyph-0-20" x="287.166" y="146.744"/>
+<use xlink:href="#glyph-0-21" x="291.313" y="146.744"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-2" x="266.685" y="38.753"/>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.41pt" height="122.81pt" viewBox="0 0 376.41 122.81">
 <!-- figure m1-10-lever-law from figs/M1/m1-10-lever-law.py, function levers; fig:lever-law -->
-<metadata id="m3-figure">{"name": "m1-10-lever-law", "source": "figs/M1/m1-10-lever-law.py", "function": "levers", "labels": ["fig:lever-law"], "sha256": "83eb8fc1691b47390aff221d45f669a03cfda893fe871655c7d1dcb314e69ff1", "alt": "Three levers side by side. (a) A crowbar: a long bar rests on a small fulcrum near its right end, and the end lifts a stone. The hand pushes down with F_1 at the distance d_1 to the left of the fulcrum, and the stone pushes down with the larger F_2 at the short distance d_2 to the right. (b) A wheelbarrow: the axle of the wheel is the fulcrum at the left, the load F_2 pushes down 0.40 metres from it, and the hands lift up with F_1 1.30 metres from it. (c) The forearm: the elbow is the fulcrum at the left, the muscle pulls up with a long arrow F_1 only 4 centimetres from it, and the load in the hand pushes down with a short arrow F_2 33 centimetres from it."}</metadata>
+<metadata id="m3-figure">{"name": "m1-10-lever-law", "source": "figs/M1/m1-10-lever-law.py", "function": "levers", "labels": ["fig:lever-law"], "sha256": "7ca62130860293cd97b57023de25786effa3ae9c84f9bdcb0718d6699dd01bcb", "alt": "Three levers side by side. (a) A crowbar: a long bar rests on a small fulcrum near its right end, and the end lifts a stone. The hand pushes down with F_1 at the distance d_1 to the left of the fulcrum, and the stone pushes down with the larger F_2 at the short distance d_2 to the right. (b) A wheelbarrow: the axle of the wheel is the fulcrum at the left, the load F_2 pushes down 0.40 metres from it, and the hands lift up with F_1 1.30 metres from it. (c) The forearm: the elbow is the fulcrum at the left, the muscle pulls up with a long arrow F_1 only 4 centimetres from it, and the load in the hand pushes down with a short arrow F_2 33 centimetres from it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -99,10 +99,10 @@
 <path fill="#ffffff" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 169.57 -66.59 C 169.57 -65.93 169.04 -65.4 168.38 -65.4 C 167.72 -65.4 167.19 -65.93 167.19 -66.59 C 167.19 -67.24 167.72 -67.78 168.38 -67.78 C 169.04 -67.78 169.57 -67.24 169.57 -66.59 Z M 169.57 -66.59 " transform="matrix(0.998, 0, 0, -0.998, -2.59, 1.139)"/>
 <path fill="#e0e0e1" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 168.38 -61.88 L 243.87 -61.88 L 243.87 -59.05 L 168.38 -59.05 Z M 168.38 -61.88 " transform="matrix(0.998, 0, 0, -0.998, -2.59, 1.139)"/>
 <path fill="#c9ced6" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 173.12 -59.05 L 215.58 -59.05 L 220.28 -44.42 L 166.03 -44.42 Z M 173.12 -59.05 " transform="matrix(0.998, 0, 0, -0.998, -2.59, 1.139)"/>
-<path fill="none" stroke-width="1.196" stroke="#1d4ed8" stroke-miterlimit="10" d="M 191.62 -44.42 L 191.62 -74.15 " transform="matrix(0.998, 0, 0, -0.998, -2.59, 1.139)"/>
-<path fill="#1d4ed8" stroke-width="0.921" stroke="#1d4ed8" stroke-miterlimit="10" d="M 4.1 0 L 1.53 0.94 L 2.4 0 L 1.53 -0.94 Z M 4.1 0 " transform="matrix(0, 0.998, 0.998, 0, 188.734, 73.01)"/>
-<path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 243.87 -59.05 L 243.87 -52.17 " transform="matrix(0.998, 0, 0, -0.998, -2.59, 1.139)"/>
-<path fill="#1f2328" stroke-width="0.921" stroke="#1f2328" stroke-miterlimit="10" d="M 4.1 0 L 1.53 0.94 L 2.39 0 L 1.53 -0.94 Z M 4.1 0 " transform="matrix(0, -0.998, -0.998, 0, 240.895, 55.383)"/>
+<path fill="none" stroke-width="1.196" stroke="#1d4ed8" stroke-miterlimit="10" d="M 191.62 -51.73 L 191.62 -74.38 " transform="matrix(0.998, 0, 0, -0.998, -2.59, 1.139)"/>
+<path fill="#1d4ed8" stroke-width="0.921" stroke="#1d4ed8" stroke-miterlimit="10" d="M 4.1 0 L 1.53 0.94 L 2.4 0 L 1.53 -0.94 Z M 4.1 0 " transform="matrix(0, 0.998, 0.998, 0, 188.734, 73.236)"/>
+<path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 243.87 -59.05 L 243.87 -54.35 " transform="matrix(0.998, 0, 0, -0.998, -2.59, 1.139)"/>
+<path fill="#1f2328" stroke-width="0.921" stroke="#1f2328" stroke-miterlimit="10" d="M 4.1 0 L 1.53 0.94 L 2.39 0 L 1.53 -0.94 Z M 4.1 0 " transform="matrix(0, -0.998, -0.998, 0, 240.895, 57.562)"/>
 <path fill="none" stroke-width="0.498" stroke="#4b5563" stroke-miterlimit="10" d="M 170.96 -85.47 L 241.29 -85.47 " transform="matrix(0.998, 0, 0, -0.998, -2.59, 1.139)"/>
 <path fill="#4b5563" stroke-width="0.498" stroke="#4b5563" stroke-miterlimit="10" d="M 3.4 0 L 0.82 0.94 L 1.68 0 L 0.82 -0.94 Z M 3.4 0 " transform="matrix(-0.998, 0, 0, 0.998, 169.654, 86.471)"/>
 <path fill="#4b5563" stroke-width="0.498" stroke="#4b5563" stroke-miterlimit="10" d="M 3.4 0 L 0.82 0.94 L 1.68 0 L 0.82 -0.94 Z M 3.4 0 " transform="matrix(0.998, 0, 0, -0.998, 236.767, 86.471)"/>
@@ -171,16 +171,16 @@
 <use xlink:href="#glyph-2-8" x="75.592" y="116.82"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-0" x="177.4" y="80.42"/>
+<use xlink:href="#glyph-0-0" x="177.4" y="80.646"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-1" x="181.563" y="82.3"/>
+<use xlink:href="#glyph-1-1" x="181.563" y="82.526"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="229.59" y="51.891"/>
+<use xlink:href="#glyph-0-0" x="229.59" y="54.07"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="233.753" y="53.771"/>
+<use xlink:href="#glyph-1-0" x="233.753" y="55.951"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-0-1" x="199.673" y="80.68"/>
@@ -258,15 +258,15 @@
 <use xlink:href="#glyph-2-15" x="339.866" y="117.008"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-2-12" x="245.135" y="55.702"/>
-<use xlink:href="#glyph-2-16" x="249.719" y="55.702"/>
-<use xlink:href="#glyph-2-17" x="254.535" y="55.702"/>
-<use xlink:href="#glyph-2-18" x="259.289" y="55.702"/>
-<use xlink:href="#glyph-2-17" x="263.9" y="55.702"/>
+<use xlink:href="#glyph-2-12" x="242.758" y="73.325"/>
+<use xlink:href="#glyph-2-16" x="247.342" y="73.325"/>
+<use xlink:href="#glyph-2-17" x="252.158" y="73.325"/>
+<use xlink:href="#glyph-2-18" x="256.912" y="73.325"/>
+<use xlink:href="#glyph-2-17" x="261.522" y="73.325"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-2-11" x="270.891" y="55.702"/>
-<use xlink:href="#glyph-2-1" x="273.72" y="55.702"/>
-<use xlink:href="#glyph-2-15" x="277.812" y="55.702"/>
+<use xlink:href="#glyph-2-11" x="268.514" y="73.325"/>
+<use xlink:href="#glyph-2-1" x="271.343" y="73.325"/>
+<use xlink:href="#glyph-2-15" x="275.434" y="73.325"/>
 </g>
 </svg>

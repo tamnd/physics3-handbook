@@ -1,12 +1,12 @@
 ---
 title: Trọng tâm
 source: content/M1-mechanics/10-statics/02-centre-of-gravity.md
-source_hash: "6c42ddc4"
+source_hash: "5a142491"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
 
-Trọng lực kéo mọi hạt của một vật, nên trọng lượng không phải là một lực mà là rất nhiều lực nhỏ. Mỗi lực nhỏ đó có mômen lực riêng. Trong @ex:sign-cable, ta đặt toàn bộ trọng lượng của thanh tại điểm giữa của nó. Mục này cho thấy vì sao làm như vậy là đúng, tìm điểm đó cho một vật bất kì, và chỉ ra cách tìm nó bằng một sợi dây hay bằng hai cái cân nhà bếp.
+Trọng lực kéo mọi hạt của một vật, nên trọng lượng không phải là một lực mà là rất nhiều lực nhỏ. Mỗi lực nhỏ đó có mômen lực riêng. Trong @ex:sign-cable, ta đặt toàn bộ trọng lượng của thanh tại điểm giữa của nó. Mục này cho thấy vì sao làm như vậy là đúng, tìm điểm đó cho một vật bất kì, và chỉ ra cách tìm nó bằng một sợi dây hay bằng hai cái cân sức khỏe.
 
 ## Một điểm cho toàn bộ trọng lượng
 
@@ -24,7 +24,7 @@ Kết quả là mômen của một lực duy nhất $M\mathbf{g}$ đặt tại k
 **Trọng tâm** của một vật là điểm mà toàn bộ trọng lượng $M\mathbf{g}$ của vật có thể đặt vào đó và cho cùng lực và cùng mômen lực như trọng lượng của mọi phần của vật, đối với mọi điểm. Trong một trường đều, trọng tâm là khối tâm.
 :::
 
-Mọi vật trong cuốn sách này, trừ ở phần cuối của mục này, đều ở trong một trường đều, nên hai điểm này là một. Hai tên gọi giữ cho hai ý tưởng tách biệt. Khối tâm thuộc về chính vật: nó chuyển động như @der:cm-motion cho biết, và nó tồn tại cả trong không gian ở xa mọi hành tinh. Trọng tâm thuộc về vật nằm trong một trường: đó là nơi trọng lượng tác dụng.
+Mọi vật trong chương này, trừ ở phần cuối của mục này, đều ở trong một trường đều, nên hai điểm này là một. Hai tên gọi giữ cho hai ý tưởng tách biệt. Khối tâm thuộc về chính vật: nó chuyển động như @der:cm-motion cho biết, và nó tồn tại cả trong không gian ở xa mọi hành tinh. Trọng tâm thuộc về vật nằm trong một trường: đó là nơi trọng lượng tác dụng.
 
 ## Tìm trọng tâm bằng dây dọi
 
@@ -70,7 +70,7 @@ Tỉ số này là $0{,}98/1{,}75 = 0{,}56$, tức 56 phần trăm chiều cao c
 
 Một vật cao chịu một trường hơi yếu hơn ở đỉnh so với ở chân, vì $g$ giảm theo $1/r^2$ với khoảng cách $r$ tính từ tâm Trái Đất. Khi đó các phần ở trên nhẹ hơn một chút, và trọng tâm nằm thấp hơn khối tâm một chút. Thấp hơn bao nhiêu?
 
-Lấy một ngọn tháp đồng chất cao $H$ đặt trên mặt đất, và nghiêng nó đi một góc nhỏ $\theta$, như trên @fig:cg-tall-building. Một lát mỏng ở độ cao $z$ có trọng lượng $\mathrm{d}F = (M/H)\,g(z)\,\mathrm{d}z$ và cánh tay đòn $z\sin\theta$ đối với chân tháp. Tổng mômen lực bằng mômen của toàn bộ trọng lượng $F = \int\mathrm{d}F$ đặt ở độ cao
+Lấy một ngọn tháp đồng chất cao $H$ đặt trên mặt đất, và nghiêng nó đi một góc nhỏ $\theta$, như trên @fig:cg-tall-building. Coi trọng lượng của mọi lát là thẳng đứng và song song, và chỉ cho độ lớn của chúng thay đổi theo độ cao. Một lát mỏng ở độ cao $z$ có trọng lượng $\mathrm{d}F = (M/H)\,g(z)\,\mathrm{d}z$ và cánh tay đòn $z\sin\theta$ đối với chân tháp. Tổng mômen lực bằng mômen của toàn bộ trọng lượng $F = \int\mathrm{d}F$ đặt ở độ cao
 $$ z_\text{cg} = \frac{\int_0^H z\,g(z)\,\mathrm{d}z}{\int_0^H g(z)\,\mathrm{d}z} . $$
 Với $g(z) = g_0 R^2/(R + z)^2 \approx g_0(1 - 2z/R)$, trong đó $R$ là bán kính Trái Đất, các tích phân cho $z_\text{cg} \approx \tfrac12 H - H^2/(6R)$ đến bậc nhất theo $H/R$. Với một ngọn tháp đồng chất cao $\qty{830}{m}$, xấp xỉ chiều cao của tòa nhà cao nhất, trường ở đỉnh yếu hơn ở chân $0{,}026$ phần trăm, và $H^2/(6R) = (\qty{830}{m})^2/(6 \times \qty{6.371e6}{m}) = \qty{1.8}{cm}$. Trọng tâm nằm thấp hơn khối tâm, ở độ cao $\qty{415}{m}$, một khoảng $\qty{1.8}{cm}$.
 

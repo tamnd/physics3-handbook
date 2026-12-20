@@ -44,9 +44,10 @@ def data(c):
     f.axes(xlabel="\\text{predicted}", ylabel="\\text{measured}", xticks=ticks, yticks=ticks, xticklabels=lab,
            yticklabels=lab)
     c.curve([f(lo, lo), f(hi, hi)], color="muted", width=style.CTRL, dash="dashed")
-    for (name, *_, m, sm), (t, st), pos in zip(RUNS, PRED, ("below right", "below right", "above left")):
+    places = (("below right", 2.2), ("below right", 2.2), ("right", 10))   # clear of the dashed line
+    for (name, *_, m, sm), (t, st), (pos, gap) in zip(RUNS, PRED, places):
         f.errbar(t, m, sx=st, sy=sm, color="accent")
         f.point(t, m, color="accent", r=2.2)
-        c.text(f(t, m), name, pos=pos, color="ink", size="footnotesize")
-    c.text((3.2, 1.6), "simulated run,", pos="right", color="mutedtext")
-    c.text((3.2, 1.3), "not a measurement", pos="right", color="mutedtext")
+        c.text(f(t, m), name, pos=pos, color="ink", size="footnotesize", gap=gap)
+    c.text((3.2, 1.2), "simulated run,", pos="right", color="mutedtext")
+    c.text((3.2, 0.9), "not a measurement", pos="right", color="mutedtext")

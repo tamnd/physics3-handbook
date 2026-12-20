@@ -68,9 +68,9 @@ def fbd(c):
     force(c, foot, (0, K * NF), "F_N", color=NORMAL, pos="left")
     force(c, foot, (K * NW, 0), "F_f", color=FRICTION, pos="below")
     force(c, top, (-K * NW, 0), "F_w", color=NORMAL, pos="left")
-    force(c, top, (0, K * FW), "F_{f,w}", color=FRICTION, pos="right")
+    force(c, top, (0, K * FW), "F_{f,w}", color=FRICTION, pos="above right")
     c.point(foot, color="ink", r=2.0)
     c.label(foot, "O", pos="below left", gap=4)
-    c.segment((x0 + dx + 0.05, dy - 0.4), (x0 + dx + 0.05, dy + 0.3), color="muted", width=style.CONSTR,
+    c.segment((x0 + dx + 0.05, dy - 0.4), (x0 + dx + 0.05, dy + 0.05), color="muted", width=style.CONSTR,
               dash="dashed")
     c.text((x0 + 1.0, -0.45), "(b)", pos="center")

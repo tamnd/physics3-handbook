@@ -2,7 +2,7 @@
 title: Stability
 ---
 
-A body in equilibrium can lose it after a small push. A pencil balanced on its point falls; the same pencil on its side rolls a little and stops; a box tilted a little falls back. The three equations of @eq:three-equations do not tell these cases apart, because they hold at the instant of equilibrium only. To decide what happens after the push, look at the energy, as in @sec:energy-diagrams.
+A body in equilibrium can lose it after a small push. A pencil balanced on its point falls; the same pencil on its side rolls a little and stops; a box tilted a little falls back. The three equations of @eq:three-equations do not tell these cases apart, because they describe the position of equilibrium only, not the positions near it. To decide what happens after the push, look at the energy, as in @sec:energy-diagrams.
 
 ## The energy of the centre of gravity
 
@@ -12,7 +12,7 @@ In a uniform field the potential energy of a body is $U = Mgy_\mathrm{cg}$, wher
 The **stability of an equilibrium** tells what happens to a body after a small push. The equilibrium is stable if the body comes back toward it, [unstable]{.idx key="equilibrium!unstable"} if the body moves away from it, and [neutral]{.idx key="equilibrium!neutral"} if the body stays in the new position. For a rigid body in a uniform field, the height of the centre of gravity decides. The equilibrium is stable where this height has a minimum, unstable where it has a maximum, and neutral where it does not change.
 :::
 
-A cone on its base is stable, because each tilt lifts its centre of gravity. A cone on its point is unstable, because each tilt lowers it. A cone on its side is neutral: it rolls, and its centre of gravity stays at one height. These are the three cases of @def:stable-equilibrium, with the height of the centre of gravity as the potential energy.
+A cone on its base is stable, because each tilt lifts its centre of gravity. A cone on its point is unstable, because each tilt lowers it. A cone on its side is neutral: it rolls, and its centre of gravity stays at one height. These are the three cases of @sec:energy-diagrams, with the height of the centre of gravity as the potential energy.
 
 ## The tipping angle of a box
 
@@ -31,7 +31,7 @@ A box of width $b = \qty{0.40}{m}$ and height $h = \qty{0.80}{m}$ tilted about i
 
 The rise of the centre of gravity is the energy barrier that a push must give: $Mg\,(\tfrac12\sqrt{b^2 + h^2} - \tfrac12 h)$. A wide, low box has a large tipping angle and a high barrier. A tall, narrow box has a small tipping angle, and a small push tips it. The tipping angle depends on the shape only, not on the mass. The barrier grows with the mass, so a heavy box needs a larger push to tip, but it tips at the same angle.
 
-The rule holds for any body. The **base of support** of a body is the area on the ground inside the line around its points of contact. For a box it is the area of its bottom face, for a stool the triangle of its feet, and for a person the area of the two feet and the ground between them. A body on a level surface stands as long as the vertical line through its centre of gravity passes inside its base of support. It tips when the line passes the edge, and the angle at which this happens is its tipping angle. A person who carries a heavy bag in one hand leans the other way to keep the line inside the base. A walking robot keeps the point under its centre of gravity inside the area of the foot that stands on the ground.
+The rule holds for any body. The **base of support** of a body is the area on the ground inside the line around its points of contact. For a box it is the area of its bottom face, for a stool the triangle of its feet, and for a person the area of the two feet and the ground between them. A body on a level surface stands as long as the vertical line through its centre of gravity passes inside its base of support. It tips when the line passes the edge, and the angle at which this happens is its tipping angle. A person who carries a heavy bag in one hand leans the other way to keep the line inside the base. A robot that walks slowly keeps the point under its centre of gravity inside the area of the foot that stands on the ground.
 
 ::: example ex:bus-tipping (The tipping angle of a bus)
 A bus has its centre of gravity $\qty{1.2}{m}$ above the road, halfway between the wheels, and the track, the distance between the left and right wheels, is $\qty{2.5}{m}$. On a platform that tilts sideways, at what angle does it tip?

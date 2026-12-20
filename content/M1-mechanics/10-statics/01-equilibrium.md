@@ -71,7 +71,7 @@ The forces are vertical, so only the horizontal distances enter, and $Q$ gives t
 
 When all forces lie in one plane, the vector equations of @def:static-equilibrium become three equations for numbers:
 $$ \sum F_x = 0 , \qquad \sum F_y = 0 , \qquad \sum \tau_z = 0 \ \text{about one point.} $$ {#eq:three-equations}
-Three equations can fix at most three unknowns: the size and direction of the force at a [hinge]{.idx} (two numbers) and the tension in a cable, for example. You may replace one of the force equations by a torque equation about a second point, or both by torques about three points that are not on one line. The set stays equivalent to @eq:three-equations, and it is often shorter to solve.
+Three equations can fix at most three unknowns: the size and direction of the force at a [hinge]{.idx} (two numbers) and the tension in a cable, for example. You may replace one of the force equations by a torque equation about a second point. Then the line through the two points must not be at a right angle to the axis of the force equation that you keep. You may also replace both force equations by torques about three points that are not on one line. Each set stays equivalent to @eq:three-equations, and it is often shorter to solve.
 
 ## The method
 
@@ -90,7 +90,7 @@ The method on the sign of @ex:sign-cable. (1) The rod, cut free from the wall an
 ::: example ex:sign-cable (The tension in the cable of a sign)
 A uniform rod of length $\ell = \qty{1.20}{m}$ and mass $m_r = \qty{3.0}{kg}$ sticks out at a right angle from a wall, on a hinge. A sign of mass $m_s = \qty{8.0}{kg}$ hangs from the far end of the rod. A cable from the far end to the wall holds the rod level, at $40^\circ$ to the rod, as @fig:sign-cable shows. Find the tension in the cable and the force of the hinge on the rod.
 
-*Estimate.* Without the cable, the far end would carry about half the weight of the rod and all the weight of the sign, about $(1.5 + 8.0) \times \qty{10}{N} \approx \qty{95}{N}$. The cable pulls at a slope, so only its vertical part, $F_T\sin 40^\circ \approx 0.64\,F_T$, holds this up. So expect $F_T \approx \qty{150}{N}$.
+*Estimate.* A vertical cable at the far end would carry about half the weight of the rod and all the weight of the sign, about $(1.5 + 8.0) \times \qty{10}{N} \approx \qty{95}{N}$. The real cable pulls at a slope, so only its vertical part, $F_T\sin 40^\circ \approx 0.64\,F_T$, holds this up. So expect $F_T \approx \qty{150}{N}$.
 
 *Solution.* Put $x$ along the rod, away from the wall, and $y$ up. Four forces act on the rod: its weight $m_r g$ at its middle, the pull $m_s g$ of the sign at the far end, the tension $F_T$ along the cable toward the wall, and the hinge force. The hinge force has the components $H_x$ and $H_y$. Take the torques about the hinge. $H_x$ and $H_y$ have no lever arm there. The tension acts at the far end with the vertical part $F_T\sin 40^\circ$ and the lever arm $\ell$, and its horizontal part points at the hinge:
 $$ F_T \ell\sin 40^\circ - m_r g\,\tfrac12 \ell - m_s g\,\ell = 0 , $$

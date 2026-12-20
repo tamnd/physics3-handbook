@@ -24,6 +24,7 @@ def scene(c, x0, s):
     wall(c, xw, 0.0, top[1] + 0.3, step=0.2, depth=0.12, side=1)
     u = polar(1, ANG)
     n = polar(0.07, ANG + 90)
+    foot, top = add(foot, n), add(top, n)    # the lower rail touches the floor and the wall
     c.segment(add(foot, n), add(top, n), color="ink", width=style.CURVE)
     c.segment(add(foot, mul(-1, n)), add(top, mul(-1, n)), color="ink", width=style.CURVE)
     k = 0.2
@@ -33,13 +34,13 @@ def scene(c, x0, s):
         k += 0.3
     rung = add(foot, mul(s, u))
     person(c, add(rung, (0.02, 0.0)), h=0.85, lean=0.1, arms="forward")
-    c.text((xw + 0.12, top[1] + 0.05), "smooth", pos="right", color="mutedtext")
-    c.text((x0 - 0.2, -0.05), "rough", pos="below right", color="mutedtext")
+    c.text((xw + 0.17, top[1] + 0.05), "smooth", pos="right", color="mutedtext")
+    c.text((x0 - 0.2, -0.15), "rough", pos="below right", color="mutedtext")
     return xw
 
 
 @figure("m1-10-predict-ladder-climber", size=(WIDE, 2.5), alt=ALT)
 def predict(c):
     xw = scene(c, 0.0, 0.2)
-    scene(c, xw + 1.3, 1.85)
+    scene(c, xw + 1.3, 1.7)
     c.label((xw + 0.85, 1.2), "?", pos="center", size="Large")

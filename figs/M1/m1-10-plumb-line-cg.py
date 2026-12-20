@@ -24,15 +24,28 @@ def centroid(pts):
 
 
 G = centroid(CARD)
-A = (0.25, 1.15)    # the two holes, near the edge
-B = (1.38, 1.45)
+A = (0.30, 0.98)    # the two holes, inside the card near its edge
+B = (1.28, 1.36)
+
+
+def inside(p, pts):
+    """True when the point p is inside the polygon pts (a ray to the right crosses its edges an odd number of times)."""
+    n = 0
+    for (x0, y0), (x1, y1) in zip(pts, pts[1:] + pts[:1]):
+        if (y0 > p[1]) != (y1 > p[1]) and p[0] < x0 + (p[1] - y0) * (x1 - x0) / (y1 - y0):
+            n += 1
+    return n % 2 == 1
+
+
+assert inside(A, CARD) and inside(B, CARD) and inside(G, CARD)
 # check: the centroid of a square is its centre
 assert all(abs(u - 0.5) < 1e-12 for u in centroid([(0, 0), (1, 0), (1, 1), (0, 1)]))
 
 ALT = ("Two drawings of the same flat card of irregular shape, with seven corners. (a) The card hangs from a pin "
        "through the point A near its upper left edge. A plumb line hangs from the pin, and a dashed line along it "
-       "crosses the card. (b) The card hangs from a pin through a second point B near its upper right edge. The line from (a) turns with the "
-       "card, and the new plumb line through B crosses it at the point G, the centre of gravity.")
+       "crosses the card. (b) The card hangs from a pin through a second point B near its upper right edge. "
+       "The line from (a) turns with the card, and the new plumb line through B crosses it at the point G, "
+       "the centre of gravity.")
 
 
 def hung(p, hole):
@@ -50,7 +63,7 @@ def panel(c, x0, hole, other, name):
     g = add(pin, hung(G, hole))
     assert abs(g[0] - x0) < 1e-9 and g[1] < 0        # G is straight below the pin
     # the plumb line: a thread and a small bob
-    bob = (x0, g[1] - 0.75)
+    bob = (x0, min(p[1] for p in pts) - 0.08)    # below the card
     c.segment(pin, bob, color="ink", width=style.CTRL)
     c.polygon([add(bob, (-0.05, 0.0)), add(bob, (0.05, 0.0)), add(bob, (0.0, -0.12))], fill="ink", color="ink",
               width=style.CTRL)
@@ -62,11 +75,11 @@ def panel(c, x0, hole, other, name):
         cg_mark(c, h, r=0.07)
         c.label(h, "G", pos="below right", gap=5)
         c.point(q, r=1.6, color="mutedtext")
-        c.label(q, "A", pos="left", color="mutedtext")
+        c.label(q, "A", pos="below", color="mutedtext")
     hinge(c, pin, r=0.05)
-    c.label(add(pin, (0.06, 0.16)), name, pos="right")
-    c.segment((x0 - 0.3, 0.3), (x0 + 0.3, 0.3), color="ink", width=style.VECTOR)
-    c.segment(pin, (x0, 0.3), color="ink", width=style.CTRL)
+    c.label(add(pin, (0.06, 0.27)), name, pos="right")
+    c.segment((x0 - 0.3, 0.4), (x0 + 0.3, 0.4), color="ink", width=style.VECTOR)
+    c.segment(pin, (x0, 0.4), color="ink", width=style.CTRL)
     return pts + [add(bob, (0.0, -0.12))]
 
 
