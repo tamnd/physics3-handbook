@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/M2-oscillations-and-waves/07-travelling-waves/solutions.md
-source_hash: "5c51e4a1"
+source_hash: "af2f278e"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
@@ -164,11 +164,11 @@ Lấy đạo hàm $u$ theo quy tắc đạo hàm hàm hợp, và dùng $\partial
 :::
 
 ::: answer exr:trw-whip
-(a) \qty{22.4}{m/s} và \qty{2.24}{kg/s} ở cán, \qty{224}{m/s} và \qty{0.224}{kg/s} ở ngọn. (b) 3,16. (c) \qty{63}{m/s}, và một tỉ số khoảng \num{8.7e4}. (d) \qty{1.1}{m} và \qty{11}{m}.
+(a) \qty{22.4}{m/s} và \qty{2.24}{kg/s} ở cán, \qty{224}{m/s} và \qty{0.224}{kg/s} ở ngọn. (b) 3,16. (c) \qty{63}{m/s}, và một tỉ số khoảng $8{,}7 \times 10^{4}$. (d) \qty{1.1}{m} và \qty{11}{m}.
 :::
 
 ::: solution exr:trw-whip
-(a) $v = \sqrt{F_\mathrm{T}/\mu}$ và $Z = \sqrt{F_\mathrm{T}\mu}$. Ở cán $v = \sqrt{(\qty{50}{N})/(\qty{0.10}{kg/m})} = \qty{22.4}{m/s}$ và $Z = \sqrt{(\qty{50}{N})(\qty{0.10}{kg/m})} = \qty{2.24}{kg/s}$. Ở ngọn $v = \qty{224}{m/s}$ và $Z = \qty{0.224}{kg/s}$. (b) Công suất trung bình là $\tfrac12 Z\omega^2A^2$, và $\omega$ như nhau dọc theo roi. Nếu công suất như nhau tại mỗi điểm, $ZA^2$ như nhau, nên $A$ tỉ lệ với $Z^{-1/2}$. Tỉ số là $\sqrt{2{,}24/0{,}224} = \sqrt{10} = 3{,}16$. (c) Công suất là $Zw^2$, nên vận tốc $w$ cũng biến đổi theo $Z^{-1/2}$. Ngọn chuyển động với vận tốc $3{,}16 \times \qty{20}{m/s} = \qty{63}{m/s}$. Để đạt \qty{343}{m/s}, vận tốc phải tăng $343/20 = 17{,}2$ lần. Khi đó $Z$ phải giảm $17{,}2^2 = 294$ lần, và $\mu$ giảm $294^2 = \num{8.7e4}$ lần. (d) Chiều dài là $v\tau$: $(\qty{22.4}{m/s})(\qty{0.05}{s}) = \qty{1.1}{m}$ ở cán và \qty{11}{m} ở ngọn. Gần ngọn, xung dài hơn cả cái roi, nên sự thay đổi của $\mu$ dọc theo xung không chậm, và một phần của xung phản xạ. Mô hình thay đổi chậm không còn đúng ở đó.
+(a) $v = \sqrt{F_\mathrm{T}/\mu}$ và $Z = \sqrt{F_\mathrm{T}\mu}$. Ở cán $v = \sqrt{(\qty{50}{N})/(\qty{0.10}{kg/m})} = \qty{22.4}{m/s}$ và $Z = \sqrt{(\qty{50}{N})(\qty{0.10}{kg/m})} = \qty{2.24}{kg/s}$. Ở ngọn $v = \qty{224}{m/s}$ và $Z = \qty{0.224}{kg/s}$. (b) Công suất trung bình là $\tfrac12 Z\omega^2A^2$, và $\omega$ như nhau dọc theo roi. Nếu công suất như nhau tại mỗi điểm, $ZA^2$ như nhau, nên $A$ tỉ lệ với $Z^{-1/2}$. Tỉ số là $\sqrt{2{,}24/0{,}224} = \sqrt{10} = 3{,}16$. (c) Công suất là $Zw^2$, nên vận tốc $w$ cũng biến đổi theo $Z^{-1/2}$. Ngọn chuyển động với vận tốc $3{,}16 \times \qty{20}{m/s} = \qty{63}{m/s}$. Để đạt \qty{343}{m/s}, vận tốc phải tăng $343/20 = 17{,}2$ lần. Khi đó $Z$ phải giảm $17{,}2^2 = 294$ lần, và $\mu$ giảm $294^2 = 8{,}7 \times 10^{4}$ lần. (d) Chiều dài là $v\tau$: $(\qty{22.4}{m/s})(\qty{0.05}{s}) = \qty{1.1}{m}$ ở cán và \qty{11}{m} ở ngọn. Gần ngọn, xung dài hơn cả cái roi, nên sự thay đổi của $\mu$ dọc theo xung không chậm, và một phần của xung phản xạ. Mô hình thay đổi chậm không còn đúng ở đó.
 :::
 
 ::: answer exr:trw-ring-mass

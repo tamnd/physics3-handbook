@@ -160,11 +160,11 @@ Differentiate $u$ by the chain rule, and use $\partial^2 y/\partial x\,\partial 
 :::
 
 ::: answer exr:trw-whip
-(a) \qty{22.4}{m/s} and \qty{2.24}{kg/s} at the handle, \qty{224}{m/s} and \qty{0.224}{kg/s} at the tip. (b) 3.16. (c) \qty{63}{m/s}, and a ratio of about \num{8.7e4}. (d) \qty{1.1}{m} and \qty{11}{m}.
+(a) \qty{22.4}{m/s} and \qty{2.24}{kg/s} at the handle, \qty{224}{m/s} and \qty{0.224}{kg/s} at the tip. (b) 3.16. (c) \qty{63}{m/s}, and a ratio of about $8.7 \times 10^{4}$. (d) \qty{1.1}{m} and \qty{11}{m}.
 :::
 
 ::: solution exr:trw-whip
-(a) $v = \sqrt{F_\mathrm{T}/\mu}$ and $Z = \sqrt{F_\mathrm{T}\mu}$. At the handle $v = \sqrt{(\qty{50}{N})/(\qty{0.10}{kg/m})} = \qty{22.4}{m/s}$ and $Z = \sqrt{(\qty{50}{N})(\qty{0.10}{kg/m})} = \qty{2.24}{kg/s}$. At the tip $v = \qty{224}{m/s}$ and $Z = \qty{0.224}{kg/s}$. (b) The mean power is $\tfrac12 Z\omega^2A^2$, and $\omega$ is the same along the whip. If the power is the same at each point, $ZA^2$ is the same, so $A$ is proportional to $Z^{-1/2}$. The ratio is $\sqrt{2.24/0.224} = \sqrt{10} = 3.16$. (c) The power is $Zw^2$, so the velocity $w$ also goes as $Z^{-1/2}$. The tip moves at $3.16 \times \qty{20}{m/s} = \qty{63}{m/s}$. For \qty{343}{m/s} the velocity must grow by $343/20 = 17.2$. Then $Z$ must fall by $17.2^2 = 294$, and $\mu$ by $294^2 = \num{8.7e4}$. (d) The length is $v\tau$: $(\qty{22.4}{m/s})(\qty{0.05}{s}) = \qty{1.1}{m}$ at the handle and \qty{11}{m} at the tip. Near the tip the pulse is longer than the whole whip, so the change of $\mu$ along the pulse is not slow, and part of the pulse reflects. The model of a slow change fails there.
+(a) $v = \sqrt{F_\mathrm{T}/\mu}$ and $Z = \sqrt{F_\mathrm{T}\mu}$. At the handle $v = \sqrt{(\qty{50}{N})/(\qty{0.10}{kg/m})} = \qty{22.4}{m/s}$ and $Z = \sqrt{(\qty{50}{N})(\qty{0.10}{kg/m})} = \qty{2.24}{kg/s}$. At the tip $v = \qty{224}{m/s}$ and $Z = \qty{0.224}{kg/s}$. (b) The mean power is $\tfrac12 Z\omega^2A^2$, and $\omega$ is the same along the whip. If the power is the same at each point, $ZA^2$ is the same, so $A$ is proportional to $Z^{-1/2}$. The ratio is $\sqrt{2.24/0.224} = \sqrt{10} = 3.16$. (c) The power is $Zw^2$, so the velocity $w$ also goes as $Z^{-1/2}$. The tip moves at $3.16 \times \qty{20}{m/s} = \qty{63}{m/s}$. For \qty{343}{m/s} the velocity must grow by $343/20 = 17.2$. Then $Z$ must fall by $17.2^2 = 294$, and $\mu$ by $294^2 = 8.7 \times 10^{4}$. (d) The length is $v\tau$: $(\qty{22.4}{m/s})(\qty{0.05}{s}) = \qty{1.1}{m}$ at the handle and \qty{11}{m} at the tip. Near the tip the pulse is longer than the whole whip, so the change of $\mu$ along the pulse is not slow, and part of the pulse reflects. The model of a slow change fails there.
 :::
 
 ::: answer exr:trw-ring-mass
