@@ -1,7 +1,7 @@
 ---
 title: Lực cản
 source: content/M1-mechanics/04-everyday-forces/06-drag.md
-source_hash: "6eb26fcf"
+source_hash: "0586a121"
 translator: agent:m1ch04
 reviewed_by: ""
 ---
@@ -59,6 +59,10 @@ Thời gian $v_t/g$ đặt thang đo cho chuyển động rơi. Sau $2v_t/g$, t�
 
 ::: figure fig:fall-with-drag {fig=m1-04-fall-with-drag width=0.85 interactive=fall-with-drag}
 Tốc độ theo thời gian khi rơi không vận tốc đầu với lực cản bậc hai, @eq:fall-tanh, cho các chồng 1, 2 và 4 tờ lọc cà phê với $C_\mathrm{D}A = \qty{0.0135}{m^2}$ và 1,0 g cho mỗi tờ. Các tốc độ giới hạn là 1,10, 1,55 và 2,20 m/s. Đường nét đứt là rơi tự do, $v = gt$. Trong hình động, bạn chọn khối lượng và diện tích, và đường cong cùng tốc độ giới hạn của nó thay đổi theo.
+:::
+
+::: simulation sim:drag-fall (Các tờ lọc cà phê, từng bước một) {sim=trajectory}
+Chương trình `sims/M1/trajectory` của Chương 2 cũng thả các tờ lọc cà phê. Với $C_\mathrm{D}A = \qty{0.0135}{m^2}$, \qty{1.0}{g} cho mỗi tờ và không khí có khối lượng riêng \qty{1.204}{kg/m^3}, nó cho các tốc độ giới hạn 1,10, 1,55, 1,90, 2,20 và 2,46 m/s với 1 đến 5 tờ. Một lần rơi từ \qty{2}{m} mất \qty{1.90}{s} với một tờ và \qty{1.07}{s} với bốn tờ, và năm tờ chuyển động với 98 phần trăm của $v_t$ sau \qty{1}{m}. Tốc độ của các bước khớp với @eq:fall-tanh đến khoảng $10^{-10}$ m/s. Thay đổi khối lượng bằng cờ `-filter-mass`, diện tích bằng `-cda` và độ cao bằng `-height`.
 :::
 
 Với lực cản bậc nhất, cùng phương trình đó với $bv$ thay cho $Bv^2$ cho $v = v_t\,(1 - e^{-t/\tau})$ với $\tau = m/b$ và $v_t = g\tau$. Chương 3 đã giải phương trình này cho một lực không đổi có lực cản bậc nhất.
