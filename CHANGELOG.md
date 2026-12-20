@@ -14,6 +14,10 @@ All notable changes to the handbook are recorded in this file. The versions foll
 - `scripts/prebuild.sh` builds the books of main into the book store of phb, so that a release takes them from the store. `docs/releasing.md` says when and where to run it.
 - `sims/E1/cyclotron`, a charge in a uniform magnetic field and in crossed electric and magnetic fields, moved by the Boris push: its tests check the radius m v/(qB), the period 2 pi m/(qB), the constant speed, the drift speed E/B, the straight path of the velocity selector and the height of the cycloid. Its output has the circle, the helix and the crossed-field paths for E1 chapter 7.
 
+### Changed
+
+- `EDITION` pins physics3-agent v0.1.2 (#373): the moving figures of the site (`interactive/`), a planned moving figure is a K006 warning, `status: draft` in `volume.yaml`, `phb check --summary`, marked symbols and vectors in components in the units check, and `phb build --draft`. E1 has `status: draft`, so an open reference in E1 is R010, a warning, until the minor release of E1. M1 has no `status`: all its chapters are written, so an open reference in M1 is R002, a fault.
+
 ## [0.1.4] - 2026-12-20
 
 ### Added

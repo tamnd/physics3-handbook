@@ -16,5 +16,5 @@ math3_commit: a6c887e17bfde415366561b8dc0329c23d0a4a42
 
 # The tooling. phb warns when its version differs from agent_version.
 agent_repo: tamnd/physics3-agent
-agent_version: v0.1.1            # a release tag of physics3-agent
+agent_version: v0.1.2            # a release tag of physics3-agent
 python: "3.14"                   # the Python of the figure environment, from physics3-agent
