@@ -1,7 +1,7 @@
 ---
 title: Nguyên tử là những nam châm
 source: content/E1-electricity-and-magnetism/09-magnetism-in-matter/01-mmt-atoms.md
-source_hash: "f6d3bd9f"
+source_hash: "274c2f72"
 translator: agent:e1ch03
 reviewed_by: ""
 ---
@@ -27,21 +27,23 @@ Một electron trên một quỹ đạo tròn bán kính $r$ quanh hạt nhân. 
 :::
 
 ::: example ex:mmt-bohr (Mômen từ của electron trong mẫu Bohr)
-Trong [mẫu Bohr]{.idx} của nguyên tử hiđrô, electron chuyển động trên một đường tròn bán kính $a_0 = \qty{5.29e-11}{m}$ với tốc độ $v = \alpha c = \qty{2.19e6}{m/s}$. Tìm cường độ dòng điện, mômen từ và mômen động lượng.
+Trong [mẫu Bohr]{.idx} của nguyên tử hiđrô, electron chuyển động trên một đường tròn bán kính $a_0 = \const[3]{a_0}$ với tốc độ $v = \alpha c = \qty{2.19e6}{m/s}$. Tìm cường độ dòng điện, mômen từ và mômen động lượng.
 
 *Ước lượng.* Electron đi một vòng khoảng $10^6/10^{-10} = 10^{16}$ lần mỗi giây, nên dòng điện khoảng $10^{-19} \times 10^{16} = 10^{-3}$ tính bằng ampe. Diện tích khoảng $10^{-20}$ tính bằng mét vuông, và mômen từ khoảng $10^{-23}$ tính bằng $\mathrm{A\,m^2}$.
 
 *Lời giải.* Từ @eq:mmt-orbit-current,
 $$ I = \frac{e v}{2\pi a_0} = \qty{1.05e-3}{A} . $$
 Diện tích quỹ đạo là $\pi a_0^2 = \qty{8.79e-21}{m^2}$, nên
+<!-- phb:allow U008 the moment of the orbit, found from I and a_0; the check compares it with mu_B -->
 $$ m = I\pi a_0^2 = \qty{9.27e-24}{A.m^2} . $$
 Mômen động lượng là
+<!-- phb:allow U008 the angular momentum of the orbit, found from m_e, v and a_0; the text then says that it is hbar -->
 $$ L = m_\mathrm{e} v a_0 = \qty{1.055e-34}{J.s} , $$
 bằng $\hbar$, đơn vị mômen động lượng của vật lí lượng tử.
 
 *Kiểm tra.* Với $L = \hbar$, @eq:mmt-gyro cho $m = e\hbar/(2m_\mathrm{e})$. Đây là một hằng số của tự nhiên, [magneton Bohr]{.idx}:
-$$ \mu_\mathrm{B} = \frac{e\hbar}{2m_\mathrm{e}} = \qty{9.274e-24}{A.m^2} , $$ {#eq:mmt-bohr-magneton}
-bằng giá trị của $m$ ở trên.
+$$ \mu_\mathrm{B} = \frac{e\hbar}{2m_\mathrm{e}} = \const[4]{mu_B} , $$ {#eq:mmt-bohr-magneton}
+bằng giá trị của $m$ ở trên, vì $\mathrm{J/T} = \mathrm{A\,m^2}$.
 :::
 
 Một dòng điện một miliampe trong một vòng rộng một phần mười nanômét: đó là một nguyên tử. Magneton Bohr là đơn vị tự nhiên cho mômen từ của nguyên tử, và các mômen nguyên tử đo được quả thật bằng vài $\mu_\mathrm{B}$ hoặc nhỏ hơn.

@@ -1,7 +1,7 @@
 ---
 title: Dùng tính đối xứng
 source: content/E1-electricity-and-magnetism/03-gauss-law/03-gau-symmetry.md
-source_hash: "5013cf65"
+source_hash: "b15d6770"
 translator: agent:e1ch03
 reviewed_by: ""
 ---
@@ -132,7 +132,7 @@ Một [bản dày]{.idx key="bản dày tích điện"} bề dày $d$ có mật 
 Gần mặt đất, Trái Đất gần như là một mặt phẳng. Nhưng khác với mặt phẳng của @eq:gau-plane, Trái Đất là một vật dẫn điện không có điện trường bên trong, nên toàn bộ thông lượng đi lên, và một hộp dẹt ở mặt đất cho $EA = \sigma A/\varepsilon_0$, tức là $\sigma = \varepsilon_0 E$. Ở phần sau của chương này, ta suy ra quy tắc này cho mọi vật dẫn điện. Điện trường hướng xuống, nên điện tích của mặt đất là âm.
 
 ::: estimate est:gau-earth-charge (Điện tích của Trái Đất)
-Lấy giá trị trung bình của đường cong Carnegie, $E = \qty{132}{V/m}$, làm điện trường ở mọi nơi trên một Trái Đất hình cầu bán kính $R = \qty{6.37e6}{m}$. Một mặt cầu ở ngay trên mặt đất một chút bao điện tích của Trái Đất, và điện trường trên mặt cầu đó hướng vào trong, nên định luật Gauss cho độ lớn của điện tích:
+Lấy giá trị trung bình của đường cong Carnegie, $E = \qty{132}{V/m}$, làm điện trường ở mọi nơi trên một Trái Đất hình cầu bán kính $R = \const[3]{R_E_mean}$. Một mặt cầu ở ngay trên mặt đất một chút bao điện tích của Trái Đất, và điện trường trên mặt cầu đó hướng vào trong, nên định luật Gauss cho độ lớn của điện tích:
 $$ Q = 4\pi\varepsilon_0 R^2 E = \qty{6e5}{C} . $$
 Điện tích trên một đơn vị diện tích là
 $$ \sigma = \varepsilon_0 E = \qty{1.2e-9}{C/m^2} , $$

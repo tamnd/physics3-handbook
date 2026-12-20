@@ -38,7 +38,7 @@ title: Solutions
 ::: answer chk:pot-energy
 1. The three pairs are alike, so by @eq:pot-system-energy $U = 3kq^2/a$.
 2. By @eq:pot-shell-energy, $U = kQ^2/(2R)$ grows as $Q^2$, so by a factor of 4.
-3. By @eq:pot-energy-density, $u_E = \tfrac12 \times \qty{8.85e-12}{F/m} \times (\qty{1.0e4}{V/m})^2 = \qty{4.4e-4}{J/m^3}$, so $\qty{1.0}{m^3}$ holds $\qty{4.4e-4}{J}$.
+3. By @eq:pot-energy-density, $u_E = \tfrac12 \times \const[3]{epsilon_0} \times (\qty{1.0e4}{V/m})^2 = \qty{4.4e-4}{J/m^3}$, so $\qty{1.0}{m^3}$ holds $\qty{4.4e-4}{J}$.
 :::
 
 ::: answer chk:pot-laplace
@@ -325,7 +325,7 @@ $$ U = \frac35\,\frac{ke^2}{r_\mathrm{p}} = 0.6 \times \frac{\qty{1.440}{MeV fm}
 $$ Q = \frac{VR}{k} = \frac{\qty{3.0e5}{V} \times \qty{0.15}{m}}{\qty{8.99e9}{N m^2/C^2}} = \qty{5.0e-6}{C} . $$
 (b) By @eq:pot-shell-energy, $U = \tfrac12 QV = \tfrac12 \times \qty{5.0e-6}{C} \times \qty{3.0e5}{V} = \qty{0.75}{J}$.
 
-(c) In the air at the surface, $E = kQ/R^2 = V/R = \qty{3.0e5}{V}/\qty{0.15}{m} = \qty{2.0e6}{V/m}$, and by @eq:pot-energy-density, $u_E = \tfrac12 \times \qty{8.85e-12}{F/m} \times (\qty{2.0e6}{V/m})^2 = \qty{18}{J/m^3}$.
+(c) In the air at the surface, $E = kQ/R^2 = V/R = \qty{3.0e5}{V}/\qty{0.15}{m} = \qty{2.0e6}{V/m}$, and by @eq:pot-energy-density, $u_E = \tfrac12 \times \const[3]{epsilon_0} \times (\qty{2.0e6}{V/m})^2 = \qty{18}{J/m^3}$.
 
 (d) The breakdown field of air is about $\qty{3e6}{V/m}$, with $\qty{40}{J/m^3}$. At $\qty{300}{kV}$ the dome is below both. At $\qty{500}{kV}$ the field at the surface would be $\qty{3.3e6}{V/m}$, above the breakdown field, so the air round the dome would spark first. This dome holds at most $E_\mathrm{b}R = \qty{450}{kV}$, as in @est:pot-van-de-graaff.
 :::

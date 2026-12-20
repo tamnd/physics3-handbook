@@ -1,12 +1,12 @@
 ---
 title: Tóm tắt
 source: content/E1-electricity-and-magnetism/09-magnetism-in-matter/summary.md
-source_hash: "e5f9ef62"
+source_hash: "24f6a0b6"
 translator: agent:e1ch03
 reviewed_by: ""
 ---
 
-- Một electron chuyển động trên quỹ đạo là một vòng dòng điện. Mômen từ của nó bằng $IA$ và ngược hướng với mômen động lượng của nó: $\mathbf{m} = -(e/2m_\mathrm{e})\mathbf{L}$. Với $L = \hbar$, mômen này bằng một magneton Bohr, $\mu_\mathrm{B} = e\hbar/(2m_\mathrm{e}) = \qty{9.27e-24}{A.m^2}$.
+- Một electron chuyển động trên quỹ đạo là một vòng dòng điện. Mômen từ của nó bằng $IA$ và ngược hướng với mômen động lượng của nó: $\mathbf{m} = -(e/2m_\mathrm{e})\mathbf{L}$. Với $L = \hbar$, mômen này bằng một magneton Bohr, $\mu_\mathrm{B} = e\hbar/(2m_\mathrm{e}) = \const[3]{mu_B}$.
 - Electron còn có một mômen spin gần đúng bằng một magneton Bohr. Thí nghiệm Stern và Gerlach cho thấy thành phần của nó dọc theo một từ trường chỉ có hai giá trị. Trong hầu hết các nguyên tử, mômen của các electron triệt tiêu nhau theo từng cặp; một nguyên tử có electron không ghép cặp giữ lại một mômen cỡ vài magneton Bohr.
 - Ở xa một vòng nhỏ có mômen $m$, từ trường trên trục bằng $\mu_0 m/(2\pi z^3)$. Từ trường của một lưỡng cực giảm theo $1/r^3$.
 - Độ từ hoá $\mathbf{M}$ là mômen từ trên một đơn vị thể tích. Đơn vị của nó là ampe trên mét. Một thanh được từ hoá đều mang một dòng điện liên kết $K_\mathrm{b} = M$ trên mỗi đơn vị chiều dài quanh mặt bên của nó, và bên trong một thanh dài $B = \mu_0 M$, như trong một ống dây.

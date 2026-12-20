@@ -1,7 +1,7 @@
 ---
 title: Chuyển động ném
 source: content/M1-mechanics/02-motion-in-space/03-projectiles.md
-source_hash: "ed37d11c"
+source_hash: "98bb1999"
 translator: agent:m1ch02
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Một quả bóng bị ném không hoàn toàn là một vật bị ném theo ng
 Mô hình đưa ra bốn giả thiết.
 
 1. Vật là một chất điểm. Sự quay và kích thước của nó không làm thay đổi đường đi.
-2. Độ lớn của $\mathbf{g}$ không đổi. Khi lên cao $h = \qty{10}{m}$, $g$ thay đổi một phần $2h/R_\oplus \approx 3 \times 10^{-6}$, trong đó $R_\oplus = \qty{6371}{km}$ là bán kính Trái Đất (Chương 11).
+2. Độ lớn của $\mathbf{g}$ không đổi. Khi lên cao $h = \qty{10}{m}$, $g$ thay đổi một phần $2h/R_\oplus \approx 3 \times 10^{-6}$, trong đó $R_\oplus = \const{R_E_mean}$ là bán kính Trái Đất (Chương 11).
 3. Hướng của $\mathbf{g}$ không đổi. Nó hướng về tâm Trái Đất, nên nó quay 1° sau mỗi $\qty{111}{km}$ đi theo phương ngang.
 4. Không khí không tác dụng gì. Điều này đúng khi tốc độ nhỏ so với tốc độ giới hạn của vật (@sec:projectiles-in-air). Với một viên bi ném với vài mét trên giây, nó đúng đến khoảng 1 phần trăm. Với một quả bóng bàn, nó sai sau vài mét.
 

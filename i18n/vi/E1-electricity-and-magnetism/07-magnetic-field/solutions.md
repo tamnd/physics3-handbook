@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E1-electricity-and-magnetism/07-magnetic-field/solutions.md
-source_hash: "3f61b70d"
+source_hash: "cd58de4b"
 translator: agent
 reviewed_by: ""
 ---
@@ -283,11 +283,11 @@ Diện tích là $A = \qty{1.2e-2}{m} \times \qty{1.8e-2}{m} = \qty{2.16e-4}{m^2
 :::
 
 ::: answer exr:mag-bohr-magneton
-(a) $\qty{9.274e-24}{J/T}$, tức là $\mathrm{A\,m^2}$. (b) $\qty{1.85e-23}{J}$, tức là $\qty{1.16e-4}{eV}$. (c) $k_\mathrm{B}T = \qty{0.026}{eV}$, lớn hơn khoảng 220 lần.
+(a) $\const[4]{mu_B}$, tức là $\mathrm{A\,m^2}$. (b) $\qty{1.85e-23}{J}$, tức là $\qty{1.16e-4}{eV}$. (c) $k_\mathrm{B}T = \qty{0.026}{eV}$, lớn hơn khoảng 220 lần.
 :::
 
 ::: solution exr:mag-bohr-magneton
-(a) $e\hbar/(2m_\mathrm{e}) = \const[4]{e} \times \const[4]{hbar}/(2 \times \const[4]{m_e}) = \qty{9.274e-24}{J/T}$. Đơn vị là $\mathrm{C\,J\,s/kg}$. Với $\qty{1}{T} = \qty{1}{N/(A m)}$, ta có $\qty{1}{J/T} = \qty{1}{A m^2}$, là đơn vị của mômen từ.
+(a) $e\hbar/(2m_\mathrm{e}) = \const[4]{e} \times \const[4]{hbar}/(2 \times \const[4]{m_e}) = \const[4]{mu_B}$. Đơn vị là $\mathrm{C\,J\,s/kg}$. Với $\qty{1}{T} = \qty{1}{N/(A m)}$, ta có $\qty{1}{J/T} = \qty{1}{A m^2}$, là đơn vị của mômen từ.
 
 (b) Theo @eq:mag-dipole-energy, năng lượng tăng từ $-\mu_\mathrm{B}B$ tới $+\mu_\mathrm{B}B$, nên công là $2\mu_\mathrm{B}B = \qty{1.85e-23}{J}$. Chia cho $\const[4]{e}$, ta được $\qty{1.16e-4}{eV}$.
 

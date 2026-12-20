@@ -134,7 +134,7 @@ About \qty{7.8e22}{A m^2}, and a current of about \qty{2e9}{A}.
 :::
 
 ::: solution exr:bsv-earth-dipole
-On the axis of a dipole, @eq:bsv-dipole-axis gives $B = \mu_0 m/(2\pi R^3)$, so $m = 2\pi R^3 B/\mu_0 = 2\pi \times (\qty{6.37e6}{m})^3 \times \qty{6.0e-5}{T}/\const{mu_0} = \qty{7.8e22}{A m^2}$. A loop of radius $a = \qty{3.5e6}{m}$ needs $I = m/(\pi a^2) = \qty{2.0e9}{A}$. The field of the Earth does come from currents in the liquid iron of the outer core, but they are spread through its volume.
+On the axis of a dipole, @eq:bsv-dipole-axis gives $B = \mu_0 m/(2\pi R^3)$, so $m = 2\pi R^3 B/\mu_0 = 2\pi \times (\const[3]{R_E_mean})^3 \times \qty{6.0e-5}{T}/\const{mu_0} = \qty{7.8e22}{A m^2}$. A loop of radius $a = \qty{3.5e6}{m}$ needs $I = m/(\pi a^2) = \qty{2.0e9}{A}$. The field of the Earth does come from currents in the liquid iron of the outer core, but they are spread through its volume.
 :::
 
 ::: answer exr:bsv-cable

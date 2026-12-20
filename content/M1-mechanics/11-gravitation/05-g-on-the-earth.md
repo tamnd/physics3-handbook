@@ -13,7 +13,7 @@ $$ g(h) \approx g_\text{s}\left(1 - \frac{2h}{R}\right) . $$ {#eq:g-height-linea
 So $g$ falls by $2g_\text{s}/R = \qty{3.08e-6}{m/s^2}$ for each metre of height. That is about 0.03 percent for each kilometre. Geodesists use the value \qty{3.086e-6}{m/s^2} per metre [@moritz2000], close to $2g_\text{s}/R$.
 
 ::: example ex:g-at-iss (The field at the height of the ISS)
-The International Space Station moves at about $h = \qty{4.20e5}{m}$ above the ground. Find the field there, with $g_\text{s} = \const{g}$ and $R = \qty{6.371e6}{m}$.
+The International Space Station moves at about $h = \qty{4.20e5}{m}$ above the ground. Find the field there, with $g_\text{s} = \const{g}$ and $R = \const{R_E_mean}$.
 
 *Solution.* By @eq:g-height,
 $$ g = g_\text{s}\,\frac{R^2}{(R + h)^2} = \qty{8.63}{m/s^2} , $$

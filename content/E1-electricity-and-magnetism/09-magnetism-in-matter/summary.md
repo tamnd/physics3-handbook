@@ -2,7 +2,7 @@
 title: Summary
 ---
 
-- An electron in an orbit is a current loop. Its magnetic moment is $IA$ and points against its angular momentum: $\mathbf{m} = -(e/2m_\mathrm{e})\mathbf{L}$. With $L = \hbar$ the moment is one Bohr magneton, $\mu_\mathrm{B} = e\hbar/(2m_\mathrm{e}) = \qty{9.27e-24}{A.m^2}$.
+- An electron in an orbit is a current loop. Its magnetic moment is $IA$ and points against its angular momentum: $\mathbf{m} = -(e/2m_\mathrm{e})\mathbf{L}$. With $L = \hbar$ the moment is one Bohr magneton, $\mu_\mathrm{B} = e\hbar/(2m_\mathrm{e}) = \const[3]{mu_B}$.
 - The electron also has a spin moment of almost exactly one Bohr magneton. The experiment of Stern and Gerlach found that its component along a field has only two values. In most atoms the moments of the electrons cancel in pairs; an atom with unpaired electrons keeps a moment of a few Bohr magnetons.
 - Far from a small loop of moment $m$, the field on the axis is $\mu_0 m/(2\pi z^3)$. The field of a dipole falls as $1/r^3$.
 - The magnetization $\mathbf{M}$ is the magnetic moment per volume. Its unit is the ampere per metre. A uniformly magnetized rod carries a bound current $K_\mathrm{b} = M$ per length round its side, and a long rod has $B = \mu_0 M$ inside it, as a solenoid has.

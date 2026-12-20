@@ -2,7 +2,7 @@
 title: The shell theorem
 ---
 
-The law of gravitation of @sec:law-of-gravitation is for point masses. The Earth is not a point. Its radius is \qty{6371}{km}, and an apple on the ground is much closer to some parts of the Earth than to others. Yet the Moon test used the distance from the centre of the Earth, as if all its mass were at the centre. This section shows that this is correct for a ball whose density depends only on the distance from its centre. Newton proved it in the [Principia]{.idx} [@newton1999, Book 1, Propositions 70 to 76], and it took him years to find the proof.
+The law of gravitation of @sec:law-of-gravitation is for point masses. The Earth is not a point. Its radius is \const{R_E_mean}, and an apple on the ground is much closer to some parts of the Earth than to others. Yet the Moon test used the distance from the centre of the Earth, as if all its mass were at the centre. This section shows that this is correct for a ball whose density depends only on the distance from its centre. Newton proved it in the [Principia]{.idx} [@newton1999, Book 1, Propositions 70 to 76], and it took him years to find the proof.
 
 ## The field of a thin shell
 
@@ -108,7 +108,7 @@ The field in a tunnel that does not go through the centre. (a) The field at P po
 :::
 
 ::: example ex:tunnel-period (The tunnel through a uniform Earth)
-Take a uniform Earth with $R = \qty{6.371e6}{m}$ and $g_\text{s} = \qty{9.82}{m/s^2}$. Find the time to fall through the tunnel, and the speed at the centre.
+Take a uniform Earth with $R = \const{R_E_mean}$ and $g_\text{s} = \qty{9.82}{m/s^2}$. Find the time to fall through the tunnel, and the speed at the centre.
 
 *Solution.* By @eq:tunnel-period,
 $$ T = 2\pi\sqrt{\frac{R}{g_\text{s}}} = \qty{5.06e3}{s} , $$

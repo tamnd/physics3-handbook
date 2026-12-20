@@ -1,7 +1,7 @@
 ---
 title: Trọng tâm
 source: content/M1-mechanics/10-statics/02-centre-of-gravity.md
-source_hash: "5a142491"
+source_hash: "478d9b8a"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
@@ -72,7 +72,7 @@ Một vật cao chịu một trường hơi yếu hơn ở đỉnh so với ở 
 
 Lấy một ngọn tháp đồng chất cao $H$ đặt trên mặt đất, và nghiêng nó đi một góc nhỏ $\theta$, như trên @fig:cg-tall-building. Coi trọng lượng của mọi lát là thẳng đứng và song song, và chỉ cho độ lớn của chúng thay đổi theo độ cao. Một lát mỏng ở độ cao $z$ có trọng lượng $\mathrm{d}F = (M/H)\,g(z)\,\mathrm{d}z$ và cánh tay đòn $z\sin\theta$ đối với chân tháp. Tổng mômen lực bằng mômen của toàn bộ trọng lượng $F = \int\mathrm{d}F$ đặt ở độ cao
 $$ z_\text{cg} = \frac{\int_0^H z\,g(z)\,\mathrm{d}z}{\int_0^H g(z)\,\mathrm{d}z} . $$
-Với $g(z) = g_0 R^2/(R + z)^2 \approx g_0(1 - 2z/R)$, trong đó $R$ là bán kính Trái Đất, các tích phân cho $z_\text{cg} \approx \tfrac12 H - H^2/(6R)$ đến bậc nhất theo $H/R$. Với một ngọn tháp đồng chất cao $\qty{830}{m}$, xấp xỉ chiều cao của tòa nhà cao nhất, trường ở đỉnh yếu hơn ở chân $0{,}026$ phần trăm, và $H^2/(6R) = (\qty{830}{m})^2/(6 \times \qty{6.371e6}{m}) = \qty{1.8}{cm}$. Trọng tâm nằm thấp hơn khối tâm, ở độ cao $\qty{415}{m}$, một khoảng $\qty{1.8}{cm}$.
+Với $g(z) = g_0 R^2/(R + z)^2 \approx g_0(1 - 2z/R)$, trong đó $R$ là bán kính Trái Đất, các tích phân cho $z_\text{cg} \approx \tfrac12 H - H^2/(6R)$ đến bậc nhất theo $H/R$. Với một ngọn tháp đồng chất cao $\qty{830}{m}$, xấp xỉ chiều cao của tòa nhà cao nhất, trường ở đỉnh yếu hơn ở chân $0{,}026$ phần trăm, và $H^2/(6R) = (\qty{830}{m})^2/(6 \times \const{R_E_mean}) = \qty{1.8}{cm}$. Trọng tâm nằm thấp hơn khối tâm, ở độ cao $\qty{415}{m}$, một khoảng $\qty{1.8}{cm}$.
 
 ::: figure fig:cg-tall-building {fig=m1-10-cg-tall-building width=1}
 Một ngọn tháp đồng chất trong trường hấp dẫn của Trái Đất, bị nghiêng, không theo tỉ lệ. Các mũi tên cho thấy trọng lượng của các lát bằng nhau, ngắn dần về phía đỉnh vì trường yếu dần. Khối tâm CM ở nửa chiều cao. Trọng tâm G, nơi toàn bộ trọng lượng tác dụng, thấp hơn một chút. Với một ngọn tháp $\qty{830}{m}$, khoảng cách này là $\qty{1.8}{cm}$; hình vẽ phóng to nó lên nhiều.

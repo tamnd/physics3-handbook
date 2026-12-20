@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/M1-mechanics/08-rotation/solutions.md
-source_hash: "b97c260e"
+source_hash: "4f92f9a7"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -105,7 +105,7 @@ $K_\text{rot} \approx \qty{2e29}{J}$. Động năng quỹ đạo, $\qty{2.7e33}{
 :::
 
 ::: solution exr:earth-rotation-energy
-$I = 0{,}331 \times \qty{5.97e24}{kg} \times (\qty{6.37e6}{m})^2 = \qty{8.0e37}{kg m^2}$. Một vòng quay trong $\qty{23.93}{h}$ cho $\omega = 2\pi/\qty{86150}{s} = \qty{7.29e-5}{rad/s}$. Vậy $K_\text{rot} = \tfrac12 I\omega^2 = \qty{2.1e29}{J}$.
+$I = 0{,}331 \times \qty{5.97e24}{kg} \times (\const[3]{R_E_mean})^2 = \qty{8.0e37}{kg m^2}$. Một vòng quay trong $\qty{23.93}{h}$ cho $\omega = 2\pi/\qty{86150}{s} = \qty{7.29e-5}{rad/s}$. Vậy $K_\text{rot} = \tfrac12 I\omega^2 = \qty{2.1e29}{J}$.
 
 Động năng quỹ đạo là $\tfrac12 Mv^2 = \tfrac12 \times \qty{5.97e24}{kg} \times (\qty{2.98e4}{m/s})^2 = \qty{2.7e33}{J}$, lớn hơn khoảng 12000 lần. Năng lượng của chuyển động quay bằng năng lượng mà toàn bộ loài người dùng trong $2{,}1 \times 10^{29}/(6 \times 10^{20}) \approx 4 \times 10^8$ năm. Ta không thể dùng nó: không có máy nào lấy được năng lượng từ chuyển động quay của Trái Đất ở quy mô lớn. Thủy triều lấy đi một phần của nó một cách chậm rãi, một chủ đề của Chương 9.
 :::

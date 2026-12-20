@@ -61,7 +61,7 @@ $n = \qty{9.14e28}{m^{-3}}$, $m = \qty{5.31e-24}{A.m^2} = 0.57\,\mu_\mathrm{B}$,
 :::
 
 ::: solution exr:mmt-nickel
-The number per volume is $n = \rho N_\mathrm{A}/M_\mathrm{mol} = \qty{8908}{kg/m^3} \times \qty{6.022e23}{mol^{-1}}/\qty{0.05869}{kg/mol} = \qty{9.14e28}{m^{-3}}$. The moment of one atom is $m = M/n = \qty{4.85e5}{A/m}/\qty{9.14e28}{m^{-3}} = \qty{5.31e-24}{A.m^2}$, and $m/\mu_\mathrm{B} = 0.57$. Nickel has more $3d$ electrons than iron, so fewer of them are unpaired, and its moment per atom is smaller.
+The number per volume is $n = \rho N_\mathrm{A}/M_\mathrm{mol} = \qty{8908}{kg/m^3} \times \const[4]{N_A}/\qty{0.05869}{kg/mol} = \qty{9.14e28}{m^{-3}}$. The moment of one atom is $m = M/n = \qty{4.85e5}{A/m}/\qty{9.14e28}{m^{-3}} = \qty{5.31e-24}{A.m^2}$, and $m/\mu_\mathrm{B} = 0.57$. Nickel has more $3d$ electrons than iron, so fewer of them are unpaired, and its moment per atom is smaller.
 :::
 
 ::: answer exr:mmt-toroid
@@ -103,7 +103,7 @@ $B\,|\mathrm{d}B/\mathrm{d}z| = \qty{3.6}{T^2/m}$, about 380 times less than for
 :::
 
 ::: solution exr:mmt-liquid-oxygen
-As in @ex:mmt-frog, the volume cancels: $B\,|\mathrm{d}B/\mathrm{d}z| = \mu_0\rho g/\chi_m = \mu_0 \times \qty{1141}{kg/m^3} \times \qty{9.81}{m/s^2}/(3.9 \times 10^{-3}) = \qty{3.6}{T^2/m}$. For water it is $\qty{1.37e3}{T^2/m}$, 380 times more, because $|\chi_m|$ of water is 430 times smaller and its density a little smaller. An electromagnet with $\qty{1}{T}$ between its poles, falling to zero over a few centimetres, gives tens of $\mathrm{T^2/m}$: enough for liquid oxygen, far too little for water. The force on liquid oxygen points into the strong field, so the stream is held between the poles.
+As in @ex:mmt-frog, the volume cancels: $B\,|\mathrm{d}B/\mathrm{d}z| = \mu_0\rho g/\chi_m = \mu_0 \times \qty{1141}{kg/m^3} \times \const{g}/(3.9 \times 10^{-3}) = \qty{3.6}{T^2/m}$. For water it is $\qty{1.37e3}{T^2/m}$, 380 times more, because $|\chi_m|$ of water is 430 times smaller and its density a little smaller. An electromagnet with $\qty{1}{T}$ between its poles, falling to zero over a few centimetres, gives tens of $\mathrm{T^2/m}$: enough for liquid oxygen, far too little for water. The force on liquid oxygen points into the strong field, so the stream is held between the poles.
 :::
 
 ::: answer exr:mmt-two-state

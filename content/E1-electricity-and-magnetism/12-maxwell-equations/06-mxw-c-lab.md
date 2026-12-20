@@ -52,6 +52,7 @@ If you did the labs, use your own results. The values below are the simulated re
 Use $\varepsilon_0 = \qty{8.88e-12}{F/m}$ with $u_\varepsilon = 0.040$ and $\mu_0 = \qty{1.253e-6}{T m/A}$ with $u_\mu = 0.016$.
 
 *The speed.* $\mu_0\varepsilon_0 = \qty{1.253e-6}{T m/A} \times \qty{8.88e-12}{F/m} = \qty{1.1127e-17}{s^2/m^2}$, so
+<!-- phb:allow U008 c_lab is the result of the simulated lab, not the value of c -->
 $$ c_\text{lab} = \frac{1}{\sqrt{\qty{1.1127e-17}{s^2/m^2}}} = \qty{2.998e8}{m/s} . $$
 *Check of the units.* $\mathrm{T\,m/A} \times \mathrm{F/m} = (\mathrm{N/(A\,m)})(\mathrm{m/A})(\mathrm{C/V})/\mathrm{m} = \mathrm{N\,C/(A^2\,V\,m)}$. With $\mathrm{V} = \mathrm{N\,m/C}$ and $\mathrm{A} = \mathrm{C/s}$ this is $\mathrm{s^2/m^2}$.
 

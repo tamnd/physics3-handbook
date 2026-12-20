@@ -101,7 +101,7 @@ Many people say that the wheels of a bicycle act as gyroscopes and hold it up. T
 ## The length of the day
 
 ::: exercise exr:greenland-day (If the ice of Greenland melts) {level=3 kind=estimation}
-The ice sheet of Greenland has the mass $M = \qty{2.6e18}{kg}$, centred near the latitude $\qty{72}{°}$ N. Suppose that all of it melts and that the water spreads evenly over the oceans. (a) Treat the ice as a point mass at $\qty{72}{°}$ N, and the water as a thin even layer over the whole Earth. Show that the mean of $r_\perp^2$ over a sphere is $\tfrac23 R_\mathrm{E}^2$, where $r_\perp$ is the distance from the axis. (b) Estimate the change of the moment of inertia of the Earth. Use $R_\mathrm{E} = \const[4]{R_E}$. (c) With the reasoning of @sec:length-of-the-day and $I_\mathrm{E}$ from @ex:earth-spin-l, find the change of the length of the day. Does the day grow longer or shorter? (d) Which assumption of this estimate is the weakest?
+The ice sheet of Greenland has the mass $M = \qty{2.6e18}{kg}$, centred near the latitude $\qty{72}{°}$ N. Suppose that all of it melts and that the water spreads evenly over the oceans. (a) Treat the ice as a point mass at $\qty{72}{°}$ N, and the water as a thin even layer over the whole Earth. Show that the mean of $r_\perp^2$ over a sphere is $\tfrac23 R_\mathrm{E}^2$, where $r_\perp$ is the distance from the axis. (b) Estimate the change of the moment of inertia of the Earth. Use $R_\mathrm{E} = \const{R_E_mean}$. (c) With the reasoning of @sec:length-of-the-day and $I_\mathrm{E}$ from @ex:earth-spin-l, find the change of the length of the day. Does the day grow longer or shorter? (d) Which assumption of this estimate is the weakest?
 :::
 
 ## The lab

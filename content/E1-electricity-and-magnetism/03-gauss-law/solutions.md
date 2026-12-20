@@ -171,7 +171,7 @@ At 3 hours: $\sigma = \qty{0.986}{nC/m^2}$ and \qty{5.03e5}{C}. At 19 hours: $\s
 :::
 
 ::: solution exr:gau-carnegie-day
-As in @est:gau-earth-charge, $\sigma = \varepsilon_0 E$ and $Q = 4\pi\varepsilon_0 R^2 E$, with $R = \qty{6.37e6}{m}$. For \qty{111.4}{V/m} these give \qty{0.986}{nC/m^2} and \qty{5.03e5}{C}. For \qty{156.1}{V/m} they give \qty{1.38}{nC/m^2} and \qty{7.05e5}{C}. The difference is \qty{2.0e5}{C}, and the ratio of the two fields is 1.40. Both charges are negative. A local cause, such as the sun or the weather over one ship, would follow local time. A curve that peaks at the same moment everywhere needs a cause that acts on the whole Earth at once: the charge of the whole Earth, which the thunderstorms of the world drive.
+As in @est:gau-earth-charge, $\sigma = \varepsilon_0 E$ and $Q = 4\pi\varepsilon_0 R^2 E$, with $R = \const[3]{R_E_mean}$. For \qty{111.4}{V/m} these give \qty{0.986}{nC/m^2} and \qty{5.03e5}{C}. For \qty{156.1}{V/m} they give \qty{1.38}{nC/m^2} and \qty{7.05e5}{C}. The difference is \qty{2.0e5}{C}, and the ratio of the two fields is 1.40. Both charges are negative. A local cause, such as the sun or the weather over one ship, would follow local time. A curve that peaks at the same moment everywhere needs a cause that acts on the whole Earth at once: the charge of the whole Earth, which the thunderstorms of the world drive.
 :::
 
 ::: answer exr:gau-div-rho-r

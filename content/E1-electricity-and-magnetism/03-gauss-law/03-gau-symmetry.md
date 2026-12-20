@@ -128,7 +128,7 @@ The fair-weather field over the oceans against universal time, from the cruise o
 Close to the ground the Earth is nearly a plane. But unlike the plane of @eq:gau-plane, the Earth is a conductor with no field inside, so all the flux goes up, and a pillbox at the surface gives $EA = \sigma A/\varepsilon_0$, or $\sigma = \varepsilon_0 E$. Later in this chapter we derive this rule for every conductor. The field points down, so the charge of the ground is negative.
 
 ::: estimate est:gau-earth-charge (The charge of the Earth)
-Take the mean of the Carnegie curve, $E = \qty{132}{V/m}$, as the field everywhere on a spherical Earth of radius $R = \qty{6.37e6}{m}$. A sphere a little above the ground encloses the charge of the Earth, and the field on it points inward, so Gauss's law gives the size of the charge:
+Take the mean of the Carnegie curve, $E = \qty{132}{V/m}$, as the field everywhere on a spherical Earth of radius $R = \const[3]{R_E_mean}$. A sphere a little above the ground encloses the charge of the Earth, and the field on it points inward, so Gauss's law gives the size of the charge:
 $$ Q = 4\pi\varepsilon_0 R^2 E = \qty{6e5}{C} . $$
 The charge per area is
 $$ \sigma = \varepsilon_0 E = \qty{1.2e-9}{C/m^2} , $$

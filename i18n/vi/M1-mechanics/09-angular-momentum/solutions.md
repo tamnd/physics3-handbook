@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/M1-mechanics/09-angular-momentum/solutions.md
-source_hash: "d2532264"
+source_hash: "d0fafa23"
 translator: agent:m1ch09
 reviewed_by: ""
 ---
@@ -234,7 +234,7 @@ Mômen quán tính của một khối lượng $m$ là $m\langle r_\perp^2\rangl
 $$ \langle r_\perp^2\rangle = \frac{R_\mathrm{E}^2}{4\pi}\int_0^{\pi} 2\pi\sin^3\theta\,\mathrm{d}\theta = \frac{R_\mathrm{E}^2}{2}\times\frac43 = \frac23 R_\mathrm{E}^2 . $$
 
 (b) Ở vĩ độ $\lambda$, băng có $r_\perp = R_\mathrm{E}\cos\lambda$, và $\cos^2\qty{72}{°} = 0{,}095$. Vì vậy
-$$ \Delta I = MR_\mathrm{E}^2\left(\tfrac23 - \cos^2\lambda\right) = 2.6\times10^{18}\times(6.371\times10^{6})^2\times0.571\ \mathrm{kg\,m^2} = \qty{6.0e31}{kg m^2} . $$
+$$ \Delta I = MR_\mathrm{E}^2\left(\tfrac23 - \cos^2\lambda\right) = \qty{2.6e18}{kg} \times (\const{R_E_mean})^2 \times 0.571 = \qty{6.0e31}{kg m^2} . $$
 Nước dịch ra xa trục, nên $I$ tăng.
 
 (c) Không có mômen ngoại lực nào, nên $I\omega$ không đổi và độ dài của ngày tỉ lệ với $I$. Khi đó
@@ -279,7 +279,7 @@ và $\Delta T = 7{,}5\times10^{-7}\times\qty{86164}{s} = \qty{0.065}{s}$. Ngày 
 $$ \Delta L = L\,\frac{\Delta T}{T} = 5.86\times10^{33}\times\frac{1.08\times10^{-3}}{86400}\ \mathrm{kg\,m^2/s} = \qty{7.3e25}{kg m^2/s} . $$
 Phần rắn của Trái Đất quay chậm nhất vào tháng 3 và tháng 4, nên nó đã chuyển mômen động lượng này cho không khí.
 
-(c) $I_\mathrm{a} = \tfrac23\times5{,}1\times10^{18}\times(6{,}371\times10^{6})^2\ \mathrm{kg\,m^2} = \qty{1.38e32}{kg m^2}$. Khi đó $\Delta\omega_\mathrm{a} = \Delta L/I_\mathrm{a} = \qty{5.3e-7}{rad/s}$. Ở xích đạo, $\Delta u = R_\mathrm{E}\Delta\omega_\mathrm{a} = \qty{3.4}{m/s}$. Một thay đổi vài mét mỗi giây của gió trung bình trên toàn địa cầu là đủ.
+(c) $I_\mathrm{a} = \tfrac23 \times \qty{5.1e18}{kg} \times (\const{R_E_mean})^2 = \qty{1.38e32}{kg m^2}$. Khi đó $\Delta\omega_\mathrm{a} = \Delta L/I_\mathrm{a} = \qty{5.3e-7}{rad/s}$. Ở xích đạo, $\Delta u = R_\mathrm{E}\Delta\omega_\mathrm{a} = \qty{3.4}{m/s}$. Một thay đổi vài mét mỗi giây của gió trung bình trên toàn địa cầu là đủ.
 
 (d) Không khí có nhiều mômen động lượng nhất, theo chiều quay của Trái Đất, khi phần rắn của Trái Đất có ít nhất. Đó là khi ngày dài nhất: vào mùa đông và mùa xuân ở bắc bán cầu. Khi đó các luồng gió tây mạnh ở nửa bắc của địa cầu mang phần mômen động lượng thêm này.
 :::

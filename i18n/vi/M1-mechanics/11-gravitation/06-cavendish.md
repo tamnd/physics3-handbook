@@ -1,7 +1,7 @@
 ---
 title: Cân Trái Đất
 source: content/M1-mechanics/11-gravitation/06-cavendish.md
-source_hash: "3bae0d08"
+source_hash: "450cc1a8"
 translator: agent:m1ch11
 reviewed_by: ""
 ---
@@ -67,7 +67,7 @@ Hai mươi chín giá trị khối lượng riêng của Trái Đất, so với 
 :::
 
 ::: example ex:g-from-cavendish (G từ khối lượng riêng của Cavendish)
-Tìm $G$ từ khối lượng riêng trung bình $\rho = \qty{5448}{kg/m^3}$ của Cavendish, với $g_\text{s} = \const{g}$ và $R = \qty{6.371e6}{m}$, rồi so sánh với giá trị ngày nay.
+Tìm $G$ từ khối lượng riêng trung bình $\rho = \qty{5448}{kg/m^3}$ của Cavendish, với $g_\text{s} = \const{g}$ và $R = \const{R_E_mean}$, rồi so sánh với giá trị ngày nay.
 
 *Lời giải.* Theo @eq:density-earth,
 $$ G = \frac{3g_\text{s}}{4\pi \rho R} = \qty{6.75e-11}{m^3 kg^-1 s^-2} . $$

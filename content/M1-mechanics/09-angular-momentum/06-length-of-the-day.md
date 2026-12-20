@@ -16,14 +16,14 @@ The solid Earth has the [[spin-angular-momentum]] $L_\mathrm{E} = I_\mathrm{E}\o
 $$ \frac{\Delta T}{T} = \frac{\Delta L_\mathrm{atm}}{L_\mathrm{E}} . $$ {#eq:lod-atmosphere}
 
 ::: example ex:wind-lod (Stronger winds and a longer day)
-The mean air pressure at the ground is close to one standard atmosphere, $p_\mathrm{atm} = \const[2]{atm}$. The [mean wind]{.idx key="wind!and the length of the day"} to the east becomes faster by $\Delta u = \qty{1.0}{m/s}$ everywhere. Find the angular momentum that the air gains and the change of the length of the day. Use $L_\mathrm{E} = \qty{5.86e33}{kg m^2/s}$ from @ex:earth-spin-l, $R_\mathrm{E} = \const[4]{R_E}$ and $g = \const[3]{g_n}$.
+The mean air pressure at the ground is close to one standard atmosphere, $p_\mathrm{atm} = \const[2]{atm}$. The [mean wind]{.idx key="wind!and the length of the day"} to the east becomes faster by $\Delta u = \qty{1.0}{m/s}$ everywhere. Find the angular momentum that the air gains and the change of the length of the day. Use $L_\mathrm{E} = \qty{5.86e33}{kg m^2/s}$ from @ex:earth-spin-l, $R_\mathrm{E} = \const{R_E_mean}$ and $g = \const[3]{g_n}$.
 
 *Estimate.* The air of $\qty{5e18}{kg}$ moves $\qty{1}{m/s}$ faster at about $\qty{5e6}{m}$ from the axis, so the air gains about $\qty{2.5e25}{kg m^2/s}$, a fraction of about $4\times10^{-9}$ of $L_\mathrm{E}$.
 
 *Solution.* The weight of the air is the pressure times the area of the ground, so its mass is
-$$ M = \frac{4\pi R_\mathrm{E}^2\,p_\mathrm{atm}}{g} = \frac{4\pi\times(\const[4]{R_E})^2\times\const[2]{atm}}{\const[3]{g_n}} = \qty{5.3e18}{kg} . $$
+$$ M = \frac{4\pi R_\mathrm{E}^2\,p_\mathrm{atm}}{g} = \frac{4\pi\times(\const{R_E_mean})^2\times\const[2]{atm}}{\const[3]{g_n}} = \qty{5.3e18}{kg} . $$
 On a sphere the mean distance from the axis of a thin uniform layer is $\pi R_\mathrm{E}/4$. So
-$$ \Delta L_\mathrm{atm} = M\,\Delta u\,\frac{\pi R_\mathrm{E}}{4} = \qty{5.3e18}{kg}\times\qty{1.0}{m/s}\times\frac{\pi\times\const[4]{R_E}}{4} = \qty{2.65e25}{kg m^2/s} . $$
+$$ \Delta L_\mathrm{atm} = M\,\Delta u\,\frac{\pi R_\mathrm{E}}{4} = \qty{5.3e18}{kg}\times\qty{1.0}{m/s}\times\frac{\pi\times\const{R_E_mean}}{4} = \qty{2.65e25}{kg m^2/s} . $$
 @eq:lod-atmosphere with $T = \qty{86164}{s}$ gives
 $$ \Delta T = T\,\frac{\Delta L_\mathrm{atm}}{L_\mathrm{E}} = \qty{86164}{s}\times\frac{\qty{2.65e25}{kg m^2/s}}{\qty{5.86e33}{kg m^2/s}} = \qty{3.9e-4}{s} . $$
 

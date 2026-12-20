@@ -1,7 +1,7 @@
 ---
 title: Giới hạn của cơ học Newton
 source: content/M1-mechanics/13-accelerated-frames/07-limits.md
-source_hash: "e110a699"
+source_hash: "45fb172a"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ Một đồng hồ chuyển động với tốc độ $v$ chạy chậm đi mộ
 $$ -\frac{v^2}{2c^2} ,\qquad \frac{GM_E}{c^2}\left(\frac{1}{R} - \frac{1}{r}\right). $$ {#eq:gps-rates}
 
 ::: example ex:gps-clocks (Các đồng hồ của GPS)
-Một vệ tinh GPS chuyển động trên một đường tròn bán kính $r = \qty{26560}{km}$ với tốc độ $v = \qty{3874}{m/s}$. Mỗi ngày, đồng hồ của nó nhanh hay chậm bao nhiêu so với một đồng hồ trên mặt đất? Lấy $GM_E = \const{GM_E}$, nên với $G = \const[5]{G}$, khối lượng của Trái Đất là $M_E = \qty{5.9722e24}{kg}$. Lấy bán kính trung bình của Trái Đất $R = \qty{6371}{km}$, và bỏ qua sự quay của Trái Đất.
+Một vệ tinh GPS chuyển động trên một đường tròn bán kính $r = \qty{26560}{km}$ với tốc độ $v = \qty{3874}{m/s}$. Mỗi ngày, đồng hồ của nó nhanh hay chậm bao nhiêu so với một đồng hồ trên mặt đất? Lấy $GM_E = \const{GM_E}$, nên với $G = \const[5]{G}$, khối lượng của Trái Đất là $M_E = \qty{5.9722e24}{kg}$. Lấy bán kính trung bình của Trái Đất $R = \const{R_E_mean}$, và bỏ qua sự quay của Trái Đất.
 
 *Lời giải.* Tốc độ làm đồng hồ chậm đi, theo @eq:gps-rates,
 

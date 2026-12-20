@@ -23,21 +23,23 @@ An electron on a circular orbit of radius $r$ round a nucleus. Its velocity $\ma
 :::
 
 ::: example ex:mmt-bohr (The moment of the electron in the Bohr model)
-In the [Bohr model]{.idx} of hydrogen, the electron goes round a circle of radius $a_0 = \qty{5.29e-11}{m}$ at the speed $v = \alpha c = \qty{2.19e6}{m/s}$. Find the current, the moment and the angular momentum.
+In the [Bohr model]{.idx} of hydrogen, the electron goes round a circle of radius $a_0 = \const[3]{a_0}$ at the speed $v = \alpha c = \qty{2.19e6}{m/s}$. Find the current, the moment and the angular momentum.
 
 *Estimate.* The electron goes round about $10^6/10^{-10} = 10^{16}$ times per second, so the current is about $10^{-19} \times 10^{16} = 10^{-3}$ in amperes. The area is about $10^{-20}$ in square metres, and the moment about $10^{-23}$ in $\mathrm{A\,m^2}$.
 
 *Solution.* From @eq:mmt-orbit-current,
 $$ I = \frac{e v}{2\pi a_0} = \qty{1.05e-3}{A} . $$
 The area of the orbit is $\pi a_0^2 = \qty{8.79e-21}{m^2}$, so
+<!-- phb:allow U008 the moment of the orbit, found from I and a_0; the check compares it with mu_B -->
 $$ m = I\pi a_0^2 = \qty{9.27e-24}{A.m^2} . $$
 The angular momentum is
+<!-- phb:allow U008 the angular momentum of the orbit, found from m_e, v and a_0; the text then says that it is hbar -->
 $$ L = m_\mathrm{e} v a_0 = \qty{1.055e-34}{J.s} , $$
 which is $\hbar$, the unit of angular momentum of quantum physics.
 
 *Check.* With $L = \hbar$, @eq:mmt-gyro gives $m = e\hbar/(2m_\mathrm{e})$. This is a constant of nature, the [Bohr magneton]{.idx}:
-$$ \mu_\mathrm{B} = \frac{e\hbar}{2m_\mathrm{e}} = \qty{9.274e-24}{A.m^2} , $$ {#eq:mmt-bohr-magneton}
-the same as the value of $m$ above.
+$$ \mu_\mathrm{B} = \frac{e\hbar}{2m_\mathrm{e}} = \const[4]{mu_B} , $$ {#eq:mmt-bohr-magneton}
+the same as the value of $m$ above, since $\mathrm{J/T} = \mathrm{A\,m^2}$.
 :::
 
 A current of a milliampere in a loop one tenth of a nanometre across: that is one atom. The Bohr magneton is the natural unit of the moments of atoms, and measured atomic moments are indeed a few $\mu_\mathrm{B}$ or less.

@@ -70,7 +70,7 @@ An oxygen molecule has two unpaired electrons. Quantum theory gives it the effec
 
 *Solution.* The number of molecules per volume is
 $$ n = \frac{p}{k_\mathrm{B}T} = \qty{2.50e25}{m^{-3}} , $$
-with $p = \qty{101325}{Pa}$ and $T = \qty{293.15}{K}$. The moment is $m = \qty{2.62e-23}{A.m^2}$. Then
+with $p = \const{atm}$ and $T = \qty{293.15}{K}$. The moment is $m = \qty{2.62e-23}{A.m^2}$. Then
 $$ \chi_m = \frac{\mu_0 n m^2}{3k_\mathrm{B}T} = 1.78 \times 10^{-6} . $$
 
 *Check.* The measured value is $1.9 \times 10^{-6}$ (@fig:mmt-chi-scale), 6 % more. The sign and the size are right.

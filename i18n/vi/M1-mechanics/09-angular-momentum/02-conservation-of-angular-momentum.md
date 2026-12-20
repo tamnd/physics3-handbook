@@ -1,7 +1,7 @@
 ---
 title: Bảo toàn mômen động lượng
 source: content/M1-mechanics/09-angular-momentum/02-conservation-of-angular-momentum.md
-source_hash: "965aa98e"
+source_hash: "267a9eec"
 translator: agent:m1ch09
 reviewed_by: ""
 ---
@@ -75,7 +75,7 @@ $$ L_\mathrm{cm} = I_\mathrm{E}\omega = \qty{8.03e37}{kg m^2}\times\qty{7.292e-5
 Tỉ số giữa mômen động lượng quỹ đạo và mômen động lượng riêng là
 $$ \frac{\qty{2.66e40}{kg m^2/s}}{\qty{5.86e33}{kg m^2/s}} = 4.5\times10^{6} . $$
 
-*Kiểm tra.* Một quả cầu đồng chất có cùng khối lượng, $M_\mathrm{E} = \qty{5.97e24}{kg}$, và cùng bán kính, $R_\mathrm{E} = \const[3]{R_E}$, sẽ có $\tfrac25 M_\mathrm{E} R_\mathrm{E}^2 = \qty{9.7e37}{kg m^2}$. Trái Đất thật có mômen quán tính nhỏ hơn, $0{,}33\,M_\mathrm{E} R_\mathrm{E}^2$ thay cho $0{,}40\,M_\mathrm{E} R_\mathrm{E}^2$, vì lõi sắt của nó dồn nhiều khối lượng hơn về gần tâm.
+*Kiểm tra.* Một quả cầu đồng chất có cùng khối lượng, $M_\mathrm{E} = \qty{5.97e24}{kg}$, và cùng bán kính, $R_\mathrm{E} = \const[3]{R_E_mean}$, sẽ có $\tfrac25 M_\mathrm{E} R_\mathrm{E}^2 = \qty{9.7e37}{kg m^2}$. Trái Đất thật có mômen quán tính nhỏ hơn, $0{,}33\,M_\mathrm{E} R_\mathrm{E}^2$ thay cho $0{,}40\,M_\mathrm{E} R_\mathrm{E}^2$, vì lõi sắt của nó dồn nhiều khối lượng hơn về gần tâm.
 :::
 
 ## Quay nhanh hơn mà không cần mômen lực

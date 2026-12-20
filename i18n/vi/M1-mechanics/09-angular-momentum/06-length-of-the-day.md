@@ -1,7 +1,7 @@
 ---
 title: Độ dài ngày
 source: content/M1-mechanics/09-angular-momentum/06-length-of-the-day.md
-source_hash: "18686477"
+source_hash: "9a11247c"
 translator: agent:m1ch09
 reviewed_by: ""
 ---
@@ -20,14 +20,14 @@ Trái Đất rắn có [[spin-angular-momentum]] $L_\mathrm{E} = I_\mathrm{E}\om
 $$ \frac{\Delta T}{T} = \frac{\Delta L_\mathrm{atm}}{L_\mathrm{E}} . $$ {#eq:lod-atmosphere}
 
 ::: example ex:wind-lod (Gió mạnh hơn và ngày dài hơn)
-Áp suất trung bình của không khí ở mặt đất gần bằng một atmosphere tiêu chuẩn, $p_\mathrm{atm} = \const[2]{atm}$. [Gió trung bình]{.idx key="gió!và độ dài ngày"} về phía đông nhanh lên thêm $\Delta u = \qty{1.0}{m/s}$ ở mọi nơi. Tìm mômen động lượng mà không khí nhận được và độ thay đổi của độ dài ngày. Dùng $L_\mathrm{E} = \qty{5.86e33}{kg m^2/s}$ từ @ex:earth-spin-l, $R_\mathrm{E} = \const[4]{R_E}$ và $g = \const[3]{g_n}$.
+Áp suất trung bình của không khí ở mặt đất gần bằng một atmosphere tiêu chuẩn, $p_\mathrm{atm} = \const[2]{atm}$. [Gió trung bình]{.idx key="gió!và độ dài ngày"} về phía đông nhanh lên thêm $\Delta u = \qty{1.0}{m/s}$ ở mọi nơi. Tìm mômen động lượng mà không khí nhận được và độ thay đổi của độ dài ngày. Dùng $L_\mathrm{E} = \qty{5.86e33}{kg m^2/s}$ từ @ex:earth-spin-l, $R_\mathrm{E} = \const{R_E_mean}$ và $g = \const[3]{g_n}$.
 
 *Ước lượng.* Không khí có khối lượng $\qty{5e18}{kg}$ chuyển động nhanh thêm $\qty{1}{m/s}$ ở khoảng cách chừng $\qty{5e6}{m}$ từ trục, nên không khí nhận thêm khoảng $\qty{2.5e25}{kg m^2/s}$, bằng khoảng $4\times10^{-9}$ của $L_\mathrm{E}$.
 
 *Lời giải.* Trọng lượng của không khí bằng áp suất nhân với diện tích mặt đất, nên khối lượng của nó là
-$$ M = \frac{4\pi R_\mathrm{E}^2\,p_\mathrm{atm}}{g} = \frac{4\pi\times(\const[4]{R_E})^2\times\const[2]{atm}}{\const[3]{g_n}} = \qty{5.3e18}{kg} . $$
+$$ M = \frac{4\pi R_\mathrm{E}^2\,p_\mathrm{atm}}{g} = \frac{4\pi\times(\const{R_E_mean})^2\times\const[2]{atm}}{\const[3]{g_n}} = \qty{5.3e18}{kg} . $$
 Trên một mặt cầu, khoảng cách trung bình đến trục của một lớp mỏng đồng đều là $\pi R_\mathrm{E}/4$. Vậy
-$$ \Delta L_\mathrm{atm} = M\,\Delta u\,\frac{\pi R_\mathrm{E}}{4} = \qty{5.3e18}{kg}\times\qty{1.0}{m/s}\times\frac{\pi\times\const[4]{R_E}}{4} = \qty{2.65e25}{kg m^2/s} . $$
+$$ \Delta L_\mathrm{atm} = M\,\Delta u\,\frac{\pi R_\mathrm{E}}{4} = \qty{5.3e18}{kg}\times\qty{1.0}{m/s}\times\frac{\pi\times\const{R_E_mean}}{4} = \qty{2.65e25}{kg m^2/s} . $$
 @eq:lod-atmosphere với $T = \qty{86164}{s}$ cho
 $$ \Delta T = T\,\frac{\Delta L_\mathrm{atm}}{L_\mathrm{E}} = \qty{86164}{s}\times\frac{\qty{2.65e25}{kg m^2/s}}{\qty{5.86e33}{kg m^2/s}} = \qty{3.9e-4}{s} . $$
 

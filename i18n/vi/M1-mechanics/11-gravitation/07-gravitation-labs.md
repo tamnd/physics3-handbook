@@ -1,7 +1,7 @@
 ---
 title: "Thí nghiệm: g từ một con lắc điện thoại, và số liệu của Cavendish"
 source: content/M1-mechanics/11-gravitation/07-gravitation-labs.md
-source_hash: "295a1f82"
+source_hash: "a0a6c86f"
 translator: agent:m1ch11
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Vậy hãy vẽ đồ thị $T^2L$ theo $L^2$, như trên @fig:pendulum-lab. Kh�
 
 *Số liệu.* Cavendish cho các kết quả của mình trong một bảng ở cuối bài báo năm 1798 [@cavendish1798]. Stigler in lại 29 giá trị này trong một bảng của công trình nghiên cứu về các ước lượng của ông [@stigler1977]. Tệp `data/M1/cavendish-1798/extract/densities.csv` liệt kê chúng theo đúng thứ tự, dưới dạng khối lượng riêng so với nước, với một cột đánh dấu sáu giá trị đầu. Sau phép đo thứ sáu, Cavendish đổi sang một sợi dây cứng hơn. Bài báo năm 1798 thuộc phạm vi công cộng.
 
-*Phương pháp.* (1) Vẽ đồ thị 29 giá trị theo đúng thứ tự, như trên @fig:cavendish-29-values. (2) Tìm giá trị trung bình $\bar\rho$, độ lệch chuẩn $s$ và độ bất định chuẩn của giá trị trung bình, $u = s/\sqrt{29}$. (3) Làm như vậy cho sáu giá trị đầu và cho 23 giá trị sau. Hiệu của hai giá trị trung bình có lớn hơn độ bất định $\sqrt{u_1^2 + u_2^2}$ của nó không? (4) Giá trị nhỏ nhất, 4,88, nằm xa các giá trị khác. Nó cách giá trị trung bình bao nhiêu độ lệch chuẩn? Tìm giá trị trung bình và trung vị khi có nó và khi bỏ nó đi. (5) Tìm $G$ từ $\bar\rho$ theo @eq:density-earth, với $g_\text{s} = \const{g}$ và $R = \qty{6.371e6}{m}$, cùng độ bất định của nó.
+*Phương pháp.* (1) Vẽ đồ thị 29 giá trị theo đúng thứ tự, như trên @fig:cavendish-29-values. (2) Tìm giá trị trung bình $\bar\rho$, độ lệch chuẩn $s$ và độ bất định chuẩn của giá trị trung bình, $u = s/\sqrt{29}$. (3) Làm như vậy cho sáu giá trị đầu và cho 23 giá trị sau. Hiệu của hai giá trị trung bình có lớn hơn độ bất định $\sqrt{u_1^2 + u_2^2}$ của nó không? (4) Giá trị nhỏ nhất, 4,88, nằm xa các giá trị khác. Nó cách giá trị trung bình bao nhiêu độ lệch chuẩn? Tìm giá trị trung bình và trung vị khi có nó và khi bỏ nó đi. (5) Tìm $G$ từ $\bar\rho$ theo @eq:density-earth, với $g_\text{s} = \const{g}$ và $R = \const{R_E_mean}$, cùng độ bất định của nó.
 
 *Phân tích.* Bạn sẽ tìm được $\bar\rho = 5{,}448$, $s = 0{,}221$ và $u = 0{,}041$. Sáu giá trị đầu có giá trị trung bình 5,312 với $u = 0{,}120$, và 23 giá trị sau có 5,483 với $u = 0{,}040$. Hiệu số, 0,171, bằng 1,4 lần độ bất định của nó, 0,126: một dấu hiệu cho thấy sợi dây đầu tiên cho các giá trị thấp hơn, nhưng chưa phải là một bằng chứng rõ ràng. Giá trị 4,88 thấp hơn giá trị trung bình 2,6 độ lệch chuẩn. Khi bỏ nó đi, giá trị trung bình là 5,468, và trung vị chỉ đổi từ 5,46 thành 5,465. Khối lượng riêng trung bình cho $G = \qty{6.75e-11}{m^3 kg^-1 s^-2}$ với độ bất định $\qty{0.05e-11}{m^3 kg^-1 s^-2}$, như trong @ex:g-from-cavendish. @fig:cavendish-wire-means trình bày bốn giá trị trung bình này cùng độ bất định của chúng.
 

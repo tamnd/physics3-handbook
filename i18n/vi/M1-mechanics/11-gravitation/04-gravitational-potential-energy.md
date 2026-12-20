@@ -1,7 +1,7 @@
 ---
 title: Thế năng hấp dẫn
 source: content/M1-mechanics/11-gravitation/04-gravitational-potential-energy.md
-source_hash: "3c9de43e"
+source_hash: "6e6de4ec"
 translator: agent:m1ch11
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ $$ \Delta U = m g_\text{s} h \left(1 - \frac{h}{R} + \frac{h^2}{R^2} - \cdots\ri
 Số hạng đầu là $mg_\text{s}h$, thế năng của Chương 6. Số hạng tiếp theo cho biết công thức đó tốt đến mức nào: sai số tỉ đối của $mgh$ vào khoảng $h/R$. Với một ngọn đồi cao \qty{1}{km}, sai số này là 0,016 phần trăm. Ở độ cao của Trạm Vũ trụ Quốc tế, nó lên đến vài phần trăm.
 
 ::: example ex:lift-to-iss (Năng lượng để nâng một vật lên ISS)
-Tìm độ biến thiên của thế năng khi một vật $m = \qty{1.00}{kg}$ đi từ mặt đất lên độ cao $h = \qty{4.20e5}{m}$ của Trạm Vũ trụ Quốc tế (ISS). Dùng $M = \qty{5.972e24}{kg}$ và $R = \qty{6.371e6}{m}$, rồi so sánh với $mg_\text{s}h$.
+Tìm độ biến thiên của thế năng khi một vật $m = \qty{1.00}{kg}$ đi từ mặt đất lên độ cao $h = \qty{4.20e5}{m}$ của Trạm Vũ trụ Quốc tế (ISS). Dùng $M = \qty{5.972e24}{kg}$ và $R = \const{R_E_mean}$, rồi so sánh với $mg_\text{s}h$.
 
 *Lời giải.* Từ @eq:gravitational-potential-energy,
 $$ \Delta U = \frac{GMm\,h}{R\,(R + h)} = \qty{3.87e6}{J} . $$
@@ -106,7 +106,7 @@ Ba vật rời đỉnh một hành tinh với tốc độ vũ trụ cấp II: th
 :::
 
 ::: example ex:escape-earth-moon (Tốc độ thoát khỏi Trái Đất và khỏi Mặt Trăng)
-Tìm tốc độ thoát từ bề mặt Trái Đất, với $M = \qty{5.972e24}{kg}$ và $R = \qty{6.371e6}{m}$, và từ bề mặt Mặt Trăng, với $M_\text{M} = \qty{7.35e22}{kg}$ và $R_\text{M} = \qty{1.737e6}{m}$.
+Tìm tốc độ thoát từ bề mặt Trái Đất, với $M = \qty{5.972e24}{kg}$ và $R = \const{R_E_mean}$, và từ bề mặt Mặt Trăng, với $M_\text{M} = \qty{7.35e22}{kg}$ và $R_\text{M} = \qty{1.737e6}{m}$.
 
 *Lời giải.* Với Trái Đất, @eq:escape-speed cho
 $$ v_\text{esc} = \sqrt{\frac{2GM}{R}} = \qty{11.2}{km/s} . $$

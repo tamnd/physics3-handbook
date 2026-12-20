@@ -1,7 +1,7 @@
 ---
 title: Các hằng số
 source: content/E1-electricity-and-magnetism/99-back/02-e1-table-of-constants.md
-source_hash: "a96435cd"
+source_hash: "31fd6f34"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,6 +37,7 @@ Từ SI năm 2019, $c$ và $e$ là chính xác, còn $\varepsilon_0$ và $\mu_0$
 
 | Hằng số | Kí hiệu | Giá trị | Nguồn |
 | --- | --- | --- | --- |
+| khí quyển chuẩn | $p_\mathrm{atm}$ | $\const[full]{atm}$ | CODATA 2022 |
 | gia tốc rơi tự do ở bề mặt Trái Đất, một giá trị điển hình | $g$ | $\const[full]{g}$ | $g_\mathrm{n} = \const[full]{g_n}$ của CODATA 2022, làm tròn đến 3 chữ số |
 
 ## Thiên văn học
@@ -47,3 +48,11 @@ Từ SI năm 2019, $c$ và $e$ là chính xác, còn $\varepsilon_0$ và $\mu_0$
 | bán kính xích đạo danh định của Trái Đất | $R_\oplus$ | $\const[full]{R_E}$ | IAU 2015, Nghị quyết B3 |
 
 Một giá trị danh định là chính xác theo quy ước. Nó là một đơn vị cho thiên văn học, không phải một phép đo Trái Đất.
+
+## Trắc địa
+
+| Hằng số | Kí hiệu | Giá trị | Nguồn |
+| --- | --- | --- | --- |
+| bán kính trung bình của Trái Đất | $\bar{R}_\oplus$ | $\const[full]{R_E_mean}$ | IUGG, Hệ quy chiếu Trắc địa 1980 [@moritz2000] |
+
+Bán kính trung bình là $(2a + b)/3$, từ bán kính xích đạo $a$ và bán kính cực $b$ của elipxoit quy chiếu của Trái Đất. Nó chính xác theo quy ước, như một giá trị danh định. Hãy dùng nó cho một Trái Đất tròn, và dùng $R_\oplus$ cho độ cao so với xích đạo.

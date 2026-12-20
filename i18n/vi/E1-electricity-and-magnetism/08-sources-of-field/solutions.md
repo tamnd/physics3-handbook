@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E1-electricity-and-magnetism/08-sources-of-field/solutions.md
-source_hash: "df62d0f3"
+source_hash: "a37b8084"
 translator: agent:e1ch08
 reviewed_by: ""
 ---
@@ -138,7 +138,7 @@ Khoảng \qty{7.8e22}{A m^2}, và một dòng điện khoảng \qty{2e9}{A}.
 :::
 
 ::: solution exr:bsv-earth-dipole
-Trên trục của một lưỡng cực, @eq:bsv-dipole-axis cho $B = \mu_0 m/(2\pi R^3)$, nên $m = 2\pi R^3 B/\mu_0 = 2\pi \times (\qty{6.37e6}{m})^3 \times \qty{6.0e-5}{T}/\const{mu_0} = \qty{7.8e22}{A m^2}$. Một vòng bán kính $a = \qty{3.5e6}{m}$ cần $I = m/(\pi a^2) = \qty{2.0e9}{A}$. Từ trường của Trái Đất đúng là do các dòng điện trong sắt lỏng của lõi ngoài tạo ra, nhưng chúng phân bố trong cả thể tích của lõi.
+Trên trục của một lưỡng cực, @eq:bsv-dipole-axis cho $B = \mu_0 m/(2\pi R^3)$, nên $m = 2\pi R^3 B/\mu_0 = 2\pi \times (\const[3]{R_E_mean})^3 \times \qty{6.0e-5}{T}/\const{mu_0} = \qty{7.8e22}{A m^2}$. Một vòng bán kính $a = \qty{3.5e6}{m}$ cần $I = m/(\pi a^2) = \qty{2.0e9}{A}$. Từ trường của Trái Đất đúng là do các dòng điện trong sắt lỏng của lõi ngoài tạo ra, nhưng chúng phân bố trong cả thể tích của lõi.
 :::
 
 ::: answer exr:bsv-cable

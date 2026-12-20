@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/M1-mechanics/12-orbits/solutions.md
-source_hash: "1d237e85"
+source_hash: "203170cd"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:satellites
-1. Chu kì là $T = 86\,400\ \mathrm{s}/16 = 5400\ \mathrm{s}$. Định luật thứ ba cho $a = (GM_\oplus T^2/4\pi^2)^{1/3} = 6653\ \mathrm{km}$, nên độ cao là $6653\ \mathrm{km} - 6378\ \mathrm{km} = 275\ \mathrm{km}$ so với xích đạo.
+1. Chu kì là $T = 86\,400\ \mathrm{s}/16 = 5400\ \mathrm{s}$. Định luật thứ ba cho $a = (GM_\oplus T^2/4\pi^2)^{1/3} = 6653\ \mathrm{km}$, nên độ cao là $a - R_\oplus = \qty{6.653e6}{m} - \const[4]{R_E} = \qty{275}{km}$ so với xích đạo.
 2. Mặt phẳng của mọi quỹ đạo đều đi qua tâm Trái Đất. Một vệ tinh trên bầu trời London, ở vĩ độ $51{,}5^\circ$ bắc, sẽ cần một quỹ đạo có mặt phẳng nghiêng, và khi đó nó sẽ đi lên phía bắc và xuống phía nam một lần trong mỗi vòng. Chỉ một quỹ đạo trong mặt phẳng xích đạo mới giữ được một vệ tinh ở yên trên một điểm.
 3. Một lần đốt dọc theo chuyển động nằm trong mặt phẳng quỹ đạo, nên $i$ và $\Omega$ giữ nguyên. Lần đốt thay đổi $a$ và $e$, và cùng với chúng là vị trí của điểm cận tâm $\omega$ và dị thường của trạm.
 4. Một quỹ đạo với $i = 98^\circ$ đạt đến vĩ độ $180^\circ - 98^\circ = 82^\circ$, bắc và nam. Vệ tinh bay qua mọi vĩ độ từ $82^\circ$ nam đến $82^\circ$ bắc, gần như toàn bộ Trái Đất.

@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: tốc độ ánh sáng trên bàn học"
 source: content/E1-electricity-and-magnetism/12-maxwell-equations/06-mxw-c-lab.md
-source_hash: "68a06d2b"
+source_hash: "3bf7d3a6"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -56,6 +56,7 @@ Nếu bạn đã làm các bài thực hành, hãy dùng kết quả của chín
 Dùng $\varepsilon_0 = \qty{8.88e-12}{F/m}$ với $u_\varepsilon = 0{,}040$ và $\mu_0 = \qty{1.253e-6}{T m/A}$ với $u_\mu = 0{,}016$.
 
 *Tốc độ.* $\mu_0\varepsilon_0 = \qty{1.253e-6}{T m/A} \times \qty{8.88e-12}{F/m} = \qty{1.1127e-17}{s^2/m^2}$, nên
+<!-- phb:allow U008 c_lab is the result of the simulated lab, not the value of c -->
 $$ c_\text{lab} = \frac{1}{\sqrt{\qty{1.1127e-17}{s^2/m^2}}} = \qty{2.998e8}{m/s} . $$
 *Kiểm tra đơn vị.* $\mathrm{T\,m/A} \times \mathrm{F/m} = (\mathrm{N/(A\,m)})(\mathrm{m/A})(\mathrm{C/V})/\mathrm{m} = \mathrm{N\,C/(A^2\,V\,m)}$. Với $\mathrm{V} = \mathrm{N\,m/C}$ và $\mathrm{A} = \mathrm{C/s}$, đơn vị này là $\mathrm{s^2/m^2}$.
 

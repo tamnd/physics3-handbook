@@ -35,7 +35,7 @@ $$ g = \frac{GMz}{(a^2 + z^2)^{3/2}} . $$
 :::
 
 ::: exercise exr:tunnel-chord-speed {level=2 kind=computation}
-A straight tunnel joins two cities through a uniform Earth with $R_\oplus = \qty{6371}{km}$ and $g_\text{s} = \qty{9.82}{m/s^2}$. The middle of the tunnel is at the distance $R_\oplus/2$ from the centre. A car rolls through it with no friction, starting from rest. (a) How long is the tunnel? (b) How long does the trip take? (c) What is the largest speed of the car, and where does it have it?
+A straight tunnel joins two cities through a uniform Earth with $R_\oplus = \const{R_E_mean}$ and $g_\text{s} = \qty{9.82}{m/s^2}$. The middle of the tunnel is at the distance $R_\oplus/2$ from the centre. A car rolls through it with no friction, starting from rest. (a) How long is the tunnel? (b) How long does the trip take? (c) What is the largest speed of the car, and where does it have it?
 :::
 
 ::: exercise exr:density-linear {level=3 kind=derivation}
@@ -53,11 +53,11 @@ A small asteroid is a ball of radius \qty{5.0}{km} and density \qty{2000}{kg/m^3
 :::
 
 ::: exercise exr:mgh-first-term {level=2 kind=derivation}
-A ball is thrown straight up from the surface of a planet of radius $R$ with the speed $v_0$, with no air. With the potential energy $mg_\text{s}h$ of Chapter 6 it rises to the height $h_0 = v_0^2/(2g_\text{s})$. (a) Use @eq:gravitational-potential-energy to show that it rises to $h = h_0/(1 - h_0/R)$. (b) Show that $h_0$ is the first term of the series of $h$ in $h_0/R$, and find the second term. (c) Up to what speed $v_0$ is $h_0$ correct to 1 percent on the Earth, with $R_\oplus = \qty{6371}{km}$ and $g_\text{s} = \qty{9.82}{m/s^2}$? Compare this speed with the escape speed.
+A ball is thrown straight up from the surface of a planet of radius $R$ with the speed $v_0$, with no air. With the potential energy $mg_\text{s}h$ of Chapter 6 it rises to the height $h_0 = v_0^2/(2g_\text{s})$. (a) Use @eq:gravitational-potential-energy to show that it rises to $h = h_0/(1 - h_0/R)$. (b) Show that $h_0$ is the first term of the series of $h$ in $h_0/R$, and find the second term. (c) Up to what speed $v_0$ is $h_0$ correct to 1 percent on the Earth, with $R_\oplus = \const{R_E_mean}$ and $g_\text{s} = \qty{9.82}{m/s^2}$? Compare this speed with the escape speed.
 :::
 
 ::: exercise exr:potential-inside-ball {level=3 kind=derivation}
-(a) Derive @eq:potential-uniform-ball for the potential inside a uniform ball of mass $M$ and radius $R$. (b) A ball is fired up the tunnel through the centre of a uniform Earth from the centre. What speed does it need to leave the Earth for ever? Compare it with the escape speed from the surface, and give the number for the Earth with $GM = \const{GM_E}$ and $R = \qty{6.371e6}{m}$.
+(a) Derive @eq:potential-uniform-ball for the potential inside a uniform ball of mass $M$ and radius $R$. (b) A ball is fired up the tunnel through the centre of a uniform Earth from the centre. What speed does it need to leave the Earth for ever? Compare it with the escape speed from the surface, and give the number for the Earth with $GM = \const{GM_E}$ and $R = \const{R_E_mean}$.
 :::
 
 ## g on the real Earth and the weighing of the Earth

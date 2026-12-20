@@ -9,7 +9,7 @@ Thousands of working satellites go around the Earth. Each one follows the laws o
 The orbits of satellites are published as sets of elements, which the next part of this section explains. The data set `celestrak-iss` holds the elements of the station for 16 December 2026, from CelesTrak [@celestrak2026]. They give the number of turns in a day, not the size of the orbit. The third law turns one into the other.
 
 ::: example ex:iss-orbit (The orbit of the ISS from its elements)
-The elements of the station give the mean motion of $15.498\,983$ turns a day and the eccentricity $e = 0.000\,692$. Find the period, the semi-major axis, the height above the equator, the speed, and the difference between the highest and the lowest points. Take the equatorial radius of the Earth as $R_\oplus = 6378\ \mathrm{km}$.
+The elements of the station give the mean motion of $15.498\,983$ turns a day and the eccentricity $e = 0.000\,692$. Find the period, the semi-major axis, the height above the equator, the speed, and the difference between the highest and the lowest points. Take the equatorial radius of the Earth as $R_\oplus = \const[4]{R_E}$.
 
 The period is one day divided by the number of turns: $T = 86\,400\ \mathrm{s}/15.498\,983 = 5574.6\ \mathrm{s} = 92.91\ \mathrm{min}$. The mass of the station is nothing beside the mass of the Earth, so @eq:kepler-third-law gives
 $$ a = \left( \frac{GM_\oplus T^2}{4\pi^2} \right)^{1/3}, $$

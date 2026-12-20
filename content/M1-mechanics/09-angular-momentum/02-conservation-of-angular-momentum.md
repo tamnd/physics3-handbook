@@ -71,7 +71,7 @@ $$ L_\mathrm{cm} = I_\mathrm{E}\omega = \qty{8.03e37}{kg m^2}\times\qty{7.292e-5
 The ratio of the orbital to the spin angular momentum is
 $$ \frac{\qty{2.66e40}{kg m^2/s}}{\qty{5.86e33}{kg m^2/s}} = 4.5\times10^{6} . $$
 
-*Check.* A uniform ball of the same mass, $M_\mathrm{E} = \qty{5.97e24}{kg}$, and the same radius, $R_\mathrm{E} = \const[3]{R_E}$, would have $\tfrac25 M_\mathrm{E} R_\mathrm{E}^2 = \qty{9.7e37}{kg m^2}$. The real Earth has less, $0.33\,M_\mathrm{E} R_\mathrm{E}^2$ in place of $0.40\,M_\mathrm{E} R_\mathrm{E}^2$, because its iron core puts more mass near the centre.
+*Check.* A uniform ball of the same mass, $M_\mathrm{E} = \qty{5.97e24}{kg}$, and the same radius, $R_\mathrm{E} = \const[3]{R_E_mean}$, would have $\tfrac25 M_\mathrm{E} R_\mathrm{E}^2 = \qty{9.7e37}{kg m^2}$. The real Earth has less, $0.33\,M_\mathrm{E} R_\mathrm{E}^2$ in place of $0.40\,M_\mathrm{E} R_\mathrm{E}^2$, because its iron core puts more mass near the centre.
 :::
 
 ## Turning faster without a torque

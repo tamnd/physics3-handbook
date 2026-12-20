@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E1-electricity-and-magnetism/04-potential/solutions.md
-source_hash: "a2b5794c"
+source_hash: "17fee158"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ reviewed_by: ""
 ::: answer chk:pot-energy
 1. Ba cặp giống nhau, nên theo @eq:pot-system-energy, $U = 3kq^2/a$.
 2. Theo @eq:pot-shell-energy, $U = kQ^2/(2R)$ tăng theo $Q^2$, nên tăng 4 lần.
-3. Theo @eq:pot-energy-density, $u_E = \tfrac12 \times \qty{8.85e-12}{F/m} \times (\qty{1.0e4}{V/m})^2 = \qty{4.4e-4}{J/m^3}$, nên $\qty{1.0}{m^3}$ giữ $\qty{4.4e-4}{J}$.
+3. Theo @eq:pot-energy-density, $u_E = \tfrac12 \times \const[3]{epsilon_0} \times (\qty{1.0e4}{V/m})^2 = \qty{4.4e-4}{J/m^3}$, nên $\qty{1.0}{m^3}$ giữ $\qty{4.4e-4}{J}$.
 :::
 
 ::: answer chk:pot-laplace
@@ -329,7 +329,7 @@ $$ U = \frac35\,\frac{ke^2}{r_\mathrm{p}} = 0.6 \times \frac{\qty{1.440}{MeV fm}
 $$ Q = \frac{VR}{k} = \frac{\qty{3.0e5}{V} \times \qty{0.15}{m}}{\qty{8.99e9}{N m^2/C^2}} = \qty{5.0e-6}{C} . $$
 (b) Theo @eq:pot-shell-energy, $U = \tfrac12 QV = \tfrac12 \times \qty{5.0e-6}{C} \times \qty{3.0e5}{V} = \qty{0.75}{J}$.
 
-(c) Ngay bên ngoài, $E = kQ/R^2 = V/R = \qty{3.0e5}{V}/\qty{0.15}{m} = \qty{2.0e6}{V/m}$, và theo @eq:pot-energy-density, $u_E = \tfrac12 \times \qty{8.85e-12}{F/m} \times (\qty{2.0e6}{V/m})^2 = \qty{18}{J/m^3}$.
+(c) Ngay bên ngoài, $E = kQ/R^2 = V/R = \qty{3.0e5}{V}/\qty{0.15}{m} = \qty{2.0e6}{V/m}$, và theo @eq:pot-energy-density, $u_E = \tfrac12 \times \const[3]{epsilon_0} \times (\qty{2.0e6}{V/m})^2 = \qty{18}{J/m^3}$.
 
 (d) Điện trường đánh thủng của không khí vào khoảng $\qty{3e6}{V/m}$, ứng với $\qty{40}{J/m^3}$. Ở $\qty{300}{kV}$, quả cầu còn dưới cả hai. Ở $\qty{500}{kV}$, điện trường tại bề mặt sẽ là $\qty{3.3e6}{V/m}$, vượt điện trường đánh thủng, nên không khí quanh quả cầu sẽ phóng tia lửa điện trước. Quả cầu này giữ được nhiều nhất $E_\mathrm{b}R = \qty{450}{kV}$, như trong @est:pot-van-de-graaff.
 :::

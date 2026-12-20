@@ -1,12 +1,12 @@
 ---
 title: Định lý vỏ cầu
 source: content/M1-mechanics/11-gravitation/03-shell-theorem.md
-source_hash: "16550a97"
+source_hash: "a774ecd3"
 translator: agent:m1ch11
 reviewed_by: ""
 ---
 
-Định luật hấp dẫn của @sec:law-of-gravitation áp dụng cho các chất điểm. Trái Đất không phải là một điểm. Bán kính của nó là \qty{6371}{km}, và một quả táo trên mặt đất ở gần một số phần của Trái Đất hơn nhiều so với các phần khác. Thế nhưng phép thử Mặt Trăng lại dùng khoảng cách tính từ tâm Trái Đất, như thể toàn bộ khối lượng của nó tập trung ở tâm. Mục này chứng tỏ rằng điều đó đúng với một quả cầu có khối lượng riêng chỉ phụ thuộc vào khoảng cách đến tâm. Newton đã chứng minh điều này trong cuốn [Principia]{.idx} [@newton1999, Quyển 1, Mệnh đề 70 đến 76], và ông mất nhiều năm mới tìm ra cách chứng minh.
+Định luật hấp dẫn của @sec:law-of-gravitation áp dụng cho các chất điểm. Trái Đất không phải là một điểm. Bán kính của nó là \const{R_E_mean}, và một quả táo trên mặt đất ở gần một số phần của Trái Đất hơn nhiều so với các phần khác. Thế nhưng phép thử Mặt Trăng lại dùng khoảng cách tính từ tâm Trái Đất, như thể toàn bộ khối lượng của nó tập trung ở tâm. Mục này chứng tỏ rằng điều đó đúng với một quả cầu có khối lượng riêng chỉ phụ thuộc vào khoảng cách đến tâm. Newton đã chứng minh điều này trong cuốn [Principia]{.idx} [@newton1999, Quyển 1, Mệnh đề 70 đến 76], và ông mất nhiều năm mới tìm ra cách chứng minh.
 
 ## Trường của một vỏ cầu mỏng
 
@@ -112,7 +112,7 @@ Trường hấp dẫn trong một đường hầm không đi qua tâm. (a) Trư�
 :::
 
 ::: example ex:tunnel-period (Đường hầm xuyên qua một Trái Đất đồng nhất)
-Xét một Trái Đất đồng nhất với $R = \qty{6.371e6}{m}$ và $g_\text{s} = \qty{9.82}{m/s^2}$. Tìm thời gian rơi qua đường hầm và tốc độ tại tâm.
+Xét một Trái Đất đồng nhất với $R = \const{R_E_mean}$ và $g_\text{s} = \qty{9.82}{m/s^2}$. Tìm thời gian rơi qua đường hầm và tốc độ tại tâm.
 
 *Lời giải.* Theo @eq:tunnel-period,
 $$ T = 2\pi\sqrt{\frac{R}{g_\text{s}}} = \qty{5.06e3}{s} , $$

@@ -3,7 +3,7 @@ title: Summary
 ---
 
 - Currents make magnetic fields. The Biot-Savart law gives the field of a current element, $\mathrm{d}\mathbf{B} = (\mu_0/4\pi)\,I\,\mathrm{d}\boldsymbol{\ell}\times\hat{\mathbf{r}}/r^2$, and the field of a circuit is the sum over its elements. The field goes round the element, at right angles to $\mathrm{d}\boldsymbol{\ell}$ and to $\hat{\mathbf{r}}$.
-- The magnetic constant is $\mu_0 = \qty{1.25663706127e-6}{N/A^2}$, so $\mu_0/4\pi$ is $10^{-7}$ in SI units to one part in $10^9$.
+- The magnetic constant is $\mu_0 = \const{mu_0}$, so $\mu_0/4\pi$ is $10^{-7}$ in SI units to one part in $10^9$.
 - A long straight wire: $B = \mu_0 I/(2\pi r)$, in circles round the wire by the right-hand rule. A wire of length $L$ gives this field out to about $L/4$, and $\mu_0 I L/(4\pi r^2)$ far away.
 - A circular loop on its axis: $B = \mu_0 I R^2/(2(R^2 + z^2)^{3/2})$, with $\mu_0 I/(2R)$ at the centre. Far away the loop is a magnetic dipole with the moment $m = IA$, and its field has the same form as the field of an electric dipole.
 - Two parallel wires: $F/L = \mu_0 I_1 I_2/(2\pi d)$. Currents in the same direction attract, and opposite currents repel. From 1948 to 2019 this force defined the ampere and made $\mu_0$ exactly $4\pi \times 10^{-7}\ \mathrm{N/A^2}$. Since 2019 $e$ is exact, and $\mu_0$ is measured.

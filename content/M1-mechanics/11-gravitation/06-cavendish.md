@@ -63,7 +63,7 @@ The 29 values of the density of the Earth, relative to water, that Cavendish mea
 :::
 
 ::: example ex:g-from-cavendish (G from the density of Cavendish)
-Find $G$ from the mean density $\rho = \qty{5448}{kg/m^3}$ of Cavendish, with $g_\text{s} = \const{g}$ and $R = \qty{6.371e6}{m}$, and compare with the value of today.
+Find $G$ from the mean density $\rho = \qty{5448}{kg/m^3}$ of Cavendish, with $g_\text{s} = \const{g}$ and $R = \const{R_E_mean}$, and compare with the value of today.
 
 *Solution.* By @eq:density-earth,
 $$ G = \frac{3g_\text{s}}{4\pi \rho R} = \qty{6.75e-11}{m^3 kg^-1 s^-2} . $$

@@ -41,7 +41,7 @@ A lone metal sphere of radius $R$ with the charge $Q$ has the potential $V = kQ/
 $$ C = \frac{R}{k} = 4\pi\varepsilon_0 R . $$ {#eq:cap-sphere}
 
 ::: example ex:cap-earth (The capacitance of the Earth)
-Treat the [Earth]{.idx key="Earth!capacitance of"} as a lone metal sphere of radius $R_\oplus = \const{R_E}$. Its capacitance is $4\pi\varepsilon_0 R_\oplus = \qty{7.1e-4}{F} = \qty{710}{µF}$. A capacitor of \qty{1000}{µF}, a cylinder about \qty{1}{cm} across, has more.
+Treat the [Earth]{.idx key="Earth!capacitance of"} as a lone metal sphere of radius $R_\oplus = \const{R_E_mean}$. Its capacitance is $4\pi\varepsilon_0 R_\oplus = \qty{7.1e-4}{F} = \qty{710}{µF}$. A capacitor of \qty{1000}{µF}, a cylinder about \qty{1}{cm} across, has more.
 :::
 
 ## A coaxial cable

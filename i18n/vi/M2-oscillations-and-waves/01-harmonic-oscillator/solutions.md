@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/M2-oscillations-and-waves/01-harmonic-oscillator/solutions.md
-source_hash: "3e5b64ef"
+source_hash: "b66e4a03"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
@@ -123,7 +123,7 @@ Các biên độ phức là $2$ và $3e^{-i\pi/3} = 1{,}5 - 2{,}598i$. Tổng c�
 :::
 
 ::: solution exr:sho-tunnel
-(a) Gọi $s$ là khoảng cách dọc theo đường hầm tính từ điểm giữa của nó, và $b$ là khoảng cách từ đường hầm tới tâm, nên $r^2 = s^2 + b^2$. Thành phần của trọng lực dọc theo đường hầm là $mg(r/R)(s/r) = mgs/R$, hướng về điểm giữa. Thành phần vuông góc với đường hầm được thành hầm cân bằng. Vậy $m\ddot{s} = -(mg/R)s$, và $T = 2\pi\sqrt{R/g}$, như nhau với mọi $b$. (b) Với $R = \qty{6.371e6}{m}$, $T = 2\pi\sqrt{(\qty{6.371e6}{m})/\const{g}} = \qty{5064}{s}$, tức \qty{84.4}{min}. Chuyến đi bằng nửa chu kì, \qty{42.2}{min}, với một đường hầm ngắn hay dài. (c) Tốc độ lớn nhất là $A\omega_0 = R\sqrt{g/R} = \sqrt{gR} = \qty{7.90}{km/s}$. Một vệ tinh bay sát mặt đất cũng có tốc độ $\sqrt{gR}$, và chu kì $2\pi R/\sqrt{gR} = 2\pi\sqrt{R/g}$. Vật trong đường hầm chuyển động như cái bóng của vệ tinh, như trong đường tròn tham chiếu của @sec:sho-solution. Trái Đất thật đặc hơn ở gần tâm, nên trọng lực bên trong không tỉ lệ với $r$, và chuyến đi qua tâm ngắn hơn.
+(a) Gọi $s$ là khoảng cách dọc theo đường hầm tính từ điểm giữa của nó, và $b$ là khoảng cách từ đường hầm tới tâm, nên $r^2 = s^2 + b^2$. Thành phần của trọng lực dọc theo đường hầm là $mg(r/R)(s/r) = mgs/R$, hướng về điểm giữa. Thành phần vuông góc với đường hầm được thành hầm cân bằng. Vậy $m\ddot{s} = -(mg/R)s$, và $T = 2\pi\sqrt{R/g}$, như nhau với mọi $b$. (b) Với $R = \const{R_E_mean}$, $T = 2\pi\sqrt{(\const{R_E_mean})/\const{g}} = \qty{5063}{s}$, tức \qty{84.4}{min}. Chuyến đi bằng nửa chu kì, \qty{42.2}{min}, với một đường hầm ngắn hay dài. (c) Tốc độ lớn nhất là $A\omega_0 = R\sqrt{g/R} = \sqrt{gR} = \qty{7.90}{km/s}$. Một vệ tinh bay sát mặt đất cũng có tốc độ $\sqrt{gR}$, và chu kì $2\pi R/\sqrt{gR} = 2\pi\sqrt{R/g}$. Vật trong đường hầm chuyển động như cái bóng của vệ tinh, như trong đường tròn tham chiếu của @sec:sho-solution. Trái Đất thật đặc hơn ở gần tâm, nên trọng lực bên trong không tỉ lệ với $r$, và chuyến đi qua tâm ngắn hơn.
 :::
 
 ::: answer exr:sho-hoop

@@ -47,7 +47,7 @@ $$ \Delta U = m g_\text{s} h \left(1 - \frac{h}{R} + \frac{h^2}{R^2} - \cdots\ri
 The first term is $mg_\text{s}h$, the potential energy of Chapter 6. The next term tells how good it is: the relative error of $mgh$ is about $h/R$. For a hill of \qty{1}{km} that is 0.016 percent. At the height of the International Space Station it is several percent.
 
 ::: example ex:lift-to-iss (The energy to lift a body to the ISS)
-Find the change of the potential energy when a body of $m = \qty{1.00}{kg}$ goes from the ground to the height $h = \qty{4.20e5}{m}$ of the International Space Station. Use $M = \qty{5.972e24}{kg}$ and $R = \qty{6.371e6}{m}$, and compare with $mg_\text{s}h$.
+Find the change of the potential energy when a body of $m = \qty{1.00}{kg}$ goes from the ground to the height $h = \qty{4.20e5}{m}$ of the International Space Station. Use $M = \qty{5.972e24}{kg}$ and $R = \const{R_E_mean}$, and compare with $mg_\text{s}h$.
 
 *Solution.* From @eq:gravitational-potential-energy,
 $$ \Delta U = \frac{GMm\,h}{R\,(R + h)} = \qty{3.87e6}{J} . $$
@@ -102,7 +102,7 @@ Three bodies leave the top of a planet with the escape speed: straight up, at $4
 :::
 
 ::: example ex:escape-earth-moon (The escape speed from the Earth and from the Moon)
-Find the escape speed from the surface of the Earth, with $M = \qty{5.972e24}{kg}$ and $R = \qty{6.371e6}{m}$, and from the surface of the Moon, with $M_\text{M} = \qty{7.35e22}{kg}$ and $R_\text{M} = \qty{1.737e6}{m}$.
+Find the escape speed from the surface of the Earth, with $M = \qty{5.972e24}{kg}$ and $R = \const{R_E_mean}$, and from the surface of the Moon, with $M_\text{M} = \qty{7.35e22}{kg}$ and $R_\text{M} = \qty{1.737e6}{m}$.
 
 *Solution.* For the Earth, @eq:escape-speed gives
 $$ v_\text{esc} = \sqrt{\frac{2GM}{R}} = \qty{11.2}{km/s} . $$

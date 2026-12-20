@@ -1,7 +1,7 @@
 ---
 title: Định luật Biot-Savart
 source: content/E1-electricity-and-magnetism/08-sources-of-field/01-bsv-biot-savart.md
-source_hash: "d485e09c"
+source_hash: "b04d5207"
 translator: agent:e1ch08
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Một phần tử dòng điện $I\,\mathrm{d}\boldsymbol{\ell}$ tại điểm $
 $$ \mathrm{d}\mathbf{B} = \frac{\mu_0}{4\pi}\,\frac{I\,\mathrm{d}\boldsymbol{\ell} \times \hat{\mathbf{r}}}{r^2} , $$ {#eq:bsv-element}
 trong đó $r$ là khoảng cách từ phần tử đến điểm đó và $\hat{\mathbf{r}}$ là vectơ đơn vị hướng từ phần tử đến điểm đó. Từ trường của cả một mạch điện là tổng từ trường của các phần tử của nó:
 $$ \mathbf{B} = \frac{\mu_0}{4\pi}\oint \frac{I\,\mathrm{d}\boldsymbol{\ell} \times \hat{\mathbf{r}}}{r^2} . $$ {#eq:bsv-law}
-Hằng số $\mu_0$ là **hằng số từ**, $\mu_0 = \qty{1.25663706127e-6}{N/A^2}$ [@mohr2025].
+Hằng số $\mu_0$ là **hằng số từ**, $\mu_0 = \const{mu_0}$ [@mohr2025].
 :::
 
 ::: figure fig:bsv-element {fig=e1-08-element width=0.9 interactive=biotsavart}
