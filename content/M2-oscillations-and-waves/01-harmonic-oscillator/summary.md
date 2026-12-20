@@ -12,6 +12,7 @@ title: Summary
 - The complex amplitude $\tilde{x} = Ae^{-i\varphi}$ holds the amplitude and the phase in one number, and $x = \operatorname{Re}(\tilde{x}e^{i\omega_0 t})$. A time derivative multiplies $\tilde{x}$ by $i\omega_0$. Oscillations of one frequency add as arrows. For products, take the real parts first.
 - The method of the chapter: choose a coordinate, find the equilibrium, keep the first power of the displacement, and divide the stiffness by the inertia. It gives $g/L$ for a pendulum, $mgd/I$ for a physical pendulum, $g/h$ for a floating body, $v^2 A_\mathrm{n}/(V\ell)$ for the air in a bottle and $k/\mu$ for a molecule.
 - A pendulum is simple harmonic only for small swings. At $60^\circ$ its period is 7 percent longer than $2\pi\sqrt{L/g}$.
+- A spring of mass $m_\mathrm{s}$ adds the effective mass $m_\mathrm{eff} = m_\mathrm{s}/3$ to its load. A plot of $T^2$ against the hanging mass is a straight line with the slope $4\pi^2/k$, which meets the mass axis at $-m_\mathrm{eff}$. A restoring force that is not linear shows up as a curve in this plot, and a small swing feels the local slope $\mathrm{d}F/\mathrm{d}x$ of the force.
 
 ## Symbols
 
@@ -32,3 +33,5 @@ title: Summary
 | $\theta_0$ | the amplitude of a pendulum | @sec:sho-examples |
 | $r_\mathrm{g}$ | the radius of gyration | @sec:sho-examples |
 | $\mu$ | the reduced mass | @sec:sho-examples |
+| $m_\mathrm{s}$ | the mass of a spring | @sec:sho-phone-spring |
+| $m_\mathrm{eff}$ | the effective mass of a spring | @sec:sho-phone-spring |

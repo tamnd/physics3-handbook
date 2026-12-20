@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/M2-oscillations-and-waves/01-harmonic-oscillator/summary.md
-source_hash: "6829427b"
+source_hash: "e80f9d51"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
@@ -16,6 +16,7 @@ reviewed_by: ""
 - Biên độ phức $\tilde{x} = Ae^{-i\varphi}$ chứa biên độ và pha trong một số, và $x = \operatorname{Re}(\tilde{x}e^{i\omega_0 t})$. Một đạo hàm theo thời gian nhân $\tilde{x}$ với $i\omega_0$. Các dao động cùng tần số cộng với nhau như các mũi tên. Với tích, hãy lấy phần thực trước.
 - Phương pháp của chương: chọn một toạ độ, tìm vị trí cân bằng, giữ luỹ thừa bậc nhất của độ dịch chuyển, rồi chia độ cứng cho quán tính. Nó cho $g/L$ với một con lắc đơn, $mgd/I$ với một con lắc vật lí, $g/h$ với một vật nổi, $v^2 A_\mathrm{n}/(V\ell)$ với không khí trong một cái chai và $k/\mu$ với một phân tử.
 - Một con lắc chỉ dao động điều hoà khi lắc nhỏ. Ở $60^\circ$, chu kì của nó dài hơn $2\pi\sqrt{L/g}$ 7 phần trăm.
+- Một lò xo có khối lượng $m_\mathrm{s}$ thêm khối lượng hiệu dụng $m_\mathrm{eff} = m_\mathrm{s}/3$ vào tải của nó. Đồ thị của $T^2$ theo khối lượng treo là một đường thẳng với hệ số góc $4\pi^2/k$, gặp trục khối lượng tại $-m_\mathrm{eff}$. Một lực kéo về không tuyến tính hiện ra thành một đường cong trong đồ thị này, và một dao động nhỏ cảm nhận độ dốc tại chỗ $\mathrm{d}F/\mathrm{d}x$ của lực.
 
 ## Kí hiệu
 
@@ -36,3 +37,5 @@ reviewed_by: ""
 | $\theta_0$ | biên độ của một con lắc | @sec:sho-examples |
 | $r_\mathrm{g}$ | bán kính quán tính | @sec:sho-examples |
 | $\mu$ | khối lượng rút gọn | @sec:sho-examples |
+| $m_\mathrm{s}$ | khối lượng của lò xo | @sec:sho-phone-spring |
+| $m_\mathrm{eff}$ | khối lượng hiệu dụng của lò xo | @sec:sho-phone-spring |

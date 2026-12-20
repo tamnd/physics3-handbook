@@ -738,6 +738,16 @@
   unit: Hz/s
   home: M2/10-dispersion
 
+- symbol: m_\mathrm{eff}
+  name: effective mass of a spring, the part of its mass that moves with the load
+  dim: M
+  unit: kg
+  home: M2/01-harmonic-oscillator
+- symbol: m_\mathrm{s}
+  name: mass of a spring
+  dim: M
+  unit: kg
+  home: M2/01-harmonic-oscillator
 # E1 Electricity and Magnetism
 
 - symbol: q

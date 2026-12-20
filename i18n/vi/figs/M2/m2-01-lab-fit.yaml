@@ -1,0 +1,7 @@
+# The labels of figs/M2/m2-01-lab-fit.py in Vietnamese.
+'$\text{slope } 4\pi^2/k$': '$\text{hệ số góc } 4\pi^2/k$'
+'$T^2 - \text{line}\;(\mathrm{ms^2})$': '$T^2 - \text{đường thẳng}\;(\mathrm{ms^2})$'
+'$-m_\mathrm{eff}$': '$-m_\mathrm{eff}$'
+'(a)~the period squared': '(a)~bình phương chu kì'
+'(b)~the residuals': '(b)~phần dư'
+'(a) A graph of the square of the period in seconds squared, from 0 to 0.8, against the hanging mass in kilograms, from 0 to 0.5. Six points with short error bars lie close to a straight line that rises from about 0.36 at 0.2 kilograms to about 0.77 at 0.46 kilograms. The line is drawn back to the left until it meets the mass axis a little to the left of zero, at minus m eff. (b) A graph of the residuals in millisecond squared, from minus 8 to 8, against the same masses. The six points with their error bars lie on both sides of the zero line, between about minus 4.5 and plus 5.5, with no pattern.': '(a) Đồ thị của bình phương chu kì tính bằng giây bình phương, từ 0 đến 0,8, theo khối lượng treo tính bằng kilôgam, từ 0 đến 0,5. Sáu điểm với các thanh sai số ngắn nằm gần một đường thẳng tăng từ khoảng 0,36 tại 0,2 kilôgam đến khoảng 0,77 tại 0,46 kilôgam. Đường thẳng được kéo dài về bên trái cho đến khi nó gặp trục khối lượng ở bên trái số không một chút, tại trừ m eff. (b) Đồ thị của phần dư tính bằng mili giây bình phương, từ trừ 8 đến 8, theo cùng các khối lượng. Sáu điểm với các thanh sai số nằm ở cả hai phía của đường số không, giữa khoảng trừ 4,5 và cộng 5,5, không theo quy luật nào.'

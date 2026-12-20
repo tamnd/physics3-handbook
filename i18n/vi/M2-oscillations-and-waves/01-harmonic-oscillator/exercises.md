@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/M2-oscillations-and-waves/01-harmonic-oscillator/exercises.md
-source_hash: "9aead4e6"
+source_hash: "2a5c4926"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
@@ -28,6 +28,10 @@ Một khối \qty{0.20}{kg} gắn vào một lò xo có $k = \qty{8.0}{N/m}$ ở
 
 ::: exercise exr:sho-arrows {level=1 kind=computation}
 Viết $2\cos\omega t + 3\cos(\omega t - \pi/3)$ thành một hàm côsin, trước hết bằng cách cộng các biên độ phức, rồi bằng @eq:sho-cs. Vẽ các mũi tên.
+:::
+
+::: exercise exr:sho-lab-predict {level=1 kind=data}
+Dùng kết quả của bạn trong @lab:sho-phone-spring, hoặc các giá trị mô phỏng $k = \qty{24.13}{N/m}$ và $m_\mathrm{eff} = \qty{16.8}{g}$. (a) Dự đoán chu kì khi có \qty{300}{g} nước trong túi, sao cho $m = \qty{0.505}{kg}$. (b) Một bạn đọc bỏ qua $m_\mathrm{eff}$ và tìm $k = 4\pi^2 m/T^2$ chỉ từ hàng thứ nhất của bảng. Bạn đọc đó được giá trị nào, và sai bao nhiêu? (c) Lò xo có khối lượng \qty{45}{g}. @eq:sho-spring-mass dự đoán tung độ gốc nào của đường thẳng trong @fig:sho-lab-fit? So sánh nó với tung độ gốc của phép khớp.
 :::
 
 ::: exercise exr:sho-two-springs {level=2 kind=derivation}
@@ -92,6 +96,10 @@ Bạn phải rót bao nhiêu nước vào chai rượu vang của @sec:sho-examp
 
 ::: exercise exr:sho-cubic {level=2 kind=derivation}
 Một vật khối lượng $m$ chuyển động dưới tác dụng của lực $F_x = -k_3 x^3$, không có phần tuyến tính. (a) Dùng đơn vị để chứng minh rằng chu kì của nó có dạng $T = C\sqrt{m/k_3}/A$, với $C$ là một số thuần tuý. (b) Vật được thả từ trạng thái nghỉ ở $x = A$, rồi ở $x = 2A$. So sánh các chu kì và các tốc độ lớn nhất. (c) Phác hoạ giếng năng lượng, và từ đó giải thích vì sao ở đây một dao động lớn hơn mất ít thời gian hơn, còn với một con lắc thì mất nhiều thời gian hơn.
+:::
+
+::: exercise exr:sho-lab-band {level=2 kind=data}
+Dùng bảng của dây chun trong @sec:sho-phone-spring, hoặc các số đọc của chính bạn. (a) Với hàng thứ nhất và hàng cuối, tính $4\pi^2 m/T^2$ và $mg/x$. (b) Dây chun mô phỏng có lực $F = (\qty{15}{N/m})x + (\qty{400}{N/m^3})x^3$. Tìm $\mathrm{d}F/\mathrm{d}x$ tại hai độ giãn đó, và so sánh với hai kết quả của (a). (c) Dùng (b) để giải thích tại sao chu kì chỉ tăng 12 phần trăm trong khi tải tăng gấp 2,2 lần.
 :::
 
 ::: exercise exr:sho-virial {level=3 kind=derivation}

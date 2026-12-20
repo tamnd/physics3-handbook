@@ -1,0 +1,9 @@
+key: rayleigh1877
+type: book
+authors: ["John William Strutt, Lord Rayleigh"]
+title: The Theory of Sound, Volume 1
+publisher: Macmillan
+address: London
+year: 1877
+open: true
+note: The first volume of the classic treatise on vibrations, now in the public domain, with scans on the Internet Archive. It finds the frequencies of systems from their kinetic and potential energies, with an assumed shape of the motion. Applied to a spring that carries a load, this method adds one third of the mass of the spring to the load, the rule known as Rayleigh's value.

@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/M2-oscillations-and-waves/01-harmonic-oscillator/notes.md
-source_hash: "35a2844f"
+source_hash: "2e44cefd"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
@@ -21,6 +21,12 @@ Chương 2 thêm vào ma sát. Khi đó biên độ giảm dần, và hệ số 
 Chương 6 của M1 viết chu kì của một con lắc ở biên độ $\theta_0$ dưới dạng một tích phân (@eq:period-integral). Tích phân đó là một tích phân eliptic đầy đủ, và Gauss đã tìm ra một cách tính nhanh nó. Bắt đầu với $a_0 = 1$ và $b_0 = \cos(\theta_0/2)$, rồi lặp lại hai bước $a_{n+1} = \tfrac12(a_n + b_n)$ và $b_{n+1} = \sqrt{a_n b_n}$. Hai số này tiến tới một giới hạn chung, trung bình cộng nhân $M$, và
 $$ T = \frac{T_0}{M\left(1, \cos(\theta_0/2)\right)} . $$
 Với $\theta_0 = 60^\circ$, $b_0 = 0{,}8660$, và hai bước cho $M = 0{,}93181$ và $T = 1{,}0732\,T_0$, giá trị của @ex:sho-pendulum-60. Mỗi bước nhân đôi số chữ số đúng. Các hình của @sec:sho-examples dùng quy tắc này. Các số hạng đầu tiên của chuỗi của $T$ theo luỹ thừa của $\theta_0$ là $T_0\left(1 + \theta_0^2/16 + 11\theta_0^4/3072 + \dots\right)$, và @eq:sho-pendulum-correction giữ hai số hạng đầu.
+
+## Khối lượng chính xác của một lò xo
+
+@der:sho-spring-mass giả thiết rằng tại mỗi thời điểm lò xo giãn đều. Điều đó chỉ đúng khi lò xo nhẹ, vì các vòng lò xo cần thời gian để truyền một thay đổi của lực từ đầu này sang đầu kia. Chương 6 coi lò xo là một môi trường truyền sóng, và tìm điều kiện chính xác cho mode thấp nhất của một lò xo khối lượng $m_\mathrm{s}$ mang tải $m$. Viết $\beta = \omega_0\sqrt{m_\mathrm{s}/k}$. Khi đó
+$$ \beta\tan\beta = \frac{m_\mathrm{s}}{m} . $$
+Với một lò xo nhẹ, $\beta$ nhỏ và $\tan\beta \approx \beta + \beta^3/3$, và điều kiện cho lại $\omega_0^2 = k/(m + m_\mathrm{s}/3)$. Định nghĩa $m_\mathrm{eff}$ bởi $\omega_0^2 = k/(m + m_\mathrm{eff})$ với mọi tỉ số. Khi đó $m_\mathrm{eff}/m_\mathrm{s}$ bằng 0,3355 với $m_\mathrm{s}/m = 0{,}1$, 0,338 với 0,22, hàng thứ nhất của bài thực hành, 0,351 với 1 và 0,362 với 2. Quy tắc $m_\mathrm{s}/3$ chính xác đến 1,4 phần trăm trong bài thực hành và đến 5 phần trăm với một lò xo nặng bằng tải của nó. Quy tắc này được gọi là giá trị Rayleigh, vì nó đến từ phương pháp năng lượng của Lord Rayleigh [@rayleigh1877], phương pháp giả thiết một dạng của chuyển động như phép dẫn ra ở trên.
 
 ## Các sách khác
 

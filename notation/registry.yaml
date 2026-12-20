@@ -438,3 +438,11 @@ symbols:
   - latex: '\mu'
     meaning: the reduced mass
     volume: M2
+  - latex: 'm_\mathrm{s}'
+    macro: 'm_\mathrm{s}'
+    meaning: the mass of a spring
+    volume: M2
+  - latex: 'm_\mathrm{eff}'
+    macro: 'm_\mathrm{eff}'
+    meaning: the effective mass of a spring
+    volume: M2

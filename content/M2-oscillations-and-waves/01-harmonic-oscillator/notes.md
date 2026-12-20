@@ -18,6 +18,12 @@ M1 Chapter 6 wrote the period of a pendulum at the amplitude $\theta_0$ as an in
 $$ T = \frac{T_0}{M\left(1, \cos(\theta_0/2)\right)} . $$
 For $\theta_0 = 60^\circ$, $b_0 = 0.8660$, and two steps give $M = 0.93181$ and $T = 1.0732\,T_0$, the value of @ex:sho-pendulum-60. Each step doubles the number of correct digits. The figures of @sec:sho-examples use this rule. The first terms of the series of $T$ in powers of $\theta_0$ are $T_0\left(1 + \theta_0^2/16 + 11\theta_0^4/3072 + \dots\right)$, and @eq:sho-pendulum-correction keeps the first two.
 
+## The exact mass of a spring
+
+@der:sho-spring-mass assumes that the spring stretches evenly at each instant. That is true only when the spring is light, because the coils need time to pass on a change of force from one end to the other. Chapter 6 treats the spring as a medium that carries waves, and finds the exact condition for the lowest mode of a spring of mass $m_\mathrm{s}$ that carries the load $m$. Write $\beta = \omega_0\sqrt{m_\mathrm{s}/k}$. Then
+$$ \beta\tan\beta = \frac{m_\mathrm{s}}{m} . $$
+For a light spring, $\beta$ is small and $\tan\beta \approx \beta + \beta^3/3$, and the condition gives back $\omega_0^2 = k/(m + m_\mathrm{s}/3)$. Define $m_\mathrm{eff}$ by $\omega_0^2 = k/(m + m_\mathrm{eff})$ for every ratio. Then $m_\mathrm{eff}/m_\mathrm{s}$ is 0.3355 for $m_\mathrm{s}/m = 0.1$, 0.338 for 0.22, the first row of the lab, 0.351 for 1 and 0.362 for 2. The rule $m_\mathrm{s}/3$ is good to 1.4 percent in the lab and to 5 percent for a spring as heavy as its load. The rule is known as Rayleigh's value, because it comes from the energy method of Lord Rayleigh [@rayleigh1877], which assumes a shape of the motion as the derivation does.
+
 ## Other books
 
 French [@french1971waves] treats the harmonic oscillator, the rotating arrow and the free vibrations of real systems in his first three chapters, at the level of this volume, with many measured examples. Feynman, Leighton and Sands [@feynman1963, Chapter 21] derive the oscillator and its complex form in a few pages, and use it for resonance in the chapters after it. Morin [@morin2008, Chapter 4] has harder problems on oscillators, most with full solutions. Staacks and his colleagues [@staacks2018] describe phyphox, the app that the opening and the lab of this chapter use.
