@@ -11,10 +11,369 @@
     vi: thiên cầu
   home: A1/01-the-sky-from-your-window
   prerequisites: []
+- id: zenith
+  term:
+    en: zenith
+  home: A1/01-the-sky-from-your-window
+  prerequisites: [celestial-sphere]
+- id: meridian
+  term:
+    en: meridian
+  forms:
+    en: [meridians]
+  home: A1/01-the-sky-from-your-window
+  prerequisites: [zenith, celestial-pole]
+- id: celestial-pole
+  term:
+    en: celestial pole
+  forms:
+    en: [celestial poles]
+  home: A1/01-the-sky-from-your-window
+  prerequisites: [celestial-sphere]
+- id: celestial-equator
+  term:
+    en: celestial equator
+  home: A1/01-the-sky-from-your-window
+  prerequisites: [celestial-pole]
+- id: circumpolar-star
+  term:
+    en: circumpolar star
+  forms:
+    en: [circumpolar stars]
+  home: A1/01-the-sky-from-your-window
+  prerequisites: [celestial-pole]
+- id: altitude-and-azimuth
+  term:
+    en: altitude and azimuth
+  home: A1/01-the-sky-from-your-window
+  prerequisites: [zenith]
+- id: right-ascension
+  term:
+    en: right ascension
+  home: A1/01-the-sky-from-your-window
+  prerequisites: [celestial-equator, equinox]
+- id: declination
+  term:
+    en: declination
+  home: A1/01-the-sky-from-your-window
+  prerequisites: [celestial-equator]
+- id: hour-angle
+  term:
+    en: hour angle
+  home: A1/01-the-sky-from-your-window
+  prerequisites: [meridian, right-ascension]
+- id: sidereal-day
+  term:
+    en: sidereal day
+  forms:
+    en: [sidereal days]
+  home: A1/01-the-sky-from-your-window
+  prerequisites: [celestial-sphere]
+- id: solar-day
+  term:
+    en: solar day
+  forms:
+    en: [solar days]
+  home: A1/01-the-sky-from-your-window
+  prerequisites: [sidereal-day]
+- id: sidereal-time
+  term:
+    en: sidereal time
+  home: A1/01-the-sky-from-your-window
+  prerequisites: [sidereal-day, right-ascension]
+- id: equation-of-time
+  term:
+    en: equation of time
+  home: A1/01-the-sky-from-your-window
+  prerequisites: [solar-day]
+- id: ecliptic
+  term:
+    en: ecliptic
+  home: A1/01-the-sky-from-your-window
+  prerequisites: [celestial-sphere]
+- id: obliquity-of-the-ecliptic
+  term:
+    en: obliquity of the ecliptic
+  home: A1/01-the-sky-from-your-window
+  prerequisites: [ecliptic, celestial-equator]
+- id: equinox
+  term:
+    en: equinox
+  forms:
+    en: [equinoxes]
+  home: A1/01-the-sky-from-your-window
+  prerequisites: [ecliptic, celestial-equator]
+- id: solstice
+  term:
+    en: solstice
+  forms:
+    en: [solstices]
+  home: A1/01-the-sky-from-your-window
+  prerequisites: [ecliptic]
+- id: precession-of-the-equinoxes
+  term:
+    en: precession of the equinoxes
+  home: A1/01-the-sky-from-your-window
+  prerequisites: [equinox, precession]
+- id: lunar-phase
+  term:
+    en: phase of the Moon
+  forms:
+    en: [phases of the Moon]
+  home: A1/02-earth-moon-and-sun
+  prerequisites: []
+- id: sidereal-month
+  term:
+    en: sidereal month
+  home: A1/02-earth-moon-and-sun
+  prerequisites: [orbit]
+- id: synodic-month
+  term:
+    en: synodic month
+  home: A1/02-earth-moon-and-sun
+  prerequisites: [sidereal-month, lunar-phase]
+- id: umbra
+  term:
+    en: umbra
+  forms:
+    en: [umbrae]
+  home: A1/02-earth-moon-and-sun
+  prerequisites: []
+- id: penumbra
+  term:
+    en: penumbra
+  forms:
+    en: [penumbrae]
+  home: A1/02-earth-moon-and-sun
+  prerequisites: [umbra]
+- id: lunar-eclipse
+  term:
+    en: lunar eclipse
+  forms:
+    en: [lunar eclipses]
+  home: A1/02-earth-moon-and-sun
+  prerequisites: [umbra, penumbra]
+- id: solar-eclipse
+  term:
+    en: solar eclipse
+  forms:
+    en: [solar eclipses]
+  home: A1/02-earth-moon-and-sun
+  prerequisites: [umbra, penumbra]
+- id: saros
+  term:
+    en: saros
+  home: A1/02-earth-moon-and-sun
+  prerequisites: [lunar-eclipse, solar-eclipse]
+- id: angular-size
+  term:
+    en: angular size
+  home: A1/02-earth-moon-and-sun
+  prerequisites: []
+- id: retrograde-motion
+  term:
+    en: retrograde motion
+  home: A1/03-planets-and-keplers-laws
+  prerequisites: [ecliptic]
+- id: conjunction
+  term:
+    en: conjunction
+  forms:
+    en: [conjunctions]
+  home: A1/03-planets-and-keplers-laws
+  prerequisites: []
+- id: opposition
+  term:
+    en: opposition
+  forms:
+    en: [oppositions]
+  home: A1/03-planets-and-keplers-laws
+  prerequisites: []
+- id: elongation
+  term:
+    en: elongation
+  home: A1/03-planets-and-keplers-laws
+  prerequisites: []
+- id: sidereal-period
+  term:
+    en: sidereal period
+  forms:
+    en: [sidereal periods]
+  home: A1/03-planets-and-keplers-laws
+  prerequisites: [orbit]
+- id: synodic-period
+  term:
+    en: synodic period
+  forms:
+    en: [synodic periods]
+  home: A1/03-planets-and-keplers-laws
+  prerequisites: [sidereal-period, conjunction]
+- id: astronomical-unit
+  term:
+    en: astronomical unit
+  forms:
+    en: [astronomical units]
+  home: A1/03-planets-and-keplers-laws
+  prerequisites: [orbit]
+- id: transit-of-venus
+  term:
+    en: transit of Venus
+  forms:
+    en: [transits of Venus]
+  home: A1/03-planets-and-keplers-laws
+  prerequisites: [astronomical-unit]
+- id: dwarf-planet
+  term:
+    en: dwarf planet
+  forms:
+    en: [dwarf planets]
+  home: A1/03-planets-and-keplers-laws
+  prerequisites: [orbit]
+- id: asteroid-belt
+  term:
+    en: asteroid belt
+  home: A1/03-planets-and-keplers-laws
+  prerequisites: [keplers-laws]
+- id: kuiper-belt
+  term:
+    en: Kuiper belt
+  home: A1/03-planets-and-keplers-laws
+  prerequisites: [astronomical-unit]
+- id: oort-cloud
+  term:
+    en: Oort cloud
+  home: A1/03-planets-and-keplers-laws
+  prerequisites: [astronomical-unit]
+- id: radiative-flux
+  term:
+    en: flux
+  home: A1/04-light-and-telescopes
+  prerequisites: [power, inverse-square-law-of-intensity]
+- id: luminosity
+  term:
+    en: luminosity
+  forms:
+    en: [luminosities]
+  home: A1/04-light-and-telescopes
+  prerequisites: [energy, radiative-flux]
+- id: apparent-magnitude
+  term:
+    en: apparent magnitude
+  forms:
+    en: [apparent magnitudes]
+  home: A1/04-light-and-telescopes
+  prerequisites: [radiative-flux]
+- id: photometric-band
+  term:
+    en: photometric band
+  forms:
+    en: [photometric bands]
+  home: A1/04-light-and-telescopes
+  prerequisites: [wavelength]
+- id: aperture
+  term:
+    en: aperture
+  forms:
+    en: [apertures]
+  home: A1/04-light-and-telescopes
+  prerequisites: []
+- id: light-gathering-power
+  term:
+    en: light-gathering power
+  home: A1/04-light-and-telescopes
+  prerequisites: [aperture, radiative-flux]
+- id: limiting-magnitude
+  term:
+    en: limiting magnitude
+  home: A1/04-light-and-telescopes
+  prerequisites: [apparent-magnitude, light-gathering-power]
+- id: angular-resolution
+  term:
+    en: angular resolution
+  home: A1/04-light-and-telescopes
+  prerequisites: [diffraction, aperture]
+- id: seeing
+  term:
+    en: seeing
+  home: A1/04-light-and-telescopes
+  prerequisites: [angular-resolution]
+- id: adaptive-optics
+  term:
+    en: adaptive optics
+  home: A1/04-light-and-telescopes
+  prerequisites: [seeing]
+- id: atmospheric-window
+  term:
+    en: atmospheric window
+  forms:
+    en: [atmospheric windows]
+  home: A1/04-light-and-telescopes
+  prerequisites: [electromagnetic-wave]
+- id: continuous-spectrum
+  term:
+    en: continuous spectrum
+  forms:
+    en: [continuous spectra]
+  home: A1/05-spectra
+  prerequisites: [spectrum]
+- id: emission-spectrum
+  term:
+    en: emission spectrum
+  forms:
+    en: [emission spectra]
+  home: A1/05-spectra
+  prerequisites: [spectrum]
+- id: absorption-spectrum
+  term:
+    en: absorption spectrum
+  forms:
+    en: [absorption spectra]
+  home: A1/05-spectra
+  prerequisites: [continuous-spectrum]
+- id: kirchhoffs-laws-of-spectra
+  term:
+    en: "Kirchhoff's laws of spectra"
+  home: A1/05-spectra
+  prerequisites: [continuous-spectrum, emission-spectrum, absorption-spectrum]
+- id: spectroscope
+  term:
+    en: spectroscope
+  forms:
+    en: [spectroscopes]
+  home: A1/05-spectra
+  prerequisites: [diffraction]
+- id: fraunhofer-line
+  term:
+    en: Fraunhofer line
+  forms:
+    en: [Fraunhofer lines]
+  home: A1/05-spectra
+  prerequisites: [absorption-spectrum]
+- id: balmer-series
+  term:
+    en: Balmer series
+  home: A1/05-spectra
+  prerequisites: [emission-spectrum, wavelength]
+- id: radial-velocity
+  term:
+    en: radial velocity
+  forms:
+    en: [radial velocities]
+  home: A1/05-spectra
+  prerequisites: [velocity, doppler-effect]
+- id: redshift
+  term:
+    en: redshift
+  forms:
+    en: [redshifts]
+  home: A1/05-spectra
+  prerequisites: [wavelength, doppler-effect]
 - id: parallax
   term:
     en: parallax
     vi: thị sai
+  forms:
+    en: [parallaxes]
   home: A1/06-distances-to-the-stars
   prerequisites: []
 - id: parsec
@@ -23,14 +382,532 @@
   forms:
     en: [parsecs]
   home: A1/06-distances-to-the-stars
-  prerequisites: [parallax]
-- id: luminosity
+  prerequisites: [parallax, astronomical-unit]
+- id: light-year
   term:
-    en: luminosity
+    en: light-year
   forms:
-    en: [luminosities]
+    en: [light-years]
+  home: A1/06-distances-to-the-stars
+  prerequisites: [speed-of-light]
+- id: proper-motion
+  term:
+    en: proper motion
+  forms:
+    en: [proper motions]
+  home: A1/06-distances-to-the-stars
+  prerequisites: []
+- id: tangential-velocity
+  term:
+    en: tangential velocity
+  home: A1/06-distances-to-the-stars
+  prerequisites: [proper-motion, parallax]
+- id: space-velocity
+  term:
+    en: space velocity
+  home: A1/06-distances-to-the-stars
+  prerequisites: [tangential-velocity, radial-velocity]
+- id: absolute-magnitude
+  term:
+    en: absolute magnitude
+  forms:
+    en: [absolute magnitudes]
+  home: A1/06-distances-to-the-stars
+  prerequisites: [apparent-magnitude, parsec]
+- id: distance-modulus
+  term:
+    en: distance modulus
+  home: A1/06-distances-to-the-stars
+  prerequisites: [absolute-magnitude]
+- id: solar-constant
+  term:
+    en: solar constant
   home: A1/07-the-sun-as-a-star
-  prerequisites: [energy]
+  prerequisites: [radiative-flux, astronomical-unit]
+- id: effective-temperature
+  term:
+    en: effective temperature
+  home: A1/07-the-sun-as-a-star
+  prerequisites: [luminosity, temperature]
+- id: kelvin-helmholtz-time
+  term:
+    en: Kelvin-Helmholtz time
+  home: A1/07-the-sun-as-a-star
+  prerequisites: [luminosity, gravitational-potential-energy]
+- id: proton-proton-chain
+  term:
+    en: proton-proton chain
+  home: A1/07-the-sun-as-a-star
+  prerequisites: [nuclear-fusion]
+- id: cno-cycle
+  term:
+    en: CNO cycle
+  home: A1/07-the-sun-as-a-star
+  prerequisites: [nuclear-fusion]
+- id: main-sequence-lifetime
+  term:
+    en: main-sequence lifetime
+  home: A1/07-the-sun-as-a-star
+  prerequisites: [luminosity, proton-proton-chain]
+- id: solar-neutrino
+  term:
+    en: solar neutrino
+  forms:
+    en: [solar neutrinos]
+  home: A1/07-the-sun-as-a-star
+  prerequisites: [proton-proton-chain]
+- id: photosphere
+  term:
+    en: photosphere
+  home: A1/07-the-sun-as-a-star
+  prerequisites: [effective-temperature]
+- id: limb-darkening
+  term:
+    en: limb darkening
+  home: A1/07-the-sun-as-a-star
+  prerequisites: [photosphere]
+- id: sunspot
+  term:
+    en: sunspot
+  forms:
+    en: [sunspots]
+  home: A1/07-the-sun-as-a-star
+  prerequisites: [photosphere]
+- id: solar-cycle
+  term:
+    en: solar cycle
+  home: A1/07-the-sun-as-a-star
+  prerequisites: [sunspot]
+- id: corona
+  term:
+    en: corona
+  home: A1/07-the-sun-as-a-star
+  prerequisites: [photosphere]
+- id: solar-wind
+  term:
+    en: solar wind
+  home: A1/07-the-sun-as-a-star
+  prerequisites: [corona]
+- id: colour-index
+  term:
+    en: colour index
+  forms:
+    en: [colour indices]
+  home: A1/08-hr-diagram
+  prerequisites: [apparent-magnitude, photometric-band]
+- id: bolometric-correction
+  term:
+    en: bolometric correction
+  home: A1/08-hr-diagram
+  prerequisites: [absolute-magnitude, luminosity]
+- id: spectral-class
+  term:
+    en: spectral class
+  forms:
+    en: [spectral classes]
+  home: A1/08-hr-diagram
+  prerequisites: [absorption-spectrum, effective-temperature]
+- id: luminosity-class
+  term:
+    en: luminosity class
+  forms:
+    en: [luminosity classes]
+  home: A1/08-hr-diagram
+  prerequisites: [spectral-class]
+- id: hertzsprung-russell-diagram
+  term:
+    en: Hertzsprung-Russell diagram
+  forms:
+    en: [HR diagram]
+  home: A1/08-hr-diagram
+  prerequisites: [luminosity, effective-temperature]
+- id: main-sequence
+  term:
+    en: main sequence
+  home: A1/08-hr-diagram
+  prerequisites: [hertzsprung-russell-diagram]
+- id: giant-star
+  term:
+    en: giant star
+  forms:
+    en: [giant stars, giant, giants]
+  home: A1/08-hr-diagram
+  prerequisites: [hertzsprung-russell-diagram]
+- id: binary-star
+  term:
+    en: binary star
+  forms:
+    en: [binary stars, binary, binaries]
+  home: A1/08-hr-diagram
+  prerequisites: [keplers-laws, centre-of-mass]
+- id: spectroscopic-binary
+  term:
+    en: spectroscopic binary
+  forms:
+    en: [spectroscopic binaries]
+  home: A1/08-hr-diagram
+  prerequisites: [binary-star, radial-velocity]
+- id: eclipsing-binary
+  term:
+    en: eclipsing binary
+  forms:
+    en: [eclipsing binaries]
+  home: A1/08-hr-diagram
+  prerequisites: [binary-star]
+- id: mass-luminosity-relation
+  term:
+    en: mass-luminosity relation
+  home: A1/08-hr-diagram
+  prerequisites: [luminosity, binary-star]
+- id: star-cluster
+  term:
+    en: star cluster
+  forms:
+    en: [star clusters]
+  home: A1/08-hr-diagram
+  prerequisites: []
+- id: main-sequence-turn-off
+  term:
+    en: main-sequence turn-off
+  home: A1/08-hr-diagram
+  prerequisites: [main-sequence, star-cluster, main-sequence-lifetime]
+- id: red-giant
+  term:
+    en: red giant
+  forms:
+    en: [red giants]
+  home: A1/09-how-stars-die
+  prerequisites: [giant-star]
+- id: planetary-nebula
+  term:
+    en: planetary nebula
+  forms:
+    en: [planetary nebulae]
+  home: A1/09-how-stars-die
+  prerequisites: [red-giant]
+- id: white-dwarf
+  term:
+    en: white dwarf
+  forms:
+    en: [white dwarfs]
+  home: A1/09-how-stars-die
+  prerequisites: [hertzsprung-russell-diagram]
+- id: chandrasekhar-limit
+  term:
+    en: Chandrasekhar limit
+  home: A1/09-how-stars-die
+  prerequisites: [white-dwarf]
+- id: supernova
+  term:
+    en: supernova
+  forms:
+    en: [supernovae]
+  home: A1/09-how-stars-die
+  prerequisites: []
+- id: core-collapse-supernova
+  term:
+    en: core-collapse supernova
+  forms:
+    en: [core-collapse supernovae]
+  home: A1/09-how-stars-die
+  prerequisites: [supernova]
+- id: type-ia-supernova
+  term:
+    en: type Ia supernova
+  forms:
+    en: [type Ia supernovae]
+  home: A1/09-how-stars-die
+  prerequisites: [supernova, white-dwarf, chandrasekhar-limit]
+- id: neutron-star
+  term:
+    en: neutron star
+  forms:
+    en: [neutron stars]
+  home: A1/09-how-stars-die
+  prerequisites: [core-collapse-supernova]
+- id: pulsar
+  term:
+    en: pulsar
+  forms:
+    en: [pulsars]
+  home: A1/09-how-stars-die
+  prerequisites: [neutron-star]
+- id: black-hole
+  term:
+    en: black hole
+  forms:
+    en: [black holes]
+  home: A1/09-how-stars-die
+  prerequisites: [escape-speed, speed-of-light]
+- id: schwarzschild-radius
+  term:
+    en: Schwarzschild radius
+  home: A1/09-how-stars-die
+  prerequisites: [black-hole]
+- id: stellar-nucleosynthesis
+  term:
+    en: stellar nucleosynthesis
+  home: A1/09-how-stars-die
+  prerequisites: [nuclear-fusion, supernova]
+- id: milky-way
+  term:
+    en: Milky Way
+  home: A1/10-milky-way
+  prerequisites: [galaxy]
+- id: galaxy
+  term:
+    en: galaxy
+  forms:
+    en: [galaxies]
+  home: A1/10-milky-way
+  prerequisites: []
+- id: interstellar-extinction
+  term:
+    en: interstellar extinction
+  forms:
+    en: [extinction]
+  home: A1/10-milky-way
+  prerequisites: [apparent-magnitude]
+- id: interstellar-reddening
+  term:
+    en: interstellar reddening
+  forms:
+    en: [reddening]
+  home: A1/10-milky-way
+  prerequisites: [interstellar-extinction, colour-index]
+- id: open-cluster
+  term:
+    en: open cluster
+  forms:
+    en: [open clusters]
+  home: A1/10-milky-way
+  prerequisites: [star-cluster]
+- id: globular-cluster
+  term:
+    en: globular cluster
+  forms:
+    en: [globular clusters]
+  home: A1/10-milky-way
+  prerequisites: [star-cluster]
+- id: galactic-disk
+  term:
+    en: galactic disk
+  home: A1/10-milky-way
+  prerequisites: [milky-way]
+- id: galactic-halo
+  term:
+    en: galactic halo
+  home: A1/10-milky-way
+  prerequisites: [milky-way, globular-cluster]
+- id: rotation-curve
+  term:
+    en: rotation curve
+  forms:
+    en: [rotation curves]
+  home: A1/10-milky-way
+  prerequisites: [galaxy, orbit]
+- id: hydrogen-21-cm-line
+  term:
+    en: 21 cm line
+  home: A1/10-milky-way
+  prerequisites: [emission-spectrum]
+- id: dark-matter
+  term:
+    en: dark matter
+  home: A1/10-milky-way
+  prerequisites: [rotation-curve]
+- id: supermassive-black-hole
+  term:
+    en: supermassive black hole
+  forms:
+    en: [supermassive black holes]
+  home: A1/10-milky-way
+  prerequisites: [black-hole, galaxy]
+- id: cepheid-variable
+  term:
+    en: Cepheid variable
+  forms:
+    en: [Cepheid variables, Cepheid, Cepheids]
+  home: A1/11-galaxies-and-hubble-law
+  prerequisites: []
+- id: period-luminosity-relation
+  term:
+    en: period-luminosity relation
+  home: A1/11-galaxies-and-hubble-law
+  prerequisites: [cepheid-variable, luminosity]
+- id: spiral-galaxy
+  term:
+    en: spiral galaxy
+  forms:
+    en: [spiral galaxies]
+  home: A1/11-galaxies-and-hubble-law
+  prerequisites: [galaxy]
+- id: elliptical-galaxy
+  term:
+    en: elliptical galaxy
+  forms:
+    en: [elliptical galaxies]
+  home: A1/11-galaxies-and-hubble-law
+  prerequisites: [galaxy]
+- id: local-group
+  term:
+    en: Local Group
+  home: A1/11-galaxies-and-hubble-law
+  prerequisites: [galaxy]
+- id: galaxy-cluster
+  term:
+    en: cluster of galaxies
+  forms:
+    en: [clusters of galaxies]
+  home: A1/11-galaxies-and-hubble-law
+  prerequisites: [galaxy]
+- id: hubble-law
+  term:
+    en: Hubble law
+  home: A1/11-galaxies-and-hubble-law
+  prerequisites: [redshift, distance-modulus]
+- id: hubble-constant
+  term:
+    en: Hubble constant
+  home: A1/11-galaxies-and-hubble-law
+  prerequisites: [hubble-law]
+- id: hubble-time
+  term:
+    en: Hubble time
+  home: A1/11-galaxies-and-hubble-law
+  prerequisites: [hubble-constant]
+- id: standard-candle
+  term:
+    en: standard candle
+  forms:
+    en: [standard candles]
+  home: A1/11-galaxies-and-hubble-law
+  prerequisites: [luminosity, distance-modulus]
+- id: distance-ladder
+  term:
+    en: distance ladder
+  home: A1/11-galaxies-and-hubble-law
+  prerequisites: [parallax, standard-candle]
+- id: olbers-paradox
+  term:
+    en: "Olbers's paradox"
+  home: A1/12-big-bang
+  prerequisites: [radiative-flux]
+- id: big-bang
+  term:
+    en: Big Bang
+  home: A1/12-big-bang
+  prerequisites: [hubble-law]
+- id: scale-factor
+  term:
+    en: scale factor
+  home: A1/12-big-bang
+  prerequisites: [hubble-law]
+- id: cosmological-redshift
+  term:
+    en: cosmological redshift
+  home: A1/12-big-bang
+  prerequisites: [scale-factor, redshift]
+- id: observable-universe
+  term:
+    en: observable universe
+  home: A1/12-big-bang
+  prerequisites: [speed-of-light, big-bang]
+- id: recombination-epoch
+  term:
+    en: recombination
+  home: A1/12-big-bang
+  prerequisites: [scale-factor, temperature]
+- id: cosmic-microwave-background
+  term:
+    en: cosmic microwave background
+  home: A1/12-big-bang
+  prerequisites: [recombination-epoch, cosmological-redshift]
+- id: big-bang-nucleosynthesis
+  term:
+    en: Big Bang nucleosynthesis
+  home: A1/12-big-bang
+  prerequisites: [big-bang, nuclear-fusion]
+- id: accelerating-expansion
+  term:
+    en: accelerating expansion
+  home: A1/12-big-bang
+  prerequisites: [scale-factor, type-ia-supernova]
+- id: dark-energy
+  term:
+    en: dark energy
+  home: A1/12-big-bang
+  prerequisites: [accelerating-expansion]
+- id: exoplanet
+  term:
+    en: exoplanet
+  forms:
+    en: [exoplanets]
+  home: A1/13-exoplanets
+  prerequisites: [orbit]
+- id: radial-velocity-method
+  term:
+    en: radial-velocity method
+  home: A1/13-exoplanets
+  prerequisites: [radial-velocity, centre-of-mass, exoplanet]
+- id: minimum-mass
+  term:
+    en: minimum mass
+  home: A1/13-exoplanets
+  prerequisites: [radial-velocity-method]
+- id: transit-method
+  term:
+    en: transit method
+  home: A1/13-exoplanets
+  prerequisites: [exoplanet]
+- id: transit-depth
+  term:
+    en: transit depth
+  home: A1/13-exoplanets
+  prerequisites: [transit-method]
+- id: hot-jupiter
+  term:
+    en: hot Jupiter
+  forms:
+    en: [hot Jupiters]
+  home: A1/13-exoplanets
+  prerequisites: [exoplanet]
+- id: direct-imaging
+  term:
+    en: direct imaging
+  home: A1/13-exoplanets
+  prerequisites: [exoplanet, angular-resolution]
+- id: gravitational-microlensing
+  term:
+    en: gravitational microlensing
+  forms:
+    en: [microlensing]
+  home: A1/13-exoplanets
+  prerequisites: [exoplanet]
+- id: equilibrium-temperature
+  term:
+    en: equilibrium temperature
+  home: A1/13-exoplanets
+  prerequisites: [albedo, luminosity]
+- id: habitable-zone
+  term:
+    en: habitable zone
+  home: A1/13-exoplanets
+  prerequisites: [equilibrium-temperature]
+- id: transmission-spectrum
+  term:
+    en: transmission spectrum
+  forms:
+    en: [transmission spectra]
+  home: A1/13-exoplanets
+  prerequisites: [transit-method, absorption-spectrum]
+- id: biosignature
+  term:
+    en: biosignature
+  forms:
+    en: [biosignatures]
+  home: A1/13-exoplanets
+  prerequisites: [transmission-spectrum]
 # A2 Stars
 - id: hydrostatic-equilibrium
   term:

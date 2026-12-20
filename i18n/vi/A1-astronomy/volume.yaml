@@ -1,0 +1,30 @@
+source: content/A1-astronomy/volume.yaml
+source_hash: "f3af7181"
+translator: agent
+reviewed_by: ""
+code: A1
+title: Thiên văn học
+description: >-
+  Mọi nguyên tử trong cơ thể bạn đã được tạo ra trong một ngôi sao, và bầu trời trên đầu bạn là phòng thí nghiệm vật lí lâu đời nhất. Cuốn sách này cho thấy vài phép đo đơn giản, nhiều phép đo làm ngay từ cửa sổ nhà bạn bằng điện thoại, cho ta kích thước Trái Đất, khoảng cách tới Mặt Trời và tới các ngôi sao, và tuổi của vũ trụ. Bạn tìm vĩ độ của mình từ sao Bắc Cực, đo Trái Đất bằng bóng của một cây gậy và đo Mặt Trời bằng một lỗ kim, rồi cân Sao Mộc từ các vệ tinh của nó qua ống nhòm. Bạn làm một kính quang phổ từ một mảnh đĩa DVD, đọc xem các ngôi sao được làm từ gì và chúng chuyển động ra sao, và đặt một nghìn ngôi sao gần ta từ Gaia lên biểu đồ Hertzsprung-Russell. Bạn hiểu vì sao Mặt Trời chiếu sáng suốt mười tỉ năm và cái gì còn lại khi một ngôi sao chết. Cuối sách, bạn khớp định luật Hubble với quang phổ của các thiên hà từ SDSS, ước lượng tuổi của vũ trụ từ đó, và tìm một hành tinh của một ngôi sao khác trong một đường cong ánh sáng của TESS. Các định luật hấp dẫn và quỹ đạo lấy từ M1 và được dùng ở đây, không chứng minh lại. Đừng bao giờ nhìn vào Mặt Trời: mọi quan sát Mặt Trời trong sách này đều dùng ảnh qua lỗ kim, một cái bóng hoặc ảnh chụp từ tàu vũ trụ.
+slug: astronomy
+level: undergraduate
+year: 1
+budget: 710
+prerequisites: [M1]
+math3: [N1]
+units: SI
+status: draft
+chapters:
+  - 01-the-sky-from-your-window
+  - 02-earth-moon-and-sun
+  - 03-planets-and-keplers-laws
+  - 04-light-and-telescopes
+  - 05-spectra
+  - 06-distances-to-the-stars
+  - 07-the-sun-as-a-star
+  - 08-hr-diagram
+  - 09-how-stars-die
+  - 10-milky-way
+  - 11-galaxies-and-hubble-law
+  - 12-big-bang
+  - 13-exoplanets

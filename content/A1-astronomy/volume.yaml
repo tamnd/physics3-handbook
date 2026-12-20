@@ -1,0 +1,27 @@
+code: A1
+title: Astronomy
+description: >-
+  Every atom in your body was made in a star, and the sky above you is the oldest laboratory of physics. This volume shows how a few simple measurements, many of them made from your window with a phone, give the size of the Earth, the distance to the Sun and the stars, and the age of the universe. You find your latitude from the pole star, measure the Earth with the shadow of a stick and the Sun with a pinhole, and weigh Jupiter from its moons through binoculars. You build a spectroscope from a piece of a DVD, read what the stars are made of and how they move, and place a thousand nearby stars from Gaia on the Hertzsprung-Russell diagram. You learn why the Sun shines for ten billion years and what is left when a star dies. At the end you fit the Hubble law to galaxy spectra from SDSS, estimate the age of the universe from it, and find a planet of another star in a TESS light curve. The laws of gravitation and orbits come from M1 and are used here, not proved again. Never look at the Sun: each observation of the Sun in this book uses a pinhole image, a shadow or the images of a spacecraft.
+slug: astronomy
+level: undergraduate
+year: 1
+budget: 710
+prerequisites: [M1]
+math3: [N1]
+units: SI
+status: draft
+# lean_lib: A1 waits until physics3-lean exports its ties of Physics3.A1 to lean/book.json.
+chapters:
+  - 01-the-sky-from-your-window
+  - 02-earth-moon-and-sun
+  - 03-planets-and-keplers-laws
+  - 04-light-and-telescopes
+  - 05-spectra
+  - 06-distances-to-the-stars
+  - 07-the-sun-as-a-star
+  - 08-hr-diagram
+  - 09-how-stars-die
+  - 10-milky-way
+  - 11-galaxies-and-hubble-law
+  - 12-big-bang
+  - 13-exoplanets
