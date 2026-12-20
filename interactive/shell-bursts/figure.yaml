@@ -1,0 +1,64 @@
+# M1, chapter 5, fig:shell-bursts. The shell of ex:shell-burst, fired at 40 m/s at 60°, bursts at the time t_b into
+# two pieces. Piece 1, with the share k of the mass, loses its horizontal speed and keeps its vertical speed; piece 2
+# takes all the horizontal momentum. The reader sets the time of the burst and the split of the mass; the centre of
+# mass of the two pieces stays on the parabola of the shell and lands at R = 141.2 m. At the start values, a burst at
+# the top into two equal halves, it is the still picture figs/M1/m1-05-shell-bursts.py.
+inputs:
+  - key: tb
+    label:
+      en: "Time of the burst, <var>t</var><sub>b</sub> (s)"
+      vi: "Thời điểm nổ, <var>t</var><sub>b</sub> (s)"
+    min: 2
+    max: 5
+    step: 0.01
+    start: 3.53
+  - key: k
+    label:
+      en: "Mass share of piece 1, <var>k</var>"
+      vi: "Phần khối lượng của mảnh 1, <var>k</var>"
+    min: 0.3
+    max: 0.6
+    step: 0.05
+    start: 0.5
+readout:
+  - key: xa
+    label:
+      en: "piece 1 lands at"
+      vi: "mảnh 1 chạm đất tại"
+    unit: "m"
+    digits: 1
+  - key: xb
+    label:
+      en: "piece 2 lands at"
+      vi: "mảnh 2 chạm đất tại"
+    unit: "m"
+    digits: 1
+  - key: xc
+    label:
+      en: "centre of mass lands at"
+      vi: "khối tâm chạm đất tại"
+    unit: "m"
+    digits: 1
+say:
+  up:
+    en: "The shell bursts on the way up. Piece 1 keeps its upward speed, so it rises and falls on a vertical line. Piece 2 takes all the horizontal momentum and lands at {xb} m. The centre of mass still lands at {xc} m."
+    vi: "Viên đạn nổ khi còn đang đi lên. Mảnh 1 giữ tốc độ đi lên, nên nó lên rồi rơi trên một đường thẳng đứng. Mảnh 2 nhận toàn bộ động lượng theo phương ngang và chạm đất tại {xb} m. Khối tâm vẫn chạm đất tại {xc} m."
+  top:
+    en: "The shell bursts at the top, where both pieces start with no vertical speed. Piece 1 falls straight down, and piece 2 lands at {xb} m. The centre of mass still lands at {xc} m."
+    vi: "Viên đạn nổ ở đỉnh, nơi cả hai mảnh bắt đầu với vận tốc thẳng đứng bằng không. Mảnh 1 rơi thẳng xuống, mảnh 2 chạm đất tại {xb} m. Khối tâm vẫn chạm đất tại {xc} m."
+  down:
+    en: "The shell bursts on the way down. Piece 1 falls straight down, and piece 2 takes all the horizontal momentum and lands at {xb} m. The centre of mass still lands at {xc} m."
+    vi: "Viên đạn nổ khi đã đi xuống. Mảnh 1 rơi thẳng xuống, mảnh 2 nhận toàn bộ động lượng theo phương ngang và chạm đất tại {xb} m. Khối tâm vẫn chạm đất tại {xc} m."
+checks:
+  # ex:shell-burst: a burst at the top, 3.53 s after the launch, into two halves; the first half lands at 70.6 m, the
+  # second at 2 (141.2 m) - 70.6 m = 212 m, and the centre of mass at R = 141 m
+  - in: {tb: 3.5311943069701877, k: 0.5}
+    out: {xa: 70.62388613940377, xb: 211.8716584182113, xc: 141.24777227880753, hb: 61.16207951070335, vb: 40, say: top}
+  # the start values, a burst 3.53 s after the launch, at the height 61.2 m
+  - in: {}
+    out: {xa: 70.6, xb: 211.89554455761504, xc: 141.24777227880753, hb: 61.16207251436271, say: top}
+  # an earlier burst and a lighter piece 1: piece 2 moves at 20/(1 - 0.3) m/s for the rest of the flight
+  - in: {tb: 2, k: 0.3}
+    out: {xa: 40, xb: 184.63967468401077, xc: 141.24777227880753, vb: 28.571428571428573, say: up}
+  - in: {tb: 5, k: 0.6}
+    out: {xa: 100, xb: 203.1194306970188, xc: 141.24777227880753, say: down}

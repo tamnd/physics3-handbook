@@ -1,0 +1,74 @@
+# M1, chapter 6, fig:work-gravity-path. A body goes from A to B along path 2, whose bulge b the reader sets (b = 0 is
+# the straight path 1), under its weight and a friction force of constant size F_f against the motion. The work of
+# gravity is m g (y_A - y_B) on every path: the work on the parts that go down and the work on the parts that go up
+# change with the path, but their sum does not. The work of friction, -F_f L, grows with the length L. At the start
+# values, b = 1.3 m, it is the still picture figs/M1/m1-06-work-gravity-path.py.
+inputs:
+  - key: b
+    label:
+      en: "Bulge of path 2, <var>b</var> (m)"
+      vi: "Độ cong của đường 2, <var>b</var> (m)"
+    min: -1.5
+    max: 1.5
+    step: 0.1
+    start: 1.3
+  - key: m
+    label:
+      en: "Mass, <var>m</var> (kg)"
+      vi: "Khối lượng, <var>m</var> (kg)"
+    min: 0.5
+    max: 5
+    step: 0.5
+    start: 1
+  - key: f
+    label:
+      en: "Friction force, <var>F</var><sub><var>f</var></sub> (N)"
+      vi: "Lực ma sát, <var>F</var><sub><var>f</var></sub> (N)"
+    min: 0
+    max: 5
+    step: 0.5
+    start: 2
+readout:
+  - key: len
+    label:
+      en: "length of path 2, <var>L</var>"
+      vi: "độ dài đường 2, <var>L</var>"
+    unit: "m"
+    digits: 2
+  - key: wg
+    label: "<var>W</var><sub><var>g</var></sub>"
+    unit: "J"
+    digits: 2
+  - key: wf
+    label: "<var>W</var><sub><var>f</var></sub>"
+    unit: "J"
+    digits: 2
+say:
+  straight:
+    en: "Path 2 is the straight path. The weight does the work {wg} J, and friction takes {wfa} J on the length {len} m."
+    vi: "Đường 2 là đường thẳng. Trọng lực thực hiện công {wg} J, còn ma sát lấy đi {wfa} J trên độ dài {len} m."
+  down:
+    en: "Path 2 only goes down, so the weight does the work {wg} J, the same as on the straight path. Friction takes {wfa} J, more than the {wf1a} J on the straight path."
+    vi: "Đường 2 chỉ đi xuống, nên trọng lực thực hiện công {wg} J, bằng công trên đường thẳng. Ma sát lấy đi {wfa} J, nhiều hơn {wf1a} J trên đường thẳng."
+  downfree:
+    en: "Path 2 only goes down, so the weight does the work {wg} J, the same as on the straight path. Without friction no other force does work along the path."
+    vi: "Đường 2 chỉ đi xuống, nên trọng lực thực hiện công {wg} J, bằng công trên đường thẳng. Khi không có ma sát, không lực nào khác thực hiện công dọc đường đi."
+  bent:
+    en: "The weight does {wdown} J of positive work on the parts of path 2 that go down and {wupa} J of negative work on the parts that go up: {wg} J in all, the same as on the straight path. Friction takes {wfa} J, more than the {wf1a} J on the straight path."
+    vi: "Trọng lực thực hiện công dương {wdown} J trên các đoạn đi xuống của đường 2 và công âm {wupa} J trên các đoạn đi lên: tổng cộng {wg} J, bằng công trên đường thẳng. Ma sát lấy đi {wfa} J, nhiều hơn {wf1a} J trên đường thẳng."
+  bentfree:
+    en: "The weight does {wdown} J of positive work on the parts of path 2 that go down and {wupa} J of negative work on the parts that go up: {wg} J in all, the same as on the straight path. Without friction no other force does work along the path."
+    vi: "Trọng lực thực hiện công dương {wdown} J trên các đoạn đi xuống của đường 2 và công âm {wupa} J trên các đoạn đi lên: tổng cộng {wg} J, bằng công trên đường thẳng. Khi không có ma sát, không lực nào khác thực hiện công dọc đường đi."
+checks:
+  # the straight path from A = (0, 3 m) to B = (6 m, 0.5 m): L = sqrt(6² + 2.5²) m = 6.5 m, W_g = m g (2.5 m)
+  - in: {b: 0}
+    out: {len: 6.5, wg: 24.525, wdown: 24.525, wup: 0, wf: -13, wfa: 13, wf1a: 13, say: straight}
+  # the path of the still picture: the same work of gravity, a longer path and more work of friction
+  - in: {}
+    out: {len: 7.6561760511475185, wg: 24.525, wdown: 31.54933531230474, wup: -7.02433531230474,
+          wupa: 7.02433531230474, wf: -15.312352102295037, wf1a: 13, say: bent}
+  - in: {b: -1.5, m: 2, f: 0}
+    out: {len: 8.250889712571539, wg: 49.05, wdown: 76.90393724645746, wup: -27.853937246457463, wf: 0, say: bentfree}
+  # a small bulge: path 2 only goes down, longer than path 1
+  - in: {b: 0.3, f: 0}
+    out: {len: 6.570124671014667, wg: 24.525, wdown: 24.525, wf: 0, say: downfree}

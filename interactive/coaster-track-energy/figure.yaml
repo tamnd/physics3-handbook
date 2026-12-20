@@ -1,0 +1,63 @@
+# M1, chapter 6, fig:coaster-track-energy. A car runs from rest at the top of a roller coaster track. The bars give
+# its kinetic energy K, its potential energy U and the internal energy E_int that friction makes, as shares of the
+# mechanical energy E_0 at the start; friction takes a share of E_0 in proportion to the length of the path. The
+# reader moves the car and sets that share for the whole track; at zero, K + U = E_0 at every point. At the start
+# values, the end of the track and 12 percent, it is the last group of bars of figs/M1/m1-06-coaster-track-energy.py.
+inputs:
+  - key: pos
+    label:
+      en: "Position of the car along the track (%)"
+      vi: "Vị trí của xe dọc đường ray (%)"
+    min: 0
+    max: 100
+    step: 1
+    start: 100
+  - key: loss
+    label:
+      en: "Share of <var>E</var><sub>0</sub> that friction takes over the track (%)"
+      vi: "Phần <var>E</var><sub>0</sub> mà ma sát lấy đi trên cả đường ray (%)"
+    min: 0
+    max: 30
+    step: 1
+    start: 12
+readout:
+  - key: k
+    label: "<var>K</var>/<var>E</var><sub>0</sub>"
+    unit: "%"
+    digits: 1
+  - key: u
+    label: "<var>U</var>/<var>E</var><sub>0</sub>"
+    unit: "%"
+    digits: 1
+  - key: e
+    label: "<var>E</var><sub>int</sub>/<var>E</var><sub>0</sub>"
+    unit: "%"
+    digits: 1
+  - key: ku
+    label: "(<var>K</var> + <var>U</var>)/<var>E</var><sub>0</sub>"
+    unit: "%"
+    digits: 1
+say:
+  top:
+    en: "At the start, at rest at the top, all the energy is potential: {u} % of the energy at the start. Move the car along the track."
+    vi: "Lúc đầu, xe đứng yên ở đỉnh, toàn bộ năng lượng là thế năng: {u} % năng lượng lúc đầu. Hãy di chuyển xe dọc đường ray."
+  smooth:
+    en: "Without friction the kinetic and the potential energy add up to the energy at the start at every point: here {k} % and {u} %."
+    vi: "Khi không có ma sát, động năng và thế năng cộng lại bằng năng lượng lúc đầu tại mọi điểm: ở đây là {k} % và {u} %."
+  rough:
+    en: "Friction has turned {e} % of the energy at the start into internal energy, so the kinetic and the potential energy add up to only {ku} %."
+    vi: "Ma sát đã biến {e} % năng lượng lúc đầu thành nội năng, nên động năng và thế năng cộng lại chỉ còn {ku} %."
+checks:
+  # the caption: a weak friction takes 12 percent of the energy over the whole track; the last group of bars of the
+  # still picture, at the end of the track, 0.04 high: K = 84 %, U = 4 %, E_int = 12 %
+  - in: {}
+    out: {k: 84, u: 4, e: 12, ku: 88, say: rough}
+  # the start, at rest at the top: all the energy is potential
+  - in: {pos: 0}
+    out: {k: 0, u: 100, e: 0, ku: 100, say: top}
+  # the second hill of the still picture, at x = 2.6 of 6.2, 0.66 high
+  - in: {pos: 41.935483870967744}
+    out: {k: 28.231868491966516, u: 66, e: 5.7681315080334826}
+  # without friction K + U = E_0 at every point
+  - in: {pos: 41.935483870967744, loss: 0}
+    out: {k: 34, u: 66, e: 0, ku: 100, say: smooth}

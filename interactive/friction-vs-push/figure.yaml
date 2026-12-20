@@ -1,0 +1,55 @@
+# M1, chapter 4, fig:friction-vs-push. The friction on a box of weight 20 N on a level floor against the push of a
+# hand, with mu_s = 0.50 and mu_k = 0.35. The reader raises the push: the static friction follows it up to
+# mu_s F_N = 10 N, then the box slips and the friction drops to mu_k F_N = 7 N. The grey curve is the still picture,
+# figs/M1/m1-04-friction-vs-push.py, and the red part is the way the reader has come.
+inputs:
+  - key: F
+    label:
+      en: "Push, <var>F</var> (N)"
+      vi: "Lực đẩy, <var>F</var> (N)"
+    min: 0
+    max: 16
+    step: 0.5
+    start: 6
+readout:
+  - key: F
+    label: "<var>F</var>"
+    unit: "N"
+    digits: 1
+  - key: f
+    label: "<var>F</var><sub><var>f</var></sub>"
+    unit: "N"
+    digits: 1
+  - key: net
+    label:
+      en: "net force"
+      vi: "hợp lực"
+    unit: "N"
+    digits: 1
+  - key: a
+    label: "<var>a</var>"
+    unit: "m/s<sup>2</sup>"
+    digits: 2
+say:
+  rest:
+    en: "The box stays at rest. The static friction, {f} N, equals the push, so the net force is zero."
+    vi: "Thùng nằm yên. Lực ma sát nghỉ, {f} N, bằng lực đẩy, nên hợp lực bằng không."
+  peak:
+    en: "The push is at the limit of static friction, 10 N. A little more push, and the box slips."
+    vi: "Lực đẩy ở giới hạn của lực ma sát nghỉ, 10 N. Đẩy thêm một chút, thùng sẽ trượt."
+  slides:
+    en: "The box slides. The kinetic friction stays at 7 N, and the net force, {net} N, gives the box an acceleration of {a} m/s²."
+    vi: "Thùng trượt. Lực ma sát trượt giữ ở 7 N, và hợp lực, {net} N, cho thùng gia tốc {a} m/s²."
+# The text: the friction follows the push, F_f = F, up to mu_s F_N = 10 N; past that push it is mu_k F_N = 7 N
+# whatever the push, and the rest of the push accelerates the box of mass 20 N / g, with g = 9.81 m/s^2.
+checks:
+  - in: {F: 6}
+    out: {f: 6, net: 0, a: 0, say: rest}
+  - in: {F: 10}
+    out: {f: 10, net: 0, a: 0, say: peak}
+  - in: {F: 10.5}
+    out: {f: 7, net: 3.5, a: 1.71675, say: slides}
+  - in: {F: 12}
+    out: {f: 7, net: 5, a: 2.4525, say: slides}
+  - in: {F: 16}
+    out: {f: 7, net: 9, a: 4.4145, say: slides}

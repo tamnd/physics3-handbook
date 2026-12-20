@@ -1,0 +1,57 @@
+# M1, chapter 4, fig:fall-with-drag. The speed against time for a fall from rest with quadratic drag. The reader sets
+# the mass and the drag area; the curve bends over to its terminal speed v_t = sqrt(2 m g / (rho C_D A)). At the start
+# values, 1.0 g and 135 cm^2, the live curve is the one filter of the still picture, figs/M1/m1-04-fall-with-drag.py,
+# and the grey curves are its other two stacks.
+inputs:
+  - key: m
+    label:
+      en: "Mass, <var>m</var> (g)"
+      vi: "Khối lượng, <var>m</var> (g)"
+    min: 0.5
+    max: 5
+    step: 0.5
+    start: 1
+  - key: cda
+    label:
+      en: "Drag area, <var>C</var><sub>D</sub><var>A</var> (cm²)"
+      vi: "Diện tích cản, <var>C</var><sub>D</sub><var>A</var> (cm²)"
+    min: 100
+    max: 300
+    step: 5
+    start: 135
+readout:
+  - key: vt
+    label: "<var>v</var><sub><var>t</var></sub>"
+    unit: "m/s"
+    digits: 2
+  - key: tau
+    label: "<var>v</var><sub><var>t</var></sub>/<var>g</var>"
+    unit: "s"
+    digits: 3
+  - key: t2
+    label:
+      en: "time to fall 2 m"
+      vi: "thời gian rơi 2 m"
+    unit: "s"
+    digits: 2
+say:
+  fall:
+    en: "The terminal speed is {vt} m/s. The speed reaches 96 percent of it after {t96} s, and a fall from 2 m takes {t2} s. Four times the mass doubles the terminal speed, and four times the area halves it."
+    vi: "Tốc độ giới hạn là {vt} m/s. Tốc độ đạt 96 phần trăm của nó sau {t96} s, và vật rơi từ độ cao 2 m mất {t2} s. Khối lượng gấp bốn thì tốc độ giới hạn gấp đôi, và diện tích gấp bốn thì nó còn một nửa."
+# The text, with rho = 1.204 kg/m^3 and g = 9.81 m/s^2: 1 to 5 filters of 1.0 g with C_D A = 0.0135 m^2 have
+# v_t = 1.10, 1.55, 1.90, 2.20 and 2.46 m/s, and a fall from 2 m takes 1.90 s for one filter and 1.07 s for four.
+# After 2 v_t/g the speed is tanh 2 = 96 percent of v_t.
+checks:
+  - in: {m: 1, cda: 135}
+    out: {vt: 1.098675332460529, tau: 0.11199544673399887, t2: 1.89800331935364, t96: 0.22399089346799775, say: fall}
+  - in: {m: 2, cda: 135}
+    out: {vt: 1.553761555810449, t2: 1.3969832387192653}
+  - in: {m: 3, cda: 135}
+    out: {vt: 1.9029614968442636}
+  - in: {m: 4, cda: 135}
+    out: {vt: 2.197350664921058, t2: 1.0654291053439136}
+  - in: {m: 5, cda: 135}
+    out: {vt: 2.456712728583924}
+  # twice the mass on twice the area has the terminal speed of one filter
+  - in: {m: 2, cda: 270}
+    out: {vt: 1.098675332460529}

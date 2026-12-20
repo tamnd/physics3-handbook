@@ -1,0 +1,62 @@
+# M1, chapter 6, fig:energy-diagram-general. An energy diagram with a wall, a well, a hill and a flat part (any
+# units). The reader drags the energy line E and moves the body along x. The allowed parts, where U(x) <= E, and the
+# turning points follow E; the body has K = E - U(x). At the start values, E = E1 = 0.9 with the body in the well, it
+# is the line E1 and the ball of the still picture figs/M1/m1-06-energy-diagram-general.py.
+inputs:
+  - key: E
+    label:
+      en: "Energy, <var>E</var>"
+      vi: "Năng lượng, <var>E</var>"
+    min: 0.3
+    max: 4.2
+    step: 0.05
+    start: 0.9
+  - key: x
+    label:
+      en: "Place of the body, <var>x</var>"
+      vi: "Vị trí của vật, <var>x</var>"
+    min: 0.6
+    max: 7
+    step: 0.01
+    start: 1.76
+readout:
+  - key: E
+    label: "<var>E</var>"
+    digits: 2
+  - key: u
+    label: "<var>U</var>(<var>x</var>)"
+    digits: 2
+  - key: k
+    label: "<var>K</var> = <var>E</var> − <var>U</var>(<var>x</var>)"
+    digits: 2
+say:
+  none:
+    en: "The energy lies below the bottom of the well. U(x) is larger than E everywhere, so there is no place for the body."
+    vi: "Năng lượng nằm dưới đáy hố thế. U(x) lớn hơn E ở mọi nơi, nên không có chỗ nào cho vật."
+  forbidden:
+    en: "Here U(x) is larger than E, so the kinetic energy would be negative. The body cannot be at this place."
+    vi: "Tại đây U(x) lớn hơn E, nên động năng sẽ âm. Vật không thể ở vị trí này."
+  trapped:
+    en: "The motion is bound. The body moves back and forth between the turning points {xa} and {xb}."
+    vi: "Chuyển động bị giới hạn. Vật đi lại giữa hai điểm quay lui {xa} và {xb}."
+  free:
+    en: "The body has only one turning point, at {xa}. It turns back there and moves off to the right for ever."
+    vi: "Vật chỉ có một điểm quay lui, tại {xa}. Nó quay lui ở đó rồi đi mãi về bên phải."
+checks:
+  # E1 = 0.9: the well only, between x1 and x2 (R1 of the still program); the ball of the still picture is at
+  # (x1 + x2)/2 - 0.18 = 1.7599, 1.76 on the slider
+  - in: {E: 0.9, x: 1.76}
+    out: {u: 0.5195761357711737, k: 0.38042386422882635, n: 2, xa: 1.5785713823095646, xb: 2.3012314586677514, say: trapped}
+  # E2 = 2.4: a body in the well stays there; a body from the right turns back at x4
+  - in: {E: 2.4, x: 1.9}
+    out: {u: 0.397835148883803, k: 2.0021648511161967, n: 3, xa: 1.0572149692922173, xb: 3.289123585006762, say: trapped}
+  - in: {E: 2.4, x: 5.5}
+    out: {u: 1.832936806991893, k: 0.5670631930081069, xa: 4.713066809598329, say: free}
+  - in: {E: 2.4, x: 4}
+    out: {u: 3.2005036128996753, k: -0.8005036128996754, say: forbidden}
+  # E3 = 3.6, above the hill: the body crosses it and turns back only at the wall
+  - in: {E: 3.6, x: 4}
+    out: {k: 0.39949638710032476, n: 1, xa: 0.7250003992343392, say: free}
+  # below the bottom of the well, U = 0.395 at x = 1.9
+  - in: {E: 0.3, x: 1.9}
+    out: {n: 0, k: -0.09783514888380301, say: none}

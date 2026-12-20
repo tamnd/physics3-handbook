@@ -1,0 +1,66 @@
+# M1, chapter 4, fig:banked-curve. A car of 1200 kg on a curve of radius 200 m, banked at θ. The reader sets the
+# speed and the bank angle; the friction changes its size and its direction, and the plot shows where it changes
+# sign, at the design speed. At the start values, 10 m/s and 10°, it is panel (a) of the still picture,
+# figs/M1/m1-04-banked-curve.py, and the plot marks the speeds of its three panels.
+inputs:
+  - key: v
+    label:
+      en: "Speed, <var>v</var> (m/s)"
+      vi: "Tốc độ, <var>v</var> (m/s)"
+    min: 2
+    max: 30
+    step: 0.5
+    start: 10
+  - key: th
+    label:
+      en: "Bank angle, <var>θ</var> (°)"
+      vi: "Góc nghiêng, <var>θ</var> (°)"
+    min: 0
+    max: 30
+    step: 1
+    start: 10
+readout:
+  - key: vd
+    label: "<var>v</var><sub><var>d</var></sub>"
+    unit: "m/s"
+    digits: 1
+  - key: fn
+    label: "<var>F</var><sub><var>N</var></sub>"
+    unit: "N"
+    digits: 0
+  - key: f
+    label:
+      en: "<var>F</var><sub><var>f</var></sub> down the bank"
+      vi: "<var>F</var><sub><var>f</var></sub> xuống dọc mặt nghiêng"
+    unit: "N"
+    digits: 0
+  - key: mu
+    label:
+      en: "least <var>μ</var><sub><var>s</var></sub>"
+      vi: "<var>μ</var><sub><var>s</var></sub> nhỏ nhất"
+    digits: 2
+say:
+  up:
+    en: "The car is slower than the design speed of {vd} m/s, so it tends to slide down the bank. The friction, {fa} N, points up the bank."
+    vi: "Ô tô chậm hơn tốc độ thiết kế {vd} m/s, nên nó có xu hướng trượt xuống. Lực ma sát, {fa} N, hướng lên dọc mặt nghiêng."
+  near:
+    en: "The car is close to the design speed of {vd} m/s. The normal force gives almost all the force toward the centre, and the friction is only {fa} N."
+    vi: "Ô tô ở gần tốc độ thiết kế {vd} m/s. Phản lực pháp tuyến cho gần như toàn bộ lực hướng tâm, và lực ma sát chỉ còn {fa} N."
+  down:
+    en: "The car is faster than the design speed of {vd} m/s, so it tends to slide up the bank. The friction, {fa} N, points down the bank, toward the centre."
+    vi: "Ô tô nhanh hơn tốc độ thiết kế {vd} m/s, nên nó có xu hướng trượt lên. Lực ma sát, {fa} N, hướng xuống dọc mặt nghiêng, về phía tâm."
+  flat:
+    en: "The road is flat, so the friction alone pulls the car toward the centre, with {fa} N."
+    vi: "Mặt đường nằm ngang, nên chỉ có lực ma sát kéo ô tô về phía tâm, với {fa} N."
+# The worked example ex:banked-curve, with g = 9.81 m/s^2: v_d = 18.6 m/s; at 10 m/s, F_f = -1450 N (up the bank),
+# F_N = 11 700 N and mu_s at least 0.12; at 25 m/s, F_f = +1650 N, F_N = 12 200 N and mu_s at least 0.13. On a flat
+# road the friction is the whole m v^2/r.
+checks:
+  - in: {v: 10, th: 10}
+    out: {vd: 18.59982623977999, fn: 11697.34577505987, f: -1453.301695687779, mu: 0.12424200529203736, fa: 1453, say: up}
+  - in: {v: 25, th: 10}
+    out: {fn: 12244.337534710701, f: 1648.842726300676, mu: 0.13466165250888223, fa: 1649, say: down}
+  - in: {v: 18.5, th: 10}
+    out: {say: near}
+  - in: {v: 20, th: 0}
+    out: {vd: 0, fn: 11772, f: 2400, mu: 0.20387359836901123, say: flat}

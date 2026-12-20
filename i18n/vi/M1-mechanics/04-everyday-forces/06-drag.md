@@ -55,7 +55,7 @@ $$ v(t) = v_t \tanh\frac{gt}{v_t}. $$ {#eq:fall-tanh}
 Đối số $gt/v_t$ không có đơn vị, vì $v_t/g$ là một thời gian. Khi $t$ nhỏ, $\tanh z \approx z$ và $v \approx gt$, tức là rơi tự do. Khi $t$ lớn, $\tanh z \to 1$ và $v \to v_t$.
 :::
 
-Thời gian $v_t/g$ đặt thang đo cho chuyển động rơi. Sau $2v_t/g$, tốc độ bằng $\tanh 2 = 96$ phần trăm của $v_t$, và sau $3v_t/g$ nó bằng 99,5 phần trăm. Lấy tích phân thêm một lần, quãng đường rơi được là $y = (v_t^2/g)\ln\cosh(gt/v_t)$. @fig:fall-with-drag vẽ tốc độ của ba chồng tờ lọc lọc cà phê.
+Thời gian $v_t/g$ đặt thang đo cho chuyển động rơi. Sau $2v_t/g$, tốc độ bằng $\tanh 2 = 96$ phần trăm của $v_t$, và sau $3v_t/g$ nó bằng 99,5 phần trăm. Lấy tích phân thêm một lần, quãng đường rơi được là $y = (v_t^2/g)\ln\cosh(gt/v_t)$. @fig:fall-with-drag vẽ tốc độ của ba chồng tờ lọc cà phê.
 
 ::: figure fig:fall-with-drag {fig=m1-04-fall-with-drag width=0.85 interactive=fall-with-drag}
 Tốc độ theo thời gian khi rơi không vận tốc đầu với lực cản bậc hai, @eq:fall-tanh, cho các chồng 1, 2 và 4 tờ lọc cà phê với $C_\mathrm{D}A = \qty{0.0135}{m^2}$ và 1,0 g cho mỗi tờ. Các tốc độ giới hạn là 1,10, 1,55 và 2,20 m/s. Đường nét đứt là rơi tự do, $v = gt$. Trong hình động, bạn chọn khối lượng và diện tích, và đường cong cùng tốc độ giới hạn của nó thay đổi theo.

@@ -1,0 +1,64 @@
+# M1, chapter 5, fig:skater-throws-ball. A person on a skateboard, at rest, throws a ball forward. The momentum of the
+# two stays zero, so the person rolls back at m_b v/m_p, and their centre of mass does not move. The reader sets the
+# two masses and the speed of the throw and sees the positions one second after the throw. At the start values,
+# 60 kg, 10 kg and 3 m/s, it is the middle row of the still picture figs/M1/m1-05-skater-throws-ball.py.
+inputs:
+  - key: mp
+    label:
+      en: "Mass of the person, <var>m</var><sub>p</sub> (kg)"
+      vi: "Khối lượng của người, <var>m</var><sub>p</sub> (kg)"
+    min: 40
+    max: 100
+    step: 5
+    start: 60
+  - key: mb
+    label:
+      en: "Mass of the ball, <var>m</var><sub>b</sub> (kg)"
+      vi: "Khối lượng của quả bóng, <var>m</var><sub>b</sub> (kg)"
+    min: 1
+    max: 30
+    step: 1
+    start: 10
+  - key: v
+    label:
+      en: "Speed of the ball, <var>v</var> (m/s)"
+      vi: "Tốc độ của quả bóng, <var>v</var> (m/s)"
+    min: 1
+    max: 5
+    step: 0.5
+    start: 3
+readout:
+  - key: vp
+    label:
+      en: "the person rolls back at"
+      vi: "người lùi lại với tốc độ"
+    unit: "m/s"
+    digits: 2
+  - key: p
+    label:
+      en: "momentum of the ball"
+      vi: "động lượng của quả bóng"
+    unit: "kg m/s"
+    digits: 1
+  - key: xcm
+    label:
+      en: "centre of mass at"
+      vi: "khối tâm ở"
+    unit: "m"
+    digits: 2
+say:
+  back:
+    en: "The ball takes the momentum {p} kg m/s forward, and the person takes the same momentum backward, so the person rolls back at {vp} m/s. The centre of mass stays at {xcm} m, where it was before the throw."
+    vi: "Quả bóng nhận động lượng {p} kg m/s về phía trước, người nhận động lượng bằng thế về phía sau, nên người lùi lại với tốc độ {vp} m/s. Khối tâm vẫn ở {xcm} m, chỗ của nó trước khi ném."
+checks:
+  # the caption: a person of 60 kg throws a ball at 3 m/s; for 2 kg, 10 kg and 30 kg the person rolls back at
+  # 0.1 m/s, 0.5 m/s and 1.5 m/s, and the centre of mass of the person and the ball stays where it was
+  - in: {mb: 2}
+    out: {vp: 0.1, p: 6, xp: -0.1, xb: 3.4, xcm: 0.012903225806451613, xcm1: 0.012903225806451613, say: back}
+  - in: {}
+    out: {vp: 0.5, p: 30, xp: -0.5, xb: 3.4, xcm: 0.05714285714285714, xcm1: 0.05714285714285714}
+  - in: {mb: 30}
+    out: {vp: 1.5, p: 90, xp: -1.5, xcm: 0.13333333333333333, xcm1: 0.13333333333333333}
+  # the text: a person of 60 kg who throws a ball of 10 kg moves at one sixth of the speed of the ball
+  - in: {v: 5}
+    out: {vp: 0.8333333333333334}
