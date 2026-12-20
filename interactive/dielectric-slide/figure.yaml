@@ -41,8 +41,8 @@ say:
     en: "The bound charge cancels {sb} of the 5.0 µC/m² of free charge, so the field in the slab is {E} kV/m, against 565 kV/m in the air. The capacitance grows by the factor {gain}."
     vi: "Điện tích liên kết triệt tiêu {sb} trong 5,0 µC/m² điện tích tự do, nên điện trường trong tấm là {E} kV/m, so với 565 kV/m trong không khí. Điện dung tăng lên {gain} lần."
   vacuum:
-    en: "With κ equal to 1 the slab has no bound charge. The field is 565 kV/m in the whole gap, and the capacitance does not change."
-    vi: "Với κ bằng 1, tấm không có điện tích liên kết. Điện trường là 565 kV/m trong cả khe, và điện dung không đổi."
+    en: "With a dielectric constant of 1, the slab has no bound charge. The field is 565 kV/m in the whole gap, and the capacitance does not change."
+    vi: "Với hằng số điện môi bằng 1, tấm không có điện tích liên kết. Điện trường là 565 kV/m trong cả khe, và điện dung không đổi."
 # The text, ex:cap-glass: a gap of 3.0 mm, +-5.0 µC/m^2 and a glass slab with kappa = 6.0, 2.0 mm thick give
 # E0 = 5.65e5 V/m in the air, E = 9.41e4 V/m in the glass, sigma_b = 4.17 µC/m^2 (five sixths), V = 753 V and the
 # factor 2.25. The still picture, kappa = 3 in two thirds of the gap: E = E0/3 and sigma_b = 2 sigma/3. Exercise 4 of

@@ -31,14 +31,14 @@ readout:
     digits: 2
 say:
   short:
-    en: "The coil is short, close to one loop. The field at the centre is only {B0} of μ0 n I, and at the ends it is {Bend} of μ0 n I."
-    vi: "Cuộn dây ngắn, gần như một vòng dây. Từ trường ở tâm chỉ bằng {B0} lần μ0 n I, và ở hai đầu bằng {Bend} lần μ0 n I."
+    en: "The coil is short, close to one loop. The field at the centre is only {B0} of the field inside a long solenoid with the same turns per metre. At the ends it is {Bend} of that field."
+    vi: "Cuộn dây ngắn, gần như một vòng dây. Từ trường ở tâm chỉ bằng {B0} lần từ trường trong một ống dây dài có cùng số vòng trên mét. Ở hai đầu, nó bằng {Bend} lần từ trường đó."
   mid:
-    en: "The solenoid is a few times longer than its radius. The field at the centre is {B0} of μ0 n I, and at the ends it is {Bend} of μ0 n I."
-    vi: "Ống dây dài gấp vài lần bán kính. Từ trường ở tâm bằng {B0} lần μ0 n I, và ở hai đầu bằng {Bend} lần μ0 n I."
+    en: "The solenoid is a few times longer than its radius. The field at the centre is {B0} of the field inside a long solenoid with the same turns per metre. At the ends it is {Bend} of that field."
+    vi: "Ống dây dài gấp vài lần bán kính. Từ trường ở tâm bằng {B0} lần từ trường trong một ống dây dài có cùng số vòng trên mét. Ở hai đầu, nó bằng {Bend} lần từ trường đó."
   long:
-    en: "The solenoid is long. Inside, the field is close to μ0 n I, and at the ends it falls to {Bend} of μ0 n I, close to one half."
-    vi: "Ống dây dài. Bên trong, từ trường gần bằng μ0 n I, và ở hai đầu giảm còn {Bend} lần μ0 n I, gần một nửa."
+    en: "The solenoid is long. Inside, the field is close to the field of an endless solenoid. At the ends it falls to {Bend} of that field, close to one half."
+    vi: "Ống dây dài. Bên trong, từ trường gần bằng từ trường của một ống dây dài vô hạn. Ở hai đầu, nó giảm còn {Bend} lần từ trường đó, gần một nửa."
 # The still program: B = (cos beta_1 + cos beta_2)/2 in units of mu0 n I (solenoid_axis); at the centre
 # L/sqrt(L^2 + 4R^2), at an end L/(2 sqrt(L^2 + R^2)). The text: a low peak of 0.45 for L = R, a top near 0.89 for
 # L = 4R, more than 0.994 at the centre for L = 20R, and close to one half at the ends. mu0 n I = 2.5 mT for

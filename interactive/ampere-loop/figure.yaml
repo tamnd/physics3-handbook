@@ -32,11 +32,11 @@ readout:
     digits: 2
 say:
   inside:
-    en: "The curve goes round wires with the net current {enc} A. The circulation of B round the curve is μ0 times this current. The wires outside the curve change B on the curve, but they add nothing to the circulation."
-    vi: "Đường cong bao quanh các dây có dòng điện tổng {enc} A. Lưu số của B quanh đường cong bằng μ0 nhân với dòng điện này. Các dây ở ngoài đường cong làm thay đổi B trên đường cong, nhưng không thêm gì vào lưu số."
+    en: "The curve goes round wires with the net current {enc} A. The circulation of the field round the curve is the magnetic constant times this current. The wires outside the curve change the field on the curve, but they add nothing to the circulation."
+    vi: "Đường cong bao quanh các dây có dòng điện tổng {enc} A. Lưu số của từ trường quanh đường cong bằng hằng số từ nhân với dòng điện này. Các dây ở ngoài đường cong làm thay đổi từ trường trên đường cong, nhưng không thêm gì vào lưu số."
   none:
-    en: "The curve goes round no wire, so the circulation of B round it is zero. The field on the curve is not zero, but its parts along the curve cancel."
-    vi: "Đường cong không bao quanh dây nào, nên lưu số của B quanh nó bằng không. Từ trường trên đường cong khác không, nhưng các phần dọc theo đường cong triệt tiêu nhau."
+    en: "The curve goes round no wire, so the circulation of the field round it is zero. The field on the curve is not zero, but its parts along the curve cancel."
+    vi: "Đường cong không bao quanh dây nào, nên lưu số của từ trường quanh nó bằng không. Từ trường trên đường cong khác không, nhưng các phần dọc theo đường cong triệt tiêu nhau."
 # The still program: the wires I1 = 2 A at (-0.75, 0.35), I2 = 3 A at (0.45, 0.55), I3 = -1 A at (0, -0.45) and
 # I4 = 5 A at (2.55, 0.15); the curve R = 1.35 + 0.18 cos 2phi + 0.08 sin 3phi, C = (1.05 R cos phi, 0.8 R sin phi),
 # 4000 steps; the circulation is mu0 x 4 A. The values are the exact floats of the model.
