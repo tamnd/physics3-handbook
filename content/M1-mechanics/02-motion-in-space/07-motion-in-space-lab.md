@@ -7,7 +7,7 @@ This chapter has two labs. In @lab:galileo-ramp, in @sec:galileo-folio, a marble
 ::: lab lab:salad-spinner (A phone in a salad spinner) {kind=home kit=phone}
 *Goal.* Measure the acceleration of a phone that turns on a circle, at several rates of turn. Test $a = \omega^2 r$, and find from the data the distance $r$ of the acceleration sensor from the axis.
 
-*Kit.* A salad spinner with a lid and a basket of radius about $\qty{11}{cm}$, turned by a handle, a cord or a pump. A phone in a soft case, with phyphox [@staacks2018] and its experiment "Centrifugal acceleration". A small towel or a soft cloth. A ruler. A second phone or a computer on the same wireless network, for the remote access of phyphox.
+*Kit.* A salad spinner with a lid and a basket of radius about $\qty{11}{cm}$, turned by a handle, a cord or a pump. A phone in a soft case, with phyphox [@staacks2018] and its experiment "Centripetal acceleration". A small towel or a soft cloth. A ruler. A second phone or a computer on the same wireless network, for the remote access of phyphox.
 
 *Set-up.* @fig:salad-spinner-setup shows the set-up.
 
@@ -22,7 +22,7 @@ The set-up, not to scale. (a) From above: the phone stands on its edge against t
 
 *Method.*
 
-1. In phyphox, start the experiment "Centrifugal acceleration", and turn on the remote access. Start and stop the record from the second phone, so that you do not open the lid. Start the record while the basket is at rest.
+1. In phyphox, start the experiment "Centripetal acceleration", and turn on the remote access. Start and stop the record from the second phone, so that you do not open the lid. Start the record while the basket is at rest.
 2. Turn the handle slowly until the basket makes about 3 turns per second, no more. Then let go, and let the basket slow down by itself.
 3. Stop the record when the basket stops. phyphox gives the size of the acceleration $a$ (without $g$) and the rate of turn $\omega$ of the gyroscope, each one the mean over $\qty{0.5}{s}$.
 4. Repeat the run twice, and compare the three runs.

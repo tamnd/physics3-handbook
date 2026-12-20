@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="183.36pt" height="95.13pt" viewBox="0 0 183.36 95.13">
 <!-- figure m1-02-helix-ramp from figs/M1/m1-02-helix-ramp.py, function helix; fig:helix-ramp -->
-<metadata id="m3-figure">{"name": "m1-02-helix-ramp", "source": "figs/M1/m1-02-helix-ramp.py", "function": "helix", "labels": ["fig:helix-ramp"], "sha256": "bed06e356ec49534206f91e5efc555b1a23320906b8bd51f1bef79b535139935", "alt": "A helix winds up around a vertical axis for two turns. At one point on it the velocity arrow is along the helix, and the acceleration arrow is horizontal and points to the axis."}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-helix-ramp", "source": "figs/M1/m1-02-helix-ramp.py", "function": "helix", "labels": ["fig:helix-ramp"], "sha256": "c6c5f4ecb258ac3e3fc937b24ebc5661b3ff59f6bfb59a13ae17b8c5e6825287", "alt": "A helix winds up around a vertical axis for two turns. At one point on it the velocity arrow is along the helix, and the acceleration arrow is horizontal and points to the axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -1100,9 +1100,9 @@
 <use xlink:href="#glyph-0-0" x="137.837" y="7.334"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-0-1" x="120.355" y="32.408"/>
+<use xlink:href="#glyph-0-1" x="143.051" y="28.363"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="127.02" y="31.144"/>
+<use xlink:href="#glyph-1-0" x="104.043" y="48.855"/>
 </g>
 </svg>

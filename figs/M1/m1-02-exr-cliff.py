@@ -26,7 +26,8 @@ def cliff(c):
     c.polygon([(-8, 0), (0, 0), (0, H), (-8, H)], color="ink", width=0.7, fill="black!12")
     c.curve(path, color="accent", dash="dashed")
     c.vector((0, H), (6 * 0.866, 6 * 0.5), color="ink", label=r"12\ \mathrm{m/s}", pos="above")
-    c.angle((0, H), (5, H), (0.866, H + 0.5), r"30^\circ", r=18)
+    c.angle((0, H), (5, H), (0.866, H + 0.5), None, r=18)
     c.helper((0, H), (6, H))
+    c.label((6, H), r"30^\circ", pos="right")   # the path runs inside the angle: label it at the helper end
     c.arrow((-9.5, 0), (-9.5, H), color="ink", width=0.5, both=True)
     c.label((-9.5, H / 2), r"25\ \mathrm{m}", pos="left")

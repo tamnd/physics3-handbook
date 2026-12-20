@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="182.91pt" height="153.74pt" viewBox="0 0 182.91 153.74">
 <!-- figure m1-02-polar-unit-vectors from figs/M1/m1-02-polar-unit-vectors.py, function polar_unit; fig:polar-unit-vectors -->
-<metadata id="m3-figure">{"name": "m1-02-polar-unit-vectors", "source": "figs/M1/m1-02-polar-unit-vectors.py", "function": "polar_unit", "labels": ["fig:polar-unit-vectors"], "sha256": "daa112f0a50fd73ac89d66bc6000011cc0913a5a82d64c6665f8f4c4df935947", "alt": "Axes x and y meet at the origin O, where two short arrows show the unit vectors x-hat and y-hat. An arrow r runs from O to a point P up and to the right, at the angle theta from the x axis. At P a short arrow r-hat points straight away from O, and a second short arrow theta-hat points at right angles to it, along a dotted circle about O."}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-polar-unit-vectors", "source": "figs/M1/m1-02-polar-unit-vectors.py", "function": "polar_unit", "labels": ["fig:polar-unit-vectors"], "sha256": "32f6282121a1e31cdabcb8368dffcb39adb99e2991b5e2430eea66f35e28a6c3", "alt": "Axes x and y meet at the origin O, where two short arrows show the unit vectors x-hat and y-hat. An arrow r runs from O to a point P up and to the right, at the angle theta from the x axis. At P a short arrow r-hat points straight away from O, and a second short arrow theta-hat points at right angles to it, along a dotted circle about O."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -102,6 +102,6 @@
 <use xlink:href="#glyph-0-0" x="81.383" y="41.854"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="108.716" y="86.09"/>
+<use xlink:href="#glyph-0-5" x="109.678" y="79.142"/>
 </g>
 </svg>

@@ -45,5 +45,5 @@ def components(c):
     c.label(fx, "4.96", pos="below right", size="footnotesize", color="muted")
     c.label(fy, "0.60", pos="left", size="footnotesize", color="muted")
     c.arrow((0, 0), V, color="accent", width=1.2)
-    c.label((V[0] * 0.45, V[1] * 0.45), r"\Delta\mathbf{r}", pos="above left", color="accent")
+    c.label((V[0] * 0.45, V[1] * 0.45), r"\Delta\mathbf{r}", pos="above left", color="accent", halo=True)
     c.angle((0, 0), (1, 0), ex, r"\varphi", r=22)

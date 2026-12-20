@@ -24,7 +24,7 @@ ALT = ("A ball on the ground at the left, a wall 4.0 m high 20 m to the right, a
 
 @figure("m1-02-exr-wall", size=(HALF + 0.5, 1.7), alt=ALT)
 def wall(c):
-    ground(c, -1.5, 30, step=1.0)
+    ground(c, -1.5, 34, step=1.0)
     c.polygon([(D, 0), (D + 0.6, 0), (D + 0.6, WALL), (D, WALL)], color="ink", width=0.7, fill="black!15")
     th = math.radians(50)
     vx, vy = V0 * math.cos(th), V0 * math.sin(th)

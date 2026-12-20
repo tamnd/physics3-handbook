@@ -1,7 +1,7 @@
 ---
 title: Thí nghiệm
 source: content/M1-mechanics/02-motion-in-space/07-motion-in-space-lab.md
-source_hash: "b5668d3e"
+source_hash: "85c77fb7"
 translator: agent:m1ch02
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ Chương này có hai thí nghiệm. Trong @lab:galileo-ramp, ở @sec:galileo-f
 ::: lab lab:salad-spinner (Một chiếc điện thoại trong rổ quay rau) {kind=home kit=phone}
 *Mục tiêu.* Đo gia tốc của một chiếc điện thoại quay trên một đường tròn, ở nhiều tốc độ quay. Kiểm tra $a = \omega^2 r$, và tìm từ số liệu khoảng cách $r$ từ cảm biến gia tốc đến trục.
 
-*Dụng cụ.* Một rổ quay rau có nắp và một rổ bên trong bán kính khoảng $\qty{11}{cm}$, quay bằng tay cầm, dây kéo hoặc nút bấm. Một chiếc điện thoại trong vỏ mềm, có phyphox [@staacks2018] với thí nghiệm "Centrifugal acceleration" của nó. Một chiếc khăn nhỏ hoặc một miếng vải mềm. Một cây thước. Một chiếc điện thoại thứ hai hoặc một máy tính trong cùng mạng không dây, để truy cập phyphox từ xa.
+*Dụng cụ.* Một rổ quay rau có nắp và một rổ bên trong bán kính khoảng $\qty{11}{cm}$, quay bằng tay cầm, dây kéo hoặc nút bấm. Một chiếc điện thoại trong vỏ mềm, có phyphox [@staacks2018] với thí nghiệm "Centripetal acceleration" của nó. Một chiếc khăn nhỏ hoặc một miếng vải mềm. Một cây thước. Một chiếc điện thoại thứ hai hoặc một máy tính trong cùng mạng không dây, để truy cập phyphox từ xa.
 
 *Bố trí.* @fig:salad-spinner-setup cho thấy cách bố trí.
 
@@ -26,7 +26,7 @@ Bố trí thí nghiệm, không theo tỉ lệ. (a) Nhìn từ trên: điện th
 
 *Cách làm.*
 
-1. Trong phyphox, mở thí nghiệm "Centrifugal acceleration", và bật truy cập từ xa. Bắt đầu và dừng việc ghi từ chiếc điện thoại thứ hai, để bạn không phải mở nắp. Bắt đầu ghi khi rổ đang đứng yên.
+1. Trong phyphox, mở thí nghiệm "Centripetal acceleration", và bật truy cập từ xa. Bắt đầu và dừng việc ghi từ chiếc điện thoại thứ hai, để bạn không phải mở nắp. Bắt đầu ghi khi rổ đang đứng yên.
 2. Quay tay cầm chậm cho đến khi rổ quay khoảng 3 vòng mỗi giây, không hơn. Sau đó buông tay, và để rổ tự chậm dần.
 3. Dừng ghi khi rổ dừng. phyphox cho độ lớn của gia tốc $a$ (không có $g$) và tốc độ quay $\omega$ của con quay hồi chuyển, mỗi giá trị là trung bình trên $\qty{0.5}{s}$.
 4. Lặp lại hai lần nữa, và so sánh ba lần chạy.

@@ -62,6 +62,7 @@ def frames(a, b):
     for t in TS:
         y = H - 0.5 * G * t * t
         ball(b, (x + V0 * t, y + R if y < R else y), R, color="accent", k=0.5)
-    b.vector((0.6, 1.85), (0.9, 0), color="ink", label=r"\mathbf{v}_0 = 3.0\ \mathrm{m/s}", pos="right")
+    b.vector((0.6, 1.98), (0.9, 0), color="ink")
+    b.label((1.5, 1.98), r"\mathbf{v}_0 = 3.0\ \mathrm{m/s}", pos="right", halo=True)  # crosses the grey coach
     ph.coord_axes(b, (3.25 + 0.1, 0.25), length=0.45, labels=("x", "y"))
     b.caption = "frame of the ground, S"

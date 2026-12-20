@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/M1-mechanics/02-motion-in-space/exercises.md
-source_hash: "d3a81ca4"
+source_hash: "1799ad4d"
 translator: agent:m1ch02
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ Lồng của một máy giặt có bán kính $\qty{0.25}{m}$ và quay 1400 vòn
 :::
 
 ::: exercise exr:plane-crosswind {level=1 kind=computation}
-Một máy bay nhỏ bay với $\qty{70}{m/s}$ so với không khí. Gió thổi về phía đông với $\qty{15}{m/s}$. Phi công muốn bay thẳng về phía bắc đến một thị trấn cách $\qty{300}{km}$. Máy bay phải hướng mũi theo phương nào? Tìm tốc độ của nó so với mặt đất và thời gian bay.
+Một máy bay nhỏ bay với $\qty{70}{m/s}$ so với không khí. Gió thổi về phía đông nam với $\qty{15}{m/s}$. Phi công muốn bay thẳng về phía bắc đến một thị trấn cách $\qty{300}{km}$. Máy bay phải hướng mũi theo phương nào? Tìm tốc độ của nó so với mặt đất và thời gian bay.
 :::
 
 ::: exercise exr:clear-the-wall {level=2 kind=computation}
@@ -100,7 +100,7 @@ Trong vòng quay cuối cùng trước khi buông, quả tạ xích chuyển đ�
 :::
 
 ::: exercise exr:roundabout {level=2 kind=computation}
-Một ô tô đi quanh một vòng xuyến ngược chiều kim đồng hồ với $\qty{12}{m/s}$. Gia tốc của nó có độ lớn $\qty{4.0}{m/s^2}$ và hợp với đường thẳng từ ô tô đến tâm một góc 40°, lệch về phía sau ô tô, như trong @fig:exr-roundabout. Tìm bán kính của vòng xuyến và tốc độ $\mathrm{d}v/\mathrm{d}t$ mà tốc độ thay đổi. Ô tô đang nhanh dần hay chậm dần?
+Một ô tô đi quanh một vòng xuyến ngược chiều kim đồng hồ với $\qty{12}{m/s}$. Gia tốc của nó có độ lớn $\qty{4.0}{m/s^2}$ và hợp với đường thẳng từ ô tô đến tâm một góc 40°, lệch về phía sau ô tô, như trong @fig:exr-roundabout. Tìm bán kính của vòng xuyến và độ biến thiên $\mathrm{d}v/\mathrm{d}t$ của tốc độ theo thời gian. Ô tô đang nhanh dần hay chậm dần?
 :::
 
 ::: figure fig:exr-roundabout {fig=m1-02-exr-roundabout width=0.5}
@@ -128,7 +128,7 @@ Bạn ngồi trên một đoàn tàu chạy trên đường ray bằng phẳng v
 
 1. Tìm tốc độ rơi của các giọt mưa.
 2. Bạn đọc được $\beta$ trên ảnh với sai số $\pm 2^\circ$. Tìm khoảng tốc độ rơi mà điều này cho phép.
-3. Trong không khí lặng, các giọt đường kính 1,8, 2,0, 2,2 và $\qty{2.4}{mm}$ rơi với 6,09, 6,49, 6,90 và $\qty{7.27}{m/s}$ [@gunn1949]. Các giọt mưa lớn cỡ nào?
+3. Trong không khí lặng, các giọt đường kính 1,8; 2,0; 2,2 và $\qty{2.4}{mm}$ rơi với 6,09; 6,49; 6,90 và $\qty{7.27}{m/s}$ [@gunn1949]. Các giọt mưa lớn cỡ nào?
 :::
 
 ::: figure fig:exr-rain-streaks {fig=m1-02-exr-rain-streaks width=0.6}
@@ -152,7 +152,7 @@ Hệ số góc của $a$ theo $\omega^2$ trong @lab:salad-spinner cho khoảng c
 :::
 
 ::: exercise exr:best-angle-height {level=3 kind=derivation}
-Một vận động viên đẩy tạ thả quả tạ ở độ cao $h$ so với mặt đất phẳng với tốc độ $v_0$.
+Một vận động viên đẩy tạ cho quả tạ rời tay ở độ cao $h$ so với mặt đất phẳng với tốc độ $v_0$.
 
 1. Chứng tỏ rằng tầm xa lớn nhất khi $\tan\theta = v_0/\sqrt{v_0^2 + 2gh}$, và tầm xa lớn nhất là $(v_0/g)\sqrt{v_0^2 + 2gh}$.
 2. Với $v_0 = \qty{13}{m/s}$ và $h = \qty{2.0}{m}$, tìm góc tốt nhất và tầm xa lớn nhất. Ném theo góc 45° thì mất bao nhiêu tầm xa?

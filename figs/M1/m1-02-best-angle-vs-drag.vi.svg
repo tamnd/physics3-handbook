@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="217.76pt" height="149.8pt" viewBox="0 0 217.76 149.8">
 <!-- figure m1-02-best-angle-vs-drag from figs/M1/m1-02-best-angle-vs-drag.py, function best_angles; fig:best-angle-vs-drag -->
-<metadata id="m3-figure">{"name": "m1-02-best-angle-vs-drag", "source": "figs/M1/m1-02-best-angle-vs-drag.py", "function": "best_angles", "labels": ["fig:best-angle-vs-drag"], "sha256": "5a64cb4f585305445a9a8b15483d5bbd5be25cdde3ae323638d5888af37d9512", "alt": "Two curves start at 45 degrees when there is no drag and fall as the ratio of the launch speed to the terminal speed grows from 0 to 3. The curve for linear drag falls faster, to about 27 degrees; the curve for quadratic drag falls to about 33 degrees. A dotted straight line is tangent to the linear curve at the start. Two dots on the quadratic curve mark a golf ball near 43 degrees and a table tennis ball near 35 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-best-angle-vs-drag", "source": "figs/M1/m1-02-best-angle-vs-drag.py", "function": "best_angles", "labels": ["fig:best-angle-vs-drag"], "sha256": "13bbe7c65a922894aea6479a82bd87bbb8a9531e890fd73dbda372b938060c03", "alt": "Two curves start at 45 degrees when there is no drag and fall as the ratio of the launch speed to the terminal speed grows from 0 to 3. The curve for linear drag falls faster, to about 27 degrees; the curve for quadratic drag falls to about 33 degrees. A dotted straight line is tangent to the linear curve at the start. Two dots on the quadratic curve mark a golf ball near 43 degrees and a table tennis ball near 35 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -218,17 +218,17 @@
 <use xlink:href="#glyph-4-5" x="122.764" y="52.173"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-4-6" x="65.998" y="105.718"/>
-<use xlink:href="#glyph-4-7" x="68.828" y="105.718"/>
-<use xlink:href="#glyph-4-8" x="73.583" y="105.718"/>
-<use xlink:href="#glyph-4-9" x="78.194" y="105.718"/>
-<use xlink:href="#glyph-4-10" x="82.197" y="105.718"/>
+<use xlink:href="#glyph-4-6" x="106.027" y="123.411"/>
+<use xlink:href="#glyph-4-7" x="108.857" y="123.411"/>
+<use xlink:href="#glyph-4-8" x="113.612" y="123.411"/>
+<use xlink:href="#glyph-4-9" x="118.223" y="123.411"/>
+<use xlink:href="#glyph-4-10" x="122.226" y="123.411"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-4-6" x="89.289" y="105.718"/>
-<use xlink:href="#glyph-4-11" x="92.118" y="105.718"/>
-<use xlink:href="#glyph-4-10" x="94.545" y="105.718"/>
-<use xlink:href="#glyph-4-3" x="99.398" y="105.718"/>
+<use xlink:href="#glyph-4-6" x="129.318" y="123.411"/>
+<use xlink:href="#glyph-4-11" x="132.147" y="123.411"/>
+<use xlink:href="#glyph-4-10" x="134.574" y="123.411"/>
+<use xlink:href="#glyph-4-3" x="139.427" y="123.411"/>
 </g>
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-4-12" x="54.492" y="27.644"/>
@@ -237,14 +237,14 @@
 <use xlink:href="#glyph-4-15" x="65.846" y="27.644"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-4-0" x="135.491" y="90.647"/>
-<use xlink:href="#glyph-4-16" x="139.906" y="90.647"/>
-<use xlink:href="#glyph-4-10" x="144.419" y="90.647"/>
-<use xlink:href="#glyph-4-12" x="149.272" y="90.647"/>
+<use xlink:href="#glyph-4-0" x="121.988" y="95.318"/>
+<use xlink:href="#glyph-4-16" x="126.402" y="95.318"/>
+<use xlink:href="#glyph-4-10" x="130.915" y="95.318"/>
+<use xlink:href="#glyph-4-12" x="135.768" y="95.318"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-4-0" x="155.988" y="90.647"/>
-<use xlink:href="#glyph-4-17" x="160.402" y="90.647"/>
-<use xlink:href="#glyph-4-10" x="164.494" y="90.647"/>
+<use xlink:href="#glyph-4-0" x="142.484" y="95.318"/>
+<use xlink:href="#glyph-4-17" x="146.899" y="95.318"/>
+<use xlink:href="#glyph-4-10" x="150.991" y="95.318"/>
 </g>
 </svg>

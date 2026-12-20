@@ -38,4 +38,4 @@ def boat(c):
     c.angle(p, (0, 1), vp, label=r"\phi", r=24)
     c.polygon([(-0.12, -0.05), (0.12, -0.05), (0.12, 0.25), (0, 0.42), (-0.12, 0.25)], color="ink", width=0.6,
               fill="white")
-    c.label((0.1, W), r"\text{far bank}", pos="above right")
+    c.label((0.1, W), r"\text{far bank}", pos="below right")

@@ -1,7 +1,7 @@
 ---
 title: Những sai lầm thường gặp
 source: content/M1-mechanics/02-motion-in-space/08-motion-in-space-misconceptions.md
-source_hash: "69e3f895"
+source_hash: "a54b972a"
 translator: agent:m1ch02
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Một ống cong trên mặt bàn, nhìn từ trên. Quả bóng rời đầu �
 
 *Vì sao nó có vẻ đúng.* Một quả bóng ném thẳng lên thì đúng là dừng lại ở điểm cao nhất. Một cú ném xiên có vẻ cũng như vậy.
 
-*Vật lý.* Ở điểm cao nhất, chỉ phần thẳng đứng của vận tốc bằng không. Phần nằm ngang $v_0\cos\theta$ giữ nguyên suốt chuyến bay, như @sec:independent-components cho thấy, nên quả bóng chuyển động sang ngang ở điểm cao nhất. Ngay cả với một quả bóng ném thẳng lên, gia tốc ở điểm cao nhất vẫn bằng $\mathbf{g}$: vận tốc bằng không trong một khoảnh khắc, nhưng nó thay đổi, từ hướng lên sang hướng xuống. Nếu gia tốc ở đó bằng không, quả bóng sẽ ở yên tại điểm cao nhất.
+*Vật lý.* Ở điểm cao nhất, chỉ phần thẳng đứng của vận tốc bằng không. Khi không khí không đáng kể, phần nằm ngang $v_0\cos\theta$ giữ nguyên suốt chuyến bay, như @sec:independent-components cho thấy, nên quả bóng chuyển động sang ngang ở điểm cao nhất. Ngay cả với một quả bóng ném thẳng lên, gia tốc ở điểm cao nhất vẫn bằng $\mathbf{g}$: vận tốc bằng không trong một khoảnh khắc, nhưng nó thay đổi, từ hướng lên sang hướng xuống. Nếu gia tốc ở đó bằng không, quả bóng sẽ ở yên tại điểm cao nhất.
 :::
 
 ::: misconception mis:no-acceleration-circle (Chuyển động tròn đều không có gia tốc)

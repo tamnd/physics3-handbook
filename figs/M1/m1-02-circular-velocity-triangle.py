@@ -29,7 +29,7 @@ ALT = ("Left: a circle with its centre, two radii 35 degrees apart, and at their
        "delta v, joins the tip of v1 to the tip of v2 and points down, toward where the centre of the circle was.")
 
 
-@figure("m1-02-circular-velocity-triangle", size=(FULL, 2.4), alt=ALT)
+@figure("m1-02-circular-velocity-triangle", size=(FULL - 0.5, 2.4), alt=ALT)
 def velocity_triangle(c):
     o = np.array([0.0, 0.0])
     c.arc(o, R, 40, 140, color="muted", width=0.6)
@@ -37,7 +37,7 @@ def velocity_triangle(c):
     p1, p2 = R * unit(T1), R * unit(T2)
     c.segment(o, p1, color="muted", width=0.5)
     c.segment(o, p2, color="muted", width=0.5)
-    c.angle(o, p1, p2, label=r"\Delta\theta", r=14)
+    c.angle(o, p1, p2, label=r"\Delta\theta", r=30)
     c.arrow(p1, p1 + V1, color="accent", width=1.1, label=r"\mathbf{v}_1", pos="above")
     c.arrow(p2, p2 + V2, color="accent", width=1.1, label=r"\mathbf{v}_2", pos="left")
     c.point(p1, None)
@@ -46,4 +46,4 @@ def velocity_triangle(c):
     c.arrow(q, q + V1, color="accent", width=1.1, label=r"\mathbf{v}_1", pos="above")
     c.arrow(q, q + V2, color="accent", width=1.1, label=r"\mathbf{v}_2", pos="below right")
     c.angle(q, q + V1, q + V2, label=r"\Delta\theta", r=16)
-    c.arrow(q + V1, q + V2, color="ink", width=1.1, label=r"\Delta\mathbf{v}", pos="left")
+    c.arrow(q + V1, q + V2, color="ink", width=1.1, label=r"\Delta\mathbf{v}", pos="left", at=0.5)

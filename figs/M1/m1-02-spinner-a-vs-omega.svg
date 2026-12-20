@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.44pt" height="169.05pt" viewBox="0 0 377.44 169.05">
 <!-- figure m1-02-spinner-a-vs-omega from figs/M1/m1-02-spinner-a-vs-omega.py, function plot; fig:spinner-a-vs-omega -->
-<metadata id="m3-figure">{"name": "m1-02-spinner-a-vs-omega", "source": "figs/M1/m1-02-spinner-a-vs-omega.py", "function": "plot", "labels": ["fig:spinner-a-vs-omega"], "sha256": "0f3e580ae3221d2bbd29e8a2b00702f2b4fff5e827d58df43836fafa03c9aa67", "alt": "Two panels. Left: ten points of the acceleration a, from about 4 to 25 metres per second squared, against omega squared, from about 40 to 310, each with an error bar. A straight line of slope 0.0848 metres passes through them and near the origin. Right: the residuals about the line scatter about zero, within about 1.3 metres per second squared, with no curve."}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-spinner-a-vs-omega", "source": "figs/M1/m1-02-spinner-a-vs-omega.py", "function": "plot", "labels": ["fig:spinner-a-vs-omega"], "sha256": "0d569668a53e60b38fd4fcb1ed33f8a80984b104c8f01d78c8dad79d1f9f0d75", "alt": "Two panels. Left: ten points of the acceleration a, from about 4 to 25 metres per second squared, against omega squared, from about 40 to 310, each with an error bar. A straight line of slope 0.0848 metres passes through them and near the origin. Right: the residuals about the line scatter about zero, within about 1.3 metres per second squared, with no curve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -267,25 +267,25 @@
 <use xlink:href="#glyph-1-3" x="49.683" y="10.474"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-1-4" x="45.686" y="69.791"/>
+<use xlink:href="#glyph-1-4" x="100.591" y="77.829"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-1-5" x="52.204" y="69.791"/>
+<use xlink:href="#glyph-1-5" x="107.109" y="77.829"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-1-6" x="60.46" y="69.791"/>
+<use xlink:href="#glyph-1-6" x="115.365" y="77.829"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-1-0" x="65.337" y="69.791"/>
+<use xlink:href="#glyph-1-0" x="120.243" y="77.829"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-2-0" x="70.939" y="66.447"/>
+<use xlink:href="#glyph-2-0" x="125.845" y="74.485"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-1-7" x="76.18" y="69.791"/>
+<use xlink:href="#glyph-1-7" x="131.086" y="77.829"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-1-8" x="83.937" y="69.791"/>
+<use xlink:href="#glyph-1-8" x="138.843" y="77.829"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-5" x="63.07" y="160.702"/>

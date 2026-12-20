@@ -21,7 +21,7 @@ ALT = ("Three parabolic paths start from the origin at 20 m/s. The path at 45 de
        "high.")
 
 
-@figure("m1-02-projectile-parabola", size=(FULL, 2.2), alt=ALT)
+@figure("m1-02-projectile-parabola", size=(FULL - 0.2, 2.1), alt=ALT)
 def parabola(c):
     c.axes(0, 44, 0, 16, xlabel=r"x\ \mathrm{(m)}", ylabel=r"y\ \mathrm{(m)}", xticks=range(0, 45, 10),
            yticks=(0, 5, 10, 15), over=1.5)

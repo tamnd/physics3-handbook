@@ -40,8 +40,8 @@ def setup(a, b):
     a.arrow(o, s, color="accent", width=1.0, label="r", at=0.55, pos="right")
     a.arc(o, 0.55, 200, 320, color="ink", width=0.6, arrow="->")
     a.label((0, -0.55), r"\omega", pos="below")
-    a.label((-CH, D + 0.1), r"\text{phone}", pos="above left")
-    a.label((0, D - T - 0.25), r"\text{cloth}", pos="below", color="muted")
+    a.label((-0.1, D), r"\text{phone}", pos="above")
+    a.label((-0.8, D - T - 0.25), r"\text{cloth}", pos="below", color="muted")
     a.caption = "from above"
     # (b) from the side
     ph.ground(b, -2.6, 2.6, 0.0)
@@ -53,7 +53,7 @@ def setup(a, b):
     b.segment((0.7, 2.8), (0.7, 3.2), color="ink", width=1.0)
     b.segment((0.0, 0.15), (0.0, 2.0), color="muted", width=0.4, dash="dash dot")
     b.polygon([(-1.4, 0.15), (1.4, 0.15), (1.4, 0.95), (-1.4, 0.95)], color="ink", width=0.8, fill="white")
-    b.label((1.4, 0.55), r"\text{phone}", pos="right")
+    b.label((0.0, 0.55), r"\text{phone}", pos="center")
     b.label((2.45, 2.1), r"\text{lid}", pos="right")
     b.label((0.7, 3.2), r"\text{handle}", pos="right")
     b.label((-1.9, 1.2), r"\text{basket}", pos="right", color="muted")
