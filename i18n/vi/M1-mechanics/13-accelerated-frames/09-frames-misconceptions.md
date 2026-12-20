@@ -1,7 +1,7 @@
 ---
 title: Quan niệm sai
 source: content/M1-mechanics/13-accelerated-frames/09-frames-misconceptions.md
-source_hash: "826e0295"
+source_hash: "9358e1b6"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ Một hòn đá quay trên một sợi dây, nhìn từ trên xuống. (a) Trong
 
 *Vì sao có vẻ đúng.* Ở xa, trọng lực yếu hơn. Các bức ảnh cho thấy người và dụng cụ lơ lửng, như thể không có gì kéo chúng.
 
-*Vật lí.* Trạm bay ở độ cao khoảng 400 km so với mặt đất, và ở đó trọng lực bằng 88 phần trăm giá trị của nó ở mặt đất. Trạm và mọi thứ trong nó cùng rơi tự do quanh Trái Đất. Trong hệ quy chiếu của trạm, một hệ đang rơi, lực quán tính triệt tiêu trọng lực, như trong @sec:einstein-box. Vì thế không có gì ép các nhà du hành xuống sàn. Trọng lực vẫn có ở đó: không có nó, trạm sẽ bay đi theo một đường thẳng. Một người trong thang máy bị đứt cáp cũng lơ lửng như vậy, trong một thời gian ngắn, ở ngay bề mặt Trái Đất.
+*Vật lí.* Trạm bay ở độ cao khoảng 420 km so với mặt đất, và ở đó trọng lực bằng 88 phần trăm giá trị của nó ở mặt đất. Trạm và mọi thứ trong nó cùng rơi tự do quanh Trái Đất. Trong hệ quy chiếu của trạm, một hệ đang rơi, lực quán tính triệt tiêu trọng lực, như trong @sec:einstein-box. Vì thế không có gì ép các nhà du hành xuống sàn. Trọng lực vẫn có ở đó: không có nó, trạm sẽ bay đi theo một đường thẳng. Một người trong thang máy bị đứt cáp cũng lơ lửng như vậy, trong một thời gian ngắn, ở ngay bề mặt Trái Đất.
 :::
 
 ::: misconception mis:sink-coriolis (Lực Coriolis quyết định chiều xoáy của nước trong bồn rửa)
@@ -41,7 +41,7 @@ Một hòn đá quay trên một sợi dây, nhìn từ trên xuống. (a) Trong
 
 *Vì sao có vẻ đúng.* Các cơn bão đúng là xoáy như vậy, vì lí do đó. Hướng dẫn viên ở xích đạo cho khách du lịch xem nước xoáy theo một chiều ở phía bắc một vạch kẻ và theo chiều kia ở phía nam vạch đó.
 
-*Vật lí.* @sec:sink-myth tìm gia tốc Coriolis trong một bồn rửa: khoảng $\qty{1e-5}{m/s^2}$, nhỏ hơn hàng nghìn lần so với các gia tốc của những chuyển động còn lại sau khi đổ nước và của hình dạng lòng bồn. Một bồn rửa có thể chảy theo chiều nào cũng được. Hiệu ứng Coriolis chỉ hiện ra trong một bể tròn lớn được để yên một ngày trước khi tháo nước chậm. Các cơn bão rộng hàng nghìn kilômét và kéo dài nhiều ngày, nên ở đó lực Coriolis thắng. Màn trình diễn ở xích đạo dựa vào cách người hướng dẫn rót nước và xoay cái chậu.
+*Vật lí.* @sec:sink-myth tìm gia tốc Coriolis trong một bồn rửa: khoảng $\qty{1e-5}{m/s^2}$, nhỏ hơn hàng trăm hay hàng nghìn lần so với các gia tốc của những chuyển động còn lại sau khi đổ nước và của hình dạng lòng bồn. Một bồn rửa có thể chảy theo chiều nào cũng được. Hiệu ứng Coriolis chỉ hiện ra trong một bể tròn lớn được để yên một ngày trước khi tháo nước chậm. Các cơn bão rộng hàng nghìn kilômét và kéo dài nhiều ngày, nên ở đó lực Coriolis thắng. Màn trình diễn ở xích đạo dựa vào cách người hướng dẫn rót nước và xoay cái chậu.
 :::
 
 ::: misconception mis:one-bulge (Mặt Trăng chỉ tạo ra một chỗ phồng của nước)
@@ -57,5 +57,5 @@ Một hòn đá quay trên một sợi dây, nhìn từ trên xuống. (a) Trong
 
 *Vì sao có vẻ đúng.* Các lí thuyết của thế kỉ XX đúng là cho những câu trả lời khác, và chúng thắng trong mọi phép thử mà các câu trả lời khác nhau. Sách vở thường nói rằng Einstein đã "lật đổ" Newton.
 
-*Vật lí.* Cơ học Newton là giới hạn của thuyết tương đối khi tốc độ nhỏ so với $c$ và trường hấp dẫn yếu, và là giới hạn của cơ học lượng tử với những vật lớn hơn nhiều so với bước sóng của chúng. @sec:newton-domain cho độ lớn sai số của nó. Chúng là 5 phần $10^{15}$ cho động lượng của một ô tô, vài phần $10^{10}$ cho đồng hồ trên quỹ đạo, và 43 giây cung mỗi thế kỉ cho quỹ đạo của Sao Thủy. Trong miền của nó, nó đúng đến độ chính xác đã nêu, và các kĩ sư và nhà thiên văn dùng nó hằng ngày. Ngoài miền đó, gần $c$ và ở kích thước nguyên tử, nó sai, và các lí thuyết mới thay thế.
+*Vật lí.* Cơ học Newton là giới hạn của thuyết tương đối khi tốc độ nhỏ so với $c$ và trường hấp dẫn yếu, và là giới hạn của cơ học lượng tử với những vật lớn hơn nhiều so với bước sóng của chúng. @sec:newton-domain cho độ lớn sai số của nó. Chúng là 5 phần $10^{15}$ cho động lượng của một ô tô, vài phần $10^{10}$ cho đồng hồ trên quỹ đạo, và 43 giây cung mỗi thế kỉ cho quỹ đạo của Sao Thủy. Trong miền của nó, sai số của nó nhỏ như vậy, và các kĩ sư và nhà thiên văn dùng nó hằng ngày. Ngoài miền đó, gần $c$ và ở kích thước nguyên tử, nó sai, và các lí thuyết mới thay thế.
 :::

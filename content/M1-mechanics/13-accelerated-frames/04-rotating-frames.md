@@ -2,7 +2,7 @@
 title: Rotating frames
 ---
 
-The ground under your feet turns. The Earth makes one turn relative to the stars in a sidereal day of 86164 s, so it turns at $\Omega = 2\pi/86164\ \mathrm{s} = 7.292 \times 10^{-5}\ \mathrm{rad/s}$. A [merry-go-round]{.idx}, a turntable and the drum of a washing machine turn much faster. In each of them the instruments, the people and the weather maps turn with the frame. This section finds the equation of motion in a frame that turns. The frame of Section 13.1 accelerated in a line and its axes kept their directions. Now the axes turn, and the rule for a derivative changes.
+The ground under your feet turns. The Earth makes one turn relative to the stars in a sidereal day of 86164 s, so it turns at $\Omega = 2\pi/\qty{86164}{s} = \qty{7.292e-5}{rad/s}$. A [merry-go-round]{.idx}, a turntable and the drum of a washing machine turn much faster. In each of them the instruments, the people and the weather maps turn with the frame. This section finds the equation of motion in a frame that turns. The frame of Section 13.1 accelerated in a line and its axes kept their directions. Now the axes turn, and the rule for a derivative changes.
 
 ## The derivative in a turning frame {#sec:rotating-derivative}
 
@@ -69,10 +69,10 @@ In a rotating frame, a body of mass $m$ at the position $\mathbf{r}$ with the ve
 @fig:rotating-frame-terms shows the three forces on a body that moves on a turntable. Each has a simple meaning.
 
 ::: figure fig:rotating-frame-terms {fig=m1-13-rotating-frame-terms width=0.55}
-A disc turns anticlockwise seen from above, with $\boldsymbol{\Omega}$ out of the page, and its turn speeds up. A body at the position $\mathbf{r}'$ moves with the velocity $\mathbf{v}'$ on the disc. The centrifugal force points away from the axis. The Coriolis force is at right angles to $\mathbf{v}'$, to its right. The Euler force points along the circle, against the sense in which the turn speeds up.
+A disc turns anticlockwise seen from above, with $\boldsymbol{\Omega}$ out of the page, and its turn speeds up. A body at the position $\mathbf{r}$ moves with the velocity $\mathbf{v}'$ on the disc. The centrifugal force points away from the axis. The Coriolis force is at right angles to $\mathbf{v}'$, to its right. The Euler force points along the circle, against the sense in which the turn speeds up.
 :::
 
-The centrifugal force acts on every body in the frame, moving or not. Let $\rho$ be the distance from the axis and $\hat{\boldsymbol{\rho}}$ the unit vector away from it. Then $-\boldsymbol{\Omega} \times (\boldsymbol{\Omega} \times \mathbf{r}) = \Omega^2\rho\,\hat{\boldsymbol{\rho}}$, so the centrifugal force has the size $m\Omega^2\rho$ and points straight away from the axis. It is the force that a body at rest in $S'$ needs to balance the centripetal acceleration $\Omega^2\rho$ of Chapter 2, seen from $S'$. Section 13.5 uses it on the Earth.
+The centrifugal force acts on every body in the frame, moving or not. Let $\rho$ be the distance from the axis and $\hat{\boldsymbol{\rho}}$ the unit vector away from it. Then $-\boldsymbol{\Omega} \times (\boldsymbol{\Omega} \times \mathbf{r}) = \Omega^2\rho\,\hat{\boldsymbol{\rho}}$, so the centrifugal force has the size $m\Omega^2\rho$ and points straight away from the axis. Seen from $S$, a body at rest in $S'$ moves on a circle with the centripetal acceleration $\Omega^2\rho$ of Chapter 2. Seen from $S'$, the body is at rest, and the centrifugal force balances the real force that gives this acceleration. Section 13.5 uses it on the Earth.
 
 The Coriolis force acts only on a body that moves in $S'$. It is at right angles to $\mathbf{v}'$, so it does no work in $S'$: it turns the velocity and never changes the speed. Its size is $2m\Omega v'\sin\beta$, where $\beta$ is the angle between $\mathbf{v}'$ and the axis. On a disc that turns anticlockwise seen from above, it pushes each body that moves on the disc to the right of its motion. On a disc that turns clockwise, it pushes to the left. Section 13.6 follows it on the Earth.
 
@@ -121,7 +121,7 @@ The centrifugal force does not change the time of the flight. In the frame of th
 A second example, with @fig:fixed-point-rotating, shows how the two forces work together on a body that is at rest in the frame of the ground.
 
 ::: figure fig:fixed-point-rotating {fig=m1-13-fixed-point-rotating width=0.6}
-A lamp post at 5.0 m from the axis of a merry-go-round that turns at 0.50 rad/s anticlockwise, seen in the frame of the merry-go-round. The post moves clockwise on a circle at $v' = 2.5\ \mathrm{m/s}$. The centrifugal force per unit mass, $\Omega^2 r = 1.25\ \mathrm{m/s^2}$, points away from the axis. The Coriolis force per unit mass, $2\Omega v' = 2.5\ \mathrm{m/s^2}$, points toward the axis. Their sum, dashed, is $v'^2/r = 1.25\ \mathrm{m/s^2}$ toward the axis: the centripetal acceleration of the circle.
+A lamp post at 5.0 m from the axis of a merry-go-round that turns at 0.50 rad/s anticlockwise, seen in the frame of the merry-go-round. The post moves clockwise on a circle at $v' = \qty{2.5}{m/s}$. The centrifugal force per unit mass, $\Omega^2 r = \qty{1.25}{m/s^2}$, points away from the axis. The Coriolis force per unit mass, $2\Omega v' = \qty{2.5}{m/s^2}$, points toward the axis. Their sum, dashed, is $v'^2/r = \qty{1.25}{m/s^2}$ toward the axis: the centripetal acceleration of the circle.
 :::
 
 ::: example ex:lamp-post (A lamp post seen from a merry-go-round)

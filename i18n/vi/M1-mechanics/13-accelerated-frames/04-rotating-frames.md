@@ -1,12 +1,12 @@
 ---
 title: Hệ quy chiếu quay
 source: content/M1-mechanics/13-accelerated-frames/04-rotating-frames.md
-source_hash: "c6691d5d"
+source_hash: "915c2c40"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
 
-Mặt đất dưới chân bạn quay. Trái Đất quay một vòng so với các ngôi sao trong một ngày sao dài 86164 s, nên nó quay với $\Omega = 2\pi/86164\ \mathrm{s} = 7{,}292 \times 10^{-5}\ \mathrm{rad/s}$. Một [vòng quay ngựa gỗ]{.idx}, một bàn xoay và lồng của một máy giặt quay nhanh hơn nhiều. Trong mỗi trường hợp, các dụng cụ đo, con người và các bản đồ thời tiết quay cùng hệ quy chiếu. Mục này tìm phương trình chuyển động trong một hệ quy chiếu quay. Hệ quy chiếu của Mục 13.1 có gia tốc theo một đường thẳng và các trục của nó giữ nguyên hướng. Bây giờ các trục quay, và quy tắc lấy đạo hàm thay đổi.
+Mặt đất dưới chân bạn quay. Trái Đất quay một vòng so với các ngôi sao trong một ngày sao dài 86164 s, nên nó quay với $\Omega = 2\pi/\qty{86164}{s} = \qty{7.292e-5}{rad/s}$. Một [vòng quay ngựa gỗ]{.idx}, một bàn xoay và lồng của một máy giặt quay nhanh hơn nhiều. Trong mỗi trường hợp, các dụng cụ đo, con người và các bản đồ thời tiết quay cùng hệ quy chiếu. Mục này tìm phương trình chuyển động trong một hệ quy chiếu quay. Hệ quy chiếu của Mục 13.1 có gia tốc theo một đường thẳng và các trục của nó giữ nguyên hướng. Bây giờ các trục quay, và quy tắc lấy đạo hàm thay đổi.
 
 ## Đạo hàm trong một hệ quy chiếu quay {#sec:rotating-derivative}
 
@@ -73,10 +73,10 @@ Trong một hệ quy chiếu quay, một vật khối lượng $m$ ở vị trí
 @fig:rotating-frame-terms vẽ ba lực tác dụng lên một vật chuyển động trên một bàn xoay. Mỗi lực có một ý nghĩa đơn giản.
 
 ::: figure fig:rotating-frame-terms {fig=m1-13-rotating-frame-terms width=0.55}
-Một đĩa quay ngược chiều kim đồng hồ khi nhìn từ trên xuống, với $\boldsymbol{\Omega}$ hướng ra khỏi trang giấy, và nó quay ngày càng nhanh. Một vật ở vị trí $\mathbf{r}'$ chuyển động với vận tốc $\mathbf{v}'$ trên đĩa. Lực quán tính li tâm hướng ra xa trục. Lực Coriolis vuông góc với $\mathbf{v}'$, về phía bên phải của nó. Lực Euler hướng dọc theo đường tròn, ngược với chiều mà sự quay đang nhanh lên.
+Một đĩa quay ngược chiều kim đồng hồ khi nhìn từ trên xuống, với $\boldsymbol{\Omega}$ hướng ra khỏi trang giấy, và nó quay ngày càng nhanh. Một vật ở vị trí $\mathbf{r}$ chuyển động với vận tốc $\mathbf{v}'$ trên đĩa. Lực quán tính li tâm hướng ra xa trục. Lực Coriolis vuông góc với $\mathbf{v}'$, về phía bên phải của nó. Lực Euler hướng dọc theo đường tròn, ngược với chiều mà sự quay đang nhanh lên.
 :::
 
-Lực quán tính li tâm tác dụng lên mọi vật trong hệ, dù chuyển động hay không. Gọi $\rho$ là khoảng cách từ trục và $\hat{\boldsymbol{\rho}}$ là vectơ đơn vị hướng ra xa trục. Khi đó $-\boldsymbol{\Omega} \times (\boldsymbol{\Omega} \times \mathbf{r}) = \Omega^2\rho\,\hat{\boldsymbol{\rho}}$, nên lực quán tính li tâm có độ lớn $m\Omega^2\rho$ và hướng thẳng ra xa trục. Nhìn từ $S'$, đó là lực mà một vật đứng yên trong $S'$ cần để cân bằng gia tốc hướng tâm $\Omega^2\rho$ của Chương 2. Mục 13.5 dùng nó trên Trái Đất.
+Lực quán tính li tâm tác dụng lên mọi vật trong hệ, dù chuyển động hay không. Gọi $\rho$ là khoảng cách từ trục và $\hat{\boldsymbol{\rho}}$ là vectơ đơn vị hướng ra xa trục. Khi đó $-\boldsymbol{\Omega} \times (\boldsymbol{\Omega} \times \mathbf{r}) = \Omega^2\rho\,\hat{\boldsymbol{\rho}}$, nên lực quán tính li tâm có độ lớn $m\Omega^2\rho$ và hướng thẳng ra xa trục. Nhìn từ $S$, một vật đứng yên trong $S'$ chuyển động trên một đường tròn với gia tốc hướng tâm $\Omega^2\rho$ của Chương 2. Nhìn từ $S'$, vật đứng yên, và lực quán tính li tâm cân bằng với lực thực gây ra gia tốc này. Mục 13.5 dùng nó trên Trái Đất.
 
 Lực Coriolis chỉ tác dụng lên một vật chuyển động trong $S'$. Nó vuông góc với $\mathbf{v}'$, nên nó không sinh công trong $S'$: nó làm đổi hướng vận tốc và không bao giờ thay đổi tốc độ. Độ lớn của nó là $2m\Omega v'\sin\beta$, trong đó $\beta$ là góc giữa $\mathbf{v}'$ và trục. Trên một đĩa quay ngược chiều kim đồng hồ khi nhìn từ trên xuống, nó đẩy mỗi vật chuyển động trên đĩa về phía bên phải hướng chuyển động. Trên một đĩa quay theo chiều kim đồng hồ, nó đẩy về phía bên trái. Mục 13.6 theo dõi nó trên Trái Đất.
 
@@ -125,7 +125,7 @@ Lực quán tính li tâm không làm thay đổi thời gian bay. Trong hệ qu
 Một ví dụ thứ hai, với @fig:fixed-point-rotating, cho thấy hai lực này cùng tác dụng như thế nào lên một vật đứng yên trong hệ quy chiếu gắn với mặt đất.
 
 ::: figure fig:fixed-point-rotating {fig=m1-13-fixed-point-rotating width=0.6}
-Một cột đèn ở cách trục của một vòng quay ngựa gỗ 5,0 m, vòng quay quay ngược chiều kim đồng hồ với 0,50 rad/s, nhìn trong hệ quy chiếu gắn với vòng quay. Cột đèn chuyển động theo chiều kim đồng hồ trên một đường tròn với $v' = 2{,}5\ \mathrm{m/s}$. Lực quán tính li tâm trên một đơn vị khối lượng, $\Omega^2 r = 1{,}25\ \mathrm{m/s^2}$, hướng ra xa trục. Lực Coriolis trên một đơn vị khối lượng, $2\Omega v' = 2{,}5\ \mathrm{m/s^2}$, hướng về trục. Tổng của chúng, nét đứt, bằng $v'^2/r = 1{,}25\ \mathrm{m/s^2}$ hướng về trục: gia tốc hướng tâm của đường tròn.
+Một cột đèn ở cách trục của một vòng quay ngựa gỗ 5,0 m, vòng quay quay ngược chiều kim đồng hồ với 0,50 rad/s, nhìn trong hệ quy chiếu gắn với vòng quay. Cột đèn chuyển động theo chiều kim đồng hồ trên một đường tròn với $v' = \qty{2.5}{m/s}$. Lực quán tính li tâm trên một đơn vị khối lượng, $\Omega^2 r = \qty{1.25}{m/s^2}$, hướng ra xa trục. Lực Coriolis trên một đơn vị khối lượng, $2\Omega v' = \qty{2.5}{m/s^2}$, hướng về trục. Tổng của chúng, nét đứt, bằng $v'^2/r = \qty{1.25}{m/s^2}$ hướng về trục: gia tốc hướng tâm của đường tròn.
 :::
 
 ::: example ex:lamp-post (Một cột đèn nhìn từ vòng quay ngựa gỗ)

@@ -26,7 +26,7 @@ def frames(a, b):
         c.segment((top[0] - 0.3, top[1]), (top[0] + 0.3, top[1]), color="muted", width=1.6)
         c.circle((0, 0), 0.12, color="accent", width=style.VECTOR, fill=tint("accent", 0.5))
         c.arrow((0, 0), tv, color="ink", label="\\mathbf{F}_T", pos="left", at=0.6)
-        c.arrow((0, 0), (0, -K * G), color="ink", label="m\\mathbf{g}", pos="right")
+        c.arrow((0, 0), (0, -K * G), color="ink", label="m\\mathbf{g}", pos="left")
     a.arrow((0, 0), (-K * BUS_A, 0), color="accent", width=1.2, label="m\\mathbf{a} = m\\mathbf{A}", pos="below left")
     a.text((0.0, -2.55), "the sum points back", pos="center", color="mutedtext")
     a.caption = "frame of the ground"

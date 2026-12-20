@@ -33,7 +33,7 @@ def quantum_v(logl):
 
 assert abs(quantum_v(-9) - math.log10(0.663)) < 0.01
 POINTS = [("car", 4.0, 30.0, "below"), ("GPS satellite", 5.0, GPS_V, "above"), ("Mercury", 4.88e6, 4.79e4, "below"),
-          ("TV tube", 0.3, 0.302 * C_LIGHT, "below"), ("electron in hydrogen", 1.06e-10, 2.19e6, "right")]
+          ("TV tube", 0.3, 0.302 * C_LIGHT, "left"), ("electron in hydrogen", 1.06e-10, 2.19e6, "right")]
 # The electron in hydrogen: its wavelength is about the size of the atom (sec:atoms), and it lies left of the line
 # for an electron; the electrons of the tube lie right of it.
 assert abs(H / (M_E * 2.19e6) - 3.3e-10) < 0.05e-10
@@ -64,7 +64,7 @@ def domain(c):
     c.text(f(xb + 0.2, Y0 + 0.9), "water", pos="right")
     c.path([f(X0, Y1), f(X1, Y1)], color="ink", width=style.CTRL)
     c.label(f(X1, Y1), "c", pos="right", gap=3)
-    c.text(f(3.0, (REL + Y1) / 2), "relativity", pos="center")
+    c.text(f(5.0, (REL + Y1) / 2), "relativity", pos="center")
     c.text(f(-10.6, -1.5), "quantum", pos="center")
     c.text(f(4.2, -1.5), "Newtonian mechanics", pos="center")
     for name, l, v, pos in POINTS:

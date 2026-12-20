@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/M1-mechanics/13-accelerated-frames/notes.md
-source_hash: "a8ff8d12"
+source_hash: "fb179be1"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
@@ -24,11 +24,11 @@ Sự quay của Trái Đất đã được bàn cãi từ rất lâu trước kh
 - Bảng thủy triều được lập bằng phép khớp của @fig:tide-gauge-record, với nhiều chu kì hơn. NOAA dự báo thủy triều ở Boston từ 37 chu kì, mỗi chu kì có một biên độ và một pha được khớp với nhiều năm số liệu của trạm đo [@noaa2026].
 - Các mô hình thời tiết và mô hình đại dương giải các phương trình chuyển động của không khí và nước trong hệ quy chiếu của Trái Đất, với lực Coriolis và lực quán tính li tâm. Lực quán tính li tâm được gộp vào $g$, như trong @eq:effective-gravity, và lực Coriolis làm gió rẽ dọc theo các đường đẳng áp.
 - Mỗi vệ tinh GPS có các đồng hồ được chỉnh trước khi phóng để chạy chậm đi 4,465 phần $10^{10}$, để trên quỹ đạo chúng giữ đúng giờ của mặt đất [@ashby2003]. Các máy thu cộng thêm một hiệu chỉnh nhỏ của thuyết tương đối cho elip của mỗi quỹ đạo.
-- Các kính thiên văn có gương bằng thủy ngân lỏng đang quay, như Large Zenith Telescope ở Canada, dùng mặt paraboloid của @eq:paraboloid. Chúng rẻ so với kích thước của chúng, nhưng chỉ có thể nhìn thẳng lên trên.
+- Các kính thiên văn có gương bằng thủy ngân lỏng đang quay, như International Liquid Mirror Telescope ở Ấn Độ, dùng mặt paraboloid của @eq:paraboloid. Chúng rẻ so với kích thước của chúng, nhưng chỉ có thể nhìn thẳng lên trên.
 
 ## Đi tiếp đến đâu
 
-Chương 13 khép lại tập này. Các lực quán tính cho phép bạn làm việc trong hệ quy chiếu tự nhiên cho một bài toán: chiếc xe buýt, thang máy, trạm vũ trụ đang rơi, Trái Đất đang quay. Tập M3 (Cơ học giải tích) viết các lực quán tính từ một hàm Lagrange trong các tọa độ chuyển động, và xét vật rắn trong hệ quy chiếu gắn với các trục của chính nó, nơi các phương trình Euler đúng. Tập M5 (Cơ học chất lưu) dùng lực Coriolis cho các dòng chảy của khí quyển và đại dương, nơi tỉ số của @eq:rossby-number nhỏ và gió thổi dọc theo các đường đẳng áp. Tập M9 (Cơ học thiên thể và Động lực học du hành vũ trụ) làm việc trong hệ quy chiếu quay cùng hai vật, tìm ra các điểm Lagrange ở đó. Nó cũng xét thủy triều làm chậm sự tự quay của Trái Đất và đẩy Mặt Trăng ra xa. Các giới hạn của @sec:limits mở ra ba tập. Tập R1 (Thuyết tương đối hẹp) cho động lượng $\gamma m\mathbf{v}$ và các đồng hồ chạy chậm của những vật chuyển động. Tập R2 (Thuyết tương đối rộng) bắt đầu từ nguyên lí tương đương: một hệ quy chiếu rơi tự do là hệ quy chiếu quán tính, hấp dẫn không phải là một lực, và gia tốc thủy triều của @eq:tidal-acceleration trở thành độ cong của không thời gian. Ở đó điểm cận nhật của Sao Thủy và các đồng hồ của GPS cho kết quả đúng. Tập Q1 (Cơ học lượng tử) bắt đầu ở nơi bước sóng $h/(mv)$ lớn bằng chuyển động, và giải thích vì sao nguyên tử bền.
+Chương 13 khép lại tập này. Các lực quán tính cho phép bạn làm việc trong hệ quy chiếu tự nhiên cho một bài toán: chiếc xe buýt, thang máy, trạm vũ trụ đang rơi, Trái Đất đang quay. Tập M3 (Cơ học giải tích) viết các lực quán tính từ một hàm Lagrange trong các tọa độ chuyển động, và xét vật rắn trong hệ quy chiếu gắn với các trục của chính nó, nơi các phương trình Euler đúng. Tập M5 (Cơ học chất lưu) dùng lực Coriolis cho các dòng chảy của khí quyển và đại dương, nơi tỉ số của @eq:rossby-number nhỏ và gió thổi dọc theo các đường đẳng áp. Tập M9 (Cơ học thiên thể và Động lực học du hành vũ trụ) làm việc trong hệ quy chiếu quay cùng hai vật, tìm ra các điểm Lagrange ở đó. Nó cũng xét thủy triều làm chậm sự tự quay của Trái Đất và đẩy Mặt Trăng ra xa. Các giới hạn của @sec:limits mở ra ba tập. Tập R1 (Thuyết tương đối hẹp) cho động lượng $\gamma m\mathbf{v}$ và các đồng hồ chạy chậm của những vật chuyển động. Tập R2 (Thuyết tương đối rộng) bắt đầu từ nguyên lí tương đương: một hệ quy chiếu rơi tự do là hệ quy chiếu quán tính, hấp dẫn không phải là một lực, và gia tốc thủy triều của @eq:tidal-acceleration trở thành độ cong của không thời gian. Ở đó điểm cận nhật của Sao Thủy và các đồng hồ của GPS cho kết quả đúng. Tập Q1 (Vật lí hiện đại) bắt đầu ở nơi bước sóng $h/(mv)$ lớn bằng chuyển động, và giải thích vì sao nguyên tử bền.
 
 ## Sách tham khảo khác
 
@@ -42,6 +42,6 @@ Chương 13 khép lại tập này. Các lực quán tính cho phép bạn làm 
 ## Thảo luận
 
 1. Một người bạn nói rằng lực quán tính li tâm không có thật, vì không vật nào tác dụng nó. Một người bạn khác nói rằng nó có thật, vì nó vắt nước ra khỏi quần áo trong máy giặt. Ai đúng, và trong hệ quy chiếu nào?
-2. Einstein gọi nguyên lí tương đương là ý nghĩ hạnh phúc nhất của mình. Việc tỉ số giữa khối lượng hấp dẫn và khối lượng quán tính như nhau với mọi vật, đến một phần $10^{15}$, cho bạn biết điều gì? Điều gì sẽ thay đổi nếu không phải như vậy?
+2. Einstein gọi nguyên lí tương đương là ý nghĩ hạnh phúc nhất của mình. Việc tỉ số giữa khối lượng hấp dẫn và khối lượng quán tính như nhau với mọi vật, đến vài phần $10^{15}$, cho bạn biết điều gì? Điều gì sẽ thay đổi nếu không phải như vậy?
 3. Thủy triều cân bằng cho đúng các chu kì của thủy triều nhưng sai độ cao năm lần ở Boston. Nó có phải là một mô hình tốt không? Bạn sẽ dùng nó vào việc gì, và không dùng vào việc gì?
 4. Một người bạn nói rằng thuyết tương đối đã chứng minh Newton sai, nên cơ học của tập này là phí thời gian. Dùng các con số của @sec:newton-domain để trả lời. Khi nào bạn sẽ đồng ý với người bạn đó?

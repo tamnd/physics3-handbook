@@ -1,4 +1,4 @@
-"""M1, Chapter 13, fig:rotating-frame-terms. The three extra terms on a body at r' that moves at v' in a frame that
+"""M1, Chapter 13, fig:rotating-frame-terms. The three extra terms on a body at r that moves at v' in a frame that
 turns anticlockwise (Omega out of the page) and speeds up (dOmega/dt also out of the page). The centrifugal force
 points away from the axis, the Coriolis force at right angles to v' (to the right of it here), the Euler force along
 the circle against the sense of the speeding up. The lengths are not to scale."""
@@ -30,10 +30,10 @@ def terms(c):
     c.circle((0, 0), 0.1, color="ink", width=style.CTRL, fill="white")
     c.point((0, 0), r=1.2)
     p = (R * math.cos(TH), R * math.sin(TH))
-    c.arrow((0, 0), p, color="muted", width=style.CTRL, label="\\mathbf{r}'", pos="left", at=0.55)
+    c.arrow((0, 0), p, color="muted", width=style.CTRL, label="\\mathbf{r}", pos="left", at=0.55)
     c.arrow(p, add(p, unit(TH + math.radians(135)), 0.9), color="ink", label="\\mathbf{v}'", pos="below")
     c.arrow(p, add(p, unit(TH), 0.8), color="accent", width=1.2, label="\\text{centrifugal}", pos="above right")
-    c.arrow(p, add(p, unit(TH + math.radians(45)), 0.9), color="accent", width=1.2, label="\\text{Coriolis}",
+    c.arrow(p, add(p, unit(TH + math.radians(45)), 0.75), color="accent", width=1.2, label="\\text{Coriolis}",
             pos="above left")
     c.arrow(p, add(p, unit(TH - math.radians(90)), 0.7), color="accent", width=1.2, label="\\text{Euler}",
             pos="right")

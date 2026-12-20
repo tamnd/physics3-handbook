@@ -33,8 +33,8 @@ def setup(c):
     box(c, -0.9, 0.0, 0.9, 0.35, width=style.CTRL, fill=tint("muted", 0.6))
     box(c, -2.9, 0.35, 2.9, 0.65, width=style.VECTOR, fill=tint("muted", 0.75))
     th = [math.radians(190 + 160 * i / 40) for i in range(41)]
-    c.path([(1.6 * math.cos(t), 0.17 + 0.16 * math.sin(t)) for t in th], color="ink", width=style.CTRL, arrow="->")
-    c.label((1.6, 0.17), "\\Omega", pos="right", gap=3)
+    c.path([(1.6 * math.cos(t), 0.2 + 0.12 * math.sin(t)) for t in th], color="ink", width=style.CTRL, arrow="->")
+    c.label((1.6, 0.2), "\\Omega", pos="right", gap=3)
     c.segment((-2.2, 0.45), (-2.2, -0.45), color="muted", width=style.CONSTR)
     c.text((-2.2, -0.45), "turntable", pos="below", gap=2)
     # Phone A, screen down, camera up.

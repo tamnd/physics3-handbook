@@ -1,20 +1,20 @@
 ---
 title: Hệ quy chiếu có gia tốc
 source: content/M1-mechanics/13-accelerated-frames/index.md
-source_hash: "eef4f8de"
+source_hash: "3152198e"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
 
 ::: figure fig:opening-bus-pendulum {fig=m1-13-opening-bus-pendulum width=1.0}
-Một quai treo rủ xuống từ trần một xe buýt. (a) Xe buýt chuyển động sang phải với vận tốc $\mathbf{v}$ và hãm phanh với gia tốc $\mathbf{A}$, hướng về phía sau. Quai treo nghiêng về phía trước một góc $\theta$. (b) Góc của quai treo theo thời gian, từ một mô hình của quai treo dài 0,30 m. Xe buýt hãm với gia tốc 3,0 m/s² từ $t = 0{,}5\ \mathrm{s}$ đến $t = 3{,}5\ \mathrm{s}$ (dải tô màu). Quai treo dao động quanh đường nét đứt ở góc $\arctan(A/g) = 17{,}0^\circ$, và không khí cùng trục treo làm tắt dần dao động một cách chậm rãi. Khi xe buýt dừng, quai treo dao động trở lại quanh phương thẳng đứng. Đồ thị này là một mô hình, không phải một phép đo.
+Một quai treo rủ xuống từ trần một xe buýt. (a) Xe buýt chuyển động sang phải với vận tốc $\mathbf{v}$ và hãm phanh với gia tốc $\mathbf{A}$, hướng về phía sau. Quai treo nghiêng về phía trước một góc $\theta$. (b) Góc của quai treo theo thời gian, từ một mô hình của quai treo dài 0,30 m. Xe buýt hãm với gia tốc 3,0 m/s² từ $t = 0{,}5\ \mathrm{s}$ đến $t = 3{,}5\ \mathrm{s}$, và xe cần \qty{0.3}{s} để bắt đầu hãm và để thôi hãm. Dải tô màu phủ khoảng thời gian này, từ \qty{0.5}{s} đến \qty{3.8}{s}. Quai treo dao động quanh đường nét đứt ở góc $\arctan(A/g) = 17{,}0^\circ$, và không khí cùng trục treo làm tắt dần dao động một cách chậm rãi. Khi xe buýt dừng, quai treo dao động trở lại quanh phương thẳng đứng. Đồ thị này là một mô hình, không phải một phép đo.
 :::
 
 Bạn đứng trên xe buýt và nắm một quai treo rủ xuống từ trần xe. Khi xe hãm phanh, quai treo lắc về phía trước, về phía người lái, và bạn cũng ngả về phía trước. @fig:opening-bus-pendulum cho thấy góc của quai treo trong một mô hình của lần dừng xe như vậy. Chừng nào xe còn hãm, quai treo còn dao động quanh một góc nghiêng 17 độ. Khi xe dừng, góc nghiêng mất đi.
 
 Hãy nhìn quai treo từ chỗ ngồi của bạn. Trong xe, nó treo yên ở góc 17 độ, như thể có một lực đẩy nó về phía trước. Nhưng không có gì chạm vào quai treo ngoài trục treo và không khí, và không vật nào kéo nó về phía trước. Hãy nhìn cũng quai treo ấy từ mặt đường. Giờ thì không còn gì khó hiểu: quai treo chậm lại cùng với xe, và phải có một lực hướng về phía sau để làm nó chậm lại. Lực căng của quai treo nghiêng tạo ra lực đó.
 
-Vậy hai cách nhìn không thống nhất với nhau về các lực. Các định luật Newton đúng trong một hệ quy chiếu quán tính (Chương 3), và xe buýt đang hãm không phải là một hệ quy chiếu quán tính. Chương này chỉ ra cách dùng định luật II Newton trong một hệ quy chiếu có gia tốc hay quay: bạn thêm vào các lực mà không vật nào tác dụng, các lực quán tính. Các lực này tỉ lệ với khối lượng của vật, như trọng lực. Điều đó dẫn đến nguyên lí tương đương và thuyết tương đối rộng. Phần của trọng lực mà nguyên lí tương đương không khử được sinh ra thủy triều. Trong một hệ quy chiếu quay, các lực quán tính là lực quán tính li tâm và lực Coriolis. Chúng đẩy một hòn đá đang rơi về phía đông, làm gió xoáy quanh một vùng áp thấp, và làm quay mặt phẳng dao động của một con lắc ở Paris. Cuối chương, ta nói cơ học Newton sai ở đâu, và sai bao nhiêu.
+Vậy hai cách nhìn không thống nhất với nhau về các lực. Các định luật Newton đúng trong một hệ quy chiếu quán tính (Chương 3), và xe buýt đang hãm không phải là một hệ quy chiếu quán tính. Chương này chỉ ra cách dùng định luật II Newton trong một hệ quy chiếu có gia tốc hay quay: bạn thêm vào các lực mà không vật nào tác dụng, các lực quán tính. Các lực này tỉ lệ với khối lượng của vật, như trọng lực. Điều đó dẫn đến nguyên lí tương đương và thuyết tương đối rộng. Phần của trọng lực mà nguyên lí tương đương không khử được sinh ra thủy triều. Trong một hệ quy chiếu quay, các lực quán tính là lực quán tính li tâm và lực Coriolis. Lực Coriolis đẩy một hòn đá đang rơi về phía đông, làm gió xoáy quanh một vùng áp thấp, và làm quay mặt phẳng dao động của một con lắc ở Paris. Cuối chương, ta nói cơ học Newton sai ở đâu, và sai bao nhiêu.
 
 ## Mục tiêu
 

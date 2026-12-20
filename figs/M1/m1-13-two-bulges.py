@@ -5,7 +5,7 @@ lunar days of 24.84 h: two highs and two lows each lunar day, a range of 3H/2 = 
 
 import math
 
-from phb.figlib import FULL, figure, style, tint
+from phb.figlib import figure, style, tint
 
 from _m1_13 import Frame, H_MOON, LUNAR_DAY, RANGE_MOON
 
@@ -17,7 +17,7 @@ ALT = ("Left: the Earth as a circle, and round it the surface of the sea drawn a
 E = 0.16   # the drawn size of H, in Earth radii
 
 
-@figure("m1-13-two-bulges", size=(FULL, 2.3), panels=2, ratios=(1, 2.1), share=False, alt=ALT)
+@figure("m1-13-two-bulges", size=(4.6, 2.3), panels=2, ratios=(1, 2.1), share=False, alt=ALT)
 def bulges(a, b):
     pts = []
     for i in range(241):
@@ -27,7 +27,7 @@ def bulges(a, b):
     a.path(pts, color="accent", width=style.CURVE, closed=True, fill=tint("accent", 0.85))
     a.circle((0, 0), 1.0, color="ink", width=style.VECTOR, fill=tint("muted", 0.8))
     a.arrow((1.3, 0.0), (2.1, 0.0), color="ink", width=style.CTRL)
-    a.text((2.05, -0.3), "to the Moon")
+    a.label((1.3, -0.42), "to the Moon", pos="right", math=False, gap=0)
     a.caption = "the bulges, much enlarged"
     w = LUNAR_DAY * 24
     f = Frame(b, (0, 2 * w), (-0.25, 0.42), (0.0, 0.0, 6.0, 2.3))

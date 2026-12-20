@@ -79,7 +79,7 @@ BUS_MAX = math.degrees(max(_th))
 _win = _th[int(round(2.3 / 0.001)):int(round(3.4 / 0.001))]
 BUS_MEAN = math.degrees(sum(_win) / len(_win))
 assert abs(BUS_MEAN - BUS_THETA) < 1.0, BUS_MEAN   # in the last period before the stop it swings about the tilt
-assert abs(BUS_MAX - 30.5) < 0.1, BUS_MAX   # the first swing goes far past the tilt
+assert abs(BUS_MAX - 30.4) < 0.05, BUS_MAX   # the first swing goes far past the tilt
 BUS_PERIOD = 2 * math.pi * math.sqrt(BUS_L / G)
 assert abs(BUS_PERIOD - 1.099) < 0.001
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.07pt" height="162.48pt" viewBox="0 0 361.07 162.48">
 <!-- figure m1-13-accelerometer-model from figs/M1/m1-13-accelerometer-model.py, function model; fig:accelerometer-model -->
-<metadata id="m3-figure">{"name": "m1-13-accelerometer-model", "source": "figs/M1/m1-13-accelerometer-model.py", "function": "model", "labels": ["fig:accelerometer-model"], "sha256": "e7b260ddf53c5f188b9d7f98f6fe26451ab69e016ecc65215e2a03bd5a2afdc4", "alt": "Three boxes, each with a small mass that hangs from a spring. Left: the box rests on a table; the spring is stretched and the reading is 9.8 metres per second squared. Middle: the box falls freely; the spring has its natural length and the reading is zero. Right: the box speeds up upward at half of g; the spring is stretched more and the reading is 14.7."}</metadata>
+<metadata id="m3-figure">{"name": "m1-13-accelerometer-model", "source": "figs/M1/m1-13-accelerometer-model.py", "function": "model", "labels": ["fig:accelerometer-model"], "sha256": "e18d2c67f64906f71ea7bebf98a272765ea184a33da83c1d75fc2900ff3e06d1", "alt": "Three boxes, each with a small mass that hangs from a spring. Left: the box rests on a table; the spring is stretched and the reading is 9.8 metres per second squared. Middle: the box falls freely; the spring has its natural length and the reading is zero. Right: the box speeds up upward at half of g; the spring is stretched more and the reading is 14.7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

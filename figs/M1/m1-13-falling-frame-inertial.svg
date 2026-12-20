@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="269.45pt" height="205.53pt" viewBox="0 0 269.45 205.53">
 <!-- figure m1-13-falling-frame-inertial from figs/M1/m1-13-falling-frame-inertial.py, function falling; fig:falling-frame-inertial -->
-<metadata id="m3-figure">{"name": "m1-13-falling-frame-inertial", "source": "figs/M1/m1-13-falling-frame-inertial.py", "function": "falling", "labels": ["fig:falling-frame-inertial"], "sha256": "217c29530c48c82d8e5b9ced496651580d762fec5acaaa95e053b20036977f56", "alt": "Left, seen from the ground: a capsule drawn at five equal times as it falls, each lower than the one before and further apart. The ball inside moves to the right and down on a curve, and at each time it is at the same height in the capsule. Right, seen from inside the capsule: the capsule stays put and the dots of the ball lie on a straight horizontal line, equally spaced."}</metadata>
+<metadata id="m3-figure">{"name": "m1-13-falling-frame-inertial", "source": "figs/M1/m1-13-falling-frame-inertial.py", "function": "falling", "labels": ["fig:falling-frame-inertial"], "sha256": "78672ad9a96d3154d678cdd4b20baf306e8fddc6b1c9f20538b585575e3a80e8", "alt": "Left, seen from the ground: a capsule drawn at five equal times as it falls, each lower than the one before and further apart. The ball inside moves to the right and down on a curve, and at each time it is at the same height in the capsule. Right, seen from inside the capsule: the capsule stays put and the dots of the ball lie on a straight horizontal line, equally spaced."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

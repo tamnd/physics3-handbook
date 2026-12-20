@@ -25,18 +25,18 @@ def orbit(phi):
     return (r * math.cos(phi), r * math.sin(phi))
 
 
-@figure("m1-13-mercury-perihelion", size=(3.2, 2.7), alt=ALT)
+@figure("m1-13-mercury-perihelion", size=(3.1, 2.7), alt=ALT)
 def mercury(c):
     n = 3
     phis = [2 * math.pi * n / K * i / 900 for i in range(901)]
     c.curve([orbit(p) for p in phis], width=style.VECTOR)
     c.circle((0, 0), 0.12, color="ink", width=style.VECTOR, fill=tint("accent", 0.4))
-    c.label((0, 0), "\\text{Sun}", pos="below left", gap=6)
+    c.label((0, 0), "\\text{Sun}", pos="left", gap=12)
     peri = [orbit(2 * math.pi * j / K) for j in range(n + 1)]
     for j, q in enumerate(peri):
         c.point(q, color="ink", r=2.4)
         c.segment((0, 0), q, color="muted", width=style.CONSTR, dash="dashed")
-    c.label(peri[0], "\\text{perihelion}", pos="below right", gap=4, halo=True)
+    c.label(peri[0], "\\text{perihelion}", pos="below left", gap=14, halo=True)
     rp = P / (1 + E) + 0.3
     c.arc((0, 0), rp, 8, TURN * n + 6, color="ink", width=style.VECTOR, arrow="->")
     ang = math.radians(TURN * 1.5)

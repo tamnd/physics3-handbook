@@ -1,7 +1,7 @@
 ---
 title: Nguyên lí tương đương
 source: content/M1-mechanics/13-accelerated-frames/02-equivalence-principle.md
-source_hash: "df6a01ff"
+source_hash: "7490b4ab"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Lực quán tính $-m\mathbf{A}$ có một tính chất mà lực của lò xo, 
 Hãy tự nhốt mình trong một cái hộp không có cửa sổ. Trong @fig:einstein-elevator (a), cái hộp đứng yên trên mặt đất. Bạn thả một quả bóng, và nó rơi xuống sàn với gia tốc $g$. Trong @fig:einstein-elevator (b), cái hộp ở xa mọi ngôi sao và hành tinh, và một tên lửa ở dưới nó làm nó tăng tốc với gia tốc $g$. Bạn thả quả bóng. Bây giờ không có lực nào tác dụng lên quả bóng, nên nó giữ vận tốc mà cái hộp có ở thời điểm đó. Sàn tăng tốc về phía nó, và trong hệ quy chiếu gắn với hộp, quả bóng rơi với gia tốc $g$. Một quả bóng nhẹ và một quả bóng nặng, một quả bằng gỗ và một quả bằng chì, đều rơi như nhau trong cả hai hộp.
 
 ::: figure fig:einstein-elevator {fig=m1-13-einstein-elevator width=0.8}
-Hai cái hộp kín. (a) Đứng yên trên Trái Đất, trong trọng trường $\mathbf{g}$. (b) Ở xa ngoài không gian, tăng tốc với gia tốc $\mathbf{A}$ có độ lớn $g$. Trong mỗi hộp, một quả bóng được thả, và các chấm cho vị trí của nó sau mỗi 0,1 s. Hai hình giống nhau: không thí nghiệm nào với các vật rơi phân biệt được hai cái hộp.
+Hai cái hộp kín. (a) Đứng yên trên Trái Đất, trong trọng trường $\mathbf{g}$. (b) Ở xa ngoài không gian, tăng tốc với gia tốc $\mathbf{A}$ có độ lớn $g$. Trong mỗi hộp, một quả bóng được thả, và các chấm cho vị trí của nó sau mỗi \qty{0.1}{s}. Hai hình giống nhau: không thí nghiệm nào với các vật rơi phân biệt được hai cái hộp.
 :::
 
 Phương trình chuyển động trong hộp cho thấy vì sao. Trong cái hộp đứng yên trên Trái Đất, quả bóng chịu trọng lực $m\mathbf{g}$ của nó. Trong cái hộp ngoài không gian, theo @eq:linear-inertial-force, nó chịu lực quán tính $-m\mathbf{A}$. Với $\mathbf{A} = -\mathbf{g}$, hai lực như nhau, bằng $m\mathbf{g}$, với mọi khối lượng. Một cái cân trên sàn chỉ như nhau, và gia tốc kế của một điện thoại cũng chỉ như nhau. Năm 1907, [Albert Einstein]{.idx key="Einstein, Albert"} hỏi liệu có thí nghiệm nào, với các vật rơi, với ánh sáng hay với đồng hồ, phân biệt được hai cái hộp hay không [@will2014]. Câu trả lời của ông là không, và ông biến nó thành một nguyên lí.
@@ -37,7 +37,7 @@ Vậy một hệ quy chiếu rơi tự do là một hệ quy chiếu quán tính
 Nguyên lí dựa trên một sự kiện về thế giới: mọi vật rơi với cùng một gia tốc. Dạng yếu của nó chỉ phát biểu sự kiện này, và đó là một định luật mà các thí nghiệm kiểm tra.
 
 ::: experiment xp:microscope (MICROSCOPE)
-Vệ tinh [MICROSCOPE]{.idx} của cơ quan vũ trụ Pháp CNES bay quanh Trái Đất ở độ cao 710 km từ năm 2016 đến năm 2018. Nó mang hai hình trụ rỗng đồng trục, hình trụ trong bằng một hợp kim bạch kim và hình trụ ngoài bằng một hợp kim titan, như @fig:microscope-satellite cho thấy. Cả hai rơi quanh Trái Đất cùng với vệ tinh. Các điện cực giữ mỗi hình trụ ở tâm lồng của nó và đo lực mà chúng cần. Nếu Trái Đất hút hợp kim này mạnh hơn hợp kim kia một chút, hai lực sẽ khác nhau bằng một tín hiệu có tần số đã biết, do quỹ đạo và sự tự quay của vệ tinh quyết định. Các động cơ đẩy nhỏ bù lại lực cản của lớp không khí loãng lên vệ tinh. Một cặp hình trụ thứ hai, cả hai bằng hợp kim bạch kim, dùng làm đối chứng. Trong khoảng ba tháng số liệu với cặp titan và bạch kim, hiệu tương đối của gia tốc của hai hợp kim là $\eta = (-1{,}5 \pm 2{,}7) \times 10^{-15}$, với sai số thống kê và sai số hệ thống cộng theo cầu phương [@touboul2022]. Giá trị đó bằng không trong phạm vi độ bất định của nó.
+Vệ tinh [MICROSCOPE]{.idx} của cơ quan vũ trụ Pháp CNES bay quanh Trái Đất ở độ cao \qty{710}{km} từ năm 2016 đến năm 2018. Nó mang hai hình trụ rỗng đồng trục, hình trụ trong bằng một hợp kim bạch kim và hình trụ ngoài bằng một hợp kim titan, như @fig:microscope-satellite cho thấy. Cả hai rơi quanh Trái Đất cùng với vệ tinh. Các điện cực giữ mỗi hình trụ ở tâm lồng của nó và đo lực mà chúng cần. Nếu Trái Đất hút hợp kim này mạnh hơn hợp kim kia một chút, hai lực sẽ khác nhau bằng một tín hiệu có tần số đã biết, do quỹ đạo và sự tự quay của vệ tinh quyết định. Các động cơ đẩy nhỏ bù lại lực cản của lớp không khí loãng lên vệ tinh. Một cặp hình trụ thứ hai, cả hai bằng hợp kim bạch kim, dùng làm đối chứng. Trong khoảng ba tháng số liệu với cặp titan và bạch kim, hiệu tương đối của gia tốc của hai hợp kim là $\eta = (-1{,}5 \pm 2{,}7) \times 10^{-15}$, với sai số thống kê và sai số hệ thống cộng theo cầu phương [@touboul2022]. Giá trị đó bằng không trong phạm vi độ bất định của nó.
 :::
 
 ::: law law:weak-equivalence (Nguyên lí tương đương yếu) {evidence=xp:microscope lean="none: an empirical law; the evidence is the experiment xp:microscope and the data lab lab:equivalence-tests"}
@@ -45,7 +45,7 @@ Tại cùng một chỗ, mọi vật không chịu lực nào khác ngoài trọ
 :::
 
 ::: figure fig:microscope-satellite {fig=m1-13-microscope-satellite width=0.8}
-Phép kiểm tra của MICROSCOPE [@touboul2022]. (a) Quỹ đạo ở độ cao 710 km so với mặt đất, đúng tỉ lệ, với gia tốc rơi tự do $\mathbf{g}$ tại vệ tinh. (b) Một mặt cắt dọc trục của hai khối thử: một hình trụ bằng hợp kim bạch kim bên trong một hình trụ bằng hợp kim titan. Hình vẽ không đúng tỉ lệ.
+Phép kiểm tra của MICROSCOPE [@touboul2022]. (a) Quỹ đạo ở độ cao \qty{710}{km} so với mặt đất, đúng tỉ lệ, với gia tốc rơi tự do $\mathbf{g}$ tại vệ tinh. (b) Một mặt cắt dọc trục của hai khối thử: một hình trụ bằng hợp kim bạch kim bên trong một hình trụ bằng hợp kim titan. Hình vẽ không đúng tỉ lệ.
 :::
 
 Các phép kiểm tra đo hiệu tương đối của gia tốc $a_1$ và $a_2$ của hai vật tại cùng một chỗ,
@@ -59,7 +59,7 @@ Giới hạn trên của $|\eta|$ theo năm của phép kiểm tra, trên thang 
 Trong 335 năm, giới hạn giảm khoảng $10^{11}$ lần. Newton có thể thấy một hiệu một phần nghìn trong chu kì của các con lắc của ông. MICROSCOPE có thể thấy một hiệu vài phần $10^{15}$. Chưa phép kiểm tra nào tìm thấy một hiệu.
 
 ::: estimate est:microscope (Tín hiệu mà MICROSCOPE tìm kiếm)
-Ở độ cao 710 km, gia tốc rơi tự do là $g_\mathrm{orb} = \qty{7.9}{m/s^2}$, theo định luật vạn vật hấp dẫn của Chương 11. Một hiệu ở mức $\eta = \qty{1e-15}{}$ cho hai hình trụ một hiệu gia tốc
+Ở độ cao \qty{710}{km}, gia tốc rơi tự do là $g_\mathrm{orb} = \qty{7.9}{m/s^2}$, theo định luật vạn vật hấp dẫn của Chương 11. Một hiệu ở mức $\eta = \qty{1e-15}{}$ cho hai hình trụ một hiệu gia tốc
 $$ \Delta a = \eta\, g_\mathrm{orb} \sim \qty{8e-15}{m/s^2}. $$
 Nếu không có lực nào giữ các hình trụ, hiệu này sẽ làm một hình trụ dịch đi $\tfrac12\Delta a\,t^2$ so với hình trụ kia. Trong một phần tư vòng quỹ đạo, $t = \qty{1.5e3}{s}$, độ dịch đó là
 $$ \tfrac12 \Delta a\, t^2 \sim \qty{1e-8}{m}, $$
@@ -70,13 +70,13 @@ Hai nhận xét đặt các phép kiểm tra vào đúng chỗ của chúng. Th�
 
 ## Bước sang thuyết tương đối rộng
 
-Nếu tại mỗi điểm có thể khử trọng lực bằng cách chọn hệ quy chiếu, thì có lẽ trọng lực hoàn toàn không phải là một lực. Einstein đã bước bước này. Trong [thuyết tương đối rộng]{.idx}, mà Tập R2 phát triển, một vật rơi tự do đi theo con đường thẳng nhất có thể trong một không thời gian cong, và các hệ quy chiếu rơi tự do là các hệ quy chiếu quán tính địa phương. Cái hộp của @fig:einstein-elevator còn tiên đoán những hiệu ứng mới. Trong cái hộp đang tăng tốc, một chùm sáng chiếu ngang qua hộp cong về phía sàn, vậy trọng lực làm lệch ánh sáng. Một đồng hồ ở trên đỉnh hộp chạy nhanh hơn một đồng hồ ở trên sàn, vậy các đồng hồ ở các độ cao khác nhau chạy với nhịp khác nhau. Mục 13.7 gặp lại điều này ở các đồng hồ của vệ tinh GPS.
+Nếu tại mỗi điểm có thể khử trọng lực bằng cách chọn hệ quy chiếu, thì có lẽ trọng lực hoàn toàn không phải là một lực. Einstein đã đi bước này. Trong [thuyết tương đối rộng]{.idx}, mà Tập R2 phát triển, một vật rơi tự do đi theo con đường thẳng nhất có thể trong một không thời gian cong, và các hệ quy chiếu rơi tự do là các hệ quy chiếu quán tính địa phương. Cái hộp của @fig:einstein-elevator còn tiên đoán những hiệu ứng mới. Trong cái hộp đang tăng tốc, một chùm sáng chiếu ngang qua hộp cong về phía sàn, vậy trọng lực làm lệch ánh sáng. Một đồng hồ ở trên đỉnh hộp chạy nhanh hơn một đồng hồ ở trên sàn, vậy các đồng hồ ở các độ cao khác nhau chạy với nhịp khác nhau. Mục 13.7 gặp lại điều này ở các đồng hồ của vệ tinh GPS.
 
 Điều mà không cách chọn hệ quy chiếu nào khử được là sự thay đổi của trọng lực từ điểm này sang điểm khác. Hai quả bóng rơi cạnh nhau về phía tâm Trái Đất xích lại gần nhau, và hai quả bóng ở trên dưới nhau dịch xa nhau. Trong thuyết tương đối rộng, đó là độ cong của không thời gian. Trong cơ học Newton, đó là lực thủy triều, và mục sau tính nó.
 
 ::: check chk:equivalence-principle
 1. Một nhà du hành trong một khoang kín cảm thấy trọng lượng bình thường của mình. Bằng cách quan sát các vật rơi, cô có thể biết khoang đang đứng trên Trái Đất hay đang tăng tốc với gia tốc $g$ ở xa mọi ngôi sao không? Bằng cách quan sát sự trôi của một quả bóng được thả trong một thời gian dài qua một khoang lớn thì sao?
 2. Một phép kiểm tra bằng cân xoắn cho $\eta = (2 \pm 3) \times 10^{-13}$. Đây có phải là một sự vi phạm nguyên lí tương đương không? Nó cho giới hạn nào của $|\eta|$, ở mức khoảng 95 phần trăm?
-3. Một quả cầu chì và một quả cầu gỗ được thả cùng lúc từ độ cao 50 m. Nếu $\eta$ bằng $10^{-3}$, cỡ giới hạn của Newton, thì khi chạm đất chúng cách nhau bao xa theo độ cao?
+3. Một quả cầu chì và một quả cầu gỗ được thả cùng lúc từ độ cao \qty{50}{m}. Nếu $\eta$ bằng $10^{-3}$, cỡ giới hạn của Newton, thì khi chạm đất chúng cách nhau bao xa theo độ cao?
 4. Vì sao ngọn lửa nến trong một cái hộp rơi tự do trở thành hình cầu?
 :::

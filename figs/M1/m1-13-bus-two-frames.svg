@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="262.8pt" height="189.36pt" viewBox="0 0 262.8 189.36">
 <!-- figure m1-13-bus-two-frames from figs/M1/m1-13-bus-two-frames.py, function frames; fig:bus-two-frames -->
-<metadata id="m3-figure">{"name": "m1-13-bus-two-frames", "source": "figs/M1/m1-13-bus-two-frames.py", "function": "frames", "labels": ["fig:bus-two-frames"], "sha256": "0cfe3fd29639b7bbf4798c171baceadca4f63b70ae60b9bfb88a2626759f80ca", "alt": "Two free-body diagrams of the bob. Left, in the frame of the ground: the tension of the strap points up and back along the strap, the weight points down, and their sum points back, the direction of the acceleration of the bus. Right, in the frame of the bus: the same tension and weight, and an inertial force that points forward. The three forces close into a triangle, so their sum is zero and the bob stays at rest in the bus."}</metadata>
+<metadata id="m3-figure">{"name": "m1-13-bus-two-frames", "source": "figs/M1/m1-13-bus-two-frames.py", "function": "frames", "labels": ["fig:bus-two-frames"], "sha256": "184280efcb37dae6261e0384f8ba9b9e11c72b02be2e5846e4bddf8eead5cd3d", "alt": "Two free-body diagrams of the bob. Left, in the frame of the ground: the tension of the strap points up and back along the strap, the weight points down, and their sum points back, the direction of the acceleration of the bus. Right, in the frame of the bus: the same tension and weight, and an inertial force that points forward. The three forces close into a triangle, so their sum is zero and the bob stays at rest in the bus."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -114,10 +114,10 @@
 <use xlink:href="#glyph-1-0" x="41.466" y="47.72"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="64.644" y="144.661"/>
+<use xlink:href="#glyph-2-0" x="45.853" y="144.661"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="71.025" y="144.661"/>
+<use xlink:href="#glyph-0-1" x="52.234" y="144.661"/>
 </g>
 <g fill="#a1381b">
 <use xlink:href="#glyph-2-0" x="3.818" y="90.386"/>
@@ -226,10 +226,10 @@
 <use xlink:href="#glyph-1-0" x="198.43" y="47.72"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="221.609" y="144.661"/>
+<use xlink:href="#glyph-2-0" x="202.817" y="144.661"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="227.989" y="144.661"/>
+<use xlink:href="#glyph-0-1" x="209.198" y="144.661"/>
 </g>
 <g fill="#a1381b">
 <use xlink:href="#glyph-2-2" x="240" y="90.386"/>

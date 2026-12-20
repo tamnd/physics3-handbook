@@ -1,7 +1,7 @@
 ---
 title: Lực Coriolis
 source: content/M1-mechanics/13-accelerated-frames/06-coriolis-force.md
-source_hash: "e5fd7603"
+source_hash: "c96ef5e1"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ $$ a_\text{Cor} = 2\Omega v'\sin\lambda = \qty{3.09e-3}{m/s^2}. $$
 
 ## Một hòn đá rơi {#sec:falling-body}
 
-Bây giờ là câu trả lời cho câu hỏi ở phần mở đầu. Một hòn đá rơi không vận tốc đầu từ độ cao $H$. Vận tốc thẳng đứng của nó là $v'_z = -g t$, như trong Chương 1. Lực Coriolis chỉ làm vận tốc này thay đổi một chút, nên lấy $v'_z = -gt$ trong @eq:coriolis-local. Gia tốc về phía đông là $2\Omega g t\cos\lambda$. Lấy tích phân hai lần từ trạng thái đứng yên: hòn đá dời về phía đông một đoạn $\tfrac13\Omega g t^3\cos\lambda$. Nó rơi trong thời gian $t = \sqrt{2H/g}$, nên nó chạm đất về phía đông của điểm nằm ngay dưới chỗ thả, cách một đoạn
+Bây giờ là câu trả lời cho câu hỏi Dự đoán ở đầu chương. Một hòn đá rơi không vận tốc đầu từ độ cao $H$. Vận tốc thẳng đứng của nó là $v'_z = -g t$, như trong Chương 1. Lực Coriolis chỉ làm vận tốc này thay đổi một chút, nên lấy $v'_z = -gt$ trong @eq:coriolis-local. Gia tốc về phía đông là $2\Omega g t\cos\lambda$. Lấy tích phân hai lần từ trạng thái đứng yên: hòn đá dời về phía đông một đoạn $\tfrac13\Omega g t^3\cos\lambda$. Nó rơi trong thời gian $t = \sqrt{2H/g}$, nên nó chạm đất về phía đông của điểm nằm ngay dưới chỗ thả, cách một đoạn
 
 $$ x = \tfrac13\Omega g t^3\cos\lambda = \tfrac13\Omega\sqrt{8H^3/g}\,\cos\lambda. $$ {#eq:eastward-deflection}
 
@@ -112,7 +112,7 @@ Các phương trình của dao động cho thấy điều này một cách chi t
 
 $$ \ddot x = -\omega_0^2 x + 2\Omega\sin\lambda\,\dot y, \qquad \ddot y = -\omega_0^2 y - 2\Omega\sin\lambda\,\dot x, $$ {#eq:foucault-equations}
 
-với $\omega_0 = \sqrt{g/L}$, như với mọi con lắc (Chương 6). Trong một hệ quy chiếu quay với tốc độ $\Omega\sin\lambda$ cùng mặt phẳng, hai số hạng Coriolis triệt tiêu nhau, và quả cầu dao động như một con lắc thường, dọc theo một đường thẳng đi qua tâm. @exr:foucault-equations chứng minh điều này. @fig:foucault-path vẽ đường đi từ mô phỏng `foucault`, chương trình lấy tích phân @eq:foucault-equations cho con lắc của điện Panthéon.
+với $\omega_0 = \sqrt{g/L}$, trong đó $L$ là độ dài của sợi dây, như với mọi con lắc (Chương 6). Trong một hệ quy chiếu quay với tốc độ $\Omega\sin\lambda$ cùng mặt phẳng, hai số hạng Coriolis triệt tiêu nhau, và quả cầu dao động như một con lắc thường, dọc theo một đường thẳng đi qua tâm. @exr:foucault-equations chứng minh điều này. @fig:foucault-path vẽ đường đi từ mô phỏng `foucault`, chương trình lấy tích phân @eq:foucault-equations cho con lắc của điện Panthéon.
 
 ::: figure fig:foucault-path {fig=m1-13-foucault-path width=1.0 interactive=foucault-pendulum alt="Hai hình. Bên trái: quỹ đạo của quả nặng nhìn từ trên xuống trong 8 chu kì, với chuyển động quay của Trái Đất lớn gấp 200 lần. Quả nặng dao động qua tâm rồi trở lại, và mỗi lần dao động quay một chút theo chiều kim đồng hồ so với lần trước, nên quỹ đạo là một ngôi sao gồm các cánh mảnh có một đầu nhọn ở mỗi đầu, nằm trong một đường tròn bán kính 3 m. Bên phải: góc của mặt phẳng dao động theo thời gian trong 24 giờ. Một đường nét đứt cho cực đi lên đến 361 độ, các chấm cho Paris nằm trên một đường đi lên đến 272 độ, và đường cho xích đạo nằm ở không."}
 Dao động của con lắc ở điện Panthéon, dài 67 m ở vĩ độ $48{,}85^\circ$, nhìn từ trên xuống trong hệ quy chiếu mặt đất, từ mô phỏng `foucault`. (a) Đường đi trong 8 chu kì 16,42 s, với sự quay của Trái Đất được làm lớn gấp 200 lần để thấy được chỗ quay. Quả cầu dừng lại ở mỗi đầu của dao động, nên đường đi có một đỉnh nhọn ở đó. Với sự quay thật, mặt phẳng chỉ quay $0{,}05^\circ$ trong mỗi chu kì. (b) Góc của mặt phẳng dao động trong 24 h với sự quay thật. Các điểm của mô phỏng nằm trên đường $11{,}33^\circ$ mỗi giờ, giữa cực ($15{,}04^\circ$ mỗi giờ) và xích đạo (0).
@@ -125,12 +125,12 @@ Tìm tốc độ quay của mặt phẳng dao động của con lắc ở điệ
 
 $$ \Omega\sin\lambda = \qty{15.041}{°/h} \times \sin 48.85^\circ = \qty{11.33}{°/h}. $$
 
-Một vòng đầy đủ mất $360/11{,}33 = 31{,}8$ giờ. Trong một chu kì, mặt phẳng quay $0{,}0517^\circ$, và đầu của một dao động dài 3 m dời đi $\qty{2.70}{mm}$ dọc theo cung của nó.
+Một vòng đầy đủ mất $360/11{,}33 = 31{,}8$ giờ. Trong một chu kì, mặt phẳng quay $0{,}0517^\circ$, và đầu của một dao động dài 3 m dời đi $\qty{2.7}{mm}$ dọc theo cung của nó.
 
 *Kiểm tra.* Một vòng đầy đủ của mặt phẳng ở vĩ độ $\lambda$ mất một ngày sao chia cho $\sin\lambda$: một ngày sao ở hai cực, lâu hơn ở mọi vĩ độ khác, và không bao giờ hết ở xích đạo. Foucault đặt một vòng cát ở hai đầu của dao động. Một chiếc kim dưới quả cầu vạch vào cát ở mỗi lần đi qua, và trong mỗi chu kì vết vạch dời đi khoảng 3 mm.
 :::
 
-@fig:foucault-rate-vs-latitude vẽ @eq:foucault-rate cho mọi vĩ độ. Ở Hà Nội, ở $21{,}03^\circ$, mặt phẳng quay $5{,}40^\circ$ mỗi giờ và cần 66,7 giờ để quay một vòng. Ở Thành phố Hồ Chí Minh, ở $10{,}8^\circ$, nó quay $2{,}81^\circ$ mỗi giờ, một vòng trong khoảng 128 giờ. Ở Sydney, ở $33{,}9^\circ$ nam, nó quay ngược chiều kim đồng hồ với $8{,}39^\circ$ mỗi giờ.
+@fig:foucault-rate-vs-latitude vẽ @eq:foucault-rate cho mọi vĩ độ. Ở Hà Nội, ở $21{,}03^\circ$, mặt phẳng quay $5{,}40^\circ$ mỗi giờ và cần 66,7 giờ để quay một vòng. Ở Thành phố Hồ Chí Minh, ở $10{,}78^\circ$, nó quay $2{,}81^\circ$ mỗi giờ, một vòng trong khoảng 128 giờ. Ở Sydney, ở $33{,}9^\circ$ nam, nó quay ngược chiều kim đồng hồ với $8{,}39^\circ$ mỗi giờ.
 
 ::: figure fig:foucault-rate-vs-latitude {fig=m1-13-foucault-rate-vs-latitude width=0.7}
 Tốc độ quay của mặt phẳng dao động của một con lắc Foucault, $\Omega\sin\lambda$ tính bằng độ mỗi giờ, theo vĩ độ. Nó bằng $15{,}04^\circ$ mỗi giờ ở hai cực và bằng không ở xích đạo. Tốc độ dương là theo chiều kim đồng hồ khi nhìn từ trên xuống. Các điểm đánh dấu Paris, Hà Nội, Thành phố Hồ Chí Minh và Sydney.

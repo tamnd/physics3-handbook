@@ -58,7 +58,7 @@ When $\mathbf{A}$ is constant, the inertial force $-m\mathbf{A}$ acts like an ex
 ::: example ex:bus-pendulum (The strap in a braking bus)
 A bus brakes at $A = \qty{3.0}{m/s^2}$. A bob of mass $m = \qty{0.20}{kg}$ hangs on a string of length $L = \qty{0.30}{m}$ from the roof. With $g = \const{g}$, find the tilt of the string, its tension, and the period of small swings about the tilt.
 
-*Estimate.* $A$ is about $g/3$, so the tilt is a little less than $\arctan(1/3)$, about 18 degrees, and the tension is a few percent more than the weight, $mg \approx 2\ \mathrm{N}$.
+*Estimate.* $A$ is about $g/3$, so the tilt is a little less than $\arctan(1/3)$, about 18 degrees, and the tension is a few percent more than the weight, $mg \approx \qty{2}{N}$.
 
 *Solution.* By @eq:bus-tilt,
 $$ \theta = \arctan\frac{A}{g} = \qty{17.0}{\degree}. $$
@@ -67,7 +67,7 @@ $$ F_T = m\sqrt{g^2 + A^2} = \qty{2.05}{N}. $$
 A pendulum in the uniform gravity $g$ has the period $2\pi\sqrt{L/g}$ (Chapter 6). In the bus, replace $g$ by $\sqrt{g^2 + A^2}$:
 $$ T = 2\pi\sqrt{\frac{L}{\sqrt{g^2 + A^2}}} = \qty{1.07}{s}. $$
 
-*Check.* For $A = 0$ the tilt is zero, the tension is $mg = \qty{1.96}{N}$ and the period is $T = 2\pi\sqrt{L/g} = \qty{1.10}{s}$. In @fig:opening-bus-pendulum the strap starts at rest at $0^\circ$ when the braking starts, so it swings about the tilt of 17 degrees. Its first swing goes to $30.5^\circ$: nearly twice the tilt, less the damping.
+*Check.* For $A = 0$ the tilt is zero, the tension is $mg = \qty{1.96}{N}$ and the period is $T = 2\pi\sqrt{L/g} = \qty{1.10}{s}$. In @fig:opening-bus-pendulum the strap starts at rest at $0^\circ$ when the braking starts, so it swings about the tilt of 17 degrees. Its first swing goes to $30.4^\circ$: nearly twice the tilt. It falls short of twice the tilt because of the damping and because the braking starts over a short time, not at once.
 :::
 
 The model needs a constant $\mathbf{A}$. A real bus brakes harder or softer from second to second, and then the strap never settles. The strap then swings about a tilt that changes with the braking, and it follows the changes with a delay of a fraction of its period. Still, the mean tilt over a few swings gives the mean braking, so a strap is a crude accelerometer.
@@ -79,7 +79,7 @@ $$ F_N - mg - mA_y = 0, \qquad F_N = m(g + A_y). $$ {#eq:lift-scale}
 The scale shows $F_N$, or, if it is marked in kilograms, $F_N/g$. When the lift speeds up upward, or slows down on its way down, $A_y > 0$ and the scale reads more than your mass. @fig:lift-frames shows the forces and the reading during a ride.
 
 ::: figure fig:lift-frames {fig=m1-13-lift-frames width=1.0}
-(a) A person on a scale in a lift that speeds up upward with the acceleration $\mathbf{A}$. The push $\mathbf{F}_N$ of the scale is larger than the weight $m\mathbf{g}$. (b) The reading $F_N/g$ of the scale for a person of 70 kg during a ride up. The lift speeds up at 1.2 m/s² for 2 s, moves at 2.4 m/s for 6 s, and slows down at 1.2 m/s² for 2 s. The scale reads 78.6 kg, 70 kg and 61.4 kg. The record is a model, with ramps of 0.25 s at each change.
+(a) A person on a scale in a lift that speeds up upward with the acceleration $\mathbf{A}$. The push $\mathbf{F}_N$ of the scale is larger than the weight $m\mathbf{g}$. (b) The reading $F_N/g$ of the scale for a person of \qty{70}{kg} during a ride up. The lift speeds up at \qty{1.2}{m/s^2} for \qty{2}{s}, moves at \qty{2.4}{m/s} for \qty{6}{s}, and slows down at \qty{1.2}{m/s^2} for \qty{2}{s}. The scale reads \qty{78.6}{kg}, \qty{70}{kg} and \qty{61.4}{kg}. The record is a model, with ramps of \qty{0.25}{s} at each change.
 :::
 
 ::: example ex:lift-frame-scale (A scale in a lift)
@@ -91,7 +91,7 @@ A scale marked in kilograms divides by $g$ and shows $m(g + A)/g = \qty{80.7}{kg
 $$ F_N = m(g - A) = \qty{582}{N}, $$
 which the scale shows as $m(g - A)/g = \qty{59.3}{kg}$.
 
-*Check.* At a steady speed $A = 0$, and the scale shows 70 kg. If the cable broke, the lift would fall with $A_y = -g$, and the scale would read zero.
+*Check.* At a steady speed $A = 0$, and the scale shows \qty{70}{kg}. If the cable broke, the lift would fall with $A_y = -g$, and the scale would read zero.
 :::
 
 ## What an accelerometer measures {#sec:accelerometer}
@@ -108,15 +108,15 @@ The **proper acceleration** of a body is $\mathbf{a} - \mathbf{g}$: its accelera
 A model of an accelerometer: a proof mass on a spring in a case. (a) At rest on a table, $\mathbf{a} = \mathbf{0}$: the spring holds up the mass and the meter reads $g$, upward. (b) In free fall, $\mathbf{a} = \mathbf{g}$: the spring has its natural length and the meter reads zero. (c) Speeding up upward at $g/2$: the spring stretches more and the meter reads $1.5g$.
 :::
 
-A phone at rest on a table reads $9.8\ \mathrm{m/s^2}$, upward. It is not speeding up. It reads the push of the table, per unit mass. A phone in free fall reads zero, though it speeds up at $9.8\ \mathrm{m/s^2}$. @fig:phone-free-fall-record shows a model of such a drop: the phone is held still, falls 1.00 m in $\sqrt{2h/g} = 0.452\ \mathrm{s}$, and lands on a cushion. During the fall the reading is zero, apart from the noise of the sensor. The cushion stops the phone in a short time, so the reading jumps to about $77\ \mathrm{m/s^2}$, about $8g$.
+A phone at rest on a table reads $\qty{9.8}{m/s^2}$, upward. It is not speeding up. It reads the push of the table, per unit mass. A phone in free fall reads zero, though it speeds up at $\qty{9.8}{m/s^2}$. @fig:phone-free-fall-record shows a model of such a drop: the phone is held still, falls \qty{1.00}{m} in $\sqrt{2h/g} = \qty{0.452}{s}$, and lands on a cushion. During the fall the reading is zero, apart from the noise of the sensor. The cushion stops the phone in a short time, so the reading jumps to about $\qty{77}{m/s^2}$, about $8g$.
 
 ::: figure fig:phone-free-fall-record {fig=m1-13-phone-free-fall-record width=0.9}
-The size of the reading of a phone accelerometer in a model of a drop. The phone is held still for 0.5 s, falls 1.00 m for 0.452 s, and lands on a cushion that acts as a spring with damping. The reading is $g$ while the phone is held, zero during the fall, and peaks at about $77\ \mathrm{m/s^2}$ in the cushion. The model adds a noise of $0.05\ \mathrm{m/s^2}$, as in a phone sensor that samples 200 times a second.
+The size of the reading of a phone accelerometer in a model of a drop. The phone is held still for \qty{0.5}{s}, falls \qty{1.00}{m} for \qty{0.452}{s}, and lands on a cushion that acts as a spring with damping. The reading is $g$ while the phone is held, zero during the fall, and peaks at about $\qty{77}{m/s^2}$ in the cushion. Then the phone bounces: it leaves the cushion for about \qty{0.3}{s}, the reading is zero again, and it lands with a smaller peak of about \qty{30}{m/s^2}. The model adds a noise of $\qty{0.05}{m/s^2}$, as in a phone sensor that samples 200 times a second.
 :::
 
 So an accelerometer cannot tell gravity from acceleration. It cannot tell a phone at rest on the Earth from a phone in a rocket that speeds up at $g$ far from all stars. Section 13.2 makes this a principle. A phone that finds its way must know $\mathbf{g}$ at its place and subtract it. To find which way is down, a phone at rest uses the same fact the other way round: it reads $-\mathbf{g}$.
 
-The astronauts of the International Space Station (ISS) feel no weight. At its height of 420 km, gravity is not small. In @ex:iss-gravity it is 88 percent of its value at the ground. The station and the crew fall together around the Earth, and nothing pushes on a body inside it. Their proper acceleration is zero, as for a phone in free fall. The word "[weightless]{.idx key="weightlessness"}" means this: no push of a floor, not no gravity.
+The astronauts of the International Space Station (ISS) feel no weight. At its height of \qty{420}{km}, gravity is not small. In @ex:iss-gravity it is 88 percent of its value at the ground. The station and the crew fall together around the Earth, and nothing pushes on a body inside it. Their proper acceleration is zero, as for a phone in free fall. The word "[weightless]{.idx key="weightlessness"}" means this: no push of a floor, not no gravity.
 
 ::: example ex:iss-gravity (Gravity at the height of the ISS)
 The ISS orbits at $h = \qty{420}{km}$ above the ground. Take the radius of the Earth $R = \const{R_E}$ and the mass of the Earth $M = \qty{5.972e24}{kg}$ (Chapter 11), with $G = \const[4]{G}$. Find the acceleration of free fall $g_\mathrm{ISS}$ at that height, and compare it with $g = \const{g}$ at the ground.
@@ -129,8 +129,8 @@ and the ratio is $g_\mathrm{ISS}/g = 0.879$.
 :::
 
 ::: check chk:linear-acceleration
-1. A car speeds up from 0 to 100 km/h in 8.0 s at a constant acceleration. A pair of fluffy dice hangs from the mirror. At what angle does the string hang, and which way?
-2. In some of these frames Newton's second law is true without inertial forces. Which ones? (a) a train at a steady 300 km/h on a straight level track; (b) a lift that speeds up; (c) a car that goes around a curve at a steady speed?
-3. A phone lies flat on the seat of a car that brakes at 4.0 m/s². What are the size and the direction of its reading?
+1. A car speeds up from 0 to \qty{100}{km/h} in \qty{8.0}{s} at a constant acceleration. A pair of fluffy dice hangs from the mirror. At what angle does the string hang, and which way?
+2. In some of these frames Newton's second law is true without inertial forces. Which ones? (a) a train at a steady \qty{300}{km/h} on a straight level track; (b) a lift that speeds up; (c) a car that goes around a curve at a steady speed?
+3. A phone lies flat on the seat of a car that brakes at \qty{4.0}{m/s^2}. What are the size and the direction of its reading?
 4. You jump from a chair with a phone in your hand. What does the phone read while you are in the air?
 :::

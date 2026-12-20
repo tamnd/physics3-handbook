@@ -30,7 +30,7 @@ ALT = ("Two panels. Left: the path of the bob seen from above over 8 periods, wi
        "the equator stays at zero.")
 
 
-@figure("m1-13-foucault-path", size=(FULL, 2.6), panels=2, ratios=(1, 1.25), aspect="auto", share=False, alt=ALT)
+@figure("m1-13-foucault-path", size=(FULL - 0.05, 2.6), panels=2, ratios=(1, 1.25), aspect="auto", share=False, alt=ALT)
 def foucault_path(a, b):
     with open(os.path.join(OUT, "summary.json"), encoding="utf-8") as fh:
         run = json.load(fh)
@@ -47,8 +47,8 @@ def foucault_path(a, b):
     a.point((amp, 0), r=1.8, color="accent")
     a.arrow((-amp - 0.2, -amp + 0.2), (-amp + 0.6, -amp + 0.2), width=style.CTRL)
     a.arrow((-amp - 0.2, -amp + 0.2), (-amp - 0.2, -amp + 1.0), width=style.CTRL)
-    a.label((-amp + 0.6, -amp + 0.2), "E", pos="right", math=False, size="footnotesize")
-    a.label((-amp - 0.2, -amp + 1.0), "N", pos="above", math=False, size="footnotesize")
+    a.label((-amp + 0.6, -amp + 0.2), "E", pos="right", math=False)
+    a.label((-amp - 0.2, -amp + 1.0), "N", pos="above", math=False)
     a.caption = "8 periods, the rotation 200 times larger"
 
     # (b) the angle of the plane over 24 hours
@@ -62,8 +62,8 @@ def foucault_path(a, b):
     b.path([(0, 0), (24, 0)], color="muted", dash="dashed", width=style.CTRL)
     for x, y in zip(t[::4], ang[::4], strict=True):
         b.point((x, y), r=1.4, color="accent")
-    b.label((16, 16 * pole), "pole", pos="above left", math=False, size="footnotesize", color="muted")
-    b.label((18, 18 * rate), "Paris", pos="below right", math=False, size="footnotesize")
-    b.label((20, 0), "equator", pos="above", math=False, size="footnotesize", color="muted")
+    b.label((16, 16 * pole), "pole", pos="above left", math=False, color="mutedtext")
+    b.label((18, 18 * rate), "Paris", pos="below right", math=False)
+    b.label((20, 0), "equator", pos="above", math=False, color="mutedtext")
     b.caption = "the turn of the plane of the swing"
     assert math.isclose(24 * rate, 271.8, abs_tol=0.05)

@@ -1,6 +1,6 @@
 """M1, Chapter 13, fig:tide-gauge-record. (a) The hourly height of the sea at Boston (NOAA station 8443970) in
 January 2025, against mean sea level, with the times of the phases of the Moon (US Naval Observatory). (b) The range
-of each tidal day of 24.84 h, from the highest to the lowest water, with error bars of one sigma."""
+of each lunar day of 24.84 h, from the highest to the lowest water, with error bars of one sigma."""
 
 from phb.figlib import FULL, figure, style
 
@@ -11,8 +11,8 @@ ALT = ("Top: the height of the sea at Boston over January 2025, a dense wave of 
        "of 29 January and smallest near the quarters. Bottom: the range of each day, from about 2.2 metres near the "
        "last quarter to 3.7 metres at the full moon.")
 
-MARK = {"new": "\\text{new}", "full": "\\text{full}", "first quarter": "\\text{1st q.}",
-        "last quarter": "\\text{3rd q.}"}
+MARK = {"new": "\\text{new}", "full": "\\text{full}", "first quarter": "\\text{first q.}",
+        "last quarter": "\\text{last q.}"}
 
 
 @figure("m1-13-tide-gauge-record", size=(FULL, 3.5), panels=2, cols=1, share=False, alt=ALT)
@@ -41,4 +41,4 @@ def record(a, b):
     low = min(r, key=lambda x: x[1])
     assert abs(top[1] - 3.717) < 0.001 and abs(top[0] - 12.94) < 0.01
     assert abs(low[1] - 2.160) < 0.001 and abs(low[0] - 23.29) < 0.01
-    b.caption = "the range of each tidal day"
+    b.caption = "the range of each lunar day"

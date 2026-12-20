@@ -108,7 +108,7 @@ In the frame of the car the effective gravity is $\mathbf{g} - \mathbf{A}$. It p
 :::
 
 ::: solution exr:moon-overhead
-(a) Under the Moon the tidal acceleration points up, away from the centre of the Earth, and its size is $a_M = 1.10 \times 10^{-6}\ \mathrm{m/s^2}$. The weight that the scale feels drops by the fraction $a_M/g = 1.1 \times 10^{-7}$. (b) $70\ \mathrm{kg} \times 1.1 \times 10^{-7} \sim 8 \times 10^{-6}\ \mathrm{kg}$, about 8 mg, the mass of a small grain of sand. (c) On the far side the tidal acceleration also points away from the centre of the Earth (@fig:tidal-field), so the reading drops by the same amount. With the Moon on the horizon the tidal acceleration points down, with half the size, and the reading rises by about 4 mg.
+(a) Under the Moon the tidal acceleration points up, away from the centre of the Earth, and its size is $a_M = 1.10 \times 10^{-6}\ \mathrm{m/s^2}$. The weight that the scale feels drops by the fraction $a_M/g = 1.1 \times 10^{-7}$. (b) $70\ \mathrm{kg} \times 1.1 \times 10^{-7} \sim 8 \times 10^{-6}\ \mathrm{kg}$, about 8 mg, the mass of a grain of sand about 2 mm across. (c) On the far side the tidal acceleration also points away from the centre of the Earth (@fig:tidal-field), so the reading drops by the same amount. With the Moon on the horizon the tidal acceleration points down, with half the size, and the reading rises by about 4 mg.
 :::
 
 ::: answer exr:black-hole
@@ -120,7 +120,7 @@ In the frame of the car the effective gravity is $\mathbf{g} - \mathbf{A}$. It p
 :::
 
 ::: answer exr:boston-tide-data
-(a) 3.04 m at spring tide and 2.28 m at neap tide. The measured range goes outside both, up to 3.72 m and down to 2.16 m. (b) Up to 0.88 m, enough for the 0.63 m. (c) The equilibrium tide gives the periods but not the heights.
+(a) 3.04 m at spring tide and 2.28 m at neap tide. The measured range goes outside both, up to 3.72 m and down to 2.16 m. (b) Up to 0.44 m either way, so two neap tides can differ by up to 0.88 m, enough for the 0.63 m. (c) The equilibrium tide gives the periods but not the heights.
 :::
 
 ::: solution exr:boston-tide-data
@@ -161,7 +161,7 @@ The force has the same rule between its parts: $F_x = F'_x C - F'_y S$ and $F_y 
 :::
 
 ::: solution exr:space-station
-(a) A person at rest on the floor feels the centrifugal force $m\Omega^2 r$, so $\Omega^2 r = g$ and $\Omega = \sqrt{\const{g}/\qty{100}{m}} = \qty{0.313}{rad/s}$. The period is $2\pi/\Omega = 20.1\ \mathrm{s}$, and the rate is $60/20.1 = 2.99$ turns a minute. (b) The centrifugal force per unit mass $\Omega^2\rho$ is proportional to the distance from the axis. The head is at 98.2 m, so it is smaller by $1.8/100$, or 1.8 percent. (c) The floor moves at $\Omega r = 31.3\ \mathrm{m/s}$ in the frame of the stars. With the spin she moves at 32.3 m/s on the circle, so the floor must push with $m(32.3)^2/(100\ \mathrm{m}) = 1.065\,mg$. Against the spin she moves at 30.3 m/s, and the push is $0.937\,mg$. In the frame of the station, the Coriolis force $2m\Omega v'$ points outward when she walks with the spin and inward when she walks against it. It is $2 \times \qty{0.313}{rad/s} \times \qty{1.0}{m/s}/\const{g} = 0.064$ of her weight. The rest, $v'^2/(rg) = 0.001$, comes from her motion on the curved floor. A small station has a large $\Omega$, and these changes are one reason to make stations large.
+(a) A person at rest on the floor feels the centrifugal force $m\Omega^2 r$, so $\Omega^2 r = g$ and $\Omega = \sqrt{\const{g}/\qty{100}{m}} = \qty{0.313}{rad/s}$. The period is $2\pi/\Omega = 20.1\ \mathrm{s}$, and the rate is $60/20.1 = 2.99$ turns a minute. (b) The centrifugal force per unit mass $\Omega^2\rho$ is proportional to the distance from the axis. The head is at 98.2 m, so it is smaller by $1.8/100$, or 1.8 percent. (c) The floor moves at $\Omega r = 31.32\ \mathrm{m/s}$ in the frame of the stars. With the spin she moves at 32.32 m/s on the circle, so the floor must push with $m(\qty{32.32}{m/s})^2/\qty{100}{m} = 1.065\,mg$. Against the spin she moves at 30.32 m/s, and the push is $0.937\,mg$. In the frame of the station, the Coriolis force $2m\Omega v'$ points outward when she walks with the spin and inward when she walks against it. It is $2 \times \qty{0.313}{rad/s} \times \qty{1.0}{m/s}/\const{g} = 0.064$ of her weight. The rest, $v'^2/(rg) = 0.001$, comes from her motion on the curved floor. A small station has a large $\Omega$, and these changes are one reason to make stations large.
 :::
 
 ::: answer exr:euler-turntable
@@ -177,7 +177,7 @@ The force has the same rule between its parts: $F_x = F'_x C - F'_y S$ and $F_y 
 :::
 
 ::: solution exr:scale-equator
-(a) At a pole the centrifugal force is zero. At the equator it points up, with the size $m\Omega^2 R = \qty{70.0}{kg} \times \qty{0.0339}{m/s^2} = \qty{2.37}{N}$, so the scale reads less by $\qty{2.37}{N}/\const{g} = \qty{0.242}{kg}$. (b) The force on the scale is $m g$, so the readings differ by $\qty{70.0}{kg} \times (\qty{9.8322}{m/s^2} - \qty{9.7803}{m/s^2})/\const{g} = \qty{0.370}{kg}$. The flat shape of the Earth adds about a half to the effect of the turn. (c) The person weighs nothing when $\Omega^2 R = g$, that is $\Omega = \sqrt{g/R} = 1.240 \times 10^{-3}\ \mathrm{rad/s}$. The day would last $2\pi/\Omega = 5066\ \mathrm{s} = 1.41\ \mathrm{h}$, the period of a satellite that skims the ground.
+(a) At a pole the centrifugal force is zero. At the equator it points up, with the size $m\Omega^2 R = \qty{70.0}{kg} \times \qty{0.0339}{m/s^2} = \qty{2.37}{N}$, so the scale reads less by $\qty{2.37}{N}/\const{g} = \qty{0.242}{kg}$. (b) The force on the scale is $m$ times the local free fall, so the readings differ by $\qty{70.0}{kg} \times (\qty{9.8322}{m/s^2} - \qty{9.7803}{m/s^2})/\const{g} = \qty{0.370}{kg}$. The flat shape of the Earth adds about a half to the effect of the turn. (c) The person weighs nothing when $\Omega^2 R = g$, that is $\Omega = \sqrt{g/R} = 1.240 \times 10^{-3}\ \mathrm{rad/s}$. The day would last $2\pi/\Omega = 5066\ \mathrm{s} = 1.41\ \mathrm{h}$, the period of a satellite that skims the ground.
 :::
 
 ::: answer exr:bead-on-rod
@@ -197,11 +197,11 @@ The force has the same rule between its parts: $F_x = F'_x C - F'_y S$ and $F_y 
 :::
 
 ::: answer exr:foucault-latitude
-(a) $5.40^\circ$ an hour, once in 66.7 h. (c) $29.9^\circ$.
+(a) $4.16^\circ$ an hour, once in 86.5 h. (c) $29.9^\circ$.
 :::
 
 ::: solution exr:foucault-latitude
-(a) At the pole the rate is $360^\circ/23.934\ \mathrm{h} = 15.04^\circ$ an hour. By @eq:foucault-rate, in Hanoi it is $15.04 \times \sin 21.03^\circ = 5.40^\circ$ an hour, and a full turn takes $360/5.40 = 66.7$ hours. (b) Multiply $15.04^\circ$ an hour by the sine of your latitude. (c) A full turn takes $23.934\ \mathrm{h}/\sin\lambda$. For 48 h, $\sin\lambda = 23.934/48 = 0.4986$, so $\lambda = 29.9^\circ$.
+(a) At the pole the rate is $360^\circ/23.934\ \mathrm{h} = 15.04^\circ$ an hour. By @eq:foucault-rate, in Da Nang it is $15.04 \times \sin 16.05^\circ = 4.16^\circ$ an hour, and a full turn takes $360/4.16 = 86.5$ hours. (b) Multiply $15.04^\circ$ an hour by the sine of your latitude. (c) A full turn takes $23.934\ \mathrm{h}/\sin\lambda$. For 48 h, $\sin\lambda = 23.934/48 = 0.4986$, so $\lambda = 29.9^\circ$.
 :::
 
 ::: answer exr:cannon-ball
@@ -209,7 +209,7 @@ The force has the same rule between its parts: $F_x = F'_x C - F'_y S$ and $F_y 
 :::
 
 ::: solution exr:cannon-ball
-(a) The horizontal speed is $20\,000\ \mathrm{m}/60\ \mathrm{s} = 333.3\ \mathrm{m/s}$. The shell rises for half the flight, so its vertical speed at the start is $g T/2 = 294.3\ \mathrm{m/s}$. (b) The acceleration $2\Omega v'_y\sin\lambda$ is constant, so the deflection is $\tfrac12(2\Omega v'_y\sin\lambda)T^2 = \Omega v'_y T^2\sin\lambda = 7.292 \times 10^{-5} \times 333.3 \times 3600 \times 0.7071\ \mathrm{m} = 61.9\ \mathrm{m}$ to the east. (c) With $v'_z = gT/2 - gt$, the acceleration along $x$ is $-2\Omega\cos\lambda\,(gT/2 - gt)$. Integrate twice from 0 to $T$: $-2\Omega\cos\lambda\,(gT^3/4 - gT^3/6) = -\Omega\cos\lambda\,gT^3/6$. This is $\qty{7.292e-5}{rad/s} \times 0.7071 \times \const{g} \times (\qty{60}{s})^3/6 = 18.2\ \mathrm{m}$ to the west. On the way up the shell is pushed west, on the way down east, and the push up acts while the shell moves faster. (d) The sum is $61.9 - 18.2 = 43.7\ \mathrm{m}$ to the east of the target. The deflection is small next to the range, so the speeds of (a) are good enough.
+(a) The horizontal speed is $20\,000\ \mathrm{m}/60\ \mathrm{s} = 333.3\ \mathrm{m/s}$. The shell rises for half the flight, so its vertical speed at the start is $g T/2 = 294.3\ \mathrm{m/s}$. (b) The acceleration $2\Omega v'_y\sin\lambda$ is constant, so the deflection is $\tfrac12(2\Omega v'_y\sin\lambda)T^2 = \Omega v'_y T^2\sin\lambda = 7.292 \times 10^{-5} \times 333.3 \times 3600 \times 0.7071\ \mathrm{m} = 61.9\ \mathrm{m}$ to the east. (c) With $v'_z = gT/2 - gt$, the acceleration along $x$ is $-2\Omega\cos\lambda\,(gT/2 - gt)$. Integrate twice from 0 to $T$: $-2\Omega\cos\lambda\,(gT^3/4 - gT^3/6) = -\Omega\cos\lambda\,gT^3/6$. This is $\qty{7.292e-5}{rad/s} \times 0.7071 \times \const{g} \times (\qty{60}{s})^3/6 = 18.2\ \mathrm{m}$ to the west. On the way up the shell is pushed west, and on the way down east. The push to the west comes first, so the shell drifts west during the whole flight. The push to the east on the way down only stops the drift at the landing. (d) The sum is $61.9 - 18.2 = 43.7\ \mathrm{m}$ to the east of the target. The deflection is small next to the range, so the speeds of (a) are good enough.
 :::
 
 ::: answer exr:football-kick
@@ -233,7 +233,7 @@ The force has the same rule between its parts: $F_x = F'_x C - F'_y S$ and $F_y 
 :::
 
 ::: hint exr:foucault-equations
-(a) Add the first equation to $\mathrm{i}$ times the second. (b) Differentiate the product twice; the terms with $\dot w$ cancel, and so do two of the terms with $w$. (c) The equation for $w$ is that of a pendulum with no Coriolis term, so $w$ swings on a fixed line or a fixed thin ellipse. Multiplying by $\mathrm{e}^{-\mathrm{i}\Omega_z t}$ turns a point of the plane by the angle $-\Omega_z t$. (d) Find $\zeta(0)$ and $\dot\zeta(0)$, and from them $w(0) = A$ and $\dot w(0) = \mathrm{i}\Omega_z A$. At an end of the swing, find the velocity $\dot\zeta$ of the ball.
+(a) Add the first equation to $\mathrm{i}$ times the second. (b) Differentiate the product twice; the terms with $\dot w$ cancel, and the two terms with $\Omega_z^2 w$ add up to $\Omega_z^2 w$. (c) The equation for $w$ is that of a pendulum with no Coriolis term, so $w$ swings on a fixed line or a fixed thin ellipse. Multiplying by $\mathrm{e}^{-\mathrm{i}\Omega_z t}$ turns a point of the plane by the angle $-\Omega_z t$. (d) Find $\zeta(0)$ and $\dot\zeta(0)$, and from them $w(0) = A$ and $\dot w(0) = \mathrm{i}\Omega_z A$. At an end of the swing, find the velocity $\dot\zeta$ of the ball.
 :::
 
 ::: answer exr:electron-tube

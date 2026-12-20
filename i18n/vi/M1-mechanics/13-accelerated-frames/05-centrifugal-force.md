@@ -1,7 +1,7 @@
 ---
 title: Lực quán tính li tâm trên Trái Đất
 source: content/M1-mechanics/13-accelerated-frames/05-centrifugal-force.md
-source_hash: "18637764"
+source_hash: "9210d99b"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
@@ -14,9 +14,9 @@ Coi Trái Đất là một quả cầu bán kính $R$, và gọi $\mathbf{g}_0$ 
 
 $$ \mathbf{g} = \mathbf{g}_0 - \boldsymbol{\Omega} \times (\boldsymbol{\Omega} \times \mathbf{r}). $$ {#eq:effective-gravity}
 
-Vectơ $\mathbf{g}$ này là gia tốc rơi tự do mà ta đo được trên mặt đất. Dây dọi treo dọc theo nó, cân chỉ $m g$, và mặt nước yên lặng vuông góc với nó. Không thí nghiệm nào trên mặt đất đo riêng được hai phần của $\mathbf{g}$, vì cả hai đều tỉ lệ với khối lượng (Mục 13.2). Trong sách này, $g$ luôn là tổng đó.
+Vectơ $\mathbf{g}$ này là gia tốc rơi tự do mà ta đo được trên mặt đất. Dây dọi treo dọc theo nó, cân chỉ $m g$, và mặt nước yên lặng vuông góc với nó. Không thí nghiệm nào với một vật đứng yên trên mặt đất đo riêng được hai phần của $\mathbf{g}$, vì cả hai đều tỉ lệ với khối lượng (Mục 13.2). Trong sách này, $g$ luôn là tổng đó.
 
-@fig:effective-g-earth vẽ hai phần ở vĩ độ $45^\circ$. Phần li tâm có độ lớn $\Omega^2 R\cos\lambda$. Thành phần của nó theo phương thẳng đứng, $\Omega^2 R\cos^2\lambda$, làm $g$ nhỏ đi. Thành phần của nó dọc theo mặt đất, $\Omega^2 R\cos\lambda\sin\lambda$, hướng về phía xích đạo và làm $\mathbf{g}$ nghiêng đi. Độ nghiêng nhỏ, nên góc $\delta$ giữa dây dọi và đường nối tới tâm Trái Đất bằng tỉ số của hai thành phần:
+@fig:effective-g-earth vẽ hai phần ở vĩ độ $45^\circ$. Phần li tâm có độ lớn $\Omega^2 R\cos\lambda$. Thành phần của nó theo phương thẳng đứng, $\Omega^2 R\cos^2\lambda$, làm $g$ nhỏ đi. Thành phần của nó dọc theo mặt đất, $\Omega^2 R\cos\lambda\sin\lambda$, hướng về phía xích đạo và làm $\mathbf{g}$ nghiêng đi. Độ nghiêng nhỏ, nên góc $\delta$ giữa dây dọi và đường nối tới tâm Trái Đất bằng tỉ số của thành phần dọc theo mặt đất và $g_0$:
 
 $$ \delta = \frac{\Omega^2 R}{2 g_0}\sin 2\lambda. $$ {#eq:plumb-deviation}
 
@@ -67,10 +67,10 @@ $$ h = \frac{\Omega^2 R^2}{2g} = \qty{11.0}{km}. $$
 Trong mô hình này, bán kính ở xích đạo dài hơn bán kính ở cực 11,0 km: 1 phần 578. Newton không đặt toàn bộ khối lượng ở tâm. Ông lấy một Trái Đất bằng chất lỏng có cùng mật độ ở mọi nơi, và chính hình dẹt của nó làm tăng thêm hiệu ứng. Ông tìm được 1 phần 230. Giá trị đo được nằm giữa hai số đó: bán kính xích đạo dài hơn bán kính cực 21,4 km, tức 1 phần 298 [@moritz2000]. @fig:flattening-models so sánh ba giá trị. Trái Đất thật đặc hơn ở gần tâm so với gần bề mặt, nên nó nằm giữa Trái Đất của Huygens với toàn bộ khối lượng ở tâm và Trái Đất của Newton có một mật độ.
 
 ::: figure fig:flattening-models {fig=m1-13-flattening-models width=0.6}
-Hiệu giữa bán kính xích đạo và bán kính cực của Trái Đất. Mô hình của Huygens đặt toàn bộ khối lượng ở tâm và cho 11,0 km. Mô hình của Newton, một chất lỏng có một mật độ, cho 27,6 km. Giá trị đo được là 21,4 km [@moritz2000]. Trái Đất thật đặc hơn ở gần tâm, nên nó nằm giữa hai mô hình.
+Hiệu giữa bán kính xích đạo và bán kính cực của Trái Đất. Mô hình của Huygens đặt toàn bộ khối lượng ở tâm và cho 11,0 km. Mô hình của Newton, một chất lỏng có một mật độ, cho 27,6 km. Giá trị đo được là 21,4 km [@moritz2000].
 :::
 
-Hình dẹt và độ nghiêng của dây dọi là một hiệu ứng. Dây dọi vuông góc với mặt biển, và mặt biển vuông góc với $\mathbf{g}$. Vì vậy trên Trái Đất thật, dây dọi vuông góc với mặt biển, và độ nghiêng của @eq:plumb-deviation là góc giữa mặt đó và một mặt cầu.
+Hình dẹt và độ nghiêng của dây dọi là một hiệu ứng. Dây dọi vuông góc với mặt biển, và mặt biển vuông góc với $\mathbf{g}$. Vì vậy trên Trái Đất thật, dây dọi vuông góc với mặt biển, và độ nghiêng của dây dọi là góc giữa mặt đó và một mặt cầu. Trên Trái Đất thật, góc này bằng $0{,}19^\circ$ ở $45^\circ$. Nó lớn gấp khoảng hai lần $0{,}099^\circ$ của @eq:plumb-deviation, vì hình dẹt cũng làm lực hút hấp dẫn nghiêng đi.
 
 ## Nước trong một cái xô đang quay {#sec:bucket}
 

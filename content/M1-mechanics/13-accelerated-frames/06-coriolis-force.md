@@ -40,7 +40,7 @@ That is $3.15 \times 10^{-4}$ of $g$, to the right of the motion. The road must 
 
 ## A falling stone {#sec:falling-body}
 
-Now the answer to the question of the opening. A stone falls from rest from the height $H$. Its vertical velocity is $v'_z = -g t$, as in Chapter 1. The Coriolis force changes this velocity only a little, so take $v'_z = -gt$ in @eq:coriolis-local. The acceleration to the east is $2\Omega g t\cos\lambda$. Integrate twice from rest: the stone moves to the east by $\tfrac13\Omega g t^3\cos\lambda$. It falls for the time $t = \sqrt{2H/g}$, so it lands to the east of the point straight below the release, by
+Now the answer to the Predict question at the start of the chapter. A stone falls from rest from the height $H$. Its vertical velocity is $v'_z = -g t$, as in Chapter 1. The Coriolis force changes this velocity only a little, so take $v'_z = -gt$ in @eq:coriolis-local. The acceleration to the east is $2\Omega g t\cos\lambda$. Integrate twice from rest: the stone moves to the east by $\tfrac13\Omega g t^3\cos\lambda$. It falls for the time $t = \sqrt{2H/g}$, so it lands to the east of the point straight below the release, by
 
 $$ x = \tfrac13\Omega g t^3\cos\lambda = \tfrac13\Omega\sqrt{8H^3/g}\,\cos\lambda. $$ {#eq:eastward-deflection}
 
@@ -108,7 +108,7 @@ The equations of the swing show this in detail. For small swings, the ball moves
 
 $$ \ddot x = -\omega_0^2 x + 2\Omega\sin\lambda\,\dot y, \qquad \ddot y = -\omega_0^2 y - 2\Omega\sin\lambda\,\dot x, $$ {#eq:foucault-equations}
 
-with $\omega_0 = \sqrt{g/L}$, as for any pendulum (Chapter 6). In a frame that turns at the rate $\Omega\sin\lambda$ with the plane, the two Coriolis terms cancel, and the ball swings as an ordinary pendulum, along a line through the centre. @exr:foucault-equations shows this. @fig:foucault-path shows the path from the simulation `foucault`, which integrates @eq:foucault-equations for the pendulum of the Panthéon.
+with $\omega_0 = \sqrt{g/L}$, where $L$ is the length of the wire, as for any pendulum (Chapter 6). In a frame that turns at the rate $\Omega\sin\lambda$ with the plane, the two Coriolis terms cancel, and the ball swings as an ordinary pendulum, along a line through the centre. @exr:foucault-equations shows this. @fig:foucault-path shows the path from the simulation `foucault`, which integrates @eq:foucault-equations for the pendulum of the Panthéon.
 
 ::: figure fig:foucault-path {fig=m1-13-foucault-path width=1.0 interactive=foucault-pendulum alt="Two panels. Left: the path of the bob seen from above over 8 periods, with the rotation of the Earth made 200 times larger. The bob swings through the centre and back, and each swing is turned a little clockwise from the one before, so the path is a star of thin petals with a sharp point at each end, inside a circle of radius 3 m. Right: the angle of the plane of the swing against the time over 24 hours. A dashed line for the pole rises to 361 degrees, the dots for Paris lie on a line that rises to 272 degrees, and the line for the equator stays at zero."}
 The swing of the pendulum of the Panthéon, 67 m long at the latitude $48.85^\circ$, seen from above in the frame of the ground, from the simulation `foucault`. (a) The path over 8 periods of 16.42 s, with the rotation of the Earth made 200 times larger so that the turn shows. The ball stops at each end of its swing, so the path has a sharp point there. With the true rotation the plane turns by only $0.05^\circ$ in each period. (b) The angle of the plane of swing over 24 h with the true rotation. The points of the simulation lie on the line of $11.33^\circ$ an hour, between the pole ($15.04^\circ$ an hour) and the equator (0).
@@ -121,12 +121,12 @@ Find the rate at which the plane of the pendulum of the Panthéon turns, at the 
 
 $$ \Omega\sin\lambda = \qty{15.041}{°/h} \times \sin 48.85^\circ = \qty{11.33}{°/h}. $$
 
-A full turn takes $360/11.33 = 31.8$ hours. In one period the plane turns by $0.0517^\circ$, and the end of a swing of 3 m moves by $\qty{2.70}{mm}$ along its arc.
+A full turn takes $360/11.33 = 31.8$ hours. In one period the plane turns by $0.0517^\circ$, and the end of a swing of 3 m moves by $\qty{2.7}{mm}$ along its arc.
 
 *Check.* A full turn of the plane at the latitude $\lambda$ takes a sidereal day divided by $\sin\lambda$: a sidereal day at the poles, longer at all other latitudes, and without end at the equator. Foucault put a ring of sand at the ends of the swing. A pin under the ball cut the sand at each pass, and in each period the cut moved by about 3 mm.
 :::
 
-@fig:foucault-rate-vs-latitude shows @eq:foucault-rate for all latitudes. In Hanoi, at $21.03^\circ$, the plane turns at $5.40^\circ$ an hour and takes 66.7 hours to turn once. In Ho Chi Minh City, at $10.8^\circ$, it turns at $2.81^\circ$ an hour, once in about 128 hours. In Sydney, at $33.9^\circ$ south, it turns anticlockwise at $8.39^\circ$ an hour.
+@fig:foucault-rate-vs-latitude shows @eq:foucault-rate for all latitudes. In Hanoi, at $21.03^\circ$, the plane turns at $5.40^\circ$ an hour and takes 66.7 hours to turn once. In Ho Chi Minh City, at $10.78^\circ$, it turns at $2.81^\circ$ an hour, once in about 128 hours. In Sydney, at $33.9^\circ$ south, it turns anticlockwise at $8.39^\circ$ an hour.
 
 ::: figure fig:foucault-rate-vs-latitude {fig=m1-13-foucault-rate-vs-latitude width=0.7}
 The rate at which the plane of a Foucault pendulum turns, $\Omega\sin\lambda$ in degrees an hour, against the latitude. It is $15.04^\circ$ an hour at the poles and zero at the equator. A positive rate is clockwise seen from above. The points mark Paris, Hanoi, Ho Chi Minh City and Sydney.

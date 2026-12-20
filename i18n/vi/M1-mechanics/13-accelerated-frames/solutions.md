@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/M1-mechanics/13-accelerated-frames/solutions.md
-source_hash: 555d132a
+source_hash: "e171fd2f"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
@@ -112,7 +112,7 @@ Trong hệ quy chiếu gắn với ô tô, trọng lực hiệu dụng là $\mat
 :::
 
 ::: solution exr:moon-overhead
-(a) Ngay dưới Mặt Trăng, gia tốc thủy triều hướng lên, ra xa tâm Trái Đất, và độ lớn của nó là $a_M = 1{,}10 \times 10^{-6}\ \mathrm{m/s^2}$. Trọng lượng mà cân cảm nhận giảm đi một phần $a_M/g = 1{,}1 \times 10^{-7}$. (b) $70\ \mathrm{kg} \times 1{,}1 \times 10^{-7} \sim 8 \times 10^{-6}\ \mathrm{kg}$, khoảng 8 mg, bằng khối lượng một hạt cát nhỏ. (c) Ở phía bên kia, gia tốc thủy triều cũng hướng ra xa tâm Trái Đất (@fig:tidal-field), nên số chỉ giảm cùng một lượng. Khi Mặt Trăng ở đường chân trời, gia tốc thủy triều hướng xuống, với độ lớn bằng một nửa, và số chỉ tăng khoảng 4 mg.
+(a) Ngay dưới Mặt Trăng, gia tốc thủy triều hướng lên, ra xa tâm Trái Đất, và độ lớn của nó là $a_M = 1{,}10 \times 10^{-6}\ \mathrm{m/s^2}$. Trọng lượng mà cân cảm nhận giảm đi một phần $a_M/g = 1{,}1 \times 10^{-7}$. (b) $70\ \mathrm{kg} \times 1{,}1 \times 10^{-7} \sim 8 \times 10^{-6}\ \mathrm{kg}$, khoảng 8 mg, bằng khối lượng một hạt cát cỡ 2 mm. (c) Ở phía bên kia, gia tốc thủy triều cũng hướng ra xa tâm Trái Đất (@fig:tidal-field), nên số chỉ giảm cùng một lượng. Khi Mặt Trăng ở đường chân trời, gia tốc thủy triều hướng xuống, với độ lớn bằng một nửa, và số chỉ tăng khoảng 4 mg.
 :::
 
 ::: answer exr:black-hole
@@ -124,7 +124,7 @@ Trong hệ quy chiếu gắn với ô tô, trọng lực hiệu dụng là $\mat
 :::
 
 ::: answer exr:boston-tide-data
-(a) 3,04 m lúc triều cường và 2,28 m lúc triều kém. Độ lớn triều đo được vượt ra ngoài cả hai, lên tới 3,72 m và xuống tới 2,16 m. (b) Tới 0,88 m, đủ cho 0,63 m. (c) Thủy triều cân bằng cho các chu kì nhưng không cho độ cao.
+(a) 3,04 m lúc triều cường và 2,28 m lúc triều kém. Độ lớn triều đo được vượt ra ngoài cả hai, lên tới 3,72 m và xuống tới 2,16 m. (b) Tới 0,44 m theo mỗi chiều, nên hai lần triều kém có thể chênh nhau tới 0,88 m, đủ cho 0,63 m. (c) Thủy triều cân bằng cho các chu kì nhưng không cho độ cao.
 :::
 
 ::: solution exr:boston-tide-data
@@ -165,7 +165,7 @@ Các thành phần của lực theo cùng quy tắc: $F_x = F'_x C - F'_y S$ và
 :::
 
 ::: solution exr:space-station
-(a) Một người đứng yên trên sàn cảm thấy lực quán tính li tâm $m\Omega^2 r$, nên $\Omega^2 r = g$ và $\Omega = \sqrt{\const{g}/\qty{100}{m}} = \qty{0.313}{rad/s}$. Chu kì là $2\pi/\Omega = 20{,}1\ \mathrm{s}$, và tốc độ quay là $60/20{,}1 = 2{,}99$ vòng mỗi phút. (b) Lực quán tính li tâm trên một đơn vị khối lượng, $\Omega^2\rho$, tỉ lệ với khoảng cách tới trục. Đầu ở 98,2 m, nên nhỏ hơn $1{,}8/100$, tức 1,8 phần trăm. (c) Sàn chuyển động với tốc độ $\Omega r = 31{,}3\ \mathrm{m/s}$ trong hệ quy chiếu của các ngôi sao. Khi đi theo chiều quay, người đó chuyển động với tốc độ 32,3 m/s trên đường tròn, nên sàn phải đẩy với lực $m(32{,}3)^2/(100\ \mathrm{m}) = 1{,}065\,mg$. Khi đi ngược chiều quay, tốc độ là 30,3 m/s, và lực đẩy là $0{,}937\,mg$. Trong hệ quy chiếu của trạm, lực Coriolis $2m\Omega v'$ hướng ra ngoài khi đi theo chiều quay và hướng vào trong khi đi ngược chiều. Nó bằng $2 \times \qty{0.313}{rad/s} \times \qty{1.0}{m/s}/\const{g} = 0{,}064$ trọng lượng. Phần còn lại, $v'^2/(rg) = 0{,}001$, đến từ chuyển động trên sàn cong. Một trạm nhỏ có $\Omega$ lớn, và những thay đổi này là một lí do để làm trạm lớn.
+(a) Một người đứng yên trên sàn cảm thấy lực quán tính li tâm $m\Omega^2 r$, nên $\Omega^2 r = g$ và $\Omega = \sqrt{\const{g}/\qty{100}{m}} = \qty{0.313}{rad/s}$. Chu kì là $2\pi/\Omega = 20{,}1\ \mathrm{s}$, và tốc độ quay là $60/20{,}1 = 2{,}99$ vòng mỗi phút. (b) Lực quán tính li tâm trên một đơn vị khối lượng, $\Omega^2\rho$, tỉ lệ với khoảng cách tới trục. Đầu ở 98,2 m, nên nhỏ hơn $1{,}8/100$, tức 1,8 phần trăm. (c) Sàn chuyển động với tốc độ $\Omega r = 31{,}32\ \mathrm{m/s}$ trong hệ quy chiếu của các ngôi sao. Khi đi theo chiều quay, người đó chuyển động với tốc độ 32,32 m/s trên đường tròn, nên sàn phải đẩy với lực $m(\qty{32.32}{m/s})^2/\qty{100}{m} = 1{,}065\,mg$. Khi đi ngược chiều quay, tốc độ là 30,32 m/s, và lực đẩy là $0{,}937\,mg$. Trong hệ quy chiếu của trạm, lực Coriolis $2m\Omega v'$ hướng ra ngoài khi đi theo chiều quay và hướng vào trong khi đi ngược chiều. Nó bằng $2 \times \qty{0.313}{rad/s} \times \qty{1.0}{m/s}/\const{g} = 0{,}064$ trọng lượng. Phần còn lại, $v'^2/(rg) = 0{,}001$, đến từ chuyển động trên sàn cong. Một trạm nhỏ có $\Omega$ lớn, và những thay đổi này là một lí do để làm trạm lớn.
 :::
 
 ::: answer exr:euler-turntable
@@ -181,7 +181,7 @@ Các thành phần của lực theo cùng quy tắc: $F_x = F'_x C - F'_y S$ và
 :::
 
 ::: solution exr:scale-equator
-(a) Ở cực, lực quán tính li tâm bằng không. Ở xích đạo, nó hướng lên, với độ lớn $m\Omega^2 R = \qty{70.0}{kg} \times \qty{0.0339}{m/s^2} = \qty{2.37}{N}$, nên cân chỉ ít hơn $\qty{2.37}{N}/\const{g} = \qty{0.242}{kg}$. (b) Lực tác dụng lên cân là $m g$, nên hai số chỉ khác nhau $\qty{70.0}{kg} \times (\qty{9.8322}{m/s^2} - \qty{9.7803}{m/s^2})/\const{g} = \qty{0.370}{kg}$. Hình dạng dẹt của Trái Đất cộng thêm khoảng một nửa vào hiệu ứng của sự quay. (c) Người đó không còn trọng lượng khi $\Omega^2 R = g$, tức là $\Omega = \sqrt{g/R} = 1{,}240 \times 10^{-3}\ \mathrm{rad/s}$. Một ngày sẽ kéo dài $2\pi/\Omega = 5066\ \mathrm{s} = 1{,}41\ \mathrm{h}$, bằng chu kì của một vệ tinh bay sát mặt đất.
+(a) Ở cực, lực quán tính li tâm bằng không. Ở xích đạo, nó hướng lên, với độ lớn $m\Omega^2 R = \qty{70.0}{kg} \times \qty{0.0339}{m/s^2} = \qty{2.37}{N}$, nên cân chỉ ít hơn $\qty{2.37}{N}/\const{g} = \qty{0.242}{kg}$. (b) Lực tác dụng lên cân bằng $m$ nhân với gia tốc rơi tự do tại chỗ, nên hai số chỉ khác nhau $\qty{70.0}{kg} \times (\qty{9.8322}{m/s^2} - \qty{9.7803}{m/s^2})/\const{g} = \qty{0.370}{kg}$. Hình dạng dẹt của Trái Đất cộng thêm khoảng một nửa vào hiệu ứng của sự quay. (c) Người đó không còn trọng lượng khi $\Omega^2 R = g$, tức là $\Omega = \sqrt{g/R} = 1{,}240 \times 10^{-3}\ \mathrm{rad/s}$. Một ngày sẽ kéo dài $2\pi/\Omega = 5066\ \mathrm{s} = 1{,}41\ \mathrm{h}$, bằng chu kì của một vệ tinh bay sát mặt đất.
 :::
 
 ::: answer exr:bead-on-rod
@@ -201,11 +201,11 @@ Các thành phần của lực theo cùng quy tắc: $F_x = F'_x C - F'_y S$ và
 :::
 
 ::: answer exr:foucault-latitude
-(a) $5{,}40^\circ$ mỗi giờ, một vòng trong 66,7 h. (c) $29{,}9^\circ$.
+(a) $4{,}16^\circ$ mỗi giờ, một vòng trong 86,5 h. (c) $29{,}9^\circ$.
 :::
 
 ::: solution exr:foucault-latitude
-(a) Ở cực, tốc độ là $360^\circ/23{,}934\ \mathrm{h} = 15{,}04^\circ$ mỗi giờ. Theo @eq:foucault-rate, ở Hà Nội nó là $15{,}04 \times \sin 21{,}03^\circ = 5{,}40^\circ$ mỗi giờ, và một vòng trọn mất $360/5{,}40 = 66{,}7$ giờ. (b) Nhân $15{,}04^\circ$ mỗi giờ với sin của vĩ độ của bạn. (c) Một vòng trọn mất $23{,}934\ \mathrm{h}/\sin\lambda$. Với 48 h, $\sin\lambda = 23{,}934/48 = 0{,}4986$, nên $\lambda = 29{,}9^\circ$.
+(a) Ở cực, tốc độ là $360^\circ/23{,}934\ \mathrm{h} = 15{,}04^\circ$ mỗi giờ. Theo @eq:foucault-rate, ở Đà Nẵng nó là $15{,}04 \times \sin 16{,}05^\circ = 4{,}16^\circ$ mỗi giờ, và một vòng trọn mất $360/4{,}16 = 86{,}5$ giờ. (b) Nhân $15{,}04^\circ$ mỗi giờ với sin của vĩ độ của bạn. (c) Một vòng trọn mất $23{,}934\ \mathrm{h}/\sin\lambda$. Với 48 h, $\sin\lambda = 23{,}934/48 = 0{,}4986$, nên $\lambda = 29{,}9^\circ$.
 :::
 
 ::: answer exr:cannon-ball
@@ -213,7 +213,7 @@ Các thành phần của lực theo cùng quy tắc: $F_x = F'_x C - F'_y S$ và
 :::
 
 ::: solution exr:cannon-ball
-(a) Tốc độ nằm ngang là $20\,000\ \mathrm{m}/60\ \mathrm{s} = 333{,}3\ \mathrm{m/s}$. Quả đạn đi lên trong nửa thời gian bay, nên tốc độ thẳng đứng lúc đầu của nó là $g T/2 = 294{,}3\ \mathrm{m/s}$. (b) Gia tốc $2\Omega v'_y\sin\lambda$ không đổi, nên độ lệch là $\tfrac12(2\Omega v'_y\sin\lambda)T^2 = \Omega v'_y T^2\sin\lambda = 7{,}292 \times 10^{-5} \times 333{,}3 \times 3600 \times 0{,}7071\ \mathrm{m} = 61{,}9\ \mathrm{m}$ về phía đông. (c) Với $v'_z = gT/2 - gt$, gia tốc dọc theo $x$ là $-2\Omega\cos\lambda\,(gT/2 - gt)$. Lấy tích phân hai lần từ 0 đến $T$: $-2\Omega\cos\lambda\,(gT^3/4 - gT^3/6) = -\Omega\cos\lambda\,gT^3/6$. Giá trị này là $\qty{7.292e-5}{rad/s} \times 0{,}7071 \times \const{g} \times (\qty{60}{s})^3/6 = 18{,}2\ \mathrm{m}$ về phía tây. Trên đường đi lên, quả đạn bị đẩy về phía tây, trên đường đi xuống về phía đông, và lực đẩy lúc đi lên tác dụng khi quả đạn chuyển động nhanh hơn. (d) Tổng là $61{,}9 - 18{,}2 = 43{,}7\ \mathrm{m}$ về phía đông của mục tiêu. Độ lệch nhỏ so với tầm xa, nên các tốc độ ở (a) đủ tốt.
+(a) Tốc độ nằm ngang là $20\,000\ \mathrm{m}/60\ \mathrm{s} = 333{,}3\ \mathrm{m/s}$. Quả đạn đi lên trong nửa thời gian bay, nên tốc độ thẳng đứng lúc đầu của nó là $g T/2 = 294{,}3\ \mathrm{m/s}$. (b) Gia tốc $2\Omega v'_y\sin\lambda$ không đổi, nên độ lệch là $\tfrac12(2\Omega v'_y\sin\lambda)T^2 = \Omega v'_y T^2\sin\lambda = 7{,}292 \times 10^{-5} \times 333{,}3 \times 3600 \times 0{,}7071\ \mathrm{m} = 61{,}9\ \mathrm{m}$ về phía đông. (c) Với $v'_z = gT/2 - gt$, gia tốc dọc theo $x$ là $-2\Omega\cos\lambda\,(gT/2 - gt)$. Lấy tích phân hai lần từ 0 đến $T$: $-2\Omega\cos\lambda\,(gT^3/4 - gT^3/6) = -\Omega\cos\lambda\,gT^3/6$. Giá trị này là $\qty{7.292e-5}{rad/s} \times 0{,}7071 \times \const{g} \times (\qty{60}{s})^3/6 = 18{,}2\ \mathrm{m}$ về phía tây. Trên đường đi lên, quả đạn bị đẩy về phía tây, và trên đường đi xuống về phía đông. Lực đẩy về phía tây đến trước, nên quả đạn trôi về phía tây trong suốt thời gian bay. Lực đẩy về phía đông lúc đi xuống chỉ làm sự trôi này dừng lại lúc chạm đất. (d) Tổng là $61{,}9 - 18{,}2 = 43{,}7\ \mathrm{m}$ về phía đông của mục tiêu. Độ lệch nhỏ so với tầm xa, nên các tốc độ ở (a) đủ tốt.
 :::
 
 ::: answer exr:football-kick
@@ -237,7 +237,7 @@ Các thành phần của lực theo cùng quy tắc: $F_x = F'_x C - F'_y S$ và
 :::
 
 ::: hint exr:foucault-equations
-(a) Cộng phương trình thứ nhất với $\mathrm{i}$ nhân phương trình thứ hai. (b) Lấy đạo hàm tích hai lần; các số hạng chứa $\dot w$ triệt tiêu nhau, và hai trong các số hạng chứa $w$ cũng vậy. (c) Phương trình của $w$ là phương trình của một con lắc không có số hạng Coriolis, nên $w$ dao động trên một đường thẳng cố định hoặc một elip mảnh cố định. Nhân với $\mathrm{e}^{-\mathrm{i}\Omega_z t}$ làm quay một điểm của mặt phẳng một góc $-\Omega_z t$. (d) Tìm $\zeta(0)$ và $\dot\zeta(0)$, rồi từ đó $w(0) = A$ và $\dot w(0) = \mathrm{i}\Omega_z A$. Tại một đầu của dao động, tìm vận tốc $\dot\zeta$ của quả cầu.
+(a) Cộng phương trình thứ nhất với $\mathrm{i}$ nhân phương trình thứ hai. (b) Lấy đạo hàm tích hai lần; các số hạng chứa $\dot w$ triệt tiêu nhau, và hai số hạng chứa $\Omega_z^2 w$ cộng lại thành $\Omega_z^2 w$. (c) Phương trình của $w$ là phương trình của một con lắc không có số hạng Coriolis, nên $w$ dao động trên một đường thẳng cố định hoặc một elip mảnh cố định. Nhân với $\mathrm{e}^{-\mathrm{i}\Omega_z t}$ làm quay một điểm của mặt phẳng một góc $-\Omega_z t$. (d) Tìm $\zeta(0)$ và $\dot\zeta(0)$, rồi từ đó $w(0) = A$ và $\dot w(0) = \mathrm{i}\Omega_z A$. Tại một đầu của dao động, tìm vận tốc $\dot\zeta$ của quả cầu.
 :::
 
 ::: answer exr:electron-tube

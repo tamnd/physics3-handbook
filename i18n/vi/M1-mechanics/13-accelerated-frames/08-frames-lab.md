@@ -1,7 +1,7 @@
 ---
 title: Thực hành
 source: content/M1-mechanics/13-accelerated-frames/08-frames-lab.md
-source_hash: "6522af5f"
+source_hash: "7f6cd7f6"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ Chương này có hai bài thực hành. Trong bài thứ nhất, bạn lăn m�
 ::: lab lab:rotating-marble (Một viên bi nhìn từ bàn xoay) {kind=home kit=phone}
 *Mục tiêu.* Quay phim một chuyển động trong hai hệ quy chiếu: hệ quy chiếu của căn phòng và hệ quy chiếu của một bàn xoay. Đo độ cong của đường đi trong hệ quy chiếu quay và so sánh nó với $2\Omega/v$, giá trị mà lực Coriolis cho ở gần trục. Sau đó đo gia tốc li tâm $\Omega^2 r$ bằng các cảm biến của một điện thoại.
 
-*Dụng cụ.* Một bàn xoay đặt trên bàn ăn, loại mâm xoay, rộng khoảng 30 cm trở lên. Một tấm nhựa acrylic trong suốt, khoảng 50 cm mỗi cạnh và dày ít nhất 4 mm. Hai chồng sách cao bằng nhau, 20 đến 25 cm, để đỡ tấm nhựa. Một viên bi thủy tinh. Hai điện thoại: điện thoại A quay được 120 hình mỗi giây trở lên, và điện thoại B có thể là bất kì điện thoại nào, đặt trên một giá hoặc một chồng sách. Băng dính, một bút dạ và một cái thước. Phần mềm miễn phí Tracker, hoặc bất kì phần mềm nào cho vị trí của một điểm trong từng hình của video. Ứng dụng miễn phí phyphox cho phần thứ hai.
+*Dụng cụ.* Một bàn xoay đặt trên bàn ăn, loại mâm xoay, rộng khoảng 30 cm. Một tấm nhựa acrylic trong suốt, dày ít nhất 4 mm và rộng hơn bàn xoay khoảng 20 cm: tấm vuông 50 cm cho một bàn xoay 30 cm. Hai chồng sách cao bằng nhau, 20 đến 25 cm, để đỡ tấm nhựa. Một viên bi thủy tinh. Hai điện thoại: điện thoại A quay được 120 hình mỗi giây trở lên, và điện thoại B có thể là bất kì điện thoại nào, đặt trên một giá hoặc một chồng sách. Băng dính, một bút dạ và một cái thước. Phần mềm miễn phí Tracker, hoặc bất kì phần mềm nào cho vị trí của một điểm trong từng hình của video. Ứng dụng miễn phí phyphox cho phần thứ hai.
 
 *Bố trí.* @fig:marble-turntable-setup vẽ cách bố trí.
 
@@ -35,9 +35,9 @@ Cách bố trí bài thực hành, nhìn từ bên cạnh. Một tấm nhựa tr
 
 *Xử lí số liệu.*
 
-1. Trong video của điện thoại B, tìm thời gian của 3 vòng quay của dấu băng dính từ số thứ tự của các hình. Tốc độ quay là $\Omega = 3 \times 2\pi$ chia cho thời gian đó. Theo dõi viên bi trên 20 cm, và khớp một đường thẳng với $x(t)$ để có tốc độ $v$ của nó.
+1. Trong video của điện thoại B, tìm thời gian của 3 vòng quay của dấu băng dính từ số thứ tự của các hình. Tốc độ quay là $\Omega = 3 \times 2\pi$ chia cho thời gian đó. Theo dõi viên bi trên 20 cm có tâm ở dấu chữ thập, và khớp một đường thẳng với $x(t)$ để có tốc độ $v$ của nó.
 2. Camera của điện thoại A nhìn lên, nên video của nó là một ảnh qua gương. Lật nó trái sang phải trong Tracker trước khi bạn theo dõi viên bi. Khi đó bàn xoay cũng quay ngược chiều kim đồng hồ trong video.
-3. Trong video của điện thoại A, đặt thang đo theo hai chấm và đặt tốc độ quay là 120 hình mỗi giây. Theo dõi viên bi khi nó ở cách dấu chữ thập không quá 4 cm.
+3. Trong video của điện thoại A, đặt thang đo theo hai chấm và đặt tốc độ ghi hình là 120 hình mỗi giây. Theo dõi viên bi khi nó ở cách dấu chữ thập không quá 4 cm.
 4. Đưa các điểm vào một bảng tính. Xoay các trục sao cho đường nối từ điểm đầu tới điểm cuối nằm dọc theo $x'$, và khớp parabol $y' = c_0 + c_1x' + c_2x'^2$, bằng hàm LINEST hoặc phép khớp của phần mềm của bạn. Độ cong của đường đi là $\kappa = 2|c_2|$, và phần mềm cho độ bất định của nó.
 5. So sánh $\kappa$ với $2\Omega/v$ cho mỗi lần lăn. Tìm tỉ số và độ bất định của nó.
 
@@ -51,7 +51,7 @@ $$ \kappa = \frac{2\Omega}{v}. $$ {#eq:marble-curvature}
 Lần lăn 4 của bộ số liệu mẫu: bàn xoay quay ngược chiều kim đồng hồ với 1,92 rad/s, và viên bi lăn với 0,28 m/s. (a) Trong hệ quy chiếu của căn phòng, từ điện thoại B, viên bi chuyển động trên một đường thẳng, mỗi 1/30 s một chấm. (b) Trong hệ quy chiếu của bàn xoay, từ điện thoại A, sau khi lật ảnh, cùng các chấm đó nằm trên một đường cong rẽ sang phải. Đĩa xám là cửa sổ, trong phạm vi 4 cm quanh trục, và đường cong nét đứt là parabol đã khớp.
 :::
 
-*Một bộ số liệu mẫu.* Bảng cho năm lần lăn. Số liệu được tính từ một mô hình của những lần lăn như vậy. Trong mô hình, viên bi lăn trên một đường thẳng và chậm dần với $\qty{0.02}{m/s^2}$. Máy quay phim với 120 hình mỗi giây, với sai số 1 mm ở mỗi vị trí. Mỗi độ bất định là một độ bất định chuẩn.
+*Một bộ số liệu mẫu.* Bảng cho năm lần lăn. Số liệu được tính từ một mô hình của những lần lăn như vậy. Trong mô hình, viên bi lăn trên một đường thẳng và chậm dần với $\qty{0.02}{m/s^2}$. Máy quay phim với 120 hình mỗi giây, với sai số 1 mm ở mỗi vị trí. Mỗi độ bất định là một độ bất định chuẩn. Tỉ số được tính trước khi làm tròn, nên nó có thể khác tỉ số của các giá trị in trong bảng 0,01.
 
 | Lần | $\Omega$ (rad/s) | $v$ (m/s) | $\kappa$ (1/m) | $2\Omega/v$ (1/m) | Tỉ số |
 | --- | --- | --- | --- | --- | --- |
@@ -61,9 +61,9 @@ Lần lăn 4 của bộ số liệu mẫu: bàn xoay quay ngược chiều kim �
 | 4 | 1,92 | 0,28 | $14{,}4 \pm 0{,}7$ | 13,7 | 1,05 |
 | 5 | 2,17 | 0,39 | $11{,}8 \pm 0{,}9$ | 11,1 | 1,06 |
 
-Các tỉ số phân tán quanh 1 cỡ bằng độ bất định của chúng, gần 0,08. Trung bình của chúng, với mỗi lần lăn có trọng số theo độ bất định của nó, là $1{,}02 \pm 0{,}03$. @fig:marble-curvature-results (a) vẽ $\kappa$ theo $2\Omega/v$. Các điểm nằm trên đường thẳng có độ dốc 1, nên số liệu phù hợp với lực Coriolis: độ cong tăng theo tốc độ quay và giảm theo tốc độ của viên bi, đúng như @eq:marble-curvature nói.
+Các tỉ số phân tán quanh 1 cỡ bằng độ bất định của chúng, gần 0,08. Trung bình của chúng, với trọng số của mỗi lần lăn bằng nghịch đảo bình phương độ bất định của nó, là $1{,}02 \pm 0{,}03$. @fig:marble-curvature-results (a) vẽ $\kappa$ theo $2\Omega/v$. Các điểm nằm trên đường thẳng có độ dốc 1, nên số liệu phù hợp với lực Coriolis: độ cong tăng theo tốc độ quay và giảm theo tốc độ của viên bi, đúng như @eq:marble-curvature nói.
 
-Phép khớp một parabol trên 4 cm không chính xác. Đường đi không phải là một parabol, và lực quán tính li tâm và sự chậm dần của viên bi làm nó cong thêm một chút. Mô hình cho độ lệch hệ thống từ $+2$ đến $+5$ phần trăm với những lần lăn này, trung bình 3 phần trăm. Khi khử độ lệch đó, tỉ số trung bình là $0{,}99 \pm 0{,}03$.
+Phép khớp một parabol trong phạm vi 4 cm quanh trục không chính xác. Đường đi không phải là một parabol, và lực quán tính li tâm và sự chậm dần của viên bi làm nó cong thêm một chút. Mô hình cho độ lệch hệ thống từ $+2$ đến $+5$ phần trăm với những lần lăn này, trung bình 3 phần trăm. Khi khử độ lệch đó, tỉ số trung bình là $0{,}99 \pm 0{,}03$.
 
 ::: figure fig:marble-curvature-results {fig=m1-13-marble-curvature-results width=1.0}
 (a) Độ cong $\kappa$ của đường đi trong hệ quy chiếu của bàn xoay theo $2\Omega/v$, cho năm lần lăn của bộ số liệu mẫu, với các thanh sai số bằng một độ bất định chuẩn. Đường thẳng có độ dốc 1. (b) Gia tốc li tâm từ phyphox theo $\Omega^2$, với điện thoại A cách trục 0,12 m. Đường thẳng khớp qua gốc tọa độ có độ dốc $r = 0{,}122 \pm 0{,}001$ m.
@@ -101,11 +101,11 @@ Xoay bàn xoay chậm, một vòng trong 2,5 s hoặc chậm hơn, và không ba
 3. Từ độ dốc, tìm xem giới hạn đã giảm bao nhiêu bậc độ lớn mỗi thập kỉ, kèm độ bất định của phép khớp.
 4. Xem các phần dư của phép khớp. Những phép thử nào nằm xa đường thẳng?
 
-*Kết quả.* Các độ lệch chuẩn hoá là 1,3 cho Roll, Krotkov và Dicke, 0,17 cho Eöt-Wash, $-0{,}62$ cho phép đo khoảng cách Mặt Trăng bằng laser, và $-0{,}08$ và $-0{,}56$ cho hai kết quả của MICROSCOPE. Không có giá trị nào quá 2, nên không phép thử nào tìm thấy sự khác biệt. @fig:equivalence-pulls (b) vẽ chúng. Phép khớp cho độ dốc $-0{,}051 \pm 0{,}007$ theo $\log_{10}$ mỗi năm: giới hạn đã giảm $0{,}51 \pm 0{,}07$ bậc độ lớn mỗi thập kỉ, khoảng 3 lần mỗi thập kỉ trong suốt một thế kỉ. Các phần dư phân tán khoảng nửa bậc độ lớn. Braginsky và Panov nằm thấp hơn đường thẳng một bậc độ lớn, còn Eöt-Wash năm 2008 và phép đo khoảng cách Mặt Trăng bằng laser năm 2012 nằm phía trên nó. @fig:equivalence-pulls (a) vẽ phép khớp. Một giới hạn không có thanh sai số, nên phép khớp cho mỗi phép thử cùng một trọng số, và độ bất định của độ dốc đến từ độ phân tán của các phần dư. Đường thẳng mô tả xu hướng trong quá khứ; nó không phải là một định luật, và nó không dự đoán phép thử tiếp theo.
+*Kết quả.* Các độ lệch chuẩn hoá là 1,3 cho Roll, Krotkov và Dicke, 0,17 cho Eöt-Wash, $-0{,}62$ cho phép đo khoảng cách Mặt Trăng bằng laser, và $-0{,}08$ và $-0{,}56$ cho hai kết quả của MICROSCOPE. Không có giá trị nào quá 2, nên không phép thử nào tìm thấy sự khác biệt. @fig:equivalence-pulls (b) vẽ chúng. Phép khớp cho độ dốc $-0{,}051 \pm 0{,}007$ theo $\log_{10}$ mỗi năm: giới hạn đã giảm $0{,}51 \pm 0{,}07$ bậc độ lớn mỗi thập kỉ, khoảng 3 lần mỗi thập kỉ trong suốt một thế kỉ. Các phần dư phân tán khoảng nửa bậc độ lớn. Braginsky và Panov nằm thấp hơn đường thẳng một bậc độ lớn, còn Eöt-Wash năm 2008 và phép đo khoảng cách Mặt Trăng bằng laser năm 2012 nằm phía trên nó. @fig:equivalence-pulls (a) vẽ phép khớp. Một giới hạn không có thanh sai số, nên phép khớp cho mỗi phép thử cùng một trọng số, và độ bất định của độ dốc đến từ độ phân tán của các phần dư.
 
 ::: figure fig:equivalence-pulls {fig=m1-13-equivalence-pulls width=1.0}
 (a) Giới hạn của $|\eta|$ theo năm, trên thang logarit, từ 1922 đến 2022, với đường thẳng đã khớp. Độ dốc của nó là $-0{,}51 \pm 0{,}07$ bậc độ lớn mỗi thập kỉ. (b) Độ lệch chuẩn hoá $\eta/\sigma$ của năm phép thử có đo $\eta$, với dải từ $-2$ đến $2$ được tô. Cả năm đều nằm trong dải.
 :::
 
-*Điều còn ngờ.* Các giới hạn không cùng một loại. Một số bài báo cho một giới hạn ở khoảng 95 phần trăm, còn các bài khác cho $\eta$ và $\sigma$, và giới hạn $|\eta| + 2\sigma$ của chúng ta chỉ gần đúng với loại thứ nhất. Các giới hạn của những bài báo trước năm 1964 không có độ bất định được nêu, nên phép khớp coi mọi điểm có trọng số như nhau. Các phép thử so sánh những cặp chất khác nhau, và một lí thuyết vi phạm nguyên lí tương đương có thể tác dụng lên cặp này mà không tác dụng lên cặp khác. Phép đo khoảng cách Mặt Trăng bằng laser thử sự rơi của Trái Đất và Mặt Trăng, hai vật khác nhau cả về năng lượng hấp dẫn của chúng. Một đường thẳng qua bảy phép thử trong một thế kỉ là một sự mô tả, không phải một định luật: bước tiếp theo phụ thuộc vào các vệ tinh mới, và không ai nói được khi nào chúng sẽ bay.
+*Điều còn ngờ.* Các giới hạn không cùng một loại. Một số bài báo cho một giới hạn ở khoảng 95 phần trăm, còn các bài khác cho $\eta$ và $\sigma$, và giới hạn $|\eta| + 2\sigma$ của chúng ta chỉ gần đúng với loại thứ nhất. Các phép thử năm 1922 và năm 1972 chỉ cho một giới hạn, không có độ bất định được nêu. Các phép thử so sánh những cặp chất khác nhau, và một lí thuyết vi phạm nguyên lí tương đương có thể tác dụng lên cặp này mà không tác dụng lên cặp khác. Phép đo khoảng cách Mặt Trăng bằng laser thử sự rơi của Trái Đất và Mặt Trăng, hai vật khác nhau cả về năng lượng hấp dẫn của chúng. Một đường thẳng qua bảy phép thử trong một thế kỉ là một sự mô tả, không phải một định luật: bước tiếp theo phụ thuộc vào các vệ tinh mới, và không ai nói được khi nào chúng sẽ bay.
 :::

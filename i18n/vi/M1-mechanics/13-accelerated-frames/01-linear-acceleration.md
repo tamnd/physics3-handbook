@@ -1,7 +1,7 @@
 ---
 title: Hệ quy chiếu chuyển động có gia tốc theo một đường thẳng
 source: content/M1-mechanics/13-accelerated-frames/01-linear-acceleration.md
-source_hash: "9058a3a6"
+source_hash: "03c3d8d4"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
@@ -62,7 +62,7 @@ Khi $\mathbf{A}$ không đổi, lực quán tính $-m\mathbf{A}$ tác dụng nh�
 ::: example ex:bus-pendulum (Quai treo trong một xe buýt đang hãm)
 Một xe buýt hãm với gia tốc $A = \qty{3.0}{m/s^2}$. Một quả nặng khối lượng $m = \qty{0.20}{kg}$ treo trên một sợi dây dài $L = \qty{0.30}{m}$ từ trần xe. Với $g = \const{g}$, tìm góc nghiêng của dây, lực căng của nó, và chu kì của các dao động nhỏ quanh góc nghiêng đó.
 
-*Ước lượng.* $A$ vào khoảng $g/3$, nên góc nghiêng nhỏ hơn $\arctan(1/3)$ một chút, khoảng 18 độ, và lực căng lớn hơn trọng lượng vài phần trăm, $mg \approx 2\ \mathrm{N}$.
+*Ước lượng.* $A$ vào khoảng $g/3$, nên góc nghiêng nhỏ hơn $\arctan(1/3)$ một chút, khoảng 18 độ, và lực căng lớn hơn trọng lượng vài phần trăm, $mg \approx \qty{2}{N}$.
 
 *Lời giải.* Theo @eq:bus-tilt,
 $$ \theta = \arctan\frac{A}{g} = \qty{17.0}{\degree}. $$
@@ -71,7 +71,7 @@ $$ F_T = m\sqrt{g^2 + A^2} = \qty{2.05}{N}. $$
 Một con lắc trong trọng trường đều $g$ có chu kì $2\pi\sqrt{L/g}$ (Chương 6). Trong xe buýt, thay $g$ bằng $\sqrt{g^2 + A^2}$:
 $$ T = 2\pi\sqrt{\frac{L}{\sqrt{g^2 + A^2}}} = \qty{1.07}{s}. $$
 
-*Kiểm tra.* Với $A = 0$, góc nghiêng bằng không, lực căng là $mg = \qty{1.96}{N}$ và chu kì là $T = 2\pi\sqrt{L/g} = \qty{1.10}{s}$. Trong @fig:opening-bus-pendulum, quai treo bắt đầu đứng yên ở $0^\circ$ khi xe bắt đầu hãm, nên nó dao động quanh góc nghiêng 17 độ. Lần lắc đầu tiên của nó đạt $30{,}5^\circ$: gần gấp đôi góc nghiêng, trừ đi phần tắt dần.
+*Kiểm tra.* Với $A = 0$, góc nghiêng bằng không, lực căng là $mg = \qty{1.96}{N}$ và chu kì là $T = 2\pi\sqrt{L/g} = \qty{1.10}{s}$. Trong @fig:opening-bus-pendulum, quai treo bắt đầu đứng yên ở $0^\circ$ khi xe bắt đầu hãm, nên nó dao động quanh góc nghiêng 17 độ. Lần lắc đầu tiên của nó đạt $30{,}4^\circ$: gần gấp đôi góc nghiêng. Nó chưa tới gấp đôi góc nghiêng vì sự tắt dần và vì xe bắt đầu hãm trong một khoảng thời gian ngắn, chứ không phải ngay lập tức.
 :::
 
 Mô hình cần $\mathbf{A}$ không đổi. Một xe buýt thật hãm mạnh hơn hay nhẹ hơn từ giây này sang giây khác, và khi đó quai treo không bao giờ đứng yên. Quai treo khi đó dao động quanh một góc nghiêng thay đổi theo mức hãm, và nó theo kịp các thay đổi với độ trễ cỡ một phần chu kì của nó. Dù vậy, góc nghiêng trung bình qua vài lần lắc cho mức hãm trung bình, nên một quai treo là một gia tốc kế thô sơ.
@@ -83,7 +83,7 @@ $$ F_N - mg - mA_y = 0, \qquad F_N = m(g + A_y). $$ {#eq:lift-scale}
 Cân chỉ $F_N$, hoặc, nếu nó được chia độ theo kilôgam, chỉ $F_N/g$. Khi thang máy đi lên nhanh dần, hay đi xuống chậm dần, thì $A_y > 0$ và cân chỉ nhiều hơn khối lượng của bạn. @fig:lift-frames vẽ các lực và số chỉ của cân trong một chuyến đi.
 
 ::: figure fig:lift-frames {fig=m1-13-lift-frames width=1.0}
-(a) Một người đứng trên cân trong một thang máy đi lên nhanh dần với gia tốc $\mathbf{A}$. Lực đẩy $\mathbf{F}_N$ của cân lớn hơn trọng lực $m\mathbf{g}$. (b) Số chỉ $F_N/g$ của cân với một người 70 kg trong một chuyến đi lên. Thang máy tăng tốc với gia tốc 1,2 m/s² trong 2 s, chuyển động với tốc độ 2,4 m/s trong 6 s, và giảm tốc với gia tốc 1,2 m/s² trong 2 s. Cân chỉ 78,6 kg, 70 kg và 61,4 kg. Đồ thị này là một mô hình, với các đoạn chuyển tiếp 0,25 s ở mỗi lần thay đổi.
+(a) Một người đứng trên cân trong một thang máy đi lên nhanh dần với gia tốc $\mathbf{A}$. Lực đẩy $\mathbf{F}_N$ của cân lớn hơn trọng lực $m\mathbf{g}$. (b) Số chỉ $F_N/g$ của cân với một người \qty{70}{kg} trong một chuyến đi lên. Thang máy tăng tốc với gia tốc \qty{1.2}{m/s^2} trong \qty{2}{s}, chuyển động với tốc độ \qty{2.4}{m/s} trong \qty{6}{s}, và giảm tốc với gia tốc \qty{1.2}{m/s^2} trong \qty{2}{s}. Cân chỉ \qty{78.6}{kg}, \qty{70}{kg} và \qty{61.4}{kg}. Đồ thị này là một mô hình, với các đoạn chuyển tiếp \qty{0.25}{s} ở mỗi lần thay đổi.
 :::
 
 ::: example ex:lift-frame-scale (Một cái cân trong thang máy)
@@ -95,7 +95,7 @@ Một cái cân chia độ theo kilôgam chia cho $g$ và chỉ $m(g + A)/g = \q
 $$ F_N = m(g - A) = \qty{582}{N}, $$
 mà cân chỉ là $m(g - A)/g = \qty{59.3}{kg}$.
 
-*Kiểm tra.* Khi tốc độ không đổi, $A = 0$, và cân chỉ 70 kg. Nếu dây cáp đứt, thang máy rơi với $A_y = -g$, và cân chỉ số không.
+*Kiểm tra.* Khi tốc độ không đổi, $A = 0$, và cân chỉ \qty{70}{kg}. Nếu dây cáp đứt, thang máy rơi với $A_y = -g$, và cân chỉ số không.
 :::
 
 ## Gia tốc kế đo gì {#sec:accelerometer}
@@ -112,15 +112,15 @@ $$ \frac{\mathbf{F}_s}{m} = \mathbf{a} - \mathbf{g}. $$ {#eq:accelerometer}
 Một mô hình của gia tốc kế: một khối thử trên một lò xo trong một cái vỏ. (a) Nằm yên trên bàn, $\mathbf{a} = \mathbf{0}$: lò xo đỡ khối thử và đồng hồ chỉ $g$, hướng lên. (b) Khi rơi tự do, $\mathbf{a} = \mathbf{g}$: lò xo có độ dài tự nhiên và đồng hồ chỉ số không. (c) Khi đi lên nhanh dần với gia tốc $g/2$: lò xo giãn nhiều hơn và đồng hồ chỉ $1{,}5g$.
 :::
 
-Một điện thoại nằm yên trên bàn chỉ $9{,}8\ \mathrm{m/s^2}$, hướng lên. Nó không tăng tốc. Nó đo lực đẩy của mặt bàn, trên một đơn vị khối lượng. Một điện thoại rơi tự do chỉ số không, dù nó tăng tốc với gia tốc $9{,}8\ \mathrm{m/s^2}$. @fig:phone-free-fall-record vẽ một mô hình của một lần thả như vậy: điện thoại được giữ yên, rơi 1,00 m trong $\sqrt{2h/g} = 0{,}452\ \mathrm{s}$, và rơi xuống một tấm đệm. Trong khi rơi, số chỉ bằng không, trừ nhiễu của cảm biến. Tấm đệm dừng điện thoại trong một thời gian ngắn, nên số chỉ nhảy lên khoảng $77\ \mathrm{m/s^2}$, khoảng $8g$.
+Một điện thoại nằm yên trên bàn chỉ $\qty{9.8}{m/s^2}$, hướng lên. Nó không tăng tốc. Nó đo lực đẩy của mặt bàn, trên một đơn vị khối lượng. Một điện thoại rơi tự do chỉ số không, dù nó tăng tốc với gia tốc $\qty{9.8}{m/s^2}$. @fig:phone-free-fall-record vẽ một mô hình của một lần thả như vậy: điện thoại được giữ yên, rơi \qty{1.00}{m} trong $\sqrt{2h/g} = \qty{0.452}{s}$, và rơi xuống một tấm đệm. Trong khi rơi, số chỉ bằng không, trừ nhiễu của cảm biến. Tấm đệm dừng điện thoại trong một thời gian ngắn, nên số chỉ nhảy lên khoảng $\qty{77}{m/s^2}$, khoảng $8g$.
 
 ::: figure fig:phone-free-fall-record {fig=m1-13-phone-free-fall-record width=0.9}
-Độ lớn số chỉ của gia tốc kế điện thoại trong một mô hình của một lần thả. Điện thoại được giữ yên trong 0,5 s, rơi 1,00 m trong 0,452 s, và rơi xuống một tấm đệm hoạt động như một lò xo có giảm chấn. Số chỉ bằng $g$ khi điện thoại được giữ, bằng không khi rơi, và đạt cực đại khoảng $77\ \mathrm{m/s^2}$ trong tấm đệm. Mô hình thêm một nhiễu $0{,}05\ \mathrm{m/s^2}$, như ở một cảm biến điện thoại lấy mẫu 200 lần mỗi giây.
+Độ lớn số chỉ của gia tốc kế điện thoại trong một mô hình của một lần thả. Điện thoại được giữ yên trong \qty{0.5}{s}, rơi \qty{1.00}{m} trong \qty{0.452}{s}, và rơi xuống một tấm đệm hoạt động như một lò xo có giảm chấn. Số chỉ bằng $g$ khi điện thoại được giữ, bằng không khi rơi, và đạt cực đại khoảng $\qty{77}{m/s^2}$ trong tấm đệm. Sau đó điện thoại nảy lên: nó rời tấm đệm trong khoảng \qty{0.3}{s}, số chỉ lại bằng không, và nó rơi xuống lần nữa với một cực đại nhỏ hơn, khoảng \qty{30}{m/s^2}. Mô hình thêm một nhiễu $\qty{0.05}{m/s^2}$, như ở một cảm biến điện thoại lấy mẫu 200 lần mỗi giây.
 :::
 
 Vậy một gia tốc kế không phân biệt được trọng lực với gia tốc. Nó không phân biệt được một điện thoại nằm yên trên Trái Đất với một điện thoại trong một tên lửa tăng tốc với gia tốc $g$ ở xa mọi ngôi sao. Mục 13.2 biến điều này thành một nguyên lí. Một điện thoại dùng để dẫn đường phải biết $\mathbf{g}$ tại chỗ của nó và trừ nó đi. Để tìm phía nào là phía dưới, một điện thoại nằm yên dùng cũng sự kiện ấy theo chiều ngược lại: nó đọc được $-\mathbf{g}$.
 
-Các nhà du hành của Trạm Vũ trụ Quốc tế (ISS) không cảm thấy trọng lượng. Ở độ cao 420 km của trạm, trọng lực không nhỏ. Trong @ex:iss-gravity, nó bằng 88 phần trăm giá trị ở mặt đất. Trạm và phi hành đoàn cùng rơi quanh Trái Đất, và không có gì đẩy lên một vật ở bên trong trạm. Gia tốc riêng của họ bằng không, như của một điện thoại đang rơi tự do. Chữ "[không trọng lượng]{.idx key="không trọng lượng"}" có nghĩa như vậy: không có lực đẩy của sàn, chứ không phải không có trọng lực.
+Các nhà du hành của Trạm Vũ trụ Quốc tế (ISS) không cảm thấy trọng lượng. Ở độ cao \qty{420}{km} của trạm, trọng lực không nhỏ. Trong @ex:iss-gravity, nó bằng 88 phần trăm giá trị ở mặt đất. Trạm và phi hành đoàn cùng rơi quanh Trái Đất, và không có gì đẩy lên một vật ở bên trong trạm. Gia tốc riêng của họ bằng không, như của một điện thoại đang rơi tự do. Chữ "[không trọng lượng]{.idx key="không trọng lượng"}" có nghĩa như vậy: không có lực đẩy của sàn, chứ không phải không có trọng lực.
 
 ::: example ex:iss-gravity (Trọng lực ở độ cao của ISS)
 ISS bay trên quỹ đạo ở độ cao $h = \qty{420}{km}$ so với mặt đất. Lấy bán kính Trái Đất $R = \const{R_E}$ và khối lượng Trái Đất $M = \qty{5.972e24}{kg}$ (Chương 11), với $G = \const[4]{G}$. Tìm gia tốc rơi tự do $g_\mathrm{ISS}$ ở độ cao đó, và so sánh nó với $g = \const{g}$ ở mặt đất.
@@ -133,8 +133,8 @@ và tỉ số là $g_\mathrm{ISS}/g = 0{,}879$.
 :::
 
 ::: check chk:linear-acceleration
-1. Một ô tô tăng tốc từ 0 đến 100 km/h trong 8,0 s với gia tốc không đổi. Một cặp xúc xắc bông treo ở gương chiếu hậu. Sợi dây treo nghiêng một góc bao nhiêu, và về phía nào?
-2. Trong một số hệ quy chiếu sau đây, định luật II Newton đúng mà không cần lực quán tính. Đó là những hệ nào? (a) một đoàn tàu chạy đều 300 km/h trên một đường ray thẳng và nằm ngang; (b) một thang máy đang tăng tốc; (c) một ô tô vào cua với tốc độ không đổi?
-3. Một điện thoại nằm phẳng trên ghế của một ô tô đang hãm với gia tốc 4,0 m/s². Số chỉ của nó có độ lớn và hướng như thế nào?
+1. Một ô tô tăng tốc từ 0 đến \qty{100}{km/h} trong \qty{8.0}{s} với gia tốc không đổi. Một cặp xúc xắc bông treo ở gương chiếu hậu. Sợi dây treo nghiêng một góc bao nhiêu, và về phía nào?
+2. Trong một số hệ quy chiếu sau đây, định luật II Newton đúng mà không cần lực quán tính. Đó là những hệ nào? (a) một đoàn tàu chạy đều \qty{300}{km/h} trên một đường ray thẳng và nằm ngang; (b) một thang máy đang tăng tốc; (c) một ô tô vào cua với tốc độ không đổi?
+3. Một điện thoại nằm phẳng trên ghế của một ô tô đang hãm với gia tốc \qty{4.0}{m/s^2}. Số chỉ của nó có độ lớn và hướng như thế nào?
 4. Bạn nhảy từ một cái ghế xuống, tay cầm một điện thoại. Điện thoại chỉ bao nhiêu khi bạn ở trên không?
 :::

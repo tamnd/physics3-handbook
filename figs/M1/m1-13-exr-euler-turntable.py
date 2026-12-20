@@ -21,6 +21,6 @@ def turntable(c):
     p = rot((1.3, 0.0), math.radians(30))
     c.circle(p, 0.16, color="accent", width=style.VECTOR, fill=tint("accent", 0.55))
     c.segment((0, 0), p, color="ink", width=style.CTRL)
-    c.label(rot((0.65, 0.0), math.radians(30)), "r", pos="above left")
+    c.label(rot((0.45, 0.0), math.radians(30)), "r", pos="above left")
     c.arc((0, 0), 2.3, 100, 160, color="ink", width=style.CTRL, arrow="->")
     c.label(rot((2.3, 0.0), math.radians(130)), "\\Omega(t),\\ \\dot\\Omega", pos="above left")

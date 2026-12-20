@@ -1,7 +1,7 @@
 ---
 title: Giới hạn của cơ học Newton
 source: content/M1-mechanics/13-accelerated-frames/07-limits.md
-source_hash: "a4ba839f"
+source_hash: "9812ec00"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
@@ -40,10 +40,10 @@ Các vệ tinh của [Hệ thống Định vị Toàn cầu]{.idx} (GPS) mang [�
 
 Một đồng hồ chuyển động với tốc độ $v$ chạy chậm đi một phần $v^2/2c^2$ (Tập R1). Một đồng hồ ở cao hơn trong trường hấp dẫn của Trái Đất chạy nhanh hơn (Tập R2). Xét một đồng hồ cách tâm $r$ và một đồng hồ trên mặt đất cách tâm $R$. Đồng hồ ở cao hơn chạy nhanh thêm một phần $(GM_E/c^2)(1/R - 1/r)$. Hai phần đó là
 
-$$ -\frac{v^2}{2c^2} \qquad\text{và}\qquad \frac{GM_E}{c^2}\left(\frac{1}{R} - \frac{1}{r}\right). $$ {#eq:gps-rates}
+$$ -\frac{v^2}{2c^2} ,\qquad \frac{GM_E}{c^2}\left(\frac{1}{R} - \frac{1}{r}\right). $$ {#eq:gps-rates}
 
 ::: example ex:gps-clocks (Các đồng hồ của GPS)
-Một vệ tinh GPS chuyển động trên một đường tròn bán kính $r = \qty{26560}{km}$ với tốc độ $v = \qty{3874}{m/s}$. Mỗi ngày, đồng hồ của nó nhanh hay chậm bao nhiêu so với một đồng hồ trên mặt đất? Lấy $GM_E = \const{GM_E}$ và bán kính trung bình của Trái Đất $R = \qty{6371}{km}$, và bỏ qua sự quay của Trái Đất.
+Một vệ tinh GPS chuyển động trên một đường tròn bán kính $r = \qty{26560}{km}$ với tốc độ $v = \qty{3874}{m/s}$. Mỗi ngày, đồng hồ của nó nhanh hay chậm bao nhiêu so với một đồng hồ trên mặt đất? Lấy $GM_E = \const{GM_E}$, nên với $G = \const[5]{G}$, khối lượng của Trái Đất là $M_E = \qty{5.9722e24}{kg}$. Lấy bán kính trung bình của Trái Đất $R = \qty{6371}{km}$, và bỏ qua sự quay của Trái Đất.
 
 *Lời giải.* Tốc độ làm đồng hồ chậm đi, theo @eq:gps-rates,
 
@@ -84,7 +84,7 @@ Trong hấp dẫn, con số nhỏ đo sai số của cơ học Newton là $GM/(r
 
 Cơ học Newton với lực điện có thể cho một nguyên tử hiđrô: một electron trên một quỹ đạo quanh một proton, như một hành tinh quanh Mặt Trời. Nhưng một electron chuyển động trên đường cong thì bức xạ ánh sáng (Tập E1). Nó sẽ mất năng lượng và xoắn ốc rơi vào proton trong khoảng $1{,}6 \times 10^{-11}$ s. Nguyên tử bền, nên mô hình này sai.
 
-Cơ học lượng tử (Tập Q1) cho mỗi vật một bước sóng $h/(m v)$, với $h$ là hằng số Planck. Một electron trong nguyên tử hiđrô chuyển động với khoảng $v = \qty{2.19e6}{m/s}$, nên bước sóng của nó là $\qty{3.3e-10}{m}$, bằng chính kích thước của nguyên tử. Không thể bỏ qua sóng, và khái niệm đường đi không còn dùng được. Với một ô tô 1000 kg chạy 30 m/s, bước sóng là $\qty{2.2e-38}{m}$, nhỏ hơn một proton rất nhiều. Với mọi vật ta nhìn thấy được, sóng không lộ ra.
+Cơ học lượng tử (Tập Q1) cho mỗi vật một bước sóng $h/(m v)$, với $h$ là hằng số Planck. Một electron trong nguyên tử hiđrô chuyển động với khoảng $v = \qty{2.19e6}{m/s}$, nên bước sóng của nó là $\qty{3.3e-10}{m}$, gấp ba lần đường kính của nguyên tử, $\qty{1.06e-10}{m}$. Không thể bỏ qua sóng, và khái niệm đường đi không còn dùng được. Với một ô tô 1000 kg chạy 30 m/s, bước sóng là $\qty{2.2e-38}{m}$, nhỏ hơn một proton rất nhiều. Với mọi vật ta nhìn thấy được, sóng không lộ ra.
 
 ## Cơ học Newton đúng ở đâu {#sec:newton-domain}
 
@@ -96,7 +96,7 @@ Cơ học Newton không sai. Nó là giới hạn của thuyết tương đối 
 | Một vệ tinh GPS | $GM_E/(rc^2)$ | $1{,}7 \times 10^{-10}$ |
 | Sao Thủy | $GM_\odot/(rc^2)$ | $2{,}5 \times 10^{-8}$ |
 | Một electron ở 25 keV | $\gamma - 1$ | $0{,}049$ |
-| Một electron trong nguyên tử hiđrô | bước sóng / kích thước nguyên tử | khoảng 1 |
+| Một electron trong nguyên tử hiđrô | bước sóng / kích thước nguyên tử | khoảng 3 |
 
 ::: figure fig:newton-domain-map {fig=m1-13-newton-domain-map width=0.8}
 Một bản đồ tốc độ của một vật theo kích thước của nó, cả hai trên thang logarit. Cơ học Newton đúng trong miền rộng ở phía dưới bên phải, xa tốc độ ánh sáng và xa kích thước nguyên tử. Cần thuyết tương đối khi gần $c$, ở phía trên, và cơ học lượng tử cho các vật nhỏ và chậm, ở bên trái. Biên lượng tử, với một vật có mật độ của nước, là nơi bước sóng $h/(mv)$ bằng kích thước. Đường nét đứt là cùng biên đó cho một electron, nơi bước sóng $h/(m_e v)$ của nó bằng kích thước; electron trong nguyên tử hiđrô nằm ở bên trái đường đó. Các điểm đánh dấu một ô tô, một vệ tinh GPS, Sao Thủy, các electron của một đèn hình tivi và một electron trong nguyên tử hiđrô.
