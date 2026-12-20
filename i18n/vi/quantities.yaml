@@ -246,6 +246,16 @@ stiffness matrix: ma trận độ cứng
 mass matrix: ma trận khối lượng
 coupling ratio k_c/k of two oscillators: tỉ số liên kết k_c/k của hai dao động tử
 wave number of a line of a spectrum, 1/wavelength: số sóng của một vạch phổ, 1/bước sóng
+distance between two sources or two slits: khoảng cách giữa hai nguồn hoặc hai khe
+path difference of two waves, r_2 - r_1: hiệu đường đi của hai sóng, r_2 - r_1
+angle of a direction from the perpendicular bisector of the sources: góc của một hướng tính từ đường trung trực của các nguồn
+phase difference of two waves at a point; phase step of an array: độ lệch pha của hai sóng tại một điểm; bước pha của một mảng
+intensity of one source by itself: cường độ của riêng một nguồn
+number of sources of an array: số nguồn của một mảng
+width of a gap: độ rộng của một khe
+phase step that steers an array: bước pha để lái một mảng
+angle of the beam of a steered array: góc của chùm sóng của một mảng được lái
+phase difference across a whole gap, k a sin(theta): độ lệch pha qua cả khe, k a sin(theta)
 
 # E1 Electricity and magnetism
 
