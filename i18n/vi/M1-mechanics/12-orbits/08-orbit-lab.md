@@ -1,7 +1,7 @@
 ---
 title: "Thí nghiệm: diện tích bằng nhau trên mặt bàn và quỹ đạo của Sao Hỏa"
 source: content/M1-mechanics/12-orbits/08-orbit-lab.md
-source_hash: "334c3225"
+source_hash: "a0c944f6"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Dấu "$\pm$" của các diện tích là độ phân tán của mười diện 
 Thí nghiệm ở nhà. (a) Cách bố trí nhìn từ bên cạnh: một cán chổi gác qua hai ghế, chai treo trên một sợi dây dài $\ell$, và điện thoại trên cán chổi, nhìn xuống. (b) Đường đi của chai mà điện thoại thấy, với một vòng 10 cm nhân 4 cm. Mười hình quạt tô bóng được quét quanh điểm nghỉ $O$ trong những khoảng thời gian bằng nhau, và chúng có diện tích bằng nhau. $O$ là tâm của elip. Các dấu rỗng là các tiêu điểm, nơi Mặt Trời sẽ ở với một quỹ đạo dưới trọng lực.
 :::
 
-*So sánh.* Tâm của mỗi đường đi đã khớp nằm cách điểm nghỉ không quá 2 mm, trong khi một tiêu điểm sẽ nằm cách 6 cm đến 15 cm. Vậy tâm lực ở tâm của elip, như lực $-k\mathbf{r}$ dự đoán, và không ở một tiêu điểm, như với trọng lực. Diện tích của mười lát trong một chu kì khớp nhau trong độ phân tán khoảng 2 đến 5 phần trăm của chúng, điều mà sai số 1 mm của các vị trí giải thích được. Mô hình dự đoán $\pi AB/10$: $12{,}41\ \mathrm{cm^2}$ với vòng thứ nhất. Bản ghi cho $12{,}38 \pm 0{,}57\ \mathrm{cm^2}$, phù hợp. Không phép kiểm tra nào trong số này cần tỉ lệ của video: các tỉ số diện tích và vị trí của tâm cho cùng kết quả khi tính bằng điểm ảnh.
+*So sánh.* Tâm của mỗi đường đi đã khớp nằm cách điểm nghỉ không quá 2 mm, trong khi một tiêu điểm sẽ nằm cách 6 cm đến 15 cm. Vậy tâm lực ở tâm của elip, như lực $-k\mathbf{r}$ dự đoán, và không ở một tiêu điểm, như với lực hấp dẫn. Diện tích của mười lát trong một chu kì khớp nhau trong độ phân tán khoảng 2 đến 5 phần trăm của chúng, điều mà sai số 1 mm của các vị trí giải thích được. Mô hình dự đoán $\pi AB/10$: $12{,}42\ \mathrm{cm^2}$ với vòng thứ nhất. Bản ghi cho $12{,}38 \pm 0{,}57\ \mathrm{cm^2}$, phù hợp. Không phép kiểm tra nào trong số này cần tỉ lệ của video: các tỉ số diện tích và vị trí của tâm cho cùng kết quả khi tính bằng điểm ảnh.
 
 Mô hình không chính xác hoàn toàn, và bản ghi cho thấy ở đâu. Chu kì ngắn hơn $2\pi\sqrt{\ell/g} = 1{,}678\ \mathrm{s}$ từ 0,5 đến 1 phần trăm. Một vòng tròn là một con lắc nón: với vòng 10 cm nhân 8 cm, sợi dây nghiêng khoảng $7{,}4^\circ$, và chu kì $2\pi\sqrt{\ell\cos 7{,}4^\circ/g} = 1{,}671\ \mathrm{s}$ đã đi được phần lớn quãng đường đến giá trị đo. Trục dài cũng quay chậm, theo chiều chai đi vòng. Lực không đúng bằng $-k\mathbf{r}$, và một lí thuyết bậc tiếp theo cho góc quay $(3\pi/4)AB/\ell^2$ trong mỗi chu kì [@olsson1981]. Với bốn vòng, góc này là $1{,}09^\circ$, $2{,}18^\circ$, $1{,}21^\circ$ và $4{,}04^\circ$, gần với bản ghi. Một quỹ đạo dưới một lực đúng bằng $-k\mathbf{r}$ hoặc đúng bằng $1/r^2$ thì khép kín, và một thay đổi nhỏ của bất kì lực nào trong hai lực đó làm trục quay, như @fig:precession cho thấy với một lực gần bằng $1/r^2$. Tập R2 trở lại điều này với quỹ đạo của Sao Thủy.
 :::
