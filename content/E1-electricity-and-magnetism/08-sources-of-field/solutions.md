@@ -39,6 +39,18 @@ title: Solutions
 4. The lines cannot end. Each line that leaves the north end of the solenoid must come back, and outside the solenoid is the only way back to the south end.
 :::
 
+::: answer chk:bsv-helmholtz
+1. A Helmholtz pair has $d = R$, so the coils are \qty{20}{cm} apart.
+2. The field stays $B_0$. At the centre $B_0 = (4/5)^{3/2}\mu_0 N I/R$, and the factor 2 of $I$ cancels the factor 2 of $R$.
+3. Zero: at the midpoint the two fields have the same size and opposite directions. Near the midpoint the field grows in proportion to the distance from it, and it points in opposite directions on the two sides. Such a pair gives a uniform gradient of the field, not a uniform field.
+:::
+
+::: answer chk:bsv-coil-lab
+1. The field of the coil changes sign with the current. The field of the Earth and the offset of the phone do not. The difference of the two readings is twice the field of the coil, and the rest cancels.
+2. No. The slope is \qty{417.6}{\mu T}, \qty{1.4}{\mu T} below the prediction of \qty{419}{\mu T}, and its standard error is \qty{2.2}{\mu T}. A difference smaller than one standard error is what the random errors of the readings give.
+3. The gap is the largest error, and the error of the gap stays about \qty{0.3}{mm}. Since $F$ is inversely proportional to $d$, this is 3 percent of $\mu_0$ at \qty{10}{mm} and 15 percent at \qty{2}{mm}. Also, the band of turns is \qty{2}{mm} thick, so at a gap of \qty{2}{mm} the turns are not near one circle and the model of two thin circles fails.
+:::
+
 ## Exercises
 
 ::: answer exr:bsv-wire-distance
