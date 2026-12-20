@@ -951,3 +951,162 @@
   dim: M L^-1 T^-2
   unit: Pa
   home: E1/09-magnetism-in-matter
+
+
+# E1 Electricity and Magnetism, chapter 11
+
+- symbol: L
+  name: self-inductance
+  dim: M L^2 T^-2 I^-2
+  unit: H
+  home: E1/11-inductance-ac
+- symbol: M
+  name: mutual inductance
+  dim: M L^2 T^-2 I^-2
+  unit: H
+  home: E1/11-inductance-ac
+- symbol: 'M_{12}'
+  name: mutual inductance
+  dim: M L^2 T^-2 I^-2
+  unit: H
+  home: E1/11-inductance-ac
+- symbol: 'M_{21}'
+  name: mutual inductance
+  dim: M L^2 T^-2 I^-2
+  unit: H
+  home: E1/11-inductance-ac
+- symbol: I
+  name: electric current
+  dim: I
+  unit: A
+  home: E1/11-inductance-ac
+- symbol: 'I_\mathrm{f}'
+  name: final current of an LR circuit
+  dim: I
+  unit: A
+  home: E1/11-inductance-ac
+- symbol: R
+  name: resistance
+  dim: M L^2 T^-3 I^-2
+  unit: '\Omega'
+  home: E1/11-inductance-ac
+- symbol: 'R_\mathrm{c}'
+  name: critical resistance
+  dim: M L^2 T^-3 I^-2
+  unit: '\Omega'
+  home: E1/11-inductance-ac
+- symbol: C
+  name: capacitance
+  dim: M^-1 L^-2 T^4 I^2
+  unit: F
+  home: E1/11-inductance-ac
+- symbol: '\mathcal{E}'
+  name: electromotive force (emf)
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: E1/11-inductance-ac
+- symbol: '\Phi_B'
+  name: magnetic flux
+  dim: M L^2 T^-2 I^-1
+  unit: Wb
+  home: E1/11-inductance-ac
+- symbol: '\Phi_1'
+  name: magnetic flux through one turn
+  dim: M L^2 T^-2 I^-1
+  unit: Wb
+  home: E1/11-inductance-ac
+- symbol: '\Phi_{21}'
+  name: magnetic flux
+  dim: M L^2 T^-2 I^-1
+  unit: Wb
+  home: E1/11-inductance-ac
+- symbol: '\Phi_{12}'
+  name: magnetic flux
+  dim: M L^2 T^-2 I^-1
+  unit: Wb
+  home: E1/11-inductance-ac
+- symbol: N
+  name: number of turns
+  dim: 1
+  unit: 1
+  home: E1/11-inductance-ac
+- symbol: Q
+  name: quality factor of a resonant circuit
+  dim: 1
+  unit: 1
+  home: E1/11-inductance-ac
+- symbol: u_B
+  name: energy density of the magnetic field
+  dim: M L^-1 T^-2
+  unit: J/m^3
+  home: E1/11-inductance-ac
+- symbol: u_E
+  name: energy density of the electric field
+  dim: M L^-1 T^-2
+  unit: J/m^3
+  home: E1/11-inductance-ac
+- symbol: '\gamma'
+  name: damping rate
+  dim: T^-1
+  unit: 1/s
+  home: E1/11-inductance-ac
+- symbol: s
+  name: complex rate
+  dim: T^-1
+  unit: 1/s
+  home: E1/11-inductance-ac
+- symbol: '\tau'
+  name: time constant
+  dim: T
+  unit: s
+  home: E1/11-inductance-ac
+- symbol: 't_{90}'
+  name: time to 90 percent of the final current
+  dim: T
+  unit: s
+  home: E1/11-inductance-ac
+- symbol: U
+  name: energy
+  dim: M L^2 T^-2
+  unit: J
+  home: E1/11-inductance-ac
+- symbol: A
+  name: area
+  dim: L^2
+  unit: m^2
+  home: E1/11-inductance-ac
+- symbol: V
+  name: potential difference
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: E1/11-inductance-ac
+- symbol: a
+  name: inner radius
+  dim: L
+  unit: m
+  home: E1/11-inductance-ac
+- symbol: b
+  name: outer radius
+  dim: L
+  unit: m
+  home: E1/11-inductance-ac
+- symbol: '\omega_0'
+  name: natural angular frequency
+  dim: T^-1
+  unit: rad/s
+  home: E1/11-inductance-ac
+- symbol: '\omega_\mathrm{d}'
+  name: angular frequency of a damped swing
+  dim: T^-1
+  unit: rad/s
+  home: E1/11-inductance-ac
+- symbol: f_0
+  name: natural frequency
+  dim: T^-1
+  unit: Hz
+  home: E1/11-inductance-ac
+- symbol: m
+  name: mass
+  dim: M
+  unit: kg
+  home: E1/11-inductance-ac

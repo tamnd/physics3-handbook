@@ -1,0 +1,4 @@
+# The labels of figs/E1/e1-11-lc-curves.py in Vietnamese.
+'(a)~charge and current': '(a)~điện tích và dòng điện'
+'(b)~the two energies over the total': '(b)~hai năng lượng chia cho tổng'
+'Two graphs against t over T from 0 to 2. The first shows the charge as a cosine and the current as a minus sine, each between minus 1 and 1. The second shows the energy of the capacitor as cosine squared and the energy of the coil as sine squared, both between 0 and 1, with their sum, a flat line at 1.': 'Hai đồ thị theo t chia cho T, từ 0 tới 2. Đồ thị thứ nhất cho thấy điện tích là một hàm côsin và dòng điện là một hàm trừ sin, mỗi hàm nằm giữa trừ 1 và 1. Đồ thị thứ hai cho thấy năng lượng của tụ điện là côsin bình phương và năng lượng của cuộn dây là sin bình phương, cả hai nằm giữa 0 và 1, cùng với tổng của chúng, một đường nằm ngang tại 1.'

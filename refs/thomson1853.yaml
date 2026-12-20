@@ -1,0 +1,11 @@
+key: thomson1853
+type: article
+authors: [William Thomson]
+title: On transient electric currents
+journal: The London, Edinburgh, and Dublin Philosophical Magazine
+volume: 5
+year: 1853
+pages: 393-405
+url: https://quod.lib.umich.edu/u/umhistmath/AAT1571.0001.001
+open: true
+note: Thomson finds that the discharge of a Leyden jar through a coil oscillates when the resistance is small enough, and dies away with no swing when it is large. Reprinted in his Mathematical and Physical Papers, volume 1, pages 540 to 553, at the link. Chapter 11 of E1 uses it for the history of the LC and RLC circuits.

@@ -1,0 +1,9 @@
+# The labels of figs/E1/e1-11-energy-density.py in Vietnamese.
+'(a)~a long solenoid': '(a)~một ống dây dài'
+'(b)~energy per volume': '(b)~năng lượng trên đơn vị thể tích'
+'Earth, 50 $\mu$T': 'Trái Đất, 50 $\mu$T'
+'MRI, 3 T': 'MRI, 3 T'
+'Two panels. The first shows a long coil cut along its axis, with a uniform field inside drawn as straight arrows and a shaded volume of cross-section A and length l. The second is a bar chart of energy per volume on a log scale from 10 to the minus 4 to 10 to the 7 joules per cubic metre. The Earth''s magnetic field has about 0.001, the electric field at which air breaks down about 40, a magnetic field of 1 tesla about 400 thousand, and an MRI magnet of 3 tesla about 3.6 million.': 'Hai hình. Hình thứ nhất cho thấy một cuộn dây dài cắt dọc theo trục của nó, với một từ trường đều bên trong vẽ bằng các mũi tên thẳng và một thể tích tô màu có tiết diện A và chiều dài l. Hình thứ hai là một biểu đồ cột của năng lượng trên một đơn vị thể tích theo thang logarit, từ 10 mũ trừ 4 tới 10 mũ 7 jun trên mét khối. Từ trường của Trái Đất có khoảng 0,001, điện trường làm không khí bị đánh thủng khoảng 40, một từ trường 1 tesla khoảng 400 nghìn, và một nam châm MRI 3 tesla khoảng 3,6 triệu.'
+'air breaks down': 'không khí bị đánh thủng'
+'energy per volume (J/m$^3$)': 'năng lượng trên đơn vị thể tích (J/m$^3$)'
+'magnet, 1 T': 'nam châm, 1 T'

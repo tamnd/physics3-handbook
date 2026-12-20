@@ -1,0 +1,7 @@
+# The labels of figs/E1/e1-11-opening.py in Vietnamese.
+'(a)~the current after the switch closes': '(a)~dòng điện sau khi khoá đóng'
+'(b)~one tuned circuit and many stations': '(b)~một mạch chọn sóng và nhiều đài'
+'Two graphs. The first shows the current against time after a switch closes. Through a resistor with no coil the current jumps at once to its final value. Through a coil it starts at zero and grows smoothly toward the same value. The second graph shows short bars for radio stations every 9 kilohertz from 909 to 1089 kilohertz, and a narrow peak of current centred on the station at 999 kilohertz. The two neighbours get about half the current and the others much less.': 'Hai đồ thị. Đồ thị thứ nhất cho thấy dòng điện theo thời gian sau khi một khoá đóng. Qua một điện trở không có cuộn dây, dòng điện nhảy ngay lên giá trị cuối của nó. Qua một cuộn dây, nó bắt đầu từ không và tăng đều về cùng giá trị đó. Đồ thị thứ hai cho thấy các cột ngắn cho các đài phát thanh, cứ 9 kilohec một đài, từ 909 tới 1089 kilohec, và một đỉnh hẹp của dòng điện có tâm tại đài 999 kilohec. Hai đài bên cạnh nhận khoảng một nửa dòng điện và các đài khác nhận ít hơn nhiều.'
+'coil': 'cuộn dây'
+'resistor': 'điện trở'
+'stations': 'các đài'

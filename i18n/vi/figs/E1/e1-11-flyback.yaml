@@ -1,0 +1,5 @@
+# The labels of figs/E1/e1-11-flyback.py in Vietnamese.
+'(a)~no diode': '(a)~không có điốt'
+'(b)~with a diode': '(b)~có điốt'
+'Two circuits, each with a battery, a switch and a coil with its resistance. In the first the switch has opened, and a jagged spark jumps across the gap of the switch. In the second a diode sits across the coil, and the current of the coil goes round through the diode, shown by arrows, while the switch is open.': 'Hai mạch điện, mỗi mạch có một pin, một khoá và một cuộn dây với điện trở của nó. Ở mạch thứ nhất, khoá vừa mở, và một tia lửa điện hình răng cưa nhảy qua khe của khoá. Ở mạch thứ hai, một điốt mắc song song với cuộn dây, và dòng điện của cuộn dây đi vòng qua điốt, được vẽ bằng các mũi tên, trong khi khoá mở.'
+'spark': 'tia lửa'

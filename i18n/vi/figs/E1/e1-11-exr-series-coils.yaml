@@ -1,0 +1,4 @@
+# The labels of figs/E1/e1-11-exr-series-coils.py in Vietnamese.
+'(a)~fluxes add': '(a)~các từ thông cộng vào nhau'
+'(b)~fluxes oppose': '(b)~các từ thông ngược nhau'
+'Two circuits, each with two inductors in series between terminals A and B along a straight line, labelled L 1 and L 2, with a double-headed arrow labelled M between them. In the first each coil has a dot at its left end, where the current goes in. In the second the second coil has its dot at the right end.': 'Hai mạch điện, mỗi mạch có hai cuộn cảm mắc nối tiếp giữa hai cực A và B trên một đường thẳng, ghi là L 1 và L 2, với một mũi tên hai đầu ghi M giữa chúng. Ở mạch thứ nhất, mỗi cuộn dây có một chấm ở đầu bên trái, nơi dòng điện đi vào. Ở mạch thứ hai, cuộn dây thứ hai có chấm ở đầu bên phải.'

@@ -1,0 +1,4 @@
+# The labels of figs/E1/e1-11-inductor-sign.py in Vietnamese.
+'(a)~the current grows': '(a)~dòng điện tăng'
+'(b)~the current falls': '(b)~dòng điện giảm'
+'Two panels, each with an inductor between a point a on the left and a point b on the right, and an arrow of the current I from a to b. In the first panel the current grows, a plus sign is at a and a minus sign at b. In the second panel the current falls, and the signs are the other way round.': 'Hai hình, mỗi hình có một cuộn cảm giữa một điểm a ở bên trái và một điểm b ở bên phải, và một mũi tên của dòng điện I từ a tới b. Ở hình thứ nhất, dòng điện tăng, một dấu cộng ở a và một dấu trừ ở b. Ở hình thứ hai, dòng điện giảm, và các dấu đổi chỗ cho nhau.'

@@ -593,3 +593,61 @@
     en: [paramagnetic]
   home: E1/09-magnetism-in-matter/03-mmt-dia-para
   prerequisites: [magnetic-susceptibility]
+- id: inductance
+  term:
+    en: inductance
+    vi: độ tự cảm
+  forms:
+    en: [inductances]
+  home: E1/11-inductance-ac/01-lac-inductance
+  prerequisites: [electric-current]
+- id: self-inductance
+  term:
+    en: self-inductance
+    vi: hệ số tự cảm
+  home: E1/11-inductance-ac/01-lac-inductance
+  prerequisites: [inductance]
+- id: henry
+  term:
+    en: henry
+    vi: henry
+  forms:
+    en: [henries, henrys]
+  home: E1/11-inductance-ac/01-lac-inductance
+  prerequisites: [inductance]
+- id: mutual-inductance
+  term:
+    en: mutual inductance
+    vi: hệ số hỗ cảm
+  home: E1/11-inductance-ac/01-lac-inductance
+  prerequisites: [inductance]
+- id: lr-circuit
+  term:
+    en: LR circuit
+    vi: mạch RL
+  forms:
+    en: [LR circuits]
+  home: E1/11-inductance-ac/02-lac-lr
+  prerequisites: [inductance, resistance]
+- id: magnetic-energy-density
+  term:
+    en: energy density of the magnetic field
+    vi: mật độ năng lượng từ trường
+  home: E1/11-inductance-ac/03-lac-energy
+  prerequisites: [inductance, field-energy-density, energy]
+- id: lc-circuit
+  term:
+    en: LC circuit
+    vi: mạch LC
+  forms:
+    en: [LC circuits]
+  home: E1/11-inductance-ac/04-lac-lc
+  prerequisites: [inductance, capacitance, spring-constant]
+- id: rlc-circuit
+  term:
+    en: RLC circuit
+    vi: mạch RLC
+  forms:
+    en: [RLC circuits]
+  home: E1/11-inductance-ac/04-lac-lc
+  prerequisites: [lc-circuit, resistance]
