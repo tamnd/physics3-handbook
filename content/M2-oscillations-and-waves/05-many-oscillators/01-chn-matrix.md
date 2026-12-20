@@ -79,7 +79,7 @@ The same equations describe a string that carries beads (@fig:chn-beaded-string)
 
 The piece of string between bead $j$ and bead $j + 1$ makes a small angle with the line of the posts, with the slope $(y_{j+1} - y_j)/a$. For a small angle the sideways part of its pull on bead $j$ is the tension times the slope, $F_\mathrm{T}(y_{j+1} - y_j)/a$. The piece on the left pulls with $-F_\mathrm{T}(y_j - y_{j-1})/a$. So bead $j$ obeys @eq:chn-chain with
 $$ \kappa = \frac{F_\mathrm{T}}{a}. $$ {#eq:chn-string-kappa}
-The tension does not change to first order in the small angles, so each piece of string acts as a spring of constant $F_\mathrm{T}/a$ for the sideways motion. The posts are the fixed ends of @eq:chn-fixed-ends. The lab of this chapter uses a beaded string, because you can see its modes.
+The tension does not change to first order in the small angles, so each piece of string acts as a spring of constant $F_\mathrm{T}/a$ for the sideways motion. The posts are the fixed ends of @eq:chn-fixed-ends. The lab of @sec:chn-beaded-string uses a beaded string, because you can see its modes.
 
 ::: figure fig:chn-beaded-string {fig=m2-05-beaded-string width=1}
 (a) A string with the tension $F_\mathrm{T}$ between two posts carries $N$ beads of mass $m$, a distance $a$ apart. (b) Bead $j$, with the pulls of the two pieces of string on each side. Each pull has the size $F_\mathrm{T}$, and its sideways part is $F_\mathrm{T}$ times the slope of its piece. The sideways displacements are drawn much larger than in the motion.

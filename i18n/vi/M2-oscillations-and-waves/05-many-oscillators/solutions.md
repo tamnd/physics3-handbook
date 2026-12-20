@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/M2-oscillations-and-waves/05-many-oscillators/solutions.md
-source_hash: "3cb4f463"
+source_hash: "bddc085f"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -81,6 +81,14 @@ $\kappa = \qty{20}{N}/\qty{0.10}{m} = \qty{200}{N/m}$, và $\omega_0 = \sqrt{\qt
 (a) $nf_1$ sẽ là 4,6; 9,2; 13,8; 18,4; 23,0 và \qty{27.6}{Hz}. Từ mode 3 trở đi, các giá trị đo được thấp hơn nhiều, nhiều hơn sai số \qty{0.2}{Hz}: $f_6$ thấp hơn \qty{27}{\%}. (b) Theo @eq:chn-omega-n, $f_n = (\omega_0/\pi)\sin(n\pi/14)$ với $N = 6$. Các giá trị $\sin(n\pi/14)$ là 0,223; 0,434; 0,623; 0,782; 0,901 và 0,975. Đường thẳng tốt nhất đi qua gốc có hệ số góc $\sum f_ns_n/\sum s_n^2 = \qty{20.5}{Hz}$, trong đó $s_n$ là giá trị sin, và các điểm nằm cách nó không quá \qty{0.15}{Hz}. Vậy $\omega_0 = \pi \times \qty{20.5}{Hz} = \qty{64.6}{rad/s}$. (c) $\kappa = m\omega_0^2 = \qty{0.0080}{kg} \times (\qty{64.6}{rad/s})^2 = \qty{33.3}{N/m}$, và $F_\mathrm{T} = \kappa a = \qty{4.0}{N}$.
 :::
 
+::: answer exr:chn-heavy-middle
+(a) $\omega = \sqrt2\,\omega_0 = 1.414\,\omega_0$. (b) Với $y_1 = y_3$: $\omega = 0.618\,\omega_0$ với $y_2 = 1.618\,y_1$, và $\omega = 1.618\,\omega_0$ với $y_2 = -0.618\,y_1$. (c) Ba hạt bằng nhau có $0.765\,\omega_0$, $1.414\,\omega_0$ và $1.848\,\omega_0$. Mode có hạt 2 đứng yên không thay đổi.
+:::
+
+::: solution exr:chn-heavy-middle
+(a) Với $y_2 = 0$ và $y_3 = -y_1$, hạt 1 tuân theo $m\ddot y_1 = \kappa(y_2 - 2y_1) = -2\kappa y_1$, nên $\omega^2 = 2\kappa/m$. Hạt 2 chịu lực $\kappa(y_1 - 2y_2 + y_3) = 0$, nên nó đứng yên, và hạt 3 là ảnh gương của hạt 1. (b) Một mode đối xứng có $y_1 = y_3 = A\cos\omega t$ và $y_2 = B\cos\omega t$. Gọi $s = \omega^2/\omega_0^2$. Hạt 1 cho $sA = 2A - B$, và hạt 2, có khối lượng $2m$, cho $2sB = 2B - 2A$. Vậy $B = (2 - s)A$ và $s(2 - s) = 1 - s$, tức là $s^2 - 3s + 1 = 0$. Các nghiệm là $s = (3 \mp \sqrt5)/2 = 0.382$ và 2,618. Khi đó $\omega = 0.618\,\omega_0$ với $B = 1.618A$, và $\omega = 1.618\,\omega_0$ với $B = -0.618A$. (c) Theo @eq:chn-omega-n với $N = 3$, $\omega_n = 2\omega_0\sin(n\pi/8)$: $0.765\,\omega_0$, $1.414\,\omega_0$ và $1.848\,\omega_0$. Hạt giữa nặng làm giảm cả hai mode đối xứng. Trong mode phản đối xứng nó không chuyển động, nên khối lượng của nó không ảnh hưởng.
+:::
+
 ::: answer exr:chn-metal
 Khoảng \qty{5e12}{Hz}, cỡ $10^8$ lần tần số cao nhất mà bạn có thể nghe thấy.
 :::
@@ -103,6 +111,14 @@ Các sóng dài chuyển động với tốc độ $v = a\omega_0$ (@eq:chn-long
 
 ::: hint exr:chn-evanescent
 Thay $y_j = A(-r)^j\cos\omega t$ vào @eq:chn-chain như trong @sec:chn-dispersion, và giải $r^2 - (\omega^2/\omega_0^2 - 2)\,r + 1 = 0$. Biên độ của vật $n$ bằng $r^n$ lần biên độ của đầu. Với (c), tích của hai nghiệm bằng 1, và chúng gặp nhau tại $r = 1$ khi $\omega = 2\omega_0$.
+:::
+
+::: answer exr:chn-dispersion-read
+(a) $v = \qty{0.80}{m/s}$. (b) $\omega_0 = \qty{4.0}{rad/s}$. Tần số cắt là \qty{8.0}{rad/s}, tại $k = \pi/a = \qty{15.7}{rad/m}$. (c) $\omega_6 = \qty{5.7}{rad/s}$, khớp với đồ thị trong phạm vi thanh sai số của nó.
+:::
+
+::: solution exr:chn-dispersion-read
+(a) $k_1 = \pi/\qty{2.40}{m} = \qty{1.31}{rad/m}$ và $k_2 = \qty{2.62}{rad/m}$. Các điểm cho $\omega_1/k_1 = \qty{1.04}{rad/s}/\qty{1.31}{rad/m} = \qty{0.795}{m/s}$ và $\omega_2/k_2 = \qty{2.09}{rad/s}/\qty{2.62}{rad/m} = \qty{0.798}{m/s}$, nên $v = \qty{0.80}{m/s}$. (b) $\omega_0 = v/a = \qty{4.0}{rad/s}$, nên tần số cắt là $2\omega_0 = \qty{8.0}{rad/s}$, tại $k = \pi/a = \qty{15.7}{rad/m}$. Đó sẽ là mode 12, mà một chuỗi mười một xe trượt không có. (c) $k_6 = \qty{7.85}{rad/m}$ và $k_6a/2 = \pi/4$, nên $\omega_6 = 2 \times \qty{4.0}{rad/s} \times \sin 45^\circ = \qty{5.7}{rad/s}$. Đồ thị cho \qty{5.68}{rad/s}.
 :::
 
 ::: answer exr:chn-pendulum-row
@@ -143,4 +159,20 @@ Thay $y_j = A(-r)^j\cos\omega t$ vào @eq:chn-chain như trong @sec:chn-dispersi
 
 ::: hint exr:chn-building
 Tầng trên cùng chỉ có một lò xo bên dưới, nên $m\ddot y_N = -\kappa(y_N - y_{N-1})$. So sánh nó với @eq:chn-chain với $j = N$. Với $u_j = \sin j\theta$, điều kiện $u_{N+1} = u_N$ đòi hỏi $\sin(N + 1)\theta = \sin N\theta$, điều này đúng khi $(N + 1)\theta = \pi - N\theta$. Với (c), $\omega_0 = \sqrt{\kappa/m} = \qty{44.7}{rad/s}$ và $N = 10$.
+:::
+
+::: answer exr:chn-ringdown
+(a) $f_2 = \qty{6.85}{Hz}$. (b) $\omega_0 = \qty{36.6}{rad/s}$. (c) $F_\mathrm{T} = \qty{3.0}{N}$.
+:::
+
+::: solution exr:chn-ringdown
+(a) Hai cực đại nằm ở \qty{0.20}{s} và \qty{1.66}{s}, nên 10 dao động mất \qty{1.46}{s}. Khi đó $f_2 = 10/\qty{1.46}{s} = \qty{6.85}{Hz}$, và $\omega_2 = 2\pi f_2 = \qty{43.0}{rad/s}$. (b) Với $N = 4$, $\omega_2 = 2\omega_0\sin(2\pi/10) = 1.176\,\omega_0$, nên $\omega_0 = \qty{36.6}{rad/s}$. (c) $\omega_0^2 = \kappa/m = F_\mathrm{T}/(ma)$, nên $F_\mathrm{T} = ma\,\omega_0^2 = \qty{0.015}{kg} \times \qty{0.15}{m} \times (\qty{36.6}{rad/s})^2 = \qty{3.0}{N}$.
+:::
+
+::: answer exr:chn-hand-drive
+(a) $F_\mathrm{T} = \qty{1.1}{N}$. (b) $mg/F_\mathrm{T} = \qty{0.18}{rad}$ và $s = \qty{17}{cm}$. Các đoạn dốc nhất có độ dốc \qty{0.46}{rad}, và độ võng làm lực căng tăng khoảng 30 phần trăm, nên mô hình chuỗi không còn đúng. (c) Chính các hạt đó ở cùng lực căng, \qty{2.5}{N}, với khoảng cách $a = \qty{0.46}{m}$, nên hai cái kẹp cách nhau \qty{2.7}{m}.
+:::
+
+::: hint exr:chn-hand-drive
+(a) Với cùng các hạt và cùng khoảng cách, $f_n$ tăng theo $\sqrt{F_\mathrm{T}}$, và bài thực hành đo được $f_5 = \qty{7.51}{Hz}$ ở \qty{2.48}{N}. (b) So sánh độ dốc lớn nhất, $2.5\,mg/F_\mathrm{T}$, với \qty{0.21}{rad} của bài thực hành. Tìm $\Delta L$ và độ tăng của lực căng $k_\mathrm{b}\Delta L$. (c) Khử $F_\mathrm{T}/m$ giữa $\theta = mg/F_\mathrm{T}$ và $\omega_0^2 = F_\mathrm{T}/(ma)$. Với $f_5 = \qty{5.0}{Hz}$, $\omega_0 = \pi f_5/\sin 75^\circ = \qty{16.3}{rad/s}$. Một khoảng cách lớn hơn làm giảm $\omega_0$ và giữ nguyên góc.
 :::

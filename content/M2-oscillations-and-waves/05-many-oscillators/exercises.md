@@ -34,6 +34,14 @@ A student ties six nuts of \qty{8.0}{g} on a cord, \qty{12}{cm} apart. With a ph
 The six measured frequencies of @exr:chn-spectrum against the mode number, with their error bars.
 :::
 
+::: exercise exr:chn-heavy-middle {level=2 kind=derivation}
+Three beads sit a distance $a$ apart on a cord with the tension $F_\mathrm{T}$ between two posts. The outer beads have the mass $m$, and the middle bead has the mass $2m$ (@fig:chn-exr-heavy-middle). Let $\kappa = F_\mathrm{T}/a$ and $\omega_0 = \sqrt{\kappa/m}$. (a) Show that a swing of beads 1 and 3 in opposite phase, with bead 2 at rest, is a mode, and find its frequency. (b) Use the mirror symmetry of @sec:chn-symmetry to find the two other modes and their frequencies. (c) Compare the three frequencies with those of three equal beads of mass $m$. Explain why one of them does not change.
+:::
+
+::: figure fig:chn-exr-heavy-middle {fig=m2-05-exr-heavy-middle width=0.75}
+Three beads on a cord between two posts, a distance $a$ apart (@exr:chn-heavy-middle). The middle bead has twice the mass of the outer beads.
+:::
+
 ## The dispersion relation
 
 ::: exercise exr:chn-metal {level=1 kind=estimation}
@@ -46,6 +54,14 @@ Beads sit \qty{5.0}{cm} apart on a cord with $\omega_0 = \qty{50}{rad/s}$. A dra
 
 ::: exercise exr:chn-evanescent {level=3 kind=derivation}
 The end of a long chain is shaken at $\omega = 2.1\,\omega_0$, a little above the cut-off. (a) Find the ratio $r$ of the swings of two neighbours. (b) How many blocks from the end does the swing fall to \qty{1}{\%} of the swing of the end? (c) Show that $r$ tends to 1 as $\omega$ tends to the cut-off from above, and explain what happens to a drive a little above the cut-off.
+:::
+
+::: exercise exr:chn-dispersion-read {level=2 kind=data}
+A teaching lab has eleven gliders on an air track, \qty{0.20}{m} apart, joined by twelve equal springs. The two end springs are fixed to the ends of the track, $L = \qty{2.40}{m}$ apart. @fig:chn-exr-dispersion-read shows the measured angular frequencies of the eleven modes against $k_n = n\pi/L$. (a) Find the speed $v$ of long waves from the first two points. (b) Find $\omega_0$ from $v$ and @eq:chn-long-wave. Predict the cut-off and the wave number at which it lies. (c) Find $\omega_6$ from @eq:chn-dispersion, and compare it with the plot.
+:::
+
+::: figure fig:chn-exr-dispersion-read {fig=m2-05-exr-dispersion-read width=0.75}
+The angular frequencies of the eleven modes of a chain of gliders against the wave number, with their error bars (@exr:chn-dispersion-read).
 :::
 
 ::: exercise exr:chn-pendulum-row {level=2 kind=context}
@@ -72,4 +88,18 @@ Four equal blocks on a circular track are joined in a ring by four springs. (a) 
 
 ::: exercise exr:chn-building {level=3 kind=context}
 A tall building sways like a chain of floors. Model a building of ten floors as ten masses of \qty{1.0e6}{kg} joined by springs of \qty{2.0e9}{N/m}, with the lowest spring fixed to the ground and the top floor free. (a) Write the equation of the top floor, and show that a free end acts as $y_{N+1} = y_N$. (b) Show that the sine shapes fit when $\theta = (2n - 1)\pi/(2N + 1)$, and find $\omega_n$. (c) Find the frequency of the lowest mode, and compare it with the rule of engineers, about $10/N$ hertz for $N$ floors.
+:::
+
+## The lab
+
+::: exercise exr:chn-ringdown {level=1 kind=data}
+A student films the free swing of mode 2 of four beads on a cord, as in the lab of @sec:chn-beaded-string. The beads have the mass \qty{15}{g} and sit \qty{15}{cm} apart. @fig:chn-exr-ringdown shows the track of bead 1. (a) Find $f_2$ from the two marked maxima, which are 10 swings apart. (b) Find $\omega_0$ with @eq:chn-omega-n for $N = 4$. (c) Find the tension of the cord.
+:::
+
+::: figure fig:chn-exr-ringdown {fig=m2-05-exr-ringdown width=1}
+The track of bead 1 in the free swing of mode 2 of four beads (@exr:chn-ringdown). The two marked maxima are 10 swings apart.
+:::
+
+::: exercise exr:chn-hand-drive {level=3 kind=context}
+Suppose your hand cannot drive the cord of @sec:chn-beaded-string faster than \qty{5.0}{Hz}, so mode 5, at \qty{7.5}{Hz}, is out of reach. (a) To what tension must you lower the cord, so that $f_5 = \qty{5.0}{Hz}$? (b) Find the angle $mg/F_\mathrm{T}$ and the sag of the middle bead at this tension with @eq:chn-lab-sag. Does the chain model still hold? (c) Show that $mg/F_\mathrm{T} = g/(a\omega_0^2)$. Use it to design a chain of the same five beads with $f_5 = \qty{5.0}{Hz}$ and the angle of the lab, \qty{0.081}{rad}.
 :::

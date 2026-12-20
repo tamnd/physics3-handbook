@@ -1,0 +1,7 @@
+# The labels of figs/M2/m2-05-lab-shapes.py in Vietnamese.
+'mode 1': 'mode 1'
+'mode 2': 'mode 2'
+'mode 3': 'mode 3'
+'mode 4': 'mode 4'
+'mode 5': 'mode 5'
+'Five small graphs of simulated readings, not a measurement, one for each mode: the displacement in millimetres, from minus 12 to 12, against the position along the cord, from 0 to 1.2 metres. Each has five dots with small error bars and a thin sine curve through them that is zero at both clamps. Mode 1: one arch up, about 9 millimetres high. Mode 2: one arch up and one down, and the middle bead near zero. Mode 3: three half waves, up, down, up, with beads 2 and 4 near zero. Mode 4: four half waves, with the middle bead near zero. Mode 5: five half waves, and the beads alternate up and down.': 'Năm đồ thị nhỏ của các số đọc mô phỏng, không phải phép đo, một đồ thị cho mỗi mode: độ dời, tính bằng milimét, từ trừ 12 đến 12, theo vị trí dọc theo dây, từ 0 đến 1,2 mét. Mỗi đồ thị có năm chấm với thanh sai số nhỏ và một đường sin mảnh đi qua chúng, bằng không tại cả hai kẹp. Mode 1: một vòm hướng lên, cao khoảng 9 milimét. Mode 2: một vòm lên và một vòm xuống, và hạt ở giữa gần bằng không. Mode 3: ba nửa sóng, lên, xuống, lên, với các hạt 2 và 4 gần bằng không. Mode 4: bốn nửa sóng, với hạt ở giữa gần bằng không. Mode 5: năm nửa sóng, và các hạt lần lượt ở trên và ở dưới.'

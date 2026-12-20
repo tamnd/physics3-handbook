@@ -12,6 +12,7 @@ title: Summary
 - Orthogonality. $\sum_j u_{nj}u_{n'j} = 0$ for $n \ne n'$, and $(N + 1)/2$ for $n = n'$ (@eq:chn-orthogonal, @eq:chn-norm).
 - The sum of modes. Every motion is $y_j = \sum_n q_n(t)\,u_{nj}$ (@eq:chn-superposition), with $q_n = \frac{2}{N + 1}\sum_j u_{nj}y_j$ (@eq:chn-coefficients). The energy is the sum of the mode energies $E_n$, with no cross terms (@eq:chn-mode-energy). A pluck of bead 5 of 20 puts \qty{52}{\%} of the energy in mode 1, and 14 modes hold \qty{99}{\%}.
 - Symmetry. Mirror the chain, and mode $n$ changes by $(-1)^{n + 1}$ (@eq:chn-mirror): a symmetric start excites only the odd modes. A ring of $N$ masses has $k = 2\pi p/(Na)$ (@eq:chn-ring) and two modes for most frequencies. A chain of masses $m$ and $2m$ has a gap with no modes between $\omega_0$ and $1.414\,\omega_0$.
+- The lab. Five beads of \qty{20.6}{g} sit \qty{20}{cm} apart on an elastic cord, clamped \qty{1.20}{m} apart. Their weight sags the cord by \qty{7}{cm} and raises the tension by 3 percent (@eq:chn-lab-sag). In the simulated readings the five frequencies agree with @eq:chn-omega-n within one uncertainty. Mode 5 lies 27 percent below the line of the smooth string: the dispersion relation, measured (@sec:chn-beaded-string).
 
 ## Symbols
 
