@@ -4,39 +4,47 @@ w, for R = 50 ohm (Q = 2, dashed), 10 ohm (Q = 10, colour) and 2.0 ohm (Q = 50, 
 the circuit with Q = 10, between its half-power points w_- = 9512 and w_+ = 10512 rad/s, where the curve crosses
 1/sqrt(2). (b) The lag phi of the current, tan phi = Q (x - 1/x); it is +-45 degrees at the half-power points.
 
-The curves are the exact formulas. The dots come from the run of figsim's sims/E1/rlc (RK4 from rest, read after the
-swing has settled), copied here until that simulation is on main; they agree with the formulas to 1e-3."""
+The curves are the exact formulas. The dots are every tenth point of sims/E1/rlc/out/resonance.csv (RK4 from rest,
+read after the swing has settled); the figure checks the run against the formulas and the half-power points of
+summary.json against sqrt(w0^2 + g^2) -+ g."""
 
+import json
 import math
+import os
 
 import numpy as np
-from _e1_11_ac import L, R, W0, i_ratio, lag_deg
+from _e1_11_ac import C, L, R, W0, i_ratio, lag_deg
 
 from phb.figlib import FULL, figure, style
 from phb.figlib import physics as ph
 
+OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "sims", "E1", "rlc", "out")
 QS = [(2, "ink", "dashed", style.VECTOR), (10, "accent", "solid", style.CURVE), (50, "ink", "solid", style.VECTOR)]
-SIM_X = [0.25, 0.50, 0.758, 0.891, 0.955, 1.000, 1.047, 1.097, 1.260, 1.516, 2.00, 4.00]
-SIM_I0 = {     # amperes, with V0 = 1 V: the peak V0/R is 0.02, 0.1 and 0.5 A
-    2: [0.0026433, 0.0063246, 0.013299, 0.018148, 0.019667, 0.02, 0.019667, 0.018756, 0.014628, 0.010088, 0.0063246,
-        0.0026433],
-    10: [0.0026657, 0.0066519, 0.017529, 0.039646, 0.073427, 0.1, 0.073427, 0.047531, 0.020972, 0.011604, 0.0066519,
-         0.0026657],
-    50: [0.0026666, 0.0066661, 0.017793, 0.043025, 0.10572, 0.5, 0.10572, 0.053712, 0.021429, 0.01168, 0.0066661,
-         0.0026666]}
-SIM_LAG = {
-    2: [-82.41, -71.57, -48.32, -24.85, -10.48, 0, 10.48, 20.31, 43.00, 59.71, 71.57, 82.41],
-    10: [-88.47, -86.19, -79.90, -66.64, -42.75, 0, 42.75, 61.62, 77.89, 83.34, 86.19, 88.47],
-    50: [-89.69, -89.24, -87.96, -85.06, -77.79, 0, 77.79, 83.83, 87.54, 88.66, 89.24, 89.69]}
-PEAK = {2: 0.02, 10: 0.1, 50: 0.5}
+PEAK = {2: 0.02, 10: 0.1, 50: 0.5}     # V0/R in amperes, with V0 = 1 V
+
+with open(os.path.join(OUT, "summary.json"), encoding="utf-8") as fh:
+    RUN = json.load(fh)
+assert RUN["l"] == L and RUN["c"] == C and RUN["v0"] == 1 and abs(RUN["omega0"] - W0) < 1e-9
+TABLE = ph.read_table(os.path.join(OUT, "resonance.csv"))
+SIM = {}
 for q in (2, 10, 50):
-    # the simulated x are rounded to 3 or 4 figures, so compare with the formula at a tolerance of a few 1e-3
-    assert np.allclose(np.array(SIM_I0[q]) / PEAK[q], i_ratio(SIM_X, q), rtol=3e-3, atol=2e-3)
-    assert np.allclose(SIM_LAG[q], lag_deg(SIM_X, q), atol=0.6)
+    rows = TABLE["q"] == q
+    x, i0, lag = TABLE["omega_over_omega0"][rows], TABLE["i0"][rows], TABLE["lag_deg"][rows]
+    assert len(x) == 121 and abs(x[0] - 0.25) < 1e-9 and abs(x[60] - 1) < 1e-9 and abs(x[-1] - 4) < 1e-9
+    # the run agrees with the exact columns of the program; the CSV rounds x to 6 figures, so the formulas of
+    # eq:lac-resonance and tan phi = Q (x - 1/x) at the printed x agree to a few 1e-5 and a few 1e-3 degrees
+    assert np.allclose(i0, TABLE["i0_exact"][rows], rtol=1e-6)
+    assert np.allclose(lag, TABLE["lag_exact_deg"][rows], atol=1e-4)
+    assert np.allclose(i0 / PEAK[q], i_ratio(x, q), atol=1e-4) and np.allclose(lag, lag_deg(x, q), atol=0.01)
+    SIM[q] = (x[::10], i0[::10] / PEAK[q], lag[::10])
+    curve = next(c for c in RUN["curves"] if c["q"] == q)
+    assert abs(curve["r"] * PEAK[q] - 1) < 1e-12 and abs(curve["q_fwhm"] - q) < 1e-5
 G = R / (2 * L)
 WM, WP = math.sqrt(W0 ** 2 + G ** 2) - G, math.sqrt(W0 ** 2 + G ** 2) + G
 assert (round(WM), round(WP), round(WP - WM)) == (9512, 10512, 1000)
 assert abs(float(i_ratio(WM / W0, 10)) - 1 / math.sqrt(2)) < 1e-12 and abs(float(lag_deg(WP / W0, 10)) - 45) < 1e-9
+Q10 = next(c for c in RUN["curves"] if c["q"] == 10)
+assert abs(Q10["omega1"] - WM) < 1e-3 and abs(Q10["omega2"] - WP) < 1e-3 and abs(Q10["width"] - R / L) < 1e-3
 
 LX = np.linspace(math.log10(0.25), math.log10(4), 801)
 XT = [0.25, 0.5, 1, 2, 4]
@@ -63,10 +71,10 @@ def resonance(a, b):
     for q, col, dash, w in QS:
         fa.curve((LX, i_ratio(10 ** LX, q)), color=col, dash=dash, width=w)
         fb.curve((LX, lag_deg(10 ** LX, q)), color=col, dash=dash, width=w)
-        lx = np.log10(SIM_X)
-        for k in range(len(SIM_X)):
-            fa.point(lx[k], SIM_I0[q][k] / PEAK[q], color=col, r=1.6)
-            fb.point(lx[k], SIM_LAG[q][k], color=col, r=1.6)
+        x, ratio, lag = SIM[q]
+        for k in range(len(x)):
+            fa.point(math.log10(x[k]), ratio[k], color=col, r=1.6)
+            fb.point(math.log10(x[k]), lag[k], color=col, r=1.6)
     y = 1 / math.sqrt(2)
     a.path([fa(math.log10(WM / W0), y), fa(math.log10(WP / W0), y)], color="accent", width=2.2)
     tip = fa(math.log10(1.45), 0.80)

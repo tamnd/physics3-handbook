@@ -1,7 +1,7 @@
 ---
 title: Mạch điện xoay chiều và tổng trở
 source: content/E1-electricity-and-magnetism/11-inductance-ac/05-lac-ac.md
-source_hash: "fa91e081"
+source_hash: "c959f9e5"
 translator: agent
 reviewed_by: ""
 ---
@@ -100,7 +100,7 @@ Tại mỗi điểm nửa công suất, $X = \pm R$, nên $\tan\varphi = \pm1$ v
 @fig:lac-resonance cho thấy đường cộng hưởng và pha với ba giá trị của $Q$. Một $Q$ lớn cho một đỉnh hẹp và cao, và một pha nhảy từ $-90^\circ$ lên $+90^\circ$ trong một khoảng tần số nhỏ. Một $Q$ nhỏ cho một bướu rộng. Hệ số phẩm chất của @sec:lac-lc có hai mặt: số dao động tự do trước khi dao động tắt hẳn, và độ nhọn của đỉnh khi mạch được kích thích.
 
 ::: figure fig:lac-resonance {fig=e1-11-resonance width=1 interactive=resonance}
-Một mạch RLC nối tiếp với $L = \qty{10}{mH}$ và $C = \qty{1.0}{\mu F}$, được kích thích ở tần số góc $\omega$. Ba đường ứng với $R = \qty{50}{\Omega}$ ($Q = 2$, nét đứt), $\qty{10}{\Omega}$ ($Q = 10$, nét màu) và $\qty{2.0}{\Omega}$ ($Q = 50$, nét liền), trên thang logarit của $\omega/\omega_0$. (a) Biên độ của dòng điện chia cho giá trị cực đại $V_0/R$, @eq:lac-resonance. Vạch ngang đánh dấu độ rộng dải $R/L$ của mạch có $Q = 10$, ở nơi đường cong cắt $1/\sqrt{2}$. (b) Độ trễ pha $\varphi$ của dòng điện. Các chấm là một nghiệm số của @eq:lac-driven-ode bắt đầu từ trạng thái nghỉ, đọc sau khi dao động đã ổn định.
+Một mạch RLC nối tiếp với $L = \qty{10}{mH}$ và $C = \qty{1.0}{\mu F}$, được kích thích ở tần số góc $\omega$. Ba đường ứng với $R = \qty{50}{\Omega}$ ($Q = 2$, nét đứt), $\qty{10}{\Omega}$ ($Q = 10$, nét màu) và $\qty{2.0}{\Omega}$ ($Q = 50$, nét liền), trên thang logarit của $\omega/\omega_0$. (a) Biên độ của dòng điện chia cho giá trị cực đại $V_0/R$, @eq:lac-resonance. Vạch ngang đánh dấu độ rộng dải $R/L$ của mạch có $Q = 10$, ở nơi đường cong cắt $1/\sqrt{2}$. (b) Độ trễ pha $\varphi$ của dòng điện. Các chấm lấy từ @sim:lac-rlc. Mô phỏng này giải @eq:lac-driven-ode từ trạng thái nghỉ và đọc dòng điện sau khi dao động đã ổn định.
 :::
 
 ::: example ex:lac-driven (Một mạch được kích thích tại và ngoài cộng hưởng)
@@ -126,6 +126,10 @@ Biên độ các điện áp là $V_R = I_0R = \qty{0.212}{V}$, $V_L = I_0X_L = 
 :::
 
 Một máy thu thanh dùng chính đường cong này. Mạch chọn sóng trong @fig:lac-opening (b) có $Q = 100$ ở $\qty{999}{kHz}$, nên độ rộng dải của nó là $\Delta f = f_0/Q = \qty{9.99}{kHz}$. Theo @eq:lac-resonance, các đài cách $\qty{9}{kHz}$, ở $\qty{990}{kHz}$ và $\qty{1008}{kHz}$, nhận được 0,484 và 0,487 lần dòng điện của đài đang được dò. Một $Q$ lớn hơn sẽ làm chúng yếu đi nữa, nhưng cũng làm yếu hai mép của dải mang âm thanh của đài cần nghe.
+
+::: simulation sim:lac-rlc (Mạch RLC được kích thích, từng bước một) {sim=rlc}
+Chương trình `sims/E1/rlc` giải @eq:lac-driven-ode bằng phương pháp Runge-Kutta bậc bốn, với ít nhất 200 bước trong mỗi chu kì. Với mỗi tần số, mạch bắt đầu từ trạng thái nghỉ và chạy trong 25 lần thời gian tắt dần $2L/R$, nên phần chuyển tiếp giảm đi $e^{25}$ lần. Sau đó chương trình đọc biên độ và độ trễ pha của dòng điện trong hai chu kì nữa. Chúng cho các chấm của @fig:lac-resonance, khớp với $V_0/|Z|$ tới $3\times10^{-7}$ và với công thức của độ trễ pha tới $8\times10^{-7}$ rad. Chương trình tìm các điểm nửa công suất của mạch trong @ex:lac-driven bằng phương pháp chia đôi, tại $\qty{9512.49}{rad/s}$ và $\qty{10512.49}{rad/s}$. Chúng cách nhau $\qty{1000.00}{rad/s}$, đúng bằng $R/L$. Với $R = 0$, mạch phải giữ nguyên năng lượng, và trong 1000 chu kì các bước tính làm mất $2{,}7\times10^{-6}$ năng lượng đó. Thay đổi $R$, $L$ và $C$ bằng các cờ `-r`, `-l` và `-c`, và số bước trong mỗi chu kì bằng `-steps`.
+:::
 
 ::: check chk:lac-ac
 1. Một cuộn dây có cảm kháng $\qty{40}{\Omega}$ ở $\qty{500}{Hz}$. Cảm kháng của nó ở $\qty{2.0}{kHz}$ là bao nhiêu? Dung kháng của một tụ điện ở $\qty{2.0}{kHz}$ là bao nhiêu nếu nó bằng $\qty{40}{\Omega}$ ở $\qty{500}{Hz}$?
