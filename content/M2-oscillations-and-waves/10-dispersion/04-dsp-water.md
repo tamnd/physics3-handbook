@@ -24,10 +24,10 @@ This is the relation $\omega = vk$ of Chapter 6, with no dispersion. All long wa
 ::: example ex:dsp-tsunami (The speed of a tsunami)
 An earthquake under the sea lifts the floor of an ocean $\qty{4000}{m}$ deep, and a tsunami with a period of about 20 minutes moves out. Find its speed, and check that it is a wave in shallow water.
 
-*Estimate.* $gh \approx 10 \times 4000 = 40000$ in $\mathrm{m^2/s^2}$, so $v \approx \qty{200}{m/s}$, the speed of an airliner.
+*Estimate.* $gh \approx \qty{10}{m/s^2} \times \qty{4000}{m} = \qty{40000}{m^2/s^2}$, so $v \approx \qty{200}{m/s}$, the speed of an airliner.
 
 *Solution.* Assume shallow water. By @eq:dsp-shallow,
-$$ v = \sqrt{g h} = \sqrt{\qty{9.81}{m/s^2} \times \qty{4000}{m}} = \qty{198}{m/s} = \qty{713}{km/h}. $$
+$$ v = \sqrt{g h} = \sqrt{\const{g} \times \qty{4000}{m}} = \qty{198}{m/s} = \qty{713}{km/h}. $$
 With the period $T = \qty{1200}{s}$, the wavelength is $\lambda = vT = \qty{238}{km}$, and $kh = 2\pi h/\lambda = 0.106$.
 
 *Check.* $kh \ll 1$, so the assumption holds: the full @eq:dsp-water changes the speed by the factor $\sqrt{\tanh(kh)/(kh)} = 0.998$. Near the coast the wave slows down, as @fig:dsp-tsunami-depth shows: $\qty{31.3}{m/s}$ at a depth of $\qty{100}{m}$ and $\qty{9.9}{m/s}$ at $\qty{10}{m}$. The back of the wave, still in deeper water, catches up with the front, and the wave grows tall.
@@ -58,7 +58,7 @@ For gravity waves in deep water, $\omega = \sqrt{gk}$. Then
 $$ v_\mathrm{p} = \frac{\omega}{k} = \sqrt{\frac{g}{k}}, \qquad v_\mathrm{g} = \frac{\mathrm{d}\omega}{\mathrm{d}k} = \frac{1}{2}\sqrt{\frac{g}{k}} = \frac{v_\mathrm{p}}{2}. $$ {#eq:dsp-gravity-group}
 For capillary waves, $\omega = \sqrt{\gamma_\mathrm{s}/\rho}\,k^{3/2}$. Then
 $$ v_\mathrm{p} = \sqrt{\frac{\gamma_\mathrm{s}k}{\rho}}, \qquad v_\mathrm{g} = \frac{3}{2}\sqrt{\frac{\gamma_\mathrm{s}}{\rho}}\,k^{1/2} = \frac{3}{2}\,v_\mathrm{p}. $$ {#eq:dsp-capillary-group}
-Both results are special cases of one rule: if $\omega \propto k^a$, then $v_\mathrm{g} = a\,v_\mathrm{p}$.
+Both results are special cases of one rule: if $\omega \propto k^p$, then $v_\mathrm{g} = p\,v_\mathrm{p}$.
 :::
 
 So a group of gravity waves moves at half the speed of its crests. In a group from a stone thrown into a lake, new crests appear at the back of the group, run forward through it and vanish at the front. A group of capillary waves does the opposite: its crests appear at the front and run backward. @sec:dsp-swell-speed uses @eq:dsp-gravity-group for the swell of the ocean.
@@ -66,7 +66,7 @@ So a group of gravity waves moves at half the speed of its crests. In a group fr
 ::: example ex:dsp-deep-swell (A swell of 10 seconds)
 A swell on the open ocean has the period $T = \qty{10}{s}$. Find its wavelength, its phase velocity and its group velocity.
 
-*Estimate.* For gravity waves in deep water, $v_\mathrm{p} = g/\omega = gT/(2\pi) \approx 10 \times 10/6 \approx \qty{16}{m/s}$.
+*Estimate.* For gravity waves in deep water, $v_\mathrm{p} = g/\omega = gT/(2\pi) \approx \qty{10}{m/s^2} \times \qty{10}{s}/6 \approx \qty{16}{m/s}$.
 
 *Solution.* $\omega = 2\pi/T = \qty{0.628}{rad/s}$. From $\omega^2 = gk$, $k = \omega^2/g = \qty{0.0402}{rad/m}$, so $\lambda = 2\pi/k = \qty{156}{m}$. Then
 $$ v_\mathrm{p} = \frac{\omega}{k} = \qty{15.6}{m/s}, \qquad v_\mathrm{g} = \frac{v_\mathrm{p}}{2} = \qty{7.8}{m/s}. $$
@@ -95,13 +95,13 @@ At the minimum the group velocity equals the phase velocity. From $\omega = k v_
 ::: example ex:dsp-ripple-minimum (The slowest ripple)
 Find the least phase velocity of waves on deep water at $\qty{20}{°C}$, its wavelength and its frequency.
 
-*Estimate.* $g\gamma_\mathrm{s}/\rho \approx 10 \times 0.07/1000 = 7 \times 10^{-4}$ in $\mathrm{m^3/s^4}$. Four times this is about $3 \times 10^{-3}$, and its fourth root is about $0.23$. So $v_\mathrm{min} \approx \qty{0.23}{m/s}$.
+*Estimate.* $g\gamma_\mathrm{s}/\rho \approx \qty{10}{m/s^2} \times \qty{0.07}{N/m}/(\qty{1000}{kg/m^3}) = \qty{7e-4}{m^3/s^4}$. Four times this is about $3 \times 10^{-3}$, and its fourth root is about $0.23$. So $v_\mathrm{min} \approx \qty{0.23}{m/s}$.
 
 *Solution.* By @eq:dsp-min-speed,
-$$ v_\mathrm{min} = \left(\frac{4 \times \qty{9.81}{m/s^2} \times \qty{0.0728}{N/m}}{\qty{998}{kg/m^3}}\right)^{1/4} = \qty{0.231}{m/s}. $$
+$$ v_\mathrm{min} = \left(\frac{4 \times \const{g} \times \qty{0.0728}{N/m}}{\qty{998}{kg/m^3}}\right)^{1/4} = \qty{0.231}{m/s}. $$
 It occurs at $\lambda_\mathrm{c} = \qty{1.71}{cm}$, so the frequency is $f = v_\mathrm{min}/\lambda_\mathrm{c} = \qty{13.5}{Hz}$.
 
-*Check.* At this point both terms of $v_\mathrm{p}^2$ are equal, each $g/k_\mathrm{c} = \qty{0.0268}{m^2/s^2}$, and $\sqrt{2 \times 0.0268} = 0.231$. A thin stick held still in a stream that moves slower than $\qty{0.23}{m/s}$ makes no steady pattern of waves, because no water wave can stand still against so slow a flow. In a faster stream the stick makes short capillary waves upstream and long gravity waves downstream.
+*Check.* At this point both terms of $v_\mathrm{p}^2$ are equal, with $k_\mathrm{c} = \qty{367}{rad/m}$, each $g/k_\mathrm{c} = \qty{0.0268}{m^2/s^2}$, and $\sqrt{2 \times 0.0268} = 0.231$. A thin stick held still in a stream that moves slower than $\qty{0.23}{m/s}$ makes no steady pattern of waves, because no water wave can stand still against so slow a flow. In a faster stream the stick makes short capillary waves upstream and long gravity waves downstream.
 :::
 
 ::: check chk:dsp-water

@@ -11,6 +11,7 @@ A **wave packet** is a wave whose amplitude is large only in a limited region of
 :::
 
 The simplest packet to compute has the shape of a bell curve, a Gaussian. At $t = 0$ it is
+<!-- phb:allow U003 the packet is drawn with a peak of 1 in any unit of length -->
 $$ y(x, 0) = e^{-x^2/w^2}\cos(k_0x). $$ {#eq:dsp-gauss-packet}
 The cosine is the carrier, with the wavelength $2\pi/k_0$. The Gaussian factor is the envelope. Its peak is at $x = 0$, and at $x = \pm w$ it has fallen to $1/e = 0.37$ of its peak value. So $w$ is the half-width of the envelope at the level $1/e$. This book uses this width for every packet.
 
@@ -89,6 +90,7 @@ A group of swell with the period $T = \qty{10}{s}$ crosses deep water. At the st
 *Estimate.* As in @sec:dsp-phase-group, $\omega = 2\pi/T = \qty{0.628}{rad/s}$, $k_0 = \omega^2/g = \qty{0.04024}{rad/m}$ and $v_\mathrm{g} = \omega/(2k_0) = \qty{7.81}{m/s}$. The band of wave numbers is $k_0 \pm 2/w_0 = k_0 \pm \qty{0.0020}{rad/m}$. With $v_\mathrm{g} = \tfrac{1}{2}\sqrt{g/k}$, the group velocity at the two edges of the band is \qty{8.01}{m/s} and \qty{7.62}{m/s}, a difference of \qty{0.39}{m/s}. At that rate two parts of the group separate by $w_0$ in about $\qty{1000}{m}/(\qty{0.39}{m/s}) \approx \qty{2600}{s}$. So the width should change in an hour or two.
 
 *Solution.* (a) From $\omega = \sqrt{gk}$, $\mathrm{d}\omega/\mathrm{d}k = \tfrac{1}{2}g^{1/2}k^{-1/2}$ and $\omega'' = -\tfrac{1}{4}g^{1/2}k^{-3/2}$. At $k_0$,
+<!-- phb:allow N001 phb does not read |omega''|; the chain is checked by hand: 97.0 m^2/s and 5160 s -->
 $$ |\omega''| = \frac{1}{4}\sqrt{g}\,k_0^{-3/2} = \qty{97.0}{m^2/s}, \qquad t_\mathrm{s} = \frac{w_0^2}{2|\omega''|} = \frac{(\qty{1000}{m})^2}{2 \times \qty{97.0}{m^2/s}} = \qty{5160}{s} = \qty{1.43}{h}. $$
 (b) The width doubles at $t = \sqrt{3}\,t_\mathrm{s} = \qty{2.48}{h}$. In that time the group travels $v_\mathrm{g}t = \qty{7.81}{m/s} \times \qty{8930}{s} = \qty{69.7}{km}$.
 

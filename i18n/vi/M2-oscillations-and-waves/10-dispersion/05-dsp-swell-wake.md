@@ -1,7 +1,7 @@
 ---
 title: Sóng lừng và vệt sóng sau tàu
 source: content/M2-oscillations-and-waves/10-dispersion/05-dsp-swell-wake.md
-source_hash: "2bc3d715"
+source_hash: "4c61f9ef"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
@@ -38,6 +38,7 @@ Một cơn bão cách bờ biển $D = \qty{3000}{km}$ tạo ra sóng của mọ
 *Ước lượng.* Theo quy tắc ở trên, với $\qty{20}{s}$ thì $v_\mathrm{g} \approx \qty{16}{m/s}$, khoảng $\qty{58}{km/h}$. Như vậy mất $3000/58 \approx 52$ giờ, khoảng hai ngày.
 
 *Lời giải.* Theo @eq:dsp-swell-vg,
+<!-- phb:allow N002 the period in brackets is the argument of v_g, not a factor -->
 $$ v_\mathrm{g}(\qty{20}{s}) = \frac{gT}{4\pi} = \qty{15.61}{m/s}, \qquad v_\mathrm{g}(\qty{14}{s}) = \qty{10.93}{m/s}. $$
 Theo @eq:dsp-swell-arrival, thời gian truyền là
 $$ t_{20} = \frac{\qty{3.0e6}{m}}{\qty{15.61}{m/s}} = \qty{1.922e5}{s} = \qty{53.4}{h}, \qquad t_{14} = \frac{\qty{3.0e6}{m}}{\qty{10.93}{m/s}} = \qty{2.745e5}{s} = \qty{76.2}{h}. $$
@@ -74,8 +75,8 @@ Hãy khớp một đường thẳng với đường gờ trên @fig:dsp-buoy-fit
 
 *Ước lượng.* Đường gờ leo từ khoảng $\qty{0.052}{Hz}$ tại $t = \qty{36}{h}$ lên khoảng $\qty{0.070}{Hz}$ tại $t = \qty{102}{h}$: tăng $\qty{0.018}{Hz}$ trong 2,75 ngày, khoảng $\qty{0.0065}{Hz}$ mỗi ngày. Con số đó bằng $0{,}0065/0{,}0225 \approx 0{,}29$ độ dốc ứng với $\qty{3000}{km}$, nên cơn bão ở xa khoảng $3000/0{,}29 \approx 10000$ km.
 
-*Lời giải.* Phép khớp bình phương tối thiểu với 132 điểm cho độ dốc $\dot{f} = \qty{0.0067}{Hz}$ mỗi ngày $= \qty{7.81e-8}{Hz/s}$. Theo @eq:dsp-swell-ridge,
-$$ D = \frac{g}{4\pi \dot{f}} = \frac{\qty{9.81}{m/s^2}}{4\pi \times \qty{7.81e-8}{Hz/s}} = \qty{1.00e7}{m}. $$
+*Lời giải.* Phép khớp bình phương tối thiểu với 132 điểm cho độ dốc $\dot{f} = \qty{7.81e-8}{Hz/s}$: tần số tăng $\qty{0.0067}{Hz}$ mỗi ngày. Theo @eq:dsp-swell-ridge,
+$$ D = \frac{g}{4\pi \dot{f}} = \frac{\const{g}}{4\pi \times \qty{7.81e-8}{Hz/s}} = \qty{1.00e7}{m}. $$
 Độ tản mát của các điểm quanh đường thẳng cho độ bất định chuẩn chỉ $\qty{200}{km}$. Nhưng các điểm không độc lập với nhau, và kết quả phụ thuộc vào chỗ cửa sổ bắt đầu và kết thúc. Khi cho điểm đầu chạy từ $\qty{30}{h}$ đến $\qty{42}{h}$ và điểm cuối chạy từ $\qty{90}{h}$ đến $\qty{108}{h}$, 20 phép khớp cho $D$ từ $\qty{9200}{km}$ đến $\qty{10600}{km}$. Đường thẳng cắt $f = 0$ tại $t_0 = \qty{-149}{h}$, và 20 phép khớp đặt $t_0$ trong khoảng từ $\qty{-163}{h}$ đến $\qty{-133}{h}$.
 
 Cơn bão cách phao $D = \qty{10000(700)}{km}$, và nó tạo ra sóng lừng vào khoảng ngày 19 tháng 11 năm 2024, sai lệch gần một ngày.
@@ -102,10 +103,13 @@ Các sóng ngay sau thuyền, với $\theta = 0$, có $v_\mathrm{p} = U$; theo @
 Năng lượng của mỗi sóng chạy với $v_\mathrm{g} = v_\mathrm{p}/2$, theo @eq:dsp-deep-group. Vì thế sóng chỉ lấp đầy một hình nêm phía sau thuyền, và @fig:dsp-kelvin-construction tìm ra góc của hình nêm đó.
 
 ::: derivation der:dsp-kelvin-angle (Nửa góc của vệt sóng Kelvin)
+<!-- phb:allow U002 O, B, P and E are points, and OB is a segment -->
 Giả sử thuyền ở điểm $O$ tại thời điểm $0$ và ở $B$ tại thời điểm $t$, nên $OB = Ut$. Xét sóng phát ra tại $O$ có đỉnh chuyển động theo góc $\theta$ so với đường đi.
 
+<!-- phb:allow U002 O, B, P and E are points, and OB is a segment -->
 *Bước 1: đỉnh sóng ở đâu.* Theo @eq:dsp-kelvin-pace, đỉnh sóng đi được $v_\mathrm{p}t = Ut\cos\theta$ từ $O$, tới điểm $P$ với $OP = OB\cos\theta$. Vậy góc $OPB$ là góc vuông, và $P$ nằm trên đường tròn đường kính $OB$. Đường đỉnh sóng, vuông góc với $OP$, đi qua $B$: đỉnh sóng vẫn gắn với thuyền.
 
+<!-- phb:allow U002 O, B, P and E are points, and OB is a segment -->
 *Bước 2: năng lượng ở đâu.* Năng lượng chạy với $v_\mathrm{g} = v_\mathrm{p}/2$, nên nó mới chỉ tới điểm $E$ ở giữa $O$ và $P$, với $OE = \tfrac12 Ut\cos\theta$. Khi $\theta$ thay đổi, $E$ chạy trên đường tròn có đường kính từ $O$ tới trung điểm của $OB$: một đường tròn bán kính $Ut/4$ có tâm ở sau $B$ một khoảng $3Ut/4$.
 
 *Bước 3: mép của vệt sóng.* Sóng phát ra tại mọi điểm trước đó cũng xử sự như vậy, với mọi đường tròn tỉ lệ với khoảng cách tính ngược từ $B$. Vậy năng lượng lấp đầy hình nón đỉnh $B$ tiếp xúc với tất cả các đường tròn nhỏ. Nửa góc $\theta_\mathrm{K}$ của nó thoả mãn

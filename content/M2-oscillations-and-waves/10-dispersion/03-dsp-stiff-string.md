@@ -54,7 +54,7 @@ Here $B$ is a pure number, not the magnetic field of E1. For a round wire of dia
 $$ B = \frac{\pi^3 Y d^4}{64\,F_\mathrm{T}L^2}. $$ {#eq:dsp-inharmonicity}
 The fundamental is $f_1 = (v/2L)\sqrt{1 + B}$. Divide:
 $$ \frac{f_n}{n f_1} = \sqrt{\frac{1 + Bn^2}{1 + B}} \approx 1 + \frac{B}{2}\left(n^2 - 1\right), $$ {#eq:dsp-overtone-ratio}
-where the last step uses $\sqrt{1 + x} \approx 1 + x/2$ for small $x$ and keeps only the first order in $B$. It holds while $Bn^2 \ll 1$.
+where the last step uses $\sqrt{1 + \epsilon} \approx 1 + \epsilon/2$ for small $\epsilon$ and keeps only the first order in $B$. It holds while $Bn^2 \ll 1$.
 :::
 
 The number $B$ is the inharmonicity of the string. For $B = 0$ the overtones are exact multiples of $f_1$. For $B > 0$ overtone $n$ is sharp by the fraction $B(n^2 - 1)/2$, and this grows as $n^2$. Musicians measure small ratios of frequency in cents: one cent is $1/1200$ of an octave, so a ratio $r$ is $1200\log_2 r$ cents. For small $B$, overtone $n$ is sharp by about $865.6\,B(n^2 - 1)$ cents. @fig:dsp-stiff-partials shows the ratio of @eq:dsp-overtone-ratio for three values of $B$. By @eq:dsp-inharmonicity, $B$ grows as $d^4$ and falls as $L^2$. Short, thick strings are the most inharmonic. They are at the top of the piano, and in small pianos.
@@ -72,8 +72,10 @@ Stulov gives the wire data of a grand piano [@stulov2008, Table 1]. The string o
 $$ B = \frac{\pi^3 Y d^4}{64\,F_\mathrm{T}L^2} = 7.2 \times 10^{-4}. $$
 By @eq:dsp-overtone-ratio, overtone 2 is sharp by the ratio $1.00108$, which is $1.9$ cents, and overtone 8 by the ratio $1.0224$, which is 38 cents. That is more than a third of a semitone.
 
+<!-- phb:allow N002 B here is the value of Young's measured rule or of the A5 string, not the B of the wire data of C4 -->
 Young measured the plain steel strings of six pianos [@young1952]. At middle C (C4), he found the second mode about 1.2 cents sharp of the mode of a string without stiffness. In @eq:dsp-overtones this is $865.6\,B\,n^2 = 1.2$ cents with $n = 2$, so $B = 3.5 \times 10^{-4}$ for C4. Above middle C, he found that the inharmonicity doubles every eight semitones. A4 is nine semitones above C4, so his rule gives $B = 3.5 \times 10^{-4} \times 2^{9/8} = 7.6 \times 10^{-4}$.
 
+<!-- phb:allow N002 B here is the value of Young's measured rule or of the A5 string, not the B of the wire data of C4 -->
 *Check.* The wire data give $7.2 \times 10^{-4}$, and the measured rule gives $7.6 \times 10^{-4}$: they agree to about 5 percent. The tension also agrees with the data: $F_\mathrm{T} = \mu(2Lf_1)^2$ with $\mu = \rho\pi d^2/4$ gives $\qty{688}{N}$. The A5 string of the same piano ($L = \qty{0.2083}{m}$, $d = \qty{0.900}{mm}$, $F_\mathrm{T} = \qty{672}{N}$) gives $B = 2.2 \times 10^{-3}$, and Young's rule gives $2.1 \times 10^{-3}$.
 :::
 
