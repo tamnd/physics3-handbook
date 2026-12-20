@@ -15,6 +15,7 @@ All notable changes to the handbook are recorded in this file. The versions foll
 ### Fixed
 
 - E1 chapter 8, the coil lab: the field on the axis of the coil falls fastest near z = R/2, by about 8 µT for each millimetre, not near z = R by 9 µT. The hint of the last exercise gives the series value 0.305 R and the exact value 0.314 R. The README of `sims/E1/biot-savart` gives the best 1 percent region as 0.502 R, the value in its summary.json.
+- E1 chapter 5, the solutions: three formulas wrote the micro sign as a raw character in `\mathrm{µF}`. KaTeX rejects it in strict mode, so the site showed the source text. They now use `\mu\mathrm{F}`, in English and Vietnamese.
 
 ### Changed
 

@@ -37,7 +37,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:cap-combinations
-1. Ghép song song \qty{9.0}{µF}; ghép nối tiếp $1/(1/3{,}0 + 1/6{,}0)\ \mathrm{µF} = \qty{2.0}{µF}$.
+1. Ghép song song \qty{9.0}{µF}; ghép nối tiếp $1/(1/3{,}0 + 1/6{,}0)\ \mu\mathrm{F} = \qty{2.0}{µF}$.
 2. $C/3$.
 3. $C_\text{eq} = \qty{0.67}{µF}$ và $Q = C_\text{eq}V = \qty{6.0}{µC}$. Tụ điện nhỏ hơn có hiệu điện thế lớn hơn: $V_1 = Q/C_1 = \qty{6.0}{V}$, và \qty{3.0}{V} trên tụ kia.
 4. Bản của tụ này và bản của tụ kia được nối với nhau bằng dây dẫn giữa chúng tạo thành một vật dẫn cô lập. Lúc đầu nó không mang điện tích, và không có điện tích nào đến được nó. Vì vậy khi một bản của nó có $-Q$ thì bản kia có $+Q$.
@@ -138,7 +138,7 @@ Nước có khối lượng riêng \qty{1000}{kg/m^3}, nên thể tích là \qty
 :::
 
 ::: solution exr:cap-network2
-(a) $C_1$ và $C_2$ ghép nối tiếp cho $1/(1/1{,}0 + 1/3{,}0)\ \mathrm{µF} = \qty{0.75}{µF}$. Ghép thêm $C_3$ song song, nhóm có \qty{2.75}{µF}. Ghép nối tiếp với $C_4$: $C_\text{eq} = 1/(1/2{,}75 + 1/4{,}0)\ \mathrm{µF} = \qty{1.63}{µF}$.
+(a) $C_1$ và $C_2$ ghép nối tiếp cho $1/(1/1{,}0 + 1/3{,}0)\ \mu\mathrm{F} = \qty{0.75}{µF}$. Ghép thêm $C_3$ song song, nhóm có \qty{2.75}{µF}. Ghép nối tiếp với $C_4$: $C_\text{eq} = 1/(1/2{,}75 + 1/4{,}0)\ \mu\mathrm{F} = \qty{1.63}{µF}$.
 
 (b) Nguồn chuyển đi $Q = C_\text{eq}V = \qty{16.3}{µC}$. Điện tích này có trên $C_4$ và trên nhóm, nên $V_4 = Q/C_4 = \qty{4.07}{V}$ và nhóm có $\qty{10}{V} - \qty{4.07}{V} = \qty{5.93}{V}$. Khi đó $Q_3 = C_3 \times \qty{5.93}{V} = \qty{11.9}{µC}$, và nhánh gồm $C_1$ và $C_2$ mang $\qty{0.75}{µF} \times \qty{5.93}{V} = \qty{4.44}{µC}$. Vậy $V_1 = \qty{4.44}{V}$ và $V_2 = \qty{1.48}{V}$. Kiểm tra: $Q_3 + Q_1 = \qty{16.3}{µC} = Q_4$, và $V_1 + V_2 = V_3$.
 :::

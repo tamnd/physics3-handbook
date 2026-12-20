@@ -33,7 +33,7 @@ title: Solutions
 :::
 
 ::: answer chk:cap-combinations
-1. In parallel \qty{9.0}{µF}; in series $1/(1/3.0 + 1/6.0)\ \mathrm{µF} = \qty{2.0}{µF}$.
+1. In parallel \qty{9.0}{µF}; in series $1/(1/3.0 + 1/6.0)\ \mu\mathrm{F} = \qty{2.0}{µF}$.
 2. $C/3$.
 3. $C_\text{eq} = \qty{0.67}{µF}$ and $Q = C_\text{eq}V = \qty{6.0}{µC}$. The smaller capacitor has the larger voltage: $V_1 = Q/C_1 = \qty{6.0}{V}$, and \qty{3.0}{V} on the other one.
 4. The plate of one capacitor and the plate of the other that the wire between them joins make one isolated conductor. It starts with no charge, and no charge can reach it. So when one of its plates has $-Q$, the other has $+Q$.
@@ -134,7 +134,7 @@ Water has the density \qty{1000}{kg/m^3}, so the volume is \qty{0.070}{m^3} and 
 :::
 
 ::: solution exr:cap-network2
-(a) $C_1$ and $C_2$ in series give $1/(1/1.0 + 1/3.0)\ \mathrm{µF} = \qty{0.75}{µF}$. With $C_3$ in parallel the group has \qty{2.75}{µF}. In series with $C_4$: $C_\text{eq} = 1/(1/2.75 + 1/4.0)\ \mathrm{µF} = \qty{1.63}{µF}$.
+(a) $C_1$ and $C_2$ in series give $1/(1/1.0 + 1/3.0)\ \mu\mathrm{F} = \qty{0.75}{µF}$. With $C_3$ in parallel the group has \qty{2.75}{µF}. In series with $C_4$: $C_\text{eq} = 1/(1/2.75 + 1/4.0)\ \mu\mathrm{F} = \qty{1.63}{µF}$.
 
 (b) The battery moves $Q = C_\text{eq}V = \qty{16.3}{µC}$. This charge is on $C_4$ and on the group, so $V_4 = Q/C_4 = \qty{4.07}{V}$ and the group has $\qty{10}{V} - \qty{4.07}{V} = \qty{5.93}{V}$. Then $Q_3 = C_3 \times \qty{5.93}{V} = \qty{11.9}{µC}$, and the branch of $C_1$ and $C_2$ carries $\qty{0.75}{µF} \times \qty{5.93}{V} = \qty{4.44}{µC}$. So $V_1 = \qty{4.44}{V}$ and $V_2 = \qty{1.48}{V}$. Check: $Q_3 + Q_1 = \qty{16.3}{µC} = Q_4$, and $V_1 + V_2 = V_3$.
 :::
