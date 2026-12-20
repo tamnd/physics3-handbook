@@ -1,0 +1,282 @@
+{
+  "charges": "2@-1,0 -1@1,0",
+  "lines_per_unit": 12,
+  "step": 0.015,
+  "start_radius": 0.13,
+  "quadrature_points": 64,
+  "maps": [
+    {
+      "name": "one",
+      "charges": "1@0,0",
+      "lines_per_unit": 12,
+      "lines": 12,
+      "lines_from_each_charge": [
+        12
+      ],
+      "lines_to_each_charge": [
+        0
+      ],
+      "lines_far_away": 12,
+      "lines_stopped_short": 0,
+      "crossings": 0,
+      "stream_drift": 3.3306690738754696e-16
+    },
+    {
+      "name": "dipole",
+      "charges": "1@-1,0 -1@1,0",
+      "lines_per_unit": 16,
+      "lines": 16,
+      "lines_from_each_charge": [
+        16,
+        0
+      ],
+      "lines_to_each_charge": [
+        0,
+        16
+      ],
+      "lines_far_away": 0,
+      "lines_stopped_short": 0,
+      "crossings": 0,
+      "stream_drift": 4.13889009731605e-8
+    },
+    {
+      "name": "like",
+      "charges": "1@-1,0 1@1,0",
+      "lines_per_unit": 16,
+      "lines": 32,
+      "lines_from_each_charge": [
+        16,
+        16
+      ],
+      "lines_to_each_charge": [
+        0,
+        0
+      ],
+      "lines_far_away": 32,
+      "lines_stopped_short": 0,
+      "crossings": 0,
+      "stream_drift": 4.224131278096621e-8
+    },
+    {
+      "name": "opening",
+      "charges": "2@-1,0 -1@1,0",
+      "lines_per_unit": 12,
+      "lines": 24,
+      "lines_from_each_charge": [
+        24,
+        0
+      ],
+      "lines_to_each_charge": [
+        0,
+        12
+      ],
+      "lines_far_away": 12,
+      "lines_stopped_short": 0,
+      "crossings": 0,
+      "stream_drift": 2.576757562877674e-8
+    },
+    {
+      "name": "count",
+      "charges": "2@-1,0 -1@1,0",
+      "lines_per_unit": 8,
+      "lines": 16,
+      "lines_from_each_charge": [
+        16,
+        0
+      ],
+      "lines_to_each_charge": [
+        0,
+        8
+      ],
+      "lines_far_away": 8,
+      "lines_stopped_short": 0,
+      "crossings": 0,
+      "stream_drift": 1.1596724069917741e-7
+    },
+    {
+      "name": "square-same",
+      "charges": "1@-1,-1 1@1,-1 1@1,1 1@-1,1",
+      "lines_per_unit": 12,
+      "lines": 48,
+      "lines_from_each_charge": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "lines_to_each_charge": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "lines_far_away": 48,
+      "lines_stopped_short": 0,
+      "crossings": 0
+    },
+    {
+      "name": "square-alt",
+      "charges": "1@-1,-1 -1@1,-1 1@1,1 -1@-1,1",
+      "lines_per_unit": 12,
+      "lines": 24,
+      "lines_from_each_charge": [
+        12,
+        0,
+        12,
+        0
+      ],
+      "lines_to_each_charge": [
+        0,
+        12,
+        0,
+        12
+      ],
+      "lines_far_away": 0,
+      "lines_stopped_short": 0,
+      "crossings": 0
+    },
+    {
+      "name": "flags",
+      "charges": "2@-1,0 -1@1,0",
+      "lines_per_unit": 12,
+      "lines": 24,
+      "lines_from_each_charge": [
+        24,
+        0
+      ],
+      "lines_to_each_charge": [
+        0,
+        12
+      ],
+      "lines_far_away": 12,
+      "lines_stopped_short": 0,
+      "crossings": 0,
+      "stream_drift": 2.576757562877674e-8
+    }
+  ],
+  "curves": [
+    {
+      "name": "S1",
+      "out": 16,
+      "in": 0,
+      "net": 16,
+      "enclosed_charge": 2,
+      "lines_per_unit_times_enclosed": 16
+    },
+    {
+      "name": "S2",
+      "out": 0,
+      "in": 8,
+      "net": -8,
+      "enclosed_charge": -1,
+      "lines_per_unit_times_enclosed": -8
+    },
+    {
+      "name": "S3",
+      "out": 10,
+      "in": 2,
+      "net": 8,
+      "enclosed_charge": 1,
+      "lines_per_unit_times_enclosed": 8
+    },
+    {
+      "name": "S4",
+      "out": 1,
+      "in": 1,
+      "net": 0,
+      "enclosed_charge": 0,
+      "lines_per_unit_times_enclosed": 0
+    }
+  ],
+  "flux": [
+    {
+      "name": "sphere R=1, +1 off centre at (0.3, 0.2)",
+      "enclosed_charge": 1,
+      "flux_over_4pi": 1.000000000000005,
+      "expected": 1,
+      "error": 5.10702591327572e-15
+    },
+    {
+      "name": "sphere R=1, +1 outside at (1.5, 0)",
+      "enclosed_charge": 0,
+      "flux_over_4pi": -4.0959569889726256e-16,
+      "expected": 0,
+      "error": -4.0959569889726256e-16
+    },
+    {
+      "name": "sphere R=3 round +2q and -q",
+      "enclosed_charge": 1,
+      "flux_over_4pi": 0.9999999999999958,
+      "expected": 1,
+      "error": -4.218847493575595e-15
+    },
+    {
+      "name": "sphere R=1.5 round +2q only",
+      "enclosed_charge": 2,
+      "flux_over_4pi": 1.9999999999999991,
+      "expected": 2,
+      "error": -8.881784197001252e-16
+    },
+    {
+      "name": "sphere R=3 round the dipole",
+      "enclosed_charge": 0,
+      "flux_over_4pi": 6.461821786956455e-17,
+      "expected": 0,
+      "error": 6.461821786956455e-17
+    },
+    {
+      "name": "cube, +1 at the centre, one face",
+      "enclosed_charge": 1,
+      "flux_over_4pi": 0.1666666666666664,
+      "expected": 0.16666666666666666,
+      "error": -2.498001805406602e-16
+    },
+    {
+      "name": "cube, +1 at the centre, all faces",
+      "enclosed_charge": 1,
+      "flux_over_4pi": 0.9999999999999986,
+      "expected": 1,
+      "error": -1.4432899320127035e-15
+    },
+    {
+      "name": "cube, +1 at a corner, a far face",
+      "enclosed_charge": 1,
+      "flux_over_4pi": 0.041666666666666706,
+      "expected": 0.041666666666666664,
+      "error": 4.163336342344337e-17
+    },
+    {
+      "name": "cube, +1 at a corner, a near face",
+      "enclosed_charge": 1,
+      "flux_over_4pi": 0,
+      "expected": 0,
+      "error": 0
+    },
+    {
+      "name": "cube, +1 outside, all faces",
+      "enclosed_charge": 0,
+      "flux_over_4pi": 1.766974823035287e-17,
+      "expected": 0,
+      "error": 1.766974823035287e-17
+    },
+    {
+      "name": "sphere R=2, the map of the flags",
+      "enclosed_charge": 1,
+      "flux_over_4pi": 0.9999999999999993,
+      "expected": 1,
+      "error": -6.661338147750939e-16
+    }
+  ],
+  "largest_flux_error": 5.10702591327572e-15,
+  "opening_zero_x": 5.8284271247461925,
+  "opening_zero_x_exact": 5.82842712474619,
+  "like_midpoint_field": 0,
+  "v0_circle_centre": 1.6666666666666667,
+  "v0_circle_radius": 1.3333333333333333,
+  "v0_circle_error": 1.2883449862499674e-10,
+  "largest_equipotential_dv": 4.508933318479165e-7,
+  "dipole_axis_ratio_5d": 1.0203040506070806,
+  "dipole_bisector_ratio_5d": 0.9851853368415735,
+  "dipole_slope_100d": -3.0001000025423585,
+  "charge_slope_near": -2.0001941371137377
+}

@@ -1,0 +1,13 @@
+# fieldlines -charges "2@-1,0 -1@1,0" -per-unit 12 -step 0.015 -r0 0.13 -box 12 -quad 64
+surface,enclosed_charge,flux_over_4pi,expected,error
+"sphere R=1, +1 off centre at (0.3, 0.2)",1,1.000000000000,1.000000000000,5.11e-15
+"sphere R=1, +1 outside at (1.5, 0)",0,-0.000000000000,0.000000000000,-4.10e-16
+"sphere R=3 round +2q and -q",1,1.000000000000,1.000000000000,-4.22e-15
+"sphere R=1.5 round +2q only",2,2.000000000000,2.000000000000,-8.88e-16
+"sphere R=3 round the dipole",0,0.000000000000,0.000000000000,6.46e-17
+"cube, +1 at the centre, one face",1,0.166666666667,0.166666666667,-2.50e-16
+"cube, +1 at the centre, all faces",1,1.000000000000,1.000000000000,-1.44e-15
+"cube, +1 at a corner, a far face",1,0.041666666667,0.041666666667,4.16e-17
+"cube, +1 at a corner, a near face",1,0.000000000000,0.000000000000,0.00e+00
+"cube, +1 outside, all faces",0,0.000000000000,0.000000000000,1.77e-17
+"sphere R=2, the map of the flags",1,1.000000000000,1.000000000000,-6.66e-16
