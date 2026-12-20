@@ -1,0 +1,5 @@
+# The labels of figs/E1/e1-13-energy-along.py in Vietnamese.
+'(a)~the field': '(a)~điện trường'
+'(b)~the two parts': '(b)~hai phần'
+'(c)~the total and its mean': '(c)~tổng và giá trị trung bình'
+'Three graphs, one above the other, against z over two wavelengths. The first shows the field E x as a cosine between minus E 0 and E 0. The second shows the electric and the magnetic energy per volume, two curves that lie on top of each other, each a cosine squared between 0 and one half. The third shows the total energy per volume, a cosine squared between 0 and 1, with a dashed line at one half for its mean. The energy is zero where the field is zero.': 'Ba đồ thị chồng lên nhau theo z, trên hai bước sóng. Đồ thị thứ nhất cho điện trường E x, một đường cosin giữa trừ E 0 và E 0. Đồ thị thứ hai cho năng lượng điện và năng lượng từ trên một đơn vị thể tích, hai đường trùng nhau, mỗi đường là một cosin bình phương giữa 0 và một nửa. Đồ thị thứ ba cho tổng năng lượng trên một đơn vị thể tích, một cosin bình phương giữa 0 và 1, với một đường nét đứt ở một nửa cho giá trị trung bình. Năng lượng bằng 0 ở nơi trường bằng 0.'

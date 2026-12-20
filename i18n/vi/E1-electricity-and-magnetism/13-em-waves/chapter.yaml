@@ -1,0 +1,11 @@
+source: content/E1-electricity-and-magnetism/13-em-waves/chapter.yaml
+source_hash: "0e8f28ed"
+translator: agent:e1ch13
+reviewed_by: ""
+title: Sóng điện từ
+budget: 28
+concepts: [electromagnetic-wave, wave-equation-em, speed-of-light, plane-wave, polarization-of-light, poynting-vector, intensity-of-wave]
+figures: [e1-13-opening, e1-13-predict, e1-13-step, e1-13-pulse, e1-13-chain, e1-13-fdtd, e1-13-sine, e1-13-plane-wave-3d, e1-13-polarization, e1-13-wire-grid, e1-13-polarizer, e1-13-malus, e1-13-phone-lab, e1-13-energy-along, e1-13-poynting-flux, e1-13-poynting-box, e1-13-poynting-wire, e1-13-sunlight, e1-13-exr-wave-direction, e1-13-exr-three-polarizers, e1-13-exr-coax]
+sims: []
+data: []
+sources: [griffiths2017, purcell2013, feynman1964, hertz1888, poynting1884, kopp2011, yee1966, land1951]

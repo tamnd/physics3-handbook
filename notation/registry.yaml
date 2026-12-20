@@ -35,6 +35,9 @@ symbols:
     meaning: the Coulomb constant, 1/(4 pi epsilon_0)
     concept: coulomb-constant
     volume: E1
+    local:
+      - scope: E1/13-em-waves
+        meaning: the wave number, 2 pi over the wavelength
   - latex: '\varepsilon_0'
     macro: '\varepsilon_0'
     meaning: the vacuum permittivity
@@ -125,6 +128,8 @@ symbols:
     local:
       - scope: E1/07-magnetic-field
         meaning: the angle between the velocity, or the wire, and the magnetic field
+      - scope: E1/13-em-waves
+        meaning: the angle between the field of the light and the axis of a polarizer
   - latex: 'r'
     meaning: a distance from a point
     volume: E1
@@ -162,6 +167,9 @@ symbols:
     meaning: the electric current
     concept: electric-current
     volume: E1
+    local:
+      - scope: E1/13-em-waves
+        meaning: the intensity of a wave, the mean power per area
   - latex: '\mathrm{d}\boldsymbol{\ell}'
     macro: '\mathrm{d}\boldsymbol{\ell}'
     meaning: a short piece of wire, in the direction of the current
@@ -212,3 +220,42 @@ symbols:
     local:
       - scope: E1/04-potential
         meaning: the over-relaxation factor
+  # E1 Electricity and Magnetism, chapter 13
+  - latex: 'c'
+    meaning: the speed of light in vacuum
+    concept: speed-of-light
+    volume: E1
+  - latex: '\nabla^2'
+    macro: '\nabla^2'
+    meaning: the Laplacian, applied to each component of a vector field
+    volume: E1
+  - latex: 'E_0'
+    macro: 'E_0'
+    meaning: the amplitude of the electric field of a sine wave
+    volume: E1
+  - latex: 'B_0'
+    macro: 'B_0'
+    meaning: the amplitude of the magnetic field of a sine wave
+    volume: E1
+  - latex: '\lambda'
+    meaning: the linear charge density
+    volume: E1
+    local:
+      - scope: E1/13-em-waves
+        meaning: the wavelength
+  - latex: '\mathbf{k}'
+    macro: '\mathbf{k}'
+    meaning: the wave vector
+    volume: E1
+  - latex: '\hat{\mathbf{k}}'
+    macro: '\hat{\mathbf{k}}'
+    meaning: the unit vector in the direction of travel of a wave
+    volume: E1
+  - latex: 'u'
+    meaning: the energy per volume of the electric and magnetic fields
+    volume: E1
+  - latex: '\mathbf{S}'
+    macro: '\mathbf{S}'
+    meaning: the Poynting vector
+    concept: poynting-vector
+    volume: E1

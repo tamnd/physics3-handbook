@@ -1207,6 +1207,35 @@ entries:
     vi: cuộn Helmholtz
     home: E1
     source: university textbooks
+  - en: electromagnetic wave
+    vi: sóng điện từ
+    home: E1
+    source: GDPT 2018
+  - en: wave equation
+    vi: phương trình sóng
+    home: E1
+    source: university textbooks
+  - en: speed of light
+    vi: tốc độ ánh sáng
+    home: E1
+    source: GDPT 2018
+  - en: plane wave
+    vi: sóng phẳng
+    home: E1
+    source: university textbooks
+  - en: polarization of a wave
+    vi: sự phân cực của sóng
+    home: E1
+    source: university textbooks
+  - en: Poynting vector
+    vi: vectơ Poynting
+    home: E1
+    source: university textbooks
+  - en: intensity
+    vi: cường độ sóng
+    home: E1
+    source: GDPT 2018
+    note: of a wave, the mean power per area (cường độ sóng)
   # T1
   - en: temperature
     vi: nhiệt độ

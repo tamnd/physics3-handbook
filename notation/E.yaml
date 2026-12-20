@@ -441,3 +441,9 @@ symbols:
     concept: ""
     volume: E1/13-em-waves
     local: true
+  - latex: 'k'
+    macro: ""
+    meaning: wave number, where the chapter writes it without the index w
+    concept: ""
+    volume: E1/13-em-waves
+    local: true

@@ -1,0 +1,5 @@
+# The labels of figs/E1/e1-13-wire-grid.py in Vietnamese.
+'stopped': 'bị chặn'
+'axis': 'trục'
+'passes': 'đi qua'
+'Two panels, each a square frame with nine vertical wires. In the first, a large arrow E points up along the wires, and small arrows I on some wires show currents along them; the words below say that the wave is stopped. In the second, a large arrow E points to the right, across the wires, and a dashed line across the wires marks the axis; the words below say that the wave passes.': 'Hai khung, mỗi khung là một khung vuông có chín dây thẳng đứng. Ở khung thứ nhất, một mũi tên lớn E hướng lên dọc theo các dây, và các mũi tên nhỏ I trên một số dây cho dòng điện chạy dọc theo chúng; dòng chữ bên dưới nói rằng sóng bị chặn. Ở khung thứ hai, một mũi tên lớn E hướng sang phải, cắt ngang các dây, và một đường nét đứt cắt ngang các dây đánh dấu trục; dòng chữ bên dưới nói rằng sóng đi qua.'

@@ -756,6 +756,51 @@
   dim: M L^-1 T^-2 I^-1
   unit: T/m
   home: E1/08-sources-of-field
+- symbol: c
+  name: speed of light in vacuum
+  dim: L T^-1
+  unit: m/s
+  home: E1/13-em-waves
+- symbol: \lambda
+  name: wavelength
+  dim: L
+  unit: m
+  home: E1/13-em-waves
+- symbol: k
+  name: wave number
+  dim: L^-1
+  unit: rad/m
+  home: E1/13-em-waves
+- symbol: \omega
+  name: angular frequency of a wave
+  dim: T^-1
+  unit: rad/s
+  home: E1/13-em-waves
+- symbol: E_0
+  name: amplitude of the electric field of a wave
+  dim: M L T^-3 I^-1
+  unit: V/m
+  home: E1/13-em-waves
+- symbol: B_0
+  name: amplitude of the magnetic field of a wave
+  dim: M T^-2 I^-1
+  unit: T
+  home: E1/13-em-waves
+- symbol: u
+  name: energy per volume of the electric and magnetic fields
+  dim: M L^-1 T^-2
+  unit: J/m^3
+  home: E1/13-em-waves
+- symbol: S
+  name: size of the Poynting vector
+  dim: M T^-3
+  unit: W/m^2
+  home: E1/13-em-waves
+- symbol: I
+  name: intensity of a wave
+  dim: M T^-3
+  unit: W/m^2
+  home: E1/13-em-waves
 - symbol: C
   name: capacitance
   dim: M^-1 L^-2 T^4 I^2

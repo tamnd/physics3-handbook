@@ -501,3 +501,49 @@
     en: [Helmholtz coils]
   home: E1/08-sources-of-field/05-bsv-helmholtz
   prerequisites: [biot-savart-law]
+- id: electromagnetic-wave
+  term:
+    en: electromagnetic wave
+    vi: sóng điện từ
+  forms:
+    en: [electromagnetic waves]
+  home: E1/13-em-waves/01-emw-wave-equation
+  prerequisites: [electric-field, magnetic-field, curl-of-field]
+- id: wave-equation-em
+  term:
+    en: wave equation
+    vi: phương trình sóng
+  home: E1/13-em-waves/01-emw-wave-equation
+  prerequisites: [curl-of-field]
+- id: speed-of-light
+  term:
+    en: speed of light
+    vi: tốc độ ánh sáng
+  home: E1/13-em-waves/01-emw-wave-equation
+  prerequisites: [vacuum-permittivity, vacuum-permeability, electromagnetic-wave]
+- id: plane-wave
+  term:
+    en: plane wave
+    vi: sóng phẳng
+  forms:
+    en: [plane waves]
+  home: E1/13-em-waves/02-emw-plane-waves
+  prerequisites: [electromagnetic-wave]
+- id: polarization-of-light
+  term:
+    en: polarization of a wave
+    vi: sự phân cực của sóng
+  home: E1/13-em-waves/02-emw-plane-waves
+  prerequisites: [plane-wave]
+- id: poynting-vector
+  term:
+    en: Poynting vector
+    vi: vectơ Poynting
+  home: E1/13-em-waves/03-emw-energy
+  prerequisites: [field-energy-density, electromagnetic-wave]
+- id: intensity-of-wave
+  term:
+    en: intensity
+    vi: cường độ sóng
+  home: E1/13-em-waves/03-emw-energy
+  prerequisites: [plane-wave, power]
