@@ -4,8 +4,26 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+## [0.1.5] - 2026-12-20
+
 ### Added
 
+- E1 chapter 3, Gauss's law, has its second part: conductors, the divergence, the ice pail lab, the misconceptions and the end files (#333).
+- E1 chapter 4, Potential and energy, has its second and third parts: continuous charges and energy (#342), then Laplace's equation, relaxation and the sharp point, the tray lab and the misconceptions (#352).
+- E1 chapter 5, Conductors, capacitors and dielectrics, has its first two parts: conductors, images, capacitance and combinations (#334), then energy, dielectrics and the lab (#362).
+- E1 chapter 7, The magnetic field, has its first part: the field, charges in B and the force on a current (#340).
+- E1 chapter 8, Sources of the magnetic field, has the Biot-Savart law, Ampère's law, the solenoid and the toroid (#356), then the Helmholtz coil, the MRI magnet, the home lab and the misconceptions (#357).
+- E1 chapter 9, Magnetism in matter, has its first part: magnetic dipoles, magnetization and H, dia- and paramagnetism (#360).
+- E1 chapter 13, Electromagnetic waves, has its first part: the wave equation, plane waves, polarization and the Poynting vector (#372).
+- M1 chapter 2, Motion in two and three dimensions, has its third part: relative motion, the salad spinner lab and the misconceptions (#337).
+- M1 chapter 7, Collisions, has its second part: collisions in two dimensions, real collisions, the labs and the misconceptions (#332).
+- M1 chapter 9, Angular momentum, has its second part: precession, L not parallel to omega, the length of the day, the IERS lab and the misconceptions (#323), and the figures of the rate and the nutation from `sims/M1/top` (#336).
+- M1 chapter 10, Statics, has its second part: the ladder, stability, the lab, the misconceptions and the end files (#320).
+- M1 chapter 12, Orbits, has its third part: two bodies, orbital energy, satellites, the labs and the misconceptions (#339).
+- M1 chapter 13, Accelerated frames, has its second part: the centrifugal and Coriolis forces on the Earth, the limits and the labs (#338).
+- The back matter of M1: the answers to the test Are you ready? (#355), the table of the constants (#359) and the index marks of chapters 1 to 13 (#370).
+- Lean boxes in M1 chapters 8, 9, 11 and 13 (#329, #330, #348, #350, #351).
+- The plan and the skeleton of M2: the volume plan, `volume.yaml` (draft), the front matter, the answers and the concepts, in English and Vietnamese (#369). M2 has no chapter yet, so it has no book.
 - `lean/book.json` from physics3-lean v0.0.6, with 49 ties of M1: the acceleration of a rolling body of chapter 8, the potential energy of gravity of chapter 11, the frame that accelerates without turning, the derivative and the acceleration in a rotating frame and the tidal acceleration of chapter 13, and the ties of v0.0.5. `EDITION` pins physics3-lean v0.0.6 (commit 477ec0a).
 - `lean/book.json` from physics3-lean v0.0.5, with 43 ties of M1: the torque law and the conservation of angular momentum of a system of particles of chapter 9, the shell theorem of chapter 11, and the ties of v0.0.4. The tie of `orbit_dimensions` to `der:orbit-units`, which is no label of the text, is gone. `EDITION` pins physics3-lean v0.0.5 (commit d7a2901).
 - `sims/E1/laplace`, an SOR solver of Laplace's equation on a grid with fixed electrodes: its tests check it against the exact coaxial cylinders (error of order h^2) and the capacitance of two thin strips in free space against a method-of-moments solve. The figures `e1-04-sharp-point` (the field is strongest at a sharp point) and `e1-05-capacitor-fringe` (the fringe field and the charge on the two faces of a plate) draw its output (en, vi).
@@ -16,10 +34,17 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ### Changed
 
+- E1 chapters 1 and 2 write their units as `\qty{}{}` and their constants as `\const{}` (#325, #326), with a temperature T for chapter 2 (#349). The front matter of E1 has the Vietnamese title Điện học và từ học (#322).
+- M1 chapter 10 writes its units as `\qty{}{}` and g as `\const{g}`, with F_f, F_w and ℓ for the ladder (#347).
+- The reviews of M1 chapter 3 (#345) and chapter 8 (#346): physics, clarity, cuts of repetition and figures.
 - `EDITION` pins physics3-agent v0.1.2 (#373): the moving figures of the site (`interactive/`), a planned moving figure is a K006 warning, `status: draft` in `volume.yaml`, `phb check --summary`, marked symbols and vectors in components in the units check, and `phb build --draft`. E1 has `status: draft`, so an open reference in E1 is R010, a warning, until the minor release of E1. M1 has no `status`: all its chapters are written, so an open reference in M1 is R002, a fault.
 
 ### Fixed
 
+- M1 chapter 1 takes the splits of Bolt from the IAAF report, as chapter 3 does (#353).
+- M1 chapter 9 settles the doubts #310 and #311 (#351), and M1 chapter 12 the doubts on the moons of Jupiter, the pendulum lab and the Jupiter gap (#354).
+- E1 chapter 2 settles the Thomson table (#282) and cites the model of the can-meter (#283) (#371). E1 chapter 4 settles the doubts on the electrode drop, corona onset, the breakdown field, the size of the electron and the Madelung constant (#366).
+- E1: the field at the Bohr radius, V_z on the axis and the moles of water (#375).
 - E1 chapter 8 writes the microtesla as `\mu T` in `\qty{}{}`, in English and Vietnamese. phb cannot read `\micro T`, so it left the macro as it was and the build of E1 stopped in Tectonic.
 
 ## [0.1.4] - 2026-12-20
