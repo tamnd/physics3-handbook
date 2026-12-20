@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E1-electricity-and-magnetism/02-electric-field/solutions.md
-source_hash: "3745b9f6"
+source_hash: "d440195e"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -57,7 +57,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:efl-can-meter
-1. $\sin\theta$ tỉ lệ với $E^2$, tức là với $Q^2$. Nó trở thành $4 \times 0{,}174 = 0{,}69$, và $\theta = 44^\circ$.
+1. $\sin\theta$ tỉ lệ với $E^2$, tức là với $Q^2$. Nó trở thành $4 \times 0{,}174 = 0{,}696$, và $\theta = 44^\circ$.
 2. $2n = -2$.
 3. Mô hình cho $\sin\theta$ tỉ lệ với $E^2$. Bản thân góc $\theta$ chỉ tỉ lệ với $E^2$ khi góc nhỏ, lúc $\sin\theta \approx \theta$. Tại $57^\circ$ hai đại lượng chênh nhau 19 %.
 :::
