@@ -1,0 +1,73 @@
+# E1, chapter 10, fig:far-rod-rails. The reader sets the speed v of the rod, the field B and the resistance R. The
+# rails are 0.20 m apart, and the rod has the mass 0.10 kg, as in ex:far-rails and ex:far-coast. The figure gives
+# the emf, the current, the force on the rod, the power and the time constant of a rod that coasts. The still
+# program is figs/E1/e1-10-rod-rails.py; the start values, those of ex:far-rails, draw the still picture.
+inputs:
+  - key: v
+    label:
+      en: "Speed of the rod, <var>v</var> (m/s)"
+      vi: "Tốc độ của thanh, <var>v</var> (m/s)"
+    min: -4
+    max: 4
+    step: 0.1
+    start: 2
+  - key: B
+    label:
+      en: "Field, <var>B</var> (T)"
+      vi: "Từ trường, <var>B</var> (T)"
+    min: 0.1
+    max: 1
+    step: 0.05
+    start: 0.5
+  - key: R
+    label:
+      en: "Resistance, <var>R</var> (Ω)"
+      vi: "Điện trở, <var>R</var> (Ω)"
+    min: 0.2
+    max: 2
+    step: 0.05
+    start: 0.5
+readout:
+  - key: emf
+    label: "ℰ"
+    unit: "V"
+    digits: 3
+  - key: I
+    label: "<var>I</var>"
+    unit: "A"
+    digits: 3
+  - key: F
+    label: "<var>F</var>"
+    unit: "N"
+    digits: 3
+  - key: P
+    label: "<var>P</var>"
+    unit: "W"
+    digits: 3
+  - key: tau
+    label:
+      en: "time constant, <var>τ</var>"
+      vi: "hằng số thời gian, <var>τ</var>"
+    unit: "s"
+    digits: 2
+say:
+  right:
+    en: "The rod moves to the right and the flux grows. The emf {emf} V drives {I} A up the rod, against the turn of a clock. The force {F} N on the rod points to the left, against the motion."
+    vi: "Thanh chuyển động sang phải và từ thông tăng. Suất điện động {emf} V làm dòng điện {I} A chạy lên trong thanh, ngược chiều kim đồng hồ. Lực {F} N tác dụng lên thanh hướng sang trái, ngược chiều chuyển động."
+  left:
+    en: "The rod moves to the left and the flux falls. The emf {emf} V drives {I} A down the rod, with the turn of a clock. The force {F} N on the rod points to the right, against the motion."
+    vi: "Thanh chuyển động sang trái và từ thông giảm. Suất điện động {emf} V làm dòng điện {I} A chạy xuống trong thanh, cùng chiều kim đồng hồ. Lực {F} N tác dụng lên thanh hướng sang phải, ngược chiều chuyển động."
+  rest:
+    en: "The rod is at rest, so the flux does not change. There is no emf, no current and no force."
+    vi: "Thanh đứng yên, nên từ thông không đổi. Không có suất điện động, không có dòng điện và không có lực."
+# The numbers of ex:far-rails: emf 0.20 V, current 0.40 A, force 0.040 N and power 0.080 W at 2.0 m/s; and of
+# ex:far-coast: tau = m R / (B^2 l^2) = 5.0 s. The force goes as v B^2 / R.
+checks:
+  - in: {v: 2, B: 0.5, R: 0.5}
+    out: {emf: 0.2, I: 0.4, F: 0.04, P: 0.08, tau: 5, say: right}
+  - in: {v: -2, B: 0.5, R: 0.5}
+    out: {emf: 0.2, F: 0.04, say: left}
+  - in: {v: 0, B: 0.5, R: 0.5}
+    out: {emf: 0, I: 0, F: 0, P: 0, say: rest}
+  - in: {v: 2, B: 1, R: 0.5}
+    out: {F: 0.16, tau: 1.25}

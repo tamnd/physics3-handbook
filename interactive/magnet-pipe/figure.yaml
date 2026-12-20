@@ -1,0 +1,55 @@
+# E1, chapter 10, fig:far-pipe-rings. The reader sets the conductivity of the wall of the pipe and the radius a of
+# the middle of the wall. The magnet is the one of ex:far-pipe-speed: M = 5.9 g, moment 0.80 A m^2, wall w = 1.0 mm.
+# The figure gives the terminal speed, the time constant and the time to fall through 1.0 m of pipe from rest, with
+# the drag of pipe_drag in figs/E1/_e1_10.py. The still program is figs/E1/e1-10-pipe-rings.py. At the start values,
+# the copper water pipe of the example, the rings and the graph of J are those of the still picture.
+inputs:
+  - key: sigma
+    label:
+      en: "Conductivity of the wall, <var>σ</var> (10<sup>7</sup> S/m)"
+      vi: "Độ dẫn điện của thành ống, <var>σ</var> (10<sup>7</sup> S/m)"
+    min: 0.5
+    max: 6
+    step: 0.05
+    start: 4.9
+  - key: a
+    label:
+      en: "Radius of the pipe, <var>a</var> (mm)"
+      vi: "Bán kính của ống, <var>a</var> (mm)"
+    min: 6
+    max: 12
+    step: 0.5
+    start: 8
+readout:
+  - key: vt
+    label:
+      en: "terminal speed, <var>v</var><sub>t</sub>"
+      vi: "tốc độ giới hạn, <var>v</var><sub>t</sub>"
+    unit: "m/s"
+    digits: 3
+  - key: tau
+    label:
+      en: "time constant, <var>τ</var>"
+      vi: "hằng số thời gian, <var>τ</var>"
+    unit: "ms"
+    digits: 1
+  - key: tf
+    label:
+      en: "time to fall 1.0 m"
+      vi: "thời gian rơi 1,0 m"
+    unit: "s"
+    digits: 2
+say:
+  fall:
+    en: "The eddy currents brake the magnet to the terminal speed {vt} m/s within a few time constants of {tau} ms. It takes {tf} s to fall through 1.0 m of pipe."
+    vi: "Các dòng điện Foucault hãm nam châm tới tốc độ giới hạn {vt} m/s sau vài hằng số thời gian {tau} ms. Nó rơi hết 1,0 m ống trong {tf} s."
+# The numbers of ex:far-pipe-speed and fig:far-pipe-start: v_t = 0.109 m/s (0.11 in the text), tau = 11.1 ms, and a
+# fall of 9.2 s through 1.0 m. The speed goes as a^4 / sigma: half the conductivity gives twice the speed, and
+# 1.5 times the radius gives 1.5^4 = 5.06 times the speed.
+checks:
+  - in: {sigma: 4.9, a: 8}
+    out: {vt: 0.10893630186908752, tau: 11.104617927531857, tf: 9.190781023702113, say: fall}
+  - in: {sigma: 2.45, a: 8}
+    out: {vt: 0.21787260373817505}
+  - in: {sigma: 4.9, a: 12}
+    out: {vt: 0.5514900282122555}

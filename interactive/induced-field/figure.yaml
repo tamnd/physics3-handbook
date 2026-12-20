@@ -1,0 +1,65 @@
+# E1, chapter 10, fig:far-solenoid-e. The solenoid of ex:far-solenoid: radius R = 5.0 cm, 1000 turns per metre. The
+# reader sets the rate of change of its current and the distance r from the axis. The figure gives the rate dB/dt,
+# the induced field E at r and the emf round the circle of radius r, with solenoid_e of figs/E1/_e1_10.py. The still
+# program is figs/E1/e1-10-solenoid-e.py; at the start values, the example, the arrows are those of the still picture.
+inputs:
+  - key: r
+    label:
+      en: "Distance from the axis, <var>r</var> (cm)"
+      vi: "Khoảng cách tới trục, <var>r</var> (cm)"
+    min: 0.5
+    max: 12
+    step: 0.1
+    start: 2
+  - key: dI
+    label:
+      en: "Rate of change of the current, d<var>I</var>/d<var>t</var> (A/s)"
+      vi: "Tốc độ biến thiên của dòng điện, d<var>I</var>/d<var>t</var> (A/s)"
+    min: -20
+    max: 20
+    step: 0.5
+    start: 10
+readout:
+  - key: dB
+    label: "d<var>B</var>/d<var>t</var>"
+    unit: "mT/s"
+    digits: 2
+  - key: E
+    label: "<var>E</var>"
+    unit: "mV/m"
+    digits: 3
+  - key: emf
+    label:
+      en: "emf round the circle, ℰ"
+      vi: "suất điện động quanh đường tròn, ℰ"
+    unit: "μV"
+    digits: 1
+say:
+  grow-in:
+    en: "The field B grows, so the induced field goes round clockwise. Inside the winding it grows in proportion to r: here it is {E} mV/m."
+    vi: "Từ trường B tăng, nên điện trường xoáy chạy vòng theo chiều kim đồng hồ. Bên trong dây quấn nó tăng tỉ lệ với r: ở đây nó bằng {E} mV/m."
+  grow-out:
+    en: "The field B grows, so the induced field goes round clockwise. Outside the winding there is no B, but E is {E} mV/m and falls as 1/r. The emf round the circle is {emf} μV for every r outside."
+    vi: "Từ trường B tăng, nên điện trường xoáy chạy vòng theo chiều kim đồng hồ. Bên ngoài dây quấn không có B, nhưng E bằng {E} mV/m và giảm theo 1/r. Suất điện động quanh đường tròn bằng {emf} μV với mọi r bên ngoài."
+  fall-in:
+    en: "The field B falls, so the induced field goes round against the turn of a clock. Inside the winding it grows in proportion to r: here it is {E} mV/m."
+    vi: "Từ trường B giảm, nên điện trường xoáy chạy vòng ngược chiều kim đồng hồ. Bên trong dây quấn nó tăng tỉ lệ với r: ở đây nó bằng {E} mV/m."
+  fall-out:
+    en: "The field B falls, so the induced field goes round against the turn of a clock. Outside the winding there is no B, but E is {E} mV/m and falls as 1/r. The emf round the circle is {emf} μV for every r outside."
+    vi: "Từ trường B giảm, nên điện trường xoáy chạy vòng ngược chiều kim đồng hồ. Bên ngoài dây quấn không có B, nhưng E bằng {E} mV/m và giảm theo 1/r. Suất điện động quanh đường tròn bằng {emf} μV với mọi r bên ngoài."
+  steady:
+    en: "The current is steady, so the field B does not change and there is no induced field."
+    vi: "Dòng điện không đổi, nên từ trường B không đổi và không có điện trường xoáy."
+# The numbers of ex:far-solenoid and fig:far-e-vs-r: dB/dt = 0.0126 T/s; E = 1.3e-4 V/m (0.13 mV/m) at 2.0 cm,
+# 0.31 mV/m at the winding and 1.6e-4 V/m at 10 cm; and the emf pi R^2 dB/dt = 9.9e-5 V of a ring round the solenoid.
+checks:
+  - in: {r: 2, dI: 10}
+    out: {dB: 12.5663706127, E: 0.125663706127, say: grow-in}
+  - in: {r: 5, dI: 10}
+    out: {E: 0.3141592653175, emf: 98.69604399786247}
+  - in: {r: 10, dI: 10}
+    out: {E: 0.15707963265875, emf: 98.69604399786247, say: grow-out}
+  - in: {r: 2, dI: -10}
+    out: {dB: -12.5663706127, E: 0.125663706127, say: fall-in}
+  - in: {r: 2, dI: 0}
+    out: {E: 0, say: steady}

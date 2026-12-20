@@ -1,0 +1,68 @@
+# E1, chapter 11, fig:lac-resonance. The reader sets the resistance R of the series circuit of ex:lac-driven
+# (L = 10 mH, C = 1.0 uF, V0 = 1.0 V, figs/E1/_e1_11_ac.py) and the frequency f of the source. The grey curves are
+# Q = 2 and Q = 50 of the still program figs/E1/e1-11-resonance.py, and the live curve is the circuit with the R of the
+# slider. The figure gives Q, the current, its lag, the bandwidth and the half-power points. At the start value
+# R = 10 ohm the curves are the still picture; the start frequency is the 2.00 kHz of ex:lac-driven.
+inputs:
+  - key: R
+    label:
+      en: "Resistance, <var>R</var> (Ω)"
+      vi: "Điện trở, <var>R</var> (Ω)"
+    min: 1
+    max: 60
+    step: 0.5
+    start: 10
+  - key: f
+    label:
+      en: "Frequency of the source, <var>f</var> (kHz)"
+      vi: "Tần số của nguồn, <var>f</var> (kHz)"
+    min: 0.4
+    max: 6.3
+    step: 0.01
+    start: 2
+readout:
+  - key: Q
+    label: "<var>Q</var>"
+    unit: ""
+    digits: 1
+  - key: I0
+    label: "<var>I</var><sub>0</sub>"
+    unit: "mA"
+    digits: 1
+  - key: phi
+    label: "<var>φ</var>"
+    unit: "°"
+    digits: 1
+  - key: df
+    label: "Δ<var>f</var>"
+    unit: "Hz"
+    digits: 0
+  - key: fm
+    label: "<var>f</var><sub>−</sub>"
+    unit: "Hz"
+    digits: 0
+  - key: fp
+    label: "<var>f</var><sub>+</sub>"
+    unit: "Hz"
+    digits: 0
+say:
+  inside:
+    en: "The source is inside the band from {fm} Hz to {fp} Hz. There the resistor takes more than half of its peak power, and the current is less than 45° off the source."
+    vi: "Nguồn ở trong dải từ {fm} Hz tới {fp} Hz. Ở đó điện trở nhận hơn một nửa công suất cực đại của nó, và dòng điện lệch pha với nguồn ít hơn 45°."
+  below:
+    en: "The source is below the band from {fm} Hz to {fp} Hz. The capacitor dominates, and the current leads the source by more than 45°."
+    vi: "Nguồn ở dưới dải từ {fm} Hz tới {fp} Hz. Tụ điện chiếm ưu thế, và dòng điện sớm pha hơn nguồn hơn 45°."
+  above:
+    en: "The source is above the band from {fm} Hz to {fp} Hz. The coil dominates, and the current lags the source by more than 45°."
+    vi: "Nguồn ở trên dải từ {fm} Hz tới {fp} Hz. Cuộn dây chiếm ưu thế, và dòng điện trễ pha so với nguồn hơn 45°."
+# The numbers of ex:lac-driven: Q = 10, the bandwidth R/L = 1000 rad/s or 159 Hz, the half-power points 1514 Hz and
+# 1673 Hz, and at 2.00 kHz I0 = 21.2 mA and phi = 77.8 degrees. With R doubled the bandwidth doubles.
+checks:
+  - in: {R: 10, f: 2}
+    out: {Q: 10, I0: 21.205004422846283, phi: 77.75748281334701, df: 159.15494309189535, fm: 1513.9601543154847, fp: 1673.11509740738, say: above}
+  - in: {R: 10, f: 1.59}
+    out: {I0: 99.98103146910474, say: inside}
+  - in: {R: 10, f: 1}
+    out: {phi: -84.07294186830961, say: below}
+  - in: {R: 20, f: 2}
+    out: {Q: 5, df: 318.3098861837907}

@@ -1,0 +1,42 @@
+# E1, chapter 9, fig:mmt-domains. The reader sets the field H, in relative units from 0 to 10, on a square crystal of
+# iron with four domains. The figure gives the net magnetization as a fraction of its value at saturation. It is a
+# sketch, as the still program figs/E1/e1-09-domains.py: the walls move first, then the moments turn. At the start
+# value, H = 4, the walls meet at 0.82 of the side, panel (b) of the still picture; H = 0 and H = 10 give (a) and (c).
+inputs:
+  - key: H
+    label:
+      en: "Field <b>H</b>, relative units"
+      vi: "Từ trường <b>H</b>, đơn vị tương đối"
+    min: 0
+    max: 10
+    step: 0.25
+    start: 4
+readout:
+  - key: M
+    label: "<var>M</var>/<var>M</var><sub>s</sub>"
+    unit: ""
+    digits: 2
+say:
+  none:
+    en: "With no field, the four domains are magnetized round a closed path. Their moments cancel, and the net magnetization is zero."
+    vi: "Khi không có từ trường, bốn đômen bị từ hoá theo một đường khép kín. Các mômen của chúng triệt tiêu nhau, và độ từ hoá tổng bằng không."
+  walls:
+    en: "The walls move. The domain along the field grows and the domain against it shrinks, so the net magnetization is {M} of its value at saturation."
+    vi: "Các vách dịch chuyển. Đômen cùng hướng với từ trường lớn lên và đômen ngược hướng co lại, nên độ từ hoá tổng bằng {M} lần giá trị bão hoà."
+  turn:
+    en: "The domain against the field is gone. The moments of the two side domains turn toward the field, and the net magnetization is {M} of its value at saturation."
+    vi: "Đômen ngược hướng với từ trường đã mất. Các mômen của hai đômen bên quay về phía từ trường, và độ từ hoá tổng bằng {M} lần giá trị bão hoà."
+  one:
+    en: "One domain along the field fills the crystal. The magnetization is at saturation."
+    vi: "Một đômen cùng hướng với từ trường chiếm cả tinh thể. Độ từ hoá đạt giá trị bão hoà."
+# The asserts of the still: the net magnetization is 0 in (a), and between 0 and 1, along H, in (b), where the walls
+# meet at 0.82 of the side: M/M_s = 0.82 - 0.5 = 0.32. One domain along H in (c) gives 1.
+checks:
+  - in: {H: 0}
+    out: {M: 0, say: none}
+  - in: {H: 4}
+    out: {M: 0.32, say: walls}
+  - in: {H: 6.25}
+    out: {M: 0.5, say: turn}
+  - in: {H: 10}
+    out: {M: 1, say: one}
