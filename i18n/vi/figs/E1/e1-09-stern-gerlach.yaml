@@ -1,0 +1,9 @@
+# The labels of figs/E1/e1-09-stern-gerlach.py in Vietnamese.
+'oven': 'lò'
+'slit': 'khe'
+'plate': 'tấm kính'
+'(a)~the set-up': '(a)~cách bố trí'
+'expected': 'chờ đợi'
+'observed': 'quan sát'
+'(b)~the plate': '(b)~tấm kính'
+'A sketch of the Stern-Gerlach experiment. Silver atoms leave an oven on the left and pass through a slit. The beam goes between two magnet poles: the upper pole is a sharp edge and the lower pole is flat with a groove. The beam splits into an upper and a lower beam that reach a plate on the right. Two small views of the plate compare the classical expectation, one filled band, with the result, two separate curved lines that meet only at their ends.': 'Một hình phác thí nghiệm Stern và Gerlach. Các nguyên tử bạc rời một lò nung ở bên trái và đi qua một khe. Chùm tia đi giữa hai cực nam châm: cực trên là một cạnh sắc và cực dưới phẳng có một rãnh. Chùm tia tách thành một chùm trên và một chùm dưới đến một tấm kính ở bên phải. Hai hình nhỏ của tấm kính so sánh điều mà vật lí cổ điển chờ đợi, một dải đặc, với kết quả, hai đường cong riêng biệt chỉ gặp nhau ở hai đầu.'

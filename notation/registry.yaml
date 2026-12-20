@@ -259,3 +259,43 @@ symbols:
     meaning: the Poynting vector
     concept: poynting-vector
     volume: E1
+  # E1 Electricity and Magnetism, chapter 9
+  - latex: '\mathbf{m}'
+    macro: '\mathbf{m}'
+    meaning: the magnetic moment of a loop, an atom or a body
+    volume: E1
+  - latex: '\mu_\mathrm{B}'
+    macro: '\mu_\mathrm{B}'
+    meaning: the Bohr magneton
+    volume: E1
+  - latex: '\mathbf{M}'
+    macro: '\mathbf{M}'
+    meaning: the magnetization, the magnetic moment per volume
+    concept: magnetization
+    volume: E1
+  - latex: 'K_\mathrm{b}'
+    macro: 'K_\mathrm{b}'
+    meaning: the bound current per length on the surface of a magnetized body
+    concept: bound-current
+    volume: E1
+  - latex: '\mathbf{H}'
+    macro: '\mathbf{H}'
+    meaning: the magnetic field strength
+    concept: magnetic-field-strength
+    volume: E1
+  - latex: '\chi_m'
+    macro: '\chi_m'
+    meaning: the magnetic susceptibility
+    concept: magnetic-susceptibility
+    volume: E1
+  - latex: '\mu_r'
+    macro: '\mu_r'
+    meaning: the relative permeability
+    concept: relative-permeability
+    volume: E1
+  - latex: 'C'
+    meaning: the capacitance
+    volume: E1
+    local:
+      - scope: E1/09-magnetism-in-matter
+        meaning: the Curie constant
