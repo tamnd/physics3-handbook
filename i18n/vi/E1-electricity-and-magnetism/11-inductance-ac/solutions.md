@@ -292,7 +292,7 @@ Cuộn dây tích trữ $\tfrac12 LI^2 = \tfrac12 \times \qty{0.20}{H} \times (\
 :::
 
 ::: answer exr:lac-real-transformer
-(a) $\qty{52.9}{W}$ vào cuộn sơ cấp và $\qty{50.6}{W}$ trong bóng đèn. (b) 95,7 phần trăm, và $\qty{2.3}{W}$ nhiệt. (c) Sự làm nóng dây đồng tăng theo bình phương dòng điện. Dòng điện xoáy và từ trễ gần như không đổi.
+(a) $\qty{52.9}{W}$ vào cuộn sơ cấp và $\qty{50.6}{W}$ trong bóng đèn. (b) 95,7 phần trăm, và $\qty{2.3}{W}$ nhiệt. (c) Sự làm nóng dây đồng tăng theo bình phương dòng điện. Dòng điện Foucault và từ trễ gần như không đổi.
 :::
 
 ::: solution exr:lac-real-transformer
@@ -300,7 +300,7 @@ Cuộn dây tích trữ $\tfrac12 LI^2 = \tfrac12 \times \qty{0.20}{H} \times (\
 
 (b) Hiệu suất là $P_2/P_1 = \qty{50.6}{W}/\qty{52.9}{W} = 0{,}957$, tức là 95,7 phần trăm. Phần còn lại, $\qty{52.9}{W} - \qty{50.6}{W} = \qty{2.3}{W}$, làm nóng các cuộn dây và lõi.
 
-(c) Hao phí trong dây đồng là $RI^2$ ở mỗi cuộn, nên nó tăng theo bình phương dòng điện của bóng đèn. Dòng điện xoáy và từ trễ sinh ra từ từ thông biến thiên trong lõi. Điện áp lưới quyết định từ thông này, vì $V_1 \approx N_1\,\mathrm{d}\Phi/\mathrm{d}t$, nên các hao phí này gần như không đổi khi bóng đèn bật hay tắt. Vì thế một bộ sạc cắm vào ổ điện mà không nối với gì vẫn hơi ấm lên.
+(c) Hao phí trong dây đồng là $RI^2$ ở mỗi cuộn, nên nó tăng theo bình phương dòng điện của bóng đèn. Dòng điện Foucault và từ trễ sinh ra từ từ thông biến thiên trong lõi. Điện áp lưới quyết định từ thông này, vì $V_1 \approx N_1\,\mathrm{d}\Phi/\mathrm{d}t$, nên các hao phí này gần như không đổi khi bóng đèn bật hay tắt. Vì thế một bộ sạc cắm vào ổ điện mà không nối với gì vẫn hơi ấm lên.
 :::
 
 ::: answer exr:lac-lab-mutual

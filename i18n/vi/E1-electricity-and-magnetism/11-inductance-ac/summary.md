@@ -21,7 +21,7 @@ reviewed_by: ""
 - Một mạch RLC nối tiếp có $Z = R + i(\omega L - 1/(\omega C))$, và dòng điện $V_0/|Z|$ trễ pha so với nguồn một góc $\varphi$, với $\tan\varphi = X/R$. Khi cộng hưởng, $\omega_0 = 1/\sqrt{LC}$, $Z = R$, và tụ điện có điện áp gấp $Q$ lần điện áp của nguồn.
 - Các điểm nửa công suất là $\sqrt{\omega_0^2 + \gamma^2} \pm \gamma$, và độ rộng dải là $\Delta\omega = R/L = \omega_0/Q$. Tại đó dòng điện lệch pha $45^\circ$ so với nguồn.
 - Giá trị hiệu dụng của một sóng sin bằng biên độ của nó chia cho $\sqrt{2}$. Công suất trung bình là $P = V_\mathrm{rms}I_\mathrm{rms}\cos\varphi$, và hệ số công suất của một mạch nối tiếp là $\cos\varphi = R/|Z|$. Một cuộn dây hay một tụ điện lí tưởng không nhận công suất trung bình nào.
-- Một máy biến áp thật mất công suất thành nhiệt trong dây đồng, và trong dòng điện xoáy và hiện tượng từ trễ của lõi. Từ thông tản làm tỉ số điện áp của nó nhỏ hơn tỉ số vòng dây.
+- Một máy biến áp thật mất công suất thành nhiệt trong dây đồng, và trong dòng điện Foucault và hiện tượng từ trễ của lõi. Từ thông tản làm tỉ số điện áp của nó nhỏ hơn tỉ số vòng dây.
 
 ## Kí hiệu
 
