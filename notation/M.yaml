@@ -366,3 +366,82 @@ symbols:
     concept: tidal-force
     volume: M1/13-accelerated-frames
     local: true
+  # M2 Oscillations and Waves, chapter 10
+  - latex: k
+    macro: ""
+    meaning: wave number, 2 pi over the wavelength
+    concept: ""
+    volume: M2/10-dispersion
+    local: false
+  - latex: \lambda
+    macro: ""
+    meaning: wavelength
+    concept: ""
+    volume: M2/10-dispersion
+    local: false
+  - latex: \omega(k)
+    macro: ""
+    meaning: dispersion relation, the angular frequency of a harmonic wave as a function of its wave number
+    concept: dispersion
+    volume: M2/10-dispersion
+    local: false
+  - latex: v_\mathrm{p}
+    macro: ""
+    meaning: phase velocity, omega/k
+    concept: phase-velocity
+    volume: M2/10-dispersion
+    local: false
+  - latex: v_\mathrm{g}
+    macro: ""
+    meaning: group velocity, d omega/dk
+    concept: group-velocity
+    volume: M2/10-dispersion
+    local: false
+  - latex: w
+    macro: ""
+    meaning: width of a wave packet
+    concept: wave-packet
+    volume: M2/10-dispersion
+    local: true
+  - latex: \beta
+    macro: ""
+    meaning: bending coefficient of a stiff string, in omega^2 = v^2 k^2 + beta k^4
+    concept: stiff-string
+    volume: M2/10-dispersion
+    local: true
+  - latex: Y
+    macro: ""
+    meaning: Young's modulus
+    concept: stiff-string
+    volume: M2/10-dispersion
+    local: true
+  - latex: B
+    macro: ""
+    meaning: inharmonicity of a stiff string, a pure number
+    concept: stiff-string
+    volume: M2/10-dispersion
+    local: true
+  - latex: \gamma_\mathrm{s}
+    macro: ""
+    meaning: surface tension
+    concept: capillary-wave
+    volume: M2/10-dispersion
+    local: true
+  - latex: h
+    macro: ""
+    meaning: depth of water
+    concept: ""
+    volume: M2/10-dispersion
+    local: true
+  - latex: D
+    macro: ""
+    meaning: distance from a storm to a buoy
+    concept: ""
+    volume: M2/10-dispersion
+    local: true
+  - latex: \theta_\mathrm{K}
+    macro: ""
+    meaning: half-angle of a Kelvin wake
+    concept: ""
+    volume: M2/10-dispersion
+    local: true

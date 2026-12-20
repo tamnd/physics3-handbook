@@ -1,0 +1,5 @@
+# The labels of figs/M2/m2-10-packet-widths.py in Vietnamese.
+'(a)~envelopes in $x$': '(a)~đường bao theo $x$'
+'(b)~amplitudes in $k$, lines as in (a)': '(b)~biên độ theo $k$, các đường như ở (a)'
+'$w = 0.5$': '$w = 0{,}5$'
+'Left: three bell-shaped envelopes of packets, narrow, medium and wide, with the half-widths w equal to 0.5, 1 and 2. Right: the amplitudes of the waves in each packet against the wave number. The narrow packet has the widest spread of wave numbers and the wide packet the narrowest. A dotted line marks the level 1 over e.': 'Bên trái: ba đường bao hình chuông của các bó sóng hẹp, vừa và rộng, có nửa độ rộng w bằng 0,5, 1 và 2. Bên phải: biên độ của các sóng trong mỗi bó theo số sóng. Bó hẹp nhất có dải số sóng rộng nhất, bó rộng nhất có dải hẹp nhất. Một đường chấm chấm đánh dấu mức 1 chia e.'

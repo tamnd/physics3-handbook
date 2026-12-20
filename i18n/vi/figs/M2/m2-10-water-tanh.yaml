@@ -1,0 +1,6 @@
+# The labels of figs/M2/m2-10-water-tanh.py in Vietnamese.
+'$0.5$': '$0{,}5$'
+'$1.0$': '$1{,}0$'
+'$\text{shallow}$': '$\text{nước nông}$'
+'$\text{deep}$': '$\text{nước sâu}$'
+'The factor tanh of k h against k h from 0 to 4. Near the origin the curve lies on the straight line through the origin with slope 1: that is shallow water. It then bends over and comes close to the flat line at 1: that is deep water. At k h equal to pi, where the depth is half a wavelength, the factor is already 0.996.': 'Hệ số tanh của k h theo k h từ 0 đến 4. Gần gốc toạ độ, đường cong nằm trên đường thẳng qua gốc có hệ số góc 1: đó là nước nông. Sau đó nó uốn cong và tiến sát đường nằm ngang ở mức 1: đó là nước sâu. Tại k h bằng pi, khi độ sâu bằng nửa bước sóng, hệ số này đã bằng 0,996.'

@@ -1,0 +1,12 @@
+# The labels of figs/M2/m2-10-water-speeds.py in Vietnamese.
+'$0.1$': '$0{,}1$'
+'$0.3$': '$0{,}3$'
+'$0.2$': '$0{,}2$'
+'$0.4$': '$0{,}4$'
+'$0.6$': '$0{,}6$'
+'$0.8$': '$0{,}8$'
+'$1.0$': '$1{,}0$'
+'$0.231\ \mathrm{m/s}$': '$0{,}231\ \mathrm{m/s}$'
+'$\text{capillary}$': '$\text{mao dẫn}$'
+'$\text{gravity}$': '$\text{trọng lực}$'
+'The phase velocity and the group velocity of waves on deep water against the wavelength, from 1 millimetre to 30 centimetres on a logarithmic scale. The phase velocity falls from about 0.68 metres per second at 1 millimetre to a least value of 0.231 metres per second at 1.71 centimetres, and then rises again. The group velocity crosses the phase velocity at that lowest point. To the left it is larger than the phase velocity, to the right it is about half of it.': 'Vận tốc pha và vận tốc nhóm của sóng trên nước sâu theo bước sóng, từ 1 milimét đến 30 xentimét trên thang logarit. Vận tốc pha giảm từ khoảng 0,68 mét trên giây ở 1 milimét xuống giá trị nhỏ nhất 0,231 mét trên giây ở 1,71 xentimét, rồi lại tăng. Vận tốc nhóm cắt vận tốc pha tại điểm thấp nhất đó. Bên trái điểm này vận tốc nhóm lớn hơn vận tốc pha, bên phải nó bằng khoảng một nửa vận tốc pha.'

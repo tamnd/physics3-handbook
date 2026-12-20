@@ -1427,19 +1427,19 @@
   term:
     en: dispersion
     vi: tán sắc
-  home: M2/10-dispersion
+  home: M2/10-dispersion/01-dsp-phase-group
   prerequisites: [harmonic-wave, dispersion-relation]
 - id: phase-velocity
   term:
     en: phase velocity
     vi: vận tốc pha
-  home: M2/10-dispersion
+  home: M2/10-dispersion/01-dsp-phase-group
   prerequisites: [dispersion-relation]
 - id: group-velocity
   term:
     en: group velocity
     vi: vận tốc nhóm
-  home: M2/10-dispersion
+  home: M2/10-dispersion/01-dsp-phase-group
   prerequisites: [phase-velocity]
 - id: wave-packet
   term:
@@ -1447,19 +1447,21 @@
     vi: bó sóng
   forms:
     en: [wave packets]
-  home: M2/10-dispersion
+  home: M2/10-dispersion/02-dsp-packets
   prerequisites: [group-velocity, fourier-transform]
 - id: stiff-string
   term:
     en: stiff string
-  home: M2/10-dispersion
+    vi: dây cứng
+  home: M2/10-dispersion/03-dsp-stiff-string
   prerequisites: [dispersion]
 - id: capillary-wave
   term:
     en: capillary wave
+    vi: sóng mao dẫn
   forms:
     en: [capillary waves]
-  home: M2/10-dispersion
+  home: M2/10-dispersion/04-dsp-water
   prerequisites: [dispersion]
 - id: membrane
   term:

@@ -1,0 +1,6 @@
+# The labels of figs/M2/m2-10-packet-sum.py in Vietnamese.
+'(a)~the amplitudes': '(a)~các biên độ'
+'(b)~the waves and their sum': '(b)~các sóng và tổng của chúng'
+'nine waves': 'chín sóng'
+'their sum': 'tổng'
+'Left: a bar chart of the amplitudes of nine waves against their wave numbers. The amplitudes follow a bell curve centred on k zero. Right: the nine waves drawn one above the other, each with its own amplitude. At the bottom, their sum: a short packet of waves in the middle, flat at both sides, inside a dashed bell-shaped envelope.': 'Bên trái: biểu đồ cột biên độ của chín sóng theo số sóng của chúng. Các biên độ theo một đường hình chuông có tâm tại k không. Bên phải: chín sóng vẽ chồng từ trên xuống, mỗi sóng với biên độ riêng. Ở dưới cùng là tổng của chúng: một bó sóng ngắn ở giữa, phẳng ở hai bên, nằm trong một đường bao hình chuông nét đứt.'

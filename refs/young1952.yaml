@@ -1,0 +1,12 @@
+key: young1952
+type: article
+authors: [Robert W. Young]
+title: Inharmonicity of plain wire piano strings
+journal: The Journal of the Acoustical Society of America
+volume: 24
+number: 3
+year: 1952
+pages: 267-273
+doi: 10.1121/1.1906888
+open: false
+note: Measurements of the partials of the plain steel strings of six pianos. The inharmonicity of the second mode of middle C is about 1.2 cents, and above middle C it doubles every eight semitones. Gives Q/rho = 25.5e10 (cm/s)^2 for piano wire. M2 Chapter 10 uses it for the measured B and for Young's modulus of the wire.

@@ -1,0 +1,11 @@
+# The labels of figs/M2/m2-10-stiff-partials.py in Vietnamese.
+'$1.1$': '$1{,}1$'
+'$1.2$': '$1{,}2$'
+'$1.3$': '$1{,}3$'
+'$1.0$': '$1{,}0$'
+'$7.2\times 10^{-4}$': '$7{,}2\times 10^{-4}$'
+'$2.2\times 10^{-3}$': '$2{,}2\times 10^{-3}$'
+'$B = 2.2\times 10^{-3}$': '$B = 2{,}2\times 10^{-3}$'
+'(a)~each partial over the ideal partial': '(a)~mỗi họa âm chia cho họa âm lí tưởng'
+'(b)~partials on a frequency axis': '(b)~các họa âm trên trục tần số'
+'Left: the frequency of each partial divided by n times the fundamental, against the partial number n from 1 to 16. For an ideal string all points lie on the flat line at 1. For stiff strings the curves rise: slowly for B equal to 0.0002, faster for 0.00072 and fastest for 0.0022, where the 16th partial is about 25 percent sharp. Right: the first twelve partials as lines on a frequency axis. The lines of the ideal string are evenly spaced at whole multiples of the fundamental. The lines of the stiff string with B equal to 0.0022 move more and more to the right.': 'Bên trái: tần số của mỗi họa âm chia cho n lần tần số cơ bản, theo số thứ tự n của họa âm từ 1 đến 16. Với dây lí tưởng mọi điểm nằm trên đường nằm ngang ở mức 1. Với dây cứng các đường cong đi lên: chậm khi B bằng 0,0002, nhanh hơn khi B bằng 0,00072 và nhanh nhất khi B bằng 0,0022, khi đó họa âm thứ 16 cao hơn khoảng 25 phần trăm. Bên phải: mười hai họa âm đầu tiên vẽ thành các vạch trên trục tần số. Các vạch của dây lí tưởng cách đều nhau, tại các bội nguyên của tần số cơ bản. Các vạch của dây cứng với B bằng 0,0022 càng lúc càng lệch sang phải.'

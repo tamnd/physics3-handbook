@@ -1,0 +1,7 @@
+# The labels of figs/M2/m2-10-piano-stretch.py in Vietnamese.
+'$\text{cents}$': '$\text{cent}$'
+'$\text{C4, partial } 2m$': '$\text{C4, họa âm } 2m$'
+'$\text{C5, partial } m$': '$\text{C5, họa âm } m$'
+'(a)~C5 tuned to exactly twice C4': '(a)~C5 lên dây đúng gấp đôi C4'
+'(b)~C5 raised by 0.9 cent': '(b)~C5 nâng lên 0,9 cent'
+'Two small plots of the partials of the notes C4 and C5, in cents above the exact multiples of the fundamental of C4. The partials 2, 4, 6 and 8 of C4 are 0.9, 4.5, 10.4 and 18.7 cents sharp. Left: C5 tuned to exactly twice the frequency of C4; its first partial is 0.9 cents below the second partial of C4. Right: C5 raised by 0.9 cents; its first partial now meets the second partial of C4.': 'Hai đồ thị nhỏ của các họa âm của nốt C4 và C5, tính bằng cent trên các bội đúng của tần số cơ bản của C4. Các họa âm 2, 4, 6 và 8 của C4 cao hơn 0,9; 4,5; 10,4 và 18,7 cent. Bên trái: C5 được lên dây đúng gấp đôi tần số của C4; họa âm thứ nhất của nó thấp hơn họa âm thứ hai của C4 là 0,9 cent. Bên phải: C5 được nâng lên 0,9 cent; họa âm thứ nhất của nó nay trùng với họa âm thứ hai của C4.'

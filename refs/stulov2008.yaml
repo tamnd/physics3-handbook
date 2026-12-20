@@ -1,0 +1,12 @@
+key: stulov2008
+type: article
+authors: [Anatoli Stulov]
+title: Physical modelling of the piano string scale
+journal: Applied Acoustics
+volume: 69
+number: 11
+year: 2008
+pages: 977-984
+doi: 10.1016/j.apacoust.2007.07.008
+open: false
+note: Table 1 lists the length, diameter, tension and frequency of the strings of a grand piano, with the density 7860 kg/m^3 of the steel. M2 Chapter 10 uses the strings D3, A4 and A5 to compute B.

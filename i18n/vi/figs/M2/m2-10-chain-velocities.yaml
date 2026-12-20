@@ -1,0 +1,5 @@
+# The labels of figs/M2/m2-10-chain-velocities.py in Vietnamese.
+'(a)~the dispersion relation': '(a)~hệ thức tán sắc'
+'(b)~phase and group velocity': '(b)~vận tốc pha và vận tốc nhóm'
+'$0.5$': '$0{,}5$'
+'Left: the angular frequency of the chain of beads against the wave number, from minus pi over a to pi over a. The curve is an arch of a sine, the same on both sides, and it follows two dotted straight lines near k equal to zero. Right: the phase velocity and the group velocity against the wave number, as fractions of the speed of long waves. Both start at 1. The phase velocity falls to 0.64 at pi over a; the group velocity falls to zero there.': 'Bên trái: tần số góc của chuỗi hạt theo số sóng, từ trừ pi chia a đến pi chia a. Đường cong là một vòm hình sin, đối xứng hai bên, và gần k bằng không nó bám theo hai đường thẳng chấm chấm. Bên phải: vận tốc pha và vận tốc nhóm theo số sóng, tính theo tốc độ của sóng dài. Cả hai bắt đầu từ 1. Vận tốc pha giảm còn 0,64 tại pi chia a; vận tốc nhóm giảm về không tại đó.'

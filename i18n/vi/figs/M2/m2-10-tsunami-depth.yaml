@@ -1,0 +1,6 @@
+# The labels of figs/M2/m2-10-tsunami-depth.py in Vietnamese.
+'$9.9\ \mathrm{m/s}$': '$9{,}9\ \mathrm{m/s}$'
+'$31.3\ \mathrm{m/s}$': '$31{,}3\ \mathrm{m/s}$'
+'(a)~the open ocean': '(a)~ngoài đại dương'
+'(b)~near the coast': '(b)~gần bờ'
+'The speed of a tsunami against the depth of the water. Left: over the deep ocean, from 0 to 6000 metres. The speed rises as the square root of the depth, to 198 metres per second, or 713 kilometres per hour, at 4000 metres. Right: near the coast, from 0 to 100 metres. The speed is 31.3 metres per second at 100 metres and 9.9 metres per second at 10 metres.': 'Tốc độ của sóng thần theo độ sâu của nước. Bên trái: trên đại dương sâu, từ 0 đến 6000 mét. Tốc độ tăng theo căn bậc hai của độ sâu, đến 198 mét trên giây, tức 713 kilômét trên giờ, ở độ sâu 4000 mét. Bên phải: gần bờ, từ 0 đến 100 mét. Tốc độ bằng 31,3 mét trên giây ở độ sâu 100 mét và 9,9 mét trên giây ở độ sâu 10 mét.'

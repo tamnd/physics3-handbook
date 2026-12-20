@@ -1,0 +1,3 @@
+# The labels of figs/M2/m2-10-spreading.py in Vietnamese.
+'$w_0 = 0.5\ \mathrm{km}$': '$w_0 = 0{,}5\ \mathrm{km}$'
+'A graph of the width of a group of swell, in kilometres, against the time in hours, for three groups that start 0.5, 1 and 2 kilometres wide. Each width first grows slowly and then grows in proportion to the time. The narrowest group grows fastest: after 10 hours it is 14 kilometres wide, while the widest group is 4 kilometres wide.': 'Đồ thị độ rộng của một nhóm sóng lừng, tính bằng kilômét, theo thời gian tính bằng giờ, cho ba nhóm có độ rộng ban đầu 0,5, 1 và 2 kilômét. Mỗi độ rộng lúc đầu tăng chậm, sau đó tăng tỉ lệ với thời gian. Nhóm hẹp nhất rộng ra nhanh nhất: sau 10 giờ nó rộng 14 kilômét, còn nhóm rộng nhất chỉ rộng 4 kilômét.'
