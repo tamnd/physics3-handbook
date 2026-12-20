@@ -1,7 +1,7 @@
 ---
 title: Năng lượng từ trường
 source: content/E1-electricity-and-magnetism/11-inductance-ac/03-lac-energy.md
-source_hash: "780b6668"
+source_hash: "d4d8035c"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,10 @@ $$ \mathcal{E}I = I^2R + LI\frac{\mathrm{d}I}{\mathrm{d}t} . $$
 Vế trái là công suất của pin. Số hạng đầu ở vế phải là công suất làm nóng điện trở (Chương 6). Số hạng thứ hai là công suất đi vào cuộn dây. Trong khi dòng điện tăng từ 0 tới $I$, cuộn dây nhận năng lượng
 $$ U = \int_0^I LI'\,\mathrm{d}I' = \frac12 LI^2 . $$ {#eq:lac-inductor-energy}
 Năng lượng chỉ phụ thuộc vào dòng điện ở cuối, không phụ thuộc vào dòng điện đã tăng nhanh hay chậm.
+:::
+
+::: lean der:lac-inductor-energy
+Lean kiểm tra tích phân của @eq:lac-inductor-energy, $\int_0^I LI'\,\mathrm{d}I' = \tfrac12 LI^2$, với mọi $L$ và $I$ thực, bằng tích phân của Mathlib. Bước từ công suất $LI\,\mathrm{d}I/\mathrm{d}t$ tới tích phân này không có trong Lean.
 :::
 
 @fig:lac-lr-energy vẽ sự cân bằng công suất trong một mạch RL. Lúc đầu, toàn bộ công của pin đi vào cuộn dây. Lúc cuối, toàn bộ công đó làm nóng điện trở. Diện tích giữa hai đường cong là $\tfrac12 LI_\mathrm{f}^2$. Khi dòng điện giảm, $\mathrm{d}I/\mathrm{d}t$ âm và cuộn dây trả năng lượng lại cho mạch. Trong @eq:lac-lr-fall, điện trở nhận toàn bộ năng lượng đó dưới dạng nhiệt.

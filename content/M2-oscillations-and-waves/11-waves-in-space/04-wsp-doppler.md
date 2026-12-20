@@ -41,6 +41,10 @@ The time between two crests at the observer is $t_{n+1} - t_n = T(v - v_\mathrm{
 $$ f' = f\,\frac{v + v_\mathrm{obs}}{v - v_\mathrm{src}}. $$ {#eq:wsp-doppler}
 :::
 
+::: lean der:wsp-doppler
+Lean checks this derivation for $T > 0$, $\lvert v_\mathrm{src}\rvert < v$ and $v_\mathrm{obs} > -v$. For each crest $n$, it shows that the crest meets the observer at the time $t$ exactly when $t = t_n$. It shows that $t_{n+1} - t_n = T(v - v_\mathrm{src})/(v + v_\mathrm{obs})$ for each $n$, that this time is positive, and that its inverse is @eq:wsp-doppler with $f = 1/T$.
+:::
+
 For $v_\mathrm{obs} = 0$ this is the moving source, and for $v_\mathrm{src} = 0$ the moving observer. Motion toward each other raises the frequency, and motion apart lowers it. The distance $D$ drops out: the shift depends on the speeds, not on how far away the source is. @fig:wsp-doppler-ratio compares the two cases. For speeds much smaller than $v$ they agree: both give $f' \approx f(1 + u/v)$ for a speed $u$ toward the other. At larger speeds they differ. A source that comes at $v/2$ doubles the frequency, but an observer who comes at $v/2$ raises it only by half. As a source that comes nears the speed $v$, the frequency grows without limit. An observer who goes away at $v$ hears nothing, because no crest catches up.
 
 ::: figure fig:wsp-doppler-ratio {fig=m2-11-doppler-ratio width=0.9}

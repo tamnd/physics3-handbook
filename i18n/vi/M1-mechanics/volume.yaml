@@ -1,5 +1,5 @@
 source: content/M1-mechanics/volume.yaml
-source_hash: "2a52395e"
+source_hash: "8df35d6c"
 translator: agent
 reviewed_by: ""
 code: M1
@@ -13,6 +13,7 @@ budget: 734
 prerequisites: [S15]
 math3: [N1]
 units: SI
+lean_lib: M1
 chapters:
   - 01-describing-motion
   - 02-motion-in-space

@@ -1,7 +1,7 @@
 ---
 title: Năng lượng và hệ số phẩm chất
 source: content/M2-oscillations-and-waves/02-damping/04-dmp-energy-q.md
-source_hash: "17a238ef"
+source_hash: "cab9b008"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,10 @@ Theo @eq:dmp-equation, $m\ddot{x} + kx = -b\dot{x}$, nên
 $$ \frac{\mathrm{d}E}{\mathrm{d}t} = -b\dot{x}^2 \le 0 . $$ {#eq:dmp-energy-rate}
 Năng lượng không bao giờ tăng, và nó giảm với tốc độ bằng tốc độ sinh công của lực cản, $Fv = -bv^2$. Khi tắt dần yếu, lấy trung bình qua một chu kì. Động năng trung bình bằng một nửa $E$, như trong Chương 1, nên trung bình của $\tfrac12 m\dot{x}^2$ là $E/2$ và trung bình của $b\dot{x}^2$ là $(b/m)E = \gamma E$. Khi đó $\mathrm{d}E/\mathrm{d}t \approx -\gamma E$, và
 $$ E \approx E_0\,e^{-\gamma t} . $$ {#eq:dmp-energy-decay}
+:::
+
+::: lean der:dmp-energy-loss
+Lean kiểm tra phần chính xác của phép suy ra này cho mọi chuyển động trên một đường thẳng tuân theo định luật 2 với lực $-kx - b\dot{x}$. Nó chỉ ra rằng $E$ có đạo hàm $-b\dot{x}^2$ tại mọi thời điểm, và với $b \ge 0$ năng lượng không bao giờ tăng: $E(t_2) \le E(t_1)$ khi $t_1 \le t_2$. Trung bình trong một chu kì và @eq:dmp-energy-decay là các phép gần đúng cho tắt dần yếu, và Lean không kiểm tra chúng.
 :::
 
 Năng lượng giảm với tốc độ $\gamma$, gấp đôi tốc độ $\gamma/2$ của biên độ, vì $E$ tỉ lệ với bình phương biên độ. Thời gian

@@ -112,6 +112,11 @@ Let the boat be at the point $O$ at the time $0$ and at $B$ at the time $t$, so 
 $$ \sin\theta_\mathrm{K} = \frac{Ut/4}{3Ut/4} = \frac{1}{3}, \qquad \theta_\mathrm{K} = \arcsin\frac{1}{3} = 19.47^\circ. $$ {#eq:dsp-kelvin-angle}
 :::
 
+::: lean der:dsp-kelvin-angle
+<!-- phb:allow U002 O, B, P and E are points, and OB is a segment -->
+Lean checks the result of Steps 2 and 3 in coordinates. It puts $B$ at the origin and $O$ at $(-D, 0)$, with $D = Ut > 0$, and the energy of the wave $\theta$ at the point $E = O + \tfrac12 D\cos\theta\,(\cos\theta, \sin\theta)$ of Step 2. For every $\theta$ it shows $3\lvert E_y\rvert \le \lvert BE\rvert$, so the line from $B$ to $E$ makes an angle of at most $\arcsin(1/3)$ with the track. It also shows that one $\theta$ gives equality. Step 1 and $v_\mathrm{g} = v_\mathrm{p}/2$ are assumptions in Lean: they give the point $E$.
+:::
+
 ::: figure fig:dsp-kelvin-construction {fig=m2-10-kelvin-construction width=0.8}
 The construction of the Kelvin angle. The boat moved from $O$ to $B$. A wave made at $O$ at the angle $\theta$ has its crest at $P$, on the dashed circle with the diameter $OB$, and the crest line passes through $B$. Its energy is only at $E$, half way to $P$. For all $\theta$ the points $E$ lie on the small circle, and the two lines from $B$ that touch it are the edges of the wake.
 :::

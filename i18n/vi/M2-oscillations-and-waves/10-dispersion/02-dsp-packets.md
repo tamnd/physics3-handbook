@@ -1,7 +1,7 @@
 ---
 title: Bó sóng và sự loe rộng
 source: content/M2-oscillations-and-waves/10-dispersion/02-dsp-packets.md
-source_hash: "f6aefb4f"
+source_hash: "59aa228b"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
@@ -114,6 +114,10 @@ $$ v_\mathrm{p} = \frac{vk}{k} = v, \qquad v_\mathrm{g} = \frac{\mathrm{d}(vk)}{
 nên vận tốc nhóm và vận tốc pha bằng nhau. Thay $\omega(k) = vk$ vào @eq:dsp-packet. Khi đó $kx - \omega(k)t = k(x - vt)$, và
 $$ y(x, t) = \mathrm{Re}\int_{-\infty}^{\infty} A(k)\,e^{ik(x - vt)}\,\mathrm{d}k = y(x - vt, 0). $$
 Một sóng có hình dạng bất kì chuyển động với tốc độ $v$ và giữ nguyên chính xác hình dạng của nó.
+:::
+
+::: lean der:dsp-no-dispersion
+Lean kiểm tra ba bước cho $\omega(k) = vk$ với mọi $v$ thực: $vk/k = v$ với $k \ne 0$, đạo hàm của $vk$ là $v$, và $y(x, t) = y(x - vt, 0)$ tại mọi $x$ và $t$. Nó lấy $y$ như trong @eq:dsp-packet, phần thực của tích phân theo $k$ của $A(k)\,e^{i(kx - \omega(k)t)}$, với mọi hàm phức $A$. Lean không cần điều kiện nào cho $A$, vì hai hàm dưới dấu tích phân bằng nhau tại mọi $k$.
 :::
 
 @fig:dsp-packet-move (a) vẽ trường hợp này. Một xung trên sợi dây tới đầu kia với đúng hình dạng nó có lúc đầu, và đó là lí do một môi trường không có tán sắc có thể mang tín hiệu đi xa. Điều ngược lại cũng đúng: khi đồ thị của $\omega(k)$ uốn cong gần $k_0$, $\omega'' \ne 0$ và mọi bó sóng đều loe rộng trong một thời gian cỡ $t_\mathrm{s}$. Một đồ thị thẳng không đi qua gốc tọa độ là một trường hợp đặc biệt. Khi đó $\omega'' = 0$ và đường bao giữ nguyên hình dạng, nhưng $v_\mathrm{p} \ne v_\mathrm{g}$, nên các đỉnh sóng vẫn trượt qua đường bao.

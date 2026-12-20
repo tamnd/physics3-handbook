@@ -1,7 +1,7 @@
 ---
 title: Biên độ, tần số và pha
 source: content/M2-oscillations-and-waves/01-harmonic-oscillator/02-sho-solution.md
-source_hash: "3bc6c84b"
+source_hash: "be60cd90"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
@@ -57,6 +57,10 @@ M1 đã chỉ ra rằng @eq:sho-solution là một nghiệm. M1 không chỉ ra 
 Giả sử $x_1(t)$ và $x_2(t)$ đều là nghiệm của $m\ddot{x} = -kx$, với $x_1(0) = x_2(0)$ và $\dot{x}_1(0) = \dot{x}_2(0)$. Hiệu của chúng $d = x_1 - x_2$ là nghiệm của cùng phương trình, vì phương trình là tuyến tính: $m\ddot{d} = m\ddot{x}_1 - m\ddot{x}_2 = -kx_1 + kx_2 = -kd$. Tại $t = 0$, $d = 0$ và $\dot{d} = 0$. Bây giờ hãy lập năng lượng của hiệu,
 $$ E_d(t) = \tfrac12 m\dot{d}^2 + \tfrac12 k d^2 . $$
 Đạo hàm của nó là $\dot{E}_d = m\dot{d}\ddot{d} + kd\dot{d} = \dot{d}\,(m\ddot{d} + kd) = 0$ tại mọi thời điểm. Một hàm có đạo hàm bằng không tại mọi thời điểm là một hằng số, theo định lí giá trị trung bình. Vậy $E_d(t) = E_d(0) = 0$ với mọi $t$. Nhưng $E_d$ là tổng của hai số hạng không bao giờ âm, và tổng bằng không chỉ khi cả hai bằng không. Vậy $d(t) = 0$ với mọi $t$, và $x_1 = x_2$.
+:::
+
+::: lean der:sho-uniqueness
+Lean kiểm tra phép suy ra này cho hai chuyển động trên một đường thẳng, với khối lượng $m > 0$ và độ cứng $k > 0$. Mỗi chuyển động có một vị trí, một vận tốc và một gia tốc, mỗi đại lượng là đạo hàm của đại lượng trước nó, và mỗi chuyển động tuân theo định luật 2 với lực $-kx$. Nếu hai chuyển động có cùng vị trí và cùng vận tốc tại $t = 0$, thì Lean chỉ ra $x_1(t) = x_2(t)$ tại mọi thời điểm. Cho bước từ đạo hàm bằng không tới một hàm hằng, Lean dùng một định lí của Mathlib suy ra từ định lí giá trị trung bình.
 :::
 
 Bây giờ mọi nghiệm của @eq:sho đều có dạng @eq:sho-solution. Lấy một nghiệm bất kì, và đọc $x_0$ và $v_0$ của nó tại $t = 0$. @eq:sho-initial cho một $A$ và một $\varphi$, và hàm côsin với các số này có cùng lúc bắt đầu. Theo @der:sho-uniqueness hai chuyển động là một. Cùng ý tưởng này là định lí duy nhất nghiệm cho các phương trình vi phân tuyến tính của Math 3.0 (math3:N4). Nó cũng là lí do cơ học có thể dự đoán được: vị trí và vận tốc lúc này xác định toàn bộ tương lai của dao động tử.

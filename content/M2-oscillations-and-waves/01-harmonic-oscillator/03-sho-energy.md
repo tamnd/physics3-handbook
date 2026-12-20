@@ -18,6 +18,10 @@ $$ \dot{E} = m\dot{x}\ddot{x} + kx\dot{x} = \dot{x}\,(m\ddot{x} + kx) = 0 . $$
 So $E$ is constant along every motion. The proof does not use the form of the solution. It is the same step as in @der:sho-uniqueness, used for $x$ in place of $d$.
 :::
 
+::: lean der:sho-energy-conservation
+Lean checks this derivation for any motion on a line that obeys the second law with the force $-kx$, for any real $m$ and $k$. It shows that $E(t) = E(0)$ at each time, and it does not use the form @eq:sho-solution of the motion. Lean also checks @der:sho-means. For $\omega_0 \ne 0$ and any $\varphi$, it shows that the mean of $\cos^2(\omega_0 t - \varphi)$ and the mean of $\sin^2(\omega_0 t - \varphi)$ over one period, from any $t_0$ to $t_0 + 2\pi/\omega_0$, are both $\tfrac12$. There Lean computes the integrals with the formulas of Mathlib for $\cos^2$ and $\sin^2$, and not with the shift of the curve.
+:::
+
 The proof also covers the hanging spring of @der:sho-hanging. There the potential energy is $\tfrac12 ky^2 + mgy$, the energy of the spring and the energy of gravity. Put $y = x - mg/k$ into it. The terms in $x$ to the first power cancel, and what is left is $\tfrac12 kx^2$ plus a constant. A constant in $U$ changes nothing, so the hanging body has the energy @eq:sho-energy with $x$ measured from its position of rest.
 
 @fig:sho-energy-bars shows the two stores at eight moments of one period. The total does not change, but the shares do. @fig:sho-energy-time plots them against time. Each one swings between $0$ and $E$, at twice the frequency of the motion: the spring is full twice in each period, once at each turning point.

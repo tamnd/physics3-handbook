@@ -21,6 +21,10 @@ $$ U = \frac{q^2}{2C} + \frac12 LI^2 = \frac{q_0^2}{2C}\left(\cos^2\omega_0t + \
 The energy stays the same.
 :::
 
+::: lean der:lac-lc
+Lean checks the solution for $L > 0$, $C > 0$ and any charge $q_0$. With $\omega_0 = 1/\sqrt{LC}$, it shows that $q = q_0\cos(\omega_0t)$ has the derivative $I = -q_0\omega_0\sin(\omega_0t)$, that $I$ has the derivative $-q_0\omega_0^2\cos(\omega_0t)$, and that $q$ solves @eq:lac-lc-ode. It also checks the start, $q(0) = q_0$ and $I(0) = 0$, and @eq:lac-lc-energy at each time.
+:::
+
 Check the unit of $\omega_0$: $\mathrm{H\,F} = (\mathrm{V\,s/A})(\mathrm{C/V}) = \mathrm{s}$, since $\mathrm{C/A} = \mathrm{s}$. So $1/\sqrt{LC}$ is in $\mathrm{s^{-1}}$, as an angular frequency must be.
 
 @fig:lac-lc-curves (a) shows the charge and the current. The current is largest when the capacitor is empty, and zero when the charge is largest: the current runs a quarter of a period ahead of the charge. @fig:lac-lc-curves (b) shows the two energies. They take turns, and each has the mean value $q_0^2/(4C)$ over a period, half of the total.

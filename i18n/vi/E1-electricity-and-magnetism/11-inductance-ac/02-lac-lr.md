@@ -1,7 +1,7 @@
 ---
 title: Mạch RL
 source: content/E1-electricity-and-magnetism/11-inductance-ac/02-lac-lr.md
-source_hash: "b133c795"
+source_hash: "12e333d0"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,6 +21,10 @@ Sau một thời gian dài, dòng điện thôi thay đổi, và $I_\mathrm{f} =
 $$ \tau = \frac{L}{R} . $$ {#eq:lac-tau}
 Dòng điện của một cuộn dây không thể nhảy vọt (@sec:lac-inductance), nên $I = 0$ tại $t = 0$, và $\Delta I = I_\mathrm{f}$ tại $t = 0$. Vậy
 $$ I(t) = \frac{\mathcal{E}}{R}\left(1 - e^{-t/\tau}\right) . $$ {#eq:lac-lr-rise}
+:::
+
+::: lean der:lac-lr-rise
+Lean kiểm tra phép suy ra này với $R \ne 0$ và $L \ne 0$. Nó chỉ ra rằng @eq:lac-lr-rise cho $I(0) = 0$ và là nghiệm của @eq:lac-lr-ode tại mọi thời điểm. Nó cũng chỉ ra rằng đây là nghiệm duy nhất: một dòng điện có đạo hàm tại mọi thời điểm, là nghiệm của @eq:lac-lr-ode và bằng không tại $t = 0$ thì là @eq:lac-lr-rise. Việc dòng điện của cuộn dây không thể nhảy là một giả thiết trong Lean: đó là điều kiện $I(0) = 0$.
 :::
 
 Kiểm tra đơn vị của $\tau$: $\mathrm{H}/\Omega = (\mathrm{V\,s/A})/(\mathrm{V/A}) = \mathrm{s}$. Kiểm tra hai đầu của đường cong. Tại $t = 0$, dòng điện bằng không, và toàn bộ điện áp của pin nằm trên cuộn dây: dòng điện bắt đầu tăng với tốc độ $\mathcal{E}/L$. Sau một thời gian dài, hàm mũ bằng không, $I = \mathcal{E}/R$, và cuộn dây như một đoạn dây dẫn thường. @fig:lac-lr-curves (a) vẽ đường cong này. Nó có hình dạng của điện tích của tụ điện trong mạch RC ở Chương 6, với $L/R$ thay cho $RC$.

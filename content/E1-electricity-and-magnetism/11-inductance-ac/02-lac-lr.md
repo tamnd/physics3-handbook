@@ -19,6 +19,10 @@ The current of a coil cannot jump (@sec:lac-inductance), so $I = 0$ at $t = 0$, 
 $$ I(t) = \frac{\mathcal{E}}{R}\left(1 - e^{-t/\tau}\right) . $$ {#eq:lac-lr-rise}
 :::
 
+::: lean der:lac-lr-rise
+Lean checks this derivation for $R \ne 0$ and $L \ne 0$. It shows that @eq:lac-lr-rise gives $I(0) = 0$ and solves @eq:lac-lr-ode at each time. It also shows that this is the only solution: a current that has a derivative at each time, solves @eq:lac-lr-ode and is zero at $t = 0$ is @eq:lac-lr-rise. That the current of a coil cannot jump is an assumption in Lean: it is the condition $I(0) = 0$.
+:::
+
 Check the unit of $\tau$: $\mathrm{H}/\Omega = (\mathrm{V\,s/A})/(\mathrm{V/A}) = \mathrm{s}$. Check the two ends of the curve. At $t = 0$ the current is zero, and all of the battery voltage is across the coil: the current starts to grow at the rate $\mathcal{E}/L$. After a long time the exponential is zero, $I = \mathcal{E}/R$, and the coil is a plain wire. @fig:lac-lr-curves (a) shows the curve. It has the shape of the charge of a capacitor in the RC circuit of Chapter 6, with $L/R$ in place of $RC$.
 
 ::: figure fig:lac-lr-curves {fig=e1-11-lr-curves width=1}

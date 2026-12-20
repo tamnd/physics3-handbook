@@ -46,6 +46,10 @@ The first equation is the equation of a string. With $X(0) = 0$ its solution is 
 $$ z_{mn} = A\sin\frac{m\pi x}{L_x}\,\sin\frac{n\pi y}{L_y}\,\cos\omega_{mn} t, \qquad \omega_{mn} = v\pi\sqrt{\left(\frac{m}{L_x}\right)^2 + \left(\frac{n}{L_y}\right)^2}. $$ {#eq:wsp-rect-modes}
 :::
 
+::: lean der:wsp-rect-modes
+Lean checks that each mode of @eq:wsp-rect-modes solves @eq:wsp-membrane, and that it is zero on the four edges $x = 0$, $x = L_x$, $y = 0$ and $y = L_y$. It assumes $\sigma \ne 0$, $v^2 = S/\sigma$, $L_x \ne 0$ and $L_y \ne 0$, and it holds for all natural numbers $m$ and $n$ and all real $A$. Lean does not check the separation of variables, so it does not show that there are no other modes.
+:::
+
 This step is called separation of variables. It turns one equation in two variables into two equations in one variable each, and each of them is the equation of a string that we already know. Math 3.0 treats the method in general (math3:N9). The frequencies of the modes are $f_{mn} = \omega_{mn}/(2\pi)$:
 $$ f_{mn} = \frac{v}{2}\sqrt{\left(\frac{m}{L_x}\right)^2 + \left(\frac{n}{L_y}\right)^2}. $$ {#eq:wsp-rect-frequencies}
 The lowest mode is (1, 1): the whole membrane moves up and down together. Its frequency grows when either side gets shorter, as the pitch of a string rises when it gets shorter.

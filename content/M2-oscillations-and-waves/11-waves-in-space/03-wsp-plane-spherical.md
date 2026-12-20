@@ -56,6 +56,10 @@ $$ \psi(r, t) = \frac{f(r - vt)}{r} $$ {#eq:wsp-spherical-wave}
 solves the wave equation in three dimensions at each point except the source, $r = 0$. It is a wave that moves out from the source at the speed $v$. The solution $g(r + vt)/r$ moves in toward the source, and a source in open air does not make it.
 :::
 
+::: lean der:wsp-spherical-wave
+Lean checks that $\psi$ of @eq:wsp-spherical-wave obeys @eq:wsp-wave-3d at each point with $r > 0$ and at each time. It takes the second derivatives in $t$, $x$, $y$ and $z$ one at a time. It assumes that $f$ has a derivative $f'$ at each point and that $f'$ has a derivative $f''$ at each point.
+:::
+
 The shape of the wave, the function $f$, moves out unchanged. Its height falls as $1/r$. @fig:wsp-spherical-pulse follows a short pulse, a clap, at three times: when its distance doubles, its height halves, but $r\psi$ keeps the same shape. Far from the source, the wavefront is a large sphere, and a small piece of it is almost flat. There the spherical wave looks like a plane wave with $\mathbf{k}$ along the line from the source. @fig:wsp-spherical-wavefronts shows this for a wave of one frequency, $f(s) = C\cos(ks)$, which gives
 
 $$ \psi = \frac{C}{r}\cos(\omega t - kr). $$

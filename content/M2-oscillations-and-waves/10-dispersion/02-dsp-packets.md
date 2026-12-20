@@ -112,6 +112,10 @@ $$ y(x, t) = \mathrm{Re}\int_{-\infty}^{\infty} A(k)\,e^{ik(x - vt)}\,\mathrm{d}
 A wave of any shape moves at the speed $v$ and keeps its shape exactly.
 :::
 
+::: lean der:dsp-no-dispersion
+Lean checks the three steps for $\omega(k) = vk$ with any real $v$: $vk/k = v$ for $k \ne 0$, the derivative of $vk$ is $v$, and $y(x, t) = y(x - vt, 0)$ at each $x$ and $t$. It takes $y$ as in @eq:dsp-packet, the real part of the integral over $k$ of $A(k)\,e^{i(kx - \omega(k)t)}$, for any complex function $A$. Lean needs no condition on $A$, because the two integrands are equal at each $k$.
+:::
+
 @fig:dsp-packet-move (a) shows this case. A pulse on a string arrives at the far end with the shape it had at the start, and this is why a medium without dispersion can carry a signal far. The reverse also holds: when the graph of $\omega(k)$ bends near $k_0$, $\omega'' \ne 0$ and every packet spreads in a time of the order of $t_\mathrm{s}$. A straight graph that does not go through the origin is a special case. Then $\omega'' = 0$ and the envelope keeps its shape, but $v_\mathrm{p} \ne v_\mathrm{g}$, so the crests still slide through the envelope.
 
 ::: check chk:dsp-packets

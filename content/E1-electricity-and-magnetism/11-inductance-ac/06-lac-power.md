@@ -8,7 +8,15 @@ A lamp and the motor of a fan both take energy from the mains, but the current o
 
 The power that a part of a circuit takes at each moment is $p = VI$, as for a steady current (Chapter 6). In a resistor, with $I = I_0\cos(\omega t)$ and $V = RI$,
 $$ p = RI_0^2\cos^2(\omega t) = \frac{RI_0^2}{2}\left(1 + \cos 2\omega t\right) . $$
-The power swings between zero and $RI_0^2$ at twice the frequency of the source, and it is never negative, @fig:lac-power-curves (a). The mean of $\cos 2\omega t$ over a period is zero, so the mean of $\cos^2$ is one half (math3:N1, Chapter 10), and the mean power is
+The power swings between zero and $RI_0^2$ at twice the frequency of the source, and it is never negative, @fig:lac-power-curves (a). The mean of $\cos 2\omega t$ over a period is zero, so the mean of $\cos^2$ is one half (math3:N1, Chapter 10).
+
+::: derivation der:lac-cos2-mean (The mean of the square of a cosine)
+Let $\omega > 0$, and take one period, from any time $t_0$ to $t_0 + T$ with $T = 2\pi/\omega$. The function $\sin(2\omega t)/(2\omega)$ has the derivative $\cos 2\omega t$. Over the period $2\omega t$ grows by $4\pi$, so the sine has the same value at the two ends, and
+$$ \frac{1}{T}\int_{t_0}^{t_0 + T} \cos 2\omega t\,\mathrm{d}t = 0 . $$
+With $\cos^2(\omega t) = \tfrac12(1 + \cos 2\omega t)$, the mean of $\cos^2(\omega t)$ over the period is $\tfrac12 + 0 = \tfrac12$.
+:::
+
+So the mean power of the resistor is
 $$ P = \frac12 RI_0^2 . $$
 A steady current $I$ gives the power $RI^2$. So an alternating current heats a resistor as a steady current of $I_0/\sqrt{2}$ does. This is the **RMS value** of the current, the square root of the mean of its square:
 $$ I_\mathrm{rms} = \sqrt{\overline{I^2}} = \frac{I_0}{\sqrt{2}} , \qquad V_\mathrm{rms} = \frac{V_0}{\sqrt{2}} . $$ {#eq:lac-rms}
@@ -37,6 +45,10 @@ Let the source have $V = V_0\cos(\omega t)$ and drive the current $I = I_0\cos(\
 $$ p = V_0I_0\cos(\omega t)\cos(\omega t - \varphi) = \frac{V_0I_0}{2}\left[\cos\varphi + \cos(2\omega t - \varphi)\right] . $$
 The second term has the mean zero. So the mean power is
 $$ P = \frac{V_0I_0}{2}\cos\varphi = V_\mathrm{rms}I_\mathrm{rms}\cos\varphi . $$ {#eq:lac-power}
+:::
+
+::: lean der:lac-power
+Lean checks the first step at each time, for any real $V_0$, $I_0$ and $\varphi$: $V_0\cos(\omega t)\,I_0\cos(\omega t - \varphi) = \tfrac12 V_0I_0[\cos\varphi + \cos(2\omega t - \varphi)]$. For $\omega \ne 0$ it also checks @eq:lac-power: the integral of $p$ over one period, from any $t_0$ to $t_0 + 2\pi/\omega$, divided by the period, is $\tfrac12 V_0I_0\cos\varphi$.
 :::
 
 The factor $\cos\varphi$ is the **power factor** of the circuit. It is 1 for a resistor and 0 for an ideal coil or capacitor. For the series RLC circuit, @eq:lac-z-size gives $\cos\varphi = R/|Z|$. With $V_\mathrm{rms} = |Z|I_\mathrm{rms}$, @eq:lac-power becomes $P = RI_\mathrm{rms}^2$: all of the mean power goes into the resistor.

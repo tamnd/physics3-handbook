@@ -1,7 +1,7 @@
 ---
 title: Năng lượng
 source: content/M2-oscillations-and-waves/01-harmonic-oscillator/03-sho-energy.md
-source_hash: "0f4de9ca"
+source_hash: "495f8db0"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
@@ -20,6 +20,10 @@ Năng lượng tăng theo bình phương của biên độ. Biên độ gấp đ
 Giả sử $x(t)$ là một nghiệm bất kì của $m\ddot{x} = -kx$, và đặt $E = \tfrac12 m\dot{x}^2 + \tfrac12 kx^2$. Khi đó
 $$ \dot{E} = m\dot{x}\ddot{x} + kx\dot{x} = \dot{x}\,(m\ddot{x} + kx) = 0 . $$
 Vậy $E$ không đổi dọc theo mọi chuyển động. Chứng minh không dùng dạng của nghiệm. Đó là cùng bước như trong @der:sho-uniqueness, dùng cho $x$ thay cho $d$.
+:::
+
+::: lean der:sho-energy-conservation
+Lean kiểm tra phép suy ra này cho mọi chuyển động trên một đường thẳng tuân theo định luật 2 với lực $-kx$, với mọi $m$ và $k$ thực. Nó chỉ ra $E(t) = E(0)$ tại mọi thời điểm, và không dùng dạng @eq:sho-solution của chuyển động. Lean cũng kiểm tra @der:sho-means. Với $\omega_0 \ne 0$ và mọi $\varphi$, nó chỉ ra rằng trung bình của $\cos^2(\omega_0 t - \varphi)$ và trung bình của $\sin^2(\omega_0 t - \varphi)$ trong một chu kì, từ một $t_0$ bất kì tới $t_0 + 2\pi/\omega_0$, đều bằng $\tfrac12$. Ở đó Lean tính các tích phân bằng các công thức của Mathlib cho $\cos^2$ và $\sin^2$, chứ không bằng phép dịch đường cong.
 :::
 
 Chứng minh này cũng áp dụng cho lò xo treo của @der:sho-hanging. Ở đó thế năng là $\tfrac12 ky^2 + mgy$, năng lượng của lò xo và năng lượng của trọng lực. Thay $y = x - mg/k$ vào. Các số hạng chứa $x$ bậc một triệt tiêu nhau, và phần còn lại là $\tfrac12 kx^2$ cộng một hằng số. Một hằng số trong $U$ không làm thay đổi gì, nên vật treo có năng lượng @eq:sho-energy với $x$ đo từ vị trí cân bằng của nó.

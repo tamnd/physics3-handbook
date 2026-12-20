@@ -1,7 +1,7 @@
 ---
 title: Mạch LC và mạch RLC
 source: content/E1-electricity-and-magnetism/11-inductance-ac/04-lac-lc.md
-source_hash: "8974ea01"
+source_hash: "70300dd8"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,10 @@ $$ \omega_0 = \frac{1}{\sqrt{LC}} . $$ {#eq:lac-lc-omega}
 Dòng điện là $I = -q_0\omega_0\sin(\omega_0t)$. Năng lượng của tụ điện là $q^2/(2C)$ (Chương 5), và năng lượng của cuộn dây là $\tfrac12 LI^2$ (@eq:lac-inductor-energy). Với $L\omega_0^2 = 1/C$, tổng của chúng là
 $$ U = \frac{q^2}{2C} + \frac12 LI^2 = \frac{q_0^2}{2C}\left(\cos^2\omega_0t + \sin^2\omega_0t\right) = \frac{q_0^2}{2C} . $$ {#eq:lac-lc-energy}
 Năng lượng không đổi.
+:::
+
+::: lean der:lac-lc
+Lean kiểm tra nghiệm với $L > 0$, $C > 0$ và mọi điện tích $q_0$. Với $\omega_0 = 1/\sqrt{LC}$, nó chỉ ra rằng $q = q_0\cos(\omega_0t)$ có đạo hàm $I = -q_0\omega_0\sin(\omega_0t)$, rằng $I$ có đạo hàm $-q_0\omega_0^2\cos(\omega_0t)$, và $q$ là nghiệm của @eq:lac-lc-ode. Nó cũng kiểm tra lúc đầu, $q(0) = q_0$ và $I(0) = 0$, và @eq:lac-lc-energy tại mọi thời điểm.
 :::
 
 Kiểm tra đơn vị của $\omega_0$: $\mathrm{H\,F} = (\mathrm{V\,s/A})(\mathrm{C/V}) = \mathrm{s}$, vì $\mathrm{C/A} = \mathrm{s}$. Vậy $1/\sqrt{LC}$ có đơn vị $\mathrm{s^{-1}}$, đúng như một tần số góc.

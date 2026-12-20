@@ -1,7 +1,7 @@
 ---
 title: Công suất trong mạch điện xoay chiều
 source: content/E1-electricity-and-magnetism/11-inductance-ac/06-lac-power.md
-source_hash: "b33ae934"
+source_hash: "fbeca9d3"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,15 @@ Một bóng đèn và động cơ của một cái quạt đều lấy năng lư
 
 Công suất mà một phần của mạch nhận tại mỗi thời điểm là $p = VI$, như với dòng điện không đổi (Chương 6). Trong một điện trở, với $I = I_0\cos(\omega t)$ và $V = RI$,
 $$ p = RI_0^2\cos^2(\omega t) = \frac{RI_0^2}{2}\left(1 + \cos 2\omega t\right) . $$
-Công suất dao động giữa không và $RI_0^2$ với tần số gấp đôi tần số của nguồn, và nó không bao giờ âm, @fig:lac-power-curves (a). Trung bình của $\cos 2\omega t$ trong một chu kì bằng không, nên trung bình của $\cos^2$ bằng một nửa (math3:N1, Chương 10), và công suất trung bình là
+Công suất dao động giữa không và $RI_0^2$ với tần số gấp đôi tần số của nguồn, và nó không bao giờ âm, @fig:lac-power-curves (a). Trung bình của $\cos 2\omega t$ trong một chu kì bằng không, nên trung bình của $\cos^2$ bằng một nửa (math3:N1, Chương 10).
+
+::: derivation der:lac-cos2-mean (Giá trị trung bình của bình phương một hàm côsin)
+Cho $\omega > 0$, và xét một chu kì, từ một thời điểm $t_0$ bất kì tới $t_0 + T$ với $T = 2\pi/\omega$. Hàm $\sin(2\omega t)/(2\omega)$ có đạo hàm $\cos 2\omega t$. Trong một chu kì, $2\omega t$ tăng thêm $4\pi$, nên hàm sin có cùng giá trị ở hai đầu, và
+$$ \frac{1}{T}\int_{t_0}^{t_0 + T} \cos 2\omega t\,\mathrm{d}t = 0 . $$
+Với $\cos^2(\omega t) = \tfrac12(1 + \cos 2\omega t)$, trung bình của $\cos^2(\omega t)$ trong một chu kì là $\tfrac12 + 0 = \tfrac12$.
+:::
+
+Vậy công suất trung bình của điện trở là
 $$ P = \frac12 RI_0^2 . $$
 Một dòng điện không đổi $I$ cho công suất $RI^2$. Vậy một dòng điện xoay chiều làm nóng một điện trở giống như một dòng điện không đổi $I_0/\sqrt{2}$. Đó là **giá trị hiệu dụng** của dòng điện, căn bậc hai của trung bình bình phương của nó:
 $$ I_\mathrm{rms} = \sqrt{\overline{I^2}} = \frac{I_0}{\sqrt{2}} , \qquad V_\mathrm{rms} = \frac{V_0}{\sqrt{2}} . $$ {#eq:lac-rms}
@@ -41,6 +49,10 @@ Cho nguồn có $V = V_0\cos(\omega t)$ và đẩy dòng điện $I = I_0\cos(\o
 $$ p = V_0I_0\cos(\omega t)\cos(\omega t - \varphi) = \frac{V_0I_0}{2}\left[\cos\varphi + \cos(2\omega t - \varphi)\right] . $$
 Số hạng thứ hai có trung bình bằng không. Vậy công suất trung bình là
 $$ P = \frac{V_0I_0}{2}\cos\varphi = V_\mathrm{rms}I_\mathrm{rms}\cos\varphi . $$ {#eq:lac-power}
+:::
+
+::: lean der:lac-power
+Lean kiểm tra bước đầu tại mọi thời điểm, với mọi $V_0$, $I_0$ và $\varphi$ thực: $V_0\cos(\omega t)\,I_0\cos(\omega t - \varphi) = \tfrac12 V_0I_0[\cos\varphi + \cos(2\omega t - \varphi)]$. Với $\omega \ne 0$, nó cũng kiểm tra @eq:lac-power: tích phân của $p$ trong một chu kì, từ một $t_0$ bất kì tới $t_0 + 2\pi/\omega$, chia cho chu kì, bằng $\tfrac12 V_0I_0\cos\varphi$.
 :::
 
 Thừa số $\cos\varphi$ là **hệ số công suất** của mạch. Nó bằng 1 với một điện trở và bằng 0 với một cuộn dây hay tụ điện lí tưởng. Với mạch RLC nối tiếp, @eq:lac-z-size cho $\cos\varphi = R/|Z|$. Với $V_\mathrm{rms} = |Z|I_\mathrm{rms}$, @eq:lac-power trở thành $P = RI_\mathrm{rms}^2$: toàn bộ công suất trung bình đi vào điện trở.

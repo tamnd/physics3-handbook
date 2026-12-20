@@ -61,6 +61,10 @@ $$ v_\mathrm{p} = \sqrt{\frac{\gamma_\mathrm{s}k}{\rho}}, \qquad v_\mathrm{g} = 
 Both results are special cases of one rule: if $\omega \propto k^p$, then $v_\mathrm{g} = p\,v_\mathrm{p}$.
 :::
 
+::: lean der:dsp-gravity-group
+Lean checks the rule of the last line: for $k > 0$ and any real $c$ and $p$, the function $ck^p$ has the derivative $p\,(ck^p/k)$, so $v_\mathrm{g} = p\,v_\mathrm{p}$. It also checks @eq:dsp-gravity-group directly: for $g > 0$, the derivative of $\sqrt{gk}$ is $\sqrt{gk}/(2k)$. The capillary waves are the rule with $p = 3/2$.
+:::
+
 So a group of gravity waves moves at half the speed of its crests. In a group from a stone thrown into a lake, new crests appear at the back of the group, run forward through it and vanish at the front. A group of capillary waves does the opposite: its crests appear at the front and run backward. @sec:dsp-swell-speed uses @eq:dsp-gravity-group for the swell of the ocean.
 
 ::: example ex:dsp-deep-swell (A swell of 10 seconds)

@@ -9,7 +9,7 @@ budget: 734
 prerequisites: [S15]
 math3: [N1]
 units: SI
-# lean_lib: M1 waits until physics3-lean exports lean/book.json (phb check gives L005 without it).
+lean_lib: M1
 chapters:
   - 01-describing-motion
   - 02-motion-in-space
