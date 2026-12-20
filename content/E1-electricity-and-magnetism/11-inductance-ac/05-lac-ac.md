@@ -98,7 +98,7 @@ At each half-power point $X = \pm R$, so $\tan\varphi = \pm1$ and the current is
 @fig:lac-resonance shows the resonance curve and the phase for three values of $Q$. A large $Q$ gives a narrow, tall peak, and a phase that jumps from $-90^\circ$ to $+90^\circ$ over a small range of frequency. A small $Q$ gives a broad hump. The quality factor of @sec:lac-lc has two faces: the number of free swings before the ringing dies away, and the sharpness of the driven peak.
 
 ::: figure fig:lac-resonance {fig=e1-11-resonance width=1 interactive=resonance}
-A series RLC circuit with $L = \qty{10}{mH}$ and $C = \qty{1.0}{\mu F}$, driven at $\omega$, for $R = \qty{50}{\Omega}$ ($Q = 2$, dashed), $\qty{10}{\Omega}$ ($Q = 10$, colour) and $\qty{2.0}{\Omega}$ ($Q = 50$, solid), on a log scale of $\omega/\omega_0$. (a) The amplitude of the current over its peak value $V_0/R$, @eq:lac-resonance. The bar marks the bandwidth $R/L$ of the circuit with $Q = 10$, where the curve crosses $1/\sqrt{2}$. (b) The lag $\varphi$ of the current. The dots are a numerical solution of @eq:lac-driven-ode from rest, read after the swing has settled.
+A series RLC circuit with $L = \qty{10}{mH}$ and $C = \qty{1.0}{\mu F}$, driven at $\omega$, for $R = \qty{50}{\Omega}$ ($Q = 2$, dashed), $\qty{10}{\Omega}$ ($Q = 10$, colour) and $\qty{2.0}{\Omega}$ ($Q = 50$, solid), on a log scale of $\omega/\omega_0$. (a) The amplitude of the current over its peak value $V_0/R$, @eq:lac-resonance. The bar marks the bandwidth $R/L$ of the circuit with $Q = 10$, where the curve crosses $1/\sqrt{2}$. (b) The lag $\varphi$ of the current. The dots come from @sim:lac-rlc, which solves @eq:lac-driven-ode from rest and reads the current after the swing has settled.
 :::
 
 ::: example ex:lac-driven (A driven circuit at and off resonance)
@@ -124,6 +124,10 @@ The amplitudes of the voltages are $V_R = I_0R = \qty{0.212}{V}$, $V_L = I_0X_L 
 :::
 
 A radio uses the same curve. The tuned circuit of @fig:lac-opening (b) has $Q = 100$ at $\qty{999}{kHz}$, so its bandwidth is $\Delta f = f_0/Q = \qty{9.99}{kHz}$. By @eq:lac-resonance the stations $\qty{9}{kHz}$ away, at $\qty{990}{kHz}$ and $\qty{1008}{kHz}$, get 0.484 and 0.487 of the current of the station it is tuned to. A larger $Q$ would cut them further, but it would also cut the edges of the band that carries the sound of the wanted station.
+
+::: simulation sim:lac-rlc (The driven RLC circuit, step by step) {sim=rlc}
+The program `sims/E1/rlc` solves @eq:lac-driven-ode by the fourth-order Runge-Kutta method, with at least 200 steps in each period. For each frequency the circuit starts at rest and runs for 25 decay times $2L/R$, so the transient falls by a factor $e^{25}$. Then the program reads the amplitude and the lag of the current over two more periods. These give the dots of @fig:lac-resonance, which agree with $V_0/|Z|$ to $3\times10^{-7}$ and with the formula for the lag to $8\times10^{-7}$ rad. The program finds the half-power points of the circuit of @ex:lac-driven by bisection, at $\qty{9512.49}{rad/s}$ and $\qty{10512.49}{rad/s}$. They are $\qty{1000.00}{rad/s}$ apart, which is $R/L$. With $R = 0$ the circuit should keep its energy, and in 1000 periods the steps lose $2.7\times10^{-6}$ of it. Change $R$, $L$ and $C$ with the flags `-r`, `-l` and `-c`, and the steps in each period with `-steps`.
+:::
 
 ::: check chk:lac-ac
 1. A coil has the reactance $\qty{40}{\Omega}$ at $\qty{500}{Hz}$. What is its reactance at $\qty{2.0}{kHz}$? What is the reactance of a capacitor at $\qty{2.0}{kHz}$ if it has $\qty{40}{\Omega}$ at $\qty{500}{Hz}$?
