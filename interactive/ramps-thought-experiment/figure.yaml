@@ -1,0 +1,48 @@
+# M1, chapter 3, fig:ramps-thought-experiment. Galileo's ramps: the reader sets the slope of the second ramp, and the
+# ball climbs it to its starting height h. At the start value, 20 degrees, the black ramp is the middle ramp of the
+# still picture, figs/M1/m1-03-ramps-thought-experiment.py, and the grey ramps are its other two.
+inputs:
+  - key: slope
+    label:
+      en: "Slope of the second ramp, <var>φ</var>"
+      vi: "Độ dốc của mặt nghiêng thứ hai, <var>φ</var>"
+    min: 0
+    max: 45
+    step: 1
+    start: 20
+readout:
+  - key: slope
+    label: "<var>φ</var>"
+    unit: "°"
+    digits: 0
+  - key: d
+    label:
+      en: "the ball stops at"
+      vi: "quả bóng dừng ở"
+    unit:
+      en: "times h from the foot"
+      vi: "lần h tính từ chân dốc"
+    digits: 2
+say:
+  stops:
+    en: "The ball climbs back to the height h and stops {d} times h from the foot of the ramp. Make the ramp less steep and it rolls farther."
+    vi: "Quả bóng leo trở lại độ cao h và dừng ở cách chân dốc {d} lần h. Làm mặt nghiêng thoải hơn thì nó lăn xa hơn."
+  far:
+    en: "The ball stops {d} times h from the foot, beyond the edge of the picture. The way gets longer and longer as the slope goes to zero."
+    vi: "Quả bóng dừng ở cách chân dốc {d} lần h, ra ngoài mép hình. Quãng đường càng dài khi độ dốc tiến về không."
+  never:
+    en: "On the level track the ball never reaches the height h again. With no friction it rolls on for ever at one speed."
+    vi: "Trên đường nằm ngang, quả bóng không bao giờ lên lại độ cao h. Khi không có ma sát, nó lăn mãi với một tốc độ."
+# With no friction the ball stops where the second ramp reaches h, at h / tan(phi) from the foot: 1/tan 40 = 1.19,
+# 1/tan 20 = 2.75 and 1/tan 10 = 5.67 times h. The picture ends at 3.9 units, 6.5 times h.
+checks:
+  - in: {slope: 20}
+    out: {d: 2.7474774194546225, say: stops}
+  - in: {slope: 40}
+    out: {d: 1.19175359259421, say: stops}
+  - in: {slope: 10}
+    out: {d: 5.671281819617709, say: stops}
+  - in: {slope: 5}
+    out: {say: far}
+  - in: {slope: 0}
+    out: {d: null, say: never}

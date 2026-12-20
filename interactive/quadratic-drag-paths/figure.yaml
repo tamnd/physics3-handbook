@@ -1,0 +1,51 @@
+# M1, chapter 2, fig:quadratic-drag-paths. The path of a ball thrown at 20 m/s and 45 degrees under quadratic drag, for
+# a terminal speed that the reader sets. The grey paths are the golf ball and the table tennis ball of the still
+# picture, figs/M1/m1-02-quadratic-drag-paths.py; at the start value the red path is its middle path, vt = 16 m/s.
+inputs:
+  - key: vt
+    label:
+      en: "Terminal speed, <var>v</var><sub>t</sub>"
+      vi: "Tốc độ giới hạn, <var>v</var><sub>t</sub>"
+    min: 5
+    max: 50
+    step: 0.5
+    start: 16
+readout:
+  - key: vt
+    label: "<var>v</var><sub>t</sub>"
+    unit: "m/s"
+    digits: 1
+  - key: R
+    label:
+      en: "range"
+      vi: "tầm xa"
+    unit: "m"
+    digits: 1
+  - key: H
+    label:
+      en: "height"
+      vi: "độ cao"
+    unit: "m"
+    digits: 1
+  - key: frac
+    label:
+      en: "top at"
+      vi: "đỉnh tại"
+    unit:
+      en: "% of the range"
+      vi: "% tầm xa"
+    digits: 0
+say:
+  drag:
+    en: "The top comes after {frac} percent of the range. In vacuum it comes at 50 percent. The stronger the drag, the steeper the fall."
+    vi: "Đỉnh đến sau {frac} phần trăm tầm xa. Trong chân không nó ở 50 phần trăm. Lực cản càng mạnh, đoạn rơi càng dốc."
+# The caption and the program: the golf ball lands at 31.8 m and the table tennis ball at 9.59 m, and the top comes at
+# 53, 57 and 62 percent of the range for vt = 32.4, 16 and 8.4 m/s. The values below are those of the model; the
+# table tennis ball has vt = 8.38 m/s, so the model at 8.4 m/s lands a little beyond its 9.59 m.
+checks:
+  - in: {vt: 16}
+    out: {R: 19.928762704484186, H: 6.589850840732317, frac: 56.72523142853924, say: drag}
+  - in: {vt: 32.4}
+    out: {R: 31.7833160181331, frac: 52.616907327970154}
+  - in: {vt: 8.4}
+    out: {R: 9.61958743503818, frac: 61.71277389033714}

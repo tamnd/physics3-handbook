@@ -1,0 +1,60 @@
+# M1, chapter 3, fig:atwood-machine. The reader sets the two masses of an Atwood machine; the figure gives the
+# acceleration and the tension, and shows the tension between the two weights. At the start values, 1.0 and 1.2 kg,
+# it is the still picture, figs/M1/m1-03-free-body-diagrams.py.
+inputs:
+  - key: m1
+    label:
+      en: "Mass <var>m</var><sub>1</sub>"
+      vi: "Khối lượng <var>m</var><sub>1</sub>"
+    min: 0.2
+    max: 4
+    step: 0.1
+    start: 1
+  - key: m2
+    label:
+      en: "Mass <var>m</var><sub>2</sub>"
+      vi: "Khối lượng <var>m</var><sub>2</sub>"
+    min: 0.2
+    max: 4
+    step: 0.1
+    start: 1.2
+readout:
+  - key: a
+    label: "<var>a</var>"
+    unit: "m/s<sup>2</sup>"
+    digits: 3
+  - key: T
+    label: "<var>F</var><sub>T</sub>"
+    unit: "N"
+    digits: 2
+  - key: w1
+    label: "<var>m</var><sub>1</sub><var>g</var>"
+    unit: "N"
+    digits: 2
+  - key: w2
+    label: "<var>m</var><sub>2</sub><var>g</var>"
+    unit: "N"
+    digits: 2
+say:
+  m2down:
+    en: "m₂ is heavier, so it goes down and m₁ goes up, with a = {a} m/s². The tension, {T} N, lies between the two weights."
+    vi: "m₂ nặng hơn, nên nó đi xuống và m₁ đi lên, với a = {a} m/s². Lực căng, {T} N, nằm giữa hai trọng lượng."
+  m1down:
+    en: "m₁ is heavier, so it goes down and m₂ goes up, with a = {a} m/s². The tension, {T} N, lies between the two weights."
+    vi: "m₁ nặng hơn, nên nó đi xuống và m₂ đi lên, với a = {a} m/s². Lực căng, {T} N, nằm giữa hai trọng lượng."
+  balanced:
+    en: "The masses are equal. They do not accelerate, and the tension, {T} N, equals each weight."
+    vi: "Hai khối lượng bằng nhau. Chúng không có gia tốc, và lực căng, {T} N, bằng mỗi trọng lượng."
+# The text: for 1.0 and 1.2 kg, a = 0.892 m/s^2, F_T = 10.70 N and m2 g = 11.77 N, with g = 9.81 m/s^2. The other
+# pairs of the still picture, 1.0 kg with 2.0 and 4.0 kg, give a = g/3 and 3g/5 and F_T = 4g/3 and 8g/5.
+checks:
+  - in: {m1: 1, m2: 1.2}
+    out: {a: 0.8918181818181818, T: 10.701818181818181, w1: 9.81, w2: 11.772, say: m2down}
+  - in: {m1: 1, m2: 2}
+    out: {a: 3.27, T: 13.08, say: m2down}
+  - in: {m1: 1, m2: 4}
+    out: {a: 5.886, T: 15.696, say: m2down}
+  - in: {m1: 2, m2: 1}
+    out: {a: 3.27, T: 13.08, say: m1down}
+  - in: {m1: 1, m2: 1}
+    out: {a: 0, T: 9.81, say: balanced}

@@ -1,0 +1,43 @@
+# M1, chapter 2, fig:galilean-frames. A ball dropped in a train that moves at v0, seen from the train and from the
+# ground. The reader sets v0. At the start value, 3.0 m/s, the figure is the still picture,
+# figs/M1/m1-02-galilean-frames.py.
+inputs:
+  - key: v0
+    label:
+      en: "Speed of the train, <var>v</var><sub>0</sub>"
+      vi: "Tốc độ của tàu, <var>v</var><sub>0</sub>"
+    min: 0
+    max: 5
+    step: 0.5
+    start: 3
+readout:
+  - key: v0
+    label: "<var>v</var><sub>0</sub>"
+    unit: "m/s"
+    digits: 1
+  - key: T
+    label:
+      en: "time of the fall"
+      vi: "thời gian rơi"
+    unit: "s"
+    digits: 2
+  - key: d
+    label:
+      en: "distance over the ground"
+      vi: "quãng đường trên mặt đất"
+    unit: "m"
+    digits: 2
+say:
+  rest:
+    en: "The train is at rest, so the two frames are one. The ball falls straight down in both, for {T} s."
+    vi: "Tàu đứng yên, nên hai hệ quy chiếu là một. Quả bóng rơi thẳng xuống trong cả hai hệ, trong {T} s."
+  moving:
+    en: "Over the ground the ball moves {d} m while it falls, and the hand moves with it. It lands under the hand in both frames, after {T} s."
+    vi: "Trên mặt đất quả bóng dịch đi {d} m trong khi rơi, và bàn tay cũng dịch theo. Nó chạm sàn ngay dưới bàn tay trong cả hai hệ, sau {T} s."
+# The time of the fall is sqrt(2h/g) with h = 1.25 m and g = 9.81 m/s^2; the caption gives 0.50 s, and the program
+# checks that the ball moves 1.514 m over the ground at 3.0 m/s.
+checks:
+  - in: {v0: 3}
+    out: {T: 0.5048187773461522, d: 1.5144563320384568, say: moving}
+  - in: {v0: 0}
+    out: {d: 0, say: rest}

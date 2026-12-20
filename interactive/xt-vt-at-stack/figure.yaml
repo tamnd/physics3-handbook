@@ -1,0 +1,54 @@
+# M1, chapter 1, fig:xt-vt-at-stack. The graphs of x, v and a of one car on one time axis, with a time cursor, and the
+# car on a track above them. The still picture, figs/M1/m1-01-xt-vt-at-stack.py, has the cursor at 12 s.
+inputs:
+  - key: t
+    label:
+      en: "Time, <var>t</var>"
+      vi: "Thời gian, <var>t</var>"
+    min: 0
+    max: 15
+    step: 0.1
+    start: 12
+readout:
+  - key: t
+    label: "<var>t</var>"
+    unit: "s"
+    digits: 1
+  - key: x
+    label: "<var>x</var>"
+    unit: "m"
+    digits: 1
+  - key: v
+    label: "<var>v</var>"
+    unit: "m/s"
+    digits: 1
+  - key: a
+    label: "<var>a</var>"
+    unit: "m/s<sup>2</sup>"
+    digits: 1
+say:
+  speeding:
+    en: "Speeding up: a is positive, so v rises and the graph of x bends up."
+    vi: "Tăng tốc: a dương, nên v tăng và đồ thị của x cong lên."
+  steady:
+    en: "Steady speed: a is zero, so v is flat and the graph of x is a straight line."
+    vi: "Tốc độ không đổi: a bằng không, nên v nằm ngang và đồ thị của x là một đường thẳng."
+  braking:
+    en: "Braking: a is negative, so v falls and the graph of x bends down."
+    vi: "Hãm phanh: a âm, nên v giảm và đồ thị của x cong xuống."
+  stopped:
+    en: "The car has stopped, {x} m from the start."
+    vi: "Xe đã dừng, cách điểm xuất phát {x} m."
+# The caption and the program: x = 20 m at 4 s, 80 m at 10 s and 105 m at 15 s; at 12 s x = 96 m, v = 6 m/s and
+# a = -2 m/s^2.
+checks:
+  - in: {t: 12}
+    out: {x: 96, v: 6, a: -2, say: braking}
+  - in: {t: 4}
+    out: {x: 20, v: 10, a: 0, say: steady}
+  - in: {t: 10}
+    out: {x: 80, v: 10, a: -2, say: braking}
+  - in: {t: 15}
+    out: {x: 105, v: 0, say: stopped}
+  - in: {t: 2}
+    out: {x: 5, v: 5, a: 2.5, say: speeding}
