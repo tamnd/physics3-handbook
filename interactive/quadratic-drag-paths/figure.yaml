@@ -4,15 +4,15 @@
 inputs:
   - key: vt
     label:
-      en: "Terminal speed, <var>v</var><sub>t</sub>"
-      vi: "Tốc độ giới hạn, <var>v</var><sub>t</sub>"
+      en: "Terminal speed, <var>v</var><sub><var>t</var></sub>"
+      vi: "Tốc độ giới hạn, <var>v</var><sub><var>t</var></sub>"
     min: 5
     max: 50
     step: 0.5
     start: 16
 readout:
   - key: vt
-    label: "<var>v</var><sub>t</sub>"
+    label: "<var>v</var><sub><var>t</var></sub>"
     unit: "m/s"
     digits: 1
   - key: R

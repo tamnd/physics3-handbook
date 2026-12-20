@@ -20,7 +20,7 @@ inputs:
     start: 1
 readout:
   - key: vt
-    label: "<var>v</var><sub>t</sub>"
+    label: "<var>v</var><sub><var>t</var></sub>"
     unit: "m/s"
     digits: 1
   - key: vtau
@@ -31,8 +31,8 @@ readout:
     digits: 1
 say:
   drag:
-    en: "The speed tends to vₜ = F₀τ/m = {vt} m/s, where the drag cancels the push. At t = τ it is {vtau} m/s, 63 percent of vₜ, and after 3τ = {t3} s it is within 5 percent."
-    vi: "Tốc độ tiến tới vₜ = F₀τ/m = {vt} m/s, khi lực cản cân bằng lực đẩy. Tại t = τ nó là {vtau} m/s, 63 phần trăm của vₜ, và sau 3τ = {t3} s nó cách vₜ chưa tới 5 phần trăm."
+    en: "The speed tends to the terminal speed, {vt} m/s, where the drag cancels the push. After one drag time it is {vtau} m/s, 63 percent of the terminal speed, and after three, at {t3} s, it is within 5 percent."
+    vi: "Tốc độ tiến tới tốc độ giới hạn, {vt} m/s, khi lực cản cân bằng lực đẩy. Sau một thời gian cản nó là {vtau} m/s, 63 phần trăm của tốc độ giới hạn, và sau ba thời gian cản, tại {t3} s, nó cách tốc độ giới hạn chưa tới 5 phần trăm."
 # The caption: F0/m = 10 N/kg and tau = 0.5, 1.0 and 2.0 s give v_t = 5, 10 and 20 m/s. At t = tau the speed is
 # v_t (1 - 1/e).
 checks:

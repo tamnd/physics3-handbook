@@ -25,14 +25,14 @@ readout:
     digits: 2
 say:
   stops:
-    en: "The ball climbs back to the height h and stops {d} times h from the foot of the ramp. Make the ramp less steep and it rolls farther."
-    vi: "Quả bóng leo trở lại độ cao h và dừng ở cách chân dốc {d} lần h. Làm mặt nghiêng thoải hơn thì nó lăn xa hơn."
+    en: "The ball climbs back to the height it started from and stops {d} times that height from the foot of the ramp. Make the ramp less steep and it rolls farther."
+    vi: "Quả bóng leo trở lại độ cao ban đầu và dừng ở cách chân dốc {d} lần độ cao đó. Làm mặt nghiêng thoải hơn thì nó lăn xa hơn."
   far:
-    en: "The ball stops {d} times h from the foot, beyond the edge of the picture. The way gets longer and longer as the slope goes to zero."
-    vi: "Quả bóng dừng ở cách chân dốc {d} lần h, ra ngoài mép hình. Quãng đường càng dài khi độ dốc tiến về không."
+    en: "The ball stops {d} times its starting height from the foot, beyond the edge of the picture. The way gets longer and longer as the slope goes to zero."
+    vi: "Quả bóng dừng ở cách chân dốc {d} lần độ cao ban đầu, ra ngoài mép hình. Quãng đường càng dài khi độ dốc tiến về không."
   never:
-    en: "On the level track the ball never reaches the height h again. With no friction it rolls on for ever at one speed."
-    vi: "Trên đường nằm ngang, quả bóng không bao giờ lên lại độ cao h. Khi không có ma sát, nó lăn mãi với một tốc độ."
+    en: "On the level track the ball never climbs back to its starting height. With no friction it rolls on for ever at one speed."
+    vi: "Trên đường nằm ngang, quả bóng không bao giờ lên lại độ cao ban đầu. Khi không có ma sát, nó lăn mãi với một tốc độ."
 # With no friction the ball stops where the second ramp reaches h, at h / tan(phi) from the foot: 1/tan 40 = 1.19,
 # 1/tan 20 = 2.75 and 1/tan 10 = 5.67 times h. The picture ends at 3.9 units, 6.5 times h.
 checks:

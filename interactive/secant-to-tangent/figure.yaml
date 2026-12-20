@@ -29,11 +29,11 @@ readout:
     digits: 2
 say:
   secant:
-    en: "The secant is {gap} m/s steeper than the tangent. Make Δt smaller and the gap closes."
-    vi: "Cát tuyến dốc hơn tiếp tuyến {gap} m/s. Khi Δt nhỏ dần, khoảng chênh này khép lại."
+    en: "The secant is {gap} m/s steeper than the tangent. Make the time step smaller and the gap closes."
+    vi: "Cát tuyến dốc hơn tiếp tuyến {gap} m/s. Khi bước thời gian nhỏ dần, khoảng chênh này khép lại."
   tangent:
-    en: "At Δt = 0 the secant is the tangent at P. Its slope, {v} m/s, is the velocity of the ball at P."
-    vi: "Khi Δt = 0, cát tuyến chính là tiếp tuyến tại P. Hệ số góc của nó, {v} m/s, là vận tốc của quả bóng tại P."
+    en: "With a time step of zero the secant becomes the tangent. Its slope, {v} m/s, is the velocity of the ball at that instant."
+    vi: "Khi bước thời gian bằng không, cát tuyến trở thành tiếp tuyến. Hệ số góc của nó, {v} m/s, là vận tốc của quả bóng tại thời điểm đó."
 # The slope of a secant is g (t + Δt/2), with g = 9.81 m/s^2. The caption gives 3.68, 3.43 and 3.19 m/s for
 # Δt = 0.15, 0.10 and 0.05 s, and 2.94 m/s for the tangent.
 checks:

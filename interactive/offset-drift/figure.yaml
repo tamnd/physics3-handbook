@@ -38,8 +38,8 @@ say:
     en: "With no offset and no noise, the integrated path is the true path."
     vi: "Không có độ lệch không và không có nhiễu, quỹ đạo tích phân trùng với quỹ đạo thật."
   drift:
-    en: "The offset alone drifts by ½ δa t² = {drift} m in 10 s, and the error keeps growing as t²."
-    vi: "Riêng độ lệch không làm vị trí trôi ½ δa t² = {drift} m trong 10 s, và sai số tiếp tục tăng theo t²."
+    en: "The offset alone makes the position drift by {drift} m in 10 s, and the error keeps growing as the square of the time."
+    vi: "Riêng độ lệch không làm vị trí trôi {drift} m trong 10 s, và sai số tiếp tục tăng theo bình phương của thời gian."
   noise:
     en: "At 10 s the offset gives {drift} m and the noise {noise} m. The errors of the noise partly cancel in the sums, so they grow more slowly than the drift."
     vi: "Tại 10 s, độ lệch không cho {drift} m và nhiễu cho {noise} m. Sai số của nhiễu triệt tiêu một phần trong các tổng, nên chúng tăng chậm hơn sự trôi."

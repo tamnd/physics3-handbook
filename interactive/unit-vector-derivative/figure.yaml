@@ -29,8 +29,8 @@ readout:
     digits: 0
 say:
   turn:
-    en: "v points along θ̂, a quarter turn ahead of r̂, and a points along −r̂, to the centre. All of them turn with the body."
-    vi: "v hướng theo θ̂, đi trước r̂ một phần tư vòng, còn a hướng theo −r̂, vào tâm. Tất cả quay cùng với vật."
+    en: "The velocity points along the circle, a quarter turn ahead of the outward radius, and the acceleration points in, to the centre. Both turn with the body."
+    vi: "Vận tốc hướng dọc theo đường tròn, đi trước bán kính hướng ra ngoài một phần tư vòng, còn gia tốc hướng vào tâm. Cả hai quay cùng với vật."
 # The text: v lies along theta-hat (theta + 90 degrees) and a along -r-hat (theta + 180 degrees).
 checks:
   - in: {th: 30}

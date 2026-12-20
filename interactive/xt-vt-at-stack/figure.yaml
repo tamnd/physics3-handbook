@@ -28,14 +28,14 @@ readout:
     digits: 1
 say:
   speeding:
-    en: "Speeding up: a is positive, so v rises and the graph of x bends up."
-    vi: "Tăng tốc: a dương, nên v tăng và đồ thị của x cong lên."
+    en: "Speeding up: the acceleration is positive, so the velocity rises and the graph of the position bends up."
+    vi: "Tăng tốc: gia tốc dương, nên vận tốc tăng và đồ thị của vị trí cong lên."
   steady:
-    en: "Steady speed: a is zero, so v is flat and the graph of x is a straight line."
-    vi: "Tốc độ không đổi: a bằng không, nên v nằm ngang và đồ thị của x là một đường thẳng."
+    en: "Steady speed: the acceleration is zero, so the velocity is flat and the graph of the position is a straight line."
+    vi: "Tốc độ không đổi: gia tốc bằng không, nên vận tốc nằm ngang và đồ thị của vị trí là một đường thẳng."
   braking:
-    en: "Braking: a is negative, so v falls and the graph of x bends down."
-    vi: "Hãm phanh: a âm, nên v giảm và đồ thị của x cong xuống."
+    en: "Braking: the acceleration is negative, so the velocity falls and the graph of the position bends down."
+    vi: "Hãm phanh: gia tốc âm, nên vận tốc giảm và đồ thị của vị trí cong xuống."
   stopped:
     en: "The car has stopped, {x} m from the start."
     vi: "Xe đã dừng, cách điểm xuất phát {x} m."
