@@ -1,7 +1,7 @@
 ---
 title: "Thí nghiệm: máy đo điện trường bằng vỏ lon"
 source: content/E1-electricity-and-magnetism/02-electric-field/07-efl-field-meter-lab.md
-source_hash: "b0f4e169"
+source_hash: "0cc3e216"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -33,9 +33,9 @@ Bóng bay và các mảnh của nó có thể làm trẻ nhỏ bị nghẹt th�
 
 Giả sử quả bóng mang điện âm. Điện trường của nó đẩy các electron tự do của lon sang phía xa, nên phía xa của lon trở nên âm và phía gần trở nên dương. Lá nhôm ở phía xa cũng nhận điện tích âm, và lon đẩy nó ra, như các lá của điện nghiệm ở Chương 1. Điện trường mạnh hơn đẩy nhiều điện tích hơn sang phía xa, và lá nhôm xòe ra nhiều hơn.
 
-Để có một mô hình định lượng, chúng ta cần hai kết quả của các chương sau. Một hình trụ kim loại dài trong điện trường đều vuông góc với trục của nó mang mật độ điện tích $\sigma = 2\varepsilon_0 E$ trên đường thẳng của mặt trụ quay về phía ngược với nguồn của điện trường. Chúng ta dùng kết quả này mà không chứng minh. Một mặt kim loại tích điện chịu một áp suất hướng ra ngoài $\sigma^2/(2\varepsilon_0)$ (Chương 5). Áp suất này tác dụng vuông góc với lá nhôm, tính trung bình tại điểm giữa của lá, và trọng lực cũng đặt tại điểm giữa. Lấy mômen lực đối với đầu trên của lá: lực đẩy của điện trường cân bằng với phần $\sin\theta$ của trọng lượng làm lá quay. Với giấy nhôm có khối lượng $\rho_A$ trên mỗi đơn vị diện tích,
+Để có một mô hình định lượng, chúng ta cần hai kết quả của các chương sau. Một hình trụ kim loại dài trong điện trường đều vuông góc với trục của nó mang mật độ điện tích $\sigma = 2\varepsilon_0 E$ trên đường thẳng của mặt trụ quay về phía ngược với nguồn của điện trường. Chúng ta dùng kết quả này mà không chứng minh: nó đến từ nghiệm của phương trình Laplace bên ngoài một hình trụ [@griffiths2017]. Một mặt kim loại tích điện chịu một áp suất hướng ra ngoài $\sigma^2/(2\varepsilon_0)$ (Chương 5). Áp suất này tác dụng vuông góc với lá nhôm, tính trung bình tại điểm giữa của lá, và trọng lực cũng đặt tại điểm giữa. Lấy mômen lực đối với đầu trên của lá: lực đẩy của điện trường cân bằng với phần $\sin\theta$ của trọng lượng làm lá quay. Với giấy nhôm có khối lượng $\rho_A$ trên mỗi đơn vị diện tích,
 $$ \sin\theta = \frac{\sigma^2}{2\varepsilon_0\,\rho_A g} = \frac{2\varepsilon_0 E^2}{\rho_A g} . $$ {#eq:efl-can-meter}
-Giấy nhôm nhà bếp dày khoảng $\qty{16}{µm}$, nên $\rho_A = \qty{2700}{kg/m^3} \times \qty{16e-6}{m} = \qty{0.043}{kg/m^2}$ và $\rho_A g = \qty{0.42}{N/m^2}$. Lá nhôm xòe ra $20^\circ$ trong điện trường $\qty{9.0e4}{N/C}$, thấp hơn nhiều so với điện trường đánh thủng của không khí.
+Giấy nhôm nhà bếp dày từ $\qty{10}{µm}$ đến $\qty{25}{µm}$, tùy hãng và loại. Lấy $\qty{16}{µm}$, một giá trị thường gặp của giấy nhôm loại thường. Khi đó $\rho_A = \qty{2700}{kg/m^3} \times \qty{16e-6}{m} = \qty{0.043}{kg/m^2}$ và $\rho_A g = \qty{0.42}{N/m^2}$. Lá nhôm xòe ra $20^\circ$ trong điện trường $\qty{9.0e4}{N/C}$, thấp hơn nhiều so với điện trường đánh thủng của không khí. Để tìm $\rho_A$ của giấy nhôm nhà bạn, cân một tấm $\qty{0.30}{m} \times \qty{1.0}{m}$ bằng cân nhà bếp rồi chia khối lượng cho diện tích. Với độ dày $\qty{16}{µm}$, tấm đó có khối lượng $\qty{13}{g}$.
 
 Mô hình này thô: lon ngắn, quả bóng không nhỏ, và khi lá nhôm đã nâng lên thì nó không còn là một phần của mặt lon. Nhưng chúng ta chỉ dùng nó cho một điều: $\sin\theta$ tỉ lệ với $E^2$. Nếu điện trường giảm theo $E \propto r^n$, thì $\sin\theta \propto r^{2n}$, và đồ thị log-log của $\sin\theta$ theo $r$ là một đường thẳng có hệ số góc $2n$. Định luật Coulomb dự đoán $n = -2$, tức hệ số góc $-4$.
 

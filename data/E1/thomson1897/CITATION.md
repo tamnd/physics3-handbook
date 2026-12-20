@@ -4,6 +4,8 @@ J. J. Thomson, "Cathode Rays", *The London, Edinburgh, and Dublin Philosophical 
 
 The text used for the transcription is on the Classic Chemistry pages of Carmen Giunta, Le Moyne College: https://web.lemoyne.edu/~giunta/thomson1897.html, accessed 18 December 2026.
 
+The seven rows of `extract/electric.csv` agree with a scan of page 309 of the printed paper, on Wikisource: https://en.wikisource.org/wiki/Page:Cathode_Rays.pdf/17, accessed 20 December 2026. The last row prints F as 1×10^10.
+
 The book reference is `thomson1897` in `refs/thomson1897.yaml`.
 
 - `extract/electric.csv` is the table of the electric and magnetic deflexions (7 rows).
