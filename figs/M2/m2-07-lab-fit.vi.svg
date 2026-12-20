@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="383.73pt" height="133.07pt" viewBox="0 0 383.73 133.07">
 <!-- figure m2-07-lab-fit from figs/M2/m2-07-lab-fit.py, function labfit; fig:trw-lab-fit -->
-<metadata id="m3-figure">{"name": "m2-07-lab-fit", "source": "figs/M2/m2-07-lab-fit.py", "function": "labfit", "labels": ["fig:trw-lab-fit"], "sha256": "82e631165e4ad7aa19c83fe2283e643876edea5cdd0f56d6e5d9d0619a6b3a46", "alt": "Simulated readings, not a measurement. (a) A graph against the ratio of the impedances on a log scale from 0.25 to 4. A falling curve of the transmission coefficient goes from about 1.6 to 0.4, and a falling curve of the reflection coefficient from about 0.6 to minus 0.6. Four points with small error bars lie just below the transmission curve, and four lie just inside the reflection curve, nearer to zero. (b) The transmission minus the reflection coefficient for the runs 1 to 4, between 0.95 and 0.97, each below a solid line at 1 and near a dashed line at 0.96."}</metadata>
+<metadata id="m3-figure">{"name": "m2-07-lab-fit", "source": "figs/M2/m2-07-lab-fit.py", "function": "labfit", "labels": ["fig:trw-lab-fit"], "sha256": "20ca9b6afe410915e815e42602dc226f9224e9daa3721537b8390ddb7aa534c5", "alt": "Simulated readings, not a measurement. (a) A graph against the ratio of the impedances on a log scale from 0.25 to 4. A falling curve of the transmission coefficient goes from about 1.6 to 0.4, and a falling curve of the reflection coefficient from about 0.6 to minus 0.6. Four points with small error bars lie just below the transmission curve, and four lie just inside the reflection curve, nearer to zero. (b) The transmission minus the reflection coefficient for the runs 1 to 4, between 0.95 and 0.97, each below a solid line at 1 and near a dashed line at 0.96."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -310,6 +310,8 @@
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 246.93 -29.51 L 249.93 -29.51 " transform="matrix(0.993, 0, 0, -0.993, -3.157, 2.229)"/>
 <path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 248.43 -29.51 L 347.76 -29.51 " transform="matrix(0.993, 0, 0, -0.993, -3.157, 2.229)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 248.43 -56.24 L 347.76 -56.24 " transform="matrix(0.993, 0, 0, -0.993, -3.157, 2.229)"/>
+<path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 298.09 -75.63 L 298.09 -60.18 " transform="matrix(0.993, 0, 0, -0.993, -3.157, 2.229)"/>
+<path fill="#1f2328" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 3.4 0 L 0.83 0.93 L 1.68 0 L 0.83 -0.93 Z M 3.4 0 " transform="matrix(0, -0.993, -0.993, 0, 292.869, 63.536)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 260.85 -72.4 L 260.85 -53.49 " transform="matrix(0.993, 0, 0, -0.993, -3.157, 2.229)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 259.34 -72.4 L 262.35 -72.4 " transform="matrix(0.993, 0, 0, -0.993, -3.157, 2.229)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 259.34 -53.49 L 262.35 -53.49 " transform="matrix(0.993, 0, 0, -0.993, -3.157, 2.229)"/>
@@ -387,17 +389,17 @@
 <use xlink:href="#glyph-1-3" x="267.446" y="11.752"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-16" x="300.349" y="52.898"/>
-<use xlink:href="#glyph-3-17" x="303.162" y="52.898"/>
-<use xlink:href="#glyph-3-18" x="306.475" y="52.898"/>
-<use xlink:href="#glyph-3-13" x="311.203" y="52.898"/>
-<use xlink:href="#glyph-3-19" x="316.029" y="52.898"/>
+<use xlink:href="#glyph-3-16" x="273.48" y="83.379"/>
+<use xlink:href="#glyph-3-17" x="276.294" y="83.379"/>
+<use xlink:href="#glyph-3-18" x="279.606" y="83.379"/>
+<use xlink:href="#glyph-3-13" x="284.334" y="83.379"/>
+<use xlink:href="#glyph-3-19" x="289.16" y="83.379"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-20" x="322.707" y="52.898"/>
-<use xlink:href="#glyph-3-21" x="327.097" y="52.898"/>
-<use xlink:href="#glyph-3-13" x="329.51" y="52.898"/>
-<use xlink:href="#glyph-3-22" x="334.336" y="52.898"/>
+<use xlink:href="#glyph-3-20" x="295.838" y="83.379"/>
+<use xlink:href="#glyph-3-21" x="300.228" y="83.379"/>
+<use xlink:href="#glyph-3-13" x="302.641" y="83.379"/>
+<use xlink:href="#glyph-3-22" x="307.467" y="83.379"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-0" x="270.951" y="125.02"/>

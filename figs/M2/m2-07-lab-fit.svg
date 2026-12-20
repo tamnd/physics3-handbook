@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.06pt" height="133.3pt" viewBox="0 0 374.06 133.3">
 <!-- figure m2-07-lab-fit from figs/M2/m2-07-lab-fit.py, function labfit; fig:trw-lab-fit -->
-<metadata id="m3-figure">{"name": "m2-07-lab-fit", "source": "figs/M2/m2-07-lab-fit.py", "function": "labfit", "labels": ["fig:trw-lab-fit"], "sha256": "82e631165e4ad7aa19c83fe2283e643876edea5cdd0f56d6e5d9d0619a6b3a46", "alt": "Simulated readings, not a measurement. (a) A graph against the ratio of the impedances on a log scale from 0.25 to 4. A falling curve of the transmission coefficient goes from about 1.6 to 0.4, and a falling curve of the reflection coefficient from about 0.6 to minus 0.6. Four points with small error bars lie just below the transmission curve, and four lie just inside the reflection curve, nearer to zero. (b) The transmission minus the reflection coefficient for the runs 1 to 4, between 0.95 and 0.97, each below a solid line at 1 and near a dashed line at 0.96."}</metadata>
+<metadata id="m3-figure">{"name": "m2-07-lab-fit", "source": "figs/M2/m2-07-lab-fit.py", "function": "labfit", "labels": ["fig:trw-lab-fit"], "sha256": "20ca9b6afe410915e815e42602dc226f9224e9daa3721537b8390ddb7aa534c5", "alt": "Simulated readings, not a measurement. (a) A graph against the ratio of the impedances on a log scale from 0.25 to 4. A falling curve of the transmission coefficient goes from about 1.6 to 0.4, and a falling curve of the reflection coefficient from about 0.6 to minus 0.6. Four points with small error bars lie just below the transmission curve, and four lie just inside the reflection curve, nearer to zero. (b) The transmission minus the reflection coefficient for the runs 1 to 4, between 0.95 and 0.97, each below a solid line at 1 and near a dashed line at 0.96."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -301,6 +301,8 @@
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 246.93 -29.51 L 249.93 -29.51 " transform="matrix(0.995, 0, 0, -0.995, -3.853, 2.23)"/>
 <path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 248.43 -29.51 L 347.76 -29.51 " transform="matrix(0.995, 0, 0, -0.995, -3.853, 2.23)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 248.43 -56.24 L 347.76 -56.24 " transform="matrix(0.995, 0, 0, -0.995, -3.853, 2.23)"/>
+<path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 298.09 -75.63 L 298.09 -60.18 " transform="matrix(0.995, 0, 0, -0.995, -3.853, 2.23)"/>
+<path fill="#1f2328" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 3.4 0 L 0.83 0.94 L 1.68 0 L 0.83 -0.94 Z M 3.4 0 " transform="matrix(0, -0.995, -0.995, 0, 292.685, 63.643)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 260.85 -72.4 L 260.85 -53.49 " transform="matrix(0.995, 0, 0, -0.995, -3.853, 2.23)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 259.34 -72.4 L 262.35 -72.4 " transform="matrix(0.995, 0, 0, -0.995, -3.853, 2.23)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 259.34 -53.49 L 262.35 -53.49 " transform="matrix(0.995, 0, 0, -0.995, -3.853, 2.23)"/>
@@ -374,10 +376,10 @@
 <use xlink:href="#glyph-1-3" x="267.218" y="11.769"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-3" x="319.078" y="55.02"/>
-<use xlink:href="#glyph-3-4" x="326.125" y="55.02"/>
-<use xlink:href="#glyph-3-1" x="330.112" y="55.02"/>
-<use xlink:href="#glyph-3-9" x="334.188" y="55.02"/>
+<use xlink:href="#glyph-3-3" x="282.713" y="83.395"/>
+<use xlink:href="#glyph-3-4" x="289.759" y="83.395"/>
+<use xlink:href="#glyph-3-1" x="293.746" y="83.395"/>
+<use xlink:href="#glyph-3-9" x="297.823" y="83.395"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-0" x="276.504" y="125.233"/>
