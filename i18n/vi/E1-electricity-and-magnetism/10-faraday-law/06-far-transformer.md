@@ -1,7 +1,7 @@
 ---
 title: Máy biến áp
 source: content/E1-electricity-and-magnetism/10-faraday-law/06-far-transformer.md
-source_hash: "b4cba821"
+source_hash: "94847462"
 translator: agent:m1ch07
 reviewed_by: ""
 ---
@@ -16,9 +16,9 @@ Một máy biến áp gồm hai cuộn dây quấn trên một lõi sắt kín, 
 Một máy biến áp. Một cuộn sơ cấp $N_\text{p}$ vòng và một cuộn thứ cấp $N_\text{s}$ vòng được quấn trên một lõi sắt kín, làm bằng những lá mỏng cách điện. Dòng điện biến thiên trong cuộn sơ cấp tạo ra một từ thông biến thiên $\Phi_B$, từ thông này đi vòng quanh lõi và qua mọi vòng của cả hai cuộn dây.
 :::
 
-Coi các cuộn dây không có điện trở, và lõi không mất năng lượng. Đây là **máy biến áp** ở dạng lí tưởng. Khi đó, trong cuộn sơ cấp, điện áp của nguồn phải bằng suất điện động của cuộn dây tại mỗi thời điểm, có độ lớn $V_\text{p} = N_\text{p}\,\mathrm{d}\Phi_B/\mathrm{d}t$. Trong cuộn thứ cấp, suất điện động là $N_\text{s}\,\mathrm{d}\Phi_B/\mathrm{d}t$. Vậy tỉ số các điện áp bằng tỉ số số vòng:
+Coi các cuộn dây không có điện trở, và lõi không mất năng lượng. Đây là **máy biến áp** ở [dạng lí tưởng]{.idx key="máy biến áp!lí tưởng"}. Khi đó, trong cuộn sơ cấp, điện áp của nguồn phải bằng suất điện động của cuộn dây tại mỗi thời điểm, có độ lớn $V_\text{p} = N_\text{p}\,\mathrm{d}\Phi_B/\mathrm{d}t$. Trong cuộn thứ cấp, suất điện động là $N_\text{s}\,\mathrm{d}\Phi_B/\mathrm{d}t$. Vậy tỉ số các điện áp bằng tỉ số số vòng:
 $$ \frac{V_\text{s}}{V_\text{p}} = \frac{N_\text{s}}{N_\text{p}} . $$ {#eq:far-transformer}
-Một cuộn thứ cấp có nhiều vòng hơn cuộn sơ cấp làm tăng điện áp, và một cuộn có ít vòng hơn làm giảm điện áp. Với một dòng điện không đổi trong cuộn sơ cấp, từ thông không biến thiên, và cuộn thứ cấp hoàn toàn không có suất điện động. Một máy biến áp chỉ hoạt động với dòng điện xoay chiều, hoặc với một dòng điện biến thiên theo cách khác.
+Một cuộn thứ cấp có nhiều vòng hơn cuộn sơ cấp [làm tăng điện áp]{.idx key="máy biến áp!tăng áp"}, và một cuộn có ít vòng hơn [làm giảm điện áp]{.idx key="máy biến áp!hạ áp"}. Với một dòng điện không đổi trong cuộn sơ cấp, từ thông không biến thiên, và cuộn thứ cấp hoàn toàn không có suất điện động. Một máy biến áp chỉ hoạt động với dòng điện xoay chiều, hoặc với một dòng điện biến thiên theo cách khác.
 
 Cái gì quyết định các dòng điện? Máy biến áp lí tưởng không mất năng lượng, nên công suất đi vào bằng công suất đi ra, $V_\text{p}I_\text{p} = V_\text{s}I_\text{s}$, và tỉ số các dòng điện bằng nghịch đảo tỉ số số vòng. Định luật Lenz cho biết cơ chế. Khi không có tải, một dòng điện sơ cấp nhỏ tạo ra từ thông mà điện áp nguồn đòi hỏi. Khi cuộn thứ cấp đẩy một dòng điện chạy, từ trường của dòng điện đó chống lại sự biến thiên của từ thông. Từ thông vẫn phải cho suất điện động cân bằng với nguồn, nên cuộn sơ cấp lấy thêm dòng điện, cho tới khi từ trường thêm vào của nó triệt tiêu từ trường của dòng điện thứ cấp. Nguồn cảm nhận được tải qua lõi.
 
@@ -30,7 +30,7 @@ $$ \frac{\omega B_0A}{\sqrt2} = \frac{2\pi \times \qty{50}{Hz} \times \qty{4.8e-
 trên mỗi vòng. Vậy cuộn sơ cấp cần $230/0{,}1066 \approx 2160$ vòng, và cuộn thứ cấp cần $12/0{,}1066 \approx 113$ vòng. Ít vòng hơn ở cuộn sơ cấp sẽ đẩy sắt vượt quá từ trường đỉnh của nó. Một bóng đèn $\qty{24}{W}$ ở cuộn thứ cấp lấy $\qty{24}{W}/\qty{12}{V} = \qty{2.0}{A}$, và khi đó cuộn sơ cấp lấy $\qty{24}{W}/\qty{230}{V} = \qty{0.10}{A}$.
 :::
 
-Một máy biến áp thực mất một phần năng lượng. Từ thông biến thiên tạo ra các dòng điện Foucault trong sắt, đó là lí do lõi được làm bằng những lá mỏng cách điện, như trong @sec:far-eddy. Chương 11 tính các hao phí của một máy biến áp thực và đo một máy biến áp do bạn tự quấn.
+Một máy biến áp thực mất một phần năng lượng. Từ thông biến thiên tạo ra các [dòng điện Foucault]{.idx key="dòng điện xoáy!trong lõi máy biến áp"} trong sắt, đó là lí do lõi được làm bằng những lá mỏng cách điện, như trong @sec:far-eddy. Chương 11 tính các hao phí của một máy biến áp thực và đo một máy biến áp do bạn tự quấn.
 
 ## Lưới điện
 
@@ -42,7 +42,7 @@ $$ I^2R = (\qty{1.25e3}{A})^2 \times \qty{10}{\ohm} = \qty{16}{MW} , $$
 khoảng ba phần trăm công suất. Ở $\qty{20}{kV}$, điện áp của máy phát điện, dòng điện sẽ lớn gấp 20 lần và hao phí lớn gấp 400 lần, $\qty{6.3}{GW}$: lớn hơn cả công suất mà đường dây tải. Đường dây không thể hoạt động ở điện áp đó.
 :::
 
-Vì vậy lưới điện tăng điện áp ở nhà máy điện và giảm điện áp trở lại ở gần người dùng, qua nhiều bậc, @fig:far-grid. Vào những năm 1880, Thomas Edison xây dựng các mạng điện dùng dòng điện một chiều ở khoảng \qty{110}{V}, các mạng này phải ở gần người dùng. Các mạng điện dùng dòng điện xoay chiều và máy biến áp, do George Westinghouse xây dựng với các bằng sáng chế của Nikola Tesla và những người khác, có thể truyền điện đi xa, và tới những năm 1890 dòng điện xoay chiều đã thắng. Ngày nay các đường dây dài nhất tải dòng điện một chiều ở điện áp tới khoảng \qty{1100}{kV}, vì nó hao phí ít hơn trên một đường cáp dài. Ở mỗi đầu của một đường dây như vậy, các bộ biến đổi điện tử đổi dòng xoay chiều thành dòng một chiều và ngược lại, và vẫn là các máy biến áp tạo ra điện áp cao.
+Vì vậy [lưới điện]{.idx} tăng điện áp ở nhà máy điện và giảm điện áp trở lại ở gần người dùng, qua nhiều bậc, @fig:far-grid. Vào những năm 1880, [Thomas Edison]{.idx key="Edison, Thomas"} xây dựng các mạng điện dùng dòng điện một chiều ở khoảng \qty{110}{V}, các mạng này phải ở gần người dùng. Các mạng điện dùng dòng điện xoay chiều và máy biến áp, do George Westinghouse xây dựng với các bằng sáng chế của Nikola Tesla và những người khác, có thể truyền điện đi xa, và tới những năm 1890 dòng điện xoay chiều đã thắng. Ngày nay các đường dây dài nhất tải dòng điện một chiều ở điện áp tới khoảng \qty{1100}{kV}, vì nó hao phí ít hơn trên một đường cáp dài. Ở mỗi đầu của một đường dây như vậy, các bộ biến đổi điện tử đổi dòng xoay chiều thành dòng một chiều và ngược lại, và vẫn là các máy biến áp tạo ra điện áp cao.
 
 ::: figure fig:far-grid {fig=e1-10-grid width=1}
 Từ nhà máy điện tới ổ cắm. Một máy phát điện cho khoảng \qty{20}{kV}. Một máy biến áp tăng nó lên \qty{400}{kV} cho các đường dây dài. Các trạm biến áp hạ nó xuống \qty{110}{kV} và \qty{20}{kV} cho một vùng và một thị trấn, và một máy biến áp trên phố cho \qty{230}{V} tới các nhà. Dòng điện trong mỗi phần tỉ lệ nghịch với điện áp.

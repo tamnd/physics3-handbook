@@ -1,14 +1,14 @@
 ---
 title: Dòng điện dịch
 source: content/E1-electricity-and-magnetism/12-maxwell-equations/01-mxw-displacement.md
-source_hash: "c61158fb"
+source_hash: "e140a495"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
 
-Định luật Ampère (@law:bsv-ampere) cho từ trường của các dòng điện không đổi. Với một vòng kín $C$ và một mặt $S$ bất kì có bờ là $C$,
+[Định luật Ampère]{.idx key="định luật Ampère!cho tụ điện đang nạp"} (@law:bsv-ampere) cho từ trường của các dòng điện không đổi. Với một vòng kín $C$ và một mặt $S$ bất kì có bờ là $C$,
 $$ \oint_C \mathbf{B}\cdot\mathrm{d}\boldsymbol{\ell} = \mu_0 I_\text{enc} , $$ {#eq:mxw-ampere}
-trong đó $I_\text{enc}$ là dòng điện qua $S$. Chiều đi quanh $C$ và pháp tuyến của $S$ gắn với nhau theo quy tắc bàn tay phải. Trong mục này, chúng ta tìm chỗ định luật này sai, và cách Maxwell sửa nó.
+trong đó $I_\text{enc}$ là dòng điện qua $S$. Chiều đi quanh $C$ và pháp tuyến của $S$ gắn với nhau theo quy tắc bàn tay phải. Trong mục này, chúng ta tìm chỗ định luật này sai, và cách [Maxwell]{.idx key="Maxwell, James Clerk"} sửa nó.
 
 ## Vì sao mặt không quan trọng
 
@@ -78,7 +78,7 @@ Dòng điện đi vào theo dây đến tâm của bản và tỏa ra để nạ
 
 ## Từ trường giữa hai bản
 
-Bây giờ chúng ta dùng định luật mới. Lấy một tụ điện có bản tròn bán kính $R$, một khe hẹp, và một dòng điện $I$ nạp cho nó. Ở xa các mép, điện trường giữa hai bản là đều, $E = Q/(\varepsilon_0\pi R^2)$, và nó tăng theo thời gian. @fig:mxw-charging cho thấy điện trường và từ trường mà định luật mới tiên đoán.
+Bây giờ chúng ta dùng định luật mới. Lấy một [tụ điện có bản tròn]{.idx key="tụ điện!từ trường bên trong"} bán kính $R$, một khe hẹp, và một dòng điện $I$ nạp cho nó. Ở xa các mép, điện trường giữa hai bản là đều, $E = Q/(\varepsilon_0\pi R^2)$, và nó tăng theo thời gian. @fig:mxw-charging cho thấy điện trường và từ trường mà định luật mới tiên đoán.
 
 ::: figure fig:mxw-charging {fig=e1-12-charging width=1 interactive=charging-capacitor}
 Một tụ điện có bản tròn bán kính $R$ trong khi một dòng điện $I$ nạp cho nó. (a) Nhìn từ bên cạnh: các đường sức của $\mathbf{E}$ giữa hai bản, và một đường tròn bán kính $r$ trong mặt phẳng giữa. (b) Nhìn dọc theo trục, trong mặt phẳng giữa: $\mathbf{E}$ hướng vào trong trang và tăng dần, và các đường sức của $\mathbf{B}$ là những đường tròn quanh trục, sát nhau hơn ở gần mép. Trên trang web, một thanh trượt đặt tốc độ nạp, và các đường tròn của $\mathbf{B}$ tăng theo nó.
@@ -118,7 +118,7 @@ Từ trường của Trái Đất, khoảng \qty{50}{\mu T}, lớn hơn 25 000 l
 Từ trường này nhỏ, nên khó kiểm tra trực tiếp.
 
 ::: experiment xp:mxw-bartlett-corle (Từ trường bên trong một tụ điện đang nạp)
-Năm 1985, Bartlett và Corle đo từ trường bên trong một tụ điện tròn, mỏng trong khi nó đang nạp. Họ thấy rằng từ trường tăng tỉ lệ với khoảng cách đến trục, như @eq:mxw-b-inside nói, và hệ số góc đo được khớp với tiên đoán trong phạm vi 5 phần trăm [@bartlett1985].
+Năm 1985, [Bartlett]{.idx key="Bartlett, D. F."} và [Corle]{.idx key="Corle, T. R."} đo từ trường bên trong một tụ điện tròn, mỏng trong khi nó đang nạp. Họ thấy rằng từ trường tăng tỉ lệ với khoảng cách đến trục, như @eq:mxw-b-inside nói, và hệ số góc đo được khớp với tiên đoán trong phạm vi 5 phần trăm [@bartlett1985].
 :::
 
 Bằng chứng mạnh nhất cho dòng điện dịch đến sớm hơn và ít trực tiếp hơn: các sóng của Chương 13, vốn chỉ tồn tại nhờ nó.

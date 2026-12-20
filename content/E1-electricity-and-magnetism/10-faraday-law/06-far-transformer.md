@@ -12,9 +12,9 @@ A transformer is two coils wound on one closed core of iron, @fig:far-transforme
 A transformer. A primary coil of $N_\text{p}$ turns and a secondary coil of $N_\text{s}$ turns are wound on one closed core of iron, made of thin insulated sheets. The changing current in the primary makes a changing flux $\Phi_B$, which goes round the core and through every turn of both coils.
 :::
 
-Take the coils to have no resistance, and the core to lose no energy. This is the **transformer** in its ideal form. In the primary, the voltage of the supply must then equal the emf of the coil at each instant, $V_\text{p} = N_\text{p}\,\mathrm{d}\Phi_B/\mathrm{d}t$ in size. In the secondary, the emf is $N_\text{s}\,\mathrm{d}\Phi_B/\mathrm{d}t$. So the voltages are in the ratio of the turns:
+Take the coils to have no resistance, and the core to lose no energy. This is the **transformer** in its [ideal form]{.idx key="transformer!ideal"}. In the primary, the voltage of the supply must then equal the emf of the coil at each instant, $V_\text{p} = N_\text{p}\,\mathrm{d}\Phi_B/\mathrm{d}t$ in size. In the secondary, the emf is $N_\text{s}\,\mathrm{d}\Phi_B/\mathrm{d}t$. So the voltages are in the ratio of the turns:
 $$ \frac{V_\text{s}}{V_\text{p}} = \frac{N_\text{s}}{N_\text{p}} . $$ {#eq:far-transformer}
-A secondary with more turns than the primary steps the voltage up, and one with fewer turns steps it down. With a steady current in the primary the flux does not change, and the secondary gets no emf at all. A transformer works only with AC, or with a current that changes in some other way.
+A secondary with more turns than the primary [steps the voltage up]{.idx key="transformer!step-up"}, and one with fewer turns [steps it down]{.idx key="transformer!step-down"}. With a steady current in the primary the flux does not change, and the secondary gets no emf at all. A transformer works only with AC, or with a current that changes in some other way.
 
 What fixes the currents? The ideal transformer loses no energy, so the power that goes in equals the power that comes out, $V_\text{p}I_\text{p} = V_\text{s}I_\text{s}$, and the currents are in the inverse ratio of the turns. Lenz's law gives the mechanism. With no load, a small primary current makes the flux that the supply voltage needs. When the secondary drives a current, the field of that current opposes the change of the flux. The flux must still give the emf that balances the supply, so the primary takes more current, until its extra field cancels the field of the secondary current. The supply feels the load through the core.
 
@@ -26,7 +26,7 @@ $$ \frac{\omega B_0A}{\sqrt2} = \frac{2\pi \times \qty{50}{Hz} \times \qty{4.8e-
 per turn. So the primary needs $230/0.1066 \approx 2160$ turns, and the secondary $12/0.1066 \approx 113$ turns. Fewer turns on the primary would drive the iron past its peak field. A lamp of $\qty{24}{W}$ on the secondary takes $\qty{24}{W}/\qty{12}{V} = \qty{2.0}{A}$, and the primary then takes $\qty{24}{W}/\qty{230}{V} = \qty{0.10}{A}$.
 :::
 
-A real transformer loses some energy. The changing flux makes eddy currents in the iron, which is why the core is made of thin insulated sheets, as in @sec:far-eddy. Chapter 11 counts the losses of a real transformer and measures a transformer that you wind yourself.
+A real transformer loses some energy. The changing flux makes [eddy currents]{.idx key="eddy current!in a transformer core"} in the iron, which is why the core is made of thin insulated sheets, as in @sec:far-eddy. Chapter 11 counts the losses of a real transformer and measures a transformer that you wind yourself.
 
 ## The grid
 
@@ -38,7 +38,7 @@ $$ I^2R = (\qty{1.25e3}{A})^2 \times \qty{10}{\ohm} = \qty{16}{MW} , $$
 about three percent of the power. At $\qty{20}{kV}$, the voltage of the generator, the current would be 20 times as large and the loss 400 times as large, $\qty{6.3}{GW}$: more than the power that the line carries. The line cannot work at that voltage.
 :::
 
-So the grid steps the voltage up at the power station and down again near the users, in several steps, @fig:far-grid. In the 1880s Thomas Edison built power networks with direct current at about \qty{110}{V}, which had to be near their users. Networks with AC and transformers, built by George Westinghouse with the patents of Nikola Tesla and others, could send the power far, and by the 1890s AC had won. Today the longest lines carry direct current at voltages up to about \qty{1100}{kV}, which loses less in a long cable. At each end of such a line, electronic converters change AC to DC and back, and transformers still make the high voltage.
+So the [grid]{.idx key="power grid"} steps the voltage up at the power station and down again near the users, in several steps, @fig:far-grid. In the 1880s [Thomas Edison]{.idx key="Edison, Thomas"} built power networks with direct current at about \qty{110}{V}, which had to be near their users. Networks with AC and transformers, built by [George Westinghouse]{.idx key="Westinghouse, George"} with the patents of [Nikola Tesla]{.idx key="Tesla, Nikola"} and others, could send the power far, and by the 1890s AC had won. Today the longest lines carry direct current at voltages up to about \qty{1100}{kV}, which loses less in a long cable. At each end of such a line, electronic converters change AC to DC and back, and transformers still make the high voltage.
 
 ::: figure fig:far-grid {fig=e1-10-grid width=1}
 From the power station to the socket. A generator gives about \qty{20}{kV}. A transformer steps it up to \qty{400}{kV} for the long lines. Substations step it down to \qty{110}{kV} and \qty{20}{kV} for a region and a town, and a transformer in the street gives \qty{230}{V} for the houses. The current in each part is in the inverse ratio of the voltage.

@@ -2,7 +2,7 @@
 title: Induction
 ---
 
-In 1820 Oersted found that a current turns a compass needle: a current makes a magnetic field (Chapter 7). Many people then asked the reverse question. If a current makes a magnetic field, can a magnetic field make a current? Faraday tried for about ten years. He put strong magnets next to coils of wire and wires next to other wires with large currents, and he found nothing. A steady magnetic field, however strong, makes no current in a wire at rest. The answer, when he found it in 1831, was that the field must change.
+In 1820 [Oersted]{.idx key="Oersted, Hans Christian"} found that a current turns a compass needle: a current makes a magnetic field (Chapter 7). Many people then asked the reverse question. If a current makes a magnetic field, can a magnetic field make a current? [Faraday]{.idx key="Faraday, Michael"} tried for about ten years. He put strong magnets next to coils of wire and wires next to other wires with large currents, and he found nothing. A steady magnetic field, however strong, makes no current in a wire at rest. The answer, when he found it in 1831, was that the field must change.
 
 ## Faraday's experiments
 
@@ -19,23 +19,23 @@ A magnet and a coil joined to a meter. (a) The magnet moves toward the coil: the
 :::
 
 ::: experiment xp:far-faraday-1831 (Faraday's experiments of 1831)
-Faraday reported his experiments of August to November 1831 in the first series of his *Experimental Researches in Electricity*, read to the Royal Society on 24 November 1831 [@faraday1832]. With the iron ring he saw a swing of the needle when the current in the first coil started or stopped, and none while it was steady. With a bar magnet and a coil of wire on a paper tube he saw a swing when the magnet went in and a swing the other way when it came out. He saw none while the magnet rested in the coil. Each swing was larger when the magnet moved faster. He also turned a copper disc between the poles of a magnet and drew a steady current from its axle and its rim: the first generator. In Albany, New York, Joseph Henry found the same effects at about the same time, and published them in 1832.
+Faraday reported his experiments of August to November 1831 in the first series of his *Experimental Researches in Electricity*, read to the Royal Society on 24 November 1831 [@faraday1832]. With the iron ring he saw a swing of the needle when the current in the first coil started or stopped, and none while it was steady. With a bar magnet and a coil of wire on a paper tube he saw a swing when the magnet went in and a swing the other way when it came out. He saw none while the magnet rested in the coil. Each swing was larger when the magnet moved faster. He also turned a [copper disc]{.idx key="Faraday disc"} between the poles of a magnet and drew a steady current from its axle and its rim: the first generator. In Albany, New York, [Joseph Henry]{.idx key="Henry, Joseph"} found the same effects at about the same time, and published them in 1832.
 :::
 
 The experiments have three results. A current flows in a closed circuit when the magnetic field through it changes. The direction of the current depends on whether the field grows or falls. And a faster change gives a larger current. It does not matter what makes the field change: a current that starts, a magnet that moves, or a coil that moves past a magnet at rest. A current made in this way is an induced current, and the effect is **electromagnetic induction**.
 
-A current in a closed circuit needs something that pushes the charges round it. Chapter 6 calls the push of a battery its emf: the work that the battery does on each coulomb of charge that passes through it. In the same way, the emf $\mathcal{E}$ of a closed loop is the work done on each coulomb of charge by the forces that push it once round the loop. Its unit is the volt. An induced current is the sign of an induced emf. If the loop has the resistance $R$, the current is $I = \mathcal{E}/R$. If the loop is cut, no current flows, but the emf is still there, and a voltmeter across the cut measures it.
+A current in a closed circuit needs something that pushes the charges round it. Chapter 6 calls the push of a battery its emf: the work that the battery does on each coulomb of charge that passes through it. In the same way, the emf $\mathcal{E}$ of a closed loop is the work done on each coulomb of charge by the forces that push it once round the loop. Its unit is the volt. An induced current is the sign of an [induced emf]{.idx key="emf!induced"}. If the loop has the resistance $R$, the current is $I = \mathcal{E}/R$. If the loop is cut, no current flows, but the emf is still there, and a voltmeter across the cut measures it.
 
 ## Magnetic flux
 
-What exactly must change? Faraday described it with his lines of force: the emf in a loop depends on how fast the number of field lines that pass through the loop changes. Today we write the number of lines as a flux, as for the electric field in Chapter 3.
+What exactly must change? Faraday described it with his [lines of force]{.idx}: the emf in a loop depends on how fast the number of field lines that pass through the loop changes. Today we write the number of lines as a flux, as for the electric field in Chapter 3.
 
 ::: definition def:far-flux (Magnetic flux)
 Let $S$ be a surface with the unit normal $\hat{\mathbf{n}}$ at each point. The magnetic flux through $S$ is
 $$ \Phi_B = \int_S \mathbf{B}\cdot\hat{\mathbf{n}}\,\mathrm{d}A . $$ {#eq:far-flux}
 For a flat surface of area $A$ in a uniform field, whose normal makes the angle $\theta$ with $\mathbf{B}$,
 $$ \Phi_B = BA\cos\theta . $$ {#eq:far-flux-flat}
-The unit of the flux is the weber, $\qty{1}{Wb} = \qty{1}{T m^2}$.
+The unit of the flux is the [weber]{.idx}, $\qty{1}{Wb} = \qty{1}{T m^2}$.
 :::
 
 This is the **magnetic flux**, @fig:far-flux-def. It is built in the same way as the electric flux of @def:gau-flux, with $\mathbf{B}$ in place of $\mathbf{E}$. It is largest when the field crosses the surface at a right angle ($\theta = 0$), and zero when the field lies in the surface ($\theta = 90^\circ$). Its sign depends on the choice of $\hat{\mathbf{n}}$. A field of $\qty{0.20}{T}$, the field near the face of a strong small magnet, that crosses a coin of area $\qty{4.0}{cm^2}$ at a right angle gives the flux $\qty{0.20}{T} \times \qty{4.0e-4}{m^2} = \qty{8.0e-5}{Wb}$.
@@ -46,7 +46,7 @@ The magnetic flux through a flat surface of area $A$ in a uniform field. The uni
 
 A loop of wire is the edge of many surfaces: a flat one, and also any curved one, like a soap film that you blow into a bubble. Which surface gives the flux through the loop? The lines of $\mathbf{B}$ never start or end: the magnetic flux out of every closed surface is zero (@eq:bsv-gauss-b). Two surfaces with the same edge together make a closed surface. Every line that enters through one leaves through the other, so the two have the same flux. The flux through a loop is therefore the same for every surface that has the loop as its edge, and we may choose the simplest one.
 
-@eq:far-flux-flat shows three ways to change the flux through a loop: change $B$, change $A$, or change $\theta$. @fig:far-flux-ways shows each. In Faraday's ring the field changes. In the magnet and coil of @fig:far-magnet-coil the field through the coil changes because the magnet moves. A loop that grows or turns in a steady field changes its flux too, and @sec:far-motional shows that it gets an emf in the same way.
+@eq:far-flux-flat shows three ways to change the flux through a loop: change $B$, change $A$, or change $\theta$. @fig:far-flux-ways shows each. In [Faraday's ring]{.idx} the field changes. In the magnet and coil of @fig:far-magnet-coil the field through the coil changes because the magnet moves. A loop that grows or turns in a steady field changes its flux too, and @sec:far-motional shows that it gets an emf in the same way.
 
 ::: figure fig:far-flux-ways {fig=e1-10-flux-ways width=1}
 Three ways to change the flux through a loop. (a) The field changes: the current in a nearby magnet or coil grows. (b) The area changes: one side of the loop slides. (c) The angle changes: the loop turns in the field. Each gives an emf by Faraday's law.
@@ -54,7 +54,7 @@ Three ways to change the flux through a loop. (a) The field changes: the current
 
 ## The law
 
-Faraday's measurements, and all later ones, agree with one rule. It is called Faraday's law, although its sign is due to Lenz and its form to Neumann and Maxwell.
+Faraday's measurements, and all later ones, agree with one rule. It is called Faraday's law, although its sign is due to Lenz and its form to [Neumann]{.idx key="Neumann, Franz"} and [Maxwell]{.idx key="Maxwell, James Clerk"}.
 
 ::: law law:far-faraday (Faraday's law) {evidence=xp:far-faraday-1831 lean="none: an empirical law; the evidence is the experiments of this section and every generator and transformer"}
 The emf round a closed loop equals minus the rate of change of the magnetic flux through the loop:
@@ -68,7 +68,7 @@ Check the units. From the magnetic force $F = qvB$, $\qty{1}{T} = \qty{1}{N s/(C
 
 A coil of $N$ turns is $N$ loops in series. The same flux $\Phi_B$ passes through each turn, and the emfs of the turns add:
 $$ \mathcal{E} = -N\frac{\mathrm{d}\Phi_B}{\mathrm{d}t} . $$ {#eq:far-faraday-n}
-The product $N\Phi_B$ is the flux linkage of the coil. This is why practical coils have many turns: the emf grows in proportion to $N$.
+The product $N\Phi_B$ is the [flux linkage]{.idx} of the coil. This is why practical coils have many turns: the emf grows in proportion to $N$.
 
 Faraday's law has a simple consequence for a pulse. Integrate @eq:far-faraday-n over the time from $t_1$ to $t_2$:
 $$ \int_{t_1}^{t_2} \mathcal{E}\,\mathrm{d}t = -N\left[\Phi_B(t_2) - \Phi_B(t_1)\right] . $$ {#eq:far-pulse}

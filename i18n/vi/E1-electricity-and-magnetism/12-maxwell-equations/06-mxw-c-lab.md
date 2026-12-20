@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: tốc độ ánh sáng trên bàn học"
 source: content/E1-electricity-and-magnetism/12-maxwell-equations/06-mxw-c-lab.md
-source_hash: "cef82908"
+source_hash: "988896cb"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Bài thực hành này không dùng dụng cụ riêng nào. Nếu bạn làm l�
 
 ## Sự lan truyền của độ bất định
 
-Kết quả phụ thuộc vào hai đại lượng đầu vào qua các lũy thừa, $c_\text{lab} = \varepsilon_0^{-1/2}\mu_0^{-1/2}$. Với một tích các lũy thừa, độ bất định tương đối của kết quả suy ra từ độ bất định tương đối của các đầu vào. Ta dùng phương pháp delta của thống kê (math3:P2, Chương 2).
+Kết quả phụ thuộc vào hai đại lượng đầu vào qua các lũy thừa, $c_\text{lab} = \varepsilon_0^{-1/2}\mu_0^{-1/2}$. Với một tích các lũy thừa, độ bất định tương đối của kết quả suy ra từ độ bất định tương đối của các đầu vào. Ta dùng [phương pháp delta]{.idx} của thống kê (math3:P2, Chương 2).
 
 ::: derivation der:mxw-c-uncertainty (Độ bất định của tốc độ)
 Lấy logarit: $\ln c_\text{lab} = -\tfrac12\ln\varepsilon_0 - \tfrac12\ln\mu_0$. Một thay đổi nhỏ $\delta\varepsilon_0$ làm $\ln\varepsilon_0$ thay đổi $\delta\varepsilon_0/\varepsilon_0$, nên nó làm $\ln c_\text{lab}$, tức là thay đổi tương đối của $c_\text{lab}$, thay đổi $-\tfrac12 u_\varepsilon$. Tương tự, $\delta\mu_0$ làm nó thay đổi $-\tfrac12 u_\mu$. Hai bài thực hành tách biệt nhau, nên sai số của chúng độc lập, và các sai số độc lập cộng theo bình phương:

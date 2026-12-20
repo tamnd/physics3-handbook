@@ -1,12 +1,12 @@
 ---
 title: Bốn phương trình
 source: content/E1-electricity-and-magnetism/12-maxwell-equations/02-mxw-equations.md
-source_hash: "88de066e"
+source_hash: "db683445"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
 
-Với dòng điện dịch, bốn định luật mô tả mọi điện trường và từ trường của tập này. Chúng ta đã gặp ba định luật: định luật Gauss ở Chương 3, định luật Gauss cho từ trường ở Chương 8, và định luật Faraday ở Chương 10. Định luật thứ tư là định luật Ampère-Maxwell của @sec:mxw-displacement. Cùng nhau, chúng là **các phương trình Maxwell**. Trong mục này, chúng ta viết chúng cho các vòng và các mặt, rồi cho các điểm, và sau đó liệt kê các thí nghiệm kiểm chứng chúng.
+Với dòng điện dịch, bốn định luật mô tả mọi điện trường và từ trường của tập này. Chúng ta đã gặp ba định luật: định luật Gauss ở Chương 3, [định luật Gauss cho từ trường]{.idx key="định luật Gauss!cho từ trường"} ở Chương 8, và định luật Faraday ở Chương 10. Định luật thứ tư là định luật Ampère-Maxwell của @sec:mxw-displacement. Cùng nhau, chúng là **các phương trình Maxwell**. Trong mục này, chúng ta viết chúng cho các vòng và các mặt, rồi cho các điểm, và sau đó liệt kê các thí nghiệm kiểm chứng chúng.
 
 ## Bốn định luật ở dạng tích phân
 
@@ -44,7 +44,7 @@ Bốn phương trình cho biết điện tích và dòng điện tạo ra các t
 
 ## Từ vòng đến điểm {#sec:mxw-differential}
 
-Mỗi định luật ở dạng tích phân nói về cả một mặt hoặc cả một vòng. Để có một định luật tại một điểm, chúng ta thu nhỏ mặt hoặc vòng về điểm đó. Với một mặt kín, Chương 3 đã làm việc này bằng divergence (@def:gau-divergence) và định lí divergence (@thm:gau-div-theorem). Với một vòng, chúng ta cần một loại đạo hàm thứ hai của một trường, là rôta, mà Chương 8 đã định nghĩa (@def:bsv-curl). Ở đây chúng ta nhắc lại nó.
+Mỗi định luật ở [dạng tích phân]{.idx key="các phương trình Maxwell!dạng tích phân"} nói về cả một mặt hoặc cả một vòng. Để có một định luật tại một điểm, chúng ta thu nhỏ mặt hoặc vòng về điểm đó. Với một mặt kín, Chương 3 đã làm việc này bằng divergence (@def:gau-divergence) và định lí divergence (@thm:gau-div-theorem). Với một vòng, chúng ta cần một loại đạo hàm thứ hai của một trường, là rôta, mà Chương 8 đã định nghĩa (@def:bsv-curl). Ở đây chúng ta nhắc lại nó.
 
 ::: remark rem:mxw-curl (Rôta)
 Lấy một điểm $P$, một vectơ đơn vị $\hat{\mathbf{n}}$, và một vòng phẳng nhỏ quanh $P$ vuông góc với $\hat{\mathbf{n}}$, có diện tích $\Delta A$ và chiều theo quy tắc bàn tay phải. Rôta của một trường $\mathbf{F}$ là vectơ $\nabla\times\mathbf{F}$ có thành phần dọc theo $\hat{\mathbf{n}}$ bằng lưu số trên một đơn vị diện tích,
@@ -68,7 +68,7 @@ Math 3.0 cho chứng minh (math3:N2, Chương 15). Với hai định lí này, m
 
 *Không có từ tích.* Theo cùng cách đó, $\int_V \nabla\cdot\mathbf{B}\,\mathrm{d}V = 0$ với mọi miền, nên $\nabla\cdot\mathbf{B} = 0$.
 
-*Định luật Faraday.* Định lí Stokes biến lưu số của $\mathbf{E}$ thành $\int_S (\nabla\times\mathbf{E})\cdot\mathrm{d}\mathbf{A}$. Với một mặt đứng yên, $\mathrm{d}\Phi_B/\mathrm{d}t = \int_S (\partial\mathbf{B}/\partial t)\cdot\mathrm{d}\mathbf{A}$. Hai tích phân mặt bằng nhau với mọi mặt, nên $\nabla\times\mathbf{E} = -\partial\mathbf{B}/\partial t$.
+*Định luật Faraday.* [Định lí Stokes]{.idx key="định lí Stokes"} biến lưu số của $\mathbf{E}$ thành $\int_S (\nabla\times\mathbf{E})\cdot\mathrm{d}\mathbf{A}$. Với một mặt đứng yên, $\mathrm{d}\Phi_B/\mathrm{d}t = \int_S (\partial\mathbf{B}/\partial t)\cdot\mathrm{d}\mathbf{A}$. Hai tích phân mặt bằng nhau với mọi mặt, nên $\nabla\times\mathbf{E} = -\partial\mathbf{B}/\partial t$.
 
 *Định luật Ampère-Maxwell.* Dòng điện qua $S$ là $\int_S \mathbf{J}\cdot\mathrm{d}\mathbf{A}$, với mật độ dòng điện $\mathbf{J}$ của Chương 6. Định lí Stokes ở vế trái và cùng bước đó cho $\Phi_E$ cho
 $$ \int_S (\nabla\times\mathbf{B})\cdot\mathrm{d}\mathbf{A} = \int_S \left(\mu_0\mathbf{J} + \mu_0\varepsilon_0\frac{\partial\mathbf{E}}{\partial t}\right)\cdot\mathrm{d}\mathbf{A} $$
@@ -80,7 +80,7 @@ $$ \nabla\cdot\mathbf{E} = \frac{\rho}{\varepsilon_0} , $$ {#eq:mxw-diff-gauss}
 $$ \nabla\cdot\mathbf{B} = 0 , $$ {#eq:mxw-diff-no-monopole}
 $$ \nabla\times\mathbf{E} = -\frac{\partial\mathbf{B}}{\partial t} , $$ {#eq:mxw-diff-faraday}
 $$ \nabla\times\mathbf{B} = \mu_0\mathbf{J} + \mu_0\varepsilon_0\frac{\partial\mathbf{E}}{\partial t} . $$ {#eq:mxw-diff-ampere}
-Dạng tích phân là dạng nên dùng khi một tính đối xứng làm cho trường như nhau trên một mặt hoặc dọc theo một vòng, như ở Chương 3 và Chương 8. Dạng vi phân là dạng nên dùng cho một trường thay đổi từ điểm này sang điểm khác, và nó là điểm xuất phát của Chương 13. Bảng dưới đây đặt hai dạng cạnh nhau.
+Dạng tích phân là dạng nên dùng khi một tính đối xứng làm cho trường như nhau trên một mặt hoặc dọc theo một vòng, như ở Chương 3 và Chương 8. [Dạng vi phân]{.idx key="các phương trình Maxwell!dạng vi phân"} là dạng nên dùng cho một trường thay đổi từ điểm này sang điểm khác, và nó là điểm xuất phát của Chương 13. Bảng dưới đây đặt hai dạng cạnh nhau.
 
 | Định luật | Dạng tích phân | Dạng vi phân | Bằng lời |
 | --- | --- | --- | --- |
@@ -115,11 +115,11 @@ Mỗi phương trình là bản tóm tắt của các thí nghiệm, và mỗi p
 Một phép thử cho mỗi phương trình. (a) Định luật Gauss: hai vỏ kim loại, vỏ này nằm trong vỏ kia. Vỏ ngoài được nối với một điện áp cao, và một máy dò trên vỏ trong không thấy trường nào. (b) Không có từ tích: một thanh nam châm bẻ làm đôi cho hai nam châm, mỗi nam châm có một cực bắc và một cực nam. (c) Định luật Faraday: một nam châm rơi chậm qua một ống đồng, vì nó tạo ra các dòng điện chạy vòng quanh ống. (d) Định luật Ampère-Maxwell: một cuộn dây nhỏ trong khe của một tụ điện đang nạp thu được từ trường ở đó.
 :::
 
-- Định luật Gauss suy ra từ định luật tỉ lệ nghịch với bình phương khoảng cách của Coulomb (@sec:gau-law). Williams, Faller và Hill không thấy trường nào bên trong một vỏ mang điện, nên định luật đúng với độ chính xác tốt hơn một phần $10^{15}$ (@xp:gau-williams). Thùng đá của Faraday ở Chương 3 (@lab:gau-ice-pail) kiểm chứng định luật trên bàn.
-- Không có từ tích. Mỗi nam châm từng bị cắt đều cho hai nam châm, mỗi nam châm có hai cực. Các cuộc tìm kiếm trong tia vũ trụ, trong đá cổ và ở các máy va chạm hạt chưa tìm thấy hạt nào có từ tích. Một máy dò đã thấy một sự kiện vào năm 1982 trông giống một hạt như thế [@cabrera1982], và chưa có máy dò nào thấy sự kiện thứ hai.
+- Định luật Gauss suy ra từ định luật tỉ lệ nghịch với bình phương khoảng cách của Coulomb (@sec:gau-law). [Williams]{.idx key="Williams, E. R."}, [Faller]{.idx key="Faller, J. E."} và [Hill]{.idx key="Hill, H. A."} không thấy trường nào bên trong một vỏ mang điện, nên định luật đúng với độ chính xác tốt hơn một phần $10^{15}$ (@xp:gau-williams). [Thùng đá]{.idx key="thí nghiệm thùng đá"} của Faraday ở Chương 3 (@lab:gau-ice-pail) kiểm chứng định luật trên bàn.
+- Không có từ tích. Mỗi nam châm từng bị cắt đều cho hai nam châm, mỗi nam châm có hai cực. Các [cuộc tìm kiếm]{.idx key="đơn cực từ!tìm kiếm"} trong tia vũ trụ, trong đá cổ và ở các máy va chạm hạt chưa tìm thấy hạt nào có từ tích. Một máy dò đã thấy một sự kiện vào năm 1982 trông giống một hạt như thế [@cabrera1982], và chưa có máy dò nào thấy sự kiện thứ hai.
 - Định luật Faraday. Mỗi máy phát điện và máy biến áp đều kiểm chứng nó. Trong bài thí nghiệm tại nhà của Chương 10, một nam châm rơi chậm qua một ống đồng, vì các dòng điện mà thông lượng biến thiên của nó tạo ra trong ống đẩy lên nó.
-- Định luật Ampère-Maxwell. Số hạng dòng điện được kiểm chứng bằng từ trường của một cuộn dây và bằng lực giữa các cuộn dây của cân dòng điện (@xp:bsv-current-balance). Số hạng dịch được kiểm chứng bằng từ trường bên trong một tụ điện đang nạp (@xp:mxw-bartlett-corle) và bằng sự tồn tại của sóng điện từ, mà Hertz tạo ra năm 1888 (Chương 13). Các phương trình cho các sóng này tốc độ $1/\sqrt{\mu_0\varepsilon_0}$, và các phép đo chỉ dùng điện tích và dòng điện cho tốc độ ánh sáng ứng với nó (@xp:mxw-weber-kohlrausch, @lab:mxw-speed-of-light).
+- Định luật Ampère-Maxwell. Số hạng dòng điện được kiểm chứng bằng từ trường của một cuộn dây và bằng lực giữa các cuộn dây của [cân dòng điện]{.idx} (@xp:bsv-current-balance). Số hạng dịch được kiểm chứng bằng từ trường bên trong một tụ điện đang nạp (@xp:mxw-bartlett-corle) và bằng sự tồn tại của sóng điện từ, mà Hertz tạo ra năm 1888 (Chương 13). Các phương trình cho các sóng này tốc độ $1/\sqrt{\mu_0\varepsilon_0}$, và các phép đo chỉ dùng điện tích và dòng điện cho tốc độ ánh sáng ứng với nó (@xp:mxw-weber-kohlrausch, @lab:mxw-speed-of-light).
 
 ::: remark rem:mxw-limits (Nơi các phương trình dừng lại)
-Các phương trình đúng với mọi trường của tập này, từ một quả bóng bay đến một đường dây tải điện. Chúng đúng ở cùng dạng cho sóng vô tuyến và cho ánh sáng, và cùng với lực Lorentz, chúng đúng chính xác trong thuyết tương đối hẹp, tức R1 trong bản đồ của Physics 3.0. Chúng không còn đúng ở nơi trường đến theo từng lượng tử: với từng photon riêng lẻ, với ánh sáng của một nguyên tử, với những trường mạnh đến mức tạo ra các cặp hạt. Điện động lực học lượng tử giữ các phương trình Maxwell làm giới hạn khi có nhiều photon, và Q1 bắt đầu trên con đường đó.
+Các phương trình đúng với mọi trường của tập này, từ một quả bóng bay đến một đường dây tải điện. Chúng đúng ở cùng dạng cho sóng vô tuyến và cho ánh sáng, và cùng với lực Lorentz, chúng đúng chính xác trong thuyết tương đối hẹp, tức R1 trong bản đồ của Physics 3.0. Chúng không còn đúng ở nơi trường đến theo từng lượng tử: với từng photon riêng lẻ, với ánh sáng của một nguyên tử, với những trường mạnh đến mức tạo ra các cặp hạt. [Điện động lực học lượng tử]{.idx key="điện động lực học lượng tử"} giữ các phương trình Maxwell làm giới hạn khi có nhiều photon, và Q1 bắt đầu trên con đường đó.
 :::

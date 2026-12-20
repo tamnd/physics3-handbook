@@ -2,7 +2,7 @@
 title: Misconceptions
 ---
 
-Five wrong ideas about the equations of Maxwell are common, also among students who can solve the problems of this chapter. Each one below comes with the evidence against it.
+Five [wrong ideas about the equations of Maxwell]{.idx key="misconceptions!about Maxwell's equations"} are common, also among students who can solve the problems of this chapter. Each one below comes with the evidence against it.
 
 ::: misconception mis:mxw-displacement-charges (The displacement current is a flow of charges)
 In vacuum the displacement current is a changing electric field and nothing else. Between the plates of a capacitor in air no charge crosses the gap, yet $\varepsilon_0\,\mathrm{d}\Phi_E/\mathrm{d}t$ makes a magnetic field as a current does (@def:mxw-displacement, @sec:mxw-displacement). In a dielectric part of $\partial\mathbf{D}/\partial t$ is the polarization current of bound charges, but the part $\varepsilon_0\,\partial\mathbf{E}/\partial t$ is still a field (@ex:mxw-dielectric-gap). The name comes from the model of Maxwell, in which the vacuum was a medium whose parts shifted.

@@ -4,7 +4,7 @@ title: The displacement current
 
 Ampère's law (@law:bsv-ampere) gives the magnetic field of steady currents. For a closed loop $C$ and any surface $S$ whose edge is $C$,
 $$ \oint_C \mathbf{B}\cdot\mathrm{d}\boldsymbol{\ell} = \mu_0 I_\text{enc} , $$ {#eq:mxw-ampere}
-where $I_\text{enc}$ is the current through $S$. The direction round $C$ and the normal of $S$ go together by the right-hand rule. In this section we find where this law fails, and how Maxwell repaired it.
+where $I_\text{enc}$ is the current through $S$. The direction round $C$ and the normal of $S$ go together by the right-hand rule. In this section we find where this law fails, and how [Maxwell]{.idx key="Maxwell, James Clerk"} repaired it.
 
 ## Why the surface did not matter
 
@@ -20,7 +20,7 @@ Two surfaces with one edge $C$ close a region (grey). (a) A steady current in a 
 
 Now let the current $I$ charge a capacitor, @fig:mxw-closed (b). The surface $S_1$ is crossed by the wire. The surface $S_2$ passes between the plates. The closed surface holds the left plate, and the charge $Q$ of this plate grows:
 $$ \frac{\mathrm{d}Q}{\mathrm{d}t} = I . $$ {#eq:mxw-plate-charge}
-The current into the region is $I$ and the current out is zero. Charge piles up on the plate, and the two surfaces carry different currents. Ampère's law, in the form @eq:mxw-ampere, gives two different values of one circulation. It cannot be right while the capacitor charges.
+The current into the region is $I$ and the current out is zero. Charge piles up on the plate, and the two surfaces carry different currents. [Ampère's law]{.idx key="Ampère's law!for a charging capacitor"}, in the form @eq:mxw-ampere, gives two different values of one circulation. It cannot be right while the capacitor charges.
 
 Something else does cross $S_2$: the electric field between the plates. Let $\Phi_E$ be the flux of $\mathbf{E}$ through an open surface, with the normal of the right-hand rule. On the closed surface the flux out is $\Phi_E(S_2) - \Phi_E(S_1)$, and Gauss's law (@law:gau-gauss) sets it equal to $Q/\varepsilon_0$. So the flux of the electric field grows as the charge grows, and the rate is exactly what the current lacks.
 
@@ -50,7 +50,7 @@ $$ \oint_C \mathbf{B}\cdot\mathrm{d}\boldsymbol{\ell} = \mu_0 I_\text{enc} + \mu
 where $I_\text{enc}$ is the current of charges and $\Phi_E$ is the electric flux through $S$.
 :::
 
-This is the **Ampère-Maxwell law**. For steady fields the new term is zero, and the law is Ampère's law, @eq:bsv-ampere. Maxwell added the term in 1861 and 1862, from a mechanical model of the vacuum as a medium whose parts are displaced by the electric field. This is the origin of the name. He kept the term in his paper of 1865 after he gave up the model [@maxwell1865]. The name stays, but the displacement current is not a flow of charges. It is a changing electric field, and the law says that a changing electric field makes a magnetic field, as a current does.
+This is the **Ampère-Maxwell law**. For steady fields the new term is zero, and the law is Ampère's law, @eq:bsv-ampere. Maxwell added the term in 1861 and 1862, from a [mechanical model]{.idx key="vacuum!mechanical model of"} of the vacuum as a medium whose parts are displaced by the electric field. This is the origin of the name. He kept the term in his paper of 1865 after he gave up the model [@maxwell1865]. The name stays, but the displacement current is not a flow of charges. It is a changing electric field, and the law says that a changing electric field makes a magnetic field, as a current does.
 
 Between the plates of @fig:mxw-closed (b), with the area $A$ and the field $E = Q/(\varepsilon_0 A)$ of @eq:cap-plates, the flux is $\Phi_E = EA = Q/\varepsilon_0$. So the displacement current in the gap is $\varepsilon_0\,\mathrm{d}\Phi_E/\mathrm{d}t = \mathrm{d}Q/\mathrm{d}t = I$, the current in the wire. With $Q = CV$ for a capacitor of capacitance $C$ at the voltage $V$, it is
 $$ I_d = C\frac{\mathrm{d}V}{\mathrm{d}t} . $$ {#eq:mxw-displacement-cv}
@@ -74,7 +74,7 @@ The current comes in along the wire to the centre of the plate and spreads out t
 
 ## The field between the plates
 
-Now we use the new law. Take a capacitor with round plates of radius $R$, a small gap, and a current $I$ that charges it. Far from the edges the field between the plates is uniform, $E = Q/(\varepsilon_0\pi R^2)$, and it grows in time. @fig:mxw-charging shows the field and the magnetic field that the new law predicts.
+Now we use the new law. Take a [capacitor with round plates]{.idx key="capacitor!magnetic field inside"} of radius $R$, a small gap, and a current $I$ that charges it. Far from the edges the field between the plates is uniform, $E = Q/(\varepsilon_0\pi R^2)$, and it grows in time. @fig:mxw-charging shows the field and the magnetic field that the new law predicts.
 
 ::: figure fig:mxw-charging {fig=e1-12-charging width=1 interactive=charging-capacitor}
 A capacitor with round plates of radius $R$ while a current $I$ charges it. (a) From the side: the field lines of $\mathbf{E}$ between the plates, and a circle of radius $r$ in the middle plane. (b) Along the axis, in the middle plane: $\mathbf{E}$ points into the page and grows, and the lines of $\mathbf{B}$ are circles round the axis, closer together near the edge. On the site a slider sets the rate of charge, and the circles of $\mathbf{B}$ grow with it.
@@ -114,7 +114,7 @@ The field of the Earth, about \qty{50}{\mu T}, is 25 000 times larger. The field
 The field is small, so a direct test is hard.
 
 ::: experiment xp:mxw-bartlett-corle (The field inside a charging capacitor)
-In 1985 Bartlett and Corle measured the magnetic field inside a thin, round capacitor while it charged. They found that the field grows in proportion to the distance from the axis, as @eq:mxw-b-inside says, and the measured slope agreed with the prediction within 5 percent [@bartlett1985].
+In 1985 [Bartlett]{.idx key="Bartlett, D. F."} and [Corle]{.idx key="Corle, T. R."} measured the magnetic field inside a thin, round capacitor while it charged. They found that the field grows in proportion to the distance from the axis, as @eq:mxw-b-inside says, and the measured slope agreed with the prediction within 5 percent [@bartlett1985].
 :::
 
 The strongest evidence for the displacement current came earlier and is less direct: the waves of Chapter 13, which exist only because of it.

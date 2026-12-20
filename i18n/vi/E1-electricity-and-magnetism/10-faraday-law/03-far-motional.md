@@ -1,7 +1,7 @@
 ---
 title: Suất điện động chuyển động
 source: content/E1-electricity-and-magnetism/10-faraday-law/03-far-motional.md
-source_hash: "b20918d0"
+source_hash: "1f6c1f61"
 translator: agent:m1ch07
 reviewed_by: ""
 ---
@@ -92,7 +92,7 @@ Chương trình `sims/E1/rails` giải từng bước định luật Newton cho 
 
 Một thanh trên hai thanh ray chẳng mấy chốc sẽ hết đường ray. Một cuộn dây quay trong một từ trường thì làm từ thông của nó biến thiên mãi mãi. @fig:far-generator cho thấy một cuộn dây phẳng $N$ vòng, mỗi vòng có diện tích $A$, quay với tốc độ góc không đổi $\omega$ trong một từ trường đều $\mathbf{B}$. Pháp tuyến của nó hợp góc $\theta = \omega t$ với từ trường. Theo @eq:far-flux-flat, từ thông qua mỗi vòng là $\Phi_B = BA\cos\omega t$, và theo @eq:far-faraday-n
 $$ \mathcal{E} = -N\frac{\mathrm{d}}{\mathrm{d}t}\left(BA\cos\omega t\right) = NBA\omega\sin\omega t . $$ {#eq:far-generator}
-Suất điện động lên xuống theo hàm sin, với đỉnh $\mathcal{E}_0 = NBA\omega$. Dấu của nó đổi hai lần trong mỗi vòng quay, nên nó đẩy một dòng điện xoay chiều (AC). Hai vành trượt trên trục, mỗi vành có một chổi than ép lên, nối cuộn dây đang quay với mạch ngoài. Một cỗ máy biến công thành điện năng theo cách này là một **máy phát điện**. Các nhà máy điện trên thế giới, dù tua bin của chúng được quay bằng hơi nước, nước hay gió, đều dùng máy phát điện loại này.
+Suất điện động lên xuống theo hàm sin, với đỉnh $\mathcal{E}_0 = NBA\omega$. Dấu của nó đổi hai lần trong mỗi vòng quay, nên nó đẩy một dòng điện xoay chiều (AC). Hai [vành trượt]{.idx} trên trục, mỗi vành có một chổi than ép lên, nối cuộn dây đang quay với mạch ngoài. Một cỗ máy biến công thành điện năng theo cách này là một **máy phát điện**. Các nhà máy điện trên thế giới, dù tua bin của chúng được quay bằng hơi nước, nước hay gió, đều dùng máy phát điện loại này.
 
 ::: figure fig:far-generator {fig=e1-10-generator width=0.8}
 Một máy phát điện xoay chiều (không theo tỉ lệ). Một cuộn dây hình chữ nhật $N$ vòng quay với tốc độ góc $\omega$ giữa hai cực của một nam châm. Pháp tuyến $\hat{\mathbf{n}}$ của nó hợp góc $\theta = \omega t$ với $\mathbf{B}$. Vành trượt và chổi than nối cuộn dây đang quay với mạch ngoài.

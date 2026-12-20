@@ -1,12 +1,12 @@
 ---
 title: Cảm ứng
 source: content/E1-electricity-and-magnetism/10-faraday-law/01-far-induction.md
-source_hash: "d37f2615"
+source_hash: "eb978220"
 translator: agent:m1ch07
 reviewed_by: ""
 ---
 
-Năm 1820, Oersted phát hiện rằng một dòng điện làm quay kim la bàn: một dòng điện tạo ra một từ trường (Chương 7). Khi đó nhiều người đặt câu hỏi ngược lại. Nếu một dòng điện tạo ra một từ trường, thì một từ trường có thể tạo ra một dòng điện không? Faraday đã thử trong khoảng mười năm. Ông đặt những nam châm mạnh cạnh các cuộn dây, và đặt dây dẫn cạnh những dây khác có dòng điện lớn, và ông không thấy gì cả. Một từ trường không đổi, dù mạnh tới đâu, cũng không tạo ra dòng điện trong một dây dẫn đứng yên. Câu trả lời, khi ông tìm ra năm 1831, là từ trường phải biến thiên.
+Năm 1820, [Oersted]{.idx key="Oersted, Hans Christian"} phát hiện rằng một dòng điện làm quay kim la bàn: một dòng điện tạo ra một từ trường (Chương 7). Khi đó nhiều người đặt câu hỏi ngược lại. Nếu một dòng điện tạo ra một từ trường, thì một từ trường có thể tạo ra một dòng điện không? [Faraday]{.idx key="Faraday, Michael"} đã thử trong khoảng mười năm. Ông đặt những nam châm mạnh cạnh các cuộn dây, và đặt dây dẫn cạnh những dây khác có dòng điện lớn, và ông không thấy gì cả. Một từ trường không đổi, dù mạnh tới đâu, cũng không tạo ra dòng điện trong một dây dẫn đứng yên. Câu trả lời, khi ông tìm ra năm 1831, là từ trường phải biến thiên.
 
 ## Các thí nghiệm của Faraday
 
@@ -23,23 +23,23 @@ Một nam châm và một cuộn dây nối với một đồng hồ đo. (a) Na
 :::
 
 ::: experiment xp:far-faraday-1831 (Các thí nghiệm của Faraday năm 1831)
-Faraday báo cáo các thí nghiệm của ông từ tháng 8 tới tháng 11 năm 1831 trong loạt bài thứ nhất của *Experimental Researches in Electricity*, được đọc trước Hội Hoàng gia ngày 24 tháng 11 năm 1831 [@faraday1832]. Với vòng sắt, ông thấy kim lệch khi dòng điện trong cuộn thứ nhất bắt đầu hoặc ngừng, và không lệch khi dòng điện không đổi. Với một thanh nam châm và một cuộn dây quấn trên một ống giấy, ông thấy kim lệch khi nam châm đi vào và lệch về phía kia khi nó đi ra. Ông không thấy kim lệch khi nam châm nằm yên trong cuộn dây. Mỗi lần lệch lớn hơn khi nam châm chuyển động nhanh hơn. Ông cũng quay một đĩa đồng giữa hai cực của một nam châm và lấy được một dòng điện không đổi từ trục và vành của đĩa: máy phát điện đầu tiên. Ở Albany, New York, Joseph Henry tìm ra cùng những hiệu ứng đó vào khoảng cùng thời gian, và công bố chúng năm 1832.
+Faraday báo cáo các thí nghiệm của ông từ tháng 8 tới tháng 11 năm 1831 trong loạt bài thứ nhất của *Experimental Researches in Electricity*, được đọc trước Hội Hoàng gia ngày 24 tháng 11 năm 1831 [@faraday1832]. Với vòng sắt, ông thấy kim lệch khi dòng điện trong cuộn thứ nhất bắt đầu hoặc ngừng, và không lệch khi dòng điện không đổi. Với một thanh nam châm và một cuộn dây quấn trên một ống giấy, ông thấy kim lệch khi nam châm đi vào và lệch về phía kia khi nó đi ra. Ông không thấy kim lệch khi nam châm nằm yên trong cuộn dây. Mỗi lần lệch lớn hơn khi nam châm chuyển động nhanh hơn. Ông cũng quay một đĩa đồng giữa hai cực của một nam châm và lấy được một dòng điện không đổi từ trục và vành của đĩa: máy phát điện đầu tiên. Ở Albany, New York, [Joseph Henry]{.idx key="Henry, Joseph"} tìm ra cùng những hiệu ứng đó vào khoảng cùng thời gian, và công bố chúng năm 1832.
 :::
 
 Các thí nghiệm cho ba kết quả. Một dòng điện chạy trong một mạch kín khi từ trường qua mạch biến thiên. Chiều của dòng điện phụ thuộc vào việc từ trường tăng hay giảm. Và một sự biến thiên nhanh hơn cho một dòng điện lớn hơn. Cái gì làm từ trường biến thiên không quan trọng: một dòng điện bắt đầu chạy, một nam châm chuyển động, hay một cuộn dây chuyển động qua một nam châm đứng yên. Một dòng điện được tạo ra theo cách này là một dòng điện cảm ứng, và hiệu ứng này là **cảm ứng điện từ**.
 
-Một dòng điện trong một mạch kín cần một cái gì đó đẩy các điện tích chạy quanh mạch. Chương 6 gọi lực đẩy của một bộ pin là suất điện động của nó: công mà bộ pin thực hiện lên mỗi culông điện tích đi qua nó. Tương tự, suất điện động $\mathcal{E}$ của một vòng kín là công thực hiện lên mỗi culông điện tích bởi các lực đẩy nó đi một vòng quanh mạch. Đơn vị của nó là vôn. Một dòng điện cảm ứng là dấu hiệu của một suất điện động cảm ứng. Nếu vòng có điện trở $R$, dòng điện là $I = \mathcal{E}/R$. Nếu vòng bị cắt hở, không có dòng điện chạy, nhưng suất điện động vẫn còn đó, và một vôn kế mắc qua chỗ hở đo được nó.
+Một dòng điện trong một mạch kín cần một cái gì đó đẩy các điện tích chạy quanh mạch. Chương 6 gọi lực đẩy của một bộ pin là suất điện động của nó: công mà bộ pin thực hiện lên mỗi culông điện tích đi qua nó. Tương tự, suất điện động $\mathcal{E}$ của một vòng kín là công thực hiện lên mỗi culông điện tích bởi các lực đẩy nó đi một vòng quanh mạch. Đơn vị của nó là vôn. Một dòng điện cảm ứng là dấu hiệu của một [suất điện động cảm ứng]{.idx key="suất điện động!cảm ứng"}. Nếu vòng có điện trở $R$, dòng điện là $I = \mathcal{E}/R$. Nếu vòng bị cắt hở, không có dòng điện chạy, nhưng suất điện động vẫn còn đó, và một vôn kế mắc qua chỗ hở đo được nó.
 
 ## Từ thông
 
-Chính xác thì cái gì phải biến thiên? Faraday mô tả nó bằng các đường sức của ông: suất điện động trong một vòng phụ thuộc vào tốc độ biến thiên của số đường sức đi qua vòng. Ngày nay ta viết số đường sức dưới dạng một thông lượng, như với điện trường ở Chương 3.
+Chính xác thì cái gì phải biến thiên? Faraday mô tả nó bằng các [đường sức]{.idx} của ông: suất điện động trong một vòng phụ thuộc vào tốc độ biến thiên của số đường sức đi qua vòng. Ngày nay ta viết số đường sức dưới dạng một thông lượng, như với điện trường ở Chương 3.
 
 ::: definition def:far-flux (Từ thông)
 Cho $S$ là một mặt có vectơ pháp tuyến đơn vị $\hat{\mathbf{n}}$ tại mỗi điểm. Từ thông qua $S$ là
 $$ \Phi_B = \int_S \mathbf{B}\cdot\hat{\mathbf{n}}\,\mathrm{d}A . $$ {#eq:far-flux}
 Với một mặt phẳng diện tích $A$ trong một từ trường đều, có pháp tuyến hợp góc $\theta$ với $\mathbf{B}$,
 $$ \Phi_B = BA\cos\theta . $$ {#eq:far-flux-flat}
-Đơn vị của từ thông là vêbe, $\qty{1}{Wb} = \qty{1}{T m^2}$.
+Đơn vị của từ thông là [vêbe]{.idx}, $\qty{1}{Wb} = \qty{1}{T m^2}$.
 :::
 
 Đây là **từ thông**, @fig:far-flux-def. Nó được xây dựng giống như thông lượng điện của @def:gau-flux, với $\mathbf{B}$ thay cho $\mathbf{E}$. Nó lớn nhất khi từ trường cắt mặt theo góc vuông ($\theta = 0$), và bằng không khi từ trường nằm trong mặt ($\theta = 90^\circ$). Dấu của nó phụ thuộc vào cách chọn $\hat{\mathbf{n}}$. Một từ trường $\qty{0.20}{T}$, cỡ từ trường gần mặt của một nam châm nhỏ mạnh, cắt vuông góc qua một đồng xu diện tích $\qty{4.0}{cm^2}$ cho từ thông $\qty{0.20}{T} \times \qty{4.0e-4}{m^2} = \qty{8.0e-5}{Wb}$.
@@ -50,7 +50,7 @@ Từ thông qua một mặt phẳng diện tích $A$ trong một từ trường 
 
 Một vòng dây là biên của nhiều mặt: một mặt phẳng, và cả bất kì mặt cong nào, như một màng xà phòng mà bạn thổi thành bong bóng. Mặt nào cho từ thông qua vòng? Các đường $\mathbf{B}$ không bao giờ bắt đầu hay kết thúc: từ thông đi ra khỏi mọi mặt kín bằng không (@eq:bsv-gauss-b). Hai mặt có cùng biên ghép lại thành một mặt kín. Mọi đường sức đi vào qua mặt này đều đi ra qua mặt kia, nên hai mặt có cùng từ thông. Do đó từ thông qua một vòng như nhau với mọi mặt nhận vòng làm biên, và ta có thể chọn mặt đơn giản nhất.
 
-@eq:far-flux-flat cho thấy ba cách làm biến thiên từ thông qua một vòng: thay đổi $B$, thay đổi $A$, hoặc thay đổi $\theta$. @fig:far-flux-ways cho thấy từng cách. Trong vòng sắt của Faraday, từ trường biến thiên. Với nam châm và cuộn dây của @fig:far-magnet-coil, từ trường qua cuộn dây biến thiên vì nam châm chuyển động. Một vòng giãn ra hoặc quay trong một từ trường không đổi cũng làm từ thông của nó biến thiên, và @sec:far-motional cho thấy nó có một suất điện động theo cùng cách đó.
+@eq:far-flux-flat cho thấy ba cách làm biến thiên từ thông qua một vòng: thay đổi $B$, thay đổi $A$, hoặc thay đổi $\theta$. @fig:far-flux-ways cho thấy từng cách. Trong [vòng sắt của Faraday]{.idx}, từ trường biến thiên. Với nam châm và cuộn dây của @fig:far-magnet-coil, từ trường qua cuộn dây biến thiên vì nam châm chuyển động. Một vòng giãn ra hoặc quay trong một từ trường không đổi cũng làm từ thông của nó biến thiên, và @sec:far-motional cho thấy nó có một suất điện động theo cùng cách đó.
 
 ::: figure fig:far-flux-ways {fig=e1-10-flux-ways width=1}
 Ba cách làm biến thiên từ thông qua một vòng. (a) Từ trường biến thiên: dòng điện trong một nam châm điện hay một cuộn dây ở gần tăng lên. (b) Diện tích biến thiên: một cạnh của vòng trượt đi. (c) Góc biến thiên: vòng quay trong từ trường. Mỗi cách đều cho một suất điện động theo định luật Faraday.
@@ -58,7 +58,7 @@ Ba cách làm biến thiên từ thông qua một vòng. (a) Từ trường bi�
 
 ## Định luật
 
-Các phép đo của Faraday, và mọi phép đo sau này, đều phù hợp với một quy tắc. Nó được gọi là định luật Faraday, dù dấu của nó là nhờ Lenz và dạng của nó là nhờ Neumann và Maxwell.
+Các phép đo của Faraday, và mọi phép đo sau này, đều phù hợp với một quy tắc. Nó được gọi là định luật Faraday, dù dấu của nó là nhờ Lenz và dạng của nó là nhờ [Neumann]{.idx key="Neumann, Franz"} và [Maxwell]{.idx key="Maxwell, James Clerk"}.
 
 ::: law law:far-faraday (Định luật Faraday) {evidence=xp:far-faraday-1831 lean="none: một định luật thực nghiệm; bằng chứng là các thí nghiệm của mục này và mọi máy phát điện và máy biến áp"}
 Suất điện động quanh một vòng kín bằng trừ tốc độ biến thiên của từ thông qua vòng:
@@ -72,7 +72,7 @@ Hãy kiểm tra đơn vị. Từ lực từ $F = qvB$, $\qty{1}{T} = \qty{1}{N s
 
 Một cuộn dây $N$ vòng là $N$ vòng mắc nối tiếp. Cùng một từ thông $\Phi_B$ đi qua mỗi vòng, và suất điện động của các vòng cộng lại:
 $$ \mathcal{E} = -N\frac{\mathrm{d}\Phi_B}{\mathrm{d}t} . $$ {#eq:far-faraday-n}
-Tích $N\Phi_B$ là từ thông móc vòng của cuộn dây. Đó là lí do các cuộn dây thực tế có nhiều vòng: suất điện động tăng tỉ lệ với $N$.
+Tích $N\Phi_B$ là [từ thông móc vòng]{.idx} của cuộn dây. Đó là lí do các cuộn dây thực tế có nhiều vòng: suất điện động tăng tỉ lệ với $N$.
 
 Định luật Faraday có một hệ quả đơn giản cho một xung. Lấy tích phân @eq:far-faraday-n theo thời gian từ $t_1$ tới $t_2$:
 $$ \int_{t_1}^{t_2} \mathcal{E}\,\mathrm{d}t = -N\left[\Phi_B(t_2) - \Phi_B(t_1)\right] . $$ {#eq:far-pulse}

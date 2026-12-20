@@ -2,7 +2,7 @@
 title: What the equations contain
 ---
 
-Maxwell added the displacement current to save the conservation of charge for one capacitor. In this section we show that the four equations contain the conservation of charge for every current, at every point. Then we see that the four equations are not four free laws, and that without charges they treat $\mathbf{E}$ and $\mathbf{B}$ almost alike.
+Maxwell added the displacement current to save the conservation of charge for one capacitor. In this section we show that the four equations contain the [conservation of charge]{.idx key="charge conservation" sub="from the equations of Maxwell"} for every current, at every point. Then we see that the four equations are not four free laws, and that without charges they treat $\mathbf{E}$ and $\mathbf{B}$ almost alike.
 
 ## The conservation of charge
 
@@ -32,7 +32,7 @@ $$ \frac{\partial\rho}{\partial t} + \nabla\cdot\mathbf{J} = 0 . $$ {#eq:mxw-con
 Integrate over a region $V$ with the surface $S$ and use the divergence theorem. The result is @eq:mxw-charge-integral.
 :::
 
-@eq:mxw-continuity is the continuity equation of Chapter 6, here derived from the equations of Maxwell. Now remove the displacement current and take the divergence again. The result is $\nabla\cdot\mathbf{J} = 0$ everywhere, so by @eq:mxw-continuity no charge could ever build up at any point. A capacitor could not charge, and a balloon could not be charged by rubbing. Ampère's law of Chapter 8 is right for steady currents and wrong for every current that changes a charge. The conservation of charge asks for a new term with the divergence $-\mu_0\,\partial\rho/\partial t$. By Gauss's law, $\mu_0\varepsilon_0\,\partial\mathbf{E}/\partial t$ has it, and it is the simplest term that does. Only experiment can show that it is the right one, and @sec:mxw-equations lists the tests.
+@eq:mxw-continuity is the [continuity equation]{.idx} of Chapter 6, here derived from the equations of Maxwell. Now remove the displacement current and take the divergence again. The result is $\nabla\cdot\mathbf{J} = 0$ everywhere, so by @eq:mxw-continuity no charge could ever build up at any point. A capacitor could not charge, and a balloon could not be charged by rubbing. Ampère's law of Chapter 8 is right for steady currents and wrong for every current that changes a charge. The conservation of charge asks for a new term with the divergence $-\mu_0\,\partial\rho/\partial t$. By Gauss's law, $\mu_0\varepsilon_0\,\partial\mathbf{E}/\partial t$ has it, and it is the simplest term that does. Only experiment can show that it is the right one, and @sec:mxw-equations lists the tests.
 
 ::: example ex:mxw-leaking-sphere (A charge that leaks away)
 A small metal ball with the charge $Q$ sits in a large tank of weakly conducting liquid. The charge leaks away through the liquid in all directions alike, as in @fig:mxw-leaking, with the current $I = -\mathrm{d}Q/\mathrm{d}t$. What is the magnetic field in the liquid?
@@ -72,9 +72,9 @@ Put $c = 1/\sqrt{\mu_0\varepsilon_0}$ and replace $\mathbf{E}$ by $c\mathbf{B}$ 
 The constant $1/\sqrt{\mu_0\varepsilon_0}$ has the unit of a speed. With the values of the two constants, $\mu_0 = \const[4]{mu_0}$ and $\varepsilon_0 = \const[4]{epsilon_0}$, it is $\const[4]{c}$, the speed of light. A later section of this chapter tells how Weber and Kohlrausch measured this speed in 1856, with charges at rest and charges in motion and no light at all.
 
 ::: remark rem:mxw-monopole (If there were magnetic charge)
-With sources the symmetry is broken: there is electric charge, and no magnetic charge has ever been found. If a magnetic charge existed, with the density $\rho_m$ and the current density $\mathbf{J}_m$, the equations would become $\nabla\cdot\mathbf{B} = \mu_0\rho_m$ and $\nabla\times\mathbf{E} = -\partial\mathbf{B}/\partial t - \mu_0\mathbf{J}_m$, and the symmetry would be complete. Dirac showed in 1931 that one magnetic charge anywhere would force all electric charges to be whole multiples of one unit, which they are. The searches of @sec:mxw-equations have found none, so we keep $\nabla\cdot\mathbf{B} = 0$.
+With sources the symmetry is broken: there is electric charge, and no magnetic charge has ever been found. If a magnetic charge existed, with the density $\rho_m$ and the current density $\mathbf{J}_m$, the equations would become $\nabla\cdot\mathbf{B} = \mu_0\rho_m$ and $\nabla\times\mathbf{E} = -\partial\mathbf{B}/\partial t - \mu_0\mathbf{J}_m$, and the symmetry would be complete. [Dirac]{.idx key="Dirac, Paul"} showed in 1931 that one magnetic charge anywhere would force all electric charges to be whole multiples of one unit, which they are. The searches of @sec:mxw-equations have found none, so we keep $\nabla\cdot\mathbf{B} = 0$.
 :::
 
 ## Where this goes
 
-Faraday's law and the Ampère-Maxwell law mix $\mathbf{E}$ and $\mathbf{B}$, and @eq:mxw-vacuum treats them almost alike. Special relativity makes this exact: an observer who moves sees part of an electric field as a magnetic field, and the two fields are parts of one object (R1). In the language of differential forms the four equations become two, $\mathrm{d}F = 0$ and $\mathrm{d}{\star F} = \mu_0 J$, and $\mathrm{d}F = 0$ contains the two equations without sources (math3:N2, Chapter 16).
+Faraday's law and the Ampère-Maxwell law mix $\mathbf{E}$ and $\mathbf{B}$, and @eq:mxw-vacuum treats them almost alike. [Special relativity]{.idx key="special relativity"} makes this exact: an observer who moves sees part of an electric field as a magnetic field, and the two fields are parts of one object (R1). In the language of differential forms the four equations become two, $\mathrm{d}F = 0$ and $\mathrm{d}{\star F} = \mu_0 J$, and $\mathrm{d}F = 0$ contains the two equations without sources (math3:N2, Chapter 16).

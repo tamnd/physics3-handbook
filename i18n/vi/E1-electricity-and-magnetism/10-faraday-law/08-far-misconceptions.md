@@ -1,15 +1,15 @@
 ---
 title: Quan niệm sai
 source: content/E1-electricity-and-magnetism/10-faraday-law/08-far-misconceptions.md
-source_hash: "4c7ababa"
+source_hash: "e36f7efd"
 translator: agent:m1ch07
 reviewed_by: ""
 ---
 
-Có năm ý tưởng sai về cảm ứng hay gặp. Mỗi ý tưởng dưới đây đi kèm bằng chứng chống lại nó.
+Có năm [ý tưởng sai về cảm ứng]{.idx key="quan niệm sai!về cảm ứng"} hay gặp. Mỗi ý tưởng dưới đây đi kèm bằng chứng chống lại nó.
 
 ::: misconception mis:far-strong-field (Một từ trường mạnh tạo ra dòng điện trong một vòng dây)
-Một từ trường không đổi không tạo ra dòng điện nào trong một vòng dây đứng yên, dù nó mạnh đến đâu. Faraday đã tìm một dòng điện như vậy trong khoảng mười năm mà không thấy (@sec:far-induction). Suất điện động là tốc độ biến thiên của từ thông, @eq:far-faraday, chứ không phải từ thông. Một cuộn dây trong từ trường không đổi $\qty{3}{T}$ của một nam châm MRI không có suất điện động khi nó nằm yên. Một cuộn dây trong từ trường của Trái Đất, $\qty{50}{\mu T}$, có suất điện động khi bạn xoay nó (@exr:far-earth-coil). Trong @fig:far-coil-pulse, suất điện động bằng không tại thời điểm từ thông lớn nhất.
+Một từ trường không đổi không tạo ra dòng điện nào trong một vòng dây đứng yên, dù nó mạnh đến đâu. Faraday đã tìm một dòng điện như vậy trong khoảng mười năm mà không thấy (@sec:far-induction). Suất điện động là tốc độ biến thiên của từ thông, @eq:far-faraday, chứ không phải từ thông. Một cuộn dây trong từ trường không đổi $\qty{3}{T}$ của một [nam châm MRI]{.idx} không có suất điện động khi nó nằm yên. Một cuộn dây trong từ trường của Trái Đất, $\qty{50}{\mu T}$, có suất điện động khi bạn xoay nó (@exr:far-earth-coil). Trong @fig:far-coil-pulse, suất điện động bằng không tại thời điểm từ thông lớn nhất.
 :::
 
 ::: misconception mis:far-oppose-field (Dòng điện cảm ứng luôn tạo ra một từ trường ngược chiều với từ trường ngoài)
@@ -21,7 +21,7 @@ Lực từ tác dụng lên một điện tích chuyển động vuông góc v�
 :::
 
 ::: misconception mis:far-voltmeter (Một vôn kế mắc giữa hai điểm trong một từ trường biến thiên đo một điện áp xác định)
-Trong một từ trường biến thiên, điện trường có rôta, @eq:far-curl, và tích phân đường của nó giữa hai điểm phụ thuộc vào đường đi (@sec:far-induced-field). Không có điện thế, nên không có một điện áp duy nhất giữa hai điểm. Một vôn kế đo tích phân đường dọc theo chính các dây đo của nó và mạch. Hai vôn kế nối vào cùng hai điểm, với các dây đo nằm ở hai bên của một ống dây có dòng điện biến thiên, chỉ các giá trị khác nhau. Hiệu số là suất điện động của vòng mà hai bộ dây đo tạo thành, $-\mathrm{d}\Phi_B/\mathrm{d}t$ của từ thông qua vòng đó.
+Trong một từ trường biến thiên, điện trường có rôta, @eq:far-curl, và tích phân đường của nó giữa hai điểm phụ thuộc vào đường đi (@sec:far-induced-field). Không có điện thế, nên không có một điện áp duy nhất giữa hai điểm. Một [vôn kế]{.idx sub="trong từ trường biến thiên"} đo tích phân đường dọc theo chính các dây đo của nó và mạch. Hai vôn kế nối vào cùng hai điểm, với các dây đo nằm ở hai bên của một ống dây có dòng điện biến thiên, chỉ các giá trị khác nhau. Hiệu số là suất điện động của vòng mà hai bộ dây đo tạo thành, $-\mathrm{d}\Phi_B/\mathrm{d}t$ của từ thông qua vòng đó.
 :::
 
 ::: misconception mis:far-pipe-magnetic (Một nam châm rơi chậm trong một ống đồng vì đồng hút nam châm)
