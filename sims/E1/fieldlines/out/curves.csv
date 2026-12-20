@@ -1,0 +1,6 @@
+# fieldlines -charges "2@-1,0 -1@1,0" -per-unit 12 -step 0.015 -r0 0.13 -box 12 -quad 64
+curve,out,in,net,enclosed_charge,lines_per_unit_times_enclosed
+S1,16,0,16,2,16
+S2,0,8,-8,-1,-8
+S3,10,2,8,1,8
+S4,1,1,0,0,0
