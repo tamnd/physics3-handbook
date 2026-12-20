@@ -6,6 +6,6 @@ sims: [trajectory]
 data: [galileo-folio-116v]
 sources: [kleppner2014, morin2008, french1971, feynman1963, drake1973, naylor1976, breiland2022, achenbach1972, bearman1976, ittf2022, randa2019, ifab2026, williams2024, newton1999, gunn1949, staacks2018, halloun1985, mccloskey1980]
 source: content/M1-mechanics/02-motion-in-space/chapter.yaml
-source_hash: "f43e8202"
+source_hash: "24c793a7"
 translator: agent:m1ch02
 reviewed_by: ""

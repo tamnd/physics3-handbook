@@ -1,7 +1,7 @@
 ---
 title: Số liệu từ cảm biến
 source: content/M1-mechanics/01-describing-motion/06-sensor-data.md
-source_hash: "7e612cee"
+source_hash: "35f9801a"
 translator: agent:m1ch01
 reviewed_by: ""
 ---
@@ -70,6 +70,10 @@ Hai cảm biến mạnh ở những việc khác nhau. Gia tốc kế chính xá
 
 ::: figure fig:lift-height-two-ways {fig=m1-01-lift-height-two-ways width=0.85}
 Một chuyến đi mô phỏng trong một thang máy đi lên \qty{30}{m} trong \qty{17}{s}. Hình trên: gia tốc mà điện thoại ghi được, với độ lệch $\qty{0.02}{m/s^2}$. Hình dưới: độ cao thật (đường liền), độ cao từ bản ghi được tích phân hai lần (đường nét đứt), trôi dần ra xa, và độ cao từ khí áp kế với nhiễu \qty{10}{cm} (các điểm), không bị trôi.
+:::
+
+::: simulation sim:integrate-accel (Một bản ghi được tích phân hai lần) {sim=integrate-accel}
+Chương trình `sims/M1/integrate-accel` áp dụng @eq:trapezoid hai lần cho một bản ghi được lấy mẫu. Một độ lệch không đổi cho @eq:drift mà không có sai số của quy tắc: các độ lệch 0,01; 0,05 và $\qty{0.10}{m/s^2}$ cho 0,5; 2,5 và \qty{5.0}{m} sau \qty{10}{s}, như trong @fig:offset-drift. Với thang máy của @fig:lift-height-two-ways, lấy mẫu ở \qty{100}{Hz}, bản ghi không có sai số cho \qty{30.00}{m}, và độ lệch $\qty{0.02}{m/s^2}$ cho \qty{36.25}{m}. Với nhiễu $\qty{0.05}{m/s^2}$ trên mỗi mẫu, hai cách khắc phục đầu tiên ở trên cho lại độ cao. Giá trị trung bình của \qty{2}{s} nằm yên trước chuyến đi cho \qty{28.6}{m}, vì 200 mẫu chỉ xác định độ lệch đến khoảng $0{,}05/\sqrt{200} \approx 0{,}004$, tính bằng $\mathrm{m/s^2}$. Điều kiện thang máy đứng yên ở cuối chuyến đi cho \qty{29.98}{m}. Khi không có độ lệch, nhiễu ở \qty{400}{Hz} chỉ làm vị trí lệch \qty{0.045}{m} sau \qty{10}{s}, so với \qty{2.5}{m} cho một độ lệch cùng độ lớn. Thay đổi tần số lấy mẫu bằng cờ `-rate`, độ lệch bằng `-offset` và nhiễu bằng `-noise`.
 :::
 
 ::: check chk:sensor-data

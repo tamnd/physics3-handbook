@@ -70,6 +70,10 @@ The two sensors are good at different things. The accelerometer is precise over 
 A simulated ride in a lift that goes up \qty{30}{m} in \qty{17}{s}. Top: the acceleration that the phone records, with an offset of $\qty{0.02}{m/s^2}$. Bottom: the true height (solid), the height from the twice-integrated record (dashed), which drifts away, and the height from the barometer with noise of \qty{10}{cm} (points), which does not.
 :::
 
+::: simulation sim:integrate-accel (A record integrated twice) {sim=integrate-accel}
+The program `sims/M1/integrate-accel` applies @eq:trapezoid twice to a sampled record. A constant offset gives @eq:drift with no error of the rule: offsets of 0.01, 0.05 and $\qty{0.10}{m/s^2}$ give 0.5, 2.5 and \qty{5.0}{m} after \qty{10}{s}, as in @fig:offset-drift. For the lift of @fig:lift-height-two-ways, sampled at \qty{100}{Hz}, the record with no error gives \qty{30.00}{m}, and the offset of $\qty{0.02}{m/s^2}$ gives \qty{36.25}{m}. With noise of $\qty{0.05}{m/s^2}$ on each sample, the first two cures above give the height back. The mean of the \qty{2}{s} at rest before the ride gives \qty{28.6}{m}, because 200 samples set the offset only to about $0.05/\sqrt{200} \approx 0.004$, in $\mathrm{m/s^2}$. The condition that the lift is at rest at the end gives \qty{29.98}{m}. With no offset, the noise at \qty{400}{Hz} moves the position by only \qty{0.045}{m} after \qty{10}{s}, against \qty{2.5}{m} for an offset of the same size. Change the sample rate with the flag `-rate`, the offset with `-offset` and the noise with `-noise`.
+:::
+
 ::: check chk:sensor-data
 1. A phone records at \qty{400}{Hz}. How many samples fall in a landing that lasts \qty{20}{ms}?
 2. A video at 60 frames per second gives positions to \qty{1}{mm}. What is the error of a velocity from neighbouring frames?

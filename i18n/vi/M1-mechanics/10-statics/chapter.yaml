@@ -6,6 +6,6 @@ sims: []
 data: [pisa-tower]
 sources: [kleppner2014, morin2008, french1971, feynman1963, burland2009, ortiz2005]
 source: content/M1-mechanics/10-statics/chapter.yaml
-source_hash: "90c2dbf9"
+source_hash: "12f7a5b8"
 translator: agent:m1ch10
 reviewed_by: ""

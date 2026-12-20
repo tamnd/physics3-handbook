@@ -6,6 +6,6 @@ sims: [slip-roll]
 data: [crab-pulsar-ephemeris]
 sources: [kleppner2014, morin2008, french1971, feynman1963, dziewonski1981, huygens1986, euler1765, lyne1993, hester2008, rimoldini2005, gold1968, richards1969]
 source: content/M1-mechanics/08-rotation/chapter.yaml
-source_hash: "7f646b6a"
+source_hash: "4a6d0b5d"
 translator: agent:m1ch08
 reviewed_by: ""
