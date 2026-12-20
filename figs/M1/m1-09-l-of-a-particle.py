@@ -21,7 +21,7 @@ ALT = ("Two panels. Left, in the plane: an arrow r from the point O to a particl
        "stands up from O at right angles to the plane.")
 
 
-@figure("m1-09-l-of-a-particle", size=(FULL, 2.5), panels=2, ratios=(1.1, 1), share=False, alt=ALT)
+@figure("m1-09-l-of-a-particle", size=(4.7, 2.4), panels=2, ratios=(1.1, 1), share=False, alt=ALT)
 def lpart(a, b):
     o = np.zeros(2)
     a.region([o, R, R + PV, PV], color="accent", k=0.85)
@@ -36,7 +36,7 @@ def lpart(a, b):
     a.angle(R, R + R / np.linalg.norm(R), R + PV, label=r"\phi", r=13)
     a.point(o, "O", pos="below left")
     a.point(R, r=2.6)
-    a.caption = "the plane of r and p"
+    a.caption = r"the plane of $\mathbf{r}$ and $\mathbf{p}$"
     b.camera = Camera(-55, 22)
     r3 = np.array([R[0], R[1], 0.0])
     p3 = np.array([PV[0], PV[1], 0.0])
@@ -47,4 +47,4 @@ def lpart(a, b):
     b.arrow3(r3, r3 + p3, color="accent", label=r"\mathbf{p}", pos="right")
     b.arrow3((0, 0, 0), 2.0 * L / np.linalg.norm(L), color="accent", label=r"\mathbf{L}", pos="right")
     b.point((0, 0, 0), "O", pos="left")
-    b.caption = "L at right angles to r and p"
+    b.caption = r"$\mathbf{L}$ at right angles to $\mathbf{r}$ and $\mathbf{p}$"

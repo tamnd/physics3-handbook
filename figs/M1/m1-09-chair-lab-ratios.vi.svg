@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="334.96pt" height="164.4pt" viewBox="0 0 334.96 164.4">
 <!-- figure m1-09-chair-lab-ratios from figs/M1/m1-09-chair-lab-ratios.py, function ratios; fig:chair-lab-ratios -->
-<metadata id="m3-figure">{"name": "m1-09-chair-lab-ratios", "source": "figs/M1/m1-09-chair-lab-ratios.py", "function": "ratios", "labels": ["fig:chair-lab-ratios"], "sha256": "bcdf6eb68a49b8f517f48fd9a960dd0dabd5f18a65087545ffdb473d2e50b69d", "alt": "A graph of the ratio k for nine runs in three groups, A, B and C, on a scale from 1.6 to 2.4. The three dots of A lie near 1.71, those of B near 2.33, and those of C near 1.92. Beside each group a larger point with a short error bar gives the mean. A thin shaded band across group C, from 1.916 to 1.934, is the prediction made from runs A and B; the three dots of C lie in it."}</metadata>
+<metadata id="m3-figure">{"name": "m1-09-chair-lab-ratios", "source": "figs/M1/m1-09-chair-lab-ratios.py", "function": "ratios", "labels": ["fig:chair-lab-ratios"], "sha256": "b4040e5ba693396c6dd81229c7d2c1638b5ab020e93d10eb67ac4f6f66a8f233", "alt": "A graph of the ratio k for nine runs in three groups, A, B and C, on a scale from 1.6 to 2.4. The three dots of A lie near 1.71, those of B near 2.33, and those of C near 1.92. Beside each group a larger point with a short error bar gives the mean. A thin shaded band across group C, from 1.916 to 1.934, is the prediction made from runs A and B; the three dots of C lie in it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -32,6 +32,9 @@
 <path d="M 0.55 -4.19 C 0.55 -4 0.72 -3.83 0.91 -3.83 C 1.05 -3.83 1.33 -4 1.33 -4.19 C 1.33 -4.27 1.31 -4.31 1.28 -4.38 C 1.27 -4.44 1.22 -4.52 1.22 -4.59 C 1.22 -4.81 1.45 -5.14 2.09 -5.14 C 2.42 -5.14 2.88 -4.92 2.88 -4.06 C 2.88 -3.48 2.67 -3.02 2.14 -2.48 L 1.48 -1.83 C 0.61 -0.94 0.47 -0.52 0.47 0.02 C 0.47 0.02 0.92 0 1.2 0 L 2.77 0 C 3.06 0 3.47 0.02 3.47 0.02 C 3.58 -0.45 3.67 -1.12 3.69 -1.39 C 3.62 -1.44 3.52 -1.45 3.42 -1.44 C 3.27 -0.8 3.12 -0.58 2.8 -0.58 L 1.2 -0.58 C 1.2 -1.02 1.83 -1.62 1.88 -1.66 L 2.77 -2.53 C 3.28 -3.02 3.67 -3.42 3.67 -4.09 C 3.67 -5.06 2.88 -5.45 2.16 -5.45 C 1.16 -5.45 0.55 -4.72 0.55 -4.19 Z M 0.55 -4.19 "/>
 </g>
 <g id="glyph-0-9">
+<path d="M 2.03 0.09 C 2.72 0.09 3.77 -0.61 3.77 -2.7 C 3.77 -3.59 3.56 -4.36 3.16 -4.88 C 2.94 -5.19 2.56 -5.45 2.08 -5.45 C 1.19 -5.45 0.34 -4.39 0.34 -2.62 C 0.34 -1.67 0.64 -0.78 1.14 -0.28 C 1.39 -0.03 1.69 0.09 2.03 0.09 Z M 2.08 -5.14 C 2.22 -5.14 2.38 -5.08 2.47 -4.98 C 2.75 -4.75 3 -4.08 3 -2.88 C 3 -2.06 2.97 -1.5 2.84 -1.03 C 2.64 -0.3 2.2 -0.22 2.05 -0.22 C 1.22 -0.22 1.12 -1.75 1.12 -2.53 C 1.12 -4.73 1.67 -5.14 2.08 -5.14 Z M 2.08 -5.14 "/>
+</g>
+<g id="glyph-0-10">
 <path d="M 3.84 -1.95 L 3.09 -1.95 L 3.09 -4.56 C 3.09 -5.02 3.09 -5.36 3.12 -5.44 L 3.09 -5.45 L 2.81 -5.45 C 2.75 -5.45 2.7 -5.39 2.67 -5.36 C 2.11 -4.67 1.08 -3.19 0.25 -1.91 C 0.28 -1.78 0.33 -1.53 0.59 -1.53 L 2.42 -1.53 L 2.42 -0.72 C 2.42 -0.3 2.08 -0.3 1.7 -0.28 C 1.64 -0.22 1.64 -0.03 1.7 0.02 C 1.98 0.02 2.34 0 2.75 0 C 3.09 0 3.44 0.02 3.73 0.02 C 3.78 -0.03 3.78 -0.22 3.73 -0.28 C 3.28 -0.31 3.09 -0.3 3.09 -0.72 L 3.09 -1.53 L 3.72 -1.53 C 3.84 -1.53 3.98 -1.7 3.98 -1.81 C 3.98 -1.91 3.94 -1.95 3.84 -1.95 Z M 2.42 -4.53 L 2.42 -1.95 L 0.72 -1.95 C 1.17 -2.69 1.81 -3.69 2.42 -4.53 Z M 2.42 -4.53 "/>
 </g>
 <g id="glyph-1-0">
@@ -141,7 +144,9 @@
 <use xlink:href="#glyph-0-7" x="10.183" y="122.947"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-8" x="10.183" y="93.847"/>
+<use xlink:href="#glyph-0-8" x="4.064" y="93.262"/>
+<use xlink:href="#glyph-0-5" x="8.218" y="93.262"/>
+<use xlink:href="#glyph-0-9" x="10.183" y="93.262"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-8" x="4.064" y="63.578"/>
@@ -151,7 +156,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-8" x="4.064" y="33.894"/>
 <use xlink:href="#glyph-0-5" x="8.218" y="33.894"/>
-<use xlink:href="#glyph-0-9" x="10.183" y="33.894"/>
+<use xlink:href="#glyph-0-10" x="10.183" y="33.894"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="64.974" y="160.241"/>

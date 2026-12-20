@@ -50,7 +50,7 @@ def balance(a, b):
     a.caption = "static imbalance"
     # (b) dynamic imbalance, edge on
     b.view(-1.9, 2.3, -1.45, 1.45)
-    w = 0.32
+    w, s = 0.32, 0.12
     b.segment((-1.3, 0), (1.3, 0), color="ink", width=2.4)
     b.rounded_rect(-w, -R, w, R, 0.18, color="ink", width=2.6, fill=tint("muted", 0.85))
     p1, p2 = (-w + 0.14, 0.88), (w - 0.14, -0.88)
@@ -63,5 +63,6 @@ def balance(a, b):
     b.text((w, -R), "inner face", pos="below right", color="mutedtext")
     b.text((w + 0.1, 0.9), "balance masses", pos="right")
     b.segment((w + 0.1, 0.9), (w - 0.02, 0.88), color="muted", width=style.CONSTR)
-    b.text((-w - 0.1, 0.88), "extra masses", pos="left")
+    b.text((-w - 0.1, 0.5), "extra masses", pos="left")
+    b.segment((-w - 0.1, 0.5), (p1[0] - 0.06, p1[1] - s), color="muted", width=style.CONSTR)
     b.caption = "dynamic imbalance"

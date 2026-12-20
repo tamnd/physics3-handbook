@@ -42,9 +42,10 @@ def person(c, up):
             pos="right")
     c.helper((0.62, hub[1]), (1.05, hub[1]))
     c.label((0.75, hub[1] - 0.05), r"\omega", pos="right", color="accent")
+    c.view(-0.8, 1.55, -0.05, 2.8)          # the same frame in both panels
 
 
-@figure("m1-09-exr-turntable-wheel", size=(FULL, 2.8), panels=2, share=False, alt=ALT)
+@figure("m1-09-exr-turntable-wheel", size=(4.15, 2.8), panels=2, share=False, alt=ALT)
 def turntable(a, b):
     person(a, True)
     a.text((0.45, 0.25), "at rest", pos="right")

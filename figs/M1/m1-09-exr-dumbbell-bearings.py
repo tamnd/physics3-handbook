@@ -23,7 +23,7 @@ def ellipse(cx, cy, rx, ry, a0=0.0, a1=360.0, n=60):
              cy + ry * math.sin(math.radians(a0 + (a1 - a0) * k / n))) for k in range(n + 1)]
 
 
-@figure("m1-09-exr-dumbbell-bearings", size=(WIDE, 2.2), alt=ALT)
+@figure("m1-09-exr-dumbbell-bearings", size=(3.65, 1.9), alt=ALT)
 def dumbbell(c):
     b = B * S
     a = A * S

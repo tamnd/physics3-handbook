@@ -47,6 +47,6 @@ def internal(a, b):
     b.point(q1, r=2.6)
     b.point(q2, r=2.6)
     m = (P1 + P2) / 2
-    b.arc(m, 0.55, 200, 330, color="ink", width=style.VECTOR, arrow="->")
+    b.arc(m, 0.55, 200, 330, color="ink", width=style.VECTOR, arrow="<-")
     b.point(o, "O", pos="below left")
     b.caption = "a couple: no such internal forces"

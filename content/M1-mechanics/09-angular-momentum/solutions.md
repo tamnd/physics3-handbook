@@ -58,11 +58,11 @@ In the plane, $L_z = m(xv_y - yv_x)$.
 
 (b) $v_2 = r_1v_1/r_2 = 0.40\times2.0/0.10\ \mathrm{m/s} = \qty{8.0}{m/s}$. $K_1 = \tfrac12\times0.20\times2.0^2\ \mathrm{J} = \qty{0.40}{J}$ and $K_2 = \tfrac12\times0.20\times8.0^2\ \mathrm{J} = \qty{6.4}{J}$.
 
-(c) At the radius $r$, $v = L/(mr)$, so $T = mv^2/r = L^2/(mr^3)$. The puck moves inward, along the tension, so the tension does the positive work
+(c) At the radius $r$, $v = L/(mr)$, so $F_T = mv^2/r = L^2/(mr^3)$. The puck moves inward, along the tension, so the tension does the positive work
 $$ W = \int_{r_2}^{r_1} \frac{L^2}{mr^3}\,\mathrm{d}r = \frac{L^2}{2m}\left(\frac{1}{r_2^2} - \frac{1}{r_1^2}\right) . $$
 With $L = 0.20\times0.40\times2.0\ \mathrm{kg\,m^2/s} = \qty{0.16}{kg m^2/s}$, $W = (0.16^2/0.40)\times(100 - 6.25)\ \mathrm{J} = \qty{6.0}{J}$, which is $K_2 - K_1$. Your hand gives this energy.
 
-(d) $T = 0.20\times8.0^2/0.10\ \mathrm{N} = \qty{128}{N}$, about $\qty{1.3e2}{N}$: 64 times the $\qty{2.0}{N}$ at the start.
+(d) $F_T = 0.20\times8.0^2/0.10\ \mathrm{N} = \qty{128}{N}$, about $\qty{1.3e2}{N}$: 64 times the $\qty{2.0}{N}$ at the start.
 :::
 
 ::: answer exr:hurricane-l
@@ -72,7 +72,7 @@ With $L = 0.20\times0.40\times2.0\ \mathrm{kg\,m^2/s} = \qty{0.16}{kg m^2/s}$, $
 ::: solution exr:hurricane-l
 (a) $M = \rho\pi R^2h \approx 1\times\pi\times(2.5\times10^{5})^2\times10^{4}\ \mathrm{kg} \approx \qty{2e15}{kg}$. A uniform disc that turns as a rigid body has $L = \tfrac12 MR^2\omega = \tfrac12 MRv \approx \tfrac12\times2\times10^{15}\times2.5\times10^{5}\times25\ \mathrm{kg\,m^2/s} \approx \qty{6e21}{kg m^2/s}$.
 
-(b) The spin of the Earth has $\qty{5.9e33}{kg m^2/s}$, so the storm takes about $1\times10^{-12}$ of it. The moment of inertia of the solid Earth stays the same, so $\omega$ falls by the same fraction, and the day becomes longer by $10^{-12}\times86\,164\ \mathrm{s} \approx \qty{1e-7}{s}$. The best measurements of the length of the day have an uncertainty of about $10^{-5}\ \mathrm{s}$, a hundred times larger. The whole atmosphere is another matter: the changes of its winds change the day by up to about a millisecond in the course of a year.
+(b) The spin of the Earth has $\qty{5.9e33}{kg m^2/s}$, so the storm takes about $1\times10^{-12}$ of it. The moment of inertia of the solid Earth stays the same, so $\omega$ falls by the same fraction, and the day becomes longer by $10^{-12}\times86\,164\ \mathrm{s} \approx \qty{1e-7}{s}$. The length of a single day is measured with an uncertainty of about $\qty{4e-5}{s}$ (@lab:length-of-day), several hundred times larger. The whole atmosphere is another matter: the changes of its winds change the day by up to about a millisecond in the course of a year.
 :::
 
 ::: answer exr:disc-drop
@@ -92,7 +92,7 @@ With $L = 0.20\times0.40\times2.0\ \mathrm{kg\,m^2/s} = \qty{0.16}{kg m^2/s}$, $
 ::: solution exr:merry-go-round-child
 (a) Take the angular momentum about the axis. The bearing is smooth and the forces at the axle pass through it, so $L$ is constant. Before the jump, $L = mvR = 30\times4.0\times2.0\ \mathrm{kg\,m^2/s} = \qty{240}{kg m^2/s}$. After, $I = \tfrac12\times150\times2.0^2 + 30\times2.0^2 = 300 + 120 = \qty{420}{kg m^2}$, so $\omega = 240/420\ \mathrm{rad/s} = \qty{0.57}{rad/s}$.
 
-(b) $K = \tfrac12\times30\times4.0^2\ \mathrm{J} = \qty{240}{J}$ before and $L^2/(2I) = 240^2/840\ \mathrm{J} = \qty{69}{J}$ after. The landing is an inelastic collision: $\qty{171}{J}$ goes into heat and into the legs of the child.
+(b) $K = \tfrac12\times30\times4.0^2\ \mathrm{J} = \qty{240}{J}$ before and $L^2/(2I) = 240^2/840\ \mathrm{J} = \qty{69}{J}$ after. The landing is a perfectly inelastic collision: $\qty{171}{J}$ goes into heat and into the legs of the child.
 
 (c) $I = 300 + 30\times0.50^2 = \qty{307.5}{kg m^2}$, so $\omega = 240/307.5\ \mathrm{rad/s} = \qty{0.78}{rad/s}$, and $K = 240^2/615\ \mathrm{J} = \qty{93.7}{J}$. The child does the work $93.7 - 68.6 = \qty{25}{J}$. To move on a smaller circle she must pull herself toward the axis, and she moves in the direction of that pull, so her work is positive.
 :::
@@ -178,7 +178,7 @@ $\Omega$ is positive: you turn counterclockwise, seen from above, the way the wh
 :::
 
 ::: answer exr:dumbbell-bearings
-(a) $\qty{0.20}{kg m^2/s}$ along the shaft and $\qty{0.35}{kg m^2/s}$ at right angles to it. (b) $\qty{6.9}{N m}$. (c) $\qty{14}{N}$, in opposite directions, about 1.4 times the weight of the balls. (d) $\alpha = 0$ and $\alpha = \qty{90}{°}$.
+(a) $\qty{0.20}{kg m^2/s}$ along the shaft and $\qty{0.35}{kg m^2/s}$ at right angles to it. (b) $\qty{6.9}{N m}$. (c) $\qty{14}{N}$, in opposite directions, about 1.4 times the weight of the balls. (d) Zero at $\alpha = 0$ and $\alpha = \qty{90}{°}$, largest at $\alpha = \qty{45}{°}$. The torque is the same at $\alpha$ and at $\qty{90}{°} - \alpha$.
 :::
 
 ::: hint exr:dumbbell-bearings
@@ -196,7 +196,7 @@ The torque is at right angles to the shaft and to the plane of the rod, and it t
 
 (c) The two bearings give equal and opposite forces $F$ at the distance $2b$ apart, so $F = \tau/(2b) = 6.93/0.50\ \mathrm{N} = \qty{14}{N}$. The shaft pushes on each bearing with the opposite force, which turns with the rod and shakes the bearing at the rate of the shaft. The weight of the balls is $2\times0.50\times9.81\ \mathrm{N} = \qty{9.8}{N}$, so the force is about 1.4 times the weight, and it grows as $\omega^2$.
 
-(d) $\sin\alpha\cos\alpha = 0$ at $\alpha = 0$ and at $\alpha = \qty{90}{°}$. Then $\mathbf{L}$ is along the shaft. A wheel whose mass is balanced about the axle, so that it stays where you put it at rest, can still have $\mathbf{L}$ not parallel to $\boldsymbol{\omega}$. Then the axle needs a turning torque at each turn, and the wheel shakes at speed. A dynamic balance adds small masses so that $\mathbf{L}$ lies along the axle.
+(d) The torque is proportional to $\sin\alpha\cos\alpha = \tfrac12\sin2\alpha$. This is zero at $\alpha = 0$ and at $\alpha = \qty{90}{°}$, where $L_\perp = 0$. It is largest at $\alpha = \qty{45}{°}$, where $\tau = ma^2\omega^2 = \qty{8.0}{N m}$. It has the same value at $\alpha$ and at $\qty{90}{°} - \alpha$, so the dumbbell of @ex:tilted-dumbbell at $\qty{60}{°}$ needs the same torque, $\qty{6.93}{N m}$, as this one at $\qty{30}{°}$. A wheel whose mass is balanced about the axle, so that it stays where you put it at rest, can still have $\mathbf{L}$ not parallel to $\boldsymbol{\omega}$. Then the axle needs a turning torque at each turn, and the wheel shakes at speed. A dynamic balance adds small masses so that $\mathbf{L}$ lies along the axle.
 :::
 
 ::: answer exr:bicycle-upright
@@ -212,7 +212,7 @@ The torque is at right angles to the shaft and to the plane of the rod, and it t
 
 (d) In a turn of radius $R$ the bicycle balances when the friction of the road gives the centripetal force, so $\tan\phi = v^2/(gR)$, and
 $$ R = \frac{v^2}{g\tan\phi} = \frac{(\qty{5.0}{m/s})^2}{\const[3]{g_n}\times0.0875} = \qty{29}{m} . $$
-The steering angle is about $\qty{1.0}{m}/R = \qty{0.034}{rad} = \qty{2.0}{°}$. A small turn of the handlebar is enough.
+The steering angle is about $\qty{1.0}{m}/R = \qty{0.0343}{rad} = \qty{2.0}{°}$. A small turn of the handlebar is enough.
 
 (e) The bicycle stays up because the rider, and the shape of the fork, steer the front wheel into the lean. The gyroscopes help a little. When the bicycle leans to the right, the torque of gravity turns $\mathbf{L}$ of the front wheel, and the wheel steers to the right, into the lean. A bicycle with an extra wheel that cancels the angular momentum of the front wheel can still be ridden [@jones1970], so the gyroscopes are not necessary.
 :::
@@ -235,7 +235,7 @@ The water moves away from the axis, so $I$ grows.
 
 (c) No external torque acts, so $I\omega$ is constant and the length of the day is proportional to $I$. Then
 $$ \frac{\Delta T}{T} = \frac{\Delta I}{I_\mathrm{E}} = \frac{6.0\times10^{31}}{8.03\times10^{37}} = 7.5\times10^{-7} , $$
-and $\Delta T = 7.5\times10^{-7}\times\qty{86164}{s} = \qty{0.065}{s}$. The day grows longer by about 65 ms. The length of the day is measured to about $\qty{0.01}{ms}$, so this change is large.
+and $\Delta T = 7.5\times10^{-7}\times\qty{86164}{s} = \qty{0.065}{s}$. The day grows longer by about 65 ms. The length of the day is measured to about $\qty{0.04}{ms}$ (@lab:length-of-day), so this change is large.
 
 (d) The rock under Greenland rises slowly when the weight of the ice is gone, which moves mass back toward the axis. The oceans are not even over the globe, and the water does not spread evenly: the sea falls near Greenland, because the ice no longer pulls on it. These effects change the answer by perhaps a third, but not its sign or its size.
 :::

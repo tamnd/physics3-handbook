@@ -12,7 +12,7 @@ ALT = ("Three panels, each with a cat drawn from the side as two halves, the hea
        "upside down, with all four legs up. Middle: the front half has turned over, with short front legs pointing "
        "down, while the back half, with long back legs still up, has turned a little the other way; a large curved "
        "arrow is on the front half and a small one on the back half. Right: the whole cat is upright, with all legs "
-       "down; a curved arrow is on the back half. Each panel says L = 0.")
+       "down; a large curved arrow is on the back half and a small one on the front half. Each panel says L = 0.")
 
 
 def ellipse(cx, cy, rx, ry, a0=0.0, a1=360.0, n=60):
@@ -53,5 +53,5 @@ def cat_righting(a, b, c):
     a.caption = "upside down"
     cat(b, -1, 1, SHORT, LONG, turn_front=1, turn_back=-1)
     b.caption = "the front half turns"
-    cat(c, -1, -1, LONG, SHORT, turn_back=1)
+    cat(c, -1, -1, LONG, SHORT, turn_front=-1, turn_back=1)
     c.caption = "the back half turns"

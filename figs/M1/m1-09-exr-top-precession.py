@@ -20,7 +20,7 @@ ALT = ("A top stands on its tip on the floor, with its axis tilted to the right 
        "vertical.")
 
 
-@figure("m1-09-exr-top-precession", size=(WIDE, 2.6), alt=ALT)
+@figure("m1-09-exr-top-precession", size=(WIDE, 2.05), alt=ALT)
 def top(c):
     t = math.radians(TILT)
     u = (math.sin(t), math.cos(t))          # along the axis
@@ -48,7 +48,8 @@ def top(c):
     c.angle((0.0, 0.0), at(1.0), (0.0, 1.0), label=r"\theta", r=24.0)
     cm = at(d)
     c.point(cm, r=2.2)
-    c.arrow(cm, (cm[0], cm[1] - 0.85), color="ink", width=style.VECTOR, label=r"M\mathbf{g}", pos="right")
+    c.arrow(cm, (cm[0], cm[1] - 0.65), color="ink", width=style.VECTOR, label=r"M\mathbf{g}", pos="right",
+            at=0.35)
     c.brace(at(0.0, -0.95), at(d, -0.95), label="d")
     # the spin about the stem
     top_end = at(d + 1.15)

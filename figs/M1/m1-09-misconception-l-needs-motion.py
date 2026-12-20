@@ -33,5 +33,5 @@ def needs_motion(a, b):
     scene(a, False)
     a.caption = "a straight line"
     scene(b, True)
-    b.caption = "a circle about O"
+    b.caption = "a circle about $O$"
 

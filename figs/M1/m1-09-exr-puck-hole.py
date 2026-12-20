@@ -10,7 +10,7 @@ ALT = ("A table seen at a slant with a small hole in the middle. A puck on the t
        "table, where a hand pulls it down.")
 
 
-@figure("m1-09-exr-puck-hole", size=(WIDE, 2.2), alt=ALT)
+@figure("m1-09-exr-puck-hole", size=(WIDE, 1.6), alt=ALT)
 def puck(c):
     c.polygon([(-2.4, 0.0), (2.4, 0.0), (1.8, 1.0), (-1.8, 1.0)], color="ink", width=style.VECTOR,
               fill=tint("muted", 0.85))
@@ -32,5 +32,5 @@ def puck(c):
             size="footnotesize")
     c.segment(hole, (0.0, -0.9), color="ink", width=style.CTRL, dash="dashed")
     c.rounded_rect(-0.12, -1.25, 0.12, -0.9, 0.06, color="ink", width=style.VECTOR, fill=tint("accent", 0.8))
-    c.arrow((0.3, -0.9), (0.3, -1.3), color="ink", width=style.CTRL)
-    c.text((0.12, -1.1), "pull", pos="right")
+    c.arrow((0.26, -0.9), (0.26, -1.3), color="ink", width=style.CTRL)
+    c.text((0.34, -1.1), "pull", pos="right")

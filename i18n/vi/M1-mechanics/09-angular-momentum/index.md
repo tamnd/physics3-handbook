@@ -1,13 +1,13 @@
 ---
 title: Mômen động lượng
 source: content/M1-mechanics/09-angular-momentum/index.md
-source_hash: "9c4f9f60"
+source_hash: "6921888f"
 translator: agent:m1ch09
 reviewed_by: ""
 ---
 
 ::: figure fig:opening-chair-gyro {fig=m1-09-opening-chair-gyro width=1}
-Một người ngồi trên ghế xoay, mỗi tay cầm một chai nước, dang tay ra và quay chậm (a). Ở thời điểm $t = \qty{4}{s}$, người đó kéo hai chai sát vào ngực (b). Chiếc điện thoại đặt trên ngực ghi tốc độ quay $\omega_z$ bằng con quay hồi chuyển của nó (c). Trong khoảng nửa giây, tốc độ quay tăng từ $1{,}9$ lên $\qty{4.4}{rad/s}$. Trước và sau khi kéo tay vào, ma sát ở ổ trục làm ghế quay chậm lại một chút. Số liệu này là số liệu mô phỏng: nó được tính từ một mô hình của một lần quay như vậy, với các số liệu của @lab:swivel-chair. Đây không phải là kết quả đo, và bài thực hành giúp bạn có số liệu của riêng mình.
+Một người ngồi trên ghế xoay, mỗi tay cầm một chai nước, dang tay ra và quay chậm (a). Ở thời điểm $t = \qty{4}{s}$, người đó kéo hai chai sát vào ngực (b). Chiếc điện thoại đặt trên ngực ghi tốc độ quay $\omega_z$ bằng con quay hồi chuyển của nó (c). Trong chưa đến nửa giây, tốc độ quay tăng từ $1{,}9$ lên $\qty{4.4}{rad/s}$. Trước và sau khi kéo tay vào, ma sát ở ổ trục làm ghế quay chậm lại một chút. Số liệu này là số liệu mô phỏng: nó được tính từ một mô hình của một lần quay như vậy, với các số liệu của @lab:swivel-chair. Đây không phải là kết quả đo, và bài thực hành giúp bạn có số liệu của riêng mình.
 :::
 
 Bạn hãy ngồi trên một chiếc ghế xoay, mỗi tay cầm một chai nước đầy. Dang thẳng tay giữ hai chai ra xa, và nhờ một người bạn quay ghế chậm. Rồi kéo hai chai sát vào ngực. Ghế lập tức quay nhanh hơn, dù người bạn không đẩy thêm và sàn nhà cũng không đẩy gì. Đưa hai chai ra xa trở lại, ghế quay chậm đi. Vận động viên trượt băng nghệ thuật dùng chính mẹo này ở cuối một vòng xoay, còn vận động viên nhảy cầu và thể dục dụng cụ dùng nó khi đang ở trên không.

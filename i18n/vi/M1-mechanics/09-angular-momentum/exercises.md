@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/M1-mechanics/09-angular-momentum/exercises.md
-source_hash: "9d82f306"
+source_hash: "9c438eed"
 translator: agent:m1ch09
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Một quả bóng ở $(3{,}0;\ 4{,}0)\ \mathrm{m}$ với vận tốc $\mathbf{v
 :::
 
 ::: exercise exr:puck-hole (Vật trượt buộc vào sợi dây) {level=2 kind=computation}
-Một vật trượt $\qty{0.20}{kg}$ trượt trên một mặt bàn nhẵn theo đường tròn bán kính $\qty{0.40}{m}$ với tốc độ $\qty{2.0}{m/s}$. Sợi dây buộc vào nó đi xuống qua một lỗ nhỏ ở tâm đường tròn, như @fig:exr-puck-hole cho thấy. Bạn kéo dây từ từ ở phía dưới cho đến khi bán kính còn $\qty{0.10}{m}$. (a) Vì sao mômen động lượng của vật trượt đối với lỗ không đổi? (b) Tìm tốc độ cuối, và động năng trước và sau. (c) Ở mỗi bán kính, lực căng là $T = mv^2/r$. Chứng minh rằng công của lực căng, $\int T\,\mathrm{d}r$ từ $\qty{0.10}{m}$ đến $\qty{0.40}{m}$, bằng độ biến thiên của động năng. (d) Lực căng lúc cuối bằng bao nhiêu?
+Một vật trượt $\qty{0.20}{kg}$ trượt trên một mặt bàn nhẵn theo đường tròn bán kính $\qty{0.40}{m}$ với tốc độ $\qty{2.0}{m/s}$. Sợi dây buộc vào nó đi xuống qua một lỗ nhỏ ở tâm đường tròn, như @fig:exr-puck-hole cho thấy. Bạn kéo dây từ từ ở phía dưới cho đến khi bán kính còn $\qty{0.10}{m}$. (a) Vì sao mômen động lượng của vật trượt đối với lỗ không đổi? (b) Tìm tốc độ cuối, và động năng trước và sau. (c) Ở mỗi bán kính, lực căng là $F_T = mv^2/r$. Chứng minh rằng công của lực căng, $\int F_T\,\mathrm{d}r$ từ $\qty{0.10}{m}$ đến $\qty{0.40}{m}$, bằng độ biến thiên của động năng. (d) Lực căng lúc cuối bằng bao nhiêu?
 :::
 
 ::: figure fig:exr-puck-hole {fig=m1-09-exr-puck-hole width=0.6}
@@ -27,7 +27,7 @@ Một vật trượt trên mặt bàn nhẵn, buộc vào sợi dây đi qua m�
 :::
 
 ::: exercise exr:hurricane-l (Mômen động lượng của một cơn bão) {level=1 kind=estimation}
-Mô hình hóa một cơn bão như một đĩa không khí bán kính $\qty{250}{km}$, cao $\qty{10}{km}$, khối lượng riêng khoảng $\qty{1}{kg/m^3}$, quay như một vật rắn với tốc độ $\qty{25}{m/s}$ ở mép. (a) Ước tính khối lượng và mômen động lượng của nó đối với trục của nó. (b) Không khí đã lấy mômen động lượng này từ phần rắn của Trái Đất. Bỏ qua độ nghiêng của trục cơn bão, và dùng mômen động lượng của chuyển động tự quay của Trái Đất trong @ex:earth-spin-l. Độ dài của ngày thay đổi bao nhiêu? Bạn có đo được sự thay đổi đó không?
+Mô hình hóa một cơn bão như một đĩa không khí bán kính $\qty{250}{km}$, cao $\qty{10}{km}$, khối lượng riêng khoảng $\qty{1}{kg/m^3}$, quay như một vật rắn với tốc độ $\qty{25}{m/s}$ ở mép. (a) Ước tính khối lượng và mômen động lượng của nó đối với trục của nó. (b) Giả sử không khí lấy toàn bộ mômen động lượng này từ phần rắn của Trái Đất. (Các cơn bão thật lấy phần lớn mômen động lượng từ không khí đang quay xung quanh.) Bỏ qua độ nghiêng của trục cơn bão, và dùng mômen động lượng của chuyển động tự quay của Trái Đất trong @ex:earth-spin-l. Độ dài của ngày thay đổi bao nhiêu? Bạn có đo được sự thay đổi đó không?
 :::
 
 ## Bảo toàn mômen động lượng
@@ -91,7 +91,7 @@ Bạn ngồi yên trên một chiếc ghế quay tự do, và cầm một bánh 
 :::
 
 ::: exercise exr:dumbbell-bearings (Một quả tạ nghiêng trên một trục quay) {level=3 kind=computation}
-Hai quả cầu nhỏ, mỗi quả có khối lượng $m = \qty{0.50}{kg}$, ở hai đầu một thanh nhẹ dài $2a = \qty{0.40}{m}$. Trung điểm của thanh được gắn chặt vào một trục quay, thanh hợp với trục góc $\alpha = \qty{30}{°}$, như @fig:exr-dumbbell-bearings cho thấy. Trục quay với tốc độ không đổi $\omega = \qty{20}{rad/s}$ trong hai ổ trục, mỗi ổ cách trung điểm của thanh $b = \qty{0.25}{m}$. Bỏ qua trọng lực. (a) Tìm mômen động lượng $\mathbf{L}$ của hai quả cầu đối với trung điểm của thanh. Cho thành phần của nó dọc theo trục và thành phần vuông góc với trục. (b) Chứng minh rằng $\mathbf{L}$ quay cùng với thanh, và tìm mômen lực mà các ổ trục phải tạo ra. (c) Tìm lực của mỗi ổ trục lên trục quay. So sánh nó với trọng lượng của hai quả cầu. (d) Với những góc $\alpha$ nào thì mômen lực bằng không? Dùng @sec:l-not-parallel-to-omega để giải thích vì sao bánh xe ô tô phải được cân bằng khi đang quay, chứ không chỉ khi đứng yên.
+Hai quả cầu nhỏ, mỗi quả có khối lượng $m = \qty{0.50}{kg}$, ở hai đầu một thanh nhẹ dài $2a = \qty{0.40}{m}$. Trung điểm của thanh được gắn chặt vào một trục quay, thanh hợp với trục góc $\alpha = \qty{30}{°}$, như @fig:exr-dumbbell-bearings cho thấy. Trục quay với tốc độ không đổi $\omega = \qty{20}{rad/s}$ trong hai ổ trục, mỗi ổ cách trung điểm của thanh $b = \qty{0.25}{m}$. Bỏ qua trọng lực. (a) Tìm mômen động lượng $\mathbf{L}$ của hai quả cầu đối với trung điểm của thanh. Cho thành phần của nó dọc theo trục và thành phần vuông góc với trục. (b) Chứng minh rằng $\mathbf{L}$ quay cùng với thanh, và tìm mômen lực mà các ổ trục phải tạo ra. (c) Tìm lực của mỗi ổ trục lên trục quay. So sánh nó với trọng lượng của hai quả cầu. (d) Với những góc $\alpha$ nào thì mômen lực bằng không, và với góc nào thì nó lớn nhất? Quả tạ của @ex:tilted-dumbbell có cùng $m$, $a$ và $\omega$, nhưng thanh của nó hợp với trục góc $\qty{60}{°}$. Vì sao các ổ trục của nó cần cùng một mômen lực? Dùng @sec:l-not-parallel-to-omega để giải thích vì sao bánh xe ô tô phải được cân bằng khi đang quay, chứ không chỉ khi đứng yên.
 :::
 
 ::: figure fig:exr-dumbbell-bearings {fig=m1-09-exr-dumbbell-bearings width=0.7}

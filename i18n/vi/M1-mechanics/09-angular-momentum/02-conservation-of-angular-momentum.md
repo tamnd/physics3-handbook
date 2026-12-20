@@ -1,7 +1,7 @@
 ---
 title: Bảo toàn mômen động lượng
 source: content/M1-mechanics/09-angular-momentum/02-conservation-of-angular-momentum.md
-source_hash: "e2c17b2c"
+source_hash: "965aa98e"
 translator: agent:m1ch09
 reviewed_by: ""
 ---
@@ -95,13 +95,13 @@ Một vận động viên trượt băng quay với $f_1 = \qty{1.5}{Hz}$, tức
 
 *Lời giải.* Mặt băng gần như không tạo ra mômen lực nào đối với trục thẳng đứng, nên $I_1\omega_1 = I_2\omega_2$. Vận tốc góc là $\omega = 2\pi f$, nên tần số quay cũng tuân theo cùng quy tắc:
 $$ f_2 = \frac{I_1}{I_2}\,f_1 = \frac{\qty{3.5}{kg m^2}}{\qty{1.2}{kg m^2}}\times\qty{1.5}{Hz} = \qty{4.4}{Hz} . $$
-*Kiểm tra.* Tốc độ quay tăng khi $I$ giảm, đúng như phải thế. Các vận động viên giỏi đạt 5 đến 6 vòng mỗi giây khi xoay người thật gọn.
+*Kiểm tra.* Tốc độ quay tăng khi $I$ giảm, đúng như phải thế. Các vận động viên nhanh nhất đạt khoảng 5 vòng mỗi giây khi xoay người thật gọn.
 :::
 
 Một vận động viên nhảy cầu dùng cùng quy tắc đó khi ở trên không, đối với trục nằm ngang đi qua khối tâm của cô. Trọng lực không tạo ra mômen nào đối với khối tâm, nên mômen động lượng riêng được giữ cố định từ lúc chân cô rời ván nhảy. @fig:diver-tuck cho thấy kết quả.
 
 ::: estimate est:diver-tuck (Vận động viên nhảy cầu co người)
-Mô hình hóa một vận động viên nhảy cầu đang duỗi thẳng, có khối lượng $m = \qty{60}{kg}$ và chiều cao $\ell = \qty{1.7}{m}$, như một thanh mảnh. Đối với trục nằm ngang đi qua tâm, mômen quán tính của cô là $I_1 = \tfrac{1}{12}m\ell^2 = \qty{14}{kg m^2}$. Khi co người thật gọn, cô là một khối tròn cỡ $\qty{0.5}{m}$, và mômen quán tính của cô vào khoảng $I_2 = \qty{3.5}{kg m^2}$. Việc co người làm cô quay nhanh hơn khoảng $I_1/I_2 = 4$ lần. Một cú nhảy mà khi duỗi thẳng chỉ cho nửa vòng lộn thì khi co người cho hai vòng lộn.
+Mô hình hóa một vận động viên nhảy cầu đang duỗi thẳng, có khối lượng $m = \qty{60}{kg}$ và chiều cao $\ell = \qty{1.7}{m}$, như một thanh mảnh. Đối với trục nằm ngang đi qua tâm, mômen quán tính của cô là $I_1 = \tfrac{1}{12}m\ell^2 = \qty{14}{kg m^2}$. Khi co người thật gọn, cô là một quả cầu bán kính khoảng $r = \qty{0.38}{m}$, và mômen quán tính của cô vào khoảng $I_2 = \tfrac25 m r^2 = \qty{3.5}{kg m^2}$. Việc co người làm cô quay nhanh hơn khoảng $I_1/I_2 = 4$ lần. Một cú nhảy mà khi duỗi thẳng chỉ cho nửa vòng lộn thì khi co người cho hai vòng lộn.
 :::
 
 ::: figure fig:diver-tuck {fig=m1-09-diver-tuck width=1}

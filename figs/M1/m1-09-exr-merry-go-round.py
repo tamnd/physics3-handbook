@@ -12,7 +12,7 @@ ALT = ("A merry-go-round seen from above, a disc of radius 2.0 metres with spoke
        "metres per second.")
 
 
-@figure("m1-09-exr-merry-go-round", size=(WIDE, 2.4), alt=ALT)
+@figure("m1-09-exr-merry-go-round", size=(WIDE, 2.1), alt=ALT)
 def mgr(c):
     disc_top(c, (0, 0), 2.0, color="muted", k=0.8, spokes=6)
     c.circle((0, 0), 0.1, color="ink", width=style.CTRL, fill="white")

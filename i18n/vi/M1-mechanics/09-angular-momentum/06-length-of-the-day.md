@@ -1,7 +1,7 @@
 ---
 title: Độ dài ngày
 source: content/M1-mechanics/09-angular-momentum/06-length-of-the-day.md
-source_hash: "936d0cff"
+source_hash: "18686477"
 translator: agent:m1ch09
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Trái Đất là vật quay lớn nhất mà bạn có thể đo thời gian bằng đồng hồ. Các kính thiên văn vô tuyến và vệ tinh đo chuyển động quay của nó so với các quasar ở rất xa, và Dịch vụ Quốc tế về Chuyển động quay của Trái Đất và các Hệ quy chiếu (IERS) công bố kết quả cho từng ngày kể từ năm 1962 [@iers-eop20c04]. **Độ dài ngày** là thời gian Trái Đất quay một vòng so với Mặt Trời. Nó bằng $\qty{86400}{s}$ cộng thêm vài mili giây, và phần dư này thay đổi từ tuần này sang tuần khác và từ thập kỷ này sang thập kỷ khác. @fig:lod-record cho thấy chuỗi số liệu. Mục này giải thích các thay đổi đó bằng định luật [[conservation-of-angular-momentum]] của Trái Đất, không khí của nó và Mặt Trăng.
 
 ::: figure fig:lod-record {fig=m1-09-lod-record width=1}
-Độ dài ngày trừ đi $\qty{86400}{s}$, từ năm 1962 đến năm 2026, theo chuỗi EOP 20 C04 của IERS [@iers-eop20c04]. Đường mảnh màu xám cho thấy cứ năm ngày một giá trị. Đường đậm là giá trị trung bình trên 12 tháng: nó đạt đỉnh $\qty{3.1}{ms}$ vào năm 1972 và giảm xuống $\qty{-0.3}{ms}$ vào năm 2022. Đường nét đứt là đường thẳng khớp nhất với tất cả các ngày. Nó giảm $\qty{4.2}{ms}$ mỗi thế kỷ.
+Độ dài ngày (LOD) trừ đi $\qty{86400}{s}$, từ năm 1962 đến năm 2026, theo chuỗi EOP 20 C04 của IERS [@iers-eop20c04]. Đường mảnh màu xám cho thấy cứ năm ngày một giá trị. Đường đậm là giá trị trung bình trên 12 tháng: nó đạt đỉnh $\qty{3.1}{ms}$ vào năm 1972 và giảm xuống $\qty{-0.3}{ms}$ vào năm 2022. Đường nét đứt là đường thẳng khớp nhất với tất cả các ngày. Nó giảm $\qty{4.2}{ms}$ mỗi thế kỷ.
 :::
 
 ## Không khí và Trái Đất rắn
@@ -34,7 +34,7 @@ $$ \Delta T = T\,\frac{\Delta L_\mathrm{atm}}{L_\mathrm{E}} = \qty{86164}{s}\tim
 *Kiểm tra.* Ngày dài thêm $\qty{0.39}{ms}$, khoảng một phần ba độ thay đổi từ tháng Bảy đến tháng Tư trong @fig:lod-seasonal. Một thay đổi của gió trung bình khoảng $\qty{3}{m/s}$ trong một năm là đủ cho toàn bộ độ thay đổi đó.
 :::
 
-@fig:lod-seasonal cho thấy năm trung bình của chuỗi số liệu. Ngày dài nhất vào đầu tháng Tư và ngắn nhất vào cuối tháng Bảy, với một đỉnh thứ hai nhỏ hơn vào tháng Mười Một. Từ tháng Bảy đến tháng Tư ngày dài thêm $\qty{1.17}{ms}$, nên theo @eq:lod-atmosphere không khí nhận thêm khoảng $\qty{8e25}{kg m^2/s}$. Phần lớn lượng này đến từ gió. Một phần nhỏ hơn đến từ thủy triều mà Mặt Trời gây ra trong Trái Đất rắn, làm thay đổi hình dạng của nó và do đó thay đổi $I_\mathrm{E}$. Mô hình thủy triều của IERS cho chúng một khoảng biến thiên chừng $\qty{0.35}{ms}$ trong năm trung bình, chủ yếu từ thủy triều chu kỳ nửa năm [@petit2010]. Vậy gió cho khoảng bốn phần năm của sóng. Ngoài ra, lõi lỏng không theo kịp những thay đổi nhanh này. Chỉ lớp phủ và vỏ, với khoảng chín phần mười $I_\mathrm{E}$ [@gross2015], trao đổi mômen động lượng với không khí, nên lượng trao đổi thật nhỏ hơn khoảng một phần mười. Gió cũng thay đổi từ năm này sang năm khác. Trong một đợt [El Niño]{.idx} mạnh, gió về phía đông trên Thái Bình Dương mạnh lên. Khi đó ngày dài thêm vài phần mười mili giây trong vài tháng, như vào các năm 1983 và 2016 trong @fig:lod-record.
+@fig:lod-seasonal cho thấy năm trung bình của chuỗi số liệu. Ngày dài nhất vào đầu tháng Tư và ngắn nhất vào cuối tháng Bảy, với một đỉnh thứ hai nhỏ hơn vào tháng Mười Một. Từ tháng Bảy đến tháng Tư ngày dài thêm $\qty{1.17}{ms}$, nên theo @eq:lod-atmosphere không khí nhận thêm khoảng $\qty{8e25}{kg m^2/s}$. Phần lớn lượng này đến từ gió. Một phần nhỏ hơn đến từ thủy triều mà Mặt Trời gây ra trong Trái Đất rắn, làm thay đổi hình dạng của nó và do đó thay đổi $I_\mathrm{E}$. Mô hình thủy triều của IERS cho chúng một khoảng biến thiên chừng $\qty{0.35}{ms}$ trong năm trung bình, chủ yếu từ thủy triều chu kỳ nửa năm [@petit2010]. Các thủy triều này đạt đỉnh vào các ngày xuân phân và thu phân, không vào những ngày đỉnh của sóng, nên chúng chỉ góp khoảng $\qty{0.23}{ms}$ vào sự thay đổi từ cuối tháng Bảy đến đầu tháng Tư, bằng một phần năm của $\qty{1.17}{ms}$. Vậy gió cho khoảng bốn phần năm của sóng. Ngoài ra, lõi lỏng không theo kịp những thay đổi nhanh này. Chỉ lớp phủ và vỏ, với khoảng chín phần mười $I_\mathrm{E}$ [@gross2015], trao đổi mômen động lượng với không khí, nên lượng trao đổi thật nhỏ hơn khoảng một phần mười. Gió cũng thay đổi từ năm này sang năm khác. Trong một đợt [El Niño]{.idx} mạnh, gió về phía đông trên Thái Bình Dương mạnh lên. Khi đó ngày dài thêm vài phần mười mili giây trong vài tháng, như vào các năm 1983 và 2016 trong @fig:lod-record.
 
 ::: figure fig:lod-seasonal {fig=m1-09-lod-seasonal width=1}
 Năm trung bình của độ dài ngày, từ năm 2000 đến năm 2025 [@iers-eop20c04]. Mỗi chấm là giá trị trung bình của một tháng trừ đi giá trị trung bình của 12 tháng xung quanh nó. Đường cong là đường khớp gồm một sóng chu kỳ một năm và một sóng chu kỳ nửa năm: nó đạt đỉnh $\qty{0.46}{ms}$ vào đầu tháng Tư và giảm xuống $\qty{-0.71}{ms}$ vào cuối tháng Bảy. Thang bên phải cho mômen động lượng mà không khí phải nhận, tính theo @eq:lod-atmosphere.

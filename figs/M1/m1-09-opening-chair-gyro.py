@@ -1,6 +1,6 @@
 """M1, Chapter 9, fig:opening-chair-gyro. A person on a swivel chair pulls two bottles of water in, and the gyroscope
 of a phone records the spin rate. The record is run B2 of the model of lab:swivel-chair (_m1_09.py): omega goes from
-1.88 to 4.44 rad/s during the pull from t = 4.0 s to 4.4 s."""
+1.88 to 4.43 rad/s during the pull from t = 4.0 s to 4.4 s."""
 
 import math
 
@@ -43,6 +43,6 @@ def opening(a, b, g):
     g.path([f(T_PULL, 0), f(T_PULL + T_MOVE, 0), f(T_PULL + T_MOVE, 5), f(T_PULL, 5)], color=None, closed=True,
            fill=tint("muted", 0.85), layer=0)
     g.curve(f.pts(T, W), color="accent", width=style.CTRL)
-    g.label(f(1.8, W[180]), r"1.9", pos="below", size="footnotesize")
+    g.label(f(3.2, W[320]), r"1.9", pos="below", size="footnotesize")
     g.label(f(5.5, W[550]), r"4.4", pos="above", size="footnotesize")
     g.caption = "the record of the gyroscope"

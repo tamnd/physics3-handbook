@@ -10,7 +10,7 @@ ALT = ("A helicopter seen from above. The main rotor blades turn counterclockwis
        "force arrow F at right angles to the tail.")
 
 
-@figure("m1-09-exr-helicopter-tail", size=(WIDE, 2.0), alt=ALT)
+@figure("m1-09-exr-helicopter-tail", size=(WIDE, 1.8), alt=ALT)
 def heli(c):
     c.rounded_rect(-1.0, -0.45, 1.0, 0.45, 0.4, color="ink", width=style.VECTOR, fill=tint("muted", 0.7))
     c.polygon([(0.9, -0.12), (5.0, -0.06), (5.0, 0.06), (0.9, 0.12)], color="ink", width=style.VECTOR,

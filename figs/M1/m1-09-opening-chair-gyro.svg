@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="131.86pt" viewBox="0 0 373.62 131.86">
 <!-- figure m1-09-opening-chair-gyro from figs/M1/m1-09-opening-chair-gyro.py, function opening; fig:opening-chair-gyro -->
-<metadata id="m3-figure">{"name": "m1-09-opening-chair-gyro", "source": "figs/M1/m1-09-opening-chair-gyro.py", "function": "opening", "labels": ["fig:opening-chair-gyro"], "sha256": "4478b4b2542ca6e8747c6b8d1b4218a61ea9b8dde8dbad3752797aed20aec1a3", "alt": "Three panels. Left: a person on a swivel chair, seen from the front, holds a bottle of water in each hand with the arms straight out; a curved arrow shows the slow turn. Middle: the same person with the bottles pulled in to the chest; the curved arrow is drawn thicker for a fast turn. Right: a graph of the spin rate from the gyroscope against time, 0 to 7 seconds. The rate falls slowly from 2.0 to 1.9 radians per second, jumps to 4.4 radians per second between 4.0 and 4.4 seconds, and then falls slowly again."}</metadata>
+<metadata id="m3-figure">{"name": "m1-09-opening-chair-gyro", "source": "figs/M1/m1-09-opening-chair-gyro.py", "function": "opening", "labels": ["fig:opening-chair-gyro"], "sha256": "8fb18a34adc56c174fe46631210eff8b0fc35773659d1f3e3a1a9a9028630183", "alt": "Three panels. Left: a person on a swivel chair, seen from the front, holds a bottle of water in each hand with the arms straight out; a curved arrow shows the slow turn. Middle: the same person with the bottles pulled in to the chest; the curved arrow is drawn thicker for a fast turn. Right: a graph of the spin rate from the gyroscope against time, 0 to 7 seconds. The rate falls slowly from 2.0 to 1.9 radians per second, jumps to 4.4 radians per second between 4.0 and 4.4 seconds, and then falls slowly again."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -295,9 +295,9 @@
 <use xlink:href="#glyph-0-11" x="223.321" y="21.971"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-9" x="254.384" y="75.088"/>
-<use xlink:href="#glyph-0-12" x="258.549" y="75.088"/>
-<use xlink:href="#glyph-0-13" x="260.519" y="75.088"/>
+<use xlink:href="#glyph-0-9" x="275.961" y="76.164"/>
+<use xlink:href="#glyph-0-12" x="280.126" y="76.164"/>
+<use xlink:href="#glyph-0-13" x="282.096" y="76.164"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-7" x="311.413" y="25.629"/>

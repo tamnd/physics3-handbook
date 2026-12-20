@@ -2,7 +2,7 @@
 dot each 0.01 s, the pull from 4.0 s to 4.4 s, and the two line fits over 2 s: omega_1 = 1.88 rad/s at 4.0 s, omega_2 =
 4.43 rad/s at 4.4 s, k = 2.36."""
 
-from phb.figlib import FULL, figure, style, tint
+from phb.figlib import FULL, MARK, figure, style, tint
 
 from _m1_09 import AFTER, BEFORE, RUNS, T_MOVE, T_PULL, Frame, chair_record, fit_line, ratio
 
@@ -29,7 +29,7 @@ def omega(c):
     for (t0, t1), te in ((BEFORE, T_PULL), (AFTER, T_PULL + T_MOVE)):
         a0, a1 = fit_line(T, W, t0, t1)
         lo, hi = (t0, te) if te > t0 else (te, t1)
-        c.path([f(lo, a0 + a1 * lo), f(hi, a0 + a1 * hi)], color="ink", width=style.VECTOR)
+        c.path([f(lo, a0 + a1 * lo), f(hi, a0 + a1 * hi)], color="ink", width=style.VECTOR, layer=MARK)
     c.point(f(T_PULL, W1), hollow=True, r=2.6)
     c.point(f(T_PULL + T_MOVE, W2), hollow=True, r=2.6)
     c.label(f(T_PULL, W1), r"\omega_1 = 1.88", pos="below left", size="footnotesize")

@@ -3,7 +3,7 @@ title: Angular momentum
 ---
 
 ::: figure fig:opening-chair-gyro {fig=m1-09-opening-chair-gyro width=1}
-A person sits on a swivel chair with a bottle of water in each hand and turns slowly with the arms out (a). At $t = \qty{4}{s}$ the person pulls the bottles in to the chest (b). The phone on the chest records the spin rate $\omega_z$ with its gyroscope (c). In about half a second the spin rate goes from $1.9$ to $\qty{4.4}{rad/s}$. Before and after the pull, friction in the bearing slows the chair a little. The record is simulated: it is computed from a model of such a run with the numbers of @lab:swivel-chair. It is not a measurement, and the lab gives you a record of your own.
+A person sits on a swivel chair with a bottle of water in each hand and turns slowly with the arms out (a). At $t = \qty{4}{s}$ the person pulls the bottles in to the chest (b). The phone on the chest records the spin rate $\omega_z$ with its gyroscope (c). In less than half a second the spin rate goes from $1.9$ to $\qty{4.4}{rad/s}$. Before and after the pull, friction in the bearing slows the chair a little. The record is simulated: it is computed from a model of such a run with the numbers of @lab:swivel-chair. It is not a measurement, and the lab gives you a record of your own.
 :::
 
 Sit on a swivel chair with a full bottle of water in each hand. Hold the bottles out at arm's length, and let a friend turn the chair slowly. Then pull the bottles in to your chest. The chair spins faster at once, with no push from the friend and no push from the floor. Push the bottles out again, and the chair slows down. Figure skaters use the same trick at the end of a spin, and divers and gymnasts use it in the air.

@@ -7,7 +7,7 @@ ALT = ("Seen from above: a rod lies across the page on ice, from left to right, 
        "puck below the right end moves up toward it at right angles, with an arrow of 5.0 metres per second.")
 
 
-@figure("m1-09-exr-rod-hit-end", size=(WIDE, 1.6), alt=ALT)
+@figure("m1-09-exr-rod-hit-end", size=(WIDE, 1.35), alt=ALT)
 def rod(c):
     c.rounded_rect(-1.5, -0.05, 1.5, 0.05, 0.04, color="ink", width=style.VECTOR, fill=tint("accent", 0.55))
     c.point((0, 0), r=2.0)
