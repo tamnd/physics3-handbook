@@ -1,7 +1,7 @@
 ---
 title: Chúng ta biết luật bình phương nghịch đảo chính xác đến đâu?
 source: content/E1-electricity-and-magnetism/01-charge/06-chg-inverse-square.md
-source_hash: "901ca04f"
+source_hash: "f1311a5f"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ Cận trên của $|\epsilon|$ trong $1/r^{2+\epsilon}$ từ các phép thử kh
 Vậy số mũ trong định luật Coulomb khác 2 không quá $10^{-15}$, ở thang phòng thí nghiệm. [Định luật tỉ lệ nghịch với bình phương khoảng cách]{.idx key="định luật nghịch đảo bình phương"} là một trong những định luật được kiểm chứng tốt nhất của vật lí.
 
 ::: remark rem:chg-photon-mass (Nơi định luật có thể sai)
-Một số mũ đúng bằng 2 gắn với một sự thật về ánh sáng. Nếu photon có một khối lượng nhỏ, lực điện sẽ giảm nhanh hơn $1/r^2$ ở khoảng cách lớn. Vì vậy, các phép thử của mục này cũng cho các cận trên của [khối lượng photon]{.idx key="photon!khối lượng của"} [@tu2005]. Ở khoảng cách rất ngắn, nhỏ hơn nhiều so với nguyên tử, vật lí lượng tử làm thay đổi định luật, và các cuốn sách về vật lí lượng tử và vật lí hạt sẽ trình bày điều đó. Với mọi khoảng cách trong cuốn sách này, từ nguyên tử đến đường dây tải điện, định luật Coulomb nghiệm đúng.
+Một số mũ đúng bằng 2 gắn với một sự thật về ánh sáng. Nếu photon có một khối lượng nhỏ, lực điện sẽ giảm nhanh hơn $1/r^2$ ở khoảng cách lớn. Vì vậy, các phép thử của mục này cũng cho các cận trên của [khối lượng photon]{.idx key="photon!khối lượng của"} [@tu2005]. Ở những khoảng cách nhỏ hơn nhiều so với nguyên tử, vật lí lượng tử làm thay đổi định luật, và các cuốn sách về vật lí lượng tử và vật lí hạt sẽ trình bày điều đó. Với mọi khoảng cách trong cuốn sách này, từ nguyên tử đến đường dây tải điện, định luật Coulomb nghiệm đúng.
 :::
 
 ::: check chk:chg-inverse-square

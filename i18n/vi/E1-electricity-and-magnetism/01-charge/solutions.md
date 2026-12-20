@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E1-electricity-and-magnetism/01-charge/solutions.md
-source_hash: "a008e366"
+source_hash: "7a23af58"
 translator: agent
 reviewed_by: ""
 ---
@@ -184,7 +184,7 @@ Do tính đối xứng, $Q$ ở tâm cân bằng với mọi giá trị. Hãy c�
 :::
 
 ::: answer exr:chg-balloon-limit
-Khoảng $\qty{4.9}{µC}$, và một lực đẩy khoảng $\qty{1.3}{N}$, cỡ 46 lần trọng lượng. Trong phòng thí nghiệm bạn không bao giờ thấy điều này: điện tích dày đặc nhất ở phía đã cọ xát, nên không khí ở đó bị đánh thủng trước, và điện tích thoát vào không khí từ lâu trước khi quả bóng giữ được $\qty{4.9}{µC}$.
+Khoảng $\qty{4.9}{µC}$, và một lực đẩy khoảng $\qty{1.3}{N}$, cỡ 46 lần trọng lượng. Trong phòng thí nghiệm bạn không bao giờ thấy điều này. Điện tích dày đặc nhất ở phía đã cọ xát, nên không khí ở đó bị đánh thủng trước, và điện tích thoát vào không khí từ lâu trước khi quả bóng giữ được $\qty{4.9}{µC}$.
 :::
 
 ::: hint exr:chg-balloon-limit

@@ -180,7 +180,7 @@ $Q$ at the centre is balanced for any value, by symmetry. Balance the charge at 
 :::
 
 ::: answer exr:chg-balloon-limit
-About $\qty{4.9}{µC}$, and a push of about $\qty{1.3}{N}$, some 46 times the weight. In the lab you never see this: the charge is densest on the rubbed side, so the air breaks down there first, and the charge leaks away into the air long before the balloon holds $\qty{4.9}{µC}$.
+About $\qty{4.9}{µC}$, and a push of about $\qty{1.3}{N}$, some 46 times the weight. In the lab you never see this. The charge is densest on the rubbed side, so the air breaks down there first, and the charge leaks away into the air long before the balloon holds $\qty{4.9}{µC}$.
 :::
 
 ::: hint exr:chg-balloon-limit

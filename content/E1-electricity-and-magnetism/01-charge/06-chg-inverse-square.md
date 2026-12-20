@@ -27,7 +27,7 @@ The bound on $|\epsilon|$ in $1/r^{2+\epsilon}$ from null tests, against the yea
 So the exponent in Coulomb's law differs from 2 by less than $10^{-15}$, at the scale of a laboratory. The [inverse square law]{.idx} is among the best tested laws of physics.
 
 ::: remark rem:chg-photon-mass (Where the law could fail)
-An exponent of exactly 2 is tied to a fact about light. If the photon had a small mass, the electric force would weaken faster than $1/r^2$ at large distances. So the tests of this section also set upper bounds on the [photon mass]{.idx key="photon!mass of"} [@tu2005]. At very short distances, much smaller than an atom, quantum physics changes the law, and the volumes on quantum physics and particles treat it. For all the distances of this volume, from atoms to power lines, Coulomb's law holds.
+An exponent of exactly 2 is tied to a fact about light. If the photon had a small mass, the electric force would weaken faster than $1/r^2$ at large distances. So the tests of this section also set upper bounds on the [photon mass]{.idx key="photon!mass of"} [@tu2005]. At distances much smaller than an atom, quantum physics changes the law, and the volumes on quantum physics and particles treat it. For all the distances of this volume, from atoms to power lines, Coulomb's law holds.
 :::
 
 ::: check chk:chg-inverse-square
