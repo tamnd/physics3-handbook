@@ -1,0 +1,8 @@
+# The labels of figs/M2/m2-04-sound-beats.py in Vietnamese.
+'$\text{sum}$': '$\text{tổng}$'
+'$0.25$': '$0{,}25$'
+'$0.5$': '$0{,}5$'
+'$0.75$': '$0{,}75$'
+'(a)': '(a)'
+'(b)': '(b)'
+'Two graphs of the sum of two tones against time. Top: the first 10 milliseconds, a cosine of amplitude nearly 2 with about four and a half cycles. Bottom: the first second, a dense band of oscillation whose width swells to 2 and shrinks to zero four times, inside a dashed envelope; a double arrow marks one beat period of 0.25 seconds.': 'Hai đồ thị của tổng hai âm theo thời gian. Trên: 10 mili giây đầu, một đường côsin biên độ gần 2 với khoảng bốn chu kì rưỡi. Dưới: giây đầu tiên, một dải dao động dày đặc có bề rộng phồng lên tới 2 và co về không bốn lần, bên trong một đường bao nét đứt; một mũi tên hai đầu đánh dấu một chu kì phách 0,25 giây.'

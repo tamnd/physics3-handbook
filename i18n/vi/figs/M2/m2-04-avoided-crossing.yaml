@@ -1,0 +1,7 @@
+# The labels of figs/M2/m2-04-avoided-crossing.py in Vietnamese.
+'$0.6$': '$0{,}6$'
+'$0.8$': '$0{,}8$'
+'$1.2$': '$1{,}2$'
+'$1.4$': '$1{,}4$'
+'stems: left a, right b': 'các que: trái a, phải b'
+'A graph of the two normal frequencies against the tuning of oscillator b, from 0.6 to 1.4 times the frequency of oscillator a. A dashed horizontal line at 1 and a dashed diagonal line cross at 1, 1. The upper curve, omega plus, follows the horizontal line on the left and the diagonal on the right; the lower curve, omega minus, follows the diagonal on the left and the horizontal line on the right. At the crossing the two curves stay apart by a small gap. Small pairs of stems beside the curves show the shape of each mode: far from the crossing one stem is long and the other short, and at the crossing the two stems are equal, in the same direction on the lower curve and opposite on the upper curve.': 'Đồ thị hai tần số chuẩn theo sự điều chỉnh của dao động tử b, từ 0,6 đến 1,4 lần tần số của dao động tử a. Một đường nằm ngang nét đứt ở 1 và một đường chéo nét đứt cắt nhau tại 1, 1. Đường trên, omega cộng, bám theo đường nằm ngang ở bên trái và đường chéo ở bên phải; đường dưới, omega trừ, bám theo đường chéo ở bên trái và đường nằm ngang ở bên phải. Ở chỗ giao cắt hai đường vẫn cách nhau một khe nhỏ. Các cặp que nhỏ bên cạnh các đường cho dạng của mỗi mode: xa chỗ giao cắt một que dài và que kia ngắn, và ở chỗ giao cắt hai que bằng nhau, cùng chiều trên đường dưới và ngược chiều trên đường trên.'

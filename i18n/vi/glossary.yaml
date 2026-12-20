@@ -1002,6 +1002,35 @@ entries:
     vi: âm sắc
     home: M2
     source: GDPT 2018
+  # M2, coupled oscillators (chapter 4)
+  - en: coupled oscillators
+    vi: dao động tử liên kết
+    home: M2
+    source: university textbooks
+    note: hệ dao động liên kết is also in use for the system as a whole
+  - en: normal mode
+    vi: mode chuẩn
+    home: M2
+    source: university textbooks
+    note: mốt chuẩn and dạng dao động chuẩn are also in use; mode is the form of the M2 front matter
+  - en: normal coordinate
+    vi: tọa độ chuẩn
+    home: M2
+    source: university textbooks
+  - en: stiffness matrix
+    vi: ma trận độ cứng
+    home: M2
+    source: university textbooks
+  - en: beats
+    vi: phách
+    home: M2
+    source: university textbooks
+    note: the beat period is chu kì phách, the beat frequency tần số phách
+  - en: avoided crossing
+    vi: tránh giao cắt
+    home: M2
+    source: university textbooks
+    note: the place of the near crossing is chỗ giao cắt; giả giao cắt is also in use
   # E1
   - en: electric charge
     vi: điện tích

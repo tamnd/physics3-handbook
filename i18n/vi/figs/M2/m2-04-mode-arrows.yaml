@@ -1,0 +1,4 @@
+# The labels of figs/M2/m2-04-mode-arrows.py in Vietnamese.
+'mode 1': 'mode 1'
+'mode 2': 'mode 2'
+'Two rows, each with two blocks between two walls, joined by three springs. Top row, mode 1: both blocks are moved the same distance to the right, and arrows above them point right; the middle spring has its length at rest. Bottom row, mode 2: block 1 is moved to the right and block 2 the same distance to the left, with arrows that point toward each other; a dot marks the middle of the middle spring, which stays fixed.': 'Hai hàng, mỗi hàng có hai vật giữa hai bức tường, nối bằng ba lò xo. Hàng trên, mode 1: hai vật dời cùng một đoạn sang phải, và các mũi tên phía trên chúng chỉ sang phải; lò xo giữa có chiều dài lúc nghỉ. Hàng dưới, mode 2: vật 1 dời sang phải và vật 2 dời cùng một đoạn sang trái, với các mũi tên chỉ về phía nhau; một dấu chấm đánh dấu điểm giữa của lò xo giữa, điểm này đứng yên.'

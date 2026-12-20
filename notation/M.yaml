@@ -679,3 +679,70 @@ symbols:
     concept: ""
     volume: M2/11-waves-in-space
     local: true
+  # M2 Oscillations and Waves, chapter 4
+  - latex: k_\mathrm{c}
+    macro: ""
+    meaning: spring constant of a coupling spring
+    concept: coupled-oscillators
+    volume: M2/04-coupled-oscillators
+    local: false
+  - latex: q_1, q_2
+    macro: ""
+    meaning: normal coordinates
+    concept: normal-coordinate
+    volume: M2/04-coupled-oscillators
+    local: false
+  - latex: \omega_n
+    macro: ""
+    meaning: angular frequency of normal mode n
+    concept: normal-mode
+    volume: M2/04-coupled-oscillators
+    local: false
+  - latex: \mathsf{K}
+    macro: ""
+    meaning: stiffness matrix; sans serif for a matrix, so that the italic K stays the kinetic energy
+    concept: stiffness-matrix
+    volume: M2/04-coupled-oscillators
+    local: false
+  - latex: \mathsf{M}
+    macro: ""
+    meaning: mass matrix; sans serif for a matrix, so that the italic M stays a mass
+    concept: stiffness-matrix
+    volume: M2/04-coupled-oscillators
+    local: false
+  - latex: \mathbf{a}
+    macro: ""
+    meaning: shape of a normal mode, the column of the amplitudes; the acceleration of M1 is not used in the chapter
+    concept: normal-mode
+    volume: M2/04-coupled-oscillators
+    local: true
+  - latex: \bar\omega
+    macro: ""
+    meaning: mean angular frequency of two modes
+    concept: beats
+    volume: M2/04-coupled-oscillators
+    local: false
+  - latex: T_\mathrm{b}, f_\mathrm{b}
+    macro: ""
+    meaning: beat period, beat frequency
+    concept: beats
+    volume: M2/04-coupled-oscillators
+    local: false
+  - latex: \varepsilon
+    macro: ""
+    meaning: coupling ratio k_c/k of two oscillators
+    concept: coupled-oscillators
+    volume: M2/04-coupled-oscillators
+    local: true
+  - latex: \Omega_\mathrm{c}
+    macro: ""
+    meaning: coupling frequency, with \Omega_\mathrm{c}^2 = k_\mathrm{c}/m
+    concept: avoided-crossing
+    volume: M2/04-coupled-oscillators
+    local: true
+  - latex: L
+    macro: ""
+    meaning: length of a pendulum
+    concept: ""
+    volume: M2/04-coupled-oscillators
+    local: true

@@ -1,0 +1,4 @@
+# The labels of figs/M2/m2-04-config-space.py in Vietnamese.
+'(a)': '(a)'
+'(b)': '(b)'
+'Two square plots of x 2 against x 1, in centimetres, each with a dashed square turned by 45 degrees whose corners are at 2 centimetres on the axes. Left: a path that starts at the corner on the x 1 axis, goes round in about three loops that turn from the x 1 axis toward the x 2 axis, and ends on the x 2 axis. Right: after 20 seconds the path fills the dashed square.': 'Hai đồ thị vuông của x 2 theo x 1, theo xentimét, mỗi đồ thị có một hình vuông nét đứt xoay 45 độ với các đỉnh ở 2 xentimét trên các trục. Bên trái: một đường đi bắt đầu ở đỉnh trên trục x 1, đi vòng khoảng ba vòng quay dần từ trục x 1 về phía trục x 2, và kết thúc trên trục x 2. Bên phải: sau 20 giây đường đi phủ kín hình vuông nét đứt.'

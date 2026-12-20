@@ -709,3 +709,111 @@ symbols:
     macro: '\tilde{y}'
     meaning: the complex amplitude of a wave
     volume: M2
+  # M2 Oscillations and Waves, chapter 4
+  - latex: 'x_1'
+    macro: 'x_1'
+    meaning: the displacement of the first oscillator from equilibrium
+    concept: coupled-oscillators
+    volume: M2
+  - latex: 'x_2'
+    macro: 'x_2'
+    meaning: the displacement of the second oscillator from equilibrium
+    concept: coupled-oscillators
+    volume: M2
+  - latex: 'k_\mathrm{c}'
+    macro: 'k_\mathrm{c}'
+    meaning: the spring constant of the coupling spring
+    concept: coupled-oscillators
+    volume: M2
+  - latex: 'q_1'
+    macro: 'q_1'
+    meaning: the first normal coordinate
+    concept: normal-coordinate
+    volume: M2
+  - latex: 'q_2'
+    macro: 'q_2'
+    meaning: the second normal coordinate
+    concept: normal-coordinate
+    volume: M2
+  - latex: '\omega_1'
+    macro: '\omega_1'
+    meaning: the angular frequency of the first normal mode
+    concept: normal-mode
+    volume: M2
+  - latex: '\omega_2'
+    macro: '\omega_2'
+    meaning: the angular frequency of the second normal mode
+    concept: normal-mode
+    volume: M2
+  - latex: 'E_{q_1}'
+    macro: 'E_{q_1}'
+    meaning: the energy of the first normal mode
+    concept: normal-coordinate
+    volume: M2
+  - latex: 'E_{q_2}'
+    macro: 'E_{q_2}'
+    meaning: the energy of the second normal mode
+    concept: normal-coordinate
+    volume: M2
+  - latex: '\mathsf{K}'
+    macro: '\mathsf{K}'
+    meaning: the stiffness matrix
+    concept: stiffness-matrix
+    volume: M2
+  - latex: '\mathsf{M}'
+    macro: '\mathsf{M}'
+    meaning: the mass matrix
+    concept: stiffness-matrix
+    volume: M2
+  - latex: '\bar\omega'
+    macro: '\bar\omega'
+    meaning: the mean angular frequency of the two modes
+    concept: beats
+    volume: M2
+  - latex: 'T_\mathrm{b}'
+    macro: 'T_\mathrm{b}'
+    meaning: the beat period
+    concept: beats
+    volume: M2
+  - latex: 'f_\mathrm{b}'
+    macro: 'f_\mathrm{b}'
+    meaning: the beat frequency
+    concept: beats
+    volume: M2
+  - latex: '\varepsilon'
+    macro: '\varepsilon'
+    meaning: 'the coupling ratio $k_\mathrm{c}/k$'
+    concept: coupled-oscillators
+    volume: M2
+  - latex: 'E_1'
+    macro: 'E_1'
+    meaning: the energy of the first oscillator
+    concept: beats
+    volume: M2
+  - latex: 'E_2'
+    macro: 'E_2'
+    meaning: the energy of the second oscillator
+    concept: beats
+    volume: M2
+  - latex: '\Omega_\mathrm{a}'
+    macro: '\Omega_\mathrm{a}'
+    meaning: the angular frequency of the first oscillator with the other held at rest
+    concept: avoided-crossing
+    volume: M2
+  - latex: '\Omega_\mathrm{b}'
+    macro: '\Omega_\mathrm{b}'
+    meaning: the angular frequency of the second oscillator with the other held at rest
+    concept: avoided-crossing
+    volume: M2
+  - latex: '\Omega_\mathrm{c}'
+    macro: '\Omega_\mathrm{c}'
+    meaning: the coupling frequency
+    concept: avoided-crossing
+    volume: M2
+  - latex: '\mathbf{a}'
+    macro: '\mathbf{a}'
+    meaning: the acceleration
+    volume: M1
+    local:
+      - scope: M2/04-coupled-oscillators
+        meaning: the shape of a normal mode
