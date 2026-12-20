@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/M2-oscillations-and-waves/10-dispersion/solutions.md
-source_hash: "2241563e"
+source_hash: "472dcf58"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
@@ -157,4 +157,28 @@ Mỗi quãng tám rộng hơn 2 một lượng bằng độ cao lên của họa
 
 ::: hint exr:dsp-wake-photo
 (a) Các đỉnh sóng ngang đường đi theo kịp thuyền, nên $v_\mathrm{p} = U$ và $\lambda = 2\pi U^2/g$ (@eq:dsp-kelvin-pace với $\theta = 0$). Giải ra $U$. (b) Tìm $U$ trong @eq:dsp-kelvin-angle. (c) Khoảng cách tăng theo $U^2$. So sánh $U$ với $\sqrt{gL}$ cho $L = \qty{5}{m}$, trước và sau khi tăng tốc: Rabaud và Moisy thấy vệt sóng hẹp khi $U/\sqrt{gL}$ lớn hơn khoảng $0{,}5$.
+:::
+
+::: answer exr:dsp-tray-depth
+(a) $0{,}9955$. (b) $\lambda = \qty{5.15}{cm}$. (c) $\qty{5.7}{Hz}$; dưới khoảng $\qty{6}{Hz}$.
+:::
+
+::: solution exr:dsp-tray-depth
+(a) $kh = 2\pi h/\lambda = 2\pi \times 1{,}5/3{,}09 = 3{,}05$, và $\tanh 3{,}05 = 0{,}9955$. Theo @eq:dsp-water, $\omega$ thay đổi theo hệ số $\sqrt{0{,}9955} = 0{,}9978$, khoảng 0,2 phần trăm. (b) $\tanh(kh) = 0{,}95$ tại $kh = 1{,}832$, nên $k = 1{,}832/\qty{0.015}{m} = \qty{122.1}{rad/m}$ và $\lambda = 2\pi/k = \qty{5.15}{cm}$. (c) $gk = \qty{1198}{s^{-2}}$ và $\gamma_\mathrm{s}k^3/\rho = \qty{0.0728}{N/m} \times (\qty{122.1}{rad/m})^3/\qty{998}{kg/m^3} = \qty{133}{s^{-2}}$. Vậy $\omega^2 = 0{,}95 \times \qty{1331}{s^{-2}} = \qty{1264}{s^{-2}}$, $\omega = \qty{35.6}{rad/s}$ và $f = \omega/(2\pi) = \qty{5.7}{Hz}$. Dưới khoảng $\qty{6}{Hz}$, nước của bài thực hành không còn sâu đối với gợn sóng, và bài thực hành phải dùng hệ thức đầy đủ có $\tanh(kh)$.
+:::
+
+::: answer exr:dsp-ripple-strobe
+(a) Trong một khung hình, mỗi đỉnh sóng đi được một bước sóng. (b) $\qty{0.84}{cm/s}$, ra xa đầu ống. (c) $\qty{0.88}{cm/s}$, về phía đầu ống.
+:::
+
+::: solution exr:dsp-ripple-strobe
+(a) Thời gian giữa hai khung hình là một phần ba mươi giây, bằng một chu kì của âm. Trong một chu kì, mỗi đỉnh sóng đi được một bước sóng, đến chỗ của đỉnh sóng kế tiếp. Vậy mỗi khung hình cho thấy cùng một hình sóng, và gợn sóng trông như đứng yên. (b) Giữa hai khung hình, âm đi qua $31/30$ chu kì, nên mỗi đỉnh sóng đi được $\lambda + \lambda/30$. Mắt theo dõi đỉnh sóng gần nhất, đỉnh này trông như chỉ đi được $\lambda/30$ trong mỗi khung hình, ra xa đầu ống. Trong một giây, tức 30 khung hình, nó trông như đi được $\lambda = \qty{0.84}{cm}$: các đỉnh sóng trông như chạy ra ngoài với $\qty{0.84}{cm/s}$. Tốc độ thật là $f\lambda = \qty{0.26}{m/s}$, lớn hơn 31 lần. (c) Lúc này mỗi đỉnh sóng đi được $\lambda - \lambda/30$ giữa hai khung hình, nên đỉnh sóng gần nhất trông như lùi lại $\lambda/30$ trong mỗi khung hình. Các đỉnh sóng trông như chạy về phía đầu ống với $\qty{0.88}{cm/s}$.
+:::
+
+::: answer exr:dsp-ripple-soap
+(a) $\gamma_\mathrm{s} = \qty{0.0303}{N/m}$, bằng 42 phần trăm giá trị của nước sạch. (b) $\lambda_\mathrm{c} = \qty{1.11}{cm}$ và $v_\mathrm{min} = \qty{0.186}{m/s}$, so với $\qty{1.76}{cm}$ và $\qty{0.227}{m/s}$. (c) Sai số của $\gamma_\mathrm{s}$ là khoảng 7 phần trăm ở $\qty{30}{Hz}$ và khoảng 13 phần trăm ở $\qty{8}{Hz}$.
+:::
+
+::: solution exr:dsp-ripple-soap
+(a) $k = 2\pi/\qty{0.0066}{m} = \qty{952}{rad/m}$ và $\omega = 2\pi \times \qty{30}{Hz} = \qty{188.5}{rad/s}$, nên $\omega^2/k = \qty{37.32}{m/s^2}$. Theo @eq:dsp-lab-line, $\gamma_\mathrm{s}/\rho = (\omega^2/k - g)/k^2 = (\qty{37.32}{m/s^2} - \qty{9.81}{m/s^2})/(\qty{952}{rad/m})^2 = \qty{3.04e-5}{m^3/s^2}$, và $\gamma_\mathrm{s} = \qty{998}{kg/m^3} \times \qty{3.04e-5}{m^3/s^2} = \qty{0.0303}{N/m}$. Giá trị này bằng 42 phần trăm của $\qty{0.0722}{N/m}$ trong bài thực hành. (b) Theo @eq:dsp-crossover, $\lambda_\mathrm{c} = 2\pi\sqrt{\gamma_\mathrm{s}/(\rho g)} = \qty{1.11}{cm}$, và theo @eq:dsp-min-speed, $v_\mathrm{min} = (4g\gamma_\mathrm{s}/\rho)^{1/4} = \qty{0.186}{m/s}$. Các gợn sóng chậm nhất ngắn hơn và chậm hơn so với $\qty{1.76}{cm}$ và $\qty{0.227}{m/s}$ của bài thực hành. (c) Đặt $y = \omega^2/k$, đại lượng này tỉ lệ với $\lambda$ ở một $f$ cố định. Khi đó $\gamma_\mathrm{s} = \rho(y - g)/k^2$, và một sai số $\delta$ của $\lambda$ cho sai số $\left(y/(y - g) + 2\right)\delta$ của $\gamma_\mathrm{s}$. Ở $\qty{30}{Hz}$, $y/(y - g) = 37{,}3/27{,}5 = 1{,}36$, nên sai số là $3{,}4 \times 2 = 7$ phần trăm. Ở $\qty{8}{Hz}$ trong nước sạch, $y = \qty{12.43}{m/s^2}$ và $y/(y - g) = 12{,}43/2{,}62 = 4{,}7$, nên sai số là $6{,}7 \times 2 = 13$ phần trăm. Ở tần số thấp, trọng lực quyết định phần lớn tốc độ, và phần nhỏ đến từ sức căng mặt ngoài thì khó đo.
 :::

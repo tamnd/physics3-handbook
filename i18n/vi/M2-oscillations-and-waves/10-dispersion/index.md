@@ -1,7 +1,7 @@
 ---
 title: Tán sắc
 source: content/M2-oscillations-and-waves/10-dispersion/index.md
-source_hash: "919714fa"
+source_hash: "3ec5bef6"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Hãy quan sát một con vịt trên mặt ao lặng. Phía sau nó, mặt nư�
 
 Cả hai quan sát đều đến từ một sự thật. Trên nước sâu, tốc độ của một sóng phụ thuộc vào bước sóng của nó. Một môi trường có tính chất này thì có tán sắc. Một sợi dây căng, mà Chương 6 và Chương 7 đã nghiên cứu, không có tán sắc: sóng của mọi bước sóng đều chạy cùng một tốc độ $v$, nên một xung giữ nguyên hình dạng. Trên mặt nước, trên chuỗi hạt của Chương 5 và trên một dây đàn piano cứng, tốc độ phụ thuộc vào bước sóng. Khi đó một xung không giữ được hình dạng. Nó loe rộng ra, và các sóng dài và sóng ngắn trong nó tách khỏi nhau.
 
-Tán sắc còn cho một sóng hai tốc độ. Một là tốc độ của từng đỉnh sóng. Hai là tốc độ của một nhóm đỉnh sóng, và đó là tốc độ truyền năng lượng và tín hiệu. @sec:dsp-phase-group tìm cả hai tốc độ từ hệ thức tán sắc $\omega(k)$. @sec:dsp-packets cộng nhiều sóng thành một bó sóng và tìm xem nó loe rộng nhanh đến đâu. @sec:dsp-stiff-string áp dụng các ý tưởng đó cho một dây cứng và cho âm thanh của đàn piano. @sec:dsp-water phát biểu hệ thức tán sắc của sóng nước. @sec:dsp-swell-wake dùng nó cho sóng lừng từ một cơn bão xa và cho vệt sóng sau một con vịt. Trong bài thí nghiệm, bạn đo tốc độ của các gợn sóng trong một khay nướng bánh theo bước sóng của chúng.
+Tán sắc còn cho một sóng hai tốc độ. Một là tốc độ của từng đỉnh sóng. Hai là tốc độ của một nhóm đỉnh sóng, và đó là tốc độ truyền năng lượng và tín hiệu. @sec:dsp-phase-group tìm cả hai tốc độ từ hệ thức tán sắc $\omega(k)$. @sec:dsp-packets cộng nhiều sóng thành một bó sóng và tìm xem nó loe rộng nhanh đến đâu. @sec:dsp-stiff-string áp dụng các ý tưởng đó cho một dây cứng và cho âm thanh của đàn piano. @sec:dsp-water phát biểu hệ thức tán sắc của sóng nước. @sec:dsp-swell-wake dùng nó cho sóng lừng từ một cơn bão xa và cho vệt sóng sau một con vịt. Trong bài thực hành của @sec:dsp-ripple-lab, bạn đo tốc độ của các gợn sóng trong một khay thuỷ tinh theo bước sóng của chúng.
 
 ## Mục tiêu
 

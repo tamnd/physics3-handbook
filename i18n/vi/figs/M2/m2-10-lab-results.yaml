@@ -1,0 +1,8 @@
+# The labels of figs/M2/m2-10-lab-results.py in Vietnamese.
+'$k^2\;(\mathrm{10^4\ \mathrm{rad^2/m^2}})$': '$k^2\;(\mathrm{10^4\ \mathrm{rad^2/m^2}})$'
+'(a)~speed against wavelength': '(a)~tốc độ theo bước sóng'
+'(b)~the straight line': '(b)~đường thẳng'
+'$0.2$': '$0{,}2$'
+'$0.25$': '$0{,}25$'
+'$0.3$': '$0{,}3$'
+'Two graphs of the computed sample record of the ripple lab. Left: the phase velocity against the wavelength, from 0.5 to 3.2 centimetres. Ten points with small error bars follow the predicted curve for clean water: the speed falls from about 0.31 metres per second at 0.5 centimetres to a lowest value near 0.23 metres per second at about 1.7 centimetres, then rises a little. Right: omega squared over k against k squared. The points lie on a straight line that crosses the vertical axis near 9 metres per second squared.': 'Hai đồ thị của bộ số liệu mẫu tính toán cho bài thực hành gợn sóng. Bên trái: vận tốc pha theo bước sóng, từ 0,5 đến 3,2 xentimét. Mười điểm với thanh sai số nhỏ bám theo đường dự đoán cho nước sạch: tốc độ giảm từ khoảng 0,31 mét trên giây ở 0,5 xentimét đến giá trị nhỏ nhất gần 0,23 mét trên giây ở khoảng 1,7 xentimét, rồi tăng lên một chút. Bên phải: omega bình phương chia cho k theo k bình phương. Các điểm nằm trên một đường thẳng cắt trục đứng gần 9 mét trên giây bình phương.'
