@@ -15,7 +15,7 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ### Changed
 
-- `EDITION` pins physics3-agent v0.1.2 (#PIN): the moving figures of the site (`interactive/`), a planned moving figure is a K006 warning, `status: draft` in `volume.yaml`, `phb check --summary`, marked symbols and vectors in components in the units check, and `phb build --draft`. E1 has `status: draft`, so an open reference in E1 is R010, a warning, until the minor release of E1. M1 has no `status`: all its chapters are written, so an open reference in M1 is R002, a fault.
+- `EDITION` pins physics3-agent v0.1.2 (#373): the moving figures of the site (`interactive/`), a planned moving figure is a K006 warning, `status: draft` in `volume.yaml`, `phb check --summary`, marked symbols and vectors in components in the units check, and `phb build --draft`. E1 has `status: draft`, so an open reference in E1 is R010, a warning, until the minor release of E1. M1 has no `status`: all its chapters are written, so an open reference in M1 is R002, a fault.
 
 ## [0.1.4] - 2026-12-20
 
