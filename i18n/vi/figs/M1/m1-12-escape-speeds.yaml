@@ -1,0 +1,7 @@
+# The labels of figs/M1/m1-12-escape-speeds.py in Vietnamese.
+'Earth': 'Trái Đất'
+'ISS': 'ISS'
+'(a)~around the Earth': '(a)~quanh Trái Đất'
+'(b)~around the Sun': '(b)~quanh Mặt Trời'
+'Two graphs of speed against distance from the centre, each with two falling curves: the circular speed v_c and, higher by a factor root 2, the escape speed. Left, around the Earth: a shaded band for the Earth, and at the space station, close outside it, dots at 7.66 and 10.83 km/s with an arrow of 3.17 km/s between them. Right, around the Sun: at the Earth, 1 au, dots at 29.8 and 42.1 km/s with an arrow of 12.3 km/s between them.': 'Hai đồ thị tốc độ theo khoảng cách đến tâm, mỗi đồ thị có hai đường cong đi xuống: tốc độ quỹ đạo tròn v_c và, cao hơn căn 2 lần, tốc độ thoát. Bên trái, quanh Trái Đất: một dải tô màu cho Trái Đất, và ở trạm vũ trụ, gần bên ngoài dải đó, các chấm ở 7,66 và 10,83 km/s với một mũi tên 3,17 km/s giữa chúng. Bên phải, quanh Mặt Trời: ở Trái Đất, 1 au, các chấm ở 29,8 và 42,1 km/s với một mũi tên 12,3 km/s giữa chúng.'
+'Sun': 'Mặt Trời'

@@ -66,7 +66,7 @@ which is $2.7380 \times 10^7\ \mathrm{J/kg} - 4.9825 \times 10^7\ \mathrm{J/kg} 
 
 Divide @eq:turning-points by $m$ and solve the quadratic:
 $$ r = \frac{-GM_\oplus \pm \sqrt{(GM_\oplus)^2 + 2(E/m)(L/m)^2}}{2E/m}. $$
-The two terms under the root nearly cancel, so keep five figures in $E/m$ and $L/m$. The square root is $7.938 \times 10^{13}\ \mathrm{m^3/s^2}$, and the two roots are $r_p = 7111\ \mathrm{km}$ and $r_a = 10\,648\ \mathrm{km}$. The heights are $733\ \mathrm{km}$ and $4270\ \mathrm{km}$. The satellite never comes below 733 km, where the air is very thin, so the drag on it is small.
+The two terms under the root nearly cancel, so keep five figures in $E/m$ and $L/m$. The square root is $7.938 \times 10^{13}\ \mathrm{m^3/s^2}$, and the two roots are $r_p = 7111\ \mathrm{km}$ and $r_a = 10\,648\ \mathrm{km}$. The heights are $733\ \mathrm{km}$ and $4270\ \mathrm{km}$. The satellite never comes below 733 km, where the air is thin, so the drag on it is small.
 
 As a check, @eq:bound-orbit gives $r \le GM_\oplus/(-E/m) = 17\,759\ \mathrm{km}$, which is $r_p + r_a$, as it must be: the sum of the roots of the quadratic is $-GMm/E$.
 :::

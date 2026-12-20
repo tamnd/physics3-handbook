@@ -1,7 +1,7 @@
 ---
 title: Thế năng hiệu dụng
 source: content/M1-mechanics/12-orbits/03-effective-potential.md
-source_hash: "eb0d8c12"
+source_hash: "0878564a"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -70,7 +70,7 @@ tức là $2{,}7380 \times 10^7\ \mathrm{J/kg} - 4{,}9825 \times 10^7\ \mathrm{J
 
 Chia @eq:turning-points cho $m$ và giải phương trình bậc hai:
 $$ r = \frac{-GM_\oplus \pm \sqrt{(GM_\oplus)^2 + 2(E/m)(L/m)^2}}{2E/m}. $$
-Hai số hạng dưới dấu căn gần triệt tiêu nhau, nên hãy giữ năm chữ số trong $E/m$ và $L/m$. Căn bậc hai bằng $7{,}938 \times 10^{13}\ \mathrm{m^3/s^2}$, và hai nghiệm là $r_p = 7111\ \mathrm{km}$ và $r_a = 10\,648\ \mathrm{km}$. Các độ cao là $733\ \mathrm{km}$ và $4270\ \mathrm{km}$. Vệ tinh không bao giờ xuống thấp hơn 733 km, nơi không khí rất loãng, nên lực cản lên nó nhỏ.
+Hai số hạng dưới dấu căn gần triệt tiêu nhau, nên hãy giữ năm chữ số trong $E/m$ và $L/m$. Căn bậc hai bằng $7{,}938 \times 10^{13}\ \mathrm{m^3/s^2}$, và hai nghiệm là $r_p = 7111\ \mathrm{km}$ và $r_a = 10\,648\ \mathrm{km}$. Các độ cao là $733\ \mathrm{km}$ và $4270\ \mathrm{km}$. Vệ tinh không bao giờ xuống thấp hơn 733 km, nơi không khí loãng, nên lực cản lên nó nhỏ.
 
 Để kiểm tra, @eq:bound-orbit cho $r \le GM_\oplus/(-E/m) = 17\,759\ \mathrm{km}$, đúng bằng $r_p + r_a$, như phải thế: tổng hai nghiệm của phương trình bậc hai là $-GMm/E$.
 :::

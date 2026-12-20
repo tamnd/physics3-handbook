@@ -1,7 +1,7 @@
 ---
 title: Năng lượng quỹ đạo
 source: content/M1-mechanics/12-orbits/06-orbital-energy.md
-source_hash: "64e30318"
+source_hash: "d5d2ad08"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -26,7 +26,11 @@ Bây giờ thay @eq:orbit-energy-axis vào năng lượng $\tfrac12 mv^2 - GMm/r
 $$ v^2 = GM\left( \frac{2}{r} - \frac{1}{a} \right). $$ {#eq:vis-viva}
 :::
 
-Đây là **phương trình vis-viva**. Tên này là tiếng Latin, nghĩa là "lực sống", tên cũ của $mv^2$. Nó cho tốc độ ở mỗi khoảng cách $r$ của một quỹ đạo chỉ từ $a$. Trên một đường tròn, $r = a$ và nó cho $v^2 = GM/a$, tốc độ quỹ đạo tròn. Ở điểm cận tâm và điểm viễn tâm, nó cho hai tốc độ cực trị. Sao chổi Halley có $q = 0{,}575\ \mathrm{au}$ và $a = 17{,}93\ \mathrm{au}$. @eq:vis-viva cho $55{,}1\ \mathrm{km/s}$ ở điểm cận nhật và $0{,}90\ \mathrm{km/s}$ ở điểm viễn nhật. Tỉ số hai tốc độ là $61$, bằng tỉ số các khoảng cách, đúng như định luật diện tích đòi hỏi.
+Đây là **phương trình vis-viva**. Tên này là tiếng Latin, nghĩa là "lực sống", tên cũ của $mv^2$. Nó cho tốc độ ở mỗi khoảng cách $r$ của một quỹ đạo chỉ từ $a$. @fig:same-a-orbits cho thấy ba quỹ đạo có cùng $a$ và một đường cong tốc độ duy nhất mà chúng dùng chung. Trên một đường tròn, $r = a$ và nó cho $v^2 = GM/a$, tốc độ quỹ đạo tròn. Ở điểm cận tâm và điểm viễn tâm, nó cho hai tốc độ cực trị. Sao chổi Halley có $q = 0{,}575\ \mathrm{au}$ và $a = 17{,}93\ \mathrm{au}$. @eq:vis-viva cho $55{,}1\ \mathrm{km/s}$ ở điểm cận nhật và $0{,}90\ \mathrm{km/s}$ ở điểm viễn nhật. Tỉ số hai tốc độ là $61$, bằng tỉ số các khoảng cách, đúng như định luật diện tích đòi hỏi.
+
+::: figure fig:same-a-orbits {fig=m1-12-same-a-orbits width=1.0 alt="Two panels. Left: a circle and two ellipses, e = 0.5 and e = 0.8, all with the same semi-major axis and one focus F; the more eccentric ellipse reaches closer to F and farther from it. Right: one falling curve of speed against distance, v over v_c against r over a. Dots on it mark where each orbit is nearest and farthest: the circle at the single point 1, 1, the ellipse e = 0.5 between 0.5 and 1.5, and e = 0.8 between 0.2 and 1.8."}
+Ba quỹ đạo có cùng bán trục lớn $a$ quanh một tiêu điểm $F$. (a) Đường tròn $e = 0$ và hai elip $e = 0{,}5$ và $e = 0{,}8$ có cùng năng lượng $-GMm/(2a)$ và cùng chu kì. (b) @eq:vis-viva cho một đường cong duy nhất của tốc độ $v$ theo khoảng cách $r$ cho cả ba quỹ đạo, với $v_c = \sqrt{GM/a}$. Mỗi quỹ đạo dùng phần đường cong giữa $r_p$ và $r_a$ của nó (các chấm). Quỹ đạo có tâm sai lớn hơn đi nhanh hơn ở điểm cận tâm và chậm hơn ở điểm viễn tâm.
+:::
 
 Trước khi dùng các công thức này, hãy kiểm tra đơn vị của chúng. Một công thức vật lí có đơn vị sai thì sai, dù các con số của nó thế nào.
 
@@ -49,7 +53,11 @@ $$ v_\text{esc} = \sqrt2\,v_c. $$ {#eq:escape-circular}
 
 Thoát là một điều kiện về năng lượng, không phải về hướng ngắm. Ở bề mặt Trái Đất, tốc độ thoát là $11{,}18\ \mathrm{km/s}$. Trạm Vũ trụ Quốc tế chuyển động với tốc độ $7{,}66\ \mathrm{km/s}$ ở $r = 6795\ \mathrm{km}$, nơi tốc độ thoát là $10{,}83\ \mathrm{km/s}$. Một tàu rời trạm chỉ cần thêm $3{,}17\ \mathrm{km/s}$ theo chiều chuyển động. Xét về tốc độ, bước lên quỹ đạo đã là phần lớn quãng đường đến lúc thoát.
 
-Quy tắc này cũng đúng quanh Mặt Trời. Ở $1\ \mathrm{au}$, tốc độ thoát khỏi Mặt Trời là $42{,}1\ \mathrm{km/s}$. Trái Đất đã chuyển động với tốc độ $29{,}8\ \mathrm{km/s}$. Một tàu thăm dò rời Trái Đất theo chiều chuyển động của Trái Đất chỉ cần thêm $12{,}3\ \mathrm{km/s}$, so với Trái Đất và ở xa nó, để rời Hệ Mặt Trời.
+Quy tắc này cũng đúng quanh Mặt Trời. Ở $1\ \mathrm{au}$, tốc độ thoát khỏi Mặt Trời là $42{,}1\ \mathrm{km/s}$. Trái Đất đã chuyển động với tốc độ $29{,}8\ \mathrm{km/s}$. Một tàu thăm dò rời Trái Đất theo chiều chuyển động của Trái Đất chỉ cần thêm $12{,}3\ \mathrm{km/s}$, so với Trái Đất và ở xa nó, để rời Hệ Mặt Trời. @fig:escape-speeds vẽ cả hai trường hợp.
+
+::: figure fig:escape-speeds {fig=m1-12-escape-speeds width=1.0 alt="Two graphs of speed against distance from the centre, each with two falling curves: the circular speed v_c and, higher by a factor root 2, the escape speed. Left, around the Earth: a shaded band for the Earth, and at the space station, close outside it, dots at 7.66 and 10.83 km/s with an arrow of 3.17 km/s between them. Right, around the Sun: at the Earth, 1 au, dots at 29.8 and 42.1 km/s with an arrow of 12.3 km/s between them."}
+Tốc độ quỹ đạo tròn $v_c$ và tốc độ thoát $v_\text{esc} = \sqrt2\,v_c$ (tô màu) theo khoảng cách $r$ đến tâm. (a) Quanh Trái Đất (tô xám). Trạm vũ trụ chuyển động với tốc độ $7{,}66\ \mathrm{km/s}$ và chỉ cần thêm $3{,}17\ \mathrm{km/s}$ để thoát. (b) Quanh Mặt Trời. Trái Đất chuyển động với tốc độ $29{,}8\ \mathrm{km/s}$, và một tàu thăm dò rời đi theo chiều chuyển động này cần thêm $12{,}3\ \mathrm{km/s}$.
+:::
 
 ## Quỹ đạo chuyển Hohmann {#sec:hohmann}
 

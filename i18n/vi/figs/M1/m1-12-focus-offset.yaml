@@ -1,0 +1,7 @@
+# The labels of figs/M1/m1-12-focus-offset.py in Vietnamese.
+'Mars': 'Sao Hỏa'
+'(a)~linear scales': '(a)~thang tuyến tính'
+'(b)~logarithmic scales': '(b)~thang lôgarit'
+'$\text{slope } 1$': '$\text{hệ số góc } 1$'
+'$\text{slope } 2$': '$\text{hệ số góc } 2$'
+'Two graphs against the eccentricity e. Two curves: c over a, the offset of the focus, a straight line equal to e; and 1 minus b over a, the flattening, which stays well below the line and rises steeply only near e = 1. Left: linear scales from 0 to 1. Right: logarithmic scales, where the offset is a line of slope 1 and the flattening is close to a line of slope 2 for small e. A dashed line marks Mars at e = 0.0934: offset 0.0934, flattening 0.0044.': 'Hai đồ thị theo tâm sai e. Hai đường: c chia a, độ lệch của tiêu điểm, là một đường thẳng bằng e; và 1 trừ b chia a, độ dẹt, luôn nằm thấp hơn hẳn đường thẳng đó và chỉ tăng nhanh khi gần e = 1. Bên trái: thang tuyến tính từ 0 đến 1. Bên phải: thang lôgarit, trong đó độ lệch là một đường thẳng có hệ số góc 1 và độ dẹt gần với một đường thẳng có hệ số góc 2 khi e nhỏ. Một đường nét đứt đánh dấu Sao Hỏa ở e = 0,0934: độ lệch 0,0934, độ dẹt 0,0044.'

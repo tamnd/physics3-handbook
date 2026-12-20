@@ -22,7 +22,11 @@ Set $\tfrac12 mv^2 - GMm/r = -GMm/(2a)$. Divide by $\tfrac12 m$:
 $$ v^2 = GM\left( \frac{2}{r} - \frac{1}{a} \right). $$ {#eq:vis-viva}
 :::
 
-This is the **vis-viva equation**. The name is Latin for "living force", the old name of $mv^2$. It gives the speed at each distance $r$ of an orbit from $a$ only. On a circle, $r = a$ and it gives $v^2 = GM/a$, the circular speed. At the periapsis and the apoapsis it gives the two extreme speeds. Comet Halley has $q = 0.575\ \mathrm{au}$ and $a = 17.93\ \mathrm{au}$. @eq:vis-viva gives $55.1\ \mathrm{km/s}$ at the perihelion and $0.90\ \mathrm{km/s}$ at the aphelion. The ratio of the two speeds is $61$, the ratio of the distances, as the law of areas requires.
+This is the **vis-viva equation**. The name is Latin for "living force", the old name of $mv^2$. It gives the speed at each distance $r$ of an orbit from $a$ only. @fig:same-a-orbits shows three orbits with the same $a$ and the one curve of speed that they share. On a circle, $r = a$ and it gives $v^2 = GM/a$, the circular speed. At the periapsis and the apoapsis it gives the two extreme speeds. Comet Halley has $q = 0.575\ \mathrm{au}$ and $a = 17.93\ \mathrm{au}$. @eq:vis-viva gives $55.1\ \mathrm{km/s}$ at the perihelion and $0.90\ \mathrm{km/s}$ at the aphelion. The ratio of the two speeds is $61$, the ratio of the distances, as the law of areas requires.
+
+::: figure fig:same-a-orbits {fig=m1-12-same-a-orbits width=1.0 alt="Two panels. Left: a circle and two ellipses, e = 0.5 and e = 0.8, all with the same semi-major axis and one focus F; the more eccentric ellipse reaches closer to F and farther from it. Right: one falling curve of speed against distance, v over v_c against r over a. Dots on it mark where each orbit is nearest and farthest: the circle at the single point 1, 1, the ellipse e = 0.5 between 0.5 and 1.5, and e = 0.8 between 0.2 and 1.8."}
+Three orbits with the same semi-major axis $a$ about one focus $F$. (a) The circle $e = 0$ and the ellipses $e = 0.5$ and $e = 0.8$ have the same energy $-GMm/(2a)$ and the same period. (b) @eq:vis-viva gives one curve of the speed $v$ against the distance $r$ for all three, with $v_c = \sqrt{GM/a}$. Each orbit uses the part of the curve between its $r_p$ and its $r_a$ (dots). The more eccentric orbit goes faster at its periapsis and slower at its apoapsis.
+:::
 
 Before you use these formulas, check their units. A formula of physics that has the wrong units is wrong, whatever its numbers.
 
@@ -45,7 +49,11 @@ $$ v_\text{esc} = \sqrt2\,v_c. $$ {#eq:escape-circular}
 
 Escape is a condition on the energy, not on the aim. At the surface of the Earth the escape speed is $11.18\ \mathrm{km/s}$. The International Space Station moves at $7.66\ \mathrm{km/s}$ at $r = 6795\ \mathrm{km}$, where the escape speed is $10.83\ \mathrm{km/s}$. A craft that leaves the station needs only $3.17\ \mathrm{km/s}$ more, along its motion. In speed, the step into orbit is most of the way to escape.
 
-The same rule holds around the Sun. At $1\ \mathrm{au}$ the escape speed from the Sun is $42.1\ \mathrm{km/s}$. The Earth already moves at $29.8\ \mathrm{km/s}$. A probe that leaves the Earth along the motion of the Earth needs only $12.3\ \mathrm{km/s}$ more, relative to the Earth and far from it, to leave the Solar System.
+The same rule holds around the Sun. At $1\ \mathrm{au}$ the escape speed from the Sun is $42.1\ \mathrm{km/s}$. The Earth already moves at $29.8\ \mathrm{km/s}$. A probe that leaves the Earth along the motion of the Earth needs only $12.3\ \mathrm{km/s}$ more, relative to the Earth and far from it, to leave the Solar System. @fig:escape-speeds draws both cases.
+
+::: figure fig:escape-speeds {fig=m1-12-escape-speeds width=1.0 alt="Two graphs of speed against distance from the centre, each with two falling curves: the circular speed v_c and, higher by a factor root 2, the escape speed. Left, around the Earth: a shaded band for the Earth, and at the space station, close outside it, dots at 7.66 and 10.83 km/s with an arrow of 3.17 km/s between them. Right, around the Sun: at the Earth, 1 au, dots at 29.8 and 42.1 km/s with an arrow of 12.3 km/s between them."}
+The circular speed $v_c$ and the escape speed $v_\text{esc} = \sqrt2\,v_c$ (coloured) against the distance $r$ from the centre. (a) Around the Earth (shaded). The space station moves at $7.66\ \mathrm{km/s}$ and needs only $3.17\ \mathrm{km/s}$ more to escape. (b) Around the Sun. The Earth moves at $29.8\ \mathrm{km/s}$, and a probe that leaves along this motion needs $12.3\ \mathrm{km/s}$ more.
+:::
 
 ## The Hohmann transfer {#sec:hohmann}
 
