@@ -1,0 +1,67 @@
+# E1, chapter 13, fig:emw-poynting-wire. A resistor of 6 ohms: a wire of length L = 10 cm and radius a. The reader
+# sets the voltage V across it, of either sign, and the radius a. The figure gives E = V/L along the wire,
+# B = mu0 I/(2 pi a) at its surface, the Poynting vector S = VI/(2 pi a L) at the surface and the power
+# P = S 2 pi a L = VI that flows in through the side, as in der:emw-poynting-wire. At the start values, 6 V and
+# 1.0 mm, it is the still picture, figs/E1/e1-13-poynting-wire.py.
+inputs:
+  - key: V
+    label:
+      en: "Voltage across the resistor, <var>V</var> (V)"
+      vi: "Điện áp giữa hai đầu điện trở, <var>V</var> (V)"
+    min: -12
+    max: 12
+    step: 0.5
+    start: 6
+  - key: a
+    label:
+      en: "Radius of the wire, <var>a</var> (mm)"
+      vi: "Bán kính của dây, <var>a</var> (mm)"
+    min: 0.2
+    max: 2
+    step: 0.1
+    start: 1
+readout:
+  - key: I
+    label: "<var>I</var>"
+    unit: "A"
+    digits: 2
+  - key: E
+    label: "<var>E</var>"
+    unit: "V/m"
+    digits: 0
+  - key: B
+    label: "<var>B</var>"
+    unit: "mT"
+    digits: 3
+  - key: S
+    label: "<var>S</var>"
+    unit: "kW/m<sup>2</sup>"
+    digits: 2
+  - key: P
+    label: "<var>P</var>"
+    unit: "W"
+    digits: 2
+say:
+  right:
+    en: "The current flows to the right, the electric field points along it, and the magnetic field circles it. The Poynting vector points into the wire from every side. The power that flows in through the side is {P} W, the voltage times the current."
+    vi: "Dòng điện chạy sang phải, điện trường hướng dọc theo nó, và từ trường bao quanh nó. Vectơ Poynting hướng vào dây từ mọi phía. Công suất chảy vào qua mặt bên là {P} W, bằng điện áp nhân với dòng điện."
+  left:
+    en: "The current flows to the left. Both fields turn round, so the Poynting vector still points into the wire. The power that flows in through the side is {P} W, the voltage times the current."
+    vi: "Dòng điện chạy sang trái. Cả hai trường đều đổi chiều, nên vectơ Poynting vẫn hướng vào dây. Công suất chảy vào qua mặt bên là {P} W, bằng điện áp nhân với dòng điện."
+  none:
+    en: "With no voltage there is no current and no field, and no energy flows into the wire."
+    vi: "Khi không có điện áp thì không có dòng điện và không có trường, và không có năng lượng nào chảy vào dây."
+# The derivation: S = VI/(2 pi a L) and P = S 2 pi a L = VI. For 6 V and 1.0 mm, I = 1.0 A, E = 60 V/m, B = 0.20 mT
+# and S = 9.5 kW/m^2, with mu0 = 1.25663706127e-6 N/A^2. When V turns round, E and B turn round and S does not. A
+# thicker wire has a smaller S over a larger side, and P stays VI.
+checks:
+  - in: {V: 6, a: 1}
+    out: {I: 1, E: 60, B: 0.19999999997359344, S: 9.54929658551372, P: 6, say: right}
+  - in: {V: -6, a: 1}
+    out: {I: -1, E: 60, B: 0.19999999997359344, S: 9.54929658551372, P: 6, say: left}
+  - in: {V: 12, a: 0.2}
+    out: {I: 2, E: 120, B: 1.9999999997359348, S: 190.9859317102744, P: 24, say: right}
+  - in: {V: 3, a: 2}
+    out: {I: 0.5, S: 1.193662073189215, P: 1.5, say: right}
+  - in: {V: 0, a: 1}
+    out: {I: 0, E: 0, B: 0, S: 0, P: 0, say: none}

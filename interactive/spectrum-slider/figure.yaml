@@ -1,0 +1,56 @@
+# E1, chapter 13, fig:emw-opening. The electromagnetic spectrum on one scale of wavelength, from 1 km to 1 fm, as in
+# the still picture, figs/E1/e1-13-opening.py. The reader sets the frequency f; a mark shows the wavelength
+# lambda = c/f on the scale, the band that holds it turns to the accent, and the sentence names the band with lambda
+# and f. At the start value, f = 10^14.75 Hz, the mark is in the visible band (green light, 533 nm).
+inputs:
+  - key: lf
+    label:
+      en: "Frequency, log<sub>10</sub>(<var>f</var>/Hz)"
+      vi: "Tần số, log<sub>10</sub>(<var>f</var>/Hz)"
+    min: 5.5
+    max: 23.4
+    step: 0.05
+    start: 14.75
+readout: []
+say:
+  radio:
+    en: "Radio waves, as from a radio mast. The wavelength is {lm} × 10{le} m and the frequency is {fm} × 10{fe} Hz."
+    vi: "Sóng vô tuyến, như từ một cột ăng ten. Bước sóng là {lm} × 10{le} m và tần số là {fm} × 10{fe} Hz."
+  microwave:
+    en: "Microwaves, as in a microwave oven. The wavelength is {lm} × 10{le} m and the frequency is {fm} × 10{fe} Hz."
+    vi: "Vi sóng, như trong một lò vi sóng. Bước sóng là {lm} × 10{le} m và tần số là {fm} × 10{fe} Hz."
+  infrared:
+    en: "Infrared, as from a warm body. The wavelength is {lm} × 10{le} m and the frequency is {fm} × 10{fe} Hz."
+    vi: "Hồng ngoại, như từ một cơ thể ấm. Bước sóng là {lm} × 10{le} m và tần số là {fm} × 10{fe} Hz."
+  visible:
+    en: "Visible light, the colours that the eye sees, as from the Sun or a lamp. The wavelength is {lm} × 10{le} m and the frequency is {fm} × 10{fe} Hz."
+    vi: "Ánh sáng nhìn thấy, những màu mà mắt thấy được, như từ Mặt Trời hay một ngọn đèn. Bước sóng là {lm} × 10{le} m và tần số là {fm} × 10{fe} Hz."
+  uv:
+    en: "Ultraviolet, shorter than the visible band, which the eye does not see. The wavelength is {lm} × 10{le} m and the frequency is {fm} × 10{fe} Hz."
+    vi: "Tử ngoại, ngắn hơn dải nhìn thấy, mà mắt không thấy. Bước sóng là {lm} × 10{le} m và tần số là {fm} × 10{fe} Hz."
+  xray:
+    en: "X-rays, as from an X-ray tube. The wavelength is {lm} × 10{le} m and the frequency is {fm} × 10{fe} Hz."
+    vi: "Tia X, như từ một ống tia X. Bước sóng là {lm} × 10{le} m và tần số là {fm} × 10{fe} Hz."
+  gamma:
+    en: "Gamma rays, as from a nucleus. The wavelength is {lm} × 10{le} m and the frequency is {fm} × 10{fe} Hz."
+    vi: "Tia gamma, như từ một hạt nhân. Bước sóng là {lm} × 10{le} m và tần số là {fm} × 10{fe} Hz."
+# lambda = c/f with c = 299792458 m/s. The bands of the still picture: radio above 0.3 m, microwave to 1 mm, infrared
+# to 700 nm, visible to 400 nm, ultraviolet to 10 nm, X-ray to 10 pm, and gamma below. lm and fm are the mantissas
+# of lambda and f; le and fe are their exponents, written as superscripts.
+checks:
+  - in: {lf: 14.75}
+    out: {lam: 5.331147553463585e-7, lm: 5.331147553463586, le: "⁻⁷", fm: 5.62341325190349, fe: "¹⁴", say: visible}
+  - in: {lf: 6}
+    out: {lam: 299.792458, lm: 2.99792458, le: "²", fm: 1, fe: "⁶", say: radio}
+  - in: {lf: 9.5}
+    out: {lam: 0.09480269926203672, le: "⁻²", say: microwave}
+  - in: {lf: 13}
+    out: {lam: 2.99792458e-5, le: "⁻⁵", say: infrared}
+  - in: {lf: 15}
+    out: {lam: 2.99792458e-7, le: "⁻⁷", say: uv}
+  - in: {lf: 17.5}
+    out: {lam: 9.48026992620367e-10, le: "⁻¹⁰", say: xray}
+  - in: {lf: 20}
+    out: {lam: 2.99792458e-12, le: "⁻¹²", say: gamma}
+  - in: {lf: 23.4}
+    out: {lm: 1.1934952720765855, le: "⁻¹⁵", fe: "²³", say: gamma}

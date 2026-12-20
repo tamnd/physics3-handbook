@@ -1,0 +1,51 @@
+# E1, chapter 13, fig:emw-fdtd. A pulse computed with the method of Yee meets a slab. The reader sets the relative
+# permittivity of the slab, eps_r = eps/eps0. With n = sqrt(eps_r), the pulse that goes back has the height
+# (1 - n)/(1 + n), the pulse in the slab has the height 2/(1 + n), and it moves at c/n, so its length is 1/n of the
+# length in vacuum. At the start value eps_r = 4 it is the still picture, figs/E1/e1-13-fdtd.py, whose asserts check
+# the heights -1/3 and 2/3 and the length 1/2 on the grid.
+inputs:
+  - key: er
+    label:
+      en: "Permittivity of the slab, <var>ε</var>/<var>ε</var><sub>0</sub>"
+      vi: "Độ điện thẩm tương đối của tấm, <var>ε</var>/<var>ε</var><sub>0</sub>"
+    min: 1
+    max: 9
+    step: 0.1
+    start: 4
+readout:
+  - key: er
+    label: "<var>ε</var>/<var>ε</var><sub>0</sub>"
+    digits: 1
+  - key: r
+    label:
+      en: "height of the pulse that goes back"
+      vi: "độ cao của xung phản xạ"
+    digits: 2
+  - key: tr
+    label:
+      en: "height of the pulse in the slab"
+      vi: "độ cao của xung trong tấm"
+    digits: 2
+  - key: w
+    label:
+      en: "length in the slab / length in vacuum"
+      vi: "độ dài trong tấm / độ dài trong chân không"
+    digits: 2
+say:
+  slab:
+    en: "Part of the pulse goes back, upside down, with the height {rabs}. The rest goes on into the slab with the height {tr}, at {w} of the speed of light, so it is {w} as long."
+    vi: "Một phần của xung đi ngược lại, lộn ngược, với độ cao {rabs}. Phần còn lại đi tiếp vào tấm với độ cao {tr}, với tốc độ bằng {w} tốc độ ánh sáng, nên độ dài của nó bằng {w} độ dài ban đầu."
+  none:
+    en: "The slab is now the same as vacuum. No pulse goes back, and the pulse moves on with no change."
+    vi: "Bây giờ tấm giống như chân không. Không có xung nào đi ngược lại, và xung đi tiếp mà không thay đổi."
+# The text: for eps = 4 eps0 part of the pulse goes back upside down, and the part in the slab moves at
+# 1/sqrt(mu0 4 eps0) = c/2 and is half as long. The heights -1/3 and 2/3 are those of the still picture.
+checks:
+  - in: {er: 4}
+    out: {n: 2, r: -0.3333333333333333, tr: 0.6666666666666666, w: 0.5, rabs: 0.3333333333333333, say: slab}
+  - in: {er: 1}
+    out: {n: 1, r: 0, tr: 1, w: 1, say: none}
+  - in: {er: 9}
+    out: {n: 3, r: -0.5, tr: 0.5, w: 0.3333333333333333}
+  - in: {er: 2.25}
+    out: {n: 1.5, r: -0.2, tr: 0.8, w: 0.6666666666666666}
