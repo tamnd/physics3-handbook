@@ -2,7 +2,7 @@
 title: Coulomb's law
 ---
 
-Hang two light charged balls and bring them nearer to each other: they push harder. Put more charge on one of them: it pushes harder again. How much harder? In 1785 Charles-Augustin Coulomb answered both questions with a balance that measured forces smaller than the weight of a grain of sand [@coulomb1785].
+Hang two light charged balls and bring them nearer to each other: they push harder. Put more charge on one of them: it pushes harder again. How much harder? In 1785 [Charles-Augustin Coulomb]{.idx key="Coulomb, Charles-Augustin"} answered both questions with a [balance]{.idx key="torsion balance"} that measured forces smaller than the weight of a grain of sand [@coulomb1785].
 
 ## The torsion balance
 
@@ -34,7 +34,7 @@ $$ {#eq:chg-coulomb-magnitude}
 The force is a repulsion when the charges have the same sign and an attraction when they have opposite signs.
 :::
 
-This is **Coulomb's law**. A point charge is a charged body whose size is small compared with its distance from the other bodies. Chapter 3 shows that a sphere with its charge spread evenly over it acts like a point charge at its centre.
+This is **Coulomb's law**. A [point charge]{.idx} is a charged body whose size is small compared with its distance from the other bodies. Chapter 3 shows that a sphere with its charge spread evenly over it acts like a point charge at its centre.
 
 The number $k$ is the **Coulomb constant**. In SI units it is written as
 
@@ -66,7 +66,7 @@ $$
 \mathbf{F}_{21} = -\mathbf{F}_{12}.
 $$ {#eq:chg-third-law}
 
-The two forces are equal in size and opposite in direction, as Newton's third law asks. A large charge and a small charge push each other with forces of the same size.
+The two forces are equal in size and opposite in direction, as [Newton's third law]{.idx} asks. A large charge and a small charge push each other with forces of the same size.
 
 ::: example ex:chg-bead (A bead that floats)
 A small charged ball with $Q = \qty{50}{nC}$ is fixed on an insulating stand. A light plastic bead with charge $q = \qty{2.0}{nC}$ floats at rest $\qty{5.0}{cm}$ straight above it. What is the mass of the bead?
@@ -86,7 +86,7 @@ The free-body diagram of the floating bead. The Coulomb force from the ball bala
 
 ## Electricity against gravity
 
-Coulomb's law looks like Newton's law of gravitation: both forces fall as $1/r^2$, and both are proportional to a product. But the sizes differ by many powers of ten.
+Coulomb's law looks like [Newton's law of gravitation]{.idx}: both forces fall as $1/r^2$, and both are proportional to a product. But the sizes differ by many powers of ten.
 
 ::: example ex:chg-electric-gravity (Electric and gravitational force between two protons)
 Compare the electric force and the gravitational force between two protons.
@@ -98,7 +98,7 @@ $$
 $$
 
 <!-- phb:allow N001 k is the Coulomb constant of the section, 8.99e9 N m^2/C^2, and e has its value in the same sentence -->
-with $e = \const[full]{e}$, $G = \const[4]{G}$ and $m_\mathrm{p} = \const[4]{m_p}$. In hydrogen the electron and the proton are about one Bohr radius, $a_0 = \const[3]{a_0}$, apart, and their electric attraction is $k e^2 / a_0^2 = \qty{8.2e-8}{N}$. That is small for us, but it gives the electron an acceleration of about $\qty{9e22}{m/s^2}$, near $10^{22}$ times $g$. @fig:chg-electric-gravity compares the ratio for two protons with the ratio for two electrons.
+with $e = \const[full]{e}$, $G = \const[4]{G}$ and $m_\mathrm{p} = \const[4]{m_p}$. In hydrogen the electron and the proton are about one [Bohr radius]{.idx}, $a_0 = \const[3]{a_0}$, apart, and their electric attraction is $k e^2 / a_0^2 = \qty{8.2e-8}{N}$. That is small for us, but it gives the electron an acceleration of about $\qty{9e22}{m/s^2}$, near $10^{22}$ times $g$. @fig:chg-electric-gravity compares the ratio for two protons with the ratio for two electrons.
 :::
 
 ::: figure fig:chg-electric-gravity {fig=e1-01-electric-gravity width=1 alt="A horizontal log scale of force ratios from 1 to 10 to the 40. A long bar for two protons reaches 1.24 times 10 to the 36. A longer bar for two electrons reaches 4.2 times 10 to the 42, beyond the scale end with an arrow. Markers for scale show 10 to the 9 and 10 to the 18."}

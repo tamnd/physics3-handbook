@@ -1,7 +1,7 @@
 ---
 title: Các dạng vi phân
 source: content/E1-electricity-and-magnetism/08-sources-of-field/04-bsv-differential.md
-source_hash: "954a5b15"
+source_hash: "43179af6"
 translator: agent:e1ch08
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ $$ \nabla\times\mathbf{F} = \left(\frac{\partial F_z}{\partial y} - \frac{\parti
 Một hình vuông nhỏ trong mặt phẳng $xy$, đi ngược chiều kim đồng hồ, trong một trường $\mathbf{F}$ có thành phần $x$ tăng theo $y$. Cạnh trên, đi theo $-x$, cho nhiều hơn cạnh dưới, đi theo $+x$, nên tổng của chúng là $-(\partial F_x/\partial y)\,\mathrm{d}x\,\mathrm{d}y$. Một bánh xe cánh gạt nhỏ đặt tại hình vuông sẽ quay theo chiều kim đồng hồ.
 :::
 
-Một hình ảnh sẽ giúp ích. Hãy đặt một bánh xe cánh gạt nhỏ vào trường, với trục của nó theo $\hat{\mathbf{n}}$, và coi $\mathbf{F}$ là vận tốc của một chất lưu. Bánh xe quay khi chất lưu đẩy một bên của nó mạnh hơn bên kia, và tốc độ quay của nó tỉ lệ với $(\nabla\times\mathbf{F})\cdot\hat{\mathbf{n}}$. @fig:bsv-curl-fields cho thấy hai trường đều đi vòng theo những đường tròn. Trường thứ nhất, $\mathbf{F} = (-y, x)$, quay như một bánh xe cứng, và rôta của nó bằng $(0, 0, 2)$ ở mọi nơi. Trường thứ hai, $\mathbf{F} = (-y, x)/(x^2 + y^2)$, đi vòng với tốc độ giảm theo $1/r$. Một bánh xe cánh gạt ở xa tâm không quay, vì dòng chảy nhanh hơn ở phía trong làm nó quay theo một chiều, còn quãng đường dài hơn ở phía ngoài làm nó quay theo chiều kia một lượng bằng như vậy. Rôta của nó bằng không ở mọi nơi trừ gốc tọa độ. Riêng việc các đường sức đi vòng theo đường tròn không có nghĩa là có rôta.
+Một hình ảnh sẽ giúp ích. Hãy đặt một [bánh xe cánh gạt]{.idx} nhỏ vào trường, với trục của nó theo $\hat{\mathbf{n}}$, và coi $\mathbf{F}$ là vận tốc của một chất lưu. Bánh xe quay khi chất lưu đẩy một bên của nó mạnh hơn bên kia, và tốc độ quay của nó tỉ lệ với $(\nabla\times\mathbf{F})\cdot\hat{\mathbf{n}}$. @fig:bsv-curl-fields cho thấy hai trường đều đi vòng theo những đường tròn. Trường thứ nhất, $\mathbf{F} = (-y, x)$, quay như một bánh xe cứng, và rôta của nó bằng $(0, 0, 2)$ ở mọi nơi. Trường thứ hai, $\mathbf{F} = (-y, x)/(x^2 + y^2)$, đi vòng với tốc độ giảm theo $1/r$. Một bánh xe cánh gạt ở xa tâm không quay, vì dòng chảy nhanh hơn ở phía trong làm nó quay theo một chiều, còn quãng đường dài hơn ở phía ngoài làm nó quay theo chiều kia một lượng bằng như vậy. Rôta của nó bằng không ở mọi nơi trừ gốc tọa độ. Riêng việc các đường sức đi vòng theo đường tròn không có nghĩa là có rôta.
 
 ::: figure fig:bsv-curl-fields {fig=e1-08-curl-fields width=1}
 (a) Trường $(-y, x)$, một chuyển động quay cứng, có rôta $2\hat{\mathbf{z}}$ tại mọi điểm. Một bánh xe cánh gạt ở bất kì đâu cũng quay ngược chiều kim đồng hồ. (b) Trường $(-y, x)/(x^2 + y^2)$, có dạng từ trường của một dây dài, với rôta bằng không ở ngoài gốc tọa độ. Một bánh xe cánh gạt tại một điểm ở xa tâm đi vòng quanh tâm nhưng không quay quanh trục của chính nó.
@@ -39,9 +39,9 @@ Một hình ảnh sẽ giúp ích. Hãy đặt một bánh xe cánh gạt nhỏ 
 
 ## Định lí Stokes
 
-Lưu số quanh một vòng lớn bằng tổng các lưu số quanh những vòng nhỏ lát kín một mặt bên trong nó, @fig:bsv-stokes-tiles. Mỗi cạnh bên trong thuộc về hai ô và được đi qua một lần theo mỗi chiều, nên hai phần của nó triệt tiêu nhau. Chỉ còn lại biên ngoài. Mỗi ô nhỏ cho $(\nabla\times\mathbf{F})\cdot\hat{\mathbf{n}}\,\mathrm{d}A$, theo @eq:bsv-curl-def. Điều này cho định lí Stokes (math3:N2, Chương 15):
+Lưu số quanh một vòng lớn bằng tổng các lưu số quanh những vòng nhỏ lát kín một mặt bên trong nó, @fig:bsv-stokes-tiles. Mỗi cạnh bên trong thuộc về hai ô và được đi qua một lần theo mỗi chiều, nên hai phần của nó triệt tiêu nhau. Chỉ còn lại biên ngoài. Mỗi ô nhỏ cho $(\nabla\times\mathbf{F})\cdot\hat{\mathbf{n}}\,\mathrm{d}A$, theo @eq:bsv-curl-def. Điều này cho [định lí Stokes]{.idx} (math3:N2, Chương 15):
 $$ \oint_C \mathbf{F}\cdot\mathrm{d}\boldsymbol{\ell} = \int_S (\nabla\times\mathbf{F})\cdot\hat{\mathbf{n}}\,\mathrm{d}A , $$ {#eq:bsv-stokes}
-với một mặt $S$ bất kì có biên là $C$, với $\hat{\mathbf{n}}$ và chiều đi quanh $C$ liên hệ theo quy tắc bàn tay phải. Trong mặt phẳng, đó là định lí Green (math3:N2, Chương 13). Nó đóng vai trò cho rôta như định lí divergence đã đóng cho divergence trong Chương 3.
+với một mặt $S$ bất kì có biên là $C$, với $\hat{\mathbf{n}}$ và chiều đi quanh $C$ liên hệ theo quy tắc bàn tay phải. Trong mặt phẳng, đó là [định lí Green]{.idx} (math3:N2, Chương 13). Nó đóng vai trò cho rôta như định lí divergence đã đóng cho divergence trong Chương 3.
 
 ::: figure fig:bsv-stokes-tiles {fig=e1-08-stokes-tiles width=1}
 (a) Một mặt có biên $C$, được cắt thành những ô nhỏ, mỗi ô đi theo cùng một chiều. Trên mỗi cạnh bên trong, hai ô kề nhau đi theo hai chiều ngược nhau, và phần đóng góp của chúng triệt tiêu nhau. (b) Một trường với một phép kiểm tra bằng số: lưu số quanh $C$ và tổng của rôta trên các ô khớp nhau trong phạm vi độ chính xác của phép cộng.
@@ -83,13 +83,13 @@ $$ \oint_S \mathbf{B}\cdot\hat{\mathbf{n}}\,\mathrm{d}A = 0 . $$ {#eq:bsv-gauss-
 
 Hãy so sánh với định luật Gauss. Thông lượng của $\mathbf{E}$ qua một mặt kín đếm điện tích bên trong. Thông lượng của $\mathbf{B}$ luôn bằng không, nên không có từ tích nào để đếm: không có **đơn cực từ**, một cực bắc hay một cực nam đứng riêng một mình. Mỗi đường sức của $\mathbf{B}$ đi vào một mặt kín đều đi ra khỏi nó. Các đường sức khép kín, như các đường sức của vòng dây trong @fig:bsv-loop-dipole, hoặc chúng kéo dài mãi mà không có điểm cuối.
 
-@fig:bsv-magnet-cut cho thấy điều này có nghĩa gì đối với một thanh nam châm. Hãy cắt nó làm hai, và mỗi nửa là một nam châm hoàn chỉnh có một đầu bắc và một đầu nam. Cắt tiếp, và điều đó lặp lại, cho đến tận các nguyên tử. Bên trong nam châm, các đường sức chạy từ đầu nam đến đầu bắc và khép kín các đường sức bên ngoài. Chương 9 chỉ ra rằng từ trường của một nam châm đến từ những vòng dòng điện nhỏ trong các nguyên tử của nó, và từ trường của một vòng dây không có đầu mút.
+@fig:bsv-magnet-cut cho thấy điều này có nghĩa gì đối với một [thanh nam châm]{.idx sub="cắt làm hai"}. Hãy cắt nó làm hai, và mỗi nửa là một nam châm hoàn chỉnh có một đầu bắc và một đầu nam. Cắt tiếp, và điều đó lặp lại, cho đến tận các nguyên tử. Bên trong nam châm, các đường sức chạy từ đầu nam đến đầu bắc và khép kín các đường sức bên ngoài. Chương 9 chỉ ra rằng từ trường của một nam châm đến từ những vòng dòng điện nhỏ trong các nguyên tử của nó, và từ trường của một vòng dây không có đầu mút.
 
 ::: figure fig:bsv-magnet-cut {fig=e1-08-magnet-cut width=1}
 (a) Một thanh nam châm, được mô hình hóa như một ống dây ngắn, với các đường sức từ được tính từ định luật Biot-Savart: các đường sức rời đầu bắc, đi vòng bên ngoài, đi vào đầu nam và khép kín bên trong. (b) Nam châm bị cắt làm hai: mỗi nửa có đầu bắc và đầu nam riêng, và các đường sức khép kín riêng. Một mặt kín bao quanh một đầu có số đường sức đi vào bằng số đường sức đi ra.
 :::
 
-Các nhà vật lí đã tìm kiếm đơn cực từ trong một thế kỉ, vì một số lí thuyết về lực giữa các hạt dự đoán chúng tồn tại. Các cuộc tìm kiếm trong tia vũ trụ, trong đá cổ và trong các va chạm ở máy gia tốc đều không tìm thấy đơn cực nào. Nếu tìm thấy một đơn cực, @eq:bsv-div-b sẽ có một số hạng nguồn, như định luật Gauss có. Cho đến lúc đó, $\nabla\cdot\mathbf{B} = 0$ là một định luật, được kiểm tra bằng mọi từ trường từng được đo.
+Các nhà vật lí đã tìm kiếm [đơn cực từ]{.idx key="đơn cực từ!tìm kiếm"} trong một thế kỉ, vì một số lí thuyết về lực giữa các hạt dự đoán chúng tồn tại. Các cuộc tìm kiếm trong tia vũ trụ, trong đá cổ và trong các va chạm ở máy gia tốc đều không tìm thấy đơn cực nào. Nếu tìm thấy một đơn cực, @eq:bsv-div-b sẽ có một số hạng nguồn, như định luật Gauss có. Cho đến lúc đó, $\nabla\cdot\mathbf{B} = 0$ là một định luật, được kiểm tra bằng mọi từ trường từng được đo.
 
 Còn một phép kiểm tra nữa cho hai phương trình này. Divergence của một rôta luôn bằng không, $\nabla\cdot(\nabla\times\mathbf{F}) = 0$, như bạn có thể kiểm tra từ @eq:bsv-curl: các đạo hàm bậc hai hỗn hợp triệt tiêu nhau từng cặp. Vậy @eq:bsv-curl-b cho $\nabla\cdot\mathbf{J} = 0$: điện tích không dồn lại tại điểm nào. Đây chính là điều kiện "không đổi" của định luật Ampère. Khi điện tích dồn lại, như trên các bản của một tụ điện, @eq:bsv-curl-b không thể đầy đủ. Chương 12 tìm ra số hạng còn thiếu.
 

@@ -22,11 +22,11 @@ The voltage $v = q/C$ of a capacitor against its charge $q$ while it charges. To
 The battery gives the whole charge $Q$ at its full voltage $V$, so it does the work $QV$. Only half of it, $\tfrac12 QV$, goes into the capacitor. The other half heats the wires and the battery while the current flows, whatever their resistance; Chapter 6 shows this with a resistor in the circuit.
 
 ::: example ex:cap-flash (The flash of a camera)
-The flash capacitor of @fig:cap-opening has $C = \qty{120}{µF}$ and is charged to \qty{330}{V}. Find its charge and its energy, and the mean power of the flash if the capacitor empties in \qty{1.0}{ms}.
+The [flash capacitor]{.idx} of @fig:cap-opening has $C = \qty{120}{µF}$ and is charged to \qty{330}{V}. Find its charge and its energy, and the mean power of the flash if the capacitor empties in \qty{1.0}{ms}.
 
 The charge is $Q = CV = \qty{120e-6}{F} \times \qty{330}{V} = \qty{0.040}{C}$. The energy is
 $$ U = \tfrac12 CV^2 = \tfrac12 \times \qty{120e-6}{F} \times (\qty{330}{V})^2 = \qty{6.5}{J} . $$
-In \qty{1.0}{ms} the mean power is $\qty{6.5}{J}/\qty{1.0e-3}{s} = \qty{6.5}{kW}$. The AA cell gives a power of a few watts, so it needs some seconds to fill the capacitor. The capacitor stores the energy and gives it back a thousand times faster.
+In \qty{1.0}{ms} the mean power is $\qty{6.5}{J}/\qty{1.0e-3}{s} = \qty{6.5}{kW}$. The [AA cell]{.idx} gives a power of a few watts, so it needs some seconds to fill the capacitor. The capacitor stores the energy and gives it back a thousand times faster.
 :::
 
 ## The energy in the field
@@ -64,7 +64,7 @@ At fixed charge $E = Q/(\varepsilon_0 A)$ does not depend on $x$, so neither doe
 
 Why $\tfrac12 QE$ and not $QE$? The field $E$ between the plates is the sum of the fields of the two plates, each $E/2$ (@fig:cap-force). A plate does not push on itself, so each plate feels only the field $E/2$ of the other plate. Divide @eq:cap-force by $A$: the pull on each square metre of a plate is
 $$ \frac{F}{A} = \frac{\sigma^2}{2\varepsilon_0} = \frac{\varepsilon_0E^2}{2} = u_E . $$ {#eq:cap-pressure}
-The same holds at the surface of each charged conductor. Inside the metal the field is zero and outside it is $\sigma/\varepsilon_0$, and the charge of the surface layer feels the mean of the two, $\sigma/(2\varepsilon_0)$. So each charged metal surface feels an outward pull of $\sigma^2/(2\varepsilon_0)$ on each square metre, whatever the sign of $\sigma$. The soda-can meter of Chapter 2 uses this pull.
+The same holds at the surface of each charged conductor. Inside the metal the field is zero and outside it is $\sigma/\varepsilon_0$, and the charge of the surface layer feels the mean of the two, $\sigma/(2\varepsilon_0)$. So each charged metal surface feels an outward pull of $\sigma^2/(2\varepsilon_0)$ on each square metre, whatever the sign of $\sigma$. The [soda-can meter]{.idx} of Chapter 2 uses this pull.
 
 ::: figure fig:cap-force {fig=e1-05-force width=0.8}
 The force between the plates. Each plate has a field of size $E/2$ on both of its sides (thin arrows). Between the plates the two fields add to $E$; outside they cancel. The upper plate, with $+Q$, feels only the field of the lower plate, $E/2$, so it is pulled down with $\tfrac12 QE$; the lower plate is pulled up with the same force.
@@ -78,7 +78,7 @@ $$ F = \frac{Q^2}{2\varepsilon_0 A} = \frac{(\qty{88.5e-9}{C})^2}{2 \times \cons
 the weight of \qty{4.5}{g}. The force does not change as the gap grows, so your work is $\qty{0.0443}{N} \times \qty{1.0e-3}{m} = \qty{44.3}{µJ}$. The energy is $\tfrac12 QV = \qty{44.3}{µJ}$ at first. At \qty{2.0}{mm} the capacitance is half, so the voltage is \qty{2.0}{kV} and the energy is \qty{88.5}{µJ}. It grew by \qty{44.3}{µJ}, the work you did.
 :::
 
-In the 1860s William Thomson used this pull to measure voltages: his absolute electrometer measures the force on one plate, and $V = d\sqrt{2F/(\varepsilon_0 A)}$ follows from @eq:cap-force.
+In the 1860s [William Thomson]{.idx key="Thomson, William"} used this pull to measure voltages: his [absolute electrometer]{.idx} measures the force on one plate, and $V = d\sqrt{2F/(\varepsilon_0 A)}$ follows from @eq:cap-force.
 
 ::: check chk:cap-energy
 1. A capacitor of \qty{10}{µF} is charged to \qty{12}{V}. How much energy does it hold? How much energy did the battery give?

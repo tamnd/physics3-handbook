@@ -1,12 +1,12 @@
 ---
 title: Từ trường và lực Lorentz
 source: content/E1-electricity-and-magnetism/07-magnetic-field/01-mag-field.md
-source_hash: "1dfe8c63"
+source_hash: "d193092c"
 translator: agent
 reviewed_by: ""
 ---
 
-Con người biết đến nam châm hơn hai nghìn năm trước khi biết đến electron. Một mẩu khoáng vật magnetit hút sắt. Một cây kim thép chạm vào nó cũng trở thành một nam châm, và một kim nam châm quay được tự do thì chỉ theo hướng bắc nam. Đó là la bàn, được dùng trên biển từ khoảng thế kỉ mười hai. Mục này bắt đầu từ nam châm và la bàn, rồi đưa ra định nghĩa của từ trường bằng lực của nó tác dụng lên một điện tích chuyển động.
+Con người biết đến nam châm hơn hai nghìn năm trước khi biết đến electron. Một mẩu khoáng vật [magnetit]{.idx} hút sắt. Một cây kim thép chạm vào nó cũng trở thành một nam châm, và một kim nam châm quay được tự do thì chỉ theo hướng bắc nam. Đó là [la bàn]{.idx}, được dùng trên biển từ khoảng thế kỉ mười hai. Mục này bắt đầu từ nam châm và la bàn, rồi đưa ra định nghĩa của từ trường bằng lực của nó tác dụng lên một điện tích chuyển động.
 
 ## Nam châm và la bàn
 
@@ -20,11 +20,11 @@ Một kim la bàn là một nam châm nhỏ quay được. Ở gần một nam c
 
 Các đường sức của $\mathbf{B}$ tuân theo cùng những quy tắc như các đường sức của $\mathbf{E}$: tại mỗi điểm, trường tiếp tuyến với đường sức, và các đường nằm sít nhau ở chỗ trường mạnh. Nhưng một đường sức của $\mathbf{E}$ bắt đầu trên một điện tích dương và kết thúc trên một điện tích âm, còn một đường sức của $\mathbf{B}$ không có điểm đầu và không có điểm cuối. Ở bên ngoài nam châm, nó đi từ N tới S, và ở bên trong nam châm, nó đi tiếp từ S tới N và khép kín. Vì không có cực riêng lẻ, không có chỗ nào để một đường sức kết thúc.
 
-Thí nghiệm của Oersted cho thấy một dòng điện cũng tạo ra từ trường. Cái kim trong @fig:mag-opening quay, nên sợi dây tạo ra một từ trường tại chỗ cái kim. Chương 8 tính từ trường của các dòng điện. Ở đó ta sẽ thấy rằng từ trường của một thanh nam châm cũng thuộc cùng loại đó: các nguyên tử của nó chứa những dòng điện nhỏ của các electron, và cái kim cảm nhận tổng của chúng. Trong chương này, ta coi từ trường là đã cho, do nam châm hoặc dòng điện tạo ra, và hỏi nó làm gì.
+[Thí nghiệm của Oersted]{.idx key="thí nghiệm Oersted"} cho thấy một dòng điện cũng tạo ra từ trường. Cái kim trong @fig:mag-opening quay, nên sợi dây tạo ra một từ trường tại chỗ cái kim. Chương 8 tính từ trường của các dòng điện. Ở đó ta sẽ thấy rằng từ trường của một thanh nam châm cũng thuộc cùng loại đó: các nguyên tử của nó chứa những dòng điện nhỏ của các electron, và cái kim cảm nhận tổng của chúng. Trong chương này, ta coi từ trường là đã cho, do nam châm hoặc dòng điện tạo ra, và hỏi nó làm gì.
 
 ## Lực tác dụng lên một điện tích chuyển động
 
-Điện trường được định nghĩa bằng lực tác dụng lên một điện tích thử đứng yên. Một điện tích đứng yên trong từ trường không chịu lực nào cả. Đặt một quả bóng bay nhiễm điện vào giữa hai cực của một nam châm mạnh: không có gì xảy ra. Nhưng một điện tích chuyển động qua từ trường thì có chịu một lực. Chùm electron trong một ống tia âm cực bị uốn cong khi có một nam châm đến gần. Các thí nghiệm với chùm hạt mang điện cho bốn sự kiện về lực này.
+Điện trường được định nghĩa bằng lực tác dụng lên một điện tích thử đứng yên. Một điện tích đứng yên trong từ trường không chịu lực nào cả. Đặt một quả bóng bay nhiễm điện vào giữa hai cực của một nam châm mạnh: không có gì xảy ra. Nhưng một điện tích chuyển động qua từ trường thì có chịu một lực. Chùm electron trong một [ống tia âm cực]{.idx} bị uốn cong khi có một nam châm đến gần. Các thí nghiệm với chùm hạt mang điện cho bốn sự kiện về lực này.
 
 1. Độ lớn của nó tỉ lệ với điện tích $q$ và với tốc độ $v$. Một điện tích đứng yên không chịu lực từ.
 2. Nó bằng không khi điện tích chuyển động dọc theo từ trường, cùng chiều với $\mathbf{B}$ hoặc ngược chiều với nó.
@@ -43,7 +43,7 @@ trong đó $\theta$ là góc giữa $\mathbf{v}$ và $\mathbf{B}$.
 
 Để đo $\mathbf{B}$ tại một điểm, cho một điện tích thử đi qua điểm đó theo hai hướng. Hướng mà lực bằng không là đường thẳng chứa $\mathbf{B}$. Một điện tích chuyển động vuông góc với đường thẳng đó chịu lực lớn nhất, $F = |q|vB$, và lực này cho $B$. Sau đó dấu của lực tác dụng lên một điện tích dương xác định $\mathbf{B}$ hướng theo chiều nào trên đường thẳng đó. Hướng này trùng với hướng của đầu bắc của một kim la bàn.
 
-Hướng của $\mathbf{v}\times\mathbf{B}$ được cho bởi quy tắc bàn tay phải (@fig:mag-right-hand), như với mômen lực $\mathbf{r}\times\mathbf{F}$ trong @fig:torque-cross-product. Duỗi các ngón tay của bàn tay phải theo $\mathbf{v}$, rồi gập chúng về phía $\mathbf{B}$ qua góc nhỏ hơn. Khi đó ngón cái chỉ theo $\mathbf{v}\times\mathbf{B}$. Đó là hướng của lực tác dụng lên một điện tích dương. Với một điện tích âm, lực hướng theo chiều ngược lại (@fig:mag-force-signs). Theo các thành phần, với $\mathbf{v} = (v_x, v_y, v_z)$ và $\mathbf{B} = (B_x, B_y, B_z)$,
+Hướng của $\mathbf{v}\times\mathbf{B}$ được cho bởi [quy tắc bàn tay phải]{.idx} (@fig:mag-right-hand), như với mômen lực $\mathbf{r}\times\mathbf{F}$ trong @fig:torque-cross-product. Duỗi các ngón tay của bàn tay phải theo $\mathbf{v}$, rồi gập chúng về phía $\mathbf{B}$ qua góc nhỏ hơn. Khi đó ngón cái chỉ theo $\mathbf{v}\times\mathbf{B}$. Đó là hướng của lực tác dụng lên một điện tích dương. Với một điện tích âm, lực hướng theo chiều ngược lại (@fig:mag-force-signs). Theo các thành phần, với $\mathbf{v} = (v_x, v_y, v_z)$ và $\mathbf{B} = (B_x, B_y, B_z)$,
 $$ \mathbf{v}\times\mathbf{B} = (v_yB_z - v_zB_y,\ v_zB_x - v_xB_z,\ v_xB_y - v_yB_x) . $$
 
 ::: figure fig:mag-right-hand {fig=e1-07-right-hand width=0.8 interactive=lorentz-force-3d}
@@ -56,11 +56,11 @@ Một từ trường đều hướng vào trong trang giấy (các dấu chữ t
 
 ## Tesla
 
-Từ @eq:mag-force-size, đơn vị của $B$ là niutơn trên culông và trên mét trên giây. Đơn vị này là **tesla**, đặt theo tên kĩ sư Nikola Tesla:
+Từ @eq:mag-force-size, đơn vị của $B$ là niutơn trên culông và trên mét trên giây. Đơn vị này là **tesla**, đặt theo tên kĩ sư [Nikola Tesla]{.idx key="Tesla, Nikola"}:
 $$ \qty{1}{T} = \qty{1}{N s/(C m)} = \qty{1}{N/(A m)} . $$ {#eq:mag-tesla}
 Dạng thứ hai dùng ampe, $\qty{1}{A} = \qty{1}{C/s}$ (Chương 6). Một điện tích một culông chuyển động với tốc độ một mét trên giây vuông góc với một từ trường một tesla chịu một lực một niutơn. Một đơn vị cũ hơn, vẫn còn thông dụng, là gauss: $\qty{1}{G} = \qty{1e-4}{T}$.
 
-Một tesla là một từ trường mạnh. Từ trường của Trái Đất ở bề mặt của nó nằm giữa $\qty{25}{\mu T}$ và $\qty{65}{\mu T}$, tuỳ theo nơi. Một nam châm dán tủ lạnh có vài militesla ở bề mặt của nó, và một nam châm neodymi nhỏ có khoảng $\qty{0.5}{T}$. Nam châm của một máy chụp cộng hưởng từ ở bệnh viện có $\qty{1.5}{T}$ hoặc $\qty{3}{T}$. Các từ trường ổn định mạnh nhất tạo ra được trong phòng thí nghiệm vào khoảng $\qty{45}{T}$. Một số sao neutron có $\qty{1e8}{T}$ và hơn nữa. @fig:mag-field-ladder cho thấy các từ trường này trên cùng một thang.
+Một tesla là một từ trường mạnh. [Từ trường của Trái Đất]{.idx key="từ trường!của Trái Đất"} ở bề mặt của nó nằm giữa $\qty{25}{\mu T}$ và $\qty{65}{\mu T}$, tuỳ theo nơi. Một nam châm dán tủ lạnh có vài militesla ở bề mặt của nó, và một [nam châm neodymi]{.idx} nhỏ có khoảng $\qty{0.5}{T}$. Nam châm của một [máy chụp cộng hưởng từ]{.idx key="chụp cộng hưởng từ"} ở bệnh viện có $\qty{1.5}{T}$ hoặc $\qty{3}{T}$. Các từ trường ổn định mạnh nhất tạo ra được trong phòng thí nghiệm vào khoảng $\qty{45}{T}$. Một số sao neutron có $\qty{1e8}{T}$ và hơn nữa. @fig:mag-field-ladder cho thấy các từ trường này trên cùng một thang.
 
 ::: figure fig:mag-field-ladder {fig=e1-07-field-ladder width=0.9}
 Các từ trường trên một thang lũy thừa của mười, tính bằng tesla. Các giá trị là độ lớn điển hình, không chính xác. Từ dưới lên: từ trường của tim người ở ngực, từ trường của Trái Đất, một nam châm dán tủ lạnh và một nam châm neodymi ở bề mặt của chúng, một máy chụp cộng hưởng từ, từ trường ổn định mạnh nhất của một phòng thí nghiệm, và từ trường của các sao neutron.
@@ -103,7 +103,7 @@ Một điện tích $q$ có vận tốc $\mathbf{v}$, tại một điểm mà �
 $$ \mathbf{F} = q\,(\mathbf{E} + \mathbf{v}\times\mathbf{B}) . $$ {#eq:mag-lorentz}
 :::
 
-Hendrik Lorentz viết lực này dưới dạng đó vào năm 1895. Một số sách chỉ dùng tên này cho phần từ của lực. Cùng với các định luật cho $\mathbf{E}$ và $\mathbf{B}$ từ các điện tích và dòng điện, mà phần còn lại của tập này xây dựng, @eq:mag-lorentz là toàn bộ điện từ học cổ điển. Chỉ phần điện của lực mới sinh công lên điện tích.
+[Hendrik Lorentz]{.idx key="Lorentz, Hendrik"} viết lực này dưới dạng đó vào năm 1895. Một số sách chỉ dùng tên này cho phần từ của lực. Cùng với các định luật cho $\mathbf{E}$ và $\mathbf{B}$ từ các điện tích và dòng điện, mà phần còn lại của tập này xây dựng, @eq:mag-lorentz là toàn bộ điện từ học cổ điển. Chỉ phần điện của lực mới sinh công lên điện tích.
 
 ::: check chk:mag-field
 1. Một proton chuyển động về phía bắc trong một từ trường hướng thẳng lên trên. Lực từ tác dụng lên nó hướng về đâu? Lực tác dụng lên một electron có cùng vận tốc hướng về đâu?

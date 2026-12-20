@@ -1,7 +1,7 @@
 ---
 title: Đường sức điện
 source: content/E1-electricity-and-magnetism/02-electric-field/02-efl-field-lines.md
-source_hash: "1d469a96"
+source_hash: "d45cb7f9"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ reviewed_by: ""
 Một **đường sức điện** là một đường cong có hướng của điện trường tại mỗi điểm của nó. Một mũi tên trên đường cho chiều của $\mathbf{E}$.
 :::
 
-Một bản đồ đường sức điện tuân theo các quy tắc sau.
+Một [bản đồ đường sức điện]{.idx key="đường sức điện!bản đồ"} tuân theo các quy tắc sau.
 
 1. Tại mỗi điểm, đường sức tiếp tuyến với $\mathbf{E}$. Lực tác dụng lên một điện tích dương tại điểm đó nằm dọc theo đường sức, theo chiều của mũi tên.
 2. Các đường sức bắt đầu trên các điện tích dương và kết thúc trên các điện tích âm. Khi các điện tích không bằng nhau, các đường thừa bắt đầu hoặc kết thúc ở rất xa.
@@ -62,7 +62,7 @@ Một điện tích điểm dương phía trên một đường dài mang điệ
 
 Quy tắc 4 không chỉ là một hình ảnh. Đặt một điện tích $q$ tại tâm của một mặt cầu bán kính $r$, và vẽ $N$ đường đi ra từ nó đều theo mọi hướng trong không gian. Cả $N$ đường đều cắt mặt cầu, có diện tích $4\pi r^2$. Số đường trên một đơn vị diện tích của mặt cầu là
 $$ \frac{N}{4\pi r^2} . $$
-Số này giảm theo $1/r^2$, giống như điện trường $E = kq/r^2$. Một mặt cầu có bán kính gấp đôi có diện tích gấp bốn, và vẫn những đường đó cắt nó (@fig:efl-line-density). Vậy mật độ các đường, đếm trên một diện tích nhỏ vuông góc với chúng, tỉ lệ với độ mạnh của điện trường. Với $N$ tỉ lệ với $q$ (quy tắc 3), mật độ bằng $E$ nhân với một hằng số như nhau cho mọi điện tích.
+Số này giảm theo $1/r^2$, giống như điện trường $E = kq/r^2$. Một mặt cầu có bán kính gấp đôi có diện tích gấp bốn, và vẫn những đường đó cắt nó (@fig:efl-line-density). Vậy [mật độ các đường]{.idx key="đường sức điện!mật độ"}, đếm trên một diện tích nhỏ vuông góc với chúng, tỉ lệ với độ mạnh của điện trường. Với $N$ tỉ lệ với $q$ (quy tắc 3), mật độ bằng $E$ nhân với một hằng số như nhau cho mọi điện tích.
 
 ::: figure fig:efl-line-density {fig=e1-02-line-density width=0.8}
 Vẫn những đường sức của một điện tích $q$ cắt một mặt cầu bán kính $r$ và một mặt cầu bán kính $2r$. Một hình nón các đường cắt diện tích $A$ trên mặt cầu trong thì cắt diện tích $4A$ trên mặt cầu ngoài. Mật độ các đường giảm 4 lần, như điện trường.

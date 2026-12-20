@@ -6,7 +6,7 @@ Rub one end of a plastic ruler with wool. Only that end attracts bits of paper; 
 
 ## Conductors and insulators
 
-In a metal, each atom gives one or two of its outer electrons to the whole solid. These free electrons move through the metal among the fixed positive ions, like a gas in a box. A material in which charge can move freely is a **conductor**. Metals, salt water, the human body and the ground are conductors. In salt water and in the body the moving charges are ions, not free electrons.
+In a metal, each atom gives one or two of its outer electrons to the whole solid. These [free electrons]{.idx key="electron!free"} move through the metal among the fixed positive ions, like a gas in a box. A material in which charge can move freely is a **conductor**. Metals, salt water, the human body and the ground are conductors. In salt water and in the body the moving charges are [ions]{.idx key="ion"}, not free electrons.
 
 In glass, plastic, rubber, dry wood and dry air, each electron stays bound to its own atom or molecule. A material in which charge cannot move freely is an **insulator**. A charge put on an insulator stays at that place, sometimes for hours. @fig:chg-conductor-insulator shows the two kinds of material at the scale of atoms.
 

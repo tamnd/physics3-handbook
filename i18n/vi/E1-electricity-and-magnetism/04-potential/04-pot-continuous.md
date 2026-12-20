@@ -1,7 +1,7 @@
 ---
 title: Điện thế của điện tích phân bố liên tục
 source: content/E1-electricity-and-magnetism/04-potential/04-pot-continuous.md
-source_hash: "2f2e18ba"
+source_hash: "ad3cc03e"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ $$ V = k\int \frac{\mathrm{d}q}{r} . $$ {#eq:pot-continuous}
 ## Một vòng
 
 ::: derivation der:pot-ring (Điện thế trên trục của một vòng)
-Một vòng mảnh bán kính $R$ mang điện tích $Q$. Lấy điểm P trên trục của vòng, cách tâm một khoảng $z$, như trên @fig:efl-ring-axis. Mọi phần $\mathrm{d}q$ của vòng cách P cùng một khoảng $r = \sqrt{z^2 + R^2}$, nên $r$ được đưa ra ngoài tích phân:
+Một [vòng]{.idx key="điện thế!của một vòng"} mảnh bán kính $R$ mang điện tích $Q$. Lấy điểm P trên trục của vòng, cách tâm một khoảng $z$, như trên @fig:efl-ring-axis. Mọi phần $\mathrm{d}q$ của vòng cách P cùng một khoảng $r = \sqrt{z^2 + R^2}$, nên $r$ được đưa ra ngoài tích phân:
 $$ V = \frac{k}{\sqrt{z^2 + R^2}}\int \mathrm{d}q = \frac{kQ}{\sqrt{z^2 + R^2}} . $$ {#eq:pot-ring}
 :::
 
@@ -50,7 +50,7 @@ Các đường đẳng thế (nét đứt) và các đường sức (nét liền
 ## Một đĩa
 
 ::: derivation der:pot-disc (Điện thế trên trục của một đĩa)
-Một đĩa mỏng bán kính $R$ mang điện tích $\sigma$ trên một đơn vị diện tích. Chia đĩa thành các vòng, như trên @fig:efl-disc-rings. Vòng bán kính $s$ và bề rộng $\mathrm{d}s$ mang $\mathrm{d}q = 2\pi\sigma s\,\mathrm{d}s$, và theo @eq:pot-ring nó cho $\mathrm{d}V = k\,\mathrm{d}q/\sqrt{z^2 + s^2}$ tại P. Khi đó
+Một [đĩa]{.idx key="điện thế!của một đĩa"} mỏng bán kính $R$ mang điện tích $\sigma$ trên một đơn vị diện tích. Chia đĩa thành các vòng, như trên @fig:efl-disc-rings. Vòng bán kính $s$ và bề rộng $\mathrm{d}s$ mang $\mathrm{d}q = 2\pi\sigma s\,\mathrm{d}s$, và theo @eq:pot-ring nó cho $\mathrm{d}V = k\,\mathrm{d}q/\sqrt{z^2 + s^2}$ tại P. Khi đó
 $$ V = \int_0^R \frac{2\pi k\sigma s\,\mathrm{d}s}{\sqrt{z^2 + s^2}} = 2\pi k\sigma\left[\sqrt{z^2 + s^2}\right]_0^R . $$
 Với $2\pi k = 1/(2\varepsilon_0)$ và $z \ge 0$,
 $$ V = \frac{\sigma}{2\varepsilon_0}\left(\sqrt{z^2 + R^2} - z\right) . $$ {#eq:pot-disc}
@@ -70,11 +70,11 @@ Tại $z = \qty{0.10}{m}$, biểu thức trong ngoặc bằng $(\sqrt{0{,}020} -
 
 ## Một mặt cầu
 
-Với một mặt cầu, ta đã biết điện trường từ Chương 3, nên ta lấy tích phân của điện trường thay vì của điện tích, theo @eq:pot-difference và với $V = 0$ ở rất xa. Một vỏ cầu mỏng bán kính $R$ mang điện tích $Q$ có điện trường $kQ/r^2$ bên ngoài và không có điện trường bên trong (@der:gau-shell). Bên ngoài, tích phân từ rất xa giống như của một điện tích điểm, $V = kQ/r$. Bên trong $\mathbf{E} = \mathbf{0}$, nên $V$ giữ nguyên giá trị của nó tại mặt vỏ:
+Với một mặt cầu, ta đã biết điện trường từ Chương 3, nên ta lấy tích phân của điện trường thay vì của điện tích, theo @eq:pot-difference và với $V = 0$ ở rất xa. Một [vỏ cầu mỏng]{.idx key="điện thế!của một vỏ cầu"} bán kính $R$ mang điện tích $Q$ có điện trường $kQ/r^2$ bên ngoài và không có điện trường bên trong (@der:gau-shell). Bên ngoài, tích phân từ rất xa giống như của một điện tích điểm, $V = kQ/r$. Bên trong $\mathbf{E} = \mathbf{0}$, nên $V$ giữ nguyên giá trị của nó tại mặt vỏ:
 $$ V = \frac{kQ}{R} \quad (r \le R) , \qquad V = \frac{kQ}{r} \quad (r \ge R) . $$ {#eq:pot-shell}
 Bên trong vỏ điện trường bằng không, nhưng điện thế thì không. Một điện tích ở bên trong không chịu lực nào, nhưng phải tốn công mới đưa được nó vào. Toàn bộ công đó đã được thực hiện trên đường tới mặt vỏ.
 
-Một quả cầu bán kính $R$ mang điện tích $Q$ phân bố đều trong thể tích có điện trường $E = kQr/R^3$ bên trong, @eq:gau-ball-inside. Bắt đầu từ mặt quả cầu, nơi $V = kQ/R$, rồi đi vào trong:
+Một [quả cầu]{.idx key="điện thế!của một quả cầu tích điện"} bán kính $R$ mang điện tích $Q$ phân bố đều trong thể tích có điện trường $E = kQr/R^3$ bên trong, @eq:gau-ball-inside. Bắt đầu từ mặt quả cầu, nơi $V = kQ/R$, rồi đi vào trong:
 $$ V(r) = \frac{kQ}{R} - \int_R^r \frac{kQr'}{R^3}\,\mathrm{d}r' = \frac{kQ}{R} + \frac{kQ(R^2 - r^2)}{2R^3} = \frac{kQ\,(3R^2 - r^2)}{2R^3} \quad (r \le R) . $$ {#eq:pot-ball}
 Điện thế lớn nhất tại tâm, $3kQ/(2R)$, gấp rưỡi giá trị của nó tại mặt quả cầu.
 
@@ -92,7 +92,7 @@ Một vỏ cầu (nét đứt) và một quả cầu đặc (nét liền) bán k
 
 ## Một đường thẳng và một thanh
 
-Một đường thẳng dài mang điện tích $\lambda$ trên một đơn vị chiều dài có điện trường $E = 2k\lambda/r$, @eq:gau-line. Giữa hai khoảng cách $a$ và $b$ tính từ đường thẳng, @eq:pot-difference cho
+Một [đường thẳng dài]{.idx key="điện thế!của một đường thẳng tích điện"} mang điện tích $\lambda$ trên một đơn vị chiều dài có điện trường $E = 2k\lambda/r$, @eq:gau-line. Giữa hai khoảng cách $a$ và $b$ tính từ đường thẳng, @eq:pot-difference cho
 $$ V_a - V_b = \int_a^b \frac{2k\lambda}{r}\,\mathrm{d}r = 2k\lambda\ln\frac{b}{a} = \frac{\lambda}{2\pi\varepsilon_0}\ln\frac{b}{a} . $$ {#eq:pot-line}
 Ở đây ta không thể chọn $V = 0$ ở rất xa. Khi $b$ tăng, $\ln b$ tăng không giới hạn, vì một đường thẳng không có đầu mang điện tích không giới hạn. Vì vậy với một đường thẳng, ta chọn gốc ở một khoảng cách nào đó, chẳng hạn tại ống ngoài của một sợi cáp.
 
@@ -104,7 +104,7 @@ $$ V_a - V_b = 2 \times \qty{8.99e9}{N m^2/C^2} \times \qty{5.0e-9}{C/m} \times 
 Lõi dây cao hơn ống $\qty{113}{V}$. Điện tích trên một đơn vị chiều dài tăng tỉ lệ với điện áp, một hệ thức mà Chương 5 gọi là điện dung của sợi cáp.
 :::
 
-Một thanh có chiều dài hữu hạn $L$, mang điện tích $\lambda$ trên một đơn vị chiều dài, có điện thế cho bởi một công thức đóng (@exr:pot-rod-ellipse). Tại một điểm cách hai đầu thanh các khoảng $r_1$ và $r_2$,
+Một [thanh]{.idx key="điện thế!của một thanh"} có chiều dài hữu hạn $L$, mang điện tích $\lambda$ trên một đơn vị chiều dài, có điện thế cho bởi một công thức đóng (@exr:pot-rod-ellipse). Tại một điểm cách hai đầu thanh các khoảng $r_1$ và $r_2$,
 $$ V = k\lambda\ln\frac{r_1 + r_2 + L}{r_1 + r_2 - L} . $$ {#eq:pot-rod}
 Điện thế chỉ phụ thuộc vào tổng $r_1 + r_2$. Các điểm có cùng một giá trị của $r_1 + r_2$ tạo thành một elip có hai tiêu điểm ở hai đầu thanh. Vì vậy, trong một mặt phẳng chứa thanh, các đường đẳng thế của thanh là các elip, @fig:pot-rod-map, còn các đường sức là các hypebol có cùng tiêu điểm. Gần thanh, các elip dài và hẹp, giống các hình trụ quanh một đường thẳng. Ở xa, chúng trở thành các đường tròn, như quanh một điện tích điểm.
 

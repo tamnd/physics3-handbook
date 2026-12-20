@@ -1,12 +1,12 @@
 ---
 title: Định luật Ampère
 source: content/E1-electricity-and-magnetism/08-sources-of-field/03-bsv-ampere.md
-source_hash: "eafe8792"
+source_hash: "54ad993b"
 translator: agent:e1ch08
 reviewed_by: ""
 ---
 
-Định luật Biot-Savart cho từ trường của mọi mạch điện, nhưng tích phân thường khó. Với các điện tích, định luật Gauss của Chương 3 đã cho điện trường của một mặt cầu, một đường thẳng và một mặt phẳng trong vài dòng, từ một phát biểu về thông lượng qua một mặt kín. Từ trường có một định luật cùng loại. Định luật này không nói về thông lượng qua một mặt kín, vì thông lượng đó luôn bằng không đối với $\mathbf{B}$, như @sec:bsv-differential chỉ ra. Nó nói về tích phân đường quanh một đường cong kín.
+Định luật Biot-Savart cho từ trường của mọi mạch điện, nhưng tích phân thường khó. Với các điện tích, định luật Gauss của Chương 3 đã cho điện trường của một mặt cầu, một đường thẳng và một mặt phẳng trong vài dòng, từ một phát biểu về thông lượng qua một mặt kín. Từ trường có một định luật cùng loại. Định luật này không nói về thông lượng qua một mặt kín, vì thông lượng đó luôn bằng không đối với $\mathbf{B}$, như @sec:bsv-differential chỉ ra. Nó nói về [tích phân đường]{.idx} quanh một đường cong kín.
 
 ## Lưu số
 
@@ -16,7 +16,7 @@ $$ \Gamma = \oint_C \mathbf{B}\cdot\mathrm{d}\boldsymbol{\ell} , $$ {#eq:bsv-cir
 lấy một vòng quanh đường cong theo một chiều đã chọn. Chiều là một phần của định nghĩa: chiều kia cho $-\Gamma$.
 :::
 
-Hãy cắt đường cong thành những bước nhỏ $\mathrm{d}\boldsymbol{\ell}$. Mỗi bước cộng thêm thành phần của $\mathbf{B}$ dọc theo bước đó, nhân với độ dài của bước. Một trường chạy dọc theo đường cong cho một lưu số lớn, còn một trường vuông góc với đường cong không cho lưu số nào. Math 3.0 tính các tích phân đường loại này trong math3:N2, Chương 12. Trong chất lưu, lưu số của vận tốc đo mức độ chất lưu quay quanh đường cong, và cái tên này đến từ đó.
+Hãy cắt đường cong thành những bước nhỏ $\mathrm{d}\boldsymbol{\ell}$. Mỗi bước cộng thêm thành phần của $\mathbf{B}$ dọc theo bước đó, nhân với độ dài của bước. Một trường chạy dọc theo đường cong cho một lưu số lớn, còn một trường vuông góc với đường cong không cho lưu số nào. Math 3.0 tính các tích phân đường loại này trong math3:N2, Chương 12. Trong chất lưu, [lưu số]{.idx sub="trong chất lưu"} của vận tốc đo mức độ chất lưu quay quanh đường cong, và cái tên này đến từ đó.
 
 ::: derivation der:bsv-ampere-wire (Lưu số quanh một dây dài)
 Một dây thẳng dài mang dòng điện $I$ đi ra khỏi trang giấy. Trước hết, hãy lấy một đường tròn bán kính $r$ quanh dây, ngược chiều kim đồng hồ. Từ trường @eq:bsv-wire nằm dọc theo đường tròn tại mọi điểm, với độ lớn không đổi $\mu_0 I/(2\pi r)$, nên
@@ -40,7 +40,7 @@ $$ \oint_C \mathbf{B}\cdot\mathrm{d}\boldsymbol{\ell} = \mu_0 I_\text{enc} . $$ 
 Dòng điện $I_\text{enc}$ được tính là dương khi nó chạy theo chiều của ngón cái của bàn tay phải có các ngón khum theo $C$, và là âm khi chạy theo chiều kia.
 :::
 
-Đây là **định luật Ampère**. Ampère không viết định luật dưới dạng này. Nó mang tên ông vì nó suy ra từ công trình của ông về lực giữa các dòng điện [@ampere1826]. Hãy đọc nó như bạn đọc định luật Gauss. Vế trái là từ trường tổng, từ mọi dòng điện, bên trong đường cong và bên ngoài nó. Vế phải chỉ là dòng điện đi qua đường cong. Một dòng điện bên ngoài đường cong làm thay đổi từ trường trên đường cong, nhưng không làm thay đổi lưu số. @fig:bsv-enclosed cho thấy bốn dây và một đường cong: chỉ những dây mà đường cong bao quanh được tính, mỗi dây với dấu của nó.
+Đây là **định luật Ampère**. [Ampère]{.idx key="Ampère, André-Marie"} không viết định luật dưới dạng này. Nó mang tên ông vì nó suy ra từ công trình của ông về lực giữa các dòng điện [@ampere1826]. Hãy đọc nó như bạn đọc định luật Gauss. Vế trái là từ trường tổng, từ mọi dòng điện, bên trong đường cong và bên ngoài nó. Vế phải chỉ là dòng điện đi qua đường cong. Một dòng điện bên ngoài đường cong làm thay đổi từ trường trên đường cong, nhưng không làm thay đổi lưu số. @fig:bsv-enclosed cho thấy bốn dây và một đường cong: chỉ những dây mà đường cong bao quanh được tính, mỗi dây với dấu của nó.
 
 ::: figure fig:bsv-enclosed {fig=e1-08-enclosed width=0.9 interactive=ampere-loop}
 Bốn dây dài nhìn từ đầu dây, với các dòng điện $I_1 = \qty{2}{A}$ và $I_2 = \qty{3}{A}$ đi ra khỏi trang giấy, $I_3 = \qty{1}{A}$ đi vào trang giấy và $I_4 = \qty{5}{A}$ đi ra khỏi trang giấy, và một đường cong kín $C$, lấy ngược chiều kim đồng hồ. Đường cong bao quanh ba dây đầu tiên, nên $I_\text{enc} = 2 + 3 - 1 = \qty{4}{A}$. Dây có $I_4$ làm thay đổi từ trường trên đường cong nhưng không làm thay đổi lưu số. Trên trang web, bạn kéo đường cong, và lưu số, được cộng từng bước, chỉ thay đổi khi một dây cắt qua đường cong.
@@ -87,7 +87,7 @@ $$ B h = \mu_0 n h I, \qquad B = \mu_0 n I . $$ {#eq:bsv-solenoid}
 Cạnh $ab$ có thể ở khoảng cách bất kì đến trục, nên từ trường như nhau tại mọi điểm bên trong.
 :::
 
-Từ trường bên trong một ống dây dài phụ thuộc vào số vòng trên mỗi mét và vào dòng điện, chứ không phụ thuộc vào bán kính. Một ống dây hẹp và một ống dây rộng có cùng $n$ và $I$ có cùng từ trường. Điều đó trả lời câu hỏi thứ hai của @fig:bsv-predict. Một ống dây rộng có các vòng dài hơn và cần nhiều dây hơn, nhưng mỗi vòng ở xa tâm hơn, và hai hiệu ứng đó bù trừ nhau. Từ trường của một cuộn dây có các vòng nằm ở cùng một chỗ, @eq:bsv-loop-centre, thì giảm theo bán kính. Với ống dây, cái được giữ cố định là độ dài, không phải vị trí.
+Từ trường bên trong một [ống dây]{.idx sub="từ trường bên trong"} dài phụ thuộc vào số vòng trên mỗi mét và vào dòng điện, chứ không phụ thuộc vào bán kính. Một ống dây hẹp và một ống dây rộng có cùng $n$ và $I$ có cùng từ trường. Điều đó trả lời câu hỏi thứ hai của @fig:bsv-predict. Một ống dây rộng có các vòng dài hơn và cần nhiều dây hơn, nhưng mỗi vòng ở xa tâm hơn, và hai hiệu ứng đó bù trừ nhau. Từ trường của một cuộn dây có các vòng nằm ở cùng một chỗ, @eq:bsv-loop-centre, thì giảm theo bán kính. Với ống dây, cái được giữ cố định là độ dài, không phải vị trí.
 
 ::: example ex:bsv-solenoid (Một ống dây trong phòng thí nghiệm)
 Một ống dây có 1000 vòng trên mỗi mét và mang dòng điện \qty{2.0}{A}. Hãy tìm từ trường bên trong.
@@ -95,7 +95,7 @@ Một ống dây có 1000 vòng trên mỗi mét và mang dòng điện \qty{2.0
 *Lời giải.* Theo @eq:bsv-solenoid,
 $$ B = \mu_0 n I = \const{mu_0} \times \qty{1000}{1/m} \times \qty{2.0}{A} = \qty{2.5e-3}{T} . $$
 
-*Kiểm tra.* 1000 vòng trên một mét nghĩa là các vòng dây dày khoảng \qty{1}{mm}, xếp sát nhau. Một từ trường \qty{2.5}{mT} gấp khoảng 50 lần từ trường Trái Đất. Để có từ trường \qty{1}{T}, cùng ống dây đó sẽ cần \qty{800}{A}, và dây sẽ nóng chảy. Các nam châm mạnh dùng nhiều lớp vòng dây, lõi sắt (Chương 9), hoặc dây siêu dẫn.
+*Kiểm tra.* 1000 vòng trên một mét nghĩa là các vòng dây dày khoảng \qty{1}{mm}, xếp sát nhau. Một từ trường \qty{2.5}{mT} gấp khoảng 50 lần từ trường Trái Đất. Để có từ trường \qty{1}{T}, cùng ống dây đó sẽ cần \qty{800}{A}, và dây sẽ nóng chảy. Các nam châm mạnh dùng nhiều lớp vòng dây, lõi sắt (Chương 9), hoặc dây [siêu dẫn]{.idx key="nam châm siêu dẫn"}.
 :::
 
 Một ống dây thật có hai đầu. @fig:bsv-solenoid-axis cho thấy từ trường trên trục của một ống dây dài $L$ và bán kính $R$, là tổng của @eq:bsv-loop-axis trên các vòng của nó. Tại tâm, nó gần bằng $\mu_0 n I$ khi $L$ gấp vài lần $R$. Tại mỗi đầu, nó bằng một nửa giá trị đó, vì ống dây chỉ trông như dài vô hạn về một phía: từ trường tại một đầu bằng một nửa từ trường của một ống dây kéo dài về cả hai phía.
@@ -108,7 +108,7 @@ Từ trường trên trục của một ống dây bán kính $R$ và độ dài
 
 Một **cuộn dây hình xuyến** là một ống dây được uốn thành một vành khuyên, để nó không có đầu: một dây dẫn quấn $N$ vòng quanh một vành khuyên có tiết diện bất kì, @fig:bsv-toroid. Theo tính đối xứng, các đường sức từ là những đường tròn quanh trục của vành khuyên. Hãy lấy một đường tròn bán kính $r$ quanh trục đó làm vòng Ampère. Bên trong vành khuyên, vòng bao quanh tất cả $N$ vòng dây, mỗi vòng có dòng điện $I$ đi qua theo cùng một chiều:
 $$ B\,2\pi r = \mu_0 N I, \qquad B = \frac{\mu_0 N I}{2\pi r} . $$ {#eq:bsv-toroid}
-Một vòng ở bên ngoài vành khuyên, trong lỗ hoặc ở ngoài mép ngoài, có dòng điện tổng đi qua bằng không. Trong lỗ không có dòng điện nào đi qua, còn ở ngoài mép ngoài mỗi vòng dây đi qua một lần lên và một lần xuống. Vậy từ trường bên ngoài một cuộn dây hình xuyến bằng không.
+Một vòng ở bên ngoài vành khuyên, trong lỗ hoặc ở ngoài mép ngoài, có dòng điện tổng đi qua bằng không. Trong lỗ không có dòng điện nào đi qua, còn ở ngoài mép ngoài mỗi vòng dây đi qua một lần lên và một lần xuống. Vậy từ trường bên ngoài một [cuộn dây hình xuyến]{.idx sub="từ trường bên ngoài"} bằng không.
 
 ::: figure fig:bsv-toroid {fig=e1-08-toroid width=1}
 (a) Một cuộn dây hình xuyến $N$ vòng nhìn từ trên xuống, với một đường tròn Ampère bán kính $r$ bên trong vành khuyên và hai đường tròn bên ngoài nó. (b) Từ trường theo $r$: bằng không trong lỗ, bằng $\mu_0 N I/(2\pi r)$ bên trong vành khuyên từ bán kính trong $a$ đến bán kính ngoài $b$, và bằng không bên ngoài.

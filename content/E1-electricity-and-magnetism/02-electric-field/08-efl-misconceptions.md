@@ -2,7 +2,7 @@
 title: Misconceptions
 ---
 
-Six wrong ideas about the field are common, also among students who can compute fields well. Each one below comes with the evidence against it.
+Six [wrong ideas]{.idx key="misconceptions!about the field"} about the field are common, also among students who can compute fields well. Each one below comes with the evidence against it.
 
 ::: misconception mis:efl-lines-flow (Something flows along the field lines)
 Nothing moves along a field line. The lines of a fixed set of charges are a map of the direction of the field at each point, like the arrows on a weather map of the wind, but nothing travels along them. The picture of lines that come out of a positive charge is a way of drawing, and it does not mean that a charge sends something out (@sec:efl-field-lines).

@@ -1,12 +1,12 @@
 ---
 title: Vật dẫn và định luật Gauss
 source: content/E1-electricity-and-magnetism/03-gauss-law/04-gau-conductors.md
-source_hash: "628991dc"
+source_hash: "6332d3f4"
 translator: agent:e1ch03
 reviewed_by: ""
 ---
 
-Trong một kim loại, một số electron có thể chuyển động tự do trong toàn bộ vật (@sec:chg-conductors). Cùng với định luật Gauss, điều này cho ta biết điện tích của một vật dẫn nằm ở đâu, nó tạo ra điện trường nào ở mặt vật, và vì sao một hộp kim loại kín ngăn điện trường của các điện tích bên ngoài. Trong mục này, vật dẫn luôn ở trạng thái cân bằng tĩnh điện: các điện tích của nó đã ngừng chuyển động. Trong kim loại, điều này cần ít hơn nhiều so với một micrô giây.
+Trong một kim loại, một số electron có thể chuyển động tự do trong toàn bộ vật (@sec:chg-conductors). Cùng với định luật Gauss, điều này cho ta biết điện tích của một vật dẫn nằm ở đâu, nó tạo ra điện trường nào ở mặt vật, và vì sao một hộp kim loại kín ngăn điện trường của các điện tích bên ngoài. Trong mục này, vật dẫn luôn ở trạng thái [cân bằng tĩnh điện]{.idx}: các điện tích của nó đã ngừng chuyển động. Trong kim loại, điều này cần ít hơn nhiều so với một micrô giây.
 
 ## Điện trường bên trong bằng không
 
@@ -62,7 +62,7 @@ Không khí dẫn điện khi điện trường trong nó lớn hơn khoảng $\
 
 ## Một hốc trong vật dẫn
 
-Bây giờ khoét một lỗ trong kim loại, không có điện tích trong lỗ. Lấy một mặt Gauss trong kim loại bao quanh lỗ. Điện trường trên mặt đó bằng không, nên thành lỗ không mang điện tích toàn phần. Định luật Gauss cho phép có điện tích dương trên một phần của thành và điện tích âm bằng thế trên một phần khác, với các đường sức đi ngang qua lỗ từ phần này sang phần kia. Chương 4 chỉ ra rằng điều này không thể xảy ra: một đường sức không thể bắt đầu và kết thúc trên cùng một vật dẫn. Vậy trong một lỗ rỗng của vật dẫn, điện trường bằng không, dù bên ngoài có những điện tích nào. Cavendish và sau đó Williams, Faller và Hill đã dùng kết quả này để kiểm tra định luật (@xp:gau-williams).
+Bây giờ khoét một [lỗ]{.idx key="vật dẫn!hốc rỗng trong"} trong kim loại, không có điện tích trong lỗ. Lấy một mặt Gauss trong kim loại bao quanh lỗ. Điện trường trên mặt đó bằng không, nên thành lỗ không mang điện tích toàn phần. Định luật Gauss cho phép có điện tích dương trên một phần của thành và điện tích âm bằng thế trên một phần khác, với các đường sức đi ngang qua lỗ từ phần này sang phần kia. Chương 4 chỉ ra rằng điều này không thể xảy ra: một đường sức không thể bắt đầu và kết thúc trên cùng một vật dẫn. Vậy trong một lỗ rỗng của vật dẫn, điện trường bằng không, dù bên ngoài có những điện tích nào. Cavendish và sau đó Williams, Faller và Hill đã dùng kết quả này để kiểm tra định luật (@xp:gau-williams).
 
 Bây giờ đặt một điện tích $q$ vào lỗ, @fig:gau-cavity. Một mặt Gauss trong kim loại bao quanh lỗ có thông lượng bằng không, nên nó bao điện tích bằng không: thành lỗ mang $-q$. Nếu vật dẫn không mang điện tích toàn phần, mặt ngoài của nó mang $+q$. Điện tích trên thành lỗ dồn về phía gần $q$, và nó thay đổi khi $q$ di chuyển. Điện tích trên mặt ngoài thì không. Điện tích $q$ và điện tích của thành lỗ cùng nhau cho điện trường bằng không ở mọi chỗ trong kim loại và bên ngoài nó. Vậy điện tích trên mặt ngoài phân bố như khi không có lỗ, đều quanh một vật dẫn tròn. Bên ngoài, điện trường là điện trường của $+q$ phân bố trên mặt ngoài, như nhau với mọi vị trí của $q$ trong lỗ.
 
@@ -72,9 +72,9 @@ Mặt cắt của một thanh kim loại dài có một lỗ lệch khỏi trụ
 
 ## Lồng Faraday
 
-Vậy một hộp kim loại kín là một tấm chắn. Các điện tích bên ngoài hộp làm dịch chuyển các điện tích trên mặt ngoài của nó, và các điện tích này triệt tiêu điện trường của các điện tích bên ngoài trong kim loại và trong khoảng không bên trong. Năm 1836, Faraday dựng một hình lập phương cạnh 12 foot, khoảng \qty{3.7}{m}, phủ nó bằng dây đồng và giấy kim loại, và đứng bên trong với các điện nghiệm. Những tia lửa điện lớn phóng ra từ mặt ngoài của nó, và ông không thấy dấu hiệu nào của chúng ở bên trong. Ngày nay một hộp kim loại kín được gọi là **lồng Faraday**. Thân kim loại của ô tô là một lồng như vậy: khi sét đánh vào một chiếc ô tô, dòng điện đi vòng qua những người bên trong, qua thân kim loại xuống đất.
+Vậy một hộp kim loại kín là một [tấm chắn]{.idx key="che chắn"}. Các điện tích bên ngoài hộp làm dịch chuyển các điện tích trên mặt ngoài của nó, và các điện tích này triệt tiêu điện trường của các điện tích bên ngoài trong kim loại và trong khoảng không bên trong. Năm 1836, [Faraday]{.idx key="Faraday, Michael"} dựng một hình lập phương cạnh 12 foot, khoảng \qty{3.7}{m}, phủ nó bằng dây đồng và giấy kim loại, và đứng bên trong với các điện nghiệm. Những tia lửa điện lớn phóng ra từ mặt ngoài của nó, và ông không thấy dấu hiệu nào của chúng ở bên trong. Ngày nay một hộp kim loại kín được gọi là **lồng Faraday**. Thân kim loại của ô tô là một lồng như vậy: khi sét đánh vào một chiếc ô tô, dòng điện đi vòng qua những người bên trong, qua thân kim loại xuống đất.
 
-Một chiếc lồng không cần là kim loại đặc. Một hộp làm bằng dây có các lỗ hở, và một phần điện trường đi vào qua các lỗ. @fig:gau-faraday-cage cho thấy một lồng gồm các dây dài song song trong một điện trường vuông góc với chúng, tính với điện tích trên mỗi dây làm cho tất cả các dây thành một vật dẫn. Với 12 dây bán kính bằng $0{,}02$ lần bán kính của lồng, điện trường tại tâm bằng $0{,}19$ điện trường bên ngoài. Nhiều dây hơn và dây dày hơn che chắn tốt hơn. Chapman, Hewett và Trefethen đã nghiên cứu chi tiết những chiếc lồng như vậy [@chapman2015]. Họ chỉ ra rằng khả năng che chắn của một lồng dây tăng theo số dây chậm hơn nhiều so với điều một số sách nói.
+Một chiếc lồng không cần là kim loại đặc. Một hộp làm bằng dây có các lỗ hở, và một phần điện trường đi vào qua các lỗ. @fig:gau-faraday-cage cho thấy một lồng gồm các dây dài song song trong một điện trường vuông góc với chúng, tính với điện tích trên mỗi dây làm cho tất cả các dây thành một vật dẫn. Với 12 dây bán kính bằng $0{,}02$ lần bán kính của lồng, điện trường tại tâm bằng $0{,}19$ điện trường bên ngoài. Nhiều dây hơn và dây dày hơn che chắn tốt hơn. [Chapman]{.idx key="Chapman, S. J."}, [Hewett]{.idx key="Hewett, D. P."} và [Trefethen]{.idx key="Trefethen, L. N."} đã nghiên cứu chi tiết những chiếc lồng như vậy [@chapman2015]. Họ chỉ ra rằng khả năng che chắn của một lồng dây tăng theo số dây chậm hơn nhiều so với điều một số sách nói.
 
 ::: figure fig:gau-faraday-cage {fig=e1-03-faraday-cage width=1}
 Một lồng gồm các dây dài song song nhìn từ đầu, trong một điện trường đều $\mathbf{E}_0$ vuông góc với chúng. Các dây được nối với nhau và không mang điện tích toàn phần; máy tính tìm điện tích của mỗi dây. (a) Các đường sức với 12 dây. Phần lớn các đường kết thúc trên các dây của nửa trái, và các đường mới bắt đầu trên các dây của nửa phải. Một vài đường đi qua lồng. (b) Điện trường tại tâm, tính theo phần của $E_0$, theo số dây $n$, với dây có bán kính $r_w$ bằng 0,005 và 0,02 lần bán kính của lồng. Chấm là chiếc lồng của (a).
@@ -84,7 +84,7 @@ Một lồng gồm các dây dài song song nhìn từ đầu, trong một đi�
 
 ## Thùng đá
 
-Năm 1843, Faraday thả một quả cầu kim loại tích điện treo trên một sợi tơ vào một thùng đá bằng kim loại. Thùng đặt trên một vật cách điện và có một dây nối đến một điện nghiệm [@faraday1843]. Khi quả cầu đi vào, các lá của điện nghiệm xoè ra. Khi quả cầu đã ở sâu bên trong, các lá giữ nguyên góc dù quả cầu treo ở đâu, và chúng vẫn giữ góc đó khi quả cầu chạm đáy. Sau đó quả cầu được lấy ra không còn điện tích.
+Năm 1843, Faraday thả một quả cầu kim loại tích điện treo trên một sợi tơ vào một [thùng đá]{.idx key="thí nghiệm thùng đá"} bằng kim loại. Thùng đặt trên một vật cách điện và có một dây nối đến một điện nghiệm [@faraday1843]. Khi quả cầu đi vào, các lá của điện nghiệm xoè ra. Khi quả cầu đã ở sâu bên trong, các lá giữ nguyên góc dù quả cầu treo ở đâu, và chúng vẫn giữ góc đó khi quả cầu chạm đáy. Sau đó quả cầu được lấy ra không còn điện tích.
 
 Định luật Gauss giải thích tất cả những điều này. Lấy một mặt Gauss trong kim loại của thành và đáy thùng, và khép nó ngang miệng thùng, @fig:gau-ice-pail (a). Khi quả cầu ở sâu bên trong, điện trường tại miệng nhỏ, nên thông lượng qua $S$ bằng không. Khi đó $S$ bao điện tích bằng không: thành trong mang $-q$. Thùng không mang điện tích toàn phần, nên thành ngoài của nó mang $+q$, và điện nghiệm chỉ $q$. Số chỉ không phụ thuộc vào vị trí của quả cầu. Khi quả cầu chạm đáy, điện tích $q$ của nó và điện tích $-q$ của thành trong triệt tiêu nhau. Điện tích bên ngoài vẫn còn, và số chỉ cũng vậy.
 
@@ -92,7 +92,7 @@ Năm 1843, Faraday thả một quả cầu kim loại tích điện treo trên m
 Thùng đá của Faraday. (a) Một quả cầu tích điện $q$ trong một thùng kim loại đặt trên vật cách điện, có dây nối đến một điện nghiệm. Thành trong mang $-q$ và thành ngoài mang $+q$. Mặt Gauss nét đứt $S$ chạy trong kim loại và khép lại ngang miệng thùng. (b) Điện tích ở mặt ngoài của một thùng bán kính $a$ và chiều cao $3a$, tính theo phần của $q$, theo độ sâu $d$ của quả cầu dưới miệng. Nó được tính với các điện tích trên thùng làm cho thùng thành một vật dẫn. Tại miệng tỉ số bằng 0,84; dưới miệng một bán kính nó bằng 0,98, và thấp hơn nữa nó bằng 1.
 :::
 
-Thế nào là "ở sâu bên trong"? @fig:gau-ice-pail (b) cho câu trả lời với một thùng cao gấp ba lần bán kính của nó. Tại miệng, chỉ 84 phần trăm của $q$ hiện ra ở mặt ngoài, vì một số đường sức từ quả cầu đi ra qua miệng. Dưới miệng một bán kính, tỉ số bằng 98 phần trăm, và thấp hơn nữa nó bằng 1. Như vậy chiếc thùng đo điện tích của một vật mà không cần chạm vào nó, và không cần một mô hình về hình dạng của vật. Các dụng cụ ngày nay đo điện tích của một chùm hạt, gọi là cốc Faraday, dùng cùng ý tưởng này. @sec:gau-ice-pail-lab làm một chiếc thùng từ một hộp thiếc.
+Thế nào là "ở sâu bên trong"? @fig:gau-ice-pail (b) cho câu trả lời với một thùng cao gấp ba lần bán kính của nó. Tại miệng, chỉ 84 phần trăm của $q$ hiện ra ở mặt ngoài, vì một số đường sức từ quả cầu đi ra qua miệng. Dưới miệng một bán kính, tỉ số bằng 98 phần trăm, và thấp hơn nữa nó bằng 1. Như vậy chiếc thùng đo điện tích của một vật mà không cần chạm vào nó, và không cần một mô hình về hình dạng của vật. Các dụng cụ ngày nay đo điện tích của một chùm hạt, gọi là [cốc Faraday]{.idx}, dùng cùng ý tưởng này. @sec:gau-ice-pail-lab làm một chiếc thùng từ một hộp thiếc.
 
 ::: check chk:gau-conductors
 1. Một quả cầu kim loại mang điện tích $Q$. Điện tích nằm ở đâu? Điện trường tại tâm của nó bằng bao nhiêu?

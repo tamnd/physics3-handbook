@@ -1,14 +1,14 @@
 ---
 title: Mạch điện xoay chiều và tổng trở
 source: content/E1-electricity-and-magnetism/11-inductance-ac/05-lac-ac.md
-source_hash: "c959f9e5"
+source_hash: "3b14e6b5"
 translator: agent
 reviewed_by: ""
 ---
 
-Ổ cắm trên tường cho một điện áp đổi chiều qua lại năm mươi lần mỗi giây, và một đài phát thanh phát đi một điện áp đổi chiều một triệu lần mỗi giây. Một điện áp có dạng $V(t) = V_0\cos(\omega t)$ là một điện áp xoay chiều, và một mạch được nó kích thích là một mạch điện xoay chiều. $V_0$ là biên độ, giá trị lớn nhất của điện áp. Trong mục này, ta tìm dòng điện mà một điện áp như thế đẩy qua một điện trở, một cuộn dây và một tụ điện, lần lượt từng phần một rồi mắc nối tiếp. Sau đó ta tìm sự cộng hưởng của mạch RLC nối tiếp, thứ dùng để dò đài.
+Ổ cắm trên tường cho một điện áp đổi chiều qua lại năm mươi lần mỗi giây, và một đài phát thanh phát đi một điện áp đổi chiều một triệu lần mỗi giây. Một điện áp có dạng $V(t) = V_0\cos(\omega t)$ là một [điện áp xoay chiều]{.idx}, và một mạch được nó kích thích là một mạch điện xoay chiều. $V_0$ là biên độ, giá trị lớn nhất của điện áp. Trong mục này, ta tìm dòng điện mà một điện áp như thế đẩy qua một điện trở, một cuộn dây và một tụ điện, lần lượt từng phần một rồi mắc nối tiếp. Sau đó ta tìm sự cộng hưởng của mạch RLC nối tiếp, thứ dùng để dò đài.
 
-Một mạch có cuộn dây hoặc tụ điện không đi theo nguồn ngay lập tức. Khi bật nguồn, dòng điện có một phần dao động với tần số của nguồn, và một phần là dao động tự do của @sec:lac-lc, tắt dần theo $e^{-\gamma t}$. Sau vài lần $1/\gamma$, chỉ còn lại phần thứ nhất. Đó là trạng thái ổn định, và trong mục này mọi dòng điện đều là dòng điện ở trạng thái ổn định.
+Một mạch có cuộn dây hoặc tụ điện không đi theo nguồn ngay lập tức. Khi bật nguồn, dòng điện có một phần dao động với tần số của nguồn, và một phần là dao động tự do của @sec:lac-lc, tắt dần theo $e^{-\gamma t}$. Sau vài lần $1/\gamma$, chỉ còn lại phần thứ nhất. Đó là [trạng thái ổn định]{.idx sub="của mạch xoay chiều"}, và trong mục này mọi dòng điện đều là dòng điện ở trạng thái ổn định.
 
 ## Từng phần một
 
@@ -52,7 +52,7 @@ Hai quy tắc làm cho phasor trở nên hữu ích. Thứ nhất, các tín hi�
 $$ Z_R = R , \qquad Z_L = i\omega L , \qquad Z_C = \frac{1}{i\omega C} = -\frac{i}{\omega C} . $$ {#eq:lac-impedances}
 Độ lớn của $Z$ là tỉ số các biên độ, $V_0/I_0$, và góc của nó là góc mà điện áp sớm pha hơn dòng điện. Thừa số $i$ của cuộn dây nói rằng điện áp của nó sớm hơn một phần tư chu kì. Thừa số $-i$ của tụ điện nói rằng điện áp của nó trễ hơn một phần tư chu kì.
 
-Các định luật Kirchhoff đúng cho các phasor, vì chúng đúng tại mỗi thời điểm và các phasor cộng với nhau như các tín hiệu. Vậy các quy tắc của Chương 6 cho điện trở cũng đúng cho tổng trở. Các tổng trở mắc nối tiếp thì cộng lại. Với các tổng trở mắc song song, các nghịch đảo cộng lại.
+Các [định luật Kirchhoff]{.idx key="quy tắc Kirchhoff!cho phasor"} đúng cho các phasor, vì chúng đúng tại mỗi thời điểm và các phasor cộng với nhau như các tín hiệu. Vậy các quy tắc của Chương 6 cho điện trở cũng đúng cho tổng trở. Các tổng trở mắc nối tiếp thì cộng lại. Với các tổng trở mắc song song, các nghịch đảo cộng lại.
 
 ## Mạch RLC nối tiếp được kích thích
 
@@ -92,12 +92,12 @@ Viết $x = \omega/\omega_0$. Với $L = 1/(\omega_0^2C)$, ta có $\omega L - 1/
 $$ \frac{I_0}{V_0/R} = \frac{1}{\sqrt{1 + Q^2\left(x - 1/x\right)^2}} . $$ {#eq:lac-resonance}
 Công suất mà điện trở nhận tỉ lệ với $I_0^2$ (@sec:lac-power). Nó giảm còn một nửa giá trị cực đại ở nơi $Q(x - 1/x) = \pm1$, tức là ở nơi $X = \pm R$. Khi đó $\omega^2 \mp (R/L)\omega - \omega_0^2 = 0$, và với $\gamma = R/(2L)$, hai nghiệm dương là
 $$ \omega_\pm = \sqrt{\omega_0^2 + \gamma^2} \pm \gamma . $$ {#eq:lac-half-power}
-Đó là các điểm nửa công suất. Khoảng cách giữa chúng là độ rộng dải,
+Đó là các [điểm nửa công suất]{.idx}. Khoảng cách giữa chúng là [độ rộng dải]{.idx},
 $$ \Delta\omega = \omega_+ - \omega_- = \frac{R}{L} = \frac{\omega_0}{Q} . $$ {#eq:lac-bandwidth}
 Tại mỗi điểm nửa công suất, $X = \pm R$, nên $\tan\varphi = \pm1$ và dòng điện lệch pha $45^\circ$ so với nguồn.
 :::
 
-@fig:lac-resonance cho thấy đường cộng hưởng và pha với ba giá trị của $Q$. Một $Q$ lớn cho một đỉnh hẹp và cao, và một pha nhảy từ $-90^\circ$ lên $+90^\circ$ trong một khoảng tần số nhỏ. Một $Q$ nhỏ cho một bướu rộng. Hệ số phẩm chất của @sec:lac-lc có hai mặt: số dao động tự do trước khi dao động tắt hẳn, và độ nhọn của đỉnh khi mạch được kích thích.
+@fig:lac-resonance cho thấy [đường cộng hưởng]{.idx} và pha với ba giá trị của $Q$. Một $Q$ lớn cho một đỉnh hẹp và cao, và một pha nhảy từ $-90^\circ$ lên $+90^\circ$ trong một khoảng tần số nhỏ. Một $Q$ nhỏ cho một bướu rộng. Hệ số phẩm chất của @sec:lac-lc có hai mặt: số dao động tự do trước khi dao động tắt hẳn, và độ nhọn của đỉnh khi mạch được kích thích.
 
 ::: figure fig:lac-resonance {fig=e1-11-resonance width=1 interactive=resonance}
 Một mạch RLC nối tiếp với $L = \qty{10}{mH}$ và $C = \qty{1.0}{\mu F}$, được kích thích ở tần số góc $\omega$. Ba đường ứng với $R = \qty{50}{\Omega}$ ($Q = 2$, nét đứt), $\qty{10}{\Omega}$ ($Q = 10$, nét màu) và $\qty{2.0}{\Omega}$ ($Q = 50$, nét liền), trên thang logarit của $\omega/\omega_0$. (a) Biên độ của dòng điện chia cho giá trị cực đại $V_0/R$, @eq:lac-resonance. Vạch ngang đánh dấu độ rộng dải $R/L$ của mạch có $Q = 10$, ở nơi đường cong cắt $1/\sqrt{2}$. (b) Độ trễ pha $\varphi$ của dòng điện. Các chấm lấy từ @sim:lac-rlc. Mô phỏng này giải @eq:lac-driven-ode từ trạng thái nghỉ và đọc dòng điện sau khi dao động đã ổn định.
@@ -125,7 +125,7 @@ $$ I_0 = \frac{V_0}{|Z|} = \frac{\qty{1.0}{V}}{\qty{47.2}{\Omega}} = \qty{21.2}{
 Biên độ các điện áp là $V_R = I_0R = \qty{0.212}{V}$, $V_L = I_0X_L = \qty{2.66}{V}$ và $V_C = I_0X_C = \qty{1.69}{V}$. Cộng lại được $\qty{4.56}{V}$, lớn hơn nhiều so với $\qty{1.0}{V}$ của nguồn. Các điện áp không cùng pha, nên chỉ các phasor của chúng mới cộng được, @fig:lac-phasors (b). Ta có $\sqrt{0{,}212^2 + (2{,}66 - 1{,}69)^2} = 0{,}99$, tức là $\qty{1.0}{V}$ trong phạm vi độ chính xác của số liệu. Lệch $\qty{0.41}{kHz}$ lên trên $f_0$ đã làm dòng điện giảm còn một phần năm.
 :::
 
-Một máy thu thanh dùng chính đường cong này. Mạch chọn sóng trong @fig:lac-opening (b) có $Q = 100$ ở $\qty{999}{kHz}$, nên độ rộng dải của nó là $\Delta f = f_0/Q = \qty{9.99}{kHz}$. Theo @eq:lac-resonance, các đài cách $\qty{9}{kHz}$, ở $\qty{990}{kHz}$ và $\qty{1008}{kHz}$, nhận được 0,484 và 0,487 lần dòng điện của đài đang được dò. Một $Q$ lớn hơn sẽ làm chúng yếu đi nữa, nhưng cũng làm yếu hai mép của dải mang âm thanh của đài cần nghe.
+Một máy thu thanh dùng chính đường cong này. [Mạch chọn sóng]{.idx key="mạch chọn sóng"} trong @fig:lac-opening (b) có $Q = 100$ ở $\qty{999}{kHz}$, nên độ rộng dải của nó là $\Delta f = f_0/Q = \qty{9.99}{kHz}$. Theo @eq:lac-resonance, các đài cách $\qty{9}{kHz}$, ở $\qty{990}{kHz}$ và $\qty{1008}{kHz}$, nhận được 0,484 và 0,487 lần dòng điện của đài đang được dò. Một $Q$ lớn hơn sẽ làm chúng yếu đi nữa, nhưng cũng làm yếu hai mép của dải mang âm thanh của đài cần nghe.
 
 ::: simulation sim:lac-rlc (Mạch RLC được kích thích, từng bước một) {sim=rlc}
 Chương trình `sims/E1/rlc` giải @eq:lac-driven-ode bằng phương pháp Runge-Kutta bậc bốn, với ít nhất 200 bước trong mỗi chu kì. Với mỗi tần số, mạch bắt đầu từ trạng thái nghỉ và chạy trong 25 lần thời gian tắt dần $2L/R$, nên phần chuyển tiếp giảm đi $e^{25}$ lần. Sau đó chương trình đọc biên độ và độ trễ pha của dòng điện trong hai chu kì nữa. Chúng cho các chấm của @fig:lac-resonance, khớp với $V_0/|Z|$ tới $3\times10^{-7}$ và với công thức của độ trễ pha tới $8\times10^{-7}$ rad. Chương trình tìm các điểm nửa công suất của mạch trong @ex:lac-driven bằng phương pháp chia đôi, tại $\qty{9512.49}{rad/s}$ và $\qty{10512.49}{rad/s}$. Chúng cách nhau $\qty{1000.00}{rad/s}$, đúng bằng $R/L$. Với $R = 0$, mạch phải giữ nguyên năng lượng, và trong 1000 chu kì các bước tính làm mất $2{,}7\times10^{-6}$ năng lượng đó. Thay đổi $R$, $L$ và $C$ bằng các cờ `-r`, `-l` và `-c`, và số bước trong mỗi chu kì bằng `-steps`.

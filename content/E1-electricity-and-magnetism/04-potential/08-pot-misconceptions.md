@@ -25,7 +25,7 @@ On an equipotential the force has no part along the surface, so a charge can mov
 :::
 
 ::: misconception mis:pot-high-voltage (A high voltage is always dangerous)
-A high potential needs charge (@sec:pot-potential), and the harm comes from the energy and the current. The dome of a school Van de Graaff generator at \qty{300}{kV} holds a few microcoulombs and less than a joule (@exr:pot-dome-spark). A spark from it hurts, but it carries too little charge and energy to harm a healthy person. The rubbed balloon of @ex:chg-balloon-data, with \qty{0.33}{µC} on a radius of \qty{12}{cm}, is at about \qty{25}{kV}. A mains socket at a few hundred volts can kill, because it keeps driving a current through the body for as long as the contact lasts. A high voltage is dangerous when a source can keep the current going.
+A high potential needs charge (@sec:pot-potential), and the harm comes from the energy and the current. The dome of a school Van de Graaff generator at \qty{300}{kV} holds a few microcoulombs and less than a joule (@exr:pot-dome-spark). A spark from it hurts, but it carries too little charge and energy to harm a healthy person. The rubbed balloon of @ex:chg-balloon-data, with \qty{0.33}{µC} on a radius of \qty{12}{cm}, is at about \qty{25}{kV}. A [mains socket]{.idx key="mains!danger of"} at a few hundred volts can kill, because it keeps driving a current through the body for as long as the contact lasts. A high voltage is dangerous when a source can keep the current going.
 :::
 
 ::: misconception mis:pot-battery-charge (A battery stores charge)

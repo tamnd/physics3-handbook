@@ -1,15 +1,15 @@
 ---
 title: Quan niệm sai
 source: content/E1-electricity-and-magnetism/03-gauss-law/07-gau-misconceptions.md
-source_hash: "04c035a8"
+source_hash: "b7273a7f"
 translator: agent:e1ch03
 reviewed_by: ""
 ---
 
-Năm quan niệm sai về định luật Gauss rất phổ biến. Mỗi quan niệm dưới đây đi kèm bằng chứng chống lại nó.
+Năm [quan niệm sai]{.idx key="quan niệm sai!về định luật Gauss"} về định luật Gauss rất phổ biến. Mỗi quan niệm dưới đây đi kèm bằng chứng chống lại nó.
 
 ::: misconception mis:gau-only-symmetric (Định luật Gauss chỉ đúng với các điện tích đối xứng)
-Định luật Gauss đúng với mọi mặt kín và mọi hệ điện tích đứng yên (@sec:gau-law). Phép chứng minh bằng góc khối không dùng tính đối xứng nào. Tính đối xứng chỉ cần cho bước đi từ thông lượng đến điện trường. Một con số, là thông lượng, chỉ cho điện trường khi tính đối xứng xác định hướng của nó và các mặt trên đó độ lớn của nó không đổi (@sec:gau-symmetry). Không có tính đối xứng, định luật vẫn cho điện tích trên một vật dẫn, điện tích trên thành một lỗ, và dạng vi phân @eq:gau-differential.
+Định luật Gauss đúng với mọi mặt kín và mọi hệ điện tích đứng yên (@sec:gau-law). Phép chứng minh bằng góc khối không dùng tính đối xứng nào. Tính đối xứng chỉ cần cho bước đi từ thông lượng đến điện trường. Một con số, là thông lượng, chỉ cho điện trường khi tính đối xứng xác định hướng của nó và các mặt trên đó độ lớn của nó không đổi (@sec:gau-symmetry). Không có tính đối xứng, định luật vẫn cho điện tích trên một vật dẫn, điện tích trên thành một lỗ, và [dạng vi phân]{.idx key="định luật Gauss!dạng vi phân"} @eq:gau-differential.
 :::
 
 ::: misconception mis:gau-zero-flux (Thông lượng qua một mặt bằng không nghĩa là điện trường trên mặt bằng không)

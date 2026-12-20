@@ -7,7 +7,7 @@ Rub a balloon on your hair, then bring the balloon and your hair together withou
 ## Conservation
 
 ::: law law:chg-conservation (Conservation of charge) {lean="none: an empirical law; the evidence is the experiments of this section"}
-In an isolated system the total electric charge, the sum of all the positive and negative charges, does not change. Charge can move from one body to another, and a positive and a negative charge can appear or disappear together, but the sum stays the same.
+In an [isolated system]{.idx} the total electric charge, the sum of all the positive and negative charges, does not change. Charge can move from one body to another, and a positive and a negative charge can appear or disappear together, but the sum stays the same.
 :::
 
 This is **charge conservation**. It is stronger than the statement "charge is not made by rubbing". It holds in every process that physicists have observed, also in processes that make and destroy particles. @fig:chg-pair-beta shows two of them.
@@ -16,7 +16,7 @@ This is **charge conservation**. It is stronger than the statement "charge is no
 Two tests of charge conservation. (a) A gamma ray with no charge makes an electron and a positron near a nucleus. In a magnetic field their tracks bend in opposite directions, because their charges are $-e$ and $+e$. (b) A free neutron decays into a proton, an electron and an antineutrino. In both, the total charge is zero before and after.
 :::
 
-A gamma ray, a photon with no charge, can turn into an electron and a positron. The electron has charge $-e$ and the positron $+e$, so the total is zero before and after. A free neutron, with no charge, lives about a quarter of an hour on average and then decays into a proton ($+e$), an electron ($-e$) and an antineutrino (no charge). Again the sum is zero. A process that breaks charge conservation would be, for example, an electron that decays into particles with no charge. The Borexino detector watched the electrons in tonnes of a liquid for years and saw no such decay. If electrons decay at all, their mean life is longer than $\qty{6.6e28}{yr}$ [@agostini2015], about $5 \times 10^{18}$ times the age of the universe.
+A gamma ray, a photon with no charge, can turn into an electron and a positron. The electron has charge $-e$ and the positron $+e$, so the total is zero before and after. A free neutron, with no charge, lives about a quarter of an hour on average and then decays into a proton ($+e$), an electron ($-e$) and an antineutrino (no charge). Again the sum is zero. A process that breaks charge conservation would be, for example, an electron that decays into particles with no charge. The [Borexino detector]{.idx key="Borexino"} watched the electrons in tonnes of a liquid for years and saw no such decay. If electrons decay at all, their mean life is longer than $\qty{6.6e28}{yr}$ [@agostini2015], about $5 \times 10^{18}$ times the age of the universe.
 
 ## Charge comes in units
 
@@ -28,9 +28,9 @@ $$ {#eq:chg-quantization}
 
 This is **charge quantization**. Since 2019 the SI fixes the value of $e$ exactly, $e = \const[full]{e}$, and defines the coulomb from it. One coulomb is then the charge of about $6.24 \times 10^{18}$ protons.
 
-Quarks, the parts of protons and neutrons, have charges of $\pm e/3$ and $\pm 2e/3$. But quarks are always bound in groups whose total charge is a whole multiple of $e$, and no experiment has found a free quark. For a body made of ordinary matter, @eq:chg-quantization holds.
+[Quarks]{.idx key="quark"}, the parts of protons and neutrons, have charges of $\pm e/3$ and $\pm 2e/3$. But quarks are always bound in groups whose total charge is a whole multiple of $e$, and no experiment has found a free quark. For a body made of ordinary matter, @eq:chg-quantization holds.
 
-How equal are the charges of the proton and the electron? If they differed by a small fraction, a gas of neutral atoms would carry a charge, and the gas would push itself apart. Experiments with a gas in a sound resonator find that the sum of the proton and electron charges is less than about $10^{-21} e$ [@bressi2011]. A beam of slow neutrons does not bend in a strong electric field, so the neutron charge is also zero to about $10^{-21} e$ [@baumann1988]. Ordinary matter is neutral to that precision, and this fact explains why gravity, and not electricity, rules the motion of planets (@sec:chg-coulomb-law).
+How equal are the charges of the proton and the electron? If they differed by a small fraction, a gas of neutral atoms would carry a charge, and the gas would push itself apart. Experiments with a gas in a sound resonator find that the sum of the proton and electron charges is less than about $10^{-21} e$ [@bressi2011]. A beam of slow neutrons does not bend in a strong electric field, so the [neutron charge]{.idx key="neutron!charge of"} is also zero to about $10^{-21} e$ [@baumann1988]. Ordinary matter is neutral to that precision, and this fact explains why gravity, and not electricity, rules the motion of planets (@sec:chg-coulomb-law).
 
 ::: example ex:chg-electrons-count (The electrons on a balloon)
 A balloon gets a charge $q = -\qty{100}{nC}$ from your hair. How many electrons moved?
@@ -59,7 +59,7 @@ The protons carry the same charge with a plus sign. Ten million coulombs sit in 
 
 ## Millikan's oil drops
 
-How do we know that charge comes in units, and how big the unit is? Robert Millikan measured the charge of single tiny oil drops between 1909 and 1913 [@millikan1913]. @fig:chg-millikan-apparatus shows his set-up.
+How do we know that charge comes in units, and how big the unit is? [Robert Millikan]{.idx key="Millikan, Robert"} measured the charge of single tiny [oil drops]{.idx key="oil-drop experiment"} between 1909 and 1913 [@millikan1913]. @fig:chg-millikan-apparatus shows his set-up.
 
 ::: figure fig:chg-millikan-apparatus {fig=e1-01-millikan-apparatus width=1 interactive=millikan-drop alt="A cross-section of the Millikan apparatus. An atomizer sprays oil drops into a chamber above two horizontal brass plates, 16 mm apart. A few drops fall through a small hole in the upper plate. A lamp lights the space between the plates from the side, and a microscope looks at it from the front, with two cross-hairs about one centimetre apart. A battery of about 3400 volts connects to the plates through a switch. An X-ray tube to the side can make ions in the air between the plates."}
 Millikan's apparatus, simplified from his drawing. Drops from the atomizer fall through a hole in the upper plate. The lamp makes each drop a bright point in the microscope. With the switch open the drop falls; with the plates at about $\qty{3400}{V}$ it rises. X-rays change the charge of the drop now and then. The plates are $\qty{16.00}{mm}$ apart.
@@ -67,7 +67,7 @@ Millikan's apparatus, simplified from his drawing. Drops from the atomizer fall 
 
 An atomizer sprays a fine mist of oil above two horizontal metal plates. A few drops fall through a small hole into the space between the plates, and the spray gives some of them a charge. Millikan watched one drop through a microscope and timed it with a stopwatch between two cross-hairs about $\qty{1}{cm}$ apart. With no voltage on the plates, the drop falls. With a voltage $V$ across plates at distance $d$, a drop with charge $q$ feels an upward electric force $qV/d$ (Chapters 2 and 4 show why), and a negative drop rises. Millikan made the same drop fall and rise again and again, for hours.
 
-A tiny drop reaches a constant speed almost at once, because the drag of the air grows with speed. For a small sphere of radius $a$ in air of viscosity $\eta$, the drag at speed $v$ is $6\pi\eta a v$ (Stokes's law). @fig:chg-drop-forces shows the forces.
+A tiny drop reaches a constant speed almost at once, because the drag of the air grows with speed. For a small sphere of radius $a$ in air of viscosity $\eta$, the drag at speed $v$ is $6\pi\eta a v$ ([Stokes's law]{.idx key="Stokes' law"}). @fig:chg-drop-forces shows the forces.
 
 ::: figure fig:chg-drop-forces {fig=e1-01-drop-forces width=1 alt="Two free-body diagrams of an oil drop. In the first, the drop falls at speed v1: the weight mg points down and the drag 6 pi eta a v1 points up, with equal lengths. In the second, the drop rises at speed v2: the electric force qV/d points up; the weight mg and the drag 6 pi eta a v2 both point down, and the up arrow equals the two down arrows together."}
 The forces on one drop. (a) Falling with the plates off: the drag balances the weight. (b) Rising with the plates on: the electric force balances the weight and the drag, which now points down. At constant speed the net force is zero in both cases.
@@ -103,7 +103,7 @@ $$
 a = \sqrt{\frac{9 \eta v_1}{2 \rho g}}.
 $$ {#eq:chg-drop-radius}
 
-Then $q$ in @eq:chg-drop-charge is proportional to $\eta a$, and $a$ is proportional to $\eta^{1/2}$, so $q$ is proportional to $\eta^{3/2}$. The value of $e$ depends on the viscosity of air. Remember this for later.
+Then $q$ in @eq:chg-drop-charge is proportional to $\eta a$, and $a$ is proportional to $\eta^{1/2}$, so $q$ is proportional to $\eta^{3/2}$. The value of $e$ depends on the [viscosity of air]{.idx key="viscosity!of air"}. Remember this for later.
 
 ## Table XX: the value of e
 
@@ -130,7 +130,7 @@ with a statistical uncertainty of 0.07 percent. The scatter of the points about 
 Millikan's Table XX: 58 drops over 60 days [@millikan1913], in SI units. (a) The apparent charge, as $e_1^{2/3}$, against $1/(pa)$, with the straight-line fit. The line meets $1/(pa) = 0$ at $e^{2/3}$. The error bars are the scatter of the points about the line, the same for each drop, because Millikan gave no uncertainty for single drops. (b) The residuals: the points minus the line.
 :::
 
-The SI value is $e = \const[full]{e}$. Millikan's value is 0.6 percent too low, three times his stated uncertainty. @fig:chg-millikan-hist shows where the error is not. The 58 drops scatter by 0.3 percent, so their mean has a statistical uncertainty of only 0.04 percent. An error that every drop shares does not show up in the scatter. Here it was the viscosity of air. In 1935 Kellström measured it again and found it about 0.4 percent larger than the value that Millikan used [@kellstrom1935]. Since $e$ is proportional to $\eta^{3/2}$, a value of $\eta$ larger by 0.4 percent raises $e$ by 0.6 percent, and Millikan's data then agree with the modern value. A careful experiment can be wrong in one input, and only a second, independent measurement finds it.
+The SI value is $e = \const[full]{e}$. Millikan's value is 0.6 percent too low, three times his stated uncertainty. @fig:chg-millikan-hist shows where the error is not. The 58 drops scatter by 0.3 percent, so their mean has a statistical uncertainty of only 0.04 percent. An error that every drop shares does not show up in the scatter. Here it was the viscosity of air. In 1935 [Kellström]{.idx key="Kellström, G."} measured it again and found it about 0.4 percent larger than the value that Millikan used [@kellstrom1935]. Since $e$ is proportional to $\eta^{3/2}$, a value of $\eta$ larger by 0.4 percent raises $e$ by 0.6 percent, and Millikan's data then agree with the modern value. A careful experiment can be wrong in one input, and only a second, independent measurement finds it.
 
 ::: figure fig:chg-millikan-hist {fig=e1-01-millikan-hist width=1 alt="A histogram of the charge e of the 58 drops of Table XX after Millikan's correction, in units of 10 to the minus 19 coulomb, from 1.58 to 1.61. The bars form a narrow peak near 1.595. A vertical line marks the mean of the drops, and a second vertical line at 1.602 marks the exact SI value, to the right of all but five drops."}
 The values of $e$ from the 58 drops of Table XX, each corrected with Millikan's $b$. The drops scatter by 0.3 percent about their mean. The SI value $e$ (the line on the right) lies 0.5 percent above the mean, outside nearly all of them: the drops share an error that their scatter does not show.

@@ -6,7 +6,7 @@ Gauss's law holds for every closed surface and every charge distribution. But it
 
 ## What symmetry tells us
 
-Take a ball with a charge spread through it so that all directions from the centre look the same. The charge per volume may change with the distance from the centre, but not with the direction. We say that the charge has spherical symmetry. What can the field at a point $P$ outside look like? @fig:gau-symmetry (a) gives the argument. Suppose the field at $P$ had a part across the line from the centre $O$ to $P$. Turn the whole picture by half a turn about the line $OP$. The charge looks the same as before, so the field must be the same as before. But the turn has moved the part across $OP$ to the other side. So that part is zero, and the field at $P$ points along $OP$, straight away from the centre or straight toward it. By the same argument its size can depend only on the distance $r = OP$.
+Take a ball with a charge spread through it so that all directions from the centre look the same. The charge per volume may change with the distance from the centre, but not with the direction. We say that the charge has [spherical symmetry]{.idx key="symmetry!spherical"}. What can the field at a point $P$ outside look like? @fig:gau-symmetry (a) gives the argument. Suppose the field at $P$ had a part across the line from the centre $O$ to $P$. Turn the whole picture by half a turn about the line $OP$. The charge looks the same as before, so the field must be the same as before. But the turn has moved the part across $OP$ to the other side. So that part is zero, and the field at $P$ points along $OP$, straight away from the centre or straight toward it. By the same argument its size can depend only on the distance $r = OP$.
 
 ::: figure fig:gau-symmetry {fig=e1-03-symmetry width=1}
 Two symmetry arguments. (a) A sphere of charge. A field at $P$ with a part across the radius (grey, dashed) would point the other way after a half turn about the line $OP$, which does not change the charge. So the field lies along $OP$ (accent). (b) A long straight line of charge. A field at $P$ with a part along the line would change that part under a reflection in the plane through $P$ across the line, which does not change the charge. So the field points straight away from the line.
@@ -23,7 +23,7 @@ The three Gaussian surfaces. (a) For spherical symmetry, a sphere: the field is 
 ## The shell and the ball
 
 ::: derivation der:gau-shell (The field of a charged shell)
-A thin spherical shell of radius $R$ carries the charge $Q$, spread evenly. By symmetry the field is radial, $\mathbf{E} = E(r)\,\hat{\mathbf{r}}$. Take as Gaussian surface a sphere of radius $r$ with the same centre. On it $\mathbf{E}\cdot\hat{\mathbf{n}} = E(r)$ is constant, so the flux is $E(r)\,4\pi r^2$. Outside the shell, $r > R$, the sphere encloses all of $Q$:
+A thin [spherical shell]{.idx key="shell!spherical"} of radius $R$ carries the charge $Q$, spread evenly. By symmetry the field is radial, $\mathbf{E} = E(r)\,\hat{\mathbf{r}}$. Take as Gaussian surface a sphere of radius $r$ with the same centre. On it $\mathbf{E}\cdot\hat{\mathbf{n}} = E(r)$ is constant, so the flux is $E(r)\,4\pi r^2$. Outside the shell, $r > R$, the sphere encloses all of $Q$:
 $$ E(r)\,4\pi r^2 = \frac{Q}{\varepsilon_0} , \qquad E(r) = \frac{Q}{4\pi\varepsilon_0 r^2} . $$
 Inside, $r < R$, the sphere encloses no charge, so $E(r)\,4\pi r^2 = 0$ and $E(r) = 0$.
 :::
@@ -61,7 +61,7 @@ The charge need not be uniform. If the density depends only on $r$, the symmetry
 
 ## Gravity has the same law
 
-Newton's law of gravitation has the same form as Coulomb's law: a force that falls as $1/r^2$, along the line between two bodies. Only the sign differs, because masses attract. So the gravitational field $\mathbf{g}$ obeys its own Gauss's law,
+Newton's law of gravitation has the same form as Coulomb's law: a force that falls as $1/r^2$, along the line between two bodies. Only the sign differs, because masses attract. So the [gravitational field]{.idx key="gravitational field!Gauss's law for"} $\mathbf{g}$ obeys its own Gauss's law,
 $$ \oint_S \mathbf{g}\cdot\hat{\mathbf{n}}\,\mathrm{d}A = -4\pi G M_\text{enc} , $$ {#eq:gau-gravity}
 where $M_\text{enc}$ is the mass inside $S$, and the minus sign says that the field points inward. Everything that we derived for the shell and the ball holds for gravity. Outside a planet with spherical symmetry, the planet acts as a point mass at its centre. This is the theorem that Newton proved with geometry, and that lets M1 treat the Earth as a point. Inside, only the mass at smaller radius pulls.
 
@@ -78,10 +78,10 @@ A long straight line carries the charge $\lambda$ per length. By symmetry the fi
 $$ E\,2\pi r L = \frac{\lambda L}{\varepsilon_0} , \qquad E = \frac{\lambda}{2\pi\varepsilon_0 r} . $$ {#eq:gau-line}
 :::
 
-The field of a line falls as $1/r$, more slowly than the field of a point. Since $k = 1/(4\pi\varepsilon_0)$, the result is $2k\lambda/r$, the same as @eq:efl-line, which took a long integral in Chapter 2. The length $L$ cancels, as it must, since we chose it. The same argument works for any charge with cylindrical symmetry: a charged tube, or a long cylinder with charge through its volume. Outside, each acts as a line with the same charge per length. Inside a thin charged tube the field is zero, as inside a shell.
+The field of a line falls as $1/r$, more slowly than the field of a point. Since $k = 1/(4\pi\varepsilon_0)$, the result is $2k\lambda/r$, the same as @eq:efl-line, which took a long integral in Chapter 2. The length $L$ cancels, as it must, since we chose it. The same argument works for any charge with [cylindrical symmetry]{.idx key="symmetry!cylindrical"}: a charged tube, or a long cylinder with charge through its volume. Outside, each acts as a line with the same charge per length. Inside a thin charged tube the field is zero, as inside a shell.
 
 ::: example ex:gau-coax (The field in a coaxial cable)
-A coaxial cable has an inner wire of radius $a = \qty{1.0}{mm}$ and an outer metal tube of radius $b = \qty{3.5}{mm}$. The wire carries $\lambda = \qty{5.0}{nC/m}$, and the tube carries $-\lambda$. Find the field between the conductors at $r = \qty{2.0}{mm}$ and at the surface of the wire, and the field outside the cable.
+A [coaxial cable]{.idx} has an inner wire of radius $a = \qty{1.0}{mm}$ and an outer metal tube of radius $b = \qty{3.5}{mm}$. The wire carries $\lambda = \qty{5.0}{nC/m}$, and the tube carries $-\lambda$. Find the field between the conductors at $r = \qty{2.0}{mm}$ and at the surface of the wire, and the field outside the cable.
 
 *Estimate.* A charge of $\qty{5}{nC}$ on each metre, seen from $\qty{2}{mm}$: $2 \times 10^{10} \times 5 \times 10^{-9}/0.002 = 5 \times 10^4$ in N/C.
 
@@ -101,7 +101,7 @@ A coaxial cable with $a = \qty{1}{mm}$, $b = \qty{3.5}{mm}$ and $\lambda = \qty{
 ## A plane and a slab
 
 ::: derivation der:gau-plane (The field of a large plane of charge)
-A large flat plane carries the charge $\sigma$ per area. By symmetry the field points straight away from the plane on both sides, with the same size at the same distance. Take as Gaussian surface a pillbox, a short cylinder with end faces of area $A$ on the two sides of the plane, @fig:gau-gauss-surfaces (c). On each end face the field is along the outward normal, so each has the flux $EA$. On the side the field lies along the surface. The pillbox encloses the charge $\sigma A$:
+A large flat plane carries the charge $\sigma$ per area. By symmetry the field points straight away from the plane on both sides, with the same size at the same distance. Take as Gaussian surface a [pillbox]{.idx}, a short cylinder with end faces of area $A$ on the two sides of the plane, @fig:gau-gauss-surfaces (c). On each end face the field is along the outward normal, so each has the flux $EA$. On the side the field lies along the surface. The pillbox encloses the charge $\sigma A$:
 $$ 2EA = \frac{\sigma A}{\varepsilon_0} , \qquad E = \frac{\sigma}{2\varepsilon_0} . $$ {#eq:gau-plane}
 :::
 
@@ -111,7 +111,7 @@ This is @eq:efl-plane of Chapter 2, found here in two lines. The field of a plan
 The field on the axis of a uniform disc of radius $R$ (accent), and the field of an infinite plane with the same charge per area (dashed), against the height $z/R$. The program checks the disc formula against a sum over 4000 rings.
 :::
 
-A slab of thickness $d$ with the charge density $\rho$ through its volume has the same symmetry. A pillbox that is centred on the middle plane and reaches out to the height $z$ encloses $\rho\cdot 2zA$ when $|z| < d/2$, and $\rho dA$ when the pillbox reaches past the slab. So the field grows in a straight line, $E = \rho z/\varepsilon_0$, inside, and is the constant $\rho d/(2\varepsilon_0)$ outside, @fig:gau-ball-slab (b).
+A [slab]{.idx key="slab of charge"} of thickness $d$ with the charge density $\rho$ through its volume has the same symmetry. A pillbox that is centred on the middle plane and reaches out to the height $z$ encloses $\rho\cdot 2zA$ when $|z| < d/2$, and $\rho dA$ when the pillbox reaches past the slab. So the field grows in a straight line, $E = \rho z/\varepsilon_0$, inside, and is the constant $\rho d/(2\varepsilon_0)$ outside, @fig:gau-ball-slab (b).
 
 ::: figure fig:gau-ball-slab {fig=e1-03-ball-slab width=1}
 (a) The field of a ball whose charge density grows as $\rho \propto r$: it grows as $r^2$ inside, and is $kQ/r^2$ outside. A uniform ball (dashed) is drawn for comparison. (b) The field of a thick slab of uniform density: it grows in a straight line across the slab and is constant outside.
@@ -119,7 +119,7 @@ A slab of thickness $d$ with the charge density $\rho$ through its volume has th
 
 ## The charge of the Earth
 
-The plane field has a large example under our feet. In fair weather, far from storms, there is a field of about $\qty{130}{V/m}$ near the ground, and it points down. The volt per metre is the unit that weather scientists use; Chapter 4 shows that it is the same as the newton per coulomb. The best record of it over the oceans comes from the research ship Carnegie, which measured it on its cruises until 1929. @fig:gau-carnegie shows the mean field of each hour of the day from these measurements, as Harrison analysed them again in 2013 [@harrison2013]. The field is largest at about 19 hours universal time, at every place on the oceans at the same moment. This daily curve, the Carnegie curve, follows the thunderstorms of the whole world, which are most active in the afternoon over the Americas. The storms charge the Earth, and the fair-weather air slowly lets the charge leak back.
+The plane field has a large example under our feet. In [fair weather]{.idx key="fair-weather field"}, far from storms, there is a field of about $\qty{130}{V/m}$ near the ground, and it points down. The volt per metre is the unit that weather scientists use; Chapter 4 shows that it is the same as the newton per coulomb. The best record of it over the oceans comes from the research ship Carnegie, which measured it on its cruises until 1929. @fig:gau-carnegie shows the mean field of each hour of the day from these measurements, as [Harrison]{.idx key="Harrison, R. Giles"} analysed them again in 2013 [@harrison2013]. The field is largest at about 19 hours universal time, at every place on the oceans at the same moment. This daily curve, the [Carnegie curve]{.idx}, follows the thunderstorms of the whole world, which are most active in the afternoon over the Americas. The storms charge the Earth, and the fair-weather air slowly lets the charge leak back.
 
 ::: figure fig:gau-carnegie {fig=e1-03-carnegie width=0.9}
 The fair-weather field over the oceans against universal time, from the cruise of the Carnegie in 1928 and 1929 [@harrison2013]. Dots: the mean of each hour. Curve: the annual fit. Band: the range of the fits for the seasons. The right scale gives the size of the charge per area on the sea, $\sigma = \varepsilon_0 E$.

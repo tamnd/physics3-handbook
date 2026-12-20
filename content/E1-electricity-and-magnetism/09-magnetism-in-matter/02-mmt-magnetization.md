@@ -12,7 +12,7 @@ $$ \mathbf{M} = \frac{1}{\Delta V}\sum_{\Delta V}\mathbf{m}_i . $$ {#eq:mmt-magn
 Its unit is $\mathrm{A\,m^2}$ per $\mathrm{m^3}$, that is $\mathrm{A/m}$.
 :::
 
-If the moments point in random directions, their sum is zero, and so is $\mathbf{M}$. If all $n$ atoms in each cubic metre have the same moment $\mathbf{m}$ along the same direction, then $\mathbf{M} = n\mathbf{m}$. This is the largest magnetization that the atoms can give, the saturation magnetization.
+If the moments point in random directions, their sum is zero, and so is $\mathbf{M}$. If all $n$ atoms in each cubic metre have the same moment $\mathbf{m}$ along the same direction, then $\mathbf{M} = n\mathbf{m}$. This is the largest magnetization that the atoms can give, the [saturation magnetization]{.idx}.
 
 ::: estimate est:mmt-iron-atom (The moment of an iron atom in the metal)
 The density of iron is $\qty{7874}{kg/m^3}$ and its molar mass is $\qty{55.85}{g/mol}$, so with the Avogadro constant there are $n = \qty{8.49e28}{m^{-3}}$ atoms in each cubic metre. The measured saturation magnetization of iron at room temperature is $M = \qty{1.71e6}{A/m}$ [@kittel2005]. If each atom gives the same moment, it is
@@ -50,7 +50,7 @@ $$ B = \mu_0 M . $$ {#eq:mmt-rod-field}
 The bound current also explains @fig:mmt-loop-bar. A bar magnet is a short solenoid of bound current, so its field is the field of a short solenoid. Inside it, $\mathbf{B}$ points from the south end to the north end.
 
 ::: example ex:mmt-ndfeb (The magnetization of a neodymium magnet)
-A disc magnet of NdFeB has the diameter $d = \qty{10}{mm}$ and the thickness $h = \qty{5.0}{mm}$. Take its moment as $m = \qty{0.40}{A.m^2}$, a typical value for a magnet of this size, along its axis. Find $M$, the bound current, and $\mu_0 M$.
+A disc magnet of [NdFeB]{.idx key="NdFeB magnet"} has the diameter $d = \qty{10}{mm}$ and the thickness $h = \qty{5.0}{mm}$. Take its moment as $m = \qty{0.40}{A.m^2}$, a typical value for a magnet of this size, along its axis. Find $M$, the bound current, and $\mu_0 M$.
 
 *Estimate.* The volume is about $\qty{0.4}{cm^3}$, so $M$ is about $0.4/(4 \times 10^{-7}) = 10^6$ in A/m.
 
@@ -108,7 +108,7 @@ The three fields of a short bar magnet, north end up, computed from the bound cu
 In most matter, the magnetization is caused by the field and is proportional to it, as long as the field is not too strong.
 
 ::: definition def:mmt-susceptibility (Magnetic susceptibility and relative permeability)
-In a linear material, the magnetization is proportional to $\mathbf{H}$:
+In a [linear material]{.idx}, the magnetization is proportional to $\mathbf{H}$:
 $$ \mathbf{M} = \chi_m\mathbf{H} . $$ {#eq:mmt-susceptibility}
 The number $\chi_m$ is the **magnetic susceptibility** of the material. Then $\mathbf{B} = \mu_0(\mathbf{H} + \mathbf{M}) = \mu_0(1 + \chi_m)\mathbf{H}$, and the number
 $$ \mu_r = 1 + \chi_m $$ {#eq:mmt-permeability}
@@ -118,7 +118,7 @@ is the **relative permeability**, so that $\mathbf{B} = \mu_0\mu_r\mathbf{H}$.
 We write $\mathbf{M}$ in terms of $\mathbf{H}$ and not of $\mathbf{B}$ because $\mathbf{H}$ is the field that we set with the free current. For most materials $|\chi_m|$ is below $10^{-3}$, and $\mu_r$ differs from 1 only in the fourth decimal place or later. For iron $\mu_r$ is in the thousands, but it is not a constant: it depends on $H$ and on what was done to the iron before. The section on ferromagnetism treats this case. Here we use a typical value.
 
 ::: example ex:mmt-iron-rod (An iron rod in a solenoid)
-A solenoid has $N = 500$ turns on the length $\ell = \qty{0.25}{m}$ and carries $I = \qty{0.40}{A}$. A soft iron rod with $\mu_r = 1000$ fills it. Find $H$, $B$ and $M$ inside the rod, far from its ends, and compare $B$ with the field without the rod.
+A solenoid has $N = 500$ turns on the length $\ell = \qty{0.25}{m}$ and carries $I = \qty{0.40}{A}$. A [soft iron]{.idx} rod with $\mu_r = 1000$ fills it. Find $H$, $B$ and $M$ inside the rod, far from its ends, and compare $B$ with the field without the rod.
 
 *Estimate.* Without the rod, the field is $\mu_0 (N/\ell) I$, about $10^{-6} \times 2000 \times 0.4 \approx 10^{-3}$ in teslas. The iron multiplies it by about a thousand, to about $\qty{1}{T}$.
 
@@ -131,7 +131,7 @@ Without the rod, $B = \mu_0 H = \qty{1.01e-3}{T}$.
 *Check.* The bound current per length on the rod is $K_\mathrm{b} = M = \qty{7.99e5}{A/m}$, 999 times the free current per length $(N/\ell)I = \qty{800}{A/m}$. The total current per length is 1000 times the free one, and so is $B$. $M$ is about half the saturation magnetization of iron, so the value $\mu_r = 1000$ is still reasonable.
 :::
 
-@fig:mmt-rod-solenoid shows the result. The iron does almost all the work: a small free current lines up the atomic moments, and their bound current makes a field a thousand times larger. This is why the cores of electromagnets, transformers and motors are made of iron.
+@fig:mmt-rod-solenoid shows the result. The iron does almost all the work: a small free current lines up the atomic moments, and their bound current makes a field a thousand times larger. This is why the cores of [electromagnets]{.idx key="electromagnet!iron core of"}, transformers and motors are made of iron.
 
 ::: figure fig:mmt-rod-solenoid {fig=e1-09-rod-solenoid width=1}
 A long solenoid with an iron rod, cut along its axis. The free current in the wire (the marks of the coil) and the bound current on the surface of the rod (the smaller marks) go round in the same sense. Inside the rod, $\mathbf{H}$, $\mathbf{M}$ and $\mathbf{B}$ point along the axis. The arrows are not to scale: in @ex:mmt-iron-rod, $M$ is 999 times $H$.

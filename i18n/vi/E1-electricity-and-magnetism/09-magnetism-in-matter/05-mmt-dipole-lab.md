@@ -1,12 +1,12 @@
 ---
 title: "Thí nghiệm: mômen của một nam châm"
 source: content/E1-electricity-and-magnetism/09-magnetism-in-matter/05-mmt-dipole-lab.md
-source_hash: "e2479047"
+source_hash: "b2d19232"
 translator: agent:e1ch03
 reviewed_by: ""
 ---
 
-@sec:mmt-atoms đã cho thấy từ trường trên trục của một nam châm nhỏ giảm theo nghịch đảo lập phương của khoảng cách, @eq:mmt-dipole-axis, và độ lớn của nó cho mômen $m$. Hầu hết điện thoại có một từ kế, một cảm biến đọc ba thành phần của $\mathbf{B}$, dùng cho la bàn. Với một điện thoại, một cây thước và một nam châm đĩa, bạn có thể kiểm tra sự giảm đó và đo $m$. @fig:mmt-lab-setup cho thấy cách bố trí.
+@sec:mmt-atoms đã cho thấy từ trường trên trục của một nam châm nhỏ giảm theo nghịch đảo lập phương của khoảng cách, @eq:mmt-dipole-axis, và độ lớn của nó cho mômen $m$. Hầu hết điện thoại có một [từ kế]{.idx sub="của điện thoại"}, một cảm biến đọc ba thành phần của $\mathbf{B}$, dùng cho la bàn. Với một điện thoại, một cây thước và một nam châm đĩa, bạn có thể kiểm tra sự giảm đó và đo $m$. @fig:mmt-lab-setup cho thấy cách bố trí.
 
 ::: figure fig:mmt-lab-setup {fig=e1-09-lab-setup width=1}
 (a) Cách bố trí, nhìn từ trên xuống. Điện thoại nằm phẳng trên bàn. Một cây thước đặt dọc theo đường thẳng đi qua cảm biến, và nam châm dựng đứng trên cạnh của nó trên thước, với trục dọc theo thước. Khoảng cách $z$ tính từ tâm nam châm đến cảm biến. (b) Dự đoán cho một mômen $\qty{0.40}{A.m^2}$, trên hệ trục log-log: một đường thẳng có hệ số góc $-3$, từ $\qty{640}{\mu T}$ tại $\qty{5}{cm}$ đến $\qty{10}{\mu T}$ tại $\qty{20}{cm}$. Dải phía dưới $\qty{50}{\mu T}$ có độ lớn cỡ từ trường của Trái Đất.
@@ -15,8 +15,8 @@ reviewed_by: ""
 ::: lab lab:mmt-magnet-moment (Mômen của một nam châm đĩa) {kind=home kit=phone}
 *Danh sách dụng cụ.*
 
-- Một điện thoại có một ứng dụng miễn phí hiển thị số đọc của từ kế, như phyphox.
-- Một nam châm đĩa NdFeB, rộng khoảng $\qty{10}{mm}$ và dày $\qty{5}{mm}$, hoặc một nam châm tủ lạnh nếu bạn không có nam châm NdFeB.
+- Một điện thoại có một ứng dụng miễn phí hiển thị số đọc của từ kế, như [phyphox]{.idx}.
+- Một nam châm đĩa NdFeB, rộng khoảng $\qty{10}{mm}$ và dày $\qty{5}{mm}$, hoặc một [nam châm tủ lạnh]{.idx} nếu bạn không có nam châm NdFeB.
 - Một cây thước $\qty{30}{cm}$ và một ít băng dính.
 - Một khối gỗ hoặc nhựa nhỏ để giữ nam châm dựng trên cạnh.
 - Cho bước 7 không bắt buộc: một ống hút, một cái ghim, hai quả nho và một cục đất nặn nhỏ để giữ ghim đứng thẳng.
@@ -30,7 +30,7 @@ reviewed_by: ""
 4. Đặt nam châm cách cảm biến $\qty{20}{cm}$. Ước lượng khoảng cách từ mép điện thoại đến cảm biến từ bước 2, và cộng nó vào số đọc trên thước. Đọc thành phần dọc theo thước và trừ đi nền của nó.
 5. Dời nam châm đến $\qty{18}{cm}$, $\qty{16}{cm}$, và cứ thế đến $\qty{6}{cm}$, và đọc thành phần đó ở mỗi khoảng cách. Đừng đến gần hơn $\qty{5}{cm}$: cảm biến của nhiều điện thoại bị bão hoà ở gần $\qty{1}{mT}$.
 6. Quay ngược nam châm, sao cho mặt kia hướng về điện thoại, và lặp lại các bước 4 và 5. Dấu của số đọc đổi; độ lớn thì không nên đổi.
-7. Tuỳ chọn, quả nho. Cân bằng một ống hút trên một đầu ghim, mỗi đầu có một quả nho, như trong @fig:mmt-opening. Chờ đến khi ống hút đứng yên, rồi đưa nam châm chậm lại gần một quả nho từ bên cạnh, không chạm vào nó. Quan sát ống hút trong một phút.
+7. Tuỳ chọn, quả nho. Cân bằng một [ống hút]{.idx key="cân ống hút"} trên một đầu ghim, mỗi đầu có một quả nho, như trong @fig:mmt-opening. Chờ đến khi ống hút đứng yên, rồi đưa nam châm chậm lại gần một quả nho từ bên cạnh, không chạm vào nó. Quan sát ống hút trong một phút.
 
 ::: safety
 Nam châm NdFeB mạnh và giòn. Hai nam châm, hoặc một nam châm và một vật bằng thép, có thể nhảy vào nhau và kẹp da hoặc vỡ thành các mảnh sắc; mỗi lần chỉ cầm một nam châm và giữ chúng cách xa nhau. Nếu một đứa trẻ nuốt hai nam châm, hoặc một nam châm và một mẩu sắt, chúng có thể hút nhau qua thành ruột: giữ nam châm xa trẻ nhỏ, và đi cấp cứu ngay nếu có ai nuốt phải. Giữ nam châm cách máy tạo nhịp tim hay một thiết bị cấy ghép y tế khác ít nhất $\qty{15}{cm}$, và cách xa thẻ ngân hàng và đồng hồ cơ. Đừng đặt nam châm lên điện thoại: một từ trường mạnh gần điện thoại có thể làm nhiễu la bàn và các bộ phận của camera. Thí nghiệm không dùng điện lưới. Nếu bạn quấn thêm một cuộn dây, chẳng hạn để thử mạch từ của @sec:mmt-ferro, chỉ dùng điện áp thấp: một đến ba pin AA, nhiều nhất $\qty{4.5}{V}$, mỗi lần chỉ nối vài giây, vì một cuộn dây bằng dây to gần như là một mạch ngắn và bị nóng lên. Không bao giờ nối một cuộn dây vào điện lưới.

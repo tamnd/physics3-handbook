@@ -13,7 +13,7 @@ Here $r$ is the distance from the piece to the point P, and $V = 0$ far away. Co
 ## A ring
 
 ::: derivation der:pot-ring (The potential on the axis of a ring)
-A thin ring of radius $R$ carries the charge $Q$. Take the point P on its axis at the distance $z$ from its centre, as in @fig:efl-ring-axis. Every piece $\mathrm{d}q$ of the ring is at the same distance $r = \sqrt{z^2 + R^2}$ from P, so $r$ comes out of the integral:
+A thin [ring]{.idx key="electric potential!of a ring"} of radius $R$ carries the charge $Q$. Take the point P on its axis at the distance $z$ from its centre, as in @fig:efl-ring-axis. Every piece $\mathrm{d}q$ of the ring is at the same distance $r = \sqrt{z^2 + R^2}$ from P, so $r$ comes out of the integral:
 $$ V = \frac{k}{\sqrt{z^2 + R^2}}\int \mathrm{d}q = \frac{kQ}{\sqrt{z^2 + R^2}} . $$ {#eq:pot-ring}
 :::
 
@@ -46,7 +46,7 @@ Equipotentials (dashed) and field lines (solid) in a plane through the axis, com
 ## A disc
 
 ::: derivation der:pot-disc (The potential on the axis of a disc)
-A thin disc of radius $R$ carries the charge $\sigma$ per area. Cut it into rings, as in @fig:efl-disc-rings. The ring of radius $s$ and width $\mathrm{d}s$ carries $\mathrm{d}q = 2\pi\sigma s\,\mathrm{d}s$, and by @eq:pot-ring it gives $\mathrm{d}V = k\,\mathrm{d}q/\sqrt{z^2 + s^2}$ at P. Then
+A thin [disc]{.idx key="electric potential!of a disc"} of radius $R$ carries the charge $\sigma$ per area. Cut it into rings, as in @fig:efl-disc-rings. The ring of radius $s$ and width $\mathrm{d}s$ carries $\mathrm{d}q = 2\pi\sigma s\,\mathrm{d}s$, and by @eq:pot-ring it gives $\mathrm{d}V = k\,\mathrm{d}q/\sqrt{z^2 + s^2}$ at P. Then
 $$ V = \int_0^R \frac{2\pi k\sigma s\,\mathrm{d}s}{\sqrt{z^2 + s^2}} = 2\pi k\sigma\left[\sqrt{z^2 + s^2}\right]_0^R . $$
 With $2\pi k = 1/(2\varepsilon_0)$, for $z \ge 0$,
 $$ V = \frac{\sigma}{2\varepsilon_0}\left(\sqrt{z^2 + R^2} - z\right) . $$ {#eq:pot-disc}
@@ -66,11 +66,11 @@ The disc has twice the radius of the ring of @ex:pot-ring and the same charge, y
 
 ## A sphere
 
-For a sphere we know the field from Chapter 3, so we integrate the field instead of the charge, with @eq:pot-difference and $V = 0$ far away. A thin shell of radius $R$ with the charge $Q$ has the field $kQ/r^2$ outside and no field inside (@der:gau-shell). Outside, the integral from far away is the one of a point charge, $V = kQ/r$. Inside, $\mathbf{E} = \mathbf{0}$, so $V$ does not change from its value at the surface:
+For a sphere we know the field from Chapter 3, so we integrate the field instead of the charge, with @eq:pot-difference and $V = 0$ far away. A [thin shell]{.idx key="electric potential!of a shell"} of radius $R$ with the charge $Q$ has the field $kQ/r^2$ outside and no field inside (@der:gau-shell). Outside, the integral from far away is the one of a point charge, $V = kQ/r$. Inside, $\mathbf{E} = \mathbf{0}$, so $V$ does not change from its value at the surface:
 $$ V = \frac{kQ}{R} \quad (r \le R) , \qquad V = \frac{kQ}{r} \quad (r \ge R) . $$ {#eq:pot-shell}
 Inside the shell the field is zero, but the potential is not. A charge inside feels no force, but it took work to bring it in. All of that work was done on the way to the surface.
 
-A ball of radius $R$ with the charge $Q$ spread evenly through its volume has the field $E = kQr/R^3$ inside, @eq:gau-ball-inside. Start at the surface, where $V = kQ/R$, and go in:
+A [ball]{.idx key="electric potential!of a charged ball"} of radius $R$ with the charge $Q$ spread evenly through its volume has the field $E = kQr/R^3$ inside, @eq:gau-ball-inside. Start at the surface, where $V = kQ/R$, and go in:
 $$ V(r) = \frac{kQ}{R} - \int_R^r \frac{kQr'}{R^3}\,\mathrm{d}r' = \frac{kQ}{R} + \frac{kQ(R^2 - r^2)}{2R^3} = \frac{kQ\,(3R^2 - r^2)}{2R^3} \quad (r \le R) . $$ {#eq:pot-ball}
 The potential is largest at the centre, $3kQ/(2R)$, one and a half times its value at the surface.
 
@@ -88,7 +88,7 @@ A shell (dashed) and a ball (solid) of radius $R = \qty{5.0}{cm}$, each with $\q
 
 ## A line and a rod
 
-A long straight line with the charge $\lambda$ per length has the field $E = 2k\lambda/r$, @eq:gau-line. Between the distances $a$ and $b$ from the line, @eq:pot-difference gives
+A [long straight line]{.idx key="electric potential!of a line charge"} with the charge $\lambda$ per length has the field $E = 2k\lambda/r$, @eq:gau-line. Between the distances $a$ and $b$ from the line, @eq:pot-difference gives
 $$ V_a - V_b = \int_a^b \frac{2k\lambda}{r}\,\mathrm{d}r = 2k\lambda\ln\frac{b}{a} = \frac{\lambda}{2\pi\varepsilon_0}\ln\frac{b}{a} . $$ {#eq:pot-line}
 Here we cannot put $V = 0$ far away. As $b$ grows, $\ln b$ grows without limit, because a line without end carries a charge without limit. So for a line we choose the zero at some distance, for example at the outer tube of a cable.
 
@@ -100,7 +100,7 @@ $$ V_a - V_b = 2 \times \qty{8.99e9}{N m^2/C^2} \times \qty{5.0e-9}{C/m} \times 
 The wire is $\qty{113}{V}$ above the tube. The charge per length grows in proportion to the voltage, a relation that Chapter 5 calls the capacitance of the cable.
 :::
 
-A rod of finite length $L$ with the charge $\lambda$ per length has a potential in closed form (@exr:pot-rod-ellipse). At a point at the distances $r_1$ and $r_2$ from the two ends,
+A [rod]{.idx key="electric potential!of a rod"} of finite length $L$ with the charge $\lambda$ per length has a potential in closed form (@exr:pot-rod-ellipse). At a point at the distances $r_1$ and $r_2$ from the two ends,
 $$ V = k\lambda\ln\frac{r_1 + r_2 + L}{r_1 + r_2 - L} . $$ {#eq:pot-rod}
 The potential depends only on the sum $r_1 + r_2$. The points with one value of $r_1 + r_2$ make an ellipse with its foci at the ends of the rod. So the equipotentials of a rod are ellipses in a plane through the rod, @fig:pot-rod-map, and the field lines are the hyperbolas with the same foci. Close to the rod the ellipses are long and thin, like the cylinders round a line. Far away they become circles, as round a point charge.
 

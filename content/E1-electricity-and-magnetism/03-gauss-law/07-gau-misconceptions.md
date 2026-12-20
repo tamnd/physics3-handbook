@@ -2,10 +2,10 @@
 title: Misconceptions
 ---
 
-Five wrong ideas about Gauss's law are common. Each one below comes with the evidence against it.
+Five [wrong ideas]{.idx key="misconceptions!about Gauss's law"} about Gauss's law are common. Each one below comes with the evidence against it.
 
 ::: misconception mis:gau-only-symmetric (Gauss's law holds only for symmetric charges)
-Gauss's law holds for every closed surface and every set of charges at rest (@sec:gau-law). The proof with the solid angle uses no symmetry. Symmetry is needed only for the step from the flux to the field. One number, the flux, gives the field only when the symmetry fixes its direction and the surfaces on which its size is constant (@sec:gau-symmetry). Without symmetry the law still gives the charge on a conductor, the charge on the wall of a hole, and the differential form @eq:gau-differential.
+Gauss's law holds for every closed surface and every set of charges at rest (@sec:gau-law). The proof with the solid angle uses no symmetry. Symmetry is needed only for the step from the flux to the field. One number, the flux, gives the field only when the symmetry fixes its direction and the surfaces on which its size is constant (@sec:gau-symmetry). Without symmetry the law still gives the charge on a conductor, the charge on the wall of a hole, and the [differential form]{.idx key="Gauss's law!differential form"} @eq:gau-differential.
 :::
 
 ::: misconception mis:gau-zero-flux (Zero flux through a surface means zero field on it)

@@ -9,7 +9,7 @@ A charged capacitor has $+Q$ on one plate and $-Q$ on the other, so its net char
 :::
 
 ::: misconception mis:cap-dielectric-conducts (The dielectric lets a little charge through)
-The charges of a dielectric stay in their molecules: they shift or turn, but no charge crosses from one face to the other (@sec:cap-dielectrics). The bound charge on the faces of a slab is the end of a chain of small dipoles, not charge that came from the plates. The current that a real capacitor leaks is a flaw of its insulator, and a good film lets a charged capacitor keep its charge for hours.
+The charges of a dielectric stay in their molecules: they shift or turn, but no charge crosses from one face to the other (@sec:cap-dielectrics). The bound charge on the faces of a slab is the end of a chain of small dipoles, not charge that came from the plates. The current that a real capacitor [leaks]{.idx key="capacitor!leakage of"} is a flaw of its insulator, and a good film lets a charged capacitor keep its charge for hours.
 :::
 
 ::: misconception mis:cap-no-charges-inside (The field in a metal is zero because no charges are there)

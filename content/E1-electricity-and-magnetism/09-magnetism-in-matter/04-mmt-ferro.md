@@ -20,7 +20,7 @@ Iron keeps its moments lined up up to $\qty{1043}{K}$. So the force that lines t
 The **Curie temperature** $T_\mathrm{C}$ of a ferromagnet is the temperature above which its moments no longer line up by themselves. Above $T_\mathrm{C}$ the material is paramagnetic.
 :::
 
-The table gives measured values [@kittel2005]. Gadolinium has its Curie temperature near room temperature: on a cold day it is a ferromagnet, and on a warm day it is not. Curie found that iron loses its strong magnetism above a definite temperature (@xp:mmt-curie); for iron it is 770 °C, where the metal glows. @fig:mmt-curie-temp shows how the magnetization at saturation falls to zero at $T_\mathrm{C}$.
+The table gives measured values [@kittel2005]. [Gadolinium]{.idx key="gadolinium"} has its Curie temperature near room temperature: on a cold day it is a ferromagnet, and on a warm day it is not. Curie found that iron loses its strong magnetism above a definite temperature (@xp:mmt-curie); for iron it is 770 °C, where the metal glows. @fig:mmt-curie-temp shows how the magnetization at saturation falls to zero at $T_\mathrm{C}$.
 
 | Material | $T_\mathrm{C}$ (K) |
 | --- | --- |
@@ -45,9 +45,9 @@ In a field, the domains along the field grow and the others shrink: their walls 
 
 ## Hysteresis
 
-A sample of iron in a coil, with $H$ set by the current (@ex:mmt-iron-rod), shows the results of the motion of the domain walls. @fig:mmt-hysteresis is the plot of $B$ in the iron against $H$.
+A sample of iron in a coil, with $H$ set by the current (@ex:mmt-iron-rod), shows the results of the motion of the [domain walls]{.idx key="domain wall"}. @fig:mmt-hysteresis is the plot of $B$ in the iron against $H$.
 
-Start with iron that is not magnetized, at the origin. As $H$ grows, $B$ grows, first slowly, then steeply, then slowly again as the iron saturates. This is the first magnetization curve. Now make $H$ smaller. $B$ does not go back along the same curve: at $H = 0$ the iron keeps the field $B_\mathrm{r}$. To make $B$ zero, $H$ must be reversed to $-H_\mathrm{c}$. Go on to the negative saturation and back, and $B$ goes round a closed loop. The state of the iron depends on what was done to it before, not only on the present $H$. This is **hysteresis**.
+Start with iron that is not magnetized, at the origin. As $H$ grows, $B$ grows, first slowly, then steeply, then slowly again as the iron saturates. This is the [first magnetization curve]{.idx}. Now make $H$ smaller. $B$ does not go back along the same curve: at $H = 0$ the iron keeps the field $B_\mathrm{r}$. To make $B$ zero, $H$ must be reversed to $-H_\mathrm{c}$. Go on to the negative saturation and back, and $B$ goes round a closed loop. The state of the iron depends on what was done to it before, not only on the present $H$. This is **hysteresis**.
 
 ::: definition def:mmt-remanence (Remanence and coercivity)
 On the loop of $B$ against $H$, the **remanence** $B_\mathrm{r}$ is the value of $B$ at $H = 0$ after saturation. The **coercivity** $H_\mathrm{c}$ is the size of the reverse $H$ that brings $B$ to zero.
@@ -68,10 +68,10 @@ So $\mu_r = B/(\mu_0 H)$ is not a constant for iron. Along the first curve it st
 
 Going round the loop costs energy. With the law of induction of Chapter 10, one finds that the coil does the work $H\,\mathrm{d}B$ on each unit of volume of the core when $B$ changes by $\mathrm{d}B$. Round a full loop the sum is
 $$ \frac{W}{V} = \oint H\,\mathrm{d}B , $$ {#eq:mmt-loop-loss}
-the area of the loop. This energy turns into heat in the core, once each cycle.
+the area of the loop. This energy turns into [heat]{.idx key="hysteresis!energy loss"} in the core, once each cycle.
 
 ::: estimate est:mmt-transformer-loss (The loss in the core of a transformer)
-A transformer core of electrical steel goes round its loop 50 times per second, to $B = \pm\qty{1.5}{T}$. Take a loop about as wide as $2H_\mathrm{c}$, with $H_\mathrm{c} = \qty{50}{A/m}$. Its area is about $2H_\mathrm{c} \times 2B = \qty{300}{J/m^3}$. At 50 cycles per second, a core of volume $\qty{1e-3}{m^3}$, about $\qty{8}{kg}$, then loses about
+A [transformer core]{.idx key="transformer!core"} of [electrical steel]{.idx} goes round its loop 50 times per second, to $B = \pm\qty{1.5}{T}$. Take a loop about as wide as $2H_\mathrm{c}$, with $H_\mathrm{c} = \qty{50}{A/m}$. Its area is about $2H_\mathrm{c} \times 2B = \qty{300}{J/m^3}$. At 50 cycles per second, a core of volume $\qty{1e-3}{m^3}$, about $\qty{8}{kg}$, then loses about
 $$ P = \qty{50}{Hz} \times \qty{300}{J/m^3} \times \qty{1e-3}{m^3} = \qty{15}{W} . $$
 :::
 
@@ -79,7 +79,7 @@ That is why the steel of transformer cores is made to have a narrow loop. The es
 
 ## Soft and hard magnetic materials
 
-The width of the loop sorts the ferromagnets into two kinds (@fig:mmt-soft-hard). A soft material has a narrow loop, with a coercivity below about $\qty{100}{A/m}$: a small current turns its magnetization round, and it loses little energy per cycle. Soft iron and electrical steel are used for the cores of transformers, motors and electromagnets. A hard material has a wide loop, with a coercivity of $\qty{1e5}{A/m}$ or more: it keeps its magnetization against a large reverse field. Hard materials make permanent magnets. In the best of them, NdFeB, the coercivity is about $\qty{1e6}{A/m}$ [@coey2010].
+The width of the loop sorts the ferromagnets into two kinds (@fig:mmt-soft-hard). A soft material has a narrow loop, with a coercivity below about $\qty{100}{A/m}$: a small current turns its magnetization round, and it loses little energy per cycle. Soft iron and electrical steel are used for the cores of transformers, motors and electromagnets. A hard material has a wide loop, with a coercivity of $\qty{1e5}{A/m}$ or more: it keeps its magnetization against a large reverse field. [Hard materials]{.idx key="magnetic material!hard"} make [permanent magnets]{.idx key="permanent magnet"}. In the best of them, NdFeB, the coercivity is about $\qty{1e6}{A/m}$ [@coey2010].
 
 ::: figure fig:mmt-soft-hard {fig=e1-09-soft-hard width=1}
 Model loops of a soft and a hard material, drawn with $\mu_0 M$ against $H$ on the same axes. (a) The soft loop is so narrow that it looks like one curve at this scale; its coercivity is ten thousand times smaller than that of the hard loop. (b) The same soft loop, with the $H$ axis stretched a thousand times. The loops are models, not measurements.
@@ -87,7 +87,7 @@ Model loops of a soft and a hard material, drawn with $\mu_0 M$ against $H$ on t
 
 ## Permanent magnets
 
-A permanent magnet works on the part of its loop between $H = 0$ and $H = -H_\mathrm{c}$. @fig:mmt-bhm shows why: inside a magnet with no free current, $\mathbf{H}$ points against $\mathbf{M}$. The shorter the magnet along its magnetization, the larger this reverse $H$. A short disc of a soft material would lose its magnetization to its own reverse field at once. A hard material keeps it.
+A permanent magnet works on the part of its loop between $H = 0$ and $H = -H_\mathrm{c}$. @fig:mmt-bhm shows why: inside a magnet with no free current, $\mathbf{H}$ points against $\mathbf{M}$. The shorter the magnet along its magnetization, the larger this reverse $H$. A short disc of a [soft material]{.idx key="magnetic material!soft"} would lose its magnetization to its own reverse field at once. A hard material keeps it.
 
 ::: example ex:mmt-reverse-field (The reverse field in a disc magnet)
 The NdFeB disc of @ex:mmt-ndfeb has $M = \qty{1.02e6}{A/m}$. Its thickness $h$ is half its diameter, so its reverse field is larger than in the magnet of @fig:mmt-bhm. Find $H$ at its centre, and compare it with the coercivity.
@@ -97,11 +97,11 @@ $$ H = \frac{B}{\mu_0} - M = -0.553\,M = \qty{-5.6e5}{A/m} . $$
 The coercivity of NdFeB is about $\qty{1e6}{A/m}$, about twice as large, so the magnet keeps its magnetization. A disc of soft iron, with $H_\mathrm{c}$ near $\qty{100}{A/m}$, could not.
 :::
 
-The useful field that a magnet gives outside it, for its volume, is largest at one point of this part of the loop, where the product $BH$ is largest. This maximum $(BH)_\mathrm{max}$ is the figure of merit of a magnet material. For NdFeB it is up to about $\qty{4e5}{J/m^3}$, hundreds of times that of the steel magnets of 1900 [@coey2010].
+The useful field that a magnet gives outside it, for its volume, is largest at one point of this part of the loop, where the product $BH$ is largest. This maximum $(BH)_\mathrm{max}$ is the [figure of merit]{.idx sub="of a magnet material"} of a magnet material. For NdFeB it is up to about $\qty{4e5}{J/m^3}$, hundreds of times that of the steel magnets of 1900 [@coey2010].
 
 ## The magnetic circuit
 
-An electromagnet, a transformer and the head of a tape recorder all guide the field round a closed path of iron, often with a short gap of air. This is a magnetic circuit.
+An electromagnet, a transformer and the head of a tape recorder all guide the field round a closed path of iron, often with a short gap of air. This is a [magnetic circuit]{.idx}.
 
 ::: derivation der:mmt-circuit (The field in a ring with a gap)
 An iron ring of mean length $\ell$ and relative permeability $\mu_r$ has a thin gap of width $g$ and a coil of $N$ turns with the current $I$ (@fig:mmt-circuit). The lines of $\mathbf{B}$ have no ends (@eq:bsv-gauss-b), and the iron guides them round the ring, so the same $B$ crosses each cross-section of the ring and the gap, as long as the gap is thin compared with the width of the ring. In the iron $H_\mathrm{iron} = B/(\mu_0\mu_r)$; in the gap $H_\mathrm{gap} = B/\mu_0$. Ampère's law for $\mathbf{H}$, @eq:mmt-ampere-h, round the ring gives

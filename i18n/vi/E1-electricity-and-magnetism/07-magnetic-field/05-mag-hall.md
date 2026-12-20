@@ -1,12 +1,12 @@
 ---
 title: Hiệu ứng Hall
 source: content/E1-electricity-and-magnetism/07-magnetic-field/05-mag-hall.md
-source_hash: "e5aeadb4"
+source_hash: "7c45ef62"
 translator: agent
 reviewed_by: ""
 ---
 
-Lực mà từ trường tác dụng lên một dây dẫn tác dụng lên các điện tích chuyển động bên trong nó (@sec:mag-force-on-wire). Chúng không thể rời khỏi dây, nhưng chúng có thể dịch đi một chút về một phía của dây. Sự dịch chuyển nhỏ này tạo ra một điện áp giữa hai bên của dây, gọi là điện áp Hall. Điện áp này cho biết dấu của các điện tích mang dòng điện và số điện tích đó trong mỗi mét khối, và đó là cách mà phần lớn các cảm biến đo từ trường, kể cả cảm biến trong nhiều chiếc điện thoại.
+Lực mà từ trường tác dụng lên một dây dẫn tác dụng lên các điện tích chuyển động bên trong nó (@sec:mag-force-on-wire). Chúng không thể rời khỏi dây, nhưng chúng có thể dịch đi một chút về một phía của dây. Sự dịch chuyển nhỏ này tạo ra một điện áp giữa hai bên của dây, gọi là [điện áp Hall]{.idx}. Điện áp này cho biết dấu của các điện tích mang dòng điện và số điện tích đó trong mỗi mét khối, và đó là cách mà phần lớn các cảm biến đo từ trường, kể cả cảm biến trong nhiều chiếc điện thoại.
 
 ## Điện áp Hall
 
@@ -25,10 +25,10 @@ Từ @eq:mag-hall-voltage suy ra ba điều.
 
 - *Dấu của các hạt tải điện.* Với cùng một dòng điện, các hạt tải điện dương trôi cùng chiều dòng điện và các hạt tải điện âm trôi ngược chiều, nhưng lực từ đẩy cả hai loại về phía cùng một mép (@fig:mag-hall). Vậy dấu của điện áp Hall là dấu của $q$. Một vôn kế mắc giữa hai mép của dải cho biết các điện tích mang dòng điện có dấu nào, điều mà không phép đo nào của chính dòng điện cho biết được.
 - *Số hạt tải điện.* Khi đã biết $I$, $B$ và $t$, giá trị đo được của $V_\mathrm{H}$ cho $nq$, và với $q = \pm e$ nó cho $n$.
-- *Một dải mỏng có ít hạt tải điện cho một điện áp lớn.* $V_\mathrm{H}$ tăng theo $1/(nt)$. Một kim loại có khoảng một electron tự do cho mỗi nguyên tử, nên điện áp Hall của nó nhỏ. Một chất bán dẫn có số hạt tải điện ít hơn hàng triệu lần, nên điện áp Hall của nó lớn.
+- *Một dải mỏng có ít hạt tải điện cho một điện áp lớn.* $V_\mathrm{H}$ tăng theo $1/(nt)$. Một kim loại có khoảng một electron tự do cho mỗi nguyên tử, nên điện áp Hall của nó nhỏ. Một [chất bán dẫn]{.idx sub="điện áp Hall trong"} có số hạt tải điện ít hơn hàng triệu lần, nên điện áp Hall của nó lớn.
 
 ::: example ex:mag-hall-copper (Điện áp Hall của một dải đồng)
-Một dải đồng rộng $\qty{1.0}{cm}$, dày $\qty{0.10}{mm}$, mang dòng điện $\qty{10}{A}$ trong một từ trường $\qty{1.0}{T}$ vuông góc với nó. Đồng có $n = \qty{8.5e28}{m^-3}$ electron tự do trong mỗi mét khối, một electron cho mỗi nguyên tử. Tìm tốc độ trôi và điện áp Hall.
+Một dải [đồng]{.idx sub="điện áp Hall trong"} rộng $\qty{1.0}{cm}$, dày $\qty{0.10}{mm}$, mang dòng điện $\qty{10}{A}$ trong một từ trường $\qty{1.0}{T}$ vuông góc với nó. Đồng có $n = \qty{8.5e28}{m^-3}$ electron tự do trong mỗi mét khối, một electron cho mỗi nguyên tử. Tìm tốc độ trôi và điện áp Hall.
 
 Tốc độ trôi là
 $$ v_\mathrm{d} = \frac{I}{newt} = \frac{\qty{10}{A}}{\qty{8.5e28}{m^-3} \times \const[4]{e} \times \qty{1.0e-2}{m} \times \qty{1.0e-4}{m}} = \qty{7.3e-4}{m/s} , $$
@@ -39,7 +39,7 @@ khoảng $\qty{7}{\mu V}$. Điện áp này nhỏ nhưng dễ đo bằng một v
 
 ## Các phép đo cho thấy điều gì
 
-Edwin Hall tìm ra hiệu ứng này năm 1879, trong một lá vàng mỏng đặt trên một tấm thuỷ tinh [@hall1879]. Đó là 18 năm trước khi Thomson tìm ra electron, và dấu của các hạt tải điện trong kim loại khi ấy chưa được biết. Với đồng, bạc, vàng và các kim loại kiềm, điện áp Hall đo được có dấu của các hạt tải điện âm, và @eq:mag-hall-voltage với $q = -e$ cho một số $n$ cỡ một electron cho mỗi nguyên tử. Với một số kim loại, như nhôm và berili, điện áp Hall có dấu của các hạt tải điện dương [@ashcroft1976]. Mô hình đơn giản về các điện tích tự do không giải thích được điều này. Lí thuyết về electron trong tinh thể (Tập C1) giải thích được nó: trong một số kim loại, dòng điện xử sự như thể nó được mang bởi các "lỗ trống" dương, tức là những chỗ thiếu một electron.
+[Edwin Hall]{.idx key="Hall, Edwin H."} tìm ra hiệu ứng này năm 1879, trong một lá vàng mỏng đặt trên một tấm thuỷ tinh [@hall1879]. Đó là 18 năm trước khi Thomson tìm ra electron, và dấu của các hạt tải điện trong kim loại khi ấy chưa được biết. Với đồng, bạc, vàng và các kim loại kiềm, điện áp Hall đo được có dấu của các hạt tải điện âm, và @eq:mag-hall-voltage với $q = -e$ cho một số $n$ cỡ một electron cho mỗi nguyên tử. Với một số kim loại, như nhôm và berili, điện áp Hall có dấu của các hạt tải điện dương [@ashcroft1976]. Mô hình đơn giản về các điện tích tự do không giải thích được điều này. Lí thuyết về electron trong tinh thể (Tập C1) giải thích được nó: trong một số kim loại, dòng điện xử sự như thể nó được mang bởi các "lỗ trống" dương, tức là những chỗ thiếu một electron.
 
 Trong chất bán dẫn, hiệu ứng Hall là cách tiêu chuẩn để đo các hạt tải điện. Silic có pha một lượng nhỏ phốtpho có các hạt tải điện âm (loại n), và silic có pha một lượng nhỏ bo có các hạt tải điện dương (loại p). Điện áp Hall cho biết là loại nào, và có bao nhiêu hạt tải điện.
 

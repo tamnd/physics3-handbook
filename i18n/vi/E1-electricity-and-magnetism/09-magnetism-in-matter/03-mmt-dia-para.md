@@ -1,18 +1,18 @@
 ---
 title: Nghịch từ và thuận từ
 source: content/E1-electricity-and-magnetism/09-magnetism-in-matter/03-mmt-dia-para.md
-source_hash: "88c66418"
+source_hash: "9e07556a"
 translator: agent:e1ch03
 reviewed_by: ""
 ---
 
-Với hầu hết vật liệu, độ cảm từ rất nhỏ, và nó có thể mang dấu bất kì. @fig:mmt-chi-scale cho thấy các giá trị đo được. Bismut, đồng, nước và hầu hết các chất khác có $\chi_m < 0$: độ từ hoá của chúng ngược hướng với từ trường. Nhôm, platin và ôxi có $\chi_m > 0$: độ từ hoá của chúng cùng hướng với từ trường. Sắt thuộc một loại khác, nằm rất xa ngoài thang đo.
+Với hầu hết vật liệu, độ cảm từ rất nhỏ, và nó có thể mang dấu bất kì. @fig:mmt-chi-scale cho thấy các giá trị đo được. [Bismut]{.idx key="bismut"}, đồng, nước và hầu hết các chất khác có $\chi_m < 0$: độ từ hoá của chúng ngược hướng với từ trường. Nhôm, platin và ôxi có $\chi_m > 0$: độ từ hoá của chúng cùng hướng với từ trường. Sắt thuộc một loại khác, nằm rất xa ngoài thang đo.
 
 ::: figure fig:mmt-chi-scale {fig=e1-09-chi-scale width=1}
 Độ lớn của độ cảm từ của một số vật liệu ở nhiệt độ phòng, trên thang log. Phía trên đường thẳng là các vật liệu thuận từ ($\chi_m > 0$); phía dưới là các vật liệu nghịch từ ($\chi_m < 0$). Ôxi lỏng ở $-200$ °C. Các giá trị lấy từ [@griffiths2017], Bảng 6.1. Độ cảm từ của sắt cỡ $10^3$ hoặc hơn và phụ thuộc vào từ trường.
 :::
 
-Dấu quyết định lực. Một vật liệu có $\chi_m > 0$ bị kéo về phía từ trường mạnh, và một vật liệu có $\chi_m < 0$ bị đẩy ra xa nó. Vì vậy quả nho của @fig:mmt-opening, phần lớn là nước, di chuyển ra xa nam châm. Trong các vật của @fig:mmt-predict, đồng xu bằng đồng, quả nho và chiếc nhẫn vàng bị đẩy ra và miếng nhôm bị kéo, tất cả đều yếu đến mức sợi chỉ che mất hiệu ứng; chỉ có chiếc kẹp sắt nhảy tới nam châm. Mục này giải thích hai dấu bằng các nguyên tử của @sec:mmt-atoms, rồi tính lực.
+Dấu quyết định lực. Một vật liệu có $\chi_m > 0$ bị kéo về phía từ trường mạnh, và một vật liệu có $\chi_m < 0$ bị đẩy ra xa nó. Vì vậy [quả nho]{.idx sub="bị nam châm đẩy"} của @fig:mmt-opening, phần lớn là nước, di chuyển ra xa nam châm. Trong các vật của @fig:mmt-predict, đồng xu bằng đồng, quả nho và chiếc nhẫn vàng bị đẩy ra và miếng nhôm bị kéo, tất cả đều yếu đến mức sợi chỉ che mất hiệu ứng; chỉ có chiếc kẹp sắt nhảy tới nam châm. Mục này giải thích hai dấu bằng các nguyên tử của @sec:mmt-atoms, rồi tính lực.
 
 ## Nghịch từ
 
@@ -51,11 +51,11 @@ Một nguyên tử có các electron không ghép cặp có mômen riêng, kho�
 Mômen tổng lớn đến đâu? Ở $\qty{1}{T}$, năng lượng $\mu_\mathrm{B} B$ của một mômen bằng một magneton Bohr là $\qty{9.27e-24}{J}$, và ở nhiệt độ phòng năng lượng nhiệt $k_\mathrm{B}T$ là $\qty{4.05e-21}{J}$, lớn hơn 440 lần. Vậy từ trường chỉ thắng một chút.
 
 ::: derivation der:mmt-curie (Định luật Curie)
-Vật lí nhiệt cho xác suất để một hệ ở nhiệt độ $T$ ở một trạng thái có năng lượng $U$: nó tỉ lệ với thừa số Boltzmann $\mathrm{e}^{-U/(k_\mathrm{B}T)}$. Lấy một mô hình đơn giản trong đó mỗi mômen hoặc cùng hướng với $\mathbf{B}$, với $U = -mB$, hoặc ngược hướng, với $U = +mB$. Xác suất của hai trạng thái theo tỉ lệ $\mathrm{e}^{x} : \mathrm{e}^{-x}$, với $x = mB/(k_\mathrm{B}T)$. Mômen trung bình dọc theo $\mathbf{B}$ là
+Vật lí nhiệt cho xác suất để một hệ ở nhiệt độ $T$ ở một trạng thái có năng lượng $U$: nó tỉ lệ với [thừa số Boltzmann]{.idx} $\mathrm{e}^{-U/(k_\mathrm{B}T)}$. Lấy một mô hình đơn giản trong đó mỗi mômen hoặc cùng hướng với $\mathbf{B}$, với $U = -mB$, hoặc ngược hướng, với $U = +mB$. Xác suất của hai trạng thái theo tỉ lệ $\mathrm{e}^{x} : \mathrm{e}^{-x}$, với $x = mB/(k_\mathrm{B}T)$. Mômen trung bình dọc theo $\mathbf{B}$ là
 $$ \langle m_z\rangle = m\,\frac{\mathrm{e}^{x} - \mathrm{e}^{-x}}{\mathrm{e}^{x} + \mathrm{e}^{-x}} = m\tanh x . $$
 Với $x \ll 1$, như ở nhiệt độ phòng, $\tanh x$ gần bằng $x$, và $\langle m_z\rangle = m^2 B/(k_\mathrm{B}T)$. Các mômen có thể hướng theo mọi phương cho một phần ba giá trị này, vì chỉ một trong ba phương của không gian là dọc theo từ trường (một bài tập của chương này tính giá trị trung bình). Với $n$ mômen trên một đơn vị thể tích, $M = n\langle m_z\rangle$, và với $B \approx \mu_0 H$,
 $$ \chi_m = \frac{\mu_0 n m^2}{3k_\mathrm{B}T} = \frac{C}{T} . $$ {#eq:mmt-curie}
-Hằng số Curie $C = \mu_0 n m^2/(3k_\mathrm{B})$ phụ thuộc vào vật liệu.
+[Hằng số Curie]{.idx key="hằng số Curie"} $C = \mu_0 n m^2/(3k_\mathrm{B})$ phụ thuộc vào vật liệu.
 :::
 
 ::: law law:mmt-curie (Định luật Curie) {evidence=xp:mmt-curie lean="none: một định luật thực nghiệm; bằng chứng là các phép đo của Curie và các phép đo sau này trên các chất khí và muối thuận từ"}
@@ -80,7 +80,7 @@ $$ \chi_m = \frac{\mu_0 n m^2}{3k_\mathrm{B}T} = 1.78 \times 10^{-6} . $$
 *Kiểm tra.* Giá trị đo được là $1{,}9 \times 10^{-6}$ (@fig:mmt-chi-scale), lớn hơn 6 %. Dấu và cỡ độ lớn đều đúng.
 :::
 
-@fig:mmt-curie cho thấy định luật với ôxi trong một bình kín, nơi $n$ giữ nguyên khi nhiệt độ thay đổi. Giảm nhiệt độ tuyệt đối đi một nửa thì $\chi_m$ tăng gấp đôi. Đồ thị của $1/\chi_m$ theo $T$ là một đường thẳng đi qua gốc toạ độ, dạng mà người ta dùng để kiểm tra các số liệu như thế. Ôxi lỏng có $\chi_m = 3{,}9 \times 10^{-3}$: nó lạnh hơn nhiều, và nó có số phân tử trên một đơn vị thể tích nhiều hơn khoảng 850 lần. Một nam châm mạnh có thể giữ một dòng ôxi lỏng giữa hai cực của nó.
+@fig:mmt-curie cho thấy định luật với ôxi trong một bình kín, nơi $n$ giữ nguyên khi nhiệt độ thay đổi. Giảm nhiệt độ tuyệt đối đi một nửa thì $\chi_m$ tăng gấp đôi. Đồ thị của $1/\chi_m$ theo $T$ là một đường thẳng đi qua gốc toạ độ, dạng mà người ta dùng để kiểm tra các số liệu như thế. Ôxi lỏng có $\chi_m = 3{,}9 \times 10^{-3}$: nó lạnh hơn nhiều, và nó có số phân tử trên một đơn vị thể tích nhiều hơn khoảng 850 lần. Một nam châm mạnh có thể giữ một dòng [ôxi lỏng]{.idx} giữa hai cực của nó.
 
 ::: figure fig:mmt-curie {fig=e1-09-curie width=1}
 Định luật Curie cho khí ôxi trong một bình kín, với $n = \qty{2.50e25}{m^{-3}}$ và $m = 2{,}83\,\mu_\mathrm{B}$. (a) $\chi_m$ theo $T$. (b) $1/\chi_m$ theo $T$: một đường thẳng, kéo dài thì đi qua gốc toạ độ. Đường cong và đường thẳng là định luật; dấu chấm là giá trị đo được duy nhất ở $\qty{293}{K}$ lấy từ [@griffiths2017].
@@ -110,7 +110,7 @@ $$ F = \frac{|\chi_m| A B_\mathrm{s}^2}{2\mu_0} = \qty{3.2e-5}{N} . $$
 Trọng lượng của một quả nho $\qty{5}{g}$ là $\qty{0.049}{N}$, lớn hơn 1500 lần. Một quả nho trên mặt bàn không di chuyển. Nhưng một quả nho trên một cái cân bằng ống hút đặt trên một đầu ghim, như trên @fig:mmt-opening, quay gần như không có ma sát, và lực đẩy của nam châm làm nó quay chậm ra xa. Bài thực hành của chương này làm thí nghiệm đó.
 
 ::: example ex:mmt-frog (Từ trường làm một con ếch lơ lửng)
-Năm 1997, Berry và Geim làm một con ếch sống lơ lửng trong lòng một nam châm có từ trường khoảng $\qty{16}{T}$ ở tâm [@berry1997]. Một con ếch phần lớn là nước. Tìm giá trị của $B\,\mathrm{d}B/\mathrm{d}z$ mà tại đó nước lơ lửng.
+Năm 1997, [Berry]{.idx key="Berry, Michael"} và [Geim]{.idx key="Geim, Andre"} làm một con ếch sống lơ lửng trong lòng một nam châm có từ trường khoảng $\qty{16}{T}$ ở tâm [@berry1997]. Một con [ếch]{.idx sub="lơ lửng trong nam châm"} phần lớn là nước. Tìm giá trị của $B\,\mathrm{d}B/\mathrm{d}z$ mà tại đó nước lơ lửng.
 
 *Ước lượng.* Với $B$ khoảng $\qty{10}{T}$ và giảm về không trên khoảng $\qty{0.1}{m}$, $B\,\mathrm{d}B/\mathrm{d}z$ khoảng $10 \times 10/0{,}1 = 10^3$ tính bằng $\mathrm{T^2/m}$.
 

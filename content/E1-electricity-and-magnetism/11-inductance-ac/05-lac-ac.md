@@ -2,9 +2,9 @@
 title: AC circuits and impedance
 ---
 
-The socket in the wall gives a voltage that swings to and fro fifty times a second, and a radio station sends a voltage that swings a million times a second. A voltage of the form $V(t) = V_0\cos(\omega t)$ is an alternating voltage, and a circuit driven by it is an AC circuit. $V_0$ is the amplitude, the largest value of the voltage. In this section we find the current that such a voltage drives through a resistor, a coil and a capacitor, one at a time and in series. Then we find the resonance of the series RLC circuit, which tunes the radio.
+The socket in the wall gives a voltage that swings to and fro fifty times a second, and a radio station sends a voltage that swings a million times a second. A voltage of the form $V(t) = V_0\cos(\omega t)$ is an [alternating voltage]{.idx}, and a circuit driven by it is an AC circuit. $V_0$ is the amplitude, the largest value of the voltage. In this section we find the current that such a voltage drives through a resistor, a coil and a capacitor, one at a time and in series. Then we find the resonance of the series RLC circuit, which tunes the radio.
 
-A circuit with a coil or a capacitor does not follow the source at once. When the source is switched on, the current has a part that oscillates at the frequency of the source, and the free swing of @sec:lac-lc, which dies away as $e^{-\gamma t}$. After a few times $1/\gamma$ only the first part is left. This is the steady state, and in this section every current is the steady current.
+A circuit with a coil or a capacitor does not follow the source at once. When the source is switched on, the current has a part that oscillates at the frequency of the source, and the free swing of @sec:lac-lc, which dies away as $e^{-\gamma t}$. After a few times $1/\gamma$ only the first part is left. This is the [steady state]{.idx sub="of an AC circuit"}, and in this section every current is the steady current.
 
 ## One part at a time
 
@@ -49,7 +49,7 @@ Apply the second rule to the three parts. For a resistor $\hat{V} = R\hat{I}$. F
 $$ Z_R = R , \qquad Z_L = i\omega L , \qquad Z_C = \frac{1}{i\omega C} = -\frac{i}{\omega C} . $$ {#eq:lac-impedances}
 The size of $Z$ is the ratio of the amplitudes, $V_0/I_0$, and its angle is the angle by which the voltage is ahead of the current. The factor $i$ of the coil says that its voltage is a quarter period ahead. The factor $-i$ of the capacitor says that its voltage is a quarter period behind.
 
-Kirchhoff's rules hold for the phasors, because they hold at each moment and the phasors add as the signals do. So the rules of Chapter 6 for resistors hold for impedances. Impedances in series add. For impedances in parallel, the reciprocals add.
+[Kirchhoff's rules]{.idx sub="for phasors"} hold for the phasors, because they hold at each moment and the phasors add as the signals do. So the rules of Chapter 6 for resistors hold for impedances. Impedances in series add. For impedances in parallel, the reciprocals add.
 
 ## The driven series RLC circuit
 
@@ -90,12 +90,12 @@ Write $x = \omega/\omega_0$. With $L = 1/(\omega_0^2C)$, $\omega L - 1/(\omega C
 $$ \frac{I_0}{V_0/R} = \frac{1}{\sqrt{1 + Q^2\left(x - 1/x\right)^2}} . $$ {#eq:lac-resonance}
 The power that the resistor takes is proportional to $I_0^2$ (@sec:lac-power). It falls to half of its peak where $Q(x - 1/x) = \pm1$, that is where $X = \pm R$. Then $\omega^2 \mp (R/L)\omega - \omega_0^2 = 0$, and with $\gamma = R/(2L)$ the two positive roots are
 $$ \omega_\pm = \sqrt{\omega_0^2 + \gamma^2} \pm \gamma . $$ {#eq:lac-half-power}
-These are the half-power points. The distance between them is the bandwidth,
+These are the [half-power points]{.idx key="half-power point"}. The distance between them is the [bandwidth]{.idx},
 $$ \Delta\omega = \omega_+ - \omega_- = \frac{R}{L} = \frac{\omega_0}{Q} . $$ {#eq:lac-bandwidth}
 At each half-power point $X = \pm R$, so $\tan\varphi = \pm1$ and the current is $45^\circ$ off the source.
 :::
 
-@fig:lac-resonance shows the resonance curve and the phase for three values of $Q$. A large $Q$ gives a narrow, tall peak, and a phase that jumps from $-90^\circ$ to $+90^\circ$ over a small range of frequency. A small $Q$ gives a broad hump. The quality factor of @sec:lac-lc has two faces: the number of free swings before the ringing dies away, and the sharpness of the driven peak.
+@fig:lac-resonance shows the [resonance curve]{.idx} and the phase for three values of $Q$. A large $Q$ gives a narrow, tall peak, and a phase that jumps from $-90^\circ$ to $+90^\circ$ over a small range of frequency. A small $Q$ gives a broad hump. The quality factor of @sec:lac-lc has two faces: the number of free swings before the ringing dies away, and the sharpness of the driven peak.
 
 ::: figure fig:lac-resonance {fig=e1-11-resonance width=1 interactive=resonance}
 A series RLC circuit with $L = \qty{10}{mH}$ and $C = \qty{1.0}{\mu F}$, driven at $\omega$, for $R = \qty{50}{\Omega}$ ($Q = 2$, dashed), $\qty{10}{\Omega}$ ($Q = 10$, colour) and $\qty{2.0}{\Omega}$ ($Q = 50$, solid), on a log scale of $\omega/\omega_0$. (a) The amplitude of the current over its peak value $V_0/R$, @eq:lac-resonance. The bar marks the bandwidth $R/L$ of the circuit with $Q = 10$, where the curve crosses $1/\sqrt{2}$. (b) The lag $\varphi$ of the current. The dots come from @sim:lac-rlc, which solves @eq:lac-driven-ode from rest and reads the current after the swing has settled.
@@ -123,7 +123,7 @@ $$ I_0 = \frac{V_0}{|Z|} = \frac{\qty{1.0}{V}}{\qty{47.2}{\Omega}} = \qty{21.2}{
 The amplitudes of the voltages are $V_R = I_0R = \qty{0.212}{V}$, $V_L = I_0X_L = \qty{2.66}{V}$ and $V_C = I_0X_C = \qty{1.69}{V}$. They add to $\qty{4.56}{V}$, much more than the $\qty{1.0}{V}$ of the source. The voltages are not in step, and only their phasors add, @fig:lac-phasors (b): $\sqrt{0.212^2 + (2.66 - 1.69)^2} = 0.99$, which is $\qty{1.0}{V}$ to the precision of the data. A step of $\qty{0.41}{kHz}$ above $f_0$ has cut the current to a fifth.
 :::
 
-A radio uses the same curve. The tuned circuit of @fig:lac-opening (b) has $Q = 100$ at $\qty{999}{kHz}$, so its bandwidth is $\Delta f = f_0/Q = \qty{9.99}{kHz}$. By @eq:lac-resonance the stations $\qty{9}{kHz}$ away, at $\qty{990}{kHz}$ and $\qty{1008}{kHz}$, get 0.484 and 0.487 of the current of the station it is tuned to. A larger $Q$ would cut them further, but it would also cut the edges of the band that carries the sound of the wanted station.
+A radio uses the same curve. The [tuned circuit]{.idx} of @fig:lac-opening (b) has $Q = 100$ at $\qty{999}{kHz}$, so its bandwidth is $\Delta f = f_0/Q = \qty{9.99}{kHz}$. By @eq:lac-resonance the stations $\qty{9}{kHz}$ away, at $\qty{990}{kHz}$ and $\qty{1008}{kHz}$, get 0.484 and 0.487 of the current of the station it is tuned to. A larger $Q$ would cut them further, but it would also cut the edges of the band that carries the sound of the wanted station.
 
 ::: simulation sim:lac-rlc (The driven RLC circuit, step by step) {sim=rlc}
 The program `sims/E1/rlc` solves @eq:lac-driven-ode by the fourth-order Runge-Kutta method, with at least 200 steps in each period. For each frequency the circuit starts at rest and runs for 25 decay times $2L/R$, so the transient falls by a factor $e^{25}$. Then the program reads the amplitude and the lag of the current over two more periods. These give the dots of @fig:lac-resonance, which agree with $V_0/|Z|$ to $3\times10^{-7}$ and with the formula for the lag to $8\times10^{-7}$ rad. The program finds the half-power points of the circuit of @ex:lac-driven by bisection, at $\qty{9512.49}{rad/s}$ and $\qty{10512.49}{rad/s}$. They are $\qty{1000.00}{rad/s}$ apart, which is $R/L$. With $R = 0$ the circuit should keep its energy, and in 1000 periods the steps lose $2.7\times10^{-6}$ of it. Change $R$, $L$ and $C$ with the flags `-r`, `-l` and `-c`, and the steps in each period with `-steps`.

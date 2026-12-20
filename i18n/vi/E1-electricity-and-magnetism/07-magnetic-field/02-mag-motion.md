@@ -1,7 +1,7 @@
 ---
 title: Điện tích trong từ trường
 source: content/E1-electricity-and-magnetism/07-magnetic-field/02-mag-motion.md
-source_hash: "bcaf9657"
+source_hash: "643eaf84"
 translator: agent
 reviewed_by: ""
 ---
@@ -85,9 +85,9 @@ Electron quay trên một đường tròn có đường kính vài mét, và nó
 
 ## Chai từ và cực quang
 
-Từ trường của Trái Đất không đều: các đường sức của nó chụm lại gần hai cực, nơi từ trường mạnh hơn. Một điện tích chuyển động xoắn ốc đi vào một vùng mà các đường sức chụm lại sẽ gặp một từ trường hơi nghiêng về phía trục của đường xoắn ốc của nó. Khi đó lực $q\mathbf{v}\times\mathbf{B}$ có một phần nhỏ hướng ngược lại, về phía từ trường yếu hơn. Phần này làm chậm chuyển động dọc theo đường sức. Nếu từ trường tăng đủ mạnh, điện tích ngừng chuyển động dọc theo đường sức và quay trở lại, như một quả bóng lăn lên dốc. Nơi từ trường mạnh đóng vai trò một tấm gương. Giữa hai tấm gương như vậy, một điện tích nảy qua nảy lại, và nó bị bắt giữ trong một chai từ.
+Từ trường của Trái Đất không đều: các đường sức của nó chụm lại gần hai cực, nơi từ trường mạnh hơn. Một điện tích chuyển động xoắn ốc đi vào một vùng mà các đường sức chụm lại sẽ gặp một từ trường hơi nghiêng về phía trục của đường xoắn ốc của nó. Khi đó lực $q\mathbf{v}\times\mathbf{B}$ có một phần nhỏ hướng ngược lại, về phía từ trường yếu hơn. Phần này làm chậm chuyển động dọc theo đường sức. Nếu từ trường tăng đủ mạnh, điện tích ngừng chuyển động dọc theo đường sức và quay trở lại, như một quả bóng lăn lên dốc. Nơi từ trường mạnh đóng vai trò một tấm gương. Giữa hai tấm gương như vậy, một điện tích nảy qua nảy lại, và nó bị bắt giữ trong một [chai từ]{.idx}.
 
-Từ trường của Trái Đất là một cái chai loại này, với một tấm gương gần mỗi cực. Các hạt mang điện từ Mặt Trời và từ các tia vũ trụ bị bắt giữ trong đó, chúng chuyển động xoắn ốc dọc theo các đường sức từ và nảy qua lại giữa hai bán cầu trong một khoảng thời gian cỡ một giây (@fig:mag-dipole-trap). Vệ tinh đầu tiên của Mỹ, Explorer 1, đã tìm thấy những hạt bị bắt giữ này năm 1958, và hai vùng nơi chúng dày đặc là các vành đai Van Allen. Những hạt có điểm gương đủ thấp, khoảng $\qty{100}{km}$ trên mặt đất, va vào các nguyên tử của không khí và mất năng lượng. Khi đó oxy và nitơ của không khí phát ra ánh sáng: màu lục và màu đỏ từ oxy, màu lam và màu tím từ nitơ. Đó là cực quang. Người ta thấy nó trong một vành quanh mỗi cực từ, nơi các đường sức từ đi xuống không khí. Tập E8 tính lực gương và chuyển động nảy một cách chi tiết.
+Từ trường của Trái Đất là một cái chai loại này, với một tấm gương gần mỗi cực. Các hạt mang điện từ Mặt Trời và từ các tia vũ trụ bị bắt giữ trong đó, chúng chuyển động xoắn ốc dọc theo các đường sức từ và nảy qua lại giữa hai bán cầu trong một khoảng thời gian cỡ một giây (@fig:mag-dipole-trap). Vệ tinh đầu tiên của Mỹ, Explorer 1, đã tìm thấy những hạt bị bắt giữ này năm 1958, và hai vùng nơi chúng dày đặc là các vành đai Van Allen. Những hạt có điểm gương đủ thấp, khoảng $\qty{100}{km}$ trên mặt đất, va vào các nguyên tử của không khí và mất năng lượng. Khi đó oxy và nitơ của không khí phát ra ánh sáng: màu lục và màu đỏ từ oxy, màu lam và màu tím từ nitơ. Đó là [cực quang]{.idx}. Người ta thấy nó trong một vành quanh mỗi cực từ, nơi các đường sức từ đi xuống không khí. Tập E8 tính lực gương và chuyển động nảy một cách chi tiết.
 
 ::: figure fig:mag-dipole-trap {fig=e1-07-dipole-trap width=0.9}
 Một proton bị bắt giữ trong từ trường của một lưỡng cực giống như Trái Đất, được tính toán và vẽ trong mặt phẳng của một đường sức từ (không theo tỉ lệ). Các đường sức từ được vẽ bằng màu nhấn. Proton chuyển động xoắn ốc dọc theo một đường sức, tới một điểm gương nơi các đường sức chụm lại gần nhau, rồi quay trở lại. Những hạt phản xạ ở đủ thấp đi vào không khí và tạo ra cực quang gần hai cực.
@@ -107,7 +107,7 @@ Một **bộ lọc vận tốc** là một vùng có điện trường đều v�
 Một bộ lọc vận tốc. Giữa hai bản, điện trường $\mathbf{E}$ hướng về phía dưới trang giấy, và từ trường $\mathbf{B}$ hướng vào trong trang giấy. Trên một điện tích dương, các lực $q\mathbf{E}$ và $q\mathbf{v}\times\mathbf{B}$ ngược chiều nhau. Chúng triệt tiêu nhau khi $v = E/B$, và điện tích đi thẳng tới khe. Các điện tích nhanh hơn cong lên, các điện tích chậm hơn cong xuống.
 :::
 
-Đây là trường thứ hai mà Thomson đã dùng để tìm tốc độ của các tia âm cực của ông, điều đã cho @eq:efl-thomson. Một điện tích trong các trường vuông góc nhau với tốc độ khác $E/B$ thì không đi thẳng. Cho một điện tích dương bắt đầu từ trạng thái đứng yên. Điện trường làm nó chạy nhanh lên, từ trường làm nó quay, và nó lại dừng lại ở một chỗ cách đó không xa. Quỹ đạo của nó là một đường cycloid, đường cong do một điểm trên vành một bánh xe đang lăn vạch ra, và tính trung bình nó chuyển động với tốc độ $E/B$ dọc theo $\mathbf{E}\times\mathbf{B}$, vuông góc với cả hai trường (@fig:mag-crossed-fields). Một điện tích âm trôi theo cùng chiều đó. Sự trôi này làm dịch chuyển plasma trong từ trường của Trái Đất và trong các máy nhiệt hạch. @exr:mag-boris tính sự trôi này.
+Đây là trường thứ hai mà [Thomson]{.idx key="Thomson, J. J."} đã dùng để tìm tốc độ của các tia âm cực của ông, điều đã cho @eq:efl-thomson. Một điện tích trong các trường vuông góc nhau với tốc độ khác $E/B$ thì không đi thẳng. Cho một điện tích dương bắt đầu từ trạng thái đứng yên. Điện trường làm nó chạy nhanh lên, từ trường làm nó quay, và nó lại dừng lại ở một chỗ cách đó không xa. Quỹ đạo của nó là một đường cycloid, đường cong do một điểm trên vành một bánh xe đang lăn vạch ra, và tính trung bình nó chuyển động với tốc độ $E/B$ dọc theo $\mathbf{E}\times\mathbf{B}$, vuông góc với cả hai trường (@fig:mag-crossed-fields). Một điện tích âm trôi theo cùng chiều đó. Sự trôi này làm dịch chuyển plasma trong từ trường của Trái Đất và trong các máy nhiệt hạch. @exr:mag-boris tính sự trôi này.
 
 ::: figure fig:mag-crossed-fields {fig=e1-07-crossed-fields width=0.9}
 Các quỹ đạo trong các trường vuông góc nhau, được tính toán: $\mathbf{E}$ hướng về phía trên trang giấy, $\mathbf{B}$ hướng ra khỏi trang giấy. Một điện tích dương và một điện tích âm bắt đầu từ trạng thái đứng yên tại các chấm đen. Mỗi điện tích chuyển động trên một đường cycloid. Cả hai đều trôi sang phải, dọc theo $\mathbf{E}\times\mathbf{B}$, với tốc độ trung bình $E/B$. Ở đây điện tích âm có khối lượng nhỏ hơn, nên các vòm của nó nhỏ hơn.
@@ -125,14 +125,14 @@ Chương trình `sims/E1/cyclotron` di chuyển một điện tích trong các t
 
 ## Khối phổ kế
 
-Một khối phổ kế đo khối lượng của nguyên tử và phân tử. Ở dạng trong @fig:mag-mass-spectrometer, các ion mang một điện tích $e$ đi qua một bộ lọc vận tốc, nên tất cả có tốc độ $v = E/B$. Rồi chúng đi vào một vùng chỉ có từ trường $B$. Mỗi ion chuyển động trên nửa đường tròn và đập vào một đầu dò ở khoảng cách $2r$ tính từ khe vào. Theo @eq:mag-radius, $2r = 2mv/(eB)$ tỉ lệ với khối lượng. Các ion có khối lượng khác nhau rơi xuống những chỗ khác nhau.
+Một [khối phổ kế]{.idx} đo khối lượng của nguyên tử và phân tử. Ở dạng trong @fig:mag-mass-spectrometer, các ion mang một điện tích $e$ đi qua một bộ lọc vận tốc, nên tất cả có tốc độ $v = E/B$. Rồi chúng đi vào một vùng chỉ có từ trường $B$. Mỗi ion chuyển động trên nửa đường tròn và đập vào một đầu dò ở khoảng cách $2r$ tính từ khe vào. Theo @eq:mag-radius, $2r = 2mv/(eB)$ tỉ lệ với khối lượng. Các ion có khối lượng khác nhau rơi xuống những chỗ khác nhau.
 
 ::: figure fig:mag-mass-spectrometer {fig=e1-07-mass-spectrometer width=0.9}
 Một khối phổ kế, vẽ theo tỉ lệ cho @ex:mag-isotope. Các ion neon đi qua một bộ lọc vận tốc (E và B vuông góc nhau) và đi vào một vùng có từ trường đều $\mathbf{B}$ hướng vào trong trang giấy. Chúng chuyển động trên các nửa đường tròn. Các ion neon-20 rơi tại $2r = \qty{8.29}{cm}$, các ion neon-22 tại $\qty{9.12}{cm}$.
 :::
 
 ::: example ex:mag-isotope (Các đồng vị của neon)
-Trong một khối phổ kế, bộ lọc vận tốc có $E = \qty{5.0e4}{V/m}$ và $B = \qty{0.50}{T}$, và cùng từ trường $B$ đó lấp đầy vùng phía sau nó. Các ion neon mang một điện tích $e$ tạo ra hai vạch trên đầu dò. Vạch thứ nhất cách khe $s_1 = \qty{8.29}{cm}$, vạch thứ hai cách khe $s_2 = \qty{9.12}{cm}$. Tìm hai khối lượng.
+Trong một khối phổ kế, bộ lọc vận tốc có $E = \qty{5.0e4}{V/m}$ và $B = \qty{0.50}{T}$, và cùng từ trường $B$ đó lấp đầy vùng phía sau nó. Các ion [neon]{.idx sub="các đồng vị của"} mang một điện tích $e$ tạo ra hai vạch trên đầu dò. Vạch thứ nhất cách khe $s_1 = \qty{8.29}{cm}$, vạch thứ hai cách khe $s_2 = \qty{9.12}{cm}$. Tìm hai khối lượng.
 
 Các ion rời bộ lọc với tốc độ $v = E/B = \qty{1.0e5}{m/s}$. Khoảng cách $s = 2r = 2mv/(eB)$ cho $m = eBs/(2v)$:
 $$ m_1 = \frac{eBs_1}{2v} = \qty{3.32e-26}{kg} , \qquad m_2 = \frac{eBs_2}{2v} = \qty{3.65e-26}{kg} . $$
@@ -143,7 +143,7 @@ Năm 1913, Thomson, với một dạng sơ khai của dụng cụ này, đã tì
 
 ## Máy gia tốc cyclotron
 
-Các nhà vật lí của những năm 1920 muốn có những proton có năng lượng vài triệu electronvôn để phá vỡ hạt nhân. Một hiệu điện thế một triệu vôn rất khó tạo ra và khó giữ được. Năm 1932, Ernest Lawrence và Stanley Livingston đã dùng chu kì @eq:mag-period thay cho cách đó [@lawrence1932]. Cyclotron của họ có hai điện cực kim loại rỗng hình chữ D, đặt giữa hai cực của một nam châm lớn (@fig:mag-cyclotron). Một proton chuyển động trên một nửa đường tròn bên trong một chữ D, nơi không có điện trường. Khi nó đi qua khe giữa hai chữ D, một điện áp xoay chiều đẩy nó qua khe và thêm cho nó năng lượng $e\Delta V$. Rồi nó chuyển động trên một nửa đường tròn lớn hơn trong chữ D kia. Các nửa đường tròn đều mất cùng một thời gian, nên một điện áp đổi chiều với tần số cyclotron luôn đồng bộ với proton. Mỗi vòng thêm $2e\Delta V$. Bán kính tăng theo tốc độ cho tới khi proton tới mép, ở bán kính $R$, và đi ra ngoài. Ở đó, theo @eq:mag-radius, tốc độ của nó là $eBR/m$ và động năng của nó là
+Các nhà vật lí của những năm 1920 muốn có những proton có năng lượng vài triệu electronvôn để phá vỡ hạt nhân. Một hiệu điện thế một triệu vôn rất khó tạo ra và khó giữ được. Năm 1932, [Ernest Lawrence]{.idx key="Lawrence, Ernest O."} và [Stanley Livingston]{.idx key="Livingston, M. Stanley"} đã dùng chu kì @eq:mag-period thay cho cách đó [@lawrence1932]. [Cyclotron]{.idx key="cyclotron"} của họ có hai điện cực kim loại rỗng hình chữ D, đặt giữa hai cực của một nam châm lớn (@fig:mag-cyclotron). Một proton chuyển động trên một nửa đường tròn bên trong một chữ D, nơi không có điện trường. Khi nó đi qua khe giữa hai chữ D, một điện áp xoay chiều đẩy nó qua khe và thêm cho nó năng lượng $e\Delta V$. Rồi nó chuyển động trên một nửa đường tròn lớn hơn trong chữ D kia. Các nửa đường tròn đều mất cùng một thời gian, nên một điện áp đổi chiều với tần số cyclotron luôn đồng bộ với proton. Mỗi vòng thêm $2e\Delta V$. Bán kính tăng theo tốc độ cho tới khi proton tới mép, ở bán kính $R$, và đi ra ngoài. Ở đó, theo @eq:mag-radius, tốc độ của nó là $eBR/m$ và động năng của nó là
 $$ K = \frac{e^2B^2R^2}{2m} . $$ {#eq:mag-cyclotron-energy}
 
 ::: figure fig:mag-cyclotron {fig=e1-07-cyclotron width=0.85}

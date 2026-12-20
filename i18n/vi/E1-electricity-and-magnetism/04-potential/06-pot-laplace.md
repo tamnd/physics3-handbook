@@ -1,7 +1,7 @@
 ---
 title: Phương trình Poisson và phương trình Laplace
 source: content/E1-electricity-and-magnetism/04-potential/06-pot-laplace.md
-source_hash: "5080f500"
+source_hash: "f41d860e"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ Cho tới giờ ta xuất phát từ các điện tích và cộng điện thế
 ::: derivation der:pot-poisson (Phương trình Poisson)
 Theo các thành phần, $\mathbf{E} = -(\partial V/\partial x, \partial V/\partial y, \partial V/\partial z)$. Divergence cộng đạo hàm của mỗi thành phần theo trục của chính nó:
 $$ \nabla\cdot\mathbf{E} = -\left(\frac{\partial^2 V}{\partial x^2} + \frac{\partial^2 V}{\partial y^2} + \frac{\partial^2 V}{\partial z^2}\right) = \frac{\rho}{\varepsilon_0} . $$
-Tổng trong ngoặc được viết là $\nabla^2 V$, và $\nabla^2$ được gọi là toán tử Laplace. Vậy
+Tổng trong ngoặc được viết là $\nabla^2 V$, và $\nabla^2$ được gọi là [toán tử Laplace]{.idx}. Vậy
 $$ \nabla^2 V = -\frac{\rho}{\varepsilon_0} . $$ {#eq:pot-poisson}
 :::
 
@@ -37,13 +37,13 @@ Trong khoảng không, điện thế tại mỗi điểm là trung bình của c
 (a) Một nút của lưới vuông có bước $h$ và bốn điểm lân cận của nó. Nơi không có điện tích, $V_0$ là trung bình của $V_1$ tới $V_4$, @eq:pot-mean-value. (b) Điện thế tính được của khay trong @fig:pot-opening trên một đường tròn bán kính \qty{2}{cm}, theo góc $\theta$ quanh đường tròn. Tâm đường tròn nằm cách tâm của điện cực $+$ \qty{5}{cm} về bên phải và \qty{4}{cm} lên trên. Điện thế thay đổi hơn \qty{1}{V} quanh đường tròn, nhưng trung bình của nó (nét đứt) bằng điện thế tại tâm (chấm) tới \qty{0.01}{V}.
 :::
 
-Quy tắc này có một hệ quả mạnh. Một giá trị trung bình không thể lớn hơn mọi giá trị mà nó là trung bình. Vậy trong khoảng không, điện thế không có cực đại và không có cực tiểu: giá trị cao nhất và thấp nhất của $V$ nằm trên các vật dẫn hoặc trên biên của vùng. Với một điện tích $q$, thế năng là $qV$, nên trong một vùng không có điện tích nào khác, nó cũng không có cực tiểu. Một điện tích không thể nằm yên ở cân bằng bền trong một điện trường tĩnh trong khoảng không. Đẩy nó đi, và theo ít nhất một hướng, lực sẽ đẩy nó ra xa hơn. Đây là định lí Earnshaw, và đó là lí do các bẫy cho từng ion riêng lẻ dùng những điện trường thay đổi theo thời gian, hoặc từ trường.
+Quy tắc này có một hệ quả mạnh. Một giá trị trung bình không thể lớn hơn mọi giá trị mà nó là trung bình. Vậy trong khoảng không, điện thế không có cực đại và không có cực tiểu: giá trị cao nhất và thấp nhất của $V$ nằm trên các vật dẫn hoặc trên biên của vùng. Với một điện tích $q$, thế năng là $qV$, nên trong một vùng không có điện tích nào khác, nó cũng không có cực tiểu. Một điện tích không thể nằm yên ở cân bằng bền trong một điện trường tĩnh trong khoảng không. Đẩy nó đi, và theo ít nhất một hướng, lực sẽ đẩy nó ra xa hơn. Đây là [định lí Earnshaw]{.idx}, và đó là lí do các [bẫy cho từng ion riêng lẻ]{.idx key="bẫy ion"} dùng những điện trường thay đổi theo thời gian, hoặc từ trường.
 
-Hệ quả thứ hai là điện thế trên biên của một vùng xác định điện thế bên trong nó. Nếu hai nghiệm có cùng giá trị trên biên, hiệu của chúng bằng không trên biên, và nó không có cực đại hay cực tiểu bên trong. Vậy nó bằng không ở mọi chỗ. Chương 5 dùng tính duy nhất này để tìm điện trường của các vật dẫn (@sec:cap-conductors).
+Hệ quả thứ hai là điện thế trên biên của một vùng xác định điện thế bên trong nó. Nếu hai nghiệm có cùng giá trị trên biên, hiệu của chúng bằng không trên biên, và nó không có cực đại hay cực tiểu bên trong. Vậy nó bằng không ở mọi chỗ. Chương 5 dùng [tính duy nhất]{.idx key="định lí duy nhất"} này để tìm điện trường của các vật dẫn (@sec:cap-conductors).
 
 ## Phương pháp hồi phục
 
-@eq:pot-mean-value cho ta một cách tính $V$. Cố định điện thế trên các vật dẫn và trên biên. Đoán điện thế tại các nút tự do, chẳng hạn bằng không. Rồi thay giá trị tại mỗi nút tự do bằng trung bình của bốn điểm lân cận, và làm lại nhiều lần. Mỗi lần đi qua cả lưới là một lượt quét. Các giá trị dần ổn định, và khi chúng thôi thay đổi, mỗi nút tự do là trung bình của các điểm lân cận: lưới thoả mãn phương trình Laplace. Cách làm này được gọi là phương pháp hồi phục (relaxation). Nó không cần công thức nào cho điện trường, cũng không cần biết các điện tích nằm ở đâu. Năm 1911, Lewis Fry Richardson đã dùng nó, với các lượt quét làm bằng tay, để tìm ứng suất trong một con đập [@richardson1911].
+@eq:pot-mean-value cho ta một cách tính $V$. Cố định điện thế trên các vật dẫn và trên biên. Đoán điện thế tại các nút tự do, chẳng hạn bằng không. Rồi thay giá trị tại mỗi nút tự do bằng trung bình của bốn điểm lân cận, và làm lại nhiều lần. Mỗi lần đi qua cả lưới là một lượt quét. Các giá trị dần ổn định, và khi chúng thôi thay đổi, mỗi nút tự do là trung bình của các điểm lân cận: lưới thoả mãn phương trình Laplace. Cách làm này được gọi là [phương pháp hồi phục]{.idx} (relaxation). Nó không cần công thức nào cho điện trường, cũng không cần biết các điện tích nằm ở đâu. Năm 1911, [Lewis Fry Richardson]{.idx key="Richardson, Lewis Fry"} đã dùng nó, với các lượt quét làm bằng tay, để tìm ứng suất trong một con đập [@richardson1911].
 
 ::: example ex:pot-relax-hand (Hồi phục bằng tay)
 Một hộp vuông có $3 \times 3$ nút tự do bên trong. Cạnh trên của hộp ở $V_\text{top} = \qty{100}{V}$ và ba cạnh kia ở \qty{0}{V}. Bắt đầu với \qty{0}{V} tại mọi nút tự do, và trong mỗi lượt quét, tính mọi giá trị mới từ các giá trị cũ. @fig:pot-relax-steps cho thấy các lưới.
@@ -59,9 +59,9 @@ Giá trị ở nút giữa có lí do của nó. Lần lượt đặt mỗi cạ
 Hồi phục bằng tay, @ex:pot-relax-hand. Cạnh trên của hộp ở \qty{100}{V} và các cạnh kia ở \qty{0}{V}; $3 \times 3$ nút tự do bắt đầu ở \qty{0}{V}. Mỗi lượt quét thay mỗi giá trị tự do bằng trung bình của bốn điểm lân cận từ lượt quét trước. (a) Lúc bắt đầu. (b) Sau một lượt quét. (c) Sau hai lượt quét. (d) Sau nhiều lượt quét, nghiệm: mỗi giá trị tự do là trung bình của các điểm lân cận, và nút giữa ở \qty{25}{V}, một phần tư của \qty{100}{V}. Độ đậm của mỗi nút cho thấy giá trị của nó.
 :::
 
-Hai thay đổi làm phương pháp hồi phục nhanh hơn nhiều. Thứ nhất, dùng mỗi giá trị mới ngay khi nó được tính, trong cùng lượt quét. Đây là phương pháp Gauss-Seidel. Trên lưới của @ex:pot-relax-hand, nó đạt tới \qty{0.05}{V} sau 10 lượt quét thay vì 19. Thứ hai, đưa mỗi giá trị vượt qua trung bình: đặt
+Hai thay đổi làm phương pháp hồi phục nhanh hơn nhiều. Thứ nhất, dùng mỗi giá trị mới ngay khi nó được tính, trong cùng lượt quét. Đây là [phương pháp Gauss-Seidel]{.idx}. Trên lưới của @ex:pot-relax-hand, nó đạt tới \qty{0.05}{V} sau 10 lượt quét thay vì 19. Thứ hai, đưa mỗi giá trị vượt qua trung bình: đặt
 $$ V_\text{new} = V_\text{old} + \omega\,(\bar V - V_\text{old}) , $$
-trong đó $\bar V$ là trung bình của bốn điểm lân cận và hệ số $\omega$ nằm giữa 1 và 2. Đây là phương pháp hồi phục quá mức liên tiếp (successive over-relaxation). Các giá trị bò dần về phía nghiệm, nên một bước đi hơi quá một chút sẽ tiết kiệm được nhiều bước.
+trong đó $\bar V$ là trung bình của bốn điểm lân cận và hệ số $\omega$ nằm giữa 1 và 2. Đây là phương pháp [hồi phục quá mức liên tiếp]{.idx} (successive over-relaxation). Các giá trị bò dần về phía nghiệm, nên một bước đi hơi quá một chút sẽ tiết kiệm được nhiều bước.
 
 @fig:pot-relax-converge cho thấy hiệu quả trên một lưới lớn hơn, $39 \times 39$ nút tự do, với cùng điều kiện biên. Để đưa thay đổi lớn nhất trong một lượt quét xuống dưới một phần triệu của \qty{100}{V}, Gauss-Seidel ($\omega = 1$) cần 1269 lượt quét. Với $\omega = 1{,}854$, nó cần 90, ít hơn mười bốn lần. Hệ số tốt nhất cho một hình vuông $N \times N$ nút tự do là $2/(1 + \sin(\pi/(N+1)))$ [@young1954], bằng $1{,}854$ với $N = 39$. Một hệ số quá gần 2 làm các giá trị dao động vượt qua nghiệm, và số lượt quét lại tăng lên.
 
@@ -91,7 +91,7 @@ Một vật dẫn có một mũi nhọn ở điện thế $V$, tính bằng `sim
 
 Gần một mũi nhọn, điện trường đạt tới điện trường đánh thủng của không khí ở một điện áp thấp. Coi đầu một cây kim bán kính \qty{0.1}{mm} như một quả cầu nhỏ. Theo @eq:pot-sphere-limit, điện trường của nó đạt tới $E_\mathrm{b}$ ở $\qty{3e6}{V/m} \times \qty{1e-4}{m} = \qty{300}{V}$. Ngưỡng thực tế cao hơn. Gần một quả cầu nhỏ, một electron phải nhận năng lượng của nó trong một lớp mỏng có điện trường mạnh, nên điện trường ngưỡng tăng khi bán kính giảm. Điện trường bề mặt mà ở đó một quả cầu trong không khí còn giữ được vầng quang nhìn thấy được khớp với định luật Peek, $E_\mathrm{c} = \qty{2.97e6}{V/m} \times (1 + 0{,}485/\sqrt{r/\mathrm{cm}})$, với bán kính từ \qty{1.5}{mm} tới \qty{12}{mm} [@riba2018]. Một quả cầu bán kính \qty{1.5}{mm} cần khoảng \qty{6.8e6}{V/m}, hơn hai lần $E_\mathrm{b}$. Kéo xuống tới \qty{0.1}{mm}, dưới miền đã đo, công thức khớp cho \qty{1.7e7}{V/m}, khoảng sáu lần $E_\mathrm{b}$, tức là \qty{1.7}{kV} trên một quả cầu đứng riêng. Một cây kim còn có một thân dài, thân này cũng nhận điện tích và làm giảm điện trường ở mũi với cùng một điện áp. Vì vậy một cây kim bắt đầu phát sáng ở vài kilôvôn. Con số đó vẫn thấp hơn nhiều so với hàng trăm kilôvôn của một máy phát Van de Graaff ở trường học.
 
-Trong điện trường mạnh gần mũi, một electron tự do nhận đủ năng lượng giữa hai lần va chạm để đánh bật electron ra khỏi các phân tử không khí. Không khí gần mũi phát sáng mờ và dẫn điện, và điện tích rò vào không khí thành một dòng ion đều đặn. Ánh sáng này là **phóng điện vầng quang**. Điện trường giảm nhanh khi ra xa mũi, nên ánh sáng chỉ nằm trong một lớp mỏng quanh mũi và không phát triển thành một tia lửa điện vượt qua khe. Các thuỷ thủ thấy nó trên cột buồm của tàu trong cơn bão và gọi nó là lửa thánh Elmo.
+Trong điện trường mạnh gần mũi, một electron tự do nhận đủ năng lượng giữa hai lần va chạm để đánh bật electron ra khỏi các phân tử không khí. Không khí gần mũi phát sáng mờ và dẫn điện, và điện tích rò vào không khí thành một dòng ion đều đặn. Ánh sáng này là **phóng điện vầng quang**. Điện trường giảm nhanh khi ra xa mũi, nên ánh sáng chỉ nằm trong một lớp mỏng quanh mũi và không phát triển thành một tia lửa điện vượt qua khe. Các thuỷ thủ thấy nó trên cột buồm của tàu trong cơn bão và gọi nó là [lửa thánh Elmo]{.idx}.
 
 Vì lí do này, vòm của một máy điện áp cao là một quả cầu lớn và trơn nhẵn (@sec:cap-conductors). Một chỗ lồi hay một hạt bụi trên vòm làm điện trường gần nó vượt quá $E_\mathrm{b}$, và vòm rò điện tích ở đó bằng phóng điện vầng quang. Một máy phát Van de Graaff cũng cố ý dùng phóng điện vầng quang: những chiếc lược có các mũi nhọn phun điện tích lên dây đai của nó và lấy điện tích ra lại.
 

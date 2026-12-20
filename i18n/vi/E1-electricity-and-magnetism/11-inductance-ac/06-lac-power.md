@@ -1,7 +1,7 @@
 ---
 title: Công suất trong mạch điện xoay chiều
 source: content/E1-electricity-and-magnetism/11-inductance-ac/06-lac-power.md
-source_hash: "accb52b7"
+source_hash: "b33ae934"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Dấu gạch ngang phía trên chỉ trung bình trong một chu kì. Thừa s�
 Giá trị hiệu dụng của một sóng hình sin, vẽ theo ba bước. Điện áp $V/V_0 = \cos(\omega t)$ (nét màu) được bình phương thành $\cos^2(\omega t)$ (nét liền), không bao giờ âm. Trung bình của nó trong một chu kì là $1/2$ (nét chấm). Căn bậc hai của trung bình đó là $1/\sqrt{2} = 0{,}707$ (nét đứt).
 :::
 
-Điện áp và dòng điện của lưới điện được cho bằng giá trị hiệu dụng. Một đồng hồ vạn năng ở thang đo xoay chiều chỉ giá trị hiệu dụng của một sóng hình sin. Lưới điện $\qty{230}{V}$ có biên độ $\sqrt{2}\times\qty{230}{V} = \qty{325}{V}$, và điện áp của nó đi qua không một trăm lần mỗi giây.
+Điện áp và dòng điện của lưới điện được cho bằng giá trị hiệu dụng. Một [đồng hồ vạn năng]{.idx sub="thang đo xoay chiều"} ở thang đo xoay chiều chỉ giá trị hiệu dụng của một sóng hình sin. [Lưới điện]{.idx key="lưới điện!biên độ của"} $\qty{230}{V}$ có biên độ $\sqrt{2}\times\qty{230}{V} = \qty{325}{V}$, và điện áp của nó đi qua không một trăm lần mỗi giây.
 
 ## Cuộn dây và tụ điện không nhận công suất trung bình
 
@@ -47,14 +47,14 @@ Thừa số $\cos\varphi$ là **hệ số công suất** của mạch. Nó bằn
 
 Xét mạch của @ex:lac-driven. Khi cộng hưởng, $I_\mathrm{rms} = \qty{0.10}{A}/\sqrt{2}$ và $P = RI_\mathrm{rms}^2 = \qty{50}{mW}$. Ở $\qty{2.00}{kHz}$, hệ số công suất là $R/|Z| = 0{,}212$ và biên độ dòng điện là $\qty{21.2}{mA}$, nên $P = \tfrac12 R I_0^2 = \qty{2.25}{mW}$. Một nửa công suất cực đại, $\qty{25}{mW}$, đạt được tại các điểm nửa công suất của @eq:lac-half-power, đúng như tên gọi của chúng.
 
-Các kĩ sư vẽ hệ số công suất thành một tam giác vuông, @fig:lac-power-triangle. Cạnh dài nhất là $V_\mathrm{rms}I_\mathrm{rms}$, công suất biểu kiến, tính bằng vôn ampe. Cạnh hợp với nó góc $\varphi$ là công suất trung bình $P$, tính bằng oát. Cạnh thứ ba, $V_\mathrm{rms}I_\mathrm{rms}\sin\varphi$, là công suất phản kháng. Nó đo năng lượng chạy qua chạy lại giữa nguồn với các cuộn dây và tụ điện. Công ty điện lực phải tải toàn bộ dòng điện, nên họ thường tính thêm tiền với những khách hàng lớn có hệ số công suất thấp.
+Các kĩ sư vẽ hệ số công suất thành một tam giác vuông, @fig:lac-power-triangle. Cạnh dài nhất là $V_\mathrm{rms}I_\mathrm{rms}$, [công suất biểu kiến]{.idx}, tính bằng vôn ampe. Cạnh hợp với nó góc $\varphi$ là công suất trung bình $P$, tính bằng oát. Cạnh thứ ba, $V_\mathrm{rms}I_\mathrm{rms}\sin\varphi$, là [công suất phản kháng]{.idx}. Nó đo năng lượng chạy qua chạy lại giữa nguồn với các cuộn dây và tụ điện. Công ty điện lực phải tải toàn bộ dòng điện, nên họ thường tính thêm tiền với những khách hàng lớn có hệ số công suất thấp.
 
 ::: figure fig:lac-power-triangle {fig=e1-11-power-triangle width=0.7}
 Tam giác công suất của động cơ trong @ex:lac-motor. Cạnh dài nhất là công suất biểu kiến $V_\mathrm{rms}I_\mathrm{rms} = \qty{1875}{V.A}$. Cạnh hợp với nó góc $\varphi = 36{,}9^\circ$ là công suất trung bình, $\qty{1500}{W}$. Cạnh thứ ba là công suất phản kháng, $\qty{1125}{V.A}$. Một tụ điện mắc song song nhận một công suất phản kháng trái dấu, và triệt tiêu nó.
 :::
 
 ::: example ex:lac-motor (Hệ số công suất của một động cơ)
-Một động cơ nhận công suất trung bình $\qty{1.50}{kW}$ từ lưới điện $\qty{230}{V}$, $\qty{50}{Hz}$. Hệ số công suất của nó là 0,80, với dòng điện trễ pha so với điện áp. Tìm dòng điện, và so sánh nó với dòng điện của một lò sưởi điện cùng công suất. Tụ điện nào mắc song song với động cơ đưa hệ số công suất lên 1?
+Một động cơ nhận công suất trung bình $\qty{1.50}{kW}$ từ lưới điện $\qty{230}{V}$, $\qty{50}{Hz}$. Hệ số công suất của nó là 0,80, với dòng điện trễ pha so với điện áp. Tìm dòng điện, và so sánh nó với dòng điện của một lò sưởi điện cùng công suất. Tụ điện nào mắc song song với động cơ đưa [hệ số công suất]{.idx sub="hiệu chỉnh"} lên 1?
 
 Ước lượng trước: một lò sưởi $\qty{1.5}{kW}$ nhận khoảng $\qty{1500}{W}/\qty{230}{V}$, gần $\qty{6.5}{A}$, và động cơ nhận nhiều hơn $1/0{,}80$ lần.
 
@@ -70,7 +70,7 @@ $$ C = \frac{1}{2\pi fX_C} = \frac{1}{2\pi\times\qty{50}{Hz}\times\qty{47.0}{\Om
 
 ## Hao phí trong máy biến áp thật
 
-@sec:far-transformer đã chỉ ra rằng một máy biến áp lí tưởng không mất công suất. Nó biến đổi điện áp theo tỉ số vòng dây $N_2/N_1$ và dòng điện theo tỉ số nghịch đảo. Một máy biến áp thật mất một ít công suất theo bốn cách. Dòng điện làm nóng đồng của các cuộn dây, $RI^2$ ở mỗi cuộn. Từ thông biến thiên tạo ra các dòng điện xoáy chạy vòng trong lõi sắt (@sec:far-eddy), và chúng làm nóng lõi. Lõi là một chồng lá thép mỏng có lớp phủ cách điện, để các dòng điện xoáy phải đi một đường dài có điện trở lớn. Sự từ hoá của sắt trễ so với từ trường (@sec:mmt-ferro), và mỗi chu kì của từ trường biến một ít năng lượng thành nhiệt trong sắt. Trên mỗi đơn vị thể tích, nhiệt này trong mỗi chu kì bằng diện tích của vòng trễ, @eq:mmt-loop-loss. Cuối cùng, một phần từ thông của cuộn sơ cấp không đi qua cuộn thứ cấp. Từ thông tản này làm tỉ số $V_2/V_1$ nhỏ hơn $N_2/N_1$, như bài thực hành ở @sec:lac-transformer-lab cho thấy.
+@sec:far-transformer đã chỉ ra rằng một máy biến áp lí tưởng không mất công suất. Nó biến đổi điện áp theo tỉ số vòng dây $N_2/N_1$ và dòng điện theo tỉ số nghịch đảo. Một [máy biến áp thật]{.idx key="máy biến áp!hao phí trong"} mất một ít công suất theo bốn cách. Dòng điện làm nóng đồng của các cuộn dây, $RI^2$ ở mỗi cuộn. Từ thông biến thiên tạo ra các [dòng điện xoáy]{.idx key="dòng điện xoáy!trong lõi máy biến áp"} chạy vòng trong lõi sắt (@sec:far-eddy), và chúng làm nóng lõi. Lõi là một chồng lá thép mỏng có lớp phủ cách điện, để các dòng điện xoáy phải đi một đường dài có điện trở lớn. Sự từ hoá của sắt trễ so với từ trường (@sec:mmt-ferro), và mỗi chu kì của từ trường biến một ít năng lượng thành nhiệt trong sắt. Trên mỗi đơn vị thể tích, nhiệt này trong mỗi chu kì bằng diện tích của vòng trễ, @eq:mmt-loop-loss. Cuối cùng, một phần từ thông của cuộn sơ cấp không đi qua cuộn thứ cấp. [Từ thông tản]{.idx key="từ thông tản"} này làm tỉ số $V_2/V_1$ nhỏ hơn $N_2/N_1$, như bài thực hành ở @sec:lac-transformer-lab cho thấy.
 
 ::: check chk:lac-power
 1. Một lò sưởi điện nhận $\qty{2.0}{kW}$ từ lưới điện $\qty{230}{V}$. Tìm giá trị hiệu dụng và biên độ của dòng điện qua nó.

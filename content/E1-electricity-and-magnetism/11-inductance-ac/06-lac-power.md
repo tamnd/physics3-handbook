@@ -18,7 +18,7 @@ The bar means the mean over a period. The factor $\sqrt{2}$ holds for a sine wav
 The RMS value of a sine wave, drawn in three steps. The voltage $V/V_0 = \cos(\omega t)$ (colour) is squared to $\cos^2(\omega t)$ (solid), which is never negative. Its mean over a period is $1/2$ (dotted). The square root of the mean is $1/\sqrt{2} = 0.707$ (dashed).
 :::
 
-The voltages and the currents of the mains are given as RMS values, and a multimeter on its AC range shows the RMS value of a sine wave. The mains of $\qty{230}{V}$ has the amplitude $\sqrt{2}\times\qty{230}{V} = \qty{325}{V}$, and its voltage passes through zero a hundred times a second.
+The voltages and the currents of the mains are given as RMS values, and a [multimeter]{.idx sub="AC range of"} on its AC range shows the RMS value of a sine wave. The [mains]{.idx sub="amplitude of"} of $\qty{230}{V}$ has the amplitude $\sqrt{2}\times\qty{230}{V} = \qty{325}{V}$, and its voltage passes through zero a hundred times a second.
 
 ## A coil and a capacitor take no mean power
 
@@ -43,14 +43,14 @@ The factor $\cos\varphi$ is the **power factor** of the circuit. It is 1 for a r
 
 Take the circuit of @ex:lac-driven. At resonance, $I_\mathrm{rms} = \qty{0.10}{A}/\sqrt{2}$ and $P = RI_\mathrm{rms}^2 = \qty{50}{mW}$. At $\qty{2.00}{kHz}$ the power factor is $R/|Z| = 0.212$ and the current amplitude is $\qty{21.2}{mA}$, so $P = \tfrac12 R I_0^2 = \qty{2.25}{mW}$. Half of the peak power, $\qty{25}{mW}$, comes at the half-power points of @eq:lac-half-power, as their name says.
 
-Engineers draw the power factor as a right triangle, @fig:lac-power-triangle. The long side is $V_\mathrm{rms}I_\mathrm{rms}$, the apparent power, in volt-amperes. The side along it at the angle $\varphi$ is the mean power $P$, in watts. The third side, $V_\mathrm{rms}I_\mathrm{rms}\sin\varphi$, is the reactive power. It measures the energy that swings to and fro between the source and the coils and capacitors. A power company must carry the whole current, so it often charges large users for a low power factor.
+Engineers draw the power factor as a right triangle, @fig:lac-power-triangle. The long side is $V_\mathrm{rms}I_\mathrm{rms}$, the [apparent power]{.idx}, in volt-amperes. The side along it at the angle $\varphi$ is the mean power $P$, in watts. The third side, $V_\mathrm{rms}I_\mathrm{rms}\sin\varphi$, is the [reactive power]{.idx}. It measures the energy that swings to and fro between the source and the coils and capacitors. A power company must carry the whole current, so it often charges large users for a low power factor.
 
 ::: figure fig:lac-power-triangle {fig=e1-11-power-triangle width=0.7}
 The power triangle of the motor of @ex:lac-motor. The long side is the apparent power $V_\mathrm{rms}I_\mathrm{rms} = \qty{1875}{V.A}$. The side along it at the angle $\varphi = 36.9^\circ$ is the mean power, $\qty{1500}{W}$. The third side is the reactive power, $\qty{1125}{V.A}$. A capacitor in parallel takes a reactive power of the opposite sign, and cancels it.
 :::
 
 ::: example ex:lac-motor (The power factor of a motor)
-A motor takes a mean power of $\qty{1.50}{kW}$ from the mains at $\qty{230}{V}$ and $\qty{50}{Hz}$. Its power factor is 0.80, with the current behind the voltage. Find the current, and compare it with the current of a heater of the same power. What capacitor in parallel with the motor brings the power factor to 1?
+A motor takes a mean power of $\qty{1.50}{kW}$ from the mains at $\qty{230}{V}$ and $\qty{50}{Hz}$. Its power factor is 0.80, with the current behind the voltage. Find the current, and compare it with the current of a heater of the same power. What capacitor in parallel with the motor brings the [power factor]{.idx sub="correction of"} to 1?
 
 Estimate first: a heater of $\qty{1.5}{kW}$ takes about $\qty{1500}{W}/\qty{230}{V}$, near $\qty{6.5}{A}$, and the motor takes more by the factor $1/0.80$.
 
@@ -66,7 +66,7 @@ The motor still takes $\qty{8.15}{A}$, but now $\qty{4.89}{A}$ of it swings betw
 
 ## Losses in a real transformer
 
-@sec:far-transformer showed that an ideal transformer loses no power. It changes the voltage by the turns ratio $N_2/N_1$ and the current by the inverse ratio. A real transformer loses some power in four ways. The current heats the copper of the windings, $RI^2$ in each. The changing flux drives eddy currents round the iron core (@sec:far-eddy), and these heat it. The core is a stack of thin sheets with an insulating coat, so that the eddy currents meet a long path of high resistance. The magnetization of the iron lags behind the field (@sec:mmt-ferro), and each cycle of the field turns some energy into heat in the iron. Per unit volume, this heat in each cycle is the area of the hysteresis loop, @eq:mmt-loop-loss. Last, some of the flux of the primary misses the secondary. This leakage flux lowers the ratio $V_2/V_1$ below $N_2/N_1$, as the lab of @sec:lac-transformer-lab shows.
+@sec:far-transformer showed that an ideal transformer loses no power. It changes the voltage by the turns ratio $N_2/N_1$ and the current by the inverse ratio. A [real transformer]{.idx key="transformer!losses in"} loses some power in four ways. The current heats the copper of the windings, $RI^2$ in each. The changing flux drives [eddy currents]{.idx key="eddy current!in a transformer core"} round the iron core (@sec:far-eddy), and these heat it. The core is a stack of thin sheets with an insulating coat, so that the eddy currents meet a long path of high resistance. The magnetization of the iron lags behind the field (@sec:mmt-ferro), and each cycle of the field turns some energy into heat in the iron. Per unit volume, this heat in each cycle is the area of the hysteresis loop, @eq:mmt-loop-loss. Last, some of the flux of the primary misses the secondary. This [leakage flux]{.idx} lowers the ratio $V_2/V_1$ below $N_2/N_1$, as the lab of @sec:lac-transformer-lab shows.
 
 ::: check chk:lac-power
 1. A heater takes $\qty{2.0}{kW}$ from the mains at $\qty{230}{V}$. Find the RMS value and the amplitude of its current.

@@ -2,7 +2,7 @@
 title: "Lab: the charge on a balloon"
 ---
 
-How much charge does a rubbed balloon carry? You can measure it at home with two balloons, a thread, a ruler and a kitchen scale. The idea is that of Coulomb's balance, with gravity in place of the twisted wire. @fig:chg-balloon-setup shows the set-up.
+How much charge does a rubbed balloon carry? You can measure it at home with two balloons, a thread, a ruler and a [kitchen scale]{.idx}. The idea is that of Coulomb's balance, with gravity in place of the twisted wire. @fig:chg-balloon-setup shows the set-up.
 
 ::: figure fig:chg-balloon-setup {fig=e1-01-balloon-setup width=1 interactive=balloon-lab alt="Two equal balloons hang from one point on a shelf by threads of length L. After both are rubbed, they push each other apart, and each thread makes an angle theta with the vertical. The distance between the centres of the balloons is d. A ruler is held behind the balloons at the height of their centres, and a phone takes a photo from the front."}
 The set-up. Two equal balloons hang from one point. After rubbing, each thread makes an angle $\theta$ with the vertical, and the centres are a distance $d$ apart. A photo with a ruler in the plane of the balloons gives $d$.
@@ -13,7 +13,7 @@ The set-up. Two equal balloons hang from one point. After rubbing, each thread m
 
 *Steps.*
 
-1. Blow up the two balloons to the same size and tie them. Weigh each one on the scale. The scale reads the weight of the rubber less the buoyancy of the air; that is the downward force you need.
+1. Blow up the two balloons to the same size and tie them. Weigh each one on the scale. The scale reads the weight of the rubber less the [buoyancy]{.idx key="buoyancy!of air"} of the air; that is the downward force you need.
 2. Tie a thread to each balloon and tape the two free ends to one point under a shelf, so that the balloons hang side by side and touch. Measure $L$, the distance from the point of support to the centre of each balloon.
 3. Rub each balloon over its whole surface with the wool, the same number of strokes for both. Let them hang. They push each other apart and settle.
 4. Hold the ruler behind the balloons, in their plane, and take a photo from at least $\qty{2}{m}$ away, at the height of the centres. Read $d$, the distance between the centres, from the photo.
@@ -70,7 +70,7 @@ The model is a larger source of error. The charge is not at the centre of each b
 
 ## A check with air
 
-Is $\qty{0.33}{µC}$ reasonable? Air stops being an insulator when the charge on a surface is too dense: sparks jump. For dry air this happens near $\qty{2.7e-5}{C/m^2}$ (Chapter 4 explains the number). A balloon of radius $\qty{12}{cm}$ has a surface of $4\pi r^2 = \qty{0.18}{m^2}$, so it can hold at most about $\qty{4.9}{µC}$. The measured charge is 7 percent of that limit, and the rubbed part of the balloon holds it, so the charge on the rubbed side is denser than the mean but below the limit. The result passes the check.
+Is $\qty{0.33}{µC}$ reasonable? Air stops being an insulator when the charge on a surface is too dense: [sparks]{.idx key="spark"} jump. For dry air this happens near $\qty{2.7e-5}{C/m^2}$ (Chapter 4 explains the number). A balloon of radius $\qty{12}{cm}$ has a surface of $4\pi r^2 = \qty{0.18}{m^2}$, so it can hold at most about $\qty{4.9}{µC}$. The measured charge is 7 percent of that limit, and the rubbed part of the balloon holds it, so the charge on the rubbed side is denser than the mean but below the limit. The result passes the check.
 
 ::: check chk:chg-balloon-lab
 1. In @ex:chg-balloon-data, the balloons get twice the charge. Does $d$ double? Use $q \approx \sqrt{mg/(2kL)}\, d^{3/2}$.

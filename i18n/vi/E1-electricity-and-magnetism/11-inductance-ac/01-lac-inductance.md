@@ -1,7 +1,7 @@
 ---
 title: Độ tự cảm
 source: content/E1-electricity-and-magnetism/11-inductance-ac/01-lac-inductance.md
-source_hash: "2076abb9"
+source_hash: "fb26ed37"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ $$ L = \frac{\Phi_B}{I} . $$ {#eq:lac-inductance}
 Nó phụ thuộc vào hình dạng và kích thước của cuộn dây, không phụ thuộc vào dòng điện. Đơn vị của nó là **henry**, $\qty{1}{H} = \qty{1}{Wb/A} = \qty{1}{V s/A}$.
 :::
 
-Đơn vị này được đặt theo tên Joseph Henry, người đã thấy hiệu ứng này năm 1832 [@henry1832]. Các cuộn dây trong điện tử học có độ tự cảm từ khoảng $\qty{1}{\mu H}$ đến khoảng $\qty{1}{H}$. Một lõi sắt làm độ tự cảm của một cuộn dây lớn hơn nhiều. Nó cũng làm từ thông tăng chậm hơn tỉ lệ với dòng điện khi dòng điện lớn (@sec:mmt-ferro), nên khi đó $L$ phụ thuộc vào $I$. Trong chương này, $L$ là một hằng số.
+Đơn vị này được đặt theo tên [Joseph Henry]{.idx key="Henry, Joseph"}, người đã thấy hiệu ứng này năm 1832 [@henry1832]. Các cuộn dây trong điện tử học có độ tự cảm từ khoảng $\qty{1}{\mu H}$ đến khoảng $\qty{1}{H}$. Một lõi sắt làm độ tự cảm của một cuộn dây lớn hơn nhiều. Nó cũng làm từ thông tăng chậm hơn tỉ lệ với dòng điện khi dòng điện lớn (@sec:mmt-ferro), nên khi đó $L$ phụ thuộc vào $I$. Trong chương này, $L$ là một hằng số.
 
 ## Điện áp của một cuộn dây
 
@@ -42,7 +42,7 @@ Dấu của điện áp giữa hai đầu một cuộn dây có dòng điện $I
 Khi dòng điện tăng, đầu mà nó đi vào có điện thế cao hơn, như ở một điện trở. Khi dòng điện giảm, đầu đó có điện thế thấp hơn, và cuộn dây đóng vai trò một nguồn điện. Một dòng điện không đổi, dù lớn đến đâu, không cho điện áp nào cả.
 
 ::: model mod:lac-ideal-inductor (Cuộn cảm lí tưởng) {lean="none: a model of a circuit part, defined by its equation"}
-Một cuộn cảm lí tưởng là một phần tử của mạch điện có độ tự cảm $L$, không có điện trở, không có điện dung, và không có từ trường bên ngoài nó. Điện áp giữa hai đầu nó là @eq:lac-inductor-voltage. Một cuộn dây thật là một cuộn cảm lí tưởng mắc nối tiếp với điện trở $R$ của dây quấn. Mô hình này sai ở tần số cao, nơi điện dung giữa các vòng dây có ảnh hưởng, và với một lõi sắt ở gần từ thông lớn nhất của nó.
+Một cuộn cảm lí tưởng là một phần tử của mạch điện có độ tự cảm $L$, không có điện trở, không có điện dung, và không có từ trường bên ngoài nó. Điện áp giữa hai đầu nó là @eq:lac-inductor-voltage. Một cuộn dây thật là một [cuộn cảm lí tưởng]{.idx key="cuộn cảm!lí tưởng"} mắc nối tiếp với điện trở $R$ của dây quấn. Mô hình này sai ở tần số cao, nơi điện dung giữa các vòng dây có ảnh hưởng, và với một lõi sắt ở gần từ thông lớn nhất của nó.
 :::
 
 @eq:lac-inductor-voltage có một hệ quả mạnh. Dòng điện trong một cuộn cảm không thể nhảy vọt. Một bước nhảy là một $\mathrm{d}I/\mathrm{d}t$ vô hạn, và nó cần một điện áp vô hạn. Mọi nguồn thật đều cho một điện áp hữu hạn, nên dòng điện của một cuộn dây thay đổi liên tục. Điều này trả lời phần đầu của câu hỏi của chương: một cuộn dây không cản trở dòng điện, nó cản trở sự thay đổi của dòng điện.
@@ -50,7 +50,7 @@ Một cuộn cảm lí tưởng là một phần tử của mạch điện có �
 ## Độ tự cảm của một ống dây
 
 ::: derivation der:lac-solenoid (Độ tự cảm của một ống dây dài)
-Một ống dây có $N$ vòng trên chiều dài $\ell$, và mỗi vòng có diện tích $A$. Khi ống dây dài, từ trường bên trong nó, ở xa hai đầu, là đều (Chương 8):
+Một [ống dây]{.idx sub="độ tự cảm của"} có $N$ vòng trên chiều dài $\ell$, và mỗi vòng có diện tích $A$. Khi ống dây dài, từ trường bên trong nó, ở xa hai đầu, là đều (Chương 8):
 $$ B = \frac{\mu_0 N I}{\ell} . $$
 Từ trường bên ngoài gần bằng không. Từ thông qua một vòng là $BA$, và từ thông qua cả $N$ vòng là
 $$ \Phi_B = NBA = \frac{\mu_0 N^2 A}{\ell}\,I . $$
@@ -60,7 +60,7 @@ $$ L = \frac{\mu_0 N^2 A}{\ell} . $$ {#eq:lac-solenoid}
 
 Độ tự cảm tăng theo $N^2$. Tăng gấp đôi số vòng trên cùng chiều dài, từ trường tăng gấp đôi, và nó đi qua số vòng gấp đôi. Đơn vị là đúng: $\mathrm{N/A^2}$ nhân $\mathrm{m^2/m}$ là $\mathrm{N\,m/A^2} = \mathrm{J/A^2}$, và $\mathrm{J/A^2} = \mathrm{V\,s/A} = \mathrm{H}$.
 
-Một cuộn dây ngắn có độ tự cảm nhỏ hơn giá trị của @eq:lac-solenoid. Gần hai đầu, từ trường yếu hơn, và một số đường sức đi ra qua thành bên của cuộn dây và không đi qua các vòng cuối. Năm 1909, Nagaoka đã tính hệ số hiệu chỉnh cho một cuộn dây quấn như một lớp dòng điện mỏng [@nagaoka1909]. @fig:lac-solenoid (b) vẽ hệ số đó theo tỉ số giữa đường kính $d$ và chiều dài $\ell$.
+Một cuộn dây ngắn có độ tự cảm nhỏ hơn giá trị của @eq:lac-solenoid. Gần hai đầu, từ trường yếu hơn, và một số đường sức đi ra qua thành bên của cuộn dây và không đi qua các vòng cuối. Năm 1909, [Nagaoka]{.idx key="Nagaoka, Hantaro"} đã tính hệ số hiệu chỉnh cho một cuộn dây quấn như một lớp dòng điện mỏng [@nagaoka1909]. @fig:lac-solenoid (b) vẽ hệ số đó theo tỉ số giữa đường kính $d$ và chiều dài $\ell$.
 
 ::: figure fig:lac-solenoid {fig=e1-11-solenoid width=1}
 (a) Một ống dây gồm $N$ vòng, chiều dài $\ell$ và đường kính $d$. (b) Hệ số Nagaoka: độ tự cảm của một cuộn dây có chiều dài hữu hạn chia cho @eq:lac-solenoid, theo $d/\ell$ trên thang logarit. Nó gần bằng 1 với một cuộn dây dài, bằng 0,920 tại $d/\ell = 0{,}2$, và 0,69 tại $d/\ell = 1$.
@@ -82,7 +82,7 @@ $$ L_\mathrm{c} = 0.920\,L = \qty{0.908}{mH} . $$
 
 ## Độ tự cảm của một cuộn dây hình xuyến
 
-Một cuộn dây hình xuyến là một ống dây được uốn thành một vòng, như trong @fig:lac-toroid. Các đường sức của nó là những vòng tròn bên trong vòng xuyến, và nó không có từ trường bên ngoài, nên mô hình cuộn cảm lí tưởng rất hợp với nó.
+Một [cuộn dây hình xuyến]{.idx sub="độ tự cảm của"} là một ống dây được uốn thành một vòng, như trong @fig:lac-toroid. Các đường sức của nó là những vòng tròn bên trong vòng xuyến, và nó không có từ trường bên ngoài, nên mô hình cuộn cảm lí tưởng rất hợp với nó.
 
 ::: figure fig:lac-toroid {fig=e1-11-toroid width=1}
 Một cuộn dây hình xuyến có tiết diện hình chữ nhật. (a) Nhìn từ trên xuống: $N$ vòng quấn đều quanh một vòng xuyến có bán kính trong $a$ và bán kính ngoài $b$. Một đường sức là một vòng tròn bên trong vòng xuyến (nét đứt). (b) Mặt cắt qua vòng xuyến: một hình chữ nhật từ $r = a$ tới $r = b$, chiều cao $h$, với một dải mỏng bề rộng $\mathrm{d}r$ tại bán kính $r$.

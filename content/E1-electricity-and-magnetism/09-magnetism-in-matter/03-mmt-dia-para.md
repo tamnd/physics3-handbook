@@ -2,13 +2,13 @@
 title: Diamagnetism and paramagnetism
 ---
 
-For most materials the susceptibility is tiny, and it can have either sign. @fig:mmt-chi-scale shows measured values. Bismuth, copper, water and most other substances have $\chi_m < 0$: their magnetization points against the field. Aluminium, platinum and oxygen have $\chi_m > 0$: their magnetization points along it. Iron is in another class, far off the scale.
+For most materials the susceptibility is tiny, and it can have either sign. @fig:mmt-chi-scale shows measured values. [Bismuth]{.idx key="bismuth"}, copper, water and most other substances have $\chi_m < 0$: their magnetization points against the field. Aluminium, platinum and oxygen have $\chi_m > 0$: their magnetization points along it. Iron is in another class, far off the scale.
 
 ::: figure fig:mmt-chi-scale {fig=e1-09-chi-scale width=1}
 The size of the susceptibility of some materials at room temperature, on a log scale. Above the line, paramagnetic materials ($\chi_m > 0$); below it, diamagnetic ones ($\chi_m < 0$). Liquid oxygen is at $-200$ °C. Values from [@griffiths2017], Table 6.1. The susceptibility of iron is of the order of $10^3$ or more and depends on the field.
 :::
 
-The sign decides the force. A material with $\chi_m > 0$ is pulled toward a strong field, and a material with $\chi_m < 0$ is pushed away from it. So the grape of @fig:mmt-opening, which is mostly water, moves away from the magnet. Of the objects of @fig:mmt-predict, the copper coin, the grape and the gold ring are pushed away and the aluminium is pulled, all so weakly that a thread hides the effect; only the iron clip jumps to the magnet. This section explains the two signs with the atoms of @sec:mmt-atoms, and then computes the force.
+The sign decides the force. A material with $\chi_m > 0$ is pulled toward a strong field, and a material with $\chi_m < 0$ is pushed away from it. So the [grape]{.idx sub="pushed by a magnet"} of @fig:mmt-opening, which is mostly water, moves away from the magnet. Of the objects of @fig:mmt-predict, the copper coin, the grape and the gold ring are pushed away and the aluminium is pulled, all so weakly that a thread hides the effect; only the iron clip jumps to the magnet. This section explains the two signs with the atoms of @sec:mmt-atoms, and then computes the force.
 
 ## Diamagnetism
 
@@ -48,11 +48,11 @@ An atom with unpaired electrons has a moment of its own, of about one Bohr magne
 How large is the net moment? At $\qty{1}{T}$ the energy $\mu_\mathrm{B} B$ of a moment of one Bohr magneton is $\qty{9.27e-24}{J}$, and at room temperature the thermal energy $k_\mathrm{B}T$ is $\qty{4.05e-21}{J}$, 440 times more. So the field wins only a little.
 
 ::: derivation der:mmt-curie (Curie's law)
-Thermal physics gives the chance that a system at the temperature $T$ is in a state of energy $U$: it is proportional to the Boltzmann factor $\mathrm{e}^{-U/(k_\mathrm{B}T)}$. Take a simple model in which each moment points either along $\mathbf{B}$, with $U = -mB$, or against it, with $U = +mB$. The chances of the two states are in the ratio $\mathrm{e}^{x} : \mathrm{e}^{-x}$, with $x = mB/(k_\mathrm{B}T)$. The mean moment along $\mathbf{B}$ is
+Thermal physics gives the chance that a system at the temperature $T$ is in a state of energy $U$: it is proportional to the [Boltzmann factor]{.idx} $\mathrm{e}^{-U/(k_\mathrm{B}T)}$. Take a simple model in which each moment points either along $\mathbf{B}$, with $U = -mB$, or against it, with $U = +mB$. The chances of the two states are in the ratio $\mathrm{e}^{x} : \mathrm{e}^{-x}$, with $x = mB/(k_\mathrm{B}T)$. The mean moment along $\mathbf{B}$ is
 $$ \langle m_z\rangle = m\,\frac{\mathrm{e}^{x} - \mathrm{e}^{-x}}{\mathrm{e}^{x} + \mathrm{e}^{-x}} = m\tanh x . $$
 For $x \ll 1$, as at room temperature, $\tanh x$ is close to $x$, and $\langle m_z\rangle = m^2 B/(k_\mathrm{B}T)$. Moments that can point in any direction give one third of this, because only one of the three directions in space is along the field (an exercise of this chapter works out the average). With $n$ moments per volume, $M = n\langle m_z\rangle$, and with $B \approx \mu_0 H$,
 $$ \chi_m = \frac{\mu_0 n m^2}{3k_\mathrm{B}T} = \frac{C}{T} . $$ {#eq:mmt-curie}
-The Curie constant $C = \mu_0 n m^2/(3k_\mathrm{B})$ depends on the material.
+The [Curie constant]{.idx} $C = \mu_0 n m^2/(3k_\mathrm{B})$ depends on the material.
 :::
 
 ::: law law:mmt-curie (Curie's law) {evidence=xp:mmt-curie lean="none: an empirical law; the evidence is the measurements of Curie and the later measurements on paramagnetic gases and salts"}
@@ -77,7 +77,7 @@ $$ \chi_m = \frac{\mu_0 n m^2}{3k_\mathrm{B}T} = 1.78 \times 10^{-6} . $$
 *Check.* The measured value is $1.9 \times 10^{-6}$ (@fig:mmt-chi-scale), 6 % more. The sign and the size are right.
 :::
 
-@fig:mmt-curie shows the law for oxygen in a closed bottle, where $n$ stays fixed when the temperature changes. Halve the absolute temperature and $\chi_m$ doubles. The plot of $1/\chi_m$ against $T$ is a straight line through the origin, the form in which such data are tested. Liquid oxygen has $\chi_m = 3.9 \times 10^{-3}$: it is much colder, and it has about 850 times more molecules per volume. A strong magnet can hold a stream of liquid oxygen between its poles.
+@fig:mmt-curie shows the law for oxygen in a closed bottle, where $n$ stays fixed when the temperature changes. Halve the absolute temperature and $\chi_m$ doubles. The plot of $1/\chi_m$ against $T$ is a straight line through the origin, the form in which such data are tested. Liquid oxygen has $\chi_m = 3.9 \times 10^{-3}$: it is much colder, and it has about 850 times more molecules per volume. A strong magnet can hold a stream of [liquid oxygen]{.idx} between its poles.
 
 ::: figure fig:mmt-curie {fig=e1-09-curie width=1}
 Curie's law for oxygen gas in a closed bottle, with $n = \qty{2.50e25}{m^{-3}}$ and $m = 2.83\,\mu_\mathrm{B}$. (a) $\chi_m$ against $T$. (b) $1/\chi_m$ against $T$: a straight line, which would pass through the origin. The curve and the line are the law; the dot is the one measured value at $\qty{293}{K}$ from [@griffiths2017].
@@ -107,7 +107,7 @@ $$ F = \frac{|\chi_m| A B_\mathrm{s}^2}{2\mu_0} = \qty{3.2e-5}{N} . $$
 The weight of a grape of $\qty{5}{g}$ is $\qty{0.049}{N}$, 1500 times more. A grape on a table does not move. But a grape on a straw balance on a pin, as in @fig:mmt-opening, turns with almost no friction, and the push of the magnet turns it slowly away. The lab of this chapter does this experiment.
 
 ::: example ex:mmt-frog (The field that floats a frog)
-In 1997 Berry and Geim floated a live frog in the bore of a magnet with a field of about $\qty{16}{T}$ at its centre [@berry1997]. A frog is mostly water. Find the value of $B\,\mathrm{d}B/\mathrm{d}z$ at which water floats.
+In 1997 [Berry]{.idx key="Berry, Michael"} and [Geim]{.idx key="Geim, Andre"} floated a live frog in the bore of a magnet with a field of about $\qty{16}{T}$ at its centre [@berry1997]. A [frog]{.idx sub="floating in a magnet"} is mostly water. Find the value of $B\,\mathrm{d}B/\mathrm{d}z$ at which water floats.
 
 *Estimate.* With $B$ of about $\qty{10}{T}$ and a fall to zero over about $\qty{0.1}{m}$, $B\,\mathrm{d}B/\mathrm{d}z$ is about $10 \times 10/0.1 = 10^3$ in $\mathrm{T^2/m}$.
 

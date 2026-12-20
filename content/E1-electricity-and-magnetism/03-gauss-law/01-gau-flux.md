@@ -2,7 +2,7 @@
 title: Flux
 ---
 
-Gauss's law is a statement about flux. Before we state it, we define flux and learn to compute it. The idea comes from a flow of water, so we start there.
+Gauss's law is a statement about flux. Before we state it, we define flux and learn to compute it. The idea comes from a [flow of water]{.idx key="flux!of a flow of water"}, so we start there.
 
 ## Water through a loop
 
@@ -21,26 +21,26 @@ The volume per second is the *flux* of the water through the loop. It depends on
 Nothing flows in an electric field. But the field is a vector at each point, as the velocity of the water is, and we can define the same quantity for it. We need one more tool, a vector that gives both the size of a flat surface and the way that it is turned.
 
 ::: definition def:gau-flux (Area vector and electric flux)
-The *area vector* of a flat surface of area $A$ is $\mathbf{A} = A\hat{\mathbf{n}}$, where $\hat{\mathbf{n}}$ is a unit vector at a right angle to the surface. The **electric flux** of a uniform field $\mathbf{E}$ through the surface is
+The *[area vector]{.idx}* of a flat surface of area $A$ is $\mathbf{A} = A\hat{\mathbf{n}}$, where $\hat{\mathbf{n}}$ is a unit vector at a right angle to the surface. The **electric flux** of a uniform field $\mathbf{E}$ through the surface is
 $$ \Phi_E = \mathbf{E}\cdot\mathbf{A} = EA\cos\theta , $$ {#eq:gau-flux-flat}
 where $\theta$ is the angle between $\mathbf{E}$ and $\hat{\mathbf{n}}$. For a curved surface, or a field that changes from point to point, cut the surface into small patches $\mathrm{d}A$ with normals $\hat{\mathbf{n}}$, and add their fluxes:
 $$ \Phi_E = \int_S \mathbf{E}\cdot\hat{\mathbf{n}}\,\mathrm{d}A . $$ {#eq:gau-flux}
 The SI unit of flux is $\mathrm{N\,m^2/C}$. Chapter 4 shows that it is the same as the volt metre, $\mathrm{V\,m}$.
 :::
 
-A surface has two sides, so $\hat{\mathbf{n}}$ can point to either side. For an open surface, such as a loop or a sheet, you choose one side and say which. With the other choice the flux changes its sign. @fig:gau-area-vector shows a flat patch and the graph of its flux against the angle. The flux is largest when the field crosses the patch at a right angle, zero when the field lies along the patch, and negative when the field crosses it from the other side.
+A surface has two sides, so $\hat{\mathbf{n}}$ can point to either side. For an [open surface]{.idx}, such as a loop or a sheet, you choose one side and say which. With the other choice the flux changes its sign. @fig:gau-area-vector shows a flat patch and the graph of its flux against the angle. The flux is largest when the field crosses the patch at a right angle, zero when the field lies along the patch, and negative when the field crosses it from the other side.
 
 ::: figure fig:gau-area-vector {fig=e1-03-area-vector width=1 interactive=flux-tilt}
 (a) A flat patch of area $A$ in a uniform field $\mathbf{E}$, with its normal $\hat{\mathbf{n}}$ at the angle $\theta$ to the field. (b) The flux through the patch, as a fraction of $EA$, against $\theta$. It is positive for $\theta < 90°$ and negative for $\theta > 90°$. On the site you can turn the patch and read the flux.
 :::
 
-@eq:gau-flux is a surface integral, as in math3:N2, Chapter 14. Only the part of $\mathbf{E}$ along the normal counts. The part along the surface slides past it and does not cross it. In this chapter you rarely need to compute a hard surface integral. Either the field is constant on the surface and the integral is a product, or a symmetry does the work.
+@eq:gau-flux is a [surface integral]{.idx}, as in math3:N2, Chapter 14. Only the part of $\mathbf{E}$ along the normal counts. The part along the surface slides past it and does not cross it. In this chapter you rarely need to compute a hard surface integral. Either the field is constant on the surface and the integral is a product, or a symmetry does the work.
 
 A picture helps to see flux. Draw the field lines so that the number of lines that cross a small area at a right angle to the field is in proportion to $E$, as in Chapter 2. Then the flux through a surface is in proportion to the number of lines that cross it, with lines that cross in the direction of $\hat{\mathbf{n}}$ counted as plus and the others as minus.
 
 ## Closed surfaces
 
-A *closed surface* has an inside and an outside, as a sphere, a cube or the skin of a potato has. For a closed surface we always take the outward normal. So the flux is positive where the field goes out and negative where it comes in, and the integral over the whole surface,
+A *[closed surface]{.idx}* has an inside and an outside, as a sphere, a cube or the skin of a potato has. For a closed surface we always take the outward normal. So the flux is positive where the field goes out and negative where it comes in, and the integral over the whole surface,
 $$ \Phi_E = \oint_S \mathbf{E}\cdot\hat{\mathbf{n}}\,\mathrm{d}A , $$
 counts what leaves minus what enters. The circle on the integral sign says that the surface is closed. @fig:gau-closed-sign shows a closed surface in a uniform field. Every line that enters the surface on the left leaves it on the right, so the negative and the positive parts cancel.
 

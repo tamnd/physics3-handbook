@@ -2,7 +2,7 @@
 title: Equipotentials and the gradient
 ---
 
-A map of a mountain shows contour lines, each at one height. Where the lines are close together the slope is steep, and water runs downhill across them at a right angle. A map of the potential works in the same way. In this section we draw such maps and read the field from them.
+A map of a mountain shows [contour lines]{.idx key="contour line"}, each at one height. Where the lines are close together the slope is steep, and water runs downhill across them at a right angle. A map of the potential works in the same way. In this section we draw such maps and read the field from them.
 
 ## Equipotentials
 
@@ -30,7 +30,7 @@ The equipotentials (dashed) and the field lines (solid) of a dipole, computed fr
 (a) Two equal positive charges. Midway between them the field is zero, and the equipotential through that point crosses itself in the shape of an X. (b) Charges $+2q$ and $-q$. A closed equipotential, $V = 0$, surrounds $-q$. Far away the equipotentials become circles round the pair, as for one charge $+q$.
 :::
 
-Two parallel plates with charges $+Q$ and $-Q$ make a simple and useful field, @fig:pot-eq-plates. Between the plates the equipotentials are planes parallel to the plates, at equal distances for equal steps of $V$, so the field there is uniform. Near the edges the equipotentials bulge out, and outside the plates the field is weak.
+Two [parallel plates]{.idx} with charges $+Q$ and $-Q$ make a simple and useful field, @fig:pot-eq-plates. Between the plates the equipotentials are planes parallel to the plates, at equal distances for equal steps of $V$, so the field there is uniform. Near the edges the equipotentials bulge out, and outside the plates the field is weak.
 
 ::: figure fig:pot-eq-plates {fig=e1-04-eq-plates width=1}
 A cut through two long parallel plates with equal and opposite charges, computed from the potentials of many thin strips of charge. Between the plates the equipotentials (dashed) are straight and evenly spaced, and the field lines (solid) are straight: the field is uniform. At the edges the lines bow out, and a small part of the field leaks outside.

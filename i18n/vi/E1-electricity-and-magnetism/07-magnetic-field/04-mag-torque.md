@@ -1,7 +1,7 @@
 ---
 title: Mômen lực tác dụng lên một vòng dây
 source: content/E1-electricity-and-magnetism/07-magnetic-field/04-mag-torque.md
-source_hash: "47df5e88"
+source_hash: "982202f6"
 translator: agent
 reviewed_by: ""
 ---
@@ -56,7 +56,7 @@ Diện tích là $A = \qty{6.0e-4}{m^2}$, nên $m = NIA = 100 \times \qty{0.50}{
 
 ## Động cơ điện
 
-Một cuộn dây trong từ trường quay cho tới khi $\mathbf{m}$ hướng theo $\mathbf{B}$, rồi dừng lại. Để nó tiếp tục quay, hãy đổi chiều dòng điện mỗi lần cuộn dây đi qua vị trí này. Khi đó $\mathbf{m}$ đổi chiều và hướng ngược với $\mathbf{B}$, và mômen lực tiếp tục làm quay cuộn dây theo cùng một chiều. Một động cơ điện một chiều làm việc này bằng một **bộ góp**, một vành khuyên được cắt thành hai nửa và quay cùng với cuộn dây (@fig:mag-motor). Hai tiếp điểm cố định, gọi là chổi than, ép lên hai nửa vành. Sau mỗi nửa vòng quay, mỗi chổi than chuyển từ nửa vành này sang nửa vành kia, và dòng điện trong cuộn dây đổi chiều.
+Một cuộn dây trong từ trường quay cho tới khi $\mathbf{m}$ hướng theo $\mathbf{B}$, rồi dừng lại. Để nó tiếp tục quay, hãy đổi chiều dòng điện mỗi lần cuộn dây đi qua vị trí này. Khi đó $\mathbf{m}$ đổi chiều và hướng ngược với $\mathbf{B}$, và mômen lực tiếp tục làm quay cuộn dây theo cùng một chiều. Một [động cơ điện một chiều]{.idx key="động cơ điện!một chiều"} làm việc này bằng một **bộ góp**, một vành khuyên được cắt thành hai nửa và quay cùng với cuộn dây (@fig:mag-motor). Hai tiếp điểm cố định, gọi là chổi than, ép lên hai nửa vành. Sau mỗi nửa vòng quay, mỗi chổi than chuyển từ nửa vành này sang nửa vành kia, và dòng điện trong cuộn dây đổi chiều.
 
 ::: figure fig:mag-motor {fig=e1-07-motor width=0.95 interactive=dc-motor}
 (a) Một động cơ điện một chiều có một cuộn dây giữa hai cực của một nam châm. Hai đầu cuộn dây nối với hai nửa của một vành khuyên bị cắt đôi, tức là bộ góp, và hai chổi than nối nó với một bộ pin. (b) Mômen lực tác dụng lên cuộn dây khi nó quay, tính theo đơn vị $mB$. Không có bộ góp (nét đứt), mômen lực đổi dấu sau mỗi nửa vòng và cuộn dây chỉ lắc qua lắc lại. Có bộ góp (nét liền), mômen lực chỉ có một dấu, và giá trị trung bình của nó trong một vòng là $(2/\pi)mB$.
@@ -74,7 +74,7 @@ Mômen lực trung bình là $(2/\pi)mB = (2/\pi) \times \qty{6.0e-3}{N m} = \qt
 
 Mômen lực tác dụng lên một cuộn dây cũng dùng để đo dòng điện. Trong một **điện kế** khung quay, một cuộn dây nhẹ treo giữa hai cực cong của một nam châm, với một lõi sắt non hình trụ bên trong cuộn dây (@fig:mag-galvanometer). Từ trường trong khe hướng dọc theo bán kính ở mọi nơi, nên mặt phẳng của cuộn dây luôn nằm dọc theo $\mathbf{B}$ khi cuộn dây quay, và mômen lực bằng $NIAB$ ở mọi góc. Một lò xo xoắn ốc mảnh quay cuộn dây trở lại với mômen lực $k_\mathrm{t}\varphi$, trong đó $\varphi$ là góc quay và $k_\mathrm{t}$ là hằng số xoắn của lò xo. Cuộn dây dừng lại ở vị trí mà hai mômen lực bằng nhau:
 $$ \varphi = \frac{NAB}{k_\mathrm{t}}\,I . $$ {#eq:mag-galvanometer}
-Góc quay tỉ lệ với cường độ dòng điện, nên thang đo của dụng cụ là thang tuyến tính. Các ampe kế và vôn kế của thế kỉ hai mươi là những điện kế có một điện trở mắc song song hoặc nối tiếp (Chương 6). Một đồng hồ vạn năng số đo điện áp bằng mạch điện tử thay vào đó, nhưng khung quay vẫn có mặt trong nhiều đồng hồ đo gắn trên bảng điều khiển.
+Góc quay tỉ lệ với cường độ dòng điện, nên thang đo của dụng cụ là thang tuyến tính. Các [ampe kế]{.idx} và [vôn kế]{.idx} của thế kỉ hai mươi là những điện kế có một điện trở mắc song song hoặc nối tiếp (Chương 6). Một đồng hồ vạn năng số đo điện áp bằng mạch điện tử thay vào đó, nhưng khung quay vẫn có mặt trong nhiều đồng hồ đo gắn trên bảng điều khiển.
 
 ::: figure fig:mag-galvanometer {fig=e1-07-galvanometer width=0.6}
 Một điện kế khung quay nhìn dọc theo trục của cuộn dây. Hai cực N và S có dạng cong, và một lõi sắt non hình trụ lấp đầy bên trong cuộn dây, nên từ trường trong khe hướng dọc theo bán kính. Hai cạnh của cuộn dây luôn vuông góc với $\mathbf{B}$, và các lực tác dụng lên chúng tạo ra mômen lực $NIAB$ ở mọi góc. Một lò xo, không được vẽ, quay cuộn dây trở lại.
@@ -96,7 +96,7 @@ trong đó $L = m_\mathrm{e}vr$ là mômen động lượng của electron. Đi�
 Một electron trên một đường tròn. Vận tốc $\mathbf{v}$ của nó đi quanh đường tròn theo một chiều, và dòng điện $I$ đi theo chiều kia vì điện tích âm. Mômen động lượng $\mathbf{L}$ hướng lên, và mômen từ $\mathbf{m}$ hướng xuống.
 :::
 
-Hình ảnh này là một mô hình, và cơ học lượng tử làm thay đổi nó, nhưng nó cho đúng độ lớn. Trong mẫu Bohr của nguyên tử hiđrô, mômen động lượng là $L = \hbar$, và mômen là $e\hbar/(2m_\mathrm{e}) = \const[4]{mu_B}$, gọi là magneton Bohr. Mômen của các nguyên tử có độ lớn cỡ này. Electron cũng có một mômen riêng của nó, gần bằng một magneton Bohr, mà không thể hình dung như một vòng dây. Chương 9 dùng các mômen này để giải thích vì sao sắt có từ tính.
+Hình ảnh này là một mô hình, và cơ học lượng tử làm thay đổi nó, nhưng nó cho đúng độ lớn. Trong mẫu Bohr của nguyên tử hiđrô, mômen động lượng là $L = \hbar$, và mômen là $e\hbar/(2m_\mathrm{e}) = \const[4]{mu_B}$, gọi là [magneton Bohr]{.idx}. Mômen của các nguyên tử có độ lớn cỡ này. Electron cũng có một mômen riêng của nó, gần bằng một magneton Bohr, mà không thể hình dung như một vòng dây. Chương 9 dùng các mômen này để giải thích vì sao sắt có từ tính.
 
 ::: check chk:mag-torque
 1. Một vòng dây nằm phẳng trên mặt bàn, với dòng điện chạy ngược chiều kim đồng hồ khi nhìn từ trên xuống. Mômen $\mathbf{m}$ của nó hướng về phía nào?

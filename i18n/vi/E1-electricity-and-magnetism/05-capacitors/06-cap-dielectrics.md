@@ -1,17 +1,17 @@
 ---
 title: Điện môi
 source: content/E1-electricity-and-magnetism/05-capacitors/06-cap-dielectrics.md
-source_hash: "c474434b"
+source_hash: "4a9eb9de"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
 
-Năm 1837, Michael Faraday làm hai tụ điện giống nhau, mỗi tụ gồm một quả cầu kim loại nằm trong một vỏ cầu kim loại. Ông lấp khoảng trống của một tụ bằng sen-lắc, thủy tinh hoặc lưu huỳnh, còn tụ kia để không khí. Rồi ông chia một điện tích cho hai tụ. Tụ có chất cách điện luôn nhận nhiều điện tích hơn ở cùng một hiệu điện thế [@faraday1838]. Chất cách điện trong một tụ điện được gọi là **điện môi**.
+Năm 1837, [Michael Faraday]{.idx key="Faraday, Michael"} làm hai tụ điện giống nhau, mỗi tụ gồm một quả cầu kim loại nằm trong một vỏ cầu kim loại. Ông lấp khoảng trống của một tụ bằng sen-lắc, thủy tinh hoặc lưu huỳnh, còn tụ kia để không khí. Rồi ông chia một điện tích cho hai tụ. Tụ có chất cách điện luôn nhận nhiều điện tích hơn ở cùng một hiệu điện thế [@faraday1838]. Chất cách điện trong một tụ điện được gọi là **điện môi**.
 
 ::: definition def:cap-kappa (Hằng số điện môi)
 Một điện môi lấp đầy khoảng giữa các vật dẫn làm điện dung tăng lên một số lần $\kappa$, gọi là **hằng số điện môi** của nó:
 $$ C = \kappa C_0 , $$ {#eq:cap-kappa}
-trong đó $C_0$ là điện dung khi giữa các vật dẫn là chân không. $\kappa$ không có đơn vị. Nó còn được gọi là độ điện thẩm tương đối.
+trong đó $C_0$ là điện dung khi giữa các vật dẫn là chân không. $\kappa$ không có đơn vị. Nó còn được gọi là [độ điện thẩm tương đối]{.idx}.
 :::
 
 Với không khí, $\kappa$ bằng 1,0006, nên không khí gần như chân không, còn với phần lớn chất dẻo, $\kappa$ nằm trong khoảng từ 2 đến 4. Khi điện tích không đổi, @eq:cap-kappa cho thấy hiệu điện thế giảm $\kappa$ lần, nên điện trường trong điện môi cũng giảm $\kappa$ lần. Tại sao một chất cách điện lại làm yếu điện trường? Câu trả lời nằm ở các phân tử của nó.
@@ -20,7 +20,7 @@ Với không khí, $\kappa$ bằng 1,0006, nên không khí gần như chân kh�
 
 Một phân tử trung hòa về điện, nhưng nó có các hạt nhân mang điện dương và các electron mang điện âm, và điện trường đẩy chúng theo hai chiều ngược nhau (@fig:cap-molecules). Trong một **phân tử không phân cực**, như $\mathrm{CCl_4}$ hay benzen, tâm của các electron và tâm của các hạt nhân trùng nhau. Điện trường kéo đám mây electron lệch một chút ngược chiều điện trường và đẩy các hạt nhân lệch một chút theo chiều điện trường. Phân tử trở thành một lưỡng cực nhỏ dọc theo điện trường, với mômen tỉ lệ với $E$.
 
-Một **phân tử phân cực**, như phân tử nước, có sẵn một mômen lưỡng cực riêng, với nước là $p = \qty{6.2e-30}{C m}$. Khi không có điện trường, các phân tử hướng theo mọi phía, và các mômen của chúng triệt tiêu nhau. Điện trường làm mỗi phân tử quay về phía $\mathbf{E}$ với mômen lực $\mathbf{p}\times\mathbf{E}$ (@eq:efl-dipole-torque), nhưng các va chạm của chuyển động nhiệt lại làm chúng quay đi.
+Một **phân tử phân cực**, như phân tử nước, có sẵn một mômen lưỡng cực riêng, với nước là $p = \qty{6.2e-30}{C m}$. Khi không có điện trường, các phân tử hướng theo mọi phía, và các mômen của chúng triệt tiêu nhau. Điện trường làm mỗi phân tử quay về phía $\mathbf{E}$ với mômen lực $\mathbf{p}\times\mathbf{E}$ (@eq:efl-dipole-torque), nhưng các va chạm của [chuyển động nhiệt]{.idx} lại làm chúng quay đi.
 
 ::: figure fig:cap-molecules {fig=e1-05-molecules width=1 interactive=molecules-align}
 (a) Một phân tử không phân cực, khi không có điện trường và khi ở trong điện trường $\mathbf{E}$. Điện trường làm đám mây electron (phần tô màu) dịch ngược chiều $\mathbf{E}$ và hạt nhân dịch theo chiều $\mathbf{E}$, và phân tử có một mômen lưỡng cực nhỏ $\mathbf{p}$ dọc theo $\mathbf{E}$ (độ dịch chuyển được vẽ lớn hơn nhiều so với thực tế). (b) Các phân tử phân cực, mỗi phân tử có mômen riêng, khi không có điện trường và khi ở trong điện trường. Điện trường làm chúng quay về phía $\mathbf{E}$, nhưng chuyển động nhiệt giữ phần lớn chúng lệch xa hướng đó; tính trung bình, các mômen cộng lại thành một phần nhỏ dọc theo $\mathbf{E}$.
@@ -36,7 +36,7 @@ Cả hai loại phân tử đều cho một mômen lưỡng cực dọc theo $\m
 Hằng số điện môi của mười một chất lỏng tinh khiết ở 25 °C, trên thang logarit, lấy từ các bảng của Cục Tiêu chuẩn Quốc gia Hoa Kỳ [@maryott1951]. Cột màu xám: các chất lỏng có phân tử không phân cực. Cột có màu: các chất lỏng có phân tử phân cực.
 :::
 
-Nước có $\kappa = 78{,}5$ ở 25 °C. Hai ion trong nước hút nhau với một lực nhỏ hơn $\kappa$ lần so với trong chân không, vì các phân tử nước quanh mỗi ion quay về phía nó và che bớt một phần điện tích của nó. Đó là lí do muối tan trong nước mà không tan trong xăng.
+[Nước]{.idx key="nước" sub="hằng số điện môi của"} có $\kappa = 78{,}5$ ở 25 °C. Hai ion trong nước hút nhau với một lực nhỏ hơn $\kappa$ lần so với trong chân không, vì các phân tử nước quanh mỗi ion quay về phía nó và che bớt một phần điện tích của nó. Đó là lí do [muối tan]{.idx key="muối!tan trong nước"} trong nước mà không tan trong xăng.
 
 ## Sự phân cực và điện tích liên kết
 
@@ -114,7 +114,7 @@ Năng lượng của một tụ điện có điện môi là $\tfrac12 CV^2$ v�
 
 ## Sự đánh thủng
 
-Một điện môi chỉ cách điện khi điện trường chưa vượt quá một giá trị, gọi là **độ bền điện** của nó. Vượt quá giá trị đó, một tia lửa điện xuyên qua chất. Trong chất khí, số ít electron tự do nhận đủ năng lượng giữa hai lần va chạm để giải phóng thêm các electron khác. Với không khí, giá trị này vào khoảng \qty{3e6}{V/m}, chính là $E_\mathrm{b}$ của @eq:pot-sphere-limit, và không khí tự phục hồi sau tia lửa. Chất rắn thì giữ lại hư hỏng. Vì thế trên vỏ mỗi tụ điện có ghi hiệu điện thế định mức, thấp hơn hiệu điện thế làm lớp màng của nó bị đánh thủng. Một tụ hóa nối ngược cực cũng có thể bị hỏng.
+Một điện môi chỉ cách điện khi điện trường chưa vượt quá một giá trị, gọi là **độ bền điện** của nó. Vượt quá giá trị đó, một tia lửa điện xuyên qua chất. Trong chất khí, số ít electron tự do nhận đủ năng lượng giữa hai lần va chạm để giải phóng thêm các electron khác. Với không khí, giá trị này vào khoảng \qty{3e6}{V/m}, chính là $E_\mathrm{b}$ của @eq:pot-sphere-limit, và không khí tự phục hồi sau tia lửa. Chất rắn thì giữ lại hư hỏng. Vì thế trên vỏ mỗi tụ điện có ghi [hiệu điện thế định mức]{.idx key="tụ điện!hiệu điện thế định mức của"}, thấp hơn hiệu điện thế làm lớp màng của nó bị đánh thủng. Một [tụ hóa]{.idx} nối ngược cực cũng có thể bị hỏng.
 
 @est:pot-storm-energy đã cho thấy điện trường của không khí ở ngưỡng đánh thủng chứa nhiều nhất khoảng \qty{40}{J/m^3}. Một màng chất rắn thường chịu được điện trường lớn hơn nhiều lần so với không khí, và cho phép hai bản đặt gần nhau hơn. Một điện môi chứa $\tfrac12\kappa\varepsilon_0E^2$ trên một đơn vị thể tích, nên một màng vừa có $\kappa$ lớn vừa có độ bền điện lớn sẽ tích trữ được nhiều năng lượng nhất trong một thể tích cho trước.
 

@@ -1,7 +1,7 @@
 ---
 title: Nguyên tử là những nam châm
 source: content/E1-electricity-and-magnetism/09-magnetism-in-matter/01-mmt-atoms.md
-source_hash: "ad075341"
+source_hash: "f6d3bd9f"
 translator: agent:e1ch03
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ Một electron trên một quỹ đạo tròn bán kính $r$ quanh hạt nhân. 
 :::
 
 ::: example ex:mmt-bohr (Mômen từ của electron trong mẫu Bohr)
-Trong mẫu Bohr của nguyên tử hiđrô, electron chuyển động trên một đường tròn bán kính $a_0 = \qty{5.29e-11}{m}$ với tốc độ $v = \alpha c = \qty{2.19e6}{m/s}$. Tìm cường độ dòng điện, mômen từ và mômen động lượng.
+Trong [mẫu Bohr]{.idx} của nguyên tử hiđrô, electron chuyển động trên một đường tròn bán kính $a_0 = \qty{5.29e-11}{m}$ với tốc độ $v = \alpha c = \qty{2.19e6}{m/s}$. Tìm cường độ dòng điện, mômen từ và mômen động lượng.
 
 *Ước lượng.* Electron đi một vòng khoảng $10^6/10^{-10} = 10^{16}$ lần mỗi giây, nên dòng điện khoảng $10^{-19} \times 10^{16} = 10^{-3}$ tính bằng ampe. Diện tích khoảng $10^{-20}$ tính bằng mét vuông, và mômen từ khoảng $10^{-23}$ tính bằng $\mathrm{A\,m^2}$.
 
@@ -39,7 +39,7 @@ Mômen động lượng là
 $$ L = m_\mathrm{e} v a_0 = \qty{1.055e-34}{J.s} , $$
 bằng $\hbar$, đơn vị mômen động lượng của vật lí lượng tử.
 
-*Kiểm tra.* Với $L = \hbar$, @eq:mmt-gyro cho $m = e\hbar/(2m_\mathrm{e})$. Đây là một hằng số của tự nhiên, magneton Bohr:
+*Kiểm tra.* Với $L = \hbar$, @eq:mmt-gyro cho $m = e\hbar/(2m_\mathrm{e})$. Đây là một hằng số của tự nhiên, [magneton Bohr]{.idx}:
 $$ \mu_\mathrm{B} = \frac{e\hbar}{2m_\mathrm{e}} = \qty{9.274e-24}{A.m^2} , $$ {#eq:mmt-bohr-magneton}
 bằng giá trị của $m$ ở trên.
 :::
@@ -48,17 +48,17 @@ Một dòng điện một miliampe trong một vòng rộng một phần mười
 
 ## Spin
 
-Mô hình quỹ đạo chưa phải là toàn bộ câu chuyện. Bản thân electron có một mômen động lượng, gọi là spin, có độ lớn $\hbar/2$ dọc theo bất kì trục nào mà ta đo nó, và một mômen từ gần như đúng bằng một magneton Bohr (chính xác hơn là $1{,}00116\,\mu_\mathrm{B}$). Với spin, tỉ số giữa mômen từ và mômen động lượng gấp đôi tỉ số của @eq:mmt-gyro. Spin không phải là một quả cầu nhỏ đang quay. Một quả cầu có khối lượng của electron và bán kính $\qty{2.8e-15}{m}$, lớn hơn nhiều so với giới hạn trên mà các thí nghiệm đặt ra cho kích thước của electron, sẽ cần tốc độ ở bề mặt khoảng $\qty{5e10}{m/s}$, gấp 170 lần tốc độ ánh sáng, để có mômen động lượng $\hbar/2$. Q1 Vật lí hiện đại trình bày về spin. Ở đây ta coi nó là một sự thật mà thí nghiệm dưới đây cho thấy.
+Mô hình quỹ đạo chưa phải là toàn bộ câu chuyện. Bản thân electron có một mômen động lượng, gọi là spin, có độ lớn $\hbar/2$ dọc theo bất kì trục nào mà ta đo nó, và một mômen từ gần như đúng bằng một magneton Bohr (chính xác hơn là $1{,}00116\,\mu_\mathrm{B}$). Với spin, tỉ số giữa mômen từ và mômen động lượng gấp đôi tỉ số của @eq:mmt-gyro. [Spin]{.idx key="spin"} không phải là một quả cầu nhỏ đang quay. Một quả cầu có khối lượng của electron và bán kính $\qty{2.8e-15}{m}$, lớn hơn nhiều so với giới hạn trên mà các thí nghiệm đặt ra cho kích thước của electron, sẽ cần tốc độ ở bề mặt khoảng $\qty{5e10}{m/s}$, gấp 170 lần tốc độ ánh sáng, để có mômen động lượng $\hbar/2$. Q1 Vật lí hiện đại trình bày về spin. Ở đây ta coi nó là một sự thật mà thí nghiệm dưới đây cho thấy.
 
 ::: experiment xp:mmt-stern-gerlach (Thí nghiệm của Stern và Gerlach)
-Năm 1922, Gerlach và Stern cho một chùm hẹp các nguyên tử bạc từ một lò nung đi qua một từ trường rất không đều: một cực là một cạnh sắc và cực kia là một mặt phẳng có rãnh [@gerlach1922]. Trong từ trường như thế, một nguyên tử có thành phần mômen $m_z$ dọc theo từ trường chịu lực $F_z = m_z\,\mathrm{d}B_z/\mathrm{d}z$, vì năng lượng $U = -\mathbf{m}\cdot\mathbf{B}$ của nó (Chương 7) thay đổi theo $z$. Nếu mômen của các nguyên tử hướng theo mọi phương, các giá trị của $m_z$ sẽ lấp đầy một khoảng, và chùm tia sẽ toả thành một dải rộng trên tấm kính. Thay vào đó, chùm tia tách thành hai vết riêng biệt. Mômen của một nguyên tử bạc dọc theo từ trường chỉ có hai giá trị, $+\mu_\mathrm{B}$ và $-\mu_\mathrm{B}$, trong phạm vi độ bất định của thí nghiệm.
+Năm 1922, Gerlach và Stern cho một chùm hẹp các nguyên tử bạc từ một lò nung đi qua một từ trường rất không đều: một cực là một cạnh sắc và cực kia là một mặt phẳng có rãnh [@gerlach1922]. Trong từ trường như thế, một nguyên tử có thành phần mômen $m_z$ dọc theo từ trường chịu lực $F_z = m_z\,\mathrm{d}B_z/\mathrm{d}z$, vì năng lượng $U = -\mathbf{m}\cdot\mathbf{B}$ của nó (Chương 7) thay đổi theo $z$. Nếu mômen của các nguyên tử hướng theo mọi phương, các giá trị của $m_z$ sẽ lấp đầy một khoảng, và chùm tia sẽ toả thành một dải rộng trên tấm kính. Thay vào đó, chùm tia tách thành hai vết riêng biệt. Mômen của một [nguyên tử bạc]{.idx key="thí nghiệm Stern-Gerlach"} dọc theo từ trường chỉ có hai giá trị, $+\mu_\mathrm{B}$ và $-\mu_\mathrm{B}$, trong phạm vi độ bất định của thí nghiệm.
 :::
 
 ::: figure fig:mmt-stern-gerlach {fig=e1-09-stern-gerlach width=1}
 (a) Thí nghiệm của Stern và Gerlach: các nguyên tử bạc từ một lò nung đi qua một khe rồi qua từ trường giữa một cực bắc sắc nhọn và một cực nam có rãnh, nơi từ trường tăng về phía cạnh sắc. Chùm tia tách làm hai. (b) Vết trên tấm kính: một mômen cổ điển với hướng bất kì sẽ cho một mảng đặc; thí nghiệm cho hai đường riêng biệt chỉ gặp nhau ở hai đầu, nơi gradien của từ trường nhỏ. Hình vẽ không theo tỉ lệ.
 :::
 
-Một nguyên tử bạc có 47 electron. Mômen của nó là mômen của spin của một electron, vì 46 electron còn lại triệt tiêu nhau từng cặp. Đây là quy tắc cho mọi nguyên tử. Trong một lớp đầy, mỗi electron có một electron bạn có spin ngược và chuyển động quỹ đạo ngược, và cặp đó không có mômen. Chỉ các electron trong những lớp chưa đầy mới có thể cho nguyên tử một mômen. @fig:mmt-shells cho thấy ba trường hợp. Heli không có mômen. Natri có một electron không ghép cặp, và mômen của nó khoảng $\mu_\mathrm{B}$. Một nguyên tử sắt tự do có sáu electron trong lớp $3d$, lớp có chỗ cho mười electron. Năm electron vào với một chiều spin và một electron với chiều kia, nên bốn electron không ghép cặp, và nguyên tử có mômen khoảng $4\,\mu_\mathrm{B}$.
+Một nguyên tử bạc có 47 electron. Mômen của nó là mômen của spin của một electron, vì 46 electron còn lại triệt tiêu nhau từng cặp. Đây là quy tắc cho mọi nguyên tử. Trong một [lớp đầy]{.idx}, mỗi electron có một electron bạn có spin ngược và chuyển động quỹ đạo ngược, và cặp đó không có mômen. Chỉ các electron trong những lớp chưa đầy mới có thể cho nguyên tử một mômen. @fig:mmt-shells cho thấy ba trường hợp. Heli không có mômen. Natri có một [electron không ghép cặp]{.idx}, và mômen của nó khoảng $\mu_\mathrm{B}$. Một nguyên tử sắt tự do có sáu electron trong lớp $3d$, lớp có chỗ cho mười electron. Năm electron vào với một chiều spin và một electron với chiều kia, nên bốn electron không ghép cặp, và nguyên tử có mômen khoảng $4\,\mu_\mathrm{B}$.
 
 ::: figure fig:mmt-shells {fig=e1-09-shells}
 Các electron ngoài cùng của ba nguyên tử tự do, mỗi ô là một quỹ đạo và mỗi mũi tên là một electron với spin của nó. Heli: một cặp, không có mômen. Natri: một electron không ghép cặp, mômen khoảng một magneton Bohr. Sắt: sáu electron trong năm quỹ đạo $3d$, nên bốn electron không ghép cặp.
@@ -68,7 +68,7 @@ Các electron ngoài cùng của ba nguyên tử tự do, mỗi ô là một qu�
 
 ## Từ trường của một lưỡng cực từ
 
-Một vòng dòng điện nhỏ, và do đó một nguyên tử hay một nam châm nhỏ, là một lưỡng cực từ. @sec:bsv-biot-savart đã tìm từ trường ở xa của nó, và ở đây chỉ cần các kết quả. Trên trục, tại khoảng cách $z$, @eq:bsv-dipole-axis cho
+Một vòng dòng điện nhỏ, và do đó một nguyên tử hay một nam châm nhỏ, là một [lưỡng cực từ]{.idx sub="nguyên tử là"}. @sec:bsv-biot-savart đã tìm từ trường ở xa của nó, và ở đây chỉ cần các kết quả. Trên trục, tại khoảng cách $z$, @eq:bsv-dipole-axis cho
 $$ B = \frac{\mu_0 m}{2\pi z^3} . $$ {#eq:mmt-dipole-axis}
 Tại khoảng cách $r$ theo một hướng bất kì, @eq:bsv-dipole viết dưới dạng vectơ là
 $$ \mathbf{B} = \frac{\mu_0}{4\pi r^3}\left[3(\mathbf{m}\cdot\hat{\mathbf{r}})\,\hat{\mathbf{r}} - \mathbf{m}\right] . $$ {#eq:mmt-dipole-field}

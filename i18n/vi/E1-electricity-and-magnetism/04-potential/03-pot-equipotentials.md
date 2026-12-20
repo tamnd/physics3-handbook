@@ -1,12 +1,12 @@
 ---
 title: Mặt đẳng thế và gradient
 source: content/E1-electricity-and-magnetism/04-potential/03-pot-equipotentials.md
-source_hash: "5541cec5"
+source_hash: "7152804c"
 translator: agent
 reviewed_by: ""
 ---
 
-Bản đồ địa hình của một ngọn núi có các đường đồng mức, mỗi đường ứng với một độ cao. Chỗ nào các đường nằm sát nhau thì sườn dốc, và nước chảy xuống dốc, cắt các đường ấy theo góc vuông. Bản đồ của điện thế cũng như vậy. Trong mục này ta vẽ những bản đồ như thế và đọc điện trường từ chúng.
+Bản đồ địa hình của một ngọn núi có các [đường đồng mức]{.idx}, mỗi đường ứng với một độ cao. Chỗ nào các đường nằm sát nhau thì sườn dốc, và nước chảy xuống dốc, cắt các đường ấy theo góc vuông. Bản đồ của điện thế cũng như vậy. Trong mục này ta vẽ những bản đồ như thế và đọc điện trường từ chúng.
 
 ## Mặt đẳng thế
 
@@ -34,7 +34,7 @@ Các đường đẳng thế (nét đứt) và các đường sức (nét liền
 (a) Hai điện tích dương bằng nhau. Tại trung điểm giữa chúng điện trường bằng không, và đường đẳng thế đi qua điểm đó tự cắt chính nó thành hình chữ X. (b) Hai điện tích $+2q$ và $-q$. Một đường đẳng thế khép kín, $V = 0$, bao quanh $-q$. Ở xa, các đường đẳng thế trở thành những đường tròn bao quanh cả cặp, như của một điện tích $+q$ duy nhất.
 :::
 
-Hai bản phẳng song song mang điện tích $+Q$ và $-Q$ tạo ra một điện trường đơn giản và hữu ích, @fig:pot-eq-plates. Giữa hai bản, các mặt đẳng thế là những mặt phẳng song song với hai bản, cách đều nhau với những bước bằng nhau của $V$, nên điện trường ở đó là đều. Gần mép, các mặt đẳng thế phình ra, và bên ngoài hai bản điện trường yếu.
+Hai [bản phẳng song song]{.idx} mang điện tích $+Q$ và $-Q$ tạo ra một điện trường đơn giản và hữu ích, @fig:pot-eq-plates. Giữa hai bản, các mặt đẳng thế là những mặt phẳng song song với hai bản, cách đều nhau với những bước bằng nhau của $V$, nên điện trường ở đó là đều. Gần mép, các mặt đẳng thế phình ra, và bên ngoài hai bản điện trường yếu.
 
 ::: figure fig:pot-eq-plates {fig=e1-04-eq-plates width=1}
 Mặt cắt qua hai bản phẳng dài song song mang điện tích bằng nhau và trái dấu, tính từ điện thế của nhiều dải điện tích mảnh. Giữa hai bản, các đường đẳng thế (nét đứt) thẳng và cách đều nhau, các đường sức (nét liền) cũng thẳng: điện trường là đều. Ở mép, các đường cong ra ngoài, và một phần nhỏ của điện trường lọt ra phía ngoài.

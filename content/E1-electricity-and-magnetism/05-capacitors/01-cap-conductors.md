@@ -21,7 +21,7 @@ where $\sigma$ is the charge on each unit of area of the surface and $\hat{\math
 A small part of the surface of a charged conductor. Inside the metal the field is zero. Immediately outside, the field points straight out of the surface, with the size $\sigma/\varepsilon_0$. A field along the surface, crossed out, cannot exist in equilibrium, because it would move the surface charges.
 :::
 
-These are the boundary conditions of a conductor. Note the reason for fact 1. The field inside is not zero because no charges are there. The free charges of the metal are there, and their field cancels the field of the outside charges.
+These are the [boundary conditions]{.idx key="boundary conditions!of a conductor"} of a conductor. Note the reason for fact 1. The field inside is not zero because no charges are there. The free charges of the metal are there, and their field cancels the field of the outside charges.
 
 ## Charge collects at sharp points
 
@@ -50,7 +50,7 @@ By @eq:cap-two-spheres the field at the surface is $E = V/R$. The air breaks dow
 
 ## The lightning rod
 
-Under a thundercloud, the base of the cloud is usually negative, and the ground below becomes positive by induction. A metal rod on a roof, joined to the ground by a thick wire, is part of the ground conductor. Its tip is a sharp point, so the field near the tip is many times the field over flat ground (@fig:cap-lightning-rod). The air at the tip breaks down first, and a discharge that rises from the tip often meets the stroke that comes down from the cloud. The rod does not stop the lightning. It gives the current a path to the ground through the wire, outside the walls of the building.
+Under a thundercloud, the base of the cloud is usually negative, and the ground below becomes positive by induction. A [metal rod on a roof]{.idx key="lightning rod"}, joined to the ground by a thick wire, is part of the ground conductor. Its tip is a sharp point, so the field near the tip is many times the field over flat ground (@fig:cap-lightning-rod). The air at the tip breaks down first, and a discharge that rises from the tip often meets the stroke that comes down from the cloud. The rod does not stop the lightning. It gives the current a path to the ground through the wire, outside the walls of the building.
 
 ::: figure fig:cap-lightning-rod {fig=e1-05-lightning-rod width=0.8}
 The computed field near a grounded rod under a negative cloud, in a plane through the rod. Far from the rod the field is uniform and points up, from the positive ground to the cloud. The field lines, in ink, bend toward the rod and crowd at its tip. The dashed grey equipotentials are close together above the tip, where the field is strongest.

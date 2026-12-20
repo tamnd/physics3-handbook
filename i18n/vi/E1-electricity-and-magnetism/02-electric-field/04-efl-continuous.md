@@ -1,7 +1,7 @@
 ---
 title: Điện tích phân bố liên tục
 source: content/E1-electricity-and-magnetism/02-electric-field/04-efl-continuous.md
-source_hash: "69e94add"
+source_hash: "c4e71872"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ Một thanh nhựa mang điện tích $-\qty{10}{nC}$ có thêm $6 \times 10^{10
 ## Mật độ điện tích
 
 ::: definition def:efl-charge-density (Mật độ điện tích)
-**Mật độ điện tích** cho biết điện tích trên một đơn vị kích thước của vật. Trên một thanh mảnh hay một dây dẫn, mật độ dài $\lambda$ là điện tích trên một đơn vị chiều dài, tính bằng C/m. Trên một tấm mỏng, mật độ mặt $\sigma$ là điện tích trên một đơn vị diện tích, tính bằng C/m². Trong một thể tích, mật độ khối $\rho$ là điện tích trên một đơn vị thể tích, tính bằng C/m³. Một phần nhỏ của vật mang điện tích
+**Mật độ điện tích** cho biết điện tích trên một đơn vị kích thước của vật. Trên một thanh mảnh hay một dây dẫn, [mật độ dài]{.idx key="mật độ điện tích!dài"} $\lambda$ là điện tích trên một đơn vị chiều dài, tính bằng C/m. Trên một tấm mỏng, [mật độ mặt]{.idx key="mật độ điện tích!mặt"} $\sigma$ là điện tích trên một đơn vị diện tích, tính bằng C/m². Trong một thể tích, mật độ khối $\rho$ là điện tích trên một đơn vị thể tích, tính bằng C/m³. Một phần nhỏ của vật mang điện tích
 $$ \mathrm{d}q = \lambda\,\mathrm{d}l , \qquad \mathrm{d}q = \sigma\,\mathrm{d}A , \qquad \mathrm{d}q = \rho\,\mathrm{d}V . $$ {#eq:efl-charge-element}
 :::
 
@@ -44,7 +44,7 @@ $$ E_x = k\lambda x \left[\frac{y}{x^2\sqrt{x^2 + y^2}}\right]_{-L/2}^{L/2} = \f
 
 Bước 5 kiểm tra kết quả. Ở xa thanh, khi $x \gg L$, căn bậc hai gần bằng $x$, và $E \approx kQ/x^2$: thanh trông như một điện tích điểm, đúng như phải thế. Ở gần thanh, khi $x \ll L$, căn bậc hai gần bằng $L/2$, và
 $$ E \approx \frac{2k\lambda}{x} . $$ {#eq:efl-line}
-Đây là điện trường của một đường thẳng tích điện dài vô hạn. Nó chỉ giảm theo $1/x$: khi bạn ra xa, điện trường của mỗi phần giảm, nhưng một phần lớn hơn của đường thẳng nằm ở góc nhỏ so với đường trung trực và góp vào điện trường. Ở rất gần một thanh dài, hai đầu xa hầu như không ảnh hưởng, và thanh tác dụng như thể nó không có đầu.
+Đây là điện trường của một [đường thẳng tích điện dài vô hạn]{.idx key="đường thẳng tích điện!dài vô hạn"}. Nó chỉ giảm theo $1/x$: khi bạn ra xa, điện trường của mỗi phần giảm, nhưng một phần lớn hơn của đường thẳng nằm ở góc nhỏ so với đường trung trực và góp vào điện trường. Ở rất gần một thanh dài, hai đầu xa hầu như không ảnh hưởng, và thanh tác dụng như thể nó không có đầu.
 
 ::: example ex:efl-rod (Một thanh tích điện)
 Một thanh nhựa dài \qty{20}{cm} mang 10 nC, phân bố đều. Tìm điện trường cách trung điểm của thanh \qty{5.0}{cm}, trên đường trung trực, và so sánh với hai giới hạn.
@@ -60,7 +60,7 @@ $$ E = \frac{8.99 \times 10^9 \times 1.0 \times 10^{-8}}{0.050 \times \sqrt{0.05
 
 ## Vòng tròn tích điện
 
-Một vòng mảnh bán kính $R$ mang điện tích $Q$ phân bố đều. Ta cần tìm điện trường tại P trên trục của vòng, cách tâm một khoảng $z$ (@fig:efl-ring-axis).
+Một [vòng mảnh]{.idx key="vòng tích điện"} bán kính $R$ mang điện tích $Q$ phân bố đều. Ta cần tìm điện trường tại P trên trục của vòng, cách tâm một khoảng $z$ (@fig:efl-ring-axis).
 
 ::: figure fig:efl-ring-axis {fig=e1-02-ring-axis width=0.8}
 Một vòng bán kính $R$ nhìn nghiêng, và điểm P trên trục của nó. Các phần của vòng ở trên cùng và ở dưới cùng gây ra các điện trường $\mathrm{d}\mathbf{E}$ hợp cùng một góc $\alpha$ với trục. Các thành phần vuông góc với trục của chúng triệt tiêu nhau, và các thành phần dọc theo trục cộng lại.
@@ -87,7 +87,7 @@ $$ E_z = \frac{8.99 \times 10^9 \times 1.0 \times 10^{-8} \times 0.10}{(0.10^2 +
 
 ## Đĩa và mặt phẳng
 
-Một đĩa mỏng bán kính $R$ mang điện tích phân bố đều với mật độ mặt $\sigma$. Chia đĩa thành các vòng mảnh, như trên @fig:efl-disc-rings, và cộng điện trường của các vòng theo @eq:efl-ring.
+Một [đĩa mỏng]{.idx key="đĩa tích điện"} bán kính $R$ mang điện tích phân bố đều với mật độ mặt $\sigma$. Chia đĩa thành các vòng mảnh, như trên @fig:efl-disc-rings, và cộng điện trường của các vòng theo @eq:efl-ring.
 
 ::: figure fig:efl-disc-rings {fig=e1-02-disc-rings width=0.8}
 Một đĩa được chia thành các vòng mảnh. Vòng bán kính $s$ và bề rộng $\mathrm{d}s$ mang $\mathrm{d}q = \sigma\,2\pi s\,\mathrm{d}s$, và nó gây ra điện trường $\mathrm{d}E_z$ của một vòng tại P trên trục.
@@ -102,7 +102,7 @@ $$ E_z = \frac{\sigma}{2\varepsilon_0}\left(1 - \frac{z}{\sqrt{z^2 + R^2}}\right
 
 Kiểm tra các giới hạn. Ở xa, khi $z \gg R$, viết $z/\sqrt{z^2 + R^2} = (1 + R^2/z^2)^{-1/2} \approx 1 - R^2/(2z^2)$. Khi đó $E_z \approx \sigma R^2/(4\varepsilon_0 z^2) = k\,\sigma\pi R^2/z^2 = kQ/z^2$, điện trường của một điện tích điểm $Q = \sigma\pi R^2$. Ở gần đĩa, hoặc với một đĩa lớn đến mức $R \gg z$, tỉ số $z/\sqrt{z^2 + R^2}$ tiến tới không, và
 $$ E = \frac{\sigma}{2\varepsilon_0} . $$ {#eq:efl-plane}
-Đây là điện trường của một mặt phẳng tích điện rộng vô hạn. Nó hoàn toàn không phụ thuộc vào khoảng cách đến mặt phẳng (@fig:efl-disc-field). Khi bạn ra xa mặt phẳng, điện trường của mỗi phần giảm, nhưng một phần lớn hơn của mặt phẳng nằm ở góc nhỏ so với trục và đẩy dọc theo trục. Với mặt phẳng, hai hiệu ứng này bù trừ nhau.
+Đây là điện trường của một [mặt phẳng tích điện rộng vô hạn]{.idx key="mặt phẳng tích điện!rộng vô hạn"}. Nó hoàn toàn không phụ thuộc vào khoảng cách đến mặt phẳng (@fig:efl-disc-field). Khi bạn ra xa mặt phẳng, điện trường của mỗi phần giảm, nhưng một phần lớn hơn của mặt phẳng nằm ở góc nhỏ so với trục và đẩy dọc theo trục. Với mặt phẳng, hai hiệu ứng này bù trừ nhau.
 
 ::: figure fig:efl-disc-field {fig=e1-02-disc-field width=0.8}
 Điện trường trên trục của một đĩa, theo đơn vị $\sigma/2\varepsilon_0$, theo $z/R$. Gần đĩa nó gần bằng điện trường của một mặt phẳng rộng vô hạn (nét đứt); ở xa, gần bằng điện trường $kQ/z^2$ của một điện tích điểm (nét chấm). Tại $z = R/10$ nó bằng 0,900 giá trị của mặt phẳng.
@@ -116,7 +116,7 @@ $$ \frac{\sigma}{2\varepsilon_0} = \frac{3.18 \times 10^{-7}}{2 \times 8.85 \tim
 Tại $z = \qty{1.0}{cm} = R/10$, biểu thức trong ngoặc của @eq:efl-disc bằng $1 - 0{,}1/\sqrt{1{,}01} = 0{,}900$, nên $E_z = \qty{1.62e4}{N/C}$. Công thức mặt phẳng cho giá trị lớn hơn 11 %. Ngay cả ở một phần mười bán kính, mép đĩa vẫn có ảnh hưởng: phần mặt phẳng nằm ngoài mép đĩa sẽ cho một phần mười điện trường của mặt phẳng.
 :::
 
-Đặt một mặt phẳng thứ hai có mật độ $-\sigma$ song song với mặt thứ nhất (@fig:efl-plane, b). Giữa hai mặt phẳng, hai điện trường cùng chiều, từ mặt dương sang mặt âm, và chúng cộng lại thành $\sigma/\varepsilon_0$. Bên ngoài, chúng ngược chiều và triệt tiêu nhau. Hai bản phẳng rộng song song mang điện tích trái dấu tạo ra giữa chúng một điện trường mạnh, như nhau tại mọi điểm, và hầu như không có điện trường bên ngoài. Đây là tụ điện của Chương 5, và là các bản làm lệch của ống tia âm cực ở phần sau của chương này.
+Đặt một mặt phẳng thứ hai có mật độ $-\sigma$ song song với mặt thứ nhất (@fig:efl-plane, b). Giữa hai mặt phẳng, hai điện trường cùng chiều, từ mặt dương sang mặt âm, và chúng cộng lại thành $\sigma/\varepsilon_0$. Bên ngoài, chúng ngược chiều và triệt tiêu nhau. Hai bản phẳng rộng song song mang điện tích trái dấu tạo ra giữa chúng một điện trường mạnh, như nhau tại mọi điểm, và hầu như không có điện trường bên ngoài. Đây là [tụ điện]{.idx} của Chương 5, và là các bản làm lệch của [ống tia âm cực]{.idx} ở phần sau của chương này.
 
 ::: figure fig:efl-plane {fig=e1-02-plane width=0.8}
 (a) Một mặt phẳng rộng vô hạn với mật độ $\sigma$, nhìn từ cạnh. Các đường sức điện rời nó vuông góc ở cả hai phía, cách đều nhau ở mọi khoảng cách: $E = \sigma/2\varepsilon_0$ ở mỗi phía. (b) Hai mặt phẳng với $+\sigma$ và $-\sigma$: điện trường bằng $\sigma/\varepsilon_0$ giữa chúng và bằng không bên ngoài.

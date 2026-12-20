@@ -1,12 +1,12 @@
 ---
 title: Quan niệm sai
 source: content/E1-electricity-and-magnetism/02-electric-field/08-efl-misconceptions.md
-source_hash: "853bd15e"
+source_hash: "af5e00ad"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
 
-Sáu quan niệm sai về điện trường rất phổ biến, cả ở những học sinh tính điện trường giỏi. Mỗi quan niệm dưới đây đi kèm bằng chứng chống lại nó.
+Sáu [quan niệm sai]{.idx key="quan niệm sai!về điện trường"} về điện trường rất phổ biến, cả ở những học sinh tính điện trường giỏi. Mỗi quan niệm dưới đây đi kèm bằng chứng chống lại nó.
 
 ::: misconception mis:efl-lines-flow (Có cái gì đó chảy dọc theo đường sức)
 Không có gì chuyển động dọc theo đường sức. Các đường sức của một hệ điện tích cố định là một bản đồ hướng của điện trường tại mỗi điểm, như các mũi tên trên bản đồ gió của bản tin thời tiết, nhưng không có gì đi dọc theo chúng. Hình vẽ các đường đi ra từ một điện tích dương là một cách vẽ, và nó không có nghĩa là điện tích phát ra một thứ gì đó (@sec:efl-field-lines).

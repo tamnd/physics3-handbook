@@ -38,7 +38,7 @@ In step 6, the leaf rises as the ball goes in, and it does not move when the bal
 
 ## The uncertainty
 
-From a photo you can read the angle of the leaf to about $2°$. Near the plateau, a change of a few percent of the charge moves the leaf by less than that, so the lab cannot see the last few percent of @fig:gau-lab-pail (b). It can see the plateau. A second error is leakage: the straw loses charge into humid air during a run. Take the photo at \qty{8}{cm} below the rim again at the end of the run. If the angle has fallen, the charge has leaked, and you must do the run faster or on a drier day. The tin, the cup and your hand also matter: a hand near the rim or a damp cup changes the charge on the tin. Compare your three runs to see how large these errors are.
+From a photo you can read the angle of the leaf to about $2°$. Near the plateau, a change of a few percent of the charge moves the leaf by less than that, so the lab cannot see the last few percent of @fig:gau-lab-pail (b). It can see the plateau. A second error is [leakage]{.idx key="leakage of charge"}: the straw loses charge into humid air during a run. Take the photo at \qty{8}{cm} below the rim again at the end of the run. If the angle has fallen, the charge has leaked, and you must do the run faster or on a drier day. The tin, the cup and your hand also matter: a hand near the rim or a damp cup changes the charge on the tin. Compare your three runs to see how large these errors are.
 
 ::: check chk:gau-ice-pail-lab
 1. Why must you not touch the tin while the straw is inside it?

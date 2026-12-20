@@ -2,7 +2,7 @@
 title: "Lab: the moment of a magnet"
 ---
 
-@sec:mmt-atoms showed that the field on the axis of a small magnet falls as the inverse cube of the distance, @eq:mmt-dipole-axis, and that its size gives the moment $m$. Most phones have a magnetometer, a sensor that reads the three components of $\mathbf{B}$, for the compass. With a phone, a ruler and a disc magnet you can test the fall and measure $m$. @fig:mmt-lab-setup shows the set-up.
+@sec:mmt-atoms showed that the field on the axis of a small magnet falls as the inverse cube of the distance, @eq:mmt-dipole-axis, and that its size gives the moment $m$. Most phones have a [magnetometer]{.idx sub="of a phone"}, a sensor that reads the three components of $\mathbf{B}$, for the compass. With a phone, a ruler and a disc magnet you can test the fall and measure $m$. @fig:mmt-lab-setup shows the set-up.
 
 ::: figure fig:mmt-lab-setup {fig=e1-09-lab-setup width=1}
 (a) The set-up, seen from above. The phone lies flat on a table. A ruler lies along the line through the sensor, and the magnet stands on its edge on the ruler, with its axis along the ruler. The distance $z$ is from the centre of the magnet to the sensor. (b) The prediction for a moment of $\qty{0.40}{A.m^2}$, on log-log axes: a line of slope $-3$, from $\qty{640}{\mu T}$ at $\qty{5}{cm}$ to $\qty{10}{\mu T}$ at $\qty{20}{cm}$. The band below $\qty{50}{\mu T}$ is about the size of the field of the Earth.
@@ -11,8 +11,8 @@ title: "Lab: the moment of a magnet"
 ::: lab lab:mmt-magnet-moment (The moment of a disc magnet) {kind=home kit=phone}
 *Parts list.*
 
-- A phone with a free app that shows the magnetometer readings, such as phyphox.
-- One NdFeB disc magnet, about $\qty{10}{mm}$ across and $\qty{5}{mm}$ thick, or a fridge magnet if you have no NdFeB magnet.
+- A phone with a free app that shows the magnetometer readings, such as [phyphox]{.idx}.
+- One NdFeB disc magnet, about $\qty{10}{mm}$ across and $\qty{5}{mm}$ thick, or a [fridge magnet]{.idx} if you have no NdFeB magnet.
 - A ruler of $\qty{30}{cm}$ and some tape.
 - A small block of wood or plastic to hold the magnet on its edge.
 - For the optional step 7: a drinking straw, a pin, two grapes and a small lump of modelling clay to hold the pin upright.
@@ -26,7 +26,7 @@ title: "Lab: the moment of a magnet"
 4. Put the magnet at $\qty{20}{cm}$ from the sensor. Estimate the distance from the edge of the phone to the sensor from step 2, and add it to the reading of the ruler. Read the component along the ruler and subtract its background.
 5. Move the magnet to $\qty{18}{cm}$, $\qty{16}{cm}$, and so on to $\qty{6}{cm}$, and read the component at each distance. Do not go closer than $\qty{5}{cm}$: the sensor of many phones saturates near $\qty{1}{mT}$.
 6. Turn the magnet round, so that its other face points to the phone, and repeat steps 4 and 5. The sign of the reading changes; its size should not.
-7. Optional, the grape. Balance a straw on a pin, with a grape on each end, as in @fig:mmt-opening. Wait until the straw is still, then bring the magnet slowly to one grape from the side, without touching it. Watch the straw for a minute.
+7. Optional, the grape. Balance a [straw]{.idx key="straw balance"} on a pin, with a grape on each end, as in @fig:mmt-opening. Wait until the straw is still, then bring the magnet slowly to one grape from the side, without touching it. Watch the straw for a minute.
 
 ::: safety
 NdFeB magnets are strong and brittle. Two magnets, or a magnet and a steel object, can jump together and pinch the skin or break into sharp pieces; handle one magnet at a time and keep them apart. If a child swallows two magnets, or a magnet and a piece of iron, they can join through the wall of the gut: keep magnets away from small children, and get medical help at once if one is swallowed. Keep magnets at least $\qty{15}{cm}$ from a pacemaker or another medical implant, and away from bank cards and mechanical watches. Do not put the magnet on the phone: a strong field near the phone can disturb its compass and the parts of its camera. The lab uses no mains power. If you go on to wind a coil, for example to try the magnetic circuit of @sec:mmt-ferro, use low voltage only: one to three AA cells, at most $\qty{4.5}{V}$, connected for a few seconds at a time, because a coil of thick wire is almost a short circuit and gets hot. Never connect a coil to the mains.

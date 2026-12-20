@@ -2,7 +2,7 @@
 title: "Lab: a soda-can field meter"
 ---
 
-Coulomb's law says that the field of a small charged body falls as $1/r^2$. Can you see this at home? An empty soda can and a strip of kitchen foil make a meter that shows the field of a rubbed balloon. You measure the angle of the foil at several distances and find the power of $r$. @fig:efl-can-meter shows the set-up.
+Coulomb's law says that the field of a small charged body falls as $1/r^2$. Can you see this at home? An empty [soda can]{.idx key="field meter, soda-can"} and a strip of kitchen foil make a meter that shows the field of a rubbed balloon. You measure the angle of the foil at several distances and find the power of $r$. @fig:efl-can-meter shows the set-up.
 
 ::: figure fig:efl-can-meter {fig=e1-02-can-meter width=1}
 The set-up. An empty can stands on an upside-down plastic cup. A foil leaf hangs from the top of the can on the side away from the balloon. The balloon hangs on a thread at the distance $r$ from the axis of the can, with its centre at the height of the middle of the can. The leaf stands out at the angle $\theta$.
@@ -29,7 +29,7 @@ Balloons and their pieces can choke a small child: keep them away from young chi
 
 Suppose that the balloon is negative. Its field pushes the free electrons of the can to the far side, so the far side of the can becomes negative and the near side positive. The leaf on the far side gets negative charge too, and the can pushes it away, like the leaves of the electroscope of Chapter 1. A stronger field pushes more charge to the far side, and the leaf stands out further.
 
-For a numerical model we need two results of later chapters. A long metal cylinder in a uniform field at right angles to its axis carries the charge density $\sigma = 2\varepsilon_0 E$ on the line of its surface that faces away from the source of the field. We take this result without proof: it comes from the solution of Laplace's equation outside a cylinder [@griffiths2017]. A charged metal surface feels an outward pressure $\sigma^2/(2\varepsilon_0)$ (Chapter 5). This pressure acts at right angles to the leaf, at its middle on average, and the weight acts at the middle too. Take the torques about the top of the leaf: the push of the field balances the part $\sin\theta$ of the weight that turns the leaf. For foil with the mass $\rho_A$ for each unit of area,
+For a numerical model we need two results of later chapters. A long metal cylinder in a uniform field at right angles to its axis carries the charge density $\sigma = 2\varepsilon_0 E$ on the line of its surface that faces away from the source of the field. We take this result without proof: it comes from the solution of [Laplace's equation]{.idx} outside a cylinder [@griffiths2017]. A charged metal surface feels an outward pressure $\sigma^2/(2\varepsilon_0)$ (Chapter 5). This pressure acts at right angles to the leaf, at its middle on average, and the weight acts at the middle too. Take the torques about the top of the leaf: the push of the field balances the part $\sin\theta$ of the weight that turns the leaf. For foil with the mass $\rho_A$ for each unit of area,
 $$ \sin\theta = \frac{\sigma^2}{2\varepsilon_0\,\rho_A g} = \frac{2\varepsilon_0 E^2}{\rho_A g} . $$ {#eq:efl-can-meter}
 Kitchen foil is $\qty{10}{µm}$ to $\qty{25}{µm}$ thick, by brand and grade. Take $\qty{16}{µm}$, a common value for standard foil. Then $\rho_A = \qty{2700}{kg/m^3} \times \qty{16e-6}{m} = \qty{0.043}{kg/m^2}$ and $\rho_A g = \qty{0.42}{N/m^2}$. The leaf stands out at $20^\circ$ in a field of $\qty{9.0e4}{N/C}$, far below the breakdown field of air. To find $\rho_A$ for your own foil, weigh a sheet of $\qty{0.30}{m} \times \qty{1.0}{m}$ on a kitchen scale and divide its mass by its area. At $\qty{16}{µm}$ the sheet has a mass of $\qty{13}{g}$.
 
@@ -44,9 +44,9 @@ If you did the lab, use your own readings. The readings in the table are simulat
 | $\theta$ | $57^\circ$ | $30^\circ$ | $20^\circ$ | $12^\circ$ | $10^\circ$ | $6^\circ$ | $6^\circ$ |
 | $\sin\theta$ | 0.839 | 0.500 | 0.342 | 0.208 | 0.174 | 0.105 | 0.105 |
 
-Take $x = \log_{10} r$ and $y = \log_{10}\sin\theta$, and fit a straight line by least squares (math3:P2, Chapter 10). For these readings the slope is $-3.89 \pm 0.22$, so
+Take $x = \log_{10} r$ and $y = \log_{10}\sin\theta$, and fit a straight line by [least squares]{.idx} (math3:P2, Chapter 10). For these readings the slope is $-3.89 \pm 0.22$, so
 $$ n = \frac{-3.89 \pm 0.22}{2} = -1.95 \pm 0.11 . $$
-This agrees with $n = -2$ within one standard error (@fig:efl-can-loglog).
+This agrees with $n = -2$ within one [standard error]{.idx} (@fig:efl-can-loglog).
 
 ::: figure fig:efl-can-loglog {fig=e1-02-can-loglog width=0.8}
 The simulated readings of the can meter, $\sin\theta$ against $r$ on log-log axes, with error bars for a reading error of $2^\circ$. The least-squares line has the slope $-3.9$, so the field falls as $r^{-1.95}$.

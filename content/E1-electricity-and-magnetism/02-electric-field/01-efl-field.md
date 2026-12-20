@@ -2,7 +2,7 @@
 title: The field of a charge
 ---
 
-Coulomb's law gives the force between two charges from their sizes and their distance. When you move one charge, the force on the other changes. The law says nothing about what is between the charges. Faraday did not believe that a charge acts at a place where it is not. He pictured the space round a charge as filled with lines that pull and push, and the charges at the ends of the lines feel the pull. The modern form of his picture is the electric field. It splits the force into two steps: the charges make a field in the space round them, and the field at a place pushes on a charge at that place.
+Coulomb's law gives the force between two charges from their sizes and their distance. When you move one charge, the force on the other changes. The law says nothing about what is between the charges. [Faraday]{.idx key="Faraday, Michael"} did not believe that a charge acts at a place where it is not. He pictured the space round a charge as filled with lines that pull and push, and the charges at the ends of the lines feel the pull. The modern form of his picture is the electric field. It splits the force into two steps: the charges make a field in the space round them, and the field at a place pushes on a charge at that place.
 
 ## Force per unit charge
 
@@ -11,17 +11,17 @@ How do you find the field at a point P? You put a small charge $q_0$ at P, hold 
 ::: definition def:efl-field (Electric field)
 The **electric field** at a point is the force on a test charge $q_0$ at that point, divided by $q_0$:
 $$ \mathbf{E} = \frac{\mathbf{F}}{q_0} . $$ {#eq:efl-field}
-Its SI unit is the newton per coulomb, N/C. A charge $q$ at a point where the field is $\mathbf{E}$ feels the force
+Its SI unit is the [newton per coulomb]{.idx}, N/C. A charge $q$ at a point where the field is $\mathbf{E}$ feels the force
 $$ \mathbf{F} = q\mathbf{E} . $$ {#eq:efl-force}
 :::
 
-The field is a vector at each point of space. It points along the force on a positive charge. A negative charge feels a force against the field (@fig:efl-test-charge). In Chapter 4 you meet a second name for the same unit, the volt per metre: $\qty{1}{N/C} = \qty{1}{V/m}$.
+The field is a vector at each point of space. It points along the force on a positive charge. A negative charge feels a force against the field (@fig:efl-test-charge). In Chapter 4 you meet a second name for the same unit, the [volt per metre]{.idx}: $\qty{1}{N/C} = \qty{1}{V/m}$.
 
 ::: figure fig:efl-test-charge {fig=e1-02-test-charge width=0.8 interactive=test-charge-drag}
 The field at P points away from the positive source charge $Q$. (a) A positive test charge at P feels the force $\mathbf{F} = q_0\mathbf{E}$ along the field. (b) A negative test charge feels a force against the field. The field at P is the same in both cases: it belongs to P, not to the test charge.
 :::
 
-Why must the test charge be small? A real charge of finite size pushes on the charges that make the field. On a metal sphere the charges move, and they move further when you bring a larger test charge near. Then the measured force depends on $q_0$ in a way that is not a simple proportion. The definition takes the limit of a small test charge: the field is the field that the source charges make when nothing disturbs them. For point charges fixed in place, as in this chapter, the size of $q_0$ does not matter.
+Why must the test charge be small? A real charge of finite size pushes on the charges that make the field. On a metal sphere the charges move, and they move further when you bring a larger test charge near. Then the measured force depends on $q_0$ in a way that is not a simple proportion. The definition takes the limit of a small test charge: the field is the field that the [source charges]{.idx key="source charge"} make when nothing disturbs them. For point charges fixed in place, as in this chapter, the size of $q_0$ does not matter.
 
 ## The field of a point charge
 
@@ -48,7 +48,7 @@ The field points away from the proton. The electron has the charge $-e$, so by @
 
 Chapter 1 showed that the force of several charges on a test charge is the vector sum of the forces of each charge on its own. Divide each force by $q_0$: the field of several charges is the vector sum of their fields. For point charges $q_i$ at the distances $r_i$ from the point P,
 $$ \mathbf{E} = \sum_i \frac{k q_i}{r_i^2}\,\hat{\mathbf{r}}_i , $$ {#eq:efl-superposition}
-where $\hat{\mathbf{r}}_i$ is the unit vector from the charge $q_i$ toward P. @fig:efl-superposition adds two fields at a point by the parallelogram rule. In a computation you add the components: $E_x$ is the sum of the $x$ components of the fields, and $E_y$ the sum of the $y$ components.
+where $\hat{\mathbf{r}}_i$ is the unit vector from the charge $q_i$ toward P. @fig:efl-superposition adds two fields at a point by the [parallelogram rule]{.idx}. In a computation you add the components: $E_x$ is the sum of the $x$ components of the fields, and $E_y$ the sum of the $y$ components.
 
 ::: figure fig:efl-superposition {fig=e1-02-superposition width=0.8}
 At P, the field $\mathbf{E}_1$ of the positive charge $q_1$ points away from $q_1$, and the field $\mathbf{E}_2$ of the negative charge $q_2$ points toward $q_2$. The total field $\mathbf{E}$ is their vector sum, the diagonal of the parallelogram.
@@ -75,13 +75,13 @@ Top: at the midpoint of $+\qty{5.0}{nC}$ and $-\qty{5.0}{nC}$, both fields point
 
 ## How strong are fields?
 
-@fig:efl-field-ladder places some fields on one scale. The field \qty{1}{m} from a charge of 1 nC is 9.0 N/C. On a fair day the air near the ground has a field of about 100 N/C, which points down [@feynman1964, Chapter 9]. The field of the proton at the electron of a hydrogen atom is $\qty{5e11}{N/C}$, and at the surface of a uranium nucleus the field is about $\qty{2e21}{N/C}$. Fields span more than twenty powers of ten.
+@fig:efl-field-ladder places some fields on one scale. The field \qty{1}{m} from a charge of 1 nC is 9.0 N/C. On a [fair day]{.idx key="fair-weather field"} the air near the ground has a field of about 100 N/C, which points down [@feynman1964, Chapter 9]. The field of the proton at the electron of a hydrogen atom is $\qty{5e11}{N/C}$, and at the surface of a uranium nucleus the field is about $\qty{2e21}{N/C}$. Fields span more than twenty powers of ten.
 
 ::: figure fig:efl-field-ladder {fig=e1-02-field-ladder width=1}
 Electric fields on a scale of powers of ten. The field \qty{1}{m} from 1 nC, the field of the proton in a hydrogen atom and the field at the surface of a uranium nucleus are computed with @eq:efl-point. The fair-weather field and the field at which air breaks down are measured values.
 :::
 
-One value on the scale limits the fields that you can make in air. Air is a good insulator because it has almost no free charges. A few free electrons are always present, made by cosmic rays and by the natural radioactivity of the ground. A field accelerates such an electron between its collisions with the molecules of the air. Above about $\qty{3e6}{N/C}$ in dry air at sea level [@purcell2013], an electron gains enough energy between two collisions to knock an electron out of a molecule. Now two electrons are free, then four, then eight. The air becomes a conductor, and the charges flow through it as a spark. This is **dielectric breakdown**: an insulator that conducts because the field in it is too strong. The light of the spark comes from the molecules that the electrons hit.
+One value on the scale limits the fields that you can make in air. Air is a good insulator because it has almost no free charges. A few free electrons are always present, made by [cosmic rays]{.idx} and by the natural radioactivity of the ground. A field accelerates such an electron between its collisions with the molecules of the air. Above about $\qty{3e6}{N/C}$ in dry air at sea level [@purcell2013], an electron gains enough energy between two collisions to knock an electron out of a molecule. Now two electrons are free, then four, then eight. The air becomes a conductor, and the charges flow through it as a [spark]{.idx}. This is **dielectric breakdown**: an insulator that conducts because the field in it is too strong. The light of the spark comes from the molecules that the electrons hit.
 
 ::: estimate est:efl-spark (How much charge makes a spark?)
 On a dry day you walk across a carpet and touch a metal door handle. A spark jumps from your knuckle when it is a few millimetres from the handle. As a crude model, treat the knuckle as a sphere of radius $R = \qty{1}{cm}$ with a charge $Q$ on it. Chapter 3 shows that outside a charged sphere the field is the field of a point charge at its centre, so at the surface $E = kQ/R^2$. The air breaks down when $E$ reaches $\qty{3e6}{N/C}$, at the charge

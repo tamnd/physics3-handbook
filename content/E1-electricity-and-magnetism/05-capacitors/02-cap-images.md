@@ -2,7 +2,7 @@
 title: The method of images
 ---
 
-A charge $q$ is at the height $a$ above a large flat sheet of metal joined to the ground. The charge pulls electrons of the opposite sign into the sheet below it, if $q > 0$, or pushes them away, if $q < 0$. These induced charges change the field above the sheet. What is the field, and how is the induced charge spread out? The induced charges move until the sheet has one potential, and we do not know in advance where they go. But uniqueness gives a short way to the answer.
+A charge $q$ is at the height $a$ above a large flat sheet of metal joined to the ground. The charge pulls electrons of the opposite sign into the sheet below it, if $q > 0$, or pushes them away, if $q < 0$. These induced charges change the field above the sheet. What is the field, and how is the [induced charge]{.idx} spread out? The induced charges move until the sheet has one potential, and we do not know in advance where they go. But [uniqueness]{.idx key="uniqueness theorem"} gives a short way to the answer.
 
 ## The image charge
 
@@ -24,7 +24,7 @@ The field immediately above the plane points straight down, into the plane. The 
 $$ \sigma(r) = -\frac{qa}{2\pi\,(r^2 + a^2)^{3/2}} . $$ {#eq:cap-induced}
 The density is largest under the charge and falls as $1/r^3$ far away (@fig:cap-induced). Integrate over rings of radius $r$ and area $2\pi r\,\mathrm{d}r$:
 $$ \int_0^\infty \sigma\, 2\pi r\,\mathrm{d}r = -qa \int_0^\infty \frac{r\,\mathrm{d}r}{(r^2 + a^2)^{3/2}} = -qa\cdot\frac{1}{a} = -q . $$ {#eq:cap-induced-total}
-The total induced charge is $-q$, the image charge. Half of it is within $r = \sqrt{3}\,a$ of the foot.
+The total induced charge is $-q$, the [image charge]{.idx}. Half of it is within $r = \sqrt{3}\,a$ of the foot.
 
 ::: figure fig:cap-induced {fig=e1-05-induced width=0.8}
 The induced surface density of @eq:cap-induced against the distance $r$ from the foot of the charge, in units of the density under the charge, $q/(2\pi a^2)$. The dashed curve is the part of the induced charge inside the radius $r$. It reaches one half at $r = \sqrt{3}\,a$, where the density has fallen to one eighth.
@@ -41,7 +41,7 @@ An electron is \qty{1.0}{nm} from the flat surface of a metal. Find the force on
 
 With $a = \qty{1.0e-9}{m}$, @eq:cap-image-force gives $F = ke^2/(4a^2) = \qty{5.8e-11}{N}$, toward the metal. As the electron moves out, the image moves away too, so the force at the distance $x$ is $ke^2/(4x^2)$. The work against it from $a$ to far away is
 $$ W = \int_a^\infty \frac{ke^2}{4x^2}\,\mathrm{d}x = \frac{ke^2}{4a} = \qty{5.8e-20}{J} = \qty{0.36}{eV} . $$
-The energy needed to pull an electron out of a metal, the work function, is \qty{4.55}{eV} for tungsten and \qty{4.65}{eV} for copper [@michaelson1977]. At \qty{0.1}{nm}, the size of an atom, the image term is ten times larger, \qty{3.6}{eV}. So the image force gives a large part of the work function, but the model of a smooth flat metal fails at the scale of atoms.
+The energy needed to pull an electron out of a metal, the [work function]{.idx}, is \qty{4.55}{eV} for tungsten and \qty{4.65}{eV} for copper [@michaelson1977]. At \qty{0.1}{nm}, the size of an atom, the image term is ten times larger, \qty{3.6}{eV}. So the [image force]{.idx} gives a large part of the work function, but the model of a smooth flat metal fails at the scale of atoms.
 :::
 
 ::: check chk:cap-images

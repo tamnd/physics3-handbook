@@ -20,7 +20,7 @@ The energy depends only on the current at the end, and not on how fast the curre
 The power in the LR circuit of @fig:lac-lr-circuit while the current grows, in units of $\mathcal{E}I_\mathrm{f}$. The battery gives $\mathcal{E}I$ (solid) and the resistor takes $I^2R$ (dashed). The shaded area between the curves is the energy that goes into the coil, $\tfrac12 LI_\mathrm{f}^2$.
 :::
 
-@eq:lac-inductor-energy has the form of the kinetic energy $\tfrac12 mv^2$ of M1 Mechanics, with $L$ in place of the mass and $I$ in place of the speed. The analogy goes further. A mass resists a change of its speed, and a coil resists a change of its current. A mass in motion keeps moving with no force, and a current in a coil with no resistance keeps flowing with no source. @sec:lac-lc uses this analogy.
+@eq:lac-inductor-energy has the form of the [kinetic energy]{.idx sub="analogy with a coil"} $\tfrac12 mv^2$ of M1 Mechanics, with $L$ in place of the mass and $I$ in place of the speed. The analogy goes further. A mass resists a change of its speed, and a coil resists a change of its current. A mass in motion keeps moving with no force, and a current in a coil with no resistance keeps flowing with no source. @sec:lac-lc uses this analogy.
 
 ## The energy is in the field
 
@@ -52,11 +52,11 @@ The magnetic field stores about ten thousand times as much energy per volume. Th
 :::
 
 ::: estimate est:lac-mri (The energy of an MRI magnet)
-A machine for magnetic resonance imaging (MRI) in a hospital has a superconducting coil with a field of about $B = \qty{3.0}{T}$. Take the field as uniform in a cylinder of radius $r = \qty{0.50}{m}$ and length $\ell = \qty{1.6}{m}$. The energy of the field is
+A machine for [magnetic resonance imaging]{.idx key="MRI magnet!energy of"} (MRI) in a hospital has a superconducting coil with a field of about $B = \qty{3.0}{T}$. Take the field as uniform in a cylinder of radius $r = \qty{0.50}{m}$ and length $\ell = \qty{1.6}{m}$. The energy of the field is
 $$ U = \frac{B^2}{2\mu_0}\,\pi r^2\ell \approx \qty{4.5e6}{J} . $$
 A car of mass $m = \qty{1500}{kg}$ with this kinetic energy has the speed
 $$ v = \sqrt{\frac{2U}{m}} \approx \qty{80}{m/s} , $$
-about 280 km/h. The coil has no resistance, so the current flows for years with no source. If a part of the coil stops being a superconductor, it gets a resistance, and the energy turns into heat in a few seconds. The coil must be built so that this heat spreads over the whole coil.
+about 280 km/h. The coil has no resistance, so the current flows for years with no source. If a part of the coil stops being a [superconductor]{.idx sub="quench of a magnet"}, it gets a resistance, and the energy turns into heat in a few seconds. The coil must be built so that this heat spreads over the whole coil.
 :::
 
 ## Two coils and the symmetry of M
@@ -84,7 +84,7 @@ The energy of a field is never negative, since $u_B \ge 0$ at each point. So @eq
 $$ U = \frac12 I_1^2\left(L_1 - 2Mx + L_2x^2\right) . $$
 The bracket is smallest at $x = M/L_2$, where it is $L_1 - M^2/L_2$. This must not be negative, so
 $$ M^2 \le L_1L_2 . $$ {#eq:lac-m-bound}
-Two coils on one iron ring, as in the ideal transformer of @sec:far-transformer, reach the bound. There each turn sees the same flux, and this flux is proportional to the number of turns times the current. So $L_1$ is proportional to $N_1^2$, $L_2$ to $N_2^2$ and $M$ to $N_1N_2$, with the same factor, and $M^2 = L_1L_2$.
+Two coils on one iron ring, as in the [ideal transformer]{.idx key="transformer!ideal"} of @sec:far-transformer, reach the bound. There each turn sees the same flux, and this flux is proportional to the number of turns times the current. So $L_1$ is proportional to $N_1^2$, $L_2$ to $N_2^2$ and $M$ to $N_1N_2$, with the same factor, and $M^2 = L_1L_2$.
 
 ::: check chk:lac-energy
 1. A coil of $\qty{0.20}{H}$ carries $\qty{3.0}{A}$. How much energy does it store?

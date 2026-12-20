@@ -2,11 +2,11 @@
 title: "Lab: the field of the Earth with a phone"
 ---
 
-A compass shows the direction of the horizontal part of the field of the Earth, but not its size, and not the part that points down. The magnetic sensor of a phone measures all three parts of $\mathbf{B}$. In this lab you measure the field of the Earth where you live: its horizontal part $H$, its downward part $Z$, its size $B$, and the **dip angle** $I$, the angle of the field below the horizontal. Then you compare them with the model of the field of the Earth.
+A compass shows the direction of the horizontal part of the field of the Earth, but not its size, and not the part that points down. The [magnetic sensor]{.idx key="phone!magnetic sensor of"} of a phone measures all three parts of $\mathbf{B}$. In this lab you measure the field of the Earth where you live: its horizontal part $H$, its downward part $Z$, its size $B$, and the **dip angle** $I$, the angle of the field below the horizontal. Then you compare them with the model of the field of the Earth.
 
 ## The sensor and its offset
 
-The phone measures three components of $\mathbf{B}$ along its own axes (@fig:mag-phone-axes): $x$ to the right along the screen, $y$ up along the screen, and $z$ out of the screen. The app phyphox [@staacks2018] shows them in microtesla and exports them as a table. The field that the sensor measures is the field of the Earth plus the field of the phone itself: the magnets of its speaker, the steel of its case and the currents in it. This second field turns with the phone, so in the frame of the phone it is a constant offset $\mathbf{B}_0$. The method of this lab separates the two. When the phone lies flat and turns about a vertical axis, the field of the Earth turns in the frame of the phone, and the offset does not. The points $(B_x, B_y)$ then lie on a circle, with its centre at the offset and with the radius $H$ (@fig:mag-lab-circle).
+The phone measures three components of $\mathbf{B}$ along its own axes (@fig:mag-phone-axes): $x$ to the right along the screen, $y$ up along the screen, and $z$ out of the screen. The app [phyphox]{.idx} [@staacks2018] shows them in microtesla and exports them as a table. The field that the sensor measures is the field of the Earth plus the field of the phone itself: the magnets of its speaker, the steel of its case and the currents in it. This second field turns with the phone, so in the frame of the phone it is a constant offset $\mathbf{B}_0$. The method of this lab separates the two. When the phone lies flat and turns about a vertical axis, the field of the Earth turns in the frame of the phone, and the offset does not. The points $(B_x, B_y)$ then lie on a circle, with its centre at the offset and with the radius $H$ (@fig:mag-lab-circle).
 
 ::: figure fig:mag-phone-axes {fig=e1-07-phone-axes width=0.95}
 (a) The axes of the sensor of a phone: $x$ to the right along the screen, $y$ up along the screen, and $z$ out of the screen. (b) The field of the Earth at a place in the north half of the Earth, seen from the west. It points north and down, at the dip angle $I$ below the horizontal. Its horizontal part is $H$ and its downward part is $Z$.
@@ -15,7 +15,7 @@ The phone measures three components of $\mathbf{B}$ along its own axes (@fig:mag
 ## The lab
 
 ::: lab lab:mag-earth-field (The field of the Earth with a phone) {kind=home kit=phone}
-*Goal.* Measure $H$, $Z$, $B$ and the dip angle $I$ of the field of the Earth at your home, and compare them with the model IGRF-14 [@beggan2026].
+*Goal.* Measure $H$, $Z$, $B$ and the dip angle $I$ of the field of the Earth at your home, and compare them with the model [IGRF-14]{.idx} [@beggan2026].
 
 *Kit.* A phone with a magnetic sensor and the free app phyphox; a wooden or plastic table or a floor; a book or a sheet of paper to mark the place of the phone; a computer with a spreadsheet, or only the phone.
 
@@ -29,7 +29,7 @@ The phone measures three components of $\mathbf{B}$ along its own axes (@fig:mag
 6. Repeat steps 2 to 5 at two other spots at least $\qty{1}{m}$ apart.
 
 ::: safety
-Keep strong magnets, such as neodymium magnets, at least $\qty{30}{cm}$ from the phone: a strong magnet can magnetise parts of the phone and change its offset. Small strong magnets can pinch the skin and break into sharp pieces. Keep them away from young children: two magnets that are swallowed can join through the wall of the gut and need surgery. Keep strong magnets away from people with a pacemaker. Outdoors, choose a safe place away from traffic.
+Keep strong magnets, such as neodymium magnets, at least $\qty{30}{cm}$ from the phone: a strong magnet can magnetise parts of the phone and change its offset. Small strong magnets can pinch the skin and break into sharp pieces. Keep them away from young children: two magnets that are swallowed can join through the wall of the gut and need surgery. Keep strong magnets away from people with a [pacemaker]{.idx}. Outdoors, choose a safe place away from traffic.
 :::
 :::
 
@@ -64,7 +64,7 @@ The model gives $H = \qty{38.79}{\mu T}$, $Z = \qty{24.11}{\mu T}$, $B = \qty{45
 
 Find the model values for your place in the table `data/E1/igrf-site/extract/sites.csv`, for 14 cities, or in the calculator of the NOAA National Centers for Environmental Information, which uses the same model. A careful measurement outdoors agrees with the model to about $\qty{1}{\mu T}$ and $1^\circ$. Indoors the difference is often larger, because of the steel of the building. The model gives the main field of the Earth, which comes from currents in the liquid iron of its core. It leaves out the fields of magnetic rocks of the crust and of currents high above the Earth, which add up to a few hundred nanotesla at most places. A difference much larger than this is the field of something near you.
 
-The dip angle depends on the latitude. Near the magnetic equator the field is horizontal, $I \approx 0$. Near the magnetic poles it points nearly straight down or up. In Hanoi it is about $32^\circ$, in London about $67^\circ$. A magnet at the centre of the Earth, a dipole, would give a dip that depends only on the magnetic latitude $\lambda_\mathrm{m}$, the latitude measured from the equator of the dipole (@fig:mag-igrf-dip). The 14 cities lie near this curve, but some lie more than $10^\circ$ from it. The field of the Earth is mostly a dipole, but not only a dipole: the flow of the liquid iron in the core adds fields of smaller scale. The same flow makes the field change slowly from year to year, so the model is renewed every five years. @exr:mag-igrf-dip finds the curve of the dipole and compares it with the table.
+The dip angle depends on the latitude. Near the [magnetic equator]{.idx} the field is horizontal, $I \approx 0$. Near the magnetic poles it points nearly straight down or up. In Hanoi it is about $32^\circ$, in London about $67^\circ$. A magnet at the centre of the Earth, a dipole, would give a dip that depends only on the magnetic latitude $\lambda_\mathrm{m}$, the latitude measured from the equator of the dipole (@fig:mag-igrf-dip). The 14 cities lie near this curve, but some lie more than $10^\circ$ from it. The field of the Earth is mostly a dipole, but not only a dipole: the flow of the liquid iron in the core adds fields of smaller scale. The same flow makes the field change slowly from year to year, so the model is renewed every five years. @exr:mag-igrf-dip finds the curve of the dipole and compares it with the table.
 
 ::: figure fig:mag-igrf-dip {fig=e1-07-igrf-dip width=0.75}
 The dip angle $I$ of the model field IGRF-14 at the 14 cities of the table `data/E1/igrf-site`, against the magnetic latitude $\lambda_\mathrm{m}$ of each city. The dashed curve is the dip of the field of a dipole at the centre of the Earth. The cities lie near the curve, but up to $14^\circ$ from it, at Nairobi.

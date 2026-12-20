@@ -2,7 +2,7 @@
 title: The energy of charges and fields
 ---
 
-A charged thundercloud holds a large energy, and a flash of lightning releases it in less than a second. Where was the energy before the flash? In this section we find the energy of a set of charges, first point by point and then for a charged sphere. Then we see that the same energy can be counted as a property of the field, spread through the space round the charges.
+A charged [thundercloud]{.idx sub="energy of"} holds a large energy, and a flash of lightning releases it in less than a second. Where was the energy before the flash? In this section we find the energy of a set of charges, first point by point and then for a charged sphere. Then we see that the same energy can be counted as a property of the field, spread through the space round the charges.
 
 ## The energy of a set of charges
 
@@ -55,15 +55,15 @@ The battery gives $\qty{1800}{C} \times \qty{9}{V} = \qty{1.6e4}{J}$, ten thousa
 ::: estimate est:pot-electron-radius (How large is an electron?)
 By @eq:pot-shell-energy the energy of a charge $e$ on a sphere grows without limit as the sphere shrinks. A point charge would have an infinite energy. Suppose that the rest energy $m_\mathrm{e}c^2$ of the electron is the electric energy of its charge on a sphere of radius $r$. Up to a factor of order 1, $ke^2/r \approx m_\mathrm{e}c^2$, so
 $$ r_\mathrm{e} = \frac{ke^2}{m_\mathrm{e}c^2} = \frac{\qty{1.440}{MeV fm}}{\qty{0.511}{MeV}} = \qty{2.82}{fm} , $$
-with $ke^2 = \qty{1.440}{MeV fm}$, a handy value for atoms and nuclei. This length is the classical radius of the electron, and CODATA gives it as $\qty{2.8179e-15}{m}$ [@mohr2025]. It sets the scale at which the classical picture of the electron fails. Collisions of electrons and positrons at the LEP collider show no size of the electron. Read as a radius, they put it below \qty{1.1e-19}{m}, more than twenty thousand times smaller than $r_\mathrm{e}$ [@schael2013]. Volume E5 returns to this problem, and quantum field theory (Volume H2) treats the energy of the electron in another way.
+with $ke^2 = \qty{1.440}{MeV fm}$, a handy value for atoms and nuclei. This length is the [classical radius of the electron]{.idx key="electron!classical radius of"}, and CODATA gives it as $\qty{2.8179e-15}{m}$ [@mohr2025]. It sets the scale at which the classical picture of the electron fails. Collisions of electrons and positrons at the [LEP collider]{.idx} show no size of the electron. Read as a radius, they put it below \qty{1.1e-19}{m}, more than twenty thousand times smaller than $r_\mathrm{e}$ [@schael2013]. Volume E5 returns to this problem, and [quantum field theory]{.idx} (Volume H2) treats the energy of the electron in another way.
 :::
 
 ::: estimate est:pot-fission (Why a uranium nucleus splits)
-A nucleus has the radius $R \approx r_0A^{1/3}$, with $A$ the number of protons and neutrons and $r_0 \approx \qty{1.2}{fm}$ [@krane1988]. A uranium 235 nucleus that has taken a neutron has $Z = 92$ protons and $A = 236$, so $R = \qty{7.42}{fm}$. Treat its charge $Ze$ as a uniform ball. By @eq:pot-ball-energy its electric energy is
+A nucleus has the radius $R \approx r_0A^{1/3}$, with $A$ the number of protons and neutrons and $r_0 \approx \qty{1.2}{fm}$ [@krane1988]. A [uranium 235]{.idx sub="fission of"} nucleus that has taken a neutron has $Z = 92$ protons and $A = 236$, so $R = \qty{7.42}{fm}$. Treat its charge $Ze$ as a uniform ball. By @eq:pot-ball-energy its electric energy is
 $$ U = \frac35\,\frac{k(Ze)^2}{R} = 0.6 \times \frac{92^2 \times \qty{1.440}{MeV fm}}{\qty{7.42}{fm}} = \qty{986}{MeV} . $$
 Split it into two equal halves with $Z = 46$ and $A = 118$, so $R = \qty{5.89}{fm}$ and $U = \qty{311}{MeV}$ each. Far apart the halves hold $\qty{621}{MeV}$, so the split lowers the electric energy by $\qty{365}{MeV}$.
 
-The nuclear force works the other way: two halves have more surface than one ball, and each surface nucleon is held less tightly. The net release is about $\qty{200}{MeV}$ [@krane1988]. Most of it is the kinetic energy of the two halves, pushed apart by their repulsion. At contact, their centres are $\qty{11.8}{fm}$ apart, and the repulsion has the energy $k(46e)^2/\qty{11.8}{fm} = \qty{259}{MeV}$, @fig:pot-fission. Real halves separate as stretched drops, farther apart than this, and get less. In 1939 Meitner and Frisch made this estimate from the charge and the radius of the nucleus and found about 200 MeV [@meitner1939].
+The nuclear force works the other way: two halves have more surface than one ball, and each surface nucleon is held less tightly. The net release is about $\qty{200}{MeV}$ [@krane1988]. Most of it is the kinetic energy of the two halves, pushed apart by their repulsion. At contact, their centres are $\qty{11.8}{fm}$ apart, and the repulsion has the energy $k(46e)^2/\qty{11.8}{fm} = \qty{259}{MeV}$, @fig:pot-fission. Real halves separate as stretched drops, farther apart than this, and get less. In 1939 [Meitner]{.idx key="Meitner, Lise"} and [Frisch]{.idx key="Frisch, Otto Robert"} made this estimate from the charge and the radius of the nucleus and found about 200 MeV [@meitner1939].
 :::
 
 ::: figure fig:pot-fission {fig=e1-04-fission width=0.8}
@@ -87,7 +87,7 @@ This is the **energy density of the electric field**. Its unit is $\mathrm{J/m^3
 For charges at rest the two pictures give the same total, and either one serves. The picture of the field is the one that lasts. A radio wave carries energy across empty space, far from any charge, and Chapter 13 finds that its energy is the $u_E$ of its electric field and a like term for its magnetic field.
 
 ::: estimate est:pot-storm-energy (The energy in the air of a storm)
-In fair weather the field near the ground is about $\qty{100}{V/m}$ [@feynman1964]. By @eq:pot-energy-density its energy per volume is $\tfrac12 \times \qty{8.85e-12}{F/m} \times (\qty{100}{V/m})^2 = \qty{4.4e-8}{J/m^3}$. At the breakdown field of air, $\qty{3e6}{V/m}$, it is $\qty{40}{J/m^3}$. Air can hold no more, and petrol holds about $\qty{3e10}{J/m^3}$. Inside a thundercloud, fields of $\qty{1e5}{V/m}$ and more are measured [@rakov2003]. Take this field through a block of air $\qty{5}{km}$ on a side. Then $u_E = \qty{0.044}{J/m^3}$, the volume is $\qty{1.25e11}{m^3}$, and the energy is about $\qty{5e9}{J}$. This agrees with the 1 to 10 GJ of a flash in @est:pot-lightning. The energy of the flash was stored in the field of the cloud.
+In [fair weather]{.idx key="fair-weather field"} the field near the ground is about $\qty{100}{V/m}$ [@feynman1964]. By @eq:pot-energy-density its energy per volume is $\tfrac12 \times \qty{8.85e-12}{F/m} \times (\qty{100}{V/m})^2 = \qty{4.4e-8}{J/m^3}$. At the breakdown field of air, $\qty{3e6}{V/m}$, it is $\qty{40}{J/m^3}$. Air can hold no more, and petrol holds about $\qty{3e10}{J/m^3}$. Inside a thundercloud, fields of $\qty{1e5}{V/m}$ and more are measured [@rakov2003]. Take this field through a block of air $\qty{5}{km}$ on a side. Then $u_E = \qty{0.044}{J/m^3}$, the volume is $\qty{1.25e11}{m^3}$, and the energy is about $\qty{5e9}{J}$. This agrees with the 1 to 10 GJ of a flash in @est:pot-lightning. The energy of the flash was stored in the field of the cloud.
 :::
 
 ::: check chk:pot-energy

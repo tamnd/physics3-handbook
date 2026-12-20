@@ -1,7 +1,7 @@
 ---
 title: Vật dẫn ở trạng thái cân bằng
 source: content/E1-electricity-and-magnetism/05-capacitors/01-cap-conductors.md
-source_hash: "a9054349"
+source_hash: "06118787"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ trong đó $\sigma$ là điện tích trên mỗi đơn vị diện tích của 
 Một phần nhỏ của bề mặt một vật dẫn tích điện. Bên trong kim loại, điện trường bằng không. Ngay bên ngoài, điện trường hướng thẳng ra khỏi bề mặt, với độ lớn $\sigma/\varepsilon_0$. Một điện trường dọc theo bề mặt, bị gạch chéo, không thể tồn tại ở trạng thái cân bằng, vì nó sẽ làm các điện tích mặt chuyển động.
 :::
 
-Đây là các điều kiện biên của một vật dẫn. Hãy chú ý lí do của tính chất 1. Điện trường bên trong bằng không không phải vì ở đó không có điện tích. Các điện tích tự do của kim loại có ở đó, và điện trường của chúng triệt tiêu điện trường của các điện tích bên ngoài.
+Đây là các [điều kiện biên]{.idx key="điều kiện biên!của một vật dẫn"} của một vật dẫn. Hãy chú ý lí do của tính chất 1. Điện trường bên trong bằng không không phải vì ở đó không có điện tích. Các điện tích tự do của kim loại có ở đó, và điện trường của chúng triệt tiêu điện trường của các điện tích bên ngoài.
 
 ## Điện tích tập trung ở các mũi nhọn
 
@@ -54,7 +54,7 @@ Theo @eq:cap-two-spheres, điện trường tại bề mặt là $E = V/R$. Khô
 
 ## Cột thu lôi
 
-Dưới một đám mây giông, mặt dưới của đám mây thường mang điện âm, và mặt đất bên dưới trở nên mang điện dương do hưởng ứng. Một thanh kim loại trên mái nhà, nối với đất bằng một dây dẫn dày, là một phần của vật dẫn mặt đất. Đầu của nó là một mũi nhọn, nên điện trường gần đầu thanh lớn gấp nhiều lần điện trường trên mặt đất phẳng (@fig:cap-lightning-rod). Không khí ở đầu thanh bị đánh thủng trước, và một luồng phóng điện đi lên từ đầu thanh thường gặp tia sét đi xuống từ đám mây. Cột thu lôi không ngăn được sét. Nó cho dòng điện một đường đi xuống đất qua dây dẫn, ở bên ngoài các bức tường của tòa nhà.
+Dưới một đám mây giông, mặt dưới của đám mây thường mang điện âm, và mặt đất bên dưới trở nên mang điện dương do hưởng ứng. Một [thanh kim loại trên mái nhà]{.idx key="cột thu lôi"}, nối với đất bằng một dây dẫn dày, là một phần của vật dẫn mặt đất. Đầu của nó là một mũi nhọn, nên điện trường gần đầu thanh lớn gấp nhiều lần điện trường trên mặt đất phẳng (@fig:cap-lightning-rod). Không khí ở đầu thanh bị đánh thủng trước, và một luồng phóng điện đi lên từ đầu thanh thường gặp tia sét đi xuống từ đám mây. Cột thu lôi không ngăn được sét. Nó cho dòng điện một đường đi xuống đất qua dây dẫn, ở bên ngoài các bức tường của tòa nhà.
 
 ::: figure fig:cap-lightning-rod {fig=e1-05-lightning-rod width=0.8}
 Điện trường được tính gần một thanh nối đất dưới một đám mây mang điện âm, trong một mặt phẳng đi qua thanh. Ở xa thanh, điện trường là điện trường đều và hướng lên, từ mặt đất mang điện dương đến đám mây. Các đường sức điện, màu mực, uốn cong về phía thanh và dồn lại ở đầu thanh. Các đường đẳng thế nét đứt màu xám nằm sít nhau phía trên đầu thanh, nơi điện trường mạnh nhất.

@@ -1,7 +1,7 @@
 ---
 title: Quan niệm sai
 source: content/E1-electricity-and-magnetism/07-magnetic-field/07-mag-misconceptions.md
-source_hash: "2617d8c4"
+source_hash: "54e4f4dd"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Năm quan niệm sai về lực từ rất phổ biến. Mỗi quan niệm dưới đây đi kèm bằng chứng chống lại nó.
 
 ::: misconception mis:mag-does-work (Lực từ thực hiện công)
-Lực từ tác dụng lên một điện tích vuông góc với vận tốc của nó, nên công suất $q(\mathbf{v}\times\mathbf{B})\cdot\mathbf{v}$ của lực này luôn bằng không (@der:mag-no-work). Một proton trong máy gia tốc cyclotron chuyển động vòng này qua vòng khác với cùng một tốc độ, cho tới khi điện trường giữa hai chữ D làm nó nhanh lên (@sec:mag-motion). Nhưng một động cơ nâng được một vật nặng, và sợi dây của @fig:mag-jumping-wire bật lên. Ở đó có một cái gì đó thực hiện công. @fig:mag-mis-work cho thấy đó là gì. Khi sợi dây chuyển động, vận tốc của một hạt tải điện trong dây bằng vận tốc trôi dọc theo dây cộng với vận tốc của sợi dây. Lực từ vuông góc với tổng này. Một phần của lực đẩy sợi dây và thực hiện công dương. Phần kia đẩy ngược lại chuyển động trôi của các hạt tải điện và thực hiện một công âm có cùng độ lớn. Bộ pin duy trì dòng điện chống lại phần thứ hai này, và chính bộ pin cung cấp năng lượng. Chương 10 gọi lực đẩy ngược lại chuyển động trôi này là suất phản điện động của động cơ.
+Lực từ tác dụng lên một điện tích vuông góc với vận tốc của nó, nên công suất $q(\mathbf{v}\times\mathbf{B})\cdot\mathbf{v}$ của lực này luôn bằng không (@der:mag-no-work). Một proton trong máy gia tốc cyclotron chuyển động vòng này qua vòng khác với cùng một tốc độ, cho tới khi điện trường giữa hai chữ D làm nó nhanh lên (@sec:mag-motion). Nhưng một động cơ nâng được một vật nặng, và sợi dây của @fig:mag-jumping-wire bật lên. Ở đó có một cái gì đó thực hiện công. @fig:mag-mis-work cho thấy đó là gì. Khi sợi dây chuyển động, vận tốc của một hạt tải điện trong dây bằng vận tốc trôi dọc theo dây cộng với vận tốc của sợi dây. Lực từ vuông góc với tổng này. Một phần của lực đẩy sợi dây và thực hiện công dương. Phần kia đẩy ngược lại chuyển động trôi của các hạt tải điện và thực hiện một công âm có cùng độ lớn. Bộ pin duy trì dòng điện chống lại phần thứ hai này, và chính bộ pin cung cấp năng lượng. Chương 10 gọi lực đẩy ngược lại chuyển động trôi này là [suất phản điện động]{.idx} của động cơ.
 :::
 
 ::: figure fig:mag-mis-work {fig=e1-07-mis-work width=0.6}
@@ -21,7 +21,7 @@ Từ trường chỉ tác dụng lên các điện tích chuyển động, vì l
 :::
 
 ::: misconception mis:mag-north-pole (Cực bắc của Trái Đất là một cực bắc của nam châm)
-Một kim la bàn là một nam châm, và đầu bắc của nó chỉ về hướng bắc. Đầu bắc của một nam châm bị hút về phía cực nam của một nam châm khác. Vậy ở Bắc Cực, gần cực bắc địa lí, Trái Đất có một cực từ thuộc loại cực nam (@fig:mag-earth-poles). Các đường sức từ ở bên ngoài Trái Đất đi từ nửa nam sang nửa bắc, và mômen lưỡng cực từ của Trái Đất hướng gần về phía nam. Điểm ở gần phía bắc, nơi từ trường hướng thẳng xuống, được gọi là cực từ bắc vì nó ở phía bắc, không phải vì loại cực của nó. Nó cũng không nằm ở cực địa lí. Theo mô hình IGRF-14, năm 2026 nó ở vĩ độ $85.5^\circ$ bắc, cách cực địa lí khoảng $\qty{500}{km}$, và mỗi năm nó di chuyển hàng chục kilômét. Ở bán cầu nam, kim la bàn cũng chỉ về hướng bắc, về phía cực bắc địa lí, chứ không chỉ về phía cực gần nhất. Bài thực hành của @sec:mag-earth-lab đo góc từ khuynh của từ trường, đại lượng cho biết các cực nằm ở đâu: từ trường hướng xuống ở nửa bắc của Trái Đất và hướng lên ở nửa nam.
+Một kim la bàn là một nam châm, và đầu bắc của nó chỉ về hướng bắc. Đầu bắc của một nam châm bị hút về phía cực nam của một nam châm khác. Vậy ở Bắc Cực, gần cực bắc địa lí, Trái Đất có một cực từ thuộc loại cực nam (@fig:mag-earth-poles). Các đường sức từ ở bên ngoài Trái Đất đi từ nửa nam sang nửa bắc, và mômen lưỡng cực từ của Trái Đất hướng gần về phía nam. Điểm ở gần phía bắc, nơi từ trường hướng thẳng xuống, được gọi là [cực từ bắc]{.idx} vì nó ở phía bắc, không phải vì loại cực của nó. Nó cũng không nằm ở cực địa lí. Theo mô hình IGRF-14, năm 2026 nó ở vĩ độ $85.5^\circ$ bắc, cách cực địa lí khoảng $\qty{500}{km}$, và mỗi năm nó di chuyển hàng chục kilômét. Ở bán cầu nam, kim la bàn cũng chỉ về hướng bắc, về phía cực bắc địa lí, chứ không chỉ về phía cực gần nhất. Bài thực hành của @sec:mag-earth-lab đo góc từ khuynh của từ trường, đại lượng cho biết các cực nằm ở đâu: từ trường hướng xuống ở nửa bắc của Trái Đất và hướng lên ở nửa nam.
 :::
 
 ::: figure fig:mag-earth-poles {fig=e1-07-earth-poles width=0.8}
