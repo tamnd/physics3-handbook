@@ -36,6 +36,10 @@ $$ \tilde{x} = \frac{F_0/m}{\omega_0^2 - \omega^2 + i\gamma\omega} . $$ {#eq:rsn
 Then $x_\mathrm{p} = \operatorname{Re}\left(\tilde{x}e^{i\omega t}\right)$ solves @eq:rsn-standard.
 :::
 
+::: lean der:rsn-complex-amplitude
+Lean checks this derivation for $\gamma \ne 0$ and $\omega \ne 0$, and for any real $F_0$, $\omega_0$ and $m$. It shows that $\omega_0^2 - \omega^2 + i\gamma\omega \ne 0$, and that a complex $\tilde{x}$ obeys the equation without the exponential exactly when it is @eq:rsn-complex-amplitude. It also shows that $x_\mathrm{p} = \operatorname{Re}(\tilde{x}e^{i\omega t})$ solves @eq:rsn-standard at each time, and that $|\tilde{x}| = |F_0/m|/\sqrt{(\omega_0^2 - \omega^2)^2 + \gamma^2\omega^2}$.
+:::
+
 The constant $\tilde{x}$ is the complex amplitude of the motion. It holds two real numbers. Write it in polar form as $\tilde{x} = Ae^{-i\delta}$, with $A \ge 0$. Then
 $$ x_\mathrm{p} = \operatorname{Re}\left(Ae^{-i\delta}e^{i\omega t}\right) = A\cos(\omega t - \delta) . $$
 The block moves at the frequency of the drive, not at its own. Its amplitude $A$ is the size of $\tilde{x}$, and $\delta$ is the angle by which the motion lags behind the force. E1, Chapter 11, solved the driven RLC circuit in the same way, with the impedance $Z$ of the circuit in the denominator.

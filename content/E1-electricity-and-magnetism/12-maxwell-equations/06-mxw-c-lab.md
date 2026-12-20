@@ -34,6 +34,10 @@ $$ \frac{\delta c_\text{lab}}{c_\text{lab}} = \frac12\sqrt{u_\varepsilon^2 + u_\
 The square root halves each relative uncertainty. A speed from two inputs that are each known to 4 percent is known to 2.8 percent.
 :::
 
+::: lean der:mxw-c-uncertainty
+Lean checks this derivation for $\varepsilon_0 > 0$ and $\mu_0 > 0$, with $c_\text{lab} = 1/\sqrt{\varepsilon_0\mu_0}$. It shows the logarithm of the first step, and it computes the derivatives of $c_\text{lab}$ in $\varepsilon_0$ and in $\mu_0$. From them it shows that a relative change of each input gives $-\tfrac12$ times that change in $c_\text{lab}$. It also shows that $\sqrt{(\tfrac12u_\varepsilon)^2 + (\tfrac12u_\mu)^2} = \tfrac12\sqrt{u_\varepsilon^2 + u_\mu^2}$. The rule that independent errors add in squares is an assumption in Lean.
+:::
+
 @fig:mxw-squares draws the rule as a right triangle. The legs are the two halves, and the hypotenuse is the result, so the larger input sets most of it.
 
 ::: figure fig:mxw-squares {fig=e1-12-squares width=1}

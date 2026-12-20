@@ -1,7 +1,7 @@
 ---
 title: Mạch điện xoay chiều và tổng trở
 source: content/E1-electricity-and-magnetism/11-inductance-ac/05-lac-ac.md
-source_hash: "ccfffa79"
+source_hash: "2300bb38"
 translator: agent
 reviewed_by: ""
 ---
@@ -74,7 +74,7 @@ $$ I_0 = \frac{V_0}{\sqrt{R^2 + \left(\omega L - 1/(\omega C)\right)^2}} . $$ {#
 :::
 
 ::: lean der:lac-driven
-Lean kiểm tra phép suy ra này với $R > 0$ và $\omega \ne 0$. Nó giả thiết rằng số phức $\hat{q}$ thoả mãn $(-\omega^2L + i\omega R + 1/C)\hat{q} = V_0$. Từ đó nó chỉ ra rằng $q = \mathrm{Re}[\hat{q}\,e^{i\omega t}]$ là nghiệm của @eq:lac-driven-ode tại mọi thời điểm, rằng $i\omega\hat{q} = V_0/Z$ với $Z$ của @eq:lac-z-series, rằng $|Z| = \sqrt{R^2 + X^2}$, và $|\hat{I}| = |V_0|/\sqrt{R^2 + X^2}$, như trong @eq:lac-i0. Lean không kiểm tra góc $\varphi$.
+Lean kiểm tra phép suy ra này với $R > 0$ và $\omega \ne 0$. Nó giả thiết rằng số phức $\hat{q}$ thoả mãn $(-\omega^2L + i\omega R + 1/C)\hat{q} = V_0$. Từ đó nó chỉ ra rằng $q = \mathrm{Re}[\hat{q}\,e^{i\omega t}]$ là nghiệm của @eq:lac-driven-ode tại mọi thời điểm, rằng $i\omega\hat{q} = V_0/Z$ với $Z$ của @eq:lac-z-series, rằng $|Z| = \sqrt{R^2 + X^2}$, và $|\hat{I}| = |V_0|/\sqrt{R^2 + X^2}$, như trong @eq:lac-i0. Lean không kiểm tra góc $\varphi$. Lean cũng kiểm tra @der:lac-z-minimum với $R > 0$, $L > 0$ và $C > 0$. Tại mọi $\omega$, nó chỉ ra $|Z| \ge R$, với dấu bằng khi và chỉ khi $X = 0$, và $|V_0|/|Z| \le |V_0|/R$. Với $\omega > 0$, nó chỉ ra rằng $X = 0$ khi và chỉ khi $\omega = 1/\sqrt{LC}$.
 :::
 
 Dòng điện trễ pha so với nguồn một góc $\varphi$. Ở trên tần số mà tại đó $X = 0$, cuộn dây chiếm ưu thế, $\varphi$ dương, và dòng điện trễ pha. Ở dưới tần số đó, tụ điện chiếm ưu thế, $\varphi$ âm, và dòng điện sớm pha. @fig:lac-z-plane biểu diễn $Z$ thành một mũi tên trong mặt phẳng phức. Khi $\omega$ tăng, đầu mũi tên đi lên dọc theo đường $\mathrm{Re}\,Z = R$.

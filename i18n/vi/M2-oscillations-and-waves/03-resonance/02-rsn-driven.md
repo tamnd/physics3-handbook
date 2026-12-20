@@ -1,7 +1,7 @@
 ---
 title: Dao động tử cưỡng bức
 source: content/M2-oscillations-and-waves/03-resonance/02-rsn-driven.md
-source_hash: "ca42d502"
+source_hash: "a1f65a5e"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,6 +38,10 @@ $$ \left(\omega_0^2 - \omega^2 + i\gamma\omega\right)\tilde{x}\,e^{i\omega t} = 
 Hàm mũ được giản ước, và phương trình đúng tại mọi thời điểm khi và chỉ khi
 $$ \tilde{x} = \frac{F_0/m}{\omega_0^2 - \omega^2 + i\gamma\omega} . $$ {#eq:rsn-complex-amplitude}
 Khi đó $x_\mathrm{p} = \operatorname{Re}\left(\tilde{x}e^{i\omega t}\right)$ là nghiệm của @eq:rsn-standard.
+:::
+
+::: lean der:rsn-complex-amplitude
+Lean kiểm tra phép suy ra này với $\gamma \ne 0$ và $\omega \ne 0$, và với mọi $F_0$, $\omega_0$ và $m$ thực. Nó chỉ ra rằng $\omega_0^2 - \omega^2 + i\gamma\omega \ne 0$, và một số phức $\tilde{x}$ thoả mãn phương trình không có hàm mũ khi và chỉ khi nó là @eq:rsn-complex-amplitude. Nó cũng chỉ ra rằng $x_\mathrm{p} = \operatorname{Re}(\tilde{x}e^{i\omega t})$ là nghiệm của @eq:rsn-standard tại mọi thời điểm, và $|\tilde{x}| = |F_0/m|/\sqrt{(\omega_0^2 - \omega^2)^2 + \gamma^2\omega^2}$.
 :::
 
 Hằng số $\tilde{x}$ là biên độ phức của chuyển động. Nó chứa hai số thực. Viết nó dưới dạng cực là $\tilde{x} = Ae^{-i\delta}$, với $A \ge 0$. Khi đó

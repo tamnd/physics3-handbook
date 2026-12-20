@@ -48,7 +48,7 @@ $$ P = \frac{V_0I_0}{2}\cos\varphi = V_\mathrm{rms}I_\mathrm{rms}\cos\varphi . $
 :::
 
 ::: lean der:lac-power
-Lean checks the first step at each time, for any real $V_0$, $I_0$ and $\varphi$: $V_0\cos(\omega t)\,I_0\cos(\omega t - \varphi) = \tfrac12 V_0I_0[\cos\varphi + \cos(2\omega t - \varphi)]$. For $\omega \ne 0$ it also checks @eq:lac-power: the integral of $p$ over one period, from any $t_0$ to $t_0 + 2\pi/\omega$, divided by the period, is $\tfrac12 V_0I_0\cos\varphi$.
+Lean checks the first step at each time, for any real $V_0$, $I_0$ and $\varphi$: $V_0\cos(\omega t)\,I_0\cos(\omega t - \varphi) = \tfrac12 V_0I_0[\cos\varphi + \cos(2\omega t - \varphi)]$. For $\omega \ne 0$ it also checks @eq:lac-power: the integral of $p$ over one period, from any $t_0$ to $t_0 + 2\pi/\omega$, divided by the period, is $\tfrac12 V_0I_0\cos\varphi$. Lean also checks @der:lac-cos2-mean for $\omega \ne 0$ and any $t_0$: the mean of $\cos 2\omega t$ over the period is $0$, $\cos^2(\omega t) = \tfrac12(1 + \cos 2\omega t)$ at each time, and the mean of $\cos^2(\omega t)$ over the period is $\tfrac12$.
 :::
 
 The factor $\cos\varphi$ is the **power factor** of the circuit. It is 1 for a resistor and 0 for an ideal coil or capacitor. For the series RLC circuit, @eq:lac-z-size gives $\cos\varphi = R/|Z|$. With $V_\mathrm{rms} = |Z|I_\mathrm{rms}$, @eq:lac-power becomes $P = RI_\mathrm{rms}^2$: all of the mean power goes into the resistor.

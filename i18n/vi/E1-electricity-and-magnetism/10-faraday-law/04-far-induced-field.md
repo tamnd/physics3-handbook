@@ -1,7 +1,7 @@
 ---
 title: Điện trường cảm ứng
 source: content/E1-electricity-and-magnetism/10-faraday-law/04-far-induced-field.md
-source_hash: "82aba340"
+source_hash: "8414a5ed"
 translator: agent:m1ch07
 reviewed_by: ""
 ---
@@ -46,6 +46,10 @@ $$ E \cdot 2\pi r = \pi r^2\frac{\mathrm{d}B}{\mathrm{d}t} , \qquad E = \frac{r}
 Bên ngoài, $r > R$, từ trường bằng không ở bên ngoài lớp dây quấn, nên từ thông qua đĩa là $\pi R^2B$, dù bán kính $r$ của đường tròn là bao nhiêu:
 $$ E \cdot 2\pi r = \pi R^2\frac{\mathrm{d}B}{\mathrm{d}t} , \qquad E = \frac{R^2}{2r}\,\frac{\mathrm{d}B}{\mathrm{d}t} . $$ {#eq:far-e-outside}
 Hai biểu thức khớp nhau tại lớp dây quấn. Theo định luật Lenz, điện trường hướng vòng quanh trục theo chiều mà một dòng điện chạy theo chiều đó sẽ tạo ra một từ trường chống lại sự tăng của $\mathbf{B}$.
+:::
+
+::: lean der:far-solenoid-e
+Lean kiểm tra hai kết quả cho một ống dây bán kính $R$ và một đường tròn bán kính $r > 0$. Nó lấy từ thông qua đĩa là $\pi r^2B$ với $r \le R$ và $\pi R^2B$ với $r \ge R$. Khi $B$ có đạo hàm, Lean chỉ ra rằng từ thông có đạo hàm $\pi r^2\,\mathrm{d}B/\mathrm{d}t$ ở trong và $\pi R^2\,\mathrm{d}B/\mathrm{d}t$ ở ngoài. Với $E \cdot 2\pi r$ bằng tốc độ biến thiên này, nó chỉ ra @eq:far-e-inside với $r \le R$ và @eq:far-e-outside với $r \ge R$, và rằng $E$ là một hàm liên tục của $r$, nên hai kết quả khớp nhau tại cuộn dây. Vế trái của @eq:far-integral và hướng của $\mathbf{E}$ là các giả thiết trong Lean.
 :::
 
 Bên trong, điện trường tăng tỉ lệ với khoảng cách tới trục, giống như tốc độ của một điểm trên một bánh xe đang quay. Bên ngoài, nó giảm theo $1/r$. Hãy để ý phía bên ngoài: ở đó không có từ trường, nhưng có điện trường. Một vòng dây quấn quanh một ống dây, ở bên ngoài ống, có suất điện động $\pi R^2\,\mathrm{d}B/\mathrm{d}t$ dù vòng lớn tới đâu, mặc dù từ trường $\mathbf{B}$ bằng không dọc theo toàn bộ dây. Cái mà định luật cần là từ thông qua vòng, chứ không phải từ trường tại dây.

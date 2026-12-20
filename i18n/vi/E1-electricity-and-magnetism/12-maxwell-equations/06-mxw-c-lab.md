@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: tốc độ ánh sáng trên bàn học"
 source: content/E1-electricity-and-magnetism/12-maxwell-equations/06-mxw-c-lab.md
-source_hash: "9c41611a"
+source_hash: "68a06d2b"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -36,6 +36,10 @@ Kết quả phụ thuộc vào hai đại lượng đầu vào qua các lũy th�
 Lấy logarit: $\ln c_\text{lab} = -\tfrac12\ln\varepsilon_0 - \tfrac12\ln\mu_0$. Một thay đổi nhỏ $\delta\varepsilon_0$ làm $\ln\varepsilon_0$ thay đổi $\delta\varepsilon_0/\varepsilon_0$, nên nó làm $\ln c_\text{lab}$, tức là thay đổi tương đối của $c_\text{lab}$, thay đổi $-\tfrac12 u_\varepsilon$. Tương tự, $\delta\mu_0$ làm nó thay đổi $-\tfrac12 u_\mu$. Hai bài thực hành tách biệt nhau, nên sai số của chúng độc lập, và các sai số độc lập cộng theo bình phương:
 $$ \frac{\delta c_\text{lab}}{c_\text{lab}} = \frac12\sqrt{u_\varepsilon^2 + u_\mu^2} . $$ {#eq:mxw-c-uncertainty}
 Căn bậc hai làm mỗi độ bất định tương đối giảm một nửa. Một tốc độ tính từ hai đầu vào, mỗi đầu vào biết đến 4 phần trăm, được biết đến 2,8 phần trăm.
+:::
+
+::: lean der:mxw-c-uncertainty
+Lean kiểm tra phép suy ra này với $\varepsilon_0 > 0$ và $\mu_0 > 0$, với $c_\text{lab} = 1/\sqrt{\varepsilon_0\mu_0}$. Nó chỉ ra logarit của bước đầu, và tính các đạo hàm của $c_\text{lab}$ theo $\varepsilon_0$ và theo $\mu_0$. Từ đó nó chỉ ra rằng một thay đổi tương đối của mỗi đầu vào cho thay đổi bằng $-\tfrac12$ lần thay đổi đó ở $c_\text{lab}$. Nó cũng chỉ ra $\sqrt{(\tfrac12u_\varepsilon)^2 + (\tfrac12u_\mu)^2} = \tfrac12\sqrt{u_\varepsilon^2 + u_\mu^2}$. Quy tắc các sai số độc lập cộng theo bình phương là một giả thiết trong Lean.
 :::
 
 @fig:mxw-squares vẽ quy tắc này thành một tam giác vuông. Hai cạnh góc vuông là hai nửa, và cạnh huyền là kết quả, nên đầu vào lớn hơn quyết định phần lớn kết quả.

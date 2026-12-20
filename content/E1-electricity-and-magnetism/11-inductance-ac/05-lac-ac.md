@@ -72,7 +72,7 @@ $$ I_0 = \frac{V_0}{\sqrt{R^2 + \left(\omega L - 1/(\omega C)\right)^2}} . $$ {#
 :::
 
 ::: lean der:lac-driven
-Lean checks this derivation for $R > 0$ and $\omega \ne 0$. It assumes that the complex number $\hat{q}$ obeys $(-\omega^2L + i\omega R + 1/C)\hat{q} = V_0$. From this it shows that $q = \mathrm{Re}[\hat{q}\,e^{i\omega t}]$ solves @eq:lac-driven-ode at each time, that $i\omega\hat{q} = V_0/Z$ with $Z$ of @eq:lac-z-series, that $|Z| = \sqrt{R^2 + X^2}$, and that $|\hat{I}| = |V_0|/\sqrt{R^2 + X^2}$, as in @eq:lac-i0. Lean does not check the angle $\varphi$.
+Lean checks this derivation for $R > 0$ and $\omega \ne 0$. It assumes that the complex number $\hat{q}$ obeys $(-\omega^2L + i\omega R + 1/C)\hat{q} = V_0$. From this it shows that $q = \mathrm{Re}[\hat{q}\,e^{i\omega t}]$ solves @eq:lac-driven-ode at each time, that $i\omega\hat{q} = V_0/Z$ with $Z$ of @eq:lac-z-series, that $|Z| = \sqrt{R^2 + X^2}$, and that $|\hat{I}| = |V_0|/\sqrt{R^2 + X^2}$, as in @eq:lac-i0. Lean does not check the angle $\varphi$. Lean also checks @der:lac-z-minimum for $R > 0$, $L > 0$ and $C > 0$. At each $\omega$ it shows $|Z| \ge R$, with equality exactly when $X = 0$, and $|V_0|/|Z| \le |V_0|/R$. For $\omega > 0$, it shows that $X = 0$ exactly when $\omega = 1/\sqrt{LC}$.
 :::
 
 The current falls behind the source by the angle $\varphi$. Above the frequency where $X = 0$ the coil wins, $\varphi$ is positive, and the current lags. Below it the capacitor wins, $\varphi$ is negative, and the current leads. @fig:lac-z-plane shows $Z$ as an arrow in the complex plane. As $\omega$ grows, its tip moves up the line $\mathrm{Re}\,Z = R$.

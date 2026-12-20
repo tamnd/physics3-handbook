@@ -17,6 +17,10 @@ So the motion of the two blocks is
 $$ x_1 = A\cos\!\Big(\frac{\omega_2 - \omega_1}{2}\,t\Big)\cos\bar\omega t, \qquad x_2 = A\sin\!\Big(\frac{\omega_2 - \omega_1}{2}\,t\Big)\sin\bar\omega t, \qquad \bar\omega = \frac{\omega_1 + \omega_2}{2}. $$ {#eq:cpl-beats}
 :::
 
+::: lean der:cpl-beat-sum
+Lean checks the two formulas for the sum and the difference of two cosines, for all real $\omega_1$, $\omega_2$ and $t$. For any real $A$, it also checks that $\tfrac12 A(\cos\omega_1 t + \cos\omega_2 t)$ and $\tfrac12 A(\cos\omega_1 t - \cos\omega_2 t)$ are the two products of @eq:cpl-beats. It uses the formulas of Mathlib for the cosine of a sum and of a difference.
+:::
+
 When the two normal frequencies are close, each line of @eq:cpl-beats is a fast oscillation at the mean angular frequency $\bar\omega$, multiplied by a slow factor. The slow factor acts as an amplitude that changes with time, the [envelope]{.idx} of the motion. The envelope of block 1 starts at $A$ and falls to zero, while the envelope of block 2 starts at zero and grows to $A$. Then the roles change. This slow exchange of the motion is called **beats**. @fig:cpl-beats shows it for two pendulums.
 
 ::: figure fig:cpl-beats {fig=m2-04-beats width=1}
