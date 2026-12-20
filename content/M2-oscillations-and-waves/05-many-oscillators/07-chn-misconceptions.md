@@ -9,7 +9,7 @@ A chain of $N$ masses has $N$ modes, no more (@sec:chn-sine-modes). The shape of
 :::
 
 ::: misconception mis:chn-harmonics (The modes of a beaded string are multiples of the lowest)
-On a smooth string, $f_n = nf_1$. On a chain, $f_n$ grows as $\sin(n\pi/(2(N + 1)))$ (@eq:chn-omega-n), so the high modes fall behind. In the lab of @sec:chn-beaded-string, $f_5$ is $3.71f_1$, not $5f_1$.
+On a smooth string, $f_n = nf_1$. On a chain, $f_n$ grows as $\sin(n\pi/(2(N + 1)))$ (@eq:chn-omega-n), so the high modes fall behind. For the five beads of the lab of @sec:chn-beaded-string the theory gives $f_5 = 3.73f_1$, and the simulated readings give $3.71f_1$, not $5f_1$.
 :::
 
 ::: misconception mis:chn-any-frequency (A chain carries a wave of any frequency)

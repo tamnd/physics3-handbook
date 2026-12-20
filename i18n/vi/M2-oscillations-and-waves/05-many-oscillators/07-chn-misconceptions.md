@@ -1,7 +1,7 @@
 ---
 title: Các quan niệm sai
 source: content/M2-oscillations-and-waves/05-many-oscillators/07-chn-misconceptions.md
-source_hash: "c0e98b6a"
+source_hash: "853ee4ab"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Một chuỗi gồm $N$ khối lượng có $N$ mode, không hơn (@sec:chn-sine
 :::
 
 ::: misconception mis:chn-harmonics (Các mode của một sợi dây xâu hạt là bội số của mode thấp nhất)
-Trên một sợi dây trơn, $f_n = nf_1$. Trên một chuỗi, $f_n$ tăng theo $\sin(n\pi/(2(N + 1)))$ (@eq:chn-omega-n), nên các mode cao bị tụt lại. Trong bài thực hành ở @sec:chn-beaded-string, $f_5$ bằng $3.71f_1$, không phải $5f_1$.
+Trên một sợi dây trơn, $f_n = nf_1$. Trên một chuỗi, $f_n$ tăng theo $\sin(n\pi/(2(N + 1)))$ (@eq:chn-omega-n), nên các mode cao bị tụt lại. Với năm hạt của bài thực hành ở @sec:chn-beaded-string, lý thuyết cho $f_5 = 3.73f_1$, và các số đọc mô phỏng cho $3.71f_1$, không phải $5f_1$.
 :::
 
 ::: misconception mis:chn-any-frequency (Một chuỗi truyền được sóng ở mọi tần số)
