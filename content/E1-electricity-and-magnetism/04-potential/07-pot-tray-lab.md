@@ -30,7 +30,11 @@ Use only a 9 V battery, never a mains adapter or a car battery. Keep the salt to
 
 The readings $V_+$ and $V_-$ next to the tins are not \qty{9}{V} and \qty{0}{V}. A tin and the salt water meet at a thin layer where chemistry takes place, and the current loses some volts in that layer. The size of each drop depends on the metal, the salt and the current, so the lab measures it: the readings next to the tins give it. The water outside the layers still obeys Laplace's equation, with $V_+$ and $V_-$ in place of \qty{9}{V} and \qty{0}{V}.
 
-Start with the line $x = \qty{15}{cm}$. Reflect the set-up in this line. The two tins change places, so the potential at each point becomes $V_+ + V_- - V$. A point on the line stays where it is, so there $V = V_+ + V_- - V$, and $V = (V_+ + V_-)/2$ at every point of the line. Your readings there check the set-up.
+Start with the line $x = \qty{15}{cm}$. Reflect the set-up in this line. The two tins change places, so the potential at each point becomes $V_+ + V_- - V$. A point on the line stays where it is, so there $V = V_+ + V_- - V$, and $V = (V_+ + V_-)/2$ at every point of the line. Your readings there check the set-up. The check also shows whether the box stands level. Where the layer of water is thicker, the current flows more easily, so the reading at the centre moves away from $(V_+ + V_-)/2$ (@fig:pot-tray-tilt).
+
+::: figure fig:pot-tray-tilt {fig=e1-04-lab-tilt width=0.95}
+The model of @fig:pot-tray-setup in a box that does not stand level. In a layer of water whose depth changes from place to place, the potential does not obey Laplace's equation, because the current flows more easily where the layer is thicker. (a) The change in $V$ when the layer is \qty{0.8}{cm} thick at the left wall and \qty{1.2}{cm} at the right, along the centre line (colour) and along $y = \qty{17.5}{cm}$ (dashed). The shallow side near the $+$ tin has the larger resistance, so more of the \qty{9}{V} is lost there. (b) The reading at the centre against $\Delta d$, the depth at the right wall minus the depth at the left wall. Each millimetre of $\Delta d$ moves the reading by about \qty{0.05}{V}, so \qty{4}{mm} uses up the \qty{0.2}{V} that the analysis allows (grey band).
+:::
 
 To compare the other readings with the model, scale each reading $V$ with
 $$ V_\text{scaled} = \qty{9}{V}\times\frac{V - V_-}{V_+ - V_-} . $$

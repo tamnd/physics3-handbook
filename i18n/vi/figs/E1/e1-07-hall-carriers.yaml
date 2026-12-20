@@ -1,0 +1,11 @@
+# The labels of figs/E1/e1-07-hall-carriers.py in Vietnamese.
+'$\frac{(nq)_\mathrm{Hall}}{-e\,n_\mathrm{val}}$': '$\frac{(nq)_\mathrm{Hall}}{-e\,n_\mathrm{val}}$'
+'(a)~six metals': '(a)~sáu kim loại'
+'(b)~the size of the voltage': '(b)~độ lớn của điện áp'
+'free electrons': 'electron tự do'
+'sign of positive carriers': 'dấu của hạt tải điện dương'
+'semiconductors': 'chất bán dẫn'
+'metals': 'kim loại'
+'sensor': 'cảm biến'
+'copper': 'đồng'
+'Two panels. The first is a bar chart for six metals: lithium, sodium, beryllium, magnesium, indium and aluminium. Each bar is the measured Hall voltage divided by the value that free valence electrons give, so the free-electron model is a horizontal line at 1. Lithium is at 0.8 and sodium at 1.2. The bars of the other four metals point down, between minus 0.2 and minus 0.4: their Hall voltage has the sign of positive carriers. The second panel is a plot on logarithmic scales of the Hall voltage against the number of carriers per cubic metre, for a current of 1 milliampere, a field of 0.1 tesla and a layer 10 micrometres thick. It is a straight line that falls as the number grows. A point on the line marks the sensor, with about 6 millivolts at 10 to the 22 carriers, and another point marks copper, with less than one nanovolt at about 10 to the 29. Shaded bands mark the ranges of semiconductors and of metals.': 'Hai ô. Ô thứ nhất là biểu đồ cột cho sáu kim loại: liti, natri, berili, magie, indi và nhôm. Mỗi cột là điện áp Hall đo được chia cho giá trị mà các electron hoá trị tự do cho, nên mô hình electron tự do là một đường nằm ngang tại 1. Liti ở 0,8 và natri ở 1,2. Các cột của bốn kim loại còn lại hướng xuống, trong khoảng từ âm 0,2 đến âm 0,4: điện áp Hall của chúng có dấu của các hạt tải điện dương. Ô thứ hai là đồ thị trên thang logarit của điện áp Hall theo số hạt tải điện trong mỗi mét khối, với dòng điện 1 miliampe, từ trường 0,1 tesla và một lớp dày 10 micrômét. Đó là một đường thẳng đi xuống khi số hạt tải điện tăng. Một điểm trên đường đánh dấu cảm biến, khoảng 6 milivôn tại 10 mũ 22 hạt tải điện, và một điểm khác đánh dấu đồng, dưới một nanôvôn tại khoảng 10 mũ 29. Các dải tô bóng đánh dấu khoảng của chất bán dẫn và của kim loại.'

@@ -1,7 +1,7 @@
 ---
 title: Quan niệm sai
 source: content/E1-electricity-and-magnetism/04-potential/08-pot-misconceptions.md
-source_hash: "5b89001d"
+source_hash: "0f6a2a72"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,7 +29,11 @@ Trên một mặt đẳng thế, lực không có thành phần nào dọc theo 
 :::
 
 ::: misconception mis:pot-high-voltage (Điện áp cao lúc nào cũng nguy hiểm)
-Một điện thế cao cần có điện tích (@sec:pot-potential), và tác hại đến từ năng lượng và dòng điện. Vòm của một máy phát Van de Graaff ở trường học, ở \qty{300}{kV}, giữ vài microculông và chưa tới một jun (@exr:pot-dome-spark). Một tia lửa điện từ nó gây đau, nhưng nó mang quá ít điện tích và năng lượng để gây hại cho một người khoẻ mạnh. Quả bóng bay đã cọ xát của @ex:chg-balloon-data, với \qty{0.33}{µC} trên bán kính \qty{12}{cm}, ở khoảng \qty{25}{kV}. Một [ổ cắm điện lưới]{.idx key="điện lưới!nguy hiểm của"} ở vài trăm vôn có thể gây chết người, vì nó tiếp tục đẩy một dòng điện qua cơ thể chừng nào còn tiếp xúc. Điện áp cao là nguy hiểm khi có một nguồn duy trì được dòng điện.
+Một điện thế cao cần có điện tích (@sec:pot-potential), và tác hại đến từ năng lượng và dòng điện. Vòm của một máy phát Van de Graaff ở trường học, ở \qty{300}{kV}, giữ vài microculông và chưa tới một jun (@exr:pot-dome-spark). Một tia lửa điện từ nó gây đau, nhưng nó mang quá ít điện tích và năng lượng để gây hại cho một người khoẻ mạnh. Quả bóng bay đã cọ xát của @ex:chg-balloon-data, với \qty{0.33}{µC} trên bán kính \qty{12}{cm}, ở khoảng \qty{25}{kV}. Một [ổ cắm điện lưới]{.idx key="điện lưới!nguy hiểm của"} ở vài trăm vôn có thể gây chết người, vì nó tiếp tục đẩy một dòng điện qua cơ thể chừng nào còn tiếp xúc. @fig:pot-mis-spark so sánh hai nguồn qua cùng một điện trở. Điện áp cao là nguy hiểm khi có một nguồn duy trì được dòng điện.
+:::
+
+::: figure fig:pot-mis-spark {fig=e1-04-mis-spark width=0.95}
+Một tia lửa điện từ vòm của @exr:pot-dome-spark (màu) và điện lưới ở \qty{230}{V} (nét đứt). Trong mô hình này, mỗi nguồn được nối vào lúc $t = 0$ với một điện trở \qty{1.0}{k\Omega} thay cho cơ thể, và bỏ qua điện trở của tia lửa điện và của da. (a) Dòng điện. Tia lửa điện bắt đầu ở \qty{300}{A}, nhưng vòm chỉ giữ \qty{5.0}{\mu C}, nên dòng điện hết trước \qty{1}{\mu s}. Điện lưới duy trì \qty{0.23}{A}. (b) Năng lượng truyền cho cơ thể. Tia lửa điện truyền \qty{0.75}{J} của nó rồi dừng. Điện lưới truyền cùng năng lượng đó sau \qty{14}{ms} và \qty{53}{J} trong mỗi giây.
 :::
 
 ::: misconception mis:pot-battery-charge (Pin tích trữ điện tích)

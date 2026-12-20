@@ -1,7 +1,7 @@
 ---
 title: "Thí nghiệm: vẽ bản đồ các đường đẳng thế"
 source: content/E1-electricity-and-magnetism/04-potential/07-pot-tray-lab.md
-source_hash: "c93f6fd3"
+source_hash: "7a8d1d50"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,7 +34,11 @@ Chỉ dùng pin 9 V, không bao giờ dùng bộ đổi nguồn cắm điện l�
 
 Các số đọc $V_+$ và $V_-$ sát các vỏ lon không phải là \qty{9}{V} và \qty{0}{V}. Một vỏ lon và nước muối gặp nhau tại một lớp mỏng, nơi diễn ra các phản ứng hoá học, và dòng điện mất một số vôn trong lớp đó. Độ lớn của mỗi độ sụt áp phụ thuộc vào kim loại, lượng muối và dòng điện, nên bài thực hành đo nó: các số đọc sát các vỏ lon cho biết nó. Nước bên ngoài các lớp này vẫn tuân theo phương trình Laplace, với $V_+$ và $V_-$ thay cho \qty{9}{V} và \qty{0}{V}.
 
-Bắt đầu với đường $x = \qty{15}{cm}$. Lấy đối xứng cách bố trí qua đường này. Hai vỏ lon đổi chỗ cho nhau, nên điện thế tại mỗi điểm trở thành $V_+ + V_- - V$. Một điểm trên đường thì đứng yên tại chỗ, nên ở đó $V = V_+ + V_- - V$, và $V = (V_+ + V_-)/2$ tại mọi điểm của đường. Các số đọc của bạn ở đó kiểm tra cách bố trí.
+Bắt đầu với đường $x = \qty{15}{cm}$. Lấy đối xứng cách bố trí qua đường này. Hai vỏ lon đổi chỗ cho nhau, nên điện thế tại mỗi điểm trở thành $V_+ + V_- - V$. Một điểm trên đường thì đứng yên tại chỗ, nên ở đó $V = V_+ + V_- - V$, và $V = (V_+ + V_-)/2$ tại mọi điểm của đường. Các số đọc của bạn ở đó kiểm tra cách bố trí. Phép kiểm tra này cũng cho biết hộp có đặt thăng bằng hay không. Ở chỗ nước sâu hơn, dòng điện chạy dễ hơn, nên số đọc ở tâm lệch khỏi $(V_+ + V_-)/2$ (@fig:pot-tray-tilt).
+
+::: figure fig:pot-tray-tilt {fig=e1-04-lab-tilt width=0.95}
+Mô hình của @fig:pot-tray-setup trong một hộp không đặt thăng bằng. Trong một lớp nước có độ sâu thay đổi từ chỗ này sang chỗ khác, điện thế không tuân theo phương trình Laplace, vì dòng điện chạy dễ hơn ở chỗ nước sâu hơn. (a) Độ thay đổi của $V$ khi nước sâu \qty{0.8}{cm} ở thành bên trái và \qty{1.2}{cm} ở thành bên phải, dọc đường giữa (màu) và dọc $y = \qty{17.5}{cm}$ (nét đứt). Phía nước nông gần vỏ lon $+$ có điện trở lớn hơn, nên phần lớn hơn của \qty{9}{V} bị mất ở đó. (b) Số đọc ở tâm theo $\Delta d$, độ sâu ở thành bên phải trừ độ sâu ở thành bên trái. Mỗi milimét của $\Delta d$ làm số đọc thay đổi khoảng \qty{0.05}{V}, nên \qty{4}{mm} dùng hết \qty{0.2}{V} mà phần phân tích cho phép (dải màu xám).
+:::
 
 Để so sánh các số đọc khác với mô hình, đổi thang mỗi số đọc $V$ bằng
 $$ V_\text{scaled} = \qty{9}{V}\times\frac{V - V_-}{V_+ - V_-} . $$
