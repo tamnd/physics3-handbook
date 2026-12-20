@@ -66,7 +66,7 @@ A copper wire of radius \qty{1.0}{mm} carries \qty{10}{A}. Find the field at its
 $$ B = \frac{\mu_0 I}{2\pi a} = \frac{\const{mu_0} \times \qty{10}{A}}{2\pi \times \qty{1.0e-3}{m}} = \qty{2.0e-3}{T} . $$
 At $r = a/2$, @eq:bsv-thick-wire gives half of this, $\qty{1.0}{mT}$.
 
-*Check.* $\qty{2}{mT}$ is 40 times the field of the Earth, at the surface of an ordinary wire of a house. The field falls fast with distance: at \qty{5}{cm} it is $\qty{40}{\micro T}$, as in @ex:bsv-wire-compass.
+*Check.* $\qty{2}{mT}$ is 40 times the field of the Earth, at the surface of an ordinary wire of a house. The field falls fast with distance: at \qty{5}{cm} it is $\qty{40}{\mu T}$, as in @ex:bsv-wire-compass.
 :::
 
 ## The solenoid

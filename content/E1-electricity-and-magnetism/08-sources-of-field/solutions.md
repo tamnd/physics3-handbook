@@ -82,7 +82,7 @@ A magnetic field needs zero divergence. (a) $\nabla\cdot\mathbf{B} = c - c = 0$,
 :::
 
 ::: answer exr:bsv-hairpin
-(b) \qty{129}{\micro T}, at right angles to the plane of the hairpin.
+(b) \qty{129}{\mu T}, at right angles to the plane of the hairpin.
 :::
 
 ::: solution exr:bsv-hairpin
@@ -90,7 +90,7 @@ A magnetic field needs zero divergence. (a) $\nabla\cdot\mathbf{B} = c - c = 0$,
 :::
 
 ::: answer exr:bsv-square-loop
-\qty{11.3}{\micro T}. The circle inside gives \qty{12.6}{\micro T}, and the circle round it \qty{8.9}{\micro T}.
+\qty{11.3}{\mu T}. The circle inside gives \qty{12.6}{\mu T}, and the circle round it \qty{8.9}{\mu T}.
 :::
 
 ::: solution exr:bsv-square-loop
@@ -98,11 +98,11 @@ Each side is at the distance $a/2$ from the centre and is seen under $\beta = \p
 :::
 
 ::: answer exr:bsv-two-wires
-\qty{80}{\micro T} at M and \qty{20}{\micro T} at P. Both fields are at right angles to the line between the wires and point the same way.
+\qty{80}{\mu T} at M and \qty{20}{\mu T} at P. Both fields are at right angles to the line between the wires and point the same way.
 :::
 
 ::: solution exr:bsv-two-wires
-At M each wire is \qty{5.0}{cm} away and gives $\mu_0 I/(2\pi r) = \qty{40}{\micro T}$. For opposite currents the two fields point the same way between the wires, at right angles to the line between them, so $B = \qty{80}{\micro T}$. At P each wire is \qty{10}{cm} away and gives \qty{20}{\micro T}, at right angles to the line from that wire to P. These two lines make the angles $\pm 30^\circ$ with the line MP, so the two fields make $\pm 60^\circ$ with the line between the wires. Their parts along the line between the wires cancel, and their parts along MP add: $2 \times \qty{20}{\micro T} \times \cos 60^\circ = \qty{20}{\micro T}$, along MP.
+At M each wire is \qty{5.0}{cm} away and gives $\mu_0 I/(2\pi r) = \qty{40}{\mu T}$. For opposite currents the two fields point the same way between the wires, at right angles to the line between them, so $B = \qty{80}{\mu T}$. At P each wire is \qty{10}{cm} away and gives \qty{20}{\mu T}, at right angles to the line from that wire to P. These two lines make the angles $\pm 30^\circ$ with the line MP, so the two fields make $\pm 60^\circ$ with the line between the wires. Their parts along the line between the wires cancel, and their parts along MP add: $2 \times \qty{20}{\mu T} \times \cos 60^\circ = \qty{20}{\mu T}$, along MP.
 :::
 
 ::: answer exr:bsv-ampere-balance
@@ -114,7 +114,7 @@ From @eq:bsv-parallel-force with $I_1 = I_2 = I$, $I^2 = 2\pi d F/(\mu_0 L) = 2\
 :::
 
 ::: answer exr:bsv-coax
-$B = \mu_0 I r/(2\pi a^2)$ for $r < a$, $\mu_0 I/(2\pi r)$ for $a < r < b$, and 0 for $r > b$. At \qty{2.0}{mm}, \qty{200}{\micro T}. At \qty{5.0}{mm}, zero.
+$B = \mu_0 I r/(2\pi a^2)$ for $r < a$, $\mu_0 I/(2\pi r)$ for $a < r < b$, and 0 for $r > b$. At \qty{2.0}{mm}, \qty{200}{\mu T}. At \qty{5.0}{mm}, zero.
 :::
 
 ::: solution exr:bsv-coax
@@ -138,11 +138,11 @@ On the axis of a dipole, @eq:bsv-dipole-axis gives $B = \mu_0 m/(2\pi R^3)$, so 
 :::
 
 ::: answer exr:bsv-cable
-About \qty{4}{\micro T}, one tenth of the field of a single wire, \qty{40}{\micro T}.
+About \qty{4}{\mu T}, one tenth of the field of a single wire, \qty{40}{\mu T}.
 :::
 
 ::: solution exr:bsv-cable
-The two wires are at $r - d/2$ and $r + d/2$ from the point, with opposite currents, so the fields subtract: $B = \frac{\mu_0 I}{2\pi}\left(\frac{1}{r - d/2} - \frac{1}{r + d/2}\right) \approx \frac{\mu_0 I d}{2\pi r^2}$. With $d = \qty{5}{mm}$ and $r = \qty{5}{cm}$ this is $\qty{40}{\micro T} \times d/r = \qty{4}{\micro T}$. The field of the pair falls as $1/r^2$, not $1/r$, so it is small a short distance away. Cables carry the current there and back side by side to keep their fields small, so that they do not disturb compasses, sensors and other circuits.
+The two wires are at $r - d/2$ and $r + d/2$ from the point, with opposite currents, so the fields subtract: $B = \frac{\mu_0 I}{2\pi}\left(\frac{1}{r - d/2} - \frac{1}{r + d/2}\right) \approx \frac{\mu_0 I d}{2\pi r^2}$. With $d = \qty{5}{mm}$ and $r = \qty{5}{cm}$ this is $\qty{40}{\mu T} \times d/r = \qty{4}{\mu T}$. The field of the pair falls as $1/r^2$, not $1/r$, so it is small a short distance away. Cables carry the current there and back side by side to keep their fields small, so that they do not disturb compasses, sensors and other circuits.
 :::
 
 ::: answer exr:bsv-loop-axis-max

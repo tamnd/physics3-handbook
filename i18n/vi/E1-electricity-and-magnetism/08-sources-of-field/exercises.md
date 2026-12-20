@@ -1,13 +1,13 @@
 ---
 title: Bài tập
 source: content/E1-electricity-and-magnetism/08-sources-of-field/exercises.md
-source_hash: "77286017"
+source_hash: "85f202fa"
 translator: agent:e1ch08
 reviewed_by: ""
 ---
 
 ::: exercise exr:bsv-wire-distance {level=1 kind=computation}
-Một dây thẳng dài mang dòng điện \qty{15}{A}. Ở khoảng cách nào từ dây thì từ trường của nó bằng \qty{50}{\micro T}, cỡ từ trường của Trái Đất? Ở khoảng cách nào thì nó bằng một phần trăm giá trị đó?
+Một dây thẳng dài mang dòng điện \qty{15}{A}. Ở khoảng cách nào từ dây thì từ trường của nó bằng \qty{50}{\mu T}, cỡ từ trường của Trái Đất? Ở khoảng cách nào thì nó bằng một phần trăm giá trị đó?
 :::
 
 ::: exercise exr:bsv-solenoid-design {level=1 kind=computation}
@@ -71,7 +71,7 @@ Một tấm dòng điện nhìn từ cạnh, với dòng điện đi ra khỏi t
 :::
 
 ::: exercise exr:bsv-earth-dipole {level=2 kind=estimation}
-Tại các cực từ, từ trường của Trái Đất vào khoảng \qty{60}{\micro T}. Coi Trái Đất là một lưỡng cực từ ở tâm của nó và dùng @eq:bsv-dipole-axis để tìm mômen của nó. Nếu từ trường này do một vòng dòng điện ở mép lõi Trái Đất, bán kính \qty{3500}{km}, tạo ra, thì dòng điện đó lớn bao nhiêu?
+Tại các cực từ, từ trường của Trái Đất vào khoảng \qty{60}{\mu T}. Coi Trái Đất là một lưỡng cực từ ở tâm của nó và dùng @eq:bsv-dipole-axis để tìm mômen của nó. Nếu từ trường này do một vòng dòng điện ở mép lõi Trái Đất, bán kính \qty{3500}{km}, tạo ra, thì dòng điện đó lớn bao nhiêu?
 :::
 
 ::: exercise exr:bsv-cable {level=2 kind=estimation}

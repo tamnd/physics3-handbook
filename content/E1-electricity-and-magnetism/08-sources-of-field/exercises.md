@@ -3,7 +3,7 @@ title: Exercises
 ---
 
 ::: exercise exr:bsv-wire-distance {level=1 kind=computation}
-A long straight wire carries \qty{15}{A}. At what distance from the wire is its field equal to \qty{50}{\micro T}, about the field of the Earth? At what distance is it one percent of that?
+A long straight wire carries \qty{15}{A}. At what distance from the wire is its field equal to \qty{50}{\mu T}, about the field of the Earth? At what distance is it one percent of that?
 :::
 
 ::: exercise exr:bsv-solenoid-design {level=1 kind=computation}
@@ -67,7 +67,7 @@ A sheet of current seen edge on, with the current out of the page, and a rectang
 :::
 
 ::: exercise exr:bsv-earth-dipole {level=2 kind=estimation}
-At the magnetic poles the field of the Earth is about \qty{60}{\micro T}. Treat the Earth as a magnetic dipole at its centre and use @eq:bsv-dipole-axis to find its moment. If the field came from one loop of current at the edge of the core, of radius \qty{3500}{km}, how large would the current be?
+At the magnetic poles the field of the Earth is about \qty{60}{\mu T}. Treat the Earth as a magnetic dipole at its centre and use @eq:bsv-dipole-axis to find its moment. If the field came from one loop of current at the edge of the core, of radius \qty{3500}{km}, how large would the current be?
 :::
 
 ::: exercise exr:bsv-cable {level=2 kind=estimation}

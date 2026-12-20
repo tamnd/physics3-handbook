@@ -35,7 +35,7 @@ $$ \mu_0 = \frac{2 R B_0}{N I} . $$ {#eq:bsv-lab-mu0}
 
 *A sample record.* The numbers of this lab come from a simulated run, computed from @eq:bsv-lab-axis with random errors. They are not a measurement. Make your own runs and use your own numbers.
 
-In the simulated run, $R = \qty{4.50}{cm}$, $N = 50$ and $I = \qty{0.600}{A}$, so the prediction is $B_0 = \qty{419}{\micro T}$. Each reading has a random error of \qty{1}{\micro T}, and each position an error of \qty{1}{mm}. @fig:bsv-lab-field (a) shows the readings with the curve of @eq:bsv-lab-axis. The straight line through the origin in (b) has the slope $B_0 = \qty{417.6}{\micro T}$, with a standard error of \qty{2.2}{\micro T}. By @eq:bsv-lab-mu0,
+In the simulated run, $R = \qty{4.50}{cm}$, $N = 50$ and $I = \qty{0.600}{A}$, so the prediction is $B_0 = \qty{419}{\mu T}$. Each reading has a random error of \qty{1}{\mu T}, and each position an error of \qty{1}{mm}. @fig:bsv-lab-field (a) shows the readings with the curve of @eq:bsv-lab-axis. The straight line through the origin in (b) has the slope $B_0 = \qty{417.6}{\mu T}$, with a standard error of \qty{2.2}{\mu T}. By @eq:bsv-lab-mu0,
 $$ \mu_0 = \frac{2 \times \qty{0.0450}{m} \times \qty{417.6e-6}{T}}{50 \times \qty{0.600}{A}} = \qty{1.253e-6}{T.m/A} . $$
 
 ::: figure fig:bsv-lab-field {fig=e1-08-lab-field width=1}
@@ -46,9 +46,9 @@ A simulated run of the lab, not a measurement. (a) The field on the axis of the 
 
 The slope has a standard error of 0.5 percent. Two other errors are larger. The radius $R$ is known to about \qty{0.5}{mm}, because the turns lie in a band and not on one circle: that is 1.1 percent. The multimeter reads the current to about 1 percent. These three add in squares to 1.6 percent, so the simulated run gives $\mu_0 = (1.25 \pm 0.02) \times 10^{-6}$ T m/A. The value of CODATA 2022 is $1.25663706127 \times 10^{-6}$ T m/A, inside this range.
 
-The places where the readings scatter most tell you which error matters. Near $z = R$ the field falls fastest, by about \qty{9}{\micro T} for each millimetre, so an error of \qty{1}{mm} in the position of the sensor gives a large error there and a small one at the centre and far away. If your points scatter most near $z = R$, the position of the mark is the problem. If all your points lie a few percent above or below the curve, look at $R$ and $I$.
+The places where the readings scatter most tell you which error matters. Near $z = R$ the field falls fastest, by about \qty{9}{\mu T} for each millimetre, so an error of \qty{1}{mm} in the position of the sensor gives a large error there and a small one at the centre and far away. If your points scatter most near $z = R$, the position of the mark is the problem. If all your points lie a few percent above or below the curve, look at $R$ and $I$.
 
-For the optional step 7, plot $B$ against $1/r$. By @eq:bsv-wire the points lie on a line through the origin with the slope $\mu_0 I/(2\pi)$. With \qty{0.6}{A}, the field is \qty{6}{\micro T} at \qty{2}{cm}, about a tenth of the field of the Earth, so the reversal of the current in step 5 is needed here even more.
+For the optional step 7, plot $B$ against $1/r$. By @eq:bsv-wire the points lie on a line through the origin with the slope $\mu_0 I/(2\pi)$. With \qty{0.6}{A}, the field is \qty{6}{\mu T} at \qty{2}{cm}, about a tenth of the field of the Earth, so the reversal of the current in step 5 is needed here even more.
 
 ::: lab lab:bsv-coil-balance (Two coils on a kitchen scale) {kind=home kit=kitchen}
 *Kit.* Two coils of 50 turns, wound as in the first part on the same jar. The kitchen scale that reads to \qty{0.01}{g}. Four AA cells in a holder with a tap after each cell, the power resistor, the multimeter, a plastic cup, a ruler, two stacks of books, tape and a few coins.

@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: từ trường của một cuộn dây và $\\mu_0$"
 source: content/E1-electricity-and-magnetism/08-sources-of-field/06-bsv-coil-lab.md
-source_hash: "b4fcd3b7"
+source_hash: "be6529fd"
 translator: agent:e1ch08
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ $$ \mu_0 = \frac{2 R B_0}{N I} . $$ {#eq:bsv-lab-mu0}
 
 *Một bản ghi mẫu.* Các số liệu của bài thực hành này đến từ một lần chạy mô phỏng, tính từ @eq:bsv-lab-axis với các sai số ngẫu nhiên. Chúng không phải là một phép đo. Hãy tự làm các lần đo của bạn và dùng số liệu của chính bạn.
 
-Trong lần chạy mô phỏng, $R = \qty{4.50}{cm}$, $N = 50$ và $I = \qty{0.600}{A}$, nên giá trị dự đoán là $B_0 = \qty{419}{\micro T}$. Mỗi số đọc có một sai số ngẫu nhiên \qty{1}{\micro T}, và mỗi vị trí một sai số \qty{1}{mm}. @fig:bsv-lab-field (a) cho thấy các số đọc cùng với đường cong của @eq:bsv-lab-axis. Đường thẳng đi qua gốc tọa độ trong (b) có hệ số góc $B_0 = \qty{417.6}{\micro T}$, với sai số chuẩn \qty{2.2}{\micro T}. Theo @eq:bsv-lab-mu0,
+Trong lần chạy mô phỏng, $R = \qty{4.50}{cm}$, $N = 50$ và $I = \qty{0.600}{A}$, nên giá trị dự đoán là $B_0 = \qty{419}{\mu T}$. Mỗi số đọc có một sai số ngẫu nhiên \qty{1}{\mu T}, và mỗi vị trí một sai số \qty{1}{mm}. @fig:bsv-lab-field (a) cho thấy các số đọc cùng với đường cong của @eq:bsv-lab-axis. Đường thẳng đi qua gốc tọa độ trong (b) có hệ số góc $B_0 = \qty{417.6}{\mu T}$, với sai số chuẩn \qty{2.2}{\mu T}. Theo @eq:bsv-lab-mu0,
 $$ \mu_0 = \frac{2 \times \qty{0.0450}{m} \times \qty{417.6e-6}{T}}{50 \times \qty{0.600}{A}} = \qty{1.253e-6}{T.m/A} . $$
 
 ::: figure fig:bsv-lab-field {fig=e1-08-lab-field width=1}
@@ -50,9 +50,9 @@ Một lần chạy mô phỏng của bài thực hành, không phải một phé
 
 Hệ số góc có sai số chuẩn 0,5 phần trăm. Hai sai số khác lớn hơn. Bán kính $R$ được biết đến khoảng \qty{0.5}{mm}, vì các vòng dây nằm trong một dải chứ không nằm trên một đường tròn: đó là 1,1 phần trăm. Đồng hồ vạn năng đọc dòng điện đến khoảng 1 phần trăm. Ba sai số này cộng theo bình phương thành 1,6 phần trăm, nên lần chạy mô phỏng cho $\mu_0 = (1{,}25 \pm 0{,}02) \times 10^{-6}$ T m/A. Giá trị của CODATA 2022 là $1{,}25663706127 \times 10^{-6}$ T m/A, nằm trong khoảng này.
 
-Những chỗ mà các số đọc phân tán nhiều nhất cho bạn biết sai số nào quan trọng. Gần $z = R$ từ trường giảm nhanh nhất, khoảng \qty{9}{\micro T} cho mỗi milimét, nên một sai số \qty{1}{mm} ở vị trí của cảm biến gây ra một sai số lớn ở đó và một sai số nhỏ ở tâm và ở xa. Nếu các điểm của bạn phân tán nhiều nhất gần $z = R$, thì vị trí của dấu là vấn đề. Nếu mọi điểm của bạn nằm cao hơn hoặc thấp hơn đường cong vài phần trăm, hãy xem lại $R$ và $I$.
+Những chỗ mà các số đọc phân tán nhiều nhất cho bạn biết sai số nào quan trọng. Gần $z = R$ từ trường giảm nhanh nhất, khoảng \qty{9}{\mu T} cho mỗi milimét, nên một sai số \qty{1}{mm} ở vị trí của cảm biến gây ra một sai số lớn ở đó và một sai số nhỏ ở tâm và ở xa. Nếu các điểm của bạn phân tán nhiều nhất gần $z = R$, thì vị trí của dấu là vấn đề. Nếu mọi điểm của bạn nằm cao hơn hoặc thấp hơn đường cong vài phần trăm, hãy xem lại $R$ và $I$.
 
-Với bước 7 không bắt buộc, vẽ $B$ theo $1/r$. Theo @eq:bsv-wire các điểm nằm trên một đường thẳng đi qua gốc tọa độ với hệ số góc $\mu_0 I/(2\pi)$. Với \qty{0.6}{A}, từ trường là \qty{6}{\micro T} tại \qty{2}{cm}, khoảng một phần mười từ trường của Trái Đất, nên ở đây việc đảo chiều dòng điện trong bước 5 càng cần thiết hơn.
+Với bước 7 không bắt buộc, vẽ $B$ theo $1/r$. Theo @eq:bsv-wire các điểm nằm trên một đường thẳng đi qua gốc tọa độ với hệ số góc $\mu_0 I/(2\pi)$. Với \qty{0.6}{A}, từ trường là \qty{6}{\mu T} tại \qty{2}{cm}, khoảng một phần mười từ trường của Trái Đất, nên ở đây việc đảo chiều dòng điện trong bước 5 càng cần thiết hơn.
 
 ::: lab lab:bsv-coil-balance (Hai cuộn dây trên một cân nhà bếp) {kind=home kit=kitchen}
 *Dụng cụ.* Hai cuộn dây 50 vòng, quấn như trong phần thứ nhất trên cùng một lọ. Cân nhà bếp đọc đến \qty{0.01}{g}. Bốn pin AA trong một hộp pin có một đầu ra sau mỗi pin, điện trở công suất, đồng hồ vạn năng, một cái cốc nhựa, một cây thước, hai chồng sách, băng dính và vài đồng xu.

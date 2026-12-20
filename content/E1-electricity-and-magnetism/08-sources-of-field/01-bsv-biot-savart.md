@@ -71,13 +71,13 @@ The field at the middle of a straight wire of length $L$, in units of $\mu_0 I/(
 :::
 
 ::: example ex:bsv-wire-compass (A wire over a compass)
-A long straight wire runs north to south, \qty{5.0}{cm} above a compass, and carries \qty{10}{A} toward the north. The horizontal part of the field of the Earth is \qty{20}{\micro T} toward the north, as in central Europe. Which way does the needle point?
+A long straight wire runs north to south, \qty{5.0}{cm} above a compass, and carries \qty{10}{A} toward the north. The horizontal part of the field of the Earth is \qty{20}{\mu T} toward the north, as in central Europe. Which way does the needle point?
 
 *Estimate.* $\mu_0/(2\pi)$ is $2 \times 10^{-7}$ in SI units. With $I/r = 200$, the wire field is about $4 \times 10^{-5}\ \mathrm{T}$, twice the field of the Earth, so the needle turns by more than $45^\circ$.
 
 *Solution.* Below the wire, the field of the wire is horizontal and at right angles to the wire, so it points east or west. Point the right thumb north along the current. Under the wire the fingers point west. The size is
 $$ B_w = \frac{\mu_0 I}{2\pi r} = \frac{\const{mu_0} \times \qty{10}{A}}{2\pi \times \qty{0.050}{m}} = \qty{4.0e-5}{T} . $$
-The needle points along the total horizontal field, $\qty{20}{\micro T}$ north plus $\qty{40}{\micro T}$ west. Its angle from north toward the west is
+The needle points along the total horizontal field, $\qty{20}{\mu T}$ north plus $\qty{40}{\mu T}$ west. Its angle from north toward the west is
 $$ \theta = \arctan\frac{40}{20} = 63^\circ . $$
 
 *Check.* The direction agrees with what Oersted saw: the needle turns to stand across the wire. With the current reversed it turns $63^\circ$ to the east. @fig:bsv-wire-compass shows the vectors.
@@ -105,11 +105,11 @@ $$ B_0 = \frac{\mu_0 I}{2R} . $$ {#eq:bsv-loop-centre}
 A coil of $N$ turns wound close together gives $N$ times the field of one turn. The direction follows a second right-hand rule: curl the fingers along the current, and the thumb points along $\mathbf{B}$ at the centre.
 
 ::: example ex:bsv-loop-centre (The centre of a loop)
-A loop of radius \qty{10}{cm} carries \qty{1.0}{A}. Find the field at its centre. How large is the current for the field of the Earth, about \qty{50}{\micro T}?
+A loop of radius \qty{10}{cm} carries \qty{1.0}{A}. Find the field at its centre. How large is the current for the field of the Earth, about \qty{50}{\mu T}?
 
 *Solution.* By @eq:bsv-loop-centre,
 $$ B_0 = \frac{\mu_0 I}{2R} = \frac{\const{mu_0} \times \qty{1.0}{A}}{2 \times \qty{0.10}{m}} = \qty{6.3e-6}{T} . $$
-That is $\qty{6.3}{\micro T}$, about one eighth of the field of the Earth. The field is proportional to the current, so a field of $\qty{50}{\micro T}$ needs about $\qty{8}{A}$ in one turn, or $\qty{0.08}{A}$ in a coil of 100 turns.
+That is $\qty{6.3}{\mu T}$, about one eighth of the field of the Earth. The field is proportional to the current, so a field of $\qty{50}{\mu T}$ needs about $\qty{8}{A}$ in one turn, or $\qty{0.08}{A}$ in a coil of 100 turns.
 
 *Check.* A loop of radius $R$ gives at its centre $\pi$ times the field of a long wire at the distance $R$, $\mu_0 I/(2\pi R)$. All the elements of the loop are at the distance $R$ from the centre and at right angles to it, while most of a long wire is far away.
 :::
@@ -119,8 +119,8 @@ That is $\qty{6.3}{\micro T}$, about one eighth of the field of the Earth. The f
 ::: example ex:bsv-coil-axis (A coil of 100 turns)
 A flat coil of 100 turns has the radius \qty{10}{cm} and carries \qty{1.0}{A}. Find the field at its centre, and on its axis at \qty{10}{cm} from the centre.
 
-*Solution.* The centre field is 100 times the field of @ex:bsv-loop-centre: $B_0 = N\mu_0 I/(2R) = \qty{628}{\micro T}$. At $z = R$, @eq:bsv-loop-axis gives
-$$ B = B_0\,\frac{R^3}{\left(R^2 + R^2\right)^{3/2}} = \frac{B_0}{2^{3/2}} = 0.354\,B_0 = \qty{222}{\micro T} . $$
+*Solution.* The centre field is 100 times the field of @ex:bsv-loop-centre: $B_0 = N\mu_0 I/(2R) = \qty{628}{\mu T}$. At $z = R$, @eq:bsv-loop-axis gives
+$$ B = B_0\,\frac{R^3}{\left(R^2 + R^2\right)^{3/2}} = \frac{B_0}{2^{3/2}} = 0.354\,B_0 = \qty{222}{\mu T} . $$
 
 *Check.* At $z = R$ each element is $\sqrt{2}$ times farther away than from the centre, which divides its field by 2, and only the part $\sin 45^\circ = 1/\sqrt{2}$ of it lies along the axis. The two factors give $1/2^{3/2}$.
 :::
@@ -145,7 +145,7 @@ There is one place where the electric and the magnetic dipole differ. Between th
 
 ::: check chk:bsv-biot-savart
 1. A current element points along $+x$. In which direction is its field at a point on the $+y$ axis? On the $+x$ axis?
-2. How far from a long wire with \qty{1.0}{A} is the field \qty{1.0}{\micro T}?
+2. How far from a long wire with \qty{1.0}{A} is the field \qty{1.0}{\mu T}?
 3. A loop of radius $R$ and a long wire at the distance $R$ carry the same current. Which gives the stronger field at the centre of the loop, and by what factor?
 4. You double the radius of a loop and keep the current. By what factor does the field change at the centre? Far away on the axis?
 :::
