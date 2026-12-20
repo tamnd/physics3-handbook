@@ -1,0 +1,61 @@
+# E1, chapter 1, fig:chg-induction. Charging by induction, one step at a time. The reader goes through the four steps
+# of the still picture: the rod near, the ground wire closed, the wire opened, the rod taken away. The second slider
+# takes the rod away before the wire is opened, the wrong order of the text: the electrons come back from the
+# ground and the sphere ends neutral. At step 1 it is panel (a) of the still picture,
+# figs/E1/e1-01-induction.py.
+inputs:
+  - key: step
+    label:
+      en: "Step"
+      vi: "Bước"
+    min: 1
+    max: 4
+    step: 1
+    start: 1
+  - key: wrong
+    label:
+      en: "Order, 0 as in the text, 1 rod away first"
+      vi: "Thứ tự, 0 như trong bài, 1 đưa thanh ra xa trước"
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+readout:
+  - key: Q
+    label:
+      en: "net charge of the sphere"
+      vi: "điện tích tổng của quả cầu"
+    unit: "e"
+    digits: 0
+say:
+  near:
+    en: "The negative rod pushes 4 free electrons to the far side. The near side is positive, and the sphere is still neutral."
+    vi: "Thanh âm đẩy 4 electron tự do sang phía xa. Phía gần mang điện dương, và quả cầu vẫn trung hòa."
+  ground:
+    en: "The wire to the ground is closed. The 4 electrons pushed by the rod leave the sphere, and the sphere has a net charge of +4 e."
+    vi: "Dây nối đất được đóng. 4 electron bị thanh đẩy rời khỏi quả cầu, và quả cầu có điện tích tổng +4 e."
+  open:
+    en: "The wire is opened with the rod still near. The electrons cannot come back, and the 4 plus signs stay on the near side."
+    vi: "Dây được ngắt khi thanh vẫn ở gần. Các electron không thể quay lại, và 4 dấu cộng ở lại phía gần."
+  away:
+    en: "The rod is taken away. The charge +4 e spreads over the whole sphere. It has the sign opposite to that of the rod."
+    vi: "Thanh được đưa ra xa. Điện tích +4 e trải đều trên cả quả cầu. Nó có dấu ngược với dấu của thanh."
+  back:
+    en: "The rod is taken away first, with the wire still closed. The 4 electrons flow back from the ground, and the sphere is neutral again."
+    vi: "Thanh được đưa ra xa trước, khi dây vẫn còn nối. 4 electron chạy ngược từ đất về, và quả cầu lại trung hòa."
+  neutral:
+    en: "Now the wire is opened, but too late. The sphere stays neutral: the order of the steps matters."
+    vi: "Bây giờ dây mới được ngắt, nhưng đã quá muộn. Quả cầu vẫn trung hòa: thứ tự các bước là quan trọng."
+# The text (Section 1.3): the sphere takes the sign opposite to that of the rod, and if the rod is taken away before
+# the ground connection is broken, the electrons flow back and the sphere is neutral again.
+checks:
+  - in: {step: 1, wrong: 0}
+    out: {Q: 0, say: near}
+  - in: {step: 2, wrong: 0}
+    out: {Q: 4, say: ground}
+  - in: {step: 4, wrong: 0}
+    out: {Q: 4, say: away}
+  - in: {step: 3, wrong: 1}
+    out: {Q: 0, say: back}
+  - in: {step: 4, wrong: 1}
+    out: {Q: 0, say: neutral}

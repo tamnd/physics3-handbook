@@ -1,0 +1,65 @@
+# E1, chapter 2, fig:efl-crt. The deflection of an electron beam between two plates, to scale. The reader sets the
+# field E between the plates and the speed v0 of the electrons from the gun. The beam bends on a parabola inside the
+# plates, leaves them y1 off the axis at the angle theta, and goes straight to the screen. The spot moves in
+# proportion to E and to 1/v0^2. The ranges keep the beam clear of the plates. At the start values, E = 2.0e4 N/C and
+# v0 = 3.0e7 m/s, it is the still picture, figs/E1/e1-02-crt.py, with the numbers of ex:efl-crt.
+inputs:
+  - key: E
+    label:
+      en: "Field between the plates, <var>E</var> (10<sup>4</sup> N/C)"
+      vi: "Điện trường giữa hai bản, <var>E</var> (10<sup>4</sup> N/C)"
+    min: 0
+    max: 4
+    step: 0.1
+    start: 2
+  - key: v
+    label:
+      en: "Speed from the gun, <var>v</var><sub>0</sub> (10<sup>7</sup> m/s)"
+      vi: "Tốc độ ra khỏi súng, <var>v</var><sub>0</sub> (10<sup>7</sup> m/s)"
+    min: 2.8
+    max: 6
+    step: 0.1
+    start: 3
+readout:
+  - key: y1
+    label:
+      en: "Off the axis at the end of the plates"
+      vi: "Độ lệch ở cuối hai bản"
+    unit: "mm"
+    digits: 2
+  - key: tan
+    label: "tan <var>θ</var>"
+    unit: ""
+    digits: 3
+  - key: ys
+    label:
+      en: "Off the axis on the screen"
+      vi: "Độ lệch trên màn hình"
+    unit: "mm"
+    digits: 1
+  - key: K
+    label:
+      en: "Energy of an electron, <var>K</var>"
+      vi: "Động năng của electron, <var>K</var>"
+    unit: "keV"
+    digits: 2
+say:
+  spot:
+    en: "The beam leaves the plates {y1} mm off the axis with tan θ = {tan} and lands {ys} mm above the axis. Twice the field gives twice the shift; twice the speed gives a quarter of it."
+    vi: "Chùm tia rời hai bản ở độ lệch {y1} mm với tan θ = {tan} và chạm màn hình ở {ys} mm phía trên trục. Điện trường gấp đôi cho độ lệch gấp đôi; tốc độ gấp đôi cho độ lệch bằng một phần tư."
+  straight:
+    en: "With no field between the plates the beam goes straight and lands on the axis."
+    vi: "Khi không có điện trường giữa hai bản, chùm tia đi thẳng và chạm màn hình tại trục."
+# ex:efl-crt: a = eE/m = 3.5e15 m/s^2, t = l/v0 = 6.7e-10 s, y1 = 0.78 mm, tan(theta) = 0.078 and the spot at 16.4 mm.
+# The electrons of 3.0e7 m/s have 2.56 keV. Twice E doubles every shift; twice v0 divides them by 4.
+checks:
+  - in: {E: 2, v: 3}
+    out: {y1: 0.7816977815013326, tan: 0.07816977815013326, ys: 16.415653411527984, K: 2.558533550087337, say: spot}
+  - in: {E: 4, v: 3}
+    out: {ys: 32.83130682305597}
+  - in: {E: 2, v: 6}
+    out: {ys: 4.103913352881996, K: 10.234134200349349}
+  - in: {E: 0, v: 3}
+    out: {ys: 0, say: straight}
+  - in: {E: 4, v: 2.8}
+    out: {y1: 1.794714294263264}

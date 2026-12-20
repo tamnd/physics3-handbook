@@ -1,0 +1,42 @@
+# E1, chapter 2, fig:efl-ring-field. The field on the axis of a ring of charge Q and radius R,
+# E_z = kQz/(z^2 + R^2)^(3/2), in units of kQ/R^2, against z/R, with the point-charge field kQ/z^2 (dashed). The reader
+# moves the point P along the axis; the figure gives E_z, kQ/z^2 and their ratio. At the start value, z = 2R (the
+# Example of the text), it is the still picture, figs/E1/e1-02-ring-field.py.
+inputs:
+  - key: z
+    label:
+      en: "Distance on the axis, <var>z</var>/<var>R</var>"
+      vi: "Khoảng cách trên trục, <var>z</var>/<var>R</var>"
+    min: 0.1
+    max: 4
+    step: 0.05
+    start: 2
+readout:
+  - key: E
+    label: "<var>E</var><sub><var>z</var></sub>"
+    unit: "<var>kQ</var>/<var>R</var><sup>2</sup>"
+    digits: 3
+  - key: P
+    label: "<var>kQ</var>/<var>z</var><sup>2</sup>"
+    unit: "<var>kQ</var>/<var>R</var><sup>2</sup>"
+    digits: 3
+  - key: ratio
+    label: "<var>E</var><sub><var>z</var></sub>/(<var>kQ</var>/<var>z</var><sup>2</sup>)"
+    unit: ""
+    digits: 3
+say:
+  near:
+    en: "Close to the ring the pieces of the ring push in nearly opposite directions, and their fields cancel in part. The field on the axis is only {ratio} of kQ/z²."
+    vi: "Gần vòng, các phần của vòng đẩy theo các hướng gần như ngược nhau, và trường của chúng triệt tiêu một phần. Trường trên trục chỉ bằng {ratio} lần kQ/z²."
+  far:
+    en: "At z = {z}R the ring is close to a point charge: the field on the axis is {ratio} of kQ/z²."
+    vi: "Tại z = {z}R vòng gần giống một điện tích điểm: trường trên trục bằng {ratio} lần kQ/z²."
+# The text: E_z is largest at z = R/sqrt 2, where it is 2/(3 sqrt 3) = 0.385 kQ/R^2, and at z = 2R it is 0.716 of
+# kQ/z^2 (the Example).
+checks:
+  - in: {z: 2}
+    out: {E: 0.17888543819998318, P: 0.25, ratio: 0.7155417527999327, say: far}
+  - in: {z: 0.7}
+    out: {E: 0.38487405661968344, say: near}
+  - in: {z: 4}
+    out: {ratio: 0.9130752942544301}

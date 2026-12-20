@@ -1,0 +1,55 @@
+# E1, chapter 1, fig:chg-millikan-apparatus. Drop 46 of Millikan between the plates. The reader closes the switch
+# and sets the charge of the drop, n units; the figure gives the time over the 10 mm of the cross-hairs, the speed,
+# and the sum 1/t_g + 1/t_F. With the switch open the drop falls in t_g = 25.909 s; with the plates at 3400 V it
+# rises in t_F, where 1/t_g + 1/t_F = n times 0.007165 per second (the text, Section 1.2). At the start values, the
+# switch open, it is the still picture, figs/E1/e1-01-millikan-apparatus.py.
+inputs:
+  - key: s
+    label:
+      en: "Switch, 0 open, 1 closed"
+      vi: "Công tắc, 0 mở, 1 đóng"
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+  - key: n
+    label:
+      en: "Charge of the drop, <var>n</var> units"
+      vi: "Điện tích của giọt, <var>n</var> đơn vị"
+    min: 6
+    max: 19
+    step: 1
+    start: 10
+readout:
+  - key: t
+    label:
+      en: "time over 10 mm"
+      vi: "thời gian qua 10 mm"
+    unit: "s"
+    digits: 1
+  - key: v
+    label:
+      en: "speed"
+      vi: "tốc độ"
+    unit: "mm/s"
+    digits: 3
+  - key: sum
+    label: "1/<var>t</var><sub>g</sub> + 1/<var>t</var><sub>F</sub>"
+    unit: "1/s"
+    digits: 5
+say:
+  fall:
+    en: "With the switch open, the drop falls 10 mm in {t} s, at {v} mm/s. The weight and the drag of the air balance."
+    vi: "Khi công tắc mở, giọt rơi 10 mm trong {t} s, với tốc độ {v} mm/s. Trọng lực và lực cản của không khí cân bằng nhau."
+  rise:
+    en: "With 3400 V on the plates, a drop of {n} units rises 10 mm in {t} s. The sum of the two rates is {n} × 0.007165 = {sum} per second."
+    vi: "Với 3400 V trên hai bản, giọt mang {n} đơn vị đi lên 10 mm trong {t} s. Tổng hai tốc độ nghịch đảo là {n} × 0,007165 = {sum} trên giây."
+# The text: t_g = 25.909 s, the unit 0.007165 1/s and n from 6 to 19, so t_F = 1/(n u - 1/t_g) runs from 227.6 s at
+# n = 6 to 10.25 s at n = 19, close to the measured 226.6 s and 10.3 s.
+checks:
+  - in: {s: 0, n: 10}
+    out: {t: 25.909, v: 0.3859662665483037, sum: 0.07165, say: fall}
+  - in: {s: 1, n: 6}
+    out: {t: 227.61552944264744, say: rise}
+  - in: {s: 1, n: 19}
+    out: {t: 10.25237520069349, sum: 0.136135}
