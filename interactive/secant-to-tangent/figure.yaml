@@ -1,0 +1,47 @@
+# M1, chapter 1, fig:secant-to-tangent. The secant from P, at t = 0.30 s, to Q, at t = 0.30 s + Δt, on the curve
+# d = g t^2 / 2 of a falling ball. The reader drags Δt to zero, and the secant turns into the tangent at P. The grey
+# secants are the three of the still picture, figs/M1/m1-01-secant-to-tangent.py.
+inputs:
+  - key: dt
+    label:
+      en: "Time step, <var>Δt</var>"
+      vi: "Bước thời gian, <var>Δt</var>"
+    min: 0
+    max: 0.15
+    step: 0.01
+    start: 0.15
+readout:
+  - key: dt
+    label: "<var>Δt</var>"
+    unit: "s"
+    digits: 2
+  - key: slope
+    label:
+      en: "slope of <var>PQ</var>"
+      vi: "hệ số góc của <var>PQ</var>"
+    unit: "m/s"
+    digits: 2
+  - key: v
+    label:
+      en: "slope of the tangent"
+      vi: "hệ số góc của tiếp tuyến"
+    unit: "m/s"
+    digits: 2
+say:
+  secant:
+    en: "The secant is {gap} m/s steeper than the tangent. Make Δt smaller and the gap closes."
+    vi: "Cát tuyến dốc hơn tiếp tuyến {gap} m/s. Khi Δt nhỏ dần, khoảng chênh này khép lại."
+  tangent:
+    en: "At Δt = 0 the secant is the tangent at P. Its slope, {v} m/s, is the velocity of the ball at P."
+    vi: "Khi Δt = 0, cát tuyến chính là tiếp tuyến tại P. Hệ số góc của nó, {v} m/s, là vận tốc của quả bóng tại P."
+# The slope of a secant is g (t + Δt/2), with g = 9.81 m/s^2. The caption gives 3.68, 3.43 and 3.19 m/s for
+# Δt = 0.15, 0.10 and 0.05 s, and 2.94 m/s for the tangent.
+checks:
+  - in: {dt: 0.15}
+    out: {slope: 3.67875, v: 2.943, say: secant}
+  - in: {dt: 0.1}
+    out: {slope: 3.4335}
+  - in: {dt: 0.05}
+    out: {slope: 3.18825}
+  - in: {dt: 0}
+    out: {slope: 2.943, gap: 0, say: tangent}

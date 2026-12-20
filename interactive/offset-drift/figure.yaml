@@ -1,0 +1,58 @@
+# M1, chapter 1, fig:offset-drift. The position error of a twice-integrated record of a phone at rest, with an offset
+# and a noise. The grey curves are the three of the still picture, figs/M1/m1-01-offset-drift.py; at the start values
+# the red curve lies on the middle one.
+inputs:
+  - key: da
+    label:
+      en: "Offset, <var>δa</var>"
+      vi: "Độ lệch không, <var>δa</var>"
+    min: 0
+    max: 0.1
+    step: 0.005
+    start: 0.05
+  - key: sigma
+    label:
+      en: "Noise, <var>σ</var>"
+      vi: "Nhiễu, <var>σ</var>"
+    min: 0
+    max: 0.2
+    step: 0.01
+    start: 0
+readout:
+  - key: da
+    label: "<var>δa</var>"
+    unit: "m/s<sup>2</sup>"
+    digits: 3
+  - key: sigma
+    label: "<var>σ</var>"
+    unit: "m/s<sup>2</sup>"
+    digits: 2
+  - key: dx
+    label:
+      en: "<var>δx</var> at 10 s"
+      vi: "<var>δx</var> tại 10 s"
+    unit: "m"
+    digits: 2
+say:
+  none:
+    en: "With no offset and no noise, the integrated path is the true path."
+    vi: "Không có độ lệch không và không có nhiễu, quỹ đạo tích phân trùng với quỹ đạo thật."
+  drift:
+    en: "The offset alone drifts by ½ δa t² = {drift} m in 10 s, and the error keeps growing as t²."
+    vi: "Riêng độ lệch không làm vị trí trôi ½ δa t² = {drift} m trong 10 s, và sai số tiếp tục tăng theo t²."
+  noise:
+    en: "At 10 s the offset gives {drift} m and the noise {noise} m. The errors of the noise partly cancel in the sums, so they grow more slowly than the drift."
+    vi: "Tại 10 s, độ lệch không cho {drift} m và nhiễu cho {noise} m. Sai số của nhiễu triệt tiêu một phần trong các tổng, nên chúng tăng chậm hơn sự trôi."
+# The caption: after 10 s the errors are 0.5, 2.5 and 5.0 m for the offsets 0.01, 0.05 and 0.10 m/s^2.
+checks:
+  - in: {da: 0.05, sigma: 0}
+    out: {dx: 2.5, drift: 2.5, say: drift}
+  - in: {da: 0.01}
+    out: {dx: 0.5}
+  - in: {da: 0.1}
+    out: {dx: 5, say: drift}
+  - in: {da: 0, sigma: 0}
+    out: {dx: 0, say: none}
+  # the noise alone, for the fixed random numbers of figure.js (a check that the model does not change)
+  - in: {da: 0, sigma: 0.2}
+    out: {dx: 0.4499851409125035, say: noise}

@@ -1,0 +1,46 @@
+# M1, chapter 3, fig:force-of-v. The speed under a constant push and a linear drag, from rest. The reader sets the
+# push per kilogram F0/m and the drag time tau. At the start values, 10 N/kg and 1.0 s, the red curve is the middle
+# curve of the still picture, figs/M1/m1-03-equations-of-motion.py.
+inputs:
+  - key: a0
+    label:
+      en: "Push per kilogram, <var>F</var><sub>0</sub>/<var>m</var>"
+      vi: "Lực đẩy trên mỗi kilôgam, <var>F</var><sub>0</sub>/<var>m</var>"
+    min: 2
+    max: 20
+    step: 1
+    start: 10
+  - key: tau
+    label:
+      en: "Drag time, <var>τ</var>"
+      vi: "Thời gian cản, <var>τ</var>"
+    min: 0.2
+    max: 3
+    step: 0.1
+    start: 1
+readout:
+  - key: vt
+    label: "<var>v</var><sub>t</sub>"
+    unit: "m/s"
+    digits: 1
+  - key: vtau
+    label:
+      en: "speed at <var>t</var> = <var>τ</var>"
+      vi: "tốc độ tại <var>t</var> = <var>τ</var>"
+    unit: "m/s"
+    digits: 1
+say:
+  drag:
+    en: "The speed tends to vₜ = F₀τ/m = {vt} m/s, where the drag cancels the push. At t = τ it is {vtau} m/s, 63 percent of vₜ, and after 3τ = {t3} s it is within 5 percent."
+    vi: "Tốc độ tiến tới vₜ = F₀τ/m = {vt} m/s, khi lực cản cân bằng lực đẩy. Tại t = τ nó là {vtau} m/s, 63 phần trăm của vₜ, và sau 3τ = {t3} s nó cách vₜ chưa tới 5 phần trăm."
+# The caption: F0/m = 10 N/kg and tau = 0.5, 1.0 and 2.0 s give v_t = 5, 10 and 20 m/s. At t = tau the speed is
+# v_t (1 - 1/e).
+checks:
+  - in: {a0: 10, tau: 1}
+    out: {vt: 10, vtau: 6.321205588285577, t3: 3, say: drag}
+  - in: {a0: 10, tau: 0.5}
+    out: {vt: 5}
+  - in: {a0: 10, tau: 2}
+    out: {vt: 20, vtau: 12.642411176571153}
+  - in: {a0: 20, tau: 3}
+    out: {vt: 60}

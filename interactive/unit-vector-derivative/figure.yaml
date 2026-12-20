@@ -1,0 +1,41 @@
+# M1, chapter 2, fig:unit-vector-derivative. The body on the circle, with r-hat and theta-hat, the velocity v and the
+# acceleration a, at an angle that the reader sets. The grey arrows are the four places of the still picture,
+# figs/M1/m1-02-unit-vector-derivative.py; at the start value the body is at its first place, 30 degrees.
+inputs:
+  - key: th
+    label:
+      en: "Place on the circle, <var>θ</var>"
+      vi: "Vị trí trên đường tròn, <var>θ</var>"
+    min: 0
+    max: 355
+    step: 5
+    start: 30
+readout:
+  - key: th
+    label: "<var>θ</var>"
+    unit: "°"
+    digits: 0
+  - key: dirv
+    label:
+      en: "direction of <b>v</b>"
+      vi: "hướng của <b>v</b>"
+    unit: "°"
+    digits: 0
+  - key: dira
+    label:
+      en: "direction of <b>a</b>"
+      vi: "hướng của <b>a</b>"
+    unit: "°"
+    digits: 0
+say:
+  turn:
+    en: "v points along θ̂, a quarter turn ahead of r̂, and a points along −r̂, to the centre. All of them turn with the body."
+    vi: "v hướng theo θ̂, đi trước r̂ một phần tư vòng, còn a hướng theo −r̂, vào tâm. Tất cả quay cùng với vật."
+# The text: v lies along theta-hat (theta + 90 degrees) and a along -r-hat (theta + 180 degrees).
+checks:
+  - in: {th: 30}
+    out: {dirv: 120, dira: 210, say: turn}
+  - in: {th: 300}
+    out: {dirv: 30, dira: 120}
+  - in: {th: 0}
+    out: {dirv: 90, dira: 180}
