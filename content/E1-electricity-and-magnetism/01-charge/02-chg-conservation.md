@@ -48,7 +48,7 @@ Six hundred billion electrons is a large number, but it is a small part of the e
 ::: estimate est:chg-water-charge (The charge in a glass of water)
 A glass holds $\qty{250}{g}$ of water. How much negative charge do its electrons carry?
 
-A water molecule, H₂O, has $1 + 1 + 8 = 10$ electrons. The molar mass of water is $\qty{18.0}{g/mol}$, so the glass holds $250 / 18.0 = 13.9$ moles, and $13.9 \times 10 \times \const[full]{N_A} = 8.4 \times 10^{25}$ electrons. Their charge is
+A water molecule, H₂O, has $1 + 1 + 8 = 10$ electrons. The molar mass of water is $\qty{18.0}{g/mol}$, so the glass holds $250 / 18.0 = 13.9$ moles, and $\qty{13.9}{mol} \times 10 \times \const[full]{N_A} = 8.4 \times 10^{25}$ electrons. Their charge is
 
 $$
 Q = -(8.4 \times 10^{25}) \, e = -\qty{1.3e7}{C}.

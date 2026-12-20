@@ -1,7 +1,7 @@
 ---
 title: Điện thế của điện tích phân bố liên tục
 source: content/E1-electricity-and-magnetism/04-potential/04-pot-continuous.md
-source_hash: "98cae814"
+source_hash: "2f2e18ba"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Lấy vòng của @ex:efl-ring: $R = \qty{5.0}{cm}$ và $Q = \qty{10}{nC}$. Tìm
 
 Tại tâm, theo @eq:pot-ring với $z = 0$,
 $$ V = \frac{kQ}{R} = \frac{\qty{8.99e9}{N m^2/C^2} \times \qty{1.0e-8}{C}}{\qty{0.050}{m}} = \qty{1.80e3}{V} . $$
-Tại $z = \qty{0.10}{m}$, khoảng cách tới mỗi phần là $\sqrt{0{,}10^2 + 0{,}050^2}\ \mathrm{m} = \qty{0.112}{m}$, và $V = \qty{804}{V}$. Một điện tích điểm $\qty{10}{nC}$ sẽ cho $\qty{899}{V}$ ở đó. Độ dốc của $V$ tại điểm này cho $E_z = \qty{6.4e3}{V/m}$, như trong @ex:efl-ring.
+Tại $z = \qty{0.10}{m}$, khoảng cách tới mỗi phần là $\sqrt{0{,}10^2 + 0{,}050^2}\ \mathrm{m} = \qty{0.112}{m}$, và điện thế trên trục là $V_z = \qty{804}{V}$. Một điện tích điểm $\qty{10}{nC}$ sẽ cho $\qty{899}{V}$ ở đó. Độ dốc của $V$ tại điểm này cho $E_z = \qty{6.4e3}{V/m}$, như trong @ex:efl-ring.
 
 Proton đi từ $\qty{1.80}{kV}$ xuống $V = 0$. Theo @eq:pot-energy-conservation nó nhận được $\qty{1.80}{keV}$, tức $\qty{2.88e-16}{J}$, nên
 $$ v = \sqrt{\frac{2K}{m_\mathrm{p}}} = \sqrt{\frac{2 \times \qty{2.88e-16}{J}}{\const[4]{m_p}}} = \qty{5.9e5}{m/s} . $$
@@ -63,7 +63,7 @@ Lấy đĩa của @ex:efl-disc: $R = \qty{10}{cm}$ và $Q = \qty{10}{nC}$, nên 
 
 Theo @eq:pot-disc, tại tâm
 $$ V = \frac{\sigma R}{2\varepsilon_0} = \qty{1.80e4}{V/m} \times \qty{0.10}{m} = \qty{1.80e3}{V} . $$
-Tại $z = \qty{0.10}{m}$, biểu thức trong ngoặc bằng $(\sqrt{0{,}020} - 0{,}10)\ \mathrm{m} = \qty{0.0414}{m}$, và $V = \qty{745}{V}$. Một điện tích điểm sẽ cho $\qty{899}{V}$. Tại $z = \qty{1.0}{m}$, biểu thức trong ngoặc bằng $\qty{0.00499}{m}$, và $V = \qty{89.7}{V}$, chênh không quá 0,3 % so với điện tích điểm, $\qty{89.9}{V}$.
+Tại $z = \qty{0.10}{m}$, biểu thức trong ngoặc bằng $(\sqrt{0{,}020} - 0{,}10)\ \mathrm{m} = \qty{0.0414}{m}$, và $V_z = \qty{745}{V}$. Một điện tích điểm sẽ cho $\qty{899}{V}$. Tại $z = \qty{1.0}{m}$, biểu thức trong ngoặc bằng $\qty{0.00499}{m}$, và $V_z = \qty{89.7}{V}$, chênh không quá 0,3 % so với điện tích điểm, $\qty{89.9}{V}$.
 
 Đĩa có bán kính gấp đôi vòng của @ex:pot-ring và cùng điện tích, vậy mà tâm của chúng có cùng điện thế, $\qty{1.80}{kV}$. Trên đĩa, giá trị trung bình của $1/s$ theo điện tích là $2/R$, nên tâm của đĩa có $V = 2kQ/R$.
 :::

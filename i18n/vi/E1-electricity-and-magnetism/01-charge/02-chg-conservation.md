@@ -1,7 +1,7 @@
 ---
 title: Điện tích được bảo toàn và có đơn vị nhỏ nhất
 source: content/E1-electricity-and-magnetism/01-charge/02-chg-conservation.md
-source_hash: "c4639fab"
+source_hash: "f39b3bb7"
 translator: agent
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ Sáu trăm tỉ electron là một con số lớn, nhưng đó chỉ là một p
 ::: estimate est:chg-water-charge (Điện tích trong một cốc nước)
 Một cốc chứa $\qty{250}{g}$ nước. Các electron của nó mang bao nhiêu điện tích âm?
 
-Một phân tử nước, H₂O, có $1 + 1 + 8 = 10$ electron. Khối lượng mol của nước là $\qty{18.0}{g/mol}$, nên cốc chứa $250 / 18{,}0 = 13{,}9$ mol, và có $13{,}9 \times 10 \times \const[full]{N_A} = 8{,}4 \times 10^{25}$ electron. Điện tích của chúng là
+Một phân tử nước, H₂O, có $1 + 1 + 8 = 10$ electron. Khối lượng mol của nước là $\qty{18.0}{g/mol}$, nên cốc chứa $250 / 18{,}0 = 13{,}9$ mol, và có $\qty{13.9}{mol} \times 10 \times \const[full]{N_A} = 8{,}4 \times 10^{25}$ electron. Điện tích của chúng là
 
 $$
 Q = -(8.4 \times 10^{25}) \, e = -\qty{1.3e7}{C}.
