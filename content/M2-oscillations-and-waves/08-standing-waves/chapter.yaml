@@ -1,7 +1,7 @@
 title: Standing waves and Fourier series
-budget: 28
+budget: 56
 concepts: [standing-wave, node, antinode, harmonic, fundamental-frequency, fourier-series, fourier-coefficient, gibbs-phenomenon, timbre]
-figures: [m2-08-opening, m2-08-predict, m2-08-two-waves, m2-08-nodes, m2-08-fixed-end, m2-08-standing-energy, m2-08-string-modes, m2-08-tension-family, m2-08-harmonic-ladder, m2-08-chain-string, m2-08-frets, m2-08-natural, m2-08-tube-modes, m2-08-end-correction, m2-08-flute-clarinet, m2-08-orthogonality, m2-08-pluck-terms, m2-08-pluck-partial, m2-08-square-partial, m2-08-gibbs-zoom, m2-08-coefficient-decay, m2-08-pluck-motion, m2-08-pluck-point, m2-08-pluck-strike, m2-08-exr-snapshot, m2-08-exr-tube, m2-08-exr-sawtooth, m2-08-exr-modes-sum, m2-08-exr-pluck-shape]
-sims: [string]
-data: []
+figures: [m2-08-opening, m2-08-predict, m2-08-two-waves, m2-08-nodes, m2-08-fixed-end, m2-08-standing-energy, m2-08-string-modes, m2-08-tension-family, m2-08-harmonic-ladder, m2-08-chain-string, m2-08-frets, m2-08-natural, m2-08-tube-modes, m2-08-end-correction, m2-08-flute-clarinet, m2-08-orthogonality, m2-08-pluck-terms, m2-08-pluck-partial, m2-08-square-partial, m2-08-gibbs-zoom, m2-08-coefficient-decay, m2-08-pluck-motion, m2-08-pluck-point, m2-08-pluck-strike, m2-08-exr-snapshot, m2-08-exr-tube, m2-08-exr-sawtooth, m2-08-exr-modes-sum, m2-08-lab-string-setup, m2-08-lab-loops, m2-08-lab-string-fit, m2-08-lab-tube-setup, m2-08-lab-tube-fit, m2-08-lab-sound-speed, m2-08-exr-pluck-shape, m2-08-exr-loop-count]
+sims: [string, series]
+data: [speed-of-sound-air]
 sources: [chaigne2016, cramer1993, fletcher1998, fourier1822, french1971waves, georgi1993, gibbs1899, helmholtz1885, levine1948, rayleigh1877, wilbraham1848]

@@ -1,0 +1,7 @@
+# The labels of figs/M2/m2-08-lab-sound-speed.py in Vietnamese.
+'$\text{temperature}\;(\mathrm{^\circ\mathrm{C}})$': '$\text{nhiệt độ}\;(\mathrm{^\circ\mathrm{C}})$'
+'lab': 'thực hành'
+'dry air': 'không khí khô'
+'50 percent': '50 phần trăm'
+'100 percent': '100 phần trăm'
+'A graph of the speed of sound in metres per second, from 330 to 352, against the temperature in degrees Celsius, from 0 to 30. Three rising curves, nearly straight, run from about 331.5 at 0 degrees to about 349 to 351.5 at 30 degrees: dry air lowest, air at 50 percent humidity in the middle and saturated air highest. The gap between them grows with the temperature. A dot at 22 degrees and 345.5 metres per second has an error bar of 2 metres per second each way, which covers all three curves.': 'Đồ thị tốc độ âm tính bằng mét trên giây, từ 330 đến 352, theo nhiệt độ tính bằng độ C, từ 0 đến 30. Ba đường cong đi lên, gần như thẳng, chạy từ khoảng 331,5 ở 0 độ đến khoảng 349 đến 351,5 ở 30 độ: không khí khô thấp nhất, không khí có độ ẩm 50 phần trăm ở giữa và không khí bão hoà cao nhất. Khoảng cách giữa chúng tăng theo nhiệt độ. Một chấm ở 22 độ và 345,5 mét trên giây có thanh sai số 2 mét trên giây về mỗi phía, phủ cả ba đường cong.'

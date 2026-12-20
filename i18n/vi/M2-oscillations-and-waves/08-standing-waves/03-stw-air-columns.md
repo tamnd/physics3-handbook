@@ -1,7 +1,7 @@
 ---
 title: Cột không khí
 source: content/M2-oscillations-and-waves/08-standing-waves/03-stw-air-columns.md
-source_hash: "defe7cc3"
+source_hash: "2cc63222"
 translator: agent:e1ch03
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Thổi ngang qua miệng một ống nghiệm, hay thổi vào một cây sáo, 
 
 Âm thanh trong không khí là một sóng dọc. Các lớp không khí chuyển động qua lại dọc theo phương truyền sóng, giống như các vòng của lò xo slinky ở Chương 6. Gọi $\xi(x, t)$ là độ dịch chuyển của lớp không khí có vị trí cân bằng tại $x$. Trong một ống hẹp, $\xi$ tuân theo cùng phương trình sóng như một sợi dây, với tốc độ âm thay cho $\sqrt{F_\mathrm{T}/\mu}$. Ở chỗ hai lớp kề nhau chuyển động lại gần nhau, không khí bị nén và áp suất của nó tăng lên. Ở chỗ chúng chuyển động ra xa nhau, áp suất giảm xuống. Vì vậy độ biến thiên áp suất lớn nhất ở chỗ $\xi$ thay đổi nhanh nhất dọc theo ống, và bằng không ở chỗ $\xi$ lớn nhất. Trong một sóng dừng, một nút của độ dịch chuyển là một bụng của áp suất, và một bụng của độ dịch chuyển là một nút của áp suất.
 
-Tốc độ âm trong không khí là một con số đo được, và nó phụ thuộc vào nhiệt độ. Trong không khí khô ở áp suất mực nước biển, nó bằng \qty{331.3}{m/s} ở \qty{0}{°C} và \qty{343.2}{m/s} ở \qty{20}{°C}, và tăng thêm khoảng \qty{0.6}{m/s} cho mỗi kelvin [@cramer1993]. Không khí ẩm truyền âm nhanh hơn một chút, chưa tới một phần trăm ở nhiệt độ phòng. Trong chương này ta lấy $v = \qty{343}{m/s}$, tốc độ trong không khí khô ở \qty{20}{°C}, trừ khi bài toán cho một nhiệt độ khác.
+Tốc độ âm trong không khí là một con số đo được, và nó phụ thuộc vào nhiệt độ. Trong không khí khô ở áp suất mực nước biển, nó bằng \qty{331.5}{m/s} ở \qty{0}{°C} và \qty{343.4}{m/s} ở \qty{20}{°C}, và tăng thêm khoảng \qty{0.6}{m/s} cho mỗi kelvin [@cramer1993]. Không khí ẩm truyền âm nhanh hơn một chút. Ở \qty{20}{°C} và độ ẩm 50 phần trăm, nó cộng thêm khoảng \qty{0.6}{m/s}, chưa tới một phần trăm. Bộ dữ liệu `speed-of-sound-air` liệt kê tốc độ âm từ \qty{0}{°C} đến \qty{30}{°C}, cho không khí khô, không khí bão hòa một nửa và không khí bão hòa. Trong chương này ta lấy $v = \qty{343}{m/s}$, tốc độ trong không khí khô ở \qty{20}{°C}, trừ khi bài toán cho một nhiệt độ khác.
 
 ## Đầu hở và đầu kín {#sec:stw-tube-ends}
 
@@ -38,7 +38,7 @@ Các mode tiếp theo ở ba lần và năm lần $f_1$, gần \qty{860}{Hz} và
 
 Bên ngoài một đầu hở, không khí gần miệng ống vẫn chuyển động cùng với không khí bên trong, nên bụng nằm hơi ra ngoài đầu ống một chút. Với một ống hẹp bán kính $r$ có thành mỏng, năm 1948 Levine và Schwinger đã tính được rằng bụng nằm ngoài đầu ống một đoạn $0{,}61r$ [@levine1948]. Khi đó ống phát âm như thể nó dài hơn khoảng $0{,}6r$ ở mỗi đầu hở, và các công thức ở trên vẫn đúng với chiều dài
 $$ L_\mathrm{eff} = L + 0.6r $$ {#eq:stw-end-correction}
-cho ống có một đầu hở, và $L + 1{,}2r$ cho ống có hai đầu hở. Với ống nghiệm của @ex:stw-closed-tube, $L_\mathrm{eff} = \qty{0.306}{m}$ và tần số cơ bản là $v/(4L_\mathrm{eff}) = \qty{280}{Hz}$. Bài thí nghiệm của chương này đo hiệu của hai chiều dài mà tại đó ống kêu to. Phần hiệu chỉnh như nhau ở cả hai chiều dài, nên nó bị triệt tiêu trong hiệu số, và bài thí nghiệm tìm ra nó từ chiều dài thứ nhất. @fig:stw-end-correction cho thấy bụng nằm ở đâu.
+cho ống có một đầu hở, và $L + 1{,}2r$ cho ống có hai đầu hở. Với ống nghiệm của @ex:stw-closed-tube, $L_\mathrm{eff} = \qty{0.306}{m}$ và tần số cơ bản là $v/(4L_\mathrm{eff}) = \qty{280}{Hz}$. @lab:stw-string-tube đo các chiều dài mà tại đó ống kêu to, với nhiều âm khác nhau. Phần hiệu chỉnh như nhau ở mọi chiều dài, nên nó bị triệt tiêu trong hiệu của hai chiều dài, và một phép khớp với mọi chiều dài tìm ra nó. @fig:stw-end-correction cho thấy bụng nằm ở đâu.
 
 ::: figure fig:stw-end-correction {fig=m2-08-end-correction width=0.9}
 Một ống bán kính $r$ kín ở đáy, vẽ đúng tỉ lệ, cùng với độ dịch chuyển lớn nhất của không khí trong mode cơ bản của nó. Bụng nằm phía trên đầu hở một khoảng $0{,}6r$. Hãy so sánh chiều dài của ống với một phần tư bước sóng.

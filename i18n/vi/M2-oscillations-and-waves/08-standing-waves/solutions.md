@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/M2-oscillations-and-waves/08-standing-waves/solutions.md
-source_hash: "3b78ff56"
+source_hash: "ecc28c6b"
 translator: agent:e1ch03
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ reviewed_by: ""
 ::: answer chk:stw-air-columns
 1. Hở cả hai đầu: $v/(2L) = \qty{343}{Hz}$. Kín một đầu: $v/(4L) = \qty{171.5}{Hz}$, thấp hơn một quãng tám.
 2. $1 : 3 : 5$. Ống kín một đầu chỉ có các hoạ âm lẻ.
-3. Tần số của một ống tỉ lệ với tốc độ âm. Ở \qty{0}{°C} tốc độ là $\qty{331.3}{m/s}$ so với $\qty{343.2}{m/s}$, tỉ số $0{,}965$, nên sáo bị non 3,5 phần trăm, hơn nửa cung.
+3. Tần số của một ống tỉ lệ với tốc độ âm. Ở \qty{0}{°C} tốc độ là $\qty{331.5}{m/s}$ so với $\qty{343.4}{m/s}$, tỉ số $0{,}965$, nên sáo bị non 3,5 phần trăm, hơn nửa cung.
 :::
 
 ::: answer chk:stw-fourier-series
@@ -127,7 +127,7 @@ Tích phân cuối bằng không, và $-\cos n\pi = (-1)^{n+1}$. (b) Mọi số 
 :::
 
 ::: solution exr:stw-modes-sum
-(a) Tại $x = L/2$, $\sin(\pi/2) = 1$ và $\sin(3\pi/2) = -1$, nên $b_1 - b_3 = \qty{2.0}{mm}$. Tại $x = L/6$, $\sin(\pi/6) = 0{,}5$ và $\sin(\pi/2) = 1$, nên $0{,}5b_1 + b_3 = \qty{2.5}{mm}$. Cộng hai phương trình, $1{,}5b_1 = \qty{4.5}{mm}$, nên $b_1 = \qty{3.0}{mm}$ và $b_3 = \qty{1.0}{mm}$. (b) Theo @eq:stw-motion-sum, điểm giữa dây chuyển động theo $y = b_1\cos\omega_1 t - b_3\cos 3\omega_1 t$. Lúc $t = T_1/3$, $\omega_1 t = 2\pi/3$, và $y = (\qty{3.0}{mm})(-0{,}5) - (\qty{1.0}{mm})(1) = \qty{-2.5}{mm}$. Lúc $t = T_1/2$, $y = (\qty{3.0}{mm})(-1) - (\qty{1.0}{mm})(-1) = \qty{-2.0}{mm}$. (c) Lúc $T_1/2$ mỗi mode được nhân với $\cos n\pi = (-1)^n$. Ở đây cả hai mode đều lẻ, nên toàn bộ hình dạng bị lật ngược. Với hình dạng bất kì, các mode chẵn giữ nguyên dấu, và vì $\sin(n\pi(L - x)/L) = (-1)^{n+1}\sin(n\pi x/L)$ nên hình dạng lúc $T_1/2$ là $-f(L - x)$: hình dạng ban đầu bị lật ngược và đảo từ trái sang phải. Đó chính là hình tam giác ở @fig:stw-pluck-motion sau nửa chu kì.
+(a) Tại $x = L/2$, $\sin(\pi/2) = 1$ và $\sin(3\pi/2) = -1$, nên $b_1 - b_3 = \qty{2.0}{mm}$. Tại $x = L/6$, $\sin(\pi/6) = 0{,}5$ và $\sin(\pi/2) = 1$, nên $0{,}5b_1 + b_3 = \qty{2.5}{mm}$. Cộng hai phương trình, $1{,}5b_1 = \qty{4.5}{mm}$, nên $b_1 = \qty{3.0}{mm}$ và $b_3 = \qty{1.0}{mm}$. (b) Theo @eq:stw-motion-sum, điểm giữa dây chuyển động theo $y = b_1\cos\omega_1 t - b_3\cos 3\omega_1 t$. Lúc $t = T_1/3$, $\omega_1 t = 2\pi/3$, và $y = (\qty{3.0}{mm})(-0{,}5) - (\qty{1.0}{mm})(1) = \qty{-2.5}{mm}$. Lúc $t = T_1/2$, $y = (\qty{3.0}{mm})(-1) - (\qty{1.0}{mm})(-1) = \qty{-2.0}{mm}$. (c) Lúc $T_1/2$ mỗi mode được nhân với $\cos n\pi = (-1)^n$. Ở đây cả hai mode đều lẻ, nên toàn bộ hình dạng bị lật ngược. Với hình dạng bất kì, các mode chẵn giữ nguyên dấu, và vì $\sin(n\pi(L - x)/L) = (-1)^{n+1}\sin(n\pi x/L)$ nên hình dạng lúc $T_1/2$ là $-y_0(L - x)$: hình dạng ban đầu bị lật ngược và đảo từ trái sang phải. Đó chính là hình tam giác ở @fig:stw-pluck-motion sau nửa chu kì.
 :::
 
 ::: answer exr:stw-gibbs-peak
@@ -152,4 +152,44 @@ Tích phân cuối bằng không, và $-\cos n\pi = (-1)^{n+1}$. (b) Mọi số 
 
 ::: hint exr:stw-two-corners
 (a) Tích phân từng phần hai lần, như ở @der:stw-pluck-coefficients. Mỗi góc gãy mà tại đó độ dốc giảm một lượng $s$ góp thêm $(2s/(Lk_n^2))\sin(k_n c)$ vào $b_n$, với $c$ là vị trí của góc gãy; hãy kiểm tra quy tắc này với cú gảy một điểm. Ở đây cả hai góc gãy đều có $s = 3h/L$. Sau đó viết tổng của hai hàm sin thành tích: nó bằng $2\sin(n\pi/2)\cos(n\pi/6)$. (c) Năng lượng lúc thả bằng $\tfrac12F_\mathrm{T}$ nhân với tích phân của bình phương độ dốc, $E = 3F_\mathrm{T}h^2/L$. Dùng @eq:stw-mode-energy với $\mu\omega_1^2 = F_\mathrm{T}\pi^2/L^2$.
+:::
+
+::: answer exr:stw-lab-heavier-bottle
+(a) $f_1 = \qty{108.0}{Hz}$, và bốn múi ở \qty{432.0}{Hz}. (b) Bốn mode, so với sáu mode khi dùng chai nhẹ.
+:::
+
+::: solution exr:stw-lab-heavier-bottle
+(a) Sợi dây và $L$ giữ nguyên, nên $f_1 = \sqrt{F_\mathrm{T}/\mu}/(2L)$ tỉ lệ với $\sqrt{F_\mathrm{T}}$, và $F_\mathrm{T} = mg$ tỉ lệ với khối lượng của chai. Thừa số là $\sqrt{2{,}05/1{,}046} = \sqrt{1{,}960} = 1{,}400$, nên $f_1 = (1{,}400)(\qty{77.14}{Hz}) = \qty{108.0}{Hz}$. Bốn múi là mode $n = 4$, ở $4f_1 = \qty{432.0}{Hz}$. Sợi dây giãn thêm một chút dưới chai nặng hơn, làm $f_1$ thật cao hơn vài phần mười phần trăm. (b) Các mode dưới \qty{500}{Hz} có $n < 500/108{,}0 = 4{,}6$, nên $n = 1$ đến $4$. Với chai nhẹ $500/77{,}14 = 6{,}5$, nên có sáu mode, như trong bảng của bài thực hành. Một chai nặng hơn cho sóng nhanh hơn và ít mode hơn trong cùng một dải.
+:::
+
+::: answer exr:stw-lab-loop-count
+(a) Hệ số góc là \qty{77.30}{Hz} và tung độ gốc là \qty{76.7}{Hz}. (b) Tung độ gốc bằng một hệ số góc, nên mọi số đều nhỏ hơn một đơn vị. (c) $v = \qty{92.76}{m/s}$. Đường thẳng qua gốc cho \qty{117.9}{m/s}, nhanh hơn 27 phần trăm.
+:::
+
+::: solution exr:stw-lab-loop-count
+(a) Trung bình của các số là $3$ và trung bình của các tần số là $1543/5 = \qty{308.6}{Hz}$. Tổng của $(n - 3)(f - 308{,}6)$ là $(-2)(-154{,}6) + (-1)(-77{,}6) + 0 + (1)(77{,}4) + (2)(154{,}4) = 773{,}0$ tính bằng héc, và tổng của $(n - 3)^2$ là $10$. Vậy hệ số góc là $\qty{77.30}{Hz}$, và tung độ gốc là $\qty{308.6}{Hz} - 3(\qty{77.30}{Hz}) = \qty{76.7}{Hz}$. (b) @eq:stw-string-frequencies nói rằng $f_n = nf_1$, một đường thẳng qua gốc. Một tung độ gốc bằng hệ số góc có nghĩa là $f = (n + 1)f_1$: mỗi mode có nhiều hơn số của nó một múi, và học sinh đã bỏ sót mode có một múi. Kéo dài các điểm của @fig:stw-exr-loop-count đến $n = 0$, và chúng gặp trục đó ở một hệ số góc phía trên số không. (c) Với số đúng, $n = 2$ đến $6$, hệ số góc vẫn là \qty{77.30}{Hz} và tung độ gốc là $\qty{76.7}{Hz} - \qty{77.30}{Hz} = \qty{-0.6}{Hz}$, gần bằng không. Khi đó $v = 2(\qty{0.600}{m})(\qty{77.30}{Hz}) = \qty{92.76}{m/s}$, gần với bài thực hành. Một đường thẳng bị ép qua gốc có hệ số góc $\sum nf/\sum n^2 = 5402/55 = \qty{98.22}{Hz}$, và $v = 2(\qty{0.600}{m})(\qty{98.22}{Hz}) = \qty{117.9}{m/s}$. Đó là $117{,}9/92{,}76 = 1{,}27$ lần tốc độ đúng. Đường thẳng bị ép cũng lệch khỏi các điểm đến \qty{56}{Hz}, nên các phần dư cho thấy các số bị sai. Hãy khớp cả tung độ gốc, và đếm các múi ở mode đầu tiên bạn thấy.
+:::
+
+::: answer exr:stw-lab-one-tone
+(b) $\Delta L = \qty{12.5}{mm}$ ở \qty{1000}{Hz} và \qty{5.0}{mm} ở \qty{1800}{Hz}. (c) Độ bất định là \qty{3.2}{mm}, gấp ba lần của phép khớp. Hai giá trị cách \qty{7.9}{mm} lần lượt 1,4 và 0,9 lần độ bất định, nên chúng phù hợp với nó.
+:::
+
+::: hint exr:stw-lab-one-tone
+(a) Viết @eq:stw-lab-tube với $j = 1$ và $j = 2$ thành $L_1 + \Delta L = \lambda/4$ và $L_2 + \Delta L = 3\lambda/4$, rồi khử $\lambda$ khỏi hai phương trình. (c) Với hai chiều dài độc lập có cùng sai số $\sigma$, sai số của $aL_1 + bL_2$ là $\sigma\sqrt{a^2 + b^2}$.
+:::
+
+::: answer exr:stw-cold-tube
+(a) \qty{167.3}{mm} ở \qty{5}{°C} so với \qty{172.6}{mm} ở \qty{22}{°C}, ngắn hơn \qty{5.3}{mm}. (b) Khoảng 3 độ cho mỗi milimét. Với sai số khoảng \qty{3}{mm} trên hiệu, cái ống không phải là nhiệt kế. (c) \qty{0.45}{m/s} ở \qty{5}{°C} và \qty{2.32}{m/s} ở \qty{30}{°C}.
+:::
+
+::: solution exr:stw-cold-tube
+(a) Hai chiều dài kêu to cách nhau nửa bước sóng, $L_2 - L_1 = \lambda/2 = v/(2f)$. Tệp cho $v = \qty{334.69}{m/s}$ ở \qty{5}{°C} và độ ẩm 50 phần trăm, nên $L_2 - L_1 = (\qty{334.69}{m/s})/(\qty{2000}{Hz}) = \qty{167.3}{mm}$. Ở \qty{22}{°C} tốc độ là \qty{345.24}{m/s}, và $L_2 - L_1 = \qty{172.6}{mm}$. Không khí lạnh làm nó ngắn đi \qty{5.3}{mm}. (b) Gần \qty{5}{°C}, tốc độ ở độ ẩm 50 phần trăm tăng từ \qty{334.07}{m/s} ở \qty{4}{°C} lên \qty{335.31}{m/s} ở \qty{6}{°C}, tức \qty{0.62}{m/s} cho mỗi độ. Khi đó $L_2 - L_1$ tăng $(\qty{0.62}{m/s})/(\qty{2000}{Hz}) = \qty{0.31}{mm}$ cho mỗi độ, và \qty{1}{mm} cần $1/0{,}31 = 3{,}2$ độ. Hai chiều dài, mỗi chiều dài có sai số \qty{2}{mm}, cho hiệu với sai số $\qty{2}{mm}\times\sqrt{2} = \qty{2.8}{mm}$, khoảng 9 độ. Cái ống thấy được sự thay đổi từ nhà để xe vào phòng, nhưng nó không phải là nhiệt kế. (c) Ở \qty{5}{°C} tệp cho \qty{334.47}{m/s} với không khí khô và \qty{334.92}{m/s} ở độ ẩm 100 phần trăm, hiệu là \qty{0.45}{m/s}. Ở \qty{30}{°C} nó cho \qty{349.15}{m/s} và \qty{351.47}{m/s}, hiệu là \qty{2.32}{m/s}. Một phân tử nước, \qty{18}{g/mol}, nhẹ hơn phân tử trung bình của không khí, \qty{29}{g/mol}. Vì thế không khí ẩm nhẹ hơn và truyền âm nhanh hơn, một lượng tăng theo tỉ phần của nước. Không khí bão hoà giữ nước ở áp suất hơi của nó, khoảng \qty{872}{Pa} ở \qty{5}{°C} và \qty{4245}{Pa} ở \qty{30}{°C}, lớn hơn khoảng năm lần. Vì thế tỉ phần của nước, và ảnh hưởng lên $v$, lớn hơn khoảng năm lần trong không khí ấm.
+:::
+
+::: answer exr:stw-lab-guitar-check
+(a) Đoạn dây nặng \qty{0.80}{g}, biết đến \qty{0.5}{g}: khoảng 60 phần trăm với $\mu$ và 30 phần trăm với tốc độ. (b) Khoảng \qty{63}{m}. (c) Treo một khối lượng đã biết vào dây và đo các múi, rồi $\mu = mg/(2Lf_1)^2$.
+:::
+
+::: solution exr:stw-lab-guitar-check
+(a) Đoạn dây có khối lượng $(\qty{2.0}{m})(\qty{0.40}{g/m}) = \qty{0.80}{g}$. Cái cân đọc đến \qty{1}{g}, nên nó cho khối lượng với sai số \qty{0.5}{g}, tức $0{,}5/0{,}80 = 63$ phần trăm của nó. Tốc độ tỉ lệ với $\mu^{-1/2}$, nên độ bất định của nó bằng một nửa, khoảng 31 phần trăm. Cái cân chỉ cho biết dây rất nhẹ. (b) Để được 2 phần trăm, khối lượng phải là $\qty{0.5}{g}/0{,}02 = \qty{25}{g}$, tức $(\qty{25}{g})/(\qty{0.40}{g/m}) = \qty{62.5}{m}$ dây, khoảng một trăm dây đàn guitar. (c) Dùng dây đàn thay cho sợi dây ở phần một của bài thực hành. Treo chai khối lượng $m$ vào nó, cân chai, và đo chiều dài $L$ giữa vòng và cây bút chì cùng các tần số của các mode. Hệ số góc của $f_n$ theo $n$ cho $v = 2Lf_1$, và $\mu = F_\mathrm{T}/v^2 = mg/(2Lf_1)^2$. Với các độ bất định của bài thực hành, 0,74 phần trăm trên $v$, điều này cho $\mu$ đến khoảng 1,5 phần trăm, vì $\mu$ tỉ lệ với $v^{-2}$. Cái chai nặng khoảng một kilôgam, nên cái cân gần như không thêm sai số.
 :::

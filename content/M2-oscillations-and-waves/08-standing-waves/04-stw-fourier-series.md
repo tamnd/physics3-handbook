@@ -106,6 +106,10 @@ Every shape that a real string can take is continuous and zero at the ends, so i
 The size of the Fourier coefficients $\lvert b_n\rvert / h$ against $n$, on logarithmic axes, for the square wave (accent) and for the pluck at the middle (ink), with the lines $1/n$ and $1/n^2$ (dashed). Compare the slopes.
 :::
 
+::: simulation sim:stw-series (Partial sums and the overshoot) {sim=series}
+The program `sims/M2/series` adds up the sine series of the square wave and of the pluck on a string of length 1 with fixed ends, and compares the partial sums with the shapes. For the square wave the first peak of the sum up to the harmonic $n$ is at $x = 1/(n + 1)$. Its overshoot is $0.137$ of the jump for $n = 1$, $0.0912$ for $n = 9$ and $0.0895$ for $n = 199$ and $n = 999$. The limit is $(2\,\mathrm{Si}(\pi)/\pi - 1)/2 = 0.0895$, where $\mathrm{Si}(\pi) = 1.8519$ is the sine integral. The root mean square error over the string still falls: it is $0.0450$ at $n = 199$ and $0.0201$ at $n = 999$, a factor $2.24 = \sqrt{999/199}$. So the series converges in the mean, as $n^{-1/2}$, but not uniformly near the jump. On $0.1 \le x \le 0.9$, away from the jumps, the largest error falls about as $1/n$, from $0.0989$ at $n = 20$ to $0.00206$ at $n = 1000$. For the pluck at $x = 0.2$ the largest error is at the corner, $0.0316$ at $n = 20$ and $0.000633$ at $n = 1000$. With $10^6$ harmonics, @eq:stw-parseval gives $1.999999189$ for the square wave against the exact $2$, and the missing tail is about $8/(\pi^2 n) = 8.1 \times 10^{-7}$. Change the harmonics of the sums with the flag `-square` and the pluck point with `-p`.
+:::
+
 ## Parseval's identity {#sec:stw-parseval}
 
 Square the series and integrate it over the string. By @eq:stw-orthogonality each product of two different modes gives zero, and each square gives $L/2$. So

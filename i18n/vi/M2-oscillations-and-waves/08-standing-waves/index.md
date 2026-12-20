@@ -1,7 +1,7 @@
 ---
 title: Sóng dừng và chuỗi Fourier
 source: content/M2-oscillations-and-waves/08-standing-waves/index.md
-source_hash: "839ba6ab"
+source_hash: "47f87ab4"
 translator: agent:e1ch03
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Hãy gảy dây trầm nhất của một cây đàn guitar và lắng nghe. B�
 
 Chương này giải thích dãy đỉnh đó. Một sợi dây được giữ ở hai đầu có thể dao động theo một tập hợp các hình dạng đặc biệt, gọi là các mode, và mỗi mode có tần số riêng của nó. Với một sợi dây lí tưởng, các tần số đó là $f_1$, $2f_1$, $3f_1$, v.v. Một cú gảy kích thích nhiều mode cùng lúc, và độ mạnh của mỗi mode phụ thuộc vào chỗ bạn gảy. Công cụ để tìm các độ mạnh này là chuỗi Fourier. Nó viết mọi hình dạng của dây thành tổng của các hình dạng của các mode. Fourier phát minh ra nó vào năm 1807 để nghiên cứu sự truyền nhiệt, và rồi cả vật lí học tiếp nhận nó: Chương 9 dùng nó cho mọi tín hiệu, còn cơ học lượng tử dùng nó cho mọi trạng thái.
 
-Kế hoạch của chương như sau. @sec:stw-standing cộng hai sóng chạy ngược chiều nhau và tìm ra một sóng không chạy dọc theo dây. @sec:stw-string-modes giữ cố định hai đầu dây và tìm các mode của một sợi dây. @sec:stw-air-columns tìm các mode của không khí trong một ống, chúng tạo ra các nốt của sáo và kèn clarinet. @sec:stw-fourier-series dựng mọi hình dạng từ các mode, và @sec:stw-timbre dùng điều đó để dự đoán chuyển động và âm sắc của một dây được gảy. Trong bài thí nghiệm, bạn kích thích một sợi dây bằng loa điện thoại và đếm số múi sóng, và bạn tìm tốc độ âm từ một cái ống dựng trong một bình nước.
+Kế hoạch của chương như sau. @sec:stw-standing cộng hai sóng chạy ngược chiều nhau và tìm ra một sóng không chạy dọc theo dây. @sec:stw-string-modes giữ cố định hai đầu dây và tìm các mode của một sợi dây. @sec:stw-air-columns tìm các mode của không khí trong một ống, chúng tạo ra các nốt của sáo và kèn clarinet. @sec:stw-fourier-series dựng mọi hình dạng từ các mode, và @sec:stw-timbre dùng điều đó để dự đoán chuyển động và âm sắc của một dây được gảy. Trong @lab:stw-string-tube, một loa nhỏ làm rung một sợi dây, và các vòng trên dây cho tốc độ sóng trên nó; sau đó một cái ống dựng trong một xô nước cho tốc độ âm. @sec:stw-misconceptions kết thúc với năm lỗi hay gặp.
 
 ## Mục tiêu
 

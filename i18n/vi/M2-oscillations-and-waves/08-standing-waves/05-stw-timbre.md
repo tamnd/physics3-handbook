@@ -1,7 +1,7 @@
 ---
 title: Âm sắc
 source: content/M2-oscillations-and-waves/08-standing-waves/05-stw-timbre.md
-source_hash: "2c09b50e"
+source_hash: "4c0ecb59"
 translator: agent:e1ch03
 reviewed_by: ""
 ---
@@ -73,6 +73,8 @@ Dây đàn piano được gõ, chứ không được gảy. Trước khi búa đ
 ::: figure fig:stw-pluck-strike {fig=m2-08-pluck-strike width=1}
 Phần năng lượng $E_n/E$ của 16 mode đầu tiên với (a) một lần gảy và (b) một cú gõ hẹp, cả hai tại $d = L/7$. Một cú gõ hẹp cho các mode cao nhiều năng lượng như các mode thấp, nên với nó các phần được tính theo năng lượng trong 16 mode này. Các vòng tròn rỗng đánh dấu các mode vắng mặt 7 và 14. Hãy so sánh các phần năng lượng giảm nhanh đến đâu trong hai hình.
 :::
+
+@sim:stw-series cho các con số ứng với một lần gảy và một cú gõ tại $d = L/5$, với búa rộng $0{,}02L$. Lần gảy có $0{,}4376$ năng lượng ở mode 1 và $0{,}0626$ ở trên mode 10. Cú gõ chỉ có $0{,}0138$ ở mode 1 và $0{,}802$ ở trên mode 10, và các phần năng lượng của nó gần như bằng nhau cho đến khoảng mode 50. Cả hai đều không có năng lượng ở các mode 5, 10, 15 và 20.
 
 Dây của một cây đàn piano thật là những sợi thép cứng, và các mode cao của chúng hơi cao hơn $nf_1$ một chút; @sec:dsp-stiff-string tính kĩ điều này. Trong chương này dây vẫn là dây lí tưởng.
 

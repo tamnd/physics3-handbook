@@ -70,6 +70,8 @@ A piano string is struck, not plucked. Before the hammer hits, the string is str
 The share $E_n/E$ of the first 16 modes for (a) a pluck and (b) a narrow strike, both at $d = L/7$. A narrow strike gives the high modes as much energy as the low ones, so for it the shares are of the energy in these 16 modes. Open circles mark the missing modes 7 and 14. Compare how fast the shares fall in the two panels.
 :::
 
+@sim:stw-series puts numbers on this for a pluck and a strike at $d = L/5$, with a hammer $0.02L$ wide. The pluck has $0.4376$ of its energy in the mode 1 and $0.0626$ above the mode 10. The strike has only $0.0138$ in the mode 1 and $0.802$ above the mode 10, and its shares are nearly flat up to about the mode 50. Neither has any energy in the modes 5, 10, 15 and 20.
+
 The strings of a real piano are stiff steel wires, and their high modes are a little sharp of $nf_1$; @sec:dsp-stiff-string works this out. In this chapter the string stays ideal.
 
 The string sets the harmonics, but it does not play them as they are. A string is thin and moves little air. On a guitar, the string pulls on the bridge, the bridge shakes the top plate, and the plate radiates the sound. The plate has its own modes and passes some harmonics better than others, so the same string sounds different on two guitars. Chapter 9 measures such sounds and splits them into their harmonics.

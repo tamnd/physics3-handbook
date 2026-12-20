@@ -27,7 +27,7 @@ title: Solutions
 ::: answer chk:stw-air-columns
 1. Open at both ends: $v/(2L) = \qty{343}{Hz}$. Closed at one end: $v/(4L) = \qty{171.5}{Hz}$, an octave lower.
 2. $1 : 3 : 5$. A tube closed at one end has only the odd harmonics.
-3. The frequencies of a tube go as the speed of sound. At \qty{0}{°C} the speed is $\qty{331.3}{m/s}$ against $\qty{343.2}{m/s}$, a ratio of $0.965$, so the flute is 3.5 percent flat, more than half a semitone.
+3. The frequencies of a tube go as the speed of sound. At \qty{0}{°C} the speed is $\qty{331.5}{m/s}$ against $\qty{343.4}{m/s}$, a ratio of $0.965$, so the flute is 3.5 percent flat, more than half a semitone.
 :::
 
 ::: answer chk:stw-fourier-series
@@ -123,7 +123,7 @@ The last integral is zero, and $-\cos n\pi = (-1)^{n+1}$. (b) Every term is zero
 :::
 
 ::: solution exr:stw-modes-sum
-(a) At $x = L/2$, $\sin(\pi/2) = 1$ and $\sin(3\pi/2) = -1$, so $b_1 - b_3 = \qty{2.0}{mm}$. At $x = L/6$, $\sin(\pi/6) = 0.5$ and $\sin(\pi/2) = 1$, so $0.5b_1 + b_3 = \qty{2.5}{mm}$. Adding, $1.5b_1 = \qty{4.5}{mm}$, so $b_1 = \qty{3.0}{mm}$ and $b_3 = \qty{1.0}{mm}$. (b) By @eq:stw-motion-sum the middle moves as $y = b_1\cos\omega_1 t - b_3\cos 3\omega_1 t$. At $t = T_1/3$, $\omega_1 t = 2\pi/3$, and $y = (\qty{3.0}{mm})(-0.5) - (\qty{1.0}{mm})(1) = \qty{-2.5}{mm}$. At $t = T_1/2$, $y = (\qty{3.0}{mm})(-1) - (\qty{1.0}{mm})(-1) = \qty{-2.0}{mm}$. (c) At $T_1/2$ each mode is multiplied by $\cos n\pi = (-1)^n$. Here both modes are odd, so the whole shape is turned upside down. For any shape the even modes keep their sign, and since $\sin(n\pi(L - x)/L) = (-1)^{n+1}\sin(n\pi x/L)$, the shape at $T_1/2$ is $-f(L - x)$: the starting shape turned upside down and reversed from left to right. This is the triangle of @fig:stw-pluck-motion after half a period.
+(a) At $x = L/2$, $\sin(\pi/2) = 1$ and $\sin(3\pi/2) = -1$, so $b_1 - b_3 = \qty{2.0}{mm}$. At $x = L/6$, $\sin(\pi/6) = 0.5$ and $\sin(\pi/2) = 1$, so $0.5b_1 + b_3 = \qty{2.5}{mm}$. Adding, $1.5b_1 = \qty{4.5}{mm}$, so $b_1 = \qty{3.0}{mm}$ and $b_3 = \qty{1.0}{mm}$. (b) By @eq:stw-motion-sum the middle moves as $y = b_1\cos\omega_1 t - b_3\cos 3\omega_1 t$. At $t = T_1/3$, $\omega_1 t = 2\pi/3$, and $y = (\qty{3.0}{mm})(-0.5) - (\qty{1.0}{mm})(1) = \qty{-2.5}{mm}$. At $t = T_1/2$, $y = (\qty{3.0}{mm})(-1) - (\qty{1.0}{mm})(-1) = \qty{-2.0}{mm}$. (c) At $T_1/2$ each mode is multiplied by $\cos n\pi = (-1)^n$. Here both modes are odd, so the whole shape is turned upside down. For any shape the even modes keep their sign, and since $\sin(n\pi(L - x)/L) = (-1)^{n+1}\sin(n\pi x/L)$, the shape at $T_1/2$ is $-y_0(L - x)$: the starting shape turned upside down and reversed from left to right. This is the triangle of @fig:stw-pluck-motion after half a period.
 :::
 
 ::: answer exr:stw-gibbs-peak
@@ -148,4 +148,44 @@ The last integral is zero, and $-\cos n\pi = (-1)^{n+1}$. (b) Every term is zero
 
 ::: hint exr:stw-two-corners
 (a) Integrate by parts twice, as in @der:stw-pluck-coefficients. Each corner where the slope drops by $s$ adds $(2s/(Lk_n^2))\sin(k_n c)$ to $b_n$, where $c$ is the place of the corner; check this rule on the single pluck. Here both corners have $s = 3h/L$. Then write the sum of the two sines as a product: it is $2\sin(n\pi/2)\cos(n\pi/6)$. (c) The energy at the release is $\tfrac12F_\mathrm{T}$ times the integral of the slope squared, $E = 3F_\mathrm{T}h^2/L$. Use @eq:stw-mode-energy with $\mu\omega_1^2 = F_\mathrm{T}\pi^2/L^2$.
+:::
+
+::: answer exr:stw-lab-heavier-bottle
+(a) $f_1 = \qty{108.0}{Hz}$, and four loops at \qty{432.0}{Hz}. (b) Four modes, against six with the light bottle.
+:::
+
+::: solution exr:stw-lab-heavier-bottle
+(a) The cord and $L$ stay the same, so $f_1 = \sqrt{F_\mathrm{T}/\mu}/(2L)$ goes as $\sqrt{F_\mathrm{T}}$, and $F_\mathrm{T} = mg$ goes as the mass of the bottle. The factor is $\sqrt{2.05/1.046} = \sqrt{1.960} = 1.400$, so $f_1 = (1.400)(\qty{77.14}{Hz}) = \qty{108.0}{Hz}$. Four loops are the mode $n = 4$, at $4f_1 = \qty{432.0}{Hz}$. The cord stretches a little more under the heavier bottle, which makes the true $f_1$ a few tenths of a percent higher. (b) The modes below \qty{500}{Hz} have $n < 500/108.0 = 4.6$, so $n = 1$ to $4$. With the light bottle $500/77.14 = 6.5$, so six modes, as in the table of the lab. A heavier bottle gives a faster wave and fewer modes in the same band.
+:::
+
+::: answer exr:stw-lab-loop-count
+(a) The slope is \qty{77.30}{Hz} and the intercept \qty{76.7}{Hz}. (b) The intercept equals one slope, so every number is one too small. (c) $v = \qty{92.76}{m/s}$. The line through zero gives \qty{117.9}{m/s}, 27 percent too fast.
+:::
+
+::: solution exr:stw-lab-loop-count
+(a) The mean of the numbers is $3$ and the mean of the frequencies is $1543/5 = \qty{308.6}{Hz}$. The sum of $(n - 3)(f - 308.6)$ is $(-2)(-154.6) + (-1)(-77.6) + 0 + (1)(77.4) + (2)(154.4) = 773.0$ in hertz, and the sum of $(n - 3)^2$ is $10$. So the slope is $\qty{77.30}{Hz}$, and the intercept is $\qty{308.6}{Hz} - 3(\qty{77.30}{Hz}) = \qty{76.7}{Hz}$. (b) @eq:stw-string-frequencies says $f_n = nf_1$, a line through zero. An intercept equal to the slope means $f = (n + 1)f_1$: each mode has one loop more than its number, and the student missed the mode with one loop. Carry the points of @fig:stw-exr-loop-count on to $n = 0$, and they meet it one slope above zero. (c) With the right numbers, $n = 2$ to $6$, the slope is the same \qty{77.30}{Hz} and the intercept is $\qty{76.7}{Hz} - \qty{77.30}{Hz} = \qty{-0.6}{Hz}$, close to zero. Then $v = 2(\qty{0.600}{m})(\qty{77.30}{Hz}) = \qty{92.76}{m/s}$, close to the lab. A line forced through zero has the slope $\sum nf/\sum n^2 = 5402/55 = \qty{98.22}{Hz}$, and $v = 2(\qty{0.600}{m})(\qty{98.22}{Hz}) = \qty{117.9}{m/s}$. That is $117.9/92.76 = 1.27$ times the right speed. The forced line also misses the points by up to \qty{56}{Hz}, so the residuals show that the numbers are wrong. Fit the intercept, and count the loops at the first mode you see.
+:::
+
+::: answer exr:stw-lab-one-tone
+(b) $\Delta L = \qty{12.5}{mm}$ at \qty{1000}{Hz} and \qty{5.0}{mm} at \qty{1800}{Hz}. (c) The uncertainty is \qty{3.2}{mm}, three times that of the fit. The two values lie 1.4 and 0.9 uncertainties from \qty{7.9}{mm}, so they agree with it.
+:::
+
+::: hint exr:stw-lab-one-tone
+(a) Write @eq:stw-lab-tube for $j = 1$ and $j = 2$ as $L_1 + \Delta L = \lambda/4$ and $L_2 + \Delta L = 3\lambda/4$, and take $\lambda$ out of the two. (c) For two independent lengths with the same error $\sigma$, the error of $aL_1 + bL_2$ is $\sigma\sqrt{a^2 + b^2}$.
+:::
+
+::: answer exr:stw-cold-tube
+(a) \qty{167.3}{mm} at \qty{5}{°C} against \qty{172.6}{mm} at \qty{22}{°C}, \qty{5.3}{mm} shorter. (b) About 3 degrees per millimetre. With an error of about \qty{3}{mm} on the difference, the tube is not a thermometer. (c) \qty{0.45}{m/s} at \qty{5}{°C} and \qty{2.32}{m/s} at \qty{30}{°C}.
+:::
+
+::: solution exr:stw-cold-tube
+(a) The two loud lengths are half a wavelength apart, $L_2 - L_1 = \lambda/2 = v/(2f)$. The file gives $v = \qty{334.69}{m/s}$ at \qty{5}{°C} and 50 percent humidity, so $L_2 - L_1 = (\qty{334.69}{m/s})/(\qty{2000}{Hz}) = \qty{167.3}{mm}$. At \qty{22}{°C} the speed is \qty{345.24}{m/s}, and $L_2 - L_1 = \qty{172.6}{mm}$. The cold air shortens it by \qty{5.3}{mm}. (b) Near \qty{5}{°C} the speed at 50 percent humidity grows from \qty{334.07}{m/s} at \qty{4}{°C} to \qty{335.31}{m/s} at \qty{6}{°C}, so by \qty{0.62}{m/s} per degree. Then $L_2 - L_1$ grows by $(\qty{0.62}{m/s})/(\qty{2000}{Hz}) = \qty{0.31}{mm}$ per degree, and \qty{1}{mm} needs $1/0.31 = 3.2$ degrees. Two lengths, each with an error of \qty{2}{mm}, give the difference to $\qty{2}{mm}\times\sqrt{2} = \qty{2.8}{mm}$, about 9 degrees. The tube sees the change from the garage to the room, but it is no thermometer. (c) At \qty{5}{°C} the file gives \qty{334.47}{m/s} for dry air and \qty{334.92}{m/s} at 100 percent, a difference of \qty{0.45}{m/s}. At \qty{30}{°C} it gives \qty{349.15}{m/s} and \qty{351.47}{m/s}, a difference of \qty{2.32}{m/s}. A water molecule, of \qty{18}{g/mol}, is lighter than the mean molecule of air, of \qty{29}{g/mol}. So damp air is lighter and carries sound faster, by an amount that grows with the share of water. Saturated air holds the water at its vapour pressure, about \qty{872}{Pa} at \qty{5}{°C} and \qty{4245}{Pa} at \qty{30}{°C}, about five times more. So the share of water, and the effect on $v$, is about five times larger in warm air.
+:::
+
+::: answer exr:stw-lab-guitar-check
+(a) The piece has \qty{0.80}{g}, known to \qty{0.5}{g}: about 60 percent on $\mu$ and 30 percent on the speed. (b) About \qty{63}{m}. (c) Hang a known mass on the string and measure the loops, then $\mu = mg/(2Lf_1)^2$.
+:::
+
+::: solution exr:stw-lab-guitar-check
+(a) The piece has the mass $(\qty{2.0}{m})(\qty{0.40}{g/m}) = \qty{0.80}{g}$. The scale reads to \qty{1}{g}, so it gives the mass to \qty{0.5}{g}, which is $0.5/0.80 = 63$ percent of it. The speed goes as $\mu^{-1/2}$, so its uncertainty is half, about 31 percent. The scale tells you little more than that the string is light. (b) For 2 percent the mass must be $\qty{0.5}{g}/0.02 = \qty{25}{g}$, which is $(\qty{25}{g})/(\qty{0.40}{g/m}) = \qty{62.5}{m}$ of string, about a hundred guitar strings. (c) Use the string in place of the cord in part one of the lab. Hang the bottle of mass $m$ on it, weigh the bottle, and measure the length $L$ between the loop and the pencil and the frequencies of the modes. The slope of $f_n$ against $n$ gives $v = 2Lf_1$, and $\mu = F_\mathrm{T}/v^2 = mg/(2Lf_1)^2$. With the uncertainties of the lab, 0.74 percent on $v$, this gives $\mu$ to about 1.5 percent, because $\mu$ goes as $v^{-2}$. The bottle weighs about a kilogram, so the scale adds almost nothing.
 :::

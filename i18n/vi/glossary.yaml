@@ -1032,6 +1032,14 @@ entries:
     vi: âm sắc
     home: M2
     source: GDPT 2018
+  - en: end correction
+    vi: hiệu chỉnh đầu ống
+    home: M2
+    source: university textbooks
+  - en: partial sum
+    vi: tổng riêng
+    home: M2
+    source: university textbooks
   # M2, coupled oscillators (chapter 4)
   - en: coupled oscillators
     vi: dao động tử liên kết

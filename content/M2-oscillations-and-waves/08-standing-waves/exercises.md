@@ -81,3 +81,29 @@ A string is pushed aside by a flat bar into the shape of @fig:stw-exr-pluck-shap
 ::: figure fig:stw-exr-pluck-shape {fig=m2-08-exr-pluck-shape width=0.9}
 The shape of the string of @exr:stw-two-corners at the release.
 :::
+
+## The lab and the data
+
+::: exercise exr:stw-lab-heavier-bottle {level=1 kind=computation}
+In the simulated readings of @lab:stw-string-tube the cord with a bottle of $\qty{1.046}{kg}$ gave the slope $f_1 = \qty{77.14}{Hz}$. You hang a bottle of $\qty{2.05}{kg}$ on the same cord, with the same length $L$. (a) Predict the new $f_1$ and the frequency of four loops. (b) The speaker drives the cord well only below $\qty{500}{Hz}$. How many modes can you see now, and how many with the light bottle?
+:::
+
+::: exercise exr:stw-lab-loop-count {level=2 kind=data}
+A student does part one of @lab:stw-string-tube with a cord like the one of the simulated readings, with $L = \qty{0.600}{m}$, and does not see the mode with one loop. The student numbers the modes from the first one seen, as in @fig:stw-exr-loop-count: $n = 1, 2, 3, 4, 5$ at $f = 154, 231, 309, 386, 463$ Hz. (a) Fit a straight line to the five points, and find its slope and its intercept. (b) What does the intercept tell you? (c) Find $v$ with the right numbers of loops. Find also the $v$ that the student gets from a line forced through zero, and compare.
+:::
+
+::: figure fig:stw-exr-loop-count {fig=m2-08-exr-loop-count width=0.6}
+The frequencies of @exr:stw-lab-loop-count against the numbers that the student gave the modes.
+:::
+
+::: exercise exr:stw-lab-one-tone {level=3 kind=derivation}
+Part two of @lab:stw-string-tube finds the end correction from a fit to twelve lengths. One tone is enough in principle. (a) Show from @eq:stw-lab-tube that the first two loud lengths at one tone give $\Delta L = (L_2 - 3L_1)/2$. (b) Find $\Delta L$ from the simulated readings at $\qty{1000}{Hz}$ and at $\qty{1800}{Hz}$. (c) Each length has an error of $\qty{2}{mm}$. Find the uncertainty of $\Delta L$ from one tone, and compare the two values with the fit, $\Delta L = \qty{7.9(10)}{mm}$.
+:::
+
+::: exercise exr:stw-cold-tube {level=2 kind=data}
+You repeat part two of @lab:stw-string-tube in a garage at $\qty{5}{°C}$, with the tone $\qty{1000}{Hz}$. Use the file `extract/speed.csv` of the data set `speed-of-sound-air`. (a) Find the expected difference $L_2 - L_1$ at 50 percent humidity, and compare it with the difference at $\qty{22}{°C}$. (b) By how many degrees must the temperature change to move $L_2 - L_1$ by $\qty{1}{mm}$? Could the tube of the lab, with an error of $\qty{2}{mm}$ on each length, serve as a thermometer? (c) Find the difference between the speeds in dry air and in air at 100 percent humidity, at $\qty{5}{°C}$ and at $\qty{30}{°C}$. Why does the humidity matter more in warm air?
+:::
+
+::: exercise exr:stw-lab-guitar-check {level=2 kind=context}
+The guitar string of @ex:stw-guitar has $\mu = \qty{0.40}{g/m}$, and it is tuned with its tension. (a) A kitchen scale that reads to $\qty{1}{g}$ weighs a piece of $\qty{2.0}{m}$ of this string. What uncertainty does this give for $\mu$, and for the speed $\sqrt{F_\mathrm{T}/\mu}$? (b) How long a piece would you need to know $\mu$ to 2 percent, as for the cord of the lab? (c) Suggest a way to find $\mu$ of the string with the method of part one of the lab instead, and say which quantities you must measure.
+:::

@@ -1,0 +1,3 @@
+# The labels of figs/M2/m2-08-lab-string-fit.py in Vietnamese.
+'$\text{slope } f_1$': '$\text{hệ số góc } f_1$'
+'Simulated readings. A graph of the frequency in hertz, from 0 to 500, against the number of loops n, from 0 to 6. Six dots, at 79, 151, 232, 308, 384 and 464 hertz, lie on a straight line that starts at the origin. The slope of the line is the frequency of one loop, 77 hertz.': 'Số đo mô phỏng. Đồ thị tần số tính bằng héc, từ 0 đến 500, theo số múi n, từ 0 đến 6. Sáu chấm, ở 79, 151, 232, 308, 384 và 464 héc, nằm trên một đường thẳng xuất phát từ gốc toạ độ. Hệ số góc của đường thẳng là tần số của một múi, 77 héc.'
