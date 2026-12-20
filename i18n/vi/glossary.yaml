@@ -2020,3 +2020,49 @@ entries:
     vi: hiệu ứng nhà kính
     home: B2
     source: GDPT 2018
+  # F3, chapter 1
+  - en: vector quantity
+    vi: đại lượng vectơ
+    home: F3
+    source: GDPT 2018
+  - en: right-hand rule
+    vi: quy tắc bàn tay phải
+    home: F3
+    source: university textbooks
+    note: the rule for the direction of a cross product; some textbooks call it quy tắc vặn nút chai, the rule of the corkscrew
+  - en: complex representation
+    vi: biểu diễn phức
+    home: F3
+    source: university textbooks
+    note: an oscillation written as the real part of a turning complex number
+  - en: phase constant
+    vi: pha ban đầu
+    home: M2
+    source: GDPT 2018
+    note: the phase φ in A cos(ωt − φ); used in the M2 and F3 chapters
+  - en: complex amplitude
+    vi: biên độ phức
+    home: M2
+    source: university textbooks
+  - en: accelerometer
+    vi: gia tốc kế
+    home: M1
+    source: university textbooks
+  - en: sidereal day
+    vi: ngày sao
+    home: M1
+    source: university textbooks
+    note: one turn of the Earth relative to the stars, 86164 s
+  - en: ecliptic
+    vi: mặt phẳng hoàng đạo
+    home: M1
+    source: university textbooks
+    note: the plane of the orbit of the Earth; hoàng đạo alone is the path of the Sun on the sky
+  - en: mass spectrometer
+    vi: khối phổ kế
+    home: E1
+    source: university textbooks
+  - en: aurora
+    vi: cực quang
+    home: E1
+    source: university textbooks

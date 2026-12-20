@@ -1,0 +1,5 @@
+# The labels of figs/F3/f3-01-head-tail.py in Vietnamese.
+'(a)~head to tail': '(a)~nối đầu với đuôi'
+'(b)~parallelogram': '(b)~hình bình hành'
+'(c)~difference': '(c)~hiệu'
+'Three panels with the same two arrows a and b. (a) b starts at the tip of a, and the sum a + b goes from the tail of a to the tip of b. (b) a and b start at one point; dashed copies complete a parallelogram, and a + b is its diagonal from the common point. (c) a and b start at one point, and a minus b is the arrow from the tip of b to the tip of a.': 'Ba hình với cùng hai mũi tên a và b. (a) b bắt đầu ở đầu của a, và tổng a + b đi từ đuôi của a tới đầu của b. (b) a và b bắt đầu ở một điểm; các bản sao nét đứt hoàn thành một hình bình hành, và a + b là đường chéo của nó từ điểm chung. (c) a và b bắt đầu ở một điểm, và a trừ b là mũi tên từ đầu của b tới đầu của a.'

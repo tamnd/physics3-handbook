@@ -163,6 +163,8 @@ symbols:
         meaning: the reflection coefficient at one face of a layer
       - scope: M2/03-resonance
         meaning: the mass ratio m_\mathrm{d}/M of a tuned mass damper
+      - scope: F3/01-vectors-complex
+        meaning: the modulus of z
   - latex: 'T'
     meaning: a period
     volume: E1
@@ -333,6 +335,8 @@ symbols:
         meaning: the wavelength
       - scope: M2/06-wave-equation
         meaning: the wavelength
+      - scope: F3/01-vectors-complex
+        meaning: the latitude
   - latex: '\mathbf{k}'
     macro: '\mathbf{k}'
     meaning: the wave vector
@@ -612,6 +616,8 @@ symbols:
         meaning: the phase by which the current lags the voltage
       - scope: E1/07-magnetic-field
         meaning: the angle through which the coil of a meter turns
+      - scope: F3/01-vectors-complex
+        meaning: the argument of z
   - latex: 'S'
     meaning: the coefficient of the sine term
     volume: M2
@@ -754,6 +760,9 @@ symbols:
   - latex: 'a'
     meaning: the spacing of the beads of a chain
     volume: M2
+    local:
+      - scope: F3/01-vectors-complex
+        meaning: the length of a vector
   - latex: 'y'
     meaning: the displacement of a string at a place and a time
     volume: M2
@@ -930,6 +939,8 @@ symbols:
     local:
       - scope: M2/04-coupled-oscillators
         meaning: the shape of a normal mode
+      - scope: F3/01-vectors-complex
+        meaning: a vector
   # M2 Oscillations and Waves, chapter 5
   - latex: 'y_j'
     macro: 'y_j'
@@ -961,3 +972,80 @@ symbols:
     macro: 'E_n'
     meaning: the energy of mode n
     volume: M2
+  # F3 Mathematical Methods for Physics I, chapter 1
+  - latex: '\lvert \mathbf{a} \rvert'
+    macro: '\lvert \mathbf{a} \rvert'
+    meaning: the length of a vector
+    volume: F3
+  - latex: '\hat{\mathbf{x}}'
+    macro: '\hat{\mathbf{x}}'
+    meaning: the unit vector along the x axis
+    volume: F3
+  - latex: '\hat{\mathbf{y}}'
+    macro: '\hat{\mathbf{y}}'
+    meaning: the unit vector along the y axis
+    volume: F3
+  - latex: '\hat{\mathbf{z}}'
+    macro: '\hat{\mathbf{z}}'
+    meaning: the unit vector along the z axis
+    volume: F3
+  - latex: 'a_x'
+    macro: 'a_x'
+    meaning: the component of a vector along x
+    volume: F3
+  - latex: 'a_y'
+    macro: 'a_y'
+    meaning: the component of a vector along y
+    volume: F3
+  - latex: 'a_z'
+    macro: 'a_z'
+    meaning: the component of a vector along z
+    volume: F3
+  - latex: '\mathbf{a} \cdot \mathbf{b}'
+    macro: '\mathbf{a} \cdot \mathbf{b}'
+    meaning: the dot product
+    volume: F3
+  - latex: '\hat{\mathbf{u}}'
+    macro: '\hat{\mathbf{u}}'
+    meaning: a unit vector
+    volume: F3
+  - latex: 'a_u'
+    macro: 'a_u'
+    meaning: the component of a vector along a unit vector
+    volume: F3
+  - latex: '\mathbf{a} \times \mathbf{b}'
+    macro: '\mathbf{a} \times \mathbf{b}'
+    meaning: the cross product
+    volume: F3
+  - latex: '\cos\alpha'
+    macro: '\cos\alpha'
+    meaning: a direction cosine
+    volume: F3
+  - latex: '\cos\beta'
+    macro: '\cos\beta'
+    meaning: a direction cosine
+    volume: F3
+  - latex: '\cos\gamma'
+    macro: '\cos\gamma'
+    meaning: a direction cosine
+    volume: F3
+  - latex: '\boldsymbol{\omega}'
+    macro: '\boldsymbol{\omega}'
+    meaning: the angular velocity
+    volume: F3
+  - latex: '\mathbf{h}'
+    macro: '\mathbf{h}'
+    meaning: the angular momentum per unit mass
+    volume: F3
+  - latex: 'i'
+    macro: 'i'
+    meaning: the imaginary unit
+    volume: F3
+  - latex: 'z'
+    macro: 'z'
+    meaning: a complex number
+    volume: F3
+  - latex: '\bar{z}'
+    macro: '\bar{z}'
+    meaning: the conjugate of a complex number
+    volume: F3
