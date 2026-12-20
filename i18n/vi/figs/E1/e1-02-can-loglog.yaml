@@ -3,5 +3,5 @@
 '$0.1$': '$0{,}1$'
 '$0.2$': '$0{,}2$'
 '$0.5$': '$0{,}5$'
-'fit, slope -3.9': 'đường khớp, hệ số góc -3,9'
+'fit, slope $-3.9$': 'đường khớp, hệ số góc $-3{,}9$'
 'A log-log graph of the sine of the leaf angle against the distance r of the balloon, from 15 to 30 cm. Seven points with vertical error bars fall from about 0.84 at 16 cm to 0.10 at 28 cm. The error bars are short at the near points and long at the far points. A straight fitted line of slope -3.9 passes through the points.': 'Đồ thị log-log của sin góc lệch của lá nhôm theo khoảng cách r của quả bóng, từ 15 đến 30 cm. Bảy điểm với các thanh sai số thẳng đứng giảm từ khoảng 0,84 tại 16 cm xuống 0,10 tại 28 cm. Các thanh sai số ngắn ở các điểm gần và dài ở các điểm xa. Một đường thẳng khớp có hệ số góc -3,9 đi qua các điểm.'

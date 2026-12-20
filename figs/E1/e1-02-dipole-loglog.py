@@ -9,7 +9,7 @@ from _e1_02 import Frame, log_ticks
 
 from phb.figlib import WIDE, figure
 
-ALT = ("A log-log graph of field strength against distance along the axis of a dipole, from 0.6 to 30 times the "
+ALT = ("A log-log graph of field strength against distance along the axis of a dipole, from 0.6 to 40 times the "
        "separation d. The exact dipole field is a solid curve that falls steeply. A dashed straight line of slope -3, "
        "the far field, meets the curve from about z = 3d on. A second straight line of slope -2, the field of one "
        "charge q, lies above the dipole curve at large distance.")
@@ -31,8 +31,8 @@ def loglog(c):
     zz = np.geomspace(0.6, 40, 50)
     f.curve(zz, 1 / zz**2, color="muted", width=0.8)
     c.label(f(18, 1 / 18**2), r"kq/z^2", pos="above", color="mutedtext")
-    c.text(f(25, 1 / 25**2), "slope -2", pos="below right", color="mutedtext")
+    c.text(f(25, 1 / 25**2), "slope $-2$", pos="above right", color="mutedtext")
     c.label(f(10, 2 / 10**3), r"2kp/z^3", pos="below left")
-    c.text(f(25, 2 / 25**3), "slope -3", pos="below left")
+    c.text(f(25, 2 / 25**3), "slope $-3$", pos="below left")
     c.text(f(1.1, exact(1.1)), "dipole", pos="right", color="accent")
     assert abs(exact(5) / (2 / 125) - 1.0203) < 1e-4

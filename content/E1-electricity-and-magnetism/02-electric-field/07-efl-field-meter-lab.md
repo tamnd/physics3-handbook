@@ -52,7 +52,7 @@ This agrees with $n = -2$ within one [standard error]{.idx} (@fig:efl-can-loglog
 The simulated readings of the can meter, $\sin\theta$ against $r$ on log-log axes, with error bars for a reading error of $2^\circ$. The least-squares line has the slope $-3.9$, so the field falls as $r^{-1.95}$.
 :::
 
-The error bars are not all the same. A reading error of $2^\circ$ is 2 % of $\sin\theta$ at $57^\circ$, but 33 % at $6^\circ$. So the far points tell you little, and a fit that gives each point a weight $1/\sigma^2$ (math3:P2, Chapter 10) relies on the near points. It gives a slope of $-4.10 \pm 0.23$, and the same conclusion. To improve the measurement, use a lighter leaf, such as a strip of the thin metal leaf that craft shops sell, so that the far points give larger angles.
+The error bars are not all the same. A reading error of $2^\circ$ is 2 % of $\sin\theta$ at $57^\circ$, but 33 % at $6^\circ$. So the far points tell you little. A fit that gives each point the weight $1/(\delta y)^2$, where $\delta y$ is its error bar, relies on the near points (math3:P2, Chapter 10). It gives a slope of $-4.09 \pm 0.23$, and the same conclusion. To improve the measurement, use a lighter leaf, such as a strip of the thin metal leaf that craft shops sell, so that the far points give larger angles.
 
 ::: check chk:efl-can-meter
 1. With the readings of the table, the balloon gets twice the charge. What angle do you expect at \qty{24}{cm}?

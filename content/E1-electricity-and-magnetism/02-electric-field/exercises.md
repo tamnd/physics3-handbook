@@ -22,10 +22,6 @@ A charge $+4q$ is at $x = 0$ and a charge $-q$ at $x = \qty{30}{cm}$. (a) Explai
 What field holds an electron at rest against its weight? Give its size and its direction, and compare it with the fair-weather field of about 100 N/C. What does the result tell you about gravity in the problems of this chapter?
 :::
 
-::: exercise exr:efl-balloon {level=1 kind=estimation}
-You rub a balloon of radius \qty{12}{cm} on your hair. Air breaks down when the field is about $\qty{3e6}{N/C}$. Estimate the largest charge the balloon can hold before sparks jump from it, and the number of extra electrons on it. Treat the balloon as a point charge at its centre, as Chapter 3 justifies for a sphere.
-:::
-
 ## Field lines
 
 ::: exercise exr:efl-read-map {level=1 kind=context}
@@ -37,10 +33,6 @@ A computed field-line map of two charges $A$ and $B$, with the signs hidden (@ex
 :::
 
 ## Dipoles
-
-::: exercise exr:efl-water {level=1 kind=computation}
-A water molecule has the dipole moment $p = \qty{6.2e-30}{C m}$. Use the far-field formulas to find its field 0.50 nm from its centre, on its axis and on its bisector. Is the distance large enough for the far-field formulas? Compare it with the distance $p/e$.
-:::
 
 ::: exercise exr:efl-quadrupole {level=2 kind=derivation}
 Put $+q$ at $z = d$, $-2q$ at $z = 0$ and $+q$ at $z = -d$. The net charge is zero, and so is the dipole moment, since the arrangement is two dipoles back to back. Show that far away on the $z$ axis, at $z \gg d$, the field is $E_z \approx 6kqd^2/z^4$. How does this field fall compared with the field of a point charge and of a dipole?

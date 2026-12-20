@@ -50,7 +50,7 @@ The far field on the bisector also falls as $1/r^3$, and at the same distance it
 
 At any point far from the dipole, at the distance $r$ in the direction of the unit vector $\hat{\mathbf{r}}$, the field is
 $$ \mathbf{E} = \frac{k}{r^3}\left[3(\mathbf{p}\cdot\hat{\mathbf{r}})\,\hat{\mathbf{r}} - \mathbf{p}\right] . $$ {#eq:efl-dipole-far}
-On the axis, $\hat{\mathbf{r}}$ is along $\mathbf{p}$, and the bracket is $3\mathbf{p} - \mathbf{p} = 2\mathbf{p}$, as in @eq:efl-dipole-axis. On the bisector, $\mathbf{p}\cdot\hat{\mathbf{r}} = 0$, and the bracket is $-\mathbf{p}$, as in @eq:efl-dipole-bisector. Chapter 4 derives @eq:efl-dipole-far in a few lines from the potential. @fig:efl-dipole-arrows shows its direction on a grid.
+On the axis, $\hat{\mathbf{r}}$ is along $\mathbf{p}$, and the bracket is $3\mathbf{p} - \mathbf{p} = 2\mathbf{p}$, as in @eq:efl-dipole-axis. On the bisector, $\mathbf{p}\cdot\hat{\mathbf{r}} = 0$, and the bracket is $-\mathbf{p}$, as in @eq:efl-dipole-bisector. We give @eq:efl-dipole-far here without proof. It follows from the potential of Chapter 4 with one derivative, and @exr:pot-dipole-field does this on the axis and on the bisector. @fig:efl-dipole-arrows shows its direction on a grid.
 
 ::: figure fig:efl-dipole-arrows {fig=e1-02-dipole-arrows width=0.8}
 The direction of the field of a dipole with $\mathbf{p}$ up, as arrows of one length, with six field lines in grey. On the axis the field points along $\mathbf{p}$; on the bisector it points against $\mathbf{p}$.
@@ -87,12 +87,12 @@ The water molecule to scale: O-H bonds of 95.8 pm at an angle of $104.5^\circ$ [
 :::
 
 ::: example ex:efl-water-field (The field of a water molecule)
-Find the field of a water molecule 1.0 nm away along its axis, and compare it with the field of one electron charge at the same distance.
+Find the field of a water molecule \qty{1.0}{nm} away along its axis, and compare it with the field of one electron charge at the same distance.
 
 The distance is about 25 times $p/e$, so the far field @eq:efl-dipole-axis applies:
 $$ E = \frac{2kp}{z^3} = \frac{2 \times 8.99 \times 10^9 \times 6.19 \times 10^{-30}}{(1.0 \times 10^{-9})^3}\ \mathrm{N/C} = \qty{1.1e8}{N/C} . $$
 <!-- phb:allow N001 k is the Coulomb constant of the chapter, 8.99e9 N m^2/C^2, e is the elementary charge, and z = 1.0 nm is in the same sentence -->
-One electron charge at 1.0 nm gives $ke/z^2 = \qty{1.4e9}{N/C}$, thirteen times more. The neutral molecule still makes a strong field nearby: it is more than thirty times the field at which air breaks down. This field binds water molecules to each other and to ions, and it is why salt dissolves in water.
+One electron charge at \qty{1.0}{nm} gives $ke/z^2 = \qty{1.4e9}{N/C}$, thirteen times more. The neutral molecule still makes a strong field nearby: it is more than thirty times the field at which air breaks down. This field binds water molecules to each other and to ions, and it is one reason why salt dissolves in water.
 :::
 
 ::: check chk:efl-dipole

@@ -51,7 +51,7 @@ def geometry(a, b):
     b.segment((0, -0.5), p, color="muted", width=0.4, dash="dashed")
     b.segment((0, 0), p, color="muted", width=0.4, dash="dotted")
     b.arrow(p, p + ep, label=r"\mathbf{E}_+", pos="right")
-    b.arrow(p, p + em, label=r"\mathbf{E}_-", pos="left")
+    b.arrow(p, p + em, label=r"\mathbf{E}_-", pos="below")
     b.arrow(p, p + ep + em, color="accent", width=1.2, label=r"\mathbf{E}", pos="right")
     b.point(p, label="P", pos="above right")
     b.brace((0.0, 0.15), (2.0, 0.15), label="y")

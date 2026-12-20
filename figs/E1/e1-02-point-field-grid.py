@@ -17,5 +17,5 @@ XS = [-3, -2, -1, 0, 1, 2, 3]
 def grid(a, b):
     for c, q in ((a, 1), (b, -1)):
         c.view(-3.6, 3.6, -3.6, 3.6)
-        arrow_grid(c, [(q, (0.0, 0.0))], XS, XS, scale=0.9, cap=0.75, skip=0.5, width=0.7)
+        arrow_grid(c, [(q, (0.0, 0.0))], XS, XS, scale=1.8, cap=0.62, skip=0.5, width=0.7)
         charge(c, (0.0, 0.0), q, r=0.3)

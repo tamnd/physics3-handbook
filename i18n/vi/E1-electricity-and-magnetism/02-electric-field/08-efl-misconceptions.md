@@ -29,7 +29,7 @@ Tổng điện tích bằng không chỉ làm mất phần $1/r^2$ của điện
 :::
 
 ::: misconception mis:efl-moves-on-line (Điện tích chuyển động dọc theo đường sức)
-Lực lên một điện tích hướng dọc theo đường sức, nên gia tốc của nó dọc theo đường sức, nhưng vận tốc của nó thì không nhất thiết. Khi điện tích đã chuyển động, nó giữ vận tốc của mình tại chỗ đường sức cong, như một chiếc xe trên mặt băng đi thẳng tại khúc cua của con đường. @sec:efl-motion tính các quỹ đạo như vậy trong điện trường đều, và @fig:efl-mis-path cho thấy một điện tích bắt đầu từ trạng thái nghỉ trên một đường sức của lưỡng cực: nó bắt đầu đi dọc theo đường sức rồi lệch ra khỏi đường. Điện tích chỉ đi theo đường sức tại chỗ đường thẳng, hoặc khi ma sát giữ nó chuyển động chậm, như các ion trong nước.
+Lực lên một điện tích hướng dọc theo đường sức, nên gia tốc của nó dọc theo đường sức, nhưng vận tốc của nó thì không nhất thiết. Khi điện tích đã chuyển động, nó giữ vận tốc của mình tại chỗ đường sức cong, như một chiếc xe trên mặt băng đi thẳng tại khúc cua của con đường. @sec:efl-motion tính các quỹ đạo như vậy trong điện trường đều, và @fig:efl-mis-path cho thấy một điện tích bắt đầu từ trạng thái nghỉ trên một đường sức của lưỡng cực: nó bắt đầu đi dọc theo đường sức rồi lệch ra khỏi đường. Điện tích chỉ đi theo đường sức tại chỗ đường sức thẳng, hoặc khi ma sát giữ nó chuyển động chậm, như các ion trong nước.
 :::
 
 ::: figure fig:efl-mis-path {fig=e1-02-mis-path width=0.8}

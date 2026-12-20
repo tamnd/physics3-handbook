@@ -1,7 +1,7 @@
 ---
 title: Lưỡng cực điện
 source: content/E1-electricity-and-magnetism/02-electric-field/03-efl-dipole.md
-source_hash: "70cc259f"
+source_hash: "b6e77799"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ $$ \mathbf{E} \approx -\frac{k\mathbf{p}}{y^3} . $$ {#eq:efl-dipole-bisector}
 
 Tại một điểm bất kì ở xa lưỡng cực, ở khoảng cách $r$ theo hướng của vectơ đơn vị $\hat{\mathbf{r}}$, điện trường là
 $$ \mathbf{E} = \frac{k}{r^3}\left[3(\mathbf{p}\cdot\hat{\mathbf{r}})\,\hat{\mathbf{r}} - \mathbf{p}\right] . $$ {#eq:efl-dipole-far}
-Trên trục, $\hat{\mathbf{r}}$ hướng theo $\mathbf{p}$, và biểu thức trong ngoặc là $3\mathbf{p} - \mathbf{p} = 2\mathbf{p}$, như trong @eq:efl-dipole-axis. Trên đường trung trực, $\mathbf{p}\cdot\hat{\mathbf{r}} = 0$, và biểu thức trong ngoặc là $-\mathbf{p}$, như trong @eq:efl-dipole-bisector. Chương 4 suy ra @eq:efl-dipole-far chỉ trong vài dòng từ điện thế. @fig:efl-dipole-arrows cho thấy hướng của nó trên một lưới điểm.
+Trên trục, $\hat{\mathbf{r}}$ hướng theo $\mathbf{p}$, và biểu thức trong ngoặc là $3\mathbf{p} - \mathbf{p} = 2\mathbf{p}$, như trong @eq:efl-dipole-axis. Trên đường trung trực, $\mathbf{p}\cdot\hat{\mathbf{r}} = 0$, và biểu thức trong ngoặc là $-\mathbf{p}$, như trong @eq:efl-dipole-bisector. Ở đây ta nêu @eq:efl-dipole-far mà không chứng minh. Nó suy ra từ điện thế của Chương 4 bằng một phép lấy đạo hàm, và @exr:pot-dipole-field làm điều này trên trục và trên đường trung trực. @fig:efl-dipole-arrows cho thấy hướng của nó trên một lưới điểm.
 
 ::: figure fig:efl-dipole-arrows {fig=e1-02-dipole-arrows width=0.8}
 Hướng của điện trường của một lưỡng cực với $\mathbf{p}$ hướng lên, vẽ bằng các mũi tên cùng độ dài, cùng với sáu đường sức điện màu xám. Trên trục, điện trường hướng theo $\mathbf{p}$; trên đường trung trực, nó hướng ngược $\mathbf{p}$.
@@ -89,11 +89,11 @@ Phân tử nước vẽ theo tỉ lệ: các liên kết O-H dài 95,8 pm hợp 
 :::
 
 ::: example ex:efl-water-field (Điện trường của một phân tử nước)
-Tìm điện trường của một phân tử nước tại điểm cách nó 1,0 nm trên trục của nó, và so sánh với điện trường của một điện tích electron ở cùng khoảng cách.
+Tìm điện trường của một phân tử nước tại điểm cách nó \qty{1.0}{nm} trên trục của nó, và so sánh với điện trường của một điện tích electron ở cùng khoảng cách.
 
 Khoảng cách này lớn gấp khoảng 25 lần $p/e$, nên ta dùng được điện trường xa @eq:efl-dipole-axis:
 $$ E = \frac{2kp}{z^3} = \frac{2 \times 8.99 \times 10^9 \times 6.19 \times 10^{-30}}{(1.0 \times 10^{-9})^3}\ \mathrm{N/C} = \qty{1.1e8}{N/C} . $$
-Một điện tích electron cách 1,0 nm cho $ke/z^2 = \qty{1.4e9}{N/C}$, lớn gấp mười ba lần. Phân tử trung hòa vẫn tạo ra một điện trường mạnh ở gần nó: điện trường này lớn hơn ba mươi lần điện trường làm không khí bị đánh thủng. Điện trường này liên kết các phân tử nước với nhau và với các ion, và vì nó mà muối tan trong nước.
+Một điện tích electron cách \qty{1.0}{nm} cho $ke/z^2 = \qty{1.4e9}{N/C}$, lớn gấp mười ba lần. Phân tử trung hòa vẫn tạo ra một điện trường mạnh ở gần nó: điện trường này lớn hơn ba mươi lần điện trường làm không khí bị đánh thủng. Điện trường này liên kết các phân tử nước với nhau và với các ion, và đây là một lý do khiến muối tan trong nước.
 :::
 
 ::: check chk:efl-dipole

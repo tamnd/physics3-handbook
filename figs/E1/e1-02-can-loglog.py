@@ -39,4 +39,4 @@ def loglog(c):
         c.tick(f(r, lo), (1, 0), length=2.2)
         c.tick(f(r, hi), (1, 0), length=2.2)
         f.mark(r, math.sin(math.radians(t)))
-    c.text(f(25, 10 ** np.polyval(p, math.log10(25))), "fit, slope -3.9", pos="above right", gap=5, color="accent")
+    c.text(f(15.6, 0.065), "fit, slope $-3.9$", pos="right", gap=0, color="accent")

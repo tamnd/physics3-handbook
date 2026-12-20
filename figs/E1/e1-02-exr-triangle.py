@@ -18,8 +18,9 @@ O = (0.0, 10 * math.sqrt(3) / 6)
 def tri(c):
     c.view(-8.5, 8.5, -3.2, 11.2)
     c.polygon([A, B, C], color="muted", width=0.5)
-    charge(c, A, 1, r=0.7, label=r"A\ (+2.0\ \mathrm{nC})", pos="right")
-    charge(c, B, 1, r=0.7, label=r"B\ (+2.0\ \mathrm{nC})", pos="below")
-    charge(c, C, -1, r=0.7, label=r"C\ (-2.0\ \mathrm{nC})", pos="below")
+    for p, q, lab, pos in ((A, 1, r"A\ (+2.0\ \mathrm{nC})", "right"), (B, 1, r"B\ (+2.0\ \mathrm{nC})", "below"),
+                          (C, -1, r"C\ (-2.0\ \mathrm{nC})", "below")):
+        charge(c, p, q, r=0.7)
+        c.label(p, lab, pos=pos, gap=11, halo=True)
     c.point(O, label="O", pos="right")
     c.label((-2.5, 4.33), r"10\ \mathrm{cm}", pos="above left", gap=4)

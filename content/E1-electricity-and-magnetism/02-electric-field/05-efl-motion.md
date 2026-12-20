@@ -23,7 +23,7 @@ After plates of length $l$, at the time $t = l/v_0$, the charge has the sideways
 $$ \tan\theta = \frac{v_y}{v_0} = \frac{qEl}{mv_0^2} . $$ {#eq:efl-deflection}
 :::
 
-The deflection grows with $q/m$ and falls with the kinetic energy $\tfrac12 mv_0^2$: a fast or heavy particle bends less. Past the plates the path is straight, and its line, extended back, meets the $x$ axis at $x = l/2$, the middle of the plates. Gravity plays no part: for an electron in a field of $10^4\ \mathrm{N/C}$, the force $eE$ is about $2 \times 10^{14}$ times its weight.
+The deflection grows with $q/m$ and falls as $1/v_0^2$: a fast or heavy particle bends less. With the kinetic energy $K = \tfrac12 mv_0^2$, @eq:efl-deflection becomes $\tan\theta = qEl/(2K)$: at a given kinetic energy, the mass drops out. Past the plates the path is straight, and its line, extended back, meets the $x$ axis at $x = l/2$, the middle of the plates. Gravity plays no part: for an electron in a field of $10^4\ \mathrm{N/C}$, the force $eE$ is about $2 \times 10^{14}$ times its weight.
 
 ## The cathode-ray tube
 

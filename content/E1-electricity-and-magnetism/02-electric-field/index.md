@@ -8,7 +8,7 @@ The field lines of a charge $+2q$ and a charge $-q$, computed from Coulomb's law
 
 A child puts a hand on the metal dome of a charged generator in a science museum, and her hair stands up and spreads out. Nothing touches the hair, but each hair feels a force. A charged balloon pulls on small pieces of paper a few centimetres away, and a thundercloud pulls on charges in the ground a kilometre below. In Chapter 1, Coulomb's law gave the size and the direction of the force between two charges. It did not say how a charge here can push a charge there across empty space, or how fast the push arrives when one charge moves.
 
-This chapter gives the answer of modern physics. Each charge changes the space round it: it makes an electric field there. A second charge feels the field at its own place, and only there. @fig:efl-opening is a map of the field of two charges. The lines start on the positive charge and end on the negative one, they never cross, and where they are close together the field is strong. You can compute the map from Coulomb's law, and you can read from it which way the force on a small charge points and where the field is zero.
+This chapter gives the answer of modern physics. Each charge changes the space round it: it makes an electric field there. A second charge feels the field at its own place, and only there. @fig:efl-opening is a map of the field of two charges. The lines start on the positive charge. They end on the negative charge or go far away, they never cross, and where they are close together the field is strong. You can compute the map from Coulomb's law, and you can read from it which way the force on a small charge points and where the field is zero.
 
 At first the field is a way to organize the computation of forces. Later in the chapter it gets a life of its own: when a charge moves, the change of its field travels out at the speed of light. So for a short time the field at a distant point still shows the old place of the charge. In Chapter 13 these travelling changes of the field are light.
 
@@ -18,9 +18,9 @@ After this chapter you can:
 
 - define the electric field as the force per unit test charge, and compute the field of a set of point charges by superposition;
 - draw and read field-line maps, and use the density of the lines as a picture of the strength of the field;
-- compute the field of a dipole, a line, a ring, a disc and a plane by integration, and check each result in its limits;
+- compute the field of a dipole by superposition and the fields of a line, a ring, a disc and a plane by integration, and check each result in its limits;
 - compute the motion of a charge in a uniform field, and the torque and the energy of a dipole in a field;
-- estimate the field at which air breaks down, and use it to explain the spark from a door handle;
+- use the field at which air breaks down to estimate the charge that makes a spark from a door handle;
 - measure how the field of a charged balloon falls with the distance, with a meter made from a soda can.
 
 ## Are you ready?

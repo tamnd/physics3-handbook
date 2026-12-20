@@ -45,13 +45,13 @@ $$ E \approx \frac{2k\lambda}{x} . $$ {#eq:efl-line}
 This is the field of an [infinite line of charge]{.idx key="line of charge!infinite"}. It falls only as $1/x$: as you move away, the field of each piece falls, but more of the line is at a small angle to the bisector and adds to the field. Close to a long rod, the far ends hardly matter, and the rod acts as if it had no ends.
 
 ::: example ex:efl-rod (A charged rod)
-A plastic rod \qty{20}{cm} long carries 10 nC, spread evenly. Find the field \qty{5.0}{cm} from its middle, on its bisector, and compare it with the two limits.
+A plastic rod \qty{20}{cm} long carries \qty{10}{nC}, spread evenly. Find the field \qty{5.0}{cm} from its middle, on its bisector, and compare it with the two limits.
 
 <!-- phb:allow N001 L/2 is the half length that the sentence gives, not a result -->
 By @eq:efl-rod with $Q = \qty{1.0e-8}{C}$, $x = \qty{0.050}{m}$ and $L/2 = \qty{0.10}{m}$,
-$$ E = \frac{8.99 \times 10^9 \times 1.0 \times 10^{-8}}{0.050 \times \sqrt{0.050^2 + 0.10^2}}\ \mathrm{N/C} = \qty{1.6e4}{N/C} . $$
+$$ E = \frac{8.99 \times 10^9 \times 1.0 \times 10^{-8}}{0.050 \times \sqrt{0.050^2 + 0.10^2}}\ \mathrm{N/C} = \qty{1.61e4}{N/C} . $$
 <!-- phb:allow N001 k is the Coulomb constant of the chapter, 8.99e9 N m^2/C^2, and lambda, Q and x have their values in the example -->
-The infinite line, with $\lambda = \qty{5.0e-8}{C/m}$, gives $2k\lambda/x = \qty{1.8e4}{N/C}$, 12 % too much. A point charge gives $kQ/x^2 = \qty{3.6e4}{N/C}$, more than twice too much. At this distance, a quarter of the length of the rod, the rod is closer to an infinite line than to a point. @fig:efl-rod-field compares the three formulas at all distances.
+The infinite line, with $\lambda = \qty{5.0e-8}{C/m}$, gives $2k\lambda/x = \qty{1.80e4}{N/C}$, 12 % too much. A point charge gives $kQ/x^2 = \qty{3.6e4}{N/C}$, more than twice too much. At this distance, a quarter of the length of the rod, the rod is closer to an infinite line than to a point. @fig:efl-rod-field compares the three formulas at all distances.
 :::
 
 ::: figure fig:efl-rod-field {fig=e1-02-rod-field width=0.8}
@@ -78,12 +78,12 @@ The field on the axis of a ring, in units of $kQ/R^2$, against $z/R$. It is zero
 :::
 
 ::: example ex:efl-ring (The field of a ring)
-A ring of radius \qty{5.0}{cm} carries 10 nC. Find the field on its axis \qty{10}{cm} from its centre, and compare it with the field of a point charge of 10 nC at the centre.
+A ring of radius \qty{5.0}{cm} carries \qty{10}{nC}. Find the field on its axis \qty{10}{cm} from its centre, and compare it with the field of a point charge of \qty{10}{nC} at the centre.
 
 By @eq:efl-ring with $z = \qty{0.10}{m}$ and $R = \qty{0.050}{m}$,
-$$ E_z = \frac{8.99 \times 10^9 \times 1.0 \times 10^{-8} \times 0.10}{(0.10^2 + 0.050^2)^{3/2}}\ \mathrm{N/C} = \qty{6.4e3}{N/C} . $$
+$$ E_z = \frac{8.99 \times 10^9 \times 1.0 \times 10^{-8} \times 0.10}{(0.10^2 + 0.050^2)^{3/2}}\ \mathrm{N/C} = \qty{6.43e3}{N/C} . $$
 <!-- phb:allow N001 k is the Coulomb constant of the chapter, 8.99e9 N m^2/C^2, and Q and z have their values in the example -->
-The point charge gives $kQ/z^2 = \qty{9.0e3}{N/C}$. At $z = 2R$ the ring gives 0.72 of the field of the point charge: its charge is spread over a ring, and the pieces do not pull straight along the axis.
+The point charge gives $kQ/z^2 = \qty{8.99e3}{N/C}$. At $z = 2R$ the ring gives 0.72 of the field of the point charge: its charge is spread over a ring, and the fields of its pieces do not point straight along the axis.
 :::
 
 ## A disc and a plane
@@ -112,7 +112,7 @@ The field on the axis of a disc, in units of $\sigma/2\varepsilon_0$, against $z
 :::
 
 ::: example ex:efl-disc (A disc and its plane limit)
-A plastic disc of radius \qty{10}{cm} carries 10 nC, spread evenly over one face. Find the field on its axis \qty{1.0}{cm} from its centre, and the error of the plane formula there.
+A plastic disc of radius \qty{10}{cm} carries \qty{10}{nC}, spread evenly over one face. Find the field on its axis \qty{1.0}{cm} from its centre, and the error of the plane formula there.
 
 <!-- phb:allow U003 the numbers of the quotient carry the units that the text gives: Q in coulombs and R in metres -->
 The surface density is $\sigma = Q/(\pi R^2) = 1.0 \times 10^{-8}/(\pi \times 0.10^2)\ \mathrm{C/m^2} = \qty{3.18e-7}{C/m^2}$, and
@@ -124,7 +124,7 @@ At $z = \qty{1.0}{cm} = R/10$, the bracket of @eq:efl-disc is $1 - 0.1/\sqrt{1.0
 Put a second plane with the density $-\sigma$ parallel to the first (@fig:efl-plane, b). Between the planes the two fields point the same way, from the positive to the negative plane, and they add to $\sigma/\varepsilon_0$. Outside they point opposite ways and cancel. Two large parallel plates with opposite charges give a strong field between them, the same at every point, and almost no field outside. This is the [capacitor]{.idx} of Chapter 5, and the deflection plates of a [cathode-ray tube]{.idx} later in this chapter.
 
 ::: figure fig:efl-plane {fig=e1-02-plane width=0.8}
-(a) An infinite plane with the density $\sigma$, seen edge on. The field lines leave it at right angles on both sides, evenly spaced at every distance: $E = \sigma/2\varepsilon_0$ on each side. (b) Two planes with $+\sigma$ and $-\sigma$: the field is $\sigma/\varepsilon_0$ between them and zero outside.
+(a) An infinite plane with the density $\sigma$, seen edge on. The field lines leave it at right angles on both sides, evenly spaced at every distance: $E = \sigma/2\varepsilon_0$ on each side. (b) Two planes with $+\sigma$ and $-\sigma$: the field is $\sigma/\varepsilon_0$ between them and zero outside. The lines between them are twice as close as in (a), because the field is twice as strong.
 :::
 
 ::: check chk:efl-continuous
