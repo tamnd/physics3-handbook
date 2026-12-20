@@ -2,12 +2,12 @@
 title: Dielectrics
 ---
 
-In 1837 Michael Faraday built two equal capacitors, each a metal ball inside a metal shell. He filled the gap of one with shellac, glass or sulphur and left air in the other. Then he shared a charge between them. The one with the insulator always took more charge at the same voltage [@faraday1838]. An insulator in a capacitor is called a **dielectric**.
+In 1837 [Michael Faraday]{.idx key="Faraday, Michael"} built two equal capacitors, each a metal ball inside a metal shell. He filled the gap of one with shellac, glass or sulphur and left air in the other. Then he shared a charge between them. The one with the insulator always took more charge at the same voltage [@faraday1838]. An insulator in a capacitor is called a **dielectric**.
 
 ::: definition def:cap-kappa (Dielectric constant)
 A dielectric that fills the space between the conductors multiplies the capacitance by a number $\kappa$, its **dielectric constant**:
 $$ C = \kappa C_0 , $$ {#eq:cap-kappa}
-where $C_0$ is the capacitance with vacuum between the conductors. $\kappa$ has no unit. It is also called the relative permittivity.
+where $C_0$ is the capacitance with vacuum between the conductors. $\kappa$ has no unit. It is also called the [relative permittivity]{.idx}.
 :::
 
 For air $\kappa$ is 1.0006, so air acts almost like vacuum, and for most plastics it is between 2 and 4. With the charge fixed, @eq:cap-kappa says that the voltage falls by $\kappa$, so the field in the dielectric falls by $\kappa$ too. Why does an insulator weaken the field? The answer is in its molecules.
@@ -16,7 +16,7 @@ For air $\kappa$ is 1.0006, so air acts almost like vacuum, and for most plastic
 
 A molecule is neutral, but it has positive nuclei and negative electrons, and a field pushes them in opposite directions (@fig:cap-molecules). In a **non-polar molecule**, such as $\mathrm{CCl_4}$ or benzene, the centre of the electrons and the centre of the nuclei are at the same point. A field pulls the cloud of electrons a little against the field and pushes the nuclei a little along it. The molecule becomes a small dipole along the field, with a moment in proportion to $E$.
 
-A **polar molecule**, such as water, has a dipole moment of its own, $p = \qty{6.2e-30}{C m}$ for water. With no field the molecules point in all directions, and their moments cancel. A field turns each one toward $\mathbf{E}$ with the torque $\mathbf{p}\times\mathbf{E}$ (@eq:efl-dipole-torque), but the collisions of the thermal motion turn them back.
+A **polar molecule**, such as water, has a dipole moment of its own, $p = \qty{6.2e-30}{C m}$ for water. With no field the molecules point in all directions, and their moments cancel. A field turns each one toward $\mathbf{E}$ with the torque $\mathbf{p}\times\mathbf{E}$ (@eq:efl-dipole-torque), but the collisions of the [thermal motion]{.idx} turn them back.
 
 ::: figure fig:cap-molecules {fig=e1-05-molecules width=1 interactive=molecules-align}
 (a) A non-polar molecule, with no field and in a field $\mathbf{E}$. The field moves the cloud of electrons (tint) against $\mathbf{E}$ and the nucleus along $\mathbf{E}$, and the molecule gets a small dipole moment $\mathbf{p}$ along $\mathbf{E}$ (the shift is drawn much larger than it is). (b) Polar molecules, each with its own moment, with no field and in a field. The field turns them toward $\mathbf{E}$, but the thermal motion keeps most of them far from it; on average the moments add to a small part along $\mathbf{E}$.
@@ -32,7 +32,7 @@ Both kinds of molecule give a dipole moment along $\mathbf{E}$ that is in propor
 The dielectric constant of eleven pure liquids at 25 °C, on a log scale, from the tables of the US National Bureau of Standards [@maryott1951]. Grey bars: liquids of non-polar molecules. Coloured bars: liquids of polar molecules.
 :::
 
-Water has $\kappa = 78.5$ at 25 °C. Two ions in water attract each other with a force $\kappa$ times smaller than in vacuum, because the water molecules around each ion turn toward it and cover part of its charge. This is why salt dissolves in water and not in petrol.
+[Water]{.idx key="water" sub="dielectric constant of"} has $\kappa = 78.5$ at 25 °C. Two ions in water attract each other with a force $\kappa$ times smaller than in vacuum, because the water molecules around each ion turn toward it and cover part of its charge. This is why [salt dissolves]{.idx key="salt!dissolving in water"} in water and not in petrol.
 
 ## Polarization and bound charge
 
@@ -112,7 +112,7 @@ The energy of a capacitor with a dielectric is $\tfrac12 CV^2$ with the larger $
 
 ## Breakdown
 
-A dielectric is an insulator only up to a field, its **dielectric strength**. Above it, a spark crosses the material. In a gas, the few free electrons gain enough energy between collisions to free more electrons. For air the field is near \qty{3e6}{V/m}, the $E_\mathrm{b}$ of @eq:pot-sphere-limit, and air heals after a spark. A solid keeps the damage. So a capacitor has a rated voltage on its case, below the voltage at which its film breaks down. An electrolytic capacitor connected the wrong way round can fail too.
+A dielectric is an insulator only up to a field, its **dielectric strength**. Above it, a spark crosses the material. In a gas, the few free electrons gain enough energy between collisions to free more electrons. For air the field is near \qty{3e6}{V/m}, the $E_\mathrm{b}$ of @eq:pot-sphere-limit, and air heals after a spark. A solid keeps the damage. So a capacitor has a [rated voltage]{.idx key="capacitor!rated voltage of"} on its case, below the voltage at which its film breaks down. An [electrolytic capacitor]{.idx} connected the wrong way round can fail too.
 
 @est:pot-storm-energy found that the field of air at breakdown holds at most about \qty{40}{J/m^3}. A solid film often holds a field many times larger than air does, and it lets the plates come closer. A dielectric holds $\tfrac12\kappa\varepsilon_0E^2$ per volume, so a film with both a large $\kappa$ and a large dielectric strength stores the most energy in a given volume.
 

@@ -1,12 +1,12 @@
 ---
 title: Thông lượng
 source: content/E1-electricity-and-magnetism/03-gauss-law/01-gau-flux.md
-source_hash: "02717b92"
+source_hash: "c2893275"
 translator: agent:e1ch03
 reviewed_by: ""
 ---
 
-Định luật Gauss là một phát biểu về thông lượng. Trước khi phát biểu định luật, chúng ta định nghĩa thông lượng và học cách tính nó. Ý tưởng này đến từ một dòng nước chảy, nên chúng ta bắt đầu từ đó.
+Định luật Gauss là một phát biểu về thông lượng. Trước khi phát biểu định luật, chúng ta định nghĩa thông lượng và học cách tính nó. Ý tưởng này đến từ một [dòng nước chảy]{.idx key="thông lượng!của dòng nước"}, nên chúng ta bắt đầu từ đó.
 
 ## Nước chảy qua một vòng dây
 
@@ -25,26 +25,26 @@ Thể tích trong một giây là *thông lượng* của nước qua vòng. Nó
 Không có gì chảy trong một điện trường. Nhưng điện trường là một vectơ tại mỗi điểm, giống như vận tốc của nước, và chúng ta có thể định nghĩa cùng một đại lượng cho nó. Chúng ta cần thêm một công cụ, một vectơ cho biết cả kích thước của một mặt phẳng và cách mặt đó được quay.
 
 ::: definition def:gau-flux (Vectơ diện tích và thông lượng điện trường)
-*Vectơ diện tích* của một mặt phẳng có diện tích $A$ là $\mathbf{A} = A\hat{\mathbf{n}}$, trong đó $\hat{\mathbf{n}}$ là một vectơ đơn vị vuông góc với mặt. **Thông lượng điện trường** của một điện trường đều $\mathbf{E}$ qua mặt đó là
+*[Vectơ diện tích]{.idx key="vectơ diện tích"}* của một mặt phẳng có diện tích $A$ là $\mathbf{A} = A\hat{\mathbf{n}}$, trong đó $\hat{\mathbf{n}}$ là một vectơ đơn vị vuông góc với mặt. **Thông lượng điện trường** của một điện trường đều $\mathbf{E}$ qua mặt đó là
 $$ \Phi_E = \mathbf{E}\cdot\mathbf{A} = EA\cos\theta , $$ {#eq:gau-flux-flat}
 trong đó $\theta$ là góc giữa $\mathbf{E}$ và $\hat{\mathbf{n}}$. Với một mặt cong, hoặc một điện trường thay đổi từ điểm này sang điểm khác, hãy chia mặt thành các mảnh nhỏ $\mathrm{d}A$ có pháp tuyến $\hat{\mathbf{n}}$, rồi cộng thông lượng của chúng:
 $$ \Phi_E = \int_S \mathbf{E}\cdot\hat{\mathbf{n}}\,\mathrm{d}A . $$ {#eq:gau-flux}
 Đơn vị SI của thông lượng là $\mathrm{N\,m^2/C}$. Chương 4 cho thấy đơn vị này cũng chính là vôn mét, $\mathrm{V\,m}$.
 :::
 
-Một mặt có hai phía, nên $\hat{\mathbf{n}}$ có thể hướng về phía nào cũng được. Với một mặt hở, chẳng hạn một vòng dây hay một tấm, bạn chọn một phía và nói rõ phía nào. Với lựa chọn kia, thông lượng đổi dấu. @fig:gau-area-vector cho thấy một mảnh phẳng và đồ thị thông lượng của nó theo góc. Thông lượng lớn nhất khi điện trường đi qua mảnh theo phương vuông góc, bằng không khi điện trường nằm dọc theo mảnh, và âm khi điện trường đi qua mảnh từ phía bên kia.
+Một mặt có hai phía, nên $\hat{\mathbf{n}}$ có thể hướng về phía nào cũng được. Với một [mặt hở]{.idx}, chẳng hạn một vòng dây hay một tấm, bạn chọn một phía và nói rõ phía nào. Với lựa chọn kia, thông lượng đổi dấu. @fig:gau-area-vector cho thấy một mảnh phẳng và đồ thị thông lượng của nó theo góc. Thông lượng lớn nhất khi điện trường đi qua mảnh theo phương vuông góc, bằng không khi điện trường nằm dọc theo mảnh, và âm khi điện trường đi qua mảnh từ phía bên kia.
 
 ::: figure fig:gau-area-vector {fig=e1-03-area-vector width=1 interactive=flux-tilt}
 (a) Một mảnh phẳng có diện tích $A$ trong một điện trường đều $\mathbf{E}$, với pháp tuyến $\hat{\mathbf{n}}$ hợp góc $\theta$ với điện trường. (b) Thông lượng qua mảnh, tính theo phần của $EA$, theo $\theta$. Thông lượng dương khi $\theta < 90°$ và âm khi $\theta > 90°$. Trên trang web, bạn có thể quay mảnh và đọc thông lượng.
 :::
 
-@eq:gau-flux là một tích phân mặt, như trong math3:N2, Chương 14. Chỉ phần của $\mathbf{E}$ dọc theo pháp tuyến được tính. Phần dọc theo mặt trượt qua mặt và không đi qua nó. Trong chương này, bạn hiếm khi cần tính một tích phân mặt khó. Hoặc điện trường không đổi trên mặt và tích phân là một tích, hoặc một tính đối xứng làm thay công việc đó.
+@eq:gau-flux là một [tích phân mặt]{.idx}, như trong math3:N2, Chương 14. Chỉ phần của $\mathbf{E}$ dọc theo pháp tuyến được tính. Phần dọc theo mặt trượt qua mặt và không đi qua nó. Trong chương này, bạn hiếm khi cần tính một tích phân mặt khó. Hoặc điện trường không đổi trên mặt và tích phân là một tích, hoặc một tính đối xứng làm thay công việc đó.
 
 Một hình ảnh giúp ta nhìn thấy thông lượng. Hãy vẽ các đường sức điện sao cho số đường đi qua một diện tích nhỏ vuông góc với điện trường tỉ lệ với $E$, như ở Chương 2. Khi đó thông lượng qua một mặt tỉ lệ với số đường đi qua mặt, trong đó các đường đi qua theo chiều của $\hat{\mathbf{n}}$ được tính là cộng và các đường khác được tính là trừ.
 
 ## Mặt kín
 
-Một *mặt kín* có một phía trong và một phía ngoài, như một mặt cầu, một hình lập phương hay vỏ của một củ khoai tây. Với một mặt kín, chúng ta luôn lấy pháp tuyến hướng ra ngoài. Vậy thông lượng dương ở chỗ điện trường đi ra và âm ở chỗ điện trường đi vào, và tích phân trên toàn mặt,
+Một *[mặt kín]{.idx}* có một phía trong và một phía ngoài, như một mặt cầu, một hình lập phương hay vỏ của một củ khoai tây. Với một mặt kín, chúng ta luôn lấy pháp tuyến hướng ra ngoài. Vậy thông lượng dương ở chỗ điện trường đi ra và âm ở chỗ điện trường đi vào, và tích phân trên toàn mặt,
 $$ \Phi_E = \oint_S \mathbf{E}\cdot\hat{\mathbf{n}}\,\mathrm{d}A , $$
 đếm phần đi ra trừ phần đi vào. Vòng tròn trên dấu tích phân cho biết mặt là mặt kín. @fig:gau-closed-sign cho thấy một mặt kín trong một điện trường đều. Mọi đường sức đi vào mặt ở bên trái đều đi ra ở bên phải, nên phần âm và phần dương triệt tiêu nhau.
 

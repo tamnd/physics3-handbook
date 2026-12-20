@@ -1,12 +1,12 @@
 ---
 title: Tụ điện trong mạch điện
 source: content/E1-electricity-and-magnetism/05-capacitors/04-cap-combinations.md
-source_hash: "3f473b79"
+source_hash: "648a4750"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
 
-Một mạch điện thường có nhiều tụ điện. Hai tụ điện được nối cạnh nhau, mỗi tụ nối giữa cùng hai điểm, là ghép song song. Hai tụ điện được nối đầu với đuôi, sao cho điện tích phải đi từ tụ này sang tụ kia, là ghép nối tiếp (@fig:cap-series-parallel). Trong mỗi trường hợp, có thể thay cặp tụ bằng một tụ điện, gọi là tụ điện tương đương: nó nhận cùng một điện tích từ nguồn ở cùng một hiệu điện thế.
+Một mạch điện thường có nhiều tụ điện. Hai tụ điện được nối cạnh nhau, mỗi tụ nối giữa cùng hai điểm, là [ghép song song]{.idx key="tụ điện!ghép song song"}. Hai tụ điện được nối đầu với đuôi, sao cho điện tích phải đi từ tụ này sang tụ kia, là [ghép nối tiếp]{.idx key="tụ điện!ghép nối tiếp"} (@fig:cap-series-parallel). Trong mỗi trường hợp, có thể thay cặp tụ bằng một tụ điện, gọi là tụ điện tương đương: nó nhận cùng một điện tích từ nguồn ở cùng một hiệu điện thế.
 
 ::: figure fig:cap-series-parallel {fig=e1-05-series-parallel width=1}
 Bên trái: $C_1$ và $C_2$ ghép song song vào hiệu điện thế $V$. Mỗi tụ có hiệu điện thế $V$, và các điện tích cộng lại. Bên phải: $C_1$ và $C_2$ ghép nối tiếp. Các bản bên trong khung nét đứt tạo thành một vật dẫn cô lập không có điện tích tổng, nên hai tụ mang cùng điện tích $Q$, và các hiệu điện thế cộng lại. Bên dưới mỗi mạch là quy tắc tính điện dung tương đương của nó.
@@ -35,7 +35,7 @@ Mạng của @ex:cap-network, được rút gọn qua hai bước. Trước hế
 :::
 
 ::: check chk:cap-combinations
-1. Tìm điện dung tương đương của \qty{3.0}{µF} và \qty{6.0}{µF} khi ghép song song, và khi ghép nối tiếp.
+1. Tìm [điện dung tương đương]{.idx} của \qty{3.0}{µF} và \qty{6.0}{µF} khi ghép song song, và khi ghép nối tiếp.
 2. Ba tụ điện bằng nhau $C$ ghép nối tiếp. Điện dung tương đương bằng bao nhiêu?
 3. Hai tụ điện \qty{1.0}{µF} và \qty{2.0}{µF} ghép nối tiếp vào \qty{9.0}{V}. Tụ nào có hiệu điện thế lớn hơn, và hiệu điện thế đó bằng bao nhiêu?
 4. Vì sao hai tụ điện ghép nối tiếp mang cùng điện tích, dù chúng không bằng nhau?

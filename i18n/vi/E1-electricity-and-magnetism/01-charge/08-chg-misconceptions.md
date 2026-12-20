@@ -1,12 +1,12 @@
 ---
 title: Quan niệm sai
 source: content/E1-electricity-and-magnetism/01-charge/08-chg-misconceptions.md
-source_hash: "f620c8d1"
+source_hash: "f7cc7f47"
 translator: agent
 reviewed_by: ""
 ---
 
-Có sáu ý tưởng sai về điện tích hay gặp, kể cả ở những sinh viên giải được các bài tập của chương này. Mỗi ý tưởng dưới đây đi kèm bằng chứng chống lại nó.
+Có sáu [ý tưởng sai]{.idx key="quan niệm sai!về điện tích"} về điện tích hay gặp, kể cả ở những sinh viên giải được các bài tập của chương này. Mỗi ý tưởng dưới đây đi kèm bằng chứng chống lại nó.
 
 ::: misconception mis:chg-rubbing-makes-charge (Cọ xát tạo ra điện tích)
 Cọ xát chuyển electron từ bề mặt này sang bề mặt kia. Sau khi bạn cọ một quả bóng bay lên tóc, tóc có đúng lượng điện tích dương tương ứng với điện tích âm của quả bóng (@sec:chg-conservation). Đặt chúng lại với nhau, lực hút biến mất.

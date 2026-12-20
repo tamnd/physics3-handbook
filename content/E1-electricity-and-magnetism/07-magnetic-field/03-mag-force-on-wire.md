@@ -2,7 +2,7 @@
 title: The force on a current
 ---
 
-A current in a wire is a flow of charges, so a wire with a current in a magnetic field feels the sum of the forces on its moving charges. This force drives every electric motor and every loudspeaker. Ampère found the forces on currents in the autumn of 1820, within weeks of the news of Oersted's needle. This section finds the force on a short piece of wire, then on a long wire and on a closed loop.
+A current in a wire is a flow of charges, so a wire with a current in a magnetic field feels the sum of the forces on its moving charges. This force drives every [electric motor]{.idx} and every loudspeaker. [Ampère]{.idx key="Ampère, André-Marie"} found the forces on currents in the autumn of 1820, within weeks of the news of Oersted's needle. This section finds the force on a short piece of wire, then on a long wire and on a closed loop.
 
 ## The force on a piece of wire
 
@@ -93,7 +93,7 @@ In a field that is not uniform, the forces on the two sides of a loop are not eq
 
 ## The loudspeaker
 
-A loudspeaker turns a current into a force. A coil of thin wire, the voice coil, sits in the narrow gap of a ring-shaped magnet (@fig:mag-loudspeaker). In the gap the field points out from the centre, along the radius, at each point of the coil. Each piece of the coil runs round the circle, at a right angle to the field, so @eq:mag-wire-element gives each piece a force along the axis of the coil, and all these forces point the same way. With $N$ turns of radius $a$, the length of wire in the field is $\ell = 2\pi aN$, and the force on the coil is
+A [loudspeaker]{.idx} turns a current into a force. A coil of thin wire, the [voice coil]{.idx}, sits in the narrow gap of a ring-shaped magnet (@fig:mag-loudspeaker). In the gap the field points out from the centre, along the radius, at each point of the coil. Each piece of the coil runs round the circle, at a right angle to the field, so @eq:mag-wire-element gives each piece a force along the axis of the coil, and all these forces point the same way. With $N$ turns of radius $a$, the length of wire in the field is $\ell = 2\pi aN$, and the force on the coil is
 $$ F = I\ell B = 2\pi a N I B . $$ {#eq:mag-loudspeaker}
 The coil is glued to a light cone of paper. When the current of the music changes, the force changes with it, and the cone pushes the air.
 

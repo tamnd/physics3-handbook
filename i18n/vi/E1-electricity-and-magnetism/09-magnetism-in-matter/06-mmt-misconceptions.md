@@ -1,7 +1,7 @@
 ---
 title: Các quan niệm sai
 source: content/E1-electricity-and-magnetism/09-magnetism-in-matter/06-mmt-misconceptions.md
-source_hash: "55dc0183"
+source_hash: "4fe890da"
 translator: agent:e1ch03
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Có năm ý sai phổ biến về từ tính của vật chất. Mỗi ý dưới đây đi kèm với bằng chứng chống lại nó.
 
 ::: misconception mis:mmt-all-metals (Nam châm hút mọi kim loại)
-Nam châm hút mạnh sắt, niken, coban và một số hợp kim của chúng, vì chúng là các chất sắt từ. Đồng, vàng, bạc và bismut bị đẩy, còn nhôm và platin bị hút, nhưng các lực này yếu (@fig:mmt-chi-scale, @sec:mmt-dia-para). Độ cảm từ của chúng nhỏ hơn của sắt một triệu lần, nên một sợi chỉ hay ma sát che mất lực. Một đồng xu bằng đồng không dính vào nam châm. Nhiều loại thép dùng trong bếp cũng không phải là sắt từ: nam châm không bám vào một bồn rửa bằng loại thép không gỉ thông dụng.
+Nam châm hút mạnh sắt, niken, coban và một số hợp kim của chúng, vì chúng là các chất sắt từ. Đồng, vàng, bạc và bismut bị đẩy, còn nhôm và platin bị hút, nhưng các lực này yếu (@fig:mmt-chi-scale, @sec:mmt-dia-para). Độ cảm từ của chúng nhỏ hơn của sắt một triệu lần, nên một sợi chỉ hay ma sát che mất lực. Một đồng xu bằng đồng không dính vào nam châm. Nhiều loại thép dùng trong bếp cũng không phải là sắt từ: nam châm không bám vào một bồn rửa bằng loại [thép không gỉ]{.idx} thông dụng.
 :::
 
 ::: misconception mis:mmt-nonmagnetic (Một vật liệu không có từ tính thì không phản ứng với từ trường)
@@ -29,5 +29,5 @@ Mỗi mẩu của một nam châm bị cắt là một nam châm hoàn chỉnh, 
 :::
 
 ::: misconception mis:mmt-one-atom (Một nguyên tử sắt đơn lẻ là một chất sắt từ)
-Một nguyên tử sắt tự do có mômen cỡ $4\,\mu_\mathrm{B}$ (@fig:mmt-shells), nhưng một nguyên tử không thể là một chất sắt từ. Sắt từ là sự xếp thẳng hàng các mômen của nhiều nguyên tử lân cận, nhờ tương tác trao đổi (@sec:mmt-ferro). Hơi sắt, và sắt trên $\qty{1043}{K}$, là thuận từ. Một vật liệu cũng có thể là chất sắt từ với các nguyên tử mà bản thân chúng không như vậy: một số hợp kim của mangan, đồng và nhôm là sắt từ, dù không kim loại nào trong ba kim loại đó là sắt từ [@coey2010].
+Một nguyên tử sắt tự do có mômen cỡ $4\,\mu_\mathrm{B}$ (@fig:mmt-shells), nhưng một nguyên tử không thể là một chất sắt từ. Sắt từ là sự xếp thẳng hàng các mômen của nhiều nguyên tử lân cận, nhờ [tương tác trao đổi]{.idx} (@sec:mmt-ferro). Hơi sắt, và sắt trên $\qty{1043}{K}$, là thuận từ. Một vật liệu cũng có thể là chất sắt từ với các nguyên tử mà bản thân chúng không như vậy: một số hợp kim của mangan, đồng và nhôm là sắt từ, dù không kim loại nào trong ba kim loại đó là sắt từ [@coey2010].
 :::

@@ -7,7 +7,7 @@ A dipole has no net charge, so a uniform field gives it no net force: the force 
 ## The torque
 
 ::: derivation der:efl-dipole-torque (The torque on a dipole)
-Let $\mathbf{p}$ make the angle $\theta$ with a uniform field $\mathbf{E}$ (@fig:efl-dipole-torque, a). Take the torques about the centre of the dipole. Each charge is at the distance $d/2$ from the centre, and each force has the size $qE$ and the lever arm $(d/2)\sin\theta$. The two torques turn the dipole the same way, so the total torque has the size
+Let $\mathbf{p}$ make the angle $\theta$ with a uniform field $\mathbf{E}$ (@fig:efl-dipole-torque, a). Take the torques about the centre of the dipole. Each charge is at the distance $d/2$ from the centre, and each force has the size $qE$ and the lever arm $(d/2)\sin\theta$. The two torques turn the dipole the same way, so the total [torque]{.idx sub="on a dipole"} has the size
 <!-- phb:allow U003 d is the distance between the charges, not a differential -->
 $$ \tau = 2\,qE\,\frac{d}{2}\sin\theta = pE\sin\theta . $$
 As a vector, with the cross product of M1, Chapter 8,
@@ -18,7 +18,7 @@ The torque turns $\mathbf{p}$ toward $\mathbf{E}$. It is zero when $\mathbf{p}$ 
 
 ## The energy
 
-To turn the dipole against the torque from $\theta_1$ to $\theta_2$, you do the work $\int_{\theta_1}^{\theta_2} pE\sin\theta\,\mathrm{d}\theta = pE(\cos\theta_1 - \cos\theta_2)$. This work is stored as potential energy. Choose $U = 0$ at $\theta = 90^\circ$. Then
+To turn the dipole against the torque from $\theta_1$ to $\theta_2$, you do the work $\int_{\theta_1}^{\theta_2} pE\sin\theta\,\mathrm{d}\theta = pE(\cos\theta_1 - \cos\theta_2)$. This work is stored as [potential energy]{.idx sub="of a dipole"}. Choose $U = 0$ at $\theta = 90^\circ$. Then
 $$ U = -pE\cos\theta = -\mathbf{p}\cdot\mathbf{E} . $$ {#eq:efl-dipole-energy}
 The energy is lowest, $-pE$, with $\mathbf{p}$ along $\mathbf{E}$: this position is stable. It is highest, $+pE$, with $\mathbf{p}$ against $\mathbf{E}$: this position is unstable, like a pencil on its point (@fig:efl-dipole-torque, b). To turn a dipole from the stable position to the unstable one takes the work $2pE$.
 
@@ -36,7 +36,7 @@ The largest torque is $pE = 6.19 \times 10^{-30} \times \qty{1.0e5}{N m} = \qty{
 
 ## The force in a non-uniform field
 
-In a non-uniform field the two forces on a dipole do not cancel. Take a dipole along a field that gets stronger in one direction, as near the charge $Q$ of @fig:efl-dipole-nonuniform. The end of the dipole nearer to $Q$ is in the stronger field, so its force is larger. If $\mathbf{p}$ is along $\mathbf{E}$, the net force points toward the stronger field. For a dipole along the $z$ axis, the two charges at $z$ and $z + d$ feel $-qE(z)$ and $qE(z + d)$, and for a small $d$
+In a [non-uniform field]{.idx key="non-uniform field!dipole in"} the two forces on a dipole do not cancel. Take a dipole along a field that gets stronger in one direction, as near the charge $Q$ of @fig:efl-dipole-nonuniform. The end of the dipole nearer to $Q$ is in the stronger field, so its force is larger. If $\mathbf{p}$ is along $\mathbf{E}$, the net force points toward the stronger field. For a dipole along the $z$ axis, the two charges at $z$ and $z + d$ feel $-qE(z)$ and $qE(z + d)$, and for a small $d$
 $$ F_z = q\left[E(z + d) - E(z)\right] \approx p\,\frac{\mathrm{d}E}{\mathrm{d}z} . $$ {#eq:efl-dipole-force}
 
 ::: figure fig:efl-dipole-nonuniform {fig=e1-02-dipole-nonuniform width=0.8}
@@ -45,7 +45,7 @@ A dipole in the field of a positive charge $Q$, with $\mathbf{p}$ along $\mathbf
 
 A field turns a dipole along itself and then pulls it toward the stronger field. This is why a charged comb picks up bits of paper and bends a thin stream of water: the field first lines up or makes the dipoles, and then pulls them. Near an ion the field is strong and changes fast. A sodium ion $\mathrm{Na}^+$ at 0.50 nm from a water molecule makes the field $ke/r^2 = \qty{5.8e9}{N/C}$ there, and the energy $pE = \qty{3.6e-20}{J}$ is 8.6 times $k_B T$. Here the field wins over the collisions: in water, each ion holds a shell of molecules turned toward it. This shell is why salt dissolves.
 
-A microwave oven uses the torque. Its field turns back and forth $2.45 \times 10^9$ times each second, and the water dipoles in the food try to follow it. They bump into their neighbours as they turn, and the energy of the field becomes heat. Chapter 13 describes the waves in the oven.
+A [microwave oven]{.idx} uses the torque. Its field turns back and forth $2.45 \times 10^9$ times each second, and the water dipoles in the food try to follow it. They bump into their neighbours as they turn, and the energy of the field becomes heat. Chapter 13 describes the waves in the oven.
 
 ::: check chk:efl-dipole-in-field
 1. What is the net force on a dipole in a uniform field? What is the torque when $\mathbf{p}$ is along $\mathbf{E}$?

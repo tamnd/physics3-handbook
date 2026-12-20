@@ -1,7 +1,7 @@
 ---
 title: Sắt từ
 source: content/E1-electricity-and-magnetism/09-magnetism-in-matter/04-mmt-ferro.md
-source_hash: "3e1d7b1d"
+source_hash: "be90ae25"
 translator: agent:e1ch03
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Sắt giữ các mômen của nó thẳng hàng cho đến $\qty{1043}{K}$. Vậ
 **Nhiệt độ Curie** $T_\mathrm{C}$ của một chất sắt từ là nhiệt độ mà trên đó các mômen của nó không còn tự xếp thẳng hàng. Trên $T_\mathrm{C}$ vật liệu là thuận từ.
 :::
 
-Bảng cho các giá trị đo được [@kittel2005]. Gadolini có nhiệt độ Curie gần nhiệt độ phòng: vào một ngày lạnh nó là chất sắt từ, và vào một ngày ấm thì không. Curie đã thấy rằng sắt mất từ tính mạnh của nó trên một nhiệt độ xác định (@xp:mmt-curie); với sắt nhiệt độ đó là 770 °C, khi kim loại phát sáng. @fig:mmt-curie-temp cho thấy độ từ hoá bão hoà giảm về không tại $T_\mathrm{C}$ như thế nào.
+Bảng cho các giá trị đo được [@kittel2005]. [Gadolini]{.idx key="gadolini"} có nhiệt độ Curie gần nhiệt độ phòng: vào một ngày lạnh nó là chất sắt từ, và vào một ngày ấm thì không. Curie đã thấy rằng sắt mất từ tính mạnh của nó trên một nhiệt độ xác định (@xp:mmt-curie); với sắt nhiệt độ đó là 770 °C, khi kim loại phát sáng. @fig:mmt-curie-temp cho thấy độ từ hoá bão hoà giảm về không tại $T_\mathrm{C}$ như thế nào.
 
 | Vật liệu | $T_\mathrm{C}$ (K) |
 | --- | --- |
@@ -49,9 +49,9 @@ Trong một từ trường, các đômen cùng hướng với từ trường l�
 
 ## Từ trễ
 
-Một mẫu sắt trong một cuộn dây, với $H$ được đặt bởi dòng điện (@ex:mmt-iron-rod), cho thấy kết quả của sự dịch chuyển các vách đômen. @fig:mmt-hysteresis là đồ thị của $B$ trong sắt theo $H$.
+Một mẫu sắt trong một cuộn dây, với $H$ được đặt bởi dòng điện (@ex:mmt-iron-rod), cho thấy kết quả của sự dịch chuyển các [vách đômen]{.idx}. @fig:mmt-hysteresis là đồ thị của $B$ trong sắt theo $H$.
 
-Bắt đầu với sắt chưa bị từ hoá, tại gốc toạ độ. Khi $H$ tăng, $B$ tăng, lúc đầu chậm, rồi dốc, rồi lại chậm khi sắt bão hoà. Đây là đường cong từ hoá ban đầu. Bây giờ giảm $H$. $B$ không quay lại theo cùng đường cong: tại $H = 0$ sắt giữ lại cảm ứng từ $B_\mathrm{r}$. Để $B$ bằng không, $H$ phải đổi chiều đến $-H_\mathrm{c}$. Đi tiếp đến bão hoà âm rồi quay lại, và $B$ đi theo một chu trình khép kín. Trạng thái của sắt phụ thuộc vào những gì đã làm với nó trước đó, không chỉ vào $H$ hiện tại. Đây là **từ trễ**.
+Bắt đầu với sắt chưa bị từ hoá, tại gốc toạ độ. Khi $H$ tăng, $B$ tăng, lúc đầu chậm, rồi dốc, rồi lại chậm khi sắt bão hoà. Đây là [đường cong từ hoá ban đầu]{.idx}. Bây giờ giảm $H$. $B$ không quay lại theo cùng đường cong: tại $H = 0$ sắt giữ lại cảm ứng từ $B_\mathrm{r}$. Để $B$ bằng không, $H$ phải đổi chiều đến $-H_\mathrm{c}$. Đi tiếp đến bão hoà âm rồi quay lại, và $B$ đi theo một chu trình khép kín. Trạng thái của sắt phụ thuộc vào những gì đã làm với nó trước đó, không chỉ vào $H$ hiện tại. Đây là **từ trễ**.
 
 ::: definition def:mmt-remanence (Cảm ứng từ dư và lực kháng từ)
 Trên chu trình của $B$ theo $H$, **cảm ứng từ dư** $B_\mathrm{r}$ là giá trị của $B$ tại $H = 0$ sau khi bão hoà. **Lực kháng từ** $H_\mathrm{c}$ là độ lớn của $H$ ngược chiều đưa $B$ về không.
@@ -72,10 +72,10 @@ Vậy $\mu_r = B/(\mu_0 H)$ không phải là một hằng số đối với s�
 
 Đi hết một vòng chu trình tốn năng lượng. Với định luật cảm ứng của Chương 10, ta thấy rằng cuộn dây thực hiện công $H\,\mathrm{d}B$ lên mỗi đơn vị thể tích của lõi khi $B$ thay đổi một lượng $\mathrm{d}B$. Theo cả một vòng tổng đó là
 $$ \frac{W}{V} = \oint H\,\mathrm{d}B , $$ {#eq:mmt-loop-loss}
-tức là diện tích của chu trình. Năng lượng này biến thành nhiệt trong lõi, một lần mỗi chu kì.
+tức là diện tích của chu trình. Năng lượng này biến thành [nhiệt]{.idx key="từ trễ!tổn hao năng lượng"} trong lõi, một lần mỗi chu kì.
 
 ::: estimate est:mmt-transformer-loss (Tổn hao trong lõi một máy biến áp)
-Một lõi máy biến áp bằng thép kĩ thuật điện đi hết chu trình của nó 50 lần mỗi giây, đến $B = \pm\qty{1.5}{T}$. Lấy một chu trình rộng cỡ $2H_\mathrm{c}$, với $H_\mathrm{c} = \qty{50}{A/m}$. Diện tích của nó cỡ $2H_\mathrm{c} \times 2B = \qty{300}{J/m^3}$. Với 50 chu kì mỗi giây, một lõi thể tích $\qty{1e-3}{m^3}$, cỡ $\qty{8}{kg}$, khi đó tổn hao cỡ
+Một [lõi máy biến áp]{.idx key="máy biến áp!lõi"} bằng [thép kĩ thuật điện]{.idx} đi hết chu trình của nó 50 lần mỗi giây, đến $B = \pm\qty{1.5}{T}$. Lấy một chu trình rộng cỡ $2H_\mathrm{c}$, với $H_\mathrm{c} = \qty{50}{A/m}$. Diện tích của nó cỡ $2H_\mathrm{c} \times 2B = \qty{300}{J/m^3}$. Với 50 chu kì mỗi giây, một lõi thể tích $\qty{1e-3}{m^3}$, cỡ $\qty{8}{kg}$, khi đó tổn hao cỡ
 $$ P = \qty{50}{Hz} \times \qty{300}{J/m^3} \times \qty{1e-3}{m^3} = \qty{15}{W} . $$
 :::
 
@@ -83,7 +83,7 @@ $$ P = \qty{50}{Hz} \times \qty{300}{J/m^3} \times \qty{1e-3}{m^3} = \qty{15}{W}
 
 ## Vật liệu từ mềm và từ cứng
 
-Độ rộng của chu trình chia các chất sắt từ thành hai loại (@fig:mmt-soft-hard). Một vật liệu từ mềm có chu trình hẹp, với lực kháng từ dưới khoảng $\qty{100}{A/m}$: một dòng điện nhỏ làm đảo độ từ hoá của nó, và nó tổn hao ít năng lượng mỗi chu kì. Sắt non và thép kĩ thuật điện được dùng làm lõi của máy biến áp, động cơ và nam châm điện. Một vật liệu từ cứng có chu trình rộng, với lực kháng từ từ $\qty{1e5}{A/m}$ trở lên: nó giữ độ từ hoá chống lại một từ trường ngược lớn. Vật liệu từ cứng được dùng làm nam châm vĩnh cửu. Trong loại tốt nhất, NdFeB, lực kháng từ cỡ $\qty{1e6}{A/m}$ [@coey2010].
+Độ rộng của chu trình chia các chất sắt từ thành hai loại (@fig:mmt-soft-hard). Một vật liệu từ mềm có chu trình hẹp, với lực kháng từ dưới khoảng $\qty{100}{A/m}$: một dòng điện nhỏ làm đảo độ từ hoá của nó, và nó tổn hao ít năng lượng mỗi chu kì. Sắt non và thép kĩ thuật điện được dùng làm lõi của máy biến áp, động cơ và nam châm điện. Một vật liệu từ cứng có chu trình rộng, với lực kháng từ từ $\qty{1e5}{A/m}$ trở lên: nó giữ độ từ hoá chống lại một từ trường ngược lớn. [Vật liệu từ cứng]{.idx key="vật liệu từ!cứng"} được dùng làm [nam châm vĩnh cửu]{.idx}. Trong loại tốt nhất, NdFeB, lực kháng từ cỡ $\qty{1e6}{A/m}$ [@coey2010].
 
 ::: figure fig:mmt-soft-hard {fig=e1-09-soft-hard width=1}
 Các chu trình mô hình của một vật liệu từ mềm và một vật liệu từ cứng, vẽ $\mu_0 M$ theo $H$ trên cùng hệ trục. (a) Chu trình mềm hẹp đến mức ở thang này trông như một đường cong; lực kháng từ của nó nhỏ hơn của chu trình cứng mười nghìn lần. (b) Cùng chu trình mềm đó, với trục $H$ giãn ra một nghìn lần. Các chu trình là mô hình, không phải phép đo.
@@ -91,7 +91,7 @@ Các chu trình mô hình của một vật liệu từ mềm và một vật li
 
 ## Nam châm vĩnh cửu
 
-Một nam châm vĩnh cửu làm việc trên phần chu trình của nó giữa $H = 0$ và $H = -H_\mathrm{c}$. @fig:mmt-bhm cho thấy lí do: bên trong một nam châm không có dòng điện tự do, $\mathbf{H}$ ngược hướng với $\mathbf{M}$. Nam châm càng ngắn theo hướng từ hoá, $H$ ngược này càng lớn. Một đĩa ngắn bằng vật liệu từ mềm sẽ mất ngay độ từ hoá do từ trường ngược của chính nó. Một vật liệu từ cứng giữ được nó.
+Một nam châm vĩnh cửu làm việc trên phần chu trình của nó giữa $H = 0$ và $H = -H_\mathrm{c}$. @fig:mmt-bhm cho thấy lí do: bên trong một nam châm không có dòng điện tự do, $\mathbf{H}$ ngược hướng với $\mathbf{M}$. Nam châm càng ngắn theo hướng từ hoá, $H$ ngược này càng lớn. Một đĩa ngắn bằng [vật liệu từ mềm]{.idx key="vật liệu từ!mềm"} sẽ mất ngay độ từ hoá do từ trường ngược của chính nó. Một vật liệu từ cứng giữ được nó.
 
 ::: example ex:mmt-reverse-field (Từ trường ngược trong một nam châm đĩa)
 Đĩa NdFeB của @ex:mmt-ndfeb có $M = \qty{1.02e6}{A/m}$. Bề dày $h$ của nó bằng nửa đường kính, nên từ trường ngược của nó lớn hơn trong nam châm của @fig:mmt-bhm. Tìm $H$ tại tâm của nó, và so sánh với lực kháng từ.
@@ -101,11 +101,11 @@ $$ H = \frac{B}{\mu_0} - M = -0.553\,M = \qty{-5.6e5}{A/m} . $$
 Lực kháng từ của NdFeB cỡ $\qty{1e6}{A/m}$, lớn gấp khoảng hai lần, nên nam châm giữ được độ từ hoá. Một đĩa sắt non, với $H_\mathrm{c}$ cỡ $\qty{100}{A/m}$, thì không thể.
 :::
 
-Từ trường có ích mà một nam châm cho ở bên ngoài nó, tính theo thể tích của nó, lớn nhất tại một điểm của phần chu trình này, nơi tích $BH$ lớn nhất. Giá trị cực đại $(BH)_\mathrm{max}$ này là chỉ số chất lượng của một vật liệu làm nam châm. Với NdFeB nó lên đến cỡ $\qty{4e5}{J/m^3}$, gấp hàng trăm lần của các nam châm thép năm 1900 [@coey2010].
+Từ trường có ích mà một nam châm cho ở bên ngoài nó, tính theo thể tích của nó, lớn nhất tại một điểm của phần chu trình này, nơi tích $BH$ lớn nhất. Giá trị cực đại $(BH)_\mathrm{max}$ này là [chỉ số chất lượng]{.idx sub="của vật liệu làm nam châm"} của một vật liệu làm nam châm. Với NdFeB nó lên đến cỡ $\qty{4e5}{J/m^3}$, gấp hàng trăm lần của các nam châm thép năm 1900 [@coey2010].
 
 ## Mạch từ
 
-Một nam châm điện, một máy biến áp và đầu từ của máy ghi băng đều dẫn từ trường theo một đường khép kín bằng sắt, thường có một khe không khí ngắn. Đó là một mạch từ.
+Một nam châm điện, một máy biến áp và đầu từ của máy ghi băng đều dẫn từ trường theo một đường khép kín bằng sắt, thường có một khe không khí ngắn. Đó là một [mạch từ]{.idx}.
 
 ::: derivation der:mmt-circuit (Từ trường trong một vòng xuyến có khe)
 Một vòng xuyến sắt có chiều dài trung bình $\ell$ và độ từ thẩm tỉ đối $\mu_r$ có một khe mỏng rộng $g$ và một cuộn dây $N$ vòng với dòng điện $I$ (@fig:mmt-circuit). Các đường sức của $\mathbf{B}$ không có đầu mút (@eq:bsv-gauss-b), và sắt dẫn chúng đi quanh vòng xuyến, nên cùng một $B$ đi qua mỗi tiết diện của vòng xuyến và của khe, miễn là khe mỏng so với bề rộng của vòng xuyến. Trong sắt $H_\mathrm{iron} = B/(\mu_0\mu_r)$; trong khe $H_\mathrm{gap} = B/\mu_0$. Định luật Ampère cho $\mathbf{H}$, @eq:mmt-ampere-h, quanh vòng xuyến cho

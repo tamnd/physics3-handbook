@@ -2,7 +2,7 @@
 title: The Hall effect
 ---
 
-The force on a wire in a field acts on the moving charges inside it (@sec:mag-force-on-wire). They cannot leave the wire, but they can move a little toward one side of it. This small shift makes a voltage across the wire, the Hall voltage. It tells the sign of the charges that carry the current and how many there are in each cubic metre, and it is how most sensors measure a magnetic field, including the sensor in many phones.
+The force on a wire in a field acts on the moving charges inside it (@sec:mag-force-on-wire). They cannot leave the wire, but they can move a little toward one side of it. This small shift makes a voltage across the wire, the [Hall voltage]{.idx}. It tells the sign of the charges that carry the current and how many there are in each cubic metre, and it is how most sensors measure a magnetic field, including the sensor in many phones.
 
 ## The Hall voltage
 
@@ -21,10 +21,10 @@ Three things follow from @eq:mag-hall-voltage.
 
 - *The sign of the carriers.* For the same current, positive carriers drift with the current and negative carriers against it, but the magnetic force pushes both toward the same edge (@fig:mag-hall). So the sign of the Hall voltage is the sign of $q$. A voltmeter across the strip tells which sign the charges that carry the current have, which no measurement of the current itself can tell.
 - *The number of carriers.* With $I$, $B$ and $t$ known, the measured $V_\mathrm{H}$ gives $nq$, and with $q = \pm e$ it gives $n$.
-- *A thin strip with few carriers gives a large voltage.* $V_\mathrm{H}$ grows as $1/(nt)$. A metal has about one free electron for each atom, so its Hall voltage is small. A semiconductor has millions of times fewer carriers, so its Hall voltage is large.
+- *A thin strip with few carriers gives a large voltage.* $V_\mathrm{H}$ grows as $1/(nt)$. A metal has about one free electron for each atom, so its Hall voltage is small. A [semiconductor]{.idx sub="Hall voltage in"} has millions of times fewer carriers, so its Hall voltage is large.
 
 ::: example ex:mag-hall-copper (The Hall voltage of a copper strip)
-A copper strip is $\qty{1.0}{cm}$ wide and $\qty{0.10}{mm}$ thick and carries $\qty{10}{A}$ in a field of $\qty{1.0}{T}$ at a right angle to it. Copper has $n = \qty{8.5e28}{m^-3}$ free electrons per cubic metre, one for each atom. Find the drift speed and the Hall voltage.
+A [copper]{.idx sub="Hall voltage in"} strip is $\qty{1.0}{cm}$ wide and $\qty{0.10}{mm}$ thick and carries $\qty{10}{A}$ in a field of $\qty{1.0}{T}$ at a right angle to it. Copper has $n = \qty{8.5e28}{m^-3}$ free electrons per cubic metre, one for each atom. Find the drift speed and the Hall voltage.
 
 The drift speed is
 $$ v_\mathrm{d} = \frac{I}{newt} = \frac{\qty{10}{A}}{\qty{8.5e28}{m^-3} \times \const[4]{e} \times \qty{1.0e-2}{m} \times \qty{1.0e-4}{m}} = \qty{7.3e-4}{m/s} , $$
@@ -35,9 +35,9 @@ about $\qty{7}{\mu V}$. This is small but easy to measure with a good voltmeter.
 
 ## What the measurements show
 
-Edwin Hall found the effect in 1879, in a thin leaf of gold on a glass plate [@hall1879]. This was 18 years before Thomson found the electron, and the sign of the carriers in a metal was not known. For copper, silver, gold and the alkali metals, the measured Hall voltage has the sign of negative carriers, and @eq:mag-hall-voltage with $q = -e$ gives a number $n$ of the size of one electron for each atom. For some metals, such as aluminium and beryllium, the Hall voltage has the sign of positive carriers [@ashcroft1976]. The simple model of free charges cannot explain this. The theory of electrons in a crystal (volume C1) explains it: in some metals the current behaves as if it were carried by positive "holes", places where an electron is missing.
+[Edwin Hall]{.idx key="Hall, Edwin H."} found the effect in 1879, in a thin leaf of gold on a glass plate [@hall1879]. This was 18 years before Thomson found the electron, and the sign of the carriers in a metal was not known. For copper, silver, gold and the alkali metals, the measured Hall voltage has the sign of negative carriers, and @eq:mag-hall-voltage with $q = -e$ gives a number $n$ of the size of one electron for each atom. For some metals, such as aluminium and beryllium, the Hall voltage has the sign of positive carriers [@ashcroft1976]. The simple model of free charges cannot explain this. The theory of electrons in a crystal (volume C1) explains it: in some metals the current behaves as if it were carried by positive "holes", places where an electron is missing.
 
-In semiconductors, the Hall effect is the standard way to measure the carriers. Silicon with a small amount of phosphorus has negative carriers (n-type), and silicon with a small amount of boron has positive carriers (p-type). The Hall voltage shows which, and how many.
+In semiconductors, the Hall effect is the standard way to measure the carriers. Silicon with a small amount of phosphorus has negative carriers ([n-type]{.idx key="semiconductor!n-type"}), and silicon with a small amount of boron has positive carriers ([p-type]{.idx key="semiconductor!p-type"}). The Hall voltage shows which, and how many.
 
 ## The Hall sensor
 

@@ -26,7 +26,7 @@ To go from a sphere to any surface we need a way to measure how large a surface 
 ::: definition def:gau-solid-angle (Solid angle)
 A small patch of area $\mathrm{d}A$ at the distance $r$ from a point $P$, with its normal at the angle $\alpha$ to the line from $P$, is seen from $P$ under the **solid angle**
 $$ \mathrm{d}\Omega = \frac{\mathrm{d}A\cos\alpha}{r^2} . $$ {#eq:gau-solid-angle}
-It is the area that the cone from $P$ through the edge of the patch cuts out of the sphere of radius 1 round $P$. Its unit is the steradian, $\mathrm{sr}$, a pure number. The whole sphere round $P$ is seen under $\Omega = 4\pi$.
+It is the area that the cone from $P$ through the edge of the patch cuts out of the sphere of radius 1 round $P$. Its unit is the [steradian]{.idx}, $\mathrm{sr}$, a pure number. The whole sphere round $P$ is seen under $\Omega = 4\pi$.
 :::
 
 @fig:gau-solid-angle shows the cone. Its cut with the sphere of radius $r$ has the area $r^2\,\mathrm{d}\Omega$, because areas grow as the square of the distance. A patch $\mathrm{d}A$ that is tilted by $\alpha$ has a larger area, $r^2\,\mathrm{d}\Omega/\cos\alpha$, for the same cone. So $\mathrm{d}A\cos\alpha$ is the part of the patch that faces $P$, and the solid angle does not depend on the tilt or on the distance, only on the cone. Math 3.0 treats the solid angle as an area on the unit sphere (math3:N2, Chapter 14).
@@ -94,17 +94,17 @@ On the three faces that meet at the corner, the field runs along the face, and t
 
 ## How well is the law tested?
 
-Gauss's law rests on the exponent 2 in Coulomb's law. The cancellation of @fig:gau-sphere-flux needs it, and so does the cancellation for a charge outside. So a test of Gauss's law is a test of the inverse square law. The most sensitive test uses a consequence that @sec:gau-symmetry derives: a closed shell of charge has no field inside. @fig:gau-shell-test shows what a small change of the exponent would do. The pushes of the near and the far parts of the shell no longer cancel, and a field appears inside.
+Gauss's law rests on the exponent 2 in Coulomb's law. The cancellation of @fig:gau-sphere-flux needs it, and so does the cancellation for a charge outside. So a test of Gauss's law is a test of the [inverse square law]{.idx}. The most sensitive test uses a consequence that @sec:gau-symmetry derives: a closed shell of charge has no field inside. @fig:gau-shell-test shows what a small change of the exponent would do. The pushes of the near and the far parts of the shell no longer cancel, and a field appears inside.
 
 ::: figure fig:gau-shell-test {fig=e1-03-shell-test width=0.9}
 The field inside a charged shell along a diameter, for a force law $1/r^{2+\epsilon}$, summed over 20000 rings of the shell. For $\epsilon = 0$ the field is zero everywhere inside. For $\epsilon = +0.05$ it points toward the centre, and for $\epsilon = -0.05$ it points away. A real test looks for a field far smaller than this.
 :::
 
 ::: experiment xp:gau-williams (The test of Williams, Faller and Hill)
-In 1971 Williams, Faller and Hill built five nested metal shells, each in the shape of an icosahedron [@williams1971]. They put a voltage of radio frequency, $\qty{4}{MHz}$, between the two outer shells. With an exact inverse square law, the charge that this voltage moves onto the outer shells makes no field inside, and no voltage appears between the inner shells. They measured the voltage between two inner shells with a lock-in detector, and sent the reading out by optical fibre, so that no wire could carry a field in. They found nothing. As a change of the exponent in $1/r^{2+\epsilon}$, their result is $\epsilon = (2.7 \pm 3.1) \times 10^{-16}$, which is zero within its uncertainty.
+In 1971 [Williams]{.idx key="Williams, E. R."}, [Faller]{.idx key="Faller, J. E."} and [Hill]{.idx key="Hill, H. A."} built five nested metal shells, each in the shape of an icosahedron [@williams1971]. They put a voltage of radio frequency, $\qty{4}{MHz}$, between the two outer shells. With an exact inverse square law, the charge that this voltage moves onto the outer shells makes no field inside, and no voltage appears between the inner shells. They measured the voltage between two inner shells with a lock-in detector, and sent the reading out by optical fibre, so that no wire could carry a field in. They found nothing. As a change of the exponent in $1/r^{2+\epsilon}$, their result is $\epsilon = (2.7 \pm 3.1) \times 10^{-16}$, which is zero within its uncertainty.
 :::
 
-Chapter 1 told the history of these tests, from the first test of Cavendish in about 1773. The result of Williams, Faller and Hill means that Gauss's law holds to better than one part in $10^{15}$ at the scale of a laboratory. Gauss's law is more than a restatement of Coulomb's law. It also holds for charges that move, when Coulomb's law does not. Chapter 12 makes it the first of Maxwell's equations.
+Chapter 1 told the history of these tests, from the first test of [Cavendish]{.idx key="Cavendish, Henry"} in about 1773. The result of Williams, Faller and Hill means that Gauss's law holds to better than one part in $10^{15}$ at the scale of a laboratory. Gauss's law is more than a restatement of Coulomb's law. It also holds for charges that move, when Coulomb's law does not. Chapter 12 makes it the first of [Maxwell's equations]{.idx}.
 
 ::: check chk:gau-law
 1. A closed surface encloses the charges $\qty{3.0}{nC}$ and $\qty{-5.0}{nC}$, and a charge of $\qty{4.0}{nC}$ sits outside it. What is the flux through the surface?

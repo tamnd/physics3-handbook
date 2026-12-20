@@ -1,7 +1,7 @@
 ---
 title: "Thí nghiệm: vẽ bản đồ các đường đẳng thế"
 source: content/E1-electricity-and-magnetism/04-potential/07-pot-tray-lab.md
-source_hash: "4802eaab"
+source_hash: "c93f6fd3"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Bản đồ trong @fig:pot-opening là bản đồ tính được. Trong thí ng
 :::
 
 ::: lab lab:pot-tray-map (Vẽ bản đồ các đường đẳng thế của một khay nước muối) {kind=home kit=maker}
-*Dụng cụ.* Một hộp nhựa trong suốt khoảng $\qty{30}{cm} \times \qty{20}{cm}$, có đáy phẳng. Nước và một thìa cà phê muối ăn. Hai vỏ lon thép sạch đường kính khoảng \qty{5}{cm}, chẳng hạn những lon thực phẩm nhỏ không sơn ở mặt ngoài. Một pin 9 V có kẹp, và hai dây có kẹp cá sấu. Một đồng hồ vạn năng ở thang 20 V DC. Hai tờ giấy kẻ ô, một cây thước và một cây bút chì.
+*Dụng cụ.* Một hộp nhựa trong suốt khoảng $\qty{30}{cm} \times \qty{20}{cm}$, có đáy phẳng. Nước và một thìa cà phê muối ăn. Hai vỏ lon thép sạch đường kính khoảng \qty{5}{cm}, chẳng hạn những lon thực phẩm nhỏ không sơn ở mặt ngoài. Một pin 9 V có kẹp, và hai dây có kẹp cá sấu. Một [đồng hồ vạn năng]{.idx} ở thang 20 V DC. Hai tờ giấy kẻ ô, một cây thước và một cây bút chì.
 
 *Các bước.*
 

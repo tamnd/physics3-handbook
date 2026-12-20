@@ -2,7 +2,7 @@
 title: The magnetic field and the Lorentz force
 ---
 
-People knew magnets more than two thousand years before they knew the electron. A piece of the mineral magnetite pulls on iron. A needle of steel that touches it becomes a magnet too, and a magnet needle that can turn freely points north and south. This is the compass, used at sea since about the twelfth century. This section starts from magnets and compasses, and then gives the definition of the magnetic field by its force on a moving charge.
+People knew magnets more than two thousand years before they knew the electron. A piece of the mineral [magnetite]{.idx} pulls on iron. A needle of steel that touches it becomes a magnet too, and a magnet needle that can turn freely points north and south. This is the [compass]{.idx}, used at sea since about the twelfth century. This section starts from magnets and compasses, and then gives the definition of the magnetic field by its force on a moving charge.
 
 ## Magnets and compasses
 
@@ -16,11 +16,11 @@ A compass needle is a small magnet that can turn. Near a magnet it turns until i
 
 Field lines of $\mathbf{B}$ follow the same rules as the lines of $\mathbf{E}$: the field is tangent to the line at each point, and the lines are close together where the field is strong. But a line of $\mathbf{E}$ starts on a positive charge and ends on a negative charge, and a line of $\mathbf{B}$ has no start and no end. Outside the magnet it goes from N to S, and inside the magnet it goes on from S to N and closes. With no single poles, there is nowhere for a line to end.
 
-Oersted's experiment showed that a current also makes a magnetic field. The needle in @fig:mag-opening turns, so the wire makes a field at the needle. Chapter 8 computes the fields of currents. A bar magnet, we will find there, is a field of the same kind: its atoms hold small currents of the electrons, and the needle feels their sum. In this chapter we take the field as given, made by magnets or by currents, and ask what it does.
+[Oersted's experiment]{.idx} showed that a current also makes a magnetic field. The needle in @fig:mag-opening turns, so the wire makes a field at the needle. Chapter 8 computes the fields of currents. A bar magnet, we will find there, is a field of the same kind: its atoms hold small currents of the electrons, and the needle feels their sum. In this chapter we take the field as given, made by magnets or by currents, and ask what it does.
 
 ## The force on a moving charge
 
-The electric field was defined by the force on a test charge at rest. A charge at rest in a magnetic field feels no force at all. Put a charged balloon between the poles of a strong magnet: nothing happens. But a charge that moves through a magnetic field does feel a force. The beam of electrons in a cathode-ray tube bends when a magnet comes near. Experiments with beams of charges give four facts about this force.
+The electric field was defined by the force on a test charge at rest. A charge at rest in a magnetic field feels no force at all. Put a charged balloon between the poles of a strong magnet: nothing happens. But a charge that moves through a magnetic field does feel a force. The beam of electrons in a [cathode-ray tube]{.idx} bends when a magnet comes near. Experiments with beams of charges give four facts about this force.
 
 1. Its size is in proportion to the charge $q$ and to the speed $v$. A charge at rest feels no magnetic force.
 2. It is zero when the charge moves along the field, in the direction of $\mathbf{B}$ or against it.
@@ -39,7 +39,7 @@ where $\theta$ is the angle between $\mathbf{v}$ and $\mathbf{B}$.
 
 To measure $\mathbf{B}$ at a point, send a test charge through the point in two directions. The direction in which the force is zero is the line of $\mathbf{B}$. A charge that moves at a right angle to that line feels the largest force, $F = |q|vB$, which gives $B$. The sign of the force on a positive charge then fixes which way along the line $\mathbf{B}$ points. This direction agrees with the direction of the north end of a compass needle.
 
-The direction of $\mathbf{v}\times\mathbf{B}$ follows from the right-hand rule (@fig:mag-right-hand), as for the torque $\mathbf{r}\times\mathbf{F}$ in @fig:torque-cross-product. Point the fingers of your right hand along $\mathbf{v}$, and bend them toward $\mathbf{B}$ through the smaller angle. The thumb then points along $\mathbf{v}\times\mathbf{B}$. This is the direction of the force on a positive charge. On a negative charge the force points the other way (@fig:mag-force-signs). In components, with $\mathbf{v} = (v_x, v_y, v_z)$ and $\mathbf{B} = (B_x, B_y, B_z)$,
+The direction of $\mathbf{v}\times\mathbf{B}$ follows from the [right-hand rule]{.idx} (@fig:mag-right-hand), as for the torque $\mathbf{r}\times\mathbf{F}$ in @fig:torque-cross-product. Point the fingers of your right hand along $\mathbf{v}$, and bend them toward $\mathbf{B}$ through the smaller angle. The thumb then points along $\mathbf{v}\times\mathbf{B}$. This is the direction of the force on a positive charge. On a negative charge the force points the other way (@fig:mag-force-signs). In components, with $\mathbf{v} = (v_x, v_y, v_z)$ and $\mathbf{B} = (B_x, B_y, B_z)$,
 $$ \mathbf{v}\times\mathbf{B} = (v_yB_z - v_zB_y,\ v_zB_x - v_xB_z,\ v_xB_y - v_yB_x) . $$
 
 ::: figure fig:mag-right-hand {fig=e1-07-right-hand width=0.8 interactive=lorentz-force-3d}
@@ -52,11 +52,11 @@ A uniform field points into the page (crosses). (a) A positive charge moves to t
 
 ## The tesla
 
-From @eq:mag-force-size, the unit of $B$ is a newton per coulomb and per metre per second. This unit is the **tesla**, named after the engineer Nikola Tesla:
+From @eq:mag-force-size, the unit of $B$ is a newton per coulomb and per metre per second. This unit is the **tesla**, named after the engineer [Nikola Tesla]{.idx key="Tesla, Nikola"}:
 $$ \qty{1}{T} = \qty{1}{N s/(C m)} = \qty{1}{N/(A m)} . $$ {#eq:mag-tesla}
 The second form uses the ampere, $\qty{1}{A} = \qty{1}{C/s}$ (Chapter 6). A charge of one coulomb that moves at one metre per second at a right angle to a field of one tesla feels a force of one newton. An older unit, still common, is the gauss: $\qty{1}{G} = \qty{1e-4}{T}$.
 
-One tesla is a strong field. The field of the Earth at its surface is between $\qty{25}{\mu T}$ and $\qty{65}{\mu T}$, depending on the place. A magnet on a refrigerator has some millitesla at its surface, and a small neodymium magnet about $\qty{0.5}{T}$. The magnet of a hospital scanner for magnetic resonance imaging has $\qty{1.5}{T}$ or $\qty{3}{T}$. The strongest steady fields made in a laboratory are near $\qty{45}{T}$. Some neutron stars have $\qty{1e8}{T}$ and more. @fig:mag-field-ladder shows these fields on one scale.
+One tesla is a strong field. The [field of the Earth]{.idx key="magnetic field!of the Earth"} at its surface is between $\qty{25}{\mu T}$ and $\qty{65}{\mu T}$, depending on the place. A magnet on a refrigerator has some millitesla at its surface, and a small [neodymium magnet]{.idx} about $\qty{0.5}{T}$. The magnet of a hospital scanner for [magnetic resonance imaging]{.idx} has $\qty{1.5}{T}$ or $\qty{3}{T}$. The strongest steady fields made in a laboratory are near $\qty{45}{T}$. Some neutron stars have $\qty{1e8}{T}$ and more. @fig:mag-field-ladder shows these fields on one scale.
 
 ::: figure fig:mag-field-ladder {fig=e1-07-field-ladder width=0.9}
 Magnetic fields on a scale of powers of ten, in tesla. The values are typical sizes, not exact. From the bottom: the field of the human heart at the chest, the field of the Earth, a refrigerator magnet and a neodymium magnet at their surfaces, a scanner for magnetic resonance imaging, the strongest steady field of a laboratory, and the fields of neutron stars.
@@ -99,7 +99,7 @@ A charge $q$ with the velocity $\mathbf{v}$, at a point where the fields are $\m
 $$ \mathbf{F} = q\,(\mathbf{E} + \mathbf{v}\times\mathbf{B}) . $$ {#eq:mag-lorentz}
 :::
 
-Hendrik Lorentz wrote the force in this form in 1895. Some books give the name only to the magnetic part. Together with the laws that give $\mathbf{E}$ and $\mathbf{B}$ from charges and currents, which the rest of this volume builds, @eq:mag-lorentz is the whole of classical electromagnetism. Only the electric part of the force does work on the charge.
+[Hendrik Lorentz]{.idx key="Lorentz, Hendrik"} wrote the force in this form in 1895. Some books give the name only to the magnetic part. Together with the laws that give $\mathbf{E}$ and $\mathbf{B}$ from charges and currents, which the rest of this volume builds, @eq:mag-lorentz is the whole of classical electromagnetism. Only the electric part of the force does work on the charge.
 
 ::: check chk:mag-field
 1. A proton moves north in a field that points straight up. Which way is the magnetic force on it? Which way is the force on an electron with the same velocity?

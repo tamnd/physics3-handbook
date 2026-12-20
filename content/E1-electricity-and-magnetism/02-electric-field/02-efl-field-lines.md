@@ -10,7 +10,7 @@ A field is a vector at every point of space, and no drawing can show all of them
 A **field line** is a curve that has the direction of the electric field at each of its points. An arrow on the line shows the direction of $\mathbf{E}$.
 :::
 
-A map of field lines follows these rules.
+A [map of field lines]{.idx key="field line!map of"} follows these rules.
 
 1. At each point, the line is tangent to $\mathbf{E}$. The force on a positive charge at that point is along the line, in the direction of the arrow.
 2. Lines start on positive charges and end on negative charges. When the charges are not equal, the extra lines start or end far away.
@@ -58,7 +58,7 @@ A positive point charge above a long line of negative charge, which the program 
 
 Rule 4 is more than a picture. Put a charge $q$ at the centre of a sphere of radius $r$, and draw $N$ lines from it evenly in all directions in space. All $N$ lines cross the sphere, which has the area $4\pi r^2$. The number of lines per unit area of the sphere is
 $$ \frac{N}{4\pi r^2} . $$
-It falls as $1/r^2$, the same as the field $E = kq/r^2$. A sphere of twice the radius has four times the area, and the same lines cross it (@fig:efl-line-density). So the density of the lines, counted on a small area at right angles to them, is in proportion to the strength of the field. With $N$ in proportion to $q$ (rule 3), the density is $E$ times a constant that is the same for all charges.
+It falls as $1/r^2$, the same as the field $E = kq/r^2$. A sphere of twice the radius has four times the area, and the same lines cross it (@fig:efl-line-density). So the [density of the lines]{.idx key="field line!density of"}, counted on a small area at right angles to them, is in proportion to the strength of the field. With $N$ in proportion to $q$ (rule 3), the density is $E$ times a constant that is the same for all charges.
 
 ::: figure fig:efl-line-density {fig=e1-02-line-density width=0.8}
 The same lines of a charge $q$ cross a sphere of radius $r$ and a sphere of radius $2r$. A cone of lines that crosses the area $A$ on the inner sphere crosses the area $4A$ on the outer one. The density of the lines falls by 4, as the field does.

@@ -11,7 +11,7 @@ An LR circuit. A battery $\mathcal{E}$, a resistor $R$ and a coil $L$ in series,
 ## The current grows
 
 ::: derivation der:lac-lr-rise (The current after the switch closes)
-For a long time the switch has been in position 2 with no current. At $t = 0$ it moves to position 1. Go round the loop in the direction of $I$. The battery raises the potential by $\mathcal{E}$, the resistor lowers it by $IR$ (Chapter 6), and the coil lowers it by $L\,\mathrm{d}I/\mathrm{d}t$ (@eq:lac-inductor-voltage). By Kirchhoff's rule of loops the sum is zero:
+For a long time the switch has been in position 2 with no current. At $t = 0$ it moves to position 1. Go round the loop in the direction of $I$. The battery raises the potential by $\mathcal{E}$, the resistor lowers it by $IR$ (Chapter 6), and the coil lowers it by $L\,\mathrm{d}I/\mathrm{d}t$ (@eq:lac-inductor-voltage). By [Kirchhoff's rule of loops]{.idx key="Kirchhoff's rules!loop rule"} the sum is zero:
 $$ L\frac{\mathrm{d}I}{\mathrm{d}t} + RI = \mathcal{E} . $$ {#eq:lac-lr-ode}
 After a long time the current stops changing, and $I_\mathrm{f} = \mathcal{E}/R$. Write $\Delta I = I_\mathrm{f} - I$ for the part of the final current that is still missing. Then $\mathrm{d}I/\mathrm{d}t = -\mathrm{d}(\Delta I)/\mathrm{d}t$, and @eq:lac-lr-ode becomes $L\,\mathrm{d}(\Delta I)/\mathrm{d}t = -R\,\Delta I$. A function whose rate of change is a fixed negative multiple of itself is an exponential (math3:N4, Chapter 1), so $\Delta I$ falls as $e^{-t/\tau}$, with
 $$ \tau = \frac{L}{R} . $$ {#eq:lac-tau}
@@ -25,7 +25,7 @@ Check the unit of $\tau$: $\mathrm{H}/\Omega = (\mathrm{V\,s/A})/(\mathrm{V/A}) 
 The current of the LR circuit of @fig:lac-lr-circuit. (a) After the switch moves to position 1: the current grows toward $I_\mathrm{f} = \mathcal{E}/R$. It reaches 0.632 of $I_\mathrm{f}$ at $t = \tau$ and 0.900 at $t = \tau\ln 10$. The dashed tangent at $t = 0$ reaches $I_\mathrm{f}$ at $t = \tau$. (b) After the switch moves to position 2: the current falls from $I_0$, to 0.368 of $I_0$ at $t = \tau$.
 :::
 
-The time constant sets the pace. After $\tau$, $2\tau$, $3\tau$ and $5\tau$ the current has reached $1 - e^{-1} = 0.632$, $1 - e^{-2} = 0.865$, $1 - e^{-3} = 0.950$ and $1 - e^{-5} = 0.993$ of its final value. The tangent of the curve at $t = 0$ reaches $I_\mathrm{f}$ at $t = \tau$: if the current kept its first rate, it would get there in one time constant.
+The [time constant]{.idx sub="of an LR circuit"} sets the pace. After $\tau$, $2\tau$, $3\tau$ and $5\tau$ the current has reached $1 - e^{-1} = 0.632$, $1 - e^{-2} = 0.865$, $1 - e^{-3} = 0.950$ and $1 - e^{-5} = 0.993$ of its final value. The tangent of the curve at $t = 0$ reaches $I_\mathrm{f}$ at $t = \tau$: if the current kept its first rate, it would get there in one time constant.
 
 ## The current dies away
 
@@ -69,7 +69,7 @@ The currents in the two branches of @fig:lac-predict after the switch closes. Br
 
 ## The spark at switch-off
 
-Now open the switch of a coil that carries a current, with no second loop for the current. The current of the coil cannot stop at once. It keeps flowing for a short time and charges the small capacitance of the open switch and the wires. The voltage across the gap grows until the air breaks down and a spark carries the current, @fig:lac-flyback (a).
+Now open the switch of a coil that carries a current, with no second loop for the current. The current of the coil cannot stop at once. It keeps flowing for a short time and charges the small capacitance of the open switch and the wires. The voltage across the gap grows until the air breaks down and a [spark]{.idx sub="when a coil is switched off"} carries the current, @fig:lac-flyback (a).
 
 ::: estimate est:lac-spark (The voltage of the spark)
 Take the coil of @ex:lac-lr-90, with $L = \qty{0.50}{H}$ and $I = \qty{0.45}{A}$. Let the open switch and its wires have a capacitance of about $C = \qty{100}{pF}$. In @sec:lac-energy we show that the coil stores the energy $\tfrac12 LI^2$. If this energy all goes into the capacitance, $\tfrac12 LI^2 = \tfrac12 CV^2$, and
@@ -81,7 +81,7 @@ Air breaks down in a field of about $E_\mathrm{b} = \qty{3e6}{V/m}$ (Chapter 4).
 (a) The switch opens in a circuit with a coil. The current of the coil cannot stop at once, and it crosses the gap of the switch as a spark. (b) A diode across the coil and its resistance. It blocks the current of the battery, but when the switch opens it gives the current of the coil a path round the loop, so the current dies away with no spark.
 :::
 
-A battery of a few volts can make a spark of thousands of volts this way. The ignition coil of a petrol engine works like this. In electronics the spark is a danger: the switch is often a transistor, and a few hundred volts destroy it. The cure is a diode across the coil, @fig:lac-flyback (b) [@horowitz2015]. While the switch is closed, the diode blocks the current. When the switch opens, the current of the coil goes round through the diode and dies away as in @eq:lac-lr-fall, and the voltage stays small.
+A battery of a few volts can make a spark of thousands of volts this way. The [ignition coil]{.idx} of a petrol engine works like this. In electronics the spark is a danger: the switch is often a transistor, and a few hundred volts destroy it. The cure is a [diode]{.idx sub="across a coil"} across the coil, @fig:lac-flyback (b) [@horowitz2015]. While the switch is closed, the diode blocks the current. When the switch opens, the current of the coil goes round through the diode and dies away as in @eq:lac-lr-fall, and the voltage stays small.
 
 ::: check chk:lac-lr
 1. A coil of $\qty{2.0}{mH}$ with a resistance of $\qty{100}{\Omega}$ is joined to a battery. Find the time constant.

@@ -1,12 +1,12 @@
 ---
 title: Điện trường của một điện tích
 source: content/E1-electricity-and-magnetism/02-electric-field/01-efl-field.md
-source_hash: "1fd5b20d"
+source_hash: "6dcdaf2d"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
 
-Định luật Coulomb cho lực giữa hai điện tích từ độ lớn của chúng và khoảng cách giữa chúng. Khi bạn dịch chuyển một điện tích, lực tác dụng lên điện tích kia thay đổi. Định luật không nói gì về những gì ở giữa hai điện tích. Faraday không tin rằng một điện tích tác dụng được tại một chỗ mà nó không có mặt. Ông hình dung không gian xung quanh một điện tích chứa đầy những đường có thể kéo và đẩy, và các điện tích ở đầu các đường chịu lực kéo đó. Dạng hiện đại của hình ảnh này là điện trường. Điện trường tách lực thành hai bước: các điện tích tạo ra điện trường trong không gian xung quanh chúng, và điện trường tại một chỗ tác dụng lực lên điện tích đặt tại chỗ đó.
+Định luật Coulomb cho lực giữa hai điện tích từ độ lớn của chúng và khoảng cách giữa chúng. Khi bạn dịch chuyển một điện tích, lực tác dụng lên điện tích kia thay đổi. Định luật không nói gì về những gì ở giữa hai điện tích. [Faraday]{.idx key="Faraday, Michael"} không tin rằng một điện tích tác dụng được tại một chỗ mà nó không có mặt. Ông hình dung không gian xung quanh một điện tích chứa đầy những đường có thể kéo và đẩy, và các điện tích ở đầu các đường chịu lực kéo đó. Dạng hiện đại của hình ảnh này là điện trường. Điện trường tách lực thành hai bước: các điện tích tạo ra điện trường trong không gian xung quanh chúng, và điện trường tại một chỗ tác dụng lực lên điện tích đặt tại chỗ đó.
 
 ## Lực trên một đơn vị điện tích
 
@@ -15,17 +15,17 @@ Làm thế nào để tìm điện trường tại một điểm P? Bạn đặt
 ::: definition def:efl-field (Điện trường)
 **Điện trường** tại một điểm là lực tác dụng lên một điện tích thử $q_0$ đặt tại điểm đó, chia cho $q_0$:
 $$ \mathbf{E} = \frac{\mathbf{F}}{q_0} . $$ {#eq:efl-field}
-Đơn vị SI của điện trường là niutơn trên culông, N/C. Một điện tích $q$ đặt tại điểm có điện trường $\mathbf{E}$ chịu lực
+Đơn vị SI của điện trường là [niutơn trên culông]{.idx}, N/C. Một điện tích $q$ đặt tại điểm có điện trường $\mathbf{E}$ chịu lực
 $$ \mathbf{F} = q\mathbf{E} . $$ {#eq:efl-force}
 :::
 
-Điện trường là một vectơ tại mỗi điểm của không gian. Nó hướng theo lực tác dụng lên một điện tích dương. Một điện tích âm chịu lực ngược chiều điện trường (@fig:efl-test-charge). Ở Chương 4, bạn gặp một tên thứ hai cho cùng đơn vị này, vôn trên mét: $\qty{1}{N/C} = \qty{1}{V/m}$.
+Điện trường là một vectơ tại mỗi điểm của không gian. Nó hướng theo lực tác dụng lên một điện tích dương. Một điện tích âm chịu lực ngược chiều điện trường (@fig:efl-test-charge). Ở Chương 4, bạn gặp một tên thứ hai cho cùng đơn vị này, [vôn trên mét]{.idx}: $\qty{1}{N/C} = \qty{1}{V/m}$.
 
 ::: figure fig:efl-test-charge {fig=e1-02-test-charge width=0.8 interactive=test-charge-drag}
 Điện trường tại P hướng ra xa điện tích nguồn dương $Q$. (a) Một điện tích thử dương tại P chịu lực $\mathbf{F} = q_0\mathbf{E}$ cùng chiều điện trường. (b) Một điện tích thử âm chịu lực ngược chiều điện trường. Điện trường tại P như nhau trong cả hai trường hợp: nó thuộc về điểm P, không thuộc về điện tích thử.
 :::
 
-Vì sao điện tích thử phải nhỏ? Một điện tích thật có độ lớn hữu hạn tác dụng lực lên các điện tích tạo ra điện trường. Trên một quả cầu kim loại, các điện tích di chuyển được, và chúng di chuyển nhiều hơn khi bạn đưa một điện tích thử lớn hơn lại gần. Khi đó lực đo được phụ thuộc vào $q_0$ theo một cách không phải là tỉ lệ đơn giản. Định nghĩa lấy giới hạn của điện tích thử nhỏ: điện trường là điện trường mà các điện tích nguồn tạo ra khi không có gì làm nhiễu chúng. Với các điện tích điểm được giữ cố định, như trong chương này, độ lớn của $q_0$ không quan trọng.
+Vì sao điện tích thử phải nhỏ? Một điện tích thật có độ lớn hữu hạn tác dụng lực lên các điện tích tạo ra điện trường. Trên một quả cầu kim loại, các điện tích di chuyển được, và chúng di chuyển nhiều hơn khi bạn đưa một điện tích thử lớn hơn lại gần. Khi đó lực đo được phụ thuộc vào $q_0$ theo một cách không phải là tỉ lệ đơn giản. Định nghĩa lấy giới hạn của điện tích thử nhỏ: điện trường là điện trường mà các [điện tích nguồn]{.idx} tạo ra khi không có gì làm nhiễu chúng. Với các điện tích điểm được giữ cố định, như trong chương này, độ lớn của $q_0$ không quan trọng.
 
 ## Điện trường của một điện tích điểm
 
@@ -50,7 +50,7 @@ $$ E = \frac{k e}{a_0^2} = \frac{8.988 \times 10^9 \times 1.602 \times 10^{-19}}
 
 Chương 1 đã chỉ ra rằng lực của nhiều điện tích tác dụng lên một điện tích thử là tổng vectơ của các lực do từng điện tích riêng lẻ tác dụng. Chia mỗi lực cho $q_0$: điện trường của nhiều điện tích là tổng vectơ của các điện trường của chúng. Với các điện tích điểm $q_i$ ở các khoảng cách $r_i$ đến điểm P,
 $$ \mathbf{E} = \sum_i \frac{k q_i}{r_i^2}\,\hat{\mathbf{r}}_i , $$ {#eq:efl-superposition}
-trong đó $\hat{\mathbf{r}}_i$ là vectơ đơn vị hướng từ điện tích $q_i$ về phía P. @fig:efl-superposition cộng hai điện trường tại một điểm theo quy tắc hình bình hành. Khi tính toán, bạn cộng các thành phần: $E_x$ là tổng các thành phần $x$ của các điện trường, và $E_y$ là tổng các thành phần $y$.
+trong đó $\hat{\mathbf{r}}_i$ là vectơ đơn vị hướng từ điện tích $q_i$ về phía P. @fig:efl-superposition cộng hai điện trường tại một điểm theo [quy tắc hình bình hành]{.idx}. Khi tính toán, bạn cộng các thành phần: $E_x$ là tổng các thành phần $x$ của các điện trường, và $E_y$ là tổng các thành phần $y$.
 
 ::: figure fig:efl-superposition {fig=e1-02-superposition width=0.8}
 Tại P, điện trường $\mathbf{E}_1$ của điện tích dương $q_1$ hướng ra xa $q_1$, và điện trường $\mathbf{E}_2$ của điện tích âm $q_2$ hướng về phía $q_2$. Điện trường tổng $\mathbf{E}$ là tổng vectơ của chúng, tức đường chéo của hình bình hành.
@@ -77,13 +77,13 @@ Trên: tại trung điểm của $+\qty{5.0}{nC}$ và $-\qty{5.0}{nC}$, cả hai
 
 ## Điện trường mạnh đến đâu?
 
-@fig:efl-field-ladder đặt một số điện trường lên cùng một thang. Điện trường cách một điện tích 1 nC một khoảng \qty{1}{m} là 9,0 N/C. Vào một ngày đẹp trời, không khí gần mặt đất có điện trường khoảng 100 N/C, hướng xuống dưới [@feynman1964, Chapter 9]. Điện trường của prôtôn tại chỗ electron trong nguyên tử hiđrô là $\qty{5e11}{N/C}$, và tại bề mặt một hạt nhân urani điện trường vào khoảng $\qty{2e21}{N/C}$. Các điện trường trải dài trên hơn hai mươi lũy thừa của mười.
+@fig:efl-field-ladder đặt một số điện trường lên cùng một thang. Điện trường cách một điện tích 1 nC một khoảng \qty{1}{m} là 9,0 N/C. Vào một [ngày đẹp trời]{.idx key="điện trường khi trời quang"}, không khí gần mặt đất có điện trường khoảng 100 N/C, hướng xuống dưới [@feynman1964, Chapter 9]. Điện trường của prôtôn tại chỗ electron trong nguyên tử hiđrô là $\qty{5e11}{N/C}$, và tại bề mặt một hạt nhân urani điện trường vào khoảng $\qty{2e21}{N/C}$. Các điện trường trải dài trên hơn hai mươi lũy thừa của mười.
 
 ::: figure fig:efl-field-ladder {fig=e1-02-field-ladder width=1}
 Các điện trường trên một thang lũy thừa của mười. Điện trường cách 1 nC một khoảng \qty{1}{m}, điện trường của prôtôn trong nguyên tử hiđrô và điện trường tại bề mặt hạt nhân urani được tính bằng @eq:efl-point; điện trường của khí quyển lúc trời quang và điện trường mà tại đó không khí bị đánh thủng là các giá trị đo được.
 :::
 
-Một giá trị trên thang giới hạn các điện trường mà bạn có thể tạo ra trong không khí. Không khí là một chất cách điện tốt vì nó hầu như không có điện tích tự do. Luôn có một vài electron tự do, do các tia vũ trụ và sự phóng xạ tự nhiên của mặt đất tạo ra. Điện trường làm một electron như vậy tăng tốc giữa các lần nó va chạm với các phân tử không khí. Trên khoảng $\qty{3e6}{N/C}$ trong không khí khô ở mực nước biển [@purcell2013], một electron thu đủ năng lượng giữa hai lần va chạm để bứt một electron ra khỏi một phân tử. Bây giờ có hai electron tự do, rồi bốn, rồi tám. Không khí trở thành chất dẫn điện, và các điện tích chạy qua nó thành một tia lửa điện. Đây là hiện tượng **đánh thủng điện môi**: một chất cách điện dẫn điện vì điện trường trong nó quá mạnh. Ánh sáng của tia lửa điện phát ra từ các phân tử bị các electron va vào.
+Một giá trị trên thang giới hạn các điện trường mà bạn có thể tạo ra trong không khí. Không khí là một chất cách điện tốt vì nó hầu như không có điện tích tự do. Luôn có một vài electron tự do, do các [tia vũ trụ]{.idx} và sự phóng xạ tự nhiên của mặt đất tạo ra. Điện trường làm một electron như vậy tăng tốc giữa các lần nó va chạm với các phân tử không khí. Trên khoảng $\qty{3e6}{N/C}$ trong không khí khô ở mực nước biển [@purcell2013], một electron thu đủ năng lượng giữa hai lần va chạm để bứt một electron ra khỏi một phân tử. Bây giờ có hai electron tự do, rồi bốn, rồi tám. Không khí trở thành chất dẫn điện, và các điện tích chạy qua nó thành một [tia lửa điện]{.idx}. Đây là hiện tượng **đánh thủng điện môi**: một chất cách điện dẫn điện vì điện trường trong nó quá mạnh. Ánh sáng của tia lửa điện phát ra từ các phân tử bị các electron va vào.
 
 ::: estimate est:efl-spark (Cần bao nhiêu điện tích để tạo ra tia lửa điện?)
 Vào một ngày khô, bạn đi qua một tấm thảm rồi chạm vào tay nắm cửa bằng kim loại. Một tia lửa điện phóng ra từ khớp ngón tay của bạn khi nó cách tay nắm vài milimét. Với một mô hình thô, hãy coi khớp ngón tay là một quả cầu bán kính $R = \qty{1}{cm}$ mang điện tích $Q$. Chương 3 chỉ ra rằng ở bên ngoài một quả cầu nhiễm điện, điện trường là điện trường của một điện tích điểm đặt tại tâm quả cầu, nên tại bề mặt $E = kQ/R^2$. Không khí bị đánh thủng khi $E$ đạt $\qty{3e6}{N/C}$, ứng với điện tích

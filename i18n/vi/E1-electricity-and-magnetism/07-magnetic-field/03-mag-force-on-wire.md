@@ -1,12 +1,12 @@
 ---
 title: Lực tác dụng lên dòng điện
 source: content/E1-electricity-and-magnetism/07-magnetic-field/03-mag-force-on-wire.md
-source_hash: "e3cfa752"
+source_hash: "3ecd492f"
 translator: agent
 reviewed_by: ""
 ---
 
-Dòng điện trong một dây dẫn là một dòng các điện tích chuyển động, nên một dây dẫn có dòng điện đặt trong một từ trường chịu tổng các lực tác dụng lên các điện tích chuyển động của nó. Lực này làm chạy mọi động cơ điện và mọi chiếc loa. Ampère đã tìm ra các lực tác dụng lên dòng điện vào mùa thu năm 1820, chỉ vài tuần sau khi có tin về chiếc kim nam châm của Oersted. Mục này tìm lực tác dụng lên một đoạn dây ngắn, rồi lên một dây dài và lên một vòng dây kín.
+Dòng điện trong một dây dẫn là một dòng các điện tích chuyển động, nên một dây dẫn có dòng điện đặt trong một từ trường chịu tổng các lực tác dụng lên các điện tích chuyển động của nó. Lực này làm chạy mọi [động cơ điện]{.idx} và mọi chiếc loa. [Ampère]{.idx key="Ampère, André-Marie"} đã tìm ra các lực tác dụng lên dòng điện vào mùa thu năm 1820, chỉ vài tuần sau khi có tin về chiếc kim nam châm của Oersted. Mục này tìm lực tác dụng lên một đoạn dây ngắn, rồi lên một dây dài và lên một vòng dây kín.
 
 ## Lực tác dụng lên một đoạn dây
 
@@ -97,7 +97,7 @@ Trong một từ trường không đều, các lực tác dụng lên hai cạnh
 
 ## Loa
 
-Một chiếc loa biến một dòng điện thành một lực. Một cuộn dây mảnh, gọi là cuộn dây loa, nằm trong khe hẹp của một nam châm hình vành khuyên (@fig:mag-loudspeaker). Trong khe, tại mỗi điểm của cuộn dây, từ trường hướng ra xa tâm, dọc theo bán kính. Mỗi đoạn của cuộn dây chạy vòng quanh đường tròn, vuông góc với từ trường, nên @eq:mag-wire-element cho mỗi đoạn một lực dọc theo trục của cuộn dây, và mọi lực này đều hướng theo cùng một chiều. Với $N$ vòng bán kính $a$, chiều dài dây nằm trong từ trường là $\ell = 2\pi aN$, và lực tác dụng lên cuộn dây là
+Một chiếc [loa]{.idx} biến một dòng điện thành một lực. Một cuộn dây mảnh, gọi là [cuộn dây loa]{.idx}, nằm trong khe hẹp của một nam châm hình vành khuyên (@fig:mag-loudspeaker). Trong khe, tại mỗi điểm của cuộn dây, từ trường hướng ra xa tâm, dọc theo bán kính. Mỗi đoạn của cuộn dây chạy vòng quanh đường tròn, vuông góc với từ trường, nên @eq:mag-wire-element cho mỗi đoạn một lực dọc theo trục của cuộn dây, và mọi lực này đều hướng theo cùng một chiều. Với $N$ vòng bán kính $a$, chiều dài dây nằm trong từ trường là $\ell = 2\pi aN$, và lực tác dụng lên cuộn dây là
 $$ F = I\ell B = 2\pi a N I B . $$ {#eq:mag-loudspeaker}
 Cuộn dây được dán vào một màng loa hình nón nhẹ bằng giấy. Khi dòng điện của bản nhạc thay đổi, lực thay đổi theo, và màng loa đẩy không khí.
 

@@ -1,12 +1,12 @@
 ---
 title: "Thực hành: điện tích trên một quả bóng bay"
 source: content/E1-electricity-and-magnetism/01-charge/07-chg-balloon-lab.md
-source_hash: "c9aa1a80"
+source_hash: "bd9a4cc9"
 translator: agent
 reviewed_by: ""
 ---
 
-Một quả bóng bay đã cọ xát mang bao nhiêu điện tích? Bạn có thể đo nó ở nhà với hai quả bóng bay, một sợi chỉ, một cây thước và một cái cân nhà bếp. Ý tưởng giống như cân của Coulomb, nhưng trọng lực thay cho sợi dây xoắn. @fig:chg-balloon-setup cho thấy cách bố trí.
+Một quả bóng bay đã cọ xát mang bao nhiêu điện tích? Bạn có thể đo nó ở nhà với hai quả bóng bay, một sợi chỉ, một cây thước và một cái [cân nhà bếp]{.idx}. Ý tưởng giống như cân của Coulomb, nhưng trọng lực thay cho sợi dây xoắn. @fig:chg-balloon-setup cho thấy cách bố trí.
 
 ::: figure fig:chg-balloon-setup {fig=e1-01-balloon-setup width=1 interactive=balloon-lab alt="Two equal balloons hang from one point on a shelf by threads of length L. After both are rubbed, they push each other apart, and each thread makes an angle theta with the vertical. The distance between the centres of the balloons is d. A ruler is held behind the balloons at the height of their centres, and a phone takes a photo from the front."}
 Cách bố trí. Hai quả bóng bay giống nhau treo vào cùng một điểm. Sau khi cọ xát, mỗi sợi chỉ hợp với phương thẳng đứng một góc $\theta$, và hai tâm cách nhau một khoảng $d$. Một tấm ảnh chụp có cây thước nằm trong mặt phẳng của hai quả bóng cho ta $d$.
@@ -17,7 +17,7 @@ Cách bố trí. Hai quả bóng bay giống nhau treo vào cùng một điểm.
 
 *Các bước.*
 
-1. Thổi hai quả bóng bay to bằng nhau rồi buộc lại. Cân từng quả. Cân chỉ trọng lượng của lớp cao su trừ đi lực đẩy Archimedes của không khí; đó chính là lực hướng xuống mà bạn cần.
+1. Thổi hai quả bóng bay to bằng nhau rồi buộc lại. Cân từng quả. Cân chỉ trọng lượng của lớp cao su trừ đi [lực đẩy Archimedes]{.idx key="lực đẩy Archimedes!của không khí"} của không khí; đó chính là lực hướng xuống mà bạn cần.
 2. Buộc một sợi chỉ vào mỗi quả bóng và dán hai đầu tự do vào cùng một điểm dưới một cái kệ, sao cho hai quả bóng treo cạnh nhau và chạm nhau. Đo $L$, khoảng cách từ điểm treo đến tâm của mỗi quả bóng.
 3. Cọ toàn bộ bề mặt của mỗi quả bóng bằng len, với số lần cọ như nhau cho cả hai quả. Để chúng treo tự do. Chúng đẩy nhau ra xa rồi đứng yên.
 4. Giữ cây thước phía sau hai quả bóng, trong mặt phẳng của chúng, và chụp ảnh từ khoảng cách ít nhất $\qty{2}{m}$, ở độ cao của hai tâm. Đọc $d$, khoảng cách giữa hai tâm, trên tấm ảnh.
@@ -72,7 +72,7 @@ Mô hình là một nguồn sai số lớn hơn. Điện tích không nằm ở 
 
 ## Kiểm tra bằng không khí
 
-$\qty{0.33}{µC}$ có hợp lí không? Không khí thôi là vật cách điện khi điện tích trên một bề mặt quá dày đặc: tia lửa điện phóng ra. Với không khí khô, điều này xảy ra ở gần $\qty{2.7e-5}{C/m^2}$ (Chương 4 giải thích con số này). Một quả bóng bán kính $\qty{12}{cm}$ có diện tích bề mặt $4\pi r^2 = \qty{0.18}{m^2}$, nên nó giữ được nhiều nhất khoảng $\qty{4.9}{µC}$. Điện tích đo được bằng 7 phần trăm giới hạn đó, và chỉ phần đã cọ xát của quả bóng giữ nó, nên điện tích ở phía đã cọ xát dày đặc hơn mức trung bình nhưng vẫn dưới giới hạn. Kết quả vượt qua phép kiểm tra.
+$\qty{0.33}{µC}$ có hợp lí không? Không khí thôi là vật cách điện khi điện tích trên một bề mặt quá dày đặc: [tia lửa điện]{.idx} phóng ra. Với không khí khô, điều này xảy ra ở gần $\qty{2.7e-5}{C/m^2}$ (Chương 4 giải thích con số này). Một quả bóng bán kính $\qty{12}{cm}$ có diện tích bề mặt $4\pi r^2 = \qty{0.18}{m^2}$, nên nó giữ được nhiều nhất khoảng $\qty{4.9}{µC}$. Điện tích đo được bằng 7 phần trăm giới hạn đó, và chỉ phần đã cọ xát của quả bóng giữ nó, nên điện tích ở phía đã cọ xát dày đặc hơn mức trung bình nhưng vẫn dưới giới hạn. Kết quả vượt qua phép kiểm tra.
 
 ::: check chk:chg-balloon-lab
 1. Trong @ex:chg-balloon-data, hai quả bóng nhận điện tích gấp đôi. $d$ có tăng gấp đôi không? Dùng $q \approx \sqrt{mg/(2kL)}\, d^{3/2}$.

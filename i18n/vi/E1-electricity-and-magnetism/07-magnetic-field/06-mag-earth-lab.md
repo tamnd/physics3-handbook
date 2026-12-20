@@ -1,16 +1,16 @@
 ---
 title: "Thực hành: đo từ trường của Trái Đất bằng điện thoại"
 source: content/E1-electricity-and-magnetism/07-magnetic-field/06-mag-earth-lab.md
-source_hash: "1906b2ac"
+source_hash: "b96591ef"
 translator: agent
 reviewed_by: ""
 ---
 
-Một chiếc la bàn cho biết hướng của phần nằm ngang của từ trường Trái Đất, nhưng không cho biết độ lớn của nó, và cũng không cho biết phần hướng xuống. Cảm biến từ của một chiếc điện thoại đo cả ba phần của $\mathbf{B}$. Trong bài thực hành này, bạn đo từ trường của Trái Đất tại nơi bạn ở: phần nằm ngang $H$, phần hướng xuống $Z$, độ lớn $B$, và **góc từ khuynh** $I$, là góc của từ trường dưới phương nằm ngang. Sau đó bạn so sánh chúng với mô hình từ trường của Trái Đất.
+Một chiếc la bàn cho biết hướng của phần nằm ngang của từ trường Trái Đất, nhưng không cho biết độ lớn của nó, và cũng không cho biết phần hướng xuống. [Cảm biến từ]{.idx key="điện thoại!cảm biến từ của"} của một chiếc điện thoại đo cả ba phần của $\mathbf{B}$. Trong bài thực hành này, bạn đo từ trường của Trái Đất tại nơi bạn ở: phần nằm ngang $H$, phần hướng xuống $Z$, độ lớn $B$, và **góc từ khuynh** $I$, là góc của từ trường dưới phương nằm ngang. Sau đó bạn so sánh chúng với mô hình từ trường của Trái Đất.
 
 ## Cảm biến và độ lệch của nó
 
-Điện thoại đo ba thành phần của $\mathbf{B}$ dọc theo các trục của chính nó (@fig:mag-phone-axes): $x$ sang phải dọc theo màn hình, $y$ lên trên dọc theo màn hình, và $z$ hướng ra khỏi màn hình. Ứng dụng phyphox [@staacks2018] hiển thị chúng theo đơn vị microtesla và xuất chúng ra thành một bảng. Từ trường mà cảm biến đo được là từ trường của Trái Đất cộng với từ trường của chính chiếc điện thoại: các nam châm của loa, phần thép của vỏ máy và các dòng điện bên trong máy. Từ trường thứ hai này quay cùng với điện thoại, nên trong hệ quy chiếu của điện thoại nó là một độ lệch không đổi $\mathbf{B}_0$. Phương pháp của bài thực hành này tách hai từ trường đó ra. Khi điện thoại nằm phẳng và quay quanh một trục thẳng đứng, từ trường của Trái Đất quay trong hệ quy chiếu của điện thoại, còn độ lệch thì không. Khi đó các điểm $(B_x, B_y)$ nằm trên một đường tròn có tâm tại độ lệch và có bán kính $H$ (@fig:mag-lab-circle).
+Điện thoại đo ba thành phần của $\mathbf{B}$ dọc theo các trục của chính nó (@fig:mag-phone-axes): $x$ sang phải dọc theo màn hình, $y$ lên trên dọc theo màn hình, và $z$ hướng ra khỏi màn hình. Ứng dụng [phyphox]{.idx} [@staacks2018] hiển thị chúng theo đơn vị microtesla và xuất chúng ra thành một bảng. Từ trường mà cảm biến đo được là từ trường của Trái Đất cộng với từ trường của chính chiếc điện thoại: các nam châm của loa, phần thép của vỏ máy và các dòng điện bên trong máy. Từ trường thứ hai này quay cùng với điện thoại, nên trong hệ quy chiếu của điện thoại nó là một độ lệch không đổi $\mathbf{B}_0$. Phương pháp của bài thực hành này tách hai từ trường đó ra. Khi điện thoại nằm phẳng và quay quanh một trục thẳng đứng, từ trường của Trái Đất quay trong hệ quy chiếu của điện thoại, còn độ lệch thì không. Khi đó các điểm $(B_x, B_y)$ nằm trên một đường tròn có tâm tại độ lệch và có bán kính $H$ (@fig:mag-lab-circle).
 
 ::: figure fig:mag-phone-axes {fig=e1-07-phone-axes width=0.95}
 (a) Các trục của cảm biến trong một chiếc điện thoại: $x$ sang phải dọc theo màn hình, $y$ lên trên dọc theo màn hình, và $z$ hướng ra khỏi màn hình. (b) Từ trường của Trái Đất tại một nơi ở nửa bắc của Trái Đất, nhìn từ phía tây. Nó hướng về phía bắc và chúc xuống, dưới phương nằm ngang một góc từ khuynh $I$. Phần nằm ngang của nó là $H$ và phần hướng xuống của nó là $Z$.
@@ -19,7 +19,7 @@ Một chiếc la bàn cho biết hướng của phần nằm ngang của từ tr
 ## Bài thực hành
 
 ::: lab lab:mag-earth-field (Đo từ trường của Trái Đất bằng điện thoại) {kind=home kit=phone}
-*Mục tiêu.* Đo $H$, $Z$, $B$ và góc từ khuynh $I$ của từ trường Trái Đất tại nhà bạn, và so sánh chúng với mô hình IGRF-14 [@beggan2026].
+*Mục tiêu.* Đo $H$, $Z$, $B$ và góc từ khuynh $I$ của từ trường Trái Đất tại nhà bạn, và so sánh chúng với mô hình [IGRF-14]{.idx} [@beggan2026].
 
 *Dụng cụ.* Một chiếc điện thoại có cảm biến từ và ứng dụng miễn phí phyphox; một mặt bàn bằng gỗ hoặc bằng nhựa, hoặc sàn nhà; một quyển sách hoặc một tờ giấy để đánh dấu chỗ đặt điện thoại; một máy tính có bảng tính, hoặc chỉ cần chiếc điện thoại.
 
@@ -33,7 +33,7 @@ Một chiếc la bàn cho biết hướng của phần nằm ngang của từ tr
 6. Lặp lại các bước 2 đến 5 tại hai chỗ khác, cách nhau ít nhất $\qty{1}{m}$.
 
 ::: safety
-Để các nam châm mạnh, như nam châm neodymium, cách điện thoại ít nhất $\qty{30}{cm}$: một nam châm mạnh có thể làm nhiễm từ các bộ phận của điện thoại và làm thay đổi độ lệch của nó. Các nam châm nhỏ mà mạnh có thể kẹp vào da và có thể vỡ thành những mảnh sắc. Để chúng xa trẻ nhỏ: hai nam châm bị nuốt vào có thể hút nhau qua thành ruột và phải mổ mới lấy ra được. Để nam châm mạnh xa những người mang máy tạo nhịp tim. Ở ngoài trời, hãy chọn một chỗ an toàn, xa xe cộ.
+Để các nam châm mạnh, như nam châm neodymium, cách điện thoại ít nhất $\qty{30}{cm}$: một nam châm mạnh có thể làm nhiễm từ các bộ phận của điện thoại và làm thay đổi độ lệch của nó. Các nam châm nhỏ mà mạnh có thể kẹp vào da và có thể vỡ thành những mảnh sắc. Để chúng xa trẻ nhỏ: hai nam châm bị nuốt vào có thể hút nhau qua thành ruột và phải mổ mới lấy ra được. Để nam châm mạnh xa những người mang [máy tạo nhịp tim]{.idx}. Ở ngoài trời, hãy chọn một chỗ an toàn, xa xe cộ.
 :::
 :::
 
@@ -68,7 +68,7 @@ Mô hình cho $H = \qty{38.79}{\mu T}$, $Z = \qty{24.11}{\mu T}$, $B = \qty{45.6
 
 Tìm các giá trị của mô hình cho nơi bạn ở trong bảng `data/E1/igrf-site/extract/sites.csv`, có 14 thành phố, hoặc trong công cụ tính trực tuyến của NOAA National Centers for Environmental Information, dùng cùng mô hình đó. Một phép đo cẩn thận ở ngoài trời khớp với mô hình trong khoảng $\qty{1}{\mu T}$ và $1^\circ$. Ở trong nhà, độ chênh lệch thường lớn hơn, vì thép của tòa nhà. Mô hình cho từ trường chính của Trái Đất, sinh ra bởi các dòng điện trong sắt lỏng ở lõi của nó. Mô hình bỏ qua từ trường của các loại đá có từ tính trong vỏ Trái Đất và của các dòng điện ở trên cao phía trên Trái Đất, các từ trường này cộng lại chỉ vài trăm nanotesla ở hầu hết mọi nơi. Một độ chênh lệch lớn hơn nhiều so với mức này là từ trường của một vật nào đó ở gần bạn.
 
-Góc từ khuynh phụ thuộc vào vĩ độ. Gần xích đạo từ, từ trường nằm ngang, $I \approx 0$. Gần các cực từ, nó hướng gần như thẳng xuống hoặc thẳng lên. Ở Hà Nội, góc này vào khoảng $32^\circ$, ở London vào khoảng $67^\circ$. Một nam châm đặt tại tâm Trái Đất, tức là một lưỡng cực từ, sẽ cho một góc từ khuynh chỉ phụ thuộc vào vĩ độ từ $\lambda_\mathrm{m}$, là vĩ độ đo từ xích đạo của lưỡng cực (@fig:mag-igrf-dip). Mười bốn thành phố của bảng nằm gần đường cong này, nhưng một số thành phố cách nó hơn $10^\circ$. Từ trường của Trái Đất phần lớn là từ trường của một lưỡng cực, nhưng không chỉ là từ trường của một lưỡng cực: dòng chảy của sắt lỏng trong lõi thêm vào các từ trường có kích thước nhỏ hơn. Cũng dòng chảy đó làm từ trường thay đổi chậm từ năm này sang năm khác, nên mô hình được làm mới năm năm một lần. @exr:mag-igrf-dip tìm đường cong của lưỡng cực và so sánh nó với bảng.
+Góc từ khuynh phụ thuộc vào vĩ độ. Gần [xích đạo từ]{.idx}, từ trường nằm ngang, $I \approx 0$. Gần các cực từ, nó hướng gần như thẳng xuống hoặc thẳng lên. Ở Hà Nội, góc này vào khoảng $32^\circ$, ở London vào khoảng $67^\circ$. Một nam châm đặt tại tâm Trái Đất, tức là một lưỡng cực từ, sẽ cho một góc từ khuynh chỉ phụ thuộc vào vĩ độ từ $\lambda_\mathrm{m}$, là vĩ độ đo từ xích đạo của lưỡng cực (@fig:mag-igrf-dip). Mười bốn thành phố của bảng nằm gần đường cong này, nhưng một số thành phố cách nó hơn $10^\circ$. Từ trường của Trái Đất phần lớn là từ trường của một lưỡng cực, nhưng không chỉ là từ trường của một lưỡng cực: dòng chảy của sắt lỏng trong lõi thêm vào các từ trường có kích thước nhỏ hơn. Cũng dòng chảy đó làm từ trường thay đổi chậm từ năm này sang năm khác, nên mô hình được làm mới năm năm một lần. @exr:mag-igrf-dip tìm đường cong của lưỡng cực và so sánh nó với bảng.
 
 ::: figure fig:mag-igrf-dip {fig=e1-07-igrf-dip width=0.75}
 Góc từ khuynh $I$ của mô hình từ trường IGRF-14 tại 14 thành phố của bảng `data/E1/igrf-site`, theo vĩ độ từ $\lambda_\mathrm{m}$ của mỗi thành phố. Đường cong nét đứt là góc từ khuynh của từ trường của một lưỡng cực đặt tại tâm Trái Đất. Các thành phố nằm gần đường cong, nhưng cách nó tới $14^\circ$, ở Nairobi.

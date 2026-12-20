@@ -23,7 +23,7 @@ An electron on a circular orbit of radius $r$ round a nucleus. Its velocity $\ma
 :::
 
 ::: example ex:mmt-bohr (The moment of the electron in the Bohr model)
-In the Bohr model of hydrogen, the electron goes round a circle of radius $a_0 = \qty{5.29e-11}{m}$ at the speed $v = \alpha c = \qty{2.19e6}{m/s}$. Find the current, the moment and the angular momentum.
+In the [Bohr model]{.idx} of hydrogen, the electron goes round a circle of radius $a_0 = \qty{5.29e-11}{m}$ at the speed $v = \alpha c = \qty{2.19e6}{m/s}$. Find the current, the moment and the angular momentum.
 
 *Estimate.* The electron goes round about $10^6/10^{-10} = 10^{16}$ times per second, so the current is about $10^{-19} \times 10^{16} = 10^{-3}$ in amperes. The area is about $10^{-20}$ in square metres, and the moment about $10^{-23}$ in $\mathrm{A\,m^2}$.
 
@@ -35,7 +35,7 @@ The angular momentum is
 $$ L = m_\mathrm{e} v a_0 = \qty{1.055e-34}{J.s} , $$
 which is $\hbar$, the unit of angular momentum of quantum physics.
 
-*Check.* With $L = \hbar$, @eq:mmt-gyro gives $m = e\hbar/(2m_\mathrm{e})$. This is a constant of nature, the Bohr magneton:
+*Check.* With $L = \hbar$, @eq:mmt-gyro gives $m = e\hbar/(2m_\mathrm{e})$. This is a constant of nature, the [Bohr magneton]{.idx}:
 $$ \mu_\mathrm{B} = \frac{e\hbar}{2m_\mathrm{e}} = \qty{9.274e-24}{A.m^2} , $$ {#eq:mmt-bohr-magneton}
 the same as the value of $m$ above.
 :::
@@ -44,17 +44,17 @@ A current of a milliampere in a loop one tenth of a nanometre across: that is on
 
 ## Spin
 
-The orbit model is not the whole story. The electron itself has an angular momentum, its spin, of size $\hbar/2$ along any axis on which it is measured, and a moment of almost exactly one Bohr magneton (more exactly $1.00116\,\mu_\mathrm{B}$). For the spin, the ratio of moment to angular momentum is twice the ratio of @eq:mmt-gyro. Spin is not a small ball that turns. A ball with the mass of the electron and the radius $\qty{2.8e-15}{m}$, which is much larger than the upper limit that experiments set on the size of the electron, would need a speed at its surface of about $\qty{5e10}{m/s}$, 170 times the speed of light, to have the angular momentum $\hbar/2$. Q1 Modern Physics treats spin. Here we take it as a fact that the experiment below shows.
+The orbit model is not the whole story. The electron itself has an angular momentum, its spin, of size $\hbar/2$ along any axis on which it is measured, and a moment of almost exactly one Bohr magneton (more exactly $1.00116\,\mu_\mathrm{B}$). For the spin, the ratio of moment to angular momentum is twice the ratio of @eq:mmt-gyro. [Spin]{.idx key="spin"} is not a small ball that turns. A ball with the mass of the electron and the radius $\qty{2.8e-15}{m}$, which is much larger than the upper limit that experiments set on the size of the electron, would need a speed at its surface of about $\qty{5e10}{m/s}$, 170 times the speed of light, to have the angular momentum $\hbar/2$. Q1 Modern Physics treats spin. Here we take it as a fact that the experiment below shows.
 
 ::: experiment xp:mmt-stern-gerlach (The experiment of Stern and Gerlach)
-In 1922 Gerlach and Stern sent a narrow beam of silver atoms from an oven through a magnetic field that was strongly non-uniform: one pole was a sharp edge and the other a flat face with a groove [@gerlach1922]. In such a field an atom with the moment component $m_z$ along the field feels the force $F_z = m_z\,\mathrm{d}B_z/\mathrm{d}z$, because its energy $U = -\mathbf{m}\cdot\mathbf{B}$ (Chapter 7) changes with $z$. If the moments of the atoms pointed in all directions, the values of $m_z$ would fill a range, and the beam would spread into one wide band on the plate. The beam split into two separate traces instead. The moment of a silver atom along the field has only two values, $+\mu_\mathrm{B}$ and $-\mu_\mathrm{B}$, within the uncertainty of the experiment.
+In 1922 Gerlach and Stern sent a narrow beam of silver atoms from an oven through a magnetic field that was strongly non-uniform: one pole was a sharp edge and the other a flat face with a groove [@gerlach1922]. In such a field an atom with the moment component $m_z$ along the field feels the force $F_z = m_z\,\mathrm{d}B_z/\mathrm{d}z$, because its energy $U = -\mathbf{m}\cdot\mathbf{B}$ (Chapter 7) changes with $z$. If the moments of the atoms pointed in all directions, the values of $m_z$ would fill a range, and the beam would spread into one wide band on the plate. The beam split into two separate traces instead. The moment of a [silver atom]{.idx key="Stern-Gerlach experiment"} along the field has only two values, $+\mu_\mathrm{B}$ and $-\mu_\mathrm{B}$, within the uncertainty of the experiment.
 :::
 
 ::: figure fig:mmt-stern-gerlach {fig=e1-09-stern-gerlach width=1}
 (a) The experiment of Stern and Gerlach: silver atoms from an oven pass a slit and then a field between a sharp north pole and a grooved south pole, where the field grows toward the edge. The beam splits in two. (b) The trace on the plate: a classical moment with any direction would give one filled patch; the experiment gave two separate lines that meet only at the ends, where the field gradient is small. The drawing is not to scale.
 :::
 
-A silver atom has 47 electrons. Its moment is that of one electron spin, because the other 46 electrons cancel in pairs. This is the rule for all atoms. In a filled shell, each electron has a partner with the opposite spin and the opposite orbital motion, and the pair has no moment. Only the electrons in shells that are not full can give an atom a moment. @fig:mmt-shells shows three cases. Helium has no moment. Sodium has one unpaired electron, and its moment is about $\mu_\mathrm{B}$. A free iron atom has six electrons in its $3d$ shell, which has room for ten. Five go in with one spin and one with the other, so four are unpaired, and the atom has a moment of about $4\,\mu_\mathrm{B}$.
+A silver atom has 47 electrons. Its moment is that of one electron spin, because the other 46 electrons cancel in pairs. This is the rule for all atoms. In a [filled shell]{.idx}, each electron has a partner with the opposite spin and the opposite orbital motion, and the pair has no moment. Only the electrons in shells that are not full can give an atom a moment. @fig:mmt-shells shows three cases. Helium has no moment. Sodium has one [unpaired electron]{.idx}, and its moment is about $\mu_\mathrm{B}$. A free iron atom has six electrons in its $3d$ shell, which has room for ten. Five go in with one spin and one with the other, so four are unpaired, and the atom has a moment of about $4\,\mu_\mathrm{B}$.
 
 ::: figure fig:mmt-shells {fig=e1-09-shells}
 The outer electrons of three free atoms, one box for each orbital and one arrow for each electron with its spin. Helium: one pair, no moment. Sodium: one unpaired electron, a moment of about one Bohr magneton. Iron: six electrons in five $3d$ orbitals, so four are unpaired.
@@ -64,7 +64,7 @@ This also explains why most matter is not magnetic at all in the everyday sense.
 
 ## The field of a magnetic dipole
 
-A small current loop, and so an atom or a small magnet, is a magnetic dipole. @sec:bsv-biot-savart found its far field, and only the results are needed here. On the axis, at the distance $z$, @eq:bsv-dipole-axis gives
+A small current loop, and so an atom or a small magnet, is a [magnetic dipole]{.idx sub="atom as"}. @sec:bsv-biot-savart found its far field, and only the results are needed here. On the axis, at the distance $z$, @eq:bsv-dipole-axis gives
 $$ B = \frac{\mu_0 m}{2\pi z^3} . $$ {#eq:mmt-dipole-axis}
 At the distance $r$ in any direction, @eq:bsv-dipole written with vectors is
 $$ \mathbf{B} = \frac{\mu_0}{4\pi r^3}\left[3(\mathbf{m}\cdot\hat{\mathbf{r}})\,\hat{\mathbf{r}} - \mathbf{m}\right] . $$ {#eq:mmt-dipole-field}

@@ -1,7 +1,7 @@
 ---
 title: Vật dẫn điện, vật cách điện và sự hưởng ứng
 source: content/E1-electricity-and-magnetism/01-charge/03-chg-conductors.md
-source_hash: "5072abeb"
+source_hash: "a404b4ae"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Cọ một đầu của một cây thước nhựa bằng len. Chỉ đầu đó
 
 ## Vật dẫn điện và vật cách điện
 
-Trong một kim loại, mỗi nguyên tử nhường một hoặc hai electron ngoài cùng của nó cho cả khối chất rắn. Các electron tự do này chuyển động trong kim loại giữa các ion dương cố định, giống như chất khí trong một cái hộp. Một vật liệu trong đó điện tích có thể di chuyển tự do là **vật dẫn điện**. Kim loại, nước muối, cơ thể người và mặt đất là vật dẫn điện. Trong nước muối và trong cơ thể, các điện tích di chuyển là ion, không phải electron tự do.
+Trong một kim loại, mỗi nguyên tử nhường một hoặc hai electron ngoài cùng của nó cho cả khối chất rắn. Các [electron tự do]{.idx key="electron!tự do"} này chuyển động trong kim loại giữa các ion dương cố định, giống như chất khí trong một cái hộp. Một vật liệu trong đó điện tích có thể di chuyển tự do là **vật dẫn điện**. Kim loại, nước muối, cơ thể người và mặt đất là vật dẫn điện. Trong nước muối và trong cơ thể, các điện tích di chuyển là [ion]{.idx}, không phải electron tự do.
 
 Trong thuỷ tinh, nhựa, cao su, gỗ khô và không khí khô, mỗi electron vẫn liên kết với nguyên tử hoặc phân tử của nó. Một vật liệu trong đó điện tích không thể di chuyển tự do là **vật cách điện**. Một điện tích đặt lên vật cách điện nằm yên ở chỗ đó, đôi khi hàng giờ. @fig:chg-conductor-insulator cho thấy hai loại vật liệu này ở thang nguyên tử.
 

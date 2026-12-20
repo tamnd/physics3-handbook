@@ -27,7 +27,7 @@ The deflection grows with $q/m$ and falls with the kinetic energy $\tfrac12 mv_0
 
 ## The cathode-ray tube
 
-The old television and the oscilloscope used this motion. An electron gun at one end of a glass tube gives electrons a speed of a few times $10^7\ \mathrm{m/s}$. The beam passes between two deflection plates and hits a screen that glows where the electrons land. A second pair of plates at right angles moves the spot the other way.
+The old television and the [oscilloscope]{.idx} used this motion. An electron gun at one end of a glass tube gives electrons a speed of a few times $10^7\ \mathrm{m/s}$. The beam passes between two [deflection plates]{.idx} and hits a screen that glows where the electrons land. A second pair of plates at right angles moves the spot the other way.
 
 ::: example ex:efl-crt (The deflection of an electron between plates)
 Electrons leave the gun with $v_0 = \qty{3.0e7}{m/s}$. They pass between plates \qty{2.0}{cm} long, with the field $E = \qty{2.0e4}{N/C}$ between them, and then travel \qty{20}{cm} to the screen. How far from the axis do they hit the screen?
@@ -44,11 +44,11 @@ The plates and the beam of @ex:efl-crt, to scale. The beam bends toward the posi
 
 ## The ink-jet printer
 
-A continuous ink-jet printer, of the kind that prints dates on bottles and cans, uses the same physics with heavier particles. A nozzle breaks a jet of ink into tens of thousands of drops each second. A ring electrode puts a charge on each drop, more or less as the printer wants, and the drops pass through a fixed field between two plates. Each drop bends by an amount in proportion to its charge, as @eq:efl-deflection says, and lands at the place on the paper that the printer chose. The drops that should not print get no charge: they fly straight into a gutter, and the printer uses their ink again. @exr:efl-inkjet puts numbers on a drop.
+A continuous [ink-jet printer]{.idx}, of the kind that prints dates on bottles and cans, uses the same physics with heavier particles. A nozzle breaks a jet of ink into tens of thousands of drops each second. A ring electrode puts a charge on each drop, more or less as the printer wants, and the drops pass through a fixed field between two plates. Each drop bends by an amount in proportion to its charge, as @eq:efl-deflection says, and lands at the place on the paper that the printer chose. The drops that should not print get no charge: they fly straight into a gutter, and the printer uses their ink again. @exr:efl-inkjet puts numbers on a drop.
 
 ## Thomson measures e/m
 
-In 1897 nobody knew what cathode rays were. Some physicists thought they were a wave in the ether, others that they were charged particles. J. J. Thomson bent the rays with a field between two plates inside the tube, as in @fig:efl-thomson [@thomson1897]. Earlier attempts had found no bending, because the gas left in the tube became a conductor and screened the field. Thomson pumped the tube to a better vacuum, and the rays bent toward the positive plate, as negative charges do.
+In 1897 nobody knew what [cathode rays]{.idx} were. Some physicists thought they were a wave in the ether, others that they were charged particles. [J. J. Thomson]{.idx key="Thomson, J. J."} bent the rays with a field between two plates inside the tube, as in @fig:efl-thomson [@thomson1897]. Earlier attempts had found no bending, because the gas left in the tube became a conductor and screened the field. Thomson pumped the tube to a better vacuum, and the rays bent toward the positive plate, as negative charges do.
 
 ::: figure fig:efl-thomson {fig=e1-02-thomson-setup width=0.8}
 Thomson's tube (after his Fig. 2, not to scale). Rays from the cathode C pass slits in the anode A and the plug B, then go between the plates D and E. With only the electric field, they bend toward the positive plate (dashed). Coils outside the tube add a magnetic field $\mathbf{B}$ over the same length, set so that the rays go straight again.

@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: thùng đá của Faraday"
 source: content/E1-electricity-and-magnetism/03-gauss-law/06-gau-ice-pail-lab.md
-source_hash: "4f51215d"
+source_hash: "36103c00"
 translator: agent:e1ch03
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ Bước 5 kiểm tra cùng dự đoán đó theo một cách khác. Di chuyển 
 
 ## Độ bất định
 
-Từ một ảnh, bạn đọc được góc của lá với sai số khoảng $2°$. Gần vùng bằng phẳng, một thay đổi vài phần trăm của điện tích làm lá dịch chuyển ít hơn thế, nên bài thực hành không thấy được vài phần trăm cuối của @fig:gau-lab-pail (b). Nó thấy được vùng bằng phẳng. Sai số thứ hai là sự rò điện: ống hút mất điện tích vào không khí ẩm trong một lần đo. Chụp lại ảnh ở độ sâu \qty{8}{cm} dưới miệng vào cuối lần đo. Nếu góc đã giảm, điện tích đã bị rò, và bạn phải đo nhanh hơn hoặc vào một ngày khô hơn. Hộp, cốc và tay bạn cũng có ảnh hưởng: một bàn tay gần miệng hộp hoặc một chiếc cốc ẩm làm thay đổi điện tích trên hộp. So sánh ba lần đo của bạn để thấy các sai số này lớn đến đâu.
+Từ một ảnh, bạn đọc được góc của lá với sai số khoảng $2°$. Gần vùng bằng phẳng, một thay đổi vài phần trăm của điện tích làm lá dịch chuyển ít hơn thế, nên bài thực hành không thấy được vài phần trăm cuối của @fig:gau-lab-pail (b). Nó thấy được vùng bằng phẳng. Sai số thứ hai là [sự rò điện]{.idx key="rò điện"}: ống hút mất điện tích vào không khí ẩm trong một lần đo. Chụp lại ảnh ở độ sâu \qty{8}{cm} dưới miệng vào cuối lần đo. Nếu góc đã giảm, điện tích đã bị rò, và bạn phải đo nhanh hơn hoặc vào một ngày khô hơn. Hộp, cốc và tay bạn cũng có ảnh hưởng: một bàn tay gần miệng hộp hoặc một chiếc cốc ẩm làm thay đổi điện tích trên hộp. So sánh ba lần đo của bạn để thấy các sai số này lớn đến đâu.
 
 ::: check chk:gau-ice-pail-lab
 1. Vì sao bạn không được chạm vào hộp khi ống hút ở bên trong nó?

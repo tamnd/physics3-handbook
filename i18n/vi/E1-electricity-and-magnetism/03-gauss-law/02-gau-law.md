@@ -1,7 +1,7 @@
 ---
 title: Định luật Gauss
 source: content/E1-electricity-and-magnetism/03-gauss-law/02-gau-law.md
-source_hash: "49b7834a"
+source_hash: "f6f9e05f"
 translator: agent:e1ch03
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Bán kính đã biến mất. @fig:gau-sphere-flux cho thấy lí do. Trên mộ
 ::: definition def:gau-solid-angle (Góc khối)
 Một mảnh nhỏ có diện tích $\mathrm{d}A$ ở khoảng cách $r$ đến một điểm $P$, với pháp tuyến hợp góc $\alpha$ với đường thẳng từ $P$, được nhìn từ $P$ dưới **góc khối**
 $$ \mathrm{d}\Omega = \frac{\mathrm{d}A\cos\alpha}{r^2} . $$ {#eq:gau-solid-angle}
-Đó là diện tích mà hình nón từ $P$ đi qua mép của mảnh cắt ra trên mặt cầu bán kính 1 quanh $P$. Đơn vị của nó là steradian, $\mathrm{sr}$, một số thuần túy. Toàn bộ mặt cầu quanh $P$ được nhìn dưới $\Omega = 4\pi$.
+Đó là diện tích mà hình nón từ $P$ đi qua mép của mảnh cắt ra trên mặt cầu bán kính 1 quanh $P$. Đơn vị của nó là [steradian]{.idx}, $\mathrm{sr}$, một số thuần túy. Toàn bộ mặt cầu quanh $P$ được nhìn dưới $\Omega = 4\pi$.
 :::
 
 @fig:gau-solid-angle cho thấy hình nón. Phần nó cắt ra trên mặt cầu bán kính $r$ có diện tích $r^2\,\mathrm{d}\Omega$, vì diện tích tăng theo bình phương của khoảng cách. Một mảnh $\mathrm{d}A$ nghiêng một góc $\alpha$ có diện tích lớn hơn, $r^2\,\mathrm{d}\Omega/\cos\alpha$, với cùng hình nón đó. Vậy $\mathrm{d}A\cos\alpha$ là phần của mảnh đối diện với $P$, và góc khối không phụ thuộc vào độ nghiêng hay vào khoảng cách, mà chỉ phụ thuộc vào hình nón. Math 3.0 coi góc khối là một diện tích trên mặt cầu đơn vị (math3:N2, Chương 14).
@@ -98,17 +98,17 @@ Trên ba mặt gặp nhau tại đỉnh đó, điện trường chạy dọc the
 
 ## Định luật được kiểm tra tốt đến mức nào?
 
-Định luật Gauss dựa trên số mũ 2 trong định luật Coulomb. Sự triệt tiêu của @fig:gau-sphere-flux cần đến nó, và sự triệt tiêu cho một điện tích bên ngoài cũng vậy. Vậy một phép kiểm tra định luật Gauss là một phép kiểm tra định luật nghịch đảo bình phương. Phép kiểm tra nhạy nhất dùng một hệ quả mà @sec:gau-symmetry suy ra: một vỏ điện tích kín không có điện trường bên trong. @fig:gau-shell-test cho thấy một thay đổi nhỏ của số mũ sẽ gây ra điều gì. Lực đẩy của phần gần và phần xa của vỏ không còn triệt tiêu nhau, và một điện trường xuất hiện bên trong.
+Định luật Gauss dựa trên số mũ 2 trong định luật Coulomb. Sự triệt tiêu của @fig:gau-sphere-flux cần đến nó, và sự triệt tiêu cho một điện tích bên ngoài cũng vậy. Vậy một phép kiểm tra định luật Gauss là một phép kiểm tra [định luật nghịch đảo bình phương]{.idx}. Phép kiểm tra nhạy nhất dùng một hệ quả mà @sec:gau-symmetry suy ra: một vỏ điện tích kín không có điện trường bên trong. @fig:gau-shell-test cho thấy một thay đổi nhỏ của số mũ sẽ gây ra điều gì. Lực đẩy của phần gần và phần xa của vỏ không còn triệt tiêu nhau, và một điện trường xuất hiện bên trong.
 
 ::: figure fig:gau-shell-test {fig=e1-03-shell-test width=0.9}
 Điện trường bên trong một vỏ tích điện dọc theo một đường kính, với định luật lực $1/r^{2+\epsilon}$, được cộng trên 20000 vòng của vỏ. Với $\epsilon = 0$, điện trường bằng không ở mọi chỗ bên trong. Với $\epsilon = +0{,}05$, nó hướng về phía tâm, và với $\epsilon = -0{,}05$, nó hướng ra xa tâm. Một phép kiểm tra thật tìm một điện trường nhỏ hơn thế này rất nhiều.
 :::
 
 ::: experiment xp:gau-williams (Phép kiểm tra của Williams, Faller và Hill)
-Năm 1971, Williams, Faller và Hill chế tạo năm vỏ kim loại lồng vào nhau, mỗi vỏ có dạng một khối hai mươi mặt [@williams1971]. Họ đặt một điện áp tần số vô tuyến, $\qty{4}{MHz}$, giữa hai vỏ ngoài. Với một định luật nghịch đảo bình phương chính xác, điện tích mà điện áp này dời lên các vỏ ngoài không tạo ra điện trường nào bên trong, và không có điện áp nào xuất hiện giữa các vỏ trong. Họ đo điện áp giữa hai vỏ trong bằng một bộ tách sóng khóa pha, và gửi số đọc ra ngoài bằng cáp quang, để không có dây dẫn nào mang được điện trường vào trong. Họ không tìm thấy gì. Biểu diễn thành một thay đổi của số mũ trong $1/r^{2+\epsilon}$, kết quả của họ là $\epsilon = (2{,}7 \pm 3{,}1) \times 10^{-16}$, bằng không trong phạm vi độ bất định của nó.
+Năm 1971, [Williams]{.idx key="Williams, E. R."}, [Faller]{.idx key="Faller, J. E."} và [Hill]{.idx key="Hill, H. A."} chế tạo năm vỏ kim loại lồng vào nhau, mỗi vỏ có dạng một khối hai mươi mặt [@williams1971]. Họ đặt một điện áp tần số vô tuyến, $\qty{4}{MHz}$, giữa hai vỏ ngoài. Với một định luật nghịch đảo bình phương chính xác, điện tích mà điện áp này dời lên các vỏ ngoài không tạo ra điện trường nào bên trong, và không có điện áp nào xuất hiện giữa các vỏ trong. Họ đo điện áp giữa hai vỏ trong bằng một bộ tách sóng khóa pha, và gửi số đọc ra ngoài bằng cáp quang, để không có dây dẫn nào mang được điện trường vào trong. Họ không tìm thấy gì. Biểu diễn thành một thay đổi của số mũ trong $1/r^{2+\epsilon}$, kết quả của họ là $\epsilon = (2{,}7 \pm 3{,}1) \times 10^{-16}$, bằng không trong phạm vi độ bất định của nó.
 :::
 
-Chương 1 đã kể lịch sử của các phép kiểm tra này, từ phép kiểm tra đầu tiên của Cavendish vào khoảng năm 1773. Kết quả của Williams, Faller và Hill có nghĩa là định luật Gauss đúng tới hơn một phần $10^{15}$ ở thang đo của phòng thí nghiệm. Định luật Gauss không chỉ là một cách phát biểu lại định luật Coulomb. Nó còn đúng với các điện tích chuyển động, khi định luật Coulomb không còn đúng. Chương 12 biến nó thành phương trình đầu tiên trong các phương trình Maxwell.
+Chương 1 đã kể lịch sử của các phép kiểm tra này, từ phép kiểm tra đầu tiên của [Cavendish]{.idx key="Cavendish, Henry"} vào khoảng năm 1773. Kết quả của Williams, Faller và Hill có nghĩa là định luật Gauss đúng tới hơn một phần $10^{15}$ ở thang đo của phòng thí nghiệm. Định luật Gauss không chỉ là một cách phát biểu lại định luật Coulomb. Nó còn đúng với các điện tích chuyển động, khi định luật Coulomb không còn đúng. Chương 12 biến nó thành phương trình đầu tiên trong [các phương trình Maxwell]{.idx}.
 
 ::: check chk:gau-law
 1. Một mặt kín bao quanh các điện tích $\qty{3.0}{nC}$ và $\qty{-5.0}{nC}$, và một điện tích $\qty{4.0}{nC}$ nằm bên ngoài nó. Thông lượng qua mặt là bao nhiêu?

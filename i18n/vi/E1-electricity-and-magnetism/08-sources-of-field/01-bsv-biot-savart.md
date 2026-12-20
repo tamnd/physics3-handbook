@@ -1,12 +1,12 @@
 ---
 title: Định luật Biot-Savart
 source: content/E1-electricity-and-magnetism/08-sources-of-field/01-bsv-biot-savart.md
-source_hash: "dbcecf15"
+source_hash: "d485e09c"
 translator: agent:e1ch08
 reviewed_by: ""
 ---
 
-Tháng Tư năm 1820, Hans Christian Oersted ở Copenhagen đặt một chiếc la bàn dưới một dây dẫn và đóng mạch điện. Kim la bàn quay và nằm ngang qua dây. Báo cáo của ông đến Paris vào tháng Chín. Tháng Mười, Jean-Baptiste Biot và Félix Savart treo một nam châm nhỏ gần một dây dẫn dài thẳng đứng và đo thời gian dao động của nó. Một nam châm dao động nhanh hơn trong một từ trường mạnh hơn, nên các thời gian đó cho biết từ trường tại mỗi khoảng cách. Họ thấy rằng từ trường của một dây dài giảm theo $1/r$, trong đó $r$ là khoảng cách đến dây [@biot1820]. Sau đó Laplace hỏi định luật nào cho một đoạn dây nhỏ sẽ cho kết quả $1/r$ này khi cộng các đoạn lại. Mục này phát biểu định luật đó, **định luật Biot-Savart**, và cộng các đoạn cho một dây thẳng và cho một vòng dây.
+Tháng Tư năm 1820, [Hans Christian Oersted]{.idx key="Oersted, Hans Christian"} ở Copenhagen đặt một chiếc [la bàn]{.idx sub="bị dòng điện làm quay"} dưới một dây dẫn và đóng mạch điện. Kim la bàn quay và nằm ngang qua dây. Báo cáo của ông đến Paris vào tháng Chín. Tháng Mười, [Jean-Baptiste Biot]{.idx key="Biot, Jean-Baptiste"} và [Félix Savart]{.idx key="Savart, Félix"} treo một nam châm nhỏ gần một dây dẫn dài thẳng đứng và đo thời gian dao động của nó. Một nam châm dao động nhanh hơn trong một từ trường mạnh hơn, nên các thời gian đó cho biết từ trường tại mỗi khoảng cách. Họ thấy rằng từ trường của một dây dài giảm theo $1/r$, trong đó $r$ là khoảng cách đến dây [@biot1820]. Sau đó [Laplace]{.idx key="Laplace, Pierre-Simon"} hỏi định luật nào cho một đoạn dây nhỏ sẽ cho kết quả $1/r$ này khi cộng các đoạn lại. Mục này phát biểu định luật đó, **định luật Biot-Savart**, và cộng các đoạn cho một dây thẳng và cho một vòng dây.
 
 ## Định luật
 
@@ -50,12 +50,12 @@ trong đó $\beta_1$ và $\beta_2$ là các góc mà từ P nhìn thấy hai đ�
 Một dây thẳng từ $y_1$ đến $y_2$ và một điểm P ở khoảng cách $x$. Các góc $\beta_1$ và $\beta_2$ được đo từ đường vuông góc PO. Một phần tử $\mathrm{d}y$ ở góc $\beta$ có khoảng cách $r = x/\cos\beta$. Ở đây $\beta_1$ âm, vì đầu dưới nằm dưới O.
 :::
 
-Với một dây dài, $\beta_1 \to -90^\circ$ và $\beta_2 \to +90^\circ$, nên biểu thức trong ngoặc của @eq:bsv-finite-wire tiến đến 2. Điều này cho từ trường của một dây thẳng dài.
+Với một dây dài, $\beta_1 \to -90^\circ$ và $\beta_2 \to +90^\circ$, nên biểu thức trong ngoặc của @eq:bsv-finite-wire tiến đến 2. Điều này cho từ trường của một [dây thẳng dài]{.idx key="dây thẳng!từ trường của dây dài"}.
 
 ::: derivation der:bsv-long-wire (Từ trường của một dây thẳng dài)
 Tại khoảng cách $r$ đến một dây thẳng dài có dòng điện $I$,
 $$ B = \frac{\mu_0 I}{2\pi r} . $$ {#eq:bsv-wire}
-Các đường sức từ là những đường tròn quanh dây, nằm trong các mặt phẳng vuông góc với dây. Chiều của từ trường theo quy tắc bàn tay phải: hướng ngón cái của bàn tay phải theo dòng điện, các ngón tay khum lại theo chiều của $\mathbf{B}$.
+Các đường sức từ là những đường tròn quanh dây, nằm trong các mặt phẳng vuông góc với dây. Chiều của từ trường theo [quy tắc bàn tay phải]{.idx sub="cho dòng điện"}: hướng ngón cái của bàn tay phải theo dòng điện, các ngón tay khum lại theo chiều của $\mathbf{B}$.
 :::
 
 ::: experiment xp:bsv-oscillations (Dao động của một nam châm gần một dây dẫn)
@@ -139,13 +139,13 @@ Từ trường trên trục của một vòng dây, @eq:bsv-loop-axis, theo đơ
 $$ B_z \approx \frac{\mu_0 I R^2}{2|z|^3} = \frac{\mu_0}{4\pi}\,\frac{2m}{|z|^3} , $$ {#eq:bsv-dipole-axis}
 với $m = I\pi R^2$, là dòng điện nhân với diện tích của vòng dây. Chương 7 gọi $\mathbf{m} = I A\,\hat{\mathbf{n}}$ là mômen từ của vòng dây. Hãy so sánh với điện trường của một lưỡng cực điện trên trục của nó, $E_z \approx 2kp/z^3$ (Chương 2): cùng một dạng, với $\mu_0/4\pi$ thay cho $k$ và $m$ thay cho $p$. Sự tương ứng này cũng đúng ngoài trục. Một phép cộng theo @eq:bsv-law trên vòng dây, tại một điểm ở xa theo góc $\theta$ so với trục, cho
 $$ \mathbf{B} = \frac{\mu_0}{4\pi}\,\frac{m}{r^3}\left(2\cos\theta\,\hat{\mathbf{r}} + \sin\theta\,\hat{\boldsymbol{\theta}}\right) , $$ {#eq:bsv-dipole}
-là từ trường của một lưỡng cực. Một vòng dòng điện nhỏ là một lưỡng cực từ, và ở xa chỉ mômen của nó có ý nghĩa, không phải hình dạng của nó: một vòng dây vuông có cùng $I A$ có cùng từ trường ở xa. @fig:bsv-loop-dipole so sánh các đường sức gần vòng dây với các đường sức của một lưỡng cực.
+là từ trường của một [lưỡng cực]{.idx key="lưỡng cực từ!từ trường của"}. Một vòng dòng điện nhỏ là một lưỡng cực từ, và ở xa chỉ mômen của nó có ý nghĩa, không phải hình dạng của nó: một vòng dây vuông có cùng $I A$ có cùng từ trường ở xa. @fig:bsv-loop-dipole so sánh các đường sức gần vòng dây với các đường sức của một lưỡng cực.
 
 ::: figure fig:bsv-loop-dipole {fig=e1-08-loop-dipole width=1}
 (a) Các đường sức từ của một vòng dây tròn, cắt qua trục của nó, được tính từ định luật Biot-Savart. Gần dây, chúng gần như là những đường tròn quanh dây. (b) Các đường sức của một lưỡng cực từ điểm có cùng mômen, @eq:bsv-dipole. Từ khoảng $2R$ trở ra, khó phân biệt hai hình. Bên trong vòng dây, các đường sức của (a) khép kín qua vòng dây, còn các đường sức của (b) gặp nhau tại một điểm.
 :::
 
-Có một chỗ mà lưỡng cực điện và lưỡng cực từ khác nhau. Giữa hai điện tích của một lưỡng cực điện, điện trường hướng từ $+q$ đến $-q$, ngược chiều $\mathbf{p}$. Bên trong một vòng dòng điện, từ trường hướng theo $\mathbf{m}$. Các đường sức của $\mathbf{B}$ đi qua vòng dây và khép kín ở bên ngoài. @sec:bsv-differential chỉ ra rằng đây là quy luật chung: các đường sức của $\mathbf{B}$ không bao giờ kết thúc.
+Có một chỗ mà lưỡng cực điện và lưỡng cực từ khác nhau. Giữa hai điện tích của một lưỡng cực điện, điện trường hướng từ $+q$ đến $-q$, ngược chiều $\mathbf{p}$. Bên trong một [vòng dòng điện]{.idx sub="từ trường bên trong"}, từ trường hướng theo $\mathbf{m}$. Các đường sức của $\mathbf{B}$ đi qua vòng dây và khép kín ở bên ngoài. @sec:bsv-differential chỉ ra rằng đây là quy luật chung: các đường sức của $\mathbf{B}$ không bao giờ kết thúc.
 
 ::: check chk:bsv-biot-savart
 1. Một phần tử dòng điện hướng theo $+x$. Từ trường của nó tại một điểm trên trục $+y$ có hướng nào? Tại một điểm trên trục $+x$?

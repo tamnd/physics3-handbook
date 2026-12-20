@@ -2,14 +2,14 @@
 title: "Lab: the field of a coil and $\\mu_0$"
 ---
 
-This lab tests two results of the chapter with a home-made coil. In the first part, the magnetometer of a phone measures the field on the axis of the coil, and you compare it with @eq:bsv-loop-axis. In the second part, two equal coils on a kitchen scale pull on each other, and the force gives $\mu_0$ in the way of the old definition of the ampere in @sec:bsv-parallel-wires. @fig:bsv-lab-setup shows the two set-ups.
+This lab tests two results of the chapter with a home-made coil. In the first part, the [magnetometer]{.idx sub="of a phone"} of a phone measures the field on the axis of the coil, and you compare it with @eq:bsv-loop-axis. In the second part, two equal coils on a kitchen scale pull on each other, and the force gives $\mu_0$ in the way of the old definition of the ampere in @sec:bsv-parallel-wires. @fig:bsv-lab-setup shows the two set-ups.
 
 ::: figure fig:bsv-lab-setup {fig=e1-08-lab-setup width=1}
 (a) The field on the axis. The coil stands on its edge in a slot of cardboard, with its axis horizontal. The phone lies flat on a stack of books, with its magnetometer on the axis of the coil, and slides along a ruler. (b) The coil balance. The lower coil lies on an upside down plastic cup on the scale. The upper coil is taped under a ruler that rests on two stacks of books, with the planes of the two coils at the distance $d$. The same current goes through both coils.
 :::
 
 ::: lab lab:bsv-coil-field (The field on the axis of a coil) {kind=home kit=phone}
-*Kit.* A phone with phyphox. About \qty{15}{m} of enamelled copper wire, \qty{0.3}{mm} across, and a glass jar about \qty{9}{cm} across. Two AA cells in a holder, a power resistor of \qty{1.5}{\ohm} and at least \qty{5}{W}, a switch or a clip lead, and the multimeter. Tape, fine sandpaper, a ruler, a stack of books and a piece of cardboard.
+*Kit.* A phone with [phyphox]{.idx}. About \qty{15}{m} of [enamelled copper wire]{.idx}, \qty{0.3}{mm} across, and a glass jar about \qty{9}{cm} across. Two AA cells in a holder, a power resistor of \qty{1.5}{\ohm} and at least \qty{5}{W}, a switch or a clip lead, and the multimeter. Tape, fine sandpaper, a ruler, a stack of books and a piece of cardboard.
 
 *Steps.*
 
@@ -44,7 +44,7 @@ A simulated run of the lab, not a measurement. (a) The field on the axis of the 
 
 ## The uncertainty of $\mu_0$
 
-The slope has a standard error of 0.5 percent. Two other errors are larger. The radius $R$ is known to about \qty{0.5}{mm}, because the turns lie in a band and not on one circle: that is 1.1 percent. The multimeter reads the current to about 1 percent. These three add in squares to 1.6 percent, so the simulated run gives $\mu_0 = (1.25 \pm 0.02) \times 10^{-6}$ T m/A. The value of CODATA 2022 is $1.25663706127 \times 10^{-6}$ T m/A, inside this range.
+The slope has a standard error of 0.5 percent. Two other errors are larger. The radius $R$ is known to about \qty{0.5}{mm}, because the turns lie in a band and not on one circle: that is 1.1 percent. The multimeter reads the current to about 1 percent. These three add in squares to 1.6 percent, so the simulated run gives $\mu_0 = (1.25 \pm 0.02) \times 10^{-6}$ T m/A. The value of [CODATA]{.idx} 2022 is $1.25663706127 \times 10^{-6}$ T m/A, inside this range.
 
 The places where the readings scatter most tell you which error matters. Near $z = R/2$ the field falls fastest, by about \qty{8}{\mu T} for each millimetre, so an error of \qty{1}{mm} in the position of the sensor gives a large error there and a small one at the centre and far away. If your points scatter most near $z = R/2$, the position of the mark is the problem. If all your points lie a few percent above or below the curve, look at $R$ and $I$.
 

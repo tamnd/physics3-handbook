@@ -1,7 +1,7 @@
 ---
 title: Quan niệm sai
 source: content/E1-electricity-and-magnetism/05-capacitors/08-cap-misconceptions.md
-source_hash: "9c2bb34d"
+source_hash: "01da2480"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Một tụ điện đã tích điện có $+Q$ trên một bản và $-Q$ trên 
 :::
 
 ::: misconception mis:cap-dielectric-conducts (Điện môi cho một ít điện tích đi qua)
-Các điện tích của điện môi ở yên trong phân tử của chúng: chúng dịch đi hoặc quay, nhưng không có điện tích nào đi từ mặt này sang mặt kia (@sec:cap-dielectrics). Điện tích liên kết trên các mặt của một tấm điện môi là đầu mút của một chuỗi lưỡng cực nhỏ, không phải điện tích đến từ các bản. Dòng điện rò của một tụ điện thật là khuyết tật của lớp cách điện, và một màng tốt giữ được điện tích của tụ trong nhiều giờ.
+Các điện tích của điện môi ở yên trong phân tử của chúng: chúng dịch đi hoặc quay, nhưng không có điện tích nào đi từ mặt này sang mặt kia (@sec:cap-dielectrics). Điện tích liên kết trên các mặt của một tấm điện môi là đầu mút của một chuỗi lưỡng cực nhỏ, không phải điện tích đến từ các bản. [Dòng điện rò]{.idx key="tụ điện!dòng điện rò của"} của một tụ điện thật là khuyết tật của lớp cách điện, và một màng tốt giữ được điện tích của tụ trong nhiều giờ.
 :::
 
 ::: misconception mis:cap-no-charges-inside (Điện trường trong kim loại bằng không vì bên trong không có điện tích)

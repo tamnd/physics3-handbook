@@ -1,7 +1,7 @@
 ---
 title: Mạch LC và mạch RLC
 source: content/E1-electricity-and-magnetism/11-inductance-ac/04-lac-lc.md
-source_hash: "5ba5cb60"
+source_hash: "8974ea01"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Kiểm tra đơn vị của $\omega_0$: $\mathrm{H\,F} = (\mathrm{V\,s/A})(\math
 (a) Điện tích $q$ và dòng điện $I$ của một mạch LC, mỗi đại lượng chia cho giá trị lớn nhất của nó, theo $t/T$. Dòng điện sớm hơn điện tích một phần tư chu kì. (b) Năng lượng của tụ điện, $U_E$ (nét liền), và của cuộn dây, $U_B$ (nét đứt), chia cho tổng năng lượng. Chúng thay phiên nhau, và tổng của chúng không đổi.
 :::
 
-Bảng dưới đây liệt kê sự tương tự giữa mạch LC và một vật nặng gắn vào lò xo (M1, Chương 6). Mỗi dòng của cơ học trở thành một dòng của mạch điện.
+Bảng dưới đây liệt kê sự tương tự giữa mạch LC và một [vật nặng gắn vào lò xo]{.idx sub="và mạch LC"} (M1, Chương 6). Mỗi dòng của cơ học trở thành một dòng của mạch điện.
 
 | Vật nặng gắn vào lò xo | Mạch LC |
 |---|---|
@@ -56,10 +56,10 @@ $$ \omega_0 = \frac{1}{\sqrt{LC}} = \qty{3.16e6}{rad/s} , $$
 nên tần số và chu kì là
 $$ f = \frac{\omega_0}{2\pi} = \qty{503}{kHz} , $$
 $$ T = \frac{1}{f} = \qty{1.99}{\mu s} . $$
-Một máy thu thanh dò đài bằng một tụ điện thay đổi được, thường từ khoảng $\qty{30}{pF}$ tới $\qty{365}{pF}$. Với cuộn dây này, tần số khi đó đi từ $\qty{919}{kHz}$ xuống $\qty{263}{kHz}$. Tần số thay đổi theo $1/\sqrt{C}$, nên một khoảng điện dung gấp 12 lần chỉ cho một khoảng tần số gấp 3,5 lần.
+Một [máy thu thanh]{.idx sub="dò đài"} dò đài bằng một tụ điện thay đổi được, thường từ khoảng $\qty{30}{pF}$ tới $\qty{365}{pF}$. Với cuộn dây này, tần số khi đó đi từ $\qty{919}{kHz}$ xuống $\qty{263}{kHz}$. Tần số thay đổi theo $1/\sqrt{C}$, nên một khoảng điện dung gấp 12 lần chỉ cho một khoảng tần số gấp 3,5 lần.
 :::
 
-Dải sóng trung của phát thanh đi từ $\qty{531}{kHz}$ tới $\qty{1602}{kHz}$ ở châu Âu, châu Phi, châu Á và châu Úc [@itu1975]. Cuộn dây của @ex:lac-radio bỏ lỡ phần lớn dải này. Một cuộn dây $\qty{0.246}{mH}$ đặt điện dung lớn nhất, $\qty{365}{pF}$, tại $\qty{531}{kHz}$, và nó cần $\qty{40.1}{pF}$ cho $\qty{1602}{kHz}$, @fig:lac-radio-tuning. Tỉ số của hai tần số là 3,02, nên tỉ số của hai điện dung phải là bình phương của nó, 9,10.
+[Dải sóng trung]{.idx key="dải sóng trung"} của phát thanh đi từ $\qty{531}{kHz}$ tới $\qty{1602}{kHz}$ ở châu Âu, châu Phi, châu Á và châu Úc [@itu1975]. Cuộn dây của @ex:lac-radio bỏ lỡ phần lớn dải này. Một cuộn dây $\qty{0.246}{mH}$ đặt điện dung lớn nhất, $\qty{365}{pF}$, tại $\qty{531}{kHz}$, và nó cần $\qty{40.1}{pF}$ cho $\qty{1602}{kHz}$, @fig:lac-radio-tuning. Tỉ số của hai tần số là 3,02, nên tỉ số của hai điện dung phải là bình phương của nó, 9,10.
 
 ::: figure fig:lac-radio-tuning {fig=e1-11-radio-tuning width=0.8}
 Tần số $f = 1/(2\pi\sqrt{LC})$ của một mạch LC theo $C$, với một cuộn dây $\qty{1.0}{mH}$ (nét đứt) và $\qty{0.246}{mH}$ (nét liền). Dải tô màu là dải sóng trung, $\qty{531}{kHz}$ tới $\qty{1602}{kHz}$. Với $\qty{0.246}{mH}$, một tụ điện từ $\qty{40.1}{pF}$ tới $\qty{365}{pF}$ phủ hết dải này.
@@ -72,19 +72,19 @@ Mọi cuộn dây thật đều có điện trở của dây quấn, và điện
 ::: derivation der:lac-rlc-free (Mạch RLC tự do)
 Điện trở thêm điện áp $RI = R\,\mathrm{d}q/\mathrm{d}t$ vào vòng mạch của @eq:lac-lc-ode:
 $$ L\frac{\mathrm{d}^2q}{\mathrm{d}t^2} + R\frac{\mathrm{d}q}{\mathrm{d}t} + \frac{q}{C} = 0 . $$ {#eq:lac-rlc-ode}
-Chia cho $L$, và viết hệ số tắt dần
+Chia cho $L$, và viết [hệ số tắt dần]{.idx}
 $$ \gamma = \frac{R}{2L} , $$ {#eq:lac-gamma}
 và $\omega_0 = 1/\sqrt{LC}$. Phương trình trở thành $\ddot{q} + 2\gamma\dot{q} + \omega_0^2q = 0$. Nó là phương trình tuyến tính với hệ số hằng, nên thử $q = e^{st}$ (math3:N4, Chương 2). Mỗi lần lấy đạo hàm cho một thừa số $s$, nên $s^2 + 2\gamma s + \omega_0^2 = 0$, và
 $$ s = -\gamma \pm \sqrt{\gamma^2 - \omega_0^2} . $$ {#eq:lac-rlc-roots}
 Tổng của hai hàm mũ, mỗi hàm nhân với một hằng số, là nghiệm tổng quát. Có ba trường hợp.
 
-Tắt dần yếu, $\gamma < \omega_0$. Căn bậc hai là số ảo, và $s = -\gamma \pm i\omega_\mathrm{d}$ với $\omega_\mathrm{d} = \sqrt{\omega_0^2 - \gamma^2}$. Với $e^{i\theta} = \cos\theta + i\sin\theta$ (math3:N1, Chương 16), các nghiệm thực là
+[Tắt dần yếu]{.idx key="tắt dần yếu"}, $\gamma < \omega_0$. Căn bậc hai là số ảo, và $s = -\gamma \pm i\omega_\mathrm{d}$ với $\omega_\mathrm{d} = \sqrt{\omega_0^2 - \gamma^2}$. Với $e^{i\theta} = \cos\theta + i\sin\theta$ (math3:N1, Chương 16), các nghiệm thực là
 $$ q = q_0e^{-\gamma t}\cos(\omega_\mathrm{d}t + \varphi) , $$
 một dao động có biên độ giảm theo $e^{-\gamma t}$. Các hằng số $q_0$ và $\varphi$ được xác định từ điện tích và dòng điện tại $t = 0$.
 
-Tắt dần tới hạn, $\gamma = \omega_0$. Hai giá trị của $s$ bằng nhau, và các nghiệm là $e^{-\omega_0t}$ và $te^{-\omega_0t}$. Điện tích trở về không mà không dao động.
+[Tắt dần tới hạn]{.idx key="tắt dần tới hạn"}, $\gamma = \omega_0$. Hai giá trị của $s$ bằng nhau, và các nghiệm là $e^{-\omega_0t}$ và $te^{-\omega_0t}$. Điện tích trở về không mà không dao động.
 
-Tắt dần mạnh, $\gamma > \omega_0$. Cả hai giá trị của $s$ đều thực và âm. Điện tích trườn dần về không mà không dao động, với tốc độ chậm hơn $\gamma - \sqrt{\gamma^2 - \omega_0^2}$.
+[Tắt dần mạnh]{.idx key="tắt dần mạnh"}, $\gamma > \omega_0$. Cả hai giá trị của $s$ đều thực và âm. Điện tích trườn dần về không mà không dao động, với tốc độ chậm hơn $\gamma - \sqrt{\gamma^2 - \omega_0^2}$.
 :::
 
 @fig:lac-rlc-regimes vẽ ba trường hợp. Trường hợp tới hạn trở về nhanh nhất mà không vượt quá. Nó cần $\gamma = \omega_0$, nên $R = 2\sqrt{L/C}$. Một điện trở lớn hơn cho sự trườn về chậm hơn, không nhanh hơn: khi $\gamma$ lớn, tốc độ chậm gần bằng $\omega_0^2/(2\gamma)$, giảm khi $R$ tăng. @fig:lac-roots vẽ hai giá trị của $s$ trong mặt phẳng phức khi $R$ tăng.
@@ -99,7 +99,7 @@ Hai giá trị của $s$ trong @eq:lac-rlc-roots trên mặt phẳng phức, the
 
 ## Hệ số phẩm chất
 
-Một mạch cộng hưởng tốt dao động nhiều lần trước khi dao động tắt hẳn. Một con số đo điều này. Hệ số phẩm chất của một mạch RLC nối tiếp là
+Một mạch cộng hưởng tốt dao động nhiều lần trước khi dao động tắt hẳn. Một con số đo điều này. [Hệ số phẩm chất]{.idx key="hệ số phẩm chất!của mạch RLC"} của một mạch RLC nối tiếp là
 $$ Q = \frac{\omega_0}{2\gamma} = \frac{\omega_0L}{R} . $$ {#eq:lac-q}
 Nó là một số thuần tuý. @sec:dmp-energy-q định nghĩa hệ số phẩm chất của mọi vật dao động tắt dần bằng @eq:dmp-q. Ở đó $\gamma$ là tốc độ giảm của năng lượng, gấp đôi $\gamma$ của mạch điện, nên hai dạng này trùng nhau.
 

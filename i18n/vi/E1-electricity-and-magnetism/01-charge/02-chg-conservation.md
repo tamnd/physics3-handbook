@@ -1,7 +1,7 @@
 ---
 title: Điện tích được bảo toàn và có đơn vị nhỏ nhất
 source: content/E1-electricity-and-magnetism/01-charge/02-chg-conservation.md
-source_hash: "f39b3bb7"
+source_hash: "c0ad8de2"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ Cọ một quả bóng bay lên tóc, rồi đưa quả bóng lại gần tóc n
 ## Sự bảo toàn
 
 ::: law law:chg-conservation (Bảo toàn điện tích) {lean="none: một định luật thực nghiệm; bằng chứng là các thí nghiệm của mục này"}
-Trong một hệ cô lập, tổng điện tích, tức là tổng của mọi điện tích dương và âm, không thay đổi. Điện tích có thể đi từ vật này sang vật khác, và một điện tích dương cùng một điện tích âm có thể cùng xuất hiện hoặc cùng biến mất, nhưng tổng vẫn giữ nguyên.
+Trong một [hệ cô lập]{.idx}, tổng điện tích, tức là tổng của mọi điện tích dương và âm, không thay đổi. Điện tích có thể đi từ vật này sang vật khác, và một điện tích dương cùng một điện tích âm có thể cùng xuất hiện hoặc cùng biến mất, nhưng tổng vẫn giữ nguyên.
 :::
 
 Đây là **định luật bảo toàn điện tích**. Nó mạnh hơn phát biểu "cọ xát không tạo ra điện tích". Nó đúng trong mọi quá trình mà các nhà vật lí đã quan sát, kể cả trong các quá trình tạo ra và huỷ các hạt. @fig:chg-pair-beta cho thấy hai quá trình như vậy.
@@ -20,7 +20,7 @@ Trong một hệ cô lập, tổng điện tích, tức là tổng của mọi �
 Hai phép thử sự bảo toàn điện tích. (a) Một tia gamma không mang điện tạo ra một electron và một positron ở gần một hạt nhân. Trong từ trường, vết của chúng cong theo hai hướng ngược nhau, vì điện tích của chúng là $-e$ và $+e$. (b) Một neutron tự do phân rã thành một proton, một electron và một phản neutrino. Trong cả hai trường hợp, tổng điện tích bằng không trước và sau quá trình.
 :::
 
-Một tia gamma, tức là một photon không mang điện, có thể biến thành một electron và một positron. Electron có điện tích $-e$ và positron có điện tích $+e$, nên tổng bằng không cả trước và sau. Một neutron tự do, không mang điện, sống trung bình khoảng một phần tư giờ rồi phân rã thành một proton ($+e$), một electron ($-e$) và một phản neutrino (không mang điện). Tổng lại bằng không. Một quá trình vi phạm sự bảo toàn điện tích sẽ là, chẳng hạn, một electron phân rã thành các hạt không mang điện. Máy dò Borexino theo dõi các electron trong hàng tấn chất lỏng suốt nhiều năm và không thấy phân rã nào như vậy. Nếu electron có phân rã, thời gian sống trung bình của nó dài hơn $\qty{6.6e28}{yr}$ [@agostini2015], khoảng $5 \times 10^{18}$ lần tuổi của vũ trụ.
+Một tia gamma, tức là một photon không mang điện, có thể biến thành một electron và một positron. Electron có điện tích $-e$ và positron có điện tích $+e$, nên tổng bằng không cả trước và sau. Một neutron tự do, không mang điện, sống trung bình khoảng một phần tư giờ rồi phân rã thành một proton ($+e$), một electron ($-e$) và một phản neutrino (không mang điện). Tổng lại bằng không. Một quá trình vi phạm sự bảo toàn điện tích sẽ là, chẳng hạn, một electron phân rã thành các hạt không mang điện. [Máy dò Borexino]{.idx key="Borexino"} theo dõi các electron trong hàng tấn chất lỏng suốt nhiều năm và không thấy phân rã nào như vậy. Nếu electron có phân rã, thời gian sống trung bình của nó dài hơn $\qty{6.6e28}{yr}$ [@agostini2015], khoảng $5 \times 10^{18}$ lần tuổi của vũ trụ.
 
 ## Điện tích có đơn vị nhỏ nhất
 
@@ -32,9 +32,9 @@ $$ {#eq:chg-quantization}
 
 Đây là **sự lượng tử hoá điện tích**. Từ năm 2019, SI cố định chính xác giá trị của $e$, $e = \const[full]{e}$, và định nghĩa coulomb từ giá trị đó. Khi đó một coulomb là điện tích của khoảng $6{,}24 \times 10^{18}$ proton.
 
-Quark, thành phần của proton và neutron, có điện tích $\pm e/3$ và $\pm 2e/3$. Nhưng quark luôn liên kết thành nhóm có tổng điện tích là một bội số nguyên của $e$, và chưa thí nghiệm nào tìm thấy một quark tự do. Với một vật làm từ vật chất thông thường, @eq:chg-quantization nghiệm đúng.
+[Quark]{.idx key="quark"}, thành phần của proton và neutron, có điện tích $\pm e/3$ và $\pm 2e/3$. Nhưng quark luôn liên kết thành nhóm có tổng điện tích là một bội số nguyên của $e$, và chưa thí nghiệm nào tìm thấy một quark tự do. Với một vật làm từ vật chất thông thường, @eq:chg-quantization nghiệm đúng.
 
-Điện tích của proton và của electron bằng nhau đến mức nào? Nếu chúng khác nhau một phần nhỏ, một chất khí gồm các nguyên tử trung hoà sẽ mang điện, và chất khí sẽ tự đẩy mình giãn ra. Các thí nghiệm với chất khí trong một hộp cộng hưởng âm cho thấy tổng điện tích của proton và electron nhỏ hơn khoảng $10^{-21} e$ [@bressi2011]. Một chùm neutron chậm không bị lệch trong một điện trường mạnh, nên điện tích của neutron cũng bằng không với độ chính xác khoảng $10^{-21} e$ [@baumann1988]. Vật chất thông thường trung hoà với độ chính xác đó, và điều này giải thích vì sao lực hấp dẫn, chứ không phải lực điện, chi phối chuyển động của các hành tinh (@sec:chg-coulomb-law).
+Điện tích của proton và của electron bằng nhau đến mức nào? Nếu chúng khác nhau một phần nhỏ, một chất khí gồm các nguyên tử trung hoà sẽ mang điện, và chất khí sẽ tự đẩy mình giãn ra. Các thí nghiệm với chất khí trong một hộp cộng hưởng âm cho thấy tổng điện tích của proton và electron nhỏ hơn khoảng $10^{-21} e$ [@bressi2011]. Một chùm neutron chậm không bị lệch trong một điện trường mạnh, nên [điện tích của neutron]{.idx key="neutron!điện tích của"} cũng bằng không với độ chính xác khoảng $10^{-21} e$ [@baumann1988]. Vật chất thông thường trung hoà với độ chính xác đó, và điều này giải thích vì sao lực hấp dẫn, chứ không phải lực điện, chi phối chuyển động của các hành tinh (@sec:chg-coulomb-law).
 
 ::: example ex:chg-electrons-count (Các electron trên một quả bóng bay)
 Một quả bóng bay nhận điện tích $q = -\qty{100}{nC}$ từ tóc của bạn. Có bao nhiêu electron đã di chuyển?
@@ -62,7 +62,7 @@ Các proton mang cùng điện tích đó với dấu cộng. Mười triệu co
 
 ## Các giọt dầu của Millikan
 
-Làm sao chúng ta biết điện tích có đơn vị nhỏ nhất, và đơn vị đó lớn bao nhiêu? Từ năm 1909 đến năm 1913, Robert Millikan đo điện tích của từng giọt dầu nhỏ xíu [@millikan1913]. @fig:chg-millikan-apparatus cho thấy bố trí thí nghiệm của ông.
+Làm sao chúng ta biết điện tích có đơn vị nhỏ nhất, và đơn vị đó lớn bao nhiêu? Từ năm 1909 đến năm 1913, [Robert Millikan]{.idx key="Millikan, Robert"} đo điện tích của từng [giọt dầu]{.idx key="thí nghiệm giọt dầu"} nhỏ xíu [@millikan1913]. @fig:chg-millikan-apparatus cho thấy bố trí thí nghiệm của ông.
 
 ::: figure fig:chg-millikan-apparatus {fig=e1-01-millikan-apparatus width=1 interactive=millikan-drop alt="A cross-section of the Millikan apparatus. An atomizer sprays oil drops into a chamber above two horizontal brass plates, 16 mm apart. A few drops fall through a small hole in the upper plate. A lamp lights the space between the plates from the side, and a microscope looks at it from the front, with two cross-hairs about one centimetre apart. A battery of about 3400 volts connects to the plates through a switch. An X-ray tube to the side can make ions in the air between the plates."}
 Dụng cụ của Millikan, vẽ đơn giản hoá từ hình vẽ của ông. Các giọt từ bình phun rơi qua một lỗ ở bản trên. Đèn làm mỗi giọt thành một điểm sáng trong kính hiển vi. Khi khoá ngắt, giọt rơi xuống; khi hai bản ở hiệu điện thế khoảng $\qty{3400}{V}$, giọt đi lên. Tia X thỉnh thoảng làm thay đổi điện tích của giọt. Hai bản cách nhau $\qty{16.00}{mm}$.
@@ -70,7 +70,7 @@ Dụng cụ của Millikan, vẽ đơn giản hoá từ hình vẽ của ông. C
 
 Một bình phun tạo ra một làn sương dầu mịn phía trên hai bản kim loại nằm ngang. Vài giọt rơi qua một lỗ nhỏ vào khoảng giữa hai bản, và việc phun làm một số giọt tích điện. Millikan quan sát một giọt qua kính hiển vi và bấm giờ bằng đồng hồ bấm giây khi giọt đi giữa hai sợi chữ thập cách nhau khoảng $\qty{1}{cm}$. Khi không có hiệu điện thế trên hai bản, giọt rơi xuống. Với hiệu điện thế $V$ giữa hai bản cách nhau $d$, một giọt có điện tích $q$ chịu một lực điện hướng lên $qV/d$ (Chương 2 và 4 cho thấy vì sao), và một giọt mang điện âm đi lên. Millikan cho cùng một giọt rơi xuống rồi đi lên hết lần này đến lần khác, trong nhiều giờ.
 
-Một giọt nhỏ xíu đạt tốc độ không đổi gần như ngay lập tức, vì lực cản của không khí tăng theo tốc độ. Với một quả cầu nhỏ bán kính $a$ trong không khí có độ nhớt $\eta$, lực cản ở tốc độ $v$ là $6\pi\eta a v$ (định luật Stokes). @fig:chg-drop-forces cho thấy các lực.
+Một giọt nhỏ xíu đạt tốc độ không đổi gần như ngay lập tức, vì lực cản của không khí tăng theo tốc độ. Với một quả cầu nhỏ bán kính $a$ trong không khí có độ nhớt $\eta$, lực cản ở tốc độ $v$ là $6\pi\eta a v$ ([định luật Stokes]{.idx}). @fig:chg-drop-forces cho thấy các lực.
 
 ::: figure fig:chg-drop-forces {fig=e1-01-drop-forces width=1 alt="Two free-body diagrams of an oil drop. In the first, the drop falls at speed v1: the weight mg points down and the drag 6 pi eta a v1 points up, with equal lengths. In the second, the drop rises at speed v2: the electric force qV/d points up; the weight mg and the drag 6 pi eta a v2 both point down, and the up arrow equals the two down arrows together."}
 Các lực tác dụng lên một giọt. (a) Rơi xuống khi hai bản không có điện: lực cản cân bằng trọng lượng. (b) Đi lên khi hai bản có điện: lực điện cân bằng trọng lượng và lực cản, lúc này hướng xuống. Ở tốc độ không đổi, hợp lực bằng không trong cả hai trường hợp.
@@ -104,7 +104,7 @@ $$
 a = \sqrt{\frac{9 \eta v_1}{2 \rho g}}.
 $$ {#eq:chg-drop-radius}
 
-Khi đó $q$ trong @eq:chg-drop-charge tỉ lệ với $\eta a$, và $a$ tỉ lệ với $\eta^{1/2}$, nên $q$ tỉ lệ với $\eta^{3/2}$. Giá trị của $e$ phụ thuộc vào độ nhớt của không khí. Hãy nhớ điều này cho phần sau.
+Khi đó $q$ trong @eq:chg-drop-charge tỉ lệ với $\eta a$, và $a$ tỉ lệ với $\eta^{1/2}$, nên $q$ tỉ lệ với $\eta^{3/2}$. Giá trị của $e$ phụ thuộc vào [độ nhớt của không khí]{.idx key="độ nhớt!của không khí"}. Hãy nhớ điều này cho phần sau.
 
 ## Bảng XX: giá trị của e
 
@@ -130,7 +130,7 @@ với độ bất định thống kê 0,07 phần trăm. Độ phân tán của 
 Bảng XX của Millikan: 58 giọt trong 60 ngày [@millikan1913], theo đơn vị SI. (a) Điện tích biểu kiến, dưới dạng $e_1^{2/3}$, theo $1/(pa)$, cùng đường thẳng khớp. Đường thẳng cắt $1/(pa) = 0$ tại $e^{2/3}$. Thanh sai số là độ phân tán của các điểm quanh đường thẳng, như nhau cho mọi giọt, vì Millikan không cho độ bất định của từng giọt. (b) Các phần dư: các điểm trừ đi đường thẳng.
 :::
 
-Giá trị SI là $e = \const[full]{e}$. Giá trị của Millikan thấp hơn 0,6 phần trăm, gấp ba lần độ bất định mà ông công bố. @fig:chg-millikan-hist cho thấy sai số không nằm ở đâu. 58 giọt phân tán 0,3 phần trăm, nên giá trị trung bình của chúng có độ bất định thống kê chỉ 0,04 phần trăm. Một sai số chung cho mọi giọt không hiện ra trong độ phân tán. Ở đây đó là độ nhớt của không khí. Năm 1935, Kellström đo lại độ nhớt và thấy nó lớn hơn khoảng 0,4 phần trăm so với giá trị Millikan đã dùng [@kellstrom1935]. Vì $e$ tỉ lệ với $\eta^{3/2}$, một giá trị $\eta$ lớn hơn 0,4 phần trăm làm $e$ tăng 0,6 phần trăm, và khi đó số liệu của Millikan khớp với giá trị hiện đại. Một thí nghiệm cẩn thận có thể sai ở một đại lượng đầu vào, và chỉ một phép đo thứ hai, độc lập, mới phát hiện ra.
+Giá trị SI là $e = \const[full]{e}$. Giá trị của Millikan thấp hơn 0,6 phần trăm, gấp ba lần độ bất định mà ông công bố. @fig:chg-millikan-hist cho thấy sai số không nằm ở đâu. 58 giọt phân tán 0,3 phần trăm, nên giá trị trung bình của chúng có độ bất định thống kê chỉ 0,04 phần trăm. Một sai số chung cho mọi giọt không hiện ra trong độ phân tán. Ở đây đó là độ nhớt của không khí. Năm 1935, [Kellström]{.idx key="Kellström, G."} đo lại độ nhớt và thấy nó lớn hơn khoảng 0,4 phần trăm so với giá trị Millikan đã dùng [@kellstrom1935]. Vì $e$ tỉ lệ với $\eta^{3/2}$, một giá trị $\eta$ lớn hơn 0,4 phần trăm làm $e$ tăng 0,6 phần trăm, và khi đó số liệu của Millikan khớp với giá trị hiện đại. Một thí nghiệm cẩn thận có thể sai ở một đại lượng đầu vào, và chỉ một phép đo thứ hai, độc lập, mới phát hiện ra.
 
 ::: figure fig:chg-millikan-hist {fig=e1-01-millikan-hist width=1 alt="A histogram of the charge e of the 58 drops of Table XX after Millikan's correction, in units of 10 to the minus 19 coulomb, from 1.58 to 1.61. The bars form a narrow peak near 1.595. A vertical line marks the mean of the drops, and a second vertical line at 1.602 marks the exact SI value, to the right of all but five drops."}
 Các giá trị $e$ từ 58 giọt của Bảng XX, mỗi giá trị đã hiệu chỉnh bằng $b$ của Millikan. Các giọt phân tán 0,3 phần trăm quanh giá trị trung bình. Giá trị SI của $e$ (đường bên phải) nằm cao hơn giá trị trung bình 0,5 phần trăm, ngoài gần như mọi giọt: các giọt có chung một sai số mà độ phân tán không cho thấy.

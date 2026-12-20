@@ -1,19 +1,19 @@
 ---
 title: "Thực hành: máy biến áp đinh sắt và cộng hưởng LC"
 source: content/E1-electricity-and-magnetism/11-inductance-ac/07-lac-transformer-lab.md
-source_hash: "29f1959f"
+source_hash: "17a48e38"
 translator: agent
 reviewed_by: ""
 ---
 
-Bài thực hành này kiểm tra hai kết quả của chương với hai cuộn dây quấn trên một cây đinh sắt. Trong phần thứ nhất, điện thoại phát một âm vào một cuộn, và bạn so sánh điện áp của cuộn kia với tỉ số vòng dây của máy biến áp lí tưởng, @eq:far-transformer. Trong phần thứ hai, một cuộn dây và một tụ điện mắc song song chọn ra một tần số của âm, và bạn so sánh nó với $1/\sqrt{LC}$. @fig:lac-lab-setup cho thấy hai cách bố trí. Bạn cần bộ dụng cụ chế tạo cho các cuộn dây và đồng hồ vạn năng, và điện thoại làm nguồn. Bài này không có phiên bản chỉ dùng bộ dụng cụ điện thoại.
+Bài thực hành này kiểm tra hai kết quả của chương với hai cuộn dây quấn trên một cây [đinh sắt]{.idx sub="máy biến áp trên"}. Trong phần thứ nhất, điện thoại phát một âm vào một cuộn, và bạn so sánh điện áp của cuộn kia với tỉ số vòng dây của máy biến áp lí tưởng, @eq:far-transformer. Trong phần thứ hai, một cuộn dây và một tụ điện mắc song song chọn ra một tần số của âm, và bạn so sánh nó với $1/\sqrt{LC}$. @fig:lac-lab-setup cho thấy hai cách bố trí. Bạn cần bộ dụng cụ chế tạo cho các cuộn dây và đồng hồ vạn năng, và điện thoại làm nguồn. Bài này không có phiên bản chỉ dùng bộ dụng cụ điện thoại.
 
 ::: figure fig:lac-lab-setup {fig=e1-11-lab-setup width=1}
 (a) Máy biến áp đinh sắt. Cây đinh và chiều dài của các cuộn dây đúng tỉ lệ, nhưng các lớp dây quấn được vẽ dày hơn thực tế. Cuộn sơ cấp 200 vòng là một lớp trên $\qty{7}{cm}$ của cây đinh. Cuộn thứ cấp 400 vòng gồm hai lớp quấn bên trên, với các đầu ra ở vòng 50, 100 và 200. Điện thoại cấp điện cho cuộn sơ cấp qua $R_\mathrm{s} = \qty{33}{\Omega}$, và đồng hồ vạn năng lần lượt đọc $V_R$, $V_1$ và $V_2$. (b) Mạch LC. Toàn bộ cuộn thứ cấp mắc song song với một tụ điện $C$, được cấp điện từ điện thoại qua $R_\mathrm{f} = \qty{1.0}{k\Omega}$. Đồng hồ vạn năng đọc điện áp ở hai đầu cặp này.
 :::
 
 ::: lab lab:lac-nail-transformer (Tỉ số điện áp của máy biến áp đinh sắt) {kind=home kit=maker}
-*Dụng cụ.* Một điện thoại có phyphox, để dùng bộ phát âm của nó. Một dây âm thanh có giắc $\qty{3.5}{mm}$ mà bạn có thể mở đầu kia ra, chẳng hạn một tai nghe cũ, với một bộ chuyển USB-C nếu điện thoại không có lỗ cắm tai nghe. Một cây đinh sắt dày khoảng $\qty{6}{mm}$ và dài $\qty{15}{cm}$. Khoảng $\qty{15}{m}$ dây đồng tráng men, đường kính $\qty{0.3}{mm}$. Các điện trở $\qty{33}{\Omega}$ và $\qty{1.0}{k\Omega}$, bảng mạch thử, dây kẹp và đồng hồ vạn năng. Băng dính, giấy nhám mịn và một bút đánh dấu.
+*Dụng cụ.* Một điện thoại có phyphox, để dùng [bộ phát âm]{.idx} của nó. Một dây âm thanh có giắc $\qty{3.5}{mm}$ mà bạn có thể mở đầu kia ra, chẳng hạn một tai nghe cũ, với một bộ chuyển USB-C nếu điện thoại không có lỗ cắm tai nghe. Một cây đinh sắt dày khoảng $\qty{6}{mm}$ và dài $\qty{15}{cm}$. Khoảng $\qty{15}{m}$ dây đồng tráng men, đường kính $\qty{0.3}{mm}$. Các điện trở $\qty{33}{\Omega}$ và $\qty{1.0}{k\Omega}$, bảng mạch thử, dây kẹp và đồng hồ vạn năng. Băng dính, giấy nhám mịn và một bút đánh dấu.
 
 *Các bước.*
 
@@ -62,7 +62,7 @@ và lần chạy mô phỏng cho $k = 0{,}896/0{,}938 = 0{,}955$. Số đọc $R
 Đồng hồ vạn năng đọc $V_1$ và $V_2$ trên cùng một thang. Khi đó, sai số thang đo của nó ở $\qty{400}{Hz}$ triệt tiêu trong tỉ số. Nhiều đồng hồ rẻ tiền chỉ đọc đúng điện xoay chiều đến vài trăm hertz, nên đừng dùng tần số cao hơn cho phần này. Trong bước 7 không bắt buộc, một dòng điện không đổi cho một từ thông không đổi. Khi đó định luật Faraday không cho suất điện động nào trong cuộn thứ cấp: máy biến áp cần một dòng điện biến thiên.
 
 ::: lab lab:lac-nail-lc (Cộng hưởng của một cuộn dây và một tụ điện) {kind=home kit=maker}
-*Dụng cụ.* Máy biến áp đinh sắt và dây âm thanh của phần thứ nhất. Bốn tụ điện không phân cực, loại màng hoặc điện phân lưỡng cực, khoảng $\qty{4.7}{\mu F}$, $\qty{10}{\mu F}$, $\qty{22}{\mu F}$ và $\qty{47}{\mu F}$. Điện trở $R_\mathrm{f} = \qty{1.0}{k\Omega}$, bảng mạch thử và đồng hồ vạn năng.
+*Dụng cụ.* Máy biến áp đinh sắt và dây âm thanh của phần thứ nhất. Bốn tụ điện không phân cực, loại màng hoặc [điện phân lưỡng cực]{.idx key="tụ điện!điện phân lưỡng cực"}, khoảng $\qty{4.7}{\mu F}$, $\qty{10}{\mu F}$, $\qty{22}{\mu F}$ và $\qty{47}{\mu F}$. Điện trở $R_\mathrm{f} = \qty{1.0}{k\Omega}$, bảng mạch thử và đồng hồ vạn năng.
 
 *Các bước.*
 

@@ -7,7 +7,7 @@ A plastic rod with a charge of $-\qty{10}{nC}$ carries $6 \times 10^{10}$ extra 
 ## Charge densities
 
 ::: definition def:efl-charge-density (Charge density)
-A **charge density** gives the charge per unit size of a body. On a thin rod or wire, the line density $\lambda$ is the charge per unit length, in C/m. On a thin sheet, the surface density $\sigma$ is the charge per unit area, in C/m². In a volume, the density $\rho$ is the charge per unit volume, in C/m³. A small piece of the body carries the charge
+A **charge density** gives the charge per unit size of a body. On a thin rod or wire, the [line density]{.idx key="charge density!line"} $\lambda$ is the charge per unit length, in C/m. On a thin sheet, the [surface density]{.idx key="charge density!surface"} $\sigma$ is the charge per unit area, in C/m². In a volume, the density $\rho$ is the charge per unit volume, in C/m³. A small piece of the body carries the charge
 <!-- phb:allow U003 rho is the volume density of charge, in C/m^3, and dV is the element of volume -->
 $$ \mathrm{d}q = \lambda\,\mathrm{d}l , \qquad \mathrm{d}q = \sigma\,\mathrm{d}A , \qquad \mathrm{d}q = \rho\,\mathrm{d}V . $$ {#eq:efl-charge-element}
 :::
@@ -42,7 +42,7 @@ $$ E_x = k\lambda x \left[\frac{y}{x^2\sqrt{x^2 + y^2}}\right]_{-L/2}^{L/2} = \f
 
 Step 5 checks the result. Far from the rod, at $x \gg L$, the square root is close to $x$, and $E \approx kQ/x^2$: the rod looks like a point charge, as it must. Close to the rod, at $x \ll L$, the square root is close to $L/2$, and
 $$ E \approx \frac{2k\lambda}{x} . $$ {#eq:efl-line}
-This is the field of an infinite line of charge. It falls only as $1/x$: as you move away, the field of each piece falls, but more of the line is at a small angle to the bisector and adds to the field. Close to a long rod, the far ends hardly matter, and the rod acts as if it had no ends.
+This is the field of an [infinite line of charge]{.idx key="line of charge!infinite"}. It falls only as $1/x$: as you move away, the field of each piece falls, but more of the line is at a small angle to the bisector and adds to the field. Close to a long rod, the far ends hardly matter, and the rod acts as if it had no ends.
 
 ::: example ex:efl-rod (A charged rod)
 A plastic rod \qty{20}{cm} long carries 10 nC, spread evenly. Find the field \qty{5.0}{cm} from its middle, on its bisector, and compare it with the two limits.
@@ -60,7 +60,7 @@ The field of a rod on its bisector, in units of $kQ/L^2$, against $x/L$ on log-l
 
 ## A ring
 
-A thin ring of radius $R$ carries the charge $Q$, spread evenly. We want the field at P on its axis, at the distance $z$ from its centre (@fig:efl-ring-axis).
+A thin [ring]{.idx key="ring of charge"} of radius $R$ carries the charge $Q$, spread evenly. We want the field at P on its axis, at the distance $z$ from its centre (@fig:efl-ring-axis).
 
 ::: figure fig:efl-ring-axis {fig=e1-02-ring-axis width=0.8}
 A ring of radius $R$ seen at a slant, and the point P on its axis. The pieces of the ring at the top and at the bottom give fields $\mathrm{d}\mathbf{E}$ at the same angle $\alpha$ to the axis. Their parts across the axis cancel, and their parts along the axis add.
@@ -88,7 +88,7 @@ The point charge gives $kQ/z^2 = \qty{9.0e3}{N/C}$. At $z = 2R$ the ring gives 0
 
 ## A disc and a plane
 
-A thin disc of radius $R$ carries a charge spread evenly with the surface density $\sigma$. Cut the disc into thin rings, as in @fig:efl-disc-rings, and add the fields of the rings with @eq:efl-ring.
+A thin [disc]{.idx key="disc of charge"} of radius $R$ carries a charge spread evenly with the surface density $\sigma$. Cut the disc into thin rings, as in @fig:efl-disc-rings, and add the fields of the rings with @eq:efl-ring.
 
 ::: figure fig:efl-disc-rings {fig=e1-02-disc-rings width=0.8}
 A disc cut into thin rings. The ring of radius $s$ and width $\mathrm{d}s$ carries $\mathrm{d}q = \sigma\,2\pi s\,\mathrm{d}s$, and it gives the field $\mathrm{d}E_z$ of a ring at P on the axis.
@@ -105,7 +105,7 @@ $$ E_z = \frac{\sigma}{2\varepsilon_0}\left(1 - \frac{z}{\sqrt{z^2 + R^2}}\right
 
 Check the limits. Far away, at $z \gg R$, write $z/\sqrt{z^2 + R^2} = (1 + R^2/z^2)^{-1/2} \approx 1 - R^2/(2z^2)$. Then $E_z \approx \sigma R^2/(4\varepsilon_0 z^2) = k\,\sigma\pi R^2/z^2 = kQ/z^2$, the field of a point charge $Q = \sigma\pi R^2$. Close to the disc, or for a disc so large that $R \gg z$, the fraction $z/\sqrt{z^2 + R^2}$ goes to zero, and
 $$ E = \frac{\sigma}{2\varepsilon_0} . $$ {#eq:efl-plane}
-This is the field of an infinite plane of charge. It does not depend on the distance from the plane at all (@fig:efl-disc-field). As you move away from the plane, the field of each piece falls, but a larger part of the plane is at a small angle to the axis and pushes along it. For the plane the two effects cancel.
+This is the field of an [infinite plane of charge]{.idx key="plane of charge!infinite"}. It does not depend on the distance from the plane at all (@fig:efl-disc-field). As you move away from the plane, the field of each piece falls, but a larger part of the plane is at a small angle to the axis and pushes along it. For the plane the two effects cancel.
 
 ::: figure fig:efl-disc-field {fig=e1-02-disc-field width=0.8}
 The field on the axis of a disc, in units of $\sigma/2\varepsilon_0$, against $z/R$. Near the disc it is close to the field of an infinite plane (dashed); far away, close to the field $kQ/z^2$ of a point charge (dotted). At $z = R/10$ it is 0.900 of the plane value.
@@ -121,7 +121,7 @@ $$ \frac{\sigma}{2\varepsilon_0} = \frac{3.18 \times 10^{-7}}{2 \times 8.85 \tim
 At $z = \qty{1.0}{cm} = R/10$, the bracket of @eq:efl-disc is $1 - 0.1/\sqrt{1.01} = 0.900$, so $E_z = \qty{1.62e4}{N/C}$. The plane formula gives 11 % too much. Even at a tenth of the radius, the edge of the disc matters: the part of the plane beyond the edge would give a tenth of the field of the plane.
 :::
 
-Put a second plane with the density $-\sigma$ parallel to the first (@fig:efl-plane, b). Between the planes the two fields point the same way, from the positive to the negative plane, and they add to $\sigma/\varepsilon_0$. Outside they point opposite ways and cancel. Two large parallel plates with opposite charges give a strong field between them, the same at every point, and almost no field outside. This is the capacitor of Chapter 5, and the deflection plates of a cathode-ray tube later in this chapter.
+Put a second plane with the density $-\sigma$ parallel to the first (@fig:efl-plane, b). Between the planes the two fields point the same way, from the positive to the negative plane, and they add to $\sigma/\varepsilon_0$. Outside they point opposite ways and cancel. Two large parallel plates with opposite charges give a strong field between them, the same at every point, and almost no field outside. This is the [capacitor]{.idx} of Chapter 5, and the deflection plates of a [cathode-ray tube]{.idx} later in this chapter.
 
 ::: figure fig:efl-plane {fig=e1-02-plane width=0.8}
 (a) An infinite plane with the density $\sigma$, seen edge on. The field lines leave it at right angles on both sides, evenly spaced at every distance: $E = \sigma/2\varepsilon_0$ on each side. (b) Two planes with $+\sigma$ and $-\sigma$: the field is $\sigma/\varepsilon_0$ between them and zero outside.

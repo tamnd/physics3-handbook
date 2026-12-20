@@ -1,7 +1,7 @@
 ---
 title: Năng lượng từ trường
 source: content/E1-electricity-and-magnetism/11-inductance-ac/03-lac-energy.md
-source_hash: "c40eaaa6"
+source_hash: "780b6668"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Năng lượng chỉ phụ thuộc vào dòng điện ở cuối, không phụ t
 Công suất trong mạch RL của @fig:lac-lr-circuit khi dòng điện tăng, theo đơn vị $\mathcal{E}I_\mathrm{f}$. Pin cung cấp $\mathcal{E}I$ (nét liền) và điện trở nhận $I^2R$ (nét đứt). Diện tích tô màu giữa hai đường cong là năng lượng đi vào cuộn dây, $\tfrac12 LI_\mathrm{f}^2$.
 :::
 
-@eq:lac-inductor-energy có dạng của động năng $\tfrac12 mv^2$ trong M1 Cơ học, với $L$ thay cho khối lượng và $I$ thay cho tốc độ. Sự tương tự còn đi xa hơn. Một vật có khối lượng chống lại sự thay đổi tốc độ của nó, và một cuộn dây chống lại sự thay đổi dòng điện của nó. Một vật đang chuyển động tiếp tục chuyển động khi không có lực, và một dòng điện trong một cuộn dây không có điện trở tiếp tục chạy khi không có nguồn. @sec:lac-lc dùng sự tương tự này.
+@eq:lac-inductor-energy có dạng của [động năng]{.idx sub="tương tự với cuộn dây"} $\tfrac12 mv^2$ trong M1 Cơ học, với $L$ thay cho khối lượng và $I$ thay cho tốc độ. Sự tương tự còn đi xa hơn. Một vật có khối lượng chống lại sự thay đổi tốc độ của nó, và một cuộn dây chống lại sự thay đổi dòng điện của nó. Một vật đang chuyển động tiếp tục chuyển động khi không có lực, và một dòng điện trong một cuộn dây không có điện trở tiếp tục chạy khi không có nguồn. @sec:lac-lc dùng sự tương tự này.
 
 ## Năng lượng nằm trong từ trường
 
@@ -56,11 +56,11 @@ Từ trường tích trữ năng lượng trên một đơn vị thể tích l�
 :::
 
 ::: estimate est:lac-mri (Năng lượng của một nam châm MRI)
-Một máy chụp cộng hưởng từ (MRI) trong bệnh viện có một cuộn dây siêu dẫn với từ trường khoảng $B = \qty{3.0}{T}$. Coi từ trường là đều trong một hình trụ bán kính $r = \qty{0.50}{m}$ và chiều dài $\ell = \qty{1.6}{m}$. Năng lượng của từ trường là
+Một [máy chụp cộng hưởng từ]{.idx key="nam châm MRI!năng lượng của"} (MRI) trong bệnh viện có một cuộn dây siêu dẫn với từ trường khoảng $B = \qty{3.0}{T}$. Coi từ trường là đều trong một hình trụ bán kính $r = \qty{0.50}{m}$ và chiều dài $\ell = \qty{1.6}{m}$. Năng lượng của từ trường là
 $$ U = \frac{B^2}{2\mu_0}\,\pi r^2\ell \approx \qty{4.5e6}{J} . $$
 Một chiếc ô tô khối lượng $m = \qty{1500}{kg}$ có động năng này thì có tốc độ
 $$ v = \sqrt{\frac{2U}{m}} \approx \qty{80}{m/s} , $$
-khoảng 280 km/h. Cuộn dây không có điện trở, nên dòng điện chạy trong nhiều năm mà không cần nguồn. Nếu một phần của cuộn dây thôi là chất siêu dẫn, nó có điện trở, và năng lượng biến thành nhiệt trong vài giây. Cuộn dây phải được chế tạo sao cho lượng nhiệt này lan ra trên toàn bộ cuộn dây.
+khoảng 280 km/h. Cuộn dây không có điện trở, nên dòng điện chạy trong nhiều năm mà không cần nguồn. Nếu một phần của cuộn dây thôi là [chất siêu dẫn]{.idx sub="nam châm mất siêu dẫn"}, nó có điện trở, và năng lượng biến thành nhiệt trong vài giây. Cuộn dây phải được chế tạo sao cho lượng nhiệt này lan ra trên toàn bộ cuộn dây.
 :::
 
 ## Hai cuộn dây và tính đối xứng của M
@@ -88,7 +88,7 @@ Năng lượng của một trường không bao giờ âm, vì $u_B \ge 0$ tại
 $$ U = \frac12 I_1^2\left(L_1 - 2Mx + L_2x^2\right) . $$
 Biểu thức trong ngoặc nhỏ nhất tại $x = M/L_2$, nơi nó bằng $L_1 - M^2/L_2$. Giá trị này không được âm, nên
 $$ M^2 \le L_1L_2 . $$ {#eq:lac-m-bound}
-Hai cuộn dây trên cùng một vòng sắt, như trong máy biến áp lí tưởng của @sec:far-transformer, đạt tới giới hạn này. Ở đó, mỗi vòng có cùng một từ thông, và từ thông này tỉ lệ với số vòng nhân với dòng điện. Vậy $L_1$ tỉ lệ với $N_1^2$, $L_2$ với $N_2^2$ và $M$ với $N_1N_2$, với cùng một hệ số, và $M^2 = L_1L_2$.
+Hai cuộn dây trên cùng một vòng sắt, như trong [máy biến áp lí tưởng]{.idx key="máy biến áp!lí tưởng"} của @sec:far-transformer, đạt tới giới hạn này. Ở đó, mỗi vòng có cùng một từ thông, và từ thông này tỉ lệ với số vòng nhân với dòng điện. Vậy $L_1$ tỉ lệ với $N_1^2$, $L_2$ với $N_2^2$ và $M$ với $N_1N_2$, với cùng một hệ số, và $M^2 = L_1L_2$.
 
 ::: check chk:lac-energy
 1. Một cuộn dây $\qty{0.20}{H}$ có dòng điện $\qty{3.0}{A}$. Nó tích trữ bao nhiêu năng lượng?

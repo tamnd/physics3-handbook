@@ -18,7 +18,7 @@ $$ L = \frac{\Phi_B}{I} . $$ {#eq:lac-inductance}
 It depends on the shape and the size of the coil, and not on the current. Its unit is the **henry**, $\qty{1}{H} = \qty{1}{Wb/A} = \qty{1}{V s/A}$.
 :::
 
-The unit honours Joseph Henry, who saw the effect in 1832 [@henry1832]. Coils in electronics range from about $\qty{1}{\mu H}$ to about $\qty{1}{H}$. A core of iron makes the inductance of a coil much larger. It also makes the flux grow less than in proportion to the current at large currents (@sec:mmt-ferro), so then $L$ depends on $I$. In this chapter $L$ is a constant.
+The unit honours [Joseph Henry]{.idx key="Henry, Joseph"}, who saw the effect in 1832 [@henry1832]. Coils in electronics range from about $\qty{1}{\mu H}$ to about $\qty{1}{H}$. A core of iron makes the inductance of a coil much larger. It also makes the flux grow less than in proportion to the current at large currents (@sec:mmt-ferro), so then $L$ depends on $I$. In this chapter $L$ is a constant.
 
 ## The voltage of a coil
 
@@ -38,7 +38,7 @@ The sign of the voltage across a coil with the current $I$ from $a$ to $b$. (a) 
 When the current grows, the end where it goes in is at the higher potential, as at a resistor. When the current falls, that end is at the lower potential, and the coil acts as a source. A steady current, of any size, gives no voltage at all.
 
 ::: model mod:lac-ideal-inductor (The ideal inductor) {lean="none: a model of a circuit part, defined by its equation"}
-An ideal inductor is a part of a circuit with the inductance $L$, no resistance, no capacitance, and no field outside it. The voltage across it is @eq:lac-inductor-voltage. A real coil is an ideal inductor in series with the resistance $R$ of its wire. The model fails at high frequency, where the capacitance between the turns matters, and for an iron core near its largest flux.
+An ideal inductor is a part of a circuit with the inductance $L$, no resistance, no capacitance, and no field outside it. The voltage across it is @eq:lac-inductor-voltage. A real coil is an [ideal inductor]{.idx key="inductor!ideal"} in series with the resistance $R$ of its wire. The model fails at high frequency, where the capacitance between the turns matters, and for an iron core near its largest flux.
 :::
 
 @eq:lac-inductor-voltage has a strong consequence. The current in an inductor cannot jump. A jump is an infinite $\mathrm{d}I/\mathrm{d}t$, and it needs an infinite voltage. Every real source gives a finite voltage, so the current of a coil changes smoothly. This answers the first part of the question of the chapter: a coil does not resist a current, it resists a change of the current.
@@ -46,7 +46,7 @@ An ideal inductor is a part of a circuit with the inductance $L$, no resistance,
 ## The inductance of a solenoid
 
 ::: derivation der:lac-solenoid (The inductance of a long solenoid)
-A solenoid has $N$ turns on the length $\ell$, and each turn has the area $A$. When the solenoid is long, the field inside it, far from the ends, is uniform (Chapter 8):
+A [solenoid]{.idx sub="inductance of"} has $N$ turns on the length $\ell$, and each turn has the area $A$. When the solenoid is long, the field inside it, far from the ends, is uniform (Chapter 8):
 $$ B = \frac{\mu_0 N I}{\ell} . $$
 The field outside is close to zero. The flux through one turn is $BA$, and the flux through all $N$ turns is
 $$ \Phi_B = NBA = \frac{\mu_0 N^2 A}{\ell}\,I . $$
@@ -56,7 +56,7 @@ $$ L = \frac{\mu_0 N^2 A}{\ell} . $$ {#eq:lac-solenoid}
 
 The inductance grows as $N^2$. Double the turns on the same length, and the field doubles, and it passes through twice as many turns. The unit is right: $\mathrm{N/A^2}$ times $\mathrm{m^2/m}$ is $\mathrm{N\,m/A^2} = \mathrm{J/A^2}$, and $\mathrm{J/A^2} = \mathrm{V\,s/A} = \mathrm{H}$.
 
-A short coil has less inductance than @eq:lac-solenoid gives. Near its ends the field is weaker, and some lines leave through the sides of the coil and miss the last turns. In 1909 Nagaoka computed the factor for a coil wound as a thin sheet of current [@nagaoka1909]. @fig:lac-solenoid (b) shows it against the ratio of the diameter $d$ to the length $\ell$.
+A short coil has less inductance than @eq:lac-solenoid gives. Near its ends the field is weaker, and some lines leave through the sides of the coil and miss the last turns. In 1909 [Nagaoka]{.idx key="Nagaoka, Hantaro"} computed the factor for a coil wound as a thin sheet of current [@nagaoka1909]. @fig:lac-solenoid (b) shows it against the ratio of the diameter $d$ to the length $\ell$.
 
 ::: figure fig:lac-solenoid {fig=e1-11-solenoid width=1}
 (a) A solenoid of $N$ turns, of length $\ell$ and diameter $d$. (b) The Nagaoka factor: the inductance of a coil of finite length divided by @eq:lac-solenoid, against $d/\ell$ on a log scale. It is close to 1 for a long coil, 0.920 at $d/\ell = 0.2$, and 0.69 at $d/\ell = 1$.
@@ -78,7 +78,7 @@ The estimate was right. Check the unit: $\mathrm{N/A^2} \times \mathrm{m^2}/\mat
 
 ## The inductance of a toroid
 
-A toroid is a solenoid bent into a ring, as in @fig:lac-toroid. Its field lines are circles inside the ring, and it has no field outside, so the ideal inductor fits it well.
+A [toroid]{.idx sub="inductance of"} is a solenoid bent into a ring, as in @fig:lac-toroid. Its field lines are circles inside the ring, and it has no field outside, so the ideal inductor fits it well.
 
 ::: figure fig:lac-toroid {fig=e1-11-toroid width=1}
 A toroid with a rectangular cross-section. (a) Seen from above: $N$ turns wound evenly round a ring of inner radius $a$ and outer radius $b$. A field line is a circle inside the ring (dashed). (b) The cut through the ring: a rectangle from $r = a$ to $r = b$, of height $h$, with a thin strip of width $\mathrm{d}r$ at the radius $r$.

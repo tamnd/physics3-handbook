@@ -15,9 +15,9 @@ $$ V_B - V_A = -\int_A^B \mathbf{E}\cdot\mathrm{d}\mathbf{l} . $$ {#eq:pot-diffe
 
 The potential, like the field, is a property of the place, made by the other charges. It does not depend on $q_0$. Unlike the field, it is a number with no direction, so it is easier to compute and to draw. Only differences of $V$ have a meaning: we may add the same constant to $V$ everywhere, and no force changes. The choice of the point where $V = 0$ is the choice of the zero of the potential. For charges in a finite region we choose $V = 0$ far away. In a circuit we choose $V = 0$ at one wire, called the ground.
 
-The SI unit of potential is the **volt**, $\qty{1}{V} = \qty{1}{J/C}$. A potential difference is also called a voltage. The unit of the field, N/C, is the same as V/m: $\qty{1}{N/C} = \qty{1}{N m/(C m)} = \qty{1}{J/(C m)} = \qty{1}{V/m}$. From now on we give fields in V/m.
+The SI unit of potential is the **volt**, $\qty{1}{V} = \qty{1}{J/C}$. A potential difference is also called a [voltage]{.idx}. The unit of the field, N/C, is the same as V/m: $\qty{1}{N/C} = \qty{1}{N m/(C m)} = \qty{1}{J/(C m)} = \qty{1}{V/m}$. From now on we give fields in V/m.
 
-Now we can answer the question of the chapter. The "1.5 V" on a cell is the potential difference between its two terminals. Each coulomb of charge that moves through a lamp from the positive terminal to the negative terminal gets $\qty{1.5}{J}$ from the electric force, and the lamp turns it into light and heat. Inside the cell, chemical reactions push each coulomb back up to the positive terminal and give it $\qty{1.5}{J}$ again. So the number on a battery is an energy per charge. A large cell and a small cell give the same energy per coulomb, because the same chemical reaction drives both. The large cell can move more coulombs before it is flat.
+Now we can answer the question of the chapter. The "1.5 V" on a cell is the potential difference between its two terminals. Each coulomb of charge that moves through a lamp from the positive terminal to the negative terminal gets $\qty{1.5}{J}$ from the electric force, and the lamp turns it into light and heat. Inside the cell, chemical reactions push each coulomb back up to the positive terminal and give it $\qty{1.5}{J}$ again. So the number on a [battery]{.idx} is an energy per charge. A large cell and a small cell give the same energy per coulomb, because the same chemical reaction drives both. The large cell can move more coulombs before it is flat.
 
 When a charge $q$ moves from $A$ to $B$, its potential energy changes by
 $$ \Delta U = q\,(V_B - V_A) . $$ {#eq:pot-energy-change}
@@ -36,7 +36,7 @@ Energies in electronvolts on a scale of powers of ten. From the bottom: the ther
 :::
 
 ::: example ex:pot-electron-gun (An electron accelerated through 100 V)
-In an electron gun, @fig:pot-electron-gun, electrons leave a hot cathode with almost no speed. They are accelerated toward an anode that is $\qty{100}{V}$ above the cathode, and some pass through a hole in it. How fast are they? How fast would a proton be after the same potential difference, from the anode to the cathode?
+In an [electron gun]{.idx}, @fig:pot-electron-gun, electrons leave a hot cathode with almost no speed. They are accelerated toward an anode that is $\qty{100}{V}$ above the cathode, and some pass through a hole in it. How fast are they? How fast would a proton be after the same potential difference, from the anode to the cathode?
 
 The electron has the charge $-e$, and it moves from $V = 0$ to $V = \qty{100}{V}$. By @eq:pot-energy-conservation its kinetic energy grows by $e \times \qty{100}{V} = \qty{100}{eV} = \qty{1.602e-17}{J}$. Then
 $$ v = \sqrt{\frac{2K}{m_\mathrm{e}}} = \sqrt{\frac{2 \times \qty{1.602e-17}{J}}{\const[4]{m_e}}} = \qty{5.93e6}{m/s} . $$
@@ -68,7 +68,7 @@ In the simplest model of hydrogen, the electron moves on a circle of radius $a_0
 
 The potential of the proton at the distance $a_0$ is
 $$ V = \frac{ke}{a_0} = \frac{\qty{8.988e9}{N m^2/C^2} \times \const[4]{e}}{\const[4]{a_0}} = \qty{27.2}{V} . $$
-The electron has the charge $-e$, so its potential energy is $U = -e \times \qty{27.2}{V} = \qty{-27.2}{eV}$, or $\qty{-4.36e-18}{J}$. On a circle the attraction gives the centripetal force: $m_\mathrm{e}v^2/a_0 = ke^2/a_0^2$, so $K = \tfrac12 m_\mathrm{e}v^2 = ke^2/(2a_0) = -U/2 = \qty{13.6}{eV}$. The total energy is $K + U = \qty{-13.6}{eV}$. To free the electron you must give it $\qty{13.6}{eV}$, @fig:pot-hydrogen. The measured energy that frees the electron of a hydrogen atom is $\qty{13.6}{eV}$. Volume Q1 explains why this model, which is wrong in its picture of an orbit, gets the energy right.
+The electron has the charge $-e$, so its potential energy is $U = -e \times \qty{27.2}{V} = \qty{-27.2}{eV}$, or $\qty{-4.36e-18}{J}$. On a circle the attraction gives the centripetal force: $m_\mathrm{e}v^2/a_0 = ke^2/a_0^2$, so $K = \tfrac12 m_\mathrm{e}v^2 = ke^2/(2a_0) = -U/2 = \qty{13.6}{eV}$. The total energy is $K + U = \qty{-13.6}{eV}$. To free the electron you must give it $\qty{13.6}{eV}$, @fig:pot-hydrogen. The measured energy that frees the electron of a [hydrogen atom]{.idx sub="ionization energy of"} is $\qty{13.6}{eV}$. Volume Q1 explains why this model, which is wrong in its picture of an orbit, gets the energy right.
 :::
 
 ::: figure fig:pot-hydrogen {fig=e1-04-hydrogen width=0.8}
@@ -106,15 +106,15 @@ A large sphere holds a large voltage, and a sharp point holds almost none.
 :::
 
 ::: estimate est:pot-van-de-graaff (Van de Graaff generators)
-A school Van de Graaff generator has a metal dome of radius about $R = \qty{0.15}{m}$. By @eq:pot-sphere-limit it can reach
+A school [Van de Graaff generator]{.idx} has a metal dome of radius about $R = \qty{0.15}{m}$. By @eq:pot-sphere-limit it can reach
 $$ V_\mathrm{max} = \qty{3e6}{V/m} \times \qty{0.15}{m} = \qty{4.5e5}{V} , $$
 about $\qty{450}{kV}$, with the charge $Q = V_\mathrm{max}R/k = \qty{7.5}{\mu C}$ on the dome. In 1933 Robert Van de Graaff, Karl Compton and Lawrence Van Atta described a machine for $\qty{10}{MV}$ with two aluminium spheres 15 feet ($\qty{4.6}{m}$) across, for the acceleration of nuclear particles [@vandegraaff1933]. With $R = \qty{2.29}{m}$ our estimate gives $\qty{6.9}{MV}$ in dry air. Real spheres have seams and dust that break down sooner, and damp air breaks down sooner too. So the later machines were put in steel tanks filled with a gas at high pressure, which breaks down at a much higher field.
 :::
 
 ::: estimate est:pot-lightning (The voltage and the energy of lightning)
-Balloons that rise through thunderstorms carry instruments that measure the field on the way up. By @eq:pot-difference the integral of the field along the path gives the potential. Marshall and Stolzenburg found potentials from $\qty{-102}{MV}$ to $\qty{+94}{MV}$ inside storms, and differences of 20 to 130 MV between the charged layers of one storm [@marshall2001]. A flash of lightning to the ground carries about $\qty{20}{C}$ [@rakov2003]. If this charge falls through about $\qty{100}{MV}$, the energy by @eq:pot-energy-change is
+Balloons that rise through [thunderstorms]{.idx key="thunderstorm!potential in"} carry instruments that measure the field on the way up. By @eq:pot-difference the integral of the field along the path gives the potential. [Marshall]{.idx key="Marshall, Thomas C."} and [Stolzenburg]{.idx key="Stolzenburg, Maribeth"} found potentials from $\qty{-102}{MV}$ to $\qty{+94}{MV}$ inside storms, and differences of 20 to 130 MV between the charged layers of one storm [@marshall2001]. A flash of [lightning]{.idx} to the ground carries about $\qty{20}{C}$ [@rakov2003]. If this charge falls through about $\qty{100}{MV}$, the energy by @eq:pot-energy-change is
 $$ |\Delta U| = Q\,\Delta V \approx \qty{20}{C} \times \qty{1e8}{V} = \qty{2e9}{J} . $$
-Rakov and Uman give 1 to 10 GJ for one flash [@rakov2003], in agreement. This is the energy of the burning of about 40 kg of petrol, released in less than a second. In one storm in India in 2014, the change of the rate of cosmic-ray muons at the ground gave a potential of $\qty{1.3}{GV}$, but this is an indirect measurement [@hariharan2019].
+[Rakov]{.idx key="Rakov, Vladimir A."} and [Uman]{.idx key="Uman, Martin A."} give 1 to 10 GJ for one flash [@rakov2003], in agreement. This is the energy of the burning of about 40 kg of petrol, released in less than a second. In one storm in India in 2014, the change of the rate of cosmic-ray muons at the ground gave a potential of $\qty{1.3}{GV}$, but this is an indirect measurement [@hariharan2019].
 :::
 
 @fig:pot-voltage-scale places these voltages on one scale, from a cell to a thundercloud.

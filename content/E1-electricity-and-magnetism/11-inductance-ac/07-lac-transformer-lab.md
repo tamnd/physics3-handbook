@@ -2,14 +2,14 @@
 title: "Lab: a nail transformer and an LC resonance"
 ---
 
-This lab tests two results of the chapter with two coils wound on an iron nail. In the first part, the phone drives one coil with a tone, and you compare the voltage of the other coil with the turns ratio of the ideal transformer, @eq:far-transformer. In the second part, a coil and a capacitor in parallel pick out one frequency of the tone, and you compare it with $1/\sqrt{LC}$. @fig:lac-lab-setup shows the two set-ups. You need the maker kit for the coils and the multimeter, and the phone as the source. There is no version with the phone kit only.
+This lab tests two results of the chapter with two coils wound on an [iron nail]{.idx sub="transformer on"}. In the first part, the phone drives one coil with a tone, and you compare the voltage of the other coil with the turns ratio of the ideal transformer, @eq:far-transformer. In the second part, a coil and a capacitor in parallel pick out one frequency of the tone, and you compare it with $1/\sqrt{LC}$. @fig:lac-lab-setup shows the two set-ups. You need the maker kit for the coils and the multimeter, and the phone as the source. There is no version with the phone kit only.
 
 ::: figure fig:lac-lab-setup {fig=e1-11-lab-setup width=1}
 (a) The nail transformer. The nail and the length of the coils are to scale, but the windings are drawn thicker than they are. The primary of 200 turns is one layer on $\qty{7}{cm}$ of the nail. The secondary of 400 turns is two layers over it, with taps at 50, 100 and 200 turns. The phone drives the primary through $R_\mathrm{s} = \qty{33}{\Omega}$, and the multimeter reads $V_R$, $V_1$ and $V_2$ in turn. (b) The LC circuit. The whole secondary is in parallel with a capacitor $C$, fed from the phone through $R_\mathrm{f} = \qty{1.0}{k\Omega}$. The multimeter reads the voltage across the pair.
 :::
 
 ::: lab lab:lac-nail-transformer (The voltage ratio of a nail transformer) {kind=home kit=maker}
-*Kit.* A phone with phyphox, for its tone generator. An audio cable with a plug of $\qty{3.5}{mm}$ whose other end you can open, such as an old pair of earphones, with a USB-C adapter if the phone has no socket for earphones. An iron nail about $\qty{6}{mm}$ thick and $\qty{15}{cm}$ long. About $\qty{15}{m}$ of enamelled copper wire, $\qty{0.3}{mm}$ across. Resistors of $\qty{33}{\Omega}$ and $\qty{1.0}{k\Omega}$, the breadboard, clip leads and the multimeter. Tape, fine sandpaper and a marker.
+*Kit.* A phone with phyphox, for its [tone generator]{.idx}. An audio cable with a plug of $\qty{3.5}{mm}$ whose other end you can open, such as an old pair of earphones, with a USB-C adapter if the phone has no socket for earphones. An iron nail about $\qty{6}{mm}$ thick and $\qty{15}{cm}$ long. About $\qty{15}{m}$ of enamelled copper wire, $\qty{0.3}{mm}$ across. Resistors of $\qty{33}{\Omega}$ and $\qty{1.0}{k\Omega}$, the breadboard, clip leads and the multimeter. Tape, fine sandpaper and a marker.
 
 *Steps.*
 
@@ -58,7 +58,7 @@ and the simulated run gives $k = 0.896/0.938 = 0.955$. The reading of $R_1$ to $
 The multimeter reads $V_1$ and $V_2$ on the same range. An error of its scale at $\qty{400}{Hz}$ then cancels in the ratio. Many cheap meters read AC well only up to a few hundred hertz, so do not use a higher frequency for this part. In the optional step 7, a steady current gives a steady flux, and Faraday's law gives no emf in the secondary: a transformer needs a changing current.
 
 ::: lab lab:lac-nail-lc (The resonance of a coil and a capacitor) {kind=home kit=maker}
-*Kit.* The nail transformer and the cable of the first part. Four non-polar capacitors, film or bipolar electrolytic, of about $\qty{4.7}{\mu F}$, $\qty{10}{\mu F}$, $\qty{22}{\mu F}$ and $\qty{47}{\mu F}$. The resistor $R_\mathrm{f} = \qty{1.0}{k\Omega}$, the breadboard and the multimeter.
+*Kit.* The nail transformer and the cable of the first part. Four non-polar capacitors, film or [bipolar electrolytic]{.idx key="capacitor!bipolar electrolytic"}, of about $\qty{4.7}{\mu F}$, $\qty{10}{\mu F}$, $\qty{22}{\mu F}$ and $\qty{47}{\mu F}$. The resistor $R_\mathrm{f} = \qty{1.0}{k\Omega}$, the breadboard and the multimeter.
 
 *Steps.*
 

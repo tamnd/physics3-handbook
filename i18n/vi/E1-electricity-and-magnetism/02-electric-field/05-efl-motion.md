@@ -1,7 +1,7 @@
 ---
 title: Điện tích trong điện trường
 source: content/E1-electricity-and-magnetism/02-electric-field/05-efl-motion.md
-source_hash: "f79e900a"
+source_hash: "1df9519a"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ $$ \tan\theta = \frac{v_y}{v_0} = \frac{qEl}{mv_0^2} . $$ {#eq:efl-deflection}
 
 ## Ống tia âm cực
 
-Ti vi kiểu cũ và dao động kí dùng chuyển động này. Một súng electron ở một đầu của ống thủy tinh cho các electron tốc độ vài lần $10^7\ \mathrm{m/s}$. Chùm tia đi giữa hai bản làm lệch và đập vào một màn hình phát sáng tại nơi các electron đến. Một cặp bản thứ hai đặt vuông góc dịch chuyển vết sáng theo phương kia.
+Ti vi kiểu cũ và [dao động kí]{.idx} dùng chuyển động này. Một súng electron ở một đầu của ống thủy tinh cho các electron tốc độ vài lần $10^7\ \mathrm{m/s}$. Chùm tia đi giữa hai [bản làm lệch]{.idx} và đập vào một màn hình phát sáng tại nơi các electron đến. Một cặp bản thứ hai đặt vuông góc dịch chuyển vết sáng theo phương kia.
 
 ::: example ex:efl-crt (Độ lệch của electron giữa hai bản)
 Các electron rời súng với $v_0 = \qty{3.0e7}{m/s}$. Chúng đi giữa hai bản dài \qty{2.0}{cm}, với điện trường $E = \qty{2.0e4}{N/C}$ giữa hai bản, rồi đi tiếp \qty{20}{cm} đến màn hình. Chúng đập vào màn hình cách trục bao xa?
@@ -47,11 +47,11 @@ Hai bản và chùm tia của @ex:efl-crt, đúng tỉ lệ. Chùm tia cong về
 
 ## Máy in phun
 
-Một máy in phun liên tục, loại in ngày tháng lên chai và lon, dùng cùng vật lí này với các hạt nặng hơn. Một vòi phun chia một tia mực thành hàng chục nghìn giọt mỗi giây. Một điện cực vòng tích điện cho mỗi giọt, nhiều hay ít tùy theo máy in muốn, và các giọt đi qua một điện trường cố định giữa hai bản. Mỗi giọt bị lệch một lượng tỉ lệ với điện tích của nó, như @eq:efl-deflection cho biết, và đến đúng chỗ trên giấy mà máy in đã chọn. Các giọt không cần in thì không được tích điện: chúng bay thẳng vào một máng hứng, và máy in dùng lại mực của chúng. @exr:efl-inkjet tính số liệu cho một giọt.
+Một [máy in phun]{.idx} liên tục, loại in ngày tháng lên chai và lon, dùng cùng vật lí này với các hạt nặng hơn. Một vòi phun chia một tia mực thành hàng chục nghìn giọt mỗi giây. Một điện cực vòng tích điện cho mỗi giọt, nhiều hay ít tùy theo máy in muốn, và các giọt đi qua một điện trường cố định giữa hai bản. Mỗi giọt bị lệch một lượng tỉ lệ với điện tích của nó, như @eq:efl-deflection cho biết, và đến đúng chỗ trên giấy mà máy in đã chọn. Các giọt không cần in thì không được tích điện: chúng bay thẳng vào một máng hứng, và máy in dùng lại mực của chúng. @exr:efl-inkjet tính số liệu cho một giọt.
 
 ## Thomson đo e/m
 
-Năm 1897 chưa ai biết tia âm cực là gì. Một số nhà vật lí cho rằng chúng là một sóng trong ête, số khác cho rằng chúng là các hạt mang điện. J. J. Thomson làm lệch tia bằng một điện trường giữa hai bản bên trong ống, như trong @fig:efl-thomson [@thomson1897]. Những lần thử trước đó không thấy tia bị lệch, vì khí còn lại trong ống trở thành vật dẫn và chắn điện trường. Thomson hút ống tới chân không tốt hơn, và tia bị lệch về phía bản dương, như các điện tích âm.
+Năm 1897 chưa ai biết [tia âm cực]{.idx} là gì. Một số nhà vật lí cho rằng chúng là một sóng trong ête, số khác cho rằng chúng là các hạt mang điện. [J. J. Thomson]{.idx key="Thomson, J. J."} làm lệch tia bằng một điện trường giữa hai bản bên trong ống, như trong @fig:efl-thomson [@thomson1897]. Những lần thử trước đó không thấy tia bị lệch, vì khí còn lại trong ống trở thành vật dẫn và chắn điện trường. Thomson hút ống tới chân không tốt hơn, và tia bị lệch về phía bản dương, như các điện tích âm.
 
 ::: figure fig:efl-thomson {fig=e1-02-thomson-setup width=0.8}
 Ống của Thomson (theo Hình 2 của ông, không đúng tỉ lệ). Tia từ catôt C đi qua các khe ở anôt A và nút B, rồi đi giữa hai bản D và E. Khi chỉ có điện trường, tia cong về phía bản dương (nét đứt). Các cuộn dây bên ngoài ống thêm một từ trường $\mathbf{B}$ trên cùng chiều dài đó, được chỉnh để tia lại đi thẳng.

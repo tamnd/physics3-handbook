@@ -29,7 +29,7 @@ Check the unit of $\omega_0$: $\mathrm{H\,F} = (\mathrm{V\,s/A})(\mathrm{C/V}) =
 (a) The charge $q$ and the current $I$ of an LC circuit, each over its largest value, against $t/T$. The current is a quarter of a period ahead of the charge. (b) The energy of the capacitor, $U_E$ (solid), and of the coil, $U_B$ (dashed), over the total. They take turns, and their sum stays the same.
 :::
 
-The table lists the analogy between the LC circuit and a mass on a spring (M1, Chapter 6). Each line of the mechanics becomes a line of the circuit.
+The table lists the analogy between the LC circuit and a [mass on a spring]{.idx sub="and the LC circuit"} (M1, Chapter 6). Each line of the mechanics becomes a line of the circuit.
 
 | Mass on a spring | LC circuit |
 |---|---|
@@ -53,10 +53,10 @@ $$ \omega_0 = \frac{1}{\sqrt{LC}} = \qty{3.16e6}{rad/s} , $$
 so the frequency and the period are
 $$ f = \frac{\omega_0}{2\pi} = \qty{503}{kHz} , $$
 $$ T = \frac{1}{f} = \qty{1.99}{\mu s} . $$
-A radio tunes with a capacitor that you can change, often from about $\qty{30}{pF}$ to $\qty{365}{pF}$. With this coil, the frequency then goes from $\qty{919}{kHz}$ down to $\qty{263}{kHz}$. The frequency changes as $1/\sqrt{C}$, so a capacitance range of 12 gives a frequency range of only 3.5.
+A [radio]{.idx sub="tuning of"} tunes with a capacitor that you can change, often from about $\qty{30}{pF}$ to $\qty{365}{pF}$. With this coil, the frequency then goes from $\qty{919}{kHz}$ down to $\qty{263}{kHz}$. The frequency changes as $1/\sqrt{C}$, so a capacitance range of 12 gives a frequency range of only 3.5.
 :::
 
-The medium-wave band of broadcast radio goes from $\qty{531}{kHz}$ to $\qty{1602}{kHz}$ in Europe, Africa, Asia and Australia [@itu1975]. The coil of @ex:lac-radio misses most of it. A coil of $\qty{0.246}{mH}$ puts the largest capacitance, $\qty{365}{pF}$, at $\qty{531}{kHz}$, and it needs $\qty{40.1}{pF}$ for $\qty{1602}{kHz}$, @fig:lac-radio-tuning. The ratio of the two frequencies is 3.02, so the ratio of the capacitances must be its square, 9.10.
+The [medium-wave band]{.idx} of broadcast radio goes from $\qty{531}{kHz}$ to $\qty{1602}{kHz}$ in Europe, Africa, Asia and Australia [@itu1975]. The coil of @ex:lac-radio misses most of it. A coil of $\qty{0.246}{mH}$ puts the largest capacitance, $\qty{365}{pF}$, at $\qty{531}{kHz}$, and it needs $\qty{40.1}{pF}$ for $\qty{1602}{kHz}$, @fig:lac-radio-tuning. The ratio of the two frequencies is 3.02, so the ratio of the capacitances must be its square, 9.10.
 
 ::: figure fig:lac-radio-tuning {fig=e1-11-radio-tuning width=0.8}
 The frequency $f = 1/(2\pi\sqrt{LC})$ of an LC circuit against $C$, for a coil of $\qty{1.0}{mH}$ (dashed) and of $\qty{0.246}{mH}$ (solid). The shaded band is the medium-wave band, $\qty{531}{kHz}$ to $\qty{1602}{kHz}$. With $\qty{0.246}{mH}$, a capacitor from $\qty{40.1}{pF}$ to $\qty{365}{pF}$ covers the band.
@@ -69,20 +69,20 @@ Every real coil has the resistance of its wire, and the resistance turns some of
 ::: derivation der:lac-rlc-free (The free RLC circuit)
 The resistor adds the voltage $RI = R\,\mathrm{d}q/\mathrm{d}t$ to the loop of @eq:lac-lc-ode:
 $$ L\frac{\mathrm{d}^2q}{\mathrm{d}t^2} + R\frac{\mathrm{d}q}{\mathrm{d}t} + \frac{q}{C} = 0 . $$ {#eq:lac-rlc-ode}
-Divide by $L$, and write the damping rate
+Divide by $L$, and write the [damping rate]{.idx}
 $$ \gamma = \frac{R}{2L} , $$ {#eq:lac-gamma}
 <!-- phb:allow U003 the trial solution e^{st} has a constant factor of charge, which the text leaves out -->
 and $\omega_0 = 1/\sqrt{LC}$. The equation becomes $\ddot{q} + 2\gamma\dot{q} + \omega_0^2q = 0$. It is linear with constant coefficients, so try $q = e^{st}$ (math3:N4, Chapter 2). Each derivative gives a factor $s$, so $s^2 + 2\gamma s + \omega_0^2 = 0$, and
 $$ s = -\gamma \pm \sqrt{\gamma^2 - \omega_0^2} . $$ {#eq:lac-rlc-roots}
 The sum of the two exponentials, each with a constant, is the general solution. There are three cases.
 
-Under damped, $\gamma < \omega_0$. The square root is imaginary, and $s = -\gamma \pm i\omega_\mathrm{d}$ with $\omega_\mathrm{d} = \sqrt{\omega_0^2 - \gamma^2}$. With $e^{i\theta} = \cos\theta + i\sin\theta$ (math3:N1, Chapter 16), the real solutions are
+[Under damped]{.idx key="underdamped motion"}, $\gamma < \omega_0$. The square root is imaginary, and $s = -\gamma \pm i\omega_\mathrm{d}$ with $\omega_\mathrm{d} = \sqrt{\omega_0^2 - \gamma^2}$. With $e^{i\theta} = \cos\theta + i\sin\theta$ (math3:N1, Chapter 16), the real solutions are
 $$ q = q_0e^{-\gamma t}\cos(\omega_\mathrm{d}t + \varphi) , $$
 an oscillation whose amplitude falls as $e^{-\gamma t}$. The constants $q_0$ and $\varphi$ come from the charge and the current at $t = 0$.
 
-Critically damped, $\gamma = \omega_0$. The two values of $s$ are equal, and the solutions are $e^{-\omega_0t}$ and $te^{-\omega_0t}$. The charge returns to zero with no swing.
+[Critically damped]{.idx key="critical damping"}, $\gamma = \omega_0$. The two values of $s$ are equal, and the solutions are $e^{-\omega_0t}$ and $te^{-\omega_0t}$. The charge returns to zero with no swing.
 
-Over damped, $\gamma > \omega_0$. Both values of $s$ are real and negative. The charge creeps back to zero with no swing, at the slower rate $\gamma - \sqrt{\gamma^2 - \omega_0^2}$.
+[Over damped]{.idx key="overdamped motion"}, $\gamma > \omega_0$. Both values of $s$ are real and negative. The charge creeps back to zero with no swing, at the slower rate $\gamma - \sqrt{\gamma^2 - \omega_0^2}$.
 :::
 
 @fig:lac-rlc-regimes shows the three cases. The critical case returns fastest with no overshoot. It needs $\gamma = \omega_0$, so $R = 2\sqrt{L/C}$. A larger resistance gives a slower creep, not a faster one: at large $\gamma$ the slow rate is close to $\omega_0^2/(2\gamma)$, which falls as $R$ grows. @fig:lac-roots shows the two values of $s$ in the complex plane as $R$ grows.
@@ -97,7 +97,7 @@ The two values of $s$ in @eq:lac-rlc-roots in the complex plane, in units of $\o
 
 ## The quality factor
 
-A good tuned circuit swings many times before the swing dies away. One number measures this. The quality factor of a series RLC circuit is
+A good tuned circuit swings many times before the swing dies away. One number measures this. The [quality factor]{.idx sub="of an RLC circuit"} of a series RLC circuit is
 $$ Q = \frac{\omega_0}{2\gamma} = \frac{\omega_0L}{R} . $$ {#eq:lac-q}
 It is a pure number. @sec:dmp-energy-q defines the quality factor of every damped oscillator by @eq:dmp-q. Its $\gamma$ is the rate at which the energy falls, twice the $\gamma$ of the circuit, so the two forms agree.
 

@@ -1,12 +1,12 @@
 ---
 title: Định luật Coulomb
 source: content/E1-electricity-and-magnetism/01-charge/04-chg-coulomb-law.md
-source_hash: "06ced8d3"
+source_hash: "cf163b82"
 translator: agent
 reviewed_by: ""
 ---
 
-Treo hai quả cầu nhẹ tích điện và đưa chúng lại gần nhau hơn: chúng đẩy nhau mạnh hơn. Cho thêm điện tích vào một quả: lực đẩy lại mạnh hơn nữa. Mạnh hơn bao nhiêu? Năm 1785, Charles-Augustin Coulomb trả lời cả hai câu hỏi bằng một chiếc cân đo được những lực nhỏ hơn trọng lượng của một hạt cát [@coulomb1785].
+Treo hai quả cầu nhẹ tích điện và đưa chúng lại gần nhau hơn: chúng đẩy nhau mạnh hơn. Cho thêm điện tích vào một quả: lực đẩy lại mạnh hơn nữa. Mạnh hơn bao nhiêu? Năm 1785, [Charles-Augustin Coulomb]{.idx key="Coulomb, Charles-Augustin"} trả lời cả hai câu hỏi bằng một chiếc [cân]{.idx key="cân xoắn"} đo được những lực nhỏ hơn trọng lượng của một hạt cát [@coulomb1785].
 
 ## Cân xoắn
 
@@ -38,7 +38,7 @@ $$ {#eq:chg-coulomb-magnitude}
 Lực là lực đẩy khi hai điện tích cùng dấu và là lực hút khi chúng trái dấu.
 :::
 
-Đây là **định luật Coulomb**. Một điện tích điểm là một vật tích điện có kích thước nhỏ so với khoảng cách từ nó đến các vật khác. Chương 3 cho thấy một quả cầu có điện tích phân bố đều trên nó tác dụng như một điện tích điểm đặt tại tâm.
+Đây là **định luật Coulomb**. Một [điện tích điểm]{.idx} là một vật tích điện có kích thước nhỏ so với khoảng cách từ nó đến các vật khác. Chương 3 cho thấy một quả cầu có điện tích phân bố đều trên nó tác dụng như một điện tích điểm đặt tại tâm.
 
 Số $k$ là **hằng số Coulomb**. Trong đơn vị SI, nó được viết là
 
@@ -70,7 +70,7 @@ $$
 \mathbf{F}_{21} = -\mathbf{F}_{12}.
 $$ {#eq:chg-third-law}
 
-Hai lực có độ lớn bằng nhau và ngược hướng, đúng như định luật III Newton đòi hỏi. Một điện tích lớn và một điện tích nhỏ đẩy nhau bằng những lực có cùng độ lớn.
+Hai lực có độ lớn bằng nhau và ngược hướng, đúng như [định luật III Newton]{.idx key="định luật 3 Newton"} đòi hỏi. Một điện tích lớn và một điện tích nhỏ đẩy nhau bằng những lực có cùng độ lớn.
 
 ::: example ex:chg-bead (Hạt cườm lơ lửng)
 Một quả cầu nhỏ tích điện $Q = \qty{50}{nC}$ được giữ cố định trên một giá cách điện. Một hạt cườm nhựa nhẹ có điện tích $q = \qty{2.0}{nC}$ lơ lửng đứng yên ngay phía trên nó $\qty{5.0}{cm}$. Khối lượng của hạt cườm là bao nhiêu?
@@ -90,7 +90,7 @@ Giản đồ lực của hạt cườm lơ lửng. Lực Coulomb do quả cầu 
 
 ## Lực điện so với lực hấp dẫn
 
-Định luật Coulomb trông giống định luật vạn vật hấp dẫn của Newton: cả hai lực đều giảm theo $1/r^2$, và cả hai đều tỉ lệ với một tích. Nhưng độ lớn của chúng chênh nhau nhiều bậc của mười.
+Định luật Coulomb trông giống [định luật vạn vật hấp dẫn]{.idx} của Newton: cả hai lực đều giảm theo $1/r^2$, và cả hai đều tỉ lệ với một tích. Nhưng độ lớn của chúng chênh nhau nhiều bậc của mười.
 
 ::: example ex:chg-electric-gravity (Lực điện và lực hấp dẫn giữa hai proton)
 So sánh lực điện và lực hấp dẫn giữa hai proton.
@@ -101,7 +101,7 @@ $$
 \frac{F_\mathrm{e}}{F_\mathrm{g}} = \frac{k e^2 / r^2}{G m_\mathrm{p}^2 / r^2} = \frac{k e^2}{G m_\mathrm{p}^2} = 1.24 \times 10^{36},
 $$
 
-với $e = \const[full]{e}$, $G = \const[4]{G}$ và $m_\mathrm{p} = \const[4]{m_p}$. Trong nguyên tử hiđrô, electron và proton cách nhau khoảng một bán kính Bohr, $a_0 = \const[3]{a_0}$, và lực hút điện giữa chúng là $k e^2 / a_0^2 = \qty{8.2e-8}{N}$. Lực này nhỏ đối với chúng ta, nhưng nó cho electron một gia tốc khoảng $\qty{9e22}{m/s^2}$, gần bằng $10^{22}$ lần $g$. @fig:chg-electric-gravity so sánh tỉ số của hai proton với tỉ số của hai electron.
+với $e = \const[full]{e}$, $G = \const[4]{G}$ và $m_\mathrm{p} = \const[4]{m_p}$. Trong nguyên tử hiđrô, electron và proton cách nhau khoảng một [bán kính Bohr]{.idx}, $a_0 = \const[3]{a_0}$, và lực hút điện giữa chúng là $k e^2 / a_0^2 = \qty{8.2e-8}{N}$. Lực này nhỏ đối với chúng ta, nhưng nó cho electron một gia tốc khoảng $\qty{9e22}{m/s^2}$, gần bằng $10^{22}$ lần $g$. @fig:chg-electric-gravity so sánh tỉ số của hai proton với tỉ số của hai electron.
 :::
 
 ::: figure fig:chg-electric-gravity {fig=e1-01-electric-gravity width=1 alt="A horizontal log scale of force ratios from 1 to 10 to the 40. A long bar for two protons reaches 1.24 times 10 to the 36. A longer bar for two electrons reaches 4.2 times 10 to the 42, beyond the scale end with an arrow. Markers for scale show 10 to the 9 and 10 to the 18."}

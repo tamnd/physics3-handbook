@@ -52,7 +52,7 @@ The area is $A = \qty{6.0e-4}{m^2}$, so $m = NIA = 100 \times \qty{0.50}{A} \tim
 
 ## The electric motor
 
-A coil in a field turns until $\mathbf{m}$ points along $\mathbf{B}$, and then it stops. To keep it turning, reverse the current each time the coil passes this position. Then $\mathbf{m}$ is reversed and points against $\mathbf{B}$, and the torque goes on turning the coil the same way. A direct current motor does this with a **commutator**, a ring cut into two halves that turns with the coil (@fig:mag-motor). Two fixed contacts, the brushes, press on the halves. Each half turn, each brush moves from one half to the other, and the current in the coil reverses.
+A coil in a field turns until $\mathbf{m}$ points along $\mathbf{B}$, and then it stops. To keep it turning, reverse the current each time the coil passes this position. Then $\mathbf{m}$ is reversed and points against $\mathbf{B}$, and the torque goes on turning the coil the same way. A [direct current motor]{.idx key="electric motor!direct current"} does this with a **commutator**, a ring cut into two halves that turns with the coil (@fig:mag-motor). Two fixed contacts, the brushes, press on the halves. Each half turn, each brush moves from one half to the other, and the current in the coil reverses.
 
 ::: figure fig:mag-motor {fig=e1-07-motor width=0.95 interactive=dc-motor}
 (a) A direct current motor with one coil between the poles of a magnet. The coil ends on the two halves of a split ring, the commutator, and two brushes connect it to a battery. (b) The torque on the coil as it turns, in units of $mB$. Without the commutator (dashed) the torque changes sign each half turn and the coil only rocks. With the commutator (solid) the torque has one sign, and its average over a turn is $(2/\pi)mB$.
@@ -70,7 +70,7 @@ The average torque is $(2/\pi)mB = (2/\pi) \times \qty{6.0e-3}{N m} = \qty{3.8e-
 
 The torque on a coil also measures a current. In a moving coil **galvanometer**, a light coil hangs between the curved poles of a magnet, with a soft iron cylinder inside the coil (@fig:mag-galvanometer). The field in the gap points along the radius everywhere, so the plane of the coil stays along $\mathbf{B}$ as the coil turns, and the torque is $NIAB$ at every angle. A thin spiral spring turns the coil back with the torque $k_\mathrm{t}\varphi$, where $\varphi$ is the angle of the turn and $k_\mathrm{t}$ is the torsion constant of the spring. The coil stops where the two torques are equal:
 $$ \varphi = \frac{NAB}{k_\mathrm{t}}\,I . $$ {#eq:mag-galvanometer}
-The angle is proportional to the current, so the scale of the meter is linear. The ammeters and voltmeters of the twentieth century were galvanometers with a resistor in parallel or in series (Chapter 6). A digital multimeter measures a voltage with electronics instead, but the moving coil is still in many panel meters.
+The angle is proportional to the current, so the scale of the meter is linear. The [ammeters]{.idx key="ammeter"} and [voltmeters]{.idx key="voltmeter"} of the twentieth century were galvanometers with a resistor in parallel or in series (Chapter 6). A digital multimeter measures a voltage with electronics instead, but the moving coil is still in many panel meters.
 
 ::: figure fig:mag-galvanometer {fig=e1-07-galvanometer width=0.6}
 A moving coil galvanometer seen along the axis of the coil. The poles N and S are curved, and a soft iron cylinder fills the inside of the coil, so the field in the gap points along the radius. The two sides of the coil are always at a right angle to $\mathbf{B}$, and the forces on them make the torque $NIAB$ at every angle. A spring, not drawn, turns the coil back.
@@ -92,7 +92,7 @@ where $L = m_\mathrm{e}vr$ is the angular momentum of the electron. The charge i
 An electron on a circle. Its velocity $\mathbf{v}$ goes round the circle one way, and the current $I$ goes the other way because the charge is negative. The angular momentum $\mathbf{L}$ points up, and the magnetic moment $\mathbf{m}$ points down.
 :::
 
-This picture is a model, and quantum mechanics changes it, but it gives the right size. In the Bohr model of hydrogen the angular momentum is $L = \hbar$, and the moment is $e\hbar/(2m_\mathrm{e}) = \const[4]{mu_B}$, the Bohr magneton. The moments of atoms are of this size. The electron also has a moment of its own, of nearly one Bohr magneton, that has no picture as a loop. Chapter 9 uses these moments to explain why iron is magnetic.
+This picture is a model, and quantum mechanics changes it, but it gives the right size. In the Bohr model of hydrogen the angular momentum is $L = \hbar$, and the moment is $e\hbar/(2m_\mathrm{e}) = \const[4]{mu_B}$, the [Bohr magneton]{.idx}. The moments of atoms are of this size. The electron also has a moment of its own, of nearly one Bohr magneton, that has no picture as a loop. Chapter 9 uses these moments to explain why iron is magnetic.
 
 ::: check chk:mag-torque
 1. A loop lies flat on a table with the current anticlockwise seen from above. Which way does its moment $\mathbf{m}$ point?

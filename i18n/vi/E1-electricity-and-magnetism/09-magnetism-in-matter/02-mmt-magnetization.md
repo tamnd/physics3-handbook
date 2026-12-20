@@ -1,7 +1,7 @@
 ---
 title: Độ từ hoá và trường H
 source: content/E1-electricity-and-magnetism/09-magnetism-in-matter/02-mmt-magnetization.md
-source_hash: "8f81f3a5"
+source_hash: "d069501b"
 translator: agent:e1ch03
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ $$ \mathbf{M} = \frac{1}{\Delta V}\sum_{\Delta V}\mathbf{m}_i . $$ {#eq:mmt-magn
 Đơn vị của nó là $\mathrm{A\,m^2}$ trên $\mathrm{m^3}$, tức là $\mathrm{A/m}$.
 :::
 
-Nếu các mômen hướng ngẫu nhiên, tổng của chúng bằng không, và $\mathbf{M}$ cũng vậy. Nếu tất cả $n$ nguyên tử trong mỗi mét khối có cùng mômen $\mathbf{m}$ theo cùng một hướng, thì $\mathbf{M} = n\mathbf{m}$. Đây là độ từ hoá lớn nhất mà các nguyên tử có thể cho, độ từ hoá bão hoà.
+Nếu các mômen hướng ngẫu nhiên, tổng của chúng bằng không, và $\mathbf{M}$ cũng vậy. Nếu tất cả $n$ nguyên tử trong mỗi mét khối có cùng mômen $\mathbf{m}$ theo cùng một hướng, thì $\mathbf{M} = n\mathbf{m}$. Đây là độ từ hoá lớn nhất mà các nguyên tử có thể cho, [độ từ hoá bão hoà]{.idx}.
 
 ::: estimate est:mmt-iron-atom (Mômen của một nguyên tử sắt trong kim loại)
 Khối lượng riêng của sắt là $\qty{7874}{kg/m^3}$ và khối lượng mol của nó là $\qty{55.85}{g/mol}$, nên với hằng số Avogadro có $n = \qty{8.49e28}{m^{-3}}$ nguyên tử trong mỗi mét khối. Độ từ hoá bão hoà đo được của sắt ở nhiệt độ phòng là $M = \qty{1.71e6}{A/m}$ [@kittel2005]. Nếu mỗi nguyên tử cho cùng một mômen, mômen đó là
@@ -54,7 +54,7 @@ $$ B = \mu_0 M . $$ {#eq:mmt-rod-field}
 Dòng điện liên kết cũng giải thích @fig:mmt-loop-bar. Một nam châm thẳng là một ống dây ngắn của dòng điện liên kết, nên từ trường của nó là từ trường của một ống dây ngắn. Bên trong nó, $\mathbf{B}$ hướng từ đầu nam đến đầu bắc.
 
 ::: example ex:mmt-ndfeb (Độ từ hoá của một nam châm neodymium)
-Một nam châm đĩa NdFeB có đường kính $d = \qty{10}{mm}$ và độ dày $h = \qty{5.0}{mm}$. Lấy mômen của nó là $m = \qty{0.40}{A.m^2}$, một giá trị điển hình với nam châm cỡ này, dọc theo trục của nó. Tìm $M$, dòng điện liên kết, và $\mu_0 M$.
+Một nam châm đĩa [NdFeB]{.idx key="nam châm NdFeB"} có đường kính $d = \qty{10}{mm}$ và độ dày $h = \qty{5.0}{mm}$. Lấy mômen của nó là $m = \qty{0.40}{A.m^2}$, một giá trị điển hình với nam châm cỡ này, dọc theo trục của nó. Tìm $M$, dòng điện liên kết, và $\mu_0 M$.
 
 *Ước lượng.* Thể tích khoảng $\qty{0.4}{cm^3}$, nên $M$ khoảng $0{,}4/(4 \times 10^{-7}) = 10^6$ tính bằng A/m.
 
@@ -112,7 +112,7 @@ Ba trường của một nam châm thẳng ngắn, đầu bắc hướng lên, t
 Trong hầu hết vật chất, độ từ hoá do từ trường gây ra và tỉ lệ với nó, chừng nào từ trường không quá mạnh.
 
 ::: definition def:mmt-susceptibility (Độ cảm từ và độ từ thẩm tỉ đối)
-Trong một vật liệu tuyến tính, độ từ hoá tỉ lệ với $\mathbf{H}$:
+Trong một [vật liệu tuyến tính]{.idx}, độ từ hoá tỉ lệ với $\mathbf{H}$:
 $$ \mathbf{M} = \chi_m\mathbf{H} . $$ {#eq:mmt-susceptibility}
 Số $\chi_m$ là **độ cảm từ** của vật liệu. Khi đó $\mathbf{B} = \mu_0(\mathbf{H} + \mathbf{M}) = \mu_0(1 + \chi_m)\mathbf{H}$, và số
 $$ \mu_r = 1 + \chi_m $$ {#eq:mmt-permeability}
@@ -122,7 +122,7 @@ là **độ từ thẩm tỉ đối**, sao cho $\mathbf{B} = \mu_0\mu_r\mathbf{H
 Ta viết $\mathbf{M}$ theo $\mathbf{H}$ mà không theo $\mathbf{B}$ vì $\mathbf{H}$ là trường mà ta đặt bằng dòng điện tự do. Với hầu hết vật liệu $|\chi_m|$ nhỏ hơn $10^{-3}$, và $\mu_r$ chỉ khác 1 từ chữ số thập phân thứ tư trở đi. Với sắt $\mu_r$ cỡ hàng nghìn, nhưng nó không phải là một hằng số: nó phụ thuộc vào $H$ và vào những gì đã được làm với miếng sắt trước đó. Mục về sắt từ xét trường hợp này. Ở đây ta dùng một giá trị điển hình.
 
 ::: example ex:mmt-iron-rod (Một thanh sắt trong một ống dây)
-Một ống dây có $N = 500$ vòng trên chiều dài $\ell = \qty{0.25}{m}$ và mang dòng điện $I = \qty{0.40}{A}$. Một thanh sắt non với $\mu_r = 1000$ lấp đầy nó. Tìm $H$, $B$ và $M$ bên trong thanh, xa các đầu của nó, và so sánh $B$ với từ trường khi không có thanh.
+Một ống dây có $N = 500$ vòng trên chiều dài $\ell = \qty{0.25}{m}$ và mang dòng điện $I = \qty{0.40}{A}$. Một thanh [sắt non]{.idx} với $\mu_r = 1000$ lấp đầy nó. Tìm $H$, $B$ và $M$ bên trong thanh, xa các đầu của nó, và so sánh $B$ với từ trường khi không có thanh.
 
 *Ước lượng.* Khi không có thanh, từ trường là $\mu_0 (N/\ell) I$, khoảng $10^{-6} \times 2000 \times 0{,}4 \approx 10^{-3}$ tính bằng tesla. Sắt nhân nó lên khoảng một nghìn lần, thành khoảng $\qty{1}{T}$.
 
@@ -135,7 +135,7 @@ Khi không có thanh, $B = \mu_0 H = \qty{1.01e-3}{T}$.
 *Kiểm tra.* Dòng điện liên kết trên một đơn vị chiều dài trên thanh là $K_\mathrm{b} = M = \qty{7.99e5}{A/m}$, gấp 999 lần dòng điện tự do trên một đơn vị chiều dài $(N/\ell)I = \qty{800}{A/m}$. Dòng điện tổng trên một đơn vị chiều dài gấp 1000 lần dòng tự do, và $B$ cũng vậy. $M$ khoảng một nửa độ từ hoá bão hoà của sắt, nên giá trị $\mu_r = 1000$ vẫn hợp lí.
 :::
 
-@fig:mmt-rod-solenoid cho thấy kết quả. Sắt làm gần như toàn bộ công việc: một dòng điện tự do nhỏ làm các mômen nguyên tử cùng hướng, và dòng điện liên kết của chúng tạo ra một từ trường lớn hơn một nghìn lần. Đó là lí do lõi của nam châm điện, máy biến áp và động cơ được làm bằng sắt.
+@fig:mmt-rod-solenoid cho thấy kết quả. Sắt làm gần như toàn bộ công việc: một dòng điện tự do nhỏ làm các mômen nguyên tử cùng hướng, và dòng điện liên kết của chúng tạo ra một từ trường lớn hơn một nghìn lần. Đó là lí do lõi của [nam châm điện]{.idx key="nam châm điện!lõi sắt của"}, máy biến áp và động cơ được làm bằng sắt.
 
 ::: figure fig:mmt-rod-solenoid {fig=e1-09-rod-solenoid width=1}
 Một ống dây dài có một thanh sắt, cắt dọc theo trục. Dòng điện tự do trong dây (các dấu của cuộn dây) và dòng điện liên kết trên bề mặt thanh (các dấu nhỏ hơn) chạy quanh theo cùng một chiều. Bên trong thanh, $\mathbf{H}$, $\mathbf{M}$ và $\mathbf{B}$ hướng dọc theo trục. Các mũi tên không theo tỉ lệ: trong @ex:mmt-iron-rod, $M$ gấp 999 lần $H$.

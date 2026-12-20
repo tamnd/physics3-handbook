@@ -1,12 +1,12 @@
 ---
 title: Phương pháp ảnh điện
 source: content/E1-electricity-and-magnetism/05-capacitors/02-cap-images.md
-source_hash: "7191a242"
+source_hash: "fa6c8669"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
 
-Một điện tích $q$ ở độ cao $a$ phía trên một tấm kim loại phẳng, rộng, được nối đất. Điện tích kéo các electron vào phần tấm ở bên dưới nó, nếu $q > 0$, hoặc đẩy chúng ra xa, nếu $q < 0$. Các điện tích hưởng ứng này làm thay đổi điện trường phía trên tấm. Điện trường bằng bao nhiêu, và điện tích hưởng ứng phân bố thế nào? Các điện tích hưởng ứng chuyển động cho đến khi tấm có một điện thế, và ta không biết trước chúng đi về đâu. Nhưng tính duy nhất của nghiệm cho một đường ngắn đến đáp số.
+Một điện tích $q$ ở độ cao $a$ phía trên một tấm kim loại phẳng, rộng, được nối đất. Điện tích kéo các electron vào phần tấm ở bên dưới nó, nếu $q > 0$, hoặc đẩy chúng ra xa, nếu $q < 0$. Các điện tích hưởng ứng này làm thay đổi điện trường phía trên tấm. Điện trường bằng bao nhiêu, và [điện tích hưởng ứng]{.idx} phân bố thế nào? Các điện tích hưởng ứng chuyển động cho đến khi tấm có một điện thế, và ta không biết trước chúng đi về đâu. Nhưng [tính duy nhất]{.idx key="định lí duy nhất"} của nghiệm cho một đường ngắn đến đáp số.
 
 ## Điện tích ảnh
 
@@ -28,7 +28,7 @@ Các đường sức điện của một điện tích dương ở độ cao $a$
 $$ \sigma(r) = -\frac{qa}{2\pi\,(r^2 + a^2)^{3/2}} . $$ {#eq:cap-induced}
 Mật độ lớn nhất ở ngay dưới điện tích và giảm theo $1/r^3$ ở xa (@fig:cap-induced). Lấy tích phân trên các vòng có bán kính $r$ và diện tích $2\pi r\,\mathrm{d}r$:
 $$ \int_0^\infty \sigma\, 2\pi r\,\mathrm{d}r = -qa \int_0^\infty \frac{r\,\mathrm{d}r}{(r^2 + a^2)^{3/2}} = -qa\cdot\frac{1}{a} = -q . $$ {#eq:cap-induced-total}
-Tổng điện tích hưởng ứng là $-q$, bằng điện tích ảnh. Một nửa của nó nằm trong bán kính $r = \sqrt{3}\,a$ quanh chân của điện tích.
+Tổng điện tích hưởng ứng là $-q$, bằng [điện tích ảnh]{.idx}. Một nửa của nó nằm trong bán kính $r = \sqrt{3}\,a$ quanh chân của điện tích.
 
 ::: figure fig:cap-induced {fig=e1-05-induced width=0.8}
 Mật độ điện mặt hưởng ứng của @eq:cap-induced theo khoảng cách $r$ tính từ chân của điện tích, theo đơn vị là mật độ ngay dưới điện tích, $q/(2\pi a^2)$. Đường cong nét đứt là phần điện tích hưởng ứng nằm trong bán kính $r$. Nó đạt một nửa tại $r = \sqrt{3}\,a$, nơi mật độ đã giảm còn một phần tám.
@@ -45,7 +45,7 @@ Một electron ở cách bề mặt phẳng của một kim loại \qty{1.0}{nm}
 
 Với $a = \qty{1.0e-9}{m}$, @eq:cap-image-force cho $F = ke^2/(4a^2) = \qty{5.8e-11}{N}$, hướng về phía kim loại. Khi electron đi ra xa, ảnh cũng đi ra xa, nên lực tại khoảng cách $x$ là $ke^2/(4x^2)$. Công thắng lực này từ $a$ đến rất xa là
 $$ W = \int_a^\infty \frac{ke^2}{4x^2}\,\mathrm{d}x = \frac{ke^2}{4a} = \qty{5.8e-20}{J} = \qty{0.36}{eV} . $$
-Năng lượng cần để kéo một electron ra khỏi một kim loại, gọi là công thoát, bằng \qty{4.55}{eV} đối với vonfram và \qty{4.65}{eV} đối với đồng [@michaelson1977]. Tại \qty{0.1}{nm}, cỡ kích thước của một nguyên tử, số hạng ảnh lớn gấp mười lần, \qty{3.6}{eV}. Vậy lực ảnh đóng góp một phần lớn của công thoát, nhưng mô hình một kim loại phẳng và nhẵn không còn đúng ở thang nguyên tử.
+Năng lượng cần để kéo một electron ra khỏi một kim loại, gọi là [công thoát]{.idx}, bằng \qty{4.55}{eV} đối với vonfram và \qty{4.65}{eV} đối với đồng [@michaelson1977]. Tại \qty{0.1}{nm}, cỡ kích thước của một nguyên tử, số hạng ảnh lớn gấp mười lần, \qty{3.6}{eV}. Vậy [lực ảnh]{.idx} đóng góp một phần lớn của công thoát, nhưng mô hình một kim loại phẳng và nhẵn không còn đúng ở thang nguyên tử.
 :::
 
 ::: check chk:cap-images

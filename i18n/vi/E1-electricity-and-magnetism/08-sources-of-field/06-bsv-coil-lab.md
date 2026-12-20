@@ -1,19 +1,19 @@
 ---
 title: "Thực hành: từ trường của một cuộn dây và $\\mu_0$"
 source: content/E1-electricity-and-magnetism/08-sources-of-field/06-bsv-coil-lab.md
-source_hash: "e102bf8e"
+source_hash: "ca840894"
 translator: agent:e1ch08
 reviewed_by: ""
 ---
 
-Bài thực hành này kiểm tra hai kết quả của chương với một cuộn dây tự quấn. Trong phần thứ nhất, từ kế của một điện thoại đo từ trường trên trục của cuộn dây, và bạn so sánh nó với @eq:bsv-loop-axis. Trong phần thứ hai, hai cuộn dây giống nhau trên một cân nhà bếp kéo nhau, và lực đó cho $\mu_0$ theo cách của định nghĩa cũ của ampe trong @sec:bsv-parallel-wires. @fig:bsv-lab-setup cho thấy hai cách bố trí.
+Bài thực hành này kiểm tra hai kết quả của chương với một cuộn dây tự quấn. Trong phần thứ nhất, [từ kế]{.idx sub="của điện thoại"} của một điện thoại đo từ trường trên trục của cuộn dây, và bạn so sánh nó với @eq:bsv-loop-axis. Trong phần thứ hai, hai cuộn dây giống nhau trên một cân nhà bếp kéo nhau, và lực đó cho $\mu_0$ theo cách của định nghĩa cũ của ampe trong @sec:bsv-parallel-wires. @fig:bsv-lab-setup cho thấy hai cách bố trí.
 
 ::: figure fig:bsv-lab-setup {fig=e1-08-lab-setup width=1}
 (a) Từ trường trên trục. Cuộn dây đứng trên cạnh của nó trong một khe của tấm bìa, với trục nằm ngang. Điện thoại nằm phẳng trên một chồng sách, với từ kế của nó trên trục của cuộn dây, và trượt dọc theo một cây thước. (b) Cân cuộn dây. Cuộn dây dưới nằm trên một cái cốc nhựa úp ngược trên cân. Cuộn dây trên được dán dưới một cây thước đặt trên hai chồng sách, với mặt phẳng của hai cuộn dây cách nhau một khoảng $d$. Cùng một dòng điện chạy qua cả hai cuộn dây.
 :::
 
 ::: lab lab:bsv-coil-field (Từ trường trên trục của một cuộn dây) {kind=home kit=phone}
-*Dụng cụ.* Một điện thoại có phyphox. Khoảng \qty{15}{m} dây đồng tráng men, đường kính \qty{0.3}{mm}, và một lọ thủy tinh đường kính khoảng \qty{9}{cm}. Hai pin AA trong một hộp pin, một điện trở công suất \qty{1.5}{\ohm} chịu được ít nhất \qty{5}{W}, một công tắc hoặc một dây kẹp, và đồng hồ vạn năng. Băng dính, giấy nhám mịn, một cây thước, một chồng sách và một tấm bìa.
+*Dụng cụ.* Một điện thoại có [phyphox]{.idx}. Khoảng \qty{15}{m} [dây đồng tráng men]{.idx}, đường kính \qty{0.3}{mm}, và một lọ thủy tinh đường kính khoảng \qty{9}{cm}. Hai pin AA trong một hộp pin, một điện trở công suất \qty{1.5}{\ohm} chịu được ít nhất \qty{5}{W}, một công tắc hoặc một dây kẹp, và đồng hồ vạn năng. Băng dính, giấy nhám mịn, một cây thước, một chồng sách và một tấm bìa.
 
 *Các bước.*
 
@@ -48,7 +48,7 @@ Một lần chạy mô phỏng của bài thực hành, không phải một phé
 
 ## Độ bất định của $\mu_0$
 
-Hệ số góc có sai số chuẩn 0,5 phần trăm. Hai sai số khác lớn hơn. Bán kính $R$ được biết đến khoảng \qty{0.5}{mm}, vì các vòng dây nằm trong một dải chứ không nằm trên một đường tròn: đó là 1,1 phần trăm. Đồng hồ vạn năng đọc dòng điện đến khoảng 1 phần trăm. Ba sai số này cộng theo bình phương thành 1,6 phần trăm, nên lần chạy mô phỏng cho $\mu_0 = (1{,}25 \pm 0{,}02) \times 10^{-6}$ T m/A. Giá trị của CODATA 2022 là $1{,}25663706127 \times 10^{-6}$ T m/A, nằm trong khoảng này.
+Hệ số góc có sai số chuẩn 0,5 phần trăm. Hai sai số khác lớn hơn. Bán kính $R$ được biết đến khoảng \qty{0.5}{mm}, vì các vòng dây nằm trong một dải chứ không nằm trên một đường tròn: đó là 1,1 phần trăm. Đồng hồ vạn năng đọc dòng điện đến khoảng 1 phần trăm. Ba sai số này cộng theo bình phương thành 1,6 phần trăm, nên lần chạy mô phỏng cho $\mu_0 = (1{,}25 \pm 0{,}02) \times 10^{-6}$ T m/A. Giá trị của [CODATA]{.idx} 2022 là $1{,}25663706127 \times 10^{-6}$ T m/A, nằm trong khoảng này.
 
 Những chỗ mà các số đọc phân tán nhiều nhất cho bạn biết sai số nào quan trọng. Gần $z = R/2$ từ trường giảm nhanh nhất, khoảng \qty{8}{\mu T} cho mỗi milimét, nên một sai số \qty{1}{mm} ở vị trí của cảm biến gây ra một sai số lớn ở đó và một sai số nhỏ ở tâm và ở xa. Nếu các điểm của bạn phân tán nhiều nhất gần $z = R/2$, thì vị trí của dấu là vấn đề. Nếu mọi điểm của bạn nằm cao hơn hoặc thấp hơn đường cong vài phần trăm, hãy xem lại $R$ và $I$.
 

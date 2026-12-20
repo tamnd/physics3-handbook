@@ -1,7 +1,7 @@
 ---
 title: Dùng tính đối xứng
 source: content/E1-electricity-and-magnetism/03-gauss-law/03-gau-symmetry.md
-source_hash: "b4f77b68"
+source_hash: "5013cf65"
 translator: agent:e1ch03
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Tính đối xứng cho ta biết gì
 
-Lấy một quả cầu có điện tích phân bố trong nó sao cho mọi hướng đi ra từ tâm trông như nhau. Điện tích trên một đơn vị thể tích có thể thay đổi theo khoảng cách đến tâm, nhưng không thay đổi theo hướng. Ta nói điện tích có đối xứng cầu. Điện trường tại một điểm $P$ ở bên ngoài có thể trông như thế nào? @fig:gau-symmetry (a) đưa ra lập luận. Giả sử điện trường tại $P$ có một thành phần vuông góc với đường thẳng nối tâm $O$ với $P$. Quay toàn bộ hình nửa vòng quanh đường thẳng $OP$. Điện tích trông vẫn như trước, nên điện trường cũng phải như trước. Nhưng phép quay đã đưa thành phần vuông góc với $OP$ sang phía bên kia. Vậy thành phần đó bằng không, và điện trường tại $P$ hướng dọc theo $OP$, thẳng ra xa tâm hoặc thẳng về phía tâm. Cũng theo lập luận đó, độ lớn của nó chỉ có thể phụ thuộc vào khoảng cách $r = OP$.
+Lấy một quả cầu có điện tích phân bố trong nó sao cho mọi hướng đi ra từ tâm trông như nhau. Điện tích trên một đơn vị thể tích có thể thay đổi theo khoảng cách đến tâm, nhưng không thay đổi theo hướng. Ta nói điện tích có [đối xứng cầu]{.idx key="đối xứng!cầu"}. Điện trường tại một điểm $P$ ở bên ngoài có thể trông như thế nào? @fig:gau-symmetry (a) đưa ra lập luận. Giả sử điện trường tại $P$ có một thành phần vuông góc với đường thẳng nối tâm $O$ với $P$. Quay toàn bộ hình nửa vòng quanh đường thẳng $OP$. Điện tích trông vẫn như trước, nên điện trường cũng phải như trước. Nhưng phép quay đã đưa thành phần vuông góc với $OP$ sang phía bên kia. Vậy thành phần đó bằng không, và điện trường tại $P$ hướng dọc theo $OP$, thẳng ra xa tâm hoặc thẳng về phía tâm. Cũng theo lập luận đó, độ lớn của nó chỉ có thể phụ thuộc vào khoảng cách $r = OP$.
 
 ::: figure fig:gau-symmetry {fig=e1-03-symmetry width=1}
 Hai lập luận đối xứng. (a) Một quả cầu tích điện. Một điện trường tại $P$ có thành phần vuông góc với bán kính (màu xám, nét đứt) sẽ đổi chiều sau nửa vòng quay quanh đường thẳng $OP$, mà phép quay này không làm thay đổi điện tích. Vậy điện trường nằm dọc theo $OP$ (màu nhấn). (b) Một đường thẳng dài tích điện. Một điện trường tại $P$ có thành phần dọc theo đường thẳng sẽ đổi thành phần đó qua phép đối xứng gương qua mặt phẳng đi qua $P$ và vuông góc với đường thẳng, mà phép đối xứng này không làm thay đổi điện tích. Vậy điện trường hướng thẳng ra xa đường thẳng.
@@ -27,7 +27,7 @@ Ba mặt Gauss. (a) Với đối xứng cầu, một mặt cầu: điện trư�
 ## Vỏ cầu và quả cầu đặc
 
 ::: derivation der:gau-shell (Điện trường của một vỏ cầu tích điện)
-Một vỏ cầu mỏng bán kính $R$ mang điện tích $Q$, phân bố đều. Theo tính đối xứng, điện trường hướng theo bán kính, $\mathbf{E} = E(r)\,\hat{\mathbf{r}}$. Lấy mặt Gauss là một mặt cầu bán kính $r$ cùng tâm. Trên mặt đó $\mathbf{E}\cdot\hat{\mathbf{n}} = E(r)$ không đổi, nên thông lượng là $E(r)\,4\pi r^2$. Bên ngoài vỏ, $r > R$, mặt cầu bao toàn bộ $Q$:
+Một [vỏ cầu]{.idx} mỏng bán kính $R$ mang điện tích $Q$, phân bố đều. Theo tính đối xứng, điện trường hướng theo bán kính, $\mathbf{E} = E(r)\,\hat{\mathbf{r}}$. Lấy mặt Gauss là một mặt cầu bán kính $r$ cùng tâm. Trên mặt đó $\mathbf{E}\cdot\hat{\mathbf{n}} = E(r)$ không đổi, nên thông lượng là $E(r)\,4\pi r^2$. Bên ngoài vỏ, $r > R$, mặt cầu bao toàn bộ $Q$:
 $$ E(r)\,4\pi r^2 = \frac{Q}{\varepsilon_0} , \qquad E(r) = \frac{Q}{4\pi\varepsilon_0 r^2} . $$
 Bên trong, $r < R$, mặt cầu không bao điện tích nào, nên $E(r)\,4\pi r^2 = 0$ và $E(r) = 0$.
 :::
@@ -65,7 +65,7 @@ $$ E = \frac{Q}{4\pi\varepsilon_0 r^2} = \qty{1.80e4}{N/C} . $$
 
 ## Lực hấp dẫn có cùng định luật
 
-Định luật vạn vật hấp dẫn của Newton có cùng dạng với định luật Coulomb: một lực giảm theo $1/r^2$, dọc theo đường thẳng nối hai vật. Chỉ có dấu là khác, vì các khối lượng hút nhau. Vậy trường hấp dẫn $\mathbf{g}$ tuân theo định luật Gauss của riêng nó,
+Định luật vạn vật hấp dẫn của Newton có cùng dạng với định luật Coulomb: một lực giảm theo $1/r^2$, dọc theo đường thẳng nối hai vật. Chỉ có dấu là khác, vì các khối lượng hút nhau. Vậy [trường hấp dẫn]{.idx key="trường hấp dẫn!định luật Gauss cho"} $\mathbf{g}$ tuân theo định luật Gauss của riêng nó,
 $$ \oint_S \mathbf{g}\cdot\hat{\mathbf{n}}\,\mathrm{d}A = -4\pi G M_\text{enc} , $$ {#eq:gau-gravity}
 trong đó $M_\text{enc}$ là khối lượng bên trong $S$, và dấu trừ cho biết trường hướng vào trong. Mọi điều ta đã suy ra cho vỏ cầu và quả cầu đều đúng cho lực hấp dẫn. Bên ngoài một hành tinh có đối xứng cầu, hành tinh tác dụng như một chất điểm ở tâm. Đây là định lí mà Newton đã chứng minh bằng hình học, và nó cho phép M1 coi Trái Đất như một điểm. Bên trong, chỉ có khối lượng ở bán kính nhỏ hơn hút.
 
@@ -82,10 +82,10 @@ Một đường thẳng dài mang điện tích $\lambda$ trên một đơn vị
 $$ E\,2\pi r L = \frac{\lambda L}{\varepsilon_0} , \qquad E = \frac{\lambda}{2\pi\varepsilon_0 r} . $$ {#eq:gau-line}
 :::
 
-Điện trường của một đường thẳng giảm theo $1/r$, chậm hơn điện trường của một điểm. Vì $k = 1/(4\pi\varepsilon_0)$, kết quả là $2k\lambda/r$, giống @eq:efl-line, mà ở Chương 2 cần một tích phân dài. Chiều dài $L$ triệt tiêu, đúng như phải thế, vì ta tự chọn nó. Cùng lập luận đó đúng cho mọi điện tích có đối xứng trụ: một ống tích điện, hay một hình trụ dài có điện tích trong thể tích. Bên ngoài, mỗi vật tác dụng như một đường thẳng có cùng điện tích trên một đơn vị chiều dài. Bên trong một ống mỏng tích điện, điện trường bằng không, như bên trong một vỏ cầu.
+Điện trường của một đường thẳng giảm theo $1/r$, chậm hơn điện trường của một điểm. Vì $k = 1/(4\pi\varepsilon_0)$, kết quả là $2k\lambda/r$, giống @eq:efl-line, mà ở Chương 2 cần một tích phân dài. Chiều dài $L$ triệt tiêu, đúng như phải thế, vì ta tự chọn nó. Cùng lập luận đó đúng cho mọi điện tích có [đối xứng trụ]{.idx key="đối xứng!trụ"}: một ống tích điện, hay một hình trụ dài có điện tích trong thể tích. Bên ngoài, mỗi vật tác dụng như một đường thẳng có cùng điện tích trên một đơn vị chiều dài. Bên trong một ống mỏng tích điện, điện trường bằng không, như bên trong một vỏ cầu.
 
 ::: example ex:gau-coax (Điện trường trong cáp đồng trục)
-Một cáp đồng trục có lõi dây bán kính $a = \qty{1.0}{mm}$ và một ống kim loại bên ngoài bán kính $b = \qty{3.5}{mm}$. Lõi dây mang $\lambda = \qty{5.0}{nC/m}$, và ống mang $-\lambda$. Tìm điện trường giữa hai vật dẫn tại $r = \qty{2.0}{mm}$ và tại mặt lõi dây, và điện trường bên ngoài cáp.
+Một [cáp đồng trục]{.idx} có lõi dây bán kính $a = \qty{1.0}{mm}$ và một ống kim loại bên ngoài bán kính $b = \qty{3.5}{mm}$. Lõi dây mang $\lambda = \qty{5.0}{nC/m}$, và ống mang $-\lambda$. Tìm điện trường giữa hai vật dẫn tại $r = \qty{2.0}{mm}$ và tại mặt lõi dây, và điện trường bên ngoài cáp.
 
 *Ước lượng.* Một điện tích $\qty{5}{nC}$ trên mỗi mét, nhìn từ $\qty{2}{mm}$: $2 \times 10^{10} \times 5 \times 10^{-9}/0{,}002 = 5 \times 10^4$ tính bằng N/C.
 
@@ -105,7 +105,7 @@ Một cáp đồng trục với $a = \qty{1}{mm}$, $b = \qty{3.5}{mm}$ và $\lam
 ## Mặt phẳng và bản dày
 
 ::: derivation der:gau-plane (Điện trường của một mặt phẳng rộng tích điện)
-Một mặt phẳng rộng mang điện tích $\sigma$ trên một đơn vị diện tích. Theo tính đối xứng, điện trường hướng thẳng ra xa mặt phẳng ở cả hai phía, với cùng độ lớn tại cùng khoảng cách. Lấy mặt Gauss là một hộp dẹt, một hình trụ ngắn có hai mặt đáy diện tích $A$ ở hai phía của mặt phẳng, @fig:gau-gauss-surfaces (c). Trên mỗi mặt đáy, điện trường dọc theo pháp tuyến hướng ra ngoài, nên mỗi mặt đáy có thông lượng $EA$. Trên mặt bên, điện trường nằm dọc theo mặt. Hộp dẹt bao điện tích $\sigma A$:
+Một mặt phẳng rộng mang điện tích $\sigma$ trên một đơn vị diện tích. Theo tính đối xứng, điện trường hướng thẳng ra xa mặt phẳng ở cả hai phía, với cùng độ lớn tại cùng khoảng cách. Lấy mặt Gauss là một [hộp dẹt]{.idx}, một hình trụ ngắn có hai mặt đáy diện tích $A$ ở hai phía của mặt phẳng, @fig:gau-gauss-surfaces (c). Trên mỗi mặt đáy, điện trường dọc theo pháp tuyến hướng ra ngoài, nên mỗi mặt đáy có thông lượng $EA$. Trên mặt bên, điện trường nằm dọc theo mặt. Hộp dẹt bao điện tích $\sigma A$:
 $$ 2EA = \frac{\sigma A}{\varepsilon_0} , \qquad E = \frac{\sigma}{2\varepsilon_0} . $$ {#eq:gau-plane}
 :::
 
@@ -115,7 +115,7 @@ $$ 2EA = \frac{\sigma A}{\varepsilon_0} , \qquad E = \frac{\sigma}{2\varepsilon_
 Điện trường trên trục của một đĩa đều bán kính $R$ (màu nhấn), và điện trường của một mặt phẳng vô hạn có cùng điện tích trên một đơn vị diện tích (nét đứt), theo độ cao $z/R$. Chương trình kiểm tra công thức của đĩa bằng một tổng trên 4000 vòng.
 :::
 
-Một bản dày bề dày $d$ có mật độ điện tích $\rho$ trong thể tích có cùng tính đối xứng. Một hộp dẹt có tâm trên mặt phẳng giữa và vươn tới độ cao $z$ bao $\rho\cdot 2zA$ khi $|z| < d/2$, và bao $\rho dA$ khi hộp vươn ra ngoài bản. Vậy điện trường tăng theo đường thẳng, $E = \rho z/\varepsilon_0$, bên trong, và bằng hằng số $\rho d/(2\varepsilon_0)$ bên ngoài, @fig:gau-ball-slab (b).
+Một [bản dày]{.idx key="bản dày tích điện"} bề dày $d$ có mật độ điện tích $\rho$ trong thể tích có cùng tính đối xứng. Một hộp dẹt có tâm trên mặt phẳng giữa và vươn tới độ cao $z$ bao $\rho\cdot 2zA$ khi $|z| < d/2$, và bao $\rho dA$ khi hộp vươn ra ngoài bản. Vậy điện trường tăng theo đường thẳng, $E = \rho z/\varepsilon_0$, bên trong, và bằng hằng số $\rho d/(2\varepsilon_0)$ bên ngoài, @fig:gau-ball-slab (b).
 
 ::: figure fig:gau-ball-slab {fig=e1-03-ball-slab width=1}
 (a) Điện trường của một quả cầu có mật độ điện tích tăng theo $\rho \propto r$: nó tăng theo $r^2$ bên trong, và bằng $kQ/r^2$ bên ngoài. Một quả cầu đều (nét đứt) được vẽ để so sánh. (b) Điện trường của một bản dày có mật độ đều: nó tăng theo đường thẳng qua bản và không đổi bên ngoài.
@@ -123,7 +123,7 @@ Một bản dày bề dày $d$ có mật độ điện tích $\rho$ trong thể 
 
 ## Điện tích của Trái Đất
 
-Điện trường của mặt phẳng có một ví dụ lớn ngay dưới chân ta. Khi trời quang, xa các cơn bão, có một điện trường khoảng $\qty{130}{V/m}$ gần mặt đất, và nó hướng xuống. Vôn trên mét là đơn vị mà các nhà khí tượng dùng; Chương 4 cho thấy nó bằng niutơn trên culông. Bản ghi tốt nhất về điện trường này trên các đại dương đến từ con tàu nghiên cứu Carnegie, đã đo nó trong các chuyến đi biển cho đến năm 1929. @fig:gau-carnegie cho thấy điện trường trung bình của mỗi giờ trong ngày từ các phép đo này, theo cách Harrison phân tích lại chúng năm 2013 [@harrison2013]. Điện trường lớn nhất vào khoảng 19 giờ giờ quốc tế, tại mọi nơi trên các đại dương vào cùng một lúc. Đường cong hằng ngày này, đường cong Carnegie, đi theo các cơn dông trên toàn thế giới, mạnh nhất vào buổi chiều trên châu Mĩ. Các cơn dông nạp điện cho Trái Đất, và không khí ở vùng trời quang từ từ để điện tích rò trở lại.
+Điện trường của mặt phẳng có một ví dụ lớn ngay dưới chân ta. Khi [trời quang]{.idx key="điện trường khi trời quang"}, xa các cơn bão, có một điện trường khoảng $\qty{130}{V/m}$ gần mặt đất, và nó hướng xuống. Vôn trên mét là đơn vị mà các nhà khí tượng dùng; Chương 4 cho thấy nó bằng niutơn trên culông. Bản ghi tốt nhất về điện trường này trên các đại dương đến từ con tàu nghiên cứu Carnegie, đã đo nó trong các chuyến đi biển cho đến năm 1929. @fig:gau-carnegie cho thấy điện trường trung bình của mỗi giờ trong ngày từ các phép đo này, theo cách [Harrison]{.idx key="Harrison, R. Giles"} phân tích lại chúng năm 2013 [@harrison2013]. Điện trường lớn nhất vào khoảng 19 giờ giờ quốc tế, tại mọi nơi trên các đại dương vào cùng một lúc. Đường cong hằng ngày này, [đường cong Carnegie]{.idx}, đi theo các cơn dông trên toàn thế giới, mạnh nhất vào buổi chiều trên châu Mĩ. Các cơn dông nạp điện cho Trái Đất, và không khí ở vùng trời quang từ từ để điện tích rò trở lại.
 
 ::: figure fig:gau-carnegie {fig=e1-03-carnegie width=0.9}
 Điện trường khi trời quang trên các đại dương theo giờ quốc tế, từ chuyến đi biển của tàu Carnegie năm 1928 và 1929 [@harrison2013]. Chấm: trung bình của mỗi giờ. Đường cong: đường khớp theo cả năm. Dải: khoảng biến thiên của các đường khớp theo mùa. Thang bên phải cho độ lớn của điện tích trên một đơn vị diện tích trên mặt biển, $\sigma = \varepsilon_0 E$.

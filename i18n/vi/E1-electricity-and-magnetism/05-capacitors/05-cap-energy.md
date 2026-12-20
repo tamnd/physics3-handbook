@@ -1,7 +1,7 @@
 ---
 title: Năng lượng của tụ điện
 source: content/E1-electricity-and-magnetism/05-capacitors/05-cap-energy.md
-source_hash: "8d119e60"
+source_hash: "0f201820"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -25,11 +25,11 @@ Hiệu điện thế $v = q/C$ của một tụ điện theo điện tích $q$ c
 Nguồn điện đưa toàn bộ điện tích $Q$ qua hiệu điện thế đầy đủ $V$ của nó, nên nó thực hiện công $QV$. Chỉ một nửa, $\tfrac12 QV$, đi vào tụ điện. Nửa còn lại làm nóng dây dẫn và nguồn trong khi có dòng điện, dù điện trở của chúng là bao nhiêu; Chương 6 cho thấy điều này với một điện trở trong mạch.
 
 ::: example ex:cap-flash (Đèn chớp của máy ảnh)
-Tụ điện của đèn chớp trong @fig:cap-opening có $C = \qty{120}{µF}$ và được tích điện đến \qty{330}{V}. Tìm điện tích và năng lượng của nó, và công suất trung bình của đèn chớp nếu tụ phóng hết điện trong \qty{1.0}{ms}.
+[Tụ điện của đèn chớp]{.idx key="tụ điện đèn chớp"} trong @fig:cap-opening có $C = \qty{120}{µF}$ và được tích điện đến \qty{330}{V}. Tìm điện tích và năng lượng của nó, và công suất trung bình của đèn chớp nếu tụ phóng hết điện trong \qty{1.0}{ms}.
 
 Điện tích là $Q = CV = \qty{120e-6}{F} \times \qty{330}{V} = \qty{0.040}{C}$. Năng lượng là
 $$ U = \tfrac12 CV^2 = \tfrac12 \times \qty{120e-6}{F} \times (\qty{330}{V})^2 = \qty{6.5}{J} . $$
-Trong \qty{1.0}{ms}, công suất trung bình là $\qty{6.5}{J}/\qty{1.0e-3}{s} = \qty{6.5}{kW}$. Pin AA chỉ cho công suất vài oát, nên nó cần vài giây để nạp đầy tụ. Tụ điện tích trữ năng lượng và trả lại nhanh hơn một nghìn lần.
+Trong \qty{1.0}{ms}, công suất trung bình là $\qty{6.5}{J}/\qty{1.0e-3}{s} = \qty{6.5}{kW}$. [Pin AA]{.idx key="pin AA"} chỉ cho công suất vài oát, nên nó cần vài giây để nạp đầy tụ. Tụ điện tích trữ năng lượng và trả lại nhanh hơn một nghìn lần.
 :::
 
 ## Năng lượng trong điện trường
@@ -66,7 +66,7 @@ Khi điện tích không đổi, $E = Q/(\varepsilon_0 A)$ không phụ thuộc 
 
 Tại sao là $\tfrac12 QE$ mà không phải $QE$? Điện trường $E$ giữa hai bản là tổng điện trường của hai bản, mỗi bản cho $E/2$ (@fig:cap-force). Một bản không tự đẩy chính nó, nên mỗi bản chỉ chịu điện trường $E/2$ của bản kia. Chia @eq:cap-force cho $A$: lực kéo lên mỗi mét vuông của một bản là
 $$ \frac{F}{A} = \frac{\sigma^2}{2\varepsilon_0} = \frac{\varepsilon_0E^2}{2} = u_E . $$ {#eq:cap-pressure}
-Điều này cũng đúng tại bề mặt của mọi vật dẫn tích điện. Bên trong kim loại điện trường bằng không và bên ngoài nó bằng $\sigma/\varepsilon_0$, còn điện tích của lớp bề mặt chịu giá trị trung bình của hai giá trị đó, $\sigma/(2\varepsilon_0)$. Vậy mỗi mặt kim loại tích điện chịu một lực kéo ra ngoài bằng $\sigma^2/(2\varepsilon_0)$ trên mỗi mét vuông, dù $\sigma$ mang dấu nào. Dụng cụ đo làm từ lon nước ngọt ở Chương 2 dùng lực kéo này.
+Điều này cũng đúng tại bề mặt của mọi vật dẫn tích điện. Bên trong kim loại điện trường bằng không và bên ngoài nó bằng $\sigma/\varepsilon_0$, còn điện tích của lớp bề mặt chịu giá trị trung bình của hai giá trị đó, $\sigma/(2\varepsilon_0)$. Vậy mỗi mặt kim loại tích điện chịu một lực kéo ra ngoài bằng $\sigma^2/(2\varepsilon_0)$ trên mỗi mét vuông, dù $\sigma$ mang dấu nào. [Dụng cụ đo làm từ lon nước ngọt]{.idx key="dụng cụ đo lon nước ngọt"} ở Chương 2 dùng lực kéo này.
 
 ::: figure fig:cap-force {fig=e1-05-force width=0.8}
 Lực giữa hai bản. Mỗi bản tạo điện trường có độ lớn $E/2$ ở cả hai phía của nó (các mũi tên mảnh). Giữa hai bản, hai điện trường cộng lại thành $E$; bên ngoài chúng triệt tiêu nhau. Bản trên, mang $+Q$, chỉ chịu điện trường của bản dưới, $E/2$, nên bị kéo xuống với lực $\tfrac12 QE$; bản dưới bị kéo lên với lực có cùng độ lớn.

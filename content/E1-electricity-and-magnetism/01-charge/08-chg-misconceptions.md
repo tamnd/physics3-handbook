@@ -2,7 +2,7 @@
 title: Misconceptions
 ---
 
-Six wrong ideas about charge are common, also among students who can solve the problems of this chapter. Each one below comes with the evidence against it.
+Six [wrong ideas]{.idx key="misconceptions!about charge"} about charge are common, also among students who can solve the problems of this chapter. Each one below comes with the evidence against it.
 
 ::: misconception mis:chg-rubbing-makes-charge (Rubbing makes charge)
 Rubbing moves electrons from one surface to the other. After you rub a balloon on your hair, the hair has exactly the positive charge that matches the negative charge of the balloon (@sec:chg-conservation). Put them together, and the attraction goes away.

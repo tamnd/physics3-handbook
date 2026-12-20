@@ -30,7 +30,7 @@ Go from $A$ to $B$ along one path and back to $A$ along another. The work on the
 $$ \oint \mathbf{E}\cdot\mathrm{d}\mathbf{l} = 0 \quad \text{for every closed loop.} $$ {#eq:pot-loop}
 A force whose work round every closed loop is zero is a conservative force (M1, Chapter 6). Gravity and the force of a spring are conservative; friction is not. So the electric force of charges at rest is conservative too.
 
-@eq:pot-loop has a local form. By Stokes's theorem (math3:N2, Chapter 12), the integral of $\mathbf{E}$ round a small loop equals the curl $\nabla\times\mathbf{E}$ times the area of the loop. Since the integral is zero for every small loop,
+@eq:pot-loop has a local form. By [Stokes's theorem]{.idx key="Stokes' theorem"} (math3:N2, Chapter 12), the integral of $\mathbf{E}$ round a small loop equals the curl $\nabla\times\mathbf{E}$ times the area of the loop. Since the integral is zero for every small loop,
 $$ \nabla\times\mathbf{E} = \mathbf{0} . $$ {#eq:pot-curl}
 A field with zero curl has no whirls: its field lines never close on themselves. The lines of Chapter 2 start on positive charges and end on negative ones, as this says. Chapter 10 shows that a changing magnetic field makes an electric field whose lines do close. Then @eq:pot-loop fails, and the work round a loop is the voltage of a generator. In this chapter all charges are at rest.
 
@@ -61,7 +61,7 @@ In a nucleus two protons are about $\qty{2.0}{fm}$ apart ($\qty{1}{fm} = \qty{1e
 
 With $e = \const[4]{e}$,
 $$ U = \frac{ke^2}{r} = \frac{\qty{8.99e9}{N m^2/C^2} \times (\const[4]{e})^2}{\qty{2.0e-15}{m}} = \qty{1.15e-13}{J} . $$
-For two water molecules in contact the energy of the bond between them is near $\qty{4e-20}{J}$. The energy of the two protons is more than a million times larger. The strong nuclear force, which pulls the protons together at these distances, must be stronger still.
+For two water molecules in contact the energy of the bond between them is near $\qty{4e-20}{J}$. The energy of the two protons is more than a million times larger. The [strong nuclear force]{.idx}, which pulls the protons together at these distances, must be stronger still.
 
 If the protons were released, the energy would become kinetic energy. By symmetry each proton gets half, $\qty{5.8e-14}{J}$, and far apart each has the speed
 $$ v = \sqrt{\frac{2 \times \qty{5.77e-14}{J}}{\const[4]{m_p}}} = \qty{8.3e6}{m/s} , $$

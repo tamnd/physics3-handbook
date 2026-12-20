@@ -2,7 +2,7 @@
 title: Ampère's law
 ---
 
-The Biot-Savart law gives the field of any circuit, but the integral is often hard. For charges, Gauss's law of Chapter 3 gave the field of a sphere, a line and a plane in a few lines, from a statement about the flux through a closed surface. The magnetic field has a law of the same kind. It is not about the flux through a closed surface, which is always zero for $\mathbf{B}$, as @sec:bsv-differential shows. It is about the line integral round a closed curve.
+The Biot-Savart law gives the field of any circuit, but the integral is often hard. For charges, Gauss's law of Chapter 3 gave the field of a sphere, a line and a plane in a few lines, from a statement about the flux through a closed surface. The magnetic field has a law of the same kind. It is not about the flux through a closed surface, which is always zero for $\mathbf{B}$, as @sec:bsv-differential shows. It is about the [line integral]{.idx} round a closed curve.
 
 ## Circulation
 
@@ -12,7 +12,7 @@ $$ \Gamma = \oint_C \mathbf{B}\cdot\mathrm{d}\boldsymbol{\ell} , $$ {#eq:bsv-cir
 taken once round the curve in a chosen direction. The direction is part of the definition: the other direction gives $-\Gamma$.
 :::
 
-Cut the curve into small steps $\mathrm{d}\boldsymbol{\ell}$. Each step adds the part of $\mathbf{B}$ along the step, times its length. A field that runs along the curve gives a large circulation, and a field at right angles to the curve gives none. Math 3.0 computes line integrals of this kind in math3:N2, Chapter 12. In fluids, the circulation of the velocity measures how much the fluid turns round the curve, and the name comes from there.
+Cut the curve into small steps $\mathrm{d}\boldsymbol{\ell}$. Each step adds the part of $\mathbf{B}$ along the step, times its length. A field that runs along the curve gives a large circulation, and a field at right angles to the curve gives none. Math 3.0 computes line integrals of this kind in math3:N2, Chapter 12. In fluids, the [circulation]{.idx sub="in fluids"} of the velocity measures how much the fluid turns round the curve, and the name comes from there.
 
 ::: derivation der:bsv-ampere-wire (The circulation round a long wire)
 A long straight wire carries the current $I$ out of the page. First take a circle of radius $r$ round the wire, counterclockwise. The field @eq:bsv-wire is along the circle at every point, with the constant size $\mu_0 I/(2\pi r)$, so
@@ -36,7 +36,7 @@ $$ \oint_C \mathbf{B}\cdot\mathrm{d}\boldsymbol{\ell} = \mu_0 I_\text{enc} . $$ 
 The current $I_\text{enc}$ counts as positive when it flows in the direction of the thumb of the right hand whose fingers curl along $C$, and as negative in the other direction.
 :::
 
-This is **Ampère's law**. Ampère did not write the law in this form. It carries his name because it follows from his work on the forces between currents [@ampere1826]. Read it as you read Gauss's law. On the left is the total field, from all currents, inside the curve and outside it. On the right is only the current that passes through the curve. A current outside the curve changes the field on the curve, but not the circulation. @fig:bsv-enclosed shows four wires and one curve: only the wires that the curve goes round count, each with its sign.
+This is **Ampère's law**. [Ampère]{.idx key="Ampère, André-Marie"} did not write the law in this form. It carries his name because it follows from his work on the forces between currents [@ampere1826]. Read it as you read Gauss's law. On the left is the total field, from all currents, inside the curve and outside it. On the right is only the current that passes through the curve. A current outside the curve changes the field on the curve, but not the circulation. @fig:bsv-enclosed shows four wires and one curve: only the wires that the curve goes round count, each with its sign.
 
 ::: figure fig:bsv-enclosed {fig=e1-08-enclosed width=0.9 interactive=ampere-loop}
 Four long wires seen end on, with the currents $I_1 = \qty{2}{A}$ and $I_2 = \qty{3}{A}$ out of the page, $I_3 = \qty{1}{A}$ into the page and $I_4 = \qty{5}{A}$ out of the page, and a closed curve $C$, taken counterclockwise. The curve goes round the first three wires, so $I_\text{enc} = 2 + 3 - 1 = \qty{4}{A}$. The wire with $I_4$ changes the field on the curve but not the circulation. On the site you drag the curve, and the circulation, summed step by step, changes only when a wire crosses it.
@@ -83,7 +83,7 @@ $$ B h = \mu_0 n h I, \qquad B = \mu_0 n I . $$ {#eq:bsv-solenoid}
 The side $ab$ can be at any distance from the axis, so the field is the same at every point inside.
 :::
 
-The field inside a long solenoid depends on the turns per metre and on the current, and not on the radius. A thin solenoid and a wide solenoid with the same $n$ and $I$ have the same field. That answers the second question of @fig:bsv-predict. A wide solenoid has longer turns and needs more wire, but each turn is farther from the centre, and the two effects cancel. The field of a coil whose turns sit at one place, @eq:bsv-loop-centre, does fall with the radius. For the solenoid the length is fixed, not the place.
+The field inside a long [solenoid]{.idx sub="field inside"} depends on the turns per metre and on the current, and not on the radius. A thin solenoid and a wide solenoid with the same $n$ and $I$ have the same field. That answers the second question of @fig:bsv-predict. A wide solenoid has longer turns and needs more wire, but each turn is farther from the centre, and the two effects cancel. The field of a coil whose turns sit at one place, @eq:bsv-loop-centre, does fall with the radius. For the solenoid the length is fixed, not the place.
 
 ::: example ex:bsv-solenoid (A laboratory solenoid)
 A solenoid has 1000 turns on each metre and carries \qty{2.0}{A}. Find the field inside.
@@ -91,7 +91,7 @@ A solenoid has 1000 turns on each metre and carries \qty{2.0}{A}. Find the field
 *Solution.* By @eq:bsv-solenoid,
 $$ B = \mu_0 n I = \const{mu_0} \times \qty{1000}{1/m} \times \qty{2.0}{A} = \qty{2.5e-3}{T} . $$
 
-*Check.* 1000 turns on a metre means turns of wire about \qty{1}{mm} thick, side by side. A field of \qty{2.5}{mT} is about 50 times the field of the Earth. For a field of \qty{1}{T} the same solenoid would need \qty{800}{A}, and the wire would melt. Strong magnets use many layers of turns, iron (Chapter 9), or wires that superconduct.
+*Check.* 1000 turns on a metre means turns of wire about \qty{1}{mm} thick, side by side. A field of \qty{2.5}{mT} is about 50 times the field of the Earth. For a field of \qty{1}{T} the same solenoid would need \qty{800}{A}, and the wire would melt. Strong magnets use many layers of turns, iron (Chapter 9), or wires that [superconduct]{.idx key="superconducting magnet"}.
 :::
 
 A real solenoid has ends. @fig:bsv-solenoid-axis shows the field on the axis of a solenoid of length $L$ and radius $R$, as the sum of @eq:bsv-loop-axis over its turns. At the centre it is close to $\mu_0 n I$ when $L$ is a few times $R$. At each end it is half of that, because the solenoid looks infinite to one side only: the field at an end is half the field of a solenoid that goes on to both sides.
@@ -104,7 +104,7 @@ The field on the axis of a solenoid of radius $R$ and length $L$, in units of $\
 
 A **toroid** is a solenoid bent into a ring, so that it has no ends: a wire wound with $N$ turns round a ring of any cross-section, @fig:bsv-toroid. By symmetry, the field lines are circles round the axis of the ring. Take a circle of radius $r$ about that axis as the loop. Inside the ring, the loop goes round all $N$ turns, each with the current $I$ through it in the same direction:
 $$ B\,2\pi r = \mu_0 N I, \qquad B = \frac{\mu_0 N I}{2\pi r} . $$ {#eq:bsv-toroid}
-A loop outside the ring, either in the hole or beyond the outer edge, has zero net current through it. In the hole no current passes, and beyond the outer edge every turn passes once up and once down. So the field outside a toroid is zero.
+A loop outside the ring, either in the hole or beyond the outer edge, has zero net current through it. In the hole no current passes, and beyond the outer edge every turn passes once up and once down. So the field outside a [toroid]{.idx sub="field outside"} is zero.
 
 ::: figure fig:bsv-toroid {fig=e1-08-toroid width=1}
 (a) A toroid of $N$ turns seen from above, with an Amperian circle of radius $r$ inside the ring and two outside it. (b) The field against $r$: zero in the hole, $\mu_0 N I/(2\pi r)$ inside the ring from the inner radius $a$ to the outer radius $b$, and zero outside.

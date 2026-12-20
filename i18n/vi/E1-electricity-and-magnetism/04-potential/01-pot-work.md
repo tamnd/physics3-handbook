@@ -1,7 +1,7 @@
 ---
 title: Công và thế năng
 source: content/E1-electricity-and-magnetism/04-potential/01-pot-work.md
-source_hash: "5f4a44b1"
+source_hash: "93db2a22"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Bây giờ cho $q$ chuyển động ở gần nhiều điện tích cố định
 $$ \oint \mathbf{E}\cdot\mathrm{d}\mathbf{l} = 0 \quad \text{với mọi vòng kín.} $$ {#eq:pot-loop}
 Một lực có công trên mọi vòng kín bằng không là một lực thế (M1, Chương 6). Trọng lực và lực đàn hồi của lò xo là lực thế; lực ma sát thì không. Vậy lực điện của các điện tích đứng yên cũng là lực thế.
 
-@eq:pot-loop có một dạng cục bộ. Theo định lí Stokes (math3:N2, Chương 12), tích phân của $\mathbf{E}$ trên một vòng nhỏ bằng rôta $\nabla\times\mathbf{E}$ nhân với diện tích của vòng. Vì tích phân đó bằng không với mọi vòng nhỏ,
+@eq:pot-loop có một dạng cục bộ. Theo [định lí Stokes]{.idx} (math3:N2, Chương 12), tích phân của $\mathbf{E}$ trên một vòng nhỏ bằng rôta $\nabla\times\mathbf{E}$ nhân với diện tích của vòng. Vì tích phân đó bằng không với mọi vòng nhỏ,
 $$ \nabla\times\mathbf{E} = \mathbf{0} . $$ {#eq:pot-curl}
 Một trường có rôta bằng không thì không có xoáy: các đường sức của nó không bao giờ khép kín. Các đường sức của Chương 2 bắt đầu trên điện tích dương và kết thúc trên điện tích âm, đúng như điều này nói. Chương 10 cho thấy một từ trường biến thiên tạo ra một điện trường có các đường sức khép kín. Khi đó @eq:pot-loop không còn đúng, và công trên một vòng kín là điện áp của một máy phát điện. Trong chương này, mọi điện tích đều đứng yên.
 
@@ -65,7 +65,7 @@ Trong một hạt nhân, hai proton cách nhau khoảng $\qty{2.0}{fm}$ ($\qty{1
 
 Với $e = \const[4]{e}$,
 $$ U = \frac{ke^2}{r} = \frac{\qty{8.99e9}{N m^2/C^2} \times (\const[4]{e})^2}{\qty{2.0e-15}{m}} = \qty{1.15e-13}{J} . $$
-Với hai phân tử nước nằm sát nhau, năng lượng của liên kết giữa chúng vào khoảng $\qty{4e-20}{J}$. Năng lượng của hai proton lớn hơn một triệu lần. Lực hạt nhân mạnh, lực kéo các proton lại với nhau ở những khoảng cách này, phải còn mạnh hơn nữa.
+Với hai phân tử nước nằm sát nhau, năng lượng của liên kết giữa chúng vào khoảng $\qty{4e-20}{J}$. Năng lượng của hai proton lớn hơn một triệu lần. [Lực hạt nhân mạnh]{.idx key="lực hạt nhân mạnh"}, lực kéo các proton lại với nhau ở những khoảng cách này, phải còn mạnh hơn nữa.
 
 Nếu các proton được thả ra, năng lượng này sẽ trở thành động năng. Do tính đối xứng, mỗi proton nhận một nửa, $\qty{5.8e-14}{J}$, và khi đã ở xa nhau, mỗi proton có tốc độ
 $$ v = \sqrt{\frac{2 \times \qty{5.77e-14}{J}}{\const[4]{m_p}}} = \qty{8.3e6}{m/s} , $$

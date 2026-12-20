@@ -1,12 +1,12 @@
 ---
 title: Lưỡng cực điện
 source: content/E1-electricity-and-magnetism/02-electric-field/03-efl-dipole.md
-source_hash: "ea330095"
+source_hash: "70cc259f"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
 
-Một phân tử nước không có điện tích tổng, nhưng các electron của nó nằm gần nguyên tử oxy hơn các nguyên tử hiđrô. Một đầu của phân tử mang điện âm và đầu kia mang điện dương. Nhiều phân tử có tính chất này, và một nguyên tử bị kéo giãn trong điện trường cũng vậy. Mô hình đơn giản nhất cho tất cả các trường hợp đó là một cặp điện tích trái dấu.
+Một [phân tử nước]{.idx} không có điện tích tổng, nhưng các electron của nó nằm gần nguyên tử oxy hơn các nguyên tử hiđrô. Một đầu của phân tử mang điện âm và đầu kia mang điện dương. Nhiều phân tử có tính chất này, và một nguyên tử bị kéo giãn trong điện trường cũng vậy. Mô hình đơn giản nhất cho tất cả các trường hợp đó là một cặp điện tích trái dấu.
 
 ::: definition def:efl-dipole (Lưỡng cực điện và mômen lưỡng cực điện)
 Một **lưỡng cực điện** là một cặp điện tích $+q$ và $-q$ đặt cách nhau một khoảng cố định $d$. **Mômen lưỡng cực điện** của nó là vectơ
@@ -14,7 +14,7 @@ $$ \mathbf{p} = q\,\mathbf{d} , $$ {#eq:efl-dipole-moment}
 trong đó $\mathbf{d}$ là vectơ đi từ $-q$ đến $+q$. Độ lớn của $\mathbf{p}$ là $p = qd$, và đơn vị SI của nó là culông mét, C m.
 :::
 
-Điện tích tổng của một lưỡng cực bằng không. Ở xa, điện trường của $+q$ và $-q$ gần như triệt tiêu nhau, nhưng không hoàn toàn, vì một điện tích ở gần hơn điện tích kia một chút. Ta tính phần còn lại, trước hết trên trục của lưỡng cực, sau đó trên đường trung trực của nó.
+Điện tích tổng của một lưỡng cực bằng không. Ở xa, điện trường của $+q$ và $-q$ gần như triệt tiêu nhau, nhưng không hoàn toàn, vì một điện tích ở gần hơn điện tích kia một chút. Ta tính phần còn lại, trước hết trên trục của lưỡng cực, sau đó trên [đường trung trực]{.idx key="lưỡng cực điện!điện trường trên đường trung trực"} của nó.
 
 ## Điện trường trên trục
 
@@ -33,7 +33,7 @@ Kết quả này là chính xác. Ở xa lưỡng cực, tại $z \gg d$, số h
 $$ E_z \approx \frac{2kp}{z^3} . $$ {#eq:efl-dipole-axis}
 :::
 
-Điện trường ở xa chỉ phụ thuộc vào $q$ và $d$ qua tích $p$ của chúng. Một lưỡng cực có điện tích gấp đôi và khoảng cách bằng một nửa có cùng điện trường ở xa. Vì thế $p$, chứ không phải $q$ hay $d$, mô tả một lưỡng cực: trong một phân tử, bạn thậm chí không thể nói các điện tích nằm ở đâu, nhưng bạn đo được $p$.
+[Điện trường ở xa]{.idx key="lưỡng cực điện!điện trường ở xa"} chỉ phụ thuộc vào $q$ và $d$ qua tích $p$ của chúng. Một lưỡng cực có điện tích gấp đôi và khoảng cách bằng một nửa có cùng điện trường ở xa. Vì thế $p$, chứ không phải $q$ hay $d$, mô tả một lưỡng cực: trong một phân tử, bạn thậm chí không thể nói các điện tích nằm ở đâu, nhưng bạn đo được $p$.
 
 Có một cách thứ hai để thấy lũy thừa $1/z^3$. Riêng điện trường của $+q$ là $kq/z^2$ tại khoảng cách $z$. Điện trường lưỡng cực là hiệu của hàm này tại hai điểm cách nhau một khoảng $d$, là $z - d/2$ và $z + d/2$. Với $d$ nhỏ, hiệu của một hàm tại hai điểm gần nhau bằng $d$ nhân với đạo hàm của nó:
 $$ E_z \approx -d\,\frac{\mathrm{d}}{\mathrm{d}z}\left(\frac{kq}{z^2}\right) = \frac{2kqd}{z^3} . $$
@@ -62,7 +62,7 @@ Hướng của điện trường của một lưỡng cực với $\mathbf{p}$ h
 
 ## Điện trường giảm nhanh đến mức nào?
 
-@fig:efl-dipole-loglog vẽ điện trường trên trục theo khoảng cách trên hệ trục log-log. Một quy luật lũy thừa $E = Cz^n$ là một đường thẳng có hệ số góc $n$ trên hệ trục như vậy, vì $\log E = \log C + n\log z$. Điện trường của một điện tích có hệ số góc $-2$. Điện trường lưỡng cực uốn dần về một đường thẳng có hệ số góc $-3$ khi $z$ lớn gấp vài lần $d$.
+@fig:efl-dipole-loglog vẽ điện trường trên trục theo khoảng cách trên [hệ trục log-log]{.idx key="đồ thị log-log"}. Một quy luật lũy thừa $E = Cz^n$ là một đường thẳng có hệ số góc $n$ trên hệ trục như vậy, vì $\log E = \log C + n\log z$. Điện trường của một điện tích có hệ số góc $-2$. Điện trường lưỡng cực uốn dần về một đường thẳng có hệ số góc $-3$ khi $z$ lớn gấp vài lần $d$.
 
 ::: figure fig:efl-dipole-loglog {fig=e1-02-dipole-loglog width=0.8 interactive=dipole-far-field}
 Điện trường trên trục của một lưỡng cực (đường liền) theo $z/d$, trên hệ trục log-log, tính theo đơn vị $kq/d^2$. Ở xa, nó theo điện trường xa $2kp/z^3$ (nét đứt, hệ số góc $-3$). Điện trường $kq/z^2$ của một điện tích (màu xám, hệ số góc $-2$) giảm chậm hơn.
@@ -82,7 +82,7 @@ Tại $z = 5d$, $d^2/(4z^2) = 1/100$, và tỉ số là $0{,}99^{-2} = 1{,}020$.
 
 ## Phân tử là lưỡng cực
 
-Trong một phân tử nước, nguyên tử oxy kéo các electron dùng chung về phía nó. Đầu oxy mang một điện tích âm nhỏ, kí hiệu $\delta^-$, còn các đầu hiđrô mang các điện tích dương nhỏ $\delta^+$ (@fig:efl-water). Mômen lưỡng cực của nước, đo từ độ dịch chuyển của các vạch phổ của nó trong một điện trường đặt vào, là $p = 1{,}855$ debye [@clough1973]. Một debye bằng $\qty{3.336e-30}{C m}$, nên $p = \qty{6.19e-30}{C m}$. Mômen hướng từ oxy tới điểm giữa hai nguyên tử hiđrô. Nếu phân tử chỉ gồm các điện tích $+e$ và $-e$, chúng sẽ chỉ cách nhau $p/e = \qty{0.039}{nm}$, chưa bằng một nửa độ dài của liên kết O-H. Các điện tích của một phân tử thật phân bố trải ra, và mô hình hai điện tích điểm chỉ cho điện trường ở xa.
+Trong một phân tử nước, nguyên tử oxy kéo các electron dùng chung về phía nó. Đầu oxy mang một điện tích âm nhỏ, kí hiệu $\delta^-$, còn các đầu hiđrô mang các điện tích dương nhỏ $\delta^+$ (@fig:efl-water). Mômen lưỡng cực của nước, đo từ độ dịch chuyển của các vạch phổ của nó trong một điện trường đặt vào, là $p = 1{,}855$ [debye]{.idx} [@clough1973]. Một debye bằng $\qty{3.336e-30}{C m}$, nên $p = \qty{6.19e-30}{C m}$. Mômen hướng từ oxy tới điểm giữa hai nguyên tử hiđrô. Nếu phân tử chỉ gồm các điện tích $+e$ và $-e$, chúng sẽ chỉ cách nhau $p/e = \qty{0.039}{nm}$, chưa bằng một nửa độ dài của liên kết O-H. Các điện tích của một phân tử thật phân bố trải ra, và mô hình hai điện tích điểm chỉ cho điện trường ở xa.
 
 ::: figure fig:efl-water {fig=e1-02-water width=0.8}
 Phân tử nước vẽ theo tỉ lệ: các liên kết O-H dài 95,8 pm hợp với nhau một góc $104{,}5^\circ$ [@hoy1979]. Đầu oxy mang điện âm và các đầu hiđrô mang điện dương. Mômen lưỡng cực $\mathbf{p}$ hướng từ oxy tới điểm giữa hai nguyên tử hiđrô.

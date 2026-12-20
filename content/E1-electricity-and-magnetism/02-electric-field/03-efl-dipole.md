@@ -2,7 +2,7 @@
 title: The dipole
 ---
 
-A water molecule has no net charge, but its electrons sit closer to the oxygen atom than to the hydrogen atoms. One end of the molecule is negative and the other end positive. Many molecules are like this, and so is a stretched atom in a field. The simplest model of all of them is a pair of opposite charges.
+A [water molecule]{.idx} has no net charge, but its electrons sit closer to the oxygen atom than to the hydrogen atoms. One end of the molecule is negative and the other end positive. Many molecules are like this, and so is a stretched atom in a field. The simplest model of all of them is a pair of opposite charges.
 
 ::: definition def:efl-dipole (Electric dipole and dipole moment)
 An **electric dipole** is a pair of charges $+q$ and $-q$ at a fixed distance $d$. Its **dipole moment** is the vector
@@ -10,7 +10,7 @@ $$ \mathbf{p} = q\,\mathbf{d} , $$ {#eq:efl-dipole-moment}
 where $\mathbf{d}$ is the vector from $-q$ to $+q$. The size of $\mathbf{p}$ is $p = qd$, and its SI unit is the coulomb metre, C m.
 :::
 
-The net charge of a dipole is zero. Far away, the fields of $+q$ and $-q$ almost cancel, but not fully, because one charge is a little nearer than the other. We compute what is left, first on the axis of the dipole, then on its bisector.
+The net charge of a dipole is zero. Far away, the fields of $+q$ and $-q$ almost cancel, but not fully, because one charge is a little nearer than the other. We compute what is left, first on the axis of the dipole, then on its [bisector]{.idx key="dipole!field on the bisector"}.
 
 ## The field on the axis
 
@@ -29,7 +29,7 @@ This result is exact. Far from the dipole, at $z \gg d$, the term $d^2/4$ is sma
 $$ E_z \approx \frac{2kp}{z^3} . $$ {#eq:efl-dipole-axis}
 :::
 
-The far field depends on $q$ and $d$ only through their product $p$. A dipole with twice the charge and half the distance has the same far field. This is why $p$, not $q$ or $d$, describes a dipole: in a molecule you cannot even say where the charges are, but you can measure $p$.
+The [far field]{.idx key="dipole!far field of"} depends on $q$ and $d$ only through their product $p$. A dipole with twice the charge and half the distance has the same far field. This is why $p$, not $q$ or $d$, describes a dipole: in a molecule you cannot even say where the charges are, but you can measure $p$.
 
 There is a second way to see the power $1/z^3$. The field of $+q$ on its own is $kq/z^2$ at the distance $z$. The dipole field is the difference between this function at two points a distance $d$ apart, $z - d/2$ and $z + d/2$. For a small $d$, a difference of a function at two close points is $d$ times its derivative:
 $$ E_z \approx -d\,\frac{\mathrm{d}}{\mathrm{d}z}\left(\frac{kq}{z^2}\right) = \frac{2kqd}{z^3} . $$
@@ -58,7 +58,7 @@ The direction of the field of a dipole with $\mathbf{p}$ up, as arrows of one le
 
 ## How fast does the field fall?
 
-@fig:efl-dipole-loglog plots the field on the axis against the distance on log-log axes. A power law $E = Cz^n$ is a straight line of slope $n$ on such axes, because $\log E = \log C + n\log z$. The field of one charge has the slope $-2$. The dipole field bends onto a line of slope $-3$ when $z$ is a few times $d$.
+@fig:efl-dipole-loglog plots the field on the axis against the distance on [log-log axes]{.idx key="log-log plot"}. A power law $E = Cz^n$ is a straight line of slope $n$ on such axes, because $\log E = \log C + n\log z$. The field of one charge has the slope $-2$. The dipole field bends onto a line of slope $-3$ when $z$ is a few times $d$.
 
 ::: figure fig:efl-dipole-loglog {fig=e1-02-dipole-loglog width=0.8 interactive=dipole-far-field}
 The field on the axis of a dipole (solid curve) against $z/d$, on log-log axes, in units of $kq/d^2$. Far away it follows the far field $2kp/z^3$ (dashed, slope $-3$). The field $kq/z^2$ of one charge (grey, slope $-2$) falls more slowly.
@@ -80,7 +80,7 @@ The exact field of a dipole divided by the far field, on the axis and on the bis
 
 ## Molecules as dipoles
 
-In a water molecule the oxygen atom pulls the shared electrons toward itself. The oxygen end carries a small negative charge, marked $\delta^-$, and the hydrogen ends small positive charges $\delta^+$ (@fig:efl-water). The dipole moment of water, measured from the shift of the lines of its spectrum in an applied field, is $p = 1.855$ debye [@clough1973]. One debye is $\qty{3.336e-30}{C m}$, so $p = \qty{6.19e-30}{C m}$. The moment points from the oxygen toward the middle of the two hydrogen atoms. If the molecule were the charges $+e$ and $-e$, they would be only $p/e = \qty{0.039}{nm}$ apart, less than half of the length of the O-H bond. The charges of a real molecule are spread out, and the model of two point charges gives only the far field.
+In a water molecule the oxygen atom pulls the shared electrons toward itself. The oxygen end carries a small negative charge, marked $\delta^-$, and the hydrogen ends small positive charges $\delta^+$ (@fig:efl-water). The dipole moment of water, measured from the shift of the lines of its spectrum in an applied field, is $p = 1.855$ [debye]{.idx} [@clough1973]. One debye is $\qty{3.336e-30}{C m}$, so $p = \qty{6.19e-30}{C m}$. The moment points from the oxygen toward the middle of the two hydrogen atoms. If the molecule were the charges $+e$ and $-e$, they would be only $p/e = \qty{0.039}{nm}$ apart, less than half of the length of the O-H bond. The charges of a real molecule are spread out, and the model of two point charges gives only the far field.
 
 ::: figure fig:efl-water {fig=e1-02-water width=0.8}
 The water molecule to scale: O-H bonds of 95.8 pm at an angle of $104.5^\circ$ [@hoy1979]. The oxygen end is negative and the hydrogen ends positive. The dipole moment $\mathbf{p}$ points from the oxygen toward the middle of the hydrogen atoms.

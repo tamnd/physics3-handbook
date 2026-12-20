@@ -1,7 +1,7 @@
 ---
 title: Cuộn dây cho từ trường đều
 source: content/E1-electricity-and-magnetism/08-sources-of-field/05-bsv-helmholtz.md
-source_hash: "948e28e8"
+source_hash: "1b2b26a0"
 translator: agent:e1ch08
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ Từ trường sai khác không quá 1 phần trăm khi $|z| < 0{,}31R = \qty{4.
 
 Một máy chụp cộng hưởng từ (MRI) đặt cơ thể trong một từ trường \qty{1.5}{T} hoặc \qty{3}{T}, từ trường này phải đều đến vài phần triệu trên một hình cầu đường kính khoảng \qty{40}{cm}. Lý do là các proton của cơ thể quay spin của chúng quanh từ trường với tốc độ tỉ lệ với $B$, và máy tìm nơi phát ra mỗi tín hiệu nhờ tốc độ đó. Một từ trường không đều sẽ đặt tín hiệu vào sai chỗ.
 
-Không có cặp cuộn dây nào đủ phẳng. Nam châm là một ống dây ngắn và rộng, làm bằng dây siêu dẫn ở \qty{4}{K}, với dòng điện vài trăm ampe chạy trong nhiều năm mà không cần nguồn. Các vòng dây của nó không cách đều nhau: giống như cặp Helmholtz triệt tiêu số hạng $z^2$ bằng hai cuộn dây, một nam châm có sáu nhóm vòng dây (ba cặp) có thể triệt tiêu các số hạng $z^2$ và $z^4$, và các nam châm có nhiều nhóm hơn còn triệt tiêu cả $z^6$ và các số hạng bậc cao hơn. Các cuộn dây phụ nhỏ, và các miếng sắt được đặt vào chỗ tại bệnh viện, sửa phần sai khác còn lại. Bên trong nó, ba cuộn dây nữa thay đổi từ trường một lượng nhỏ, tăng tuyến tính theo $x$, $y$ và $z$. Chúng là các cặp có dòng điện ngược chiều, có từ trường triệt tiêu nhau ở tâm và tăng theo hai phía. @fig:bsv-mri vẽ một nam châm như vậy và từ trường của nó trên trục.
+Không có cặp cuộn dây nào đủ phẳng. [Nam châm]{.idx key="nam châm MRI"} là một ống dây ngắn và rộng, làm bằng dây siêu dẫn ở \qty{4}{K}, với dòng điện vài trăm ampe chạy trong nhiều năm mà không cần nguồn. Các vòng dây của nó không cách đều nhau: giống như cặp Helmholtz triệt tiêu số hạng $z^2$ bằng hai cuộn dây, một nam châm có sáu nhóm vòng dây (ba cặp) có thể triệt tiêu các số hạng $z^2$ và $z^4$, và các nam châm có nhiều nhóm hơn còn triệt tiêu cả $z^6$ và các số hạng bậc cao hơn. Các cuộn dây phụ nhỏ, và các miếng sắt được đặt vào chỗ tại bệnh viện, sửa phần sai khác còn lại. Bên trong nó, [ba cuộn dây nữa]{.idx key="nam châm MRI!cuộn dây gradient"} thay đổi từ trường một lượng nhỏ, tăng tuyến tính theo $x$, $y$ và $z$. Chúng là các cặp có dòng điện ngược chiều, có từ trường triệt tiêu nhau ở tâm và tăng theo hai phía. @fig:bsv-mri vẽ một nam châm như vậy và từ trường của nó trên trục.
 
 ::: figure fig:bsv-mri {fig=e1-08-mri width=1}
 (a) Nam châm của một máy MRI cắt dọc theo trục: các nhóm vòng dây siêu dẫn ở những vị trí được chọn dọc theo một hình trụ, và người bệnh nằm trên trục. (b) Từ trường trên trục của sáu nhóm vòng dây, theo $z$, cùng với từ trường của một ống dây dài có cùng độ dài để so sánh: các nhóm được đặt sao cho từ trường phẳng ở phần giữa.
