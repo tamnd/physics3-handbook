@@ -1195,6 +1195,36 @@
   unit: rad
   home: M2/11-waves-in-space
 
+- symbol: k_\mathrm{c}
+  name: spring constant of a coupling spring
+  dim: M T^-2
+  unit: N/m
+  home: M2/04-coupled-oscillators
+- symbol: q
+  name: normal coordinate
+  dim: L
+  unit: m
+  home: M2/04-coupled-oscillators
+- symbol: \mathsf{K}
+  name: stiffness matrix
+  dim: M T^-2
+  unit: N/m
+  home: M2/04-coupled-oscillators
+- symbol: \mathsf{M}
+  name: mass matrix
+  dim: M
+  unit: kg
+  home: M2/04-coupled-oscillators
+- symbol: \varepsilon
+  name: coupling ratio k_c/k of two oscillators
+  dim: 1
+  unit: 1
+  home: M2/04-coupled-oscillators
+- symbol: \tilde\nu
+  name: wave number of a line of a spectrum, 1/wavelength
+  dim: L^-1
+  unit: 1/m
+  home: M2/04-coupled-oscillators
 
 # E1 Electricity and Magnetism
 

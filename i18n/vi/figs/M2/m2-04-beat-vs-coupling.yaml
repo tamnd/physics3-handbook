@@ -1,0 +1,8 @@
+# The labels of figs/M2/m2-04-beat-vs-coupling.py in Vietnamese.
+'$0.003$': '$0{,}003$'
+'$0.01$': '$0{,}01$'
+'$0.03$': '$0{,}03$'
+'$0.1$': '$0{,}1$'
+'$0.3$': '$0{,}3$'
+'$L = 0.5\ \mathrm{m}$': '$L = 0{,}5\ \mathrm{m}$'
+'A graph with logarithmic scales of the beat period in seconds, from 2 to 2000, against the coupling ratio, from 0.003 to 0.3. Three nearly straight lines fall from upper left to lower right with slope minus one, for pendulum lengths of 0.5, 1 and 2 metres; the longer pendulum has the longer beat period. A dot on the 1 metre line marks a coupling of 0.01 and a beat period of about 200 seconds.': 'Một đồ thị với thang logarit của chu kì phách theo giây, từ 2 đến 2000, theo tỉ số liên kết, từ 0,003 đến 0,3. Ba đường gần thẳng đi xuống từ trên trái sang dưới phải với hệ số góc trừ một, cho các con lắc dài 0,5, 1 và 2 mét; con lắc dài hơn có chu kì phách dài hơn. Một dấu chấm trên đường 1 mét đánh dấu liên kết 0,01 và chu kì phách khoảng 200 giây.'

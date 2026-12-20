@@ -1174,21 +1174,24 @@
 - id: coupled-oscillators
   term:
     en: coupled oscillators
-  home: M2/04-coupled-oscillators
+    vi: dao động tử liên kết
+  home: M2/04-coupled-oscillators/01-cpl-equations
   prerequisites: [simple-harmonic-motion]
 - id: normal-mode
   term:
     en: normal mode
+    vi: mode chuẩn
   forms:
     en: [normal modes]
-  home: M2/04-coupled-oscillators
+  home: M2/04-coupled-oscillators/02-cpl-normal-modes
   prerequisites: [coupled-oscillators]
 - id: normal-coordinate
   term:
     en: normal coordinate
+    vi: tọa độ chuẩn
   forms:
     en: [normal coordinates]
-  home: M2/04-coupled-oscillators
+  home: M2/04-coupled-oscillators/02-cpl-normal-modes
   prerequisites: [normal-mode]
 - id: beats
   term:
@@ -1196,17 +1199,18 @@
     vi: phách
   forms:
     en: [beat]
-  home: M2/04-coupled-oscillators
+  home: M2/04-coupled-oscillators/04-cpl-beats
   prerequisites: [normal-mode]
 - id: avoided-crossing
   term:
     en: avoided crossing
-  home: M2/04-coupled-oscillators
+  home: M2/04-coupled-oscillators/05-cpl-examples
   prerequisites: [normal-mode]
 - id: stiffness-matrix
   term:
     en: stiffness matrix
-  home: M2/05-many-oscillators
+    vi: ma trận độ cứng
+  home: M2/04-coupled-oscillators/03-cpl-eigenvalues
   prerequisites: [normal-mode, spring-constant]
 - id: wave-number
   term:

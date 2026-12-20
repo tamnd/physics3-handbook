@@ -1,0 +1,11 @@
+title: Hai dao động tử liên kết
+budget: 26
+concepts: [coupled-oscillators, normal-mode, normal-coordinate, stiffness-matrix, beats, avoided-crossing]
+figures: [m2-04-opening, m2-04-predict, m2-04-three-springs, m2-04-spring-pendulums, m2-04-mode-arrows, m2-04-mode-traces, m2-04-normal-axes, m2-04-config-space, m2-04-determinant, m2-04-unequal-modes, m2-04-beats, m2-04-beat-vs-coupling, m2-04-beat-energy, m2-04-sound-beats, m2-04-co2, m2-04-wilberforce, m2-04-double-pendulum, m2-04-avoided-crossing, m2-04-exr-trace, m2-04-exr-hanging, m2-04-exr-three-blocks]
+sims: []
+data: []
+sources: [french1971waves, georgi1993, fitzpatrick2018, wilberforce1894, shimanouchi1972, oliveira2015]
+source: content/M2-oscillations-and-waves/04-coupled-oscillators/chapter.yaml
+source_hash: "e61d0c3f"
+translator: agent:e1ch02
+reviewed_by: ""
