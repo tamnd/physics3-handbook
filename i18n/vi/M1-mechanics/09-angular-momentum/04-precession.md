@@ -1,7 +1,7 @@
 ---
 title: Tuế sai
 source: content/M1-mechanics/09-angular-momentum/04-precession.md
-source_hash: "96e710da"
+source_hash: "9915b10f"
 translator: agent:m1ch09
 reviewed_by: ""
 ---
@@ -43,11 +43,11 @@ Tốc độ tuế sai $\Omega = Mgd/(I\omega)$ theo tốc độ quay $\omega$ c�
 :::
 
 ::: example ex:bicycle-wheel-precession (Tuế sai của một bánh xe đạp)
-Một bánh xe đạp có khối lượng $M = \qty{2.0}{kg}$, phần lớn nằm ở vành và lốp. Bán kính quán tính của nó đối với trục là $k = \qty{0.30}{m}$. Nó quay với $f = \qty{10}{Hz}$, và tâm của nó ở cách sợi dây $d = \qty{0.20}{m}$. Tìm tốc độ tuế sai và thời gian để trục quay hết một vòng.
+Một bánh xe đạp có khối lượng $M = \qty{2.0}{kg}$, phần lớn nằm ở vành và lốp. Bán kính quán tính của nó đối với trục là $\qty{0.30}{m}$. Nó quay với $f = \qty{10}{Hz}$, và tâm của nó ở cách sợi dây $d = \qty{0.20}{m}$. Tìm tốc độ tuế sai và thời gian để trục quay hết một vòng.
 
 *Ước lượng.* $I \approx \qty{2}{kg}\times(\qty{0.3}{m})^2 \approx \qty{0.2}{kg m^2}$, $\omega \approx \qty{60}{rad/s}$, và $L \approx \qty{12}{kg m^2/s}$. Mômen lực vào khoảng $\qty{20}{N}\times\qty{0.2}{m} = \qty{4}{N m}$. Vậy $\Omega \approx \qty{0.3}{rad/s}$, và một vòng mất khoảng $\qty{20}{s}$.
 
-*Lời giải.* Mômen quán tính là $I = Mk^2 = \qty{0.18}{kg m^2}$, và tốc độ quay là $\omega = 2\pi f = \qty{62.8}{rad/s}$. Vậy $L = I\omega = \qty{11.3}{kg m^2/s}$. Mômen của trọng lực là $Mgd = \qty{2.0}{kg}\times\const[3]{g_n}\times\qty{0.20}{m} = \qty{3.92}{N m}$. Theo @eq:precession-rate,
+*Lời giải.* Mômen quán tính là $I = M \times (\qty{0.30}{m})^2 = \qty{0.18}{kg m^2}$, và tốc độ quay là $\omega = 2\pi f = \qty{62.8}{rad/s}$. Vậy $L = I\omega = \qty{11.3}{kg m^2/s}$. Mômen của trọng lực là $Mgd = \qty{2.0}{kg}\times\const[3]{g_n}\times\qty{0.20}{m} = \qty{3.92}{N m}$. Theo @eq:precession-rate,
 $$ \Omega = \frac{\qty{3.92}{N m}}{\qty{11.3}{kg m^2/s}} = \qty{0.347}{rad/s} , $$
 và trục quay một vòng mất $2\pi/\Omega = \qty{18.1}{s}$.
 

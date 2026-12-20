@@ -46,6 +46,7 @@ At the position with the angle $\theta$, the unit vector $\hat{\mathbf{r}} = (\c
 $$ \dot{\hat{\mathbf{r}}} = \dot\theta\,\hat{\boldsymbol\theta}, \qquad \dot{\hat{\boldsymbol\theta}} = -\dot\theta\,\hat{\mathbf{r}}. $$
 The position is $\mathbf{r} = r\,\hat{\mathbf{r}}$. One derivative gives the velocity, and a second gives the acceleration:
 $$ \mathbf{v} = \dot r\,\hat{\mathbf{r}} + r\dot\theta\,\hat{\boldsymbol\theta}, $$ {#eq:polar-velocity}
+<!-- phb:allow U003 the bold a is the acceleration, not the semi-major axis a of the chapter -->
 $$ \mathbf{a} = \left( \ddot r - r\dot\theta^2 \right) \hat{\mathbf{r}} + \left( 2\dot r\dot\theta + r\ddot\theta \right) \hat{\boldsymbol\theta}. $$ {#eq:polar-acceleration}
 The radial part of the velocity, $\dot r$, says how fast the body moves away from $O$. The transverse part, $r\dot\theta$, says how fast it moves around $O$. In the acceleration, the term $-r\dot\theta^2$ is the centripetal acceleration of Chapter 2, and the transverse part is $(1/r)\,\mathrm{d}(r^2\dot\theta)/\mathrm{d}t$, as you can check with the product rule. @fig:polar-velocity (a) draws the two parts of $\mathbf{v}$.
 

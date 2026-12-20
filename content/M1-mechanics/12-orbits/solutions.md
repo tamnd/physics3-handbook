@@ -20,7 +20,7 @@ title: Solutions
 
 ::: answer chk:effective-potential
 1. It has two turning points, so it is bound, with $r_p = 2R$ and $r_a = 6R$. The semi-major axis is $a = (r_p + r_a)/2 = 4R$.
-2. At $r = 6378.1\ \mathrm{km} + 1000\ \mathrm{km} = 7378.1\ \mathrm{km}$, $v_c = \sqrt{GM_\oplus/r} = 7.350\ \mathrm{km/s}$, and $T = 2\pi r/v_c = 6307\ \mathrm{s} = 105.1\ \mathrm{min}$.
+2. At $r = R_\oplus + 1000\ \mathrm{km} = 7378.1\ \mathrm{km}$, $v_c = \sqrt{GM_\oplus/r} = 7.350\ \mathrm{km/s}$, and $T = 2\pi r/v_c = 6307\ \mathrm{s} = 105.1\ \mathrm{min}$.
 3. On a circle $mv^2/r = GMm/r^2$, so the kinetic energy is $\tfrac12 mv^2 = GMm/(2r)$. The potential energy is $U = -GMm/r$, so the kinetic energy is $-\tfrac12 U$ and the total energy is $U - \tfrac12 U = \tfrac12 U$.
 4. With $L = 0$ there is no barrier, and the body moves on a straight line through the centre. It rises to the distance $GMm/(-E)$, stops there for an instant and falls back toward the centre. @eq:bound-orbit is an equality at that highest point, where $\dot r = 0$ and the kinetic energy is zero.
 :::
@@ -92,7 +92,7 @@ The body moves the same distance $v\,\Delta t$ in each step, so each triangle ha
 :::
 
 ::: solution exr:earth-areal-rate
-(a) In one year the line sweeps the whole circle, of area $\pi r^2 = 7.031 \times 10^{22}\ \mathrm{m^2}$. The year has $365.26 \times 86\,400 = 3.156 \times 10^7\ \mathrm{s}$, so the rate is $2.228 \times 10^{15}\ \mathrm{m^2/s}$. (b) $\tfrac12 \times 1.496 \times 10^{11} \times 2.978 \times 10^4 = 2.228 \times 10^{15}\ \mathrm{m^2/s}$. (c) By @eq:areal-velocity, $L = 2m\,\mathrm{d}A/\mathrm{d}t = 2 \times 5.97 \times 10^{24} \times 2.228 \times 10^{15} = 2.66 \times 10^{40}\ \mathrm{kg\,m^2/s}$.
+(a) In one year the line sweeps the whole circle, of area $\pi r^2 = 7.031 \times 10^{22}\ \mathrm{m^2}$. The year has $365.26 \times 86\,400 = 3.156 \times 10^7\ \mathrm{s}$, so the rate is $2.228 \times 10^{15}\ \mathrm{m^2/s}$. (b) $\tfrac12 rv = \tfrac12 \times \const[4]{au} \times \qty{2.978e4}{m/s} = \qty{2.228e15}{m^2/s}$. (c) By @eq:areal-velocity, $L = 2m\,\mathrm{d}A/\mathrm{d}t = 2 \times 5.97 \times 10^{24} \times 2.228 \times 10^{15} = 2.66 \times 10^{40}\ \mathrm{kg\,m^2/s}$.
 :::
 
 ::: answer exr:comet-bound

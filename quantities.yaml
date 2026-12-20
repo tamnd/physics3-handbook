@@ -478,6 +478,11 @@
   dim: L
   unit: m
   home: M1/12-orbits
+- symbol: h
+  name: angular momentum per unit mass, L/m, of a body on an orbit
+  dim: L^2 T^-1
+  unit: m^2/s
+  home: M1/12-orbits
 - symbol: p
   name: semi-latus rectum of an orbit
   dim: L
@@ -498,6 +503,11 @@
   dim: L^-1
   unit: 1/m
   home: M1/12-orbits
+- symbol: b
+  name: distance along a turning shaft from the body to a bearing, or between the two bearings
+  dim: L
+  unit: m
+  home: M1/09-angular-momentum
 - symbol: k
   name: ratio of the spin rates after and before a change of shape
   dim: 1

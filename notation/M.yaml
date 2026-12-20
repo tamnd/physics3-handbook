@@ -54,7 +54,7 @@ symbols:
     concept: velocity
     volume: M1/01-describing-motion
     local: false
-  - latex: \mathbf{a}
+  - latex: \mathbf{a}, a
     macro: ""
     meaning: acceleration
     concept: acceleration
@@ -282,7 +282,7 @@ symbols:
     concept: moment-of-inertia
     volume: M1/08-rotation
     local: false
-  - latex: \boldsymbol{\tau}
+  - latex: \boldsymbol{\tau}, \tau
     macro: ""
     meaning: torque about a stated point; its unit is N m, never J
     concept: torque

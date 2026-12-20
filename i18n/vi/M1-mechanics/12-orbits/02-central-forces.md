@@ -1,7 +1,7 @@
 ---
 title: Lực xuyên tâm
 source: content/M1-mechanics/12-orbits/02-central-forces.md
-source_hash: "18ea0e25"
+source_hash: "b76caa04"
 translator: agent:m1ch12
 reviewed_by: ""
 ---

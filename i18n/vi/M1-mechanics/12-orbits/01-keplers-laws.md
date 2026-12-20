@@ -1,7 +1,7 @@
 ---
 title: Các định luật Kepler
 source: content/M1-mechanics/12-orbits/01-keplers-laws.md
-source_hash: "c576fa06"
+source_hash: "07600352"
 translator: agent:m1ch12
 reviewed_by: ""
 ---

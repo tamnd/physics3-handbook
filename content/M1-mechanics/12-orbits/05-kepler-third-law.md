@@ -74,11 +74,13 @@ Jupiter next, from its moons. Callisto, the outer large moon, has $a = 1.882\,75
 [Binary stars]{.idx key="binary star"} are the third case. Two stars go around their barycentre, and a telescope can follow both. The period and the size of the relative orbit give the sum of the masses by @eq:kepler-third-law. The sizes of the two orbits around $C$ give the ratio of the masses, because by @eq:two-body-positions they are in the ratio $m_2 : m_1$. Together the two give each mass. Most of what we know about the masses of stars comes from such pairs.
 
 ::: example ex:binary-masses (Weighing a double star)
-A double star has a relative orbit with $a = 20\ \mathrm{au}$ and the period $T = 50$ years. The brighter star moves on an ellipse around the barycentre that is half as large as the ellipse of the fainter star. Find the two masses in units of the mass of the Sun.
+A double star has a relative orbit with $a = 20\ \mathrm{au}$ and the period $T = \qty{50}{yr}$. The brighter star moves on an ellipse around the barycentre that is half as large as the ellipse of the fainter star. Find the two masses in units of the mass of the Sun.
 
+<!-- phb:allow U003 a in au and T in years, so 4 pi^2/(G M_sun) is 1 -->
 Measure $a$ in astronomical units and $T$ in years. For the Earth around the Sun, $a = 1$ and $T = 1$, so $4\pi^2/(GM_\odot) = 1$ in these units, and @eq:kepler-third-law reads
+<!-- phb:allow U003 a in au and T in years, so 4 pi^2/(G M_sun) is 1 -->
 $$ \frac{m_1 + m_2}{M_\odot} = \frac{a^3}{T^2}. $$
-This gives $m_1 + m_2 = 8000/2500 = 3.2\,M_\odot$. The brighter star has the smaller orbit, so it is the heavier one, with $m_1/m_2 = 2$. Then $m_1 = 2.13\,M_\odot$ and $m_2 = 1.07\,M_\odot$.
+This gives $(m_1 + m_2)/M_\odot = 20^3/50^2 = 3.2$, so $m_1 + m_2 = 3.2\,M_\odot$. The brighter star has the smaller orbit, so it is the heavier one, with $m_1/m_2 = 2$. Then $m_1 = 2.13\,M_\odot$ and $m_2 = 1.07\,M_\odot$.
 :::
 
 ::: check chk:orbit-third-law

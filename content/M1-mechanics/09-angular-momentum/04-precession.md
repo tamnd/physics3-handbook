@@ -39,11 +39,11 @@ The precession rate $\Omega = Mgd/(I\omega)$ against the spin $\omega$ for the b
 :::
 
 ::: example ex:bicycle-wheel-precession (The precession of a bicycle wheel)
-A bicycle wheel has the mass $M = \qty{2.0}{kg}$, most of it in the rim and the tyre. Its radius of gyration about the axle is $k = \qty{0.30}{m}$. It spins at $f = \qty{10}{Hz}$, and its centre is at $d = \qty{0.20}{m}$ from the string. Find the precession rate and the time for one turn of the axle.
+A bicycle wheel has the mass $M = \qty{2.0}{kg}$, most of it in the rim and the tyre. Its radius of gyration about the axle is $\qty{0.30}{m}$. It spins at $f = \qty{10}{Hz}$, and its centre is at $d = \qty{0.20}{m}$ from the string. Find the precession rate and the time for one turn of the axle.
 
 *Estimate.* $I \approx \qty{2}{kg}\times(\qty{0.3}{m})^2 \approx \qty{0.2}{kg m^2}$, $\omega \approx \qty{60}{rad/s}$, and $L \approx \qty{12}{kg m^2/s}$. The torque is about $\qty{20}{N}\times\qty{0.2}{m} = \qty{4}{N m}$. So $\Omega \approx \qty{0.3}{rad/s}$, and one turn takes about $\qty{20}{s}$.
 
-*Solution.* The moment of inertia is $I = Mk^2 = \qty{0.18}{kg m^2}$, and the spin is $\omega = 2\pi f = \qty{62.8}{rad/s}$. So $L = I\omega = \qty{11.3}{kg m^2/s}$. The torque of the weight is $Mgd = \qty{2.0}{kg}\times\const[3]{g_n}\times\qty{0.20}{m} = \qty{3.92}{N m}$. By @eq:precession-rate,
+*Solution.* The moment of inertia is $I = M \times (\qty{0.30}{m})^2 = \qty{0.18}{kg m^2}$, and the spin is $\omega = 2\pi f = \qty{62.8}{rad/s}$. So $L = I\omega = \qty{11.3}{kg m^2/s}$. The torque of the weight is $Mgd = \qty{2.0}{kg}\times\const[3]{g_n}\times\qty{0.20}{m} = \qty{3.92}{N m}$. By @eq:precession-rate,
 $$ \Omega = \frac{\qty{3.92}{N m}}{\qty{11.3}{kg m^2/s}} = \qty{0.347}{rad/s} , $$
 and one turn of the axle takes $2\pi/\Omega = \qty{18.1}{s}$.
 

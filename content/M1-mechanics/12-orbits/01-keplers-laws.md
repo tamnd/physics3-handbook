@@ -39,6 +39,7 @@ For each of the eight planets, $a$ and $T$ are averages over many orbits, measur
 ## The shape of an ellipse {#sec:ellipse}
 
 An [ellipse]{.idx} is the set of points whose distances to two fixed points, the [foci]{.idx key="focus"}, add up to the same length $2a$. You can draw one with a loop of string around two pins. The longest diameter, through the two foci, is the major axis, of length $2a$. Half of it, $a$, is the **semi-major axis**. Half of the shortest diameter is the [semi-minor axis]{.idx} $b$. Each focus is at the distance $c$ from the centre, and the ratio
+<!-- phb:allow U003 c is the distance from the centre to a focus here, not the speed of light -->
 $$ e = \frac{c}{a} $$ {#eq:eccentricity-def}
 is the **eccentricity**. A circle has $e = 0$, and a long, thin ellipse has $e$ close to 1. @fig:ellipse-geometry names the parts.
 
