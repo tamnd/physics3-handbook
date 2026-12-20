@@ -1,6 +1,7 @@
-"""M2, Chapter 1: the simulated run of lab:sho-phone-spring and lab:sho-band, which the lab figures share.
+"""M2, Chapter 1: the simulated readings of lab:sho-phone-spring and lab:sho-band, which the lab figures share.
 
-The numbers are not a measurement. They were computed once and rounded as a reader would write them down, and the
+These are simulated readings, not a measurement. A real run of the lab should replace them (issue #393 asks
+for one). They were computed once and rounded as a reader would write them down, and the
 tables of 06-sho-phone-spring.md print the same numbers.
 
 The spring: k = 24.0 N/m and a mass of 45 g, so m_eff = 15 g (der:sho-spring-mass). The hanging mass m is the phone,

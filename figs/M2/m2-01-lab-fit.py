@@ -1,4 +1,4 @@
-"""M2, Chapter 1, fig:sho-lab-fit. The simulated run of lab:sho-phone-spring (_m2_01_lab). Not a measurement.
+"""M2, Chapter 1, fig:sho-lab-fit. Simulated readings of lab:sho-phone-spring (_m2_01_lab), not a measurement.
 
 (a) T^2 against the hanging mass m, with error bars of 2 T sigma_T (sigma_T = 2 ms), and the straight line that fits
 best (equal weights): slope 1.636 s^2/kg, intercept 0.0275 s^2. The line is drawn back to T^2 = 0, which it meets at
@@ -15,7 +15,7 @@ from phb.figlib import physics as ph
 assert abs(FIT(-MEFF_FIT)) < 1e-12
 assert all(abs(RES) < 2.2 * SIG_T2)
 
-ALT = ("(a) A graph of the square of the period in seconds squared, from 0 to 0.8, against the hanging mass in "
+ALT = ("Simulated readings, not a measurement. (a) A graph of the square of the period in seconds squared, from 0 to 0.8, against the hanging mass in "
        "kilograms, from 0 to 0.5. Six points with short error bars lie close to a straight line that rises from "
        "about 0.36 at 0.2 kilograms to about 0.77 at 0.46 kilograms. The line is drawn back to the left until it "
        "meets the mass axis a little to the left of zero, at minus m eff. (b) A graph of the residuals in "

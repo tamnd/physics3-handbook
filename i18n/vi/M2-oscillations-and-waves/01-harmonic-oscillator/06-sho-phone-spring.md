@@ -1,12 +1,12 @@
 ---
 title: "Thực hành: điện thoại trên một lò xo"
 source: content/M2-oscillations-and-waves/01-harmonic-oscillator/06-sho-phone-spring.md
-source_hash: "80c10c2b"
+source_hash: "e6a12589"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
 
-Bài thực hành này kiểm tra @eq:sho bằng điện thoại của bạn và tìm hai đại lượng của một lò xo thật. Trong phần thứ nhất, bạn treo điện thoại trong một cái túi vào một lò xo, thêm nước vào túi theo từng bước, và đo chu kì ở mỗi tải. Một đường thẳng qua bình phương của các chu kì cho độ cứng của lò xo. Chỗ đường thẳng cắt trục cho phần khối lượng của lò xo chuyển động cùng với tải. Trong phần thứ hai, một dây chun thay cho lò xo, và cùng phương pháp đó cho thấy dây chun không tuyến tính. Chương 11 của M1 đã đo $g$ bằng một con lắc điện thoại trong @lab:phone-pendulum-g. Cách đo thời gian ở đây cũng như vậy, nên bài thực hành này không nhắc lại các lời khuyên của nó. @fig:sho-lab-setup cho thấy cách bố trí.
+Bài thực hành này kiểm tra @eq:sho bằng điện thoại của bạn và tìm hai đại lượng của một lò xo thật. Trong phần thứ nhất, bạn treo điện thoại trong một cái túi vào một lò xo, thêm nước vào túi theo từng bước, và đo chu kì ở mỗi tải. Một đường thẳng qua bình phương của các chu kì cho độ cứng của lò xo. Chỗ đường thẳng cắt trục cho phần khối lượng của lò xo chuyển động cùng với tải. Trong phần thứ hai, một dây chun thay cho lò xo, và cùng phương pháp đó cho thấy dây chun không tuyến tính. Chương 11 của M1 đã đo $g$ bằng một con lắc điện thoại trong @lab:phone-pendulum-g. Cách đo thời gian ở đây cũng như vậy, nên bài thực hành này không nhắc lại các lời khuyên của nó. @fig:sho-lab-setup cho thấy cách bố trí. Các bảng và các đồ thị của mục này cho thấy số đọc mô phỏng, không phải một phép đo.
 
 ::: figure fig:sho-lab-setup {fig=m2-01-lab-setup width=1}
 (a) Cách bố trí, đúng tỉ lệ. Lò xo treo vào một cái móc dưới một cái giá, điện thoại nằm trong một túi zip trên một cái kẹp ở đầu dưới của lò xo, và một túi nước treo dưới túi zip. Một thước dây treo từ cái giá bên cạnh lò xo. (b) Một lò xo dài $\ell$ tại thời điểm đầu dưới của nó chuyển động với tốc độ $v$. Các thanh cho biết tốc độ của từng phần của lò xo.
@@ -50,9 +50,9 @@ Kiểm tra rằng cái móc và cái kẹp giữ được hơn hai lần tải l
 
 ## Phân tích chu kì
 
-*Một bản ghi mẫu.* Các số liệu của bài thực hành này đến từ một lần chạy mô phỏng, tính từ @eq:sho-lab-line và định luật Hooke với các sai số ngẫu nhiên. Chúng không phải là một phép đo. Hãy tự làm các lần đo của bạn và dùng số liệu của chính bạn.
+*Số đọc mô phỏng.* Các số đọc trong các bảng của mục này là số đọc mô phỏng, không phải một phép đo. Chúng được tính từ @eq:sho-lab-line và định luật Hooke với các sai số ngẫu nhiên. Hãy tự làm các lần đo của bạn và dùng số liệu của chính bạn.
 
-Trong lần chạy mô phỏng, lò xo có khối lượng $m_\mathrm{s} = \qty{45}{g}$. Mỗi chu kì có một sai số ngẫu nhiên \qty{2}{ms}, và mỗi độ giãn một sai số \qty{1}{mm}. Sáu tải cho các số đọc sau:
+Trong lần chạy mô phỏng, lò xo có khối lượng $m_\mathrm{s} = \qty{45}{g}$. Mỗi chu kì có một sai số ngẫu nhiên \qty{2}{ms}, và mỗi độ giãn một sai số \qty{1}{mm}. Sáu tải cho các số đọc mô phỏng sau:
 
 | $m$ (kg) | $T$ (s) | độ giãn (cm) |
 | --- | --- | --- |
@@ -68,7 +68,7 @@ $$ k = \frac{4\pi^2}{\qty{1.636}{s^2/kg}} = \qty{24.13}{N/m} , \qquad m_\mathrm{
 Hai sai số chuẩn cho $k = (24{,}13 \pm 0{,}27)$ N/m và $m_\mathrm{eff} = (16{,}8 \pm 3{,}9)$ g. @eq:sho-spring-mass dự đoán $m_\mathrm{s}/3 = \qty{15}{g}$, nằm trong khoảng này.
 
 ::: figure fig:sho-lab-fit {fig=m2-01-lab-fit width=1}
-Một lần chạy mô phỏng của bài thực hành, không phải một phép đo. (a) Bình phương chu kì theo khối lượng treo, với đường thẳng khớp nhất, kéo dài về đến điểm nó gặp trục khối lượng. (b) Các phần dư, hiệu giữa các điểm và đường thẳng, với cùng các thanh sai số.
+Số đọc mô phỏng của bài thực hành, không phải một phép đo. (a) Bình phương chu kì theo khối lượng treo, với đường thẳng khớp nhất, kéo dài về đến điểm nó gặp trục khối lượng. (b) Các phần dư, hiệu giữa các điểm và đường thẳng, với cùng các thanh sai số.
 :::
 
 Một đường thẳng có thể khớp tốt với sáu điểm mà vẫn là một mô hình sai. Các phần dư trong @fig:sho-lab-fit (b) kiểm tra điều này. Chúng nằm ở cả hai phía của số không, không theo quy luật nào, và phần dư lớn nhất khoảng hai lần thanh sai số của nó. Nếu lò xo cứng hơn hoặc mềm hơn khi giãn ra, các phần dư sẽ tạo thành một đường cong: âm ở hai đầu và dương ở giữa, hoặc ngược lại. Phần thứ hai của bài thực hành cho thấy một đường cong như vậy ở dạng rõ rệt nhất.
@@ -102,7 +102,7 @@ Dây chun có thể đứt và bật ngược lại. Hãy đeo kính, và giữ 
 
 ## Phân tích dây chun
 
-Dây chun mô phỏng có một lực tăng nhanh hơn độ giãn, $F = (\qty{15}{N/m})x + (\qty{400}{N/m^3})x^3$, và khối lượng riêng của nó được bỏ qua. Một dây chun thật có thể uốn theo chiều ngược lại trong một phần của khoảng giãn. Phương pháp dưới đây dùng được cho cả hai trường hợp. Với cùng các tải như lò xo, lần chạy mô phỏng cho:
+Dây chun mô phỏng có một lực tăng nhanh hơn độ giãn, $F = (\qty{15}{N/m})x + (\qty{400}{N/m^3})x^3$, và khối lượng riêng của nó được bỏ qua. Một dây chun thật có thể uốn theo chiều ngược lại trong một phần của khoảng giãn. Phương pháp dưới đây dùng được cho cả hai trường hợp. Với cùng các tải như lò xo, các số đọc mô phỏng như sau:
 
 | $m$ (kg) | độ giãn (cm) | $T$ (s) |
 | --- | --- | --- |
@@ -116,7 +116,7 @@ Dây chun mô phỏng có một lực tăng nhanh hơn độ giãn, $F = (\qty{1
 @fig:sho-lab-band so sánh dây chun với lò xo. Lực tác dụng lên dây chun theo độ giãn của nó là một đường cong, không phải một đường thẳng. Chu kì của dây chun hầu như không đổi trong khi tải tăng hơn gấp đôi, từ \qty{0.538}{s} đến \qty{0.605}{s}. Một lò xo sẽ cho một chu kì tăng theo $\sqrt{m + m_\mathrm{eff}}$, như lò xo của phần thứ nhất.
 
 ::: figure fig:sho-lab-band {fig=m2-01-lab-band width=1}
-Một lần chạy mô phỏng của dây chun, với lò xo của phần thứ nhất để so sánh. Không phải một phép đo. (a) Trọng lượng của tải theo độ giãn khi cân bằng. (b) Chu kì theo khối lượng treo. Đường cong qua các điểm của lò xo là $T = 2\pi\sqrt{(m + m_\mathrm{eff})/k}$ với các giá trị của phép khớp.
+Số đọc mô phỏng của dây chun, với lò xo của phần thứ nhất để so sánh. Không phải một phép đo. (a) Trọng lượng của tải theo độ giãn khi cân bằng. (b) Chu kì theo khối lượng treo. Đường cong qua các điểm của lò xo là $T = 2\pi\sqrt{(m + m_\mathrm{eff})/k}$ với các giá trị của phép khớp.
 :::
 
 Lí do nằm trong @sec:sho-restoring-force. Một dao động nhỏ quanh vị trí cân bằng cảm nhận độ dốc của đường cong lực tại đó, $\mathrm{d}F/\mathrm{d}x$, chứ không phải tỉ số $F/x$. Mỗi tải kéo dây chun đến một phần dốc hơn của đường cong, nên một tải nặng hơn cũng có một lực kéo về cứng hơn, và hai hiệu ứng gần như triệt tiêu nhau. Từ hàng thứ nhất, chu kì cho $4\pi^2 m/T^2 = \qty{28.0}{N/m}$. Tỉ số của lực và độ giãn là $mg/x = \qty{19.5}{N/m}$, nhỏ hơn nhiều. Đồ thị của $T^2$ theo $m$ đối với dây chun không phải là một đường thẳng, và một hệ số góc qua nó không cho một hằng số của dây chun, vì dây chun không có một độ cứng duy nhất.
