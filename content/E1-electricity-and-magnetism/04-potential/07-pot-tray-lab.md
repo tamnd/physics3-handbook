@@ -28,7 +28,7 @@ Use only a 9 V battery, never a mains adapter or a car battery. Keep the salt to
 
 ## The analysis
 
-The readings $V_+$ and $V_-$ next to the tins are not \qty{9}{V} and \qty{0}{V}. A tin and the salt water meet at a thin layer where chemistry takes place, and the current loses some volts in that layer. Each drop is of the order of \qty{1}{V}. The water outside the layers still obeys Laplace's equation, with $V_+$ and $V_-$ in place of \qty{9}{V} and \qty{0}{V}.
+The readings $V_+$ and $V_-$ next to the tins are not \qty{9}{V} and \qty{0}{V}. A tin and the salt water meet at a thin layer where chemistry takes place, and the current loses some volts in that layer. The size of each drop depends on the metal, the salt and the current, so the lab measures it: the readings next to the tins give it. The water outside the layers still obeys Laplace's equation, with $V_+$ and $V_-$ in place of \qty{9}{V} and \qty{0}{V}.
 
 Start with the line $x = \qty{15}{cm}$. Reflect the set-up in this line. The two tins change places, so the potential at each point becomes $V_+ + V_- - V$. A point on the line stays where it is, so there $V = V_+ + V_- - V$, and $V = (V_+ + V_-)/2$ at every point of the line. Your readings there check the set-up.
 

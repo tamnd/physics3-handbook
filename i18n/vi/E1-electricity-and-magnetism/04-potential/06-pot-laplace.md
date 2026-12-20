@@ -1,7 +1,7 @@
 ---
 title: Phương trình Poisson và phương trình Laplace
 source: content/E1-electricity-and-magnetism/04-potential/06-pot-laplace.md
-source_hash: "fafe0db2"
+source_hash: "5080f500"
 translator: agent
 reviewed_by: ""
 ---
@@ -89,7 +89,7 @@ Một vật dẫn có một mũi nhọn ở điện thế $V$, tính bằng `sim
 
 ## Phóng điện vầng quang
 
-Gần một mũi nhọn, điện trường đạt tới điện trường đánh thủng của không khí ở một điện áp thấp. Coi đầu một cây kim bán kính \qty{0.1}{mm} như một quả cầu nhỏ. Theo @eq:pot-sphere-limit, điện trường của nó đạt tới $E_\mathrm{b}$ ở $\qty{3e6}{V/m} \times \qty{1e-4}{m} = \qty{300}{V}$. Ngưỡng thực tế cao hơn. Gần một mũi nhỏ, một electron cần một điện trường gấp vài lần $E_\mathrm{b}$ để nhận đủ năng lượng trong lớp mỏng có điện trường mạnh, và một cây kim bắt đầu phát sáng ở vài kilôvôn. Con số đó vẫn thấp hơn nhiều so với hàng trăm kilôvôn của một máy phát Van de Graaff ở trường học.
+Gần một mũi nhọn, điện trường đạt tới điện trường đánh thủng của không khí ở một điện áp thấp. Coi đầu một cây kim bán kính \qty{0.1}{mm} như một quả cầu nhỏ. Theo @eq:pot-sphere-limit, điện trường của nó đạt tới $E_\mathrm{b}$ ở $\qty{3e6}{V/m} \times \qty{1e-4}{m} = \qty{300}{V}$. Ngưỡng thực tế cao hơn. Gần một quả cầu nhỏ, một electron phải nhận năng lượng của nó trong một lớp mỏng có điện trường mạnh, nên điện trường ngưỡng tăng khi bán kính giảm. Điện trường bề mặt mà ở đó một quả cầu trong không khí còn giữ được vầng quang nhìn thấy được khớp với định luật Peek, $E_\mathrm{c} = \qty{2.97e6}{V/m} \times (1 + 0{,}485/\sqrt{r/\mathrm{cm}})$, với bán kính từ \qty{1.5}{mm} tới \qty{12}{mm} [@riba2018]. Một quả cầu bán kính \qty{1.5}{mm} cần khoảng \qty{6.8e6}{V/m}, hơn hai lần $E_\mathrm{b}$. Kéo xuống tới \qty{0.1}{mm}, dưới miền đã đo, công thức khớp cho \qty{1.7e7}{V/m}, khoảng sáu lần $E_\mathrm{b}$, tức là \qty{1.7}{kV} trên một quả cầu đứng riêng. Một cây kim còn có một thân dài, thân này cũng nhận điện tích và làm giảm điện trường ở mũi với cùng một điện áp. Vì vậy một cây kim bắt đầu phát sáng ở vài kilôvôn. Con số đó vẫn thấp hơn nhiều so với hàng trăm kilôvôn của một máy phát Van de Graaff ở trường học.
 
 Trong điện trường mạnh gần mũi, một electron tự do nhận đủ năng lượng giữa hai lần va chạm để đánh bật electron ra khỏi các phân tử không khí. Không khí gần mũi phát sáng mờ và dẫn điện, và điện tích rò vào không khí thành một dòng ion đều đặn. Ánh sáng này là **phóng điện vầng quang**. Điện trường giảm nhanh khi ra xa mũi, nên ánh sáng chỉ nằm trong một lớp mỏng quanh mũi và không phát triển thành một tia lửa điện vượt qua khe. Các thuỷ thủ thấy nó trên cột buồm của tàu trong cơn bão và gọi nó là lửa thánh Elmo.
 

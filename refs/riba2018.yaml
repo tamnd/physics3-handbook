@@ -1,0 +1,11 @@
+key: riba2018
+type: article
+authors: [Jordi-Roger Riba, Andrea Morosini, Francesca Capelli]
+title: "Comparative Study of AC and Positive and Negative DC Visual Corona for Sphere-Plane Gaps in Atmospheric Air"
+journal: Energies
+volume: 11
+year: 2018
+pages: "2671"
+doi: 10.3390/en11102671
+open: true
+note: The surface field at the extinction of visual corona on spheres of radius 1.48 mm to 12.3 mm above a ground plane in air. The fields (6.8 kV/mm for a sphere 3 mm across) fit Peek's law, E = b(1 + c/sqrt(r)) with r in cm; for positive DC, b = 29.73 kV/cm and c = 0.485 cm^(1/2). Open access under CC BY 4.0. E1 Chapter 4 uses the fit for the corona onset at a sharp point.

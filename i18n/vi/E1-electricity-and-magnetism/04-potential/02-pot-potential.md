@@ -1,7 +1,7 @@
 ---
 title: Điện thế
 source: content/E1-electricity-and-magnetism/04-potential/02-pot-potential.md
-source_hash: "c01a6cdc"
+source_hash: "cf1216f1"
 translator: agent
 reviewed_by: ""
 ---
@@ -101,7 +101,7 @@ Công thức cho vùng xa cho $kp/x^2 = \qty{8.99e9}{N m^2/C^2} \times \qty{4.0e
 
 ## Điện áp lớn đến mức nào?
 
-Điện áp lớn nhất mà một vật tích điện có thể giữ được trong không khí bị giới hạn bởi sự đánh thủng của không khí, vào khoảng $E_\mathrm{b} = \qty{3e6}{V/m}$ (@sec:efl-field). Một quả cầu bán kính $R$ mang điện tích $Q$, ở bên ngoài, giống như một điện tích điểm đặt tại tâm của nó (Chương 3). Vậy điện thế của nó là $V = kQ/R$, và điện trường tại bề mặt của nó là $E = kQ/R^2 = V/R$. Không khí bị đánh thủng khi $V/R$ đạt tới $E_\mathrm{b}$, nên điện thế lớn nhất là
+Điện áp lớn nhất mà một vật tích điện có thể giữ được trong không khí bị giới hạn bởi sự đánh thủng của không khí, vào khoảng $E_\mathrm{b} = \qty{3e6}{V/m}$ (@sec:efl-field) [@purcell2013]. Một quả cầu bán kính $R$ mang điện tích $Q$, ở bên ngoài, giống như một điện tích điểm đặt tại tâm của nó (Chương 3). Vậy điện thế của nó là $V = kQ/R$, và điện trường tại bề mặt của nó là $E = kQ/R^2 = V/R$. Không khí bị đánh thủng khi $V/R$ đạt tới $E_\mathrm{b}$, nên điện thế lớn nhất là
 $$ V_\mathrm{max} = E_\mathrm{b}R . $$ {#eq:pot-sphere-limit}
 Một quả cầu lớn giữ được một điện áp lớn, còn một mũi nhọn gần như không giữ được gì.
 

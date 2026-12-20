@@ -55,7 +55,7 @@ The battery gives $\qty{1800}{C} \times \qty{9}{V} = \qty{1.6e4}{J}$, ten thousa
 ::: estimate est:pot-electron-radius (How large is an electron?)
 By @eq:pot-shell-energy the energy of a charge $e$ on a sphere grows without limit as the sphere shrinks. A point charge would have an infinite energy. Suppose that the rest energy $m_\mathrm{e}c^2$ of the electron is the electric energy of its charge on a sphere of radius $r$. Up to a factor of order 1, $ke^2/r \approx m_\mathrm{e}c^2$, so
 $$ r_\mathrm{e} = \frac{ke^2}{m_\mathrm{e}c^2} = \frac{\qty{1.440}{MeV fm}}{\qty{0.511}{MeV}} = \qty{2.82}{fm} , $$
-with $ke^2 = \qty{1.440}{MeV fm}$, a handy value for atoms and nuclei. This length is the classical radius of the electron, and CODATA gives it as $\qty{2.8179e-15}{m}$ [@mohr2025]. It sets the scale at which the classical picture of the electron fails. Scattering experiments show no size of the electron down to lengths far below $r_\mathrm{e}$. Volume E5 returns to this problem, and quantum field theory (Volume H2) treats the energy of the electron in another way.
+with $ke^2 = \qty{1.440}{MeV fm}$, a handy value for atoms and nuclei. This length is the classical radius of the electron, and CODATA gives it as $\qty{2.8179e-15}{m}$ [@mohr2025]. It sets the scale at which the classical picture of the electron fails. Collisions of electrons and positrons at the LEP collider show no size of the electron. Read as a radius, they put it below \qty{1.1e-19}{m}, more than twenty thousand times smaller than $r_\mathrm{e}$ [@schael2013]. Volume E5 returns to this problem, and quantum field theory (Volume H2) treats the energy of the electron in another way.
 :::
 
 ::: estimate est:pot-fission (Why a uranium nucleus splits)

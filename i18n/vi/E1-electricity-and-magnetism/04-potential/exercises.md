@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/E1-electricity-and-magnetism/04-potential/exercises.md
-source_hash: "c57bc9d0"
+source_hash: "0cfcc8a3"
 translator: agent
 reviewed_by: ""
 ---
@@ -87,7 +87,7 @@ $$ V = k\lambda\ln\frac{L/2 - x + r_2}{-L/2 - x + r_1} . $$
 :::
 
 ::: exercise exr:pot-geiger {level=2 kind=context}
-Một ống đếm Geiger là một ống kim loại bán kính $b = \qty{1.0}{cm}$ chứa đầy khí, với một sợi dây mảnh bán kính $a = \qty{25}{\mu m}$ dọc theo trục. Dây được giữ ở điện thế cao hơn ống $\qty{1000}{V}$. (a) Dùng @eq:pot-line để tìm điện tích trên một đơn vị chiều dài của dây. (b) Tìm điện trường tại bề mặt dây và tại mặt trong của ống. (c) Một electron được giải phóng trong khí chỉ nhận đủ năng lượng để giải phóng thêm electron ở nơi điện trường mạnh. Lấy ngưỡng là $\qty{3e6}{V/m}$, và tìm miền này kéo dài tới bao xa tính từ trục. (d) Vì sao ống đếm dùng một sợi dây mảnh mà không dùng một thanh to?
+Một ống đếm Geiger là một ống kim loại bán kính $b = \qty{1.0}{cm}$ chứa đầy khí, với một sợi dây mảnh bán kính $a = \qty{25}{\mu m}$ dọc theo trục. Dây được giữ ở điện thế cao hơn ống $\qty{1000}{V}$. (a) Dùng @eq:pot-line để tìm điện tích trên một đơn vị chiều dài của dây. (b) Tìm điện trường tại bề mặt dây và tại mặt trong của ống. (c) Một electron được giải phóng trong khí chỉ nhận đủ năng lượng để giải phóng thêm electron ở nơi điện trường mạnh. Lấy ngưỡng là $\qty{1e6}{V/m}$, cỡ giá trị cho các chất khí thường dùng trong ống đếm ở áp suất khí quyển [@knoll2000], và tìm miền này kéo dài tới bao xa tính từ trục. (d) Vì sao ống đếm dùng một sợi dây mảnh mà không dùng một thanh to?
 :::
 
 ## Năng lượng của các điện tích và của điện trường
@@ -97,7 +97,7 @@ Các điện tích $\qty{+3.0}{nC}$, $\qty{-2.0}{nC}$ và $\qty{+1.0}{nC}$ nằm
 :::
 
 ::: exercise exr:pot-ion-chain {level=3 kind=derivation}
-Một hàng dài các ion lần lượt có điện tích $+e$ và $-e$, mỗi ion cách ion bên cạnh một khoảng $a$. (a) Chứng tỏ rằng điện thế tại một ion do tất cả các ion khác gây ra là $V = \mp(2ke/a)\left(1 - \tfrac12 + \tfrac13 - \tfrac14 + \dots\right)$, với dấu trừ tại một ion dương. (b) Tổng trong ngoặc bằng $\ln 2$. Dùng @eq:pot-half-sum để tìm năng lượng của mỗi cặp ion. (c) Lấy $a = \qty{0.282}{nm}$, khoảng cách trong một tinh thể muối ăn, và cho kết quả theo electronvôn. (d) Với tinh thể muối ăn có dạng lập phương, cùng một tổng cho $1{,}748$ thay cho $2\ln 2$. Tinh thể liên kết chặt hơn hay lỏng hơn hàng ion?
+Một hàng dài các ion lần lượt có điện tích $+e$ và $-e$, mỗi ion cách ion bên cạnh một khoảng $a$. (a) Chứng tỏ rằng điện thế tại một ion do tất cả các ion khác gây ra là $V = \mp(2ke/a)\left(1 - \tfrac12 + \tfrac13 - \tfrac14 + \dots\right)$, với dấu trừ tại một ion dương. (b) Tổng trong ngoặc bằng $\ln 2$. Dùng @eq:pot-half-sum để tìm năng lượng của mỗi cặp ion. (c) Lấy $a = \qty{0.282}{nm}$, khoảng cách trong một tinh thể muối ăn, và cho kết quả theo electronvôn. (d) Với tinh thể muối ăn có dạng lập phương, cùng một tổng cho $1{,}748$ thay cho $2\ln 2$ [@kittel2005]. Tinh thể liên kết chặt hơn hay lỏng hơn hàng ion?
 :::
 
 ::: exercise exr:pot-ball-inside-energy {level=2 kind=derivation}

@@ -1,0 +1,10 @@
+key: knoll2000
+type: book
+authors: [Glenn F. Knoll]
+title: Radiation Detection and Measurement
+edition: 3
+publisher: Wiley
+year: 2000
+isbn: 978-0-471-07338-3
+open: false
+note: The standard text on radiation detectors. Its Chapter 6, on proportional counters, puts the threshold field for gas multiplication in typical gases at atmospheric pressure at about 10^6 V/m. E1 Chapter 4 uses this value in the Geiger counter exercise.

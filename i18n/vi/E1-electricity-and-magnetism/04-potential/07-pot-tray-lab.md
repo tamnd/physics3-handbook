@@ -1,7 +1,7 @@
 ---
 title: "Thí nghiệm: vẽ bản đồ các đường đẳng thế"
 source: content/E1-electricity-and-magnetism/04-potential/07-pot-tray-lab.md
-source_hash: "efb1a4e6"
+source_hash: "4802eaab"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Chỉ dùng pin 9 V, không bao giờ dùng bộ đổi nguồn cắm điện l�
 
 ## Phân tích
 
-Các số đọc $V_+$ và $V_-$ sát các vỏ lon không phải là \qty{9}{V} và \qty{0}{V}. Một vỏ lon và nước muối gặp nhau tại một lớp mỏng, nơi diễn ra các phản ứng hoá học, và dòng điện mất một số vôn trong lớp đó. Mỗi độ sụt áp vào cỡ \qty{1}{V}. Nước bên ngoài các lớp này vẫn tuân theo phương trình Laplace, với $V_+$ và $V_-$ thay cho \qty{9}{V} và \qty{0}{V}.
+Các số đọc $V_+$ và $V_-$ sát các vỏ lon không phải là \qty{9}{V} và \qty{0}{V}. Một vỏ lon và nước muối gặp nhau tại một lớp mỏng, nơi diễn ra các phản ứng hoá học, và dòng điện mất một số vôn trong lớp đó. Độ lớn của mỗi độ sụt áp phụ thuộc vào kim loại, lượng muối và dòng điện, nên bài thực hành đo nó: các số đọc sát các vỏ lon cho biết nó. Nước bên ngoài các lớp này vẫn tuân theo phương trình Laplace, với $V_+$ và $V_-$ thay cho \qty{9}{V} và \qty{0}{V}.
 
 Bắt đầu với đường $x = \qty{15}{cm}$. Lấy đối xứng cách bố trí qua đường này. Hai vỏ lon đổi chỗ cho nhau, nên điện thế tại mỗi điểm trở thành $V_+ + V_- - V$. Một điểm trên đường thì đứng yên tại chỗ, nên ở đó $V = V_+ + V_- - V$, và $V = (V_+ + V_-)/2$ tại mọi điểm của đường. Các số đọc của bạn ở đó kiểm tra cách bố trí.
 

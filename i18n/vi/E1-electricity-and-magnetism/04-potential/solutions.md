@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E1-electricity-and-magnetism/04-potential/solutions.md
-source_hash: "f89e8d45"
+source_hash: "a2b5794c"
 translator: agent
 reviewed_by: ""
 ---
@@ -245,7 +245,7 @@ $$ V = k\lambda\int_{-L/2 - x}^{L/2 - x} \frac{\mathrm{d}u}{\sqrt{u^2 + y^2}} = 
 :::
 
 ::: answer exr:pot-geiger
-(a) $\lambda = \qty{9.3e-9}{C/m}$. (b) $\qty{6.7e6}{V/m}$ tại dây và $\qty{1.7e4}{V/m}$ tại ống. (c) Tới $\qty{56}{\mu m}$ tính từ trục, một lớp dày khoảng $\qty{30}{\mu m}$ quanh dây.
+(a) $\lambda = \qty{9.3e-9}{C/m}$. (b) $\qty{6.7e6}{V/m}$ tại dây và $\qty{1.7e4}{V/m}$ tại ống. (c) Tới $\qty{0.17}{mm}$ tính từ trục, một lớp dày khoảng $\qty{0.14}{mm}$ quanh dây.
 :::
 
 ::: solution exr:pot-geiger
@@ -253,7 +253,7 @@ $$ V = k\lambda\int_{-L/2 - x}^{L/2 - x} \frac{\mathrm{d}u}{\sqrt{u^2 + y^2}} = 
 $$ \lambda = \frac{\Delta V}{2k\ln(b/a)} = \frac{\qty{1000}{V}}{2 \times \qty{8.99e9}{N m^2/C^2} \times 5.99} = \qty{9.3e-9}{C/m} . $$
 (b) Điện trường là $E = 2k\lambda/r = \Delta V/(r\ln(b/a))$. Tại dây, $E = \qty{1000}{V}/(\qty{2.5e-5}{m} \times 5{,}99) = \qty{6.7e6}{V/m}$. Tại ống, $E = \qty{1000}{V}/(\qty{0.010}{m} \times 5{,}99) = \qty{1.7e4}{V/m}$, nhỏ hơn 400 lần.
 
-(c) Điện trường đạt $\qty{3e6}{V/m}$ tại $r = \Delta V/(E\ln(b/a)) = \qty{1000}{V}/(\qty{3e6}{V/m} \times 5{,}99) = \qty{5.6e-5}{m}$. Chỉ một lớp mỏng quanh dây, từ $\qty{25}{\mu m}$ tới $\qty{56}{\mu m}$, có điện trường mạnh. Một electron được giải phóng ở bất kì đâu trong ống trôi về lớp này và gây ra một loạt electron mới ở đó.
+(c) Điện trường đạt $\qty{1e6}{V/m}$ tại $r = \Delta V/(E\ln(b/a)) = \qty{1000}{V}/(\qty{1e6}{V/m} \times 5{,}99) = \qty{1.67e-4}{m}$. Chỉ một lớp mỏng quanh dây, từ $\qty{25}{\mu m}$ tới $\qty{0.17}{mm}$, có điện trường mạnh. Một electron được giải phóng ở bất kì đâu trong ống trôi về lớp này và gây ra một loạt electron mới ở đó.
 
 (d) Điện trường tại bề mặt dây là $\Delta V/(a\ln(b/a))$. Với một dây mảnh, $a$ nhỏ và điện trường tại bề mặt lớn, trong khi $\ln(b/a)$ chỉ tăng chậm. Một thanh bán kính $\qty{2}{mm}$ chỉ có điện trường $\qty{3e5}{V/m}$ tại bề mặt với cùng điện áp.
 :::

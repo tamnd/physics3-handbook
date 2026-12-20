@@ -97,7 +97,7 @@ The potential along the axis of the dipole of @ex:pot-dipole-axis, with $+q$ at 
 
 ## How large are voltages?
 
-The largest voltage that a charged body can hold in air is limited by the breakdown of the air, near $E_\mathrm{b} = \qty{3e6}{V/m}$ (@sec:efl-field). A sphere of radius $R$ with the charge $Q$ is, outside, like a point charge at its centre (Chapter 3). So its potential is $V = kQ/R$, and the field at its surface is $E = kQ/R^2 = V/R$. The air breaks down when $V/R$ reaches $E_\mathrm{b}$, so the largest potential is
+The largest voltage that a charged body can hold in air is limited by the breakdown of the air, near $E_\mathrm{b} = \qty{3e6}{V/m}$ (@sec:efl-field) [@purcell2013]. A sphere of radius $R$ with the charge $Q$ is, outside, like a point charge at its centre (Chapter 3). So its potential is $V = kQ/R$, and the field at its surface is $E = kQ/R^2 = V/R$. The air breaks down when $V/R$ reaches $E_\mathrm{b}$, so the largest potential is
 $$ V_\mathrm{max} = E_\mathrm{b}R . $$ {#eq:pot-sphere-limit}
 A large sphere holds a large voltage, and a sharp point holds almost none.
 
