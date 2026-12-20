@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/E1-electricity-and-magnetism/07-magnetic-field/exercises.md
-source_hash: "06fa21a0"
+source_hash: "f0ccf030"
 translator: agent
 reviewed_by: ""
 ---
@@ -73,3 +73,74 @@ Một dây dẫn được uốn thành nửa đường tròn bán kính $R$ tron
 ::: exercise exr:mag-voice-coil {level=2 kind=context}
 Bạn thiết kế một cuộn dây loa cho loa của ô tô. Màng loa cần một lực cực đại $\qty{5.0}{N}$. Khe của nam châm có $B = \qty{1.2}{T}$ và cuộn dây có bán kính $\qty{1.9}{cm}$. Bộ khuếch đại cho dòng điện tối đa $\qty{2.0}{A}$. (a) Độ dài dây nằm trong từ trường phải bằng bao nhiêu? (b) Cuộn dây cần bao nhiêu vòng? (c) Nhiều vòng hơn cho lực lớn hơn với cùng dòng điện. Nêu một lý do không nên dùng nhiều vòng hơn hẳn.
 :::
+
+## Mômen lực tác dụng lên một vòng dây
+
+::: exercise exr:mag-any-loop {level=3 kind=derivation}
+@eq:mag-torque đã được rút ra cho một hình chữ nhật. Chứng tỏ rằng nó đúng cho một vòng dây phẳng có hình dạng bất kì. Cắt vòng dây thành những dải mảnh nằm cạnh nhau, như trong @fig:mag-exr-any-loop, và cho dòng điện $I$ chạy quanh mỗi dải theo cùng chiều với chiều chạy quanh vòng dây. (a) Chứng tỏ rằng trên mỗi cạnh chung của hai dải, hai dòng điện ngược chiều nhau, nên các dải gộp lại mang cùng dòng điện như vòng dây. (b) Mỗi dải gần như là một hình chữ nhật. Viết mômen lực tác dụng lên một dải có diện tích $\mathrm{d}A$, rồi cộng các mômen lực lại. (c) Cũng bằng cách cắt như vậy, chứng tỏ rằng lực tác dụng lên vòng dây bằng không.
+:::
+
+::: figure fig:mag-exr-any-loop {fig=e1-07-exr-any-loop width=0.6}
+Một vòng dây phẳng có hình dạng bất kì được cắt thành những dải mảnh. Mỗi dải mang dòng điện $I$ chạy quanh nó theo cùng chiều với vòng dây. Trên một cạnh chung của hai dải, hai dòng điện ngược chiều nhau và triệt tiêu nhau. Trên mép của vòng dây chỉ có một dải có cạnh, nên các dải gộp lại mang dòng điện của vòng dây.
+:::
+
+::: exercise exr:mag-galvanometer {level=2 kind=computation}
+Một điện kế khung quay có một cuộn dây 120 vòng, kích thước $\qty{1.2}{cm}$ nhân $\qty{1.8}{cm}$, trong một từ trường xuyên tâm $\qty{0.20}{T}$. Lò xo của nó có hằng số xoắn $k_\mathrm{t} = \qty{5.0e-7}{N m/rad}$. (a) Với dòng điện $\qty{50}{\mu A}$, cuộn dây quay một góc bằng bao nhiêu? (b) Dòng điện nào làm nó quay một góc $90^\circ$, tức là toàn thang đo? (c) Giả sử từ trường là đều, nằm dọc theo mặt phẳng của cuộn dây khi $\varphi = 0$. Khi đó mômen lực là $NIAB\cos\varphi$. Tìm góc quay với dòng điện của câu (b), và giải thích vì sao thang đo khi đó không tuyến tính.
+:::
+
+::: exercise exr:mag-bohr-magneton {level=1 kind=computation}
+(a) Tính magneton Bohr $e\hbar/(2m_\mathrm{e})$ từ các hằng số, và kiểm tra đơn vị của nó. (b) Tìm năng lượng, theo jun và theo electronvôn, cần để quay một mômen bằng một magneton Bohr từ vị trí cùng chiều sang vị trí ngược chiều với một từ trường $\qty{1.0}{T}$. (c) So sánh năng lượng đó với năng lượng nhiệt $k_\mathrm{B}T$ ở $\qty{300}{K}$. Điều này cho biết gì về mức độ mà một từ trường $\qty{1}{T}$ làm các mômen của nguyên tử xếp thẳng hàng ở nhiệt độ phòng?
+:::
+
+::: exercise exr:mag-spinning-ring {level=2 kind=derivation}
+Một vành mảnh bán kính $R$ và khối lượng $M$ mang điện tích $Q$ phân bố đều trên vành. Vành quay quanh trục của nó với vận tốc góc $\omega$. (a) Tìm cường độ dòng điện, và chứng tỏ rằng mômen từ là $m = Q\omega R^2/2$. (b) Chứng tỏ rằng tỉ số giữa mômen từ và mômen động lượng là $Q/(2M)$. (c) So sánh với @eq:mag-orbit-moment. Vì sao bán kính không có mặt?
+:::
+
+::: exercise exr:mag-compass-period {level=3 kind=derivation}
+Một kim la bàn có mômen từ $m$ và mômen quán tính $J$ đối với trục quay của nó (ta viết $J$ vì $I$ là cường độ dòng điện). Kim quay trong một mặt phẳng nằm ngang, trong từ trường nằm ngang $H$ của Trái Đất. (a) Chứng tỏ rằng với một góc nhỏ $\theta$ lệch khỏi hướng bắc, mômen lực là $-mH\theta$, và kim dao động với chu kì $T = 2\pi\sqrt{J/(mH)}$. (b) Một kim thép dài $\qty{3.0}{cm}$ có khối lượng $\qty{0.070}{g}$ và mômen $\qty{8.0e-3}{A m^2}$. Tìm chu kì của nó ở Hà Nội, nơi $H = \qty{38.8}{\mu T}$. (c) Tìm chu kì của nó ở London, nơi $H = \qty{19.6}{\mu T}$. (d) Gauss so sánh $H$ ở những nơi khác nhau bằng một kim duy nhất. Chứng tỏ rằng tỉ số của hai giá trị $H$ chỉ cần đến hai chu kì.
+:::
+
+::: exercise exr:mag-car-motor {level=2 kind=estimation}
+Động cơ của một ô tô điện cho mômen lực $\qty{300}{N m}$. Rôto của nó có bán kính khoảng $\qty{8}{cm}$, và từ trường trong khe vào khoảng $\qty{1}{T}$. (a) Ước lượng lực ở vành rôto. (b) Cường độ dòng điện trong mỗi dây vào khoảng $\qty{300}{A}$. Ước lượng tổng độ dài của phần dây có dòng điện nằm trong từ trường. (c) Ước lượng công suất ở 6000 vòng mỗi phút với mômen lực này.
+:::
+
+## Hiệu ứng Hall
+
+::: exercise exr:mag-hall-semiconductor {level=2 kind=computation}
+Một dải chất bán dẫn rộng $\qty{2.0}{mm}$ và dày $\qty{0.50}{mm}$ mang dòng điện $\qty{5.0}{mA}$ trong một từ trường $\qty{0.40}{T}$ vuông góc với nó. Điện áp Hall là $\qty{12}{mV}$, với dấu ứng với các hạt tải điện dương. (a) Chất bán dẫn này là loại n hay loại p? (b) Tìm số hạt tải điện trong một mét khối, nếu mỗi hạt mang điện tích $e$. (c) Tìm tốc độ trôi của chúng. (d) So sánh số hạt tải điện với số hạt tải điện của đồng, $\qty{8.5e28}{m^-3}$, và so sánh tốc độ trôi với tốc độ trôi trong @ex:mag-hall-copper.
+:::
+
+::: exercise exr:mag-hall-data {level=2 kind=data}
+Một học sinh đo điện áp Hall của một dải germani dày $\qty{1.0}{mm}$, với dòng điện $\qty{10.0}{mA}$, trong sáu từ trường.
+
+| $B$ (T) | 0,00 | 0,10 | 0,20 | 0,30 | 0,40 | 0,50 |
+| --- | --- | --- | --- | --- | --- | --- |
+| $V_\mathrm{H}$ (mV) | 0,3 | -5,9 | -12,2 | -18,5 | -24,8 | -30,9 |
+
+(a) Vẽ $V_\mathrm{H}$ theo $B$ và khớp một đường thẳng. Tìm hệ số góc của nó. (b) Các hạt tải điện mang dấu gì? Tìm số hạt tải điện trong một mét khối. (c) Đường thẳng không đi qua gốc tọa độ. Hai tiếp điểm ở hai mép của dải không bao giờ nằm đúng đối diện nhau, nên một phần nhỏ của điện áp dọc theo dải cộng thêm vào điện áp Hall. Giải thích vì sao phần này không phụ thuộc vào $B$, và vì sao đảo chiều từ trường thì loại bỏ được nó.
+:::
+
+::: exercise exr:mag-ss49e {level=1 kind=computation}
+Một cảm biến Hall tuyến tính cho $\qty{2.50}{V}$ khi từ trường bằng không, và điện áp ra của nó tăng $\qty{14}{mV}$ với mỗi militesla. (a) Ở gần một nam châm, điện áp ra là $\qty{2.71}{V}$. Tìm từ trường. (b) Một bo mạch Arduino đọc điện áp ra theo từng bước $\qty{4.9}{mV}$. Thay đổi nhỏ nhất của từ trường mà nó thấy được là bao nhiêu? Nó có đo được từ trường của Trái Đất không? (c) Điện áp ra không thể vượt quá khoảng $\qty{4.2}{V}$. Từ trường lớn nhất mà cảm biến đo được là bao nhiêu?
+:::
+
+## Từ trường của Trái Đất
+
+::: exercise exr:mag-circle-fit {level=3 kind=derivation}
+Trong bài thực hành, các điểm $(B_x, B_y)$ nằm trên một đường tròn có tâm $(a, b)$ và bán kính $H$. (a) Chứng tỏ rằng phương trình của đường tròn có thể viết dưới dạng $x^2 + y^2 = Px + Qy + C$, với $P = 2a$, $Q = 2b$ và $C = H^2 - a^2 - b^2$. (b) Ba điểm trên đường tròn là $(65.2, -8.1)$, $(7.0, 25.5)$ và $(7.0, -41.7)$, tính theo microtesla. Tìm $P$, $Q$ và $C$, rồi tìm $a$, $b$ và $H$. (c) Với hàng trăm điểm không nằm đúng trên một đường tròn, ta chọn $P$, $Q$ và $C$ sao cho tổng các bình phương của $x^2 + y^2 - Px - Qy - C$ nhỏ nhất có thể. Giải thích vì sao đây là một phép khớp cùng loại với phép khớp một đường thẳng, không cần đoán rồi lặp lại. (d) Vì sao phép khớp này cho $H$ tốt hơn so với các giá trị cực trị của $B_x$ và $B_y$?
+:::
+
+::: exercise exr:mag-igrf-dip {level=2 kind=data}
+Một lưỡng cực đặt tại tâm Trái Đất cho, tại vĩ độ từ $\lambda_\mathrm{m}$, phần nằm ngang $H = B_\mathrm{e}\cos\lambda_\mathrm{m}$ và phần hướng xuống $Z = 2B_\mathrm{e}\sin\lambda_\mathrm{m}$, với $B_\mathrm{e}$ là từ trường tại xích đạo từ (Chương 8 chỉ ra điều này). (a) Chứng tỏ rằng góc từ khuynh của từ trường của một lưỡng cực cho bởi $\tan I = 2\tan\lambda_\mathrm{m}$. (b) Dùng bảng `data/E1/igrf-site/extract/sites.csv`. Với Hà Nội, London và Nairobi, tính góc từ khuynh của lưỡng cực từ cột `lat_m_deg`, và so sánh nó với góc từ khuynh $I$ của mô hình trong cột `I_deg`. (c) Trong 14 thành phố, độ chênh lệch lớn nhất ở thành phố nào? Điều này cho biết gì về từ trường của Trái Đất?
+:::
+
+::: exercise exr:mag-declination {level=2 kind=context}
+Bảng `data/E1/igrf-site/extract/sites.csv` cho góc từ thiên $D$, tức là góc từ hướng bắc địa lí tới hướng của la bàn, dương về phía đông. Ở Sydney $D = 12.80^\circ$. (a) Một người đi bộ theo la bàn về phía bắc của nó $\qty{2.0}{km}$. Cô ấy dừng lại cách đường thẳng chỉ hướng bắc địa lí bao xa về phía đông? (b) Ở Sao Paulo $D = -21.86^\circ$. Để đi về hướng bắc địa lí ở đó, cô ấy phải đi lệch về phía nào so với kim la bàn, và lệch một góc bao nhiêu? (c) Các bản đồ in góc từ thiên kèm theo một năm. Vì sao?
+:::
+
+## Thảo luận
+
+1. Lực từ không sinh công, nhưng động cơ của thang máy nâng được thang máy lên. Hãy giải thích cho một người bạn năng lượng đến từ đâu, và lực từ làm gì.
+2. Một kim có thể quay trong một mặt phẳng thẳng đứng, gọi là kim từ khuynh, chúc đầu bắc xuống dưới ở Hà Nội và hướng đầu bắc lên trên ở Sydney. Một la bàn chỉ hướng bắc ở cả hai nơi. Hãy giải thích cả hai điều này.
+3. Một chiếc điện thoại hiển thị bản đồ đôi khi yêu cầu bạn di chuyển nó theo hình số tám. Nó biết được gì từ chuyển động này, và điều đó liên quan thế nào với đường tròn của bài thực hành?
+4. Trước Hall, không ai nói được dòng điện trong kim loại do điện tích dương hay điện tích âm mang. Vì sao không có phép đo nào về chính dòng điện, hay về nhiệt mà nó tạo ra, cho biết được dấu đó?

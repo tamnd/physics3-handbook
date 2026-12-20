@@ -1,7 +1,7 @@
 ---
 title: Điện tích trong từ trường
 source: content/E1-electricity-and-magnetism/07-magnetic-field/02-mag-motion.md
-source_hash: "428b8f8b"
+source_hash: "bcaf9657"
 translator: agent
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ Proton chuyển động chậm so với ánh sáng ($K$ vào khoảng một ph�
 $$ v = \sqrt{\frac{2K}{m_\mathrm{p}}} = \qty{1.38e7}{m/s} . $$
 Khi đó
 $$ r = \frac{m_\mathrm{p}v}{eB} = \qty{4.8}{km} , \qquad T = \frac{2\pi m_\mathrm{p}}{eB} = \qty{2.19}{ms} . $$
-Đường tròn có đường kính khoảng mười kilômét, nhỏ so với bán kính của Trái Đất, $\qty{6.4e3}{km}$. Vậy từ trường của Trái Đất giữ một proton có năng lượng này ở gần đường sức từ mà nó xuất phát. Proton quay khoảng 460 vòng mỗi giây.
+Đường tròn có đường kính khoảng mười kilômét, nhỏ so với bán kính của Trái Đất, $\const[2]{R_E}$. Vậy từ trường của Trái Đất giữ một proton có năng lượng này ở gần đường sức từ mà nó xuất phát. Proton quay khoảng 460 vòng mỗi giây.
 :::
 
 ::: example ex:mag-electron-cyclotron (Tần số cyclotron của một electron)
@@ -78,7 +78,7 @@ Vậy một hạt mang điện trong một từ trường có thể chuyển đ�
 ::: example ex:mag-aurora-helix (Một electron của cực quang)
 Một electron có động năng $K = \qty{5.0}{keV}$ chuyển động hợp một góc $\alpha = 45^\circ$ với từ trường $B = \qty{50}{\mu T}$ ở trên cao phía trên các vùng cực. Tìm bán kính và bước xoắn của đường xoắn ốc của nó.
 
-Tốc độ là $v = \sqrt{2K/m_\mathrm{e}} = \qty{4.19e7}{m/s}$, và cả hai phần của vận tốc đều bằng $v_\perp = v_\parallel = v\sin\alpha = \qty{2.97e7}{m/s}$. Khi đó
+Tốc độ là $v = \sqrt{2K/m_\mathrm{e}} = \qty{4.19e7}{m/s}$, và hai phần của vận tốc bằng nhau: $v_\perp = v\sin\alpha = \qty{2.97e7}{m/s}$ và $v_\parallel = v\cos\alpha = \qty{2.97e7}{m/s}$. Khi đó
 $$ r = \frac{m_\mathrm{e}v_\perp}{eB} = \qty{3.37}{m} , \qquad d = \frac{2\pi m_\mathrm{e}v_\parallel}{eB} = \qty{21.2}{m} . $$
 Electron quay trên một đường tròn có đường kính vài mét, và nó quay khoảng 1,4 triệu vòng mỗi giây. Đường tròn của nó rất nhỏ so với hàng trăm kilômét mà nó đi dọc theo đường sức từ. Vậy electron đi theo đường sức của nó xuống tới không khí, và các tia của cực quang nằm dọc theo các đường sức từ.
 :::
@@ -111,6 +111,16 @@ Một bộ lọc vận tốc. Giữa hai bản, điện trường $\mathbf{E}$ h
 
 ::: figure fig:mag-crossed-fields {fig=e1-07-crossed-fields width=0.9}
 Các quỹ đạo trong các trường vuông góc nhau, được tính toán: $\mathbf{E}$ hướng về phía trên trang giấy, $\mathbf{B}$ hướng ra khỏi trang giấy. Một điện tích dương và một điện tích âm bắt đầu từ trạng thái đứng yên tại các chấm đen. Mỗi điện tích chuyển động trên một đường cycloid. Cả hai đều trôi sang phải, dọc theo $\mathbf{E}\times\mathbf{B}$, với tốc độ trung bình $E/B$. Ở đây điện tích âm có khối lượng nhỏ hơn, nên các vòm của nó nhỏ hơn.
+:::
+
+Tốc độ ban đầu làm thay đổi hình dạng của quỹ đạo nhưng không làm thay đổi sự trôi. Chương trình `sims/E1/cyclotron` theo dõi một proton trong $E = \qty{1e5}{V/m}$ và $B = \qty{1}{T}$, sao cho $E/B = \qty{1e5}{m/s}$, với bốn tốc độ ban đầu $v_0$ dọc theo $\mathbf{E}\times\mathbf{B}$ (@fig:mag-crossed-starts). Viết vận tốc dưới dạng $\mathbf{u} + \mathbf{w}$, trong đó $\mathbf{u}$ là vận tốc trôi, có độ lớn $E/B$ dọc theo $\mathbf{E}\times\mathbf{B}$. Khi đó $q\mathbf{E} + q\mathbf{u}\times\mathbf{B} = 0$, như trong bộ lọc vận tốc, và lực là $q\mathbf{w}\times\mathbf{B}$. Vì vậy $\mathbf{w}$ quay với tốc độ không đổi $|v_0 - E/B|$, và proton đi vòng quanh một đường tròn có tâm chuyển động với tốc độ $E/B$. Độ cao của mỗi quỹ đạo là đường kính của đường tròn đó, $2m|v_0 - E/B|/(qB)$. Từ trạng thái đứng yên, quỹ đạo là một đường cycloid có độ cao $2mE/(qB^2) = \qty{2.088}{mm}$. Với $v_0 = E/(2B)$, các vòm cao bằng một nửa, $\qty{1.044}{mm}$. Với $v_0 = E/B$, hai lực triệt tiêu nhau ngay từ đầu và tiếp tục triệt tiêu nhau, và quỹ đạo là một đường thẳng: đây là bộ lọc vận tốc. Với $v_0 = -E/B$, quỹ đạo tạo thành các vòng xoắn có độ cao $\qty{4.176}{mm}$. Đường tròn có cùng chu kỳ $T$ với mọi điều kiện ban đầu, nên cả bốn quỹ đạo gặp lại nhau sau mỗi chu kỳ, tại $x = (E/B)T = \qty{6.559}{mm}$.
+
+::: figure fig:mag-crossed-starts {fig=e1-07-crossed-starts width=0.9}
+Một proton trong các trường vuông góc nhau, được tính bằng `sims/E1/cyclotron`: $E = \qty{1e5}{V/m}$ hướng về phía trên trang giấy và $B = \qty{1}{T}$ hướng ra khỏi trang giấy. Nó bắt đầu tại gốc tọa độ với tốc độ $v_0$ dọc theo $x$. Mỗi quỹ đạo trôi sang phải với tốc độ $E/B = \qty{1e5}{m/s}$, và các chấm đánh dấu nơi cả bốn quỹ đạo gặp nhau sau mỗi chu kỳ $T = \qty{65.59}{ns}$.
+:::
+
+::: simulation sim:mag-cyclotron (Một điện tích trong các trường đều, bằng phương pháp Boris) {sim=cyclotron}
+Chương trình `sims/E1/cyclotron` di chuyển một điện tích trong các trường đều $\mathbf{E}$ và $\mathbf{B}$ bằng phương pháp Boris, phương pháp chuẩn của các chương trình mô phỏng plasma. Mỗi bước cho một nửa cú hích điện, quay vận tốc quanh $\mathbf{B}$, cho nửa còn lại của cú hích, rồi di chuyển điện tích. Phép quay không làm thay đổi tốc độ, nên khi không có điện trường, tốc độ không đổi đến sai số làm tròn với mọi bước. Với một proton có tốc độ $\qty{1e6}{m/s}$ vuông góc với $B = \qty{1}{T}$, tốc độ thay đổi ít hơn $3 \times 10^{-15}$ lần chính nó, và chương trình đo được bán kính $r = mv/(qB) = \qty{10.44}{mm}$ của @eq:mag-radius và chu kỳ $T = \qty{65.59}{ns}$ của @eq:mag-period, nên $f_\mathrm{c} = \qty{15.25}{MHz}$. Với $\qty{2e5}{m/s}$ dọc theo $\mathbf{B}$, quỹ đạo là một đường xoắn ốc có bước xoắn $d = \qty{13.12}{mm}$ (@eq:mag-pitch). Một electron trong $\qty{1}{T}$ có $f_\mathrm{c} = \qty{27.99}{GHz}$. Bước $h$ làm đường tròn lớn hơn theo thừa số $\sqrt{1 + (\omega_\mathrm{c} h/2)^2}$: với 1000 bước trong mỗi vòng, bán kính lớn hơn $5 \times 10^{-6}$ lần chính nó và chu kỳ dài hơn $3 \times 10^{-6}$ lần. Trong các trường vuông góc nhau, sự trôi $E/B$ không có sai số. Thay đổi từ trường bằng cờ `-b`, điện trường bằng `-e`, tốc độ bằng `-v`, và hạt bằng `-electron`. @exr:mag-boris yêu cầu bạn viết một chương trình loại này.
 :::
 
 ## Khối phổ kế

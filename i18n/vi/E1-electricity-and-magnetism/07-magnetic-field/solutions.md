@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E1-electricity-and-magnetism/07-magnetic-field/solutions.md
-source_hash: "4492286d"
+source_hash: "9647cdfd"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,6 +34,20 @@ reviewed_by: ""
 2. $F = I\ell B\sin\theta = \qty{3.0}{A} \times \qty{0.20}{m} \times \qty{0.40}{T} \times \sin 30^\circ = \qty{0.12}{N}$.
 3. Theo @eq:mag-curved-wire, lực bằng lực tác dụng lên dây thẳng nối hai đầu: $2IRB$, nằm trong mặt phẳng của nửa đường tròn, vuông góc với đường thẳng nối hai đầu.
 4. Nó không thể dời chỗ, vì hợp lực tác dụng lên một vòng dây kín trong từ trường đều bằng không (@eq:mag-closed-loop). Nó có thể quay, vì các lực tác dụng lên các cạnh của nó có thể tạo ra một mômen lực. Mục tiếp theo chỉ ra điều này.
+:::
+
+::: answer chk:mag-torque
+1. Hướng lên, ra khỏi mặt bàn, theo quy tắc bàn tay phải.
+2. Mômen hướng lên và $\mathbf{B}$ hướng về phía bắc, nên mômen lực $\mathbf{m}\times\mathbf{B}$ hướng về phía tây. Vòng dây quay quanh một trục đông tây cho tới khi mômen của nó hướng về phía bắc: mép phía bắc của nó đi xuống và mép phía nam đi lên.
+3. Mômen lực $NIAB\sin\theta$ tăng tỉ lệ với $N$, nên cuộn dây 20 vòng chịu mômen lực gấp đôi.
+4. Không có bộ góp, mômen lực đổi dấu mỗi lần mômen từ đi qua hướng của $\mathbf{B}$. Cuộn dây dao động quanh vị trí này và dừng lại ở đó. Bộ góp đổi chiều dòng điện tại vị trí này, để mômen lực giữ một dấu.
+5. Với một từ trường xuyên tâm, mặt phẳng của cuộn dây nằm dọc theo $\mathbf{B}$ ở mọi góc, nên mômen lực bằng $NIAB$ ở mọi góc. Khi đó góc mà tại đó lò xo giữ cuộn dây dừng lại tỉ lệ với cường độ dòng điện, và thang đo là tuyến tính.
+:::
+
+::: answer chk:mag-hall
+1. Lực từ tác dụng lên các hạt tải điện đổi chiều, nên chúng tập trung ở mép kia, và điện áp Hall đổi dấu.
+2. Dòng điện do các điện tích dương mang, hoặc xử sự như thể vậy: đó là các lỗ trống, như trong một chất bán dẫn loại p hoặc trong nhôm.
+3. $V_\mathrm{H} = IB/(nqt)$ lớn khi $n$ và $t$ nhỏ. Một lớp mỏng chất bán dẫn có số hạt tải điện ít hơn đồng một triệu lần, nên điện áp của nó đủ lớn để đọc được. Một miếng đồng dày chỉ cho vài microvôn hoặc ít hơn.
 :::
 
 ## Bài tập
@@ -189,7 +203,7 @@ return x.Add(v.Scale(dt)), v
 
 (b) $a = F/m = \qty{0.30}{N}/\qty{0.050}{kg} = \qty{6.0}{m/s^2}$.
 
-(c) Lực ma sát lớn nhất là $\mu mg = 0{,}40 \times \qty{0.050}{kg} \times \const{g} = \qty{0.20}{N}$. Lực này nhỏ hơn $\qty{0.30}{N}$, nên thanh kim loại chuyển động, với $a = (\qty{0.30}{N} - \qty{0.196}{N})/\qty{0.050}{kg} = \qty{2.1}{m/s^2}$. Khi thanh tăng tốc, trong thanh xuất hiện một điện áp cảm ứng làm dòng điện nhỏ đi. Chương 9 giải thích điều này.
+(c) Lực ma sát lớn nhất là $\mu mg = 0{,}40 \times \qty{0.050}{kg} \times \const{g} = \qty{0.20}{N}$. Lực này nhỏ hơn $\qty{0.30}{N}$, nên thanh kim loại chuyển động, với $a = (\qty{0.30}{N} - \qty{0.196}{N})/\qty{0.050}{kg} = \qty{2.1}{m/s^2}$. Khi thanh tăng tốc, trong thanh xuất hiện một điện áp cảm ứng làm dòng điện nhỏ đi. Chương 10 giải thích điều này.
 :::
 
 ::: answer exr:mag-float-wire
@@ -234,4 +248,172 @@ Mỗi phần lực hướng thẳng ra xa tâm.
 (b) Một vòng có độ dài $2\pi \times \qty{0.019}{m} = \qty{0.119}{m}$, nên $N = \qty{2.08}{m}/\qty{0.119}{m} = 17{,}5$. Lấy 18 vòng.
 
 (c) Nhiều vòng hơn làm cuộn dây nặng hơn, nên một phần của lực lớn hơn chỉ dùng để làm khối lượng lớn hơn chuyển động, và màng loa phản ứng chậm hơn với các nốt cao. Dây dài hơn cũng có điện trở lớn hơn, nên nó biến nhiều công suất hơn thành nhiệt, và có độ tự cảm lớn hơn, làm dòng điện nhỏ đi ở tần số cao. Một cuộn dây nhiều vòng hơn cũng cao hơn, và các vòng trên cùng và dưới cùng của nó ra khỏi khe, nơi từ trường mạnh.
+:::
+
+::: answer exr:mag-any-loop
+(a) và (b) $\boldsymbol{\tau} = IA\,\hat{\mathbf{n}}\times\mathbf{B}$, giống như @eq:mag-torque. (c) Lực bằng không.
+:::
+
+::: hint exr:mag-any-loop
+Ở câu (b), mỗi dải có mômen $I\,\mathrm{d}A\,\hat{\mathbf{n}}$ với cùng một $\hat{\mathbf{n}}$, và diện tích của các dải cộng lại bằng $A$. Ở câu (c), mỗi hình chữ nhật không chịu hợp lực nào trong một từ trường đều.
+:::
+
+::: solution exr:mag-any-loop
+(a) Hai dải kề nhau có chung một cạnh. Dòng điện chạy quanh cả hai dải theo cùng một chiều, chẳng hạn ngược chiều kim đồng hồ. Trên cạnh chung, dòng điện của dải bên trái chạy theo một chiều, và dòng điện của dải bên phải chạy theo chiều kia (@fig:mag-exr-any-loop). Hai dòng điện bằng nhau và ngược chiều, nên trên cạnh này chúng cộng lại bằng không, và các lực tác dụng lên chúng cũng vậy. Phần còn lại là dòng điện trên các cạnh ngoài, tạo thành mép của vòng dây. Vậy các dải gộp lại chính là vòng dây.
+
+(b) Mỗi dải là một hình chữ nhật có diện tích $\mathrm{d}A$, với mômen $I\,\mathrm{d}A\,\hat{\mathbf{n}}$, nên theo @der:mag-loop-torque mômen lực tác dụng lên nó là $\mathrm{d}\boldsymbol{\tau} = I\,\mathrm{d}A\,\hat{\mathbf{n}}\times\mathbf{B}$. Mọi dải có cùng $\hat{\mathbf{n}}$, nên
+$$ \boldsymbol{\tau} = \sum I\,\mathrm{d}A\,\hat{\mathbf{n}}\times\mathbf{B} = I\Big(\sum \mathrm{d}A\Big)\hat{\mathbf{n}}\times\mathbf{B} = IA\,\hat{\mathbf{n}}\times\mathbf{B} . $$
+Hai đầu của các dải không hoàn toàn thẳng, nhưng khi các dải càng mảnh thì sai số càng tiến tới không.
+
+(c) Mỗi hình chữ nhật là một vòng dây kín trong một từ trường đều, nên lực tác dụng lên nó bằng không (@prop:mag-closed-loop), và tổng của các số không bằng không.
+:::
+
+::: answer exr:mag-galvanometer
+(a) $0.52$ rad, tức là $30^\circ$. (b) $\qty{1.5e-4}{A}$, tức là $\qty{150}{\mu A}$. (c) $54^\circ$.
+:::
+
+::: solution exr:mag-galvanometer
+Diện tích là $A = \qty{1.2e-2}{m} \times \qty{1.8e-2}{m} = \qty{2.16e-4}{m^2}$, nên $NAB = 120 \times \qty{2.16e-4}{m^2} \times \qty{0.20}{T} = \qty{5.18e-3}{m^2 T}$.
+
+(a) Theo @eq:mag-galvanometer, $\varphi = NABI/k_\mathrm{t} = \qty{5.18e-3}{m^2 T} \times \qty{5.0e-5}{A}/\qty{5.0e-7}{N m/rad} = 0.52$ rad $= 30^\circ$.
+
+(b) $I = k_\mathrm{t}\varphi/(NAB) = \qty{5.0e-7}{N m/rad} \times (\pi/2)/\qty{5.18e-3}{m^2 T} = \qty{1.5e-4}{A}$.
+
+(c) Cuộn dây dừng lại ở vị trí mà $NIAB\cos\varphi = k_\mathrm{t}\varphi$, nên $\varphi/\cos\varphi = NIAB/k_\mathrm{t} = \pi/2$. Thử dần, ta được $\varphi = 0.93$ rad $= 54^\circ$, chứ không phải $90^\circ$. Mômen lực của từ trường nhỏ dần khi cuộn dây quay, nên những bước tăng bằng nhau của dòng điện cho những bước tăng ngày càng nhỏ của góc quay, và các vạch chia dồn lại ở đầu trên của thang đo. Cuộn dây không bao giờ tới được $90^\circ$, nơi mômen lực của từ trường bằng không.
+:::
+
+::: answer exr:mag-bohr-magneton
+(a) $\qty{9.274e-24}{J/T}$, tức là $\mathrm{A\,m^2}$. (b) $\qty{1.85e-23}{J}$, tức là $\qty{1.16e-4}{eV}$. (c) $k_\mathrm{B}T = \qty{0.026}{eV}$, lớn hơn khoảng 220 lần.
+:::
+
+::: solution exr:mag-bohr-magneton
+(a) $e\hbar/(2m_\mathrm{e}) = \const[4]{e} \times \const[4]{hbar}/(2 \times \const[4]{m_e}) = \qty{9.274e-24}{J/T}$. Đơn vị là $\mathrm{C\,J\,s/kg}$. Với $\qty{1}{T} = \qty{1}{N/(A m)}$, ta có $\qty{1}{J/T} = \qty{1}{A m^2}$, là đơn vị của mômen từ.
+
+(b) Theo @eq:mag-dipole-energy, năng lượng tăng từ $-\mu_\mathrm{B}B$ tới $+\mu_\mathrm{B}B$, nên công là $2\mu_\mathrm{B}B = \qty{1.85e-23}{J}$. Chia cho $\const[4]{e}$, ta được $\qty{1.16e-4}{eV}$.
+
+(c) $k_\mathrm{B}T = \const[4]{k_B} \times \qty{300}{K} = \qty{4.14e-21}{J} = \qty{0.0259}{eV}$, lớn hơn năng lượng ở câu (b) khoảng 220 lần. Va chạm giữa các nguyên tử làm quay các mômen của chúng mạnh hơn nhiều so với từ trường. Một từ trường $\qty{1}{T}$ chỉ làm một phần nhỏ các mômen xếp thẳng hàng ở nhiệt độ phòng, nên từ tính của phần lớn các vật liệu là yếu. Chương 9 quay lại vấn đề này.
+:::
+
+::: answer exr:mag-spinning-ring
+(a) $I = Q\omega/(2\pi)$, nên $m = I\pi R^2 = Q\omega R^2/2$. (b) $m/L = Q/(2M)$. (c) Cùng tỉ số như @eq:mag-orbit-moment, với $Q$ và $M$ thay cho $e$ và $m_\mathrm{e}$.
+:::
+
+::: solution exr:mag-spinning-ring
+(a) Vành quay một vòng trong thời gian $2\pi/\omega$, và toàn bộ điện tích $Q$ của nó đi qua một điểm cố định trong thời gian này, nên cường độ dòng điện là $I = Q\omega/(2\pi)$. Vành bao quanh diện tích $\pi R^2$, nên $m = I\pi R^2 = Q\omega R^2/2$.
+
+(b) Toàn bộ khối lượng nằm ở khoảng cách $R$ tới trục, nên mômen động lượng là $L = MR^2\omega$, và $m/L = (Q\omega R^2/2)/(MR^2\omega) = Q/(2M)$.
+
+(c) Với electron, $Q = e$ và $M = m_\mathrm{e}$, ta được $e/(2m_\mathrm{e})$, là tỉ số của @eq:mag-orbit-moment. Cả $m$ và $L$ đều tăng theo $R^2\omega$, nên bán kính và tốc độ bị triệt tiêu. Cùng tỉ số đó đúng cho mọi vật có điện tích và khối lượng phân bố theo cùng một cách, chẳng hạn một quả cầu quay có điện tích phân bố bên trong nó giống như khối lượng.
+:::
+
+::: answer exr:mag-compass-period
+(a) $T = 2\pi\sqrt{J/(mH)}$. (b) $\qty{0.82}{s}$. (c) $\qty{1.15}{s}$. (d) $H_1/H_2 = T_2^2/T_1^2$.
+:::
+
+::: hint exr:mag-compass-period
+Ở câu (a), dùng @eq:mag-torque với $\sin\theta \approx \theta$, và phương trình của chuyển động quay $J\,\mathrm{d}^2\theta/\mathrm{d}t^2 = \tau$, có cùng dạng với phương trình của một vật nặng gắn vào lò xo. Ở câu (b), coi kim là một thanh mảnh quay quanh tâm của nó, $J = ML^2/12$.
+:::
+
+::: solution exr:mag-compass-period
+(a) Mômen từ của kim hướng dọc theo kim, hợp với $\mathbf{H}$ góc $\theta$. Theo @eq:mag-torque, mômen lực có độ lớn $mH\sin\theta$ và quay kim trở lại về phía bắc, nên $\tau = -mH\sin\theta \approx -mH\theta$ với một góc nhỏ. Khi đó $J\,\mathrm{d}^2\theta/\mathrm{d}t^2 = -mH\theta$. Đây là phương trình của dao động điều hòa với $\omega^2 = mH/J$, nên chu kì là $T = 2\pi/\omega = 2\pi\sqrt{J/(mH)}$.
+
+(b) $J = ML^2/12 = \qty{7.0e-5}{kg} \times (\qty{0.030}{m})^2/12 = \qty{5.25e-9}{kg m^2}$. Khi đó $mH = \qty{8.0e-3}{A m^2} \times \qty{38.8e-6}{T} = \qty{3.10e-7}{N m}$, và $T = 2\pi\sqrt{\qty{5.25e-9}{kg m^2}/\qty{3.10e-7}{N m}} = \qty{0.82}{s}$.
+
+(c) $T$ tăng theo $1/\sqrt{H}$, nên ở London $T = \qty{0.817}{s} \times \sqrt{38.8/19.6} = \qty{1.15}{s}$.
+
+(d) Với cùng một kim, $J$ và $m$ như nhau ở cả hai nơi, nên $T^2H = 4\pi^2J/m$ như nhau, và $H_1/H_2 = T_2^2/T_1^2$. Gauss đã làm như vậy vào những năm 1830, rồi tìm cả $m$, để cho $H$ theo đơn vị tuyệt đối. Phương pháp này chỉ cần một chiếc đồng hồ, miễn là kim giữ nguyên mômen của nó.
+:::
+
+::: answer exr:mag-car-motor
+(a) Khoảng $\qty{4}{kN}$. (b) Khoảng $\qty{10}{m}$. (c) Khoảng $\qty{190}{kW}$.
+:::
+
+::: solution exr:mag-car-motor
+(a) Mômen lực bằng lực ở vành nhân với bán kính, nên $F \approx \qty{300}{N m}/\qty{0.08}{m} \approx \qty{4e3}{N}$, bằng trọng lượng của khoảng 400 kilôgam.
+
+(b) Các dây vuông góc với từ trường, nên lực tác dụng lên một đoạn dây dài $\ell$ là $I\ell B$, và tổng độ dài là $\ell \approx F/(IB) = \qty{3750}{N}/(\qty{300}{A} \times \qty{1}{T}) \approx \qty{12}{m}$, tức là khoảng $\qty{10}{m}$ nếu chỉ lấy một chữ số. Các động cơ thực có chừng ấy dây đồng trong các rãnh của chúng, quấn thành nhiều vòng.
+
+(c) $\omega = 2\pi \times 6000/(\qty{60}{s}) = \qty{628}{rad/s}$, và $P = \tau\omega = \qty{300}{N m} \times \qty{628}{rad/s} \approx \qty{1.9e5}{W}$, là công suất của một chiếc ô tô cỡ này.
+:::
+
+::: answer exr:mag-hall-semiconductor
+(a) Loại p. (b) $\qty{2.1e21}{m^-3}$. (c) $\qty{15}{m/s}$. (d) Số hạt tải điện ít hơn khoảng $4 \times 10^7$ lần, với tốc độ trôi lớn hơn khoảng $2 \times 10^4$ lần.
+:::
+
+::: solution exr:mag-hall-semiconductor
+(a) Các hạt tải điện dương, tức là các lỗ trống, tạo nên một chất bán dẫn loại p.
+
+(b) Từ @eq:mag-hall-voltage, $n = IB/(etV_\mathrm{H}) = \qty{5.0e-3}{A} \times \qty{0.40}{T}/(\const[4]{e} \times \qty{5.0e-4}{m} \times \qty{0.012}{V}) = \qty{2.1e21}{m^-3}$.
+
+(c) Ở trạng thái dừng $E_\mathrm{H} = v_\mathrm{d}B$ với $E_\mathrm{H} = V_\mathrm{H}/w$, nên $v_\mathrm{d} = V_\mathrm{H}/(wB) = \qty{0.012}{V}/(\qty{2.0e-3}{m} \times \qty{0.40}{T}) = \qty{15}{m/s}$.
+
+(d) $\qty{8.5e28}{m^-3}/\qty{2.1e21}{m^-3} = 4 \times 10^7$. Tốc độ trôi trong @ex:mag-hall-copper là $\qty{7.3e-4}{m/s}$, nên các hạt tải điện ở đây trôi nhanh hơn $2 \times 10^4$ lần, với một dòng điện nhỏ hơn nhiều. Khi có ít hạt tải điện, chúng phải chuyển động nhanh để mang được một dòng điện.
+:::
+
+::: answer exr:mag-hall-data
+(a) $\qty{-62.6}{mV/T}$. (b) Âm, $n = \qty{1.0e21}{m^-3}$. (c) Xem lời giải.
+:::
+
+::: solution exr:mag-hall-data
+(a) Phép khớp một đường thẳng bằng phương pháp bình phương tối thiểu cho hệ số góc $\qty{-62.6(2)}{mV/T}$ và tung độ gốc $\qty{0.31(5)}{mV}$.
+
+(b) Điện áp Hall có dấu của các hạt tải điện, nên chúng mang điện âm: germani này là loại n. Theo @eq:mag-hall-voltage, hệ số góc là $k = V_\mathrm{H}/B = I/(nqt)$, nên $n = I/(|k|\,et) = \qty{0.0100}{A}/(\qty{0.0626}{V/T} \times \const[4]{e} \times \qty{1.0e-3}{m}) = \qty{1.0e21}{m^-3}$.
+
+(c) Dòng điện tạo ra một điện áp dọc theo dải theo định luật Ohm. Nếu một tiếp điểm nằm lệch lên trước tiếp điểm kia một chút dọc theo dải, vôn kế đo được một phần nhỏ của điện áp này. Phần đó phụ thuộc vào dòng điện và vị trí của các tiếp điểm, chứ không phụ thuộc vào $B$, nên nó dịch toàn bộ đường thẳng đi cùng một lượng. Khi từ trường đổi chiều, điện áp Hall đổi dấu nhưng phần này thì không. Một nửa hiệu của hai số đọc là điện áp Hall, không còn phần này.
+:::
+
+::: answer exr:mag-ss49e
+(a) $\qty{15}{mT}$. (b) $\qty{0.35}{mT}$; không, từ trường của Trái Đất nhỏ hơn một bước. (c) Khoảng $\qty{120}{mT}$.
+:::
+
+::: solution exr:mag-ss49e
+(a) $B = (\qty{2.71}{V} - \qty{2.50}{V})/(\qty{14}{mV/mT}) = \qty{210}{mV}/(\qty{14}{mV/mT}) = \qty{15}{mT}$.
+
+(b) $\qty{4.9}{mV}/(\qty{14}{mV/mT}) = \qty{0.35}{mT}$. Từ trường của Trái Đất nằm giữa $\qty{0.025}{mT}$ và $\qty{0.065}{mT}$, chỉ bằng một phần nhỏ của một bước, nên Arduino không thấy được nó. Một đồng hồ vạn năng đọc được tới $\qty{0.1}{mV}$ thấy được các bước $\qty{7}{\mu T}$, đủ để thấy từ trường của Trái Đất nhưng không đủ để đo nó tốt.
+
+(c) $(\qty{4.2}{V} - \qty{2.50}{V})/(\qty{14}{mV/mT}) = \qty{120}{mT}$. Một nam châm neodymi mạnh cho từ trường lớn hơn thế ở mặt của nó, nên ở đó cảm biến chỉ giá trị lớn nhất mà nó có thể chỉ.
+:::
+
+::: answer exr:mag-circle-fit
+(b) $P = 52.8$, $Q = -16.2$ và $C = 743$, theo đơn vị microtesla; vậy $a = \qty{26.4}{\mu T}$, $b = \qty{-8.1}{\mu T}$ và $H = \qty{38.8}{\mu T}$.
+:::
+
+::: hint exr:mag-circle-fit
+Ở câu (a), khai triển $(x - a)^2 + (y - b)^2 = H^2$. Ở câu (b), trừ từng cặp phương trình của các điểm để khử $C$. Ở câu (c), các ẩn chỉ có mặt trong tổng với bậc nhất, bên trong các bình phương.
+:::
+
+::: solution exr:mag-circle-fit
+(a) $(x - a)^2 + (y - b)^2 = H^2$ cho $x^2 + y^2 = 2ax + 2by + (H^2 - a^2 - b^2)$.
+
+(b) Tính theo microtesla, ba điểm cho
+$$ 4316.65 = 65.2P - 8.1Q + C , \quad 699.25 = 7.0P + 25.5Q + C , \quad 1787.89 = 7.0P - 41.7Q + C . $$
+Phương trình thứ hai trừ phương trình thứ ba cho $-1088.64 = 67.2Q$, nên $Q = -16.2$. Phương trình thứ nhất trừ phương trình thứ hai cho $3617.40 = 58.2P - 33.6Q = 58.2P + 544.32$, nên $P = 52.80$. Khi đó $C = 699.25 - 7.0 \times 52.80 + 25.5 \times 16.2 = 742.75$. Vậy $a = P/2 = 26.4$, $b = Q/2 = -8.1$, và $H = \sqrt{C + a^2 + b^2} = \sqrt{742.75 + 696.96 + 65.61} = 38.8$.
+
+(c) Đại lượng $x^2 + y^2 - Px - Qy - C$ tuyến tính theo các ẩn $P$, $Q$ và $C$, cũng như $y - kx - c$ tuyến tính theo hệ số góc $k$ và tung độ gốc $c$ của một đường thẳng. Tổng các bình phương của nó là một hàm bậc hai của các ẩn, và giá trị nhỏ nhất của nó nằm ở chỗ ba đạo hàm bằng không. Điều này cho ba phương trình tuyến tính, giải được trong một bước, như với một đường thẳng. Một phép khớp trực tiếp theo các ẩn $a$, $b$ và $H$ không tuyến tính, và nó cần một giá trị đoán ban đầu và nhiều bước lặp.
+
+(d) Các giá trị cực trị là bốn điểm bị độ tản mát ngẫu nhiên đẩy ra xa nhất, nên chúng làm đường tròn quá lớn. Một phép khớp dùng mọi điểm, và độ tản mát của mỗi điểm lệch vào hay lệch ra một cách ngẫu nhiên và triệt tiêu trong tổng. Với 600 điểm, phép khớp của bài thực hành cho $H$ lệch không quá $\qty{0.05}{\mu T}$ so với giá trị thật, trong khi các giá trị cực trị cho giá trị lớn hơn $\qty{0.8}{\mu T}$ (@ex:mag-lab-analysis).
+:::
+
+::: answer exr:mag-igrf-dip
+(b) Lưỡng cực cho $22.6^\circ$ ở Hà Nội, $69.5^\circ$ ở London và $-8.6^\circ$ ở Nairobi; mô hình cho $31.9^\circ$, $66.5^\circ$ và $-22.5^\circ$. (c) Nairobi, lệch $13.9^\circ$.
+:::
+
+::: solution exr:mag-igrf-dip
+(a) $\tan I = Z/H = 2B_\mathrm{e}\sin\lambda_\mathrm{m}/(B_\mathrm{e}\cos\lambda_\mathrm{m}) = 2\tan\lambda_\mathrm{m}$.
+
+(b) Hà Nội: $\lambda_\mathrm{m} = 11.73^\circ$, nên $\tan I = 2 \times 0.2076 = 0.415$ và $I = 22.6^\circ$, so với $31.9^\circ$. London: $\lambda_\mathrm{m} = 53.16^\circ$, $\tan I = 2 \times 1.337 = 2.67$ và $I = 69.5^\circ$, so với $66.5^\circ$. Nairobi: $\lambda_\mathrm{m} = -4.33^\circ$, $\tan I = 2 \times (-0.0757) = -0.151$ và $I = -8.6^\circ$, so với $-22.5^\circ$.
+
+(c) Độ chênh lệch ở cả 14 thành phố có trong @fig:mag-igrf-dip. Độ chênh lệch lớn nhất là ở Nairobi, $13.9^\circ$, và ở Sao Paulo và Cape Town độ chênh lệch vào khoảng $12^\circ$. Lưỡng cực cho đúng dấu và độ lớn gần đúng của góc từ khuynh ở mọi nơi, nên từ trường của Trái Đất chủ yếu là từ trường của một lưỡng cực. Nhưng những độ chênh lệch cỡ $10^\circ$ cho thấy nó còn có những phần khác, có quy mô nhỏ hơn, do dòng chảy trong lõi Trái Đất. Ở Nam Đại Tây Dương, từ trường cũng yếu một cách bất thường: Sao Paulo có $B$ nhỏ nhất trong bảng, $\qty{22.8}{\mu T}$.
+:::
+
+::: answer exr:mag-declination
+(a) $\qty{0.44}{km}$ về phía đông. (b) Lệch $21.86^\circ$ về phía đông so với kim la bàn. (c) Góc từ thiên thay đổi từ năm này sang năm khác.
+:::
+
+::: solution exr:mag-declination
+(a) Cô ấy đi $\qty{2.0}{km}$ dọc theo một đường thẳng lệch $12.80^\circ$ về phía đông so với hướng bắc địa lí, nên cô dừng lại cách đường thẳng chỉ hướng bắc địa lí $\qty{2.0}{km} \times \sin 12.80^\circ = \qty{0.44}{km}$ về phía đông, và cách điểm xuất phát $\qty{2.0}{km} \times \cos 12.80^\circ = \qty{1.95}{km}$ về phía bắc.
+
+(b) Góc từ thiên âm nghĩa là kim chỉ lệch $21.86^\circ$ về phía tây so với hướng bắc địa lí. Khi đó hướng bắc địa lí lệch $21.86^\circ$ về phía đông so với kim.
+
+(c) Từ trường của Trái Đất thay đổi chậm, vì dòng chảy trong lõi Trái Đất thay đổi. Góc từ thiên tại một nơi thay đổi tới vài phần mười độ mỗi năm, nên một bản đồ cho góc từ thiên của một năm, thường kèm theo mức thay đổi hằng năm của nó.
 :::

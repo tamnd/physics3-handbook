@@ -69,3 +69,74 @@ A wire is bent into a half circle of radius $R$ in the plane $(x, y)$, from $(R,
 ::: exercise exr:mag-voice-coil {level=2 kind=context}
 You design a voice coil for a speaker of a car. The cone needs a peak force of $\qty{5.0}{N}$. The gap of the magnet has $B = \qty{1.2}{T}$ and the coil has the radius $\qty{1.9}{cm}$. The amplifier gives at most $\qty{2.0}{A}$. (a) What length of wire must be in the field? (b) How many turns does the coil need? (c) More turns give a larger force for the same current. Name one reason not to use many more turns.
 :::
+
+## The torque on a loop
+
+::: exercise exr:mag-any-loop {level=3 kind=derivation}
+@eq:mag-torque was derived for a rectangle. Show that it holds for a flat loop of any shape. Cut the loop into thin strips side by side, as in @fig:mag-exr-any-loop, and let the current $I$ go round each strip in the same sense as round the loop. (a) Show that on each side that two strips share, the two currents are opposite, so that the strips together carry the same current as the loop. (b) Each strip is nearly a rectangle. Write the torque on one strip of area $\mathrm{d}A$, and add the torques. (c) Show that the force on the loop is zero by the same cutting.
+:::
+
+::: figure fig:mag-exr-any-loop {fig=e1-07-exr-any-loop width=0.6}
+A flat loop of any shape cut into thin strips. Each strip carries the current $I$ round it in the same sense as the loop. On a side that two strips share, the two currents are opposite and cancel. On the edge of the loop only one strip has a side, so the strips together carry the current of the loop.
+:::
+
+::: exercise exr:mag-galvanometer {level=2 kind=computation}
+A moving coil meter has a coil of 120 turns, $\qty{1.2}{cm}$ by $\qty{1.8}{cm}$, in a radial field of $\qty{0.20}{T}$. Its spring has the torsion constant $k_\mathrm{t} = \qty{5.0e-7}{N m/rad}$. (a) Through what angle does the coil turn for a current of $\qty{50}{\mu A}$? (b) What current turns it through $90^\circ$, the full scale? (c) Suppose the field were uniform, along the plane of the coil when $\varphi = 0$. Then the torque is $NIAB\cos\varphi$. Find the angle for the current of (b), and explain why the scale would not be linear.
+:::
+
+::: exercise exr:mag-bohr-magneton {level=1 kind=computation}
+(a) Compute the Bohr magneton $e\hbar/(2m_\mathrm{e})$ from the constants, and check its unit. (b) Find the energy, in joules and in electronvolts, to turn a moment of one Bohr magneton from along to against a field of $\qty{1.0}{T}$. (c) Compare it with the thermal energy $k_\mathrm{B}T$ at $\qty{300}{K}$. What does this tell you about how well a field of $\qty{1}{T}$ lines up the moments of atoms at room temperature?
+:::
+
+::: exercise exr:mag-spinning-ring {level=2 kind=derivation}
+A thin ring of radius $R$ and mass $M$ carries the charge $Q$ spread evenly round it. It spins about its axis with the angular velocity $\omega$. (a) Find the current, and show that the magnetic moment is $m = Q\omega R^2/2$. (b) Show that the ratio of the moment to the angular momentum is $Q/(2M)$. (c) Compare with @eq:mag-orbit-moment. Why does the radius not enter?
+:::
+
+::: exercise exr:mag-compass-period {level=3 kind=derivation}
+A compass needle has the magnetic moment $m$ and the moment of inertia $J$ about its pivot (we write $J$ because $I$ is the current). It turns in a horizontal plane in the horizontal field $H$ of the Earth. (a) Show that for a small angle $\theta$ from the north, the torque is $-mH\theta$, and that the needle oscillates with the period $T = 2\pi\sqrt{J/(mH)}$. (b) A steel needle $\qty{3.0}{cm}$ long has the mass $\qty{0.070}{g}$ and the moment $\qty{8.0e-3}{A m^2}$. Find its period in Hanoi, where $H = \qty{38.8}{\mu T}$. (c) Find its period in London, where $H = \qty{19.6}{\mu T}$. (d) Gauss compared $H$ at different places with one needle. Show that the ratio of the two values of $H$ needs only the two periods.
+:::
+
+::: exercise exr:mag-car-motor {level=2 kind=estimation}
+The motor of an electric car gives a torque of $\qty{300}{N m}$. Its rotor has a radius of about $\qty{8}{cm}$, and the field in the gap is about $\qty{1}{T}$. (a) Estimate the force at the rim of the rotor. (b) The current in each wire is about $\qty{300}{A}$. Estimate the total length of wire with a current in the field. (c) Estimate the power at 6000 turns per minute with this torque.
+:::
+
+## The Hall effect
+
+::: exercise exr:mag-hall-semiconductor {level=2 kind=computation}
+A strip of a semiconductor is $\qty{2.0}{mm}$ wide and $\qty{0.50}{mm}$ thick and carries $\qty{5.0}{mA}$ in a field of $\qty{0.40}{T}$ at a right angle to it. The Hall voltage is $\qty{12}{mV}$, with the sign of positive carriers. (a) Is the semiconductor n-type or p-type? (b) Find the number of carriers per cubic metre, if each carries the charge $e$. (c) Find their drift speed. (d) Compare the number of carriers with that of copper, $\qty{8.5e28}{m^-3}$, and the drift speed with that of @ex:mag-hall-copper.
+:::
+
+::: exercise exr:mag-hall-data {level=2 kind=data}
+A student measures the Hall voltage of a strip of germanium, $\qty{1.0}{mm}$ thick, with a current of $\qty{10.0}{mA}$, in six fields.
+
+| $B$ (T) | 0.00 | 0.10 | 0.20 | 0.30 | 0.40 | 0.50 |
+| --- | --- | --- | --- | --- | --- | --- |
+| $V_\mathrm{H}$ (mV) | 0.3 | -5.9 | -12.2 | -18.5 | -24.8 | -30.9 |
+
+(a) Plot $V_\mathrm{H}$ against $B$ and fit a straight line. Find its slope. (b) What is the sign of the carriers? Find their number per cubic metre. (c) The line does not go through zero. The two contacts on the edges are never exactly opposite each other, so a small part of the voltage along the strip adds to the Hall voltage. Explain why this part does not depend on $B$, and how a reversal of the field removes it.
+:::
+
+::: exercise exr:mag-ss49e {level=1 kind=computation}
+A linear Hall sensor gives $\qty{2.50}{V}$ in zero field, and its output grows by $\qty{14}{mV}$ for each millitesla. (a) Near a magnet the output is $\qty{2.71}{V}$. Find the field. (b) An Arduino reads the output in steps of $\qty{4.9}{mV}$. What is the smallest change of field that it can see? Can it measure the field of the Earth? (c) The output cannot go above about $\qty{4.2}{V}$. What is the largest field that the sensor can measure?
+:::
+
+## The field of the Earth
+
+::: exercise exr:mag-circle-fit {level=3 kind=derivation}
+In the lab, the points $(B_x, B_y)$ lie on a circle with the centre $(a, b)$ and the radius $H$. (a) Show that the equation of the circle can be written $x^2 + y^2 = Px + Qy + C$, with $P = 2a$, $Q = 2b$ and $C = H^2 - a^2 - b^2$. (b) Three points on the circle are $(65.2, -8.1)$, $(7.0, 25.5)$ and $(7.0, -41.7)$, in microtesla. Find $P$, $Q$ and $C$, and then $a$, $b$ and $H$. (c) With hundreds of points that do not lie exactly on a circle, we choose $P$, $Q$ and $C$ to make the sum of the squares of $x^2 + y^2 - Px - Qy - C$ as small as possible. Explain why this is a fit of the same kind as the fit of a straight line, with no need to guess and repeat. (d) Why does this fit give a better $H$ than the extremes of $B_x$ and $B_y$?
+:::
+
+::: exercise exr:mag-igrf-dip {level=2 kind=data}
+A dipole at the centre of the Earth gives, at the magnetic latitude $\lambda_\mathrm{m}$, the horizontal part $H = B_\mathrm{e}\cos\lambda_\mathrm{m}$ and the downward part $Z = 2B_\mathrm{e}\sin\lambda_\mathrm{m}$, where $B_\mathrm{e}$ is the field at the magnetic equator (Chapter 8 shows this). (a) Show that the dip of the field of a dipole is given by $\tan I = 2\tan\lambda_\mathrm{m}$. (b) Use the table `data/E1/igrf-site/extract/sites.csv`. For Hanoi, London and Nairobi, compute the dip of the dipole from the column `lat_m_deg` and compare it with the dip $I$ of the model in the column `I_deg`. (c) At which of the 14 cities is the difference largest? What does this tell you about the field of the Earth?
+:::
+
+::: exercise exr:mag-declination {level=2 kind=context}
+The table `data/E1/igrf-site/extract/sites.csv` gives the declination $D$, the angle from the true north to the direction of a compass, positive to the east. In Sydney $D = 12.80^\circ$. (a) A walker follows her compass toward its north for $\qty{2.0}{km}$. How far east of the true north line does she end? (b) In Sao Paulo $D = -21.86^\circ$. To walk toward the true north there, which way from the compass needle must she walk, and by what angle? (c) Maps print the declination with a year. Why?
+:::
+
+## Talk about it
+
+1. The magnetic force does no work, but the motor of a lift raises the lift. Explain to a friend where the energy comes from, and what the magnetic force does.
+2. A needle that can turn in a vertical plane, a dip needle, points down at its north end in Hanoi and up at its north end in Sydney. A compass points north in both. Explain both.
+3. A phone that shows a map sometimes asks you to move it in a figure eight. What does it learn from this motion, and how is it related to the circle of the lab?
+4. Before Hall, nobody could say whether the current in a metal was carried by positive or by negative charges. Why does no measurement of the current itself, or of the heat it makes, tell the sign?

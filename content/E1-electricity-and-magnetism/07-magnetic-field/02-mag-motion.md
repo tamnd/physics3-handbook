@@ -47,7 +47,7 @@ The proton is slow compared with light ($K$ is about one thousandth of its rest 
 $$ v = \sqrt{\frac{2K}{m_\mathrm{p}}} = \qty{1.38e7}{m/s} . $$
 Then
 $$ r = \frac{m_\mathrm{p}v}{eB} = \qty{4.8}{km} , \qquad T = \frac{2\pi m_\mathrm{p}}{eB} = \qty{2.19}{ms} . $$
-The circle is about ten kilometres across, small compared with the radius of the Earth, $\qty{6.4e3}{km}$. So the field of the Earth holds a proton of this energy close to the field line on which it starts. The proton goes round about 460 times each second.
+The circle is about ten kilometres across, small compared with the radius of the Earth, $\const[2]{R_E}$. So the field of the Earth holds a proton of this energy close to the field line on which it starts. The proton goes round about 460 times each second.
 :::
 
 ::: example ex:mag-electron-cyclotron (The cyclotron frequency of an electron)
@@ -74,7 +74,7 @@ So a charged particle in a magnetic field can move freely along the field lines,
 ::: example ex:mag-aurora-helix (An electron of the aurora)
 An electron of kinetic energy $K = \qty{5.0}{keV}$ moves at the angle $\alpha = 45^\circ$ to the field $B = \qty{50}{\mu T}$ high above the polar regions. Find the radius and the pitch of its helix.
 
-The speed is $v = \sqrt{2K/m_\mathrm{e}} = \qty{4.19e7}{m/s}$, and both parts of the velocity are $v_\perp = v_\parallel = v\sin\alpha = \qty{2.97e7}{m/s}$. Then
+The speed is $v = \sqrt{2K/m_\mathrm{e}} = \qty{4.19e7}{m/s}$, and the two parts of the velocity are equal: $v_\perp = v\sin\alpha = \qty{2.97e7}{m/s}$ and $v_\parallel = v\cos\alpha = \qty{2.97e7}{m/s}$. Then
 $$ r = \frac{m_\mathrm{e}v_\perp}{eB} = \qty{3.37}{m} , \qquad d = \frac{2\pi m_\mathrm{e}v_\parallel}{eB} = \qty{21.2}{m} . $$
 The electron turns on a circle a few metres across, and it goes round about 1.4 million times each second. Its circle is tiny compared with the hundreds of kilometres that it moves along the field line. So the electron follows its field line down into the air, and the rays of an aurora lie along the field lines.
 :::
@@ -107,6 +107,16 @@ This is the second field that Thomson used to find the speed of his cathode rays
 
 ::: figure fig:mag-crossed-fields {fig=e1-07-crossed-fields width=0.9}
 Paths in crossed fields, computed: $\mathbf{E}$ toward the top of the page, $\mathbf{B}$ out of the page. A positive charge and a negative charge start at rest at the black dots. Each moves on a cycloid. Both drift to the right, along $\mathbf{E}\times\mathbf{B}$, with the mean speed $E/B$. Here the negative charge has a smaller mass, so its arches are smaller.
+:::
+
+The start speed changes the shape of the path but not the drift. The program `sims/E1/cyclotron` follows a proton in $E = \qty{1e5}{V/m}$ and $B = \qty{1}{T}$, so that $E/B = \qty{1e5}{m/s}$, with four start speeds $v_0$ along $\mathbf{E}\times\mathbf{B}$ (@fig:mag-crossed-starts). Write the velocity as $\mathbf{u} + \mathbf{w}$, where $\mathbf{u}$ is the drift velocity, of size $E/B$ along $\mathbf{E}\times\mathbf{B}$. Then $q\mathbf{E} + q\mathbf{u}\times\mathbf{B} = 0$, as in the velocity selector, and the force is $q\mathbf{w}\times\mathbf{B}$. So $\mathbf{w}$ turns at the constant speed $|v_0 - E/B|$, and the proton goes round a circle whose centre moves at $E/B$. The height of each path is the diameter of that circle, $2m|v_0 - E/B|/(qB)$. From rest the path is a cycloid of height $2mE/(qB^2) = \qty{2.088}{mm}$. With $v_0 = E/(2B)$ the arches are half as high, $\qty{1.044}{mm}$. With $v_0 = E/B$ the two forces cancel at the start and stay cancelled, and the path is a straight line: this is the velocity selector. With $v_0 = -E/B$ the path makes loops of height $\qty{4.176}{mm}$. The circle takes the same period $T$ for every start, so all four paths meet again after each period, at $x = (E/B)T = \qty{6.559}{mm}$.
+
+::: figure fig:mag-crossed-starts {fig=e1-07-crossed-starts width=0.9}
+A proton in crossed fields, computed by `sims/E1/cyclotron`: $E = \qty{1e5}{V/m}$ toward the top of the page and $B = \qty{1}{T}$ out of the page. It starts at the origin with the speed $v_0$ along $x$. Each path drifts to the right at $E/B = \qty{1e5}{m/s}$, and the dots mark where all four meet after each period $T = \qty{65.59}{ns}$.
+:::
+
+::: simulation sim:mag-cyclotron (A charge in uniform fields by the Boris push) {sim=cyclotron}
+The program `sims/E1/cyclotron` moves a charge in uniform fields $\mathbf{E}$ and $\mathbf{B}$ by the Boris push, the standard method of plasma codes. Each step gives half of the electric kick, turns the velocity about $\mathbf{B}$, gives the other half of the kick, and then moves the charge. The turn does not change the speed, so with no electric field the speed stays constant to round-off for any step. For a proton at $\qty{1e6}{m/s}$ across $B = \qty{1}{T}$ the speed changes by less than $3 \times 10^{-15}$ of itself, and the program measures the radius $r = mv/(qB) = \qty{10.44}{mm}$ of @eq:mag-radius and the period $T = \qty{65.59}{ns}$ of @eq:mag-period, so $f_\mathrm{c} = \qty{15.25}{MHz}$. With $\qty{2e5}{m/s}$ along $\mathbf{B}$ the path is a helix of pitch $d = \qty{13.12}{mm}$ (@eq:mag-pitch). An electron in $\qty{1}{T}$ has $f_\mathrm{c} = \qty{27.99}{GHz}$. The step $h$ makes the circle too large by the factor $\sqrt{1 + (\omega_\mathrm{c} h/2)^2}$: with 1000 steps in each turn the radius is $5 \times 10^{-6}$ of itself too large and the period $3 \times 10^{-6}$ too long. In crossed fields the drift $E/B$ has no error. Change the field with the flag `-b`, the electric field with `-e`, the speed with `-v`, and the particle with `-electron`. @exr:mag-boris asks you to write a program of this kind.
 :::
 
 ## The mass spectrometer

@@ -1225,6 +1225,33 @@ entries:
     vi: bộ lọc vận tốc
     home: E1
     source: university textbooks
+  - en: magnetic dipole moment
+    vi: mômen lưỡng cực từ
+    home: E1
+    source: university textbooks
+    note: mômen từ for short; momen is also in use
+  - en: commutator
+    vi: bộ góp
+    home: E1
+    source: university textbooks
+    note: the split ring of a DC motor; cổ góp is also in use
+  - en: galvanometer
+    vi: điện kế
+    home: E1
+    source: GDPT 2018
+  - en: Hall effect
+    vi: hiệu ứng Hall
+    home: E1
+    source: university textbooks
+  - en: Hall sensor
+    vi: cảm biến Hall
+    home: E1
+    source: university textbooks
+  - en: dip angle
+    vi: góc từ khuynh
+    home: E1
+    source: university textbooks
+    note: the angle of the field of the Earth below the horizontal; độ từ khuynh is also in use
   - en: Biot-Savart law
     vi: định luật Biot-Savart
     home: E1

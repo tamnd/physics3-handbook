@@ -101,6 +101,9 @@ symbols:
     meaning: the electric potential energy of a set of charges
     concept: electric-potential-energy
     volume: E1
+    local:
+      - scope: E1/07-magnetic-field
+        meaning: the potential energy of a magnetic dipole in a field
   - latex: 'W'
     meaning: the work done on a charge by the electric force
     volume: E1
@@ -185,6 +188,50 @@ symbols:
     macro: '\mathrm{d}\boldsymbol{\ell}'
     meaning: a short piece of wire, in the direction of the current
     volume: E1
+  - latex: '\boldsymbol{\tau}'
+    macro: '\boldsymbol{\tau}'
+    meaning: the torque on a loop in a magnetic field
+    volume: E1
+  - latex: 'k_\mathrm{t}'
+    macro: 'k_\mathrm{t}'
+    meaning: the torsion constant of a spring
+    volume: E1
+  - latex: 'V_\mathrm{H}'
+    macro: 'V_\mathrm{H}'
+    meaning: the Hall voltage
+    concept: hall-effect
+    volume: E1
+  - latex: 'E_\mathrm{H}'
+    macro: 'E_\mathrm{H}'
+    meaning: the Hall field across a strip
+    volume: E1
+  - latex: 'w'
+    meaning: a width
+    volume: E1
+    local:
+      - scope: E1/07-magnetic-field
+        meaning: the width of a strip
+  - latex: 't'
+    meaning: time
+    volume: E1
+    local:
+      - scope: E1/07-magnetic-field
+        meaning: the thickness of a strip
+  - latex: 'v_\mathrm{d}'
+    macro: 'v_\mathrm{d}'
+    meaning: the drift speed of the charge carriers
+    volume: E1
+  - latex: 'H'
+    meaning: the horizontal part of the field of the Earth
+    volume: E1
+  - latex: '\lambda_\mathrm{m}'
+    macro: '\lambda_\mathrm{m}'
+    meaning: the magnetic latitude
+    volume: E1
+  - latex: '\mathbf{B}_0'
+    macro: '\mathbf{B}_0'
+    meaning: the offset of the magnetic sensor of a phone
+    volume: E1
   # E1 Electricity and Magnetism, chapter 8
   - latex: 'I\,\mathrm{d}\boldsymbol{\ell}'
     macro: 'I\,\mathrm{d}\boldsymbol{\ell}'
@@ -214,6 +261,9 @@ symbols:
   - latex: 'n'
     meaning: the turns on each metre of a solenoid
     volume: E1
+    local:
+      - scope: E1/07-magnetic-field
+        meaning: the number of charge carriers per unit volume
   - latex: '\mathbf{J}'
     macro: '\mathbf{J}'
     meaning: the current density
@@ -277,6 +327,7 @@ symbols:
   - latex: '\mathbf{m}'
     macro: '\mathbf{m}'
     meaning: the magnetic moment of a loop, an atom or a body
+    concept: magnetic-dipole-moment
     volume: E1
   - latex: '\mu_\mathrm{B}'
     macro: '\mu_\mathrm{B}'
@@ -335,6 +386,9 @@ symbols:
     meaning: the self-inductance of a coil
     concept: self-inductance
     volume: E1
+    local:
+      - scope: E1/07-magnetic-field
+        meaning: the angular momentum of a charge on an orbit
   - latex: '\Phi_B'
     macro: '\Phi_B'
     meaning: the magnetic flux through all the turns of a coil
@@ -409,6 +463,8 @@ symbols:
     local:
       - scope: M2
         meaning: a root of the characteristic equation of an oscillator
+      - scope: E1/07-magnetic-field
+        meaning: the sensitivity of a Hall sensor
   - latex: 'R_\mathrm{c}'
     macro: 'R_\mathrm{c}'
     meaning: the critical resistance 2\sqrt{L/C}
@@ -432,6 +488,9 @@ symbols:
     meaning: the complex impedance
     concept: impedance
     volume: E1
+    local:
+      - scope: E1/07-magnetic-field
+        meaning: the downward part of the field of the Earth
   - latex: '\hat{V}'
     macro: '\hat{V}'
     meaning: the phasor of a voltage
@@ -485,6 +544,9 @@ symbols:
     meaning: the amplitude
     concept: amplitude
     volume: M2
+    local:
+      - scope: E1
+        meaning: an area
   - latex: '\varphi'
     meaning: the phase constant
     concept: phase-constant
@@ -492,6 +554,8 @@ symbols:
     local:
       - scope: E1/11-inductance-ac
         meaning: the phase by which the current lags the voltage
+      - scope: E1/07-magnetic-field
+        meaning: the angle through which the coil of a meter turns
   - latex: 'S'
     meaning: the coefficient of the sine term
     volume: M2

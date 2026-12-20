@@ -1,0 +1,12 @@
+key: beggan2026
+type: article
+authors: [C. D. Beggan, C. Kloss, P. Amblard, others]
+title: "International Geomagnetic Reference Field: the fourteenth generation"
+journal: Earth, Planets and Space
+volume: 78
+year: 2026
+pages: "127"
+doi: 10.1186/s40623-025-02360-0
+url: https://link.springer.com/article/10.1186/s40623-025-02360-0
+open: true
+note: The paper of IGRF-14, the model of the main magnetic field of the Earth that IAGA adopted in November 2024, with coefficients to degree 13 for 1900 to 2025 and a secular variation for 2025 to 2030. Open access under CC BY 4.0. E1 Chapter 7 uses the model in its lab and in data/E1/igrf-site.
