@@ -1252,6 +1252,49 @@ entries:
     home: E1
     source: university textbooks
     note: the angle of the field of the Earth below the horizontal; độ từ khuynh is also in use
+  - en: declination
+    vi: góc từ thiên
+    home: E1
+    source: university textbooks
+    note: the angle between magnetic north and true north; độ từ thiên is also in use
+  - en: magnetic latitude
+    vi: vĩ độ từ
+    home: E1
+    source: university textbooks
+  - en: magnetic equator
+    vi: xích đạo từ
+    home: E1
+    source: university textbooks
+  - en: north magnetic pole
+    vi: cực từ bắc
+    home: E1
+    source: university textbooks
+    note: the place in the north where the field of the Earth points straight down; it is a south pole of the Earth as a magnet
+  - en: hole
+    vi: lỗ trống
+    home: E1
+    source: university textbooks
+    note: a positive charge carrier in a semiconductor
+  - en: drift speed
+    vi: tốc độ trôi
+    home: E1
+    source: university textbooks
+    note: the size of the drift velocity (vận tốc trôi)
+  - en: brush
+    vi: chổi than
+    home: E1
+    source: university textbooks
+    note: the sliding contact of a DC motor; the name comes from the carbon of the contact
+  - en: deflection
+    vi: độ lệch
+    home: E1
+    source: university textbooks
+    note: of the needle or the coil of a meter, or of a beam
+  - en: back electromotive force
+    vi: suất phản điện động
+    home: E1
+    source: university textbooks
+    note: of a motor; back emf in short
   - en: Biot-Savart law
     vi: định luật Biot-Savart
     home: E1

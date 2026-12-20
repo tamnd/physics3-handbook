@@ -6,6 +6,7 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ### Added
 
+- Nine terms of E1 chapter 7 in the Vietnamese glossary: declination, magnetic latitude, magnetic equator, north magnetic pole, hole, drift speed, brush, deflection and back electromotive force.
 - Lean boxes in M1 chapter 7 for `der:elastic-1d`, `der:k-cm-mu` and `der:equal-masses-right-angle`, and in chapter 12 for `der:orbit-units` again, from physics3-lean v0.0.7 (en, vi).
 - `lean/book.json` from physics3-lean v0.0.7, with 53 ties of M1: the elastic collision on a line, the kinetic energy of the centre of mass and of the relative motion, and the right angle after a collision of equal masses of chapter 7, the units of the orbit formulas of chapter 12 again, and the ties of v0.0.6. `EDITION` pins physics3-lean v0.0.7 (commit eecece7).
 - `sims/E1/rlc`, a driven series RLC circuit by RK4: its tests check the steady amplitude and phase against V0/|Z| and atan((omega L - 1/(omega C))/R), the half-power points, the width R/L and Q, and the free decay. Its output has the resonance curves and the phase for Q = 2, 10 and 50, the build-up at resonance and the free decay for E1 chapter 11.
@@ -24,6 +25,7 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ### Changed
 
+- The page budget of E1 chapter 7 (The magnetic field) is now 62 pages, the pages that `phb` counts for the complete chapter, and the E1 volume goes from 748 to 756 pages, in `content/` and in `i18n/vi/`. Section 2.3 of `docs/plan/volumes/E1.md` gives the reason.
 - The page budget of M2 chapter 10 (Dispersion) is now 44 pages, the pages that `phb` counts for the complete chapter, and the M2 volume goes from 386 to 406 pages, in `content/` and in `i18n/vi/`. Section 2.3 of `docs/plan/volumes/M2.md` gives the reason. The figures stay; only repetition is cut.
 - The page budgets of M1 and E1 come from the measured pages: each complete chapter has the pages of its last build rounded up to an even number, and each chapter that is not complete has its first budget times 1.8 (or its measured pages, if they are more). M1 goes from 480 to 710 pages and E1 from 460 to 748, in `content/` and in `i18n/vi/`. Sections 2.3 of `docs/plan/volumes/M1.md` and `E1.md` give the reason. `phb check` gives no B001 fault now.
 
