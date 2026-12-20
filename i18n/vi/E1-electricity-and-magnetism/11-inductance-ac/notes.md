@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/E1-electricity-and-magnetism/11-inductance-ac/notes.md
-source_hash: "9389bcf7"
+source_hash: "a484dc21"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Năm 1909, Nagaoka cho độ tự cảm của một cuộn dây có chiều dài
 
 ## Đi tiếp về đâu
 
-Phasor và tổng trở phức (@sec:lac-ac) trở lại ở bất cứ đâu một hệ được kích thích ở một tần số. Tập M2 dùng cùng biên độ phức đó cho một vật nặng gắn vào lò xo được kích thích, với cùng đường cong cộng hưởng và cùng hệ số phẩm chất (@sec:dmp-energy-q). Hệ số công suất và máy biến áp của @sec:lac-power là nền tảng của lưới điện và của điện tử công suất. Chương 12 thêm một số hạng vào định luật Ampère. Chương 13 khi đó cho thấy rằng điện trường và từ trường có thể chuyển năng lượng qua lại trong không gian trống và lan đi thành một sóng. Tụ điện và cuộn dây của một mạch LC chuyển năng lượng theo cùng cách đó. Dao động tắt dần của @sec:lac-lc trở lại trong M2 với mọi hệ có lò xo và ma sát.
+Phasor và tổng trở phức (@sec:lac-ac) trở lại ở bất cứ đâu một hệ được kích thích ở một tần số. Tập M2 dùng cùng biên độ phức đó cho một vật nặng gắn vào lò xo được kích thích, với cùng đường cong cộng hưởng và cùng hệ số phẩm chất (@sec:dmp-energy-q). Hệ số công suất và hao phí của máy biến áp (@sec:lac-power) là một phần trong thiết kế của lưới điện và của điện tử công suất. Chương 12 thêm một số hạng vào định luật Ampère. Chương 13 khi đó cho thấy rằng điện trường và từ trường có thể chuyển năng lượng qua lại trong không gian trống và lan đi thành một sóng. Tụ điện và cuộn dây của một mạch LC chuyển năng lượng theo cùng cách đó. Dao động tắt dần của @sec:lac-lc trở lại trong M2 với mọi hệ có lò xo và ma sát.
 
 ## Các sách khác
 

@@ -1,12 +1,12 @@
 ---
 title: Công suất trong mạch điện xoay chiều
 source: content/E1-electricity-and-magnetism/11-inductance-ac/06-lac-power.md
-source_hash: "621112f6"
+source_hash: "728fd028"
 translator: agent
 reviewed_by: ""
 ---
 
-Một bóng đèn và động cơ của một cái quạt đều lấy năng lượng từ lưới điện, nhưng dòng điện của động cơ không cùng nhịp với điện áp. Trong mục này, ta tìm công suất trung bình của một mạch điện xoay chiều. Ta cũng thấy vì sao một phần của dòng điện có thể chạy qua chạy lại mà không chuyển năng lượng. Sau đó ta trở lại với máy biến áp và thấy vì sao lưới điện truyền công suất ở điện áp cao.
+Một bóng đèn và động cơ của một cái quạt đều lấy năng lượng từ lưới điện, nhưng dòng điện của động cơ không cùng nhịp với điện áp. Trong mục này, ta tìm công suất trung bình của một mạch điện xoay chiều. Ta cũng thấy vì sao một phần của dòng điện có thể chạy qua chạy lại mà không chuyển năng lượng. Sau đó ta xem một máy biến áp thật mất công suất ở đâu.
 
 ## Công suất trung bình và giá trị hiệu dụng
 
@@ -68,29 +68,9 @@ $$ C = \frac{1}{2\pi fX_C} = \frac{1}{2\pi\times\qty{50}{Hz}\times\qty{47.0}{\Om
 Động cơ vẫn nhận $\qty{8.15}{A}$, nhưng bây giờ $\qty{4.89}{A}$ trong đó chạy qua lại giữa động cơ và tụ điện, chứ không chạy trên dây dẫn từ lưới điện.
 :::
 
-## Trở lại máy biến áp
+## Hao phí trong máy biến áp thật
 
-Máy biến áp lí tưởng của @eq:lac-transformer cho $V_2/V_1 = N_2/N_1$. Nó không mất năng lượng, nên công suất trung bình đi vào cuộn sơ cấp đi ra từ cuộn thứ cấp, $V_1I_1 = V_2I_2$ tính theo giá trị hiệu dụng. Vậy các dòng điện biến đổi theo chiều ngược lại:
-$$ \frac{I_2}{I_1} = \frac{N_1}{N_2} . $$ {#eq:lac-transformer-current}
-Một máy biến áp tăng điện áp lên mười lần thì giảm dòng điện đi mười lần. Một máy biến áp thật mất một ít công suất theo bốn cách. Dòng điện làm nóng đồng của các cuộn dây, $RI^2$ ở mỗi cuộn. Từ thông biến thiên tạo ra các dòng điện xoáy chạy vòng trong lõi sắt (Chương 10), và chúng làm nóng lõi. Lõi là một chồng lá thép mỏng có lớp phủ cách điện, để các dòng điện xoáy phải đi một đường dài có điện trở lớn. Sự từ hoá của sắt trễ so với từ trường (Chương 9), và mỗi chu kì của từ trường biến một ít năng lượng thành nhiệt trong sắt. Cuối cùng, một phần từ thông của cuộn sơ cấp không đi qua cuộn thứ cấp. Từ thông tản này làm tỉ số $V_2/V_1$ nhỏ hơn $N_2/N_1$, như bài thực hành ở @sec:lac-transformer-lab cho thấy.
-
-Lưới điện dùng máy biến áp để truyền công suất ở điện áp cao, @fig:lac-transmission (a).
-
-::: example ex:lac-line (Vì sao lưới điện dùng điện áp cao)
-Một nhà máy điện đưa $\qty{10}{MW}$ vào một đường dây có điện trở tổng cộng $\qty{5.0}{\Omega}$, với dòng điện cùng pha với điện áp. Tìm công suất mất trên đường dây khi điện áp hiệu dụng là $\qty{10}{kV}$, và khi nó là $\qty{400}{kV}$.
-
-Ở $\qty{10}{kV}$, dòng điện là $P/V = \qty{10}{MW}/\qty{10}{kV} = \qty{1000}{A}$, và đường dây mất
-$$ RI^2 = \qty{5.0}{\Omega}\times(\qty{1000}{A})^2 = \qty{5.0}{MW} , $$
-tức là một nửa công suất. Ở $\qty{400}{kV}$, dòng điện là $\qty{25}{A}$, và đường dây mất
-$$ RI^2 = \qty{5.0}{\Omega}\times(\qty{25}{A})^2 = \qty{3.1}{kW} , $$
-tức là ba phần mười nghìn. Với một công suất cho trước, dòng điện tỉ lệ nghịch với điện áp, và hao phí tỉ lệ nghịch với bình phương điện áp.
-:::
-
-::: figure fig:lac-transmission {fig=e1-11-transmission width=1}
-(a) Lưới điện. Một máy biến áp nâng điện áp của máy phát lên $\qty{400}{kV}$ cho đường dây dài. Các máy biến áp gần thị trấn hạ nó xuống theo từng bậc tới điện áp của các hộ gia đình. (b) Phần công suất mất trên một đường dây $\qty{5.0}{\Omega}$ tải $\qty{10}{MW}$, theo điện áp hiệu dụng của đường dây, trên thang logarit. Đường thẳng có hệ số góc $-2$. Các chấm là hai điện áp của @ex:lac-line.
-:::
-
-Một máy biến áp chỉ hoạt động với một dòng điện biến thiên, và đây là một lí do khiến lưới điện dùng dòng điện xoay chiều.
+Chương 10 đã chỉ ra rằng một máy biến áp lí tưởng không mất công suất. Nó biến đổi điện áp theo tỉ số vòng dây $N_2/N_1$ và dòng điện theo tỉ số nghịch đảo. Một máy biến áp thật mất một ít công suất theo bốn cách. Dòng điện làm nóng đồng của các cuộn dây, $RI^2$ ở mỗi cuộn. Từ thông biến thiên tạo ra các dòng điện xoáy chạy vòng trong lõi sắt (Chương 10), và chúng làm nóng lõi. Lõi là một chồng lá thép mỏng có lớp phủ cách điện, để các dòng điện xoáy phải đi một đường dài có điện trở lớn. Sự từ hoá của sắt trễ so với từ trường (Chương 9), và mỗi chu kì của từ trường biến một ít năng lượng thành nhiệt trong sắt. Cuối cùng, một phần từ thông của cuộn sơ cấp không đi qua cuộn thứ cấp. Từ thông tản này làm tỉ số $V_2/V_1$ nhỏ hơn $N_2/N_1$, như bài thực hành ở @sec:lac-transformer-lab cho thấy.
 
 ::: check chk:lac-power
 1. Một lò sưởi điện nhận $\qty{2.0}{kW}$ từ lưới điện $\qty{230}{V}$. Tìm giá trị hiệu dụng và biên độ của dòng điện qua nó.

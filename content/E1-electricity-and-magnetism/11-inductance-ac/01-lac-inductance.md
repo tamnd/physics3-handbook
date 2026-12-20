@@ -131,16 +131,7 @@ When $I_1$ grows at $\qty{100}{A/s}$, @eq:lac-mutual-emf gives an emf of size $M
 A long solenoid 1 of $N_1$ turns on the length $\ell$, cut along its axis, and a short coil 2 of $N_2$ turns and radius $r_2$ at its middle. Inside the long coil the field $\mathbf{B}_1$ is uniform, so the flux through each turn of coil 2 is $B_1\pi r_2^2$.
 :::
 
-## The ideal transformer
-
-Wind two coils on one closed ring of iron, as in @fig:lac-transformer. The iron guides almost all the flux of each coil through the other, so each turn of both coils sees the same flux $\Phi_1$. Coil 1 has $N_1$ turns and coil 2 has $N_2$. By Faraday's law, the emfs are $\mathcal{E}_1 = -N_1\,\mathrm{d}\Phi_1/\mathrm{d}t$ and $\mathcal{E}_2 = -N_2\,\mathrm{d}\Phi_1/\mathrm{d}t$. With no resistance in the wires, the voltages at the ends are the emfs up to the sign, so
-$$ \frac{V_2}{V_1} = \frac{N_2}{N_1} . $$ {#eq:lac-transformer}
-
-::: figure fig:lac-transformer {fig=e1-11-transformer width=0.8}
-An ideal transformer. A primary coil of $N_1$ turns on the left side of a closed iron core is joined to a source of alternating voltage $V_1$. A secondary coil of $N_2$ turns on the right side is joined to a load. The dashed loop is the flux $\Phi_1$ in the core, the same through each turn of both coils.
-:::
-
-Chapter 10 found this ratio from Faraday's law. Here it is the case of two coils that share all their flux: in @sec:lac-energy we see that this is the largest mutual inductance that two coils can have. A transformer works only with a changing current, so it needs an alternating voltage. @sec:lac-power adds the losses in the wire and in the iron.
+Chapter 10 showed that an ideal transformer, two coils on one closed ring of iron that share all their flux, has the voltage ratio $V_2/V_1 = N_2/N_1$. In the words of this section, its two coils have the largest mutual inductance that two coils can have, as @sec:lac-energy shows. @sec:lac-power adds the losses of a real transformer.
 
 ::: check chk:lac-inductance
 1. The current in a coil of $\qty{25}{mH}$ grows at $\qty{40}{A/s}$. Find the voltage across the coil. Is the end where the current goes in at the higher or at the lower potential?

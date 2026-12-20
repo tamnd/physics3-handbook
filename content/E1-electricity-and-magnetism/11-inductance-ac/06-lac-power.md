@@ -2,7 +2,7 @@
 title: Power in AC circuits
 ---
 
-A lamp and the motor of a fan both take energy from the mains, but the current of the motor does not keep in step with the voltage. In this section we find the mean power of an AC circuit, and see why a part of the current can flow to and fro and deliver no energy. Then we return to the transformer and see why the grid carries its power at high voltage.
+A lamp and the motor of a fan both take energy from the mains, but the current of the motor does not keep in step with the voltage. In this section we find the mean power of an AC circuit, and see why a part of the current can flow to and fro and deliver no energy. Then we see where a real transformer loses power.
 
 ## The mean power and the RMS value
 
@@ -64,29 +64,9 @@ $$ C = \frac{1}{2\pi fX_C} = \frac{1}{2\pi\times\qty{50}{Hz}\times\qty{47.0}{\Om
 The motor still takes $\qty{8.15}{A}$, but now $\qty{4.89}{A}$ of it swings between the motor and the capacitor, and not along the wires from the mains.
 :::
 
-## The transformer again
+## Losses in a real transformer
 
-The ideal transformer of @eq:lac-transformer gives $V_2/V_1 = N_2/N_1$. It loses no energy, so the mean power that goes into the primary comes out of the secondary, $V_1I_1 = V_2I_2$ in RMS values. So the currents go the other way:
-$$ \frac{I_2}{I_1} = \frac{N_1}{N_2} . $$ {#eq:lac-transformer-current}
-A transformer that raises the voltage ten times lowers the current ten times. A real transformer loses some power in four ways. The current heats the copper of the windings, $RI^2$ in each. The changing flux drives eddy currents round the iron core (Chapter 10), and these heat it. The core is a stack of thin sheets with an insulating coat, so that the eddy currents meet a long path of high resistance. The magnetization of the iron lags behind the field (Chapter 9), and each cycle of the field turns some energy into heat in the iron. Last, some of the flux of the primary misses the secondary. This leakage flux lowers the ratio $V_2/V_1$ below $N_2/N_1$, as the lab of @sec:lac-transformer-lab shows.
-
-The grid uses transformers to carry power at high voltage, @fig:lac-transmission (a).
-
-::: example ex:lac-line (Why the grid uses high voltage)
-A power station sends $\qty{10}{MW}$ into a line with a total resistance of $\qty{5.0}{\Omega}$, with the current in step with the voltage. Find the power lost in the line when the RMS voltage is $\qty{10}{kV}$, and when it is $\qty{400}{kV}$.
-
-At $\qty{10}{kV}$ the current is $P/V = \qty{10}{MW}/\qty{10}{kV} = \qty{1000}{A}$, and the line loses
-$$ RI^2 = \qty{5.0}{\Omega}\times(\qty{1000}{A})^2 = \qty{5.0}{MW} , $$
-half of the power. At $\qty{400}{kV}$ the current is $\qty{25}{A}$, and the line loses
-$$ RI^2 = \qty{5.0}{\Omega}\times(\qty{25}{A})^2 = \qty{3.1}{kW} , $$
-three parts in ten thousand. For a fixed power, the current is inversely proportional to the voltage, and the loss is inversely proportional to its square.
-:::
-
-::: figure fig:lac-transmission {fig=e1-11-transmission width=1}
-(a) The grid. A transformer raises the voltage of the generator to $\qty{400}{kV}$ for the long line, and transformers near the town lower it in steps to the voltage of the houses. (b) The fraction of the power lost in a line of $\qty{5.0}{\Omega}$ that carries $\qty{10}{MW}$, against the RMS voltage of the line, on log scales. The line has the slope $-2$. The dots are the two voltages of @ex:lac-line.
-:::
-
-A transformer works only with a changing current, and this is one reason the grid uses alternating current.
+Chapter 10 showed that an ideal transformer loses no power. It changes the voltage by the turns ratio $N_2/N_1$ and the current by the inverse ratio. A real transformer loses some power in four ways. The current heats the copper of the windings, $RI^2$ in each. The changing flux drives eddy currents round the iron core (Chapter 10), and these heat it. The core is a stack of thin sheets with an insulating coat, so that the eddy currents meet a long path of high resistance. The magnetization of the iron lags behind the field (Chapter 9), and each cycle of the field turns some energy into heat in the iron. Last, some of the flux of the primary misses the secondary. This leakage flux lowers the ratio $V_2/V_1$ below $N_2/N_1$, as the lab of @sec:lac-transformer-lab shows.
 
 ::: check chk:lac-power
 1. A heater takes $\qty{2.0}{kW}$ from the mains at $\qty{230}{V}$. Find the RMS value and the amplitude of its current.

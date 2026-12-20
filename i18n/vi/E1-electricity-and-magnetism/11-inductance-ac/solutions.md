@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E1-electricity-and-magnetism/11-inductance-ac/solutions.md
-source_hash: "bffbe112"
+source_hash: "9b1ba509"
 translator: agent
 reviewed_by: ""
 ---
@@ -291,14 +291,16 @@ Cuộn dây tích trữ $\tfrac12 LI^2 = \tfrac12 \times \qty{0.20}{H} \times (\
 (c) Trung bình của $|V|$ là $V_0$, nên đồng hồ chỉ $1{,}11\,V_0$, cao hơn 11 phần trăm so với giá trị hiệu dụng thật $V_0$. Một đồng hồ ghi "true RMS" tính trung bình bình phương, và không mắc sai số này.
 :::
 
-::: answer exr:lac-charger
-(a) 19,2. (b) $\qty{2.0}{A}$ trong cuộn thứ cấp và $\qty{0.104}{A}$ trong cuộn sơ cấp.
+::: answer exr:lac-real-transformer
+(a) $\qty{52.9}{W}$ vào cuộn sơ cấp và $\qty{50.6}{W}$ trong bóng đèn. (b) 95,7 phần trăm, và $\qty{2.3}{W}$ nhiệt. (c) Sự làm nóng dây đồng tăng theo bình phương dòng điện. Dòng điện xoáy và từ trễ gần như không đổi.
 :::
 
-::: solution exr:lac-charger
-(a) @eq:lac-transformer cho $N_1/N_2 = V_1/V_2 = \qty{230}{V}/\qty{12}{V} = 19{,}2$.
+::: solution exr:lac-real-transformer
+(a) Công suất trung bình vào cuộn sơ cấp là $P_1 = V_1I_1\cos\varphi = \qty{230}{V}\times\qty{0.250}{A}\times0{,}92 = \qty{52.9}{W}$. Bóng đèn là một điện trở, nên dòng điện của nó cùng pha với điện áp, và nó nhận $P_2 = \qty{11.5}{V}\times\qty{4.40}{A} = \qty{50.6}{W}$.
 
-(b) $I_2 = P/V_2 = \qty{24}{W}/\qty{12}{V} = \qty{2.0}{A}$. Máy biến áp lí tưởng không mất công suất, nên $I_1 = P/V_1 = \qty{24}{W}/\qty{230}{V} = \qty{0.104}{A}$, bằng $I_2N_2/N_1$, như @eq:lac-transformer-current cho biết.
+(b) Hiệu suất là $P_2/P_1 = \qty{50.6}{W}/\qty{52.9}{W} = 0{,}957$, tức là 95,7 phần trăm. Phần còn lại, $\qty{52.9}{W} - \qty{50.6}{W} = \qty{2.3}{W}$, làm nóng các cuộn dây và lõi.
+
+(c) Hao phí trong dây đồng là $RI^2$ ở mỗi cuộn, nên nó tăng theo bình phương dòng điện của bóng đèn. Dòng điện xoáy và từ trễ sinh ra từ từ thông biến thiên trong lõi. Điện áp lưới quyết định từ thông này, vì $V_1 \approx N_1\,\mathrm{d}\Phi/\mathrm{d}t$, nên các hao phí này gần như không đổi khi bóng đèn bật hay tắt. Vì thế một bộ sạc cắm vào ổ điện mà không nối với gì vẫn hơi ấm lên.
 :::
 
 ::: answer exr:lac-lab-mutual

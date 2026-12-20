@@ -288,14 +288,16 @@ The coil stores $\tfrac12 LI^2 = \tfrac12 \times \qty{0.20}{H} \times (\qty{1.0}
 (c) The mean of $|V|$ is $V_0$, so the meter shows $1.11\,V_0$, 11 percent above the true RMS value $V_0$. A meter marked "true RMS" computes the mean square, and has no such error.
 :::
 
-::: answer exr:lac-charger
-(a) 19.2. (b) $\qty{2.0}{A}$ in the secondary and $\qty{0.104}{A}$ in the primary.
+::: answer exr:lac-real-transformer
+(a) $\qty{52.9}{W}$ into the primary and $\qty{50.6}{W}$ in the lamp. (b) 95.7 percent, and $\qty{2.3}{W}$ of heat. (c) The heating of the copper grows with the square of the current. The eddy currents and the hysteresis stay about the same.
 :::
 
-::: solution exr:lac-charger
-(a) @eq:lac-transformer gives $N_1/N_2 = V_1/V_2 = \qty{230}{V}/\qty{12}{V} = 19.2$.
+::: solution exr:lac-real-transformer
+(a) The mean power into the primary is $P_1 = V_1I_1\cos\varphi = \qty{230}{V}\times\qty{0.250}{A}\times0.92 = \qty{52.9}{W}$. The lamp is a resistor, so its current is in step with its voltage, and it takes $P_2 = \qty{11.5}{V}\times\qty{4.40}{A} = \qty{50.6}{W}$.
 
-(b) $I_2 = P/V_2 = \qty{24}{W}/\qty{12}{V} = \qty{2.0}{A}$. The ideal transformer loses no power, so $I_1 = P/V_1 = \qty{24}{W}/\qty{230}{V} = \qty{0.104}{A}$, which is $I_2N_2/N_1$, as @eq:lac-transformer-current says.
+(b) The efficiency is $P_2/P_1 = \qty{50.6}{W}/\qty{52.9}{W} = 0.957$, or 95.7 percent. The rest, $\qty{52.9}{W} - \qty{50.6}{W} = \qty{2.3}{W}$, heats the windings and the core.
+
+(c) The copper loss is $RI^2$ in each winding, so it grows with the square of the current of the lamp. The eddy currents and the hysteresis come from the changing flux in the core. The mains voltage sets this flux, since $V_1 \approx N_1\,\mathrm{d}\Phi/\mathrm{d}t$, so these losses stay about the same with the lamp on or off. This is why a charger left in the socket with nothing joined to it still warms a little.
 :::
 
 ::: answer exr:lac-lab-mutual

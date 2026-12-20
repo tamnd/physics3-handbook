@@ -16,7 +16,7 @@ In 1909 Nagaoka gave the inductance of a coil of finite length as a factor times
 
 ## Where it goes
 
-Phasors and complex impedance (@sec:lac-ac) return wherever a system is driven at one frequency. Volume M2 uses the same complex amplitude for a driven mass on a spring, with the same resonance curve and the same quality factor (@sec:dmp-energy-q). The power factor and the transformer of @sec:lac-power are the base of the grid and of power electronics. Chapter 12 adds a term to Ampère's law. Chapter 13 then shows that the electric and the magnetic field can pass energy to and fro in empty space and move on as a wave. The capacitor and the coil of an LC circuit pass energy in the same way. The damped oscillation of @sec:lac-lc returns in M2 for every system with a spring and friction.
+Phasors and complex impedance (@sec:lac-ac) return wherever a system is driven at one frequency. Volume M2 uses the same complex amplitude for a driven mass on a spring, with the same resonance curve and the same quality factor (@sec:dmp-energy-q). The power factor and the losses of a transformer (@sec:lac-power) are part of the design of the grid and of power electronics. Chapter 12 adds a term to Ampère's law. Chapter 13 then shows that the electric and the magnetic field can pass energy to and fro in empty space and move on as a wave. The capacitor and the coil of an LC circuit pass energy in the same way. The damped oscillation of @sec:lac-lc returns in M2 for every system with a spring and friction.
 
 ## Other books
 

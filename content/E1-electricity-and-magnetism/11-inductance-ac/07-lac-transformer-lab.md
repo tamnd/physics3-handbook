@@ -2,7 +2,7 @@
 title: "Lab: a nail transformer and an LC resonance"
 ---
 
-This lab tests two results of the chapter with two coils wound on an iron nail. In the first part, the phone drives one coil with a tone, and you compare the voltage of the other coil with the turns ratio of @eq:lac-transformer. In the second part, a coil and a capacitor in parallel pick out one frequency of the tone, and you compare it with $1/\sqrt{LC}$. @fig:lac-lab-setup shows the two set-ups. You need the maker kit for the coils and the multimeter, and the phone as the source. There is no version with the phone kit only.
+This lab tests two results of the chapter with two coils wound on an iron nail. In the first part, the phone drives one coil with a tone, and you compare the voltage of the other coil with the turns ratio of the ideal transformer (Chapter 10). In the second part, a coil and a capacitor in parallel pick out one frequency of the tone, and you compare it with $1/\sqrt{LC}$. @fig:lac-lab-setup shows the two set-ups. You need the maker kit for the coils and the multimeter, and the phone as the source. There is no version with the phone kit only.
 
 ::: figure fig:lac-lab-setup {fig=e1-11-lab-setup width=1}
 (a) The nail transformer. The nail and the length of the coils are to scale, but the windings are drawn thicker than they are. The primary of 200 turns is one layer on $\qty{7}{cm}$ of the nail. The secondary of 400 turns is two layers over it, with taps at 50, 100 and 200 turns. The phone drives the primary through $R_\mathrm{s} = \qty{33}{\Omega}$, and the multimeter reads $V_R$, $V_1$ and $V_2$ in turn. (b) The LC circuit. The whole secondary is in parallel with a capacitor $C$, fed from the phone through $R_\mathrm{f} = \qty{1.0}{k\Omega}$. The multimeter reads the voltage across the pair.
@@ -28,7 +28,7 @@ Use only the phone, one AA cell, or a low-voltage AC adapter of $\qty{12}{V}$ or
 
 ## The analysis of the voltage ratio
 
-If the transformer were ideal, @eq:lac-transformer would give $V_2/V_1 = N_2/N_1$. Plot $V_2/V_1$ against $N_2/N_1$. The points should lie on a line through the origin, and an ideal transformer gives the slope 1.
+If the transformer were ideal, it would give $V_2/V_1 = N_2/N_1$, as Chapter 10 found. Plot $V_2/V_1$ against $N_2/N_1$. The points should lie on a line through the origin, and an ideal transformer gives the slope 1.
 
 *A sample record.* The numbers of this lab come from a simulated run, computed from the formulas of this chapter with random errors. They are not a measurement. Make your own runs and use your own numbers.
 
@@ -41,7 +41,7 @@ In the simulated run, $R_1 = \qty{1.1}{\Omega}$, and the readings are in the tab
 | 200 | 0.482 | 46.5 | 41.5 | 0.892 |
 | 400 | 0.482 | 46.4 | 83.1 | 1.791 |
 
-@fig:lac-lab-ratio shows the four ratios. The line through the origin that fits them best has the slope 0.896, with a standard error of 0.003. The points lie on a line, as @eq:lac-transformer says, but the slope is ten percent below 1.
+@fig:lac-lab-ratio shows the four ratios. The line through the origin that fits them best has the slope 0.896, with a standard error of 0.003. The points lie on a line, as the ideal transformer predicts, but the slope is ten percent below 1.
 
 ::: figure fig:lac-lab-ratio {fig=e1-11-lab-ratio width=0.7}
 A simulated run of the nail transformer, not a measurement. The ratio of the voltages $V_2/V_1$ against the turns ratio $N_2/N_1$, with error bars from a reading error of $\qty{0.3}{mV}$. The solid line through the origin fits best, with the slope 0.896. The dashed line, with the slope 1, is the ideal transformer.

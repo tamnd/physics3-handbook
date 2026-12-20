@@ -136,8 +136,8 @@ A radio is tuned to a station at $\qty{1000}{kHz}$ with a series circuit of $Q =
 (a) A square wave switches between $+V_0$ and $-V_0$, with equal times at each. Find its RMS value. (b) A triangle wave rises at a steady rate from $-V_0$ to $+V_0$ and falls back in the same time. Find its RMS value. (c) A cheap multimeter takes the mean of $|V|$ and multiplies it by $\pi/(2\sqrt{2}) = 1.11$, which gives the right RMS value for a sine wave. What does it show for the square wave of (a), and by how many percent is it wrong?
 :::
 
-::: exercise exr:lac-charger {level=1 kind=computation}
-A transformer lowers the mains of $\qty{230}{V}$ to $\qty{12}{V}$ for a lamp of $\qty{24}{W}$. Take the transformer as ideal. (a) Find the turns ratio $N_1/N_2$. (b) Find the RMS currents in the secondary and in the primary.
+::: exercise exr:lac-real-transformer {level=2 kind=computation}
+A transformer lowers the mains of $\qty{230}{V}$ for a lamp. It takes $\qty{0.250}{A}$ RMS from the mains with a power factor of 0.92, and it gives $\qty{4.40}{A}$ RMS at $\qty{11.5}{V}$ RMS to the lamp, a resistor. (a) Find the mean power that goes into the primary, and the mean power that the lamp takes. (b) Find the efficiency of the transformer, and the power that heats it. (c) Which losses of @sec:lac-power grow with the current of the lamp, and which stay about the same when the lamp is off?
 :::
 
 ::: exercise exr:lac-lab-mutual {level=2 kind=data}

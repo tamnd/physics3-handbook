@@ -5,7 +5,7 @@ title: Summary
 - The flux of a coil through its own turns is proportional to its current: $\Phi_B = LI$. The self-inductance $L$ depends on the shape of the coil. Its unit is the henry, $\qty{1}{H} = \qty{1}{V s/A}$.
 - A changing current gives the emf $\mathcal{E} = -L\,\mathrm{d}I/\mathrm{d}t$, and the voltage $L\,\mathrm{d}I/\mathrm{d}t$ across an ideal coil. A steady current gives no voltage, and the current of a coil cannot jump.
 - A long solenoid has $L = \mu_0N^2A/\ell$. A short coil has less, by the Nagaoka factor. A toroid has $L = (\mu_0N^2h/2\pi)\ln(b/a)$.
-- Two coils have the mutual inductance $M_{21} = \Phi_{21}/I_1$, and a changing current in one drives the emf $-M\,\mathrm{d}I_1/\mathrm{d}t$ in the other. $M_{12} = M_{21}$, and $M^2 \le L_1L_2$. Two coils that share all their flux, as in an ideal transformer, reach the bound, and $V_2/V_1 = N_2/N_1$.
+- Two coils have the mutual inductance $M_{21} = \Phi_{21}/I_1$, and a changing current in one drives the emf $-M\,\mathrm{d}I_1/\mathrm{d}t$ in the other. $M_{12} = M_{21}$, and $M^2 \le L_1L_2$. Two coils that share all their flux, as in the ideal transformer of Chapter 10, reach the bound.
 - An LR circuit has the time constant $\tau = L/R$. After a battery is joined, the current grows as $(\mathcal{E}/R)(1 - e^{-t/\tau})$. With no battery, it dies away as $I_0e^{-t/\tau}$.
 - When the current of a coil is broken, the coil drives it on, and the voltage can be thousands of volts: the spark of a switch. A diode across the coil gives the current a path and stops the spark.
 - A coil with the current $I$ stores the energy $\tfrac12 LI^2$. The energy is in the magnetic field, with the energy density $u_B = B^2/(2\mu_0)$. A field of $\qty{1}{T}$ stores about $\qty{4e5}{J/m^3}$, ten thousand times the energy density of the largest electric field in air.
@@ -17,7 +17,7 @@ title: Summary
 - A series RLC circuit has $Z = R + i(\omega L - 1/(\omega C))$, and the current $V_0/|Z|$ lags the source by $\varphi$, with $\tan\varphi = X/R$. At resonance, $\omega_0 = 1/\sqrt{LC}$, $Z = R$, and the capacitor has $Q$ times the voltage of the source.
 - The half-power points are $\sqrt{\omega_0^2 + \gamma^2} \pm \gamma$, and the bandwidth is $\Delta\omega = R/L = \omega_0/Q$. There the current is $45^\circ$ off the source.
 - The RMS value of a sine wave is its amplitude over $\sqrt{2}$. The mean power is $P = V_\mathrm{rms}I_\mathrm{rms}\cos\varphi$, and the power factor of a series circuit is $\cos\varphi = R/|Z|$. An ideal coil or capacitor takes no mean power.
-- An ideal transformer has $I_2/I_1 = N_1/N_2$. A real one loses power in its copper, in eddy currents and hysteresis of its core, and through leakage flux. The grid carries power at high voltage, since the loss of a line is proportional to the square of its current.
+- A real transformer loses power as heat in its copper, and in eddy currents and hysteresis of its core. Leakage flux lowers its voltage ratio below the turns ratio.
 
 ## Symbols
 

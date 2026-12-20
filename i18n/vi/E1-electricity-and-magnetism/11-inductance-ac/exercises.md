@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/E1-electricity-and-magnetism/11-inductance-ac/exercises.md
-source_hash: "cb738fd6"
+source_hash: "1a427f8d"
 translator: agent
 reviewed_by: ""
 ---
@@ -140,8 +140,8 @@ Một máy thu thanh được dò tới một đài ở $\qty{1000}{kHz}$ bằng
 (a) Một sóng vuông chuyển qua lại giữa $+V_0$ và $-V_0$, với thời gian bằng nhau ở mỗi mức. Tìm giá trị hiệu dụng của nó. (b) Một sóng tam giác tăng đều từ $-V_0$ tới $+V_0$ rồi giảm trở lại trong cùng thời gian. Tìm giá trị hiệu dụng của nó. (c) Một đồng hồ vạn năng rẻ tiền lấy trung bình của $|V|$ rồi nhân với $\pi/(2\sqrt{2}) = 1{,}11$, cho giá trị hiệu dụng đúng với một sóng sin. Nó chỉ bao nhiêu với sóng vuông của (a), và sai bao nhiêu phần trăm?
 :::
 
-::: exercise exr:lac-charger {level=1 kind=computation}
-Một máy biến áp hạ điện lưới $\qty{230}{V}$ xuống $\qty{12}{V}$ cho một bóng đèn $\qty{24}{W}$. Coi máy biến áp là lí tưởng. (a) Tìm tỉ số vòng dây $N_1/N_2$. (b) Tìm các cường độ dòng điện hiệu dụng trong cuộn thứ cấp và trong cuộn sơ cấp.
+::: exercise exr:lac-real-transformer {level=2 kind=computation}
+Một máy biến áp hạ điện lưới $\qty{230}{V}$ cho một bóng đèn. Nó nhận $\qty{0.250}{A}$ hiệu dụng từ lưới điện với hệ số công suất 0,92, và cấp $\qty{4.40}{A}$ hiệu dụng ở $\qty{11.5}{V}$ hiệu dụng cho bóng đèn, một điện trở. (a) Tìm công suất trung bình đi vào cuộn sơ cấp, và công suất trung bình mà bóng đèn nhận. (b) Tìm hiệu suất của máy biến áp, và công suất làm nóng nó. (c) Những hao phí nào ở @sec:lac-power tăng theo dòng điện của bóng đèn, và những hao phí nào gần như không đổi khi tắt bóng đèn?
 :::
 
 ::: exercise exr:lac-lab-mutual {level=2 kind=data}
