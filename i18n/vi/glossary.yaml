@@ -1946,6 +1946,15 @@ entries:
     vi: dòng điện phân cực
     home: E1
     source: university textbooks
+  - en: radiation pressure
+    vi: áp suất bức xạ
+    home: E1
+    source: university textbooks
+  - en: electromagnetic spectrum
+    vi: phổ điện từ
+    home: E1
+    source: university textbooks
+    note: the school books of GDPT 2018 also say thang sóng điện từ
   # T1
   - en: temperature
     vi: nhiệt độ

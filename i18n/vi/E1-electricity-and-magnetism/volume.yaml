@@ -1,5 +1,5 @@
 source: content/E1-electricity-and-magnetism/volume.yaml
-source_hash: "ba9e8206"
+source_hash: "487df414"
 translator: agent
 reviewed_by: ""
 code: E1
@@ -9,7 +9,7 @@ description: >-
 slug: electricity-and-magnetism
 level: undergraduate
 year: 1
-budget: 776
+budget: 778
 prerequisites: [M1]
 math3: [N2]
 units: SI

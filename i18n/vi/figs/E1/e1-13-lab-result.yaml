@@ -1,0 +1,6 @@
+# The labels of figs/E1/e1-13-lab-result.py in Vietnamese.
+'bar 1': 'thanh 1'
+'bar 2': 'thanh 2'
+'bar 3': 'thanh 3'
+'mean': 'trung bình'
+'A graph with four rows, labelled bar 1, bar 2, bar 3 and mean from top to bottom, against the speed of light in units of ten to the 8 metres per second from 2.8 to 3.3. Each row has a dot with a horizontal error bar: bar 1 at about 3.07, bar 2 at 3.04, bar 3 at 2.99, each with an error of about 0.08 to 0.11, and the mean at 3.03 with a shorter error bar of 0.06. A vertical dashed line at 2.998 is labelled c and passes through all four error bars.': 'Một đồ thị với bốn hàng, ghi thanh 1, thanh 2, thanh 3 và trung bình từ trên xuống, theo tốc độ ánh sáng tính bằng mười mũ 8 mét trên giây từ 2,8 đến 3,3. Mỗi hàng có một chấm với một thanh sai số nằm ngang: thanh 1 ở khoảng 3,07, thanh 2 ở 3,04, thanh 3 ở 2,99, mỗi thanh có sai số khoảng 0,08 đến 0,11, và trung bình ở 3,03 với một thanh sai số ngắn hơn, 0,06. Một đường thẳng đứng nét đứt ở 2,998 ghi c và đi qua cả bốn thanh sai số.'

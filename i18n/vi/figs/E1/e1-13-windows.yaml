@@ -1,0 +1,12 @@
+# The labels of figs/E1/e1-13-windows.py in Vietnamese.
+'gamma': 'gamma'
+'X-rays': 'tia X'
+'UV': 'UV'
+'infrared': 'hồng ngoại'
+'microwaves': 'vi sóng'
+'radio': 'vô tuyến'
+'visible': 'nhìn thấy'
+'ozone, oxygen, nitrogen': 'ozon, oxi, nitơ'
+'water vapour, carbon dioxide': 'hơi nước, cacbon đioxit'
+'ionosphere': 'tầng điện li'
+'A graph of the fraction of light from space that reaches the ground, from 0 to 1, against the wavelength on a log scale from 1 picometre to 1 kilometre. The band names gamma, X-rays, UV, infrared, microwaves and radio run along the top, with visible light marked as a thin strip between UV and infrared. The curve is zero up to 300 nanometres, then rises to a high window over the visible to about 1 micrometre, has a few narrow spikes in the infrared, is zero again from tens of micrometres to 1 centimetre, rises to a broad radio window from 1 centimetre to 20 metres, and falls to zero again beyond it. Labels under the zero parts name what blocks the light: ozone, oxygen and nitrogen; water vapour and carbon dioxide; the ionosphere.': 'Một đồ thị của phần ánh sáng từ không gian tới được mặt đất, từ 0 đến 1, theo bước sóng trên thang lôgarit từ 1 picomét đến 1 kilômét. Tên các dải gamma, tia X, UV, hồng ngoại, vi sóng và vô tuyến chạy dọc phía trên, với ánh sáng nhìn thấy được đánh dấu là một dải hẹp giữa UV và hồng ngoại. Đường cong bằng không cho tới 300 nanomét, rồi tăng lên một cửa sổ cao trên vùng nhìn thấy tới khoảng 1 micromét, có vài đỉnh hẹp trong hồng ngoại, lại bằng không từ vài chục micromét tới 1 xentimét, tăng lên một cửa sổ vô tuyến rộng từ 1 xentimét tới 20 mét, và lại giảm về không sau đó. Các nhãn dưới những phần bằng không gọi tên cái chặn ánh sáng: ozon, oxi và nitơ; hơi nước và cacbon đioxit; tầng điện li.'

@@ -1857,6 +1857,21 @@
   dim: M T^-3
   unit: W/m^2
   home: E1/13-em-waves
+- symbol: p_\mathrm{rad}
+  name: radiation pressure
+  dim: M L^-1 T^-2
+  unit: Pa
+  home: E1/13-em-waves
+- symbol: L_\odot
+  name: luminosity of the Sun
+  dim: M L^2 T^-3
+  unit: W
+  home: E1/13-em-waves
+- symbol: \beta
+  name: ratio of the push of sunlight to the pull of the Sun on a grain
+  dim: 1
+  unit: 1
+  home: E1/13-em-waves
 - symbol: C
   name: capacitance
   dim: M^-1 L^-2 T^4 I^2

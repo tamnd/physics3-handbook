@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/E1-electricity-and-magnetism/13-em-waves/summary.md
-source_hash: "8bdde766"
+source_hash: "2f57d367"
 translator: agent:e1ch13
 reviewed_by: ""
 ---
@@ -18,6 +18,13 @@ reviewed_by: ""
 - Năng lượng trên một đơn vị thể tích của các trường là $\varepsilon_0E^2/2 + B^2/(2\mu_0)$. Trong một sóng, hai phần này bằng nhau.
 - Vectơ Poynting $\mathbf{S} = \mathbf{E}\times\mathbf{B}/\mu_0$ cho hướng và độ lớn của dòng năng lượng, tính bằng $\mathrm{W/m^2}$. Cường độ của một sóng phẳng là $I = \tfrac{1}{2}c\varepsilon_0E_0^2 = E_0B_0/(2\mu_0)$. Ánh nắng ở Trái Đất, \qty{1361}{W/m^2}, có $E_0 \approx \qty{1.0}{kV/m}$ và $B_0 \approx \qty{3.4}{\mu T}$.
 - Định lí Poynting, $\partial u/\partial t + \nabla\cdot\mathbf{S} = -\mathbf{J}\cdot\mathbf{E}$, là sự bảo toàn năng lượng cho các trường. Năng lượng làm nóng một điện trở chảy vào nó từ không gian xung quanh, vuông góc với dây, và tổng của nó là $VI$.
+- Ánh sáng mang năng lượng $U$ thì mang động lượng $p = U/c$. Điện trường của một sóng kéo các điện tích, và từ trường của nó đẩy chúng theo hướng của sóng.
+- Khi chiếu vuông góc, một sóng ép với áp suất $p_\mathrm{rad} = I/c$ lên một bề mặt đen và $2I/c$ lên một gương. Ánh nắng ở Trái Đất cho \qty{4.5e-6}{Pa} lên một bề mặt đen. Một cánh buồm Mặt Trời tăng tốc mà không cần nhiên liệu, và ánh nắng thổi các hạt nhỏ của một sao chổi thành đuôi bụi cong của nó.
+- Với một hạt đen bán kính $s$ và khối lượng riêng $\rho$, tỉ số giữa lực đẩy của ánh nắng và lực hút của Mặt Trời là $\beta = 3L_\odot/(16\pi GM_\odot c\rho s)$, như nhau ở mọi khoảng cách. Với $\rho = \qty{1000}{kg/m^3}$, $\beta = (\qty{0.57}{\mu m})/s$.
+- Sóng vô tuyến, vi sóng, hồng ngoại, ánh sáng nhìn thấy (\qty{400}{nm} đến \qty{700}{nm}), tử ngoại, tia X và tia gamma là cùng một loại sóng, trải hơn mười tám bậc của mười về bước sóng.
+- Các điện tích có gia tốc phát ra sóng. Ở xa một ăng ten ngắn, $E$ đi theo $\sin\theta/r$ và cường độ đi theo $\sin^2\theta/r^2$: không có sóng nào đi ra dọc theo thanh, và $\mathbf{E}$ nằm trong mặt phẳng chứa thanh. Một ăng ten nửa sóng dài nửa bước sóng.
+- Không khí cho qua ánh sáng nhìn thấy và sóng vô tuyến từ khoảng \qty{1}{cm} đến \qty{20}{m}. Nó hấp thụ tia gamma, tia X, tử ngoại và phần lớn hồng ngoại.
+- Trong một lò vi sóng, sóng dừng có các điểm nóng cách nhau nửa bước sóng, nên khoảng cách $d$ giữa chúng và tần số $f$ cho $c = 2df$.
 
 ## Kí hiệu
 
@@ -36,3 +43,9 @@ reviewed_by: ""
 | $u$ | năng lượng trên một đơn vị thể tích của các trường | @sec:emw-energy |
 | $\mathbf{S}$ | vectơ Poynting | @sec:emw-energy |
 | $I$ | cường độ, công suất trung bình trên một đơn vị diện tích | @sec:emw-energy |
+| $p$ | động lượng mà một sóng mang | @sec:emw-momentum |
+| $p_\mathrm{rad}$ | áp suất bức xạ | @sec:emw-momentum |
+| $L_\odot$ | độ trưng của Mặt Trời, công suất của toàn bộ ánh sáng của nó | @sec:emw-momentum |
+| $\beta$ | tỉ số giữa lực đẩy của ánh nắng lên một hạt và lực hút của Mặt Trời | @sec:emw-momentum |
+| $s$ | bán kính của một hạt | @sec:emw-momentum |
+| $d$ | khoảng cách giữa hai điểm nóng kề nhau | @sec:emw-microwave-lab |

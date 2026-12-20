@@ -10,7 +10,7 @@ A radio, a lamp and an X-ray tube seem to have nothing in common. The radio pick
 
 The question of this chapter is: what is light? Before 1860 light was a mystery of its own, with its own laws of reflection, refraction and colour. Electricity and magnetism had nothing to do with it. Then Maxwell added the displacement current to the law of Ampère (Chapter 12), and the four equations predicted waves of the fields, with a speed fixed by two constants of the laboratory. The speed was the speed of light. In 1888 Hertz made such waves with a spark and a loop of wire, and measured their wavelength [@hertz1888].
 
-This chapter derives the waves from the equations. It shows that the fields of a wave stand at a right angle to its direction and to each other, and that the wave carries energy and momentum. A beam of sunlight carries more than a kilowatt through each square metre, and it pushes on what it falls on. You will measure the speed of light with a phone and with a microwave oven.
+This chapter derives the waves from the equations. It shows that the fields of a wave stand at a right angle to its direction and to each other, and that the wave carries energy and momentum. A beam of sunlight carries more than a kilowatt through each square metre, and it pushes on what it falls on. You will test the law of a polarizer with a phone and measure the speed of light with a microwave oven.
 
 ## Goals
 

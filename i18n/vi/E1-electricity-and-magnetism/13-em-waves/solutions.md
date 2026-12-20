@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E1-electricity-and-magnetism/13-em-waves/solutions.md
-source_hash: "03148da2"
+source_hash: "897a0858"
 translator: agent:e1ch13
 reviewed_by: ""
 ---
@@ -35,6 +35,20 @@ reviewed_by: ""
 2. $E_0 = \sqrt{2I/(c\varepsilon_0)} = \qty{27}{V/m}$.
 3. $\mathbf{E}$ hướng sang phải, theo dòng điện. $\mathbf{B}$ hướng ra khỏi trang ở phía trên dây. $\mathbf{S} = \mathbf{E}\times\mathbf{B}/\mu_0$ hướng xuống, vào trong dây.
 4. Trong một điện trở, $\mathbf{J}$ cùng hướng với $\mathbf{E}$, nên $\mathbf{J}\cdot\mathbf{E} > 0$ và số hạng âm: các trường mất năng lượng thành nhiệt. Trong một pin, dòng điện chạy từ cực âm sang cực dương, ngược chiều $\mathbf{E}$, nên số hạng dương: pin truyền năng lượng cho các trường.
+:::
+
+::: answer chk:emw-momentum
+1. $F = P/c = \qty{5.0e-3}{W}/\const{c} = \qty{1.7e-11}{N}$.
+2. Tấm đen chặn động lượng của ánh sáng lại. Gương chặn nó lại rồi gửi nó trở về, nên động lượng của ánh sáng thay đổi gấp đôi.
+3. Cả hai đều giảm còn một phần tư: cường độ ánh nắng và lực hút hấp dẫn đều giảm theo $1/r^2$.
+4. $F = P/c = \qty{3.3e-9}{N}$, ngược chiều chùm sáng: ánh sáng mang động lượng về phía trước, nên đèn pin giật lùi về phía sau.
+:::
+
+::: answer chk:emw-spectrum
+1. $\lambda = c/f = \qty{12.2}{cm}$, thuộc vùng vi sóng.
+2. Thẳng lên trên và thẳng xuống dưới, dọc theo ăng ten.
+3. Không khí hấp thụ tia X từ lâu trước khi chúng đến được mặt đất.
+4. $\lambda = c/f = \qty{12.5}{cm}$, nên ăng ten dài \qty{6.2}{cm}.
 :::
 
 ## Bài tập
@@ -183,4 +197,60 @@ $$ \int_a^b \frac{VI}{2\pi r^2\ln(b/a)}\,2\pi r\,\mathrm{d}r = \frac{VI}{\ln(b/a
 
 ::: hint exr:emw-current-sheet
 (a) Ngay sau $t = 0$, dòng điện tạo ra $\mathbf{B}$ gần tấm, và theo lập luận của @der:emw-step-speed, một mặt đầu sóng có các trường đều phía sau nó không thể đứng yên. Do đối xứng, hai mặt đầu sóng đi ra xa tấm với tốc độ $c$. (b) Lấy một vòng chữ nhật mỏng có hai cạnh dài $\ell$ song song với tấm, mỗi cạnh ở một phía. Thông lượng của $\mathbf{E}$ qua vòng tiến tới không khi vòng mỏng dần, nên lưu số $2B\ell$ bằng $\mu_0K\ell$, và $B = \mu_0K/2$. Khi đó $E = cB = \mu_0cK/2$. (c) Mỗi mặt đầu sóng mang $EB/\mu_0$ trên một đơn vị diện tích. Hãy so sánh tổng với công suất $EK$ mà nguồn phải cung cấp, trên một đơn vị diện tích, để giữ dòng điện $K$ chạy ngược chiều $E$. Tìm cả hướng của $\mathbf{E}$ tại tấm.
+:::
+
+::: answer exr:emw-radar-pulse
+(a) \qty{0.10}{J}. (b) \qty{300}{m}. (c) \qty{3.3e-10}{kg m/s}, bằng động lượng giật lùi của radar.
+:::
+
+::: solution exr:emw-radar-pulse
+(a) $U = Pt = \qty{100}{kW} \times \qty{1.0}{\mu s} = \qty{0.10}{J}$. (b) Đầu xung đi được $ct = \const{c} \times \qty{1.0e-6}{s} = \qty{300}{m}$ trước khi đuôi xung rời radar. (c) Theo @eq:emw-momentum, $p = U/c = \qty{0.10}{J}/\const{c} = \qty{3.3e-10}{kg m/s}$. Động lượng được bảo toàn, nên radar nhận cùng động lượng đó theo chiều ngược lại. Với một radar nặng một tấn, đó là tốc độ $\qty{3.3e-13}{m/s}$.
+:::
+
+::: answer exr:emw-tilted-sail
+(c) $\tan\theta = 1/\sqrt{2}$, nên $\theta = 35{,}3^\circ$.
+:::
+
+::: solution exr:emw-tilted-sail
+(a) Nhìn dọc theo chùm sáng, cánh buồm nghiêng che diện tích $A\cos\theta$, nên nó lấy công suất $IA\cos\theta$. (b) Trong thời gian $t$, ánh sáng chiếu vào cánh buồm mang động lượng $p = IA\cos\theta\,t/c$ dọc theo chùm sáng. Tách nó thành phần $p\cos\theta$ dọc theo pháp tuyến, hướng vào cánh buồm, và phần $p\sin\theta$ dọc theo cánh buồm. Ánh sáng phản xạ có cùng phần dọc theo cánh buồm và phần ngược lại dọc theo pháp tuyến. Vậy chỉ phần dọc theo pháp tuyến thay đổi, một lượng $2p\cos\theta$, và lực là $F = 2p\cos\theta/t = 2IA\cos^2\theta/c$, dọc theo pháp tuyến. (c) Pháp tuyến hợp với chùm sáng góc $\theta$, nên phần của $\mathbf{F}$ vuông góc với chùm sáng là $F\sin\theta = (2IA/c)\cos^2\theta\sin\theta$. Đạo hàm của $\cos^2\theta\sin\theta$ là $\cos^3\theta - 2\cos\theta\sin^2\theta = \cos\theta(\cos^2\theta - 2\sin^2\theta)$, bằng không khi $\tan^2\theta = 1/2$, tại $\theta = 35{,}3^\circ$. Ở đó $\cos^2\theta\sin\theta = 0{,}385$, nên cánh buồm nhận 38 phần trăm lực mà nó sẽ nhận nếu quay mặt về phía Mặt Trời.
+:::
+
+::: answer exr:emw-comet-grain
+(a) $\beta = 0{,}11$. (b) \qty{28.0}{km/s}, chậm hơn Trái Đất khoảng 6 phần trăm. (c) Các hạt nhỏ hơn khoảng \qty{1.1}{\mu m}.
+:::
+
+::: solution exr:emw-comet-grain
+(a) @eq:emw-beta cho $\beta = (\qty{0.57}{\mu m})/s$ với \qty{1000}{kg/m^3}, và $\beta$ tỉ lệ nghịch với $\rho$. Vậy $\beta = 0{,}574/(2{,}5 \times 2{,}0) = 0{,}11$. (b) Trên một đường tròn, $v^2/r = (1 - \beta)GM_\odot/r^2$, nên $v = \sqrt{(1 - \beta)GM_\odot/r} = \sqrt{0{,}885} \times \qty{29.8}{km/s} = \qty{28.0}{km/s}$. (c) Vật chuyển động với $v^2 = GM_\odot/r$. Với hạt, Mặt Trời có khối lượng $(1 - \beta)M_\odot$, và hạt thoát ra nếu động năng của nó lớn hơn độ sâu của giếng thế này: $\frac{1}{2}v^2 > (1 - \beta)GM_\odot/r$, tức $\frac{1}{2} > 1 - \beta$, hay $\beta > 1/2$. Với \qty{1000}{kg/m^3}, điều này là $s < \qty{0.574}{\mu m}/0{,}5 = \qty{1.1}{\mu m}$. Những hạt như thế rời sao chổi trên các quỹ đạo hở và bị thổi ra khỏi hệ Mặt Trời.
+:::
+
+::: answer exr:emw-flashlight
+(a) \qty{3.3e-9}{N}. (b) \qty{3.0e8}{s}, khoảng mười năm. (c) \qty{1.2e-4}{m/s}.
+:::
+
+::: solution exr:emw-flashlight
+(a) $F = P/c = \qty{1.0}{W}/\const{c} = \qty{3.3e-9}{N}$, về phía trước. (b) $a = F/m = \qty{3.3e-9}{m/s^2}$, nên $t = v/a = \qty{3.0e8}{s}$, tức 9,5 năm. (c) Ánh sáng mang động lượng $U/c = \qty{3.6e4}{J}/\const{c} = \qty{1.2e-4}{kg m/s}$, và tàu nhận cùng động lượng đó, nên $v = \qty{1.2e-4}{m/s}$, khoảng một phần mười milimét mỗi giây. Ánh sáng là một tên lửa kém: nó mang nhiều năng lượng so với động lượng của nó.
+:::
+
+::: answer exr:emw-dipole-receivers
+(a) A, rồi C, rồi B: $1 : \tfrac{1}{2} : 0$. (b) Thẳng đứng, dọc theo ăng ten.
+:::
+
+::: solution exr:emw-dipole-receivers
+(a) Ở cùng khoảng cách, cường độ đi theo $\sin^2\theta$, trong đó $\theta$ là góc tính từ trục của ăng ten. A ở $90^\circ$, C ở $45^\circ$ và B ở $0^\circ$, nên các cường độ theo tỉ lệ $1 : \tfrac{1}{2} : 0$. (b) Ở A, sóng truyền theo phương ngang và $\mathbf{E}$ của nó thẳng đứng, song song với ăng ten phát. Trường chỉ đẩy các electron của thanh dọc theo thanh khi thanh nằm dọc theo $\mathbf{E}$, nên thanh phải thẳng đứng. Một thanh nằm ngang không nhận được tín hiệu.
+:::
+
+::: answer exr:emw-dipole-distance
+(a) \qty{0.010}{V/m}. (b) \qty{0.015}{V/m}. (c) 9.
+:::
+
+::: solution exr:emw-dipole-distance
+Biên độ đi theo $\sin\theta/r$. (a) Xa gấp ba, theo cùng hướng: $\qty{0.030}{V/m}/3 = \qty{0.010}{V/m}$. (b) Ở cùng khoảng cách và $\theta = 30^\circ$: $\qty{0.030}{V/m} \times \sin 30^\circ = \qty{0.015}{V/m}$. (c) Cường độ đi theo $E^2$, nên nó nhỏ hơn $3^2 = 9$ lần.
+:::
+
+::: answer exr:emw-oven-lab
+(a) $d = \qty{6.13}{cm}$, $c = \qty{3.01e8}{m/s}$. (b) $c = (3{,}01 \pm 0{,}08) \times 10^{8}$ m/s. (c) \qty{3.43e8}{m/s}. Hãy tin khoảng cách nhỏ hơn.
+:::
+
+::: solution exr:emw-oven-lab
+(a) $d = (\qty{19.9}{cm} - \qty{1.5}{cm})/3 = \qty{6.13}{cm}$, và @eq:emw-oven-c cho $c = 2 \times \qty{0.0613}{m} \times \qty{2.45e9}{Hz} = \qty{3.01e8}{m/s}$. (b) Mỗi vị trí ở hai đầu có sai số \qty{0.3}{cm}, nên hiệu của chúng có sai số $\sqrt{2} \times \qty{0.3}{cm} = \qty{0.42}{cm}$, và $d$ có một phần ba sai số đó, \qty{0.14}{cm}, tức 2,3 phần trăm. Với 1 phần trăm cho tần số, tổng là $\sqrt{2{,}3^2 + 1^2} = 2{,}5$ phần trăm, nên $c = (3{,}01 \pm 0{,}08) \times 10^{8}$ m/s. (c) $c = 2 \times \qty{0.070}{m} \times \qty{2.45e9}{Hz} = \qty{3.43e8}{m/s}$, quá lớn. Trong một cái hộp, các điểm không bao giờ gần nhau hơn $\lambda/2$, và chúng xa nhau hơn theo một hướng mà sóng chạy xiên (@sec:emw-microwave-lab). Vậy khoảng cách nhỏ hơn là số đo tốt hơn của $\lambda/2$.
 :::
