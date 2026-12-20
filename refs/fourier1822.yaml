@@ -1,0 +1,9 @@
+key: fourier1822
+type: book
+authors: [Jean-Baptiste Joseph Fourier]
+title: Théorie analytique de la chaleur
+publisher: Firmin Didot
+address: Paris
+year: 1822
+open: true
+note: The book on the flow of heat in which Fourier expands a function into a series of sines and cosines and gives the coefficients as integrals. M2 Chapter 8 cites it for the Fourier series.

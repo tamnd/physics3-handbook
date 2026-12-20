@@ -915,6 +915,43 @@ entries:
     vi: hàm Bessel
     home: M2
     source: university textbooks
+  # M2, chapter 8
+  - en: standing wave
+    vi: sóng dừng
+    home: M2
+    source: GDPT 2018
+  - en: node
+    vi: nút
+    home: M2
+    source: GDPT 2018
+  - en: antinode
+    vi: bụng
+    home: M2
+    source: GDPT 2018
+  - en: harmonic
+    vi: hoạ âm
+    home: M2
+    source: GDPT 2018
+  - en: fundamental frequency
+    vi: tần số cơ bản
+    home: M2
+    source: university textbooks
+  - en: Fourier series
+    vi: chuỗi Fourier
+    home: M2
+    source: university textbooks
+  - en: Fourier coefficient
+    vi: hệ số Fourier
+    home: M2
+    source: university textbooks
+  - en: Gibbs phenomenon
+    vi: hiện tượng Gibbs
+    home: M2
+    source: university textbooks
+  - en: timbre
+    vi: âm sắc
+    home: M2
+    source: GDPT 2018
   # E1
   - en: electric charge
     vi: điện tích

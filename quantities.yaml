@@ -721,6 +721,138 @@
   unit: J
   home: M2/02-damping
 
+# Chapter 8, Standing waves and Fourier series
+- symbol: F_\mathrm{T}
+  name: tension of a string
+  dim: M L T^-2
+  unit: N
+  home: M2/08-standing-waves
+- symbol: f_n
+  name: frequency of the mode n
+  dim: T^-1
+  unit: Hz
+  home: M2/08-standing-waves
+- symbol: u_K
+  name: kinetic energy per length of a string
+  dim: M L T^-2
+  unit: J/m
+  home: M2/08-standing-waves
+- symbol: u_U
+  name: potential energy per length of a string
+  dim: M L T^-2
+  unit: J/m
+  home: M2/08-standing-waves
+- symbol: r
+  name: radius of a tube
+  dim: L
+  unit: m
+  home: M2/08-standing-waves
+- symbol: L_\mathrm{eff}
+  name: effective length of a tube, with the end correction
+  dim: L
+  unit: m
+  home: M2/08-standing-waves
+- symbol: b_n
+  name: Fourier coefficient of the mode n (here a displacement)
+  dim: L
+  unit: m
+  home: M2/08-standing-waves
+- symbol: S_N
+  name: partial sum of a Fourier series (here a displacement)
+  dim: L
+  unit: m
+  home: M2/08-standing-waves
+- symbol: d
+  name: distance from the end of a string to the pluck or strike point
+  dim: L
+  unit: m
+  home: M2/08-standing-waves
+- symbol: h
+  name: height of a pluck
+  dim: L
+  unit: m
+  home: M2/08-standing-waves
+- symbol: E_n
+  name: energy of the mode n of a string
+  dim: M L^2 T^-2
+  unit: J
+  home: M2/08-standing-waves
+- symbol: \theta
+  name: pluck point as an angle, \pi d/L
+  dim: 1
+  unit: rad
+  home: M2/08-standing-waves
+- symbol: L
+  name: length of a string or a tube
+  dim: L
+  unit: m
+  home: M2/08-standing-waves
+- symbol: a
+  name: spacing of the beads of a chain
+  dim: L
+  unit: m
+  home: M2/08-standing-waves
+- symbol: k
+  name: wave number
+  dim: L^-1
+  unit: rad/m
+  home: M2/08-standing-waves
+- symbol: k_n
+  name: wave number of the mode n
+  dim: L^-1
+  unit: rad/m
+  home: M2/08-standing-waves
+- symbol: \lambda
+  name: wavelength
+  dim: L
+  unit: m
+  home: M2/08-standing-waves
+- symbol: \lambda_n
+  name: wavelength of the mode n
+  dim: L
+  unit: m
+  home: M2/08-standing-waves
+- symbol: \mu
+  name: mass per length of a string
+  dim: M L^-1
+  unit: kg/m
+  home: M2/08-standing-waves
+- symbol: \kappa
+  name: spring constant of one link of a chain
+  dim: M T^-2
+  unit: N/m
+  home: M2/08-standing-waves
+- symbol: \omega_n
+  name: angular frequency of the mode n
+  dim: T^-1
+  unit: rad/s
+  home: M2/08-standing-waves
+- symbol: j
+  name: whole number (an index)
+  dim: 1
+  unit: 1
+  home: M2/08-standing-waves
+- symbol: \alpha
+  name: angle in a product formula of sines
+  dim: 1
+  unit: rad
+  home: M2/08-standing-waves
+- symbol: \beta
+  name: angle in a product formula of sines
+  dim: 1
+  unit: rad
+  home: M2/08-standing-waves
+- symbol: A_n
+  name: amplitude of the mode n
+  dim: L
+  unit: m
+  home: M2/08-standing-waves
+- symbol: \varphi_n
+  name: phase constant of the mode n
+  dim: 1
+  unit: rad
+  home: M2/08-standing-waves
+
 # Chapter 10, Dispersion
 - symbol: k
   name: wave number

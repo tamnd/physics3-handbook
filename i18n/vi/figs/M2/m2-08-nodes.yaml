@@ -1,0 +1,4 @@
+# The labels of figs/M2/m2-08-nodes.py in Vietnamese.
+'node': 'nút'
+'antinode': 'bụng'
+'A standing wave drawn at nine times in half a period, as curves drawn over each other between two dashed curves that form a chain of loops. At the open circles every curve passes through zero: these are the nodes. At the filled circles, halfway between, the curves spread widest: these are the antinodes. Two nodes are half a wavelength apart, and a node is a quarter wavelength from the next antinode.': 'Một sóng dừng vẽ tại chín thời điểm trong nửa chu kì, các đường cong chồng lên nhau giữa hai đường cong nét đứt tạo thành một chuỗi múi sóng. Tại các vòng tròn rỗng, mọi đường cong đều đi qua không: đó là các nút. Tại các chấm tròn đặc, nằm giữa hai nút, các đường cong tách xa nhau nhất: đó là các bụng. Hai nút liền nhau cách nhau nửa bước sóng, và một nút cách bụng kế tiếp một phần tư bước sóng.'

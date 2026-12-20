@@ -1,0 +1,8 @@
+# The labels of figs/M2/m2-08-chain-string.py in Vietnamese.
+'$\text{string: }f_1$': '$\text{dây: }f_1$'
+'$\text{chain: }0.989f_1$': '$\text{chuỗi: }0.989f_1$'
+'$\text{string: }2f_1$': '$\text{dây: }2f_1$'
+'$\text{chain: }1.91f_1$': '$\text{chuỗi: }1.91f_1$'
+'$\text{string: }3f_1$': '$\text{dây: }3f_1$'
+'$\text{chain: }2.70f_1$': '$\text{chuỗi: }2.70f_1$'
+'Three rows for the first three modes. In each row a smooth sine curve is the mode of a string, and five beads sit exactly on the curve, joined by straight pieces of string. Beside each row are the two frequencies: for the string f_1, 2 f_1 and 3 f_1; for the chain 0.989 f_1, 1.91 f_1 and 2.70 f_1.': 'Ba hàng cho ba mode đầu tiên. Trong mỗi hàng, một đường hình sin trơn là mode của dây, và năm hạt nằm đúng trên đường cong, nối với nhau bằng các đoạn dây thẳng. Bên cạnh mỗi hàng là hai tần số: với dây là f_1, 2 f_1 và 3 f_1; với chuỗi hạt là 0,989 f_1; 1,91 f_1 và 2,70 f_1.'

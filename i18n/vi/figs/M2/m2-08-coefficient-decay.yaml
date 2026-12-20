@@ -1,0 +1,4 @@
+# The labels of figs/M2/m2-08-coefficient-decay.py in Vietnamese.
+'$\text{square wave}$': '$\text{sóng vuông}$'
+'$\text{pluck at the middle}$': '$\text{gảy ở giữa}$'
+'A graph on logarithmic axes of the size of the coefficients against n, for the odd n from 1 to 99. The points of the square wave fall along a straight line of slope minus one, parallel to a dashed line 1 over n. The points of the pluck at the middle fall twice as steeply, along a dashed line 1 over n squared, and at n = 99 they are about a hundred times smaller than those of the square wave.': 'Đồ thị trên các trục logarit biểu diễn độ lớn của các hệ số theo n, với các n lẻ từ 1 đến 99. Các điểm của sóng vuông nằm dọc một đường thẳng có độ dốc âm một, song song với đường nét đứt 1 chia n. Các điểm của lần gảy ở giữa giảm dốc gấp đôi, dọc theo đường nét đứt 1 chia n bình phương, và tại n = 99 chúng nhỏ hơn các điểm của sóng vuông khoảng một trăm lần.'

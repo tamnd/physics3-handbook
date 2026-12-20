@@ -1,0 +1,4 @@
+# The labels of figs/M2/m2-08-harmonic-ladder.py in Vietnamese.
+'$\text{string}$': '$\text{dây}$'
+'$\text{chain of 9 beads}$': '$\text{chuỗi 9 hạt}$'
+'A graph of the frequency of each mode divided by the fundamental, against the mode number from 1 to 9. The string gives a straight line through 1, 2, 3 and so on. The points of a chain of nine beads lie on the line for the first few modes and then bend below it; at mode 9 the chain is at about 6.3 instead of 9.': 'Đồ thị tần số của mỗi mode chia cho tần số cơ bản, theo số thứ tự mode từ 1 đến 9. Dây cho một đường thẳng đi qua 1, 2, 3 và cứ thế tiếp tục. Các điểm của chuỗi chín hạt nằm trên đường thẳng ở vài mode đầu rồi cong xuống dưới nó; tại mode 9, chuỗi hạt chỉ ở khoảng 6,3 thay vì 9.'
