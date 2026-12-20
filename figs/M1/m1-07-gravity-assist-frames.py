@@ -57,7 +57,7 @@ def assist(a, b):
     vi = tip + (0.0, K * u)
     b.arrow(o, vi, color="accent", width=style.CURVE)
     b.label(o + 0.5 * vi, rf"\mathbf{{U}} + \mathbf{{u}}", pos="above left", color="accent")
-    b.label(o + 0.62 * vi, rf"{VI:.2f}\ \mathrm{{km/s}}", pos="below right", color="accent")
+    b.label(o + 0.45 * vi, rf"{VI:.2f}\ \mathrm{{km/s}}", pos="below right", color="accent")
     dy = -0.3
     vf = o + (K * VF, 0.0)
     b.arrow(o + (0, dy), vf + (0, dy), color="accent", width=style.CURVE)

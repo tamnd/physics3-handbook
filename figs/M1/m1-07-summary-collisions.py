@@ -45,7 +45,7 @@ def summary(a, b, c):
     f.point(1, 0, r=2.2)
     for e, name in ((0, "sticky"), (1, "elastic")):
         a.text(f(e, 0) - (0, 0.33), name, pos="below", gap=2)
-    a.text(f(0.42, 0.3), "inelastic", pos="above", gap=0)   # under the curve, between the two ends
+    a.text(f(0.4, 0.12), "inelastic", pos="above", gap=0)   # low under the curve: the vi words are longer
     # (b) the velocity diagram
     o, ctr = (0.0, 0.0), (VCM, 0.0)
     b.circle(ctr, RAD, color="ink", width=style.VECTOR)

@@ -34,7 +34,7 @@ def orbit(c, o, k, color, dash="solid"):
     c.path(pts, color=color, width=style.VECTOR, dash=dash, closed=True)
 
 
-def cross(c, p, s=0.1):
+def cross(c, p, s=0.08):
     c.segment((p[0] - s, p[1] - s), (p[0] + s, p[1] + s), color="ink", width=style.VECTOR)
     c.segment((p[0] - s, p[1] + s), (p[0] + s, p[1] - s), color="ink", width=style.VECTOR)
 
@@ -52,12 +52,15 @@ def reduction(c):
     c.label(p1, r"m_1", pos="above left", gap=5)
     c.label(p2, r"m_2", pos="below right", gap=4)
     cross(c, o)
-    c.label(o, r"\text{CM}", pos="below", gap=4)
+    c.label(o, r"\text{CM}", pos="below", gap=6)
     d = ((p2[0] - p1[0]), (p2[1] - p1[1]))
     L = math.hypot(*d)
     u = (d[0] / L, d[1] / L)
-    c.arrow((p1[0] + 0.16 * u[0], p1[1] + 0.16 * u[1]), (p1[0] + 0.38 * u[0], p1[1] + 0.38 * u[1]), color="ink", width=style.VECTOR)
-    c.arrow((p2[0] - 0.1 * u[0], p2[1] - 0.1 * u[1]), (p2[0] - 0.44 * u[0], p2[1] - 0.44 * u[1]), color="ink", width=style.VECTOR)
+    FL = 0.16                                    # the forces are equal and opposite: arrows of one length
+    c.arrow((p1[0] + 0.17 * u[0], p1[1] + 0.17 * u[1]), (p1[0] + (0.17 + FL) * u[0], p1[1] + (0.17 + FL) * u[1]),
+            color="ink", width=style.VECTOR)
+    c.arrow((p2[0] - 0.11 * u[0], p2[1] - 0.11 * u[1]), (p2[0] - (0.11 + FL) * u[0], p2[1] - (0.11 + FL) * u[1]),
+            color="ink", width=style.VECTOR)
     c.text((-0.4, 1.3), "(a)", pos="right")
     q = (6.2, 0.0)
     orbit(c, q, 1.0, "ink")

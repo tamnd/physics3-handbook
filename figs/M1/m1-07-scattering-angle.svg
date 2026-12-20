@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="345.55pt" height="178.82pt" viewBox="0 0 345.55 178.82">
 <!-- figure m1-07-scattering-angle from figs/M1/m1-07-scattering-angle.py, function scattering; fig:scattering-angle -->
-<metadata id="m3-figure">{"name": "m1-07-scattering-angle", "source": "figs/M1/m1-07-scattering-angle.py", "function": "scattering", "labels": ["fig:scattering-angle"], "sha256": "6478d2ece67c320d46fd1d6fee7ed99a871875bf2b4ab179139d67e92316afc4", "alt": "A graph of the scattering angle theta 1 in degrees, from 0 to 180, against b over d, from 0 to 1, for three mass ratios m1 over m2. For 0.25 the curve starts at 180 degrees at b equal to 0 and falls to 0 at b equal to d. For equal masses it starts at 90 degrees and falls to 0, with the cosine of theta 1 equal to b over d. For 4 the curve starts at 0, rises to 14.5 degrees near b over d of 0.61 and falls back to 0. A dashed line marks theta max at 14.5 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "m1-07-scattering-angle", "source": "figs/M1/m1-07-scattering-angle.py", "function": "scattering", "labels": ["fig:scattering-angle"], "sha256": "6394c167d590d01cb003d92f8e01de02821af2589fc05c0398cc79202d4f2e09", "alt": "A graph of the scattering angle theta 1 in degrees, from 0 to 180, against b over d, from 0 to 1, for three mass ratios m1 over m2. For 0.25 the curve starts at 180 degrees at b equal to 0 and falls to 0 at b equal to d. For equal masses it starts at 90 degrees and falls to 0, with the cosine of theta 1 equal to b over d. For 4 the curve starts at 0, rises to 14.5 degrees near b over d of 0.61 and falls back to 0. A dashed line marks theta max at 14.5 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -243,6 +243,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-1" x="72.817" y="146.072"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 171.12 47.7 L 121.26 47.7 C 120.71 47.7 120.26 48.14 120.26 48.69 L 120.26 58.11 C 120.26 58.66 120.71 59.1 121.26 59.1 L 171.12 59.1 C 171.66 59.1 172.11 58.66 172.11 58.11 L 172.11 48.69 C 172.11 48.14 171.66 47.7 171.12 47.7 Z M 171.12 47.7 "/>
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-1-11" x="121.754" y="55.716"/>
 </g>
@@ -265,6 +266,7 @@
 <use xlink:href="#glyph-1-13" x="162.282" y="55.716"/>
 <use xlink:href="#glyph-1-10" x="166.446" y="55.716"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 207.79 103.98 L 168.22 103.98 C 167.67 103.98 167.23 104.42 167.23 104.97 L 167.23 114.39 C 167.23 114.93 167.67 115.38 168.22 115.38 L 207.79 115.38 C 208.33 115.38 208.78 114.93 208.78 114.39 L 208.78 104.97 C 208.78 104.42 208.33 103.98 207.79 103.98 Z M 207.79 103.98 "/>
 <g fill="#b45309">
 <use xlink:href="#glyph-1-11" x="168.72" y="111.996"/>
 </g>
@@ -284,6 +286,7 @@
 <g fill="#b45309">
 <use xlink:href="#glyph-1-7" x="203.115" y="111.996"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 198.98 138.23 L 159.42 138.23 C 158.87 138.23 158.42 138.68 158.42 139.23 L 158.42 148.64 C 158.42 149.19 158.87 149.64 159.42 149.64 L 198.98 149.64 C 199.53 149.64 199.97 149.19 199.97 148.64 L 199.97 139.23 C 199.97 138.68 199.53 138.23 198.98 138.23 Z M 198.98 138.23 "/>
 <g fill="#0d9488">
 <use xlink:href="#glyph-1-11" x="159.916" y="146.251"/>
 </g>

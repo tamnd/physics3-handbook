@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.9pt" height="201.18pt" viewBox="0 0 358.9 201.18">
 <!-- figure m1-07-dart-geometry from figs/M1/m1-07-dart-geometry.py, function geometry; fig:dart-geometry -->
-<metadata id="m3-figure">{"name": "m1-07-dart-geometry", "source": "figs/M1/m1-07-dart-geometry.py", "function": "geometry", "labels": ["fig:dart-geometry"], "sha256": "8a5895fd2dddcd92fd5336a663f7e4294d08b8cc09dd5963db704073e08f38ee", "alt": "A sketch, not to scale, of the DART impact seen from above. Dimorphos moves on a circular orbit of radius 1.206 kilometres around the larger asteroid Didymos, once in 11.92 hours. At the top of the orbit it moves to the right with the velocity v. DART comes in from the right, against this motion, at 14 degrees to the direction of the orbit. A cone of ejecta flies from the crater back toward DART. An arrow delta v to the left shows that the push slows Dimorphos."}</metadata>
+<metadata id="m3-figure">{"name": "m1-07-dart-geometry", "source": "figs/M1/m1-07-dart-geometry.py", "function": "geometry", "labels": ["fig:dart-geometry"], "sha256": "6b03d014cbc5bb8eda489b75f6342d7d28e80131430dbbfc4c5c0af2dce52703", "alt": "A sketch, not to scale, of the DART impact seen from above. Dimorphos moves on a circular orbit of radius 1.206 kilometres around the larger asteroid Didymos, once in 11.92 hours. At the top of the orbit it moves to the right with the velocity v. DART comes in from the right, against this motion, at 14 degrees to the direction of the orbit. A cone of ejecta flies from the crater back toward DART. An arrow delta v to the left shows that the push slows Dimorphos."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -230,13 +230,15 @@
 <use xlink:href="#glyph-2-5" x="117.284" y="76.038"/>
 <use xlink:href="#glyph-2-6" x="121.784" y="76.038"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 178.72 88.91 L 173 88.91 C 172.46 88.91 172.01 89.35 172.01 89.9 L 172.01 94.89 C 172.01 95.44 172.46 95.88 173 95.88 L 178.72 95.88 C 179.27 95.88 179.71 95.44 179.71 94.89 L 179.71 89.9 C 179.71 89.35 179.27 88.91 178.72 88.91 Z M 178.72 88.91 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-1" x="168.041" y="95.05"/>
+<use xlink:href="#glyph-3-1" x="173.501" y="94.287"/>
+</g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 94 82.82 L 82.61 82.82 C 82.06 82.82 81.61 83.26 81.61 83.81 L 81.61 90.79 C 81.61 91.33 82.06 91.78 82.61 91.78 L 94 91.78 C 94.55 91.78 95 91.33 95 90.79 L 95 83.81 C 95 83.26 94.55 82.82 94 82.82 Z M 94 82.82 "/>
+<g fill="#a1381b">
+<use xlink:href="#glyph-0-9" x="83.103" y="90.18"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-0-9" x="91.968" y="97.032"/>
-</g>
-<g fill="#a1381b">
-<use xlink:href="#glyph-3-1" x="97.647" y="97.032"/>
+<use xlink:href="#glyph-3-1" x="88.783" y="90.18"/>
 </g>
 </svg>

@@ -35,7 +35,7 @@ title: Solutions
 
 ::: answer chk:collisions-2d
 1. By @eq:momentum-2d, with the masses equal, $\mathbf{v}_{2\mathrm{f}} = \mathbf{v}_{1\mathrm{i}} - \mathbf{v}_{1\mathrm{f}} = (3.0 - 1.5\cos 60^\circ,\ -1.5\sin 60^\circ) = (2.25, -1.30)$, in $\mathrm{m/s}$. The second puck moves at $\qty{2.6}{m/s}$, at $30^\circ$ to the $x$ axis on the other side.
-2. Yes. $1.5^2 + 2.6^2 = 2.25 + 6.75 = 9.0 = 3.0^2$, and the two paths make $60^\circ + 30^\circ = 90^\circ$, as @der:equal-masses-right-angle requires.
+2. Yes. $1.5^2 + (2.25^2 + 1.30^2) = 2.25 + 6.75 = 9.0 = 3.0^2$, and the two paths make $60^\circ + 30^\circ = 90^\circ$, as @der:equal-masses-right-angle requires.
 3. By @eq:max-scattering-angle, $\sin\theta_\text{max} = 1/2$, so $\theta_\text{max} = 30^\circ$.
 4. By @eq:hard-disc-angle, $\cos(\theta'/2) = 0.80$, so $\theta'/2 = 36.9^\circ$ and $\theta' = 73.7^\circ$. For equal masses $\theta_1 = \theta'/2 = 36.9^\circ$.
 :::
@@ -50,11 +50,11 @@ title: Solutions
 ## Problems
 
 ::: answer exr:sticky-wagons
-(a) \qty{0.80}{m/s}. (b) \qty{24}{kJ}.
+(a) \qty{0.80}{m/s}. (b) \qty{24}{kJ}. (d) \qty{24}{kJ} again.
 :::
 
 ::: solution exr:sticky-wagons
-(a) By @eq:sticky, $v_\mathrm{f} = 20 \times 2.0/50\,\mathrm{m/s} = \qty{0.80}{m/s}$. (b) The kinetic energy is $\tfrac12 \times 20\,000 \times 2.0^2\,\mathrm{J} = \qty{40}{kJ}$ before and $\tfrac12 \times 50\,000 \times 0.80^2\,\mathrm{J} = \qty{16}{kJ}$ after, so \qty{24}{kJ} goes into other forms. This is the fraction $30/50$ of @eq:sticky-energy-ratio. (c) Into the springs and dampers of the buffers and couplings, where it becomes internal energy, and into the sound of the bang.
+(a) By @eq:sticky, $v_\mathrm{f} = 20 \times 2.0/50\,\mathrm{m/s} = \qty{0.80}{m/s}$. (b) The kinetic energy is $\tfrac12 \times 20\,000 \times 2.0^2\,\mathrm{J} = \qty{40}{kJ}$ before and $\tfrac12 \times 50\,000 \times 0.80^2\,\mathrm{J} = \qty{16}{kJ}$ after, so \qty{24}{kJ} goes into other forms. This is the fraction $30/50$ of @eq:sticky-energy-ratio. (c) Into the springs and dampers of the buffers and couplings, where it becomes internal energy, and into the sound of the bang. (d) Now $v_\mathrm{f} = 30 \times 2.0/50\,\mathrm{m/s} = \qty{1.2}{m/s}$, and the kinetic energy falls from \qty{60}{kJ} to $\tfrac12 \times 50\,000 \times 1.2^2\,\mathrm{J} = \qty{36}{kJ}$, so again \qty{24}{kJ} goes into other forms. A sticky collision turns all of $K_\text{rel} = \tfrac12 \mu v_\text{rel}^2$ into other forms (@eq:k-cm-mu). Here $\mu = 20 \times 30/50\,\mathrm{t} = \qty{12}{t}$ and $v_\text{rel} = \qty{2.0}{m/s}$, so $K_\text{rel} = \tfrac12 \times 12\,000 \times 2.0^2\,\mathrm{J} = \qty{24}{kJ}$. Neither $\mu$ nor $v_\text{rel}$ changes when the two wagons exchange their roles.
 :::
 
 ::: answer exr:puck-boards
@@ -116,11 +116,11 @@ The same steps with the indices 1 and 2 exchanged give $v_{2\mathrm{f}}$. For th
 :::
 
 ::: answer exr:e-two-heights
-(a) 0.894. (b) \qty{0.96}{m}. (c) 20 percent.
+(a) 0.894. (b) \qty{0.960}{m}. (c) 20 percent.
 :::
 
 ::: solution exr:e-two-heights
-(a) By @eq:e-from-heights, $e = \sqrt{1.20/1.50} = \sqrt{0.80} = 0.894$. (b) Each height is $e^2 = 0.80$ times the one before: $0.80 \times 1.20\,\mathrm{m} = \qty{0.96}{m}$. (c) The ball keeps $e^2 = 0.80$ of its kinetic energy, so it loses 20 percent at each bounce.
+(a) By @eq:e-from-heights, $e = \sqrt{1.20/1.50} = \sqrt{0.80} = 0.894$. (b) Each height is $e^2 = 0.80$ times the one before: $0.80 \times 1.20\,\mathrm{m} = \qty{0.960}{m}$. (c) The ball keeps $e^2 = 0.80$ of its kinetic energy, so it loses 20 percent at each bounce.
 :::
 
 ::: answer exr:click-times
@@ -128,7 +128,7 @@ The same steps with the indices 1 and 2 exchanged give $v_{2\mathrm{f}}$. For th
 :::
 
 ::: solution exr:click-times
-(a) Subtract neighbouring times: 0.521, 0.448, 0.385, 0.332, 0.285 and \qty{0.244}{s}. The ratios of neighbouring times are 0.860, 0.859, 0.862, 0.858 and 0.856. (b) Their mean is 0.859 and their standard deviation is 0.0023, so the standard uncertainty of the mean is $0.0023/\sqrt5 = 0.001$: $e = 0.859 \pm 0.001$. (c) By @eq:bounce-intervals the first time is $\tau_1 = 2e\,t_0$, so $t_0 = 0.521/(2 \times 0.859)\,\mathrm{s} = \qty{0.303}{s}$, and $h_0 = \tfrac12 g t_0^2 = \qty{0.45}{m}$. (d) After the first click the ball flies for $\tau_1 + \tau_2 + \dots = \tau_1/(1 - e) = 0.521/0.141\,\mathrm{s} = \qty{3.7}{s}$.
+(a) Subtract neighbouring times: 0.521, 0.448, 0.385, 0.332, 0.285 and \qty{0.244}{s}. The ratios of neighbouring times are 0.860, 0.859, 0.862, 0.858 and 0.856. (b) $e = (\tau_6/\tau_1)^{1/5} = (0.244/0.521)^{1/5} = 0.859$, the same as the mean of the five ratios. Each time between clicks has the uncertainty $\sqrt2 \times \qty{1}{ms} = \qty{1.4}{ms}$, so $\tau_6/\tau_1$ has the relative uncertainty $\sqrt{(1.4/244)^2 + (1.4/521)^2} = 0.63$ percent, and $e$ has one fifth of it, 0.13 percent: $e = 0.859 \pm 0.001$. Neighbouring ratios share a time between clicks, so their errors are correlated, and the rule for the uncertainty of a mean of independent values does not hold for them. (c) By @eq:bounce-intervals the first time is $\tau_1 = 2e\,t_0$, so $t_0 = 0.521/(2 \times 0.859)\,\mathrm{s} = \qty{0.303}{s}$, and $h_0 = \tfrac12 g t_0^2 = \qty{0.45}{m}$. (d) After the first click the ball flies for $\tau_1 + \tau_2 + \dots = \tau_1/(1 - e) = 0.521/0.141\,\mathrm{s} = \qty{3.7}{s}$.
 :::
 
 ::: answer exr:reduced-mass-equal
@@ -152,7 +152,7 @@ The same steps with the indices 1 and 2 exchanged give $v_{2\mathrm{f}}$. For th
 :::
 
 ::: solution exr:puck-wall-angle
-(a) Along the boards the component $8.0\cos 40^\circ = \qty{6.13}{m/s}$, does not change. At a right angle the component $8.0\sin 40^\circ = 5.14$ becomes $0.70 \times 5.14 = 3.60$ away from the boards. The speed is $\sqrt{6.13^2 + 3.60^2} = 7.11$, and the angle with the boards is $\arctan(3.60/6.13) = 30.4^\circ$. (b) Only the component at a right angle changes, by $5.14 + 3.60 = 8.74$, so $J = 0.17 \times 8.74 = \qty{1.49}{N s}$. (c) $1 - 7.11^2/8.0^2 = 0.21$. Only the component at a right angle loses energy: $(1 - e^2)\sin^2 40^\circ = 0.51 \times 0.413 = 0.21$. A glancing bounce loses less than a head-on one.
+(a) Along the boards the component $8.0\cos 40^\circ = \qty{6.13}{m/s}$ does not change. At a right angle the component $8.0\sin 40^\circ = 5.14$ becomes $0.70 \times 5.14 = 3.60$ away from the boards. The speed is $\sqrt{6.13^2 + 3.60^2} = 7.11$, and the angle with the boards is $\arctan(3.60/6.13) = 30.4^\circ$. (b) Only the component at a right angle changes, by $5.14 + 3.60 = 8.74$, so $J = 0.17 \times 8.74 = \qty{1.49}{N s}$. (c) $1 - 7.11^2/8.0^2 = 0.21$. Only the component at a right angle loses energy: $(1 - e^2)\sin^2 40^\circ = 0.51 \times 0.413 = 0.21$. A glancing bounce loses less than a head-on one.
 :::
 
 ::: answer exr:pucks-90
@@ -172,11 +172,11 @@ The same steps with the indices 1 and 2 exchanged give $v_{2\mathrm{f}}$. For th
 :::
 
 ::: answer exr:ballistic-pendulum-energy
-(a) $\qty{377}{m/s}$. (b) $\qty{354}{J}$, 99.7 percent of the kinetic energy of the bullet. (c) $\qty{21.7}{m/s}$, far too small: the energy is not conserved in the collision.
+(a) $\qty{377}{m/s}$. (b) $\qty{354}{J}$, 99.7 percent of the kinetic energy of the bullet. (c) $\qty{4.3}{cm}$; 93 percent.
 :::
 
 ::: solution exr:ballistic-pendulum-energy
-(a) The block starts its swing at $V = \sqrt{2gh} = \sqrt{2 \times \const{g} \times \qty{0.080}{m}} = \qty{1.253}{m/s}$. By @eq:ballistic-pendulum, $v = (1.505/0.0050) \times 1.253 = 377$. (b) Before the collision $K = \tfrac12 \times 0.0050 \times 377^2 = \qty{355}{J}$. After it $K = (m + M)gh = \qty{1.505}{kg} \times \const{g} \times \qty{0.080}{m} = \qty{1.18}{J}$. So $\qty{354}{J}$ is turned into other forms, the fraction $M/(m + M) = 0.997$ by @eq:sticky-energy-ratio. (c) $v = \sqrt{2(m + M)gh/m} = \sqrt{2 \times \qty{1.505}{kg} \times \const{g} \times \qty{0.080}{m}/\qty{0.0050}{kg}} = \qty{21.7}{m/s}$. The student uses energy conservation for the collision, in which nearly all the kinetic energy is lost.
+(a) The block starts its swing at $V = \sqrt{2gh} = \sqrt{2 \times \const{g} \times \qty{0.080}{m}} = \qty{1.253}{m/s}$. By @eq:ballistic-pendulum, $v = (1.505/0.0050) \times 1.253 = 377$. (b) Before the collision $K = \tfrac12 \times 0.0050 \times 377^2 = \qty{355}{J}$. After it $K = (m + M)gh = \qty{1.505}{kg} \times \const{g} \times \qty{0.080}{m} = \qty{1.18}{J}$. So $\qty{354}{J}$ is turned into other forms, the fraction $M/(m + M) = 0.997$ by @eq:sticky-energy-ratio. (c) The bullet does not stay in the block, but the momentum is still conserved in the short collision: $0.0050 \times (377 - 100) = 1.50\,V$, so $V = \qty{0.923}{m/s}$ and $h = V^2/(2\const{g}) = \qty{4.3}{cm}$. Before the collision $K = \qty{355}{J}$. After it the bullet has $\tfrac12 \times 0.0050 \times 100^2 = \qty{25.0}{J}$ and the block has $\tfrac12 \times 1.50 \times 0.923^2 = \qty{0.64}{J}$. So $\qty{329}{J}$ is turned into other forms, the fraction $329/355 = 0.93$. Here the swing does not give the speed of the bullet: you must also know its exit speed.
 :::
 
 ::: answer exr:phone-drop

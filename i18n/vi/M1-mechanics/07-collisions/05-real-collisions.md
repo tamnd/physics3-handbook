@@ -1,7 +1,7 @@
 ---
 title: Va chạm thực tế
 source: content/M1-mechanics/07-collisions/05-real-collisions.md
-source_hash: "a2675776"
+source_hash: "d665a313"
 translator: agent:m1ch07
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ Trọng lượng của quả bóng là $mg = \qty{0.559}{N}$. Lực đỉnh lớ
 
 ## Con lắc đạn đạo
 
-Một viên đạn bay nhanh đến đâu? Năm 1742, [Benjamin Robins]{.idx key="Robins, Benjamin"} trả lời câu hỏi này bằng [một khối gỗ nặng treo như một con lắc]{.idx key="con lắc thử đạn"}. Viên đạn đập vào khối gỗ và nằm lại trong đó, và khối gỗ đung đưa lên tới một độ cao $h$ dễ đo. @fig:ballistic-pendulum cho thấy hai giai đoạn.
+Một viên đạn bay nhanh đến đâu? Năm 1742, [Benjamin Robins]{.idx key="Robins, Benjamin"} trả lời câu hỏi này bằng [một khối gỗ nặng treo như một con lắc]{.idx key="con lắc đạn đạo"}. Viên đạn đập vào khối gỗ và nằm lại trong đó, và khối gỗ đung đưa lên tới một độ cao $h$ dễ đo. @fig:ballistic-pendulum cho thấy hai giai đoạn.
 
 ::: figure fig:ballistic-pendulum {fig=m1-07-ballistic-pendulum width=1}
 Con lắc đạn đạo. (a) Một viên đạn khối lượng $m$ với tốc độ $v$ đập vào một khối gỗ khối lượng $M$ đứng yên, treo trên hai sợi dây. (b) Ngay sau va chạm, trước khi khối gỗ kịp dịch chuyển, khối gỗ và viên đạn chuyển động cùng nhau với tốc độ $V$. (c) Khối gỗ đung đưa lên tới khi dừng lại ở độ cao $h$. Động lượng giữ nguyên trong va chạm, từ (a) đến (b). Cơ năng giữ nguyên trong lúc đung đưa, từ (b) đến (c).
@@ -59,7 +59,7 @@ Theo @eq:sticky-energy-ratio, phần động năng còn lại sau va chạm là
 $$ \frac{m}{m + M} = 0.0050 . $$
 Chỉ 0,50 phần trăm động năng của viên đạn còn lại. Phần còn lại làm nóng và làm biến dạng viên đạn và khối gỗ.
 
-*Kiểm tra.* Nếu chỉ dùng định luật bảo toàn năng lượng, ta sẽ được $v = \sqrt{2(m + M)gh/m} = \qty{14}{m/s}$, quá chậm đối với một viên đạn. Đáp số \qty{199}{m/s} là tốc độ của một viên đạn súng hơi chậm hay một mũi tên nhanh: hợp lí.
+*Kiểm tra.* Nếu chỉ dùng định luật bảo toàn năng lượng, ta sẽ được $v = \sqrt{2(m + M)gh/m} = \qty{14}{m/s}$, quá chậm đối với một viên đạn. Đáp số \qty{199}{m/s} là tốc độ của một viên đạn súng hơi: hợp lí.
 :::
 
 ## Trợ lực hấp dẫn
@@ -95,7 +95,7 @@ $$ \Delta K = \tfrac12 m (v_\mathrm{f}^2 - v_\mathrm{i}^2) = \qty{1.306e11}{J} .
 *Kiểm tra.* Năng lượng đến từ Sao Mộc. Động lượng của tàu thay đổi một lượng $m\,\Delta\mathbf{u}$, có độ lớn $m u\sqrt{2}$, và Sao Mộc, có khối lượng $M = \qty{1.898e27}{kg}$, nhận độ biến thiên ngược lại. Tốc độ của nó thay đổi $\Delta V = \sqrt{2}\,m u/M = \qty{7.5e-21}{m/s}$. Lượng này quá nhỏ để đo được, nhưng năng lượng của Sao Mộc thay đổi một lượng $M\,\mathbf{U} \cdot \Delta\mathbf{V}$. Góc giữa $\mathbf{U}$ và $\Delta\mathbf{V}$ là $135^\circ$, nên độ biến thiên này là $\qty{-1.306e11}{J}$, đúng bằng năng lượng mà tàu nhận thêm. Để quay $90^\circ$ ở tốc độ này, tàu bay qua ở khoảng cách chừng 7,3 lần bán kính Sao Mộc tính từ tâm của nó, trên một hypebol (Chương 12, @sec:conic-kinds).
 :::
 
-Một tàu thăm dò cũng có thể mất tốc độ trong một lần trợ lực hấp dẫn, nếu nó bay qua phía sau hành tinh theo chiều ngược lại. Các tàu thăm dò tới Sao Thủy làm như vậy để rơi lại gần Mặt Trời hơn. Hai [tàu Voyager]{.idx key="Voyager"}, phóng năm 1977, đã dùng Sao Mộc và Sao Thổ để tới các hành tinh bên ngoài sớm hơn nhiều so với khi chỉ dùng tên lửa của chúng.
+Một tàu thăm dò cũng có thể mất tốc độ trong một lần trợ lực hấp dẫn, nếu nó bay qua phía trước hành tinh, để đường đi của nó quay theo chiều ngược lại. Các tàu thăm dò tới Sao Thủy làm như vậy để rơi lại gần Mặt Trời hơn. Hai [tàu Voyager]{.idx key="Voyager"}, phóng năm 1977, đã dùng Sao Mộc và Sao Thổ để tới các hành tinh bên ngoài sớm hơn nhiều so với khi chỉ dùng tên lửa của chúng.
 
 ## Một tàu vũ trụ đâm vào một tiểu hành tinh
 

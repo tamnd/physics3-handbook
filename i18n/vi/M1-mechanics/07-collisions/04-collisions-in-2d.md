@@ -1,7 +1,7 @@
 ---
 title: Va chạm trong hai chiều
 source: content/M1-mechanics/07-collisions/04-collisions-in-2d.md
-source_hash: "4c7606c2"
+source_hash: "9e165e51"
 translator: agent:m1ch07
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Trên một [bàn bi-a]{.idx}, trên một [bàn đệm khí]{.idx} hay trong m�
 
 Động lượng là một vectơ, và khi không có ngoại lực thì tổng động lượng không đổi (Chương 5). Với hai vật trong một mặt phẳng,
 $$ m_1\mathbf{v}_{1\mathrm{i}} + m_2\mathbf{v}_{2\mathrm{i}} = m_1\mathbf{v}_{1\mathrm{f}} + m_2\mathbf{v}_{2\mathrm{f}} . $$ {#eq:momentum-2d}
-Đây là một phương trình cho mỗi thành phần, $x$ và $y$. Trong một va chạm đàn hồi, động năng cho một phương trình thứ ba. Sau va chạm có bốn ẩn, hai thành phần của mỗi vận tốc cuối. Vậy ba phương trình là thiếu một. Thông tin thứ tư là cách hai vật gặp nhau: vật thứ nhất đập lệch tâm bao xa. Nếu một thí nghiệm đo một góc sau va chạm, các phương trình cho phần còn lại.
+Đây là một phương trình cho mỗi thành phần, $x$ và $y$. Trong một va chạm đàn hồi, động năng cho một phương trình thứ ba. Sau va chạm có bốn ẩn, hai thành phần của mỗi vận tốc cuối. Vậy ba phương trình là thiếu một. Thông tin thứ tư là cách hai vật gặp nhau: vật thứ nhất đập lệch tâm bao xa. Nếu một thí nghiệm đo góc của vật bị đập sau va chạm, các phương trình cho phần còn lại. Góc của vật thứ nhất không phải lúc nào cũng đủ: khi vật thứ nhất nặng hơn, có hai đường đi ứng với góc đó.
 
 @fig:two-d-momentum-triangle biểu diễn @eq:momentum-2d bằng hình vẽ cho một vật đập vào một vật đứng yên. Động lượng $\mathbf{p}_{1\mathrm{i}}$ trước va chạm là tổng của hai động lượng sau va chạm, nên ba mũi tên tạo thành một tam giác.
 
@@ -77,7 +77,7 @@ Một [hạt alpha]{.idx}, có khối lượng $m_\alpha = \qty{6.645e-27}{kg}$,
 $$ \sin\theta_\text{max} = \frac{m_e}{m_\alpha} = 1.371 \times 10^{-4} , $$
 nên $\theta_\text{max} = \qty{1.371e-4}{rad}$, tức $0{,}0079^\circ$.
 
-*Kiểm tra.* Một quả bóng bowling đập vào một quả bóng bàn cũng không rẽ hướng. Năm 1909, [Geiger và Marsden]{.idx key="thí nghiệm Geiger và Marsden"} bắn các hạt alpha qua một lá vàng mỏng, và một vài hạt bật trở lại. Các electron không thể làm hạt alpha lệch quá $0{,}008^\circ$, nên trong nguyên tử có một thứ nặng hơn hạt alpha rất nhiều. Rutherford tìm ra nó năm 1911: hạt nhân nhỏ và nặng.
+*Kiểm tra.* Một quả bóng bowling đập vào một quả bóng bàn cũng không rẽ hướng. Năm 1909, [Geiger và Marsden]{.idx key="thí nghiệm Geiger và Marsden"} bắn các hạt alpha qua một lá vàng mỏng, và một vài hạt bật trở lại. Các electron không thể làm hạt alpha lệch quá $0{,}008^\circ$, nên trong nguyên tử có một thứ nặng hơn hạt alpha. Rutherford tìm ra nó năm 1911: hạt nhân nhỏ và nặng.
 :::
 
 ## Đĩa cứng và tham số va chạm
@@ -110,9 +110,9 @@ Một quả bi-a với $v = \qty{2.0}{m/s}$ đập vào một quả bóng cùng 
 *Ước lượng.* Cú đập nằm giữa trực diện và sượt, nên mỗi quả bóng nhận một phần tốc độ đáng kể.
 
 *Lời giải.* Ở đây $d$ là đường kính, gấp đôi bán kính, nên $b/d = 0{,}5$. Theo @eq:contact-angle, $\alpha = 30^\circ$. Quả bóng 2 rời đi dọc theo đường nối tâm ở $30^\circ$, và quả bóng 1 ở $\theta_1 = 60^\circ$ về phía bên kia, vì $\cos\theta_1 = b/d = 0{,}5$. Các tốc độ suy ra từ tam giác vuông của @fig:billiards-90-degrees:
-$$ v_{1\mathrm{f}} = v\cos 60^\circ = \qty{1.0}{m/s} , \qquad v_{2\mathrm{f}} = v\cos 30^\circ = \qty{1.73}{m/s} . $$
+$$ v_{1\mathrm{f}} = v\cos 60^\circ = \qty{1.0}{m/s} , \qquad v_{2\mathrm{f}} = v\cos 30^\circ = \sqrt{3}\,\mathrm{m/s} = \qty{1.73}{m/s} . $$
 
-*Kiểm tra.* Dọc theo hướng ban đầu, $1{,}0\cos 60^\circ + 1{,}73\cos 30^\circ = 0{,}50 + 1{,}50 = 2{,}0$, tính bằng $\mathrm{m/s}$. Vuông góc với hướng đó, $1{,}0\sin 60^\circ - 1{,}73\sin 30^\circ = 0{,}866 - 0{,}866 = 0$. Bình phương các tốc độ cộng lại khớp: $1{,}0 + 3{,}0 = 4{,}0 = 2{,}0^2$, nên động năng như cũ.
+*Kiểm tra.* Dọc theo hướng ban đầu, $1{,}0\cos 60^\circ + \sqrt{3}\cos 30^\circ = 0{,}50 + 1{,}50 = 2{,}0$, tính bằng $\mathrm{m/s}$. Vuông góc với hướng đó, $1{,}0\sin 60^\circ - \sqrt{3}\sin 30^\circ = 0{,}866 - 0{,}866 = 0$. Bình phương các tốc độ cộng lại khớp: $1{,}0 + 3{,}0 = 4{,}0 = 2{,}0^2$, nên động năng như cũ.
 :::
 
 ## Nhiều vật
@@ -129,7 +129,7 @@ Ba mươi đĩa cứng bằng nhau trong một hộp vuông có các cạnh nố
 Các đĩa của @fig:collide-snapshot theo thời gian. (a) Hai thành phần của tổng động lượng: chúng giữ nguyên tới sai số làm tròn của máy tính, với $e = 1$ và với $e = 0{,}9$. (b) Tổng động năng chia cho giá trị lúc đầu của nó: nó giữ ở 1 với $e = 1$ và giảm với $e = 0{,}9$, chậm dần khi các đĩa chậm lại và va chạm ít thường xuyên hơn.
 :::
 
-Hai thứ thay đổi và hai thứ không. Động lượng của đám đông giữ nguyên. Năng lượng giữ nguyên khi $e = 1$. Nhưng tốc độ của từng đĩa trải rộng ra: đám đông chuyển từ các tốc độ bằng nhau sang một phân bố tốc độ rộng rồi ở gần phân bố đó. Sự phân bố tốc độ này là điểm khởi đầu của thuyết động học chất khí trong Tập T3.
+Có những thứ thay đổi và có những thứ không. Động lượng của đám đông giữ nguyên. Năng lượng giữ nguyên khi $e = 1$. Nhưng tốc độ của từng đĩa trải rộng ra: đám đông chuyển từ các tốc độ bằng nhau sang một phân bố tốc độ rộng rồi ở gần phân bố đó. Sự phân bố tốc độ này là điểm khởi đầu của thuyết động học chất khí trong Tập T3.
 
 ::: check chk:collisions-2d
 1. Một đĩa trượt $\qty{0.20}{kg}$ với $\qty{3.0}{m/s}$ dọc theo $x$ đập vào một đĩa trượt $\qty{0.20}{kg}$ đứng yên. Sau va chạm, đĩa thứ nhất chuyển động với $\qty{1.5}{m/s}$ ở góc $60^\circ$ so với trục $x$. Tìm vận tốc của đĩa thứ hai.

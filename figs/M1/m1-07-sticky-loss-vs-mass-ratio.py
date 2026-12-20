@@ -27,10 +27,10 @@ def loss(c):
     f.axes(xlabel=r"m_2/m_1", ylabel=r"\text{fraction lost}", xticks=xs,
            xticklabels=["0.01", "0.1", "1", "10", "100"], yticks=(0.25, 0.5, 0.75, 1.0), xat=0, yat=-2, over=0.3)
     c.curve(f.fn(lambda u: frac(10 ** u), -2, 2), color="accent")
-    for r, lab, pos in ((1.0, r"\tfrac12", "above left"), (1.25, r"\tfrac59", "below right")):
+    for r, lab, pos in ((1.0, r"\frac{1}{2}", "above left"), (1.25, r"\frac{5}{9}", "below right")):
         p = f(math.log10(r), frac(r))
         c.point(p, r=2.0)
-        c.label(p, lab, pos=pos, size="footnotesize")
+        c.label(p, lab, pos=pos, size="footnotesize", halo=True)
     c.text(f(-1.4, 0.85), "fly hits a car", pos="center", size="footnotesize", color="mutedtext")
     c.text(f(1.35, 0.6), "bullet hits a block", pos="center", size="footnotesize", color="mutedtext")
     c.segment(f(-1.4, 0.78), f(-1.75, 0.04), color="muted", width=style.CONSTR)

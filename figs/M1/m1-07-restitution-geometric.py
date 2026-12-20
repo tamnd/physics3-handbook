@@ -36,4 +36,4 @@ def geometric(c):
         for p in pts:
             c.point(p, color=col, r=2.0)
         n0 = 6
-        c.label(f(n0, math.log10(tau(e, n0))), rf"e = {e:.2f}", pos=pos, color=col, gap=4)
+        c.label(f(n0, math.log10(tau(e, n0))), rf"e = {e:.2f}", pos=pos, color=col, gap=4, halo=True)

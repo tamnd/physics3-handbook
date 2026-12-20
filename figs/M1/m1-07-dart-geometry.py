@@ -82,7 +82,8 @@ def geometry(c):
     # Dimorphos, its velocity and the push
     c.circle(m, RM, color="ink", width=style.VECTOR, fill=tint("muted", 0.4))
     c.text(m + (-0.15, RM), "Dimorphos", pos="above left")
-    c.arrow(m + (RM + 0.03, 0), m + (RM + 0.7, 0), color="ink", width=style.VECTOR, label=r"\mathbf{v}",
-            pos="below")
-    c.arrow(m - (RM + 0.03, 0), m - (RM + 0.75, 0), color="accent", width=style.CURVE,
-            label=r"\Delta\mathbf{v}", pos="below")
+    # the labels on a white ground: the dashed orbit runs through the place under the arrows
+    c.arrow(m + (RM + 0.03, 0), m + (RM + 0.7, 0), color="ink", width=style.VECTOR)
+    c.label(m + (RM + 0.7, 0), r"\mathbf{v}", pos="below right", gap=2, halo=True)
+    c.arrow(m - (RM + 0.03, 0), m - (RM + 0.75, 0), color="accent", width=style.CURVE)
+    c.label(m - (RM + 0.75, 0), r"\Delta\mathbf{v}", pos="left", gap=2, color="accent", halo=True)

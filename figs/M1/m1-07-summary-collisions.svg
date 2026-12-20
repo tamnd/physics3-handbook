@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.3pt" height="126.78pt" viewBox="0 0 366.3 126.78">
 <!-- figure m1-07-summary-collisions from figs/M1/m1-07-summary-collisions.py, function summary; fig:summary-collisions -->
-<metadata id="m3-figure">{"name": "m1-07-summary-collisions", "source": "figs/M1/m1-07-summary-collisions.py", "function": "summary", "labels": ["fig:summary-collisions"], "sha256": "e67048def4f43d96f0be46cc4dfd50588055f24bb42c61875ecdf9be4a571418", "alt": "Three panels. (a) A graph of the part of the energy K rel that a collision loses, against the coefficient of restitution e from 0 to 1. The curve 1 minus e squared falls from 1 at e equal to 0, sticky, through the inelastic collisions, to 0 at e equal to 1, elastic. (b) The velocity diagram: the arrow v cm ends at the centre C of a circle. The arrow v 1f goes from the start of v cm to a point on the circle, at the angle theta prime from C. (c) Top: a probe meets a planet that moves at U head on, comes in at v and leaves the other way at v plus 2U. Bottom: a bar of the momentum of the DART impact, one part from DART and beta minus 1 parts from the ejecta, about 3.5 in total."}</metadata>
+<metadata id="m3-figure">{"name": "m1-07-summary-collisions", "source": "figs/M1/m1-07-summary-collisions.py", "function": "summary", "labels": ["fig:summary-collisions"], "sha256": "855f46a0fb234b90c12c0ff3eab1875d0f11c2d0f23f475c58fecb945505c3ec", "alt": "Three panels. (a) A graph of the part of the energy K rel that a collision loses, against the coefficient of restitution e from 0 to 1. The curve 1 minus e squared falls from 1 at e equal to 0, sticky, through the inelastic collisions, to 0 at e equal to 1, elastic. (b) The velocity diagram: the arrow v cm ends at the centre C of a circle. The arrow v 1f goes from the start of v cm to a point on the circle, at the angle theta prime from C. (c) Top: a probe meets a planet that moves at U head on, comes in at v and leaves the other way at v plus 2U. Bottom: a bar of the momentum of the DART impact, one part from DART and beta minus 1 parts from the ejecta, about 3.5 in total."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -233,15 +233,15 @@
 <use xlink:href="#glyph-4-3" x="96.582" y="102.037"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-4-2" x="31.987" y="59.925"/>
-<use xlink:href="#glyph-4-9" x="34.413" y="59.925"/>
-<use xlink:href="#glyph-4-6" x="39.263" y="59.925"/>
-<use xlink:href="#glyph-4-7" x="43.264" y="59.925"/>
-<use xlink:href="#glyph-4-8" x="45.626" y="59.925"/>
-<use xlink:href="#glyph-4-0" x="49.716" y="59.925"/>
-<use xlink:href="#glyph-4-1" x="53.206" y="59.925"/>
-<use xlink:href="#glyph-4-2" x="56.034" y="59.925"/>
-<use xlink:href="#glyph-4-3" x="58.459" y="59.925"/>
+<use xlink:href="#glyph-4-2" x="30.544" y="71.695"/>
+<use xlink:href="#glyph-4-9" x="32.969" y="71.695"/>
+<use xlink:href="#glyph-4-6" x="37.82" y="71.695"/>
+<use xlink:href="#glyph-4-7" x="41.82" y="71.695"/>
+<use xlink:href="#glyph-4-8" x="44.183" y="71.695"/>
+<use xlink:href="#glyph-4-0" x="48.273" y="71.695"/>
+<use xlink:href="#glyph-4-1" x="51.763" y="71.695"/>
+<use xlink:href="#glyph-4-2" x="54.591" y="71.695"/>
+<use xlink:href="#glyph-4-3" x="57.016" y="71.695"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-4-10" x="48.648" y="119.422"/>

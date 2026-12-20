@@ -38,13 +38,13 @@ A collision is a **perfectly inelastic collision** when the bodies stick togethe
 
 The word "elastic" does not mean that the bodies are soft or stretchy. A steel ball on a steel plate bounces back almost as high as it fell, and its collision is close to elastic. A ball of soft dough does not bounce at all. In each real collision of large bodies some kinetic energy is lost. An elastic collision is a limit that some collisions come close to. Collisions of the atoms of a noble gas at room temperature are elastic. The energy of such a collision is far too small to change the state of the electrons in an atom, and an atom has no other internal motion.
 
-The kinetic energy can also go up in a collision. This happens when the bodies have stored energy that the contact sets free, as a loaded spring between two carts does. Such a collision is an explosion in reverse order. We do not treat it here, but @eq:momentum-1d holds for it too.
+The kinetic energy can also go up in a collision. This happens when the bodies have stored energy that the contact sets free, as a loaded spring between two carts does. Such a collision is partly an explosion. We do not treat it here, but @eq:momentum-1d holds for it too.
 
 ## Bodies that stick
 
 In a perfectly inelastic collision $v_{1\mathrm{f}} = v_{2\mathrm{f}} = v_\mathrm{f}$. Now @eq:momentum-1d has only one unknown, and
 $$ v_\mathrm{f} = \frac{m_1 v_{1\mathrm{i}} + m_2 v_{2\mathrm{i}}}{m_1 + m_2} . $$ {#eq:sticky}
-This is the velocity of the centre of mass of the two bodies (@eq:cm-motion). The centre of mass moves at a constant velocity through the collision, and after the collision the two bodies move with it.
+This is the velocity of the centre of mass of the two bodies (@eq:p-equals-mv). The centre of mass moves at a constant velocity through the collision (@eq:cm-motion), and after the collision the two bodies move with it.
 
 When body 2 is at rest before the collision, $v_\mathrm{f} = m_1 v_{1\mathrm{i}}/(m_1 + m_2)$. The ratio of the kinetic energies after and before the collision is
 $$ \frac{K_\mathrm{f}}{K_\mathrm{i}} = \frac{\tfrac12 (m_1 + m_2) v_\mathrm{f}^2}{\tfrac12 m_1 v_{1\mathrm{i}}^2} = \frac{m_1}{m_1 + m_2} . $$ {#eq:sticky-energy-ratio}
@@ -61,8 +61,7 @@ A car of \qty{1200}{kg} moves at \qty{15.0}{m/s} (\qty{54}{km/h}) and hits a par
 
 *Solution.* By @eq:sticky,
 $$ v_\mathrm{f} = \frac{1200 \times 15.0}{1200 + 1500}\,\mathrm{m/s} = \qty{6.67}{m/s} . $$
-<!-- phb:allow N002 6.67 is the rounded v_f; with the unrounded 6.667 the energy is 60.0 kJ -->
-The kinetic energy before is $\tfrac12 \times 1200 \times 15.0^2\,\mathrm{J} = \qty{135}{kJ}$, and after it is $\tfrac12 \times 2700 \times 6.67^2\,\mathrm{J} = \qty{60.0}{kJ}$. The collision turns $\qty{75.0}{kJ}$ into other forms. This is the fraction $1500/2700 = 5/9$ of @eq:sticky-energy-ratio.
+The kinetic energy before is $\tfrac12 \times 1200 \times 15.0^2\,\mathrm{J} = \qty{135}{kJ}$, and after it is $\tfrac12 \times 2700 \times 6.667^2\,\mathrm{J} = \qty{60.0}{kJ}$. The collision turns $\qty{75.0}{kJ}$ into other forms. This is the fraction $1500/2700 = 5/9$ of @eq:sticky-energy-ratio.
 
 *Check.* The momentum is $\qty{18\,000}{kg m/s}$ before and $2700 \times 6.67\,\mathrm{kg\,m/s} = \qty{18\,000}{kg m/s}$ after. No momentum is lost. The \qty{75}{kJ} goes into the bending of the metal of both cars, into heat and into sound. @fig:car-crash-sticky shows the accounts.
 :::
@@ -129,7 +128,7 @@ $$ \frac{v_{1\mathrm{f}}}{v_{1\mathrm{i}}} = \frac{1 - q}{1 + q} , \qquad \frac{
 The velocities after an elastic collision, in units of the velocity $v_{1\mathrm{i}}$ of body 1, when body 2 is at rest before it. The mass ratio $m_2/m_1$ is on a log scale. Body 1 goes on for $m_2 < m_1$, stops for equal masses, and bounces back for $m_2 > m_1$. Body 2 always moves forward, at between 0 and twice $v_{1\mathrm{i}}$.
 :::
 
-A heavier body that hits a lighter one at rest always keeps moving forward, but a lighter one bounces back. So the heavy body does not "win" by pushing harder. The forces on the two bodies are equal and opposite at each instant. Only their accelerations differ.
+In an elastic collision, a heavier body that hits a lighter one at rest always keeps moving forward, but a lighter one bounces back. So the heavy body does not "win" by pushing harder. The forces on the two bodies are equal and opposite at each instant. Only their accelerations differ.
 
 ::: check chk:collisions-1d
 1. A cart of \qty{2.0}{kg} at \qty{3.0}{m/s} hits a cart of \qty{1.0}{kg} at rest, and the two stick. Find their speed after the collision and the kinetic energy that the collision turns into other forms.

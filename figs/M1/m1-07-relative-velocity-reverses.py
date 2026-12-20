@@ -28,7 +28,7 @@ def xt(c):
     c.label(f(-0.75, -2.25), r"\text{cart }1", pos="below right", color="series1")
     c.label(f(-0.75, 0), r"\text{cart }2", pos="above", color="series2")
     c.label(f(0.62, 0.62), r"\text{cart }1", pos="below right", color="series1")
-    c.label(f(0.85, 3.4), r"\text{cart }2", pos="left", color="series2")
+    c.label(f(0.72, 3.25), r"\text{cart }2", pos="left", color="series2")
     c.label(f(1, 2), r"\text{CM}", pos="right", color="mutedtext")
     c.point(f(0, 0), r=2.2)
     for t, y0, y1, lab in ((-0.5, -1.5, 0.0, r"3.0\ \mathrm{m/s}\ \text{closing}"),
@@ -36,5 +36,5 @@ def xt(c):
         c.segment(f(t, y0), f(t, y1), color="ink", width=style.CTRL)
         c.tick(f(t, y0), (1, 0), length=3)
         c.tick(f(t, y1), (1, 0), length=3)
-    c.text(f(-0.55, 1.6), "gap closes at 3.0 m/s", pos="center")
-    c.text(f(0.4, -1.3), "gap opens at 3.0 m/s", pos="center")
+    c.text(f(-0.55, 1.6), "gap closes at 3.0 m/s", pos="center", halo=True)  # on a white ground: grid lines cross the words
+    c.text(f(0.4, -1.3), "gap opens at 3.0 m/s", pos="center", halo=True)

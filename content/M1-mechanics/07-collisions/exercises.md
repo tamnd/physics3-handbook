@@ -7,7 +7,7 @@ Take $g = \const{g}$. Give each answer with the number of significant figures of
 ## Collisions on a line
 
 ::: exercise exr:sticky-wagons {level=1 kind=computation}
-A railway wagon of \qty{20}{t} rolls at \qty{2.0}{m/s} into a wagon of \qty{30}{t} at rest, as @fig:exr-sticky-wagons shows. The couplings lock and the wagons move on together. (a) How fast do they move? (b) How much kinetic energy does the coupling turn into other forms? (c) Where does that energy go?
+A railway wagon of \qty{20}{t} rolls at \qty{2.0}{m/s} into a wagon of \qty{30}{t} at rest, as @fig:exr-sticky-wagons shows. The couplings lock and the wagons move on together. (a) How fast do they move? (b) How much kinetic energy does the coupling turn into other forms? (c) Where does that energy go? (d) Now the wagon of \qty{30}{t} rolls at \qty{2.0}{m/s} into the wagon of \qty{20}{t} at rest. How much kinetic energy does the coupling turn into other forms now? Explain the result with the reduced mass.
 :::
 
 ::: figure fig:exr-sticky-wagons {fig=m1-07-exr-sticky-wagons width=1}
@@ -57,7 +57,7 @@ A ball dropped from \qty{1.50}{m} bounces to \qty{1.20}{m}. Neglect the air. (a)
 :::
 
 ::: exercise exr:click-times {level=2 kind=data}
-A phone on a tiled floor records the clicks of a ball that bounces after a drop. The app gives the times of the first seven clicks, in seconds, from the first one: 0.000, 0.521, 0.969, 1.354, 1.686, 1.971 and 2.215. @fig:exr-click-times shows them. (a) Find the six times between clicks and the five ratios of neighbouring times. (b) Find $e$, with the standard uncertainty of its mean. (c) From what height was the ball dropped? (d) How long after the first click does the ball come to rest, if the model holds to the end?
+A phone on a tiled floor records the clicks of a ball that bounces after a drop. The app gives the times of the first seven clicks, in seconds, from the first one: 0.000, 0.521, 0.969, 1.354, 1.686, 1.971 and 2.215. @fig:exr-click-times shows them. (a) Find the six times between clicks and the five ratios of neighbouring times. (b) Find $e$ with the safer mean of @lab:bounce-restitution, which uses only the first and the last time between clicks. Each click time has an uncertainty of about \qty{1}{ms}. What is the uncertainty of $e$? (c) From what height was the ball dropped? (d) How long after the first click does the ball come to rest, if the model holds to the end?
 :::
 
 ::: figure fig:exr-click-times {fig=m1-07-exr-click-times width=1}
@@ -99,7 +99,7 @@ An alpha particle hits a proton at rest in an elastic collision. The alpha parti
 ## Real collisions
 
 ::: exercise exr:ballistic-pendulum-energy {level=1 kind=computation}
-A bullet of $\qty{5.0}{g}$ hits the block of a ballistic pendulum, of $\qty{1.50}{kg}$, and stays in it. The block swings up by $\qty{8.0}{cm}$. (a) How fast was the bullet? (b) How much kinetic energy is turned into other forms in the collision? (c) A student writes $\tfrac12 m v^2 = (m + M)\,g h$. What speed does she get, and what is wrong?
+A bullet of $\qty{5.0}{g}$ hits the block of a ballistic pendulum, of $\qty{1.50}{kg}$, and stays in it. The block swings up by $\qty{8.0}{cm}$. (a) How fast was the bullet? (b) How much kinetic energy is turned into other forms in the collision? (c) A second bullet of the same kind, at the same speed, passes through an equal block of $\qty{1.50}{kg}$ and leaves it at $\qty{100}{m/s}$. How high does this block swing? What fraction of the kinetic energy of the bullet is turned into other forms now?
 :::
 
 ::: exercise exr:phone-drop {level=1 kind=context}

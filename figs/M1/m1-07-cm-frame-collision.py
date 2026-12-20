@@ -31,18 +31,26 @@ def pair(c, x1, x2, y, u1, u2):
         c.text(((x1 + x2) / 2, y + 0.45), "at rest", pos="above", color="mutedtext")
 
 
+RB, RS = 0.28, 0.2                               # the radii of the balls in the drawing
+D1, D2 = (RB + RS) * M2 / (M1 + M2), (RB + RS) * M1 / (M1 + M2)   # from the CM to the centres at contact
+T = 0.6                                          # the time from (or to) the contact, in the drawing
+XB, XA = 1.2, 4.84                               # the CM (dashed line) before and after
+
+
 @figure("m1-07-cm-frame-collision", size=(FULL, 2.9), alt=ALT)
 def cmframe(c):
     for k, (e, (a, b), kf) in enumerate(zip(ES, OUT, KF)):
         y = 2.6 - 1.3 * k
         c.label((-0.5, y), rf"e = {e:g}", pos="left")
-        pair(c, 0.4, 2.2, y, U1, U2)
-        if e == 0:
-            pair(c, 4.6, 5.1, y, a, b)
-        else:
-            pair(c, 4.6 - 0.6 * e, 5.4 + 0.9 * e, y, a, b)
-        c.segment((1.3, y - 0.3), (1.3, y + 0.3), color="muted", width=style.CONSTR, dash="dashed")
-        c.segment((4.84 if e == 0 else 4.84, y - 0.3), (4.84, y + 0.3), color="muted", width=style.CONSTR, dash="dashed")
+        # the balls sit where they are a time T before and after the contact, so the CM is on the dashed line
+        x1, x2 = XB - D1 - U1 * T, XB + D2 - U2 * T
+        assert abs(M1 * x1 + M2 * x2 - (M1 + M2) * XB) < 1e-9
+        pair(c, x1, x2, y, U1, U2)
+        x1, x2 = XA - D1 + a * T, XA + D2 + b * T
+        assert abs(M1 * x1 + M2 * x2 - (M1 + M2) * XA) < 1e-9
+        pair(c, x1, x2, y, a, b)
+        for x in (XB, XA):
+            c.segment((x, y - 0.3), (x, y + 0.3), color="muted", width=style.CONSTR, dash="dashed")
         x = 7.6
         h = 0.25 * kf
         if h > 0:
@@ -50,7 +58,7 @@ def cmframe(c):
                       color="accent", width=style.CTRL)
         c.label((x + h, y - 0.12), rf"{('3.0', '0.75', '0')[k]}\ \mathrm{{J}}", pos="right", gap=2)
         c.segment((x, y - 0.4), (x, y + 0.15), color="ink", width=style.AXIS)
-    c.text((1.3, 3.55), "before", pos="center")
-    c.text((4.9, 3.55), "after", pos="center")
+    c.text((XB, 3.55), "before", pos="center")
+    c.text((XA, 3.55), "after", pos="center")
     c.label((7.9, 3.55), r"K_\text{rel}\ \text{after}", pos="center")
-    c.text((3.0, -0.65), "v in m/s", pos="center", color="mutedtext")
+    c.text((3.0, -0.65), r"$v$ in m/s", pos="center", color="mutedtext")

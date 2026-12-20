@@ -20,7 +20,7 @@ Newton's cradle, the desk toy of @fig:newtons-cradle, shows the elastic collisio
 Newton's cradle. (a) One ball swings in and one ball swings out at the other end. (b) Two balls in, two balls out. (c) What momentum would allow but energy forbids: one ball out at twice the speed. Its kinetic energy would be twice that of the two balls that came in.
 :::
 
-The reduced mass is everywhere in the physics of molecules and atoms. The vibration of a molecule of two atoms has the frequency $\sqrt{k/\mu}$ for the stiffness $k$ of its bond. So the same molecule with a heavier isotope vibrates more slowly, and its lines in the infrared move. The lines of deuterium in @exr:deuterium-line are another example.
+The reduced mass is everywhere in the physics of molecules and atoms. The vibration of a molecule of two atoms has the angular frequency $\sqrt{k/\mu}$ for the stiffness $k$ of its bond. So the same molecule with a heavier isotope vibrates more slowly, and its lines in the infrared move. The lines of deuterium in @exr:deuterium-line are another example.
 
 ## Where it goes
 

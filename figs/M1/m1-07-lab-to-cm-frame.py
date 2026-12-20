@@ -20,7 +20,7 @@ ALT = ("Two rows of drawings of two carts, before and after the collision. Top r
        "frame of the centre of mass: before, the carts move toward each other at 1.0 and 2.0; after, they move apart "
        "at 1.0 and 2.0. The marker of the centre of mass is at rest.")
 
-K = 0.32
+K = 0.30
 
 
 def cm_mark(c, p):
@@ -29,14 +29,14 @@ def cm_mark(c, p):
     c.segment((p[0], p[1] - 0.09), (p[0], p[1] + 0.09), color="ink", width=style.CTRL)
 
 
-@figure("m1-07-lab-to-cm-frame", size=(FULL, 2.8), alt=ALT)
+@figure("m1-07-lab-to-cm-frame", size=(FULL, 3.2), alt=ALT)
 def frames(c):
     rows = ((2.4, LAB, VCM, "lab frame"), (0.0, CM, 0.0, "CM frame"))
     for y, (vi, vf), vcm, name in rows:
-        c.text((-0.5, y + 0.35), name, pos="left")
-        for x0, (u1, u2) in ((0.0, vi), (4.6, vf)):
-            ground(c, x0 - 0.3, x0 + 3.9, y)
-            x1, x2 = x0 + 0.6, x0 + 2.4
+        c.text((-0.1, y + 1.4), name, pos="right")   # a title over the row, so that the vi words fit the width
+        for x0, (u1, u2) in ((0.0, vi), (4.0, vf)):
+            ground(c, x0, x0 + 3.6, y)
+            x1, x2 = x0 + 0.6, x0 + 2.3
             cart(c, x1, y, w=0.8, label=r"2\ \mathrm{kg}", fill=tint("accent", 0.8))
             cart(c, x2, y, w=0.6, label=r"1\ \mathrm{kg}")
             vel(c, (x1, y + 0.75), u1, K, label=rf"{u1:.1f}", pos="above")
@@ -45,6 +45,6 @@ def frames(c):
             cm_mark(c, (xc, y - 0.35))
             vel(c, (xc + 0.15, y - 0.35), vcm, K, label=rf"{vcm:.1f}" if vcm else None, pos="right",
                 color="ink", rest="")
-    c.text((1.6, 3.95), "before", pos="center")
-    c.text((6.2, 3.95), "after", pos="center")
-    c.text((8.6, 3.95), "v in m/s", pos="right", color="mutedtext")
+    c.text((1.8, 4.4), "before", pos="center")
+    c.text((5.8, 4.4), "after", pos="center")
+    c.text((7.6, -0.35), r"$v$ in m/s", pos="left", color="mutedtext")

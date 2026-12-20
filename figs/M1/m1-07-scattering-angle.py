@@ -43,4 +43,4 @@ def scattering(c):
     c.label(f(0.04, TMAX), rf"\theta_\text{{max}} = {TMAX:.1f}^\circ", pos="above right", gap=1.5)
     for q, name, col, x, y in RATIOS:
         f.curve(lambda b, q=q: theta1(b, q), 0, 1, color=col, n=400)
-        c.label(f(x, theta1(x, q) if y is None else y), rf"m_1/m_2 = {name}", pos="above right", color=col, gap=2)
+        c.label(f(x, theta1(x, q) if y is None else y), rf"m_1/m_2 = {name}", pos="above right", color=col, gap=2, halo=True)
