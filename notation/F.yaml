@@ -1,0 +1,267 @@
+# The notation of shelf F, Foundations and methods (docs/content-format.md, section 1, and docs/plan/40-the-chapter.md).
+#
+# Each symbol has the fields of notation/M.yaml and notation/E.yaml: latex, macro, meaning (in the words of the name of
+# its entry in quantities.yaml), concept (an id of concepts/F.yaml, or ""), volume (the volume and the chapter folder
+# where the symbol is first used) and local (true when the meaning holds only in that chapter).
+#
+# The source of the F3 entries is the notation table of docs/plan/volumes/F3.md. The quantities of each chapter go into
+# quantities.yaml in the pull request of the chapter, with these meanings. T is a temperature in the shelf and a period
+# in F3 chapter 14 only; I is a moment of inertia and an electric current in F3 chapter 10 only.
+
+conventions:
+  - Vectors are bold upright, unit vectors have a hat, and components have indices. The unit vectors of the axes are x-hat, y-hat and z-hat, so that i stays the square root of -1.
+  - Matrices are sans-serif capitals, and column vectors are bold lowercase letters.
+  - The cross product follows the right-hand rule. The normal of a closed surface points out. The normal of an open surface and the direction around its edge go together by the right-hand rule.
+  - Spherical coordinates are (r, theta, phi) with theta from the +z axis, as ISO 80000-2. Cylindrical coordinates are (s, phi, z), so that rho stays a density.
+  - An oscillating quantity is the real part of a complex quantity with exp(i omega t). The text writes i for the square root of -1.
+  - The d of a derivative or an integral is upright, and a dot is a derivative by time.
+  - Numbers use SI units with a space between the number and the unit. A constant comes from constants.yaml.
+
+symbols:
+  # F3 Mathematical Methods for Physics I
+  - latex: '\mathbf{r}'
+    macro: ""
+    meaning: position vector; distance from a centre
+    concept: ""
+    volume: F3/01-vectors-complex
+    local: false
+  - latex: '\mathbf{F}'
+    macro: ""
+    meaning: force
+    concept: ""
+    volume: F3/01-vectors-complex
+    local: false
+  - latex: '\boldsymbol{\tau}'
+    macro: ""
+    meaning: torque
+    concept: ""
+    volume: F3/01-vectors-complex
+    local: false
+  - latex: 'i'
+    macro: ""
+    meaning: imaginary unit
+    concept: ""
+    volume: F3/01-vectors-complex
+    local: false
+  - latex: 'z'
+    macro: ""
+    meaning: complex number
+    concept: ""
+    volume: F3/01-vectors-complex
+    local: true
+  - latex: '\varepsilon'
+    macro: ""
+    meaning: small parameter of an expansion
+    concept: small-parameter
+    volume: F3/02-series
+    local: false
+  - latex: 'R_n'
+    macro: ""
+    meaning: remainder of a Taylor series
+    concept: ""
+    volume: F3/02-series
+    local: false
+  - latex: '\theta_0'
+    macro: ""
+    meaning: amplitude of a pendulum
+    concept: ""
+    volume: F3/02-series
+    local: true
+  - latex: 'W'
+    macro: ""
+    meaning: work
+    concept: ""
+    volume: F3/03-integrals
+    local: false
+  - latex: '\lambda'
+    macro: ""
+    meaning: mass per unit length
+    concept: ""
+    volume: F3/03-integrals
+    local: false
+  - latex: '\sigma'
+    macro: ""
+    meaning: mass per unit area
+    concept: ""
+    volume: F3/04-multiple-integrals
+    local: false
+  - latex: '\rho'
+    macro: ""
+    meaning: density
+    concept: ""
+    volume: F3/03-integrals
+    local: false
+  - latex: 'I'
+    macro: ""
+    meaning: moment of inertia
+    concept: ""
+    volume: F3/04-multiple-integrals
+    local: false
+  - latex: 's'
+    macro: ""
+    meaning: distance from the z axis
+    concept: ""
+    volume: F3/04-multiple-integrals
+    local: false
+  - latex: '\varphi'
+    macro: ""
+    meaning: azimuth angle
+    concept: ""
+    volume: F3/04-multiple-integrals
+    local: false
+  - latex: '\theta'
+    macro: ""
+    meaning: polar angle from the z axis
+    concept: ""
+    volume: F3/04-multiple-integrals
+    local: false
+  - latex: 'J'
+    macro: ""
+    meaning: Jacobian determinant
+    concept: ""
+    volume: F3/04-multiple-integrals
+    local: false
+  - latex: 'T'
+    macro: ""
+    meaning: temperature
+    concept: scalar-field
+    volume: F3/05-gradient
+    local: false
+  - latex: 'p'
+    macro: ""
+    meaning: pressure
+    concept: scalar-field
+    volume: F3/05-gradient
+    local: false
+  - latex: 'h'
+    macro: ""
+    meaning: height
+    concept: ""
+    volume: F3/05-gradient
+    local: false
+  - latex: '\mathbf{v}'
+    macro: ""
+    meaning: velocity
+    concept: ""
+    volume: F3/06-divergence-curl
+    local: false
+  - latex: '\Phi'
+    macro: ""
+    meaning: flux of a field
+    concept: field-flux
+    volume: F3/07-line-surface
+    local: false
+  - latex: '\Gamma'
+    macro: ""
+    meaning: circulation of a field
+    concept: field-circulation
+    volume: F3/07-line-surface
+    local: false
+  - latex: 'U'
+    macro: ""
+    meaning: potential energy
+    concept: force-from-potential
+    volume: F3/07-line-surface
+    local: false
+  - latex: 'h_1'
+    macro: ""
+    meaning: scale factor of a coordinate
+    concept: ""
+    volume: F3/09-curvilinear
+    local: false
+  - latex: '\mathsf{K}'
+    macro: ""
+    meaning: stiffness matrix
+    concept: ""
+    volume: F3/11-eigenvalues
+    local: false
+  - latex: '\mathsf{M}'
+    macro: ""
+    meaning: mass matrix
+    concept: ""
+    volume: F3/11-eigenvalues
+    local: false
+  - latex: '\lambda'
+    macro: ""
+    meaning: eigenvalue
+    concept: ""
+    volume: F3/11-eigenvalues
+    local: true
+  - latex: 'I'
+    macro: ""
+    meaning: electric current
+    concept: loop-current-method
+    volume: F3/10-matrices
+    local: true
+  - latex: '\tau'
+    macro: ""
+    meaning: time constant
+    concept: exponential-relaxation
+    volume: F3/12-first-order
+    local: false
+  - latex: 'T_\mathrm{a}'
+    macro: ""
+    meaning: temperature of the surroundings
+    concept: newtons-law-of-cooling
+    volume: F3/12-first-order
+    local: false
+  - latex: 't_{1/2}'
+    macro: ""
+    meaning: half-life
+    concept: exponential-relaxation
+    volume: F3/12-first-order
+    local: false
+  - latex: 'R'
+    macro: ""
+    meaning: resistance
+    concept: ""
+    volume: F3/12-first-order
+    local: false
+  - latex: 'C'
+    macro: ""
+    meaning: capacitance
+    concept: ""
+    volume: F3/12-first-order
+    local: false
+  - latex: 'L'
+    macro: ""
+    meaning: inductance
+    concept: ""
+    volume: F3/13-second-order
+    local: true
+  - latex: '\omega_0'
+    macro: ""
+    meaning: natural angular frequency
+    concept: ""
+    volume: F3/13-second-order
+    local: false
+  - latex: '\gamma'
+    macro: ""
+    meaning: damping rate
+    concept: transient-response
+    volume: F3/13-second-order
+    local: false
+  - latex: 'Q'
+    macro: ""
+    meaning: quality factor
+    concept: resonance-curve
+    volume: F3/13-second-order
+    local: false
+  - latex: 'T'
+    macro: ""
+    meaning: period
+    concept: ""
+    volume: F3/14-fourier-series
+    local: true
+  - latex: 'a_n'
+    macro: ""
+    meaning: Fourier coefficient of the cosine of order n
+    concept: harmonic-amplitude
+    volume: F3/14-fourier-series
+    local: false
+  - latex: 'b_n'
+    macro: ""
+    meaning: Fourier coefficient of the sine of order n
+    concept: harmonic-amplitude
+    volume: F3/14-fourier-series
+    local: false
