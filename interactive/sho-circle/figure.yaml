@@ -1,0 +1,81 @@
+# M2, chapter 1, fig:sho-circle. The circle of reference and the shadow that draws x(t). The reader sets the
+# amplitude A, the angular frequency omega0, the phase constant phi and the time t. At the start values, 2.0 cm,
+# 1.0 rad/s, 0 and 0.87 s, the point P is at 49.8 degrees, the picture of figs/M2/m2-01-circle.py.
+inputs:
+  - key: A
+    label:
+      en: "Amplitude, <var>A</var> (cm)"
+      vi: "Biên độ, <var>A</var> (cm)"
+    min: 1
+    max: 2.5
+    step: 0.1
+    start: 2
+  - key: w
+    label:
+      en: "Angular frequency, <var>ω</var><sub>0</sub> (rad/s)"
+      vi: "Tần số góc, <var>ω</var><sub>0</sub> (rad/s)"
+    min: 0.5
+    max: 1.2
+    step: 0.05
+    start: 1
+  - key: phi
+    label:
+      en: "Phase constant, <var>φ</var> (°)"
+      vi: "Pha ban đầu, <var>φ</var> (°)"
+    min: -180
+    max: 180
+    step: 5
+    start: 0
+  - key: t
+    label:
+      en: "Time, <var>t</var> (s)"
+      vi: "Thời gian, <var>t</var> (s)"
+    min: 0
+    max: 10
+    step: 0.01
+    start: 0.87
+readout:
+  - key: th
+    label: "<var>ω</var><sub>0</sub><var>t</var> − <var>φ</var>"
+    unit: "°"
+    digits: 0
+  - key: x
+    label: "<var>x</var>"
+    unit: "cm"
+    digits: 2
+  - key: xd
+    label: "<var>ẋ</var>"
+    unit: "cm/s"
+    digits: 2
+  - key: xdd
+    label: "<var>ẍ</var>"
+    unit: "cm/s²"
+    digits: 2
+  - key: T
+    label: "<var>T</var>"
+    unit: "s"
+    digits: 2
+say:
+  in:
+    en: "The shadow is {xa} cm from the centre and moves toward it at {sp} cm/s. It speeds up, because its acceleration points to the centre."
+    vi: "Hình chiếu cách tâm {xa} cm và đi về phía tâm với tốc độ {sp} cm/s. Nó nhanh dần, vì gia tốc của nó hướng về tâm."
+  out:
+    en: "The shadow is {xa} cm from the centre and moves away from it at {sp} cm/s. It slows down, because its acceleration points back to the centre."
+    vi: "Hình chiếu cách tâm {xa} cm và đi ra xa tâm với tốc độ {sp} cm/s. Nó chậm dần, vì gia tốc của nó hướng về tâm."
+  turn:
+    en: "The shadow is at a turning point, {xa} cm from the centre. It stops for an instant, and its acceleration is largest there, {aa} cm/s² toward the centre."
+    vi: "Hình chiếu ở một điểm quay lui, cách tâm {xa} cm. Nó dừng lại trong một khoảnh khắc, và gia tốc của nó lớn nhất tại đó, {aa} cm/s² hướng về tâm."
+  middle:
+    en: "The shadow passes the centre at {sp} cm/s, its largest speed. Its acceleration is zero there."
+    vi: "Hình chiếu đi qua tâm với tốc độ {sp} cm/s, tốc độ lớn nhất của nó. Gia tốc của nó bằng không tại đó."
+# The text: P has the speed A omega0 and the acceleration A omega0^2 toward the centre, and the shadow has their x
+# parts, x' = -A omega0 sin(omega0 t - phi) and x'' = -omega0^2 x (@eq:sho-velocity); T = 2 pi/omega0.
+checks:
+  - in: {A: 2, w: 1, phi: 0, t: 0.87}
+    out: {th: 49.84732817638162, x: 1.2896530944800024, xd: -1.5286578740510102, xdd: -1.2896530944800024, T: 6.283185307179586, say: in}
+  - in: {A: 2, w: 1, phi: 0, t: 0}
+    out: {th: 0, x: 2, xdd: -2, aa: 2, say: turn}
+  - in: {A: 2.5, w: 1.2, phi: 90, t: 0}
+    out: {th: 270, xd: 3, sp: 3, say: middle}
+  - in: {A: 2, w: 0.5, phi: 0, t: 0}
+    out: {T: 12.566370614359172, xdd: -0.5}

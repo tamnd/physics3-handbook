@@ -1,0 +1,41 @@
+# M2, chapter 3, fig:rsn-walkers. The phases of the sideways pushes of 40 walkers as dots on a circle, after the idea
+# of the model of Strogatz and coworkers. The reader sets the size N of the crowd. Panel (a), grey, is panel (a) of the
+# still picture, figs/M2/m2-03-walkers.py; panel (b) is the live crowd, and at the start value, N = 200, it is panel
+# (b) of the still picture. The numbers only show the idea (figure.js says how the phases are made).
+inputs:
+  - key: N
+    label:
+      en: "Walkers on the span, <var>N</var>"
+      vi: "Số người đi bộ trên nhịp cầu, <var>N</var>"
+    min: 40
+    max: 400
+    step: 5
+    start: 200
+readout:
+  - key: R
+    label: "<var>R</var>"
+    unit: ""
+    digits: 2
+  - key: push
+    label:
+      en: "pushes in step, <var>N</var><var>R</var>"
+      vi: "lực đẩy cùng pha, <var>N</var><var>R</var>"
+    unit: ""
+    digits: 0
+say:
+  still:
+    en: "Below the critical crowd of {Nc} walkers the deck does not sway, and each walker steps at its own pace. The phases spread round the circle, so the pushes nearly cancel and the mean arrow is short."
+    vi: "Dưới đám đông tới hạn {Nc} người, mặt cầu không lắc, và mỗi người bước theo nhịp riêng. Các pha trải khắp vòng tròn, nên các lực đẩy gần như triệt tiêu nhau và mũi tên trung bình ngắn."
+  step:
+    en: "Above the critical crowd of {Nc} walkers the sway pulls the walkers toward the phase of the deck. The mean arrow grows, and the crowd pushes as {push} walkers in step would push, which makes the sway larger."
+    vi: "Trên đám đông tới hạn {Nc} người, độ lắc kéo các người đi bộ về phía pha của mặt cầu. Mũi tên trung bình dài ra, và đám đông đẩy như {push} người cùng bước, làm độ lắc lớn hơn."
+# The caption and the still program: a crowd on a still deck has R = 0.21, and a large crowd on a swaying deck has
+# R = 0.79 (fig:rsn-walkers). The phases in figure.js are those of the still program to 6 decimals, so R matches its
+# values to about 1e-7.
+checks:
+  - in: {N: 200}
+    out: {R: 0.786724178124743, push: 157.34483562494862, say: step}
+  - in: {N: 100}
+    out: {R: 0.21257996510116933, say: still}
+  - in: {N: 400}
+    out: {R: 0.9824249455049766}

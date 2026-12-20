@@ -1,0 +1,53 @@
+# M2, chapter 2, fig:dmp-q-slice. The energy at the start of each of eight cycles of a damped oscillator released
+# from rest, and the slice that each cycle loses. The reader sets the quality factor Q and the cycle n whose loss is
+# marked. At the start values, Q = 50 and n = 7, the picture is the still one, figs/M2/m2-02-q-slice.py.
+inputs:
+  - key: Q
+    label:
+      en: "Quality factor, <var>Q</var>"
+      vi: "Hệ số phẩm chất, <var>Q</var>"
+    min: 1
+    max: 100
+    step: 1
+    start: 50
+  - key: n
+    label:
+      en: "Cycle, <var>n</var>"
+      vi: "Chu kì, <var>n</var>"
+    min: 0
+    max: 7
+    step: 1
+    start: 7
+readout:
+  - key: frac
+    label: "Δ<var>E</var>/<var>E</var>"
+    unit: ""
+    digits: 3
+  - key: q2
+    label: "2π/<var>Q</var>"
+    unit: ""
+    digits: 3
+  - key: ratio
+    label: "2π<var>E</var>/Δ<var>E</var>"
+    unit: ""
+    digits: 1
+  - key: en
+    label: "<var>E</var><sub><var>n</var></sub>/<var>E</var><sub>0</sub>"
+    unit: ""
+    digits: 3
+say:
+  close:
+    en: "Each cycle loses the same fraction of its energy, {frac}. Two pi times the energy over the loss is {ratio}, close to the quality factor, {q}."
+    vi: "Mỗi chu kì mất cùng một phần năng lượng, {frac}. Hai pi nhân năng lượng chia cho phần mất đi là {ratio}, gần với hệ số phẩm chất, {q}."
+  far:
+    en: "Each cycle loses the same fraction of its energy, {frac}. Two pi times the energy over the loss is {ratio}, but the quality factor is {q}. The rule holds only when a cycle loses a small part of the energy."
+    vi: "Mỗi chu kì mất cùng một phần năng lượng, {frac}. Hai pi nhân năng lượng chia cho phần mất đi là {ratio}, nhưng hệ số phẩm chất là {q}. Quy tắc chỉ đúng khi mỗi chu kì mất một phần nhỏ năng lượng."
+# The caption: Q = 50 gives Delta E/E = 0.118 in every cycle, close to 2 pi/Q = 0.126. The text: 2 pi E/Delta E is
+# larger than Q by about pi (53.2 at Q = 50).
+checks:
+  - in: {Q: 50, n: 7}
+    out: {frac: 0.11809416331265288, q2: 0.12566370614359174, ratio: 53.204875930615884, en: 0.41491154394075, q: 50, say: close}
+  - in: {Q: 100, n: 3}
+    out: {frac: 0.06089937015773661, q2: 0.06283185307179587, ratio: 103.17323957383121, en: 0.8282022298624406, say: close}
+  - in: {Q: 2, n: 1}
+    out: {frac: 0.9610167394156905, ratio: 6.538060212145562, en: 0.038983260584309475, say: far}

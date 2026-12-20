@@ -1,0 +1,58 @@
+# M2, chapter 4, fig:cpl-avoided-crossing. The two normal frequencies of two coupled oscillators against the tuning
+# Omega_b/Omega_a (@eq:cpl-avoided). The reader tunes oscillator b through oscillator a and sets the coupling; the
+# two frequencies come close and do not cross, and the panel at the right shows the shape of each mode. At the start
+# values (tuning 1, Omega_c^2 = 0.02 Omega_a^2) the red curves are the curves of the still picture,
+# figs/M2/m2-04-avoided-crossing.py.
+inputs:
+  - key: r
+    label:
+      en: "Tuning of oscillator b, <var>Ω</var><sub>b</sub>/<var>Ω</var><sub>a</sub>"
+      vi: "Độ chỉnh của dao động tử b, <var>Ω</var><sub>b</sub>/<var>Ω</var><sub>a</sub>"
+    min: 0.6
+    max: 1.4
+    step: 0.01
+    start: 1
+  - key: c2
+    label:
+      en: "Coupling, <var>Ω</var><sub>c</sub><sup>2</sup>/<var>Ω</var><sub>a</sub><sup>2</sup>"
+      vi: "Liên kết, <var>Ω</var><sub>c</sub><sup>2</sup>/<var>Ω</var><sub>a</sub><sup>2</sup>"
+    min: 0
+    max: 0.1
+    step: 0.005
+    start: 0.02
+readout:
+  - key: wp
+    label: "<var>ω</var><sub>+</sub>/<var>Ω</var><sub>a</sub>"
+    unit: ""
+    digits: 4
+  - key: wm
+    label: "<var>ω</var><sub>−</sub>/<var>Ω</var><sub>a</sub>"
+    unit: ""
+    digits: 4
+  - key: gap2
+    label: "(<var>ω</var><sub>+</sub><sup>2</sup> − <var>ω</var><sub>−</sub><sup>2</sup>)/<var>Ω</var><sub>a</sub><sup>2</sup>"
+    unit: ""
+    digits: 4
+say:
+  cross:
+    en: "The two oscillators are tuned the same, and the two curves come closest. Each mode moves the two oscillators by the same amount, in the same direction in the lower mode and in opposite directions in the upper mode."
+    vi: "Hai dao động tử được chỉnh giống nhau, và hai đường cong đến gần nhau nhất. Mỗi mode làm hai dao động tử chuyển động như nhau, cùng chiều trong mode thấp và ngược chiều trong mode cao."
+  apart:
+    en: "Oscillator {lower} has the lower frequency. Oscillator a has {am} percent of the energy of the lower mode and {ap} percent of the upper mode, so far from the crossing each mode is almost one oscillator by itself."
+    vi: "Dao động tử {lower} có tần số thấp hơn. Dao động tử a có {am} phần trăm năng lượng của mode thấp và {ap} phần trăm của mode cao, nên ở xa chỗ giao cắt mỗi mode gần như chỉ là một dao động tử."
+  none:
+    en: "With no coupling, the two frequencies are those of the two oscillators by themselves, and the two lines cross where the tuning is 1."
+    vi: "Khi không có liên kết, hai tần số là tần số của từng dao động tử, và hai đường thẳng cắt nhau tại độ chỉnh 1."
+# The text: at the crossing the gap between omega_+^2 and omega_-^2 is smallest, 2 Omega_c^2 (0.04 for the caption's
+# Omega_c^2 = 0.02 Omega_a^2), and each mode is shared equally. The still picture draws the shapes at 0.7, 1.0 and 1.3.
+checks:
+  - in: {r: 1, c2: 0.02}
+    out: {wp: 1.0099504938362078, wm: 0.9899494936611666, gap2: 0.04, am: 50, ap: 50, say: cross}
+  - in: {r: 0.7, c2: 0.02}
+    out: {wp: 1.0003914789963844, wm: 0.699440411151248, am: 0.1530811093724272, ap: 99.8469188906275, lower: b, say: apart}
+  - in: {r: 1.3, c2: 0.02}
+    out: {wp: 1.300222759342625, wm: 0.9997103460940328, am: 99.91619520612504, ap: 0.08380479387499873, lower: a}
+  - in: {r: 1, c2: 0.1}
+    out: {gap2: 0.2, am: 50}
+  - in: {r: 1.2, c2: 0}
+    out: {wp: 1.2, wm: 1, say: none}

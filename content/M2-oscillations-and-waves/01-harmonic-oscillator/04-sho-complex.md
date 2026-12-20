@@ -63,7 +63,7 @@ Write $x(t) = 3\cos\omega t + 4\sin\omega t$, in centimetres, as one cosine $A\c
 :::
 
 ::: figure fig:sho-complex-sum {fig=m2-01-complex-sum width=1 interactive=sho-complex-sum}
-(a) The complex amplitudes $\tilde{x}_1 = 3$ and $\tilde{x}_2 = -4i$, and their sum, drawn tip to tail. (b) The two oscillations and their sum against the phase $\omega t$. The sum crosses zero where neither part does. On the site, the reader drags the two arrows; they turn together, and the sum arrow and its shadow follow.
+(a) The complex amplitudes $\tilde{x}_1 = 3$ and $\tilde{x}_2 = -4i$, and their sum, drawn tip to tail. (b) The two oscillations and their sum against the phase $\omega t$. The sum crosses zero where neither part does. On the site, the reader sets the size and the angle of each arrow and the phase $\omega t$ with sliders; the arrows turn together, and the sum arrow and its shadow follow.
 :::
 
 Oscillations with different frequencies do not add to one oscillation. Their arrows turn at different rates, so the sum arrow changes its size as the angle between them changes. Chapter 4 hears this as beats.

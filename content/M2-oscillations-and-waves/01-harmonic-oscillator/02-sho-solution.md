@@ -72,7 +72,7 @@ The phase plane of the block of the example: the velocity against the position. 
 Let a point $P$ move counterclockwise on a circle of radius $A$ with the constant angular velocity $\omega_0$, and let its angle from the $x$ axis be $\omega_0 t - \varphi$. The shadow of $P$ on the $x$ axis is at $x = A\cos(\omega_0 t - \varphi)$, which is @eq:sho-solution. This circle is the **circle of reference** of the motion (@fig:sho-circle). The oscillator moves as the shadow of a point on a circle.
 
 ::: figure fig:sho-circle {fig=m2-01-circle width=1 interactive=sho-circle}
-(a) The point $P$ turns on the circle of reference at the angular velocity $\omega_0$, and its shadow $Q$ moves on the $x$ axis. The arrows at $P$ are its velocity and its acceleration; the arrows at $Q$ are their parts along $x$. (b) The position of the shadow against time. On the site, the reader sets $A$, $\omega_0$ and $\varphi$ with sliders and watches the shadow draw the curve.
+(a) The point $P$ turns on the circle of reference at the angular velocity $\omega_0$, and its shadow $Q$ moves on the $x$ axis. The arrows at $P$ are its velocity and its acceleration; the arrows at $Q$ are their parts along $x$. (b) The position of the shadow against time. On the site, the reader sets $A$, $\omega_0$ and $\varphi$ with sliders, and moves the time with a fourth slider to watch the shadow draw the curve.
 :::
 
 The circle gives the velocity and the acceleration with no calculus. The point $P$ has the speed $A\omega_0$, along the tangent of the circle. Its acceleration is the [centripetal acceleration]{.idx} of M1 Chapter 2, $A\omega_0^2$, toward the centre (@eq:centripetal-acceleration). The shadow has the $x$ parts of both:

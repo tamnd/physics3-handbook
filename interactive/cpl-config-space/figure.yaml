@@ -1,0 +1,78 @@
+# M2, chapter 4, fig:cpl-config-space. The blocks of ex:cpl-modes start at rest at x1 = x10 and x2 = x20; the reader
+# sets the start and the time, and the point (x1, x2) draws its path in the plane, with the axes of the two modes. At
+# the start values (2 cm, 0, 1.7 s) the red path is panel (a) of the still picture, figs/M2/m2-04-config-space.py,
+# and the grey path over 20 s is panel (b).
+inputs:
+  - key: x10
+    label:
+      en: "Start of block 1, <var>x</var><sub>1</sub>(0)"
+      vi: "Vị trí đầu của vật 1, <var>x</var><sub>1</sub>(0)"
+    min: -2
+    max: 2
+    step: 0.1
+    start: 2
+  - key: x20
+    label:
+      en: "Start of block 2, <var>x</var><sub>2</sub>(0)"
+      vi: "Vị trí đầu của vật 2, <var>x</var><sub>2</sub>(0)"
+    min: -2
+    max: 2
+    step: 0.1
+    start: 0
+  - key: t
+    label:
+      en: "Time, <var>t</var>"
+      vi: "Thời gian, <var>t</var>"
+    min: 0
+    max: 20
+    step: 0.05
+    start: 1.7
+readout:
+  - key: q10
+    label: "<var>q</var><sub>1</sub>(0)"
+    unit: "cm"
+    digits: 1
+  - key: q20
+    label: "<var>q</var><sub>2</sub>(0)"
+    unit: "cm"
+    digits: 1
+  - key: t
+    label: "<var>t</var>"
+    unit: "s"
+    digits: 2
+  - key: x1
+    label: "<var>x</var><sub>1</sub>"
+    unit: "cm"
+    digits: 2
+  - key: x2
+    label: "<var>x</var><sub>2</sub>"
+    unit: "cm"
+    digits: 2
+say:
+  mix:
+    en: "The start is a sum of mode 1, with the normal coordinate {q10} cm, and mode 2, with {q20} cm. Along each turned axis the point swings with the frequency of its own mode, so the path fills the dashed rectangle."
+    vi: "Trạng thái đầu là tổng của mode 1, với tọa độ chuẩn {q10} cm, và mode 2, với {q20} cm. Dọc theo mỗi trục xoay, điểm dao động với tần số của mode của nó, nên đường đi lấp đầy hình chữ nhật nét đứt."
+  mode1:
+    en: "The start lies on the axis of mode 1. The point swings on that line with the frequency of mode 1, and the path covers no area."
+    vi: "Trạng thái đầu nằm trên trục của mode 1. Điểm dao động trên đường thẳng đó với tần số của mode 1, và đường đi không phủ một diện tích nào."
+  mode2:
+    en: "The start lies on the axis of mode 2. The point swings on that line with the frequency of mode 2, and the path covers no area."
+    vi: "Trạng thái đầu nằm trên trục của mode 2. Điểm dao động trên đường thẳng đó với tần số của mode 2, và đường đi không phủ một diện tích nào."
+  rest:
+    en: "Both blocks start at zero and at rest, so the point stays at the origin."
+    vi: "Cả hai vật bắt đầu ở vị trí không và đứng yên, nên điểm đứng yên ở gốc tọa độ."
+# The caption: block 1 starts at 2 cm and block 2 at zero, so q1 = q2 = 2 cm, and the path fills the square
+# |q1| <= 2 cm, |q2| <= 2 cm; panel (a) ends at 1.7 s and panel (b) at 20 s.
+checks:
+  - in: {x10: 2, x20: 0, t: 1.7}
+    out: {q10: 2, q20: 2, x1: 0.025779323703500667, x2: -0.5761059998066945, say: mix}
+  - in: {x10: 2, x20: 0, t: 20}
+    out: {x1: -0.03298577096448596, x2: 1.0073611209784978}
+  - in: {x10: 1, x20: 1, t: 0.5}
+    out: {q20: 0, x1: 0.28366218546322625, x2: 0.28366218546322625, say: mode1}
+  - in: {x10: 1, x20: -1, t: 0.5}
+    out: {q10: 0, x1: 0.9333701257923868, x2: -0.9333701257923868, say: mode2}
+  - in: {x10: -1.5, x20: 0.5, t: 3}
+    out: {q10: -1, q20: -2, x1: 0.5135022375238238, x2: -0.6677536874114078, say: mix}
+  - in: {x10: 0, x20: 0}
+    out: {x1: 0, x2: 0, say: rest}

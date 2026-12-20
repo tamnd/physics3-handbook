@@ -1,0 +1,56 @@
+# M2, chapter 4, fig:cpl-beat-energy. Two pendulums of length 1.00 m joined by a spring of the coupling ratio eps;
+# pendulum 1 starts at 5 cm and pendulum 2 at rest (fig:cpl-beats). The reader sets the coupling and the time, and
+# sees the pendulums, the bars of their energies and of the energy of the spring, and the energies over 85 s. At the
+# start values (eps = 0.05, t = 0) the curves are the curves of the still picture, figs/M2/m2-04-beat-energy.py.
+inputs:
+  - key: eps
+    label:
+      en: "Coupling ratio, <var>ε</var>"
+      vi: "Tỉ số liên kết, <var>ε</var>"
+    min: 0.01
+    max: 0.1
+    step: 0.01
+    start: 0.05
+  - key: t
+    label:
+      en: "Time, <var>t</var>"
+      vi: "Thời gian, <var>t</var>"
+    min: 0
+    max: 85
+    step: 0.1
+    start: 0
+readout:
+  - key: tb
+    label: "<var>T</var><sub>b</sub>"
+    unit: "s"
+    digits: 1
+  - key: e1
+    label: "<var>E</var><sub>1</sub>/<var>E</var>"
+    unit: ""
+    digits: 3
+  - key: e2
+    label: "<var>E</var><sub>2</sub>/<var>E</var>"
+    unit: ""
+    digits: 3
+  - key: es
+    label:
+      en: "spring"
+      vi: "lò xo"
+    unit: ""
+    digits: 3
+say:
+  flow:
+    en: "The energy passes from pendulum 1 to pendulum 2 in half a beat period, {th} s, and comes back in one beat period, {tb} s. The spring holds {smax} percent of the energy at most, at the start."
+    vi: "Năng lượng truyền từ con lắc 1 sang con lắc 2 trong nửa chu kì phách, {th} s, và trở lại sau một chu kì phách, {tb} s. Lò xo giữ nhiều nhất {smax} phần trăm năng lượng, ở lúc đầu."
+# The still picture: eps = 0.05, two beat periods in 85 s, and the spring holds at most k_c/(k + k_c) = 4.8 percent.
+# ex:cpl-pendulums: eps = 0.010 gives omega1 = 3.132 rad/s, omega2 = 3.163 rad/s, T_b = 202 s, and the spring holds
+# one percent at the start. At each instant E1 + E2 + the energy of the spring = E.
+checks:
+  - in: {eps: 0.05, t: 0}
+    out: {tb: 41.1074911170723, e1: 0.9523809523809526, e2: 0, es: 0.04761904761904764, smax: 4.761904761904762, say: flow}
+  - in: {eps: 0.01, t: 0}
+    out: {w1: 3.1315571206669692, w2: 3.1627176604938985, tb: 201.63916742384538, smax: 0.9900990099009901}
+  - in: {eps: 0.05, t: 20.5}
+    out: {e1: 0.0005188496868384816, e2: 0.9973345961651602, sum: 1}
+  - in: {eps: 0.1, t: 40}
+    out: {tb: 21.021602754335223, e1: 0.8739882748457998, e2: 0.10046906816509815, es: 0.025542656989102096, sum: 1}
