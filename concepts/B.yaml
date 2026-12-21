@@ -257,16 +257,6 @@
     en: weather front
   home: B1/11-weather-at-home
   prerequisites: [temperature]
-- id: reaction-distance
-  term:
-    en: reaction distance
-  home: B1/12-safety
-  prerequisites: [velocity]
-- id: stopping-distance
-  term:
-    en: stopping distance
-  home: B1/12-safety
-  prerequisites: [reaction-distance, constant-acceleration]
 - id: crumple-zone
   term:
     en: crumple zone
