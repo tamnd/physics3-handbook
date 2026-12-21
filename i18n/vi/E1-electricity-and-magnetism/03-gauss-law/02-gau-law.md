@@ -1,7 +1,7 @@
 ---
 title: Định luật Gauss
 source: content/E1-electricity-and-magnetism/03-gauss-law/02-gau-law.md
-source_hash: "ce91be8c"
+source_hash: "906c0386"
 translator: agent:e1ch03
 reviewed_by: ""
 ---
