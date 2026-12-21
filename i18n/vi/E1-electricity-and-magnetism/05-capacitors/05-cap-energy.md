@@ -80,7 +80,7 @@ $$ F = \frac{Q^2}{2\varepsilon_0 A} = \frac{(\qty{88.5e-9}{C})^2}{2 \times \cons
 bằng trọng lượng của \qty{4.5}{g}. Lực không đổi khi khoảng cách tăng, nên công của bạn là $\qty{0.0443}{N} \times \qty{1.0e-3}{m} = \qty{44.3}{µJ}$. Lúc đầu năng lượng là $\tfrac12 QV = \qty{44.3}{µJ}$. Ở \qty{2.0}{mm}, điện dung giảm một nửa, nên hiệu điện thế là \qty{2.0}{kV} và năng lượng là \qty{88.5}{µJ}. Năng lượng tăng thêm \qty{44.3}{µJ}, đúng bằng công bạn đã thực hiện.
 :::
 
-Vào những năm 1860, William Thomson dùng lực kéo này để đo hiệu điện thế: điện kế tuyệt đối của ông đo lực tác dụng lên một bản, và $V = d\sqrt{2F/(\varepsilon_0 A)}$ suy ra từ @eq:cap-force.
+Vào những năm 1860, [William Thomson]{.idx key="Thomson, William"} dùng lực kéo này để đo hiệu điện thế: [điện kế tuyệt đối]{.idx} của ông đo lực tác dụng lên một bản, và $V = d\sqrt{2F/(\varepsilon_0 A)}$ suy ra từ @eq:cap-force.
 
 ::: check chk:cap-energy
 1. Một tụ điện \qty{10}{µF} được tích điện đến \qty{12}{V}. Nó chứa bao nhiêu năng lượng? Nguồn điện đã cung cấp bao nhiêu năng lượng?

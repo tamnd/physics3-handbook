@@ -45,7 +45,7 @@ khoảng $\qty{7}{\mu V}$. Điện áp này nhỏ nhưng dễ đo bằng một v
 (a) Sáu kim loại trong từ trường mạnh [@ashcroft1976]. Mỗi cột là $(nq)_\mathrm{Hall}$, giá trị của $nq$ mà điện áp Hall đo được cho, chia cho $-e\,n_\mathrm{val}$, trong đó $n_\mathrm{val}$ là số electron hoá trị trong mỗi mét khối. Mô hình electron tự do cho giá trị 1, và liti và natri ở gần giá trị đó. Với berili, magie, indi và nhôm, cột có giá trị âm: điện áp Hall có dấu của các hạt tải điện dương. (b) Điện áp Hall $V_\mathrm{H} = IB/(net)$ theo $n$, với $I = \qty{1.0}{mA}$, $B = \qty{0.10}{T}$ và $t = \qty{10}{\mu m}$, như trong @ex:mag-hall-sensor. Cảm biến cho $\qty{6.2}{mV}$, còn một lớp đồng cùng kích thước cho $\qty{0.73}{nV}$.
 :::
 
-Trong chất bán dẫn, hiệu ứng Hall là cách tiêu chuẩn để đo các hạt tải điện. Silic có pha một lượng nhỏ phốtpho có các hạt tải điện âm (loại n), và silic có pha một lượng nhỏ bo có các hạt tải điện dương (loại p). Điện áp Hall cho biết là loại nào, và có bao nhiêu hạt tải điện.
+Trong chất bán dẫn, hiệu ứng Hall là cách tiêu chuẩn để đo các hạt tải điện. Silic có pha một lượng nhỏ phốtpho có các hạt tải điện âm ([loại n]{.idx key="chất bán dẫn!loại n"}), và silic có pha một lượng nhỏ bo có các hạt tải điện dương ([loại p]{.idx key="chất bán dẫn!loại p"}). Điện áp Hall cho biết là loại nào, và có bao nhiêu hạt tải điện.
 
 ## Cảm biến Hall
 
