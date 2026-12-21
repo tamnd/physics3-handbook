@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="287.48pt" height="212.47pt" viewBox="0 0 287.48 212.47">
 <!-- figure e1-05-image-lines from figs/E1/e1-05-image-lines.py, function image_lines; fig:cap-image-lines -->
-<metadata id="m3-figure">{"name": "e1-05-image-lines", "source": "figs/E1/e1-05-image-lines.py", "function": "image_lines", "labels": ["fig:cap-image-lines"], "sha256": "9b7dcfe79c663dd6620f11cc28dafe3c2ab0c39b06eba3facd4251f29d3427b5", "alt": "A positive charge q at the height a above a horizontal metal plane. Its field lines leave it in all directions; the ones that go up curve round and come down, and all of them end on the plane at right angles. Minus signs on the plane are closest together directly below the charge. Below the plane, inside the tinted metal, a dashed image charge minus q sits at the depth a, and the field lines go on to it as dashed grey curves."}</metadata>
+<metadata id="m3-figure">{"name": "e1-05-image-lines", "source": "figs/E1/e1-05-image-lines.py", "function": "image_lines", "labels": ["fig:cap-image-lines"], "sha256": "8e62e684afbecc2dbc29b04d1f6d3dd849d1fe325b147ed5f45dc5e9ef8115cc", "alt": "A positive charge q at the height a above a horizontal metal plane. Its field lines leave it in all directions; the ones that go up curve round and come down, and all of them end on the plane at right angles. Minus signs on the plane are closest together directly below the charge. Below the plane, inside the tinted metal, a dashed image charge minus q sits at the depth a, and the field lines go on to it as dashed grey curves."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -205,25 +205,25 @@
 <g fill="#a1381b">
 <use xlink:href="#glyph-1-0" x="140.891" y="83.819"/>
 </g>
-<path fill="#ffffff" fill-opacity="0.85" d="M 157.12 66.52 L 151.96 66.52 C 151.41 66.52 150.96 66.96 150.96 67.51 L 150.96 74.62 C 150.96 75.17 151.41 75.61 151.96 75.61 L 157.12 75.61 C 157.66 75.61 158.11 75.17 158.11 74.62 L 158.11 67.51 C 158.11 66.96 157.66 66.52 157.12 66.52 Z M 157.12 66.52 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 163.66 60.49 L 158.5 60.49 C 157.95 60.49 157.51 60.94 157.51 61.48 L 157.51 68.6 C 157.51 69.14 157.95 69.59 158.5 69.59 L 163.66 69.59 C 164.21 69.59 164.66 69.14 164.66 68.6 L 164.66 61.48 C 164.66 60.94 164.21 60.49 163.66 60.49 Z M 163.66 60.49 "/>
 <g fill="#a1381b">
-<use xlink:href="#glyph-0-1" x="152.452" y="71.996"/>
+<use xlink:href="#glyph-0-1" x="159" y="65.971"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-1-1" x="140.891" y="170.909"/>
 </g>
-<path fill="#ffffff" fill-opacity="0.85" d="M 165.66 165.23 L 154.7 165.23 C 154.15 165.23 153.7 165.67 153.7 166.22 L 153.7 173.33 C 153.7 173.88 154.15 174.32 154.7 174.32 L 165.66 174.32 C 166.2 174.32 166.65 173.88 166.65 173.33 L 166.65 166.22 C 166.65 165.67 166.2 165.23 165.66 165.23 Z M 165.66 165.23 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 177.14 165.23 L 166.18 165.23 C 165.63 165.23 165.19 165.67 165.19 166.22 L 165.19 173.33 C 165.19 173.88 165.63 174.32 166.18 174.32 L 177.14 174.32 C 177.69 174.32 178.13 173.88 178.13 173.33 L 178.13 166.22 C 178.13 165.67 177.69 165.23 177.14 165.23 Z M 177.14 165.23 "/>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-0" x="155.195" y="170.706"/>
-<use xlink:href="#glyph-0-1" x="160.991" y="170.706"/>
+<use xlink:href="#glyph-0-0" x="166.677" y="170.706"/>
+<use xlink:href="#glyph-0-1" x="172.473" y="170.706"/>
 </g>
-<path fill="#ffffff" fill-opacity="0.85" d="M 119.85 100.28 L 114.8 100.28 C 114.25 100.28 113.8 100.73 113.8 101.27 L 113.8 106.29 C 113.8 106.83 114.25 107.28 114.8 107.28 L 119.85 107.28 C 120.4 107.28 120.84 106.83 120.84 106.29 L 120.84 101.27 C 120.84 100.73 120.4 100.28 119.85 100.28 Z M 119.85 100.28 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 119.85 109.07 L 114.8 109.07 C 114.25 109.07 113.8 109.52 113.8 110.07 L 113.8 115.08 C 113.8 115.62 114.25 116.07 114.8 116.07 L 119.85 116.07 C 120.4 116.07 120.84 115.62 120.84 115.08 L 120.84 110.07 C 120.84 109.52 120.4 109.07 119.85 109.07 Z M 119.85 109.07 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="115.294" y="105.697"/>
+<use xlink:href="#glyph-0-2" x="115.294" y="114.491"/>
 </g>
-<path fill="#ffffff" fill-opacity="0.85" d="M 119.85 144.28 L 114.8 144.28 C 114.25 144.28 113.8 144.72 113.8 145.27 L 113.8 150.28 C 113.8 150.83 114.25 151.28 114.8 151.28 L 119.85 151.28 C 120.4 151.28 120.84 150.83 120.84 150.28 L 120.84 145.27 C 120.84 144.72 120.4 144.28 119.85 144.28 Z M 119.85 144.28 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 119.85 135.48 L 114.8 135.48 C 114.25 135.48 113.8 135.93 113.8 136.48 L 113.8 141.49 C 113.8 142.04 114.25 142.48 114.8 142.48 L 119.85 142.48 C 120.4 142.48 120.84 142.04 120.84 141.49 L 120.84 136.48 C 120.84 135.93 120.4 135.48 119.85 135.48 Z M 119.85 135.48 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="115.294" y="149.695"/>
+<use xlink:href="#glyph-0-2" x="115.294" y="140.901"/>
 </g>
 <path fill="#ffffff" fill-opacity="0.85" d="M 276.53 190.64 L 245.85 190.64 C 245.3 190.64 244.86 191.09 244.86 191.64 L 244.86 200.73 C 244.86 201.29 245.3 201.73 245.85 201.73 L 276.53 201.73 C 277.08 201.73 277.52 201.29 277.52 200.73 L 277.52 191.64 C 277.52 191.09 277.08 190.64 276.53 190.64 Z M 276.53 190.64 "/>
 <g fill="#4b5563">

@@ -36,5 +36,5 @@ def induced(c):
     c.label(f(3.2, inside(3.2)), r"Q_\mathrm{inside}/q", pos="above")
     for y in (s(r3), inside(r3)):
         c.point(f(r3, y), color="ink")
-    c.label(f(r3, s(r3)), r"\tfrac{1}{8}", pos="above right")
-    c.label(f(r3, inside(r3)), r"\tfrac{1}{2}", pos="above left")
+    c.label(f(r3, s(r3)), r"\frac{1}{8}", pos="above right")
+    c.label(f(r3, inside(r3)), r"\frac{1}{2}", pos="above left")

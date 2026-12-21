@@ -2,7 +2,7 @@
 title: Capacitors in circuits
 ---
 
-A circuit often has several capacitors. Two capacitors joined side by side, with each one across the same two points, are [in parallel]{.idx key="capacitor!in parallel"}. Two capacitors joined end to end, so that the charge must pass from one to the other, are [in series]{.idx key="capacitor!in series"} (@fig:cap-series-parallel). In each case one capacitor, the [equivalent capacitor]{.idx key="equivalent capacitance"}, can replace the pair: it takes the same charge from the battery at the same voltage.
+A circuit often has several capacitors. Two capacitors joined side by side, with each one across the same two points, are [in parallel]{.idx key="capacitor!in parallel"}. Two capacitors joined end to end, with nothing else joined to the wire between them, are [in series]{.idx key="capacitor!in series"} (@fig:cap-series-parallel). In each case one capacitor, the [equivalent capacitor]{.idx key="equivalent capacitance"}, can replace the pair: it takes the same charge from the battery at the same voltage.
 
 ::: figure fig:cap-series-parallel {fig=e1-05-series-parallel width=1}
 Left: $C_1$ and $C_2$ in parallel across the voltage $V$. Each has the voltage $V$, and the charges add. Right: $C_1$ and $C_2$ in series. The plates inside the dashed box form an isolated conductor with no net charge, so both capacitors carry the same charge $Q$, and the voltages add. Below each circuit is the rule for its equivalent capacitance.

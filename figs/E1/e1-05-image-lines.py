@@ -59,12 +59,12 @@ def image_lines(c):
         for s in (1, -1):
             c.label((s * x, 0.0), "-", pos="below", gap=1.5, size="footnotesize")
     ph.charge(c, (0.0, A), 1.0, r=0.13)
-    c.label((0.13, A + 0.1), "q", pos="above right", color="accent", halo=True)
+    c.label((0.40, A + 0.38), "q", pos="center", color="accent", halo=True)   # in the gap between two lines
     c.circle((0.0, -A), 0.13, color="muted", width=0.8, dash="dashed", fill="white")
     c.label((0.0, -A), "-", pos="center", gap=0, color="mutedtext", size="footnotesize", tick=True)
-    c.label((0.16, -A), "-q", pos="right", color="mutedtext", gap=3, halo=True)
+    c.label((0.64, -A), "-q", pos="center", color="mutedtext", halo=True)     # in the gap between two lines
     ph.dimension(c, (-0.46, 0.0), (-0.46, A))
     ph.dimension(c, (-0.46, -A), (-0.46, 0.0))
-    c.label((-0.46, A / 2), r"a", pos="left", halo=True)
-    c.label((-0.46, -A / 2), r"a", pos="left", halo=True)
+    c.label((-0.46, 0.3 * A), r"a", pos="left", halo=True)
+    c.label((-0.46, -0.3 * A), r"a", pos="left", halo=True)
     c.text((BOX[1] - 0.1, -1.6), "metal", pos="left", color="mutedtext", halo=True)

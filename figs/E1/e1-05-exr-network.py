@@ -25,7 +25,7 @@ def exr_network(c):
     ph.capacitor(c, (1.8, 2.1), (3.0, 2.1), size=0.16)
     ph.capacitor(c, (0.6, 0.9), (3.0, 0.9), size=0.16)
     c.label((1.2, 2.3), r"C_1 = 1.0\,\mu\mathrm{F}", pos="above", gap=1)
-    c.label((2.4, 1.9), r"C_2 = 3.0\,\mu\mathrm{F}", pos="below", gap=1)
+    c.label((2.3, 1.9), r"C_2 = 3.0\,\mu\mathrm{F}", pos="below", gap=1)
     c.label((1.8, 0.7), r"C_3 = 2.0\,\mu\mathrm{F}", pos="below", gap=1)
     ph.wire(c, [(3.0, top), (3.8, top)])
     ph.capacitor(c, (3.8, top), (3.8, bot), size=0.16)

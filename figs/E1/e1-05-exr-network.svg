@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="250.51pt" height="117.11pt" viewBox="0 0 250.51 117.11">
 <!-- figure e1-05-exr-network from figs/E1/e1-05-exr-network.py, function exr_network; fig:cap-exr-network -->
-<metadata id="m3-figure">{"name": "e1-05-exr-network", "source": "figs/E1/e1-05-exr-network.py", "function": "exr_network", "labels": ["fig:cap-exr-network"], "sha256": "4dfee62a9df7b0a59e8d644857ddfdcacbf184f5bc15dfc276cbcb66f4033066", "alt": "A circuit. A 10 volt battery on the left. The top wire splits into two branches: the upper branch has C1 of 1.0 microfarad and C2 of 3.0 microfarads one after the other, and the lower branch has C3 of 2.0 microfarads. The branches join again, and the wire goes through C4 of 4.0 microfarads on the right side and back to the battery."}</metadata>
+<metadata id="m3-figure">{"name": "e1-05-exr-network", "source": "figs/E1/e1-05-exr-network.py", "function": "exr_network", "labels": ["fig:cap-exr-network"], "sha256": "ad826a9a9d583cce1b55a3743327cd8139f940f9a0e48f34f605ee24581410ec", "alt": "A circuit. A 10 volt battery on the left. The top wire splits into two branches: the upper branch has C1 of 1.0 microfarad and C2 of 3.0 microfarads one after the other, and the lower branch has C3 of 2.0 microfarads. The branches join again, and the wire goes through C4 of 4.0 microfarads on the right side and back to the battery."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -112,24 +112,24 @@
 <use xlink:href="#glyph-1-1" x="99.899" y="9.312"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="108.934" y="37.36"/>
+<use xlink:href="#glyph-0-2" x="105.221" y="37.36"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-1" x="113.802" y="39.229"/>
+<use xlink:href="#glyph-3-1" x="110.088" y="39.229"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="119.527" y="37.36"/>
+<use xlink:href="#glyph-0-3" x="115.813" y="37.36"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-6" x="127.758" y="37.36"/>
-<use xlink:href="#glyph-0-4" x="131.896" y="37.36"/>
-<use xlink:href="#glyph-0-1" x="133.854" y="37.36"/>
+<use xlink:href="#glyph-0-6" x="124.045" y="37.36"/>
+<use xlink:href="#glyph-0-4" x="128.182" y="37.36"/>
+<use xlink:href="#glyph-0-1" x="130.14" y="37.36"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="139.478" y="37.36"/>
+<use xlink:href="#glyph-0-5" x="135.764" y="37.36"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="144.181" y="37.36"/>
+<use xlink:href="#glyph-1-1" x="140.467" y="37.36"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="86.793" y="81.613"/>

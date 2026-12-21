@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E1-electricity-and-magnetism/05-capacitors/solutions.md
-source_hash: "e6b93b3c"
+source_hash: "6726a44d"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -70,7 +70,7 @@ $V = \qty{4.5e5}{V}$ và $Q = \qty{7.5}{µC}$.
 :::
 
 ::: solution exr:cap-van-de-graaff
-Tại bề mặt của một quả cầu, $E = V/R$ (@eq:cap-two-spheres). Cho $E$ bằng điện trường đánh thủng: $V = ER = \qty{3.0e6}{V/m} \times \qty{0.15}{m} = \qty{4.5e5}{V}$. Khi đó $Q = RV/k = \qty{0.15}{m} \times \qty{4.5e5}{V}/\qty{8.99e9}{N m^2/C^2} = \qty{7.5e-6}{C}$. Một vòm lớn hơn giữ được điện thế cao hơn: đây là lí do vòm của các máy lớn thì lớn và nhẵn.
+Tại bề mặt của một quả cầu, $E = V/R$ (@eq:cap-two-spheres). Cho $E$ bằng điện trường đánh thủng: $V = ER = \qty{3.0e6}{V/m} \times \qty{0.15}{m} = \qty{4.5e5}{V}$. Khi đó $Q = RV/k = \qty{0.15}{m} \times \qty{4.5e5}{V}/\qty{8.99e9}{N m^2/C^2} = \qty{7.5e-6}{C}$. Điện tích lớn nhất trên mỗi mét vuông, $Q/(4\pi R^2) = \varepsilon_0 E$, không phụ thuộc vào $R$. Vì vậy điện thế lớn nhất tỉ lệ với $R$, và điện tích lớn nhất tỉ lệ với $R^2$.
 :::
 
 ::: answer exr:cap-two-spheres
@@ -130,7 +130,7 @@ $C \approx \qty{28}{pF}$ và $Q \approx \qty{0.14}{µC}$.
 :::
 
 ::: solution exr:cap-body
-Nước có khối lượng riêng \qty{1000}{kg/m^3}, nên thể tích là \qty{0.070}{m^3} và $R = (3V/4\pi)^{1/3} = \qty{0.26}{m}$. Khi đó $C = R/k = \qty{2.8e-11}{F} = \qty{28}{pF}$, và ở \qty{5}{kV}, $Q = CV = \qty{1.4e-7}{C}$. Một cơ thể đứng trên sàn có điện dung lớn hơn, vì sàn ở gần bàn chân: các phép thử linh kiện điện tử dùng một mô hình cơ thể \qty{100}{pF}.
+Nước có khối lượng riêng \qty{1000}{kg/m^3}, nên thể tích là \qty{0.070}{m^3} và $R = (3 \times \qty{0.070}{m^3}/(4\pi))^{1/3} = \qty{0.256}{m}$. Khi đó $C = R/k = \qty{2.8e-11}{F} = \qty{28}{pF}$, và ở \qty{5}{kV}, $Q = CV = \qty{1.4e-7}{C}$. Một cơ thể đứng trên sàn có điện dung lớn hơn, vì sàn ở gần bàn chân: các phép thử linh kiện điện tử dùng một mô hình cơ thể \qty{100}{pF}.
 :::
 
 ::: answer exr:cap-network2
@@ -140,7 +140,7 @@ Nước có khối lượng riêng \qty{1000}{kg/m^3}, nên thể tích là \qty
 ::: solution exr:cap-network2
 (a) $C_1$ và $C_2$ ghép nối tiếp cho $1/(1/1{,}0 + 1/3{,}0)\ \mu\mathrm{F} = \qty{0.75}{µF}$. Ghép thêm $C_3$ song song, nhóm có \qty{2.75}{µF}. Ghép nối tiếp với $C_4$: $C_\text{eq} = 1/(1/2{,}75 + 1/4{,}0)\ \mu\mathrm{F} = \qty{1.63}{µF}$.
 
-(b) Nguồn chuyển đi $Q = C_\text{eq}V = \qty{16.3}{µC}$. Điện tích này có trên $C_4$ và trên nhóm, nên $V_4 = Q/C_4 = \qty{4.07}{V}$ và nhóm có $\qty{10}{V} - \qty{4.07}{V} = \qty{5.93}{V}$. Khi đó $Q_3 = C_3 \times \qty{5.93}{V} = \qty{11.9}{µC}$, và nhánh gồm $C_1$ và $C_2$ mang $\qty{0.75}{µF} \times \qty{5.93}{V} = \qty{4.44}{µC}$. Vậy $V_1 = \qty{4.44}{V}$ và $V_2 = \qty{1.48}{V}$. Kiểm tra: $Q_3 + Q_1 = \qty{16.3}{µC} = Q_4$, và $V_1 + V_2 = V_3$.
+(b) Nguồn chuyển đi $Q = C_\text{eq}V = \qty{16.3}{µC}$. Điện tích này có trên $C_4$ và trên nhóm, nên nhóm có $V_3 = Q/\qty{2.75}{µF} = \qty{5.93}{V}$ và $V_4 = \qty{10}{V} - \qty{5.93}{V} = \qty{4.07}{V}$. Khi đó $Q_3 = C_3V_3 = \qty{11.9}{µC}$, và nhánh gồm $C_1$ và $C_2$ mang phần còn lại, $Q_1 = Q_2 = \qty{16.3}{µC} - \qty{11.9}{µC} = \qty{4.4}{µC}$. Vậy $V_1 = Q_1/C_1 = \qty{4.4}{V}$ và $V_2 = Q_2/C_2 = \qty{1.5}{V}$. Kiểm tra: $C_4V_4 = \qty{16.3}{µC} = Q$, và $V_1 + V_2 = \qty{5.9}{V} = V_3$.
 :::
 
 ::: answer exr:cap-series-rating
@@ -148,7 +148,7 @@ Nước có khối lượng riêng \qty{1000}{kg/m^3}, nên thể tích là \qty
 :::
 
 ::: solution exr:cap-series-rating
-Khi ghép nối tiếp, hai tụ điện mang cùng điện tích, nên các hiệu điện thế tỉ lệ với $1/C$: tụ \qty{1.0}{µF} chịu hiệu điện thế lớn gấp bốn lần tụ \qty{4.0}{µF}, tức là $4/5$ hiệu điện thế tổng. Nó đạt tới hiệu điện thế định mức trước, khi hiệu điện thế tổng là $\qty{50}{V} \times 5/4 = \qty{62.5}{V}$, lúc đó tụ kia chỉ có \qty{12.5}{V}. Tổng các hiệu điện thế định mức, \qty{100}{V}, chỉ an toàn với hai tụ điện bằng nhau. Các nhà sản xuất bộ tụ cao áp mắc một điện trở lớn song song với mỗi tụ điện để chia đều hiệu điện thế.
+Khi ghép nối tiếp, hai tụ điện mang cùng điện tích nếu lúc đầu chúng không mang điện. Vì vậy các hiệu điện thế tỉ lệ với $1/C$: tụ \qty{1.0}{µF} chịu hiệu điện thế lớn gấp bốn lần tụ \qty{4.0}{µF}, tức là $4/5$ hiệu điện thế tổng. Nó đạt tới hiệu điện thế định mức trước, khi hiệu điện thế tổng là $\qty{50}{V} \times 5/4 = \qty{62.5}{V}$, lúc đó tụ kia chỉ có \qty{12.5}{V}. Tổng các hiệu điện thế định mức, \qty{100}{V}, chỉ an toàn với hai tụ điện bằng nhau. Các nhà sản xuất bộ tụ cao áp mắc một điện trở lớn song song với mỗi tụ điện để chia đều hiệu điện thế.
 :::
 
 ::: answer exr:cap-supercap
@@ -160,7 +160,7 @@ Khi ghép nối tiếp, hai tụ điện mang cùng điện tích, nên các hi�
 
 (b) $h = U/(mg) = \qty{36.5}{J}/(\qty{1.0}{kg} \times \const{g}) = \qty{3.7}{m}$.
 
-(c) $\qty{36.5}{J}/\qty{6.53}{J} = 5{,}6$. Siêu tụ điện chứa điện tích gấp 680 lần tụ điện của đèn chớp, nhưng ở hiệu điện thế nhỏ hơn 120 lần. Năng lượng tỉ lệ với $QV$, nên nó chỉ chứa nhiều hơn vài lần.
+(c) $\qty{36.5}{J}/\qty{6.5}{J} = 5{,}6$. Siêu tụ điện chứa điện tích gấp 680 lần tụ điện của đèn chớp, nhưng ở hiệu điện thế nhỏ hơn 120 lần. Năng lượng tỉ lệ với $QV$, nên nó chỉ chứa nhiều hơn vài lần.
 :::
 
 ::: answer exr:cap-constant-v
@@ -183,7 +183,7 @@ $$ W = \int_d^{2d} \frac{\varepsilon_0 A V^2}{2x^2}\,\mathrm{d}x = \frac{\vareps
 :::
 
 ::: solution exr:cap-cable-plastic
-Chất nhựa lấp đầy khoảng giữa hai vật dẫn, nên $C = \kappa C_0$: $2{,}3 \times 2\pi \times \const[3]{epsilon_0}/1{,}18 = \qty{108}{pF/m}$. Các cáp mảnh thật có điện dung gần \qty{100}{pF/m}, như @ex:cap-coax đã nói.
+Chất nhựa lấp đầy khoảng giữa hai vật dẫn, nên $C = \kappa C_0$: $2{,}3 \times 2\pi \times \const[3]{epsilon_0}/1{,}18 = \qty{108}{pF/m}$. Các cáp mảnh thật có điện dung gần \qty{100}{pF/m}, khoảng gấp đôi giá trị khi có không khí, như @ex:cap-coax đã nói.
 :::
 
 ::: answer exr:cap-side-slab

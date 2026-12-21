@@ -8,8 +8,7 @@ from phb.figlib import physics as ph
 
 ALT = ("A graph of the voltage v of a capacitor against its charge q: a straight line from the origin to the point "
        "Q, V. The triangle under the line is tinted and labelled one half Q V. A narrow dark strip under the line, "
-       "of width d q, reaches up to the line. A dashed rectangle from the origin to Q, V holds the triangle and is "
-       "labelled Q V.")
+       "of width d q, reaches up to the line. A dashed rectangle from the origin to Q, V holds the triangle.")
 
 
 @figure("e1-05-charging", size=(WIDE, 2.2), alt=ALT)
@@ -23,6 +22,6 @@ def charging(c):
     c.path([f(0, 0), f(1.08, 1.08)], color="accent", width=1.2)
     c.label(f(1.08, 1.08), r"v = q/C", pos="right", color="accent")
     c.path([f(0, 1), f(1, 1), f(1, 0)], color="muted", width=0.7, dash="dashed")
-    c.label(f(0.74, 0.3), r"\tfrac12 QV", pos="center")
+    c.label(f(0.74, 0.3), r"\frac{1}{2}QV", pos="center")
     c.brace(f(q0 + dq, -0.02), f(q0, -0.02), r"\mathrm{d}q")
     c.label(f(q0, q0 + 0.02), r"v", pos="above left", gap=1.5)

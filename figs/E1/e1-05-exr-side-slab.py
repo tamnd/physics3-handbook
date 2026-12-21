@@ -1,13 +1,13 @@
 """E1, Chapter 5, fig:cap-exr-side-slab. Two horizontal plates in side view. A slab with kappa = 3.0 fills the left
 half of the area from plate to plate (tinted); the right half has air."""
 
-from phb.figlib import WIDE, figure, tint
+from phb.figlib import FULL, figure, tint
 
 ALT = ("Two horizontal plates seen from the side. A tinted slab, labelled kappa equals 3.0, fills the space between "
        "them over the left half; the right half is empty and labelled air.")
 
 
-@figure("e1-05-exr-side-slab", size=(WIDE, 1.3), alt=ALT)
+@figure("e1-05-exr-side-slab", size=(0.6 * FULL, 1.0), alt=ALT)
 def exr_side_slab(c):
     c.view(-0.6, 5.0, -0.35, 1.35)
     xa, xb, h = 0.0, 4.0, 1.0

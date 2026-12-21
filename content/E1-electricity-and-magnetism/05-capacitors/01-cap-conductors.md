@@ -21,7 +21,7 @@ where $\sigma$ is the charge on each unit of area of the surface and $\hat{\math
 A small part of the surface of a charged conductor. Inside the metal the field is zero. Immediately outside, the field points straight out of the surface, with the size $\sigma/\varepsilon_0$. A field along the surface, crossed out, cannot exist in equilibrium, because it would move the surface charges.
 :::
 
-These are the [boundary conditions]{.idx key="boundary conditions!of a conductor"} of a conductor. Note the reason for fact 1. The field inside is not zero because no charges are there. The free charges of the metal are there, and their field cancels the field of the outside charges.
+These are the [boundary conditions]{.idx key="boundary conditions!of a conductor"} of a conductor. Note the reason for fact 1. The field inside is zero, but not because no charges are there. The free charges of the metal are there, and their field cancels the field of the outside charges.
 
 ## Charge collects at sharp points
 
@@ -45,7 +45,7 @@ The field outside a long charged conductor with a round end and a narrow end, co
 ::: example ex:cap-sphere-max (The largest potential of a sphere in air)
 Air breaks down when the field reaches about \qty{3e6}{V/m} (Chapter 2). What is the largest potential of a metal sphere in air, for a radius of \qty{10}{cm} and of \qty{1}{mm}?
 
-By @eq:cap-two-spheres the field at the surface is $E = V/R$. The air breaks down when $E$ reaches \qty{3e6}{V/m}, so the largest potential is $V = ER$. For $R = \qty{0.10}{m}$, $V = \qty{3e5}{V}$. For $R = \qty{1e-3}{m}$, $V = \qty{3e3}{V}$. A point with a radius of \qty{1}{mm} already sends charge into the air at a few kilovolts. This is why the terminal of a high-voltage machine is a large, smooth sphere.
+By @eq:cap-two-spheres the field at the surface is $E = V/R$. The air breaks down when $E$ reaches \qty{3e6}{V/m}, so the largest potential is $V = ER$. For $R = \qty{0.10}{m}$, $V = \qty{3e5}{V}$. For $R = \qty{1e-3}{m}$, $V = \qty{3e3}{V}$. For so small a radius the real onset field is about two and a half times higher (@sec:pot-laplace). So the point sends charge into the air at some kilovolts, while the large sphere holds hundreds of kilovolts. This is why the terminal of a high-voltage machine is a large, smooth sphere.
 :::
 
 ## The lightning rod
@@ -58,7 +58,7 @@ The computed field near a grounded rod under a negative cloud, in a plane throug
 
 ## One answer only
 
-Suppose that you know all the charges outside the conductors, and the potential or the charge of each conductor. Then only one field satisfies the conditions of this section. In words: if two fields satisfied them, their difference would be the field of conductors with no charge in a space with no other charges, and that field is zero. Chapter 4 states this for the equation of the potential, and math3:N9 gives a proof. The result is useful: if you can guess a field that satisfies all the conditions, then it is the answer. The next section uses this idea.
+Suppose that you know all the charges outside the conductors, and the potential or the charge of each conductor. Then only one field satisfies the conditions of this section. In words: if two fields satisfied them, their difference would be the field of conductors that each have zero potential or zero net charge, with no other charges anywhere, and that field is zero. Chapter 4 states this for the equation of the potential, and math3:N9 gives a proof. The result is useful: if you can guess a field that satisfies all the conditions, then it is the answer. The next section uses this idea.
 
 ::: check chk:cap-conductors
 1. A metal sphere of radius \qty{5.0}{cm} carries \qty{10}{nC}. Find the surface density $\sigma$ and the field immediately outside.

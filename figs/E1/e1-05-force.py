@@ -1,6 +1,6 @@
 """E1, Chapter 5, fig:cap-force. Two horizontal plates, +Q above (accent) and -Q below (ink), the gap 1.2 units.
-Column 1: the field of the upper plate alone, E/2 away from it on both sides (up above it, down below it, also
-below the lower plate). Column 2: the field of the lower plate alone, E/2 toward it on both sides. Column 3: the
+Column 1: the field of the upper plate by itself, E/2 away from it on both sides (up above it, down below it, also
+below the lower plate). Column 2: the field of the lower plate by itself, E/2 toward it on both sides. Column 3: the
 sum, E down between the plates and 0 outside. On the right, the forces on the plates: QE/2 down on the upper plate,
 QE/2 up on the lower one."""
 
@@ -45,5 +45,5 @@ def force(c):
     c.text((2.95, 2.55), "sum", pos="center", size="footnotesize")
     # the forces on the plates
     x = 4.0
-    ph.force(c, (x, yt), (0, -0.45), label=r"\tfrac12 QE", at=0.5, pos="right")
-    ph.force(c, (x, yb), (0, 0.45), label=r"\tfrac12 QE", at=0.5, pos="right")
+    ph.force(c, (x, yt), (0, -0.45), label=r"\frac{1}{2}QE", at=0.5, pos="right")
+    ph.force(c, (x, yb), (0, 0.45), label=r"\frac{1}{2}QE", at=0.5, pos="right")

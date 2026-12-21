@@ -66,7 +66,7 @@ $V = \qty{4.5e5}{V}$ and $Q = \qty{7.5}{µC}$.
 :::
 
 ::: solution exr:cap-van-de-graaff
-At the surface of a sphere $E = V/R$ (@eq:cap-two-spheres). Set $E$ equal to the breakdown field: $V = ER = \qty{3.0e6}{V/m} \times \qty{0.15}{m} = \qty{4.5e5}{V}$. Then $Q = RV/k = \qty{0.15}{m} \times \qty{4.5e5}{V}/\qty{8.99e9}{N m^2/C^2} = \qty{7.5e-6}{C}$. A larger dome holds a higher potential: this is why the domes of large machines are large and smooth.
+At the surface of a sphere $E = V/R$ (@eq:cap-two-spheres). Set $E$ equal to the breakdown field: $V = ER = \qty{3.0e6}{V/m} \times \qty{0.15}{m} = \qty{4.5e5}{V}$. Then $Q = RV/k = \qty{0.15}{m} \times \qty{4.5e5}{V}/\qty{8.99e9}{N m^2/C^2} = \qty{7.5e-6}{C}$. The largest charge on each square metre, $Q/(4\pi R^2) = \varepsilon_0 E$, does not depend on $R$. So the largest potential is in proportion to $R$, and the largest charge to $R^2$.
 :::
 
 ::: answer exr:cap-two-spheres
@@ -126,7 +126,7 @@ $C \approx \qty{28}{pF}$ and $Q \approx \qty{0.14}{µC}$.
 :::
 
 ::: solution exr:cap-body
-Water has the density \qty{1000}{kg/m^3}, so the volume is \qty{0.070}{m^3} and $R = (3V/4\pi)^{1/3} = \qty{0.26}{m}$. Then $C = R/k = \qty{2.8e-11}{F} = \qty{28}{pF}$, and at \qty{5}{kV}, $Q = CV = \qty{1.4e-7}{C}$. A body on a floor has more capacitance, because the floor is close to the feet: tests of electronic parts use a model body of \qty{100}{pF}.
+Water has the density \qty{1000}{kg/m^3}, so the volume is \qty{0.070}{m^3} and $R = (3 \times \qty{0.070}{m^3}/(4\pi))^{1/3} = \qty{0.256}{m}$. Then $C = R/k = \qty{2.8e-11}{F} = \qty{28}{pF}$, and at \qty{5}{kV}, $Q = CV = \qty{1.4e-7}{C}$. A body on a floor has more capacitance, because the floor is close to the feet: tests of electronic parts use a model body of \qty{100}{pF}.
 :::
 
 ::: answer exr:cap-network2
@@ -136,7 +136,7 @@ Water has the density \qty{1000}{kg/m^3}, so the volume is \qty{0.070}{m^3} and 
 ::: solution exr:cap-network2
 (a) $C_1$ and $C_2$ in series give $1/(1/1.0 + 1/3.0)\ \mu\mathrm{F} = \qty{0.75}{µF}$. With $C_3$ in parallel the group has \qty{2.75}{µF}. In series with $C_4$: $C_\text{eq} = 1/(1/2.75 + 1/4.0)\ \mu\mathrm{F} = \qty{1.63}{µF}$.
 
-(b) The battery moves $Q = C_\text{eq}V = \qty{16.3}{µC}$. This charge is on $C_4$ and on the group, so $V_4 = Q/C_4 = \qty{4.07}{V}$ and the group has $\qty{10}{V} - \qty{4.07}{V} = \qty{5.93}{V}$. Then $Q_3 = C_3 \times \qty{5.93}{V} = \qty{11.9}{µC}$, and the branch of $C_1$ and $C_2$ carries $\qty{0.75}{µF} \times \qty{5.93}{V} = \qty{4.44}{µC}$. So $V_1 = \qty{4.44}{V}$ and $V_2 = \qty{1.48}{V}$. Check: $Q_3 + Q_1 = \qty{16.3}{µC} = Q_4$, and $V_1 + V_2 = V_3$.
+(b) The battery moves $Q = C_\text{eq}V = \qty{16.3}{µC}$. This charge is on $C_4$ and on the group, so the group has $V_3 = Q/\qty{2.75}{µF} = \qty{5.93}{V}$ and $V_4 = \qty{10}{V} - \qty{5.93}{V} = \qty{4.07}{V}$. Then $Q_3 = C_3V_3 = \qty{11.9}{µC}$, and the branch of $C_1$ and $C_2$ carries the rest, $Q_1 = Q_2 = \qty{16.3}{µC} - \qty{11.9}{µC} = \qty{4.4}{µC}$. So $V_1 = Q_1/C_1 = \qty{4.4}{V}$ and $V_2 = Q_2/C_2 = \qty{1.5}{V}$. Check: $C_4V_4 = \qty{16.3}{µC} = Q$, and $V_1 + V_2 = \qty{5.9}{V} = V_3$.
 :::
 
 ::: answer exr:cap-series-rating
@@ -144,7 +144,7 @@ Water has the density \qty{1000}{kg/m^3}, so the volume is \qty{0.070}{m^3} and 
 :::
 
 ::: solution exr:cap-series-rating
-In series the two capacitors carry the same charge, so the voltages go as $1/C$: the \qty{1.0}{µF} capacitor takes four times the voltage of the \qty{4.0}{µF} one, that is $4/5$ of the total. It reaches its rating first, at a total of $\qty{50}{V} \times 5/4 = \qty{62.5}{V}$, when the other one has only \qty{12.5}{V}. The sum of the ratings, \qty{100}{V}, is safe only for two equal capacitors. Makers of high-voltage banks put a large resistor across each capacitor to share the voltage evenly.
+In series the two capacitors carry the same charge, if they start with no charge. So the voltages go as $1/C$: the \qty{1.0}{µF} capacitor takes four times the voltage of the \qty{4.0}{µF} one, that is $4/5$ of the total. It reaches its rating first, at a total of $\qty{50}{V} \times 5/4 = \qty{62.5}{V}$, when the other one has only \qty{12.5}{V}. The sum of the ratings, \qty{100}{V}, is safe only for two equal capacitors. Makers of high-voltage banks put a large resistor across each capacitor to share the voltage evenly.
 :::
 
 ::: answer exr:cap-supercap
@@ -156,7 +156,7 @@ In series the two capacitors carry the same charge, so the voltages go as $1/C$:
 
 (b) $h = U/(mg) = \qty{36.5}{J}/(\qty{1.0}{kg} \times \const{g}) = \qty{3.7}{m}$.
 
-(c) $\qty{36.5}{J}/\qty{6.53}{J} = 5.6$. The supercapacitor holds 680 times the charge of the flash capacitor, but at a voltage 120 times lower. The energy goes as $QV$, so it holds only a few times more.
+(c) $\qty{36.5}{J}/\qty{6.5}{J} = 5.6$. The supercapacitor holds 680 times the charge of the flash capacitor, but at a voltage 120 times lower. The energy goes as $QV$, so it holds only a few times more.
 :::
 
 ::: answer exr:cap-constant-v
@@ -179,7 +179,7 @@ $$ W = \int_d^{2d} \frac{\varepsilon_0 A V^2}{2x^2}\,\mathrm{d}x = \frac{\vareps
 :::
 
 ::: solution exr:cap-cable-plastic
-The plastic fills the space between the conductors, so $C = \kappa C_0$: $2.3 \times 2\pi \times \const[3]{epsilon_0}/1.18 = \qty{108}{pF/m}$. Real thin cables are near \qty{100}{pF/m}, as @ex:cap-coax said.
+The plastic fills the space between the conductors, so $C = \kappa C_0$: $2.3 \times 2\pi \times \const[3]{epsilon_0}/1.18 = \qty{108}{pF/m}$. Real thin cables are near \qty{100}{pF/m}, about twice the value with air, as @ex:cap-coax said.
 :::
 
 ::: answer exr:cap-side-slab

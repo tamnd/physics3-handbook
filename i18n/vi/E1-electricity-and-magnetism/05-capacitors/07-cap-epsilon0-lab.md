@@ -1,7 +1,7 @@
 ---
 title: "Thí nghiệm: hằng số điện từ giấy nhôm nhà bếp"
 source: content/E1-electricity-and-magnetism/05-capacitors/07-cap-epsilon0-lab.md
-source_hash: "8ef4d60b"
+source_hash: "a89a95bd"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -32,11 +32,11 @@ Nếu bạn đã làm thí nghiệm, hãy dùng số đọc của chính bạn. 
 | $N$ | 10 | 15 | 20 | 30 | 40 |
 | --- | --- | --- | --- | --- | --- |
 | $d$ (mm) | 1,0 | 1,5 | 2,0 | 3,0 | 4,0 |
-| $A/d$ (m) | 40,0 | 26,7 | 20,0 | 13,3 | 10,0 |
+| $A/d$ (m) | 40,00 | 26,67 | 20,00 | 13,33 | 10,00 |
 | $C$ (pF) | 371 | 251 | 198 | 142 | 108 |
 | $\delta C$ (pF) | 17,6 | 7,8 | 4,6 | 2,3 | 1,5 |
 
-Sai số $\delta C$ của mỗi điểm đến từ sai số \qty{0.05}{mm} của khoảng cách: $\delta C/C = \delta d/d$ cho phần $\varepsilon_0 A/d$, cộng thêm sai số đọc \qty{1}{pF} theo cách cộng bình phương. Khoảng cách \qty{1.0}{mm} có sai số 5 %, khoảng cách \qty{4.0}{mm} chỉ 1,2 %. Vì vậy các điểm có $A/d$ nhỏ được tính nặng hơn. Hãy khớp đường thẳng $C = \varepsilon_0 (A/d) + C_\mathrm{s}$ bằng phương pháp [bình phương tối thiểu]{.idx} với trọng số $1/\delta C^2$ (math3:P2, Chapter 10). Với các số đọc này,
+Sai số $\delta C$ của mỗi điểm đến từ sai số \qty{0.05}{mm} của khoảng cách: $\delta C/C = \delta d/d$ cho phần $\varepsilon_0 A/d$, tức là số đọc trừ đi điện dung ký sinh khoảng \qty{20}{pF}. Sai số đọc \qty{1}{pF} được cộng thêm vào theo cách cộng bình phương. Khoảng cách \qty{1.0}{mm} có sai số 5 %, khoảng cách \qty{4.0}{mm} chỉ 1,2 %. Vì vậy các điểm có $A/d$ nhỏ được tính nặng hơn. Hãy khớp đường thẳng $C = \varepsilon_0 (A/d) + C_\mathrm{s}$ bằng phương pháp [bình phương tối thiểu]{.idx} với trọng số $1/\delta C^2$ (math3:P2, Chương 10). Với các số đọc này,
 $$ \text{hệ số góc} = \qty{8.88(30)e-12}{F/m} , \qquad C_\mathrm{s} = \qty{20(4)}{pF} , $$
 và $\chi^2 = 3{,}3$ với 3 bậc tự do, nên độ phân tán đúng cỡ mà các thanh sai số dự đoán (@fig:cap-lab-fit, @fig:cap-lab-residuals). Tung độ gốc $C_\mathrm{s}$ là [điện dung ký sinh]{.idx} của đồng hồ, dây đo và các mép, và nó khớp với khoảng \qty{21}{pF} mà chúng tôi đã đưa vào.
 
@@ -48,7 +48,7 @@ Cách bố trí, đúng tỉ lệ ở hình nhìn từ bên, trừ khe được 
 Các số đọc mô phỏng của thí nghiệm, $C$ theo $A/d$, với các thanh sai số, và đường thẳng bình phương tối thiểu có trọng số. Hệ số góc của nó là $\varepsilon_0 = \qty{8.88e-12}{F/m}$. Đường thẳng cắt trục $A/d = 0$ tại điện dung ký sinh $C_\mathrm{s} = \qty{20}{pF}$.
 :::
 
-Hệ số góc còn một sai số mà độ phân tán không cho thấy. Mỗi khoảng cách là $Nt$, nên một sai số của $t$ dịch mọi điểm trên đồ thị theo cùng một hệ số, và đường thẳng vẫn thẳng. Ram giấy dày $\qty{50}{mm}$ với sai số khoảng \qty{1}{mm}, tức sai số 2 % của $t$ và do đó của hệ số góc. Các cạnh của lá nhôm, \qty{200}{mm} với sai số \qty{1}{mm}, góp thêm 0,7 %. Các sai số này giống nhau cho mọi điểm, nên chúng cộng vào sai số của phép khớp, 3,3 %, theo cách cộng bình phương, chứ không cộng vào sai số của từng điểm. Kết quả là
+Hệ số góc còn một sai số mà độ phân tán không cho thấy. Mỗi khoảng cách là $Nt$, nên một sai số của $t$ dịch mọi điểm trên đồ thị theo cùng một hệ số, và đường thẳng vẫn thẳng. Ram giấy dày $\qty{50}{mm}$ với sai số khoảng \qty{1}{mm}, tức sai số 2 % của $t$ và do đó của hệ số góc. Các cạnh của lá nhôm, \qty{200}{mm} với sai số \qty{1}{mm}, góp thêm 0,7 %. Các sai số này giống nhau cho mọi điểm, nên chúng cộng vào sai số của phép khớp, 3,4 %, theo cách cộng bình phương, chứ không cộng vào sai số của từng điểm. Kết quả là
 $$ \varepsilon_0 = \qty{8.9(4)e-12}{F/m} , $$
 với sai số 4 %. Nó khớp với giá trị [CODATA]{.idx} $\const{epsilon_0}$ trong phạm vi sai số.
 
@@ -57,8 +57,8 @@ Các phần dư của phép khớp: mỗi số đọc trừ đi đường thẳn
 :::
 
 Bây giờ đến giấy. Với 20 tờ trong khe, số đọc mô phỏng là \qty{498}{pF}. Trừ đi điện dung ký sinh và chia cho giá trị của đường thẳng khớp cho không khí ở cùng khoảng cách, $\qty{8.88}{pF/m} \times \qty{20.0}{m} = \qty{177.6}{pF}$:
-$$ \kappa = \frac{\qty{498}{pF} - \qty{20}{pF}}{\qty{177.6}{pF}} = 2.69 \pm 0.09 . $$
-Độ dày $t$ và diện tích $A$ bị triệt tiêu trong tỉ số này, nên sai số của nó chỉ đến từ phép khớp. [Giấy]{.idx key="giấy" sub="hằng số điện môi của"} là một mạng sợi xenlulô với không khí xen giữa, và nó hút hơi nước từ không khí. Vì vậy $\kappa$ của giấy phụ thuộc vào loại giấy và vào thời tiết hôm đó, và giá trị của bạn có thể khác giá trị này. Chương 12 dùng giá trị $\varepsilon_0$ của bạn, cùng với giá trị $\mu_0$ từ Chương 8, để tính tốc độ ánh sáng.
+$$ \kappa = \frac{\qty{498}{pF} - \qty{20}{pF}}{\qty{177.6}{pF}} = 2.69 \pm 0.07 . $$
+Độ dày $t$ và diện tích $A$ bị triệt tiêu trong tỉ số này, nên sai số của nó chỉ đến từ phép khớp. Sai số của hệ số góc và sai số của tung độ gốc liên quan với nhau (đường thẳng dốc hơn thì cắt trục thấp hơn), nên chúng triệt tiêu một phần trong $\kappa$. [Giấy]{.idx key="giấy" sub="hằng số điện môi của"} là một mạng sợi xenlulô với không khí xen giữa, và nó hút hơi nước từ không khí. Vì vậy $\kappa$ của giấy phụ thuộc vào loại giấy và vào thời tiết hôm đó, và giá trị của bạn có thể khác giá trị này. Chương 12 dùng giá trị $\varepsilon_0$ của bạn, cùng với giá trị $\mu_0$ từ Chương 8, để tính tốc độ ánh sáng.
 
 ::: check chk:cap-epsilon0-lab
 1. Vì sao điện dung ký sinh làm thay đổi tung độ gốc mà không làm thay đổi hệ số góc?

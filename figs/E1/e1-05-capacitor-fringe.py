@@ -3,10 +3,10 @@
 The program sims/E1/laplace solves Laplace's equation by SOR on a grid with the step 0.025 d. Two thin plates of
 width w = 3 d, a distance d apart, are at +V/2 and -V/2 in a grounded square box of side 12 d. (a) The field lines
 start on the positive plate at equal steps of the flux, so their density shows the size of the field: 20 of the 26
-lines leave the inner face and go straight across, and 6 leave the outer face and curve round the edges (the fringe
-field). The dashed equipotentials are at 0, +-V/8, +-V/4 and +-3V/8; between the plates they are straight and evenly
-spaced, and at the edges they bulge out. (b) The charge density on the two faces of the positive plate, in units of
-eps0 V/d: on the inner face it is 1.00 at the middle (the value for ideal plates) and it rises at the edges; on the
+lines leave the inner face and go straight across, and 6 leave the outer face (the fringe field): 2 curve round the
+edges to the negative plate and 4 go out of the view toward the box. The dashed equipotentials are at 0, +-V/8,
++-V/4 and +-3V/8; between the plates they are straight and evenly spaced, and at the edges they bulge out. (b) The
+charge density on the two faces of the positive plate, in units of eps0 V/d: on the inner face it is 1.00 at the middle (the value for ideal plates) and it rises at the edges; on the
 outer face it is 0.19 at the middle and it rises at the edges too. The outer face carries 24 per cent of the charge.
 At a thin edge the density has no upper bound, so the values at the edge nodes (2.5 and 1.9) depend on the grid. The
 capacitance in free space is C = 1.45 eps0 w/d (1.452 from the grid in growing boxes, 1.453 by the method of
@@ -28,10 +28,11 @@ VIEW = (-2.6, 2.6, -1.7, 1.7)
 ALT = ("Left: a cut through two parallel plates of width three times their distance, the positive plate above and "
        "the negative plate below. Between the plates the field lines are straight and evenly spaced and the dashed "
        "equipotentials are straight and parallel to the plates. At the ends the equipotentials bulge out, and six "
-       "field lines leave the top face of the positive plate and curve round the ends to the negative plate. Right: "
-       "a graph of the charge density along the positive plate. On the inner face it is level at the value for "
-       "ideal plates in the middle and rises at the two edges; on the outer face it is small in the middle and also "
-       "rises at the edges. A label gives the capacitance, 1.45 times the value for ideal plates.")
+       "field lines leave the top face of the positive plate: two curve round the ends to the negative plate, and "
+       "four go up and out of the picture. Right: a graph of the charge density along the positive plate. On the "
+       "inner face it is level at the value for ideal plates in the middle and rises at the two edges; on the outer "
+       "face it is small in the middle and also rises at the edges. A label gives the capacitance, 1.45 times the "
+       "value for ideal plates.")
 
 
 def groups(t, col):

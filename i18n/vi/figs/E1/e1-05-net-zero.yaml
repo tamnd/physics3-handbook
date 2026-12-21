@@ -1,0 +1,7 @@
+# The labels of figs/E1/e1-05-net-zero.py in Vietnamese.
+'(a)~switch open': '(a)~công tắc mở'
+'(b)~switch closed': '(b)~công tắc đóng'
+'electrons': 'electron'
+'net charge $0$': 'điện tích tổng $0$'
+'net charge $+Q - Q = 0$': 'điện tích tổng $+Q - Q = 0$'
+'Two panels with the same circuit: a battery V, a switch and two horizontal metal plates, one above the other. Left, switch open: each plate holds a row of 6 plus signs and a row of 6 minus signs; a 0 is beside each plate and the text below says net charge 0. Right, switch closed: an arrow labelled electrons goes from the top plate round the circuit to the bottom plate. The top plate now holds 6 plus signs and 3 minus signs and is labelled plus Q; the bottom plate holds 6 plus signs and 9 minus signs and is labelled minus Q. Arrows of the field E point down in the shaded gap between the plates. The text below says net charge plus Q minus Q equals 0.': 'Hai hình với cùng một mạch điện: một nguồn V, một công tắc và hai bản kim loại nằm ngang, bản này ở trên bản kia. Bên trái, công tắc mở: mỗi bản có một hàng 6 dấu cộng và một hàng 6 dấu trừ; bên cạnh mỗi bản có số 0 và dòng chữ bên dưới ghi điện tích tổng 0. Bên phải, công tắc đóng: một mũi tên ghi electron đi từ bản trên vòng qua mạch đến bản dưới. Bản trên bây giờ có 6 dấu cộng và 3 dấu trừ và được ghi cộng Q; bản dưới có 6 dấu cộng và 9 dấu trừ và được ghi trừ Q. Các mũi tên của điện trường E hướng xuống trong khe được tô màu giữa hai bản. Dòng chữ bên dưới ghi điện tích tổng cộng Q trừ Q bằng 0.'

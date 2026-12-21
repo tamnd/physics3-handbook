@@ -29,7 +29,7 @@ def energy_density(c):
     c.label((x1, yb), "-Q", pos="right")
     for x in (0.35, 0.95, 1.65, 2.25):
         c.arrow((x, yt - 0.12), (x, yb + 0.12), width=0.6)
-    c.label((1.3, (yt + yb) / 2), r"u_E = \tfrac12\varepsilon_0E^2", pos="center", halo=True)
+    c.label((1.3, (yt + yb) / 2), r"u_E = \frac{1}{2}\varepsilon_0E^2", pos="center", halo=True)
     c.text((-0.3, 2.45), "(a)", pos="right")
     # (b) coaxial cable
     f = ph.Frame(c, (0, 1.6), (0, 1.1), box=(4.2, 0.3, 8.6, 2.5))
@@ -42,7 +42,7 @@ def energy_density(c):
     f.curve(lambda r: (A / r) ** 2, A, B, color="accent")
     c.label(f(1.0, (A / 1.0) ** 2), r"u_E(r)/u_E(a)", pos="above right", color="accent")
     f.curve(lambda r: math.log(r / A) / math.log(B / A), A, B, color="ink", width=0.8, dash="dashed")
-    c.text(f(1.2, math.log(1.2 / A) / math.log(B / A)), "part inside r", pos="above left")
+    c.text(f(1.2, math.log(1.2 / A) / math.log(B / A)), "part inside $r$", pos="above left")
     c.path([f(RM, 0), f(RM, 0.5), f(0, 0.5)], color="muted", width=0.4, dash="dotted")
     f.point(RM, 0.5)
     f.point(B, (A / B) ** 2, color="accent")
