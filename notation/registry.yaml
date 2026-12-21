@@ -1288,3 +1288,7 @@ symbols:
     macro: 'a_\mathrm{cm}'
     meaning: the acceleration of the centre of a rolling body
     volume: F3
+  - latex: 'x_\mathrm{cm}'
+    macro: 'x_\mathrm{cm}'
+    meaning: the x coordinate of the centre of mass
+    volume: F3

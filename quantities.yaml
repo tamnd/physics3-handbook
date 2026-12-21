@@ -381,6 +381,56 @@
   dim: T^-1
   unit: rad/s
   home: F3/04-multiple-integrals
+- symbol: v_\mathrm{cm}
+  name: speed of the centre of a rolling body
+  dim: L T^-1
+  unit: m/s
+  home: F3/04-multiple-integrals
+- symbol: \mu
+  name: coefficient of static friction
+  dim: 1
+  unit: 1
+  home: F3/04-multiple-integrals
+- symbol: c
+  name: third semi-axis of an ellipsoid
+  dim: L
+  unit: m
+  home: F3/04-multiple-integrals
+- symbol: f
+  name: flattening of the Earth
+  dim: 1
+  unit: 1
+  home: F3/04-multiple-integrals
+- symbol: T
+  name: period of a swing or of a turn
+  dim: T
+  unit: s
+  home: F3/04-multiple-integrals
+- symbol: L
+  name: angular momentum
+  dim: M L^2 T^-1
+  unit: kg m^2/s
+  home: F3/04-multiple-integrals
+- symbol: K
+  name: kinetic energy
+  dim: M L^2 T^-2
+  unit: J
+  home: F3/04-multiple-integrals
+- symbol: \Phi
+  name: gravitational potential, energy per mass
+  dim: L^2 T^-2
+  unit: J/kg
+  home: F3/04-multiple-integrals
+- symbol: n
+  name: number of squares or rings along a side
+  dim: 1
+  unit: 1
+  home: F3/04-multiple-integrals
+- symbol: N
+  name: number of random points
+  dim: 1
+  unit: 1
+  home: F3/04-multiple-integrals
 
 # M1 Mechanics
 
