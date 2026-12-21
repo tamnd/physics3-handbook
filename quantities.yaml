@@ -125,8 +125,8 @@
   home: F3/02-series
 - symbol: a
   name: point about which a Taylor series is expanded
-  dim: L
-  unit: m
+  dim: 1
+  unit: 1
   home: F3/02-series
 - symbol: R_n
   name: remainder of a Taylor series after the term of order n
@@ -208,6 +208,31 @@
   dim: M
   unit: kg
   home: F3/02-series
+- symbol: v
+  name: speed
+  dim: L T^-1
+  unit: m/s
+  home: F3/02-series
+- symbol: x
+  name: variable of a series, a pure number
+  dim: 1
+  unit: 1
+  home: F3/02-series
+- symbol: a_n
+  name: arithmetic mean of a step of the arithmetic-geometric mean
+  dim: 1
+  unit: 1
+  home: F3/02-series
+- symbol: b_n
+  name: geometric mean of a step of the arithmetic-geometric mean
+  dim: 1
+  unit: 1
+  home: F3/02-series
+- symbol: b
+  name: geometric mean of a step of the arithmetic-geometric mean
+  dim: 1
+  unit: 1
+  home: F3/02-series
 
 # F3 chapter 4, Multiple integrals
 
@@ -216,6 +241,7 @@
   dim: L
   unit: m
   home: F3/04-multiple-integrals
+  chapters: [F3/02-series]
 - symbol: y
   name: coordinate along the y axis
   dim: L

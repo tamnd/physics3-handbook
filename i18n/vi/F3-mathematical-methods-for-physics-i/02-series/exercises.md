@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F3-mathematical-methods-for-physics-i/02-series/exercises.md
-source_hash: "7da9f186"
+source_hash: "81090357"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,7 +49,7 @@ Một sai phân trung tâm với bước $h$ có sai số $h^2\lvert f''' \rvert
 ## Tham số nhỏ
 
 ::: exercise exr:ser-mountain-g {level=1 kind=context}
-Đỉnh Everest cao \qty{8849}{m} so với mực nước biển. Lấy $R = \qty{6371}{km}$. (a) Ở bậc nhất, $g$ ở đó nhỏ hơn một phần bao nhiêu? (b) Một đồng hồ quả lắc chạy đúng ở mực nước biển được mang lên đỉnh. Mỗi ngày nó chạy chậm bao nhiêu giây? (c) Ở đây bậc nhất có đủ tốt không? Cho độ lớn của số hạng tiếp theo.
+Đỉnh Everest cao \qty{8849}{m} so với mực nước biển. Lấy $R = \const{R_E_mean}$. (a) Ở bậc nhất, $g$ ở đó nhỏ hơn một phần bao nhiêu? (b) Một đồng hồ quả lắc chạy đúng ở mực nước biển được mang lên đỉnh. Mỗi ngày nó chạy chậm bao nhiêu giây? (c) Ở đây bậc nhất có đủ tốt không? Cho độ lớn của số hạng tiếp theo.
 :::
 
 ::: exercise exr:ser-horizon {level=1 kind=derivation}
@@ -73,7 +73,7 @@ Một khối lập phương bằng nhôm được nung nóng thêm \qty{50}{K}. 
 :::
 
 ::: exercise exr:ser-gps {level=2 kind=context}
-Các đồng hồ của vệ tinh GPS chuyển động trên các quỹ đạo bán kính $r = \qty{26560}{km}$. Hai hiệu ứng tương đối tính thay đổi nhịp của chúng so với một đồng hồ trên mặt đất [@ashby2003]. Ở bậc nhất, một đồng hồ chuyển động chạy chậm đi một phần $v^2/(2c^2)$, và một đồng hồ ở cao hơn trong trường hấp dẫn của Trái Đất chạy nhanh lên một phần $(GM/c^2)(1/R - 1/r)$. (a) Tìm tốc độ $v = \sqrt{GM/r}$ của một vệ tinh. (b) Tìm hai hiệu ứng tính bằng micrô giây mỗi ngày, với $R = \qty{6371}{km}$, và tổng của chúng. (c) Hai tham số nhỏ là gì, và tại sao bậc nhất là đủ? (d) Ánh sáng đi được khoảng \qty{30}{cm} trong một nanô giây. Sau một ngày không có hiệu chỉnh, một vị trí sẽ sai lệch bao xa?
+Các đồng hồ của vệ tinh GPS chuyển động trên các quỹ đạo bán kính $r = \qty{26560}{km}$. Hai hiệu ứng tương đối tính thay đổi nhịp của chúng so với một đồng hồ trên mặt đất [@ashby2003]. Ở bậc nhất, một đồng hồ chuyển động chạy chậm đi một phần $v^2/(2c^2)$, và một đồng hồ ở cao hơn trong trường hấp dẫn của Trái Đất chạy nhanh lên một phần $(GM/c^2)(1/R - 1/r)$. (a) Tìm tốc độ $v = \sqrt{GM/r}$ của một vệ tinh. (b) Tìm hai hiệu ứng tính bằng micrô giây mỗi ngày, với $R = \const{R_E_mean}$, và tổng của chúng. (c) Hai tham số nhỏ là gì, và tại sao bậc nhất là đủ? (d) Ánh sáng đi được khoảng \qty{30}{cm} trong một nanô giây. Sau một ngày không có hiệu chỉnh, một vị trí sẽ sai lệch bao xa?
 :::
 
 ## Sai số và con lắc

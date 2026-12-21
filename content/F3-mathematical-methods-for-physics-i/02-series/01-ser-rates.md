@@ -73,7 +73,7 @@ A phone in a lift reads the air pressure with its barometer. In still air, the p
 $$ \frac{\mathrm{d}p}{\mathrm{d}t} = \frac{\mathrm{d}p}{\mathrm{d}z}\,\frac{\mathrm{d}z}{\mathrm{d}t} = -\rho g v = -(\qty{1.20}{kg/m^3})(\const{g})(\qty{3.0}{m/s}) = \qty{-35.3}{Pa/s} . $$
 The ride of \qty{90}{m} takes \qty{30}{s} (@fig:ser-lift-pressure), and the pressure falls by $(\qty{1.20}{kg/m^3})(\const{g})(\qty{90}{m}) = \qty{1059}{Pa}$, about \qty{10.6}{hPa}.
 
-*Check.* The units: $\mathrm{kg\,m^{-3}} \cdot \mathrm{m\,s^{-2}} \cdot \mathrm{m\,s^{-1}} = \mathrm{kg\,m^{-1}\,s^{-3}} = \mathrm{Pa\,s^{-1}}$. The pressure at sea level is about \qty{1013}{hPa}, so the ride changes it by 1 percent. The app phyphox [@staacks2018] shows the pressure to \qty{0.01}{hPa}, so a ride of one floor is easy to see. Read the other way, the rate of the pressure gives the speed of the lift.
+*Check.* The units: $\mathrm{kg\,m^{-3}} \cdot \mathrm{m\,s^{-2}} \cdot \mathrm{m\,s^{-1}} = \mathrm{kg\,m^{-1}\,s^{-3}} = \mathrm{Pa\,s^{-1}}$. The pressure at sea level is about \const{atm}, so the ride changes it by 1 percent. The app phyphox [@staacks2018] shows the pressure to \qty{0.01}{hPa}, so a ride of one floor is easy to see. Read the other way, the rate of the pressure gives the speed of the lift.
 :::
 
 ::: figure fig:ser-lift-pressure {fig=f3-02-lift-pressure width=0.85}

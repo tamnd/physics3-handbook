@@ -1,7 +1,7 @@
 ---
 title: Tham số nhỏ
 source: content/F3-mathematical-methods-for-physics-i/02-series/03-ser-small-parameter.md
-source_hash: "ae261c3c"
+source_hash: "ba05e348"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ $$ \frac{g(h)}{g_0} = 1 - 2\,\frac{h}{R} + 3\left(\frac{h}{R}\right)^2 - 4\left(
 :::
 
 ::: example ex:ser-iss-gravity (Trọng lực ở độ cao của ISS)
-Trạm Vũ trụ Quốc tế bay ở độ cao khoảng $h = \qty{400}{km}$ so với mặt đất. Lấy bán kính Trái Đất là $R = \qty{6371}{km}$ và $g_0 = \const{g}$. Tìm $g$ ở độ cao của trạm ở bậc nhất, và sai số của nó.
+Trạm Vũ trụ Quốc tế bay ở độ cao khoảng $h = \qty{400}{km}$ so với mặt đất. Lấy bán kính Trái Đất là $R = \const{R_E_mean}$ và $g_0 = \const{g}$. Tìm $g$ ở độ cao của trạm ở bậc nhất, và sai số của nó.
 
 *Ước lượng.* $h/R \approx 400/6400 = 1/16$, nên $g$ nhỏ hơn khoảng $2/16$, tức 12 phần trăm.
 
