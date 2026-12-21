@@ -5,7 +5,7 @@ title: Notes
 ## History
 
 ::: note {for=history}
-Cavalieri made the comparison of slices a rule in 1635: two solids whose slices at every height have equal areas have equal volumes [@cavalieri1635]. @exr:mul-two-cylinders uses the same idea. Newton proved in the Principia that a uniform shell attracts a body outside it as if all its mass were at the centre, and a body inside it not at all [@newton1687, Book I, Propositions 70 and 71]. That is the result of @exr:mul-shell-potential. Euler named the moment of inertia in 1765 and built the turning of a rigid body on it [@euler1765]. Jacobi studied the determinant of the partial derivatives in 1841 [@jacobi1841]. The inside of the Earth came last: in 1981 Dziewonski and Anderson fitted one profile to the waves, to the ringing of the whole Earth, and to its mass and moment of inertia [@dziewonski1981].
+Cavalieri made the comparison of slices a rule in 1635: two solids whose slices at every height have equal areas have equal volumes [@cavalieri1635]. @exr:mul-two-cylinders uses the same idea. Newton proved in the Principia that a uniform shell attracts a body outside it as if all its mass were at the centre, and a body inside it not at all [@newton1687, Book I, Propositions 71 and 70]. That is the result of @exr:mul-shell-potential. Euler named the moment of inertia in 1765 and built the turning of a rigid body on it [@euler1765]. Jacobi studied the determinant of the partial derivatives in 1841 [@jacobi1841]. The inside of the Earth came last: in 1981 Dziewonski and Anderson fitted one profile to the waves, to the ringing of the whole Earth, and to its mass and moment of inertia [@dziewonski1981].
 :::
 
 ## Where it goes

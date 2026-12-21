@@ -17,7 +17,7 @@ title: "Lab: the centre of mass of a shape"
 
 1. Draw a rectangle of \qty{24.0}{cm} by \qty{18.0}{cm} on the card. Put the origin at its bottom left corner, with $x$ along the bottom edge and $y$ up the left edge.
 2. Draw a half circle of radius \qty{8.0}{cm} with its centre on the bottom edge at $x = \qty{10.0}{cm}$. Cut out the rectangle, then cut the half disc out of it, so that the card has a round notch from $x = \qty{2.0}{cm}$ to $x = \qty{18.0}{cm}$.
-3. Make three holes of about \qty{3}{mm} with the pin: hole A at $(1.0, 5.0)$, hole B at $(23.0, 5.0)$ and hole C at $(12.0, 17.0)$, in centimetres. Turn the pin in each hole so that the card swings freely.
+3. Push the pin through the card at three points and widen each hole to about \qty{3}{mm} with the pencil point: hole A at $(1.0, 5.0)$, hole B at $(23.0, 5.0)$ and hole C at $(12.0, 17.0)$, in centimetres. Turn the pin in each hole so that the card swings freely.
 4. Hang the card from the pin through hole A, and the plumb line from the same pin, in front of the card. Wait until both are still, tap the card gently and let it settle again, to free it from the friction at the pin.
 5. Mark where the thread crosses the far edge of the card with a fine dot. Take the card down and draw the line from the hole to the dot.
 6. Repeat steps 4 and 5 with the holes B and C, and read the three points where the lines cross in pairs, to \qty{0.5}{mm}.
@@ -36,9 +36,9 @@ A craft knife slips on card. Cut on a cutting board, keep the hand that holds th
 
 *The exact value.* The card is a rectangle with a half disc taken away. Treat the half disc as a body of negative mass: the moment of the card is the moment of the rectangle minus the moment of the half disc. The rectangle has the area \qty{432}{cm^2} and its centre at $(12.00, 9.00)$ cm. The half disc has the area $\pi R^2/2 = \qty{100.53}{cm^2}$, and by @ex:mul-half-disc its centre is at $x = \qty{10.00}{cm}$ and at the height $4R/(3\pi) = \qty{3.395}{cm}$. The card has the area \qty{331.47}{cm^2}, the difference, and
 $$ x_\mathrm{cm} = \frac{432 \times 12.00 - 100.53 \times 10.00}{331.47}\ \mathrm{cm} = \qty{12.607}{cm} , \qquad y_\mathrm{cm} = \frac{432 \times 9.00 - 100.53 \times 3.395}{331.47}\ \mathrm{cm} = \qty{10.700}{cm} . $$
-The notch pulls the centre of mass up and to the right of the middle of the rectangle, away from the missing mass.
+Cutting the notch moves the centre of mass up and to the right of the middle of the rectangle, away from the missing mass.
 
-*The count.* The notch holds 104 squares of \qty{1}{cm} whose centres are inside it: 16, 16, 16, 14, 14, 12, 10 and 6 in the rows from the bottom. That is \qty{104}{cm^2}, 3.4 percent more than the exact area of the notch. The rows are symmetric about $x = \qty{10}{cm}$, so the sum of the $x$ of their centres is $104 \times \qty{10}{cm}$. The sum of their heights is \qty{360}{cm}, row by row from $16 \times 0.5$ to $6 \times 7.5$. The card keeps $432 - 104 = 328$ squares, and the same subtraction as above gives
+*The count.* The notch holds 104 squares of \qty{1}{cm} whose centres are inside it: 16, 16, 16, 14, 14, 12, 10 and 6 in the rows from the bottom. That is \qty{104}{cm^2}, 3.5 percent more than the exact area of the notch. The rows are symmetric about $x = \qty{10}{cm}$, so the sum of the $x$ of their centres is $104 \times \qty{10}{cm}$. The sum of their heights is \qty{360}{cm}, row by row from $16 \times 0.5$ to $6 \times 7.5$. The card keeps $432 - 104 = 328$ squares, and the same subtraction as above gives
 $$ x_\mathrm{cm} = \frac{432 \times 12 - 104 \times 10}{328}\ \mathrm{cm} = \qty{12.63}{cm} , \qquad y_\mathrm{cm} = \frac{432 \times 9 - 360}{328}\ \mathrm{cm} = \qty{10.76}{cm} . $$
 This is the double integral of @eq:mul-centre-of-mass done as a sum. It is \qty{0.03}{cm} and \qty{0.06}{cm} off, because a square at the curved edge is either all in or all out. Squares of \qty{0.5}{cm} give 406 squares in the notch and the centre of mass $(12.61, 10.72)$ cm, three to four times closer.
 
@@ -56,7 +56,7 @@ This is the double integral of @eq:mul-centre-of-mass done as a sum. It is \qty{
 | 2 and 3 | $(12.65, 10.60)$ |
 | 1 and 3 | $(12.60, 10.85)$ |
 
-The three lines form a small triangle, \qty{3}{mm} across, and its size shows how well a line can be hung and drawn. The mean of the three corners is the best value, $(12.55, 10.73)$ cm. The standard deviations of the three values are \qty{0.13}{cm} in $x$ and in $y$, so the standard uncertainty of the mean is about $\qty{0.13}{cm}/\sqrt3 = \qty{0.08}{cm}$ in each coordinate. The plumb lines give
+The three lines form a small triangle, \qty{3}{mm} across, and its size shows how well a line can be hung and drawn. The mean of the three corners is the best value, $(12.55, 10.73)$ cm. The standard deviations of the three values are \qty{0.13}{cm} in $x$ and in $y$, so the standard uncertainty of the mean is about $\qty{0.13}{cm}/\sqrt3 = \qty{0.08}{cm}$ in each coordinate, a rough value, because each line enters two of the three corners. The plumb lines give
 $$ x_\mathrm{cm} = \qty{12.55(8)}{cm} , \qquad y_\mathrm{cm} = \qty{10.73(8)}{cm} . $$
 
 *The comparison* is in @fig:mul-lab-results. The hanging differs from the exact value by \qty{-0.06}{cm} in $x$ and \qty{+0.03}{cm} in $y$, both within one standard uncertainty, and the count is as close. Both methods find the centre of mass to better than \qty{1}{mm} on a card of \qty{24}{cm}.
@@ -67,4 +67,4 @@ Simulated readings of @lab:mul-cardboard, in a square of \qty{1}{cm} round the c
 
 Three effects can move a real result by more than the scatter. The pin has friction, so the card stops a little before the line through the centre of mass is vertical; the tap of step 4 makes this small. The thread hangs in front of the card, so the eye must look straight at the card when it marks the dot. And the card may not be uniform: a mass per area that grows evenly by 5 percent from the left edge to the right edge moves $x_\mathrm{cm}$ by about \qty{1}{mm}. The hanging measures the true centre of mass, uniform or not; the count and the formula assume a uniform card.
 
-*What the lab shows.* A count of squares does the double integral of @eq:mul-centre-of-mass by hand to a fraction of a millimetre, and a notch can be taken away as a body of negative mass. The hanging needs no shape at all: it works for a card of any shape and any thickness. @exr:mul-lab-cm tests what it can see, and @exr:mul-card-pendulum swings the same card on its pin.
+*What the lab shows.* A count of squares does the double integral of @eq:mul-centre-of-mass by hand to a fraction of a millimetre, and a notch can be taken away as a body of negative mass. The hanging needs no formula for the shape: it works for a flat card of any outline and any thickness. @exr:mul-lab-cm tests what it can see, and @exr:mul-card-pendulum swings the same card on its pin.

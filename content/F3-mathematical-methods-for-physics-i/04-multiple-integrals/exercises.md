@@ -103,7 +103,7 @@ Use the simulated readings of @lab:mul-cardboard, or your own. (a) From the hole
 :::
 
 ::: exercise exr:mul-prem-shells {level=2 kind=data}
-The file `prem-profile.csv` of the data set `prem` gives the density of PREM every \qty{10}{km}, with two rows at each boundary. (a) Find the mass, the moment of inertia and the factor of the Earth by the trapezoid rule, and compare with @ex:mul-earth-mass. (b) Find the radius of the ball that holds half the mass, and compare with a uniform Earth. (c) Repeat (a) with a step of \qty{100}{km}, first without the extra rows at the boundaries and then with them. Explain the difference.
+The file `prem-profile.csv` of the data set `prem` gives the density of PREM every \qty{10}{km}, with two rows at each boundary. (a) Find the mass, the moment of inertia and the factor of the Earth by the trapezoid rule, and compare with @ex:mul-earth-mass. (b) Find the radius of the ball that holds half the mass, and compare with a uniform Earth. (c) Repeat (a) with the rows every \qty{100}{km} and the row at the surface, first without the extra rows at the boundaries and then with them. Explain the difference.
 :::
 
 ::: exercise exr:mul-go-disc {level=2 kind=computation}

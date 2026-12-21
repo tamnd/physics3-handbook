@@ -34,7 +34,7 @@ title: Solutions
 ::: answer chk:mul-cylindrical-spherical
 1. $I = \int_0^h\int_0^{2\pi}\int_0^R \rho\,s^2\,s\,\mathrm{d}s\,\mathrm{d}\varphi\,\mathrm{d}z = \pi\rho h R^4/2$, and with $M = \pi\rho h R^2$ this is $\tfrac12 MR^2$. Each slice is a disc with the same factor, so the height adds mass but does not move it from the axis.
 2. With $R_1 = R/2$, $\beta = \tfrac25 (1 - (1/2)^5)/(1 - (1/2)^3) = \tfrac25 \times \tfrac{31}{28} = 0.443$, about a sixth of the way from $\tfrac25$ to $\tfrac23$. Most of the mass is in the outer half.
-3. $t = \sqrt{2d(1 + \beta)/(g\sin\alpha)}$ with $d = \qty{1.0}{m}$ and $\alpha = 5^\circ$ gives \qty{1.873}{s} for the disc and \qty{1.810}{s} for the ball. The ball wins by \qty{0.064}{s}.
+3. $t = \sqrt{2d(1 + \beta)/(g\sin\alpha)}$ with $d = \qty{1.0}{m}$ and $\alpha = 5^\circ$ gives \qty{1.873}{s} for the disc and \qty{1.810}{s} for the ball. The ball wins by \qty{0.063}{s}.
 :::
 
 ::: answer chk:mul-jacobian
@@ -56,7 +56,7 @@ title: Solutions
 :::
 
 ::: solution exr:mul-predict-check
-(a) $v_\mathrm{cm} = \sqrt{2gd\sin\alpha/(1 + \beta)}$, with $2gd\sin\alpha = \qty{6.81}{m^2/s^2}$ for $d = \qty{2.00}{m}$ and $\alpha = 10^\circ$. The factors 0.4, 0.5, $\tfrac23$ and 1 give \qty{2.206}{m/s}, \qty{2.131}{m/s}, \qty{2.022}{m/s} and \qty{1.846}{m/s}. (b) With $\beta = 0$, $v_\mathrm{cm} = \qty{2.610}{m/s}$ and $t = 2d/v_\mathrm{cm} = \qty{1.53}{s}$. The block puts no energy into turning. (c) The ratio of the radii is 0.9, and $\beta = \tfrac12(1 + 0.9^2) = 0.905$, close to a ring. Then $v_\mathrm{cm} = \qty{1.891}{m/s}$ and $t = \qty{2.115}{s}$.
+(a) $v_\mathrm{cm} = \sqrt{2gd\sin\alpha/(1 + \beta)}$, with $2gd\sin\alpha = \qty{6.81}{m^2/s^2}$ for $d = \qty{2.00}{m}$ and $\alpha = 10^\circ$. The factors 0.4, 0.5, $\tfrac23$ and 1 give \qty{2.206}{m/s}, \qty{2.131}{m/s}, \qty{2.022}{m/s} and \qty{1.846}{m/s}. (b) With $\beta = 0$, $v_\mathrm{cm} = \qty{2.610}{m/s}$ and $t = 2d/v_\mathrm{cm} = \qty{1.53}{s}$. The block puts no energy into turning. (c) The ratio of the radii is 0.9, and $\beta = \tfrac12(1 + 0.9^2) = 0.905$, close to a ring. Then $v_\mathrm{cm} = \qty{1.891}{m/s}$ and $t = \qty{2.11}{s}$.
 :::
 
 ::: answer exr:mul-phone-plate
@@ -96,7 +96,7 @@ title: Solutions
 :::
 
 ::: solution exr:mul-parallel-axis
-(a) Put the origin at the centre of mass and the new axis at $(d_x, d_y)$, with $d^2 = d_x^2 + d_y^2$. Then $I = \iint ((x - d_x)^2 + (y - d_y)^2)\sigma\,\mathrm{d}A = I_\mathrm{cm} - 2d_x\iint x\sigma\,\mathrm{d}A - 2d_y\iint y\sigma\,\mathrm{d}A + Md^2$. The two middle integrals are $M$ times the coordinates of the centre of mass, which are zero. (b) $\tfrac12 MR^2 + MR^2 = \tfrac32 MR^2$. (c) The door is a plate turning about an axis in its plane, along one edge. About the vertical axis through its middle $I_\mathrm{cm} = M\ell^2/12 = \qty{1.69}{kg m^2}$, and with $d = \ell/2$ the hinges give $M\ell^2/12 + M\ell^2/4 = M\ell^2/3 = \qty{6.75}{kg m^2}$, four times as much.
+(a) Put the origin at the centre of mass and the new axis at $(d_x, d_y)$, with $d^2 = d_x^2 + d_y^2$. Then $I = \iint ((x - d_x)^2 + (y - d_y)^2)\sigma\,\mathrm{d}A = I_\mathrm{cm} - 2d_x\iint x\sigma\,\mathrm{d}A - 2d_y\iint y\sigma\,\mathrm{d}A + Md^2$. The two middle integrals are $M$ times the coordinates of the centre of mass, which are zero. The same steps with $x^2$ alone in place of $x^2 + y^2$ prove the rule for an axis in the plane of the plate, which the door of (c) needs. (b) $\tfrac12 MR^2 + MR^2 = \tfrac32 MR^2$. (c) The door is a plate turning about an axis in its plane, along one edge. About the vertical axis through its middle $I_\mathrm{cm} = M\ell^2/12 = \qty{1.69}{kg m^2}$, and with $d = \ell/2$ the hinges give $M\ell^2/12 + M\ell^2/4 = M\ell^2/3 = \qty{6.75}{kg m^2}$, four times as much.
 :::
 
 ::: answer exr:mul-hatch
@@ -172,7 +172,7 @@ The cylinder along $x$ is $y^2 + z^2 \le R^2$, and the one along $y$ is $x^2 + z
 :::
 
 ::: solution exr:mul-ellipsoid
-(a) The stretch has $\lvert J \rvert = abc$ in three dimensions, so the volume is $abc$ times that of the unit ball, $4\pi abc/3$. (b) $c = \qty{6356752.3}{m}$, \qty{21385}{m} shorter than $a$. The volume is $4\pi a^2 c/3 = \qty{1.08321e21}{m^3}$. The ball of the same volume has the radius $(a^2 c)^{1/3} = \qty{6371000.8}{m}$, and the mean radius $(2a + c)/3$ is the value of \const{R_E_mean}. They differ by \qty{8}{m} in \qty{6371}{km}. Both are $a(1 - f/3)$ to first order in the flattening, and the difference is $af^2/9$.
+(a) The stretch has $\lvert J \rvert = abc$ in three dimensions, so the volume is $abc$ times that of the unit ball, $4\pi abc/3$. (b) $c = \qty{6356752.3}{m}$, \qty{21385}{m} shorter than $a$. The volume is $4\pi a^2 c/3 = \qty{1.08321e21}{m^3}$. The ball of the same volume has the radius $(a^2 c)^{1/3} = \qty{6371000.8}{m}$, and the mean radius $(2a + c)/3$ is the value $\const[full]{R_E_mean}$. They differ by \qty{8}{m} in \qty{6371}{km}. Both are $a(1 - f/3)$ to first order in the flattening, and the difference is $af^2/9$.
 :::
 
 ::: answer exr:mul-earth-spin
@@ -204,11 +204,11 @@ The band at $\theta$ holds the fraction $\tfrac12\sin\theta\,\mathrm{d}\theta$ o
 :::
 
 ::: answer exr:mul-prem-shells
-(a) \qty{5.9732e24}{kg}, \qty{8.0202e37}{kg m^2} and 0.3308. (b) About \qty{4480}{km}, 0.70 of the radius, against 0.79 for a uniform Earth. (c) 0.75 percent low without the boundary rows, 0.02 percent with them.
+(a) \qty{5.9732e24}{kg}, \qty{8.0202e37}{kg m^2} and 0.3308. (b) About \qty{4480}{km}, 0.70 of the radius, against 0.79 for a uniform Earth. (c) 0.75 percent low without the boundary rows, 0.01 percent high with them.
 :::
 
 ::: solution exr:mul-prem-shells
-(a) The trapezoid rule on $4\pi r^2\rho$ and $\tfrac{8\pi}{3}r^4\rho$ over the 657 rows gives $M = \qty{5.97318e24}{kg}$, $I = \qty{8.02023e37}{kg m^2}$ and $\beta = 0.33080$, as in @ex:mul-earth-mass. (b) The running sum of the mass passes half of $M$ between \qty{4470}{km} and \qty{4480}{km}. A uniform ball holds half its mass inside $0.5^{1/3}R = \qty{5057}{km}$. Half the mass lies in the inner 35 percent of the volume. (c) With every tenth row and no boundary rows, $M = \qty{5.928e24}{kg}$, 0.75 percent low, and $\beta = 0.3297$. A step that crosses a jump draws a straight line across it, and at the core boundary the jump is \qty{4337}{kg/m^3}. With the boundary rows added, each piece lies inside one shell, where the density is smooth, and $M = \qty{5.9721e24}{kg}$, 0.02 percent low. Where the integrand jumps, put a point on each side.
+(a) The trapezoid rule on $4\pi r^2\rho$ and $\tfrac{8\pi}{3}r^4\rho$ over the 657 rows gives $M = \qty{5.97318e24}{kg}$, $I = \qty{8.02023e37}{kg m^2}$ and $\beta = 0.33080$, as in @ex:mul-earth-mass. (b) The running sum of the mass passes half of $M$ between \qty{4470}{km} and \qty{4480}{km}. A uniform ball holds half its mass inside $0.5^{1/3}R = \qty{5057}{km}$. Half the mass lies in the inner 35 percent of the volume. (c) With the rows every \qty{100}{km} and the row at the surface, and no boundary rows, $M = \qty{5.928e24}{kg}$, 0.75 percent low, and $\beta = 0.3297$. A step that crosses a jump draws a straight line across it, and at the core boundary the jump is \qty{4337}{kg/m^3}. With the boundary rows added, each piece lies inside one shell, where the density is smooth, and $M = \qty{5.9736e24}{kg}$, 0.008 percent above the sum with the step of \qty{10}{km}. Where the integrand jumps, put a point on each side.
 :::
 
 ::: answer exr:mul-go-disc
@@ -234,7 +234,7 @@ for i := 0; i < n; i++ {
 return sum / float64(count), count
 ```
 
-(a) With $n = 10$, 80 squares are in the disc, $\pi$ comes out as 3.20, and the factor is 0.5080. With $n = 100$ the factor is 0.5003755, and with $n = 1000$ it is 0.5000368, from 785456 squares. The error falls by 10 to 20 times for each factor of 10 in $n$, unevenly, because the squares at the edge go in or out in jumps. (b) The function `MonteCarlo` throws $N$ points. The root mean square error of 20 runs is $3.4 \times 10^{-2}$ for $N = 100$, $3.8 \times 10^{-3}$ for $10^4$, $3.4 \times 10^{-4}$ for $10^6$ and $9.7 \times 10^{-5}$ for $10^7$. It follows $0.326/\sqrt{N}$: the values of $r^2$ in the disc are spread evenly from 0 to 1, with the standard deviation $1/\sqrt{12} = 0.289$, and the fraction $\pi/4$ of the points falls in the disc. With $10^6$ points the grid is ten times closer (@fig:mul-exr-grid-mc). Random points win only in many dimensions, where a grid needs too many points. (c) In the function `Rings`, the mass $\sum r_i\,\Delta r$ is exactly $\tfrac12$, because the midpoint rule is exact for a straight line. The moment $\sum r_i^3\,\Delta r$ misses $\tfrac14$ by the error of the midpoint rule, $(\Delta r)^2 \int_0^1 6r\,\mathrm{d}r/24 = (\Delta r)^2/8$. So the factor is $\tfrac12 - 1/(4n^2)$, 0.4975 for $n = 10$. The rings use the symmetry of the disc.
+(a) With $n = 10$, 80 squares are in the disc, $\pi$ comes out as 3.20, and the factor is 0.5080. With $n = 100$ the factor is 0.5003755, and with $n = 1000$ it is 0.5000368, from 785456 squares. The error falls by about 20 and then 10 times for each factor of 10 in $n$, unevenly, because the squares at the edge go in or out in jumps. (b) The function `MonteCarlo` throws $N$ points. The root mean square error of 20 runs is $3.4 \times 10^{-2}$ for $N = 100$, $3.8 \times 10^{-3}$ for $10^4$, $3.4 \times 10^{-4}$ for $10^6$ and $9.7 \times 10^{-5}$ for $10^7$. It follows $0.326/\sqrt{N}$: the values of $r^2$ in the disc are spread evenly from 0 to 1, with the standard deviation $1/\sqrt{12} = 0.289$, and the fraction $\pi/4$ of the points falls in the disc. With $10^6$ points the grid is ten times closer (@fig:mul-exr-grid-mc). Random points win only in many dimensions, where a grid needs too many points. (c) In the function `Rings`, the mass $\sum r_i\,\Delta r$ is exactly $\tfrac12$, because the midpoint rule is exact for a straight line. The moment $\sum r_i^3\,\Delta r$ misses $\tfrac14$ by the error of the midpoint rule, $(\Delta r)^2 \int_0^1 6r\,\mathrm{d}r/24 = (\Delta r)^2/8$. So the factor is $\tfrac12 - 1/(4n^2)$, 0.4975 for $n = 10$. The rings use the symmetry of the disc.
 :::
 
 ::: answer exr:mul-card-pendulum
@@ -242,5 +242,5 @@ return sum / float64(count), count
 :::
 
 ::: solution exr:mul-card-pendulum
-(a) Work per area, in powers of centimetres. The rectangle has $(24^2 + 18^2)/12 = 75$ about its centre, and its centre is $(0.61, 1.70)$ from the centre of mass of the card, which adds $0.37 + 2.89$; times 432, that is 33807. The half disc has $R^2/2 = 32$ about the middle of its flat edge, $32 - 3.395^2 = 20.47$ about its own centre, and $20.47 + 2.61^2 + 7.30^2 = 80.63$ about the centre of mass of the card; times 100.53, that is 8106. The card has $33807 - 8106 = 25701$ over 331.47, so $I_\mathrm{cm}/M = \qty{77.5}{cm^2}$. (b) Hole C is at $d = \qty{6.33}{cm}$ from the centre of mass, and $I/M = (77.5 + 6.33^2)\ \mathrm{cm^2} = \qty{117.6}{cm^2}$. So $T = 2\pi\sqrt{\qty{117.6}{cm^2}/(\const{g} \times \qty{6.33}{cm})} = \qty{0.865}{s}$. (c) The rectangle has $d = \qty{8.0}{cm}$ and $I/M = \qty{139}{cm^2}$, so $T = \qty{0.836}{s}$. (d) $I/(Md) = I_\mathrm{cm}/(Md) + d$ is smallest at $d = \sqrt{I_\mathrm{cm}/M} = \qty{8.81}{cm}$, where it is $2 \times \qty{8.81}{cm}$, and $T = \qty{0.842}{s}$. Hole C, \qty{2.5}{cm} closer, swings only 3 percent slower: near the minimum the period hardly depends on $d$.
+(a) Work per area, in powers of centimetres. The rectangle has $(24^2 + 18^2)/12 = 75$ about its centre, and its centre is $(0.61, 1.70)$ from the centre of mass of the card, which adds $0.37 + 2.89$; times 432, that is 33807. The half disc has $R^2/2 = 32$ about the middle of its flat edge, $32 - 3.395^2 = 20.47$ about its own centre, and $20.47 + 2.61^2 + 7.30^2 = 80.62$ about the centre of mass of the card; times 100.53, that is 8105. The card has $33807 - 8105 = 25702$ over 331.47, so $I_\mathrm{cm}/M = \qty{77.5}{cm^2}$. (b) Hole C is at $d = \qty{6.33}{cm}$ from the centre of mass, and $I/M = (77.5 + 6.33^2)\ \mathrm{cm^2} = \qty{117.6}{cm^2}$. So $T = 2\pi\sqrt{\qty{117.6}{cm^2}/(\const{g} \times \qty{6.33}{cm})} = \qty{0.865}{s}$. (c) The rectangle has $d = \qty{8.0}{cm}$ and $I/M = \qty{139}{cm^2}$, so $T = \qty{0.836}{s}$. (d) $I/(Md) = I_\mathrm{cm}/(Md) + d$ is smallest at $d = \sqrt{I_\mathrm{cm}/M} = \qty{8.81}{cm}$, where it is $2 \times \qty{8.81}{cm}$, and $T = \qty{0.842}{s}$. Hole C, \qty{2.5}{cm} closer, swings only 3 percent slower: near the minimum the period hardly depends on $d$.
 :::

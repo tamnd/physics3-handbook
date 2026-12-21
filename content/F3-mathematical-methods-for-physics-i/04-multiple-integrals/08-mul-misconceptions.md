@@ -17,11 +17,11 @@ Three bodies whose centre of mass (accent dot) is off the body. A ring has it at
 :::
 
 ::: misconception mis:mul-order-limits (Swapping the order of integration means swapping the integrals)
-When the order changes, the limits change, and they must be read again from the picture (@sec:mul-double). Over the triangle $0 \le y \le x \le 1$, in units with no name, $\int_0^1\int_0^x y\,\mathrm{d}y\,\mathrm{d}x = \tfrac16$. Swap the two integrals and copy the limits, and $\int_0^1\int_0^y y\,\mathrm{d}x\,\mathrm{d}y = \tfrac13$: that is the integral over the other half of the square, $x \le y$. The right limits for $x$ at a fixed $y$ run from the slanted edge to the right edge, and $\int_0^1\int_y^1 y\,\mathrm{d}x\,\mathrm{d}y = \tfrac16$ again. Only for a rectangle are the limits of both orders the same numbers.
+When the order changes, the limits change, and they must be read again from the picture (@sec:mul-double). Over the triangle $0 \le y \le x \le 1$, in units with no name, $\int_0^1\int_0^x y\,\mathrm{d}y\,\mathrm{d}x = \tfrac16$. Swap the two integrals and swap the letters in the limits, and $\int_0^1\int_0^y y\,\mathrm{d}x\,\mathrm{d}y = \tfrac13$: that is the integral over the other half of the square, $x \le y$. The right limits for $x$ at a fixed $y$ run from the slanted edge to the right edge, and $\int_0^1\int_y^1 y\,\mathrm{d}x\,\mathrm{d}y = \tfrac16$ again. Only for a rectangle are the limits of both orders the same numbers.
 :::
 
 ::: misconception mis:mul-heavier-slower (A heavier body always rolls slower)
-In @eq:mul-rolling of @sec:mul-cylindrical-spherical the mass and the radius cancel, and only the factor $\beta$ is left. A steel ball and a glass marble take the same \qty{1.81}{s} down the slope of @ex:mul-rolling-race, and so does a uniform ball of any size. A heavy ring loses to a light disc. A full can and an empty can do roll at different speeds, but because their mass is spread in different ways, not because one is heavier.
+In @eq:mul-rolling of @sec:mul-cylindrical-spherical the mass and the radius cancel, and only the factor $\beta$ is left. A steel ball and a glass marble take the same \qty{1.81}{s} down the slope of @ex:mul-rolling-race, if they roll without slipping, and so does a uniform ball of any size. A heavy ring loses to a light disc. A full can and an empty can do roll at different speeds, but because the soup in the full can hardly turns with it (@sec:mul-cylindrical-spherical), not because it is heavier.
 :::
 
 ::: misconception mis:mul-centre-larger (Where the mass sits does not matter for the moment of inertia)
