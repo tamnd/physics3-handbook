@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/E1-electricity-and-magnetism/07-magnetic-field/exercises.md
-source_hash: "f0ccf030"
+source_hash: "cf053350"
 translator: agent
 reviewed_by: ""
 ---
@@ -131,7 +131,7 @@ Trong bài thực hành, các điểm $(B_x, B_y)$ nằm trên một đường t
 :::
 
 ::: exercise exr:mag-igrf-dip {level=2 kind=data}
-Một lưỡng cực đặt tại tâm Trái Đất cho, tại vĩ độ từ $\lambda_\mathrm{m}$, phần nằm ngang $H = B_\mathrm{e}\cos\lambda_\mathrm{m}$ và phần hướng xuống $Z = 2B_\mathrm{e}\sin\lambda_\mathrm{m}$, với $B_\mathrm{e}$ là từ trường tại xích đạo từ (Chương 8 chỉ ra điều này). (a) Chứng tỏ rằng góc từ khuynh của từ trường của một lưỡng cực cho bởi $\tan I = 2\tan\lambda_\mathrm{m}$. (b) Dùng bảng `data/E1/igrf-site/extract/sites.csv`. Với Hà Nội, London và Nairobi, tính góc từ khuynh của lưỡng cực từ cột `lat_m_deg`, và so sánh nó với góc từ khuynh $I$ của mô hình trong cột `I_deg`. (c) Trong 14 thành phố, độ chênh lệch lớn nhất ở thành phố nào? Điều này cho biết gì về từ trường của Trái Đất?
+Một lưỡng cực đặt tại tâm Trái Đất cho, tại vĩ độ từ $\lambda_\mathrm{m}$, phần nằm ngang $H = B_\mathrm{e}\cos\lambda_\mathrm{m}$ và phần hướng xuống $Z = 2B_\mathrm{e}\sin\lambda_\mathrm{m}$, với $B_\mathrm{e}$ là từ trường tại xích đạo từ (Chương 8 chỉ ra điều này). (a) Chứng tỏ rằng góc từ khuynh của từ trường của một lưỡng cực cho bởi $\tan\delta = 2\tan\lambda_\mathrm{m}$. (b) Dùng bảng `data/E1/igrf-site/extract/sites.csv`. Với Hà Nội, London và Nairobi, tính góc từ khuynh của lưỡng cực từ cột `lat_m_deg`, và so sánh nó với góc từ khuynh $\delta$ của mô hình trong cột `I_deg`. (c) Trong 14 thành phố, độ chênh lệch lớn nhất ở thành phố nào? Điều này cho biết gì về từ trường của Trái Đất?
 :::
 
 ::: exercise exr:mag-declination {level=2 kind=context}

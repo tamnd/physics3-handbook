@@ -43,7 +43,7 @@ title: Solutions
 ::: answer chk:mag-hall
 1. The magnetic force on the carriers reverses, so they gather on the other edge, and the Hall voltage changes sign.
 2. The current is carried by positive charges, or behaves as if it were: holes, as in a p-type semiconductor or in aluminium.
-3. $V_\mathrm{H} = IB/(nqt)$ is large when $n$ and $t$ are small. A thin layer of a semiconductor has millions of times fewer carriers than copper, so its voltage is large enough to read. A thick piece of copper gives a few microvolts or less.
+3. $V_\mathrm{H} = IB/(nqh)$ is large when $n$ and $h$ are small. A thin layer of a semiconductor has millions of times fewer carriers than copper, so its voltage is large enough to read. A thick piece of copper gives a few microvolts or less.
 :::
 
 ## Problems
@@ -353,7 +353,7 @@ In (a), use @eq:mag-torque with $\sin\theta \approx \theta$, and the equation of
 ::: solution exr:mag-hall-data
 (a) A least-squares fit of a line gives the slope $\qty{-62.6(2)}{mV/T}$ and the intercept $\qty{0.31(5)}{mV}$.
 
-(b) The Hall voltage has the sign of the carriers, so they are negative: the germanium is n-type. By @eq:mag-hall-voltage the slope is $k = V_\mathrm{H}/B = I/(nqt)$, so $n = I/(|k|\,et) = \qty{0.0100}{A}/(\qty{0.0626}{V/T} \times \const[4]{e} \times \qty{1.0e-3}{m}) = \qty{1.0e21}{m^-3}$.
+(b) The Hall voltage has the sign of the carriers, so they are negative: the germanium is n-type. By @eq:mag-hall-voltage the slope is $k = V_\mathrm{H}/B = I/(nqh)$, so $n = I/(|k|\,eh) = \qty{0.0100}{A}/(\qty{0.0626}{V/T} \times \const[4]{e} \times \qty{1.0e-3}{m}) = \qty{1.0e21}{m^-3}$.
 
 (c) The current makes a voltage along the strip by Ohm's law. If one contact is a little ahead of the other along the strip, the voltmeter sees a small part of this voltage. It depends on the current and on the place of the contacts, not on $B$, so it shifts the whole line by the same amount. When the field is reversed, the Hall voltage changes sign but this part does not. Half the difference of the two readings is the Hall voltage, without this part.
 :::
@@ -395,9 +395,9 @@ The second minus the third gives $-1088.64 = 67.2Q$, so $Q = -16.2$. The first m
 :::
 
 ::: solution exr:mag-igrf-dip
-(a) $\tan I = Z/H = 2B_\mathrm{e}\sin\lambda_\mathrm{m}/(B_\mathrm{e}\cos\lambda_\mathrm{m}) = 2\tan\lambda_\mathrm{m}$.
+(a) $\tan\delta = Z/H = 2B_\mathrm{e}\sin\lambda_\mathrm{m}/(B_\mathrm{e}\cos\lambda_\mathrm{m}) = 2\tan\lambda_\mathrm{m}$.
 
-(b) Hanoi: $\lambda_\mathrm{m} = 11.73^\circ$, so $\tan I = 2 \times 0.2076 = 0.415$ and $I = 22.6^\circ$, against $31.9^\circ$. London: $\lambda_\mathrm{m} = 53.16^\circ$, $\tan I = 2 \times 1.337 = 2.67$ and $I = 69.5^\circ$, against $66.5^\circ$. Nairobi: $\lambda_\mathrm{m} = -4.33^\circ$, $\tan I = 2 \times (-0.0757) = -0.151$ and $I = -8.6^\circ$, against $-22.5^\circ$.
+(b) Hanoi: $\lambda_\mathrm{m} = 11.73^\circ$, so $\tan\delta = 2 \times 0.2076 = 0.415$ and $\delta = 22.6^\circ$, against $31.9^\circ$. London: $\lambda_\mathrm{m} = 53.16^\circ$, $\tan\delta = 2 \times 1.337 = 2.67$ and $\delta = 69.5^\circ$, against $66.5^\circ$. Nairobi: $\lambda_\mathrm{m} = -4.33^\circ$, $\tan\delta = 2 \times (-0.0757) = -0.151$ and $\delta = -8.6^\circ$, against $-22.5^\circ$.
 
 (c) The differences for all 14 cities are in @fig:mag-igrf-dip. The largest is at Nairobi, $13.9^\circ$, and Sao Paulo and Cape Town differ by about $12^\circ$. The dipole gives the right sign and the rough size of the dip everywhere, so the field of the Earth is mostly a dipole. But differences of $10^\circ$ show that it has other parts too, of smaller scale, from the flow in the core. In the South Atlantic the field is also unusually weak: Sao Paulo has the smallest $B$ of the table, $\qty{22.8}{\mu T}$.
 :::

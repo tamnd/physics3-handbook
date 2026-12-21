@@ -45,7 +45,7 @@ The energy $U$ (solid) and the torque $\tau$ (dashed) of a magnetic dipole again
 A compass needle is a small magnet, and a magnet has a magnetic dipole moment, like a coil (Chapter 9 shows where it comes from). The field of the Earth turns the needle until its moment points along the horizontal part of $\mathbf{B}$. The end of the needle at the head of $\mathbf{m}$ is its north pole. This is the turn that Oersted saw in @fig:mag-opening: the wire made a field at the needle, and the needle turned toward it.
 
 ::: example ex:mag-coil-torque (The torque on a small coil)
-A coil of $N = 100$ turns, $\qty{2.0}{cm}$ by $\qty{3.0}{cm}$, carries $I = \qty{0.50}{A}$ in a field of $\qty{0.20}{T}$. Find its magnetic dipole moment, the largest torque on it, and the work to turn it from $\mathbf{m}$ along $\mathbf{B}$ to $\mathbf{m}$ against $\mathbf{B}$.
+A coil of $N = 100$ turns, $\qty{2.0}{cm}$ by $\qty{3.0}{cm}$, carries $I = \qty{0.50}{A}$ in a field $B = \qty{0.20}{T}$. Find its magnetic dipole moment, the largest torque on it, and the work to turn it from $\mathbf{m}$ along $\mathbf{B}$ to $\mathbf{m}$ against $\mathbf{B}$.
 
 The area is $A = \qty{6.0e-4}{m^2}$, so $m = NIA = 100 \times \qty{0.50}{A} \times \qty{6.0e-4}{m^2} = \qty{0.030}{A m^2}$. The largest torque is $mB = \qty{0.030}{A m^2} \times \qty{0.20}{T} = \qty{6.0e-3}{N m}$, the torque of a force of $\qty{0.60}{N}$ on a lever of $\qty{1}{cm}$. By @eq:mag-dipole-energy, the work is $U(180^\circ) - U(0) = 2mB = \qty{0.012}{J}$.
 :::
@@ -63,7 +63,7 @@ The torque of one coil still drops to zero twice in each turn. Real motors have 
 ::: example ex:mag-toy-motor (A toy motor)
 The coil of @ex:mag-coil-torque turns in a motor with a commutator at 1500 turns per minute. Find the average torque and the average mechanical power.
 
-The average torque is $(2/\pi)mB = (2/\pi) \times \qty{6.0e-3}{N m} = \qty{3.8e-3}{N m}$. The angular velocity is $\omega = 2\pi \times 1500/(\qty{60}{s}) = \qty{157}{rad/s}$, so the power is $P = \tau\omega = \qty{0.60}{W}$. A toy motor of this size takes about $\qty{1}{W}$ from its battery. The rest heats the wire and is lost to friction.
+The average torque is $\tau = (2/\pi)mB = (2/\pi) \times \qty{6.0e-3}{N m} = \qty{3.8e-3}{N m}$. The angular velocity is $\omega = 2\pi \times 1500/(\qty{60}{s}) = \qty{157}{rad/s}$, so the power is $P = \tau\omega = \qty{0.60}{W}$. A toy motor of this size takes about $\qty{1}{W}$ from its battery. The rest heats the wire and is lost to friction.
 :::
 
 ## The galvanometer

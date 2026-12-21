@@ -1,7 +1,7 @@
 ---
 title: Mômen lực tác dụng lên một vòng dây
 source: content/E1-electricity-and-magnetism/07-magnetic-field/04-mag-torque.md
-source_hash: "982202f6"
+source_hash: "f6343afa"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,7 +49,7 @@ Năng lượng $U$ (nét liền) và mômen lực $\tau$ (nét đứt) của m�
 Kim la bàn là một nam châm nhỏ, và một nam châm có mômen lưỡng cực từ, giống như một cuộn dây (Chương 9 cho thấy mômen đó từ đâu mà có). Từ trường của Trái Đất làm quay kim cho tới khi mômen của nó hướng theo phần nằm ngang của $\mathbf{B}$. Đầu kim ở phía đầu mũi tên của $\mathbf{m}$ là cực bắc của nó. Đây là chuyển động quay mà Oersted đã thấy trong @fig:mag-opening: dây dẫn tạo ra một từ trường tại chỗ kim, và kim quay theo từ trường đó.
 
 ::: example ex:mag-coil-torque (Mômen lực tác dụng lên một cuộn dây nhỏ)
-Một cuộn dây có $N = 100$ vòng, kích thước $\qty{2.0}{cm}$ nhân $\qty{3.0}{cm}$, mang dòng điện $I = \qty{0.50}{A}$ trong một từ trường $\qty{0.20}{T}$. Tìm mômen lưỡng cực từ của nó, mômen lực lớn nhất tác dụng lên nó, và công để quay nó từ vị trí $\mathbf{m}$ cùng chiều với $\mathbf{B}$ tới vị trí $\mathbf{m}$ ngược chiều với $\mathbf{B}$.
+Một cuộn dây có $N = 100$ vòng, kích thước $\qty{2.0}{cm}$ nhân $\qty{3.0}{cm}$, mang dòng điện $I = \qty{0.50}{A}$ trong một từ trường $B = \qty{0.20}{T}$. Tìm mômen lưỡng cực từ của nó, mômen lực lớn nhất tác dụng lên nó, và công để quay nó từ vị trí $\mathbf{m}$ cùng chiều với $\mathbf{B}$ tới vị trí $\mathbf{m}$ ngược chiều với $\mathbf{B}$.
 
 Diện tích là $A = \qty{6.0e-4}{m^2}$, nên $m = NIA = 100 \times \qty{0.50}{A} \times \qty{6.0e-4}{m^2} = \qty{0.030}{A m^2}$. Mômen lực lớn nhất là $mB = \qty{0.030}{A m^2} \times \qty{0.20}{T} = \qty{6.0e-3}{N m}$, bằng mômen của một lực $\qty{0.60}{N}$ trên một cánh tay đòn $\qty{1}{cm}$. Theo @eq:mag-dipole-energy, công là $U(180^\circ) - U(0) = 2mB = \qty{0.012}{J}$.
 :::
@@ -67,7 +67,7 @@ Mômen lực của một cuộn dây vẫn giảm về không hai lần trong m�
 ::: example ex:mag-toy-motor (Một động cơ đồ chơi)
 Cuộn dây của @ex:mag-coil-torque quay trong một động cơ có bộ góp với tốc độ 1500 vòng mỗi phút. Tìm mômen lực trung bình và công suất cơ trung bình.
 
-Mômen lực trung bình là $(2/\pi)mB = (2/\pi) \times \qty{6.0e-3}{N m} = \qty{3.8e-3}{N m}$. Vận tốc góc là $\omega = 2\pi \times 1500/(\qty{60}{s}) = \qty{157}{rad/s}$, nên công suất là $P = \tau\omega = \qty{0.60}{W}$. Một động cơ đồ chơi cỡ này lấy khoảng $\qty{1}{W}$ từ bộ pin của nó. Phần còn lại làm nóng dây dẫn và mất đi do ma sát.
+Mômen lực trung bình là $\tau = (2/\pi)mB = (2/\pi) \times \qty{6.0e-3}{N m} = \qty{3.8e-3}{N m}$. Vận tốc góc là $\omega = 2\pi \times 1500/(\qty{60}{s}) = \qty{157}{rad/s}$, nên công suất là $P = \tau\omega = \qty{0.60}{W}$. Một động cơ đồ chơi cỡ này lấy khoảng $\qty{1}{W}$ từ bộ pin của nó. Phần còn lại làm nóng dây dẫn và mất đi do ma sát.
 :::
 
 ## Điện kế
