@@ -1,0 +1,66 @@
+# M1, chapter 11, fig:newtons-cannon. Newton's cannon on a mountain whose top is at 1.25 R, far higher than any real
+# one, in units with GM = 1 and R = 1, as in figs/M1/m1-11-newtons-cannon.py. The reader sets the launch speed k in
+# units of the circular speed v_c at the top. The path is the velocity Verlet path of the still picture (dt = 2e-3);
+# the readout gives the two turning points of the ellipse, r = 1.25 R and r = 1.25 R k^2/(2 - k^2), the far point
+# 1.25 x 1.21/0.79 R of the caption at 1.1 v_c, and no far point at or above sqrt(2) v_c, where the ball escapes. The
+# five paths of the still picture (0.6, 0.8, 1, 1.1 and 1.5 v_c) are drawn thin; at the start value, 1.1 v_c, the
+# path in colour is the ellipse of the still picture (dashed there).
+inputs:
+  - key: k
+    label:
+      en: "Launch speed, <var>v</var>/<var>v</var><sub>c</sub>"
+      vi: "Tốc độ bắn, <var>v</var>/<var>v</var><sub>c</sub>"
+    min: 0.5
+    max: 1.6
+    step: 0.01
+    start: 1.1
+readout:
+  - key: rmin
+    label:
+      en: "Nearest point to the centre, <var>r</var><sub>min</sub>"
+      vi: "Điểm gần tâm nhất, <var>r</var><sub>min</sub>"
+    unit: "<var>R</var>"
+    digits: 3
+  - key: rmax
+    label:
+      en: "Farthest point, <var>r</var><sub>max</sub>"
+      vi: "Điểm xa nhất, <var>r</var><sub>max</sub>"
+    unit: "<var>R</var>"
+    digits: 3
+say:
+  hits:
+    en: "At {k} times the circular speed the path is part of an ellipse that would come to {rmin} R from the centre, inside the Earth, so the ball hits the ground."
+    vi: "Ở {k} lần tốc độ của quỹ đạo tròn, đường đi là một phần của một elip lẽ ra đi đến cách tâm {rmin} R, tức là vào bên trong Trái Đất, nên viên đạn chạm đất."
+  misses:
+    en: "At {k} times the circular speed the ball just misses the ground: the top of the mountain is the far point of an ellipse that comes down to {rmin} R."
+    vi: "Ở {k} lần tốc độ của quỹ đạo tròn, viên đạn vừa đủ không chạm đất: đỉnh núi là điểm xa nhất của một elip xuống đến {rmin} R."
+  circle:
+    en: "At the circular speed the ball goes round on a circle of radius 1.25 R and comes back to the top of the mountain."
+    vi: "Ở đúng tốc độ của quỹ đạo tròn, viên đạn bay vòng quanh trên một đường tròn bán kính 1,25 R và trở lại đỉnh núi."
+  ellipse:
+    en: "At {k} times the circular speed the path is an ellipse: the ball goes out to {rmax} R on the far side and comes back to the mountain."
+    vi: "Ở {k} lần tốc độ của quỹ đạo tròn, đường đi là một elip: viên đạn ra xa đến {rmax} R ở phía bên kia rồi trở lại đỉnh núi."
+  escapes:
+    en: "At {k} times the circular speed, at or above the square root of 2 times, the ball does not come back."
+    vi: "Ở {k} lần tốc độ của quỹ đạo tròn, bằng hoặc lớn hơn căn bậc hai của 2 lần tốc độ đó, viên đạn không quay lại."
+checks:
+  # the caption: at 0.6 and 0.8 v_c the ball hits the ground, at v_c the path is a circle, at 1.1 v_c an ellipse with
+  # the far point r_far/r_0 = v^2/(2 - v^2) = 1.21/0.79, at 1.5 v_c the ball escapes
+  - in: {}
+    out: {rmin: 1.25, rmax: 1.9145569620253167, say: ellipse}
+  - in: {k: 0.6}
+    out: {rmin: 0.274390243902439, rmax: 1.25, say: hits}
+  - in: {k: 0.8}
+    out: {rmin: 0.5882352941176472, say: hits}
+  - in: {k: 1}
+    out: {rmin: 1.25, rmax: 1.25, say: circle}
+  - in: {k: 0.95}
+    out: {rmin: 1.0279043280182232, rmax: 1.25, say: misses}
+  - in: {k: 0.94}
+    out: {rmin: 0.9893407380867071, say: hits}
+  - in: {k: 1.41}
+    out: {rmax: 208.83403361344108, say: ellipse}
+  - in: {k: 1.42}
+    out: {rmin: 1.25, rmax: null, say: escapes}
+  - in: {k: 1.5}
+    out: {rmax: null, say: escapes}

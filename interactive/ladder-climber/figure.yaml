@@ -1,0 +1,57 @@
+# M1, chapter 10, fig:ladder-climber and ex:ladder-climber. A ladder of 12 kg and 4.0 m at 70 degrees on a floor with
+# mu_f = 0.30 against a smooth wall, and a painter of 80 kg at the fraction s of its length from the foot. The ladder
+# needs the coefficient of friction eq:ladder-climber, mu_need(s) = (m/2 + s M) cot(theta)/(m + M), the function need
+# of the still picture figs/M1/m1-10-ladder-climber.py: 0.024 at the foot and 0.340 at the top at 70 degrees, 0.23 at
+# the top at 76 degrees (the rule of four to one), and 0.30 at s = 0.87. The reader moves the painter up the ladder.
+# At the start value, s = 0.87, the painter is where the still picture draws the painter in colour.
+inputs:
+  - key: s
+    label:
+      en: "Place of the painter along the ladder, <var>s</var>"
+      vi: "Vị trí của người thợ sơn dọc theo thang, <var>s</var>"
+    min: 0
+    max: 1
+    step: 0.01
+    start: 0.87
+readout:
+  - key: d
+    label:
+      en: "Distance from the foot, <var>s</var><var>L</var>"
+      vi: "Khoảng cách từ chân thang, <var>s</var><var>L</var>"
+    unit: "m"
+    digits: 2
+  - key: need
+    label:
+      en: "<var>μ</var><sub>need</sub> at 70°"
+      vi: "<var>μ</var><sub>cần</sub> ở 70°"
+    unit: ""
+    digits: 3
+  - key: rule
+    label:
+      en: "<var>μ</var><sub>need</sub> at 76°"
+      vi: "<var>μ</var><sub>cần</sub> ở 76°"
+    unit: ""
+    digits: 3
+say:
+  holds:
+    en: "The painter is {d} m up the ladder. At 70 degrees the ladder needs a coefficient of friction of {need}, less than the 0.30 of the floor, so the foot holds."
+    vi: "Người thợ sơn ở cách chân thang {d} m. Ở 70 độ thang cần hệ số ma sát {need}, nhỏ hơn 0,30 của sàn, nên chân thang đứng yên."
+  edge:
+    en: "The painter is {d} m up the ladder, and the ladder needs {need}, just under the 0.30 of the floor. This is as high as the painter can go at 70 degrees."
+    vi: "Người thợ sơn ở cách chân thang {d} m, và thang cần {need}, vừa dưới 0,30 của sàn. Đây là chỗ cao nhất người thợ sơn lên được khi thang nghiêng 70 độ."
+  slips:
+    en: "The painter is {d} m up the ladder. At 70 degrees the ladder needs {need}, more than the floor can give, and the foot slides out. At 76 degrees it would need only {rule}."
+    vi: "Người thợ sơn ở cách chân thang {d} m. Ở 70 độ thang cần {need}, lớn hơn mức sàn có thể cho, và chân thang trượt ra. Ở 76 độ thang chỉ cần {rule}."
+checks:
+  # ex:ladder-climber: 0.024 at the foot and 0.340 at the top at 70 degrees, 0.23 at the top at 76 degrees, and the
+  # need reaches 0.30 at s = 0.87, 3.5 m along the ladder
+  - in: {}
+    out: {d: 3.48, need: 0.29908858381005327, rule: 0.20543478260869555, say: edge}
+  - in: {s: 0}
+    out: {d: 0, need: 0.023737189191274072, rule: 0.01630434782608695, say: holds}
+  - in: {s: 1}
+    out: {d: 4, need: 0.3402330450749284, rule: 0.23369565217391294, say: slips}
+  - in: {s: 0.88}
+    out: {need: 0.3022535423688899, say: slips}
+  - in: {s: 0.5}
+    out: {need: 0.18198511713310123, rule: 0.12499999999999994, say: holds}
