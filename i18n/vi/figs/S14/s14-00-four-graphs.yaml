@@ -1,0 +1,6 @@
+# The labels of figs/S14/s14-00-four-graphs.py in Vietnamese.
+'position': 'vị trí'
+'velocity': 'vận tốc'
+'acceleration': 'gia tốc'
+'spring': 'lò xo'
+'Four small graphs in a row. The first three have time on the horizontal axis and show one motion. The position-time graph curves up, then is a straight sloping line, then curves over to a flat line. The velocity-time graph rises in a straight line, stays flat, then falls in a straight line to zero, with the area under it shaded. The acceleration-time graph is a positive step, then zero, then a negative step. The fourth graph has the stretch of a spring on the horizontal axis and the force on the vertical axis, and is a straight line through the origin.': 'Bốn đồ thị nhỏ trên một hàng. Ba đồ thị đầu có thời gian trên trục nằm ngang và cho thấy một chuyển động. Đồ thị vị trí - thời gian cong lên, sau đó là một đường thẳng dốc, rồi cong xuống thành một đường nằm ngang. Đồ thị vận tốc - thời gian đi lên theo một đường thẳng, giữ nằm ngang, rồi đi xuống theo một đường thẳng tới không, với diện tích bên dưới nó được tô màu. Đồ thị gia tốc - thời gian là một bậc dương, rồi bằng không, rồi một bậc âm. Đồ thị thứ tư có độ dãn của một lò xo trên trục nằm ngang và lực trên trục thẳng đứng, và là một đường thẳng đi qua gốc tọa độ.'

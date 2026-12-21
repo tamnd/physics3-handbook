@@ -31,6 +31,54 @@ entries:
     vi: nguồn âm
     home: S2
     source: GDPT 2018
+  # S14, motion and Newton's laws
+  - en: base unit
+    vi: đơn vị cơ bản
+    home: S14
+    source: GDPT 2018
+    note: one of the seven units of the SI from which the others are made
+  - en: derived unit
+    vi: đơn vị dẫn xuất
+    home: S14
+    source: GDPT 2018
+  - en: velocity-time graph
+    vi: đồ thị vận tốc - thời gian
+    home: S14
+    source: GDPT 2018
+  - en: interaction
+    vi: tương tác
+    home: S14
+    source: GDPT 2018
+  - en: gravitational field strength
+    vi: cường độ trường hấp dẫn
+    home: S14
+    source: university textbooks
+  - en: weightlessness
+    vi: trạng thái không trọng lượng
+    home: S14
+    source: university textbooks
+  - en: limiting friction
+    vi: lực ma sát nghỉ cực đại
+    home: S14
+    source: university textbooks
+    note: the largest static friction that the two surfaces can give
+  - en: elastic limit
+    vi: giới hạn đàn hồi
+    home: S14
+    source: GDPT 2018
+  - en: stress
+    vi: ứng suất
+    home: S14
+    source: university textbooks
+  - en: strain
+    vi: biến dạng tỉ đối
+    home: S14
+    source: university textbooks
+    note: the extension divided by the length; the word biến dạng names the change of shape
+  - en: Atwood machine
+    vi: máy Atwood
+    home: S14
+    source: university textbooks
   # F1, units and dimensions
   - en: dimension
     vi: thứ nguyên
