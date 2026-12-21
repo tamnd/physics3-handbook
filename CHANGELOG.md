@@ -4,6 +4,8 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+## [0.1.6] - 2026-12-21
+
 ### Added
 
 - `sims/E1/fieldlines`, the field lines of point charges by RK4 along E/|E| and the flux through spheres and cubes by quadrature: its tests check where the lines end, that no two lines cross, the count of lines through the four curves of fig:gau-lines-count, the zero of E at 3 + 2 sqrt 2, the V = 0 circle, the dipole ratios 1.020 and 0.985 at 5 d, and the flux 1/6 and 1/24 of q through the faces of a cube. Its output is for E1 chapters 2 and 3.
