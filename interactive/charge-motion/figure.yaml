@@ -1,0 +1,68 @@
+# E1, chapter 7, fig:mag-circle. A charge on a circle in a uniform field into the page. The reader sets the kinetic
+# energy K and the field B of the proton of ex:mag-proton-orbit, and the sign of the charge. At the start values,
+# 1.0 MeV, 30 µT and a positive charge, the figure is the still picture, figs/E1/e1-07-circle.py. The readout gives
+# the speed, the radius r = mv/(|q|B) of eq:mag-radius, the time T = 2 pi m/(|q|B) of eq:mag-period for one turn, and
+# the number of turns each second.
+inputs:
+  - key: K
+    label:
+      en: "Kinetic energy, <var>K</var>"
+      vi: "Động năng, <var>K</var>"
+    unit: "MeV"
+    min: 1
+    max: 2
+    step: 0.1
+    start: 1
+  - key: B
+    label:
+      en: "Field, <var>B</var> (into the page)"
+      vi: "Từ trường, <var>B</var> (hướng vào trang)"
+    unit: "µT"
+    min: 30
+    max: 60
+    step: 1
+    start: 30
+  - key: q
+    label:
+      en: "Charge, <var>q</var>"
+      vi: "Điện tích, <var>q</var>"
+    unit: "e"
+    min: -1
+    max: 1
+    step: 2
+    start: 1
+readout:
+  - key: v
+    label: "<var>v</var>"
+    unit: "× 10<sup>7</sup> m/s"
+    digits: 2
+  - key: r
+    label: "<var>r</var>"
+    unit: "km"
+    digits: 2
+  - key: T
+    label: "<var>T</var>"
+    unit: "ms"
+    digits: 2
+  - key: f
+    label:
+      en: "turns each second"
+      vi: "số vòng mỗi giây"
+    digits: 0
+say:
+  ccw:
+    en: "The positive charge goes round against the turn of a clock, once in {T} ms. A faster charge moves on a larger circle, but it takes the same time for one turn."
+    vi: "Điện tích dương quay ngược chiều kim đồng hồ, mỗi vòng mất {T} ms. Điện tích nhanh hơn chạy trên đường tròn lớn hơn, nhưng thời gian cho một vòng không đổi."
+  cw:
+    en: "The negative charge goes round with the turn of a clock, once in {T} ms. The force still points to the centre of the circle."
+    vi: "Điện tích âm quay cùng chiều kim đồng hồ, mỗi vòng mất {T} ms. Lực vẫn hướng vào tâm đường tròn."
+# The text, ex:mag-proton-orbit: K = 1.0 MeV and B = 30 µT give v = 1.38e7 m/s, r = 4.8 km, T = 2.19 ms and about 460
+# turns each second. A field twice as strong halves r and T. The values are the exact floats of the model; they round
+# to the printed numbers.
+checks:
+  - in: {K: 1, B: 30, q: 1}
+    out: {v: 1.3841122167657494, r: 4.8165651497857915, T: 2.186482498573971, f: 457.3555931283248, say: ccw}
+  - in: {K: 1, B: 60, q: 1}
+    out: {r: 2.4082825748928958, T: 1.0932412492869854}
+  - in: {K: 2, B: 30, q: -1}
+    out: {v: 1.9574302687964118, T: 2.186482498573971, say: cw}

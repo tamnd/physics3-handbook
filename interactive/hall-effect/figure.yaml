@@ -1,0 +1,63 @@
+# E1, chapter 7, fig:mag-hall. The Hall effect in a strip with positive and with negative carriers. The reader sets
+# the current I and the field B (positive out of the page). The readout is for the copper strip of ex:mag-hall-copper
+# and the sensor of ex:mag-hall-sensor. At the start values, 10 A and 1.0 T out of the page, the figure is the still
+# picture, figs/E1/e1-07-hall.py.
+inputs:
+  - key: I
+    label:
+      en: "Current, <var>I</var>"
+      vi: "Cường độ dòng điện, <var>I</var>"
+    min: 0
+    max: 12
+    step: 0.5
+    start: 10
+  - key: B
+    label:
+      en: "Field, <var>B</var> (out of the page)"
+      vi: "Từ trường, <var>B</var> (hướng ra khỏi trang)"
+    min: -1
+    max: 1
+    step: 0.1
+    start: 1
+readout:
+  - key: vd
+    label:
+      en: "copper: <var>v</var><sub>d</sub>"
+      vi: "đồng: <var>v</var><sub>d</sub>"
+    unit: "mm/s"
+    digits: 3
+  - key: VH
+    label:
+      en: "copper: <var>V</var><sub>H</sub>"
+      vi: "đồng: <var>V</var><sub>H</sub>"
+    unit: "µV"
+    digits: 2
+  - key: Vs
+    label:
+      en: "sensor at 1.0 mA: <var>V</var><sub>H</sub>"
+      vi: "cảm biến với 1,0 mA: <var>V</var><sub>H</sub>"
+    unit: "mV"
+    digits: 2
+say:
+  up:
+    en: "In copper the carriers are electrons, as in panel (b). The magnetic force pushes them to the lower edge, so the upper edge is at the higher potential, by {VH} µV."
+    vi: "Trong đồng, hạt tải điện là electron, như ở hình (b). Lực từ đẩy chúng về mép dưới, nên mép trên có điện thế cao hơn mép dưới {VH} µV."
+  down:
+    en: "In copper the carriers are electrons, as in panel (b). With the field into the page, the magnetic force pushes them to the upper edge, so the lower edge is at the higher potential, by {VH} µV."
+    vi: "Trong đồng, hạt tải điện là electron, như ở hình (b). Khi từ trường hướng vào trang, lực từ đẩy chúng về mép trên, nên mép dưới có điện thế cao hơn mép trên {VH} µV."
+  zero:
+    en: "With no current or no field, there is no magnetic force on the carriers and no Hall voltage."
+    vi: "Khi không có dòng điện hoặc không có từ trường, không có lực từ lên các hạt tải điện và không có điện áp Hall."
+# The text, ex:mag-hall-copper: a copper strip 1.0 cm wide and 0.10 mm thick, n = 8.5e28 m^-3, 10 A and 1.0 T give
+# v_d = I/(newt) = 7.3e-4 m/s and V_H = IB/(net) = 7.3e-6 V. ex:mag-hall-sensor: n = 1.0e22 m^-3, 10 µm thick and
+# 1.0 mA give 6.2 mV at 0.10 T (and 3.1e-6 V at 50 µT, below the step of the slider). The values are the exact floats
+# of the model; they round to the printed numbers.
+checks:
+  - in: {I: 10, B: 1}
+    out: {vd: 0.7342951852306779, VH: 7.34295185230678, say: up}
+  - in: {I: 10, B: 0.1}
+    out: {VH: 0.734295185230678, Vs: 6.2415090744607635, say: up}
+  - in: {I: 10, B: -1}
+    out: {VH: 7.34295185230678, say: down}
+  - in: {I: 0, B: 1}
+    out: {VH: 0, say: zero}

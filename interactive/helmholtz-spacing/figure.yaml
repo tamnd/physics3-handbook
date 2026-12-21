@@ -1,0 +1,50 @@
+# E1, chapter 8, fig:bsv-helmholtz-spacing. The field on the axis of two equal coils of radius R. The reader sets the
+# spacing d. At the start value, d = R, the figure is the still picture, figs/E1/e1-08-helmholtz-spacing.py. The
+# readout gives the centre value, the half width of the band in which the field stays within 1 percent of it, and the
+# centre field of the pair of ex:bsv-helmholtz-pair.
+inputs:
+  - key: d
+    label:
+      en: "Spacing, <var>d</var>/<var>R</var>"
+      vi: "Khoảng cách, <var>d</var>/<var>R</var>"
+    min: 0.25
+    max: 1.5
+    step: 0.05
+    start: 1
+readout:
+  - key: B0
+    label: "<var>B</var>(0)"
+    unit: "× <var>μ</var><sub>0</sub><var>N</var><var>I</var>/<var>R</var>"
+    digits: 4
+  - key: z1
+    label:
+      en: "half width of the band of 1 percent"
+      vi: "nửa bề rộng của dải 1 phần trăm"
+    unit: "× <var>R</var>"
+    digits: 2
+  - key: Bt
+    label:
+      en: "15 cm, 100 turns, 2.0 A: <var>B</var>(0)"
+      vi: "15 cm, 100 vòng, 2,0 A: <var>B</var>(0)"
+    unit: "mT"
+    digits: 2
+say:
+  peak:
+    en: "The coils are close, so their fields add up to one peak at the centre. The field stays within 1 percent of its centre value out to {z1} radii."
+    vi: "Hai cuộn dây ở gần nhau, nên từ trường của chúng cộng lại thành một đỉnh ở tâm. Từ trường giữ trong 1 phần trăm của giá trị ở tâm đến {z1} lần bán kính."
+  flat:
+    en: "The spacing is equal to the radius. This is the Helmholtz pair, and the top is flat out to {z1} radii from the centre."
+    vi: "Khoảng cách bằng bán kính. Đây là cuộn Helmholtz, và đỉnh phẳng đến {z1} lần bán kính tính từ tâm."
+  dip:
+    en: "The coils are far apart, so the field has a dip at the centre. The field stays within 1 percent of its centre value out to {z1} radii."
+    vi: "Hai cuộn dây ở xa nhau, nên từ trường có chỗ lõm ở tâm. Từ trường giữ trong 1 phần trăm của giá trị ở tâm đến {z1} lần bán kính."
+# The text: B0 = (4/5)^(3/2) mu0 N I/R = 0.7155 mu0 N I/R at d = R (eq:bsv-helmholtz-centre), within 1 percent out to
+# z = 0.31R, and 1.20e-3 T for the pair of ex:bsv-helmholtz-pair. The values are the exact floats of the model; they
+# round to the printed numbers.
+checks:
+  - in: {d: 1}
+    out: {B0: 0.7155417527999327, z1: 0.3137460251981657, Bt: 1.1989017139393232, say: flat}
+  - in: {d: 0.5}
+    out: {B0: 0.9130752942544301, say: peak}
+  - in: {d: 1.5}
+    out: {B0: 0.512, say: dip}

@@ -1,0 +1,55 @@
+# E1, chapter 7, fig:mag-motor. A direct current motor with one coil and a commutator. The reader turns the coil
+# through the angle phi from the position in which the torque is zero. At the start value, 60 degrees, the figure is
+# the still picture, figs/E1/e1-07-motor.py. The readout is for the coil of ex:mag-coil-torque (m B = 6.0e-3 N m) and
+# its average torque with the commutator in ex:mag-toy-motor.
+inputs:
+  - key: phi
+    label:
+      en: "Turn angle, <var>φ</var>"
+      vi: "Góc quay, <var>φ</var>"
+    unit: "°"
+    min: 0
+    max: 360
+    step: 5
+    start: 60
+readout:
+  - key: tw
+    label:
+      en: "without the commutator: <var>τ</var>"
+      vi: "không có bộ góp: <var>τ</var>"
+    unit: "mN m"
+    digits: 2
+  - key: tc
+    label:
+      en: "with the commutator: <var>τ</var>"
+      vi: "có bộ góp: <var>τ</var>"
+    unit: "mN m"
+    digits: 2
+  - key: avg
+    label:
+      en: "average with the commutator"
+      vi: "trung bình khi có bộ góp"
+    unit: "mN m"
+    digits: 2
+say:
+  first:
+    en: "In the first half turn the torque turns the coil forward, with or without the commutator."
+    vi: "Trong nửa vòng đầu, mômen lực làm cuộn dây quay tới, dù có hay không có bộ góp."
+  second:
+    en: "In the second half turn the commutator has reversed the current. The torque still turns the coil forward. Without the commutator it would turn the coil back."
+    vi: "Trong nửa vòng sau, bộ góp đã đổi chiều dòng điện. Mômen lực vẫn làm cuộn dây quay tới. Nếu không có bộ góp, mômen lực sẽ làm cuộn dây quay ngược lại."
+  zero:
+    en: "The magnetic dipole moment of the coil is along the field or against it, so the torque is zero. The coil keeps turning through this position."
+    vi: "Mômen lưỡng cực từ của cuộn dây cùng chiều hoặc ngược chiều với từ trường, nên mômen lực bằng không. Cuộn dây vẫn quay qua vị trí này nhờ quán tính."
+# The text, ex:mag-coil-torque: m = NIA = 0.030 A m^2 and the largest torque m B = 6.0e-3 N m, at 90 degrees.
+# ex:mag-toy-motor: the average torque (2/pi) m B = 3.8e-3 N m. The values are the exact floats of the model; they
+# round to the printed numbers.
+checks:
+  - in: {phi: 60}
+    out: {tw: 5.196152422706632, tc: 5.196152422706632, avg: 3.819718634205488, say: first}
+  - in: {phi: 90}
+    out: {tw: 6, tc: 6, say: first}
+  - in: {phi: 240}
+    out: {tw: -5.196152422706631, tc: 5.196152422706631, say: second}
+  - in: {phi: 180}
+    out: {tw: 0, tc: 0, say: zero}

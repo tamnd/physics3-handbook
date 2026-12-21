@@ -1,0 +1,50 @@
+# E1, chapter 5, fig:cap-fringe-ratio. The capacitance of two long parallel strips of width w at the distance d,
+# divided by eps0 A/d, against w/d on a log scale. The reader sets w/d; the model solves the same method of moments
+# as the still program, figs/E1/e1-05-fringe-ratio.py. At the start value, w = 10d, the live dot is the fourth dot of
+# the still picture.
+inputs:
+  - key: wd
+    label:
+      en: "Width over gap, <var>w</var>/<var>d</var>"
+      vi: "Chiều rộng chia cho khe hở, <var>w</var>/<var>d</var>"
+    min: 1
+    max: 100
+    step: 1
+    start: 10
+readout:
+  - key: wd
+    label: "<var>w</var>/<var>d</var>"
+    unit: ""
+    digits: 0
+  - key: ratio
+    label: "<var>C</var><var>d</var>/(<var>ε</var><sub>0</sub><var>A</var>)"
+    unit: ""
+    digits: 2
+  - key: pct
+    label:
+      en: "edge correction"
+      vi: "hiệu chỉnh do mép"
+    unit: "%"
+    digits: 1
+say:
+  edge:
+    en: "For strips {wd} gaps wide, the capacitance is {ratio} times the value for a uniform field. The field near the edges adds {pct} percent."
+    vi: "Với các dải rộng gấp {wd} lần khe hở, điện dung bằng {ratio} lần giá trị cho điện trường đều. Điện trường gần mép thêm {pct} phần trăm."
+# The text: the ratio is 1.17 for w = 10d and 1.02 for w = 100d, and the dots of the still picture are 2.12, 1.63, 1.30,
+# 1.17, 1.09, 1.04 and 1.02 for w/d = 1, 2, 5, 10, 20, 50 and 100. The values are the exact floats of the model; they
+# round to the printed numbers.
+checks:
+  - in: {wd: 10}
+    out: {wd: 10, ratio: 1.1681267487950306, pct: 16.812674879503064, say: edge}
+  - in: {wd: 100}
+    out: {ratio: 1.0237556885414327}
+  - in: {wd: 1}
+    out: {ratio: 2.115771674348461}
+  - in: {wd: 2}
+    out: {ratio: 1.631727636803401}
+  - in: {wd: 5}
+    out: {ratio: 1.2981287362227358}
+  - in: {wd: 20}
+    out: {ratio: 1.0941541957412109}
+  - in: {wd: 50}
+    out: {ratio: 1.0432149891687055}

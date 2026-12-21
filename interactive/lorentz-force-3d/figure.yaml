@@ -1,0 +1,56 @@
+# E1, chapter 7, fig:mag-right-hand. The force F = q v × B in three dimensions. The reader sets the angle theta from
+# v to B and the sign of the charge. At the start values, 55 degrees and a positive charge, the figure is the still
+# picture, figs/E1/e1-07-right-hand.py. The readout gives F/(|q|vB) = sin theta and the force on the proton of
+# ex:mag-proton-earth, at 1.0e7 m/s in a field of 30 µT.
+inputs:
+  - key: theta
+    label:
+      en: "Angle from <var>v</var> to <var>B</var>, <var>θ</var>"
+      vi: "Góc từ <var>v</var> đến <var>B</var>, <var>θ</var>"
+    unit: "°"
+    min: 0
+    max: 180
+    step: 5
+    start: 55
+  - key: q
+    label:
+      en: "Charge, <var>q</var>"
+      vi: "Điện tích, <var>q</var>"
+    unit: "e"
+    min: -1
+    max: 1
+    step: 2
+    start: 1
+readout:
+  - key: s
+    label: "<var>F</var>/(|<var>q</var>|<var>v</var><var>B</var>) = sin <var>θ</var>"
+    digits: 3
+  - key: Fp
+    label:
+      en: "proton at 1.0 × 10<sup>7</sup> m/s in 30 µT: <var>F</var>"
+      vi: "proton 1,0 × 10<sup>7</sup> m/s trong 30 µT: <var>F</var>"
+    unit: "× 10<sup>−17</sup> N"
+    digits: 2
+say:
+  up:
+    en: "The force is at a right angle to the velocity and to the field. On the positive charge it points up, and its size is {s} of its largest value."
+    vi: "Lực vuông góc với vận tốc và với từ trường. Trên điện tích dương, lực hướng lên, và độ lớn của lực bằng {s} lần giá trị lớn nhất."
+  down:
+    en: "The force is at a right angle to the velocity and to the field. On the negative charge it points down, and its size is {s} of its largest value."
+    vi: "Lực vuông góc với vận tốc và với từ trường. Trên điện tích âm, lực hướng xuống, và độ lớn của lực bằng {s} lần giá trị lớn nhất."
+  zero:
+    en: "The velocity is along the field, so there is no magnetic force."
+    vi: "Vận tốc cùng phương với từ trường, nên không có lực từ."
+# The text, ex:mag-proton-earth: F = evB = 1.602e-19 × 1.0e7 × 30e-6 = 4.8e-17 N at theta = 90 degrees. The values
+# are the exact floats of the model; they round to the printed numbers.
+checks:
+  - in: {theta: 55, q: 1}
+    out: {s: 0.8191520442889918, say: up}
+  - in: {theta: 90, q: 1}
+    out: {s: 1, Fp: 4.806529902, say: up}
+  - in: {theta: 90, q: -1}
+    out: {s: 1, say: down}
+  - in: {theta: 0, q: 1}
+    out: {s: 0, Fp: 0, say: zero}
+  - in: {theta: 180, q: -1}
+    out: {s: 0, say: zero}

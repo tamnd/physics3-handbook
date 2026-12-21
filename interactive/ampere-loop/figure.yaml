@@ -1,0 +1,53 @@
+# E1, chapter 8, fig:bsv-enclosed. Ampère's law counts only the current through the curve. Four long wires and a
+# closed curve C. The reader moves the curve across and changes its size. At the start values, the curve at its place
+# and size of figs/E1/e1-08-enclosed.py, the figure is the still picture: the curve goes round I1, I2 and I3, and
+# I_enc = 2 + 3 - 1 = 4 A. The readout gives I_enc and the circulation of the total field, summed step by step.
+inputs:
+  - key: cx
+    label:
+      en: "Curve, place across"
+      vi: "Đường cong, vị trí theo phương ngang"
+    min: -1.8
+    max: 2.4
+    step: 0.1
+    start: 0
+  - key: k
+    label:
+      en: "Curve, size"
+      vi: "Đường cong, kích thước"
+    min: 0.6
+    max: 1.2
+    step: 0.05
+    start: 1
+readout:
+  - key: enc
+    label: "<var>I</var><sub>enc</sub>"
+    unit: "A"
+    digits: 0
+  - key: circ
+    label:
+      en: "circulation, ∮ <var>B</var> · d<var>ℓ</var> / <var>μ</var><sub>0</sub>"
+      vi: "lưu số, ∮ <var>B</var> · d<var>ℓ</var> / <var>μ</var><sub>0</sub>"
+    unit: "A"
+    digits: 2
+say:
+  inside:
+    en: "The curve goes round wires with the net current {enc} A. The circulation of the field round the curve is the magnetic constant times this current. The wires outside the curve change the field on the curve, but they add nothing to the circulation."
+    vi: "Đường cong bao quanh các dây có dòng điện tổng {enc} A. Lưu số của từ trường quanh đường cong bằng hằng số từ nhân với dòng điện này. Các dây ở ngoài đường cong làm thay đổi từ trường trên đường cong, nhưng không thêm gì vào lưu số."
+  none:
+    en: "The curve goes round no wire, so the circulation of the field round it is zero. The field on the curve is not zero, but its parts along the curve cancel."
+    vi: "Đường cong không bao quanh dây nào, nên lưu số của từ trường quanh nó bằng không. Từ trường trên đường cong khác không, nhưng các phần dọc theo đường cong triệt tiêu nhau."
+# The still program: the wires I1 = 2 A at (-0.75, 0.35), I2 = 3 A at (0.45, 0.55), I3 = -1 A at (0, -0.45) and
+# I4 = 5 A at (2.55, 0.15); the curve R = 1.35 + 0.18 cos 2phi + 0.08 sin 3phi, C = (1.05 R cos phi, 0.8 R sin phi),
+# 4000 steps; the circulation is mu0 x 4 A. The values are the exact floats of the model.
+checks:
+  - in: {cx: 0, k: 1}
+    out: {enc: 4, circ: 3.9999999999999907, say: inside}
+  - in: {cx: 1.2, k: 1}
+    out: {enc: 7, circ: 7.000000000000005, say: inside}
+  - in: {cx: 2.4, k: 1.2}
+    out: {enc: 5, circ: 4.999999999999995, say: inside}
+  - in: {cx: -1.8, k: 1.2}
+    out: {enc: 2, circ: 2.0000000000000018, say: inside}
+  - in: {cx: -1.8, k: 0.6}
+    out: {enc: 0, circ: 0, say: none}
