@@ -55,7 +55,7 @@ $$
 q = \qty{0.40}{m} \times \sqrt{\frac{\qty{6.0e-3}{N}}{\qty{8.99e9}{N m^2/C^2}}} = \qty{3.3e-7}{C},
 $$
 
-tức là một phần ba microcoulomb trên mỗi quả bóng, hay khoảng $2 \times 10^{12}$ electron thừa.
+tức là một phần ba micrôculông trên mỗi quả bóng, hay khoảng $2 \times 10^{12}$ electron thừa.
 :::
 
 ## Độ bất định

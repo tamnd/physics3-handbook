@@ -15,7 +15,7 @@ Trên một mặt cầu bán kính \qty{0.25}{m}, điện trường hướng th�
 :::
 
 ::: exercise exr:gau-count-lines {level=1 kind=context}
-Bạn vẽ các đường sức điện như ở @fig:gau-lines-count, với 12 đường cho mỗi nanoculông điện tích. Một đường cong kín bao quanh một phần của hình vẽ có 30 đường đi ra và 6 đường đi vào. Bên trong nó có bao nhiêu điện tích? Bên trong nó có thể có một điện tích \qty{-1.0}{nC} cùng với các điện tích dương không?
+Bạn vẽ các đường sức điện như ở @fig:gau-lines-count, với 12 đường cho mỗi nanôculông điện tích. Một đường cong kín bao quanh một phần của hình vẽ có 30 đường đi ra và 6 đường đi vào. Bên trong nó có bao nhiêu điện tích? Bên trong nó có thể có một điện tích \qty{-1.0}{nC} cùng với các điện tích dương không?
 :::
 
 ::: exercise exr:gau-off-centre {level=1 kind=context}

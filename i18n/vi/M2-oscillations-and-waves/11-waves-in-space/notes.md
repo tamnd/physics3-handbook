@@ -16,7 +16,7 @@ Christian Doppler đề xuất hiệu ứng này ở Praha năm 1842 [@doppler18
 
 ## Ứng dụng ngày nay
 
-- Bác sĩ đo tốc độ của máu trong động mạch và trong tim bằng siêu âm. Đầu dò phát một sóng vài megahertz, và các tế bào máu đang chuyển động gửi nó trở lại với một độ dịch Doppler. Độ dịch này vừa là một nguồn chuyển động vừa là một người quan sát chuyển động, như ở @sec:wsp-both-moving.
+- Bác sĩ đo tốc độ của máu trong động mạch và trong tim bằng siêu âm. Đầu dò phát một sóng vài megahéc, và các tế bào máu đang chuyển động gửi nó trở lại với một độ dịch Doppler. Độ dịch này vừa là một nguồn chuyển động vừa là một người quan sát chuyển động, như ở @sec:wsp-both-moving.
 - Các radar thời tiết đo tốc độ của gió trong các cơn bão từ độ dịch Doppler của sóng vô tuyến mà các giọt mưa gửi trở lại. Súng bắn tốc độ đo tốc độ của ô tô theo cùng cách đó.
 - Bản đồ tiếng ồn của đường phố và sân bay dùng định luật nghịch đảo bình phương ở @eq:wsp-inverse-square, với các hiệu chỉnh ở @sec:wsp-inverse-square-limits cho mặt đất, cho tường và cho sự hấp thụ của không khí.
 - Người làm đàn violin và guitar gõ vào các tấm mặt và tấm lưng còn rời, và nhìn các hình Chladni của chúng, để chỉnh các tấm trước khi dán.

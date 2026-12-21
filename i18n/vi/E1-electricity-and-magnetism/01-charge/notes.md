@@ -14,7 +14,7 @@ Người Hi Lạp cổ đại đã biết hổ phách cọ xát hút được r�
 
 Bài báo năm 1913 của Millikan [@millikan1913] là một hình mẫu của bài báo dữ liệu: nó in mọi lần bấm giờ của một giọt (Bảng XI) và kết quả của mọi giọt trong 60 ngày (Bảng XX). Nhờ vậy, ai cũng có thể kiểm tra công trình. Chương này dùng cả hai bảng đúng như Millikan đã in. Một vài hàng của Bảng XX không tự nhất quán; chẳng hạn, với các giọt 28, 31, 40 và 58, giá trị $1/(pa)$ được in không khớp với $p$ và $a$ được in. Phép khớp của @ex:chg-millikan-fit dùng các giá trị in sẵn của $1/(pa)$ và $e_1^{2/3}$, là các giá trị mà Millikan đã vẽ. Các tệp `data/E1/millikan1913/` cho biết nguồn và các phép kiểm tra.
 
-Từ lần sửa đổi SI năm 2019, điện tích nguyên tố là chính xác, và coulomb được định nghĩa từ nó [@mohr2025]. Hằng số điện nay là một đại lượng đo được, biết với độ chính xác tốt hơn một phần $10^9$.
+Từ lần sửa đổi SI năm 2019, điện tích nguyên tố là chính xác, và culông được định nghĩa từ nó [@mohr2025]. Hằng số điện nay là một đại lượng đo được, biết với độ chính xác tốt hơn một phần $10^9$.
 
 ## Đi tiếp về đâu
 

@@ -90,7 +90,7 @@ Một mô hình của một hàng nguyên tử có $m = \qty{1.0e-25}{kg}$, kho�
 
 *Ước lượng.* Một nguyên tử nhẹ trên một liên kết yếu chuyển động nhanh. Một nguyên tử trên một liên kết có $\sqrt{\kappa/m} = \sqrt{10^{26}}\,\mathrm{s^{-1}} = \qty{1e13}{rad/s}$.
 
-*Lời giải.* @eq:chn-cut-off cho $\omega_\mathrm{max} = 2\sqrt{\qty{10}{N/m}/\qty{1.0e-25}{kg}} = \qty{2.0e13}{rad/s}$, và $f_\mathrm{max} = \omega_\mathrm{max}/(2\pi) = \qty{3.2e12}{Hz}$, khoảng 3 terahertz. Ánh sáng hồng ngoại có tần số cỡ này. Không sóng âm nào trong tinh thể có thể nhanh hơn, và tập C1 Vật lí chất rắn đo các tần số cắt như vậy trong các tinh thể thật.
+*Lời giải.* @eq:chn-cut-off cho $\omega_\mathrm{max} = 2\sqrt{\qty{10}{N/m}/\qty{1.0e-25}{kg}} = \qty{2.0e13}{rad/s}$, và $f_\mathrm{max} = \omega_\mathrm{max}/(2\pi) = \qty{3.2e12}{Hz}$, khoảng 3 terahéc. Ánh sáng hồng ngoại có tần số cỡ này. Không sóng âm nào trong tinh thể có thể nhanh hơn, và tập C1 Vật lí chất rắn đo các tần số cắt như vậy trong các tinh thể thật.
 :::
 
 ## Sự chồng phổ

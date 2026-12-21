@@ -25,12 +25,12 @@ Có thể có loại thứ ba không? Nếu có, sẽ có một dải mới nào
 Tính chất gây ra các lực đẩy và lực hút này là điện tích. [Benjamin Franklin]{.idx key="Franklin, Benjamin"} gọi hai loại là dương và âm [@purcell2013, Chapter 1]. Dấu không chỉ là tên gọi: khi bạn đặt hai lượng bằng nhau của hai loại lên một vật, tác dụng của chúng triệt tiêu và vật xử sự như không có điện tích. Một dấu cộng và một dấu trừ triệt tiêu nhau là cách đếm đúng cho điều đó.
 
 ::: definition def:chg-charge (Điện tích)
-Ta gọi **điện tích** $q$ của một vật là tính chất gây ra lực điện giữa các vật. Nó dương hoặc âm. Hai điện tích cùng dấu đẩy nhau, và hai điện tích trái dấu hút nhau. Một vật có lượng điện tích dương và âm bằng nhau là vật *trung hoà*: tổng điện tích của nó bằng không. Đơn vị SI của điện tích là [coulomb]{.idx} (C).
+Ta gọi **điện tích** $q$ của một vật là tính chất gây ra lực điện giữa các vật. Nó dương hoặc âm. Hai điện tích cùng dấu đẩy nhau, và hai điện tích trái dấu hút nhau. Một vật có lượng điện tích dương và âm bằng nhau là vật *trung hoà*: tổng điện tích của nó bằng không. Đơn vị SI của điện tích là [culông]{.idx} (C).
 :::
 
 Loại nào là dương là một sự lựa chọn. Franklin chọn thuỷ tinh cọ xát với lụa là dương. Với lựa chọn đó, một quả bóng cao su cọ lên tóc trở thành âm, và electron, được tìm ra hơn một thế kỉ sau, có điện tích âm. Lựa chọn này hơi kém may, vì điện tích di chuyển trong dây kim loại là điện tích âm của electron. Đã quá muộn để đổi, và không điều gì trong vật lí phụ thuộc vào nó.
 
-Coulomb là một điện tích lớn so với một vật cọ xát. Một quả bóng bay cọ lên tóc mang vài phần mười microcoulomb, khoảng $\qty{3e-7}{C}$, như bạn sẽ đo ở @sec:chg-balloon-lab. Từ năm 2019, SI định nghĩa coulomb thông qua điện tích nguyên tố của @sec:chg-conservation.
+Coulomb là một điện tích lớn so với một vật cọ xát. Một quả bóng bay cọ lên tóc mang vài phần mười micrôculông, khoảng $\qty{3e-7}{C}$, như bạn sẽ đo ở @sec:chg-balloon-lab. Từ năm 2019, SI định nghĩa culông thông qua điện tích nguyên tố của @sec:chg-conservation.
 
 ## Dãy ma sát điện
 

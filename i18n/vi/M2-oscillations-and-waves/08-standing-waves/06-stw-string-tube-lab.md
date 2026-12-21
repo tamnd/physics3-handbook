@@ -70,7 +70,7 @@ Hai tốc độ khác nhau \qty{0.1}{m/s}, nhỏ hơn nhiều so với cả hai 
 *Phần hai, lắp đặt.* @fig:stw-lab-tube-setup cho thấy cách lắp đặt theo đúng tỉ lệ.
 
 1. Đổ nước vào xô đến cách miệng xô \qty{2}{cm}, và để nó trong phòng vài giờ. Không khí trong ống nằm trên mặt nước, nên nó có nhiệt độ của nước.
-2. Dán một dải giấy dọc theo ống và đánh dấu mỗi centimét tính từ miệng ống, hoặc dán thước dây vào ống. Đo đường kính trong của ống, và chia đôi để được $r$.
+2. Dán một dải giấy dọc theo ống và đánh dấu mỗi xentimét tính từ miệng ống, hoặc dán thước dây vào ống. Đo đường kính trong của ống, và chia đôi để được $r$.
 3. Dán cái loa của phần một vào miệng ống, lệch sang một bên miệng và hướng ngang qua nó, để nó di chuyển cùng ống. Đặt điện thoại trên bàn, cách xô ít nhất \qty{1}{m}.
 4. Đọc nhiệt độ không khí gần cái xô, và ghi nó lại.
 

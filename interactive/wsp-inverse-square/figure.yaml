@@ -26,10 +26,10 @@ readout:
 say:
   first:
     en: "This is the inner sphere, 1 m from the source. The speaker of 1 W gives {I} milliwatts per square metre on it."
-    vi: "Đây là mặt cầu trong, cách nguồn 1 m. Loa 1 W cho {I} miliwatt trên mỗi mét vuông trên mặt cầu này."
+    vi: "Đây là mặt cầu trong, cách nguồn 1 m. Loa 1 W cho {I} milioát trên mỗi mét vuông trên mặt cầu này."
   law:
     en: "At {r} m the cone cuts {times} times the area that it cuts at 1 m. The same power crosses both, so the intensity is {I} milliwatts per square metre and the amplitude is {amp} of its value at 1 m."
-    vi: "Tại {r} m hình nón cắt ra diện tích gấp {times} lần diện tích nó cắt tại 1 m. Cùng một công suất đi qua cả hai, nên cường độ là {I} miliwatt trên mỗi mét vuông và biên độ bằng {amp} lần biên độ tại 1 m."
+    vi: "Tại {r} m hình nón cắt ra diện tích gấp {times} lần diện tích nó cắt tại 1 m. Cùng một công suất đi qua cả hai, nên cường độ là {I} milioát trên mỗi mét vuông và biên độ bằng {amp} lần biên độ tại 1 m."
 # The caption and the still: twice the radius gives four times the area and a quarter of the intensity.
 # ex:wsp-speaker: P = 1.00 W gives I_1 = 0.0796 W/m^2 at 1.00 m (79.6 mW/m^2). Check question 2: the intensity at
 # 6.0 m is a ninth of that at 2.0 m (r = 3 here gives a ninth of the value at 1 m).

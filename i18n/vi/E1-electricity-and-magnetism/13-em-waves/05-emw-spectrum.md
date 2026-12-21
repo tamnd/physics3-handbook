@@ -26,7 +26,7 @@ Mắt chỉ thấy từ \qty{400}{nm} đến \qty{700}{nm}, chưa tới hai lầ
 
 ## Các điện tích có gia tốc
 
-Cái gì tạo ra một sóng? Một điện tích đứng yên có trường $\mathbf{E}$ không đổi (Chương 2). Một dòng điện không đổi có trường $\mathbf{B}$ không đổi (Chương 8). Không cái nào phát ra sóng. Một sóng cần các trường biến thiên, và các trường biến thiên cần các điện tích tăng tốc, giảm tốc hoặc đổi hướng: các điện tích có gia tốc. Tập E4, Điện động lực học, chỉ ra rằng trường của một điện tích có gia tốc có một phần chỉ giảm theo $1/r$, và phần này mang năng lượng đi mãi mãi. Trong tia lửa điện của [Hertz]{.idx key="Hertz, Heinrich"}, các điện tích chạy tới chạy lui giữa hai thanh khoảng một trăm triệu lần mỗi giây. Trong một ống tia X, các electron nhanh dừng lại trong một bia kim loại trong một phần rất nhỏ của một nano giây. Nguyên tử, phân tử và hạt nhân cũng phát sóng khi chúng nhảy từ một trạng thái sang trạng thái khác, và Tập Q1 giải thích vì sao.
+Cái gì tạo ra một sóng? Một điện tích đứng yên có trường $\mathbf{E}$ không đổi (Chương 2). Một dòng điện không đổi có trường $\mathbf{B}$ không đổi (Chương 8). Không cái nào phát ra sóng. Một sóng cần các trường biến thiên, và các trường biến thiên cần các điện tích tăng tốc, giảm tốc hoặc đổi hướng: các điện tích có gia tốc. Tập E4, Điện động lực học, chỉ ra rằng trường của một điện tích có gia tốc có một phần chỉ giảm theo $1/r$, và phần này mang năng lượng đi mãi mãi. Trong tia lửa điện của [Hertz]{.idx key="Hertz, Heinrich"}, các điện tích chạy tới chạy lui giữa hai thanh khoảng một trăm triệu lần mỗi giây. Trong một ống tia X, các electron nhanh dừng lại trong một bia kim loại trong một phần rất nhỏ của một nanô giây. Nguyên tử, phân tử và hạt nhân cũng phát sóng khi chúng nhảy từ một trạng thái sang trạng thái khác, và Tập Q1 giải thích vì sao.
 
 ## Ăng ten lưỡng cực
 
@@ -48,7 +48,7 @@ Tập E4 suy ra trường ở xa một ăng ten ngắn. Độ lớn của nó, �
 Cường độ ở xa một ăng ten thẳng đứng ngắn theo hướng, vẽ thành khoảng cách tính từ tâm: một vành không có lỗ dọc theo trục của thanh. Các mũi tên cho thấy $\mathbf{E}$ vuông góc với đường nhìn, trong mặt phẳng chứa thanh. Cường độ bằng một nửa giá trị lớn nhất của nó ở đâu?
 :::
 
-Một thanh phát và thu tốt nhất khi chiều dài của nó khoảng nửa bước sóng. Khi đó các điện tích chạy dọc thanh nhịp nhàng với sóng, như một chiếc xích đu với một cú đẩy đúng lúc. Một đài FM ở \qty{100}{MHz} dùng một ăng ten nửa sóng dài \qty{1.5}{m}. Một điện thoại ở vài gigahertz có các ăng ten dài vài xentimét bên trong vỏ.
+Một thanh phát và thu tốt nhất khi chiều dài của nó khoảng nửa bước sóng. Khi đó các điện tích chạy dọc thanh nhịp nhàng với sóng, như một chiếc xích đu với một cú đẩy đúng lúc. Một đài FM ở \qty{100}{MHz} dùng một ăng ten nửa sóng dài \qty{1.5}{m}. Một điện thoại ở vài gigahéc có các ăng ten dài vài xentimét bên trong vỏ.
 
 ## Các cửa sổ của không khí
 

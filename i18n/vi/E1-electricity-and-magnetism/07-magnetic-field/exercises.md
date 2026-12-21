@@ -127,7 +127,7 @@ Một cảm biến Hall tuyến tính cho $\qty{2.50}{V}$ khi từ trường b�
 ## Từ trường của Trái Đất
 
 ::: exercise exr:mag-circle-fit {level=3 kind=derivation}
-Trong bài thực hành, các điểm $(B_x, B_y)$ nằm trên một đường tròn có tâm $(a, b)$ và bán kính $H$. (a) Chứng tỏ rằng phương trình của đường tròn có thể viết dưới dạng $x^2 + y^2 = Px + Qy + C$, với $P = 2a$, $Q = 2b$ và $C = H^2 - a^2 - b^2$. (b) Ba điểm trên đường tròn là $(65.2, -8.1)$, $(7.0, 25.5)$ và $(7.0, -41.7)$, tính theo microtesla. Tìm $P$, $Q$ và $C$, rồi tìm $a$, $b$ và $H$. (c) Với hàng trăm điểm không nằm đúng trên một đường tròn, ta chọn $P$, $Q$ và $C$ sao cho tổng các bình phương của $x^2 + y^2 - Px - Qy - C$ nhỏ nhất có thể. Giải thích vì sao đây là một phép khớp cùng loại với phép khớp một đường thẳng, không cần đoán rồi lặp lại. (d) Vì sao phép khớp này cho $H$ tốt hơn so với các giá trị cực trị của $B_x$ và $B_y$?
+Trong bài thực hành, các điểm $(B_x, B_y)$ nằm trên một đường tròn có tâm $(a, b)$ và bán kính $H$. (a) Chứng tỏ rằng phương trình của đường tròn có thể viết dưới dạng $x^2 + y^2 = Px + Qy + C$, với $P = 2a$, $Q = 2b$ và $C = H^2 - a^2 - b^2$. (b) Ba điểm trên đường tròn là $(65.2, -8.1)$, $(7.0, 25.5)$ và $(7.0, -41.7)$, tính theo micrôtesla. Tìm $P$, $Q$ và $C$, rồi tìm $a$, $b$ và $H$. (c) Với hàng trăm điểm không nằm đúng trên một đường tròn, ta chọn $P$, $Q$ và $C$ sao cho tổng các bình phương của $x^2 + y^2 - Px - Qy - C$ nhỏ nhất có thể. Giải thích vì sao đây là một phép khớp cùng loại với phép khớp một đường thẳng, không cần đoán rồi lặp lại. (d) Vì sao phép khớp này cho $H$ tốt hơn so với các giá trị cực trị của $B_x$ và $B_y$?
 :::
 
 ::: exercise exr:mag-igrf-dip {level=2 kind=data}

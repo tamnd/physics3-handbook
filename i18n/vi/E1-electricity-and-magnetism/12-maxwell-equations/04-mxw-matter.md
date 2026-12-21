@@ -105,7 +105,7 @@ Thời gian $\tau$ chỉ phụ thuộc vào chất. Diện tích và khe triệt
 
 *Từ trường.* Tại mỗi điểm trong khe, $\partial D/\partial t = (\mathrm{d}Q/\mathrm{d}t)/A = -J_\mathrm{f}$. Dòng điện tự do chạy từ bản dương sang bản âm, và dòng điện dịch chạy ngược lại. Tổng của chúng bằng không, nên vế phải của @eq:mxw-matter-ampere bằng không và sự rò không tạo ra từ trường, như với quả cầu trong @ex:mxw-leaking-sphere.
 
-*Số liệu.* Với thuỷ tinh cửa sổ, $\kappa = 7$ và $\sigma = \qty{1e-12}{S/m}$ như trong @fig:mxw-ratio, ta có $\tau = \qty{62}{s}$. Với nước biển, $\kappa = 80$ và $\sigma = \qty{5}{S/m}$, ta có $\tau = \qty{1.4e-10}{s}$. Một điện tích đặt vào nước biển lan ra bề mặt của nó trong một phần nhỏ của một nano giây.
+*Số liệu.* Với thuỷ tinh cửa sổ, $\kappa = 7$ và $\sigma = \qty{1e-12}{S/m}$ như trong @fig:mxw-ratio, ta có $\tau = \qty{62}{s}$. Với nước biển, $\kappa = 80$ và $\sigma = \qty{5}{S/m}$, ta có $\tau = \qty{1.4e-10}{s}$. Một điện tích đặt vào nước biển lan ra bề mặt của nó trong một phần nhỏ của một nanô giây.
 :::
 
 ::: figure fig:mxw-leaky {fig=e1-12-leaky width=0.8}

@@ -47,7 +47,7 @@ reviewed_by: ""
 ::: answer chk:mag-hall
 1. Lực từ tác dụng lên các hạt tải điện đổi chiều, nên chúng tập trung ở mép kia, và điện áp Hall đổi dấu.
 2. Dòng điện do các điện tích dương mang, hoặc xử sự như thể vậy: đó là các lỗ trống, như trong một chất bán dẫn loại p hoặc trong nhôm.
-3. $V_\mathrm{H} = IB/(nqh)$ lớn khi $n$ và $h$ nhỏ. Một lớp mỏng chất bán dẫn có số hạt tải điện ít hơn đồng một triệu lần, nên điện áp của nó đủ lớn để đọc được. Một miếng đồng dày chỉ cho vài microvôn hoặc ít hơn.
+3. $V_\mathrm{H} = IB/(nqh)$ lớn khi $n$ và $h$ nhỏ. Một lớp mỏng chất bán dẫn có số hạt tải điện ít hơn đồng một triệu lần, nên điện áp của nó đủ lớn để đọc được. Một miếng đồng dày chỉ cho vài micrôvôn hoặc ít hơn.
 :::
 
 ## Bài tập
@@ -375,7 +375,7 @@ Diện tích là $A = \qty{1.2e-2}{m} \times \qty{1.8e-2}{m} = \qty{2.16e-4}{m^2
 :::
 
 ::: answer exr:mag-circle-fit
-(b) $P = 52.8$, $Q = -16.2$ và $C = 743$, theo đơn vị microtesla; vậy $a = \qty{26.4}{\mu T}$, $b = \qty{-8.1}{\mu T}$ và $H = \qty{38.8}{\mu T}$.
+(b) $P = 52.8$, $Q = -16.2$ và $C = 743$, theo đơn vị micrôtesla; vậy $a = \qty{26.4}{\mu T}$, $b = \qty{-8.1}{\mu T}$ và $H = \qty{38.8}{\mu T}$.
 :::
 
 ::: hint exr:mag-circle-fit
@@ -385,7 +385,7 @@ Diện tích là $A = \qty{1.2e-2}{m} \times \qty{1.8e-2}{m} = \qty{2.16e-4}{m^2
 ::: solution exr:mag-circle-fit
 (a) $(x - a)^2 + (y - b)^2 = H^2$ cho $x^2 + y^2 = 2ax + 2by + (H^2 - a^2 - b^2)$.
 
-(b) Tính theo microtesla, ba điểm cho
+(b) Tính theo micrôtesla, ba điểm cho
 $$ 4316.65 = 65.2P - 8.1Q + C , \quad 699.25 = 7.0P + 25.5Q + C , \quad 1787.89 = 7.0P - 41.7Q + C . $$
 Phương trình thứ hai trừ phương trình thứ ba cho $-1088.64 = 67.2Q$, nên $Q = -16.2$. Phương trình thứ nhất trừ phương trình thứ hai cho $3617.40 = 58.2P - 33.6Q = 58.2P + 544.32$, nên $P = 52.80$. Khi đó $C = 699.25 - 7.0 \times 52.80 + 25.5 \times 16.2 = 742.75$. Vậy $a = P/2 = 26.4$, $b = Q/2 = -8.1$, và $H = \sqrt{C + a^2 + b^2} = \sqrt{742.75 + 696.96 + 65.61} = 38.8$.
 

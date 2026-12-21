@@ -10,7 +10,7 @@ reviewed_by: ""
 (a) Một sợi dây chun treo trên một cái móc, và một chai nước kéo giãn nó một đoạn $x$. (b) Lực tác dụng lên dây chun theo độ giãn của nó, đo bằng các chai có khối lượng đã biết. Lực tăng khi dây chun giãn ra, và diện tích được tô dưới đường cong là công thực hiện lên dây chun.
 :::
 
-Hãy treo một sợi dây chun lên một cái móc và kéo đầu dưới của nó xuống. Lúc đầu dây chun giãn ra mà không cần bao nhiêu sức. Sau đó lực kéo cần thiết tăng lên, và gần cuối mỗi centimét thêm vào cần một lực lớn. Bạn đã thực hiện bao nhiêu công lên dây chun? Vật lí phổ thông cho công bằng lực nhân quãng đường. Nhưng lực nào? Lực lúc bắt đầu bằng không, lực lúc cuối là lớn nhất, và không lực nào nhân với độ giãn cho ra công.
+Hãy treo một sợi dây chun lên một cái móc và kéo đầu dưới của nó xuống. Lúc đầu dây chun giãn ra mà không cần bao nhiêu sức. Sau đó lực kéo cần thiết tăng lên, và gần cuối mỗi xentimét thêm vào cần một lực lớn. Bạn đã thực hiện bao nhiêu công lên dây chun? Vật lí phổ thông cho công bằng lực nhân quãng đường. Nhưng lực nào? Lực lúc bắt đầu bằng không, lực lúc cuối là lớn nhất, và không lực nào nhân với độ giãn cho ra công.
 
 Thay vào đó, hãy cắt độ giãn thành nhiều bước nhỏ, như trong @fig:itg-opening b. Trong một bước nhỏ, lực gần như không đổi, nên công của bước đó bằng lực nhân với bước, với một độ gần đúng tốt. Cộng công của tất cả các bước, bạn có công toàn phần. Làm các bước nhỏ hơn nữa, và tổng tiến tới một con số: diện tích dưới đường cong của lực theo độ giãn. Con số này là tích phân của lực theo độ giãn. Với dây chun của hình vẽ, nó vào khoảng \qty{1.7}{J}, và bài thực hành của chương này, @lab:itg-rubber-band, đo nó.
 

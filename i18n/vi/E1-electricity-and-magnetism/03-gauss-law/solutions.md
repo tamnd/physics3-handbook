@@ -79,7 +79,7 @@ Một điện tích tổng \qty{2.0}{nC}. Có: chẳng hạn \qty{3.0}{nC} và \
 :::
 
 ::: solution exr:gau-count-lines
-Số đường sức đi ra tính cả dấu là $30 - 6 = 24$. Với 12 đường cho mỗi nanoculông, điện tích được bao là $24/12 = 2{,}0$ nanoculông. Phép đếm chỉ cho điện tích tổng. Các điện tích \qty{3.0}{nC} và \qty{-1.0}{nC} cho cùng số đường: 36 đường bắt đầu trên điện tích dương, 12 đường trong số đó kết thúc trên điện tích âm ở bên trong, và 24 đường đi ra.
+Số đường sức đi ra tính cả dấu là $30 - 6 = 24$. Với 12 đường cho mỗi nanôculông, điện tích được bao là $24/12 = 2{,}0$ nanôculông. Phép đếm chỉ cho điện tích tổng. Các điện tích \qty{3.0}{nC} và \qty{-1.0}{nC} cho cùng số đường: 36 đường bắt đầu trên điện tích dương, 12 đường trong số đó kết thúc trên điện tích âm ở bên trong, và 24 đường đi ra.
 :::
 
 ::: answer exr:gau-off-centre

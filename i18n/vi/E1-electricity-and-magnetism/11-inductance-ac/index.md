@@ -12,7 +12,7 @@ reviewed_by: ""
 
 Quấn vài trăm vòng dây mảnh lên một chiếc bút chì, và mắc cuộn dây nối tiếp với một pin, một khoá và một bóng đèn. Đóng khoá, và bóng đèn không sáng ngay: dòng điện tăng lên trong một khoảng thời gian ngắn, như trong @fig:lac-opening (a). Mở khoá, và một tia lửa điện nhỏ nhảy qua hai tiếp điểm của nó, dù pin chỉ cho vài vôn. Một cuộn dây không thích dòng điện của nó thay đổi.
 
-Bây giờ hãy xoay núm của một chiếc đài cũ. Không khí quanh bạn mang tín hiệu của nhiều đài cùng một lúc, trên những tần số cách nhau vài kilohec. Chiếc đài cho bạn một đài và bỏ các đài khác. Bên trong nó, một cuộn dây và một tụ điện tạo thành một mạch đáp ứng mạnh với một tần số và yếu với các tần số còn lại, như trong @fig:lac-opening (b).
+Bây giờ hãy xoay núm của một chiếc đài cũ. Không khí quanh bạn mang tín hiệu của nhiều đài cùng một lúc, trên những tần số cách nhau vài kilôhéc. Chiếc đài cho bạn một đài và bỏ các đài khác. Bên trong nó, một cuộn dây và một tụ điện tạo thành một mạch đáp ứng mạnh với một tần số và yếu với các tần số còn lại, như trong @fig:lac-opening (b).
 
 Câu hỏi của chương này là: vì sao một cuộn dây chống lại sự thay đổi dòng điện của nó, và làm thế nào một chiếc đài chọn được một đài trong nhiều đài?
 
