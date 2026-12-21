@@ -1,7 +1,7 @@
 ---
 title: Lưỡng cực điện
 source: content/E1-electricity-and-magnetism/02-electric-field/03-efl-dipole.md
-source_hash: "4d2390ee"
+source_hash: "44d8878b"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -73,7 +73,7 @@ Sai số của @eq:efl-dipole-axis tại $z = 5d$ lớn bao nhiêu?
 
 Chia điện trường chính xác @eq:efl-dipole-axis-exact cho điện trường xa @eq:efl-dipole-axis:
 $$ \frac{E_\text{exact}}{E_\text{far}} = \frac{z^4}{(z^2 - d^2/4)^2} = \left(1 - \frac{d^2}{4z^2}\right)^{-2} . $$
-Tại $z = 5d$, $d^2/(4z^2) = 1/100$, và tỉ số là $0{,}99^{-2} = 1{,}020$. Điện trường xa nhỏ hơn giá trị đúng 2,0 %. Trên đường trung trực, tỉ số là $(1 + d^2/4y^2)^{-3/2} = 1{,}01^{-3/2} = 0{,}985$ tại $y = 5d$, nên ở đó điện trường xa lớn hơn giá trị đúng 1,5 %. Với $x$ nhỏ, $(1 - x)^{-2} \approx 1 + 2x$: sai số giảm theo $d^2/z^2$, tức là giảm 4 lần mỗi khi khoảng cách tăng gấp đôi (@fig:efl-dipole-error).
+Tại $z = 5d$, $d^2/(4z^2) = 1/100$, và tỉ số là $0{,}99^{-2} = 1{,}020$. Điện trường xa nhỏ hơn giá trị đúng 2,0 %. Trên đường trung trực, tỉ số là $(1 + d^2/4y^2)^{-3/2} = 1{,}01^{-3/2} = 0{,}985$ tại $y = 5d$, nên ở đó điện trường xa lớn hơn giá trị đúng 1,5 %. Với $x$ nhỏ, $(1 - x)^{-2} \approx 1 + 2x$: sai số giảm theo $d^2/z^2$, tức là giảm 4 lần mỗi khi khoảng cách tăng gấp đôi (@fig:efl-dipole-error). Chương trình `sims/E1/fieldlines` tính cùng các tỉ số đó từ các điện trường chính xác: 1,0203 trên trục và 0,9852 trên đường trung trực.
 :::
 
 ::: figure fig:efl-dipole-error {fig=e1-02-dipole-error width=0.8}

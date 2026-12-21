@@ -2,6 +2,6 @@ title: The electric field
 budget: 44
 concepts: [electric-field, test-charge, dielectric-breakdown, field-line, electric-dipole, dipole-moment, charge-density, uniform-field]
 figures: [e1-02-opening, e1-02-predict, e1-02-test-charge, e1-02-point-field-grid, e1-02-superposition, e1-02-midway, e1-02-field-ladder, e1-02-news, e1-02-lines-one, e1-02-lines-dipole, e1-02-lines-like, e1-02-lines-square, e1-02-lines-near-line, e1-02-line-density, e1-02-dipole-geometry, e1-02-dipole-loglog, e1-02-dipole-error, e1-02-dipole-arrows, e1-02-water, e1-02-rod-element, e1-02-rod-field, e1-02-ring-axis, e1-02-ring-field, e1-02-disc-rings, e1-02-disc-field, e1-02-plane, e1-02-parabola, e1-02-crt, e1-02-thomson-setup, e1-02-dipole-torque, e1-02-dipole-nonuniform, e1-02-can-meter, e1-02-can-loglog, e1-02-mis-path, e1-02-summary-laws, e1-02-exr-triangle, e1-02-exr-read-map, e1-02-exr-semicircle, e1-02-exr-rod-axis, e1-02-exr-inkjet, e1-02-exr-dipole-oscillation]
-sims: []
+sims: [fieldlines]
 data: [thomson1897]
 sources: [purcell2013, griffiths2017, feynman1964, clough1973, hoy1979, thomson1897]

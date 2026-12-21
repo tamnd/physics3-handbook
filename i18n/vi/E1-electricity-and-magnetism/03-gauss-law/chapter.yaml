@@ -2,10 +2,10 @@ title: Định luật Gauss
 budget: 50
 concepts: [electric-flux, solid-angle, gauss-law, gaussian-surface, faraday-cage, divergence-of-field]
 figures: [e1-03-opening, e1-03-predict, e1-03-water-loop, e1-03-area-vector, e1-03-closed-sign, e1-03-cube-uniform, e1-03-hemisphere, e1-03-sphere-flux, e1-03-solid-angle, e1-03-charge-outside, e1-03-lines-count, e1-03-cube-charge, e1-03-shell-test, e1-03-symmetry, e1-03-gauss-surfaces, e1-03-ball-enclosed, e1-03-ball-field, e1-03-earth-g, e1-03-coax, e1-03-plane-disc, e1-03-ball-slab, e1-03-carnegie, e1-03-symmetry-fails, e1-03-conductor-sphere, e1-03-patch-rest, e1-03-conductor-surface, e1-03-empty-cavity, e1-03-cavity, e1-03-faraday-cage, e1-03-ice-pail, e1-03-div-signs, e1-03-div-box, e1-03-div-theorem, e1-03-div-shell, e1-03-div-point, e1-03-lab-pail, e1-03-pail-touch, e1-03-mis-dipole-flux, e1-03-exr-cavity, e1-03-exr-div-field, e1-03-exr-edge-charge, e1-03-exr-thick-shell, e1-03-exr-two-sheets, e1-03-exr-linear-field, e1-03-exr-disc-cone]
-sims: []
+sims: [fieldlines]
 data: [carnegie-curve]
 sources: [chapman2015, dziewonski1981, faraday1843, feynman1964, griffiths2017, harrison2013, purcell2013, williams1971]
 source: content/E1-electricity-and-magnetism/03-gauss-law/chapter.yaml
-source_hash: "36488282"
+source_hash: "407be069"
 translator: agent:e1ch03
 reviewed_by: ""

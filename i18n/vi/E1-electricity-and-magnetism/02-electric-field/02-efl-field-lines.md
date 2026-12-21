@@ -1,7 +1,7 @@
 ---
 title: Đường sức điện
 source: content/E1-electricity-and-magnetism/02-electric-field/02-efl-field-lines.md
-source_hash: "964aecce"
+source_hash: "b6580e52"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Một [bản đồ đường sức điện]{.idx key="đường sức điện!b�
 
 Các đường sức trong chương này được tính, không phải vẽ bằng mắt. Từ một điểm gần một điện tích, máy tính đi một bước nhỏ $\mathrm{d}s$ theo hướng của điện trường, tính điện trường tại điểm mới, rồi đi bước tiếp theo:
 $$ \frac{\mathrm{d}\mathbf{r}}{\mathrm{d}s} = \frac{\mathbf{E}(\mathbf{r})}{\lvert\mathbf{E}(\mathbf{r})\rvert} , $$ {#eq:efl-line-ode}
-trong đó $s$ là độ dài đo dọc theo đường. Đây là một phương trình vi phân thường cho đường cong $\mathbf{r}(s)$, và các hình giải nó bằng phương pháp Runge-Kutta bậc bốn của math3:N1, Chương 17, với các bước dài khoảng một phần trăm khoảng cách giữa các điện tích. Mỗi bản đồ bắt đầu các đường trên một đường tròn nhỏ quanh mỗi điện tích dương, cách đều nhau theo góc, với số đường tỉ lệ với điện tích. Một đường dừng lại khi nó tới một điện tích âm hoặc đi ra rất xa bên ngoài hình. Khi điện tích tổng là âm, chương trình còn bắt đầu các đường trên các điện tích âm và đi ngược lại, ngược chiều điện trường.
+trong đó $s$ là độ dài đo dọc theo đường. Đây là một phương trình vi phân thường cho đường cong $\mathbf{r}(s)$, và các hình giải nó bằng phương pháp Runge-Kutta bậc bốn của math3:N1, Chương 17, với các bước dài khoảng một phần trăm khoảng cách giữa các điện tích. Mỗi bản đồ bắt đầu các đường trên một đường tròn nhỏ quanh mỗi điện tích dương, cách đều nhau theo góc, với số đường tỉ lệ với điện tích. Một đường dừng lại khi nó tới một điện tích âm hoặc đi ra rất xa bên ngoài hình. Khi điện tích tổng là âm, chương trình còn bắt đầu các đường trên các điện tích âm và đi ngược lại, ngược chiều điện trường. Chương trình `sims/E1/fieldlines` tính các đường của các bản đồ trong mục này theo cùng cách đó. Nó còn kiểm tra mỗi đường kết thúc ở đâu và kiểm tra rằng không có hai đường nào cắt nhau. Với $+2q$ và $-q$ và 12 đường cho mỗi đơn vị điện tích, 12 trong 24 đường từ $+2q$ kết thúc trên $-q$, còn 12 đường kia đi ra rất xa.
 
 ## Bản đồ của một, hai và bốn điện tích
 

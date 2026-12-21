@@ -1,7 +1,7 @@
 ---
 title: Định luật Gauss
 source: content/E1-electricity-and-magnetism/03-gauss-law/02-gau-law.md
-source_hash: "49006185"
+source_hash: "ce91be8c"
 translator: agent:e1ch03
 reviewed_by: ""
 ---
@@ -70,7 +70,7 @@ $$ \oint_S \mathbf{E}\cdot\hat{\mathbf{n}}\,\mathrm{d}A = \frac{q_\text{enc}}{\v
 
 Đây là **định luật Gauss**, mang tên Carl Friedrich Gauss, người đã dùng nó trong các công trình về lực hấp dẫn và về lực điện và lực từ vào nửa đầu thế kỉ mười chín. Hãy đọc nó cẩn thận. Vế trái chứa điện trường tổng, kể cả điện trường của các điện tích bên ngoài. Các điện tích đó làm thay đổi điện trường trên mặt, nhưng không làm thay đổi thông lượng tổng. Vế phải chỉ chứa các điện tích bên trong. Một điện tích nằm ngay trên mặt là một trường hợp giới hạn mà chúng ta tránh: chúng ta luôn chọn các mặt không đi qua một điện tích điểm.
 
-@fig:gau-lines-count cho thấy định luật với các đường sức điện của hai điện tích, $+2q$ và $-q$. Hình vẽ 8 đường cho mỗi đơn vị điện tích $q$, nên 16 đường đi ra từ $+2q$. Tám đường trong số đó kết thúc trên $-q$, và tám đường đi ra rất xa. Với mỗi đường cong kín, hãy đếm các đường đi ra và các đường đi vào. Số đi ra trừ số đi vào bằng 8 lần điện tích được bao quanh tính theo đơn vị $q$, dù đường cong có hình dạng nào. Bây giờ hãy trở lại @fig:gau-predict, hình vẽ 16 đường cho điện tích $+q$ của nó: số đường cho mỗi đơn vị điện tích là do ta chọn, và nó phải giữ nguyên trong một hình. Đường tròn $S_1$ và đường cong lượn sóng $S_2$ bao quanh cùng một điện tích, nên cả hai có cùng số đếm tổng: tất cả 16 đường đều đi ra. Hình lượn sóng không làm thay đổi con số đó. Đường cong $S_3$ không bao quanh điện tích nào. Mỗi đường đi vào nó đều đi ra trở lại, nên số đếm tổng của nó bằng không.
+@fig:gau-lines-count cho thấy định luật với các đường sức điện của hai điện tích, $+2q$ và $-q$. Hình vẽ 8 đường cho mỗi đơn vị điện tích $q$, nên 16 đường đi ra từ $+2q$. Tám đường trong số đó kết thúc trên $-q$, và tám đường đi ra rất xa. Với mỗi đường cong kín, hãy đếm các đường đi ra và các đường đi vào. Số đi ra trừ số đi vào bằng 8 lần điện tích được bao quanh tính theo đơn vị $q$, dù đường cong có hình dạng nào. Chương trình `sims/E1/fieldlines` tính cùng các đường đó và đếm chúng: số đi ra trừ số đi vào là 16, $-8$, 8 và 0 cho các đường cong $S_1$ đến $S_4$ của @fig:gau-lines-count. Bây giờ hãy trở lại @fig:gau-predict, hình vẽ 16 đường cho điện tích $+q$ của nó: số đường cho mỗi đơn vị điện tích là do ta chọn, và nó phải giữ nguyên trong một hình. Đường tròn $S_1$ và đường cong lượn sóng $S_2$ bao quanh cùng một điện tích, nên cả hai có cùng số đếm tổng: tất cả 16 đường đều đi ra. Hình lượn sóng không làm thay đổi con số đó. Đường cong $S_3$ không bao quanh điện tích nào. Mỗi đường đi vào nó đều đi ra trở lại, nên số đếm tổng của nó bằng không.
 
 ::: figure fig:gau-lines-count {fig=e1-03-lines-count width=1 interactive=gauss-curve}
 Các đường sức điện được tính của $+2q$ và $-q$, với 8 đường cho mỗi đơn vị điện tích. Với mỗi đường cong kín, nhãn cho số đường đi ra, trừ số đường đi vào, và số tổng. $S_1$ bao quanh $+2q$, $S_2$ bao quanh $-q$, $S_3$ bao quanh cả hai, và $S_4$ không bao quanh điện tích nào. Trên trang web, bạn có thể kéo các điểm của một đường cong: số đếm tổng chỉ thay đổi khi một điện tích đi qua đường cong.
@@ -89,7 +89,7 @@ Khi điện tích ở một đỉnh, các tích phân khó, nhưng một lập l
 $$ \Phi_E = \frac{q}{24\varepsilon_0} = \qty{4.71}{N m^2/C} . $$
 Trên ba mặt gặp nhau tại đỉnh đó, điện trường chạy dọc theo mặt, và thông lượng bằng không. Ở đây mặt của hình lập phương nhỏ đi qua điện tích, trường hợp giới hạn mà định luật Gauss tránh. Vì vậy ta tìm thông lượng của mỗi mặt từ hình lập phương lớn, chứ không từ định luật áp dụng cho hình lập phương nhỏ.
 
-*Kiểm tra.* Ba mặt xa cho $3 \times 4{,}71 = 14{,}1$, tính bằng $\mathrm{N\,m^2/C}$, tức một phần tám của $q/\varepsilon_0$. Điện tích ở đỉnh được chia cho tám hình lập phương, và mỗi hình lập phương chứa một phần tám góc khối quanh điện tích.
+*Kiểm tra.* Ba mặt xa cho $3 \times 4{,}71 = 14{,}1$, tính bằng $\mathrm{N\,m^2/C}$, tức một phần tám của $q/\varepsilon_0$. Điện tích ở đỉnh được chia cho tám hình lập phương, và mỗi hình lập phương chứa một phần tám góc khối quanh điện tích. Chương trình `sims/E1/fieldlines` tính tích phân của điện trường trên từng mặt và tìm được cùng các phần của $q/\varepsilon_0$. Mỗi mặt nhận 1/6 khi điện tích ở tâm, và mỗi mặt xa nhận 1/24 khi điện tích ở một đỉnh.
 :::
 
 ::: figure fig:gau-cube-charge {fig=e1-03-cube-charge width=1}
