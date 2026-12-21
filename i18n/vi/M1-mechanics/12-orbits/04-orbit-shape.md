@@ -1,7 +1,7 @@
 ---
 title: Hình dạng của quỹ đạo
 source: content/M1-mechanics/12-orbits/04-orbit-shape.md
-source_hash: "ca8d307b"
+source_hash: "46acdbf0"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -101,7 +101,7 @@ Quỹ đạo của sao chổi 1P/Halley, $e = 0{,}968$, từ các yếu tố qu�
 $$ e = \lvert k^2 - 1 \rvert, \qquad a = \frac{p}{1 - e^2} = \frac{r_0}{2 - k^2}. $$ {#eq:launch-orbit}
 Với $k < 1$, điểm phóng là điểm viễn tâm, và vật rơi vào bên trong đường tròn. Với $k = 1$, quỹ đạo là đường tròn. Với $1 < k < \sqrt2$, điểm phóng là điểm cận tâm, và elip vươn ra xa ở phía bên kia. Tại $k = \sqrt2$, tức là với tốc độ phóng $\sqrt2\,v_c$, năng lượng bằng không và quỹ đạo là một parabol: đây là tốc độ thoát của Chương 11. @fig:launch-family vẽ năm lần phóng.
 
-::: figure fig:launch-family {fig=m1-12-launch-family width=0.75 interactive=orbit alt="Năm quỹ đạo cùng đi qua một điểm phóng ở phía trên một chấm ở tâm, nơi vận tốc nằm ngang. Lần phóng chậm nhất cho một elip nhỏ đi xuống gần tâm, tốc độ quỹ đạo tròn cho một đường tròn, các lần phóng nhanh hơn cho các elip lớn hơn vươn xa xuống dưới tâm, và một đường cong mở nét đứt là parabol thoát ở tốc độ bằng căn bậc hai của hai nhân tốc độ quỹ đạo tròn."}
+::: figure fig:launch-family {fig=m1-12-launch-family width=0.75 interactive=orbit-launch alt="Năm quỹ đạo cùng đi qua một điểm phóng ở phía trên một chấm ở tâm, nơi vận tốc nằm ngang. Lần phóng chậm nhất cho một elip nhỏ đi xuống gần tâm, tốc độ quỹ đạo tròn cho một đường tròn, các lần phóng nhanh hơn cho các elip lớn hơn vươn xa xuống dưới tâm, và một đường cong mở nét đứt là parabol thoát ở tốc độ bằng căn bậc hai của hai nhân tốc độ quỹ đạo tròn."}
 Các quỹ đạo được phóng theo phương ngang tại khoảng cách $r_0$ tính từ tâm với tốc độ $k v_c$, với $k = 0{,}7$, 0,85, 1, 1,15 và 1,25. Đường đậm là đường tròn, $k = 1$. Đường nét đứt là parabol $k = \sqrt2$, tốc độ thoát nhỏ nhất. Trên trang web, một thanh trượt chọn $k$ từ 0,5 đến 1,5, và các ô hiển thị cho $e = \lvert k^2 - 1\rvert$, $a = r_0/(2 - k^2)$ và chu kì $T$.
 :::
 
