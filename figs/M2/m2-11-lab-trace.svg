@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.01pt" height="149.02pt" viewBox="0 0 372.01 149.02">
 <!-- figure m2-11-lab-trace from figs/M2/m2-11-lab-trace.py, function trace; fig:wsp-lab-trace -->
-<metadata id="m3-figure">{"name": "m2-11-lab-trace", "source": "figs/M2/m2-11-lab-trace.py", "function": "trace", "labels": ["fig:wsp-lab-trace"], "sha256": "aaed027013362ba20f5237ba52af971aeb9e85d6d53ee30d296c87bf3137d274", "alt": "Simulated readings, not a measurement: the frequency heard against time from 0 to 4.4 seconds. About a hundred dots follow a curve that rises and falls three times, between about 3930 and 4075 hertz, with a period of 1.46 seconds. The curve falls faster than it rises. Dashed lines mark the largest frequency f max, the smallest f min and the tone f of 4000.6 hertz, and a double arrow marks one period T between two maxima."}</metadata>
+<metadata id="m3-figure">{"name": "m2-11-lab-trace", "source": "figs/M2/m2-11-lab-trace.py", "function": "trace", "labels": ["fig:wsp-lab-trace"], "sha256": "2602f41bdcdc17cfe34c19badebb9a9fdce1b0c74ba064c6bd9f537223930685", "alt": "Simulated readings, not a measurement: the frequency heard against time from 0 to 4.4 seconds. About a hundred dots follow a curve that rises and falls three times, between about 3930 and 4075 hertz, with a period of 1.46 seconds. The curve falls faster than it rises. Dashed lines mark the largest frequency f max, the smallest f min and the tone f of 4000.6 hertz, and a double arrow marks one period T between two maxima."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

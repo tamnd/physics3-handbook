@@ -1,7 +1,7 @@
 ---
 title: Sóng điều hoà
 source: content/M2-oscillations-and-waves/06-wave-equation/04-weq-harmonic.md
-source_hash: "a0ab6a9c"
+source_hash: "ce438717"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
@@ -43,9 +43,9 @@ Cách suy ra phương trình sóng đã giả thiết các độ dốc nhỏ. V�
 ::: example ex:weq-shake (Một lần rung đều)
 Bạn đưa đầu của một sợi dây thừng dài lên xuống với tần số \qty{2.0}{Hz} và biên độ \qty{2.0}{cm}. Sóng trên sợi dây chuyển động với tốc độ \qty{4.0}{m/s}. Tìm tần số góc, bước sóng, số sóng, tốc độ lớn nhất của một đoạn dây và độ dốc lớn nhất của nó.
 
-*Lời giải.* Tần số góc là $\omega = 2\pi f = 2\pi \times \qty{2.0}{Hz} = \qty{12.6}{rad/s}$. Theo @eq:weq-omega-vk, bước sóng là $\lambda = v/f = (\qty{4.0}{m/s})/(\qty{2.0}{Hz}) = \qty{2.0}{m}$, và số sóng là $k = 2\pi/\lambda = \qty{3.14}{rad/m}$. Tốc độ lớn nhất của một đoạn dây là $A\omega = \qty{0.020}{m} \times \qty{12.6}{rad/s} = \qty{0.252}{m/s}$. Độ dốc lớn nhất là $Ak = \qty{0.020}{m} \times \qty{3.14}{rad/m} = 0{,}063$.
+*Lời giải.* Tần số góc là $\omega = 2\pi f = 2\pi \times \qty{2.0}{Hz} = \qty{12.6}{rad/s}$. Theo @eq:weq-omega-vk, bước sóng là $\lambda = v/f = (\qty{4.0}{m/s})/(\qty{2.0}{Hz}) = \qty{2.0}{m}$, và số sóng là $k = 2\pi/\lambda = \qty{3.14}{rad/m}$. Tốc độ lớn nhất của một đoạn dây là $A\omega = \qty{0.020}{m} \times 2\pi \times \qty{2.0}{Hz} = \qty{0.251}{m/s}$. Độ dốc lớn nhất là $Ak = \qty{0.020}{m} \times \qty{3.14}{rad/m} = 0{,}063$.
 
-*Kiểm tra.* Tỉ số của tốc độ lớn nhất và độ dốc lớn nhất là $(\qty{0.252}{m/s})/0{,}063 = \qty{4.0}{m/s}$, bằng tốc độ truyền sóng, như $\partial y/\partial t = -v\,\partial y/\partial x$ nói. Độ dốc 0,063 nhỏ, nên phương trình sóng đúng. Các đoạn dây chuyển động nhiều nhất một phần tư mét mỗi giây, trong khi sóng chạy với tốc độ \qty{4.0}{m/s}: tốc độ của sóng và tốc độ của các đoạn dây là những thứ khác nhau.
+*Kiểm tra.* Tỉ số của tốc độ lớn nhất và độ dốc lớn nhất là $(\qty{0.251}{m/s})/0{,}063 = \qty{4.0}{m/s}$, bằng tốc độ truyền sóng, như $\partial y/\partial t = -v\,\partial y/\partial x$ nói. Độ dốc 0,063 nhỏ, nên phương trình sóng đúng. Các đoạn dây chuyển động nhiều nhất một phần tư mét mỗi giây, trong khi sóng chạy với tốc độ \qty{4.0}{m/s}: tốc độ của sóng và tốc độ của các đoạn dây là những thứ khác nhau.
 :::
 
 ## Dạng phức
