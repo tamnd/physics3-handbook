@@ -1,0 +1,48 @@
+# F3, chapter 3, fig:itg-normal-areas. The normal distribution with the mean μ and the standard deviation σ, and the
+# area within k standard deviations of the mean, erf(k/√2), as in the still program figs/F3/f3-03-normal-areas.py.
+# The reader sets k. The grey bands and arrows are those of the still picture, k = 1, 2 and 3 (68.27, 95.45 and
+# 99.73 percent); the band of the slider is in the accent colour. At the start value k = 1 it is the band of one
+# standard deviation.
+inputs:
+  - key: k
+    label:
+      en: "Half width of the band, <var>k</var> (in <var>σ</var>)"
+      vi: "Nửa bề rộng của dải, <var>k</var> (theo <var>σ</var>)"
+    min: 0.1
+    max: 4
+    step: 0.05
+    start: 1
+readout:
+  - key: pc
+    label:
+      en: "Inside, from <var>μ</var> − <var>kσ</var> to <var>μ</var> + <var>kσ</var>"
+      vi: "Bên trong, từ <var>μ</var> − <var>kσ</var> đến <var>μ</var> + <var>kσ</var>"
+    unit: "%"
+    digits: 2
+  - key: out
+    label:
+      en: "Outside"
+      vi: "Bên ngoài"
+    unit: "%"
+    digits: 2
+  - key: N
+    label:
+      en: "One reading outside in"
+      vi: "Số lần đo cho một lần ở ngoài"
+    digits: 1
+say:
+  rule:
+    en: "{pc} % of the readings fall within {k} standard deviations of the mean. This is a value of the rule 68, 95, 99.7. One reading in {N} falls outside."
+    vi: "{pc} % số lần đo nằm trong khoảng {k} độ lệch chuẩn quanh giá trị trung bình. Đây là một giá trị của quy tắc 68, 95, 99,7. Cứ {N} lần đo thì có một lần nằm ngoài."
+  any:
+    en: "{pc} % of the readings fall within {k} standard deviations of the mean. One reading in {N} falls outside."
+    vi: "{pc} % số lần đo nằm trong khoảng {k} độ lệch chuẩn quanh giá trị trung bình. Cứ {N} lần đo thì có một lần nằm ngoài."
+checks:
+  - in: {k: 1}
+    out: {pc: 68.26894921370858, out: 31.73105078629142, N: 3.151487187534376, say: rule}
+  - in: {k: 2}
+    out: {pc: 95.44997361036415, out: 4.550026389635846, say: rule}
+  - in: {k: 3}
+    out: {pc: 99.73002039367398, N: 370.39834734496003, say: rule}
+  - in: {k: 0.5}
+    out: {pc: 38.29249225480261, say: any}

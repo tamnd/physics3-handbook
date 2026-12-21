@@ -1,0 +1,43 @@
+# F3, chapter 3, fig:itg-error-step. The midpoint, trapezoid and Simpson rules for the integral of e^(-x^2) from 0
+# to 2, I = (√π/2) erf 2 = 0.8820814, with n strips of the width h = 2/n, as in the still program
+# figs/F3/f3-03-error-step.py and the rules of figs/F3/_f3_03.py. The reader sets n. Left, the curve with the
+# midpoint strips and the trapezoid chords; right, the size of the error against h on log-log axes, with the points
+# of the still picture (n = 2, 4, ..., 64) and the three errors at the n of the slider. The midpoint and trapezoid
+# errors fall as h², the Simpson error as h⁴. The still picture is the right panel with all its points.
+inputs:
+  - key: n
+    label:
+      en: "Number of strips, <var>n</var>"
+      vi: "Số dải, <var>n</var>"
+    min: 2
+    max: 64
+    step: 2
+    start: 8
+readout:
+  - key: M
+    label:
+      en: "Midpoint"
+      vi: "Điểm giữa"
+    digits: 6
+  - key: T
+    label:
+      en: "Trapezoid"
+      vi: "Hình thang"
+    digits: 6
+  - key: S
+    label: "Simpson"
+    digits: 6
+say:
+  two:
+    en: "With 2 strips Simpson's rule is the worst of the three: one parabola cannot follow the bell from 0 to 2. The midpoint and trapezoid rules get {dM} and {dT} decimals of I = 0.8820814 right, Simpson's rule {dS}."
+    vi: "Với 2 dải, quy tắc Simpson kém nhất trong ba quy tắc: một parabol không thể theo được hình chuông từ 0 đến 2. Quy tắc điểm giữa và quy tắc hình thang cho đúng {dM} và {dT} chữ số thập phân của I = 0,8820814, quy tắc Simpson cho đúng {dS}."
+  any:
+    en: "With {n} strips the midpoint rule gets {dM} decimals of I = 0.8820814 right, the trapezoid rule {dT} and Simpson's rule {dS}. When h is halved, the first two errors fall by a factor of 4 and the Simpson error by 16."
+    vi: "Với {n} dải, quy tắc điểm giữa cho đúng {dM} chữ số thập phân của I = 0,8820814, quy tắc hình thang cho đúng {dT} và quy tắc Simpson cho đúng {dS}. Khi h giảm một nửa, hai sai số đầu giảm 4 lần và sai số Simpson giảm 16 lần."
+checks:
+  - in: {n: 2}
+    out: {M: 0.8842000076332692, T: 0.8770372606158094, S: 0.8299444678581678, dM: 2, dT: 2, dS: 1, say: two}
+  - in: {n: 8}
+    out: {M: 0.882268699199421, T: 0.8817037913321336, S: 0.8820655104013317, dM: 3, dT: 3, dS: 4, say: any}
+  - in: {n: 64}
+    out: {S: 0.882081386880655, dM: 5, dT: 5, dS: 8, say: any}

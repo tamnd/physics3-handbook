@@ -1,0 +1,57 @@
+# F3, chapter 3, fig:itg-strips. The spring of ex:itg-spring, F = kx with k = 200 N/m, stretched from 0 to 0.10 m,
+# and the strips of eq:itg-sum, as in the still program figs/F3/f3-03-strips.py. The reader sets the number n of
+# strips and the place s in each strip where the height is taken: s = 0 is the left edge, s = 1 the right edge. The
+# sum is W_n = 1 + (2s - 1)/n joules against the exact work 1 J. With s = 1/2 (the midpoints) the sum is exact for
+# every n, because the force is a straight line. At the start values, 8 strips with the left edge, it is the panel
+# (b) of the still picture.
+inputs:
+  - key: n
+    label:
+      en: "Number of strips, <var>n</var>"
+      vi: "Số dải, <var>n</var>"
+    min: 1
+    max: 50
+    step: 1
+    start: 8
+  - key: s
+    label:
+      en: "Where the height is taken in a strip, <var>s</var> (0 = left edge, 1 = right edge)"
+      vi: "Vị trí lấy chiều cao trong một dải, <var>s</var> (0 = mép trái, 1 = mép phải)"
+    min: 0
+    max: 1
+    step: 0.05
+    start: 0
+readout:
+  - key: W
+    label:
+      en: "Sum of the strips, <var>W</var><sub><var>n</var></sub>"
+      vi: "Tổng của các dải, <var>W</var><sub><var>n</var></sub>"
+    unit: "J"
+    digits: 4
+  - key: err
+    label:
+      en: "Error, <var>W</var><sub><var>n</var></sub> − 1 J"
+      vi: "Sai số, <var>W</var><sub><var>n</var></sub> − 1 J"
+    unit: "J"
+    digits: 4
+say:
+  below:
+    en: "Each strip is lower than the line over most of its width, so the sum {W} J is less than the work 1 J. The error {err} J falls as 1/n."
+    vi: "Mỗi dải thấp hơn đường thẳng trên phần lớn bề rộng của nó, nên tổng {W} J nhỏ hơn công 1 J. Sai số {err} J giảm theo 1/n."
+  exact:
+    en: "The height is taken at the middle of each strip. The part of the strip above the line equals the gap below it, so the sum is exactly 1 J for every n."
+    vi: "Chiều cao được lấy ở giữa mỗi dải. Phần của dải nằm trên đường thẳng bằng phần hở nằm dưới nó, nên tổng đúng bằng 1 J với mọi n."
+  above:
+    en: "Each strip is higher than the line over most of its width, so the sum {W} J is more than the work 1 J. The error {err} J falls as 1/n."
+    vi: "Mỗi dải cao hơn đường thẳng trên phần lớn bề rộng của nó, nên tổng {W} J lớn hơn công 1 J. Sai số {err} J giảm theo 1/n."
+checks:
+  - in: {n: 8, s: 0}
+    out: {W: 0.875, err: -0.125, say: below}
+  - in: {n: 4, s: 0}
+    out: {W: 0.75, say: below}
+  - in: {n: 32, s: 0}
+    out: {W: 0.96875, say: below}
+  - in: {n: 3, s: 0.5}
+    out: {W: 1, err: 0, say: exact}
+  - in: {n: 4, s: 1}
+    out: {W: 1.25, err: 0.25, say: above}

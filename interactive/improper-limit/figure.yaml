@@ -1,0 +1,50 @@
+# F3, chapter 3, fig:itg-power-tails. The power x^-p and its area from 1 to the upper limit X, by eq:itg-power:
+# (X^(1-p) - 1)/(1 - p), or ln X for p = 1, as in the still program figs/F3/f3-03-power-tails.py. The reader sets p
+# and log10 X, from X = 1 to 1000. For p > 1 the area tends to 1/(p - 1) as X grows; for p <= 1 it grows without
+# end. The grey curves are the three powers of the still picture, p = 1/2, 1 and 2. At the start values, p = 2 and
+# X = 10, the live curve is the curve p = 2 of the still picture.
+inputs:
+  - key: p
+    label:
+      en: "Power, <var>p</var>"
+      vi: "Số mũ, <var>p</var>"
+    min: 0.3
+    max: 3
+    step: 0.1
+    start: 2
+  - key: u
+    label:
+      en: "Upper limit, log<sub>10</sub> <var>X</var>"
+      vi: "Cận trên, log<sub>10</sub> <var>X</var>"
+    min: 0
+    max: 3
+    step: 0.05
+    start: 1
+readout:
+  - key: X
+    label: "<var>X</var>"
+    digits: 1
+  - key: A
+    label:
+      en: "Area from 1 to <var>X</var>"
+      vi: "Diện tích từ 1 đến <var>X</var>"
+    digits: 3
+say:
+  conv:
+    en: "The area tends to 1/(p − 1) = {lim} as X grows. At X = {X} it is {A}, or {pc} % of the limit."
+    vi: "Diện tích tiến tới 1/(p − 1) = {lim} khi X tăng. Tại X = {X}, nó bằng {A}, tức {pc} % của giới hạn."
+  div1:
+    en: "For p = 1 the area is ln X = {A}. It grows by 2.30 for each factor of 10 in X, and it never stops."
+    vi: "Với p = 1, diện tích là ln X = {A}. Nó tăng thêm 2,30 mỗi khi X tăng 10 lần, và không bao giờ dừng."
+  div:
+    en: "For p less than 1 the area grows as X to the power 1 − p, without end. At X = {X} it is {A}."
+    vi: "Với p nhỏ hơn 1, diện tích tăng theo X mũ 1 − p, không có giới hạn. Tại X = {X}, nó bằng {A}."
+checks:
+  - in: {p: 2, u: 1}
+    out: {X: 10, A: 0.9, lim: 1, pc: 90, say: conv}
+  - in: {p: 2, u: 3}
+    out: {X: 1000, A: 0.999, say: conv}
+  - in: {p: 1, u: 2}
+    out: {X: 100, A: 4.605170185988092, say: div1}
+  - in: {p: 0.5, u: 3}
+    out: {X: 1000, A: 61.245553203367585, say: div}
