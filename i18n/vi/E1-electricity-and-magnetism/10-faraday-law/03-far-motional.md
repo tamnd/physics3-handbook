@@ -1,7 +1,7 @@
 ---
 title: Suất điện động chuyển động
 source: content/E1-electricity-and-magnetism/10-faraday-law/03-far-motional.md
-source_hash: "5e37438c"
+source_hash: "9d821c48"
 translator: agent:m1ch07
 reviewed_by: ""
 ---
@@ -36,10 +36,13 @@ Bây giờ bỏ hai thanh ray đi, để không có dòng điện nào chạy đ
 
 ## Lực tác dụng lên thanh và năng lượng
 
+::: derivation der:far-rod-power (Công suất của lực đẩy)
 Dòng điện $I$ trong thanh chạy lên, cắt ngang từ trường. @eq:mag-wire-force cho lực tác dụng lên một dây thẳng chiều dài $\ell$ có dòng điện $I$ trong một từ trường đều: $\mathbf{F} = I\boldsymbol{\ell}\times\mathbf{B}$, trong đó $\boldsymbol{\ell}$ hướng theo dòng điện. Ở đây $\boldsymbol{\ell}$ hướng lên và $\mathbf{B}$ hướng vào trong trang giấy, nên $\mathbf{F}$ hướng sang trái, ngược với chuyển động. Độ lớn của nó là
 $$ F = I\ell B = \frac{B^2\ell^2 v}{R} . $$ {#eq:far-rod-force}
 Đây lại là định luật Lenz: lực chống lại chuyển động sinh ra dòng điện. Để giữ thanh chuyển động với tốc độ không đổi, bạn phải đẩy nó sang phải bằng một lực có cùng độ lớn. Lực đẩy của bạn thực hiện công với tốc độ
 $$ Fv = \frac{B^2\ell^2v^2}{R} = \frac{\mathcal{E}^2}{R} = I^2R . $$ {#eq:far-rod-power}
+:::
+
 Dạng cuối cùng là công suất mà dòng điện biến thành nhiệt trong điện trở (Chương 6). Công của lực đẩy của bạn trở thành nhiệt trong điện trở, từng jun một. Từ trường chỉ chuyển tiếp năng lượng: lực từ tác dụng lên một điện tích vuông góc với vận tốc của nó, nên nó không thực hiện công tổng cộng. Nó nhận công của lực đẩy của bạn qua thanh và trao cho dòng điện.
 
 ::: example ex:far-rails (Một thanh được đẩy dọc theo hai thanh ray)
@@ -71,7 +74,7 @@ $$ \int_0^\infty \frac{B^2\ell^2v_0^2}{R}\,e^{-2t/\tau}\,\mathrm{d}t = \frac{B^2
 :::
 
 ::: lean der:far-coast
-Lean kiểm tra phép suy ra này với $m > 0$, $R > 0$ và $B\ell \ne 0$, với $\tau = mR/(B^2\ell^2)$ và mọi $v_0$. Nó chỉ ra rằng @eq:far-coast là nghiệm của phương trình chuyển động tại mọi thời điểm. Nó cũng chỉ ra rằng đây là nghiệm duy nhất có tốc độ $v_0$ tại $t = 0$: một tốc độ có đạo hàm tại mọi thời điểm, thoả mãn phương trình và bắt đầu từ $v_0$ thì là @eq:far-coast. Với các tích phân của Mathlib từ $0$ tới vô cùng, Lean chỉ ra rằng quãng đường là $v_0\tau$ và nhiệt lượng là $\tfrac12 mv_0^2$. Lực @eq:far-rod-force là một giả thiết trong Lean.
+Lean kiểm tra phép suy ra này với $m > 0$, $R > 0$ và $B\ell \ne 0$, với $\tau = mR/(B^2\ell^2)$ và mọi $v_0$. Nó chỉ ra rằng @eq:far-coast là nghiệm của phương trình chuyển động tại mọi thời điểm. Nó cũng chỉ ra rằng đây là nghiệm duy nhất có tốc độ $v_0$ tại $t = 0$: một tốc độ có đạo hàm tại mọi thời điểm, thoả mãn phương trình và bắt đầu từ $v_0$ thì là @eq:far-coast. Với các tích phân của Mathlib từ $0$ tới vô cùng, Lean chỉ ra rằng quãng đường là $v_0\tau$ và nhiệt lượng là $\tfrac12 mv_0^2$. Lực @eq:far-rod-force là một giả thiết trong Lean. Lean cũng kiểm tra @der:far-rod-power với $R \ne 0$ và mọi $B$, $\ell$ và $v$. Với $\mathcal{E} = B\ell v$ và $I = \mathcal{E}/R$, nó chỉ ra rằng $I\ell B = B^2\ell^2v/R$ và $Fv = B^2\ell^2v^2/R = \mathcal{E}^2/R = I^2R$. Nó kiểm tra @der:far-generator với $\omega \ne 0$: từ thông móc vòng $NBA\cos\omega t$ có đạo hàm $-NBA\omega\sin\omega t$, độ lớn của suất điện động không bao giờ vượt quá $|NBA\omega|$ và suất điện động bằng $NBA\omega$ tại $t = \pi/(2\omega)$. Với tích phân của Mathlib trong một chu kì từ một thời điểm đầu bất kì, nó cũng chỉ ra rằng giá trị hiệu dụng của suất điện động là $|NBA\omega|/\sqrt{2}$.
 :::
 
 @fig:far-rod-energy cho thấy thanh của @ex:far-rails. Sau $\qty{5.0}{s}$, tốc độ của nó đã giảm còn $1/e$ của $\qty{2.0}{m/s}$, và sau $\qty{20}{s}$ còn chưa tới 2 % giá trị đó. Tại mọi thời điểm, phần động năng mà thanh đã mất nằm trong điện trở dưới dạng nhiệt. Đây là cách một phanh từ hoạt động, không có bộ phận nào cọ xát và mòn: từ trường càng mạnh và điện trở càng nhỏ, thời gian $\tau$ càng ngắn.
@@ -94,8 +97,11 @@ Chương trình `sims/E1/rails` giải từng bước định luật Newton cho 
 
 ## Máy phát điện
 
+::: derivation der:far-generator (Suất điện động của máy phát điện)
 Một thanh trên hai thanh ray chẳng mấy chốc sẽ hết đường ray. Một cuộn dây quay trong một từ trường thì làm từ thông của nó biến thiên mãi mãi. @fig:far-generator cho thấy một cuộn dây phẳng $N$ vòng, mỗi vòng có diện tích $A$, quay với tốc độ góc không đổi $\omega$ trong một từ trường đều $\mathbf{B}$. Pháp tuyến của nó hợp góc $\theta = \omega t$ với từ trường. Theo @eq:far-flux-flat, từ thông qua mỗi vòng là $\Phi_B = BA\cos\omega t$, và theo @eq:far-faraday-n
 $$ \mathcal{E} = -N\frac{\mathrm{d}}{\mathrm{d}t}\left(BA\cos\omega t\right) = NBA\omega\sin\omega t . $$ {#eq:far-generator}
+:::
+
 Suất điện động lên xuống theo hàm sin, với đỉnh $\mathcal{E}_0 = NBA\omega$. Dấu của nó đổi hai lần trong mỗi vòng quay, nên nó đẩy một dòng điện xoay chiều (AC). Hai [vành trượt]{.idx} trên trục, mỗi vành có một chổi than ép lên, nối cuộn dây đang quay với mạch ngoài. Một cỗ máy biến công thành điện năng theo cách này là một **máy phát điện**. Các nhà máy điện trên thế giới, dù tua bin của chúng được quay bằng hơi nước, nước hay gió, đều dùng máy phát điện loại này.
 
 ::: figure fig:far-generator {fig=e1-10-generator width=0.8}

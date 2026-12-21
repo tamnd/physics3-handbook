@@ -12,8 +12,15 @@ A transformer is two coils wound on one closed core of iron, @fig:far-transforme
 A transformer. A primary coil of $N_\text{p}$ turns and a secondary coil of $N_\text{s}$ turns are wound on one closed core of iron, made of thin insulated sheets. The changing current in the primary makes a changing flux $\Phi_B$, which goes round the core and through every turn of both coils.
 :::
 
+::: derivation der:far-transformer (The ratio of the voltages)
 Take the coils to have no resistance, and the core to lose no energy. This is the **transformer** in its [ideal form]{.idx key="transformer!ideal"}. In the primary, the voltage of the supply must then equal the emf of the coil at each instant, $V_\text{p} = N_\text{p}\,\mathrm{d}\Phi_B/\mathrm{d}t$ in size. In the secondary, the emf is $N_\text{s}\,\mathrm{d}\Phi_B/\mathrm{d}t$. So the voltages are in the ratio of the turns:
 $$ \frac{V_\text{s}}{V_\text{p}} = \frac{N_\text{s}}{N_\text{p}} . $$ {#eq:far-transformer}
+:::
+
+::: lean der:far-transformer
+Lean checks this derivation for $N_\text{p} \ne 0$, $N_\text{s} \ne 0$ and a rate of change $\mathrm{d}\Phi_B/\mathrm{d}t \ne 0$ of the flux. With $V_\text{p} = N_\text{p}\,\mathrm{d}\Phi_B/\mathrm{d}t$ and $V_\text{s} = N_\text{s}\,\mathrm{d}\Phi_B/\mathrm{d}t$, it shows @eq:far-transformer. For $I_\text{p} \ne 0$ and $V_\text{p}I_\text{p} = V_\text{s}I_\text{s}$, it shows $I_\text{s}/I_\text{p} = N_\text{p}/N_\text{s}$. It also shows that a constant flux gives no emf in the secondary. The two voltages of the ideal transformer are assumptions in Lean.
+:::
+
 A secondary with more turns than the primary [steps the voltage up]{.idx key="transformer!step-up"}, and one with fewer turns [steps it down]{.idx key="transformer!step-down"}. With a steady current in the primary the flux does not change, and the secondary gets no emf at all. A transformer works only with AC, or with a current that changes in some other way.
 
 What fixes the currents? The ideal transformer loses no energy, so the power that goes in equals the power that comes out, $V_\text{p}I_\text{p} = V_\text{s}I_\text{s}$, and the currents are in the inverse ratio of the turns. Lenz's law gives the mechanism. With no load, a small primary current makes the flux that the supply voltage needs. When the secondary drives a current, the field of that current opposes the change of the flux. The flux must still give the emf that balances the supply, so the primary takes more current, until its extra field cancels the field of the secondary current. The supply feels the load through the core.

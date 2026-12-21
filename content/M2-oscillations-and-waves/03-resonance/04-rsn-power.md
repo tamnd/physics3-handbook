@@ -6,6 +6,7 @@ A driven oscillator in its steady state neither gains nor loses energy over a cy
 
 ## The mean power
 
+::: derivation der:rsn-mean-power (The mean power of the drive)
 The drive does work at the rate $P = Fv$. In the steady state $x = A\cos(\omega t - \delta)$, so $v = -\omega A\sin(\omega t - \delta)$. Expand the sine of the difference:
 $$ P = -F_0\omega A\cos\omega t\left(\sin\omega t\cos\delta - \cos\omega t\sin\delta\right) . $$
 Over a period the mean of $\cos\omega t\sin\omega t$ is 0 and the mean of $\cos^2\omega t$ is $\tfrac12$, so
@@ -14,18 +15,27 @@ Only the part of the motion that is a quarter cycle behind the force, in step wi
 
 In @fig:rsn-phasor the drag side of the triangle is $\gamma\omega A$ and the force side is $F_0/m$, so $\sin\delta = m\gamma\omega A/F_0$. Then @eq:rsn-power-lag becomes $\langle P\rangle = \tfrac12m\gamma\omega^2A^2 = \tfrac12b\omega^2A^2$. This is the mean of $bv^2$, the rate at which the drag turns energy into heat (@eq:dmp-energy-rate). The power in equals the power out, as it must. With $A$ from @eq:rsn-amplitude,
 $$ \langle P\rangle = \frac{F_0^2}{2m}\,\frac{\gamma\omega^2}{(\omega_0^2 - \omega^2)^2 + \gamma^2\omega^2} . $$ {#eq:rsn-power}
+:::
+
+::: lean der:rsn-mean-power
+Lean checks this derivation for $\gamma \ne 0$, $\omega \ne 0$ and $m \ne 0$, and for any $F_0$ and $\omega_0$. It takes the steady state $x = \operatorname{Re}(\tilde{x}e^{i\omega t})$, with $\tilde{x}$ from @eq:rsn-complex-amplitude, and the power $F_0\cos\omega t\,\dot x$. With the integral of Mathlib over one period from any start $t_0$, it shows that the mean power is @eq:rsn-power. Lean also checks @der:rsn-half-power for $\gamma > 0$ and $\omega_0 \ne 0$. It shows that the two $\omega_\pm$ of @eq:rsn-half-power are positive, that $\omega_+$ is a root of $\omega^2 - \gamma\omega - \omega_0^2 = 0$ and $\omega_-$ a root of $\omega^2 + \gamma\omega - \omega_0^2 = 0$, and that each root of the two quadratics has $(\omega_0^2 - \omega^2)^2 = \gamma^2\omega^2$. It also shows $\omega_+ - \omega_- = \gamma$ and $\omega_+\omega_- = \omega_0^2$.
+:::
+
 Divide the top and the bottom by $\omega^2$. The bottom becomes $(\omega_0^2/\omega - \omega)^2 + \gamma^2$, which is smallest, $\gamma^2$, at exactly $\omega = \omega_0$. So the power peaks at the natural frequency for every $Q$, with
 $$ P_\mathrm{max} = \frac{F_0^2}{2m\gamma} = \frac{F_0^2}{2b} . $$ {#eq:rsn-power-max}
 Less drag gives a taller peak. A drive at $\omega_0$ feeds the oscillator until its amplitude is large enough for the drag to take the power away, and with a small $b$ that needs a large amplitude.
 
 ## The half-power points
 
+::: derivation der:rsn-half-power (The half-power frequencies)
 @fig:rsn-power draws $\langle P\rangle/P_\mathrm{max}$ for $Q = 5$. By @eq:rsn-power the ratio is
 $$ \frac{\langle P\rangle}{P_\mathrm{max}} = \frac{\gamma^2\omega^2}{(\omega_0^2 - \omega^2)^2 + \gamma^2\omega^2} , $$
 and it is $\tfrac12$ where $(\omega_0^2 - \omega^2)^2 = \gamma^2\omega^2$, that is where $\omega_0^2 - \omega^2 = \pm\gamma\omega$. Each sign gives the quadratic $\omega^2 \pm \gamma\omega - \omega_0^2 = 0$, with one positive root:
 $$ \omega_\pm = \sqrt{\omega_0^2 + \frac{\gamma^2}{4}} \pm \frac{\gamma}{2} . $$ {#eq:rsn-half-power}
 The square roots cancel in the difference, so the full width of the power curve at half its height is
 $$ \Delta\omega = \omega_+ - \omega_- = \gamma = \frac{\omega_0}{Q} . $$ {#eq:rsn-width}
+:::
+
 The result is exact, for every $Q$. At the two points $\tan\delta = \gamma\omega/(\omega_0^2 - \omega^2) = \pm1$, so the lag is $45^\circ$ at $\omega_-$ and $135^\circ$ at $\omega_+$, the two dots of @fig:rsn-lag.
 
 ::: figure fig:rsn-power {fig=m2-03-power width=1}
