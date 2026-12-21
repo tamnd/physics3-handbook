@@ -1,7 +1,7 @@
 ---
 title: Hai nguồn
 source: content/M2-oscillations-and-waves/12-interference/01-itf-two-sources.md
-source_hash: "7527ddf2"
+source_hash: "39612962"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ $$ \frac{y^2}{(\Delta/2)^2} - \frac{x^2}{d^2/4 - \Delta^2/4} = 1, \qquad y > 0. 
 @fig:itf-two-sources cho thấy hình ảnh giao thoa của hai loa trong @ex:itf-two-speakers. Hình bên trái là tổng của hai sóng tại một thời điểm. Một [khay gợn sóng]{.idx} cho thấy cùng hình ảnh đó trên mặt nước: hai cần rung gõ nhẹ vào mặt nước cùng pha, và một ngọn đèn phía trên khay chiếu các đỉnh sóng thành những vạch sáng lên một màn bên dưới. Các vòng sóng của hai cần rung cắt nhau. Dọc theo một số đường cong, một đỉnh sóng của hệ này luôn gặp một hõm sóng của hệ kia, và nước ở đó không dao động. Đó là các đường âm nhỏ, và chúng toả ra từ khoảng giữa hai cần rung. Hình bên phải cho thấy cường độ trung bình, đại lượng mà micrô hay tai đo được.
 
 ::: figure fig:itf-two-sources {fig=m2-12-two-sources width=1 interactive=itf-two-sources}
-Hai nguồn cùng pha, nhìn từ trên xuống. (a) Hãy tìm các đường cong ở đó đỉnh sóng (màu đỏ) của sóng này gặp hõm sóng (màu xám) của sóng kia, và mặt nước giữ phẳng. (b) Hãy đi theo một đường âm nhỏ đứt nét hay một đường âm to liền nét ra xa các nguồn: mỗi đường là một hypebol, và ở xa mỗi đường trở thành một đường thẳng. Trong hình động, hãy kéo các nguồn hay thay đổi $\lambda$, và quan sát các đường dịch chuyển.
+Hai nguồn cùng pha, nhìn từ trên xuống. (a) Hãy tìm các đường cong ở đó đỉnh sóng (màu đỏ) của sóng này gặp hõm sóng (màu xám) của sóng kia, và mặt nước giữ phẳng. (b) Hãy đi theo một đường âm nhỏ đứt nét hay một đường âm to liền nét ra xa các nguồn: mỗi đường là một hypebol, và ở xa mỗi đường trở thành một đường thẳng. Trong hình động, hãy thay đổi khoảng cách giữa hai nguồn hay tần số, và quan sát các đường dịch chuyển.
 :::
 
 ## Ở xa các nguồn {#sec:itf-far-away}

@@ -1,0 +1,45 @@
+# M2, chapter 10, fig:dsp-water-relation. omega(k) of water waves, omega^2 = (g k + gamma_s k^3/rho) tanh(k h), on
+# logarithmic axes. The reader sets the depth h through lg(h/1 m), from 10 cm to about 4 km. At the start value,
+# h = 10 m, the red curve is the curve of the still picture, figs/M2/m2-10-water-relation.py; for other depths that
+# curve stays in grey.
+inputs:
+  - key: e
+    label:
+      en: "Depth, lg(<var>h</var>/1 m)"
+      vi: "Độ sâu, lg(<var>h</var>/1 m)"
+    min: -1
+    max: 3.6
+    step: 0.1
+    start: 1
+readout:
+  - key: h
+    label:
+      en: "depth, <var>h</var>"
+      vi: "độ sâu, <var>h</var>"
+    unit: "m"
+    digits: 2
+  - key: vsh
+    label:
+      en: "speed of long waves, √(<var>gh</var>)"
+      vi: "tốc độ của sóng dài, √(<var>gh</var>)"
+    unit: "m/s"
+    digits: 1
+say:
+  depth:
+    en: "Waves much longer than the depth feel the bottom and all move at {vsh} m/s, along the dotted line. Waves shorter than the depth do not feel the bottom, and the curve follows the dashed line."
+    vi: "Những sóng dài hơn nhiều so với độ sâu cảm nhận được đáy và đều chạy với tốc độ {vsh} m/s, theo đường chấm. Những sóng ngắn hơn độ sâu không cảm nhận được đáy, và đường cong đi theo đường nét đứt."
+  ocean:
+    en: "At this depth a tsunami, which is much longer than the depth, moves at {vsh} m/s along the dotted line. A swell a few hundred metres long does not feel the bottom and follows the dashed line."
+    vi: "Ở độ sâu này một sóng thần, dài hơn nhiều so với độ sâu, chạy với tốc độ {vsh} m/s theo đường chấm. Một con sóng lừng dài vài trăm mét không cảm nhận được đáy và đi theo đường nét đứt."
+# The text: the shallow speed sqrt(g h) is 9.9 m/s at 10 m, 31.3 m/s at 100 m and 198 m/s (713 km/h) at 4000 m.
+# eq:dsp-crossover: k_c = sqrt(rho g/gamma_s) = 367 rad/m and lambda_c = 1.71 cm, with the least phase speed
+# 0.231 m/s.
+checks:
+  - in: {e: 1}
+    out: {h: 10, vsh: 9.904544411531507, kc: 366.71956827832594, lamc: 1.7133487958327036, vmin: 0.23130363569363635, say: depth}
+  - in: {e: 2}
+    out: {h: 100, vsh: 31.32091952673165, say: depth}
+  - in: {e: 3.6020599913279625}
+    out: {vsh: 198.09088823063016, kmh: 713.1271976302686, say: ocean}
+  - in: {e: -1}
+    out: {h: 0.1, say: depth}

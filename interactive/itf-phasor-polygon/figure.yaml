@@ -1,0 +1,62 @@
+# M2, chapter 12, fig:itf-phasor-polygon. The waves of N sources at one far point, as arrows of length A1 head to
+# tail, each turned by the phase step phi from the one before. The reader sets N and phi. At the start values, N = 5
+# and phi = 36 degrees, the chain is panel (b) of the still picture, figs/M2/m2-12-phasor-polygon.py; phi = 0 and
+# phi = 72 degrees give its panels (a) and (c).
+inputs:
+  - key: n
+    label:
+      en: "Number of sources, <var>N</var>"
+      vi: "Số nguồn, <var>N</var>"
+    min: 2
+    max: 10
+    step: 1
+    start: 5
+  - key: phi
+    label:
+      en: "Phase step, <var>φ</var> (°)"
+      vi: "Bước pha, <var>φ</var> (°)"
+    min: 0
+    max: 360
+    step: 1
+    start: 36
+readout:
+  - key: s
+    label:
+      en: "sum / <var>A</var><sub>1</sub>"
+      vi: "tổng / <var>A</var><sub>1</sub>"
+    unit: ""
+    digits: 3
+  - key: rel
+    label: "<var>I</var>/(<var>N</var><sup>2</sup><var>I</var><sub>1</sub>)"
+    unit: ""
+    digits: 3
+  - key: z
+    label:
+      en: "first zero at <var>φ</var>"
+      vi: "điểm không đầu tiên tại <var>φ</var>"
+    unit: "°"
+    digits: 1
+say:
+  line:
+    en: "All {n} arrows point the same way, so the sum is {n} times the amplitude of one source. In this direction the sources interfere constructively."
+    vi: "Cả {n} mũi tên cùng hướng, nên tổng bằng {n} lần biên độ của một nguồn. Theo hướng này các nguồn giao thoa tăng cường."
+  closed:
+    en: "The {n} phase steps add up to whole turns, so the chain closes and the sum is zero. This direction is quiet."
+    vi: "{n} bước pha cộng lại thành các vòng tròn, nên chuỗi khép lại và tổng bằng không. Theo hướng này không có âm."
+  bend:
+    en: "The chain bends, and the sum is {s} times the amplitude of one source. The chain first closes at a phase step of {z} degrees, where {n} steps make one full turn."
+    vi: "Chuỗi uốn cong, và tổng bằng {s} lần biên độ của một nguồn. Chuỗi khép lại lần đầu tại bước pha {z} độ, khi {n} bước pha tạo thành một vòng tròn."
+# The text (sec:itf-many-sources) and the still: for five sources the sum is 5 A1 at phi = 0, sin(90 deg)/sin(18 deg)
+# = 3.236 A1 at phi = 36 degrees, and zero at 5 phi = 2 pi, phi = 72 degrees. Eight steps of 45 degrees close the
+# chain of eight arrows (ex:itf-line-array).
+checks:
+  - in: {n: 5, phi: 0}
+    out: {s: 5, rel: 1, z: 72, say: line}
+  - in: {n: 5, phi: 36}
+    out: {s: 3.23606797749979, rel: 0.4188854381999832, say: bend}
+  - in: {n: 5, phi: 72}
+    out: {s: 0, rel: 0, say: closed}
+  - in: {n: 8, phi: 45}
+    out: {s: 0, z: 45, say: closed}
+  - in: {n: 8, phi: 20}
+    out: {s: 5.67128181961771, rel: 0.5025537105863495}

@@ -1,0 +1,42 @@
+# M2, chapter 9, fig:fou-bursts. A burst of a tone at 100 Hz, sampled 1000 times a second as in the program of
+# sim:fou-fourier, and its spectrum divided by the value at 100 Hz. The reader sets the number of cycles in the
+# burst. At the start value, 10 cycles, the picture is the still picture, figs/M2/m2-09-bursts.py: the bursts of 3,
+# 10 and 30 cycles and their spectra, with the live burst in the middle row.
+inputs:
+  - key: m
+    label:
+      en: "Cycles in the burst"
+      vi: "Số chu kì trong đoạn âm"
+    min: 1
+    max: 40
+    step: 1
+    start: 10
+readout:
+  - key: tw
+    label:
+      en: "length, <var>t</var><sub><var>w</var></sub>"
+      vi: "độ dài, <var>t</var><sub><var>w</var></sub>"
+    unit: "s"
+    digits: 2
+  - key: dz
+    label:
+      en: "first zero from the tone"
+      vi: "điểm không đầu tiên cách âm"
+    unit: "Hz"
+    digits: 2
+say:
+  burst:
+    en: "The burst lasts {tw} s. The first zeros of its spectrum lie {dz} Hz on each side of the tone, so the length times this distance is {prod}. A shorter burst gives a wider peak."
+    vi: "Đoạn âm kéo dài {tw} s. Các điểm không đầu tiên của phổ nằm cách âm {dz} Hz ở mỗi bên, nên độ dài nhân với khoảng cách này bằng {prod}. Đoạn âm càng ngắn thì đỉnh càng rộng."
+# The text (sec:fou-bursts): the bursts of 3, 10 and 30 cycles have their first zeros 33.3333, 10.0000 and 3.3333 Hz
+# from the tone, and the length times this distance is 1.0000. For a whole number of cycles in the samples the
+# first zero is at f0 + 1/t_w exactly.
+checks:
+  - in: {m: 10}
+    out: {tw: 0.1, dz: 10, prod: 1, say: burst}
+  - in: {m: 3}
+    out: {tw: 0.03, dz: 33.333333333333336, prod: 1}
+  - in: {m: 30}
+    out: {tw: 0.3, dz: 3.3333333333333335, prod: 1}
+  - in: {m: 1}
+    out: {dz: 100}

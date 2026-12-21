@@ -1,0 +1,87 @@
+# M2, chapter 11, fig:wsp-membrane-modes. A mode (m, n) of a rectangular or a circular membrane, at the phase omega t
+# of its swing. At the start values the drawing is panel (a) of the still picture, figs/M2/m2-11-membrane-modes.py,
+# the mode (2, 1) of the rectangle at its largest displacement; the shape 1 with (1, 1) gives panel (b).
+inputs:
+  - key: shape
+    label:
+      en: "Shape: 0 rectangle, 1 circle"
+      vi: "Hình dạng: 0 hình chữ nhật, 1 hình tròn"
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+  - key: m
+    label: "<var>m</var>"
+    min: 0
+    max: 4
+    step: 1
+    start: 2
+  - key: n
+    label: "<var>n</var>"
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+  - key: wt
+    label:
+      en: "Phase of the swing, <var>ωt</var> (degrees)"
+      vi: "Pha của dao động, <var>ωt</var> (độ)"
+    min: 0
+    max: 360
+    step: 10
+    start: 0
+readout:
+  - key: ratio
+    label:
+      en: "<var>f</var>/<var>f</var><sub>lowest</sub>"
+      vi: "<var>f</var>/<var>f</var><sub>thấp nhất</sub>"
+    digits: 3
+  - key: f
+    label:
+      en: "<var>f</var> of the drum of the example"
+      vi: "<var>f</var> của trống trong ví dụ"
+    unit: "Hz"
+    digits: 0
+say:
+  rect:
+    en: "In the mode ({m}, {n}) of the rectangle, the number of nodal lines parallel to the short side is {nx}, and parallel to the long side {ny}. They cut it into {cells} cells. Its frequency is {ratio} times that of the lowest mode, (1, 1)."
+    vi: "Trong mode ({m}, {n}) của hình chữ nhật, số đường nút song song với cạnh ngắn là {nx}, và song song với cạnh dài là {ny}. Chúng chia màng thành {cells} ô. Tần số của nó gấp {ratio} lần tần số của mode thấp nhất, (1, 1)."
+  rect0:
+    en: "A rectangle has no mode with m equal to 0, because the sine of 0 is zero everywhere. So the figure shows the mode (1, {n}), with the frequency {ratio} times that of the lowest mode."
+    vi: "Hình chữ nhật không có mode với m bằng 0, vì sin của 0 bằng không ở mọi nơi. Vậy hình vẽ cho mode (1, {n}), với tần số gấp {ratio} lần tần số của mode thấp nhất."
+  rectlow:
+    en: "The mode (1, 1) is the lowest mode of the rectangle. It has no nodal line inside the frame, so the whole membrane moves up and down together."
+    vi: "Mode (1, 1) là mode thấp nhất của hình chữ nhật. Nó không có đường nút nào bên trong khung, nên cả màng cùng lên và xuống với nhau."
+  circlelow:
+    en: "The mode (0, 1) is the lowest mode of the circle. Its only nodal circle is the rim, so the whole membrane moves up and down together."
+    vi: "Mode (0, 1) là mode thấp nhất của hình tròn. Đường tròn nút duy nhất của nó là vành, nên cả màng cùng lên và xuống với nhau."
+  circle:
+    en: "In the mode ({m}, {n}) of the circle, the number of nodal diameters is {m}, and the number of nodal circles, the rim counted, is {n}. Its frequency is {ratio} times that of the lowest mode, (0, 1)."
+    vi: "Trong mode ({m}, {n}) của hình tròn, số đường kính nút là {m}, và số đường tròn nút, tính cả vành, là {n}. Tần số của nó gấp {ratio} lần tần số của mode thấp nhất, (0, 1)."
+# ex:wsp-rect-frequencies: f_11 = 157 Hz, f_21 = 227 Hz, f_12 = 269 Hz, f_22 = 315 Hz; the ratios 1.442, 1.709 and
+# 2.000. The table of 02-wsp-drum: j_mn = 2.405, 3.832, 5.136, 5.520, 6.380, 7.016 and f_mn/f_01 = 1.000, 1.593,
+# 2.136, 2.295, 2.653, 2.917 for (0, 1), (1, 1), (2, 1), (0, 2), (3, 1), (1, 2). ex:wsp-drum-lowest: f_01 = 193 Hz,
+# and f_11 = 1.593 x 193 Hz = 307 Hz.
+checks:
+  - in: {shape: 0, m: 2, n: 1, wt: 0}
+    out: {ratio: 1.4422205101855954, f: 227.12838128974894, say: rect}
+  - in: {shape: 0, m: 1, n: 1, wt: 0}
+    out: {ratio: 1, f: 157.48519708717802, say: rectlow}
+  - in: {shape: 0, m: 1, n: 2, wt: 0}
+    out: {ratio: 1.7088007490635058, f: 269.11082274898365}
+  - in: {shape: 0, m: 2, n: 2, wt: 0}
+    out: {ratio: 2, f: 314.97039417435604}
+  - in: {shape: 0, m: 0, n: 1, wt: 0}
+    out: {m: 1, ratio: 1, say: rect0}
+  - in: {shape: 1, m: 0, n: 1, wt: 0}
+    out: {j: 2.404825557695773, ratio: 1, f: 192.88276676162752, say: circlelow}
+  - in: {shape: 1, m: 1, n: 1, wt: 0}
+    out: {j: 3.831705970207512, ratio: 1.5933405056951118, f: 307.32792513184387, say: circle}
+  - in: {shape: 1, m: 2, n: 1, wt: 0}
+    out: {j: 5.13562230184068, ratio: 2.135548786649404}
+  - in: {shape: 1, m: 0, n: 2, wt: 0}
+    out: {j: 5.5200781102863115, ratio: 2.2954172674276943}
+  - in: {shape: 1, m: 3, n: 1, wt: 0}
+    out: {j: 6.38016189592398, ratio: 2.6530664045492136}
+  - in: {shape: 1, m: 1, n: 2, wt: 0}
+    out: {j: 7.015586669815621, ratio: 2.917295455117222}

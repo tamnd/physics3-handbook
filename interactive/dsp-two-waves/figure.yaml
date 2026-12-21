@@ -1,0 +1,64 @@
+# M2, chapter 10, fig:dsp-two-waves. Two waves of equal amplitude with the wave numbers 1.1 and 0.9 times the mean, in
+# step at x = 5 mean wavelengths at t = 0, and their sum. The reader sets the time t/t_1 and the ratio v_g/v_p, that
+# is, the dispersion relation near the mean wave number. At the start values, t = t_1 and v_g = v_p/2 (deep water),
+# the picture is the still picture, figs/M2/m2-10-two-waves.py: the envelope has moved 1.25 mean wavelengths and a
+# crest 2.5.
+inputs:
+  - key: t
+    label:
+      en: "Time, <var>t</var>/<var>t</var><sub>1</sub>"
+      vi: "Thời gian, <var>t</var>/<var>t</var><sub>1</sub>"
+    min: 0
+    max: 1.2
+    step: 0.05
+    start: 1
+  - key: r
+    label:
+      en: "Group velocity over phase velocity, <var>v</var><sub>g</sub>/<var>v</var><sub>p</sub>"
+      vi: "Vận tốc nhóm chia vận tốc pha, <var>v</var><sub>g</sub>/<var>v</var><sub>p</sub>"
+    min: 0
+    max: 1.5
+    step: 0.05
+    start: 0.5
+readout:
+  - key: dp
+    label:
+      en: "move of a crest, <var>v</var><sub>p</sub><var>t</var>"
+      vi: "quãng dịch của một đỉnh sóng, <var>v</var><sub>p</sub><var>t</var>"
+    unit: "<var>λ</var>"
+    digits: 2
+  - key: dg
+    label:
+      en: "move of the envelope, <var>v</var><sub>g</sub><var>t</var>"
+      vi: "quãng dịch của đường bao, <var>v</var><sub>g</sub><var>t</var>"
+    unit: "<var>λ</var>"
+    digits: 2
+say:
+  start:
+    en: "At this time the two waves are in step at the middle of the picture, so their sum has a crest of twice the amplitude there. Move the time to see the crests and the envelope move."
+    vi: "Tại thời điểm này hai sóng cùng pha ở giữa hình, nên tổng của chúng có một đỉnh cao gấp đôi biên độ ở đó. Hãy thay đổi thời gian để thấy các đỉnh sóng và đường bao chuyển động."
+  slower:
+    en: "The envelope moves {dg} mean wavelengths and a crest moves {dp}. The crests are faster than the groups, so each crest enters a group at its rear edge and leaves it at its front edge."
+    vi: "Đường bao dịch {dg} bước sóng trung bình và một đỉnh sóng dịch {dp}. Các đỉnh sóng nhanh hơn các nhóm, nên mỗi đỉnh đi vào một nhóm ở mép sau và rời nhóm ở mép trước."
+  equal:
+    en: "There is no dispersion, so the envelope and the crests move the same distance, {dp} mean wavelengths. The sum keeps its shape and moves as a whole."
+    vi: "Không có tán sắc, nên đường bao và các đỉnh sóng dịch cùng một quãng, {dp} bước sóng trung bình. Tổng giữ nguyên hình dạng và chuyển động như một khối."
+  faster:
+    en: "The envelope moves {dg} mean wavelengths and a crest moves only {dp}. The groups are faster than the crests, so each crest enters a group at its front edge and leaves it at its rear edge."
+    vi: "Đường bao dịch {dg} bước sóng trung bình còn một đỉnh sóng chỉ dịch {dp}. Các nhóm nhanh hơn các đỉnh sóng, nên mỗi đỉnh đi vào một nhóm ở mép trước và rời nhóm ở mép sau."
+  fixed:
+    en: "The envelope stays in its place and a crest moves {dp} mean wavelengths. The crests move through the groups, and the groups do not move."
+    vi: "Đường bao đứng yên còn một đỉnh sóng dịch {dp} bước sóng trung bình. Các đỉnh sóng đi xuyên qua các nhóm, còn các nhóm không chuyển động."
+# The still picture and its caption: in the time t_1 the envelope moves 1.25 mean wavelengths and a crest 2.5, so
+# v_g = v_p/2. The sum is 2A at the crest at x = 5 at t = 0, and sqrt(2) A at the crest at x = 7.5 at t_1.
+checks:
+  - in: {t: 1, r: 0.5}
+    out: {dp: 2.5, dg: 1.25, ycrest: 1.4142135623730951, say: slower}
+  - in: {t: 0, r: 0.5}
+    out: {dp: 0, dg: 0, ycrest: 2, say: start}
+  - in: {t: 1, r: 1}
+    out: {dp: 2.5, dg: 2.5, ycrest: 2, say: equal}
+  - in: {t: 1, r: 1.5}
+    out: {dp: 2.5, dg: 3.75, say: faster}
+  - in: {t: 1, r: 0}
+    out: {dg: 0, say: fixed}

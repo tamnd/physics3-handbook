@@ -1,0 +1,59 @@
+# M2, chapter 12, fig:itf-two-sources. Two speakers in phase, seen from above, in a square 4 m on a side. The reader
+# sets their distance d and the tone f, with v = 343 m/s. At the start values, 1.00 m and 680 Hz, the speakers of
+# ex:itf-two-speakers, the picture is panel (b) of the still picture, figs/M2/m2-12-two-sources.py: the intensity
+# I/I1 = 2 + 2 cos(k Delta) in bands, the loud lines Delta = n lambda solid and the quiet lines dashed.
+inputs:
+  - key: d
+    label:
+      en: "Distance between the speakers, <var>d</var> (m)"
+      vi: "Khoảng cách giữa hai loa, <var>d</var> (m)"
+    min: 0.3
+    max: 2
+    step: 0.05
+    start: 1
+  - key: f
+    label:
+      en: "Tone, <var>f</var> (Hz)"
+      vi: "Âm, <var>f</var> (Hz)"
+    min: 200
+    max: 1000
+    step: 10
+    start: 680
+readout:
+  - key: lam
+    label: "<var>λ</var>"
+    unit: "m"
+    digits: 3
+  - key: dl
+    label: "<var>d</var>/<var>λ</var>"
+    unit: ""
+    digits: 2
+  - key: nl
+    label:
+      en: "loud lines"
+      vi: "đường âm to"
+    unit: ""
+    digits: 0
+  - key: nq
+    label:
+      en: "quiet lines"
+      vi: "đường âm nhỏ"
+    unit: ""
+    digits: 0
+say:
+  lines:
+    en: "The speakers are {dl} wavelengths apart. There are {nl} loud lines and {nq} quiet lines, and far away the first quiet line is {th1} degrees from the bisector."
+    vi: "Hai loa cách nhau {dl} bước sóng. Có {nl} đường âm to và {nq} đường âm nhỏ, và ở xa đường âm nhỏ thứ nhất hợp với đường trung trực một góc {th1} độ."
+  none:
+    en: "The speakers are less than half a wavelength apart, so no path difference reaches half a wavelength. There is no quiet line at all, and the sound is loudest along the bisector."
+    vi: "Hai loa cách nhau chưa tới nửa bước sóng, nên không hiệu đường đi nào đạt tới nửa bước sóng. Không có đường âm nhỏ nào, và âm to nhất dọc theo đường trung trực."
+# The text (ex:itf-two-speakers): lambda = 343/680 = 0.5044 m, d = 1.98 lambda, four quiet lines with the first at
+# 14.6 degrees, and the loud lines theta = 0 and +-30.3 degrees. Two sources less than half a wavelength apart have
+# no quiet line (sec:itf-hyperbolas).
+checks:
+  - in: {d: 1, f: 680}
+    out: {lam: 0.5044117647058823, dl: 1.9825072886297377, nl: 3, nq: 4, th1: 14.608083419371065, say: lines}
+  - in: {d: 0.3, f: 200}
+    out: {lam: 1.715, nl: 1, nq: 0, say: none}
+  - in: {d: 2, f: 1000}
+    out: {lam: 0.343, nl: 11, nq: 12, th1: 4.9191541751500125}

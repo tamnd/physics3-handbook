@@ -1,0 +1,58 @@
+# M2, chapter 11, fig:wsp-lab-trace. The frequency that the phone L hears from the phone A that moves on a circle, in
+# run 2 of lab:wsp-doppler-swing (simulated readings, not a measurement). The reader sets the distance D from the axis
+# to L and the time t. At the start values, D = 4.0 m, the curve is the model curve of the still picture,
+# figs/M2/m2-11-lab-trace.py, and t = 0.26 s is its first largest frequency.
+inputs:
+  - key: D
+    label:
+      en: "Distance from the axis to L, <var>D</var> (m)"
+      vi: "Khoảng cách từ trục tới L, <var>D</var> (m)"
+    min: 1.6
+    max: 10
+    step: 0.1
+    start: 4
+  - key: t
+    label:
+      en: "Time, <var>t</var> (s)"
+      vi: "Thời gian, <var>t</var> (s)"
+    min: 0
+    max: 4.4
+    step: 0.02
+    start: 0.26
+readout:
+  - key: fnow
+    label:
+      en: "<var>f</var>′ at <var>t</var>"
+      vi: "<var>f</var>′ tại <var>t</var>"
+    unit: "Hz"
+    digits: 1
+  - key: fall
+    label:
+      en: "fall"
+      vi: "giảm"
+    unit: "s"
+    digits: 2
+  - key: rise
+    label:
+      en: "rise"
+      vi: "tăng"
+    unit: "s"
+    digits: 2
+say:
+  toward:
+    en: "Now L hears {fnow} Hz, above the tone: the sound left A while A moved toward L. Seen from {D} m, the frequency falls in {fall} s and rises in {rise} s."
+    vi: "Lúc này L nghe {fnow} Hz, cao hơn âm phát ra: âm rời A khi A đi về phía L. Nhìn từ {D} m, tần số giảm trong {fall} s và tăng trong {rise} s."
+  away:
+    en: "Now L hears {fnow} Hz, below the tone: the sound left A while A moved away from L. Seen from {D} m, the frequency falls in {fall} s and rises in {rise} s."
+    vi: "Lúc này L nghe {fnow} Hz, thấp hơn âm phát ra: âm rời A khi A đi ra xa L. Nhìn từ {D} m, tần số giảm trong {fall} s và tăng trong {rise} s."
+# The lab: u_D = 6.18 m/s from the means 4074.8 Hz and 3929.4 Hz; the model gives f'max and f'min from u_D. The still:
+# the first largest frequency at t = 0.26 s; the text: the fall takes 0.56 s (the rise of this curve, with T = 1.46 s,
+# is 0.90 s; the text gives 0.89 s from the true period 1.45 s of the simulated readings).
+checks:
+  - in: {D: 4, t: 0.26}
+    out: {fall: 0.5594573523525879, rise: 0.9005426476474121, t1: 0.26569502182972005, ud: 6.176257464830967,
+          fmax: 4074.6173105308694, fmin: 3929.2238293903997, fnow: 4074.5940473204864, say: toward}
+  - in: {D: 10, t: 1}
+    out: {fall: 0.6630726565822344, rise: 0.7969273434177656, fnow: 3935.6299091972355, say: away}
+  - in: {D: 1.6, t: 0}
+    out: {fall: 0.21281341081385044, fnow: 4030.876724742031}

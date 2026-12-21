@@ -1,0 +1,46 @@
+# M2, chapter 12, fig:itf-gap-pattern. The intensity far behind a gap of width a against the direction theta,
+# I/I0 = [sin(x)/x]^2 with x = pi (a/lambda) sin(theta). The reader sets the width of the gap in wavelengths. At the
+# start value, a = 5 lambda, the red curve is the red curve of the still picture, figs/M2/m2-12-gap-pattern.py, and the
+# grey curves are its other two, a = 0.5 lambda and a = 2 lambda.
+inputs:
+  - key: r
+    label:
+      en: "Width of the gap, <var>a</var>/<var>λ</var>"
+      vi: "Độ rộng của khe, <var>a</var>/<var>λ</var>"
+    min: 0.5
+    max: 10
+    step: 0.1
+    start: 5
+readout:
+  - key: lam_a
+    label: "<var>λ</var>/<var>a</var>"
+    unit: ""
+    digits: 3
+  - key: thh
+    label:
+      en: "half intensity at <var>θ</var>"
+      vi: "nửa cường độ tại <var>θ</var>"
+    unit: "°"
+    digits: 1
+  - key: i90
+    label: "<var>I</var>(90°)/<var>I</var><sub>0</sub>"
+    unit: ""
+    digits: 3
+say:
+  zero:
+    en: "The first zeros are at {th1} degrees on each side, where the sine of the angle is the wavelength over the width of the gap. A wider gap gives a narrower central peak."
+    vi: "Các điểm không đầu tiên nằm ở {th1} độ về mỗi phía, nơi sin của góc bằng bước sóng chia cho độ rộng của khe. Khe càng rộng thì đỉnh ở giữa càng hẹp."
+  none:
+    en: "The gap is narrower than one wavelength, so the intensity has no zero. The wave spreads to every direction, and at 90 degrees it keeps {i90} of the central intensity."
+    vi: "Khe hẹp hơn một bước sóng, nên cường độ không có điểm không nào. Sóng lan ra mọi hướng, và ở 90 độ cường độ vẫn bằng {i90} lần cường độ ở giữa."
+# The text (sec:itf-gap) and the still: the first zeros at sin(theta) = lambda/a, 30 degrees for a = 2 lambda and
+# 11.54 degrees for a = 5 lambda; no zero for a = 0.5 lambda, where I(90 degrees) = (2/pi)^2 I0 = 0.41 I0.
+checks:
+  - in: {r: 5}
+    out: {lam_a: 0.2, th1: 11.54, thh: 5.08245541154821, say: zero}
+  - in: {r: 2}
+    out: {lam_a: 0.5, th1: 30, thh: 12.795577935956187, say: zero}
+  - in: {r: 0.5}
+    out: {lam_a: 2, i90: 0.40528473456935116, thh: 62.361608045353016, say: none}
+  - in: {r: 10}
+    out: {lam_a: 0.1, th1: 5.74}

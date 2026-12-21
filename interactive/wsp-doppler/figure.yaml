@@ -1,0 +1,52 @@
+# M2, chapter 11, fig:wsp-doppler-source. The crests of a moving source at one instant. The reader sets the speed of
+# the source as a part of the speed of sound, u = v_src/v. At the start value u = 0.5 the drawing is panel (b) of the
+# still picture, figs/M2/m2-11-doppler-source.py; panel (a), the source at rest, stays in grey on the left.
+inputs:
+  - key: u
+    label:
+      en: "Speed of the source, <var>v</var><sub>src</sub>/<var>v</var>"
+      vi: "Tốc độ của nguồn, <var>v</var><sub>src</sub>/<var>v</var>"
+    min: 0
+    max: 2
+    step: 0.05
+    start: 0.5
+readout:
+  - key: back
+    label:
+      en: "spacing behind, in <var>vT</var>"
+      vi: "khoảng cách phía sau, theo <var>vT</var>"
+    digits: 2
+  - key: fb
+    label:
+      en: "<var>f</var>′/<var>f</var> behind"
+      vi: "<var>f</var>′/<var>f</var> phía sau"
+    digits: 3
+say:
+  rest:
+    en: "The source is at rest. Its crests are circles round it, one wavelength apart in all directions, and a listener anywhere hears the frequency of the source."
+    vi: "Nguồn đứng yên. Các đỉnh sóng của nó là các đường tròn quanh nó, cách nhau một bước sóng theo mọi hướng, và người nghe ở đâu cũng nghe tần số của nguồn."
+  sub:
+    en: "In front the crests are {front} wavelengths of the source apart, behind they are {back}. A listener in front hears {ff} times the frequency of the source, a listener behind {fb} times it."
+    vi: "Phía trước các đỉnh sóng cách nhau {front} bước sóng của nguồn, phía sau là {back}. Người nghe phía trước nghe tần số gấp {ff} lần tần số của nguồn, người nghe phía sau nghe {fb} lần."
+  sonic:
+    en: "The source moves at the speed of sound. No crest gets ahead of it: all the crests touch at the source and pile up into one front."
+    vi: "Nguồn chuyển động với tốc độ âm. Không đỉnh sóng nào vượt lên trước nó: mọi đỉnh sóng chạm nhau tại nguồn và dồn thành một mặt sóng."
+  cone:
+    en: "The source is faster than its sound. The crests lie inside the Mach cone, whose half angle is {mach} degrees: its sine is the speed of sound divided by the speed of the source."
+    vi: "Nguồn nhanh hơn âm của nó. Các đỉnh sóng nằm trong nón Mach, có nửa góc mở {mach} độ: sin của góc này bằng tốc độ âm chia cho tốc độ của nguồn."
+# The text: lambda' = (v - v_src) T in front and (v + v_src) T behind; a source at v/2 doubles the frequency in
+# front (u = 0.5, the still); the check question, a source of 500 Hz at v/10 gives 555.6 Hz in front and 454.5 Hz
+# behind; Mach 2 gives a half angle of 30.0 degrees (ex:wsp-mach-two), Mach 1.2 gives 56.4 degrees, Mach 1 gives 90.
+checks:
+  - in: {u: 0.5}
+    out: {front: 0.5, back: 1.5, ff: 2, fb: 0.6666666666666666, say: sub}
+  - in: {u: 0}
+    out: {back: 1, fb: 1, say: rest}
+  - in: {u: 0.1}
+    out: {ff: 1.1111111111111112, fb: 0.9090909090909091}
+  - in: {u: 1}
+    out: {front: 0, mach: 90, back: 2, say: sonic}
+  - in: {u: 2}
+    out: {mach: 30.000000000000004, back: 3, say: cone}
+  - in: {u: 1.2}
+    out: {mach: 56.44269025749483}

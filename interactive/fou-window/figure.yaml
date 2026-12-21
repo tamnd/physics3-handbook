@@ -1,0 +1,54 @@
+# M2, chapter 9, fig:fou-leakage. The DFT of 1 s of a tone cos(2 pi f t + 0.3) at 1024 samples per second, as the
+# program of sim:fou-fourier computes it, with no window and with the Hann window. The reader sets the frequency of
+# the tone. At the start value, 100.5 Hz, the picture is panel (b) of the still picture, figs/M2/m2-09-leakage.py; at
+# 100 Hz it is panel (a).
+inputs:
+  - key: f
+    label:
+      en: "Frequency of the tone, <var>f</var> (Hz)"
+      vi: "Tần số của âm đơn, <var>f</var> (Hz)"
+    min: 100
+    max: 101
+    step: 0.05
+    start: 100.5
+readout:
+  - key: pr
+    label:
+      en: "tallest bin, no window"
+      vi: "ô cao nhất, không cửa sổ"
+    unit: ""
+    digits: 3
+  - key: ph
+    label:
+      en: "tallest bin, Hann"
+      vi: "ô cao nhất, Hann"
+    unit: ""
+    digits: 3
+  - key: lr
+    label:
+      en: "at 120 Hz, no window"
+      vi: "tại 120 Hz, không cửa sổ"
+    unit: ""
+    digits: 4
+  - key: lh
+    label:
+      en: "at 120 Hz, Hann"
+      vi: "tại 120 Hz, Hann"
+    unit: ""
+    digits: 6
+say:
+  onbin:
+    en: "The tone makes a whole number of cycles in the record, so it falls in one bin with the full amplitude. The Hann window spreads it over three bins, and no power leaks farther."
+    vi: "Âm đơn đi một số nguyên chu kì trong bản ghi, nên nó rơi vào một ô với biên độ đầy đủ. Cửa sổ Hann trải nó ra ba ô, và không có công suất nào rò rỉ xa hơn."
+  between:
+    en: "The tone is between two bins. With no window the tallest bin is {pr} of the amplitude and the bin at 120 Hz still holds {lr}. With the Hann window these are {ph} and {lh}."
+    vi: "Âm đơn nằm giữa hai ô. Không có cửa sổ, ô cao nhất bằng {pr} biên độ và ô tại 120 Hz vẫn còn {lr}. Với cửa sổ Hann, các giá trị này là {ph} và {lh}."
+# The text (sec:fou-leakage), from the program of sim:fou-fourier: half way between two bins the tallest bin is 0.638
+# with no window and 0.849 with the Hann window; 20 bins away (at 120 Hz) the leakage is 1.8e-2 and 4.3e-5.
+checks:
+  - in: {f: 100.5}
+    out: {pr: 0.638304782288351, ph: 0.8488263954008729, lr: 0.017892991036194104, lh: 0.00004306582552622149, say: between}
+  - in: {f: 100}
+    out: {pr: 1, ph: 1, say: onbin}
+  - in: {f: 101}
+    out: {pr: 1, say: onbin}
