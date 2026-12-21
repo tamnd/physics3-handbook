@@ -108,6 +108,101 @@
   dim: L
   unit: m
   home: F3/01-vectors-complex
+- symbol: f
+  name: a function of one variable in a statement of a method
+  dim: 1
+  unit: 1
+  home: F3/02-series
+- symbol: h
+  name: step of a finite difference in time
+  dim: T
+  unit: s
+  home: F3/02-series
+- symbol: a
+  name: point about which a Taylor series is expanded
+  dim: L
+  unit: m
+  home: F3/02-series
+- symbol: R_n
+  name: remainder of a Taylor series after the term of order n
+  dim: 1
+  unit: 1
+  home: F3/02-series
+- symbol: \varepsilon
+  name: small parameter of an expansion
+  dim: 1
+  unit: 1
+  home: F3/02-series
+- symbol: R
+  name: radius of the Earth, or of a bowl
+  dim: L
+  unit: m
+  home: F3/02-series
+- symbol: E
+  name: electric field of a dipole
+  dim: M L T^-3 I^-1
+  unit: V/m
+  home: F3/02-series
+- symbol: p
+  name: electric dipole moment
+  dim: L T I
+  unit: C m
+  home: F3/02-series
+- symbol: q
+  name: electric charge
+  dim: T I
+  unit: C
+  home: F3/02-series
+- symbol: \varepsilon_0
+  name: vacuum permittivity, which this chapter keeps apart from the small parameter
+  dim: M^-1 L^-3 T^4 I^2
+  unit: F/m
+  home: F3/02-series
+- symbol: c
+  name: speed of light
+  dim: L T^-1
+  unit: m/s
+  home: F3/02-series
+- symbol: K
+  name: kinetic energy
+  dim: M L^2 T^-2
+  unit: J
+  home: F3/02-series
+- symbol: T
+  name: period of a pendulum
+  dim: T
+  unit: s
+  home: F3/02-series
+- symbol: L
+  name: length of a pendulum
+  dim: L
+  unit: m
+  home: F3/02-series
+- symbol: \kappa
+  name: sine of half the amplitude of a pendulum
+  dim: 1
+  unit: 1
+  home: F3/02-series
+- symbol: U
+  name: potential energy
+  dim: M L^2 T^-2
+  unit: J
+  home: F3/02-series
+- symbol: k
+  name: spring constant of a minimum of the potential energy
+  dim: M T^-2
+  unit: N/m
+  home: F3/02-series
+- symbol: \sigma
+  name: distance at which the Lennard-Jones potential is zero
+  dim: L
+  unit: m
+  home: F3/02-series
+- symbol: \mu
+  name: reduced mass
+  dim: M
+  unit: kg
+  home: F3/02-series
 
 # M1 Mechanics
 

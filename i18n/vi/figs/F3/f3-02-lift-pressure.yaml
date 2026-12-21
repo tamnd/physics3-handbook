@@ -1,0 +1,4 @@
+# The labels of figs/F3/f3-02-lift-pressure.py in Vietnamese.
+'speeds up': 'tăng tốc'
+'slows down': 'giảm tốc'
+'A graph of the pressure p in hectopascals against the time t in seconds, from 0 to 38 seconds. The pressure is flat at 1013.0 for the first 3 seconds, then falls in a straight line with the slope minus 35.3 pascals per second, and is flat again at 1002.4 after 35 seconds. Grey circles mark the two short rounded bends where the lift speeds up and slows down.': 'Đồ thị áp suất p tính bằng hectopascal theo thời gian t tính bằng giây, từ 0 đến 38 giây. Áp suất không đổi ở 1013,0 trong 3 giây đầu, rồi giảm theo một đường thẳng với hệ số góc trừ 35,3 pascal trên giây, và lại không đổi ở 1002,4 sau 35 giây. Các vòng tròn xám đánh dấu hai chỗ uốn tròn ngắn nơi thang máy tăng tốc và giảm tốc.'

@@ -4,10 +4,15 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+### Added
+
+- F3 chapter 2, "Derivatives and series" (en, vi): eight sections on rates and finite differences, Taylor series, the small parameter, the error of a truncated series, the period of a pendulum at large amplitude and the harmonic approximation near a minimum, with 9 worked examples, 7 checks, the lab `lab:ser-big-swing` on the period of a large swing, 6 misconceptions, 21 exercises with their solutions and a summary. It has 34 figures, `examples/F3/pendperiod` for the period of a pendulum by the arithmetic-geometric mean, with its tests, the F3 quantities of the chapter in `quantities.yaml`, its entries in `notation/registry.yaml`, the homes of small-parameter, leading-order and harmonic-approximation at their sections, the references nima2000, taylor1715, dyson1952, fan2023 and cox1984, the Vietnamese translation of the chapter and its figure labels, and 15 terms of the chapter in the Vietnamese glossary.
+
 ### Changed
 
 - `EDITION` pins physics3-agent v0.1.4 (#528). Its new checks: S012 (a character in math that KaTeX does not take) and S013 (a command in math that a build does not know) are faults, and N004 (a new value of a symbol in an example) is a warning. phb writes `\unit` for the PDF, the EPUB and the site. From v0.1.3: a unit takes the prefix macros of siunitx, as `\qty{20}{\micro T}`, and a `\qty` or a `\const` that phb cannot write (U005, U007) is a fault. `docs/content-format.md` section 6 tells the prefix macros and the two faults. The 63 `phb:allow` comments that allow nothing with v0.1.4 (S004) are gone: 53 in `content/` and 10 in `i18n/vi/`, and the vi files of the changed English files have the new `source_hash`. `scripts/prebuild.sh` stores the checks of the release (`phb release --stage check`), so that `phb release` does not check again.
 - `lean/book.json` from physics3-lean v0.0.10, with 87 ties: 53 of M1, 20 of M2 and 14 of E1. The derivations that the text already gave in E1 chapter 10 and M2 chapter 3 are now `der:` blocks (en, vi) with no new text: `der:far-rod-power`, `der:far-generator` and `der:far-transformer`, and `der:rsn-mean-power` and `der:rsn-half-power`. Lean ties all five. `EDITION` pins physics3-lean v0.0.10 (commit 0cb2d9e). The Lean box of `der:far-coast` now also covers `der:far-rod-power` and `der:far-generator`, and new boxes (en, vi) cover `der:far-transformer` and `der:rsn-mean-power` with `der:rsn-half-power`.
+- The budget of F3 chapter 1 is 42 pages, the pages that the build of v0.1.6 counted (B001), by the rule of #390; the figures stay. The F3 volume goes from 450 to 464 pages (`volume.yaml`, en and vi), and `docs/plan/volumes/F3.md` says why.
 
 ## [0.1.6] - 2026-12-21
 
