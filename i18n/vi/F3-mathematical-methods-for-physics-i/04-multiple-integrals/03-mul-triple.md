@@ -1,7 +1,7 @@
 ---
 title: Tích phân bội ba
 source: content/F3-mathematical-methods-for-physics-i/04-multiple-integrals/03-mul-triple.md
-source_hash: "e79465a6"
+source_hash: "25cf369b"
 translator: agent
 reviewed_by: ""
 ---
@@ -62,7 +62,7 @@ Chia cho thể tích $a^3/6$: $z_\mathrm{cm} = a/4$. Tứ diện trông giống 
 
 ## Các lát của một hình nón
 
-Một hình nón đặc có chiều cao $h$ và đáy bán kính $R$. Dựng nó trên đỉnh, với trục $z$ dọc theo trục của nó, để đỉnh ở $z = 0$ và đáy ở $z = h$ (@fig:mul-cone-slices). Lát cắt ở độ cao $z$ là một đĩa bán kính $Rz/h$, nên thể tích của lát có bề dày $\mathrm{d}z$ là $\pi (Rz/h)^2\,\mathrm{d}z$. Tích phân kép trên lát cắt là diện tích của một đĩa, mà @sec:mul-polar đã tìm. Chương 3 đã dùng cùng các lát đó cho khối tâm của một hình nón, với diện tích của mỗi lát lấy từ hình học phổ thông; ở đây mỗi lát tự nó là một tích phân kép.
+Một hình nón đặc có chiều cao $h$ và đáy bán kính $R$. Dựng nó trên đỉnh, với trục $z$ dọc theo trục của nó, để đỉnh ở $z = 0$ và đáy ở $z = h$ (@fig:mul-cone-slices). Lát cắt ở độ cao $z$ là một đĩa bán kính $Rz/h$, nên thể tích của lát có bề dày $\mathrm{d}z$ là $\pi (Rz/h)^2\,\mathrm{d}z$. Tích phân kép trên lát cắt là diện tích của một đĩa, mà @sec:mul-polar đã tìm. Chương 3 đã dùng cùng các lát đó cho khối tâm của một hình nón (@sec:itg-elements), với diện tích của mỗi lát lấy từ hình học phổ thông; ở đây mỗi lát tự nó là một tích phân kép.
 
 ::: example ex:mul-cone (Khối tâm của một hình nón)
 Một hình nón đặc đồng chất có chiều cao $h = \qty{0.30}{m}$ và đáy bán kính $R = \qty{0.10}{m}$. Tìm thể tích của nó và độ cao của khối tâm của nó so với đỉnh.

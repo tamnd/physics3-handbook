@@ -1,12 +1,12 @@
 ---
 title: Tích phân kép
 source: content/F3-mathematical-methods-for-physics-i/04-multiple-integrals/01-mul-double.md
-source_hash: "045b784f"
+source_hash: "631a2a84"
 translator: agent
 reviewed_by: ""
 ---
 
-Một thanh có khối lượng trên một đơn vị dài có thể thay đổi dọc theo nó, và Chương 3 đã tìm khối lượng của nó bằng cách cắt nó thành các đoạn ngắn rồi cộng chúng bằng một tích phân. Một tấm phẳng là cùng bài toán đó với thêm một hướng. Mục này cắt một tấm thành các hình chữ nhật nhỏ, cộng chúng theo hai bước, và tìm khối lượng và khối tâm của các tấm có ba hình dạng.
+Một thanh có khối lượng trên một đơn vị dài có thể thay đổi dọc theo nó, và Chương 3 đã tìm khối lượng của nó bằng cách cắt nó thành các đoạn ngắn rồi cộng chúng bằng một tích phân (@sec:itg-elements). Một tấm phẳng là cùng bài toán đó với thêm một hướng. Mục này cắt một tấm thành các hình chữ nhật nhỏ, cộng chúng theo hai bước, và tìm khối lượng và khối tâm của các tấm có ba hình dạng.
 
 ## Khối lượng của một tấm
 

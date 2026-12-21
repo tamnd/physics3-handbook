@@ -58,7 +58,7 @@ Divide by the volume $a^3/6$: $z_\mathrm{cm} = a/4$. The tetrahedron looks the s
 
 ## Slices of a cone
 
-A solid cone has the height $h$ and a base of radius $R$. Stand it on its apex, with the $z$ axis along its axis, so the apex is at $z = 0$ and the base at $z = h$ (@fig:mul-cone-slices). The slice at the height $z$ is a disc of radius $Rz/h$, so the volume of the slice of thickness $\mathrm{d}z$ is $\pi (Rz/h)^2\,\mathrm{d}z$. The double integral over the slice is the area of a disc, which @sec:mul-polar found. Chapter 3 used the same slices for the centre of mass of a cone, with the area of each slice from school geometry; here each slice is itself a double integral.
+A solid cone has the height $h$ and a base of radius $R$. Stand it on its apex, with the $z$ axis along its axis, so the apex is at $z = 0$ and the base at $z = h$ (@fig:mul-cone-slices). The slice at the height $z$ is a disc of radius $Rz/h$, so the volume of the slice of thickness $\mathrm{d}z$ is $\pi (Rz/h)^2\,\mathrm{d}z$. The double integral over the slice is the area of a disc, which @sec:mul-polar found. Chapter 3 used the same slices for the centre of mass of a cone (@sec:itg-elements), with the area of each slice from school geometry; here each slice is itself a double integral.
 
 ::: example ex:mul-cone (The centre of mass of a cone)
 A uniform solid cone has the height $h = \qty{0.30}{m}$ and a base of radius $R = \qty{0.10}{m}$. Find its volume and the height of its centre of mass above the apex.

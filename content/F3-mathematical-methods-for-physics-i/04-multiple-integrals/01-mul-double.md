@@ -2,7 +2,7 @@
 title: Double integrals
 ---
 
-A rod has a mass per length that can change along it, and Chapter 3 found its mass by cutting it into short pieces and adding them with an integral. A plate is the same problem with one more direction. This section cuts a plate into small rectangles, adds them in two steps, and finds the mass and the centre of mass of plates of three shapes.
+A rod has a mass per length that can change along it, and Chapter 3 found its mass by cutting it into short pieces and adding them with an integral (@sec:itg-elements). A plate is the same problem with one more direction. This section cuts a plate into small rectangles, adds them in two steps, and finds the mass and the centre of mass of plates of three shapes.
 
 ## The mass of a plate
 
