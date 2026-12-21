@@ -1,0 +1,62 @@
+# M1, chapter 7, fig:elastic-1d-solution. Body 1 hits body 2 at rest in an elastic collision on a line. By
+# eq:elastic-at-rest the velocities after it, in units of the first velocity of body 1, depend only on the ratio
+# q = m2/m1. The reader sets the two masses and sees the point move along the two curves of the still picture
+# figs/M1/m1-07-elastic-1d-solution.py. At the start values, two equal masses, it is the marked point of that picture.
+inputs:
+  - key: m1
+    label:
+      en: "Mass of body 1, <var>m</var><sub>1</sub> (kg)"
+      vi: "Khối lượng của vật 1, <var>m</var><sub>1</sub> (kg)"
+    min: 0.1
+    max: 10
+    step: 0.1
+    start: 1
+  - key: m2
+    label:
+      en: "Mass of body 2, <var>m</var><sub>2</sub> (kg)"
+      vi: "Khối lượng của vật 2, <var>m</var><sub>2</sub> (kg)"
+    min: 0.1
+    max: 10
+    step: 0.1
+    start: 1
+readout:
+  - key: q
+    label:
+      en: "<var>m</var><sub>2</sub>/<var>m</var><sub>1</sub>"
+      vi: "<var>m</var><sub>2</sub>/<var>m</var><sub>1</sub>"
+    unit: ""
+    digits: 2
+  - key: v1
+    label:
+      en: "<var>v</var><sub>1f</sub>/<var>v</var><sub>1i</sub>"
+      vi: "<var>v</var><sub>1f</sub>/<var>v</var><sub>1i</sub>"
+    unit: ""
+    digits: 2
+  - key: v2
+    label:
+      en: "<var>v</var><sub>2f</sub>/<var>v</var><sub>1i</sub>"
+      vi: "<var>v</var><sub>2f</sub>/<var>v</var><sub>1i</sub>"
+    unit: ""
+    digits: 2
+say:
+  "on":
+    en: "Body 1 is the heavier one, so it goes on at {v1} times its first velocity. Body 2 moves off at {v2} times that velocity, faster than body 1 came in."
+    vi: "Vật 1 nặng hơn, nên nó đi tiếp với vận tốc bằng {v1} lần vận tốc ban đầu của nó. Vật 2 chạy đi với vận tốc bằng {v2} lần vận tốc đó, nhanh hơn vật 1 lúc tới."
+  stop:
+    en: "The masses are equal: body 1 stops, and body 2 moves off with the full velocity of body 1. The bodies exchange their velocities."
+    vi: "Hai khối lượng bằng nhau: vật 1 dừng lại, và vật 2 chạy đi với toàn bộ vận tốc của vật 1. Hai vật trao đổi vận tốc cho nhau."
+  back:
+    en: "Body 2 is the heavier one, so body 1 bounces back with {v1m} times its first speed. Body 2 moves forward at {v2} times the first velocity of body 1."
+    vi: "Vật 2 nặng hơn, nên vật 1 bật ngược lại với tốc độ bằng {v1m} lần tốc độ ban đầu của nó. Vật 2 tiến lên với vận tốc bằng {v2} lần vận tốc ban đầu của vật 1."
+checks:
+  # the text: equal masses exchange their velocities, the marked points (0 and 1) of the still picture
+  - in: {}
+    out: {q: 1, v1: 0, v2: 1, say: stop}
+  # the still program: v1f/v1i = 0.9802 at q = 0.01, and v2f/v1i = 0.0198 at q = 100
+  - in: {m1: 10, m2: 0.1}
+    out: {q: 0.01, v1: 0.9801980198019802, v2: 1.9801980198019802, say: "on"}
+  - in: {m1: 0.1, m2: 10}
+    out: {q: 100, v1: -0.9801980198019802, v1m: 0.9801980198019802, v2: 0.019801980198019802, say: back}
+  # the momentum and the kinetic energy are the same after the collision as before it
+  - in: {m1: 2, m2: 3}
+    out: {q: 1.5, v1: -0.2, v2: 0.8, dp: 0, dk: 0}

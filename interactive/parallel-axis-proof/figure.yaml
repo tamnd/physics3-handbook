@@ -1,0 +1,48 @@
+# M1, chapter 8, fig:parallel-axis-proof. The parallel-axis theorem: about an axis A at the distance d from the centre
+# of mass C, I = I_cm + M d^2. Left, a flat body with C, A and a piece dm, with r = r' - d. Right, the moment of
+# inertia of a thin rod about an axis at right angles to it, I = M L^2/12 + M d^2. The reader moves A away from C and
+# the point runs along the parabola. At the start value, d = L/4, the point is the middle marked point of the still
+# picture figs/M1/m1-08-parallel-axis-proof.py, and A is where that picture draws it.
+inputs:
+  - key: d
+    label:
+      en: "Distance of the axis from the centre, <var>d</var> (<var>L</var>)"
+      vi: "Khoảng cách từ trục đến tâm, <var>d</var> (<var>L</var>)"
+    min: 0
+    max: 0.5
+    step: 0.01
+    start: 0.25
+readout:
+  - key: md2
+    label:
+      en: "<var>M</var><var>d</var><sup>2</sup>"
+      vi: "<var>M</var><var>d</var><sup>2</sup>"
+    unit: "<var>M</var><var>L</var><sup>2</sup>"
+    digits: 4
+  - key: i
+    label:
+      en: "<var>I</var>"
+      vi: "<var>I</var>"
+    unit: "<var>M</var><var>L</var><sup>2</sup>"
+    digits: 4
+say:
+  centre:
+    en: "The axis passes through the centre of mass, so d = 0 and the moment of inertia has its least value, one twelfth of M L squared."
+    vi: "Trục đi qua khối tâm, nên d = 0 và mômen quán tính có giá trị nhỏ nhất, bằng một phần mười hai của M L bình phương."
+  moved:
+    en: "The axis is {d} L from the centre of mass. The moment of inertia is one twelfth of M L squared plus M d squared, {md2} M L squared, so I = {i} M L squared."
+    vi: "Trục cách khối tâm {d} L. Mômen quán tính bằng một phần mười hai của M L bình phương cộng với M d bình phương, tức {md2} M L bình phương, nên I = {i} M L bình phương."
+  end:
+    en: "The axis is at the end of the rod. The moment of inertia is one twelfth of M L squared plus one quarter of M L squared: I = {i} M L squared, one third of M L squared."
+    vi: "Trục ở đầu thanh. Mômen quán tính bằng một phần mười hai của M L bình phương cộng một phần tư của M L bình phương: I = {i} M L bình phương, tức một phần ba của M L bình phương."
+checks:
+  # the caption and the still program: I = M L^2/12 at the centre, and M L^2/3 at the end of the rod (d = L/2)
+  - in: {d: 0}
+    out: {i: 0.08333333333333333, md2: 0, say: centre}
+  - in: {}
+    out: {i: 0.14583333333333334, md2: 0.0625, ax: 1.05, ay: -0.45, say: moved}
+  - in: {d: 0.5}
+    out: {i: 0.3333333333333333, md2: 0.25, say: end}
+  # r = r' - d for the piece dm, at any place of A: |r|^2 = |r'|^2 - 2 r'.d + d^2
+  - in: {d: 0.4}
+    out: {rr: 0, ax: 1.68, ay: -0.72}

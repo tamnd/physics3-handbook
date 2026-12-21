@@ -1,0 +1,64 @@
+# M1, chapter 9, fig:l-straight-line. A puck moves at constant velocity on a straight line at the distance d = 1.2 m
+# from the point O, at 1.2 m in each second, so it passes the marks t_0 ... t_4 of the still picture
+# figs/M1/m1-09-l-straight-line.py (x = -2.4 ... 2.4 m, O at x = 0.3 m) at t = 0, 1, 2, 3, 4 s. The reader moves the
+# puck along its line by its time t: the distance r from O and the angle phi between r and p change, but the lever arm
+# r sin phi stays d, so L = d p stays the same, and the line from O sweeps the same area, 0.72 m^2, in each second.
+# At the start value, t = 4 s, the picture is the still picture: four triangles of equal area and p at t_4.
+inputs:
+  - key: t
+    label:
+      en: "Time, <var>t</var> (s)"
+      vi: "Thời gian, <var>t</var> (s)"
+    min: 0
+    max: 4
+    step: 0.05
+    start: 4
+readout:
+  - key: r
+    label:
+      en: "Distance from O, <var>r</var>"
+      vi: "Khoảng cách đến O, <var>r</var>"
+    unit: "m"
+    digits: 2
+  - key: phi
+    label:
+      en: "Angle between <b>r</b> and <b>p</b>, <var>φ</var>"
+      vi: "Góc giữa <b>r</b> và <b>p</b>, <var>φ</var>"
+    unit: "°"
+    digits: 1
+  - key: arm
+    label:
+      en: "Lever arm, <var>r</var> sin <var>φ</var>"
+      vi: "Cánh tay đòn, <var>r</var> sin <var>φ</var>"
+    unit: "m"
+    digits: 2
+  - key: area
+    label:
+      en: "Area swept since <var>t</var><sub>0</sub>"
+      vi: "Diện tích quét được từ <var>t</var><sub>0</sub>"
+    unit: "m<sup>2</sup>"
+    digits: 2
+say:
+  start:
+    en: "The puck is at its first mark, {r} m from O, and the angle between r and p is {phi} degrees. The lever arm r sin phi is {arm} m, the distance d, so L = d p."
+    vi: "Vật trượt ở vạch đầu tiên, cách O {r} m, và góc giữa r và p là {phi} độ. Cánh tay đòn r sin phi bằng {arm} m, đúng bằng khoảng cách d, nên L = d p."
+  moving:
+    en: "After {t} s the puck is {r} m from O, and the angle between r and p is {phi} degrees. The lever arm r sin phi is still {arm} m, so L = d p has not changed. The line from O has swept {area} square metres, 0.72 square metres in each second."
+    vi: "Sau {t} s vật trượt cách O {r} m, và góc giữa r và p là {phi} độ. Cánh tay đòn r sin phi vẫn bằng {arm} m, nên L = d p không đổi. Đoạn thẳng từ O đã quét được {area} mét vuông, mỗi giây 0,72 mét vuông."
+  nearest:
+    en: "The puck is at its nearest point to O, straight above it: r = d = {r} m and the angle is 90 degrees. L = d p is the same as at every other point."
+    vi: "Vật trượt ở điểm gần O nhất, ngay phía trên O: r = d = {r} m và góc bằng 90 độ. L = d p vẫn bằng ở mọi điểm khác."
+checks:
+  # the still picture: the marks at x = -2.4 ... 2.4 m, d = 1.2 m, O at x = 0.3 m; four triangles of equal area,
+  # each 1.2 m times 1.2 m over 2 = 0.72 m^2
+  - in: {}
+    out: {x: 2.4, r: 2.4186773244895647, phi: 29.74488129694222, arm: 1.2, area: 2.88, say: moving}
+  - in: {t: 0}
+    out: {x: -2.4, r: 2.954657340538831, phi: 156.03751102542182, arm: 1.2, area: 0, say: start}
+  - in: {t: 1}
+    out: {x: -1.2, area: 0.72, arm: 1.2}
+  - in: {t: 2}
+    out: {x: 0, area: 1.44, arm: 1.2}
+  # straight above O the puck is at r = d and phi = 90 degrees
+  - in: {t: 2.25}
+    out: {r: 1.2, phi: 90, arm: 1.2, area: 1.62, say: nearest}

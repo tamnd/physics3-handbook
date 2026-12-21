@@ -1,0 +1,64 @@
+# M1, chapter 7, fig:collide-snapshot. Thirty equal hard discs in a square box whose edges wrap around, all at the
+# same speed v0 in random directions at the start. The reader sets the number of collisions and the coefficient of
+# restitution and sees the speeds spread out, while the momentum stays and, for e = 1, the kinetic energy too. At the
+# start values, 0 collisions, it is panel (a) of the still picture figs/M1/m1-07-collide-snapshot.py, and at 200
+# collisions with e = 1 it is panel (b).
+inputs:
+  - key: n
+    label:
+      en: "Number of collisions"
+      vi: "Số va chạm"
+    min: 0
+    max: 200
+    step: 5
+    start: 0
+  - key: e
+    label:
+      en: "Coefficient of restitution, <var>e</var>"
+      vi: "Hệ số phục hồi, <var>e</var>"
+    min: 0.8
+    max: 1
+    step: 0.02
+    start: 1
+readout:
+  - key: vmax
+    label:
+      en: "fastest disc, <var>v</var>/<var>v</var><sub>0</sub>"
+      vi: "đĩa nhanh nhất, <var>v</var>/<var>v</var><sub>0</sub>"
+    unit: ""
+    digits: 2
+  - key: vmin
+    label:
+      en: "slowest disc, <var>v</var>/<var>v</var><sub>0</sub>"
+      vi: "đĩa chậm nhất, <var>v</var>/<var>v</var><sub>0</sub>"
+    unit: ""
+    digits: 2
+  - key: kr
+    label:
+      en: "kinetic energy, as a fraction of the start"
+      vi: "động năng, so với lúc đầu"
+    unit: ""
+    digits: 3
+say:
+  start:
+    en: "At the start all thirty discs have the same speed, in random directions. Move the first slider to let them collide."
+    vi: "Lúc đầu cả ba mươi đĩa có cùng tốc độ, theo các hướng ngẫu nhiên. Kéo thanh trượt thứ nhất để cho chúng va chạm."
+  elastic:
+    en: "After {n} elastic collisions the speeds range from {vmin} to {vmax} times the first speed. The total kinetic energy and the total momentum are the same as at the start; only the sharing has changed."
+    vi: "Sau {n} va chạm đàn hồi, tốc độ trải từ {vmin} đến {vmax} lần tốc độ ban đầu. Tổng động năng và tổng động lượng vẫn như lúc đầu; chỉ cách chia giữa các đĩa đã thay đổi."
+  cools:
+    en: "After {n} collisions with e = {e} the crowd has kept its total momentum, but only {kr} of its kinetic energy: each collision takes away a part of the kinetic energy of its pair."
+    vi: "Sau {n} va chạm với e = {e}, đám đĩa vẫn giữ tổng động lượng, nhưng chỉ còn {kr} động năng ban đầu: mỗi va chạm lấy đi một phần động năng của cặp đĩa va chạm."
+checks:
+  # the start: all speeds 1, the total kinetic energy 15, and the total momentum of the seed
+  - in: {}
+    out: {vmax: 1, vmin: 1, kr: 1, px: 4.629172689814195, py: -2.2169349785923895, say: start}
+  # panel (b), after 200 elastic collisions, from collide_discs(30, 0.04, 1.0, 200, 6): a wide spread of speeds
+  # (the program asserts a slowest disc under 0.2 and a fastest over 2.0), with the same momentum and kinetic energy
+  - in: {n: 200}
+    out: {vmax: 2.375371713630152, vmin: 0.10466201287451417, kr: 1, t: 1.654636527058242, px: 4.629172689814195, py: -2.2169349785923895, say: elastic}
+  - in: {n: 50}
+    out: {vmax: 1.9766612299890902, vmin: 0.10350157729627213, t: 0.3684703703889618}
+  # e = 0.9: the crowd cools; the kinetic energy of collide_discs(30, 0.04, 0.9, 200, 6) after 200 collisions
+  - in: {n: 200, e: 0.9}
+    out: {kr: 0.3123697427673199, px: 4.629172689814195, py: -2.2169349785923895, say: cools}

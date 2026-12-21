@@ -1,0 +1,57 @@
+# M1, chapter 7, fig:lab-to-cm-frame. An elastic collision of two carts on a line, seen in the lab and in the frame of
+# the centre of mass. Cart 1 moves toward cart 2, of 1.0 kg, at rest. The reader sets the mass and the speed of cart 1
+# and sees that in the frame of the centre of mass the carts always come in with equal and opposite momenta and leave
+# with the same speeds. At the start values, 2.0 kg and 3.0 m/s, it is ex:elastic-two-carts and the still picture
+# figs/M1/m1-07-lab-to-cm-frame.py.
+inputs:
+  - key: m1
+    label:
+      en: "Mass of cart 1, <var>m</var><sub>1</sub> (kg)"
+      vi: "Khối lượng của xe 1, <var>m</var><sub>1</sub> (kg)"
+    min: 0.5
+    max: 4
+    step: 0.5
+    start: 2
+  - key: u
+    label:
+      en: "Speed of cart 1 before, <var>v</var><sub>1i</sub> (m/s)"
+      vi: "Tốc độ của xe 1 trước va chạm, <var>v</var><sub>1i</sub> (m/s)"
+    min: 1
+    max: 4
+    step: 0.5
+    start: 3
+readout:
+  - key: vcm
+    label:
+      en: "<var>v</var><sub>cm</sub>"
+      vi: "<var>v</var><sub>cm</sub>"
+    unit: "m/s"
+    digits: 2
+  - key: v1
+    label:
+      en: "<var>v</var><sub>1f</sub>"
+      vi: "<var>v</var><sub>1f</sub>"
+    unit: "m/s"
+    digits: 2
+  - key: v2
+    label:
+      en: "<var>v</var><sub>2f</sub>"
+      vi: "<var>v</var><sub>2f</sub>"
+    unit: "m/s"
+    digits: 2
+say:
+  cm:
+    en: "In the frame of the centre of mass, which moves at {vcm} m/s, the carts come together at {s1} m/s and {s2} m/s and move apart at the same speeds. Their momenta are equal and opposite, {p} kg m/s each, before and after the collision."
+    vi: "Trong hệ quy chiếu khối tâm, chuyển động với vận tốc {vcm} m/s, hai xe lại gần nhau với tốc độ {s1} m/s và {s2} m/s rồi rời xa nhau với đúng các tốc độ đó. Động lượng của chúng bằng nhau và ngược chiều, mỗi động lượng có độ lớn {p} kg m/s, trước và sau va chạm."
+checks:
+  # ex:elastic-two-carts and the caption: 2.0 kg at 3.0 m/s and 1.0 kg at rest; after the collision 1.0 m/s and
+  # 4.0 m/s; the centre of mass at 2.0 m/s; in its frame +1.0 and -2.0 before, -1.0 and +2.0 after; the momenta
+  # +2.0 and -2.0 kg m/s
+  - in: {}
+    out: {vcm: 2, v1: 1, v2: 4, c1i: 1, c2i: -2, c1f: -1, c2f: 2, s1: 1, s2: 2, p: 2, say: cm}
+  # equal masses exchange their velocities
+  - in: {m1: 1, u: 2}
+    out: {vcm: 1, v1: 0, v2: 2, c1i: 1, c2i: -1, c1f: -1, c2f: 1, p: 1}
+  # a light cart 1 bounces back in the lab too
+  - in: {m1: 0.5, u: 4}
+    out: {vcm: 1.3333333333333333, v1: -1.3333333333333333, v2: 2.6666666666666665, p: 1.3333333333333333}
