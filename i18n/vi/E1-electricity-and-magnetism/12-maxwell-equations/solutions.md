@@ -180,7 +180,6 @@ $$ E = \frac{q}{4\pi\kappa\varepsilon_0 r^2} = \frac{\qty{1.0e-9}{C}}{4\pi \time
 :::
 
 ::: answer exr:mxw-gaussian-units
-<!-- phb:allow U008 the speed of light in cm/s, the unit of the Gaussian system -->
 (a) và (b) Xem lời giải. (c) $2{,}998 \times 10^{10}$ cm/s, tốc độ ánh sáng; giá trị trung bình năm 1856 là $3{,}108 \times 10^{10}$ cm/s.
 :::
 
