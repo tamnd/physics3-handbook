@@ -48,7 +48,6 @@ The two agree at the winding. By Lenz's law, the field points round the axis in 
 :::
 
 ::: lean der:far-solenoid-e
-<!-- phb:allow U003 R is the radius of the solenoid here, not a resistance -->
 Lean checks the two results for a solenoid of radius $R$ and a circle of radius $r > 0$. It takes the flux through the disc as $\pi r^2B$ for $r \le R$ and $\pi R^2B$ for $r \ge R$. When $B$ has a derivative, Lean shows that the flux has the derivative $\pi r^2\,\mathrm{d}B/\mathrm{d}t$ inside and $\pi R^2\,\mathrm{d}B/\mathrm{d}t$ outside. With $E \cdot 2\pi r$ equal to this rate, it shows @eq:far-e-inside for $r \le R$ and @eq:far-e-outside for $r \ge R$, and that $E$ is a continuous function of $r$, so the two agree at the winding. The left side of @eq:far-integral and the direction of $\mathbf{E}$ are assumptions in Lean.
 :::
 
