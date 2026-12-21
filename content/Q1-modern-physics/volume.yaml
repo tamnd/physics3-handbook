@@ -1,0 +1,27 @@
+code: Q1
+title: Modern Physics
+description: >-
+  In 1900 physics could compute the orbit of a planet and the speed of light, but it could not say why a hot poker glows red and then white. This volume follows the measurements of the years 1880 to 1930 that forced the quantum theory, and you fit the published data of each one yourself. You count the standing waves of light in a box and find that the classical theory gives an infinite energy. You derive Planck's law and fit it to the spectrum of the cosmic microwave background from COBE. You measure the Planck constant from the turn-on voltages of LEDs, and again from Millikan's data of 1916. You follow X-rays that lose energy to electrons, alpha particles that bounce back from gold, and atoms that decay at random. You predict the lines of hydrogen from the Bohr model and match the NIST Atomic Spectra Database to four significant figures. You see levels in the collisions of electrons with mercury, two spots of silver atoms in a magnetic field, and electrons that diffract from a crystal. The volume ends with wave packets, the uncertainty relation and a first look at the Schrödinger equation, which Q2 takes up. The labs use a phone, a piece of a DVD, LEDs, a small board and kitchen things, with no voltage above 9 V outside the closed case of a Geiger counter and no source of radiation besides the background and a salt substitute.
+slug: modern-physics
+level: undergraduate
+year: 1
+budget: 660
+prerequisites: [M2, E1]
+math3: []
+units: SI
+status: draft
+# lean_lib: Q1 waits until physics3-lean exports its ties of Physics3.Q1 to lean/book.json.
+chapters:
+  - 01-problems-of-1900
+  - 02-light-and-fast-particles
+  - 03-heat-radiation
+  - 04-photoelectric-effect
+  - 05-compton-effect
+  - 06-nucleus
+  - 07-radioactivity
+  - 08-bohr-model
+  - 09-franck-hertz
+  - 10-space-quantization
+  - 11-matter-waves
+  - 12-wave-packets
+  - 13-schrodinger-equation
