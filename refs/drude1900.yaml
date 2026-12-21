@@ -1,0 +1,12 @@
+key: drude1900
+type: article
+authors: [P. Drude]
+title: Zur Elektronentheorie der Metalle
+journal: Annalen der Physik
+volume: 306
+number: 3
+year: 1900
+pages: 566-613
+doi: 10.1002/andp.19003060312
+open: false
+note: The first model of a metal as a gas of free electrons that collide with the ions. It gives the conductivity σ = ne²τ/m. The volume is also counted as volume 1 of the fourth series.

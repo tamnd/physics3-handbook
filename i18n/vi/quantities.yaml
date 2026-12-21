@@ -306,6 +306,10 @@ magnetic field: từ trường
 distance from the deflection plates to the screen: khoảng cách từ các bản làm lệch tới màn
 mass per unit area of a foil: khối lượng trên một đơn vị diện tích của một lá mỏng
 temperature: nhiệt độ
+length of a wire: chiều dài của một dây dẫn
+electromotive force: suất điện động
+efficiency: hiệu suất
+mass of a charge carrier: khối lượng của một hạt tải điện
 electric flux: thông lượng điện trường
 solid angle: góc khối
 side of a cube; inner radius; radius of a disc: cạnh của hình lập phương; bán kính trong; bán kính của đĩa
@@ -321,6 +325,7 @@ magnetic moment of a current loop: mômen từ của một vòng dòng điện
 number of turns on each metre of a solenoid: số vòng trên mỗi mét của ống dây
 number of turns of a coil: số vòng của cuộn dây
 current density: mật độ dòng điện
+number density of charge carriers: mật độ hạt tải điện
 current on each metre of width of a sheet: dòng điện trên mỗi mét chiều rộng của tấm
 length of a wire or a solenoid: chiều dài của dây dẫn hoặc ống dây
 circulation of a field round a closed curve: lưu số của trường quanh một đường cong kín
@@ -370,6 +375,12 @@ angular momentum of an orbit or a spin: mômen động lượng quỹ đạo ho�
 electromotive force (emf): suất điện động
 magnetic flux: từ thông
 resistance: điện trở
+internal resistance of a source: điện trở trong của một nguồn
+conductivity: độ dẫn điện
+resistivity: điện trở suất
+temperature coefficient of resistivity: hệ số nhiệt điện trở
+time constant; mean time between collisions: hằng số thời gian; thời gian trung bình giữa hai va chạm
+mean free path: quãng đường tự do trung bình
 number of turns per length: số vòng trên mỗi mét
 side of a square loop: cạnh của một vòng dây hình vuông
 speed of light: tốc độ ánh sáng

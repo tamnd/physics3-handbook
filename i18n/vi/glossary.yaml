@@ -1445,6 +1445,104 @@ entries:
     home: E1
     source: GDPT 2018
     note: of a conductor
+  - en: ampere
+    vi: ampe
+    home: E1
+    source: GDPT 2018
+  - en: current density
+    vi: mật độ dòng điện
+    home: E1
+    source: university textbooks
+  - en: continuity equation
+    vi: phương trình liên tục
+    home: E1
+    source: university textbooks
+  - en: charge carrier
+    vi: hạt tải điện
+    home: E1
+    source: GDPT 2018
+  - en: drift velocity
+    vi: vận tốc trôi
+    home: E1
+    source: university textbooks
+    note: The school books describe it as the ordered motion (chuyển động có hướng) of the charge carriers.
+  - en: Ohm's law
+    vi: định luật Ohm
+    home: E1
+    source: GDPT 2018
+  - en: conductivity
+    vi: độ dẫn điện
+    home: E1
+    source: university textbooks
+    note: điện dẫn suất is also in use
+  - en: resistivity
+    vi: điện trở suất
+    home: E1
+    source: GDPT 2018
+  - en: mean free path
+    vi: quãng đường tự do trung bình
+    home: E1
+    source: university textbooks
+  - en: superconductivity
+    vi: hiện tượng siêu dẫn
+    home: E1
+    source: university textbooks
+    note: A superconductor is chất siêu dẫn.
+  - en: electromotive force
+    vi: suất điện động
+    home: E1
+    source: GDPT 2018
+  - en: internal resistance
+    vi: điện trở trong
+    home: E1
+    source: GDPT 2018
+  - en: terminal voltage
+    vi: hiệu điện thế giữa hai cực
+    home: E1
+    source: GDPT 2018
+    note: of a source (giữa hai cực của nguồn)
+  - en: steady current
+    vi: dòng điện không đổi
+    home: E1
+    source: GDPT 2018
+  - en: Joule heating
+    vi: hiệu ứng Joule
+    home: E1
+    source: GDPT 2018
+    note: The school books state it as định luật Joule-Lenz for the heat in a conductor.
+  - en: resistor
+    vi: điện trở
+    home: E1
+    source: GDPT 2018
+    note: The same word as resistance; the school books name the part điện trở (linh kiện) when the two must be told apart.
+  - en: load
+    vi: tải
+    home: E1
+    source: university textbooks
+  - en: short circuit
+    vi: đoản mạch
+    home: E1
+    source: GDPT 2018
+  - en: voltmeter
+    vi: vôn kế
+    home: E1
+    source: GDPT 2018
+  - en: ammeter
+    vi: ampe kế
+    home: E1
+    source: GDPT 2018
+  - en: multimeter
+    vi: đồng hồ vạn năng
+    home: E1
+    source: GDPT 2018
+  - en: thermocouple
+    vi: cặp nhiệt điện
+    home: E1
+    source: GDPT 2018
+  - en: temperature coefficient of resistivity
+    vi: hệ số nhiệt của điện trở suất
+    home: E1
+    source: university textbooks
   - en: triboelectric effect
     vi: hiệu ứng ma sát điện
     home: E1

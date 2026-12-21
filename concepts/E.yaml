@@ -377,7 +377,7 @@
     vi: dòng điện
   forms:
     en: [electric currents]
-  home: E1/06-current
+  home: E1/06-current/01-cur-current
   prerequisites: [electric-charge]
 - id: resistance
   term:
@@ -385,7 +385,7 @@
     vi: điện trở
   forms:
     en: [resistances]
-  home: E1/06-current
+  home: E1/06-current/02-cur-ohm
   prerequisites: [electric-current, electric-potential]
 - id: magnetic-field
   term:
@@ -885,3 +885,91 @@
     vi: phổ điện từ
   home: E1/13-em-waves/05-emw-spectrum
   prerequisites: [electromagnetic-wave, wavelength]
+- id: ampere
+  term:
+    en: ampere
+    vi: ampe
+  forms:
+    en: [amperes]
+  home: E1/06-current/01-cur-current
+  prerequisites: [electric-current]
+- id: current-density
+  term:
+    en: current density
+    vi: mật độ dòng điện
+  home: E1/06-current/01-cur-current
+  prerequisites: [electric-current]
+- id: continuity-equation
+  term:
+    en: continuity equation
+    vi: phương trình liên tục
+  home: E1/06-current/01-cur-current
+  prerequisites: [current-density, charge-conservation]
+- id: drift-velocity
+  term:
+    en: drift velocity
+    vi: vận tốc trôi
+  home: E1/06-current/01-cur-current
+  prerequisites: [current-density]
+- id: ohms-law
+  term:
+    en: Ohm's law
+    vi: định luật Ohm
+  home: E1/06-current/02-cur-ohm
+  prerequisites: [current-density, electric-field]
+- id: conductivity
+  term:
+    en: conductivity
+    vi: độ dẫn điện
+  home: E1/06-current/02-cur-ohm
+  prerequisites: [current-density, electric-field]
+- id: resistivity
+  term:
+    en: resistivity
+    vi: điện trở suất
+  home: E1/06-current/02-cur-ohm
+  prerequisites: [conductivity]
+- id: electromotive-force
+  term:
+    en: electromotive force
+    vi: suất điện động
+  home: E1/06-current/03-cur-emf
+  prerequisites: [electric-potential, electric-current]
+- id: internal-resistance
+  term:
+    en: internal resistance
+    vi: điện trở trong
+  home: E1/06-current/03-cur-emf
+  prerequisites: [electromotive-force, resistance]
+- id: charge-carrier
+  term:
+    en: charge carrier
+    vi: hạt tải điện
+  forms:
+    en: [charge carriers]
+  home: E1/06-current/01-cur-current
+  prerequisites: [electric-current]
+- id: steady-current
+  term:
+    en: steady current
+    vi: dòng điện không đổi
+  home: E1/06-current/01-cur-current
+  prerequisites: [continuity-equation]
+- id: superconductivity
+  term:
+    en: superconductivity
+    vi: hiện tượng siêu dẫn
+  home: E1/06-current/02-cur-ohm
+  prerequisites: [resistivity]
+- id: terminal-voltage
+  term:
+    en: terminal voltage
+    vi: hiệu điện thế giữa hai cực
+  home: E1/06-current/03-cur-emf
+  prerequisites: [electromotive-force, internal-resistance]
+- id: joule-heating
+  term:
+    en: Joule heating
+    vi: hiệu ứng Joule
+  home: E1/06-current/03-cur-emf
+  prerequisites: [resistance, power]
