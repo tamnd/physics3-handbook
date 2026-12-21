@@ -9,6 +9,8 @@ title: Summary
 - The fields of physics have their sources where the physics puts them. The field of gravity has $\nabla \cdot \mathbf{g} = -4\pi G\rho$ and no curl; for a uniform Earth it gives \qty{-4.619e-6}{s^{-2}} and the mean density \qty{5508}{kg/m^3}. The field of a wire has $\nabla \times \mathbf{B} = \mu_0 \mathbf{J}$ inside it and zero curl outside; \qty{10}{A} in a wire of radius \qty{1.0}{mm} gives \qty{4.00}{T/m}. Every magnetic field has $\nabla \cdot \mathbf{B} = 0$, and the field of a magnet has no source at its poles.
 - Two chains of derivatives give zero for every field with continuous second derivatives: $\nabla \times \nabla f = \mathbf{0}$ and $\nabla \cdot (\nabla \times \mathbf{A}) = 0$. A force with a curl cannot come from a potential; a force with no curl comes from one in a region where every loop can shrink to a point. The divergence of a gradient is the Laplacian $\nabla^2 f$, which compares a value with the mean of its neighbours: $\bar f - f \approx h^2\,\nabla^2 f/4$ in the plane. At the top of the round hill of Chapter 5 it is \qty{-3.000e-3}{m^{-1}}.
 - On a grid, central differences of the four neighbours give the divergence and the curl, with an error that falls as the square of the step and that is large when a feature spans only a few points. On the OSCAR map of the Gulf Stream of 2 July 2012, an eddy has the relative vorticity of about \qty{3.3e-5}{s^{-1}}, a Rossby number of 0.38, and turns once in 4.4 days; the divergence of the map is 32 times smaller than its curl.
+- A phone maps the field of a magnet on a grid in two layers \qty{2.0}{cm} apart. In the simulated readings of the lab, the three terms of the divergence are up to \qty{29}{\mu T/cm} each. They cancel to at most 13 percent of the largest, \qty{-2.0(14)}{\mu T/cm} at $(12, 0)$, within the errors of the readings and of the grid. The error of the grid grows as $h^2$ and the error of the readings as $1/h$, so the best step balances the two.
+- The curl of a flow in a plane has two parts, the bend of the lines and the change of the speed across them, $(\nabla \times \mathbf{v})_z = v/R - \partial v/\partial n$. Curved lines can have no curl, as in the vortex, and straight lines can have one, as in a shear. A field can have a divergence or a curl where it is zero.
 
 ## Symbols
 
@@ -30,3 +32,4 @@ title: Summary
 | $\zeta$ | the relative vorticity, the vertical curl of a current | @sec:dvc-grids |
 | $f$ | twice the vertical component of the turning of the Earth, $2\Omega\sin\varphi$ | @sec:dvc-grids |
 | $w$ | the upward current | @sec:dvc-grids |
+| $R$ | the radius of the bend of a line of a flow | @sec:dvc-misconceptions |

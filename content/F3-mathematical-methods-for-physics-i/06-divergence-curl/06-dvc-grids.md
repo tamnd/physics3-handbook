@@ -25,7 +25,7 @@ By the series of $\sin$, $\sin(kh)/(kh) = 1 - (kh)^2/6 + \dots$, so the estimate
 | Estimate$/(Uk)$ | 1.6829 | 1.9177 | 1.9792 | 1.99667 | 1.99917 |
 | Error | 16 percent | 4.1 percent | 1.0 percent | 0.17 percent | 0.04 percent |
 
-Halve the step and the error falls by four (@fig:dvc-grid-error). For an error of 1 percent the step must be a quarter of $1/k$, which is a twenty-fifth of the size $2\pi/k$ of a pair of cells. A grid that samples a feature, an eddy or a magnet, with only two or three points across it, gives its curl low by tens of percent, and the estimate grows as the step shrinks. A measured grid has a second error, from the noise in each value, which grows as the step shrinks, since a difference of two noisy values is divided by $2h$. The best step is a compromise, which the lab of this chapter meets with the phone.
+Halve the step and the error falls by four (@fig:dvc-grid-error). For an error of 1 percent the step must be a quarter of $1/k$, which is a twenty-fifth of the size $2\pi/k$ of a pair of cells. A grid that samples a feature, an eddy or a magnet, with only two or three points across it, gives its curl low by tens of percent, and the estimate grows as the step shrinks. A measured grid has a second error, from the noise in each value, which grows as the step shrinks, since a difference of two noisy values is divided by $2h$. The best step is a compromise, which @lab:dvc-magnet-map finds for the phone.
 
 ::: figure fig:dvc-grid-error {fig=f3-06-grid-error width=1 interactive=grid-estimate}
 (a) The test field of cells that turn, with a grid of step $h$ and the stencil at the origin. (b) The error of the estimate of the curl against the step on logarithmic axes; the dashed line is $(kh)^2/6$.

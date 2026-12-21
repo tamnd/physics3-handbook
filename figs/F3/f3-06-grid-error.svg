@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.73pt" height="162.65pt" viewBox="0 0 369.73 162.65">
 <!-- figure f3-06-grid-error from figs/F3/f3-06-grid-error.py, function grid_error; fig:dvc-grid-error -->
-<metadata id="m3-figure">{"name": "f3-06-grid-error", "source": "figs/F3/f3-06-grid-error.py", "function": "grid_error", "labels": ["fig:dvc-grid-error"], "sha256": "25e257f2bfdbc3112b6853a6fd9f44a5b2f2e880b90db11f66c3f5a576a90cb0", "alt": "(a) A field of arrows that turn in a checkerboard of cells, counterclockwise and clockwise in turn, with a grid of dots and five coloured dots at the middle: the centre and its four neighbours. (b) A graph on logarithmic axes of the error of the estimate of the curl against the step k h, from 0.05 to 1: five dots on a straight line that rises with the step, from about 0.04 percent to 16 percent, close to the dashed line of k h squared over 6."}</metadata>
+<metadata id="m3-figure">{"name": "f3-06-grid-error", "source": "figs/F3/f3-06-grid-error.py", "function": "grid_error", "labels": ["fig:dvc-grid-error"], "sha256": "de74e9a9cdac508950188fa118664a052ed7e2ffb9cc3dcce54d6cc84d13763b", "alt": "(a) A field of arrows that turn in a checkerboard of cells, counterclockwise and clockwise in turn, with a grid of dots and five coloured dots at the middle: the centre and its four neighbours. (b) A graph on logarithmic axes of the error of the estimate of the curl against the step k h, from 0.05 to 1: five dots on a straight line that rises with the step, from about 0.04 percent to 16 percent, close to the dashed line of k h squared over 6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

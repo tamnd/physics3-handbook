@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="283.42pt" height="141.02pt" viewBox="0 0 283.42 141.02">
 <!-- figure f3-06-laplacian from figs/F3/f3-06-laplacian.py, function laplacian; fig:dvc-laplacian -->
-<metadata id="m3-figure">{"name": "f3-06-laplacian", "source": "figs/F3/f3-06-laplacian.py", "function": "laplacian", "labels": ["fig:dvc-laplacian"], "sha256": "9ad5833bd66ded79d8f7c530cdadad13889e5a682fe6492e353f21361564ce01", "alt": "Two contour maps, each with a point at the centre and four neighbours at the same distance h, to the left, right, above and below. (a) The top of a hill, with circles round the point: all four neighbours are lower and are marked with minus signs. (b) A saddle, with contours shaped like crossed hyperbolas: the neighbours to the left and right are higher and marked plus, the neighbours above and below are lower and marked minus."}</metadata>
+<metadata id="m3-figure">{"name": "f3-06-laplacian", "source": "figs/F3/f3-06-laplacian.py", "function": "laplacian", "labels": ["fig:dvc-laplacian"], "sha256": "a25f5e0a79347b81a61ceda92a266550b9beac141442a67ac61e6ee4b5e32c9e", "alt": "Two contour maps, each with a point at the centre and four neighbours at the same distance h, to the left, right, above and below. (a) The top of a hill, with circles round the point: all four neighbours are lower and are marked with minus signs. (b) A saddle, with contours shaped like crossed hyperbolas: the neighbours to the left and right are higher and marked plus, the neighbours above and below are lower and marked minus."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
