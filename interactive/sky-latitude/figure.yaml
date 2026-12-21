@@ -1,0 +1,90 @@
+# A1, chapter 1, fig:sky-circumpolar. The celestial sphere at the latitude phi, seen from the west, as the still
+# program figs/A1/a1-01-circumpolar.py. The meridian is the circle, with N on the left. The daily paths of Kochab,
+# Betelgeuse, Canopus and Acrux are chords at right angles to the axis, with their declinations of 1 January 2027.
+# The reader sets phi from the South Pole to the North Pole, and the hour angle H, the same for each star. The model
+# gives the altitude phi of the north celestial pole (eq:sky-pole-altitude) and the altitude of Canopus. It also
+# gives the edges of the caps of the stars that never set and never rise, +-(90 - |phi|) (eq:sky-circumpolar,
+# eq:sky-never-rises). At the start values each star is at its upper transit and the picture is the still picture:
+# H = 0 and phi = 21.03 degrees, Hanoi, where the still program has 21.0285.
+inputs:
+  - key: lat
+    label:
+      en: "Latitude, <var>φ</var> (°, north positive)"
+      vi: "Vĩ độ, <var>φ</var> (°, dương về phía bắc)"
+    min: -90
+    max: 90
+    step: 0.01
+    start: 21.03
+  - key: H
+    label:
+      en: "Hour angle of each star, <var>H</var> (h)"
+      vi: "Góc giờ của mỗi ngôi sao, <var>H</var> (h)"
+    min: -12
+    max: 12
+    step: 0.1
+    start: 0
+readout:
+  - key: hp
+    label:
+      en: "Altitude of the north celestial pole, <var>h</var><sub>pole</sub>"
+      vi: "Độ cao của thiên cực bắc, <var>h</var><sub>pole</sub>"
+    unit: "°"
+    digits: 2
+  - key: dset
+    label:
+      en: "Edge of the cap that never sets, <var>δ</var>"
+      vi: "Biên của chỏm không lặn, <var>δ</var>"
+    unit: "°"
+    digits: 2
+  - key: drise
+    label:
+      en: "Edge of the cap that never rises, <var>δ</var>"
+      vi: "Biên của chỏm không mọc, <var>δ</var>"
+    unit: "°"
+    digits: 2
+  - key: hcan
+    label:
+      en: "Altitude of Canopus, <var>h</var>"
+      vi: "Độ cao của Canopus, <var>h</var>"
+    unit: "°"
+    digits: 2
+say:
+  north:
+    en: "At {lat}° N the north celestial pole stands {hp}° above the north point. Stars with a declination above {dset}° never set, and stars with a declination below {drise}° never rise."
+    vi: "Ở vĩ độ {lat}° B, thiên cực bắc cao {hp}° trên điểm bắc. Các ngôi sao có xích vĩ lớn hơn {dset}° không bao giờ lặn, và các ngôi sao có xích vĩ nhỏ hơn {drise}° không bao giờ mọc."
+  equator:
+    en: "On the equator both celestial poles lie on the horizon. Every star rises and sets, so no star is circumpolar and no star stays hidden."
+    vi: "Ở xích đạo, cả hai thiên cực nằm trên đường chân trời. Mọi ngôi sao đều mọc và lặn, nên không có sao quanh cực và không có ngôi sao nào luôn bị khuất."
+  south:
+    en: "At {alat}° S the south celestial pole stands {alat}° above the south point. Stars with a declination below {dset}° never set, and stars with a declination above {drise}° never rise."
+    vi: "Ở vĩ độ {alat}° N, thiên cực nam cao {alat}° trên điểm nam. Các ngôi sao có xích vĩ nhỏ hơn {dset}° không bao giờ lặn, và các ngôi sao có xích vĩ lớn hơn {drise}° không bao giờ mọc."
+  pole:
+    en: "At a pole of the Earth the celestial pole above you is at the zenith and the celestial equator lies on the horizon. Each star keeps its altitude all day: half of the sky never sets and the other half never rises."
+    vi: "Ở một cực của Trái Đất, thiên cực ở trên đầu bạn nằm ở thiên đỉnh và xích đạo trời nằm trên đường chân trời. Mỗi ngôi sao giữ nguyên độ cao suốt ngày: một nửa bầu trời không bao giờ lặn và nửa kia không bao giờ mọc."
+checks:
+  # Hanoi, the still picture (ex:sky-polaris-vietnam, ex:sky-never-rise): the pole 21.03 degrees up, the caps at
+  # +-68.97 degrees, Canopus 16.26 degrees above S at its upper transit
+  - in: {}
+    out: {hp: 21.03, dset: 68.97, drise: -68.97, hcan: 16.258480426674918, say: north}
+  # Ho Chi Minh City: the pole 10.82 degrees up (ex:sky-polaris-vietnam)
+  - in: {lat: 10.82}
+    out: {hp: 10.82, dset: 79.18, drise: -79.18, say: north}
+  # exr:sky-pole-cities: Da Nang 73.95, Singapore 88.65 and Tokyo 54.32 degrees
+  - in: {lat: 16.05}
+    out: {hp: 16.05, dset: 73.95, drise: -73.95}
+  - in: {lat: 1.35}
+    out: {dset: 88.65, drise: -88.65}
+  - in: {lat: 35.68}
+    out: {dset: 54.32, drise: -54.32}
+  # Canopus at Hanoi 12 h after its upper transit, at its lower transit below N
+  - in: {H: 12}
+    out: {hcan: -58.318480426674924, say: north}
+  # the equator, the poles and Sydney (33.87 degrees S): in the south the caps swap
+  - in: {lat: 0}
+    out: {hp: 0, dset: 90, drise: -90, say: equator}
+  - in: {lat: 90}
+    out: {hp: 90, dset: 0, hcan: -52.71151957332508, say: pole}
+  - in: {lat: -90}
+    out: {hp: -90, dset: 0, hcan: 52.71151957332508, say: pole}
+  - in: {lat: -33.87}
+    out: {hp: -33.87, dset: -56.13, drise: 56.13, say: south}

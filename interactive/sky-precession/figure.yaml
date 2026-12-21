@@ -1,0 +1,73 @@
+# A1, chapter 1, fig:sky-pole-path. The north celestial pole among the stars in the circle model of the still program
+# figs/A1/a1-01-pole-path.py. The pole turns about the pole of the ecliptic at the tilt 23.44 degrees, westward, one
+# turn in 25 772 years. In the year t its ecliptic longitude is 90 - 360 (t - 2000)/25772 degrees. The reader sets the
+# year t in the astronomical count, where 0 is 1 BCE. The map, the path, the marks every 2000 years and the 33 stars
+# are those of the still. The model gives the angle from the pole to the nearest star drawn and the angle to Polaris.
+# It also gives the declination of Vega, 90 degrees less its angle from the pole. The start value 2000 gives the still
+# picture.
+inputs:
+  - key: t
+    label:
+      en: "Year, <var>t</var> (0 is 1 BCE, −2799 is 2800 BCE)"
+      vi: "Năm, <var>t</var> (0 là năm 1 TCN, −2799 là năm 2800 TCN)"
+    min: -11000
+    max: 15000
+    step: 1
+    start: 2000
+readout:
+  - key: d
+    label:
+      en: "Pole to the nearest star drawn"
+      vi: "Từ thiên cực đến ngôi sao gần nhất trên bản đồ"
+    unit: "°"
+    digits: 1
+  - key: dpol
+    label:
+      en: "Pole to Polaris"
+      vi: "Từ thiên cực đến Polaris"
+    unit: "°"
+    digits: 1
+  - key: dvega
+    label:
+      en: "Declination of Vega, <var>δ</var>"
+      vi: "Xích vĩ của Vega, <var>δ</var>"
+    unit: "°"
+    digits: 1
+say:
+  polaris:
+    en: "Polaris is the nearest star drawn, {d}° from the pole."
+    vi: "Polaris là ngôi sao gần thiên cực nhất trên bản đồ, cách thiên cực {d}°."
+  thuban:
+    en: "Thuban, a faint star of Draco, is the nearest star drawn, {d}° from the pole."
+    vi: "Thuban, một ngôi sao mờ của chòm Thiên Long, là ngôi sao gần thiên cực nhất trên bản đồ, cách thiên cực {d}°."
+  vega:
+    en: "Vega, the brightest star of the map, is the nearest star drawn, {d}° from the pole."
+    vi: "Vega, ngôi sao sáng nhất của bản đồ, là ngôi sao gần thiên cực nhất, cách thiên cực {d}°."
+  other:
+    en: "The nearest star drawn, named in the accent colour, is {d}° from the pole. Polaris, Thuban and Vega are all farther away."
+    vi: "Ngôi sao gần thiên cực nhất trên bản đồ, có tên ghi bằng màu nhấn, cách thiên cực {d}°. Polaris, Thuban và Vega đều ở xa hơn."
+checks:
+  # the start value, the still picture: Polaris 0.74 degrees from the pole (declination 89.264 of J2000), Vega at 38.78
+  - in: {t: 2000}
+    out: {d: 0.7353696976991063, dpol: 0.7353696976991063, dvega: 38.78290907223674, say: polaris}
+  # fig:sky-polaris-distance: 0.62 degrees in 2027
+  - in: {t: 2027}
+    out: {dpol: 0.6241777301040071, say: polaris}
+  # the text: nearest to Polaris about 2100, at 0.46 degrees
+  - in: {t: 2100}
+    out: {dpol: 0.45869307110466145, say: polaris}
+  # the text: Thuban less than half a degree from the pole about 2800 BCE (the astronomical year -2799)
+  - in: {t: -2799}
+    out: {d: 0.2596327231678364, say: thuban}
+  # exr:sky-thuban: the pole comes 0.20 degrees from Thuban, nearest in -2829 as the still program finds it
+  - in: {t: -2829}
+    out: {d: 0.1979914758427873, say: thuban}
+  # exr:sky-thuban: 4.83 degrees from Vega, nearest in 13790 as the still program finds it
+  - in: {t: 13790}
+    out: {d: 4.827201569137203, say: vega}
+  # the caption: near Vega about 14 000, about 5 degrees
+  - in: {t: 14000}
+    out: {d: 4.993171061244909, say: vega}
+  # no star of the text is nearest: iota Cephei, 4.0 degrees
+  - in: {t: 6000}
+    out: {d: 3.9619898585106554, dpol: 21.16732684645028, say: other}

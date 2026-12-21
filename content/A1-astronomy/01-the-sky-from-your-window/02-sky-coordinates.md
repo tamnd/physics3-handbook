@@ -44,7 +44,7 @@ Now we turn the hour angle and the declination of a star into its altitude and a
 
 Take two frames at the observer, @fig:sky-frames. The horizon frame has the unit vectors $\hat{\mathbf{s}}$ to the south point, $\hat{\mathbf{e}}$ to the east point and $\hat{\mathbf{z}}$ to the zenith. The equator frame has $\hat{\mathbf{m}}$ to the point where the celestial equator crosses the meridian above the horizon, the same $\hat{\mathbf{e}}$, and $\hat{\mathbf{p}}$ to the north celestial pole. Both frames are right-handed: $\hat{\mathbf{s}}\times\hat{\mathbf{e}} = \hat{\mathbf{z}}$ and $\hat{\mathbf{m}}\times\hat{\mathbf{e}} = \hat{\mathbf{p}}$.
 
-::: figure fig:sky-frames {fig=a1-01-frames width=0.9}
+::: figure fig:sky-frames {fig=a1-01-frames width=0.9 interactive=sky-frames}
 The two frames, drawn in the plane of the meridian; the east vector $\hat{\mathbf{e}}$ points out of the page and is shared by both. The horizon frame has $\hat{\mathbf{s}}$ and $\hat{\mathbf{z}}$; the equator frame has $\hat{\mathbf{m}}$ and $\hat{\mathbf{p}}$. A turn by the angle $\qty{90}{°} - \phi$ about $\hat{\mathbf{e}}$ takes $\hat{\mathbf{z}}$ to $\hat{\mathbf{p}}$ and $\hat{\mathbf{s}}$ to $\hat{\mathbf{m}}$.
 :::
 
@@ -104,7 +104,7 @@ This answers the second question of @fig:sky-predict. Betelgeuse, a little north
 
 A map of the sky shows the stars as you see them facing one way. @fig:sky-map-south shows the sky of Hanoi facing south at 20:00 on 1 January 2027, and @fig:sky-map-north the same sky facing north. On a map of the sky facing south, north is up and east is on the left. This is the opposite of a map of the ground, because you look up at the sky from below.
 
-::: figure fig:sky-map-south {fig=a1-01-map-south width=1}
+::: figure fig:sky-map-south {fig=a1-01-map-south width=1 interactive=sky-tonight}
 The sky of Hanoi facing south at 20:00 on 1 January 2027, from `skychart`: altitude up and azimuth along the bottom, from east (left) to west (right). The area of each dot grows with the brightness of the star. The dashed line is the celestial equator, which meets the horizon at the east and west points and crosses the meridian at $\qty{69}{°}$. Orion is in the east-south-east with Sirius below it, Aldebaran is high in the east, Saturn is in the south-west, and Canopus is low in the south-south-east.
 :::
 

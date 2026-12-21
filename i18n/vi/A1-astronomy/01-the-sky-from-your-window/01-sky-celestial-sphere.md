@@ -1,7 +1,7 @@
 ---
 title: Thiên cầu
 source: content/A1-astronomy/01-the-sky-from-your-window/01-sky-celestial-sphere.md
-source_hash: "34e866fd"
+source_hash: "ed9dbc00"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -78,7 +78,7 @@ $$ \delta < -(\qty{90}{°} - \phi) . $$ {#eq:sky-never-rises}
 Mọi ngôi sao nằm giữa hai giới hạn này mọc và lặn mỗi ngày một lần, @fig:sky-circumpolar. Ở bán cầu nam, với $\phi < 0$, vai trò của hai thiên cực đổi chỗ cho nhau.
 :::
 
-::: figure fig:sky-circumpolar {fig=a1-01-circumpolar width=0.9}
+::: figure fig:sky-circumpolar {fig=a1-01-circumpolar width=0.9 interactive=sky-latitude}
 Thiên cầu ở vĩ độ $\qty{21}{°}$ B, nhìn từ phía tây, sao cho kinh tuyến trời là đường tròn của hình vẽ và đường đi của các ngôi sao là những đoạn thẳng vuông góc với trục. Các ngôi sao có $\delta > \qty{69}{°}$ (chỏm quanh P) không bao giờ lặn. Các ngôi sao có $\delta < -\qty{69}{°}$ (chỏm quanh P′) không bao giờ mọc. Các ngôi sao còn lại mọc và lặn. Kochab, Betelgeuse, Canopus và Acrux được đánh dấu.
 :::
 

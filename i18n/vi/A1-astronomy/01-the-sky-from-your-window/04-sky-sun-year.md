@@ -1,7 +1,7 @@
 ---
 title: Mặt Trời suốt một năm
 source: content/A1-astronomy/01-the-sky-from-your-window/04-sky-sun-year.md
-source_hash: "ed9c2524"
+source_hash: "481f8d3f"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -98,7 +98,7 @@ Trái Đất vào ngày hạ chí, với ánh sáng Mặt Trời chiếu từ b�
 
 @fig:sky-sun-paths vẽ đường đi trong một ngày của Mặt Trời ở Hà Nội trên một biểu đồ độ cao và góc phương vị. Vào tháng 6, Mặt Trời mọc lệch $\qty{25}{°}$ về phía bắc so với hướng đông, ở góc phương vị $\qty{64.8}{°}$, đi qua gần sát thiên đỉnh và lặn lệch $\qty{25}{°}$ về phía bắc so với hướng tây. Vào tháng 12, nó mọc lệch $\qty{25}{°}$ về phía nam so với hướng đông và ở thấp trên bầu trời phía nam.
 
-::: figure fig:sky-sun-paths {fig=a1-01-sun-paths width=1}
+::: figure fig:sky-sun-paths {fig=a1-01-sun-paths width=1 interactive=sky-sun-year}
 Đường đi của Mặt Trời trên bầu trời Hà Nội vào các ngày 21 tháng 6, 20 tháng 3 và 22 tháng 12 năm 2027, độ cao theo góc phương vị, tính bằng `skychart`, với một chấm ở mỗi giờ đồng hồ. Đường tháng 6 mọc ở góc phương vị $\qty{65}{°}$, lệch về phía bắc so với hướng đông, và đi qua kinh tuyến trời ở phía bắc thiên đỉnh, ở độ cao $\qty{87.6}{°}$. Đường tháng 12 mọc ở $\qty{115}{°}$ và đi qua kinh tuyến ở độ cao $\qty{45.5}{°}$ về phía nam.
 :::
 

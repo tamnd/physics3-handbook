@@ -1,0 +1,80 @@
+# A1, chapter 1, fig:sky-frames. The horizon frame (s, e, z) and the equator frame (m, e, p) in the plane of the
+# meridian seen from the east, as the still program figs/A1/a1-01-frames.py. The reader sets the hour angle H and the
+# declination delta of a star and the latitude phi. The model turns u = cos delta cos H m - cos delta sin H e +
+# sin delta p into the horizon frame with the matrix R of eq:sky-rotation and reads the altitude h and the azimuth A
+# (from the north through the east) from its components, as eq:sky-sin-h and eq:sky-azimuth. The picture shows u in
+# projection on the page with the star on the circle of the sky. At the start values, H = 0, delta = 0 and phi = 35
+# degrees as in the still, u lies on m. The start picture is the still with this star, its daily circle seen edge on
+# (dashed) and the faint lower half of the circle of the sky added.
+inputs:
+  - key: H
+    label:
+      en: "Hour angle, <var>H</var> (°)"
+      vi: "Góc giờ, <var>H</var> (°)"
+    min: -180
+    max: 180
+    step: 0.5
+    start: 0
+  - key: d
+    label:
+      en: "Declination, <var>δ</var> (°)"
+      vi: "Xích vĩ, <var>δ</var> (°)"
+    min: -90
+    max: 90
+    step: 0.5
+    start: 0
+  - key: phi
+    label:
+      en: "Latitude, <var>φ</var> (°)"
+      vi: "Vĩ độ, <var>φ</var> (°)"
+    min: -90
+    max: 90
+    step: 0.5
+    start: 35
+readout:
+  - key: h
+    label:
+      en: "Altitude, <var>h</var>"
+      vi: "Độ cao, <var>h</var>"
+    unit: "°"
+    digits: 2
+  - key: A
+    label:
+      en: "Azimuth, <var>A</var>"
+      vi: "Góc phương vị, <var>A</var>"
+    unit: "°"
+    digits: 2
+say:
+  meridian:
+    en: "The star is on the meridian, where H is 0 or 180°, so û lies in the plane of the page. Its altitude is {h}°."
+    vi: "Ngôi sao ở trên kinh tuyến trời, nơi H bằng 0 hoặc 180°, nên û nằm trong mặt phẳng trang giấy. Độ cao của nó là {h}°."
+  above:
+    en: "The star is above the horizon, at the altitude {h}° and the azimuth {A}°. The circle at the star holds a dot when it is east of the meridian, out of the page, and a cross when it is west."
+    vi: "Ngôi sao ở phía trên đường chân trời, ở độ cao {h}° và góc phương vị {A}°. Vòng tròn ở ngôi sao có một chấm khi nó ở phía đông kinh tuyến trời, ra khỏi trang giấy, và một dấu chéo khi nó ở phía tây."
+  horizon:
+    en: "The star is on the horizon, at the azimuth {A}°, so û lies in the plane of the horizon."
+    vi: "Ngôi sao nằm đúng trên đường chân trời, ở góc phương vị {A}°, nên û nằm trong mặt phẳng chân trời."
+  below:
+    en: "The star is below the horizon, at the altitude {h}° and the azimuth {A}°, and we cannot see it. The circle at the star holds a dot when it is east of the meridian, out of the page, and a cross when it is west."
+    vi: "Ngôi sao ở phía dưới đường chân trời, ở độ cao {h}° và góc phương vị {A}°, và ta không thấy nó. Vòng tròn ở ngôi sao có một chấm khi nó ở phía đông kinh tuyến trời, ra khỏi trang giấy, và một dấu chéo khi nó ở phía tây."
+checks:
+  # the start values: u = m, on the meridian in the south at h = 90 - phi = 55 degrees, as the still
+  - in: {}
+    out: {h: 55, A: 180, say: meridian}
+  # ex:sky-sirius-now: Sirius at 20:00 on 1 January 2027 in Hanoi, h = 20.27 degrees and A = 118.1 degrees
+  - in: {H: -59.78, d: -16.75, phi: 21.03}
+    out: {h: 20.269887702131886, A: 118.10792783936319, say: above}
+  # the altitude at the meridian in Hanoi: Sirius at 52.22 degrees and Aldebaran at 85.53 degrees
+  - in: {H: 0, d: -16.75, phi: 21.03}
+    out: {h: 52.22, A: 180, say: meridian}
+  - in: {H: 0, d: 16.56, phi: 21.03}
+    out: {h: 85.53, say: meridian}
+  # the two checks of the text: the pole is at h = phi, and a star of the equator at H = 90 degrees is on the
+  # horizon at the west point
+  - in: {H: 40, d: 90, phi: 21.03}
+    out: {h: 21.030000000000005, A: 0, say: above}
+  - in: {H: 90, d: 0, phi: 35}
+    out: {h: 0, A: 270, say: horizon}
+  # ex:sky-time-up: Betelgeuse rises at H = -H0 = -92.87 degrees, 8 degrees north of east (A = 82.06 degrees)
+  - in: {H: -92.87, d: 7.41, phi: 21.03}
+    out: {A: 82.05651181297839, say: horizon}

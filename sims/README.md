@@ -55,3 +55,4 @@ A moving figure of the site can run a simulation in the page (docs/plan/52-webas
 | Bundle | Simulations | Functions |
 | --- | --- | --- |
 | `web/M1` | `M1/orbit` | `phbSim.orbit.period`, `track` and `drift` |
+| `web/A1` | `A1/skychart` | `phbSim.skychart.jd`, `lst`, `sky`, `stars` and `sun` |
