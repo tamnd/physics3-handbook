@@ -1,0 +1,5 @@
+# The labels of figs/A1/a1-01-polaris-distance.py in Vietnamese.
+'year': 'năm'
+'0.62° in 2027': '0,62° năm 2027'
+'0.46° about 2100': '0,46° khoảng năm 2100'
+'A graph of the angle between Polaris and the north celestial pole, in degrees, against the year from 1000 to 3000. The curve falls from 6.2 degrees in 1000 to 0.62 degrees in 2027 and to its least value, 0.46 degrees, about 2100. Then it rises again, to 2.3 degrees in 2500 and 5.0 degrees in 3000.': 'Đồ thị góc giữa Polaris và thiên cực bắc, tính bằng độ, theo năm từ 1000 đến 3000. Đường cong giảm từ 6,2 độ năm 1000 xuống 0,62 độ năm 2027 và đến giá trị nhỏ nhất, 0,46 độ, vào khoảng năm 2100. Rồi nó lại tăng, đến 2,3 độ năm 2500 và 5,0 độ năm 3000.'

@@ -2852,3 +2852,66 @@
   dim: L^2 T^-1
   unit: V/T
   home: E1/07-magnetic-field
+
+# A1 Astronomy
+
+- symbol: h
+  name: altitude of a point on the sky
+  dim: 1
+  unit: rad
+  home: A1/01-the-sky-from-your-window
+- symbol: A
+  name: azimuth of a point on the sky
+  dim: 1
+  unit: rad
+  home: A1/01-the-sky-from-your-window
+- symbol: \phi
+  name: latitude of the observer
+  dim: 1
+  unit: rad
+  home: A1/01-the-sky-from-your-window
+- symbol: \delta
+  name: declination
+  dim: 1
+  unit: rad
+  home: A1/01-the-sky-from-your-window
+- symbol: \alpha
+  name: right ascension
+  dim: 1
+  unit: rad
+  home: A1/01-the-sky-from-your-window
+- symbol: H
+  name: hour angle
+  dim: 1
+  unit: rad
+  home: A1/01-the-sky-from-your-window
+- symbol: \theta_\mathrm{L}
+  name: local sidereal time
+  dim: 1
+  unit: rad
+  home: A1/01-the-sky-from-your-window
+- symbol: \Lambda
+  name: longitude of the observer
+  dim: 1
+  unit: rad
+  home: A1/01-the-sky-from-your-window
+- symbol: T_\mathrm{sid}
+  name: sidereal day
+  dim: T
+  unit: s
+  home: A1/01-the-sky-from-your-window
+- symbol: \varepsilon
+  name: obliquity of the ecliptic
+  dim: 1
+  unit: rad
+  home: A1/01-the-sky-from-your-window
+- symbol: \lambda_\odot
+  name: ecliptic longitude of the Sun
+  dim: 1
+  unit: rad
+  home: A1/01-the-sky-from-your-window
+- symbol: p
+  name: angle of Polaris from the celestial pole
+  dim: 1
+  unit: rad
+  home: A1/01-the-sky-from-your-window

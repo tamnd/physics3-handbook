@@ -1,0 +1,7 @@
+# The labels of figs/A1/a1-01-altaz.py in Vietnamese.
+'N': 'B'
+'S': 'N'
+'E': 'Đ'
+'W': 'T'
+'horizon': 'đường chân trời'
+'A sphere seen from outside, with the observer O at its centre and the horizon as a tilted circle with the points N, E, S and W; the zenith Z is at the top. A star X is in the east-south-east. The great circle from Z down through X meets the horizon at F. The arc from F up to X is the altitude h. The arc along the horizon from N through E to F is the azimuth A, about 115 degrees.': 'Một quả cầu nhìn từ bên ngoài, người quan sát O ở tâm và đường chân trời là một đường tròn nghiêng với các điểm B, Đ, N và T; thiên đỉnh Z ở trên cùng. Một ngôi sao X ở phía đông đông nam. Đường tròn lớn từ Z đi xuống qua X gặp đường chân trời tại F. Cung từ F lên X là độ cao h. Cung dọc đường chân trời từ B qua Đ đến F là góc phương vị A, khoảng 115 độ.'

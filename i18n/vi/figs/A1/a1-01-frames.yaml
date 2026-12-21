@@ -1,0 +1,7 @@
+# The labels of figs/A1/a1-01-frames.py in Vietnamese.
+'S': 'N'
+'N': 'B'
+'Z': 'Z'
+'pole': 'thiên cực'
+'equator': 'xích đạo'
+'The plane of the meridian seen from the east, with the south point S on the left, the north point N on the right and the horizon between them. From the observer O, four unit vectors: s hat to the south, z hat up to the zenith, m hat up to the left at 90 degrees minus phi above the south, toward the celestial equator, and p hat up to the right at phi above the north, toward the pole. The angle from z hat to p hat and the angle from s hat to m hat are both 90 degrees minus phi. The east vector e hat, at O, points out of the page.': 'Mặt phẳng kinh tuyến trời nhìn từ phía đông, điểm nam N ở bên trái, điểm bắc B ở bên phải và đường chân trời ở giữa. Từ người quan sát O có bốn vectơ đơn vị: s mũ về phía nam, z mũ hướng lên thiên đỉnh, m mũ hướng lên bên trái, cao 90 độ trừ phi trên hướng nam, về phía xích đạo trời, và p mũ hướng lên bên phải, cao phi trên hướng bắc, về phía thiên cực. Góc từ z mũ đến p mũ và góc từ s mũ đến m mũ đều bằng 90 độ trừ phi. Vectơ hướng đông e mũ, tại O, hướng ra khỏi trang giấy.'

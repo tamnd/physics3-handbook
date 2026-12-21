@@ -5,3 +5,5 @@ JPL Horizons System, Solar System Dynamics group, Jet Propulsion Laboratory, Cal
 The positions come from the planetary ephemeris DE441: R. S. Park, W. M. Folkner, J. G. Williams and D. H. Boggs, The JPL Planetary and Lunar Ephemerides DE440 and DE441, The Astronomical Journal 161, 105 (2021), doi:10.3847/1538-3881/abd414.
 
 The extract keeps the angles as Horizons prints them with EXTRA_PREC, to 1e-9 degree. The ephemeris is far more precise than the program `skychart` that the extract tests, so the extract is exact for this use.
+
+In the book: `refs/horizons2026.yaml`.

@@ -1,0 +1,12 @@
+# The labels of figs/A1/a1-01-circumpolar.py in Vietnamese.
+'N': 'B'
+'S': 'N'
+'never sets, $\delta > 69^\circ$': 'không lặn, $\delta > 69^\circ$'
+'never rises, $\delta < -69^\circ$': 'không mọc, $\delta < -69^\circ$'
+'horizon': 'đường chân trời'
+'celestial equator': 'xích đạo trời'
+'Kochab': 'Kochab'
+'Betelgeuse': 'Betelgeuse'
+'Canopus': 'Canopus'
+'Acrux': 'Acrux'
+'A circle is the meridian of the sky of Hanoi, seen from the west, with the north point N on the left, the south point S on the right and the zenith Z at the top. The horizon is a thick horizontal line through the centre. The axis runs from the south celestial pole P'' to the north celestial pole P, 21 degrees above N. The daily paths of the stars are straight lines at right angles to the axis, solid above the horizon and dashed below. A shaded cap round P holds the stars with declination above 69 degrees, which never set; Kochab is in it. A shaded cap round P'' holds the stars with declination below minus 69 degrees, which never rise. The paths of Betelgeuse, Canopus and Acrux cross the horizon: Canopus reaches 16 degrees and Acrux 6 degrees above S.': 'Một đường tròn là kinh tuyến trời của bầu trời Hà Nội, nhìn từ phía tây, điểm bắc B ở bên trái, điểm nam N ở bên phải và thiên đỉnh Z ở trên cùng. Đường chân trời là một đường nằm ngang đậm đi qua tâm. Trục đi từ thiên cực nam P'' đến thiên cực bắc P, cao 21 độ trên B. Đường đi hằng ngày của các ngôi sao là những đoạn thẳng vuông góc với trục, nét liền ở trên đường chân trời và nét đứt ở dưới. Một chỏm tô bóng quanh P chứa các ngôi sao có xích vĩ lớn hơn 69 độ, không bao giờ lặn; Kochab nằm trong đó. Một chỏm tô bóng quanh P'' chứa các ngôi sao có xích vĩ nhỏ hơn âm 69 độ, không bao giờ mọc. Đường đi của Betelgeuse, Canopus và Acrux cắt đường chân trời: Canopus lên tới 16 độ và Acrux 6 độ trên N.'

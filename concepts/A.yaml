@@ -9,111 +9,129 @@
   term:
     en: celestial sphere
     vi: thiên cầu
-  home: A1/01-the-sky-from-your-window
+  home: A1/01-the-sky-from-your-window/01-sky-celestial-sphere
   prerequisites: []
 - id: zenith
   term:
     en: zenith
-  home: A1/01-the-sky-from-your-window
+    vi: thiên đỉnh
+  home: A1/01-the-sky-from-your-window/01-sky-celestial-sphere
   prerequisites: [celestial-sphere]
 - id: meridian
   term:
     en: meridian
+    vi: kinh tuyến trời
   forms:
     en: [meridians]
-  home: A1/01-the-sky-from-your-window
+  home: A1/01-the-sky-from-your-window/01-sky-celestial-sphere
   prerequisites: [zenith, celestial-pole]
 - id: celestial-pole
   term:
     en: celestial pole
+    vi: thiên cực
   forms:
     en: [celestial poles]
-  home: A1/01-the-sky-from-your-window
+  home: A1/01-the-sky-from-your-window/01-sky-celestial-sphere
   prerequisites: [celestial-sphere]
 - id: celestial-equator
   term:
     en: celestial equator
-  home: A1/01-the-sky-from-your-window
+    vi: xích đạo trời
+  home: A1/01-the-sky-from-your-window/01-sky-celestial-sphere
   prerequisites: [celestial-pole]
 - id: circumpolar-star
   term:
     en: circumpolar star
+    vi: sao quanh cực
   forms:
     en: [circumpolar stars]
-  home: A1/01-the-sky-from-your-window
+  home: A1/01-the-sky-from-your-window/01-sky-celestial-sphere
   prerequisites: [celestial-pole]
 - id: altitude-and-azimuth
   term:
     en: altitude and azimuth
-  home: A1/01-the-sky-from-your-window
+    vi: độ cao và góc phương vị
+  home: A1/01-the-sky-from-your-window/02-sky-coordinates
   prerequisites: [zenith]
 - id: right-ascension
   term:
     en: right ascension
-  home: A1/01-the-sky-from-your-window
+    vi: xích kinh
+  home: A1/01-the-sky-from-your-window/02-sky-coordinates
   prerequisites: [celestial-equator, equinox]
 - id: declination
   term:
     en: declination
-  home: A1/01-the-sky-from-your-window
+    vi: xích vĩ
+  home: A1/01-the-sky-from-your-window/02-sky-coordinates
   prerequisites: [celestial-equator]
 - id: hour-angle
   term:
     en: hour angle
-  home: A1/01-the-sky-from-your-window
+    vi: góc giờ
+  home: A1/01-the-sky-from-your-window/02-sky-coordinates
   prerequisites: [meridian, right-ascension]
 - id: sidereal-day
   term:
     en: sidereal day
+    vi: ngày sao
   forms:
     en: [sidereal days]
-  home: A1/01-the-sky-from-your-window
+  home: A1/01-the-sky-from-your-window/03-sky-time
   prerequisites: [celestial-sphere]
 - id: solar-day
   term:
     en: solar day
+    vi: ngày mặt trời
   forms:
     en: [solar days]
-  home: A1/01-the-sky-from-your-window
+  home: A1/01-the-sky-from-your-window/03-sky-time
   prerequisites: [sidereal-day]
 - id: sidereal-time
   term:
     en: sidereal time
-  home: A1/01-the-sky-from-your-window
+    vi: giờ sao
+  home: A1/01-the-sky-from-your-window/03-sky-time
   prerequisites: [sidereal-day, right-ascension]
 - id: equation-of-time
   term:
     en: equation of time
-  home: A1/01-the-sky-from-your-window
+    vi: phương trình thời gian
+  home: A1/01-the-sky-from-your-window/03-sky-time
   prerequisites: [solar-day]
 - id: ecliptic
   term:
     en: ecliptic
-  home: A1/01-the-sky-from-your-window
+    vi: hoàng đạo
+  home: A1/01-the-sky-from-your-window/04-sky-sun-year
   prerequisites: [celestial-sphere]
 - id: obliquity-of-the-ecliptic
   term:
     en: obliquity of the ecliptic
-  home: A1/01-the-sky-from-your-window
+    vi: độ nghiêng của hoàng đạo
+  home: A1/01-the-sky-from-your-window/04-sky-sun-year
   prerequisites: [ecliptic, celestial-equator]
 - id: equinox
   term:
     en: equinox
+    vi: điểm phân
   forms:
     en: [equinoxes]
-  home: A1/01-the-sky-from-your-window
+  home: A1/01-the-sky-from-your-window/04-sky-sun-year
   prerequisites: [ecliptic, celestial-equator]
 - id: solstice
   term:
     en: solstice
+    vi: điểm chí
   forms:
     en: [solstices]
-  home: A1/01-the-sky-from-your-window
+  home: A1/01-the-sky-from-your-window/04-sky-sun-year
   prerequisites: [ecliptic]
 - id: precession-of-the-equinoxes
   term:
     en: precession of the equinoxes
-  home: A1/01-the-sky-from-your-window
+    vi: tuế sai
+  home: A1/01-the-sky-from-your-window/05-sky-moving-axis
   prerequisites: [equinox, precession]
 - id: lunar-phase
   term:

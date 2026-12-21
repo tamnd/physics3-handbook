@@ -1,0 +1,12 @@
+# The labels of figs/A1/a1-01-time-zone.py in Vietnamese.
+'mean noon on the clock': 'giờ trưa trung bình trên đồng hồ'
+'meridian of UTC+7': 'kinh tuyến của UTC+7'
+'4 min': '4 phút'
+'$\Lambda\;(\mathrm{^\circ E})$': '$\Lambda\;(^\circ\text{Đ})$'
+'Hanoi': 'Hà Nội'
+'Ho Chi Minh City': 'Thành phố Hồ Chí Minh'
+'Điện Biên Phủ': 'Điện Biên Phủ'
+'Hà Giang': 'Hà Giang'
+'Cà Mau': 'Cà Mau'
+'Đà Nẵng': 'Đà Nẵng'
+'A graph of the clock time of the mean solar noon, from 11:48 to 12:08 in the zone UTC+7, against the longitude, from 103 to 108 degrees east. A straight line falls by 4 minutes for each degree and crosses 12:00 at 105 degrees east, the meridian of the zone. On it lie six places in Vietnam: Điện Biên Phủ at 12:07.9, Hà Giang and Cà Mau near 12:00, Hanoi at 11:56.6, Ho Chi Minh City at 11:53.2 and Đà Nẵng at 11:47.1.': 'Đồ thị giờ trên đồng hồ của trưa Mặt Trời trung bình, từ 11:48 đến 12:08 theo múi giờ UTC+7, theo kinh độ, từ 103 đến 108 độ đông. Một đường thẳng đi xuống 4 phút cho mỗi độ và cắt 12:00 tại 105 độ đông, kinh tuyến của múi giờ. Trên đường có sáu nơi ở Việt Nam: Điện Biên Phủ lúc 12:07,9, Hà Giang và Cà Mau gần 12:00, Hà Nội lúc 11:56,6, Thành phố Hồ Chí Minh lúc 11:53,2 và Đà Nẵng lúc 11:47,1.'
