@@ -17,6 +17,9 @@ symbols:
         meaning: the quality factor of a resonant circuit
       - scope: M2
         meaning: the quality factor of an oscillator
+      # F3 chapter 4, Multiple integrals
+      - scope: F3/04-multiple-integrals
+        meaning: the integral of a Gaussian over the whole line
   - latex: 'e'
     meaning: the elementary charge
     concept: elementary-charge
@@ -41,6 +44,9 @@ symbols:
     local:
       - scope: M2/06-wave-equation
         meaning: the variable x + vt
+      # F3 chapter 4, Multiple integrals
+      - scope: F3/04-multiple-integrals
+        meaning: a scaled coordinate without unit, as y/b
   - latex: 'e_1'
     macro: 'e_1'
     meaning: the apparent charge of a drop from Stokes's law
@@ -60,6 +66,9 @@ symbols:
         meaning: the wave number
       - scope: F3/02-series
         meaning: 'the spring constant of a minimum, $U''''(x_0)$'
+      # F3 chapter 4, Multiple integrals
+      - scope: F3/04-multiple-integrals
+        meaning: the shear factor of a map
   - latex: '\varepsilon_0'
     macro: '\varepsilon_0'
     meaning: the vacuum permittivity
@@ -94,6 +103,9 @@ symbols:
     macro: '\mathrm{d}A'
     meaning: a small patch of a surface, or its area
     volume: E1
+    local:
+      - scope: F3/04-multiple-integrals
+        meaning: the area element
   - latex: '\Omega'
     meaning: the solid angle
     concept: solid-angle
@@ -124,6 +136,10 @@ symbols:
     meaning: the electric potential
     concept: electric-potential
     volume: E1
+    local:
+      # F3 chapter 4, Multiple integrals
+      - scope: F3/04-multiple-integrals
+        meaning: a volume
   - latex: '\Delta V'
     macro: '\Delta V'
     meaning: the potential difference, or voltage, between two points
@@ -157,6 +173,9 @@ symbols:
         meaning: the angle between the velocity, or the wire, and the magnetic field
       - scope: E1/13-em-waves
         meaning: the angle between the field of the light and the axis of a polarizer
+      # F3 chapter 4, Multiple integrals
+      - scope: F3/04-multiple-integrals
+        meaning: the polar angle of spherical coordinates, from the +z axis
   - latex: 'r'
     meaning: a distance from a point
     volume: E1
@@ -169,6 +188,8 @@ symbols:
         meaning: the mass ratio m_\mathrm{d}/M of a tuned mass damper
       - scope: F3/01-vectors-complex
         meaning: the modulus of z
+      - scope: F3/04-multiple-integrals
+        meaning: the distance from the origin, in the plane or in space
   - latex: 'T'
     meaning: a period
     volume: E1
@@ -212,6 +233,9 @@ symbols:
         meaning: the intensity of a wave, the mean power per area
       - scope: M2/07-travelling-waves
         meaning: the intensity of a wave
+      # F3 chapter 4, Multiple integrals
+      - scope: F3/04-multiple-integrals
+        meaning: the moment of inertia of a body
   - latex: '\mathrm{d}\boldsymbol{\ell}'
     macro: '\mathrm{d}\boldsymbol{\ell}'
     meaning: a short piece of wire, in the direction of the current
@@ -256,6 +280,10 @@ symbols:
   - latex: 'H'
     meaning: the horizontal part of the field of the Earth
     volume: E1
+    local:
+      # F3 chapter 4, Multiple integrals
+      - scope: F3/04-multiple-integrals
+        meaning: the depth of the water in a tank
   - latex: '\lambda_\mathrm{m}'
     macro: '\lambda_\mathrm{m}'
     meaning: the magnetic latitude
@@ -281,6 +309,9 @@ symbols:
     local:
       - scope: E1/10-faraday-law
         meaning: the mass of a rod or a loop
+      # F3 chapter 4, Multiple integrals
+      - scope: F3/04-multiple-integrals
+        meaning: the mass of a part of a body
   - latex: '\Gamma'
     macro: '\Gamma'
     meaning: the circulation round a closed curve
@@ -345,6 +376,9 @@ symbols:
         meaning: the latitude
       - scope: F3/03-integrals
         meaning: the mass, or the charge, per unit length
+      # F3 chapter 4, Multiple integrals
+      - scope: F3/04-multiple-integrals
+        meaning: the mass per length of a ring or a wire
   - latex: '\mathbf{k}'
     macro: '\mathbf{k}'
     meaning: the wave vector
@@ -361,6 +395,9 @@ symbols:
         meaning: the drive frequency in units of the natural frequency
       - scope: M2/06-wave-equation
         meaning: the speed given to a struck string
+      # F3 chapter 4, Multiple integrals
+      - scope: F3/04-multiple-integrals
+        meaning: the first coordinate of a change of coordinates
   - latex: '\mathbf{S}'
     macro: '\mathbf{S}'
     meaning: the Poynting vector
@@ -434,6 +471,9 @@ symbols:
         meaning: the distance at which the Lennard-Jones potential is zero
       - scope: F3/03-integrals
         meaning: the standard deviation of a distribution
+      # F3 chapter 4, Multiple integrals
+      - scope: F3/04-multiple-integrals
+        meaning: the mass per area of a plate
   - latex: 'N_\text{p}'
     macro: 'N_\text{p}'
     meaning: the number of turns of the primary coil of a transformer
@@ -474,6 +514,9 @@ symbols:
         meaning: the modal mass of a structure
       - scope: F3/03-integrals
         meaning: the midpoint sum
+      # F3 chapter 4, Multiple integrals
+      - scope: F3/04-multiple-integrals
+        meaning: the mass of a body
   - latex: 'M_{21}'
     macro: 'M_{21}'
     meaning: the mutual inductance of two coils
@@ -541,6 +584,9 @@ symbols:
         meaning: the displacement of a coil along a spring
       - scope: E1/13-em-waves
         meaning: the radius of a grain
+      # F3 chapter 4, Multiple integrals
+      - scope: F3/04-multiple-integrals
+        meaning: the distance from the z axis in cylindrical coordinates
   - latex: 'R_\mathrm{c}'
     macro: 'R_\mathrm{c}'
     meaning: the critical resistance 2\sqrt{L/C}
@@ -631,6 +677,9 @@ symbols:
     local:
       - scope: E1
         meaning: an area
+      # F3 chapter 4, Multiple integrals
+      - scope: F3/04-multiple-integrals
+        meaning: an area
   - latex: '\varphi'
     meaning: the phase constant
     concept: phase-constant
@@ -642,6 +691,9 @@ symbols:
         meaning: the angle through which the coil of a meter turns
       - scope: F3/01-vectors-complex
         meaning: the argument of z
+      # F3 chapter 4, Multiple integrals
+      - scope: F3/04-multiple-integrals
+        meaning: the angle about the z axis in polar, cylindrical and spherical coordinates
   - latex: 'S'
     meaning: the coefficient of the sine term
     volume: M2
@@ -799,12 +851,23 @@ symbols:
     local:
       - scope: F3/01-vectors-complex
         meaning: the length of a vector
+      # F3 chapter 4, Multiple integrals
+      - scope: F3/04-multiple-integrals
+        meaning: the side of a plate, the width of a Gaussian or the semi-major axis of an ellipse
   - latex: 'y'
     meaning: the displacement of a string at a place and a time
     volume: M2
+    local:
+      # F3 chapter 4, Multiple integrals
+      - scope: F3/04-multiple-integrals
+        meaning: the second Cartesian coordinate
   - latex: 'v'
     meaning: the wave speed
     volume: M2
+    local:
+      # F3 chapter 4, Multiple integrals
+      - scope: F3/04-multiple-integrals
+        meaning: the second coordinate of a change of coordinates
   - latex: 'F_\mathrm{T}'
     macro: 'F_\mathrm{T}'
     meaning: the tension of a string
@@ -826,6 +889,9 @@ symbols:
     local:
       - scope: F3/02-series
         meaning: 'the unknown point of the remainder, between 0 and $x$'
+      # F3 chapter 4, Multiple integrals
+      - scope: F3/04-multiple-integrals
+        meaning: a scaled coordinate without unit, as x/a or r/R
   - latex: 'y_0'
     macro: 'y_0'
     meaning: the shape of a string at the start
@@ -842,9 +908,16 @@ symbols:
         meaning: the step of a finite difference
       - scope: F3/03-integrals
         meaning: the step of a numerical rule
+      # F3 chapter 4, Multiple integrals
+      - scope: F3/04-multiple-integrals
+        meaning: the height of a triangle or a cone
   - latex: '\ell'
     meaning: the half-length of the struck part of a string
     volume: M2
+    local:
+      # F3 chapter 4, Multiple integrals
+      - scope: F3/04-multiple-integrals
+        meaning: the side of a square
   - latex: '\tilde{y}'
     macro: '\tilde{y}'
     meaning: the complex amplitude of a wave
@@ -875,6 +948,10 @@ symbols:
   - latex: 'b'
     meaning: the constant of a dashpot at the end of a string
     volume: M2
+    local:
+      # F3 chapter 4, Multiple integrals
+      - scope: F3/04-multiple-integrals
+        meaning: the side of a plate or the semi-minor axis of an ellipse
   # M2 Oscillations and Waves, chapter 4
   - latex: 'x_1'
     macro: 'x_1'
@@ -1092,6 +1169,10 @@ symbols:
     macro: 'z'
     meaning: a complex number
     volume: F3
+    local:
+      # F3 chapter 4, Multiple integrals
+      - scope: F3/04-multiple-integrals
+        meaning: the third Cartesian coordinate, along the axis of a body
   - latex: '\bar{z}'
     macro: '\bar{z}'
     meaning: the conjugate of a complex number
@@ -1108,6 +1189,10 @@ symbols:
   - latex: '\beta'
     meaning: the push of sunlight on a grain over the pull of the Sun
     volume: E1
+    local:
+      # F3 chapter 4, Multiple integrals
+      - scope: F3/04-multiple-integrals
+        meaning: the moment of inertia factor, I over M R squared
   # F3 Mathematical Methods for Physics I, chapter 2
   - latex: 'R_n'
     macro: 'R_n'
@@ -1182,4 +1267,33 @@ symbols:
   - latex: 'v_\text{rms}'
     macro: 'v_\text{rms}'
     meaning: the root mean square speed
+    volume: F3
+  # F3 Mathematical Methods for Physics I, chapter 4
+  - latex: 'J'
+    macro: 'J'
+    meaning: the Jacobian determinant of a change of coordinates
+    volume: F3
+  - latex: 'R'
+    macro: 'R'
+    meaning: the radius of a body
+    volume: F3
+  - latex: 'x'
+    macro: 'x'
+    meaning: the first Cartesian coordinate
+    volume: F3
+  - latex: '\alpha'
+    macro: '\alpha'
+    meaning: the angle of a slope
+    volume: F3
+  - latex: '\mathrm{d}V'
+    macro: '\mathrm{d}V'
+    meaning: a volume element, the volume of a small piece of a body
+    volume: F3
+  - latex: 'a_\mathrm{cm}'
+    macro: 'a_\mathrm{cm}'
+    meaning: the acceleration of the centre of a rolling body
+    volume: F3
+  - latex: 'x_\mathrm{cm}'
+    macro: 'x_\mathrm{cm}'
+    meaning: the x coordinate of the centre of mass
     volume: F3

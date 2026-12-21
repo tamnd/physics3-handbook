@@ -1,0 +1,5 @@
+# The labels of figs/F3/f3-04-disc-rings.py in Vietnamese.
+'length $2\pi r$, width $\mathrm{d}r$': 'chiều dài $2\pi r$, bề rộng $\mathrm{d}r$'
+'half the area': 'một nửa diện tích'
+'outer ring $= 15\times$ inner': 'vành ngoài $= 15\times$ vành trong'
+'A disc of radius R cut into eight rings of equal width, shaded in two alternating light greys. The fifth ring from the centre is highlighted, with a note: length 2 pi r, width d r. A dashed circle a little beyond it, at R over the root of 2, is marked half the area. A note says that the outer ring has 15 times the area of the inner one.': 'Một đĩa bán kính R được cắt thành tám vành có bề rộng bằng nhau, tô xen kẽ hai màu xám nhạt. Vành thứ năm tính từ tâm được làm nổi bật, với một ghi chú: chiều dài 2 pi r, bề rộng d r. Một đường tròn nét đứt nằm ngay bên ngoài nó, ở R chia căn của 2, được ghi là một nửa diện tích. Một ghi chú cho biết vành ngoài cùng có diện tích gấp 15 lần vành trong cùng.'

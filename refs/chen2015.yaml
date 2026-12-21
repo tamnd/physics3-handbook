@@ -1,0 +1,12 @@
+key: chen2015
+type: article
+authors: [Wei Chen, Jian Cheng Li, Jim Ray, Wen Bin Shen, Cheng Li Huang]
+title: Consistent estimates of the dynamic figure parameters of the earth
+journal: Journal of Geodesy
+volume: 89
+number: 2
+pages: 179-188
+year: 2015
+doi: 10.1007/s00190-014-0768-y
+open: false
+note: Estimates the dynamical flattening of the Earth, H = (C - A)/C = 0.0032738, from the precession of its axis, and with J2 from the orbits of satellites the moments of inertia A = 8.0085e37 kg m², B = 8.0087e37 kg m² and C = 8.0349e37 kg m². Chapter 4 of F3 uses C/(M a²) = J2/H = 0.3307 to compare with PREM. The paper went online in 2014, and Crossref gives that year.

@@ -2191,3 +2191,78 @@ entries:
     vi: quy tắc Simpson
     home: F3
     source: university textbooks
+  # F3, chapter 4
+  - en: area element
+    vi: phần tử diện tích
+    home: F3
+    source: university textbooks
+    note: dA, the area of one small piece of a surface in the coordinates that describe it
+  - en: volume element
+    vi: phần tử thể tích
+    home: F3
+    source: university textbooks
+    note: dV, the volume of one small piece of a solid in the coordinates that describe it
+  - en: density profile
+    vi: phân bố khối lượng riêng
+    home: F3
+    source: university textbooks
+    note: the density rho(r) of a body built of spherical shells, as a function of the distance from the centre
+  - en: density
+    vi: khối lượng riêng
+    home: M1
+    source: GDPT 2018
+    note: mass per volume, in kg/m^3; the name of i18n/vi/quantities.yaml
+  - en: moment of inertia factor
+    vi: hệ số mômen quán tính
+    home: F3
+    source: university textbooks
+    note: beta = I/(MR^2), 0.4 for a uniform ball and 0.3307 for the Earth
+  - en: plumb line
+    vi: dây dọi
+    home: F3
+    source: GDPT 2018
+  - en: seismic wave
+    vi: sóng địa chấn
+    home: F3
+    source: university textbooks
+  - en: core of the Earth
+    vi: nhân Trái Đất
+    home: F3
+    source: GDPT 2018
+    note: the term of the geography textbooks; lõi Trái Đất is also in use. Inner core nhân trong, outer core nhân ngoài
+  - en: mantle
+    vi: lớp manti
+    home: F3
+    source: GDPT 2018
+    note: the lower and upper mantle are manti dưới and manti trên; the transition zone is đới chuyển tiếp
+  - en: anomalistic year
+    vi: năm cận điểm
+    home: F3
+    source: university textbooks
+    note: the time from one perihelion of the Earth to the next, 365.2596 days
+  - en: centre of pressure
+    vi: tâm áp lực
+    home: F3
+    source: university textbooks
+    note: the point at which the total force of a fluid on a surface acts
+  - en: coefficient of static friction
+    vi: hệ số ma sát nghỉ
+    home: M1
+    source: GDPT 2018
+  - en: flattening
+    vi: độ dẹt
+    home: M1
+    source: university textbooks
+    note: f = (a − c)/a of an ellipsoid of revolution, 1/298.257223563 for WGS 84
+  - en: principal axis of inertia
+    vi: trục quán tính chính
+    home: M1
+    source: university textbooks
+  - en: tide
+    vi: thủy triều
+    home: M1
+    source: GDPT 2018
+  - en: statistical physics
+    vi: vật lí thống kê
+    home: T1
+    source: university textbooks

@@ -1,0 +1,7 @@
+title: Multiple integrals
+budget: 28
+concepts: [area-element, volume-element, density-profile]
+figures: [f3-04-opening, f3-04-predict, f3-04-plate-element, f3-04-order, f3-04-triangle, f3-04-parabola-limits, f3-04-grid-count, f3-04-polar-element, f3-04-disc-rings, f3-04-half-disc, f3-04-gaussian-volume, f3-04-block-box, f3-04-brine-tank, f3-04-tetrahedron, f3-04-cone-slices, f3-04-cylindrical-element, f3-04-spherical-element, f3-04-ball-shells, f3-04-inertia-bars, f3-04-rolling-race, f3-04-jacobian-cell, f3-04-ellipse-map, f3-04-shear-rotate, f3-04-prem-density, f3-04-prem-mass, f3-04-inertia-factor, f3-04-earth-layers, f3-04-exr-lens, f3-04-exr-sector, f3-04-exr-high-jump, f3-04-exr-hyperbolas, f3-04-exr-shell-potential, f3-04-exr-grid-mc]
+sims: []
+data: [prem]
+sources: [dziewonski1981, petit2010, chen2015, yoder1995, capitaine2003, hirose2013, jacobi1841, cavalieri1635, nima2000, newton1687, euler1765, feynman1963, kleppner2014]

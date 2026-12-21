@@ -101,21 +101,21 @@
     en: area element
   forms:
     en: [area elements]
-  home: F3/04-multiple-integrals
+  home: F3/04-multiple-integrals/01-mul-double
   prerequisites: [mass-element]
 - id: volume-element
   term:
     en: volume element
   forms:
     en: [volume elements]
-  home: F3/04-multiple-integrals
+  home: F3/04-multiple-integrals/03-mul-triple
   prerequisites: [area-element]
 - id: density-profile
   term:
     en: density profile
   forms:
     en: [density profiles]
-  home: F3/04-multiple-integrals
+  home: F3/04-multiple-integrals/06-mul-earth
   prerequisites: [volume-element]
 - id: scalar-field
   term:

@@ -1,0 +1,8 @@
+key: cavalieri1635
+type: book
+authors: [Bonaventura Cavalieri]
+title: Geometria indivisibilibus continuorum nova quadam ratione promota
+publisher: Clemente Ferroni, Bologna
+year: 1635
+open: true
+note: Cavalieri's geometry of indivisibles, in Latin. It states the principle that two solids whose slices at each height have equal areas have equal volumes. Chapter 4 of F3 uses it for the shear, which keeps every area and volume.

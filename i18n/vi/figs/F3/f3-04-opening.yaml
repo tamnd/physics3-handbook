@@ -1,0 +1,10 @@
+# The labels of figs/F3/f3-04-opening.py in Vietnamese.
+'(a)~the race': '(a)~cuộc đua'
+'(b)~where the mass sits': '(b)~khối lượng nằm ở đâu'
+'ring 1.50 m': 'vành 1.50 m'
+'disc 2.00 m': 'đĩa 2.00 m'
+'$t = 1.88$ s': '$t = 1.88$ s'
+'disc': 'đĩa'
+'ring: all at $r = R$': 'vành: tất cả ở $r = R$'
+'mass per $\mathrm{d}r$, in units of $M/R$': 'khối lượng trên $\mathrm{d}r$, theo đơn vị $M/R$'
+'(a) A long, shallow slope of 10 degrees that falls to the right. A dashed circle at the top marks where a disc and a ring of the same radius started together. The disc, shaded, has reached the bottom, 2.00 metres down the slope; the ring, a thick outline, is 1.50 metres down, a quarter of the way behind. A note says t = 1.88 seconds. (b) A graph of the mass in a thin ring of radius r, in units of M over R, against r over R from 0 to 1. For the disc it is a straight line through the origin that rises to 2 at the rim. For the ring an arrow stands at r over R = 1: all of its mass is at the rim.': '(a) Một dốc dài, thoải, nghiêng 10 độ, đi xuống về bên phải. Một đường tròn nét đứt ở đỉnh dốc đánh dấu nơi một đĩa và một vành có cùng bán kính cùng xuất phát. Đĩa, được tô, đã đến chân dốc, cách đỉnh 2,00 mét dọc theo dốc; vành, một đường viền dày, mới đi được 1,50 mét, chậm hơn một phần tư quãng đường. Một ghi chú cho biết t = 1,88 giây. (b) Đồ thị khối lượng trong một vành mỏng bán kính r, theo đơn vị M chia R, theo r chia R từ 0 đến 1. Với đĩa, đó là một đường thẳng qua gốc tọa độ, tăng đến 2 ở mép. Với vành, một mũi tên dựng ở r chia R = 1: toàn bộ khối lượng của nó nằm ở mép.'

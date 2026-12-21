@@ -1,0 +1,12 @@
+# The labels of figs/F3/f3-04-rolling-race.py in Vietnamese.
+'ball': 'quả cầu đặc'
+'disc': 'đĩa tròn'
+'shell': 'vỏ cầu'
+'ring': 'vành tròn'
+'ball, 1.81 s': 'quả cầu đặc, 1.81 s'
+'disc, 1.88 s': 'đĩa tròn, 1.88 s'
+'shell, 1.98 s': 'vỏ cầu, 1.98 s'
+'ring, 2.17 s': 'vành tròn, 2.17 s'
+'(a)~at the arrival of the disc': '(a)~lúc đĩa tới đích'
+'(b)~distance rolled': '(b)~quãng đường lăn được'
+'(a) Four parallel lanes of a slope at 10 degrees, one above the other, each 2.00 m long from a start mark to a dashed finishing line. At t = 1.88 s the ball, a grey disc, has reached the finish on the top lane; the disc, in the accent colour, is just at the finish on the second lane; the thin shell, a thin circle, has rolled 1.80 m; and the ring, a thick circle, 1.50 m. (b) The distance rolled in metres against the time from 0 to 2.3 s: four parabolas from the origin, each ending on the line at 2.00 m. The ball arrives first, at 1.81 s, then the disc at 1.88 s, the shell at 1.98 s and the ring at 2.17 s, each arrival marked with an accent dot.': '(a) Bốn làn song song của một mặt dốc nghiêng 10 độ, làn này trên làn kia, mỗi làn dài 2,00 m từ vạch xuất phát đến một vạch đích nét đứt. Ở t = 1,88 s quả cầu đặc, một hình tròn xám, đã tới đích trên làn trên cùng; đĩa tròn, màu nhấn, vừa tới đích trên làn thứ hai; vỏ cầu mỏng, một đường tròn mảnh, đã lăn được 1,80 m; và vành tròn, một đường tròn đậm, 1,50 m. (b) Quãng đường lăn được tính bằng mét theo thời gian từ 0 đến 2,3 s: bốn parabol từ gốc tọa độ, mỗi đường dừng trên đường thẳng 2,00 m. Quả cầu đặc tới trước, lúc 1,81 s, rồi đến đĩa lúc 1,88 s, vỏ cầu lúc 1,98 s và vành lúc 2,17 s, mỗi lần tới đích được đánh dấu bằng một chấm màu nhấn.'
