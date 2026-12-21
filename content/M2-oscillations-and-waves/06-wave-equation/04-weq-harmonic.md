@@ -39,9 +39,9 @@ The derivation of the wave equation assumed small slopes. For a harmonic wave th
 ::: example ex:weq-shake (A steady shake)
 You move the end of a long rope up and down at \qty{2.0}{Hz} with the amplitude \qty{2.0}{cm}. Waves on the rope move at \qty{4.0}{m/s}. Find the angular frequency, the wavelength, the wave number, the largest speed of a piece of the rope and its largest slope.
 
-*Solution.* The angular frequency is $\omega = 2\pi f = 2\pi \times \qty{2.0}{Hz} = \qty{12.6}{rad/s}$. By @eq:weq-omega-vk the wavelength is $\lambda = v/f = (\qty{4.0}{m/s})/(\qty{2.0}{Hz}) = \qty{2.0}{m}$, and the wave number is $k = 2\pi/\lambda = \qty{3.14}{rad/m}$. The largest speed of a piece is $A\omega = \qty{0.020}{m} \times \qty{12.6}{rad/s} = \qty{0.252}{m/s}$. The largest slope is $Ak = \qty{0.020}{m} \times \qty{3.14}{rad/m} = 0.063$.
+*Solution.* The angular frequency is $\omega = 2\pi f = 2\pi \times \qty{2.0}{Hz} = \qty{12.6}{rad/s}$. By @eq:weq-omega-vk the wavelength is $\lambda = v/f = (\qty{4.0}{m/s})/(\qty{2.0}{Hz}) = \qty{2.0}{m}$, and the wave number is $k = 2\pi/\lambda = \qty{3.14}{rad/m}$. The largest speed of a piece is $A\omega = \qty{0.020}{m} \times 2\pi \times \qty{2.0}{Hz} = \qty{0.251}{m/s}$. The largest slope is $Ak = \qty{0.020}{m} \times \qty{3.14}{rad/m} = 0.063$.
 
-*Check.* The ratio of the largest speed to the largest slope is $(\qty{0.252}{m/s})/0.063 = \qty{4.0}{m/s}$, the wave speed, as $\partial y/\partial t = -v\,\partial y/\partial x$ says. The slope 0.063 is small, so the wave equation holds. The pieces move at a quarter of a metre per second at most, while the wave runs at \qty{4.0}{m/s}: the speed of the wave and the speed of the pieces are different things.
+*Check.* The ratio of the largest speed to the largest slope is $(\qty{0.251}{m/s})/0.063 = \qty{4.0}{m/s}$, the wave speed, as $\partial y/\partial t = -v\,\partial y/\partial x$ says. The slope 0.063 is small, so the wave equation holds. The pieces move at a quarter of a metre per second at most, while the wave runs at \qty{4.0}{m/s}: the speed of the wave and the speed of the pieces are different things.
 :::
 
 ## The complex form

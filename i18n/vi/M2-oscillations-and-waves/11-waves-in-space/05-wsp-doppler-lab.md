@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: một điện thoại trên sợi dây"
 source: content/M2-oscillations-and-waves/11-waves-in-space/05-wsp-doppler-lab.md
-source_hash: "bb770899"
+source_hash: "d7313b87"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
@@ -55,7 +55,7 @@ $$ \sin\theta_\mathrm{c} = \frac{gT^2}{4\pi^2\ell}, \qquad u_\mathrm{circ} = \fr
 | 2 | 14,6 | 4076; 4075; 4073; 4073; 4077 | 3930; 3929; 3928; 3930; 3930 |
 | 3 | 11,9 | 4092; 4093; 4093; 4094; 4093 | 3910; 3914; 3911; 3913; 3911 |
 
-@fig:wsp-lab-spectrogram cho [phổ đồ]{.idx} mà điện thoại B sẽ hiện trong lần đo 2. Mỗi cột là phổ của một đoạn âm ngắn, và dải đậm là âm phát ra. @fig:wsp-lab-trace cho cùng lần đo đó như ứng dụng hiện: một tần số sau mỗi $\qty{0.04}{s}$. Tần số lên xuống một lần trong mỗi vòng. Sự giảm từ $f'_\mathrm{max}$ xuống $f'_\mathrm{min}$ mất $\qty{0.56}{s}$ còn sự tăng mất $\qty{0.89}{s}$. Sau điểm của $f'_\mathrm{max}$, điện thoại đi qua phía gần của đường tròn, nơi đường ngắm quay nhanh. Sau điểm của $f'_\mathrm{min}$, nó đi qua phía xa, nơi đường ngắm quay chậm.
+@fig:wsp-lab-spectrogram cho [phổ đồ]{.idx} mà điện thoại B sẽ hiện trong lần đo 2. Mỗi cột là phổ của một đoạn âm ngắn, và dải đậm là âm phát ra. @fig:wsp-lab-trace cho cùng lần đo đó như ứng dụng hiện: một tần số sau mỗi $\qty{0.04}{s}$. Tần số lên xuống một lần trong mỗi vòng. Trên đường cong của mô hình, sự giảm từ $f'_\mathrm{max}$ xuống $f'_\mathrm{min}$ mất $\qty{0.56}{s}$ còn sự tăng mất $\qty{0.90}{s}$, cộng lại bằng chu kì $T = \qty{1.46}{s}$ của bảng. Sau điểm của $f'_\mathrm{max}$, điện thoại đi qua phía gần của đường tròn, nơi đường ngắm quay nhanh. Sau điểm của $f'_\mathrm{min}$, nó đi qua phía xa, nơi đường ngắm quay chậm.
 
 ::: figure fig:wsp-lab-spectrogram {fig=m2-11-lab-spectrogram width=1.0}
 Phổ đồ của lần đo 2, tính từ một âm mô phỏng, không phải ghi âm thật. Càng đậm càng to, theo các bậc 6 dB. Các đường nét đứt là tần số lớn nhất và nhỏ nhất của mô hình và âm $f$. Dải rộng vì mỗi cột dùng $\qty{0.128}{s}$ âm.

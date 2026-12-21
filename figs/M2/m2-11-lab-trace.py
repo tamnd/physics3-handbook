@@ -2,9 +2,9 @@
 readings of lab:wsp-doppler-swing: one value each 0.04 s with a random error of 1.5 Hz (_m2_11f.app_trace), computed,
 not recorded. The curve is the model with the speed u_D = 6.18 m/s that the shift gives and the period 1.46 s from
 the count: the phone on a circle of radius u_D T/(2 pi), the recording phone 4.0 m from the axis, with the delay of
-the sound. The falls (0.56 s) are faster than the rises (0.89 s): from the largest to the smallest frequency the
-phone passes the near side of the circle, where the line of sight turns fast, and from the smallest to the largest
-the far side."""
+the sound. On this curve the falls (0.56 s) are faster than the rises (0.90 s), one period of 1.46 s in all: from
+the largest to the smallest frequency the phone passes the near side of the circle, where the line of sight turns
+fast, and from the smallest to the largest the far side."""
 
 import math
 
@@ -43,7 +43,7 @@ def trace(c):
     c.label(f(t1 + T / 2, 4088), "T", pos="above", gap=2)
     assert abs(t1 - 0.26) < 0.02
     tt = np.linspace(0, 3, 30001)
-    fh, _ = heard(RUN["T"], tt, phase=PHASE)
+    fh, _ = heard(T, tt, r=r, phase=PHASE)
     d = np.diff(np.sign(np.diff(fh)))
     tmax, tmin = tt[np.where(d < 0)[0] + 1], tt[np.where(d > 0)[0] + 1]
-    assert abs(tmin[0] - tmax[0] - 0.56) < 0.01 and abs(tmax[1] - tmin[0] - 0.89) < 0.01
+    assert abs(tmin[0] - tmax[0] - 0.56) < 0.005 and abs(tmax[1] - tmin[0] - 0.90) < 0.005
