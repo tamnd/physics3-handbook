@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.48pt" height="111.67pt" viewBox="0 0 366.48 111.67">
 <!-- figure e1-05-shapes from figs/E1/e1-05-shapes.py, function shapes; fig:cap-shapes -->
-<metadata id="m3-figure">{"name": "e1-05-shapes", "source": "figs/E1/e1-05-shapes.py", "function": "shapes", "labels": ["fig:cap-shapes"], "sha256": "d29411dbfe8dc4f846170037d14013385f135f221edaeec4354b799625d171e5", "alt": "Three drawings. Left: two horizontal plates, the upper one with plus signs and the lower one with minus signs, arrows of the field pointing down between them, the gap d and the area A marked. Middle: a sphere with plus signs and its radius R. Right: the end of a coaxial cable, a small tinted disc, the wire, at the centre of a ring, the tube, with minus signs on the inner side of the ring. Arrows of the field point out from the disc to the ring. Two radius lines mark the radius a of the disc and the radius b of the ring."}</metadata>
+<metadata id="m3-figure">{"name": "e1-05-shapes", "source": "figs/E1/e1-05-shapes.py", "function": "shapes", "labels": ["fig:cap-shapes"], "sha256": "6e3aa096026fb6175f12c56f7efdba517cf4d8da7dfb2961aaad74ff665cec53", "alt": "Three drawings. Left: two horizontal plates, the upper one with plus signs and the lower one with minus signs, arrows of the field pointing down between them, the gap d and the area A marked. Middle: a sphere with plus signs and its radius R. Right: the end of a coaxial cable, a small tinted disc, the wire, at the centre of a ring, the tube, with minus signs on the inner side of the ring. Arrows of the field point out from the disc to the ring. Two radius lines mark the radius a of the disc and the radius b of the ring."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -174,6 +174,6 @@
 <use xlink:href="#glyph-1-3" x="318.007" y="62.284"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-4" x="281.498" y="55.284"/>
+<use xlink:href="#glyph-1-4" x="281.486" y="52.288"/>
 </g>
 </svg>

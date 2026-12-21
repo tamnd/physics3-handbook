@@ -1,7 +1,7 @@
 # The labels of figs/E1/e1-05-energy-density.py in Vietnamese.
 'wire': 'dây'
 'tube': 'ống'
-'part inside r': 'phần bên trong r'
+'part inside $r$': 'phần bên trong $r$'
 '$0.45$': '$0{,}45$'
 '$0.81$': '$0{,}81$'
 '$1.47$': '$1{,}47$'

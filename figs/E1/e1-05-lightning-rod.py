@@ -68,5 +68,5 @@ def lightning_rod(c):
     for x in np.linspace(-1.4, 1.4, 11):
         c.label((x, BOX[3] + 0.2), "-", pos="center", gap=0)
     c.path([(BOX[0], BOX[3] + 0.08), (BOX[1], BOX[3] + 0.08)], color="muted", width=0.6)
-    c.text((BOX[1] - 0.05, BOX[3] + 0.33), "cloud", pos="left")
+    c.text((BOX[1] - 0.05, BOX[3] + 0.42), "cloud", pos="left")
     c.text((0.07, 0.12), "rod", pos="right")

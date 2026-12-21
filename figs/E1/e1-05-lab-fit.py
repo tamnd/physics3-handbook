@@ -21,5 +21,5 @@ def lab_fit(c):
     f.fit_line(fit, 0, 44, color="accent")
     f.errorbars(X, C_PF, yerr=DC_PF)
     f.point(0, fit.intercept, color="accent", hollow=True)
-    c.label(f(0, fit.intercept), r"C_\mathrm{s}", pos="left", color="accent")
+    c.label(f(0, fit.intercept), r"C_\mathrm{s}", pos="above left", color="accent")
     c.label(f(30, fit(30)), r"\text{slope} = \varepsilon_0", pos="below right", color="accent")

@@ -28,11 +28,11 @@ If you did the lab, use your own readings. The readings below are simulated. We 
 | $N$ | 10 | 15 | 20 | 30 | 40 |
 | --- | --- | --- | --- | --- | --- |
 | $d$ (mm) | 1.0 | 1.5 | 2.0 | 3.0 | 4.0 |
-| $A/d$ (m) | 40.0 | 26.7 | 20.0 | 13.3 | 10.0 |
+| $A/d$ (m) | 40.00 | 26.67 | 20.00 | 13.33 | 10.00 |
 | $C$ (pF) | 371 | 251 | 198 | 142 | 108 |
 | $\delta C$ (pF) | 17.6 | 7.8 | 4.6 | 2.3 | 1.5 |
 
-The error $\delta C$ of each point comes from the error of \qty{0.05}{mm} in its gap: $\delta C/C = \delta d/d$ for the part $\varepsilon_0 A/d$, with the reading error of \qty{1}{pF} added in quadrature. A gap of \qty{1.0}{mm} has an error of 5 %, a gap of \qty{4.0}{mm} only 1.2 %. So the points at small $A/d$ count more. Fit the line $C = \varepsilon_0 (A/d) + C_\mathrm{s}$ by [least squares]{.idx} with the weights $1/\delta C^2$ (math3:P2, Chapter 10). For these readings,
+The error $\delta C$ of each point comes from the error of \qty{0.05}{mm} in its gap: $\delta C/C = \delta d/d$ for the part $\varepsilon_0 A/d$, which is the reading less the stray capacitance of about \qty{20}{pF}. The reading error of \qty{1}{pF} is added to it in quadrature. A gap of \qty{1.0}{mm} has an error of 5 %, a gap of \qty{4.0}{mm} only 1.2 %. So the points at small $A/d$ count more. Fit the line $C = \varepsilon_0 (A/d) + C_\mathrm{s}$ by [least squares]{.idx} with the weights $1/\delta C^2$ (math3:P2, Chapter 10). For these readings,
 $$ \text{slope} = \qty{8.88(30)e-12}{F/m} , \qquad C_\mathrm{s} = \qty{20(4)}{pF} , $$
 and $\chi^2 = 3.3$ for 3 degrees of freedom, so the scatter is the size that the error bars predict (@fig:cap-lab-fit, @fig:cap-lab-residuals). The intercept $C_\mathrm{s}$ is the [stray capacitance]{.idx} of the meter, the leads and the edges, and it agrees with the about \qty{21}{pF} that we put in.
 
@@ -44,7 +44,7 @@ The set-up, to scale in the side view, except the gap, which is drawn ten times 
 The simulated readings of the lab, $C$ against $A/d$, with their error bars, and the weighted least-squares line. Its slope is $\varepsilon_0 = \qty{8.88e-12}{F/m}$. The line meets the axis $A/d = 0$ at the stray capacitance $C_\mathrm{s} = \qty{20}{pF}$.
 :::
 
-The slope has one more error that the scatter cannot show. Each gap is $Nt$, so an error in $t$ shifts all the points of the plot by the same factor, and the line stays straight. The ream is $\qty{50}{mm}$ thick to within about \qty{1}{mm}, an error of 2 % in $t$ and so in the slope. The sides of the foil, \qty{200}{mm} to within \qty{1}{mm}, give 0.7 % more. These errors are the same for all points, so they add to the error of the fit, 3.3 %, in quadrature, not to the error of each point. The result is
+The slope has one more error that the scatter cannot show. Each gap is $Nt$, so an error in $t$ shifts all the points of the plot by the same factor, and the line stays straight. The ream is $\qty{50}{mm}$ thick to within about \qty{1}{mm}, an error of 2 % in $t$ and so in the slope. The sides of the foil, \qty{200}{mm} to within \qty{1}{mm}, give 0.7 % more. These errors are the same for all points, so they add to the error of the fit, 3.4 %, in quadrature, not to the error of each point. The result is
 $$ \varepsilon_0 = \qty{8.9(4)e-12}{F/m} , $$
 with an error of 4 %. It agrees with the [CODATA]{.idx} value $\const{epsilon_0}$ within its error.
 
@@ -53,8 +53,8 @@ The residuals of the fit: each reading minus the line, with its error bar. The p
 :::
 
 Now the paper. With 20 sheets in the gap, the simulated reading is \qty{498}{pF}. Take away the stray capacitance and divide by the value of the fitted line for air at the same gap, $\qty{8.88}{pF/m} \times \qty{20.0}{m} = \qty{177.6}{pF}$:
-$$ \kappa = \frac{\qty{498}{pF} - \qty{20}{pF}}{\qty{177.6}{pF}} = 2.69 \pm 0.09 . $$
-The thickness $t$ and the area $A$ cancel in this ratio, so its error comes from the fit only. [Paper]{.idx key="paper" sub="dielectric constant of"} is a mesh of cellulose fibres with air between them, and it takes up water from the air. So $\kappa$ of paper depends on the paper and on the day, and your value may differ from this one. Chapter 12 uses your value of $\varepsilon_0$, with the value of $\mu_0$ from Chapter 8, to compute the speed of light.
+$$ \kappa = \frac{\qty{498}{pF} - \qty{20}{pF}}{\qty{177.6}{pF}} = 2.69 \pm 0.07 . $$
+The thickness $t$ and the area $A$ cancel in this ratio, so its error comes from the fit only. The errors of the slope and the intercept are linked (a steeper line meets the axis lower), so they partly cancel in $\kappa$. [Paper]{.idx key="paper" sub="dielectric constant of"} is a mesh of cellulose fibres with air between them, and it takes up water from the air. So $\kappa$ of paper depends on the paper and on the day, and your value may differ from this one. Chapter 12 uses your value of $\varepsilon_0$, with the value of $\mu_0$ from Chapter 8, to compute the speed of light.
 
 ::: check chk:cap-epsilon0-lab
 1. Why does the stray capacitance change the intercept and not the slope?

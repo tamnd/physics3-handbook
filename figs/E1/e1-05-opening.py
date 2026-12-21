@@ -14,7 +14,7 @@ ALT = ("Two drawings side by side. Left: a circuit. A 1.5 volt cell feeds a box 
 
 @figure("e1-05-opening", size=(FULL, 1.75), alt=ALT)
 def opening(c):
-    c.view(-0.4, 10.9, -0.2, 2.5)
+    c.view(-0.4, 11.6, -0.2, 2.5)
     top, bot = 1.7, 0.5
     # the cell and the step-up circuit
     ph.battery(c, (0.3, bot), (0.3, top), label=r"1.5\,\mathrm{V}", side=1)

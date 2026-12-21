@@ -1,7 +1,7 @@
 ---
 title: Điện môi
 source: content/E1-electricity-and-magnetism/05-capacitors/06-cap-dielectrics.md
-source_hash: "4a9eb9de"
+source_hash: "e133fd39"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ Một **phân tử phân cực**, như phân tử nước, có sẵn một môme
 :::
 
 ::: estimate est:cap-alignment (Điện trường làm các phân tử nước thẳng hàng đến mức nào)
-Để quay một phân tử nước từ vị trí vuông góc với điện trường sang vị trí dọc theo điện trường cần năng lượng $pE$ (@eq:efl-dipole-energy). Trong điện trường \qty{1e6}{V/m}, năng lượng này là $\qty{6.2e-30}{C m} \times \qty{1e6}{V/m} = \qty{6.2e-24}{J}$. Năng lượng của chuyển động nhiệt ở nhiệt độ phòng có bậc độ lớn $k_\mathrm{B}T = \const[3]{k_B} \times \qty{293}{K} = \qty{4.0e-21}{J}$, lớn hơn khoảng 650 lần. Vì thế ngay cả một điện trường bằng một phần ba điện trường đánh thủng của không khí cũng chỉ làm các phân tử quay đi một chút, và mômen trung bình dọc theo điện trường chỉ là một phần nhỏ của $p$. Mômen trung bình này tăng tỉ lệ với $E$, và giảm khi nhiệt độ tăng.
+Khi một phân tử nước quay từ vị trí vuông góc với điện trường sang vị trí dọc theo điện trường, năng lượng của nó giảm một lượng $pE$ (@eq:efl-dipole-energy). Trong điện trường \qty{1e6}{V/m}, năng lượng này là $\qty{6.2e-30}{C m} \times \qty{1e6}{V/m} = \qty{6.2e-24}{J}$. Năng lượng của chuyển động nhiệt ở nhiệt độ phòng có bậc độ lớn $k_\mathrm{B}T = \const[3]{k_B} \times \qty{293}{K} = \qty{4.0e-21}{J}$, lớn hơn khoảng 650 lần. Vì thế ngay cả một điện trường bằng một phần ba điện trường đánh thủng của không khí cũng chỉ làm các phân tử quay về phía điện trường một chút, và mômen trung bình dọc theo điện trường chỉ là một phần nhỏ của $p$. Mômen trung bình này tăng tỉ lệ với $E$, và giảm khi nhiệt độ tăng.
 :::
 
 Cả hai loại phân tử đều cho một mômen lưỡng cực dọc theo $\mathbf{E}$ tỉ lệ với $E$. Một phân tử phân cực cho mômen lớn hơn nhiều so với một phân tử không phân cực. @fig:cap-kappa-liquids cho thấy điều này trong số liệu. Ba chất lỏng có phân tử không phân cực có $\kappa$ gần 2. Các chất lỏng có phân tử phân cực có $\kappa$ từ 5,6 đến 79. Ảnh hưởng của chuyển động nhiệt cũng thấy được. Từ 20 °C đến 25 °C, $\kappa$ của nước giảm từ 80,37 xuống 78,54, tức là 2,3 %, còn $\kappa$ của benzen chỉ giảm từ 2,284 xuống 2,274, tức là 0,4 % [@maryott1951].
@@ -79,7 +79,7 @@ Một tấm có $\kappa = 3$ lấp hai phần ba khe. (a) Các điện tích t�
 ::: example ex:cap-glass (Điện trường và điện tích liên kết trong một tấm thủy tinh)
 Hai bản cách nhau \qty{3.0}{mm} mang $\pm\qty{5.0}{µC/m^2}$. Một tấm thủy tinh có $\kappa = 6{,}0$ và bề dày \qty{2.0}{mm} nằm trên bản dưới. Tìm điện trường trong không khí và trong thủy tinh, điện tích liên kết và hiệu điện thế. Tấm thủy tinh làm điện dung tăng bao nhiêu lần?
 
-Trong không khí, $E_0 = \sigma/\varepsilon_0 = \qty{5.0e-6}{C/m^2}/\const[4]{epsilon_0} = \qty{5.65e5}{V/m}$. Trong thủy tinh, $E = E_0/\kappa = \qty{9.41e4}{V/m}$. Điện tích liên kết là $\sigma_\mathrm{b} = \varepsilon_0(\kappa - 1)E = (1 - 1/\kappa)\sigma = \qty{4.17}{µC/m^2}$, nên thủy tinh triệt tiêu năm phần sáu điện tích tự do. Hiệu điện thế là $V = E_0 \times \qty{1.0}{mm} + E \times \qty{2.0}{mm} = \qty{565}{V} + \qty{188}{V} = \qty{753}{V}$. Khi không có tấm thủy tinh, nó sẽ là $E_0 \times \qty{3.0}{mm} = \qty{1694}{V}$. Điện tích không đổi, nên điện dung tăng $1694/753 = 2{,}25$ lần.
+Trong không khí, $E_0 = \sigma/\varepsilon_0 = \qty{5.0e-6}{C/m^2}/\const[4]{epsilon_0} = \qty{5.647e5}{V/m}$. Trong thủy tinh, $E = E_0/\kappa = \qty{9.41e4}{V/m}$. Điện tích liên kết là $\sigma_\mathrm{b} = \varepsilon_0(\kappa - 1)E = (1 - 1/\kappa)\sigma = \qty{4.17}{µC/m^2}$, nên thủy tinh triệt tiêu năm phần sáu điện tích tự do. Hiệu điện thế là $V = E_0 \times \qty{1.0}{mm} + E \times \qty{2.0}{mm} = \qty{565}{V} + \qty{188}{V} = \qty{753}{V}$. Khi không có tấm thủy tinh, nó sẽ là $E_0 \times \qty{3.0}{mm} = \qty{1694}{V}$. Điện tích không đổi, nên điện dung tăng $1694/753 = 2{,}25$ lần.
 :::
 
 Ví dụ trên là trường hợp hai lớp ghép nối tiếp. Một lớp có bề dày $d_i$ và hằng số điện môi $\kappa_i$ có hiệu điện thế $Ed_i = \sigma d_i/(\kappa_i\varepsilon_0)$, và hiệu điện thế của các lớp cộng lại. Vậy
@@ -94,7 +94,7 @@ Theo @eq:cap-layers với $d_1 = d_2 = d/2$, $C = \varepsilon_0 A/(d/2 + d/4{,}6
 
 ## Vectơ cảm ứng điện
 
-Trong điện môi, hai loại điện tích tạo ra điện trường: điện tích tự do, mà ta đặt lên các vật dẫn và đo được, và điện tích liên kết, phụ thuộc vào chính điện trường. Định luật Gauss tính cả hai: $\oint \varepsilon_0\mathbf{E}\cdot\hat{\mathbf{n}}\,\mathrm{d}A = q_\text{free} + q_\text{b}$. Điện tích liên kết bên trong một mặt kín là điện tích mà sự phân cực đã đẩy ra ngoài qua mặt đó, $q_\text{b} = -\oint\mathbf{P}\cdot\hat{\mathbf{n}}\,\mathrm{d}A$, nên
+Trong điện môi, hai loại điện tích tạo ra điện trường: điện tích tự do, mà ta đặt lên các vật dẫn và đo được, và điện tích liên kết, phụ thuộc vào chính điện trường. Định luật Gauss tính cả hai: $\oint \varepsilon_0\mathbf{E}\cdot\hat{\mathbf{n}}\,\mathrm{d}A = q_\text{free} + q_\text{b}$. Sự phân cực đẩy điện tích $\oint\mathbf{P}\cdot\hat{\mathbf{n}}\,\mathrm{d}A$ ra ngoài qua một mặt kín. Vì vậy điện tích liên kết còn lại bên trong là $q_\text{b} = -\oint\mathbf{P}\cdot\hat{\mathbf{n}}\,\mathrm{d}A$.
 
 ::: definition def:cap-displacement (Vectơ cảm ứng điện)
 **Vectơ cảm ứng điện** là
@@ -110,11 +110,11 @@ Các đường sức của $\mathbf{D}$ chỉ bắt đầu và kết thúc trên
 Cùng tấm điện môi đó, với $\kappa = 3$, giữa hai bản tích điện. (a) Các đường của $\mathbf{D}$ chạy từ bản này sang bản kia, với cùng mật độ trong không khí và trong tấm. (b) Các đường của $\mathbf{E}$: cứ ba đường thì một đường đi qua tấm, hai đường còn lại kết thúc trên điện tích liên kết của nó. (c) Các đường của $\mathbf{P}$ chỉ có trong tấm, cứ ba đường của $\mathbf{D}$ thì có hai đường của $\mathbf{P}$, và chúng chạy từ mặt $-\sigma_\mathrm{b}$ đến mặt $+\sigma_\mathrm{b}$.
 :::
 
-Năng lượng của một tụ điện có điện môi là $\tfrac12 CV^2$ với $C$ lớn hơn. Tính trên một đơn vị thể tích điện môi, năng lượng này là $\tfrac12\kappa\varepsilon_0E^2 = \tfrac12 DE$. Một tấm điện môi đặt gần mép một tụ điện đã tích điện bị kéo vào trong. Khi điện tích không đổi, năng lượng $Q^2/(2C)$ giảm khi tấm đi vào và $C$ tăng, nên tấm chuyển động theo chiều làm giảm năng lượng. Lực này đến từ điện trường ở mép các bản, điện trường tác dụng lên các điện tích liên kết của tấm.
+Năng lượng của một tụ điện có điện môi là $\tfrac12 CV^2$ với $C$ lớn hơn. Tính trên một đơn vị thể tích điện môi, năng lượng này là $\tfrac12\kappa\varepsilon_0E^2 = \tfrac12 DE$. Một tấm điện môi đặt gần mép một tụ điện đã tích điện bị kéo vào trong. Khi điện tích không đổi, năng lượng $Q^2/(2C)$ giảm khi tấm đi vào và $C$ tăng, nên tấm chuyển động theo chiều làm giảm năng lượng. Khi nguồn điện vẫn nối, tấm cũng bị kéo vào: lực chỉ phụ thuộc vào các điện tích và điện trường tại thời điểm đó, và nguồn điện cung cấp năng lượng gấp đôi phần năng lượng mà tụ nhận thêm. Lực này đến từ điện trường ở mép các bản, điện trường tác dụng lên các điện tích liên kết của tấm.
 
 ## Sự đánh thủng
 
-Một điện môi chỉ cách điện khi điện trường chưa vượt quá một giá trị, gọi là **độ bền điện** của nó. Vượt quá giá trị đó, một tia lửa điện xuyên qua chất. Trong chất khí, số ít electron tự do nhận đủ năng lượng giữa hai lần va chạm để giải phóng thêm các electron khác. Với không khí, giá trị này vào khoảng \qty{3e6}{V/m}, chính là $E_\mathrm{b}$ của @eq:pot-sphere-limit, và không khí tự phục hồi sau tia lửa. Chất rắn thì giữ lại hư hỏng. Vì thế trên vỏ mỗi tụ điện có ghi [hiệu điện thế định mức]{.idx key="tụ điện!hiệu điện thế định mức của"}, thấp hơn hiệu điện thế làm lớp màng của nó bị đánh thủng. Một [tụ hóa]{.idx} nối ngược cực cũng có thể bị hỏng.
+Một điện môi chỉ cách điện khi điện trường chưa vượt quá một giá trị, gọi là **độ bền điện** của nó. Vượt quá giá trị đó, một tia lửa điện xuyên qua chất. Trong chất khí, số ít electron tự do nhận đủ năng lượng giữa hai lần va chạm để giải phóng thêm các electron khác. Với không khí khô ở mực nước biển và khe rộng từ một xentimét trở lên, giá trị này vào khoảng \qty{3e6}{V/m}, chính là $E_\mathrm{b}$ của @eq:pot-sphere-limit; một khe hẹp hơn chịu được điện trường lớn hơn một chút. Không khí tự phục hồi sau tia lửa. Chất rắn thì giữ lại hư hỏng. Vì thế trên vỏ mỗi tụ điện có ghi [hiệu điện thế định mức]{.idx key="tụ điện!hiệu điện thế định mức của"}, thấp hơn hiệu điện thế làm lớp màng của nó bị đánh thủng. Một [tụ hóa]{.idx} nối ngược cực cũng có thể bị hỏng.
 
 @est:pot-storm-energy đã cho thấy điện trường của không khí ở ngưỡng đánh thủng chứa nhiều nhất khoảng \qty{40}{J/m^3}. Một màng chất rắn thường chịu được điện trường lớn hơn nhiều lần so với không khí, và cho phép hai bản đặt gần nhau hơn. Một điện môi chứa $\tfrac12\kappa\varepsilon_0E^2$ trên một đơn vị thể tích, nên một màng vừa có $\kappa$ lớn vừa có độ bền điện lớn sẽ tích trữ được nhiều năng lượng nhất trong một thể tích cho trước.
 

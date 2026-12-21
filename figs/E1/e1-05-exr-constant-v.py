@@ -1,7 +1,7 @@
 """E1, Chapter 5, fig:cap-exr-constant-v. Two plates joined to a battery V, first at the gap d, then pulled apart to
 the gap 2d with the battery still joined; an arrow from the first circuit to the second."""
 
-from phb.figlib import WIDE, figure
+from phb.figlib import FULL, figure
 from phb.figlib import physics as ph
 
 ALT = ("Two circuits side by side. Left: a battery V joined to two horizontal plates a gap d apart. Right: the same "
@@ -19,10 +19,10 @@ def _circuit(c, x0, gap, pulled):
     ph.wire(c, [(x0, -0.1), (x0, -0.35), (xm, -0.35), (xm, 0)])
     ph.dimension(c, (xb, 0), (xb, gap), "2d" if pulled else "d", offset=-0.25)
     if pulled:
-        ph.force(c, (xa + 0.2, gap), (0, 0.45), label=None, color="muted")
+        ph.force(c, (xb - 0.25, gap), (0, 0.45), label=None, color="muted")
 
 
-@figure("e1-05-exr-constant-v", size=(WIDE, 1.9), alt=ALT)
+@figure("e1-05-exr-constant-v", size=(0.6 * FULL, 1.4), alt=ALT)
 def exr_constant_v(c):
     c.view(-0.6, 7.2, -0.6, 2.6)
     _circuit(c, 0.0, 0.8, False)

@@ -55,4 +55,5 @@ def shapes(c):
     c.segment(ctr, ctr + np.array([b, 0.0]), color="ink", width=0.6)
     c.label(ctr + np.array([0.62 * b, 0.0]), "b", pos="below", gap=1)
     c.segment(ctr, ctr + np.array([-a, 0.0]), color="ink", width=0.6)
-    c.label(ctr + np.array([-a, 0.0]), "a", pos="left", gap=2)
+    t = 2 * math.pi * 15 / 32                # between the arrows at 146 and 191 degrees
+    c.label(ctr + 0.33 * np.array([math.cos(t), math.sin(t)]), "a", pos="center")

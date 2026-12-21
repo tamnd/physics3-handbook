@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="287.55pt" height="164.51pt" viewBox="0 0 287.55 164.51">
 <!-- figure e1-05-lab-fit from figs/E1/e1-05-lab-fit.py, function lab_fit; fig:cap-lab-fit -->
-<metadata id="m3-figure">{"name": "e1-05-lab-fit", "source": "figs/E1/e1-05-lab-fit.py", "function": "lab_fit", "labels": ["fig:cap-lab-fit"], "sha256": "84eb3130f465b93cb6fa59c75fd7de54cf6c58ee7cbfe768e5dce13c55d768cd", "alt": "A graph of the capacitance C in picofarads against A over d in metres, from 0 to 45. Five points with error bars, at 10, 13.3, 20, 26.7 and 40 metres, lie on a straight line from 20 picofarads at A over d equal to zero up to about 375 picofarads at 40 metres. The error bars grow toward the small gaps. The line has the slope epsilon zero."}</metadata>
+<metadata id="m3-figure">{"name": "e1-05-lab-fit", "source": "figs/E1/e1-05-lab-fit.py", "function": "lab_fit", "labels": ["fig:cap-lab-fit"], "sha256": "4c659bd12d573c0c8b47f576b03033df8037e0b9f40686778cf97c45e6b8df44", "alt": "A graph of the capacitance C in picofarads against A over d in metres, from 0 to 45. Five points with error bars, at 10, 13.3, 20, 26.7 and 40 metres, lie on a straight line from 20 picofarads at A over d equal to zero up to about 375 picofarads at 40 metres. The error bars grow toward the small gaps. The line has the slope epsilon zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -197,10 +197,10 @@
 <use xlink:href="#glyph-1-4" x="44.892" y="10.002"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-1-5" x="7.45" y="146.945"/>
+<use xlink:href="#glyph-1-5" x="8.071" y="139.792"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-3-0" x="12.34" y="148.822"/>
+<use xlink:href="#glyph-3-0" x="12.961" y="141.67"/>
 </g>
 <g fill="#a1381b">
 <use xlink:href="#glyph-2-3" x="166.634" y="71.006"/>

@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/E1-electricity-and-magnetism/05-capacitors/notes.md
-source_hash: "487ea0c5"
+source_hash: "1d9d3e71"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Faraday đặt tên cho các khái niệm của @sec:cap-dielectrics. Trong bài
 
 Màn hình của một chiếc điện thoại có một lưới các vật dẫn trong suốt dưới lớp kính, tức là một lưới các tụ điện nhỏ. Ngón tay là một vật dẫn nối với một cơ thể lớn, và nó làm thay đổi điện dung của các tụ điện gần nhất của lưới. Một mạch điện đo mỗi điện dung nhiều lần trong một giây và tìm ra vị trí của ngón tay. Mỗi bit trong bộ nhớ chính của máy tính là một điện tích trên một tụ điện cỡ vài femtôfara. Điện tích rò rỉ dần, nên bộ nhớ đọc và ghi lại mỗi bit sau mỗi vài chục mili giây. Một cáp đồng trục truyền tín hiệu của một ăngten hay một mạng máy tính, với điện dung và độ tự cảm trên mỗi mét quyết định cách nó truyền các tín hiệu nhanh. Các bộ lọc trong ống khói của nhà máy điện đặt một hiệu điện thế cao lên các dây mảnh: điện trường mạnh tại các dây làm bụi tích điện, và điện trường đưa bụi đến các tấm nối đất.
 
-Siêu tụ điện có hai điện cực bằng cacbon, với diện tích mặt trong hơn \qty{1000}{m^2} cho mỗi gam, đặt trong một chất lỏng chứa ion. Các ion tụ lại thành một lớp dày khoảng một nanômét ở mỗi điện cực. Điều này cho hàng chục fara trong một hộp nhỏ cỡ ngón tay, như trong @exr:cap-supercap, nhưng chỉ ở vài vôn, vì chất lỏng bị đánh thủng ở hiệu điện thế cao hơn. Xe buýt và cần cẩu dùng chúng để giữ năng lượng hãm phanh trong vài giây.
+Siêu tụ điện có hai điện cực bằng cacbon, với diện tích mặt trong hơn \qty{1000}{m^2} cho mỗi gam, đặt trong một chất lỏng chứa ion. Các ion tụ lại thành một lớp dày khoảng một nanômét ở mỗi điện cực. Điều này cho mười fara hoặc hơn trong một hộp nhỏ cỡ ngón tay, như trong @exr:cap-supercap, nhưng chỉ ở vài vôn, vì chất lỏng bị đánh thủng ở hiệu điện thế cao hơn. Xe buýt và cần cẩu dùng chúng để giữ năng lượng hãm phanh trong vài giây.
 
 ## Sách khác
 

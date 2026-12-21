@@ -1,7 +1,7 @@
 ---
 title: Vật dẫn ở trạng thái cân bằng
 source: content/E1-electricity-and-magnetism/05-capacitors/01-cap-conductors.md
-source_hash: "06118787"
+source_hash: "f1173ca0"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -49,7 +49,7 @@ Hai quả cầu có bán kính $R_1 = R$ và $R_2 = 3R$, ở xa nhau và nối v
 ::: example ex:cap-sphere-max (Điện thế lớn nhất của một quả cầu trong không khí)
 Không khí bị đánh thủng khi điện trường đạt khoảng \qty{3e6}{V/m} (Chương 2). Điện thế lớn nhất của một quả cầu kim loại trong không khí bằng bao nhiêu, với bán kính \qty{10}{cm} và với bán kính \qty{1}{mm}?
 
-Theo @eq:cap-two-spheres, điện trường tại bề mặt là $E = V/R$. Không khí bị đánh thủng khi $E$ đạt \qty{3e6}{V/m}, nên điện thế lớn nhất là $V = ER$. Với $R = \qty{0.10}{m}$, $V = \qty{3e5}{V}$. Với $R = \qty{1e-3}{m}$, $V = \qty{3e3}{V}$. Một mũi nhọn có bán kính \qty{1}{mm} đã phóng điện tích vào không khí ở vài kilôvôn. Đây là lí do đầu cực của một máy cao áp là một quả cầu lớn và nhẵn.
+Theo @eq:cap-two-spheres, điện trường tại bề mặt là $E = V/R$. Không khí bị đánh thủng khi $E$ đạt \qty{3e6}{V/m}, nên điện thế lớn nhất là $V = ER$. Với $R = \qty{0.10}{m}$, $V = \qty{3e5}{V}$. Với $R = \qty{1e-3}{m}$, $V = \qty{3e3}{V}$. Với bán kính nhỏ như vậy, điện trường bắt đầu phóng điện thật ra lớn hơn khoảng hai lần rưỡi (@sec:pot-laplace). Vì vậy mũi nhọn phóng điện tích vào không khí ở vài kilôvôn, trong khi quả cầu lớn giữ được hàng trăm kilôvôn. Đây là lí do đầu cực của một máy cao áp là một quả cầu lớn và nhẵn.
 :::
 
 ## Cột thu lôi
@@ -62,7 +62,7 @@ Dưới một đám mây giông, mặt dưới của đám mây thường mang �
 
 ## Chỉ có một nghiệm
 
-Giả sử bạn biết tất cả các điện tích bên ngoài các vật dẫn, và điện thế hoặc điện tích của mỗi vật dẫn. Khi đó chỉ có một điện trường thỏa mãn các điều kiện của mục này. Nói bằng lời: nếu có hai điện trường thỏa mãn chúng, thì hiệu của hai điện trường đó là điện trường của các vật dẫn không mang điện trong một không gian không có điện tích nào khác, và điện trường đó bằng không. Chương 4 phát biểu điều này cho phương trình của điện thế, và math3:N9 đưa ra một chứng minh. Kết quả này rất có ích: nếu bạn đoán được một điện trường thỏa mãn mọi điều kiện, thì đó chính là đáp số. Mục tiếp theo dùng ý tưởng này.
+Giả sử bạn biết tất cả các điện tích bên ngoài các vật dẫn, và điện thế hoặc điện tích của mỗi vật dẫn. Khi đó chỉ có một điện trường thỏa mãn các điều kiện của mục này. Nói bằng lời: nếu có hai điện trường thỏa mãn chúng, thì hiệu của hai điện trường đó là điện trường của các vật dẫn mà mỗi vật có điện thế bằng không hoặc điện tích tổng bằng không, không có điện tích nào khác ở đâu cả, và điện trường đó bằng không. Chương 4 phát biểu điều này cho phương trình của điện thế, và math3:N9 đưa ra một chứng minh. Kết quả này rất có ích: nếu bạn đoán được một điện trường thỏa mãn mọi điều kiện, thì đó chính là đáp số. Mục tiếp theo dùng ý tưởng này.
 
 ::: check chk:cap-conductors
 1. Một quả cầu kim loại bán kính \qty{5.0}{cm} mang \qty{10}{nC}. Tìm mật độ điện mặt $\sigma$ và điện trường ngay bên ngoài.

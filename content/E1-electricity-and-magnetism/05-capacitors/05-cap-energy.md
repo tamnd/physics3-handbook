@@ -70,11 +70,11 @@ The force between the plates. Each plate has a field of size $E/2$ on both of it
 :::
 
 ::: example ex:cap-force (The force at fixed charge)
-The plates of @ex:cap-plates (\qty{10}{cm} by \qty{10}{cm}, $C = \qty{88.5}{pF}$ at $d = \qty{1.0}{mm}$) are charged to \qty{1.0}{kV} and disconnected. Find the force between them. Then you pull the plates apart to \qty{2.0}{mm}. Compare your work with the change of the energy.
+The plates of @ex:cap-plates (\qty{10}{cm} by \qty{10}{cm}, $C = \varepsilon_0 A/d = \qty{88.54}{pF}$ at $d = \qty{1.0}{mm}$) are charged to \qty{1.0}{kV} and disconnected. Find the force between them. Then you pull the plates apart to \qty{2.0}{mm}. Compare your work with the change of the energy.
 
-$Q = CV = \qty{88.5}{nC}$, so
-$$ F = \frac{Q^2}{2\varepsilon_0 A} = \frac{(\qty{88.5e-9}{C})^2}{2 \times \const[4]{epsilon_0} \times \qty{0.010}{m^2}} = \qty{0.0443}{N} , $$
-the weight of \qty{4.5}{g}. The force does not change as the gap grows, so your work is $\qty{0.0443}{N} \times \qty{1.0e-3}{m} = \qty{44.3}{µJ}$. The energy is $\tfrac12 QV = \qty{44.3}{µJ}$ at first. At \qty{2.0}{mm} the capacitance is half, so the voltage is \qty{2.0}{kV} and the energy is \qty{88.5}{µJ}. It grew by \qty{44.3}{µJ}, the work you did.
+$Q = CV = \qty{88.54}{nC}$, so
+$$ F = \frac{Q^2}{2\varepsilon_0 A} = \frac{(\qty{88.54e-9}{C})^2}{2 \times \const[4]{epsilon_0} \times \qty{0.010}{m^2}} = \qty{0.0443}{N} , $$
+the weight of \qty{4.5}{g}. The force does not change as the gap grows, so your work is $\qty{0.0443}{N} \times \qty{1.0e-3}{m} = \qty{44.3}{µJ}$. The energy is $\tfrac12 QV = \qty{44.3}{µJ}$ at first. At \qty{2.0}{mm} the capacitance is half, so the voltage is \qty{2.0}{kV} and the energy doubles, to \qty{88.5}{µJ}. It grew by its first value, \qty{44.3}{µJ}, the work you did.
 :::
 
 In the 1860s [William Thomson]{.idx key="Thomson, William"} used this pull to measure voltages: his [absolute electrometer]{.idx} measures the force on one plate, and $V = d\sqrt{2F/(\varepsilon_0 A)}$ follows from @eq:cap-force.

@@ -48,7 +48,7 @@ def slab_field(c):
     c.polygon([f(-0.8, 0), f(1.3, 0), f(1.3, 2 / 3), f(-0.8, 2 / 3)], fill=tint("accent", 0.85), color=None)
     for y in (0, 1):
         c.path([f(-0.8, y), f(1.3, y)], color="muted", width=0.6)
-    f.axes("E", "", xticks=[-2 / 3, 0, 1 / 3, 1], xticklabels=[r"-\tfrac23E_0", "0", r"\tfrac13E_0", "E_0"],
+    f.axes("E", "", xticks=[-2 / 3, 0, 1 / 3, 1], xticklabels=["-2E_0/3", "0", "E_0/3", "E_0"],
            yticks=[], grid=False, yat=0, xat=-0.12)
     c.path([f(1, 0), f(1, 1)], color="ink", width=0.8, dash="dashed")
     c.path([f(-2 / 3, 0), f(-2 / 3, 2 / 3)], color=BLUE, width=1.0, dash="dotted")
