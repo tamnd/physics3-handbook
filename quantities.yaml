@@ -512,6 +512,96 @@
   dim: M L^-3
   unit: kg/m^3
   home: F3/05-gradient
+- symbol: W
+  name: work
+  dim: M L^2 T^-2
+  unit: J
+  home: F3/07-line-surface
+- symbol: m
+  name: mass
+  dim: M
+  unit: kg
+  home: F3/07-line-surface
+- symbol: h
+  name: height
+  dim: L
+  unit: m
+  home: F3/07-line-surface
+- symbol: \Gamma
+  name: circulation of a flow
+  dim: L^2 T^-1
+  unit: m^2/s
+  home: F3/07-line-surface
+- symbol: \omega
+  name: angular speed
+  dim: T^-1
+  unit: rad/s
+  home: F3/07-line-surface
+- symbol: R
+  name: radius
+  dim: L
+  unit: m
+  home: F3/07-line-surface
+- symbol: v
+  name: speed
+  dim: L T^-1
+  unit: m/s
+  home: F3/07-line-surface
+- symbol: u
+  name: speed of the falling rain
+  dim: L T^-1
+  unit: m/s
+  home: F3/07-line-surface
+- symbol: s
+  name: distance from a wire
+  dim: L
+  unit: m
+  home: F3/07-line-surface
+- symbol: I
+  name: electric current
+  dim: I
+  unit: A
+  home: F3/07-line-surface
+- symbol: B
+  name: magnetic field
+  dim: M T^-2 I^-1
+  unit: T
+  home: F3/07-line-surface
+- symbol: E
+  name: electric field
+  dim: M L T^-3 I^-1
+  unit: N/C
+  home: F3/07-line-surface
+- symbol: q
+  name: electric charge
+  dim: I T
+  unit: C
+  home: F3/07-line-surface
+- symbol: Q
+  name: charge inside a closed surface
+  dim: I T
+  unit: C
+  home: F3/07-line-surface
+- symbol: A
+  name: area
+  dim: L^2
+  unit: m^2
+  home: F3/07-line-surface
+- symbol: c
+  name: volume of rain per volume of air
+  dim: 1
+  unit: 1
+  home: F3/07-line-surface
+- symbol: L
+  name: length of a track
+  dim: L
+  unit: m
+  home: F3/07-line-surface
+- symbol: \sigma_\delta
+  name: standard deviation of the error of a step
+  dim: L
+  unit: m
+  home: F3/07-line-surface
 
 # M1 Mechanics
 

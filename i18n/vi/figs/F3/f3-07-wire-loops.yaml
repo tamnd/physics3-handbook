@@ -1,0 +1,4 @@
+# The labels of figs/F3/f3-07-wire-loops.py in Vietnamese.
+'(a)~two loops': '(a)~hai vòng kín'
+'(b)~the work so far': '(b)~công tính đến lúc đó'
+'(a) Arrows that go round a dot at the centre anticlockwise, long next to the dot and short far from it. A circle C1 goes round the dot. A smaller circle C2 sits to the right of it and does not go round the dot. (b) A graph of the work so far against the angle round each loop. For C1 it is a straight line from 0 up to 2 pi. For C2 it rises, falls below zero and comes back to 0.': '(a) Các mũi tên đi quanh một chấm ở tâm ngược chiều kim đồng hồ, dài khi sát chấm và ngắn khi ở xa. Một đường tròn C1 đi quanh chấm. Một đường tròn nhỏ hơn C2 nằm bên phải nó và không đi quanh chấm. (b) Đồ thị công tính đến lúc đó theo góc quanh mỗi vòng. Với C1 nó là một đường thẳng từ 0 lên 2 pi. Với C2 nó tăng, giảm xuống dưới không và trở về 0.'

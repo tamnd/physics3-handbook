@@ -2521,3 +2521,55 @@ entries:
     home: F3
     source: university textbooks
     note: a grid of the heights of the ground, as SRTM
+  # F3, chapter 7
+  - en: line integral
+    vi: tích phân đường
+    home: F3
+    source: university textbooks
+  - en: line element
+    vi: phần tử đường
+    home: F3
+    source: university textbooks
+    note: the small step dℓ along a path
+  - en: surface integral
+    vi: tích phân mặt
+    home: F3
+    source: university textbooks
+  - en: flux of a field
+    vi: thông lượng của trường
+    home: F3
+    source: university textbooks
+    note: the surface integral of the normal part of a field
+  - en: circulation of a field
+    vi: lưu số của trường
+    home: F3
+    source: university textbooks
+    note: the line integral of a field round a closed loop
+  - en: path independence
+    vi: tính độc lập với đường đi
+    home: F3
+    source: university textbooks
+    note: a line integral that depends only on the two ends of the path
+  - en: vector area element
+    vi: phần tử diện tích vectơ
+    home: F3
+    source: university textbooks
+    note: the area of a small patch times its unit normal
+  - en: unit normal
+    vi: pháp tuyến đơn vị
+    home: F3
+    source: university textbooks
+  - en: closed surface
+    vi: mặt kín
+    home: F3
+    source: university textbooks
+  - en: GPS track
+    vi: vết đường đi GPS
+    home: F3
+    source: university textbooks
+    note: the list of the positions that a GPS receiver records along a walk
+  - en: GPS fix
+    vi: điểm định vị GPS
+    home: F3
+    source: university textbooks
+    note: one position that a GPS receiver records

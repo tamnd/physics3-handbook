@@ -26,6 +26,8 @@ symbols:
       # F3 chapter 6, Divergence and curl
       - scope: F3/06-divergence-curl
         meaning: the volume of water per second from a jet
+      - scope: F3/07-line-surface
+        meaning: the charge inside a closed surface
   - latex: 'e'
     meaning: the elementary charge
     concept: elementary-charge
@@ -260,6 +262,9 @@ symbols:
     macro: '\mathrm{d}\boldsymbol{\ell}'
     meaning: a short piece of wire, in the direction of the current
     volume: E1
+    local:
+      - scope: F3/07-line-surface
+        meaning: a small step along a path
   - latex: '\boldsymbol{\tau}'
     macro: '\boldsymbol{\tau}'
     meaning: the torque on a loop in a magnetic field
@@ -387,6 +392,9 @@ symbols:
     meaning: the speed of light in vacuum
     concept: speed-of-light
     volume: E1
+    local:
+      - scope: F3/07-line-surface
+        meaning: the volume of rain per volume of air
   - latex: '\nabla^2'
     macro: '\nabla^2'
     meaning: the Laplacian, applied to each component of a vector field
@@ -483,6 +491,8 @@ symbols:
         meaning: the Curie constant
       - scope: M2/01-harmonic-oscillator
         meaning: the coefficient of the cosine term
+      - scope: F3/07-line-surface
+        meaning: a path, or a curve
   - latex: 'T_\mathrm{C}'
     macro: 'T_\mathrm{C}'
     meaning: the Curie temperature
@@ -773,6 +783,8 @@ symbols:
       # F3 chapter 4, Multiple integrals
       - scope: F3/04-multiple-integrals
         meaning: the angle about the z axis in polar, cylindrical and spherical coordinates
+      - scope: F3/07-line-surface
+        meaning: 'a potential, with $\mathbf{F} = \nabla\varphi$'
   - latex: 'S'
     meaning: the coefficient of the sine term
     volume: M2
@@ -781,6 +793,8 @@ symbols:
         meaning: the area that a wave crosses
       - scope: F3/03-integrals
         meaning: the Simpson sum
+      - scope: F3/07-line-surface
+        meaning: a surface
   - latex: 'x_0'
     macro: 'x_0'
     meaning: the position at t = 0
@@ -826,6 +840,8 @@ symbols:
         meaning: the mass per length of a string
       - scope: F3/03-integrals
         meaning: the mean of a distribution
+      - scope: F3/07-line-surface
+        meaning: the friction coefficient
   - latex: 'm_\mathrm{s}'
     macro: 'm_\mathrm{s}'
     meaning: the mass of a spring
@@ -1477,3 +1493,36 @@ symbols:
     meaning: the drift velocity of the carriers
     concept: drift-velocity
     volume: E1
+  # F3 Mathematical Methods for Physics I, chapter 7
+  - latex: '\mathbf{r}(t)'
+    macro: '\mathbf{r}(t)'
+    meaning: a path written with the parameter t
+    volume: F3
+  - latex: '\mathbf{r}''(t)'
+    macro: '\mathbf{r}''(t)'
+    meaning: the velocity along a path
+    volume: F3
+  - latex: '\oint_C'
+    macro: '\oint_C'
+    meaning: the integral round a closed path
+    volume: F3
+  - latex: '\Phi'
+    macro: '\Phi'
+    meaning: the flux of a field through a surface
+    volume: F3
+  - latex: '\mathrm{d}\mathbf{A}'
+    macro: '\mathrm{d}\mathbf{A}'
+    meaning: the vector area element of a surface
+    volume: F3
+  - latex: '\mathbf{E}'
+    macro: '\mathbf{E}'
+    meaning: the electric field
+    volume: F3
+  - latex: '\boldsymbol{\delta}'
+    macro: '\boldsymbol{\delta}'
+    meaning: the error of a step between two fixes of a track
+    volume: F3
+  - latex: '\sigma_\delta'
+    macro: '\sigma_\delta'
+    meaning: the standard deviation of each part of the error of a step
+    volume: F3
