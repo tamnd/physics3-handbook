@@ -1,7 +1,7 @@
 ---
 title: Cộng hưởng được dùng và cộng hưởng gây hỏng
 source: content/M2-oscillations-and-waves/03-resonance/06-rsn-applications.md
-source_hash: "6619cac8"
+source_hash: "066b733e"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ Một máy đo địa chấn chu kì dài cho các trận động đất ở xa 
 
 Âm thoa của @ex:rsn-quartz là một phần của một vòng lặp. Một mạch điện khuếch đại dòng điện từ âm thoa và lại dùng nó để kích thích âm thoa. Vòng lặp chạy ở tần số mà tại đó độ trễ của âm thoa có giá trị mà mạch cần, gần $\pi/2$. Gần cộng hưởng, với $u = 1 + \epsilon$ và $\epsilon$ nhỏ, @eq:rsn-lag cho $\tan\delta \approx -1/(2Q\epsilon)$, và do đó
 $$ \delta \approx \frac{\pi}{2} + 2Q(u - 1) . $$ {#eq:rsn-quartz-phase}
-Độ trễ quay qua $\pi$ trong một dải rộng $1/Q$ quanh $u = 1$. Vì vậy một sai số nhỏ trong pha của mạch chỉ làm tần số dịch đi một chút. Với âm thoa trong vỏ kín của nó, có $Q = 2{,}7\times10^4$, một sai số pha $\qty{0.01}{rad}$ làm tần số dịch đi một phần $0{,}01/(2\times2{,}7\times10^4) = 1{,}85\times10^{-7}$. Đó là $\qty{0.0061}{Hz}$ của $\qty{32768}{Hz}$. Trong một tháng gồm $\qty{2.59e6}{s}$, đồng hồ chạy nhanh hay chậm $1{,}85\times10^{-7}\times\qty{2.59e6}{s} = \qty{0.48}{s}$. Trong không khí của phòng, với $Q = 7600$, cùng sai số đó sẽ gây ra $\qty{1.7}{s}$ mỗi tháng. $Q$ cao làm đồng hồ tốt, vì nó làm tần số không nghe thấy các lỗi của mạch.
+Độ trễ quay một góc $\pi/2$, từ 45° tới 135°, qua dải rộng $1/Q$ quanh $u = 1$. Vì vậy một sai số nhỏ trong pha của mạch chỉ làm tần số dịch đi một chút. Với âm thoa trong vỏ kín của nó, có $Q = 2{,}7\times10^4$, một sai số pha $\qty{0.01}{rad}$ làm tần số dịch đi một phần $0{,}01/(2\times2{,}7\times10^4) = 1{,}85\times10^{-7}$. Đó là $\qty{0.0061}{Hz}$ của $\qty{32768}{Hz}$. Trong một tháng gồm $\qty{2.59e6}{s}$, đồng hồ chạy nhanh hay chậm $1{,}85\times10^{-7}\times\qty{2.59e6}{s} = \qty{0.48}{s}$. Trong không khí của phòng, với $Q = 7600$, cùng sai số đó sẽ gây ra $\qty{1.7}{s}$ mỗi tháng. $Q$ cao làm đồng hồ tốt, vì nó làm tần số không nghe thấy các lỗi của mạch.
 
 ## Ngăn một rung động lan ra
 
@@ -59,7 +59,7 @@ Trước hết xét một bộ giảm chấn khối lượng không có bộ gi�
 $$ u^2 = 1 + \frac{r}{2} \pm \sqrt{r + \frac{r^2}{4}} . $$ {#eq:rsn-tmd-split}
 Một cộng hưởng đã tách thành hai, ở hai phía của $\omega_0$. Tích của chúng là $u_+^2u_-^2 = 1$.
 
-@fig:rsn-tmd (b) cho thấy một công trình với $Q = 50$ và một bộ giảm chấn khối lượng có $r = 0{,}02$. Khi không có bộ giảm chấn khối lượng, đỉnh ở $u = 1$ bằng 50 lần $F_0/K$ (chấm chấm). Bộ giảm chấn khối lượng không có bộ giảm chấn nhớt (nét đứt) làm công trình đứng yên ở $u = 1$. Nhưng theo @eq:rsn-tmd-split, nó đặt các đỉnh mới ở $u = 0{,}932$ và 1,073, cao 53,7 và 46,6, cao như trước. Một lực cưỡng bức lệch 7 % khỏi $\omega_0$ sẽ gặp một trong hai đỉnh. Vì vậy bộ giảm chấn khối lượng cần bộ giảm chấn nhớt của nó, thứ lấy năng lượng ra khỏi chuyển động ở gần cả hai đỉnh. Den Hartog đã tìm ra lựa chọn tốt nhất [@denhartog1956]. Điều hưởng bộ giảm chấn khối lượng thấp hơn một chút, tới $f_0/(1 + r)$, và cho nó tỉ số tắt dần $\sqrt{3r/8(1 + r)^3}$, theo nghĩa của Chương 2. Với $r = 0{,}02$, các giá trị này là $0{,}980\,f_0$ và 0,084. Khi đó hai đỉnh thấp và gần bằng nhau, 8,7 và 8,4 lần $F_0/K$ (nét liền). Một bộ giảm chấn khối lượng bằng 2 % khối lượng của công trình đã giảm chuyển động lớn nhất đi gần 6 lần. Cái giá phải trả là chuyển động của chính bộ giảm chấn khối lượng, khoảng 40 lần $F_0/K$ so với công trình, nên nó cần chỗ để dao động.
+@fig:rsn-tmd (b) cho thấy một công trình với $Q = 50$ và một bộ giảm chấn khối lượng có $r = 0{,}02$. Khi không có bộ giảm chấn khối lượng, đỉnh ở $u = 1$ bằng 50 lần $F_0/K$ (chấm chấm). Bộ giảm chấn khối lượng không có bộ giảm chấn nhớt (nét đứt) làm công trình đứng yên ở $u = 1$. Nhưng theo @eq:rsn-tmd-split, nó đặt các đỉnh mới ở $u = 0{,}932$ và 1,073, cao 53,7 và 46,6, cao như trước. Một lực cưỡng bức lệch 7 % khỏi $\omega_0$ sẽ gặp một trong hai đỉnh. Vì vậy bộ giảm chấn khối lượng cần bộ giảm chấn nhớt của nó, thứ lấy năng lượng ra khỏi chuyển động ở gần cả hai đỉnh. Den Hartog đã tìm ra lựa chọn tốt nhất [@denhartog1956]. Điều hưởng bộ giảm chấn khối lượng thấp hơn một chút, tới $f_0/(1 + r)$, và cho nó tỉ số tắt dần $\sqrt{3r/8(1 + r)^3}$, theo nghĩa của Chương 2. Với $r = 0{,}02$, các giá trị này là $0{,}980\,f_0$ và 0,084. Khi đó hai đỉnh thấp và gần bằng nhau, 8,7 và 8,4 lần $F_0/K$ (nét liền). Một bộ giảm chấn khối lượng bằng 2 % khối lượng của công trình đã giảm chuyển động lớn nhất đi gần 6 lần. Cái giá phải trả là chuyển động của chính bộ giảm chấn khối lượng, khoảng 45 lần $F_0/K$ so với công trình, nên nó cần chỗ để dao động.
 
 ::: figure fig:rsn-tmd {fig=m2-03-tmd width=1}
 Một bộ giảm chấn khối lượng điều hưởng. (a) Mô hình: công trình, một vật nặng $M$ trên một lò xo $K$ và một bộ giảm chấn $b$, chịu lực cưỡng bức $F_0\cos\omega t$, mang bộ giảm chấn khối lượng, một vật nặng $m_\mathrm{d}$ trên một lò xo $k_\mathrm{d}$ và một bộ giảm chấn $b_\mathrm{d}$. (b) Biên độ của công trình theo đơn vị $F_0/K$, với $Q = 50$ và $r = 0{,}02$. Các đường cong cho thấy trường hợp không có bộ giảm chấn khối lượng (chấm chấm), một bộ giảm chấn khối lượng điều hưởng theo $\omega_0$ không có bộ giảm chấn nhớt (nét đứt), và bộ giảm chấn khối lượng của Den Hartog [@denhartog1956] (nét liền). Các đỉnh của nó là 8,7 và 8,4.

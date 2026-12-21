@@ -42,7 +42,8 @@ def draw(c, phases, r_mean):
     mx, my = mean_vector(phases)
     c.point((0, 0), r=1.4)
     c.arrow((0, 0), (mx, my), color="accent", width=style.VECTOR)
-    c.label((mx / 2, my / 2), rf"R = {r_mean:.2f}", pos="below right", color="accent")
+    # Below the centre, clear of the arrow in both panels and of the centre dot.
+    c.label((0, -0.08), rf"R = {r_mean:.2f}", pos="below", color="accent")
 
 
 @figure("m2-03-walkers", size=(FULL, 2.4), panels=2, share=True, ratios=(1.0, 1.0), alt=ALT)

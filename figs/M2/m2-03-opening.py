@@ -42,7 +42,7 @@ def opening(a, b):
         a.region([(x0, -1.2), (x1, -1.2), (x1, 1.2), (x0, 1.2)], color="muted", k=0.85)
     a.text((-0.45, 1.2), "north bank", pos="above")
     a.text((L + 0.45, 1.2), "south bank", pos="above")
-    a.text((xs[1] / 2 + 0.05, -0.66), "river Thames")
+    a.text((xs[1] / 2 + 0.05, -0.78), "river Thames")
     a.polygon([(0, -w), (L, -w), (L, w), (0, w)], color="ink", width=style.CURVE)
     for x in xs[1:-1]:
         a.polygon([(x - 0.06, -w - 0.12), (x + 0.06, -w - 0.12), (x + 0.06, w + 0.12), (x - 0.06, w + 0.12)],
@@ -59,7 +59,7 @@ def opening(a, b):
         a.path(bot, color="accent", width=style.VECTOR, dash="dashed")
         xm = (x0 + x1) / 2
         a.arrow((xm, -w - 0.1), (xm, -w - 0.5), color="accent", width=style.VECTOR, both=True)
-    a.label(((xs[1] + xs[2]) / 2, -w - 0.5), r"0.49\ \text{Hz},\ 1.0\ \text{Hz}", pos="below", color="accent")
+    a.label(((xs[1] + xs[2]) / 2, -w - 0.5), r"0.48\ \text{Hz},\ 1.0\ \text{Hz}", pos="below", color="accent")
     a.label(((xs[2] + xs[3]) / 2, -w - 0.5), r"0.8\ \text{Hz}", pos="below", color="accent")
     rng = np.random.default_rng(7)
     for _ in range(90):
