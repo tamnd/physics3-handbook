@@ -1,7 +1,7 @@
 ---
 title: Tọa độ trên bầu trời
 source: content/A1-astronomy/01-the-sky-from-your-window/02-sky-coordinates.md
-source_hash: "5c58e6df"
+source_hash: "e67207c3"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ Bây giờ ta đổi góc giờ và xích vĩ của một ngôi sao thành độ
 
 Lấy hai hệ tọa độ tại người quan sát, @fig:sky-frames. Hệ chân trời có các vectơ đơn vị $\hat{\mathbf{s}}$ hướng tới điểm nam, $\hat{\mathbf{e}}$ hướng tới điểm đông và $\hat{\mathbf{z}}$ hướng tới thiên đỉnh. Hệ xích đạo có $\hat{\mathbf{m}}$ hướng tới điểm mà xích đạo trời cắt kinh tuyến trời ở trên đường chân trời, cùng vectơ $\hat{\mathbf{e}}$ ấy, và $\hat{\mathbf{p}}$ hướng tới thiên cực bắc. Cả hai hệ đều là hệ thuận: $\hat{\mathbf{s}}\times\hat{\mathbf{e}} = \hat{\mathbf{z}}$ và $\hat{\mathbf{m}}\times\hat{\mathbf{e}} = \hat{\mathbf{p}}$.
 
-::: figure fig:sky-frames {fig=a1-01-frames width=0.9}
+::: figure fig:sky-frames {fig=a1-01-frames width=0.9 interactive=sky-frames}
 Hai hệ tọa độ, vẽ trong mặt phẳng kinh tuyến trời; vectơ hướng đông $\hat{\mathbf{e}}$ chỉ ra khỏi trang giấy và chung cho cả hai hệ. Hệ chân trời có $\hat{\mathbf{s}}$ và $\hat{\mathbf{z}}$; hệ xích đạo có $\hat{\mathbf{m}}$ và $\hat{\mathbf{p}}$. Một phép quay góc $\qty{90}{°} - \phi$ quanh $\hat{\mathbf{e}}$ đưa $\hat{\mathbf{z}}$ tới $\hat{\mathbf{p}}$ và $\hat{\mathbf{s}}$ tới $\hat{\mathbf{m}}$.
 :::
 
@@ -108,7 +108,7 @@ Ngôi sao ở trên đường chân trời từ $H = -H_0$ đến $H = H_0$, tro
 
 Một bản đồ bầu trời cho thấy các ngôi sao như bạn thấy chúng khi quay mặt về một hướng. @fig:sky-map-south cho thấy bầu trời Hà Nội khi quay mặt về phía nam lúc 20:00 ngày 1 tháng 1 năm 2027, và @fig:sky-map-north cho thấy cùng bầu trời đó khi quay mặt về phía bắc. Trên một bản đồ bầu trời quay mặt về phía nam, hướng bắc ở phía trên và hướng đông ở bên trái. Điều này ngược với bản đồ mặt đất, vì bạn nhìn lên bầu trời từ phía dưới.
 
-::: figure fig:sky-map-south {fig=a1-01-map-south width=1}
+::: figure fig:sky-map-south {fig=a1-01-map-south width=1 interactive=sky-tonight}
 Bầu trời Hà Nội khi quay mặt về phía nam lúc 20:00 ngày 1 tháng 1 năm 2027, từ `skychart`: độ cao theo chiều đứng và góc phương vị dọc theo cạnh dưới, từ đông (bên trái) sang tây (bên phải). Diện tích của mỗi chấm tăng theo độ sáng của ngôi sao. Đường nét đứt là xích đạo trời, nó gặp đường chân trời ở điểm đông và điểm tây và cắt kinh tuyến trời ở $\qty{69}{°}$. Chòm Lạp Hộ ở hướng đông đông nam với Sirius bên dưới, Aldebaran ở cao phía đông, Sao Thổ ở phía tây nam, và Canopus ở thấp hướng nam đông nam.
 :::
 

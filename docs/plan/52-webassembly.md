@@ -26,6 +26,7 @@ Measured with Go 1.26.5, the size of the file and its size with gzip at the best
 | --- | --- | --- |
 | The command of one simulation (flag, fmt, os, encoding/json) | 3.4 MB | 0.95 MB |
 | `sims/web/M1` with orbit | 1.98 MB | 0.59 MB |
+| `sims/web/A1` with skychart | 2.31 MB | 0.68 MB |
 | `wasm_exec.js` | 17 KB | 4.4 KB |
 
 ## The parts

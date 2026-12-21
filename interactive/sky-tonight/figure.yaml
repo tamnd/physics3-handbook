@@ -1,0 +1,101 @@
+# A1, chapter 1, fig:sky-map-south. The sky tonight, from skychart run in WebAssembly. The reader sets the day of 2027,
+# the clock time of the zone UTC+7, the latitude and the way the map faces, south or north. The longitude stays at
+# 105.8542 degrees east, the meridian of Hanoi, and the zone at UTC+7. The model calls phbSim.skychart.sky for the
+# altitudes and azimuths of the Sun, the Moon, five planets and the 60 bright stars, with no refraction. It gives the
+# local sidereal time, the altitude of the Sun, the number of the 60 stars above the horizon and the altitudes of
+# Sirius and Polaris. The map follows the still programs figs/A1/a1-01-map-south.py and a1-01-map-north.py. The
+# start values, 20:00 on 1 January 2027 at the latitude of Hanoi facing south, give the still picture. The latitude
+# slider starts from -68.9715 so that its steps of 0.5 degrees pass through 21.0285.
+sim: A1
+inputs:
+  - key: day
+    label:
+      en: "Day of 2027 (1 = 1 January, 365 = 31 December)"
+      vi: "Ngày trong năm 2027 (1 = 1 tháng 1, 365 = 31 tháng 12)"
+    min: 1
+    max: 365
+    step: 1
+    start: 1
+  - key: hour
+    label:
+      en: "Clock time, UTC+7 (h)"
+      vi: "Giờ đồng hồ, UTC+7 (h)"
+    min: 0
+    max: 24
+    step: 0.25
+    start: 20
+  - key: lat
+    label:
+      en: "Latitude, <var>φ</var> (°), on the meridian of Hanoi"
+      vi: "Vĩ độ, <var>φ</var> (°), trên kinh tuyến của Hà Nội"
+    min: -68.9715
+    max: 71.0285
+    step: 0.5
+    start: 21.0285
+  - key: face
+    label:
+      en: "Facing (0 = south, 1 = north)"
+      vi: "Hướng nhìn (0 = nam, 1 = bắc)"
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+readout:
+  - key: lst
+    label:
+      en: "Local sidereal time, <var>θ</var><sub>L</sub>"
+      vi: "Giờ sao địa phương, <var>θ</var><sub>L</sub>"
+    unit: "h"
+    digits: 4
+  - key: sun
+    label:
+      en: "Altitude of the Sun"
+      vi: "Độ cao của Mặt Trời"
+    unit: "°"
+    digits: 1
+  - key: up
+    label:
+      en: "Bright stars above the horizon, of 60"
+      vi: "Số sao sáng trên đường chân trời, trong 60 sao"
+    unit: ""
+    digits: 0
+  - key: sirius
+    label:
+      en: "Altitude of Sirius"
+      vi: "Độ cao của Sirius"
+    unit: "°"
+    digits: 2
+  - key: polaris
+    label:
+      en: "Altitude of Polaris"
+      vi: "Độ cao của Polaris"
+    unit: "°"
+    digits: 2
+say:
+  night:
+    en: "The altitude of the Sun is {sun}°, more than 18° below the horizon, so the sky is dark. {up} of the 60 bright stars are above the horizon."
+    vi: "Độ cao của Mặt Trời là {sun}°, thấp hơn đường chân trời quá 18°, nên trời tối. {up} trong 60 sao sáng đang ở trên đường chân trời."
+  twilight:
+    en: "The altitude of the Sun is {sun}°, between 0.833° and 18° below the horizon. It is twilight, and the sky is not fully dark."
+    vi: "Độ cao của Mặt Trời là {sun}°, thấp hơn đường chân trời từ 0,833° đến 18°. Trời tranh tối tranh sáng, không tối hẳn."
+  day:
+    en: "The Sun is up, at the altitude {sun}°, above the −0.833° of sunrise and sunset. Its light hides the stars, though {up} of the 60 bright stars are above the horizon."
+    vi: "Mặt Trời đang ở trên trời, ở độ cao {sun}°, cao hơn mức −0,833° của lúc mọc và lúc lặn. Ánh sáng của nó che các sao, dù {up} trong 60 sao sáng đang ở trên đường chân trời."
+checks:
+  # ex:sky-lst-hanoi: the local sidereal time 2.7873 h; ex:sky-sirius-now: Sirius 20.27 degrees up;
+  # ex:sky-polaris-vietnam: Polaris 21.65 degrees up
+  - in: {}
+    out: {lst: 2.787349439167777, sun: -34.72393388948496, up: 31, sirius: 20.267711240712508, polaris: 21.64579178356595, say: night}
+  # ex:sky-sirius-transit: Sirius crosses the meridian at 23:58:28 at 52.22 degrees; at 24:00 it is 52.21 degrees up,
+  # the 52 degrees of fig:sky-alt-night
+  - in: {hour: 24}
+    out: {sirius: 52.214302489057914, say: night}
+  # fig:sky-sun-paths: the December path crosses the meridian at 45.5 degrees (noon 11:55 on 22 December)
+  - in: {day: 356, hour: 12}
+    out: {sun: 45.51835119658281, say: day}
+  # fig:sky-sun-paths: the June path crosses the meridian at 87.6 degrees (noon 11:58 on 21 June)
+  - in: {day: 172, hour: 12}
+    out: {sun: 87.56105118257969, say: day}
+  # 18:15 on 1 January, after the sunset of Hanoi: twilight
+  - in: {hour: 18.25}
+    out: {sun: -11.322286683448384, say: twilight}

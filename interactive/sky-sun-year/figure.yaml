@@ -1,0 +1,91 @@
+# A1, chapter 1, fig:sky-sun-paths. The path of the Sun across the sky, altitude against azimuth, for the day of 2027
+# and the latitude that the reader sets, as figs/A1/a1-01-sun-paths.py. The places come from the low-accuracy Sun of
+# Meeus, chapter 25, as sun_altaz of figs/A1/_a1_01.py, for the centre of the Sun with no refraction. A dot marks each
+# whole hour of the clock of UTC+7, at the longitude of Hanoi for every latitude. The grey dashed paths are 21 June,
+# 20 March and 22 December at that latitude; the accent path is the day of the slider. The model finds the noon and,
+# with the centre of the Sun at -0.833 degrees, the sunrise and the sunset by the steps of skychart. It gives the
+# declination and the altitude of the Sun at noon, the length of the day, and the sine of the noon altitude. That sine
+# is the sunlight on a level square metre as a share of that of an overhead Sun. The label A0 at the foot of the
+# accent path is the azimuth where the centre of the Sun crosses the horizon in the morning, as in the still. The start
+# values, Hanoi (21.03 degrees N) on 21 June, give the still picture, with the June path in the accent.
+inputs:
+  - key: day
+    label:
+      en: "Day of 2027, from 1 January (1) to 31 December (365)"
+      vi: "Ngày của năm 2027, từ 1 tháng 1 (1) đến 31 tháng 12 (365)"
+    min: 1
+    max: 365
+    step: 1
+    start: 172
+  - key: lat
+    label:
+      en: "Latitude, <var>φ</var> (°, north positive)"
+      vi: "Vĩ độ, <var>φ</var> (°, dương ở phía bắc)"
+    min: -90
+    max: 90
+    step: 0.01
+    start: 21.03
+readout:
+  - key: dec
+    label:
+      en: "Declination of the Sun at noon, <var>δ</var><sub>⊙</sub>"
+      vi: "Xích vĩ của Mặt Trời lúc giữa trưa, <var>δ</var><sub>⊙</sub>"
+    unit: "°"
+    digits: 1
+  - key: T
+    label:
+      en: "Length of the day"
+      vi: "Độ dài của ngày"
+    unit: "h"
+    digits: 2
+  - key: h
+    label:
+      en: "Altitude of the Sun at noon, <var>h</var>"
+      vi: "Độ cao của Mặt Trời lúc giữa trưa, <var>h</var>"
+    unit: "°"
+    digits: 1
+  - key: f
+    label:
+      en: "Noon sunlight on level ground (overhead Sun = 1), sin <var>h</var>"
+      vi: "Ánh sáng giữa trưa trên mặt đất phẳng (Mặt Trời ở thiên đỉnh = 1), sin <var>h</var>"
+    unit: ""
+    digits: 3
+say:
+  south:
+    en: "On {date_en} the Sun is up for {T} h. At noon it crosses the meridian in the south at {h}°, and a level square metre gets {f} of the sunlight of an overhead Sun."
+    vi: "Ngày {date_vi}, Mặt Trời ở trên đường chân trời {T} h. Lúc giữa trưa nó đi qua kinh tuyến ở phía nam, ở độ cao {h}°, và một mét vuông mặt đất phẳng nhận được {f} lần lượng ánh sáng mà nó nhận khi Mặt Trời ở thiên đỉnh."
+  north:
+    en: "On {date_en} the Sun is up for {T} h. At noon it crosses the meridian in the north at {h}°, and a level square metre gets {f} of the sunlight of an overhead Sun."
+    vi: "Ngày {date_vi}, Mặt Trời ở trên đường chân trời {T} h. Lúc giữa trưa nó đi qua kinh tuyến ở phía bắc, ở độ cao {h}°, và một mét vuông mặt đất phẳng nhận được {f} lần lượng ánh sáng mà nó nhận khi Mặt Trời ở thiên đỉnh."
+  polarday:
+    en: "On {date_en} the Sun does not set: it circles the sky all day. At noon it is at {h}°."
+    vi: "Ngày {date_vi}, Mặt Trời không lặn: nó đi một vòng quanh bầu trời suốt ngày. Lúc giữa trưa nó ở độ cao {h}°."
+  polarnight:
+    en: "On {date_en} the Sun does not rise. At noon its centre is at {h}°, below the horizon."
+    vi: "Ngày {date_vi}, Mặt Trời không mọc. Lúc giữa trưa tâm của nó ở độ cao {h}°, dưới đường chân trời."
+checks:
+  # The start values, Hanoi on 21 June 2027: 87.6 degrees at noon (87.59 in ex:sky-noon-sun), sin h = 0.9991 of
+  # ex:sky-sun-ratio, the day of 13.4 h, the declination 23.44 degrees and the rise at 64.8 degrees of azimuth.
+  - in: {}
+    out: {h: 87.59300959097347, f: 0.9991177135962077, T: 13.412955958396196, dec: 23.436990409026503, A0: 64.77929250579984, date_en: "21 June", say: north}
+  # Hanoi on 22 December: 45.5 degrees at noon (45.53 by hand in the text), sin h = 0.7137, the day of 10.9 h and the
+  # rise at 115 degrees of azimuth.
+  - in: {day: 356}
+    out: {h: 45.53294985632376, f: 0.7136534125280272, T: 10.85588314756751, A0: 115.22181718358684, say: south}
+  # Sydney, 33.87 degrees S: the noon Sun crosses in the north at 32.7 degrees in June and 79.57 in December, and the
+  # day lasts 9.9 h and 14.4 h.
+  - in: {lat: -33.87}
+    out: {h: 32.6930095909735, T: 9.897943206131458, say: north}
+  - in: {lat: -33.87, day: 356}
+    out: {h: 79.56705014367621, T: 14.413305804133415, say: north}
+  # ex:sky-day-60n: the day of 18.87 h at 60 degrees N on 21 June.
+  - in: {lat: 60}
+    out: {T: 18.868500016629696, say: south}
+  # The equator at the March equinox: the day of 12.1 h.
+  - in: {lat: 0, day: 79}
+    out: {T: 12.108593054115772, say: south}
+  # On the polar circle the Sun does not set on 21 June; at 75 degrees N it does not rise on 22 December.
+  - in: {lat: 66.56}
+    out: {T: 24, say: polarday}
+  - in: {lat: 75, day: 356}
+    out: {T: 0, f: 0, say: polarnight}

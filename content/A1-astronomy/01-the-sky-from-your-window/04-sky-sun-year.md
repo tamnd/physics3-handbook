@@ -94,7 +94,7 @@ The Earth at the June solstice, with the sunlight from the right. The tropics of
 
 @fig:sky-sun-paths puts the paths of the Sun of one day in Hanoi on a chart of altitude and azimuth. In June the Sun rises $\qty{25}{°}$ north of east, at the azimuth $\qty{64.8}{°}$, passes almost through the zenith and sets $\qty{25}{°}$ north of west. In December it rises $\qty{25}{°}$ south of east and stays low in the south.
 
-::: figure fig:sky-sun-paths {fig=a1-01-sun-paths width=1}
+::: figure fig:sky-sun-paths {fig=a1-01-sun-paths width=1 interactive=sky-sun-year}
 The path of the Sun across the sky of Hanoi on 21 June, 20 March and 22 December 2027, altitude against azimuth, from `skychart`, with a dot at each hour of the clock. The June path rises at $\qty{65}{°}$ of azimuth, north of east, and crosses the meridian north of the zenith, at $\qty{87.6}{°}$. The December path rises at $\qty{115}{°}$ and crosses at $\qty{45.5}{°}$ in the south.
 :::
 

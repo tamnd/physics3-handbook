@@ -74,7 +74,7 @@ $$ \delta < -(\qty{90}{°} - \phi) . $$ {#eq:sky-never-rises}
 Every star between the two limits rises and sets once a day, @fig:sky-circumpolar. In the south, with $\phi < 0$, the roles of the poles swap.
 :::
 
-::: figure fig:sky-circumpolar {fig=a1-01-circumpolar width=0.9}
+::: figure fig:sky-circumpolar {fig=a1-01-circumpolar width=0.9 interactive=sky-latitude}
 The sphere at $\qty{21}{°}$ N, seen from the west, so that the meridian is the circle of the drawing and the paths of the stars are straight lines at right angles to the axis. Stars with $\delta > \qty{69}{°}$ (the cap round P) never set. Stars with $\delta < -\qty{69}{°}$ (the cap round P′) never rise. The others rise and set. Kochab, Betelgeuse, Canopus and Acrux are marked.
 :::
 

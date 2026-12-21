@@ -42,7 +42,7 @@ The pull of the planets also turns the plane of the orbit itself a little, and t
 
 @fig:sky-pole-path shows the circle that the north celestial pole draws among the stars. Today the pole is near Polaris, and it is still coming closer. It passes nearest to Polaris about 2100, at a distance of $\qty{0.46}{°}$, @fig:sky-polaris-distance, and then moves away.
 
-::: figure fig:sky-pole-path {fig=a1-01-pole-path width=1}
+::: figure fig:sky-pole-path {fig=a1-01-pole-path width=1 interactive=sky-precession}
 The path of the north celestial pole among the stars over one turn of the precession, a circle of radius $\qty{23.44}{°}$ about the pole of the ecliptic (cross), with the dates marked every 2000 years. The pole passes near Thuban in Draco about 2800 BCE, near Polaris about 2100 and near Vega about 14 000. The stars are drawn with the area of each dot growing with its brightness. The circle leaves out the slow change of the tilt, so the dates and the distances are good to about a degree.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Trục quay chuyển động
 source: content/A1-astronomy/01-the-sky-from-your-window/05-sky-moving-axis.md
-source_hash: "d1ce4f1f"
+source_hash: "5df572c7"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ Lực kéo của các hành tinh cũng làm chính mặt phẳng quỹ đạo qu
 
 @fig:sky-pole-path cho thấy đường tròn mà thiên cực bắc vẽ giữa các ngôi sao. Ngày nay thiên cực ở gần Polaris, và nó vẫn đang tiến lại gần hơn. Nó đi qua gần Polaris nhất vào khoảng năm 2100, ở khoảng cách $\qty{0.46}{°}$, @fig:sky-polaris-distance, rồi sau đó rời xa.
 
-::: figure fig:sky-pole-path {fig=a1-01-pole-path width=1}
+::: figure fig:sky-pole-path {fig=a1-01-pole-path width=1 interactive=sky-precession}
 Đường đi của thiên cực bắc giữa các ngôi sao trong một vòng tuế sai, một đường tròn bán kính $\qty{23.44}{°}$ quanh cực hoàng đạo (dấu chữ thập), với các mốc thời gian đánh dấu mỗi 2000 năm. Thiên cực đi qua gần Thuban trong chòm Thiên Long vào khoảng năm 2800 TCN, gần Polaris vào khoảng năm 2100 và gần Vega vào khoảng năm 14 000. Các ngôi sao được vẽ bằng chấm có diện tích tăng theo độ sáng. Đường tròn bỏ qua sự thay đổi chậm của độ nghiêng, nên các mốc thời gian và các khoảng cách chỉ đúng đến khoảng một độ.
 :::
 
