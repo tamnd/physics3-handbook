@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.34pt" height="158.07pt" viewBox="0 0 376.34 158.07">
-<!-- figure m2-12-far-intensity from figs/M2/m2-12-far-intensity.py, function far; no label -->
-<metadata id="m3-figure">{"name": "m2-12-far-intensity", "source": "figs/M2/m2-12-far-intensity.py", "function": "far", "labels": [], "sha256": "9896dd3e6440f37cf652a7eea6c69ae1bb1602d0eff2b981b63291a7a8b17084", "alt": "A graph of the intensity over I1 against the angle theta from minus 90 to 90 degrees. The curve is 4 at 0 degrees, falls to 0 at 14.6 degrees, rises to 4 at 30.3 degrees, falls to 0 at 49.2 degrees and rises again toward the edge, the same on the negative side. A dashed grey line at 2 marks the sum of the two intensities. Rings on the axis mark the four quiet angles."}</metadata>
+<!-- figure m2-12-far-intensity from figs/M2/m2-12-far-intensity.py, function far; fig:itf-far-intensity -->
+<metadata id="m3-figure">{"name": "m2-12-far-intensity", "source": "figs/M2/m2-12-far-intensity.py", "function": "far", "labels": ["fig:itf-far-intensity"], "sha256": "9896dd3e6440f37cf652a7eea6c69ae1bb1602d0eff2b981b63291a7a8b17084", "alt": "A graph of the intensity over I1 against the angle theta from minus 90 to 90 degrees. The curve is 4 at 0 degrees, falls to 0 at 14.6 degrees, rises to 4 at 30.3 degrees, falls to 0 at 49.2 degrees and rises again toward the edge, the same on the negative side. A dashed grey line at 2 marks the sum of the two intensities. Rings on the axis mark the four quiet angles."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

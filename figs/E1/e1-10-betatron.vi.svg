@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.4pt" height="182.73pt" viewBox="0 0 362.4 182.73">
-<!-- figure e1-10-betatron from figs/E1/e1-10-betatron.py, function betatron; no label -->
-<metadata id="m3-figure">{"name": "e1-10-betatron", "source": "figs/E1/e1-10-betatron.py", "function": "betatron", "labels": [], "sha256": "ac65ec12ca665b7f37db2134903be818c73b52aaa34b2171dc81076c06febad4", "alt": "Two panels. (a) A cut through the betatron: an upper and a lower pole whose faces come closer near the vertical axis. Vertical B lines between them are closer together near the axis. The cut of the vacuum tube is on each side at the distance r0 from the axis. (b) The view from above: an electron moves counterclockwise on a circle of radius r0, with dots inside for B out of the page. The arrows of the induced field E along the orbit point clockwise, against the velocity v."}</metadata>
+<!-- figure e1-10-betatron from figs/E1/e1-10-betatron.py, function betatron; fig:far-betatron -->
+<metadata id="m3-figure">{"name": "e1-10-betatron", "source": "figs/E1/e1-10-betatron.py", "function": "betatron", "labels": ["fig:far-betatron"], "sha256": "ac65ec12ca665b7f37db2134903be818c73b52aaa34b2171dc81076c06febad4", "alt": "Two panels. (a) A cut through the betatron: an upper and a lower pole whose faces come closer near the vertical axis. Vertical B lines between them are closer together near the axis. The cut of the vacuum tube is on each side at the distance r0 from the axis. (b) The view from above: an electron moves counterclockwise on a circle of radius r0, with dots inside for B out of the page. The arrows of the induced field E along the orbit point clockwise, against the velocity v."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

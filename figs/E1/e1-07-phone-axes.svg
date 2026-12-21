@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="308.18pt" height="165.79pt" viewBox="0 0 308.18 165.79">
-<!-- figure e1-07-phone-axes from figs/E1/e1-07-phone-axes.py, function phone_axes; no label -->
-<metadata id="m3-figure">{"name": "e1-07-phone-axes", "source": "figs/E1/e1-07-phone-axes.py", "function": "phone_axes", "labels": [], "sha256": "19e5106342cf2c608b44c6c29283fb5a91448a08ba39f196a31c2193d4b00801", "alt": "Two panels. The first shows a phone from the front, with three axes drawn from the middle of its screen: x to the right, y up toward the top of the phone, and z out of the screen, shown by a dot in a circle. The second is a side view, seen from the west, with a horizontal line. An arrow B points to the right, north, and down at the angle I below the horizontal. Dashed lines show its horizontal part H toward the north and its downward part Z."}</metadata>
+<!-- figure e1-07-phone-axes from figs/E1/e1-07-phone-axes.py, function phone_axes; fig:mag-phone-axes -->
+<metadata id="m3-figure">{"name": "e1-07-phone-axes", "source": "figs/E1/e1-07-phone-axes.py", "function": "phone_axes", "labels": ["fig:mag-phone-axes"], "sha256": "19e5106342cf2c608b44c6c29283fb5a91448a08ba39f196a31c2193d4b00801", "alt": "Two panels. The first shows a phone from the front, with three axes drawn from the middle of its screen: x to the right, y up toward the top of the phone, and z out of the screen, shown by a dot in a circle. The second is a side view, seen from the west, with a horizontal line. An arrow B points to the right, north, and down at the angle I below the horizontal. Dashed lines show its horizontal part H toward the north and its downward part Z."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.95pt" height="161.29pt" viewBox="0 0 373.95 161.29">
-<!-- figure e1-10-generator-emf from figs/E1/e1-10-generator-emf.py, function generator_emf; no label -->
-<metadata id="m3-figure">{"name": "e1-10-generator-emf", "source": "figs/E1/e1-10-generator-emf.py", "function": "generator_emf", "labels": [], "sha256": "57f1be7223523b4302f8725277dadb4f55d18236a728d9348ead4b3102b7ac18", "alt": "Two graphs against the time from 0 to 40 milliseconds, two periods. The first shows the flux linkage as a cosine wave with the peak 0.20 webers. The second shows the emf as a sine wave with the peak 63 volts. Dotted lines at 0, 10, 20 and 30 milliseconds pass through the peaks of the flux and the zeros of the emf."}</metadata>
+<!-- figure e1-10-generator-emf from figs/E1/e1-10-generator-emf.py, function generator_emf; fig:far-generator-emf -->
+<metadata id="m3-figure">{"name": "e1-10-generator-emf", "source": "figs/E1/e1-10-generator-emf.py", "function": "generator_emf", "labels": ["fig:far-generator-emf"], "sha256": "57f1be7223523b4302f8725277dadb4f55d18236a728d9348ead4b3102b7ac18", "alt": "Two graphs against the time from 0 to 40 milliseconds, two periods. The first shows the flux linkage as a cosine wave with the peak 0.20 webers. The second shows the emf as a sine wave with the peak 63 volts. Dotted lines at 0, 10, 20 and 30 milliseconds pass through the peaks of the flux and the zeros of the emf."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

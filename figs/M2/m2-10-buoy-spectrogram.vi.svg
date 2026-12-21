@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.1pt" height="178.38pt" viewBox="0 0 371.1 178.38">
-<!-- figure m2-10-buoy-spectrogram from figs/M2/m2-10-buoy-spectrogram.py, function spectrogram; no label -->
-<metadata id="m3-figure">{"name": "m2-10-buoy-spectrogram", "source": "figs/M2/m2-10-buoy-spectrogram.py", "function": "spectrogram", "labels": [], "sha256": "722e270a69ebf5cb0fba6d1fae688a6283d94a6996e0ea4f7cb3385d00dc7921", "alt": "A map of the wave energy measured by a buoy off southern California from 26 to 30 November 2024. Time runs to the right over five days and the frequency goes up from 0.04 to 0.11 hertz. A dark band of swell appears near 0.05 hertz during the second day and climbs on a straight slant to about 0.07 hertz on the fifth day. A dashed line follows the band; two dotted lines close to it show the spread of the fits."}</metadata>
+<!-- figure m2-10-buoy-spectrogram from figs/M2/m2-10-buoy-spectrogram.py, function spectrogram; fig:dsp-buoy-spectrogram -->
+<metadata id="m3-figure">{"name": "m2-10-buoy-spectrogram", "source": "figs/M2/m2-10-buoy-spectrogram.py", "function": "spectrogram", "labels": ["fig:dsp-buoy-spectrogram"], "sha256": "722e270a69ebf5cb0fba6d1fae688a6283d94a6996e0ea4f7cb3385d00dc7921", "alt": "A map of the wave energy measured by a buoy off southern California from 26 to 30 November 2024. Time runs to the right over five days and the frequency goes up from 0.04 to 0.11 hertz. A dark band of swell appears near 0.05 hertz during the second day and climbs on a straight slant to about 0.07 hertz on the fifth day. A dashed line follows the band; two dotted lines close to it show the spread of the fits."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

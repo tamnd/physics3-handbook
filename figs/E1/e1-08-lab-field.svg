@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.63pt" height="140.38pt" viewBox="0 0 375.63 140.38">
-<!-- figure e1-08-lab-field from figs/E1/e1-08-lab-field.py, function labfield; no label -->
-<metadata id="m3-figure">{"name": "e1-08-lab-field", "source": "figs/E1/e1-08-lab-field.py", "function": "labfield", "labels": [], "sha256": "34e5c50c6cb3d6ad4195a71b60b75c37a7b4c45cfb309d89ddee0973445d7e49", "alt": "(a) A graph of the field on the axis of the coil, in microtesla, against z from 0 to 12 centimetres. Thirteen points follow a falling bell curve from about 420 at the centre to about 17 at 12 centimetres. (b) The same points against u, which runs from 0 to 1; they lie on a straight line through the origin with a slope of about 418 microtesla."}</metadata>
+<!-- figure e1-08-lab-field from figs/E1/e1-08-lab-field.py, function labfield; fig:bsv-lab-field -->
+<metadata id="m3-figure">{"name": "e1-08-lab-field", "source": "figs/E1/e1-08-lab-field.py", "function": "labfield", "labels": ["fig:bsv-lab-field"], "sha256": "34e5c50c6cb3d6ad4195a71b60b75c37a7b4c45cfb309d89ddee0973445d7e49", "alt": "(a) A graph of the field on the axis of the coil, in microtesla, against z from 0 to 12 centimetres. Thirteen points follow a falling bell curve from about 420 at the centre to about 17 at 12 centimetres. (b) The same points against u, which runs from 0 to 1; they lie on a straight line through the origin with a slope of about 418 microtesla."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

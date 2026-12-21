@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="50.18pt" viewBox="0 0 378.1 50.18">
-<!-- figure m2-front-one-to-many from figs/M2/m2-front-one-to-many.py, function one_to_many; no label -->
-<metadata id="m3-figure">{"name": "m2-front-one-to-many", "source": "figs/M2/m2-front-one-to-many.py", "function": "one_to_many", "labels": [], "sha256": "7b549f8b6384e4e50d6ecce7cbbfcfc6e4f5e74169d88306057e3fd852b3bbe9", "alt": "Four small drawings in a row. The first is one block on a spring fixed to a wall. The second is two blocks joined by three springs between two walls, with arrows that show the blocks moving in opposite directions. The third is a string with five beads, fixed at both ends, bent into one and a half waves; a dashed sine curve passes through the beads. The fourth is a smooth string in the same shape."}</metadata>
+<!-- figure m2-front-one-to-many from figs/M2/m2-front-one-to-many.py, function one_to_many; fig:m2-one-to-many -->
+<metadata id="m3-figure">{"name": "m2-front-one-to-many", "source": "figs/M2/m2-front-one-to-many.py", "function": "one_to_many", "labels": ["fig:m2-one-to-many"], "sha256": "7b549f8b6384e4e50d6ecce7cbbfcfc6e4f5e74169d88306057e3fd852b3bbe9", "alt": "Four small drawings in a row. The first is one block on a spring fixed to a wall. The second is two blocks joined by three springs between two walls, with arrows that show the blocks moving in opposite directions. The third is a string with five beads, fixed at both ends, bent into one and a half waves; a dashed sine curve passes through the beads. The fourth is a smooth string in the same shape."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

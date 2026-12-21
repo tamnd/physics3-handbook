@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.3pt" height="176.99pt" viewBox="0 0 363.3 176.99">
-<!-- figure m2-11-doppler-observer from figs/M2/m2-11-doppler-observer.py, function observer; no label -->
-<metadata id="m3-figure">{"name": "m2-11-doppler-observer", "source": "figs/M2/m2-11-doppler-observer.py", "function": "observer", "labels": [], "sha256": "b939239d18af9527f7f013ded61b8d8161d329c4e69fcede4d38612c23ef82f3", "alt": "A graph of position x against time t. Parallel grey lines rising to the right are the crests that move away from a source at x equal to 0 at the speed v. A horizontal line is an observer at rest; dots mark the crests it meets, one each period. A line that slopes down is an observer who moves toward the source at half the speed of sound; its dots, where it meets the crests, are closer together in time."}</metadata>
+<!-- figure m2-11-doppler-observer from figs/M2/m2-11-doppler-observer.py, function observer; fig:wsp-doppler-observer -->
+<metadata id="m3-figure">{"name": "m2-11-doppler-observer", "source": "figs/M2/m2-11-doppler-observer.py", "function": "observer", "labels": ["fig:wsp-doppler-observer"], "sha256": "b939239d18af9527f7f013ded61b8d8161d329c4e69fcede4d38612c23ef82f3", "alt": "A graph of position x against time t. Parallel grey lines rising to the right are the crests that move away from a source at x equal to 0 at the speed v. A horizontal line is an observer at rest; dots mark the crests it meets, one each period. A line that slopes down is an observer who moves toward the source at half the speed of sound; its dots, where it meets the crests, are closer together in time."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

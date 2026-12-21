@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376pt" height="100.63pt" viewBox="0 0 376 100.63">
-<!-- figure m2-back-beats from figs/M2/m2-back-beats.py, function beats; no label -->
-<metadata id="m3-figure">{"name": "m2-back-beats", "source": "figs/M2/m2-back-beats.py", "function": "beats", "labels": [], "sha256": "a1e6268bb20b030b587df03c04e049b60a6e3725b4ba3a5343ce364a211da6c6", "alt": "A graph against t from 0 to 63 of a fast oscillation whose size swells and shrinks. Two dashed curves, plus and minus 2 cos of 0.1 t, enclose it. The size is 2 at t equals 0, falls to zero near 15.7, is 2 again near 31.4, and falls to zero near 47.1."}</metadata>
+<!-- figure m2-back-beats from figs/M2/m2-back-beats.py, function beats; fig:m2-back-beats -->
+<metadata id="m3-figure">{"name": "m2-back-beats", "source": "figs/M2/m2-back-beats.py", "function": "beats", "labels": ["fig:m2-back-beats"], "sha256": "a1e6268bb20b030b587df03c04e049b60a6e3725b4ba3a5343ce364a211da6c6", "alt": "A graph against t from 0 to 63 of a fast oscillation whose size swells and shrinks. Two dashed curves, plus and minus 2 cos of 0.1 t, enclose it. The size is 2 at t equals 0, falls to zero near 15.7, is 2 again near 31.4, and falls to zero near 47.1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

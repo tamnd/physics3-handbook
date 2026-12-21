@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="262.03pt" height="190.24pt" viewBox="0 0 262.03 190.24">
-<!-- figure m1-11-sidereal-month from figs/M1/m1-11-sidereal-month.py, function sidereal_month; no label -->
-<metadata id="m3-figure">{"name": "m1-11-sidereal-month", "source": "figs/M1/m1-11-sidereal-month.py", "function": "sidereal_month", "labels": [], "sha256": "1acc309f7878edc4fba60729fa87f43cf82360528ffdc9bc937c3064f0f1f609", "alt": "A view from above, not to scale: the Sun in the middle, and an arc of the orbit of the Earth. At t = 0 the Moon lies between the Earth and the Sun: a new Moon. After 27.3 days the Earth has moved 26.9 degrees along its orbit. The Moon points again to the same far star, but it is not yet on the line to the Sun: it must turn 26.9 degrees more. The next new Moon comes after 29.5 days."}</metadata>
+<!-- figure m1-11-sidereal-month from figs/M1/m1-11-sidereal-month.py, function sidereal_month; fig:sidereal-month -->
+<metadata id="m3-figure">{"name": "m1-11-sidereal-month", "source": "figs/M1/m1-11-sidereal-month.py", "function": "sidereal_month", "labels": ["fig:sidereal-month"], "sha256": "1acc309f7878edc4fba60729fa87f43cf82360528ffdc9bc937c3064f0f1f609", "alt": "A view from above, not to scale: the Sun in the middle, and an arc of the orbit of the Earth. At t = 0 the Moon lies between the Earth and the Sun: a new Moon. After 27.3 days the Earth has moved 26.9 degrees along its orbit. The Moon points again to the same far star, but it is not yet on the line to the Sun: it must turn 26.9 degrees more. The next new Moon comes after 29.5 days."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

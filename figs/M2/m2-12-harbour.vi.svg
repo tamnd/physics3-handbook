@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="262.62pt" height="216.2pt" viewBox="0 0 262.62 216.2">
-<!-- figure m2-12-harbour from figs/M2/m2-12-harbour.py, function harbour; no label -->
-<metadata id="m3-figure">{"name": "m2-12-harbour", "source": "figs/M2/m2-12-harbour.py", "function": "harbour", "labels": [], "sha256": "7b79eb07c0d2aeb96dc8e2b9e70b10d69c62ab0faa442b1b747d6ebbd22fae21", "alt": "A top view of a harbour, to scale, with a scale bar of 200 metres. A straight breakwater crosses the picture with a mouth 200 metres wide in the middle. Below it, in the open sea, straight crests of the swell arrive head on. Above it, inside the harbour, the crests spread out from the mouth as arcs. The arcs are dark in a fan straight ahead, fade toward the sides, and break near two dashed lines that leave the mouth at 27.5 degrees on each side of the straight-ahead line."}</metadata>
+<!-- figure m2-12-harbour from figs/M2/m2-12-harbour.py, function harbour; fig:itf-harbour -->
+<metadata id="m3-figure">{"name": "m2-12-harbour", "source": "figs/M2/m2-12-harbour.py", "function": "harbour", "labels": ["fig:itf-harbour"], "sha256": "7b79eb07c0d2aeb96dc8e2b9e70b10d69c62ab0faa442b1b747d6ebbd22fae21", "alt": "A top view of a harbour, to scale, with a scale bar of 200 metres. A straight breakwater crosses the picture with a mouth 200 metres wide in the middle. Below it, in the open sea, straight crests of the swell arrive head on. Above it, inside the harbour, the crests spread out from the mouth as arcs. The arcs are dark in a fan straight ahead, fade toward the sides, and break near two dashed lines that leave the mouth at 27.5 degrees on each side of the straight-ahead line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.94pt" height="93.21pt" viewBox="0 0 377.94 93.21">
-<!-- figure e1-10-magnet-coil from figs/E1/e1-10-magnet-coil.py, function magnet_coil; no label -->
-<metadata id="m3-figure">{"name": "e1-10-magnet-coil", "source": "figs/E1/e1-10-magnet-coil.py", "function": "magnet_coil", "labels": [], "sha256": "28926c44c2b07795a99f410d9f77c0e5508ca263075de94c7873a33c92225466", "alt": "Three panels, each with a bar magnet on the left, north pole to the right, a coil on the right and a meter with a dial below the coil. (a) The magnet moves toward the coil and the needle swings to the right. (b) The magnet rests inside the coil and the needle stays at zero. (c) The magnet moves away and the needle swings to the left."}</metadata>
+<!-- figure e1-10-magnet-coil from figs/E1/e1-10-magnet-coil.py, function magnet_coil; fig:far-magnet-coil -->
+<metadata id="m3-figure">{"name": "e1-10-magnet-coil", "source": "figs/E1/e1-10-magnet-coil.py", "function": "magnet_coil", "labels": ["fig:far-magnet-coil"], "sha256": "28926c44c2b07795a99f410d9f77c0e5508ca263075de94c7873a33c92225466", "alt": "Three panels, each with a bar magnet on the left, north pole to the right, a coil on the right and a meter with a dial below the coil. (a) The magnet moves toward the coil and the needle swings to the right. (b) The magnet rests inside the coil and the needle stays at zero. (c) The magnet moves away and the needle swings to the left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

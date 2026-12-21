@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.77pt" height="35.75pt" viewBox="0 0 301.77 35.75">
-<!-- figure m2-11-doppler-signs from figs/M2/m2-11-doppler-signs.py, function signs; no label -->
-<metadata id="m3-figure">{"name": "m2-11-doppler-signs", "source": "figs/M2/m2-11-doppler-signs.py", "function": "signs", "labels": [], "sha256": "8c85c3e8baaa3a9c5639e018900bbb9353761393e20084c26f6414a4c9e7bbe4", "alt": "A source S on the left and an observer O on the right on one line. An arrow v src from S points right, toward O, and an arrow v obs from O points left, toward S. The words say that each speed is positive toward the other and is measured relative to the air."}</metadata>
+<!-- figure m2-11-doppler-signs from figs/M2/m2-11-doppler-signs.py, function signs; fig:wsp-doppler-signs -->
+<metadata id="m3-figure">{"name": "m2-11-doppler-signs", "source": "figs/M2/m2-11-doppler-signs.py", "function": "signs", "labels": ["fig:wsp-doppler-signs"], "sha256": "8c85c3e8baaa3a9c5639e018900bbb9353761393e20084c26f6414a4c9e7bbe4", "alt": "A source S on the left and an observer O on the right on one line. An arrow v src from S points right, toward O, and an arrow v obs from O points left, toward S. The words say that each speed is positive toward the other and is measured relative to the air."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

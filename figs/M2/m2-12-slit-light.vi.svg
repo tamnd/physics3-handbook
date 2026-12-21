@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.67pt" height="165.15pt" viewBox="0 0 378.67 165.15">
-<!-- figure m2-12-slit-light from figs/M2/m2-12-slit-light.py, function slit; no label -->
-<metadata id="m3-figure">{"name": "m2-12-slit-light", "source": "figs/M2/m2-12-slit-light.py", "function": "slit", "labels": [], "sha256": "23fe42359a9dd2385ceee5ac86826a015f620a446b5a0a355da5ce45d0a93013", "alt": "Two parts that share one horizontal axis, the position on a screen from minus 40 to 40 millimetres. Top: a strip of the screen with a wide bright red band in the middle and weaker, narrower bands on each side, separated by dark places. Bottom: a graph of intensity divided by its middle value against the position. It has a tall peak in the middle with zeros at minus and plus 12.7 millimetres, and small side peaks beyond."}</metadata>
+<!-- figure m2-12-slit-light from figs/M2/m2-12-slit-light.py, function slit; fig:itf-slit-light -->
+<metadata id="m3-figure">{"name": "m2-12-slit-light", "source": "figs/M2/m2-12-slit-light.py", "function": "slit", "labels": ["fig:itf-slit-light"], "sha256": "23fe42359a9dd2385ceee5ac86826a015f620a446b5a0a355da5ce45d0a93013", "alt": "Two parts that share one horizontal axis, the position on a screen from minus 40 to 40 millimetres. Top: a strip of the screen with a wide bright red band in the middle and weaker, narrower bands on each side, separated by dark places. Bottom: a graph of intensity divided by its middle value against the position. It has a tall peak in the middle with zeros at minus and plus 12.7 millimetres, and small side peaks beyond."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

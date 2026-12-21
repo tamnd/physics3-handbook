@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="230.7pt" height="150.47pt" viewBox="0 0 230.7 150.47">
-<!-- figure m2-10-exr-wake-photo from figs/M2/m2-10-exr-wake-photo.py, function photo; no label -->
-<metadata id="m3-figure">{"name": "m2-10-exr-wake-photo", "source": "figs/M2/m2-10-exr-wake-photo.py", "function": "photo", "labels": [], "sha256": "ba979fba878802302df2cf5e4751c9244d35e2ece0b931d0f3194b328aff4d98", "alt": "A view from above of the waves behind a boat that moves to the right on deep water. Curved crests fill a wedge behind the boat. On the track, the crests across the track are 8.0 metres apart. A scale bar shows 10 metres."}</metadata>
+<!-- figure m2-10-exr-wake-photo from figs/M2/m2-10-exr-wake-photo.py, function photo; fig:dsp-exr-wake-photo -->
+<metadata id="m3-figure">{"name": "m2-10-exr-wake-photo", "source": "figs/M2/m2-10-exr-wake-photo.py", "function": "photo", "labels": ["fig:dsp-exr-wake-photo"], "sha256": "ba979fba878802302df2cf5e4751c9244d35e2ece0b931d0f3194b328aff4d98", "alt": "A view from above of the waves behind a boat that moves to the right on deep water. Curved crests fill a wedge behind the boat. On the track, the crests across the track are 8.0 metres apart. A scale bar shows 10 metres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

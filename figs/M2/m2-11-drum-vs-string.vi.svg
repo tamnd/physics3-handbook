@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="307.2pt" height="129.15pt" viewBox="0 0 307.2 129.15">
-<!-- figure m2-11-drum-vs-string from figs/M2/m2-11-drum-vs-string.py, function drum_vs_string; no label -->
-<metadata id="m3-figure">{"name": "m2-11-drum-vs-string", "source": "figs/M2/m2-11-drum-vs-string.py", "function": "drum_vs_string", "labels": [], "sha256": "bbf8fdc323376ffbe4c5fdc81b49ee7c1a4519a53095575db1af7703d31d4b09", "alt": "Two rows of spikes on one scale of frequency divided by the lowest frequency, from 0 to 4. Top row, a string: spikes at exactly 1, 2, 3 and 4, on the dotted lines of the whole numbers. Bottom row, a drum: spikes at 1, 1.59, 2.14, 2.30, 2.65, 2.92, 3.16, 3.50, 3.60 and 3.65. Only the first sits on a whole number, and above 3 the spikes crowd together."}</metadata>
+<!-- figure m2-11-drum-vs-string from figs/M2/m2-11-drum-vs-string.py, function drum_vs_string; fig:wsp-drum-vs-string -->
+<metadata id="m3-figure">{"name": "m2-11-drum-vs-string", "source": "figs/M2/m2-11-drum-vs-string.py", "function": "drum_vs_string", "labels": ["fig:wsp-drum-vs-string"], "sha256": "bbf8fdc323376ffbe4c5fdc81b49ee7c1a4519a53095575db1af7703d31d4b09", "alt": "Two rows of spikes on one scale of frequency divided by the lowest frequency, from 0 to 4. Top row, a string: spikes at exactly 1, 2, 3 and 4, on the dotted lines of the whole numbers. Bottom row, a drum: spikes at 1, 1.59, 2.14, 2.30, 2.65, 2.92, 3.16, 3.50, 3.60 and 3.65. Only the first sits on a whole number, and above 3 the spikes crowd together."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

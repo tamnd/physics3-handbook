@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.22pt" height="157.96pt" viewBox="0 0 378.22 157.96">
-<!-- figure m2-10-piano-stretch from figs/M2/m2-10-piano-stretch.py, function stretch; no label -->
-<metadata id="m3-figure">{"name": "m2-10-piano-stretch", "source": "figs/M2/m2-10-piano-stretch.py", "function": "stretch", "labels": [], "sha256": "1537b333b5e632b9db4ea15dfdb5269fcef14fe5b295e64a426c5b5f15864b95", "alt": "Two small plots of the partials of the notes C4 and C5, in cents above the exact multiples of the fundamental of C4. The partials 2, 4, 6 and 8 of C4 are 0.9, 4.5, 10.4 and 18.7 cents sharp. Left: C5 tuned to exactly twice the frequency of C4; its first partial is 0.9 cents below the second partial of C4. Right: C5 raised by 0.9 cents; its first partial now meets the second partial of C4."}</metadata>
+<!-- figure m2-10-piano-stretch from figs/M2/m2-10-piano-stretch.py, function stretch; fig:dsp-piano-stretch -->
+<metadata id="m3-figure">{"name": "m2-10-piano-stretch", "source": "figs/M2/m2-10-piano-stretch.py", "function": "stretch", "labels": ["fig:dsp-piano-stretch"], "sha256": "1537b333b5e632b9db4ea15dfdb5269fcef14fe5b295e64a426c5b5f15864b95", "alt": "Two small plots of the partials of the notes C4 and C5, in cents above the exact multiples of the fundamental of C4. The partials 2, 4, 6 and 8 of C4 are 0.9, 4.5, 10.4 and 18.7 cents sharp. Left: C5 tuned to exactly twice the frequency of C4; its first partial is 0.9 cents below the second partial of C4. Right: C5 raised by 0.9 cents; its first partial now meets the second partial of C4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

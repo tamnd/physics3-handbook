@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="385.4pt" height="137.39pt" viewBox="0 0 385.4 137.39">
-<!-- figure e1-10-ring-force from figs/E1/e1-10-ring-force.py, function ring_force; no label -->
-<metadata id="m3-figure">{"name": "e1-10-ring-force", "source": "figs/E1/e1-10-ring-force.py", "function": "ring_force", "labels": [], "sha256": "21731eedece983ae3ad6aaacdd9d59e5fdc8c7f302ae71806198ea4f9a079433", "alt": "Two graphs against the time t over one period of 20 ms. (a) The current in the coil is a cosine. The emf of the ring is a sine, a quarter period later. The current in the ring follows the emf 2.5 ms later. (b) The force on the ring away from the coil. For a ring with no lag it swings equally up and down about 0, between minus 0.5 and 0.5. For a lag of 45 degrees it swings between minus 0.10 and 0.60 about a mean of 0.25, and it pushes for three quarters of the time."}</metadata>
+<!-- figure e1-10-ring-force from figs/E1/e1-10-ring-force.py, function ring_force; fig:far-ring-force -->
+<metadata id="m3-figure">{"name": "e1-10-ring-force", "source": "figs/E1/e1-10-ring-force.py", "function": "ring_force", "labels": ["fig:far-ring-force"], "sha256": "21731eedece983ae3ad6aaacdd9d59e5fdc8c7f302ae71806198ea4f9a079433", "alt": "Two graphs against the time t over one period of 20 ms. (a) The current in the coil is a cosine. The emf of the ring is a sine, a quarter period later. The current in the ring follows the emf 2.5 ms later. (b) The force on the ring away from the coil. For a ring with no lag it swings equally up and down about 0, between minus 0.5 and 0.5. For a lag of 45 degrees it swings between minus 0.10 and 0.60 about a mean of 0.25, and it pushes for three quarters of the time."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

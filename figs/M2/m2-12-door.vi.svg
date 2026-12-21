@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.93pt" height="169.72pt" viewBox="0 0 371.93 169.72">
-<!-- figure m2-12-door from figs/M2/m2-12-door.py, function door; no label -->
-<metadata id="m3-figure">{"name": "m2-12-door", "source": "figs/M2/m2-12-door.py", "function": "door", "labels": [], "sha256": "e184b5dbd4014a470d31bb8b203c2612f80412c1cc8056d7b8fd3406ef837b26", "alt": "Two top views of a room behind a door 0.9 metres wide in the middle of the bottom wall, with arrows below the wall for the sound that arrives from the hall, and a key of shades on the right. Left, at 200 hertz: the shade fills the whole room, darkest straight ahead and still medium near the walls on each side. Right, at 5 kilohertz: the dark shade is a narrow strip about as wide as the door that runs straight across the room, with thin light fringes beside it; two dashed lines leave the door at 4.4 degrees on each side."}</metadata>
+<!-- figure m2-12-door from figs/M2/m2-12-door.py, function door; fig:itf-door -->
+<metadata id="m3-figure">{"name": "m2-12-door", "source": "figs/M2/m2-12-door.py", "function": "door", "labels": ["fig:itf-door"], "sha256": "e184b5dbd4014a470d31bb8b203c2612f80412c1cc8056d7b8fd3406ef837b26", "alt": "Two top views of a room behind a door 0.9 metres wide in the middle of the bottom wall, with arrows below the wall for the sound that arrives from the hall, and a key of shades on the right. Left, at 200 hertz: the shade fills the whole room, darkest straight ahead and still medium near the walls on each side. Right, at 5 kilohertz: the dark shade is a narrow strip about as wide as the door that runs straight across the room, with thin light fringes beside it; two dashed lines leave the door at 4.4 degrees on each side."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

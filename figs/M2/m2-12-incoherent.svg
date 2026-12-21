@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.5pt" height="154.08pt" viewBox="0 0 359.5 154.08">
-<!-- figure m2-12-incoherent from figs/M2/m2-12-incoherent.py, function incoherent; no label -->
-<metadata id="m3-figure">{"name": "m2-12-incoherent", "source": "figs/M2/m2-12-incoherent.py", "function": "incoherent", "labels": [], "sha256": "c4d789f377c0e206b5898e72f403f4c55f8eeffa8a77cd6b65c46563628b3dec", "alt": "Two graphs of the intensity over I1 against the angle theta from minus 90 to 90 degrees. Left: four thin curves, each between 0 and 4, with their peaks and zeros at different angles. Right: the mean of 20000 such curves, a red line that stays close to a dashed line at 2 at every angle."}</metadata>
+<!-- figure m2-12-incoherent from figs/M2/m2-12-incoherent.py, function incoherent; fig:itf-incoherent -->
+<metadata id="m3-figure">{"name": "m2-12-incoherent", "source": "figs/M2/m2-12-incoherent.py", "function": "incoherent", "labels": ["fig:itf-incoherent"], "sha256": "c4d789f377c0e206b5898e72f403f4c55f8eeffa8a77cd6b65c46563628b3dec", "alt": "Two graphs of the intensity over I1 against the angle theta from minus 90 to 90 degrees. Left: four thin curves, each between 0 and 4, with their peaks and zeros at different angles. Right: the mean of 20000 such curves, a red line that stays close to a dashed line at 2 at every angle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

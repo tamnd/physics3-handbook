@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="250.71pt" height="250.71pt" viewBox="0 0 250.71 250.71">
-<!-- figure m2-12-asymptotes from figs/M2/m2-12-asymptotes.py, function asymptotes; no label -->
-<metadata id="m3-figure">{"name": "m2-12-asymptotes", "source": "figs/M2/m2-12-asymptotes.py", "function": "asymptotes", "labels": [], "sha256": "3f6d6afe4565df88cee0e9455e11a34f46879ab97480e55d6893c8afad538d05", "alt": "A view from above, with axes x and y in metres. Two sources S1 and S2 sit one metre apart on the axis y, with the centre O between them. Two red curves start near S1 and bend out to the right: the quiet lines for a path difference of half a wavelength and of three halves. Each curve comes close to a dashed grey straight line through O, at 14.6 and 49.2 degrees from the axis x. A vertical line at x equal to 3 metres crosses each curve at a dot, with a ring for the far-away rule almost on top of it."}</metadata>
+<!-- figure m2-12-asymptotes from figs/M2/m2-12-asymptotes.py, function asymptotes; fig:itf-asymptotes -->
+<metadata id="m3-figure">{"name": "m2-12-asymptotes", "source": "figs/M2/m2-12-asymptotes.py", "function": "asymptotes", "labels": ["fig:itf-asymptotes"], "sha256": "3f6d6afe4565df88cee0e9455e11a34f46879ab97480e55d6893c8afad538d05", "alt": "A view from above, with axes x and y in metres. Two sources S1 and S2 sit one metre apart on the axis y, with the centre O between them. Two red curves start near S1 and bend out to the right: the quiet lines for a path difference of half a wavelength and of three halves. Each curve comes close to a dashed grey straight line through O, at 14.6 and 49.2 degrees from the axis x. A vertical line at x equal to 3 metres crosses each curve at a dot, with a ring for the far-away rule almost on top of it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.33pt" height="107.69pt" viewBox="0 0 376.33 107.69">
-<!-- figure m2-10-lab-setup from figs/M2/m2-10-lab-setup.py, function setup; no label -->
-<metadata id="m3-figure">{"name": "m2-10-lab-setup", "source": "figs/M2/m2-10-lab-setup.py", "function": "setup", "labels": [], "sha256": "aafe46a905a3b7216c72398b3886c4c14c27985c26e4e2d5a0849c1868dab6a9", "alt": "A side view of the lab. A glass dish stands on white paper and holds a shallow layer of water. To its left a loudspeaker lies on books with its cone facing up. A bendy straw is taped to the cone, reaches over the wall of the dish and dips its tip into the water. Ripples spread from the tip. High above, a lamp shines down, and the crests of the ripples make bright lines on the paper under the dish. Marks show the depth h of the water, the height s of the water surface above the paper and the height H of the lamp."}</metadata>
+<!-- figure m2-10-lab-setup from figs/M2/m2-10-lab-setup.py, function setup; fig:dsp-lab-setup -->
+<metadata id="m3-figure">{"name": "m2-10-lab-setup", "source": "figs/M2/m2-10-lab-setup.py", "function": "setup", "labels": ["fig:dsp-lab-setup"], "sha256": "aafe46a905a3b7216c72398b3886c4c14c27985c26e4e2d5a0849c1868dab6a9", "alt": "A side view of the lab. A glass dish stands on white paper and holds a shallow layer of water. To its left a loudspeaker lies on books with its cone facing up. A bendy straw is taped to the cone, reaches over the wall of the dish and dips its tip into the water. Ripples spread from the tip. High above, a lamp shines down, and the crests of the ripples make bright lines on the paper under the dish. Marks show the depth h of the water, the height s of the water surface above the paper and the height H of the lamp."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

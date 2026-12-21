@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="238.16pt" height="154.3pt" viewBox="0 0 238.16 154.3">
-<!-- figure m2-10-chord-tangent from figs/M2/m2-10-chord-tangent.py, function chord_tangent; no label -->
-<metadata id="m3-figure">{"name": "m2-10-chord-tangent", "source": "figs/M2/m2-10-chord-tangent.py", "function": "chord_tangent", "labels": [], "sha256": "00c27ecfe65a8bfb8c72da2f137aa42eba4eb5772da383a265e72a3743bab933", "alt": "A graph of the angular frequency omega against the wave number k for the chain of beads. The curve rises from the origin, bends over and is flat at k equal to pi over a. At one point on the curve, a straight chord from the origin has the slope of the phase velocity, and the tangent line has the smaller slope of the group velocity."}</metadata>
+<!-- figure m2-10-chord-tangent from figs/M2/m2-10-chord-tangent.py, function chord_tangent; fig:dsp-chord-tangent -->
+<metadata id="m3-figure">{"name": "m2-10-chord-tangent", "source": "figs/M2/m2-10-chord-tangent.py", "function": "chord_tangent", "labels": ["fig:dsp-chord-tangent"], "sha256": "00c27ecfe65a8bfb8c72da2f137aa42eba4eb5772da383a265e72a3743bab933", "alt": "A graph of the angular frequency omega against the wave number k for the chain of beads. The curve rises from the origin, bends over and is flat at k equal to pi over a. At one point on the curve, a straight chord from the origin has the slope of the phase velocity, and the tangent line has the smaller slope of the group velocity."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

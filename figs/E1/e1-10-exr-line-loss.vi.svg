@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.56pt" height="70.42pt" viewBox="0 0 302.56 70.42">
-<!-- figure e1-10-exr-line-loss from figs/E1/e1-10-exr-line-loss.py, function exr_line_loss; no label -->
-<metadata id="m3-figure">{"name": "e1-10-exr-line-loss", "source": "figs/E1/e1-10-exr-line-loss.py", "function": "exr_line_loss", "labels": [], "sha256": "ac873db519b0ca89beaa49020dda80c1726f76e3b4e9e167dd35d94c47b6b585", "alt": "A box on the left marked substation and a box on the right marked town, joined by two long wires. The upper wire has a resistor R = 0.50 ohm, with wavy marks of heat above it. Arrows I point toward the town along the upper wire and back along the lower one. The town is marked 2.0 megawatts."}</metadata>
+<!-- figure e1-10-exr-line-loss from figs/E1/e1-10-exr-line-loss.py, function exr_line_loss; fig:far-exr-line-loss -->
+<metadata id="m3-figure">{"name": "e1-10-exr-line-loss", "source": "figs/E1/e1-10-exr-line-loss.py", "function": "exr_line_loss", "labels": ["fig:far-exr-line-loss"], "sha256": "ac873db519b0ca89beaa49020dda80c1726f76e3b4e9e167dd35d94c47b6b585", "alt": "A box on the left marked substation and a box on the right marked town, joined by two long wires. The upper wire has a resistor R = 0.50 ohm, with wavy marks of heat above it. Arrows I point toward the town along the upper wire and back along the lower one. The town is marked 2.0 megawatts."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

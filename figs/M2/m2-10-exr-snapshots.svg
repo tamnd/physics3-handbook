@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.83pt" height="134.09pt" viewBox="0 0 373.83 134.09">
-<!-- figure m2-10-exr-snapshots from figs/M2/m2-10-exr-snapshots.py, function snapshots; no label -->
-<metadata id="m3-figure">{"name": "m2-10-exr-snapshots", "source": "figs/M2/m2-10-exr-snapshots.py", "function": "snapshots", "labels": [], "sha256": "ac594aa4e09264d575d8c62d87dcba2a16c327c7e86c888a3c4ebbd014d88281", "alt": "Two snapshots of a wave on a scale in centimetres, the top one at time zero and the bottom one 0.10 seconds later. The wave comes in groups. A dot marks one crest: it is at 40 centimetres at first and at 42 centimetres later. Open circles mark the points where the groups have zero height: they are at 20 and 60 centimetres at first and at 23 and 63 centimetres later."}</metadata>
+<!-- figure m2-10-exr-snapshots from figs/M2/m2-10-exr-snapshots.py, function snapshots; fig:dsp-exr-snapshots -->
+<metadata id="m3-figure">{"name": "m2-10-exr-snapshots", "source": "figs/M2/m2-10-exr-snapshots.py", "function": "snapshots", "labels": ["fig:dsp-exr-snapshots"], "sha256": "ac594aa4e09264d575d8c62d87dcba2a16c327c7e86c888a3c4ebbd014d88281", "alt": "Two snapshots of a wave on a scale in centimetres, the top one at time zero and the bottom one 0.10 seconds later. The wave comes in groups. A dot marks one crest: it is at 40 centimetres at first and at 42 centimetres later. Open circles mark the points where the groups have zero height: they are at 20 and 60 centimetres at first and at 23 and 63 centimetres later."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

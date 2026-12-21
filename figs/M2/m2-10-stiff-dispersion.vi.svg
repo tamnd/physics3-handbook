@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.33pt" height="153.73pt" viewBox="0 0 378.33 153.73">
-<!-- figure m2-10-stiff-dispersion from figs/M2/m2-10-stiff-dispersion.py, function dispersion; no label -->
-<metadata id="m3-figure">{"name": "m2-10-stiff-dispersion", "source": "figs/M2/m2-10-stiff-dispersion.py", "function": "dispersion", "labels": [], "sha256": "f15ccf329c17a7a9401799eca50e70ae7abcc8b311acd10f00d81fd3b3d37db5", "alt": "Left: the angular frequency against the wave number. For the ideal string it is a straight line through the origin. For the stiff string it starts on that line and then bends upward. Right: the phase velocity and the group velocity of the stiff string against the wave number. Both start at the speed v of the ideal string and grow; the group velocity grows faster and stays above the phase velocity."}</metadata>
+<!-- figure m2-10-stiff-dispersion from figs/M2/m2-10-stiff-dispersion.py, function dispersion; fig:dsp-stiff-dispersion -->
+<metadata id="m3-figure">{"name": "m2-10-stiff-dispersion", "source": "figs/M2/m2-10-stiff-dispersion.py", "function": "dispersion", "labels": ["fig:dsp-stiff-dispersion"], "sha256": "f15ccf329c17a7a9401799eca50e70ae7abcc8b311acd10f00d81fd3b3d37db5", "alt": "Left: the angular frequency against the wave number. For the ideal string it is a straight line through the origin. For the stiff string it starts on that line and then bends upward. Right: the phase velocity and the group velocity of the stiff string against the wave number. Both start at the speed v of the ideal string and grow; the group velocity grows faster and stays above the phase velocity."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

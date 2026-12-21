@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.23pt" height="209.37pt" viewBox="0 0 376.23 209.37">
-<!-- figure m2-10-water-relation from figs/M2/m2-10-water-relation.py, function relation; no label -->
-<metadata id="m3-figure">{"name": "m2-10-water-relation", "source": "figs/M2/m2-10-water-relation.py", "function": "relation", "labels": [], "sha256": "68ececa27d4415fa84d70336d3f179de904ca06231480517ef5ba642dea18de1", "alt": "The angular frequency of water waves against the wave number, both on logarithmic scales, for water 10 metres deep. At small wave numbers the curve is a straight line of slope 1: long waves feel the bottom and all move at the same speed. Past a wave number of about one over the depth the curve bends to a slope of one half: these are gravity waves in deep water. Past 367 radians per metre, a wavelength of 1.71 centimetres, it bends up to a slope of three halves: these are capillary waves."}</metadata>
+<!-- figure m2-10-water-relation from figs/M2/m2-10-water-relation.py, function relation; fig:dsp-water-relation -->
+<metadata id="m3-figure">{"name": "m2-10-water-relation", "source": "figs/M2/m2-10-water-relation.py", "function": "relation", "labels": ["fig:dsp-water-relation"], "sha256": "68ececa27d4415fa84d70336d3f179de904ca06231480517ef5ba642dea18de1", "alt": "The angular frequency of water waves against the wave number, both on logarithmic scales, for water 10 metres deep. At small wave numbers the curve is a straight line of slope 1: long waves feel the bottom and all move at the same speed. Past a wave number of about one over the depth the curve bends to a slope of one half: these are gravity waves in deep water. Past 367 radians per metre, a wavelength of 1.71 centimetres, it bends up to a slope of three halves: these are capillary waves."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

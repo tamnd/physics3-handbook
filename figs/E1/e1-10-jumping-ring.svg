@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="278.88pt" height="205.68pt" viewBox="0 0 278.88 205.68">
-<!-- figure e1-10-jumping-ring from figs/E1/e1-10-jumping-ring.py, function jumping_ring; no label -->
-<metadata id="m3-figure">{"name": "e1-10-jumping-ring", "source": "figs/E1/e1-10-jumping-ring.py", "function": "jumping_ring", "labels": [], "sha256": "c47b168f5e1859f647446f37c0a81ad389de552edd8e1f202fcc620a614c43ab", "alt": "Two panels. In each, a tall iron core stands upright with a coil round its foot. The coil joins an AC supply through a closed switch. In the first panel an aluminium ring has jumped up the core from its place on the coil, and an arrow points up. Current arrows show the current in the ring going round the opposite way to the current in the coil. In the second panel a ring with a cut sits on the coil and stays there."}</metadata>
+<!-- figure e1-10-jumping-ring from figs/E1/e1-10-jumping-ring.py, function jumping_ring; fig:far-jumping-ring -->
+<metadata id="m3-figure">{"name": "e1-10-jumping-ring", "source": "figs/E1/e1-10-jumping-ring.py", "function": "jumping_ring", "labels": ["fig:far-jumping-ring"], "sha256": "c47b168f5e1859f647446f37c0a81ad389de552edd8e1f202fcc620a614c43ab", "alt": "Two panels. In each, a tall iron core stands upright with a coil round its foot. The coil joins an AC supply through a closed switch. In the first panel an aluminium ring has jumped up the core from its place on the coil, and an arrow points up. Current arrows show the current in the ring going round the opposite way to the current in the coil. In the second panel a ring with a cut sits on the coil and stays there."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

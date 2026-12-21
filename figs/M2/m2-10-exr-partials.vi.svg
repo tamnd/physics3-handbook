@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.22pt" height="171.96pt" viewBox="0 0 373.22 171.96">
-<!-- figure m2-10-exr-partials from figs/M2/m2-10-exr-partials.py, function partials; no label -->
-<metadata id="m3-figure">{"name": "m2-10-exr-partials", "source": "figs/M2/m2-10-exr-partials.py", "function": "partials", "labels": [], "sha256": "46ca324d3b0eb55f61294421d0099af78c28422a7369aafba839cab508fe7b95", "alt": "Twenty measured points for the note G2 of a piano: the square of the frequency of each partial divided by n times the fundamental, against n squared from 1 to 400. The points rise from 1 at the first partial to about 1.06 at the twentieth, close to a straight line, with some scatter from rounding to whole hertz."}</metadata>
+<!-- figure m2-10-exr-partials from figs/M2/m2-10-exr-partials.py, function partials; fig:dsp-exr-partials -->
+<metadata id="m3-figure">{"name": "m2-10-exr-partials", "source": "figs/M2/m2-10-exr-partials.py", "function": "partials", "labels": ["fig:dsp-exr-partials"], "sha256": "46ca324d3b0eb55f61294421d0099af78c28422a7369aafba839cab508fe7b95", "alt": "Twenty measured points for the note G2 of a piano: the square of the frequency of each partial divided by n times the fundamental, against n squared from 1 to 400. The points rise from 1 at the first partial to about 1.06 at the twentieth, close to a straight line, with some scatter from rounding to whole hertz."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

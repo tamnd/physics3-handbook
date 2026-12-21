@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.84pt" height="133.2pt" viewBox="0 0 372.84 133.2">
-<!-- figure m2-11-spherical-pulse from figs/M2/m2-11-spherical-pulse.py, function pulse; no label -->
-<metadata id="m3-figure">{"name": "m2-11-spherical-pulse", "source": "figs/M2/m2-11-spherical-pulse.py", "function": "pulse", "labels": [], "sha256": "a423e4e1c202ff10c9eef3a32f7c9cfa069be6970c81f5d0f08b0f4afdcc08b2", "alt": "Two graphs against r. Left: three bumps of the same width with their peaks at r equal to 1, 2 and 4; the heights are 1, one half and one quarter, on a dashed grey curve one over r. Right: r times psi for the same three moments; the three bumps are the same, all of height 1."}</metadata>
+<!-- figure m2-11-spherical-pulse from figs/M2/m2-11-spherical-pulse.py, function pulse; fig:wsp-spherical-pulse -->
+<metadata id="m3-figure">{"name": "m2-11-spherical-pulse", "source": "figs/M2/m2-11-spherical-pulse.py", "function": "pulse", "labels": ["fig:wsp-spherical-pulse"], "sha256": "a423e4e1c202ff10c9eef3a32f7c9cfa069be6970c81f5d0f08b0f4afdcc08b2", "alt": "Two graphs against r. Left: three bumps of the same width with their peaks at r equal to 1, 2 and 4; the heights are 1, one half and one quarter, on a dashed grey curve one over r. Right: r times psi for the same three moments; the three bumps are the same, all of height 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

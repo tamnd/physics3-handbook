@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.28pt" height="162.46pt" viewBox="0 0 366.28 162.46">
-<!-- figure e1-08-helmholtz from figs/E1/e1-08-helmholtz.py, function helmholtz; no label -->
-<metadata id="m3-figure">{"name": "e1-08-helmholtz", "source": "figs/E1/e1-08-helmholtz.py", "function": "helmholtz", "labels": [], "sha256": "bfc03cd65292315be9a12bb49f5c456c4b59862eb73ab5ebb9edb15c8d43a3e8", "alt": "(a) Two loops on one axis, one radius apart, cut along the axis: dots above the axis and crosses below for the currents. Between the loops the field lines are nearly straight, parallel and evenly spaced; outside they spread and close round the loops. (b) The same half plane with three closed curves round the centre, where the field differs from its centre value by 0.1, 1 and 10 percent. The 1 percent curve is a rounded box about 0.6 of the radius long and 0.8 wide."}</metadata>
+<!-- figure e1-08-helmholtz from figs/E1/e1-08-helmholtz.py, function helmholtz; fig:bsv-helmholtz -->
+<metadata id="m3-figure">{"name": "e1-08-helmholtz", "source": "figs/E1/e1-08-helmholtz.py", "function": "helmholtz", "labels": ["fig:bsv-helmholtz"], "sha256": "bfc03cd65292315be9a12bb49f5c456c4b59862eb73ab5ebb9edb15c8d43a3e8", "alt": "(a) Two loops on one axis, one radius apart, cut along the axis: dots above the axis and crosses below for the currents. Between the loops the field lines are nearly straight, parallel and evenly spaced; outside they spread and close round the loops. (b) The same half plane with three closed curves round the centre, where the field differs from its centre value by 0.1, 1 and 10 percent. The 1 percent curve is a rounded box about 0.6 of the radius long and 0.8 wide."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

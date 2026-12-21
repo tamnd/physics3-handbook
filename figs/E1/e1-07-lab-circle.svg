@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="354.85pt" height="157.57pt" viewBox="0 0 354.85 157.57">
-<!-- figure e1-07-lab-circle from figs/E1/e1-07-lab-circle.py, function lab_circle; no label -->
-<metadata id="m3-figure">{"name": "e1-07-lab-circle", "source": "figs/E1/e1-07-lab-circle.py", "function": "lab_circle", "labels": [], "sha256": "a86462efac44f0f6c6123b037f3b46fd460ee36189cc3f1bc1ee812a189b76db", "alt": "Two panels of computed data, not measured. The first is a plot of By against Bx in microtesla. About six hundred points lie close to a circle with its centre, marked by a cross, at about 26 and minus 8, far from the origin, and a radius of about 39, the horizontal part of the field. The second is a plot of Bz against time: about minus 54 for the first 10 seconds with the screen up, a quick change while the phone turns over, and about minus 6 for 10 seconds with the screen down."}</metadata>
+<!-- figure e1-07-lab-circle from figs/E1/e1-07-lab-circle.py, function lab_circle; fig:mag-lab-circle -->
+<metadata id="m3-figure">{"name": "e1-07-lab-circle", "source": "figs/E1/e1-07-lab-circle.py", "function": "lab_circle", "labels": ["fig:mag-lab-circle"], "sha256": "a86462efac44f0f6c6123b037f3b46fd460ee36189cc3f1bc1ee812a189b76db", "alt": "Two panels of computed data, not measured. The first is a plot of By against Bx in microtesla. About six hundred points lie close to a circle with its centre, marked by a cross, at about 26 and minus 8, far from the origin, and a radius of about 39, the horizontal part of the field. The second is a plot of Bz against time: about minus 54 for the first 10 seconds with the screen up, a quick change while the phone turns over, and about minus 6 for 10 seconds with the screen down."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

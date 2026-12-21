@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.59pt" height="139.1pt" viewBox="0 0 377.59 139.1">
-<!-- figure m2-12-two-tones from figs/M2/m2-12-two-tones.py, function two_tones; no label -->
-<metadata id="m3-figure">{"name": "m2-12-two-tones", "source": "figs/M2/m2-12-two-tones.py", "function": "two_tones", "labels": [], "sha256": "c05e67b772d3287070fe671c81f82c05ff5cca822fde5e21692200a552de37e9", "alt": "Three maps seen from above of the mean intensity of two violins two metres apart, which play notes one hertz apart, at three times a quarter of a second apart. Dark red loud bands and white quiet bands fan out from between the violins. A solid curve follows one loud band. From one map to the next it turns toward the violin S1. A listener P on the middle line is in a loud band in the first map and in a quiet band in the third."}</metadata>
+<!-- figure m2-12-two-tones from figs/M2/m2-12-two-tones.py, function two_tones; fig:itf-two-tones -->
+<metadata id="m3-figure">{"name": "m2-12-two-tones", "source": "figs/M2/m2-12-two-tones.py", "function": "two_tones", "labels": ["fig:itf-two-tones"], "sha256": "c05e67b772d3287070fe671c81f82c05ff5cca822fde5e21692200a552de37e9", "alt": "Three maps seen from above of the mean intensity of two violins two metres apart, which play notes one hertz apart, at three times a quarter of a second apart. Dark red loud bands and white quiet bands fan out from between the violins. A solid curve follows one loud band. From one map to the next it turns toward the violin S1. A listener P on the middle line is in a loud band in the first map and in a quiet band in the third."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

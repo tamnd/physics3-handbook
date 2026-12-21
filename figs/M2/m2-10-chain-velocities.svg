@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.37pt" height="144.77pt" viewBox="0 0 377.37 144.77">
-<!-- figure m2-10-chain-velocities from figs/M2/m2-10-chain-velocities.py, function chain_velocities; no label -->
-<metadata id="m3-figure">{"name": "m2-10-chain-velocities", "source": "figs/M2/m2-10-chain-velocities.py", "function": "chain_velocities", "labels": [], "sha256": "71f888053de7b4cd967f49cf33cbbb056feeb0be5a7c431607f1bdc38dac30e2", "alt": "Left: the angular frequency of the chain of beads against the wave number, from minus pi over a to pi over a. The curve is an arch of a sine, the same on both sides, and it follows two dotted straight lines near k equal to zero. Right: the phase velocity and the group velocity against the wave number, as fractions of the speed of long waves. Both start at 1. The phase velocity falls to 0.64 at pi over a; the group velocity falls to zero there."}</metadata>
+<!-- figure m2-10-chain-velocities from figs/M2/m2-10-chain-velocities.py, function chain_velocities; fig:dsp-chain-velocities -->
+<metadata id="m3-figure">{"name": "m2-10-chain-velocities", "source": "figs/M2/m2-10-chain-velocities.py", "function": "chain_velocities", "labels": ["fig:dsp-chain-velocities"], "sha256": "71f888053de7b4cd967f49cf33cbbb056feeb0be5a7c431607f1bdc38dac30e2", "alt": "Left: the angular frequency of the chain of beads against the wave number, from minus pi over a to pi over a. The curve is an arch of a sine, the same on both sides, and it follows two dotted straight lines near k equal to zero. Right: the phase velocity and the group velocity against the wave number, as fractions of the speed of long waves. Both start at 1. The phase velocity falls to 0.64 at pi over a; the group velocity falls to zero there."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

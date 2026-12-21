@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.36pt" height="102.35pt" viewBox="0 0 373.36 102.35">
-<!-- figure e1-10-grid from figs/E1/e1-10-grid.py, function grid; no label -->
-<metadata id="m3-figure">{"name": "e1-10-grid", "source": "figs/E1/e1-10-grid.py", "function": "grid", "labels": [], "sha256": "82a71b93caddaac96504e42d0ae2f0528683e357f1c27d0f70dddbb9d31d2296", "alt": "A chain from left to right. A power station of 500 megawatts with a generator G feeds a transformer. A high line on a tall pylon runs to a substation transformer, and a line on a smaller pylon runs to another transformer in a town. A line on a pole runs to a transformer on a pole, and a short line to a house. The parts are marked 20 kilovolts and 25 000 amperes, 400 kilovolts and 1250 amperes, 110 kilovolts and 4500 amperes, 20 kilovolts and 25 000 amperes, and 230 volts and 10 amperes."}</metadata>
+<!-- figure e1-10-grid from figs/E1/e1-10-grid.py, function grid; fig:far-grid -->
+<metadata id="m3-figure">{"name": "e1-10-grid", "source": "figs/E1/e1-10-grid.py", "function": "grid", "labels": ["fig:far-grid"], "sha256": "82a71b93caddaac96504e42d0ae2f0528683e357f1c27d0f70dddbb9d31d2296", "alt": "A chain from left to right. A power station of 500 megawatts with a generator G feeds a transformer. A high line on a tall pylon runs to a substation transformer, and a line on a smaller pylon runs to another transformer in a town. A line on a pole runs to a transformer on a pole, and a short line to a house. The parts are marked 20 kilovolts and 25 000 amperes, 400 kilovolts and 1250 amperes, 110 kilovolts and 4500 amperes, 20 kilovolts and 25 000 amperes, and 230 volts and 10 amperes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

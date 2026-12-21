@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="222.96pt" height="186.06pt" viewBox="0 0 222.96 186.06">
-<!-- figure m2-11-lab-speeds from figs/M2/m2-11-lab-speeds.py, function speeds; no label -->
-<metadata id="m3-figure">{"name": "m2-11-lab-speeds", "source": "figs/M2/m2-11-lab-speeds.py", "function": "speeds", "labels": [], "sha256": "649769230174481c79aeaae2d4c21c79c1f4dad0f6d24f251840f691f11d8ae6", "alt": "Simulated readings, not a measurement: the speed from the Doppler shift against the speed from the circle, both from 4 to 8.5 metres per second, for three runs with periods 1.78, 1.46 and 1.19 seconds. The three points lie on the straight line where the two speeds are equal. Their error bars across are wide, about 0.25 metres per second, and the error bars up and down are too small to see."}</metadata>
+<!-- figure m2-11-lab-speeds from figs/M2/m2-11-lab-speeds.py, function speeds; fig:wsp-lab-speeds -->
+<metadata id="m3-figure">{"name": "m2-11-lab-speeds", "source": "figs/M2/m2-11-lab-speeds.py", "function": "speeds", "labels": ["fig:wsp-lab-speeds"], "sha256": "649769230174481c79aeaae2d4c21c79c1f4dad0f6d24f251840f691f11d8ae6", "alt": "Simulated readings, not a measurement: the speed from the Doppler shift against the speed from the circle, both from 4 to 8.5 metres per second, for three runs with periods 1.78, 1.46 and 1.19 seconds. The three points lie on the straight line where the two speeds are equal. Their error bars across are wide, about 0.25 metres per second, and the error bars up and down are too small to see."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="287.81pt" height="137.12pt" viewBox="0 0 287.81 137.12">
-<!-- figure e1-10-sign-rule from figs/E1/e1-10-sign-rule.py, function sign_rule; no label -->
-<metadata id="m3-figure">{"name": "e1-10-sign-rule", "source": "figs/E1/e1-10-sign-rule.py", "function": "sign_rule", "labels": [], "sha256": "c15b8584f538a20df2a8567fa56f11d02228aefd1a808924a6e5f2f1bc855bb1", "alt": "Two panels, each with a flat disc seen from a little above. (a) The normal n points up from the centre, and a curved arrow on the near edge goes from left to right, the positive direction. (b) B arrows go up through the disc and grow. The induced current I on the near edge goes from right to left, and a dashed arrow B ind points down through the centre."}</metadata>
+<!-- figure e1-10-sign-rule from figs/E1/e1-10-sign-rule.py, function sign_rule; fig:far-sign-rule -->
+<metadata id="m3-figure">{"name": "e1-10-sign-rule", "source": "figs/E1/e1-10-sign-rule.py", "function": "sign_rule", "labels": ["fig:far-sign-rule"], "sha256": "c15b8584f538a20df2a8567fa56f11d02228aefd1a808924a6e5f2f1bc855bb1", "alt": "Two panels, each with a flat disc seen from a little above. (a) The normal n points up from the centre, and a curved arrow on the near edge goes from left to right, the positive direction. (b) B arrows go up through the disc and grow. The induced current I on the near edge goes from right to left, and a dashed arrow B ind points down through the centre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

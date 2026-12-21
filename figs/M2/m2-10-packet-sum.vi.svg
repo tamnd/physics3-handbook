@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.49pt" height="139.94pt" viewBox="0 0 370.49 139.94">
-<!-- figure m2-10-packet-sum from figs/M2/m2-10-packet-sum.py, function packet_sum; no label -->
-<metadata id="m3-figure">{"name": "m2-10-packet-sum", "source": "figs/M2/m2-10-packet-sum.py", "function": "packet_sum", "labels": [], "sha256": "e0fee573ba94b2c9afdcf36d85f49d107495fa61523158b184da1f7e8258b173", "alt": "Left: a bar chart of the amplitudes of nine waves against their wave numbers. The amplitudes follow a bell curve centred on k zero. Right: the nine waves drawn one above the other, each with its own amplitude. At the bottom, their sum: a short packet of waves in the middle, flat at both sides, inside a dashed bell-shaped envelope."}</metadata>
+<!-- figure m2-10-packet-sum from figs/M2/m2-10-packet-sum.py, function packet_sum; fig:dsp-packet-sum -->
+<metadata id="m3-figure">{"name": "m2-10-packet-sum", "source": "figs/M2/m2-10-packet-sum.py", "function": "packet_sum", "labels": ["fig:dsp-packet-sum"], "sha256": "e0fee573ba94b2c9afdcf36d85f49d107495fa61523158b184da1f7e8258b173", "alt": "Left: a bar chart of the amplitudes of nine waves against their wave numbers. The amplitudes follow a bell curve centred on k zero. Right: the nine waves drawn one above the other, each with its own amplitude. At the bottom, their sum: a short packet of waves in the middle, flat at both sides, inside a dashed bell-shaped envelope."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

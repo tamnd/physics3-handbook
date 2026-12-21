@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="352.21pt" height="162.18pt" viewBox="0 0 352.21 162.18">
-<!-- figure m2-10-kelvin-wake from figs/M2/m2-10-kelvin-wake.py, function kwake; no label -->
-<metadata id="m3-figure">{"name": "m2-10-kelvin-wake", "source": "figs/M2/m2-10-kelvin-wake.py", "function": "kwake", "labels": [], "sha256": "74569e5a085d4f26bfc35dfe17329daefb26797affc275a5d98e5f34e416b6c3", "alt": "The crests behind a boat on deep water at two speeds, at one scale. Left: at 5 metres per second the crests across the track are 16 metres apart and the pattern is small. Right: at 10 metres per second they are 64 metres apart and the pattern is four times larger. In both, the crests fill a wedge whose half-angle is 19.47 degrees, a full angle of about 39 degrees: the angle does not change with the speed."}</metadata>
+<!-- figure m2-10-kelvin-wake from figs/M2/m2-10-kelvin-wake.py, function kwake; fig:dsp-kelvin-wake -->
+<metadata id="m3-figure">{"name": "m2-10-kelvin-wake", "source": "figs/M2/m2-10-kelvin-wake.py", "function": "kwake", "labels": ["fig:dsp-kelvin-wake"], "sha256": "74569e5a085d4f26bfc35dfe17329daefb26797affc275a5d98e5f34e416b6c3", "alt": "The crests behind a boat on deep water at two speeds, at one scale. Left: at 5 metres per second the crests across the track are 16 metres apart and the pattern is small. Right: at 10 metres per second they are 64 metres apart and the pattern is four times larger. In both, the crests fill a wedge whose half-angle is 19.47 degrees, a full angle of about 39 degrees: the angle does not change with the speed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
