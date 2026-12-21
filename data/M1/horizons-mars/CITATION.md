@@ -4,6 +4,8 @@ JPL Horizons System, Solar System Dynamics group, Jet Propulsion Laboratory, Cal
 
 The positions come from the planetary ephemeris DE441: R. S. Park, W. M. Folkner, J. G. Williams and D. H. Boggs, The JPL Planetary and Lunar Ephemerides DE440 and DE441, The Astronomical Journal 161, 105 (2021), doi:10.3847/1538-3881/abd414.
 
-The extract rounds the positions to 1e-9 au (about 0.15 km) and the velocities to 1e-11 au per day. The ephemeris itself is far more precise than this, so the rounding sets the precision of the extract.
+The extract rounds the positions to 1e-9 au (about 0.15 km) and the velocities to 1e-11 au per day. The uncertainty of the ephemeris, given below, is a little larger than this rounding.
+
+The uncertainty. Horizons gives no uncertainty for the vectors of a planet. For DE430, the ephemeris before DE440 and DE441, W. M. Folkner, J. G. Williams, D. H. Boggs, R. S. Park and P. Kuchynka, "The Planetary and Lunar Ephemerides DE430 and DE431", IPN Progress Report 42-196 (2014), https://ipnpr.jpl.nasa.gov/progress_report/42-196/196C.pdf, write in the abstract that "the orbits of the inner planets are known to subkilometer accuracy". The tie of the ephemeris to the International Celestial Reference Frame is the largest error for the orbits of the terrestrial planets, and it "corresponds to orbit uncertainties of a few hundred meters". DE440 and DE441 add seven years of data to those of DE430 (Park and others 2021). So a position of the extract is good to a few hundred metres, a few times 1e-9 au, and that is a little more than the rounding.
 
 In the book: `refs/horizons2026.yaml` and `refs/park2021.yaml`.
