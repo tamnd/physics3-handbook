@@ -1,0 +1,73 @@
+# M2, chapter 5, fig:chn-modes-n10. One mode of a chain of N masses between two fixed walls, and its place on the
+# dispersion curve. The reader sets N, the mode n and the time. At the start values, N = 10, n = 10 and the time 0,
+# the picture is the panel "mode 10" of the still picture, figs/M2/m2-05-modes-n10.py.
+inputs:
+  - key: N
+    label:
+      en: "Masses, <var>N</var>"
+      vi: "Số vật nặng, <var>N</var>"
+    min: 2
+    max: 20
+    step: 1
+    start: 10
+  - key: n
+    label:
+      en: "Mode, <var>n</var>"
+      vi: "Mode, <var>n</var>"
+    min: 1
+    max: 20
+    step: 1
+    start: 10
+  - key: ph
+    label:
+      en: "Time, <var>ω</var><sub><var>n</var></sub><var>t</var> (degrees)"
+      vi: "Thời gian, <var>ω</var><sub><var>n</var></sub><var>t</var> (độ)"
+    min: 0
+    max: 360
+    step: 5
+    start: 0
+readout:
+  - key: w
+    label: "<var>ω</var><sub><var>n</var></sub>/<var>ω</var><sub>0</sub>"
+    unit: ""
+    digits: 3
+  - key: ratio
+    label: "<var>ω</var><sub><var>n</var></sub>/(<var>n</var><var>ω</var><sub>1</sub>)"
+    unit: ""
+    digits: 3
+  - key: lam
+    label: "<var>λ</var>/<var>a</var>"
+    unit: ""
+    digits: 2
+say:
+  first:
+    en: "Mode 1 is the lowest mode. All the blocks move to the same side together, and the blocks near the middle move the most."
+    vi: "Mode 1 là mode thấp nhất. Mọi vật cùng chuyển động về một phía, và các vật gần giữa dao động nhiều nhất."
+  low:
+    en: "Mode {m} has nearly {m} times the frequency of mode 1, as on a smooth string. Its wave is long, so it does not feel the beads."
+    vi: "Mode {m} có tần số gần bằng {m} lần tần số của mode 1, như trên một sợi dây trơn. Sóng của nó dài, nên nó không cảm thấy các hạt."
+  high:
+    en: "Mode {m} is {pct} percent below {m} times the frequency of mode 1. Its wave is only a few spacings long, so its point falls below the straight line."
+    vi: "Mode {m} thấp hơn {pct} phần trăm so với {m} lần tần số của mode 1. Sóng của nó chỉ dài vài khoảng cách, nên điểm của nó nằm dưới đường thẳng."
+  top:
+    en: "This is the highest mode. Each block moves opposite to its neighbours, and the sizes of the swings follow the arch of mode 1."
+    vi: "Đây là mode cao nhất. Mỗi vật chuyển động ngược chiều với các vật bên cạnh, và độ lớn các dao động theo vòm của mode 1."
+  clamp:
+    en: "A chain of {N} masses has only {N} modes, so the figure shows mode {N}, the highest one."
+    vi: "Một chuỗi {N} vật nặng chỉ có {N} mode, nên hình vẽ cho thấy mode {N}, mode cao nhất."
+# The text: mode 10 of ten masses is mode 1 with every second block turned over; for five masses f_5 is 25 percent
+# below 5 f_1 (section of the sine modes); for ten masses omega_1/omega_0 = 2 sin(pi/22) and omega_10/omega_0 =
+# 2 sin(10 pi/22), the 6.41 Hz and 44.6 Hz of ex:chn-ten-nuts with omega_0/pi = 45.0 Hz.
+checks:
+  - in: {N: 10, n: 10, ph: 0}
+    out: {w: 1.9796428837618654, ratio: 0.6955152771773473, lam: 2.2, say: top}
+  - in: {N: 10, n: 1}
+    out: {w: 0.2846296765465703, ratio: 1, lam: 22, say: first}
+  - in: {N: 20, n: 2}
+    out: {say: low}
+  - in: {N: 5, n: 5}
+    out: {w: 1.9318516525781366, ratio: 0.7464101615137756, say: top}
+  - in: {N: 10, n: 5}
+    out: {w: 1.3097214678905702, ratio: 0.9202986025782715, lam: 4.4, pct: 8, say: high}
+  - in: {N: 3, n: 7}
+    out: {m: 3, w: 1.8477590650225735, say: clamp}

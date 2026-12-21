@@ -1,0 +1,76 @@
+# M2, chapter 8, fig:stw-tube-modes. The air in a tube open at both ends or closed at the left end, in one of its
+# modes. The reader picks the tube, the mode and the phase. The frequencies are those of a tube of the length of the
+# test tube of ex:stw-closed-tube, 0.30 m, with v = 343 m/s. At the start values, the open tube, the first mode and
+# the phase 0, the picture is the first tube of panel (a) of figs/M2/m2-08-tube-modes.py.
+inputs:
+  - key: kind
+    label:
+      en: "Tube: 1 open at both ends, 2 closed at the left end"
+      vi: "Ống: 1 hở hai đầu, 2 kín ở đầu trái"
+    min: 1
+    max: 2
+    step: 1
+    start: 1
+  - key: m
+    label:
+      en: "Mode, first to fourth"
+      vi: "Mode, thứ nhất đến thứ tư"
+    min: 1
+    max: 4
+    step: 1
+    start: 1
+  - key: phase
+    label:
+      en: "Phase, <var>ωt</var> (°)"
+      vi: "Pha, <var>ωt</var> (°)"
+    min: 0
+    max: 360
+    step: 5
+    start: 0
+readout:
+  - key: n
+    label:
+      en: "harmonic <var>n</var>"
+      vi: "họa âm <var>n</var>"
+    unit: ""
+    digits: 0
+  - key: lam
+    label: "<var>λ</var>"
+    unit: "m"
+    digits: 2
+  - key: f
+    label: "<var>f</var>"
+    unit: "Hz"
+    digits: 0
+  - key: f1
+    label:
+      en: "fundamental"
+      vi: "tần số cơ bản"
+    unit: "Hz"
+    digits: 0
+say:
+  open1:
+    en: "The tube open at both ends has an antinode of the displacement at each end. Its fundamental holds half a wavelength, and in a tube of 0.30 m it sounds at {f} Hz."
+    vi: "Ống hở hai đầu có một bụng của độ dời ở mỗi đầu. Mode cơ bản của nó chứa nửa bước sóng, và trong một ống dài 0,30 m nó kêu ở {f} Hz."
+  open:
+    en: "This mode holds {n} half wavelengths between the two open ends. It sounds at {f} Hz, {n} times the fundamental of {f1} Hz. The open tube has all the harmonics."
+    vi: "Mode này chứa {n} nửa bước sóng giữa hai đầu hở. Nó kêu ở {f} Hz, gấp {n} lần tần số cơ bản {f1} Hz. Ống hở có đủ mọi họa âm."
+  closed1:
+    en: "The closed end is a node of the displacement and the open end an antinode. The fundamental holds a quarter wavelength and sounds at {f} Hz, an octave below the open tube."
+    vi: "Đầu kín là một nút của độ dời và đầu hở là một bụng. Mode cơ bản chứa một phần tư bước sóng và kêu ở {f} Hz, thấp hơn ống hở một quãng tám."
+  closed:
+    en: "This mode holds {n} quarter wavelengths. It sounds at {f} Hz, {n} times the fundamental of {f1} Hz. The tube closed at one end has only the odd harmonics."
+    vi: "Mode này chứa {n} phần tư bước sóng. Nó kêu ở {f} Hz, gấp {n} lần tần số cơ bản {f1} Hz. Ống kín một đầu chỉ có các họa âm lẻ."
+# The text, ex:stw-closed-tube: L = 0.30 m and v = 343 m/s give f1 = v/(4L) = 286 Hz, and the next modes are at three
+# and five times f1, near 860 Hz and 1430 Hz; the open tube of the same length is an octave higher.
+checks:
+  - in: {kind: 2, m: 1}
+    out: {n: 1, f: 285.83333333333337, lam: 1.2, say: closed1}
+  - in: {kind: 2, m: 2}
+    out: {n: 3, f: 857.5, say: closed}
+  - in: {kind: 2, m: 3}
+    out: {n: 5, f: 1429.1666666666667}
+  - in: {kind: 1, m: 1}
+    out: {n: 1, f: 571.6666666666667, lam: 0.6, say: open1}
+  - in: {kind: 1, m: 3, phase: 90}
+    out: {n: 3, f: 1715, f1: 571.6666666666667, say: open}

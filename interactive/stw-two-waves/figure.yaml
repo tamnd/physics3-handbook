@@ -1,0 +1,64 @@
+# M2, chapter 8, fig:stw-two-waves. A wave to the right, A cos(w t - k x), and a wave to the left, r A cos(w t + k x),
+# and their sum. The reader sets the time and the size r of the left wave. At the start values, t = 0 and r = 1, the
+# picture is the first row of the still picture, figs/M2/m2-08-two-waves.py.
+inputs:
+  - key: t
+    label:
+      en: "Time, <var>t</var>/<var>T</var>"
+      vi: "Thời gian, <var>t</var>/<var>T</var>"
+    min: 0
+    max: 1
+    step: 0.0125
+    start: 0
+  - key: r
+    label:
+      en: "Size of the left wave, in units of <var>A</var>"
+      vi: "Độ lớn của sóng sang trái, theo đơn vị <var>A</var>"
+    min: 0
+    max: 1
+    step: 0.05
+    start: 1
+readout:
+  - key: y0
+    label:
+      en: "sum at <var>x</var> = 0"
+      vi: "tổng tại <var>x</var> = 0"
+    unit: "<var>A</var>"
+    digits: 2
+  - key: amax
+    label:
+      en: "largest swing"
+      vi: "dao động lớn nhất"
+    unit: "<var>A</var>"
+    digits: 2
+  - key: amin
+    label:
+      en: "swing at the circles"
+      vi: "dao động tại các vòng tròn"
+    unit: "<var>A</var>"
+    digits: 2
+say:
+  equal:
+    en: "The two waves have the same size, so the sum stands still at the nodes, a quarter wavelength from each antinode. Between the nodes it swings up to twice the amplitude of each wave."
+    vi: "Hai sóng có cùng độ lớn, nên tổng đứng yên tại các nút, cách mỗi bụng một phần tư bước sóng. Giữa các nút nó dao động tới hai lần biên độ của mỗi sóng."
+  unequal:
+    en: "The left wave is smaller, so the sum never stands still. It swings by {amin} times the amplitude at the circles and by {amax} times between them, and a part of the wave moves to the right."
+    vi: "Sóng sang trái nhỏ hơn, nên tổng không bao giờ đứng yên. Nó dao động {amin} lần biên độ tại các vòng tròn và {amax} lần ở giữa chúng, và một phần của sóng chạy sang phải."
+  one:
+    en: "There is no left wave. The wave moves to the right, and each point swings with the same amplitude, one after the other."
+    vi: "Không có sóng sang trái. Sóng chạy sang phải, và mỗi điểm dao động với cùng một biên độ, điểm này sau điểm kia."
+# The text, eq:stw-standing: y = 2A cos(k x) cos(w t); the antinodes swing with 2A and the nodes do not move. The
+# still picture: the sum is 2A at x = 0 at t = 0, zero at T/4 and -2A at T/2.
+checks:
+  - in: {t: 0, r: 1}
+    out: {y0: 2, amax: 2, amin: 0, say: equal}
+  - in: {t: 0.25, r: 1}
+    out: {amax: 2, amin: 0}
+  - in: {t: 0.5, r: 1}
+    out: {y0: -2}
+  - in: {t: 0.125, r: 1}
+    out: {y0: 1.4142135623730951}
+  - in: {t: 0, r: 0.5}
+    out: {y0: 1.5, amax: 1.5, amin: 0.5, say: unequal}
+  - in: {t: 0, r: 0}
+    out: {amax: 1, amin: 1, say: one}

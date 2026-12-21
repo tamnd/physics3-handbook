@@ -1,0 +1,58 @@
+# M2, chapter 8, fig:stw-square-partial. The partial sums of the sine series of a square wave or of a pluck at L/5.
+# The reader picks the shape and adds terms. At the start values, the square wave and N = 9, the picture is panel 3
+# of figs/M2/m2-08-square-partial.py.
+inputs:
+  - key: kind
+    label:
+      en: "Shape: 1 square wave, 2 pluck at <var>L</var>/5"
+      vi: "Hình dạng: 1 sóng vuông, 2 gảy tại <var>L</var>/5"
+    min: 1
+    max: 2
+    step: 1
+    start: 1
+  - key: N
+    label:
+      en: "Modes in the sum, <var>N</var>"
+      vi: "Số mode trong tổng, <var>N</var>"
+    min: 1
+    max: 40
+    step: 1
+    start: 9
+readout:
+  - key: top
+    label:
+      en: "highest point of the sum"
+      vi: "điểm cao nhất của tổng"
+    unit: "<var>h</var>"
+    digits: 3
+  - key: at
+    label:
+      en: "at <var>x</var>"
+      vi: "tại <var>x</var>"
+    unit: "<var>L</var>"
+    digits: 3
+  - key: terms
+    label:
+      en: "terms that are not zero"
+      vi: "số hạng khác không"
+    unit: ""
+    digits: 0
+say:
+  square:
+    en: "The first peak next to the jump is {over} percent of the jump above the flat part. More terms move it closer to the jump, but its height tends to 9 percent and does not go to zero."
+    vi: "Đỉnh đầu tiên cạnh bước nhảy cao hơn phần phẳng {over} phần trăm của bước nhảy. Thêm số hạng thì đỉnh đến gần bước nhảy hơn, nhưng độ cao của nó tiến tới 9 phần trăm và không về không."
+  pluck:
+    en: "The pluck has no jump, so the sum has no overshoot. Far from the corner the sum is close to the shape after a few terms, but the corner needs many short waves."
+    vi: "Cái gảy không có bước nhảy, nên tổng không vượt quá. Xa góc, tổng gần hình dạng sau vài số hạng, nhưng góc cần nhiều sóng ngắn."
+# The text, sim:stw-series: for the square wave the first peak of the sum up to the harmonic n is at x = 1/(n + 1),
+# and its overshoot is 0.137 of the jump for n = 1 and 0.0912 for n = 9; the limit is 0.0895, 1.179h. N = 1, 3, 9 and
+# 27 are the panels of the still pictures. The pluck at a fifth has no modes 5, 10, 15, ...
+checks:
+  - in: {kind: 1, N: 9}
+    out: {top: 1.1823282088576053, at: 0.1, terms: 5, over: 9.116410442880262, say: square}
+  - in: {kind: 1, N: 1}
+    out: {top: 1.2732395447351628, at: 0.5, over: 13.661977236758139}
+  - in: {kind: 1, N: 27}
+    out: {at: 0.03571428571428571, terms: 14}
+  - in: {kind: 2, N: 27}
+    out: {terms: 22, say: pluck}

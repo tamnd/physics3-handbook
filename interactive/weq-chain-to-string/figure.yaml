@@ -1,0 +1,58 @@
+# M2, chapter 6, fig:weq-chain-limit. Beaded strings on the same length L = 4.0 m with the same total mass and the
+# same tension, so that long waves on every chain move at the speed v of the string. A pulse of half-width
+# w = 0.45 m starts at x = 1.7 m and moves to +x. The reader sets the number of beads N of the second row and the
+# time, as the distance vt that the pulse of the string has run. The rows N = 8 and N = 48 and the string stay in
+# grey. At the start values, N = 16 and vt = 0, the picture is figs/M2/m2-06-chain-limit.py.
+inputs:
+  - key: N
+    label:
+      en: "Number of beads, <var>N</var>"
+      vi: "Số hạt, <var>N</var>"
+    min: 4
+    max: 64
+    step: 1
+    start: 16
+  - key: d
+    label:
+      en: "Time, as the distance run by the pulse of the string, <var>vt</var> (m)"
+      vi: "Thời gian, tính bằng quãng đường xung trên dây đã đi, <var>vt</var> (m)"
+    min: 0
+    max: 4
+    step: 0.05
+    start: 0
+readout:
+  - key: a
+    label:
+      en: "spacing <var>a</var>"
+      vi: "khoảng cách <var>a</var>"
+    unit: "m"
+    digits: 3
+  - key: wa
+    label: "<var>w</var>/<var>a</var>"
+    unit: ""
+    digits: 1
+  - key: gap
+    label:
+      en: "largest gap to the string"
+      vi: "độ lệch lớn nhất so với dây"
+    unit: "%"
+    digits: 0
+say:
+  start:
+    en: "At the start every bead is on the curve of the string. Move the time slider and compare each chain with the string at the bottom."
+    vi: "Lúc đầu mọi hạt đều nằm trên đường cong của dây. Hãy kéo thanh thời gian và so sánh mỗi chuỗi với dây ở dưới cùng."
+  coarse:
+    en: "The pulse is only {wa} spacings wide, so the chain is too coarse. Short waves on a chain are slower than on the string, and ripples stay behind the pulse."
+    vi: "Xung chỉ rộng {wa} khoảng cách, nên chuỗi quá thưa. Sóng ngắn trên chuỗi chậm hơn trên dây, và các gợn sóng ở lại phía sau xung."
+  close:
+    en: "The pulse is {wa} spacings wide, and the chain stays within {gap} percent of the string. With more beads, the chain moves more like the string."
+    vi: "Xung rộng {wa} khoảng cách, và chuỗi lệch khỏi dây không quá {gap} phần trăm. Khi có nhiều hạt hơn, chuỗi chuyển động giống dây hơn."
+checks:
+  - in: {N: 16, d: 0}
+    out: {a: 0.23529411764705882, wa: 1.9125, gap: 0, say: start}
+  - in: {N: 8, d: 2}
+    out: {a: 0.4444444444444444, gap: 39.37715204102056, say: coarse}
+  - in: {N: 16, d: 2}
+    out: {gap: 16.88853028484943, say: coarse}
+  - in: {N: 48, d: 2}
+    out: {wa: 5.5125, gap: 1.9780538085753419, say: close}

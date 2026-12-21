@@ -1,0 +1,56 @@
+# M2, chapter 7, fig:trw-join-pulses. A pulse at the join of two strings at the same tension. The reader sets the
+# ratio of the impedances Z2/Z1 and the time. At the start values, Z2/Z1 = 2 (1 g/m joined to 4 g/m at 10 N, so
+# 100 m/s and 50 m/s) and t = 16 ms, the picture is row (b) of the still, figs/M2/m2-07-join-pulses.py.
+inputs:
+  - key: r
+    label:
+      en: "Ratio of the impedances, <var>Z</var><sub>2</sub>/<var>Z</var><sub>1</sub>"
+      vi: "Tỉ số trở kháng, <var>Z</var><sub>2</sub>/<var>Z</var><sub>1</sub>"
+    min: 0.1
+    max: 10
+    step: 0.1
+    start: 2
+  - key: t
+    label:
+      en: "Time, <var>t</var> (ms)"
+      vi: "Thời gian, <var>t</var> (ms)"
+    min: -16
+    max: 16
+    step: 0.5
+    start: 16
+readout:
+  - key: R
+    label: "ℛ"
+    unit: ""
+    digits: 3
+  - key: T
+    label: "𝒯"
+    unit: ""
+    digits: 3
+  - key: E
+    label:
+      en: "energy that crosses"
+      vi: "phần năng lượng truyền qua"
+    unit: ""
+    digits: 3
+say:
+  heavier:
+    en: "The second string is heavier. The reflected pulse comes back upside down with {Rsize} of the height, and the transmitted pulse is narrower, with {T} of the height. A part {E} of the energy crosses."
+    vi: "Sợi dây thứ hai nặng hơn. Xung phản xạ quay lại lộn ngược với {Rsize} độ cao, và xung truyền qua hẹp hơn, với {T} độ cao. Một phần {E} năng lượng truyền qua."
+  lighter:
+    en: "The second string is lighter. The reflected pulse comes back upright with {Rsize} of the height, and the transmitted pulse is wider and higher than the incident pulse, {T} of its height."
+    vi: "Sợi dây thứ hai nhẹ hơn. Xung phản xạ quay lại không lộn ngược với {Rsize} độ cao, và xung truyền qua rộng hơn và cao hơn xung tới, bằng {T} độ cao của nó."
+  equal:
+    en: "The two strings have the same impedance. Nothing reflects, and the whole pulse goes on."
+    vi: "Hai sợi dây có cùng trở kháng. Không có gì phản xạ, và toàn bộ xung đi tiếp."
+# ex:trw-join and sims/M2/join: Z1 = 0.100 kg/s, Z2 = 0.200 kg/s, R = -1/3, T = 2/3, the energy 1/9 back and 8/9 on,
+# 100 and 50 m/s. The ratios 0.1 and 10 of sims/M2/join give R = +-0.8182, T = 1.8182 and 0.1818.
+checks:
+  - in: {r: 2, t: 16}
+    out: {R: -0.3333333333333333, T: 0.6666666666666666, E: 0.8888888888888888, Rsize: 0.3333333333333333, v2: 50, say: heavier}
+  - in: {r: 0.1}
+    out: {R: 0.8181818181818181, T: 1.8181818181818181, say: lighter}
+  - in: {r: 10}
+    out: {R: -0.8181818181818182, T: 0.18181818181818182, v2: 10, say: heavier}
+  - in: {r: 1}
+    out: {R: 0, T: 1, E: 1, say: equal}

@@ -1,0 +1,64 @@
+# M2, chapter 5, fig:chn-pluck-motion. A chain of 20 masses between two walls, one block pulled to 1 with the others
+# on two straight lines to the walls, let go from rest. The reader chooses the pulled block and the time. At the
+# start values, block 5 and the time 0, the picture is the first panel of the still picture,
+# figs/M2/m2-05-pluck-motion.py; the time t/T_1 = 1/16, 1/8, 1/4, 3/8 and 1/2 gives its other panels.
+inputs:
+  - key: p
+    label:
+      en: "Pulled block, <var>p</var>"
+      vi: "Vật bị kéo, <var>p</var>"
+    min: 1
+    max: 20
+    step: 1
+    start: 5
+  - key: tt
+    label:
+      en: "Time, <var>t</var>/<var>T</var><sub>1</sub>"
+      vi: "Thời gian, <var>t</var>/<var>T</var><sub>1</sub>"
+    min: 0
+    max: 1
+    step: 0.015625
+    start: 0
+readout:
+  - key: e1
+    label:
+      en: "mode 1"
+      vi: "mode 1"
+    unit: "%"
+    digits: 1
+  - key: e2
+    label:
+      en: "mode 2"
+      vi: "mode 2"
+    unit: "%"
+    digits: 1
+  - key: top4
+    label:
+      en: "four largest"
+      vi: "bốn phần lớn nhất"
+    unit: "%"
+    digits: 1
+  - key: n99
+    label:
+      en: "modes for 99 %"
+      vi: "số mode cho 99 %"
+    unit: ""
+    digits: 0
+say:
+  most:
+    en: "Mode 1 has more than half of the energy. The four largest shares give {top4} percent, but 99 percent needs the {n99} largest, because the sharp corner needs short waves."
+    vi: "Mode 1 có hơn một nửa năng lượng. Bốn phần lớn nhất cho {top4} phần trăm, nhưng 99 phần trăm cần {n99} phần lớn nhất, vì góc nhọn cần các sóng ngắn."
+  spread:
+    en: "The corner is close to a wall, so the energy spreads over many modes. Mode 1 has only {e1} percent, and 99 percent needs the {n99} largest shares."
+    vi: "Góc nhọn ở gần một bức tường, nên năng lượng trải ra trên nhiều mode. Mode 1 chỉ có {e1} phần trăm, và 99 phần trăm cần {n99} phần lớn nhất."
+# The text (section of the pluck): for block 5, mode 1 has 51.8 percent of the energy, mode 2 has 28.0 percent, the
+# four largest shares add up to 90.6 percent, and 99 percent needs the 14 largest.
+checks:
+  - in: {p: 5, tt: 0}
+    out: {e1: 51.77587019100176, e2: 27.978792907946953, top4: 90.62574536287646, n99: 14, say: most}
+  - in: {p: 1}
+    out: {e1: 9.944154131125645, e2: 9.77786402893071, n99: 17, say: spread}
+  - in: {p: 10}
+    out: {e1: 80.93830664130007, n99: 15, say: most}
+  - in: {p: 20}
+    out: {e1: 9.944154131125674, n99: 17, say: spread}

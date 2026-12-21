@@ -1,0 +1,55 @@
+# M2, chapter 7, fig:trw-energy-harmonic. The harmonic wave y = A cos(omega t - kx) and its energy per length
+# u = mu omega^2 A^2 sin^2(omega t - kx), half kinetic and half potential at each point. The reader sets the time t/T
+# and picks one piece of the string at x/lambda. At the start values, t = 0, the picture is the still one,
+# figs/M2/m2-07-energy-harmonic.py, with the piece at the crest x = lambda.
+inputs:
+  - key: t
+    label:
+      en: "Time, <var>t</var>/<var>T</var>"
+      vi: "Thời gian, <var>t</var>/<var>T</var>"
+    min: 0
+    max: 1
+    step: 0.025
+    start: 0
+  - key: xp
+    label:
+      en: "The piece at <var>x</var>/<var>λ</var>"
+      vi: "Đoạn dây tại <var>x</var>/<var>λ</var>"
+    min: 0
+    max: 2
+    step: 0.0625
+    start: 1
+readout:
+  - key: y
+    label: "<var>y</var>/<var>A</var>"
+    unit: ""
+    digits: 2
+  - key: uK
+    label: "<var>u</var><sub><var>K</var></sub> = <var>u</var><sub><var>U</var></sub>"
+    unit: "<var>μω</var><sup>2</sup><var>A</var><sup>2</sup>"
+    digits: 2
+  - key: u
+    label: "<var>u</var>"
+    unit: "<var>μω</var><sup>2</sup><var>A</var><sup>2</sup>"
+    digits: 2
+say:
+  rest:
+    en: "This piece is at a crest or a trough. It stops for an instant and it is not tilted, so it has no kinetic energy and no potential energy."
+    vi: "Đoạn dây này ở một đỉnh hoặc một đáy sóng. Nó dừng lại trong một khoảnh khắc và không nghiêng, nên nó không có động năng và không có thế năng."
+  most:
+    en: "This piece crosses its line of rest. It moves fastest and it is steepest, so it has the most energy, twice the mean."
+    vi: "Đoạn dây này đi qua đường cân bằng. Nó chuyển động nhanh nhất và dốc nhất, nên nó có năng lượng lớn nhất, gấp đôi giá trị trung bình."
+  between:
+    en: "The kinetic energy and the potential energy of this piece are equal, each {uK} on the scale of the graph. They rise and fall together as the wave passes."
+    vi: "Động năng và thế năng của đoạn dây này bằng nhau, mỗi phần bằng {uK} theo thang của đồ thị. Chúng cùng tăng và cùng giảm khi sóng đi qua."
+# The text: a piece at a crest has no energy, a piece that crosses the line of rest has mu omega^2 A^2 per length,
+# twice the mean of one half; a quarter of a period later the crest has moved on and the same piece has the most energy.
+checks:
+  - in: {t: 0, xp: 1}
+    out: {y: 1, uK: 0, u: 0, mean: 0.5, say: rest}
+  - in: {t: 0.25, xp: 1}
+    out: {y: 0, uK: 0.5, u: 1, mean: 0.5, say: most}
+  - in: {t: 0, xp: 0.25}
+    out: {y: 0, u: 1, say: most}
+  - in: {t: 0.125, xp: 1}
+    out: {y: 0.7071067811865476, uK: 0.25, u: 0.5, say: between}

@@ -1,0 +1,57 @@
+# M2, chapter 8, fig:stw-pluck-motion. A string plucked at d and released from rest. The reader sets the pluck point
+# and the time; the string moves as the sum of its modes, and the bars of the coefficients change with d. At the start
+# values, d = L/5 and t = 0, the string is the first panel of figs/M2/m2-08-pluck-motion.py.
+inputs:
+  - key: d
+    label:
+      en: "Pluck point, <var>d</var>/<var>L</var>"
+      vi: "Điểm gảy, <var>d</var>/<var>L</var>"
+    min: 0.05
+    max: 0.5
+    step: 0.05
+    start: 0.2
+  - key: t
+    label:
+      en: "Time, <var>t</var>/<var>T</var><sub>1</sub>"
+      vi: "Thời gian, <var>t</var>/<var>T</var><sub>1</sub>"
+    min: 0
+    max: 1
+    step: 0.025
+    start: 0
+readout:
+  - key: b1
+    label: "<var>b</var><sub>1</sub>"
+    unit: "<var>h</var>"
+    digits: 3
+  - key: b2
+    label: "<var>b</var><sub>2</sub>"
+    unit: "<var>h</var>"
+    digits: 3
+  - key: e1
+    label:
+      en: "share of the energy in the fundamental"
+      vi: "phần năng lượng của mode cơ bản"
+    unit: ""
+    digits: 4
+say:
+  middle:
+    en: "A pluck at the middle starts no even modes, because each of them has a node there. The fundamental holds {e1} of the energy, and the sound is round and soft."
+    vi: "Gảy ở giữa không kích thích mode chẵn nào, vì mỗi mode chẵn có một nút ở đó. Mode cơ bản giữ {e1} phần năng lượng, và âm thanh tròn và êm."
+  node:
+    en: "The pluck point is a node of the mode {n0}, so this mode and its multiples get no energy. The fundamental holds {e1} of the energy, and the harmonics hold the rest."
+    vi: "Điểm gảy là một nút của mode {n0}, nên mode này và các bội của nó không nhận năng lượng. Mode cơ bản giữ {e1} phần năng lượng, và các họa âm giữ phần còn lại."
+# The text: the shares of the fundamental 0.8106 at the middle, 0.5404 at a quarter and 0.4376 at a fifth
+# (sim:stw-string, eq:stw-energy-share), 0.215 at a tenth (summary) and 0.104 at a twentieth (solutions). The pluck at
+# a quarter, ex:stw-quarter-pluck: b_1 = 2.29 mm and b_2 = 0.811 mm for h = 3.0 mm; a pluck at a fifth misses the
+# modes 5 and 10.
+checks:
+  - in: {d: 0.2, t: 0}
+    out: {e1: 0.43757010004169045, n0: 5, b1: 0.7444387186222938, say: node}
+  - in: {d: 0.25}
+    out: {e1: 0.540379646092468, b1: 0.7642122243343417, b2: 0.27018982304623407, n0: 4}
+  - in: {d: 0.5}
+    out: {e1: 0.8105694691387022, b2: 0, say: middle}
+  - in: {d: 0.1}
+    out: {e1: 0.21500693539446197, n0: 10}
+  - in: {d: 0.05, t: 0.5}
+    out: {e1: 0.1044002463274634, n0: 20}

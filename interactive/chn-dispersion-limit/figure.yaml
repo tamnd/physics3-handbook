@@ -1,0 +1,45 @@
+# M2, chapter 5, fig:chn-long-wave. The cord of ex:chn-ten-nuts (tension 20 N, 0.10 kg/m, posts 1.10 m apart) cut
+# into N equal beads with the length, the mass per length and the tension fixed. The reader sets N. At the start
+# value, N = 10, the picture is the still picture, figs/M2/m2-05-long-wave.py: the ten nuts of the example.
+inputs:
+  - key: N
+    label:
+      en: "Masses on the same length, <var>N</var>"
+      vi: "Số vật nặng trên cùng chiều dài, <var>N</var>"
+    min: 3
+    max: 200
+    step: 1
+    start: 10
+readout:
+  - key: ratio
+    label: "<var>ω</var><sub>1</sub>/(π<var>v</var>/<var>L</var>)"
+    unit: ""
+    digits: 5
+  - key: f1
+    label: "<var>f</var><sub>1</sub>"
+    unit: "Hz"
+    digits: 2
+  - key: fmax
+    label: "<var>f</var><sub>max</sub>"
+    unit: "Hz"
+    digits: 1
+say:
+  few:
+    en: "A chain of {N} masses has only {N} modes, and no mode can go above {fmax} Hz. Add masses on the same length, and mode 1 comes closer to the smooth cord."
+    vi: "Một chuỗi {N} vật nặng chỉ có {N} mode, và không mode nào vượt quá {fmax} Hz. Thêm vật nặng trên cùng chiều dài, mode 1 càng gần sợi dây trơn."
+  many:
+    en: "Mode 10 is {s10} percent below the straight line of the smooth cord. Add masses on the same length, and the start of the curve becomes straighter."
+    vi: "Mode 10 thấp hơn đường thẳng của sợi dây trơn {s10} phần trăm. Thêm vật nặng trên cùng chiều dài, phần đầu của đường cong càng thẳng."
+# The text: f_1 = 6.41 Hz and f_10 = 44.6 Hz for the ten nuts, the highest frequency 45.0 Hz, the smooth cord
+# 6.43 n Hz; the program `chain` gives omega_1/(pi v/L) = 0.97450 for three masses, 0.99660 for ten and 0.99984 for
+# fifty (limit.csv).
+checks:
+  - in: {N: 10}
+    out: {ratio: 0.9966048394067474, f1: 6.406418546434921, fmax: 45.015815807855304, f10: 44.55761971037782,
+          s10: 30.684610888373033, say: many}
+  - in: {N: 3}
+    out: {ratio: 0.9744953584044327, fmax: 16.36938756649284, say: few}
+  - in: {N: 50}
+    out: {ratio: 0.9998419015718509, s10: 1.573576942900623, say: many}
+  - in: {N: 200}
+    out: {ratio: 0.9999898212355894, f1: 6.428178033756442, say: many}

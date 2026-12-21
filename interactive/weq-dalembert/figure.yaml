@@ -1,0 +1,65 @@
+# M2, chapter 6, fig:weq-pluck-split. A long string let go from rest splits into two half-size copies of its start
+# shape that move apart at v (d'Alembert's formula with no start velocity). The numbers are those of ex:weq-pluck:
+# v = 10 m/s, the height h = 4.0 cm and the half-width w = 0.50 m. The reader chooses the start shape (the triangle of
+# the still picture, a lopsided triangle or a smooth bump, all of height h, half-width w and area hw) and the time. At
+# the start values, the triangle at t = 0.025 s (vt = w/2), the string is the second row of
+# figs/M2/m2-06-pluck-split.py, with its flat top at h/2.
+inputs:
+  - key: shape
+    label:
+      en: "Start shape: triangle, lopsided, smooth"
+      vi: "Hình dạng ban đầu: tam giác, lệch, trơn"
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+  - key: t
+    label:
+      en: "Time, <var>t</var> (s)"
+      vi: "Thời gian, <var>t</var> (s)"
+    min: 0
+    max: 0.15
+    step: 0.005
+    start: 0.025
+readout:
+  - key: vt
+    label:
+      en: "each half has moved <var>vt</var>"
+      vi: "mỗi nửa đã đi <var>vt</var>"
+    unit: "m"
+    digits: 2
+  - key: ym
+    label:
+      en: "height at the middle"
+      vi: "độ cao ở giữa"
+    unit: "cm"
+    digits: 1
+  - key: top
+    label:
+      en: "highest point"
+      vi: "điểm cao nhất"
+    unit: "cm"
+    digits: 1
+say:
+  start:
+    en: "The string is held at rest in its start shape, 4.0 cm high. When it is let go, the shape splits into two halves of half the height."
+    vi: "Dây được giữ đứng yên ở hình dạng ban đầu, cao 4,0 cm. Khi được thả, hình dạng tách thành hai nửa cao bằng một nửa."
+  overlap:
+    en: "Each half has moved {vt} m, one to each side. They still overlap near the middle, and the string there is the sum of the two, {ym} cm high."
+    vi: "Mỗi nửa đã đi {vt} m, một nửa về mỗi phía. Chúng vẫn chồng lên nhau gần chính giữa, và dây ở đó là tổng của hai nửa, cao {ym} cm."
+  apart:
+    en: "The two halves are apart. Each is 2.0 cm high and moves away at 10 m/s, and the string between them is straight and at rest."
+    vi: "Hai nửa đã rời nhau. Mỗi nửa cao 2,0 cm và đi ra xa với tốc độ 10 m/s, còn đoạn dây giữa chúng thẳng và đứng yên."
+# ex:weq-pluck: at t = 0.025 s the triangle has a flat top at 2.0 cm; the middle first comes back to zero at
+# t = 0.050 s (vt = w); at t = 0.10 s the peaks are at x = 1.0 m and 2.0 cm high.
+checks:
+  - in: {shape: 1, t: 0.025}
+    out: {vt: 0.25, ym: 2, top: 2, say: overlap}
+  - in: {shape: 1, t: 0}
+    out: {vt: 0, ym: 4, top: 4, say: start}
+  - in: {shape: 1, t: 0.05}
+    out: {vt: 0.5, ym: 0, top: 2, say: apart}
+  - in: {shape: 1, t: 0.1}
+    out: {vt: 1, ym: 0, top: 2, say: apart}
+  - in: {shape: 3, t: 0.025}
+    out: {ym: 2, top: 2, say: overlap}
