@@ -1,0 +1,59 @@
+# E1, chapter 1, fig:chg-coulomb-vector. The vector form of Coulomb's law. The reader moves charge 1 and sets its
+# charge q1 (in units of q2 = +1, with k = 1); the figure draws r12 = r1 - r2 from charge 2 to charge 1, the unit
+# vector r-hat-12, and the forces F12 = q1 q2 r-hat-12 / r12^2 and F21 = -F12. At the start values, charge 1 at
+# (3.5, 1.1) and q1 = +1, it is panel (a) of the still picture, figs/E1/e1-01-coulomb-vector.py.
+inputs:
+  - key: x
+    label:
+      en: "Position of charge 1, <var>x</var>"
+      vi: "Vị trí của điện tích 1, <var>x</var>"
+    min: 2
+    max: 4.2
+    step: 0.1
+    start: 3.5
+  - key: y
+    label:
+      en: "Position of charge 1, <var>y</var>"
+      vi: "Vị trí của điện tích 1, <var>y</var>"
+    min: 0.2
+    max: 2.2
+    step: 0.1
+    start: 1.1
+  - key: q
+    label:
+      en: "Charge 1, <var>q</var><sub>1</sub>/<var>q</var><sub>2</sub>"
+      vi: "Điện tích 1, <var>q</var><sub>1</sub>/<var>q</var><sub>2</sub>"
+    min: -2
+    max: 2
+    step: 0.5
+    start: 1
+readout:
+  - key: r
+    label: "<var>r</var><sub>12</sub>"
+    unit: ""
+    digits: 2
+  - key: F
+    label: "<var>F</var><sub>12</sub> = <var>F</var><sub>21</sub>"
+    unit: ""
+    digits: 3
+say:
+  like:
+    en: "Like charges, with q₁q₂ positive: F₁₂ points along r̂₁₂, away from charge 2, and F₂₁ = −F₁₂. Each force has the size {F}."
+    vi: "Hai điện tích cùng dấu, q₁q₂ dương: F₁₂ hướng theo r̂₁₂, ra xa điện tích 2, và F₂₁ = −F₁₂. Mỗi lực có độ lớn {F}."
+  unlike:
+    en: "Unlike charges, with q₁q₂ negative: F₁₂ points against r̂₁₂, towards charge 2, and F₂₁ = −F₁₂. Each force has the size {F}."
+    vi: "Hai điện tích trái dấu, q₁q₂ âm: F₁₂ hướng ngược r̂₁₂, về phía điện tích 2, và F₂₁ = −F₁₂. Mỗi lực có độ lớn {F}."
+  none:
+    en: "With q₁ = 0 there is no force on either charge."
+    vi: "Khi q₁ = 0 không có lực nào tác dụng lên hai điện tích."
+# The still program: r1 = (3.5, 1.1) and r2 = (0.5, 1.7), so r12 = (3, -0.6) and r12 = sqrt(9.36) = 3.06. With
+# q1 = 2 q2 at a distance halved the force is 8 times larger, as the inverse square says.
+checks:
+  - in: {x: 3.5, y: 1.1, q: 1}
+    out: {r: 3.059411708155671, F: 0.10683760683760685, say: like}
+  - in: {x: 3.5, y: 1.1, q: -1}
+    out: {F: 0.10683760683760685, say: unlike}
+  - in: {x: 2, y: 1.4, q: 2}
+    out: {F: 0.8547008547008548}
+  - in: {x: 3.5, y: 1.1, q: 0}
+    out: {F: 0, say: none}

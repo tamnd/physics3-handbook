@@ -1,0 +1,42 @@
+# E1, chapter 2, fig:efl-dipole-loglog. The field on the axis of a dipole, E = kq[1/(z - d/2)^2 - 1/(z + d/2)^2], in
+# units of kq/d^2, against z/d on log-log axes, with the field kq/z^2 of one charge (slope -2) and the far field
+# 2kp/z^3 (slope -3). The reader moves the point along the axis; the figure gives the ratio of the exact field to the
+# far field and the local slope of the curve. At the start value, z = 5d, it is the still picture,
+# figs/E1/e1-02-dipole-loglog.py, with the point where the program checks the ratio 1.0203.
+inputs:
+  - key: z
+    label:
+      en: "Distance on the axis, <var>z</var>/<var>d</var>"
+      vi: "Khoảng cách trên trục, <var>z</var>/<var>d</var>"
+    min: 0.7
+    max: 30
+    step: 0.1
+    start: 5
+readout:
+  - key: ratio
+    label:
+      en: "<var>E</var> / (2<var>kp</var>/<var>z</var><sup>3</sup>)"
+      vi: "<var>E</var> / (2<var>kp</var>/<var>z</var><sup>3</sup>)"
+    unit: ""
+    digits: 4
+  - key: slope
+    label:
+      en: "slope"
+      vi: "hệ số góc"
+    unit: ""
+    digits: 2
+say:
+  near:
+    en: "At z = {z}d the two charges are not far apart compared with z. The exact field is {ratio} times the far field, and the slope is {slope}."
+    vi: "Tại z = {z}d hai điện tích không cách xa nhau so với z. Trường đúng bằng {ratio} lần trường ở xa, và hệ số góc là {slope}."
+  far:
+    en: "At z = {z}d the exact field is {ratio} times the far field 2kp/z³, and the slope is {slope}, close to −3."
+    vi: "Tại z = {z}d trường đúng bằng {ratio} lần trường ở xa 2kp/z³, và hệ số góc là {slope}, gần −3."
+# The still program checks E(5d)/(2kp/(5d)^3) = 1.0203. The slope tends to -3: -3.04 at z = 5d and -3.0025 at 20d.
+checks:
+  - in: {z: 5}
+    out: {ratio: 1.0203040506070806, slope: -3.04040404040404, say: far}
+  - in: {z: 1}
+    out: {ratio: 1.7777777777777777, slope: -4.333333333333334, say: near}
+  - in: {z: 20}
+    out: {ratio: 1.0012511728523261, slope: -3.0025015634771757}

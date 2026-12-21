@@ -1,0 +1,60 @@
+# E1, chapter 2, fig:efl-opening. The field-line map of a charge +2q and a second charge q2 two units to its right.
+# The reader sets q2 from -2q to +2q. The lines are computed as in the still program; 12 lines leave each unit of
+# positive charge. A negative q2 takes 12|q2|/q of the 24 lines of +2q, and 12(2 + q2/q) lines go away, as the lines of
+# the net charge seen from far away. The field is zero at one point of the axis, marked with a ring, and the dashed
+# grey separatrix through it divides the lines. At the start value q2 = -q it is the still picture,
+# figs/E1/e1-02-opening.py: 12 lines end on -q, 12 go away, and E = 0 at x = (sqrt 2 + 1)/(sqrt 2 - 1) = 5.83.
+inputs:
+  - key: q
+    label:
+      en: "Second charge, <var>q</var><sub>2</sub>/<var>q</var>"
+      vi: "Điện tích thứ hai, <var>q</var><sub>2</sub>/<var>q</var>"
+    min: -2
+    max: 2
+    step: 0.5
+    start: -1
+readout:
+  - key: ends
+    label:
+      en: "Lines that end on <var>q</var><sub>2</sub>"
+      vi: "Số đường kết thúc tại <var>q</var><sub>2</sub>"
+    unit: ""
+    digits: 0
+  - key: away
+    label:
+      en: "Lines that go away"
+      vi: "Số đường đi ra xa"
+    unit: ""
+    digits: 0
+  - key: x0
+    label:
+      en: "<var>E</var> = 0 at <var>x</var>"
+      vi: "<var>E</var> = 0 tại <var>x</var>"
+    unit: ""
+    digits: 2
+say:
+  neg:
+    en: "Of the 24 lines that leave +2q, {ends} end on q₂ and {away} go away, as the lines of the net charge seen from far away. The field is zero on the axis at x = {x0}, outside the pair."
+    vi: "Trong 24 đường rời khỏi +2q, có {ends} đường kết thúc tại q₂ và {away} đường đi ra xa, như các đường của điện tích tổng nhìn từ xa. Điện trường bằng không trên trục tại x = {x0}, ở ngoài cặp điện tích."
+  dipole:
+    en: "The net charge is zero: all 24 lines of +2q end on −2q, and the far ones close outside the picture. The field is zero only at a large distance."
+    vi: "Điện tích tổng bằng không: cả 24 đường của +2q đều kết thúc tại −2q, và các đường ở xa khép kín bên ngoài hình. Điện trường chỉ bằng không ở khoảng cách lớn."
+  none:
+    en: "With q₂ = 0 the map shows the 24 straight lines of the single charge +2q. No line ends at a finite distance."
+    vi: "Khi q₂ = 0, hình cho 24 đường thẳng của một điện tích +2q. Không đường nào kết thúc ở khoảng cách hữu hạn."
+  pos:
+    en: "Both charges are positive, so no line ends on q₂. All {away} lines go away, and the field is zero at x = {x0}, between the charges."
+    vi: "Cả hai điện tích đều dương, nên không đường nào kết thúc tại q₂. Cả {away} đường đều đi ra xa, và điện trường bằng không tại x = {x0}, giữa hai điện tích."
+# The zero of the field on the axis: 2/(x + 1)^2 = |q2|/(x - 1)^2. For q2 = -q, x = (sqrt 2 + 1)/(sqrt 2 - 1) = 5.83;
+# for q2 = -q/2, x = 3; for q2 = +q, x = (sqrt 2 - 1)/(sqrt 2 + 1) = 0.17.
+checks:
+  - in: {q: -1}
+    out: {ends: 12, away: 12, x0: 5.828427124746191, say: neg}
+  - in: {q: -0.5}
+    out: {ends: 6, away: 18, x0: 3, say: neg}
+  - in: {q: 1}
+    out: {ends: 0, away: 36, x0: 0.17157287525380988, say: pos}
+  - in: {q: 0}
+    out: {ends: 0, away: 24, say: none}
+  - in: {q: -2}
+    out: {ends: 24, away: 0, say: dipole}

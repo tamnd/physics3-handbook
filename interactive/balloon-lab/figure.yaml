@@ -1,0 +1,53 @@
+# E1, chapter 1, fig:chg-balloon-setup. The balloon lab: two equal rubbed balloons hang from one point. The reader
+# sets the distance d between the centres, the mass m of each balloon and the length L of the threads; the figure
+# gives the angle, the Coulomb push and the charge q = d sqrt(mg tan(theta)/k). At the start values, d = 0.40 m,
+# m = 3.0 g and L = 1.00 m, it is the front view of the still picture, figs/E1/e1-01-balloon-setup.py.
+inputs:
+  - key: d
+    label:
+      en: "Distance of the centres, <var>d</var> (m)"
+      vi: "Khoảng cách hai tâm, <var>d</var> (m)"
+    min: 0.26
+    max: 0.7
+    step: 0.01
+    start: 0.4
+  - key: m
+    label:
+      en: "Mass of a balloon, <var>m</var> (g)"
+      vi: "Khối lượng một quả bóng, <var>m</var> (g)"
+    min: 1
+    max: 6
+    step: 0.1
+    start: 3
+  - key: L
+    label:
+      en: "Length of a thread, <var>L</var> (m)"
+      vi: "Chiều dài một sợi chỉ, <var>L</var> (m)"
+    min: 0.7
+    max: 1.3
+    step: 0.05
+    start: 1
+readout:
+  - key: theta
+    label: "<var>θ</var>"
+    unit: "°"
+    digits: 1
+  - key: F
+    label: "<var>F</var> = <var>mg</var> tan <var>θ</var>"
+    unit: "mN"
+    digits: 1
+  - key: q
+    label: "<var>q</var>"
+    unit: "µC"
+    digits: 2
+say:
+  push:
+    en: "Each thread makes θ = {theta}° with the vertical. The push F = mg tan θ = {F} mN needs the charge q = {q} µC on each balloon."
+    vi: "Mỗi sợi chỉ hợp với phương thẳng đứng một góc θ = {theta}°. Lực đẩy F = mg tan θ = {F} mN cần điện tích q = {q} µC trên mỗi quả bóng."
+# The text (Section 1.7): m = 3.0 g, L = 1.00 m and d = 0.40 m give sin(theta) = 0.20, theta = 11.5 degrees,
+# tan(theta) = 0.204, F = 6.0e-3 N and q = 3.3e-7 C, with g = 9.81 m/s^2 and k = 8.9875517862e9 N m^2/C^2.
+checks:
+  - in: {d: 0.4, m: 3, L: 1}
+    out: {theta: 11.536959032815489, F: 6.007373594175746, q: 0.32702549300416206, say: push}
+  - in: {d: 0.7, m: 3, L: 0.7}
+    out: {theta: 29.999999999999996}

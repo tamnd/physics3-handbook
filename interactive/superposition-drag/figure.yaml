@@ -1,0 +1,53 @@
+# E1, chapter 1, fig:chg-superposition. The reader moves the test charge q = +1; the figure draws the force F1 of
+# q1 = +2 at (0, 0), the force F2 of q2 = -2 at (6, 0) and their sum, tip to tail and as the diagonal of the
+# parallelogram, in the units of the still program (k = 1). At the start values, q at (2.5, 3), it is the still
+# picture, figs/E1/e1-01-superposition.py.
+inputs:
+  - key: x
+    label:
+      en: "Position of <var>q</var>, <var>x</var>"
+      vi: "Vị trí của <var>q</var>, <var>x</var>"
+    min: 0.5
+    max: 5.5
+    step: 0.1
+    start: 2.5
+  - key: y
+    label:
+      en: "Position of <var>q</var>, <var>y</var>"
+      vi: "Vị trí của <var>q</var>, <var>y</var>"
+    min: 2
+    max: 3.6
+    step: 0.1
+    start: 3
+readout:
+  - key: F1
+    label: "<var>F</var><sub>1</sub>"
+    unit: ""
+    digits: 3
+  - key: F2
+    label: "<var>F</var><sub>2</sub>"
+    unit: ""
+    digits: 3
+  - key: F
+    label: "<var>F</var>"
+    unit: ""
+    digits: 3
+  - key: ang
+    label:
+      en: "angle of <var>F</var>"
+      vi: "góc của <var>F</var>"
+    unit: "°"
+    digits: 0
+say:
+  sum:
+    en: "q₁ pushes q away with F₁ = {F1}, and q₂ pulls it with F₂ = {F2}. The sum has the size F = {F}, less than F₁ + F₂, because the two forces do not point the same way."
+    vi: "q₁ đẩy q ra xa với F₁ = {F1}, và q₂ kéo nó với F₂ = {F2}. Tổng có độ lớn F = {F}, nhỏ hơn F₁ + F₂, vì hai lực không cùng hướng."
+# The still program: F1 = 0.131 and F2 = 0.094 at (2.5, 3), in units with k = 1. On the line x = 3 the two pushes
+# are equal and their sum is along x.
+checks:
+  - in: {x: 2.5, y: 3}
+    out: {F1: 0.13114754098360656, F2: 0.09411764705882353, F: 0.16035888709679952, ang: 14.25977316126805, say: sum}
+  - in: {x: 3, y: 2}
+    out: {F1: 0.15384615384615388, F2: 0.15384615384615388, F: 0.25601547518087503, ang: 0}
+  - in: {x: 5.5, y: 2}
+    out: {F2: 0.47058823529411764, ang: -68.83720680891169}

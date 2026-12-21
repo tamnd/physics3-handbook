@@ -1,0 +1,52 @@
+# E1, chapter 2, fig:efl-test-charge. The field is the force per unit test charge. A source charge Q = +1 nC sits at
+# the origin; the reader moves the point P along a line from Q and sets the test charge q0 at P. The field E = kQ/r^2
+# at P points away from Q and does not depend on q0; the force F = q0 E on the test charge points along E for
+# q0 > 0 and against E for q0 < 0. At the start values, r = 3 m and q0 = +1 nC, it is panel (a) of the still picture,
+# figs/E1/e1-02-test-charge.py; q0 = -1 nC gives panel (b).
+inputs:
+  - key: r
+    label:
+      en: "Distance of P from <var>Q</var>, <var>r</var> (m)"
+      vi: "Khoảng cách từ P đến <var>Q</var>, <var>r</var> (m)"
+    min: 2
+    max: 4
+    step: 0.1
+    start: 3
+  - key: q
+    label:
+      en: "Test charge, <var>q</var><sub>0</sub> (nC)"
+      vi: "Điện tích thử, <var>q</var><sub>0</sub> (nC)"
+    min: -2
+    max: 2
+    step: 0.5
+    start: 1
+readout:
+  - key: E
+    label: "<var>E</var>"
+    unit: "N/C"
+    digits: 3
+  - key: F
+    label: "<var>F</var>"
+    unit: "nN"
+    digits: 3
+say:
+  along:
+    en: "The test charge q₀ = {q} nC is positive, so the force F = q₀E points along the field E. The field at P belongs to P, not to the test charge."
+    vi: "Điện tích thử q₀ = {q} nC dương, nên lực F = q₀E hướng theo điện trường E. Điện trường tại P thuộc về điểm P, không thuộc về điện tích thử."
+  against:
+    en: "The test charge q₀ = {q} nC is negative, so the force F = q₀E points against the field E. The field at P is the same as for a positive test charge."
+    vi: "Điện tích thử q₀ = {q} nC âm, nên lực F = q₀E hướng ngược điện trường E. Điện trường tại P vẫn như với điện tích thử dương."
+  zero:
+    en: "With no test charge there is no force, but the field E at P is still there."
+    vi: "Khi không có điện tích thử thì không có lực, nhưng điện trường E tại P vẫn còn đó."
+# Q = 1 nC and k = 8.9875517862e9 N m^2/C^2: at r = 3 m the field is 8.9875517862/9 = 0.999 N/C. The field does not
+# change with q0; the force changes sign with q0. At r = 2 m the field is 2.25 times larger.
+checks:
+  - in: {r: 3, q: 1}
+    out: {E: 0.9986168651333333, F: 0.9986168651333333, say: along}
+  - in: {r: 3, q: -1}
+    out: {E: 0.9986168651333333, F: 0.9986168651333333, say: against}
+  - in: {r: 2, q: 2}
+    out: {E: 2.24688794655, F: 4.4937758931}
+  - in: {r: 3, q: 0}
+    out: {F: 0, say: zero}
