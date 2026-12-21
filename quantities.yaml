@@ -26,6 +26,59 @@
 #
 # Add the quantities of a chapter in the pull request of the chapter. Keep the order of the volumes and, in a volume, the order of the chapters.
 
+# S14 Motion and Newton's Laws
+
+- symbol: t
+  name: time
+  dim: T
+  unit: s
+  home: S14
+- symbol: x
+  name: position on an axis
+  dim: L
+  unit: m
+  home: S14
+- symbol: y
+  name: vertical position
+  dim: L
+  unit: m
+  home: S14
+- symbol: s
+  name: distance along a path
+  dim: L
+  unit: m
+  home: S14
+- symbol: h
+  name: height
+  dim: L
+  unit: m
+  home: S14
+- symbol: v
+  name: velocity; speed
+  dim: L T^-1
+  unit: m/s
+  home: S14
+- symbol: \bar v
+  name: average velocity
+  dim: L T^-1
+  unit: m/s
+  home: S14
+- symbol: a
+  name: acceleration
+  dim: L T^-2
+  unit: m/s^2
+  home: S14
+- symbol: m
+  name: mass
+  dim: M
+  unit: kg
+  home: S14
+- symbol: F
+  name: force
+  dim: M L T^-2
+  unit: N
+  home: S14
+
 # F3 Mathematical Methods for Physics I
 
 - symbol: r

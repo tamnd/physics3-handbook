@@ -5,6 +5,11 @@
 # the table and the text agree. A name that is not here comes from the glossary, else it stays in English in italics.
 # Keep the order of quantities.yaml, and change a key here in the same pull request as the name in quantities.yaml.
 
+# S14 Motion and Newton's Laws (the other names of S14 are the names of M1 below)
+
+vertical position: vị trí theo phương thẳng đứng
+average velocity: vận tốc trung bình
+
 # M1 Mechanics
 
 time: thời gian
