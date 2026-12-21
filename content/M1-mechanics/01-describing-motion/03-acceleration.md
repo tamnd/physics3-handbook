@@ -77,7 +77,7 @@ Position, velocity and acceleration of the cart of @ex:cart. The dashed line at 
 
 ## Acceleration from data {#sec:acceleration-from-data}
 
-From Bolt's velocities in @fig:bolt-velocity we can compute his acceleration. Give each average velocity to the middle time of its interval, counted from the start of his motion, \qty{0.146}{s} after the gun, and take the change of velocity between two neighbouring intervals over the change of their middle times. The first two intervals give $\bar a = (\qty{10.00}{m/s} - \qty{5.77}{m/s}) / (\qty{2.23}{s} - \qty{0.87}{s}) = \qty{3.1}{m/s^2}$.
+From Bolt's velocities in @fig:bolt-velocity we can compute his acceleration. Give each average velocity to the middle time of its interval. Count these times from the start of his motion, \qty{0.146}{s} after the gun. Then take the change of velocity between two neighbouring intervals over the change of their middle times. The first two intervals give $\bar a = (\qty{10.00}{m/s} - \qty{5.77}{m/s}) / (\qty{2.23}{s} - \qty{0.87}{s}) = \qty{3.1}{m/s^2}$.
 
 At the start the acceleration is larger. Bolt starts from rest. Take his average velocity over the first \qty{10}{m}, \qty{5.77}{m/s}, as his velocity at the middle time, \qty{0.87}{s} after he leaves the blocks. Then his average acceleration over the first \qty{0.87}{s} is about $(\qty{5.77}{m/s}) / (\qty{0.87}{s}) = \qty{6.6}{m/s^2}$. @fig:bolt-acceleration shows all nine values.
 
