@@ -1,0 +1,6 @@
+# The labels of figs/F3/f3-08-exr-two-layer.py in Vietnamese.
+'core': 'nhân'
+'$9.30$ m/s$^2$ at $4987$ km': '$9.30$ m/s$^2$ tại $4987$ km'
+'uniform': 'đồng chất'
+'two layers': 'hai lớp'
+'A graph of the gravity g, in metres per second squared from 0 to 11, against the distance r from the centre of a model Earth of two uniform layers, from 0 to 6371 kilometres. The accent curve rises in a straight line to 10.69 at the core boundary, at 3480 kilometres, marked by a thin vertical line. In the mantle it falls to a minimum of 9.30 at 4987 kilometres, marked by a dot, and rises to 9.82 at the surface. A dashed line for a uniform Earth rises straight from 0 at the centre to 9.82 at the surface, where the two meet.': 'Đồ thị gia tốc trọng trường g, tính bằng mét trên giây bình phương từ 0 đến 11, theo khoảng cách r từ tâm của một mô hình Trái Đất gồm hai lớp đồng chất, từ 0 đến 6371 kilômét. Đường cong màu nhấn tăng theo một đường thẳng đến 10,69 ở biên của nhân, tại 3480 kilômét, được đánh dấu bằng một đường thẳng đứng mảnh. Trong lớp manti nó giảm đến cực tiểu 9,30 tại 4987 kilômét, được đánh dấu bằng một chấm, rồi tăng đến 9,82 ở bề mặt. Một đường nét đứt cho Trái Đất đồng chất tăng thẳng từ 0 ở tâm đến 9,82 ở bề mặt, nơi hai đường gặp nhau.'

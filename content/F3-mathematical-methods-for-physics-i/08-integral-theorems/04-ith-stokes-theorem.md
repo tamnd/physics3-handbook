@@ -21,12 +21,12 @@ Two small loops that share an edge, both run counterclockwise. The left loop run
 Cut a surface into a net of small loops, all run the same way, as in @fig:ith-loop-splitter. Each inner edge belongs to two loops and is run once each way, so it cancels. Each edge on the outer boundary belongs to one loop and stays. The sum of the circulations of the small loops is the circulation around the boundary. By @eq:ith-loop-circulation, each small loop gives $(\nabla\times\mathbf{F})\cdot\hat{\mathbf{n}}\,\Delta A$, and as the loops shrink, the sum becomes the flux of the curl through the surface.
 
 ::: figure fig:ith-loop-splitter {fig=f3-08-loop-splitter width=0.8 interactive=loop-splitter}
-A square in the plane field $\mathbf{F} = (-y + 0.3x^2,\ x)$, cut into $1$, $4$, $16$ and $64$ small squares, each run counterclockwise. Each small square shows its circulation, and the inner edges carry two arrows that point opposite ways. The moving version has a slider for the number of cuts: the sum of the small circulations stays equal to the circulation around the outer edge (accent), 2 times the area of the square.
+A square in the plane field $\mathbf{F} = (-y + 0.3x^2,\ x)$, cut into $1$, $4$, $16$ and $64$ small squares, each run counterclockwise. In the panels of 1, 4 and 16 squares, each small square shows its circulation, and each inner edge carries two arrows that point opposite ways. The moving version has a slider for the number of cuts: the sum of the small circulations stays equal to the circulation around the outer edge (accent), 2 times the area of the square.
 :::
 
 ## Green's theorem in the plane
 
-For a flat region $D$ in the $xy$ plane, with the boundary curve $C$ run counterclockwise, so that $D$ is on your left as you walk along $C$, the sum of the small loops gives
+Let $D$ be a flat bounded region in the $xy$ plane whose boundary curve $C$ is closed and smooth in pieces. Run $C$ counterclockwise, so that $D$ is on your left as you walk along it. For a field whose components have continuous first partial derivatives on $D$ and on $C$, the sum of the small loops gives
 $$ \oint_C \left( F_x\,\mathrm{d}x + F_y\,\mathrm{d}y \right) = \iint_D \left( \frac{\partial F_y}{\partial x} - \frac{\partial F_x}{\partial y} \right) \mathrm{d}x\,\mathrm{d}y . $$ {#eq:ith-green}
 This is Green's theorem in the plane. It carries the name of George Green, whose essay of 1828 has results of this kind in space. Cauchy stated the form in the plane in 1846, and Riemann proved it in 1851 [@katz1979]. Math 3.0 gives the proof (math3:N2, Chapter 13). @fig:ith-green-region shows the region and the direction of the boundary.
 
@@ -81,7 +81,7 @@ The theorem has a surprise in it. The left side depends only on the curve $C$. S
 A circle $C$ of radius $R$ in the plane $z = 0$, with two surfaces that have it as their edge: the flat disc and a bowl (a half sphere) below it. The field is the curl of the flow of a turntable, $2\omega\,\hat{\mathbf{z}}$, drawn as arrows. Its flux through the disc and through the bowl (accent) is $2\omega\pi R^2$ for both. The moving version lets you change the depth of the bowl, from a flat disc to a long sock: the flux stays the same.
 :::
 
-The divergence theorem says why. Take the disc and the bowl together. They close a region, and on this closed surface the outward normal is the normal of one of them and minus the normal of the other. The flux of $\nabla\times\mathbf{F}$ out of the closed surface is therefore the difference of the two fluxes. By the divergence theorem it is the integral of $\nabla\cdot(\nabla\times\mathbf{F})$ over the region, and Chapter 6 found that the divergence of a curl is zero. So the difference is zero, and the two theorems of this chapter agree with each other.
+The divergence theorem says why. Take the disc and the bowl together. They close a region, and on this closed surface the outward normal is the normal of one of them and minus the normal of the other. The flux of $\nabla\times\mathbf{F}$ out of the closed surface is therefore the difference of the two fluxes. By the divergence theorem it is the integral of $\nabla\cdot(\nabla\times\mathbf{F})$ over the region, and Chapter 6 found that the divergence of a curl is zero for a field with continuous second derivatives. So the difference is zero, and the two theorems of this chapter agree with each other.
 
 The flow on a turntable in @fig:ith-circle-circulation is a field whose curl you can see.
 
@@ -99,7 +99,7 @@ $$ \Gamma = \omega R \times 2\pi R = 2\pi\omega R^2 = \qty{0.4935}{m^2/s} . $$
 
 *Curl.* The curl of $\mathbf{v}$ has the $z$ component $\partial v_y/\partial x - \partial v_x/\partial y = \omega + \omega = 2\omega$, which is \qty{6.981}{1/s} at each point. The flux of the curl through the disc is $2\omega \times \pi R^2 = \qty{0.4935}{m^2/s}$, as @eq:ith-stokes says.
 
-*Bowl.* The curl is the constant vector $2\omega\,\hat{\mathbf{z}}$. Its flux through any surface with the rim as its edge is $2\omega$ times the area of the shadow of the surface on the plane of the rim, which is the disc for a bowl. So the bowl has the same flux, \qty{0.4935}{m^2/s}.
+*Bowl.* The curl is the constant vector $2\omega\,\hat{\mathbf{z}}$. Its flux through any surface with the rim as its edge is $2\omega$ times the signed area of the shadow of the surface on the plane of the rim. A part that folds back counts with a minus sign. For a bowl that shadow is the disc. So the bowl has the same flux, \qty{0.4935}{m^2/s}.
 
 *Check.* The curl $2\omega$ is twice the rate of turning, as Chapter 6 found for a body that turns as a whole. The units: $(\mathrm{1/s})\,\mathrm{m^2} = \mathrm{m^2/s}$, the unit of a circulation of a velocity.
 :::

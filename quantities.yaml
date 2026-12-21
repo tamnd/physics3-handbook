@@ -656,6 +656,139 @@
   unit: m
   home: F3/07-line-surface
 
+# F3 chapter 8, Integral theorems
+
+- symbol: \varepsilon_0
+  name: vacuum permittivity
+  dim: M^-1 L^-3 T^4 I^2
+  unit: F/m
+  home: F3/08-integral-theorems
+- symbol: I_1
+  name: current on the first wire of a junction
+  dim: I
+  unit: A
+  home: F3/08-integral-theorems
+- symbol: I_2
+  name: current on the second wire of a junction
+  dim: I
+  unit: A
+  home: F3/08-integral-theorems
+- symbol: E
+  name: electric field
+  dim: M L T^-3 I^-1
+  unit: V/m
+  home: F3/08-integral-theorems
+- symbol: B
+  name: magnetic field
+  dim: M T^-2 I^-1
+  unit: T
+  home: F3/08-integral-theorems
+- symbol: q
+  name: electric charge
+  dim: T I
+  unit: C
+  home: F3/08-integral-theorems
+- symbol: Q
+  name: electric charge
+  dim: T I
+  unit: C
+  home: F3/08-integral-theorems
+- symbol: \rho_q
+  name: volume charge density
+  dim: L^-3 T I
+  unit: C/m^3
+  home: F3/08-integral-theorems
+- symbol: \rho
+  name: mass density
+  dim: M L^-3
+  unit: kg/m^3
+  home: F3/08-integral-theorems
+- symbol: J
+  name: current density
+  dim: L^-2 I
+  unit: A/m^2
+  home: F3/08-integral-theorems
+- symbol: I
+  name: electric current
+  dim: I
+  unit: A
+  home: F3/08-integral-theorems
+- symbol: v
+  name: velocity of a flow; speed
+  dim: L T^-1
+  unit: m/s
+  home: F3/08-integral-theorems
+- symbol: \Phi
+  name: flux of the magnetic field through a surface
+  dim: M L^2 T^-2 I^-1
+  unit: Wb
+  home: F3/08-integral-theorems
+- symbol: \Omega
+  name: solid angle
+  dim: 1
+  unit: sr
+  home: F3/08-integral-theorems
+- symbol: \Gamma
+  name: circulation of a flow
+  dim: L^2 T^-1
+  unit: m^2/s
+  home: F3/08-integral-theorems
+- symbol: \omega
+  name: angular speed
+  dim: T^-1
+  unit: rad/s
+  home: F3/08-integral-theorems
+- symbol: g
+  name: acceleration of free fall; field of gravity
+  dim: L T^-2
+  unit: m/s^2
+  home: F3/08-integral-theorems
+- symbol: M
+  name: mass
+  dim: M
+  unit: kg
+  home: F3/08-integral-theorems
+- symbol: R
+  name: radius of a body, a sphere or a turntable
+  dim: L
+  unit: m
+  home: F3/08-integral-theorems
+- symbol: a
+  name: radius of a can, a wire or a sphere; semi-major axis of an ellipse
+  dim: L
+  unit: m
+  home: F3/08-integral-theorems
+- symbol: b
+  name: semi-minor axis of an ellipse
+  dim: L
+  unit: m
+  home: F3/08-integral-theorems
+- symbol: h
+  name: height of a cylinder
+  dim: L
+  unit: m
+  home: F3/08-integral-theorems
+- symbol: d
+  name: diameter of a pipe
+  dim: L
+  unit: m
+  home: F3/08-integral-theorems
+- symbol: A
+  name: area
+  dim: L^2
+  unit: m^2
+  home: F3/08-integral-theorems
+- symbol: V
+  name: volume
+  dim: L^3
+  unit: m^3
+  home: F3/08-integral-theorems
+- symbol: t
+  name: time
+  dim: T
+  unit: s
+  home: F3/08-integral-theorems
+
 # M1 Mechanics
 
 - symbol: t

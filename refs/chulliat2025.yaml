@@ -1,0 +1,10 @@
+key: chulliat2025
+type: report
+authors: [Arnaud Chulliat, William Brown, Manoj Nair, Natalia Gomez Perez, Liang-Yu Young, Cleo Watson, Noam Boneh, Ciaran Beggan, Brian Meyer, Michael Paniccia]
+title: "The US/UK World Magnetic Model for 2025-2030: Technical Report"
+publisher: NOAA National Centers for Environmental Information
+year: 2025
+doi: 10.25923/prbc-s316
+url: https://repository.library.noaa.gov/view/noaa/71569
+open: true
+note: The report of the World Magnetic Model 2025 of NOAA NCEI and the British Geological Survey, the model of the main field of the Earth for 2025.0 to 2030.0 with coefficients to degree and order 12 and their rates of change, reference radius 6371.2 km. The coefficients themselves are cited as NOAA NCEI Geomagnetic Modeling Team and British Geological Survey, World Magnetic Model 2025 (2024), doi:10.25921/aqfd-sd83. F3 Chapter 8 uses the model in data/F3/wmm2025 for the flux of the field of the Earth through a sphere.

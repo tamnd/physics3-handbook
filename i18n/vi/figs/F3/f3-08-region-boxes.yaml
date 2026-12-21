@@ -1,0 +1,9 @@
+# The labels of figs/F3/f3-08-region-boxes.py in Vietnamese.
+'(a)~cubes of side $1/2$': '(a)~hình lập phương cạnh $1/2$'
+'(b)~cubes of side $1/4$': '(b)~hình lập phương cạnh $1/4$'
+'(c)~cubes of side $1/8$': '(c)~hình lập phương cạnh $1/8$'
+'32 cubes, sum $= 12.00$': '32 khối, tổng $= 12.00$'
+'280 cubes, sum $= 13.13$': '280 khối, tổng $= 13.13$'
+'2176 cubes, sum $= 12.75$': '2176 khối, tổng $= 12.75$'
+'sphere: $4\pi = 12.57$': 'mặt cầu: $4\pi = 12.57$'
+'Three square cuts through a ball of radius 1, filled with cubes of side one half, one quarter and one eighth. In each cut the squares of the cubes whose centres lie inside the ball are shaded grey, the circle where the cut meets the sphere is a thin line, and the outline of the grey squares, a staircase, is in the accent colour. The staircase hugs the circle more closely as the cubes shrink. Under the cuts: 32 cubes with the sum of fluxes 12.00, 280 cubes with 13.13, and 2176 cubes with 12.75, each against the flux out of the sphere, 4 pi = 12.57.': 'Ba lát cắt vuông qua một quả cầu bán kính 1, được lấp đầy bằng các hình lập phương cạnh một nửa, một phần tư và một phần tám. Trong mỗi lát cắt, các ô vuông của những hình lập phương có tâm nằm trong quả cầu được tô xám, đường tròn nơi lát cắt gặp mặt cầu là một nét mảnh, và đường viền của các ô xám, một bậc thang, có màu nhấn. Bậc thang ôm sát đường tròn hơn khi các hình lập phương nhỏ lại. Dưới các lát cắt: 32 hình lập phương với tổng thông lượng 12,00, 280 hình lập phương với 13,13, và 2176 hình lập phương với 12,75, mỗi số đặt cạnh thông lượng ra khỏi mặt cầu, 4 pi = 12,57.'

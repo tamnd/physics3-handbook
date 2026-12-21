@@ -1,0 +1,7 @@
+# The labels of figs/F3/f3-08-wire-ampere.py in Vietnamese.
+'$I = 10$ A, out of the page': '$I = 10$ A, hướng ra khỏi trang'
+'curl $= \mu_0 J$': 'rôta $= \mu_0 J$'
+'curl $= 0$': 'rôta $= 0$'
+'(a)~circles of $\mathbf{B}$ about the wire': '(a)~các đường sức từ quanh dây'
+'(b)~the size of $\mathbf{B}$ against $s$': '(b)~độ lớn của $\mathbf{B}$ theo $s$'
+'Two panels. (a) The end of a long straight wire, a small dot with a current of 10 A coming out of the page, with five circles of the magnetic field about it, running counterclockwise. The circle at 5.0 cm, drawn in the accent colour, has the field 40.0 microtesla. (b) A graph of the size of the field against the distance from the axis, 0 to 10 mm. Inside the wire, out to 1 mm, it is a straight line rising to 2.0 millitesla, where the curl is mu0 J; outside it falls as one over the distance, where the curl is zero.': 'Hai hình. (a) Đầu của một dây dẫn thẳng dài, một chấm nhỏ có dòng điện 10 A hướng ra khỏi trang, với năm đường tròn của từ trường quanh nó, chạy ngược chiều kim đồng hồ. Đường tròn ở 5,0 cm, vẽ màu nhấn, có từ trường 40,0 micrôtesla. (b) Đồ thị độ lớn của từ trường theo khoảng cách đến trục, từ 0 đến 10 mm. Bên trong dây, đến 1 mm, là một đường thẳng tăng đến 2,0 militesla, nơi rôta bằng mu0 J; bên ngoài nó giảm theo nghịch đảo khoảng cách, nơi rôta bằng không.'

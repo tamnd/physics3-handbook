@@ -12,7 +12,7 @@ On a sphere of radius $R$ about the charge, the field points along the outward n
 
 Now take any closed surface $S$ about the charge, as the cube B of @fig:ith-predict. Draw a small sphere about the charge, inside $S$, and look at the region between the two surfaces. The field is smooth there, because the charge is not in the region. The field of a point charge has zero divergence at each point other than the charge, as @sec:ith-gauss-theorem found for $\hat{\mathbf{r}}/r^2$. So the divergence theorem, applied to the region between, says that the total flux out of the region is zero. The boundary has two pieces: $S$, with its normal pointing out, and the small sphere, with the normal of the region pointing in toward the charge. The flux out of $S$ is therefore equal to the flux out of the small sphere, $q/\varepsilon_0$.
 
-So each closed surface about the charge has the flux $q/\varepsilon_0$. In @fig:ith-predict, the sphere A and the cube B have the same flux, though the corners of the cube are far from the charge. Far from the charge the field is weak. But the far parts of the cube are tilted to the field, and the cube there covers a larger part of the sky as seen from the charge.
+So each closed surface about the charge has the flux $q/\varepsilon_0$. In @fig:ith-predict, the sphere A and the cube B have the same flux, though the corners of the cube are far from the charge. Far from the charge the field is weak. But the far parts of the cube are tilted to the field, and the larger area there makes up for the weaker field and the tilt. Each part of the cube is seen from the charge under the same cone as the part of the sphere that it hides, so it carries the same flux.
 
 @fig:ith-any-surface shows why the shape does not matter in another way. From the charge, draw a thin cone of solid angle $\mathrm{d}\Omega$. It cuts the surface $S$ in a small patch of area $\mathrm{d}A$ at the distance $r$, tilted by the angle $\alpha$ between its normal and $\hat{\mathbf{r}}$. The solid angle of the patch is
 $$ \mathrm{d}\Omega = \frac{\cos\alpha\,\mathrm{d}A}{r^2} , $$ {#eq:ith-solid-angle}
@@ -24,10 +24,10 @@ A cut through a closed surface of an odd shape about a point charge $q$, with a 
 
 ## A charge outside
 
-If the charge is outside the closed surface, the field is smooth at each point inside, and its divergence is zero there. The divergence theorem then gives zero flux out of the surface. In the language of the cones, each cone from the charge that meets the surface meets it twice, once going in and once going out, as in @fig:ith-charge-outside. The two patches carry the same flux with opposite signs. So the potato C of @fig:ith-predict has zero flux, even though field lines cross it.
+If the charge is outside the closed surface, the field is smooth at each point inside, and its divergence is zero there. The divergence theorem then gives zero flux out of the surface. In the language of the cones, each cone from the charge that meets the surface meets it an even number of times, half of them going in and half going out. For the surface of @fig:ith-charge-outside it is twice, once going in and once going out. The two patches carry the same flux with opposite signs. So the potato C of @fig:ith-predict has zero flux, even though field lines cross it.
 
 ::: figure fig:ith-charge-outside {fig=f3-08-charge-outside width=0.8}
-A closed surface with a point charge outside it. Each cone from the charge that meets the surface meets it twice: in a near patch where the field goes in (negative flux) and in a far patch where it comes out (positive flux, accent). The far patch is larger and the field there is weaker, and the two fluxes cancel.
+A closed surface with a point charge outside it. Each cone from the charge that meets this surface meets it twice: in a near patch where the field goes in (negative flux) and in a far patch where it comes out (positive flux, accent). The far patch is larger and the field there is weaker, and the two fluxes cancel.
 :::
 
 Many charges add their fields, so they add their fluxes. A charge inside $S$ adds its charge over $\varepsilon_0$, and a charge outside adds zero. So for any closed surface $S$,
@@ -77,11 +77,11 @@ with $M_\text{enc}$ the mass inside $S$ and $\rho$ the mass density. The minus s
 For a body with spherical symmetry, the integral form gives $g(r) = G M(r)/r^2$, with $M(r)$ the mass inside the radius $r$. Chapter 4 computed $M(r)$ for the model PREM of the inside of the Earth [@dziewonski1981]. With it, you can find the gravity at each depth, as in @fig:ith-earth-gravity.
 
 ::: figure fig:ith-earth-gravity {fig=f3-08-earth-gravity width=0.8}
-The gravity inside the Earth against the distance $r$ from the centre. The straight line is a uniform Earth, with $g = GM r/R^3$. The curve (accent) is $G M(r)/r^2$ for the density of PREM, from the data of Chapter 4. It rises from the centre to \qty{10.69}{m/s^2} at the surface of the core, at \qty{3480}{km}, falls to about \qty{9.9}{m/s^2} in the mantle, and ends at \qty{9.82}{m/s^2} at the surface.
+The gravity inside the Earth against the distance $r$ from the centre. The straight line is a uniform Earth, with $g = GM r/R^3$. The curve (accent) is $G M(r)/r^2$ for the density of PREM, from the data of Chapter 4. It rises from the centre to \qty{10.69}{m/s^2} at the surface of the core, at \qty{3480}{km}, and falls to a minimum of \qty{9.94}{m/s^2} near \qty{4880}{km}. It then rises again to \qty{10.02}{m/s^2} near \qty{5700}{km}, and ends at \qty{9.82}{m/s^2} at the surface.
 :::
 
 ::: example ex:ith-earth-gravity (Gravity inside the Earth)
-Use $GM = \const{GM_E}$ and $R = \const{R_E_mean}$. Find $g$ at the surface, at $r_1 = \qty{3.1855e6}{m}$, which is half the radius, and at the surface of the core, $r_2 = \qty{3.48e6}{m}$, for a uniform Earth. Then find $g$ at the core for PREM, which puts the mass $M_c = \qty{1.940e24}{kg}$ inside $r_2$.
+Use $GM = \const{GM_E}$, $R = \const{R_E_mean}$ and $G = \const{G}$. Find $g$ at the surface, at $r_1 = \qty{3.1855e6}{m}$, which is half the radius, and at the surface of the core, $r_2 = \qty{3.48e6}{m}$, for a uniform Earth. Then find $g$ at the core for PREM, which puts the mass $M_c = \qty{1.940e24}{kg}$ inside $r_2$.
 
 *Estimate.* At the surface $g$ is near \qty{9.8}{m/s^2}. In a uniform Earth the mass inside $r$ grows as $r^3$ and $g$ as $r$, so at half the radius $g$ is half as large.
 
@@ -97,7 +97,7 @@ $$ g_0 = \frac{GM}{R^2} = \qty{9.820}{m/s^2} , \qquad g_1 = \frac{GM r_1}{R^3} =
 
 The integral form holds for any distribution of charge, smooth or not: point charges, charged sheets and wires. The differential form needs a field with continuous derivatives. At a point charge the divergence is not defined, and at a charged sheet the field jumps, so its derivative across the sheet is not a number. Physics treats a point charge as the limit of a small ball, as @sec:ith-gauss-theorem did, and a sheet as the limit of a thin slab. In the limit, the differential form says that the divergence is zero everywhere except on the charge, where all the flux starts.
 
-Gauss's law also does not fix the field by itself. It gives one number for each closed surface, or one number at each point, while the field has three components at each point. In the examples above, symmetry gave the rest: the field had to be radial and the same in each direction. For a cube of charge, Gauss's law still gives the flux out of each surface, but not the field. The second law that fixes the field is about its curl, and @sec:ith-faraday-ampere gives it.
+Gauss's law also does not fix the field by itself, even with a field that goes to zero far away. It gives one number for each closed surface, or one number at each point, while the field has three components at each point. In the examples above, symmetry gave the rest: the field had to be radial and the same in each direction. For a cube of charge, Gauss's law still gives the flux out of each surface, but not the field. The second law, which with Gauss's law and a field that goes to zero far away fixes the field, is about its curl, and @sec:ith-faraday-ampere gives it.
 
 ::: check chk:ith-gauss-law
 1. A point charge $q$ sits at the centre of a cube. Find the flux out of one face, without an integral. Then move the charge to a corner of the cube, inside it, and say why the flux out of the whole cube does not change.

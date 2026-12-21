@@ -498,19 +498,19 @@
     en: integral form of a law
   forms:
     en: [integral form]
-  home: F3/08-integral-theorems
+  home: F3/08-integral-theorems/02-ith-gauss-law
   prerequisites: [field-flux, field-circulation]
 - id: differential-form-of-a-law
   term:
     en: differential form of a law
   forms:
     en: [differential form]
-  home: F3/08-integral-theorems
+  home: F3/08-integral-theorems/02-ith-gauss-law
   prerequisites: [integral-form-of-a-law]
 - id: equation-of-continuity
   term:
     en: equation of continuity
-  home: F3/08-integral-theorems
+  home: F3/08-integral-theorems/03-ith-continuity
   prerequisites: [source-density, field-flux]
 - id: local-unit-vectors
   term:

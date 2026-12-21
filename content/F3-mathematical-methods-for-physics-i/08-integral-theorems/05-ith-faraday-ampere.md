@@ -17,12 +17,12 @@ $$ \nabla\times\mathbf{E} = -\frac{\partial \mathbf{B}}{\partial t} . $$ {#eq:it
 This is Faraday's law at a point, the form of @eq:far-curl in E1. A changing magnetic field at a point makes the electric field curl about that point, whether or not a wire is there to carry a current. In a field that does not change, $\nabla\times\mathbf{E} = \mathbf{0}$, and the electric field has a potential, as in E1. @fig:ith-faraday-loop shows the field that a growing magnetic field makes.
 
 
-::: figure fig:ith-faraday-loop {fig=f3-08-faraday-loop width=0.8}
+::: figure fig:ith-faraday-loop {fig=f3-08-faraday-loop width=1}
 A uniform magnetic field along $+z$ (dots, out of the page), inside a long coil, that grows at \qty{0.50}{T/s}. The induced electric field (arrows) runs in circles about the axis, clockwise as seen from $+z$, and grows in proportion to the distance from the axis. The circle of radius \qty{4.0}{cm} (accent) carries the emf \qty{2.513}{mV}.
 :::
 
 ::: example ex:ith-faraday (The field inside a growing coil)
-Inside a long coil the magnetic field is uniform, along $+z$, and grows at the rate $\dot{B} = \qty{0.50}{T/s}$. Find the emf around a circle of radius $r = \qty{0.040}{m}$ about the axis, and the electric field on it. Then check the differential form.
+Inside a long coil of radius \qty{10}{cm} the magnetic field is uniform, along $+z$, and grows at the rate $\dot{B} = \qty{0.50}{T/s}$. Find the emf around a circle of radius $r = \qty{0.040}{m}$ about the axis, and the electric field on it. Then check the differential form.
 
 *Estimate.* The circle has an area of about \qty{5e-3}{m^2}, so the emf is about $\qty{5e-3}{m^2} \times \qty{0.5}{T/s} = \qty{2.5e-3}{V}$. The circle is about \qty{0.25}{m} long, so the field is near \qty{0.01}{V/m}.
 
@@ -45,7 +45,7 @@ At each point, the curl of the magnetic field is $\mu_0$ times the current densi
 
 
 ::: figure fig:ith-wire-ampere {fig=f3-08-wire-ampere width=1}
-(a) A long straight wire of radius \qty{1.0}{mm} with the current \qty{10}{A}, and circles of the magnetic field about it. The circle of radius \qty{5.0}{cm} (accent) has $B = \qty{40.0}{\micro T}$. (b) The size of the field against the distance from the axis. It grows in proportion to the distance inside the wire, where the curl is $\mu_0 J$, and falls as one over the distance outside, where the curl is zero.
+(a) A long straight wire of radius \qty{1.0}{mm} with the current \qty{10}{A}, and circles of the magnetic field about it. The circle of radius \qty{5.0}{cm} (accent) has $B = \qty{40.0}{\mu T}$. (b) The size of the field against the distance from the axis. It grows in proportion to the distance inside the wire, where the curl is $\mu_0 J$, and falls as one over the distance outside, where the curl is zero.
 :::
 
 ::: example ex:ith-wire (The field of a thick wire)
@@ -68,10 +68,10 @@ as @eq:ith-ampere-differential says.
 Outside the wire the field is $\mathbf{B} = \mu_0 I\,\hat{\boldsymbol{\varphi}}/(2\pi s)$, and its curl is zero at each point. Yet the circulation around each loop that goes once round the wire is $\mu_0 I$, and not zero. Stokes' theorem is not broken. A surface with such a loop as its edge must cross the wire, where the curl is $\mu_0\mathbf{J}$, and all of the flux of the curl passes through the cut of the wire. A loop that does not go round the wire bounds a surface outside the wire, and its circulation is zero, as @fig:ith-wire-hole shows.
 
 ::: figure fig:ith-wire-hole {fig=f3-08-wire-hole width=1}
-The space about a long wire, seen along the wire. (a) A loop that goes round the wire bounds no surface outside it: each surface with that edge is crossed by the wire. The circulation of $\mathbf{B}$ around it is $\mu_0 I$ (accent). (b) A loop beside the wire bounds a surface outside the wire, where the curl is zero, and the circulation around it is zero. The field is stronger on the near side, but that side is shorter.
+The space about a long wire, seen along the wire. (a) A loop that goes round the wire bounds no surface outside it: each surface with that edge is crossed by the wire. The circulation of $\mathbf{B}$ around it is $\mu_0 I$ (accent). (b) A loop beside the wire bounds a surface outside the wire, where the curl is zero, and the circulation around it is zero. The loop is made of two arcs about the wire joined by two radial pieces. The field is stronger on the near arc, but that arc is shorter in the same ratio, and on the radial pieces the field is at a right angle to the path.
 :::
 
-So the region outside a wire is not simply connected, and the magnetic field there has zero curl but no potential. Try to build one: walk once round the wire, adding up $\mathbf{B}\cdot\mathrm{d}\mathbf{r}$, and you come back to the start with the extra amount $\mu_0 I$. A single valued potential cannot do that. This is the limit that @sec:ith-stokes-theorem named: zero curl gives a potential only in a region where each loop bounds a surface inside the region.
+So the region outside a wire is not simply connected, and the magnetic field there has zero curl but no potential. Try to build one: walk once round the wire, adding up $\mathbf{B}\cdot\mathrm{d}\mathbf{r}$, and you come back to the start with the extra amount $\mu_0 I$. A single valued potential cannot do that. This is the limit that @sec:ith-stokes-theorem named. Zero curl is enough for a potential in a region where each loop bounds a surface inside the region; in a region with a hole it may not be.
 
 ## Where Ampère's law fails
 

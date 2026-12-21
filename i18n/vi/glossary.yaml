@@ -3188,3 +3188,45 @@ entries:
     home: F3
     source: university textbooks
     note: one position that a GPS receiver records
+  # F3, chapter 8
+  - en: integral form of a law
+    vi: dạng tích phân của một định luật
+    home: F3
+    source: university textbooks
+    note: the law for a whole closed surface or loop, as Gauss's law with the flux
+  - en: differential form of a law
+    vi: dạng vi phân của một định luật
+    home: F3
+    source: university textbooks
+    note: the law at each point, as Gauss's law with the divergence
+  - en: equation of continuity
+    vi: phương trình liên tục
+    home: F3
+    source: university textbooks
+  - en: mass flux density
+    vi: mật độ dòng khối lượng
+    home: F3
+    source: university textbooks
+    note: the mass per unit time and unit area, rho v
+  - en: steady flow
+    vi: dòng chảy ổn định
+    home: F3
+    source: university textbooks
+  - en: electromotive force (emf)
+    vi: suất điện động
+    home: E1
+    source: GDPT 2018
+  - en: junction rule
+    vi: quy tắc nút
+    home: E1
+    source: university textbooks
+    note: Kirchhoff's first rule; định luật Kirchhoff thứ nhất or định luật nút in some textbooks
+  - en: magnetometer
+    vi: từ kế
+    home: M1
+    source: university textbooks
+  - en: Geiger counter
+    vi: ống đếm Geiger
+    home: F3
+    source: university textbooks
+    note: máy đếm Geiger is also in use
