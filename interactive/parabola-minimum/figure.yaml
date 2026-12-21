@@ -1,0 +1,51 @@
+# F3, chapter 2, fig:ser-parabola-minimum. The well U = (1 - e^{-(x - 1)})^2 of the still program
+# figs/F3/f3-02-parabola-minimum.py (a Morse well of depth 1 with its minimum at x0 = 1 and k = U''(x0) = 2) and its
+# parabola (1/2) k (x - x0)^2. The reader raises the energy E. The band is the range of motion in the well, between
+# the turning points x1 = 1 - ln(1 + sqrt E) and x2 = 1 - ln(1 - sqrt E); the rings on the line of E are the turning
+# points of the parabola, x0 -+ sqrt(E). With the mass m = 1 the parabola gives omega0 = sqrt(k/m) = sqrt 2 at every
+# energy, and the well gives omega = omega0 sqrt(1 - E), the frequency of a Morse oscillator of depth 1. At the start
+# value E = 0.1 it is the still picture.
+inputs:
+  - key: E
+    label:
+      en: "Energy, <var>E</var>"
+      vi: "Năng lượng, <var>E</var>"
+    min: 0.02
+    max: 0.9
+    step: 0.01
+    start: 0.1
+readout:
+  - key: a
+    label:
+      en: "Turning points in the well, <var>x</var><sub>1</sub>"
+      vi: "Điểm quay lui trong hố thế, <var>x</var><sub>1</sub>"
+    digits: 3
+  - key: b
+    label: "<var>x</var><sub>2</sub>"
+    digits: 3
+  - key: w
+    label:
+      en: "Frequency in the well, <var>ω</var>"
+      vi: "Tần số trong hố thế, <var>ω</var>"
+    digits: 3
+  - key: p
+    label:
+      en: "Frequency of the parabola, <var>ω</var><sub>0</sub>"
+      vi: "Tần số của parabol, <var>ω</var><sub>0</sub>"
+    digits: 3
+say:
+  low:
+    en: "At this low energy the body stays near the bottom, where the parabola fits the well. The frequency in the well is only {r} percent below the frequency of the parabola."
+    vi: "Ở năng lượng thấp này vật ở gần đáy, nơi parabol khớp với hố thế. Tần số trong hố thế chỉ thấp hơn tần số của parabol {r} phần trăm."
+  high:
+    en: "At this energy the body goes out to where the curves part, most of all on the right. The frequency in the well is {r} percent below the frequency of the parabola."
+    vi: "Ở năng lượng này vật đi ra tới nơi hai đường cong tách nhau, nhất là ở bên phải. Tần số trong hố thế thấp hơn tần số của parabol {r} phần trăm."
+# At E = 0.1 the well holds the body between 0.725 and 1.380, and the parabola between 0.684 and 1.316, as the still
+# program asserts. At E = 0.5 the frequency in the well is omega0 sqrt(0.5) = 1, 29 percent below omega0.
+checks:
+  - in: {E: 0.1}
+    out: {a: 0.7252301075916547, b: 1.3801304080661718, w: 1.3416407864998738, p: 1.4142135623730951, say: low}
+  - in: {E: 0.5}
+    out: {a: 0.46520000326042965, b: 2.227947177299516, w: 1.0000000000000002, say: high}
+  - in: {E: 0.9}
+    out: {a: 0.332846087264956, b: 3.969739005729089, w: 0.4472135954999579, say: high}

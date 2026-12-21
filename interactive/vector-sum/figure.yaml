@@ -1,0 +1,58 @@
+# F3, chapter 1, fig:vec-head-tail. The sum and the difference of a = (2, 0.6) and b, as in the still program
+# figs/F3/f3-01-head-tail.py: (a) head to tail, (b) the parallelogram, (c) the difference a - b from the tip of b to the
+# tip of a. The reader moves the tip of b with its two components. The readout gives the components of a + b and a - b
+# and the length of the sum, which is never more than a + b (eq:vec-triangle). At the start values, b = (0.8, 1.4), it
+# is the still picture.
+inputs:
+  - key: bx
+    label:
+      en: "Component of <b>b</b>, <var>b</var><sub>x</sub>"
+      vi: "Thành phần của <b>b</b>, <var>b</var><sub>x</sub>"
+    min: -1.5
+    max: 1.5
+    step: 0.1
+    start: 0.8
+  - key: by
+    label:
+      en: "Component of <b>b</b>, <var>b</var><sub>y</sub>"
+      vi: "Thành phần của <b>b</b>, <var>b</var><sub>y</sub>"
+    min: -1
+    max: 1.8
+    step: 0.1
+    start: 1.4
+readout:
+  - key: sx
+    label: "(<b>a</b> + <b>b</b>)<sub>x</sub>"
+    digits: 1
+  - key: sy
+    label: "(<b>a</b> + <b>b</b>)<sub>y</sub>"
+    digits: 1
+  - key: s
+    label:
+      en: "Length of the sum, |<b>a</b> + <b>b</b>|"
+      vi: "Độ dài của tổng, |<b>a</b> + <b>b</b>|"
+    digits: 3
+  - key: ab
+    label:
+      en: "Sum of the lengths, <var>a</var> + <var>b</var>"
+      vi: "Tổng các độ dài, <var>a</var> + <var>b</var>"
+    digits: 3
+say:
+  zero:
+    en: "With b = 0 the sum is a and the difference is a."
+    vi: "Khi b = 0 tổng là a và hiệu là a."
+  line:
+    en: "The arrows a and b point the same way, so the length of the sum is the sum of the lengths, {ab}."
+    vi: "Hai mũi tên a và b cùng hướng, nên độ dài của tổng bằng tổng các độ dài, {ab}."
+  any:
+    en: "a + b = ({sx}, {sy}) and a − b = ({dx}, {dy}). The sum has the length {s}, less than a + b = {ab}."
+    vi: "a + b = ({sx}, {sy}) và a − b = ({dx}, {dy}). Tổng có độ dài {s}, nhỏ hơn a + b = {ab}."
+# The numbers of the still program: a + b = (2.8, 2.0) and a - b = (1.2, -0.8). b = (1, 0.3) is half of a, and then
+# the two lengths add.
+checks:
+  - in: {bx: 0.8, by: 1.4}
+    out: {sx: 2.8, sy: 2, dx: 1.2, dy: -0.8, s: 3.4409301068170506, ab: 3.70051285144182, say: any}
+  - in: {bx: 1, by: 0.3}
+    out: {s: 3.132091952673165, ab: 3.132091952673165, say: line}
+  - in: {bx: 0, by: 0}
+    out: {sx: 2, sy: 0.6, say: zero}

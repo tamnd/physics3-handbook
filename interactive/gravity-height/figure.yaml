@@ -1,0 +1,56 @@
+# F3, chapter 2, fig:ser-gravity-height. The free-fall acceleration g(h) = g0/(1 + h/R)^2 against the height h, and
+# the first-order line g0(1 - 2h/R), with R = 6371 km and g0 = 9.80665 m/s^2 as in the still program
+# figs/F3/f3-02-gravity-height.py. The reader moves a satellite up from the ground to 2000 km. (a) The curve and the
+# line, with the satellite on both; (b) the error of the line in percent, with the guide -300 (h/R)^2. At the start
+# value, the height of the ISS, it is the still picture.
+inputs:
+  - key: h
+    label:
+      en: "Height of the satellite, <var>h</var> (km)"
+      vi: "Độ cao của vệ tinh, <var>h</var> (km)"
+    min: 0
+    max: 2000
+    step: 10
+    start: 400
+readout:
+  - key: e
+    label: "<var>h</var>/<var>R</var>"
+    unit: ""
+    digits: 4
+  - key: g
+    label:
+      en: "Exact, <var>g</var>"
+      vi: "Chính xác, <var>g</var>"
+    unit: "m/s²"
+    digits: 2
+  - key: l
+    label:
+      en: "First order, <var>g</var><sub>0</sub>(1 − 2<var>h</var>/<var>R</var>)"
+      vi: "Bậc nhất, <var>g</var><sub>0</sub>(1 − 2<var>h</var>/<var>R</var>)"
+    unit: "m/s²"
+    digits: 2
+  - key: err
+    label:
+      en: "Error of the line"
+      vi: "Sai số của đường thẳng"
+    unit: "%"
+    digits: 1
+say:
+  ground:
+    en: "On the ground the line and the curve agree: both give g₀ = 9.81 m/s²."
+    vi: "Trên mặt đất đường thẳng và đường cong trùng nhau: cả hai cho g₀ = 9,81 m/s²."
+  small:
+    en: "The small parameter h/R is {e}. The first-order line is below the curve by {q} percent of g, close to the next term of the series, 3(h/R)²."
+    vi: "Tham số nhỏ h/R bằng {e}. Đường thẳng bậc nhất thấp hơn đường cong {q} phần trăm của g, gần bằng số hạng tiếp theo của chuỗi, 3(h/R)²."
+  large:
+    en: "The small parameter h/R is {e}, no longer small. The first-order line is below the curve by {q} percent of g, and the terms after 3(h/R)² matter too."
+    vi: "Tham số nhỏ h/R bằng {e}, không còn nhỏ nữa. Đường thẳng bậc nhất thấp hơn đường cong {q} phần trăm của g, và các số hạng sau 3(h/R)² cũng đáng kể."
+# The numbers of ex:ser-iss-gravity: h/R = 0.0628, g = 8.68 m/s^2 exact and 8.58 to first order, an error of -1.2
+# percent. At 2000 km, the end of the still picture, the curve is at 5.68 and the line at 3.65, about -36 percent.
+checks:
+  - in: {h: 400}
+    out: {e: 0.06278449223041908, g: 8.682209441571485, l: 8.57523891853712, err: -1.2320656827532483, say: small}
+  - in: {h: 0}
+    out: {e: 0, g: 9.80665, l: 9.80665, err: 0, say: ground}
+  - in: {h: 2000}
+    out: {g: 5.6804298625306195, l: 3.6495945926856064, err: -35.751436405206846, say: large}

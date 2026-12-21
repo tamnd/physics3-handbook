@@ -1,0 +1,63 @@
+# F3, chapter 1, fig:vec-cross-parallelogram. a = (1.5, 0.3, 0) and b in the xy plane, their parallelogram and their
+# cross products, as in the still program figs/F3/f3-01-cross-parallelogram.py. The reader moves the tip of b with its
+# two components and turns the view about the z axis. a x b = (0, 0, a_x b_y - a_y b_x) is drawn at the scale of a
+# and b, so its length is the area of the parallelogram; b x a = -a x b is dashed. At the start values, b = (0.5,
+# 1.2) and the view of the still picture, it is the still picture.
+inputs:
+  - key: bx
+    label:
+      en: "Component of <b>b</b>, <var>b</var><sub>x</sub>"
+      vi: "Thành phần của <b>b</b>, <var>b</var><sub>x</sub>"
+    min: -1.2
+    max: 1.5
+    step: 0.1
+    start: 0.5
+  - key: by
+    label:
+      en: "Component of <b>b</b>, <var>b</var><sub>y</sub>"
+      vi: "Thành phần của <b>b</b>, <var>b</var><sub>y</sub>"
+    min: -1.2
+    max: 1.5
+    step: 0.1
+    start: 1.2
+  - key: az
+    label:
+      en: "Direction of the view about <var>z</var> (°)"
+      vi: "Hướng nhìn quanh trục <var>z</var> (°)"
+    min: 0
+    max: 360
+    step: 5
+    start: 30
+readout:
+  - key: th
+    label:
+      en: "Angle from <b>a</b> to <b>b</b>, <var>θ</var>"
+      vi: "Góc từ <b>a</b> đến <b>b</b>, <var>θ</var>"
+    unit: "°"
+    digits: 1
+  - key: z
+    label: "(<b>a</b> × <b>b</b>)<sub>z</sub> = <var>a</var><sub>x</sub><var>b</var><sub>y</sub> − <var>a</var><sub>y</sub><var>b</var><sub>x</sub>"
+    digits: 2
+  - key: area
+    label:
+      en: "Area, <var>ab</var> sin <var>θ</var>"
+      vi: "Diện tích, <var>ab</var> sin <var>θ</var>"
+    digits: 2
+say:
+  up:
+    en: "b is counterclockwise from a, seen from above. a × b points up along z, with the length {area}, the area of the parallelogram."
+    vi: "b nằm ngược chiều kim đồng hồ so với a, nhìn từ trên xuống. a × b chỉ lên theo z, với độ dài {area}, bằng diện tích của hình bình hành."
+  down:
+    en: "b is clockwise from a, seen from above. a × b points down along z, with the length {area}, the area of the parallelogram."
+    vi: "b nằm cùng chiều kim đồng hồ so với a, nhìn từ trên xuống. a × b chỉ xuống theo z, với độ dài {area}, bằng diện tích của hình bình hành."
+  flat:
+    en: "a and b lie on one line. The parallelogram has no area, and a × b = 0."
+    vi: "a và b nằm trên một đường thẳng. Hình bình hành không có diện tích, và a × b = 0."
+# The numbers of the still program: a x b = (0, 0, 1.65), the area 1.65. b = (1, 0.2) is parallel to a.
+checks:
+  - in: {bx: 0.5, by: 1.2, az: 30}
+    out: {z: 1.65, area: 1.65, say: up}
+  - in: {bx: 1, by: 0.2, az: 30}
+    out: {z: 0, area: 0, th: 0, say: flat}
+  - in: {bx: 0.5, by: -1.2, az: 30}
+    out: {z: -1.95, area: 1.95, say: down}

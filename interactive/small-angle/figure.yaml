@@ -1,0 +1,55 @@
+# F3, chapter 2, fig:ser-swing-apart. The angle theta/theta0 against the time t/T0 from 0 to 5 for a pendulum released
+# from rest at theta0, beside the one released at 10 degrees and the small-angle motion cos(2 pi t/T0), as in the still
+# program figs/F3/f3-02-swing-apart.py: theta'' = -(2 pi)^2 sin theta, RK4 with the step 1e-3 T0. The reader sets the
+# amplitude and the time. The accent line marks the time, and on the right the two pendulums swing side by side at
+# that time. The readout gives the period T/T0 = 1/AGM(1, cos(theta0/2)) of eq:ser-period-agm, the periods made and how
+# far the pendulum is behind the one at 10 degrees. At the start values, 90 degrees and 3.3 T0, it is the still picture.
+inputs:
+  - key: a
+    label:
+      en: "Amplitude, <var>θ</var><sub>0</sub> (°)"
+      vi: "Biên độ, <var>θ</var><sub>0</sub> (°)"
+    min: 10
+    max: 170
+    step: 5
+    start: 90
+  - key: t
+    label:
+      en: "Time, <var>t</var>/<var>T</var><sub>0</sub>"
+      vi: "Thời gian, <var>t</var>/<var>T</var><sub>0</sub>"
+    min: 0
+    max: 5
+    step: 0.05
+    start: 3.3
+readout:
+  - key: T
+    label:
+      en: "Period, <var>T</var>/<var>T</var><sub>0</sub>"
+      vi: "Chu kì, <var>T</var>/<var>T</var><sub>0</sub>"
+    digits: 6
+  - key: N
+    label:
+      en: "Periods made"
+      vi: "Số chu kì đã đi"
+    digits: 2
+  - key: lag
+    label:
+      en: "Behind the pendulum at 10°, in periods"
+      vi: "Chậm hơn con lắc ở 10°, tính bằng chu kì"
+    digits: 2
+say:
+  same:
+    en: "At 10° this pendulum is the grey one: both follow the small-angle cosine, with the period {T} T0. Move the amplitude up to see them part."
+    vi: "Ở 10° con lắc này chính là con lắc màu xám: cả hai đi theo hàm côsin góc nhỏ, với chu kì {T} T0. Tăng biên độ để thấy chúng tách ra."
+  more:
+    en: "At {a}° the period is {T} T0, {pc} percent longer than T0. At this time the pendulum has made {N} periods and the one at 10° has made {N10}, so it is {lag} periods behind."
+    vi: "Ở {a}° chu kì là {T} T0, dài hơn T0 {pc} phần trăm. Tại thời điểm này con lắc đã đi {N} chu kì và con lắc ở 10° đã đi {N10}, nên nó chậm hơn {lag} chu kì."
+# The numbers of the text: T/T0 = 1.180341 at 90 degrees and 1.001907 at 10 degrees; at t = 3.3 T0 the pendulum at 90
+# degrees has made 2.80 periods, half a period less than the one at 10 degrees. The exact ratio at 60 degrees is 1.073182.
+checks:
+  - in: {a: 90, t: 3.3}
+    out: {T: 1.1803405990160962, N: 2.795803179820131, lag: 0.4979150797680858, say: more}
+  - in: {a: 10, t: 3.3}
+    out: {T: 1.0019071881432167, lag: 0, say: same}
+  - in: {a: 60, t: 5}
+    out: {T: 1.0731820071493645, say: more}

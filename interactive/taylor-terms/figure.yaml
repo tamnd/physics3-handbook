@@ -1,0 +1,44 @@
+# F3, chapter 2, fig:ser-sin-taylor. sin x and its Taylor polynomials P_n(x) = x - x^3/3! + ... of eq:ser-sin, for x
+# from -2 pi to 2 pi, cut at y = -3 and 3, as in the still program figs/F3/f3-02-sin-taylor.py. The reader adds terms
+# up to the order 15. The polynomials of lower order stay grey, and the polynomial of the slider is in the accent
+# colour; a label n = ... marks where each leaves the band |y| <= 3 for x > 0 (3.00, 3.37, 4.25 and 4.57 for the
+# orders 1 to 7, as the still program asserts). The readout gives the reach, the first x > 0 where the polynomial is
+# 0.01 away from the sine, and the value at x = 2. At the start value, order 7, it is the still picture.
+inputs:
+  - key: n
+    label:
+      en: "Order of the polynomial, <var>n</var>"
+      vi: "Bậc của đa thức, <var>n</var>"
+    min: 1
+    max: 15
+    step: 2
+    start: 7
+readout:
+  - key: reach
+    label:
+      en: "Within 0.01 of sin <var>x</var> up to <var>x</var>"
+      vi: "Sai khác sin <var>x</var> dưới 0,01 đến <var>x</var>"
+    digits: 2
+  - key: p2
+    label:
+      en: "Value at <var>x</var> = 2"
+      vi: "Giá trị tại <var>x</var> = 2"
+    digits: 6
+say:
+  one:
+    en: "One term: the line x. It is within 0.01 of the sine up to x = {reach}, and gives {p2} at x = 2, against sin 2 = 0.909297."
+    vi: "Một số hạng: đường thẳng x. Nó sai khác sin dưới 0,01 đến x = {reach}, và cho {p2} tại x = 2, so với sin 2 = 0,909297."
+  more:
+    en: "{k} terms, up to the power {n}. The polynomial is within 0.01 of the sine up to x = {reach}, and gives {p2} at x = 2, against sin 2 = 0.909297."
+    vi: "{k} số hạng, đến lũy thừa {n}. Đa thức sai khác sin dưới 0,01 đến x = {reach}, và cho {p2} tại x = 2, so với sin 2 = 0,909297."
+# P_7(2) = 2 - 8/6 + 32/120 - 128/5040 = 0.907937. Each new term makes the error at x = 2 smaller (the still program
+# asserts it for the orders 1 to 7); at order 15 the error is 4e-10.
+checks:
+  - in: {n: 7}
+    out: {reach: 2.5017433253521975, p2: 0.9079365079365079, say: more}
+  - in: {n: 1}
+    out: {reach: 0.39249338895426006, p2: 2, say: one}
+  - in: {n: 3}
+    out: {reach: 1.0425070050823126, p2: 0.6666666666666667, say: more}
+  - in: {n: 15}
+    out: {reach: 5.501707651775242, p2: 0.9092974264614476, say: more}
