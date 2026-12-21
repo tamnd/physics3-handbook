@@ -20,6 +20,9 @@ symbols:
       # F3 chapter 4, Multiple integrals
       - scope: F3/04-multiple-integrals
         meaning: the integral of a Gaussian over the whole line
+      # F3 chapter 6, Divergence and curl
+      - scope: F3/06-divergence-curl
+        meaning: the volume of water per second from a jet
   - latex: 'e'
     meaning: the elementary charge
     concept: elementary-charge
@@ -145,6 +148,10 @@ symbols:
     meaning: the potential difference, or voltage, between two points
     concept: volt
     volume: E1
+    local:
+      # F3 chapter 6, Divergence and curl
+      - scope: F3/06-divergence-curl
+        meaning: the volume of a small box
   - latex: '\nabla V'
     macro: '\nabla V'
     meaning: the gradient of the potential
@@ -269,6 +276,9 @@ symbols:
         meaning: the half-width of a plucked string
       - scope: M2/07-travelling-waves
         meaning: the velocity of a point of a string along $y$
+      # F3 chapter 6, Divergence and curl
+      - scope: F3/06-divergence-curl
+        meaning: the upward current
   - latex: 't'
     meaning: time
     volume: E1
@@ -353,6 +363,9 @@ symbols:
     local:
       - scope: E1/04-potential
         meaning: the over-relaxation factor
+      # F3 chapter 6, Divergence and curl
+      - scope: F3/06-divergence-curl
+        meaning: the rate of turning of a paddle wheel
   # E1 Electricity and Magnetism, chapter 13
   - latex: 'c'
     meaning: the speed of light in vacuum
@@ -890,6 +903,9 @@ symbols:
       # F3 chapter 4, Multiple integrals
       - scope: F3/04-multiple-integrals
         meaning: the side of a plate, the width of a Gaussian or the semi-major axis of an ellipse
+      # F3 chapter 6, Divergence and curl
+      - scope: F3/06-divergence-curl
+        meaning: the shear rate, or the radius of a core
   - latex: 'y'
     meaning: the displacement of a string at a place and a time
     volume: M2
@@ -952,6 +968,9 @@ symbols:
       # A1 chapter 1, The sky from your window
       - scope: A1/01-the-sky-from-your-window
         meaning: the altitude of a point on the sky
+      # F3 chapter 6, Divergence and curl
+      - scope: F3/06-divergence-curl
+        meaning: the depth of a sheet of water
   - latex: '\ell'
     meaning: the half-length of the struck part of a string
     volume: M2
@@ -1377,3 +1396,35 @@ symbols:
     macro: '\Delta y'
     meaning: the step of a grid from south to north
     volume: F3
+  # F3 chapter 6, Divergence and curl: new symbols
+  - latex: '\nabla \cdot \mathbf{v}'
+    macro: '\nabla \cdot \mathbf{v}'
+    meaning: the divergence of $\mathbf{v}$
+    volume: F3
+  - latex: '\nabla \times \mathbf{v}'
+    macro: '\nabla \times \mathbf{v}'
+    meaning: the curl of $\mathbf{v}$
+    volume: F3
+  - latex: '\boldsymbol{\Omega}'
+    macro: '\boldsymbol{\Omega}'
+    meaning: the angular velocity of a rigid rotation
+    volume: F3
+  - latex: '\nabla^2 f'
+    macro: '\nabla^2 f'
+    meaning: the Laplacian of $f$
+    volume: F3
+  - latex: '\phi'
+    macro: '\phi'
+    meaning: the potential of gravity, energy per unit mass
+    volume: F3
+  - latex: '\zeta'
+    macro: '\zeta'
+    meaning: the relative vorticity, the vertical curl of a current
+    volume: F3
+  - latex: 'f'
+    macro: 'f'
+    meaning: a function
+    volume: F3
+    local:
+      - scope: F3/06-divergence-curl
+        meaning: twice the vertical component of the turning of the Earth, $2\Omega\sin\varphi$

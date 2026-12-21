@@ -1,0 +1,5 @@
+# The labels of figs/F3/f3-06-planet.py in Vietnamese.
+'(a)~the field': '(a)~trường'
+'(b)~the size': '(b)~độ lớn'
+'(c)~the divergence': '(c)~divergence'
+'(a) A planet drawn as a shaded disc, with arrows of its gravity on four rings, all pointing to the centre: short near the centre, longest at the surface, and shorter again farther out. (b) A graph of the size of the field against the distance r from the centre, from 0 to 3 R: a straight line up to G M over R squared at the surface, then a curve falling as one over r squared. (c) A graph of the divergence against r: a flat line at minus 4 pi G rho from zero to R, and zero beyond R.': '(a) Một hành tinh vẽ thành một đĩa tô màu, với các mũi tên của trường hấp dẫn của nó trên bốn vòng, tất cả chỉ vào tâm: ngắn ở gần tâm, dài nhất ở bề mặt, và lại ngắn hơn ở xa hơn. (b) Một đồ thị độ lớn của trường theo khoảng cách r tính từ tâm, từ 0 đến 3 R: một đường thẳng đi lên đến G M chia R bình phương ở bề mặt, rồi một đường cong giảm theo một chia r bình phương. (c) Một đồ thị divergence theo r: một đường nằm ngang ở âm 4 pi G rho từ không đến R, và bằng không bên ngoài R.'

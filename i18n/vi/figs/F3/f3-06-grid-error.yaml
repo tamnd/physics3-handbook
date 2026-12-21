@@ -1,0 +1,5 @@
+# The labels of figs/F3/f3-06-grid-error.py in Vietnamese.
+'(a)~the test field and the stencil': '(a)~trường thử và khuôn sai phân'
+'$\text{error}$': '$\text{sai số}$'
+'(b)~the error against the step': '(b)~sai số theo bước lưới'
+'(a) A field of arrows that turn in a checkerboard of cells, counterclockwise and clockwise in turn, with a grid of dots and five coloured dots at the middle: the centre and its four neighbours. (b) A graph on logarithmic axes of the error of the estimate of the curl against the step k h, from 0.05 to 1: five dots on a straight line that rises with the step, from about 0.04 percent to 16 percent, close to the dashed line of k h squared over 6.': '(a) Một trường mũi tên quay trong một bàn cờ các ô, lần lượt ngược chiều và theo chiều kim đồng hồ, với một lưới chấm và năm chấm tô màu ở giữa: tâm và bốn điểm lân cận của nó. (b) Một đồ thị trên các trục logarit biểu diễn sai số của giá trị ước lượng rôta theo bước k h, từ 0,05 đến 1: năm chấm trên một đường thẳng đi lên theo bước, từ khoảng 0,04 phần trăm đến 16 phần trăm, sát đường nét đứt k h bình phương chia 6.'
