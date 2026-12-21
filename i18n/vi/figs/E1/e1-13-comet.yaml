@@ -1,0 +1,8 @@
+# The labels of figs/E1/e1-13-comet.py in Vietnamese.
+'Sun': 'Mặt Trời'
+'ion tail': 'đuôi ion'
+'dust tail': 'đuôi bụi'
+'push = pull': 'đẩy = hút'
+'(a)~two tails': '(a)~hai đuôi'
+'(b)~push over pull': '(b)~đẩy chia cho hút'
+'Two panels. In the first, a sketch: the Sun as a disc on the left, a curved orbit drawn dashed around it, and a comet on the orbit with an arrow along the orbit for its motion. A thin straight line, labelled ion tail, goes from the comet straight away from the Sun. A broad shaded tail, labelled dust tail, starts in the same direction and bends back along the orbit. In the second, a graph on log scales of beta against the radius s of the grain from 0.1 to 100 micrometres: a falling straight line, with beta equal to 0.57 at 1 micrometre and 0.057 at 10 micrometres, dashed below 0.5 micrometre. A dashed horizontal line marks beta equal to 1.': 'Hai hình. Trong hình thứ nhất, một hình phác: Mặt Trời là một đĩa ở bên trái, một quỹ đạo cong vẽ nét đứt quanh nó, và một sao chổi trên quỹ đạo với một mũi tên dọc theo quỹ đạo cho chuyển động của nó. Một đường thẳng mảnh, ghi là đuôi ion, đi từ sao chổi thẳng ra xa Mặt Trời. Một đuôi rộng được tô, ghi là đuôi bụi, bắt đầu theo cùng hướng và cong ngược lại dọc theo quỹ đạo. Trong hình thứ hai, một đồ thị trên thang lôgarit của beta theo bán kính s của hạt từ 0,1 đến 100 micromét: một đường thẳng đi xuống, với beta bằng 0,57 ở 1 micromét và 0,057 ở 10 micromét, nét đứt dưới 0,5 micromét. Một đường ngang nét đứt đánh dấu beta bằng 1.'

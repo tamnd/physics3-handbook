@@ -873,3 +873,15 @@
     vi: dòng điện phân cực
   home: E1/12-maxwell-equations/04-mxw-matter
   prerequisites: [polarization-density, electric-current]
+- id: radiation-pressure
+  term:
+    en: radiation pressure
+    vi: áp suất bức xạ
+  home: E1/13-em-waves/04-emw-momentum
+  prerequisites: [intensity-of-wave, momentum]
+- id: electromagnetic-spectrum
+  term:
+    en: electromagnetic spectrum
+    vi: phổ điện từ
+  home: E1/13-em-waves/05-emw-spectrum
+  prerequisites: [electromagnetic-wave, wavelength]

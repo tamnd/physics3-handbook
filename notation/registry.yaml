@@ -520,6 +520,8 @@ symbols:
         meaning: the sensitivity of a Hall sensor
       - scope: M2/06-wave-equation
         meaning: the displacement of a coil along a spring
+      - scope: E1/13-em-waves
+        meaning: the radius of a grain
   - latex: 'R_\mathrm{c}'
     macro: 'R_\mathrm{c}'
     meaning: the critical resistance 2\sqrt{L/C}
@@ -582,6 +584,9 @@ symbols:
   - latex: 'p'
     meaning: the power at each moment
     volume: E1
+    local:
+      - scope: E1/13-em-waves
+        meaning: the momentum that a wave carries
   - latex: 'P'
     meaning: the mean power
     concept: power
@@ -1049,3 +1054,15 @@ symbols:
     macro: '\bar{z}'
     meaning: the conjugate of a complex number
     volume: F3
+  - latex: 'p_\mathrm{rad}'
+    macro: 'p_\mathrm{rad}'
+    meaning: the radiation pressure
+    concept: radiation-pressure
+    volume: E1
+  - latex: 'L_\odot'
+    macro: 'L_\odot'
+    meaning: the luminosity of the Sun, the power of all its light
+    volume: E1
+  - latex: '\beta'
+    meaning: the push of sunlight on a grain over the pull of the Sun
+    volume: E1

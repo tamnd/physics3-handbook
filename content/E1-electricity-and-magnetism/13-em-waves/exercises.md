@@ -86,6 +86,42 @@ A green laser pointer sends \qty{5}{mW} at \qty{532}{nm} in a beam \qty{1.5}{mm}
 A flat sheet in the plane $z = 0$, so large that we take it as infinite, carries a current along $x$. Its current per width is zero for $t < 0$ and $K$ for $t > 0$. (a) Explain why a front of field moves away on each side, as in @fig:emw-step. (b) Use the Ampère-Maxwell law on a thin loop that crosses the sheet to find $B$ behind each front, and @eq:emw-step-speed to find $E$. (c) Show that the power per area that the two fronts carry away equals the power per area that the source of the current gives against the field $E$ at the sheet.
 :::
 
+::: exercise exr:emw-radar-pulse {level=1 kind=computation}
+A radar sends a pulse with the power \qty{100}{kW} for \qty{1.0}{\mu s}. (a) How much energy does the pulse carry? (b) How long is the pulse in space? (c) How much momentum does it carry, and how much does the radar recoil?
+:::
+
+::: exercise exr:emw-tilted-sail {level=2 kind=derivation}
+A flat sail that reflects all the light has the area $A$, and sunlight of the intensity $I$ falls on it at the angle $\theta$ to its normal, @fig:emw-exr-tilted-sail. (a) Show that the sail takes the power $IA\cos\theta$ from the beam. (b) The light leaves at the angle $\theta$ on the other side of the normal. Show that the force on the sail is along its normal, with the size $F = 2IA\cos^2\theta/c$. (c) A sail on a circle round the Sun speeds up or slows down by the part of $\mathbf{F}$ at right angles to the sunlight. Find the angle $\theta$ that makes this part largest.
+:::
+
+::: figure fig:emw-exr-tilted-sail {fig=e1-13-exr-tilted-sail width=0.8}
+Sunlight falls on a tilted mirror sail at the angle $\theta$ to its normal and leaves at the same angle on the other side. Find the force on the sail.
+:::
+
+::: exercise exr:emw-comet-grain {level=2 kind=computation}
+A grain of dust of the radius \qty{2.0}{\mu m} and the density \qty{2500}{kg/m^3} leaves a comet near the Earth's orbit. (a) Find $\beta$ from @eq:emw-beta. (b) The grain moves as if the mass of the Sun were $(1 - \beta)M_\odot$. How fast must it move to stay on a circle of radius \qty{1.00}{au}? Compare with the \qty{29.8}{km/s} of the Earth. (c) A grain leaves a body on a circle with the speed of that body. Show that it leaves the solar system if $\beta > 1/2$. Which grains of the density \qty{1000}{kg/m^3} do this?
+:::
+
+::: exercise exr:emw-flashlight {level=1 kind=estimation}
+A spacecraft of mass \qty{1.0}{kg} has no engine but a torch, which sends \qty{1.0}{W} of light backward. (a) Find the force on it. (b) How long does the torch take to bring the craft to \qty{1.0}{m/s}? (c) A battery stores about \qty{3.6e4}{J}. What speed does the craft reach when the battery is empty, if all its energy goes into light?
+:::
+
+::: exercise exr:emw-dipole-receivers {level=1 kind=context}
+A short vertical antenna sends radio waves. Three receivers are at the same distance from it, @fig:emw-exr-dipole-receivers: A at the height of the antenna, B straight above it, and C halfway between, at $45^\circ$. (a) Rank the intensities at A, B and C, and give their ratios. (b) The receiver at A uses a short straight rod as its antenna. In which direction should the rod point, and why?
+:::
+
+::: figure fig:emw-exr-dipole-receivers {fig=e1-13-exr-dipole-receivers width=0.7}
+A short vertical antenna and three receivers at the same distance: A at its height, B straight above it and C at $45^\circ$.
+:::
+
+::: exercise exr:emw-dipole-distance {level=1 kind=computation}
+At \qty{2.0}{km} from a short antenna, at right angles to it, the amplitude of $\mathbf{E}$ is \qty{0.030}{V/m}. Find the amplitude of $\mathbf{E}$ (a) at \qty{6.0}{km} in the same direction, and (b) at \qty{2.0}{km} in a direction at $30^\circ$ to the antenna. (c) By what factor is the intensity in (a) smaller than at \qty{2.0}{km}?
+:::
+
+::: exercise exr:emw-oven-lab {level=2 kind=context}
+In the lab of @sec:emw-microwave-lab, one bar has soft spots at 1.5, 7.6, 13.9 and \qty{19.9}{cm}, each read to \qty{0.3}{cm}. The label of the oven says \qty{2450}{MHz}, which may be off by 1 percent. (a) Find $d$ and $c$. (b) Find the uncertainty of $c$. (c) A friend lays a bar in the other direction of the oven and finds spots \qty{7.0}{cm} apart. What value of $c$ does this give? Which of the two results should you trust, and why?
+:::
+
 ## Talk about it
 
 1. Faraday's law and the Ampère-Maxwell law each need a change in time to make a field. Explain in words why the two together let a wave move through empty space, but neither one by itself does.

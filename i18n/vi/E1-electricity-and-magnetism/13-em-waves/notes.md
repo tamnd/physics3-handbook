@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/E1-electricity-and-magnetism/13-em-waves/notes.md
-source_hash: "4db03d1d"
+source_hash: "43c50d5e"
 translator: agent:e1ch13
 reviewed_by: ""
 ---
@@ -18,10 +18,14 @@ John Henry Poynting công bố định lí của ông năm 1884 [@poynting1884].
 
 Kane Yee công bố phương pháp của ông cho các phương trình Maxwell năm 1966 [@yee1966]. Nó chỉ trở nên hữu ích khi có máy tính nhanh, và ngày nay là cách tiêu chuẩn để tính trường của ăng ten, điện thoại và lò vi sóng.
 
+Johannes Kepler nhận thấy năm 1619 rằng đuôi sao chổi hướng ra xa Mặt Trời, và đoán rằng ánh nắng đẩy chúng. Maxwell tính áp suất của ánh sáng năm 1873, và thấy nó quá nhỏ để đo được bằng các dụng cụ thời đó. Nó được đo năm 1900 bởi Pyotr Lebedev ở Moskva [@lebedew1901], và cùng lúc bởi Ernest Nichols và Gordon Hull ở Đại học Dartmouth [@nichols1903]. Cả hai đều dùng những cánh mỏng treo trên các sợi mảnh trong chân không. Phần khó là lượng khí còn lại trong chân không. Một cánh được ánh sáng làm ấm bị đẩy bởi các phân tử nảy ra từ mặt ấm của nó, và lực đẩy này có thể lớn hơn nhiều so với áp suất của ánh sáng. Năm 2010, tàu thăm dò IKAROS của Nhật Bản đã mở một cánh buồm vuông cạnh \qty{14}{m} trên đường tới Sao Kim, và cho thấy áp suất của ánh nắng làm thay đổi quỹ đạo của nó đúng như dự kiến [@tsuda2011].
+
+Lò vi sóng ra đời từ radar của Chiến tranh thế giới thứ hai. Chuyện kể rằng Percy Spencer, một kĩ sư của Raytheon làm việc với magnetron, nhận thấy năm 1945 rằng một thanh sô-cô-la trong túi ông đã chảy khi ở gần một magnetron đang hoạt động. Những chiếc lò đầu tiên, bán từ năm 1947, cao bằng một người.
+
 ## Đi tiếp về đâu
 
-Phần tiếp theo của chương này thêm động lượng và áp suất của ánh sáng, phổ cùng các nguồn của nó, và phép đo $c$ bằng một lò vi sóng. Tập E3, Quang học, bắt đầu từ sóng phẳng của @sec:emw-plane-waves và trình bày sự phản xạ, khúc xạ và giao thoa, nơi chiết suất của @fig:emw-fdtd xuất hiện. Tập E4, Điện động lực học, giải các phương trình Maxwell có nguồn và tìm các trường mà một điện tích chuyển động bức xạ ra. Tập Q1, Vật lí hiện đại, chỉ ra rằng năng lượng của ánh sáng đến theo từng lượng tử $hf$.
+Tập E3, Quang học, bắt đầu từ sóng phẳng của @sec:emw-plane-waves và trình bày sự phản xạ, khúc xạ và giao thoa, nơi chiết suất của @fig:emw-fdtd xuất hiện. Tập E4, Điện động lực học, giải các phương trình Maxwell có nguồn và tìm các trường mà một điện tích chuyển động bức xạ ra, trong đó có trường đầy đủ của ăng ten lưỡng cực của @sec:emw-spectrum. Tập Q1, Vật lí hiện đại, chỉ ra rằng năng lượng của ánh sáng đến theo từng lượng tử $hf$.
 
 ## Các sách khác
 
-Purcell và Morin [@purcell2013] suy ra tốc độ của một mặt đầu sóng chuyển động, như @sec:emw-wave-equation làm, trong Chương 9 của họ. Griffiths [@griffiths2017] trình bày phương trình sóng, sóng phẳng, sự phân cực và vectơ Poynting trong Chương 8 và 9 của ông, ở mức cao hơn tập này một chút. Feynman, Leighton và Sands [@feynman1964] trình bày mặt đầu sóng chuyển động, và năng lượng chảy vào một dây dẫn, trong Tập II, Chương 18 và 27.
+Purcell và Morin [@purcell2013] suy ra tốc độ của một mặt đầu sóng chuyển động, như @sec:emw-wave-equation làm, trong Chương 9 của họ. Griffiths [@griffiths2017] trình bày phương trình sóng, sóng phẳng, sự phân cực và vectơ Poynting trong Chương 8 và 9 của ông, ở mức cao hơn tập này một chút. Feynman, Leighton và Sands [@feynman1964] trình bày mặt đầu sóng chuyển động, và năng lượng chảy vào một dây dẫn, trong Tập II, Chương 18 và 27, và áp suất của ánh sáng trong Tập I, Chương 34. Griffiths suy ra động lượng của các trường, và bức xạ của một lưỡng cực, trong Chương 8 và 11 của ông.

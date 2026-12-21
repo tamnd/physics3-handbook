@@ -447,3 +447,57 @@ symbols:
     concept: ""
     volume: E1/13-em-waves
     local: true
+  - latex: 'p'
+    macro: ""
+    meaning: momentum
+    concept: ""
+    volume: E1/13-em-waves
+    local: true
+  - latex: 'P'
+    macro: ""
+    meaning: power
+    concept: ""
+    volume: E1/13-em-waves
+    local: true
+  - latex: 'm'
+    macro: ""
+    meaning: mass
+    concept: ""
+    volume: E1/13-em-waves
+    local: true
+  - latex: 'M'
+    macro: ""
+    meaning: mass of the Sun
+    concept: ""
+    volume: E1/13-em-waves
+    local: true
+  - latex: '\rho'
+    macro: ""
+    meaning: density
+    concept: ""
+    volume: E1/13-em-waves
+    local: true
+  - latex: 'p_\mathrm{rad}'
+    macro: ""
+    meaning: radiation pressure
+    concept: ""
+    volume: E1/13-em-waves
+    local: true
+  - latex: 'L_\odot'
+    macro: ""
+    meaning: luminosity of the Sun
+    concept: ""
+    volume: E1/13-em-waves
+    local: true
+  - latex: '\beta'
+    macro: ""
+    meaning: ratio of the push of sunlight to the pull of the Sun on a grain
+    concept: ""
+    volume: E1/13-em-waves
+    local: true
+  - latex: 's'
+    macro: ""
+    meaning: radius
+    concept: ""
+    volume: E1/13-em-waves
+    local: true

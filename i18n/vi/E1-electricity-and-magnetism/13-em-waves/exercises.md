@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/E1-electricity-and-magnetism/13-em-waves/exercises.md
-source_hash: "e721aaaf"
+source_hash: "08eb7ac2"
 translator: agent:e1ch13
 reviewed_by: ""
 ---
@@ -88,6 +88,42 @@ Một bút laser xanh lục phát \qty{5}{mW} ở \qty{532}{nm} trong một chù
 
 ::: exercise exr:emw-current-sheet {level=3 kind=derivation}
 Một tấm phẳng trong mặt phẳng $z = 0$, rộng đến mức ta coi là vô hạn, mang một dòng điện theo $x$. Dòng điện trên một đơn vị bề rộng của nó bằng không khi $t < 0$ và bằng $K$ khi $t > 0$. (a) Giải thích vì sao một mặt đầu sóng của trường đi ra xa ở mỗi phía, như trong @fig:emw-step. (b) Dùng định luật Ampère-Maxwell cho một vòng mỏng cắt qua tấm để tìm $B$ phía sau mỗi mặt đầu sóng, và dùng @eq:emw-step-speed để tìm $E$. (c) Chứng tỏ rằng công suất trên một đơn vị diện tích mà hai mặt đầu sóng mang đi bằng công suất trên một đơn vị diện tích mà nguồn của dòng điện cung cấp để chống lại trường $E$ tại tấm.
+:::
+
+::: exercise exr:emw-radar-pulse {level=1 kind=computation}
+Một radar phát một xung có công suất \qty{100}{kW} trong \qty{1.0}{\mu s}. (a) Xung mang bao nhiêu năng lượng? (b) Xung dài bao nhiêu trong không gian? (c) Nó mang bao nhiêu động lượng, và radar giật lùi bao nhiêu?
+:::
+
+::: exercise exr:emw-tilted-sail {level=2 kind=derivation}
+Một cánh buồm phẳng phản xạ toàn bộ ánh sáng có diện tích $A$, và ánh nắng cường độ $I$ chiếu lên nó dưới góc $\theta$ so với pháp tuyến của nó, @fig:emw-exr-tilted-sail. (a) Chứng tỏ rằng cánh buồm lấy công suất $IA\cos\theta$ từ chùm sáng. (b) Ánh sáng rời đi dưới góc $\theta$ ở phía bên kia pháp tuyến. Chứng tỏ rằng lực lên cánh buồm hướng theo pháp tuyến của nó, với độ lớn $F = 2IA\cos^2\theta/c$. (c) Một cánh buồm trên một đường tròn quanh Mặt Trời tăng tốc hoặc giảm tốc nhờ phần của $\mathbf{F}$ vuông góc với ánh nắng. Tìm góc $\theta$ làm phần này lớn nhất.
+:::
+
+::: figure fig:emw-exr-tilted-sail {fig=e1-13-exr-tilted-sail width=0.8}
+Ánh nắng chiếu lên một cánh buồm gương nghiêng dưới góc $\theta$ so với pháp tuyến của nó và rời đi dưới cùng góc đó ở phía bên kia. Tìm lực lên cánh buồm.
+:::
+
+::: exercise exr:emw-comet-grain {level=2 kind=computation}
+Một hạt bụi bán kính \qty{2.0}{\mu m} và khối lượng riêng \qty{2500}{kg/m^3} rời một sao chổi gần quỹ đạo của Trái Đất. (a) Tìm $\beta$ từ @eq:emw-beta. (b) Hạt chuyển động như thể khối lượng của Mặt Trời là $(1 - \beta)M_\odot$. Nó phải chuyển động nhanh bao nhiêu để ở trên một đường tròn bán kính \qty{1.00}{au}? So sánh với \qty{29.8}{km/s} của Trái Đất. (c) Một hạt rời một vật đang chuyển động tròn với tốc độ của vật đó. Chứng tỏ rằng hạt rời khỏi hệ Mặt Trời nếu $\beta > 1/2$. Những hạt nào có khối lượng riêng \qty{1000}{kg/m^3} làm được điều này?
+:::
+
+::: exercise exr:emw-flashlight {level=1 kind=estimation}
+Một tàu vũ trụ khối lượng \qty{1.0}{kg} không có động cơ mà chỉ có một đèn pin, phát \qty{1.0}{W} ánh sáng về phía sau. (a) Tìm lực lên nó. (b) Đèn pin cần bao lâu để đưa tàu đến \qty{1.0}{m/s}? (c) Một viên pin chứa khoảng \qty{3.6e4}{J}. Tàu đạt tốc độ bao nhiêu khi pin cạn, nếu toàn bộ năng lượng của pin biến thành ánh sáng?
+:::
+
+::: exercise exr:emw-dipole-receivers {level=1 kind=context}
+Một ăng ten thẳng đứng ngắn phát sóng vô tuyến. Ba máy thu ở cùng một khoảng cách đến nó, @fig:emw-exr-dipole-receivers: A ở ngang độ cao của ăng ten, B ở ngay phía trên nó, và C ở giữa, ở $45^\circ$. (a) Xếp hạng cường độ ở A, B và C, và cho các tỉ số của chúng. (b) Máy thu ở A dùng một thanh thẳng ngắn làm ăng ten. Thanh nên hướng theo chiều nào, và vì sao?
+:::
+
+::: figure fig:emw-exr-dipole-receivers {fig=e1-13-exr-dipole-receivers width=0.7}
+Một ăng ten thẳng đứng ngắn và ba máy thu ở cùng một khoảng cách: A ở ngang độ cao của nó, B ở ngay phía trên nó và C ở $45^\circ$.
+:::
+
+::: exercise exr:emw-dipole-distance {level=1 kind=computation}
+Ở cách một ăng ten ngắn \qty{2.0}{km}, theo hướng vuông góc với nó, biên độ của $\mathbf{E}$ là \qty{0.030}{V/m}. Tìm biên độ của $\mathbf{E}$ (a) ở \qty{6.0}{km} theo cùng hướng, và (b) ở \qty{2.0}{km} theo một hướng hợp với ăng ten góc $30^\circ$. (c) Cường độ ở (a) nhỏ hơn ở \qty{2.0}{km} bao nhiêu lần?
+:::
+
+::: exercise exr:emw-oven-lab {level=2 kind=context}
+Trong bài thực hành của @sec:emw-microwave-lab, một thanh có các điểm mềm ở 1,5; 7,6; 13,9 và \qty{19.9}{cm}, mỗi vị trí đọc chính xác đến \qty{0.3}{cm}. Nhãn của lò ghi \qty{2450}{MHz}, có thể lệch 1 phần trăm. (a) Tìm $d$ và $c$. (b) Tìm độ bất định của $c$. (c) Một người bạn đặt một thanh theo hướng kia của lò và tìm thấy các điểm cách nhau \qty{7.0}{cm}. Điều này cho giá trị $c$ bằng bao nhiêu? Bạn nên tin kết quả nào trong hai kết quả, và vì sao?
 :::
 
 ## Thảo luận

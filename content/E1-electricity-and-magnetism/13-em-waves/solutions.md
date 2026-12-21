@@ -33,6 +33,20 @@ title: Solutions
 4. In a resistor $\mathbf{J}$ is along $\mathbf{E}$, so $\mathbf{J}\cdot\mathbf{E} > 0$ and the term is negative: the fields lose energy to heat. In the cell of a battery the current flows from the negative to the positive terminal, against $\mathbf{E}$, so the term is positive: the cell gives energy to the fields.
 :::
 
+::: answer chk:emw-momentum
+1. $F = P/c = \qty{5.0e-3}{W}/\const{c} = \qty{1.7e-11}{N}$.
+2. The black sheet stops the momentum of the light. The mirror stops it and sends it back, so the momentum of the light changes by twice as much.
+3. Both fall to a quarter: the intensity of sunlight and the pull of gravity both fall as $1/r^2$.
+4. $F = P/c = \qty{3.3e-9}{N}$, opposite to the beam: the light carries momentum forward, so the torch recoils backward.
+:::
+
+::: answer chk:emw-spectrum
+1. $\lambda = c/f = \qty{12.2}{cm}$, in the microwaves.
+2. Straight up and straight down, along the antenna.
+3. The air absorbs X-rays long before they reach the ground.
+4. $\lambda = c/f = \qty{12.5}{cm}$, so the antenna is \qty{6.2}{cm} long.
+:::
+
 ## Exercises
 
 ::: answer exr:emw-units-c
@@ -179,4 +193,60 @@ $$ \int_a^b \frac{VI}{2\pi r^2\ln(b/a)}\,2\pi r\,\mathrm{d}r = \frac{VI}{\ln(b/a
 
 ::: hint exr:emw-current-sheet
 (a) Right after $t = 0$, the current makes $\mathbf{B}$ near the sheet, and by the argument of @der:emw-step-speed a front with uniform fields behind it cannot stand still. By symmetry the two fronts move away from the sheet at $c$. (b) Take a thin rectangular loop with two sides of length $\ell$ parallel to the sheet, one on each side. The flux of $\mathbf{E}$ through it goes to zero as the loop gets thinner, so the circulation $2B\ell$ equals $\mu_0K\ell$, and $B = \mu_0K/2$. Then $E = cB = \mu_0cK/2$. (c) Each front carries $EB/\mu_0$ per area. Compare the sum with the power $EK$ that the source must give, per area, to keep the current $K$ flowing against $E$. Find also the direction of $\mathbf{E}$ at the sheet.
+:::
+
+::: answer exr:emw-radar-pulse
+(a) \qty{0.10}{J}. (b) \qty{300}{m}. (c) \qty{3.3e-10}{kg m/s}, the same as the recoil of the radar.
+:::
+
+::: solution exr:emw-radar-pulse
+(a) $U = Pt = \qty{100}{kW} \times \qty{1.0}{\mu s} = \qty{0.10}{J}$. (b) The front of the pulse moves $ct = \const{c} \times \qty{1.0e-6}{s} = \qty{300}{m}$ before the back leaves the radar. (c) By @eq:emw-momentum, $p = U/c = \qty{0.10}{J}/\const{c} = \qty{3.3e-10}{kg m/s}$. Momentum is conserved, so the radar gets the same momentum in the opposite direction. For a radar of a tonne, that is a speed of $\qty{3.3e-13}{m/s}$.
+:::
+
+::: answer exr:emw-tilted-sail
+(c) $\tan\theta = 1/\sqrt{2}$, so $\theta = 35.3^\circ$.
+:::
+
+::: solution exr:emw-tilted-sail
+(a) Seen along the beam, the tilted sail covers the area $A\cos\theta$, so it takes the power $IA\cos\theta$. (b) In the time $t$ the light that hits the sail carries the momentum $p = IA\cos\theta\,t/c$ along the beam. Split it into the part $p\cos\theta$ along the normal, toward the sail, and the part $p\sin\theta$ along the sail. The reflected light has the same part along the sail and the opposite part along the normal. So only the part along the normal changes, by $2p\cos\theta$, and the force is $F = 2p\cos\theta/t = 2IA\cos^2\theta/c$, along the normal. (c) The normal makes the angle $\theta$ with the beam, so the part of $\mathbf{F}$ at right angles to the beam is $F\sin\theta = (2IA/c)\cos^2\theta\sin\theta$. The derivative of $\cos^2\theta\sin\theta$ is $\cos^3\theta - 2\cos\theta\sin^2\theta = \cos\theta(\cos^2\theta - 2\sin^2\theta)$, which is zero for $\tan^2\theta = 1/2$, at $\theta = 35.3^\circ$. There $\cos^2\theta\sin\theta = 0.385$, so the sail gets 38 percent of the force it would get if it faced the Sun.
+:::
+
+::: answer exr:emw-comet-grain
+(a) $\beta = 0.11$. (b) \qty{28.0}{km/s}, about 6 percent slower than the Earth. (c) Grains smaller than about \qty{1.1}{\mu m}.
+:::
+
+::: solution exr:emw-comet-grain
+(a) @eq:emw-beta gives $\beta = (\qty{0.57}{\mu m})/s$ for \qty{1000}{kg/m^3}, and $\beta$ is inversely proportional to $\rho$. So $\beta = 0.574/(2.5 \times 2.0) = 0.11$. (b) On a circle, $v^2/r = (1 - \beta)GM_\odot/r^2$, so $v = \sqrt{(1 - \beta)GM_\odot/r} = \sqrt{0.885} \times \qty{29.8}{km/s} = \qty{28.0}{km/s}$. (c) The body moves with $v^2 = GM_\odot/r$. For the grain the Sun has the mass $(1 - \beta)M_\odot$, and the grain escapes if its kinetic energy is larger than the depth of this well: $\frac{1}{2}v^2 > (1 - \beta)GM_\odot/r$, which is $\frac{1}{2} > 1 - \beta$, or $\beta > 1/2$. For \qty{1000}{kg/m^3} this is $s < \qty{0.574}{\mu m}/0.5 = \qty{1.1}{\mu m}$. Such grains leave the comet on open paths and are blown out of the solar system.
+:::
+
+::: answer exr:emw-flashlight
+(a) \qty{3.3e-9}{N}. (b) \qty{3.0e8}{s}, about ten years. (c) \qty{1.2e-4}{m/s}.
+:::
+
+::: solution exr:emw-flashlight
+(a) $F = P/c = \qty{1.0}{W}/\const{c} = \qty{3.3e-9}{N}$, forward. (b) $a = F/m = \qty{3.3e-9}{m/s^2}$, so $t = v/a = \qty{3.0e8}{s}$, which is 9.5 years. (c) The light carries the momentum $U/c = \qty{3.6e4}{J}/\const{c} = \qty{1.2e-4}{kg m/s}$, and the craft gets the same, so $v = \qty{1.2e-4}{m/s}$, about a tenth of a millimetre per second. Light makes a poor rocket: it carries much energy for its momentum.
+:::
+
+::: answer exr:emw-dipole-receivers
+(a) A, then C, then B: $1 : \tfrac{1}{2} : 0$. (b) Vertical, along the antenna.
+:::
+
+::: solution exr:emw-dipole-receivers
+(a) At the same distance the intensity goes as $\sin^2\theta$, where $\theta$ is the angle from the axis of the antenna. A is at $90^\circ$, C at $45^\circ$ and B at $0^\circ$, so the intensities are as $1 : \tfrac{1}{2} : 0$. (b) At A the wave moves horizontally and its $\mathbf{E}$ is vertical, parallel to the sending antenna. The field pushes the electrons of the rod along itself only when the rod is along $\mathbf{E}$, so the rod should be vertical. A horizontal rod gets no signal.
+:::
+
+::: answer exr:emw-dipole-distance
+(a) \qty{0.010}{V/m}. (b) \qty{0.015}{V/m}. (c) 9.
+:::
+
+::: solution exr:emw-dipole-distance
+The amplitude goes as $\sin\theta/r$. (a) Three times as far, in the same direction: $\qty{0.030}{V/m}/3 = \qty{0.010}{V/m}$. (b) At the same distance and $\theta = 30^\circ$: $\qty{0.030}{V/m} \times \sin 30^\circ = \qty{0.015}{V/m}$. (c) The intensity goes as $E^2$, so it is $3^2 = 9$ times smaller.
+:::
+
+::: answer exr:emw-oven-lab
+(a) $d = \qty{6.13}{cm}$, $c = \qty{3.01e8}{m/s}$. (b) $c = (3.01 \pm 0.08) \times 10^{8}$ m/s. (c) \qty{3.43e8}{m/s}. Trust the smaller spacing.
+:::
+
+::: solution exr:emw-oven-lab
+(a) $d = (\qty{19.9}{cm} - \qty{1.5}{cm})/3 = \qty{6.13}{cm}$, and @eq:emw-oven-c gives $c = 2 \times \qty{0.0613}{m} \times \qty{2.45e9}{Hz} = \qty{3.01e8}{m/s}$. (b) The two end places each have \qty{0.3}{cm}, so their difference has $\sqrt{2} \times \qty{0.3}{cm} = \qty{0.42}{cm}$, and $d$ has a third of that, \qty{0.14}{cm}, which is 2.3 percent. With 1 percent for the frequency, the total is $\sqrt{2.3^2 + 1^2} = 2.5$ percent, so $c = (3.01 \pm 0.08) \times 10^{8}$ m/s. (c) $c = 2 \times \qty{0.070}{m} \times \qty{2.45e9}{Hz} = \qty{3.43e8}{m/s}$, which is far too large. In a box the spots are never closer than $\lambda/2$, and they are farther apart along a direction where the wave runs at a slant (@sec:emw-microwave-lab). So the smaller spacing is the better measure of $\lambda/2$.
 :::
