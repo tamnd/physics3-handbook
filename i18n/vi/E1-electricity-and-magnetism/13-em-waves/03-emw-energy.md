@@ -1,7 +1,7 @@
 ---
 title: Năng lượng và vectơ Poynting
 source: content/E1-electricity-and-magnetism/13-em-waves/03-emw-energy.md
-source_hash: "7a139363"
+source_hash: "ef7ed1e5"
 translator: agent:e1ch13
 reviewed_by: ""
 ---
@@ -56,10 +56,10 @@ $$ \mathbf{S} = \frac{1}{\mu_0}\,\mathbf{E}\times\mathbf{B} . $$ {#eq:emw-poynti
 Đơn vị của nó là $\mathrm{W/m^2}$. Nó hướng theo hướng mà năng lượng chảy, và độ lớn của nó là công suất trên một đơn vị diện tích qua một mặt vuông góc với nó. Cường độ của một sóng là giá trị trung bình theo thời gian của $|\mathbf{S}|$.
 :::
 
-John Henry Poynting tìm ra vectơ này năm 1884 [@poynting1884]. Ông chỉ ra rằng nó đúng cho mọi trường, không chỉ cho sóng, theo nghĩa của định lí dưới đây. Định lí này là định luật bảo toàn năng lượng cho các trường, có cùng dạng với định luật bảo toàn điện tích của Chương 12: một mật độ, một dòng và một nguồn.
+John Henry Poynting tìm ra vectơ này năm 1884 [@poynting1884]. Ông chỉ ra rằng nó đúng cho mọi trường, không chỉ cho sóng, theo nghĩa của định lí dưới đây. Định lí này là định luật bảo toàn năng lượng cho các trường, có cùng dạng với định luật bảo toàn điện tích của @sec:mxw-conservation (@eq:mxw-continuity): một mật độ, một dòng và một nguồn.
 
 ::: derivation der:emw-poynting-theorem (Định lí Poynting)
-Lấy các phương trình Maxwell với một mật độ dòng điện $\mathbf{J}$: định luật Faraday $\partial\mathbf{B}/\partial t = -\nabla\times\mathbf{E}$, và định luật Ampère-Maxwell $\nabla\times\mathbf{B} = \mu_0\mathbf{J} + \mu_0\varepsilon_0\,\partial\mathbf{E}/\partial t$ của Chương 12. Đạo hàm theo thời gian của @eq:emw-energy-density là
+Lấy các phương trình Maxwell với một mật độ dòng điện $\mathbf{J}$: định luật Faraday $\partial\mathbf{B}/\partial t = -\nabla\times\mathbf{E}$, và định luật Ampère-Maxwell $\nabla\times\mathbf{B} = \mu_0\mathbf{J} + \mu_0\varepsilon_0\,\partial\mathbf{E}/\partial t$ của @eq:mxw-diff-ampere. Đạo hàm theo thời gian của @eq:emw-energy-density là
 $$ \frac{\partial u}{\partial t} = \varepsilon_0\,\mathbf{E}\cdot\frac{\partial\mathbf{E}}{\partial t} + \frac{1}{\mu_0}\,\mathbf{B}\cdot\frac{\partial\mathbf{B}}{\partial t} = \frac{1}{\mu_0}\,\mathbf{E}\cdot(\nabla\times\mathbf{B}) - \mathbf{J}\cdot\mathbf{E} - \frac{1}{\mu_0}\,\mathbf{B}\cdot(\nabla\times\mathbf{E}) . $$
 Với mọi cặp trường trơn, $\nabla\cdot(\mathbf{E}\times\mathbf{B}) = \mathbf{B}\cdot(\nabla\times\mathbf{E}) - \mathbf{E}\cdot(\nabla\times\mathbf{B})$ (math3:N2, Chương 15). Vậy
 $$ \frac{\partial u}{\partial t} + \nabla\cdot\mathbf{S} = -\mathbf{J}\cdot\mathbf{E} . $$ {#eq:emw-poynting-theorem}

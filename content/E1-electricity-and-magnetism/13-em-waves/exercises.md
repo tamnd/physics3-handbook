@@ -75,7 +75,7 @@ A coaxial cable seen end on, with the current out of the page in the inner wire 
 :::
 
 ::: exercise exr:emw-charging-capacitor {level=3 kind=derivation}
-A capacitor has two round plates of radius $R$ at the distance $d$, with $d \ll R$. A current $I$ charges it. Ignore the field outside the plates. (a) Find $\mathbf{E}$ between the plates when the charge is $Q$. (b) Use the Ampère-Maxwell law (Chapter 12) on a circle of radius $R$ between the plates to find $\mathbf{B}$ at the edge. (c) Find $\mathbf{S}$ at the edge, and show that it points into the gap. (d) Show that the power that flows in through the side of the gap is the rate of change of the energy $Q^2/(2C)$. Where does the energy of a capacitor come in?
+A capacitor has two round plates of radius $R$ at the distance $d$, with $d \ll R$. A current $I$ charges it. Ignore the field outside the plates. (a) Find $\mathbf{E}$ between the plates when the charge is $Q$. (b) Use the Ampère-Maxwell law (@law:mxw-ampere-maxwell) on a circle of radius $R$ between the plates to find $\mathbf{B}$ at the edge. (c) Find $\mathbf{S}$ at the edge, and show that it points into the gap. (d) Show that the power that flows in through the side of the gap is the rate of change of the energy $Q^2/(2C)$. Where does the energy of a capacitor come in?
 :::
 
 ::: exercise exr:emw-laser-pointer {level=2 kind=estimation}

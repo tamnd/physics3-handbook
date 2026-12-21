@@ -1,14 +1,14 @@
 ---
 title: Phương trình sóng
 source: content/E1-electricity-and-magnetism/13-em-waves/01-emw-wave-equation.md
-source_hash: "b7d4dbfc"
+source_hash: "9de3ebbf"
 translator: agent:e1ch13
 reviewed_by: ""
 ---
 
-Chương 12 kết thúc với bốn phương trình Maxwell. Trong một miền chân không, không có điện tích và không có dòng điện, chúng là
+Chương 12 kết thúc với bốn phương trình Maxwell (@sec:mxw-equations). Trong một miền chân không, không có điện tích và không có dòng điện, chúng là (@eq:mxw-vacuum)
 $$ \nabla\cdot\mathbf{E} = 0 , \qquad \nabla\cdot\mathbf{B} = 0 , \qquad \nabla\times\mathbf{E} = -\frac{\partial\mathbf{B}}{\partial t} , \qquad \nabla\times\mathbf{B} = \mu_0\varepsilon_0\frac{\partial\mathbf{E}}{\partial t} . $$ {#eq:emw-vacuum}
-Hai phương trình cuối buộc hai trường với nhau. Một từ trường biến đổi theo thời gian tạo ra một điện trường bao quanh nó (định luật Faraday, Chương 10). Một điện trường biến đổi theo thời gian tạo ra một từ trường bao quanh nó (dòng điện dịch của Chương 12). Vậy một $\mathbf{E}$ biến đổi tạo ra một $\mathbf{B}$ biến đổi, $\mathbf{B}$ này lại tạo ra một $\mathbf{E}$ biến đổi, và cứ thế. Liệu hai trường có thể duy trì lẫn nhau, ở xa mọi điện tích? Mục này chỉ ra rằng có. Khi đó khuôn mẫu của các trường chuyển động trong không gian, với một tốc độ do các phương trình quyết định.
+Hai phương trình cuối buộc hai trường với nhau. Một từ trường biến đổi theo thời gian tạo ra một điện trường bao quanh nó (định luật Faraday, Chương 10). Một điện trường biến đổi theo thời gian tạo ra một từ trường bao quanh nó (dòng điện dịch của @sec:mxw-displacement). Vậy một $\mathbf{E}$ biến đổi tạo ra một $\mathbf{B}$ biến đổi, $\mathbf{B}$ này lại tạo ra một $\mathbf{E}$ biến đổi, và cứ thế. Liệu hai trường có thể duy trì lẫn nhau, ở xa mọi điện tích? Mục này chỉ ra rằng có. Khi đó khuôn mẫu của các trường chuyển động trong không gian, với một tốc độ do các phương trình quyết định.
 
 ## Một bậc chuyển động
 
@@ -37,7 +37,7 @@ Mặt đầu sóng không thể chuyển động với một tốc độ tùy ý
 
 Bậc là một khuôn mẫu đặc biệt. Bây giờ hãy lấy một khuôn mẫu bất kì cùng loại: $\mathbf{E}$ theo $x$ và $\mathbf{B}$ theo $y$, với độ lớn phụ thuộc vào $z$ và $t$ nhưng không phụ thuộc vào $x$ hay $y$,
 $$ \mathbf{E} = E_x(z, t)\,\hat{\mathbf{x}} , \qquad \mathbf{B} = B_y(z, t)\,\hat{\mathbf{y}} . $$
-Các dive bằng không, vì $E_x$ không đổi theo $x$ và $B_y$ không đổi theo $y$. Trong rôta của $\mathbf{E}$, viết theo các thành phần như ở Chương 12, số hạng duy nhất khác không là $\partial E_x/\partial z$, trong thành phần $y$. Trong rôta của $\mathbf{B}$, số hạng duy nhất là $-\partial B_y/\partial z$, trong thành phần $x$. Vậy hai phương trình rôta của @eq:emw-vacuum trở thành
+Các dive bằng không, vì $E_x$ không đổi theo $x$ và $B_y$ không đổi theo $y$. Trong rôta của $\mathbf{E}$, viết theo các thành phần như ở @eq:mxw-curl-cartesian, số hạng duy nhất khác không là $\partial E_x/\partial z$, trong thành phần $y$. Trong rôta của $\mathbf{B}$, số hạng duy nhất là $-\partial B_y/\partial z$, trong thành phần $x$. Vậy hai phương trình rôta của @eq:emw-vacuum trở thành
 $$ \frac{\partial E_x}{\partial z} = -\frac{\partial B_y}{\partial t} , \qquad \frac{\partial B_y}{\partial z} = -\mu_0\varepsilon_0\,\frac{\partial E_x}{\partial t} . $$ {#eq:emw-curl-1d}
 Mỗi phương trình nói một biến đổi theo không gian của một trường đi cùng một biến đổi theo thời gian của trường kia như thế nào. Ta có thể khử $B_y$ khỏi cặp phương trình.
 
@@ -112,6 +112,10 @@ Hai phương trình rôta @eq:emw-curl-1d nói mỗi trường biến đổi the
 
 ::: figure fig:emw-fdtd {fig=e1-13-fdtd width=1 interactive=maxwell1d}
 Một xung của $E_x$ được tính bằng phương pháp Yee, tại ba thời điểm. Dải xám: một tấm trong đó $\varepsilon_0$ được thay bằng $4\varepsilon_0$. (a) Xung trong chân không. (b) Xung đã gặp mặt của tấm. (c) Hãy nhìn dấu của xung đi ngược lại, và chiều dài của xung bên trong tấm.
+:::
+
+::: simulation sim:emw-maxwell1d (Một xung ánh sáng, từng bước một) {sim=maxwell1d}
+Chương trình `sims/E1/maxwell1d` tạo ra @fig:emw-fdtd. Nó có 1600 ô dài \qty{1}{mm} và bước $c\,\Delta t = \Delta z/2$, và nó bắt đầu với một xung rộng 30 ô. Trong chân không, xung chuyển động với 0,99990 lần $c$: trên lưới, một sóng ngắn chậm hơn ánh sáng một chút. Tại tấm, xung đi ngược lại có độ cao $-0{,}3337$, còn xung đi tiếp có độ cao $0{,}6662$ và dài bằng một nửa. Đó là $-1/3$ và $2/3$. Hai xung mang 0,111 và 0,889 năng lượng, tức là $1/9$ và $8/9$, và phương pháp giữ tổng của chúng tới $3\times10^{-15}$. Với $c\,\Delta t$ chỉ lớn hơn $\Delta z$ một chút, ở $1{,}001\,\Delta z$, một xung nhọn tăng 1,044 lần sau mỗi bước và lớn gấp $3\times10^{7}$ lần sau 400 bước. Đổi tấm bằng các cờ `-eps` và `-mu`, và đổi bước bằng cờ `-courant`.
 :::
 
 ::: check chk:emw-wave-equation

@@ -52,10 +52,10 @@ $$ \mathbf{S} = \frac{1}{\mu_0}\,\mathbf{E}\times\mathbf{B} . $$ {#eq:emw-poynti
 Its unit is the $\mathrm{W/m^2}$. It points in the direction in which energy flows, and its size is the power per area through a surface at a right angle to it. The intensity of a wave is the mean of $|\mathbf{S}|$ over time.
 :::
 
-John Henry Poynting found the vector in 1884 [@poynting1884]. He showed that it holds for any fields, not only for waves, in the sense of the theorem below. The theorem is the law of conservation of energy for the fields, in the same form as the law of conservation of charge of Chapter 12: a density, a flow and a source.
+John Henry Poynting found the vector in 1884 [@poynting1884]. He showed that it holds for any fields, not only for waves, in the sense of the theorem below. The theorem is the law of conservation of energy for the fields, in the same form as the law of conservation of charge of @sec:mxw-conservation (@eq:mxw-continuity): a density, a flow and a source.
 
 ::: derivation der:emw-poynting-theorem (Poynting's theorem)
-Take the equations of Maxwell with a current density $\mathbf{J}$: Faraday's law $\partial\mathbf{B}/\partial t = -\nabla\times\mathbf{E}$, and the Ampère-Maxwell law $\nabla\times\mathbf{B} = \mu_0\mathbf{J} + \mu_0\varepsilon_0\,\partial\mathbf{E}/\partial t$ of Chapter 12. The derivative in time of @eq:emw-energy-density is
+Take the equations of Maxwell with a current density $\mathbf{J}$: Faraday's law $\partial\mathbf{B}/\partial t = -\nabla\times\mathbf{E}$, and the Ampère-Maxwell law $\nabla\times\mathbf{B} = \mu_0\mathbf{J} + \mu_0\varepsilon_0\,\partial\mathbf{E}/\partial t$ of @eq:mxw-diff-ampere. The derivative in time of @eq:emw-energy-density is
 $$ \frac{\partial u}{\partial t} = \varepsilon_0\,\mathbf{E}\cdot\frac{\partial\mathbf{E}}{\partial t} + \frac{1}{\mu_0}\,\mathbf{B}\cdot\frac{\partial\mathbf{B}}{\partial t} = \frac{1}{\mu_0}\,\mathbf{E}\cdot(\nabla\times\mathbf{B}) - \mathbf{J}\cdot\mathbf{E} - \frac{1}{\mu_0}\,\mathbf{B}\cdot(\nabla\times\mathbf{E}) . $$
 For any two smooth fields, $\nabla\cdot(\mathbf{E}\times\mathbf{B}) = \mathbf{B}\cdot(\nabla\times\mathbf{E}) - \mathbf{E}\cdot(\nabla\times\mathbf{B})$ (math3:N2, Chapter 15). So
 $$ \frac{\partial u}{\partial t} + \nabla\cdot\mathbf{S} = -\mathbf{J}\cdot\mathbf{E} . $$ {#eq:emw-poynting-theorem}

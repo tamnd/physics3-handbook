@@ -2,6 +2,6 @@ title: Electromagnetic waves
 budget: 54
 concepts: [electromagnetic-wave, wave-equation-em, speed-of-light, plane-wave, polarization-of-light, poynting-vector, intensity-of-wave, radiation-pressure, electromagnetic-spectrum]
 figures: [e1-13-opening, e1-13-predict, e1-13-step, e1-13-pulse, e1-13-chain, e1-13-fdtd, e1-13-sine, e1-13-plane-wave-3d, e1-13-polarization, e1-13-wire-grid, e1-13-polarizer, e1-13-malus, e1-13-phone-lab, e1-13-energy-along, e1-13-poynting-flux, e1-13-poynting-box, e1-13-poynting-wire, e1-13-sunlight, e1-13-exr-wave-direction, e1-13-exr-three-polarizers, e1-13-exr-coax, e1-13-charge-push, e1-13-pressure, e1-13-comet, e1-13-dipole-lines, e1-13-dipole-pattern, e1-13-windows, e1-13-oven-modes, e1-13-lab-chocolate, e1-13-lab-result, e1-13-exr-tilted-sail, e1-13-exr-dipole-receivers]
-sims: []
+sims: [maxwell1d]
 data: []
 sources: [griffiths2017, purcell2013, feynman1964, hertz1888, poynting1884, kopp2011, yee1966, land1951, lebedew1901, nichols1903, tsuda2011]
