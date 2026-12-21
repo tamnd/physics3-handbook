@@ -279,11 +279,11 @@ The area is $A = \qty{1.2e-2}{m} \times \qty{1.8e-2}{m} = \qty{2.16e-4}{m^2}$, s
 :::
 
 ::: answer exr:mag-bohr-magneton
-(a) $\qty{9.274e-24}{J/T}$, which is $\mathrm{A\,m^2}$. (b) $\qty{1.85e-23}{J}$, or $\qty{1.16e-4}{eV}$. (c) $k_\mathrm{B}T = \qty{0.026}{eV}$, about 220 times more.
+(a) $\const[4]{mu_B}$, which is $\mathrm{A\,m^2}$. (b) $\qty{1.85e-23}{J}$, or $\qty{1.16e-4}{eV}$. (c) $k_\mathrm{B}T = \qty{0.026}{eV}$, about 220 times more.
 :::
 
 ::: solution exr:mag-bohr-magneton
-(a) $e\hbar/(2m_\mathrm{e}) = \const[4]{e} \times \const[4]{hbar}/(2 \times \const[4]{m_e}) = \qty{9.274e-24}{J/T}$. The unit is $\mathrm{C\,J\,s/kg}$. With $\qty{1}{T} = \qty{1}{N/(A m)}$, $\qty{1}{J/T} = \qty{1}{A m^2}$, the unit of a magnetic moment.
+(a) $e\hbar/(2m_\mathrm{e}) = \const[4]{e} \times \const[4]{hbar}/(2 \times \const[4]{m_e}) = \const[4]{mu_B}$. The unit is $\mathrm{C\,J\,s/kg}$. With $\qty{1}{T} = \qty{1}{N/(A m)}$, $\qty{1}{J/T} = \qty{1}{A m^2}$, the unit of a magnetic moment.
 
 (b) By @eq:mag-dipole-energy the energy goes from $-\mu_\mathrm{B}B$ to $+\mu_\mathrm{B}B$, so the work is $2\mu_\mathrm{B}B = \qty{1.85e-23}{J}$. Divided by $\const[4]{e}$, this is $\qty{1.16e-4}{eV}$.
 

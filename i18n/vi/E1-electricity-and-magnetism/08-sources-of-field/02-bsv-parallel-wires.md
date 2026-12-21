@@ -1,7 +1,7 @@
 ---
 title: Lực giữa các dòng điện
 source: content/E1-electricity-and-magnetism/08-sources-of-field/02-bsv-parallel-wires.md
-source_hash: "701019be"
+source_hash: "a90ce11e"
 translator: agent:e1ch08
 reviewed_by: ""
 ---
@@ -55,12 +55,12 @@ Một [cân dòng điện]{.idx}, @fig:bsv-current-balance, treo một cuộn d�
 Một cân dòng điện nhìn từ bên cạnh. Một cuộn dây treo trên cánh tay đòn của một chiếc cân, giữa hai cuộn dây cố định, và cùng một dòng điện $I$ chạy qua cả ba cuộn. Lực từ $F \propto I^2$ tác dụng lên cuộn dây treo được cân bằng bởi trọng lượng $mg$ của một quả cân trên cánh tay đòn kia.
 :::
 
-Từ ngày 20 tháng Năm năm 2019, hệ SI định nghĩa ampe qua điện tích nguyên tố: $e = \qty{1.602176634e-19}{C}$ chính xác, và một ampe là dòng chảy của $1/e$ điện tích nguyên tố mỗi giây [@bipm2019]. Giờ đây $\mu_0$ là một con số được đo. Giá trị tốt nhất của nó đến từ [hằng số cấu trúc tinh tế]{.idx} $\alpha$, qua $\mu_0 = 2\alpha h/(e^2 c)$, và bằng [@mohr2025]
+Từ ngày 20 tháng Năm năm 2019, hệ SI định nghĩa ampe qua điện tích nguyên tố: $e = \const{e}$ chính xác, và một ampe là dòng chảy của $1/e$ điện tích nguyên tố mỗi giây [@bipm2019]. Giờ đây $\mu_0$ là một con số được đo. Giá trị tốt nhất của nó đến từ [hằng số cấu trúc tinh tế]{.idx} $\alpha$, qua $\mu_0 = 2\alpha h/(e^2 c)$, và bằng [@mohr2025]
 $$ \frac{\mu_0}{4\pi \times 10^{-7}\ \mathrm{N/A^2}} = 1.00000000055 \pm 0.00000000015 . $$
 Giá trị cũ chỉ sai khoảng năm phần $10^{10}$, nhỏ hơn rất nhiều so với độ bất định của mọi phép đo từ trường trong cuốn sách này. Bài thực hành ở @sec:bsv-coil-lab đo $\mu_0$ bằng hai cuộn dây và một chiếc [cân nhà bếp]{.idx}, với độ chính xác vài phần trăm.
 
 Hằng số $\varepsilon_0$ của định luật Coulomb và hằng số $\mu_0$ của chương này dường như thuộc về hai lĩnh vực riêng biệt. Tích của chúng cho
-$$ \frac{1}{\sqrt{\mu_0 \varepsilon_0}} = \frac{1}{\sqrt{\const{mu_0} \times \const{epsilon_0}}} = \qty{2.998e8}{m/s} , $$
+$$ \frac{1}{\sqrt{\mu_0 \varepsilon_0}} = \frac{1}{\sqrt{\const{mu_0} \times \const{epsilon_0}}} = \const[4]{c} , $$
 là tốc độ ánh sáng. Chương 12 chỉ ra rằng đây không phải là một sự trùng hợp.
 
 ::: check chk:bsv-parallel-wires

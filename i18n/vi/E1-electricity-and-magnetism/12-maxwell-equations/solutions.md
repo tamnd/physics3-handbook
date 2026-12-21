@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E1-electricity-and-magnetism/12-maxwell-equations/solutions.md
-source_hash: "4e10ad42"
+source_hash: "d1e88605"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -200,7 +200,7 @@ $$ E = \frac{q}{4\pi\kappa\varepsilon_0 r^2} = \frac{\qty{1.0e-9}{C}}{4\pi \time
 :::
 
 ::: solution exr:mxw-eps0-from-mu0
-(a) $\varepsilon_0 = 1/(\mu_0 c^2) = 1/(\qty{1.262e-6}{T m/A} \times (\qty{2.998e8}{m/s})^2) = \qty{8.82e-12}{F/m}$. Giá trị của $c$ là chính xác, nên độ bất định tương đối là của $\mu_0$, 4,0 phần trăm, tức $\qty{0.35e-12}{F/m}$. (b) Lá nhôm cho $\qty{8.88e-12}{F/m}$ với $\qty{0.36e-12}{F/m}$. Hiệu là $\qty{0.06e-12}{F/m}$, và độ bất định tổng hợp là $\sqrt{0{,}35^2 + 0{,}36^2} \times 10^{-12} = \qty{0.50e-12}{F/m}$, nên chúng cách nhau 0,13 lần độ bất định tổng hợp. (c) Lá nhôm đo $\varepsilon_0$ từ các điện tích đứng yên, và cân đo $\mu_0$ từ các dòng điện. Giá trị ở (a) dùng thêm tốc độ ánh sáng. Các phương trình Maxwell nói rằng $\mu_0\varepsilon_0 c^2 = 1$, nên sự phù hợp của hai số kiểm tra chúng, như @lab:mxw-speed-of-light.
+(a) $\varepsilon_0 = 1/(\mu_0 c^2) = 1/(\qty{1.262e-6}{T m/A} \times (\const[4]{c})^2) = \qty{8.82e-12}{F/m}$. Giá trị của $c$ là chính xác, nên độ bất định tương đối là của $\mu_0$, 4,0 phần trăm, tức $\qty{0.35e-12}{F/m}$. (b) Lá nhôm cho $\qty{8.88e-12}{F/m}$ với $\qty{0.36e-12}{F/m}$. Hiệu là $\qty{0.06e-12}{F/m}$, và độ bất định tổng hợp là $\sqrt{0{,}35^2 + 0{,}36^2} \times 10^{-12} = \qty{0.50e-12}{F/m}$, nên chúng cách nhau 0,13 lần độ bất định tổng hợp. (c) Lá nhôm đo $\varepsilon_0$ từ các điện tích đứng yên, và cân đo $\mu_0$ từ các dòng điện. Giá trị ở (a) dùng thêm tốc độ ánh sáng. Các phương trình Maxwell nói rằng $\mu_0\varepsilon_0 c^2 = 1$, nên sự phù hợp của hai số kiểm tra chúng, như @lab:mxw-speed-of-light.
 :::
 
 ::: answer exr:mxw-wk-galvanometer

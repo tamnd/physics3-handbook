@@ -101,7 +101,7 @@ $K_\text{rot} \approx \qty{2e29}{J}$. The orbital kinetic energy, $\qty{2.7e33}{
 :::
 
 ::: solution exr:earth-rotation-energy
-$I = 0.331 \times \qty{5.97e24}{kg} \times (\qty{6.37e6}{m})^2 = \qty{8.0e37}{kg m^2}$. One turn in $\qty{23.93}{h}$ gives $\omega = 2\pi/\qty{86150}{s} = \qty{7.29e-5}{rad/s}$. So $K_\text{rot} = \tfrac12 I\omega^2 = \qty{2.1e29}{J}$.
+$I = 0.331 \times \qty{5.97e24}{kg} \times (\const[3]{R_E_mean})^2 = \qty{8.0e37}{kg m^2}$. One turn in $\qty{23.93}{h}$ gives $\omega = 2\pi/\qty{86150}{s} = \qty{7.29e-5}{rad/s}$. So $K_\text{rot} = \tfrac12 I\omega^2 = \qty{2.1e29}{J}$.
 
 The orbital kinetic energy is $\tfrac12 Mv^2 = \tfrac12 \times \qty{5.97e24}{kg} \times (\qty{2.98e4}{m/s})^2 = \qty{2.7e33}{J}$, about 12000 times larger. The energy of the rotation equals the energy that all people use in $2.1 \times 10^{29}/(6 \times 10^{20}) \approx 4 \times 10^8$ years. We cannot use it: there is no machine that can take energy from the turn of the Earth on a large scale. The tides take some of it slowly, a subject of Chapter 9.
 :::

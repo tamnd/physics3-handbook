@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E1-electricity-and-magnetism/03-gauss-law/solutions.md
-source_hash: "0d72b4d8"
+source_hash: "c9cea845"
 translator: agent:e1ch03
 reviewed_by: ""
 ---
@@ -175,7 +175,7 @@ Lúc 3 giờ: $\sigma = \qty{0.986}{nC/m^2}$ và \qty{5.03e5}{C}. Lúc 19 giờ:
 :::
 
 ::: solution exr:gau-carnegie-day
-Như ở @est:gau-earth-charge, $\sigma = \varepsilon_0 E$ và $Q = 4\pi\varepsilon_0 R^2 E$, với $R = \qty{6.37e6}{m}$. Với \qty{111.4}{V/m} các công thức này cho \qty{0.986}{nC/m^2} và \qty{5.03e5}{C}. Với \qty{156.1}{V/m} chúng cho \qty{1.38}{nC/m^2} và \qty{7.05e5}{C}. Hiệu là \qty{2.0e5}{C}, và tỉ số của hai điện trường là 1,40. Cả hai điện tích đều âm. Một nguyên nhân tại chỗ, như Mặt Trời hay thời tiết phía trên một con tàu, sẽ theo giờ địa phương. Một đường cong đạt đỉnh vào cùng một lúc ở mọi nơi cần một nguyên nhân tác động lên toàn bộ Trái Đất cùng một lúc: điện tích của cả Trái Đất, do các cơn dông trên toàn thế giới duy trì.
+Như ở @est:gau-earth-charge, $\sigma = \varepsilon_0 E$ và $Q = 4\pi\varepsilon_0 R^2 E$, với $R = \const[3]{R_E_mean}$. Với \qty{111.4}{V/m} các công thức này cho \qty{0.986}{nC/m^2} và \qty{5.03e5}{C}. Với \qty{156.1}{V/m} chúng cho \qty{1.38}{nC/m^2} và \qty{7.05e5}{C}. Hiệu là \qty{2.0e5}{C}, và tỉ số của hai điện trường là 1,40. Cả hai điện tích đều âm. Một nguyên nhân tại chỗ, như Mặt Trời hay thời tiết phía trên một con tàu, sẽ theo giờ địa phương. Một đường cong đạt đỉnh vào cùng một lúc ở mọi nơi cần một nguyên nhân tác động lên toàn bộ Trái Đất cùng một lúc: điện tích của cả Trái Đất, do các cơn dông trên toàn thế giới duy trì.
 :::
 
 ::: answer exr:gau-div-rho-r

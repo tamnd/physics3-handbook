@@ -19,7 +19,7 @@ Three small balls on a light rod, with two axes A and B at right angles to the r
 :::
 
 ::: exercise exr:earth-rotation-energy {level=1 kind=estimation}
-Estimate the rotational kinetic energy of the Earth. Use $M = \qty{5.97e24}{kg}$, $R = \qty{6.37e6}{m}$, $I = 0.331MR^2$ and one turn in $\qty{23.93}{h}$. Compare it with the kinetic energy of the motion of the Earth around the Sun, at $\qty{29.8}{km/s}$, and with the energy that all people use in one year, about $\qty{6e20}{J}$.
+Estimate the rotational kinetic energy of the Earth. Use $M = \qty{5.97e24}{kg}$, $R = \const[3]{R_E_mean}$, $I = 0.331MR^2$ and one turn in $\qty{23.93}{h}$. Compare it with the kinetic energy of the motion of the Earth around the Sun, at $\qty{29.8}{km/s}$, and with the energy that all people use in one year, about $\qty{6e20}{J}$.
 :::
 
 ::: exercise exr:hollow-cylinder {level=2 kind=derivation}

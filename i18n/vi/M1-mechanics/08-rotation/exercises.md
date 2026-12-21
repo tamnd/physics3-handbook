@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/M1-mechanics/08-rotation/exercises.md
-source_hash: "6bde4438"
+source_hash: "bf2dc1ef"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Ba quả cầu nhỏ trên một thanh nhẹ, với hai trục A và B vuông g�
 :::
 
 ::: exercise exr:earth-rotation-energy {level=1 kind=estimation}
-Ước lượng động năng quay của Trái Đất. Dùng $M = \qty{5.97e24}{kg}$, $R = \qty{6.37e6}{m}$, $I = 0{,}331MR^2$ và một vòng quay trong $\qty{23.93}{h}$. So sánh nó với động năng của chuyển động của Trái Đất quanh Mặt Trời, ở $\qty{29.8}{km/s}$, và với năng lượng mà toàn bộ loài người dùng trong một năm, khoảng $\qty{6e20}{J}$.
+Ước lượng động năng quay của Trái Đất. Dùng $M = \qty{5.97e24}{kg}$, $R = \const[3]{R_E_mean}$, $I = 0{,}331MR^2$ và một vòng quay trong $\qty{23.93}{h}$. So sánh nó với động năng của chuyển động của Trái Đất quanh Mặt Trời, ở $\qty{29.8}{km/s}$, và với năng lượng mà toàn bộ loài người dùng trong một năm, khoảng $\qty{6e20}{J}$.
 :::
 
 ::: exercise exr:hollow-cylinder {level=2 kind=derivation}

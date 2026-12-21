@@ -1,7 +1,7 @@
 ---
 title: Lực cản
 source: content/M1-mechanics/04-everyday-forces/06-drag.md
-source_hash: "0586a121"
+source_hash: "6b449bb8"
 translator: agent:m1ch04
 reviewed_by: ""
 ---
@@ -88,7 +88,7 @@ Các giọt mưa cỡ này đo được rơi với tốc độ 6,5 m/s. Thang th
 Năm 1949, [Ross Gunn và Gilbert Kinzer]{.idx key="Gunn và Kinzer"} đo tốc độ giới hạn của các giọt nước trong không khí lặng, với đường kính từ 0,1 mm đến 5,8 mm [@gunn1949]. Họ tích điện cho từng giọt và đo thời gian nó rơi qua hai vòng cảm ứng điện tích, sau một quãng rơi đủ dài để đạt tốc độ giới hạn. Bảng số liệu của họ đến nay vẫn là số liệu chuẩn. @fig:raindrop-vt so sánh nó với hai định luật lực cản.
 
 ::: figure fig:raindrop-vt {fig=m1-04-raindrop-vt width=0.9}
-Tốc độ giới hạn của các giọt nước trong không khí lặng ở 20 °C và 1013 hPa theo đường kính: 34 giá trị của Gunn và Kinzer [@gunn1949]. Các thanh sai số 0,7 phần trăm thể hiện độ chính xác mà bài báo đưa ra, và phần lớn chúng nhỏ hơn các chấm. Các mô hình: lực cản bậc nhất (Stokes), chỉ khớp dưới 0,1 mm và vọt ra khỏi đồ thị, và lực cản bậc hai với $C_\mathrm{D} = 0{,}5$, khớp trong phạm vi 2 phần trăm từ khoảng 2 mm đến 3 mm. Các giọt lớn hơn bị dẹt lại khi rơi, nên lực cản của chúng tăng nhanh hơn và tốc độ chững lại ở 9,2 m/s.
+Tốc độ giới hạn của các giọt nước trong không khí lặng ở 20 °C và $\const[4]{atm}$ theo đường kính: 34 giá trị của Gunn và Kinzer [@gunn1949]. Các thanh sai số 0,7 phần trăm thể hiện độ chính xác mà bài báo đưa ra, và phần lớn chúng nhỏ hơn các chấm. Các mô hình: lực cản bậc nhất (Stokes), chỉ khớp dưới 0,1 mm và vọt ra khỏi đồ thị, và lực cản bậc hai với $C_\mathrm{D} = 0{,}5$, khớp trong phạm vi 2 phần trăm từ khoảng 2 mm đến 3 mm. Các giọt lớn hơn bị dẹt lại khi rơi, nên lực cản của chúng tăng nhanh hơn và tốc độ chững lại ở 9,2 m/s.
 :::
 
 Số liệu cho thấy cả hai định luật và giới hạn của chúng. Các giọt nhỏ nhất, ở $\mathrm{Re} \approx 2$, rơi chậm hơn một chút so với định luật Stokes, vì quán tính bắt đầu góp thêm vào lực cản. Một giọt 1 mm đã rơi với 4,0 m/s, trong khi định luật Stokes cho 30 m/s. Từ khoảng 2 mm đến 3 mm, định luật bậc hai với $C_\mathrm{D} = 0{,}5$ khớp trong phạm vi 2 phần trăm, và $v_t$ tăng theo $\sqrt{d}$, như @eq:terminal-speed cho biết với quả cầu. Các giọt nhỏ hơn có số Reynolds nhỏ hơn và hệ số cản lớn hơn. Ở 1 mm, $C_\mathrm{D}$ vào khoảng 0,67 (@exr:raindrops), và mô hình với $C_\mathrm{D} = 0{,}5$ cho tốc độ cao hơn thực tế 16 phần trăm. Trên 3 mm, các giọt dẹt lại thành hình chiếc bánh bao, diện tích của chúng tăng, và tốc độ chững lại gần 9 m/s. Các giọt lớn hơn 6 mm nhiều thì hiếm, vì chúng vỡ ra khi rơi. Giọt mưa không có hình giọt lệ như nhiều hình vẽ vẫn vẽ.

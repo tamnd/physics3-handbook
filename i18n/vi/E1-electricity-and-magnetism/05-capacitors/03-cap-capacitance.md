@@ -1,7 +1,7 @@
 ---
 title: Điện dung
 source: content/E1-electricity-and-magnetism/05-capacitors/03-cap-capacitance.md
-source_hash: "462db7a7"
+source_hash: "c43e517b"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ Một quả cầu kim loại đứng riêng có bán kính $R$ và điện tích
 $$ C = \frac{R}{k} = 4\pi\varepsilon_0 R . $$ {#eq:cap-sphere}
 
 ::: example ex:cap-earth (Điện dung của Trái Đất)
-Coi [Trái Đất]{.idx key="Trái Đất!điện dung của"} là một quả cầu kim loại đứng riêng có bán kính $R_\oplus = \const{R_E}$. Điện dung của nó là $4\pi\varepsilon_0 R_\oplus = \qty{7.1e-4}{F} = \qty{710}{µF}$. Một tụ điện \qty{1000}{µF}, một hình trụ có đường kính khoảng \qty{1}{cm}, có điện dung lớn hơn.
+Coi [Trái Đất]{.idx key="Trái Đất!điện dung của"} là một quả cầu kim loại đứng riêng có bán kính $R_\oplus = \const{R_E_mean}$. Điện dung của nó là $4\pi\varepsilon_0 R_\oplus = \qty{7.1e-4}{F} = \qty{710}{µF}$. Một tụ điện \qty{1000}{µF}, một hình trụ có đường kính khoảng \qty{1}{cm}, có điện dung lớn hơn.
 :::
 
 ## Cáp đồng trục

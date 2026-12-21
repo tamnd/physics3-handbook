@@ -33,6 +33,7 @@ Since the SI of 2019, $c$ and $e$ are exact, and $\varepsilon_0$ and $\mu_0$ are
 
 | Constant | Symbol | Value | Source |
 | --- | --- | --- | --- |
+| standard atmosphere | $p_\mathrm{atm}$ | $\const[full]{atm}$ | CODATA 2022 |
 | acceleration of free fall at the surface of the Earth, a typical value | $g$ | $\const[full]{g}$ | $g_\mathrm{n} = \const[full]{g_n}$ of CODATA 2022, rounded to 3 digits |
 
 ## Astronomy
@@ -43,3 +44,11 @@ Since the SI of 2019, $c$ and $e$ are exact, and $\varepsilon_0$ and $\mu_0$ are
 | nominal equatorial radius of the Earth | $R_\oplus$ | $\const[full]{R_E}$ | IAU 2015 Resolution B3 |
 
 A nominal value is exact by convention. It is a unit for astronomy, and not a measurement of the Earth.
+
+## Geodesy
+
+| Constant | Symbol | Value | Source |
+| --- | --- | --- | --- |
+| mean radius of the Earth | $\bar{R}_\oplus$ | $\const[full]{R_E_mean}$ | IUGG, Geodetic Reference System 1980 [@moritz2000] |
+
+The mean radius is $(2a + b)/3$, from the equatorial radius $a$ and the polar radius $b$ of the reference ellipsoid of the Earth. It is exact by convention, as a nominal value is. Use it for a round Earth, and $R_\oplus$ for a height above the equator.

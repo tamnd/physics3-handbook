@@ -13,7 +13,7 @@ A current element $I\,\mathrm{d}\boldsymbol{\ell}$ at the point $\mathbf{r}'$ ma
 $$ \mathrm{d}\mathbf{B} = \frac{\mu_0}{4\pi}\,\frac{I\,\mathrm{d}\boldsymbol{\ell} \times \hat{\mathbf{r}}}{r^2} , $$ {#eq:bsv-element}
 where $r$ is the distance from the element to the point and $\hat{\mathbf{r}}$ is the unit vector from the element toward the point. The field of a whole circuit is the sum of the fields of its elements:
 $$ \mathbf{B} = \frac{\mu_0}{4\pi}\oint \frac{I\,\mathrm{d}\boldsymbol{\ell} \times \hat{\mathbf{r}}}{r^2} . $$ {#eq:bsv-law}
-The constant $\mu_0$ is the **magnetic constant**, $\mu_0 = \qty{1.25663706127e-6}{N/A^2}$ [@mohr2025].
+The constant $\mu_0$ is the **magnetic constant**, $\mu_0 = \const{mu_0}$ [@mohr2025].
 :::
 
 ::: figure fig:bsv-element {fig=e1-08-element width=0.9 interactive=biotsavart}

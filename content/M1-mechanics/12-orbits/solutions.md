@@ -47,7 +47,7 @@ title: Solutions
 :::
 
 ::: answer chk:satellites
-1. The period is $T = 86\,400\ \mathrm{s}/16 = 5400\ \mathrm{s}$. The third law gives $a = (GM_\oplus T^2/4\pi^2)^{1/3} = 6653\ \mathrm{km}$, so the height is $6653\ \mathrm{km} - 6378\ \mathrm{km} = 275\ \mathrm{km}$ above the equator.
+1. The period is $T = 86\,400\ \mathrm{s}/16 = 5400\ \mathrm{s}$. The third law gives $a = (GM_\oplus T^2/4\pi^2)^{1/3} = 6653\ \mathrm{km}$, so the height is $a - R_\oplus = \qty{6.653e6}{m} - \const[4]{R_E} = \qty{275}{km}$ above the equator.
 2. The plane of every orbit passes through the centre of the Earth. A satellite above London, at $51.5^\circ$ north, would need an orbit whose plane is tilted, and it would then move north and south once in each turn. Only an orbit in the plane of the equator can keep a satellite above one point.
 3. A burn along the motion stays in the plane of the orbit, so $i$ and $\Omega$ stay the same. The burn changes $a$ and $e$, and with them the place of the periapsis $\omega$ and the anomaly of the station.
 4. An orbit with $i = 98^\circ$ reaches the latitude $180^\circ - 98^\circ = 82^\circ$, north and south. The satellite passes over every latitude from $82^\circ$ south to $82^\circ$ north, nearly the whole Earth.

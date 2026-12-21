@@ -9,7 +9,7 @@
 #   value:       the value as a string, as "6.67430e-11"; "..." marks an exact value with more digits, as "1.054571817...e-34"
 #   uncertainty: the standard uncertainty as a string in the same form, as "0.00015e-11", or exact
 #   unit:        the SI unit in the form of \qty{}{}, as m^3 kg^-1 s^-2 or J/(mol K); 1 for a pure number
-#   source:      SI (the SI Brochure), CODATA, IAU or PDG
+#   source:      SI (the SI Brochure), CODATA, IAU, IUGG or PDG
 #   version:     the version of the source, as "2022" for CODATA 2022
 #
 # Two fields are optional:
@@ -285,3 +285,16 @@ R_E:
   unit: m
   source: IAU
   version: "2015 Resolution B3"
+
+# Geodetic values (the Geodetic Reference System 1980 of the IUGG, H. Moritz, Journal of Geodesy 74 (2000) 128; exact by definition)
+
+R_E_mean:
+  symbol: '\bar{R}_\oplus'
+  name: mean radius of the Earth
+  value: "6.3710087714e6"
+  uncertainty: exact
+  unit: m
+  source: IUGG
+  version: "Geodetic Reference System 1980"
+  digits: 4
+  note: the mean radius R_1 = (2a + b)/3 of the GRS80 ellipsoid, with the equatorial radius a = 6378137 m and the polar radius b = 6356752.3141 m. Use it for a round Earth, and R_E for a height above the equator. \const{R_E_mean} prints 6.371e6 m at every level; \const[full]{R_E_mean} prints all the digits.

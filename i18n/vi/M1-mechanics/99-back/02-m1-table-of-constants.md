@@ -1,7 +1,7 @@
 ---
 title: Các hằng số
 source: content/M1-mechanics/99-back/02-m1-table-of-constants.md
-source_hash: "0afe3a0d"
+source_hash: "f45dc16f"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,3 +44,11 @@ Giá trị địa phương của $g$ đi từ $\qty{9.78}{m/s^2}$ ở xích đ�
 | bán kính xích đạo danh định của Trái Đất | $R_\oplus$ | $\const[full]{R_E}$ | IAU 2015, Nghị quyết B3 |
 
 Một giá trị danh định là chính xác theo quy ước. Nó là một đơn vị cho thiên văn học, không phải một phép đo Mặt Trời hay Trái Đất. Tích $GM$ được biết chính xác hơn $G$ rất nhiều, nên cuốn sách cho khối lượng của Mặt Trời hay Trái Đất qua $GM$.
+
+## Trắc địa
+
+| Hằng số | Kí hiệu | Giá trị | Nguồn |
+| --- | --- | --- | --- |
+| bán kính trung bình của Trái Đất | $\bar{R}_\oplus$ | $\const[full]{R_E_mean}$ | IUGG, Hệ quy chiếu Trắc địa 1980 [@moritz2000] |
+
+Bán kính trung bình là $(2a + b)/3$, từ bán kính xích đạo $a$ và bán kính cực $b$ của elipxoit quy chiếu của Trái Đất. Nó chính xác theo quy ước, như một giá trị danh định. Hãy dùng nó cho một Trái Đất tròn, và dùng $R_\oplus$ cho độ cao so với xích đạo.

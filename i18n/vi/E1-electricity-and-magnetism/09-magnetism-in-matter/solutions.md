@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E1-electricity-and-magnetism/09-magnetism-in-matter/solutions.md
-source_hash: "347b0fad"
+source_hash: "e52ddb44"
 translator: agent:e1ch03
 reviewed_by: ""
 ---
@@ -65,7 +65,7 @@ $n = \qty{9.14e28}{m^{-3}}$, $m = \qty{5.31e-24}{A.m^2} = 0{,}57\,\mu_\mathrm{B}
 :::
 
 ::: solution exr:mmt-nickel
-Số nguyên tử trên một đơn vị thể tích là $n = \rho N_\mathrm{A}/M_\mathrm{mol} = \qty{8908}{kg/m^3} \times \qty{6.022e23}{mol^{-1}}/\qty{0.05869}{kg/mol} = \qty{9.14e28}{m^{-3}}$. Mômen của một nguyên tử là $m = M/n = \qty{4.85e5}{A/m}/\qty{9.14e28}{m^{-3}} = \qty{5.31e-24}{A.m^2}$, và $m/\mu_\mathrm{B} = 0{,}57$. Niken có nhiều electron $3d$ hơn sắt, nên ít electron trong số đó không ghép cặp hơn, và mômen trên mỗi nguyên tử của nó nhỏ hơn.
+Số nguyên tử trên một đơn vị thể tích là $n = \rho N_\mathrm{A}/M_\mathrm{mol} = \qty{8908}{kg/m^3} \times \const[4]{N_A}/\qty{0.05869}{kg/mol} = \qty{9.14e28}{m^{-3}}$. Mômen của một nguyên tử là $m = M/n = \qty{4.85e5}{A/m}/\qty{9.14e28}{m^{-3}} = \qty{5.31e-24}{A.m^2}$, và $m/\mu_\mathrm{B} = 0{,}57$. Niken có nhiều electron $3d$ hơn sắt, nên ít electron trong số đó không ghép cặp hơn, và mômen trên mỗi nguyên tử của nó nhỏ hơn.
 :::
 
 ::: answer exr:mmt-toroid
@@ -107,7 +107,7 @@ $B\,|\mathrm{d}B/\mathrm{d}z| = \qty{3.6}{T^2/m}$, nhỏ hơn khoảng 380 lần
 :::
 
 ::: solution exr:mmt-liquid-oxygen
-Như trong @ex:mmt-frog, thể tích triệt tiêu: $B\,|\mathrm{d}B/\mathrm{d}z| = \mu_0\rho g/\chi_m = \mu_0 \times \qty{1141}{kg/m^3} \times \qty{9.81}{m/s^2}/(3{,}9 \times 10^{-3}) = \qty{3.6}{T^2/m}$. Với nước, giá trị này là $\qty{1.37e3}{T^2/m}$, lớn hơn 380 lần, vì $|\chi_m|$ của nước nhỏ hơn 430 lần và khối lượng riêng của nó nhỏ hơn một chút. Một nam châm điện có $\qty{1}{T}$ giữa hai cực, giảm về không trong vài xentimét, cho vài chục $\mathrm{T^2/m}$: đủ cho ôxi lỏng, nhưng quá ít cho nước. Lực lên ôxi lỏng hướng vào vùng từ trường mạnh, nên dòng chất lỏng bị giữ lại giữa hai cực.
+Như trong @ex:mmt-frog, thể tích triệt tiêu: $B\,|\mathrm{d}B/\mathrm{d}z| = \mu_0\rho g/\chi_m = \mu_0 \times \qty{1141}{kg/m^3} \times \const{g}/(3{,}9 \times 10^{-3}) = \qty{3.6}{T^2/m}$. Với nước, giá trị này là $\qty{1.37e3}{T^2/m}$, lớn hơn 380 lần, vì $|\chi_m|$ của nước nhỏ hơn 430 lần và khối lượng riêng của nó nhỏ hơn một chút. Một nam châm điện có $\qty{1}{T}$ giữa hai cực, giảm về không trong vài xentimét, cho vài chục $\mathrm{T^2/m}$: đủ cho ôxi lỏng, nhưng quá ít cho nước. Lực lên ôxi lỏng hướng vào vùng từ trường mạnh, nên dòng chất lỏng bị giữ lại giữa hai cực.
 :::
 
 ::: answer exr:mmt-two-state

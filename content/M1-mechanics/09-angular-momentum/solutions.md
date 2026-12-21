@@ -230,7 +230,7 @@ The moment of inertia of a mass $m$ is $m\langle r_\perp^2\rangle$, with $r_\per
 $$ \langle r_\perp^2\rangle = \frac{R_\mathrm{E}^2}{4\pi}\int_0^{\pi} 2\pi\sin^3\theta\,\mathrm{d}\theta = \frac{R_\mathrm{E}^2}{2}\times\frac43 = \frac23 R_\mathrm{E}^2 . $$
 
 (b) At the latitude $\lambda$ the ice has $r_\perp = R_\mathrm{E}\cos\lambda$, and $\cos^2\qty{72}{°} = 0.095$. So
-$$ \Delta I = MR_\mathrm{E}^2\left(\tfrac23 - \cos^2\lambda\right) = 2.6\times10^{18}\times(6.371\times10^{6})^2\times0.571\ \mathrm{kg\,m^2} = \qty{6.0e31}{kg m^2} . $$
+$$ \Delta I = MR_\mathrm{E}^2\left(\tfrac23 - \cos^2\lambda\right) = \qty{2.6e18}{kg} \times (\const{R_E_mean})^2 \times 0.571 = \qty{6.0e31}{kg m^2} . $$
 The water moves away from the axis, so $I$ grows.
 
 (c) No external torque acts, so $I\omega$ is constant and the length of the day is proportional to $I$. Then
@@ -275,7 +275,7 @@ and $\Delta T = 7.5\times10^{-7}\times\qty{86164}{s} = \qty{0.065}{s}$. The day 
 $$ \Delta L = L\,\frac{\Delta T}{T} = 5.86\times10^{33}\times\frac{1.08\times10^{-3}}{86400}\ \mathrm{kg\,m^2/s} = \qty{7.3e25}{kg m^2/s} . $$
 The solid Earth turns slowest in March and April, so it has given this angular momentum to the air.
 
-(c) $I_\mathrm{a} = \tfrac23\times5.1\times10^{18}\times(6.371\times10^{6})^2\ \mathrm{kg\,m^2} = \qty{1.38e32}{kg m^2}$. Then $\Delta\omega_\mathrm{a} = \Delta L/I_\mathrm{a} = \qty{5.3e-7}{rad/s}$. At the equator, $\Delta u = R_\mathrm{E}\Delta\omega_\mathrm{a} = \qty{3.4}{m/s}$. A change of the mean wind of a few metres each second, over the whole globe, is enough.
+(c) $I_\mathrm{a} = \tfrac23 \times \qty{5.1e18}{kg} \times (\const{R_E_mean})^2 = \qty{1.38e32}{kg m^2}$. Then $\Delta\omega_\mathrm{a} = \Delta L/I_\mathrm{a} = \qty{5.3e-7}{rad/s}$. At the equator, $\Delta u = R_\mathrm{E}\Delta\omega_\mathrm{a} = \qty{3.4}{m/s}$. A change of the mean wind of a few metres each second, over the whole globe, is enough.
 
 (d) The air has the most angular momentum, in the direction of the turn of the Earth, when the solid Earth has the least. That is when the day is longest: in the northern winter and spring. Then the strong winds from the west in the northern half of the globe carry the extra angular momentum.
 :::

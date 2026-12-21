@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/M1-mechanics/09-angular-momentum/exercises.md
-source_hash: "9c438eed"
+source_hash: "0c44eaa2"
 translator: agent:m1ch09
 reviewed_by: ""
 ---
@@ -105,7 +105,7 @@ Nhiều người nói rằng các bánh xe của xe đạp hoạt động như n
 ## Độ dài của ngày
 
 ::: exercise exr:greenland-day (Nếu băng ở Greenland tan) {level=3 kind=estimation}
-Lớp băng phủ Greenland có khối lượng $M = \qty{2.6e18}{kg}$, có tâm gần vĩ độ $\qty{72}{°}$ Bắc. Giả sử toàn bộ băng tan ra và nước trải đều trên các đại dương. (a) Coi băng là một chất điểm ở vĩ độ $\qty{72}{°}$ Bắc, và nước là một lớp mỏng đều phủ khắp Trái Đất. Chứng minh rằng giá trị trung bình của $r_\perp^2$ trên một mặt cầu bằng $\tfrac23 R_\mathrm{E}^2$, trong đó $r_\perp$ là khoảng cách đến trục. (b) Ước tính độ biến thiên của mômen quán tính của Trái Đất. Dùng $R_\mathrm{E} = \const[4]{R_E}$. (c) Với lập luận của @sec:length-of-the-day và $I_\mathrm{E}$ từ @ex:earth-spin-l, tìm độ biến thiên của độ dài của ngày. Ngày dài ra hay ngắn đi? (d) Giả thiết nào của ước tính này yếu nhất?
+Lớp băng phủ Greenland có khối lượng $M = \qty{2.6e18}{kg}$, có tâm gần vĩ độ $\qty{72}{°}$ Bắc. Giả sử toàn bộ băng tan ra và nước trải đều trên các đại dương. (a) Coi băng là một chất điểm ở vĩ độ $\qty{72}{°}$ Bắc, và nước là một lớp mỏng đều phủ khắp Trái Đất. Chứng minh rằng giá trị trung bình của $r_\perp^2$ trên một mặt cầu bằng $\tfrac23 R_\mathrm{E}^2$, trong đó $r_\perp$ là khoảng cách đến trục. (b) Ước tính độ biến thiên của mômen quán tính của Trái Đất. Dùng $R_\mathrm{E} = \const{R_E_mean}$. (c) Với lập luận của @sec:length-of-the-day và $I_\mathrm{E}$ từ @ex:earth-spin-l, tìm độ biến thiên của độ dài của ngày. Ngày dài ra hay ngắn đi? (d) Giả thiết nào của ước tính này yếu nhất?
 :::
 
 ## Bài thực hành

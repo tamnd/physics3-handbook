@@ -1,7 +1,7 @@
 ---
 title: g trên Trái Đất thật
 source: content/M1-mechanics/11-gravitation/05-g-on-the-earth.md
-source_hash: "28669341"
+source_hash: "838e9752"
 translator: agent:m1ch11
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ $$ g(h) \approx g_\text{s}\left(1 - \frac{2h}{R}\right) . $$ {#eq:g-height-linea
 Vậy $g$ giảm $2g_\text{s}/R = \qty{3.08e-6}{m/s^2}$ cho mỗi mét độ cao. Đó là khoảng 0,03 phần trăm cho mỗi kilômét. Các nhà trắc địa dùng giá trị \qty{3.086e-6}{m/s^2} trên mỗi mét [@moritz2000], gần với $2g_\text{s}/R$.
 
 ::: example ex:g-at-iss (Trường ở độ cao của ISS)
-Trạm Vũ trụ Quốc tế chuyển động ở độ cao khoảng $h = \qty{4.20e5}{m}$ so với mặt đất. Tìm trường ở đó, với $g_\text{s} = \const{g}$ và $R = \qty{6.371e6}{m}$.
+Trạm Vũ trụ Quốc tế chuyển động ở độ cao khoảng $h = \qty{4.20e5}{m}$ so với mặt đất. Tìm trường ở đó, với $g_\text{s} = \const{g}$ và $R = \const{R_E_mean}$.
 
 *Lời giải.* Theo @eq:g-height,
 $$ g = g_\text{s}\,\frac{R^2}{(R + h)^2} = \qty{8.63}{m/s^2} , $$

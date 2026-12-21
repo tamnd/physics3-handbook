@@ -18,7 +18,7 @@ The sidereal month and the month of the phases, seen from above and not to scale
 
 The acceleration of an apple near the ground is $g$, about \qty{9.8}{m/s^2}. The ratio of the two accelerations is
 $$ \frac{g}{a_\text{Moon}} \approx 3600 . $$
-The ratio of the two distances from the centre of the Earth is $r/R_\oplus$, with the mean radius of the Earth $R_\oplus = \qty{6371}{km}$. It is 60.3. Its square is 3640. The two numbers agree to about one percent: the acceleration falls as the inverse square of the distance from the centre of the Earth.
+The ratio of the two distances from the centre of the Earth is $r/R_\oplus$, with the mean radius of the Earth $R_\oplus = \const{R_E_mean}$. It is 60.3. Its square is 3640. The two numbers agree to about one percent: the acceleration falls as the inverse square of the distance from the centre of the Earth.
 
 ::: experiment xp:moon-test (The Moon test)
 If the pull of the Earth on a body falls as $1/r^2$, where $r$ is the distance from the centre of the Earth, the acceleration of the Moon must be
@@ -33,7 +33,7 @@ The Moon test with today's numbers. The Earth and the Moon are drawn to scale on
 :::
 
 ::: example ex:moon-test (The Moon test with round numbers)
-Do the Moon test with the round numbers that Newton used: the Moon at 60 Earth radii, with the radius of the Earth $R = \qty{6.37e6}{m}$, and the month $T = \qty{27.3}{d}$. Take $g = \qty{9.80}{m/s^2}$.
+Do the Moon test with the round numbers that Newton used: the Moon at 60 Earth radii, with the radius of the Earth $R = \const[3]{R_E_mean}$, and the month $T = \qty{27.3}{d}$. Take $g = \qty{9.80}{m/s^2}$.
 
 *Solution.* The distance of the Moon is $60R$, so $r = \qty{3.82e8}{m}$. Its acceleration from @eq:moon-acceleration is
 $$ a = \frac{4\pi^2 r}{T^2} = \qty{2.71e-3}{m/s^2} . $$

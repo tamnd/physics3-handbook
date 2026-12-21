@@ -1,7 +1,7 @@
 ---
 title: Phép thử Mặt Trăng
 source: content/M1-mechanics/11-gravitation/01-moon-test.md
-source_hash: "0abb3e13"
+source_hash: "0fa24715"
 translator: agent:m1ch11
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Tháng thiên văn và tháng của các tuần trăng, nhìn từ trên xuống
 
 Gia tốc của một quả táo gần mặt đất là $g$, khoảng \qty{9.8}{m/s^2}. Tỉ số của hai gia tốc là
 $$ \frac{g}{a_\text{Moon}} \approx 3600 . $$
-Tỉ số của hai khoảng cách đến tâm Trái Đất là $r/R_\oplus$, với bán kính trung bình của Trái Đất $R_\oplus = \qty{6371}{km}$. Tỉ số này bằng 60,3. Bình phương của nó bằng 3640. Hai con số khớp nhau đến khoảng một phần trăm: gia tốc giảm theo nghịch đảo bình phương khoảng cách đến tâm Trái Đất.
+Tỉ số của hai khoảng cách đến tâm Trái Đất là $r/R_\oplus$, với bán kính trung bình của Trái Đất $R_\oplus = \const{R_E_mean}$. Tỉ số này bằng 60,3. Bình phương của nó bằng 3640. Hai con số khớp nhau đến khoảng một phần trăm: gia tốc giảm theo nghịch đảo bình phương khoảng cách đến tâm Trái Đất.
 
 ::: experiment xp:moon-test (Phép thử Mặt Trăng)
 Nếu lực hút của Trái Đất lên một vật giảm theo $1/r^2$, với $r$ là khoảng cách đến tâm Trái Đất, thì gia tốc của Mặt Trăng phải là
@@ -37,7 +37,7 @@ Phép thử Mặt Trăng với các số liệu ngày nay. Trái Đất và Mặ
 :::
 
 ::: example ex:moon-test (Phép thử Mặt Trăng với các số tròn)
-Hãy làm phép thử Mặt Trăng với các số tròn mà Newton đã dùng: Mặt Trăng ở cách 60 lần bán kính Trái Đất, với bán kính Trái Đất $R = \qty{6.37e6}{m}$, và tháng $T = \qty{27.3}{d}$. Lấy $g = \qty{9.80}{m/s^2}$.
+Hãy làm phép thử Mặt Trăng với các số tròn mà Newton đã dùng: Mặt Trăng ở cách 60 lần bán kính Trái Đất, với bán kính Trái Đất $R = \const[3]{R_E_mean}$, và tháng $T = \qty{27.3}{d}$. Lấy $g = \qty{9.80}{m/s^2}$.
 
 *Lời giải.* Khoảng cách đến Mặt Trăng là $60R$, nên $r = \qty{3.82e8}{m}$. Theo @eq:moon-acceleration, gia tốc của nó là
 $$ a = \frac{4\pi^2 r}{T^2} = \qty{2.71e-3}{m/s^2} . $$

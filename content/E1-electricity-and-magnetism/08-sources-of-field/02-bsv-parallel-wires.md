@@ -51,12 +51,12 @@ A [current balance]{.idx}, @fig:bsv-current-balance, hangs a coil from one arm o
 A current balance seen from the side. A coil hangs from the arm of a balance between two fixed coils, and the same current $I$ flows through all three. The magnetic force $F \propto I^2$ on the hanging coil is balanced by the weight $mg$ of a mass on the other arm.
 :::
 
-Since 20 May 2019 the SI defines the ampere through the elementary charge: $e = \qty{1.602176634e-19}{C}$ exactly, and one ampere is the flow of $1/e$ elementary charges each second [@bipm2019]. Now $\mu_0$ is a measured number. Its best value comes from the [fine-structure constant]{.idx} $\alpha$, through $\mu_0 = 2\alpha h/(e^2 c)$, and is [@mohr2025]
+Since 20 May 2019 the SI defines the ampere through the elementary charge: $e = \const{e}$ exactly, and one ampere is the flow of $1/e$ elementary charges each second [@bipm2019]. Now $\mu_0$ is a measured number. Its best value comes from the [fine-structure constant]{.idx} $\alpha$, through $\mu_0 = 2\alpha h/(e^2 c)$, and is [@mohr2025]
 $$ \frac{\mu_0}{4\pi \times 10^{-7}\ \mathrm{N/A^2}} = 1.00000000055 \pm 0.00000000015 . $$
 The old value is off by about five parts in $10^{10}$, far below the uncertainty of any measurement of a magnetic field in this book. The lab of @sec:bsv-coil-lab measures $\mu_0$ with two coils and a [kitchen scale]{.idx}, to a few percent.
 
 The constant $\varepsilon_0$ of Coulomb's law and the constant $\mu_0$ of this chapter seem to belong to two separate subjects. Their product is
-$$ \frac{1}{\sqrt{\mu_0 \varepsilon_0}} = \frac{1}{\sqrt{\const{mu_0} \times \const{epsilon_0}}} = \qty{2.998e8}{m/s} , $$
+$$ \frac{1}{\sqrt{\mu_0 \varepsilon_0}} = \frac{1}{\sqrt{\const{mu_0} \times \const{epsilon_0}}} = \const[4]{c} , $$
 the speed of light. Chapter 12 shows that this is no accident.
 
 ::: check chk:bsv-parallel-wires

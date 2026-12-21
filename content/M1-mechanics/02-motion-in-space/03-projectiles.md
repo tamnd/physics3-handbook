@@ -16,7 +16,7 @@ A thrown ball is not exactly a projectile. The air pushes on it, the Earth turns
 The model makes four assumptions.
 
 1. The body is a point. Its spin and its size do not change its path.
-2. The size of $\mathbf{g}$ is constant. Over a rise of $h = \qty{10}{m}$, $g$ changes by the fraction $2h/R_\oplus \approx 3 \times 10^{-6}$, where $R_\oplus = \qty{6371}{km}$ is the radius of the Earth (Chapter 11).
+2. The size of $\mathbf{g}$ is constant. Over a rise of $h = \qty{10}{m}$, $g$ changes by the fraction $2h/R_\oplus \approx 3 \times 10^{-6}$, where $R_\oplus = \const{R_E_mean}$ is the radius of the Earth (Chapter 11).
 3. The direction of $\mathbf{g}$ is constant. It points to the centre of the Earth, so it turns by 1° for each $\qty{111}{km}$ of horizontal travel.
 4. The air does nothing. This holds when the speed is small next to the terminal speed of the body (@sec:projectiles-in-air). For a marble thrown at a few metres per second it holds to about 1 percent. For a table tennis ball it fails after a few metres.
 

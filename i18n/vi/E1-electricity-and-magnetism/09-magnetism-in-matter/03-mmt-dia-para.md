@@ -1,7 +1,7 @@
 ---
 title: Nghịch từ và thuận từ
 source: content/E1-electricity-and-magnetism/09-magnetism-in-matter/03-mmt-dia-para.md
-source_hash: "16e07faa"
+source_hash: "7715a008"
 translator: agent:e1ch03
 reviewed_by: ""
 ---
@@ -74,7 +74,7 @@ Một phân tử ôxi có hai electron không ghép cặp. Lí thuyết lượng
 
 *Lời giải.* Số phân tử trên một đơn vị thể tích là
 $$ n = \frac{p}{k_\mathrm{B}T} = \qty{2.50e25}{m^{-3}} , $$
-với $p = \qty{101325}{Pa}$ và $T = \qty{293.15}{K}$. Mômen là $m = \qty{2.62e-23}{A.m^2}$. Khi đó
+với $p = \const{atm}$ và $T = \qty{293.15}{K}$. Mômen là $m = \qty{2.62e-23}{A.m^2}$. Khi đó
 $$ \chi_m = \frac{\mu_0 n m^2}{3k_\mathrm{B}T} = 1.78 \times 10^{-6} . $$
 
 *Kiểm tra.* Giá trị đo được là $1{,}9 \times 10^{-6}$ (@fig:mmt-chi-scale), lớn hơn 6 %. Dấu và cỡ độ lớn đều đúng.

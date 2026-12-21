@@ -43,7 +43,7 @@ A clock that moves at the speed $v$ runs slow by the part $v^2/2c^2$ (Volume R1)
 $$ -\frac{v^2}{2c^2} ,\qquad \frac{GM_E}{c^2}\left(\frac{1}{R} - \frac{1}{r}\right). $$ {#eq:gps-rates}
 
 ::: example ex:gps-clocks (The clocks of GPS)
-A GPS satellite moves on a circle of radius $r = \qty{26560}{km}$ at the speed $v = \qty{3874}{m/s}$. By how much does its clock gain or lose each day, compared with a clock on the ground? Take $GM_E = \const{GM_E}$, so that with $G = \const[5]{G}$ the mass of the Earth is $M_E = \qty{5.9722e24}{kg}$. Take the mean radius of the Earth $R = \qty{6371}{km}$, and neglect the turn of the Earth.
+A GPS satellite moves on a circle of radius $r = \qty{26560}{km}$ at the speed $v = \qty{3874}{m/s}$. By how much does its clock gain or lose each day, compared with a clock on the ground? Take $GM_E = \const{GM_E}$, so that with $G = \const[5]{G}$ the mass of the Earth is $M_E = \qty{5.9722e24}{kg}$. Take the mean radius of the Earth $R = \const{R_E_mean}$, and neglect the turn of the Earth.
 
 *Solution.* The speed makes the clock lose, by @eq:gps-rates,
 

@@ -1,7 +1,7 @@
 ---
 title: Tỉ số của các đơn vị
 source: content/E1-electricity-and-magnetism/12-maxwell-equations/05-mxw-weber-kohlrausch.md
-source_hash: "17ea9583"
+source_hash: "bc2dc39f"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -81,7 +81,7 @@ Năm 1861, Maxwell thấy rằng sóng trong mô hình trường của ông sẽ
 Bảng trong bài báo năm 1865 của Maxwell, vẽ thành đồ thị. Ba phép đo ánh sáng trải rộng khoảng 6 phần trăm, và tỉ số các đơn vị của Weber và Kohlrausch nằm giữa chúng. Bảng không cho độ bất định; thanh sai số trên tỉ số là sai số chuẩn của năm lần đo (@fig:mxw-wk-runs). Đường nét đứt là giá trị chính xác ngày nay của $c$.
 :::
 
-Sau Maxwell, cả hai loại phép đo tiếp tục, và @fig:mxw-c-history theo dõi chúng. Ánh sáng được đo thời gian trên một quãng đường đã biết, bằng một bánh xe răng cưa rồi bằng các gương quay [@fizeau1849; @foucault1862; @michelson1880; @michelson1935]. Tỉ số của các đơn vị được đo bằng các tụ điện có điện dung tính được từ hình dạng của chúng [@rosa1907]. Sau năm 1945, các phương pháp vi sóng thay thế [@essen1950; @froome1958]. Năm 1972, tần số và bước sóng của một tia laser được đo riêng, cho $c$ với độ chính xác bốn phần tỉ [@evenson1972]. Khi đó giá trị tốt nhất bị giới hạn bởi chính [mét]{.idx key="mét!định nghĩa của"}. Vì vậy năm 1983 mét được định nghĩa từ giây và tốc độ ánh sáng, và $c = \qty{299792458}{m/s}$ trở thành chính xác [@cgpm1983].
+Sau Maxwell, cả hai loại phép đo tiếp tục, và @fig:mxw-c-history theo dõi chúng. Ánh sáng được đo thời gian trên một quãng đường đã biết, bằng một bánh xe răng cưa rồi bằng các gương quay [@fizeau1849; @foucault1862; @michelson1880; @michelson1935]. Tỉ số của các đơn vị được đo bằng các tụ điện có điện dung tính được từ hình dạng của chúng [@rosa1907]. Sau năm 1945, các phương pháp vi sóng thay thế [@essen1950; @froome1958]. Năm 1972, tần số và bước sóng của một tia laser được đo riêng, cho $c$ với độ chính xác bốn phần tỉ [@evenson1972]. Khi đó giá trị tốt nhất bị giới hạn bởi chính [mét]{.idx key="mét!định nghĩa của"}. Vì vậy năm 1983 mét được định nghĩa từ giây và tốc độ ánh sáng, và $c = \const{c}$ trở thành chính xác [@cgpm1983].
 
 ::: figure fig:mxw-c-history {fig=e1-12-c-history width=1}
 Các phép đo tốc độ ánh sáng và tỉ số của các đơn vị từ 1849 đến 1983, trên trục logarit của độ bất định tương đối. Các chấm đặc cho độ bất định mà tác giả công bố; Fizeau không công bố. Các vòng tròn rỗng cho mỗi giá trị cách giá trị chính xác ngày nay bao xa. Chỗ vòng tròn nằm trên chấm, độ bất định đã công bố là quá nhỏ. Trước khoảng năm 1940, các độ bất định đã công bố là sai số lớn nhất hoặc độ lệch trung bình, không phải sai số chuẩn.

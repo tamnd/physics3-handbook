@@ -1,7 +1,7 @@
 ---
 title: Năng lượng của các điện tích và của trường
 source: content/E1-electricity-and-magnetism/04-potential/05-pot-energy.md
-source_hash: "35bbf205"
+source_hash: "fb191d0c"
 translator: agent
 reviewed_by: ""
 ---
@@ -91,7 +91,7 @@ $$ u_E = \frac{\varepsilon_0E^2}{2} . $$ {#eq:pot-energy-density}
 Với các điện tích đứng yên, hai bức tranh cho cùng một tổng, và dùng bức tranh nào cũng được. Bức tranh của trường là bức tranh còn đứng vững về sau. Một sóng vô tuyến mang năng lượng qua không gian trống, xa mọi điện tích. Chương 13 tìm ra rằng năng lượng của nó là $u_E$ của điện trường của nó cộng một số hạng tương tự cho từ trường của nó.
 
 ::: estimate est:pot-storm-energy (Năng lượng trong không khí của một cơn giông)
-Khi [trời đẹp]{.idx key="điện trường khi trời quang"}, điện trường gần mặt đất vào khoảng $\qty{100}{V/m}$ [@feynman1964]. Theo @eq:pot-energy-density, năng lượng trên một đơn vị thể tích của nó là $\tfrac12 \times \qty{8.85e-12}{F/m} \times (\qty{100}{V/m})^2 = \qty{4.4e-8}{J/m^3}$. Ở điện trường đánh thủng của không khí, $\qty{3e6}{V/m}$, nó bằng $\qty{40}{J/m^3}$. Không khí không giữ được nhiều hơn, còn xăng chứa khoảng $\qty{3e10}{J/m^3}$. Bên trong một đám mây giông, người ta đo được những điện trường $\qty{1e5}{V/m}$ và lớn hơn [@rakov2003]. Lấy điện trường này trong một khối không khí cạnh $\qty{5}{km}$. Khi đó $u_E = \qty{0.044}{J/m^3}$, thể tích là $\qty{1.25e11}{m^3}$, và năng lượng vào khoảng $\qty{5e9}{J}$. Kết quả này khớp với 1 tới 10 GJ của một tia sét trong @est:pot-lightning. Năng lượng của tia sét đã được tích trữ trong trường của đám mây.
+Khi [trời đẹp]{.idx key="điện trường khi trời quang"}, điện trường gần mặt đất vào khoảng $\qty{100}{V/m}$ [@feynman1964]. Theo @eq:pot-energy-density, năng lượng trên một đơn vị thể tích của nó là $\tfrac12 \times \const[3]{epsilon_0} \times (\qty{100}{V/m})^2 = \qty{4.4e-8}{J/m^3}$. Ở điện trường đánh thủng của không khí, $\qty{3e6}{V/m}$, nó bằng $\qty{40}{J/m^3}$. Không khí không giữ được nhiều hơn, còn xăng chứa khoảng $\qty{3e10}{J/m^3}$. Bên trong một đám mây giông, người ta đo được những điện trường $\qty{1e5}{V/m}$ và lớn hơn [@rakov2003]. Lấy điện trường này trong một khối không khí cạnh $\qty{5}{km}$. Khi đó $u_E = \qty{0.044}{J/m^3}$, thể tích là $\qty{1.25e11}{m^3}$, và năng lượng vào khoảng $\qty{5e9}{J}$. Kết quả này khớp với 1 tới 10 GJ của một tia sét trong @est:pot-lightning. Năng lượng của tia sét đã được tích trữ trong trường của đám mây.
 :::
 
 ::: check chk:pot-energy

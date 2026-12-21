@@ -176,6 +176,7 @@ $$ E = \frac{q}{4\pi\kappa\varepsilon_0 r^2} = \frac{\qty{1.0e-9}{C}}{4\pi \time
 :::
 
 ::: answer exr:mxw-gaussian-units
+<!-- phb:allow U008 the speed of light in cm/s, the unit of the Gaussian system -->
 (a) and (b) See the solution. (c) $2.998 \times 10^{10}$ cm/s, the speed of light; the mean of 1856 is $3.108 \times 10^{10}$ cm/s.
 :::
 
@@ -196,7 +197,7 @@ $$ E = \frac{q}{4\pi\kappa\varepsilon_0 r^2} = \frac{\qty{1.0e-9}{C}}{4\pi \time
 :::
 
 ::: solution exr:mxw-eps0-from-mu0
-(a) $\varepsilon_0 = 1/(\mu_0 c^2) = 1/(\qty{1.262e-6}{T m/A} \times (\qty{2.998e8}{m/s})^2) = \qty{8.82e-12}{F/m}$. The value of $c$ is exact, so the relative uncertainty is that of $\mu_0$, 4.0 percent, or $\qty{0.35e-12}{F/m}$. (b) The foil gave $\qty{8.88e-12}{F/m}$ with $\qty{0.36e-12}{F/m}$. The difference is $\qty{0.06e-12}{F/m}$, and the combined uncertainty is $\sqrt{0.35^2 + 0.36^2} \times 10^{-12} = \qty{0.50e-12}{F/m}$, so they are 0.13 combined uncertainties apart. (c) The foil measured $\varepsilon_0$ from charges at rest, and the balance measured $\mu_0$ from currents. The value of (a) uses the speed of light as well. The equations of Maxwell say that $\mu_0\varepsilon_0 c^2 = 1$, so the agreement of the two numbers tests them, as @lab:mxw-speed-of-light does.
+(a) $\varepsilon_0 = 1/(\mu_0 c^2) = 1/(\qty{1.262e-6}{T m/A} \times (\const[4]{c})^2) = \qty{8.82e-12}{F/m}$. The value of $c$ is exact, so the relative uncertainty is that of $\mu_0$, 4.0 percent, or $\qty{0.35e-12}{F/m}$. (b) The foil gave $\qty{8.88e-12}{F/m}$ with $\qty{0.36e-12}{F/m}$. The difference is $\qty{0.06e-12}{F/m}$, and the combined uncertainty is $\sqrt{0.35^2 + 0.36^2} \times 10^{-12} = \qty{0.50e-12}{F/m}$, so they are 0.13 combined uncertainties apart. (c) The foil measured $\varepsilon_0$ from charges at rest, and the balance measured $\mu_0$ from currents. The value of (a) uses the speed of light as well. The equations of Maxwell say that $\mu_0\varepsilon_0 c^2 = 1$, so the agreement of the two numbers tests them, as @lab:mxw-speed-of-light does.
 :::
 
 ::: answer exr:mxw-wk-galvanometer

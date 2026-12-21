@@ -1,7 +1,7 @@
 ---
 title: Vệ tinh của Trái Đất
 source: content/M1-mechanics/12-orbits/07-satellites.md
-source_hash: "c31acd0f"
+source_hash: "2e3ef864"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Hàng nghìn vệ tinh đang hoạt động bay quanh Trái Đất. Mỗi vệ t
 Quỹ đạo của các vệ tinh được công bố dưới dạng các bộ yếu tố, mà phần sau của mục này giải thích. Bộ dữ liệu `celestrak-iss` chứa các yếu tố của trạm cho ngày 16 tháng 12 năm 2026, lấy từ CelesTrak [@celestrak2026]. Chúng cho số vòng trong một ngày, không cho kích thước quỹ đạo. Định luật thứ ba đổi đại lượng này thành đại lượng kia.
 
 ::: example ex:iss-orbit (Quỹ đạo của ISS từ các yếu tố của nó)
-Các yếu tố của trạm cho chuyển động trung bình $15{,}498\,983$ vòng một ngày và tâm sai $e = 0{,}000\,692$. Tìm chu kì, bán trục lớn, độ cao so với xích đạo, tốc độ, và hiệu giữa điểm cao nhất và điểm thấp nhất. Lấy bán kính xích đạo của Trái Đất là $R_\oplus = 6378\ \mathrm{km}$.
+Các yếu tố của trạm cho chuyển động trung bình $15{,}498\,983$ vòng một ngày và tâm sai $e = 0{,}000\,692$. Tìm chu kì, bán trục lớn, độ cao so với xích đạo, tốc độ, và hiệu giữa điểm cao nhất và điểm thấp nhất. Lấy bán kính xích đạo của Trái Đất là $R_\oplus = \const[4]{R_E}$.
 
 Chu kì là một ngày chia cho số vòng: $T = 86\,400\ \mathrm{s}/15{,}498\,983 = 5574{,}6\ \mathrm{s} = 92{,}91\ \mathrm{min}$. Khối lượng của trạm không đáng kể so với khối lượng Trái Đất, nên @eq:kepler-third-law cho
 $$ a = \left( \frac{GM_\oplus T^2}{4\pi^2} \right)^{1/3}, $$

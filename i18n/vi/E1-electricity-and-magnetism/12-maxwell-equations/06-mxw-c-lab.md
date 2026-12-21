@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: tốc độ ánh sáng trên bàn học"
 source: content/E1-electricity-and-magnetism/12-maxwell-equations/06-mxw-c-lab.md
-source_hash: "68a06d2b"
+source_hash: "3bf7d3a6"
 translator: agent:m1ch12
 reviewed_by: ""
 ---

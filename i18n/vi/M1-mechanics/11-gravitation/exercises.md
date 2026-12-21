@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/M1-mechanics/11-gravitation/exercises.md
-source_hash: "62bcf934"
+source_hash: "14228f98"
 translator: agent:m1ch11
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ $$ g = \frac{GMz}{(a^2 + z^2)^{3/2}} . $$
 :::
 
 ::: exercise exr:tunnel-chord-speed {level=2 kind=computation}
-Một đường hầm thẳng nối hai thành phố xuyên qua một Trái Đất đồng nhất với $R_\oplus = \qty{6371}{km}$ và $g_\text{s} = \qty{9.82}{m/s^2}$. Điểm giữa của đường hầm cách tâm một khoảng $R_\oplus/2$. Một chiếc xe lăn qua đường hầm không có ma sát, bắt đầu từ trạng thái nghỉ. (a) Đường hầm dài bao nhiêu? (b) Chuyến đi mất bao lâu? (c) Tốc độ lớn nhất của xe là bao nhiêu, và xe đạt tốc độ đó ở đâu?
+Một đường hầm thẳng nối hai thành phố xuyên qua một Trái Đất đồng nhất với $R_\oplus = \const{R_E_mean}$ và $g_\text{s} = \qty{9.82}{m/s^2}$. Điểm giữa của đường hầm cách tâm một khoảng $R_\oplus/2$. Một chiếc xe lăn qua đường hầm không có ma sát, bắt đầu từ trạng thái nghỉ. (a) Đường hầm dài bao nhiêu? (b) Chuyến đi mất bao lâu? (c) Tốc độ lớn nhất của xe là bao nhiêu, và xe đạt tốc độ đó ở đâu?
 :::
 
 ::: exercise exr:density-linear {level=3 kind=derivation}
@@ -57,11 +57,11 @@ Một tiểu hành tinh nhỏ là một quả cầu bán kính \qty{5.0}{km} và
 :::
 
 ::: exercise exr:mgh-first-term {level=2 kind=derivation}
-Một quả bóng được ném thẳng đứng lên từ bề mặt của một hành tinh bán kính $R$ với tốc độ $v_0$, không có không khí. Với thế năng $mg_\text{s}h$ của Chương 6, nó lên đến độ cao $h_0 = v_0^2/(2g_\text{s})$. (a) Dùng @eq:gravitational-potential-energy để chứng tỏ rằng nó lên đến độ cao $h = h_0/(1 - h_0/R)$. (b) Chứng tỏ rằng $h_0$ là số hạng đầu tiên trong chuỗi của $h$ theo $h_0/R$, và tìm số hạng thứ hai. (c) Trên Trái Đất, với $R_\oplus = \qty{6371}{km}$ và $g_\text{s} = \qty{9.82}{m/s^2}$, $h_0$ đúng đến 1 phần trăm cho tới tốc độ $v_0$ nào? So sánh tốc độ này với tốc độ vũ trụ cấp II.
+Một quả bóng được ném thẳng đứng lên từ bề mặt của một hành tinh bán kính $R$ với tốc độ $v_0$, không có không khí. Với thế năng $mg_\text{s}h$ của Chương 6, nó lên đến độ cao $h_0 = v_0^2/(2g_\text{s})$. (a) Dùng @eq:gravitational-potential-energy để chứng tỏ rằng nó lên đến độ cao $h = h_0/(1 - h_0/R)$. (b) Chứng tỏ rằng $h_0$ là số hạng đầu tiên trong chuỗi của $h$ theo $h_0/R$, và tìm số hạng thứ hai. (c) Trên Trái Đất, với $R_\oplus = \const{R_E_mean}$ và $g_\text{s} = \qty{9.82}{m/s^2}$, $h_0$ đúng đến 1 phần trăm cho tới tốc độ $v_0$ nào? So sánh tốc độ này với tốc độ vũ trụ cấp II.
 :::
 
 ::: exercise exr:potential-inside-ball {level=3 kind=derivation}
-(a) Suy ra @eq:potential-uniform-ball cho thế bên trong một quả cầu đồng nhất khối lượng $M$ và bán kính $R$. (b) Một quả bóng được bắn từ tâm lên dọc theo đường hầm qua tâm của một Trái Đất đồng nhất. Nó cần tốc độ bao nhiêu để rời Trái Đất mãi mãi? So sánh tốc độ đó với tốc độ thoát từ bề mặt, và cho giá trị số với Trái Đất, lấy $GM = \const{GM_E}$ và $R = \qty{6.371e6}{m}$.
+(a) Suy ra @eq:potential-uniform-ball cho thế bên trong một quả cầu đồng nhất khối lượng $M$ và bán kính $R$. (b) Một quả bóng được bắn từ tâm lên dọc theo đường hầm qua tâm của một Trái Đất đồng nhất. Nó cần tốc độ bao nhiêu để rời Trái Đất mãi mãi? So sánh tốc độ đó với tốc độ thoát từ bề mặt, và cho giá trị số với Trái Đất, lấy $GM = \const{GM_E}$ và $R = \const{R_E_mean}$.
 :::
 
 ## g trên Trái Đất thật và phép cân Trái Đất
