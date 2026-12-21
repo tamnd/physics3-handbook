@@ -6,7 +6,7 @@ translator: agent:m1ch03
 reviewed_by: ""
 ---
 
-::: figure fig:opening-cart-tracks {fig=m1-03-opening-cart-tracks width=1 alt="Three curves of speed against time for one toy cart after one push to 1 metre per second. On carpet the speed falls to zero in a little more than one second. On a smooth floor it falls to zero after about seven seconds. On an air track the curve is almost flat."}
+::: figure fig:opening-cart-tracks {fig=m1-03-opening-cart-tracks width=1 alt="Ba đường cong tốc độ theo thời gian cho cùng một xe đồ chơi sau một cú đẩy đến 1 mét trên giây. Trên thảm, tốc độ giảm về không sau hơn một giây một chút. Trên sàn nhẵn, tốc độ giảm về không sau khoảng bảy giây. Trên đệm khí, đường cong gần như nằm ngang."}
 Một cú đẩy, ba mặt sàn. Cùng một xe đồ chơi rời tay với tốc độ \qty{1.0}{m/s}. Trên thảm, xe dừng sau \qty{1.25}{s}, còn trên sàn nhẵn, xe dừng sau \qty{6.7}{s}. Trên đệm khí, xe mất khoảng 1 phần trăm tốc độ khi đi hết đường ray dài \qty{2}{m}. Các đường cong được tính, không phải đo. Mỗi đường có một gia tốc hãm không đổi (0,80, 0,15 và \qty{0.005}{m/s^2}), cỡ bằng gia tốc mà video quay bằng điện thoại của một xe như vậy cho thấy. Sàn càng nhẵn, tốc độ giảm càng chậm.
 :::
 
@@ -41,6 +41,6 @@ Hãy trả lời các câu hỏi sau trước khi bắt đầu. Nếu chưa tr�
 
 Trước khi đọc tiếp, hãy viết ra câu trả lời của bạn cho câu hỏi sau và giữ lại. Một xe trên đường ray nằm ngang nhận một cú đẩy ngắn rồi tự chuyển động. Vẽ đồ thị tốc độ của xe theo thời gian sau cú đẩy, khi đường ray không có ma sát và không có không khí. Dùng các hệ trục để trống trên @fig:predict-cart. Sau đó vẽ đồ thị thứ hai cho một đường ray có ma sát.
 
-::: figure fig:predict-cart {fig=m1-03-predict-cart width=0.8 alt="Two empty sets of axes, speed against time, each under a cart on a level track that gets one short push at time zero."}
+::: figure fig:predict-cart {fig=m1-03-predict-cart width=0.8 alt="Hai hệ trục trống, tốc độ theo thời gian, mỗi hệ trục nằm dưới một xe trên đường ray nằm ngang, xe được đẩy một cú ngắn tại thời điểm không."}
 Vẽ dự đoán của bạn ở đây: tốc độ của xe theo thời gian sau một cú đẩy tại $t = 0$, (a) trên đường ray không có ma sát và (b) trên đường ray có ma sát. @sec:first-law quay lại với các đồ thị của bạn.
 :::

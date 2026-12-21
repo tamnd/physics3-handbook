@@ -32,7 +32,7 @@ Newton đặt một viên đá nam châm, tức là một nam châm tự nhiên,
 
 @fig:magnet-and-nail cho thấy một dạng hiện đại của thí nghiệm này với hai xe trên một mặt bàn nằm ngang.
 
-::: figure fig:magnet-and-nail {fig=m1-03-magnet-and-nail width=0.9 alt="Two carts on a level track. Cart A of 0.60 kilograms carries a magnet and cart B of 0.30 kilograms carries a nail. Equal and opposite force arrows act on the two carts. A second row shows the carts where they meet, one third of the gap from the start of cart A."}
+::: figure fig:magnet-and-nail {fig=m1-03-magnet-and-nail width=0.9 alt="Hai xe trên một đường ray nằm ngang. Xe A 0,60 kilôgam mang một nam châm và xe B 0,30 kilôgam mang một cái đinh. Các mũi tên lực bằng nhau và ngược chiều tác dụng lên hai xe. Hàng thứ hai cho thấy hai xe ở chỗ chúng gặp nhau, cách vị trí ban đầu của xe A một phần ba khoảng cách giữa hai xe."}
 Một nam châm và một cái đinh trên hai xe. (a) Nam châm kéo đinh sang trái và đinh kéo nam châm sang phải với một lực có cùng độ lớn. (b) Xe B có khối lượng bằng một nửa xe A, nên tại mỗi thời điểm gia tốc của nó gấp đôi. Hai xe gặp nhau ở vị trí cách xe A một phần ba khoảng cách ban đầu.
 :::
 
@@ -42,7 +42,7 @@ Hai xe ban đầu đứng yên và được thả ra cùng lúc. Tại mỗi th�
 
 Một quyển sách nằm yên trên bàn. @fig:third-law-pairs cho thấy bốn lực của bài toán. Trái Đất kéo quyển sách xuống bằng trọng lượng $\mathbf{F}_g$. Quyển sách kéo Trái Đất lên bằng lực $-\mathbf{F}_g$, lực này tác dụng lên Trái Đất. Mặt bàn đẩy quyển sách lên bằng phản lực pháp tuyến $\mathbf{F}_N$, và quyển sách đẩy mặt bàn xuống bằng $-\mathbf{F}_N$.
 
-::: figure fig:third-law-pairs {fig=m1-03-third-law-pairs width=0.9 alt="A book on a table on the Earth with four force arrows in two colours. The weight of the book down and the pull of the book on the Earth up form one pair. The normal force of the table on the book up and the push of the book on the table down form the second pair."}
+::: figure fig:third-law-pairs {fig=m1-03-third-law-pairs width=0.9 alt="Một quyển sách trên mặt bàn trên Trái Đất, với bốn mũi tên lực có hai màu. Trọng lượng của quyển sách hướng xuống và lực kéo của quyển sách lên Trái Đất hướng lên tạo thành một cặp. Phản lực pháp tuyến của mặt bàn lên quyển sách hướng lên và lực đẩy của quyển sách lên mặt bàn hướng xuống tạo thành cặp thứ hai."}
 Hai cặp lực tương tác của quyển sách trên bàn. Cặp 1 (hấp dẫn): Trái Đất kéo quyển sách và quyển sách kéo Trái Đất. Cặp 2 (tiếp xúc): mặt bàn đẩy quyển sách và quyển sách đẩy mặt bàn. Chỉ có hai trong bốn lực tác dụng lên quyển sách: $\mathbf{F}_g$ và $\mathbf{F}_N$.
 :::
 
@@ -54,7 +54,7 @@ Có một câu đố cũ như sau. [Một con ngựa kéo một cỗ xe]{.idx ke
 
 Cái sai là cộng các lực tác dụng lên hai vật khác nhau. Hãy vẽ một giản đồ lực cho mỗi vật, như trên @fig:horse-and-cart. Cỗ xe chịu lực kéo $F_T$ của dây về phía trước và lực ma sát $F_f$ của mặt đường về phía sau. Con ngựa chịu lực kéo $F_T$ của dây về phía sau và lực đẩy $F_\text{h}$ của mặt đất lên móng về phía trước. Móng ngựa đẩy mặt đất về phía sau với $F_\text{h}$, và mặt đất đẩy con ngựa về phía trước với $F_\text{h}$: đây là cặp lực tương tác thứ ba.
 
-::: figure fig:horse-and-cart {fig=m1-03-horse-and-cart width=1 alt="Top: a horse pulls a cart through a rope on a road. Below, three free-body diagrams. The cart has the rope pull forward and the road friction back. The horse has the rope pull back and the ground push forward, which is longer. The ground has the push of the hooves back and the friction of the cart wheels forward."}
+::: figure fig:horse-and-cart {fig=m1-03-horse-and-cart width=1 alt="Ở trên: một con ngựa kéo một cỗ xe bằng một sợi dây trên đường. Bên dưới là ba giản đồ lực. Cỗ xe có lực kéo của dây hướng về phía trước và lực ma sát của mặt đường hướng về phía sau. Con ngựa có lực kéo của dây hướng về phía sau và lực đẩy của mặt đất hướng về phía trước, dài hơn. Mặt đất có lực đẩy của móng ngựa hướng về phía sau và lực ma sát của bánh xe hướng về phía trước."}
 Con ngựa và cỗ xe, chỉ vẽ các lực nằm ngang. (a) Bố trí. (b) Cỗ xe: dây kéo nó về phía trước với $F_T$ = \qty{450}{N} và mặt đường giữ nó lại với $F_f$ = \qty{300}{N}. (c) Con ngựa: dây kéo nó về phía sau với \qty{450}{N} và mặt đất đẩy nó về phía trước với $F_\text{h}$ = \qty{700}{N}. (d) Mặt đất: móng ngựa đẩy nó về phía sau với \qty{700}{N} và bánh xe đẩy nó về phía trước với \qty{300}{N}. Hai lực của mỗi cặp có cùng màu.
 :::
 
@@ -64,7 +64,7 @@ Lấy một con ngựa \qty{500}{kg}, một cỗ xe \qty{300}{kg} và lực ma s
 
 Khi bạn đi bộ, bàn chân đẩy sàn về phía sau nhờ lực ma sát. Theo định luật 3, sàn đẩy bàn chân bạn về phía trước với một lực có cùng độ lớn, và lực hướng về phía trước này làm bạn tăng tốc. @fig:walking-forces cho thấy cặp lực đó. Bạn không thể đi trên một mặt sàn không có ma sát, chẳng hạn mặt băng nhẵn: bàn chân trượt về phía sau, và không có gì đẩy bạn về phía trước. Ô tô cũng vậy. Bánh xe đẩy mặt đường về phía sau, và mặt đường đẩy ô tô về phía trước.
 
-::: figure fig:walking-forces {fig=m1-03-walking-forces width=0.85 alt="A person walks to the right on a floor. At the rear foot, a force arrow of the floor on the foot points forward and up, and a force arrow of the foot on the floor points back and down."}
+::: figure fig:walking-forces {fig=m1-03-walking-forces width=0.85 alt="Một người đi sang phải trên sàn. Ở bàn chân phía sau, mũi tên lực của sàn lên bàn chân hướng về phía trước và lên trên, và mũi tên lực của bàn chân lên sàn hướng về phía sau và xuống dưới."}
 Bước đi. Bàn chân đẩy sàn về phía sau và xuống dưới, và sàn đẩy bàn chân về phía trước và lên trên với một lực có cùng độ lớn. Thành phần hướng về phía trước là một lực ma sát.
 :::
 

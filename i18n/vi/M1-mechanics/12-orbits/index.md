@@ -6,7 +6,7 @@ translator: agent:m1ch12
 reviewed_by: ""
 ---
 
-::: figure fig:opening-mars-ellipse {fig=m1-12-opening-mars-ellipse width=1.0 alt="Two panels. Left: four nested closed paths around the Sun, the orbits of Mercury, Venus, the Earth and Mars, drawn from measured positions. Right: only the orbit of Mars, with twelve dots at equal steps of time; the dots are farther apart near the Sun. The Sun sits at a focus, away from the centre of the ellipse, and two shaded slices of one time step each, a long thin one and a short wide one, have the same area."}
+::: figure fig:opening-mars-ellipse {fig=m1-12-opening-mars-ellipse width=1.0 alt="Hai hình. Bên trái: bốn đường khép kín lồng nhau quanh Mặt Trời, quỹ đạo của Sao Thủy, Sao Kim, Trái Đất và Sao Hỏa, vẽ từ các vị trí đo được. Bên phải: chỉ có quỹ đạo của Sao Hỏa, với mười hai chấm ở những bước thời gian bằng nhau; các chấm xa nhau hơn ở gần Mặt Trời. Mặt Trời nằm ở một tiêu điểm, cách xa tâm của elip, và hai hình quạt tô màu, mỗi hình ứng với một bước thời gian, một hình dài và hẹp và một hình ngắn và rộng, có cùng diện tích."}
 Quỹ đạo của các hành tinh vòng trong, vẽ từ các vị trí của JPL Horizons [@park2021; @horizons2026]. (a) Sao Thủy, Sao Kim, Trái Đất và Sao Hỏa, mỗi hành tinh trong một vòng quỹ đạo, nhìn từ phía trên mặt phẳng quỹ đạo của Trái Đất, Mặt Trời ở $S$. (b) Riêng Sao Hỏa, tại mười hai thời điểm cách đều nhau. Mặt Trời nằm ở một tiêu điểm của elip, không nằm ở tâm $C$ của nó. Hai hình quạt tô màu được quét trong những khoảng thời gian bằng nhau và có diện tích bằng nhau.
 :::
 

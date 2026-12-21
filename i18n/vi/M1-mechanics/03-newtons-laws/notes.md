@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Aristotle dạy rằng một vật chỉ chuyển động khi có một tác nhân đẩy nó, và hòn đá ném đi tiếp tục bay là do không khí đẩy nó. Vào thế kỷ XIV, Jean Buridan thay lực đẩy của không khí bằng một "đà" (impetus) mà người ném truyền vào hòn đá và đà này mất dần. Trong cuốn *Two New Sciences* năm 1638, Galileo nhận ra rằng một quả bóng trên mặt phẳng nằm ngang không có vật cản thì giữ nguyên tốc độ [@galilei1914, Fourth Day]. Năm 1644, Descartes phát biểu định luật quán tính cho chuyển động thẳng. Năm 1687, Newton đặt nó lên đầu ba định luật trong cuốn *Principia* [@newton1999]. @fig:newton-principia-laws trình bày các định luật theo lời văn của lần xuất bản đầu tiên.
 
-::: figure fig:newton-principia-laws {fig=m1-03-newton-principia-laws width=1 alt="The three laws of motion in the Latin of the Principia of 1687, Lex I, Lex II and Lex III, each with an English translation under it."}
+::: figure fig:newton-principia-laws {fig=m1-03-newton-principia-laws width=1 alt="Ba định luật chuyển động bằng tiếng Latinh trong cuốn Principia năm 1687, Lex I, Lex II và Lex III, mỗi định luật có một bản dịch tiếng Anh bên dưới."}
 Ba định luật bằng tiếng Latinh trong cuốn *Principia* (1687), mỗi định luật kèm một bản dịch tiếng Anh sát nghĩa. "Sự thay đổi chuyển động" của Newton chính là sự thay đổi động lượng theo cách nói ngày nay, và "lực gây chuyển động" của ông tác dụng trong một khoảng thời gian. Vì vậy định luật 2 gần với $\Delta\mathbf{p} = \mathbf{F}\,\Delta t$.
 :::
 

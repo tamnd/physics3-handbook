@@ -22,7 +22,7 @@ $$ v(t) = \frac{F_0}{m}\int_0^t e^{-t'/\tau}\,\mathrm{d}t' = \frac{F_0\tau}{m}\l
 Vận tốc cuối là $F_0\tau/m = \qty{2000}{N} \times \qty{0.0050}{s} / \qty{0.45}{kg} = \qty{22.2}{m/s}$. Sau một khoảng thời gian $\tau$, quả bóng có 63 phần trăm vận tốc đó, tức \qty{14.0}{m/s}, và sau $3\tau$ nó có 95 phần trăm. Kiểm tra đơn vị: N s/kg = m/s.
 :::
 
-::: figure fig:force-of-t {fig=m1-03-force-of-t width=1 alt="Left: the free-body diagram of the ball with one force arrow from the foot. Centre: the force against time in milliseconds, which falls from 2000 newtons. Right: the velocity against time, which rises toward 22.2 metres per second."}
+::: figure fig:force-of-t {fig=m1-03-force-of-t width=1 alt="Bên trái: giản đồ lực của quả bóng với một mũi tên lực từ bàn chân. Ở giữa: lực theo thời gian tính bằng mili giây, giảm từ 2000 niutơn. Bên phải: vận tốc theo thời gian, tăng tiến tới 22,2 mét trên giây."}
 Một cú đẩy tắt dần. (a) Giản đồ lực của quả bóng trong lúc đá: lực $\mathbf{F}$ của bàn chân. Trọng lượng quá nhỏ để vẽ ở tỉ lệ này. (b) Lực $F = F_0 e^{-t/\tau}$ với $F_0$ = \qty{2000}{N} và $\tau$ = \qty{5.0}{ms}. (c) Vận tốc của quả bóng.
 :::
 
@@ -44,7 +44,7 @@ trong đó $x(t)$ là tích phân của $v$ với $x(0) = 0$. Đơn vị khớp 
 
 Tốc độ tăng dần về phía tốc độ giới hạn $v_t$, tại đó lực cản bằng lực đẩy và hợp lực bằng không. Tốc độ không bao giờ đạt $v_t$, nhưng sau $3\tau$ nó cách $v_t$ không quá 5 phần trăm và sau $5\tau$ không quá 1 phần trăm. @fig:force-of-v cho thấy sự tiến gần này với ba giá trị của $\tau$ và cùng một lực đẩy. $\tau$ lớn hơn nghĩa là lực cản nhỏ hơn: vật mất nhiều thời gian hơn để đạt tốc độ giới hạn, và tốc độ giới hạn cao hơn. Chương 2 đã dùng cùng phương trình này cho vật ném với lực cản tuyến tính, và Chương 4 cho lực cản của không khí.
 
-::: figure fig:force-of-v {fig=m1-03-force-of-v interactive=force-of-v width=0.9 alt="Three curves of speed against time for a constant push per kilogram of 10 newtons and drag times of 0.5, 1 and 2 seconds. Each curve rises and flattens toward its own dashed line at 5, 10 and 20 metres per second."}
+::: figure fig:force-of-v {fig=m1-03-force-of-v interactive=force-of-v width=0.9 alt="Ba đường cong tốc độ theo thời gian với một lực đẩy không đổi trên mỗi kilôgam bằng 10 niutơn và các thời gian cản 0,5; 1 và 2 giây. Mỗi đường đi lên rồi thoải dần, tiến tới đường nét đứt của riêng nó ở 5, 10 và 20 mét trên giây."}
 Tốc độ dưới một lực đẩy không đổi $F_0/m$ = \qty{10}{N/kg} và một lực cản tuyến tính, từ trạng thái nghỉ, với $\tau$ = \qty{0.5}{s}, \qty{1.0}{s} và \qty{2.0}{s}. Mỗi đường tiến tới tốc độ giới hạn của nó $v_t = F_0\tau/m$ (đường nét đứt màu xám). Tiếp tuyến tại $t = 0$ (chấm chấm) có hệ số góc $F_0/m$ với cả ba đường. Tiếp tuyến này đạt $v_t$ tại $t = \tau$. Trong hình động, bạn chọn $F_0/m$ và $\tau$.
 :::
 
@@ -73,7 +73,7 @@ Các lực nằm ngang duy nhất tác dụng lên người chạy là lực đ�
 
 @fig:sprinter-model khớp mô hình với thời gian tại từng mốc \qty{10}{m} của Usain Bolt trong trận chung kết \qty{100}{m} của Giải vô địch thế giới tại Berlin năm 2009 [@graubner2011]. Nguồn này cho các thời gian chính xác đến \qty{0.01}{s}, với độ bất định \qty{0.02}{s} cho mỗi giá trị. Ta trừ thời gian phản xạ \qty{0.146}{s} khỏi mỗi thời gian. Hai tham số là $v_\text{max}$ và $\tau$. Phép khớp bình phương tối thiểu cho $v_\text{max} = \qty{12.21}{m/s} \pm \qty{0.05}{m/s}$ và $\tau = \qty{1.24}{s} \pm \qty{0.02}{s}$. Tổng bình phương các phần dư, mỗi phần dư chia cho \qty{0.02}{s}, bằng 3,4 với 8 bậc tự do. Mọi phần dư đều nhỏ hơn \qty{0.025}{s}, nên mô hình khớp với cuộc đua trong phạm vi sai số của các thời gian. Mô hình cho \qty{9.57}{s} cho \qty{100}{m}, và cuộc đua thật mất \qty{9.58}{s}. Hai độ bất định ở trên không độc lập: $v_\text{max}$ lớn hơn đi cùng $\tau$ lớn hơn (hệ số tương quan 0,94).
 
-::: figure fig:sprinter-model {fig=m1-03-sprinter-model width=1 alt="Top: the time at each 10 metre mark of Bolt's 2009 final, after the reaction time, with error bars of 0.02 seconds, and the fitted curve of the sprinter model through them. Bottom: the residuals, all within 0.025 seconds of zero, with error bars."}
+::: figure fig:sprinter-model {fig=m1-03-sprinter-model width=1 alt="Ở trên: thời gian tại mỗi mốc 10 mét trong trận chung kết năm 2009 của Bolt, sau khi trừ thời gian phản xạ, với thanh sai số 0,02 giây, và đường cong khớp của mô hình chạy nước rút đi qua chúng. Ở dưới: các phần dư, tất cả đều cách không chưa đến 0,025 giây, với các thanh sai số."}
 Mô hình vận động viên chạy nước rút khớp với thời gian tại từng mốc \qty{10}{m} của Bolt, Berlin 2009 [@graubner2011], sau khi trừ thời gian phản xạ \qty{0.146}{s}. (a) Vị trí theo thời gian. Thanh sai số \qty{0.02}{s} của mỗi thời gian ngắn hơn bề rộng của các chấm. Đường cong là @eq:linear-drag-v với các tham số khớp được. (b) Các phần dư, tức thời gian đo được trừ thời gian của mô hình tại mỗi mốc.
 :::
 
@@ -85,7 +85,7 @@ Phép khớp cho $\tau = \qty{1.24}{s}$, và tốc độ cực đại của mô 
 Bản ghi laser của cùng cuộc đua cho tốc độ cực đại \qty{12.34}{m/s} tại mốc \qty{68}{m} [@graubner2011]. Mô hình thấp hơn 1 phần trăm. Mô hình không thể có đỉnh, vì nó không có sự chậm lại ở cuối đường chạy.
 :::
 
-::: figure fig:sprinter-force {fig=m1-03-sprinter-force width=1 alt="Left: the free-body diagram of a sprinter with the weight down, the push of the ground up and forward, and a small drag of the air back. Right: the net forward force per kilogram against time, which falls from 9.9 newtons per kilogram at the start toward zero after 5 seconds."}
+::: figure fig:sprinter-force {fig=m1-03-sprinter-force width=1 alt="Bên trái: giản đồ lực của một vận động viên chạy nước rút với trọng lượng hướng xuống, lực đẩy của mặt đất hướng lên và về phía trước, và một lực cản nhỏ của không khí hướng về phía sau. Bên phải: hợp lực hướng về phía trước trên mỗi kilôgam theo thời gian, giảm từ 9,9 niutơn trên kilôgam lúc xuất phát, tiến tới không sau 5 giây."}
 Lực tác dụng lên vận động viên chạy nước rút. (a) Giản đồ lực, lấy trung bình trên một bước chạy: trọng lượng $\mathbf{F}_g$, lực đẩy $\mathbf{F}_\text{ground}$ của mặt đất và lực cản $\mathbf{F}_D$ của không khí. (b) Hợp lực nằm ngang trên mỗi kilôgam của mô hình, $(F_0/m)e^{-t/\tau}$. Nó giảm còn một nửa giá trị ban đầu sau $\tau\ln 2$ = \qty{0.86}{s}.
 :::
 
@@ -137,11 +137,11 @@ Các phép thử của chương trình so sánh cả hai phương pháp với ng
 
 @fig:euler-steps cho thấy các bước Euler so với nghiệm chính xác, và @fig:euler-error cho thấy sai số phụ thuộc vào bước như thế nào. Khi giảm bước một nửa, sai số của phương pháp Euler tại một thời điểm cố định giảm 2 lần, còn sai số của phương pháp điểm giữa giảm 4 lần. Phương pháp Euler là phương pháp bậc một và phương pháp điểm giữa là phương pháp bậc hai (math3:N1, Chương 13). Với $\Delta t = \qty{0.1}{s}$, sai số của tốc độ tại $t = \qty{2}{s}$ là \qty{0.14}{m/s} với Euler và \qty{0.0049}{m/s} với phương pháp điểm giữa. Phương pháp điểm giữa cần tính lực hai lần cho mỗi bước thay vì một lần, nhưng với cùng sai số nó cần ít bước hơn nhiều.
 
-::: figure fig:euler-steps {fig=m1-03-euler-steps width=0.9 alt="Speed against time from 0 to 3 seconds for the rounded sprinter model. The exact curve rises toward 10 metres per second. Euler points with a step of 0.5 seconds lie above the curve, and points with a step of 0.1 seconds lie close to it. Midpoint points with a step of 0.5 seconds lie almost on the curve."}
+::: figure fig:euler-steps {fig=m1-03-euler-steps width=0.9 alt="Tốc độ theo thời gian từ 0 đến 3 giây cho mô hình chạy nước rút đã làm tròn. Đường cong chính xác tăng tiến tới 10 mét trên giây. Các điểm Euler với bước 0,5 giây nằm phía trên đường cong, và các điểm với bước 0,1 giây nằm gần nó. Các điểm của phương pháp điểm giữa với bước 0,5 giây nằm gần như trên đường cong."}
 Phương pháp Euler cho mô hình chạy nước rút đã làm tròn, $F/m = \qty{10}{m/s^2} - v/(\qty{1.0}{s})$, từ trạng thái nghỉ. Đường liền là tốc độ chính xác. Các bước Euler với $\Delta t$ = \qty{0.5}{s} vượt lên trên đường cong, và các bước \qty{0.1}{s} nằm gần nó. Các bước điểm giữa \qty{0.5}{s} nằm gần đường cong xấp xỉ như các bước Euler \qty{0.1}{s}, với số lần tính lực ít hơn một nửa.
 :::
 
-::: figure fig:euler-error {fig=m1-03-euler-error width=0.8 alt="Log-log plot of the error of the speed at 2 seconds against the step from 0.0125 to 0.4 seconds. The Euler points lie on a line of slope 1 and the midpoint points on a steeper line of slope 2, below the Euler line."}
+::: figure fig:euler-error {fig=m1-03-euler-error width=0.8 alt="Đồ thị log-log của sai số của tốc độ tại 2 giây theo bước, từ 0,0125 đến 0,4 giây. Các điểm Euler nằm trên một đường có hệ số góc 1, và các điểm của phương pháp điểm giữa nằm trên một đường dốc hơn có hệ số góc 2, bên dưới đường Euler."}
 Sai số của tốc độ tại $t$ = \qty{2}{s} theo bước $\Delta t$, với mô hình của @fig:euler-steps, tính bằng `newton1d`. Sai số Euler giảm theo $\Delta t$ (hệ số góc 1) và sai số điểm giữa giảm theo $(\Delta t)^2$ (hệ số góc 2).
 :::
 

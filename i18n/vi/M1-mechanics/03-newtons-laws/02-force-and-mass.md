@@ -14,7 +14,7 @@ reviewed_by: ""
 
 Lấy một lò xo và đánh dấu chiều dài của nó khi không bị kéo. Khi độ giãn của lò xo có một giá trị định trước, chẳng hạn \qty{5.0}{cm}, ta gọi lực kéo của nó là một đơn vị lực. Bây giờ treo một vòng nhỏ vào hai lò xo như thế đặt cạnh nhau, mỗi lò xo cùng giãn \qty{5.0}{cm}. Lực kéo lên vòng là hai đơn vị. Với ba lò xo, lực kéo là ba đơn vị. [Lực kế]{.idx key="lực kế"} là một lò xo có độ giãn được khắc vạch theo các lực kéo như vậy, như trên @fig:spring-scale-calibration.
 
-::: figure fig:spring-scale-calibration {fig=m1-03-spring-scale-calibration width=1 alt="Left: a scale spring pulls a ring down against one, two and three reference springs. Right: points of stretch against force from 0 to 5 units lie on a straight line through the origin, with small error bars."}
+::: figure fig:spring-scale-calibration {fig=m1-03-spring-scale-calibration width=1 alt="Bên trái: lò xo của lực kế kéo một vòng nhỏ xuống, ngược với một, hai và ba lò xo mẫu. Bên phải: các điểm biểu diễn độ giãn theo lực, từ 0 đến 5 đơn vị, nằm trên một đường thẳng đi qua gốc, với các thanh sai số nhỏ."}
 Hiệu chuẩn một lực kế. (a) Lò xo của lực kế giữ một vòng nhỏ, ngược với $n$ lò xo mẫu, mỗi lò xo mẫu giãn đúng độ dài đơn vị của nó. (b) Độ giãn của lò xo lực kế theo $n$. Các điểm được tính cho một lò xo giãn \qty{2.0}{cm} cho mỗi đơn vị, với sai số \qty{2}{mm} ở mỗi lần đọc. Đường thẳng qua gốc nằm trong các thanh sai số, nên lò xo này tuyến tính trong khoảng đo này.
 :::
 
@@ -35,7 +35,7 @@ $$ \mathbf{F}_\text{net} = \mathbf{F}_1 + \mathbf{F}_2 + \cdots + \mathbf{F}_n =
 
 Bạn cộng các lực như cộng các độ dịch chuyển (Chương 2 của tập này): cộng các thành phần $x$, cộng các thành phần $y$, rồi dựng tổng từ hai kết quả đó. @fig:force-sum cho thấy ba lực tác dụng lên một vòng nhỏ và tổng của chúng. Một vật có hợp lực tác dụng lên nó bằng không thì ở trạng thái cân bằng, dù từng lực riêng có thể lớn. Chương 10 nghiên cứu các vật cân bằng.
 
-::: figure fig:force-sum {fig=m1-03-force-sum width=1 alt="Left: three arrows from one point, of 4.0 newtons along x, 3.0 newtons along y, and 2.0 newtons down and to the left. Right: the same arrows placed head to tail, with the sum drawn from the first tail to the last head, 3.0 newtons at 31.5 degrees above the x axis."}
+::: figure fig:force-sum {fig=m1-03-force-sum width=1 alt="Bên trái: ba mũi tên từ một điểm, 4,0 niutơn theo x, 3,0 niutơn theo y, và 2,0 niutơn hướng xuống dưới và sang trái. Bên phải: cũng các mũi tên đó đặt nối đuôi nhau, với tổng được vẽ từ gốc của mũi tên đầu tiên tới ngọn của mũi tên cuối cùng, 3,0 niutơn ở góc 31,5 độ phía trên trục x."}
 Tổng của ba lực tác dụng lên một vòng nhỏ. (a) Các lực $\mathbf{F}_1$ (\qty{4.0}{N} theo $x$), $\mathbf{F}_2$ (\qty{3.0}{N} theo $y$) và $\mathbf{F}_3$ (\qty{2.0}{N} ở góc \qty{225}{\degree}). (b) Đặt nối đuôi nhau, tổng $\mathbf{F}_\text{net}$ đi từ gốc của mũi tên đầu tiên tới ngọn của mũi tên cuối cùng (@ex:three-forces).
 :::
 
@@ -51,7 +51,7 @@ Sút một quả bóng đá và một quả bóng bowling với cùng một cú 
 
 Dùng một lò xo có độ giãn định trước để kéo một xe mẫu, sao cho lực mỗi lần đều như nhau. Đo gia tốc $a_0$ của xe. Bây giờ dùng cùng lò xo đó, với cùng độ giãn, kéo một xe thứ hai, và đo gia tốc $a$ của nó. @fig:mass-by-acceleration cho thấy hai lần chạy. Thí nghiệm cho thấy tỉ số $a_0/a$ không phụ thuộc vào độ lớn của lực: kéo bằng hai lò xo thì cả hai gia tốc đều tăng gấp đôi. Vậy tỉ số này là một tính chất của hai xe.
 
-::: figure fig:mass-by-acceleration {fig=m1-03-mass-by-acceleration width=1 alt="Two rows. In each row a hand pulls a cart with a spring of the same stretch. The top cart is the standard of 1.00 kilogram and has an acceleration arrow of 0.60 metres per second squared. The bottom cart is larger and has a shorter arrow of 0.40 metres per second squared."}
+::: figure fig:mass-by-acceleration {fig=m1-03-mass-by-acceleration width=1 alt="Hai hàng. Ở mỗi hàng, một bàn tay kéo một xe bằng một lò xo có cùng độ giãn. Xe ở trên là xe mẫu 1,00 kilôgam và có mũi tên gia tốc 0,60 mét trên giây bình phương. Xe ở dưới lớn hơn và có mũi tên ngắn hơn, 0,40 mét trên giây bình phương."}
 Đo khối lượng bằng gia tốc. Cùng một lò xo, với cùng độ giãn, kéo một xe mẫu \qty{1.00}{kg} và một xe chưa biết khối lượng. Xe mẫu tăng tốc với \qty{0.60}{m/s^2}, xe kia với \qty{0.40}{m/s^2}, nên khối lượng chưa biết là $1{,}00 \times 0{,}60/0{,}40 = \qty{1.50}{kg}$.
 :::
 
@@ -72,7 +72,7 @@ Vật mẫu trong @eq:mass-ratio cần có khối lượng bằng một đơn v�
 $$ mgv = UI. $$ {#eq:kibble}
 Hiệu điện thế và cường độ dòng điện được đo dựa vào hai hiệu ứng lượng tử, hiệu ứng Josephson và hiệu ứng Hall lượng tử, mà các hằng số của chúng chứa $h$. Các cân tốt nhất đạt khoảng 1 phần $10^8$ [@robinson2016]. Chương 7 của tập E1 giải thích lực từ tác dụng lên cuộn dây.
 
-::: figure fig:kibble-balance {fig=m1-03-kibble-balance width=0.8 alt="A beam balance. On one side hangs a test mass. On the other side hangs a coil of wire inside a ring magnet. Arrows show the weight mg down, the magnetic force up, and in a second drawing the coil moving at speed v with a voltage U across it."}
+::: figure fig:kibble-balance {fig=m1-03-kibble-balance width=0.8 alt="Một cái cân đòn. Một bên treo một vật nặng thử. Bên kia treo một cuộn dây nằm trong một nam châm hình vòng. Các mũi tên chỉ trọng lượng mg hướng xuống, lực từ hướng lên, và trong một hình vẽ thứ hai, cuộn dây chuyển động với tốc độ v, có hiệu điện thế U giữa hai đầu."}
 Cân Kibble, không theo tỉ lệ. (a) Chế độ cân: lực từ tác dụng lên cuộn dây có dòng điện $I$ giữ cân bằng trọng lượng $mg$. (b) Chế độ chuyển động: cuộn dây chuyển động với tốc độ $v$, và hiệu điện thế $U$ xuất hiện. Ghép hai chế độ cho $mgv = UI$.
 :::
 

@@ -46,7 +46,7 @@ Tỉ số là $a_M/a_S = 2{,}18$. Với $g = \const{g}$, thủy triều của M�
 *Kiểm tra.* Mặt Trăng thắng trong thủy triều dù Mặt Trời hút Trái Đất mạnh hơn 180 lần. @fig:moon-sun-pulls vẽ hai phép so sánh này. Một chênh lệch một phần $10^7$ trong trọng lượng của một vật nằm dưới mức mà một cân nhà bếp có thể thấy. Biển cảm nhận thủy triều vì thành phần nằm ngang của lực thủy triều tác dụng lên cả một đại dương, trên hàng nghìn kilômét.
 :::
 
-::: figure fig:moon-sun-pulls {fig=m1-13-moon-sun-pulls width=1.0 alt="Two bar charts, each with a bar for the Moon and a bar for the Sun. Left: the pull at the centre of the Earth, in units of ten to the minus 3 metres per second squared. The Sun gives 5.93 and the Moon 0.033, a bar too thin to see. Right: the tidal acceleration at the surface, in units of ten to the minus 7 metres per second squared. The Moon gives 11.0 and the Sun 5.06, about half as much."}
+::: figure fig:moon-sun-pulls {fig=m1-13-moon-sun-pulls width=1.0 alt="Hai biểu đồ cột, mỗi biểu đồ có một cột cho Mặt Trăng và một cột cho Mặt Trời. Bên trái: lực hút tại tâm Trái Đất, theo đơn vị 10 mũ trừ 3 mét trên giây bình phương. Mặt Trời cho 5,93 và Mặt Trăng cho 0,033, một cột quá mảnh để thấy. Bên phải: gia tốc thủy triều tại bề mặt, theo đơn vị 10 mũ trừ 7 mét trên giây bình phương. Mặt Trăng cho 11,0 và Mặt Trời cho 5,06, khoảng một nửa."}
 Các số của @ex:moon-sun-tides. (a) Lực hút trên mỗi đơn vị khối lượng của Mặt Trăng và của Mặt Trời tại tâm Trái Đất, $GM/d^2$. Mặt Trời hút mạnh hơn khoảng 180 lần, và cột của Mặt Trăng quá mảnh để thấy. (b) Gia tốc thủy triều của mỗi thiên thể tại bề mặt Trái Đất, $2GMR/d^3$, trên đường thẳng nối với thiên thể đó. Mặt Trăng cho gia tốc lớn hơn 2,18 lần.
 :::
 

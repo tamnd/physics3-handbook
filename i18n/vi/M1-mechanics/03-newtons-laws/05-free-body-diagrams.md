@@ -12,7 +12,7 @@ reviewed_by: ""
 
 @fig:fbd-method cho thấy năm bước với một khối hộp được một sợi dây kéo trên mặt bàn.
 
-::: figure fig:fbd-method {fig=m1-03-fbd-method width=1 alt="A strip of five panels. One: a block on a table pulled by a string, with a dashed outline around the block. Two: only the block, with the string and the table marked as its contacts. Three: the block as a dot with four arrows for the weight, the normal force, the tension and the friction. Four: the same dot with x and y axes. Five: two equations for the x and y components."}
+::: figure fig:fbd-method {fig=m1-03-fbd-method width=1 alt="Một dải năm hình. Một: một khối hộp trên bàn được một sợi dây kéo, với một đường viền nét đứt bao quanh khối hộp. Hai: chỉ có khối hộp, với sợi dây và mặt bàn được đánh dấu là các chỗ tiếp xúc của nó. Ba: khối hộp là một chấm với bốn mũi tên cho trọng lượng, phản lực pháp tuyến, lực căng và lực ma sát. Bốn: cũng chấm đó với các trục x và y. Năm: hai phương trình cho các thành phần x và y."}
 Năm bước cho một khối hộp được một sợi dây kéo trên mặt bàn nhám. (a) Chọn vật. (b) Tìm các chỗ tiếp xúc của nó: sợi dây và mặt bàn. (c) Vẽ một mũi tên cho mỗi lực: trọng lượng, phản lực pháp tuyến, lực căng và lực ma sát. (d) Chọn các trục. (e) Viết định luật 2 cho từng thành phần. Các mũi tên nằm ngang được vẽ lớn gấp 1,6 lần các mũi tên thẳng đứng.
 :::
 
@@ -24,7 +24,7 @@ Năm bước cho một khối hộp được một sợi dây kéo trên mặt b
 
 Có hai mũi tên không bao giờ được có trên giản đồ lực. Mũi tên thứ nhất là mũi tên cho $m\mathbf{a}$. Tích $m\mathbf{a}$ là kết quả của các lực, không phải một trong các lực, và nó nằm ở vế bên kia của phương trình. Mũi tên thứ hai là một "lực chuyển động" dọc theo vận tốc. Một vật đang chuyển động không cần lực nào để tiếp tục chuyển động (@sec:first-law), và không có vật nào gây ra một lực như vậy. @fig:fbd-block-on-table cho thấy một giản đồ đúng và hai lỗi đó.
 
-::: figure fig:fbd-block-on-table {fig=m1-03-fbd-block-on-table width=0.9 alt="Two free-body diagrams of a block pulled along a table. Left, correct: the weight down, the normal force up, the tension to the right and the friction to the left. Right, wrong: the same four forces plus an arrow labelled m a and an arrow labelled force of motion, both crossed out in red."}
+::: figure fig:fbd-block-on-table {fig=m1-03-fbd-block-on-table width=0.9 alt="Hai giản đồ lực của một khối hộp được kéo trên mặt bàn. Bên trái, đúng: trọng lượng hướng xuống, phản lực pháp tuyến hướng lên, lực căng hướng sang phải và lực ma sát hướng sang trái. Bên phải, sai: cũng bốn lực đó cộng thêm một mũi tên ghi m a và một mũi tên ghi lực chuyển động, cả hai bị gạch chéo màu đỏ."}
 Một khối hộp \qty{2.0}{kg} được một sợi dây kéo trên mặt bàn với lực \qty{10}{N}, chịu lực ma sát \qty{4.0}{N}. (a) Giản đồ lực đúng. Hợp lực là \qty{6.0}{N} hướng sang phải, nên $a = \qty{3.0}{m/s^2}$. Các mũi tên nằm ngang được vẽ lớn gấp 1,6 lần các mũi tên thẳng đứng. (b) Hai lỗi thường gặp. Không có vật nào gây ra "lực chuyển động", và $m\mathbf{a}$ không phải là một lực tác dụng lên khối hộp. Phải bỏ cả hai mũi tên này.
 :::
 
@@ -46,7 +46,7 @@ Bây giờ vẽ giản đồ lực của riêng khối 2, như trên @fig:connec
 Khi bàn tay đẩy khối 2, lực tiếp xúc phải làm khối 1, khối có khối lượng lớn hơn, tăng tốc. Khi đó $F_\text{c} = m_1 a = \qty{6.0}{N}$. Gia tốc vẫn như cũ, nhưng lực tiếp xúc lớn gấp ba lần. Lực tiếp xúc chỉ làm tăng tốc khối mà bàn tay không chạm vào, nên độ lớn của nó phụ thuộc vào khối lượng của khối đó.
 :::
 
-::: figure fig:connected-blocks {fig=m1-03-connected-blocks width=1 alt="Top: a hand pushes a block of 3 kilograms to the right against a block of 1 kilogram on a table. Below: the free-body diagram of each block. Block 1 has the push of 8 newtons to the right and the contact force of 2 newtons to the left. Block 2 has the contact force of 2 newtons to the right. Both have the weight and the normal force."}
+::: figure fig:connected-blocks {fig=m1-03-connected-blocks width=1 alt="Ở trên: một bàn tay đẩy một khối hộp 3 kilôgam sang phải, tì vào một khối hộp 1 kilôgam trên mặt bàn. Bên dưới: giản đồ lực của từng khối. Khối 1 có lực đẩy 8 niutơn hướng sang phải và lực tiếp xúc 2 niutơn hướng sang trái. Khối 2 có lực tiếp xúc 2 niutơn hướng sang phải. Cả hai đều có trọng lượng và phản lực pháp tuyến."}
 Hai khối hộp được đẩy cùng nhau với lực \qty{8.0}{N}. (a) Bố trí. (b) Khối 1: bàn tay đẩy nó với \qty{8.0}{N} và khối 2 đẩy ngược lại nó với \qty{2.0}{N}. (c) Khối 2: khối 1 đẩy nó với \qty{2.0}{N}. Hai lực tiếp xúc là một cặp lực tương tác và có cùng màu. Các mũi tên nằm ngang được vẽ lớn gấp sáu lần các mũi tên thẳng đứng, và (c) được vẽ với tỉ lệ gấp đôi (b).
 :::
 
@@ -64,7 +64,7 @@ Với một sợi dây lý tưởng, tổng chiều dài không đổi. Nếu m�
 
 [Máy Atwood]{.idx key="máy Atwood"} gồm hai vật nặng ở hai đầu một sợi dây vắt qua ròng rọc, như trên @fig:atwood-machine. George Atwood chế tạo nó vào những năm 1780 để làm chậm sự rơi tự do, sao cho một chiếc đồng hồ có thể đo được thời gian. Khi hai vật nặng gần bằng nhau, gia tốc chỉ là một phần nhỏ của $g$.
 
-::: figure fig:atwood-machine {fig=m1-03-atwood-machine interactive=atwood-machine width=1 alt="Left: a pulley with a string over it and two hanging masses of 1.0 and 1.2 kilograms, with acceleration arrows. Centre: the free-body diagrams of the two masses, each with the tension up and the weight down. Right: for three pairs of masses, the tension as a mark between the two weights."}
+::: figure fig:atwood-machine {fig=m1-03-atwood-machine interactive=atwood-machine width=1 alt="Bên trái: một ròng rọc có sợi dây vắt qua và hai vật nặng treo 1,0 và 1,2 kilôgam, với các mũi tên gia tốc. Ở giữa: giản đồ lực của hai vật nặng, mỗi vật có lực căng hướng lên và trọng lượng hướng xuống. Bên phải: với ba cặp vật nặng, lực căng là một dấu nằm giữa hai trọng lượng."}
 Máy Atwood. (a) Các vật nặng \qty{1.0}{kg} và \qty{1.2}{kg} trên một sợi dây vắt qua ròng rọc. (b) Các giản đồ lực: lực căng $F_T$ = \qty{10.70}{N} hướng lên trên mỗi vật, các trọng lượng $m_1g$ và $m_2g$ hướng xuống. (c) Với ba cặp vật nặng (\qty{1.0}{kg} đi với \qty{1.2}{kg}, \qty{2.0}{kg} và \qty{4.0}{kg}), lực căng luôn nằm giữa hai trọng lượng. Trong hình động, bạn chọn hai khối lượng.
 :::
 
@@ -86,7 +86,7 @@ Các vật nặng $m_1 = \qty{1.0}{kg}$ và $m_2 = \qty{1.2}{kg}$ treo trên m�
 Các giản đồ lực ở trên @fig:atwood-machine. Với $g = \const{g}$, @eq:atwood-a cho $a = (m_2 - m_1)g/(m_1 + m_2) = \qty{0.892}{m/s^2}$, và @eq:atwood-t cho $F_T = 2m_1m_2g/(m_1 + m_2) = \qty{10.70}{N}$. Giá trị này nằm giữa hai trọng lượng $m_1g$ và $m_2g = \qty{11.77}{N}$. Từ $d = \tfrac{1}{2}at^2$, các vật đi được $d = \qty{1.0}{m}$ trong $t = \sqrt{2d/a} = \qty{1.50}{s}$. Một lần rơi tự do \qty{1.0}{m} mất \qty{0.45}{s}. Cỗ máy làm chuyển động chậm đi hơn ba lần, và một chiếc đồng hồ bấm giây cầm tay có thể đo được thời gian.
 :::
 
-::: figure fig:atwood-a-vs-mass-ratio {fig=m1-03-atwood-a-vs-mass-ratio width=0.85 alt="Two curves against the mass ratio m2 over m1 from 1 to 10. The acceleration over g rises from 0 toward 1. The tension over m1 g rises from 1 toward 2. Dots mark the ratios 1.2, 2 and 4."}
+::: figure fig:atwood-a-vs-mass-ratio {fig=m1-03-atwood-a-vs-mass-ratio width=0.85 alt="Hai đường cong theo tỉ số khối lượng m2 chia cho m1, từ 1 đến 10. Gia tốc chia cho g tăng từ 0 tiến tới 1. Lực căng chia cho m1 g tăng từ 1 tiến tới 2. Các chấm đánh dấu các tỉ số 1,2; 2 và 4."}
 Gia tốc $a/g$ và lực căng $F_T/(m_1g)$ của máy Atwood theo tỉ số khối lượng $m_2/m_1$. Các chấm là ba cặp vật của @fig:atwood-machine.
 :::
 

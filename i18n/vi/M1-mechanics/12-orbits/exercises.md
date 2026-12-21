@@ -22,7 +22,7 @@ Ganymede, vệ tinh lớn nhất của Sao Mộc, chuyển động trên một q
 Sao Thủy đến gần Mặt Trời nhất ở $0{,}3075\ \mathrm{au}$ tại điểm cận nhật và ra xa nhất ở $0{,}4667\ \mathrm{au}$ tại điểm viễn nhật, như trên @fig:exr-mercury-apsides. Tìm (a) $a$ và $e$, (b) $b$ và $p$, (c) tỉ số $v_p/v_a$ của tốc độ tại hai điểm đó, và (d) chu kì của nó tính bằng ngày. Ở câu (d), dùng định luật III với $a$ thay cho $r$.
 :::
 
-::: figure fig:exr-mercury-apsides {fig=m1-12-exr-mercury-apsides width=0.5 alt="An ellipse that is close to a circle. The Sun sits on the long axis, to the right of the centre. Dashed lines along the axis mark the short distance r_p from the Sun to the right end and the long distance r_a from the Sun to the left end."}
+::: figure fig:exr-mercury-apsides {fig=m1-12-exr-mercury-apsides width=0.5 alt="Một elip gần như một đường tròn. Mặt Trời nằm trên trục dài, ở bên phải tâm. Các đường nét đứt dọc theo trục đánh dấu khoảng cách ngắn r_p từ Mặt Trời đến đầu bên phải và khoảng cách dài r_a từ Mặt Trời đến đầu bên trái."}
 Quỹ đạo của Sao Thủy trong @exr:mercury-apsides, vẽ đúng tỉ lệ. Mặt Trời $S$ ở một tiêu điểm, và $C$ là tâm của elip.
 :::
 
@@ -32,7 +32,7 @@ Quỹ đạo của Sao Thủy trong @exr:mercury-apsides, vẽ đúng tỉ lệ.
 Một vật chuyển động không chịu lực nào, với vận tốc không đổi $\mathbf{v}$, trên một đường thẳng cách điểm $O$ một khoảng $d$ (@fig:exr-free-body-areas). Các chấm $P_0$ đến $P_4$ là vị trí của nó sau những khoảng thời gian bằng nhau $\Delta t$. Chứng tỏ rằng các tam giác $OP_0P_1$, $OP_1P_2$, v.v. có diện tích bằng nhau, và tìm diện tích quét được trong mỗi giây. Chứng tỏ rằng kết quả của bạn khớp với @eq:areal-velocity.
 :::
 
-::: figure fig:exr-free-body-areas {fig=m1-12-exr-free-body-areas width=0.8 alt="A point O below a horizontal straight line. Five dots on the line, equally spaced, mark the body at equal steps of time, and an arrow v along the line shows its velocity. Lines join O to each dot; the four thin triangles between them are shaded in turn. A dashed line from O meets the line at a right angle and has the length d."}
+::: figure fig:exr-free-body-areas {fig=m1-12-exr-free-body-areas width=0.8 alt="Một điểm O ở dưới một đường thẳng nằm ngang. Năm chấm cách đều nhau trên đường thẳng đánh dấu vật ở những bước thời gian bằng nhau, và một mũi tên v dọc theo đường thẳng cho vận tốc của nó. Các đoạn thẳng nối O với mỗi chấm; bốn tam giác hẹp giữa chúng lần lượt được tô màu. Một đường nét đứt từ O gặp đường thẳng theo góc vuông và có độ dài d."}
 Một vật tự do và một điểm $O$ nằm ngoài đường đi của nó, cho @exr:free-body-areas. Các chấm cách nhau những khoảng thời gian bằng nhau.
 :::
 
@@ -50,7 +50,7 @@ Một sao chổi ở cách Mặt Trời $1{,}50\ \mathrm{au}$ và chuyển độ
 Một vật khối lượng $m$ trượt trên một mặt bàn nằm ngang nhẵn. Một lò xo có chiều dài tự nhiên bằng không nối nó với một điểm cố định $O$ trên mặt bàn, nên $\mathbf{F} = -k\mathbf{r}$. (a) Viết thế năng hiệu dụng, như vẽ trên @fig:exr-spring-orbit, và chứng tỏ rằng mọi quỹ đạo đều là quỹ đạo liên kết. (b) Tìm bán kính $r_c$ của quỹ đạo tròn ứng với một giá trị $L$ cho trước. (c) Tìm tần số góc $\omega_r$ của các dao động nhỏ theo phương bán kính quanh $r_c$, và so sánh nó với tốc độ góc $\dot\theta$ trên đường tròn. Tỉ số đó cho bạn biết gì về hình dạng của quỹ đạo?
 :::
 
-::: figure fig:exr-spring-orbit {fig=m1-12-exr-spring-orbit width=0.5 alt="A graph of energy against r. A dashed curve falls from the top near r = 0, a dashed parabola rises from zero, and their sum is a solid U-shaped well with its lowest point at r_c. A horizontal line E cuts the well at two points, r_1 and r_2."}
+::: figure fig:exr-spring-orbit {fig=m1-12-exr-spring-orbit width=0.5 alt="Đồ thị năng lượng theo r. Một đường cong nét đứt giảm từ phía trên gần r = 0, một parabol nét đứt tăng từ không, và tổng của chúng là một giếng liền hình chữ U có điểm thấp nhất tại r_c. Một đường nằm ngang E cắt giếng tại hai điểm, r_1 và r_2."}
 Thế năng hiệu dụng của một vật gắn với lò xo, cho @exr:spring-orbit. Các đường nét đứt là hàng rào $L^2/(2mr^2)$ và thế năng lò xo $\tfrac12 kr^2$. Một mức $E$ cắt giếng thế tại hai điểm quay lui.
 :::
 
@@ -68,7 +68,7 @@ Một trạm theo dõi cho biết vệ tinh ở vị trí $\mathbf{r} = (7000, 0
 Một tàu vũ trụ bay qua một hành tinh trên một hypebol với $e = 1{,}5$, như trên @fig:exr-hyperbola-turn. (a) Ở xa hành tinh, $r$ tiến ra vô cùng. Dùng @eq:orbit để tìm góc $\theta_\infty$ của các tiệm cận, đo từ điểm cận tâm. (b) Chứng tỏ rằng hành tinh làm hướng chuyển động quay một góc $\delta = 2\arcsin(1/e)$, và tìm $\delta$. (c) Tâm sai nào cho góc quay 90°?
 :::
 
-::: figure fig:exr-hyperbola-turn {fig=m1-12-exr-hyperbola-turn width=0.5 alt="One branch of a hyperbola that opens to the left and bends around a focus F inside it. Two dashed straight lines, the asymptotes, cross at a point to the right of F. The body comes in from the lower left along one asymptote and leaves toward the upper left along the other. An angle mark delta at the crossing shows how far the direction of motion turns."}
+::: figure fig:exr-hyperbola-turn {fig=m1-12-exr-hyperbola-turn width=0.5 alt="Một nhánh hypebol mở về bên trái và uốn quanh một tiêu điểm F nằm bên trong nó. Hai đường thẳng nét đứt, các tiệm cận, cắt nhau tại một điểm ở bên phải F. Vật đi vào từ phía dưới bên trái dọc theo một tiệm cận và đi ra về phía trên bên trái dọc theo tiệm cận kia. Một dấu góc delta tại giao điểm cho biết hướng chuyển động quay đi bao nhiêu."}
 Một lần bay qua trên hypebol với $e = 1{,}5$, cho @exr:hyperbola-turn. Hành tinh ở tiêu điểm $F$. Hướng chuyển động quay một góc $\delta$ bằng góc giữa hai tiệm cận.
 :::
 
@@ -76,7 +76,7 @@ Một lần bay qua trên hypebol với $e = 1{,}5$, cho @exr:hyperbola-turn. H�
 Một vật chuyển động trên một đường tròn bán kính $R$ đi qua tâm lực $O$, như trên @fig:exr-circle-through-centre. Đây là Mệnh đề 7 của Quyển 1 của *Principia*. (a) Dùng góc vuông tại $P$ để chứng tỏ rằng $r = 2R\cos\theta$, với $\theta$ đo từ đường kính $OD$. (b) Tìm lực xuyên tâm $F(r)$ bằng phương trình Binet cho một lực bất kì. (c) Tìm tốc độ theo $r$. Điều gì xảy ra khi vật đến gần $O$?
 :::
 
-::: figure fig:exr-circle-through-centre {fig=m1-12-exr-circle-through-centre width=0.5 alt="A circle that passes through the point O on its left. Its centre C and the far point D lie on the diameter through O. A body P on the upper part of the circle is joined to O by a line of length r, at the angle theta to the diameter; the line from P to D meets OP at a right angle."}
+::: figure fig:exr-circle-through-centre {fig=m1-12-exr-circle-through-centre width=0.5 alt="Một đường tròn đi qua điểm O ở bên trái của nó. Tâm C và điểm xa D nằm trên đường kính qua O. Một vật P ở phần trên của đường tròn được nối với O bằng một đoạn thẳng dài r, hợp với đường kính một góc theta; đoạn thẳng từ P đến D gặp OP theo góc vuông."}
 Một quỹ đạo tròn đi qua tâm lực, cho @exr:circle-through-centre. Góc tại $P$ trong tam giác $OPD$ là góc vuông, vì $OD$ là một đường kính.
 :::
 
@@ -90,7 +90,7 @@ Phobos, vệ tinh trong của Sao Hỏa, chuyển động trên một quỹ đ�
 Hai ngôi sao của một sao đôi chuyển động trên các đường tròn quanh khối tâm của chúng, như trên @fig:exr-binary-star. Chúng ta nhìn các quỹ đạo từ cạnh bên, và độ dịch Doppler của ánh sáng cho các tốc độ: $80\ \mathrm{km/s}$ với sao 1 và $120\ \mathrm{km/s}$ với sao 2. Chu kì là $4{,}00\ \mathrm{d}$. (a) Tìm bán kính của hai đường tròn và khoảng cách giữa hai sao. (b) Tìm tổng khối lượng theo đơn vị khối lượng Mặt Trời. (c) Tìm khối lượng của mỗi sao. Sao nào nặng hơn?
 :::
 
-::: figure fig:exr-binary-star {fig=m1-12-exr-binary-star width=0.5 alt="Two circles around a common centre C, a smaller one and a larger one. A large dot, star 1, sits on the small circle and a smaller dot, star 2, on the large circle, on the opposite side of C along one straight line. Arrows at the stars show their velocities, in opposite directions, the one of star 2 longer."}
+::: figure fig:exr-binary-star {fig=m1-12-exr-binary-star width=0.5 alt="Hai đường tròn quanh một tâm chung C, một đường tròn nhỏ hơn và một đường tròn lớn hơn. Một chấm lớn, sao 1, nằm trên đường tròn nhỏ và một chấm nhỏ hơn, sao 2, nằm trên đường tròn lớn, ở phía đối diện qua C trên cùng một đường thẳng. Các mũi tên tại hai sao cho vận tốc của chúng, ngược chiều nhau, mũi tên của sao 2 dài hơn."}
 Sao đôi của @exr:binary-speeds, nhìn từ trên xuống, theo đúng tỉ lệ. Hai sao luôn ở hai phía đối nhau của khối tâm $C$, trên một đường thẳng qua nó, và quay với cùng một chu kì.
 :::
 

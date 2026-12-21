@@ -54,7 +54,7 @@ Vậy $a_x = \qty{-5.0}{m/s^2}$. Thành phần $x$ của định luật 2 cho $-
 Kiểm tra: lực ma sát bằng một nửa trọng lượng. Một lốp xe tốt trên mặt nhựa đường khô có thể cho lực ma sát khoảng 0,8 lần trọng lượng (Chương 4), nên lần hãm phanh này mạnh nhưng chưa phải là phanh khẩn cấp.
 :::
 
-::: figure fig:car-braking-fbd {fig=m1-03-car-braking-fbd width=1 alt="Left: a car on a road moves to the right with velocity arrow v and acceleration arrow a to the left. Right: a dot for the car with three force arrows: the weight down, the normal force of the road up with the same length, and the friction of the road to the left."}
+::: figure fig:car-braking-fbd {fig=m1-03-car-braking-fbd width=1 alt="Bên trái: một ô tô trên đường chuyển động sang phải, với mũi tên vận tốc v và mũi tên gia tốc a hướng sang trái. Bên phải: một chấm biểu diễn ô tô với ba mũi tên lực: trọng lượng hướng xuống, phản lực pháp tuyến của mặt đường hướng lên với cùng độ dài, và lực ma sát của mặt đường hướng sang trái."}
 Một ô tô hãm phanh. (a) Ô tô chuyển động sang phải và gia tốc của nó hướng sang trái. (b) Giản đồ lực: trọng lượng $\mathbf{F}_g$ = \qty{11.8}{kN}, phản lực pháp tuyến $\mathbf{F}_N$ = \qty{11.8}{kN} và lực ma sát $\mathbf{F}_f$ = \qty{6.0}{kN}. Hợp lực là lực ma sát, và nó cùng hướng với $\mathbf{a}$, không cùng hướng với $\mathbf{v}$.
 :::
 
@@ -66,7 +66,7 @@ $$ F_N - mg = ma_y, \qquad F_N = m(g + a_y). $$
 Vậy $F_N = m(g + a_y) = \qty{679}{N}$, và cân chỉ $F_N/g = \qty{69.2}{kg}$, nhiều hơn 15 phần trăm so với khi đứng yên. Khi thang máy chậm dần ở gần đỉnh, $a_y$ âm và cân chỉ ít hơn \qty{60}{kg}. Trong một thang máy rơi tự do, $a_y = -g$ và cân chỉ số không. Ở trường phổ thông bạn đã gặp kết quả này như một quy tắc (S14); ở đây nó suy ra từ giản đồ lực.
 :::
 
-::: figure fig:lift-scale-fbd {fig=m1-03-lift-scale-fbd width=0.8 alt="Left: a person on a scale in a lift, with an acceleration arrow up. Right: the free-body diagram of the person: the weight of 589 newtons down and a longer normal force of 679 newtons up."}
+::: figure fig:lift-scale-fbd {fig=m1-03-lift-scale-fbd width=0.8 alt="Bên trái: một người đứng trên cái cân trong thang máy, với một mũi tên gia tốc hướng lên. Bên phải: giản đồ lực của người: trọng lượng 589 niutơn hướng xuống và phản lực pháp tuyến dài hơn, 679 niutơn, hướng lên."}
 Cái cân trong một thang máy đang đi lên nhanh dần. (a) Người, cái cân và thang máy. (b) Giản đồ lực của người: trọng lượng $\mathbf{F}_g$ = \qty{589}{N} hướng xuống và phản lực pháp tuyến $\mathbf{F}_N$ = \qty{679}{N} hướng lên. Hiệu của chúng, \qty{90}{N}, gây ra gia tốc \qty{1.5}{m/s^2}.
 :::
 
@@ -103,7 +103,7 @@ Phép thử định luật là một loạt phép đo $a$ theo $F$ với một k
 - **Tốc độ gần tốc độ ánh sáng.** Động lượng của một vật là $\gamma m\mathbf{v}$ với $\gamma = 1/\sqrt{1 - v^2/c^2}$, và lực là tốc độ biến đổi của động lượng này. Ở một phần mười tốc độ ánh sáng, $\gamma = 1{,}005$. Khi đó $m\mathbf{a}$ lệch khỏi lực 0,5 phần trăm với lực vuông góc với chuyển động và 1,5 phần trăm với lực dọc theo chuyển động, như @fig:relativity-error cho thấy. Với một ô tô chạy \qty{30}{m/s}, sai số khoảng 1 phần $10^{14}$. Nhóm tập R nghiên cứu các vật chuyển động nhanh.
 - **Nguyên tử.** Một êlectron trong nguyên tử không có quỹ đạo $x(t)$ nào để ta đặt vào @eq:equation-of-motion. Chuyển động của nó tuân theo [cơ học lượng tử]{.idx} (tập Q1). Với một vật lớn, độ trải của vị trí lượng tử rất nhỏ, và vị trí trung bình tuân theo định luật Newton với độ chính xác cao (tập Q1).
 
-::: figure fig:relativity-error {fig=m1-03-relativity-error width=0.9 alt="Log-log plot of the relative error of F equals m a against the speed as a fraction of the speed of light, from ten to the minus eight to 0.9. Two straight lines rise with slope 2 and bend up near the speed of light. Marks show a car, a satellite in low orbit and the Earth on its orbit."}
+::: figure fig:relativity-error {fig=m1-03-relativity-error width=0.9 alt="Đồ thị log-log của sai số tương đối của F bằng m a theo tốc độ tính bằng phần của tốc độ ánh sáng, từ mười mũ trừ tám đến 0,9. Hai đường thẳng đi lên với hệ số góc 2 và cong lên gần tốc độ ánh sáng. Các dấu đánh dấu một ô tô, một vệ tinh trên quỹ đạo thấp và Trái Đất trên quỹ đạo của nó."}
 Sai số tương đối của $\mathbf{F}_\text{net} = m\mathbf{a}$ theo tốc độ $v/c$. Với lực vuông góc với chuyển động, sai số là $\gamma - 1$, và với lực dọc theo chuyển động, sai số là $\gamma^3 - 1$. Ở tốc độ thấp, cả hai tăng theo $v^2/c^2$. Một ô tô chạy \qty{30}{m/s}, một vệ tinh bay \qty{7.7}{km/s} và Trái Đất trên quỹ đạo với \qty{30}{km/s} đều ở rất xa dưới sai số của mọi phép đo trong tập này.
 :::
 
