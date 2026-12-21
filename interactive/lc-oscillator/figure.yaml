@@ -1,0 +1,62 @@
+# E1, chapter 11, fig:lac-lc-cycle. The reader moves the time t through one period T of an ideal LC circuit, beside a
+# mass on a spring. The charge on the top plate is q = q0 cos(2 pi t/T) and the current is I = dq/dt; the mass moves as
+# the charge does. The figure gives q, I and the two shares of the energy, which add to one. The still program is
+# figs/E1/e1-11-lc-cycle.py, which draws t = 0, T/4, T/2 and 3T/4; the start value t = 0 is its first panel.
+inputs:
+  - key: t
+    label:
+      en: "Time in periods, <var>t</var>/<var>T</var>"
+      vi: "Thời gian tính theo chu kì, <var>t</var>/<var>T</var>"
+    min: 0
+    max: 1
+    step: 0.01
+    start: 0
+readout:
+  - key: q
+    label: "<var>q</var>/<var>q</var><sub>0</sub>"
+    unit: ""
+    digits: 2
+  - key: I
+    label: "<var>I</var>/(<var>ω</var><sub>0</sub><var>q</var><sub>0</sub>)"
+    unit: ""
+    digits: 2
+  - key: UE
+    label:
+      en: "Share in the capacitor, <var>U</var><sub>E</sub>/<var>U</var>"
+      vi: "Phần trong tụ điện, <var>U</var><sub>E</sub>/<var>U</var>"
+    unit: ""
+    digits: 2
+  - key: UB
+    label:
+      en: "Share in the coil, <var>U</var><sub>B</sub>/<var>U</var>"
+      vi: "Phần trong cuộn dây, <var>U</var><sub>B</sub>/<var>U</var>"
+    unit: ""
+    digits: 2
+say:
+  full:
+    en: "The capacitor holds all the energy, and there is no current. The mass is at rest at the end of its swing."
+    vi: "Tụ điện giữ toàn bộ năng lượng, và không có dòng điện. Vật đứng yên ở đầu mút của dao động."
+  empty:
+    en: "The capacitor is empty, and all the energy is in the coil. The current is largest, and the mass passes the middle at its top speed."
+    vi: "Tụ điện không còn điện tích, và toàn bộ năng lượng nằm trong cuộn dây. Dòng điện lớn nhất, và vật đi qua điểm giữa với tốc độ lớn nhất."
+  discharging:
+    en: "The capacitor discharges through the coil, and its energy goes into the field of the coil. The share of the energy in the capacitor is {UE}."
+    vi: "Tụ điện phóng điện qua cuộn dây, và năng lượng của nó chuyển vào từ trường của cuộn dây. Phần năng lượng trong tụ điện là {UE}."
+  charging:
+    en: "The current of the coil charges the capacitor the other way, and the energy goes back from the coil to the capacitor. The share of the energy in the capacitor is {UE}."
+    vi: "Dòng điện của cuộn dây nạp điện cho tụ điện theo chiều ngược lại, và năng lượng chuyển từ cuộn dây về tụ điện. Phần năng lượng trong tụ điện là {UE}."
+# The four panels of the still picture: at t = 0 and T/2 all the energy is in the capacitor, at T/4 and 3T/4 all of it
+# is in the coil, and the current at T/4 flows out of the top plate (I < 0).
+checks:
+  - in: {t: 0}
+    out: {q: 1, I: 0, UE: 1, UB: 0, say: full}
+  - in: {t: 0.25}
+    out: {q: 0, I: -1, UE: 0, UB: 1, say: empty}
+  - in: {t: 0.5}
+    out: {q: -1, I: 0, say: full}
+  - in: {t: 0.75}
+    out: {q: 0, I: 1, say: empty}
+  - in: {t: 0.1}
+    out: {q: 0.8090169943749475, I: -0.5877852522924731, UE: 0.6545084971874737, say: discharging}
+  - in: {t: 0.4}
+    out: {say: charging}

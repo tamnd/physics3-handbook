@@ -1,0 +1,69 @@
+# E1, chapter 11, fig:lac-phasors. (a) The reader turns a phasor by wt; its shadow on the real axis is the signal. (b)
+# The reader sets the frequency f of the source of the series circuit of ex:lac-driven: V0 = 1.0 V, R = 10 ohm,
+# L = 10 mH, C = 1.0 uF (figs/E1/_e1_11_ac.py). The figure gives the reactances, the impedance, the lag of the current,
+# the amplitude of the current and the voltages of the three parts. The still program is figs/E1/e1-11-phasors.py; at
+# the start values, wt = 30 degrees and 2.00 kHz, the figure is the still picture.
+inputs:
+  - key: wt
+    label:
+      en: "Turn of the phasor in (a), <var>ωt</var> (°)"
+      vi: "Góc quay của phasor ở (a), <var>ωt</var> (°)"
+    min: 0
+    max: 360
+    step: 1
+    start: 30
+  - key: f
+    label:
+      en: "Frequency of the source in (b), <var>f</var> (kHz)"
+      vi: "Tần số của nguồn ở (b), <var>f</var> (kHz)"
+    min: 0.5
+    max: 4
+    step: 0.01
+    start: 2
+readout:
+  - key: XL
+    label: "<var>X</var><sub><var>L</var></sub>"
+    unit: "Ω"
+    digits: 1
+  - key: XC
+    label: "<var>X</var><sub><var>C</var></sub>"
+    unit: "Ω"
+    digits: 1
+  - key: Z
+    label: "|<var>Z</var>|"
+    unit: "Ω"
+    digits: 1
+  - key: phi
+    label: "<var>φ</var>"
+    unit: "°"
+    digits: 1
+  - key: I0
+    label: "<var>I</var><sub>0</sub>"
+    unit: "mA"
+    digits: 1
+  - key: VR
+    label: "<var>V</var><sub><var>R</var></sub>"
+    unit: "V"
+    digits: 3
+  - key: VL
+    label: "<var>V</var><sub><var>L</var></sub>"
+    unit: "V"
+    digits: 2
+  - key: VC
+    label: "<var>V</var><sub><var>C</var></sub>"
+    unit: "V"
+    digits: 2
+say:
+  lag:
+    en: "Above the resonance the coil wins: the source is ahead of the current by {phi}°, so the current lags. The phasors of the three voltages add, tip to tail, to the phasor of the source, of length 1.0 V."
+    vi: "Ở trên tần số cộng hưởng, cuộn dây chiếm ưu thế: nguồn sớm pha hơn dòng điện {phi}°, nên dòng điện trễ pha. Các phasor của ba điện áp cộng lại, nối đuôi nhau, thành phasor của nguồn, có độ dài 1,0 V."
+  lead:
+    en: "Below the resonance the capacitor wins: the angle is {phi}°, so the current leads the source. The phasors of the three voltages add, tip to tail, to the phasor of the source, of length 1.0 V."
+    vi: "Ở dưới tần số cộng hưởng, tụ điện chiếm ưu thế: góc bằng {phi}°, nên dòng điện sớm pha hơn nguồn. Các phasor của ba điện áp cộng lại, nối đuôi nhau, thành phasor của nguồn, có độ dài 1,0 V."
+# The numbers of ex:lac-driven at 2.00 kHz: X_L = 125.7 ohm, X_C = 79.6 ohm, |Z| = 47.2 ohm, phi = 77.8 degrees,
+# I0 = 21.2 mA, V_R = 0.212 V, V_L = 2.66 V and V_C = 1.69 V.
+checks:
+  - in: {wt: 30, f: 2}
+    out: {XL: 125.66370614359172, XC: 79.57747154594767, Z: 47.158679152294795, phi: 77.75748281334701, I0: 21.205004422846287, VR: 0.21205004422846285, VL: 2.6646994445661183, VC: 1.6874406360907448, say: lag}
+  - in: {wt: 0, f: 1}
+    out: {phi: -84.07294186830961, say: lead}

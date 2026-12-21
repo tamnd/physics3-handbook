@@ -1,0 +1,53 @@
+# E1, chapter 9, fig:mmt-curie-temp. The reader sets the temperature T and the Curie temperature T_C of a material.
+# The figure gives T/T_C and the magnetization at saturation as a fraction of its value at zero temperature, from the
+# mean-field model of the still program, figs/E1/e1-09-curie-temp.py. At the start values, room temperature (293 K)
+# and the Curie temperature of iron (1043 K), the picture is the still picture.
+inputs:
+  - key: T
+    label:
+      en: "Temperature, <var>T</var>"
+      vi: "Nhiệt độ, <var>T</var>"
+    min: 0
+    max: 1500
+    step: 1
+    start: 293
+  - key: Tc
+    label:
+      en: "Curie temperature, <var>T</var><sub>C</sub>"
+      vi: "Nhiệt độ Curie, <var>T</var><sub>C</sub>"
+    min: 200
+    max: 1500
+    step: 1
+    start: 1043
+readout:
+  - key: t
+    label: "<var>T</var>/<var>T</var><sub>C</sub>"
+    unit: ""
+    digits: 3
+  - key: s
+    label: "<var>M</var>/<var>M</var><sub>0</sub>"
+    unit: ""
+    digits: 3
+say:
+  ferro:
+    en: "At {T} K the material is below its Curie temperature, {Tc} K, so it is a ferromagnet. In the model its magnetization at saturation is {s} of the value at zero temperature."
+    vi: "Ở {T} K vật liệu ở dưới nhiệt độ Curie của nó, {Tc} K, nên nó là chất sắt từ. Trong mô hình, độ từ hoá bão hoà của nó bằng {s} lần giá trị ở nhiệt độ không."
+  para:
+    en: "At {T} K the material is at or above its Curie temperature, {Tc} K. It is a paramagnet, and it has no magnetization without a field."
+    vi: "Ở {T} K vật liệu ở tại hoặc trên nhiệt độ Curie của nó, {Tc} K. Nó là chất thuận từ, và nó không có độ từ hoá khi không có từ trường."
+# The table of the section: cobalt 1388 K, iron 1043 K, nickel 627 K and gadolinium 292 K; gadolinium is not a
+# ferromagnet at room temperature, 293 K, and iron at 293 K keeps 0.998 of M_0. The asserts of the still: s is above
+# 0.999 near zero temperature and above 0.95 at T = T_C/2, and s solves s = tanh(s/t).
+checks:
+  - in: {T: 293, Tc: 1043}
+    out: {t: 0.2809204218600192, s: 0.9983639613173606, say: ferro}
+  - in: {T: 293, Tc: 292}
+    out: {s: 0, say: para}
+  - in: {T: 291, Tc: 292}
+    out: {say: ferro}
+  - in: {T: 500, Tc: 1000}
+    out: {t: 0.5, s: 0.9575040240772688, say: ferro}
+  - in: {T: 1043, Tc: 1043}
+    out: {t: 1, s: 0, say: para}
+  - in: {T: 0, Tc: 1043}
+    out: {s: 1, say: ferro}

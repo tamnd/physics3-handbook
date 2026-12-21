@@ -1,0 +1,56 @@
+# E1, chapter 10, fig:far-magnet-coil. The reader sets the place z of the magnet of the lab (0.80 A m^2) on the axis of
+# a coil of 100 turns and radius 1.0 cm, and its speed v along the axis. The figure gives the flux linkage and the emf,
+# with the model of fig:far-coil-pulse (dipole_loop_flux of figs/E1/_e1_10.py). The still program is
+# figs/E1/e1-10-magnet-coil.py. At the start values the magnet is to the left and moves toward the coil, panel (a) of
+# the still picture: the needle swings to the right. v = 0 gives panel (b), and z > 0 with v > 0 gives panel (c).
+inputs:
+  - key: z
+    label:
+      en: "Place of the magnet, <var>z</var> (cm)"
+      vi: "Vị trí của nam châm, <var>z</var> (cm)"
+    min: -6
+    max: 6
+    step: 0.1
+    start: -1.5
+  - key: v
+    label:
+      en: "Speed of the magnet, <var>v</var> (m/s)"
+      vi: "Tốc độ của nam châm, <var>v</var> (m/s)"
+    min: -1
+    max: 1
+    step: 0.05
+    start: 1
+readout:
+  - key: NPhi
+    label: "<var>N</var>Φ<sub><var>B</var></sub>"
+    unit: "mWb"
+    digits: 2
+  - key: emf
+    label: "ℰ"
+    unit: "V"
+    digits: 3
+say:
+  toward:
+    en: "The magnet moves toward the middle of the coil, so the flux linkage grows. The emf is {emf} V, and the needle swings to the right."
+    vi: "Nam châm chuyển động lại gần giữa cuộn dây, nên từ thông qua cuộn dây tăng. Suất điện động bằng {emf} V, và kim lệch sang phải."
+  away:
+    en: "The magnet moves away from the middle of the coil, so the flux linkage falls. The emf is {emf} V, and the needle swings to the left."
+    vi: "Nam châm chuyển động ra xa giữa cuộn dây, nên từ thông qua cuộn dây giảm. Suất điện động bằng {emf} V, và kim lệch sang trái."
+  middle:
+    en: "The magnet passes the middle of the coil. The flux linkage is largest, {NPhi} mWb, and for an instant it does not change: the emf is zero."
+    vi: "Nam châm đi qua giữa cuộn dây. Từ thông qua cuộn dây lớn nhất, {NPhi} mWb, và trong một khoảnh khắc nó không đổi: suất điện động bằng không."
+  rest:
+    en: "The magnet is at rest. The flux linkage is {NPhi} mWb, but it does not change, so there is no emf and the needle stays at zero."
+    vi: "Nam châm đứng yên. Từ thông qua cuộn dây bằng {NPhi} mWb, nhưng nó không đổi, nên không có suất điện động và kim đứng ở số không."
+# The numbers of fig:far-coil-pulse: the flux linkage peaks at 5.0 mWb in the middle of the coil, and at 1.0 m/s the
+# emf has peaks of 0.43 V at z = -a/2 and +a/2, which the magnet passes 5 ms before and after the middle. Their signs
+# are those of the text: negative while the magnet comes near, positive as it leaves.
+checks:
+  - in: {z: 0, v: 1}
+    out: {NPhi: 5.02654824508, emf: 0, say: middle}
+  - in: {z: -0.5, v: 1}
+    out: {NPhi: 3.5967051418179694, emf: -0.43160461701815633, say: toward}
+  - in: {z: 0.5, v: 1}
+    out: {emf: 0.43160461701815633, say: away}
+  - in: {z: -1.5, v: 0}
+    out: {emf: 0, say: rest}
