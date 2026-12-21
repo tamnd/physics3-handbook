@@ -16,6 +16,8 @@ conventions:
   - An oscillating quantity is the real part of a complex quantity with exp(i omega t). The text writes i for the square root of -1.
   - The d of a derivative or an integral is upright, and a dot is a derivative by time.
   - Numbers use SI units with a space between the number and the unit. A constant comes from constants.yaml.
+  - A result is a value, an uncertainty and a unit, and the text says which uncertainty a number is: a standard uncertainty, a combined standard uncertainty, or an expanded uncertainty with its coverage factor k and coverage probability p (F2).
+  - The words of measurement are those of the VIM and the GUM. An error is a difference from the true value, which is not known; an uncertainty is a number that can be stated. Type A and Type B name two ways to evaluate an uncertainty, random and systematic two kinds of error (F2).
 
 symbols:
   # F3 Mathematical Methods for Physics I
@@ -265,3 +267,355 @@ symbols:
     concept: harmonic-amplitude
     volume: F3/14-fourier-series
     local: false
+  # F2 Measurement and Uncertainty
+  # The source is the notation table of docs/plan/volumes/F2.md. Every F2 entry is local: to the volume (volume: F2)
+  # or to one chapter, so that the meanings of the letters in F3 stay as they are. In F2, T is a period, h the Planck
+  # constant, U an expanded uncertainty, k a coverage factor, p a coverage probability and sigma a standard deviation.
+  - latex: 'Y'
+    macro: ""
+    meaning: output quantity; measurand
+    concept: output-quantity
+    volume: F2
+    local: true
+  - latex: 'X_i'
+    macro: ""
+    meaning: input quantity
+    concept: input-quantity
+    volume: F2
+    local: true
+  - latex: 'y'
+    macro: ""
+    meaning: estimate of the output quantity
+    concept: output-quantity
+    volume: F2
+    local: true
+  - latex: 'x_i'
+    macro: ""
+    meaning: estimate of an input quantity
+    concept: input-quantity
+    volume: F2
+    local: true
+  - latex: 'f'
+    macro: ""
+    meaning: measurement model
+    concept: measurement-model
+    volume: F2
+    local: true
+  - latex: 'u'
+    macro: ""
+    meaning: standard uncertainty
+    concept: standard-uncertainty
+    volume: F2
+    local: true
+  - latex: 'u_\mathrm{r}'
+    macro: ""
+    meaning: relative standard uncertainty
+    concept: relative-standard-uncertainty
+    volume: F2
+    local: true
+  - latex: 'u_\mathrm{c}'
+    macro: ""
+    meaning: combined standard uncertainty
+    concept: combined-standard-uncertainty
+    volume: F2
+    local: true
+  - latex: 'c_i'
+    macro: ""
+    meaning: sensitivity coefficient
+    concept: sensitivity-coefficient
+    volume: F2
+    local: true
+  - latex: 'u_i'
+    macro: ""
+    meaning: uncertainty contribution
+    concept: uncertainty-contribution
+    volume: F2
+    local: true
+  - latex: 'r'
+    macro: ""
+    meaning: correlation coefficient
+    concept: ""
+    volume: F2
+    local: true
+  - latex: '\mathsf{V}'
+    macro: ""
+    meaning: uncertainty matrix
+    concept: covariance-matrix-of-estimates
+    volume: F2
+    local: true
+  - latex: 'U'
+    macro: ""
+    meaning: expanded uncertainty
+    concept: expanded-uncertainty
+    volume: F2
+    local: true
+  - latex: 'k'
+    macro: ""
+    meaning: coverage factor
+    concept: coverage-factor
+    volume: F2
+    local: true
+  - latex: 'p'
+    macro: ""
+    meaning: coverage probability
+    concept: coverage-probability
+    volume: F2
+    local: true
+  - latex: 'a'
+    macro: ""
+    meaning: half-width of a distribution
+    concept: rectangular-distribution
+    volume: F2
+    local: true
+  - latex: '\delta x'
+    macro: ""
+    meaning: resolution
+    concept: instrument-resolution
+    volume: F2
+    local: true
+  - latex: 'q_k'
+    macro: ""
+    meaning: reading
+    concept: ""
+    volume: F2
+    local: true
+  - latex: 'n'
+    macro: ""
+    meaning: number of readings
+    concept: ""
+    volume: F2
+    local: true
+  - latex: '\bar{q}'
+    macro: ""
+    meaning: mean of the readings
+    concept: ""
+    volume: F2
+    local: true
+  - latex: 's'
+    macro: ""
+    meaning: experimental standard deviation
+    concept: experimental-standard-deviation
+    volume: F2
+    local: true
+  - latex: '\nu'
+    macro: ""
+    meaning: degrees of freedom
+    concept: ""
+    volume: F2
+    local: true
+  - latex: '\nu_\mathrm{eff}'
+    macro: ""
+    meaning: effective degrees of freedom
+    concept: effective-degrees-of-freedom
+    volume: F2
+    local: true
+  - latex: '\mu'
+    macro: ""
+    meaning: mean of a probability distribution
+    concept: ""
+    volume: F2
+    local: true
+  - latex: '\sigma'
+    macro: ""
+    meaning: standard deviation of a probability distribution
+    concept: ""
+    volume: F2
+    local: true
+  - latex: '\varphi'
+    macro: ""
+    meaning: probability density
+    concept: ""
+    volume: F2
+    local: true
+  - latex: 'P'
+    macro: ""
+    meaning: probability
+    concept: ""
+    volume: F2
+    local: true
+  - latex: 'N'
+    macro: ""
+    meaning: number of counts
+    concept: counting-statistics
+    volume: F2
+    local: true
+  - latex: 'N'
+    macro: ""
+    meaning: number of input quantities
+    concept: input-quantity
+    volume: F2/05-uncertainty-budget
+    local: true
+  - latex: '\bar{x}_\mathrm{w}'
+    macro: ""
+    meaning: weighted mean
+    concept: weighted-mean
+    volume: F2
+    local: true
+  - latex: 'w_i'
+    macro: ""
+    meaning: weight
+    concept: weighted-mean
+    volume: F2
+    local: true
+  - latex: 'R_\mathrm{B}'
+    macro: ""
+    meaning: Birge ratio
+    concept: birge-ratio
+    volume: F2
+    local: true
+  - latex: '\chi^2'
+    macro: ""
+    meaning: chi-square sum
+    concept: ""
+    volume: F2
+    local: true
+  - latex: 'A'
+    macro: ""
+    meaning: intercept of a straight line
+    concept: weighted-least-squares-fit
+    volume: F2/09-straight-line-fit
+    local: true
+  - latex: 'B'
+    macro: ""
+    meaning: slope of a straight line
+    concept: weighted-least-squares-fit
+    volume: F2/09-straight-line-fit
+    local: true
+  - latex: 'A'
+    macro: ""
+    meaning: intercept of a straight line
+    concept: weighted-least-squares-fit
+    volume: F2/10-goodness-of-fit
+    local: true
+  - latex: 'B'
+    macro: ""
+    meaning: slope of a straight line
+    concept: weighted-least-squares-fit
+    volume: F2/10-goodness-of-fit
+    local: true
+  - latex: '\nu'
+    macro: ""
+    meaning: frequency
+    concept: ""
+    volume: F2/09-straight-line-fit
+    local: true
+  - latex: 'M'
+    macro: ""
+    meaning: number of Monte Carlo trials
+    concept: monte-carlo-propagation
+    volume: F2
+    local: true
+  - latex: 'g'
+    macro: ""
+    meaning: acceleration of free fall
+    concept: ""
+    volume: F2
+    local: true
+  - latex: '\gamma'
+    macro: ""
+    meaning: normal gravity
+    concept: ""
+    volume: F2
+    local: true
+  - latex: '\phi'
+    macro: ""
+    meaning: latitude
+    concept: ""
+    volume: F2
+    local: true
+  - latex: 'T'
+    macro: ""
+    meaning: period
+    concept: ""
+    volume: F2
+    local: true
+  - latex: 'L'
+    macro: ""
+    meaning: length of a pendulum
+    concept: ""
+    volume: F2
+    local: true
+  - latex: '\theta_0'
+    macro: ""
+    meaning: amplitude of a pendulum
+    concept: ""
+    volume: F2
+    local: true
+  - latex: 't'
+    macro: ""
+    meaning: time
+    concept: ""
+    volume: F2
+    local: true
+  - latex: 'H'
+    macro: ""
+    meaning: height
+    concept: ""
+    volume: F2
+    local: true
+  - latex: 'd'
+    macro: ""
+    meaning: distance
+    concept: ""
+    volume: F2/06-propagation
+    local: true
+  - latex: '\theta'
+    macro: ""
+    meaning: angle of sight
+    concept: ""
+    volume: F2/06-propagation
+    local: true
+  - latex: 'm'
+    macro: ""
+    meaning: mass
+    concept: ""
+    volume: F2
+    local: true
+  - latex: 'D'
+    macro: ""
+    meaning: diameter
+    concept: ""
+    volume: F2
+    local: true
+  - latex: '\rho'
+    macro: ""
+    meaning: density
+    concept: ""
+    volume: F2
+    local: true
+  - latex: 'R'
+    macro: ""
+    meaning: count rate
+    concept: ""
+    volume: F2
+    local: true
+  - latex: 'L_p'
+    macro: ""
+    meaning: sound pressure level
+    concept: ""
+    volume: F2/10-goodness-of-fit
+    local: true
+  - latex: '\tau'
+    macro: ""
+    meaning: decay time
+    concept: ""
+    volume: F2/10-goodness-of-fit
+    local: true
+  - latex: 'h'
+    macro: ""
+    meaning: Planck constant
+    concept: si-defining-constant
+    volume: F2
+    local: true
+  - latex: 'G'
+    macro: ""
+    meaning: Newtonian constant of gravitation
+    concept: ""
+    volume: F2
+    local: true
+  - latex: '\tau_\mathrm{n}'
+    macro: ""
+    meaning: mean lifetime of the neutron
+    concept: ""
+    volume: F2
+    local: true
