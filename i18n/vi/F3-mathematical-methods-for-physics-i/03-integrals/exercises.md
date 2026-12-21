@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F3-mathematical-methods-for-physics-i/03-integrals/exercises.md
-source_hash: "741780f7"
+source_hash: "e408916f"
 translator: agent
 reviewed_by: ""
 ---
@@ -58,6 +58,18 @@ Một tấm tích điện rộng nhìn từ cạnh, được cắt thành các d
 Sợi dây của @ex:itg-line-field mang \qty{5.0}{nC/m}. Tìm hiệu điện thế giữa các điểm cách nó \qty{1.0}{cm} và \qty{10}{cm}, với @eq:itg-line-potential. Điểm nào có điện thế cao hơn?
 :::
 
+::: exercise exr:itg-rod-gravity {level=2 kind=derivation}
+Một thanh mảnh đồng chất có khối lượng $M$ và chiều dài $L$ nằm trên trục $x$ từ $x = d$ đến $x = d + L$, và một vật nhỏ có khối lượng $m$ nằm ở gốc tọa độ (@fig:itg-exr-rod-gravity). (a) Viết lực hút của phần tử $\mathrm{d}x$ của thanh lên vật, và chứng tỏ rằng cả thanh hút với lực $F = GmM/\bigl(d(d + L)\bigr)$. (b) Chứng tỏ rằng $F$ tiến tới lực hút của một chất điểm khi $d$ lớn hơn nhiều so với $L$. (c) Với $L = d$, so sánh $F$ với lực hút của một chất điểm $M$ đặt ở giữa thanh. Lực nào mạnh hơn, và tại sao?
+:::
+
+::: figure fig:itg-exr-rod-gravity {fig=f3-03-exr-rod-gravity width=0.7}
+Một vật nhỏ ở gốc tọa độ và một thanh mảnh từ $d$ đến $d + L$ trên cùng một đường thẳng, với một phần tử $\mathrm{d}x$ ở $x$.
+:::
+
+::: exercise exr:itg-gas-work {level=1 kind=computation}
+Một chất khí trong một xilanh giãn nở chậm ở nhiệt độ không đổi, sao cho $pV$ giữ nguyên. Nó bắt đầu ở $V_1 = \qty{1.00}{L}$ và $p_1 = \const{atm}$ và kết thúc ở $V_2 = 2V_1$. (a) Viết công do chất khí thực hiện, $\int_{V_1}^{V_2} p\,\mathrm{d}V$, và tìm nó. (b) Tại sao nó nhỏ hơn $p_1(V_2 - V_1)$?
+:::
+
 ## Hàm Gauss và máy tính
 
 ::: exercise exr:itg-resistors {level=2 kind=computation}
@@ -66,6 +78,14 @@ Một cái máy làm ra các điện trở với giá trị trung bình \qty{100
 
 ::: exercise exr:itg-helium {level=1 kind=computation}
 Tìm tốc độ có xác suất lớn nhất của các nguyên tử heli, có khối lượng mol \qty{4.002602}{g/mol}, ở \qty{300}{K}. So sánh với nitơ của @ex:itg-nitrogen, và cho tỉ số từ hai khối lượng mol, không cần dữ liệu nào khác.
+:::
+
+::: exercise exr:itg-mean-deviation {level=2 kind=derivation}
+Giá trị trung bình của $\lvert x - \mu \rvert$ trên một phân bố chuẩn là khoảng cách trung bình từ một số đọc đến giá trị trung bình. (a) Dùng tính đối xứng của @eq:itg-normal để viết nó thành hai lần một tích phân từ $\mu$ đến vô cùng. (b) Tìm tích phân đó bằng phép đổi biến $u = (x - \mu)^2$, và chứng tỏ rằng khoảng cách trung bình là $\sigma\sqrt{2/\pi}$. (c) Một bộ số đọc có khoảng cách trung bình đến giá trị trung bình của nó là \qty{0.040}{s}. Ước lượng $\sigma$.
+:::
+
+::: exercise exr:itg-rope {level=2 kind=context}
+Tải trọng làm đứt của một lô dây leo núi tuân theo một phân bố chuẩn với giá trị trung bình \qty{12.0}{kN} và độ lệch chuẩn \qty{0.80}{kN}. Một cú rơi đặt lên dây một tải \qty{9.6}{kN}. Bao nhiêu phần dây bị đứt? Tại sao câu trả lời không phải là 0,27 phần trăm diện tích nằm ngoài ba độ lệch chuẩn?
 :::
 
 ::: exercise exr:itg-air-half {level=2 kind=data}
@@ -80,4 +100,30 @@ $$ T = 4\sqrt{\frac{L}{g}}\,K , \qquad K = \int_0^{\pi/2} \frac{\mathrm{d}\varph
 
 ::: figure fig:itg-exr-pendulum {fig=f3-03-exr-pendulum width=0.8}
 Hàm dưới dấu tích phân của $K$ cho một dao động $90^\circ$ theo $\varphi$, với năm giá trị mà quy tắc Simpson với 4 dải dùng. Đường nét đứt là hàm dưới dấu tích phân cho một dao động nhỏ.
+:::
+
+## Các bài toán có số liệu và nhiều bước hơn
+
+::: exercise exr:itg-braking {level=1 kind=computation}
+Một người đi xe đạp phanh lại, và một đồng hồ xe đạp ghi tốc độ mỗi \qty{0.5}{s} (@fig:itg-exr-braking): 8,0; 7,3; 6,5; 5,6; 4,6; 3,5; 2,4; 1,2 và \qty{0}{m/s}. (a) Tìm quãng đường phanh bằng quy tắc hình thang. (b) Tìm nó bằng quy tắc Simpson. (c) Tìm quãng đường của một sự giảm tốc đều từ \qty{8.0}{m/s} đến lúc dừng trong cùng khoảng thời gian, và từ đồ thị cho biết tại sao người đi xe đạp đi xa hơn.
+:::
+
+::: figure fig:itg-exr-braking {fig=f3-03-exr-braking width=0.7}
+Tốc độ của một chiếc xe đạp đang phanh theo thời gian, đọc mỗi \qty{0.5}{s}, với đường thẳng của một sự giảm tốc đều từ số đọc đầu tiên đến số đọc cuối cùng.
+:::
+
+::: exercise exr:itg-lab-heat {level=2 kind=data}
+Dùng phần mất đi của @lab:itg-rubber-band, \qty{0.3630}{J} trong một chu trình chất tải và dỡ tải. (a) Dây chun trả lại bao nhiêu phần của công thực hiện lên nó? (b) Dây chun có khối lượng \qty{5.0}{g}; lấy nhiệt dung riêng của cao su là \qty{1.9}{kJ/(kg K)}. Một chu trình làm dây chun ấm lên bao nhiêu, nếu không có nhiệt thoát ra khỏi nó? (c) Sau 20 chu trình nhanh, bạn có cảm thấy sự ấm lên bằng môi không? Lấy độ thay đổi nhiệt độ nhỏ nhất mà bạn cảm thấy được là khoảng \qty{0.5}{K}.
+:::
+
+::: exercise exr:itg-lab-uncertainty {level=2 kind=data}
+Trong @lab:itg-rubber-band, độ bất định của $W_\text{in}$ là \qty{0.016}{J}, từ các số đọc độ giãn tới \qty{1}{mm}. (a) Số đọc nào góp phần nhiều nhất, và tại sao? (b) Tìm $\sigma_W$ nếu số đọc ở đỉnh được đọc tới \qty{0.5}{mm} bằng một kính lúp và các số đọc khác tới \qty{1}{mm} như trước. (c) Tìm $\sigma_W$ nếu mọi số đọc đều tới \qty{1}{mm} nhưng tải tăng theo 16 bước \qty{100}{g}. Thay đổi nào có ích, và thay đổi kia cải thiện điều gì thay vào đó?
+:::
+
+::: exercise exr:itg-richardson {level=2 kind=derivation}
+Dùng $\int_0^\pi \sin x\,\mathrm{d}x = 2$ làm một phép thử. (a) Tìm các tổng hình thang $T_2$ và $T_4$ với 2 và 4 dải, và sai số của chúng. Tỉ số của các sai số có gần với 4 mà @eq:itg-rule-errors dự đoán không? (b) Sai số của $T$ vào khoảng $Ch^2$. Dùng hai tổng để loại bỏ nó, và chứng tỏ rằng $(4T_4 - T_2)/3$ gần với 2. (c) Chứng tỏ rằng tổ hợp này là quy tắc Simpson với 4 dải, với mọi hàm.
+:::
+
+::: exercise exr:itg-monte-carlo {level=3 kind=derivation}
+Chọn $N$ điểm ngẫu nhiên, rải đều trên một hình vuông đơn vị. Tỉ lệ các điểm nằm trong phần tư hình tròn bán kính 1 tiến tới $\pi/4$, nên 4 lần tỉ lệ đó là một ước lượng của $\pi$. (a) Tìm độ lệch chuẩn của ước lượng này với $N$ điểm. (b) Bao nhiêu điểm cho $\pi$ với độ lệch chuẩn 0,001? (c) Quy tắc hình thang trên $\int_0^1 4/(1 + x^2)\,\mathrm{d}x = \pi$ có sai số $-1/(6n^2)$ với $n$ dải. Bao nhiêu dải cho sai số 0,001 hoặc nhỏ hơn? Điều này nói gì về việc lấy mẫu cho một tích phân một biến?
 :::

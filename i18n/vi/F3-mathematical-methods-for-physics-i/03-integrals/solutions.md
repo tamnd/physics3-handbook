@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F3-mathematical-methods-for-physics-i/03-integrals/solutions.md
-source_hash: "f1a0056d"
+source_hash: "6f709c30"
 translator: agent
 reviewed_by: ""
 ---
@@ -136,6 +136,22 @@ Lấy $u = t^2$ và $\mathrm{d}v = e^{-t/\tau}\,\mathrm{d}t/\tau$, với $v = -e
 $\lambda/(2\pi\varepsilon_0) = \qty{5.0e-9}{C/m}/(2\pi \times \const{epsilon_0}) = \qty{89.876}{V}$, và $\ln(10/1{,}0) = 2{,}3026$, nên $V(\qty{1.0}{cm}) - V(\qty{10}{cm}) = \qty{206.9}{V}$. Hiệu này dương: trường của một sợi dây tích điện dương hướng ra xa nó, và điện thế giảm dọc theo trường. Đáp số phụ thuộc vào tỉ số của các khoảng cách chứ không phụ thuộc vào sợi dây kéo dài bao xa.
 :::
 
+::: answer exr:itg-rod-gravity
+(a) $F = GmM/\bigl(d(d + L)\bigr)$. (c) $GmM/(2d^2)$ so với $GmM/(2{,}25d^2)$: thanh hút mạnh hơn 12,5 phần trăm.
+:::
+
+::: solution exr:itg-rod-gravity
+(a) Phần tử có khối lượng $(M/L)\,\mathrm{d}x$ ở khoảng cách $x$, và hút vật về phía nó, dọc theo trục, với lực $Gm(M/L)\,\mathrm{d}x/x^2$. Mọi phần tử đều hút về cùng một phía, nên các lực hút cộng lại: $F = (GmM/L)\int_d^{d+L} \mathrm{d}x/x^2 = (GmM/L)\bigl(1/d - 1/(d + L)\bigr) = GmM/\bigl(d(d + L)\bigr)$. (b) Khi $d$ lớn hơn nhiều so với $L$, $d + L$ gần bằng $d$, và $F$ tiến tới $GmM/d^2$, lực hút của một chất điểm. (c) Với $L = d$, $F = GmM/(2d^2) = 0{,}500\,GmM/d^2$. Một chất điểm ở giữa thanh, cách $1{,}5d$, hút với lực $GmM/(2{,}25d^2) = 0{,}444\,GmM/d^2$. Thanh hút mạnh hơn theo hệ số $2{,}25/2 = 1{,}125$. Lực hút $1/x^2$ cong lên, nên so với điểm giữa, nửa gần của thanh được thêm nhiều hơn phần nửa xa bị mất.
+:::
+
+::: answer exr:itg-gas-work
+(a) $W = p_1 V_1 \ln 2 = \qty{70.2}{J}$.
+:::
+
+::: solution exr:itg-gas-work
+(a) Với $p = p_1 V_1/V$, $W = p_1 V_1\int_{V_1}^{2V_1} \mathrm{d}V/V = p_1 V_1 \ln 2$. Ở đây $p_1 V_1 = \const{atm} \times \qty{1.00e-3}{m^3} = \qty{101.325}{J}$, nên $W = \qty{101.325}{J} \times 0{,}6931 = \qty{70.2}{J}$. (b) Áp suất giảm khi chất khí giãn nở, tới $p_1/2$ ở cuối. Tích $p_1(V_2 - V_1) = \qty{101.3}{J}$ dùng áp suất ban đầu trên toàn bộ quá trình giãn nở, như thể lực không thay đổi.
+:::
+
 ## Hàm Gauss và máy tính
 
 ::: answer exr:itg-resistors
@@ -152,6 +168,22 @@ Khoảng ghi trên hộp là $\qty{100}{\ohm} \pm \qty{2.0}{\ohm}$, tức là $\
 
 ::: solution exr:itg-helium
 $m = 4{,}002602 \times \const{m_u} = \qty{6.64648e-27}{kg}$, và $v_\text{p} = \sqrt{2 \times \const{k_B} \times \qty{300}{K}/\qty{6.64648e-27}{kg}} = \qty{1116.4}{m/s}$. Tốc độ tỉ lệ với $1/\sqrt{m}$, nên tỉ số là $\sqrt{28{,}0134/4{,}002602} = 2{,}6455$, và $2{,}6455 \times \qty{422.0}{m/s} = \qty{1116.4}{m/s}$.
+:::
+
+::: answer exr:itg-mean-deviation
+(b) $\sigma\sqrt{2/\pi} = 0{,}798\sigma$. (c) $\sigma = \qty{0.050}{s}$.
+:::
+
+::: solution exr:itg-mean-deviation
+(a) $p(x)$ như nhau ở $\mu + y$ và ở $\mu - y$, và $\lvert x - \mu \rvert$ cũng vậy, nên giá trị trung bình là $2\int_\mu^\infty (x - \mu)\,p(x)\,\mathrm{d}x$. (b) Với $u = (x - \mu)^2$, $\mathrm{d}u = 2(x - \mu)\,\mathrm{d}x$, và $u$ chạy từ 0 đến vô cùng. Giá trị trung bình trở thành $\frac{1}{\sigma\sqrt{2\pi}}\int_0^\infty e^{-u/(2\sigma^2)}\,\mathrm{d}u = \frac{2\sigma^2}{\sigma\sqrt{2\pi}} = \sigma\sqrt{2/\pi}$. (c) $\sigma = \qty{0.040}{s}/0{,}798 = \qty{0.050}{s}$. Khoảng cách trung bình nhỏ hơn $\sigma$, vì độ lệch chuẩn bình phương các khoảng cách, và các bình phương cho các số đọc ở xa trọng số lớn hơn.
+:::
+
+::: answer exr:itg-rope
+0,135 phần trăm, khoảng 1 trên 740.
+:::
+
+::: solution exr:itg-rope
+Một sợi dây đứt nếu tải trọng làm đứt của nó dưới \qty{9.6}{kN}, tức là $(12{,}0 - 9{,}6)/0{,}80 = 3{,}0$ độ lệch chuẩn dưới giá trị trung bình. Diện tích ngoài $\pm 3\sigma$ là $1 - \operatorname{erf}(3/\sqrt{2}) = 1 - 0{,}99730 = 0{,}00270$, chia đều cho hai đuôi. Chỉ đuôi thấp bị đứt, nên tỉ lệ là $0{,}00135$, khoảng 1 trên 740. Các sợi dây của đuôi cao bền hơn giá trị trung bình, và cú rơi không làm chúng đứt.
 :::
 
 ::: answer exr:itg-air-half
@@ -172,4 +204,50 @@ Với (a), cho $k$ tiến tới không. Với (b), hàm dưới dấu tích phâ
 
 ::: solution exr:itg-pendulum
 (a) Với một biên độ nhỏ, $k = \sin(\theta_0/2) \to 0$, hàm dưới dấu tích phân tiến tới 1, $K \to \pi/2$ và $T \to 4\sqrt{L/g}\,\pi/2 = 2\pi\sqrt{L/g}$, đúng chu kì của vật lí phổ thông. (b) Với $k^2 = \sin^2 45^\circ = \tfrac12$, hàm dưới dấu tích phân là $1/\sqrt{1 - \tfrac12\sin^2\varphi}$. Với 2 dải, $h = \pi/4$ và các giá trị 1; 1,1547005 và 1,4142136, nên $K \approx (\pi/12)(1 + 4{,}6188022 + 1{,}4142136) = 1{,}8412392$. Với 4 dải, $h = \pi/8$, và $K \approx (\pi/24)(1 + 4{,}1550135 + 2{,}3094011 + 5{,}2832124 + 1{,}4142136) = 1{,}8537806$. Sai số của quy tắc Simpson giảm 16 lần khi bước giảm một nửa, nên sai số của kết quả thứ hai vào khoảng $(1{,}8537806 - 1{,}8412392)/15 = 0{,}0008$; $K$ nằm gần 1,854, và một chương trình cho 1,8540747, nên sai số thực là $-0{,}0003$. Ước lượng hơi bi quan, vì 2 dải là quá ít để các luỹ thừa của $h$ đúng. (c) $T/T_0 = K/(\pi/2) = 1{,}8540747/1{,}5707963 = 1{,}1803$: chu kì dài hơn 18,0 phần trăm so với một dao động nhỏ. Con lắc chuyển động chậm gần đỉnh của một dao động lớn, nơi hàm dưới dấu tích phân lớn nhất.
+:::
+
+## Các bài toán có số liệu và nhiều bước hơn
+
+::: answer exr:itg-braking
+(a) \qty{17.55}{m}. (b) \qty{17.57}{m}. (c) \qty{16.0}{m}.
+:::
+
+::: solution exr:itg-braking
+Quãng đường là $\int v\,\mathrm{d}t$, với bước $h = \qty{0.5}{s}$ và 8 dải. (a) Theo @eq:itg-trapezoid, $(\qty{0.5}{s})(4{,}0 + 7{,}3 + 6{,}5 + 5{,}6 + 4{,}6 + 3{,}5 + 2{,}4 + 1{,}2 + 0)\ \mathrm{m/s} = (\qty{0.5}{s})(\qty{35.1}{m/s}) = \qty{17.55}{m}$. (b) Theo @eq:itg-simpson, $(\qty{0.5}{s}/3)\bigl(8{,}0 + 4 \times 17{,}6 + 2 \times 13{,}5 + 0\bigr)\ \mathrm{m/s} = \qty{17.57}{m}$, trong đó 17,6 là tổng các số đọc thứ lẻ và 13,5 là tổng các số đọc thứ chẵn ở bên trong. Hai quy tắc khớp nhau tới \qty{0.02}{m}, nên bước đủ ngắn. (c) Một sự giảm tốc đều có tốc độ trung bình \qty{4.0}{m/s} trong \qty{4.0}{s}, nên \qty{16.0}{m}. Mọi số đọc giữa số đọc đầu và số đọc cuối đều nằm trên đường thẳng của @fig:itg-exr-braking, chẳng hạn \qty{7.3}{m/s} so với \qty{7.0}{m/s} sau \qty{0.5}{s}. Người đi xe đạp lúc đầu phanh nhẹ và về cuối phanh mạnh hơn, và phần diện tích thêm chính là \qty{1.6}{m} đi thêm.
+:::
+
+::: answer exr:itg-lab-heat
+(a) 78,9 phần trăm. (b) \qty{0.038}{K}. (c) \qty{0.76}{K}, đủ để cảm thấy.
+:::
+
+::: solution exr:itg-lab-heat
+(a) $W_\text{out}/W_\text{in} = \qty{1.3597}{J}/\qty{1.7226}{J} = 0{,}789$. (b) $\Delta T = \qty{0.3630}{J}/\bigl((\qty{0.0050}{kg})(\qty{1900}{J/(kg K)})\bigr) = \qty{0.3630}{J}/(\qty{9.5}{J/K}) = \qty{0.038}{K}$. (c) Hai mươi chu trình cho $20 \times \qty{0.0382}{K} = \qty{0.76}{K}$, trên mức \qty{0.5}{K} mà bạn cảm thấy được, nếu các chu trình đủ nhanh để ít nhiệt thoát ra.
+:::
+
+::: answer exr:itg-lab-uncertainty
+(a) Số đọc ở đỉnh. (b) \qty{0.0091}{J}. (c) \qty{0.016}{J}: không cải thiện.
+:::
+
+::: solution exr:itg-lab-uncertainty
+(a) Số đọc ở đỉnh đi vào với trọng số $F_8 - h/2 = \qty{14.715}{N}$, các số đọc khác với \qty{1.962}{N} hoặc nhỏ hơn, vì nó xác định hình chữ nhật $F_8 x_8$ mà từ đó diện tích đến trục lực bị trừ đi. (b) $\sigma_W = (\qty{0.001}{m})\sqrt{(14{,}715 \times 0{,}5)^2 + 7 \times 1{,}962^2 + 0{,}981^2}\ \mathrm{N} = (\qty{0.001}{m})\sqrt{54{,}13 + 26{,}95 + 0{,}96}\ \mathrm{N} = \qty{0.0091}{J}$. (c) Với $h = \qty{0.981}{N}$, trọng số ở đỉnh là $15{,}696 - 0{,}4905 = \qty{15.2055}{N}$, 15 trọng số bên trong là \qty{0.981}{N}, và $\sigma_W = (\qty{0.001}{m})\sqrt{231{,}21 + 15 \times 0{,}962 + 0{,}24}\ \mathrm{N} = \qty{0.016}{J}$, như trước. Số đọc ở đỉnh tốt hơn thì có ích. Các bước nhỏ hơn thay vào đó làm giảm sai số của quy tắc, mà @sec:itg-rubber-band-lab đã thấy là nhỏ hơn sai số của các số đọc.
+:::
+
+::: answer exr:itg-richardson
+(a) $T_2 = 1{,}57080$ và $T_4 = 1{,}89612$, với các sai số $-0{,}42920$ và $-0{,}10388$, tỉ số 4,13. (b) $(4T_4 - T_2)/3 = 2{,}00456$.
+:::
+
+::: solution exr:itg-richardson
+(a) Với $h = \pi/2$, $T_2 = (\pi/2)(0 + 1 + 0) = 1{,}57080$. Với $h = \pi/4$, $T_4 = (\pi/4)(0{,}70711 + 1 + 0{,}70711) = 1{,}89612$. Các sai số là $-0{,}42920$ và $-0{,}10388$, và tỉ số của chúng là 4,13, gần với 4: chia đôi bước chia sai số cho khoảng 4. (b) Nếu $T_2 \approx I + 4Ch^2$ và $T_4 \approx I + Ch^2$, thì $4T_4 - T_2 \approx 3I$, nên $I \approx (4T_4 - T_2)/3 = (7{,}58448 - 1{,}57080)/3 = 2{,}00456$. Sai số, 0,0046, nhỏ hơn 23 lần sai số của $T_4$, từ cùng năm giá trị của hàm. (c) Với bước $h$ của $T_4$, $T_4 = h(\tfrac12 f_0 + f_1 + f_2 + f_3 + \tfrac12 f_4)$ và $T_2 = 2h(\tfrac12 f_0 + f_2 + \tfrac12 f_4)$. Khi đó $4T_4 - T_2 = h(f_0 + 4f_1 + 2f_2 + 4f_3 + f_4)$, và chia cho 3 cho @eq:itg-simpson với 4 dải.
+:::
+
+::: answer exr:itg-monte-carlo
+(a) $4\sqrt{p(1 - p)/N} = 1{,}642/\sqrt{N}$, với $p = \pi/4$. (b) $2{,}7 \times 10^6$ điểm. (c) 13 dải.
+:::
+
+::: hint exr:itg-monte-carlo
+Mỗi điểm rơi vào trong với xác suất $p = \pi/4$, độc lập với các điểm khác. Khi đó số điểm nằm trong có giá trị trung bình $Np$ và phương sai $Np(1 - p)$. Với (c), giải $1/(6n^2) = 0{,}001$ để tìm $n$, và làm tròn lên.
+:::
+
+::: solution exr:itg-monte-carlo
+(a) Ước lượng là $4K/N$, trong đó $K$ là số điểm nằm trong. Độ lệch chuẩn của nó là $(4/N)\sqrt{Np(1 - p)} = 4\sqrt{p(1 - p)/N}$. Với $p = 0{,}785398$, $p(1 - p) = 0{,}168548$, và độ lệch chuẩn là $1{,}642/\sqrt{N}$. Với $N = 1000$ nó là 0,052. (b) $N = (1{,}642/0{,}001)^2 = 2{,}7 \times 10^6$. (c) $n^2 \ge 1/0{,}006 = 166{,}7$, nên $n \ge 12{,}9$, và 13 dải, với 14 giá trị của hàm, cho sai số $1/(6 \times 169) = 0{,}00099$. Việc lấy mẫu cần khoảng 200000 lần nhiều giá trị của hàm hơn cho cùng độ chính xác. Với một biến, một lưới thắng xa. Việc lấy mẫu chỉ thắng khi có nhiều biến, khi sai số của nó vẫn giảm theo $1/\sqrt{N}$ còn một lưới cần $n$ điểm dọc theo mỗi biến.
 :::

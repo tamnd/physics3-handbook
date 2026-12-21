@@ -54,6 +54,18 @@ A large charged sheet seen edge on, cut into thin strips, and the field of one s
 The wire of @ex:itg-line-field carries \qty{5.0}{nC/m}. Find the difference of the potential between the points at \qty{1.0}{cm} and at \qty{10}{cm} from it, with @eq:itg-line-potential. Which point has the higher potential?
 :::
 
+::: exercise exr:itg-rod-gravity {level=2 kind=derivation}
+A thin uniform rod of mass $M$ and length $L$ lies on the $x$ axis from $x = d$ to $x = d + L$, and a small body of mass $m$ sits at the origin (@fig:itg-exr-rod-gravity). (a) Write the pull of the element $\mathrm{d}x$ of the rod on the body, and show that the whole rod pulls with $F = GmM/\bigl(d(d + L)\bigr)$. (b) Show that $F$ tends to the pull of a point mass when $d$ is much larger than $L$. (c) For $L = d$, compare $F$ with the pull of a point mass $M$ at the centre of the rod. Which is stronger, and why?
+:::
+
+::: figure fig:itg-exr-rod-gravity {fig=f3-03-exr-rod-gravity width=0.7}
+A small body at the origin and a thin rod from $d$ to $d + L$ on the same line, with an element $\mathrm{d}x$ at $x$.
+:::
+
+::: exercise exr:itg-gas-work {level=1 kind=computation}
+A gas in a cylinder expands slowly at a fixed temperature, so that $pV$ stays the same. It starts at $V_1 = \qty{1.00}{L}$ and $p_1 = \const{atm}$ and ends at $V_2 = 2V_1$. (a) Write the work done by the gas, $\int_{V_1}^{V_2} p\,\mathrm{d}V$, and find it. (b) Why is it less than $p_1(V_2 - V_1)$?
+:::
+
 ## The Gaussian and the computer
 
 ::: exercise exr:itg-resistors {level=2 kind=computation}
@@ -62,6 +74,14 @@ A machine makes resistors with the mean \qty{100.0}{\ohm} and the standard devia
 
 ::: exercise exr:itg-helium {level=1 kind=computation}
 Find the most likely speed of the atoms of helium, of the molar mass \qty{4.002602}{g/mol}, at \qty{300}{K}. Compare with the nitrogen of @ex:itg-nitrogen, and give the ratio from the two molar masses, with no other data.
+:::
+
+::: exercise exr:itg-mean-deviation {level=2 kind=derivation}
+The mean of $\lvert x - \mu \rvert$ over a normal distribution is the mean distance of a reading from the mean. (a) Use the symmetry of @eq:itg-normal to write it as twice an integral from $\mu$ to infinity. (b) Find that integral with the substitution $u = (x - \mu)^2$, and show that the mean distance is $\sigma\sqrt{2/\pi}$. (c) A set of readings has a mean distance from its mean of \qty{0.040}{s}. Estimate $\sigma$.
+:::
+
+::: exercise exr:itg-rope {level=2 kind=context}
+The breaking loads of a batch of climbing ropes follow a normal distribution with the mean \qty{12.0}{kN} and the standard deviation \qty{0.80}{kN}. A fall loads a rope with \qty{9.6}{kN}. What fraction of the ropes break? Why is the answer not the 0.27 percent of the area outside three standard deviations?
 :::
 
 ::: exercise exr:itg-air-half {level=2 kind=data}
@@ -76,4 +96,30 @@ $$ T = 4\sqrt{\frac{L}{g}}\,K , \qquad K = \int_0^{\pi/2} \frac{\mathrm{d}\varph
 
 ::: figure fig:itg-exr-pendulum {fig=f3-03-exr-pendulum width=0.8}
 The integrand of $K$ for a swing of $90^\circ$ against $\varphi$, with the five values that Simpson's rule with 4 strips uses. The dashed line is the integrand for a small swing.
+:::
+
+## Problems with data and more steps
+
+::: exercise exr:itg-braking {level=1 kind=computation}
+A cyclist brakes, and a bike computer records the speed every \qty{0.5}{s} (@fig:itg-exr-braking): 8.0, 7.3, 6.5, 5.6, 4.6, 3.5, 2.4, 1.2 and \qty{0}{m/s}. (a) Find the braking distance by the trapezoid rule. (b) Find it by Simpson's rule. (c) Find the distance for a steady deceleration from \qty{8.0}{m/s} to rest in the same time, and say from the graph why the cyclist went farther.
+:::
+
+::: figure fig:itg-exr-braking {fig=f3-03-exr-braking width=0.7}
+The speed of a braking bicycle against the time, read every \qty{0.5}{s}, with the straight line of a steady deceleration from the first reading to the last.
+:::
+
+::: exercise exr:itg-lab-heat {level=2 kind=data}
+Use the loss of @lab:itg-rubber-band, \qty{0.3630}{J} in one cycle of loading and unloading. (a) What fraction of the work done on the band does it give back? (b) The band has the mass \qty{5.0}{g}; take the specific heat capacity of rubber as \qty{1.9}{kJ/(kg K)}. By how much does one cycle warm the band, if no heat leaves it? (c) After 20 quick cycles, would you feel the warming with your lips? Take the smallest change of temperature you can feel as about \qty{0.5}{K}.
+:::
+
+::: exercise exr:itg-lab-uncertainty {level=2 kind=data}
+In @lab:itg-rubber-band the uncertainty of $W_\text{in}$ is \qty{0.016}{J}, from readings of the stretch to \qty{1}{mm}. (a) Which reading contributes most, and why? (b) Find $\sigma_W$ if the top reading is read to \qty{0.5}{mm} with a magnifying glass and the others to \qty{1}{mm} as before. (c) Find $\sigma_W$ if all readings are to \qty{1}{mm} but the load goes up in 16 steps of \qty{100}{g}. Which change helps, and what does the other one improve instead?
+:::
+
+::: exercise exr:itg-richardson {level=2 kind=derivation}
+Use $\int_0^\pi \sin x\,\mathrm{d}x = 2$ as a test. (a) Find the trapezoid sums $T_2$ and $T_4$ with 2 and 4 strips, and their errors. Is the ratio of the errors near the 4 that @eq:itg-rule-errors predicts? (b) The error of $T$ is about $Ch^2$. Use the two sums to remove it, and show that $(4T_4 - T_2)/3$ is close to 2. (c) Show that this combination is Simpson's rule with 4 strips, for any function.
+:::
+
+::: exercise exr:itg-monte-carlo {level=3 kind=derivation}
+Pick $N$ random points, evenly spread over a unit square. The fraction inside the quarter circle of radius 1 tends to $\pi/4$, so 4 times the fraction is an estimate of $\pi$. (a) Find the standard deviation of this estimate for $N$ points. (b) How many points give $\pi$ with a standard deviation of 0.001? (c) The trapezoid rule on $\int_0^1 4/(1 + x^2)\,\mathrm{d}x = \pi$ has the error $-1/(6n^2)$ with $n$ strips. How many strips give an error of 0.001 or less? What does this say about sampling for an integral in one variable?
 :::

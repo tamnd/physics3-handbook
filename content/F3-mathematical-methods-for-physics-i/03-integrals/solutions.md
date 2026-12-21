@@ -132,6 +132,22 @@ Take $u = t^2$ and $\mathrm{d}v = e^{-t/\tau}\,\mathrm{d}t/\tau$, with $v = -e^{
 $\lambda/(2\pi\varepsilon_0) = \qty{5.0e-9}{C/m}/(2\pi \times \const{epsilon_0}) = \qty{89.876}{V}$, and $\ln(10/1.0) = 2.3026$, so $V(\qty{1.0}{cm}) - V(\qty{10}{cm}) = \qty{206.9}{V}$. It is positive: the field of a positive wire points away from it, and the potential falls along the field. The answer depends on the ratio of the distances and not on how far the wire goes on.
 :::
 
+::: answer exr:itg-rod-gravity
+(a) $F = GmM/\bigl(d(d + L)\bigr)$. (c) $GmM/(2d^2)$ against $GmM/(2.25d^2)$: the rod pulls 12.5 percent harder.
+:::
+
+::: solution exr:itg-rod-gravity
+(a) The element has the mass $(M/L)\,\mathrm{d}x$ at the distance $x$, and pulls the body towards it, along the axis, with $Gm(M/L)\,\mathrm{d}x/x^2$. All the elements pull the same way, so the pulls add: $F = (GmM/L)\int_d^{d+L} \mathrm{d}x/x^2 = (GmM/L)\bigl(1/d - 1/(d + L)\bigr) = GmM/\bigl(d(d + L)\bigr)$. (b) When $d$ is much larger than $L$, $d + L$ is close to $d$, and $F$ tends to $GmM/d^2$, the pull of a point mass. (c) For $L = d$, $F = GmM/(2d^2) = 0.500\,GmM/d^2$. A point mass at the centre, $1.5d$ away, pulls with $GmM/(2.25d^2) = 0.444\,GmM/d^2$. The rod pulls harder by the factor $2.25/2 = 1.125$. The pull $1/x^2$ bends upward, so the near half of the rod gains more, against the centre, than the far half loses.
+:::
+
+::: answer exr:itg-gas-work
+(a) $W = p_1 V_1 \ln 2 = \qty{70.2}{J}$.
+:::
+
+::: solution exr:itg-gas-work
+(a) With $p = p_1 V_1/V$, $W = p_1 V_1\int_{V_1}^{2V_1} \mathrm{d}V/V = p_1 V_1 \ln 2$. Here $p_1 V_1 = \const{atm} \times \qty{1.00e-3}{m^3} = \qty{101.325}{J}$, so $W = \qty{101.325}{J} \times 0.6931 = \qty{70.2}{J}$. (b) The pressure falls as the gas expands, to $p_1/2$ at the end. The product $p_1(V_2 - V_1) = \qty{101.3}{J}$ uses the starting pressure over the whole expansion, as if the force did not change.
+:::
+
 ## The Gaussian and the computer
 
 ::: answer exr:itg-resistors
@@ -148,6 +164,22 @@ The range on the box is $\qty{100}{\ohm} \pm \qty{2.0}{\ohm}$, that is $\pm k\si
 
 ::: solution exr:itg-helium
 $m = 4.002602 \times \const{m_u} = \qty{6.64648e-27}{kg}$, and $v_\text{p} = \sqrt{2 \times \const{k_B} \times \qty{300}{K}/\qty{6.64648e-27}{kg}} = \qty{1116.4}{m/s}$. The speed goes as $1/\sqrt{m}$, so the ratio is $\sqrt{28.0134/4.002602} = 2.6455$, and $2.6455 \times \qty{422.0}{m/s} = \qty{1116.4}{m/s}$.
+:::
+
+::: answer exr:itg-mean-deviation
+(b) $\sigma\sqrt{2/\pi} = 0.798\sigma$. (c) $\sigma = \qty{0.050}{s}$.
+:::
+
+::: solution exr:itg-mean-deviation
+(a) $p(x)$ is the same at $\mu + y$ and at $\mu - y$, and so is $\lvert x - \mu \rvert$, so the mean is $2\int_\mu^\infty (x - \mu)\,p(x)\,\mathrm{d}x$. (b) With $u = (x - \mu)^2$, $\mathrm{d}u = 2(x - \mu)\,\mathrm{d}x$, and $u$ runs from 0 to infinity. The mean becomes $\frac{1}{\sigma\sqrt{2\pi}}\int_0^\infty e^{-u/(2\sigma^2)}\,\mathrm{d}u = \frac{2\sigma^2}{\sigma\sqrt{2\pi}} = \sigma\sqrt{2/\pi}$. (c) $\sigma = \qty{0.040}{s}/0.798 = \qty{0.050}{s}$. The mean distance is smaller than $\sigma$, because the standard deviation squares the distances, and the squares give the far readings more weight.
+:::
+
+::: answer exr:itg-rope
+0.135 percent, about 1 in 740.
+:::
+
+::: solution exr:itg-rope
+A rope breaks if its breaking load is below \qty{9.6}{kN}, which is $(12.0 - 9.6)/0.80 = 3.0$ standard deviations below the mean. The area outside $\pm 3\sigma$ is $1 - \operatorname{erf}(3/\sqrt{2}) = 1 - 0.99730 = 0.00270$, split equally between the two tails. Only the low tail breaks, so the fraction is $0.00135$, about 1 in 740. The ropes of the high tail are stronger than the mean, and the fall does not break them.
 :::
 
 ::: answer exr:itg-air-half
@@ -168,4 +200,50 @@ For (a), let $k$ tend to zero. For (b), the integrand at $\varphi = 0$, $\pi/8$,
 
 ::: solution exr:itg-pendulum
 (a) For a small amplitude, $k = \sin(\theta_0/2) \to 0$, the integrand tends to 1, $K \to \pi/2$ and $T \to 4\sqrt{L/g}\,\pi/2 = 2\pi\sqrt{L/g}$, the period of school physics. (b) With $k^2 = \sin^2 45^\circ = \tfrac12$, the integrand is $1/\sqrt{1 - \tfrac12\sin^2\varphi}$. With 2 strips, $h = \pi/4$ and the values 1, 1.1547005 and 1.4142136, so $K \approx (\pi/12)(1 + 4.6188022 + 1.4142136) = 1.8412392$. With 4 strips, $h = \pi/8$, and $K \approx (\pi/24)(1 + 4.1550135 + 2.3094011 + 5.2832124 + 1.4142136) = 1.8537806$. The error of Simpson's rule falls by 16 when the step halves, so the error of the second result is about $(1.8537806 - 1.8412392)/15 = 0.0008$; $K$ lies near 1.854, and a program gives 1.8540747, so the true error is $-0.0003$. The estimate is a little pessimistic, because 2 strips are too few for the powers of $h$ to hold. (c) $T/T_0 = K/(\pi/2) = 1.8540747/1.5707963 = 1.1803$: the period is 18.0 percent longer than for a small swing. The pendulum moves slowly near the top of a large swing, where the integrand is largest.
+:::
+
+## Problems with data and more steps
+
+::: answer exr:itg-braking
+(a) \qty{17.55}{m}. (b) \qty{17.57}{m}. (c) \qty{16.0}{m}.
+:::
+
+::: solution exr:itg-braking
+The distance is $\int v\,\mathrm{d}t$, with the step $h = \qty{0.5}{s}$ and 8 strips. (a) By @eq:itg-trapezoid, $(\qty{0.5}{s})(4.0 + 7.3 + 6.5 + 5.6 + 4.6 + 3.5 + 2.4 + 1.2 + 0)\ \mathrm{m/s} = (\qty{0.5}{s})(\qty{35.1}{m/s}) = \qty{17.55}{m}$. (b) By @eq:itg-simpson, $(\qty{0.5}{s}/3)\bigl(8.0 + 4 \times 17.6 + 2 \times 13.5 + 0\bigr)\ \mathrm{m/s} = \qty{17.57}{m}$, where 17.6 is the sum of the odd readings and 13.5 of the inner even ones. The two rules agree to \qty{0.02}{m}, so the step is short enough. (c) A steady deceleration has the mean speed \qty{4.0}{m/s} over \qty{4.0}{s}, so \qty{16.0}{m}. Every reading between the first and the last lies above the straight line of @fig:itg-exr-braking, at \qty{7.3}{m/s} against \qty{7.0}{m/s} after \qty{0.5}{s}, for example. The cyclist braked gently at first and harder at the end, and the extra area is the extra \qty{1.6}{m}.
+:::
+
+::: answer exr:itg-lab-heat
+(a) 78.9 percent. (b) \qty{0.038}{K}. (c) \qty{0.76}{K}, enough to feel.
+:::
+
+::: solution exr:itg-lab-heat
+(a) $W_\text{out}/W_\text{in} = \qty{1.3597}{J}/\qty{1.7226}{J} = 0.789$. (b) $\Delta T = \qty{0.3630}{J}/\bigl((\qty{0.0050}{kg})(\qty{1900}{J/(kg K)})\bigr) = \qty{0.3630}{J}/(\qty{9.5}{J/K}) = \qty{0.038}{K}$. (c) Twenty cycles give $20 \times \qty{0.0382}{K} = \qty{0.76}{K}$, above the \qty{0.5}{K} you can feel, if the cycles are quick enough that little heat leaves.
+:::
+
+::: answer exr:itg-lab-uncertainty
+(a) The top reading. (b) \qty{0.0091}{J}. (c) \qty{0.016}{J}: no gain.
+:::
+
+::: solution exr:itg-lab-uncertainty
+(a) The top reading enters with the weight $F_8 - h/2 = \qty{14.715}{N}$, the others with \qty{1.962}{N} or less, because it fixes the rectangle $F_8 x_8$ from which the area to the force axis is taken away. (b) $\sigma_W = (\qty{0.001}{m})\sqrt{(14.715 \times 0.5)^2 + 7 \times 1.962^2 + 0.981^2}\ \mathrm{N} = (\qty{0.001}{m})\sqrt{54.13 + 26.95 + 0.96}\ \mathrm{N} = \qty{0.0091}{J}$. (c) With $h = \qty{0.981}{N}$ the top weight is $15.696 - 0.4905 = \qty{15.2055}{N}$, the 15 inner weights are \qty{0.981}{N}, and $\sigma_W = (\qty{0.001}{m})\sqrt{231.21 + 15 \times 0.962 + 0.24}\ \mathrm{N} = \qty{0.016}{J}$, the same as before. The better top reading helps. The finer steps reduce the error of the rule instead, which @sec:itg-rubber-band-lab found already smaller than the error of the readings.
+:::
+
+::: answer exr:itg-richardson
+(a) $T_2 = 1.57080$ and $T_4 = 1.89612$, with the errors $-0.42920$ and $-0.10388$, a ratio of 4.13. (b) $(4T_4 - T_2)/3 = 2.00456$.
+:::
+
+::: solution exr:itg-richardson
+(a) With $h = \pi/2$, $T_2 = (\pi/2)(0 + 1 + 0) = 1.57080$. With $h = \pi/4$, $T_4 = (\pi/4)(0.70711 + 1 + 0.70711) = 1.89612$. The errors are $-0.42920$ and $-0.10388$, and their ratio is 4.13, close to 4: halving the step divides the error by about 4. (b) If $T_2 \approx I + 4Ch^2$ and $T_4 \approx I + Ch^2$, then $4T_4 - T_2 \approx 3I$, so $I \approx (4T_4 - T_2)/3 = (7.58448 - 1.57080)/3 = 2.00456$. The error, 0.0046, is 23 times smaller than that of $T_4$, from the same five values of the function. (c) With the step $h$ of $T_4$, $T_4 = h(\tfrac12 f_0 + f_1 + f_2 + f_3 + \tfrac12 f_4)$ and $T_2 = 2h(\tfrac12 f_0 + f_2 + \tfrac12 f_4)$. Then $4T_4 - T_2 = h(f_0 + 4f_1 + 2f_2 + 4f_3 + f_4)$, and dividing by 3 gives @eq:itg-simpson with 4 strips.
+:::
+
+::: answer exr:itg-monte-carlo
+(a) $4\sqrt{p(1 - p)/N} = 1.642/\sqrt{N}$, with $p = \pi/4$. (b) $2.7 \times 10^6$ points. (c) 13 strips.
+:::
+
+::: hint exr:itg-monte-carlo
+Each point falls inside with the chance $p = \pi/4$, on its own. The number of points inside then has the mean $Np$ and the variance $Np(1 - p)$. For (c), solve $1/(6n^2) = 0.001$ for $n$, and round up.
+:::
+
+::: solution exr:itg-monte-carlo
+(a) The estimate is $4K/N$, where $K$ is the number of points inside. Its standard deviation is $(4/N)\sqrt{Np(1 - p)} = 4\sqrt{p(1 - p)/N}$. With $p = 0.785398$, $p(1 - p) = 0.168548$, and the standard deviation is $1.642/\sqrt{N}$. For $N = 1000$ it is 0.052. (b) $N = (1.642/0.001)^2 = 2.7 \times 10^6$. (c) $n^2 \ge 1/0.006 = 166.7$, so $n \ge 12.9$, and 13 strips, with 14 values of the function, give an error of $1/(6 \times 169) = 0.00099$. Sampling needs about 200000 times more values of the function for the same accuracy. In one variable a grid wins by far. Sampling wins only with many variables, where its error still falls as $1/\sqrt{N}$ and a grid needs $n$ points along each variable.
 :::

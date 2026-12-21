@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.11pt" height="152.81pt" viewBox="0 0 365.11 152.81">
 <!-- figure f3-03-area-function from figs/F3/f3-03-area-function.py, function area; fig:itg-area-function -->
-<metadata id="m3-figure">{"name": "f3-03-area-function", "source": "figs/F3/f3-03-area-function.py", "function": "area", "labels": ["fig:itg-area-function"], "sha256": "116dc34f3879e88dd9a608842a839d796dd44d6cf902d59c8a590e59f22e3683", "alt": "Two graphs. (a) The force F against x: a straight line from the origin. The area under it from 0 to a point x is shaded and labelled W of x. Next to it a thin strip of width d x, shaded darker, reaches up to the line and is labelled F of x d x. (b) The area W against the end point x: a curve that starts flat at the origin and bends up, as x squared. At the same x as in (a) a short straight line touches the curve, labelled with the slope F of x."}</metadata>
+<metadata id="m3-figure">{"name": "f3-03-area-function", "source": "figs/F3/f3-03-area-function.py", "function": "area", "labels": ["fig:itg-area-function"], "sha256": "afcdef77b4c809f1a1fbd7f3f176ac2ebb19016ac06b87ab314f413e65780e62", "alt": "Two graphs. (a) The force F against x: a straight line from the origin. The area under it from 0 to a point x is shaded and labelled W of x. Next to it a thin strip of width d x, shaded darker, reaches up to the line and is labelled F of x d x. (b) The area W against the end point x: a curve that starts flat at the origin and bends up, as x squared. At the same x as in (a) a short straight line touches the curve, labelled with the slope F of x."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
