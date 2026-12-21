@@ -2,9 +2,9 @@
 
 A nucleus of uranium 236 (Z = 92, A = 236, the uranium 235 that has taken a neutron) as a uniform ball of charge with
 the radius R = r0 A^(1/3), r0 = 1.2 fm: R = 7.42 fm, and the electric energy 3k(Ze)^2/(5R) = 986 MeV, with
-ke^2 = 1.440 MeV fm. Each half (Z = 46, A = 118) has R = 5.89 fm and 311 MeV. Two halves at the distance d between
-their centres have 2 x 311 MeV + k(46e)^2/d: 880 MeV when they touch (d = 11.8 fm) and 621 MeV far apart. The
-drop from 986 MeV to 621 MeV is 365 MeV.
+ke^2 = 1.440 MeV fm. Each half (Z = 46, A = 118) has R = 5.886 fm and 310.6 MeV. Two halves at the distance d between
+their centres have 2 x 310.6 MeV + k(46e)^2/d: 880 MeV when they touch (d = 2R = 11.77 fm), 259 MeV above the
+621 MeV that they have far apart. The drop from 986 MeV to 621 MeV is 365 MeV.
 """
 
 from _e1_04 import E_CHARGE, K
@@ -33,10 +33,11 @@ def pair(d):
 assert round(KE2, 3) == 1.440 and round(R_U, 2) == 7.42 and round(R_H, 2) == 5.89
 assert round(U0) == 986 and round(U1) == 311 and round(pair(D0)) == 880 and round(2 * U1) == 621
 assert round(U0 - 2 * U1) == 365 and round(pair(D0) - 2 * U1) == 259
+assert round(R_H, 3) == 5.886 and round(U1, 1) == 310.6 and round(D0, 2) == 11.77      # as printed in the text
 
 ALT = ("A graph of electric energy in MeV against the distance d between the centres of the two halves of a split "
        "uranium nucleus, from 0 to 60 femtometres. A short level line at 986 MeV at the left is the whole nucleus. "
-       "The curve of the two halves starts at 880 MeV where they touch, at 11.8 femtometres, and falls toward a "
+       "The curve of the two halves starts at 880 MeV where they touch, at 11.77 femtometres, and falls toward a "
        "dashed level at 621 MeV, their energy far apart. An arrow marks the 259 MeV that the repulsion gives to the "
        "two halves as they fly apart.")
 

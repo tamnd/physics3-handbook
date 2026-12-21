@@ -55,7 +55,7 @@ def sphere_potential(a, b):
     f.point(0, v_ball(0), color="accent")
     a.label(f(0, v_ball(0)), r"5.39\ \mathrm{kV}", pos="above right", color="accent", size="footnotesize")
     a.text(f(2.5, v_shell(0)), "shell", pos="below", size="footnotesize")
-    a.text(f(1.5, v_ball(1.5)), "ball", pos="below right", color="accent", size="footnotesize")
+    a.text(f(6.5, v_ball(6.5)), "ball", pos="above right", color="accent", size="footnotesize")
     a.label(f(R, 1.0), "R", pos="left", size="footnotesize")
     a.caption = "the potential"
     g = ph.Frame(b, (0, 20), (0, 80), box=(0, 0, 3.0, 2.4))
@@ -67,7 +67,7 @@ def sphere_potential(a, b):
     g.curve(e_ball, R, 20, color="accent")
     g.point(R, e_ball(R), color="accent")
     b.label(g(R, e_ball(R)), r"71.9\ \mathrm{kV/m}", pos="right", color="accent", size="footnotesize")
-    b.text(g(2.5, e_ball(2.5)), "ball", pos="right", color="accent", size="footnotesize")
-    b.text(g(2.5, 0), "shell", pos="above", size="footnotesize")
-    b.label(g(R, 20), "R", pos="left", size="footnotesize")
+    b.text(g(6.5, e_ball(6.5)), "ball", pos="above right", color="accent", size="footnotesize")
+    b.text(g(R, 0), "shell", pos="above right", size="footnotesize")
+    b.label(g(R, 34), "R", pos="right", size="footnotesize")
     b.caption = "the field"

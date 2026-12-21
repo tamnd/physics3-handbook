@@ -54,7 +54,7 @@ ALT = ("Two graphs against the distance z along the axis, from 0 to 30 centimetr
 def ring_disc(a, b):
     f = ph.Frame(a, (0, 30), (0, 2.0), box=(0, 0, 3.0, 2.4))
     f.axes("z", "V", "cm", "kV", xticks=[0, 10, 20, 30], yticks=[0, 0.5, 1.0, 1.5, 2.0])
-    f.curve(v_point, 4.6, 30, color="muted", dash="dashed", width=style.VECTOR)
+    f.curve(v_point, 6.0, 30, color="muted", dash="dashed", width=style.VECTOR)
     f.curve(v_ring, 0, 30, color="accent")
     f.curve(v_disc, 0, 30, color="ink")
     f.point(10, v_ring(10), color="accent")

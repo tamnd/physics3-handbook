@@ -1,4 +1,4 @@
-"""E1, Chapter 4, fig:pot-mis-spark. Why a high voltage alone does not make a source dangerous.
+"""E1, Chapter 4, fig:pot-mis-spark. Why a high voltage by itself does not make a source dangerous.
 
 A model in which a resistance R_b = 1 kOhm stands for a path through the body, and the source is joined to it at
 t = 0. The dome is that of exr:pot-dome-spark: a sphere of radius 0.15 m at 300 kV, so C = R/k = 16.7 pF and
@@ -55,7 +55,7 @@ ALT = ("Two panels that compare a spark from the dome of a Van de Graaff generat
        "milliseconds and reaches 53 joules at 1 second.")
 
 
-@figure("e1-04-mis-spark", size=(FULL, 2.5), panels=2, share=False, alt=ALT)
+@figure("e1-04-mis-spark", size=(0.95 * FULL, 2.5), panels=2, share=False, alt=ALT)
 def mis_spark(a, b):
     lt = (-9, 0)
     tticks = [-9, -6, -3, 0]

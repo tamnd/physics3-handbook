@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="280.7pt" height="178.71pt" viewBox="0 0 280.7 178.71">
 <!-- figure e1-04-fission from figs/E1/e1-04-fission.py, function fission; fig:pot-fission -->
-<metadata id="m3-figure">{"name": "e1-04-fission", "source": "figs/E1/e1-04-fission.py", "function": "fission", "labels": ["fig:pot-fission"], "sha256": "13ba4aa8629475412f4f1097c2711e15c097d5077fb202f4f7e18cdba12fae66", "alt": "A graph of electric energy in MeV against the distance d between the centres of the two halves of a split uranium nucleus, from 0 to 60 femtometres. A short level line at 986 MeV at the left is the whole nucleus. The curve of the two halves starts at 880 MeV where they touch, at 11.8 femtometres, and falls toward a dashed level at 621 MeV, their energy far apart. An arrow marks the 259 MeV that the repulsion gives to the two halves as they fly apart."}</metadata>
+<metadata id="m3-figure">{"name": "e1-04-fission", "source": "figs/E1/e1-04-fission.py", "function": "fission", "labels": ["fig:pot-fission"], "sha256": "7ecca44b074a95200d6be113a4a45d9950340ec74bbd03f66fce9aefcb7c1356", "alt": "A graph of electric energy in MeV against the distance d between the centres of the two halves of a split uranium nucleus, from 0 to 60 femtometres. A short level line at 986 MeV at the left is the whole nucleus. The curve of the two halves starts at 880 MeV where they touch, at 11.77 femtometres, and falls toward a dashed level at 621 MeV, their energy far apart. An arrow marks the 259 MeV that the repulsion gives to the two halves as they fly apart."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

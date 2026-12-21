@@ -1,0 +1,6 @@
+# The labels of figs/E1/e1-04-air-energy.py in Vietnamese.
+'fair weather': 'trời đẹp'
+'thundercloud': 'mây giông'
+'breakdown of air': 'ngưỡng đánh thủng'
+'petrol': 'xăng'
+'A graph on logarithmic scales of the energy per volume of the electric field in air, from 10 to the minus 10 to 10 to the 11 joules per cubic metre, against the field, from 10 to 10 to the 7 volts per metre. A straight rising line of slope 2 carries three dots: fair weather, 100 volts per metre and 4.4 times 10 to the minus 8 joules per cubic metre; a thundercloud, 10 to the 5 volts per metre and 0.044 joules per cubic metre; and the breakdown of air, 3 million volts per metre and 40 joules per cubic metre, where the line ends. A dashed level line near the top marks petrol, 3 times 10 to the 10 joules per cubic metre.': 'Đồ thị trên thang logarit của mật độ năng lượng điện trường trong không khí, từ 10 mũ âm 10 đến 10 mũ 11 jun trên mét khối, theo điện trường, từ 10 đến 10 mũ 7 vôn trên mét. Một đường thẳng đi lên có hệ số góc 2 mang ba chấm: trời đẹp, 100 vôn trên mét và 4,4 nhân 10 mũ âm 8 jun trên mét khối; một đám mây giông, 10 mũ 5 vôn trên mét và 0,044 jun trên mét khối; và không khí bị đánh thủng, 3 triệu vôn trên mét và 40 jun trên mét khối, nơi đường thẳng dừng lại. Một đường nằm ngang nét đứt ở gần phía trên đánh dấu xăng, 3 nhân 10 mũ 10 jun trên mét khối.'

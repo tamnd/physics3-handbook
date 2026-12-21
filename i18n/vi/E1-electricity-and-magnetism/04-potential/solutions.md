@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E1-electricity-and-magnetism/04-potential/solutions.md
-source_hash: "17fee158"
+source_hash: "913ff093"
 translator: agent
 reviewed_by: ""
 ---
@@ -69,7 +69,7 @@ reviewed_by: ""
 $$ V = 4\,\frac{kq}{r} = \frac{4 \times \qty{8.99e9}{N m^2/C^2} \times \qty{2.0e-9}{C}}{\qty{0.0707}{m}} = \qty{1.02e3}{V} . $$
 (b) Điện thế ở rất xa bằng không. Bạn dịch $q_0$ thật chậm, nên động năng của nó không đổi, và công bạn thực hiện trên $q_0$ bằng độ biến thiên thế năng của nó: $W = q_0 V = \qty{1.0e-9}{C} \times \qty{1.02e3}{V} = \qty{1.0e-6}{J}$.
 
-(c) Lực điện của bốn điện tích đẩy $q_0$ ra xa $O$, ngược chiều chuyển động của nó. Lực này sinh công $-\Delta U = \qty{-1.0e-6}{J}$ trên $q_0$. Tổng hai công bằng không, nên động năng của $q_0$ không đổi.
+(c) Dù đi theo đường nào, lực điện của bốn điện tích cũng sinh công $-\Delta U = \qty{-1.0e-6}{J}$ trên $q_0$. Công này âm vì các điện tích đẩy $q_0$, nên xét trên cả quãng đường, lực ngược chiều chuyển động của nó. Tổng hai công bằng không, nên động năng của $q_0$ không đổi.
 :::
 
 ::: answer exr:pot-alpha
@@ -156,16 +156,6 @@ $$ \frac{\partial V}{\partial x} = -\frac{3kpzx}{r^5} , \qquad \frac{\partial V}
 (d) Trên trục, đường $\qty{800}{V}$ nằm cách $B$ khoảng $\qty{0.32}{cm}$ về bên trái, và đường $\qty{400}{V}$ cách khoảng $\qty{0.34}{cm}$ về bên phải, hai đường cách nhau $\qty{0.66}{cm}$. Vậy $E \approx \qty{400}{V}/\qty{0.0066}{m} = \qty{6.1e4}{V/m}$, theo chiều $+x$. Định luật Coulomb cho $\qty{6.0e4}{N/C}$ tại $B$. Đọc bản đồ bằng mắt cho điện trường chính xác cỡ 10 %.
 :::
 
-::: answer exr:pot-from-v
-$\mathbf{E} = (-4{,}0;\ 3{,}0;\ -2{,}0)\ \mathrm{V/m}$, có độ lớn $\qty{5.4}{V/m}$.
-:::
-
-::: solution exr:pot-from-v
-Theo @eq:pot-gradient,
-$$ E_x = -\frac{\partial V}{\partial x} = -(2ax - by) , \qquad E_y = -\frac{\partial V}{\partial y} = bx , \qquad E_z = -\frac{\partial V}{\partial z} = -c . $$
-Tại điểm đó, $E_x = -(2 \times 5{,}0 \times 1{,}0 - 3{,}0 \times 2{,}0)\ \mathrm{V/m} = \qty{-4.0}{V/m}$, $E_y = \qty{3.0}{V/m}$ và $E_z = \qty{-2.0}{V/m}$. Độ lớn là $\sqrt{4{,}0^2 + 3{,}0^2 + 2{,}0^2}\ \mathrm{V/m} = \qty{5.4}{V/m}$.
-:::
-
 ::: answer exr:pot-plates-proton
 (a) $\qty{2.5e4}{V/m}$. (b) $\qty{3.1e5}{m/s}$. (c) $\qty{0.80}{cm}$.
 :::
@@ -217,8 +207,8 @@ Với đĩa trong @ex:pot-disc tại $z = \qty{1.0}{m}$, $R^2/4z^2 = 0{,}01/4 = 
 $$ V = k\lambda\int_d^{d+L} \frac{\mathrm{d}x}{x} = k\lambda\ln\frac{L + d}{d} . $$
 (b) Trên đường thẳng chứa thanh, $r_1 = d$ và $r_2 = d + L$. Khi đó @eq:pot-rod cho $k\lambda\ln\left((2d + 2L)/(2d)\right)$, cùng kết quả.
 
-(c) $k\lambda = \qty{8.99e9}{N m^2/C^2} \times \qty{5.0e-8}{C/m} = \qty{450}{V}$, và $\ln(\qty{25}{cm}/\qty{5.0}{cm}) = \ln 5 = 1{,}61$, nên $V = \qty{723}{V}$. Điện trường bằng trừ độ dốc:
-$$ E = -\frac{\mathrm{d}V}{\mathrm{d}d} = k\lambda\left(\frac1d - \frac{1}{L + d}\right) = \frac{k\lambda L}{d(L + d)} = \frac{\qty{450}{V} \times \qty{0.20}{m}}{\qty{0.050}{m} \times \qty{0.25}{m}} = \qty{7.19e3}{V/m} . $$
+(c) $k\lambda = \qty{8.99e9}{N m^2/C^2} \times \qty{5.0e-8}{C/m} = \qty{449.5}{V}$, và $\ln(\qty{25}{cm}/\qty{5.0}{cm}) = \ln 5 = 1{,}609$, nên $V = \qty{723}{V}$. Điện trường bằng trừ độ dốc:
+$$ E = -\frac{\mathrm{d}V}{\mathrm{d}d} = k\lambda\left(\frac1d - \frac{1}{L + d}\right) = \frac{k\lambda L}{d(L + d)} = \frac{\qty{449.5}{V} \times \qty{0.20}{m}}{\qty{0.050}{m} \times \qty{0.25}{m}} = \qty{7.19e3}{V/m} . $$
 Nó hướng ra xa thanh, dọc theo đường thẳng chứa thanh.
 
 (d) Khi $d \gg L$, $\ln(1 + L/d) \approx L/d$, nên $V \approx k\lambda L/d = kQ/d$, điện thế của một điện tích điểm.
@@ -298,14 +288,14 @@ $$ \frac{U}{N/2} = -\frac{2\ln 2\,ke^2}{a} = -1.386\,\frac{ke^2}{a} . $$
 
 ::: solution exr:pot-ball-inside-energy
 (a) Bên trong, $E = kQr/R^3$, nên $u_E = \varepsilon_0k^2Q^2r^2/(2R^6)$. Một lớp bán kính $r$ có thể tích $4\pi r^2\,\mathrm{d}r$, và
-$$ U_\text{trong} = \int_0^R \frac{\varepsilon_0k^2Q^2r^2}{2R^6}\,4\pi r^2\,\mathrm{d}r = \frac{2\pi\varepsilon_0k^2Q^2}{R^6}\,\frac{R^5}{5} = \frac{kQ^2}{10R} , $$
+$$ U_\text{in} = \int_0^R \frac{\varepsilon_0k^2Q^2r^2}{2R^6}\,4\pi r^2\,\mathrm{d}r = \frac{2\pi\varepsilon_0k^2Q^2}{R^6}\,\frac{R^5}{5} = \frac{kQ^2}{10R} , $$
 với $2\pi\varepsilon_0k = 1/2$.
 
 (b) Bên ngoài, điện trường là điện trường của một điện tích điểm, giống điện trường của một vỏ cầu, nên tích phân chính là tích phân trong @sec:pot-energy, $kQ^2/(2R)$.
 
 (c) $kQ^2/(10R) + kQ^2/(2R) = 6kQ^2/(10R) = \tfrac35 kQ^2/R$, @eq:pot-ball-energy. Phần bên trong bằng $1/6$ của toàn bộ.
 
-(d) Với quả cầu trong @ex:pot-ball, $kQ^2/R = \qty{8.99e9}{N m^2/C^2} \times (\qty{2.0e-8}{C})^2/\qty{0.050}{m} = \qty{7.19e-5}{J}$. Bên trong có $\qty{7.19e-6}{J}$ và bên ngoài có $\qty{3.60e-5}{J}$, tổng cộng $\qty{4.31e-5}{J}$.
+(d) Với quả cầu trong @ex:pot-ball, $kQ^2/R = \qty{8.99e9}{N m^2/C^2} \times (\qty{2.0e-8}{C})^2/\qty{0.050}{m} = \qty{7.19e-5}{J}$. Bên trong có $\qty{7.19e-6}{J}$ và bên ngoài có $\qty{3.60e-5}{J}$, tổng cộng $\qty{4.32e-5}{J}$.
 :::
 
 ::: answer exr:pot-proton-energy
@@ -383,7 +373,7 @@ Với (a), một điểm bền là một cực tiểu của $qV$. Điện thế 
 :::
 
 ::: answer exr:pot-tray-lab
-(a) Có: $(V_+ + V_-)/2 = \qty{4.39}{V}$. (b) \qty{0.57}{V/cm}. (c) \qty{5.24}{V} và \qty{3.76}{V}, nên \qty{0.74}{V/cm}, cao hơn mô hình 1 %. (d) \qty{1.14}{V} tại vỏ lon $+$ và \qty{0.92}{V} tại vỏ lon $-$.
+(a) Có: $(V_+ + V_-)/2 = \qty{4.39}{V}$. (b) \qty{0.57}{V/cm}. (c) \qty{5.24}{V} và \qty{3.76}{V}, nên \qty{0.74}{V/cm}, thấp hơn mô hình 1 %. (d) \qty{1.14}{V} tại vỏ lon $+$ và \qty{0.92}{V} tại vỏ lon $-$.
 :::
 
 ::: solution exr:pot-tray-lab
@@ -391,7 +381,7 @@ Với (a), một điểm bền là một cực tiểu của $qV$. Điện thế 
 
 (b) $E \approx (\qty{4.96}{V} - \qty{3.82}{V})/\qty{2.0}{cm} = \qty{0.57}{V/cm}$.
 
-(c) Khoảng điện áp giữa hai vỏ lon là $V_+ - V_- = \qty{6.94}{V}$. Đổi thang, $\qty{9}{V} \times (4{,}96 - 0{,}92)/6{,}94 = \qty{5.24}{V}$ và $\qty{9}{V} \times (3{,}82 - 0{,}92)/6{,}94 = \qty{3.76}{V}$. Điện trường là $(\qty{5.239}{V} - \qty{3.761}{V})/\qty{2.0}{cm} = \qty{0.74}{V/cm}$. Giá trị này cao hơn giá trị của mô hình, \qty{0.73}{V/cm}, 1 %, nằm gọn trong độ bất định do vị trí của que đo.
+(c) Khoảng điện áp giữa hai vỏ lon là $V_+ - V_- = \qty{6.94}{V}$. Đổi thang, $\qty{9}{V} \times (4{,}96 - 0{,}92)/6{,}94 = \qty{5.24}{V}$ và $\qty{9}{V} \times (3{,}82 - 0{,}92)/6{,}94 = \qty{3.76}{V}$. Điện trường là $(\qty{5.239}{V} - \qty{3.761}{V})/\qty{2.0}{cm} = \qty{0.74}{V/cm}$. Giá trị này thấp hơn giá trị của mô hình, \qty{0.75}{V/cm}, 1 %, nằm gọn trong độ bất định do vị trí của que đo.
 
 (d) Nước sát vỏ lon $+$ ở \qty{7.86}{V}, nên $\qty{9.00}{V} - \qty{7.86}{V} = \qty{1.14}{V}$ bị mất tại vỏ lon đó. Nước sát vỏ lon $-$ cao hơn nó \qty{0.92}{V}.
 :::

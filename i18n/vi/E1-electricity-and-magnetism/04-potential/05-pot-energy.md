@@ -1,7 +1,7 @@
 ---
 title: Năng lượng của các điện tích và của trường
 source: content/E1-electricity-and-magnetism/04-potential/05-pot-energy.md
-source_hash: "fb191d0c"
+source_hash: "9b8ecc6f"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,14 +46,18 @@ Từ $r = 0$ tới $R$,
 $$ U = \frac{3kQ^2}{R^6}\,\frac{R^5}{5} = \frac{3}{5}\frac{kQ^2}{R} . $$ {#eq:pot-ball-energy}
 :::
 
-Với cùng điện tích và bán kính, quả cầu đặc có $3/5$ và mặt cầu có $1/2$ của $kQ^2/R$. Trong quả cầu đặc, một phần điện tích nằm gần tâm, gần phần điện tích còn lại, nên tốn nhiều công hơn để xây. Quả cầu nhựa của @ex:pot-ball có $U = 0.6 \times \qty{8.99e9}{N m^2/C^2} \times (\qty{2.0e-8}{C})^2/\qty{0.050}{m} = \qty{4.3e-5}{J}$, một năng lượng nhỏ.
+Với cùng điện tích và bán kính, quả cầu đặc có $3/5$ và mặt cầu có $1/2$ của $kQ^2/R$. Trong quả cầu đặc, một phần điện tích nằm gần tâm, gần phần điện tích còn lại, nên tốn nhiều công hơn để xây. @fig:pot-build-sphere so sánh hai cách xây. Quả cầu nhựa của @ex:pot-ball có $U = 0{,}6 \times \qty{8.99e9}{N m^2/C^2} \times (\qty{2.0e-8}{C})^2/\qty{0.050}{m} = \qty{4.3e-5}{J}$, một năng lượng nhỏ.
+
+::: figure fig:pot-build-sphere {fig=e1-04-build-sphere width=0.8}
+Công để xây một quả cầu tích điện. Mỗi phần điện tích mới $\mathrm{d}q$ được đưa vào ở điện thế $V$ của điện tích $q$ đã có sẵn, và diện tích dưới đường cong là $U/(kQ^2/R)$. Với mặt cầu, $V = kq/R$ là một đường thẳng (nét đứt), và diện tích bằng $1/2$, một nửa hình vuông $QV$. Với quả cầu đặc, $V = (kQ/R)(q/Q)^{2/3}$ tại mặt của phần đã xây. Đường cong nằm cao hơn, và diện tích bằng $3/5$, lớn hơn $1/10$.
+:::
 
 ::: example ex:pot-dome (Năng lượng của vòm máy Van de Graaff)
 Máy phát của trường học ở @est:pot-van-de-graaff có một vòm bán kính $R = \qty{0.15}{m}$ ở $V = \qty{450}{kV}$ và mang điện tích $Q = \qty{7.5}{\mu C}$. Vòm giữ bao nhiêu năng lượng? So sánh nó với một cục pin $\qty{9}{V}$, có thể đưa được khoảng $\qty{0.5}{A h} = \qty{1800}{C}$.
 
 Vòm là một mặt cầu, nên theo @eq:pot-shell-energy
 $$ U = \tfrac12 QV = \tfrac12 \times \qty{7.5e-6}{C} \times \qty{4.5e5}{V} = \qty{1.7}{J} . $$
-Cục pin cho $\qty{1800}{C} \times \qty{9}{V} = \qty{1.6e4}{J}$, nhiều hơn mười nghìn lần. Vòm có điện áp cao nhưng điện tích nhỏ. Một tia lửa từ nó làm bạn giật mình, nhưng năng lượng của nó cỡ năng lượng của một quả bóng $\qty{170}{g}$ rơi $\qty{1}{m}$.
+Cục pin cho $\qty{1800}{C} \times \qty{9}{V} = \qty{1.6e4}{J}$, nhiều hơn mười nghìn lần. Vòm có điện áp cao nhưng điện tích nhỏ. Một tia lửa từ nó làm bạn nhói đau, nhưng năng lượng của nó cỡ năng lượng của một quả bóng $\qty{170}{g}$ rơi $\qty{1}{m}$.
 :::
 
 ::: estimate est:pot-electron-radius (Electron lớn cỡ nào?)
@@ -65,9 +69,9 @@ với $ke^2 = \qty{1.440}{MeV fm}$, một giá trị tiện dùng cho nguyên t�
 ::: estimate est:pot-fission (Vì sao một hạt nhân urani tách đôi)
 Một hạt nhân có bán kính $R \approx r_0A^{1/3}$, với $A$ là số proton và neutron và $r_0 \approx \qty{1.2}{fm}$ [@krane1988]. Một hạt nhân [urani 235]{.idx sub="sự phân hạch của"} đã bắt một neutron có $Z = 92$ proton và $A = 236$, nên $R = \qty{7.42}{fm}$. Coi điện tích $Ze$ của nó như một quả cầu tích điện đều. Theo @eq:pot-ball-energy, năng lượng điện của nó là
 $$ U = \frac35\,\frac{k(Ze)^2}{R} = 0.6 \times \frac{92^2 \times \qty{1.440}{MeV fm}}{\qty{7.42}{fm}} = \qty{986}{MeV} . $$
-Tách nó thành hai nửa bằng nhau với $Z = 46$ và $A = 118$, nên $R = \qty{5.89}{fm}$ và mỗi nửa có $U = \qty{311}{MeV}$. Khi ở xa nhau, hai nửa giữ $\qty{621}{MeV}$, nên sự tách đôi làm năng lượng điện giảm $\qty{365}{MeV}$.
+Tách nó thành hai nửa bằng nhau với $Z = 46$ và $A = 118$, nên $R = \qty{5.886}{fm}$ và mỗi nửa có $U = \qty{310.6}{MeV}$. Khi ở xa nhau, hai nửa giữ $\qty{621}{MeV}$, nên sự tách đôi làm năng lượng điện giảm $\qty{365}{MeV}$.
 
-Lực hạt nhân tác dụng theo chiều ngược lại: hai nửa có nhiều mặt ngoài hơn một quả cầu, và mỗi nucleon ở mặt ngoài bị giữ kém chặt hơn. Năng lượng giải phóng thực là khoảng $\qty{200}{MeV}$ [@krane1988]. Phần lớn của nó là động năng của hai nửa, bị lực đẩy giữa chúng đẩy ra xa nhau. Khi tiếp xúc, tâm của chúng cách nhau $\qty{11.8}{fm}$, và lực đẩy có năng lượng $k(46e)^2/\qty{11.8}{fm} = \qty{259}{MeV}$, @fig:pot-fission. Các nửa thật tách ra dưới dạng những giọt bị kéo dài, xa nhau hơn thế, và nhận ít hơn. Năm 1939, [Meitner]{.idx key="Meitner, Lise"} và [Frisch]{.idx key="Frisch, Otto Robert"} đã làm ước lượng này từ điện tích và bán kính của hạt nhân, và tìm được khoảng 200 MeV [@meitner1939].
+Lực hạt nhân tác dụng theo chiều ngược lại: hai nửa có nhiều mặt ngoài hơn một quả cầu, và mỗi nucleon ở mặt ngoài bị giữ kém chặt hơn. Năng lượng giải phóng thực là khoảng $\qty{200}{MeV}$ [@krane1988]. Phần lớn của nó là động năng của hai nửa, bị lực đẩy giữa chúng đẩy ra xa nhau. Khi tiếp xúc, tâm của chúng cách nhau $2R = \qty{11.77}{fm}$, và lực đẩy có năng lượng $k(46e)^2/\qty{11.77}{fm} = \qty{259}{MeV}$, @fig:pot-fission. Các nửa thật tách ra dưới dạng những giọt bị kéo dài, xa nhau hơn thế, và nhận ít hơn. Năm 1939, [Meitner]{.idx key="Meitner, Lise"} và [Frisch]{.idx key="Frisch, Otto Robert"} đã làm ước lượng này từ điện tích và bán kính của hạt nhân, và tìm được khoảng 200 MeV [@meitner1939].
 :::
 
 ::: figure fig:pot-fission {fig=e1-04-fission width=0.8}
@@ -91,7 +95,11 @@ $$ u_E = \frac{\varepsilon_0E^2}{2} . $$ {#eq:pot-energy-density}
 Với các điện tích đứng yên, hai bức tranh cho cùng một tổng, và dùng bức tranh nào cũng được. Bức tranh của trường là bức tranh còn đứng vững về sau. Một sóng vô tuyến mang năng lượng qua không gian trống, xa mọi điện tích. Chương 13 tìm ra rằng năng lượng của nó là $u_E$ của điện trường của nó cộng một số hạng tương tự cho từ trường của nó.
 
 ::: estimate est:pot-storm-energy (Năng lượng trong không khí của một cơn giông)
-Khi [trời đẹp]{.idx key="điện trường khi trời quang"}, điện trường gần mặt đất vào khoảng $\qty{100}{V/m}$ [@feynman1964]. Theo @eq:pot-energy-density, năng lượng trên một đơn vị thể tích của nó là $\tfrac12 \times \const[3]{epsilon_0} \times (\qty{100}{V/m})^2 = \qty{4.4e-8}{J/m^3}$. Ở điện trường đánh thủng của không khí, $\qty{3e6}{V/m}$, nó bằng $\qty{40}{J/m^3}$. Không khí không giữ được nhiều hơn, còn xăng chứa khoảng $\qty{3e10}{J/m^3}$. Bên trong một đám mây giông, người ta đo được những điện trường $\qty{1e5}{V/m}$ và lớn hơn [@rakov2003]. Lấy điện trường này trong một khối không khí cạnh $\qty{5}{km}$. Khi đó $u_E = \qty{0.044}{J/m^3}$, thể tích là $\qty{1.25e11}{m^3}$, và năng lượng vào khoảng $\qty{5e9}{J}$. Kết quả này khớp với 1 tới 10 GJ của một tia sét trong @est:pot-lightning. Năng lượng của tia sét đã được tích trữ trong trường của đám mây.
+Khi [trời đẹp]{.idx key="điện trường khi trời quang"}, điện trường gần mặt đất vào khoảng $\qty{100}{V/m}$ [@feynman1964]. Theo @eq:pot-energy-density, năng lượng trên một đơn vị thể tích của nó là $\tfrac12 \times \const[3]{epsilon_0} \times (\qty{100}{V/m})^2 = \qty{4.4e-8}{J/m^3}$. Ở điện trường đánh thủng của không khí, $\qty{3e6}{V/m}$, nó bằng $\qty{40}{J/m^3}$. Không khí không giữ được nhiều hơn, còn xăng chứa khoảng $\qty{3e10}{J/m^3}$. @fig:pot-air-energy biểu diễn các giá trị này trên cùng một thang. Bên trong một đám mây giông, người ta đo được những điện trường $\qty{1e5}{V/m}$ và lớn hơn [@rakov2003]. Lấy điện trường này trong một khối không khí cạnh $\qty{5}{km}$. Khi đó $u_E = \qty{0.044}{J/m^3}$, thể tích là $\qty{1.25e11}{m^3}$, và năng lượng vào khoảng $\qty{5.5e9}{J}$. Kết quả này khớp với 1 tới 10 GJ của một tia sét trong @est:pot-lightning. Năng lượng của tia sét đã được tích trữ trong trường của đám mây.
+:::
+
+::: figure fig:pot-air-energy {fig=e1-04-air-energy width=0.8}
+Năng lượng trên một đơn vị thể tích $u_E = \varepsilon_0E^2/2$ của điện trường trong không khí, @est:pot-storm-energy, trên thang logarit. Nó bằng \qty{4.4e-8}{J/m^3} khi trời đẹp, \qty{0.044}{J/m^3} trong một đám mây giông và \qty{40}{J/m^3} ở điện trường đánh thủng, nơi đường thẳng dừng lại. Xăng (nét đứt) chứa khoảng \qty{3e10}{J/m^3}, gần $10^9$ lần nhiều hơn.
 :::
 
 ::: check chk:pot-energy

@@ -65,7 +65,7 @@ title: Solutions
 $$ V = 4\,\frac{kq}{r} = \frac{4 \times \qty{8.99e9}{N m^2/C^2} \times \qty{2.0e-9}{C}}{\qty{0.0707}{m}} = \qty{1.02e3}{V} . $$
 (b) The potential far away is zero. You move $q_0$ slowly, so its kinetic energy does not change, and the work that you do on $q_0$ is the change of its potential energy: $W = q_0 V = \qty{1.0e-9}{C} \times \qty{1.02e3}{V} = \qty{1.0e-6}{J}$.
 
-(c) The electric force of the four charges pushes $q_0$ away from $O$, against its motion. It does the work $-\Delta U = \qty{-1.0e-6}{J}$ on $q_0$. The two works add to zero, so the kinetic energy of $q_0$ does not change.
+(c) Whatever the path, the electric force of the four charges does the work $-\Delta U = \qty{-1.0e-6}{J}$ on $q_0$. It is negative because the charges repel $q_0$, so on the whole the force acts against its motion. The two works add to zero, so the kinetic energy of $q_0$ does not change.
 :::
 
 ::: answer exr:pot-alpha
@@ -152,16 +152,6 @@ $$ \frac{\partial V}{\partial x} = -\frac{3kpzx}{r^5} , \qquad \frac{\partial V}
 (d) On the axis the line of $\qty{800}{V}$ is about $\qty{0.32}{cm}$ to the left of $B$, and the line of $\qty{400}{V}$ about $\qty{0.34}{cm}$ to the right, $\qty{0.66}{cm}$ apart. So $E \approx \qty{400}{V}/\qty{0.0066}{m} = \qty{6.1e4}{V/m}$, along $+x$. Coulomb's law gives $\qty{6.0e4}{N/C}$ at $B$. A map read by eye gives the field to about 10 %.
 :::
 
-::: answer exr:pot-from-v
-$\mathbf{E} = (-4.0, 3.0, -2.0)\ \mathrm{V/m}$, of size $\qty{5.4}{V/m}$.
-:::
-
-::: solution exr:pot-from-v
-By @eq:pot-gradient,
-$$ E_x = -\frac{\partial V}{\partial x} = -(2ax - by) , \qquad E_y = -\frac{\partial V}{\partial y} = bx , \qquad E_z = -\frac{\partial V}{\partial z} = -c . $$
-At the point, $E_x = -(2 \times 5.0 \times 1.0 - 3.0 \times 2.0)\ \mathrm{V/m} = \qty{-4.0}{V/m}$, $E_y = \qty{3.0}{V/m}$ and $E_z = \qty{-2.0}{V/m}$. The size is $\sqrt{4.0^2 + 3.0^2 + 2.0^2}\ \mathrm{V/m} = \qty{5.4}{V/m}$.
-:::
-
 ::: answer exr:pot-plates-proton
 (a) $\qty{2.5e4}{V/m}$. (b) $\qty{3.1e5}{m/s}$. (c) $\qty{0.80}{cm}$.
 :::
@@ -213,8 +203,8 @@ For the disc of @ex:pot-disc at $z = \qty{1.0}{m}$, $R^2/4z^2 = 0.01/4 = 0.0025$
 $$ V = k\lambda\int_d^{d+L} \frac{\mathrm{d}x}{x} = k\lambda\ln\frac{L + d}{d} . $$
 (b) On the line of the rod, $r_1 = d$ and $r_2 = d + L$. Then @eq:pot-rod gives $k\lambda\ln\left((2d + 2L)/(2d)\right)$, the same.
 
-(c) $k\lambda = \qty{8.99e9}{N m^2/C^2} \times \qty{5.0e-8}{C/m} = \qty{450}{V}$, and $\ln(\qty{25}{cm}/\qty{5.0}{cm}) = \ln 5 = 1.61$, so $V = \qty{723}{V}$. The field is minus the slope:
-$$ E = -\frac{\mathrm{d}V}{\mathrm{d}d} = k\lambda\left(\frac1d - \frac{1}{L + d}\right) = \frac{k\lambda L}{d(L + d)} = \frac{\qty{450}{V} \times \qty{0.20}{m}}{\qty{0.050}{m} \times \qty{0.25}{m}} = \qty{7.19e3}{V/m} . $$
+(c) $k\lambda = \qty{8.99e9}{N m^2/C^2} \times \qty{5.0e-8}{C/m} = \qty{449.5}{V}$, and $\ln(\qty{25}{cm}/\qty{5.0}{cm}) = \ln 5 = 1.609$, so $V = \qty{723}{V}$. The field is minus the slope:
+$$ E = -\frac{\mathrm{d}V}{\mathrm{d}d} = k\lambda\left(\frac1d - \frac{1}{L + d}\right) = \frac{k\lambda L}{d(L + d)} = \frac{\qty{449.5}{V} \times \qty{0.20}{m}}{\qty{0.050}{m} \times \qty{0.25}{m}} = \qty{7.19e3}{V/m} . $$
 It points away from the rod, along its line.
 
 (d) For $d \gg L$, $\ln(1 + L/d) \approx L/d$, so $V \approx k\lambda L/d = kQ/d$, the potential of a point charge.
@@ -301,7 +291,7 @@ with $2\pi\varepsilon_0k = 1/2$.
 
 (c) $kQ^2/(10R) + kQ^2/(2R) = 6kQ^2/(10R) = \tfrac35 kQ^2/R$, @eq:pot-ball-energy. The part inside is $1/6$ of the whole.
 
-(d) For the ball of @ex:pot-ball, $kQ^2/R = \qty{8.99e9}{N m^2/C^2} \times (\qty{2.0e-8}{C})^2/\qty{0.050}{m} = \qty{7.19e-5}{J}$. Inside there is $\qty{7.19e-6}{J}$ and outside $\qty{3.60e-5}{J}$, together $\qty{4.31e-5}{J}$.
+(d) For the ball of @ex:pot-ball, $kQ^2/R = \qty{8.99e9}{N m^2/C^2} \times (\qty{2.0e-8}{C})^2/\qty{0.050}{m} = \qty{7.19e-5}{J}$. Inside there is $\qty{7.19e-6}{J}$ and outside $\qty{3.60e-5}{J}$, together $\qty{4.32e-5}{J}$.
 :::
 
 ::: answer exr:pot-proton-energy
@@ -379,7 +369,7 @@ For (a), a stable point is a minimum of $qV$. Can the potential at a point of em
 :::
 
 ::: answer exr:pot-tray-lab
-(a) Yes: $(V_+ + V_-)/2 = \qty{4.39}{V}$. (b) \qty{0.57}{V/cm}. (c) \qty{5.24}{V} and \qty{3.76}{V}, so \qty{0.74}{V/cm}, 1 % above the model. (d) \qty{1.14}{V} at the $+$ tin and \qty{0.92}{V} at the $-$ tin.
+(a) Yes: $(V_+ + V_-)/2 = \qty{4.39}{V}$. (b) \qty{0.57}{V/cm}. (c) \qty{5.24}{V} and \qty{3.76}{V}, so \qty{0.74}{V/cm}, 1 % below the model. (d) \qty{1.14}{V} at the $+$ tin and \qty{0.92}{V} at the $-$ tin.
 :::
 
 ::: solution exr:pot-tray-lab
@@ -387,7 +377,7 @@ For (a), a stable point is a minimum of $qV$. Can the potential at a point of em
 
 (b) $E \approx (\qty{4.96}{V} - \qty{3.82}{V})/\qty{2.0}{cm} = \qty{0.57}{V/cm}$.
 
-(c) The span between the tins is $V_+ - V_- = \qty{6.94}{V}$. Scaled, $\qty{9}{V} \times (4.96 - 0.92)/6.94 = \qty{5.24}{V}$ and $\qty{9}{V} \times (3.82 - 0.92)/6.94 = \qty{3.76}{V}$. The field is $(\qty{5.239}{V} - \qty{3.761}{V})/\qty{2.0}{cm} = \qty{0.74}{V/cm}$. This is 1 % above the model value \qty{0.73}{V/cm}, well within the uncertainty of the place of the probe.
+(c) The span between the tins is $V_+ - V_- = \qty{6.94}{V}$. Scaled, $\qty{9}{V} \times (4.96 - 0.92)/6.94 = \qty{5.24}{V}$ and $\qty{9}{V} \times (3.82 - 0.92)/6.94 = \qty{3.76}{V}$. The field is $(\qty{5.239}{V} - \qty{3.761}{V})/\qty{2.0}{cm} = \qty{0.74}{V/cm}$. This is 1 % below the model value \qty{0.75}{V/cm}, well within the uncertainty of the place of the probe.
 
 (d) The water next to the $+$ tin is at \qty{7.86}{V}, so $\qty{9.00}{V} - \qty{7.86}{V} = \qty{1.14}{V}$ is lost at that tin. The water next to the $-$ tin is \qty{0.92}{V} above it.
 :::

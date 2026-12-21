@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/E1-electricity-and-magnetism/04-potential/exercises.md
-source_hash: "0cfcc8a3"
+source_hash: "7462a288"
 translator: agent
 reviewed_by: ""
 ---
@@ -56,10 +56,6 @@ Một điện tích $+3q$ đặt ở gốc toạ độ, và một điện tích 
 
 ::: figure fig:pot-exr-rank-map {fig=e1-04-exr-rank-map width=1}
 Các đường đẳng thế của $+\qty{4.0}{nC}$ và $-\qty{2.0}{nC}$, cứ $\qty{200}{V}$ một đường, tính từ @eq:pot-superposition, với bốn điểm từ $A$ đến $D$ (@exr:pot-rank-map). Đường đẳng thế $V = 0$ được vẽ đậm hơn.
-:::
-
-::: exercise exr:pot-from-v {level=1 kind=computation}
-Trong một miền không gian, điện thế là $V = a x^2 - b x y + c z$, với $a = \qty{5.0}{V/m^2}$, $b = \qty{3.0}{V/m^2}$ và $c = \qty{2.0}{V/m}$. Tìm điện trường tại điểm $(x, y, z) = (\qty{1.0}{m}, \qty{2.0}{m}, 0)$, và độ lớn của nó.
 :::
 
 ::: exercise exr:pot-plates-proton {level=2 kind=computation}

@@ -1,0 +1,7 @@
+# The labels of figs/E1/e1-04-four-sides.py in Vietnamese.
+'$42.86$': '$42{,}86$'
+'$52.68$': '$52{,}68$'
+'$18.75$': '$18{,}75$'
+'$7.14$': '$7{,}14$'
+'$9.82$': '$9{,}82$'
+'Five square grids of three by three cells, each with a number in each cell. Four of them have one side drawn in colour, the side at 100 volts: the top, the left, the bottom and the right, in turn. Each is the same solution turned by a quarter turn: 42.86, 52.68 and 42.86 next to the hot side, 18.75, 25 and 18.75 in the middle row, and 7.14, 9.82 and 7.14 at the far side. Plus signs join the four grids, and an equals sign leads to a fifth grid with all four sides in colour and 100 in every cell. The centre of each of the four grids reads 25.': 'Năm lưới vuông ba nhân ba ô, mỗi ô ghi một số. Bốn lưới đầu có một cạnh vẽ màu, là cạnh ở 100 vôn: lần lượt cạnh trên, cạnh trái, cạnh dưới và cạnh phải. Mỗi lưới là cùng một nghiệm được quay một phần tư vòng: 42,86; 52,68 và 42,86 sát cạnh nóng, 18,75; 25 và 18,75 ở hàng giữa, và 7,14; 9,82 và 7,14 ở phía xa. Các dấu cộng nối bốn lưới, và một dấu bằng dẫn tới lưới thứ năm có cả bốn cạnh vẽ màu và mọi ô ghi 100. Ô giữa của mỗi lưới trong bốn lưới đầu ghi 25.'

@@ -32,7 +32,7 @@ $$ \qty{1}{eV} = e \times \qty{1}{V} = \const[full]{e} \times \qty{1}{V} = \qty{
 Since 2019 the elementary charge is exact, so this value is exact too. The electronvolt fits the energies of atoms and molecules. With its multiples keV, MeV, GeV and TeV it also fits nuclei and particles. @fig:pot-electronvolt places some energies on one scale.
 
 ::: figure fig:pot-electronvolt {fig=e1-04-electronvolt width=1}
-Energies in electronvolts on a scale of powers of ten. From the bottom: the thermal energy $k_\mathrm{B}T$ at room temperature, the photons of visible light, and the energy to free the electron of hydrogen. Then the electron accelerated through $\qty{100}{V}$ in @ex:pot-electron-gun, and the energy of an X-ray tube. At the top: the rest energies $mc^2$ of the electron and the proton, and the energy of the fission of a uranium nucleus.
+Energies in electronvolts on a scale of powers of ten. From the left: the thermal energy $k_\mathrm{B}T$ at room temperature, the photons of visible light, and the energy to free the electron of hydrogen. Then the electron accelerated through $\qty{100}{V}$ in @ex:pot-electron-gun, and the energy of an X-ray tube. At the right: the rest energy $mc^2$ of the electron, the energy of the fission of a uranium nucleus and the rest energy of the proton.
 :::
 
 ::: example ex:pot-electron-gun (An electron accelerated through 100 V)
@@ -42,7 +42,7 @@ The electron has the charge $-e$, and it moves from $V = 0$ to $V = \qty{100}{V}
 $$ v = \sqrt{\frac{2K}{m_\mathrm{e}}} = \sqrt{\frac{2 \times \qty{1.602e-17}{J}}{\const[4]{m_e}}} = \qty{5.93e6}{m/s} . $$
 This is 1.98 % of the speed of light. The kinetic energy is $\qty{100}{eV}$ and the rest energy of the electron is $m_\mathrm{e}c^2 = \qty{511}{keV}$, so their ratio is $2.0 \times 10^{-4}$, and Newton's formula for $K$ is good to a few parts in $10^4$.
 
-The proton gains the same energy, $\qty{100}{eV}$, because its charge has the same size. Its mass is 1836 times larger, so its speed is $\sqrt{1836} = 42.8$ times smaller, $\qty{1.38e5}{m/s}$. The same voltage gives the same energy to the two particles, but not the same speed.
+The proton gains the same energy, $\qty{100}{eV}$, because its charge has the same size. Its mass is 1836 times larger, so its speed is $\sqrt{1836} = 42.85$ times smaller, $\qty{1.38e5}{m/s}$. The same voltage gives the same energy to the two particles, but not the same speed.
 :::
 
 ::: figure fig:pot-electron-gun {fig=e1-04-electron-gun width=1}
@@ -79,7 +79,7 @@ The energies of the electron of hydrogen in the circle model, in eV. The potenti
 
 A dipole is a charge $+q$ and a charge $-q$ at the distance $d$ (@sec:efl-dipole). Put the dipole along the $x$ axis with its centre at the origin. At a point $x > d/2$ on the axis, @eq:pot-superposition gives
 $$ V = \frac{kq}{x - d/2} - \frac{kq}{x + d/2} = \frac{kqd}{x^2 - d^2/4} . $$ {#eq:pot-dipole-axis-exact}
-Far away, at $x \gg d$, $V \approx kp/x^2$, with the dipole moment $p = qd$. At a point at the distance $r \gg d$ in a direction at the angle $\theta$ from the axis, the two distances differ by about $d\cos\theta$, and the same steps give
+Far away, at $x \gg d$, $V \approx kp/x^2$, with the dipole moment $p = qd$. At a point at the distance $r \gg d$ in a direction at the angle $\theta$ from the axis, measured from the side of $+q$, the two distances differ by about $d\cos\theta$, and the same steps give
 $$ V \approx \frac{kp\cos\theta}{r^2} . $$ {#eq:pot-dipole}
 The potential of a dipole falls as $1/r^2$, one power faster than the potential of one charge, because the two charges nearly cancel. On the bisector, $\theta = 90^\circ$, $V = 0$ at every distance.
 
@@ -97,7 +97,7 @@ The potential along the axis of the dipole of @ex:pot-dipole-axis, with $+q$ at 
 
 ## How large are voltages?
 
-The largest voltage that a charged body can hold in air is limited by the breakdown of the air, near $E_\mathrm{b} = \qty{3e6}{V/m}$ (@sec:efl-field) [@purcell2013]. A sphere of radius $R$ with the charge $Q$ is, outside, like a point charge at its centre (Chapter 3). So its potential is $V = kQ/R$, and the field at its surface is $E = kQ/R^2 = V/R$. The air breaks down when $V/R$ reaches $E_\mathrm{b}$, so the largest potential is
+The largest voltage that a charged body can hold in air is limited by the breakdown of the air, near $E_\mathrm{b} = \qty{3e6}{V/m}$ (@sec:efl-field) [@purcell2013]. A metal sphere of radius $R$ with the charge $Q$, far from other charges, is, outside, like a point charge at its centre (Chapter 3). So its potential is $V = kQ/R$, and the field at its surface is $E = kQ/R^2 = V/R$. The air breaks down when $V/R$ reaches $E_\mathrm{b}$, so the largest potential is
 $$ V_\mathrm{max} = E_\mathrm{b}R . $$ {#eq:pot-sphere-limit}
 A large sphere holds a large voltage, and a sharp point holds almost none.
 
@@ -108,7 +108,7 @@ A large sphere holds a large voltage, and a sharp point holds almost none.
 ::: estimate est:pot-van-de-graaff (Van de Graaff generators)
 A school [Van de Graaff generator]{.idx} has a metal dome of radius about $R = \qty{0.15}{m}$. By @eq:pot-sphere-limit it can reach
 $$ V_\mathrm{max} = \qty{3e6}{V/m} \times \qty{0.15}{m} = \qty{4.5e5}{V} , $$
-about $\qty{450}{kV}$, with the charge $Q = V_\mathrm{max}R/k = \qty{7.5}{\mu C}$ on the dome. In 1933 Robert Van de Graaff, Karl Compton and Lawrence Van Atta described a machine for $\qty{10}{MV}$ with two aluminium spheres 15 feet ($\qty{4.6}{m}$) across, for the acceleration of nuclear particles [@vandegraaff1933]. With $R = \qty{2.29}{m}$ our estimate gives $\qty{6.9}{MV}$ in dry air. Real spheres have seams and dust that break down sooner, and damp air breaks down sooner too. So the later machines were put in steel tanks filled with a gas at high pressure, which breaks down at a much higher field.
+about $\qty{450}{kV}$, with the charge $Q = V_\mathrm{max}R/k = \qty{7.5}{\mu C}$ on the dome. In 1933 Robert Van de Graaff, Karl Compton and Lester Van Atta described a machine for $\qty{10}{MV}$ with two aluminium spheres 15 feet ($\qty{4.6}{m}$) across, for the acceleration of nuclear particles [@vandegraaff1933]. One sphere was charged positive and the other negative, so the voltage between them is about twice the potential of one sphere. With $R = \qty{2.29}{m}$ our estimate gives $\qty{6.9}{MV}$ for each sphere in dry air, about $\qty{14}{MV}$ between the two. Real spheres have seams and dust that break down sooner, and damp air breaks down sooner too. So the later machines were put in steel tanks filled with a gas at high pressure, which breaks down at a much higher field.
 :::
 
 ::: estimate est:pot-lightning (The voltage and the energy of lightning)

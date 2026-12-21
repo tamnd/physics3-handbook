@@ -54,10 +54,6 @@ Put a dipole $\mathbf{p} = p\,\hat{\mathbf{z}}$ at the origin. Far away its pote
 The equipotentials of $+\qty{4.0}{nC}$ and $-\qty{2.0}{nC}$, every $\qty{200}{V}$, computed from @eq:pot-superposition, with four points $A$ to $D$ (@exr:pot-rank-map). The equipotential $V = 0$ is darker.
 :::
 
-::: exercise exr:pot-from-v {level=1 kind=computation}
-In a region of space the potential is $V = a x^2 - b x y + c z$, with $a = \qty{5.0}{V/m^2}$, $b = \qty{3.0}{V/m^2}$ and $c = \qty{2.0}{V/m}$. Find the field at the point $(x, y, z) = (\qty{1.0}{m}, \qty{2.0}{m}, 0)$, and its size.
-:::
-
 ::: exercise exr:pot-plates-proton {level=2 kind=computation}
 Two large parallel plates are $d = \qty{2.0}{cm}$ apart, and the potential difference between them is $\Delta V = \qty{500}{V}$. A proton leaves the positive plate from rest. (a) Find the field between the plates. (b) Find the speed of the proton when it reaches the negative plate. (c) At what distance from the positive plate is its kinetic energy $\qty{200}{eV}$?
 :::
@@ -65,7 +61,7 @@ Two large parallel plates are $d = \qty{2.0}{cm}$ apart, and the potential diffe
 ## Continuous charges
 
 ::: exercise exr:pot-ring-electron {level=1 kind=computation}
-An electron starts from rest on the axis of the ring of @ex:pot-ring, $\qty{10}{cm}$ from its centre. (a) Through what potential difference does it fall on its way to the centre? (b) How fast does it pass the centre? (c) Where does it stop again, and what does it do next?
+An electron starts from rest on the axis of the ring of @ex:pot-ring, $\qty{10}{cm}$ from its centre. (a) Through what potential difference does it move on its way to the centre? (b) How fast does it pass the centre? (c) Where does it stop again, and what does it do next?
 :::
 
 ::: exercise exr:pot-disc-limits {level=2 kind=derivation}

@@ -1,0 +1,12 @@
+# The labels of figs/E1/e1-04-bead-work.py in Vietnamese.
+'(a)~the bead moved from A to B': '(a)~hạt cườm đi từ A tới B'
+'(b)~the works and the energies': '(b)~các công và các thế năng'
+'$\mathbf{F}_\mathrm{hand}$': '$\mathbf{F}_\mathrm{tay}$'
+'$W_\mathrm{hand}$': '$W_\mathrm{tay}$'
+'$0.10\ \mathrm{m}$': '$0{,}10\ \mathrm{m}$'
+'$0.30\ \mathrm{m}$': '$0{,}30\ \mathrm{m}$'
+'$-6.0$': '$-6{,}0$'
+'$+6.0$': '$+6{,}0$'
+'$3.0$': '$3{,}0$'
+'$9.0$': '$9{,}0$'
+'Two panels. The first shows a fixed charged ball Q and a bead q carried along a straight line from A, 0.30 metres from the ball, to B, 0.10 metres from it. On the bead, half way, the electric force points away from the ball and the push of the hand points toward it, with the same length. The second is a bar chart in microjoules: the work of the electric force is a bar down to minus 6.0, the work of the hand a bar up to plus 6.0, and the potential energy of the pair is a bar of 3.0 at A and a bar of 9.0 at B.': 'Hai hình. Hình thứ nhất cho một quả cầu tích điện Q được giữ cố định và một hạt cườm q được mang theo một đường thẳng từ A, cách quả cầu 0,30 mét, tới B, cách quả cầu 0,10 mét. Trên hạt cườm, ở nửa đường, lực điện hướng ra xa quả cầu còn lực đẩy của tay hướng về phía quả cầu, hai mũi tên dài bằng nhau. Hình thứ hai là một biểu đồ cột tính bằng micrô jun: công của lực điện là một cột đi xuống tới âm 6,0, công của tay là một cột đi lên tới cộng 6,0, và thế năng của cặp là một cột 3,0 tại A và một cột 9,0 tại B.'

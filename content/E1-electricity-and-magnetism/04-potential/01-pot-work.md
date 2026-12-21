@@ -30,9 +30,9 @@ Go from $A$ to $B$ along one path and back to $A$ along another. The work on the
 $$ \oint \mathbf{E}\cdot\mathrm{d}\mathbf{l} = 0 \quad \text{for every closed loop.} $$ {#eq:pot-loop}
 A force whose work round every closed loop is zero is a conservative force (M1, Chapter 6). Gravity and the force of a spring are conservative; friction is not. So the electric force of charges at rest is conservative too.
 
-@eq:pot-loop has a local form. By [Stokes's theorem]{.idx key="Stokes' theorem"} (math3:N2, Chapter 12), the integral of $\mathbf{E}$ round a small loop equals the curl $\nabla\times\mathbf{E}$ times the area of the loop. Since the integral is zero for every small loop,
+@eq:pot-loop has a local form. By [Stokes's theorem]{.idx key="Stokes' theorem"} (math3:N2, Chapter 15), the integral of $\mathbf{E}$ round a small loop equals the component of the curl $\nabla\times\mathbf{E}$ along the normal of the loop, times the area of the loop. Since the integral is zero for every small loop in every direction,
 $$ \nabla\times\mathbf{E} = \mathbf{0} . $$ {#eq:pot-curl}
-A field with zero curl has no whirls: its field lines never close on themselves. The lines of Chapter 2 start on positive charges and end on negative ones, as this says. Chapter 10 shows that a changing magnetic field makes an electric field whose lines do close. Then @eq:pot-loop fails, and the work round a loop is the voltage of a generator. In this chapter all charges are at rest.
+A field with zero curl has no whirls: its field lines never close on themselves. The lines of Chapter 2 start on positive charges and end on negative ones, as this says. Chapter 10 shows that a changing magnetic field makes an electric field whose lines do close. Then @eq:pot-loop fails, and the work per unit charge round a loop is the voltage of a generator. In this chapter all charges are at rest.
 
 ## The potential energy of two charges
 
@@ -40,7 +40,7 @@ Because the work does not depend on the path, we can define a potential energy $
 $$ U = \frac{k q_1 q_2}{r} . $$ {#eq:pot-pair-energy}
 This is the **electric potential energy** of the pair: the work that the electric force does when the two charges move from the distance $r$ to infinitely far apart. It belongs to the pair, not to one of the charges.
 
-The sign tells the story, @fig:pot-pair-energy. For like charges $U > 0$, and $U$ grows as they come closer: you must push them together, and they give the energy back when they fly apart. For unlike charges $U < 0$, and $U$ falls as they come closer: they pull each other in, and you must do work to separate them. A pair with $U < 0$ and too little kinetic energy to escape is bound. An atom is such a pair.
+The sign tells the story, @fig:pot-pair-energy. For like charges $U > 0$, and $U$ grows as they come closer: you must push them together, and they give the energy back when they fly apart. For unlike charges $U < 0$, and $U$ falls as they come closer: they pull each other in, and you must do work to separate them. A pair with $U < 0$ and too little kinetic energy to escape is bound. A hydrogen atom is such a pair.
 
 ::: figure fig:pot-pair-energy {fig=e1-04-pair-energy width=0.8}
 The potential energy of two charges against their distance $r$, in units of $k|q_1 q_2|/r_0$, where $r_0$ is a reference distance. Like charges (solid) have $U > 0$, and the curve falls as they move apart: the force pushes them apart. Unlike charges (dashed) have $U < 0$, and the curve rises toward zero: the force pulls them together. The force is minus the slope of the curve.
@@ -53,7 +53,11 @@ A small ball with $Q = \qty{50}{nC}$ is fixed on an insulating stand. You carry 
 
 By @eq:pot-work-point the electric force does the work
 $$ W = kqQ\left(\frac{1}{r_A} - \frac{1}{r_B}\right) = \qty{8.99e9}{N m^2/C^2} \times \qty{2.0e-9}{C} \times \qty{5.0e-8}{C} \times \left(\frac{1}{\qty{0.30}{m}} - \frac{1}{\qty{0.10}{m}}\right) = \qty{-6.0e-6}{J} $$
-on the bead. It is negative because the force points away from the ball and the bead moves toward it. You move the bead slowly, so its kinetic energy stays almost zero, and the total work on it is zero. Your hand does $\qty{6.0}{\mu J}$ of positive work on the bead. The potential energy of the pair grows by $\qty{6.0}{\mu J}$, from $\qty{3.0}{\mu J}$ to $\qty{9.0}{\mu J}$. The path does not matter: the result is the same if you carry the bead round the ball first.
+on the bead. It is negative because the force points away from the ball and the bead moves toward it. You move the bead slowly, so its kinetic energy stays almost zero, and the total work on it is zero. Your hand does $\qty{6.0}{\mu J}$ of positive work on the bead. The potential energy of the pair grows by $\qty{6.0}{\mu J}$, from $\qty{3.0}{\mu J}$ to $\qty{9.0}{\mu J}$. @fig:pot-bead-work shows the forces, the works and the energies. The path does not matter: the result is the same if you carry the bead round the ball first.
+:::
+
+::: figure fig:pot-bead-work {fig=e1-04-bead-work width=1}
+The bead of @ex:pot-bead-work. (a) The bead moves slowly from $A$, $\qty{0.30}{m}$ from the ball, to $B$, $\qty{0.10}{m}$ from it. The electric force $\mathbf{F}_E$ points away from the ball and the hand pushes with an equal force toward it. (b) The electric force does $\qty{-6.0}{\mu J}$ of work and the hand $\qty{+6.0}{\mu J}$. The work of the hand goes into the potential energy of the pair, which grows from $\qty{3.0}{\mu J}$ to $\qty{9.0}{\mu J}$.
 :::
 
 ::: example ex:pot-two-protons (Two protons in a nucleus)
@@ -63,8 +67,8 @@ With $e = \const[4]{e}$,
 $$ U = \frac{ke^2}{r} = \frac{\qty{8.99e9}{N m^2/C^2} \times (\const[4]{e})^2}{\qty{2.0e-15}{m}} = \qty{1.15e-13}{J} . $$
 For two water molecules in contact the energy of the bond between them is near $\qty{4e-20}{J}$. The energy of the two protons is more than a million times larger. The [strong nuclear force]{.idx}, which pulls the protons together at these distances, must be stronger still.
 
-If the protons were released, the energy would become kinetic energy. By symmetry each proton gets half, $\qty{5.8e-14}{J}$, and far apart each has the speed
-$$ v = \sqrt{\frac{2 \times \qty{5.77e-14}{J}}{\const[4]{m_p}}} = \qty{8.3e6}{m/s} , $$
+If the protons were released, the energy would become kinetic energy. By symmetry each proton gets half, $\qty{5.75e-14}{J}$, and far apart each has the speed
+$$ v = \sqrt{\frac{2 \times \qty{5.75e-14}{J}}{\const[4]{m_p}}} = \qty{8.3e6}{m/s} , $$
 about 3 % of the speed of light, so Newton's mechanics is good enough.
 :::
 

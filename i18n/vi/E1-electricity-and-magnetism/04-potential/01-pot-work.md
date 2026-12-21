@@ -1,7 +1,7 @@
 ---
 title: Công và thế năng
 source: content/E1-electricity-and-magnetism/04-potential/01-pot-work.md
-source_hash: "93db2a22"
+source_hash: "9691e290"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,9 +34,9 @@ Bây giờ cho $q$ chuyển động ở gần nhiều điện tích cố định
 $$ \oint \mathbf{E}\cdot\mathrm{d}\mathbf{l} = 0 \quad \text{với mọi vòng kín.} $$ {#eq:pot-loop}
 Một lực có công trên mọi vòng kín bằng không là một lực thế (M1, Chương 6). Trọng lực và lực đàn hồi của lò xo là lực thế; lực ma sát thì không. Vậy lực điện của các điện tích đứng yên cũng là lực thế.
 
-@eq:pot-loop có một dạng cục bộ. Theo [định lí Stokes]{.idx} (math3:N2, Chương 12), tích phân của $\mathbf{E}$ trên một vòng nhỏ bằng rôta $\nabla\times\mathbf{E}$ nhân với diện tích của vòng. Vì tích phân đó bằng không với mọi vòng nhỏ,
+@eq:pot-loop có một dạng cục bộ. Theo [định lí Stokes]{.idx} (math3:N2, Chương 15), tích phân của $\mathbf{E}$ trên một vòng nhỏ bằng thành phần của rôta $\nabla\times\mathbf{E}$ theo pháp tuyến của vòng, nhân với diện tích của vòng. Vì tích phân đó bằng không với mọi vòng nhỏ theo mọi hướng,
 $$ \nabla\times\mathbf{E} = \mathbf{0} . $$ {#eq:pot-curl}
-Một trường có rôta bằng không thì không có xoáy: các đường sức của nó không bao giờ khép kín. Các đường sức của Chương 2 bắt đầu trên điện tích dương và kết thúc trên điện tích âm, đúng như điều này nói. Chương 10 cho thấy một từ trường biến thiên tạo ra một điện trường có các đường sức khép kín. Khi đó @eq:pot-loop không còn đúng, và công trên một vòng kín là điện áp của một máy phát điện. Trong chương này, mọi điện tích đều đứng yên.
+Một trường có rôta bằng không thì không có xoáy: các đường sức của nó không bao giờ khép kín. Các đường sức của Chương 2 bắt đầu trên điện tích dương và kết thúc trên điện tích âm, đúng như điều này nói. Chương 10 cho thấy một từ trường biến thiên tạo ra một điện trường có các đường sức khép kín. Khi đó @eq:pot-loop không còn đúng, và công trên một đơn vị điện tích trên một vòng kín là điện áp của một máy phát điện. Trong chương này, mọi điện tích đều đứng yên.
 
 ## Thế năng của hai điện tích
 
@@ -44,7 +44,7 @@ Vì công không phụ thuộc vào đường đi, ta có thể định nghĩa m
 $$ U = \frac{k q_1 q_2}{r} . $$ {#eq:pot-pair-energy}
 Đây là **thế năng điện** của cặp điện tích: công mà lực điện thực hiện khi hai điện tích đi từ khoảng cách $r$ ra xa nhau vô cùng. Nó thuộc về cả cặp, không thuộc về riêng một điện tích nào.
 
-Dấu của nó kể lại câu chuyện, @fig:pot-pair-energy. Với hai điện tích cùng dấu, $U > 0$, và $U$ tăng khi chúng lại gần nhau: bạn phải đẩy chúng lại với nhau, và chúng trả lại năng lượng đó khi bay ra xa nhau. Với hai điện tích trái dấu, $U < 0$, và $U$ giảm khi chúng lại gần nhau: chúng kéo nhau lại, và bạn phải sinh công để tách chúng ra. Một cặp có $U < 0$ mà động năng quá nhỏ để thoát ra thì bị liên kết. Một nguyên tử là một cặp như vậy.
+Dấu của nó kể lại câu chuyện, @fig:pot-pair-energy. Với hai điện tích cùng dấu, $U > 0$, và $U$ tăng khi chúng lại gần nhau: bạn phải đẩy chúng lại với nhau, và chúng trả lại năng lượng đó khi bay ra xa nhau. Với hai điện tích trái dấu, $U < 0$, và $U$ giảm khi chúng lại gần nhau: chúng kéo nhau lại, và bạn phải sinh công để tách chúng ra. Một cặp có $U < 0$ mà động năng quá nhỏ để thoát ra thì bị liên kết. Một nguyên tử hiđrô là một cặp như vậy.
 
 ::: figure fig:pot-pair-energy {fig=e1-04-pair-energy width=0.8}
 Thế năng của hai điện tích theo khoảng cách $r$ giữa chúng, tính theo đơn vị $k|q_1 q_2|/r_0$, trong đó $r_0$ là một khoảng cách quy chiếu. Hai điện tích cùng dấu (đường liền) có $U > 0$, và đường cong đi xuống khi chúng ra xa nhau: lực đẩy chúng ra xa. Hai điện tích trái dấu (nét đứt) có $U < 0$, và đường cong đi lên về phía không: lực kéo chúng lại gần. Lực bằng trừ độ dốc của đường cong.
@@ -57,7 +57,11 @@ Một quả cầu nhỏ có $Q = \qty{50}{nC}$ được giữ cố định trên
 
 Theo @eq:pot-work-point, lực điện thực hiện công
 $$ W = kqQ\left(\frac{1}{r_A} - \frac{1}{r_B}\right) = \qty{8.99e9}{N m^2/C^2} \times \qty{2.0e-9}{C} \times \qty{5.0e-8}{C} \times \left(\frac{1}{\qty{0.30}{m}} - \frac{1}{\qty{0.10}{m}}\right) = \qty{-6.0e-6}{J} $$
-lên hạt cườm. Công này âm vì lực hướng ra xa quả cầu còn hạt cườm đi về phía nó. Bạn di chuyển hạt cườm thật chậm, nên động năng của nó gần như bằng không, và tổng công lên nó bằng không. Tay bạn thực hiện một công dương $\qty{6.0}{\mu J}$ lên hạt cườm. Thế năng của cặp tăng thêm $\qty{6.0}{\mu J}$, từ $\qty{3.0}{\mu J}$ lên $\qty{9.0}{\mu J}$. Đường đi không quan trọng: kết quả vẫn như vậy nếu trước đó bạn mang hạt cườm đi một vòng quanh quả cầu.
+lên hạt cườm. Công này âm vì lực hướng ra xa quả cầu còn hạt cườm đi về phía nó. Bạn di chuyển hạt cườm thật chậm, nên động năng của nó gần như bằng không, và tổng công lên nó bằng không. Tay bạn thực hiện một công dương $\qty{6.0}{\mu J}$ lên hạt cườm. Thế năng của cặp tăng thêm $\qty{6.0}{\mu J}$, từ $\qty{3.0}{\mu J}$ lên $\qty{9.0}{\mu J}$. @fig:pot-bead-work cho thấy các lực, các công và các thế năng. Đường đi không quan trọng: kết quả vẫn như vậy nếu trước đó bạn mang hạt cườm đi một vòng quanh quả cầu.
+:::
+
+::: figure fig:pot-bead-work {fig=e1-04-bead-work width=1}
+Hạt cườm của @ex:pot-bead-work. (a) Hạt cườm đi thật chậm từ $A$, cách quả cầu $\qty{0.30}{m}$, tới $B$, cách quả cầu $\qty{0.10}{m}$. Lực điện $\mathbf{F}_E$ hướng ra xa quả cầu và tay đẩy hạt cườm về phía quả cầu bằng một lực có cùng độ lớn. (b) Lực điện thực hiện công $\qty{-6.0}{\mu J}$ và tay thực hiện công $\qty{+6.0}{\mu J}$. Công của tay chuyển thành thế năng của cặp, tăng từ $\qty{3.0}{\mu J}$ lên $\qty{9.0}{\mu J}$.
 :::
 
 ::: example ex:pot-two-protons (Hai proton trong một hạt nhân)
@@ -67,8 +71,8 @@ Với $e = \const[4]{e}$,
 $$ U = \frac{ke^2}{r} = \frac{\qty{8.99e9}{N m^2/C^2} \times (\const[4]{e})^2}{\qty{2.0e-15}{m}} = \qty{1.15e-13}{J} . $$
 Với hai phân tử nước nằm sát nhau, năng lượng của liên kết giữa chúng vào khoảng $\qty{4e-20}{J}$. Năng lượng của hai proton lớn hơn một triệu lần. [Lực hạt nhân mạnh]{.idx key="lực hạt nhân mạnh"}, lực kéo các proton lại với nhau ở những khoảng cách này, phải còn mạnh hơn nữa.
 
-Nếu các proton được thả ra, năng lượng này sẽ trở thành động năng. Do tính đối xứng, mỗi proton nhận một nửa, $\qty{5.8e-14}{J}$, và khi đã ở xa nhau, mỗi proton có tốc độ
-$$ v = \sqrt{\frac{2 \times \qty{5.77e-14}{J}}{\const[4]{m_p}}} = \qty{8.3e6}{m/s} , $$
+Nếu các proton được thả ra, năng lượng này sẽ trở thành động năng. Do tính đối xứng, mỗi proton nhận một nửa, $\qty{5.75e-14}{J}$, và khi đã ở xa nhau, mỗi proton có tốc độ
+$$ v = \sqrt{\frac{2 \times \qty{5.75e-14}{J}}{\const[4]{m_p}}} = \qty{8.3e6}{m/s} , $$
 khoảng 3 % tốc độ ánh sáng, nên cơ học Newton là đủ tốt.
 :::
 

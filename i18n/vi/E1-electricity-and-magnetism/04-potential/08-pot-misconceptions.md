@@ -1,7 +1,7 @@
 ---
 title: Quan niệm sai
 source: content/E1-electricity-and-magnetism/04-potential/08-pot-misconceptions.md
-source_hash: "0f6a2a72"
+source_hash: "a1c1a629"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Có sáu ý tưởng sai về điện thế thường gặp. Mỗi ý tưởng dưới đây đi kèm với bằng chứng chống lại nó.
 
 ::: misconception mis:pot-same-as-energy (Điện thế và thế năng là một)
-Thế năng $U$ thuộc về một điện tích ở một vị trí, và được đo bằng jun. Điện thế $V$ chỉ thuộc về vị trí, và được đo bằng vôn, tức là jun trên culông (@sec:pot-potential). Một proton và một electron ở cùng một điểm có cùng $V$ nhưng có thế năng trái dấu, $U = qV$. Một điểm có điện thế cao là nơi có năng lượng cao đối với một điện tích dương và năng lượng thấp đối với một điện tích âm. Đó là lí do electron chuyển động về phía điện thế cao hơn.
+Thế năng $U$ thuộc về một điện tích ở một vị trí, và được đo bằng jun. Điện thế $V$ chỉ thuộc về vị trí, và được đo bằng vôn, tức là jun trên culông (@sec:pot-potential). Một proton và một electron ở cùng một điểm có cùng $V$ nhưng có thế năng trái dấu, $U = qV$. Một điểm có điện thế cao là nơi có năng lượng cao đối với một điện tích dương và năng lượng thấp đối với một điện tích âm. Đó là lí do lực điện đẩy electron về phía điện thế cao hơn.
 :::
 
 ::: misconception mis:pot-zero-field (Nơi điện thế bằng không, điện trường bằng không)

@@ -1,7 +1,7 @@
 ---
 title: Điện thế
 source: content/E1-electricity-and-magnetism/04-potential/02-pot-potential.md
-source_hash: "b7079b16"
+source_hash: "d817fcba"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Hiệu điện thế giữa hai điểm $A$ và $B$ bằng trừ công của đi
 $$ V_B - V_A = -\int_A^B \mathbf{E}\cdot\mathrm{d}\mathbf{l} . $$ {#eq:pot-difference}
 :::
 
-Điện thế, cũng như điện trường, là một tính chất của vị trí, do các điện tích khác tạo ra. Nó không phụ thuộc vào $q_0$. Khác với điện trường, nó là một con số không có hướng, nên dễ tính và dễ vẽ hơn. Chỉ hiệu của $V$ mới có ý nghĩa: ta có thể cộng cùng một hằng số vào $V$ ở mọi nơi mà không lực nào thay đổi. Việc chọn điểm có $V = 0$ là việc chọn gốc của điện thế. Với các điện tích nằm trong một vùng hữu hạn, ta chọn $V = 0$ ở rất xa. Trong một mạch điện, ta chọn $V = 0$ tại một dây, gọi là dây đất.
+Điện thế, cũng như điện trường, là một tính chất của vị trí, do các điện tích khác tạo ra. Nó không phụ thuộc vào $q_0$. Khác với điện trường, nó là một con số không có hướng, nên dễ tính và dễ vẽ hơn. Chỉ hiệu của $V$ mới có ý nghĩa: ta có thể cộng cùng một hằng số vào $V$ ở mọi nơi mà không lực nào thay đổi. Việc chọn điểm có $V = 0$ là việc chọn gốc của điện thế. Với các điện tích nằm trong một vùng hữu hạn, ta chọn $V = 0$ ở rất xa. Trong một mạch điện, ta chọn $V = 0$ tại một dây, gọi là dây nối đất.
 
 Đơn vị SI của điện thế là **vôn**, $\qty{1}{V} = \qty{1}{J/C}$. Một hiệu điện thế còn được gọi là một [điện áp]{.idx}. Đơn vị của điện trường, N/C, cũng là V/m: $\qty{1}{N/C} = \qty{1}{N m/(C m)} = \qty{1}{J/(C m)} = \qty{1}{V/m}$. Từ nay ta cho điện trường theo V/m.
 
@@ -36,7 +36,7 @@ $$ \qty{1}{eV} = e \times \qty{1}{V} = \const[full]{e} \times \qty{1}{V} = \qty{
 Từ năm 2019, điện tích nguyên tố là chính xác, nên giá trị này cũng chính xác. Electronvôn hợp với năng lượng của nguyên tử và phân tử. Cùng với các bội số keV, MeV, GeV và TeV, nó cũng hợp với hạt nhân và các hạt cơ bản. @fig:pot-electronvolt đặt một số năng lượng trên cùng một thang.
 
 ::: figure fig:pot-electronvolt {fig=e1-04-electronvolt width=1}
-Các năng lượng tính bằng electronvôn trên một thang lũy thừa của mười. Từ dưới lên: năng lượng nhiệt $k_\mathrm{B}T$ ở nhiệt độ phòng, các photon của ánh sáng nhìn thấy, và năng lượng để giải phóng electron của nguyên tử hiđrô. Tiếp theo là electron được tăng tốc qua $\qty{100}{V}$ trong @ex:pot-electron-gun, và năng lượng của một ống tia X. Trên cùng: năng lượng nghỉ $mc^2$ của electron và của proton, và năng lượng của sự phân hạch một hạt nhân urani.
+Các năng lượng tính bằng electronvôn trên một thang lũy thừa của mười. Từ trái sang phải: năng lượng nhiệt $k_\mathrm{B}T$ ở nhiệt độ phòng, các photon của ánh sáng nhìn thấy, và năng lượng để giải phóng electron của nguyên tử hiđrô. Tiếp theo là electron được tăng tốc qua $\qty{100}{V}$ trong @ex:pot-electron-gun, và năng lượng của một ống tia X. Bên phải: năng lượng nghỉ $mc^2$ của electron, năng lượng của sự phân hạch một hạt nhân urani và năng lượng nghỉ của proton.
 :::
 
 ::: example ex:pot-electron-gun (Một electron được tăng tốc qua 100 V)
@@ -46,7 +46,7 @@ Electron có điện tích $-e$, và nó đi từ $V = 0$ tới $V = \qty{100}{V
 $$ v = \sqrt{\frac{2K}{m_\mathrm{e}}} = \sqrt{\frac{2 \times \qty{1.602e-17}{J}}{\const[4]{m_e}}} = \qty{5.93e6}{m/s} . $$
 Tốc độ này bằng 1,98 % tốc độ ánh sáng. Động năng là $\qty{100}{eV}$ còn năng lượng nghỉ của electron là $m_\mathrm{e}c^2 = \qty{511}{keV}$, nên tỉ số của chúng là $2{,}0 \times 10^{-4}$, và công thức Newton cho $K$ đúng tới vài phần $10^4$.
 
-Proton nhận cùng một năng lượng, $\qty{100}{eV}$, vì điện tích của nó có cùng độ lớn. Khối lượng của nó lớn hơn 1836 lần, nên tốc độ của nó nhỏ hơn $\sqrt{1836} = 42{,}8$ lần, tức là $\qty{1.38e5}{m/s}$. Cùng một điện áp cho hai hạt cùng một năng lượng, nhưng không cho cùng một tốc độ.
+Proton nhận cùng một năng lượng, $\qty{100}{eV}$, vì điện tích của nó có cùng độ lớn. Khối lượng của nó lớn hơn 1836 lần, nên tốc độ của nó nhỏ hơn $\sqrt{1836} = 42{,}85$ lần, tức là $\qty{1.38e5}{m/s}$. Cùng một điện áp cho hai hạt cùng một năng lượng, nhưng không cho cùng một tốc độ.
 :::
 
 ::: figure fig:pot-electron-gun {fig=e1-04-electron-gun width=1}
@@ -83,7 +83,7 @@ Các năng lượng của electron trong nguyên tử hiđrô theo mô hình đ�
 
 Một lưỡng cực gồm một điện tích $+q$ và một điện tích $-q$ cách nhau $d$ (@sec:efl-dipole). Đặt lưỡng cực dọc theo trục $x$ với tâm tại gốc toạ độ. Tại một điểm $x > d/2$ trên trục, @eq:pot-superposition cho
 $$ V = \frac{kq}{x - d/2} - \frac{kq}{x + d/2} = \frac{kqd}{x^2 - d^2/4} . $$ {#eq:pot-dipole-axis-exact}
-Ở xa, khi $x \gg d$, $V \approx kp/x^2$, với mômen lưỡng cực $p = qd$. Tại một điểm ở khoảng cách $r \gg d$ theo một hướng hợp với trục một góc $\theta$, hai khoảng cách chênh nhau khoảng $d\cos\theta$, và các bước tương tự cho
+Ở xa, khi $x \gg d$, $V \approx kp/x^2$, với mômen lưỡng cực $p = qd$. Tại một điểm ở khoảng cách $r \gg d$ theo một hướng hợp với trục một góc $\theta$, đo từ phía $+q$, hai khoảng cách chênh nhau khoảng $d\cos\theta$, và các bước tương tự cho
 $$ V \approx \frac{kp\cos\theta}{r^2} . $$ {#eq:pot-dipole}
 Điện thế của một lưỡng cực giảm theo $1/r^2$, nhanh hơn một bậc so với điện thế của một điện tích, vì hai điện tích gần như triệt tiêu nhau. Trên đường trung trực, $\theta = 90^\circ$, $V = 0$ ở mọi khoảng cách.
 
@@ -101,7 +101,7 @@ Công thức cho vùng xa cho $kp/x^2 = \qty{8.99e9}{N m^2/C^2} \times \qty{4.0e
 
 ## Điện áp lớn đến mức nào?
 
-Điện áp lớn nhất mà một vật tích điện có thể giữ được trong không khí bị giới hạn bởi sự đánh thủng của không khí, vào khoảng $E_\mathrm{b} = \qty{3e6}{V/m}$ (@sec:efl-field) [@purcell2013]. Một quả cầu bán kính $R$ mang điện tích $Q$, ở bên ngoài, giống như một điện tích điểm đặt tại tâm của nó (Chương 3). Vậy điện thế của nó là $V = kQ/R$, và điện trường tại bề mặt của nó là $E = kQ/R^2 = V/R$. Không khí bị đánh thủng khi $V/R$ đạt tới $E_\mathrm{b}$, nên điện thế lớn nhất là
+Điện áp lớn nhất mà một vật tích điện có thể giữ được trong không khí bị giới hạn bởi sự đánh thủng của không khí, vào khoảng $E_\mathrm{b} = \qty{3e6}{V/m}$ (@sec:efl-field) [@purcell2013]. Một quả cầu kim loại bán kính $R$ mang điện tích $Q$, ở xa các điện tích khác, ở bên ngoài, giống như một điện tích điểm đặt tại tâm của nó (Chương 3). Vậy điện thế của nó là $V = kQ/R$, và điện trường tại bề mặt của nó là $E = kQ/R^2 = V/R$. Không khí bị đánh thủng khi $V/R$ đạt tới $E_\mathrm{b}$, nên điện thế lớn nhất là
 $$ V_\mathrm{max} = E_\mathrm{b}R . $$ {#eq:pot-sphere-limit}
 Một quả cầu lớn giữ được một điện áp lớn, còn một mũi nhọn gần như không giữ được gì.
 
@@ -112,7 +112,7 @@ Một quả cầu lớn giữ được một điện áp lớn, còn một mũi 
 ::: estimate est:pot-van-de-graaff (Máy phát Van de Graaff)
 Một [máy phát Van de Graaff]{.idx} ở trường học có một vòm kim loại bán kính khoảng $R = \qty{0.15}{m}$. Theo @eq:pot-sphere-limit, nó có thể đạt tới
 $$ V_\mathrm{max} = \qty{3e6}{V/m} \times \qty{0.15}{m} = \qty{4.5e5}{V} , $$
-khoảng $\qty{450}{kV}$, với điện tích $Q = V_\mathrm{max}R/k = \qty{7.5}{\mu C}$ trên vòm. Năm 1933, Robert Van de Graaff, Karl Compton và Lawrence Van Atta mô tả một máy cho $\qty{10}{MV}$ với hai quả cầu nhôm đường kính 15 feet ($\qty{4.6}{m}$), để tăng tốc các hạt hạt nhân [@vandegraaff1933]. Với $R = \qty{2.29}{m}$, ước lượng của ta cho $\qty{6.9}{MV}$ trong không khí khô. Các quả cầu thật có mối nối và bụi, nên bị đánh thủng sớm hơn, và không khí ẩm cũng bị đánh thủng sớm hơn. Vì thế các máy về sau được đặt trong những bồn thép chứa đầy khí ở áp suất cao, loại khí bị đánh thủng ở một điện trường cao hơn nhiều.
+khoảng $\qty{450}{kV}$, với điện tích $Q = V_\mathrm{max}R/k = \qty{7.5}{\mu C}$ trên vòm. Năm 1933, Robert Van de Graaff, Karl Compton và Lester Van Atta mô tả một máy cho $\qty{10}{MV}$ với hai quả cầu nhôm đường kính 15 feet ($\qty{4.6}{m}$), để tăng tốc các hạt hạt nhân [@vandegraaff1933]. Một quả cầu được tích điện dương và quả kia tích điện âm, nên điện áp giữa chúng khoảng gấp đôi điện thế của một quả cầu. Với $R = \qty{2.29}{m}$, ước lượng của ta cho $\qty{6.9}{MV}$ cho mỗi quả cầu trong không khí khô, khoảng $\qty{14}{MV}$ giữa hai quả cầu. Các quả cầu thật có mối nối và bụi, nên bị đánh thủng sớm hơn, và không khí ẩm cũng bị đánh thủng sớm hơn. Vì thế các máy về sau được đặt trong những bồn thép chứa đầy khí ở áp suất cao, loại khí bị đánh thủng ở một điện trường cao hơn nhiều.
 :::
 
 ::: estimate est:pot-lightning (Điện áp và năng lượng của tia sét)

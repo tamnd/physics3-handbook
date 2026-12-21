@@ -55,11 +55,11 @@ $$ V = \frac{\sigma}{2\varepsilon_0}\left(\sqrt{z^2 + R^2} - z\right) . $$ {#eq:
 Check the limits. Far away, $\sqrt{z^2 + R^2} \approx z + R^2/(2z)$, so $V \approx \sigma R^2/(4\varepsilon_0 z) = kQ/z$ with $Q = \sigma\pi R^2$. At the centre $V = \sigma R/(2\varepsilon_0)$, and close to it $V \approx \sigma R/(2\varepsilon_0) - \sigma z/(2\varepsilon_0)$. The potential falls along a straight line, so the field there is the uniform $\sigma/2\varepsilon_0$ of a plane, @eq:efl-plane. The slope at any $z$ gives @eq:efl-disc (@exr:pot-disc-limits).
 
 ::: example ex:pot-disc (The potential of a disc)
-Take the disc of @ex:efl-disc: $R = \qty{10}{cm}$ and $Q = \qty{10}{nC}$, so $\sigma = \qty{3.18e-7}{C/m^2}$ and $\sigma/2\varepsilon_0 = \qty{1.80e4}{V/m}$. Find the potential at its centre, at $z = \qty{10}{cm}$ and at $z = \qty{1.0}{m}$ on its axis.
+Take the disc of @ex:efl-disc: $R = \qty{10}{cm}$ and $Q = \qty{10}{nC}$, so $\sigma = \qty{3.183e-7}{C/m^2}$ and $\sigma/2\varepsilon_0 = 2\pi k\sigma = 2kQ/R^2 = \qty{1.798e4}{V/m}$. Find the potential at its centre, at $z = \qty{10}{cm}$ and at $z = \qty{1.0}{m}$ on its axis.
 
 By @eq:pot-disc, at the centre
-$$ V = \frac{\sigma R}{2\varepsilon_0} = \qty{1.80e4}{V/m} \times \qty{0.10}{m} = \qty{1.80e3}{V} . $$
-At $z = \qty{0.10}{m}$ the bracket is $(\sqrt{0.020} - 0.10)\ \mathrm{m} = \qty{0.0414}{m}$, and $V_z = \qty{745}{V}$. A point charge would give $\qty{899}{V}$. At $z = \qty{1.0}{m}$ the bracket is $\qty{0.00499}{m}$, and $V_z = \qty{89.7}{V}$, within 0.3 % of the point charge, $\qty{89.9}{V}$.
+$$ V = \frac{\sigma R}{2\varepsilon_0} = \qty{1.798e4}{V/m} \times \qty{0.10}{m} = \qty{1.80e3}{V} . $$
+At $z = \qty{0.10}{m}$ the bracket is $(\sqrt{0.020} - 0.10)\ \mathrm{m} = \qty{0.04142}{m}$, and $V_z = \qty{745}{V}$. A point charge would give $\qty{899}{V}$. At $z = \qty{1.0}{m}$ the bracket is $\qty{0.004988}{m}$, and $V_z = \qty{89.7}{V}$, within 0.3 % of the point charge, $\qty{89.9}{V}$.
 
 The disc has twice the radius of the ring of @ex:pot-ring and the same charge, yet the two centres have the same potential, $\qty{1.80}{kV}$. On the disc the average of $1/s$ over the charge is $2/R$, so its centre has $V = 2kQ/R$.
 :::
@@ -79,7 +79,7 @@ Take the plastic ball of @ex:gau-ball: $R = \qty{0.050}{m}$, with $Q = \qty{20}{
 
 At the surface,
 $$ V = \frac{kQ}{R} = \frac{\qty{8.99e9}{N m^2/C^2} \times \qty{2.0e-8}{C}}{\qty{0.050}{m}} = \qty{3.60e3}{V} . $$
-By @eq:pot-ball the centre has $1.5$ times this, $\qty{5.39e3}{V}$. At $\qty{0.10}{m}$, twice the radius, $V = kQ/r = \qty{1.80e3}{V}$. If the same charge sat on a thin shell of the same radius, the potential inside would be $\qty{3.60e3}{V}$ everywhere, @fig:pot-sphere-potential.
+By @eq:pot-ball the centre has $3kQ/(2R) = \qty{5.39e3}{V}$, 1.5 times this. At $\qty{0.10}{m}$, twice the radius, $V = kQ/r = \qty{1.80e3}{V}$. If the same charge sat on a thin shell of the same radius, the potential inside would be $\qty{3.60e3}{V}$ everywhere, @fig:pot-sphere-potential.
 :::
 
 ::: figure fig:pot-sphere-potential {fig=e1-04-sphere-potential width=1 interactive=charged-sphere}
@@ -97,7 +97,11 @@ Take the coaxial cable of @ex:gau-coax: a wire of radius $a = \qty{1.0}{mm}$ ins
 
 Between them the field is that of the wire, so by @eq:pot-line
 $$ V_a - V_b = 2 \times \qty{8.99e9}{N m^2/C^2} \times \qty{5.0e-9}{C/m} \times \ln 3.5 = \qty{113}{V} . $$
-The wire is $\qty{113}{V}$ above the tube. The charge per length grows in proportion to the voltage, a relation that Chapter 5 calls the capacitance of the cable.
+The wire is $\qty{113}{V}$ above the tube. The charge per length grows in proportion to the voltage, a relation that Chapter 5 calls the capacitance of the cable. @fig:pot-coax shows the equipotentials and the potential.
+:::
+
+::: figure fig:pot-coax {fig=e1-04-coax width=1}
+The coaxial cable of @ex:pot-coax, with $a = \qty{1.0}{mm}$, $b = \qty{3.5}{mm}$ and the tube at $V = 0$. (a) The end view. The equipotentials (dashed) are \qty{20}{V} apart and lie closer together near the wire, where the field is strongest. (b) The potential is \qty{113}{V} in the wire, falls as $\ln(b/r)$ between the wire and the tube, and is zero outside the tube. A wire without the tube (dashed) has the same curve up to $r = b$, but its potential keeps falling without limit.
 :::
 
 A [rod]{.idx key="electric potential!of a rod"} of finite length $L$ with the charge $\lambda$ per length has a potential in closed form (@exr:pot-rod-ellipse). At a point at the distances $r_1$ and $r_2$ from the two ends,

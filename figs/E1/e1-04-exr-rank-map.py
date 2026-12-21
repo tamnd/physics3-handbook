@@ -43,7 +43,8 @@ LEVELS = [200.0 * k for k in range(-7, 8)]
 ALT = ("A map with a grid of 1 cm squares. A positive charge sits at minus 3 cm and a negative charge at plus 3 cm on "
        "the x axis. Dashed equipotentials every 200 volts are close circles round each charge and wider curves "
        "between and beyond. Four points are marked: A above the positive charge, B midway between the charges, C to "
-       "the upper right far from both, and D just below the negative charge.")
+       "the upper right far from both, and D just below the negative charge. The equipotential V = 0 is drawn darker "
+       "and labelled 0 V: a large circle round the negative charge.")
 
 
 @figure("e1-04-exr-rank-map", size=(FULL, 3.1), alt=ALT)
