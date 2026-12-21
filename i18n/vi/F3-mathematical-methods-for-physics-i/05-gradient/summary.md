@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F3-mathematical-methods-for-physics-i/05-gradient/summary.md
-source_hash: "511e744d"
+source_hash: "ca7dd60f"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,7 @@ reviewed_by: ""
 - Đạo hàm theo hướng $D_{\hat{\mathbf{u}}} f = \hat{\mathbf{u}} \cdot \nabla f = \lvert \nabla f \rvert \cos\theta$ là độ dốc của trường theo hướng $\hat{\mathbf{u}}$. Một lối mòn có độ dốc $G$ cắt ngang một sườn đồi theo góc $\theta$ so với đường dốc nhất, với $\cos\theta = G/\lvert \nabla h \rvert$. Một đầu dò chuyển động với vận tốc $\mathbf{v}$ đọc được một độ thay đổi với tốc độ $\nabla f \cdot \mathbf{v}$.
 - Một lực suy ra từ thế năng bằng trừ gradient của thế năng của nó, $\mathbf{F} = -\nabla U$. Từ $U = mgz$ nó cho trọng lượng, từ $U = -GMm/r$ cho định luật hấp dẫn, và từ $U = \tfrac12 k(x^2 + y^2)$ cho định luật Hooke theo hai hướng. Áp suất của một chất lưu đẩy mỗi thể tích nhỏ với lực $-\nabla p\,\mathrm{d}V$, nên trong không khí lặng $\partial p/\partial z = -\rho g$.
 - Gradient của một lưới độ cao được tính bằng sai phân trung tâm của các điểm kề bên. Sai số cắt cụt tăng theo bước, và các sai số của độ cao giảm theo bước, nên một giá trị dốc đơn lẻ thường là nhiễu. Trên lưới SRTM của Núi Bà Đen, một điểm cách đỉnh \qty{371}{m} về phía nam có độ dốc lớn nhất 0,457, ứng với góc $24{,}5^\circ$.
+- Trong không khí đứng yên, áp suất giảm theo chiều lên với $\mathrm{d}p/\mathrm{d}z = -\rho g$. Trong @lab:grd-stairwell, các số đọc mô phỏng của một phong vũ biểu điện thoại trên sáu chiếu nghỉ cho hệ số góc \qty{-11.71(3)}{Pa/m} và khối lượng riêng của không khí \qty{1.194(8)}{kg/m^3}. Độ cao của các bậc, không phải phong vũ biểu, giới hạn kết quả.
 
 ## Kí hiệu
 

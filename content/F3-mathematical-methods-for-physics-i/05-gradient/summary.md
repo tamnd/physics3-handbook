@@ -10,6 +10,7 @@ title: Summary
 - The directional derivative $D_{\hat{\mathbf{u}}} f = \hat{\mathbf{u}} \cdot \nabla f = \lvert \nabla f \rvert \cos\theta$ is the slope of the field in the direction $\hat{\mathbf{u}}$. A trail with the slope $G$ crosses a hillside at the angle $\theta$ to the fall line with $\cos\theta = G/\lvert \nabla h \rvert$. A probe that moves with the velocity $\mathbf{v}$ reads a change at the rate $\nabla f \cdot \mathbf{v}$.
 - A force from a potential is minus the gradient of its potential energy, $\mathbf{F} = -\nabla U$. From $U = mgz$ it gives the weight, from $U = -GMm/r$ the law of gravity, and from $U = \tfrac12 k(x^2 + y^2)$ the law of Hooke in two directions. The pressure of a fluid pushes each small volume with $-\nabla p\,\mathrm{d}V$, so in still air $\partial p/\partial z = -\rho g$.
 - The gradient of a grid of heights comes from central differences of the next points. The truncation error grows with the step, and the errors of the heights fall with it, so a single steep value is often noise. On the SRTM grid of Núi Bà Đen, a point \qty{371}{m} south of the top has a steepest slope of 0.457, an angle of $24.5^\circ$.
+- In still air the pressure falls upward as $\mathrm{d}p/\mathrm{d}z = -\rho g$. In @lab:grd-stairwell the simulated readings of a phone barometer on six landings give the slope \qty{-11.71(3)}{Pa/m} and the density of the air \qty{1.194(8)}{kg/m^3}. The height of the steps, not the barometer, limits the result.
 
 ## Symbols
 

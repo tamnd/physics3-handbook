@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F3-mathematical-methods-for-physics-i/05-gradient/solutions.md
-source_hash: "fea0a169"
+source_hash: "424f70a4"
 translator: agent
 reviewed_by: ""
 ---
@@ -184,4 +184,30 @@ Bỏ qua các dòng của tệp bắt đầu bằng `#`. Các hàng tăng dần 
 
 ::: solution exr:grd-srtm-step
 (a) Tại điểm thứ nhất, với $k = 1$, các độ cao là \qty{838}{m}, \qty{815}{m}, \qty{817}{m} và \qty{833}{m} (bắc, nam, đông và tây), như trong @ex:grd-srtm-slope. Với $k = 16$, chúng là \qty{943}{m}, \qty{655}{m}, \qty{695}{m} và \qty{742}{m}. Các giá trị của $\lvert \nabla h \rvert$ với $k = 1, 2, 4, 8$ và 16 là 0,4565; 0,4471; 0,3935; 0,4559 và 0,2954. (b) Tại điểm thứ hai, với $k = 1$, các độ cao là \qty{687}{m}, \qty{692}{m}, \qty{668}{m} và \qty{773}{m}, và $\lvert \nabla h \rvert$ giảm từ 1,7357 qua 1,0428; 0,7757 và 0,6778 xuống 0,5658. (c) Tại điểm thứ nhất, các bước từ 1 đến 8 khớp nhau trong khoảng 0,06, bằng cỡ của nhiễu. Với $k = 16$, khuôn sai phân trải gần \qty{1}{km}, vượt qua đỉnh đồi về phía bắc, và sai số cắt cụt chiếm ưu thế: độ dốc ra nhỏ hơn nhiều so với thực tế. Một bước 1 hoặc 2 điểm là tốt ở đây, và độ dốc gần 0,45. Tại điểm thứ hai, giá trị với $k = 1$ đến từ một bước nhảy lớn \qty{105}{m} giữa điểm lân cận phía tây và điểm lân cận phía đông, cách nhau \qty{61}{m}. Các giá trị giảm nhanh khi $k$ tăng, dấu hiệu của một sai số ở một vài độ cao chứ không phải của một chỗ cong của mặt đất. Một bước 2 đến 4 điểm, với độ dốc gần 0,8 đến 1,0, là một ước lượng tốt hơn. (d) Ba điểm ở phía tây của điểm thứ hai trên cùng hàng đều có độ cao \qty{773}{m}. Đây là một bậc phẳng trên một sườn dốc giảm khoảng \qty{20}{m} từ điểm này sang điểm kế tiếp. Một mảng phẳng có các độ cao bằng nhau trên một sườn dốc nhiều khả năng là một lỗi của dữ liệu hơn là một gờ đá thật. Đó có thể là một khoảng trống mà những người làm lưới đã lấp vào. Một bức ảnh hay một chuyến đến tận nơi sẽ quyết định.
+:::
+
+## Bài thực hành cầu thang bộ
+
+::: answer exr:grd-lab-fit
+(a) \qty{0.267}{Pa} mỗi phút. (b) $S = \qty{-11.71(3)}{Pa/m}$, với $p_0 = \qty{101239.4(3)}{Pa}$. (c) $\rho = \qty{1.194(8)}{kg/m^3}$. (d) $S = \qty{-11.53}{Pa/m}$ và $\rho = \qty{1.176}{kg/m^3}$, nhỏ đi 1,5 phần trăm.
+:::
+
+::: solution exr:grd-lab-fit
+(a) Tầng trệt cho số đọc lớn hơn $\qty{101242.7}{Pa} - \qty{101239.5}{Pa} = \qty{3.2}{Pa}$ sau \qty{12}{min}, nên độ trôi là \qty{0.267}{Pa} mỗi phút. Trừ $0{,}267\,t$ pascal, với $t$ tính bằng phút, và làm tròn đến \qty{0.1}{Pa}: các số đọc đã hiệu chỉnh là các số trong bảng. (b) Các độ cao có giá trị trung bình $\bar{z} = \qty{7.5}{m}$ và $\sum (z_i - \bar{z})^2 = \qty{157.5}{m^2}$. Hệ số góc là $S = \sum (z_i - \bar{z})(p_i - \bar{p})/\sum (z_i - \bar{z})^2 = \qty{-11.711}{Pa/m}$, và đường thẳng đi qua $(\bar{z}, \bar{p})$, nên $p_0 = \bar{p} - S\bar{z} = \qty{101239.4}{Pa}$. Các phần dư là 0,11, $-0{,}35$, $-0{,}02$, 0,22, 0,45 và $-0{,}41$ pascal. Với bốn bậc tự do, độ phân tán của chúng là $s = \sqrt{\sum r_i^2/4} = \qty{0.37}{Pa}$, và $u(S) = s/\sqrt{\qty{157.5}{m^2}} = \qty{0.030}{Pa/m}$. (c) Với $g = \const{g}$, $\rho = \qty{11.711}{Pa/m}/g = \qty{1.194}{kg/m^3}$. Hệ số góc góp 0,25 phần trăm. Bậc cao \qty{0.1667}{m}, biết chính xác đến \qty{1}{mm}, góp 0,6 phần trăm, vì mọi độ cao là số bậc nhân với độ cao một bậc. Gộp lại, $\sqrt{0{,}25^2 + 0{,}6^2} = 0{,}65$ phần trăm, nên $\rho = \qty{1.194(8)}{kg/m^3}$. (d) Các số đọc thô cho $S = \qty{-11.53}{Pa/m}$ và $\rho = \qty{1.176}{kg/m^3}$. Độ trôi nâng mỗi số đọc lên $0{,}267\,t$, và các chiếu nghỉ cao hơn được đọc muộn hơn, nên đầu trên của đường thẳng được nâng lên và đường thẳng bớt dốc.
+:::
+
+::: answer exr:grd-lab-floors
+(a) \qty{0.47}{Pa/m}, tức 4,0 phần trăm của $\rho g$. (b) Bốn tầng: \qty{0.105}{Pa/m}, tức 0,9 phần trăm. (c) Sai số của độ cao bậc như nhau ở mọi tầng.
+:::
+
+::: solution exr:grd-lab-floors
+(a) Hai số đọc ở 0 và \qty{3.0}{m} có $\bar{z} = \qty{1.5}{m}$ và $\sum (z_i - \bar{z})^2 = \qty{4.5}{m^2}$, nên hệ số góc có độ bất định $\qty{1}{Pa}/\sqrt{\qty{4.5}{m^2}} = \qty{0.47}{Pa/m}$. Đó là 4,0 phần trăm của \qty{11.8}{Pa/m}. (b) Để có 1 phần trăm, hệ số góc cần $\qty{0.118}{Pa/m}$, nên $\sum (z_i - \bar{z})^2 \ge \qty{72}{m^2}$. Với ba tầng, ở 0, 3, 6 và \qty{9}{m}, tổng là \qty{45}{m^2}, và độ bất định là \qty{0.149}{Pa/m}, tức 1,3 phần trăm. Với bốn tầng, lên đến \qty{12}{m}, tổng là \qty{90}{m^2} và độ bất định là \qty{0.105}{Pa/m}, tức 0,9 phần trăm. Vậy bạn cần bốn tầng, và bài thực hành dùng năm tầng để có dư cho độ trôi. (c) Mọi độ cao là số bậc nhân với độ cao của một bậc. Một sai số \qty{1}{mm} trên \qty{167}{mm} làm mọi độ cao cùng lớn hơn hoặc cùng nhỏ hơn 0,6 phần trăm, và hệ số góc thay đổi cùng một lượng. Sai số này không triệt tiêu khi lấy trung bình qua các tầng. Một phép đo bậc tốt hơn, như đo độ cao của cả một đợt cầu thang bằng thước dây, làm nó nhỏ đi.
+:::
+
+::: answer exr:grd-lab-elevator
+(a) \qty{17.6}{Pa/s}. (b) \qty{0.008}{m/s}, tức 0,5 phần trăm. (c) \qty{1.4}{Pa}, lớn hơn nhiễu; trên \qty{15}{m} độ cong là \qty{0.04}{Pa}, quá nhỏ để thấy.
+:::
+
+::: solution exr:grd-lab-elevator
+(a) Theo @eq:grd-rate-path, $\mathrm{d}p/\mathrm{d}t = \mathbf{v} \cdot \nabla p = v\,\partial p/\partial z = -\rho g v$. Với $g = \const{g}$, $\rho g = \qty{11.71}{Pa/m}$, và số đọc giảm $\qty{11.71}{Pa/m} \times \qty{1.5}{m/s} = \qty{17.6}{Pa/s}$. (b) 11 thời điểm, từ 0 đến \qty{10}{s}, có giá trị trung bình \qty{5}{s} và $\sum (t_i - \bar{t})^2 = \qty{110}{s^2}$. Hệ số góc của $p$ theo $t$ có độ bất định $\qty{1}{Pa}/\sqrt{\qty{110}{s^2}} = \qty{0.095}{Pa/s}$, và $v = -(\mathrm{d}p/\mathrm{d}t)/(\rho g)$ có độ bất định $\qty{0.095}{Pa/s}/\qty{11.71}{Pa/m} = \qty{0.008}{m/s}$, tức 0,5 phần trăm của \qty{1.5}{m/s}. Phong vũ biểu là một dụng cụ đo tốc độ thang máy tốt. (c) Với $z \ll H$, $p = p_0 \bigl(1 - z/H + z^2/(2H^2) - \dots\bigr)$. Đường thẳng qua các số đọc ở 0 và $L$ thay số hạng $z^2/(2H^2)$ bằng $Lz/(2H^2)$. Tại $z = L/2$, hai giá trị chênh nhau $p_0 L^2/(8H^2)$. Với $L = \qty{90}{m}$, giá trị này là $\qty{101240}{Pa} \times (\qty{90}{m})^2/\bigl(8\,(\qty{8580}{m})^2\bigr) = \qty{1.4}{Pa}$, lớn hơn sai số của một số đọc, nên một phép khớp qua nhiều tầng của tòa tháp thấy được độ cong. Với $L = \qty{15}{m}$, nó nhỏ hơn 36 lần, \qty{0.04}{Pa}, thấp hơn nhiều so với nhiễu \qty{0.6}{Pa}, nên đường thẳng của bài thực hành là đúng.
 :::

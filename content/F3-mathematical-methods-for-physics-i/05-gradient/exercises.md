@@ -95,3 +95,17 @@ Use the file `extract/hill.csv` of the data set `elevation-hill`, with row 0 at 
 ::: figure fig:grd-exr-step {fig=f3-05-exr-step width=0.8}
 The heights of `elevation-hill` around the two points of @exr:grd-srtm-step, as grey shading with contour lines every \qty{20}{m}. The marks show the points that the central differences use for steps of 1, 2 and 4 grid points.
 :::
+
+## The stairwell lab
+
+::: exercise exr:grd-lab-fit {level=2 kind=data}
+Use the simulated readings of @lab:grd-stairwell, or your own. (a) Find the drift of the weather from the two readings on the ground floor, and take it away from each reading. (b) Fit a straight line $p = p_0 + Sz$ to the six corrected readings by least squares, and find $S$ with its standard uncertainty. (c) Find $\rho = -S/g$ with its uncertainty, with the height of a step known to \qty{1}{mm}. (d) Fit the line to the readings without the correction. By how much does $\rho$ change, and why in that direction?
+:::
+
+::: exercise exr:grd-lab-floors {level=1 kind=estimation}
+A phone barometer gives the mean pressure of a stop of \qty{30}{s} with an error $\sigma$ of about \qty{1}{Pa}. For a fit to readings at the heights $z_i$, the slope has the uncertainty $\sigma/\sqrt{\sum (z_i - \bar{z})^2}$, with $\bar{z}$ the mean height. (a) You read the pressure only on the ground floor and on the first floor, \qty{3.0}{m} higher. Find the uncertainty of the slope, and compare it with $\rho g = \qty{11.8}{Pa/m}$. (b) How many floors above the ground floor do you need for an uncertainty of 1 percent? (c) Why do more floors not make the result better than about 0.6 percent?
+:::
+
+::: exercise exr:grd-lab-elevator {level=2 kind=context}
+You take the phone into the lift of a tall building, where the air is still and $\rho = \qty{1.194}{kg/m^3}$. (a) The lift rises at a steady \qty{1.5}{m/s}. At what rate does the reading of the phone fall? Use @eq:grd-rate-path. (b) The phone gives one reading each second, each with an error of \qty{1}{Pa}. You fit a straight line to the 11 readings of \qty{10}{s} of steady motion. Find the uncertainty of the speed of the lift from the noise of the barometer. (c) In air at one temperature the pressure is $p = p_0 e^{-z/H}$, with $H = \qty{8.58}{km}$ at \qty{20}{°C}. In a tower \qty{90}{m} tall, how far is the pressure at half the height from the straight line between the readings at the bottom and the top? Could the lab of \qty{15}{m} see this curve?
+:::
