@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F3-mathematical-methods-for-physics-i/04-multiple-integrals/exercises.md
-source_hash: "dce7722c"
+source_hash: "b620cb1b"
 translator: agent
 reviewed_by: ""
 ---
@@ -102,6 +102,10 @@ Một vỏ cầu mỏng đồng chất khối lượng $M$ và bán kính $R$ h�
 
 ## Số liệu và tính toán
 
+::: exercise exr:mul-lab-cm {level=2 kind=data}
+Dùng các số đọc mô phỏng của @lab:mul-cardboard, hoặc số đọc của chính bạn. (a) Từ các lỗ và các dấu, tìm điểm mà các đường 1 và 2 cắt nhau. (b) Tìm trung bình của ba giao điểm và độ bất định chuẩn của nó. (c) Giả sử tấm bìa dày hơn ở bên phải, với khối lượng trên một đơn vị diện tích $\sigma = \sigma_0 (1 + 0{,}05\,x/\ell)$ và $\ell = \qty{24.0}{cm}$. Khối tâm dời đi bao nhiêu? Phép treo có thấy được điều đó không? Phép đếm thì sao? (d) Tại sao một lỗ gần khối tâm là một lựa chọn kém?
+:::
+
 ::: exercise exr:mul-prem-shells {level=2 kind=data}
 Tệp `prem-profile.csv` của bộ dữ liệu `prem` cho khối lượng riêng của PREM cứ mỗi \qty{10}{km}, với hai hàng ở mỗi ranh giới. (a) Tìm khối lượng, mômen quán tính và hệ số của Trái Đất bằng quy tắc hình thang, và so sánh với @ex:mul-earth-mass. (b) Tìm bán kính của quả cầu chứa một nửa khối lượng, và so sánh với một Trái Đất đồng chất. (c) Lặp lại (a) với các hàng cách nhau \qty{100}{km} và hàng ở mặt đất, trước hết không có các hàng thêm ở các ranh giới và sau đó có chúng. Giải thích sự khác nhau.
 :::
@@ -112,4 +116,8 @@ Hệ số của một đĩa đồng chất, $\tfrac12$, là trung bình của $(
 
 ::: figure fig:mul-exr-grid-mc {fig=f3-04-exr-grid-mc width=0.8}
 Sai số của hệ số của một đĩa theo số điểm, từ $10^2$ đến $10^7$, trên các trục lôgarit. Lưới (các chấm, nét liền) giảm từ $8{,}0 \times 10^{-3}$ ở 100 điểm xuống $3{,}7 \times 10^{-5}$ ở $10^6$ và $1{,}9 \times 10^{-6}$ ở $10^7$. Sự giảm này không đều: một lưới mịn hơn hay thô hơn một chút có thể sai nhiều hơn vài lần, vì các ô ở mép lọt vào hay ra khỏi đĩa theo từng bước nhảy. Các điểm ngẫu nhiên (các vòng tròn rỗng, căn quân phương của 20 lần chạy) giảm dọc theo đường nét đứt $0{,}326/\sqrt{N}$ (màu nhấn), từ $3{,}4 \times 10^{-2}$ xuống $9{,}7 \times 10^{-5}$.
+:::
+
+::: exercise exr:mul-card-pendulum {level=2 kind=context}
+Tấm bìa của @lab:mul-cardboard dao động trên cái ghim qua lỗ C. Một vật dao động trên một cái ghim cách khối tâm của nó một khoảng $d$ có chu kì $T = 2\pi\sqrt{I/(Mgd)}$ với các dao động nhỏ, trong đó $I$ lấy đối với ghim. (a) Tìm $I_\mathrm{cm}/M$ của tấm bìa đối với khối tâm của nó, coi vết khoét là một khối lượng âm và dùng quy tắc của @exr:mul-parallel-axis. (b) Tìm chu kì đối với lỗ C. (c) Tìm chu kì của hình chữ nhật chưa cắt đối với cùng điểm đó. (d) Với $d$ nào thì chu kì ngắn nhất?
 :::
