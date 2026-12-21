@@ -1,0 +1,45 @@
+# F3, chapter 1, fig:vec-dot-angles. The dot product a.b = ab cos(theta) = 3 cos(theta) of a (length 2) and b (length
+# 1.5), as in the still program figs/F3/f3-01-dot-angles.py. The reader turns b from 0 to 180 degrees. On the left the
+# two arrows and the shaded component of b along a, b cos(theta), with a dashed line from the tip of b; on the right
+# a.b against theta, with grey dots at the four angles of the still picture and the accent dot at the angle of the
+# slider. The start value, 60 degrees, is the second drawing of the still picture.
+inputs:
+  - key: th
+    label:
+      en: "Angle between the arrows, <var>θ</var> (°)"
+      vi: "Góc giữa hai mũi tên, <var>θ</var> (°)"
+    min: 0
+    max: 180
+    step: 5
+    start: 60
+readout:
+  - key: comp
+    label:
+      en: "Component of <b>b</b> along <b>a</b>, <var>b</var> cos <var>θ</var>"
+      vi: "Thành phần của <b>b</b> dọc theo <b>a</b>, <var>b</var> cos <var>θ</var>"
+    digits: 3
+  - key: dot
+    label: "<b>a</b> · <b>b</b> = <var>ab</var> cos <var>θ</var>"
+    digits: 3
+say:
+  pos:
+    en: "The angle is less than 90°. The component of b along a is {comp}, and a · b = 2 × {comp} = {dot} is positive."
+    vi: "Góc nhỏ hơn 90°. Thành phần của b dọc theo a là {comp}, và a · b = 2 × {comp} = {dot} dương."
+  zero:
+    en: "A right angle: b has no component along a, and a · b = 0."
+    vi: "Một góc vuông: b không có thành phần dọc theo a, và a · b = 0."
+  neg:
+    en: "The angle is more than 90°. The component of b along a is {comp}, behind the tail of a, and a · b = {dot} is negative."
+    vi: "Góc lớn hơn 90°. Thành phần của b dọc theo a là {comp}, ở phía sau gốc của a, và a · b = {dot} âm."
+# The numbers of the still program: a.b = 3, 1.5, 0 and -1.5 at 0, 60, 90 and 120 degrees.
+checks:
+  - in: {th: 60}
+    out: {comp: 0.75, dot: 1.5, say: pos}
+  - in: {th: 0}
+    out: {comp: 1.5, dot: 3, say: pos}
+  - in: {th: 90}
+    out: {comp: 0, dot: 0, say: zero}
+  - in: {th: 120}
+    out: {comp: -0.75, dot: -1.5, say: neg}
+  - in: {th: 180}
+    out: {dot: -3, say: neg}

@@ -1,0 +1,53 @@
+# F3, chapter 1, fig:vec-turning-arrow. An oscillation as the shadow of a turning arrow, eq:vec-turning-arrow, as in
+# the still program figs/F3/f3-01-turning-arrow.py. The reader sets the time, as omega t, and the phase phi. (a) The
+# arrow A e^{i(omega t - phi)} in the complex plane, the dashed arrow x~ = A e^{-i phi} at t = 0, and the shadow x(t) on
+# the real axis. (b) The shadow A cos(omega t - phi) against the time, with its first crest at t = phi/omega and the dot
+# at the time of the slider. At the start values, omega t = 160 degrees and phi = 40 degrees, it is the still picture.
+inputs:
+  - key: u
+    label:
+      en: "Time, <var>ωt</var> (°)"
+      vi: "Thời gian, <var>ωt</var> (°)"
+    min: 0
+    max: 415
+    step: 5
+    start: 160
+  - key: phi
+    label:
+      en: "Phase, <var>φ</var> (°)"
+      vi: "Pha, <var>φ</var> (°)"
+    min: 0
+    max: 180
+    step: 5
+    start: 40
+readout:
+  - key: ang
+    label:
+      en: "Angle of the arrow, <var>ωt</var> − <var>φ</var>"
+      vi: "Góc của mũi tên, <var>ωt</var> − <var>φ</var>"
+    unit: "°"
+    digits: 0
+  - key: x
+    label:
+      en: "Shadow, <var>x</var>/<var>A</var> = cos(<var>ωt</var> − <var>φ</var>)"
+      vi: "Bóng, <var>x</var>/<var>A</var> = cos(<var>ωt</var> − <var>φ</var>)"
+    digits: 3
+say:
+  right:
+    en: "The arrow is at the angle {ang}°, and its shadow x = {x} A is right of the origin."
+    vi: "Mũi tên ở góc {ang}°, và bóng của nó x = {x} A nằm bên phải gốc."
+  left:
+    en: "The arrow is at the angle {ang}°, and its shadow x = {x} A is left of the origin."
+    vi: "Mũi tên ở góc {ang}°, và bóng của nó x = {x} A nằm bên trái gốc."
+  zero:
+    en: "The arrow is at the angle {ang}°, along the imaginary axis, and its shadow is at the origin: x = 0."
+    vi: "Mũi tên ở góc {ang}°, dọc theo trục ảo, và bóng của nó nằm ở gốc: x = 0."
+# The numbers of the still program: omega t1 - phi = 120 degrees and x(t1) = A cos 120 = -A/2. The first crest is at
+# omega t = phi.
+checks:
+  - in: {u: 160, phi: 40}
+    out: {ang: 120, x: -0.5, say: left}
+  - in: {u: 40, phi: 40}
+    out: {ang: 0, x: 1, say: right}
+  - in: {u: 130, phi: 40}
+    out: {ang: 90, x: 0, say: zero}
