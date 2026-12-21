@@ -39,7 +39,7 @@ The size of $\Delta$ can never exceed $d$, because one side of the triangle $S_1
 @fig:itf-two-sources shows the pattern of the two speakers of @ex:itf-two-speakers. The left panel is a picture of the sum of the two waves at one instant. A [ripple tank]{.idx} shows the same picture on water: two dippers tap the water in phase, and a lamp above the tank throws the crests as bright lines onto a screen below. The rings of the two dippers cross. Along some curves a crest of one set always meets a trough of the other, and the water there does not move. These are the quiet lines, and they fan out from between the dippers. The right panel shows the mean intensity, which a microphone or the ear measures.
 
 ::: figure fig:itf-two-sources {fig=m2-12-two-sources width=1 interactive=itf-two-sources}
-Two sources in phase, seen from above. (a) Look for the curves where the crests (red) of one wave meet the troughs (grey) of the other, and the water stays flat. (b) Follow a dashed quiet line or a solid loud line out from the sources: each is a hyperbola, and far away each becomes a straight line. In the moving figure, drag the sources or change $\lambda$, and watch the lines move.
+Two sources in phase, seen from above. (a) Look for the curves where the crests (red) of one wave meet the troughs (grey) of the other, and the water stays flat. (b) Follow a dashed quiet line or a solid loud line out from the sources: each is a hyperbola, and far away each becomes a straight line. In the moving figure, change the distance between the sources or the frequency, and watch the lines move.
 :::
 
 ## Far from the sources {#sec:itf-far-away}

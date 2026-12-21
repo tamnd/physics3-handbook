@@ -1,0 +1,55 @@
+# M2, chapter 12, fig:itf-phased-array. The column speaker of ex:itf-line-array and ex:itf-steering: N = 8 speakers,
+# d = 0.20 m apart, at 1.00 kHz in air (v = 343 m/s, lambda = 0.343 m). The reader sets the phase step phi0 from one
+# speaker to the one above it. At the start value, 105 degrees (1.832 rad), the beam points at 30 degrees, as in the
+# still picture, figs/M2/m2-12-phased-array.py; its dashed beam of the speakers in phase is the grey dashed curve.
+inputs:
+  - key: phi0
+    label:
+      en: "Phase step, <var>φ</var><sub>0</sub> (°)"
+      vi: "Bước pha, <var>φ</var><sub>0</sub> (°)"
+    min: -160
+    max: 160
+    step: 1
+    start: 105
+readout:
+  - key: th0
+    label: "<var>θ</var><sub>0</sub>"
+    unit: "°"
+    digits: 1
+  - key: dt
+    label: "<var>Δt</var>"
+    unit: "μs"
+    digits: 0
+  - key: w
+    label:
+      en: "beam between zeros"
+      vi: "chùm giữa hai điểm không"
+    unit: "°"
+    digits: 1
+say:
+  inphase:
+    en: "All eight speakers start together, so the beam points along the bisector. It is {w} degrees wide between its first zeros."
+    vi: "Cả tám loa bắt đầu cùng lúc, nên chùm hướng dọc theo đường trung trực. Chùm rộng {w} độ giữa hai điểm không đầu tiên."
+  up:
+    en: "Each speaker starts {adt} microseconds after the one below it, so the beam turns up by {ath0} degrees. It is {w} degrees wide between its first zeros."
+    vi: "Mỗi loa bắt đầu muộn hơn loa bên dưới nó {adt} micrô giây, nên chùm quay lên {ath0} độ. Chùm rộng {w} độ giữa hai điểm không đầu tiên."
+  down:
+    en: "Each speaker starts {adt} microseconds after the one above it, so the beam turns down by {ath0} degrees. It is {w} degrees wide between its first zeros."
+    vi: "Mỗi loa bắt đầu muộn hơn loa bên trên nó {adt} micrô giây, nên chùm quay xuống {ath0} độ. Chùm rộng {w} độ giữa hai điểm không đầu tiên."
+  grating:
+    en: "The beam turns by {ath0} degrees. For this angle the spacing is too long, so a second main beam, a grating lobe, appears on the other side, {athg} degrees from the bisector."
+    vi: "Chùm quay {ath0} độ. Với góc này khoảng cách giữa các loa quá dài, nên một chùm chính thứ hai, một búp cách tử, xuất hiện ở phía bên kia, cách đường trung trực {athg} độ."
+# The text: phi0 = k d sin(theta0) = 1.832 rad = 105 degrees for theta0 = 30 degrees, the delay 292 microseconds, a
+# steered beam 29.0 degrees wide between its zeros and a beam in phase 24.8 degrees wide (ex:itf-steering). A grating
+# lobe appears when d > lambda/(1 + sin theta0), here when phi0 > 150.1 degrees (eq:itf-grating).
+checks:
+  - in: {phi0: 105}
+    out: {th0: 30.013784179819712, dt: 291.6666666666667, w: 29.0003948622488, adt: 292, ath0: 30, say: up}
+  - in: {phi0: 0}
+    out: {th0: 0, dt: 0, w: 24.75772504331514, say: inphase}
+  - in: {phi0: -105}
+    out: {th0: -30.013784179819712, dt: -291.6666666666667, say: down}
+  - in: {phi0: 150}
+    out: {th0: 45.60906221853428, say: up}
+  - in: {phi0: 160}
+    out: {th0: 49.660497687570675, w: 44.360540975283946, athg: 72, say: grating}

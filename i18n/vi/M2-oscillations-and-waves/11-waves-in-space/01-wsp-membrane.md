@@ -1,7 +1,7 @@
 ---
 title: Màng
 source: content/M2-oscillations-and-waves/11-waves-in-space/01-wsp-membrane.md
-source_hash: "5c595350"
+source_hash: "5ed5f331"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
@@ -65,7 +65,7 @@ Bốn mode thấp nhất của một màng $\qty{0.40}{m}$ nhân $\qty{0.30}{m}$
 :::
 
 ::: figure fig:wsp-membrane-modes {fig=m2-11-membrane-modes width=1 interactive=wsp-membrane-modes}
-Hai mode trong không gian tại lúc độ dời lớn nhất, vẽ lớn hơn nhiều so với một cái trống thật. (a) Mode (2, 1) của hình chữ nhật trên @fig:wsp-rect-modes. (b) Mode (1, 1) của một màng tròn, mà Mục 11.2 sẽ tìm. Trên trang web, bạn chọn $m$ và $n$ cho một hình chữ nhật hoặc một hình tròn, và màng dao động theo mode đó.
+Hai mode trong không gian tại lúc độ dời lớn nhất, vẽ lớn hơn nhiều so với một cái trống thật. (a) Mode (2, 1) của hình chữ nhật trên @fig:wsp-rect-modes. (b) Mode (1, 1) của một màng tròn, mà Mục 11.2 sẽ tìm. Trên trang web, bạn chọn $m$ và $n$ cho một hình chữ nhật hoặc một hình tròn, và một thanh trượt thời gian đưa màng qua một chu kì của mode đó.
 :::
 
 ::: example ex:wsp-rect-frequencies (Các mode của một trống hình chữ nhật)

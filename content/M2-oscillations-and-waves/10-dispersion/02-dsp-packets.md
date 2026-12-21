@@ -49,7 +49,7 @@ $$ y(x, t) \approx \mathrm{Re}\left[e^{i(k_0x - \omega(k_0)t)}\int_{-\infty}^{\i
 The integral is the envelope at $t = 0$, but with $x - v_\mathrm{g}t$ in place of $x$. So the envelope keeps its shape and moves at $v_\mathrm{g}$, while the crests of the carrier move at the phase velocity $\omega(k_0)/k_0$. This is the result of @sec:dsp-phase-group again, now for a single packet: its peak moves at the group velocity. @fig:dsp-packet-move shows the packet at three times.
 
 ::: figure fig:dsp-packet-move {fig=m2-10-packet-move width=1 interactive=dsp-packet}
-A Gaussian packet at three equal steps of time, computed as a sum of 801 waves. The vertical lines move at $v_\mathrm{g}$. (a) A medium without dispersion, $\omega = vk$, with $v$ equal to the group velocity of (b): the packet keeps its shape. (b) Deep water: the peak moves at $v_\mathrm{g}$ in the same way, but the packet grows wider and lower. Look at the waves inside the wide packet: they are longer at the front than at the rear. On the web page you choose the dispersion relation and the width, and the packet moves and spreads.
+A Gaussian packet at three equal steps of time, computed as a sum of 801 waves. The vertical lines move at $v_\mathrm{g}$. (a) A medium without dispersion, $\omega = vk$, with $v$ equal to the group velocity of (b): the packet keeps its shape. (b) Deep water: the peak moves at $v_\mathrm{g}$ in the same way, but the packet grows wider and lower. Look at the waves inside the wide packet: they are longer at the front than at the rear. On the web page you choose the dispersion relation, the width and the time, and the packet moves and spreads.
 :::
 
 ## The width grows {#sec:dsp-packet-width}

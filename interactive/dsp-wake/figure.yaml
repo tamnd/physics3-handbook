@@ -1,0 +1,65 @@
+# M2, chapter 10, fig:dsp-kelvin-wake. The crests of the Kelvin wake behind a boat on deep water, at one scale in
+# metres. The reader sets the speed U of the boat and the time t since it started. A crest across the track at the
+# distance n lambda behind the boat is drawn once the boat has moved 2 n lambda, because the energy of the waves
+# moves at half their speed. At the start values, U = 5 m/s and t = 40 s, the red crests are the six crests of panel
+# (a) of the still picture, figs/M2/m2-10-kelvin-wake.py; the grey crests are the three crests of panel (b),
+# U = 10 m/s at t = 40 s.
+inputs:
+  - key: U
+    label:
+      en: "Speed of the boat, <var>U</var> (m/s)"
+      vi: "Tốc độ của thuyền, <var>U</var> (m/s)"
+    min: 3
+    max: 10
+    step: 0.5
+    start: 5
+  - key: t
+    label:
+      en: "Time since the start, <var>t</var> (s)"
+      vi: "Thời gian từ lúc xuất phát, <var>t</var> (s)"
+    min: 0
+    max: 60
+    step: 1
+    start: 40
+readout:
+  - key: lam
+    label:
+      en: "distance between the crests across the track, <var>λ</var>"
+      vi: "khoảng cách giữa các đỉnh sóng ngang đường đi, <var>λ</var>"
+    unit: "m"
+    digits: 1
+  - key: half
+    label:
+      en: "half-angle of the wake"
+      vi: "nửa góc của vệt sóng"
+    unit: "°"
+    digits: 2
+  - key: n
+    label:
+      en: "crests across the track"
+      vi: "số đỉnh sóng ngang đường đi"
+    digits: 0
+say:
+  none:
+    en: "The boat has moved {L} m, less than two wavelengths. The energy of the waves moves at half their speed, so no crest across the track has formed yet."
+    vi: "Thuyền mới đi được {L} m, chưa tới hai bước sóng. Năng lượng của sóng đi với một nửa tốc độ của sóng, nên chưa có đỉnh sóng nào ngang đường đi."
+  wake:
+    en: "The crests across the track are {lam} m apart, and {n} of them have formed, up to half the way back to the ring where the boat started. The edges of the wake make 19.47 degrees with the track at every speed."
+    vi: "Các đỉnh sóng ngang đường đi cách nhau {lam} m, và đã có {n} đỉnh, tới nửa đường về vòng tròn nơi thuyền xuất phát. Các mép của vệt sóng làm với đường đi một góc 19,47 độ ở mọi tốc độ."
+  full:
+    en: "The crests across the track are {lam} m apart, and the picture holds {n} of them. The edges of the wake make 19.47 degrees with the track at every speed."
+    vi: "Các đỉnh sóng ngang đường đi cách nhau {lam} m, và hình chứa được {n} đỉnh. Các mép của vệt sóng làm với đường đi một góc 19,47 độ ở mọi tốc độ."
+# The text and the caption: lambda = 2 pi U^2/g is 16 m at 5 m/s and 64 m at 10 m/s, so the pattern is four times
+# larger; the half-angle is arcsin(1/3) = 19.47 degrees and the full angle 38.9 degrees. The exercise: crests 8.0 m
+# apart need U = 3.53 m/s.
+checks:
+  - in: {U: 5, t: 40}
+    out: {lam: 16.012194972425043, half: 19.47122063449069, full: 38.94244126898138, n: 6, say: wake}
+  - in: {U: 10, t: 40}
+    out: {lam: 64.04877988970017, x5: 4, n: 3, say: wake}
+  - in: {U: 3.534187308823904}
+    out: {lam: 8}
+  - in: {U: 5, t: 5}
+    out: {L: 25, n: 0, say: none}
+  - in: {U: 10, t: 60}
+    out: {n: 3, say: full}

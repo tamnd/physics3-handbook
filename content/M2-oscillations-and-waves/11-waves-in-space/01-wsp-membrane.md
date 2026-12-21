@@ -61,7 +61,7 @@ The four lowest modes of a membrane $\qty{0.40}{m}$ by $\qty{0.30}{m}$ with fixe
 :::
 
 ::: figure fig:wsp-membrane-modes {fig=m2-11-membrane-modes width=1 interactive=wsp-membrane-modes}
-Two modes in space at the moment of largest displacement, drawn much larger than in a real drum. (a) The mode (2, 1) of the rectangle of @fig:wsp-rect-modes. (b) The mode (1, 1) of a circular membrane, which Section 11.2 finds. On the web page you choose $m$ and $n$ for a rectangle or a circle, and the membrane swings in that mode.
+Two modes in space at the moment of largest displacement, drawn much larger than in a real drum. (a) The mode (2, 1) of the rectangle of @fig:wsp-rect-modes. (b) The mode (1, 1) of a circular membrane, which Section 11.2 finds. On the web page you choose $m$ and $n$ for a rectangle or a circle, and a slider of the time moves the membrane through one period of that mode.
 :::
 
 ::: example ex:wsp-rect-frequencies (The modes of a rectangular drum)

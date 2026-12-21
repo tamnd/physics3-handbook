@@ -1,0 +1,76 @@
+# M2, chapter 10, fig:dsp-packet-move. A Gaussian packet with the carrier wavelength lambda_0 = 1 (k_0 = 2 pi), g = 1,
+# in a medium without dispersion (omega = v_g k) or on deep water (omega = sqrt(g k)). The reader sets the medium,
+# the starting width w_0 and the time, in units of the spreading time t_s = 70.9 of the packet of the still picture
+# (w_0 = 1.5 lambda_0). At the start values, deep water, w_0 = 1.5 lambda_0 and t = t_s, the red packet is the middle
+# packet of panel (b) of the still picture, figs/M2/m2-10-packet-move.py, and the grey packets are its three rows.
+inputs:
+  - key: m
+    label:
+      en: "Medium: 1 without dispersion, 2 deep water"
+      vi: "Môi trường: 1 không tán sắc, 2 nước sâu"
+    min: 1
+    max: 2
+    step: 1
+    start: 2
+  - key: w0
+    label:
+      en: "Starting width, <var>w</var><sub>0</sub>/<var>λ</var><sub>0</sub>"
+      vi: "Bề rộng ban đầu, <var>w</var><sub>0</sub>/<var>λ</var><sub>0</sub>"
+    min: 1
+    max: 3
+    step: 0.1
+    start: 1.5
+  - key: t
+    label:
+      en: "Time, in units of <var>t</var><sub>s</sub> for <var>w</var><sub>0</sub> = 1.5 <var>λ</var><sub>0</sub>"
+      vi: "Thời gian, theo đơn vị <var>t</var><sub>s</sub> khi <var>w</var><sub>0</sub> = 1,5 <var>λ</var><sub>0</sub>"
+    min: 0
+    max: 2
+    step: 0.05
+    start: 1
+readout:
+  - key: xp
+    label:
+      en: "place of the peak, <var>v</var><sub>g</sub><var>t</var>"
+      vi: "vị trí của đỉnh, <var>v</var><sub>g</sub><var>t</var>"
+    unit: "<var>λ</var><sub>0</sub>"
+    digits: 1
+  - key: wr
+    label:
+      en: "width, <var>w</var>/<var>w</var><sub>0</sub>"
+      vi: "bề rộng, <var>w</var>/<var>w</var><sub>0</sub>"
+    digits: 3
+  - key: pk
+    label:
+      en: "height of the peak"
+      vi: "độ cao của đỉnh"
+    digits: 2
+say:
+  start:
+    en: "At the start the peak of the packet is at x = 0 and has the height 1. Move the time to see the packet move."
+    vi: "Lúc đầu đỉnh của bó sóng ở x = 0 và có độ cao 1. Hãy thay đổi thời gian để thấy bó sóng chuyển động."
+  none:
+    en: "Without dispersion all the waves of the packet move at the same speed, so the packet keeps its width and its height. Its peak is now {xp} wavelengths from the start."
+    vi: "Khi không có tán sắc mọi sóng trong bó chạy cùng một tốc độ, nên bó sóng giữ nguyên bề rộng và độ cao. Đỉnh của nó lúc này cách chỗ xuất phát {xp} bước sóng."
+  water:
+    en: "On deep water the peak moves at the group velocity and is now {xp} wavelengths from the start. The packet is {wr} times as wide as at the start, and its peak has {pk} of its first height."
+    vi: "Trên nước sâu đỉnh chạy với vận tốc nhóm và lúc này cách chỗ xuất phát {xp} bước sóng. Bó sóng rộng gấp {wr} lần lúc đầu, và đỉnh của nó còn {pk} độ cao ban đầu."
+# The text and the still picture, eq:dsp-packet-width: v_g = 0.199, omega'' = -0.0159 and t_s = w_0^2/(2|omega''|)
+# = 70.9 for w_0 = 1.5; the width is sqrt(2) w_0 at t_s, sqrt(5) w_0 at 2 t_s and 2 w_0 at sqrt(3) t_s, and the peak
+# falls as sqrt(w_0/w). t_s grows as w_0^2, and at late times the packet that started narrowest is the widest
+# (w_0 = 1 gives w = 4.61 at 2 t_s, w_0 = 3 gives 3.35). Without dispersion the packet keeps its shape.
+checks:
+  - in: {m: 2, w0: 1.5, t: 1}
+    out: {xp: 14.13716694115407, wr: 1.4142135623730951, pk: 0.8408964152537145, vg: 0.19947114020071635, wpp: -0.015873408983560242, ts: 70.87324475575089, say: water}
+  - in: {m: 2, w0: 1.5, t: 2}
+    out: {xp: 28.27433388230814, wr: 2.23606797749979, pk: 0.668740304976422}
+  - in: {m: 2, w0: 1.5, t: 1.7320508075688772}
+    out: {wr: 2, pk: 0.7071067811865476}
+  - in: {m: 2, w0: 1, t: 2}
+    out: {w: 4.6097722286464435, ts: 31.49921989144484}
+  - in: {m: 2, w0: 3, t: 2}
+    out: {w: 3.3541019662496847, ts: 283.49297902300356}
+  - in: {m: 1, w0: 1.5, t: 2}
+    out: {xp: 28.27433388230814, wr: 1, pk: 1, say: none}
+  - in: {t: 0}
+    out: {xp: 0, wr: 1, pk: 1, say: start}

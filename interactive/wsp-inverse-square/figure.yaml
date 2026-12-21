@@ -1,0 +1,44 @@
+# M2, chapter 11, fig:wsp-energy-spheres. The same power crosses every sphere round a small source. The reader sets
+# the radius r of the outer sphere; the inner one has r_1 = 1 m. At the start value r = 2 m the drawing is that of
+# the still picture, figs/M2/m2-11-energy-spheres.py, with r_2 = 2 r_1. The source is the speaker of ex:wsp-speaker.
+inputs:
+  - key: r
+    label:
+      en: "Radius of the sphere, <var>r</var>"
+      vi: "Bán kính mặt cầu, <var>r</var>"
+    min: 1
+    max: 5
+    step: 0.1
+    start: 2
+readout:
+  - key: area
+    label: "<var>A</var>/<var>A</var><sub>1</sub>"
+    digits: 2
+  - key: I
+    label: "<var>I</var>"
+    unit: "mW/m²"
+    digits: 3
+  - key: amp
+    label:
+      en: "amplitude, as a part of that at 1 m"
+      vi: "biên độ, so với biên độ tại 1 m"
+    digits: 2
+say:
+  first:
+    en: "This is the inner sphere, 1 m from the source. The speaker of 1 W gives {I} milliwatts per square metre on it."
+    vi: "Đây là mặt cầu trong, cách nguồn 1 m. Loa 1 W cho {I} miliwatt trên mỗi mét vuông trên mặt cầu này."
+  law:
+    en: "At {r} m the cone cuts {times} times the area that it cuts at 1 m. The same power crosses both, so the intensity is {I} milliwatts per square metre and the amplitude is {amp} of its value at 1 m."
+    vi: "Tại {r} m hình nón cắt ra diện tích gấp {times} lần diện tích nó cắt tại 1 m. Cùng một công suất đi qua cả hai, nên cường độ là {I} miliwatt trên mỗi mét vuông và biên độ bằng {amp} lần biên độ tại 1 m."
+# The caption and the still: twice the radius gives four times the area and a quarter of the intensity.
+# ex:wsp-speaker: P = 1.00 W gives I_1 = 0.0796 W/m^2 at 1.00 m (79.6 mW/m^2). Check question 2: the intensity at
+# 6.0 m is a ninth of that at 2.0 m (r = 3 here gives a ninth of the value at 1 m).
+checks:
+  - in: {r: 2}
+    out: {area: 4, times: 4, I: 19.894367886486918, amp: 0.5, say: law}
+  - in: {r: 1}
+    out: {area: 1, I: 79.57747154594767, amp: 1, say: first}
+  - in: {r: 3}
+    out: {area: 9, I: 8.841941282883075}
+  - in: {r: 5}
+    out: {area: 25, I: 3.183098861837907, amp: 0.2}

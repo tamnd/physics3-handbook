@@ -1,7 +1,7 @@
 ---
 title: Bó sóng và sự loe rộng
 source: content/M2-oscillations-and-waves/10-dispersion/02-dsp-packets.md
-source_hash: "51adb1a8"
+source_hash: "8a0734b2"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
@@ -53,7 +53,7 @@ $$ y(x, t) \approx \mathrm{Re}\left[e^{i(k_0x - \omega(k_0)t)}\int_{-\infty}^{\i
 Tích phân là đường bao tại $t = 0$, nhưng với $x - v_\mathrm{g}t$ thay cho $x$. Vậy đường bao giữ nguyên hình dạng và chuyển động với tốc độ $v_\mathrm{g}$, trong khi các đỉnh của sóng mang chuyển động với vận tốc pha $\omega(k_0)/k_0$. Đây lại là kết quả của @sec:dsp-phase-group, nay cho một bó sóng duy nhất: đỉnh của nó chuyển động với vận tốc nhóm. @fig:dsp-packet-move vẽ bó sóng tại ba thời điểm.
 
 ::: figure fig:dsp-packet-move {fig=m2-10-packet-move width=1 interactive=dsp-packet}
-Một bó sóng Gauss tại ba thời điểm cách đều nhau, tính như tổng của 801 sóng. Các đường thẳng đứng chuyển động với tốc độ $v_\mathrm{g}$. (a) Một môi trường không có tán sắc, $\omega = vk$, với $v$ bằng vận tốc nhóm ở (b): bó sóng giữ nguyên hình dạng. (b) Nước sâu: đỉnh chuyển động với tốc độ $v_\mathrm{g}$ như vậy, nhưng bó sóng rộng ra và thấp xuống. Hãy nhìn các sóng bên trong bó sóng đã rộng ra: chúng dài hơn ở phía trước so với phía sau. Trên trang web, bạn chọn hệ thức tán sắc và độ rộng, và bó sóng chuyển động và loe rộng.
+Một bó sóng Gauss tại ba thời điểm cách đều nhau, tính như tổng của 801 sóng. Các đường thẳng đứng chuyển động với tốc độ $v_\mathrm{g}$. (a) Một môi trường không có tán sắc, $\omega = vk$, với $v$ bằng vận tốc nhóm ở (b): bó sóng giữ nguyên hình dạng. (b) Nước sâu: đỉnh chuyển động với tốc độ $v_\mathrm{g}$ như vậy, nhưng bó sóng rộng ra và thấp xuống. Hãy nhìn các sóng bên trong bó sóng đã rộng ra: chúng dài hơn ở phía trước so với phía sau. Trên trang web, bạn chọn hệ thức tán sắc, độ rộng và thời gian, và bó sóng chuyển động và loe rộng.
 :::
 
 ## Độ rộng tăng lên {#sec:dsp-packet-width}
