@@ -12,6 +12,7 @@ title: Summary
 - On a cylinder $\mathrm{d}\mathbf{A} = \hat{\mathbf{s}}\,s\,\mathrm{d}\varphi\,\mathrm{d}z$, and on a sphere $\mathrm{d}\mathbf{A} = \hat{\mathbf{r}}\,r^2\sin\theta\,\mathrm{d}\theta\,\mathrm{d}\varphi$. The flux of a point charge out of any closed surface round it is $q/\varepsilon_0$, \qty{112.9}{N m^2/C} for \qty{1.0}{nC}, and zero if the charge is outside.
 - An umbrella catches the most rain when its normal points into the rain as you see it. At \qty{2.0}{m/s} in rain that falls at \qty{6.0}{m/s}, the best tilt is $18.4^\circ$ forward.
 - A track of fixes gives a length as a sum of steps. In the simulated walk of the chapter, the noise of the fixes makes the length \qty{3.14}{km} in place of \qty{2.98}{km}, 5.2 percent too long, and shorter steps make it worse. The work of gravity, a sum of differences, depends only on the two ends: \qty{-640}{kJ} from the true heights and from the noisy ones.
+- In @lab:lsi-two-routes the simulated readings of a phone barometer put the top of a hill \qty{23.96}{m} above the foot by steps \qty{62}{m} long, and \qty{24.03}{m} by a path of \qty{360}{m}. The difference, \qty{0.07(11)}{m}, is within the noise, and the work of gravity on a walker of \qty{60}{kg} is \qty{-14.1}{kJ} on both routes.
 
 ## Symbols
 

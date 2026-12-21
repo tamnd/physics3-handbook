@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F3-mathematical-methods-for-physics-i/07-line-surface/exercises.md
-source_hash: "6a548289"
+source_hash: "0d6b0ae1"
 translator: agent
 reviewed_by: ""
 ---
@@ -132,4 +132,18 @@ Một vết đường đi mô phỏng ngắn có sáu điểm định vị, dư�
 
 ::: exercise exr:lsi-climb {level=1 kind=context}
 Một ứng dụng chạy bộ nói rằng một buổi chạy lên cao tổng cộng \qty{410}{m}, và điểm xuất phát và điểm kết thúc ở cùng một chỗ. Một ứng dụng thứ hai, trên cùng buổi chạy đó, nói \qty{365}{m}. (a) Công của trọng lực lên người chạy trong cả buổi chạy là bao nhiêu? (b) Vì sao hai ứng dụng có thể không khớp nhau về tổng độ cao leo được? (c) Ứng dụng nào có lẽ làm trơn các độ cao của nó nhiều hơn?
+:::
+
+## Bài thực hành trên ngọn đồi
+
+::: exercise exr:lsi-lab-heights {level=2 kind=data}
+Dùng các số đọc $p$ của bảng trong @lab:lsi-two-routes, với $\rho = \qty{1.147}{kg/m^3}$ và $g = \const{g}$. (a) Tìm độ trôi từ số đọc đầu tiên và số đọc cuối cùng ở A, và trừ nó khỏi mỗi số đọc. Khi đó số đọc ở giữa tại A cách số đọc đầu tiên bao xa? (b) Tìm độ cao của B so với A theo các bậc thang và theo lối đi, và công của trọng lực lên một người đi bộ \qty{60}{kg} trong mỗi lần leo. (c) Mỗi giá trị trung bình có sai số ngẫu nhiên \qty{0.8}{Pa}. Tìm độ bất định của hiệu giữa hai độ cao của B, và cho biết hiệu đó có thật không. (d) Tìm tổng độ cao leo được trên lối đi, tổng của các đoạn lên giữa các lần dừng, và so sánh nó với độ lên cao từ A đến B.
+:::
+
+::: exercise exr:lsi-lab-noise {level=1 kind=estimation}
+Trong @lab:lsi-two-routes, mỗi áp suất trung bình có sai số ngẫu nhiên \qty{0.8}{Pa}, và $\rho g = \qty{11.25}{Pa/m}$. (a) Tìm độ bất định của một độ cao từ một số đọc ở B và một số đọc ở A. (b) Hiệu của hai độ cao của B có độ bất định \qty{0.11}{m} với một cặp lần leo. Bạn cần bao nhiêu cặp lần leo để thấy một hiệu \qty{1}{cm}? (c) Một cơn gió giật \qty{3.0}{m/s} thổi vào điện thoại có thể làm số đọc thay đổi đến khoảng $\tfrac12 \rho v^2$. Đó là một độ cao bao nhiêu?
+:::
+
+::: exercise exr:lsi-lab-drag {level=2 kind=context}
+Một người chạy \qty{60}{kg} tập luyện trên ngọn đồi của @lab:lsi-two-routes với tốc độ đều \qty{3.0}{m/s} trong không khí đứng yên. Lực cản của không khí là $F = \tfrac12 \rho C_d A\,v^2$, ngược với chuyển động, với $C_d A = \qty{0.24}{m^2}$ và $\rho = \qty{1.147}{kg/m^3}$. (a) Tìm lực cản. (b) Tìm công của lực cản và công của trọng lực lên người chạy khi lên theo các bậc thang, \qty{62}{m}, và khi lên theo lối đi, \qty{360}{m}, tới đỉnh cao hơn \qty{24.0}{m}. (c) Tìm hai công đó cho một lần chạy lên theo lối đi rồi xuống lại theo lối đi. (d) Lực nào trong hai lực có thế?
 :::

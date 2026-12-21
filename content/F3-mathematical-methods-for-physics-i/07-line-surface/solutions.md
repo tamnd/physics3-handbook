@@ -239,3 +239,29 @@ For (a), put $\mathrm{d}\mathbf{A}$ of @eq:lsi-sphere-area in the integral, and 
 ::: solution exr:lsi-climb
 (a) The run starts and ends at the same height, so by @eq:lsi-track-work the work of gravity over the whole run is zero, though the runner worked hard on the hills. (b) The total climb adds only the rises. The noise of the heights makes small rises and falls that are not real, and each rise counts. Two apps with different sensors, rates of readings or smoothing give different totals. (c) Smoothing removes small false rises, so the app with the smaller total, \qty{365}{m}, likely smooths more.
 :::
+
+## The hill lab
+
+::: answer exr:lsi-lab-heights
+(a) \qty{0.305}{Pa} per minute; the middle reading at A is \qty{0.1}{Pa} from the first. (b) \qty{23.96}{m} and \qty{24.03}{m}; \qty{-14.10}{kJ} and \qty{-14.14}{kJ}. (c) \qty{0.07(11)}{m}, not a real difference. (d) \qty{25.2}{m} against \qty{24.0}{m}.
+:::
+
+::: solution exr:lsi-lab-heights
+(a) The last reading at A is $\qty{100907.0}{Pa} - \qty{100900.3}{Pa} = \qty{6.7}{Pa}$ above the first, after \qty{22}{min}, so the drift is \qty{0.305}{Pa} per minute. Take away $0.305\,t$ pascals, with $t$ in minutes: the middle reading at A becomes $\qty{100902.2}{Pa} - \qty{1.8}{Pa} = \qty{100900.4}{Pa}$, \qty{0.1}{Pa} from the first. A steady drift fits the three readings. (b) Here $\rho g = \qty{11.248}{Pa/m}$. At B by the steps the corrected reading is $\qty{100632.0}{Pa} - \qty{1.2}{Pa} = \qty{100630.8}{Pa}$, and by @eq:lsi-lab-height, $h = \qty{269.5}{Pa}/\qty{11.248}{Pa/m} = \qty{23.96}{m}$. By the path, $\qty{100634.9}{Pa} - \qty{4.9}{Pa} = \qty{100630.0}{Pa}$, and $h = \qty{270.3}{Pa}/\qty{11.248}{Pa/m} = \qty{24.03}{m}$. The work of gravity is $-mgh$: $-(\qty{60}{kg})(\const{g})(\qty{23.96}{m}) = \qty{-14.10}{kJ}$ by the steps and \qty{-14.14}{kJ} by the path. (c) The difference uses the two readings at B, each with \qty{0.8}{Pa}, and the drift over the \qty{12}{min} between them. The drift comes from two readings \qty{22}{min} apart, so its error is $\sqrt{2}\,\qty{0.8}{Pa}/22 = \qty{0.051}{Pa}$ per minute, and \qty{0.62}{Pa} over \qty{12}{min}. Together, $\sqrt{0.8^2 + 0.8^2 + 0.62^2} = \qty{1.29}{Pa}$, or \qty{0.11}{m}. The difference is \qty{0.07(11)}{m}, less than one uncertainty, so the lab sees no difference. In the work it is \qty{0.04(7)}{kJ}. (d) On the path the rises between the stops are 5.07, 4.42, 7.70 and \qty{8.02}{m}, with one fall of \qty{1.18}{m} from P2 to P3. The rises add to \qty{25.2}{m}. The work of gravity uses the rises minus the falls, \qty{24.0}{m}, as on the steps, where every step goes up.
+:::
+
+::: answer exr:lsi-lab-noise
+(a) \qty{0.10}{m}. (b) About 120 pairs. (c) \qty{5.2}{Pa}, or \qty{0.46}{m}.
+:::
+
+::: solution exr:lsi-lab-noise
+(a) The height is $h = (p_A - p)/(\rho g)$, with two readings of \qty{0.8}{Pa} each. Their difference has the error $\sqrt{2}\,\qty{0.8}{Pa} = \qty{1.13}{Pa}$, and the height has $\qty{1.13}{Pa}/\qty{11.25}{Pa/m} = \qty{0.10}{m}$. (b) The mean of $N$ pairs has the uncertainty $\qty{0.11}{m}/\sqrt{N}$. For \qty{0.01}{m}, $N = (0.11/0.01)^2 = 121$, about 120 pairs of climbs. At \qty{22}{min} for each pair, that is more than \qty{40}{h} of walking, and the weather does not drift at a steady rate for so long. The lab tests the path independence to about \qty{0.1}{m} in \qty{24}{m}, 0.4 percent. (c) $\tfrac12 (\qty{1.147}{kg/m^3})(\qty{3.0}{m/s})^2 = \qty{5.2}{Pa}$, and $\qty{5.2}{Pa}/\qty{11.25}{Pa/m} = \qty{0.46}{m}$. One gust moves the reading by almost five times the noise of a height, so keep the phone out of the wind.
+:::
+
+::: answer exr:lsi-lab-drag
+(a) \qty{1.24}{N}. (b) Drag \qty{-77}{J} on the steps and \qty{-446}{J} on the path; gravity \qty{-14.1}{kJ} on both. (c) Drag \qty{-892}{J}, gravity 0. (d) Gravity.
+:::
+
+::: solution exr:lsi-lab-drag
+(a) $F = \tfrac12 (\qty{1.147}{kg/m^3})(\qty{0.24}{m^2})(\qty{3.0}{m/s})^2 = \qty{1.24}{N}$. (b) The drag points against each step and has the same size on each, so its work is $-F$ times the length of the route: $-(\qty{1.24}{N})(\qty{62}{m}) = \qty{-77}{J}$ on the steps and $-(\qty{1.24}{N})(\qty{360}{m}) = \qty{-446}{J}$ on the path. The work of gravity is $-(\qty{60}{kg})(\const{g})(\qty{24.0}{m}) = \qty{-14.1}{kJ}$ on both routes. On the path the drag adds 3.2 percent to it. (c) Up and down the path is \qty{720}{m}, and the drag does $-(\qty{1.24}{N})(\qty{720}{m}) = \qty{-892}{J}$. Gravity does \qty{-14.1}{kJ} up and \qty{14.1}{kJ} down, 0 in all. (d) Gravity has a potential, $mgh$: its work depends only on the ends and is zero round the loop. The work of the drag grows with the length of the route and is not zero round a loop, so the drag has no potential.
+:::

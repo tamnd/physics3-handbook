@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="290.62pt" height="148.25pt" viewBox="0 0 290.62 148.25">
 <!-- figure f3-07-predict from figs/F3/f3-07-predict.py, function predict; fig:lsi-predict -->
-<metadata id="m3-figure">{"name": "f3-07-predict", "source": "figs/F3/f3-07-predict.py", "function": "predict", "labels": ["fig:lsi-predict"], "sha256": "a9e844ac22a16f441a9825b84cc88453abd5e14eb5a2902791323bc89c3abc5a", "alt": "Two drawings side by side, each with a grid of arrows and a circle round the centre. (a) The arrows go round the centre anticlockwise, longer far from the centre, so along the circle they point the same way as the path. (b) The arrows point straight out from the centre, longer far from it, so they cross the circle at a right angle. In both, the circle is run anticlockwise from the point A on its right side."}</metadata>
+<metadata id="m3-figure">{"name": "f3-07-predict", "source": "figs/F3/f3-07-predict.py", "function": "predict", "labels": ["fig:lsi-predict"], "sha256": "70b82b88dc461e530f72556c3a048892b58e8520eba184e74df9e3c341ded733", "alt": "Two drawings side by side, each with a grid of arrows and a circle round the centre. (a) The arrows go round the centre anticlockwise, longer far from the centre, so along the circle they point the same way as the path. (b) The arrows point straight out from the centre, longer far from it, so they cross the circle at a right angle. In both, the circle is run anticlockwise from the point A on its right side."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
