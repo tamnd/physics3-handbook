@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="244.12pt" height="159.08pt" viewBox="0 0 244.12 159.08">
-<!-- figure m2-10-taylor from figs/M2/m2-10-taylor.py, function taylor; no label -->
-<metadata id="m3-figure">{"name": "m2-10-taylor", "source": "figs/M2/m2-10-taylor.py", "function": "taylor", "labels": [], "sha256": "d10756fe7f5d96889cbc92c4558d953010b72d61f26923053520511eac96fc42", "alt": "A graph of the angular frequency against the wave number for deep water, a curve that rises and bends down. At the point k zero, a straight tangent line follows the curve only close to the point. A parabola, the second-order approximation, follows it over a wider range. A shaded band marks the wave numbers of a packet."}</metadata>
+<!-- figure m2-10-taylor from figs/M2/m2-10-taylor.py, function taylor; fig:dsp-taylor -->
+<metadata id="m3-figure">{"name": "m2-10-taylor", "source": "figs/M2/m2-10-taylor.py", "function": "taylor", "labels": ["fig:dsp-taylor"], "sha256": "d10756fe7f5d96889cbc92c4558d953010b72d61f26923053520511eac96fc42", "alt": "A graph of the angular frequency against the wave number for deep water, a curve that rises and bends down. At the point k zero, a straight tangent line follows the curve only close to the point. A parabola, the second-order approximation, follows it over a wider range. A shaded band marks the wave numbers of a packet."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

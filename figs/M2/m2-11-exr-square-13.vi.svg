@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="230.61pt" height="122.78pt" viewBox="0 0 230.61 122.78">
-<!-- figure m2-11-exr-square-13 from figs/M2/m2-11-exr-square-13.py, function square13; no label -->
-<metadata id="m3-figure">{"name": "m2-11-exr-square-13", "source": "figs/M2/m2-11-exr-square-13.py", "function": "square13", "labels": [], "sha256": "06b639aefe40f60da5f7fa006a6147b3ddb1ed384a0f8a0ff0ba42b8ca89050c", "alt": "Two squares seen from above with the parts that move up tinted red and those that move down grey. Left: the nodal line is a closed rounded curve around the centre, and the corners move opposite to the middle. Right: the nodal lines are the two diagonals, which cut the square into four triangles."}</metadata>
+<!-- figure m2-11-exr-square-13 from figs/M2/m2-11-exr-square-13.py, function square13; fig:wsp-exr-square-13 -->
+<metadata id="m3-figure">{"name": "m2-11-exr-square-13", "source": "figs/M2/m2-11-exr-square-13.py", "function": "square13", "labels": ["fig:wsp-exr-square-13"], "sha256": "06b639aefe40f60da5f7fa006a6147b3ddb1ed384a0f8a0ff0ba42b8ca89050c", "alt": "Two squares seen from above with the parts that move up tinted red and those that move down grey. Left: the nodal line is a closed rounded curve around the centre, and the corners move opposite to the middle. Right: the nodal lines are the two diagonals, which cut the square into four triangles."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

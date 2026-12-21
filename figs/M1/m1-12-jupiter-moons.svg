@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
-<!-- figure m1-12-jupiter-moons from figs/M1/m1-12-jupiter-moons.py, function jupiter_moons; no label -->
-<metadata id="m3-figure">{"name": "m1-12-jupiter-moons", "source": "figs/M1/m1-12-jupiter-moons.py", "function": "jupiter_moons", "labels": [], "sha256": "592221723e5b098c3ed56712e31c094090faa8d94ffe76ad11bf4c5f95bef3d3", "alt": "A chart with two groups of three rows, for Io and for Callisto, on a scale in parts in ten thousand. For Io, a bar from zero to 6.77 gives the value from the third law; an arrow takes away 6.33 for the bulge of Jupiter, and a short arrow takes away 0.47 for the mass of Io, which ends near zero. For Callisto, a bar to 2.73; an arrow takes away 0.32 for the bulge and an arrow takes away 2.39 for the moons, which ends near zero."}</metadata>
+<!-- figure m1-12-jupiter-moons from figs/M1/m1-12-jupiter-moons.py, function jupiter_moons; fig:jupiter-moons -->
+<metadata id="m3-figure">{"name": "m1-12-jupiter-moons", "source": "figs/M1/m1-12-jupiter-moons.py", "function": "jupiter_moons", "labels": ["fig:jupiter-moons"], "sha256": "592221723e5b098c3ed56712e31c094090faa8d94ffe76ad11bf4c5f95bef3d3", "alt": "A chart with two groups of three rows, for Io and for Callisto, on a scale in parts in ten thousand. For Io, a bar from zero to 6.77 gives the value from the third law; an arrow takes away 6.33 for the bulge of Jupiter, and a short arrow takes away 0.47 for the mass of Io, which ends near zero. For Callisto, a bar to 2.73; an arrow takes away 0.32 for the bulge and an arrow takes away 2.39 for the moons, which ends near zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

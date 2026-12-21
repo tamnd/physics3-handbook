@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.54pt" height="122.26pt" viewBox="0 0 378.54 122.26">
-<!-- figure m2-10-stiff-bending from figs/M2/m2-10-stiff-bending.py, function bending; no label -->
-<metadata id="m3-figure">{"name": "m2-10-stiff-bending", "source": "figs/M2/m2-10-stiff-bending.py", "function": "bending", "labels": [], "sha256": "261f465ff9cf436ffe3aababac4c49540c0736190daed8e2c65efb51040f9005", "alt": "Left: a short piece of wire bent into an arc. Its outer edge is stretched and its inner edge is squeezed. Curved arrows at the two ends show that the wire turns its ends back to make itself straight. Right: two waves on a wire with the same height. The upper one is long and gently curved. The lower one has half the wavelength, and at its crests it bends four times as sharply."}</metadata>
+<!-- figure m2-10-stiff-bending from figs/M2/m2-10-stiff-bending.py, function bending; fig:dsp-stiff-bending -->
+<metadata id="m3-figure">{"name": "m2-10-stiff-bending", "source": "figs/M2/m2-10-stiff-bending.py", "function": "bending", "labels": ["fig:dsp-stiff-bending"], "sha256": "261f465ff9cf436ffe3aababac4c49540c0736190daed8e2c65efb51040f9005", "alt": "Left: a short piece of wire bent into an arc. Its outer edge is stretched and its inner edge is squeezed. Curved arrows at the two ends show that the wire turns its ends back to make itself straight. Right: two waves on a wire with the same height. The upper one is long and gently curved. The lower one has half the wavelength, and at its crests it bends four times as sharply."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

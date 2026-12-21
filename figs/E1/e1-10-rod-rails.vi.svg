@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.24pt" height="194.98pt" viewBox="0 0 360.24 194.98">
-<!-- figure e1-10-rod-rails from figs/E1/e1-10-rod-rails.py, function rod_rails; no label -->
-<metadata id="m3-figure">{"name": "e1-10-rod-rails", "source": "figs/E1/e1-10-rod-rails.py", "function": "rod_rails", "labels": [], "sha256": "eebdabedcc57bd87e29d91bd885d7b4d9bc031c64888094bf422468ff96c8a6f", "alt": "A top view of two horizontal rails joined at the left end by a resistor R. A vertical rod lies across the rails and moves to the right at the speed v. Crosses show a uniform field into the page, and the area of the circuit between the resistor and the rod is shaded. Current arrows go up the rod, left along the upper rail, down through the resistor and right along the lower rail. A force F on the rod points to the left. The rail spacing is marked l and the distance from the resistor to the rod x."}</metadata>
+<!-- figure e1-10-rod-rails from figs/E1/e1-10-rod-rails.py, function rod_rails; fig:far-rod-rails -->
+<metadata id="m3-figure">{"name": "e1-10-rod-rails", "source": "figs/E1/e1-10-rod-rails.py", "function": "rod_rails", "labels": ["fig:far-rod-rails"], "sha256": "eebdabedcc57bd87e29d91bd885d7b4d9bc031c64888094bf422468ff96c8a6f", "alt": "A top view of two horizontal rails joined at the left end by a resistor R. A vertical rod lies across the rails and moves to the right at the speed v. Crosses show a uniform field into the page, and the area of the circuit between the resistor and the rod is shaded. Current arrows go up the rod, left along the upper rail, down through the resistor and right along the lower rail. A force F on the rod points to the left. The rail spacing is marked l and the distance from the resistor to the rod x."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

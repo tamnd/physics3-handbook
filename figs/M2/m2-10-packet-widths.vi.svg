@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.28pt" height="134.04pt" viewBox="0 0 377.28 134.04">
-<!-- figure m2-10-packet-widths from figs/M2/m2-10-packet-widths.py, function packet_widths; no label -->
-<metadata id="m3-figure">{"name": "m2-10-packet-widths", "source": "figs/M2/m2-10-packet-widths.py", "function": "packet_widths", "labels": [], "sha256": "dedb7d122fefb5428fec25fc5283ccf04bd7f613ff8538d7a154cbc06bf96b40", "alt": "Left: three bell-shaped envelopes of packets, narrow, medium and wide, with the half-widths w equal to 0.5, 1 and 2. Right: the amplitudes of the waves in each packet against the wave number. The narrow packet has the widest spread of wave numbers and the wide packet the narrowest. A dotted line marks the level 1 over e."}</metadata>
+<!-- figure m2-10-packet-widths from figs/M2/m2-10-packet-widths.py, function packet_widths; fig:dsp-packet-widths -->
+<metadata id="m3-figure">{"name": "m2-10-packet-widths", "source": "figs/M2/m2-10-packet-widths.py", "function": "packet_widths", "labels": ["fig:dsp-packet-widths"], "sha256": "dedb7d122fefb5428fec25fc5283ccf04bd7f613ff8538d7a154cbc06bf96b40", "alt": "Left: three bell-shaped envelopes of packets, narrow, medium and wide, with the half-widths w equal to 0.5, 1 and 2. Right: the amplitudes of the waves in each packet against the wave number. The narrow packet has the widest spread of wave numbers and the wide packet the narrowest. A dotted line marks the level 1 over e."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

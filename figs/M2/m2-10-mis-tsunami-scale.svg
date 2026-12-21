@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="383.24pt" height="39.63pt" viewBox="0 0 383.24 39.63">
-<!-- figure m2-10-mis-tsunami-scale from figs/M2/m2-10-mis-tsunami-scale.py, function scale; no label -->
-<metadata id="m3-figure">{"name": "m2-10-mis-tsunami-scale", "source": "figs/M2/m2-10-mis-tsunami-scale.py", "function": "scale", "labels": [], "sha256": "b1b3a150951c6c3cd5a64fc50a4d01f424c84fea84d366d0bc59b1aa38348aec", "alt": "A long thin band at the bottom of a wide frame, drawn to scale: the ocean, 4 kilometres deep, under one wavelength of a tsunami, 238 kilometres long. The band is about sixty times longer than it is thick. A wave one metre high would be far too thin to see at this scale."}</metadata>
+<!-- figure m2-10-mis-tsunami-scale from figs/M2/m2-10-mis-tsunami-scale.py, function scale; fig:dsp-mis-tsunami-scale -->
+<metadata id="m3-figure">{"name": "m2-10-mis-tsunami-scale", "source": "figs/M2/m2-10-mis-tsunami-scale.py", "function": "scale", "labels": ["fig:dsp-mis-tsunami-scale"], "sha256": "b1b3a150951c6c3cd5a64fc50a4d01f424c84fea84d366d0bc59b1aa38348aec", "alt": "A long thin band at the bottom of a wide frame, drawn to scale: the ocean, 4 kilometres deep, under one wavelength of a tsunami, 238 kilometres long. The band is about sixty times longer than it is thick. A wave one metre high would be far too thin to see at this scale."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

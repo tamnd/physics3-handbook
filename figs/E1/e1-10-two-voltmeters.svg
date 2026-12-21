@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.99pt" height="135.26pt" viewBox="0 0 302.99 135.26">
-<!-- figure e1-10-two-voltmeters from figs/E1/e1-10-two-voltmeters.py, function two_voltmeters; no label -->
-<metadata id="m3-figure">{"name": "e1-10-two-voltmeters", "source": "figs/E1/e1-10-two-voltmeters.py", "function": "two_voltmeters", "labels": [], "sha256": "0e45ada4a44376a15f43fb583859c8626d376de9782f2611e827ff8f9ecd1358", "alt": "A long solenoid seen end on, with dots for a field out of the page that grows at a rate that gives 1.0 volt. A ring of wire round it has a resistor of 100 ohms on the left and one of 900 ohms on the right. They meet at the points P at the top and Q at the bottom. A current of 1.0 milliampere flows clockwise. Two voltmeters are joined to P and Q, one with its leads on the left and one with its leads on the right. The left one reads minus 0.10 volts and the right one plus 0.90 volts."}</metadata>
+<!-- figure e1-10-two-voltmeters from figs/E1/e1-10-two-voltmeters.py, function two_voltmeters; fig:far-two-voltmeters -->
+<metadata id="m3-figure">{"name": "e1-10-two-voltmeters", "source": "figs/E1/e1-10-two-voltmeters.py", "function": "two_voltmeters", "labels": ["fig:far-two-voltmeters"], "sha256": "0e45ada4a44376a15f43fb583859c8626d376de9782f2611e827ff8f9ecd1358", "alt": "A long solenoid seen end on, with dots for a field out of the page that grows at a rate that gives 1.0 volt. A ring of wire round it has a resistor of 100 ohms on the left and one of 900 ohms on the right. They meet at the points P at the top and Q at the bottom. A current of 1.0 milliampere flows clockwise. Two voltmeters are joined to P and Q, one with its leads on the left and one with its leads on the right. The left one reads minus 0.10 volts and the right one plus 0.90 volts."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

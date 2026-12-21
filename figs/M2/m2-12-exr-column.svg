@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="202.76pt" height="129.69pt" viewBox="0 0 202.76 129.69">
-<!-- figure m2-12-exr-column from figs/M2/m2-12-exr-column.py, function column; no label -->
-<metadata id="m3-figure">{"name": "m2-12-exr-column", "source": "figs/M2/m2-12-exr-column.py", "function": "column", "labels": [], "sha256": "1505b7dab2b9c832b9731770ab8cd5a59e1d4543f7c577fa4866ef74699535fa", "alt": "Six small speakers in a vertical column, 0.15 metres apart. A dashed horizontal line leaves the middle of the column. A second line leaves the middle at an angle theta above it and goes to a listener far away."}</metadata>
+<!-- figure m2-12-exr-column from figs/M2/m2-12-exr-column.py, function column; fig:itf-exr-column -->
+<metadata id="m3-figure">{"name": "m2-12-exr-column", "source": "figs/M2/m2-12-exr-column.py", "function": "column", "labels": ["fig:itf-exr-column"], "sha256": "1505b7dab2b9c832b9731770ab8cd5a59e1d4543f7c577fa4866ef74699535fa", "alt": "Six small speakers in a vertical column, 0.15 metres apart. A dashed horizontal line leaves the middle of the column. A second line leaves the middle at an angle theta above it and goes to a listener far away."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

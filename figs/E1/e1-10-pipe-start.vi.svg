@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.49pt" height="145.89pt" viewBox="0 0 372.49 145.89">
-<!-- figure e1-10-pipe-start from figs/E1/e1-10-pipe-start.py, function pipe_start; no label -->
-<metadata id="m3-figure">{"name": "e1-10-pipe-start", "source": "figs/E1/e1-10-pipe-start.py", "function": "pipe_start", "labels": [], "sha256": "a8e3d952decc1d4951e37e6ca1927832c0e933b3fa9684a1500be6ee76ac3aac", "alt": "Two graphs against the time t from 0 to 60 milliseconds after the magnet is let go. (a) The speed rises from 0 and levels off at the terminal speed of 0.109 metres per second. It reaches 63 percent of it at 11 milliseconds, while a free fall goes on along a steep straight line. (b) The distance fallen, in millimetres, curves up and then runs along a straight line that meets the time axis at 11 milliseconds. At 56 milliseconds the magnet has fallen 4.8 millimetres."}</metadata>
+<!-- figure e1-10-pipe-start from figs/E1/e1-10-pipe-start.py, function pipe_start; fig:far-pipe-start -->
+<metadata id="m3-figure">{"name": "e1-10-pipe-start", "source": "figs/E1/e1-10-pipe-start.py", "function": "pipe_start", "labels": ["fig:far-pipe-start"], "sha256": "a8e3d952decc1d4951e37e6ca1927832c0e933b3fa9684a1500be6ee76ac3aac", "alt": "Two graphs against the time t from 0 to 60 milliseconds after the magnet is let go. (a) The speed rises from 0 and levels off at the terminal speed of 0.109 metres per second. It reaches 63 percent of it at 11 milliseconds, while a free fall goes on along a steep straight line. (b) The distance fallen, in millimetres, curves up and then runs along a straight line that meets the time axis at 11 milliseconds. At 56 milliseconds the magnet has fallen 4.8 millimetres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

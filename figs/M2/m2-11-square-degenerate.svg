@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.01pt" height="98.66pt" viewBox="0 0 378.01 98.66">
-<!-- figure m2-11-square-degenerate from figs/M2/m2-11-square-degenerate.py, function degenerate; no label -->
-<metadata id="m3-figure">{"name": "m2-11-square-degenerate", "source": "figs/M2/m2-11-square-degenerate.py", "function": "degenerate", "labels": [], "sha256": "61bf6f1a882a97854043baef7ace3bfdef4d1c88037fcc4146592d4f64337bf9", "alt": "Four squares seen from above, each with the parts that move up tinted red and the parts that move down grey. Mode (2, 1) has a vertical nodal line through the middle. Mode (1, 2) has a horizontal one. Both have the same frequency. Their sum has one nodal line along a diagonal, from the top left corner to the bottom right corner. Their difference has its nodal line along the other diagonal."}</metadata>
+<!-- figure m2-11-square-degenerate from figs/M2/m2-11-square-degenerate.py, function degenerate; fig:wsp-square-degenerate -->
+<metadata id="m3-figure">{"name": "m2-11-square-degenerate", "source": "figs/M2/m2-11-square-degenerate.py", "function": "degenerate", "labels": ["fig:wsp-square-degenerate"], "sha256": "61bf6f1a882a97854043baef7ace3bfdef4d1c88037fcc4146592d4f64337bf9", "alt": "Four squares seen from above, each with the parts that move up tinted red and the parts that move down grey. Mode (2, 1) has a vertical nodal line through the middle. Mode (1, 2) has a horizontal one. Both have the same frequency. Their sum has one nodal line along a diagonal, from the top left corner to the bottom right corner. Their difference has its nodal line along the other diagonal."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.09pt" height="177.28pt" viewBox="0 0 362.09 177.28">
-<!-- figure m2-11-opening from figs/M2/m2-11-opening.py, function opening; no label -->
-<metadata id="m3-figure">{"name": "m2-11-opening", "source": "figs/M2/m2-11-opening.py", "function": "opening", "labels": [], "sha256": "f94370d3a438e4e0488430f2bbffadc95492446839a961148fb9ed6ca121d937", "alt": "Left: four square plates seen from above, with sand on them. Each plate vibrates at one frequency, and the sand gathers along the lines that do not move. The patterns get finer as the frequency rises, from two simple lines to a lace of curves. Right: the computed frequency heard from the 400 hertz horn of a car that passes at 30 metres per second, 10 metres away, against time. The frequency is near 438 hertz while the car comes, drops quickly as it passes, and is near 368 hertz as it goes away."}</metadata>
+<!-- figure m2-11-opening from figs/M2/m2-11-opening.py, function opening; fig:wsp-opening -->
+<metadata id="m3-figure">{"name": "m2-11-opening", "source": "figs/M2/m2-11-opening.py", "function": "opening", "labels": ["fig:wsp-opening"], "sha256": "f94370d3a438e4e0488430f2bbffadc95492446839a961148fb9ed6ca121d937", "alt": "Left: four square plates seen from above, with sand on them. Each plate vibrates at one frequency, and the sand gathers along the lines that do not move. The patterns get finer as the frequency rises, from two simple lines to a lace of curves. Right: the computed frequency heard from the 400 hertz horn of a car that passes at 30 metres per second, 10 metres away, against time. The frequency is near 438 hertz while the car comes, drops quickly as it passes, and is near 368 hertz as it goes away."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

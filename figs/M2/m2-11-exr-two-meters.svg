@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.42pt" height="81.68pt" viewBox="0 0 301.42 81.68">
-<!-- figure m2-11-exr-two-meters from figs/M2/m2-11-exr-two-meters.py, function two; no label -->
-<metadata id="m3-figure">{"name": "m2-11-exr-two-meters", "source": "figs/M2/m2-11-exr-two-meters.py", "function": "two", "labels": [], "sha256": "fdd61c9dc885d23fe57c1bd328111cc4335fd459f920f98dccb7f3eb57573b90", "alt": "A small source S at the left. Two meters A and B lie on one straight line from S, B to the right of A. The distance from A to B is marked 4.0 metres. The distance from S to A is marked with a question mark. Two faint arcs round S pass through A and B."}</metadata>
+<!-- figure m2-11-exr-two-meters from figs/M2/m2-11-exr-two-meters.py, function two; fig:wsp-exr-two-meters -->
+<metadata id="m3-figure">{"name": "m2-11-exr-two-meters", "source": "figs/M2/m2-11-exr-two-meters.py", "function": "two", "labels": ["fig:wsp-exr-two-meters"], "sha256": "fdd61c9dc885d23fe57c1bd328111cc4335fd459f920f98dccb7f3eb57573b90", "alt": "A small source S at the left. Two meters A and B lie on one straight line from S, B to the right of A. The distance from A to B is marked 4.0 metres. The distance from S to A is marked with a question mark. Two faint arcs round S pass through A and B."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

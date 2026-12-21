@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.47pt" height="133.56pt" viewBox="0 0 377.47 133.56">
-<!-- figure m2-12-lab-setup from figs/M2/m2-12-lab-setup.py, function setup; no label -->
-<metadata id="m3-figure">{"name": "m2-12-lab-setup", "source": "figs/M2/m2-12-lab-setup.py", "function": "setup", "labels": [], "sha256": "be453eb37b6ea435da3445cd987973dd43486b6135dcfcbc7d19ec651ecf28e5", "alt": "A drawing from above, to scale. Two speakers S1 and S2 stand on a table, 0.50 metres apart. A rope runs parallel to them, 2.00 metres in front, with the point O prime on it straight in front of the middle. Six dashed curves start between the speakers and bend outward as they go up the page. They are the quiet lines, three on each side. Each crosses the rope at a ring: at 0.35, 1.21 and 3.34 metres on each side of O prime."}</metadata>
+<!-- figure m2-12-lab-setup from figs/M2/m2-12-lab-setup.py, function setup; fig:itf-lab-setup -->
+<metadata id="m3-figure">{"name": "m2-12-lab-setup", "source": "figs/M2/m2-12-lab-setup.py", "function": "setup", "labels": ["fig:itf-lab-setup"], "sha256": "be453eb37b6ea435da3445cd987973dd43486b6135dcfcbc7d19ec651ecf28e5", "alt": "A drawing from above, to scale. Two speakers S1 and S2 stand on a table, 0.50 metres apart. A rope runs parallel to them, 2.00 metres in front, with the point O prime on it straight in front of the middle. Six dashed curves start between the speakers and bend outward as they go up the page. They are the quiet lines, three on each side. Each crosses the rope at a ring: at 0.35, 1.21 and 3.34 metres on each side of O prime."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

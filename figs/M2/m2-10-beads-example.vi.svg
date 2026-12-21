@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.4pt" height="160.23pt" viewBox="0 0 299.4 160.23">
-<!-- figure m2-10-beads-example from figs/M2/m2-10-beads-example.py, function beads_example; no label -->
-<metadata id="m3-figure">{"name": "m2-10-beads-example", "source": "figs/M2/m2-10-beads-example.py", "function": "beads_example", "labels": [], "sha256": "24fab3e2a4d60e2dba6267a38bc7ea5b634a7add38f353df80fc267cb66468e3", "alt": "The angular frequency against the wave number for a cord with nuts of 10 grams every 10 centimetres, at the tensions 10, 20 and 40 newtons. Each curve rises and becomes flat at 31.4 radians per metre; a higher tension gives a higher curve. On the 20 newton curve, the point for a wavelength of 40 centimetres is at 200 radians per second, with its chord and its tangent. A dotted straight line shows a cord with no beads."}</metadata>
+<!-- figure m2-10-beads-example from figs/M2/m2-10-beads-example.py, function beads_example; fig:dsp-beads-example -->
+<metadata id="m3-figure">{"name": "m2-10-beads-example", "source": "figs/M2/m2-10-beads-example.py", "function": "beads_example", "labels": ["fig:dsp-beads-example"], "sha256": "24fab3e2a4d60e2dba6267a38bc7ea5b634a7add38f353df80fc267cb66468e3", "alt": "The angular frequency against the wave number for a cord with nuts of 10 grams every 10 centimetres, at the tensions 10, 20 and 40 newtons. Each curve rises and becomes flat at 31.4 radians per metre; a higher tension gives a higher curve. On the 20 newton curve, the point for a wavelength of 40 centimetres is at 200 radians per second, with its chord and its tangent. A dotted straight line shows a cord with no beads."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.22pt" height="186pt" viewBox="0 0 375.22 186">
-<!-- figure m2-10-water-speeds from figs/M2/m2-10-water-speeds.py, function speeds; no label -->
-<metadata id="m3-figure">{"name": "m2-10-water-speeds", "source": "figs/M2/m2-10-water-speeds.py", "function": "speeds", "labels": [], "sha256": "bf35ebb53d70f2ed12fb9c7681483d75653ccff7bc87a1ef4437783667dab1c8", "alt": "The phase velocity and the group velocity of waves on deep water against the wavelength, from 1 millimetre to 30 centimetres on a logarithmic scale. The phase velocity falls from about 0.68 metres per second at 1 millimetre to a least value of 0.231 metres per second at 1.71 centimetres, and then rises again. The group velocity crosses the phase velocity at that lowest point. To the left it is larger than the phase velocity, to the right it is about half of it."}</metadata>
+<!-- figure m2-10-water-speeds from figs/M2/m2-10-water-speeds.py, function speeds; fig:dsp-water-speeds -->
+<metadata id="m3-figure">{"name": "m2-10-water-speeds", "source": "figs/M2/m2-10-water-speeds.py", "function": "speeds", "labels": ["fig:dsp-water-speeds"], "sha256": "bf35ebb53d70f2ed12fb9c7681483d75653ccff7bc87a1ef4437783667dab1c8", "alt": "The phase velocity and the group velocity of waves on deep water against the wavelength, from 1 millimetre to 30 centimetres on a logarithmic scale. The phase velocity falls from about 0.68 metres per second at 1 millimetre to a least value of 0.231 metres per second at 1.71 centimetres, and then rises again. The group velocity crosses the phase velocity at that lowest point. To the left it is larger than the phase velocity, to the right it is about half of it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

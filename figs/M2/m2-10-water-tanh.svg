@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.46pt" height="157.95pt" viewBox="0 0 371.46 157.95">
-<!-- figure m2-10-water-tanh from figs/M2/m2-10-water-tanh.py, function tanhfig; no label -->
-<metadata id="m3-figure">{"name": "m2-10-water-tanh", "source": "figs/M2/m2-10-water-tanh.py", "function": "tanhfig", "labels": [], "sha256": "890742f863d690547aa267e25f5bcc9fe899afee1891eb61805a23ad36d40509", "alt": "The factor tanh of k h against k h from 0 to 4. Near the origin the curve lies on the straight line through the origin with slope 1: that is shallow water. It then bends over and comes close to the flat line at 1: that is deep water. At k h equal to pi, where the depth is half a wavelength, the factor is already 0.996."}</metadata>
+<!-- figure m2-10-water-tanh from figs/M2/m2-10-water-tanh.py, function tanhfig; fig:dsp-water-tanh -->
+<metadata id="m3-figure">{"name": "m2-10-water-tanh", "source": "figs/M2/m2-10-water-tanh.py", "function": "tanhfig", "labels": ["fig:dsp-water-tanh"], "sha256": "890742f863d690547aa267e25f5bcc9fe899afee1891eb61805a23ad36d40509", "alt": "The factor tanh of k h against k h from 0 to 4. Near the origin the curve lies on the straight line through the origin with slope 1: that is shallow water. It then bends over and comes close to the flat line at 1: that is deep water. At k h equal to pi, where the depth is half a wavelength, the factor is already 0.996."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="286.6pt" height="171.66pt" viewBox="0 0 286.6 171.66">
-<!-- figure e1-10-exr-flux-graph from figs/E1/e1-10-exr-flux-graph.py, function flux_graph; no label -->
-<metadata id="m3-figure">{"name": "e1-10-exr-flux-graph", "source": "figs/E1/e1-10-exr-flux-graph.py", "function": "flux_graph", "labels": [], "sha256": "47d33f3ff4384009ef4f04ec3e5297b5255c01a1561f8ac1d1d47dd763c67a05", "alt": "A graph of the flux in milliwebers against the time in seconds, from 0 to 8 seconds. The flux rises along a straight line from 0 at 0 seconds to 4 at 2 seconds, stays at 4 until 5 seconds, and falls along a straight line to minus 2 at 8 seconds."}</metadata>
+<!-- figure e1-10-exr-flux-graph from figs/E1/e1-10-exr-flux-graph.py, function flux_graph; fig:far-exr-flux-graph -->
+<metadata id="m3-figure">{"name": "e1-10-exr-flux-graph", "source": "figs/E1/e1-10-exr-flux-graph.py", "function": "flux_graph", "labels": ["fig:far-exr-flux-graph"], "sha256": "47d33f3ff4384009ef4f04ec3e5297b5255c01a1561f8ac1d1d47dd763c67a05", "alt": "A graph of the flux in milliwebers against the time in seconds, from 0 to 8 seconds. The flux rises along a straight line from 0 at 0 seconds to 4 at 2 seconds, stays at 4 until 5 seconds, and falls along a straight line to minus 2 at 8 seconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

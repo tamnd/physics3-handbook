@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.56pt" height="71.27pt" viewBox="0 0 302.56 71.27">
-<!-- figure m2-10-predict from figs/M2/m2-10-predict.py, function predict; no label -->
-<metadata id="m3-figure">{"name": "m2-10-predict", "source": "figs/M2/m2-10-predict.py", "function": "predict", "labels": [], "sha256": "5aa7dbff0fefc768386b34a0d047e4669e756fd579962d610320c2a58917915f", "alt": "A group of waves on the surface of deep water, high in the middle and flat at both ends. A dot marks one crest near the middle. An arrow above the group points to the right."}</metadata>
+<!-- figure m2-10-predict from figs/M2/m2-10-predict.py, function predict; fig:dsp-predict -->
+<metadata id="m3-figure">{"name": "m2-10-predict", "source": "figs/M2/m2-10-predict.py", "function": "predict", "labels": ["fig:dsp-predict"], "sha256": "5aa7dbff0fefc768386b34a0d047e4669e756fd579962d610320c2a58917915f", "alt": "A group of waves on the surface of deep water, high in the middle and flat at both ends. A dot marks one crest near the middle. An arrow above the group points to the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

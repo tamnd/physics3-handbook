@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="233.88pt" height="166.09pt" viewBox="0 0 233.88 166.09">
-<!-- figure m2-10-exr-power-law from figs/M2/m2-10-exr-power-law.py, function power_law; no label -->
-<metadata id="m3-figure">{"name": "m2-10-exr-power-law", "source": "figs/M2/m2-10-exr-power-law.py", "function": "power_law", "labels": [], "sha256": "7406f9d24b6f9b60ae9a312f1962bcccaaf2b0859ef1e9b01e8621e5fa0a0fda", "alt": "A graph of the angular frequency against the wave number for four power laws, with the powers one half, one, three halves and two. All four curves pass through one marked point, k one and omega one. To the left of the point the curve with the power one half is the highest; to the right of it, the curve with the power two is the highest."}</metadata>
+<!-- figure m2-10-exr-power-law from figs/M2/m2-10-exr-power-law.py, function power_law; fig:dsp-exr-power-law -->
+<metadata id="m3-figure">{"name": "m2-10-exr-power-law", "source": "figs/M2/m2-10-exr-power-law.py", "function": "power_law", "labels": ["fig:dsp-exr-power-law"], "sha256": "7406f9d24b6f9b60ae9a312f1962bcccaaf2b0859ef1e9b01e8621e5fa0a0fda", "alt": "A graph of the angular frequency against the wave number for four power laws, with the powers one half, one, three halves and two. All four curves pass through one marked point, k one and omega one. To the left of the point the curve with the power one half is the highest; to the right of it, the curve with the power two is the highest."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

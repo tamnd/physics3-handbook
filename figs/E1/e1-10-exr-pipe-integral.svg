@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="146.58pt" height="206.48pt" viewBox="0 0 146.58 206.48">
-<!-- figure e1-10-exr-pipe-integral from figs/E1/e1-10-exr-pipe-integral.py, function pipe_integral; no label -->
-<metadata id="m3-figure">{"name": "e1-10-exr-pipe-integral", "source": "figs/E1/e1-10-exr-pipe-integral.py", "function": "pipe_integral", "labels": [], "sha256": "399db814b4445c29bf26ffcdaf9d0deb87fc9dfbba374bdcdf29748c1ef1289b", "alt": "A pipe cut open with a small magnet on its axis at z equal to 0, moving down with velocity v. The z axis points up the axis of the pipe. One ring of the wall at the height z is shaded; its radius a goes from the axis to the middle of the wall, its thickness is w and its height is d z."}</metadata>
+<!-- figure e1-10-exr-pipe-integral from figs/E1/e1-10-exr-pipe-integral.py, function pipe_integral; fig:far-exr-pipe-integral -->
+<metadata id="m3-figure">{"name": "e1-10-exr-pipe-integral", "source": "figs/E1/e1-10-exr-pipe-integral.py", "function": "pipe_integral", "labels": ["fig:far-exr-pipe-integral"], "sha256": "399db814b4445c29bf26ffcdaf9d0deb87fc9dfbba374bdcdf29748c1ef1289b", "alt": "A pipe cut open with a small magnet on its axis at z equal to 0, moving down with velocity v. The z axis points up the axis of the pipe. One ring of the wall at the height z is shaded; its radius a goes from the axis to the middle of the wall, its thickness is w and its height is d z."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

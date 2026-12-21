@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.75pt" height="161.58pt" viewBox="0 0 369.75 161.58">
-<!-- figure m1-12-same-period from figs/M1/m1-12-same-period.py, function same_period; no label -->
-<metadata id="m3-figure">{"name": "m1-12-same-period", "source": "figs/M1/m1-12-same-period.py", "function": "same_period", "labels": [], "sha256": "b6bcd4d058e41f54c51f2513a1ff119549bc94fa1466444daeda05103ad855bf", "alt": "Two panels. Left: a circle and a long thin ellipse around the same focus F, with the same semi-major axis a. Twelve dots on each mark equal steps of time; on the ellipse they are far apart near F and crowded at the far end. Right: the area swept from F against the time; two straight lines from zero, the one of the circle steeper and reaching pi a squared, the one of the ellipse reaching pi a b, both at the same time T."}</metadata>
+<!-- figure m1-12-same-period from figs/M1/m1-12-same-period.py, function same_period; fig:same-period -->
+<metadata id="m3-figure">{"name": "m1-12-same-period", "source": "figs/M1/m1-12-same-period.py", "function": "same_period", "labels": ["fig:same-period"], "sha256": "b6bcd4d058e41f54c51f2513a1ff119549bc94fa1466444daeda05103ad855bf", "alt": "Two panels. Left: a circle and a long thin ellipse around the same focus F, with the same semi-major axis a. Twelve dots on each mark equal steps of time; on the ellipse they are far apart near F and crowded at the far end. Right: the area swept from F against the time; two straight lines from zero, the one of the circle steeper and reaching pi a squared, the one of the ellipse reaching pi a b, both at the same time T."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

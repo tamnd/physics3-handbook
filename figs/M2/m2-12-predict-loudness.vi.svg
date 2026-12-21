@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="295.28pt" height="139.03pt" viewBox="0 0 295.28 139.03">
-<!-- figure m2-12-predict-loudness from figs/M2/m2-12-predict-loudness.py, function predict; no label -->
-<metadata id="m3-figure">{"name": "m2-12-predict-loudness", "source": "figs/M2/m2-12-predict-loudness.py", "function": "predict", "labels": [], "sha256": "ddb5bdc3b320389a03eaff8f96d8664f4be7a486c098ad261fd87e802039ac6c", "alt": "Two top views side by side. Left: one loudspeaker, and a dot P three metres in front of it, labelled I sub 1. Right: two equal loudspeakers half a metre apart that play the same tone, a dot P three metres in front of the point midway between them, and a dot Q a little to the side of P. Both P and Q carry a question mark."}</metadata>
+<!-- figure m2-12-predict-loudness from figs/M2/m2-12-predict-loudness.py, function predict; fig:itf-predict-loudness -->
+<metadata id="m3-figure">{"name": "m2-12-predict-loudness", "source": "figs/M2/m2-12-predict-loudness.py", "function": "predict", "labels": ["fig:itf-predict-loudness"], "sha256": "ddb5bdc3b320389a03eaff8f96d8664f4be7a486c098ad261fd87e802039ac6c", "alt": "Two top views side by side. Left: one loudspeaker, and a dot P three metres in front of it, labelled I sub 1. Right: two equal loudspeakers half a metre apart that play the same tone, a dot P three metres in front of the point midway between them, and a dot Q a little to the side of P. Both P and Q carry a question mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

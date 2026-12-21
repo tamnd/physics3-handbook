@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.76pt" height="164.42pt" viewBox="0 0 300.76 164.42">
-<!-- figure e1-10-rod-charges from figs/E1/e1-10-rod-charges.py, function rod_charges; no label -->
-<metadata id="m3-figure">{"name": "e1-10-rod-charges", "source": "figs/E1/e1-10-rod-charges.py", "function": "rod_charges", "labels": [], "sha256": "29b044f82b7fb72626d358ea9b5d95d8cf731bbd7642d29079bf6e10b8fa9b04", "alt": "Two panels. In the first, an upright rod moves to the right at the speed v through a field into the page, shown by crosses. A positive charge q in the rod feels a force q v cross B that points up along the rod. In the second, the upper end of the rod has plus signs and the lower end minus signs, and a field E inside the rod points down from the upper end to the lower end. The length of the rod is l."}</metadata>
+<!-- figure e1-10-rod-charges from figs/E1/e1-10-rod-charges.py, function rod_charges; fig:far-rod-charges -->
+<metadata id="m3-figure">{"name": "e1-10-rod-charges", "source": "figs/E1/e1-10-rod-charges.py", "function": "rod_charges", "labels": ["fig:far-rod-charges"], "sha256": "29b044f82b7fb72626d358ea9b5d95d8cf731bbd7642d29079bf6e10b8fa9b04", "alt": "Two panels. In the first, an upright rod moves to the right at the speed v through a field into the page, shown by crosses. A positive charge q in the rod feels a force q v cross B that points up along the rod. In the second, the upper end of the rod has plus signs and the lower end minus signs, and a field E inside the rod points down from the upper end to the lower end. The length of the rod is l."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

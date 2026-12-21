@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="195.29pt" height="125.26pt" viewBox="0 0 195.29 125.26">
-<!-- figure e1-10-exr-square-loop from figs/E1/e1-10-exr-square-loop.py, function square_loop; no label -->
-<metadata id="m3-figure">{"name": "e1-10-exr-square-loop", "source": "figs/E1/e1-10-exr-square-loop.py", "function": "square_loop", "labels": [], "sha256": "bfec10b42addd98decad71f3b628d4d6f541aa834840b86165fb32873e7fdbea", "alt": "A view from above. A shaded strip from x equal to 0 to x equal to 2a holds crosses for a uniform field into the page. A square loop of side a is to the left of the strip, with its right side at half of a from the strip. An arrow v shows that it moves to the right."}</metadata>
+<!-- figure e1-10-exr-square-loop from figs/E1/e1-10-exr-square-loop.py, function square_loop; fig:far-exr-square-loop -->
+<metadata id="m3-figure">{"name": "e1-10-exr-square-loop", "source": "figs/E1/e1-10-exr-square-loop.py", "function": "square_loop", "labels": ["fig:far-exr-square-loop"], "sha256": "bfec10b42addd98decad71f3b628d4d6f541aa834840b86165fb32873e7fdbea", "alt": "A view from above. A shaded strip from x equal to 0 to x equal to 2a holds crosses for a uniform field into the page. A square loop of side a is to the left of the strip, with its right side at half of a from the strip. An arrow v shows that it moves to the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

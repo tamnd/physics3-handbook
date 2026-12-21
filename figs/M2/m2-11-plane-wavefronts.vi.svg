@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="295.59pt" height="168.85pt" viewBox="0 0 295.59 168.85">
-<!-- figure m2-11-plane-wavefronts from figs/M2/m2-11-plane-wavefronts.py, function plane; no label -->
-<metadata id="m3-figure">{"name": "m2-11-plane-wavefronts", "source": "figs/M2/m2-11-plane-wavefronts.py", "function": "plane", "labels": [], "sha256": "5fb3ac0738b46316443bbb13b959626023c06ff52c512b5d3f5bf74eb74f5564", "alt": "Parallel straight lines, the crests of a plane wave, cross a rectangle at an angle. An arrow labelled k points at right angles to the lines, and the distance between two neighbouring lines is marked lambda. Grey dashed lines a quarter of the spacing farther along k show the crests a little later. From an origin O an arrow r goes to a point P on a crest, and a dashed line shows its part along the direction of k."}</metadata>
+<!-- figure m2-11-plane-wavefronts from figs/M2/m2-11-plane-wavefronts.py, function plane; fig:wsp-plane-wavefronts -->
+<metadata id="m3-figure">{"name": "m2-11-plane-wavefronts", "source": "figs/M2/m2-11-plane-wavefronts.py", "function": "plane", "labels": ["fig:wsp-plane-wavefronts"], "sha256": "5fb3ac0738b46316443bbb13b959626023c06ff52c512b5d3f5bf74eb74f5564", "alt": "Parallel straight lines, the crests of a plane wave, cross a rectangle at an angle. An arrow labelled k points at right angles to the lines, and the distance between two neighbouring lines is marked lambda. Grey dashed lines a quarter of the spacing farther along k show the crests a little later. From an origin O an arrow r goes to a point P on a crest, and a dashed line shows its part along the direction of k."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

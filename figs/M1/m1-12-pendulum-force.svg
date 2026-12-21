@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="341.34pt" height="184.22pt" viewBox="0 0 341.34 184.22">
-<!-- figure m1-12-pendulum-force from figs/M1/m1-12-pendulum-force.py, function pendulum_force; no label -->
-<metadata id="m3-figure">{"name": "m1-12-pendulum-force", "source": "figs/M1/m1-12-pendulum-force.py", "function": "pendulum_force", "labels": [], "sha256": "fe646b3a38d3ddfbef9e1a5cc5887ee935c8c5eaa5bee83f9dc0bf5160f1aac1", "alt": "Two panels. Left: a pendulum from the side. A string of length l hangs from a support S at an angle phi to the dotted vertical line through the rest point O. The bob is a distance r to the side of that line and a height h below S. Right: the forces on the bob drawn tip to tail. The weight m g points down, the tension F_T goes from its tip back along the string, and their sum F is a horizontal arrow toward the vertical line. The angle phi appears again in this triangle."}</metadata>
+<!-- figure m1-12-pendulum-force from figs/M1/m1-12-pendulum-force.py, function pendulum_force; fig:pendulum-force -->
+<metadata id="m3-figure">{"name": "m1-12-pendulum-force", "source": "figs/M1/m1-12-pendulum-force.py", "function": "pendulum_force", "labels": ["fig:pendulum-force"], "sha256": "fe646b3a38d3ddfbef9e1a5cc5887ee935c8c5eaa5bee83f9dc0bf5160f1aac1", "alt": "Two panels. Left: a pendulum from the side. A string of length l hangs from a support S at an angle phi to the dotted vertical line through the rest point O. The bob is a distance r to the side of that line and a height h below S. Right: the forces on the bob drawn tip to tail. The weight m g points down, the tension F_T goes from its tip back along the string, and their sum F is a horizontal arrow toward the vertical line. The angle phi appears again in this triangle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="281.41pt" height="238.07pt" viewBox="0 0 281.41 238.07">
-<!-- figure e1-10-pipe-rings from figs/E1/e1-10-pipe-rings.py, function pipe_rings; no label -->
-<metadata id="m3-figure">{"name": "e1-10-pipe-rings", "source": "figs/E1/e1-10-pipe-rings.py", "function": "pipe_rings", "labels": [], "sha256": "a780fae31f3cb3f2326eec7ade169350378960c63c605f58485eac6f2b0e78a7", "alt": "Left, a pipe cut open with a small magnet, north pole down, falling with velocity v at the centre. The radius a goes from the axis to the middle of the wall, of thickness w. A ring of current half a radius below the magnet goes counterclockwise seen from above, and one half a radius above it goes clockwise. Right, a graph of the current density J against the height z: positive below the magnet and negative above it, with its peaks at minus a over 2 and a over 2."}</metadata>
+<!-- figure e1-10-pipe-rings from figs/E1/e1-10-pipe-rings.py, function pipe_rings; fig:far-pipe-rings -->
+<metadata id="m3-figure">{"name": "e1-10-pipe-rings", "source": "figs/E1/e1-10-pipe-rings.py", "function": "pipe_rings", "labels": ["fig:far-pipe-rings"], "sha256": "a780fae31f3cb3f2326eec7ade169350378960c63c605f58485eac6f2b0e78a7", "alt": "Left, a pipe cut open with a small magnet, north pole down, falling with velocity v at the centre. The radius a goes from the axis to the middle of the wall, of thickness w. A ring of current half a radius below the magnet goes counterclockwise seen from above, and one half a radius above it goes clockwise. Right, a graph of the current density J against the height z: positive below the magnet and negative above it, with its peaks at minus a over 2 and a over 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.4pt" height="106.03pt" viewBox="0 0 301.4 106.03">
-<!-- figure m2-11-exr-drum-pattern from figs/M2/m2-11-exr-drum-pattern.py, function drum_pattern; no label -->
-<metadata id="m3-figure">{"name": "m2-11-exr-drum-pattern", "source": "figs/M2/m2-11-exr-drum-pattern.py", "function": "drum_pattern", "labels": [], "sha256": "6c18b20bc61799362ffa2961d4369e68e17f0ba3d848dae659537521d1850bb6", "alt": "Three discs seen from above, each a mode of a drum head with the parts that move up tinted red and those that move down grey, and dashed nodal lines. The first has four nodal diameters and no nodal circle inside the rim. The second has two nodal diameters at right angles and one nodal circle at about six tenths of the radius. The third has no nodal diameter and two nodal circles inside the rim."}</metadata>
+<!-- figure m2-11-exr-drum-pattern from figs/M2/m2-11-exr-drum-pattern.py, function drum_pattern; fig:wsp-exr-drum-pattern -->
+<metadata id="m3-figure">{"name": "m2-11-exr-drum-pattern", "source": "figs/M2/m2-11-exr-drum-pattern.py", "function": "drum_pattern", "labels": ["fig:wsp-exr-drum-pattern"], "sha256": "6c18b20bc61799362ffa2961d4369e68e17f0ba3d848dae659537521d1850bb6", "alt": "Three discs seen from above, each a mode of a drum head with the parts that move up tinted red and those that move down grey, and dashed nodal lines. The first has four nodal diameters and no nodal circle inside the rim. The second has two nodal diameters at right angles and one nodal circle at about six tenths of the radius. The third has no nodal diameter and two nodal circles inside the rim."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

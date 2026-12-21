@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.75pt" height="179.82pt" viewBox="0 0 298.75 179.82">
-<!-- figure e1-10-lenz-energy from figs/E1/e1-10-lenz-energy.py, function lenz_energy; no label -->
-<metadata id="m3-figure">{"name": "e1-10-lenz-energy", "source": "figs/E1/e1-10-lenz-energy.py", "function": "lenz_energy", "labels": [], "sha256": "2e50a5c0a0c25b93d91d17dc3252e9a0a8425b4501ca8d9d40b941148da3b8e8", "alt": "A graph of the speed of the rod, in units of its first speed, against the time in units of tau, from 0 to 2. A solid curve for Lenz's rule falls from 1 toward zero, to 0.14 at 2 tau. A dashed curve for the other sign rises from 1 faster and faster, to 7.4 at 2 tau."}</metadata>
+<!-- figure e1-10-lenz-energy from figs/E1/e1-10-lenz-energy.py, function lenz_energy; fig:far-lenz-energy -->
+<metadata id="m3-figure">{"name": "e1-10-lenz-energy", "source": "figs/E1/e1-10-lenz-energy.py", "function": "lenz_energy", "labels": ["fig:far-lenz-energy"], "sha256": "2e50a5c0a0c25b93d91d17dc3252e9a0a8425b4501ca8d9d40b941148da3b8e8", "alt": "A graph of the speed of the rod, in units of its first speed, against the time in units of tau, from 0 to 2. A solid curve for Lenz's rule falls from 1 toward zero, to 0.14 at 2 tau. A dashed curve for the other sign rises from 1 faster and faster, to 7.4 at 2 tau."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

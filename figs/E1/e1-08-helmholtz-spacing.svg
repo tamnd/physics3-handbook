@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="279.27pt" height="149.68pt" viewBox="0 0 279.27 149.68">
-<!-- figure e1-08-helmholtz-spacing from figs/E1/e1-08-helmholtz-spacing.py, function spacing; no label -->
-<metadata id="m3-figure">{"name": "e1-08-helmholtz-spacing", "source": "figs/E1/e1-08-helmholtz-spacing.py", "function": "spacing", "labels": [], "sha256": "3779781d57334240c28fd0e040278703892332575923dc9bc88524f1464fba7d", "alt": "A graph of the field on the axis of two equal coils against z over R from minus 2 to 2, for three spacings. For a spacing of half the radius the curve is one tall peak. For a spacing of one and a half radii it has two low humps with a dip at the centre. For a spacing equal to the radius the top is flat, at 0.72, and a shaded band from minus 0.31 to 0.31 marks where it stays within 1 percent of its centre value."}</metadata>
+<!-- figure e1-08-helmholtz-spacing from figs/E1/e1-08-helmholtz-spacing.py, function spacing; fig:bsv-helmholtz-spacing -->
+<metadata id="m3-figure">{"name": "e1-08-helmholtz-spacing", "source": "figs/E1/e1-08-helmholtz-spacing.py", "function": "spacing", "labels": ["fig:bsv-helmholtz-spacing"], "sha256": "3779781d57334240c28fd0e040278703892332575923dc9bc88524f1464fba7d", "alt": "A graph of the field on the axis of two equal coils against z over R from minus 2 to 2, for three spacings. For a spacing of half the radius the curve is one tall peak. For a spacing of one and a half radii it has two low humps with a dip at the centre. For a spacing equal to the radius the top is flat, at 0.72, and a shaded band from minus 0.31 to 0.31 marks where it stays within 1 percent of its centre value."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="379.73pt" height="131.28pt" viewBox="0 0 379.73 131.28">
-<!-- figure m2-front-oscillation from figs/M2/m2-front-oscillation.py, function oscillation; no label -->
-<metadata id="m3-figure">{"name": "m2-front-oscillation", "source": "figs/M2/m2-front-oscillation.py", "function": "oscillation", "labels": [], "sha256": "b46ae2df7605ebfb0a8ac7b6bce6c9f342197926721308d32606f6bca976b6b7", "alt": "Two panels. On the left, a graph of x against t: a cosine curve between plus A and minus A. Its first peak comes a time phi over omega after t equals zero, and a double arrow between two peaks marks the period T equals 2 pi over omega. On the right, the complex plane with a circle of radius A. A red arrow of length A from the origin makes the angle omega t minus phi with the real axis and turns counterclockwise. A dashed line drops from its tip to the real axis, where a dot marks x of t."}</metadata>
+<!-- figure m2-front-oscillation from figs/M2/m2-front-oscillation.py, function oscillation; fig:m2-oscillation -->
+<metadata id="m3-figure">{"name": "m2-front-oscillation", "source": "figs/M2/m2-front-oscillation.py", "function": "oscillation", "labels": ["fig:m2-oscillation"], "sha256": "b46ae2df7605ebfb0a8ac7b6bce6c9f342197926721308d32606f6bca976b6b7", "alt": "Two panels. On the left, a graph of x against t: a cosine curve between plus A and minus A. Its first peak comes a time phi over omega after t equals zero, and a double arrow between two peaks marks the period T equals 2 pi over omega. On the right, the complex plane with a circle of radius A. A red arrow of length A from the origin makes the angle omega t minus phi with the real axis and turns counterclockwise. A dashed line drops from its tip to the real axis, where a dot marks x of t."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

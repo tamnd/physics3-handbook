@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.99pt" height="140.26pt" viewBox="0 0 366.99 140.26">
-<!-- figure m2-10-chain-model from figs/M2/m2-10-chain-model.py, function chain_model; no label -->
-<metadata id="m3-figure">{"name": "m2-10-chain-model", "source": "figs/M2/m2-10-chain-model.py", "function": "chain_model", "labels": [], "sha256": "b725f20119528a76e6afdcfe5b9185b0e8d539dc7d395c6cabf5857d5f21a787", "alt": "Top: a row of beads of mass m, a distance a apart, joined by springs of spring constant kappa. Middle: the beads displaced across the row in a wave of wavelength 4 a; a sine curve passes through them. Bottom: the shortest wave, of wavelength 2 a, in which each bead is displaced opposite to its neighbours."}</metadata>
+<!-- figure m2-10-chain-model from figs/M2/m2-10-chain-model.py, function chain_model; fig:dsp-chain-model -->
+<metadata id="m3-figure">{"name": "m2-10-chain-model", "source": "figs/M2/m2-10-chain-model.py", "function": "chain_model", "labels": ["fig:dsp-chain-model"], "sha256": "b725f20119528a76e6afdcfe5b9185b0e8d539dc7d395c6cabf5857d5f21a787", "alt": "Top: a row of beads of mass m, a distance a apart, joined by springs of spring constant kappa. Middle: the beads displaced across the row in a wave of wavelength 4 a; a sine curve passes through them. Bottom: the shortest wave, of wavelength 2 a, in which each bead is displaced opposite to its neighbours."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

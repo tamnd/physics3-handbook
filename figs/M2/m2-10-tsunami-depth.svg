@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.8pt" height="145.73pt" viewBox="0 0 377.8 145.73">
-<!-- figure m2-10-tsunami-depth from figs/M2/m2-10-tsunami-depth.py, function tsunami; no label -->
-<metadata id="m3-figure">{"name": "m2-10-tsunami-depth", "source": "figs/M2/m2-10-tsunami-depth.py", "function": "tsunami", "labels": [], "sha256": "9cb9ea6fdbb48382f55a4fbfbd29723d8abfcd8ec8f7a5e7472fb2b6a5b58477", "alt": "The speed of a tsunami against the depth of the water. Left: over the deep ocean, from 0 to 6000 metres. The speed rises as the square root of the depth, to 198 metres per second, or 713 kilometres per hour, at 4000 metres. Right: near the coast, from 0 to 100 metres. The speed is 31.3 metres per second at 100 metres and 9.9 metres per second at 10 metres."}</metadata>
+<!-- figure m2-10-tsunami-depth from figs/M2/m2-10-tsunami-depth.py, function tsunami; fig:dsp-tsunami-depth -->
+<metadata id="m3-figure">{"name": "m2-10-tsunami-depth", "source": "figs/M2/m2-10-tsunami-depth.py", "function": "tsunami", "labels": ["fig:dsp-tsunami-depth"], "sha256": "9cb9ea6fdbb48382f55a4fbfbd29723d8abfcd8ec8f7a5e7472fb2b6a5b58477", "alt": "The speed of a tsunami against the depth of the water. Left: over the deep ocean, from 0 to 6000 metres. The speed rises as the square root of the depth, to 198 metres per second, or 713 kilometres per hour, at 4000 metres. Right: near the coast, from 0 to 100 metres. The speed is 31.3 metres per second at 100 metres and 9.9 metres per second at 10 metres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375pt" height="123.6pt" viewBox="0 0 375 123.6">
-<!-- figure m2-10-opening from figs/M2/m2-10-opening.py, function opening; no label -->
-<metadata id="m3-figure">{"name": "m2-10-opening", "source": "figs/M2/m2-10-opening.py", "function": "opening", "labels": [], "sha256": "0be1ca614c3551af9e25c6b8b4b916188dcd61ec3da73dba461ce5ad67d118af", "alt": "Left: the wake of a duck that swims to the right on deep water. Curved crests spread behind it inside a wedge. The half-angle of the wedge is 19.47 degrees and the full angle is about 39 degrees. Right: the computed period of the swell at a buoy against the time since a storm. For a storm 3000 kilometres away, waves of period 20 seconds arrive after 53.4 hours and waves of 14 seconds after 76.2 hours. For a storm 6000 kilometres away the curve is the same shape but twice as late."}</metadata>
+<!-- figure m2-10-opening from figs/M2/m2-10-opening.py, function opening; fig:dsp-opening -->
+<metadata id="m3-figure">{"name": "m2-10-opening", "source": "figs/M2/m2-10-opening.py", "function": "opening", "labels": ["fig:dsp-opening"], "sha256": "0be1ca614c3551af9e25c6b8b4b916188dcd61ec3da73dba461ce5ad67d118af", "alt": "Left: the wake of a duck that swims to the right on deep water. Curved crests spread behind it inside a wedge. The half-angle of the wedge is 19.47 degrees and the full angle is about 39 degrees. Right: the computed period of the swell at a buoy against the time since a storm. For a storm 3000 kilometres away, waves of period 20 seconds arrive after 53.4 hours and waves of 14 seconds after 76.2 hours. For a storm 6000 kilometres away the curve is the same shape but twice as late."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="89.18pt" viewBox="0 0 378.07 89.18">
-<!-- figure m2-12-phasor-two from figs/M2/m2-12-phasor-two.py, function phasor_two; no label -->
-<metadata id="m3-figure">{"name": "m2-12-phasor-two", "source": "figs/M2/m2-12-phasor-two.py", "function": "phasor_two", "labels": [], "sha256": "21eebd8846c2a5b9745eb9a60668d1a6059431f90fbd4fbe26d297c9710cc926", "alt": "Three small drawings of two arrows of the same length, head to tail. In the first the two arrows point the same way and the red sum is twice as long. In the second the second arrow turns a quarter turn, and the red sum runs along the diagonal of a square. In the third the second arrow points back, and the sum is zero."}</metadata>
+<!-- figure m2-12-phasor-two from figs/M2/m2-12-phasor-two.py, function phasor_two; fig:itf-phasor-two -->
+<metadata id="m3-figure">{"name": "m2-12-phasor-two", "source": "figs/M2/m2-12-phasor-two.py", "function": "phasor_two", "labels": ["fig:itf-phasor-two"], "sha256": "21eebd8846c2a5b9745eb9a60668d1a6059431f90fbd4fbe26d297c9710cc926", "alt": "Three small drawings of two arrows of the same length, head to tail. In the first the two arrows point the same way and the red sum is twice as long. In the second the second arrow turns a quarter turn, and the red sum runs along the diagonal of a square. In the third the second arrow points back, and the sum is zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

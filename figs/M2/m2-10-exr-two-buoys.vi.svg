@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.98pt" height="164.58pt" viewBox="0 0 367.98 164.58">
-<!-- figure m2-10-exr-two-buoys from figs/M2/m2-10-exr-two-buoys.py, function twobuoys; no label -->
-<metadata id="m3-figure">{"name": "m2-10-exr-two-buoys", "source": "figs/M2/m2-10-exr-two-buoys.py", "function": "twobuoys", "labels": [], "sha256": "e4e2c1566cbd8c116b9473a8b8aa9d09b498789e20dd62352679830810632a65", "alt": "The frequency of the swell peak against time at two buoys, A and B, for the same storm. At buoy A the frequency climbs on a straight line from 0.040 hertz on day 3.0 to 0.080 hertz on day 5.5. At buoy B it climbs on a less steep line from 0.040 hertz on day 5.5 to 0.080 hertz on day 10.5."}</metadata>
+<!-- figure m2-10-exr-two-buoys from figs/M2/m2-10-exr-two-buoys.py, function twobuoys; fig:dsp-exr-two-buoys -->
+<metadata id="m3-figure">{"name": "m2-10-exr-two-buoys", "source": "figs/M2/m2-10-exr-two-buoys.py", "function": "twobuoys", "labels": ["fig:dsp-exr-two-buoys"], "sha256": "e4e2c1566cbd8c116b9473a8b8aa9d09b498789e20dd62352679830810632a65", "alt": "The frequency of the swell peak against time at two buoys, A and B, for the same storm. At buoy A the frequency climbs on a straight line from 0.040 hertz on day 3.0 to 0.080 hertz on day 5.5. At buoy B it climbs on a less steep line from 0.040 hertz on day 5.5 to 0.080 hertz on day 10.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

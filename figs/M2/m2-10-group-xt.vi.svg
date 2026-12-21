@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.62pt" height="134.63pt" viewBox="0 0 362.62 134.63">
-<!-- figure m2-10-group-xt from figs/M2/m2-10-group-xt.py, function group_xt; no label -->
-<metadata id="m3-figure">{"name": "m2-10-group-xt", "source": "figs/M2/m2-10-group-xt.py", "function": "group_xt", "labels": [], "sha256": "b13d3d1d48498b83381782e434adfbd68ad9f49227a281640d7de7e739861abd", "alt": "A diagram with the position x across and the time t up. Many thin parallel lines rise steeply to the right: they are the paths of the crests, which move at the phase velocity. A few dashed lines rise more steeply: they are the paths of the nodes of the envelope, which move at the group velocity. Each crest line crosses the dashed lines, so crests pass through the groups."}</metadata>
+<!-- figure m2-10-group-xt from figs/M2/m2-10-group-xt.py, function group_xt; fig:dsp-group-xt -->
+<metadata id="m3-figure">{"name": "m2-10-group-xt", "source": "figs/M2/m2-10-group-xt.py", "function": "group_xt", "labels": ["fig:dsp-group-xt"], "sha256": "b13d3d1d48498b83381782e434adfbd68ad9f49227a281640d7de7e739861abd", "alt": "A diagram with the position x across and the time t up. Many thin parallel lines rise steeply to the right: they are the paths of the crests, which move at the phase velocity. A few dashed lines rise more steeply: they are the paths of the nodes of the envelope, which move at the group velocity. Each crest line crosses the dashed lines, so crests pass through the groups."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

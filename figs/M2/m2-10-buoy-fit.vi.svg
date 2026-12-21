@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.55pt" height="139.01pt" viewBox="0 0 367.55 139.01">
-<!-- figure m2-10-buoy-fit from figs/M2/m2-10-buoy-fit.py, function fit; no label -->
-<metadata id="m3-figure">{"name": "m2-10-buoy-fit", "source": "figs/M2/m2-10-buoy-fit.py", "function": "fit", "labels": [], "sha256": "7c7747ab3b26fb4ec9814621f80848e99e0e72e8ed81a068ba58dc642732af96", "alt": "Left: the frequency of the swell peak at the buoy every half hour against time over five days. Inside the fit window, from the middle of the second day to the early fifth day, the points climb on a straight line from about 0.052 to 0.070 hertz; the fitted line has a slope of 0.0067 hertz per day. Right: the distance to the storm from fits on twenty different windows. The values lie between 9200 and 10600 kilometres, around 10000 kilometres."}</metadata>
+<!-- figure m2-10-buoy-fit from figs/M2/m2-10-buoy-fit.py, function fit; fig:dsp-buoy-fit -->
+<metadata id="m3-figure">{"name": "m2-10-buoy-fit", "source": "figs/M2/m2-10-buoy-fit.py", "function": "fit", "labels": ["fig:dsp-buoy-fit"], "sha256": "7c7747ab3b26fb4ec9814621f80848e99e0e72e8ed81a068ba58dc642732af96", "alt": "Left: the frequency of the swell peak at the buoy every half hour against time over five days. Inside the fit window, from the middle of the second day to the early fifth day, the points climb on a straight line from about 0.052 to 0.070 hertz; the fitted line has a slope of 0.0067 hertz per day. Right: the distance to the storm from fits on twenty different windows. The values lie between 9200 and 10600 kilometres, around 10000 kilometres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

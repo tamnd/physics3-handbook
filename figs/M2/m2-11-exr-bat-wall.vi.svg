@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="218.21pt" height="130.7pt" viewBox="0 0 218.21 130.7">
-<!-- figure m2-11-exr-bat-wall from figs/M2/m2-11-exr-bat-wall.py, function bat; no label -->
-<metadata id="m3-figure">{"name": "m2-11-exr-bat-wall", "source": "figs/M2/m2-11-exr-bat-wall.py", "function": "bat", "labels": [], "sha256": "ce9a7f5b5a45bc2cbb0b7509ebf5ca03b03102584cc7a132d09b338745eeb552", "alt": "A bat at the left flies to the right toward a vertical wall with the speed 5.0 metres per second. Arcs of the call spread to the right from the bat toward the wall. Arcs of the echo come back to the left from the wall toward the bat."}</metadata>
+<!-- figure m2-11-exr-bat-wall from figs/M2/m2-11-exr-bat-wall.py, function bat; fig:wsp-exr-bat-wall -->
+<metadata id="m3-figure">{"name": "m2-11-exr-bat-wall", "source": "figs/M2/m2-11-exr-bat-wall.py", "function": "bat", "labels": ["fig:wsp-exr-bat-wall"], "sha256": "ce9a7f5b5a45bc2cbb0b7509ebf5ca03b03102584cc7a132d09b338745eeb552", "alt": "A bat at the left flies to the right toward a vertical wall with the speed 5.0 metres per second. Arcs of the call spread to the right from the bat toward the wall. Arcs of the echo come back to the left from the wall toward the bat."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="379.91pt" height="103.09pt" viewBox="0 0 379.91 103.09">
-<!-- figure m2-front-ready-potential from figs/M2/m2-front-ready-potential.py, function ready_potential; no label -->
-<metadata id="m3-figure">{"name": "m2-front-ready-potential", "source": "figs/M2/m2-front-ready-potential.py", "function": "ready_potential", "labels": [], "sha256": "efaa6774c9b4b3b61b4100be91cf62c650f987475096b64f76bf39f8f5a81d0e", "alt": "A graph of the potential energy U in joules against x in metres, from minus 3.2 to 3.2 metres. The curve is a row of valleys: it is 0 at x equals 0, rises to 4 joules at plus and minus 1.57 metres, and falls to 0 again at plus and minus 3.14 metres. A bead sits at the bottom of the middle valley."}</metadata>
+<!-- figure m2-front-ready-potential from figs/M2/m2-front-ready-potential.py, function ready_potential; fig:m2-ready-potential -->
+<metadata id="m3-figure">{"name": "m2-front-ready-potential", "source": "figs/M2/m2-front-ready-potential.py", "function": "ready_potential", "labels": ["fig:m2-ready-potential"], "sha256": "efaa6774c9b4b3b61b4100be91cf62c650f987475096b64f76bf39f8f5a81d0e", "alt": "A graph of the potential energy U in joules against x in metres, from minus 3.2 to 3.2 metres. The curve is a row of valleys: it is 0 at x equals 0, rises to 4 joules at plus and minus 1.57 metres, and falls to 0 again at plus and minus 3.14 metres. A bead sits at the bottom of the middle valley."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.82pt" height="182.59pt" viewBox="0 0 301.82 182.59">
-<!-- figure m1-12-gps-clocks from figs/M1/m1-12-gps-clocks.py, function gps_clocks; no label -->
-<metadata id="m3-figure">{"name": "m1-12-gps-clocks", "source": "figs/M1/m1-12-gps-clocks.py", "function": "gps_clocks", "labels": [], "sha256": "af0f96dcbcd0958133c36878d2df2227c01c27364b6e4f790071f83723a7a0a3", "alt": "A graph of the gain of a clock on a circular orbit, in microseconds a day, against the radius of the orbit from 6378 to 45 000 km. A rising dashed curve for the height, positive; a dotted curve for the speed, negative, that rises toward zero; and their sum in colour, which crosses zero at 1.5 Earth radii. At the space station the sum is about minus 25. At the GPS orbit, 26 562 km, the dots are at 45.65, minus 7.21 and 38.4."}</metadata>
+<!-- figure m1-12-gps-clocks from figs/M1/m1-12-gps-clocks.py, function gps_clocks; fig:gps-clock-gain -->
+<metadata id="m3-figure">{"name": "m1-12-gps-clocks", "source": "figs/M1/m1-12-gps-clocks.py", "function": "gps_clocks", "labels": ["fig:gps-clock-gain"], "sha256": "af0f96dcbcd0958133c36878d2df2227c01c27364b6e4f790071f83723a7a0a3", "alt": "A graph of the gain of a clock on a circular orbit, in microseconds a day, against the radius of the orbit from 6378 to 45 000 km. A rising dashed curve for the height, positive; a dotted curve for the speed, negative, that rises toward zero; and their sum in colour, which crosses zero at 1.5 Earth radii. At the space station the sum is about minus 25. At the GPS orbit, 26 562 km, the dots are at 45.65, minus 7.21 and 38.4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
