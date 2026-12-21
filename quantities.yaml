@@ -1207,6 +1207,7 @@
   dim: L
   unit: m
   home: M2/07-travelling-waves
+  chapters: [M2/08-standing-waves]
 - symbol: \lambda
   name: wavelength
   dim: L
