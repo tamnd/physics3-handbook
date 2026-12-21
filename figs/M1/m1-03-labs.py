@@ -14,9 +14,11 @@ from phb.figlib import FULL, WIDE, figure, style, tint
 
 ALT_SETUP = ("A toy cart with a phone and small bottles on a table; a string runs from the cart over a reel at "
              "the edge to a bag of bottles that hangs above a cushion; the free-body diagrams of the cart and of the bag.")
-ALT_RECORD = ("The acceleration recorded by the phone against time for one run: near zero at rest, a steady value "
+ALT_RECORD = ("A simulated record, not a measurement. "
+              "The acceleration recorded by the phone against time for one run: near zero at rest, a steady value "
               "while the bag falls, and a sharp dip when the cart hits the stop.")
-ALT_AF = ("The acceleration of the cart against the weight of the hanging bag for six runs, with error bars and "
+ALT_AF = ("A simulated record, not a measurement. "
+          "The acceleration of the cart against the weight of the hanging bag for six runs, with error bars and "
           "a straight line fit; below, the residuals with error bars.")
 ALT_MED = ("The residuals of the fit of the sprinter model to the 10 metre split times of Bolt, Gay and Powell in "
            "Berlin 2009, with error bars of 0.02 seconds.")

@@ -7,7 +7,8 @@ from phb.figlib import FULL, figure, style, tint
 
 from _m1_05 import FPS, LAB_RUNS, LAB_SV, SX, WIN, Frame
 
-ALT = ("The positions of the marks of car A and car B against time in run 1 of the lab, one dot for each frame at "
+ALT = ("A simulated record, not a measurement. "
+       "The positions of the marks of car A and car B against time in run 1 of the lab, one dot for each frame at "
        "240 frames per second, from 0.25 s to 0.55 s. Car A moves at 0.65 m/s and car B is almost still until they "
        "meet at 0.40 s; after that both marks move together at 0.32 m/s. A grey band covers the frames of the "
        "collision, and straight lines show the fits over 12 frames on each side of it.")

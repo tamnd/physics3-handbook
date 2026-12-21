@@ -30,7 +30,7 @@ Then test the second law (part B), on the level table without the board. Weigh t
 3. Stop the record after the cart hits the stop. Do three runs.
 4. Move one more bottle from the cart to the bag, and repeat, up to six bottles in the bag.
 
-@fig:cart-acceleration-record shows one record. Take the mean of the first \qty{0.5}{s} as the offset of the sensor, and subtract it. Then take the mean of the reading in a window that starts \qty{0.2}{s} after the release and ends \qty{0.1}{s} before the bag lands. The start of the motion is not smooth, and after the bag lands the string goes slack. Use the mean of the three runs as $a$, and use the spread of the three runs as its uncertainty. The simulated data below use \qty{0.03}{m/s^2}.
+@fig:cart-acceleration-record shows one simulated record. Take the mean of the first \qty{0.5}{s} as the offset of the sensor, and subtract it. Then take the mean of the reading in a window that starts \qty{0.2}{s} after the release and ends \qty{0.1}{s} before the bag lands. The start of the motion is not smooth, and after the bag lands the string goes slack. Use the mean of the three runs as $a$, and use the spread of the three runs as its uncertainty. The simulated data below use \qty{0.03}{m/s^2}.
 
 ::: figure fig:cart-acceleration-record {fig=m1-03-cart-acceleration-record width=0.9}
 A simulated record of the acceleration $a_x$ of the cart for 3 bottles (\qty{150}{g}) in the bag. The reading is near \qty{0.05}{m/s^2} at rest, the offset of the sensor. It is near \qty{1.24}{m/s^2} while the bag falls, and it is small and negative after the bag lands. The shaded window gives the mean. The dip at \qty{1.9}{s} is the stop.

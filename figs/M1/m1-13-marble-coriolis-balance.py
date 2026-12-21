@@ -13,7 +13,8 @@ from phb.figlib import FULL, figure, style, tint
 
 from _m1_13 import LAB_WIN, Frame, lab_record
 
-ALT = ("Two panels. Left: the frame of the turntable seen from above, with a cross at the axis, a grey disc of "
+ALT = ("A simulated run, not a measurement. "
+       "Two panels. Left: the frame of the turntable seen from above, with a cross at the axis, a grey disc of "
        "4 centimetres around it and a curved arrow Omega, anticlockwise. The path of the marble passes over the "
        "axis from left to right and bends to the right, clockwise. At the axis the velocity v points right, the "
        "Coriolis acceleration 2 Omega v points down, at right angles to it, toward the centre of the circle of the "

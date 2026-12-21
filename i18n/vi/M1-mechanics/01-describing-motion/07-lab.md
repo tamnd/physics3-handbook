@@ -1,7 +1,7 @@
 ---
 title: "Thí nghiệm: thang máy và quả bóng rơi"
 source: content/M1-mechanics/01-describing-motion/07-lab.md
-source_hash: "64263105"
+source_hash: "d34b9cd5"
 translator: agent:m1ch01
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Hãy làm theo các bước sau:
 5. Đếm số tầng của chuyến đi. Ở cầu thang bộ, đo chiều cao của một bậc và đếm số bậc của một tầng.
 6. Xuất số liệu của mỗi chuyến thành một tệp CSV sang máy tính.
 
-@fig:lab-lift-reading cho thấy bản ghi của một chuyến đi lên \qty{24}{m}. Số đọc lớn hơn $R_0$ khi thang tăng tốc và nhỏ hơn $R_0$ khi thang giảm tốc. Lấy $R_0$ là giá trị trung bình của \qty{3}{s} đầu. Sau đó tìm $v(t)$ từ $a = R - R_0$ bằng quy tắc hình thang của @eq:trapezoid, bắt đầu từ $v = 0$. Cuối chuyến đi $v$ phải lại bằng không. Giá trị $v_\text{end}$ của bạn khác không vì $R_0$ không chính xác tuyệt đối. Hãy coi sai số này là một độ lệch không đổi $\delta a = v_\text{end}/T$, với $T$ là thời gian của bản ghi, và trừ $\delta a\,t$ khỏi mỗi giá trị $v$. Lấy tích phân $v$ một lần nữa để có độ cao. Với khí áp kế, dùng quy tắc ở @sec:barometer: áp suất giảm \qty{1}{hPa} ứng với độ cao tăng $1/(\rho g) \times \qty{100}{Pa} = \qty{8.5}{m}$.
+@fig:lab-lift-reading cho thấy một bản ghi mô phỏng của một chuyến đi lên \qty{24}{m}, tính từ một mô hình của thang máy; nó không phải là một phép đo. Số đọc lớn hơn $R_0$ khi thang tăng tốc và nhỏ hơn $R_0$ khi thang giảm tốc. Lấy $R_0$ là giá trị trung bình của \qty{3}{s} đầu. Sau đó tìm $v(t)$ từ $a = R - R_0$ bằng quy tắc hình thang của @eq:trapezoid, bắt đầu từ $v = 0$. Cuối chuyến đi $v$ phải lại bằng không. Giá trị $v_\text{end}$ của bạn khác không vì $R_0$ không chính xác tuyệt đối. Hãy coi sai số này là một độ lệch không đổi $\delta a = v_\text{end}/T$, với $T$ là thời gian của bản ghi, và trừ $\delta a\,t$ khỏi mỗi giá trị $v$. Lấy tích phân $v$ một lần nữa để có độ cao. Với khí áp kế, dùng quy tắc ở @sec:barometer: áp suất giảm \qty{1}{hPa} ứng với độ cao tăng $1/(\rho g) \times \qty{100}{Pa} = \qty{8.5}{m}$.
 
 ::: figure fig:lab-lift-reading {fig=m1-01-lab-lift-reading width=0.85}
 Bản ghi mô phỏng của một chuyến đi lên \qty{24}{m}. Trên: số đọc của gia tốc kế theo trục $z$. Khi đứng yên nó là $R_0 = \qty{9.83}{m/s^2}$ (đứt nét). Nó lớn hơn $R_0$ một lượng $\qty{1.0}{m/s^2}$ trong \qty{1.5}{s} khi thang tăng tốc, và nhỏ hơn $R_0$ một lượng $\qty{1.0}{m/s^2}$ khi thang giảm tốc. Dưới: áp suất, giảm \qty{2.83}{hPa} trong chuyến đi.
@@ -61,7 +61,7 @@ Hãy làm theo các bước sau:
 Cách bố trí thí nghiệm rơi tự do. Một cây thước nằm trên bàn và thò ra ngoài mép bàn, quả bóng đặt ở đầu thước. Một cú đánh nhanh đẩy thước ra khỏi chỗ dưới quả bóng, và quả bóng rơi một độ cao $H$ xuống một tấm ván. Điện thoại đặt cạnh đường rơi, ở khoảng nửa độ cao, để hai âm thanh đi cùng một quãng đường đến nó.
 :::
 
-Vì sao lại đặt ở nửa độ cao? Âm thanh truyền với tốc độ khoảng $\qty{343}{m/s}$. Nếu điện thoại nằm trên sàn, tiếng cách cần thêm $H/(\qty{343}{m/s})$ để đến điện thoại so với tiếng chạm ván, nên mỗi $t$ ngắn đi \qty{2.9}{ms} cho mỗi mét của $H$. Với $H = \qty{1}{m}$, điều này làm $g$ lớn hơn khoảng 1,3 phần trăm. Ở nửa độ cao, hai âm thanh đi gần cùng một quãng đường, và hai độ trễ triệt tiêu nhau. @fig:lab-sound-record cho thấy âm thanh của một lần thả từ độ cao \qty{1.00}{m}. @exr:phone-on-the-floor cho thấy sai số này làm gì với một bộ số liệu.
+Vì sao lại đặt ở nửa độ cao? Âm thanh truyền với tốc độ khoảng $\qty{343}{m/s}$. Nếu điện thoại nằm trên sàn, tiếng cách cần thêm $H/(\qty{343}{m/s})$ để đến điện thoại so với tiếng chạm ván, nên mỗi $t$ ngắn đi \qty{2.9}{ms} cho mỗi mét của $H$. Với $H = \qty{1}{m}$, điều này làm $g$ lớn hơn khoảng 1,3 phần trăm. Ở nửa độ cao, hai âm thanh đi gần cùng một quãng đường, và hai độ trễ triệt tiêu nhau. @fig:lab-sound-record cho thấy âm thanh của một lần thả từ độ cao \qty{1.00}{m}, được tính ra chứ không được ghi lại. @exr:phone-on-the-floor cho thấy sai số này làm gì với một bộ số liệu.
 
 ::: figure fig:lab-sound-record {fig=m1-01-lab-sound-record width=0.8}
 Âm thanh mà micrô nghe được trong một lần thả từ \qty{1.00}{m}, mô phỏng. Cú đánh vào thước và lúc bóng chạm ván tạo ra hai đợt âm ngắn và to. Đồng hồ bắt đầu chạy khi âm thanh lần đầu vượt ngưỡng (đứt nét) và dừng ở đợt âm tiếp theo, \qty{0.452}{s} sau đó.

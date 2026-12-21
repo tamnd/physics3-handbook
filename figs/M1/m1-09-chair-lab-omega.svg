@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="347.25pt" height="171.27pt" viewBox="0 0 347.25 171.27">
 <!-- figure m1-09-chair-lab-omega from figs/M1/m1-09-chair-lab-omega.py, function omega; fig:chair-lab-omega -->
-<metadata id="m3-figure">{"name": "m1-09-chair-lab-omega", "source": "figs/M1/m1-09-chair-lab-omega.py", "function": "omega", "labels": ["fig:chair-lab-omega"], "sha256": "de2f11b1afb5dd2bcf2cab0f1197e14d2dd14d30d2b044d938d6f8b9812b1fc4", "alt": "A graph of the spin rate from the gyroscope against time, 0 to 7 seconds, one dot each hundredth of a second. The dots lie near 2.0 radians per second and fall slowly to 1.9 at 4.0 seconds. In a grey band from 4.0 to 4.4 seconds they rise to 4.4, and then fall slowly to 4.1 at 7 seconds. Two straight black lines fit the dots before and after the band; open circles mark omega 1 = 1.88 and omega 2 = 4.43."}</metadata>
+<metadata id="m3-figure">{"name": "m1-09-chair-lab-omega", "source": "figs/M1/m1-09-chair-lab-omega.py", "function": "omega", "labels": ["fig:chair-lab-omega"], "sha256": "d666487c7b1846198f2ced82d55a473cb531e99ad707fb22c7ffa16b77d19229", "alt": "A simulated record, not a measurement. A graph of the spin rate from the gyroscope against time, 0 to 7 seconds, one dot each hundredth of a second. The dots lie near 2.0 radians per second and fall slowly to 1.9 at 4.0 seconds. In a grey band from 4.0 to 4.4 seconds they rise to 4.4, and then fall slowly to 4.1 at 7 seconds. Two straight black lines fit the dots before and after the band; open circles mark omega 1 = 1.88 and omega 2 = 4.43."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

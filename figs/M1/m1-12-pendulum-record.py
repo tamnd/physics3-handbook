@@ -2,7 +2,7 @@
 
 The table of the lab gives, for four loops, the fitted semi-axes A and B, the area swept in each tenth of a period
 with its spread (one standard deviation of the ten areas of one period), and the turn of the long axis in each
-period. (a) The measured area over the area pi A B / 10 of the model, with its spread, against A B: the four
+period. (a) The simulated area over the area pi A B / 10 of the model, with its spread, against A B: the four
 points sit on 1 within their bars. (b) The turn of the long axis in each period against A B, with the line of the
 theory of the next order, (3 pi / 4) A B / l^2 radians with l = 70.0 cm [olsson1981]. The program checks the numbers
 that the text prints: pi A B / 10 = 12.42 cm^2 for the first loop, and the turns 1.09, 2.18, 1.21 and 4.04 degrees.
@@ -20,7 +20,7 @@ A = np.array([9.96, 9.99, 14.80, 14.94])             # cm, the table of the lab
 B = np.array([3.97, 7.91, 2.98, 9.81])
 AREA = np.array([12.38, 24.81, 13.99, 46.24])        # cm^2, area per tenth of a period
 SPREAD = np.array([0.57, 0.47, 0.57, 1.09])
-TURN = np.array([1.09, 2.25, 1.23, 4.04])            # degrees per period, measured
+TURN = np.array([1.09, 2.25, 1.23, 4.04])            # degrees per period, simulated
 AB = A * B
 MODEL = math.pi * AB / 10
 THEORY = np.degrees(0.75 * math.pi * AB / ELL ** 2)
@@ -29,8 +29,9 @@ assert np.allclose(THEORY, [1.09, 2.18, 1.21, 4.04], atol=0.006)   # the third l
 RATIO, DR = AREA / MODEL, SPREAD / MODEL
 assert np.all(np.abs(RATIO - 1) < DR)                # each area agrees with the model within its spread
 
-ALT = ("Two graphs against the product A B of the semi-axes, from 0 to 160 square centimetres, for the four loops of "
-       "the lab. Left: the measured area per tenth of a period divided by pi A B over 10, with error bars; the four "
+ALT = ("A simulated record, not a measurement. "
+       "Two graphs against the product A B of the semi-axes, from 0 to 160 square centimetres, for the four loops of "
+       "the lab. Left: the area per tenth of a period in the simulated record divided by pi A B over 10, with error bars; the four "
        "points lie on the dashed line at 1, within their bars. Right: the turn of the long axis in each period, in "
        "degrees; a straight line from the origin, the theory, rises to about 4.4 degrees, and the four points lie "
        "on it.")

@@ -1,7 +1,7 @@
 ---
 title: Thí nghiệm
 source: content/M1-mechanics/08-rotation/08-rotation-labs.md
-source_hash: "6d687c79"
+source_hash: "e29b6d9d"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ Cách bố trí cuộc đua lăn. Một tấm ván dài $L$ được kê trên s
 4. Tìm độ bất định của dự đoán. Một sai số $\qty{1}{mm}$ của $h$ làm $\sin\theta$ thay đổi 0,6 phần trăm và $t$ thay đổi 0,3 phần trăm.
 5. Từ thời gian trung bình của mỗi vật, tính $I_\mathrm{cm}/MR^2 = g\sin\theta\,t^2/(2L) - 1$.
 
-*Một bản ghi mẫu.* Bảng dưới đây cho một bản ghi với $L = \qty{1.000}{m}$ và $h = \qty{0.174}{m}$, nên $\theta = \qty{10.0}{°}$. Bản ghi được tính từ một mô hình của các lần chạy như vậy, với một lực cản lăn nhỏ và một độ tản mát ngẫu nhiên của các thời gian. Thời gian tính bằng giây, và mỗi độ bất định là một độ bất định chuẩn.
+*Một bản ghi mẫu.* Bảng dưới đây cho một bản ghi với $L = \qty{1.000}{m}$ và $h = \qty{0.174}{m}$, nên $\theta = \qty{10.0}{°}$. Bản ghi được tính từ một mô hình của các lần chạy như vậy, với một lực cản lăn nhỏ và một độ tản mát ngẫu nhiên của các thời gian. Nó không phải là một phép đo. Thời gian tính bằng giây, và mỗi độ bất định là một độ bất định chuẩn.
 
 | Vật | Các lần chạy (s) | Trung bình (s) | Dự đoán (s) | Chênh lệch |
 | --- | --- | --- | --- | --- |
@@ -48,13 +48,13 @@ Cách bố trí cuộc đua lăn. Một tấm ván dài $L$ được kê trên s
 | lon rỗng | 1,48; 1,50; 1,51; 1,53; 1,51 | $1{,}506 \pm 0{,}008$ | $1{,}481 \pm 0{,}005$ | \qty{1.7}{%} |
 | vành | 1,56; 1,56; 1,55; 1,52; 1,57 | $1{,}552 \pm 0{,}009$ | $1{,}531 \pm 0{,}005$ | \qty{1.4}{%} |
 
-@fig:race-lab-times vẽ bảng này. Thứ tự đúng như lí thuyết: lon đầy, quả cầu, lon rỗng và vành. Mỗi thời gian trung bình nằm trong khoảng 3 phần trăm quanh dự đoán của nó. Nhưng cả bốn đều dài hơn dự đoán, từ 1 đến 3 phần trăm, nhiều hơn độ bất định của chúng. Một sai số ngẫu nhiên sẽ làm một số thời gian dài hơn và một số ngắn hơn. Vậy nguyên nhân là một sai số hệ thống làm chậm mọi vật, như lực cản lăn của @sec:rolling, lực cản của không khí, hay một cây thước cần một chút thời gian để nhấc lên.
+@fig:race-lab-times vẽ bảng này. Thứ tự đúng như lí thuyết: lon đầy, quả cầu, lon rỗng và vành. Mỗi thời gian trung bình nằm trong khoảng 3 phần trăm quanh dự đoán của nó. Nhưng cả bốn đều dài hơn dự đoán, từ 1 đến 3 phần trăm, nhiều hơn độ bất định của chúng. Một sai số ngẫu nhiên sẽ làm một số thời gian dài hơn và một số ngắn hơn. Trong bản ghi mẫu, nguyên nhân là lực cản lăn của mô hình. Trong bản ghi của bạn, một kiểu sai lệch như vậy chỉ ra một sai số hệ thống làm chậm mọi vật, như lực cản lăn của @sec:rolling, lực cản của không khí, hay một cây thước cần một chút thời gian để nhấc lên.
 
 ::: figure fig:race-lab-times {fig=m1-08-race-lab-times width=1}
-Thời gian trung bình của bản ghi mẫu (các chấm, với vạch sai số bằng một độ bất định chuẩn) và dự đoán của @eq:rolling-acceleration (các ô vuông rỗng) cho bốn vật, theo tỉ số $I_\mathrm{cm}/MR^2$ của mỗi vật. Đường cong là dự đoán cho mọi tỉ số. Đường nét đứt là thời gian của một lon súp đông đá, lon này quay như một hình trụ đặc.
+Thời gian trung bình của bản ghi mẫu mô phỏng (các chấm, với vạch sai số bằng một độ bất định chuẩn) và dự đoán của @eq:rolling-acceleration (các ô vuông rỗng) cho bốn vật, theo tỉ số $I_\mathrm{cm}/MR^2$ của mỗi vật. Đường cong là dự đoán cho mọi tỉ số. Đường nét đứt là thời gian của một lon súp đông đá, lon này quay như một hình trụ đặc.
 :::
 
-Lon đầy là vật thú vị nhất. Thời gian của nó, $\qty{1.16}{s}$, gần với dự đoán cho một lon mà súp bên trong không quay, $\qty{1.13}{s}$, và khác xa thời gian của một lon mà súp quay cùng nó như một vật rắn, $\qty{1.33}{s}$. Vậy phần lớn súp không quay. Lon đầy cũng là vật có chênh lệch lớn nhất, 2,6 phần trăm. Phần súp gần thành lon có thể quay một chút: thành lon kéo theo một lớp súp mỏng. Một loại súp đặc, bị kéo theo nhiều hơn, làm hộp chậm hơn.
+Lon đầy là vật thú vị nhất. Thời gian của nó, $\qty{1.16}{s}$, gần với dự đoán cho một lon mà súp bên trong không quay, $\qty{1.13}{s}$, và khác xa thời gian của một lon mà súp quay cùng nó như một vật rắn, $\qty{1.33}{s}$. Mô hình của bản ghi để súp đứng yên, nên bản ghi chỉ cho thấy điều cần tìm: nếu lon đầy của bạn cho một thời gian như vậy, thì phần lớn súp không quay. Lon đầy cũng là vật có chênh lệch lớn nhất, 2,6 phần trăm. Phần súp gần thành lon có thể quay một chút: thành lon kéo theo một lớp súp mỏng. Một loại súp đặc, bị kéo theo nhiều hơn, làm hộp chậm hơn.
 
 *Bản ghi của bạn.* Lập bảng cho các vật của chính bạn. Thứ tự có như vậy không? Các chênh lệch có cùng dấu không? Hãy thử một lon súp đặc, một lon súp loãng và một lon nước. Hãy thử một quả cầu có khối lượng khác nhưng cùng kích thước.
 

@@ -2,7 +2,7 @@
 step (2) of the method: L = 0.6 m, an amplitude of 5 degrees, g = 9.80 m/s^2 and a radius of gyration of 4.5 cm (as in
 fig:pendulum-lab), so T = 2 pi sqrt((L^2 + r_g^2)/(g L)) = 1.559 s. The phone is let go at t = 4 s. The rate of turn
 omega goes through zero at each end of a swing. The dots mark the zeros of one kind, where omega goes from plus to
-minus; from the first marked zero to the last there are 20 swings, 20 T = 31.18 s. It is computed, not measured."""
+minus; from the first marked zero to the last there are 20 swings, 20 T = 31.18 s. It is simulated, not measured."""
 
 import math
 
@@ -27,7 +27,8 @@ def omega(t):
 ZEROS = [T0 + k * T for k in range(1, N + 2)]               # where omega goes from plus to minus
 assert all(omega(z - 0.05) > 0 > omega(z + 0.05) for z in ZEROS)
 
-ALT = ("A graph of the rate of turn of the phone, in radians per second, against the time in seconds, from 0 to 40. "
+ALT = ("A simulated record, not a measurement. "
+       "A graph of the rate of turn of the phone, in radians per second, against the time in seconds, from 0 to 40. "
        "After the release at 4 seconds it swings between plus and minus 0.35. Dots mark every second zero. A "
        "double arrow from the first marked zero to the last spans 20 periods, 31.18 seconds, so T is 1.559 seconds.")
 
@@ -48,4 +49,4 @@ def record(c):
             gap=2)
     c.text(F(0.6, 0.57), "release", pos="right", size="small", color="mutedtext")
     c.arrow(F(2.6, 0.5), F(T0 - 0.05, 0.04), color="muted", width=style.CTRL)
-    c.text(F(39.5, 0.7), "computed, not measured", pos="below left", size="small", color="mutedtext")
+    c.text(F(39.5, 0.7), "simulated, not measured", pos="below left", size="small", color="mutedtext")

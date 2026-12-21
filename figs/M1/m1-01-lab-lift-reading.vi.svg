@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="260.67pt" height="236.26pt" viewBox="0 0 260.67 236.26">
 <!-- figure m1-01-lab-lift-reading from figs/M1/m1-01-lab-lift-reading.py, function lift; fig:lab-lift-reading -->
-<metadata id="m3-figure">{"name": "m1-01-lab-lift-reading", "source": "figs/M1/m1-01-lab-lift-reading.py", "function": "lift", "labels": ["fig:lab-lift-reading"], "sha256": "d4b9e342e747833a43ef2c6eadaf3cff6760f1ce270807995c2b6aa85c2b0713", "alt": "Two graphs on one time axis from 0 to 25 seconds. Top: the reading of the accelerometer, which stays near 9.83 metres per second squared, a dashed line, except for a step up to 10.8 from 3 to 4.5 seconds and a step down to 8.8 from 19 to 20.5 seconds. Bottom: the pressure in hectopascals, which falls steadily from 1008.00 to 1005.17 between 3 and 20.5 seconds and is flat before and after."}</metadata>
+<metadata id="m3-figure">{"name": "m1-01-lab-lift-reading", "source": "figs/M1/m1-01-lab-lift-reading.py", "function": "lift", "labels": ["fig:lab-lift-reading"], "sha256": "882f1390a676fae1a4d3185ebe830a920716977c6c8f70cea533d298828878d1", "alt": "A simulated record, not a measurement. Two graphs on one time axis from 0 to 25 seconds. Top: the reading of the accelerometer, which stays near 9.83 metres per second squared, a dashed line, except for a step up to 10.8 from 3 to 4.5 seconds and a step down to 8.8 from 19 to 20.5 seconds. Bottom: the pressure in hectopascals, which falls steadily from 1008.00 to 1005.17 between 3 and 20.5 seconds and is flat before and after."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

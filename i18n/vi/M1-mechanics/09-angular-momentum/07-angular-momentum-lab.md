@@ -1,7 +1,7 @@
 ---
 title: "Thí nghiệm: ghế xoay, và độ dài ngày"
 source: content/M1-mechanics/09-angular-momentum/07-angular-momentum-lab.md
-source_hash: "9202f2c1"
+source_hash: "e98930be"
 translator: agent:m1ch09
 reviewed_by: ""
 ---
@@ -65,7 +65,7 @@ Với $I_0$ và $I_\mathrm{a}$, hãy dự đoán $k_\mathrm{C}$ cho các chai $\
 
 Các giá trị trung bình là $k_\mathrm{A} = 1{,}714 \pm 0{,}010$ và $k_\mathrm{B} = 2{,}326 \pm 0{,}016$. Các chai $\qty{1.50}{kg}$ cho $I_\mathrm{b,out} = \qty{1.688}{kg m^2}$ và $I_\mathrm{b,in} = \qty{0.120}{kg m^2}$. Khi đó @eq:chair-p cho $I_0 = \qty{2.30(7)}{kg m^2}$ và $I_\mathrm{a} = \qty{1.64}{kg m^2}$. Với các chai $\qty{0.50}{kg}$, $I_\mathrm{b,out} = \qty{0.563}{kg m^2}$ và $I_\mathrm{b,in} = \qty{0.040}{kg m^2}$, và dự đoán là
 $$ k_\mathrm{C} = \frac{I_0 + I_\mathrm{a} + I_\mathrm{b,out}}{I_0 + I_\mathrm{b,in}} = 1.925 \pm 0.009 . $$
-Ba lần đo C cho $1{,}924 \pm 0{,}004$. Dự đoán và phép đo phù hợp với nhau trong phạm vi độ bất định, như @fig:chair-lab-ratios cho thấy.
+Ba lần đo C mô phỏng cho $1{,}924 \pm 0{,}004$. Dự đoán và các lần đo mô phỏng phù hợp với nhau trong phạm vi độ bất định, như @fig:chair-lab-ratios cho thấy.
 
 ::: figure fig:chair-lab-ratios {fig=m1-09-chair-lab-ratios width=1}
 Tỉ số $k = \omega_2/\omega_1$ của mỗi lần đo trong bộ số liệu mô phỏng (các chấm) và giá trị trung bình của mỗi loạt đo kèm vạch sai số. Loạt A và loạt B xác định $I_0$ và $I_\mathrm{a}$. Dải màu là dự đoán cho loạt C cùng độ bất định của nó, được đưa ra trước khi làm loạt C. Ba lần đo C đều rơi vào trong dải.

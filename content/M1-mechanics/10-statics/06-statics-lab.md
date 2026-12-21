@@ -28,7 +28,7 @@ The stick falls flat on the table when it slips, with the phone taped to it. Wor
 
 *A sample record.* The numbers below come from a simulated run, computed from the model with random errors. They are not a measurement. Make your own runs and use your own numbers. The table gives the means of ten runs with their standard errors, and the prediction of @eq:ladder-slip with the uncertainty that the errors of $\mu_f$ and $\mu_w$ give.
 
-| Foot, top | $\mu_f$ | $\mu_w$ | Predicted | Measured |
+| Foot, top | $\mu_f$ | $\mu_w$ | Predicted | Simulated |
 | --- | --- | --- | --- | --- |
 | paper, box | $0.35 \pm 0.01$ | $0.30 \pm 0.01$ | $52.0^\circ \pm 0.9^\circ$ | $50.9^\circ \pm 0.5^\circ$ |
 | cloth, box | $0.55 \pm 0.02$ | $0.30 \pm 0.01$ | $37.2^\circ \pm 1.2^\circ$ | $36.4^\circ \pm 0.6^\circ$ |
@@ -41,7 +41,7 @@ The set-up of @lab:ladder-slip. A metre stick with a phone taped at its middle l
 *Analysis.* The uncertainty of the prediction comes almost all from $\mu_f$. The derivative of @eq:ladder-slip gives $\partial\theta_\text{min}/\partial\mu_f \approx -89^\circ$ for each unit of $\mu_f$ at $\mu_f = 0.35$, so an error of $0.01$ in $\mu_f$ gives $0.9^\circ$, while an error of $0.01$ in $\mu_w$ gives only $0.1^\circ$. @fig:ladder-lab-data shows the three pairs. In the simulated record, each measured angle is about $1^\circ$ below its prediction, which is about one combined uncertainty, $0.9^\circ$ to $1.3^\circ$. All three lie on the same side, and this suggests a small error of method. Two causes are likely. Each step of the foot gives the stick a small jerk, which can start the slip a little early. And the tilt method measures the friction of the flat face of the stick, while the foot touches the paper with its end. Change one of these and see if the difference changes.
 
 ::: figure fig:ladder-lab-data {fig=m1-10-ladder-lab-data width=1}
-A simulated run of @lab:ladder-slip, not a measurement. The measured slip angle against the predicted one for the three pairs of surfaces, with error bars of one standard error for the measured angles and of one standard uncertainty for the predictions. The diagonal line is the place where the two agree. The three points lie about $1^\circ$ below it.
+A simulated run of @lab:ladder-slip, not a measurement. The simulated slip angle against the predicted one for the three pairs of surfaces, with error bars of one standard error for the simulated angles and of one standard uncertainty for the predictions. The diagonal line is the place where the two agree. The three points lie about $1^\circ$ below it.
 :::
 :::
 

@@ -11,7 +11,8 @@ T, W = chair_record(RUN["mb"], RUN["omega0"], RUN["seed"], q=RUN["q"], r_out=RUN
 W1, W2, K = ratio(T, W)
 assert (round(W1, 2), round(W2, 2), round(K, 2)) == (1.88, 4.43, 2.36)
 
-ALT = ("A graph of the spin rate from the gyroscope against time, 0 to 7 seconds, one dot each hundredth of a "
+ALT = ("A simulated record, not a measurement. "
+       "A graph of the spin rate from the gyroscope against time, 0 to 7 seconds, one dot each hundredth of a "
        "second. The dots lie near 2.0 radians per second and fall slowly to 1.9 at 4.0 seconds. In a grey band "
        "from 4.0 to 4.4 seconds they rise to 4.4, and then fall slowly to 4.1 at 7 seconds. Two straight black "
        "lines fit the dots before and after the band; open circles mark omega 1 = 1.88 and omega 2 = 4.43.")

@@ -32,7 +32,8 @@ def signal(t):
 TS = [k / 8000 for k in range(int(0.6 * 8000) + 1)]
 SIG = [signal(t) for t in TS]
 
-ALT = ("A graph of the sound signal against time from 0 to 0.6 seconds. The signal is flat and small except for two "
+ALT = ("A simulated record, not a measurement. "
+       "A graph of the sound signal against time from 0 to 0.6 seconds. The signal is flat and small except for two "
        "short bursts, one at 0.05 seconds, the hit of the ruler, and one at 0.50 seconds, the landing of the ball. A "
        "dashed horizontal line marks the threshold. An arrow between the two bursts is marked 0.452 seconds.")
 

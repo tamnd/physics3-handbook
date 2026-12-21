@@ -21,10 +21,11 @@ assert [round(STATS[k][0], 3) for k in RACERS] == [1.164, 1.296, 1.506, 1.552]
 assert all(0.01 < STATS[k][0] / pred(BETA[k]) - 1 < 0.03 for k in RACERS)
 assert abs(pred(0.5) - 1.326) < 1e-3
 
-ALT = ("A graph of the time down the board in seconds, from 1.0 to 1.65, against the ratio I cm over M R squared, "
+ALT = ("A simulated record, not a measurement. "
+       "A graph of the time down the board in seconds, from 1.0 to 1.65, against the ratio I cm over M R squared, "
        "from 0 to 1.1. A rising curve is the prediction. Four open squares on it are the predictions for the full "
        "can, 1.13 s, the solid ball, 1.28 s, the empty can, 1.48 s, and the ring, 1.53 s. Four dots with short error "
-       "bars are the mean measured times, each a little above its square: 1.16, 1.30, 1.51 and 1.55 s. A dashed "
+       "bars are the mean times of the simulated record, each a little above its square: 1.16, 1.30, 1.51 and 1.55 s. A dashed "
        "horizontal line at 1.33 s is the time of a can of frozen soup.")
 
 POS = {"full can": "below right", "solid ball": "below right", "empty can": "above left", "ring": "below right"}

@@ -62,7 +62,7 @@ With $I_0$ and $I_\mathrm{a}$, predict $k_\mathrm{C}$ for the $\qty{0.5}{L}$ bot
 
 The means are $k_\mathrm{A} = 1.714 \pm 0.010$ and $k_\mathrm{B} = 2.326 \pm 0.016$. The bottles of $\qty{1.50}{kg}$ give $I_\mathrm{b,out} = \qty{1.688}{kg m^2}$ and $I_\mathrm{b,in} = \qty{0.120}{kg m^2}$. @eq:chair-p then gives $I_0 = \qty{2.30(7)}{kg m^2}$ and $I_\mathrm{a} = \qty{1.64}{kg m^2}$. For the bottles of $\qty{0.50}{kg}$, $I_\mathrm{b,out} = \qty{0.563}{kg m^2}$ and $I_\mathrm{b,in} = \qty{0.040}{kg m^2}$, and the prediction is
 $$ k_\mathrm{C} = \frac{I_0 + I_\mathrm{a} + I_\mathrm{b,out}}{I_0 + I_\mathrm{b,in}} = 1.925 \pm 0.009 . $$
-The three runs C give $1.924 \pm 0.004$. The prediction and the measurement agree within their uncertainties, as @fig:chair-lab-ratios shows.
+The three simulated runs C give $1.924 \pm 0.004$. The prediction and the simulated runs agree within their uncertainties, as @fig:chair-lab-ratios shows.
 
 ::: figure fig:chair-lab-ratios {fig=m1-09-chair-lab-ratios width=1}
 The ratio $k = \omega_2/\omega_1$ of each run of the simulated record (dots) and the mean of each kind of run with its error bar. Runs A and B fix $I_0$ and $I_\mathrm{a}$. The band is the prediction for run C with its uncertainty, made before run C. The three runs C fall in the band.

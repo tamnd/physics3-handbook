@@ -1,7 +1,7 @@
 ---
 title: Thí nghiệm
 source: content/M1-mechanics/02-motion-in-space/07-motion-in-space-lab.md
-source_hash: "85c77fb7"
+source_hash: "c8e0e96b"
 translator: agent:m1ch02
 reviewed_by: ""
 ---
@@ -58,7 +58,7 @@ Rổ chậm dần, nên gia tốc cũng có một phần nhỏ dọc theo chuy�
 @fig:spinner-a-vs-omega vẽ bảng này. Phép khớp có trọng số cho hệ số góc $r = \qty{0.0848(16)}{m}$ và hệ số tự do $c = \qty{-0.06(20)}{m/s^2}$, bằng không trong phạm vi độ bất định của nó. Chi bình phương là 13,2 với 8 bậc tự do, nên độ tản mát của các điểm xấp xỉ bằng những gì các vạch sai số của chúng cho biết. Các điểm nằm trên một đường thẳng qua gốc tọa độ, như $a = \omega^2 r$ dự đoán. Hệ số góc lớn hơn $r_\text{ruler}$ $\qty{7}{mm}$: cảm biến không nằm ở giữa điện thoại. Phép khớp xác định vị trí cảm biến với sai số khoảng $\qty{2}{mm}$, tốt hơn việc bạn đo bằng thước từ bên ngoài điện thoại. Hệ số góc cũng phù hợp với $\qty{0.083}{m}$ của mô hình, trong khoảng một độ bất định.
 
 ::: figure fig:spinner-a-vs-omega {fig=m1-02-spinner-a-vs-omega width=1}
-(a) Gia tốc $a$ của bản ghi mẫu theo $\omega^2$, với các vạch sai số bằng một độ bất định chuẩn, và đường khớp có trọng số, hệ số góc $r = \qty{0.0848}{m}$. (b) Các phần dư quanh đường khớp. Chúng tản mát quanh không, không có độ cong: $a$ tăng theo $\omega^2$.
+(a) Gia tốc $a$ của bản ghi mẫu mô phỏng theo $\omega^2$, với các vạch sai số bằng một độ bất định chuẩn, và đường khớp có trọng số, hệ số góc $r = \qty{0.0848}{m}$. (b) Các phần dư quanh đường khớp. Chúng tản mát quanh không, không có độ cong: $a$ tăng theo $\omega^2$.
 :::
 
 *Bản ghi của bạn.* Vẽ đồ thị cho các lần chạy của chính bạn. Ba lần chạy có cho cùng một hệ số góc không? Nếu các điểm ở phía trên cong ra khỏi đường thẳng, cảm biến có thể đã chạm tới giới hạn đo của nó: một số điện thoại không đo được quá khoảng $\qty{30}{m/s^2}$. Hãy bỏ những điểm đó. Nếu các điểm tản mát nhiều hơn hẳn so với bản mẫu, điện thoại có thể đã dịch chuyển trong rổ: hãy chèn nó chặt hơn. @exr:spinner-limit dùng hệ số góc của bạn.

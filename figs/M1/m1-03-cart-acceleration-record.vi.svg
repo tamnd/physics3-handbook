@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="294.71pt" height="150.94pt" viewBox="0 0 294.71 150.94">
 <!-- figure m1-03-cart-acceleration-record from figs/M1/m1-03-labs.py, function cart_acceleration_record; fig:cart-acceleration-record -->
-<metadata id="m3-figure">{"name": "m1-03-cart-acceleration-record", "source": "figs/M1/m1-03-labs.py", "function": "cart_acceleration_record", "labels": ["fig:cart-acceleration-record"], "sha256": "efd2ac038f8c4b56eb9927b35a2a2b857b6870d4f8a32cf7065a4b2648ab1a17", "alt": "The acceleration recorded by the phone against time for one run: near zero at rest, a steady value while the bag falls, and a sharp dip when the cart hits the stop."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-cart-acceleration-record", "source": "figs/M1/m1-03-labs.py", "function": "cart_acceleration_record", "labels": ["fig:cart-acceleration-record"], "sha256": "ad25cc8e36ac70e821063b3e9be2beb071dc77f403cc9fad4c8bb818d97a145a", "alt": "A simulated record, not a measurement. The acceleration recorded by the phone against time for one run: near zero at rest, a steady value while the bag falls, and a sharp dip when the cart hits the stop."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
