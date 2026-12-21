@@ -31,6 +31,7 @@ The map has 181 volumes and about 71,600 pages of budget on 12 shelves: 25 schoo
 | [49-milestones.md](49-milestones.md) | The first milestones with their issues, ready to create |
 | [50-risks.md](50-risks.md) | Risks and the response to each |
 | [51-open-questions.md](51-open-questions.md) | The decisions that are still open, with a recommendation for each |
+| [52-webassembly.md](52-webassembly.md) | The simulations in the page: WebAssembly from Go, one bundle for each volume, the gate in Node |
 | [roadmap/tools/](roadmap/tools/catalogue.py) | The master catalogue (`catalogue.py`), the generator of the tables (`regen.py`) and the link fixer (`relink.py`) |
 
 ## The decisions

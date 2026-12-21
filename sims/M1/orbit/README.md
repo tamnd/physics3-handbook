@@ -4,6 +4,8 @@ Two bodies attract by Newton's law of gravitation. The program integrates their 
 
 The bodies start at periapsis with their centre of mass at rest at the origin. The relative orbit has the semi-major axis `a` and the eccentricity `e`, so the period is T = 2 pi sqrt(a^3 / G(m1 + m2)) by Kepler's third law. One step of velocity Verlet is a half kick, a drift and a half kick. The method is symplectic and time reversible, so the energy error stays bounded and does not grow, and it keeps the angular momentum of a central force to rounding error. The explicit Euler method is there for comparison: its energy grows at each orbit.
 
+The model and the two integrators are in the package `model/`, with their tests; `main.go` is the command. The WebAssembly bundle of M1, `sims/web/M1`, runs the same package in the moving figures of the site (docs/plan/52-webassembly.md).
+
 ## Run
 
 ```sh
@@ -29,5 +31,6 @@ The first line of each CSV file is a comment with the command that wrote it. `ou
 - The start has the periapsis a(1 - e), the energy -G m1 m2 / 2a and the angular momentum of the relative orbit.
 - Euler gains energy: its error after ten orbits is more than five times its error after one.
 - One period of the track comes back to its start.
+- The command writes the three files, with the comment line and the header, and refuses an unknown method.
 
 The energy error of Verlet goes as the square of the step and is largest at periapsis. For e = 0.5, 20000 steps for each orbit give 2.7e-7, and 1 part in 10^8 needs about 150000 steps.

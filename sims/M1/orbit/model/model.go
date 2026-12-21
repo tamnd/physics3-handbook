@@ -1,6 +1,7 @@
-// The model and the integrators of the orbit simulation: two bodies that attract by Newton's law of gravitation,
-// in the plane, in units where G = 1.
-package main
+// Package model is the model and the integrators of the orbit simulation: two bodies that attract by Newton's law
+// of gravitation, in the plane, in units where G = 1. The command in the folder above writes the data of the
+// figures with it, and the WebAssembly bundle of M1 (sims/web/M1) runs it in the moving figures of the site.
+package model
 
 import "math"
 

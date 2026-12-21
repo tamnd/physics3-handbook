@@ -15,6 +15,8 @@ import (
 	"os"
 	"path/filepath"
 	"strings"
+
+	"github.com/tamnd/physics3-handbook/sims/M1/orbit/model"
 )
 
 // Summary is the content of summary.json.
@@ -52,17 +54,17 @@ func run(args []string, w io.Writer) error {
 	if err := fs.Parse(args); err != nil {
 		return err
 	}
-	step, ok := map[string]Step{"verlet": Verlet, "euler": Euler}[*method]
+	step, ok := map[string]model.Step{"verlet": model.Verlet, "euler": model.Euler}[*method]
 	if !ok {
 		return fmt.Errorf("unknown method %q: use verlet or euler", *method)
 	}
 	if *e < 0 || *e >= 1 || *a <= 0 || *m1 <= 0 || *m2 <= 0 || *orbits < 1 || *steps < 200 {
 		return fmt.Errorf("need 0 <= e < 1, a > 0, m1 > 0, m2 > 0, orbits >= 1 and steps >= 200")
 	}
-	T := Period(*m1, *m2, *a)
-	s := Kepler(*m1, *m2, *a, *e)
-	track := Track(s, step, T, *steps-*steps%200, 200)
-	drift := Run(&s, step, T, *orbits, *steps)
+	T := model.Period(*m1, *m2, *a)
+	s := model.Kepler(*m1, *m2, *a, *e)
+	track := model.Track(s, step, T, *steps-*steps%200, 200)
+	drift := model.Run(&s, step, T, *orbits, *steps)
 
 	sum := Summary{M1: *m1, M2: *m2, A: *a, E: *e, Method: *method, Orbits: *orbits, Steps: *steps, Period: T}
 	for _, d := range drift {
