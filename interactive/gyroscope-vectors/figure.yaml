@@ -1,0 +1,48 @@
+# M1, chapter 9, fig:gyroscope-vectors. The spinning bicycle wheel of ex:bicycle-wheel-precession on a level axle hung
+# from a string at O: M = 2.0 kg, radius of gyration 0.30 m, d = 0.20 m. The torque of the weight about O, Mgd, is at
+# right angles to L = I omega, so in the time dt it adds dL = tau dt at the tip of L and turns the axle, at the rate
+# Omega = Mgd/(I omega) (eq:precession-rate). The reader sets the spin; the same tau dt turns a short L through a large
+# angle and a long L through a small one. The slider starts at 5 turns each second, where Omega/omega is
+# 0.022, well inside the range where the formula holds (Omega < omega/10). At the start value, 10 turns each second,
+# the drawings are the still picture figs/M1/m1-09-gyroscope-vectors.py, with d phi = 13.7 degrees for dt = 0.7 s.
+inputs:
+  - key: f
+    label:
+      en: "Spin of the wheel, <var>f</var> (turns each second)"
+      vi: "Tốc độ quay của bánh xe, <var>f</var> (vòng mỗi giây)"
+    min: 5
+    max: 15
+    step: 0.5
+    start: 10
+readout:
+  - key: L
+    label:
+      en: "Angular momentum <var>L</var> = <var>I</var><var>ω</var>"
+      vi: "Mômen động lượng <var>L</var> = <var>I</var><var>ω</var>"
+    unit: "kg m²/s"
+    digits: 2
+  - key: om
+    label:
+      en: "Precession rate <var>Ω</var>"
+      vi: "Tốc độ tuế sai <var>Ω</var>"
+    unit: "rad/s"
+    digits: 3
+  - key: T
+    label:
+      en: "One turn of the axle"
+      vi: "Một vòng của trục"
+    unit: "s"
+    digits: 1
+say:
+  fast:
+    en: "At {f} turns each second, L = {L} kg m²/s. The torque Mgd = 3.92 N m adds dL at right angles to L, so the axle turns at Ω = Mgd/L = {om} rad/s, once in {T} s. Here Ω is only {rp} per cent of ω, so the spin is fast and the formula holds. Twice the spin gives half the rate."
+    vi: "Ở {f} vòng mỗi giây, L = {L} kg m²/s. Mômen lực Mgd = 3,92 N m thêm dL vuông góc với L, nên trục quay với Ω = Mgd/L = {om} rad/s, hết một vòng trong {T} s. Ở đây Ω chỉ bằng {rp} phần trăm của ω, nên bánh xe quay nhanh và công thức đúng. Tốc độ quay gấp đôi cho tốc độ tuế sai bằng một nửa."
+checks:
+  # ex:bicycle-wheel-precession: I = 0.18 kg m^2, omega = 62.8 rad/s, L = 11.3 kg m^2/s, Mgd = 3.92 N m,
+  # Omega = 0.347 rad/s, one turn in 18.1 s, Omega/omega = 0.0055
+  - in: {}
+    out: {I: 0.18, w: 62.83185307179586, L: 11.309733552923255, tau: 3.92266, om: 0.3468392939271412, T: 18.11555212224444, r: 0.0055201188087007315, say: fast}
+  # half the spin gives twice the precession rate (fig:precession-rate-vs-spin); this is the slowest spin on the
+  # slider, and Omega/omega is still far below 1/10, so the formula holds over the whole range
+  - in: {f: 5}
+    out: {om: 0.6936785878542824, T: 9.05777606112222, r: 0.022080475234802926, say: fast}

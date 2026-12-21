@@ -1,0 +1,62 @@
+# M1, chapter 7, fig:velocity-diagram-cm. The velocity diagram of an elastic collision with body 2 at rest
+# (eq:velocity-diagram): v_cm = m1 v/M from O to the centre C of a circle of radius m2 v/M, and the velocity of body 1
+# after the collision from O to the point of the circle at the angle theta' seen from C. The reader sets the mass
+# ratio and theta' and sees the lab angle theta_1; for m1 > m2 it never passes theta_max. At the start values,
+# m1/m2 = 1 and theta' = 110 degrees, it is the middle panel of the still picture figs/M1/m1-07-velocity-diagram-cm.py.
+inputs:
+  - key: q
+    label:
+      en: "Mass ratio, <var>m</var><sub>1</sub>/<var>m</var><sub>2</sub>"
+      vi: "Tỉ số khối lượng, <var>m</var><sub>1</sub>/<var>m</var><sub>2</sub>"
+    min: 0.2
+    max: 3
+    step: 0.1
+    start: 1
+  - key: thp
+    label:
+      en: "Angle in the centre-of-mass frame, <var>θ</var>′ (°)"
+      vi: "Góc trong hệ khối tâm, <var>θ</var>′ (°)"
+    min: 0
+    max: 180
+    step: 5
+    start: 110
+readout:
+  - key: th1
+    label:
+      en: "<var>θ</var><sub>1</sub>"
+      vi: "<var>θ</var><sub>1</sub>"
+    unit: "°"
+    digits: 1
+  - key: s
+    label:
+      en: "<var>v</var><sub>1f</sub>/<var>v</var>"
+      vi: "<var>v</var><sub>1f</sub>/<var>v</var>"
+    unit: ""
+    digits: 2
+say:
+  any:
+    en: "Body 1 is lighter than body 2, so the circle encloses O and body 1 can leave in any direction. Here it turns by {th1}° and keeps {s} of its speed."
+    vi: "Vật 1 nhẹ hơn vật 2, nên đường tròn bao quanh O và vật 1 có thể bay ra theo mọi hướng. Ở đây nó lệch đi {th1}° và giữ lại {s} tốc độ của nó."
+  equal:
+    en: "The masses are equal, so the circle passes through O, and the angle in the lab is half the angle in the centre-of-mass frame: {th1}°. Body 1 cannot turn by more than 90°."
+    vi: "Hai khối lượng bằng nhau, nên đường tròn đi qua O, và góc trong hệ phòng thí nghiệm bằng một nửa góc trong hệ khối tâm: {th1}°. Vật 1 không thể lệch quá 90°."
+  stops:
+    en: "The masses are equal and the collision is head-on: body 1 stops, and body 2 moves off with the full velocity of body 1."
+    vi: "Hai khối lượng bằng nhau và va chạm là trực diện: vật 1 dừng lại, và vật 2 chạy đi với toàn bộ vận tốc của vật 1."
+  max:
+    en: "Body 1 is heavier than body 2, so O lies outside the circle, and body 1 turns by at most {thmax}°, where the line from O touches the circle. Here it turns by {th1}°."
+    vi: "Vật 1 nặng hơn vật 2, nên O nằm ngoài đường tròn, và vật 1 lệch đi nhiều nhất {thmax}°, ở chỗ đường thẳng từ O tiếp xúc với đường tròn. Ở đây nó lệch đi {th1}°."
+checks:
+  # the still program: equal masses give theta_1 = theta'/2 = 55 degrees, with the speed cos 55 deg times v
+  - in: {}
+    out: {th1: 55, s: 0.573576436351046, cm: 0.5, r: 0.5, say: equal}
+  # (a): m1/m2 = 0.5 and theta' = 130 degrees give theta_1 = 100.6 degrees (eq:lab-scattering-angle)
+  - in: {q: 0.5, thp: 130}
+    out: {th1: 100.55853605741214, cm: 0.3333333333333333, r: 0.6666666666666666, say: any}
+  # (c): m1/m2 = 2, theta' = 120 degrees: body 1 leaves along the tangent, at theta_max = 30 degrees
+  # (eq:max-scattering-angle, sin theta_max = m2/m1 = 0.5)
+  - in: {q: 2, thp: 120}
+    out: {th1: 30, thmax: 30, say: max}
+  # equal masses, head-on: body 1 stops
+  - in: {thp: 180}
+    out: {s: 0, say: stops}

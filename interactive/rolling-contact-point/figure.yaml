@@ -1,0 +1,73 @@
+# M1, chapter 8, fig:rolling-contact-point. The velocity of a point of a wheel that moves to the right is the velocity
+# v_cm of the centre plus the velocity of the turn about the centre, omega R along the rim. The reader sets omega R as
+# a fraction of v_cm and picks one more point Q of the rim. Only for omega R = v_cm, rolling without slipping
+# (eq:rolling-condition), is the contact point P at rest and every velocity at right angles to the line from P; with
+# less turn the bottom slides forward, with more it slides back. At the start values, omega R = v_cm and Q at the top,
+# the three drawings are the still picture figs/M1/m1-08-rolling-contact-point.py.
+inputs:
+  - key: k
+    label:
+      en: "Speed of the turn, <var>ω</var><var>R</var>/<var>v</var><sub>cm</sub>"
+      vi: "Tốc độ của sự quay, <var>ω</var><var>R</var>/<var>v</var><sub>cm</sub>"
+    min: 0
+    max: 2
+    step: 0.05
+    start: 1
+  - key: q
+    label:
+      en: "Place of the point Q on the rim, from the top (°)"
+      vi: "Vị trí của điểm Q trên vành, tính từ đỉnh (°)"
+    min: 0
+    max: 355
+    step: 5
+    start: 0
+readout:
+  - key: vtop
+    label:
+      en: "Speed of the top"
+      vi: "Tốc độ của đỉnh"
+    unit: "<var>v</var><sub>cm</sub>"
+    digits: 2
+  - key: vbot
+    label:
+      en: "Velocity of the bottom point P"
+      vi: "Vận tốc của điểm đáy P"
+    unit: "<var>v</var><sub>cm</sub>"
+    digits: 2
+  - key: vq
+    label:
+      en: "Speed of Q"
+      vi: "Tốc độ của Q"
+    unit: "<var>v</var><sub>cm</sub>"
+    digits: 2
+say:
+  slide:
+    en: "The wheel slides without turning, like a block. Every point moves with v_cm, and the bottom point P slides on the ground at v_cm."
+    vi: "Bánh xe trượt mà không quay, như một khối. Mọi điểm chuyển động với v_cm, và điểm đáy P trượt trên mặt đất với v_cm."
+  skid:
+    en: "ω R = {k} v_cm is less than v_cm: the turn is too slow, and the bottom point P slides forward on the ground at {vbot} v_cm, as when a car brakes hard."
+    vi: "ω R = {k} v_cm nhỏ hơn v_cm: sự quay quá chậm, và điểm đáy P trượt về phía trước trên mặt đất với {vbot} v_cm, như khi một chiếc ô tô phanh gấp."
+  roll:
+    en: "ω R = v_cm: the wheel rolls without slipping. The contact point P is at rest, the top moves at 2 v_cm, and Q moves at {vq} v_cm, at right angles to the line from P."
+    vi: "ω R = v_cm: bánh xe lăn không trượt. Điểm tiếp xúc P đứng yên, đỉnh chuyển động với 2 v_cm, và Q chuyển động với {vq} v_cm, vuông góc với đường nối từ P."
+  spin:
+    en: "ω R = {k} v_cm is more than v_cm: the wheel spins, and the bottom point P slides backward on the ground at {vbm} v_cm, as a wheel that spins on ice."
+    vi: "ω R = {k} v_cm lớn hơn v_cm: bánh xe quay trơn, và điểm đáy P trượt về phía sau trên mặt đất với {vbm} v_cm, như một bánh xe quay trơn trên băng."
+checks:
+  # the caption: P at rest, the top at 2 v_cm, each velocity at right angles to the line from P
+  - in: {}
+    out: {vtop: 2, vbot: 0, vq: 2, perp: 0, say: roll}
+  # the front and the back at sqrt(2) v_cm, as the still program says
+  - in: {q: 90}
+    out: {vq: 1.4142135623730951, perp: 0}
+  - in: {q: 270}
+    out: {vq: 1.4142135623730951, perp: 0}
+  # any point Q: speed omega |PQ|, here |PQ| = 2 R sin(22.5 degrees)
+  - in: {q: 135}
+    out: {vq: 0.7653668647301796, perp: 0}
+  - in: {k: 0}
+    out: {vtop: 1, vbot: 1, vq: 1, say: slide}
+  - in: {k: 0.5}
+    out: {vtop: 1.5, vbot: 0.5, say: skid}
+  - in: {k: 2}
+    out: {vtop: 3, vbot: -1, vbm: 1, say: spin}

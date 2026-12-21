@@ -1,0 +1,66 @@
+# M1, chapter 7, fig:collision-e-family. Cart A, 1.0 kg at 2.0 m/s, hits cart B at rest. eq:collision-e gives the
+# velocities after the collision for each coefficient of restitution e. The reader sets e and the mass of B and sees
+# the two velocities move apart from that of the centre of mass. At the start values, e = 0.5 and B of 1.0 kg, the
+# lines are those of the still picture figs/M1/m1-07-collision-e-family.py, and the marked point is its "rubber".
+inputs:
+  - key: e
+    label:
+      en: "Coefficient of restitution, <var>e</var>"
+      vi: "Hệ số phục hồi, <var>e</var>"
+    min: 0
+    max: 1
+    step: 0.05
+    start: 0.5
+  - key: mb
+    label:
+      en: "Mass of cart B, <var>m</var><sub>B</sub> (kg)"
+      vi: "Khối lượng của xe B, <var>m</var><sub>B</sub> (kg)"
+    min: 0.5
+    max: 3
+    step: 0.1
+    start: 1
+readout:
+  - key: va
+    label:
+      en: "<var>v</var><sub>Af</sub>"
+      vi: "<var>v</var><sub>Af</sub>"
+    unit: "m/s"
+    digits: 2
+  - key: vb
+    label:
+      en: "<var>v</var><sub>Bf</sub>"
+      vi: "<var>v</var><sub>Bf</sub>"
+    unit: "m/s"
+    digits: 2
+  - key: k
+    label:
+      en: "kinetic energy after"
+      vi: "động năng sau va chạm"
+    unit: "J"
+    digits: 2
+say:
+  stick:
+    en: "With e = 0 the carts stick together and move on at {vcm} m/s, the velocity of the centre of mass. The kinetic energy falls from 2.0 J to {k} J."
+    vi: "Với e = 0 hai xe dính vào nhau và cùng đi tiếp với vận tốc {vcm} m/s, vận tốc của khối tâm. Động năng giảm từ 2,0 J xuống {k} J."
+  "on":
+    en: "Cart A goes on at {va} m/s and cart B moves off at {vb} m/s. They move apart at {rel} m/s, e times the 2.0 m/s at which they came together, and the kinetic energy falls from 2.0 J to {k} J."
+    vi: "Xe A đi tiếp với vận tốc {va} m/s và xe B chạy đi với vận tốc {vb} m/s. Chúng rời xa nhau với tốc độ {rel} m/s, bằng e lần tốc độ 2,0 m/s lúc chúng lại gần nhau, và động năng giảm từ 2,0 J xuống {k} J."
+  stop:
+    en: "Cart A stops, and cart B moves off at {vb} m/s. They move apart at {rel} m/s, e times the 2.0 m/s at which they came together, and the kinetic energy falls from 2.0 J to {k} J."
+    vi: "Xe A dừng lại, và xe B chạy đi với vận tốc {vb} m/s. Chúng rời xa nhau với tốc độ {rel} m/s, bằng e lần tốc độ 2,0 m/s lúc chúng lại gần nhau, và động năng giảm từ 2,0 J xuống {k} J."
+  back:
+    en: "Cart A bounces back at {vam} m/s, and cart B moves off at {vb} m/s. They move apart at {rel} m/s, e times the 2.0 m/s at which they came together, and the kinetic energy falls from 2.0 J to {k} J."
+    vi: "Xe A bật ngược lại với tốc độ {vam} m/s, và xe B chạy đi với vận tốc {vb} m/s. Chúng rời xa nhau với tốc độ {rel} m/s, bằng e lần tốc độ 2,0 m/s lúc chúng lại gần nhau, và động năng giảm từ 2,0 J xuống {k} J."
+checks:
+  # the text: carts of 1.0 kg, A at 2.0 m/s, B at rest, e = 0.5: 0.5 m/s and 1.5 m/s, and the kinetic energy falls
+  # from 2.0 J to 0.125 + 1.125 = 1.25 J
+  - in: {}
+    out: {va: 0.5, vb: 1.5, vcm: 1, k: 1.25, rel: 1, say: "on"}
+  # the caption: at e = 0 both carts move at 1.0 m/s; at e = 1 they exchange their velocities
+  - in: {e: 0}
+    out: {va: 1, vb: 1, k: 1, rel: 0, say: stick}
+  - in: {e: 1}
+    out: {va: 0, vb: 2, k: 2, say: stop}
+  # a heavier cart B: A bounces back once e m_B > m_A; the momentum stays 2.0 kg m/s
+  - in: {e: 1, mb: 3}
+    out: {va: -1, vam: 1, vb: 1, vcm: 0.5, p: 2, k: 2, say: back}

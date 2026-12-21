@@ -1,0 +1,60 @@
+# M1, chapter 9, fig:skater-arms. The skater of ex:skater-spin: with her arms out her moment of inertia is 3.5 kg m^2
+# and she turns 1.5 times each second, so I omega = 3.5 x 2 pi x 1.5 = 33.0 kg m^2/s (SK_I1, SK_REV and SK_L of
+# figs/M1/_m1_09.py); with her arms in it is 1.2 kg m^2 (SK_I2) and omega = 27.5 rad/s. The reader sets the distance r
+# of her hands from the axis, from 0.40 m (arms in) to 0.95 m (arms out, as drawn in the still picture
+# figs/M1/m1-09-skater-arms.py). The arms add to I as masses at the distance r, so I = I_2 + (I_1 - I_2)(r^2 - 0.40^2)/
+# (0.95^2 - 0.40^2), and I omega = 33.0 kg m^2/s stays the same, so omega = 33.0/I. At the start value, the arms
+# out, the picture is panel (a) of the still picture, with omega = 9.4 rad/s at the start of its graph.
+inputs:
+  - key: r
+    label:
+      en: "Distance of her hands from the axis, <var>r</var> (m)"
+      vi: "Khoảng cách từ tay đến trục quay, <var>r</var> (m)"
+    min: 0.4
+    max: 0.95
+    step: 0.05
+    start: 0.95
+readout:
+  - key: i
+    label:
+      en: "Moment of inertia, <var>I</var>"
+      vi: "Mômen quán tính, <var>I</var>"
+    unit: "kg m<sup>2</sup>"
+    digits: 2
+  - key: om
+    label:
+      en: "Angular velocity, <var>ω</var>"
+      vi: "Vận tốc góc, <var>ω</var>"
+    unit: "rad/s"
+    digits: 1
+  - key: f
+    label:
+      en: "Turns each second"
+      vi: "Số vòng mỗi giây"
+    unit: ""
+    digits: 2
+  - key: l
+    label:
+      en: "<var>I</var><var>ω</var>"
+      vi: "<var>I</var><var>ω</var>"
+    unit: "kg m<sup>2</sup>/s"
+    digits: 1
+say:
+  out:
+    en: "Her arms are out. Her moment of inertia is {i} kg m squared and she turns at {om} rad/s, {f} turns each second: I omega = {l} kg m squared per second."
+    vi: "Cô dang tay. Mômen quán tính của cô là {i} kg m bình phương và cô quay với {om} rad/s, {f} vòng mỗi giây: I omega = {l} kg m bình phương trên giây."
+  between:
+    en: "Her hands are {r} m from the axis. Her moment of inertia is {i} kg m squared, and with no torque about the axis I omega stays {l} kg m squared per second, so she turns at {om} rad/s."
+    vi: "Tay cô cách trục {r} m. Mômen quán tính của cô là {i} kg m bình phương, và vì không có mômen lực quanh trục nên I omega vẫn bằng {l} kg m bình phương trên giây, nên cô quay với {om} rad/s."
+  in:
+    en: "Her arms are in. Her moment of inertia has fallen to {i} kg m squared, and her angular velocity has grown by the same factor, to {om} rad/s, {f} turns each second. I omega is still {l} kg m squared per second."
+    vi: "Cô thu tay. Mômen quán tính của cô giảm còn {i} kg m bình phương, và vận tốc góc của cô tăng lên cùng một thừa số, thành {om} rad/s, {f} vòng mỗi giây. I omega vẫn bằng {l} kg m bình phương trên giây."
+checks:
+  # ex:skater-spin: arms out, I = 3.5 kg m^2 and 1.5 turns each second, I omega = 33.0 kg m^2/s and omega = 9.4 rad/s
+  - in: {}
+    out: {i: 3.5, om: 9.42477796076938, f: 1.5, l: 32.98672286269283, say: out}
+  # arms in, I = 1.2 kg m^2: omega = 27.5 rad/s, the same I omega
+  - in: {r: 0.4}
+    out: {i: 1.2, om: 27.488935718910692, f: 4.375, l: 32.98672286269283, say: in}
+  - in: {r: 0.7}
+    out: {i: 2.222222222222222, om: 14.844025288211775, l: 32.98672286269283, say: between}

@@ -1,0 +1,56 @@
+# M1, chapter 8, fig:rolling-a-vs-shape. A body that rolls from rest down a slope without slipping has the constant
+# acceleration a = g sin(theta)/(1 + I_cm/MR^2) (eq:rolling-acceleration). The reader sets the shape ratio
+# I_cm/MR^2 and the point runs along the curve, past the block, the four racers of the opening and the ring. The
+# readout gives the time and the speed at the end of the board of ex:ball-ring-race, 1.0 m at 10 degrees. At the
+# start value, the solid ball, the curve and the racers are the still picture figs/M1/m1-08-rolling-a-vs-shape.py.
+inputs:
+  - key: b
+    label:
+      en: "Shape ratio <var>I</var><sub>cm</sub>/<var>M</var><var>R</var><sup>2</sup>"
+      vi: "Tỉ số hình dạng <var>I</var><sub>cm</sub>/<var>M</var><var>R</var><sup>2</sup>"
+    min: 0
+    max: 1
+    step: 0.01
+    start: 0.4
+readout:
+  - key: frac
+    label:
+      en: "<var>a</var>/(<var>g</var> sin <var>θ</var>)"
+      vi: "<var>a</var>/(<var>g</var> sin <var>θ</var>)"
+    unit: ""
+    digits: 3
+  - key: a
+    label:
+      en: "Acceleration at 10°, <var>a</var>"
+      vi: "Gia tốc ở 10°, <var>a</var>"
+    unit: "m/s²"
+    digits: 2
+  - key: t
+    label:
+      en: "Time on the 1.0 m board"
+      vi: "Thời gian trên tấm ván 1,0 m"
+    unit: "s"
+    digits: 2
+say:
+  block:
+    en: "With I_cm/MR² = 0 nothing turns, and the body moves like a block that slides without friction: a = g sin θ = {a} m/s². It takes {t} s on the board and reaches {v} m/s."
+    vi: "Với I_cm/MR² = 0 không có gì quay, và vật chuyển động như một khối trượt không ma sát: a = g sin θ = {a} m/s². Nó đi hết tấm ván trong {t} s và đạt {v} m/s."
+  roll:
+    en: "With I_cm/MR² = {b}, a = g sin θ/(1 + {b}) = {frac} g sin θ = {a} m/s². The body takes {t} s on the board and reaches {v} m/s. The more of the mass is far from the axis, the slower the body rolls."
+    vi: "Với I_cm/MR² = {b}, a = g sin θ/(1 + {b}) = {frac} g sin θ = {a} m/s². Vật đi hết tấm ván trong {t} s và đạt {v} m/s. Khối lượng càng nằm xa trục, vật lăn càng chậm."
+  ring:
+    en: "With I_cm/MR² = 1 all the mass is at the rim, as in a thin ring, the slowest of all round bodies: a = ½ g sin θ = {a} m/s². It takes {t} s on the board and reaches {v} m/s."
+    vi: "Với I_cm/MR² = 1 toàn bộ khối lượng nằm ở vành, như một vành mỏng, vật tròn chậm nhất: a = ½ g sin θ = {a} m/s². Nó đi hết tấm ván trong {t} s và đạt {v} m/s."
+checks:
+  # ex:ball-ring-race: the solid ball, 1.22 m/s^2, 1.28 s and 1.56 m/s on the board of 1.0 m at 10 degrees
+  - in: {}
+    out: {frac: 0.7142857142857143, a: 1.216777587794705, t: 1.2820630892478102, v: 1.559985633135578, say: roll}
+  # the ring: 0.852 m/s^2, 1.53 s and 1.31 m/s
+  - in: {b: 1}
+    out: {frac: 0.5, a: 0.8517443114562934, t: 1.5323584832406167, v: 1.3051776212119892, say: ring}
+  # the block: g sin 10 degrees = 1.70 m/s^2, 1.08 s and 1.85 m/s
+  - in: {b: 0}
+    out: {frac: 1, a: 1.7034886229125867, t: 1.0835410747081726, v: 1.8457998932238493, say: block}
+  # a can of frozen soup, close to a solid cylinder, comes in after the ball
+  - in: {b: 0.5}
+    out: {frac: 0.6666666666666666, say: roll}
