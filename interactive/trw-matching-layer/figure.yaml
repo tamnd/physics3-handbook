@@ -1,0 +1,70 @@
+# M2, chapter 7, fig:trw-quarter-layer. A layer between a string of 1 g/m and a string of 81 g/m at 10 N
+# (Z1 = 0.1 kg/s, Z3 = 0.9 kg/s, ex:trw-layer and sims/M2/join), for a tone of 500 Hz. The reader sets the thickness
+# of the layer in its own wavelengths and the impedance Z2 of the layer. At the start values, a quarter wavelength and
+# Z2 = 0.3 kg/s = sqrt(Z1 Z3), the curve is the one of the still picture, figs/M2/m2-07-quarter-layer.py.
+inputs:
+  - key: d
+    label:
+      en: "Thickness of the layer, <var>d</var>/<var>λ</var><sub>2</sub>"
+      vi: "Độ dày của lớp, <var>d</var>/<var>λ</var><sub>2</sub>"
+    min: 0
+    max: 1
+    step: 0.01
+    start: 0.25
+  - key: z
+    label:
+      en: "Impedance of the layer, <var>Z</var><sub>2</sub> (kg/s)"
+      vi: "Trở kháng của lớp, <var>Z</var><sub>2</sub> (kg/s)"
+    min: 0.1
+    max: 0.9
+    step: 0.01
+    start: 0.3
+readout:
+  - key: Rabs
+    label: "|ℛ|"
+    unit: ""
+    digits: 3
+  - key: Rsq
+    label:
+      en: "energy that comes back"
+      vi: "phần năng lượng quay lại"
+    unit: ""
+    digits: 3
+  - key: dmm
+    label: "<var>d</var>"
+    unit: "mm"
+    digits: 1
+say:
+  none:
+    en: "With no layer the reflection is {Rabs}, and {Rsq} of the energy comes back."
+    vi: "Khi không có lớp, độ phản xạ là {Rabs}, và {Rsq} năng lượng quay lại."
+  same:
+    en: "The layer has the same impedance as one of the strings, so it does not change the reflection. The reflection is {Rabs}, as with no layer."
+    vi: "Lớp có cùng trở kháng với một trong hai sợi dây, nên nó không làm thay đổi sự phản xạ. Độ phản xạ là {Rabs}, như khi không có lớp."
+  half:
+    en: "The reflection is {Rabs}, as with no layer. A trip across the layer and back takes a whole number of periods, so the echoes do not cancel."
+    vi: "Độ phản xạ là {Rabs}, như khi không có lớp. Một lượt đi qua lớp và quay lại mất một số nguyên chu kì, nên các tiếng vọng không triệt tiêu nhau."
+  match:
+    en: "The echoes cancel, and no wave comes back. The layer is an odd number of quarter wavelengths thick, {dmm} mm at 500 Hz."
+    vi: "Các tiếng vọng triệt tiêu nhau, và không có sóng nào quay lại. Lớp dày một số lẻ lần một phần tư bước sóng, {dmm} mm ở 500 Hz."
+  part:
+    en: "The echoes cancel only in part. The reflection is {Rabs}, and {Rsq} of the energy comes back."
+    vi: "Các tiếng vọng chỉ triệt tiêu nhau một phần. Độ phản xạ là {Rabs}, và {Rsq} năng lượng quay lại."
+# ex:trw-layer: Z2 = sqrt(0.100 x 0.900) = 0.300 kg/s, lambda2 = 66.7 mm, d = lambda2/4 = 16.7 mm; with no layer
+# R = -0.80 and 0.64 of the energy comes back. sims/M2/join: 0.8 with no layer and with a half-wave layer, about 0 with
+# the quarter-wave layer.
+checks:
+  - in: {d: 0.25, z: 0.3}
+    out: {Rabs: 0, Rsq: 0, dmm: 16.666666666666668, lam: 66.66666666666667, say: match}
+  - in: {d: 0, z: 0.3}
+    out: {Rabs: 0.8, Rsq: 0.64, say: none}
+  - in: {d: 0.5, z: 0.3}
+    out: {Rabs: 0.8, say: half}
+  - in: {d: 0.75, z: 0.3}
+    out: {Rabs: 0, say: match}
+  - in: {d: 0.25, z: 0.5}
+    out: {Rabs: 0.47058823529411764, say: part}
+  - in: {d: 0.4, z: 0.1}
+    out: {Rabs: 0.8, say: same}
+  - in: {d: 0.4, z: 0.9}
+    out: {Rabs: 0.8, say: same}

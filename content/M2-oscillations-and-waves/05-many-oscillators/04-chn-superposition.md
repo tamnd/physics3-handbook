@@ -60,7 +60,7 @@ Each $E_n$ is the energy of one oscillator, so it stays constant. The blocks pas
 
 ## A pluck
 
-Pull block 5 of a chain of 20 masses aside, with the other blocks on two straight lines to the walls, and let go. This is the plucked string of @sec:stw-pluck-point, made of beads. The program `chain` finds the energy of each mode with @eq:chn-coefficients and @eq:chn-mode-energy. Mode 1 has \qty{51.8}{\%} of the energy, and mode 2 has \qty{28.0}{\%}. The four largest shares, of the modes 1, 2, 3 and 6, add up to \qty{90}{\%}, but 99 per cent needs the 14 largest. @fig:chn-pluck-energy shows the shares.
+Pull block 5 of a chain of 20 masses aside, with the other blocks on two straight lines to the walls, and let go. This is the plucked string of @sec:stw-pluck-point, made of beads. The program `chain` finds the energy of each mode with @eq:chn-coefficients and @eq:chn-mode-energy. Mode 1 has \qty{51.8}{\%} of the energy, and mode 2 has \qty{28.0}{\%}. The four largest shares, of the modes 1, 2, 3 and 6, add up to \qty{90.6}{\%}, but 99 per cent needs the 14 largest. @fig:chn-pluck-energy shows the shares.
 
 ::: figure fig:chn-pluck-energy {fig=m2-05-pluck-energy width=0.9}
 The share of the energy in each of the 20 modes of a chain of 20 masses plucked at block 5, from the program `chain`, on a logarithmic scale. Mode 1 has more than half. Modes 4, 8, 13 and 17 have little, because block 5 lies near one of their zeros.

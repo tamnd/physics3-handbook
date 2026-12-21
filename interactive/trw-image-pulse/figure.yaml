@@ -1,0 +1,66 @@
+# M2, chapter 7, fig:trw-fixed-end (and fig:trw-free-end). A pulse of height h at the end of a string, and the image
+# pulse beyond the end that explains the reflection: upside down at a fixed end, upright at a free end (a ring on a
+# smooth pole). The reader sets the time and the kind of end. At the start values, a fixed end at t = -0.15, the live
+# string is the middle row of the still picture, figs/M2/m2-07-fixed-end.py, and the grey strings are its other rows.
+inputs:
+  - key: t
+    label:
+      en: "Time, <var>t</var>"
+      vi: "Thời gian, <var>t</var>"
+    min: -2.4
+    max: 2.4
+    step: 0.05
+    start: -0.15
+  - key: end
+    label:
+      en: "The end: 1 fixed, 2 free"
+      vi: "Đầu dây: 1 cố định, 2 tự do"
+    min: 1
+    max: 2
+    step: 1
+    start: 1
+readout:
+  - key: yend
+    label:
+      en: "height of the end, <var>y</var>/<var>h</var>"
+      vi: "độ cao của đầu dây, <var>y</var>/<var>h</var>"
+    unit: ""
+    digits: 2
+  - key: peak
+    label:
+      en: "point farthest from rest, <var>y</var>/<var>h</var>"
+      vi: "điểm xa vị trí cân bằng nhất, <var>y</var>/<var>h</var>"
+    unit: ""
+    digits: 2
+say:
+  fixed-before:
+    en: "The pulse moves toward the wall. Beyond the wall, an upside-down image moves toward it from the other side."
+    vi: "Xung chuyển động về phía bức tường. Ở phía bên kia bức tường, một ảnh lộn ngược chuyển động về phía nó."
+  fixed-meet:
+    en: "The pulse and its image reach the wall together and cancel there, so the end of the string stays at rest."
+    vi: "Xung và ảnh của nó tới bức tường cùng lúc và triệt tiêu nhau ở đó, nên đầu dây đứng yên."
+  fixed-after:
+    en: "The image has come out. The string carries a pulse upside down, with the full height, that moves to the left."
+    vi: "Ảnh đã đi ra. Sợi dây mang một xung lộn ngược, với độ cao đầy đủ, chuyển động sang trái."
+  free-before:
+    en: "The pulse moves toward the ring. Beyond the ring, an upright image moves toward it from the other side."
+    vi: "Xung chuyển động về phía vòng. Ở phía bên kia vòng, một ảnh không lộn ngược chuyển động về phía nó."
+  free-meet:
+    en: "The pulse and its image add at the ring, and the ring rises to {yend} times the height of the pulse."
+    vi: "Xung và ảnh của nó cộng lại tại vòng, và vòng lên tới {yend} lần độ cao của xung."
+  free-after:
+    en: "The image has come out. The string carries the pulse upright, with the full height, and it moves to the left."
+    vi: "Ảnh đã đi ra. Sợi dây mang xung không lộn ngược, với độ cao đầy đủ, chuyển động sang trái."
+# The text: sims/M2/string finds the height 2.000000 at a free end, and -1.000000 for the pulse that comes back from a
+# fixed end. A fixed end stays at 0 at every time.
+checks:
+  - in: {t: -0.15, end: 1}
+    out: {yend: 0, say: fixed-meet}
+  - in: {t: 1.4, end: 1}
+    out: {yend: 0, peak: -1, say: fixed-after}
+  - in: {t: -1.4, end: 1}
+    out: {peak: 1, say: fixed-before}
+  - in: {t: 0, end: 2}
+    out: {yend: 2, peak: 2, say: free-meet}
+  - in: {t: 1.4, end: 2}
+    out: {peak: 1, say: free-after}

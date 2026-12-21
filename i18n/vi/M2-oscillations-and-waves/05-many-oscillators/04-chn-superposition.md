@@ -1,7 +1,7 @@
 ---
 title: Mọi chuyển động là tổng các mode
 source: content/M2-oscillations-and-waves/05-many-oscillators/04-chn-superposition.md
-source_hash: "999c4bac"
+source_hash: "b8b82e49"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -64,7 +64,7 @@ Mỗi $E_n$ là năng lượng của một dao động tử, nên nó không đ�
 
 ## Một cú gảy
 
-Kéo vật 5 của một chuỗi 20 vật nặng lệch sang bên, với các vật khác nằm trên hai đường thẳng nối đến hai bức tường, rồi thả ra. Đây là sợi dây bị gảy của @sec:stw-pluck-point, được làm từ các hạt. Chương trình `chain` tìm năng lượng của mỗi mode bằng @eq:chn-coefficients và @eq:chn-mode-energy. Mode 1 có \qty{51.8}{\%} năng lượng, và mode 2 có \qty{28.0}{\%}. Bốn phần lớn nhất, của các mode 1, 2, 3 và 6, cộng lại được \qty{90}{\%}, nhưng để đạt 99 phần trăm cần 14 phần lớn nhất. @fig:chn-pluck-energy cho thấy các phần năng lượng.
+Kéo vật 5 của một chuỗi 20 vật nặng lệch sang bên, với các vật khác nằm trên hai đường thẳng nối đến hai bức tường, rồi thả ra. Đây là sợi dây bị gảy của @sec:stw-pluck-point, được làm từ các hạt. Chương trình `chain` tìm năng lượng của mỗi mode bằng @eq:chn-coefficients và @eq:chn-mode-energy. Mode 1 có \qty{51.8}{\%} năng lượng, và mode 2 có \qty{28.0}{\%}. Bốn phần lớn nhất, của các mode 1, 2, 3 và 6, cộng lại được \qty{90.6}{\%}, nhưng để đạt 99 phần trăm cần 14 phần lớn nhất. @fig:chn-pluck-energy cho thấy các phần năng lượng.
 
 ::: figure fig:chn-pluck-energy {fig=m2-05-pluck-energy width=0.9}
 Phần năng lượng trong mỗi mode của 20 mode của một chuỗi 20 vật nặng bị gảy tại vật 5, từ chương trình `chain`, theo thang logarit. Mode 1 có hơn một nửa. Các mode 4, 8, 13 và 17 có rất ít, vì vật 5 nằm gần một trong các điểm không của chúng.

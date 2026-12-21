@@ -1,0 +1,62 @@
+# M2, chapter 6, fig:weq-characteristics. The lines x - vt = const and x + vt = const in the plane of x and t, for
+# v = 1 m/s. (a) The point (x0, t0) and the interval of the start that it depends on, from x0 - vt0 to x0 + vt0.
+# (b) The piece of the string of half-length 0.3 m near x1 and the wedge that it reaches. The reader moves the point
+# and the piece; the dot of (a) is drawn in (b) too, so the reader sees that the point is in the wedge exactly when
+# the piece meets the interval. At the start values, x0 = 0.3 m, t0 = 1.5 s and x1 = -0.5 m, the picture is
+# figs/M2/m2-06-characteristics.py.
+inputs:
+  - key: x0
+    label:
+      en: "Place of the point, <var>x</var><sub>0</sub> (m)"
+      vi: "Vị trí của điểm, <var>x</var><sub>0</sub> (m)"
+    min: -2
+    max: 2
+    step: 0.1
+    start: 0.3
+  - key: t0
+    label:
+      en: "Time of the point, <var>t</var><sub>0</sub> (s)"
+      vi: "Thời điểm của điểm, <var>t</var><sub>0</sub> (s)"
+    min: 0.1
+    max: 2
+    step: 0.1
+    start: 1.5
+  - key: x1
+    label:
+      en: "Place of the piece, <var>x</var><sub>1</sub> (m)"
+      vi: "Vị trí của đoạn dây, <var>x</var><sub>1</sub> (m)"
+    min: -2.5
+    max: 2.5
+    step: 0.1
+    start: -0.5
+readout:
+  - key: lo
+    label: "<var>x</var><sub>0</sub> − <var>vt</var><sub>0</sub>"
+    unit: "m"
+    digits: 1
+  - key: hi
+    label: "<var>x</var><sub>0</sub> + <var>vt</var><sub>0</sub>"
+    unit: "m"
+    digits: 1
+  - key: reach
+    label:
+      en: "the piece first reaches <var>x</var><sub>0</sub> at <var>t</var>"
+      vi: "đoạn dây tới <var>x</var><sub>0</sub> lần đầu tại <var>t</var>"
+    unit: "s"
+    digits: 1
+say:
+  inside:
+    en: "The piece meets the interval of (a), and the point of (a) is inside the wedge of (b). What happens to the piece at the start reaches the point by its time."
+    vi: "Đoạn dây chạm khoảng của (a), và điểm của (a) nằm trong hình nêm của (b). Điều xảy ra với đoạn dây lúc đầu tới được điểm đó trước thời điểm của nó."
+  outside:
+    en: "The piece is outside the interval of (a), and the point of (a) is outside the wedge of (b). Nothing that happens to the piece at the start can change the string at that point and time."
+    vi: "Đoạn dây nằm ngoài khoảng của (a), và điểm của (a) nằm ngoài hình nêm của (b). Không điều gì xảy ra với đoạn dây lúc đầu có thể làm thay đổi dây tại điểm và thời điểm đó."
+checks:
+  - in: {x0: 0.3, t0: 1.5, x1: -0.5}
+    out: {lo: -1.2, hi: 1.8, reach: 0.5, say: inside}
+  - in: {x0: -2, t0: 0.1, x1: 2.5}
+    out: {lo: -2.1, hi: -1.9, reach: 4.2, say: outside}
+  - in: {x0: 1, t0: 1, x1: 2.3}
+    out: {reach: 1, say: inside}
+  - in: {x0: 0, t0: 2, x1: 0}
+    out: {lo: -2, hi: 2, reach: 0, say: inside}
