@@ -5,7 +5,7 @@ title: Notes
 ## History
 
 ::: note {for=history}
-On 21 July 1820 Hans Christian Oersted printed a short Latin pamphlet in Copenhagen [@oersted1820]. A wire with a current, held over a compass needle, turned the needle. The turn changed sense when he reversed the current or put the wire under the needle, and plates of glass, wood, metal or stone between them did not stop it. This was the first link between electricity and magnetism. Within weeks André-Marie Ampère in Paris showed that two wires with currents push or pull each other, with no magnet at all.
+On 21 July 1820 Hans Christian Oersted printed a short Latin pamphlet in Copenhagen [@oersted1820]. A wire with a current, held over a compass needle, turned the needle (@fig:mag-opening). This was the first link between electricity and magnetism. Within weeks André-Marie Ampère in Paris showed that two wires with currents push or pull each other, with no magnet at all.
 :::
 
 The force on a moving charge came much later, after the work of Maxwell. Oliver Heaviside found the magnetic part $q\mathbf{v}\times\mathbf{B}$ in 1889, and Hendrik Lorentz used the whole force $q(\mathbf{E} + \mathbf{v}\times\mathbf{B})$ in his theory of the electron in the 1890s. So it carries his name. In 1897 J. J. Thomson sent cathode rays through crossed electric and magnetic fields [@thomson1897]. He balanced the two deflections to find the speed of the rays, as in a velocity selector, and then found the ratio of their mass to their charge. Chapter 2 uses his tables.

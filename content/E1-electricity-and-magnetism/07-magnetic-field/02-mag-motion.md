@@ -2,11 +2,11 @@
 title: Charges in a magnetic field
 ---
 
-A magnetic field never changes the speed of a charge (@der:mag-no-work). It only turns the velocity. In a uniform field this turning is the same at each point of the path, and the path is a circle or a spiral. This section finds the size of the circle and the time to go round it, and then uses them in four machines: the velocity selector, the mass spectrometer, the cyclotron, and the trap of the Earth that makes the aurora.
+A magnetic field never changes the speed of a charge (@der:mag-no-work). It only turns the velocity. In a uniform field this turning is the same at each point of the path, and the path is a circle or a spiral. This section finds the size of the circle and the time to go round it. Then it uses them in four machines: the velocity selector, the mass spectrometer, the cyclotron, and the trap of the Earth that makes the aurora.
 
 ## Circles
 
-A charge $q$ of mass $m$ moves with the speed $v$ at a right angle to a uniform field $\mathbf{B}$. The force $q\mathbf{v}\times\mathbf{B}$ has the constant size $|q|vB$, and it is always at a right angle to the velocity. The speed does not change, so the velocity stays in the plane at a right angle to $\mathbf{B}$, and the force too. A force of constant size that is always at a right angle to the velocity, in a plane, is the force of uniform circular motion (M1, Chapter 2). The charge moves on a circle (@fig:mag-circle). The magnetic force gives the centripetal force:
+A charge $q$ of mass $m$ moves with the speed $v$ at a right angle to a uniform field $\mathbf{B}$. The force $q\mathbf{v}\times\mathbf{B}$ has the constant size $|q|vB$, and it is always at a right angle to the velocity. The force has no part along $\mathbf{B}$, so the velocity stays in the plane at a right angle to $\mathbf{B}$, and the force too. A force of constant size that is always at a right angle to the velocity, in a plane, is the force of uniform circular motion (M1, Chapter 2). The charge moves on a circle (@fig:mag-circle). The magnetic force gives the centripetal force:
 $$ |q|vB = \frac{mv^2}{r} . $$
 Solve for the radius:
 $$ r = \frac{mv}{|q|B} = \frac{p}{|q|B} , $$ {#eq:mag-radius}
@@ -18,12 +18,12 @@ A positive charge in a uniform field into the page moves on a circle of radius $
 
 The time for one turn is the length of the circle over the speed, $T = 2\pi r/v$. With @eq:mag-radius the speed cancels:
 $$ T = \frac{2\pi m}{|q|B} . $$ {#eq:mag-period}
-This is the result that makes the cyclotron work. A fast charge moves on a larger circle, and its path is longer in the same proportion, so all charges with the same $q/m$ take the same time to go round, at every speed (@fig:mag-radius-speed).
+This is the result that makes the cyclotron work. A fast charge moves on a larger circle, and its path is longer in the same proportion. So all charges with the same $q/m$ take the same time to go round, at every speed small compared with the speed of light (@fig:mag-radius-speed).
 
 ::: definition def:mag-cyclotron-frequency (Cyclotron frequency)
 The **cyclotron frequency** of a charge $q$ of mass $m$ in a uniform field $B$ is the number of turns per second, $f_\mathrm{c} = 1/T$. In angular form,
 $$ \omega_\mathrm{c} = 2\pi f_\mathrm{c} = \frac{|q|B}{m} . $$ {#eq:mag-cyclotron}
-It does not depend on the speed or on the radius.
+It does not depend on the speed or on the radius, as long as the speed is small compared with the speed of light.
 :::
 
 ::: figure fig:mag-radius-speed {fig=e1-07-radius-speed width=0.75}
@@ -74,7 +74,7 @@ So a charged particle in a magnetic field can move freely along the field lines,
 ::: example ex:mag-aurora-helix (An electron of the aurora)
 An electron of kinetic energy $K = \qty{5.0}{keV}$ moves at the angle $\alpha = 45^\circ$ to the field $B = \qty{50}{\mu T}$ high above the polar regions. Find the radius and the pitch of its helix.
 
-The speed is $v = \sqrt{2K/m_\mathrm{e}} = \qty{4.19e7}{m/s}$, and the two parts of the velocity are equal: $v_\perp = v\sin\alpha = \qty{2.97e7}{m/s}$ and $v_\parallel = v\cos\alpha = \qty{2.97e7}{m/s}$. Then
+The kinetic energy is about one percent of the rest energy $m_\mathrm{e}c^2 = \qty{511}{keV}$, so the formulas without relativity hold to better than one percent. The speed is $v = \sqrt{2K/m_\mathrm{e}} = \qty{4.194e7}{m/s}$, and the two parts of the velocity are equal: $v_\perp = v\sin\alpha = \qty{2.97e7}{m/s}$ and $v_\parallel = v\cos\alpha = \qty{2.97e7}{m/s}$. Then
 $$ r = \frac{m_\mathrm{e}v_\perp}{eB} = \qty{3.37}{m} , \qquad d = \frac{2\pi m_\mathrm{e}v_\parallel}{eB} = \qty{21.2}{m} . $$
 The electron turns on a circle a few metres across, and it goes round about 1.4 million times each second. Its circle is tiny compared with the hundreds of kilometres that it moves along the field line. So the electron follows its field line down into the air, and the rays of an aurora lie along the field lines.
 :::
@@ -83,7 +83,7 @@ The electron turns on a circle a few metres across, and it goes round about 1.4 
 
 The field of the Earth is not uniform: its lines come together near the poles, where the field is stronger. A charge that spirals into a region where the lines come together meets a field that is slightly tilted toward the axis of its helix. The force $q\mathbf{v}\times\mathbf{B}$ then has a small part that points back, toward the weaker field. It slows the motion along the line. If the field grows enough, the charge stops moving along the line and turns back, like a ball that rolls up a slope. The place where the field is strong acts as a mirror. Between two such mirrors a charge bounces to and fro, and it is caught in a [magnetic bottle]{.idx}.
 
-The field of the Earth is a bottle of this kind, with a mirror near each pole. Charged particles from the Sun and from cosmic rays are caught in it, and they spiral along the field lines and bounce from hemisphere to hemisphere in a time of the order of a second (@fig:mag-dipole-trap). The first American satellite, Explorer 1, found these trapped particles in 1958, and the two regions where they are dense are the [Van Allen belts]{.idx}. Particles that reach their mirror point low enough, about $\qty{100}{km}$ above the ground, hit atoms of the air and lose their energy. The oxygen and the nitrogen of the air then send out light: green and red from oxygen, blue and violet from nitrogen. This is the [aurora]{.idx}. It is seen in a ring round each magnetic pole, where the field lines come down into the air. Volume E8 computes the mirror force and the bounce in detail.
+The field of the Earth is a bottle of this kind, with a mirror near each pole. Charged particles from the Sun and from cosmic rays are caught in it. They spiral along the field lines and bounce from hemisphere to hemisphere in a time of the order of a second (@fig:mag-dipole-trap). The first American satellite, Explorer 1, found these trapped particles in 1958, and the two regions where they are dense are the [Van Allen belts]{.idx}. Particles that reach their mirror point low enough, about $\qty{100}{km}$ above the ground, hit atoms of the air and lose their energy. The oxygen and the nitrogen of the air then send out light: green and red from oxygen, blue and violet from nitrogen. This is the [aurora]{.idx}. It is seen in a ring round each magnetic pole, where the field lines come down into the air. Volume E8 computes the mirror force and the bounce in detail.
 
 ::: figure fig:mag-dipole-trap {fig=e1-07-dipole-trap width=0.9}
 A proton caught in the field of a dipole like the Earth, computed and drawn in the plane of a field line (not to scale). The field lines are in the accent colour. The proton spirals along a line, comes to a mirror point where the lines come close together, and goes back. Particles that mirror low enough enter the air and make the aurora near the poles.
@@ -103,7 +103,7 @@ A **velocity selector** is a region of uniform electric and magnetic fields at r
 A velocity selector. Between two plates the field $\mathbf{E}$ points to the bottom of the page, and the field $\mathbf{B}$ points into the page. On a positive charge the forces $q\mathbf{E}$ and $q\mathbf{v}\times\mathbf{B}$ point opposite ways. They cancel for $v = E/B$, and the charge goes straight to the slit. Faster charges bend up, slower charges bend down.
 :::
 
-This is the second field that [Thomson]{.idx key="Thomson, J. J."} used to find the speed of his cathode rays, which gave @eq:efl-thomson. A charge in crossed fields with a speed other than $E/B$ does not go straight. Start a positive charge at rest. The electric field speeds it up, the magnetic field turns it, and it comes to rest again a little way along. Its path is a cycloid, the curve of a point on the edge of a rolling wheel, and on average it moves at the speed $E/B$ along $\mathbf{E}\times\mathbf{B}$, at a right angle to both fields (@fig:mag-crossed-fields). A negative charge drifts the same way. This drift moves the plasma in the field of the Earth and in fusion machines. @exr:mag-boris computes it.
+This is the second field that [Thomson]{.idx key="Thomson, J. J."} used to find the speed of his cathode rays, which gave @eq:efl-thomson. A charge in crossed fields with a speed other than $E/B$ does not go straight. Start a positive charge at rest. The electric field speeds it up, the magnetic field turns it, and it comes to rest again a little way along. Its path is a cycloid, the curve of a point on the edge of a rolling wheel. On average it moves at the speed $E/B$ along $\mathbf{E}\times\mathbf{B}$, at a right angle to both fields (@fig:mag-crossed-fields). A negative charge drifts the same way. This drift moves the plasma in the field of the Earth and in fusion machines. @exr:mag-boris computes it.
 
 ::: figure fig:mag-crossed-fields {fig=e1-07-crossed-fields width=0.9}
 Paths in crossed fields, computed: $\mathbf{E}$ toward the top of the page, $\mathbf{B}$ out of the page. A positive charge and a negative charge start at rest at the black dots. Each moves on a cycloid. Both drift to the right, along $\mathbf{E}\times\mathbf{B}$, with the mean speed $E/B$. Here the negative charge has a smaller mass, so its arches are smaller.
@@ -135,7 +135,7 @@ $$ m_1 = \frac{eBs_1}{2v} = \qty{3.32e-26}{kg} , \qquad m_2 = \frac{eBs_2}{2v} =
 In atomic mass units, $m_1/m_\mathrm{u} = \qty{20.0}{}$ and $m_2/m_\mathrm{u} = \qty{22.0}{}$. These are neon-20 and neon-22: the same element with two masses, two isotopes. The lines are $\qty{8.3}{mm}$ apart.
 :::
 
-In 1913 Thomson, with an earlier form of the instrument, found that neon has atoms of two masses, near 20 and 22 atomic mass units. These were the first isotopes found for an element that is not radioactive. Modern spectrometers find the mass of a molecule to a few parts in a million. They find drugs in blood, date rocks, and measure the ratio of the isotopes of carbon and oxygen in ice from Antarctica, which gives the temperature of the past.
+In 1913 Thomson, with an earlier form of the instrument, found that neon has atoms of two masses, near 20 and 22 atomic mass units. These were the first isotopes found for an element that is not radioactive. Modern spectrometers find the mass of a molecule to a few parts in a million. They find drugs in blood, date rocks, and measure the ratio of the isotopes of hydrogen and oxygen in ice from Antarctica, which gives the temperature of the past.
 
 ## The cyclotron
 

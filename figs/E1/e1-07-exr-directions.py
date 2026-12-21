@@ -18,11 +18,11 @@ def frame(c):
     c.view(-1.0, 1.0, -1.0, 1.0)
 
 
-@figure("e1-07-exr-directions", size=(FULL, 1.75), panels=4, share=True, alt=ALT)
+@figure("e1-07-exr-directions", size=(FULL * 0.93, 1.65), panels=4, share=True, alt=ALT)
 def directions(a, b, c, d):
     for k in (a, b, c, d):
         frame(k)
-    skip = lambda x, y: abs(x) < 0.3 and abs(y) < 0.75
+    skip = lambda x, y: (abs(x) < 0.3 and abs(y) < 0.75) or (abs(x - 0.4) < 0.1 and abs(y - 0.4) < 0.1)
     crosses(a, -0.8, 0.8, -0.8, 0.8, step=0.4, size=0.05, skip=skip)
     charge(a, (0, -0.2), 1)
     a.arrow((0, -0.03), (0, 0.6), color="ink", width=style.VECTOR, label=r"\mathbf{v}", pos="right")

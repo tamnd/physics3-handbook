@@ -1,7 +1,7 @@
 ---
 title: Từ trường và lực Lorentz
 source: content/E1-electricity-and-magnetism/07-magnetic-field/01-mag-field.md
-source_hash: "d193092c"
+source_hash: "56fc9bc9"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,18 +18,22 @@ Một kim la bàn là một nam châm nhỏ quay được. Ở gần một nam c
 (a) Mạt sắt trên một tấm bìa đặt phía trên một thanh nam châm xếp thành những đường cong ngắn, ở đây được vẽ bằng những nét ngắn. (b) Các đường sức từ của cùng nam châm đó, được tính toán. Ở bên ngoài nam châm, chúng đi ra từ cực bắc N và đi vào cực nam S. Ở bên trong, chúng đi tiếp từ S trở về N, nên mỗi đường là một vòng kín. Các đường nằm sít nhau ở gần các cực, nơi từ trường mạnh. Các kim la bàn nhỏ cho biết hướng của $\mathbf{B}$ tại bốn điểm.
 :::
 
-Các đường sức của $\mathbf{B}$ tuân theo cùng những quy tắc như các đường sức của $\mathbf{E}$: tại mỗi điểm, trường tiếp tuyến với đường sức, và các đường nằm sít nhau ở chỗ trường mạnh. Nhưng một đường sức của $\mathbf{E}$ bắt đầu trên một điện tích dương và kết thúc trên một điện tích âm, còn một đường sức của $\mathbf{B}$ không có điểm đầu và không có điểm cuối. Ở bên ngoài nam châm, nó đi từ N tới S, và ở bên trong nam châm, nó đi tiếp từ S tới N và khép kín. Vì không có cực riêng lẻ, không có chỗ nào để một đường sức kết thúc.
+Các đường sức của $\mathbf{B}$ tuân theo cùng những quy tắc như các đường sức của $\mathbf{E}$: tại mỗi điểm, trường tiếp tuyến với đường sức, và các đường nằm sít nhau ở chỗ trường mạnh. Nhưng một đường sức của $\mathbf{E}$ bắt đầu trên một điện tích dương và kết thúc trên một điện tích âm, còn một đường sức của $\mathbf{B}$ không có điểm đầu và không có điểm cuối. Vì không có cực riêng lẻ, không có chỗ nào để một đường sức kết thúc.
 
-[Thí nghiệm của Oersted]{.idx key="thí nghiệm Oersted"} cho thấy một dòng điện cũng tạo ra từ trường. Cái kim trong @fig:mag-opening quay, nên sợi dây tạo ra một từ trường tại chỗ cái kim. Chương 8 tính từ trường của các dòng điện. Ở đó ta sẽ thấy rằng từ trường của một thanh nam châm cũng thuộc cùng loại đó: các nguyên tử của nó chứa những dòng điện nhỏ của các electron, và cái kim cảm nhận tổng của chúng. Trong chương này, ta coi từ trường là đã cho, do nam châm hoặc dòng điện tạo ra, và hỏi nó làm gì.
+[Thí nghiệm của Oersted]{.idx key="thí nghiệm Oersted"} cho thấy một dòng điện cũng tạo ra từ trường. Cái kim trong @fig:mag-opening quay, nên sợi dây tạo ra một từ trường tại chỗ cái kim. Chương 8 tính từ trường của các dòng điện. Chương 9 cho thấy rằng từ trường của một thanh nam châm cũng thuộc cùng loại đó: các nguyên tử của nó chứa những dòng điện nhỏ của các electron, và cái kim cảm nhận tổng của chúng. Trong chương này, ta coi từ trường là đã cho, do nam châm hoặc dòng điện tạo ra, và hỏi nó làm gì.
 
 ## Lực tác dụng lên một điện tích chuyển động
 
-Điện trường được định nghĩa bằng lực tác dụng lên một điện tích thử đứng yên. Một điện tích đứng yên trong từ trường không chịu lực nào cả. Đặt một quả bóng bay nhiễm điện vào giữa hai cực của một nam châm mạnh: không có gì xảy ra. Nhưng một điện tích chuyển động qua từ trường thì có chịu một lực. Chùm electron trong một [ống tia âm cực]{.idx} bị uốn cong khi có một nam châm đến gần. Các thí nghiệm với chùm hạt mang điện cho bốn sự kiện về lực này.
+Điện trường được định nghĩa bằng lực tác dụng lên một điện tích thử đứng yên. Một điện tích đứng yên trong từ trường không chịu lực từ nào. Đặt một quả bóng bay nhiễm điện vào giữa hai cực của một nam châm mạnh: từ trường không đẩy nó. Nó bị hút nhẹ về phía các cực, như về phía một bức tường, nhưng bởi một lực điện. Nhưng một điện tích chuyển động qua từ trường thì có chịu một lực. Chùm electron trong một [ống tia âm cực]{.idx} bị uốn cong khi có một nam châm đến gần. Các thí nghiệm với chùm hạt mang điện cho bốn sự kiện về lực này.
 
 1. Độ lớn của nó tỉ lệ với điện tích $q$ và với tốc độ $v$. Một điện tích đứng yên không chịu lực từ.
 2. Nó bằng không khi điện tích chuyển động dọc theo từ trường, cùng chiều với $\mathbf{B}$ hoặc ngược chiều với nó.
-3. Khi vận tốc hợp với từ trường một góc $\theta$, độ lớn của lực tỉ lệ với $\sin\theta$. Lực lớn nhất khi điện tích chuyển động vuông góc với từ trường.
+3. Khi vận tốc hợp với từ trường một góc $\theta$, độ lớn của lực tỉ lệ với $\sin\theta$ (@fig:mag-force-angle). Lực lớn nhất khi điện tích chuyển động vuông góc với từ trường.
 4. Hướng của nó vuông góc với vận tốc và vuông góc với từ trường. Nó đổi chiều khi điện tích đổi dấu.
+
+::: figure fig:mag-force-angle {fig=e1-07-force-angle width=0.9}
+Độ lớn của lực từ với cùng một tốc độ và bảy hướng. (a) Một điện tích dương trong một từ trường đều $\mathbf{B}$ hướng sang phải, với các vận tốc có cùng độ lớn, hợp với $\mathbf{B}$ các góc $\theta$ từ $0^\circ$ đến $180^\circ$, mỗi bước $30^\circ$. Vòng tròn có dấu chữ thập ở đầu mỗi vận tốc biểu diễn lực tác dụng lên điện tích, hướng vào trong trang giấy, và kích thước của vòng tròn cho biết độ lớn của lực. (b) $F/(|q|vB) = \sin\theta$, với bảy hướng của (a) là các chấm. Lực bằng không khi vận tốc cùng chiều hoặc ngược chiều với $\mathbf{B}$, và lớn nhất khi vận tốc vuông góc với $\mathbf{B}$.
+:::
 
 Một tích của hai vectơ có tất cả các tính chất này là tích có hướng (math3:A1, Chương 1). Độ lớn của nó là $vB\sin\theta$, nó vuông góc với cả hai thừa số, và nó bằng không với hai vectơ song song. Vậy lực bằng $q$ nhân với tích có hướng của $\mathbf{v}$ và $\mathbf{B}$, và điều này cho định nghĩa của $\mathbf{B}$.
 
@@ -41,7 +45,7 @@ $$ F = |q|\,vB\sin\theta , $$ {#eq:mag-force-size}
 trong đó $\theta$ là góc giữa $\mathbf{v}$ và $\mathbf{B}$.
 :::
 
-Để đo $\mathbf{B}$ tại một điểm, cho một điện tích thử đi qua điểm đó theo hai hướng. Hướng mà lực bằng không là đường thẳng chứa $\mathbf{B}$. Một điện tích chuyển động vuông góc với đường thẳng đó chịu lực lớn nhất, $F = |q|vB$, và lực này cho $B$. Sau đó dấu của lực tác dụng lên một điện tích dương xác định $\mathbf{B}$ hướng theo chiều nào trên đường thẳng đó. Hướng này trùng với hướng của đầu bắc của một kim la bàn.
+Để đo $\mathbf{B}$ tại một điểm, cho các điện tích thử đi qua điểm đó theo nhiều hướng. Hướng mà lực bằng không là đường thẳng chứa $\mathbf{B}$. Một điện tích chuyển động vuông góc với đường thẳng đó chịu lực lớn nhất, $F = |q|vB$, và lực này cho $B$. Sau đó dấu của lực tác dụng lên một điện tích dương xác định $\mathbf{B}$ hướng theo chiều nào trên đường thẳng đó. Hướng này trùng với hướng của đầu bắc của một kim la bàn.
 
 Hướng của $\mathbf{v}\times\mathbf{B}$ được cho bởi [quy tắc bàn tay phải]{.idx} (@fig:mag-right-hand), như với mômen lực $\mathbf{r}\times\mathbf{F}$ trong @fig:torque-cross-product. Duỗi các ngón tay của bàn tay phải theo $\mathbf{v}$, rồi gập chúng về phía $\mathbf{B}$ qua góc nhỏ hơn. Khi đó ngón cái chỉ theo $\mathbf{v}\times\mathbf{B}$. Đó là hướng của lực tác dụng lên một điện tích dương. Với một điện tích âm, lực hướng theo chiều ngược lại (@fig:mag-force-signs). Theo các thành phần, với $\mathbf{v} = (v_x, v_y, v_z)$ và $\mathbf{B} = (B_x, B_y, B_z)$,
 $$ \mathbf{v}\times\mathbf{B} = (v_yB_z - v_zB_y,\ v_zB_x - v_xB_z,\ v_xB_y - v_yB_x) . $$
@@ -63,7 +67,7 @@ Dạng thứ hai dùng ampe, $\qty{1}{A} = \qty{1}{C/s}$ (Chương 6). Một đi
 Một tesla là một từ trường mạnh. [Từ trường của Trái Đất]{.idx key="từ trường!của Trái Đất"} ở bề mặt của nó nằm giữa $\qty{25}{\mu T}$ và $\qty{65}{\mu T}$, tuỳ theo nơi. Một nam châm dán tủ lạnh có vài militesla ở bề mặt của nó, và một [nam châm neodymi]{.idx} nhỏ có khoảng $\qty{0.5}{T}$. Nam châm của một [máy chụp cộng hưởng từ]{.idx key="chụp cộng hưởng từ"} ở bệnh viện có $\qty{1.5}{T}$ hoặc $\qty{3}{T}$. Các từ trường ổn định mạnh nhất tạo ra được trong phòng thí nghiệm vào khoảng $\qty{45}{T}$. Một số sao neutron có $\qty{1e8}{T}$ và hơn nữa. @fig:mag-field-ladder cho thấy các từ trường này trên cùng một thang.
 
 ::: figure fig:mag-field-ladder {fig=e1-07-field-ladder width=0.9}
-Các từ trường trên một thang lũy thừa của mười, tính bằng tesla. Các giá trị là độ lớn điển hình, không chính xác. Từ dưới lên: từ trường của tim người ở ngực, từ trường của Trái Đất, một nam châm dán tủ lạnh và một nam châm neodymi ở bề mặt của chúng, một máy chụp cộng hưởng từ, từ trường ổn định mạnh nhất của một phòng thí nghiệm, và từ trường của các sao neutron.
+Các từ trường trên một thang lũy thừa của mười, tính bằng tesla. Các giá trị là độ lớn điển hình, không chính xác. Từ dưới lên: từ trường của tim người ở ngực, từ trường của Trái Đất, rồi một nam châm dán tủ lạnh và một nam châm neodymi ở bề mặt của chúng. Phía trên là một máy chụp cộng hưởng từ, từ trường ổn định mạnh nhất của một phòng thí nghiệm, và từ trường của các sao neutron.
 :::
 
 ::: example ex:mag-proton-earth (Một proton nhanh trong từ trường của Trái Đất)

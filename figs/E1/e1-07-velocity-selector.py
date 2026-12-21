@@ -41,9 +41,12 @@ def selector(c):
         for x in np.arange(0.3, L, 0.6):
             c.label((x, y + 0.08 * np.sign(y)), s, pos="above" if y > 0 else "below", size="footnotesize",
                     gap=1, tick=True)
+    # the field over the whole length of the plates, with no cross on a path or under a label
+    bent = np.vstack([path(1.35), path(0.7)])
+    on_path = lambda x, y: float(np.min(np.hypot(bent[:, 0] - x, bent[:, 1] - y))) < 0.12
     crosses(c, 0.65, L - 0.3, -0.7, 0.7, step=0.35, size=0.04,
-            skip=lambda x, y: abs(y) < 0.2 or (abs(x - 1.2) < 0.9 and abs(y) < 0.6) or (abs(x - 3.0) < 0.45
-                                                                                      and abs(y) < 0.75))
+            skip=lambda x, y: abs(y) < 0.2 or (abs(x - 1.2) < 0.9 and abs(y) < 0.6)
+            or (abs(x - 3.0) < 0.45 and abs(y) < 0.5) or on_path(x, y))
     for x in (0.2,):
         c.arrow((x, 0.75), (x, 0.25), color="ink", width=style.VECTOR)
     c.label((0.2, 0.5), r"\mathbf{E}", pos="right")

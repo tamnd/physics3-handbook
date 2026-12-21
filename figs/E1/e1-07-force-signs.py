@@ -20,15 +20,23 @@ ALT = ("Four panels, each with crosses for a field into the page. In the first, 
        "charge at rest feels no force.")
 
 
-def box(c):
+def box(c, free=()):
+    """The field: crosses on a grid, none on the middle row and column (where the arrows are) and none at the
+    points                total        used        free      shared  buff/cache   available
+Mem:        24608564     4265736      858056        4092    19898212    20342828
+Swap:       33554424     7197488    26356936, beside a label."""
     c.view(-1.0, 1.0, -1.0, 1.0)
-    crosses(c, -0.8, 0.8, -0.8, 0.8, step=0.4, size=0.05, skip=lambda x, y: abs(x) < 0.3 and abs(y) < 0.3)
+    near = lambda x, y: any(abs(x - u) < 0.1 and abs(y - w) < 0.1 for u, w in free)
+    crosses(c, -0.8, 0.8, -0.8, 0.8, step=0.4, size=0.05,
+            skip=lambda x, y: abs(x) < 0.1 or abs(y) < 0.1 or near(x, y))
 
 
-@figure("e1-07-force-signs", size=(FULL, 1.75), panels=4, share=True, alt=ALT)
+@figure("e1-07-force-signs", size=(FULL * 0.9, 1.6), panels=4, share=True, alt=ALT)
 def signs(a, b, c, d):
-    for k in (a, b, c, d):
-        box(k)
+    box(a, [(0.4, 0.8)])
+    box(b, [(0.4, -0.8)])
+    box(c, [(0.4, 0.4), (-0.4, -0.8), (0.4, -0.8)])
+    box(d, [(-0.4, 0.8), (0.4, 0.8), (-0.4, -0.8), (0.4, -0.8)])
     charge(a, (0, 0), 1)
     a.arrow((0.17, 0), (0.75, 0), color="ink", width=style.VECTOR, label=r"\mathbf{v}", pos="below")
     ph.force(a, (0, 0.17), (0, 0.6), r"\mathbf{F}", pos="right")
@@ -38,8 +46,8 @@ def signs(a, b, c, d):
     ph.force(b, (0, -0.17), (0, -0.6), r"\mathbf{F}", pos="right")
     b.caption = "negative"
     charge(c, (0, 0), 1)
-    into(c, (0.42, 0.42), r=0.08, color="ink")
-    c.label((0.5, 0.42), r"\mathbf{v}", pos="right")
+    into(c, (0.0, 0.42), r=0.08, color="ink")
+    c.label((0.08, 0.42), r"\mathbf{v}", pos="right")
     c.label((0, -0.45), r"\mathbf{F} = 0", pos="below")
     c.caption = "along B"
     charge(d, (0, 0), 1)

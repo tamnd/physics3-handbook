@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.75pt" height="172.73pt" viewBox="0 0 356.75 172.73">
 <!-- figure e1-07-hall-carriers from figs/E1/e1-07-hall-carriers.py, function hall_carriers; fig:mag-hall-carriers -->
-<metadata id="m3-figure">{"name": "e1-07-hall-carriers", "source": "figs/E1/e1-07-hall-carriers.py", "function": "hall_carriers", "labels": ["fig:mag-hall-carriers"], "sha256": "023a95836f205cd007e79d9eb984abdf57d1dd96f9ef6c804514db0e723aab47", "alt": "Two panels. The first is a bar chart for six metals: lithium, sodium, beryllium, magnesium, indium and aluminium. Each bar is the measured Hall voltage divided by the value that free valence electrons give, so the free-electron model is a horizontal line at 1. Lithium is at 0.8 and sodium at 1.2. The bars of the other four metals point down, between minus 0.2 and minus 0.4: their Hall voltage has the sign of positive carriers. The second panel is a plot on logarithmic scales of the Hall voltage against the number of carriers per cubic metre, for a current of 1 milliampere, a field of 0.1 tesla and a layer 10 micrometres thick. It is a straight line that falls as the number grows. A point on the line marks the sensor, with about 6 millivolts at 10 to the 22 carriers, and another point marks copper, with less than one nanovolt at about 10 to the 29. Shaded bands mark the ranges of semiconductors and of metals."}</metadata>
+<metadata id="m3-figure">{"name": "e1-07-hall-carriers", "source": "figs/E1/e1-07-hall-carriers.py", "function": "hall_carriers", "labels": ["fig:mag-hall-carriers"], "sha256": "9ef53b69613df2c42d42f63bd7136b947f3f12baae9ad3d7c86bfcd932a669c7", "alt": "Two panels. The first is a bar chart for six metals: lithium, sodium, beryllium, magnesium, indium and aluminium. Each bar is the measured Hall voltage divided by the value that free valence electrons give, so the free-electron model is a horizontal line at 1. Lithium is at 0.8 and sodium at 1.2. The bars of the other four metals point down, between minus 0.2 and minus 0.4: their Hall voltage has the sign of positive carriers. The second panel is a plot on logarithmic scales of the Hall voltage against the number of carriers per cubic metre, for a current of 1 milliampere, a field of 0.1 tesla and a layer 10 micrometres thick. It is a straight line that falls as the number grows. A point on the line marks the sensor, with about 6 millivolts at 10 to the 22 carriers, and another point marks copper, with less than one nanovolt at about 10 to the 29. Shaded bands mark the ranges of semiconductors and of metals."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -383,7 +383,7 @@
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 212.18 -50.23 L 215.18 -50.23 " transform="matrix(0.998, 0, 0, -0.998, -4.225, 2.344)"/>
 <path fill="none" stroke-width="1.196" stroke="#a1381b" stroke-miterlimit="10" d="M 221.87 -29.82 L 223.8 -31.75 L 225.73 -33.65 L 227.65 -35.57 L 229.58 -37.48 L 231.51 -39.4 L 233.44 -41.33 L 235.36 -43.23 L 237.29 -45.16 L 239.25 -47.06 L 241.18 -48.98 L 243.1 -50.88 L 245.03 -52.81 L 246.96 -54.74 L 248.89 -56.64 L 250.81 -58.56 L 252.74 -60.47 L 254.67 -62.39 L 256.63 -64.29 L 258.55 -66.22 L 260.48 -68.12 L 264.33 -71.97 L 266.26 -73.87 L 268.19 -75.8 L 270.12 -77.7 L 272.04 -79.63 L 273.97 -81.53 L 275.93 -83.45 L 277.85 -85.38 L 279.78 -87.28 L 281.71 -89.21 L 283.64 -91.11 L 285.57 -93.04 L 287.49 -94.93 L 289.42 -96.86 L 291.35 -98.79 L 293.3 -100.69 L 295.23 -102.62 L 297.16 -104.51 L 299.09 -106.44 L 301.01 -108.34 L 302.94 -110.27 L 304.87 -112.2 L 306.8 -114.1 L 308.73 -116.02 L 310.68 -117.92 L 312.61 -119.85 L 314.54 -121.75 L 316.46 -123.68 " transform="matrix(0.998, 0, 0, -0.998, -4.225, 2.344)"/>
 <path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 234.23 -42.1 L 228.08 -58.36 " transform="matrix(0.998, 0, 0, -0.998, -4.225, 2.344)"/>
-<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 305.46 -112.76 L 299 -88.44 " transform="matrix(0.998, 0, 0, -0.998, -4.225, 2.344)"/>
+<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 305.46 -112.76 L 299 -90.99 " transform="matrix(0.998, 0, 0, -0.998, -4.225, 2.344)"/>
 <path fill="#a1381b" d="M 231.33 44.38 C 231.33 43.44 230.57 42.68 229.64 42.68 C 228.71 42.68 227.95 43.44 227.95 44.38 C 227.95 45.31 228.71 46.06 229.64 46.06 C 230.57 46.06 231.33 45.31 231.33 44.38 Z M 231.33 44.38 "/>
 <path fill="#a1381b" d="M 302.45 114.93 C 302.45 114 301.7 113.24 300.76 113.24 C 299.83 113.24 299.07 114 299.07 114.93 C 299.07 115.87 299.83 116.62 300.76 116.62 C 301.7 116.62 302.45 115.87 302.45 114.93 Z M 302.45 114.93 "/>
 <g fill="#1f2328">
@@ -516,41 +516,41 @@
 <use xlink:href="#glyph-3-17" x="307.357" y="38.764"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-17" x="217.122" y="70.704"/>
-<use xlink:href="#glyph-3-5" x="220.614" y="70.704"/>
-<use xlink:href="#glyph-3-9" x="224.616" y="70.704"/>
-<use xlink:href="#glyph-3-17" x="229.468" y="70.704"/>
-<use xlink:href="#glyph-3-16" x="232.959" y="70.704"/>
-<use xlink:href="#glyph-3-13" x="237.471" y="70.704"/>
+<use xlink:href="#glyph-3-17" x="217.122" y="69.685"/>
+<use xlink:href="#glyph-3-5" x="220.614" y="69.685"/>
+<use xlink:href="#glyph-3-9" x="224.616" y="69.685"/>
+<use xlink:href="#glyph-3-17" x="229.468" y="69.685"/>
+<use xlink:href="#glyph-3-16" x="232.959" y="69.685"/>
+<use xlink:href="#glyph-3-13" x="237.471" y="69.685"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-7" x="214.915" y="78.745"/>
-<use xlink:href="#glyph-1-8" x="219.078" y="78.745"/>
-<use xlink:href="#glyph-1-9" x="221.047" y="78.745"/>
+<use xlink:href="#glyph-1-7" x="214.915" y="80.273"/>
+<use xlink:href="#glyph-1-8" x="219.078" y="80.273"/>
+<use xlink:href="#glyph-1-9" x="221.047" y="80.273"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-23" x="227.697" y="78.745"/>
-<use xlink:href="#glyph-3-24" x="234.769" y="78.745"/>
+<use xlink:href="#glyph-3-23" x="227.697" y="80.273"/>
+<use xlink:href="#glyph-3-24" x="234.769" y="80.273"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-14" x="297.162" y="81.418"/>
-<use xlink:href="#glyph-3-16" x="300.993" y="81.418"/>
-<use xlink:href="#glyph-3-18" x="305.505" y="81.418"/>
-<use xlink:href="#glyph-3-18" x="310.152" y="81.418"/>
+<use xlink:href="#glyph-3-14" x="297.162" y="79.38"/>
+<use xlink:href="#glyph-3-16" x="300.993" y="79.38"/>
+<use xlink:href="#glyph-3-18" x="305.505" y="79.38"/>
+<use xlink:href="#glyph-3-18" x="310.152" y="79.38"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-5" x="314.861" y="81.418"/>
-<use xlink:href="#glyph-3-13" x="318.862" y="81.418"/>
+<use xlink:href="#glyph-3-5" x="314.861" y="79.38"/>
+<use xlink:href="#glyph-3-13" x="318.862" y="79.38"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-10" x="294.954" y="89.92"/>
-<use xlink:href="#glyph-1-8" x="299.117" y="89.92"/>
-<use xlink:href="#glyph-1-11" x="301.087" y="89.92"/>
-<use xlink:href="#glyph-1-12" x="305.25" y="89.92"/>
+<use xlink:href="#glyph-1-10" x="294.954" y="90.939"/>
+<use xlink:href="#glyph-1-8" x="299.117" y="90.939"/>
+<use xlink:href="#glyph-1-11" x="301.087" y="90.939"/>
+<use xlink:href="#glyph-1-12" x="305.25" y="90.939"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-9" x="311.9" y="89.92"/>
-<use xlink:href="#glyph-3-24" x="316.752" y="89.92"/>
+<use xlink:href="#glyph-3-9" x="311.9" y="90.939"/>
+<use xlink:href="#glyph-3-24" x="316.752" y="90.939"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-20" x="224.85" y="165.027"/>

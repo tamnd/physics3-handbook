@@ -2,14 +2,18 @@
 title: The Hall effect
 ---
 
-The force on a wire in a field acts on the moving charges inside it (@sec:mag-force-on-wire). They cannot leave the wire, but they can move a little toward one side of it. This small shift makes a voltage across the wire, the [Hall voltage]{.idx}. It tells the sign of the charges that carry the current and how many there are in each cubic metre, and it is how most sensors measure a magnetic field, including the sensor in many phones.
+The force on a wire in a field acts on the moving charges inside it (@sec:mag-force-on-wire). They cannot leave the wire, but they can move a little toward one side of it. This small shift makes a voltage across the wire, the [Hall voltage]{.idx}. It tells the sign of the charges that carry the current and how many there are in each cubic metre. It is also how most sensors measure a magnetic field, including the sensor in many phones.
 
 ## The Hall voltage
 
-Take a flat strip of width $w$ and thickness $h$, with a current $I$ along its length, in a field $\mathbf{B}$ at a right angle to the strip (@fig:mag-hall). Suppose first that the carriers are positive, with the charge $q$. They drift along the current with the drift speed $v_\mathrm{d}$, and the force $q\mathbf{v}_\mathrm{d}\times\mathbf{B}$ pushes them toward one edge. Charge builds up on that edge, and the opposite edge is left with the opposite charge. The two edges make an electric field $\mathbf{E}_\mathrm{H}$ across the strip, and its force on the carriers is opposite to the magnetic force. In a short time the two forces balance, and the carriers then drift straight along the strip again. This sideways push on the carriers, and the voltage $V_\mathrm{H}$ that it makes across the strip, is the **Hall effect**.
+Take a flat strip of width $w$ and thickness $h$, with a current $I$ along its length, in a field $\mathbf{B}$ at a right angle to the strip, along its thickness (@fig:mag-hall). Suppose first that the carriers are positive, with the charge $q$. They drift along the current with the drift speed $v_\mathrm{d}$, and the force $q\mathbf{v}_\mathrm{d}\times\mathbf{B}$ pushes them toward one edge. Charge builds up on that edge, and the opposite edge is left with the opposite charge. The two edges make an electric field $\mathbf{E}_\mathrm{H}$ across the strip, and its force on the carriers is opposite to the magnetic force. In a short time the two forces balance, and the carriers then drift straight along the strip again. This sideways push on the carriers, and the voltage $V_\mathrm{H}$ that it makes across the strip, is the **Hall effect**. @fig:mag-hall-strip shows the strip in space: $\mathbf{B}$ is along the thickness $h$, and $V_\mathrm{H}$ is across the width $w$.
 
 ::: figure fig:mag-hall {fig=e1-07-hall width=0.95 interactive=hall-effect}
 A strip with the current $I$ toward the right in a field $\mathbf{B}$ out of the page. (a) Positive carriers drift to the right. The magnetic force pushes them toward the lower edge, which becomes positive, and the upper edge becomes negative. (b) Negative carriers drift to the left for the same current. The force on them also points toward the lower edge, which now becomes negative. The sign of the Hall voltage between the edges is opposite in the two cases.
+:::
+
+::: figure fig:mag-hall-strip {fig=e1-07-hall-strip width=0.7}
+The strip of @fig:mag-hall in space, for positive carriers. The current $I$ flows along the length, and the field $\mathbf{B}$ goes through the strip along its thickness $h$. The front face becomes positive and the back face negative, so the Hall field $\mathbf{E}_\mathrm{H}$ points across the width $w$, from the front face to the back face. A voltmeter between the middles of the two faces reads $V_\mathrm{H}$. The thickness is drawn larger than to scale: in @ex:mag-hall-copper the width is 100 times the thickness.
 :::
 
 ::: derivation der:mag-hall-voltage (The Hall voltage)

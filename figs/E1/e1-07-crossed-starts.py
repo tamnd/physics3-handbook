@@ -38,7 +38,7 @@ ALT = ("A graph of the height y in millimetres against the distance x in millime
 STYLE = {-1.0: ("accent", style.CURVE, None), 0.0: ("ink", style.CURVE, None),
          0.5: ("muted", style.CURVE, None), 1.0: ("ink", style.VECTOR, "dashed")}
 TEXT = {-1.0: (r"$v_0 = -E/B$", 3.0, 4.45), 0.0: (r"$v_0 = 0$", 9.85, 2.35),
-        0.5: (r"$v_0 = E/2B$", 16.4, 1.3), 1.0: (r"$v_0 = E/B$", 9.85, 0.05)}
+        0.5: (r"$v_0 = E/2B$", 16.4, 1.08), 1.0: (r"$v_0 = E/B$", 9.85, 0.05)}
 
 
 @figure("e1-07-crossed-starts", size=(FULL * 0.9, 2.2), alt=ALT)

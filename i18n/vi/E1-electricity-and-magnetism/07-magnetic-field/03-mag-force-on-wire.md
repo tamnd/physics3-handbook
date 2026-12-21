@@ -1,12 +1,12 @@
 ---
 title: Lực tác dụng lên dòng điện
 source: content/E1-electricity-and-magnetism/07-magnetic-field/03-mag-force-on-wire.md
-source_hash: "3ecd492f"
+source_hash: "f43f71dc"
 translator: agent
 reviewed_by: ""
 ---
 
-Dòng điện trong một dây dẫn là một dòng các điện tích chuyển động, nên một dây dẫn có dòng điện đặt trong một từ trường chịu tổng các lực tác dụng lên các điện tích chuyển động của nó. Lực này làm chạy mọi [động cơ điện]{.idx} và mọi chiếc loa. [Ampère]{.idx key="Ampère, André-Marie"} đã tìm ra các lực tác dụng lên dòng điện vào mùa thu năm 1820, chỉ vài tuần sau khi có tin về chiếc kim nam châm của Oersted. Mục này tìm lực tác dụng lên một đoạn dây ngắn, rồi lên một dây dài và lên một vòng dây kín.
+Dòng điện trong một dây dẫn là một dòng các điện tích chuyển động, nên một dây dẫn có dòng điện đặt trong một từ trường chịu tổng các lực tác dụng lên các điện tích chuyển động của nó. Lực này làm chạy mọi [động cơ điện]{.idx} và mọi chiếc loa. [Ampère]{.idx key="Ampère, André-Marie"} đã tìm ra các lực tác dụng lên dòng điện vào mùa thu năm 1820, chỉ vài tuần sau khi có tin về chiếc kim nam châm của Oersted. Mục này tìm lực tác dụng lên một đoạn dây ngắn, rồi lên một dây thẳng, một dây cong và một vòng dây kín.
 
 ## Lực tác dụng lên một đoạn dây
 
@@ -17,11 +17,11 @@ Một dây dẫn treo giữa hai cực của một nam châm hình chữ U, nơi
 :::
 
 ::: derivation der:mag-wire-force (Lực tác dụng lên một phần tử dòng điện)
-Lấy một đoạn dây ngắn có chiều dài $\mathrm{d}\ell$ và tiết diện $A$, trong một từ trường $\mathbf{B}$. Nó chứa $n$ hạt tải điện trong một đơn vị thể tích, mỗi hạt có điện tích $q$, và chúng chuyển động dọc theo dây với vận tốc trung bình $\mathbf{v}_d$, vận tốc trôi của Chương 6. Tính trung bình, mỗi hạt tải điện chịu lực $q\mathbf{v}_d\times\mathbf{B}$. Đoạn dây chứa $nA\,\mathrm{d}\ell$ hạt tải điện, nên lực tác dụng lên tất cả chúng là
-$$ \mathrm{d}\mathbf{F} = nA\,\mathrm{d}\ell\; q\mathbf{v}_d\times\mathbf{B} . $$
-Cường độ dòng điện trong dây là $I = nqv_dA$ (Chương 6). Gọi $\mathrm{d}\boldsymbol{\ell}$ là vectơ có độ dài $\mathrm{d}\ell$ dọc theo dây, theo chiều dòng điện. Với các hạt tải điện dương, vectơ này hướng theo $\mathbf{v}_d$, nên $nAq\,\mathrm{d}\ell\,\mathbf{v}_d = I\,\mathrm{d}\boldsymbol{\ell}$, và
+Lấy một đoạn dây ngắn có chiều dài $\mathrm{d}\ell$ và tiết diện $A$, trong một từ trường $\mathbf{B}$. Nó chứa $n$ hạt tải điện trong một đơn vị thể tích, mỗi hạt có điện tích $q$, và chúng chuyển động dọc theo dây với vận tốc trung bình $\mathbf{v}_\mathrm{d}$, vận tốc trôi của Chương 6. Tính trung bình, mỗi hạt tải điện chịu lực $q\mathbf{v}_\mathrm{d}\times\mathbf{B}$. Đoạn dây chứa $nA\,\mathrm{d}\ell$ hạt tải điện, nên lực tác dụng lên tất cả chúng là
+$$ \mathrm{d}\mathbf{F} = nA\,\mathrm{d}\ell\; q\mathbf{v}_\mathrm{d}\times\mathbf{B} . $$
+Cường độ dòng điện trong dây là $I = nqv_\mathrm{d}A$ (Chương 6). Gọi $\mathrm{d}\boldsymbol{\ell}$ là vectơ có độ dài $\mathrm{d}\ell$ dọc theo dây, theo chiều dòng điện. Với các hạt tải điện dương, vectơ này hướng theo $\mathbf{v}_\mathrm{d}$, nên $nAq\,\mathrm{d}\ell\,\mathbf{v}_\mathrm{d} = I\,\mathrm{d}\boldsymbol{\ell}$, và
 $$ \mathrm{d}\mathbf{F} = I\,\mathrm{d}\boldsymbol{\ell}\times\mathbf{B} . $$ {#eq:mag-wire-element}
-Với các hạt tải điện âm, cả $q$ và $\mathbf{v}_d$ đều đổi dấu, và $q\mathbf{v}_d$ không đổi. Vậy @eq:mag-wire-element đúng với hạt tải điện mang dấu nào cũng được.
+Với các hạt tải điện âm, cả $q$ và $\mathbf{v}_\mathrm{d}$ đều đổi dấu, và $q\mathbf{v}_\mathrm{d}$ không đổi. Vậy @eq:mag-wire-element đúng với hạt tải điện mang dấu nào cũng được.
 :::
 
 Lực tác dụng lên các hạt tải điện đang chuyển động. Chúng không thể rời khỏi dây, nên chúng tác dụng lực lên kim loại, và cả sợi dây chuyển động. @eq:mag-wire-element không cho thấy dấu của các hạt tải điện: một dòng electron chạy sang trái và một dòng điện tích dương chạy sang phải chịu cùng một lực. Một mục sau của chương này, về hiệu ứng Hall, tìm ra một hiệu ứng nhỏ cho thấy được dấu đó.
@@ -70,7 +70,7 @@ Một chiếc cân hiển thị một lực dưới dạng khối lượng có t
 
 Một dây dẫn không nhất thiết phải thẳng. Trong một từ trường đều, cộng các lực @eq:mag-wire-element dọc theo một dây cong từ điểm $a$ tới điểm $b$:
 $$ \mathbf{F} = \int_a^b I\,\mathrm{d}\boldsymbol{\ell}\times\mathbf{B} = I\left(\int_a^b \mathrm{d}\boldsymbol{\ell}\right)\times\mathbf{B} = I\,\boldsymbol{\ell}_{ab}\times\mathbf{B} , $$ {#eq:mag-curved-wire}
-trong đó $\boldsymbol{\ell}_{ab}$ là vectơ từ $a$ tới $b$. Dòng điện $I$ và từ trường $\mathbf{B}$ như nhau tại mọi đoạn, nên chúng được đưa ra ngoài tích phân, và tổng các bước nhỏ $\mathrm{d}\boldsymbol{\ell}$ dọc theo dây là một bước duy nhất từ $a$ tới $b$. Trong một từ trường đều, một dây cong chịu cùng một lực như một dây thẳng nối cùng hai đầu đó (@fig:mag-curved-wire).
+trong đó $\boldsymbol{\ell}_{ab}$ là vectơ từ $a$ tới $b$. Dòng điện $I$ và từ trường $\mathbf{B}$ như nhau tại mọi đoạn, nên chúng được đưa ra ngoài tích phân. Tổng các bước nhỏ $\mathrm{d}\boldsymbol{\ell}$ dọc theo dây là một bước duy nhất từ $a$ tới $b$. Trong một từ trường đều, một dây cong chịu cùng một lực như một dây thẳng nối cùng hai đầu đó (@fig:mag-curved-wire).
 
 ::: figure fig:mag-curved-wire {fig=e1-07-curved-wire width=0.8}
 Một dây cong và một dây thẳng nối cùng hai điểm $a$ và $b$ trong một từ trường đều hướng ra khỏi trang giấy, và mang cùng một dòng điện. Các lực tác dụng lên các đoạn nhỏ của dây cong hướng theo nhiều phương khác nhau, nhưng tổng của chúng là lực tác dụng lên dây thẳng, $I\boldsymbol{\ell}_{ab}\times\mathbf{B}$.
@@ -97,7 +97,7 @@ Trong một từ trường không đều, các lực tác dụng lên hai cạnh
 
 ## Loa
 
-Một chiếc [loa]{.idx} biến một dòng điện thành một lực. Một cuộn dây mảnh, gọi là [cuộn dây loa]{.idx}, nằm trong khe hẹp của một nam châm hình vành khuyên (@fig:mag-loudspeaker). Trong khe, tại mỗi điểm của cuộn dây, từ trường hướng ra xa tâm, dọc theo bán kính. Mỗi đoạn của cuộn dây chạy vòng quanh đường tròn, vuông góc với từ trường, nên @eq:mag-wire-element cho mỗi đoạn một lực dọc theo trục của cuộn dây, và mọi lực này đều hướng theo cùng một chiều. Với $N$ vòng bán kính $a$, chiều dài dây nằm trong từ trường là $\ell = 2\pi aN$, và lực tác dụng lên cuộn dây là
+Một chiếc [loa]{.idx} biến một dòng điện thành một lực. Một cuộn dây mảnh, gọi là [cuộn dây loa]{.idx}, nằm trong khe hẹp của một nam châm hình vành khuyên (@fig:mag-loudspeaker). Trong khe, tại mỗi điểm của cuộn dây, từ trường hướng ra xa tâm, dọc theo bán kính. Mỗi đoạn của cuộn dây chạy vòng quanh đường tròn, vuông góc với từ trường. Vậy @eq:mag-wire-element cho mỗi đoạn một lực dọc theo trục của cuộn dây, và mọi lực này đều hướng theo cùng một chiều. Với $N$ vòng bán kính $a$, chiều dài dây nằm trong từ trường là $\ell = 2\pi aN$, và lực tác dụng lên cuộn dây là
 $$ F = I\ell B = 2\pi a N I B . $$ {#eq:mag-loudspeaker}
 Cuộn dây được dán vào một màng loa hình nón nhẹ bằng giấy. Khi dòng điện của bản nhạc thay đổi, lực thay đổi theo, và màng loa đẩy không khí.
 
@@ -110,7 +110,7 @@ Một cuộn dây loa có $N = 50$ vòng bán kính $a = \qty{1.25}{cm}$ trong m
 
 Theo @eq:mag-loudspeaker,
 $$ F = 2\pi aNIB = \qty{1.96}{N} . $$
-Đây là trọng lượng của khoảng $\qty{200}{g}$, tác dụng lên một cuộn dây và một màng loa chỉ nặng vài gam. Vậy màng loa có thể chuyển động tới lui hàng nghìn lần mỗi giây.
+Đây là trọng lượng của khoảng $\qty{200}{g}$, nhưng cuộn dây và màng loa chỉ có khối lượng vài gam. Vậy lực này cho chúng một gia tốc lớn, và màng loa có thể chuyển động tới lui hàng nghìn lần mỗi giây.
 :::
 
 ::: check chk:mag-force-on-wire

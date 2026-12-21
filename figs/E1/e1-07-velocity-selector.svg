@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320.5pt" height="132.25pt" viewBox="0 0 320.5 132.25">
 <!-- figure e1-07-velocity-selector from figs/E1/e1-07-velocity-selector.py, function selector; fig:mag-velocity-selector -->
-<metadata id="m3-figure">{"name": "e1-07-velocity-selector", "source": "figs/E1/e1-07-velocity-selector.py", "function": "selector", "labels": ["fig:mag-velocity-selector"], "sha256": "cdecb1b1647deedf54157bbf69096ad021b7ba26f1dff8ab9ad03e571d43f092", "alt": "Two horizontal plates, the upper one positive and the lower one negative, so the field E points down. Crosses between them show a field B into the page. Positive charges enter from the left. One moves straight through to a slit in a screen on the right: for it the electric force down and the magnetic force up are equal. A faster charge bends up into the upper plate, and a slower one bends down into the lower plate."}</metadata>
+<metadata id="m3-figure">{"name": "e1-07-velocity-selector", "source": "figs/E1/e1-07-velocity-selector.py", "function": "selector", "labels": ["fig:mag-velocity-selector"], "sha256": "64819fa0cecce0f2976b139b0a1dff3c9527f23d9f14c560749e080b828ae935", "alt": "Two horizontal plates, the upper one positive and the lower one negative, so the field E points down. Crosses between them show a field B into the page. Positive charges enter from the left. One moves straight through to a slit in a screen on the right: for it the electric force down and the magnetic force up are equal. A faster charge bends up into the upper plate, and a slower one bends down into the lower plate."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

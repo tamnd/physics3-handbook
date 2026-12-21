@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="230.76pt" height="139.02pt" viewBox="0 0 230.76 139.02">
 <!-- figure e1-07-wire-element from figs/E1/e1-07-wire-element.py, function element; fig:mag-wire-element -->
-<metadata id="m3-figure">{"name": "e1-07-wire-element", "source": "figs/E1/e1-07-wire-element.py", "function": "element", "labels": ["fig:mag-wire-element"], "sha256": "66ca5d19f7c732eb3b063c8508faab27d6c56d3a1e921bb090fd70d10c3be32d", "alt": "Horizontal arrows of a uniform field B point to the right. A straight wire crosses them, going down to the right at the angle theta below the direction of B, with the current I. One short piece of the wire, d l, is drawn as a thick arrow. At several points along the wire a dot in a circle shows that the force on each piece points out of the page."}</metadata>
+<metadata id="m3-figure">{"name": "e1-07-wire-element", "source": "figs/E1/e1-07-wire-element.py", "function": "element", "labels": ["fig:mag-wire-element"], "sha256": "b2fecb51deb050ee3df7cfdb404847c167d8665cab88e2e35a979f5af69bce2d", "alt": "Horizontal arrows of a uniform field B point to the right. A straight wire crosses them, going down to the right at the angle theta below the direction of B, with the current I. One short piece of the wire, d l, is drawn as a thick arrow. At several points along the wire a dot in a circle shows that the force on each piece points out of the page."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -73,8 +73,8 @@
 <g clip-path="url(#clip-1)">
 <path fill="none" stroke-width="1.594" stroke="#1f2328" stroke-miterlimit="10" d="M 33.73 -12.13 L 201.23 -129.43 " transform="matrix(0.993, 0, 0, -0.993, -6.853, 0.183)"/>
 </g>
-<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 168.35 -91.96 L 188.08 -105.75 " transform="matrix(0.993, 0, 0, -0.993, -6.853, 0.183)"/>
-<path fill="#1f2328" stroke-width="0.794" stroke="#1f2328" stroke-miterlimit="10" d="M 3.53 0 L 1.32 0.81 L 2.06 0 L 1.31 -0.81 Z M 3.53 0 " transform="matrix(0.814, 0.569, 0.569, -0.814, 178.393, 104.133)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 150.72 -79.6 L 170.45 -93.39 " transform="matrix(0.993, 0, 0, -0.993, -6.853, 0.183)"/>
+<path fill="#1f2328" stroke-width="0.794" stroke="#1f2328" stroke-miterlimit="10" d="M 3.53 0 L 1.32 0.81 L 2.06 0 L 1.31 -0.81 Z M 3.53 0 " transform="matrix(0.814, 0.569, 0.569, -0.814, 160.885, 91.86)"/>
 <path fill="none" stroke-width="2.192" stroke="#1f2328" stroke-miterlimit="10" d="M 106.47 -63.07 L 124.86 -75.95 " transform="matrix(0.993, 0, 0, -0.993, -6.853, 0.183)"/>
 <path fill="#1f2328" stroke-width="1.241" stroke="#1f2328" stroke-miterlimit="10" d="M 5.52 0 L 2.06 1.26 L 3.22 0 L 2.06 -1.27 Z M 5.52 0 " transform="matrix(0.813, 0.57, 0.57, -0.813, 114.763, 73.938)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 134.67 -53.15 C 134.67 -50.47 132.51 -48.3 129.83 -48.3 C 127.15 -48.3 124.98 -50.47 124.98 -53.15 C 124.98 -55.83 127.15 -58 129.83 -58 C 132.51 -58 134.67 -55.83 134.67 -53.15 Z M 134.67 -53.15 " transform="matrix(0.993, 0, 0, -0.993, -6.853, 0.183)"/>
@@ -87,7 +87,7 @@
 <use xlink:href="#glyph-1-0" x="220.551" y="9.218"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="185.421" y="103.561"/>
+<use xlink:href="#glyph-0-1" x="167.913" y="91.316"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="99.051" y="79.886"/>

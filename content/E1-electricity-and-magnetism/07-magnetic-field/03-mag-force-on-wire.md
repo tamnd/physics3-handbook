@@ -2,7 +2,7 @@
 title: The force on a current
 ---
 
-A current in a wire is a flow of charges, so a wire with a current in a magnetic field feels the sum of the forces on its moving charges. This force drives every [electric motor]{.idx} and every loudspeaker. [Ampère]{.idx key="Ampère, André-Marie"} found the forces on currents in the autumn of 1820, within weeks of the news of Oersted's needle. This section finds the force on a short piece of wire, then on a long wire and on a closed loop.
+A current in a wire is a flow of charges, so a wire with a current in a magnetic field feels the sum of the forces on its moving charges. This force drives every [electric motor]{.idx} and every loudspeaker. [Ampère]{.idx key="Ampère, André-Marie"} found the forces on currents in the autumn of 1820, within weeks of the news of Oersted's needle. This section finds the force on a short piece of wire, then on a straight wire, a curved wire and a closed loop.
 
 ## The force on a piece of wire
 
@@ -13,11 +13,11 @@ A wire hangs between the poles of a horseshoe magnet, where the field $\mathbf{B
 :::
 
 ::: derivation der:mag-wire-force (The force on a current element)
-Take a short piece of wire of length $\mathrm{d}\ell$ and cross-section $A$, in a field $\mathbf{B}$. It holds $n$ carriers per volume, each with the charge $q$, and they move along the wire with the mean velocity $\mathbf{v}_d$, the drift velocity of Chapter 6. Each carrier feels the force $q\mathbf{v}_d\times\mathbf{B}$ on average. The piece holds $nA\,\mathrm{d}\ell$ carriers, so the force on all of them is
-$$ \mathrm{d}\mathbf{F} = nA\,\mathrm{d}\ell\; q\mathbf{v}_d\times\mathbf{B} . $$
-The current in the wire is $I = nqv_dA$ (Chapter 6). Let $\mathrm{d}\boldsymbol{\ell}$ be the vector of length $\mathrm{d}\ell$ along the wire, in the direction of the current. For positive carriers it points along $\mathbf{v}_d$, so $nAq\,\mathrm{d}\ell\,\mathbf{v}_d = I\,\mathrm{d}\boldsymbol{\ell}$, and
+Take a short piece of wire of length $\mathrm{d}\ell$ and cross-section $A$, in a field $\mathbf{B}$. It holds $n$ carriers per volume, each with the charge $q$, and they move along the wire with the mean velocity $\mathbf{v}_\mathrm{d}$, the drift velocity of Chapter 6. Each carrier feels the force $q\mathbf{v}_\mathrm{d}\times\mathbf{B}$ on average. The piece holds $nA\,\mathrm{d}\ell$ carriers, so the force on all of them is
+$$ \mathrm{d}\mathbf{F} = nA\,\mathrm{d}\ell\; q\mathbf{v}_\mathrm{d}\times\mathbf{B} . $$
+The current in the wire is $I = nqv_\mathrm{d}A$ (Chapter 6). Let $\mathrm{d}\boldsymbol{\ell}$ be the vector of length $\mathrm{d}\ell$ along the wire, in the direction of the current. For positive carriers it points along $\mathbf{v}_\mathrm{d}$, so $nAq\,\mathrm{d}\ell\,\mathbf{v}_\mathrm{d} = I\,\mathrm{d}\boldsymbol{\ell}$, and
 $$ \mathrm{d}\mathbf{F} = I\,\mathrm{d}\boldsymbol{\ell}\times\mathbf{B} . $$ {#eq:mag-wire-element}
-For negative carriers, $q$ and $\mathbf{v}_d$ both change sign, and $q\mathbf{v}_d$ is the same. So @eq:mag-wire-element holds for either sign of the carriers.
+For negative carriers, $q$ and $\mathbf{v}_\mathrm{d}$ both change sign, and $q\mathbf{v}_\mathrm{d}$ is the same. So @eq:mag-wire-element holds for either sign of the carriers.
 :::
 
 The force acts on the moving carriers. They cannot leave the wire, so they push on the metal, and the whole wire moves. @eq:mag-wire-element does not show the sign of the carriers: a current of electrons to the left and a current of positive charges to the right feel the same force. A later section of this chapter, on the Hall effect, finds a small effect that does show the sign.
@@ -66,7 +66,7 @@ A scale shows a force as the mass whose weight it is, so the reading changes by 
 
 A wire need not be straight. In a uniform field, add the forces @eq:mag-wire-element along a curved wire from the point $a$ to the point $b$:
 $$ \mathbf{F} = \int_a^b I\,\mathrm{d}\boldsymbol{\ell}\times\mathbf{B} = I\left(\int_a^b \mathrm{d}\boldsymbol{\ell}\right)\times\mathbf{B} = I\,\boldsymbol{\ell}_{ab}\times\mathbf{B} , $$ {#eq:mag-curved-wire}
-where $\boldsymbol{\ell}_{ab}$ is the vector from $a$ to $b$. The current $I$ and the field $\mathbf{B}$ are the same at every piece, so they come out of the integral, and the sum of the small steps $\mathrm{d}\boldsymbol{\ell}$ along the wire is the single step from $a$ to $b$. In a uniform field, a curved wire feels the same force as a straight wire between the same ends (@fig:mag-curved-wire).
+where $\boldsymbol{\ell}_{ab}$ is the vector from $a$ to $b$. The current $I$ and the field $\mathbf{B}$ are the same at every piece, so they come out of the integral. The sum of the small steps $\mathrm{d}\boldsymbol{\ell}$ along the wire is the single step from $a$ to $b$. In a uniform field, a curved wire feels the same force as a straight wire between the same ends (@fig:mag-curved-wire).
 
 ::: figure fig:mag-curved-wire {fig=e1-07-curved-wire width=0.8}
 A curved wire and a straight wire join the same points $a$ and $b$ in a uniform field out of the page, and carry the same current. The forces on the small pieces of the curved wire point in many directions, but their sum is the force on the straight wire, $I\boldsymbol{\ell}_{ab}\times\mathbf{B}$.
@@ -83,7 +83,7 @@ $$ \mathbf{F} = I\left(\oint \mathrm{d}\boldsymbol{\ell}\right)\times\mathbf{B} 
 The loop starts and ends at the same point, so the steps $\mathrm{d}\boldsymbol{\ell}$ add to zero, $\oint \mathrm{d}\boldsymbol{\ell} = \mathbf{0}$, and @eq:mag-curved-wire with $\boldsymbol{\ell}_{ab} = \mathbf{0}$ gives $\mathbf{F} = \mathbf{0}$.
 :::
 
-For a rectangular loop the result is easy to see (@fig:mag-loop-uniform). The two sides with opposite currents feel equal and opposite forces. In panel (a), with $\mathbf{B}$ in the plane of the loop, the two sides along $\mathbf{B}$ feel no force, and the other two feel forces out of the page and into the page. These forces add to zero, but they do not act along one line, so they make a torque that turns the loop. The next section of the chapter computes this torque, the torque that turns a compass needle and a motor. In panel (b), with $\mathbf{B}$ at a right angle to the loop, all four forces lie in the plane of the loop and point out of it. They stretch the loop, but they make no net force and no torque.
+For a rectangular loop the result is easy to see (@fig:mag-loop-uniform). The two sides with opposite currents feel equal and opposite forces. In panel (a), with $\mathbf{B}$ in the plane of the loop, the two sides along $\mathbf{B}$ feel no force, and the other two feel forces out of the page and into the page. These forces add to zero, but they do not act along one line, so they make a torque that turns the loop. The next section of the chapter computes this torque, the torque that turns a compass needle and a motor. In panel (b), with $\mathbf{B}$ at a right angle to the loop, all four forces lie in the plane of the loop and point outward. They stretch the loop, but they make no net force and no torque.
 
 ::: figure fig:mag-loop-uniform {fig=e1-07-loop-uniform width=0.95}
 A rectangular loop with the current $I$ in a uniform field. (a) $\mathbf{B}$ lies in the plane of the loop, toward the right. The sides along $\mathbf{B}$ feel no force. The left side feels a force out of the page and the right side a force into the page. The net force is zero, but the two forces turn the loop. (b) $\mathbf{B}$ points out of the page, at a right angle to the loop. The four forces point outward in the plane and add to zero.
@@ -93,7 +93,7 @@ In a field that is not uniform, the forces on the two sides of a loop are not eq
 
 ## The loudspeaker
 
-A [loudspeaker]{.idx} turns a current into a force. A coil of thin wire, the [voice coil]{.idx}, sits in the narrow gap of a ring-shaped magnet (@fig:mag-loudspeaker). In the gap the field points out from the centre, along the radius, at each point of the coil. Each piece of the coil runs round the circle, at a right angle to the field, so @eq:mag-wire-element gives each piece a force along the axis of the coil, and all these forces point the same way. With $N$ turns of radius $a$, the length of wire in the field is $\ell = 2\pi aN$, and the force on the coil is
+A [loudspeaker]{.idx} turns a current into a force. A coil of thin wire, the [voice coil]{.idx}, sits in the narrow gap of a ring-shaped magnet (@fig:mag-loudspeaker). In the gap the field points out from the centre, along the radius, at each point of the coil. Each piece of the coil runs round the circle, at a right angle to the field. So @eq:mag-wire-element gives each piece a force along the axis of the coil, and all these forces point the same way. With $N$ turns of radius $a$, the length of wire in the field is $\ell = 2\pi aN$, and the force on the coil is
 $$ F = I\ell B = 2\pi a N I B . $$ {#eq:mag-loudspeaker}
 The coil is glued to a light cone of paper. When the current of the music changes, the force changes with it, and the cone pushes the air.
 
@@ -106,7 +106,7 @@ A voice coil has $N = 50$ turns of radius $a = \qty{1.25}{cm}$ in a gap where $B
 
 By @eq:mag-loudspeaker,
 $$ F = 2\pi aNIB = \qty{1.96}{N} . $$
-This is the weight of about $\qty{200}{g}$, on a coil and a cone of some grams. So the cone can move back and forth thousands of times each second.
+This is the weight of about $\qty{200}{g}$, but the coil and the cone have a mass of some grams. So the force gives them a large acceleration, and the cone can move back and forth thousands of times each second.
 :::
 
 ::: check chk:mag-force-on-wire
