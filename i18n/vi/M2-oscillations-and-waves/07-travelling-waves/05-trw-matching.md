@@ -1,7 +1,7 @@
 ---
 title: Phối hợp trở kháng
 source: content/M2-oscillations-and-waves/07-travelling-waves/05-trw-matching.md
-source_hash: "063b6642"
+source_hash: "18f9d8b5"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
@@ -40,6 +40,10 @@ Chọn $d = \lambda_2/4$, một phần tư bước sóng trong lớp. Một lư�
 
 Bây giờ cộng các tiếng vọng trên sợi dây thứ nhất. Tiếng vọng thứ nhất đến từ chỗ nối thứ nhất: $r$. Tiếng vọng thứ hai đi vào lớp, phản xạ tại chỗ nối thứ hai và quay ra: $(1 + r)\,r\,(-1)\,(1 - r) = -r(1 - r^2)$. Mỗi tiếng vọng sau đó đi thêm một lượt trong lớp, với thừa số $(-r)\,r\,(-1) = r^2$. Tổng là
 $$ r - r(1 - r^2)\left(1 + r^2 + r^4 + \dots\right) = r - r(1 - r^2)\,\frac{1}{1 - r^2} = 0 . $$
+:::
+
+::: lean der:trw-quarter
+Lean kiểm tra phép suy ra này với $Z_1 > 0$, $Z_3 > 0$ và $Z_2 = \sqrt{Z_1 Z_3}$. Nó chỉ ra rằng hai chỗ nối có cùng hệ số $r$. Với $k_2 d = \pi/2$, trong đó $k_2 = 2\pi/\lambda_2$, nó chỉ ra rằng một lượt đi qua lớp và quay lại biến $\cos\theta$ thành $-\cos\theta$. Với $|r| < 1$, nó chỉ ra bằng chuỗi hình học của Mathlib rằng tổng các tiếng vọng bằng $0$.
 :::
 
 Vậy một lớp có

@@ -46,6 +46,10 @@ $$ \mu\,\frac{\partial^2 y}{\partial t^2} = \kappa a\,\frac{\partial^2 y}{\parti
 Divide by $\mu$, and call $v^2 = \kappa a/\mu = \kappa a^2/m$.
 :::
 
+::: lean der:weq-continuum
+Lean checks the limit in this derivation for a function $y$ of $x$ with a derivative $y'$ at each point, where $y'$ has the derivative $y''$ at $x$. It shows that $(y(x + a) - 2y(x) + y(x - a))/a^2$ tends to $y''(x)$ as $a$ tends to $0$. This is the limit that the derivation takes from @eq:weq-second-difference. Lean uses the rule of l'Hôpital from Mathlib, and it needs no fourth derivative. The chain of beads and the step to $\mu$ and $\kappa a$ are not in Lean.
+:::
+
 ::: definition def:weq-wave-equation (The wave equation)
 The **wave equation** in one dimension is
 $$ \frac{\partial^2 y}{\partial t^2} = v^2\,\frac{\partial^2 y}{\partial x^2} . $$ {#eq:weq-wave}

@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: điện thoại trên một lò xo"
 source: content/M2-oscillations-and-waves/01-harmonic-oscillator/06-sho-phone-spring.md
-source_hash: "48215a00"
+source_hash: "295634e4"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
@@ -21,6 +21,10 @@ Cho lò xo có chiều dài $\ell$ và khối lượng $m_\mathrm{s}$, phân b�
 $$ K_\mathrm{s} = \int_0^\ell \frac12\,\frac{m_\mathrm{s}}{\ell}\left(\frac{s}{\ell}\,v\right)^2 \mathrm{d}s = \frac12\,\frac{m_\mathrm{s}}{\ell^3}\,v^2\,\frac{\ell^3}{3} = \frac12\,\frac{m_\mathrm{s}}{3}\,v^2 . $$
 Khi đó năng lượng của tải và lò xo là $\tfrac12 (m + m_\mathrm{s}/3)\dot{x}^2 + \tfrac12 kx^2$, tính từ vị trí cân bằng như trong @der:sho-hanging. Trọng lượng của lò xo làm dời vị trí cân bằng, như trọng lượng của tải, và không làm thay đổi chuyển động quanh vị trí đó. Năng lượng không đổi, nên đạo hàm theo thời gian của nó bằng không: $(m + m_\mathrm{s}/3)\ddot{x} + kx = 0$. Đây là @eq:sho với khối lượng $m + m_\mathrm{eff}$ thay cho $m$, trong đó
 $$ m_\mathrm{eff} = \frac{m_\mathrm{s}}{3} . $$ {#eq:sho-spring-mass}
+:::
+
+::: lean der:sho-spring-mass
+Lean kiểm tra tích phân của phép suy ra này với $\ell \ne 0$ và mọi $m_\mathrm{s}$ và $v$. Với tích phân của Mathlib, nó chỉ ra rằng $\int_0^\ell \tfrac12 (m_\mathrm{s}/\ell)((s/\ell)v)^2\,\mathrm{d}s = \tfrac12 (m_\mathrm{s}/3) v^2$. Bước từ năng lượng tới phương trình chuyển động không có trong Lean.
 :::
 
 Chu kì là $T = 2\pi\sqrt{(m + m_\mathrm{eff})/k}$. Bình phương nó:

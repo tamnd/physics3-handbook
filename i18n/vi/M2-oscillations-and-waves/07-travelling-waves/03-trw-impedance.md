@@ -1,7 +1,7 @@
 ---
 title: Trở kháng
 source: content/M2-oscillations-and-waves/07-travelling-waves/03-trw-impedance.md
-source_hash: "1657687b"
+source_hash: "90305acf"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
@@ -20,6 +20,10 @@ Hãy đặt đầu của một sợi dây dài tại $x = 0$, trên một vòng 
 Sợi dây kéo vòng dọc theo sợi dây, với lực căng $F_\mathrm{T}$. Thành phần của lực kéo theo $y$ là $F_\mathrm{T}\,\partial y/\partial x$, lấy tại $x = 0$. Vòng không có khối lượng, nên hợp lực tác dụng lên nó bằng không, và bàn tay phải tác dụng lực
 $$ F = -F_\mathrm{T}\,\frac{\partial y}{\partial x}\bigg|_{x = 0} . $$
 Vòng chuyển động cùng sợi dây, nên $w = \partial y/\partial t$ tại $x = 0$. Với một sóng chuyển động sang phải, $\partial y/\partial x = -(1/v)\,\partial y/\partial t$. Vậy $F = (F_\mathrm{T}/v)\,w$.
+:::
+
+::: lean der:trw-impedance
+Lean kiểm tra phép suy ra này với $\mu > 0$, $v > 0$ và $F_\mathrm{T} = \mu v^2$. Với một sóng $y = f(x - vt)$ có $f$ khả vi, nó chỉ ra rằng $-F_\mathrm{T}\,\partial y/\partial x = (F_\mathrm{T}/v)\,\partial y/\partial t$ tại mọi điểm và mọi thời điểm. Nó cũng chỉ ra @eq:trw-z.
 :::
 
 Lực của bàn tay tỉ lệ với vận tốc của vòng, tại mỗi thời điểm và với mọi hình dạng của sóng:

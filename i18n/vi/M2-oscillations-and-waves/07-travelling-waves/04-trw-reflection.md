@@ -1,7 +1,7 @@
 ---
 title: Phản xạ và truyền qua
 source: content/M2-oscillations-and-waves/07-travelling-waves/04-trw-reflection.md
-source_hash: "e5afeb0f"
+source_hash: "0fb0fdd7"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
@@ -20,6 +20,10 @@ $$ w_\mathrm{i} + w_\mathrm{r} = w_\mathrm{t} . $$
 Bây giờ viết mỗi độ dốc theo một vận tốc. Một sóng chuyển động sang phải có $\partial y/\partial x = -(1/v)\,\partial y/\partial t$, và một sóng chuyển động sang trái có $\partial y/\partial x = +(1/v)\,\partial y/\partial t$. Các độ dốc bằng nhau cho
 $$ \frac{F_\mathrm{T}}{v_1}\,(w_\mathrm{i} - w_\mathrm{r}) = \frac{F_\mathrm{T}}{v_2}\,w_\mathrm{t} , \qquad\text{that is,}\qquad Z_1\,(w_\mathrm{i} - w_\mathrm{r}) = Z_2\,w_\mathrm{t} , $$
 với $Z = F_\mathrm{T}/v$ từ @eq:trw-z. Thay $w_\mathrm{t}$ từ điều kiện thứ nhất vào điều kiện thứ hai: $Z_1(w_\mathrm{i} - w_\mathrm{r}) = Z_2(w_\mathrm{i} + w_\mathrm{r})$. Giải ra $w_\mathrm{r}$, rồi dùng điều kiện thứ nhất để tìm $w_\mathrm{t}$.
+:::
+
+::: lean der:trw-join
+Lean kiểm tra phép suy ra này với $F_\mathrm{T} > 0$, $v_1 > 0$ và $v_2 > 0$, với $Z_1 = F_\mathrm{T}/v_1$ và $Z_2 = F_\mathrm{T}/v_2$. Từ hai điều kiện, với các độ dốc viết theo các vận tốc, nó chỉ ra $Z_1(w_\mathrm{i} - w_\mathrm{r}) = Z_2 w_\mathrm{t}$, $w_\mathrm{r} = \mathcal{R} w_\mathrm{i}$ và $w_\mathrm{t} = \mathcal{T} w_\mathrm{i}$, với $\mathcal{R}$ và $\mathcal{T}$ từ @eq:trw-coefficients. Nó cũng chỉ ra $1 + \mathcal{R} = \mathcal{T}$ và @eq:trw-energy.
 :::
 
 Kết quả là $w_\mathrm{r} = \mathcal{R}\,w_\mathrm{i}$ và $w_\mathrm{t} = \mathcal{T}\,w_\mathrm{i}$, với

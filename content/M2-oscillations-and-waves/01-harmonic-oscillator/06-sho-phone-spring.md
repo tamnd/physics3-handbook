@@ -19,6 +19,10 @@ The energy of the load and the spring is then $\tfrac12 (m + m_\mathrm{s}/3)\dot
 $$ m_\mathrm{eff} = \frac{m_\mathrm{s}}{3} . $$ {#eq:sho-spring-mass}
 :::
 
+::: lean der:sho-spring-mass
+Lean checks the integral of this derivation for $\ell \ne 0$ and any $m_\mathrm{s}$ and $v$. With the integral of Mathlib, it shows that $\int_0^\ell \tfrac12 (m_\mathrm{s}/\ell)((s/\ell)v)^2\,\mathrm{d}s = \tfrac12 (m_\mathrm{s}/3) v^2$. The step from the energy to the equation of motion is not in Lean.
+:::
+
 The period is $T = 2\pi\sqrt{(m + m_\mathrm{eff})/k}$. Square it:
 $$ T^2 = \frac{4\pi^2}{k}\,m + \frac{4\pi^2}{k}\,m_\mathrm{eff} . $$ {#eq:sho-lab-line}
 Plot $T^2$ against the hanging mass $m$. If the spring obeys Hooke's law, the points lie on a straight line. The slope is $4\pi^2/k$, and the line meets the axis $T^2 = 0$ at $m = -m_\mathrm{eff}$. The method needs no value of $m_\mathrm{eff}$ in advance, and it does not need to know which part of the load is the phone. The notes give the exact theory, which changes @eq:sho-spring-mass by less than 2 percent for the spring of this lab.

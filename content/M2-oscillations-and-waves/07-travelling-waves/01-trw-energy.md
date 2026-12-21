@@ -17,6 +17,10 @@ $$ \mathrm{d}s = \sqrt{\mathrm{d}x^2 + \mathrm{d}y^2} = \mathrm{d}x\,\sqrt{1 + \
 The last step uses $\sqrt{1 + \varepsilon} \approx 1 + \varepsilon/2$ for a small $\varepsilon$. So the piece is longer by $\mathrm{d}s - \mathrm{d}x = \tfrac12(\partial y/\partial x)^2\,\mathrm{d}x$. The ideal string keeps the same tension $F_\mathrm{T}$ as it stretches, so the work needed to stretch the piece is $F_\mathrm{T}$ times this extra length. This work is the potential energy of the piece.
 :::
 
+::: lean der:trw-energy
+Lean checks this derivation for $\varepsilon \ge 0$. It shows that $\sqrt{1 + \varepsilon} \le 1 + \varepsilon/2$, and that the error $1 + \varepsilon/2 - \sqrt{1 + \varepsilon}$ is at most $\varepsilon^2/8$. For any $F_\mathrm{T}$, $\partial y/\partial x$ and $\mathrm{d}x$, it shows that $F_\mathrm{T}$ times the extra length is $\tfrac12 F_\mathrm{T}(\partial y/\partial x)^2\,\mathrm{d}x$. For a wave $y = f(x - vt)$ with a differentiable $f$, it also shows that $\tfrac12\mu(\partial y/\partial t)^2 = \tfrac12\mu v^2(\partial y/\partial x)^2$, so @eq:trw-uk and @eq:trw-uu are equal when $F_\mathrm{T} = \mu v^2$.
+:::
+
 ::: figure fig:trw-stretch-piece {fig=m2-07-stretch-piece width=0.45}
 A piece of string tilted by a wave, and the same piece at rest. The tension pulls on each end along the string. The tilted piece is the hypotenuse of a right triangle, so it is longer than the piece at rest.
 :::

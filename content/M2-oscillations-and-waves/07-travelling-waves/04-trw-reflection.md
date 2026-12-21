@@ -18,6 +18,10 @@ $$ \frac{F_\mathrm{T}}{v_1}\,(w_\mathrm{i} - w_\mathrm{r}) = \frac{F_\mathrm{T}}
 with $Z = F_\mathrm{T}/v$ from @eq:trw-z. Put $w_\mathrm{t}$ from the first condition into the second: $Z_1(w_\mathrm{i} - w_\mathrm{r}) = Z_2(w_\mathrm{i} + w_\mathrm{r})$. Solve for $w_\mathrm{r}$, and then use the first condition for $w_\mathrm{t}$.
 :::
 
+::: lean der:trw-join
+Lean checks this derivation for $F_\mathrm{T} > 0$, $v_1 > 0$ and $v_2 > 0$, with $Z_1 = F_\mathrm{T}/v_1$ and $Z_2 = F_\mathrm{T}/v_2$. From the two conditions, with the slopes written with the velocities, it shows $Z_1(w_\mathrm{i} - w_\mathrm{r}) = Z_2 w_\mathrm{t}$, $w_\mathrm{r} = \mathcal{R} w_\mathrm{i}$ and $w_\mathrm{t} = \mathcal{T} w_\mathrm{i}$, with $\mathcal{R}$ and $\mathcal{T}$ from @eq:trw-coefficients. It also shows $1 + \mathcal{R} = \mathcal{T}$ and @eq:trw-energy.
+:::
+
 The result is $w_\mathrm{r} = \mathcal{R}\,w_\mathrm{i}$ and $w_\mathrm{t} = \mathcal{T}\,w_\mathrm{i}$, with
 $$ \mathcal{R} = \frac{Z_1 - Z_2}{Z_1 + Z_2} , \qquad \mathcal{T} = \frac{2Z_1}{Z_1 + Z_2} . $$ {#eq:trw-coefficients}
 $\mathcal{R}$ is the **reflection coefficient** and $\mathcal{T}$ is the **transmission coefficient**. They hold at each instant, so they hold for the displacements too, because all three displacements start at zero. The reflected wave is a copy of the incident wave, $\mathcal{R}$ times as high, and the transmitted wave is a copy $\mathcal{T}$ times as high. The first condition gives $1 + \mathcal{R} = \mathcal{T}$ at once.

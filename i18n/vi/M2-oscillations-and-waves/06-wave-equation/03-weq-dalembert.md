@@ -1,7 +1,7 @@
 ---
 title: Nghiệm d'Alembert
 source: content/M2-oscillations-and-waves/06-wave-equation/03-weq-dalembert.md
-source_hash: "39dd6327"
+source_hash: "b21c5375"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
@@ -51,6 +51,10 @@ Thay $x + vt$ vào $g$ và $x - vt$ vào $f$, rồi cộng lại. Các hằng s�
 Kết quả là [công thức d'Alembert]{.idx},
 $$ y(x, t) = \frac{1}{2}\left[y_0(x - vt) + y_0(x + vt)\right] + \frac{1}{2v}\int_{x - vt}^{x + vt} u_0(x')\,\mathrm{d}x' . $$ {#eq:weq-dalembert}
 Nó đúng trên một sợi dây dài tới mức các đầu của nó không có vai trò gì. Chương 7 thêm các đầu vào. Số hạng thứ nhất nói rằng hình dạng lúc đầu tách thành hai nửa, mỗi nửa chuyển động về một phía. Số hạng thứ hai nói rằng vận tốc lúc đầu tạo nên một độ dịch chuyển từ tất cả các điểm nằm trong khoảng cách $vt$.
+
+::: lean der:weq-initial
+Lean kiểm tra phép suy ra này với $v \ne 0$, với các hàm $f$ và $g$ có đạo hàm $f'$ và $g'$ tại mọi điểm, và với $u_0$ liên tục. Từ hai điều kiện tại $t = 0$, với mọi $x$, nó chỉ ra @eq:weq-dalembert cho $f(x - vt) + g(x + vt)$ tại mọi $x$ và $t$. Tích phân là tích phân của Mathlib. Dạng @eq:weq-general là một giả thiết ở đây.
+:::
 
 ## Một dây bị gảy
 

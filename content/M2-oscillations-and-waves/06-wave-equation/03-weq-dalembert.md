@@ -56,6 +56,10 @@ The result is [d'Alembert's formula]{.idx},
 $$ y(x, t) = \frac{1}{2}\left[y_0(x - vt) + y_0(x + vt)\right] + \frac{1}{2v}\int_{x - vt}^{x + vt} u_0(x')\,\mathrm{d}x' . $$ {#eq:weq-dalembert}
 It holds on a string so long that its ends play no part. Chapter 7 adds the ends. The first term says that the shape at the start splits into two halves, one moving each way. The second term says that the velocity at the start builds up a displacement from all the points within the distance $vt$.
 
+::: lean der:weq-initial
+Lean checks this derivation for $v \ne 0$, for functions $f$ and $g$ with the derivatives $f'$ and $g'$ at each point, and for a continuous $u_0$. From the two conditions at $t = 0$, for all $x$, it shows @eq:weq-dalembert for $f(x - vt) + g(x + vt)$ at each $x$ and $t$. The integral is the integral of Mathlib. The form @eq:weq-general is an assumption here.
+:::
+
 ## A plucked string
 
 Pull a long string aside at one point into a triangle, hold it at rest, and let it go. Then $u_0 = 0$, and @eq:weq-dalembert gives two copies of the triangle at half the height, one moving to the left and one to the right. @fig:weq-pluck-split shows them.

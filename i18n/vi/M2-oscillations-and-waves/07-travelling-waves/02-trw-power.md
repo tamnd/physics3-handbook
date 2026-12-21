@@ -1,7 +1,7 @@
 ---
 title: Công suất và cường độ
 source: content/M2-oscillations-and-waves/07-travelling-waves/02-trw-power.md
-source_hash: "309f6b29"
+source_hash: "ddeb24f4"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
@@ -16,6 +16,10 @@ Hãy nhìn một điểm $x$ của một sợi dây đang mang một sóng. Ph�
 Tại $x$, sợi dây có độ dốc $\partial y/\partial x$. Lực kéo của phần bên trái tác dụng lên phần bên phải hướng dọc theo sợi dây, về phía bên trái. Thành phần của nó theo $x$ là $-F_\mathrm{T}$, và thành phần của nó theo $y$ là $-F_\mathrm{T}\,\partial y/\partial x$ với các độ dốc nhỏ (@fig:trw-end-force). Điểm đó chỉ chuyển động theo $y$, với vận tốc $\partial y/\partial t$. Công suất là lực nhân với vận tốc (@eq:power-force-velocity), nên phần bên trái thực hiện công lên phần bên phải với tốc độ
 $$ P = -F_\mathrm{T}\,\frac{\partial y}{\partial x}\,\frac{\partial y}{\partial t} . $$ {#eq:trw-power}
 Thành phần $-F_\mathrm{T}$ theo $x$ không thực hiện công, vì điểm đó không chuyển động theo $x$.
+:::
+
+::: lean der:trw-power
+Lean lấy @eq:trw-power làm định nghĩa của $P$. Với $v \ne 0$, $F_\mathrm{T} = \mu v^2$ và một sóng $y = f(x - vt)$ có $f$ khả vi, nó chỉ ra rằng $P = v(u_K + u_U)$, tức là @eq:trw-power-u. Với $\omega \ne 0$ và sóng điều hoà $y = A\cos(\omega x/v - \omega t)$, nó tìm hai đạo hàm riêng. Với tích phân của Mathlib trong một chu kì từ một thời điểm đầu bất kì, nó chỉ ra @eq:trw-power-harmonic.
 :::
 
 **Công suất của sóng** $P$ tại một điểm là năng lượng mà sóng mang qua điểm đó trong mỗi giây.

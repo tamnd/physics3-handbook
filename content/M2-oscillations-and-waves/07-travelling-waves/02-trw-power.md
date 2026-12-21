@@ -14,6 +14,10 @@ $$ P = -F_\mathrm{T}\,\frac{\partial y}{\partial x}\,\frac{\partial y}{\partial 
 The part $-F_\mathrm{T}$ along $x$ does no work, because the point does not move along $x$.
 :::
 
+::: lean der:trw-power
+Lean takes @eq:trw-power as the definition of $P$. For $v \ne 0$, $F_\mathrm{T} = \mu v^2$ and a wave $y = f(x - vt)$ with a differentiable $f$, it shows that $P = v(u_K + u_U)$, which is @eq:trw-power-u. For $\omega \ne 0$ and the harmonic wave $y = A\cos(\omega x/v - \omega t)$, it finds the two partial derivatives. With the integral of Mathlib over one period from any start, it then shows @eq:trw-power-harmonic.
+:::
+
 The **power of a wave** $P$ at a point is the energy that the wave carries past the point in each second.
 
 ::: figure fig:trw-end-force {fig=m2-07-end-force width=0.45}
