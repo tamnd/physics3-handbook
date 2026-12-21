@@ -5,11 +5,283 @@
 # These are the first core concepts of the shelf. A volume adds the rest in a pull request before its chapters start.
 
 # B1 Physics of Everyday Things
+# The source is docs/plan/volumes/B1.md, section 4. A home with only a chapter folder is a promise: the writer moves it
+# to the section when the chapter is written, and adds the Vietnamese term with the glossary in the same pull request.
+# Chapter 9 homes no concept: M2 and M6 are the homes of the harmonics, the timbre and the scales.
 - id: magnus-force
   term:
     en: Magnus force
-  home: B1/01-kicks-and-throws
-  prerequisites: [force]
+  home: B1/01-kicks-and-throws/03-kck-magnus
+  prerequisites: [force, drag-force]
+- id: lift-coefficient
+  term:
+    en: lift coefficient
+  home: B1/01-kicks-and-throws/03-kck-magnus
+  prerequisites: [magnus-force]
+- id: spin-parameter
+  term:
+    en: spin parameter
+  home: B1/01-kicks-and-throws/03-kck-magnus
+  prerequisites: [angular-velocity, magnus-force]
+- id: drag-length
+  term:
+    en: drag length
+  home: B1/01-kicks-and-throws/02-kck-drag
+  prerequisites: [drag-force]
+- id: drag-crisis
+  term:
+    en: drag crisis
+  forms:
+    en: [drag crises]
+  home: B1/01-kicks-and-throws/02-kck-drag
+  prerequisites: [drag-force]
+- id: knuckleball
+  term:
+    en: knuckleball
+  home: B1/01-kicks-and-throws/04-kck-spinning-paths
+  prerequisites: [magnus-force, drag-crisis]
+- id: ground-reaction-force
+  term:
+    en: ground reaction force
+  home: B1/02-running-and-jumping
+  prerequisites: [normal-force, impulse]
+- id: flight-time
+  term:
+    en: flight time
+  home: B1/02-running-and-jumping
+  prerequisites: [projectile-motion]
+- id: spring-mass-model
+  term:
+    en: spring-mass model
+  home: B1/02-running-and-jumping
+  prerequisites: [spring-constant, simple-harmonic-motion]
+- id: leg-stiffness
+  term:
+    en: leg stiffness
+  home: B1/02-running-and-jumping
+  prerequisites: [spring-mass-model]
+- id: contact-time
+  term:
+    en: contact time
+  home: B1/03-bounces-and-collisions
+  prerequisites: [coefficient-of-restitution, impulse]
+- id: centre-of-percussion
+  term:
+    en: centre of percussion
+  home: B1/03-bounces-and-collisions
+  prerequisites: [moment-of-inertia, impulse]
+- id: sweet-spot
+  term:
+    en: sweet spot
+  home: B1/03-bounces-and-collisions
+  prerequisites: [centre-of-percussion]
+- id: food-energy
+  term:
+    en: food energy
+  home: B1/04-the-body-as-an-engine
+  prerequisites: [energy]
+- id: basal-metabolic-rate
+  term:
+    en: basal metabolic rate
+  home: B1/04-the-body-as-an-engine
+  prerequisites: [power, food-energy]
+- id: metabolic-equivalent
+  term:
+    en: metabolic equivalent
+  home: B1/04-the-body-as-an-engine
+  prerequisites: [basal-metabolic-rate]
+- id: muscle-efficiency
+  term:
+    en: muscle efficiency
+  home: B1/04-the-body-as-an-engine
+  prerequisites: [work, food-energy]
+- id: evaporative-cooling
+  term:
+    en: evaporative cooling
+  home: B1/04-the-body-as-an-engine
+  prerequisites: [heat]
+- id: countersteering
+  term:
+    en: countersteering
+  home: B1/05-bicycles-and-balance
+  prerequisites: [torque, centripetal-force]
+- id: trail
+  term:
+    en: trail
+  home: B1/05-bicycles-and-balance
+  prerequisites: [torque]
+- id: self-stability
+  term:
+    en: self-stability
+  home: B1/05-bicycles-and-balance
+  prerequisites: [trail, gyroscope]
+- id: rolling-resistance
+  term:
+    en: rolling resistance
+  home: B1/05-bicycles-and-balance
+  prerequisites: [normal-force, rolling-without-slipping]
+- id: thermal-diffusivity
+  term:
+    en: thermal diffusivity
+  home: B1/06-cooking
+  prerequisites: [heat, heat-capacity]
+- id: diffusion-time
+  term:
+    en: diffusion time
+  home: B1/06-cooking
+  prerequisites: [thermal-diffusivity]
+- id: biot-number
+  term:
+    en: Biot number
+  home: B1/06-cooking
+  prerequisites: [thermal-diffusivity, newtons-law-of-cooling]
+- id: dielectric-heating
+  term:
+    en: dielectric heating
+  home: B1/06-cooking
+  prerequisites: [electric-dipole, electromagnetic-wave]
+- id: saturation-vapour-pressure
+  term:
+    en: saturation vapour pressure
+  home: B1/07-boiling-freezing-and-pressure
+  prerequisites: [temperature, ideal-gas]
+- id: boiling-point
+  term:
+    en: boiling point
+  home: B1/07-boiling-freezing-and-pressure
+  prerequisites: [saturation-vapour-pressure]
+- id: pressure-cooker
+  term:
+    en: pressure cooker
+  home: B1/07-boiling-freezing-and-pressure
+  prerequisites: [boiling-point]
+- id: freezing-point-depression
+  term:
+    en: freezing-point depression
+  home: B1/07-boiling-freezing-and-pressure
+  prerequisites: [temperature]
+- id: eutectic-point
+  term:
+    en: eutectic point
+  home: B1/07-boiling-freezing-and-pressure
+  prerequisites: [freezing-point-depression]
+- id: surface-tension
+  term:
+    en: surface tension
+  home: B1/08-water-at-small-scales
+  prerequisites: [force, energy]
+- id: laplace-pressure
+  term:
+    en: Laplace pressure
+  home: B1/08-water-at-small-scales
+  prerequisites: [surface-tension]
+- id: contact-angle
+  term:
+    en: contact angle
+  home: B1/08-water-at-small-scales
+  prerequisites: [surface-tension]
+- id: capillary-length
+  term:
+    en: capillary length
+  home: B1/08-water-at-small-scales
+  prerequisites: [surface-tension, weight]
+- id: capillary-rise
+  term:
+    en: capillary rise
+  home: B1/08-water-at-small-scales
+  prerequisites: [contact-angle, laplace-pressure]
+- id: secondary-flow
+  term:
+    en: secondary flow
+  home: B1/08-water-at-small-scales
+  prerequisites: [centripetal-force]
+- id: colour-vision
+  term:
+    en: colour vision
+  home: B1/10-colour-and-light
+  prerequisites: [wavelength, spectrum]
+- id: metamer
+  term:
+    en: metamer
+  forms:
+    en: [metamers]
+  home: B1/10-colour-and-light
+  prerequisites: [colour-vision]
+- id: additive-colour-mixing
+  term:
+    en: additive colour mixing
+  home: B1/10-colour-and-light
+  prerequisites: [colour-vision]
+- id: subtractive-colour-mixing
+  term:
+    en: subtractive colour mixing
+  home: B1/10-colour-and-light
+  prerequisites: [additive-colour-mixing]
+- id: rainbow
+  term:
+    en: rainbow
+  home: B1/10-colour-and-light
+  prerequisites: [dispersion]
+- id: rainbow-angle
+  term:
+    en: rainbow angle
+  home: B1/10-colour-and-light
+  prerequisites: [rainbow]
+- id: alexanders-dark-band
+  term:
+    en: Alexander's dark band
+  home: B1/10-colour-and-light
+  prerequisites: [rainbow-angle]
+- id: relative-humidity
+  term:
+    en: relative humidity
+  home: B1/11-weather-at-home
+  prerequisites: [saturation-vapour-pressure]
+- id: dew-point
+  term:
+    en: dew point
+  home: B1/11-weather-at-home
+  prerequisites: [relative-humidity]
+- id: cloud-base
+  term:
+    en: cloud base
+  home: B1/11-weather-at-home
+  prerequisites: [dew-point]
+- id: heat-index
+  term:
+    en: heat index
+  home: B1/11-weather-at-home
+  prerequisites: [relative-humidity, evaporative-cooling]
+- id: weather-front
+  term:
+    en: weather front
+  home: B1/11-weather-at-home
+  prerequisites: [temperature]
+- id: reaction-distance
+  term:
+    en: reaction distance
+  home: B1/12-safety
+  prerequisites: [velocity]
+- id: stopping-distance
+  term:
+    en: stopping distance
+  home: B1/12-safety
+  prerequisites: [reaction-distance, constant-acceleration]
+- id: crumple-zone
+  term:
+    en: crumple zone
+  home: B1/12-safety
+  prerequisites: [impulse, work]
+- id: helmet-liner
+  term:
+    en: helmet liner
+  home: B1/12-safety
+  prerequisites: [crumple-zone]
+- id: head-injury-criterion
+  term:
+    en: head injury criterion
+  home: B1/12-safety
+  prerequisites: [acceleration, helmet-liner]
 # B2 Energy and Environmental Physics
 - id: albedo
   term:
