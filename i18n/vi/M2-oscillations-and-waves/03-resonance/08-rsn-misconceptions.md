@@ -1,7 +1,7 @@
 ---
 title: Các quan niệm sai
 source: content/M2-oscillations-and-waves/03-resonance/08-rsn-misconceptions.md
-source_hash: "9f7dfdf4"
+source_hash: "f578efea"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Có năm quan niệm sai về cộng hưởng hay gặp, cả ở những học sinh giải được các bài tập của chương này. Mỗi quan niệm dưới đây đi kèm bằng chứng chống lại nó.
 
 ::: misconception mis:rsn-infinite (Ở cộng hưởng, biên độ trở nên vô hạn)
-Chỉ một dao động tử hoàn toàn không có tắt dần mới lớn lên không giới hạn. Khi có tắt dần, lực cưỡng bức ở $\omega_0$ cho biên độ ổn định $Q\,F_0/k$ của @eq:rsn-amplitude-at-resonance (@sec:rsn-response). Ở trạng thái ổn định, lực cản lấy đi đúng phần năng lượng mà lực cưỡng bức cung cấp trong mỗi chu kì. Một chiếc li có $Q = 900$, như chiếc li mô hình của @sec:rsn-glass-lab, dao động xa nhất là gấp 900 lần độ uốn mà một lực không đổi cùng độ lớn gây ra. Biên độ cũng cần thời gian để lớn lên, khoảng $2Q/\omega_0$ theo @eq:rsn-rise-time, nên một lực cưỡng bức ngắn không bao giờ đạt được ngay cả mức đó. Một công trình thật dao động xa sẽ thay đổi sự tắt dần và độ cứng của chính nó, và thường gãy, trước khi bất kì công thức nào cho một lò xo lí tưởng nói rằng nó phải gãy.
+Chỉ một dao động tử hoàn toàn không có tắt dần mới lớn lên không giới hạn. Khi có tắt dần, lực cưỡng bức ở $\omega_0$ cho biên độ ổn định $Q\,F_0/k$ của @eq:rsn-amplitude-at-resonance (@sec:rsn-response). Ở trạng thái ổn định, lực cản lấy đi đúng phần năng lượng mà lực cưỡng bức cung cấp trong mỗi chu kì. Một chiếc li có $Q = 900$, như chiếc li mô hình của @sec:rsn-glass-lab, dao động xa khoảng 900 lần độ uốn mà một lực không đổi cùng độ lớn gây ra. Biên độ cũng cần thời gian để lớn lên, khoảng $2Q/\omega_0$ theo @eq:rsn-rise-time, nên một lực cưỡng bức ngắn không bao giờ đạt được ngay cả mức đó. Một công trình thật dao động xa sẽ thay đổi sự tắt dần và độ cứng của chính nó, và thường gãy, trước khi bất kì công thức nào cho một lò xo lí tưởng nói rằng nó phải gãy.
 :::
 
 ::: misconception mis:rsn-in-step (Ở cộng hưởng, chuyển động cùng pha với lực)

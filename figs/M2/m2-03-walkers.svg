@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.87pt" height="169.85pt" viewBox="0 0 360.87 169.85">
 <!-- figure m2-03-walkers from figs/M2/m2-03-walkers.py, function walkers; fig:rsn-walkers -->
-<metadata id="m3-figure">{"name": "m2-03-walkers", "source": "figs/M2/m2-03-walkers.py", "function": "walkers", "labels": ["fig:rsn-walkers"], "sha256": "fb4199c92ea1573db54ebff56982bea956fce7736e615f4b53a25a2401e6a30b", "alt": "Two circles with forty dots on each, one dot for each walker at the phase of its sideways push. (a) Below the critical crowd, the dots are spread all round the circle, and the arrow of their mean from the centre is short. (b) Above the critical crowd, the dots bunch on one side of the circle, and the arrow of their mean is long and points toward them."}</metadata>
+<metadata id="m3-figure">{"name": "m2-03-walkers", "source": "figs/M2/m2-03-walkers.py", "function": "walkers", "labels": ["fig:rsn-walkers"], "sha256": "91e5a8f65603578a28c2729c2410c5f3343e6b65cf4783e85b8225709bd359d8", "alt": "Two circles with forty dots on each, one dot for each walker at the phase of its sideways push. (a) Below the critical crowd, the dots are spread all round the circle, and the arrow of their mean from the centre is short. (b) Above the critical crowd, the dots bunch on one side of the circle, and the arrow of their mean is long and points toward them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -138,16 +138,16 @@
 <path fill="#1f2328" d="M 60.42 26.66 C 60.42 25.61 59.57 24.77 58.53 24.77 C 57.48 24.77 56.64 25.61 56.64 26.66 C 56.64 27.7 57.48 28.55 58.53 28.55 C 59.57 28.55 60.42 27.7 60.42 26.66 Z M 60.42 26.66 "/>
 <path fill="#1f2328" d="M 82.84 75.94 C 82.84 75.17 82.21 74.54 81.44 74.54 C 80.67 74.54 80.05 75.17 80.05 75.94 C 80.05 76.71 80.67 77.33 81.44 77.33 C 82.21 77.33 82.84 76.71 82.84 75.94 Z M 82.84 75.94 "/>
 <g fill="#a1381b">
-<use xlink:href="#glyph-0-0" x="79.255" y="83.092"/>
+<use xlink:href="#glyph-0-0" x="66.134" y="90.03"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-0-1" x="87.102" y="83.092"/>
+<use xlink:href="#glyph-0-1" x="73.982" y="90.03"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-0-2" x="95.398" y="83.092"/>
-<use xlink:href="#glyph-0-3" x="99.564" y="83.092"/>
-<use xlink:href="#glyph-0-4" x="101.534" y="83.092"/>
-<use xlink:href="#glyph-0-5" x="105.7" y="83.092"/>
+<use xlink:href="#glyph-0-2" x="82.278" y="90.03"/>
+<use xlink:href="#glyph-0-3" x="86.443" y="90.03"/>
+<use xlink:href="#glyph-0-4" x="88.414" y="90.03"/>
+<use xlink:href="#glyph-0-5" x="92.58" y="90.03"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="28.348" y="162.262"/>
@@ -240,16 +240,16 @@
 <path fill="#1f2328" d="M 324.24 42.8 C 324.24 41.75 323.39 40.91 322.35 40.91 C 321.3 40.91 320.46 41.75 320.46 42.8 C 320.46 43.84 321.3 44.69 322.35 44.69 C 323.39 44.69 324.24 43.84 324.24 42.8 Z M 324.24 42.8 "/>
 <path fill="#1f2328" d="M 280.66 75.94 C 280.66 75.17 280.04 74.54 279.27 74.54 C 278.5 74.54 277.88 75.17 277.88 75.94 C 277.88 76.71 278.5 77.33 279.27 77.33 C 280.04 77.33 280.66 76.71 280.66 75.94 Z M 280.66 75.94 "/>
 <g fill="#a1381b">
-<use xlink:href="#glyph-0-0" x="291.781" y="65.759"/>
+<use xlink:href="#glyph-0-0" x="263.962" y="90.03"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-0-1" x="299.629" y="65.759"/>
+<use xlink:href="#glyph-0-1" x="271.81" y="90.03"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-0-2" x="307.925" y="65.759"/>
-<use xlink:href="#glyph-0-3" x="312.09" y="65.759"/>
-<use xlink:href="#glyph-0-6" x="314.061" y="65.759"/>
-<use xlink:href="#glyph-0-7" x="318.227" y="65.759"/>
+<use xlink:href="#glyph-0-2" x="280.105" y="90.03"/>
+<use xlink:href="#glyph-0-3" x="284.271" y="90.03"/>
+<use xlink:href="#glyph-0-6" x="286.242" y="90.03"/>
+<use xlink:href="#glyph-0-7" x="290.408" y="90.03"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="233.671" y="162.262"/>

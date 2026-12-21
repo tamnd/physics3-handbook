@@ -1,7 +1,7 @@
 ---
 title: Hai cây cầu
 source: content/M2-oscillations-and-waves/03-resonance/01-rsn-bridges.md
-source_hash: "13a134c0"
+source_hash: "16e600d0"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Một sự đung đưa 8 cm về mỗi bên không nguy hiểm cho thép của c
 
 Các kĩ sư đo sự tắt dần của các mode ngang và tìm được 0,6 tới 0,8 % của độ tắt dần tới hạn [@dallard2001]. Theo ngôn ngữ của Chương 2, tỉ số $b/b_\mathrm{c} = \gamma/2\omega_0$ vào khoảng 0,007, nên $Q = \omega_0/\gamma \approx 70$. Một mặt cầu như vậy, một khi bị đẩy, sẽ đung đưa khoảng 70 chu kì trước khi năng lượng của nó giảm đi $e^{-2\pi}$ lần. Đó là sự tắt dần yếu, điển hình cho một kết cấu thép.
 
-Cái gì đã đẩy nó? Một người đi bộ đẩy xuống mặt đất ở mỗi bước, hướng xuống và cũng hơi lệch sang bên: sang trái với chân trái và sang phải với chân phải. Lực đẩy thẳng đứng lặp lại một lần mỗi bước, gần 2,0 Hz với một bước đi bình thường. Lực đẩy ngang chỉ lặp lại một lần sau hai bước, nên tần số của nó bằng một nửa nhịp bước, gần 1 Hz [@dallard2001]. @fig:rsn-bridge-frequencies đặt các con số này trên cùng một trục. Lực đẩy ngang của người đi bộ nằm gần các mode 0,8 Hz và 1,0 Hz, nhưng xa mode thứ nhất của nhịp giữa ở 0,49 Hz, mode cũng đã đung đưa.
+Cái gì đã đẩy nó? Một người đi bộ đẩy xuống mặt đất ở mỗi bước, hướng xuống và cũng hơi lệch sang bên: sang trái với chân trái và sang phải với chân phải. Lực đẩy thẳng đứng lặp lại một lần mỗi bước, gần 2,0 Hz với một bước đi bình thường. Lực đẩy ngang chỉ lặp lại một lần sau hai bước, nên tần số của nó bằng một nửa nhịp bước, gần 1 Hz [@dallard2001]. @fig:rsn-bridge-frequencies đặt các con số này trên cùng một trục. Lực đẩy ngang của người đi bộ nằm gần các mode 0,8 Hz và 1,0 Hz, nhưng xa mode thứ nhất của nhịp giữa ở 0,48 Hz, mode cũng đã đung đưa.
 
 ::: figure fig:rsn-bridge-frequencies {fig=m2-03-bridge-frequencies width=1}
 Các tần số của hai cây cầu và của các lực tác dụng lên chúng. Trên: các mode ngang của cầu Thiên niên kỉ đã đung đưa vào tháng 6 năm 2000, và các lực đẩy của người đi bộ, theo phương ngang gần 1 Hz và theo phương thẳng đứng gần 2 Hz. Các kĩ sư thấy rằng mọi cây cầu có một mode ngang dưới khoảng 1,3 Hz đều có thể đung đưa theo cách này [@dallard2001]. Chấm đặc là tần số của một cây cầu, và chấm rỗng là tần số của một lực đẩy. Dưới: cầu Tacoma Narrows ngày 7 tháng 11 năm 1940. Buổi sáng, nó chuyển động lên xuống ở 0,60 Hz rồi xoắn ở 0,23 Hz và 0,20 Hz [@fuller2000]. Gió của buổi sáng đó tách xoáy khỏi mặt cầu ở khoảng 1 Hz [@billah1991].
@@ -30,7 +30,7 @@ Các tần số của hai cây cầu và của các lực tác dụng lên chún
 
 Cầu Tacoma Narrows là một cầu treo có nhịp chính dài 2800 foot (853 m), và chỉ rộng 39 foot (11,9 m). Nó được làm cứng bằng các dầm bản đặc cao 8 foot (2,4 m) dọc theo hai mép [@fuller2000]. Cầu được thông xe ngày 1 tháng 7 năm 1940. Ngay từ đầu, mặt cầu đã nhấp nhô thành sóng, nên được đặt biệt danh là Galloping Gertie. Cho tới tháng 11, người ta chỉ thấy các chuyển động thẳng đứng, với 0 tới 8 nút giữa hai tháp. Chuyển động thường gặp nhất không có nút và lặp lại 8 lần một phút, với tới 2 foot giữa điểm cao nhất và thấp nhất. Độ lớn của chuyển động không theo gió. Có lúc mặt cầu dịch chuyển vài foot trong gió 3 hay 4 dặm một giờ, có lúc lại đứng yên trong gió 35 dặm một giờ.
 
-Sáng ngày 7 tháng 11 năm 1940, gió thổi ở 40 tới 45 dặm một giờ (65 tới 72 km/h), mạnh hơn mọi cơn gió mà cây cầu đã gặp. Lúc 9 giờ 30, nhịp chính chuyển động lên xuống thành tám hay chín đoạn, ở 36 dao động một phút (0,60 Hz), với khoảng 3 foot giữa điểm cao nhất và điểm thấp nhất. Khoảng 10 giờ, chuyển động đột ngột thay đổi. Nhịp cầu bắt đầu xoắn quanh đường trục giữa, thành hai đoạn với một nút ở giữa nhịp, ở 14 rồi 12 lần xoắn một phút (0,23 và 0,20 Hz). Trong vài phút, góc xoắn tăng lên 35° về mỗi phía, tới mức từ một đầu cầu có thể thấy mặt đường ở một bên và mặt dưới của nó ở bên kia. Nhịp chính bị vỡ ngay sau 11 giờ.
+Sáng ngày 7 tháng 11 năm 1940, gió thổi ở 40 tới 45 dặm một giờ (64 tới 72 km/h), mạnh hơn mọi cơn gió mà cây cầu đã gặp. Lúc 9 giờ 30, nhịp chính chuyển động lên xuống thành tám hay chín đoạn, ở 36 dao động một phút (0,60 Hz), với khoảng 3 foot giữa điểm cao nhất và điểm thấp nhất. Khoảng 10 giờ, chuyển động đột ngột thay đổi. Nhịp cầu bắt đầu xoắn quanh đường trục giữa, thành hai đoạn với một nút ở giữa nhịp, ở 14 rồi 12 lần xoắn một phút (0,23 và 0,20 Hz). Trong vài phút, góc xoắn tăng lên 35° về mỗi phía, tới mức từ một đầu cầu có thể thấy mặt đường ở một bên và mặt dưới của nó ở bên kia. Nhịp chính bị vỡ ngay sau 11 giờ.
 
 Một luồng gió đều đẩy mặt cầu, và mặt cầu xoắn ở một tần số của riêng nó. Lúc đầu, các kĩ sư thời đó đổ lỗi cho các xoáy mà gió tách ra khỏi một vật thành một dãy đều đặn, luân phiên từ phía trên và phía dưới của nó. Đó là một lực biến thiên tuần hoàn. Nhưng Billah và Scanlan ước lượng rằng gió của buổi sáng đó tách xoáy khỏi mặt cầu ở khoảng 1 Hz, gấp năm lần tần số xoắn [@billah1991].
 
@@ -39,7 +39,7 @@ Một luồng gió đều đẩy mặt cầu, và mặt cầu xoắn ở một t
 Hai cây cầu đặt ra những câu hỏi mà một dao động tử duy nhất có thể trả lời.
 
 1. Khi một lực biến thiên ở đúng tần số riêng của một dao động tử, chuyển động lớn tới đâu? Cái gì đặt ra giới hạn?
-2. Lực phải có tần số gần tần số riêng tới mức nào? Lực đẩy của người đi bộ gần 1 Hz thì xa 0,49 Hz. Nó có gần 0,8 Hz không?
+2. Lực phải có tần số gần tần số riêng tới mức nào? Lực đẩy của người đi bộ gần 1 Hz thì xa 0,48 Hz. Nó có gần 0,8 Hz không?
 3. Sau khi lực bắt đầu tác dụng, chuyển động cần bao lâu để lớn lên?
 4. Điều gì xảy ra nếu lực phụ thuộc vào chính chuyển động, như lực đẩy của một người đi bộ trên mặt cầu đang đung đưa có thể như vậy, hay lực của gió lên một mặt cầu đang xoắn?
 

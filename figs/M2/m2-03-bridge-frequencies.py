@@ -12,12 +12,12 @@ rate at which the wind of that morning shed vortices from the deck, about 1 Hz b
 from phb.figlib import FULL, figure, style
 from phb.figlib import physics as ph
 
-MB_MODES = ((0.49, "centre 1"), (0.8, "south"), (1.0, "centre 2"))
+MB_MODES = ((0.48, "centre 1"), (0.8, "south"), (1.0, "centre 2"))
 TN = {"vertical": 36 / 60, "twist": 12 / 60, "twist_first": 14 / 60, "vortex": 1.0}
 assert round(TN["vertical"], 2) == 0.60 and round(TN["twist"], 2) == 0.20
 
 ALT = ("Two rows on one frequency axis from 0 to 2.4 hertz. In the row of the Millennium Bridge, dots mark its "
-       "sideways modes at 0.49, 0.8 and 1.0 hertz, and a shaded band below 1.3 hertz marks the bridges that can sway"
+       "sideways modes at 0.48, 0.8 and 1.0 hertz, and a shaded band below 1.3 hertz marks the bridges that can sway"
        " like it. Hollow dots mark the sideways push of walkers near 1 hertz and their vertical push near 2 hertz. "
        "In the row of the Tacoma Narrows bridge, dots mark the twisting at 0.20 and 0.23 hertz and the vertical "
        "motion at 0.60 hertz. A hollow dot marks the vortices of the wind near 1 hertz, far from the twisting.")
