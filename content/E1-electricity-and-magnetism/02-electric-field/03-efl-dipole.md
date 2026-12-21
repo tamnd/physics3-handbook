@@ -70,7 +70,7 @@ How large is the error of @eq:efl-dipole-axis at $z = 5d$?
 Divide the exact field @eq:efl-dipole-axis-exact by the far field @eq:efl-dipole-axis:
 $$ \frac{E_\text{exact}}{E_\text{far}} = \frac{z^4}{(z^2 - d^2/4)^2} = \left(1 - \frac{d^2}{4z^2}\right)^{-2} . $$
 <!-- phb:allow U003 d is the distance between the charges, not a differential, and x is a small pure number -->
-At $z = 5d$, $d^2/(4z^2) = 1/100$, and the ratio is $0.99^{-2} = 1.020$. The far field is 2.0 % too small. On the bisector the ratio is $(1 + d^2/4y^2)^{-3/2} = 1.01^{-3/2} = 0.985$ at $y = 5d$, so there the far field is 1.5 % too large. For small $x$, $(1 - x)^{-2} \approx 1 + 2x$: the error falls as $d^2/z^2$, by a factor of 4 each time the distance doubles (@fig:efl-dipole-error).
+At $z = 5d$, $d^2/(4z^2) = 1/100$, and the ratio is $0.99^{-2} = 1.020$. The far field is 2.0 % too small. On the bisector the ratio is $(1 + d^2/4y^2)^{-3/2} = 1.01^{-3/2} = 0.985$ at $y = 5d$, so there the far field is 1.5 % too large. For small $x$, $(1 - x)^{-2} \approx 1 + 2x$: the error falls as $d^2/z^2$, by a factor of 4 each time the distance doubles (@fig:efl-dipole-error). The program `sims/E1/fieldlines` computes the same ratios from the exact fields: 1.0203 on the axis and 0.9852 on the bisector.
 :::
 
 ::: figure fig:efl-dipole-error {fig=e1-02-dipole-error width=0.8}
