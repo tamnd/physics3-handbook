@@ -1,0 +1,50 @@
+# M1, chapter 11, fig:field-lines-two-bodies and ex:zero-field. The field of the Earth and the Moon, as in
+# figs/M1/m1-11-field-lines-two-bodies.py: the sum of two inverse-square fields with the mass ratio 81.30 and the
+# distance d = 3.844e8 m, in units of GM_E/d^2 = 2.698 mm/s^2. The reader moves a point along the line from the
+# Earth to the Moon, at x/d from 0.60 to 0.94, and sees the two pulls on it. They cancel at x = d/(1 + 1/sqrt(81.30))
+# = 0.900 d, 346 thousand km from the Earth, the point of ex:zero-field. At the start value, 0.90, the point sits at
+# the zero of the still picture.
+inputs:
+  - key: x
+    label:
+      en: "Distance from the Earth, <var>x</var>/<var>d</var>"
+      vi: "Khoảng cách từ Trái Đất, <var>x</var>/<var>d</var>"
+    min: 0.6
+    max: 0.94
+    step: 0.01
+    start: 0.9
+readout:
+  - key: gE
+    label:
+      en: "Pull of the Earth, <var>g</var><sub>E</sub>"
+      vi: "Lực hút của Trái Đất, <var>g</var><sub>E</sub>"
+    unit: "mm/s²"
+    digits: 2
+  - key: gM
+    label:
+      en: "Pull of the Moon, <var>g</var><sub>M</sub>"
+      vi: "Lực hút của Mặt Trăng, <var>g</var><sub>M</sub>"
+    unit: "mm/s²"
+    digits: 2
+say:
+  earth:
+    en: "At {x} d, {kkm} thousand km from the Earth, the pull of the Earth is the larger one, and the field points toward the Earth."
+    vi: "Ở {x} d, cách Trái Đất {kkm} nghìn km, lực hút của Trái Đất lớn hơn, và trường hướng về Trái Đất."
+  zero:
+    en: "At {x} d, {kkm} thousand km from the Earth, the two pulls almost cancel. The field is zero at 0.900 d, where (d − x)/x is 1/√81.30."
+    vi: "Ở {x} d, cách Trái Đất {kkm} nghìn km, hai lực hút gần như triệt tiêu nhau. Trường bằng không ở 0,900 d, nơi (d − x)/x bằng 1/√81,30."
+  moon:
+    en: "At {x} d, {kkm} thousand km from the Earth, the Moon is close and its pull is the larger one: the field points toward the Moon."
+    vi: "Ở {x} d, cách Trái Đất {kkm} nghìn km, Mặt Trăng ở gần và lực hút của nó lớn hơn: trường hướng về Mặt Trăng."
+checks:
+  # ex:zero-field: the field is zero at x = d/(1 + 1/sqrt(81.30)) = 0.900 d = 3.46e8 m from the Earth
+  - in: {}
+    out: {x0: 0.9001662358271496, kkm: 346, gE: 3.3303199064995495, gM: 3.3180309031545345, say: zero}
+  - in: {x: 0.6}
+    out: {gE: 7.4932197896239865, gM: 0.20737693144715824, kkm: 231, say: earth}
+  - in: {x: 0.94}
+    out: {gE: 3.052918882146486, gM: 9.216752508762575, say: moon}
+  - in: {x: 0.89}
+    out: {say: earth}
+  - in: {x: 0.91}
+    out: {say: moon}

@@ -1,0 +1,65 @@
+# M1, chapter 11, fig:tunnel-through-earth and ex:tunnel-period. A ball dropped at rest into a straight tunnel through
+# the Earth, with no friction and no air, as in figs/M1/m1-11-tunnel-through-earth.py. (a) A uniform Earth (GM_E and
+# the mean radius R = 6371 km): in a tunnel at the distance d from the centre the ball moves as h R cos(omega t), with
+# h = sqrt(1 - d^2) and omega = sqrt(GM/R^3), and reaches the far end after pi/omega = 42.2 min for every d. (b) A
+# tunnel through the centre: the uniform Earth, and PREM (velocity Verlet in 1 s steps with g(r) of prem_profile in
+# figs/M1/_m1_11.py), where the ball arrives after 38.2 min and passes the centre at 9.9 km/s. The reader sets d and
+# the time t. At the start values, d = 0.45 R as in the still picture and t = 0, both balls are at rest at the end.
+inputs:
+  - key: d
+    label:
+      en: "Distance of the tunnel from the centre, <var>d</var>/<var>R</var>"
+      vi: "Khoảng cách từ đường hầm đến tâm, <var>d</var>/<var>R</var>"
+    min: 0
+    max: 0.9
+    step: 0.05
+    start: 0.45
+  - key: t
+    label:
+      en: "Time after the drop, <var>t</var> (min)"
+      vi: "Thời gian sau khi thả, <var>t</var> (phút)"
+    min: 0
+    max: 45
+    step: 1
+    start: 0
+readout:
+  - key: vu
+    label:
+      en: "Speed in the tunnel at <var>d</var>, uniform Earth"
+      vi: "Tốc độ trong đường hầm ở <var>d</var>, Trái Đất đồng nhất"
+    unit: "km/s"
+    digits: 2
+  - key: vp
+    label:
+      en: "Speed through the centre, PREM"
+      vi: "Tốc độ qua tâm, PREM"
+    unit: "km/s"
+    digits: 2
+say:
+  start:
+    en: "Both balls are at rest at the end of their tunnels. The tunnel at {d} R is {len} km long, and the ball in a uniform Earth takes 42.2 min to cross it, the same as through the centre."
+    vi: "Cả hai quả bóng đứng yên ở đầu đường hầm. Đường hầm ở {d} R dài {len} km, và quả bóng trong Trái Đất đồng nhất mất 42,2 phút để đi hết nó, như khi đi qua tâm."
+  going:
+    en: "After {t} min the ball in the tunnel at {d} R moves at {vu} km/s. Through the centre of the PREM Earth a ball moves at {vp} km/s."
+    vi: "Sau {t} phút quả bóng trong đường hầm ở {d} R chuyển động với tốc độ {vu} km/s. Qua tâm của Trái Đất PREM, một quả bóng chuyển động với tốc độ {vp} km/s."
+  prem:
+    en: "After {t} min the ball of the PREM Earth has reached the far side, at 38.2 min, and comes back. The ball of the uniform Earth arrives at 42.2 min, whatever d is."
+    vi: "Sau {t} phút quả bóng của Trái Đất PREM đã đến phía bên kia, lúc 38,2 phút, và quay lại. Quả bóng của Trái Đất đồng nhất đến lúc 42,2 phút, dù d bằng bao nhiêu."
+  back:
+    en: "After {t} min both balls have reached the far side and come back: after 42.2 min in a uniform Earth, for every tunnel, and after 38.2 min through the PREM Earth."
+    vi: "Sau {t} phút cả hai quả bóng đã đến phía bên kia và quay lại: sau 42,2 phút trong Trái Đất đồng nhất, với mọi đường hầm, và sau 38,2 phút qua Trái Đất PREM."
+checks:
+  # ex:tunnel-period and the caption: 42.2 min to the far side of a uniform Earth for any tunnel, 38.2 min and 9.9 km/s
+  # at the centre for PREM (2291 steps of 1 s, as T_PREM of the still program); T = 2 pi sqrt(R^3/GM) = 84.3 min
+  - in: {}
+    out: {vu: 0, vp: 0, half: 42.17364760581441, tprem: 38.18333333333333, vpc: 9.919150507300726, len: 11379, say: start}
+  - in: {t: 10}
+    out: {vu: 4.788545549132307, vp: 5.957880581399995, say: going}
+  - in: {t: 39}
+    out: {say: prem}
+  - in: {t: 43}
+    out: {say: back}
+  - in: {d: 0, t: 21}
+    out: {vu: 7.909626552466348, vp: 9.682771523689732, len: 12742}
+  - in: {d: 0.9, t: 21}
+    out: {vu: 3.4477262823346813, len: 5554}

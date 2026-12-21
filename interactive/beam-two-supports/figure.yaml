@@ -1,0 +1,51 @@
+# M1, chapter 10, fig:beam-two-supports. A plank of 4.0 m and 30 kg on the supports A at 0.50 m and B at 3.00 m from
+# its left end, and a person of 60 kg at the position x from the left end, with g = 9.81 m/s^2 as in the text. The
+# torques about each support give F_A = [M g (3.00 - 2.00) + m g (3.00 - x)]/2.50 and F_B = (M + m) g - F_A, the
+# functions fa and fb of the still picture figs/M1/m1-10-beam-two-supports.py. F_A reaches zero at x = 3.50 m; past
+# that point the supports would need F_A < 0, a pull down, which a support cannot give, and the plank tips about B.
+# At the start value, x = 3.50 m, the person stands where the still picture draws the person in ink.
+inputs:
+  - key: x
+    label:
+      en: "Position of the person, <var>x</var> (m)"
+      vi: "Vị trí của người, <var>x</var> (m)"
+    min: 0
+    max: 4
+    step: 0.05
+    start: 3.5
+readout:
+  - key: fa
+    label:
+      en: "<var>F</var><sub>A</sub>"
+      vi: "<var>F</var><sub>A</sub>"
+    unit: "N"
+    digits: 0
+  - key: fb
+    label:
+      en: "<var>F</var><sub>B</sub>"
+      vi: "<var>F</var><sub>B</sub>"
+    unit: "N"
+    digits: 0
+say:
+  rest:
+    en: "With the person at {x} m, the support A pushes up with {fa} N and B with {fb} N. Together they carry the weight of the plank and the person, 883 N."
+    vi: "Khi người đứng ở {x} m, giá đỡ A đẩy lên với lực {fa} N và B với lực {fb} N. Hai lực cùng nhau đỡ trọng lượng của tấm ván và người, 883 N."
+  edge:
+    en: "At 3.50 m the force of A has fallen to zero, and B carries all 883 N. The torques of the person and of the plank about B cancel. One more step and the plank tips."
+    vi: "Ở 3,50 m lực của A giảm về không, và B đỡ toàn bộ 883 N. Mômen lực của người và của tấm ván quanh B triệt tiêu nhau. Thêm một bước nữa là tấm ván lật."
+  tips:
+    en: "Past 3.50 m the support A would have to pull the plank down with {fan} N, and it cannot. The plank tips about B, and the person falls with it."
+    vi: "Quá 3,50 m giá đỡ A sẽ phải kéo tấm ván xuống với lực {fan} N, và nó không làm được. Tấm ván lật quanh B, và người ngã theo."
+checks:
+  # the text: F_A + F_B = 883 N at every x, F_A = 0 at x = 3.50 m; the still program: F_A = 117.72 N and
+  # F_B = 765.18 N with the person over B
+  - in: {}
+    out: {fa: 0, fb: 882.9000000000001, sum: 882.9000000000001, say: edge}
+  - in: {x: 3}
+    out: {fa: 117.72, fb: 765.1800000000001, say: rest}
+  - in: {x: 0}
+    out: {fa: 824.0400000000002, fb: 58.8599999999999, sum: 882.9000000000001, say: rest}
+  - in: {x: 1}
+    out: {fa: 588.6, fb: 294.30000000000007}
+  - in: {x: 4}
+    out: {fa: -117.72, fan: 117.72, fb: 1000.6200000000001, sum: 882.9000000000001, say: tips}

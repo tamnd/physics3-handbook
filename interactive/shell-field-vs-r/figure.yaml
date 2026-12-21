@@ -1,0 +1,57 @@
+# M1, chapter 11, fig:shell-field-vs-r and eq:shell-theorem. The field of a thin uniform shell of radius R at the
+# distance r from its centre, in units of GM/R^2, as in figs/M1/m1-11-shell-field-vs-r.py: the line of the shell
+# theorem (0 inside, R^2/r^2 outside) and the sum of the pulls of 2000 rings (ring_field of figs/M1/_m1_11.py). The
+# reader moves the test mass from the centre to 3 R. The sum agrees with the theorem to better than 2e-3 at the nine
+# dots of the still picture; inside it is zero to 1e-4 at 0.95 R; on the shell itself it gives 0.500, half way up the
+# jump. At the start value, r = 1.6 R, the test mass is at one of the nine dots of the still picture.
+inputs:
+  - key: r
+    label:
+      en: "Distance of the test mass from the centre, <var>r</var>/<var>R</var>"
+      vi: "Khoảng cách từ vật thử đến tâm, <var>r</var>/<var>R</var>"
+    min: 0
+    max: 3
+    step: 0.05
+    start: 1.6
+readout:
+  - key: gs
+    label:
+      en: "Sum over 2000 rings"
+      vi: "Tổng theo 2000 vòng"
+    unit: "<var>GM</var>/<var>R</var><sup>2</sup>"
+    digits: 3
+  - key: gth
+    label:
+      en: "Shell theorem"
+      vi: "Định lý vỏ cầu"
+    unit: "<var>GM</var>/<var>R</var><sup>2</sup>"
+    digits: 3
+say:
+  inside:
+    en: "At {r} R the test mass is inside the shell. The pulls of the near and the far parts of the shell cancel, and the sum over 2000 rings gives {gs}."
+    vi: "Ở {r} R vật thử nằm bên trong vỏ cầu. Lực hút của phần gần và phần xa của vỏ cầu triệt tiêu nhau, và tổng theo 2000 vòng cho {gs}."
+  jump:
+    en: "On the shell the field jumps from 0 to GM/R². Exactly at r = R the sum over 2000 rings gives {gs}, half way up the jump."
+    vi: "Trên vỏ cầu trường nhảy từ 0 lên GM/R². Đúng tại r = R tổng theo 2000 vòng cho {gs}, ở giữa bước nhảy."
+  outside:
+    en: "At {r} R the shell pulls as if all its mass were at its centre: GM/r² is {gth} GM/R², and the sum over 2000 rings gives {gs}."
+    vi: "Ở {r} R vỏ cầu hút như thể toàn bộ khối lượng của nó nằm ở tâm: GM/r² bằng {gth} GM/R², và tổng theo 2000 vòng cho {gs}."
+checks:
+  # the asserts of the still picture: the sums of 2000 rings at 0.2, 0.5, 0.8, 0.95, 1.05, 1.25, 1.6, 2.0 and 2.6 R
+  # are the shell theorem to 2e-3 (the numbers are ring_field of _m1_11.py)
+  - in: {}
+    out: {gsum: 0.39062515039395446, gs: 0.391, gth: 0.39062499999999994, say: outside}
+  - in: {r: 0}
+    out: {gs: 0, gth: 0, say: inside}
+  - in: {r: 0.5}
+    out: {gsum: -1.8277081973940264e-07, gs: 0, gth: 0, say: inside}
+  - in: {r: 0.95}
+    out: {gsum: -2.0553311479670244e-05, gs: 0, say: inside}
+  - in: {r: 1}
+    out: {gsum: 0.5000000128510264, gs: 0.5, gth: 1, say: jump}
+  - in: {r: 1.05}
+    out: {gsum: 0.9070500578755591, gth: 0.9070294784580498, say: outside}
+  - in: {r: 2}
+    out: {gsum: 0.2500000571158257, gth: 0.25, say: outside}
+  - in: {r: 3}
+    out: {gsum: 0.11111112717492608, gs: 0.111, gth: 0.1111111111111111, say: outside}

@@ -1,0 +1,60 @@
+# M1, chapter 10, fig:stability-energy and def:tipping-angle. A box of width b = 0.40 m and height h = 0.80 m, its
+# centre of gravity G at its centre, tilted by phi about its lower right edge. The height of G is
+# y(phi) = (h/2) cos(phi) + (b/2) sin(phi), the function y_cg of the still picture figs/M1/m1-10-stability-energy.py:
+# 0.40 m upright, a maximum of sqrt(b^2 + h^2)/2 = 0.447 m at tan(phi_tip) = b/h, phi_tip = 26.6 degrees, and 0.20 m
+# on its side. The vertical through G passes at x_G = (b/2) cos(phi) - (h/2) sin(phi) from the edge: inside the base
+# (x_G > 0) the weight turns the box back, outside it (x_G < 0) the weight turns it over. The reader tilts the box. At
+# the start value, 15 degrees, the box is the middle box of the still picture.
+inputs:
+  - key: phi
+    label:
+      en: "Tilt, <var>φ</var> (°)"
+      vi: "Góc nghiêng, <var>φ</var> (°)"
+    min: 0
+    max: 90
+    step: 0.5
+    start: 15
+readout:
+  - key: y
+    label:
+      en: "Height of the centre of gravity, <var>y</var>"
+      vi: "Độ cao của trọng tâm, <var>y</var>"
+    unit: "m"
+    digits: 3
+  - key: d
+    label:
+      en: "Vertical through it, from the edge"
+      vi: "Đường thẳng đứng qua trọng tâm, cách mép"
+    unit: "m"
+    digits: 3
+say:
+  upright:
+    en: "The box stands upright. Its centre of gravity is {y} m high, and the vertical through it falls {d} m inside the edge."
+    vi: "Hộp đứng thẳng. Trọng tâm của nó cao {y} m, và đường thẳng đứng qua trọng tâm nằm bên trong mép {d} m."
+  back:
+    en: "At {phi} degrees the centre of gravity has risen to {y} m. The vertical through it still falls {d} m inside the edge, so the weight turns the box back: let go, and it falls back."
+    vi: "Ở {phi} độ trọng tâm đã lên cao {y} m. Đường thẳng đứng qua trọng tâm vẫn nằm bên trong mép {d} m, nên trọng lực làm hộp quay trở lại: thả tay ra, hộp trở về vị trí đứng."
+  edge:
+    en: "At {phi} degrees, the tipping angle, the centre of gravity is at its highest, {y} m, straight above the edge. The box balances, but the least push makes it fall one way or the other."
+    vi: "Ở {phi} độ, góc lật, trọng tâm ở cao nhất, {y} m, ngay trên mép. Hộp cân bằng, nhưng một cái đẩy nhỏ nhất cũng làm nó đổ về phía này hoặc phía kia."
+  over:
+    en: "At {phi} degrees the centre of gravity is past the top of the hill, at {y} m, and the vertical through it falls {d} m outside the edge. The weight turns the box over: let go, and it falls on its side."
+    vi: "Ở {phi} độ trọng tâm đã qua đỉnh đồi, ở {y} m, và đường thẳng đứng qua trọng tâm nằm bên ngoài mép {d} m. Trọng lực làm hộp đổ: thả tay ra, hộp đổ nằm nghiêng."
+  side:
+    en: "The box lies on its side. Its centre of gravity is down to {y} m, lower than when it stood upright, so this is a stable state too."
+    vi: "Hộp nằm nghiêng. Trọng tâm của nó xuống còn {y} m, thấp hơn khi đứng thẳng, nên đây cũng là một trạng thái bền."
+checks:
+  # the text: y = 0.40 m upright, 0.447 m at the most at phi_tip = 26.6 degrees, and the still program: 0.4381 m at
+  # 15 degrees, 0.20 m on the side
+  - in: {}
+    out: {y: 0.4381341395361315, d: 0.08965754721680538, xg: 0.08965754721680538, tip: 26.56505117707799, ymax: 0.4472135954999579, say: back}
+  - in: {phi: 0}
+    out: {y: 0.4, d: 0.2, say: upright}
+  - in: {phi: 26.5}
+    out: {y: 0.4472133072627718, d: 0.0005077470764815184, say: edge}
+  - in: {phi: 27}
+    out: {y: 0.44720070962325653, xg: -0.0033948950581451087, d: 0.0033948950581451087, say: over}
+  - in: {phi: 45}
+    out: {y: 0.42426406871192857, d: 0.14142135623730948, say: over}
+  - in: {phi: 90}
+    out: {y: 0.20000000000000004, d: 0.4, say: side}
