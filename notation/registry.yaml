@@ -58,6 +58,8 @@ symbols:
         meaning: the wave number
       - scope: M2/05-many-oscillators
         meaning: the wave number
+      - scope: F3/02-series
+        meaning: 'the spring constant of a minimum, $U''''(x_0)$'
   - latex: '\varepsilon_0'
     macro: '\varepsilon_0'
     meaning: the vacuum permittivity
@@ -113,6 +115,8 @@ symbols:
     local:
       - scope: E1/07-magnetic-field
         meaning: the potential energy of a magnetic dipole in a field
+      - scope: F3/02-series
+        meaning: the potential energy
   - latex: 'W'
     meaning: the work done on a charge by the electric force
     volume: E1
@@ -421,6 +425,9 @@ symbols:
     macro: '\sigma'
     meaning: the conductivity of a metal
     volume: E1
+    local:
+      - scope: F3/02-series
+        meaning: the distance at which the Lennard-Jones potential is zero
   - latex: 'N_\text{p}'
     macro: 'N_\text{p}'
     meaning: the number of turns of the primary coil of a transformer
@@ -439,6 +446,8 @@ symbols:
         meaning: the angular momentum of a charge on an orbit
       - scope: M2/05-many-oscillators
         meaning: the length of a chain from one fixed end to the other
+      - scope: F3/02-series
+        meaning: the length of a pendulum
   - latex: '\Phi_B'
     macro: '\Phi_B'
     meaning: the magnetic flux through all the turns of a coil
@@ -633,6 +642,9 @@ symbols:
     macro: 'x_0'
     meaning: the position at t = 0
     volume: M2
+    local:
+      - scope: F3/02-series
+        meaning: the position of a stable equilibrium
   - latex: 'v_0'
     macro: 'v_0'
     meaning: the velocity at t = 0
@@ -704,6 +716,8 @@ symbols:
         meaning: the spring constant of one link of a chain
       - scope: M2/05-many-oscillators
         meaning: the spring constant of one link of a chain
+      - scope: F3/02-series
+        meaning: 'the sine of half the amplitude, $\sin(\theta_0/2)$'
   - latex: 'm_\mathrm{a}'
     macro: 'm_\mathrm{a}'
     meaning: the added mass of a body in a fluid
@@ -719,6 +733,9 @@ symbols:
     meaning: the phase lag of the motion behind the drive
     concept: phase-lag
     volume: M2
+    local:
+      - scope: F3/02-series
+        meaning: the error of one reading
   - latex: '\langle P\rangle'
     macro: '\langle P\rangle'
     meaning: the mean power that a drive gives to an oscillator
@@ -792,6 +809,9 @@ symbols:
   - latex: '\xi'
     meaning: the variable x - vt
     volume: M2
+    local:
+      - scope: F3/02-series
+        meaning: 'the unknown point of the remainder, between 0 and $x$'
   - latex: 'y_0'
     macro: 'y_0'
     meaning: the shape of a string at the start
@@ -803,6 +823,9 @@ symbols:
   - latex: 'h'
     meaning: the height of a plucked string
     volume: M2
+    local:
+      - scope: F3/02-series
+        meaning: the step of a finite difference
   - latex: '\ell'
     meaning: the half-length of the struck part of a string
     volume: M2
@@ -912,6 +935,9 @@ symbols:
     meaning: 'the coupling ratio $k_\mathrm{c}/k$'
     concept: coupled-oscillators
     volume: M2
+    local:
+      - scope: F3/02-series
+        meaning: a small parameter of an expansion
   - latex: 'E_1'
     macro: 'E_1'
     meaning: the energy of the first oscillator
@@ -1066,3 +1092,12 @@ symbols:
   - latex: '\beta'
     meaning: the push of sunlight on a grain over the pull of the Sun
     volume: E1
+  # F3 Mathematical Methods for Physics I, chapter 2
+  - latex: 'R_n'
+    macro: 'R_n'
+    meaning: the remainder of a Taylor series after the term of order $n$
+    volume: F3
+  - latex: 'U_0'
+    macro: 'U_0'
+    meaning: the depth of the Lennard-Jones well
+    volume: F3

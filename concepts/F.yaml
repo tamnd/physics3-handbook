@@ -68,17 +68,17 @@
     en: small parameter
   forms:
     en: [small parameters]
-  home: F3/02-series
+  home: F3/02-series/03-ser-small-parameter
   prerequisites: []
 - id: leading-order
   term:
     en: leading order
-  home: F3/02-series
+  home: F3/02-series/03-ser-small-parameter
   prerequisites: [small-parameter]
 - id: harmonic-approximation
   term:
     en: harmonic approximation
-  home: F3/02-series
+  home: F3/02-series/06-ser-equilibrium
   prerequisites: [leading-order]
 - id: mass-element
   term:

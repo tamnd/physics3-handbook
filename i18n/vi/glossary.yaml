@@ -2075,3 +2075,68 @@ entries:
     vi: cực quang
     home: E1
     source: university textbooks
+  # F3, chapter 2
+  - en: small parameter
+    vi: tham số nhỏ
+    home: F3
+    source: university textbooks
+  - en: leading order
+    vi: bậc dẫn đầu
+    home: F3
+    source: university textbooks
+    note: the first term of an expansion in a small parameter that is not zero
+  - en: harmonic approximation
+    vi: gần đúng điều hoà
+    home: F3
+    source: university textbooks
+    note: a smooth well near its minimum taken as a parabola
+  - en: pendulum
+    vi: con lắc
+    home: M2
+    source: GDPT 2018
+  - en: amplitude
+    vi: biên độ
+    home: M2
+    source: GDPT 2018
+  - en: simple harmonic motion
+    vi: dao động điều hoà
+    home: M2
+    source: GDPT 2018
+  - en: angular frequency
+    vi: tần số góc
+    home: M2
+    source: GDPT 2018
+  - en: restoring force
+    vi: lực kéo về
+    home: M2
+    source: GDPT 2018
+  - en: Lennard-Jones potential
+    vi: thế Lennard-Jones
+    home: C1
+    source: university textbooks
+  - en: rest energy
+    vi: năng lượng nghỉ
+    home: R1
+    source: university textbooks
+  - en: fine-structure constant
+    vi: hằng số cấu trúc tinh tế
+    home: Q4
+    source: university textbooks
+  - en: barometer
+    vi: khí áp kế
+    home: M1
+    source: university textbooks
+  - en: gravimeter
+    vi: trọng lực kế
+    home: M1
+    source: university textbooks
+  - en: normal gravity
+    vi: trọng lực chuẩn
+    home: M1
+    source: university textbooks
+    note: the gravity of a model Earth at a given latitude, from the normal gravity formula
+  - en: standard uncertainty
+    vi: độ bất định chuẩn
+    home: F2
+    source: university textbooks
+    note: độ không đảm bảo chuẩn is the term of TCVN; độ bất định is shorter and in use in textbooks

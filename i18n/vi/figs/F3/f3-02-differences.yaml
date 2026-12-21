@@ -1,0 +1,9 @@
+# The labels of figs/F3/f3-02-differences.py in Vietnamese.
+'(a)~three readings': '(a)~ba số đọc'
+'(b)~the errors against the step': '(b)~sai số theo bước'
+'tangent': 'tiếp tuyến'
+'forward': 'tiến'
+'central': 'trung tâm'
+'error': 'sai số'
+'rounding': 'làm tròn'
+'(a) A curve that rises and bends over, with three readings marked at t minus h, t and t plus h. The tangent at the middle point is a solid straight line. The forward chord, dashed, joins the middle point to the right one and is clearly less steep than the tangent. The central chord joins the left and the right points and is nearly parallel to the tangent. (b) A log-log graph of the error against the step h from 10 to the minus 12 to 1. The error of the forward difference, dashed, falls in a straight line of slope 1 as h shrinks, down to about 10 to the minus 8 near h = 10 to the minus 8, and then rises again in a jagged line. The error of the central difference falls along a steeper line of slope 2, down to about 10 to the minus 11 near h = 10 to the minus 5, and then rises again, jagged, as the rounding takes over.': '(a) Một đường cong đi lên rồi uốn xuống, với ba số đọc được đánh dấu ở t trừ h, t và t cộng h. Tiếp tuyến tại điểm giữa là một đường thẳng liền. Dây cung tiến, nét đứt, nối điểm giữa với điểm bên phải và ít dốc hơn tiếp tuyến rõ rệt. Dây cung trung tâm nối điểm bên trái với điểm bên phải và gần như song song với tiếp tuyến. (b) Đồ thị log-log của sai số theo bước h từ 10 mũ trừ 12 đến 1. Sai số của sai phân tiến, nét đứt, giảm theo một đường thẳng có hệ số góc 1 khi h nhỏ đi, xuống khoảng 10 mũ trừ 8 gần h = 10 mũ trừ 8, rồi lại tăng theo một đường lởm chởm. Sai số của sai phân trung tâm giảm theo một đường dốc hơn có hệ số góc 2, xuống khoảng 10 mũ trừ 11 gần h = 10 mũ trừ 5, rồi lại tăng, lởm chởm, khi sai số làm tròn chiếm ưu thế.'

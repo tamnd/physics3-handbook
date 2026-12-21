@@ -1,0 +1,6 @@
+# The labels of figs/F3/f3-02-kinetic.py in Vietnamese.
+'Einstein': 'Einstein'
+'Newton': 'Newton'
+'first correction': 'hiệu chỉnh bậc nhất'
+'Newton 19 percent low': 'Newton thấp hơn 19 phần trăm'
+'A graph of the kinetic energy in units of m c squared against v over c from 0 to 0.9. Three curves start together at 0 and stay together up to about 0.3. Einstein''s energy, solid, then bends up steeply and reaches 1.29 at 0.9. Newton''s one half m v squared, dashed, is a parabola that stays lowest and reaches 0.41. The series with the first correction, dotted, lies between them and reaches 0.65. At v over c = 0.5 two dots mark Einstein''s 0.155 and Newton''s 0.125: Newton is 19 percent low.': 'Một đồ thị của động năng tính theo đơn vị m c bình phương theo v chia c từ 0 đến 0,9. Ba đường cong cùng xuất phát từ 0 và đi sát nhau đến khoảng 0,3. Động năng của Einstein, nét liền, sau đó cong vọt lên và đạt 1,29 ở 0,9. Động năng một nửa m v bình phương của Newton, nét đứt, là một parabol luôn thấp nhất và đạt 0,41. Chuỗi có hiệu chỉnh bậc nhất, nét chấm, nằm giữa hai đường và đạt 0,65. Ở v chia c = 0,5 hai chấm đánh dấu giá trị 0,155 của Einstein và 0,125 của Newton: Newton thấp hơn 19 phần trăm.'
