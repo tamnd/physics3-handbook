@@ -154,17 +154,20 @@
 - id: path-independence
   term:
     en: path independence
-  home: F3/07-line-surface
+    vi: tính độc lập với đường đi
+  home: F3/07-line-surface/02-lsi-conservative
   prerequisites: [force-from-potential]
 - id: field-flux
   term:
     en: flux of a field
-  home: F3/07-line-surface
+    vi: thông lượng của trường
+  home: F3/07-line-surface/04-lsi-flux
   prerequisites: [source-density]
 - id: field-circulation
   term:
     en: circulation of a field
-  home: F3/07-line-surface
+    vi: lưu số của trường
+  home: F3/07-line-surface/03-lsi-circulation
   prerequisites: [circulation-density]
 - id: integral-form-of-a-law
   term:
