@@ -1,7 +1,7 @@
 ---
 title: Thực hành
 source: content/M1-mechanics/13-accelerated-frames/08-frames-lab.md
-source_hash: "deee6cfd"
+source_hash: "79e9fff8"
 translator: agent:m1ch13
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Thí nghiệm: ghế xoay, và độ dài ngày"
 source: content/M1-mechanics/09-angular-momentum/07-angular-momentum-lab.md
-source_hash: "9202f2c1"
+source_hash: "e98930be"
 translator: agent:m1ch09
 reviewed_by: ""
 ---

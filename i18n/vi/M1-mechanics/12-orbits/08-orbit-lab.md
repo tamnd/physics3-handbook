@@ -1,7 +1,7 @@
 ---
 title: "Thí nghiệm: diện tích bằng nhau trên mặt bàn và quỹ đạo của Sao Hỏa"
 source: content/M1-mechanics/12-orbits/08-orbit-lab.md
-source_hash: "fe5a837d"
+source_hash: "0c34eedb"
 translator: agent:m1ch12
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.14pt" height="164.12pt" viewBox="0 0 372.14 164.12">
 <!-- figure m1-05-cart-lab-momentum-table from figs/M1/m1-05-cart-lab-momentum-table.py, function table; fig:cart-lab-momentum-table -->
-<metadata id="m3-figure">{"name": "m1-05-cart-lab-momentum-table", "source": "figs/M1/m1-05-cart-lab-momentum-table.py", "function": "table", "labels": ["fig:cart-lab-momentum-table"], "sha256": "c4305076cb58e5ac7ef55d130e90ac056a620e48e61681b3f8f8de57854f1abb", "alt": "The total momentum of the two cars before and after each of five runs, between 0.09 and 0.15 kg m/s, with error bars. Runs 1 to 3 stick and runs 4 and 5 bounce. In each run the point before and the point after agree within their error bars."}</metadata>
+<metadata id="m3-figure">{"name": "m1-05-cart-lab-momentum-table", "source": "figs/M1/m1-05-cart-lab-momentum-table.py", "function": "table", "labels": ["fig:cart-lab-momentum-table"], "sha256": "a5309bc35662f220d9bd15d910966e0e4a4da62ab402a4941b402915b84ca06c", "alt": "A simulated record, not a measurement. The total momentum of the two cars before and after each of five runs, between 0.09 and 0.15 kg m/s, with error bars. Runs 1 to 3 stick and runs 4 and 5 bounce. In each run the point before and the point after agree within their error bars."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

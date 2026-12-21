@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.02pt" height="168.89pt" viewBox="0 0 377.02 168.89">
 <!-- figure m1-12-pendulum-record from figs/M1/m1-12-pendulum-record.py, function pendulum_record; fig:pendulum-record -->
-<metadata id="m3-figure">{"name": "m1-12-pendulum-record", "source": "figs/M1/m1-12-pendulum-record.py", "function": "pendulum_record", "labels": ["fig:pendulum-record"], "sha256": "764aa70bca3cadf456e6dde33e701d77073b65c322ba4cede569e7bd5af3043f", "alt": "Two graphs against the product A B of the semi-axes, from 0 to 160 square centimetres, for the four loops of the lab. Left: the measured area per tenth of a period divided by pi A B over 10, with error bars; the four points lie on the dashed line at 1, within their bars. Right: the turn of the long axis in each period, in degrees; a straight line from the origin, the theory, rises to about 4.4 degrees, and the four points lie on it."}</metadata>
+<metadata id="m3-figure">{"name": "m1-12-pendulum-record", "source": "figs/M1/m1-12-pendulum-record.py", "function": "pendulum_record", "labels": ["fig:pendulum-record"], "sha256": "b0c8a7b6ee9d855ddfda36ba9a794d597765090b4bf8299ce69672ec65f22d7a", "alt": "Two graphs against the product A B of the semi-axes, from 0 to 160 square centimetres, for the four loops of the lab. Left: the measured area per tenth of a period divided by pi A B over 10, with error bars; the four points lie on the dashed line at 1, within their bars. Right: the turn of the long axis in each period, in degrees; a straight line from the origin, the theory, rises to about 4.4 degrees, and the four points lie on it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

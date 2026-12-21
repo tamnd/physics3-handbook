@@ -1,7 +1,7 @@
 ---
 title: "Thí nghiệm: thang máy và quả bóng rơi"
 source: content/M1-mechanics/01-describing-motion/07-lab.md
-source_hash: "64263105"
+source_hash: "d34b9cd5"
 translator: agent:m1ch01
 reviewed_by: ""
 ---

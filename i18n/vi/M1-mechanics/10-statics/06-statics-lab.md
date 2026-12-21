@@ -1,7 +1,7 @@
 ---
 title: "Thí nghiệm: sự trượt của cái thang và tòa tháp nghiêng"
 source: content/M1-mechanics/10-statics/06-statics-lab.md
-source_hash: "705040dc"
+source_hash: "e388e91b"
 translator: agent:m1ch10
 reviewed_by: ""
 ---

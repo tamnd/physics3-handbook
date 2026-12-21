@@ -1,7 +1,7 @@
 ---
 title: Thí nghiệm
 source: content/M1-mechanics/02-motion-in-space/07-motion-in-space-lab.md
-source_hash: "85c77fb7"
+source_hash: "c8e0e96b"
 translator: agent:m1ch02
 reviewed_by: ""
 ---

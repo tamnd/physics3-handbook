@@ -1,7 +1,7 @@
 ---
 title: "Thí nghiệm: g từ một con lắc điện thoại, và số liệu của Cavendish"
 source: content/M1-mechanics/11-gravitation/07-gravitation-labs.md
-source_hash: "a0a6c86f"
+source_hash: "39901892"
 translator: agent:m1ch11
 reviewed_by: ""
 ---

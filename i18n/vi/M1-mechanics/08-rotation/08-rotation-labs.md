@@ -1,7 +1,7 @@
 ---
 title: Thí nghiệm
 source: content/M1-mechanics/08-rotation/08-rotation-labs.md
-source_hash: "6d687c79"
+source_hash: "e29b6d9d"
 translator: agent:m1ch08
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Thực hành
 source: content/M1-mechanics/05-momentum/07-momentum-lab.md
-source_hash: "65405acf"
+source_hash: "8adbab5b"
 translator: agent:m1ch05
 reviewed_by: ""
 ---
