@@ -1,7 +1,7 @@
 ---
 title: Công suất và độ rộng của một cộng hưởng
 source: content/M2-oscillations-and-waves/03-resonance/04-rsn-power.md
-source_hash: "158c3c85"
+source_hash: "a72518e3"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,7 @@ Một dao động tử cưỡng bức ở trạng thái ổn định không nh�
 
 ## Công suất trung bình
 
+::: derivation der:rsn-mean-power (Công suất trung bình của lực cưỡng bức)
 Lực cưỡng bức sinh công với tốc độ $P = Fv$. Ở trạng thái ổn định $x = A\cos(\omega t - \delta)$, nên $v = -\omega A\sin(\omega t - \delta)$. Khai triển sin của một hiệu:
 $$ P = -F_0\omega A\cos\omega t\left(\sin\omega t\cos\delta - \cos\omega t\sin\delta\right) . $$
 Trong một chu kì, giá trị trung bình của $\cos\omega t\sin\omega t$ là 0 và của $\cos^2\omega t$ là $\tfrac12$, nên
@@ -18,18 +19,27 @@ Chỉ phần chuyển động trễ sau lực một phần tư chu kì, tức l�
 
 Trong @fig:rsn-phasor, cạnh lực cản của tam giác là $\gamma\omega A$ và cạnh lực là $F_0/m$, nên $\sin\delta = m\gamma\omega A/F_0$. Khi đó @eq:rsn-power-lag trở thành $\langle P\rangle = \tfrac12m\gamma\omega^2A^2 = \tfrac12b\omega^2A^2$. Đây là giá trị trung bình của $bv^2$, tốc độ mà lực cản biến năng lượng thành nhiệt (@eq:dmp-energy-rate). Công suất vào bằng công suất ra, đúng như phải thế. Với $A$ từ @eq:rsn-amplitude,
 $$ \langle P\rangle = \frac{F_0^2}{2m}\,\frac{\gamma\omega^2}{(\omega_0^2 - \omega^2)^2 + \gamma^2\omega^2} . $$ {#eq:rsn-power}
+:::
+
+::: lean der:rsn-mean-power
+Lean kiểm tra phép suy ra này với $\gamma \ne 0$, $\omega \ne 0$ và $m \ne 0$, và với mọi $F_0$ và $\omega_0$. Nó lấy trạng thái ổn định $x = \operatorname{Re}(\tilde{x}e^{i\omega t})$, với $\tilde{x}$ từ @eq:rsn-complex-amplitude, và công suất $F_0\cos\omega t\,\dot x$. Với tích phân của Mathlib trong một chu kì từ một thời điểm đầu $t_0$ bất kì, nó chỉ ra rằng công suất trung bình là @eq:rsn-power. Lean cũng kiểm tra @der:rsn-half-power với $\gamma > 0$ và $\omega_0 \ne 0$. Nó chỉ ra rằng hai giá trị $\omega_\pm$ của @eq:rsn-half-power đều dương, $\omega_+$ là một nghiệm của $\omega^2 - \gamma\omega - \omega_0^2 = 0$ và $\omega_-$ là một nghiệm của $\omega^2 + \gamma\omega - \omega_0^2 = 0$, và mỗi nghiệm của hai phương trình bậc hai đó có $(\omega_0^2 - \omega^2)^2 = \gamma^2\omega^2$. Nó cũng chỉ ra $\omega_+ - \omega_- = \gamma$ và $\omega_+\omega_- = \omega_0^2$.
+:::
+
 Chia cả tử và mẫu cho $\omega^2$. Mẫu số trở thành $(\omega_0^2/\omega - \omega)^2 + \gamma^2$, nhỏ nhất, bằng $\gamma^2$, đúng tại $\omega = \omega_0$. Vậy công suất đạt đỉnh tại tần số riêng với mọi $Q$, với
 $$ P_\mathrm{max} = \frac{F_0^2}{2m\gamma} = \frac{F_0^2}{2b} . $$ {#eq:rsn-power-max}
 Lực cản càng nhỏ thì đỉnh càng cao. Một lực cưỡng bức ở $\omega_0$ cung cấp năng lượng cho dao động tử cho tới khi biên độ của nó đủ lớn để lực cản lấy đi công suất đó, và với $b$ nhỏ thì cần một biên độ lớn.
 
 ## Các điểm nửa công suất
 
+::: derivation der:rsn-half-power (Các tần số nửa công suất)
 @fig:rsn-power vẽ $\langle P\rangle/P_\mathrm{max}$ với $Q = 5$. Theo @eq:rsn-power, tỉ số này là
 $$ \frac{\langle P\rangle}{P_\mathrm{max}} = \frac{\gamma^2\omega^2}{(\omega_0^2 - \omega^2)^2 + \gamma^2\omega^2} , $$
 và nó bằng $\tfrac12$ khi $(\omega_0^2 - \omega^2)^2 = \gamma^2\omega^2$, tức là khi $\omega_0^2 - \omega^2 = \pm\gamma\omega$. Mỗi dấu cho phương trình bậc hai $\omega^2 \pm \gamma\omega - \omega_0^2 = 0$, có một nghiệm dương:
 $$ \omega_\pm = \sqrt{\omega_0^2 + \frac{\gamma^2}{4}} \pm \frac{\gamma}{2} . $$ {#eq:rsn-half-power}
 Các căn bậc hai triệt tiêu nhau trong hiệu, nên độ rộng toàn phần của đường cong công suất ở nửa độ cao của nó là
 $$ \Delta\omega = \omega_+ - \omega_- = \gamma = \frac{\omega_0}{Q} . $$ {#eq:rsn-width}
+:::
+
 Kết quả này chính xác, với mọi $Q$. Tại hai điểm đó $\tan\delta = \gamma\omega/(\omega_0^2 - \omega^2) = \pm1$, nên độ trễ là $45^\circ$ ở $\omega_-$ và $135^\circ$ ở $\omega_+$, hai chấm của @fig:rsn-lag.
 
 ::: figure fig:rsn-power {fig=m2-03-power width=1}

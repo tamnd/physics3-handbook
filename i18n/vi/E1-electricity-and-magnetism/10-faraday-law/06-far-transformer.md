@@ -1,7 +1,7 @@
 ---
 title: Máy biến áp
 source: content/E1-electricity-and-magnetism/10-faraday-law/06-far-transformer.md
-source_hash: "63bd86cd"
+source_hash: "5baa469e"
 translator: agent:m1ch07
 reviewed_by: ""
 ---
@@ -16,8 +16,15 @@ Một máy biến áp gồm hai cuộn dây quấn trên một lõi sắt kín, 
 Một máy biến áp. Một cuộn sơ cấp $N_\text{p}$ vòng và một cuộn thứ cấp $N_\text{s}$ vòng được quấn trên một lõi sắt kín, làm bằng những lá mỏng cách điện. Dòng điện biến thiên trong cuộn sơ cấp tạo ra một từ thông biến thiên $\Phi_B$, từ thông này đi vòng quanh lõi và qua mọi vòng của cả hai cuộn dây.
 :::
 
+::: derivation der:far-transformer (Tỉ số của các hiệu điện thế)
 Coi các cuộn dây không có điện trở, và lõi không mất năng lượng. Đây là **máy biến áp** ở [dạng lí tưởng]{.idx key="máy biến áp!lí tưởng"}. Khi đó, trong cuộn sơ cấp, điện áp của nguồn phải bằng suất điện động của cuộn dây tại mỗi thời điểm, có độ lớn $V_\text{p} = N_\text{p}\,\mathrm{d}\Phi_B/\mathrm{d}t$. Trong cuộn thứ cấp, suất điện động là $N_\text{s}\,\mathrm{d}\Phi_B/\mathrm{d}t$. Vậy tỉ số các điện áp bằng tỉ số số vòng:
 $$ \frac{V_\text{s}}{V_\text{p}} = \frac{N_\text{s}}{N_\text{p}} . $$ {#eq:far-transformer}
+:::
+
+::: lean der:far-transformer
+Lean kiểm tra phép suy ra này với $N_\text{p} \ne 0$, $N_\text{s} \ne 0$ và tốc độ biến thiên của từ thông $\mathrm{d}\Phi_B/\mathrm{d}t \ne 0$. Với $V_\text{p} = N_\text{p}\,\mathrm{d}\Phi_B/\mathrm{d}t$ và $V_\text{s} = N_\text{s}\,\mathrm{d}\Phi_B/\mathrm{d}t$, nó chỉ ra @eq:far-transformer. Với $I_\text{p} \ne 0$ và $V_\text{p}I_\text{p} = V_\text{s}I_\text{s}$, nó chỉ ra $I_\text{s}/I_\text{p} = N_\text{p}/N_\text{s}$. Nó cũng chỉ ra rằng một từ thông không đổi không cho suất điện động nào ở cuộn thứ cấp. Hai hiệu điện thế của máy biến áp lí tưởng là các giả thiết trong Lean.
+:::
+
 Một cuộn thứ cấp có nhiều vòng hơn cuộn sơ cấp [làm tăng điện áp]{.idx key="máy biến áp!tăng áp"}, và một cuộn có ít vòng hơn [làm giảm điện áp]{.idx key="máy biến áp!hạ áp"}. Với một dòng điện không đổi trong cuộn sơ cấp, từ thông không biến thiên, và cuộn thứ cấp hoàn toàn không có suất điện động. Một máy biến áp chỉ hoạt động với dòng điện xoay chiều, hoặc với một dòng điện biến thiên theo cách khác.
 
 Cái gì quyết định các dòng điện? Máy biến áp lí tưởng không mất năng lượng, nên công suất đi vào bằng công suất đi ra, $V_\text{p}I_\text{p} = V_\text{s}I_\text{s}$, và tỉ số các dòng điện bằng nghịch đảo tỉ số số vòng. Định luật Lenz cho biết cơ chế. Khi không có tải, một dòng điện sơ cấp nhỏ tạo ra từ thông mà điện áp nguồn đòi hỏi. Khi cuộn thứ cấp đẩy một dòng điện chạy, từ trường của dòng điện đó chống lại sự biến thiên của từ thông. Từ thông vẫn phải cho suất điện động cân bằng với nguồn, nên cuộn sơ cấp lấy thêm dòng điện, cho tới khi từ trường thêm vào của nó triệt tiêu từ trường của dòng điện thứ cấp. Nguồn cảm nhận được tải qua lõi.

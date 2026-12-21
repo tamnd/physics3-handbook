@@ -32,10 +32,13 @@ The two views agree here. They agree for every circuit made of wires that move i
 
 ## The force on the rod and the energy
 
+::: derivation der:far-rod-power (The power of the push)
 The current $I$ in the rod flows up, across the field. @eq:mag-wire-force gives the force on a straight wire of length $\ell$ with the current $I$ in a uniform field: $\mathbf{F} = I\boldsymbol{\ell}\times\mathbf{B}$, where $\boldsymbol{\ell}$ points along the current. Here $\boldsymbol{\ell}$ points up and $\mathbf{B}$ into the page, so $\mathbf{F}$ points to the left, against the motion. Its size is
 $$ F = I\ell B = \frac{B^2\ell^2 v}{R} . $$ {#eq:far-rod-force}
 This is Lenz's law again: the force opposes the motion that makes the current. To keep the rod moving at a steady speed, you must push it to the right with a force of the same size. Your push does work at the rate
 $$ Fv = \frac{B^2\ell^2v^2}{R} = \frac{\mathcal{E}^2}{R} = I^2R . $$ {#eq:far-rod-power}
+:::
+
 The last form is the power that the current turns into heat in the resistor (Chapter 6). The work of your push becomes heat in the resistor, joule for joule. The magnetic field only passes the energy on: the magnetic force on a charge is perpendicular to its velocity, so it does no net work. It takes the work of your push through the rod and hands it to the current.
 
 ::: example ex:far-rails (A rod pushed along rails)
@@ -67,7 +70,7 @@ In the last step we put in $\tau = mR/(B^2\ell^2)$. The total heat is the whole 
 :::
 
 ::: lean der:far-coast
-Lean checks this derivation for $m > 0$, $R > 0$ and $B\ell \ne 0$, with $\tau = mR/(B^2\ell^2)$ and any $v_0$. It shows that @eq:far-coast solves the equation of motion at each time. It also shows that this is the only solution with the speed $v_0$ at $t = 0$: a speed that has a derivative at each time, obeys the equation and starts at $v_0$ is @eq:far-coast. With the integrals of Mathlib from $0$ to infinity, Lean shows that the distance is $v_0\tau$ and that the heat is $\tfrac12 mv_0^2$. The force @eq:far-rod-force is an assumption in Lean.
+Lean checks this derivation for $m > 0$, $R > 0$ and $B\ell \ne 0$, with $\tau = mR/(B^2\ell^2)$ and any $v_0$. It shows that @eq:far-coast solves the equation of motion at each time. It also shows that this is the only solution with the speed $v_0$ at $t = 0$: a speed that has a derivative at each time, obeys the equation and starts at $v_0$ is @eq:far-coast. With the integrals of Mathlib from $0$ to infinity, Lean shows that the distance is $v_0\tau$ and that the heat is $\tfrac12 mv_0^2$. The force @eq:far-rod-force is an assumption in Lean. Lean also checks @der:far-rod-power for $R \ne 0$ and all $B$, $\ell$ and $v$. With $\mathcal{E} = B\ell v$ and $I = \mathcal{E}/R$, it shows that $I\ell B = B^2\ell^2v/R$ and that $Fv = B^2\ell^2v^2/R = \mathcal{E}^2/R = I^2R$. It checks @der:far-generator for $\omega \ne 0$: the flux linkage $NBA\cos\omega t$ has the derivative $-NBA\omega\sin\omega t$, the size of the emf is never more than $|NBA\omega|$ and the emf is $NBA\omega$ at $t = \pi/(2\omega)$. With the integral of Mathlib over one period from any start, it also shows that the RMS value of the emf is $|NBA\omega|/\sqrt{2}$.
 :::
 
 @fig:far-rod-energy shows the rod of @ex:far-rails. After $\qty{5.0}{s}$ its speed has fallen to $1/e$ of $\qty{2.0}{m/s}$, and after $\qty{20}{s}$ to less than 2 % of it. At every moment the kinetic energy that the rod has lost is in the resistor as heat. This is how a magnetic brake works, with no part that touches and wears: the stronger the field and the smaller the resistance, the shorter the time $\tau$.
@@ -90,8 +93,11 @@ The program `sims/E1/rails` steps Newton's law for the rod of @ex:far-rails by t
 
 ## The generator
 
+::: derivation der:far-generator (The emf of a generator)
 A rod on rails soon runs out of rails. A coil that turns in a field changes its flux for ever. @fig:far-generator shows a flat coil of $N$ turns, each of area $A$, that turns at the steady angular speed $\omega$ in a uniform field $\mathbf{B}$. Its normal makes the angle $\theta = \omega t$ with the field. By @eq:far-flux-flat the flux through each turn is $\Phi_B = BA\cos\omega t$, and by @eq:far-faraday-n
 $$ \mathcal{E} = -N\frac{\mathrm{d}}{\mathrm{d}t}\left(BA\cos\omega t\right) = NBA\omega\sin\omega t . $$ {#eq:far-generator}
+:::
+
 The emf goes up and down as a sine, with the peak $\mathcal{E}_0 = NBA\omega$. Its sign changes twice in each turn, so it drives an alternating current (AC). Two [slip rings]{.idx key="slip ring"} on the shaft, with a brush of carbon that presses on each, join the turning coil to the outside circuit. A machine that turns work into electric energy in this way is a **generator**. The power stations of the world, whether their turbines are driven by steam, water or wind, use generators of this kind.
 
 ::: figure fig:far-generator {fig=e1-10-generator width=0.8}
