@@ -6,7 +6,7 @@
    the curve for h = 10 m of the still picture, figs/M2/m2-10-water-relation.py, which the red curve replaces at the
    start value. The dots mark k = 1/h on the red curve (and on the grey one) and k_c = 367 rad/m, lambda_c = 1.71 cm,
    where gravity and surface tension are equal. Each name tries a list of places next to its curve and takes the
-   first place that no curve, line or other name reaches; a name with no free place is left out. */
+   first place that no curve, line or other name reaches, near the curve first and then farther away. */
 phbFigure("dsp-water-relation", (function () {
   var W = 340, H = 236, PX0 = 44, DX = 35, PYB = 200, DY = 24, XA = -4, XB = 4, YA = -3, YB = 4.5;
   var G = 9.81, GAM = 0.0728, RHO = 998, KC = Math.sqrt(RHO * G / GAM);
@@ -125,18 +125,37 @@ phbFigure("dsp-water-relation", (function () {
       for (k = Math.min(xs, XB) - 0.1; k >= -3.6; k -= 0.2) ds.push(k);
       for (k = 3.35; k >= 2.6; k -= 0.15) cap.push(k);
       function dot(x, y) {
-        return around([x], function () { return y; }, 5, 5).concat(around([x], function () { return y; }, 9, 10),
-          around([x], function () { return y; }, 13, 15));
+        var r = [], px = X(x), py = Y(y);
+        [[5, 5], [9, 10], [13, 15]].forEach(function (d) {
+          r = r.concat(around([x], function () { return y; }, d[0], d[1]));
+        });
+        // above the dot, for a dot near the left side, then farther around it
+        [14, 20, 26, 32].forEach(function (d) { r.push([Math.max(px - 10, X(XA) + 3), py - d, "start"]); });
+        [[18, 21], [24, 28], [30, 36]].forEach(function (d) {
+          r = r.concat(around([x], function () { return y; }, d[0], d[1]));
+        });
+        return r;
+      }
+      // the places of around, and then the same places farther from the curve
+      function rings(xs, fy, up) {
+        var r = [];
+        [[4, 4], [6, 12], [8, 20], [10, 30]].forEach(function (d) { r = r.concat(around(xs, fy, d[0], d[1], up)); });
+        return r;
       }
       place("lab", (en ? "gravity: " : "trọng lực: ") + it("ω") + " ∝ " + it("k") + sup("1/2"),
-        around([0.6, 0.2, 1.0, -0.2, 1.4, -0.6, 1.8], deep, 4, 4));
+        rings([0.6, 0.2, 1.0, -0.2, 1.4, -0.6, 1.8], deep));
       place("lab", (en ? "capillary: " : "mao dẫn: ") + it("ω") + " ∝ " + it("k") + sup("3/2"),
-        around(cap, deep, 4, 4, true));
-      place("lab", (en ? "shallow: " : "nước nông: ") + it("ω") + " ∝ " + it("k"),
-        around(sh, live, 4, 4).concat(around(ds, function (x) { return x + 0.5 * lg(G * h); }, 4, 4, true)));
-      place("lab a", it("k") + " = 1/" + it("h"), dot(xh, yh));
+        rings(cap, deep, true));
       place("lab a", it("λ") + "<tspan class=\"sub\" dy=\"3\">c</tspan><tspan dy=\"-3\"> = " + t.num(1.71, 2) + " cm</tspan>",
         dot(xc, yc));
+      function side(r, a) { return r.filter(function (p) { return p[2] === a; }); }
+      // above the end of the dotted line, on its right and then from the left side
+      var xe = Math.min(XB, xs), tip = [], fs = function (x) { return x + 0.5 * lg(G * h); };
+      for (k = 4; k <= 40; k += 6) tip.push([X(xe) + 3, Y(fs(xe)) - k, "start"]);
+      for (k = 4; k <= 40; k += 6) tip.push([X(XA) + 3, Y(fs(xe)) - k, "start"]);
+      place("lab", (en ? "shallow: " : "nước nông: ") + it("ω") + " ∝ " + it("k"),
+        around(sh, live, 4, 4).concat(side(rings(ds, fs), "end"), tip, side(rings(ds, fs), "start"), rings(sh, live)));
+      place("lab a", it("k") + " = 1/" + it("h"), dot(xh, yh));
       place("lab", en ? "deep" : "nước sâu", around([-2.2, -1.9, -1.6, -1.3, -1.0, -0.7, -0.4, -0.1, 0.2], deep, 6, 6, true)
         .concat(around([-2.2, -1.9, -1.6, -1.3, -1.0, -0.7, -0.4, -0.1, 0.2], deep, 9, 10, true)));
       if (grey) place("lab", it("h") + " = 10 m", dot(-1, lg(om(0.1, 10)))
