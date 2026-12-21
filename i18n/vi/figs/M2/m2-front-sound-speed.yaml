@@ -1,0 +1,4 @@
+# The labels of figs/M2/m2-front-sound-speed.py in Vietnamese.
+'dry': 'khô'
+'$343.4\ \mathrm{m/s}$': '$343{,}4\ \mathrm{m/s}$'
+'A graph of the speed of sound in metres per second against the temperature in degrees Celsius, from 0 to 30 degrees. Three nearly straight lines rise from about 331.5 to between 349 and 351.5 metres per second: dry air at the bottom, air with 50 percent humidity in the middle and air with 100 percent humidity at the top. A dot on the line of dry air marks 343.4 metres per second at 20 degrees.': 'Đồ thị của tốc độ âm tính bằng mét trên giây theo nhiệt độ tính bằng độ Celsius, từ 0 tới 30 độ. Ba đường gần thẳng đi lên từ khoảng 331,5 tới khoảng 349 đến 351,5 mét trên giây: không khí khô ở dưới, không khí có độ ẩm 50 phần trăm ở giữa và không khí có độ ẩm 100 phần trăm ở trên. Một chấm trên đường của không khí khô đánh dấu 343,4 mét trên giây ở 20 độ.'

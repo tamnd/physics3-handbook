@@ -1,0 +1,2 @@
+# The labels of figs/M2/m2-back-beats.py in Vietnamese.
+'A graph against t from 0 to 63 of a fast oscillation whose size swells and shrinks. Two dashed curves, plus and minus 2 cos of 0.1 t, enclose it. The size is 2 at t equals 0, falls to zero near 15.7, is 2 again near 31.4, and falls to zero near 47.1.': 'Đồ thị theo t từ 0 tới 63 của một dao động nhanh có biên độ lúc lớn lúc nhỏ. Hai đường nét đứt, cộng và trừ 2 cos của 0,1 t, bao quanh nó. Biên độ bằng 2 tại t bằng 0, giảm về không gần 15,7, lại bằng 2 gần 31,4, và giảm về không gần 47,1.'

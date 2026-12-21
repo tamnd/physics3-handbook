@@ -1,0 +1,12 @@
+# The labels of figs/M2/m2-front-chapter-parts.py in Vietnamese.
+'1 Opening': '1 Mở đầu'
+'2 Goals': '2 Mục tiêu'
+'3 Are you ready?': '3 Sẵn sàng chưa?'
+'4 Predict': '4 Dự đoán'
+'5 Sections': '5 Các mục'
+'6 Lab': '6 Thí nghiệm'
+'7 Misconceptions': '7 Quan niệm sai'
+'8 Summary': '8 Tóm tắt'
+'9 Problems': '9 Bài tập'
+'10 Notes': '10 Ghi chú'
+'Ten boxes in two rows of five, joined by arrows in reading order. The first row is Opening, Goals, Are you ready?, Predict and Sections. An arrow goes down from Sections to the second row: Lab, Misconceptions, Summary, Problems and Notes. The boxes Sections and Lab are tinted.': 'Mười ô thành hai hàng, mỗi hàng năm ô, nối bằng các mũi tên theo thứ tự đọc. Hàng thứ nhất là Mở đầu, Mục tiêu, Bạn đã sẵn sàng chưa?, Dự đoán và Các mục. Một mũi tên đi xuống từ Các mục tới hàng thứ hai: Thí nghiệm, Quan niệm sai, Tóm tắt, Bài tập và Ghi chú. Hai ô Các mục và Thí nghiệm được tô màu.'
