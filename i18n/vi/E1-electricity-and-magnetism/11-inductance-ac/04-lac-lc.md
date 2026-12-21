@@ -53,7 +53,7 @@ Một khối lượng lớn cho một dao động chậm, và một độ tự c
 ::: example ex:lac-radio (Dò đài một máy thu thanh)
 Một cuộn dây $L = \qty{1.0}{mH}$ được nối với một tụ điện $C = \qty{100}{pF}$. Tìm tần số và chu kì của dao động.
 
-Ước lượng trước: $LC = \qty{1e-13}{s^2}$, nên $\sqrt{LC}$ cỡ $\qty{3e-7}{s}$, và $\omega_0$ cỡ $\qty{3e6}{rad/s}$. Chia cho $2\pi$ để được tần số: khoảng nửa megahec.
+Ước lượng trước: $LC = \qty{1e-13}{s^2}$, nên $\sqrt{LC}$ cỡ $\qty{3e-7}{s}$, và $\omega_0$ cỡ $\qty{3e6}{rad/s}$. Chia cho $2\pi$ để được tần số: khoảng nửa megahéc.
 
 @eq:lac-lc-omega cho
 $$ \omega_0 = \frac{1}{\sqrt{LC}} = \qty{3.16e6}{rad/s} , $$

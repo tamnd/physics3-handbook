@@ -43,7 +43,7 @@ Hai quả cầu thép $m_1 = \qty{1.00}{kg}$ và $m_2 = \qty{1.00}{kg}$ nằm v�
 $$ F = \frac{G m_1 m_2}{r^2} = \qty{6.67e-9}{N} . $$
 Trọng lượng của một quả cầu vào khoảng \qty{9.8}{N}, lớn hơn lực này hơn một tỉ lần.
 
-*Kiểm tra.* Lực này bằng trọng lượng của một hạt bụi khoảng $\qty{6.8e-10}{kg}$, chưa đến một microgam. Bạn không thể cảm nhận được nó. Cavendish đã đo những lực chỉ lớn hơn lực này khoảng 20 lần, bằng chiếc cân của @sec:cavendish.
+*Kiểm tra.* Lực này bằng trọng lượng của một hạt bụi khoảng $\qty{6.8e-10}{kg}$, chưa đến một micrôgam. Bạn không thể cảm nhận được nó. Cavendish đã đo những lực chỉ lớn hơn lực này khoảng 20 lần, bằng chiếc cân của @sec:cavendish.
 :::
 
 Lực hấp dẫn là lực yếu nhất mà bạn biết. Nó chi phối chuyển động của các hành tinh và các ngôi sao vì hai lí do. Mỗi khối lượng hút mọi khối lượng khác, nên lực hút của tất cả các phần của một vật lớn cộng dồn lại. Và các vật lớn hầu như không mang điện tích tổng cộng, nên các lực điện mạnh hơn nhiều giữa các phần của chúng triệt tiêu nhau.

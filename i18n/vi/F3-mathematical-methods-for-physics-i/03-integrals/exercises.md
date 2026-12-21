@@ -73,7 +73,7 @@ Một chất khí trong một xilanh giãn nở chậm ở nhiệt độ không 
 ## Hàm Gauss và máy tính
 
 ::: exercise exr:itg-resistors {level=2 kind=computation}
-Một cái máy làm ra các điện trở với giá trị trung bình \qty{100.0}{\ohm} và độ lệch chuẩn \qty{1.5}{\ohm}, theo một phân bố chuẩn. Trên hộp ghi "100 ohm, 2 phần trăm". Phần nào của các điện trở nằm ngoài khoảng ghi trên hộp? Máy phải cải thiện đến độ lệch chuẩn nào để 99,73 phần trăm nằm bên trong?
+Một cái máy làm ra các điện trở với giá trị trung bình \qty{100.0}{\ohm} và độ lệch chuẩn \qty{1.5}{\ohm}, theo một phân bố chuẩn. Trên hộp ghi "100 ôm, 2 phần trăm". Phần nào của các điện trở nằm ngoài khoảng ghi trên hộp? Máy phải cải thiện đến độ lệch chuẩn nào để 99,73 phần trăm nằm bên trong?
 :::
 
 ::: exercise exr:itg-helium {level=1 kind=computation}

@@ -99,7 +99,7 @@ Dùng bộ dữ liệu `weber-kohlrausch1856` (bảng trong @sec:mxw-weber-kohlr
 :::
 
 ::: exercise exr:mxw-gaussian-units {level=2 kind=computation}
-Hệ centimét-gam-giây có hai đơn vị của @der:mxw-units-ratio, với centimét thay cho milimét và gam thay cho miligam. Đơn vị lực là đyn, \qty{1e-5}{N}. (a) Chứng tỏ rằng \qty{1}{C} bằng $2{,}998 \times 10^9$ đơn vị tĩnh điện của điện tích. (b) Chứng tỏ rằng \qty{1}{C} bằng $0{,}1$ đơn vị từ của điện tích. (c) Tìm tỉ số của hai số, kèm đơn vị của nó, và so sánh nó với giá trị trung bình của Weber và Kohlrausch.
+Hệ centimét-gam-giây có hai đơn vị của @der:mxw-units-ratio, với xentimét thay cho milimét và gam thay cho miligam. Đơn vị lực là đyn, \qty{1e-5}{N}. (a) Chứng tỏ rằng \qty{1}{C} bằng $2{,}998 \times 10^9$ đơn vị tĩnh điện của điện tích. (b) Chứng tỏ rằng \qty{1}{C} bằng $0{,}1$ đơn vị từ của điện tích. (c) Tìm tỉ số của hai số, kèm đơn vị của nó, và so sánh nó với giá trị trung bình của Weber và Kohlrausch.
 :::
 
 ::: exercise exr:mxw-lab-student {level=1 kind=computation}

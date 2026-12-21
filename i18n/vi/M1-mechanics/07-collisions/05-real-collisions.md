@@ -51,7 +51,7 @@ Thứ tự các giai đoạn là quan trọng. Động lượng của khối g�
 ::: example ex:ballistic-pendulum (Một con lắc đạn đạo trong phòng thí nghiệm)
 Một viên đạn khối lượng $m = \qty{10.0}{g}$ đập vào một khối gỗ khối lượng $M = \qty{2.00}{kg}$ và nằm lại trong đó. Khối gỗ lên cao thêm $h = \qty{5.0}{cm}$. Tìm tốc độ của viên đạn và phần động năng của nó còn lại sau va chạm.
 
-*Ước lượng.* Khối gỗ đung đưa lên vài centimét, nên sau va chạm nó chuyển động với khoảng \qty{1}{m/s}. Viên đạn nhẹ hơn 200 lần, nên nó đã chuyển động nhanh hơn khoảng 200 lần.
+*Ước lượng.* Khối gỗ đung đưa lên vài xentimét, nên sau va chạm nó chuyển động với khoảng \qty{1}{m/s}. Viên đạn nhẹ hơn 200 lần, nên nó đã chuyển động nhanh hơn khoảng 200 lần.
 
 *Lời giải.* Với $g = \const{g}$, khối gỗ bắt đầu đung đưa với $V = \sqrt{2gh} = \qty{0.990}{m/s}$, và theo @eq:ballistic-pendulum
 $$ v = \frac{m + M}{m}\,V = \qty{199}{m/s} . $$

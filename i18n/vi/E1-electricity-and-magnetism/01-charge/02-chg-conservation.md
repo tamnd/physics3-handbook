@@ -30,7 +30,7 @@ $$
 q = N e, \qquad N = 0, \pm 1, \pm 2, \dots
 $$ {#eq:chg-quantization}
 
-Đây là **sự lượng tử hoá điện tích**. Từ năm 2019, SI cố định chính xác giá trị của $e$, $e = \const[full]{e}$, và định nghĩa coulomb từ giá trị đó. Khi đó một coulomb là điện tích của khoảng $6{,}24 \times 10^{18}$ proton.
+Đây là **sự lượng tử hoá điện tích**. Từ năm 2019, SI cố định chính xác giá trị của $e$, $e = \const[full]{e}$, và định nghĩa culông từ giá trị đó. Khi đó một culông là điện tích của khoảng $6{,}24 \times 10^{18}$ proton.
 
 [Quark]{.idx key="quark"}, thành phần của proton và neutron, có điện tích $\pm e/3$ và $\pm 2e/3$. Nhưng quark luôn liên kết thành nhóm có tổng điện tích là một bội số nguyên của $e$, và chưa thí nghiệm nào tìm thấy một quark tự do. Với một vật làm từ vật chất thông thường, @eq:chg-quantization nghiệm đúng.
 
@@ -57,7 +57,7 @@ $$
 Q = -(8.4 \times 10^{25}) \, e = -\qty{1.3e7}{C}.
 $$
 
-Các proton mang cùng điện tích đó với dấu cộng. Mười triệu coulomb nằm trong một cốc nước mà bạn không bao giờ nhận ra, vì hai loại triệt tiêu nhau. @est:chg-two-glasses tính lực trong trường hợp chúng không triệt tiêu nhau.
+Các proton mang cùng điện tích đó với dấu cộng. Mười triệu culông nằm trong một cốc nước mà bạn không bao giờ nhận ra, vì hai loại triệt tiêu nhau. @est:chg-two-glasses tính lực trong trường hợp chúng không triệt tiêu nhau.
 :::
 
 ## Các giọt dầu của Millikan
@@ -98,7 +98,7 @@ Với giọt 46, Millikan bấm giờ lúc rơi 20 lần [@millikan1913, Table X
 Một giọt, mười chín điện tích. Giọt 46 trong Bảng XI của Millikan [@millikan1913], tính từ các lần bấm giờ của ông. (a) Tổng $1/t_\mathrm{g} + 1/t_\mathrm{F}$ theo số nguyên $n$ làm các điểm nằm trên một đường thẳng đi qua gốc. (b) Tổng chia cho $n$. Thanh sai số lấy từ độ phân tán của 20 lần bấm giờ lúc rơi của Millikan, $\qty{0.07}{s}$ cho mỗi lần bấm giờ.
 :::
 
-Đơn vị trong @xp:chg-drop46 là một điện tích nguyên tố, nhưng để có $e$ tính bằng coulomb, ta cần bán kính $a$ trong @eq:chg-drop-charge. Bán kính này lấy từ tốc độ rơi: giọt là một quả cầu dầu có khối lượng riêng $\rho$, nên $mg = \tfrac{4}{3}\pi a^3 \rho g$, và phương trình thứ nhất của @eq:chg-drop-balance cho
+Đơn vị trong @xp:chg-drop46 là một điện tích nguyên tố, nhưng để có $e$ tính bằng culông, ta cần bán kính $a$ trong @eq:chg-drop-charge. Bán kính này lấy từ tốc độ rơi: giọt là một quả cầu dầu có khối lượng riêng $\rho$, nên $mg = \tfrac{4}{3}\pi a^3 \rho g$, và phương trình thứ nhất của @eq:chg-drop-balance cho
 
 $$
 a = \sqrt{\frac{9 \eta v_1}{2 \rho g}}.
@@ -108,7 +108,7 @@ Khi đó $q$ trong @eq:chg-drop-charge tỉ lệ với $\eta a$, và $a$ tỉ l�
 
 ## Bảng XX: giá trị của e
 
-Định luật Stokes không chính xác với những giọt nhỏ nhất. Bán kính của chúng, từ khoảng nửa micromét đến sáu micromét, không lớn hơn bao nhiêu so với quãng đường một phân tử không khí đi được giữa hai lần va chạm, và ở áp suất $p$ thấp, quãng đường này tăng lên. Khi đó giọt trượt qua không khí một chút, và lực cản nhỏ hơn $6\pi\eta a v$. Millikan dùng những giọt có nhiều kích thước khác nhau và không khí ở nhiều áp suất khác nhau. Với mỗi giọt, ông tính một điện tích biểu kiến $e_1$ bằng định luật Stokes. Ông thấy rằng $e_1^{2/3}$ nằm trên một đường thẳng khi vẽ theo $1/(pa)$:
+Định luật Stokes không chính xác với những giọt nhỏ nhất. Bán kính của chúng, từ khoảng nửa micrômét đến sáu micrômét, không lớn hơn bao nhiêu so với quãng đường một phân tử không khí đi được giữa hai lần va chạm, và ở áp suất $p$ thấp, quãng đường này tăng lên. Khi đó giọt trượt qua không khí một chút, và lực cản nhỏ hơn $6\pi\eta a v$. Millikan dùng những giọt có nhiều kích thước khác nhau và không khí ở nhiều áp suất khác nhau. Với mỗi giọt, ông tính một điện tích biểu kiến $e_1$ bằng định luật Stokes. Ông thấy rằng $e_1^{2/3}$ nằm trên một đường thẳng khi vẽ theo $1/(pa)$:
 
 $$
 e_1^{2/3} = e^{2/3} \left( 1 + \frac{b}{pa} \right),
@@ -117,7 +117,7 @@ $$ {#eq:chg-millikan-line}
 với một hằng số $b$. Với một giọt lớn, $1/(pa)$ dần tới không, định luật Stokes trở nên chính xác, và $e_1$ trở thành $e$. Vậy đường thẳng cắt trục tung tại $e^{2/3}$.
 
 ::: example ex:chg-millikan-fit (Dữ liệu: $e$ từ Bảng XX)
-Tệp `data/E1/millikan1913/extract/table20.csv` chứa Bảng XX đúng như Millikan đã in. Đường thẳng bình phương tối thiểu đi qua 58 điểm của @fig:chg-millikan-fit cắt trục tại $e^{2/3}$. Nâng tung độ gốc lên luỹ thừa $3/2$ và đổi từ đơn vị của Millikan sang coulomb, bạn được
+Tệp `data/E1/millikan1913/extract/table20.csv` chứa Bảng XX đúng như Millikan đã in. Đường thẳng bình phương tối thiểu đi qua 58 điểm của @fig:chg-millikan-fit cắt trục tại $e^{2/3}$. Nâng tung độ gốc lên luỹ thừa $3/2$ và đổi từ đơn vị của Millikan sang culông, bạn được
 
 $$
 e = \qty{1.5943e-19}{C}

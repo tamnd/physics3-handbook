@@ -86,7 +86,7 @@ reviewed_by: ""
 ## 6. Rules for both languages
 
 1. **Symbols and equations are the same** in both languages.
-2. **Units use the SI symbols** in both languages.
+2. **Units use the SI symbols** in both languages. When the Vietnamese text writes a unit as a word, it uses these names: mét, giây, gam, ampe, kelvin, niutơn, jun, oát, culông, vôn, ôm, fara, vêbe, tesla, henry and héc. The prefixes are kilô-, xenti-, mili-, micrô-, nanô-, mega-, giga- and tera-, as in kilôniutơn, xentimét, miliniutơn, micrôculông, nanôculông and kilôhéc. The glossary has the entries for niutơn, vôn, fara, tesla and henry.
 3. **The decimal mark follows the language:** a point in English, a comma in Vietnamese (9,81 m/s²). `phb` sets it from `\qty{}` and `\const{}`. Never type it.
 4. **Names of people keep their own spelling.**
 5. **Translate the safety boxes first and check them twice.** A mistake there can hurt someone.

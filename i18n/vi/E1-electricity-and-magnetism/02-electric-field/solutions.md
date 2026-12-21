@@ -240,5 +240,5 @@ $$ E = \sqrt{\frac{\rho_A g \sin\theta}{2\varepsilon_0}} = \sqrt{\frac{0.42 \tim
 
 (b) Với một điện tích điểm, $E = kQ/r^2$, nên $Q = Er^2/k = 9{,}0 \times 10^4 \times 0{,}20^2/(8{,}99 \times 10^9)\ \mathrm{C} = \qty{4.0e-7}{C}$. Đó là $4{,}0 \times 10^{-7}/(1{,}60 \times 10^{-19}) = 2{,}5 \times 10^{12}$ electron thừa. Các số đo khác cho giá trị từ 3,8 đến $\qty{4.4e-7}{C}$.
 
-(c) Hai phương pháp khác nhau cho điện tích vài phần mười microculông trên một quả bóng đã cọ xát. Mô hình của máy đo là thô, có thể sai vài chục phần trăm, và mỗi lần cọ xát quả bóng nhận một điện tích khác, nên hai kết quả phù hợp với nhau tốt như bạn có thể mong đợi.
+(c) Hai phương pháp khác nhau cho điện tích vài phần mười micrôculông trên một quả bóng đã cọ xát. Mô hình của máy đo là thô, có thể sai vài chục phần trăm, và mỗi lần cọ xát quả bóng nhận một điện tích khác, nên hai kết quả phù hợp với nhau tốt như bạn có thể mong đợi.
 :::

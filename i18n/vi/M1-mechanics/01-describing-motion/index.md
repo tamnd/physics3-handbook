@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: figure fig:opening-strobe {fig=m1-01-opening-strobe width=1.0}
-Một quả bóng rơi từ trạng thái nghỉ, và một đèn chớp lóe sáng sau mỗi \qty{0.05}{s}. (a) Quả bóng ở mỗi lần chớp, bên cạnh một thước chia centimét. Khoảng cách giữa các ảnh lớn dần. (b) Cũng mười vị trí đó, vẽ thành các điểm trên đồ thị quãng đường rơi theo thời gian. Hình được vẽ theo mô hình rơi tự do với $g = \qty{9.81}{m/s^2}$; đây không phải là ảnh chụp.
+Một quả bóng rơi từ trạng thái nghỉ, và một đèn chớp lóe sáng sau mỗi \qty{0.05}{s}. (a) Quả bóng ở mỗi lần chớp, bên cạnh một thước chia xentimét. Khoảng cách giữa các ảnh lớn dần. (b) Cũng mười vị trí đó, vẽ thành các điểm trên đồ thị quãng đường rơi theo thời gian. Hình được vẽ theo mô hình rơi tự do với $g = \qty{9.81}{m/s^2}$; đây không phải là ảnh chụp.
 :::
 
 Bạn làm rơi điện thoại từ mặt bàn. Khoảng nửa giây sau nó chạm sàn. Ở mỗi thời điểm trong nửa giây đó, điện thoại ở đâu, và nó chuyển động nhanh đến mức nào? Mắt bạn không trả lời được. Một máy ảnh và một đèn chớp trả lời được một phần. Trên @fig:opening-strobe, đèn chớp sau mỗi \qty{0.05}{s}, và mỗi lần chớp ghi lại một vị trí của quả bóng tại một thời điểm. Giữa hai lần chớp, hình không cho bạn biết gì.

@@ -13,7 +13,7 @@ Quay lại bốn con lắc của @fig:ser-predict. (a) Với @eq:ser-period-seri
 :::
 
 ::: exercise exr:ser-ball-video {level=1 kind=computation}
-Một điện thoại quay một quả bóng ném thẳng lên, và một cây thước trong khung hình cho độ cao của nó sau mỗi \qty{0.1}{s}, làm tròn đến centimét (@fig:ser-exr-ball):
+Một điện thoại quay một quả bóng ném thẳng lên, và một cây thước trong khung hình cho độ cao của nó sau mỗi \qty{0.1}{s}, làm tròn đến xentimét (@fig:ser-exr-ball):
 
 | $t$ (s) | 0,0 | 0,1 | 0,2 | 0,3 | 0,4 | 0,5 | 0,6 | 0,7 | 0,8 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
