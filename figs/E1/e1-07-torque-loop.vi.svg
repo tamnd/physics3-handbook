@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.51pt" height="151.27pt" viewBox="0 0 359.51 151.27">
 <!-- figure e1-07-torque-loop from figs/E1/e1-07-torque-loop.py, function torque_loop; fig:mag-torque-loop -->
-<metadata id="m3-figure">{"name": "e1-07-torque-loop", "source": "figs/E1/e1-07-torque-loop.py", "function": "torque_loop", "labels": ["fig:mag-torque-loop"], "sha256": "354772e22364c380a3e856003470e7010e16565a94763693eb362e43e55e470e", "alt": "Two panels. The first is a drawing in space of a rectangular loop that can turn about a vertical dashed axis through its centre. Arrows of a uniform field B point to the right. The current goes up one vertical side and down the other. The force on one vertical side points into the drawing and the force on the other side points out of it. The second panel shows the loop from above, along the axis: a line between two dots, one with the current out of the page and one into the page. The field B points to the right, and the normal n of the loop is at the angle theta from B. The forces I a B point up and down, and each has the lever arm b over 2 times sine theta from the axis. A curved arrow shows the torque, which turns n toward B."}</metadata>
+<metadata id="m3-figure">{"name": "e1-07-torque-loop", "source": "figs/E1/e1-07-torque-loop.py", "function": "torque_loop", "labels": ["fig:mag-torque-loop"], "sha256": "9fdc5a2ed62cc916f87a58aaa80b4d2761bf46cf0b819fc72969cc9397ffb4e7", "alt": "Two panels. The first is a drawing in space of a rectangular loop that can turn about a vertical dashed axis through its centre. Arrows of a uniform field B point to the right. The current goes up one vertical side and down the other. The force on one vertical side points into the drawing and the force on the other side points out of it. The second panel shows the loop from above, along the axis: a line between two dots, one with the current out of the page and one into the page. The field B points to the right, and the normal n of the loop is at the angle theta from B. The forces I a B point up and down, and each has the lever arm b over 2 times sine theta from the axis. A curved arrow shows the torque, which turns n toward B."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -139,10 +139,10 @@
 <use xlink:href="#glyph-1-0" x="39.699" y="63.411"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-0-1" x="38.333" y="51.459"/>
+<use xlink:href="#glyph-0-1" x="32.043" y="58.249"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-0-1" x="117.354" y="84.747"/>
+<use xlink:href="#glyph-0-1" x="123.671" y="77.985"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="110.834" y="60.444"/>
@@ -222,21 +222,21 @@
 <use xlink:href="#glyph-1-4" x="301.133" y="117.794"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-5" x="238.524" y="91.584"/>
-<use xlink:href="#glyph-1-2" x="241.701" y="91.584"/>
+<use xlink:href="#glyph-1-5" x="203.299" y="83.536"/>
+<use xlink:href="#glyph-1-2" x="206.475" y="83.536"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-6" x="245.574" y="91.584"/>
-<use xlink:href="#glyph-1-7" x="250.259" y="91.584"/>
-<use xlink:href="#glyph-1-8" x="254.408" y="91.584"/>
+<use xlink:href="#glyph-1-6" x="210.348" y="83.536"/>
+<use xlink:href="#glyph-1-7" x="215.033" y="83.536"/>
+<use xlink:href="#glyph-1-8" x="219.182" y="83.536"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-10" x="259.072" y="91.584"/>
-<use xlink:href="#glyph-2-11" x="262.552" y="91.584"/>
-<use xlink:href="#glyph-2-5" x="264.97" y="91.584"/>
+<use xlink:href="#glyph-2-10" x="223.846" y="83.536"/>
+<use xlink:href="#glyph-2-11" x="227.326" y="83.536"/>
+<use xlink:href="#glyph-2-5" x="229.744" y="83.536"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-3" x="271.294" y="91.584"/>
+<use xlink:href="#glyph-1-3" x="236.068" y="83.536"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-9" x="303.853" y="37.851"/>

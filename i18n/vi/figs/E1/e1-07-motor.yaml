@@ -2,7 +2,7 @@
 'brush': 'chổi than'
 'commutator': 'bộ góp'
 '(a)~the motor': '(a)~động cơ'
-'without the commutator': 'không có bộ góp'
+'no commutator': 'không có bộ góp'
 'with the commutator': 'có bộ góp'
 '(b)~the torque': '(b)~mômen lực'
 'Two panels. The first shows a simple electric motor. A rectangular coil turns about a vertical axis between the north pole of a magnet on the left and the south pole on the right, with the field B from left to right. The two ends of the coil go down to a ring on the axis that is cut into two halves. Two brushes press on the ring from the sides and connect it to a battery below. The second panel is a graph of the torque, in units of m B, against the turn angle from 0 to 2 pi. A dashed sine curve goes up and then down below zero: without the commutator. A solid curve of two positive arches stays above zero: with the commutator. A dotted line at 2 over pi marks its average.': 'Hai ô. Ô thứ nhất cho thấy một động cơ điện đơn giản. Một khung dây hình chữ nhật quay quanh một trục thẳng đứng giữa cực bắc của một nam châm ở bên trái và cực nam ở bên phải, với từ trường B hướng từ trái sang phải. Hai đầu của khung dây đi xuống một vành trên trục, vành này được cắt thành hai nửa. Hai chổi than ép vào vành từ hai bên và nối nó với một pin ở bên dưới. Ô thứ hai là đồ thị của mômen lực, theo đơn vị m B, theo góc quay từ 0 đến 2 pi. Một đường sin nét đứt đi lên rồi đi xuống dưới 0: không có bộ góp. Một đường liền gồm hai vòm dương nằm trên 0: có bộ góp. Một đường chấm tại 2 chia pi đánh dấu giá trị trung bình của nó.'

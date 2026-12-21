@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/E1-electricity-and-magnetism/07-magnetic-field/exercises.md
-source_hash: "cf053350"
+source_hash: "933765b4"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,15 +37,15 @@ Một hạt alpha (điện tích $2e$, khối lượng bằng $4{,}00$ lần kh�
 :::
 
 ::: exercise exr:mag-helix-pitch {level=2 kind=computation}
-Một electron chuyển động với tốc độ $\qty{3.0e6}{m/s}$ theo góc $60^\circ$ so với một từ trường đều $\qty{0.50}{mT}$. Tìm (a) bán kính đường xoắn ốc của nó, (b) thời gian đi một vòng, và (c) bước xoắn của đường xoắn ốc.
+Một electron chuyển động với tốc độ $\qty{3.0e6}{m/s}$ theo góc $60^\circ$ so với một từ trường đều $\qty{0.50}{mT}$. Tìm (a) bán kính đường xoắn ốc của nó và (b) thời gian đi một vòng. (c) Một electron thứ hai rời cùng điểm đó vào cùng lúc, với cùng tốc độ, theo góc $30^\circ$ so với từ trường. Chứng tỏ rằng sau một vòng cả hai electron lại nằm trên đường sức từ đi qua điểm xuất phát. Tìm bước xoắn của mỗi đường xoắn ốc và khoảng cách giữa hai electron vào lúc đó.
 :::
 
 ::: exercise exr:mag-carbon {level=2 kind=computation}
-Một khối phổ kế giống khối phổ kế của @fig:mag-mass-spectrometer có bộ lọc vận tốc với $E = \qty{4.0e4}{V/m}$ và $B = \qty{0.40}{T}$, và cùng từ trường $B = \qty{0.40}{T}$ trong vùng của các nửa đường tròn. Các ion carbon-12 ($\qty{12.000}{u}$) và carbon-14 ($\qty{14.003}{u}$), mỗi ion có điện tích $+e$, đi qua máy. (a) Bộ lọc cho đi qua tốc độ nào? (b) Mỗi loại ion rơi xuống cách khe bao xa? (c) Hai vết cách nhau bao xa?
+Một khối phổ kế giống khối phổ kế của @fig:mag-mass-spectrometer có bộ lọc vận tốc với $E = \qty{4.0e4}{V/m}$ và $B = \qty{0.40}{T}$, và cùng từ trường $B = \qty{0.40}{T}$ trong vùng của các nửa đường tròn. Các ion carbon-12 ($\qty{12.000}{u}$) và carbon-14 ($\qty{14.003}{u}$), mỗi ion có điện tích $+e$, đi qua máy. (a) Bộ lọc cho đi qua tốc độ nào? (b) Mỗi loại ion rơi xuống cách khe bao xa? (c) Các ion magie-24 ($\qty{23.985}{u}$) đã mất hai electron, có điện tích $+2e$, cũng đi qua máy. Chúng rơi xuống ở đâu, so với carbon-12? Khối phổ kế đo đại lượng nào?
 :::
 
 ::: exercise exr:mag-medical-cyclotron {level=2 kind=context}
-Các bệnh viện dùng những cyclotron nhỏ để tạo ra đồng vị flo-18 cho phép chụp cắt lớp phát xạ positron. Một máy như vậy cho các proton năng lượng $\qty{18}{MeV}$ trong một từ trường $\qty{1.9}{T}$. (a) Tìm tần số cyclotron. (b) Tìm bán kính của nửa đường tròn cuối cùng. (c) Điện áp qua mỗi khe đạt tới $\qty{40}{kV}$, và proton đi qua hai khe trong mỗi vòng. Nó đi khoảng bao nhiêu vòng? (d) Ở $\qty{18}{MeV}$, proton có tốc độ bằng một phần năm tốc độ ánh sáng. Theo thuyết tương đối (Tập R1), chu kì của nó khi đó tăng khoảng 2 %. Máy phải làm gì để các proton giữ đúng nhịp với điện áp?
+Các bệnh viện dùng những cyclotron nhỏ để tạo ra đồng vị flo-18 cho phép chụp cắt lớp phát xạ positron. Một máy như vậy cho các proton năng lượng $\qty{18}{MeV}$ trong một từ trường $\qty{1.9}{T}$. (a) Tìm tần số cyclotron. (b) Tìm bán kính của nửa đường tròn cuối cùng. (c) Điện áp qua mỗi khe đạt tới $\qty{40}{kV}$, và proton đi qua hai khe trong mỗi vòng. Nó đi khoảng bao nhiêu vòng? (d) Ở $\qty{18}{MeV}$, proton có tốc độ bằng một phần năm tốc độ ánh sáng. Theo thuyết tương đối (Tập R1), chu kì của nó khi đó tăng khoảng 2 %, và độ tăng này tỉ lệ với động năng. Điện áp giữ nguyên một tần số. Trong toàn bộ các vòng của nó, proton bị chậm so với điện áp bao nhiêu chu kì? Máy phải làm gì để các proton giữ đúng nhịp với điện áp?
 :::
 
 ::: exercise exr:mag-boris {level=3 kind=computation}
@@ -111,7 +111,7 @@ Một dải chất bán dẫn rộng $\qty{2.0}{mm}$ và dày $\qty{0.50}{mm}$ m
 :::
 
 ::: exercise exr:mag-hall-data {level=2 kind=data}
-Một học sinh đo điện áp Hall của một dải germani dày $\qty{1.0}{mm}$, với dòng điện $\qty{10.0}{mA}$, trong sáu từ trường.
+Một học sinh đo điện áp Hall của một dải germani dày $\qty{1.0}{mm}$, với dòng điện $\qty{10.0}{mA}$, trong sáu từ trường. Vôn kế được mắc sao cho các hạt tải điện dương sẽ cho một điện áp dương.
 
 | $B$ (T) | 0,00 | 0,10 | 0,20 | 0,30 | 0,40 | 0,50 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -127,7 +127,7 @@ Một cảm biến Hall tuyến tính cho $\qty{2.50}{V}$ khi từ trường b�
 ## Từ trường của Trái Đất
 
 ::: exercise exr:mag-circle-fit {level=3 kind=derivation}
-Trong bài thực hành, các điểm $(B_x, B_y)$ nằm trên một đường tròn có tâm $(a, b)$ và bán kính $H$. (a) Chứng tỏ rằng phương trình của đường tròn có thể viết dưới dạng $x^2 + y^2 = Px + Qy + C$, với $P = 2a$, $Q = 2b$ và $C = H^2 - a^2 - b^2$. (b) Ba điểm trên đường tròn là $(65.2, -8.1)$, $(7.0, 25.5)$ và $(7.0, -41.7)$, tính theo micrôtesla. Tìm $P$, $Q$ và $C$, rồi tìm $a$, $b$ và $H$. (c) Với hàng trăm điểm không nằm đúng trên một đường tròn, ta chọn $P$, $Q$ và $C$ sao cho tổng các bình phương của $x^2 + y^2 - Px - Qy - C$ nhỏ nhất có thể. Giải thích vì sao đây là một phép khớp cùng loại với phép khớp một đường thẳng, không cần đoán rồi lặp lại. (d) Vì sao phép khớp này cho $H$ tốt hơn so với các giá trị cực trị của $B_x$ và $B_y$?
+Trong bài thực hành, các điểm $(B_x, B_y)$ nằm trên một đường tròn có tâm $(a, b)$ và bán kính $H$. (a) Chứng tỏ rằng phương trình của đường tròn có thể viết dưới dạng $x^2 + y^2 = Px + Qy + C$, với $P = 2a$, $Q = 2b$ và $C = H^2 - a^2 - b^2$. (b) Ba điểm trên đường tròn là $(65{,}2; -8{,}1)$, $(7{,}0; 25{,}5)$ và $(7{,}0; -41{,}7)$, tính theo micrôtesla. Tìm $P$, $Q$ và $C$, rồi tìm $a$, $b$ và $H$. (c) Với hàng trăm điểm không nằm đúng trên một đường tròn, ta chọn $P$, $Q$ và $C$ sao cho tổng các bình phương của $x^2 + y^2 - Px - Qy - C$ nhỏ nhất có thể. Giải thích vì sao đây là một phép khớp cùng loại với phép khớp một đường thẳng, không cần đoán rồi lặp lại. (d) Vì sao phép khớp này cho $H$ tốt hơn so với các giá trị cực trị của $B_x$ và $B_y$?
 :::
 
 ::: exercise exr:mag-igrf-dip {level=2 kind=data}
@@ -135,7 +135,7 @@ Một lưỡng cực đặt tại tâm Trái Đất cho, tại vĩ độ từ $\
 :::
 
 ::: exercise exr:mag-declination {level=2 kind=context}
-Bảng `data/E1/igrf-site/extract/sites.csv` cho góc từ thiên $D$, tức là góc từ hướng bắc địa lí tới hướng của la bàn, dương về phía đông. Ở Sydney $D = 12.80^\circ$. (a) Một người đi bộ theo la bàn về phía bắc của nó $\qty{2.0}{km}$. Cô ấy dừng lại cách đường thẳng chỉ hướng bắc địa lí bao xa về phía đông? (b) Ở Sao Paulo $D = -21.86^\circ$. Để đi về hướng bắc địa lí ở đó, cô ấy phải đi lệch về phía nào so với kim la bàn, và lệch một góc bao nhiêu? (c) Các bản đồ in góc từ thiên kèm theo một năm. Vì sao?
+Bảng `data/E1/igrf-site/extract/sites.csv` cho góc từ thiên $D$, tức là góc từ hướng bắc địa lí tới hướng của la bàn, dương về phía đông. Ở Sydney $D = 12{,}80^\circ$. (a) Một người đi bộ theo la bàn về phía bắc của nó $\qty{2.0}{km}$. Cô ấy dừng lại cách đường thẳng chỉ hướng bắc địa lí bao xa về phía đông? (b) Ở Sao Paulo $D = -21{,}86^\circ$. Để đi về hướng bắc địa lí ở đó, cô ấy phải đi lệch về phía nào so với kim la bàn, và lệch một góc bao nhiêu? (c) Các bản đồ in góc từ thiên kèm theo một năm. Vì sao?
 :::
 
 ## Thảo luận

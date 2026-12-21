@@ -42,7 +42,7 @@ title: Solutions
 
 ::: answer chk:mag-hall
 1. The magnetic force on the carriers reverses, so they gather on the other edge, and the Hall voltage changes sign.
-2. The current is carried by positive charges, or behaves as if it were: holes, as in a p-type semiconductor or in aluminium.
+2. The current is carried by positive charges, or behaves as if it were: holes, as in a p-type semiconductor or in aluminium in a strong field.
 3. $V_\mathrm{H} = IB/(nqh)$ is large when $n$ and $h$ are small. A thin layer of a semiconductor has millions of times fewer carriers than copper, so its voltage is large enough to read. A thick piece of copper gives a few microvolts or less.
 :::
 
@@ -119,7 +119,7 @@ in units of $\qty{1e5}{T m/s}$. Multiply by $e = \const[4]{e}$: $\mathbf{F} = (\
 :::
 
 ::: answer exr:mag-helix-pitch
-(a) $\qty{3.0}{cm}$. (b) $\qty{7.1e-8}{s}$. (c) $\qty{11}{cm}$.
+(a) $\qty{3.0}{cm}$. (b) $\qty{7.1e-8}{s}$. (c) The pitches are $\qty{11}{cm}$ and $\qty{19}{cm}$, and the electrons are $\qty{7.8}{cm}$ apart.
 :::
 
 ::: solution exr:mag-helix-pitch
@@ -129,11 +129,11 @@ $v_\perp = v\sin 60^\circ = \qty{2.60e6}{m/s}$ and $v_\parallel = v\cos 60^\circ
 
 (b) $T = 2\pi m_\mathrm{e}/(eB) = \qty{7.1e-8}{s}$.
 
-(c) By @eq:mag-pitch, $d = v_\parallel T = \qty{1.5e6}{m/s} \times \qty{7.14e-8}{s} = \qty{11}{cm}$.
+(c) The period $T = 2\pi m_\mathrm{e}/(eB)$ does not depend on the speed or on the angle, so it is the same for both electrons. Seen along the field, each electron goes once round a circle through the start point in the time $T$, so after one turn both are back on the field line through the start. By @eq:mag-pitch, the first electron is then at $d_1 = v_\parallel T = \qty{1.5e6}{m/s} \times \qty{7.14e-8}{s} = \qty{11}{cm}$ from the start. The second has $v_\parallel = v\cos 30^\circ = \qty{2.60e6}{m/s}$, so $d_2 = \qty{2.60e6}{m/s} \times \qty{7.14e-8}{s} = \qty{19}{cm}$. The two electrons are $d_2 - d_1 = v(\cos 30^\circ - \cos 60^\circ)T = \qty{3.0e6}{m/s} \times 0.366 \times \qty{7.14e-8}{s} = \qty{7.8}{cm}$ apart, on the same field line. Electrons that leave a point at small angles to the field have nearly the same $v_\parallel$, so after one turn they meet again near one point of the field line. In this way a uniform field focuses a beam of electrons.
 :::
 
 ::: answer exr:mag-carbon
-(a) $\qty{1.0e5}{m/s}$. (b) $\qty{6.2}{cm}$ and $\qty{7.3}{cm}$. (c) $\qty{1.0}{cm}$.
+(a) $\qty{1.0e5}{m/s}$. (b) $\qty{6.2}{cm}$ and $\qty{7.3}{cm}$. (c) $\qty{0.039}{mm}$ nearer the slit than carbon-12. The spectrometer measures $m/q$.
 :::
 
 ::: solution exr:mag-carbon
@@ -143,11 +143,11 @@ $v_\perp = v\sin 60^\circ = \qty{2.60e6}{m/s}$ and $v_\parallel = v\cos 60^\circ
 $$ 2r = \frac{2 \times \qty{1.993e-26}{kg} \times \qty{1.0e5}{m/s}}{\const[4]{e} \times \qty{0.40}{T}} = \qty{6.22}{cm} . $$
 For carbon-14 the distance is larger by $14.003/12.000$: $\qty{7.26}{cm}$.
 
-(c) $\qty{7.26}{cm} - \qty{6.22}{cm} = \qty{1.04}{cm}$.
+(c) The selector passes the speed $E/B$ for any charge. In the field, the ion of magnesium has $2r = 2mv/(2eB) = 2(m/2)v/(eB)$. So it lands where an ion of the mass $23.985/2 = \qty{11.9925}{u}$ with the charge $e$ would land. This is $\qty{0.0075}{u}$ less than carbon-12, so it lands nearer the slit by $2 \times 0.0075 \times \const[4]{m_u} \times \qty{1.0e5}{m/s}/(\const[4]{e} \times \qty{0.40}{T}) = \qty{0.039}{mm}$. The spectrometer measures the ratio $m/q$, not the mass. To tell these two ions apart, it must resolve a difference of 6 parts in $10^4$.
 :::
 
 ::: answer exr:mag-medical-cyclotron
-(a) $\qty{29}{MHz}$. (b) $\qty{0.32}{m}$. (c) About 225 turns. (d) Lower the frequency as the protons speed up, or make the field grow with the radius.
+(a) $\qty{29}{MHz}$. (b) $\qty{0.32}{m}$. (c) About 225 turns. (d) About two periods. Lower the frequency as the protons speed up, or make the field grow with the radius.
 :::
 
 ::: solution exr:mag-medical-cyclotron
@@ -157,7 +157,7 @@ For carbon-14 the distance is larger by $14.003/12.000$: $\qty{7.26}{cm}$.
 
 (c) Each turn gives $2 \times \qty{40}{keV} = \qty{80}{keV}$, so $\qty{18}{MeV}/\qty{80}{keV} = 225$ turns.
 
-(d) As the period grows, the protons come to the gap later and later, and after some turns they meet a voltage that slows them. A synchrocyclotron lowers the frequency of the voltage while each bunch of protons speeds up. An isochronous cyclotron, the usual medical type, makes the field a little stronger at larger radius, so that the period stays the same for all turns.
+(d) The energy grows by the same step in each turn, so in turn $n$ the period is longer by about $0.02 \times n/225$ of itself. The delays add up to $0.02 \times (1 + 2 + \dots + 225)/225 = 0.02 \times 113 = 2.3$ periods, so the proton falls behind by about two periods. A proton that first crosses at the peak of the voltage is a quarter period late after about 75 turns, where $0.02 \times n^2/(2 \times 225) = 1/4$. There the voltage is zero, and in later turns it slows the proton. A synchrocyclotron lowers the frequency of the voltage while each bunch of protons speeds up. An isochronous cyclotron, the usual medical type, makes the field a little stronger at larger radius, so that the period stays the same for all turns.
 :::
 
 ::: answer exr:mag-boris
@@ -199,7 +199,7 @@ return x.Add(v.Scale(dt)), v
 
 (b) $a = F/m = \qty{0.30}{N}/\qty{0.050}{kg} = \qty{6.0}{m/s^2}$.
 
-(c) The largest friction force is $\mu mg = 0.40 \times \qty{0.050}{kg} \times \const{g} = \qty{0.20}{N}$. This is less than $\qty{0.30}{N}$, so the rod moves, with $a = (\qty{0.30}{N} - \qty{0.196}{N})/\qty{0.050}{kg} = \qty{2.1}{m/s^2}$. As it speeds up, a voltage is induced in the rod that makes the current smaller. Chapter 10 explains this.
+(c) The largest friction force is $\mu mg = 0.40 \times \qty{0.050}{kg} \times \const{g} = \qty{0.196}{N}$. This is less than $\qty{0.30}{N}$, so the rod moves, with $a = (\qty{0.30}{N} - \qty{0.196}{N})/\qty{0.050}{kg} = \qty{2.1}{m/s^2}$. As it speeds up, a voltage is induced in the rod that makes the current smaller. Chapter 10 explains this.
 :::
 
 ::: answer exr:mag-float-wire
@@ -275,7 +275,7 @@ The area is $A = \qty{1.2e-2}{m} \times \qty{1.8e-2}{m} = \qty{2.16e-4}{m^2}$, s
 
 (b) $I = k_\mathrm{t}\varphi/(NAB) = \qty{5.0e-7}{N m/rad} \times (\pi/2)/\qty{5.18e-3}{m^2 T} = \qty{1.5e-4}{A}$.
 
-(c) The coil stops where $NIAB\cos\varphi = k_\mathrm{t}\varphi$, so $\varphi/\cos\varphi = NIAB/k_\mathrm{t} = \pi/2$. By trial, $\varphi = 0.93$ rad $= 54^\circ$, not $90^\circ$. The torque of the field becomes smaller as the coil turns, so equal steps of the current give smaller and smaller steps of the angle, and the scale is crowded at its top end. The coil never reaches $90^\circ$, where the torque of the field is zero.
+(c) The coil stops where $NIAB\cos\varphi = k_\mathrm{t}\varphi$, so $\varphi/\cos\varphi = NIAB/k_\mathrm{t} = \pi/2$. By trial, $\varphi = 0.934$ rad $= 54^\circ$, not $90^\circ$. The torque of the field becomes smaller as the coil turns, so equal steps of the current give smaller and smaller steps of the angle, and the scale is crowded at its top end. The coil never reaches $90^\circ$, where the torque of the field is zero.
 :::
 
 ::: answer exr:mag-bohr-magneton
@@ -325,9 +325,9 @@ In (a), use @eq:mag-torque with $\sin\theta \approx \theta$, and the equation of
 :::
 
 ::: solution exr:mag-car-motor
-(a) The torque is the force at the rim times the radius, so $F \approx \qty{300}{N m}/\qty{0.08}{m} \approx \qty{4e3}{N}$, the weight of about 400 kilograms.
+(a) The torque is the force at the rim times the radius, so $F \approx \qty{300}{N m}/\qty{0.08}{m} = \qty{3750}{N} \approx \qty{4e3}{N}$, the weight of about 400 kilograms.
 
-(b) The wires are at a right angle to the field, so the force on a length $\ell$ of wire is $I\ell B$, and the total length is $\ell \approx F/(IB) = \qty{3750}{N}/(\qty{300}{A} \times \qty{1}{T}) \approx \qty{12}{m}$, about $\qty{10}{m}$ to one figure. Real motors have this much copper in their slots, in many turns.
+(b) The wires are at a right angle to the field, so the force on a length $\ell$ of wire is $I\ell B$, and the total length is $\ell \approx F/(IB) = \qty{3750}{N}/(\qty{300}{A} \times \qty{1}{T}) = \qty{12.5}{m}$, about $\qty{10}{m}$ to one figure. Real motors have this much copper in their slots, in many turns.
 
 (c) $\omega = 2\pi \times 6000/(\qty{60}{s}) = \qty{628}{rad/s}$, and $P = \tau\omega = \qty{300}{N m} \times \qty{628}{rad/s} \approx \qty{1.9e5}{W}$, the power of a car of this size.
 :::
@@ -339,7 +339,7 @@ In (a), use @eq:mag-torque with $\sin\theta \approx \theta$, and the equation of
 ::: solution exr:mag-hall-semiconductor
 (a) Positive carriers, holes, make a p-type semiconductor.
 
-(b) From @eq:mag-hall-voltage, $n = IB/(etV_\mathrm{H}) = \qty{5.0e-3}{A} \times \qty{0.40}{T}/(\const[4]{e} \times \qty{5.0e-4}{m} \times \qty{0.012}{V}) = \qty{2.1e21}{m^-3}$.
+(b) From @eq:mag-hall-voltage, with the thickness $h$, $n = IB/(ehV_\mathrm{H}) = \qty{5.0e-3}{A} \times \qty{0.40}{T}/(\const[4]{e} \times \qty{5.0e-4}{m} \times \qty{0.012}{V}) = \qty{2.1e21}{m^-3}$.
 
 (c) In the steady state $E_\mathrm{H} = v_\mathrm{d}B$ with $E_\mathrm{H} = V_\mathrm{H}/w$, so $v_\mathrm{d} = V_\mathrm{H}/(wB) = \qty{0.012}{V}/(\qty{2.0e-3}{m} \times \qty{0.40}{T}) = \qty{15}{m/s}$.
 
@@ -397,7 +397,7 @@ The second minus the third gives $-1088.64 = 67.2Q$, so $Q = -16.2$. The first m
 ::: solution exr:mag-igrf-dip
 (a) $\tan\delta = Z/H = 2B_\mathrm{e}\sin\lambda_\mathrm{m}/(B_\mathrm{e}\cos\lambda_\mathrm{m}) = 2\tan\lambda_\mathrm{m}$.
 
-(b) Hanoi: $\lambda_\mathrm{m} = 11.73^\circ$, so $\tan\delta = 2 \times 0.2076 = 0.415$ and $\delta = 22.6^\circ$, against $31.9^\circ$. London: $\lambda_\mathrm{m} = 53.16^\circ$, $\tan\delta = 2 \times 1.337 = 2.67$ and $\delta = 69.5^\circ$, against $66.5^\circ$. Nairobi: $\lambda_\mathrm{m} = -4.33^\circ$, $\tan\delta = 2 \times (-0.0757) = -0.151$ and $\delta = -8.6^\circ$, against $-22.5^\circ$.
+(b) Hanoi: $\lambda_\mathrm{m} = 11.73^\circ$, so $\tan\delta = 2 \times 0.2076 = 0.415$ and $\delta = 22.6^\circ$, against $31.9^\circ$. London: $\lambda_\mathrm{m} = 53.16^\circ$, $\tan\delta = 2 \times 1.335 = 2.67$ and $\delta = 69.5^\circ$, against $66.5^\circ$. Nairobi: $\lambda_\mathrm{m} = -4.33^\circ$, $\tan\delta = 2 \times (-0.0757) = -0.151$ and $\delta = -8.6^\circ$, against $-22.5^\circ$.
 
 (c) The differences for all 14 cities are in @fig:mag-igrf-dip. The largest is at Nairobi, $13.9^\circ$, and Sao Paulo and Cape Town differ by about $12^\circ$. The dipole gives the right sign and the rough size of the dip everywhere, so the field of the Earth is mostly a dipole. But differences of $10^\circ$ show that it has other parts too, of smaller scale, from the flow in the core. In the South Atlantic the field is also unusually weak: Sao Paulo has the smallest $B$ of the table, $\qty{22.8}{\mu T}$.
 :::

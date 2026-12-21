@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/E1-electricity-and-magnetism/07-magnetic-field/notes.md
-source_hash: "09b984f2"
+source_hash: "03b4e4ef"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Lịch sử
 
 ::: note {for=history}
-Ngày 21 tháng 7 năm 1820, Hans Christian Oersted cho in một cuốn sách mỏng ngắn bằng tiếng Latinh ở Copenhagen [@oersted1820]. Một sợi dây có dòng điện, đặt phía trên một kim la bàn, làm kim quay. Chiều quay đổi ngược khi ông đảo chiều dòng điện hoặc đặt sợi dây ở dưới kim, và những tấm thuỷ tinh, gỗ, kim loại hay đá đặt giữa chúng không làm mất hiệu ứng. Đây là mối liên hệ đầu tiên giữa điện và từ. Chỉ trong vài tuần, André-Marie Ampère ở Paris đã chỉ ra rằng hai sợi dây có dòng điện đẩy hoặc hút nhau, mà hoàn toàn không cần nam châm nào.
+Ngày 21 tháng 7 năm 1820, Hans Christian Oersted cho in một cuốn sách mỏng ngắn bằng tiếng Latinh ở Copenhagen [@oersted1820]. Một sợi dây có dòng điện, đặt phía trên một kim la bàn, làm kim quay (@fig:mag-opening). Đây là mối liên hệ đầu tiên giữa điện và từ. Chỉ trong vài tuần, André-Marie Ampère ở Paris đã chỉ ra rằng hai sợi dây có dòng điện đẩy hoặc hút nhau, mà hoàn toàn không cần nam châm nào.
 :::
 
 Lực tác dụng lên một điện tích chuyển động ra đời muộn hơn nhiều, sau các công trình của Maxwell. Oliver Heaviside tìm ra phần từ $q\mathbf{v}\times\mathbf{B}$ vào năm 1889, và Hendrik Lorentz dùng toàn bộ lực $q(\mathbf{E} + \mathbf{v}\times\mathbf{B})$ trong lí thuyết electron của ông vào những năm 1890. Vì vậy lực này mang tên ông. Năm 1897, J. J. Thomson cho các tia âm cực đi qua một điện trường và một từ trường vuông góc với nhau [@thomson1897]. Ông cân bằng hai độ lệch để tìm tốc độ của các tia, như trong một bộ lọc vận tốc, rồi tìm tỉ số giữa khối lượng và điện tích của chúng. Chương 2 dùng các bảng số liệu của ông.

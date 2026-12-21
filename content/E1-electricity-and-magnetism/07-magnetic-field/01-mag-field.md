@@ -14,18 +14,22 @@ A compass needle is a small magnet that can turn. Near a magnet it turns until i
 (a) Iron filings on a card above a bar magnet line up along short curves, drawn here as short strokes. (b) The field lines of the same magnet, computed. Outside the magnet they leave the north pole N and enter the south pole S. Inside, they go on from S back to N, so each line is a closed loop. The lines are close together near the poles, where the field is strong. Small compass needles show the direction of $\mathbf{B}$ at four points.
 :::
 
-Field lines of $\mathbf{B}$ follow the same rules as the lines of $\mathbf{E}$: the field is tangent to the line at each point, and the lines are close together where the field is strong. But a line of $\mathbf{E}$ starts on a positive charge and ends on a negative charge, and a line of $\mathbf{B}$ has no start and no end. Outside the magnet it goes from N to S, and inside the magnet it goes on from S to N and closes. With no single poles, there is nowhere for a line to end.
+Field lines of $\mathbf{B}$ follow the same rules as the lines of $\mathbf{E}$: the field is tangent to the line at each point, and the lines are close together where the field is strong. But a line of $\mathbf{E}$ starts on a positive charge and ends on a negative charge, and a line of $\mathbf{B}$ has no start and no end. With no single poles, there is nowhere for a line to end.
 
-[Oersted's experiment]{.idx} showed that a current also makes a magnetic field. The needle in @fig:mag-opening turns, so the wire makes a field at the needle. Chapter 8 computes the fields of currents. A bar magnet, we will find there, is a field of the same kind: its atoms hold small currents of the electrons, and the needle feels their sum. In this chapter we take the field as given, made by magnets or by currents, and ask what it does.
+[Oersted's experiment]{.idx} showed that a current also makes a magnetic field. The needle in @fig:mag-opening turns, so the wire makes a field at the needle. Chapter 8 computes the fields of currents. Chapter 9 shows that the field of a bar magnet is of the same kind: its atoms hold small currents of the electrons, and the needle feels their sum. In this chapter we take the field as given, made by magnets or by currents, and ask what it does.
 
 ## The force on a moving charge
 
-The electric field was defined by the force on a test charge at rest. A charge at rest in a magnetic field feels no force at all. Put a charged balloon between the poles of a strong magnet: nothing happens. But a charge that moves through a magnetic field does feel a force. The beam of electrons in a [cathode-ray tube]{.idx} bends when a magnet comes near. Experiments with beams of charges give four facts about this force.
+The electric field was defined by the force on a test charge at rest. A charge at rest in a magnetic field feels no magnetic force. Put a charged balloon between the poles of a strong magnet: the magnetic field does not push it. It is pulled a little toward the poles, as toward a wall, but by an electric force. But a charge that moves through a magnetic field does feel a force. The beam of electrons in a [cathode-ray tube]{.idx} bends when a magnet comes near. Experiments with beams of charges give four facts about this force.
 
 1. Its size is in proportion to the charge $q$ and to the speed $v$. A charge at rest feels no magnetic force.
 2. It is zero when the charge moves along the field, in the direction of $\mathbf{B}$ or against it.
-3. When the velocity makes the angle $\theta$ with the field, its size is in proportion to $\sin\theta$. It is largest when the charge moves at a right angle to the field.
+3. When the velocity makes the angle $\theta$ with the field, its size is in proportion to $\sin\theta$ (@fig:mag-force-angle). It is largest when the charge moves at a right angle to the field.
 4. Its direction is at a right angle to the velocity and at a right angle to the field. It reverses when the charge changes sign.
+
+::: figure fig:mag-force-angle {fig=e1-07-force-angle width=0.9}
+The size of the magnetic force for one speed and seven directions. (a) A positive charge in a uniform field $\mathbf{B}$ toward the right, with velocities of the same size at the angles $\theta$ from $0^\circ$ to $180^\circ$ from $\mathbf{B}$, in steps of $30^\circ$. The circle with a cross at the tip of each velocity shows the force on the charge, into the page, and the size of the circle shows the size of the force. (b) $F/(|q|vB) = \sin\theta$, with the seven directions of (a) as dots. The force is zero along $\mathbf{B}$ and against it, and largest at a right angle to it.
+:::
 
 A product of two vectors with all these properties is the cross product (math3:A1, Chapter 1). Its size is $vB\sin\theta$, it is at a right angle to both factors, and it is zero for parallel vectors. So the force is $q$ times the cross product of $\mathbf{v}$ and $\mathbf{B}$, and this gives the definition of $\mathbf{B}$.
 
@@ -37,7 +41,7 @@ $$ F = |q|\,vB\sin\theta , $$ {#eq:mag-force-size}
 where $\theta$ is the angle between $\mathbf{v}$ and $\mathbf{B}$.
 :::
 
-To measure $\mathbf{B}$ at a point, send a test charge through the point in two directions. The direction in which the force is zero is the line of $\mathbf{B}$. A charge that moves at a right angle to that line feels the largest force, $F = |q|vB$, which gives $B$. The sign of the force on a positive charge then fixes which way along the line $\mathbf{B}$ points. This direction agrees with the direction of the north end of a compass needle.
+To measure $\mathbf{B}$ at a point, send test charges through the point in many directions. The direction in which the force is zero is the line of $\mathbf{B}$. A charge that moves at a right angle to that line feels the largest force, $F = |q|vB$, which gives $B$. The sign of the force on a positive charge then fixes which way along the line $\mathbf{B}$ points. This direction agrees with the direction of the north end of a compass needle.
 
 The direction of $\mathbf{v}\times\mathbf{B}$ follows from the [right-hand rule]{.idx} (@fig:mag-right-hand), as for the torque $\mathbf{r}\times\mathbf{F}$ in @fig:torque-cross-product. Point the fingers of your right hand along $\mathbf{v}$, and bend them toward $\mathbf{B}$ through the smaller angle. The thumb then points along $\mathbf{v}\times\mathbf{B}$. This is the direction of the force on a positive charge. On a negative charge the force points the other way (@fig:mag-force-signs). In components, with $\mathbf{v} = (v_x, v_y, v_z)$ and $\mathbf{B} = (B_x, B_y, B_z)$,
 $$ \mathbf{v}\times\mathbf{B} = (v_yB_z - v_zB_y,\ v_zB_x - v_xB_z,\ v_xB_y - v_yB_x) . $$
@@ -59,7 +63,7 @@ The second form uses the ampere, $\qty{1}{A} = \qty{1}{C/s}$ (Chapter 6). A char
 One tesla is a strong field. The [field of the Earth]{.idx key="magnetic field!of the Earth"} at its surface is between $\qty{25}{\mu T}$ and $\qty{65}{\mu T}$, depending on the place. A magnet on a refrigerator has some millitesla at its surface, and a small [neodymium magnet]{.idx} about $\qty{0.5}{T}$. The magnet of a hospital scanner for [magnetic resonance imaging]{.idx} has $\qty{1.5}{T}$ or $\qty{3}{T}$. The strongest steady fields made in a laboratory are near $\qty{45}{T}$. Some neutron stars have $\qty{1e8}{T}$ and more. @fig:mag-field-ladder shows these fields on one scale.
 
 ::: figure fig:mag-field-ladder {fig=e1-07-field-ladder width=0.9}
-Magnetic fields on a scale of powers of ten, in tesla. The values are typical sizes, not exact. From the bottom: the field of the human heart at the chest, the field of the Earth, a refrigerator magnet and a neodymium magnet at their surfaces, a scanner for magnetic resonance imaging, the strongest steady field of a laboratory, and the fields of neutron stars.
+Magnetic fields on a scale of powers of ten, in tesla. The values are typical sizes, not exact. From the bottom: the field of the human heart at the chest, the field of the Earth, and a refrigerator magnet and a neodymium magnet at their surfaces. Above them are a scanner for magnetic resonance imaging, the strongest steady field of a laboratory, and the fields of neutron stars.
 :::
 
 ::: example ex:mag-proton-earth (A fast proton in the field of the Earth)

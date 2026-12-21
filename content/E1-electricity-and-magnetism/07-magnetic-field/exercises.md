@@ -33,15 +33,15 @@ An alpha particle (charge $2e$, mass $4.00$ times the mass of a proton) and a pr
 :::
 
 ::: exercise exr:mag-helix-pitch {level=2 kind=computation}
-An electron moves with the speed $\qty{3.0e6}{m/s}$ at the angle $60^\circ$ to a uniform field of $\qty{0.50}{mT}$. Find (a) the radius of its helix, (b) the time for one turn, and (c) the pitch of the helix.
+An electron moves with the speed $\qty{3.0e6}{m/s}$ at the angle $60^\circ$ to a uniform field of $\qty{0.50}{mT}$. Find (a) the radius of its helix and (b) the time for one turn. (c) A second electron leaves the same point at the same time, with the same speed, at $30^\circ$ to the field. Show that after one turn both electrons are back on the field line through the start point. Find the pitch of each helix and the distance between the two electrons at that time.
 :::
 
 ::: exercise exr:mag-carbon {level=2 kind=computation}
-A mass spectrometer like the one of @fig:mag-mass-spectrometer has a velocity selector with $E = \qty{4.0e4}{V/m}$ and $B = \qty{0.40}{T}$, and the same field $B = \qty{0.40}{T}$ in the region of the half circles. Ions of carbon-12 ($\qty{12.000}{u}$) and of carbon-14 ($\qty{14.003}{u}$), each with the charge $+e$, go through. (a) What speed does the selector pass? (b) How far from the slit does each kind of ion land? (c) How far apart are the two spots?
+A mass spectrometer like the one of @fig:mag-mass-spectrometer has a velocity selector with $E = \qty{4.0e4}{V/m}$ and $B = \qty{0.40}{T}$, and the same field $B = \qty{0.40}{T}$ in the region of the half circles. Ions of carbon-12 ($\qty{12.000}{u}$) and of carbon-14 ($\qty{14.003}{u}$), each with the charge $+e$, go through. (a) What speed does the selector pass? (b) How far from the slit does each kind of ion land? (c) Ions of magnesium-24 ($\qty{23.985}{u}$) that have lost two electrons, with the charge $+2e$, also go through. Where do they land, compared with carbon-12? What quantity does the spectrometer measure?
 :::
 
 ::: exercise exr:mag-medical-cyclotron {level=2 kind=context}
-Hospitals make the isotope fluorine-18 for scans by positron emission tomography with small cyclotrons. One such machine gives protons $\qty{18}{MeV}$ in a field of $\qty{1.9}{T}$. (a) Find the cyclotron frequency. (b) Find the radius of the last half circle. (c) The voltage across each gap reaches $\qty{40}{kV}$, and a proton crosses two gaps in each turn. About how many turns does it make? (d) At $\qty{18}{MeV}$ the proton has a fifth of the speed of light. By the theory of relativity (Volume R1), its period then grows by about 2 %. What does the machine have to do so that the protons stay in step with the voltage?
+Hospitals make the isotope fluorine-18 for scans by positron emission tomography with small cyclotrons. One such machine gives protons $\qty{18}{MeV}$ in a field of $\qty{1.9}{T}$. (a) Find the cyclotron frequency. (b) Find the radius of the last half circle. (c) The voltage across each gap reaches $\qty{40}{kV}$, and a proton crosses two gaps in each turn. About how many turns does it make? (d) At $\qty{18}{MeV}$ the proton has a fifth of the speed of light. By the theory of relativity (Volume R1), its period then grows by about 2 %, and the growth is in proportion to the kinetic energy. The voltage keeps one frequency. By how many periods does the proton fall behind the voltage during all its turns? What does the machine have to do so that the protons stay in step with the voltage?
 :::
 
 ::: exercise exr:mag-boris {level=3 kind=computation}
@@ -107,7 +107,7 @@ A strip of a semiconductor is $\qty{2.0}{mm}$ wide and $\qty{0.50}{mm}$ thick an
 :::
 
 ::: exercise exr:mag-hall-data {level=2 kind=data}
-A student measures the Hall voltage of a strip of germanium, $\qty{1.0}{mm}$ thick, with a current of $\qty{10.0}{mA}$, in six fields.
+A student measures the Hall voltage of a strip of germanium, $\qty{1.0}{mm}$ thick, with a current of $\qty{10.0}{mA}$, in six fields. The voltmeter is connected so that positive carriers would give a positive voltage.
 
 | $B$ (T) | 0.00 | 0.10 | 0.20 | 0.30 | 0.40 | 0.50 |
 | --- | --- | --- | --- | --- | --- | --- |

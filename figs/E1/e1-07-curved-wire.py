@@ -36,7 +36,8 @@ ALT = ("A field B out of the page, shown by dots. A curved wire with bumps and a
 @figure("e1-07-curved-wire", size=(WIDE * 0.8, 2.2), alt=ALT)
 def curved(c):
     dots(c, -2.0, 2.0, -1.5, 1.5, step=0.5, r=0.9,
-         skip=lambda x, y: min(np.hypot(*(PTS - (x, y)).T)) < 0.2 or abs(y) < 0.15 and abs(x) < 1.6)
+         skip=lambda x, y: min(np.hypot(*(PTS - (x, y)).T)) < 0.2 or abs(y) < 0.15 and abs(x) < 1.6
+         or 0.0 < x < 1.3 and -1.25 < y < -0.75)
     c.curve(PTS, color="ink", width=1.4)
     c.segment(A, B, color="ink", width=1.4)
     c.arrow(wiggle(0.12), wiggle(0.17), color="ink", width=style.VECTOR, label="I", pos="left")

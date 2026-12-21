@@ -77,7 +77,7 @@ def motor(a, b):
         x = p[0] + d * 0.02
         a.polygon([(x, p[1] - 0.07), (x + d * 0.22, p[1] - 0.07), (x + d * 0.22, p[1] + 0.07), (x, p[1] + 0.07)],
                   fill=tint("ink", 0.6), color="ink", width=style.CTRL)
-    a.text((left[0] - 0.55, left[1] + 0.2), "brush", pos="center", size="footnotesize")
+    a.text((left[0] - 0.12, left[1] + 0.22), "brush", pos="left", size="footnotesize")
     a.text((0.0, ZR - 0.42), "commutator", pos="center", size="footnotesize")
     yb = -1.25
     ph.wire(a, [(left[0] - 0.24, left[1]), (-0.9, left[1]), (-0.9, yb), (-0.3, yb)])
@@ -94,6 +94,6 @@ def motor(a, b):
     f.curve(lambda x: abs(math.sin(x)), color="accent")
     f.curve(lambda x: AVG, color="ink", width=style.CONSTR, dash="dotted")
     b.label(f(2 * math.pi, AVG), r"2/\pi", pos="right", size="footnotesize")
-    b.text(f(0.52 * math.pi, -0.55), "without the commutator", pos="center", size="footnotesize", color="muted")
+    b.text(f(0.6 * math.pi, -0.55), "no commutator", pos="center", size="footnotesize", color="mutedtext")
     b.text(f(1.5 * math.pi, 1.0), "with the commutator", pos="above", size="footnotesize", color="accent")
     b.caption = "the torque"

@@ -10,8 +10,8 @@ from phb.figlib import WIDE, figure, style
 from _e1_07 import charge, crosses
 
 ALT = ("A region of crosses, a magnetic field into the page, fills the right part of the drawing. A proton on the left "
-       "moves to the right toward the edge of the region, with the velocity v. A second, longer dashed arrow from the "
-       "same point is labelled 2v: a second proton with twice the speed. The entry point is marked P.")
+       "moves to the right toward the edge of the region, with the velocity v. Below it, a dashed arrow twice as "
+       "long is labelled 2v: a second proton with twice the speed. The entry point is marked P.")
 
 
 @figure("e1-07-predict", size=(WIDE * 0.8, 1.9), alt=ALT)
@@ -21,7 +21,7 @@ def predict(c):
     c.label((3.4, 1.25), r"\mathbf{B}", pos="right", color="accent")
     charge(c, (-1.4, 0), 1)
     c.arrow((-1.22, 0.0), (-0.55, 0.0), color="ink", width=style.VECTOR, label=r"\mathbf{v}", pos="above")
-    c.arrow((-1.22, -0.32), (0.12, -0.32), color="ink", width=style.VECTOR, dash="dashed", label=r"2\mathbf{v}",
-            pos="below")
-    c.point((0, 0), "P", pos="above right", r=1.6)
+    c.arrow((-1.22, -0.32), (0.12, -0.32), color="ink", width=style.VECTOR, dash="dashed")
+    c.label((-0.55, -0.32), r"2\mathbf{v}", pos="below")
+    c.point((0, 0), "P", pos="above left", r=1.6)
     c.text((-1.4, 0.16), "proton", pos="above", size="small")

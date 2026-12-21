@@ -29,7 +29,7 @@ def element(c):
     c.label((2.0, 1.2), r"\mathbf{B}", pos="right", color="accent")
     a, b = -1.9 * U, 1.9 * U
     c.segment(a, b, color="ink", width=1.6)
-    c.arrow(1.0 * U + 0.22 * np.array([U[1], -U[0]]) * -1, 1.5 * U + 0.22 * np.array([U[1], -U[0]]) * -1,
+    c.arrow(0.6 * U + 0.22 * np.array([U[1], -U[0]]) * -1, 1.1 * U + 0.22 * np.array([U[1], -U[0]]) * -1,
             color="ink", width=style.VECTOR, label="I", pos="above right")
     c.arrow(-0.25 * U, 0.25 * U, color="ink", width=2.2)
     c.label(0.0 * U, r"\mathrm{d}\boldsymbol{\ell}", pos="below left")

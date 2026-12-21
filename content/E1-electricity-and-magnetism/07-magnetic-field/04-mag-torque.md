@@ -32,7 +32,7 @@ In this section and after, $m$ is the size of the moment and not a mass. Where a
 
 With $\mathbf{m}$, the torque @eq:mag-loop-torque and its direction become one vector equation, as for the electric dipole:
 $$ \boldsymbol{\tau} = \mathbf{m}\times\mathbf{B} . $$ {#eq:mag-torque}
-We showed this for a rectangle, but it holds for a flat loop of any shape: cut the loop into thin rectangles side by side, as in @exr:mag-any-loop. The inner sides of neighbouring rectangles carry opposite currents and cancel, and the moments of the rectangles add to $IA\,\hat{\mathbf{n}}$.
+We showed this for a rectangle, but in a uniform field it holds for a flat loop of any shape: cut the loop into thin rectangles side by side, as in @exr:mag-any-loop. The inner sides of neighbouring rectangles carry opposite currents and cancel, and the moments of the rectangles add to $IA\,\hat{\mathbf{n}}$.
 
 The work to turn the loop against the torque is stored as energy, in the same way as for the electric dipole (@eq:efl-dipole-energy). With $U = 0$ at $\theta = 90^\circ$,
 $$ U = -mB\cos\theta = -\mathbf{m}\cdot\mathbf{B} . $$ {#eq:mag-dipole-energy}
@@ -42,7 +42,7 @@ The energy is lowest with $\mathbf{m}$ along $\mathbf{B}$ and highest with $\mat
 The energy $U$ (solid) and the torque $\tau$ (dashed) of a magnetic dipole against the angle $\theta$ between $\mathbf{m}$ and $\mathbf{B}$, in units of $mB$. A positive torque turns the moment to a larger $\theta$. The torque is minus the slope of the energy, so it is zero at the lowest and at the highest energy. The lowest point is stable and the highest is unstable.
 :::
 
-A compass needle is a small magnet, and a magnet has a magnetic dipole moment, like a coil (Chapter 9 shows where it comes from). The field of the Earth turns the needle until its moment points along the horizontal part of $\mathbf{B}$. The end of the needle at the head of $\mathbf{m}$ is its north pole. This is the turn that Oersted saw in @fig:mag-opening: the wire made a field at the needle, and the needle turned toward it.
+A compass needle is a small magnet, and a magnet has a magnetic dipole moment, like a coil (Chapter 9 shows where it comes from). The field of the Earth turns the needle until its moment points along the horizontal part of $\mathbf{B}$. The end of the needle at the head of $\mathbf{m}$ is its north pole. This is the turn that Oersted saw in @fig:mag-opening: the wire made a field at the needle, and the needle turned toward the sum of this field and the field of the Earth.
 
 ::: example ex:mag-coil-torque (The torque on a small coil)
 A coil of $N = 100$ turns, $\qty{2.0}{cm}$ by $\qty{3.0}{cm}$, carries $I = \qty{0.50}{A}$ in a field $B = \qty{0.20}{T}$. Find its magnetic dipole moment, the largest torque on it, and the work to turn it from $\mathbf{m}$ along $\mathbf{B}$ to $\mathbf{m}$ against $\mathbf{B}$.
@@ -92,7 +92,7 @@ where $L = m_\mathrm{e}vr$ is the angular momentum of the electron. The charge i
 An electron on a circle. Its velocity $\mathbf{v}$ goes round the circle one way, and the current $I$ goes the other way because the charge is negative. The angular momentum $\mathbf{L}$ points up, and the magnetic moment $\mathbf{m}$ points down.
 :::
 
-This picture is a model, and quantum mechanics changes it, but it gives the right size. In the Bohr model of hydrogen the angular momentum is $L = \hbar$, and the moment is $e\hbar/(2m_\mathrm{e}) = \const[4]{mu_B}$, the [Bohr magneton]{.idx}. The moments of atoms are of this size. The electron also has a moment of its own, of nearly one Bohr magneton, that has no picture as a loop. Chapter 9 uses these moments to explain why iron is magnetic.
+This picture is a model, and quantum mechanics changes it, but it gives the right size. In the lowest state of the Bohr model of hydrogen, the angular momentum is $L = \hbar$, and the moment is $e\hbar/(2m_\mathrm{e}) = \const[4]{mu_B}$, the [Bohr magneton]{.idx}. The moments of atoms are of this size. The electron also has a moment of its own, of nearly one Bohr magneton, that has no picture as a loop. Chapter 9 uses these moments to explain why iron is magnetic.
 
 ::: check chk:mag-torque
 1. A loop lies flat on a table with the current anticlockwise seen from above. Which way does its moment $\mathbf{m}$ point?

@@ -69,12 +69,13 @@ def lab_circle(a, b):
     a.label(f(CX, CY), r"\mathbf{B}_0", pos="below left", color="accent", size="footnotesize")
     a.caption = "two turns, screen up"
 
-    g = ph.Frame(b, (0, 24), (-60, 0), box=(0, 0, 2.8, 2.6))
+    g = ph.Frame(b, (0, 24), (-66, 0), box=(0, 0, 2.8, 2.6))
     g.axes("t", r"B_z\;(\mu\mathrm{T})", xunit="s", xticks=[0, 5, 10, 15, 20], yticks=[-60, -40, -20, 0],
            grid=True)
     tt = np.concatenate([tu, tf, td])
     zz = np.concatenate([ZU, ZF, ZD])
     b.path(g.pts(tt, zz), color="ink", width=0.5)
-    b.text(g(5, EXT["up"]), "screen up", pos="above", size="footnotesize", gap=6)
+    # under the trace, where the rise does not reach: the words of vi are wider than the ten seconds above it
+    b.text(g(7.5, EXT["up"]), "screen up", pos="below", size="footnotesize", gap=5)
     b.text(g(18, EXT["down"]), "screen down", pos="below", size="footnotesize", gap=6)
     b.caption = "screen up, then down"
